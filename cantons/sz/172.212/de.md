@@ -3,29 +3,26 @@ jurisdiction: "SZ"
 number: "172.212"
 title: "Steuerbezugsverordnung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/85496/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85498/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17384"
 format: "pdf"
 ---
 
 172.212
-Steuerbezugsverordnung
-
-1
-
+Steuerbezugsverordnung 1
 (Vom 19. Dezember 2000)
-
 Der Regierungsrat des Kantons Schwyz,
 gestützt auf die §§ 122 Abs. 2, 125 Abs. 1, 187 Abs. 1, 188, 199 Abs. 3 sowie
 200 des Steuergesetzes vom 9. Februar 2000 (StG)2
-
 beschliesst:
 
 I. Allgemeine Bestimmungen
 §1
 
 1. Geltungsbereich
+
+1
 
 Diese Verordnung findet Anwendung auf den Bezug der im Steuergesetz geregelten Steuern, Nachsteuern, Bussen und Kosten.
 2
@@ -35,23 +32,23 @@ geregelt.
 Der Bezug von Gerichtskosten im Festsetzungsverfahren sowie der Bussen
 und Kosten bei Steuervergehen richtet sich nach den Bestimmungen der
 Rechtspflegeerlasse.
-1
-
 §23
 
 2. Gleichstellung
+
+1
 
 Personenbezeichnungen beziehen sich in gleicher Weise auf Angehörige beider
 Geschlechter.
 2
 Die Stellung eingetragener Partnerinnen und Partner im Sinne des eidgenössischen Partnerschaftsgesetzes4 entspricht in dieser Verordnung derjenigen von
 Ehegatten.
-1
-
 §3
 
 3. Zuständigkeiten
 a) Gemeinwesen
+
+1
 
 Die Gemeinden beziehen die periodischen Kantons-, Bezirks-, Gemeinde- und
 Kirchgemeindesteuern sowie damit in Zusammenhang stehende Nachsteuern,
@@ -60,15 +57,14 @@ Bussen bei Steuerhinterziehung und Kosten.
 Einzelne Gemeinwesen sind befugt, den Bezug durch Vereinbarung andern Gemeinwesen zu übertragen.
 3
 Die übrigen Steuern, Nachsteuern, Bussen und Kosten werden durch den Kanton bezogen.
-1
-
 §4
 
 b) Bezugsbehörden
 
 Die Gemeinderäte und der Regierungsrat üben die Aufsicht über den Bezug
 nach dieser Verordnung und über die Bezugsorgane aus.
-SRSZ 1.2.2010
+
+SRSZ 1.2.2014
 
 1
 
@@ -77,15 +73,17 @@ SRSZ 1.2.2010
 
 c) Bezugsorgane
 
+1
+
 Der Gemeinderat bezeichnet die mit dem Bezug betraute Amtsstelle und gibt
 diese dem Finanzdepartement bekannt.
 2
 Die Finanzverwaltung ist zuständig für die Bezugsaufgaben des Kantons.
-1
-
 §6
 
 4. Gläubiger der Bezugsforderungen
+
+1
 
 Gläubiger der nach dieser Verordnung zu beziehenden Forderungen sind:
 a) für Steuern, Nachsteuern und Bussen bei vollendeter Hinterziehung der Kanton und die betreffenden Bezirke, Gemeinden und Kirchgemeinden im Verhältnis der Steuerfüsse;
@@ -94,11 +92,11 @@ b) für Verfahrenskosten und übrige Bussen der Kanton.
 Die berechtigten Gemeinwesen werden im Bezugsverfahren durch die Bezugsorgane vertreten.
 3
 In besonderen Fällen kann das Finanzdepartement die Vertretung der zuständigen Bezugsorgane durch die Finanzverwaltung anordnen.
-1
-
 §7
 
 5. Aufgaben der Bezugsorgane
+
+1
 
 Die Bezugsorgane sind für den richtigen Bezug und die rechtzeitige Ablieferung
 der Steuern, Nachsteuern, Bussen und Kosten verantwortlich. Sie sind ermächtigt, bei Behörden nach § 131 und § 132 StG und anderen Bezugsorganen
@@ -114,20 +112,19 @@ durch die Bezugsorgane erlassen. Abweichende Bestimmungen bleiben vorbehalten.
 Werden Verfügungen der Bezugsorgane mit Haftungsverfügungen nach § 125
 Abs. 2 StG verbunden, richtet sich deren Anfechtung ausschliesslich nach den
 Bestimmungen über die Anfechtung von Veranlagungsverfügungen.
-1
-
 §8
 
 6. Finanzdepartement
 
 Das Finanzdepartement erteilt Weisungen für den richtigen und einheitlichen
 Bezug.
+
 II. Rechnungsstellung und Bezugsverfahren
 §9
+1
 
 1. Rechnungsarten
 
-1
 Der Bezug der periodischen Steuern erfolgt mittels provisorischer Rechnungen
 und Schlussrechnungen.
 2
@@ -143,6 +140,7 @@ erfolgt mittels einfacher Rechnungen.
 a) Periodische Steuern
 
 1
+
 Grundlage provisorischer Rechnungen für periodische Steuern sind in der Regel
 die Steuerfaktoren der letzten Steuererklärung oder der letzten rechtskräftigen
 Veranlagung. Eine provisorische Rechnung wird abgeändert, wenn sich wesentliche Abweichungen bei den voraussichtlichen Steuerfaktoren ergeben.
@@ -150,7 +148,6 @@ Veranlagung. Eine provisorische Rechnung wird abgeändert, wenn sich wesentliche
 Bei Zuzug treffen die Bezugsorgane die erforderlichen Abklärungen für die provisorische Rechnung.
 3
 Schlussrechnungen werden auf Grund von Veranlagungsverfügungen erstellt.
-
 § 11
 
 b) Nichtperiodische Steuern
@@ -167,6 +164,8 @@ Verfügungen oder Entscheide in Rechnung gestellt.
 
 d) Steuerfuss bei juristischen Personen
 
+1
+
 Bei juristischen Personen gemäss § 54 StG bestimmt sich der Steuerfuss für
 die Kirchgemeindesteuern im Verhältnis der in der betreffenden Gemeinde
 wohnhaften Angehörigen der beiden Kantonalkirchen. Massgebender Stichtag ist
@@ -178,12 +177,12 @@ Das Finanzdepartement legt die nach Abs. 1 anwendbaren Anteile der Konfessionsan
 3
 Juristische Personen, welche konfessionelle Zwecke verfolgen, haben die Kirchgemeindesteuern ausschliesslich nach dem Steuerfuss der Kirchgemeinde dieser
 Konfession zu entrichten.
-1
-
 § 14
 
 3. Rechnungsstellung
 a) Periodische Steuern
+
+1
 
 Die periodischen Steuern für die im Kalenderjahr endende Steuerperiode werden per 1. Juni des laufenden Kalenderjahres in Rechnung gestellt. Vorbehalten
 bleiben neue provisorische Rechnungen nach § 10 Abs. 1.
@@ -194,27 +193,29 @@ nach Eingang der Steuererklärung Rechnung zu stellen.
 Schlussrechnungen sind innert 60 Tagen nach Versand der Verfügungen oder
 Entscheide und Rechnungen bei Beendigung der Steuerpflicht im Kanton sind
 sofort auszustellen.
+§ 15 6
+
+b) Nichtperiodische Steuern, Nachsteuern, Bussen und Kosten
+
 1
 
-SRSZ 1.2.2010
+Nichtperiodische Steuern sind gleichzeitig mit dem Versand der Veranlagungsverfügung in Rechnung zu stellen, Nachsteuern, Bussen und Kosten mit den sie
+festsetzenden Verfügungen oder Entscheiden.
+
+SRSZ 1.2.2014
 
 3
 
 172.212
-§ 15
-
-b) Nichtperiodische Steuern, Nachsteuern, Bussen und Kosten
-
-Nichtperiodische Steuern sind gleichzeitig mit dem Versand der Veranlagungsverfügung in Rechnung zu stellen, Nachsteuern, Bussen und Kosten mit den sie
-festsetzenden Verfügungen oder Entscheiden.
 2
-Nachsteuern, Bussen und Kosten, welche durch die Gemeinden bezogen werden, sind innert fünf Arbeitstagen nach Versand der sie festsetzenden Verfügungen oder Entscheide in Rechnung zu stellen.
-1
 
+Nachsteuern, Bussen und Kosten, welche durch die Gemeinden bezogen werden, sind innert 15 Arbeitstagen nach Versand der sie festsetzenden Verfügungen oder Entscheide in Rechnung zu stellen.
 § 16
 
 4. Fälligkeiten und Zahlungsfristen
 a) Periodische Steuern
+
+1
 
 Die periodischen Steuern werden per 30. November des Kalenderjahres fällig,
 in dem die Steuerperiode endet. Die Steuern sind innert 30 Tagen nach Fälligkeit zu zahlen.
@@ -224,8 +225,6 @@ erste Rate ist per 31. Oktober, die zweite per 31. Dezember und die letzte per
 28. Februar zu zahlen.
 3
 Werden Raten nicht fristgerecht bezahlt, bestimmen sich Fälligkeit und Zahlungsfrist für die ganze in Rechnung gestellte Steuerforderung nach Abs. 1.
-1
-
 § 17
 
 b) Nichtperiodische Steuern
@@ -235,12 +234,12 @@ Nichtperiodische Steuern werden mit Auszahlung bzw. Gutschrift der steuerbaren L
 
 c) Nachsteuern, Bussen und Kosten
 
+1
+
 Nachsteuern werden per 31. Dezember des Kalenderjahres fällig, in dem die
 Steuerperiode endet. Bussen und Kosten werden mit ihrer erstmaligen Festsetzung fällig.
 2
 Die Forderungen sind innert 60 Tagen seit Rechnungsstellung zu zahlen.
-1
-
 § 19
 
 d) Spezialfälle
@@ -255,18 +254,21 @@ c) im Zeitpunkt, in dem die ausländische steuerpflichtige Person ihren Geschäf
 ihre durch inländische Grundstücke gesicherten Forderungen aufgibt;
 d) bei der Konkurseröffnung über die steuerpflichtige Person;
 e) beim Tode der steuerpflichtigen Person.
-4
-
-172.212
 § 20
 
 5. Zahlungsaufschub
 
 Durch das Einsprache- und Beschwerdeverfahren wird der Bezug der Nachsteuern, Bussen und Kosten aufgeschoben. Im Übrigen sind Forderungen auch
 vor ihrer rechtskräftigen Festsetzung zu entrichten.
-§ 21 6
+
+4
+
+172.212
+§ 21 7
 
 6. Skontoabzug
+
+1
 
 Steuerpflichtige haben Anspruch auf 2 Prozent Skontoabzug, wenn sie den für
 das laufende Kalenderjahr in Rechnung gestellten Steuerbetrag bis zum 1. Juli
@@ -274,12 +276,12 @@ vollständig bezahlen. Für nichtperiodische Steuern wird derselbe Skontoabzug
 bei vollständiger Bezahlung innert 30 Tagen seit erster Rechnungsstellung gewährt.
 2
 Kein Skontoabzug wird gewährt bei Rechnungen für Steuernachträge aus früheren Jahren sowie für Nachsteuern, Bussen und Kosten.
-1
-
 § 22
 
 7. Zinsen
 a) Vergütungszinsen
+
+1
 
 Steuerbeträge, die auf Grund einer Rechnung zu viel bezahlt wurden, sind von
 Amtes wegen zu Gunsten der Steuerpflichtigen zu verzinsen.
@@ -290,11 +292,11 @@ bleibt die Verzinsung in Fällen nach § 19.
 3
 Der Vergütungszinssatz wird jährlich durch den Regierungsrat festgesetzt und
 im Amtsblatt publiziert.
-1
-
 § 23
 
 b) Verzugszinsen
+
+1
 
 Auf in Rechnung gestellten Steuern, Bussen und Kosten, die nicht bis zum
 Ende der ordentlichen Zahlungsfristen bezahlt werden, wird vom folgenden Tag
@@ -310,34 +312,33 @@ Amtsblatt publiziert.
 5
 Bei der Vereinbarung von Zahlungserleichterungen kann auf die Einforderung
 von Verzugszinsen verzichtet werden.
-1
-
 § 24
 
 8. Geringfügigkeit
 
-Steuern und Steuernachforderungen werden nicht eingefordert, wenn sie gesamthaft 30 Franken nicht übersteigen. Das Finanzdepartement kann Ausnahmen vorsehen.
 1
 
-SRSZ 1.2.2010
-
-5
-
-172.212
+Steuern und Steuernachforderungen werden nicht eingefordert, wenn sie gesamthaft 30 Franken nicht übersteigen. Das Finanzdepartement kann Ausnahmen vorsehen.
+2
 Nachsteuern, Bussen und Kosten werden immer erhoben.
+3
 Steuerguthaben auf Grund einer Schlussrechnung einschliesslich der Vergütungszinsen von nicht mehr als 30 Franken werden ohne anders lautende Mitteilung der Steuerpflichtigen gutgeschrieben. Zinsen werden noch für 10 Tage
 nach Ausstellung der Schlussrechnung vergütet.
 4
 Vorbehalten bleiben Verrechnungen mit anderen Forderungen.
-2
-3
 
+SRSZ 1.2.2014
+
+5
+
+172.212
 § 25
 
 9. Steuerrückerstattung und Verrechnung
 a) Allgemeines
 
 1
+
 Mit der Schlussrechnung sind Steuerguthaben und Steuerforderungen aller
 steuerberechtigten Gemeinwesen im Kanton zu verrechnen. Soweit keine Verrechnung möglich ist, erfolgt vorbehältlich § 24 Abs. 3 eine Rückerstattung.
 Weitere Verrechnungen mit anderen Forderungen bleiben vorbehalten.
@@ -347,34 +348,34 @@ Schlussrechnung.
 3
 Die Pflichtigen haben die Bezugsorgane unverzüglich über Veränderungen in
 den tatsächlichen Verhältnissen (Getrenntleben, Auszahlungskonto usw.) zu informieren. Im Unterlassungsfall tragen sie die Rechtsnachteile.
-
 § 26
 
 b) Bei geschiedenen oder getrennt lebenden Eheleuten
+
+1
 
 Die Bezugsorgane können auf Grund einer von beiden Eheleuten unterzeichneten Vereinbarung von der hälftigen Rückerstattung nach § 193 Abs. 1 StG abweichen.
 2
 Steuerguthaben sind in erster Linie zu verrechnen mit provisorischen Rechnungen oder Schlussrechnungen zuhanden beider Eheleute, der Rest je zur Hälfte
 mit provisorischen Rechnungen oder Schlussrechnungen zuhanden jedes Eheteils.
-1
-
 § 27
 
 10. Zahlungserleichterungen
 
 1
+
 Zahlungserleichterungen nach § 189 StG sind zwischen den Bezugsorganen
 und den Schuldnern schriftlich zu vereinbaren. Mit den Zahlungserleichterungen
 sind auch die Voraussetzungen des Wegfalls zu regeln.
 2
 Ratenzahlungen sind in der Regel nicht über einen Zeitraum von mehr als
 einem Jahr vorzusehen.
-
-§ 27a 7
+§ 27a 8
 
 11. Gerichtlicher Nachlassvertrag
 
 1
+
 Über ein Begehren um Durchführung eines gerichtlichen Nachlassvertrages
 entscheidet das Gericht.
 2
@@ -382,11 +383,8 @@ Die Bezugsorgane entscheiden, ob sie einem Nachlassvertrag im Sinne von
 Art. 305 SchKG zustimmen wollen.
 3
 Genehmigt das Gericht den Nachlassvertrag, gelten die Steuern, soweit Nachlass gewährt wurde, als erlassen.
-
-6
-
-172.212
-§ 27b 8
+§ 27b 9
+1
 
 12. Aussergerichtlicher Nachlassvertrag und einvernehmliche
 private Schuldenbereinigung
@@ -400,6 +398,9 @@ a) die Mehrheit der übrigen gleichrangigen Gläubiger ebenfalls zustimmt,
 b) die von diesen Gläubigern vertretenen Forderungen mindestens die Hälfte
 der gesamten Forderungen der dritten Klasse (Art. 219 SchKG) ausmachen,
 und
+6
+
+172.212
 c) allen Gläubigern der dritten Klasse grundsätzlich eine prozentual gleich hohe
 Zahlung (Dividende) angeboten wird.
 3
@@ -408,22 +409,23 @@ Voraussetzungen wie beim aussergerichtlichen Nachlassvertrag zugestimmt
 werden.
 4
 Der nicht gedeckte Teil des Steuerbetrags gilt als erlassen.
-1
-
-§ 27c 9
+§ 27c 10
 
 13. Rückkauf von Verlustscheinen
+
+1
 
 Für den Rückkauf von Verlustscheinen ist die Bezugsbehörde zuständig. Die
 Erlassgrundsätze finden keine Anwendung.
 2
 Der nicht gedeckte Teil des Steuerbetrags gilt als erlassen.
-1
 
 III. Vollstreckungsverfahren und Steuersicherung
 § 28
 
 1. Mahnverfahren
+
+1
 
 Werden Steuern, Nachsteuern, Bussen und Kosten nicht fristgerecht bezahlt,
 sind die säumigen Personen innert 20 Tagen unter Ansetzung einer Frist von
@@ -432,12 +434,12 @@ sind die säumigen Personen innert 20 Tagen unter Ansetzung einer Frist von
 Wird der Mahnung keine Folge geleistet, erfolgt unverzüglich unter Betreibungsandrohung eine zweite Aufforderung mit gleicher Fristansetzung.
 3
 Vorbehalten bleibt § 29 Abs. 3.
-1
-
 § 29
 
 2. Betreibungsverfahren
 a) Im Allgemeinen
+
+1
 
 Für Forderungen, denen eine rechtskräftige Verfügung oder ein rechtskräftiger
 Entscheid zu Grunde liegt und für die die Zahlungsfristen abgelaufen sind, ist
@@ -448,17 +450,9 @@ Im Betreibungsfall wird eine Inkassogebühr von 50 bis 300 Franken erhoben.
 Der Betreibung geht in der Regel ein Mahnverfahren voraus. Darauf kann insbesondere verzichtet werden bei Dringlichkeit oder wenn die Zahlungspflichtigen in
 der Schweiz keinen Wohnsitz haben oder ihnen gehörende Vermögenswerte mit
 Arrest belegt sind.
-1
-
-SRSZ 1.2.2010
-
-7
-
-172.212
+4
 Im Rechtsöffnungsverfahren ist an Stelle der Inkassogebühr eine mindestens
 gleich hohe ausserrechtliche Parteientschädigung zu beantragen.
-4
-
 § 30
 
 b) Bei nicht rechtskräftiger Zahlungsverpflichtung
@@ -469,16 +463,24 @@ Zahlungsverpflichtung beschritten werden. Wird Rechtsvorschlag erhoben, können 
 
 c) Verzicht auf Betreibung
 
-Von der Betreibung kann abgesehen oder auf die Weiterführung einer Betreibung kann verzichtet werden, wenn sie nach den wirtschaftlichen Verhältnissen
-des Schuldners oder aus rechtlichen Gründen offensichtlich ergebnislos verlaufen würde.
-2
-Unter den gleichen Voraussetzungen kann auf die Einleitung oder Weiterführung einer Betreibung gegen solidarisch haftende oder mithaftende Personen
-verzichtet werden.
 1
 
+Von der Betreibung kann abgesehen oder auf die Weiterführung einer Betreibung kann verzichtet werden, wenn sie nach den wirtschaftlichen Verhältnissen
+des Schuldners oder aus rechtlichen Gründen offensichtlich ergebnislos verlaufen würde.
+SRSZ 1.2.2014
+
+7
+
+172.212
+2
+
+Unter den gleichen Voraussetzungen kann auf die Einleitung oder Weiterführung einer Betreibung gegen solidarisch haftende oder mithaftende Personen
+verzichtet werden.
 § 32
 
 d) Ungedeckt gebliebene Forderungen
+
+1
 
 Verlustscheinforderungen sind nicht abtretbar. Sie sind periodisch auf ihre Einbringlichkeit zu überprüfen.
 2
@@ -486,12 +488,12 @@ Verlustscheine und dazu gehörende Betreibungsakten sind separat aufzubewahren. 
 3
 Forderungen, für die ein Verlustschein ausgestellt oder für die eine Betreibung
 nicht eingeleitet oder weitergeführt wurde, sind als uneinbringlich abzuschreiben. Sie gelten nicht als erlassen.
-1
-
 § 33
 
 3. Sicherstellung
 a) Sicherstellungsverfügung
+
+1
 
 Sind die Voraussetzungen einer Steuersicherung nach § 195 StG erfüllt,
 können die Bezugsorgane auch vor der rechtskräftigen Feststellung des Steuerbetrages unter Angabe des Grundes jederzeit die unverzügliche Sicherstellung
@@ -500,8 +502,6 @@ des voraussichtlich geschuldeten Steuerbetrages anordnen.
 Verpflichtet zur Sicherstellung nach § 198 StG ist die das Grundstück veräussernde Person, wenn die Vermittlung in ihrem Auftrag erfolgte, ansonsten die
 erwerbende Person. Die Sicherstellung kann jederzeit und unverzüglich verlangt
 werden.
-1
-
 § 34
 
 b) Vollstreckung
@@ -509,12 +509,11 @@ b) Vollstreckung
 Leistet die zur Sicherstellung verpflichtete Person innert der angesetzten Frist
 keine Sicherheit, ist Betreibung auf Sicherheitsleistung einzuleiten oder Arrest
 legen zu lassen.
-8
-
-172.212
 § 35
 
 c) Nichtbeanspruchte Sicherstellungen
+
+1
 
 Liegt für die sichergestellten Steuern eine Veranlagung vor, kann ein überschüssiger Sicherstellungsbetrag mittels Verrechnung zur Deckung anderer nach
 dieser Verordnung zu beziehender Forderungen verwendet werden.
@@ -523,9 +522,8 @@ Die Verrechnungserklärung für alle Gemeinwesen des Kantons erfolgt diesfalls
 durch die die Sicherstellung anordnenden Bezugsorgane in Schriftform.
 3
 Nichtbeanspruchte und nicht zur Verrechnung gebrachte Guthaben aus Sicherstellung sind mit einer Zinsabrechnung zurückzuzahlen.
-1
-
 § 36
+1
 
 4. Arrest
 
@@ -536,11 +534,14 @@ SchKG.
 Die Bezugsorgane stellen dem für den Vollzug des Arrestes zuständigen Betreibungsamt ein Doppel der Sicherstellungsverfügung zu mit der Aufforderung, die
 bezeichneten Vermögenswerte der zur Sicherstellung verpflichteten Person bis
 zur vollen Deckung des sicherzustellenden Betrages mit Arrest zu belegen.
+8
+
+172.212
 3
+
 Der Arrest ist innert 10 Tagen nach Zustellung der Arresturkunde durch Einleitung der Betreibung zu prosequieren. Liegt bereits eine rechtskräftige Veranlagungs-, Haftungs- oder Sicherstellungsverfügung vor, ist die Betreibung gegen
 die steuerpflichtige Person gleichzeitig mit der Aufforderung zur Arrestlegung
 einzuleiten.
-1
 
 IV. Abrechnungsverfahren unter Gemeinwesen
 § 37
@@ -551,11 +552,12 @@ a) Mitteilungen
 Die Bezugsorgane teilen bis 1. Juli jeden Jahres den Gemeinwesen, für welche
 der Steuerbezug besorgt wird, die Gesamtsumme der in Rechnung gestellten
 Steuern auf Formularen des Finanzdepartements mit.
-§ 38 10
+§ 38 11
 
 b) Ablieferung und Abrechnung
 
 1
+
 Die Bezugsorgane stellen monatlich spätestens bis am 25. des Folgemonats
 den Gemeinwesen, für welche der Steuereinzug besorgt wird, auf dem Formular
 des Finanzdepartements oder einem EDV-Ausdruck, welcher die gleichen Informationen enthält, die Steuerabrechnung zu.
@@ -563,12 +565,7 @@ des Finanzdepartements oder einem EDV-Ausdruck, welcher die gleichen Information
 Die Abrechnung enthält den Ausweis über den ganzen Bezug, den Zuwachs,
 den Abgang und die Rückstände. Die berechtigten Skonti werden in Abzug
 gebracht. Die Verzugs- und Vergütungszinsen werden anteilmässig auf die Gemeinwesen verteilt.
-
-SRSZ 1.2.2010
-
-9
-
-172.212
+3
 Die eingegangenen Steuern sind monatlich anteilmässig bis spätestens am
 letzten Tag des Folgemonats an die berechtigten Gemeinwesen abzuliefern.
 4
@@ -576,8 +573,6 @@ Beträgt das Jahressteueraufkommen gesamthaft weniger als Fr. 100 000.--,
 kann das Finanzdepartement abweichende Regelungen anordnen.
 5
 Für verspätete Ablieferungen ist ein Verzugszins geschuldet. Es gilt der Zinssatz für verspätet bezahlte Steuerrechnungen (§ 23 Abs. 4).
-3
-
 § 39
 
 2. Nichtperiodische Steuern, Nachsteuern, Bussen und Kosten
@@ -586,6 +581,8 @@ Das Finanzdepartement regelt das Abrechnungsverfahren über die nichtperiodische
 § 40
 
 3. Kosten und Vergütungen im Bezugsverfahren
+
+1
 
 Die Kosten des Bezugsverfahrens gehen zu Lasten des Gemeinwesens, das den
 Bezug besorgt. Das Finanzdepartement regelt die Ausnahmen.
@@ -596,13 +593,18 @@ Bezugsverfahren fallen dem Gemeinwesen zu, das den Bezug besorgt.
 Die Gemeinden haben gegenüber den Bezirken und Kirchgemeinden, deren Bezug sie besorgen, Anspruch auf eine jährliche Pauschalvergütung für jede steuerpflichtige Person bzw. Familie. Der Vergütungsanspruch bei Familien mit unterschiedlicher Konfessionszugehörigkeit besteht gegenüber jeder Kirchgemeinde.
 4
 Der Regierungsrat setzt die Pauschalvergütungen für die verschiedenen Gemeinwesen fest.
-1
 
+SRSZ 1.2.2014
+
+9
+
+172.212
 § 41
 
 4. Kontrollrecht
 
 1
+
 Die Gemeinwesen sind befugt, in die Abrechnung der Bezugsorgane derjenigen
 Gemeinwesen Einsicht zu nehmen, welche für sie den Bezug besorgen.
 2
@@ -613,8 +615,10 @@ V. Schlussbestimmungen
 
 1. Inkrafttreten und Aufhebung bisherigen Rechts
 
-Diese Verordnung tritt am 1. Januar 2001 in Kraft.11 Alle ihr widersprechenden
-Verordnungen12 und Weisungen werden damit aufgehoben.
+1
+
+Diese Verordnung tritt am 1. Januar 2001 in Kraft.12 Alle ihr widersprechenden
+Verordnungen13 und Weisungen werden damit aufgehoben.
 2
 Der Steuerfuss bei juristischen Personen für die im Kalenderjahr 2001 endende Steuerperiode wird noch nach bisherigem Recht festgelegt.
 3
@@ -626,11 +630,6 @@ der für die Zeit bis 31. Dezember 2000 auf Grund des Steuergesetzes vom
 4
 Sicherstellung und Arrest erfolgen ab dem 1. Januar 2001 ausschliesslich
 nach neuem Recht.
-1
-
-10
-
-172.212
 § 43
 
 2. Veröffentlichung
@@ -639,9 +638,9 @@ Diese Verordnung wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die
 Gesetzsammlung aufgenommen.
 
 1
+
 GS 20-12 mit Änderungen vom 3. November 2004 (GS 20-602), vom 21. November 2006 (GS
-21-96) und vom 22. Dezember 2009 (GS 22-87).
-2
+21-96), vom 22. Dezember 2009 (GS 22-87) und vom 10. Dezember 2013 (GS 23-96c).
 SRSZ 172.200.
 3
 Fassung vom 21. November 2006; Abs. 2 neu.
@@ -650,23 +649,24 @@ SR 211.231.
 5
 Abs. 3 in der Fassung vom 21. November 2006.
 6
-Abs. 1 in der Fassung vom 3. November 2004.
+Abs. 2 in der Fassung vom 10. Dezember 2013.
 7
-Neu eingefügt am 21. November 2006.
+Abs. 1 in der Fassung vom 3. November 2004.
 8
 Neu eingefügt am 21. November 2006.
 9
 Neu eingefügt am 21. November 2006.
 10
-Abs. 1 und 2 in der Fassung vom und Abs. 3 bis 5 neu eingefügt am 22. Dezember 2009.
+Neu eingefügt am 21. November 2006.
 11
-Inkrafttreten der Änderungen vom 3. November 2004 am 1. Januar 2005 (Abl 2004 1883),
-vom 21. November 2006 am 1. Januar 2007 (Abl 2006 2049) und vom 22. Dezember 2009 am
-1. Januar 2010 (Abl 2009 2934).
+Abs. 1 und 2 in der Fassung vom und Abs. 3 bis 5 neu eingefügt am 22. Dezember 2009.
 12
+Änderungen vom 3. November 2004 am 1. Januar 2005 (Abl 2004 1883), vom 21. November
+2006 am 1. Januar 2007 (Abl 2006 2049), vom 22. Dezember 2009 am 1. Januar 2010 (Abl
+2009 2934) und vom 10. Dezember 2013 am 1. Januar 2014 (Abl 2013 2981) in Kraft getreten.
+13
 Verordnung über den Einzug der Steuern, vom 21. Oktober 1968 (GS 15-541) und Verordnung
 über den Bezug der Steuern bei juristischen Personen, vom 7. Februar 1995 (GS 19-27).
+2
 
-SRSZ 1.2.2010
-
-11
+10
