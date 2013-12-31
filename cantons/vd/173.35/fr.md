@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "173.35"
 title: "LOI sur la haute surveillance du Tribunal cantonal"
 lang: "fr"
-version: "2011-06-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/0377da2d-3c32-484c-8678-c2a909c79d25/html"
+version: "2014-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/6b6ac66a-6771-4eef-b5ee-7781198f388f/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24264"
 format: "portal-html"
 ---
@@ -54,6 +54,8 @@ décrète
 <sup>2</sup> Elle peut entendre des membres du Tribunal cantonal ou, après en avoir informé ce dernier, elle peut entendre des magistrats ou collaborateurs de l'Ordre judiciaire et procéder à des visites d'offices rattachés à l'Ordre judiciaire.
 
 <sup>3</sup> Après en avoir informé le Bureau du Grand Conseil et le Tribunal cantonal, elle peut en outre confier une mission à une commission thématique ou exceptionnellement mandater des experts, l'accord du Bureau étant requis dans ce dernier cas.
+
+<sup>4</sup> Elle peut enfin mandater le Contrôle cantonal des finances, respectivement proposer au Grand Conseil de mandater la Cour des comptes, conformément aux lois régissant ces autorités. Le Contrôle cantonal des finances et la Cour des comptes transmettent leurs rapports de contrôle à la commission si ce rapport concerne le Tribunal cantonal ou les tribunaux et autres offices qui lui sont rattachés.
 
 ###### Art. 5 b) Accès aux jugements et aux dossiers
 
