@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "451.1"
 title: "Gesetz über den Natur- und Heimatschutz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/94621/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/94623/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18760"
 format: "pdf"
 ---
@@ -379,11 +379,18 @@ Freisetzungsverordnung beauftragt werden.
 Die Bekämpfung invasiver Organismen wird in enger Zusammenarbeit und
 im Einverständnis mit den betreffenden Gemeinden organisiert und
 umgesetzt.
+3
+Die zuständigen Behörden oder ein von ihr beauftragter Dritter sind nach
+öffentlicher Information befugt, sich Zugang zu Privatgrund zu verschaffen,
+wenn dies der Erfüllung ihrer Aufgaben bei der Bekämpfung invasiver
+Organismen dient.5
 Art. 18
 Vernetzung und ökologischer Ausgleich
 Der Kanton und die Gemeinden sorgen im Rahmen der Raumplanung und
 ihrer Projekte für die Erhaltung der Vielfalt und Mobilität der Arten.
-Art. 19
+
+451.1
+-7Art. 19
 Naturdenkmäler
 1
 Als Naturdenkmäler gelten geologische Formationen sowie erdgeschichtliche
@@ -391,11 +398,7 @@ oder landschaftsästhetisch schutzwürdige Naturobjekte.
 2
 Sie sind gemäss ihrer Bedeutung durch Schutzbeschlüsse oder im
 Nutzungsplan zu schützen.
-
-451.1
--7Art. 20
-
-4
+Art. 20 4
 
 Archäologisches Erbe
 
@@ -430,18 +433,16 @@ Pärke
 1
 
 Die Parkkategorien werden durch die Gesetzgebung des Bundes definiert.
+2
 Der Grosse Rat beschliesst die Schaffung von Pärken und regelt die
 Beteiligung des Kantons an deren Aufbau und Betrieb.
 3
 Die Beteiligung des Kantons beträgt 60 Prozent der anerkannten Kosten
 (einschliesslich Bundessubventionen).
-2
-
 Art. 21bis 4
+1
 
 Monitoring
-
-1
 
 Der Kanton führt periodisch Bestandesaufnahmen über die geschützten,
 seltenen und gefährdeten sowie über die invasiven Pflanzen- und Tierarten
@@ -457,9 +458,11 @@ Die Ergebnisse des Monitorings sind für interessierte Instanzen und Personen
 zugänglich, ausgenommen die Ortsangaben zu äusserst seltenen Arten, deren
 Schutz ein gewisses Mass an Vertraulichkeit bedingt.
 
+451.1
+-8-
+
 5. Abschnitt:
 Art. 22
-1
 
 4
 
@@ -467,18 +470,17 @@ Finanzierung
 
 Ausbildung, Forschung und Studien
 
+1
+
 Der Kanton sorgt für die Fachausbildung des Personals, dessen Aufgaben für
 den Natur- und Heimatschutz wichtig sind.
-
-451.1
--8Er kann sich an der Erstellung und am Betrieb entsprechender
+2
+Er kann sich an der Erstellung und am Betrieb entsprechender
 Ausbildungsstätten beteiligen.
 3
 Aufgehoben
 4
 Aufgehoben
-2
-
 Art. 23 1,2,4
 
 Entschädigung der Eigentumsbeschränkung
@@ -527,16 +529,17 @@ c) für die Aufsicht und Kontrolle in Schutzgebieten;
 d) für die Erarbeitung von Studien und Schutzplänen;
 e) für die Erforschung und Dokumentierung der gemäss dem vorliegenden
 Gesetz geschützten oder schutzwürdigen Objekte;
-f) andere, den Zielen des vorliegenden Gesetzes entsprechende Massnahmen.
+
+451.1
+-9f) andere, den Zielen des vorliegenden Gesetzes entsprechende Massnahmen.
 1bis
 Der Kanton kann die Gemeinde und Dritte unter Berücksichtigung der
 besonderen Interessen des Objekts zu einer finanziellen Beteiligung von bis zu
 40 Prozent der anerkannten Kosten verpflichten.
 2
 Aufgehoben
-
-451.1
--9Aufgehoben
+3
+Aufgehoben
 3bis
 Die Gemeinden tragen die Kosten für Objekte von kommunaler Bedeutung.
 3ter
@@ -552,8 +555,6 @@ kann als Pauschalsubvention ausgesprochen werden.
 Die Subventionen können mit der Pflicht zur Anmerkung im Grundbuch zu
 Schutz- und Unterhaltspflichten oder mit einer anderen gleichwertigen
 Garantie verbunden werden.
-3
-
 Art. 25 4
 
 Ökologische Leistungen
@@ -592,15 +593,16 @@ Einstellung und Rückerstattung
 Subventionszahlungen können ganz oder teilweise eingestellt oder
 zurückgefordert werden, wenn sie nicht dem Zweck entsprechend verwendet
 oder Auflagen und Bedingungen nicht eingehalten werden, oder wenn die
-Schutzwürdigkeit des Objektes dahingefallen ist.
+
+451.1
+- 10 Schutzwürdigkeit des Objektes dahingefallen ist.
 Art. 28
 Fonds
 1
 Der Kanton schafft einen Fonds für Natur- und Landschaftsschutz und einen
 solchen für Heimatschutz.
-
-451.1
-- 10 Darin
+2
+Darin
 einzulegen
 sind
 namentlich
@@ -610,7 +612,6 @@ Rückerstattungen von Subventionen sowie Beiträge Dritter.
 3
 Die Fondsmittel und deren Zinsen zu den gängigen Ansätzen sind
 zweckgebunden.
-2
 
 6. Abschnitt:
 
@@ -658,34 +659,34 @@ zur Stellungnahme unterbreiten und soweit es die Schutzziele erfordern,
 ablehnen oder nur mit Bedingungen oder Auflagen erteilen. Diese können
 im Grundbuch angemerkt werden;
 c) Garantien verlangen für die Finanzierung der auferlegten Pflichten.
-2
-Der Staatsrat bezeichnet die besonderen Pflichten der kantonalen
-Dienststellen.
 
 451.1
-- 11 Art. 31bis
+- 11 Der Staatsrat bezeichnet die besonderen Pflichten der kantonalen
+Dienststellen.
+2
 
-4
+Art. 31bis 4
 
 Koordination
 
 1
 
 Wenn ein Projekt mehrere Bewilligungen von unterschiedlichen Behörden
-erfordert, werden die einzelnen Entscheide eingeholt und zu einem
-Gesamtentscheid zusammengefasst, welcher von der für das massgebliche
-Verfahren zuständigen Behörde gefällt wird und gegen welchen es nur einen
-Rechtsmittelweg gibt.
+erfordert, werden die einzelnen Entscheide zu einem Gesamtentscheid
+zusammengefasst, der von der für das massgebliche Verfahren zuständigen
+Behörde gefällt wird und gegen den es nur einen Rechtsmittelweg gibt.5
 2
 Falls bei Widersprüchen keine Einigung erzielt werden kann, fällt die für das
 massgebliche Verfahren zuständige Behörde einen Entscheid.
 3
-Die Entscheide werden separat, jedoch gleichzeitig eröffnet, wenn eine
-Konzentration der Kompetenzen nicht realisierbar ist, namentlich wenn das
-massgebliche Verfahren auf Gemeindeebene entschieden wird.
+Die Entscheide werden separat, jedoch gleichzeitig eröffnet, wenn diese
+Kompetenzattraktion nicht realisierbar ist, namentlich wenn das massgebliche
+Verfahren auf Gemeindeebene entschieden wird.5
 
 7. Abschnitt:
-Art. 32 4
+Art. 32
+
+4
 
 Verwaltungszwang und Rechtsschutz
 
@@ -728,21 +729,17 @@ anzuordnen, in denen die Arbeiten nicht einer Baubewilligung unterstellt sind.
 Bei Nichtbefolgung einer Anordnung zur Wiederherstellung des
 rechtmässigen Zustands veranlasst oder ergreift die zuständige Behörde nach
 Ablauf der gesetzten Frist die erforderlichen Massnahmen zulasten des
-Pflichtigen. Der Pflichtige kann zudem zur Leistung einer angemessenen
-Entschädigung verpflichtet werden, wenn der Schaden nicht wieder gut
-gemacht werden kann.
+Pflichtigen. Die Behörde kann von diesem verlangen, dass er für absehbare
+Kosten eine Vorauszahlung leistet. Der Pflichtige kann zudem zur Leistung
+einer angemessenen Entschädigung verpflichtet werden, wenn der Schaden
+nicht wieder gut gemacht werden kann.5
 4
 Wenn eine Behörde ihren Pflichten nicht nachkommt, veranlasst oder ergreift
 das Departement die erforderlichen Massnahmen zulasten der säumigen
-Behörde.
 
 451.1
-- 12 Art. 34
-
-3,4
-
-Strafverfolgung
-
+- 12 Behörde.
+Art. 34 3,4 Strafverfolgung
 1
 
 Mit Busse bis 20’000 Franken wird bestraft, wer absichtlich oder fahrlässig:
@@ -782,23 +779,36 @@ kantonalen Baugesetzgebung.
 6
 Widerrechtliche Gewinne sind gemäss Artikel 59 des Schweizerischen
 Strafgesetzbuches einzuziehen.
-Art. 35 4
+Art. 34bis 5
 
-Verfahren
+Polizei
 
 1
 
-Das VVRG ist anwendbar, sofern das Verfahren nicht durch Bestimmungen
-des Bundesrechts oder des massgeblichen Verfahrens geregelt wird.
+Die Kantons- und die Gemeindepolizei sind den Behörden, die mit der
+Anwendung des vorliegenden Gesetzes beauftragt sind, behilflich, wenn diese
+es verlangen.
 2
+Insbesondere gehen sie von sich aus oder im Auftrag der Behörden
+Verstössen nach.
+Art. 35 4
+1
+
+Verfahren
+
+Das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege
+(VVRG) ist anwendbar, sofern das Verfahren nicht durch die Bestimmungen
+des Bundesrechts oder des massgeblichen Verfahrens geregelt wird.5
+
+451.1
+- 13 2
+
 Aufgehoben
+
 Art. 36 4
 Aufgehoben
 Art. 37 4
 Aufgehoben
-
-451.1
-- 13 -
 
 8. Abschnitt:
 
@@ -848,11 +858,11 @@ Das vorliegende Gesetz wird dem fakultativen Referendum unterstellt.
 Der Staatsrat bestimmt den Zeitpunkt des Inkrafttretens.
 So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 13.
 November 1998.
-Der Präsident des Grossen Rates: François Gay
-Die Schriftführer: Hans-Peter Constantin, Grégoire Dayer
 
 451.1
-- 14 Titel und Änderungen
+- 14 Der Präsident des Grossen Rates: François Gay
+Die Schriftführer: Hans-Peter Constantin, Grégoire Dayer
+Titel und Änderungen
 1
 
 Fassung gemäss Art. 72 Ziff. 1 des
@@ -869,19 +879,22 @@ Fassung gemäss Art. 57 Bst. e des Gesetzes
 18.11.2010
 4
 Änderung vom 14.09.2011
+5
+
+Änderung vom 16. Mai 2013 (Kantonales
+Gewässerschutzgesetz vom 16. Mai 2013, Art.
+51)
 
 Powered by TCPDF (www.tcpdf.org)
 
 Veröffentlichung
-
-Inkrafftreten
-
 GS/VS 2000, 3
 GS/VS 2008, 46 und
 482
 GS/VS 2010, 148
 und 441
 
+Inkrafftreten
 1.10.2000
 1.01.2009
 
@@ -892,7 +905,11 @@ Abl. Nr. 48/2010
 
 Abl. Nr. 38/2011
 52/2011
+Abl. Nr. 36/2013,
+Abl. Nr. 52/2013
 
 1.01.2012
 
 1.01.2011
+
+01.01.14
