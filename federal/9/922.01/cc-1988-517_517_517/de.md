@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/517_517_517"
 title: "Verordnung vom 29. Februar 1988 über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdverordnung, JSV)"
 short: "JSV"
 lang: "de"
-version: "2013-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20131015/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20131015-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ wildlebender Säugetiere und Vögel
 922.01
 
 (Jagdverordnung, JSV)
-vom 29. Februar 1988 (Stand am 1. Oktober 2013)
+vom 29. Februar 1988 (Stand am 1. Januar 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Jagdgesetz vom 20. Juni 19861 (Jagdgesetz),
@@ -155,7 +155,7 @@ Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012
 
 922.01
 
-Verordnung
+Jagdverordnung
 
 2ter Das BAFU kann Richtlinien für die Verwendung von Hilfsmitteln und Methoden
 
@@ -332,7 +332,7 @@ Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 
 922.01
 
-Verordnung
+Jagdverordnung
 
 Art. 4bis 20
 
@@ -426,24 +426,75 @@ betrieb erstattet werden.
 
 dafür sind verboten. Für den Handel mit alten, restaurierten Präparaten können die
 Kantone Ausnahmen vorsehen.
-Art. 6
+Art. 621
 
 Haltung und Pflege geschützter Tiere
 
-1 Die Bewilligung zur Haltung oder Pflege geschützter Tiere wird nur erteilt, wenn:
+1 Die Bewilligung zur Haltung oder Pflege geschützter Tiere wird nur erteilt, wenn
+
+nachgewiesen ist, dass Erwerb, Haltung oder Pflege der Tiere der Gesetzgebung über
+Tierschutz sowie über Jagd und Artenschutz genügt.
+2 Die Bewilligung zur Pflege wird ausserdem nur erteilt, wenn diese nachweislich
+
+pflegebedürftigen Tieren zukommt und durch eine sachkundige Person sowie in der
+geeigneten Einrichtung erfolgt. Die Bewilligung ist zu befristen.
+3 Das BAFU erlässt bei Bedarf und nach Anhörung des Bundesamtes für Lebensmit-
+
+telsicherheit und Veterinärwesen (BLV) Richtlinien über die Pflege von geschützten
+Tieren.
+Art. 6bis 22
+
+Falknerische Haltung von Greifvögeln
+
+1 Die Bewilligung zur falknerischen Haltung von Greifvögeln wird nur erteilt, wenn:
 
 a.
 
-dadurch das Überleben der Art in freier Wildbahn nicht gefährdet wird und
+die Vögel zur Ausübung der Beizjagd gehalten werden;
 
 b.
 
-nachgewiesen ist, dass Erwerb, Haltung oder Pflege der Tiere der Gesetzgebung über Tierschutz sowie über Jagd und Artenschutz genügt.
+eine kantonale Berechtigung zur Ausübung der Beizjagd vorliegt; und
 
-2 Die Bewilligung zur Pflege wird ausserdem nur erteilt, wenn ein Tier nachweislich
+c.
 
-pflegebedürftig ist. Sie ist zu befristen.
-3 Das BAFU erlässt Richtlinien über die Pflege von Taggreifvögeln und Eulen.
+die falknerisch gehaltenen Vögel ihrem natürlichen Bedürfnis entsprechend
+ausreichend Gelegenheit zum Freiflug haben.
+
+2 Bei der falknerischen Haltung von Greifvögeln ist die folgende Haltung zulässig:
+
+a.
+
+während der Gefiedermauser und des Brutgeschehens in Mauserkammern;
+
+b.
+
+zur Sicherstellung eines verletzungsfreien Fluges vorübergehend auf Flugdrahtanlagen;
+
+c.
+
+kurzfristig in Anbindehaltung an der Fessel im Zusammenhang mit dem
+Transport, der Ausbildung von Jungvögeln, dem Flugtraining und der
+Jagdausübung.
+
+3 Die Dauer der Anbindehaltung ist zu dokumentieren.
+4 Das BAFU erlässt nach Anhörung des BLV eine Richtlinie über die falknerische
+
+Haltung von Greifvögeln.
+
+21
+22
+
+6
+
+Fassung gemäss Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4315).
+Eingefügt durch Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4315).
+
+922.01
+
+Jagdverordnung
 
 Art. 7
 
@@ -453,11 +504,11 @@ Handel mit geschützten Tieren
 
 Ausgenommen sind Tiere, die in Gefangenschaft geboren wurden und für die eine
 Zuchtbestätigung vorliegt, oder die entsprechend gekennzeichnet sind, sowie Steinböcke, die gemäss Artikel 4 Absatz 4 gefangen wurden.
-2 Die Bestimmungen der Verordnung vom 4. September 201321 über den Verkehr
-mit Tieren und Pflanzen geschützter Arten über Ein-, Durch- und Ausfuhr bleiben
-vorbehalten.22
+2 Die Bestimmungen der Verordnung vom 4. September 201323 über den Verkehr
 
-Art. 823
+mit Tieren und Pflanzen geschützter Arten über Ein-, Durch- und Ausfuhr bleiben
+vorbehalten.24
+Art. 825
 
 Aussetzen von einheimischen Tieren
 
@@ -466,13 +517,6 @@ Aussetzen von einheimischen Tieren
 Tiere von Arten, die früher zur einheimischen Artenvielfalt zählten, die heute aber in
 der Schweiz nicht mehr vorkommen, ausgesetzt werden. Voraussetzung ist der
 Nachweis, dass:
-
-21
-22
-23
-
-6
-
 a.
 
 ein genügend grosser artspezifischer Lebensraum vorhanden ist;
@@ -485,16 +529,6 @@ c.
 
 weder Nachteile für die Erhaltung der Artenvielfalt und die genetische Eigenart noch für die Land- und Forstwirtschaft entstehen.
 
-SR 453.0
-Fassung gemäss Anhang Ziff. II 5 der V vom 4. Sept. 2013 über den Verkehr mit Tieren
-und Pflanzen geschützter Arten, in Kraft seit 1. Okt. 2013 (AS 2013 3111).
-Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012
-(AS 2012 3683).
-
-922.01
-
-Verordnung
-
 2 Das BAFU kann mit Zustimmung der Kantone bewilligen, dass Tiere geschützter
 
 Arten, die in der Schweiz bereits vorkommen und in ihrem Bestand bedroht sind,
@@ -502,7 +536,7 @@ ausgesetzt werden. Die Bewilligung wird nur erteilt, wenn die Voraussetzungen
 gemäss Absatz 1 erfüllt sind.
 3 Tiere, die ausgesetzt werden, müssen markiert und gemeldet werden (Art. 13 Abs. 4).
 
-Art. 8bis 24
+Art. 8bis 26
 
 Umgang mit nicht einheimischen Tieren
 
@@ -519,13 +553,32 @@ Wildbahn gelangen können.
 Für bestehende Haltungen und für die Einfuhr und Haltung zu Forschungszwecken
 kann ausnahmsweise eine Bewilligung erteilt werden, wenn die Gesuchstellerin oder
 der Gesuchsteller nachweist, dass die Tiere und deren Nachkommen nicht in die freie
+23
+24
+25
+26
+
+SR 453.0
+Fassung gemäss Anhang Ziff. II 5 der V vom 4. Sept. 2013 über den Verkehr mit Tieren
+und Pflanzen geschützter Arten, in Kraft seit 1. Okt. 2013 (AS 2013 3111).
+Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012
+(AS 2012 3683).
+Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012
+(AS 2012 3683).
+
+7
+
+922.01
+
+Jagd
+
 Wildbahn gelangen können. Die Bewilligung für bestehende Haltungen ist zu befristen.
 4 Zuständig sind:
 
 a.
 
-für die Bewilligung der Einfuhr: das Bundesamt für Veterinärwesen nach
-vorgängiger Zustimmung des BAFU;
+für die Bewilligung der Einfuhr: das Bundesamt für Lebensmittelsicherheit
+und Veterinärwesen27 nach vorgängiger Zustimmung des BAFU;
 
 b.
 
@@ -543,37 +596,19 @@ Selbsthilfemassnahmen gegen Tiere geschützter Arten
 
 1 Selbsthilfemassnahmen dürfen gegen Tiere folgender Arten ergriffen werden: Stare
 
-und Amseln.25
+und Amseln.28
 2 Die Kantone bezeichnen die zulässigen Hilfsmittel und legen fest, wer in welchem
 
 Gebiet und in welchem Zeitraum Selbsthilfemassnahmen ergreifen darf.
-
-24
-25
-
-Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012
-(AS 2012 3683).
-Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012
-(AS 2012 3683).
-
-7
-
-922.01
-
-Jagd
-
-Art. 1026
+Art. 1029
 
 Entschädigung und Schadenverhütung
 
 1 Der Bund leistet den Kantonen an die Entschädigung von Wildschäden die folgen-
 
 den Abgeltungen:
-a.
-
-80 Prozent der Kosten von Schäden, die von Luchsen, Bären und Wölfen
-verursacht werden;
-
+a.30 80 Prozent der Kosten von Schäden die von Luchsen, Bären, Wölfen und
+Goldschakalen verursacht werden;
 b.
 
 50 Prozent der Kosten von Schäden, die von Bibern, Fischottern und Adlern
@@ -581,27 +616,43 @@ verursacht werden.
 
 2 Die Kantone ermitteln die Höhe und die Verursacher des Wildschadens.
 3 Der Bund leistet die Abgeltung nur, wenn der Kanton die Restkosten übernimmt.
-4 Der Bund kann Massnahmen fördern, die in regionalen Projekten getroffen werden,
+4 Der Bund fördert Massnahmen, um Wildschäden durch Luchse, Bären, Wölfe und
 
-um Wildschäden durch Luchse, Bären oder Wölfe zu verhüten.
+Goldschakale zu verhüten.31
+27
+
+28
+29
+30
+31
+
+8
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2014 angepasst.
+Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012
+(AS 2012 3683).
+Fassung gemäss Ziff. I der V vom 28. März 2001, in Kraft seit 15. April 2001
+(AS 2001 1005).
+Fassung gemäss Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4315).
+Fassung gemäss Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4315).
+
+922.01
+
+Jagdverordnung
+
 5 Das BAFU kann Massnahmen gegen Biber, Fischotter und Adler verfügen, die
 
-erheblichen Schaden anrichten.27
-6 …28
+erheblichen Schaden anrichten.32
+6 …33
 
-Art. 10bis 29
+Art. 10bis 34
 
 Konzepte für einzelne Tierarten
 
 Das BAFU erstellt Konzepte für die Tierarten nach Artikel 10 Absatz 1. Diese enthalten namentlich Grundsätze über:
-
-26
-27
-28
-29
-
-8
-
 a.
 
 den Schutz der Arten und die Überwachung von deren Beständen;
@@ -637,18 +688,83 @@ h.
 die Abstimmung von Massnahmen nach dieser Verordnung mit Massnahmen
 in anderen Umweltbereichen.
 
-Fassung gemäss Ziff. I der V vom 28. März 2001, in Kraft seit 15. April 2001
-(AS 2001 1005).
+Art. 10ter 35
+
+Verhütung von Schäden durch Grossraubtiere
+
+1 Zur Verhütung von Schäden an Nutztieren durch Grossraubtiere fördert das BAFU
+
+folgende Massnahmen:
+a.
+
+die Zucht, Ausbildung, Haltung und den Einsatz von Herdenschutzhunden;
+
+b.
+
+den Schutz von Bienenstöcken mit Elektrozäunen.
+
+2 Sind die Massnahmen nach Absatz 1 nicht ausreichend oder nicht zweckmässig, so
+
+kann das BAFU weitere Massnahmen der Kantone für den Herden- und Bienenschutz fördern.
+3 Das BAFU unterstützt und koordiniert die räumliche Planung der Massnahmen
+
+durch die Kantone. Es erlässt dazu eine Richtlinie.
+4 Die Kantone integrieren den Herden- und Bienenschutz in ihre landwirtschaftliche
+
+Beratung.
+32
+33
+34
+35
+
 Fassung gemäss Ziff. I der V vom 15. Jan. 2003, in Kraft seit 1. Febr. 2003
 (AS 2003 269).
 Aufgehoben durch Ziff. I der V vom 27. Juni 2012, mit Wirkung seit 15. Juli 2012
 (AS 2012 3683).
 Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012
 (AS 2012 3683).
+Eingefügt durch Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4315).
+
+9
 
 922.01
 
-Verordnung
+Jagd
+
+5 Das BAFU kann Organisationen von gesamtschweizerischer Bedeutung unterstüt-
+
+zen, welche die Behörden und die betroffenen Kreise über den Herden- und Bienenschutz informieren und beraten. Es kann solche Organisationen für die interkantonale
+Koordination der Massnahmen beiziehen.
+Art. 10quater 36 Herdenschutzhunde
+1 Der
+
+Einsatzzweck von Herdenschutzhunden ist die weitgehend selbstständige
+Bewachung von Nutztieren und die damit zusammenhängende Abwehr fremder
+Tiere.
+
+2 Das BAFU fördert den Herdenschutz mit Hunden, die:
+
+a.
+
+zu einer Rasse gehören, die für den Herdenschutz geeignet ist;
+
+b.
+
+für den Herdenschutz fachgerecht gezüchtet, ausgebildet, gehalten und eingesetzt werden;
+
+c.
+
+hauptsächlich für das Bewachen von Nutztieren eingesetzt werden, deren
+Haltung oder Sömmerung nach der Direktzahlungsverordnung vom 23. Oktober 201337 gefördert wird; und
+
+d.
+
+als Herdenschutzhunde nach Artikel 16 Absatz 3bis Buchstabe b der Tierseuchenverordnung vom 27. Juni 199538 gemeldet sind.
+
+3 Das BAFU erlässt nach Anhörung des BLV Richtlinien zu Eignung, Zucht, Aus-
+
+bildung, Haltung, Einsatz und Meldung von geförderten Herdenschutzhunden.
 
 4. Abschnitt: Forschung
 Art. 11
@@ -667,6 +783,22 @@ Krankheiten wildlebender Tiere.
 3 Das BAFU kann mit Zustimmung der kantonalen Jagdbehörden Organe der Jagd-
 
 aufsicht oder Jagdberechtigte zur Unterstützung von wissenschaftlichen Untersuchungen beiziehen.
+
+36
+37
+38
+
+10
+
+Eingefügt durch Ziff. I der V vom 6. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4315).
+SR 910.13
+SR 916.401
+
+922.01
+
+Jagdverordnung
+
 Art. 12
 
 Schweizerische Dokumentationsstelle für Wildforschung
@@ -699,26 +831,36 @@ Art. 14
 Die minimale Deckungssumme für die Haftpflicht von Jägern beträgt 2 Millionen
 Franken.
 
-9
-
-922.01
-
-Jagd
-
 6. Abschnitt: Vollzug
 Art. 15
 
 Vollzug des Gesetzes durch die Kantone
 
-Die Kantone erlassen die Ausführungsbestimmungen innert fünf Jahren nach Inkrafttreten des Jagdgesetzes30.
-Art. 15a31
+Die Kantone erlassen die Ausführungsbestimmungen innert fünf Jahren nach Inkrafttreten des Jagdgesetzes39.
+Art. 15a40
 
 Vollzug des Jagdgesetzes durch den Bund
 
 Wenden Bundesbehörden andere Bundesgesetze oder völkerrechtliche Vereinbarungen oder Beschlüsse an, die Gegenstände dieser Verordnung betreffen, so vollziehen
 sie dabei auch diese Verordnung. Sie hören vor ihrem Entscheid die Kantone an. Für
+
+39
+40
+
+Ausdruck gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012
+(AS 2012 3683). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+Eingefügt durch Ziff. II 19 der V vom 2. Feb. 2000 zum Bundesgesetz über die
+Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000
+(AS 2000 703).
+
+11
+
+922.01
+
+Jagd
+
 die Mitwirkung des BAFU gelten die Artikel 62a und 62b des Regierungs- und
-Verwaltungsorganisationsgesetzes vom 21. März 199732.
+Verwaltungsorganisationsgesetzes vom 21. März 199741.
 Art. 16
 
 Eidgenössische Jagdstatistik
@@ -745,83 +887,75 @@ BAFU
 1 Das BAFU hat die Aufsicht über den Vollzug des Jagdgesetzes.
 2 Es erlässt die Verfügungen nach den Artikeln 10 Absätze 1 und 3 sowie 11 Ab-
 
-satz 1.33
-
-30
-31
-
-32
-33
-
-10
-
-Ausdruck gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012
-(AS 2012 3683). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-Eingefügt durch Ziff. II 19 der V vom 2. Feb. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000
-(AS 2000 703).
-SR 172.010
-Eingefügt durch Ziff. I 28 der V vom 26. Juni 1996 über die Neuzuordnung von
-Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996
-(AS 1996 2243).
-
-922.01
-
-Verordnung
-
+satz 1.42
 3 Es gibt die minimalen Geodatenmodelle und Darstellungsmodelle für Geobasisda-
 
-ten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 200834 als Fachstelle des Bundes bezeichnet ist.35
-Art. 18bis 36
+ten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 200843 als Fachstelle des Bundes bezeichnet ist.44
+Art. 18bis 45
 
 Änderung der Listen der Anhänge 1 und 2
 
 Das Departement passt nach Anhörung der betroffenen Bundesstellen sowie der
 betroffenen Kreise die Listen der Anhänge 1 und 2 an, wenn es zu neuen Erkenntnissen über die Invasivität von Tierarten oder von deren natürlichen Ausbreitung gelangt.
 
+41
+42
+
+43
+44
+45
+
+12
+
+SR 172.010
+Eingefügt durch Ziff. I 28 der V vom 26. Juni 1996 über die Neuzuordnung von
+Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996
+(AS 1996 2243).
+SR 510.620
+Eingefügt durch Anhang 2 Ziff. 14 der V vom 21. Mai 2008 über Geoinformation, in
+Kraft seit 1. Juli 2008 (AS 2008 2809).
+Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012
+(AS 2012 3683).
+
+922.01
+
+Jagdverordnung
+
 7. Abschnitt: Schlussbestimmungen
 Art. 19
 
 Aufhebung bisherigen Rechts
 
-Die Vollziehungsverordnung vom 7. Juni 197137 zum Bundesgesetz über Jagd und
+Die Vollziehungsverordnung vom 7. Juni 197146 zum Bundesgesetz über Jagd und
 Vogelschutz wird aufgehoben.
 Art. 20
 
 Änderung bisherigen Rechts
 
-…38
-Art. 2139
+…47
+Art. 2148
 Art. 22
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. April 1988 in Kraft.
 
-34
-35
-36
-37
-38
-39
+46
+47
+48
 
-SR 510.620
-Eingefügt durch Anhang 2 Ziff. 14 der V vom 21. Mai 2008 über Geoinformation, in
-Kraft seit 1. Juli 2008 (AS 2008 2809).
-Eingefügt durch Ziff. I der V vom 27. Juni 2012, in Kraft seit 15. Juli 2012
-(AS 2012 3683).
 [AS 1971 848]
 Die Änderungen können unter AS 1988 517 konsultiert werden.
 Aufgehoben durch Ziff. I der V vom 27. Juni 2012, mit Wirkung seit 15. Juli 2012
 (AS 2012 3683).
 
-11
+13
 
 922.01
 
 Jagd
 
-Anhang 140
+Anhang 149
 (Art. 8bis Abs. 2)
 
 Nicht einheimische Tierarten, deren Einfuhr und
@@ -874,22 +1008,22 @@ Schwarzschwan
 Mönchssittich
 Halsbandsittich
 Hybriden zwischen wildlebenden Tieren und
-Haustieren, die gemäss Artikel 86 der Tierschutzverordnung vom 23. April 200841 den Wildtieren
+Haustieren, die gemäss Artikel 86 der Tierschutzverordnung vom 23. April 200850 den Wildtieren
 gleichgestellt sind.
 
-40
-41
+49
+50
 
-12
+14
 
 Eingefügt durch die V vom 27. Juni 2012, in Kraft seit 15. Juli 2012 (AS 2012 3683).
 SR 455.1
 
 922.01
 
-Verordnung
+Jagdverordnung
 
-Anhang 242
+Anhang 251
 (Art. 8bis Abs. 2)
 
 Nicht einheimische Tierarten, deren Einfuhr und
@@ -905,14 +1039,14 @@ Grauhörnchen
 Schwarzkopfruderente
 Greifvogel-Arthybriden
 
-42
+51
 
 Eingefügt durch die V vom 27. Juni 2012, in Kraft seit 15. Juli 2012 (AS 2012 3683).
 
-13
+15
 
 922.01
 
-14
+16
 
 Jagd

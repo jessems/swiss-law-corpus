@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/517_517_517"
 title: "Ordinanza del 29 febbraio 1988 sulla caccia e la protezione dei mammiferi e degli uccelli selvatici (Ordinanza sulla caccia, OCP)"
 short: "OCP"
 lang: "it"
-version: "2013-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20131015/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20131015-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e degli uccelli selvatici
 922.01
 
 (Ordinanza sulla caccia, OCP)
-del 29 febbraio 1988 (Stato 1° ottobre 2013)
+del 29 febbraio 1988 (Stato 1° gennaio 2014)
 
 Il Consiglio federale svizzero,
 vista la legge del 20 giugno 19861 sulla caccia (Legge sulla caccia);
@@ -160,7 +160,7 @@ Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 20
 
 922.01
 
-Ordinanza
+O sulla caccia
 
 Art. 3
 
@@ -238,8 +238,8 @@ poranei per la regolazione degli effettivi di specie animali protette se animali
 
 Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012
 (RU 2012 3683).
-Nuovo testo giusta il n. 17 dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata
-nell'ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
+Nuovo testo giusta il n. 17 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata
+nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
 Introdotto dal n. I dell’O del 15 dic. 1997 (RU 1998 708). Nuovo testo giusta il n. I dell’O
 del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
 
@@ -342,7 +342,7 @@ Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 20
 
 922.01
 
-Ordinanza
+O sulla caccia
 
 definire zone di tranquillità per la selvaggina e i percorsi e sentieri utilizzabili al loro
 interno.
@@ -426,27 +426,67 @@ prodotti imbalsamati restaurati.
 
 Caccia
 
-Art. 6
+Art. 621
 
 Tenuta in cattività e cura di animali protetti
 
-1 L’autorizzazione di tenere in cattività e curare animali protetti è accordata sola-
+1 L’autorizzazione
 
-mente se:
+di tenere in cattività e curare animali protetti è accordata
+solamente se è provato che l’acquisto, la tenuta in cattività o la cura degli animali
+soddisfano la legislazione sulla protezione degli animali nonché sulla caccia e la
+conservazione delle specie.
+
+2 L’autorizzazione di prodigare cure è inoltre accordata solamente se queste cure
+
+sono destinate ad animali che ne hanno un bisogno provato e se sono prodigate da
+una persona qualificata e nelle installazioni adeguate. La durata dell’autorizzazione è
+limitata.
+3 Se necessario e previa consultazione dell’Ufficio federale della sicurezza alimen-
+
+tare e di veterinaria (USAV), l’UFAM emana direttive sulla cura di animali protetti.
+Art. 6bis 22
+
+Tenuta in cattività di rapaci per falconeria
+
+1 L’autorizzazione di tenere in cattività rapaci è accordata solamente se:
+
 a.
 
-non è messa in pericolo la sopravvivenza della specie allo stato selvatico; e
+gli uccelli sono tenuti allo scopo di praticare la caccia con il falcone;
 
 b.
 
-è provato che l’acquisto, la tenuta in cattività o la cura degli animali soddisfano la legislazione sulla protezione degli animali nonché sulla caccia e la
-conservazione delle specie.
+è stata accordata un’autorizzazione cantonale per praticare la caccia con il
+falcone; e
 
-2 L’autorizzazione di prodigare cure è inoltre accordata solamente se è provato che
+c.
 
-un animale ne ha bisogno. La durata è limitata.
-3 L’UFAM emana direttive sulle cure di rapaci diurni e di strigiformi.
+gli uccelli tenuti in cattività per falconeria hanno sufficienti possibilità di
+volare liberamente conformemente ai loro bisogni naturali.
 
+2 I rapaci in cattività per falconeria possono essere tenuti:
+
+a.
+
+in una voliera per la muta durante la muta e la nidificazione;
+
+b.
+
+temporaneamente al trolley per garantire che gli uccelli non si feriscano
+durante il volo;
+
+c.
+
+legati con la pastoia, per una breve durata, in occasione del trasporto,
+dell’addestramento dei piccoli, dell’addestramento al volo e dell’esercizio
+della caccia.
+
+3 La durata dell’uso della pastoia deve essere documentata.
+4 Previa
+
+consultazione dell’USAV, l’UFAM emana una direttiva sulla tenuta in
+cattività di rapaci per falconeria.
 Art. 7
 
 Commercio di animali protetti
@@ -456,10 +496,24 @@ Commercio di animali protetti
 animali nati in cattività per i quali esiste un attestato di allevamento oppure che sono
 adeguatamente contrassegnati nonché gli stambecchi catturati giusta l’articolo 4
 capoverso 4.
-2 Sono fatte salve le disposizioni dell’ordinanza del 4 settembre 201321 sulla circolazione delle specie di fauna e di flora protette relative all’importazione, al transito e
-all’esportazione.22
 
-Art. 823
+21
+22
+
+6
+
+Nuovo testo giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4315).
+Introdotto dal n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4315).
+
+922.01
+
+O sulla caccia
+
+2 Sono fatte salve le disposizioni dell’ordinanza del 4 settembre 201323 sulla circolazione delle specie di fauna e di flora protette relative all’importazione, al transito e
+all’esportazione.24
+
+Art. 825
 
 Messa in libertà di animali indigeni
 
@@ -487,23 +541,7 @@ animali di specie protette già esistenti in Svizzera ma minacciate d’estinzio
 L’autorizzazione è rilasciata solo se sono adempiute le condizioni di cui al capoverso 1.
 3 Gli animali messi in libertà devono essere marcati e annunciati (art. 13 cpv. 4).
 
-21
-22
-23
-
-6
-
-RS 453.0
-Nuovo testo giusta il n. II 5 dell’all. all’O del 4 sett. 2013 sulla circolazione delle specie di
-fauna e di flora protette, in vigore dal 1° ott. 2013 (RU 2013 3111).
-Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012
-(RU 2012 3683).
-
-922.01
-
-Ordinanza
-
-Art. 8bis 24
+Art. 8bis 26
 
 Gestione di animali non indigeni
 
@@ -523,10 +561,30 @@ dimostra che gli animali e i loro discendenti non possono ritornare allo stato s
 
 a.
 
-per l’autorizzazione di importazione: l’Ufficio federale di veterinaria, previa
-approvazione dell’UFAM;
+23
+24
+25
+26
+27
 
+per l’autorizzazione di importazione: l’Ufficio federale della sicurezza alimentare e di veterinaria27, previa approvazione dell’UFAM;
+
+RS 453.0
+Nuovo testo giusta il n. II 5 dell’all. all’O del 4 sett. 2013 sulla circolazione delle specie di
+fauna e di flora protette, in vigore dal 1° ott. 2013 (RU 2013 3111).
+Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012
+(RU 2012 3683).
+Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
+dal 1° gen. 2014.
+
+7
+
+922.01
 b.
+
+Caccia
 
 per l’autorizzazione di detenzione: le autorità cantonali.
 
@@ -543,54 +601,60 @@ Misure di autodifesa contro gli animali di specie protette
 
 1 Possono essere prese misure di autodifesa contro gli animali delle seguenti specie:
 
-stornelli e merli.25
+stornelli e merli.28
 2 I Cantoni designano i mezzi autorizzati e determinano chi può prendere misure di
 
 autodifesa, in quale regione e in quale momento.
-Art. 1026
+Art. 1029
 
 Risarcimento e prevenzione dei danni
 
 1 La Confederazione paga ai Cantoni le seguenti indennità per il risarcimento di
 
 danni causati dalla selvaggina:
-
-24
-25
-26
-
-a.
-
-l’80 per cento dei costi dovuti a danni causati da linci, orsi e lupi;
-
+a.30 l’80 per cento dei costi dovuti a danni causati da linci, orsi, lupi e sciacalli
+dorati;
 b.
 
 il 50 per cento dei costi dovuti a danni causati da castori, lontre e aquile.
 
-Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
+2 I Cantoni determinano l’entità e la causa dei danni da selvaggina.
+3 La Confederazione partecipa al risarcimento solamente se i Cantoni si assumono i
+costi rimanenti.
+4 La Confederazione promuove misure per prevenire danni causati da linci, orsi, lupi
+
+e sciacalli dorati.31
+5 L’UFAM può ordinare misure contro castori, lontre e aquile che causano danni
+
+rilevanti.32
+6 ...33
+
+28
+29
+30
+31
+32
+33
+
+8
+
 Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012
 (RU 2012 3683).
 Nuovo testo giusta il n. I dell’O del 28 mar. 2001, in vigore dal 15 apr. 2001
 (RU 2001 1005).
-
-7
+Nuovo testo giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4315).
+Nuovo testo giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4315).
+Nuovo testo giusta il n. I dell’O del 15 gen. 2003, in vigore dal 1° feb. 2003
+(RU 2003 269).
+Abrogato dal n. I dell’O del 27 giu. 2012, con effetto dal 15 lug. 2012 (RU 2012 3683).
 
 922.01
 
-Caccia
+O sulla caccia
 
-2 I Cantoni determinano l’entità e la causa dei danni da selvaggina.
-3 La Confederazione partecipa al risarcimento solamente se i Cantoni si assumono i
-costi rimanenti.
-4 La Confederazione può promuovere misure nell’ambito di progetti regionali desti-
-
-nati alla prevenzione dei danni da selvaggina causati da linci, orsi o lupi..
-5 L’UFAM può ordinare misure contro castori, lontre e aquile che causano danni
-
-rilevanti.27
-6 ...28
-
-Art. 10bis 29
+Art. 10bis 34
 
 Strategie di tutela di singole specie animali
 
@@ -629,6 +693,79 @@ h.
 il coordinamento di misure secondo la presente ordinanza con misure di altri
 settori ambientali.
 
+Art. 10ter 35
+
+Prevenzione dei danni causati dai grandi predatori
+
+1 Per prevenire i danni causati dai grandi predatori agli animali da reddito, l’UFAM
+
+promuove le misure seguenti:
+a.
+
+l’allevamento, l’addestramento, la tenuta e l’impiego di cani da protezione
+del bestiame;
+
+b.
+
+la protezione degli alveari mediante recinzioni elettriche.
+
+2 Se le misure di cui al capoverso 1 non sono sufficienti o adeguate, l’UFAM può
+
+promuovere misure supplementari dei Cantoni per proteggere il bestiame e le api.
+3 L’UFAM sostiene e coordina la pianificazione territoriale delle misure da parte dei
+
+Cantoni. A tal fine emana una direttiva.
+4 I Cantoni integrano la protezione del bestiame e delle api nella consulenza agricola
+
+che forniscono.
+5 L’UFAM può sostenere organizzazioni d’importanza nazionale che forniscono alle
+
+autorità e alle cerchie interessate informazioni e consulenza in materia di protezione
+del bestiame e delle api. Per il coordinamento intercantonale delle misure può fare
+appello a tali organizzazioni.
+Art. 10quater 36 Cani da protezione del bestiame
+1 L’impiego di cani da protezione del bestiame ha come obiettivo la sorveglianza
+
+perlopiù autonoma degli animali da reddito e la loro difesa contro animali estranei.
+2 L’UFAM promuove la protezione del bestiame con cani che:
+34
+35
+36
+
+Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
+Introdotto dal n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4315).
+Introdotto dal n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4315).
+
+9
+
+922.01
+
+Caccia
+
+a.
+
+appartengono a una razza idonea per proteggere il bestiame;
+
+b.
+
+sono allevati, addestrati, tenuti e impiegati a regola d’arte per la protezione
+del bestiame;
+
+c.
+
+sono impiegati prevalentemente per sorvegliare animali da reddito la cui
+detenzione o estivazione è promossa secondo l’ordinanza del 23 ottobre
+201337 sui pagamenti diretti; e
+
+d.
+
+sono notificati quali cani da protezione del bestiame secondo l’articolo 16
+capoverso 3bis lettera b dell’ordinanza del 27 giugno 199538 sulle epizoozie.
+
+3 Previa consultazione dell’USAV, l’UFAM emana direttive concernenti l’idoneità,
+
+l’allevamento, l’addestramento, la tenuta, l’impiego e la notifica dei cani da protezione del bestiame che beneficiano di un sostegno finanziario.
+
 Sezione 4: Ricerca
 Art. 11
 
@@ -642,22 +779,6 @@ a condizioni.
 
 la pratica, di biologia della fauna selvatica e d’ornitologia, in particolare le ricerche
 sulla protezione delle specie, sui pregiudizi arrecati ai biotopi, sui danni della selvaggina e sulle malattie degli animali selvatici.
-
-27
-28
-29
-
-8
-
-Nuovo testo giusta il n. I dell’O del 15 gen. 2003, in vigore dal 1° feb. 2003
-(RU 2003 269).
-Abrogato dal n. I dell’O del 27 giu. 2012, con effetto dal 15 lug. 2012 (RU 2012 3683).
-Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
-
-922.01
-
-Ordinanza
-
 3 Per promuovere la ricerca scientifica, l’UFAM può, d’intesa con gli organi canto-
 
 nali della caccia, rivolgersi a guardacaccia o a persone autorizzate alla caccia.
@@ -680,6 +801,18 @@ uccelli protetti purché queste campagne servano a scopi scientifici o alla cons
 3 L’UFAM designa gli organi che coordinano le campagne di marcatura. Questi
 
 stabiliscono il tipo di marcatura, disciplinano l’informazione reciproca sugli animali
+37
+38
+
+10
+
+RS 910.13
+RS 916.401
+
+922.01
+
+O sulla caccia
+
 marcati e informano i servizi e le persone partecipanti. Allestiscono annualmente un
 rapporto per l’UFAM.
 4 Tutti gli animali marcati e messi in libertà devono essere annunciati agli organi di
@@ -694,29 +827,18 @@ cacciatore è di 2 milioni di franchi.
 Sezione 6: Esecuzione
 Art. 15
 
-Esecuzione della legge sulla caccia30 da parte dei Cantoni
+Esecuzione della legge sulla caccia39 da parte dei Cantoni
 
 I Cantoni emanano disposizioni d’esecuzione entro cinque anni dall’entrata in vigore
 della legge sulla caccia.
-
-30
-
-Nuova espressione giusta il n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012
-(RU 2012 3683). Di detta mod. é tenuto conto in tutto il testo.
-
-9
-
-922.01
-Art. 15a31
-
-Caccia
+Art. 15a40
 
 Esecuzione della legge sulla caccia da parte della Confederazione
 
 Nell’applicare altre leggi federali, accordi internazionali o decisioni internazionali
 concernenti punti disciplinati dalla presente ordinanza, le autorità federali eseguono
 in tal ambito anche la presente ordinanza. Esse consultano i Cantoni prima di prendere una decisione. La collaborazione dell’UFAM è retta dagli articoli 62a e 62b
-della legge federale del 21 marzo 199732 sull’organizzazione del Governo e dell’Amministrazione.
+della legge federale del 21 marzo 199741 sull’organizzazione del Governo e dell’Amministrazione.
 Art. 16
 
 Statistica federale della caccia
@@ -731,7 +853,24 @@ mezzi impiegati per la prevenzione e il risarcimento dei danni causati dalla sel
 
 sce fortemente, l’UFAM può esigere dai Cantoni altre informazioni statistiche ed
 emanare direttive sul censimento degli effettivi. Consulta previamente i Cantoni.
+39
+40
+
+41
+
+Nuova espressione giusta il n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012
+(RU 2012 3683). Di detta mod. é tenuto conto in tutto il testo.
+Introdotto dal n. II 19 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento
+e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000
+(RU 2000 703).
+RS 172.010
+
+11
+
+922.01
 Art. 17
+
+Caccia
 
 Ritiro dell’autorizzazione di caccia
 
@@ -744,37 +883,13 @@ UFAM
 1 L’UFAM vigila sull’esecuzione della legge sulla caccia.
 2 Esso emana le disposizioni secondo l’articolo 10 capoversi 1 e 3 e l’articolo 11
 
-capoverso 1.33
+capoverso 1.42
 3 Esso stabilisce i modelli di geodati e i modelli di rappresentazione minimi per i
 
 geodati di base ai sensi della presente ordinanza per i quali è designato quale servizio
 specializzato della Confederazione nell’allegato 1 dell’ordinanza del 21 maggio
-200834 sulla geoinformazione.35
-
-31
-
-32
-33
-34
-35
-
-10
-
-Introdotto dal n. II 19 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento
-e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000
-(RU 2000 703).
-RS 172.010
-Introdotto dal n. I 28 dell’O del 26 giu. 1996 sulla nuova attribuzione delle competenze
-decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996 (RU 1996 2243).
-RS 510.620
-Introdotto dal n. 14 dell’all. 2 all’O del 21 mag. 2008 sulla geoinformazione, in vigore
-dal 1° lug. 2008 (RU 2008 2809).
-
-922.01
-
-Ordinanza
-
-Art. 18bis 36
+200843 sulla geoinformazione.44
+Art. 18bis 45
 
 Modifica degli elenchi di cui agli allegati 1 e 2
 
@@ -787,37 +902,45 @@ Art. 19
 
 Diritto previgente: abrogazione
 
-L’ordinanza d’esecuzione, del 7 giugno 197137, della legge federale su la caccia e la
+L’ordinanza d’esecuzione, del 7 giugno 197146, della legge federale su la caccia e la
 protezione degli uccelli è abrogata.
 Art. 20
 
 Modificazione del diritto vigente
 
-…38
-Art. 2139
+…47
+Art. 2148
 Art. 22
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° aprile 1988.
 
-36
-37
-38
-39
+42
+43
+44
+45
+46
+47
+48
 
+12
+
+Introdotto dal n. I 28 dell’O del 26 giu. 1996 sulla nuova attribuzione delle competenze
+decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996 (RU 1996 2243).
+RS 510.620
+Introdotto dal n. 14 dell’all. 2 all’O del 21 mag. 2008 sulla geoinformazione, in vigore
+dal 1° lug. 2008 (RU 2008 2809).
 Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
 [RU 1971 851]
 Le mod. possono essere consultate alla RU 1988 517
 Abrogato dal n. I dell’O del 27 giu. 2012, con effetto dal 15 lug. 2012 (RU 2012 3683).
 
-11
-
 922.01
 
-Caccia
+O sulla caccia
 
-Allegato 140
+Allegato 149
 (art. 8bis cpv. 2)
 
 Specie animali non indigene la cui importazione e detenzione
@@ -871,23 +994,23 @@ Parrocchetto monaco
 Parrocchetto dal collare
 Ibridi fra animali selvatici e
 animali domestici che secondo l’articolo 86
-dell’ordinanza del 23 aprile 200841 sulla
+dell’ordinanza del 23 aprile 200850 sulla
 protezione degli animali sono equiparati agli
 animali selvatici.
 
-40
-41
-
-12
+49
+50
 
 Introdotto dall’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
 RS 455.1
 
+13
+
 922.01
 
-Ordinanza
+Caccia
 
-Allegato 242
+Allegato 251
 (art. 8bis cpv. 2)
 
 Specie animali non indigene la cui importazione e
@@ -903,14 +1026,8 @@ Scoiattolo grigio
 Gobbo della Giamaica
 Ibridi di rapace
 
-42
-
-Introdotto dall’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
-
-13
-
-922.01
+51
 
 14
 
-Caccia
+Introdotto dall’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
