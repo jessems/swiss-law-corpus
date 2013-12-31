@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304"
 title: "Ordinanza del 30 settembre 1991 sulle bandite federali (OBAF)"
 short: "OBAF"
 lang: "it"
-version: "2012-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20120715/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20120715-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle bandite federali
 922.31
 
 (OBAF)1
-del 30 settembre 1991 (Stato 15 luglio 2012)
+del 30 settembre 1991 (Stato 1° gennaio 2014)
 
 Il Consiglio federale svizzero,
 visti l’articolo 11 della legge federale del 20 giugno 19862 sulla caccia e la protezione dei mammiferi e degli uccelli selvatici (Legge sulla caccia);
@@ -55,6 +55,15 @@ c.
 provvedimenti particolari riguardanti la protezione delle specie e dei biotopi
 e la relazione degli effettivi delle specie cacciabili, nonché la durata di validità dei provvedimenti;
 
+d.
+
+eventualmente un perimetro all’esterno della bandita, nel quale sono indennizzati i danni della selvaggina.
+
+3 L’inventario,
+
+parte integrante della presente ordinanza, non è pubblicato nella
+Raccolta ufficiale delle leggi federali (RU), bensì esclusivamente in forma elettro-
+
 RU 1991 2304
 1
 Nuovo testo giusta l’art. 2 lett. r dell’O del 10 gen. 1996 che rettifica alcune abbreviazioni
@@ -67,19 +76,12 @@ RS 451
 1
 
 922.31
-d.
 
 Caccia
 
-eventualmente un perimetro all’esterno della bandita, nel quale sono indennizzati i danni della selvaggina.
-
-3 L’inventario
-
-(Appendice 2), parte integrante della presente ordinanza, non è
-pubblicato nella Raccolta ufficiale delle leggi federali (RU), bensì come tiratura a
-parte (art. 4 della L del 21 mar. 19864 sulle pubblicazioni ufficiali).
-
-Art. 35
+nica sul sito Internet dell’Ufficio federale dell’ambiente (UFAM)4 (art. 5 della L del
+18 giu. 20045 sulle pubblicazioni ufficiali).6
+Art. 37
 
 Modifiche lievi
 
@@ -119,6 +121,8 @@ Protezione delle specie
 
 4
 5
+6
+7
 
 2
 
@@ -138,17 +142,20 @@ d.
 
 è vietato portar seco, conservare o adoperare armi e trappole. I Cantoni possono consentire eccezioni per persone che abitano all’interno della bandita e
 per zone parzialmente protette. Le persone legittimate alla caccia o i militari
+hanno il diritto, rispettivamente nei periodi venatorio o di servizio (servizio,
 
-[RU 1987 600. RU 2004 4929 art. 20]. Vedi ora la LF del 18 giu. 2004 sulle raccolte del
-diritto federale e sul Foglio federale (RS 170.512).
+www.bafu.admin.ch > Temi > Zone protette > Bandite di caccia > Descrizione
+degli oggetti
+RS 170.512
+Nuovo testo giusta il n. I dell’O del 20 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4537).
 Nuovo testo giusta il n. I dell’O del 18 feb. 2004, in vigore dal 1° mar. 2004
 (RU 2004 1265).
 
+Bandite federali. O
+
 922.31
 
-Bandite federali
-
-hanno il diritto, rispettivamente nei periodi venatorio o di servizio (servizio,
 tiro e ispezione obbligatori), di traversare la bandita con armi scariche. I
 guardiacaccia sono legittimati ad adoperare armi e trappole;
 e.
@@ -192,21 +199,23 @@ Protezione dei biotopi
 
 gli scopi protettivi delle bandite non siano compromessi da sfruttamenti ad essi contrari. Se, nel singolo caso, vi sono altri interessi, si deciderà soppesando gli interessi
 in presenza.
-1bis Se sono competenti per l’esecuzione autorità federali diverse dall’ Ufficio federale dell’ambiente6 (Ufficio federale), la collaborazione di quest’ultimo è retta dagli
-articoli 62a e 62b della legge federale del 21 marzo 19977 sull’organizzazione del
-Governo e dell’Amministrazione.8
+1bis Se sono competenti per l’esecuzione autorità federali diverse dall’UFAM8, la
+collaborazione di quest’ultimo è retta dagli articoli 62a e 62b della legge federale del
+21 marzo 19979 sull’organizzazione del Governo e dell’Amministrazione.10
 2 Nell’allestimento dei piani direttori e d’utilizzazione si terrà conto delle esigenze
 
 delle bandite.
 3 Nelle bandite va rivolta particolare attenzione alla conservazione dei biotopi a
 
 tenore dell’articolo 18 capoverso 1bis LPNP, segnatamente come spazi vitali dei
-6
-7
+mammiferi e degli uccelli selvatici indigeni e migratori. I Cantoni provvedono in
+particolare affinché tali biotopi:
 8
+9
+10
 
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
+Nuova espr. giusta il n. I dell’O del 20 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4537). Di detta mod. è tenuto conto in tutto il presente testo.
 RS 172.010
 Introdotto dal n. II 20 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento
 e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000
@@ -218,8 +227,6 @@ e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1
 
 Caccia
 
-mammiferi e degli uccelli selvatici indigeni e migratori. I Cantoni provvedono in
-particolare affinché tali biotopi:
 a.
 
 siano usati adeguatamente a fini agricoli e forestali;
@@ -251,7 +258,7 @@ una patente di caccia.
 
 protezione, all’interno di tali zone, si debbono collocare cartelli che forniscano indicazioni in merito alla zona protetta, allo scopo protettivo ed ai principali provvedimenti protettivi.
 4 L’Ufficio federale di topografia iscrive nelle carte nazionali per attività sulla neve
-le bandite federali di caccia nonché i percorsi utilizzabili al loro interno.9
+le bandite federali di caccia nonché i percorsi utilizzabili al loro interno.11
 
 Sezione 3: Prevenzione dei danni arrecati dalla selvaggina
 Art. 8
@@ -270,15 +277,15 @@ l’esodo di cinghiali.
 
 dalla selvaggina.
 
-9
+11
 
 4
 
 Introdotto dal n. II 1 dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
 
-922.31
+Bandite federali. O
 
-Bandite federali
+922.31
 
 Sezione 4: Provvedimenti venatori
 Art. 9
@@ -305,12 +312,12 @@ possono essere regolati o ridotti periodicamente (zone parzialmente protette).
 
 3 Prima di prendere provvedimenti di regolazione nelle zone integralmente protette
 
-dev’essere chiesto il parere dell’Ufficio federale10.
+dev’essere chiesto il parere dell’UFAM12.
 4 Per
 
 le zone parzialmente protette i Cantoni allestiscono piani d’abbattimento
-concernenti le singole specie di selvaggina e li comunicano all’Ufficio federale. Se le
-bandite di Cantoni diversi sono confinanti, i piani anzidetti vanno concordati reciprocamente.
+concernenti le singole specie di selvaggina e li comunicano all’UFAM. Se le bandite
+di Cantoni diversi sono confinanti, i piani anzidetti vanno concordati reciprocamente.
 
 5 Nella regolazione degli effettivi è proibito l’impiego di cani, sempre che non si
 
@@ -338,7 +345,7 @@ diritti di polizia giudiziaria come all’articolo 26 della legge sulla caccia.
 2 I guardiacaccia delle bandite sono funzionari cantonali.
 3 Sono subordinati al servizio cantonale competente.
 
-10
+12
 
 Nuova espr. giusta il n. II 20 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1°
 mar. 2000 (RU 2000 703).
@@ -351,7 +358,7 @@ Caccia
 
 4 Sono nominati dal Cantone. La documentazione inerente alle nomine previste va
 
-sottoposta per parere all’Ufficio federale.
+sottoposta per parere all’UFAM.
 5 Se le bandite sono in prossimità delle frontiere nazionali, i compiti di polizia della
 
 caccia vanno affidati anche alle guardie di confine.
@@ -415,35 +422,33 @@ l.
 sostegno e collaborazione a ricerche scientifiche d’intesa con il servizio
 cantonale competente.
 
-2 Il servizio cantonale competente, di moto proprio o a richiesta dell’Ufficio federale,
+2 Il servizio cantonale competente, di moto proprio o a richiesta dell’UFAM, può
 
-può affidare altri compiti ai guardiacaccia.
+affidare altri compiti ai guardiacaccia.
 3 I guardiacaccia tengono un diario dei lavori eseguiti.
-4 L’adempimento dei compiti suindicati è oggetto di rapporto annuo all’Ufficio fede-
+4 L’adempimento dei compiti suindicati è oggetto di rapporto annuo all’UFAM.
 
-rale.
 Art. 13
 
 Formazione
 
 1 I Cantoni provvedono alla formazione di base dei guardiacaccia.
-2 L’Ufficio federale indice corsi di perfezionamento per le esigenze particolari delle
+2 L’UFAM indice corsi di perfezionamento per le esigenze particolari delle bandite.
 
-bandite.
 6
+
+Bandite federali. O
 
 922.31
 
-Bandite federali
-
-Sezione 6:11 Indennità
+Sezione 6:13 Indennità
 Art. 14
 
 Sorveglianza
 
 1 L’ammontare delle indennità globali per la sorveglianza nelle bandite è negoziato
 
-tra l’Ufficio federale e il Cantone interessato. È stabilito in base:
+tra l’UFAM e il Cantone interessato. È stabilito in base:
 a.
 
 alla superficie delle bandite;
@@ -460,8 +465,8 @@ delle bandite;
 
 d.
 
-ai piani di utilizzazione allestiti con la partecipazione dell’Ufficio federale e
-volti a prevenire disturbi rilevanti.
+ai piani di utilizzazione allestiti con la partecipazione dell’UFAM e volti a
+prevenire disturbi rilevanti.
 
 2 Il sussidio di base annuo è fissato come segue:
 
@@ -493,15 +498,18 @@ della prevenzione di tali danni.
 2 L’ammontare delle indennità è stabilito in base alla grandezza della superficie delle
 
 bandite.
-3 L’ammontare delle indennità è negoziato tra l’Ufficio federale e il Cantone interes-
-
-sato.
+3 L’ammontare delle indennità è negoziato tra l’UFAM e il Cantone interessato.
 4 A difetto di provvedimenti secondo l’articolo 8 o 9 non si accordano indennità.
 
 Art. 16
 Abrogato
+Art. 17
 
-11
+Competenza e procedura
+
+1 L’UFAM stipula l’accordo programmatico con l’autorità cantonale competente.
+
+13
 
 Nuovo testo giusta il n. I 22 dell’O del 7 nov. 2007 sulla Nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in
@@ -510,49 +518,44 @@ vigore dal 1° gen. 2008 (RU 2007 5823).
 7
 
 922.31
-Art. 17
 
 Caccia
 
-Competenza e procedura
+2 L’UFAM emana direttive relative alla procedura in materia di accordi programma-
 
-1 L’Ufficio federale stipula l’accordo programmatico con l’autorità cantonale compe-
-
-tente.
-2 L’Ufficio federale emana direttive relative alla procedura in materia di accordi
-
-programmatici, nonché alle informazioni e ai documenti riguardanti l’oggetto
-dell’accordo programmatico.
+tici, nonché alle informazioni e ai documenti riguardanti l’oggetto dell’accordo
+programmatico.
 3 Per
 
 il pagamento del sussidio, la rendicontazione e il controllo, nonché per
 l’adempimento parziale dell’obbligo di rendicontazione e di fornitura delle prestazioni si applicano per analogia gli articoli 10–11 dell’ordinanza del 16 gennaio
-199112 sulla protezione della natura e del paesaggio.
+199114 sulla protezione della natura e del paesaggio.
 
 Sezione 7: Disposizioni finali
 Art. 18
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 19 agosto 198113 sulle bandite federali è abrogata.
+L’ordinanza del 19 agosto 198115 sulle bandite federali è abrogata.
 Art. 19
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1992.
 
-12
-13
+14
+15
 
 8
 
 RS 451.1
 [RU 1981 1452, 1986 1440, 1988 517 art. 20 n. 3].
 
-Bandite federali
-
 922.31
-Appendice 114
+
+Bandite federali. O
+
+Appendice 116
 (art. 2 cpv. 1)
 
 Bandite federali
@@ -583,15 +586,19 @@ Bandite federali
 25. Dent de Lys FR
 26. Hochmatt-Motélon FR
 27. Creux-du-Van NE
-28. Grand Muveran VD
-29. Les Bimis-Ciernes Picat VD
-14
 
-Aggiornato dal n. I dell’O del 18 feb. 2004, in vigore dal 1° mar. 2004 (RU 2004 1265).
+16
+
+Aggiornata dal n. I dell’O del 18 feb. 2004 (RU 2004 1265) e dal n. II 1 dell’O del
+20 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4537).
+La mod. dell’inventario può essere consultata in forma elettronica sul sito Internet
+dell’UFAM16.
 
 9
 
 922.31
+28. Grand Muveran VD
+29. Les Bimis-Ciernes Picat VD
 30. Le Noirmont VD
 31. Pierreuse-Gummfluh VD
 32. Aletschwald VS
@@ -604,27 +611,20 @@ Aggiornato dal n. I dell’O del 18 feb. 2004, in vigore dal 1° mar. 2004 (RU 2
 39. Leukerbad VS
 40. Turtmanntal VS
 41. Dixence VS
+42. Bannalp-Walenstöcke, Cantoni di OW/NW
 
 10
 
 Caccia
 
-Bandite federali
+Bandite federali. O
 
 922.31
-Appendice 2
-(art. 2 cpv. 2 e 3)
+Appendice 217
 
-Bandite federali
-Inventario federale delle bandite federali15
+17
 
-15
-
-L’inventario, e le sue mod., non é pubblicato nella RU (vedi RU 1994 1902, 2000 2119,
-2002 4340 4341, 2003 863, 2010 3329). Fanno eccezione le mod. del 18 feb. 2004,
-apparse nella RU del 9 mar. 2004 (RU 2004 1265). Il testo può essere richiesto presso
-l’Ufficio dell’ambiente, UFAM, 3003 Berna o all'indirizzo Internet seguente:
-www.bafu.admin.ch/publikationen/index.html?lang=it
+Abrogata dal n. I dell’O del 20 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 5437).
 
 11
 
