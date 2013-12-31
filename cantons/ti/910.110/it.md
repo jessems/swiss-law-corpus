@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "910.110"
 title: "Regolamento sull’agricoltura"
 lang: "it"
-version: "2010-05-04"
-source: "https://www.lexfind.ch/tolv/115538/it"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/115545/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21157"
 format: "pdf"
 ---
@@ -72,8 +72,6 @@ agricolo commisurate alle loro esigenze minime;
 
 Art. modificato dal R 27.4.2010; in vigore dal 4.5.2010 - BU 2010, 169.
 Art. modificato dal R 27.4.2010; in vigore dal 4.5.2010 - BU 2010, 169.
-
-1
 
 l’esecuzione di bonifiche di terreni agricoli in funzione di un impiego migliore dei mezzi
 meccanici in particolare movimenti di materiale, modellamenti dei terreni, opere di accesso ai
@@ -151,8 +149,6 @@ Interesse credito agricolo
 Art. 9
 concesso dalla Banca dello Stato alle aziende agricole se il tasso è inferiore al 4%.
 
-2
-
 2Se il tasso d’interesse supera la soglia del 4% il Cantone assume pure la parte eccedente.
 
 Ammortamento credito agricolo
@@ -212,8 +208,6 @@ Stato e la Banca dello Stato.
 TITOLO IV
 Promozione dello smercio
 Rappresentatività delle organizzazioni
-
-3
 
 1Le organizzazioni dei produttori e le organizzazioni di categoria sono riconosciute in
 Art. 17
@@ -284,8 +278,6 @@ interesse pubblico;
 3
 
 Art. modificato dal R 18.9.2007; in vigore dal 21.9.2007 - BU 2007, 615.
-
-4
 
 il verbale dell’assemblea dei rappresentanti, che attesti che la misura è stata esposta
 chiaramente e approvata a ogni livello dalla maggioranza dei due terzi, nonché indichi il
@@ -364,12 +356,11 @@ Art. 27
 
 1Il contributo annuo per azienda ammonta:
 
-5
-
 a) nella regione di pianura
 fr. 15'000.-b) nella Ia e IIa zona di montagna
 fr. 17'000.-c) nella IIIa e IVa zona di montagna fr. 20'000.-2Se le superfici dell’azienda si estendono su più zone il contributo è calcolato in rapporto alle parti
 di superficie per zona.
+3A partire dal 6° anno il contributo è ridotto del 50% e a partire dall’ottavo del 75%. 4
 Capitolo II
 Azienda senza successione familiare
 Beneficiari
@@ -419,11 +410,13 @@ Dichiarazione dell’Associazione
 Art. 33
 Al termine del processo di conversione va presentata una certificazione dell’avvenuta
 conversione da parte dell’Associazione di cui all’art. 30 cpv. 1.
+
+4
+
+Cpv. introdotto dal R 22.10.2013; in vigore dal 1.1.2014 - BU 2013, 435.
+
 TITOLO VII
 Pagamenti diretti
-
-6
-
 Declività
 1Quale base per la determinazione delle superficie che danno diritto ai contributi di
 Art. 34
@@ -481,14 +474,12 @@ e l’interconnessione ecologica
 Art. 41
 sono quelle stabilite dall’OPD e dall’Ordinanza federale sulla qualità ecologica del 4 aprile 2001
 (OQE).
-2La superficie di compensazione ecologica combinata con il frutteto ad alto fusto non deve
+
+2La superficie di compensazione ecologica combinata con il frutteto ad alto
+
+fusto non deve
 distanziare più di 100 metri da quest’ultimo per essere computabile.
-
-7
-
-3La
-
-notifica delle superfici dei biotopi indicati negli inventari naturalistici deve essere
+3La notifica delle superfici dei biotopi indicati negli inventari naturalistici deve essere
 accompagnata da un accordo scritto fra il gestore e l’UPN.
 Capitolo II
 Interconnessione
@@ -546,10 +537,8 @@ intensivi;
 b) l’ampliamento di superfici vitate esistenti;
 c) la ricostituzione di vigneti non iscritti nel Catasto o nel precedente Registro dei vigneti retto
 dal Regolamento sulla viticoltura del 28 maggio 1997.
+
 Vigneti per il fabbisogno personale
-
-8
-
 Art. 47
 Chi intende piantare un vigneto il cui prodotto è destinato unicamente all’uso famigliare
 nell’ambito dell’applicazione dell’art. 2 cpv. 4 dell’Ordinanza sul vino, è tenuto ad annunciare
@@ -608,17 +597,14 @@ Produzione
 Limitazione della produzione
 1Sentita l’IVVT, la Sezione può fissare limiti di produzione inferiori a quelli previsti dal
 Art. 53
-4
+5
 diritto federale per le uve DOC.
 5
-2…
-4
 
 Cpv. modificato dal R 27.4.2010; in vigore dal 4.5.2010 - BU 2010, 169; precedente modifica: BU
 2004, 409.
 
-9
-
+2…6
 3I limiti di produzione si riferiscono alla superficie occupata dal vigneto e alla varietà; in caso di
 2
 
@@ -626,14 +612,14 @@ vigneti estensivi è ammesso un computo massimo di 3 m /ceppo per le forme di al
 2
 filare e di 4 m /ceppo per quelle a pergola.
 4Per il computo pieno possono venire prese in considerazione unicamente viti con un’età minima
-6
+7
 di 3 anni; per le viti con più di 2 anni viene computato solo il 50% dei limiti di produzione fissati.
 Certificato di produzione
 1Sulla base del Catasto, la Sezione rilascia i Certificati di produzione.
 Art. 54
 2Di principio, per produttore, vigneto, varietà e destinatario è rilasciato un Certificato di produzione
 se vi è uva destinata alla produzione di vino commerciale o vinificazione ad uso proprio presso
-7
+8
 terzi.
 3Nessuna fornitura e elaborazione d’uva può avvenire senza che una copia del Certificato di
 produzione sia stata depositata in precedenza presso chi ritira o trasforma le uve.
@@ -659,7 +645,7 @@ luogo e data del controllo;
 m) firma della persona responsabile incaricata dal vinificatore;
 n) eventualmente firma del viticoltore o di un suo rappresentante.
 3La trasmissione giornaliera degli Attestati di controllo alla Sezione può essere omessa previo
-8
+9
 accordo scritto della Sezione, se i dati sono trasmessi alla stessa tramite supporto elettronico.
 4Per l’emissione degli Attestati di controllo sono usati solo i moduli ufficiali o moduli approvati dalla
 Sezione.
@@ -678,13 +664,9 @@ c) denominazione geografiche e particolari usate per la vinificazione;
 d) tipo di elaborazione (vinificazione in bianco di uve rosse, succo d’uva, grappa, acquavite, uva
 da tavola, uva rivenduta);
 e) destinazione (uso proprio, vendita, vinificazione per conto terzi);
-f) stima di eventuali quantitativi da elaborare ma non ancora raccolti.
-5
+6
 
 Cpv. abrogato dal R 23.11.2004; in vigore dal 1.10.2004 e sono applicabili a partire dalla vendemmia
-2004 - BU 2004, 409.
-6
-Cpv. modificato dal R 23.11.2004; in vigore dal 1.10.2004 e sono applicabili a partire dalla vendemmia
 2004 - BU 2004, 409.
 7
 Cpv. modificato dal R 23.11.2004; in vigore dal 1.10.2004 e sono applicabili a partire dalla vendemmia
@@ -692,8 +674,13 @@ Cpv. modificato dal R 23.11.2004; in vigore dal 1.10.2004 e sono applicabili a p
 8
 Cpv. modificato dal R 23.11.2004; in vigore dal 1.10.2004 e sono applicabili a partire dalla vendemmia
 2004 - BU 2004, 409.
+9
+Cpv. modificato dal R 23.11.2004; in vigore dal 1.10.2004 e sono applicabili a partire dalla vendemmia
+2004 - BU 2004, 409.
 
-10
+f)
+
+stima di eventuali quantitativi da elaborare ma non ancora raccolti.
 
 Controllo Ufficiale
 Art. 57
@@ -737,38 +724,36 @@ b) categoria 2: vini con denominazione di provenienza;
 c) categoria 3: vini senza indicazione d’origine, né di provenienza.
 2I vini ottenuti con uve prodotte in Mesolcina e vinificate in Ticino possono portare una DOC
 cantonale a condizione che per la loro produzione siano rispettati i criteri vigenti per i vini DOC
-9
+10
 ticinesi.
 Denominazione di origine controllata (DOC)
-10
+11
 1I vini della prima categoria sono vini ottenuti con uve prodotte e vinificate nel Cantone,
 Art. 62
 per la produzione dei quali sono state rispettate le corrispondenti norme vigenti e i disposti
-11
+12
 emanati dall’IVVT.
 2Per denominazioni di origine controllate (DOC) si intendono i termini «Ticino», «del Ticino» o
 «Ticinese» che sono riservati ai vini di cui al cpv. 1.
 3Denominazioni geografiche, di località, toponimi e nomi simili o che richiamano concetti territoriali
 riferiti a perimetri più piccoli di quelli del Cantone sono riservati ai vini DOC.
 4I termini particolari quali tenuta, azienda, fattoria, castello e simili sono riservati ai vini DOC.
-5I termini laudativi e specificazioni quali riserva, crus e simili sono riservati ai vini DOC.
-9
+10
 
 Cpv. modificato dal R 23.11.2004; in vigore dal 1.10.2004 e sono applicabili a partire dalla vendemmia
 2004 - BU 2004, 409.
-10
+11
 Art. modificato dal R 23.11.2004; in vigore dal 1.10.2004 e sono applicabili a partire dalla vendemmia
 2004 - BU 2004, 409.
-11
+12
 Cpv. modificato dal R 27.4.2010; in vigore dal 4.5.2010 - BU 2010, 169.
 
-11
-
+5I termini laudativi e specificazioni quali riserva, crus e simili sono riservati ai vini DOC.
 6Non sono ammessi nomi di fantasia per eludere le norme di cui ai cpv. precedenti.
-12
+13
 
 Denominazione tradizionale
-13
+14
 Art. 63
 Per la produzione di vino con indicazione geografica tipica e denominazione
 tradizionale propria «Nostrano», possono essere usate solo uve di ceppo europeo, esclusi gli
@@ -777,7 +762,7 @@ per la produzione di vini DOC.
 Capitolo IV
 Vini DOC
 Condizioni per l’uso delle DOC
-14
+15
 1L’IVVT può emanare direttive per l’uso delle DOC.
 Art. 64
 2L’IVVT, oltre a quelle previste dalle norme federali e cantonali, può prevedere altre misure volte a
@@ -819,20 +804,18 @@ trasgressore.
 Capitolo II
 Utilizzazione di prodotti per il trattamento delle piante
 Autorizzazione
-Art. 68
-La Scuola agraria, Mezzana (in seguito Scuola) è l’autorità preposta per il rilascio
-dell’autorizzazione speciale per l’impiego di prodotti per il trattamento delle piante giusta
-12
+13
 
 Nota marginale modificata dal R 7.10.2008; in vigore dal 1.9.2008 - BU 2008, 582.
 Art. modificato dal R 7.10.2008; in vigore dal 1.9.2008 - BU 2008, 582; precedente modifica: BU 2004,
 409.
-14
+15
 Art. modificato dal R 27.4.2010; in vigore dal 4.5.2010 - BU 2010, 169.
-13
+14
 
-12
-
+Art. 68
+La Scuola agraria, Mezzana (in seguito Scuola) è l’autorità preposta per il rilascio
+dell’autorizzazione speciale per l’impiego di prodotti per il trattamento delle piante giusta
 l’Ordinanza federale concernente l’autorizzazione speciale per l’impiego di prodotti per il
 trattamento delle piante nell’agricoltura del 16 aprile 1993 (in seguito OAA), l’Ordinanza federale
 concernente l’autorizzazione speciale per l’impiego di prodotti per il trattamento delle piante
@@ -889,16 +872,12 @@ Specie animali
 Art. 75
 Il presente Regolamento si applica all’allevamento di animali delle specie bovina,
 caprina, ovina, suina ed equina.
-Art. 76
-15
 
-15
+Art. 76
+
+16
 
 …
-
-Art. abrogato dal R 19.12.2007; in vigore dal 21.12.2007 - BU 2007, 731.
-
-13
 
 Inseminazione dei bovini
 1A copertura dei costi dell’inseminazione artificiale (in seguito IA) dei bovini il Cantone
@@ -959,10 +938,11 @@ Veterinario di condotta
 1Il veterinario di Condotta deve essere in possesso del diploma federale in medicina
 Art. 84
 veterinaria e disporre dell’autorizzazione al libero esercizio nel Cantone.
+16
+
+Art. abrogato dal R 19.12.2007; in vigore dal 21.12.2007 - BU 2007, 731.
+
 2Il concorso per l’assunzione del veterinario di Condotta è pubblicato sul Foglio ufficiale.
-
-14
-
 3Il veterinario di Condotta può essere chiamato a svolgere, su incarico dell’Ufficio del veterinario
 
 cantonale, le mansioni ufficiali in conformità alla legislazione federale e cantonale sulla lotta contro
@@ -1025,8 +1005,6 @@ Statuto
 1La Cassa è retta da uno Statuto che definisce:
 Art. 92
 a) il comprensorio e la sede della Cassa;
-
-15
 
 b)
 
@@ -1095,8 +1073,6 @@ Obbligo di informare
 Art. 99
 Le Casse al beneficio del contributo cantonale trasmettono annualmente alla Sezione:
 
-16
-
 a)
 b)
 c)
@@ -1156,8 +1132,6 @@ Reclamo
 Art. 106 Contro le decisioni della Sezione relative alla concessione di contributi è data facoltà di
 reclamo entro 15 giorni dall’intimazione.
 
-17
-
 Opposizione
 Art. 107 Contro le decisioni della Sezione che riducono il carico usuale in base all’art. 8 OCEst è
 data facoltà di opposizione entro 30 giorni conformemente all’art. 8 cpv. 4 OCEst.
@@ -1173,7 +1147,7 @@ date.
 l’ottenimento dei contributi può essere escluso, per un periodo di 5 anni al massimo, dal diritto ai
 contributi.
 4A chi viola in modo grave o ripetutamente le normative sull’uso delle DOC, l’IVVT vieta l’uso delle
-16
+17
 medesime fino ad un massimo di 5 anni.
 5Le spese causate da provvedimenti presi a seguito di indicazioni false, inesatte o mancanti sono
 a carico dell’ente o della persona responsabile.
@@ -1205,16 +1179,14 @@ di categoria e gli Uffici dell’Amministrazione cantonale sono tenuti a collabo
 2La Sezione può delegare le rilevazioni dei dati delle aziende agricole giusta il Titolo XVI ai
 Comuni o a altri Enti, nella misura in cui la protezione dei dati sia garantita.
 3La Sezione è autorizzata a trasmettere all’IVVT, alle Condotte, all’UCT e al Servizio di cui all’art.
-17
+18
 16 cpv. 2 OPD i dati necessari allo svolgimento dei propri compiti.
 Obbligo di informare
-16
 17
+18
 
 Cpv. modificato dal R 27.4.2010, in vigore dal 4.5.2010 - BU 2010, 169.
 Cpv. modificato dal R 27.4.2010; in vigore dal 4.5.2010 - BU 2010, 169.
-
-18
 
 Art. 114 Il richiedente è tenuto a fornire alle autorità e agli organi competenti all’applicazione del
 Regolamento tutte le informazioni necessarie, a presentare i documenti giustificativi e a
@@ -1263,7 +1235,7 @@ una tassa in conformità dell’OPV.
 8La Sezione può esigere un anticipo equivalente alle presunte spese di cui al cpv. 1.
 DOC
 
-18
+19
 
 Art. 121 1L’uso delle DOC è soggetto al pagamento delle tasse fissate dall’IVVT.
 2Per le seguenti attività, le tasse di cui al cpv. 1 non possono superare:
@@ -1273,11 +1245,9 @@ fr. 100.-b)
 per vino analizzato;
 fr. 100.-c)
 per vino analizzato in sede di contestazione;
-fr. 1500.-18
+fr. 1500.-19
 
 Art. modificato dal R 27.4.2010; in vigore dal 4.5.2010 - BU 2010, 169.
-
-19
 
 all’ora per altri lavori, esclusi gli onorari di terzi
 fr. 150.-computati al costo effettivo;
@@ -1329,8 +1299,8 @@ Art. 125 1Le superfici vitate computate, definite dal previgente Regolamento sul
 iscritte nel Registro dei vigneti al momento dell’entrata in vigore del presente Regolamento, sono
 iscritte d’ufficio nel Catasto viticolo a condizione che la loro produzione per l’uso commerciale di
 vino non sia espressamente stata limitata.
-2…19
-3…20
+2…20
+3…21
 Condotte veterinarie
 Art. 126 Gli Statuti delle Condotte sono da adeguare alle normative del presente Regolamento
 entro 1 anno dall’entrata in vigore dello stesso.
@@ -1339,15 +1309,13 @@ Abrogazione
 Abrogazione
 Art. 127 Con l’entrata in vigore del presente Regolamento sono abrogati i seguenti regolamenti:
 a) Regolamento sulla terminologia agricola del 7 febbraio 1995;
-19
+20
 
 Cpv. abrogato dal R 23.11.2004; in vigore dal 1.10.2004 e sono applicabili a partire dalla vendemmia
 2004 - BU 2004, 409.
-20
+21
 Cpv. abrogato dal R 23.11.2004; in vigore dal 1.10.2004 e sono applicabili a partire dalla vendemmia
 2004 - BU 2004, 409.
-
-20
 
 b)
 c)
@@ -1379,13 +1347,11 @@ Capitolo V
 Entrata in vigore
 Entrata in vigore
 Art. 128 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-21
+22
 esecutivi ed entra immediatamente in vigore.
 
 Pubblicato nel BU 2004, 3.
 
-21
+22
 
 Entrata in vigore: 2 gennaio 2004 - BU 2004, 3.
-
-21
