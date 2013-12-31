@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "261.11"
 title: "Reglement zur Ausführung des Gesetzes vom 20. September 1967 über das Notariat"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/29189/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/29191/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6152"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ vom 7. Oktober 1986
 
 zur Ausführung des Gesetzes vom 20. September 1967 über
 das Notariat
-
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 20. September 1967 über das Notariat (NG),
 insbesondere auf dessen Artikel 80;
@@ -32,15 +31,20 @@ beschliesst:
 I. KAPITEL
 Organisation des Notariats
 Art. 1
+
 Erteilung des Patents (Art. 4 NG)
+
 1 Wer um die Erteilung eines Notariatspatents ersucht, hat dem Amt für
+
 Justiz (das Amt) folgende Unterlagen einzureichen:
 a) eine Bestätigung seiner Handlungsfähigkeit;
+
 b) ein Leumundszeugnis;
 c) einen Auszug aus dem Strafregister;
 d) einen Auszug der Register des Betreibungs- und des Konkursamtes;
 e) eine Wohnsitzbestätigung.
 2 Er muss ausserdem angeben, welche Sicherheiten er zu leisten gedenkt
+
 und an welchem Ort er sein Büro zu eröffnen gedenkt; ferner hat er
 1
 
@@ -67,15 +71,11 @@ des Kantons Freiburg treu zu sein, die Rechte und Freiheiten des Volkes
 und der Bürger zu ehren, die Staatsgesetze pünktlich zu befolgen und meine
 Amtspflichten getreulich und gewissenhaft zu erfüllen.»
 Art. 3
-
 Büro (Art. 9 NG)
-
 Neben seinem Hauptbüro kann ein Notar nur ein zweites Büro führen; er
 bedarf dazu der Genehmigung des Amtes.
 Art. 4
-
 Bibliothek
-
 Die Notare sind verpflichtet, in ihrem Büro die eidgenössischen und
 kantonalen Gesetzes- und Ausführungsvorschriften zu führen, welche die
 Ausübung ihres Amtes erfordert.
@@ -89,8 +89,6 @@ Art. 6
 
 Sicherheiten (Art. 11 NG)
 
-1
-
 Die Sicherheiten bestehen im Prinzip aus Bank- oder
 Versicherungsbürgschaften. Das Amt kann mit Zustimmung der
 Finanzverwaltung Sicherheiten entgegennehmen, welche in anderer Form
@@ -101,6 +99,7 @@ Aufbewahrung und wahrt die daraus entstehenden Rechte.
 3 Das Amt fordert auf Bescheid der Finanzverwaltung die Erneuerung oder
 Ergänzung von Sicherheiten, deren Wert oder Zuverlässigkeit nicht mehr
 ausreichend scheint.
+1
 
 2
 
@@ -115,11 +114,8 @@ weiteren zehn Jahren weitergeleistet oder aufrechterhalten werden.
 5 Ausserdem sind die Bestimmungen betreffend die von Staatsangestellten
 geforderten Sicherheiten sinngemäss anwendbar.
 Art. 7
-
 Depositen (Art. 27 NG)
-
 1 Der Notar ist verpflichtet, die ihm anvertrauten oder aus irgendeinem
-
 Grund kraft seiner beruflichen Tätigkeit in seinen Händen befindlichen
 Gelder und Vermögenswerte seiner Klienten und von Drittpersonen von
 seinen privaten getrennt zu halten.
@@ -131,14 +127,13 @@ ausserdem den Zins für Beträge, mit deren Zahlung er sich im Rückstand
 befindet (Art. 27 Abs. 2 und 32 Abs. 2 NG, 400 Abs. 2 OR).
 Art. 8
 Buchhaltung (Art. 28 NG)
-Der Notar führt über seine Forderungen und Schuldverhältnisse
+1 Der Notar führt über seine Forderungen und Schuldverhältnisse
 gegenüber Klienten und Drittpersonen, soweit sie von seiner beruflichen
 Tätigkeit herrühren, eine Buchhaltung nach kaufmännischen Grundsätzen.
 2 Er hat auch eine Hilfsbuchhaltung über seine Gebühren, Honorare,
 Auslagen und über die von Klienten bezahlten Provisionen zu führen.
 3 Die Bücher sind laufend nachzuführen.
 4 Die Inspektoren können diesbezüglich Weisungen erteilen.
-1
 
 Art. 9
 
@@ -148,7 +143,6 @@ Inspektion (Art. 36-37 NG)
 
 Dispens erteilt wurde, persönlich bei der Inspektion zugegen zu sein.
 2 Der Notar ist verpflichtet, jede Kontrolle betreffend die Führung seines
-
 Büros und die Einhaltung der gesetzlichen und reglementarischen
 Vorschriften, denen sein Beruf untersteht, zu ermöglichen.
 
@@ -194,13 +188,8 @@ Anlass geben.
 2 Die Vollmachten bleiben den Urkunden beigefügt. Falls es sich um
 allgemeine Vollmachten handelt, die zurückzugeben sind, ist eine
 beglaubigte Kopie (vorzugsweise eine Fotokopie) der Urkunde beizulegen.
-Art. 11a
-
-Kurzbeschreibung eines Grundstückes (Art. 49 Abs. 3 NG)
-
-1
-
-Neben dem im Gesetz vorgesehenen Fall können Gegenstand einer
+Art. 11a Kurzbeschreibung eines Grundstückes (Art. 49 Abs. 3 NG)
+1 Neben dem im Gesetz vorgesehenen Fall können Gegenstand einer
 abgekürzten
 Beschreibung
 sein:
@@ -216,16 +205,13 @@ Beschreibungen erlassen.
 
 4
 
-261.11
-
 Notariat – R
 
+261.11
+
 Art. 12
-
 Form der Urschriften (Art. 50 NG)
-
 1 Die Urschriften werden auf fliegende Blätter des Formats A4 geschrieben
-
 oder gedruckt. Die gedruckten Formulare der Kreditinstitute dürfen
 verwendet werden. Das Amt kann Vorschriften bezüglich der Qualität des
 Papiers erlassen.
@@ -240,11 +226,8 @@ Bezeichnung, zu erwähnen und den Auszug von den Parteien
 unterschreiben zu lassen. Für andere wichtige Beilagen, wie
 Gesellschaftsstatuten, geht der Notar in gleicher Weise vor.
 Art. 13
-
 Ausfertigungen (Art. 73-74 NG)
-
 1 Als Ausfertigungen werden handschriftliche, maschinengeschriebene (im
-
 Original) oder gedruckte Abschriften erstellt. Auch Doppel oder
 Fotokopien können ausgehändigt werden.
 2 Die Ausfertigungen erfolgen auf Format A4. Das Amt kann bezüglich der
@@ -252,13 +235,10 @@ Qualität des verwendeten Papiers Vorschriften erlassen.
 3 Der Notar hat bei der Ausfertigung der Abschriften darauf zu achten, dass
 das Berufsgeheimnis gewahrt bleibt.
 Art. 14
-
 Schreibmaterial und Formulare
-
 1 Das Amt kann nötigenfalls Vorschriften bezüglich des Schreibmaterials
-
 erlassen.
-Die Notariatskammer kann, in Übereinkunft mit dem Amt, für
+2 Die Notariatskammer kann, in Übereinkunft mit dem Amt, für
 Empfangsscheine bezüglich der Hinterlegung von Verfügungen von Todes
 wegen,
 für
@@ -268,8 +248,6 @@ Gebühren-,
 Honorarund
 Auslagenrechnungen und für Beurkundungsmitteilungen den Gebrauch von
 Formularen vorschreiben.
-
-2
 
 5
 
@@ -283,11 +261,18 @@ Art. 15
 
 Register (Art. 76 NG)
 a) Bezeichnung
+
 Der Notar führt folgende Register:
 – Register A: Urschriften und einfache Bescheinigungen, mit Ausnahme
 der Beglaubigungen und der Vidimi;
-– Register B: alle Urkunden betreffend Verfügungen von Todes wegen;
-– Register C: hinterlegte Titel.
+–
+
+Register B: alle Urkunden betreffend Verfügungen von Todes wegen;
+
+–
+
+Register C: hinterlegte Titel.
+
 Art. 16
 b) Inhalt
 1 Der Notar trägt täglich im dafür bestimmten Register, ohne leere
@@ -299,12 +284,10 @@ eigenhändigen Testamente (Art. 147 EGZGB) und der Urkunden betreffend
 ihre Eröffnung und ihren Rückzug.
 3 Die Register sind mit einem alphabetischen Verzeichnis zu versehen.
 4 Das Amt kann Anweisungen betreffend den Inhalt der Register erteilen.
+
 Art. 17
-
 Aufbewahrung der Urkunden (Art. 70, 76 NG)
-
 1 Die Urschriften und ihre Beilagen sind zu binden oder nach einem vom
-
 Amt zugelassenen System abzulegen.
 2 Dasselbe gilt für die Kopien der Urkunden in einfacher Bescheinigung.
 3 Die Vollmacht zur Errichtung einer Bürgschaft (Art. 493 Abs. 6 OR) ist
@@ -329,9 +312,7 @@ Notariat – R
 sowie die hinterlegten Titel sind gegen Feuer und Diebstahl geschützt
 aufzubewahren.
 Art. 18
-
 Nummerierung (Art. 76 NG)
-
 Die Urkunden sind mit der Bezeichnung des Registers und der Nummer,
 unter welcher sie eingetragen sind, zu versehen.
 Art. 19
@@ -360,7 +341,6 @@ Eigentum an Urkunden und Registern
 
 der Notare anvertrautes öffentliches Eigentum.
 2 Falls eine Urkunde von mehreren Notaren aufgenommen wird, muss aus
-
 ihr hervorgehen, welcher Notar die Urschrift aufbewahrt; die anderen
 Notare haben eine Abschrift aufzubewahren.
 IV. KAPITEL
@@ -378,37 +358,34 @@ und anderen Dokumente aufnehmen.
 261.11
 
 Notariat – R
-2
 
 Diese werden bei Tod und Entzug des Patentes sofort durch den
 Friedensrichter unter Siegel gelegt.
+
+2
+
 Art. 22
-
 b) Hinterlegung
-
-1
-
 Die Register, Urkunden und Notariatssiegel werden ins Staatsarchiv
 verbracht, mit Ausnahme der Testamente und Erbverträge, die noch nicht
 eröffnet wurden oder bei denen die Erblasser noch leben, sowie des
 entsprechenden Registers.
 2 Akten, die nicht im Staatsarchiv hinterlegt werden müssen, werden einem
 vom Amt bezeichneten Notar übergeben.
+1
+
 Art. 23
-
 Liquidation
-
 1 Der bezeichnete Notar trifft alle anderen zweckmässigen Massnahmen zur
-
 Liquidation des Büros.
 2 Er übergibt insbesondere Ausfertigungen und Titel den Berechtigten und
-
 sorgt für die Hinterlegung der Akten im Staatsarchiv, und zwar innerhalb
 einer Frist von sechs Monaten, es sei denn, das Amt habe eine
 Verlängerung bewilligt.
 3 Er setzt das Amt über den Abschluss der Liquidation in Kenntnis.
 4 Der bezeichnete Notar ist ermächtigt, später verlangte Ausfertigungen zu
 erstellen.
+
 Art. 24
 
 Amtseinstellung eines Notars (Art. 13bis, 42 NG)
@@ -426,22 +403,21 @@ Art. 26
 Kosten
 1 Die Kosten der Inventaraufnahme in einem Notariatsbüro gehen zu Lasten
 des Notars oder seiner Erben.
-2 Zu Lasten des Notars gehen auch die Kosten ausserordentlicher
-Inspektionen, die durch den Zustand seines Büros oder durch sein
-Verhalten bedingt sind.
+2 Zu Lasten des Notars gehen auch die Kosten der Inspektionen seines
+Büros.
+
 8
 
 261.11
 
 Notariat – R
+
+Die Inventaraufnahme- und Inspektionskosten betragen 500–1000
+Franken, ohne Auslagen.
 3
 
-Die Kosten für Inventar und ausserordentliche Inspektion werden
-zwischen 100 und 1000 Franken, Auslagen nicht inbegriffen, festgelegt.
 Art. 27
-
 Aufhebung
-
 Die Ausführungsverordnung vom 29. Dezember 1967 zum Gesetz über das
 Notariat vom 20. September 1967 wird aufgehoben.
 Art. 28
@@ -454,9 +430,10 @@ Art. 29
 Inkrafttreten
 
 1 Dieses Reglement tritt am 1. November 1986 in Kraft.
-2
 
 Es ist im Amtsblatt zu veröffentlichen, in die Amtliche
 Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
+
+2
 
 9
