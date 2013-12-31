@@ -3,324 +3,202 @@ jurisdiction: "GR"
 number: "760.150"
 title: "Kantonale Fischereiverordnung"
 lang: "rm"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/42451/rm"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/263359/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8001"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-760.150
-
 Ordinaziun chantunala da pestga (OCP)
-sa basond sin l'art. 30 al. 1 da la lescha chantunala da pestga dals 26 da
-november 2000 1)
+
+dals 06-11-2001 (versiun dals 01-01-2014)
+
+sa basond sin l'art. 30 al. 1 da la lescha chantunala da pestga dals 26 da november 2000[^1]
+
 relaschada da la regenza ils 6 da november 2001
 
-I.
+# 1. Emissiun da las patentas da pestga
 
-Emissiun da las patentas da pestga
+###### Art. 1 Surveglianza, organisaziun
 
-Art. 1
-L'emissiun da las patentas chantunalas da pestga vegn fatga sut la Surveglianza,
-surveglianza da l'uffizi da chatscha e pestga (uffizi). Quel dat las organisaziun
-directivas administrativas necessarias als posts d'emissiun.
-Art. 2 2)
-1
-Las patentas da pestga pon vegnir retratgas tar ils posts d'emissiun da Posts d'emissiun,
-termin da
-patentas ch'èn vegnids designads da l'uffizi da chatscha e pestga.
-l'emissiun
-2
-L'uffizi publitgescha ils posts d'emissiun da patentas en il fegl uffizial
-dal chantun.
-3 3)
-L'emissiun da la patenta ha lieu a partir dals 15 da schaner.
-Art. 3
-1 5)
-Per retrair la patenta da pestga ston vegnir preschentads als posts 4)Retratga da la
-da pestga
-d'emissiun in document persunal valaivel sco er in attest davart las patenta
-1. premissas
-enconuschientschas da la materia a norma da l'artitgel 9 da questa generalas
-ordinaziun.
-2
-… 6)
-3
-… 7)
-Art. 4 8)
-Las pestgadras ed ils pestgaders che han lur domicil en il chantun 2. conferma
-Grischun ston confermar quai persunalmain ed en scrit sin il formular ch'è dal domicil
-1) DG 760.100
-2) versiun tenor CR dals 17 da november 2009; entrà en vigur il 1. da schaner 2010
-3) versiun tenor CR dals 24 da zercladur 2008; entrà en vigur il 1. da schaner 2009
-4) versiun tenor CR dals 24 da zercladur 2008; entrà en vigur il 1. da schaner 2009
-5) versiun tenor CR dals 24 da zercladur 2008; entrà en vigur il 1. da schaner 2009
-6) abolì tenor CR dals 24 da zercladur 2008; entrà en vigur il 1. da schaner 2009
-7) abolì tenor CR dals 24 da zercladur 2008; entrà en vigur il 1. da schaner 2009
-8) versiun tenor CR dals 24 da zercladur 2008; entrà en vigur il 1. da schaner 2009
+<sup>1</sup> L'emissiun da las patentas chantunalas da pestga vegn fatga sut la surveglianza da l'uffizi da chatscha e pestga (uffizi). Quel dat las directivas administrativas necessarias als posts d'emissiun.
 
-1-1-2011
+###### Art. 2 \* Posts d'emissiun, termin da l'emissiun
 
-1
+<sup>1</sup> Las patentas da pestga pon vegnir retratgas tar ils posts d'emissiun da patentas ch'èn vegnids designads da l'uffizi da chatscha e pestga.
 
-760.150
+<sup>2</sup> L'uffizi publitgescha ils posts d'emissiun da patentas en il fegl uffizial dal chantun.
 
-Ordinaziun chantunala da pestga
-previs per quai cur ch'ellas ed els retiran la patenta da pestga
-correspundenta.
+<sup>3</sup> L'emissiun da la patenta ha lieu a partir dals 15 da schaner. \*
 
-Documents 1)
+###### Art. 3 Retratga da la patenta da pestga 1. premissas generalas \*
 
-Controlla da las
-indicaziuns
+<sup>1</sup> Per retrair la patenta da pestga ston vegnir preschentads als posts d'emissiun in document persunal valaivel sco er in attest davart las enconuschientschas da la materia a norma da l'artitgel 9 da questa ordinaziun. \*
 
-Art. 5
-1 2)
-Cur ch'ellas ed els van a pestgar, ston las pestgadras ed ils pestgaders
-avair cun sai la patenta da pestga ed in document persunal e sin dumonda
-ston ellas ed els mussar quels als organs da surveglianza da pestga.
-2
-... 3)
-Art. 6
-1
-Sch'igl exista in suspect motivà che las datas persunalas na constettian
-betg u ch'i dettia in motiv da refusa areguard la patenta tenor l'artitgel 7 da
-la lescha chantunala da pestga, pon ils posts d'emissiun pretender da las
-persunas respectivas ch'ellas preschentian ulteriurs documents per
-controllar las indicaziuns.
-2
-Ils posts d'emissiun han ultra da quai il dretg da refusar l'emissiun da la
-patenta da pestga fin ch'ils fatgs èn sclerids. En quests cas han las
-persunas pertutgadas il dretg da pretender da l'uffizi ina disposiziun da
-constataziun correspundenta.
+<sup>2</sup> … \*
 
-II.
-Surveglianza
+<sup>3</sup> … \*
 
-Curs per giuvnas
-e per giuvens sco
-er per
-principiantas e
-per principiants
+###### Art. 4 \* 2. conferma dal domicil
 
-Scolaziun
+<sup>1</sup> Las pestgadras ed ils pestgaders che han lur domicil en il chantun Grischun ston confermar quai persunalmain ed en scrit sin il formular ch'è previs per quai cur ch'ellas ed els retiran la patenta da pestga correspundenta.
 
-Art. 7
-La surveglianza da la scolaziun e da la furmaziun supplementara da las
-pestgadras e dals pestgaders è chaussa da l'uffizi da chatscha e pestga
-(uffizi).
-Art. 8
-1
-Ensemen cun la federaziun chantunala da pestga organisescha l'uffizi
-annualmain curs da pestgar per giuvnas e per giuvens sco er per
-principiantas e per principiants.
-2 4)
-Las participantas ed ils participants che reusseschan il curs cun
-success, survegnan in attest davart las enconuschientschas da la materia en
-il senn da l'artitgel 5a da l'ordinaziun tar la lescha federala davart la
-pestga.
+###### Art. 5 Documents \*
 
-1) versiun tenor CR dals 24 da zercladur 2008; entrà en vigur il 1. da schaner 2009
-2) versiun tenor CR dals 24 da zercladur 2008; entrà en vigur il 1. da schaner 2009
-3) abolì tenor CR dals 24 da zercladur 2008; entrà en vigur il 1. da schaner 2009
-4) versiun tenor CR dals 24 da zercladur 2008; entrà en vigur il 1. da schaner 2009
+<sup>1</sup> Cur ch'ellas ed els van a pestgar, ston las pestgadras ed ils pestgaders avair cun sai la patenta da pestga ed in document persunal valaivel. Tgi che conserva peschs, sto ultra da quai avair cun sai l'attest davart las enconuschientschas da la materia. \*
 
-2
+<sup>2</sup> La patenta da pestga ed ils documents ston vegnir preschentads sin dumonda als organs da surveglianza da pestga. \*
 
-1-1-2011
+###### Art. 6 Controlla da las indicaziuns
 
-Ordinaziun chantunala da pestga
+<sup>1</sup> Sch'igl exista in suspect motivà che las datas persunalas na constettian betg u ch'i dettia in motiv da refusa areguard la patenta tenor l'artitgel 7 da la lescha chantunala da pestga, pon ils posts d'emissiun pretender da las persunas respectivas ch'ellas preschentian ulteriurs documents per controllar las indicaziuns.
 
-760.150
+<sup>2</sup> Ils posts d'emissiun han ultra da quai il dretg da refusar l'emissiun da la patenta da pestga fin ch'ils fatgs èn sclerids. En quests cas han las persunas pertutgadas il dretg da pretender da l'uffizi ina disposiziun da constataziun correspundenta.
 
-Art. 9 1)
-1
-La patenta d'in onn e la patenta d'in mais pon vegnir retratgas mo da Attest davart las
-titularas e da titulars d'in attest davart las enconuschientschas da la enconuschientsch
-as da la materia
-materia.
-2
-L'attest davart las enconuschientschas da la materia po vegnir obtegnì
-mo en il rom d'in curs chantunal da pestgar per giuvnas e per giuvens sco
-er per principiantas e per principiants ed el dastga vegnir dà mo da
-purschidras e da purschiders da curs ch'èn vegnids certifitgads per quai da
-la confederaziun.
-3
-Attests davart las enconuschientschas da la materia cun
-renconuschientscha federala u attests che vegnan renconuschids sco
-equivalents da la confederaziun autoriseschan las titularas ed ils titulars er
-da retrair patentas da chatscha en il chantun Grischun.
-4
-Las persunas che retiran patentas d'ina validitad da main che in mais
-survegnan dals posts ch'emettan las patentas ina infurmaziun en scrit
-davart ina pestga che correspunda a la protecziun dals animals.
+# 2. Scolaziun
 
-III.
+###### Art. 7 Surveglianza
 
-Cumpetenza per conceder las permissiuns dal dretg da
-pestga
+<sup>1</sup> La surveglianza da la scolaziun e da la furmaziun supplementara da las pestgadras e dals pestgaders è chaussa da l'uffizi da chatscha e pestga (uffizi).
 
-Art. 10
-Cumpetent per conceder permissiuns dal dretg da pestga è l'uffizi da Clausula generala
-chatscha e pestga (uffizi), uschenavant che las disposiziuns qua sutvart,
-che l'ulteriur dretg chantunal u ch'il dretg federal na cuntegnan nagin'autra
-regulaziun da cumpetenza.
-Art. 11
-Sche la dumonda per ina permissiun dal dretg da pestga stat en connex Autoritads
-cun in project ch'è suttamess ad ina procedura chantunala da concessiun u d'approvaziun
-tenor la
-d'approvaziun da dretg spezial, è l'autoritad d'approvaziun respectiva er legislaziun
-speziala
-cumpetenta per conceder la permissiun dal dretg da pestga.
-Art. 12
-Sch'i dat in connex tranter la dumonda per ina permissiun dal dretg da Permissiuns dal
-davart la
-pestga cun in project che basegna ina permissiun dal dretg davart la dretg
-protecziun da las
-protecziun da las auas tenor l'artitgel 7 alineas 1 e 2, l'artitgel 37 alinea 3, auas
-l'artitgel 38 alinea 2, l'artitgel 39 alinea 2, l'artitgel 40 alinea 2, l'artitgel 41
-alinea 1 u tenor l'artitgel 44 alinea 1 da la lescha federala davart la
-protecziun da las auas 2), è l'autoritad chantunala ch'è cumpetenta per
-1) versiun da l'alinea 1 e da la marginala sco er integraziun dals alineas 2 fin 4
+###### Art. 8 Curs per giuvnas e per giuvens sco er per principiantas e per principiants
 
-tenor CR dals 24 da zercladur 2008; entrà en vigur il 1. da schaner 2009
-2) CS 814.20
+<sup>1</sup> Ensemen cun la federaziun chantunala da pestga organisescha l'uffizi annualmain curs da pestgar per giuvnas e per giuvens sco er per principiantas e per principiants.
 
-1-1-2011
+<sup>2</sup> Las participantas ed ils participants che reusseschan il curs cun success, survegnan in attest davart las enconuschientschas da la materia en il senn da l'artitgel 5a da l'ordinaziun tar la lescha federala davart la pestga. \*
 
-3
+###### Art. 9 Attest davart las enconuschientschas da la materia \*
 
-760.150
+<sup>1</sup> La patenta d'ina stagiun e la patenta d'in mais pon vegnir retratgas mo da titularas e da titulars d'in attest davart las enconuschientschas da la materia. \*
 
-Ordinaziun chantunala da pestga
-conceder la permissiun dal dretg davart la protecziun da las auas
-responsabla er per conceder la permissiun dal dretg da pestga,
-uschenavant ch'il project n'è betg suttamess ad ina procedura tenor
-l'artitgel 11 da questa ordinaziun.
+<sup>2</sup> L'attest davart las enconuschientschas da la materia po vegnir obtegnì mo en il rom d'in curs chantunal da pestgar per giuvnas e per giuvens sco er per principiantas e per principiants ed el dastga vegnir dà mo da purschidras e da purschiders da curs ch'èn vegnids certifitgads per quai da la confederaziun. \*
 
-Edifizis e
-stabiliments
-ordaifer las zonas
-da construcziun
+<sup>3</sup> Attests davart las enconuschientschas da la materia cun renconuschientscha federala u attests che vegnan renconuschids sco equivalents da la confederaziun autoriseschan las titularas ed ils titulars er da retrair patentas da chatscha en il chantun Grischun. \*
 
-Art. 13 1)
-Sche la dumonda per ina permissiun dal dretg da pestga stat en connex
-cun in project ch'è suttamess a la procedura d'examinaziun chantunala per
-edifizis e stabiliments ordaifer las zonas da construcziun, è l'uffizi
-chantunal per il svilup dal territori er cumpetent per conceder la
-permissiun dal dretg da pestga, uschenavant ch'il project na basegna betg
-a medem temp ina permissiun tenor l'artitgel 12 da questa ordinaziun.
+<sup>4</sup> Las persunas che retiran patentas d'ina validitad da main che in mais survegnan dals posts ch'emettan las patentas ina infurmaziun en scrit davart ina pestga che correspunda a la protecziun dals animals. \*
 
-IV.
-Repopulaziun da
-las auas
-1. procedura da
-permissiun
+# 3. Cumpetenza per conceder las permissiuns dal dretg da pestga
 
-2. decisiun
+###### Art. 10 Clausula generala
 
-Certificat
+<sup>1</sup> Cumpetent per conceder permissiuns dal dretg da pestga è l'uffizi da chatscha e pestga (uffizi), uschenavant che las disposiziuns qua sutvart, che l'ulteriur dretg chantunal u ch'il dretg federal na cuntegnan nagin'autra regulaziun da cumpetenza.
 
-Ulteriuras
-disposiziuns
+###### Art. 11 Autoritads d'approvaziun tenor la legislaziun speziala
 
-Dretgs spezials da pestga
+<sup>1</sup> Sche la dumonda per ina permissiun dal dretg da pestga stat en connex cun in project ch'è suttamess ad ina procedura chantunala da concessiun u d'approvaziun da dretg spezial, è l'autoritad d'approvaziun respectiva er cumpetenta per conceder la permissiun dal dretg da pestga.
 
-Art. 14
-1 2)
-Las titularas ed ils titulars da dretgs spezials da pestga ston dumandar
-la permissiun da l'uffizi da chatscha e pestga (uffizi) per repopular las auas
-respectivas.
-2
-Sche la repopulaziun è previsa, ston las dumondas vegnir inoltradas a
-l'autoritad da permissiun mintgamai fin la fin da december da l'onn
-precedent. Dal rest relascha l'uffizi las disposiziuns necessarias per
-inoltrar las dumondas.
-Art. 15
-L'uffizi examinescha las dumondas e communitgescha sia decisiun a las
-titularas ed als titulars da dretgs spezials da pestga cun ina disposiziun.
-Art. 16
-1
-Sche las titularas u ils titulars da dretgs spezials da pestga permettan a
-terzas persunas d'exercitar la pestga en las auas respectivas, ston ellas ed
-els emetter in certificat da pestga per las persunas autorisadas.
-2
-L'uffizi relascha las directivas necessarias davart l'emissiun dals
-certificats.
-Art. 17 3)
-Ils artitgels 3 e 5, 9 fin 13 sco er 18 e 19 da questa ordinaziun valan er per
-auas cun dretgs spezials da pestga.
+###### Art. 12 Permissiuns dal dretg davart la protecziun da las auas
 
-1) versiun tenor CR dals 24 da zercladur 2008; entrà en vigur il 1. da schaner 2009
-2) approvà ils 28 da december 2001 dal departament federal per ambient, traffic,
+<sup>1</sup> Sch'i dat in connex tranter la dumonda per ina permissiun dal dretg da pestga cun in project che basegna ina permissiun dal dretg davart la protecziun da las auas tenor l'artitgel 7 alineas 1 e 2, l'artitgel 37 alinea 3, l'artitgel 38 alinea 2, l'artitgel 39 alinea 2, l'artitgel 40 alinea 2, l'artitgel 41 alinea 1 u tenor l'artitgel 44 alinea 1 da la lescha federala davart la protecziun da las auas[^2], è l'autoritad chantunala ch'è cumpetenta per conceder la permissiun dal dretg davart la protecziun da las auas responsabla er per conceder la permissiun dal dretg da pestga, uschenavant ch'il project n'è betg suttamess ad ina procedura tenor l'artitgel 11 da questa ordinaziun.
 
-energia e communicaziun
-3) versiun tenor CR dals 24 da zercladur 2008; entrà en vigur il 1. da schaner 2009
+###### Art. 13 \* Edifizis e stabiliments ordaifer las zonas da construcziun
 
-4
+<sup>1</sup> Sche la dumonda per ina permissiun dal dretg da pestga stat en connex cun in project ch'è suttamess a la procedura d'examinaziun chantunala per edifizis e stabiliments ordaifer las zonas da construcziun, è l'uffizi chantunal per il svilup dal territori er cumpetent per conceder la permissiun dal dretg da pestga, uschenavant ch'il project na basegna betg a medem temp ina permissiun tenor l'artitgel 12 da questa ordinaziun.
 
-1-1-2011
+# 4. Dretgs spezials da pestga
 
-Ordinaziun chantunala da pestga
+###### Art. 14 Repopulaziun da las auas 1. procedura da permissiun
 
-V.
+<sup>1</sup> [^3], Las titularas ed ils titulars da dretgs spezials da pestga ston dumandar la permissiun da l'uffizi da chatscha e pestga (uffizi) per repopular las auas respectivas.
 
-760.150
+<sup>2</sup> Sche la repopulaziun è previsa, ston las dumondas vegnir inoltradas a l'autoritad da permissiun mintgamai fin la fin da december da l'onn precedent. Dal rest relascha l'uffizi las disposiziuns necessarias per inoltrar las dumondas.
 
-Surveglianza da la pestga
+###### Art. 15 2. decisiun
 
-Art. 18
-1 1)
-Las incumbensas e las cumpetenzas da la scheffa u dal schef da l'uffizi Posiziun dals
-uffizials
-da chatscha e pestga, da las survegliadras e dals survegliaders da pestga organs
-da surveglianza
-chantunals, dals organs chantunals da surveglianza da chatscha, da la da pestga
-polizia chantunala e da las guardias dal parc naziunal sa drizzan tenor la
-procedura penala chantunala 2) e tenor la legislaziun introductiva
-chantunala 3).
-2
-Ellas ed els ston particularmain denunziar tut las cuntravenziuns cunter
-la legislaziun da pestga, da las qualas ellas ed els han enconuschientscha,
-far las emprimas retschertgas tar il suspect d'in act chastiabel, constatar e
-segirar ils fastizs da l'act sco er prender tut las mesiras urgentas per eruir
-l'autura u l'autur dal delict. Per quest intent han ellas ed els spezialmain
-l'autorisaziun da sa laschar mussar ils certificats da pestga, ils recipients,
-las tastgas ed ils meds da transport sco er da segirar peschs pigliads
-illegalmain ed utensils da pestgar sco er utensils auxiliars duvrads
-illegalmain.
-Art.
+<sup>1</sup> L'uffizi examinescha las dumondas e communitgescha sia decisiun a las titularas ed als titulars da dretgs spezials da pestga cun ina disposiziun.
 
-19 4)
+###### Art. 16 Certificat
 
-VI.
+<sup>1</sup> Sche las titularas u ils titulars da dretgs spezials da pestga permettan a terzas persunas d'exercitar la pestga en las auas respectivas, ston ellas ed els emetter in certificat da pestga per las persunas autorisadas.
 
-Disposiziuns finalas
+<sup>2</sup> L'uffizi relascha las directivas necessarias davart l'emissiun dals certificats.
 
-Art. 20
-Las disposiziuns executivas tar la lescha chantunala da pestga dals 28 da Aboliziun dal
-dretg vertent
-favrer 1994 5) vegnan abolidas.
-Art.
+###### Art. 17 \* Ulteriuras disposiziuns
 
-21 6)
+<sup>1</sup> Ils artitgels 3 e 5, 9 fin 13 sco er 18 e 19 da questa ordinaziun valan er per auas cun dretgs spezials da pestga.
 
-Art. 22 7)
-Questa ordinaziun entra en vigur il 1. da schaner 2002.
+# 5. Surveglianza da la pestga
 
-Entrada en vigur
+###### Art. 18 Posiziun dals organs uffizials da surveglianza da pestga
 
-1) versiun tenor la cifra 9 da l'agiunta tar la ORtLItCPP, FUC 2010, 4816; entrà en
+<sup>1</sup> Las incumbensas e las cumpetenzas da la scheffa u dal schef da l'uffizi da chatscha e pestga, da las survegliadras e dals survegliaders da pestga chantunals, dals organs chantunals da surveglianza da chatscha, da la polizia chantunala e da las guardias dal parc naziunal sa drizzan tenor la procedura penala chantunala[^4] e tenor la legislaziun introductiva chantunala[^5]. \*
 
-vigur il 1. da schaner 2011
-2) CS 312.0
-3) DG 550.100
-4) abolì tenor CR dals 17 da november 2009; entrà en vigur il 1. da schaner 2010
-5) CUL 1994, 2919, CUL 1996, 3773, CUL 1998, 4293 e CUL 1999, 4482
-6) abolì tenor CR dals 24 da zercladur 2008; entrà en vigur il 1. da schaner 2009
-7) approvà ils 28 da december 2001 dal departament federal per ambient, traffic,
+<sup>2</sup> Ellas ed els ston particularmain denunziar tut las cuntravenziuns cunter la legislaziun da pestga, da las qualas ellas ed els han enconuschientscha, far las emprimas retschertgas tar il suspect d'in act chastiabel, constatar e segirar ils fastizs da l'act sco er prender tut las mesiras urgentas per eruir l'autura u l'autur dal delict. Per quest intent han ellas ed els spezialmain l'autorisaziun da sa laschar mussar ils certificats da pestga, ils recipients, las tastgas ed ils meds da transport sco er da segirar peschs pigliads illegalmain ed utensils da pestgar sco er utensils auxiliars duvrads illegalmain.
 
-energia e communicaziun
-1-1-2011
+###### Art. 19 \*…
 
-5
+# 6. Disposiziuns finalas
+
+###### Art. 20 Aboliziun dal dretg vertent
+
+<sup>1</sup> Las disposiziuns executivas tar la lescha chantunala da pestga dals 28 da favrer 1994[^6] vegnan abolidas.
+
+###### Art. 21 \*…
+
+###### Art. 22 Entrada en vigur [^7],
+
+<sup>1</sup> Questa ordinaziun entra en vigur il 1. da schaner 2002.
+
+Tabella da las modificaziuns - tenor conclus
+
+| Conclus | Entrada en vigur | Element | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| 06-11-2001 | 01-01-2002 | relasch | emprima versiun | - |
+| 24-06-2008 | 01-01-2009 | Art. 2 al. 3 | midada | - |
+| 24-06-2008 | 01-01-2009 | Art. 3 | midada dal titel | - |
+| 24-06-2008 | 01-01-2009 | Art. 3 al. 1 | midada | - |
+| 24-06-2008 | 01-01-2009 | Art. 3 al. 2 | aboliziun | - |
+| 24-06-2008 | 01-01-2009 | Art. 3 al. 3 | aboliziun | - |
+| 24-06-2008 | 01-01-2009 | Art. 4 | revisiun totala | - |
+| 24-06-2008 | 01-01-2009 | Art. 5 | midada dal titel | - |
+| 24-06-2008 | 01-01-2009 | Art. 8 al. 2 | midada | - |
+| 24-06-2008 | 01-01-2009 | Art. 9 | midada dal titel | - |
+| 24-06-2008 | 01-01-2009 | Art. 9 al. 1 | midada | - |
+| 24-06-2008 | 01-01-2009 | Art. 9 al. 2 | integraziun | - |
+| 24-06-2008 | 01-01-2009 | Art. 9 al. 3 | integraziun | - |
+| 24-06-2008 | 01-01-2009 | Art. 9 al. 4 | integraziun | - |
+| 24-06-2008 | 01-01-2009 | Art. 13 | revisiun totala | - |
+| 24-06-2008 | 01-01-2009 | Art. 17 | revisiun totala | - |
+| 24-06-2008 | 01-01-2009 | Art. 21 | aboliziun | - |
+| 17-11-2009 | 01-01-2010 | Art. 2 | revisiun totala | - |
+| 17-11-2009 | 01-01-2010 | Art. 19 | aboliziun | - |
+| 21-12-2010 | 01-01-2011 | Art. 18 al. 1 | midada | 2010, 4816 |
+| 29-10-2013 | 01-01-2014 | Art. 5 al. 1 | midada | - |
+| 29-10-2013 | 01-01-2014 | Art. 5 al. 2 | midada | - |
+| 29-10-2013 | 01-01-2014 | Art. 9 al. 1 | midada | - |
+
+Tabella da las modificaziuns - tenor element
+
+| Element | Conclus | Entrada en vigur | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| relasch | 06-11-2001 | 01-01-2002 | emprima versiun | - |
+| Art. 2 | 17-11-2009 | 01-01-2010 | revisiun totala | - |
+| Art. 2 al. 3 | 24-06-2008 | 01-01-2009 | midada | - |
+| Art. 3 | 24-06-2008 | 01-01-2009 | midada dal titel | - |
+| Art. 3 al. 1 | 24-06-2008 | 01-01-2009 | midada | - |
+| Art. 3 al. 2 | 24-06-2008 | 01-01-2009 | aboliziun | - |
+| Art. 3 al. 3 | 24-06-2008 | 01-01-2009 | aboliziun | - |
+| Art. 4 | 24-06-2008 | 01-01-2009 | revisiun totala | - |
+| Art. 5 | 24-06-2008 | 01-01-2009 | midada dal titel | - |
+| Art. 5 al. 1 | 29-10-2013 | 01-01-2014 | midada | - |
+| Art. 5 al. 2 | 29-10-2013 | 01-01-2014 | midada | - |
+| Art. 8 al. 2 | 24-06-2008 | 01-01-2009 | midada | - |
+| Art. 9 | 24-06-2008 | 01-01-2009 | midada dal titel | - |
+| Art. 9 al. 1 | 24-06-2008 | 01-01-2009 | midada | - |
+| Art. 9 al. 1 | 29-10-2013 | 01-01-2014 | midada | - |
+| Art. 9 al. 2 | 24-06-2008 | 01-01-2009 | integraziun | - |
+| Art. 9 al. 3 | 24-06-2008 | 01-01-2009 | integraziun | - |
+| Art. 9 al. 4 | 24-06-2008 | 01-01-2009 | integraziun | - |
+| Art. 13 | 24-06-2008 | 01-01-2009 | revisiun totala | - |
+| Art. 17 | 24-06-2008 | 01-01-2009 | revisiun totala | - |
+| Art. 18 al. 1 | 21-12-2010 | 01-01-2011 | midada | 2010, 4816 |
+| Art. 19 | 17-11-2009 | 01-01-2010 | aboliziun | - |
+| Art. 21 | 24-06-2008 | 01-01-2009 | aboliziun | - |
+
+[^1]: DG 760.100
+[^2]: CS 814.20
+[^3]: Approvà ils 28 da december 2001 dal departament federal per ambient, traffic, energia e communicaziun.
+[^4]: CS 312.0
+[^5]: DG 550.100
+[^6]: CUL 1994, 2919, CUL 1996, 3773, CUL 1998, 4293 e CUL 1999, 4482
+[^7]: Approvà ils 28 da december 2001 dal departament federal per ambient, traffic, energia e communicaziun.
