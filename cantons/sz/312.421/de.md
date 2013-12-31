@@ -1,23 +1,23 @@
 ---
 jurisdiction: "SZ"
 number: "312.421"
-title: "Vollzugsverordnung zur Veterinärverordnung"
+title: "Veterinärverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/82026/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82030/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16642"
 format: "pdf"
 ---
 
 312.421
-Vollzugsverordnung zur Veterinärverordnung
+Veterinärverordnung (VetV)
 
 1
 
 (Vom 14. Februar 2012)
 
 Der Regierungsrat des Kantons Schwyz,
-gestützt auf § 46 Abs. 1 der Veterinärverordnung vom 26. Oktober 2011,2
+gestützt auf § 46 Abs. 1 des Veterinärgesetzes vom 26. Oktober 2011, 2
 
 beschliesst:
 §1
@@ -30,8 +30,7 @@ a) den kranken Tieren nicht die nötige Behandlung und Pflege zuteilwurde,
 insbesondere wenn kein Tierarzt zugezogen oder Haltevorschriften missachtet wurden;
 b) der Verwertungsertrag durch fahrlässiges Verhalten des Tierhalters beeinträchtigt wurde;
 c) bei umgestandenen oder geschlachteten Tieren Unterlagen zur Sicherung
-der Diagnose, wie tierärztliche Befunde, Sektionsberichte, Laborbefunde
-oder für die Schätzung nötige Unterlagen bezüglich Abstammung, Milchleistung, Trächtigkeit usw. nicht oder nur teilweise vorliegen;
+der Diagnose, wie tierärztliche Befunde, Sektionsberichte, Laborbefunde oder für die Schätzung nötige Unterlagen bezüglich Abstammung, Milchleistung, Trächtigkeit usw. nicht oder nur teilweise vorliegen;
 d) Tierhalterbeiträge nicht entrichtet werden.
 §2
 
@@ -57,10 +56,11 @@ Die Tierkörperbeseitigungsanlage ist die Tiermehlfabrik Bazenheid.
 Notschlachtlokale
 
 Notschlachtlokale bestehen in:
-a) Einsiedeln: für den Bezirk Einsiedeln und die Gemeinden Unteriberg, Oberiberg und Alpthal;
+a) Einsiedeln: für den Bezirk Einsiedeln und die Gemeinden Unteriberg,
+Oberiberg und Alpthal;
 b) Schwyz: für die übrigen Gemeinden des Bezirks Schwyz sowie die Bezirke
 Gersau und Küssnacht;
-SRSZ 1.2.2013
+SRSZ 1.1.2015
 
 1
 
@@ -98,7 +98,6 @@ b) Besamungstechniker.
 
 Besamungstechniker
 
-1
 Besamungstechniker sind berechtigt, die Besamungstauglichkeit festzustellen
 und Samen zu übertragen.
 2
@@ -106,6 +105,7 @@ Sie sind nicht berechtigt, weitere Diagnosen zu stellen oder weitere Eingriffe
 und Behandlungen durchzuführen.
 3
 Sie üben ihre Tätigkeit innerhalb ihrer Kompetenzen sorgfältig aus. Bei Verdacht auf Krankheiten haben sie einen Tierarzt beizuziehen.
+1
 
 §8
 
@@ -120,8 +120,9 @@ räumlichen Verhältnisse, der Mitglieder oder der fachtechnisch verantwortliche
 
 Kosten der Tierseuchenbekämpfung
 
-1
 Als Kosten der Tierseuchenbekämpfung gelten insbesondere die Aufwendungen für:
+
+1
 
 2
 
@@ -158,13 +159,13 @@ dem Kanton jährlich pro Einwohner einen Beitrag von Fr. 2.50 zu entrichten.
 
 Tierhalterbeiträge
 
-1
 Von den Tierhaltern werden jährlich folgende Beiträge erhoben, sofern die
 Gesamtsumme der einzufordernden Beiträge Fr. 20.-- übersteigt:
 a) je Grossvieheinheit
 Fr. 6.-b) je Bienenvolk
 Fr. 1.-2
-Für die Anzahl der Grossvieheinheiten ist die Berechnungsmethode der Landwirtschaftlichen Begriffsverordnung3 und der Direktzahlungsverordnung4 massgebend.
+Für die Anzahl der Grossvieheinheiten ist die Berechnungsmethode der Landwirtschaftlichen Begriffsverordnung 3 und der Direktzahlungsverordnung 4 massgebend.
+1
 
 § 12
 
@@ -172,10 +173,10 @@ Aufhebung bisherigen Rechts
 
 Mit Inkrafttreten dieser Verordnung werden aufgehoben:
 a) Verordnung zur Kantonalen Vollzugsverordnung zum Bundesgesetz über die
-Bekämpfung von Tierseuchen vom 5. Februar 1992;5
+Bekämpfung von Tierseuchen vom 5. Februar 1992; 5
 b) Verordnung über die Gebühren und Entschädigungen für die amtliche
-Fleischkontrolle vom 16. Dezember 1997.6
-SRSZ 1.2.2013
+Fleischkontrolle vom 16. Dezember 1997. 6
+SRSZ 1.1.2015
 
 3
 
@@ -184,14 +185,16 @@ SRSZ 1.2.2013
 
 Inkrafttreten, Veröffentlichung
 
-Diese Verordnung tritt rückwirkend auf den 1. Januar 20127 in Kraft.
+Diese Verordnung tritt rückwirkend auf den 1. Januar 2012 7 in Kraft.
 Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+
 1
 2
 
 1
 
-GS 23-26.
+GS 23-26 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+2
 SRSZ 312.420.
 3
 SR 910.91.
@@ -202,7 +205,7 @@ SRSZ 312.421; GS 18-212.
 6
 SRSZ 582.312; GS 19-270.
 7
-Abl 2012 533.
-2
+Abl 2012 533; Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in
+Kraft getreten.
 
 4
