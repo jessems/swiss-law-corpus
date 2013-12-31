@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "811.11"
 title: "Steuerverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/811.11/versions/1245/show_as_json"
+version: "2014-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/811.11/versions/1462/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16243"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Steuerverordnung
 
-vom 20.10.1998 (Stand 01.01.2013)
+(StV)
+
+vom 20.10.1998 (Stand 01.01.2014)
 
 Die Regierung des Kantons St.Gallen
 
@@ -395,13 +397,18 @@ als Verordnung:[^2]
 
 <sup>1</sup> Der Steuerabzug an der Quelle wird nach Tarifen bemessen für:
 
-- a) ledige, getrennt lebende, geschiedene oder verwitwete Steuerpflichtige;
-- b) in rechtlich und tatsächlich ungetrennter Ehe lebende Steuerpflichtige sowie für verwitwete, getrennt lebende, geschiedene und ledige Steuerpflichtige, die mit Kindern oder unterstützungsbedürftigen Personen zusammenleben und deren Unterhalt zur Hauptsache bestreiten;
-- c) in rechtlich und tatsächlich ungetrennter Ehe lebende Steuerpflichtige, die beide hauptberuflich in der Schweiz erwerbstätig sind;
-- d) Steuerpflichtige mit geringfügigen Nebenerwerbseinkünften;
+- a)\* ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende und verwitwete Steuerpflichtige, die nicht mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben;
+- a<sup>bis</sup>\* ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende und verwitwete Steuerpflichtige, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten;
+- b)\* in rechtlich und tatsächlich ungetrennter Ehe lebende Steuerpflichtige, bei welchen nur ein Ehegatte erwerbstätig ist;
+- c)\* in rechtlich und tatsächlich ungetrennter Ehe lebende Steuerpflichtige, die beide hauptberuflich erwerbstätig sind;
+- d)\* Steuerpflichtige mit geringfügigem Nebenerwerbseinkommen. Bei mehreren Erwerbstä-tigkeiten eines Steuerpflichtigen gilt die Tätigkeit mit dem höchsten Bruttoeinkommen als Haupterwerbstätigkeit. Dieses wird nach dem gemäss Bst. a bis c dieser Bestimmung geltenden Tarif besteuert;
 - e) Steuerpflichtige mit Ersatzeinkünften, welche die Versicherungseinrichtung nicht nach Massgabe des versicherten Verdienstes ausrichtet oder die neben allfälligen Erwerbseinkünften ausgerichtet werden können.
 
 <sup>2</sup> Für den Steuerabzug massgebend sind die Verhältnisse im Zeitpunkt der Auszahlung, Überweisung, Gutschrift oder Verrechnung der steuerbaren Leistung.
+
+<sup>3</sup> Die Steuerbehörde kann auf Antrag des Steuerpflichtigen zur Milderung von Härtefällen bei der Anwendung der Tarife nach Abs. 1 Bst. a bis c dieser Bestimmung Kinderabzüge bis höchstens zur Höhe der Unterhaltsbeiträge berücksichtigen.\*
+
+<sup>4</sup> Wurden die Unterhaltsbeiträge bei der Anwendung der Tarife nach Abs. 3 dieser Bestimmung berücksichtigt, wird im Folgejahr die effektive Steuerschuld von Amtes wegen nachberechnet.\*
 
 ###### Art. 56\* b) Ausgestaltung (Art. 108 Abs. 1 und 2 StG)
 
@@ -410,6 +417,10 @@ als Verordnung:[^2]
 <sup>2</sup> Die Höhe des Staatssteueranteils bestimmt sich nach dem Steuerfuss der Steuerperiode. Für die Ermittlung der Gemeindesteueranteile wird auf das mutmassliche gewogene Mittel der Gemeindesteuern der Vorperiode abgestellt.
 
 <sup>3</sup> Der Steuerabzug nach den Tarifen nach Art. 55 Abs. 1 Bst. a bis c dieser Verordnung umfasst auch die Feuerwehrabgabe. Deren Höhe wird nach dem Feuerschutzreglement der Stadt St.Gallen bestimmt..
+
+<sup>4</sup> Für die Ermittlung des Steuerabzugs bei hauptberuflicher Tätigkeit werden der effektive Bruttolohn für die volle Zahltagsperiode von einem Monat (30 Tage), zuzüglich weitere in der betreffenden Zahltagsperiode ausbezahlte, überwiesene, gutgeschriebene oder verrechnete steuerbare Leistungen berücksichtigt. Unvollständige Zahltagsperioden werden zur Satzbestimmung auf eine Monatsbasis umgerechnet.\*
+
+<sup>5</sup> Bei Stundenlohn sind für die Berechnung des Steuersatzes die effektiv geleisteten Stunden je Monat massgebend. Wird eine monatliche Stundenanzahl von 180 nicht erreicht, wird der Stundensatz für die betreffende Zahltagsperiode mit 180 multipliziert.\*
 
 ###### Art. 57 c) Nachträgliche Gewährung von Abzügen (Art. 108 Abs. 3 StG)
 
@@ -801,7 +812,16 @@ nGS 33–117
 | Art. 52<sup>bis</sup> | aufgehoben | 44–27 | 23.12.2008 | *keine Angabe* |
 | Art. 53<sup>bis</sup> | aufgehoben | 44–27 | 23.12.2008 | *keine Angabe* |
 | Art. 55 | geändert | 41–17 | 06.12.2005 | *keine Angabe* |
+| Art. 55, Abs. 1, a) | geändert | 2014-022 | 03.12.2013 | 01.01.2014 |
+| Art. 55, Abs. 1, a<sup>bis</sup> | eingefügt | 2014-022 | 03.12.2013 | 01.01.2014 |
+| Art. 55, Abs. 1, b) | geändert | 2014-022 | 03.12.2013 | 01.01.2014 |
+| Art. 55, Abs. 1, c) | geändert | 2014-022 | 03.12.2013 | 01.01.2014 |
+| Art. 55, Abs. 1, d) | geändert | 2014-022 | 03.12.2013 | 01.01.2014 |
+| Art. 55, Abs. 3 | eingefügt | 2014-022 | 03.12.2013 | 01.01.2014 |
+| Art. 55, Abs. 4 | eingefügt | 2014-022 | 03.12.2013 | 01.01.2014 |
 | Art. 56 | geändert | 44–27 | 23.12.2008 | *keine Angabe* |
+| Art. 56, Abs. 4 | eingefügt | 2014-022 | 03.12.2013 | 01.01.2014 |
+| Art. 56, Abs. 5 | eingefügt | 2014-022 | 03.12.2013 | 01.01.2014 |
 | Art. 59<sup>bis</sup> | eingefügt | 36–20 | 12.12.2000 | *keine Angabe* |
 | Art. 61, Abs. 1, b) | geändert | 48–41 | 04.12.2012 | 01.01.2013 |
 | Gliederungstitel 2.3.2<sup>bis</sup>. | eingefügt | 43–45 | 04.12.2007 | *keine Angabe* |
@@ -916,9 +936,18 @@ nGS 33–117
 | 04.12.2012 | 01.01.2013 | Art. 98<sup>ter</sup> | aufgehoben | 48–41 |
 | 11.12.2012 | 01.01.2013 | Art. 84, Abs. 1, a) | geändert | 48–47 |
 | 22.01.2013 | 01.01.2013 | Art. 78 | geändert | 48–60 |
+| 03.12.2013 | 01.01.2014 | Art. 55, Abs. 1, a) | geändert | 2014-022 |
+| 03.12.2013 | 01.01.2014 | Art. 55, Abs. 1, a<sup>bis</sup> | eingefügt | 2014-022 |
+| 03.12.2013 | 01.01.2014 | Art. 55, Abs. 1, b) | geändert | 2014-022 |
+| 03.12.2013 | 01.01.2014 | Art. 55, Abs. 1, c) | geändert | 2014-022 |
+| 03.12.2013 | 01.01.2014 | Art. 55, Abs. 1, d) | geändert | 2014-022 |
+| 03.12.2013 | 01.01.2014 | Art. 55, Abs. 3 | eingefügt | 2014-022 |
+| 03.12.2013 | 01.01.2014 | Art. 55, Abs. 4 | eingefügt | 2014-022 |
+| 03.12.2013 | 01.01.2014 | Art. 56, Abs. 4 | eingefügt | 2014-022 |
+| 03.12.2013 | 01.01.2014 | Art. 56, Abs. 5 | eingefügt | 2014-022 |
 
 [^1]: sGS 811.1.
-[^2]: nGS 33–117; nGS 36–92; nGS 42–24. In Vollzug ab 1. Januar 1999.
+[^2]: Abgekürzt StV. nGS 33–117; nGS 36–92; nGS 42–24. In Vollzug ab 1. Januar 1999.
 [^3]: sGS 213.352.6.
 [^4]: Vgl. Art. 111 ff., 117 f. und 137 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
 [^5]: SR 642.123.
