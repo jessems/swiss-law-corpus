@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
 title: "Loi fédérale du 22 juin 1979 sur l'aménagement du territoire (Loi sur l'aménagement du territoire, LAT)"
 short: "LAT"
 lang: "fr"
-version: "2012-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20121101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1573_1573_1573-20121101-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1573_1573_1573-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’aménagement du territoire
 700
 
 (Loi sur l’aménagement du territoire, LAT)1
-du 22 juin 1979 (Etat le 1er novembre 2012)
+du 22 juin 1979 (Etat le 1er janvier 2014)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 22quater et 34sexies de la constitution2,3
@@ -70,8 +70,8 @@ RO 1979 1573
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er janv. 1997
 (RO 1996 965; FF 1994 III 1059).
 2
-[RS 1 3; RO 1969 1265, 1972 1509]. Aux dispositions mentionnées correspondent
-actuellement les art. 41, 75, 108 et 147 de la Constitution du 18 avril 1999 (RS 101).
+[RS 1 3; RO 1969 1265, 1972 1509]. Aux disp. mentionnées correspondent
+actuellement les art. 41, 75, 108 et 147 de la Cst du 18 avril 1999 (RS 101).
 3
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er janv. 1997
 (RO 1996 965; FF 1994 III 1059).
@@ -172,11 +172,11 @@ b.
 de faciliter l’accès de la population aux établissements tels qu’écoles, centres
 de loisirs et services publics;
 
-700
-
-Loi fédérale
+Aménagement du territoire. LF
 
 c.
+
+700
 
 d’éviter ou de maintenir dans leur ensemble à un minimum les effets défavorables qu’exercent de telles implantations sur le milieu naturel, la population
 et l’économie.
@@ -328,17 +328,17 @@ remaniés.
 4
 
 Nouvelle teneur selon le ch. I de la LF du 17 déc. 2010, en vigueur depuis le
-1er juillet 2011 (RO 2011 2913; FF 2007 5477).
+1er juil. 2011 (RO 2011 2913; FF 2007 5477).
 Introduit par le ch. I de la LF du 17 déc. 2010, en vigueur depuis le 1er juil. 2011
 (RO 2011 2913; FF 2007 5477).
 Introduit par le ch. I de la LF du 17 déc. 2010, en vigueur depuis le 1er juil. 2011
 (RO 2011 2913; FF 2007 5477).
 
-700
-
-Loi fédérale
+Aménagement du territoire. LF
 
 Art. 10
+
+700
 
 Compétence et procédure
 
@@ -480,9 +480,9 @@ Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
 Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000
 (RO 2000 2042; FF 1996 III 485).
 
-700
+Aménagement du territoire. LF
 
-Loi fédérale
+700
 
 biomasse utilisée est en rapport étroit avec l’agriculture et avec l’exploitation. Les
 autorisations doivent être liées à la condition que ces constructions et installations ne
@@ -628,11 +628,11 @@ Nouvelle teneur selon le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er avril 1996
 (RO 1996 965; FF 1994 III 1059).
 
-700
-
-Loi fédérale
+Aménagement du territoire. LF
 
 Art. 22
+
+700
 
 Autorisation de construire
 
@@ -779,9 +779,9 @@ RS 211.412.11
 Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000
 (RO 2000 2042; FF 1996 III 485).
 
-700
+Aménagement du territoire. LF
 
-Loi fédérale
+700
 
 2 L’autorité compétente peut autoriser la rénovation de telles constructions et instal-
 
@@ -834,12 +834,12 @@ celles-ci aient été placées sous protection par l’autorité compétente;
 
 Nouvelle teneur selon le ch. I de la LF du 23 déc. 2011, en vigueur depuis le
 1er nov. 2012 (RO 2012 5535; FF 2011 6533 6547).
-Introduit par le ch. I de la LF du 23 déc. 2011, en vigueur depuis le
-1er nov. 2012 (RO 2012 5535; FF 2011 6533 6547).
-Introduit par le ch. I de la LF du 23 déc. 2011, en vigueur depuis le
-1er nov. 2012 (RO 2012 5535; FF 2011 6533 6547)
-Introduit par le ch. I de la LF du 23 déc. 2011, en vigueur depuis le
-1er nov. 2012 (RO 2012 5535; FF 2011 6533 6547).
+Introduit par le ch. I de la LF du 23 déc. 2011, en vigueur depuis le 1er nov. 2012
+(RO 2012 5535; FF 2011 6533 6547).
+Introduit par le ch. I de la LF du 23 déc. 2011, en vigueur depuis le 1er nov. 2012
+(RO 2012 5535; FF 2011 6533 6547)
+Introduit par le ch. I de la LF du 23 déc. 2011, en vigueur depuis le 1er nov. 2012
+(RO 2012 5535; FF 2011 6533 6547).
 Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000
 (RO 2000 2042; FF 1996 III 485).
 Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007
@@ -934,9 +934,9 @@ Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
 Introduit par le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er janv. 1997
 (RO 1996 965; FF 1994 III 1059)
 
-700
+Aménagement du territoire. LF
 
-Loi fédérale
+700
 
 b.
 
@@ -1048,26 +1048,24 @@ fédérales d’exécution.
 
 a.48 que la qualité pour recourir est reconnue au moins dans les mêmes limites
 que pour le recours en matière de droit public devant le Tribunal fédéral;
+b.
 46
 47
 48
 
 14
 
+qu’une autorité de recours au moins ait un libre pouvoir d’examen.
+
 Abrogé par le ch. I de la LF du 13 déc. 2002, avec effet au 1er juin 2003 (RO 2003 1021;
 FF 2002 6482).
 Nouvelle dénomination selon l’ACF du 17 mai 2000 (non publié).
-Nouvelle teneur selon le ch. 64 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur
-depuis le 1er janv. 2007 (RO 2006 2197 1069;
-FF 2001 4000).
+Nouvelle teneur selon le ch. 64 de l’annexe à la LF du 17 juin 2005 sur le TAF, en vigueur
+depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+
+Aménagement du territoire. LF
 
 700
-
-Loi fédérale
-
-b.
-
-qu’une autorité de recours au moins ait un libre pouvoir d’examen.
 
 4 Les recours contre les décisions rendues par les autorités cantonales doivent être
 
@@ -1096,46 +1094,49 @@ c.
 
 des autorisations visées aux art. 24 à 24d et 37a.51
 
+3 L’Office fédéral de l’agriculture a qualité pour recourir contre les décisions portant
+
+sur des projets qui requièrent des surfaces d’assolement.52
+
 Titre 6
 
 Dispositions finales
 
 Art. 35
 
-Délai pour l’établissement des plans d’affectation52
+Délai pour l’établissement des plans d’affectation53
 
 1 Les cantons veillent à ce que:
 
-a.
-
-...53
-
+a.54 …
 b.
 
 les plans d’affectation soient établis à temps, mais au plus tard dans un délai
 de huit ans à compter de l’entrée en vigueur de la présente loi.
 
-2 ... 54
+2 … 55
 3 Les plans d’affectation en force au moment de l’entrée en vigueur de la présente loi
 
 conservent leur validité selon le droit cantonal jusqu’à l’approbation, par l’autorité
-compétente, des plans établis selon cette loi. 55
+compétente, des plans établis selon cette loi. 56
 
 49
 50
 51
 52
-
 53
+
 54
 55
 
 Introduit par le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er janv. 1997
 (RO 1996 965; FF 1994 III 1059)
-Nouvelle teneur selon le ch. 64 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur
+Nouvelle teneur selon le ch. 64 de l’annexe à la LF du 17 juin 2005 sur le TAF, en vigueur
 depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007
 (RO 2007 3637; FF 2005 6629).
+Introduit par le ch. 5 de l’annexe à la LF du 22 mars 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
 Nouvelle teneur selon le ch. II 27 de la LF du 20 mars 2008 relative à la mise à jour
 formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437;
 FF 2007 5789).
@@ -1143,9 +1144,6 @@ Abrogée par le ch. II 27 de la LF du 20 mars 2008 relative à la mise à jour f
 droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
 Abrogé par le ch. II 27 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-Nouvelle teneur selon le ch. II 27 de la LF du 20 mars 2008 relative à la mise à jour
-formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437;
-FF 2007 5789).
 
 15
 
@@ -1161,7 +1159,7 @@ Mesures introductives cantonales
 2 Aussi longtemps que le droit cantonal n’a pas désigné d’autres autorités compéten-
 
 tes, les gouvernements cantonaux sont autorisés à prendre des mesures provisionnelles, en particulier à prévoir des zones réservées (art. 27), et à édicter des restrictions
-concernant les constructions hors de la zone à bâtir (art. 27a).56
+concernant les constructions hors de la zone à bâtir (art. 27a).57
 3 Tant que le plan d’affectation n’a pas délimité des zones à bâtir, est réputée zone à
 
 bâtir provisoire la partie de l’agglomération qui est déjà largement bâtie, sauf disposition contraire du droit cantonal.
@@ -1179,7 +1177,7 @@ d’un plan d’affectation.
 2 Dès qu’un plan d’affectation est établi, le Conseil fédéral supprime la zone
 d’affectation de caractère temporaire.
 
-Art. 37a57
+Art. 37a58
 
 Constructions et installations à usage commercial sises hors zone
 à bâtir et non conformes à l’affectation de la zone
@@ -1187,36 +1185,40 @@ Constructions et installations à usage commercial sises hors zone
 Le Conseil fédéral définit les conditions auxquelles sont autorisés les changements
 d’affectation de constructions et d’installations à usage commercial qui ont été érigées avant le 1er janvier 1980 ou qui sont devenues contraires à l’affectation de la
 zone en raison d’une modification du plan d’affectation.
-Art. 3858
-Art. 39
-
-Référendum et entrée en vigueur
-
-1 La présente loi est soumise au référendum facultatif.
-2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-
-Date de l’entrée en vigueur: 1er janvier 198059
+Art. 3859
 
 56
+
 57
 58
 59
 
 16
 
+Nouvelle teneur selon le ch. II 27 de la LF du 20 mars 2008 relative à la mise à jour
+formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437;
+FF 2007 5789).
 Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007
 (RO 2007 3637; FF 2005 6629).
 Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000
 (RO 2000 2042; FF 1996 III 485).
 Abrogé par le ch. II 27 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-ACF du 14 nov. 1979
 
-Loi fédérale
+Aménagement du territoire. LF
+
+Art. 39
 
 700
 
-Dispositions transitoires de la modification du 17 décembre 201060
+Référendum et entrée en vigueur
+
+1 La présente loi est soumise au référendum facultatif.
+2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
+
+Date de l’entrée en vigueur: 1er janvier 198060
+
+Dispositions transitoires de la modification du 17 décembre 201061
 1 Les cantons concernés adaptent leur plan directeur aux exigences de la présente loi
 
 dans un délai de trois ans à compter de l’entrée en vigueur de la présente modification et veillent, le cas échéant, à ce que les communes concernées prennent les mesures nécessaires dans le même délai, notamment par la fixation de contingents annuels
@@ -1227,7 +1229,9 @@ spéciale ou par le prélèvement de taxes d’incitation.
 tant que les cantons et les communes n’auront pas pris les dispositions nécessaires.
 
 60
+61
 
+ACF du 14 nov. 1979
 RO 2011 2913; FF 2007 5477
 
 17
