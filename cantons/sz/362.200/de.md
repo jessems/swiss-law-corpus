@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "362.200"
 title: "Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/81555/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/81559/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16547"
 format: "pdf-layout"
 ---
@@ -85,7 +85,7 @@ Die Anspruchsberechtigung und -voraussetzungen richten sich nach Bundesrecht, so
 
 <sup>1</sup> Pflichtleistungen, die im Rahmen von obligatorischen Sozialversicherungen erbracht wurden, gelten als wirtschaftlich und zweckmässig.
 
-<sup>2</sup> Die Kosten für Zahnbehandlungen werden übernommen, wenn sie einer notwendigen, zweckmässigen und wirtschaftlichen Behandlung entsprechen. Zahnbehandlungskosten von mehr als Fr. 8 000.-- pro berechtigte Person und zusammenhängende Behandlungen gelten nicht als zweckmässig und wirtschaftlich. Höhere Kosten können ausnahmsweise und wenn dies die Umstände erfordern, übernommen werden.
+<sup>2</sup> Die Kosten für Zahnbehandlungen werden übernommen, wenn sie einer notwendigen, zweckmässigen und wirtschaftlichen Behandlung entsprechen. Zahnbehandlungskosten von mehr als Fr. 8000.-- pro berechtigte Person und zusammenhängende Behandlungen gelten nicht als zweckmässig und wirtschaftlich. Höhere Kosten können ausnahmsweise und wenn dies die Umstände erfordern, übernommen werden.
 
 <sup>3</sup> Der Regierungsrat erlässt Bestimmungen über die Vergütung von Krankheits- und Behinderungskosten, soweit dies nicht im Bundesgesetz oder in diesem Gesetz geregelt ist.
 
@@ -132,7 +132,7 @@ Die Anspruchsberechtigung und -voraussetzungen richten sich nach Bundesrecht, so
 
 ###### § 15 4. Verfahren und Rechtsschutz
 
-<sup>1</sup> Für das Verfahren gelten die Bestimmungen des Bundesgesetzes und der Verordnung über die Verwaltungsrechtspflege.[^5]
+<sup>1</sup> Für das Verfahren gelten die Bestimmungen des Bundesgesetzes und des Verwaltungsrechtspflegegesetzes.[^5]
 
 <sup>2</sup> Das Verwaltungsgericht beurteilt Beschwerden gegen Entscheide der kantonalen Ausgleichskasse.
 
@@ -148,27 +148,27 @@ Die Durchführungsstelle informiert mögliche Berechtigte regelmässig und in an
 
 # V. Übergangs- und Schlussbestimmungen
 
-###### § 18 1. Kantonsrat
-
-Der Kantonsrat ist befugt, dieses Gesetz unter Vorbehalt des fakultativen Referendums den jeweiligen Änderungen des Bundesrechts anzupassen.
+###### § 18[^6]
 
 ###### § 19 2. Aufhebung bisherigen Rechts
 
-Das Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 17. September 1965[^6] wird aufgehoben.
+Das Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 17. September 1965[^7] wird aufgehoben.
 
-###### § 20 3. Inkrafttreten
+###### § 20[^8] 3. Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz wird der Volksabstimmung unterbreitet.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Das Gesetz tritt unter Vorbehalt der Genehmigung durch den Bund[^7] am 1. Januar 2008 in Kraft.[^8]
+<sup>3</sup> Das Gesetz tritt unter Vorbehalt der Genehmigung durch den Bund[^9] am 1. Januar 2008 in Kraft.[^10] Der Regierungsrat wird mit dem Vollzug beauftragt.
 
-[^1]: GS 21-122 mit Änderung vom 20. Mai 2010 (KRB Neurodnung Pflegefinanzierung, GS 22-102a).
+[^1]: GS 21-122 mit Änderungen vom 20. Mai 2010 (KRB Neuordnung Pflegefinanzierung, GS 22-102a) und vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80ag) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: Angenommen in der Volksabstimmung vom 17. Juni 2007 mit 24 327 Ja gegen 5833 Nein (Abl 2007 1086).
 [^3]: SR 831.30.
 [^4]: Abs. 2 und 3 in der Fassung vom 20. Mai 2010.
 [^5]: SRSZ 234.110.
-[^6]: SRSZ 362.200; GS 15-169.
-[^7]: Genehmigt vom Eidg. Departement des Innern am 21. August 2007.
-[^8]: Änderung vom 20. Mai 2010 ist am 1. Januar 2011 (Abl 2010 2418) in Kraft getreten.
+[^6]: Aufgehoben am 25. September 2013.
+[^7]: SRSZ 362.200; GS 15-169.
+[^8]: Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
+[^9]: Genehmigt vom Eidg. Departement des Innern am 21. August 2007.
+[^10]: Änderungen vom 20. Mai 2010 am 1. Januar 2011 (Abl 2010 2418), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
