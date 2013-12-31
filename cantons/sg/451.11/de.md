@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "451.11"
 title: "Polizeiverordnung"
 lang: "de"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/72467/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/72468/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14336"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 451.11
 
 Polizeiverordnung
-vom 2. Dezember 1980 (Stand 13. Dezember 2011)
+vom 2. Dezember 1980 (Stand 1. Januar 2014)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 erlassen
@@ -51,13 +51,10 @@ b) Polizeistationen
 1
 
 Das Sicherheits- und Justizdepartement entscheidet nach Anhören der Gemeinderäte der betroffenen Gemeinden über die Schaffung neuer sowie über die Erweiterung, die Zusammenlegung und die Aufhebung bestehender Polizeistationen.
-2
-
 1
 2
 3
 
-Es nimmt auf die Interessen der Gemeinden angemessen Rücksicht.
 sGS 451.1.
 Abgekürzt PV. nGS 15–70; nGS 24–12; nGS 29–23; nGS 34–33; nGS 40–45. In Vollzug ab
 1. Januar 1981.
@@ -66,6 +63,10 @@ Art. 15 ff. PG, sGS 451.1.
 nGS 15-70
 
 451.11
+2
+
+Es nimmt auf die Interessen der Gemeinden angemessen Rücksicht.
+
 Art. 3*
 
 Führung
@@ -123,16 +124,17 @@ oder Teile davon in Bereitschaft stellen.
 2
 
 Eine angeordnete Pager-Tragpflicht gilt nicht als Bereitschaft. Sie dient der Entgegennahme von Informationen bei besonderen Vorkommnissen.
-Art. 7
-1
-
-Dienstweg
-
-Die Polizeibeamten haben in dienstlichen Angelegenheiten den Dienstweg einzuhalten.
 
 2
 
 451.11
+Art. 7
+
+Dienstweg
+
+1
+
+Die Polizeibeamten haben in dienstlichen Angelegenheiten den Dienstweg einzuhalten.
 Art. 8*
 
 Aufträge von Verwaltungsorganen und Gerichten
@@ -188,6 +190,13 @@ Polizist/Polizistin zu absolvieren.
 3
 
 Das Ausbildungsprogramm berücksichtigt die Vorgaben der eidgenössischen Berufsprüfung.
+4
+
+StVG, sGS 140.1; VStD, sGS 143.20; BesV, sGS 143.2.
+
+3
+
+451.11
 Art. 12
 
 c) Auflösung des Dienstverhältnisses
@@ -196,13 +205,6 @@ c) Auflösung des Dienstverhältnisses
 
 Das Dienstverhältnis kann gegenseitig unter Einhaltung einer einmonatigen Frist
 auf Ende eines Monats gekündigt werden.
-4
-
-StVG, sGS 140.1; VStD, sGS 143.20; BesV, sGS 143.2.
-
-3
-
-451.11
 2
 
 Die sofortige Auflösung des Dienstverhältnisses aus wichtigen Gründen und abweichende Vereinbarungen über die Kündigungsfrist bleiben vorbehalten.
@@ -245,14 +247,17 @@ Art. 16*
 Wohnsitz
 
 1
+2
 
 Die Polizeibeamten können ihren Wohnsitz innerhalb der Schweiz frei wählen.
-
-2
 
 Das Polizeikommando kann ausnahmsweise einen Wohnsitz im Fürstentum
 Liechtenstein bewilligen, wenn es der Dienstbetrieb zulässt. Die Wohnsitznahme
 im Fürstentum Liechtenstein begründet keine finanziellen Entschädigungsansprüche.
+
+4
+
+451.11
 3
 
 Für die Dauer eines Piketts ist eine Höchstzeit für den Arbeitsweg im Sinn einer
@@ -260,11 +265,8 @@ geforderten Reaktionszeit festzulegen. Das Polizeikommando legt die Höchstzeit
 in einer Dienstvorschrift fest.
 Art. 17*
 
-4
-
 …
 
-451.11
 Art. 18*
 
 …
@@ -326,12 +328,6 @@ Wird das Dienstverhältnis während der Polizeischule oder der ersten drei
 Dienstjahre aufgelöst, so sind dem Staat die Ausbildungskosten in der Regel wie
 folgt zurückzuerstatten:
 a) während der Polizeischule vollständig;
-b) bis zum vollendeten dritten Dienstjahr im Verhältnis der noch zu leistenden
-Dienstzeit.
-2
-
-Bei Nichtbestehen der eidgenössischen Berufsprüfung werden die Ausbildungskosten in der Regel nicht zurückgefordert.
-
 5
 
 Art. 5 Abs. 1 lit. f DG, sGS 161.3.
@@ -339,6 +335,11 @@ Art. 5 Abs. 1 lit. f DG, sGS 161.3.
 5
 
 451.11
+b) bis zum vollendeten dritten Dienstjahr im Verhältnis der noch zu leistenden
+Dienstzeit.
+2
+
+Bei Nichtbestehen der eidgenössischen Berufsprüfung werden die Ausbildungskosten in der Regel nicht zurückgefordert.
 3
 
 Als Ausbildungskosten gelten zwei Drittel der während der Polizeischule ausgerichteten Besoldung, die Schulkosten sowie die Aufwendungen für Ausbildungsmaterial.
@@ -387,20 +388,16 @@ Fahrlässig verlorene oder beschädigte Gegenstände werden auf Kosten des Poliz
 Verluste und Mängel sind unverzüglich dem Polizeikommando zu melden.
 
 Art. 27bis*
+1
 
 Rückgabe
-
-1
 
 Scheidet der Polizeibeamte aus dem Polizeikorps aus, so hat er alle Uniformstücke und die ihm zur Verfügung gestellte Ausrüstung zurückzugeben.
 2
 
-Tritt er in den Ruhestand, so wird ihm die persönliche Dienstwaffe überlassen:
-a) zu einem Preis von 20 Prozent der Anschaffungskosten bei mehr als 15 und
-weniger als 25 Dienstjahren;
-b) unentgeltlich bei 25 und mehr Dienstjahren.
-
 6
+
+…*
 
 451.11
 c) Entschädigungen und Zulagen
@@ -444,6 +441,15 @@ Art. 32*
 
 …
 
+6
+7
+
+Art. 8 VStD, sGS 143.20.
+sGS 143.11.
+
+7
+
+451.11
 Art. 33*
 
 d) Umzug bei Versetzung
@@ -456,21 +462,8 @@ a) Fr. 1380.– an verheiratete und in eingetragener Partnerschaft lebende Poliz
 b) Fr. 1380.– an Polizeibeamte, die zusammen mit wenigstens einem eigenen, im
 Sinn der Kinderzulagengesetzgebung8 nichterwerbenden oder in Ausbildung
 stehenden Kind im gleichen Haushalt wohnen;
-6
-7
-8
-
-Art. 8 VStD, sGS 143.20.
-sGS 143.11.
-Siehe KZG, sGS 371.1, und KZV, sGS 371.11.
-
-7
-
-451.11
-c)
+c) Fr. 690.– an übrige Polizeibeamte.
 2
-
-Fr. 690.– an übrige Polizeibeamte.
 
 Bei disziplinarischer Versetzung bestehen keine finanziellen Ansprüche.
 
@@ -508,6 +501,16 @@ und die Kommandopikett leistenden Polizeioffiziere.
 3
 
 Im Übrigen werden die Bestimmungen der Personalverordnung vom 13. Dezember 20119 sachgemäss angewendet.
+
+8
+9
+
+8
+
+Siehe KZG, sGS 371.1, und KZV, sGS 371.11.
+sGS 143.11.
+
+451.11
 Art. 37
 1
 
@@ -530,13 +533,6 @@ Art. 39*
 
 …
 
-9
-
-8
-
-sGS 143.11.
-
-451.11
 Art. 40*
 
 …
@@ -578,6 +574,10 @@ Weitere Entschädigungen
 1
 
 Das Polizeikommando setzt im Einvernehmen mit dem Personalamt die Entschädigung für dienstliche Auslagen fest, für die keine besonderen Ansätze vorgesehen sind. Die Auslagen müssen belegt oder begründet werden.
+
+9
+
+451.11
 Art. 45*
 
 Prämien
@@ -594,9 +594,6 @@ Art. 46*
 
 …
 
-9
-
-451.11
 d) Disziplinarrechtspflege10
 Art. 47*
 
@@ -632,6 +629,18 @@ Ruhender Verkehr
 1
 
 Die Kantonspolizei wird in der Überwachung des ruhenden Verkehrs ausserordentlich beansprucht,12 wenn Sonderregelungen, wie Parkzonen oder andere bewirtschaftete Parkflächen, regelmässig überwacht werden müssen.
+
+10
+11
+12
+
+10
+
+Art. 17 Abs. 2 PG, sGS 451.1; Art. 3 DG, sGS 161.3.
+Art. 27 PG, sGS 451.1; Überschrift bezieht sich auf Art. 52bis und 53.
+Art 26 Abs. 2 PG, sGS 451.1.
+
+451.11
 Art. 53*
 
 II. Dienstvorschriften für Polizeikräfte
@@ -650,18 +659,6 @@ a) eine gesetzliche Pflicht zum persönlichen Erscheinen besteht;
 b) das persönliche Erscheinen zur Abklärung eines Sachverhaltes unerlässlich ist
 und keine anderen geeigneten Mittel, wie Erhebungen bei Amtsstellen oder
 Privaten, zur Verfügung stehen.
-
-10
-11
-12
-
-10
-
-Art. 17 Abs. 2 PG, sGS 451.1; Art. 3 DG, sGS 161.3.
-Art. 27 PG, sGS 451.1; Überschrift bezieht sich auf Art. 52bis und 53.
-Art 26 Abs. 2 PG, sGS 451.1.
-
-451.11
 2
 
 Ist nicht Gefahr im Verzug, so darf die Zuführung erst angeordnet werden, wenn
@@ -705,6 +702,9 @@ Art. 58*
 
 …
 
+11
+
+451.11
 Art. 58bis*
 2. Transporte13
 Art. 59*
@@ -719,14 +719,6 @@ Als Polizeitransport gilt die Beförderung von:
 a) Untersuchungs- und Strafgefangenen;
 b) in Gewahrsam genommenen und einzubringenden Personen;
 c) Ausschaffungshäftlingen.
-
-13
-
-Übereinkunft betreffend die Polizeitransporte vom 23. Juni 1909, SR 354.1.
-
-11
-
-451.11
 Art. 60*
 
 Durchführung
@@ -766,12 +758,22 @@ Die mitgeführten Gegenstände werden auf ihre Vollständigkeit geprüft.
 3. Polizeilicher Informationsaustausch*
 Art. 64bis*
 
+13
+14
+
+12
+
 …
+
+Übereinkunft betreffend die Polizeitransporte vom 23. Juni 1909, SR 354.1.
+Art. 31 PG, sGS 451.1.
+
+(2.3.)
+
+451.11
 
 III. Schlussbestimmungen
 Art. 65*
-
-(2.3.)
 
 (3.)
 
@@ -785,14 +787,6 @@ a) die Organisation der Dienstzweige;
 b) Uniform und Ausrüstung;
 c) die Berechtigung für Fahrzeugpauschalen und Wohnungsentschädigungen;
 d) das allgemeine Verhalten von Polizeibeamten.
-
-14
-
-12
-
-Art. 31 PG, sGS 451.1.
-
-451.11
 Art. 66
 
 15
@@ -861,6 +855,7 @@ Art. 23
 Art. 24
 Art. 26
 Art. 27bis
+Art. 27bis, Abs. 2
 Art. 28
 Art. 29
 Art. 30
@@ -871,8 +866,6 @@ Art. 32
 Art. 33
 Art. 34
 Art. 35
-Art. 36
-Art. 37, Abs. 1
 
 14
 
@@ -901,6 +894,7 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -911,8 +905,6 @@ aufgehoben
 geändert
 aufgehoben
 geändert
-geändert
-aufgehoben
 
 nGS-Fundstelle
 15-70
@@ -939,6 +931,7 @@ nGS-Fundstelle
 40-24
 42-101
 40-24
+2014-017
 35-60
 35-60
 47-32
@@ -949,8 +942,6 @@ nGS-Fundstelle
 42-54
 33-107
 47-32
-47-32
-19-94
 
 Erlassdatum
 02.12.1980
@@ -977,6 +968,7 @@ Erlassdatum
 22.02.2005
 30.10.2007
 22.02.2005
+03.12.2013
 14.11.2000
 14.11.2000
 13.12.2011
@@ -987,8 +979,6 @@ Erlassdatum
 13.02.2007
 17.11.1998
 13.12.2011
-13.12.2011
-20.11.1984
 
 Vollzugsbeginn
 01.01.1981
@@ -1015,8 +1005,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
-keine Angabe
+01.01.2014
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1030,6 +1019,8 @@ keine Angabe
 
 451.11
 Bestimmung
+Art. 36
+Art. 37, Abs. 1
 Art. 37, Abs. 2
 Art. 38
 Art. 39
@@ -1063,6 +1054,8 @@ Art. 68
 Art. 69
 
 Änderungstyp
+geändert
+aufgehoben
 aufgehoben
 geändert
 aufgehoben
@@ -1096,6 +1089,8 @@ aufgehoben
 aufgehoben
 
 nGS-Fundstelle
+47-32
+19-94
 19-94
 21-139
 33-107
@@ -1129,6 +1124,8 @@ nGS-Fundstelle
 33-107
 
 Erlassdatum
+13.12.2011
+20.11.1984
 20.11.1984
 02.12.1986
 17.11.1998
@@ -1162,6 +1159,8 @@ Erlassdatum
 17.11.1998
 
 Vollzugsbeginn
+keine Angabe
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1196,39 +1195,23 @@ keine Angabe
 
 Änderungstyp
 Grunderlass
-aufgehoben
-aufgehoben
-geändert
 
 nGS-Fundstelle
 15-70
-19-94
-19-94
-21-139
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum
+Erlassdatum Vollzugsbeginn Bestimmung
 02.12.1980
-20.11.1984
-20.11.1984
-02.12.1986
-
-Vollzugsbeginn
 01.01.1981
-keine Angabe
-keine Angabe
-keine Angabe
-
-Bestimmung
 Erlass
-Art. 37, Abs. 1
-Art. 37, Abs. 2
-Art. 38
 
 15
 
 451.11
 Erlassdatum
+20.11.1984
+20.11.1984
+02.12.1986
 22.11.1988
 22.11.1988
 17.11.1998
@@ -1262,10 +1245,6 @@ Erlassdatum
 22.02.2005
 16.05.2006
 13.02.2007
-30.10.2007
-30.10.2007
-30.10.2007
-30.10.2007
 30.10.2007
 30.10.2007
 
@@ -1310,9 +1289,11 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
 
 Bestimmung
+Art. 37, Abs. 1
+Art. 37, Abs. 2
+Art. 38
 Art. 15
 Art. 31bis
 Art. 9
@@ -1348,13 +1329,12 @@ Art. 64bis
 Art. 33
 Art. 1
 Art. 2
-Art. 3
-Art. 3
-Art. 4
-Art. 8
 
 Änderungstyp
 aufgehoben
+aufgehoben
+geändert
+aufgehoben
 eingefügt
 geändert
 aufgehoben
@@ -1386,15 +1366,14 @@ aufgehoben
 aufgehoben
 geändert
 aufgehoben
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
 
 nGS-Fundstelle
+19-94
+19-94
+21-139
 23-78
 23-78
 33-107
@@ -1430,16 +1409,16 @@ nGS-Fundstelle
 42-54
 42-101
 42-101
-42-121
-42-101
-42-121
-42-101
 
 451.11
 Erlassdatum
 30.10.2007
 30.10.2007
 30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
 13.04.2010
 13.04.2010
 23.11.2010
@@ -1461,6 +1440,7 @@ Erlassdatum
 13.12.2011
 13.12.2011
 13.12.2011
+03.12.2013
 
 Vollzugsbeginn
 keine Angabe
@@ -1487,8 +1467,17 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.01.2014
 
 Bestimmung
+Art. 3
+Art. 3
+Art. 4
+Art. 8
 Art. 14
 Art. 26
 Art. 65
@@ -1513,26 +1502,32 @@ Art. 49
 Art. 50
 Art. 51
 Art. 52
+Art. 27bis, Abs. 2
 
 Änderungstyp
 geändert
 geändert
 geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-aufgehoben
 geändert
 geändert
 geändert
 geändert
 aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
 geändert
 geändert
 geändert
 geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1541,6 +1536,10 @@ aufgehoben
 aufgehoben
 
 nGS-Fundstelle
+42-121
+42-101
+42-121
+42-101
 42-101
 42-101
 42-101
@@ -1565,5 +1564,6 @@ nGS-Fundstelle
 47-32
 47-32
 47-32
+2014-017
 
 17
