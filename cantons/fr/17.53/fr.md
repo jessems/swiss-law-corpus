@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "17.53"
 title: "Reglement über die Information der Öffentlichkeit in Gerichtssachen"
 lang: "fr"
-version: "2012-09-01"
-source: "https://www.lexfind.ch/tolv/31232/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/31236/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6451"
 format: "pdf"
 ---
@@ -14,6 +14,7 @@ Règlement
 du 21 juin 2012
 
 sur l’information du public en matière judiciaire (RTCInf)
+
 Le Tribunal cantonal de l’Etat de Fribourg
 Vu les articles 30, 48 et 138 de la loi du 31 mai 2010 sur la justice (LJ) ;
 Vu la loi du 9 septembre 2009 sur l’information et l’accès aux documents
@@ -23,25 +24,17 @@ Vu la loi du 25 novembre 1994 sur la protection des données (LPrD) ;
 Adopte ce qui suit :
 1. Dispositions générales
 Art. 1
-
 Objet
-
-Le présent règlement régit l’information du public sur l’activité des
+1 Le présent règlement régit l’information du public sur l’activité des
 autorités judiciaires, à savoir l’accréditation des journalistes, la publication
 des jugements, l’information d’office et sur demande ainsi que l’accès aux
 documents officiels détenus par les autorités judiciaires.
 2 Sous réserve d’autres dispositions spéciales, il s’applique à toutes les
 autorités judiciaires du canton (art. 3 LJ).
-1
-
 3 Les autorités judiciaires peuvent édicter des directives complémentaires.
-
 Art. 2
 
 Principes
-
-1 Les
-
 autorités judiciaires mènent une politique d’information active et
 ouverte, conformément à la législation y relative et dans le respect des
 codes de procédure applicables.
@@ -50,16 +43,20 @@ parties et des autres personnes concernées par une procédure.
 3 Si plusieurs autorités judiciaires ou administratives sont en charge d’une
 affaire, elles coordonnent l’information dans la mesure nécessaire.
 4 Les dispositions des codes de procédure sont réservées.
+1 Les
 
 1
 
 Information du public en matière judiciaire – R
 
+Art. 3
+
 17.53
 
-Art. 3
 Langue de l’information
+
 1 Toute information de caractère général destinée au public est diffusée
+
 simultanément dans les deux langues officielles.
 2 Il est, dans la mesure du possible, répondu aux demandes de
 renseignements dans la langue officielle dans laquelle la demande a été
@@ -70,11 +67,13 @@ répondu aux journalistes dans les deux langues officielles.
 articles 115 à 120 de la loi du 31 mai 2010 sur la justice et 36 à 40 du code
 du 23 mai 1991 de procédure et de juridiction administrative.
 Art. 4
+
 Objet de l’information
+
 1 L’information porte sur les activités juridictionnelles et administratives
+
 ainsi que sur les questions générales concernant l’ordre judiciaire.
 2 Les attributions du Conseil de la magistrature demeurent réservées.
-
 Art. 5
 
 Moyens d’information
@@ -100,6 +99,7 @@ a) la mise des arrêts à la disposition du public ;
 b) la publication sur Internet ;
 c) la publication dans la Revue fribourgeoise de jurisprudence et dans
 d’autres publications spécialisées ;
+
 2
 
 Information du public en matière judiciaire – R
@@ -115,7 +115,6 @@ Responsables de l’information
 l’information ainsi que d’un suppléant ou d’une suppléante du ou de la
 responsable.
 2 Les responsables de l’information sont :
-
 a) le ou la secrétaire général-e du Tribunal cantonal ;
 b) pour les autres autorités judiciaires : le greffier-chef ou la greffièrecheffe ou une autre personne désignée par l’autorité, dont la désignation
 est communiquée au Tribunal cantonal.
@@ -127,11 +126,8 @@ du président ou de la présidente d’une section, de la direction de la
 procédure ou d’un ou d’une juge délégué-e.
 2. Médias
 Art. 8
-
 Accréditation
-
 1 Les journalistes qui ont l’intention de tenir régulièrement la chronique
-
 judiciaire cantonale déposent, auprès du Tribunal cantonal, une demande
 écrite d’accréditation générale.
 2 La demande est accompagnée d’un curriculum vitæ, d’une photo, de
@@ -143,10 +139,10 @@ professionnel. Il ou elle la refuse lorsqu’il existe de sérieux doutes que
 celle-ci soit digne de confiance.
 4 L’accréditation est personnelle et non transmissible.
 5 L’accréditation générale est valable trois ans ; le renouvellement doit être
-
 requis trente jours avant l’échéance. Le Tribunal cantonal tient une liste des
 journalistes au bénéfice d’une accréditation générale. Cette liste est publiée
 sur le site Internet du Pouvoir judiciaire.
+
 3
 
 Information du public en matière judiciaire – R
@@ -156,17 +152,19 @@ Information du public en matière judiciaire – R
 6 Les titulaires de la carte de presse peuvent demander à la direction de la
 
 procédure une accréditation pour un cas particulier.
-
 Art. 9
+
 Droits des journalistes accrédités
-1 Les journalistes au bénéfice d’une accréditation générale reçoivent
+
+1
+
+Les journalistes au bénéfice d’une accréditation générale reçoivent
 communication – dans la mesure du possible par voie électronique :
 a) du jour, de l’heure, du lieu, du nom des parties et de l’objet des
 audiences publiques ;
 b) des communiqués de presse ;
 c) des rapports de gestion publics.
 2 Les prestations suivantes peuvent aussi leur être accordées :
-
 a) dans la mesure où aucun intérêt prépondérant ne s’y oppose et si la
 direction de la procédure le juge utile, la remise de documents existants
 (acte d’accusation, présentation de l’état de fait, jugement de première
@@ -183,11 +181,8 @@ d) des renseignements complémentaires, sur demande.
 3 Les autorités judiciaires peuvent prévoir un embargo sur les informations
 privilégiées qu’elles fournissent aux journalistes accrédités.
 Art. 10
-
 Obligations des journalistes
-
 1 Les journalistes doivent exercer leur activité selon les règles établies par
-
 leur fédération ou leur association professionnelle. Dans tous les cas, ils
 respectent les droits de la personnalité ainsi que tous les autres intérêts
 publics ou privés prépondérants et s’imposent la retenue nécessaire dans la
@@ -202,16 +197,19 @@ des articles 13 et suivants.
 
 Information du public en matière judiciaire – R
 
+Art. 11
+
 17.53
 
-Art. 11
 Violation des obligations
-1 La Commission administrative du Tribunal cantonal adresse un
+
+1
+
+La Commission administrative du Tribunal cantonal adresse un
 avertissement à la personne qui a contrevenu à ses obligations. En cas de
 violations graves ou répétées, la Commission retire provisoirement ou
 définitivement l’accréditation.
 2 Réalise une violation grave le ou la journaliste qui, notamment :
-
 a) donne un compte rendu contraire à la vérité ;
 b) transgresse les instructions de l’autorité judiciaire, notamment
 l’embargo ;
@@ -256,16 +254,20 @@ Information du public en matière judiciaire – R
 commande sa limitation à une version anonymisée et/ou raccourcie des
 motifs.
 Art. 14
+
 b) Procédure
+
 1 La décision relative à la consultation incombe au ou à la juge unique ou au
+
 président ou à la présidente de l’autorité collégiale qui a statué.
+
 2 La demande de consultation est immédiatement soumise aux parties et, le
+
 cas échéant, à d’autres personnes et instances concernées. Celles-ci peuvent
 invoquer pendant le bref délai imparti un éventuel intérêt prépondérant en
 faveur du maintien du secret. Leur silence équivaut à l’approbation de la
 consultation sans anonymisation ni forme condensée de la motivation.
 3 Une anonymisation, totale ou partielle, peut être opérée d’office.
-
 Art. 15
 
 Consultation ultérieure
@@ -274,9 +276,7 @@ Consultation ultérieure
 
 d’un intérêt suffisant, et la consultation de la motivation porte, en principe,
 sur une version anonymisée.
-
 2 Au surplus, les articles 13 et 14 s’appliquent par analogie.
-
 Art. 16
 
 Publication
@@ -284,6 +284,7 @@ Publication
 1 La publication sur Internet ou dans des publications spécialisées se fait
 
 d’ordinaire sous forme anonymisée et éventuellement condensée.
+
 2 Sont en principe publiés d’office sur Internet
 
 a) par le Tribunal cantonal : tous les arrêts définitifs et partiels rendus sur
@@ -299,16 +300,18 @@ ainsi que les décisions des autres autorités judiciaires qui présentent un
 intérêt juridique particulier sont publiés dans la Revue fribourgeoise de
 jurisprudence et, sur demande, mis à la disposition de revues ou banques de
 données spécialisées.
-1) Entrée en vigueur de l’art. 16 al. 2 let. a : 1.1.2014 (cf. art. 22 al. 2).
+1) Pour l’entrée en vigueur de l’art. 16 al. 2 let a : cf. art. 22 al. 2.
 
 6
 
 Information du public en matière judiciaire – R
 
+Art. 17
+
 17.53
 
-Art. 17
 Traitement scientifique
+
 Sur demande et dans le respect de la législation sur la protection des
 données, les autorités judiciaires peuvent communiquer des documents de
 procédures achevées, en particulier des arrêts non publiés, à des fins
@@ -324,15 +327,13 @@ concernant la procédure ainsi que de la consultation du dossier par des
 tiers.
 Art. 19
 Documents administratifs
-La consultation des documents officiels administratifs des autorités
+1 La consultation des documents officiels administratifs des autorités
 judiciaires est régie par la législation sur l’information et l’accès aux
 documents.
 2 La demande d’accès à un document officiel est traitée par le ou la
 responsable de l’information.
 3 L’instance de recours au sein du Tribunal cantonal (art. 35 al. 1 LInf) est
 le Tribunal plénier.
-1
-
 5. Voies de droit
 Art. 20
 1 Les décisions rendues en application des articles 14 et 18 al. 2 sont
@@ -343,9 +344,7 @@ Tribunal cantonal peuvent faire l’objet d’un recours, dans les trente jours,
 auprès du Tribunal plénier.
 6. Dispositions finales
 Art. 21
-
 Abrogations
-
 Les règlements et directives suivants sont abrogés :
 7
 
@@ -366,7 +365,8 @@ Art. 22
 Entrée en vigueur
 
 1 Le présent règlement entre en vigueur le 1er septembre 2012.
-2 Toutefois, l’article 16 al. 2 let. a, relatif à la publication des arrêts du
-Tribunal cantonal sur Internet, entre en vigueur le 1er janvier 2014.
+2 L’entrée en vigueur de l’article 16 al. 2 let. a, relatif à la publication des
+arrêts du Tribunal cantonal sur Internet, est reportée à une date ultérieure
+qui fera l’objet d’une communication dans le Recueil officiel fribourgeois.
 
 8

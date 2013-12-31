@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "17.53"
 title: "Reglement über die Information der Öffentlichkeit in Gerichtssachen"
 lang: "de"
-version: "2012-09-01"
-source: "https://www.lexfind.ch/tolv/31232/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/31236/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6451"
 format: "pdf"
 ---
@@ -15,6 +15,7 @@ vom 21. Juni 2012
 
 über die Information der Öffentlichkeit in Gerichtssachen
 (InfoRKG)
+
 Das Kantonsgericht des Staates Freiburg
 gestützt auf die Artikel 30, 48 und 138 des Justizgesetzes vom 31. Mai
 2010 (JG);
@@ -26,30 +27,23 @@ gestützt auf das Gesetz vom 25. November 1994 über den Datenschutz
 beschliesst:
 1. Allgemeine Bestimmungen
 Art. 1
-
 Gegenstand
-
-Dieses Reglement regelt die Information der Öffentlichkeit über die
+1 Dieses Reglement regelt die Information der Öffentlichkeit über die
 Tätigkeit der Gerichtsbehörden, d.h. die Akkreditierung der
 Medienschaffenden, die Veröffentlichung der Urteile, die Information von
 Amtes wegen und auf Anfrage sowie den Zugang zu amtlichen
 Dokumenten, die im Besitz der Gerichtsbehörden sind.
 2 Unter Vorbehalt anderer besonderer Bestimmungen gilt es für alle
 Gerichtsbehörden des Kantons (Art. 3 JG).
-1
-
 3 Die Gerichtsbehörden können ergänzende Bestimmungen erlassen.
-
 Art. 2
-
 Grundsätze
-
+1
 Die Gerichtsbehörden betreiben eine aktive und offene
 Informationspolitik, die der einschlägigen Gesetzgebung entspricht und mit
 den anwendbaren Verfahrensordnungen im Einklang steht.
 2 Sie achten dabei auf eine angemessene Wahrung der Persönlichkeitsrechte
 der Parteien und der übrigen von einem Verfahren betroffenen Personen.
-1
 
 1
 
@@ -62,9 +56,7 @@ Information der Öffentlichkeit in Gerichtssachen – R
 sich mehrere Gerichts- oder Verwaltungsbehörden mit einer
 gleichen Angelegenheit, so sorgen sie nötigenfalls für eine Koordination
 der Information.
-
 4 Die Bestimmungen der Verfahrensordnungen bleiben vorbehalten.
-
 Art. 3
 
 Sprache der Information
@@ -72,15 +64,13 @@ Sprache der Information
 1 Jede Information allgemeiner Art, die für die Öffentlichkeit bestimmt ist,
 
 wird gleichzeitig in beiden Amtssprachen verbreitet.
-Soweit möglich werden Auskunftsbegehren in der Amtssprache
+2 Soweit möglich werden Auskunftsbegehren in der Amtssprache
 beantwortet, in der sie eingereicht worden sind.
 3 Medienkonferenzen werden so organisiert, dass es möglich ist, die Fragen
 der Medienschaffenden in beiden Amtssprachen zu beantworten.
 4 Die Verfahrenssprache ist, je nach Art der Angelegenheit, in den Artikeln
 115–120 des Justizgesetzes vom 31. Mai 2010 und in den Artikeln 36–40
 des Gesetzes vom 23. Mai 1991 über die Verwaltungsrechtspflege geregelt.
-2
-
 Art. 4
 Gegenstand der Information
 1
@@ -88,7 +78,6 @@ Die Information umfasst die Rechtsprechungs- und die
 Verwaltungstätigkeit sowie allgemeine Fragen im Zusammenhang mit dem
 Gerichtswesen.
 2 Die Befugnisse des Justizrates bleiben vorbehalten.
-
 Art. 5
 
 Informationsmittel
@@ -106,10 +95,9 @@ eine Ermächtigung bleibt vorbehalten. Ebenso ist jegliche Form der
 direkten Mitteilung von Verfahrenshandlungen (Twitter, Blog usw.)
 während der Sitzung untersagt.
 Art. 6
-
 b) Weitere Formen
-
 Die Information wird ausserdem sichergestellt durch:
+
 2
 
 Information der Öffentlichkeit in Gerichtssachen – R
@@ -124,12 +112,14 @@ d) Medienarbeit;
 e) jährliche Tätigkeitsberichte;
 f) Zugang zu amtlichen Dokumenten.
 Art. 7
+
 Informationsverantwortliche
+
 1 Jede Gerichtsbehörde verfügt über eine Informationsverantwortliche oder
+
 einen Informationsverantwortlichen sowie über eine Stellvertreterin oder
 einen Stellvertreter der oder des Verantwortlichen.
 2 Informationsverantwortliche sind:
-
 a) die Generalsekretärin oder der Generalsekretär des Kantonsgerichts;
 b) für die übrigen Gerichtsbehörden: die Chef-Gerichtsschreiberin oder
 der Chef-Gerichtsschreiber oder eine andere von der Behörde
@@ -146,6 +136,8 @@ Art. 8
 
 Akkreditierung
 
+1
+
 Medienschaffende, die regelmässig über die Rechtsprechung der
 kantonalen Gerichtsbehörden Bericht erstatten wollen, reichen beim
 Kantonsgericht ein schriftliches Gesuch um allgemeine Akkreditierung ein.
@@ -156,8 +148,6 @@ Generalsekretär des Kantonsgerichts erteilt, wenn die Gesuchstellerin oder
 der Gesuchsteller die Voraussetzungen für die Eintragung in das
 Berufsregister erfüllt. Sie wird verweigert, wenn begründete Zweifel an der
 Vertrauenswürdigkeit der Gesuchstellerin oder des Gesuchstellers bestehen.
-1
-
 3
 
 Information der Öffentlichkeit in Gerichtssachen – R
@@ -166,7 +156,6 @@ Information der Öffentlichkeit in Gerichtssachen – R
 
 4 Die Akkreditierung ist persönlich und nicht übertragbar.
 5 Die allgemeine Akkreditierung erfolgt für die Dauer von drei Jahren; eine
-
 Erneuerung ist 30 Tage vor Ablauf dieser Frist zu beantragen. Das
 Kantonsgericht führt eine Liste der allgemein akkreditierten
 Medienschaffenden. Diese Liste wird auf der Website der Gerichtsbehörden
@@ -174,19 +163,16 @@ veröffentlicht.
 6 Inhaberinnen und Inhaber eines Presseausweises können bei der
 Verfahrensleitung der mit der Sache befassten Behörde ein Gesuch um
 Akkreditierung für einen Einzelfall einreichen.
+
 Art. 9
 Rechte der akkreditierten Medienschaffenden
 Die allgemein akkreditierten Medienschaffenden erhalten – soweit
 möglich in elektronischer Form:
 a) Angaben über Zeit, Ort, Name der Parteien und Gegenstand der
 öffentlichen Verhandlungen;
-
-1
-
 b) Medienmitteilungen;
 c) öffentliche Geschäftsberichte.
 2 Es können ihnen ausserdem folgende Dienstleistungen gewährt werden:
-
 a) sofern keine überwiegenden Interessen entgegenstehen und es die
 Verfahrensleitung für nützlich erachtet: Abgabe vorhandener
 Unterlagen
@@ -206,13 +192,16 @@ d) ergänzende Auskünfte auf Anfrage.
 3 Die Gerichtsbehörden können für die Informationen, die sie den
 akkreditierten Medienschaffenden bevorzugt liefern, eine Sperrfrist
 vorsehen.
+1
+
 Art. 10
+
 Pflichten der Medienschaffenden
-Medienschaffenden müssen ihre Tätigkeit nach den Regeln ihres
-Berufsverbandes ausüben. Auf jeden Fall müssen sie auf die
 
 1 Die
 
+Medienschaffenden müssen ihre Tätigkeit nach den Regeln ihres
+Berufsverbandes ausüben. Auf jeden Fall müssen sie auf die
 4
 
 Information der Öffentlichkeit in Gerichtssachen – R
@@ -233,6 +222,8 @@ Art. 11
 
 Pflichtverletzung
 
+1
+
 Die
 Verwaltungskommission
 des
@@ -243,18 +234,13 @@ oder bei wiederholter Pflichtverletzung entzieht die Kommission die
 Akkreditierung vorübergehend oder dauerhaft.
 2 Eine schwere Pflichtverletzung liegt insbesondere vor, wenn die oder der
 Medienschaffende:
-1
-
 a) wahrheitswidrig berichtet;
 b) die Weisungen der Gerichtsbehörde, insbesondere eine Sperrfrist,
 missachtet;
 c) Dokumente Dritten übergibt oder zugänglich macht;
 d) die Vorschrift von Artikel 5 Abs. 4 nicht einhält.
-Die Gerichtsbehörden informieren das Kantonsgericht über solche
+3 Die Gerichtsbehörden informieren das Kantonsgericht über solche
 Verletzungen.
-
-3
-
 Art. 12
 
 Beziehungen zu den Medien
@@ -314,29 +300,28 @@ Urteils.
 3 Es kann von Amtes wegen eine vollständige oder teilweise
 Anonymisierung vorgenommen werden.
 Art. 15
-
 Spätere Einsichtnahme
-
 1 Nach Ablauf der Frist nach Artikel 13 Abs. 1 muss die Gesuchstellerin
-
 oder der Gesuchsteller ein genügendes Interesse nachweisen, und es wird
 grundsätzlich in eine anonymisierte Version der Begründung Einsicht
 gewährt.
-
 2 Im Übrigen gelten die Artikel 13 und 14 sinngemäss.
 
 6
 
 Information der Öffentlichkeit in Gerichtssachen – R
 
+Art. 16
+
 17.53
 
-Art. 16
 Veröffentlichung
-1 Die Veröffentlichung im Internet oder in Fachpublikationen geschieht
+
+1 Die
+
+Veröffentlichung im Internet oder in Fachpublikationen geschieht
 grundsätzlich in anonymisierter und eventuell gekürzter Form.
 2 Grundsätzlich werden von Amtes wegen im Internet veröffentlicht:
-
 a) vom Kantonsgericht: Alle materiellen End- und Teilentscheide;
 ausnahmsweise auch die von der Präsidentin oder vom Präsidenten des
 zuständigen Hofs bezeichneten Vor- und Zwischenentscheide sowie
@@ -351,10 +336,12 @@ sowie die Entscheide der anderen Gerichtsbehörden, die von besonderem
 rechtlichen Interesse sind, werden in der Freiburger Zeitschrift für
 Rechtsprechung veröffentlicht und, auf Anfrage, anderen Fachzeitschriften
 oder spezialisierten Datenbanken zur Verfügung gestellt.
-1) Inkrafttreten des Art. 16 Abs. 2 Bst. a: 1.1.2014 (siehe Art. 22 Abs. 2).
+1) Für das Inkrafttreten des Art. 16 Ab. 2 Bst. a : siehe Art. 22 Abs. 2.
 
 Art. 17
+
 Wissenschaftliche Bearbeitung
+
 Die Gerichtsbehörden können auf Anfrage und unter Beachtung der
 Datenschutzgesetzgebung
 Dokumente
@@ -374,11 +361,11 @@ Art. 19
 
 Verwaltungsdokumente
 
+1
+
 Die Einsichtnahme in amtliche Verwaltungsdokumente der
 Gerichtsbehörden wird durch die Gesetzgebung über die Information und
 den Zugang zu Dokumenten geregelt.
-
-1
 
 7
 
@@ -389,15 +376,12 @@ Information der Öffentlichkeit in Gerichtssachen – R
 2 Das Gesuch um Zugang zu einem amtlichen Dokument wird von der oder
 
 vom Informationsverantwortlichen behandelt.
-
 3 Beschwerdeinstanz innerhalb des Kantonsgerichts (Art. 35 Abs. 1 InfoG)
-
 ist das Gesamtgericht.
 5. Rechtsmittel
-Art. 20
-1 Entscheide,
 
-die in Anwendung der Artikel 14 und 18 Abs. 2 gefällt
+Art. 20
+1 Entscheide, die in Anwendung der Artikel 14 und 18 Abs. 2 gefällt
 worden sind, können innert 30 Tagen unmittelbar beim Kantonsgericht
 angefochten werden.
 2 Entscheide, die erstinstanzlich von der zuständigen Stelle des
@@ -405,9 +389,7 @@ Kantonsgerichts gefällt worden sind, können innert 30 Tagen beim
 Gesamtgericht angefochten werden.
 6. Schlussbestimmungen
 Art. 21
-
 Aufhebung bisherigen Rechts
-
 Folgende Erlasse und Richtlinien werden aufgehoben:
 a) die Grundsätze vom 30. Januar 2003 betreffend die Information der
 Öffentlichkeit durch die Gerichtsbehörden;
@@ -422,10 +404,10 @@ Art. 22
 Inkrafttreten
 
 1 Dieses Reglement tritt am 1. September 2012 in Kraft.
+2 Das Inkrafttreten von Artikel 16 Abs. 2 Bst. a über die Veröffentlichung
 
-Artikel 16 Abs. 2 Bst. a über die Veröffentlichung der Urteile des
-Kantonsgerichts im Internet tritt hingegen am 1. Januar 2014 in Kraft.
-
-2
+der Entscheide des Kantonsgerichts im Internet wird auf ein späteres Datum
+verschoben, das in der Amtlichen Sammlung des Kantons Freiburg
+mitgeteilt wird.
 
 8
