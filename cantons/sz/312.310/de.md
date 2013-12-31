@@ -3,47 +3,47 @@ jurisdiction: "SZ"
 number: "312.310"
 title: "Gesetz über land- und forstwirtschaftliche Flurgenossenschaften sowie Einzelmassnahmen zur Bodenverbesserung"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/82329/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82335/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16700"
 format: "pdf"
 ---
 
 312.310
-Verordnung über land- und forstwirtschaftliche Flurgenossenschaften sowie
-1
-Einzelmassnahmen zur Bodenverbesserung
+Gesetz über land- und forstwirtschaftliche
+Einzelmassnahmen zur Bodenverbesserung 1
+
+Flurgenossenschaften
+
+sowie
+
 (Vom 28. Juni 1979)
 
 Der Kantonsrat des Kantons Schwyz,
 gestützt auf § 68 des Einführungsgesetzes vom 14. September 1978 zum
-2
-schweizerischen Zivilgesetzbuch, § 8 des kantonalen Landwirtschaftsgesetzes
-3
-vom 5. Februar 1976 sowie § 10 der Allgemeinen Landwirtschaftsverordnung
-4
-vom 27. April 1977,
+schweizerischen Zivilgesetzbuch, 2 § 8 des kantonalen Landwirtschaftsgesetzes
+vom 5. Februar 1976 3 sowie § 10 der Allgemeinen Landwirtschaftsverordnung
+vom 27. April 1977,4
 
 beschliesst:
 
 I. Geltungsbereich
-§1
+§15
 
 1. Grundsatz und Ausnahme
 
 1
 
-Diese Verordnung regelt die gemeinschaftlichen Zusammenschlüsse zur Verbesserung und Erschliessung des Bodens und zum Unterhalt solcher Werke,
-sofern der Kanton daran Beiträge leistet.
+Dieses Gesetz regelt die gemeinschaftlichen Zusammenschlüsse zur Verbesserung und Erschliessung des Bodens und zum Unterhalt solcher Werke, sofern
+der Kanton daran Beiträge leistet.
 2
 Ausnahmsweise können gemeinschaftliche Massnahmen vertraglich durchgeführt werden, sofern daran nur wenige Grundeigentümer beteiligt sind und der
 Regierungsrat diesem Vorgehen zustimmt. Der Vertrag muss alle den Bau und
 Unterhalt betreffenden Einzelheiten regeln.
 3
-Diese Verordnung gilt ausserdem für Einzelmassnahmen zur Bodenverbesserung, sofern der Kanton daran Beiträge leistet.
-§2
-
-5
+Dieses Gesetz gilt ausserdem für Einzelmassnahmen zur Bodenverbesserung,
+sofern der Kanton daran Beiträge leistet.
+§26
 
 2. Zuständigkeiten
 
@@ -66,8 +66,7 @@ I. Vorprüfung
 
 Wer für eine Bodenverbesserungsmassnahme Kantonsbeiträge beansprucht,
 hat beim zuständigen Amt ein schriftliches Gesuch einzureichen.
-
-SRSZ 1.2.2005
+SRSZ 1.1.2015
 
 1
 
@@ -121,7 +120,8 @@ Das Departement entscheidet über die Fortsetzung des Projektierungsverfahrens.
 3. Kosten
 
 Wird das Projektierungsverfahren nicht fortgesetzt, übernimmt der Kanton die
-Kosten des Vorprojektes. Wird das Verfahren aus Gründen, welche die Gesuchsteller verschuldet haben, nicht fortgesetzt, tragen diese die Kosten des Vorprojektes.
+Kosten des Vorprojektes. Wird das Verfahren aus Gründen, welche die Gesuchsteller verschuldet haben, nicht fortgesetzt, tragen diese die Kosten des
+Vorprojektes.
 §9
 1
 
@@ -192,7 +192,7 @@ Vorstand, die Rechnungsprüfungskommission und die Schätzungskommission, deren 
 6. die Haftung der Genossenschaft und allenfalls ihrer Mitglieder;
 7. die Ausführung, die Benützung und den Unterhalt des Werkes;
 8. die Auflösung der Genossenschaft.
-SRSZ 1.2.2005
+SRSZ 1.1.2015
 
 3
 
@@ -200,7 +200,6 @@ SRSZ 1.2.2005
 3
 
 Mit der Genehmigung des Regierungsrates wird die Genossenschaft zur juristischen Person des öffentlichen Rechtes; sie steht unter der Aufsicht des Regierungsrates.
-
 § 12
 
 IV. Ausführung des Unternehmens
@@ -219,7 +218,6 @@ zuständigen Amt vor Ausarbeitung des Ausführungsprojektes zu genehmigen.
 4
 Das zuständige Amt prüft das eingereichte Ausführungsprojekt und verlangt
 nötigenfalls dessen Abänderung oder Ergänzung.
-
 § 13
 1
 
@@ -240,7 +238,8 @@ Zubringerdienste;
 auswirken.
 4
 Für Wasserversorgungen und Abwasseranlagen verteilen sich die Baukosten
-nach dem Ertragswert bzw. dem Verkehrswert der angeschlossenen Grundstükke, die Betriebs- und Unterhaltskosten nach dem Wasserverbrauch. Diese Regeln sind sinngemäss auch auf andere Versorgungsanlagen anzuwenden.
+nach dem Ertragswert bzw. dem Verkehrswert der angeschlossenen Grundstücke, die Betriebs- und Unterhaltskosten nach dem Wasserverbrauch. Diese
+Regeln sind sinngemäss auch auf andere Versorgungsanlagen anzuwenden.
 5
 Bei Entwässerungen werden die Bau- und Unterhaltskosten für gemeinsame
 Anlagen gleichmässig nach Massgabe des entwässerten Gebietes verteilt; für
@@ -296,9 +295,7 @@ zwangsweise Rechte erwerben, sofern hierüber keine Einigung zustande kommt;
 Enteignungssachen.
 2
 
-§ 17
-
-6
+§ 17 7
 
 6. Beiträge
 
@@ -314,7 +311,7 @@ Bezirksbeitrag festsetzt. Der Bezirksrat stellt seine Verfügung dem Gesuchstell
 Nach Vorliegen der Beitragsverfügungen gemäss den Absätzen 1 und 2 leitet
 das Amt die Unterlagen an die zuständige Bundesstelle zur Festsetzung des
 Bundesbeitrages weiter.
-SRSZ 1.2.2005
+SRSZ 1.1.2015
 
 5
 
@@ -353,8 +350,7 @@ a) Baubeginn
 
 1
 
-Mit den Bauarbeiten darf erst begonnen werden, wenn alle Subventionszusi7
-cherungen und die erforderlichen Bewilligungen rechtskräftig sind.
+Mit den Bauarbeiten darf erst begonnen werden, wenn alle Subventionszusicherungen und die erforderlichen Bewilligungen rechtskräftig sind. 8
 2
 Ausnahmsweise können die Bauarbeiten mit Bewilligung des zuständigen
 Amtes des Bundes und des Kantons vorzeitig begonnen werden.
@@ -457,8 +453,7 @@ Unvollständige oder mangelhafte Abrechnungen werden an den Rechnungssteller zur
 1
 
 Das zuständige Amt unterbreitet die bereinigte Schlussabrechnung dem Departement.
-
-SRSZ 1.2.2005
+SRSZ 1.1.2015
 
 7
 
@@ -517,14 +512,8 @@ Die Verfügung ist dem zuständigen Bundesamt zuzustellen.
 3. Strassen
 
 Bei Strassen, die mit öffentlichen Mitteln unterstützt wurden, können der Vorstand oder das Departement dem Regierungsrat öffentliche Verkehrsbeschränkungen beantragen.
-§ 34
-
-8
-
-§ 35
-
-9
-
+§ 34 9
+§ 35 10
 8
 
 312.310
@@ -547,24 +536,22 @@ Unterhalt des Werkes geregelt und sichergestellt ist.
 und wirkt sich diese Änderung auf das Interesse eines einzelnen Genossenschafters aus, ist das Kostentreffnis auf Antrag der Schätzungskommission vom
 Vorstand neu festzusetzen. Ergibt sich daraus eine Mehrbelastung der übrigen
 Genossenschafter, ist das Verfahren nach § 14 durchzuführen.
-§ 37
+§ 37 11
 
 IX. Verweis auf anwendbares Recht
 
 1
 
-Für das Einsprache- und Beschwerdeverfahren gilt die Verordnung über die
-Verwaltungsrechtspflege.
+Für das Einsprache- und Beschwerdeverfahren gilt das Verwaltungsrechtspflegegesetz.
 2
-Enthalten im übrigen diese Verordnung oder die gestützt darauf erlassenen
-Statuten keine Regelung, finden die Bestimmungen des Gemeindeorganisationsgesetzes sinngemäss Anwendung.
-§ 38
+Enthalten im Übrigen dieses Gesetz oder die gestützt darauf erlassenen Statuten keine Regelung, finden die Bestimmungen des Gemeindeorganisationsgesetzes sinngemäss Anwendung.
+§ 38 12
 
 X. Bestehende Flurgenossenschaften
 
 1
 
-Vor Inkrafttreten dieser Verordnung bestehende Flurgenossenschaften unterstehen dieser Verordnung.
+Vor Inkrafttreten dieses Erlasses bestehende Flurgenossenschaften unterstehen diesem Gesetz.
 2
 Soweit erforderlich, kann die Aufsichtsbehörde Anpassungen der Statuten
 verlangen.
@@ -577,7 +564,7 @@ verlangen.
 1
 
 Durch die Güterzusammenlegung werden vereinzelte Parzellen zu einer oder
-wenigen Parzellen so zusammengefasst oder ungünstige Formen von Grundstükken so verbessert, dass die neuen Parzellen für die Bewirtschaftung eine möglichst zweckmässige Lage, Form und Wegsamkeit erhalten.
+wenigen Parzellen so zusammengefasst oder ungünstige Formen von Grundstücken so verbessert, dass die neuen Parzellen für die Bewirtschaftung eine möglichst zweckmässige Lage, Form und Wegsamkeit erhalten.
 2
 In die Zusammenlegung werden alle Grundstücke innerhalb eines natürlichen
 oder wirtschaftlich abgegrenzten Gebietes einbezogen, welche erfasst werden
@@ -586,17 +573,17 @@ müssen, um das Unternehmen in zweckentsprechender Weise durchzuführen.
 In der Regel sind in land- und forstwirtschaftliche Zusammenlegungen kein
 Bau-, Garten- und Rebland sowie keine Grundstücke, auf denen Wohnhäuser
 oder gewerbliche Bauten stehen oder auf denen Steine, Kies, Lehm usw. gewerblich ausgebeutet wird, einzubeziehen.
-SRSZ 1.2.2005
+SRSZ 1.1.2015
 
 9
 
 312.310
-§ 40
+§ 40 13
 
 2. Durchführung
 a) Reihenfolge
 
-Nach Erteilung der Genehmigung gemäss § 11 dieser Verordnung sollen die
+Nach Erteilung der Genehmigung gemäss § 11 dieses Gesetzes sollen die
 Durchführungsarbeiten in folgender Reihenfolge vorgenommen werden:
 a) Aufnahme und Bonitierung des alten Besitzstandes;
 b) Erstellen des generellen Projektes für neue gemeinsame Anlagen;
@@ -671,20 +658,20 @@ wird der dadurch geschaffene Mehrwert bei der Neuzuteilung berücksichtigt.
 1
 
 Bei der Ausführung von gemeinsamen Anlagen wie Strassen, Wege, Kanalisationen und Wasserleitungen ist nach Genehmigung der Vorarbeiten durch den
-Regierungsrat (§11) sinngemäss wie bei den übrigen Bodenverbesserungsmassnahmen (§§ 12 ff.) vorzugehen.
+Regierungsrat (§ 11) sinngemäss wie bei den übrigen Bodenverbesserungsmassnahmen (§§ 12 ff.) vorzugehen.
 2
 Für die Erstellung solcher Anlagen sind der Landbedarf zu ermitteln und bei
 den Grundstücken vom Bonitierungswert ein gleichmässiger Abzug vorzunehmen.
 3
 Die Beiträge der Beteiligten können sofort oder im Rahmen der Abrechnung
 über die gesamte Güterzusammenlegung erhoben werden.
-§ 45
+§ 45 14
 
 6. Genehmigung des Regierungsrates
 
 1
 
-Die einzelnen Anordnungen gemäss § 42 Absatz 1 dieser Verordnung sind dem
+Die einzelnen Anordnungen gemäss § 42 Absatz 1 dieses Gesetzes sind dem
 Regierungsrat nach Abschluss des Einsprache- und Beschwerdeverfahrens zur
 Genehmigung einzureichen.
 2
@@ -703,12 +690,12 @@ Die neuzugeteilten und die gemeinsamen Anlagen werden vermarkt und vermessen.
 Der Vorstand meldet die aus der Güterzusammenlegung sich ergebenden
 Rechtsänderungen dem Grundbuchamt.
 3
-Der Grundbuchverwalter nimmt die Bereinigung der Grundpfandrechte vor (Art.
-802 bis 804 ZGB).
+Der Grundbuchverwalter nimmt die Bereinigung der Grundpfandrechte vor
+(Art. 802 bis 804 ZGB).
 4
 Soweit das eidgenössische Grundbuch noch nicht angelegt ist, ordnet der
 Regierungsrat die vorzeitige Einführung an.
-SRSZ 1.2.2005
+SRSZ 1.1.2015
 
 11
 
@@ -757,17 +744,16 @@ Bevor ein lntegralprojekt an die Hand genommen werden kann, haben die
 zuständigen Amtsstellen auf Weisung des Regierungsrates umfassende Abklärungen zu treffen über die Notwendigkeit und die Möglichkeiten eines Integralprojektes und die in Frage kommenden Beitragsleistungen.
 2
 Der Regierungsrat entscheidet über die Ausarbeitung eines Vorprojektes.
-§ 52
+§ 52 15
 1
 
 3. Vorprojekt
 
-Das Vorprojekt gemäss § 6 dieser Verordnung umfasst alle Massnahmen,
-welche im Rahmen des Integralprojektes zur Durchführung gelangen sollen,
-sowie den mutmasslichen Zeitpunkt ihrer Verwirklichung.
+Das Vorprojekt gemäss § 6 dieses Gesetzes umfasst alle Massnahmen, welche
+im Rahmen des Integralprojektes zur Durchführung gelangen sollen, sowie den
+mutmasslichen Zeitpunkt ihrer Verwirklichung.
 2
 Es ist so auszuarbeiten, dass es die Grundlage für die Erstellung des Kostenverteilplanes bilden kann.
-
 12
 
 312.310
@@ -793,7 +779,7 @@ Ergeben sich bei der Verwirklichung des Vorprojektes oder der Ausarbeitung
 der Detailprojekte erhebliche Abweichungen gegenüber den ursprünglichen
 Vorhaben, oder ist der Nutzen einzelner am lntegralprojekt Beteiligter wesentlich anders, als dies nach dem Vorprojekt anzunehmen war, ordnet die Schätzungskommission eine Neuüberprüfung des Kostenverteilplanes an; Abweichungen gegenüber dem ersten Kostenverteilplan unterliegen dem Auflage- und
 Einspracheverfahren gemäss § 14 und § 15.
-§ 55
+§ 55 16
 
 3. Auflage-, Einsprache- und Beschwerdeverfahren; weiteres
 Vorgehen und Wirkungen
@@ -802,10 +788,10 @@ Vorgehen und Wirkungen
 
 Der Vorstand legt den Plan des Einzugsgebietes, das Vorprojekt, die Kostenschätzung und den Kostenverteilplan öffentlich auf.
 2
-Das weitere Verfahren richtet sich nach den §§ 14 bis 16 dieser Verordnung.
+Das weitere Verfahren richtet sich nach den §§ 14 bis 16 dieses Gesetzes.
 3
 Mit der Genehmigung der in Absatz 1 erwähnten Unterlagen durch den Regierungsrat treten die in § 16 Absatz 3 genannten Wirkungen ein.
-§ 56
+§ 56 17
 
 4. Ausführungsprojekte
 
@@ -813,8 +799,8 @@ Mit der Genehmigung der in Absatz 1 erwähnten Unterlagen durch den Regierungsra
 
 Die Ausführungsprojekte werden entsprechend dem Baufortschritt ausgearbeitet.
 2
-Das Auflage- und Einspracheverfahren richtet sich nach § 14 dieser Verordnung; die Auflage ist öffentlich und den unmittelbar Betroffenen schriftlich
-anzuzeigen.
+Das Auflage- und Einspracheverfahren richtet sich nach § 14 dieses Gesetzes;
+die Auflage ist öffentlich und den unmittelbar Betroffenen schriftlich anzuzeigen.
 3
 Nach Abschluss des Verfahrens gemäss Absatz 2 unterbreitet der Vorstand das
 Projekt dem Regierungsrat zur Genehmigung.
@@ -824,18 +810,18 @@ III. Einzelmassnahmen
 1. Grundsatz
 
 Für Einzelmassnahmen finden die allgemeinen Bestimmungen über die Flurgenossenschaften sinngemäss Anwendung.
-SRSZ 1.2.2005
+SRSZ 1.1.2015
 
 13
 
 312.310
-§ 58
+§ 58 18
 
 2. Abweichende Bestimmungen
 
 1
 
-Das Gesuch an das zuständige Amt gemäss § 3 dieser Verordnung muss enthalten:
+Das Gesuch an das zuständige Amt gemäss § 3 dieses Gesetzes muss enthalten:
 a) Name, Vorname, Beruf und Wohnort des Gesuchstellers;
 b) Bezeichnung der dem Gesuchsteller zu Eigentum gehörenden und der in
 Pacht genommenen Grundstücke;
@@ -851,50 +837,109 @@ IV. Schlussbestimmungen
 1. Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieser Verordnung wird der Regierungsratsbeschluss vom
-8. April 1968 betreffend den Vollzug des Gesetzes über Staatsbeiträge an land10
-wirtschaftliche Meliorationsmassnahmen aufgehoben.
-§ 60
+8. April 1968 betreffend den Vollzug des Gesetzes über Staatsbeiträge an landwirtschaftliche Meliorationsmassnahmen 19 aufgehoben.
+§ 60 20
 
-2. Inkrafttreten
+2. Referendum, Publikation, Inkrafttreten
 
 1
 
-Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Absatz 1
-der Kantonsverfassung unterstellt.
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 2
-Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-11
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
+des Inkrafttretens.21
 
 1
 
-GS 17-137 mit Änderungen vom 28. November 1985 (GS 17-582), vom 8. Mai 1996 (GS 19126) und vom 26. November 2003 (LandwirtschaftsG; Abl 2003 1923).
+Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
+17-137 mit Änderungen vom 28. November 1985 (GS 17-582), vom 8. Mai 1996 (GS 19-126),
+vom 26. November 2003 (LandwirtschaftsG; Abl 2003 1923), vom 25. September 2013 (KRB
+Anpassung an neue Kantonsverfassung, GS 23-80n) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 2
 SRSZ 210.100.
 3
-4
-5
-6
-7
-8
-9
 
 SRSZ 312.100.
+
+4
+
 SRSZ 312.110.
+
+5
+
+Abs. 1 und 3 in der Fassung vom 25. September 2013.
+
+6
+
 Abs. 1 in der Fassung vom 26. November 2003.
+
+7
+
 Abs. 3 aufgehoben am 26. November 2003.
+
+8
+
 Abs. 1 in der Fassung vom 8. Mai 1996.
-Aufhebung vom 28. November 1985.
+
+9
+
 Aufhebung vom 28. November 1985.
 
 10
 
-GS 15-487.
+Aufhebung vom 28. November 1985.
 
 11
 
-Am 1. September 1979 (Abl 1979 740) und Änderungen vom 28. November 1985 am 1. Januar 1986 (Abl 1986 35), vom 8. Mai 1996 am 1. Januar 1997 (Abl 1996 1738) und vom 26.
-November 2003 am 1. Januar 2005 (Abl 2004 1834) in Kraft getreten.
+Abs. 2 in der Fassung vom 25. September 2013.
 
 14
+
+312.310
+12
+
+Abs. 1 in der Fassung vom 25. September 2013.
+
+13
+
+Fassung vom 25. September 2013.
+
+14
+
+Abs. 1 in der Fassung vom 25. September 2013.
+
+15
+
+Abs. 1 in der Fassung vom 25. September 2013.
+
+16
+
+Abs. 2 in der Fassung vom 25. September 2013.
+
+17
+
+Abs. 2 in der Fassung vom 25. September 2013.
+
+18
+
+Abs. 1 in der Fassung vom 25. September 2013.
+
+19
+
+GS 15-487.
+
+20
+
+Abs. 1 und 2 Fassung vom 25. September 2013; Überschrift und Abs. 3 in der Fassung vom
+17. Dezember 2013.
+21
+Am 1. September 1979 (Abl 1979 740) und Änderungen vom 28. November 1985 am 1. Januar 1986 (Abl 1986 35), vom 8. Mai 1996 am 1. Januar 1997 (Abl 1996 1738), vom 26.
+November 2003 am 1. Januar 2005 (Abl 2004 1834), vom 25. September 2013 am1. Januar
+2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in
+Kraft getreten.
+
+SRSZ 1.1.2015
+
+15
