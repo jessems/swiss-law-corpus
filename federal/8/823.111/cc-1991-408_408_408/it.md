@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/408_408_408"
 title: "Ordinanza del 16 gennaio 1991 sul collocamento e il personale a prestito (Ordinanza sul collocamento, OC)"
 short: "OC"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/408_408_408/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-408_408_408-20080101-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/408_408_408/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-408_408_408-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ sul collocamento e il personale a prestito
 823.111
 
 (Ordinanza sul collocamento; OC)
-del 16 gennaio 1991 (Stato 1° gennaio 2008)
+del 16 gennaio 1991 (Stato 1° gennaio 2014)
 
 Il Consiglio federale svizzero,
-visto l’articolo 41 capoverso 1 della legge federale del 6 ottobre 19891
-sul collocamento e il personale a prestito (LC),
+visto l’articolo 41 capoverso 1 della legge del 6 ottobre 19891 sul collocamento
+(LC),2
 ordina:
 
 Capitolo 1: Collocamento privato
@@ -46,9 +46,9 @@ c.
 abbia contatti unicamente con persone in cerca d’impiego e trasmetta loro,
 dopo aver effettuato una selezione, indirizzi di datori di lavoro che si è procurato senza avere contatti con questi ultimi;
 
-d.2 editi pubblicazioni specializzate che non sono collegate a una parte principale giornalistica e nelle quali si esercita il commercio di indirizzi di persone
+d.3 editi pubblicazioni specializzate che non sono collegate a una parte principale giornalistica e nelle quali si esercita il commercio di indirizzi di persone
 in cerca d’impiego o di datori di lavoro;
-e.3 recluti persone in cerca d’impiego e le metta in contatto con un collocatore,
+e.4 recluti persone in cerca d’impiego e le metta in contatto con un collocatore,
 oppure metta le persone in cerca d’impiego che gli vengono indirizzate in
 contatto con datori di lavoro.
 
@@ -56,15 +56,18 @@ RU 1991 408
 1
 RS 823.11
 2
+Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 5321).
+3
 Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999
 (RU 1999 2711).
-3
+4
 Introdotta dal n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999 (RU 1999 2711).
 
 1
 
 823.111
-Art. 1a4
+Art. 1a5
 
 Mercato del lavoro e occasioni di lavoro
 
@@ -140,13 +143,13 @@ Collocamento all’estero
 È considerata collocamento all’estero anche l’attività di un collocatore che, dalla
 Svizzera:
 
-4
+5
 
 2
 
 Introdotto dal n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999 (RU 1999 2711).
 
-Collocamento e personale a prestito – O
+O sul collocamento
 
 823.111
 
@@ -167,7 +170,8 @@ Art. 6
 Attività di collocamento non sottoposte ad autorizzazione
 (art. 2 LC)
 
-Non sono sottoposte ad autorizzazione le attività di collocamento:
+Se esercitate gratuitamente, non sono sottoposte ad autorizzazione le attività di
+collocamento:6
 a.
 
 degli istituti scolastici che si limitano esclusivamente a collocare i propri
@@ -207,6 +211,9 @@ collocatore.
 
 2 Non possono ottenere un’autorizzazione segnatamente:
 
+6
+7
+
 a.
 
 le imprese d’intrattenimento e di svago;
@@ -219,10 +226,12 @@ c.
 
 gli istituti di credito;
 
-d.5 le persone che dirigono una delle imprese summenzionate o vi lavorano.
+d.7
 
-5
+le persone che dirigono una delle imprese summenzionate o vi lavorano.
 
+Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 5321).
 Introdotta dal n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999 (RU 1999 2711).
 
 3
@@ -231,9 +240,12 @@ Introdotta dal n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999 (RU 1
 
 Mercato del lavoro e occasioni di lavoro
 
+3 L’autorizzazione può essere negata se il richiedente intende collocare persone in
+
+cerca d’impiego presso persone da cui non è indipendente.8
 Condizioni alle quali devono adempiere le persone responsabili
 
-Art. 96
+Art. 99
 
 (art. 3 cpv. 2 lett. b LC)
 
@@ -268,6 +280,12 @@ b.
 
 la legislazione in materia di collocamento.
 
+Art. 10a10
+
+Esame del modello del contratto di collocamento
+
+L’autorità di rilascio esamina il modello del contratto di collocamento delle imprese
+che esigono dalle persone in cerca d’impiego una tassa d’iscrizione o una provvigione di collocamento.
 Art. 11
 
 Domanda d’autorizzazione
@@ -276,12 +294,36 @@ Domanda d’autorizzazione
 1 La domanda d’autorizzazione deve essere presentata per scritto all’autorità desi-
 
 gnata dal Cantone.
-2 La Segreteria di Stato dell’economia (SECO)7 mette a disposizione dei Cantoni i
+1bis Le imprese che esigono dalle persone in cerca d’impiego una tassa d’iscrizione o
+una provvigione di collocamento devono allegare alla domanda il modello del contratto di collocamento con cui intendono operare.11
+2 La Segreteria di Stato dell’economia (SECO)12 mette a disposizione dei Cantoni i
 formulari per la domanda d’autorizzazione.
+
+8
+9
+10
+11
+
+4
+
+Introdotto dal n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 5321).
+Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999
+(RU 1999 2711).
+Introdotto dal n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 5321).
+Introdotto dal n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 5321).
+
+O sul collocamento
+
+823.111
+
 3 La competente autorità cantonale trasmette alla SECO, con il proprio parere, le
 
 domande d’autorizzazione per esercitare un’attività di collocamento in relazione con
 l’estero.
+4 Le autorità di rilascio decidono entro 40 giorni dal ricevimento della documenta-
+
+zione completa. Per le domande complesse è fatto salvo l’articolo 4 capoverso 1
+lettera c dell’ordinanza del 25 maggio 201113 sui termini ordinatori.14
 Art. 12
 
 Obbligo di annunciare le succursali
@@ -294,20 +336,6 @@ stesso Cantone.
 
 quelli presentati nella propria domanda d’autorizzazione.
 3 L’articolo 11 è applicabile per analogia.
-6
-7
-
-4
-
-Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999
-(RU 1999 2711).
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
-modifica è stato tenuto conto in tutto il presente testo.
-
-Collocamento e personale a prestito – O
-
-823.111
 
 Sezione 3: Rilascio, revoca e soppressione dell’autorizzazione
 Art. 13
@@ -341,7 +369,24 @@ Cambiamenti nell’impresa
 
 Il collocatore deve comunicare immediatamente alla competente autorità cantonale
 qualsiasi cambiamento dei dati contenuti nella domanda d’autorizzazione o nell’annuncio riguardante la propria succursale.
+
+12
+
+13
+14
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
+modifica è stato tenuto conto in tutto il presente testo.
+RS 172.010.14
+Introdotto dal n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 5321).
+
+5
+
+823.111
 Art. 15
+
+Mercato del lavoro e occasioni di lavoro
 
 Revoca dell’autorizzazione
 (art. 5 LC)
@@ -353,15 +398,15 @@ a.
 
 revocare l’autorizzazione senza assegnargli un termine per porsi in consonanza alla legge;
 
-b.
-
-disporre nella decisione di revoca che l’impresa potrà inoltrare una nuova
-domanda d’autorizzazione solo dopo la scadenza di un periodo d’attesa di
-due anni al massimo.
-
+b.15 disporre nella decisione di revoca che l’impresa, il responsabile o l’avente
+economicamente diritto potrà inoltrare una nuova domanda d’autorizzazione
+solo dopo la scadenza di un periodo d’attesa di due anni al massimo; fino
+alla scadenza del periodo d’attesa disposto nei loro confronti, il responsabile
+e l’avente economicamente diritto non possono partecipare alle attività delle
+imprese richiedenti né agire per esse.
 2 La competente autorità cantonale comunica alla SECO tutte le sanzioni prese in
-applicazione dell’articolo 5 LC. Essa gli comunica in particolare i nomi delle persone che hanno dimostrato di non essere in grado di esercitare adeguatamente l’attività di collocatore.
 
+applicazione dell’articolo 5 LC. Essa gli comunica in particolare i nomi delle persone che hanno dimostrato di non essere in grado di esercitare adeguatamente l’attività di collocatore.
 Art. 16
 
 Soppressione dell’autorizzazione
@@ -380,12 +425,6 @@ ha sospeso l’attività di collocamento.
 
 ha più effettuato collocamenti durante un intero anno civile.
 
-5
-
-823.111
-
-Mercato del lavoro e occasioni di lavoro
-
 Sezione 4: Diritti e obblighi del collocatore
 Art. 17
 
@@ -403,6 +442,18 @@ tente autorità cantonale, all’inizio di ogni anno, il numero di persone collo
 durante l’anno civile trascorso, suddivise secondo il sesso e l’origine (svizzera o
 estera).
 2 La SECO assicura una procedura di notificazione uniforme.
+
+15
+
+6
+
+Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 5321).
+
+O sul collocamento
+
+823.111
+
 3 Il collocatore la cui attività è sottoposta ad autorizzazione può essere obbligato a
 
 fornire alla SECO, nell’ambito di rilevamenti parziali e in forma anonima, ulteriori
@@ -453,14 +504,7 @@ singoli dati.
 4 Gli interessati devono dare il loro consenso per scritto e possono revocarlo in qual-
 
 siasi momento. La persona interessata deve essere informata di questo diritto.
-
-6
-
-Collocamento e personale a prestito – O
-
 Art. 20
-
-823.111
 
 Provvigione di collocamento a carico delle persone in cerca
 d’impiego
@@ -476,7 +520,13 @@ complessivo convenuto.
 3 L’indennità richiesta per prestazioni di servizio oggetto di un accordo speciale non
 
 può essere fissata sotto forma di somma forfettaria o in percentuale del salario.
+
+7
+
+823.111
 Art. 21
+
+Mercato del lavoro e occasioni di lavoro
 
 Indennizzo in caso d’insuccesso del collocamento all’estero
 (art. 9 cpv. 3 LC)
@@ -523,12 +573,7 @@ c.
 
 l’importo della provvigione di collocamento riscossa dal collocatore.
 
-7
-
-823.111
 Art. 23
-
-Mercato del lavoro e occasioni di lavoro
 
 Provvigione di collocamento
 (art. 9 cpv. 1 LC)
@@ -545,7 +590,14 @@ Istituzioni aventi diritto a contributi finanziari
 (art. 11 LC)
 
 Le seguenti istituzioni hanno diritto a contributi finanziari:
-a.8 il Servizio svizzero di collocamento per le musiciste e i musicisti (SFM);
+
+8
+
+O sul collocamento
+
+823.111
+
+a.16 ...
 b.
 
 il «Cercle commercial suisse» di Parigi (SKS);
@@ -566,8 +618,7 @@ spese materiali.
 
 disavanzo complessivo può essere eccezionalmente coperto se nessun altra soluzione
 è possibile e se l’esistenza stessa dell’istituzione è seriamente minacciata. Si dovrà
-tenere in considerazione la forza economica dell’organo che assume la responsabilità
-finanziaria dell’istituzione avente diritto a contributi.
+tenere in considerazione la forza economica dell’organo che assume la responsabilità finanziaria dell’istituzione avente diritto a contributi.
 
 Capitolo 2: Personale a prestito
 Sezione 1: Principi
@@ -576,20 +627,55 @@ Art. 26
 Attività di fornitura di personale a prestito
 (art. 12 cpv. 1 LC)
 
-È considerato prestatore chiunque ceda i servizi di un lavoratore a un’impresa acquisitrice, accordandole per l’essenziale il potere di impartire istruzioni al lavoratore.
+1 È considerato prestatore chiunque ceda i servizi di un lavoratore a un’impresa
 
-8
+acquisitrice, accordandole per l’essenziale il potere di impartire istruzioni al lavoratore.
+2 È inoltre possibile concludere che vi è un’attività di fornitura di personale a presti-
 
-8
+to segnatamente se:
+a.
 
-Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999
-(RU 1999 2711).
+il lavoratore è coinvolto nell’organizzazione del lavoro dell’impresa acquisitrice a livello personale, organizzativo, materiale e temporale;
 
-Collocamento e personale a prestito – O
+b.
 
-Art. 27
+il lavoratore svolge i lavori con attrezzature, materiale o apparecchi dell’impresa acquisitrice;
+
+c.
+
+l’impresa acquisitrice assume il rischio della cattiva esecuzione del contratto.17
+
+3 La fornitura a terzi di lavoratori già forniti a prestito (cosiddetta subfornitura o
+
+fornitura indiretta) non è consentita. La fornitura di un lavoratore a un’impresa terza
+è invece consentita se:
+a.
+
+16
+17
+
+la prima impresa cede il rapporto di lavoro alla seconda impresa per la durata dell’impiego, la seconda impresa subentra quale datore di lavoro, dispone
+di un’autorizzazione di fornitura di personale a prestito e cede i servizi del
+lavoratore alla terza impresa; o
+
+Abrogata dal n. I dell’O del 29 nov. 2013, con effetto dal 1° gen. 2014 (RU 2013 5321).
+Introdotto dal n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 5321).
+
+9
 
 823.111
+b.
+
+Mercato del lavoro e occasioni di lavoro
+
+la prima impresa rimane datore di lavoro e conclude con la terza impresa un
+contratto di fornitura di personale a prestito mentre la seconda impresa svolge unicamente un ruolo di intermediario nel rapporto di fornitura di personale a prestito.18
+
+4 Se imprese riunite in un consorzio cedono i servizi di lavoratori a tale consorzio
+
+non si è in presenza di una fornitura di personale a prestito salvo se al consorzio è
+accordato per l’essenziale il potere di impartire istruzioni al lavoratore.19
+Art. 27
 
 Oggetto
 (art. 12 LC)
@@ -638,8 +724,25 @@ Forme di fornitura di personale a prestito sottoposte ad
 autorizzazione
 (art. 12 cpv. 1 LC)
 
-La fornitura di personale a prestito è sottoposta ad autorizzazione solo per quanto
+1 La fornitura di personale a prestito è sottoposta ad autorizzazione solo per quanto
+
 riguarda il lavoro temporaneo e il lavoro a prestito.
+
+18
+19
+
+10
+
+Introdotto dal n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 5321).
+Introdotto dal n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 5321).
+
+O sul collocamento
+
+823.111
+
+2 Le imprese che forniscono a prestito esclusivamente i servizi del proprietario o del
+comproprietario dell’impresa non sono sottoposte ad autorizzazione.20
+
 Art. 29
 
 Definizioni
@@ -649,24 +752,12 @@ Definizioni
 
 imprese acquisitrici in modo regolare e con l’intenzione di conseguire un profitto,
 oppure chi realizza mediante la sua attività di fornitura di personale a prestito una
-cifra d’affari annua di almeno 100 000 franchi.9
-
-9
-
-Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999
-(RU 1999 2711).
-
-9
-
-823.111
-
-Mercato del lavoro e occasioni di lavoro
-
+cifra d’affari annua di almeno 100 000 franchi.21
 2 Fornisce regolarmente personale a prestito chi conclude con le imprese acquisitrici,
 
 nello spazio di dodici mesi, più di dieci contratti di prestito riguardanti l’impiego
 ininterrotto di un unico lavoratore o di un gruppo di lavoratori.
-Art. 3010
+Art. 3022
 Art. 31
 
 Succursali
@@ -681,7 +772,8 @@ autorità;
 
 b.
 
-la cauzione richiesta per la succursale è stata depositata presso l’organo competente designato dal Cantone.
+la cauzione richiesta per la succursale è stata depositata presso l’organo
+competente designato dal Cantone.
 
 Sezione 3: Condizioni per il rilascio dell’autorizzazione
 Art. 32
@@ -689,7 +781,8 @@ Art. 32
 Condizioni cui deve adempiere l’impresa
 (art. 13 cpv. 1 lett. c LC)
 
-Non è accordata un’autorizzazione se l’attività di fornitura di personale a prestito
+1 Non è accordata un’autorizzazione se l’attività di fornitura di personale a prestito
+
 potrebbe essere legata ad altri affari:
 a.
 
@@ -701,7 +794,26 @@ b.
 che, imponendo loro obblighi supplementari, ne aumenta la dipendenza dal
 prestatore.
 
-Art. 3311
+2 L’autorizzazione può essere negata se il richiedente intende fornire personale a
+
+prestito a imprese acquisitrici da cui non è indipendente.23
+20
+21
+22
+23
+
+Introdotto dal n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 5321).
+Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999
+(RU 1999 2711).
+Abrogato dal n. I dell’O del 16 giu. 2006, con effetto dal 1° lug. 2006 (RU 2006 2487).
+Introdotto dal n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 5321).
+
+11
+
+823.111
+Art. 3324
+
+Mercato del lavoro e occasioni di lavoro
 
 Condizioni alle quali devono rispondere le persone responsabili
 (art. 13 cpv. 1 lett. c LC)
@@ -709,12 +821,6 @@ Condizioni alle quali devono rispondere le persone responsabili
 Le persone titolari di un attestato di fine tirocinio o di una formazione equivalente e
 con un’esperienza professionale pluriennale sono considerate in possesso delle
 competenze professionali necessarie per dirigere un’impresa per la fornitura di personale a prestito, se dispongono segnatamente di:
-
-10
-11
-
-10
-
 a.
 
 una formazione riconosciuta di collocatore o prestatore; o
@@ -726,15 +832,7 @@ fornitura di personale a prestito, della consulenza in materia di personale,
 organizzazione o conduzione aziendale oppure nel campo della gestione del
 personale.
 
-Abrogato dal n. I dell’O del 16 giu. 2006 (RU 2006 2487).
-Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999
-(RU 1999 2711).
-
-Collocamento e personale a prestito – O
-
 Art. 34
-
-823.111
 
 Condizioni per il rilascio di un’autorizzazione per fornire personale
 a prestito all’estero
@@ -749,6 +847,13 @@ b.
 
 la legislazione in materia di fornitura di personale a prestito.
 
+Art. 34a25
+
+Esame del modello del contratto di lavoro e del contratto di fornitura
+di personale a prestito
+
+L’autorità di rilascio esamina il modello del contratto di lavoro e il modello del
+contratto di fornitura di personale a prestito.
 Art. 35
 
 Cauzione
@@ -767,6 +872,20 @@ Luogo di deposito della cauzione
 
 1 Il Cantone designa l’organo presso il quale deve essere depositata la cauzione.
 2 Il prestatore deposita la cauzione nel Cantone in cui ha la propria sede.
+
+24
+25
+
+12
+
+Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999
+(RU 1999 2711).
+Introdotto dal n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 5321).
+
+O sul collocamento
+
+823.111
+
 3 La sede principale, depositando la cauzione massima, può esonerare le proprie suc-
 
 cursali dall’obbligo di depositare una cauzione nel Cantone in cui hanno sede.
@@ -797,38 +916,52 @@ d.
 
 di deposito in contanti.
 
-11
-
-823.111
 Art. 38
-
-Mercato del lavoro e occasioni di lavoro
 
 Liberazione della cauzione
 (art. 14 cpv. 2 LC)
 
-La cauzione è liberata al più presto un anno dopo la revoca o la soppressione
+1 La cauzione è liberata al più presto un anno dopo la revoca o la soppressione
+
 dell’autorizzazione. Se a questo momento lavoratori forniti a prestito hanno ancora
 crediti salariali da far valere nei confronti del prestatore, una parte equivalente della
 cauzione è bloccata fino al momento in cui questi crediti sono liquidati o estinti.
+2 Il capoverso 1 si applica anche qualora la persona che fornisce la cauzione cambi,
+
+salvo se la nuova persona copre per un anno i crediti anteriori all’accordo che disciplina la nuova cauzione e non ancora prescritti secondo l’articolo 128 numero 3 del
+Codice delle obbligazioni26 (CO).27
 Art. 39
 
 Impiego della cauzione
 (art. 14 cpv. 2 LC)
 
 1 In caso di fallimento del prestatore la cauzione è riservata al rimborso dei crediti
-
 salariali dei lavoratori forniti a prestito.
+1bis La cauzione può altresì essere impiegata se l’autorizzazione per la fornitura di
+personale a prestito è stata revocata o soppressa e vi sono ancora crediti salariali
+aperti di lavoratori forniti a prestito.28
 2 L’assicurazione contro la disoccupazione può far valere i suoi diritti di regresso
 
 sulla cauzione solo dopo il rimborso di tutti i crediti salariali dei lavoratori forniti a
 prestito che non sono coperti dall’indennità per insolvenza dell’assicurazione contro
 la disoccupazione.
-3 L’ufficio dei fallimenti è competente per determinare l’impiego delle cauzioni ai
-sensi dell’articolo 37 lettere b-d fornite dal prestatore stesso.12
-4 L’ufficio cantonale del lavoro è competente per
+26
+27
+28
 
-determinare l’impiego delle cauzioni ai sensi dell’articolo 37 lettera a, come pure delle cauzioni ai sensi dell’articolo 37 lettere b-d fornite da terzi per il prestatore.13
+RS 220
+Introdotto dal n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 5321).
+Introdotto dal n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 5321).
+
+13
+
+823.111
+
+Mercato del lavoro e occasioni di lavoro
+
+3 L’ufficio dei fallimenti è competente per determinare l’impiego delle cauzioni ai
+sensi dell’articolo 37 lettere b-d fornite dal prestatore stesso.29
+4 L’ufficio cantonale del lavoro è competente per determinare l’impiego delle cauzioni ai sensi dell’articolo 37 lettera a, come pure delle cauzioni ai sensi dell’articolo 37 lettere b-d fornite da terzi per il prestatore.30
 
 Art. 40
 
@@ -838,12 +971,17 @@ Domanda d’autorizzazione
 1 La domanda d’autorizzazione deve essere inoltrata per iscritto all’autorità desi-
 
 gnata dal Cantone.
-2 La SECO mette a disposizione dei Cantoni i formulari per le domande d’autoriz-
+1bis I prestatori devono allegare alla domanda il modello del contratto di lavoro e il
 
-zazione.
+modello del contratto di fornitura di personale a prestito con cui intendono operare.31
+2 La SECO mette a disposizione dei Cantoni i formulari per le domande d’autorizzazione.
 3 La competente autorità cantonale trasmette alla SECO, con il proprio parere, le
 
 domande d’autorizzazione per esercitare un’attività di fornitura di personale a prestito all’estero.
+4 Le autorità di rilascio decidono entro 40 giorni dal ricevimento della documenta-
+
+zione completa. Per le domande complesse è fatto salvo l’articolo 4 capoverso 1
+lettera c dell’ordinanza del 25 maggio 201132 sui termini ordinatori.33
 Art. 41
 
 Obbligo di annunciare le succursali
@@ -857,18 +995,6 @@ stesso Cantone.
 quelli presentati nella propria domanda d’autorizzazione.
 3 L’articolo 40 è applicabile per analogia.
 
-12
-13
-
-12
-
-Introdotto dal n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999 (RU 1999 2711).
-Introdotto dal n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999 (RU 1999 2711).
-
-Collocamento e personale a prestito – O
-
-823.111
-
 Sezione 4: Rilascio, revoca e soppressione dell’autorizzazione
 Art. 42
 
@@ -876,6 +1002,25 @@ Autorizzazione
 (art. 15 LC)
 
 1 L’autorizzazione è rilasciata a nome dell’impresa.
+
+29
+30
+31
+32
+33
+
+14
+
+Introdotto dal n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999 (RU 1999 2711).
+Introdotto dal n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999 (RU 1999 2711).
+Introdotto dal n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 5321).
+RS 172.010.14
+Introdotto dal n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 5321).
+
+O sul collocamento
+
+823.111
+
 2 Nell’autorizzazione sono indicati:
 
 a.
@@ -913,15 +1058,14 @@ a.
 
 revocare l’autorizzazione senza assegnargli un termine per porsi in consonanza alla legge;
 
-b.
-
-disporre nella decisione di revoca che l’impresa potrà inoltrare una nuova
-domanda d’autorizzazione solo dopo la scadenza di un periodo d’attesa di
-due anni al massimo.
-
+b.34 disporre nella decisione di revoca che l’impresa, il responsabile o l’avente
+economicamente diritto potrà inoltrare una nuova domanda d’autorizzazione
+solo dopo la scadenza di un periodo d’attesa di due anni al massimo; fino alla scadenza del periodo d’attesa disposto nei loro confronti, il responsabile e
+l’avente economicamente diritto non possono partecipare alle attività delle
+imprese richiedenti né agire per esse.
 2 La competente autorità cantonale comunica alla SECO tutte le sanzioni prese in
-applicazione dell’articolo 16 LC. Essa gli comunica in particolare i nomi delle persone che hanno dimostrato di non essere in grado di esercitare adeguatamente la fornitura di personale a prestito.
 
+applicazione dell’articolo 16 LC. Essa gli comunica in particolare i nomi delle persone che hanno dimostrato di non essere in grado di esercitare adeguatamente la fornitura di personale a prestito.
 Art. 45
 
 Soppressione dell’autorizzazione
@@ -936,11 +1080,15 @@ b.
 
 ha sospeso l’attività di fornitura di personale a prestito.
 
-2 Si può presumere che l’attività sia stata sospesa se l’impresa non ha più fornito per-
+2 Si può presumere che l’attività sia stata sospesa se l’impresa non ha più fornito
+personale a prestito durante un intero anno civile.
 
-sonale a prestito durante un intero anno civile.
+34
 
-13
+Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 5321).
+
+15
 
 823.111
 
@@ -967,9 +1115,9 @@ il numero, il sesso e l’origine (svizzera o estera) dei lavoratori forniti a p
 
 3 La SECO assicura una procedura di notificazione uniforme.
 4 Il prestatore la cui attività è sottoposta ad autorizzazione può essere obbligato a
+
 fornire alla SECO, nell’ambito di rilevamenti parziali e in forma anonima, ulteriori
 particolari personali delle persone in cerca d’impiego o loro caratteristiche che interessano il mercato del lavoro.
-
 Art. 47
 
 Protezione dei dati
@@ -1018,9 +1166,9 @@ relative alla conservazione di singoli dati.
 
 siasi momento. La persona interessata deve essere informata di questo diritto.
 
-14
+16
 
-Collocamento e personale a prestito – O
+O sul collocamento
 
 Art. 48
 
@@ -1036,7 +1184,7 @@ tempo possibile.
 2 In caso d’urgenza le parti possono rinunciare definitivamente a concludere un con-
 
 tratto scritto se la durata della prestazione non supera sei ore.
-Art. 48a14
+Art. 48a35
 
 Disposizioni concernenti il salario e la durata del lavoro
 (art. 20 LC)
@@ -1047,6 +1195,7 @@ a.
 
 il salario minimo senza eventuali spese; in assenza di un salario minimo prescritto, è determinante il salario medio dell’impresa;
 
+abis.36 le spese;
 b.
 
 il supplemento per le ore straordinarie, il lavoro a turni, a cottimo, il lavoro
@@ -1067,7 +1216,7 @@ i giorni festivi e di riposo pagati;
 f.
 
 il salario in caso di impedimento del lavoratore senza sua colpa ai sensi
-dell’articolo 324a del Codice delle obbligazioni15 (CO), segnatamente a causa di malattia, infortunio, invalidità, servizio militare, servizio di protezione
+dell’articolo 324a del Codice delle obbligazioni37 (CO), segnatamente a causa di malattia, infortunio, invalidità, servizio militare, servizio di protezione
 civile, intemperie, matrimonio, nascita, decesso, trasloco, cura di un membro
 della famiglia malato;
 
@@ -1078,8 +1227,9 @@ guadagno) ai sensi dell’articolo 324a capoverso 4 CO.
 
 2 Le disposizioni concernenti la durata del lavoro disciplinano:
 
-14
-15
+35
+36
+37
 
 a.
 
@@ -1110,12 +1260,13 @@ g.
 i tempi di spostamento e di attesa.
 
 Introdotto dal n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999 (RU 1999 2711).
+Introdotto dal n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 5321).
 RS 220
 
-15
+17
 
 823.111
-Art. 48b16
+Art. 48b38
 
 Mercato del lavoro e occasioni di lavoro
 
@@ -1126,9 +1277,7 @@ Contributi alle spese di perfezionamento e d’esecuzione
 
 versare contributi alle spese di perfezionamento e d’esecuzione, tale obbligo nasce il
 primo giorno e dura per tutto il tempo in cui il lavoratore sottostà al contratto collettivo.
-2 I contributi sono versati e impiegati secondo quanto stabilito dal contratto colletti-
-
-vo di lavoro.
+2 I contributi sono versati e impiegati secondo quanto stabilito dal contratto collettivo di lavoro.
 3 Il lavoratore fornito a prestito ha accesso, alla pari dei lavoratori del settore:
 
 a.
@@ -1139,7 +1288,7 @@ b.
 
 alle altre prestazioni finanziate mediante i contributi alle spese d’esecuzione.
 
-Art. 48c17
+Art. 48c39
 
 Pensionamento flessibile
 (art. 20 cpv. 3 LC)
@@ -1166,7 +1315,7 @@ il cui impiego è limitato a tre mesi.
 3 I contributi sono versati e impiegati secondo quanto stabilito dal contratto collet-
 
 tivo.
-Art. 48d18
+Art. 48d40
 
 Spese di controllo e pene convenzionali; controlli
 (art. 20 cpv. 2 LC)
@@ -1182,17 +1331,17 @@ applicato agli altri datori di lavoro del settore. I controlli sono annunciati a
 sono soggetti all’obbligo del segreto secondo l’articolo 34 LC. Se accertano infrazioni che non siano di lieve entità, devono darne comunicazione all’ufficio cantonale
 del lavoro.
 
-16
-17
+38
+39
+40
+
 18
 
-16
-
 Introdotto dal n.1 dell’all. all’O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
 Introdotto dal n.1 dell’all. all’O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
 Introdotto dal n.1 dell’all. all’O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
 
-Collocamento e personale a prestito – O
+O sul collocamento
 
 823.111
 
@@ -1200,8 +1349,8 @@ Collocamento e personale a prestito – O
 
 della dichiarazione di obbligatorietà generale che il controllo sia effettuato da un
 organo di controllo indipendente dalle parti contraenti. L’articolo 6 della legge
-federale del 28 settembre 195619 concernente il conferimento del carattere obbligatorio generale al contratto collettivo di lavoro è applicabile per analogia.
-Art. 48e20
+federale del 28 settembre 195641 concernente il conferimento del carattere obbligatorio generale al contratto collettivo di lavoro è applicabile per analogia.
+Art. 48e42
 
 Obbligo di rendere conto e di presentare un rapporto
 (art. 20 LC)
@@ -1244,13 +1393,13 @@ persone in cerca d’impiego che si presentano e i posti vacanti annunciati.
 
 modo che siano aperti a candidati di ambo i sessi. Sono possibili deroghe unicamente nei casi in cui la legge lo preveda o se l’attività in questione può essere svolta
 solo da una persona di un determinato sesso.
-19
-20
+41
+42
 
 RS 221.215.311
 Introdotto dal n.1 dell’all. all’O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
 
-17
+19
 
 823.111
 Art. 52
@@ -1260,7 +1409,7 @@ Mercato del lavoro e occasioni di lavoro
 Consulenza delle persone in cerca d’impiego
 (art. 24 LC)
 
-I servizi pubblici competenti si assicurano che, in caso di necessità:21
+I servizi pubblici competenti si assicurano che, in caso di necessità:43
 a.
 
 si accertino le attitudini e le inclinazioni delle persone in cerca d’impiego;
@@ -1281,7 +1430,7 @@ che riguardano almeno dieci lavoratori.
 2 Laddove la dimensione e le strutture del mercato del lavoro locale lo richiedano, i
 
 Cantoni possono diminuire a sei il numero dei lavoratori per cui è richiesto l’obbligo
-di annunciare i licenziamenti o le chiusure d’impresa.22
+di annunciare i licenziamenti o le chiusure d’impresa.44
 3 Il datore di lavoro sottoposto a tale obbligo deve comunicare al servizio pubblico
 
 competente le seguenti indicazioni:
@@ -1300,7 +1449,7 @@ il settore al quale appartiene l’impresa che licenzia i lavoratori;
 d.
 
 il momento a partire dal quale entra in vigore la disdetta (mese di riferimento
-o data ulteriore).23
+o data ulteriore).45
 
 Art. 54
 
@@ -1315,11 +1464,11 @@ aperti anche ai collocatori privati e ai prestatori.
 
 sono pure computabili come spese di corso.
 
-21
-22
-23
+43
+44
+45
 
-18
+20
 
 Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999
 (RU 1999 2711).
@@ -1328,9 +1477,9 @@ Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 199
 Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999
 (RU 1999 2711).
 
-Collocamento e personale a prestito – O
+O sul collocamento
 
-Art. 5524
+Art. 5546
 
 823.111
 
@@ -1349,21 +1498,21 @@ con altri servizi pubblici
 
 vità con quelle delle autorità preposte al mercato del lavoro. In particolare, essi
 fanno in modo di iscrivere anche presso il servizio pubblico competente, come persone in cerca d’impiego, tutti i disoccupati atti al collocamento e che desiderano
-essere collocati.25
+essere collocati.47
 2 Il servizio pubblico competente stabilisce, in collaborazione con gli altri servizi
 pubblici interessati, se il disoccupato è collocabile. I conflitti relativi alla competenza delle autorità preposte al mercato del lavoro o degli organi dell’assicurazione
-invalidità sono sottoposti per decisione ai competenti uffici federali.26
+invalidità sono sottoposti per decisione ai competenti uffici federali.48
 3 I servizi pubblici cantonali che si occupano di collocamento organizzano la propria
 
 collaborazione d’intesa con i competenti uffici federali.
-Art. 5727
+Art. 5749
 
 Comunicazione di dati
 (art. 34a LC)
 
 Le autorità preposte al mercato del lavoro possono comunicare alle persone in cerca
 di lavoro i posti vacanti annunciati dai datori di lavoro anche senza l’espresso consenso di questi ultimi.
-Art. 57a28
+Art. 57a50
 
 Spese di comunicazione e di pubblicazione dei dati
 (art. 34a LC)
@@ -1371,17 +1520,17 @@ Spese di comunicazione e di pubblicazione dei dati
 1 Nei casi di cui all’articolo 34a capoverso 4 LC, è riscosso un emolumento se la
 
 comunicazione dei dati richiede numerose copie o altre riproduzioni o ricerche particolari. L’ammontare dell’emolumento corrisponde agli importi fissati negli articoli
-14 e 16 dell’ordinanza del 10 settembre 196929 sulle tasse e spese nella procedura
+14 e 16 dell’ordinanza del 10 settembre 196951 sulle tasse e spese nella procedura
 amministrativa.
 2 Per le pubblicazioni di cui all’articolo 34a capoverso 3 LC, è riscosso un emolu-
 
 mento a copertura delle spese.
-24
-25
-26
-27
-28
-29
+46
+47
+48
+49
+50
+51
 
 Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2903).
@@ -1394,7 +1543,7 @@ Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 200
 Introdotto dal n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2903).
 RS 172.041.0
 
-19
+21
 
 823.111
 
@@ -1403,7 +1552,7 @@ Mercato del lavoro e occasioni di lavoro
 3 L’emolumento può essere ridotto o condonato in caso di indigenza dell’assogget-
 
 tato o per altri gravi motivi.
-Art. 5830
+Art. 5852
 
 Diritto della persona interessata a essere informata
 (art. 34a, 34b e 35 LC)
@@ -1456,7 +1605,7 @@ allestiscono la statistica prevista nell’articolo 53.
 2 Gli uffici del lavoro trasmettono i risultati delle loro rilevazioni alla SECO, il quale
 
 si assicura che tale operazione avvenga in modo uniforme e pubblica i risultati.
-Art. 59a31
+Art. 59a53
 
 Elenco delle imprese private di collocamento e di fornitura
 di personale a prestito autorizzate
@@ -1465,17 +1614,17 @@ di personale a prestito autorizzate
 Ad eccezione dei dati di cui all’articolo 35b capoverso 2 LC, l’elenco può essere
 reso accessibile al pubblico su Internet o in forma stampata.
 
-30
-31
+52
+53
 
-20
+22
 
 Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2903).
 Introdotto dal n. I dell’O del 20 ott. 1999 (RU 1999 2711). Nuovo testo giusta il n. I
 dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2903).
 
-Collocamento e personale a prestito – O
+O sul collocamento
 
 Art. 60
 
@@ -1496,7 +1645,7 @@ ogni anno sul collocamento privato e sulla fornitura di personale a prestito.
 
 2 La SECO pubblica direttive riguardanti la presentazione di questi rapporti.
 
-Art. 6132
+Art. 6154
 
 Capitolo 4: Disposizioni finali
 Art. 62
@@ -1505,24 +1654,24 @@ Vigilanza
 (art. 31 e 40 LC)
 
 La SECO vigila sull’esecuzione della presente ordinanza.
-Art. 6333
+Art. 6355
 Art. 64
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1991.
 
-32
-33
+54
+55
 
 Abrogato dal n. I dell’O del 9 dic. 2005, con effetto dal 15 gen. 2006 (RU 2006 5).
 Abrogato dal n. IV 40 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
-21
+23
 
 823.111
 
-22
+24
 
 Mercato del lavoro e occasioni di lavoro
