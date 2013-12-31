@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "390.100"
 title: "Gesetz über die Wohnbau- und Eigentumsförderung"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/84561/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/84563/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17131"
 format: "pdf-layout"
 ---
@@ -67,7 +67,7 @@ Der Regierungsrat überwacht den Vollzug dieses Gesetzes und erlässt die erford
 
 ###### § 10 Verfahren
 
-Verfahren und Rechtsmittel richten sich nach der Verordnung über die Verwaltungsrechtspflege, soweit nicht die Bestimmungen des WEG anwendbar sind.
+Verfahren und Rechtsmittel richten sich nach dem Verwaltungsrechtspflegegesetz, soweit nicht die Bestimmungen des WEG anwendbar sind.
 
 # IV. Schlussbestimmungen
 
@@ -79,15 +79,15 @@ Leistungen aufgrund dieses Gesetzes können für Objekte zugesichert und ausgeri
 
 Der Kantonsrat wird ermächtigt, das Einführungsgesetz vom 13. April 1967 zum Bundesgesetz über Massnahmen zur Förderung des Wohnungsbaues[^8] nach Ablauf der letzten Beitragsdauer aufzuheben.
 
-###### § 13 Volksabstimmung, Inkrafttreten
+###### § 13[^9] Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz wird der Volksabstimmung unterbreitet.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^9]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^10]
 
-[^1]: GS 18-153 mit Änderung vom 30. Juni 2005 (GS 21-29).
+[^1]: GS 18-153 mit Änderungen vom 30. Juni 2005 (GS 21-29) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: Angenommen in der Volksabstimmung vom 8. Dezember 1991 mit 12 241 Ja gegen 6240 Nein (Abl 1991 1420); Änderung vom 30. Juni 2005 am 25. September 2005 mit 30 937 Ja gegen 15 602 Nein (Abl 2005 1557).
 [^3]: SR 843.
 [^4]: Abs. 2 aufgehoben am 30. Juni 2005.
@@ -95,4 +95,5 @@ Der Kantonsrat wird ermächtigt, das Einführungsgesetz vom 13. April 1967 zum B
 [^6]: Aufgehoben am 30. Juni 2005.
 [^7]: Aufgehoben am 30. Juni 2005.
 [^8]: GS 15-388.
-[^9]: Am 1. Januar 1992 in Kraft getreten (Abl 1992 6) und Änderung vom 30. Juni 2005 am 1. Januar 2006 (Abl 2005 1100).
+[^9]: Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
+[^10]: Am 1. Januar 1992 in Kraft getreten (Abl 1992 6); Änderungen vom 30. Juni 2005 am 1. Januar 2006 (Abl 2005 1100) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
