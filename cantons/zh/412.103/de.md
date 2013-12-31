@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.103"
 title: "Verordnung über die sonderpädagogischen Massnahmen"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/132375/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/132377/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23579"
 format: "pdf"
 ---
@@ -19,11 +19,8 @@ Verordnung
 Der Regierungsrat beschliesst:
 
 1. Abschnitt: Allgemeine Bestimmungen
-§ 1. 1 Diese Verordnung regelt den Vollzug der Bestimmungen Gegenstand und
-des Volksschulgesetzes vom 7. Februar 2005 (VSG)2 über die sonder- Geltungsbereich
-pädagogischen Massnahmen.
-2 Auf Spitalschulen ist sie nur anwendbar, soweit für diese keine
-abweichenden Bestimmungen gelten.
+§ 1.10 Diese Verordnung regelt den Vollzug der Bestimmungen Gegenstand
+des Volksschulgesetzes vom 7. Februar 2005 (VSG)2 über die sonderpädagogischen Massnahmen.
 § 2. 1 Schülerinnen und Schüler haben ein besonderes pädago- Besondere
 gisches Bedürfnis, wenn ihre schulische Förderung in der Regelklasse pädagogische
 Bedürfnisse
@@ -44,7 +41,7 @@ ausgeprägter Begabung auf eigene Kosten über die im 2. Abschnitt ausgeprägter
 dieser Verordnung genannten Massnahmen hinausgehende Angebote Begabung
 zur Verfügung stellen.
 
-1. 10. 12 - 78
+1. 1. 14 - 83
 
 1
 
@@ -126,7 +123,7 @@ folgendem Umfang an:
 a. 0,5–0,75 Wochenlektion pro Schülerin oder Schüler auf der Kindergartenstufe,
 b. zwei Wochenlektionen pro Schülerin oder Schüler auf der Primarund der Sekundarstufe im ersten Jahr (Anfangsunterricht),
 c. 0,5–0,75 Wochenlektion pro Schülerin oder Schüler auf der Primarund der Sekundarstufe im zweiten und im dritten Jahr (Aufbauunterricht).
-1. 10. 12 - 78
+1. 1. 14 - 83
 
 3
 
@@ -210,7 +207,7 @@ d. die Sonderschule allfällige bundesrechtliche Voraussetzungen erfüllt.
 Sonderschulung
 in einer Regelklasse statt.
 
-1. 10. 12 - 78
+1. 1. 14 - 83
 
 5
 
@@ -295,7 +292,7 @@ eines Jahres überprüft.8
 2 Die Überprüfung erfolgt soweit möglich durch die an der Anordnung der Massnahme Beteiligten. Der schulpsychologische Dienst oder
 andere Fachleute können beigezogen werden.
 
-1. 10. 12 - 78
+1. 1. 14 - 83
 
 7
 
@@ -366,8 +363,10 @@ seit 23. August 2010.
 Kraft seit 1. Juli 2011.
 9 Fassung gemäss RRB vom 9. Mai 2012 (OS 67, 211; ABl 2012, 1053). In Kraft
 seit 1. August 2012.
+10 Fassung gemäss RRB vom 28. August 2013 (OS 68, 515; ABl 2013-09-06). In
+Kraft seit 1. Januar 2014.
 2
 
-1. 10. 12 - 78
+1. 1. 14 - 83
 
 9
