@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "782.300"
 title: "Gesetz über die Motorfahrzeugabgaben"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/86116/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/86118/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17517"
 format: "pdf-layout"
 ---
@@ -86,11 +86,9 @@ Das zuständige Departement kann die Steuern ganz oder teilweise erlassen für M
 
 <sup>1</sup> Die jährlichen Steuern für Motorfahrzeuge, die nach Leistung (kW) über Gesamtgewicht (kg) besteuert werden, werden nach folgender Formel berechnet:
 
-- 0.9
-
-| Leistung |  |
+| Leistung 0.9 |  |
 |---|---|
-| a) Steuerbetrag  | Steuerindex 0.05 |
+| a) Steuerbetrag = | ⋅ Steuerindex 0.05 |
 | Gesamtgewicht |  |
 
 - b) Der Steuerindex beträgt 9.50 Punkte und ist durch den Kantonsrat nach § 15 anzupassen.
@@ -197,16 +195,17 @@ Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 - a) Gesetz über die Ermächtigung zur Festsetzung der Motorfahrzeugabgaben vom 28. Oktober 1958[^3];
 - b) Verordnung über die Motorfahrzeugabgaben vom 30. November 1972[^4].
 
-###### § 21 Inkrafttreten, Veröffentlichung
+###### § 21[^5] Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz wird der Volksabstimmung unterbreitet.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^5] und wird mit dem Vollzug beauftragt.
+<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^6] und wird mit dem Vollzug beauftragt.
 
-[^1]: GS 23-13.
+[^1]: GS 23-13 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: Angenommen in der Volksabstimmung vom 27. November 2011 mit 25 700 Ja gegen 17 009 Nein (Abl 2011 2503).
 [^3]: GS 14-165; SRSZ 172.100.
 [^4]: GS 18-227; SRSZ 782.310.
-[^5]: 1. Januar 2012 (Abl 2011 2738)
+[^5]: Überschrift und Abs. 1 in der Fassung vom 17. Dezember 2013.
+[^6]: 1. Januar 2012 (Abl 2011 2738); Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
