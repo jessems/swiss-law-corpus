@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "851.1"
 title: "Einführungsgesetz zum Krankenversicherungsgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/65239/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/65243/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12621"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 851.1
 Einführungsgesetz
 zum Krankenversicherungsgesetz
-vom 28. Januar 1999 (Stand 1. Januar 2011)
+vom 28. Januar 1999 (Stand 1. Januar 2014)
 Der Kantonsrat des Kantons Obwalden,
 in Ausführung des Bundesgesetzes über die Krankenversicherung (KVG)
 vom 18. März 19941),
@@ -42,37 +42,32 @@ Anspruch und Finanzierung der Prämienverbilligung *
 1
 
 Ein Anspruch auf Prämienverbilligung besteht, soweit die kantonalen
-Durchschnittsprämien
-der
-obligatorischen
-Krankenpflegegrundversicherung den Selbstbehalt gemäss Absatz 2
-übersteigen. *
-2
+Richtprämien der obligatorischen Krankenpflegegrundversicherung den
+Selbstbehalt gemäss Absatz 2 übersteigen und die Voraussetzungen
+gemäss Art. 7 der Verordnung zum Einführungsgesetz zum Krankenversicherungsgesetz (V zum EG KVG) 3) erfüllt sind. *
 
-Der Selbstbehalt entspricht einem bestimmten Prozentsatz des
-anrechenbaren Einkommens. Der Prozentsatz verläuft linear und steigt ab
-einer bestimmten Grenze des anrechenbaren Einkommens an (linearprogressives System). Er wird vom Kantonsrat jährlich durch
-Kantonsratsbeschluss abschliessend festgelegt. *
-1
-2
+1)
+2)
+3)
 
 SR 832.10
 GDB 101.0
+GDB 851.11
 
 OGS 1999, 64
 
 851.1
+2
+
+Der Selbstbehalt entspricht einem bestimmten Prozentsatz des anrechenbaren Einkommens. Der Prozentsatz verläuft linear und steigt ab einer bestimmten Grenze des anrechenbaren Einkommens an (linear-progressives System). Er wird vom Kantonsrat jährlich durch Kantonsratsbeschluss abschliessend festgelegt. *
 3
 
-Bei Kindern und jungen Erwachsenen in Ausbildung mit einem
-anrechenbaren Einkommen bis Fr. 50 000.– darf die Prämienverbilligung
-50 Prozent der kantonalen Durchschnittsprämie nicht unterschreiten
-(Mindestanspruch).
+Für untere und mittlere Einkommen werden die kantonalen Richtprämien
+von Kindern und jungen Erwachsenen in Ausbildung gemäss Art. 7 Abs. 3
+und 4 V zum EG KVG um mindestens 50 Prozent verbilligt (Mindestanspruch). *
 4
 
-Der in das Budget aufzunehmende Kantonsbeitrag entspricht
-mindestens 8,5 Prozent der Prämienkosten der obligatorischen
-Krankenpflegeversicherung des Kantons Obwalden. *
+Der in das Budget aufzunehmende Kantonsbeitrag entspricht mindestens 8,5 Prozent der Prämienkosten der obligatorischen Krankenpflegeversicherung des Kantons Obwalden. *
 2. Versicherungspflicht
 Art. 3
 
@@ -81,8 +76,7 @@ Auskunftspflicht der Versicherungspflichtigen
 1
 
 Versicherungspflichtige Personen haben der Einwohnergemeinde ihres
-Wohnortes jederzeit Auskunft zu geben, bei welchem Versicherer sie
-versichert sind.
+Wohnortes jederzeit Auskunft zu geben, bei welchem Versicherer sie versichert sind.
 2
 
 Diese Auskunftspflicht gilt auch für die gesetzlichen Vertreter und bei
@@ -94,8 +88,7 @@ Zuweisung
 1
 
 Personen, die ihrer Versicherungspflicht nicht rechtzeitig nachkommen,
-werden von der Einwohnergemeinde unverzüglich einem Versicherer
-zugewiesen.
+werden von der Einwohnergemeinde unverzüglich einem Versicherer zugewiesen.
 3. Rechtsschutz
 Art. 5
 
@@ -103,42 +96,25 @@ Zuständige Gerichtsbehörden
 
 1
 
-Kantonales
-Versicherungsgericht
-im
-Regelungsbereich
-der
-obligatorischen
-Krankenpflegeversicherung
-und
-der
-freiwilligen
-Taggeldversicherung ist das Verwaltungsgericht.
+Kantonales Versicherungsgericht im Regelungsbereich der obligatorischen Krankenpflegeversicherung und der freiwilligen Taggeldversicherung ist das Verwaltungsgericht.
 2
 
 Für Streitigkeiten aus Zusatzversicherungen gemäss Art. 12 Abs. 2
-KVG3) sind die Zivilgerichte zuständig. Das Verfahren bestimmt sich nach
+KVG4) sind die Zivilgerichte zuständig. Das Verfahren bestimmt sich nach
 der Zivilprozessordnung. *
-3
-
-Das Schiedsgericht ist gemäss Art. 67a des Gesetzes über die
-Gerichtsorganisation4) und Art. 89 Abs. 4 KVG5) zusammenzusetzen. *
-
-3
-4
-5
+4)
 
 2
 
 SR 832.10
-GDB 134.1
-SR 832.10
 
 851.1
+3
+
+Das Schiedsgericht ist gemäss Art. 67a des Gesetzes über die Gerichtsorganisation5) und Art. 89 Abs. 4 KVG6) zusammenzusetzen. *
 4
 
-Der Rechtsschutz bei der Prämienverbilligung richtet sich nach
-kantonalem Recht.
+Der Rechtsschutz bei der Prämienverbilligung richtet sich nach kantonalem Recht.
 4. Strafbestimmungen
 Art. 6
 
@@ -146,10 +122,8 @@ Strafen
 
 1
 
-Vorsätzliche und fahrlässige Widerhandlungen gegen Vorschriften
-dieses Gesetzes oder der Vollzugsverordnung sowie darauf abgestützte
-Verfügungen werden mit Busse bestraft. Strafbar macht sich
-insbesondere, wer: *
+Vorsätzliche und fahrlässige Widerhandlungen gegen Vorschriften dieses Gesetzes oder der Vollzugsverordnung sowie darauf abgestützte Verfügungen werden mit Busse bestraft. Strafbar macht sich insbesondere,
+wer: *
 a.
 Auskunfts-, Mitwirkungs- und Meldepflichten verletzt;
 b.
@@ -162,19 +136,22 @@ Vollzug
 1
 
 Der Kantonsrat erlässt die zum Vollzug dieses Gesetzes notwendigen
-Vorschriften durch Verordnung. Insbesondere regelt er Anspruchsberechtigung, Verfahren und Zuständigkeiten der Prämienverbilligung in
-der Krankenversicherung.
+Vorschriften durch Verordnung. Insbesondere regelt er Anspruchsberechtigung, Verfahren und Zuständigkeiten der Prämienverbilligung in der
+Krankenversicherung.
 Art. 8
 
 Inkrafttreten
 
 1
 
-Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt. 6) Es
-unterliegt dem fakultativen Referendum.
+Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt. 7) Es unterliegt dem fakultativen Referendum.
 
-6
+5)
+6)
+7)
 
+GDB 134.1
+SR 832.10
 Vom Regierungsrat rückwirkend auf 1. Januar 1999 in Kraft gesetzt
 3
 
@@ -204,10 +181,14 @@ Jugendstrafrechts(Einführungsgesetz zum AT StGB) vom 14. Oktober
 (OGS 2008, 12),
 - Nachtrag vom 4. Dezember2008, in Kraft seit 1. Januar 2009 (OGS
 2008, 108),
-- das Gesetz über die Justizreformvom 21. Mai 2010, in Kraft seit 1.
-Januar 2011 (OGS 2010, 33 Ziff. I. 15. und OGS 2010, 41),
+- das Gesetz über die Justizreformvom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33 Ziff. I. 15. und OGS 2010, 41),
 - Nachtrag vom 27. Januar 2011, in Kraft rückwirkend seit 1. Januar
 2011(OGS 2011, 10 und 17)
+- Nachtrag vom 25. April 2013, in Kraft seit 1. Januar 2014 (OGS 2013,
+27 und 32)
+Der Nachtrag vom 28. Januar 2016 (OGS 2016, 9 und OGS 2016, 18 und
+26) wurde an der Volksabstimmung vom 25. September 2016 (OGS
+2016, 15, 52, 53 und 54) abgelehnt.
 
 4
 
@@ -239,6 +220,8 @@ Fundstelle
 21.05.2010
 21.05.2010
 27.01.2011
+25.04.2013
+25.04.2013
 
 01.01.1999
 01.01.2000
@@ -255,6 +238,8 @@ Fundstelle
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2014
+01.01.2014
 
 Erlass
 Art. 2
@@ -271,6 +256,8 @@ Art. 2 Abs. 2
 Art. 5 Abs. 2
 Art. 5 Abs. 3
 Art. 2 Abs. 4
+Art. 2 Abs. 1
+Art. 2 Abs. 3
 
 Erstfassung
 totalrevidiert
@@ -283,6 +270,8 @@ geändert
 totalrevidiert
 totalrevidiert
 Titel geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -303,6 +292,8 @@ OGS 2008, 108
 OGS 2010, 33
 OGS 2010, 33
 OGS 2011, 10
+OGS 2013, 27
+OGS 2013, 27
 
 5
 
@@ -328,8 +319,10 @@ Art. 2 Abs. 1
 Art. 2 Abs. 1
 Art. 2 Abs. 1
 Art. 2 Abs. 1
+Art. 2 Abs. 1
 Art. 2 Abs. 2
 Art. 2 Abs. 2
+Art. 2 Abs. 3
 Art. 2 Abs. 4
 Art. 5 Abs. 2
 Art. 5 Abs. 3
@@ -344,8 +337,10 @@ Art. 6 Abs. 1
 21.02.2003
 18.12.2003
 28.01.2005
+25.04.2013
 20.09.2001
 04.12.2008
+25.04.2013
 27.01.2011
 21.05.2010
 21.05.2010
@@ -360,8 +355,10 @@ Art. 6 Abs. 1
 01.01.2003
 01.01.2004
 01.01.2005
+01.01.2014
 01.01.2002
 01.01.2009
+01.01.2014
 01.01.2011
 01.01.2011
 01.01.2011
@@ -382,6 +379,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 
 OGS 1999, 64
 OGS 1999, 124
@@ -392,8 +391,10 @@ OGS 2001, 7
 OGS 2003, 7
 OGS 2003, 62
 OGS 2005, 11
+OGS 2013, 27
 OGS 2001, 83
 OGS 2008, 108
+OGS 2013, 27
 OGS 2011, 10
 OGS 2010, 33
 OGS 2010, 33
