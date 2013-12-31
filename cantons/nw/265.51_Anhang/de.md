@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "265.51_Anhang"
 title: "Vollzugsverordnung zum Gesetz über die amtlichen Kosten (Anhang: Gebührentarif)"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/181255/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/181256/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32134"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ ALLGEMEINE GEBÜHREN
 
 Betrag in Fr.
 
-1.1
+1.1 4
 
 Spruchgebühr im Rechtsmittelverfahren
 
@@ -22,9 +22,9 @@ Spruchgebühr im Rechtsmittelverfahren
 
 bis
 
-3'000.–
+5'000.–
 
-1.2
+1.2 4
 
 Abschreibungsentscheid
 
@@ -32,12 +32,11 @@ Abschreibungsentscheid
 
 bis
 
-300.–
+1'000.–
 
 1.3
 
-Nichteintretensverfügung auf ein
-Wiedererwägungsgesuch
+Nichteintretensverfügung auf ein Wiedererwägungsgesuch
 
 80.–
 
@@ -55,16 +54,14 @@ bis
 
 1'000.–
 
-1.5
+1.5 4
 
-Aufsichtsrechtliche Untersuchung bei Feststellung
-rechtswidriger Zustände
-
-500.–
+Aufsichtsrechtliche Untersuchung bei Feststellung rechtswidriger 100.–
+Zustände
 
 bis
 
-3'000.–
+5'000.–
 
 1.6
 
@@ -86,20 +83,20 @@ bis
 
 1'000.–
 
-1.8
+1.8 4
 
 Parteibefragung im Rechtsmittelverfahren
 
-50.–
+300.–
 
 bis
 
-300.–
+1'000.–
 
 1.9
 
-Rapport der Auskünfte einer Partei oder von Dritten
-im Rechtsmittelverfahren
+Rapport der Auskünfte einer Partei oder von Dritten im
+Rechtsmittelverfahren
 
 50.–
 
@@ -142,10 +139,8 @@ zweite und weitere Mahnung
 
 1.14
 
-Aufforderung zur Einreichung von nicht fristgerecht
-eingereichten Unterlagen
-
-20.–
+Aufforderung zur Einreichung von nicht fristgerecht eingereichten 20.–
+Unterlagen
 
 bis
 
@@ -153,8 +148,8 @@ bis
 
 1.15
 
-Schriftliche Bescheinigung, Abgabe von Listen,
-Verzeichnissen und dergleichen
+Schriftliche Bescheinigung, Abgabe von Listen, Verzeichnissen
+und dergleichen
 
 10.–
 
@@ -164,8 +159,10 @@ bis
 
 1.16
 
-Einsichtnahme in amtliche Akten oder Auskunft über 20.–
-ihren Inhalt in einer abgeschlossenen Sache
+Einsichtnahme in amtliche Akten oder Auskunft über ihren Inhalt
+in einer abgeschlossenen Sache
+
+20.–
 
 bis
 
@@ -191,8 +188,8 @@ doppelseitige Fotokopie, je Blatt
 
 1.20
 
-Zustellung oder Abholen einer Urkunde durch Boten,
-je Kilometer
+Zustellung oder Abholen einer Urkunde durch Boten, je
+Kilometer
 
 7.–
 
@@ -210,17 +207,18 @@ im Minimum
 
 1.22
 
-Verwahrung oder Verwaltung von Geld,
-Wertpapieren und wertvollen Gegenständen, je
-angefangenes Jahr 1 ‰ des Kurswertes, im
-Minimum
+Verwahrung oder Verwaltung von Geld, Wertpapieren und
+wertvollen Gegenständen, je angefangenes Jahr 1 ‰ des
+Kurswertes, im Minimum
 
 50.–
 
 1.23
 
-Verfügung der Rückerstattung von Kantonsbeiträgen 80.–
-bei Zweckentfremdung
+Verfügung der Rückerstattung von Kantonsbeiträgen bei
+Zweckentfremdung
+
+80.–
 
 bis
 
@@ -228,8 +226,10 @@ bis
 
 1.24
 
-Benützung von Sitzungs-, Arbeits- und sonstigen
-Räumen, je Tag
+Benützung von Sitzungs-, Arbeits- und sonstigen Räumen, je
+Tag
+
+50.–
 
 bis
 
@@ -237,56 +237,50 @@ bis
 
 1.21
 
-50.–
-
 1.25
 
-technische und audiovisuelle Einrichtung jeder Art, je 10.–
-Tag
+technische und audiovisuelle Einrichtung jeder Art, je Tag
+
+10.–
 
 bis
 
 250.–
 
 BESONDERE GEBÜHREN
+
 Regierungsrat
-2.1
 
-Bewilligung an Unternehmen für Revisionsarbeiten
-an Tankanlagen
+2.1 4
 
-150.–
+…
 
-bis
+2.2 4
 
-500.–
-
-2.2
-
-Anordnung von Massnahmen zum Schutze der
-Gewässer bei Sand und Kiesausbeutungsanlagen
+Anordnung von Massnahmen zum Schutze der Gewässer bei
+Sand und Kiesausbeutungsanlagen
 
 200.–
 
 bis
 
-1'000.–
+10'000.–
 
-2.3
+2.3 4
 
-Schliessung einer Sand- und
-150.–
-Kiesausbeutungsanlage zum Schutze der Gewässer
+Schliessung einer Sand- und Kiesausbeutungsanlage zum
+Schutze der Gewässer
+
+500.–
 
 bis
 
-1'000.–
+5'000.–
 
 2.4
 
-Bewilligung der Herausgabe von Warenpapieren
-durch die Lagerhalterin oder den Lagerhalter (§ 36
-Abs. 1 EVzOR)
+Bewilligung der Herausgabe von Warenpapieren durch die
+Lagerhalterin oder den Lagerhalter (§ 36 Abs. 1 EVzOR)
 
 100.–
 
@@ -305,7 +299,8 @@ im Minimum
 250.–
 
 Baudirektion
-3.1
+
+3.1 4
 
 Bewilligung gemäss Strassengesetzgebung
 
@@ -313,7 +308,7 @@ Bewilligung gemäss Strassengesetzgebung
 
 bis
 
-5'000.–
+10'000.–
 
 3.2
 
@@ -337,77 +332,76 @@ bis
 
 3.4
 
-Ausführung von Reparaturen an öffentlichen
-nach Zeitaufwand
-Gebäuden und Einrichtungen zu Lasten von Dritten
-sowie Dienstleistungen zu Gunsten von Dritten
-ausserhalb des ordentlichen Aufgabenbereiches der
-Baudirektion
-im Minimum
+Ausführung von Reparaturen an öffentlichen Gebäuden und
+Einrichtungen zu Lasten von Dritten sowie Dienstleistungen zu
+Gunsten von Dritten ausserhalb des ordentlichen
+Aufgabenbereiches der Baudirektion
 
+nach Zeitaufwand
+
+im Minimum
 3.5
 
 50.–
 
-Benutzung von Fahrzeugen:
+Benutzung von Fahrzeugen: 4
 3.5.1
 
 Personenwagen, je Stunde
 
-35.–
+40.–
 
 3.5.2
 
 Lieferwagen, je Stunde
 
-50.–
+65.–
 
 3.5.3
 
-geländegängiger Personenwagen, je
-Stunde
+geländegängiger Personenwagen, je Stunde
 
-46.–
+55.–
 
 3.5.4
 
-geländegängiger Personenwagen mit
-Anhänger, je Stunde
-
-68.–
-
-3.5.5
-
-geländegängiger Personenwagen mit
-Pflug, je Stunde
-
-75.–
-
-3.5.6
-
-geländegängiger Personenwagen mit
-Streuer, je Stunde
+geländegängiger Personenwagen mit Anhänger, je
+Stunde
 
 80.–
 
+3.5.5
+
+geländegängiger Personenwagen mit Pflug, je
+Stunde
+
+90.–
+
+3.5.6
+
+geländegängiger Personenwagen mit Streuer, je
+Stunde
+
+95.–
+
 3.5.7
 
-geländegängiger Personenwagen mit
-Pflug und Streuer, je Stunde
+geländegängiger Personenwagen mit Pflug und
+Streuer, je Stunde
 
-110.–
+130.–
 
 3.5.8
 
 Lastwagen, je Stunde
 
-95.–
+125.–
 
 3.5.9
 
 Lastwagen mit Aufbaustreuer, je Stunde
 
-130.–
+160.–
 
 3.6
 
@@ -417,147 +411,112 @@ Lastwagen mit Aufbaustreuer, je Stunde
 
 Lastwagen mit Pflug, je Stunde
 
-170.–
+190.–
 
 3.5.11
 
-Lastwagen mit Aufbaustreuer und Pflug,
-je Stunde
+Lastwagen mit Aufbaustreuer und Pflug, je Stunde
 
-205.–
+230.–
 
 3.5.12
 
 Lastwagen mit Kran, je Stunde
 
-135.–
+170.–
 
 3.5.13
 
 Kleinlastwagen, je Stunde
 
-75.–
+105.–
 
 3.5.14
 
-Kleinlastwagen mit Aufbaustreuer, je
-Stunde
+Kleinlastwagen mit Aufbaustreuer, je Stunde
 
-110.–
+145.–
 
 3.5.15
 
 Kleinlastwagen mit Pflug, je Stunde
 
-150.–
+170.–
 
-3.5.16
-
-Kleinlastwagen mit Aufbaustreuer, je
-Stunde
-
-180.–
-
-Benutzung von Spezialfahrzeugen:
+Benutzung von Spezialfahrzeugen: 4
 3.6.1
 
 Gelenksteiger inkl. Bedienung, je Stunde
 
-160.–
+190.–
 
 3.6.2
-
-Gelenksteiger Überfahrten, je Kilometer
-
-4.50
-
-3.6.3
 
 Arbeitsboot, je Stunde
 
 75.–
 
+3.6.3
+
+Kleinkehrmaschine inkl. Bedienung, je Stunde
+
+150.–
+
 3.6.4
-
-Kleinkehrmaschine inkl. Bedienung, je
-Stunde
-
-120.–
-
-3.6.5
 
 Kehrmaschine inkl. Bedienung, je Stunde
 
 170.–
 
-3.6.6
-
-Kleinkehrmaschine Überfahrten,je
-Kilometer
-
-3.–
-
-3.6.7
-
-Kehrmaschine Überfahrten, je Kilometer
-
-4.50
-
-3.6.8
-
-Schwemmfahrzeug, je Stunde
-
-85.–
-
-3.6.9
+3.6.5
 
 Schneefräse klein, je Stunde
 
-155.–
+80.–
 
-3.6.10
+3.6.6
 
 Schneefräse gross, je Stunde
 
 200.–
 
-3.6.11
+3.6.7
 
 Pneulader 1'000 lt, je Stunde
 
-77.–
+80.–
 
-3.6.12
+3.6.8
 
-Hubstapler 1600 kg, je Stunde
+Hubstapler 1'000 lt, je Stunde
 
 60.–
 
-3.6.13
+3.6.9
 
-Hubstapler 3000 kg, je Stunde
+Hubstapler 1'600 lt, je Stunde
 
 70.–
 
-3.6.14
+3.6.10
 
 Holzhackermaschine, je Stunde
 
 40.–
 
-3.6.15
+3.6.11
 
 Markiermaschine, je Stunde
 
 42.–
 
-3.6.16
+3.6.12
 
 Belagschneidemaschine, je Stunde
 
 32.–
 
-3.6.17
+3.6.13
 
 Kompressor 2,2 m3, je Stunde
 
@@ -600,8 +559,6 @@ Notstromgruppe, je Stunde
 
 21.–
 
-3.8
-
 3.7.7
 
 Abbauhammer, je Stunde
@@ -620,17 +577,15 @@ Demarkiermaschine, je Stunde
 
 53.–
 
-3.7.10
+3.7.10 4
 
 Böschungsmäher hydraulisch, je Stunde
 
-79.–
+50.–
 
-3.7.11
+3.7.11 4
 
-Baustellenwagen, je Tag
-
-16.–
+…
 
 3.7.12
 
@@ -649,6 +604,8 @@ Pumpe mit Explosionsmotor, je Stunde
 Hochdruckpumpe, je Stunde
 
 45.–
+
+3.8
 
 Verwendung vom Signalisationen:
 3.8.1
@@ -693,167 +650,148 @@ Kabelrolle mit 100 m Kabel, je Tag
 
 5.–
 
-3.8.8
+3.8.8 4
 
-Verkehrsregelungsanlage
-verkehrsunabhängig, je Tag
-
-27.–
+…
 
 3.8.9
 
-Verkehrsregelungsanlage
-verkehrsabhängig, je Tag
+Verkehrsregelungsanlage verkehrsabhängig, je
+Tag
 
-37.–
+3.8.10 4
 
-3.8.10
+…
 
-Verkehrsregelungsanlage
-verkehrsunabhängig, je Monat
+3.8.11 4
 
-525.–
-
-3.8.11
-
-Verkehrsregelungsanlage
-verkehrsabhängig, je Monat
-
-790.–
+Verkehrsregelungsanlage verkehrsabhängig, je
+Monat
 
 3.9
 
 Materialzuschläge:
 
-3.10
+3.10 4
 
 Deckbelagsarbeiten
 
+37.–
+
+900.–
 15 % auf Einstandspreis
 
 3.10.1
 
-AB 11
+AB 11 bis 10 m2, je m2
 
-bis 10 m2, je m2
-
-110.–
+260.–
 
 3.10.2
 
-AB 11
+AB 11 10–50 m2, je m2
 
-10–50 m2, je m2
-
-100.–
+200.–
 
 3.10.3
 
 AB 11 50–100 m2, je m2
 
-95.–
+135.–
 
-3.11
+3.11 4
 
-Bewilligung für die Gewährung von
-Durchleitungsrechten von erdverlegten Ver- und
-Entsorgungsleitungen
+Bewilligung für die Gewährung von Durchleitungsrechten von
+erdverlegten Ver- und Entsorgungsleitungen
 
 3.12
 
 Entschädigungen für:
 
-50.–
+300.–
 
 bis
 
-200.–
+2'000.–
 
 3.12.1
 
-Gewährung Durchleitungsrecht von
-Leitungen mit einem Durchmesser kleiner
-als 20 cm, pro Laufmeter
+Gewährung Durchleitungsrecht von Leitungen mit
+einem Durchmesser kleiner als 20 cm, pro
+Laufmeter
 
 2.–
 
 3.12.2
 
-Gewährung Durchleitungsrecht von
-Leitungen mit einem Durchmesser kleiner
-als 50 cm, pro Laufmeter
+Gewährung Durchleitungsrecht von Leitungen mit
+einem Durchmesser kleiner als 50 cm, pro
+Laufmeter
 
 4.–
 
 3.12.3
 
-Gewährung Durchleitungsrecht von
-Leitungen mit einem Durchmesser kleiner
-als 100 cm, pro Laufmeter
+Gewährung Durchleitungsrecht von Leitungen mit
+einem Durchmesser kleiner als 100 cm, pro
+Laufmeter
 
 8.–
 
 3.12.4
 
-Gewährung Durchleitungsrecht von
-Leitungen mit einem Durchmesser
-grösser als 100 cm, pro Laufmeter
+Gewährung Durchleitungsrecht von Leitungen mit
+einem Durchmesser grösser als 100 cm, pro
+Laufmeter
 
 12.–
 
 3.12.5
 
-Schachtdeckel mit einem Durchmesser
-kleiner als 80 cm
+Schachtdeckel mit einem Durchmesser kleiner als
+80 cm
 
 100.–
 
 3.12.6
 
-Schachtdeckel mit einem Durchmesser
-grösser als 80 cm
+Schachtdeckel mit einem Durchmesser grösser als
+80 cm
 
 200.–
 
 3.12.7
 
-Gewährung Durchleitungsrecht von
-Rohrblöcken mit Einzelrohren mit einem
-Durchmesser kleiner als 15 cm pro Rohr
+Gewährung Durchleitungsrecht von Rohrblöcken
+mit Einzelrohren mit einem Durchmesser kleiner als
+15 cm pro Rohr
 
 1.50
 
 Justiz– und Sicherheitsdirektion
-4.1
 
-Vollstreckungsbefehl (Art. 260 ZPO)
+4.1 4
 
-100.–
-
-bis
-
-1'000.–
+…
 
 4.2
 
-Die Tagessätze für die Unterbringung, Verpflegung
-und Betreuung von Straf-, Massnahme- und
-Untersuchungsgefangenen richten sich nach den
-Ansätzen der Konkordatskonferenz über die Planung
-im Strafvollzugswesen der Nordwest- und
-Innerschweiz.
+Die Tagessätze für die Unterbringung, Verpflegung und
+Betreuung von Straf-, Massnahme- und
+Untersuchungsgefangenen richten sich nach den Ansätzen der
+Konkordatskonferenz über die Planung im Strafvollzugswesen
+der Nordwest- und Innerschweiz.
 
 4.3
 
-Die Tagessätze für Polizeigewahrsam richten sich
-nach den Ansätzen der Konkordatskonferenz über
-die Planung im Strafvollzugswesen der Nordwestund Innerschweiz betreffend die Untersuchungshaft
-und deren Zusatzkosten.
+Die Tagessätze für Polizeigewahrsam richten sich nach den
+Ansätzen der Konkordatskonferenz über die Planung im
+Strafvollzugswesen der Nordwest- und Innerschweiz betreffend
+die Untersuchungshaft und deren Zusatzkosten.
 
 4.4
 
-Vorbereitungs-, Ausschaffungs- und
-Durchsetzungshaft, je Tag
+Vorbereitungs-, Ausschaffungs- und Durchsetzungshaft, je Tag
 
 140.–
 
@@ -873,8 +811,8 @@ bis
 
 4.6
 
-Für Zwischenaufenthalte im Gefängnis von weniger
-als vier Stunden Dauer
+Für Zwischenaufenthalte im Gefängnis von weniger als vier
+Stunden Dauer
 
 80.–
 
@@ -884,9 +822,8 @@ bis
 
 4.7
 
-Kostenanteil der verurteilten Person bei
-Halbgefangenschaft oder tageweisem Vollzug, je
-Tag
+Kostenanteil der verurteilten Person bei Halbgefangenschaft
+oder tageweisem Vollzug, je Tag
 
 25.–
 
@@ -896,8 +833,8 @@ bis
 
 4.8
 
-Polizeipräsenz bei Einsargung, Einlöten eines
-Sarges und Abtransport
+Polizeipräsenz bei Einsargung, Einlöten eines Sarges und
+Abtransport
 
 50.–
 
@@ -905,7 +842,7 @@ bis
 
 100.–
 
-4.9
+4.9 4
 
 Ausstellung eines Leichenpasses
 
@@ -920,7 +857,15 @@ Benutzung von Fahrzeugen:
 
 4.11.2
 
-40.–
+4.11.3
+
+4.11.4
+
+4.12
+
+4.13
+
+30.–
 25.–
 
 bis
@@ -942,13 +887,6 @@ je Kilometer
 1.50
 
 im Minimum
-4.11.3
-
-4.11.4
-
-4.12
-
-4.13
 
 30.–
 
@@ -981,32 +919,28 @@ im Minimum
 Erstellen von Rapporten:
 4.13.1
 
+Fotografie:
+
 4.13.2
 
-Fotografie:
-–
-
-fnahme und Vergrösserung bis 9x13
-cm (schwarzweiss oder farbig)
+Aufnahme und Vergrösserung bis 9x13 cm
+(schwarzweiss oder farbig)
 
 20.–
 
-–
-
-Aufnahme und Vergrösserung bis
-13x18 cm
+Aufnahme und Vergrösserung bis 13x18 cm
 
 25.–
 
-–
-
-Aufnahme und Vergrösserung bis
-18x24 cm
+Aufnahme und Vergrösserung bis 18x24 cm
 
 30.–
 
-Erstellen eines Situationsplanes, je
-Stunde
+Fotobericht beschriftet, je Seite 4
+
+25.–
+
+Erstellen eines Situationsplanes, je Stunde
 
 100.–
 
@@ -1025,11 +959,21 @@ im Minimum
 
 150.–
 
+4.13.5 4
+
+Brennen einer CD/DVD, je Medium
+
+50.–
+
 4.13.6
+
+Verwendung einer Lichtmaschine:
 
 4.13.7
 
-4.14
+4.13.8 4
+
+4.14 4
 
 150.–
 50.–
@@ -1038,7 +982,6 @@ bis
 
 100.–
 
-Verwendung einer Lichtmaschine:
 je Stunde
 
 50.–
@@ -1056,18 +999,26 @@ im Minimum
 
 150.–
 
+Datensicherung Mobiltelefon: Erste Datensicherung
+
+75.–
+
+je weitere Datensicherung zusätzlich
+
+50.–
+
 Alkohol- und Drogentest:
 4.14.1
 
 Verwendung des Alcometer-Gerätes
 
-25.–
+35.–
 
 4.14.2
 
 Verwendung Drugwipe
 
-80.–
+90.–
 
 4.15
 
@@ -1083,8 +1034,7 @@ Verwendung Profilmessanlage
 
 4.17
 
-Kopie einer Verkehrsüberwachungsaufnahme, je
-Stunde
+Kopie einer Verkehrsüberwachungsaufnahme, je Stunde
 
 100.–
 
@@ -1098,15 +1048,18 @@ Abgabe einer Verkehrsweste
 
 5.–
 
-4.19
+4.19 4
 
-Abgabe von Reservebenzin (5 Liter)
+Abgabe von Reservetreibstoff (5 Liter)
 
 15.–
 
 4.20
 
 Leihweise Abgabe, je Tag:
+
+4.21
+
 4.20.1
 
 eines Signals
@@ -1131,13 +1084,9 @@ eines Absperrgitters
 
 10.–
 
-4.20.5
+4.20.5 4
 
-einer Vauban Barriere
-
-5.–
-
-4.21
+…
 
 Verwendung von Ölbinder, je Kessel
 
@@ -1145,17 +1094,21 @@ Verwendung von Ölbinder, je Kessel
 
 4.22
 
-Verwahrung eines Fahrzeuges auf dem Abstellplatz,
-je Tag
+Verwahrung eines Fahrzeuges auf dem Abstellplatz, je Tag
 
 10.–
 
-4.23
+4.23 4
 
-Verwahrung eines Fahrzeuges in der Einstellhalle, je
-Tag
+Verwahrung eines Fahrzeuges in der Einstellhalle, je Tag
 
-15.–
+20.–
+
+4.23a 4
+
+Wägen von Fahrzeugen
+
+25.–
 
 4.24
 
@@ -1194,8 +1147,7 @@ im Minimum
 
 150.–
 
-einer Videoüberwachungsanlage, je
-Stunde
+einer Videoüberwachungsanlage, je Stunde
 
 100.–
 
@@ -1203,21 +1155,15 @@ im Minimum
 
 150.–
 
-4.28
+4.28 4
 
-Telefonkontrolle, Aufschaltgebühr
+…
 
 4.29
 
 Bewilligung für die Gefahrenabwehr durch Private:
 
 4.30
-
-400.–
-
-bis
-
-600.–
 
 Erstmalige Grundgebühr
 
@@ -1235,38 +1181,36 @@ bis
 
 500.–
 
-4.30.1
-
-einmalige Anschlusstaxe, inklusive
-700.–
-Behandlungs- und Aufschaltgebühr sowie
-Erstellen eines Alarmdispositivs
-
 bis
 
 1'000.–
 
-4.30.2
-
-Mutieren der Einsatzunterlagen,
-Neuerstellen des polizeilichen
-Einsatzdispositivs infolge baulicher oder
-konzeptioneller Änderung
-
 Gefahrenmeldeanlagen mit Alarmanschluss bei der
 Kantonspolizei:
+4.30.1
 
-im Minimum
+einmalige Anschlusstaxe, inklusive Behandlungsund Aufschaltgebühr sowie Erstellen eines
+Alarmdispositivs
+
+700.–
+
+4.30.2 4
+
+Mutieren der Einsatzunterlagen, Neuerstellen des
+polizeilichen Einsatzdispositivs infolge baulicher
+oder konzeptioneller Änderung
 
 nach Zeitaufwand
 
-200.–
+im Minimum
+
+150.–
 
 4.30.3
 
 jährliche Abonnementstaxe, inbegriffen
-Alarmempfang und Alarmverarbeitung,
-interne Instruktionen, Adressmutationen
+Alarmempfang und Alarmverarbeitung, interne
+Instruktionen, Adressmutationen
 
 600.–
 
@@ -1274,8 +1218,7 @@ bis
 
 4.30.4
 
-Einsatz der Polizei bei Fehlalarm, je
-Einsatz
+Einsatz der Polizei bei Fehlalarm, je Einsatz
 
 nach Zeitaufwand
 
@@ -1285,28 +1228,30 @@ im Minimum
 
 300.–
 
-Die Gebühr wird ungeachtet der Ursache
-des Fehlalarms erhoben.
-4.31
-
-Gefahrenmeldeanlagen mit örtlicher Alarmierung
-nach Zeitaufwand
-oder mit Anschluss bei einer andern Empfangsstelle:
-Einsatz der Polizei bei Fehlalarm, je Einsatz
-im Minimum
-
-400.–
-
 Die Gebühr wird ungeachtet der Ursache des
 Fehlalarms erhoben.
+4.31
+
+Gefahrenmeldeanlagen mit örtlicher Alarmierung oder mit
+Anschluss bei einer andern Empfangsstelle: Einsatz der Polizei
+bei Fehlalarm, je Einsatz
+im Minimum
+Die Gebühr wird ungeachtet der Ursache des Fehlalarms
+erhoben.
+
 4.32
 
 Strassensignalisationen:
-4.32.1
+
+nach Zeitaufwand
+
+400.–
+
+4.32.1 4
 
 Bewilligungen von Betriebswegweisern,
-Markierungen, Strassenreklamen sowie
-von touristischen und von
+Markierungen, Strassenreklamen sowie von
+touristischen Signalisationen und von
 Verkehrssignalisationen
 
 nach Zeitaufwand
@@ -1314,31 +1259,32 @@ nach Zeitaufwand
 im Minimum
 4.32.2
 
+verkehrspolizeiliche Gutachten, je Stunde
+
+50.–
 100.–
 
-verkehrspolizeiliche Gutachten, je Stunde 100.–
 im Minimum
 
 150.–
 
-4.33
+4.33 4
 
-Bewilligung für rad- und motorsportliche
-Veranstaltungen
+Bewilligung für rad- und motorsportliche Veranstaltungen
 
-100.–
+150.–
 
 bis
 
 1'500.–
 
-4.34
+4.34 4
 
-Entzug von Kontrollschildern, Ausweisen und
-Bewilligungen durch die Polizei auf Anordnung des
+Entzug von Kontrollschildern, Ausweisen und Bewilligungen
+durch die Polizei auf Anordnung des
 Verkehrssicherheitszentrums
 
-100.–
+150.–
 
 bis
 
@@ -1352,8 +1298,8 @@ Gesetzgebung über den Bevölkerungsschutz:
 
 4.35.1
 
-Prüfung, Genehmigung und Abnahme
-von Schutzraumprojekten
+Prüfung, Genehmigung und Abnahme von
+Schutzraumprojekten
 
 150.–
 
@@ -1361,15 +1307,15 @@ bis
 
 300.–
 
-4.35.2
+4.35.2 4
 
 Nachkontrollen
 
-80.–
+150.–
 
 bis
 
-200.–
+300.–
 
 4.35.3
 
@@ -1382,145 +1328,147 @@ bis
 
 200.–
 
-4.35.4
+4.35.4 4
 
-Verfügung zur Leistung eines
-Ersatzbeitrages
+Verfügung zur Leistung eines Ersatzbeitrages
 
-80.–
+100.–
 
 4.35.5
 
-Pauschalgebühr für die administrative
-Bearbeitung und Bereitstellung von
-Zivilschutzmaterial zur leihweisen Abgabe
-an Dritte
+Pauschalgebühr für die administrative Bearbeitung
+und Bereitstellung von Zivilschutzmaterial zur
+leihweisen Abgabe an Dritte
 
 50.–
 
 4.35.6
 
-Pauschalgebühr für die Verwarnung bei
-Straffällen
+Pauschalgebühr für die Verwarnung bei Straffällen
 
 100.–
 
-Militär:
-4.36.1
+4.36.1 4
 
 Dienstbüchlein-Duplikat
-1. Duplikat
 
 100.–
 
-4.36.2
+4.36.2 4
 
-2. Duplikat
+Unterkunft inkl. Bettwäsche (je Nacht)
 
-150.–
-
-3. Duplikat
-
-200.–
-
-Unterkunft inkl. Bettwäsche (pro Nacht)
-
-ab 3. Nacht
-
-/
+Militär:
 
 1 oder 2
 Nächte
 
-54.–
-
 /
+
+ab 3. Nacht
 
 60.–
 
-45.–
-
 /
+
+54.–
 
 50.–
 
-Einzelzimmer, Dusche nicht im Zimmer,
-ohne Bedienung (Kaserne)
-
-36.–
-
 /
+
+45.–
+
+Einzelzimmer, Dusche nicht im Zimmer, ohne
+Bedienung
 
 40.–
 
-Doppelzimmer, Dusche nicht im Zimmer,
-ohne Bedienung (Kaserne)
-
-32.–
-
 /
+
+36.–
+
+Doppelzimmer, Dusche nicht im Zimmer, ohne
+Bedienung
 
 35.–
 
-Zimmer mit 6 Betten, Dusche/WC nicht im 135.–
-Zimmer, ohne Bedienung (Kaserne)
+/
+
+32.–
+
+Bei den Einzel- oder Doppelzimmern werden die
+Preise je Person und Nacht, bei den
+Mehrbettzimmern pro Zimmer und Nacht
+berechnet.
+Kursgebäude:
+Einzelzimmer, mit Dusche/WC, ohne Bedienung
+– Zuschlag für Multimedia-Paket, TV und
+Internet Fr. 5.– je Tag
+Doppelzimmer, mit Dusche/WC, ohne Bedienung
+– Zuschlag für Multimedia-Paket, TV und
+Internet Fr. 5.– je Tag
+Kaserne:
+
+Zimmer mit 6 Betten, Dusche/WC nicht im Zimmer, 150.–
+ohne Bedienung
 
 /
 
-150.–
+135.–
 
-Zimmer mit 7 Betten, Dusche/WC nicht im 160.–
-Zimmer, ohne Bedienung (Kaserne)
-
-/
-
-175.–
-
-Einzelzimmer, mit Dusche/WC, ohne
-Bedienung (Lehrgebäude)
-
-54.–
+Zimmer mit 7 Betten, Dusche/WC nicht im Zimmer, 175.–
+ohne Bedienung
 
 /
+
+160.–
+
+Lehrgebäude:
+
+4.36.3 4
+
+Einzelzimmer, mit Dusche/WC, ohne Bedienung
 
 60.–
 
-Doppelzimmer, mit Dusche/WC, ohne
-Bedienung (Lehrgebäude)
-
-45.–
-
 /
+
+54.–
+
+Doppelzimmer, mit Dusche/WC, ohne Bedienung
 
 50.–
 
-Einzelzimmer (Container), Dusche/WC
+/
+
+45.–
+
+Camp: Einzelzimmer (Container), Dusche/WC nicht 35.–
+im Zimmer, ohne Bedienung
+
+/
+
 32.–
-nicht im Zimmer, ohne Bedienung (Camp)
 
-/
-
-35.–
-
-Doppelzimmer (Container), Dusche/WC
-27.–
-nicht im Zimmer, ohne Bedienung (Camp)
-
-/
+Doppelzimmer (Container), Dusche/WC nicht im
+Zimmer. ohne Bedienung
 
 30.–
 
-Arbeits- und Theorieräume pro
+/
+
+27.–
+
+Arbeits- und Theorieräume je
 
 Halbtag
 
 /
 
-ganzer
-Tag
+ganzer Tag
 
-Hörsaal inkl. Beamer, Leinwand,
-Visualizer (Lehrgebäude)
+Plenarsaal
 
 250.–
 
@@ -1528,49 +1476,31 @@ Visualizer (Lehrgebäude)
 
 500.–
 
-Plenarsaal inkl. Beamer, Leinwand,
-Visualizer, PC, Telefon (Kursgebäude)
+Sitzungszimmer
 
-250.–
+40.–
+
+/
+
+80.–
+
+Büro
+
+40.–
 
 /
 
-500.–
+80.–
 
-Gruppen- und Arbeitsräume inkl. Beamer, 50.–
-Leinwand, Visualizer, Whiteboard, PC
-(Lehrgebäude)
-
-/
+Funkführungsraum
 
 100.–
 
-Bei den Einer- und Zweierzimmern
-werden die Preise pro Person und Nacht,
-bei den Mehrbettzimmern pro Zimmer
-und Nacht berechnet.
-Einzelzimmer, mit Dusche/WC, ohne
-Bedienung, (Kursgebäude)
-–
+/
 
-Zuschlag für Multimedia-Paket, TV
-und Internet Fr. 5.– pro Tag
+200.–
 
-Doppelzimmer, mit Dusche/WC, ohne
-Bedienung, (Kursgebäude)
-–
-
-4.36.3
-
-Zuschlag für Multimedia-Paket, TV
-und Internet Fr. 5.– pro Tag
-
-Grundeinrichtung: Daten-Videoanlage
-komplett mit Anschlussmöglichkeit eines
-Laptops
-
-Ess-/Theorieraum gross inkl. Beamer,
-Leinwand (Kaserne)
+Essraum (klein / gross)
 
 175.–
 
@@ -1578,7 +1508,23 @@ Leinwand (Kaserne)
 
 350.–
 
-Ess-/Theorieraum klein (Kaserne)
+Ess-/Theorieraum gross
+
+175.–
+
+/
+
+350.–
+
+Ess-/Theorieraum klein
+
+75.–
+
+/
+
+150.–
+
+Sitzungszimmer
 
 50.–
 
@@ -1586,8 +1532,15 @@ Ess-/Theorieraum klein (Kaserne)
 
 100.–
 
-Theorieräume inkl. Beamer, Leinwand
-(Camp)
+Hörsaal
+
+250.–
+
+/
+
+500.–
+
+Klassenzimmer
 
 100.–
 
@@ -1595,7 +1548,11 @@ Theorieräume inkl. Beamer, Leinwand
 
 200.–
 
-Theorieräume (Gnappiried)
+100.–
+
+/
+
+200.–
 
 50.–
 
@@ -1603,41 +1560,50 @@ Theorieräume (Gnappiried)
 
 100.–
 
-Sitzungszimmer inkl. Beamer, Leinwand,
-Visualizer, PC, Telefon (Kaserne)
-
-50.–
+150.–
 
 /
 
+300.–
+
+Für Arbeits- und Theorieräume 50% Rabatt für
+Ausbildungskurse des Polizeikorps Nidwalden, der
+Feuerwehr Nidwalden, des Zivilschutzes
+Nidwalden, der Samaritervereine Nidwalden, der
+Securitas, Jugend+Sport-Anlässe sowie für die
+Verwaltung des Kantons Nidwalden
+Grundausrüstung: audiovisuelle Mittel sind
+grundsätzlich vorhanden
+Kursgebäude:
+
+Kaserne:
+
+Lehrgebäude:
+
+Camp:
+Theorieraum
+Gnappiried:
+Theorieraum
+Zentrum Bevölkerungsschutz:
+Plenarsaal
+
+Klassenzimmer
+
+80.–
+
+/
+
+160.–
+
+Theorieraum
+
 100.–
 
-Sitzungszimmer, Whiteboard
-(Kursgebäude)
+/
 
-50.–
+200.–
 
-Sitzungszimmer (Camp)
-
-50.–
-
-Büro, PC Station, Telefon (Camp)
-
-25.–
-
-Büro, PC Anschluss, Telefon
-(Kursgebäude)
-
-50.–
-
-Für Arbeits- und Theorieräume 50 %
-Rabatt für Ausbildungskurse der
-Polizeikorps, der Feuerwehr, des
-Zivilschutzes, der Securitas sowie für
-J+S-Anlässe
-4.36.4
-
-Ausbildungsplätze pro
+Ausbildungsplätze je
 
 Stunde
 
@@ -1645,171 +1611,220 @@ Stunde
 
 Tag
 
-Ausbildungsplatz (Kleine Allmend)
+Ausbildungsplatz
+
+20.–
+
+/
+
+200.–
+
+Fussballplatz
 
 30.–
+
+/
+
+300.–
+
+Ausbildungsparcours
+
+100.–
+
+/
+
+800.–
+
+Brandkojen
+
+50.–
 
 /
 
 400.–
 
-Fussballplatz (Kleine Allmend)
+Kommandogebäude:
 
-15.–
+4.36.4 4
+
+Für Arbeits- und Theorieräume 50% Rabatt für
+Ausbildungskurse des Polizeikorps Nidwalden, der
+Feuerwehr Nidwalden, des Zivilschutzes
+Nidwalden, der Samaritervereine Nidwalden, der
+Securitas, Jugend+Sport-Anlässe sowie für die
+Verwaltung des Kantons Nidwalden
+Kleine Allmend:
+
+Zentrum Bevölkerungsschutz:
+
+4.36.5 4
+
+4.36.6 4
+
+Trocknungsraum
+
+50.–
+
+Garderobe/Duschen
+
+100.–
+
+Parkplatz je Anlass und Tag
+Kleine Allmend (P3 und P4)
+
+100.–
+
+Landsgemeindeplatz (P1)
+
+100.–
+
+Mehrzweckhalle / Fitnessraum / Magazine
+
+Stunde
+
+/
+
+Tag
+
+Für Mehrzweckhalle, Fitnessraum und Magazine
+50% Rabatt für Ausbildungskurse des Polizeikorps
+Nidwalden, der Feuerwehr Nidwalden, des
+Zivilschutzes Nidwalden, der Samaritervereine
+Nidwalden, der Securitas, Jugend+Sport-Anlässe
+sowie für die Verwaltung des Kantons Nidwalden
+Halle (bei regelmässiger Belegung)
+
+30.–
+
+Halle (für Einzelanlässe)
+Fitnessraum
+Magazine
+4.36.7 4
+
+4.36.8 4
+
+1000.–
+30.–
 
 /
 
 250.–
-
-Für Ausbildungs- und Schiessplatz 50 %
-Rabatt für Ausbildungskurse der
-Polizeikorps, der Feuerwehr, des
-Zivilschutzes, der Securitas sowie für
-J+S-Anlässe
-
-4.36.5
-
-Mehrzweckhalle / Magazine
-Halle (Stundenweise Belegung)
-
-30.–
-
-Halle (Tageweise Belegung) (inkl.
-Sicherheitsinstruktion und Reinigung)
-
-1000.–
-
-Magazine pro Tag
-
 100.–
 
-Für Mehrzweckhalle / Magazine 50 %
-Rabatt für Ausbildungskurse der
-Polizeikorps, der Feuerwehr, des
-Zivilschutzes, der Securitas sowie für
-J+S-Anlässe
-4.36.6
-
-Zusätzliche Leistungen pro Stunde
-Betreuung / Abgabe / Rücknahme der
-Räumlichkeiten
-
-85.–
-
-Ausserordentlicher Einrichtungs- und
+Zusätzliche Leistungen je Stunde
+Ausserordentlicher Betreuungs-, Einrichtungs- und
 Reinigungsaufwand
 
 100.–
 
-IT-Technik Support
+Anwesenheit eines Mitarbeiters ausserhalb der
+Öffnungszeiten
 
-130.–
+100.–
 
-4.36.7
+Aufwand Securitas bei Nacht- und
+Wochenendbelegung
 
-Anwesenheit eines Mitarbeiters
-ausserhalb der Öffnungszeiten
+40.–
 
-90.–
-
-Pro gewaschene Wäsche im Wäschesack
+Je Wäschesack
 
 10.–
 
 Landwirtschafts– und Umweltdirektion
-5.1
 
-Bewilligung der Verkürzung einer ordentlichen
-Pachtdauer
+5.1 4
 
-150.–
+Bewilligung der Verkürzung einer ordentlichen Pachtdauer
+
+200.–
 
 bis
 
-300.–
+500.–
 
-5.2
+5.2 4
 
 Bewilligung der parzellenweisen Verpachtung
 
-150.–
+200.–
 
 bis
 
-450.–
+500.–
 
-5.3
+5.3 4
 
-Bewilligung eines Pachtzinses für landwirtschaftliche 150.–
-Gewerbe
+Bewilligung eines Pachtzinses für landwirtschaftliche Gewerbe
+
+200.–
 
 bis
 
-300.–
+500.–
 
-5.4
+5.4 4
 
-Bewilligung von Ausnahmen vom Realteilungs– und
+Bewilligung von Ausnahmen vom Realteilungs- und
 Zerstückelungsverbot
 
-150.–
+250.–
 
 bis
 
-450.–
+750.–
 
-5.5
+5.5 4
 
-Bewilligung zum Erwerb eines landwirtschaftlichen
-Gewerbes oder Grundstückes
+Bewilligung zum Erwerb eines landwirtschaftlichen Gewerbes
+oder Grundstückes
 
-150.–
-
-bis
-
-450.–
-
-5.6
-
-Erlass einer Feststellungsverfügung gemäss Art. 84
-BGBB
-
-150.–
+250.–
 
 bis
 
-450.–
+700.–
 
-5.7
+5.6 4
+
+Erlass einer Feststellungsverfügung gemäss Art. 84 BGBB
+
+250.–
+
+bis
+
+700.–
+
+5.7 4
 
 Überschreiten der Belastungsgrenze für Darlehen
 
-150.–
+200.–
 
 bis
 
-450.–
+700.–
 
-5.8
+5.8 2
 
-… 2
+…
 
-5.9
+5.9 4
 
-Verfügung betreffend landwirtschaftlicher
-Direktzahlungen, je Betrieb
+Verfügung betreffend landwirtschaftlicher Direktzahlungen, je
+Betrieb
 
 20.–
 
 bis
 
-140.–
+400.–
 
-5.10
+5.10 4
 
 forstwirtschaftliche Bewilligung der Direktion
 
-100.–
+150.–
 
 bis
 
@@ -1823,10 +1838,8 @@ Gewährung von forstlichen Investitionskrediten
 
 5.12
 
-Bewilligung des Amtes für Wald und Energie unter
-Vorbehalt der Holzschlagbewilligung
-
-50.–
+Bewilligung des Amtes für Wald und Energie unter Vorbehalt der 50.–
+Holzschlagbewilligung
 
 bis
 
@@ -1834,8 +1847,7 @@ bis
 
 5.13
 
-Waldfeststellung, für die kein öffentliches Interesse
-besteht
+Waldfeststellung, für die kein öffentliches Interesse besteht
 
 200.–
 
@@ -1845,17 +1857,17 @@ bis
 
 5.14
 
-Sonstige Arbeiten des Amtes für Wald und Energie
-im ausschliesslichen oder vorwiegenden Interesse
-der Waldeigentümerinnen oder Waldeigentümer
-beziehungsweise Dritter
+Sonstige Arbeiten des Amtes für Wald und Energie im
+ausschliesslichen oder vorwiegenden Interesse der
+Waldeigentümerinnen oder Waldeigentümer beziehungsweise
+Dritter
 
 nach Zeitaufwand
 
 5.15
 
-Anordnung von Einschränkungen auf Waldstrassen
-und Waldwegen
+Anordnung von Einschränkungen auf Waldstrassen und
+Waldwegen
 
 100.–
 
@@ -1875,10 +1887,9 @@ bis
 
 5.17
 
-forstwirtschaftliche Verfügung bei mangelhafter
-Erfüllung oder Nichterfüllung von Aufgaben und bei
-Zweckentfremdung, wenn Finanzhilfen oder
-Abgeltungen ausgerichtet worden sind
+forstwirtschaftliche Verfügung bei mangelhafter Erfüllung oder
+Nichterfüllung von Aufgaben und bei Zweckentfremdung, wenn
+Finanzhilfen oder Abgeltungen ausgerichtet worden sind
 
 200.–
 
@@ -1888,19 +1899,20 @@ bis
 
 5.18
 
-forstwirtschaftliche Anordnung der Wiederherstellung 150.–
-des gesetzlich vorgeschriebenen Zustandes
+forstwirtschaftliche Anordnung der Wiederherstellung des
+gesetzlich vorgeschriebenen Zustandes
+
+150.–
 
 bis
 
 1'000.–
 
-5.19
+5.19 4
 
-Zustimmung zu Waldunterabstand (Art. 158
-Baugesetz)
+Zustimmung zu Waldunterabstand (Art. 158 Baugesetz)
 
-50.–
+100.–
 
 bis
 
@@ -1919,37 +1931,34 @@ bis
 5.21
 
 Umwelt- und Gewässerschutz, Wasserrecht:
-
-5.22
-
-5.21.1
-
-Bewilligungen, Zustimmungen,
-Verfügungen, Begutachtungen und
-Konzessionen gemäss Umweltschutz-,
-Gewässerschutz- oder
-Wasserrechtsgesetzgebung
-
-50.–
+100.–
 
 bis
 
-5.21.2
+20'000.–
 
-Besondere Dienstleistungen und
-Aufwendungen gemäss Umweltschutz-,
-Gewässerschutz- oder
+5.21.1 4
+
+Bewilligungen, Zustimmungen, Verfügungen,
+Begutachtungen und Konzessionen gemäss
+Umweltschutz-, Gewässerschutz- oder
 Wasserrechtsgesetzgebung
 
-nach Zeitaufwand
+5.22
+
+5.21.2
+
+Besondere Dienstleistungen und Aufwendungen
+gemäss Umweltschutz-, Gewässerschutz- oder
+Wasserrechtsgesetzgebung
 
 5.21.3
 
-Kontrolle von Feuerungen für Heizöl
-"extra leicht" (nach Massgabe des
-Nennleistungsbereichs des Heizkessels)
+Kontrolle von Feuerungen für Heizöl "extra leicht"
+(nach Massgabe des Nennleistungsbereichs des
+Heizkessels)
 
-20'000.–
+nach Zeitaufwand
 
 –
 
@@ -1965,7 +1974,7 @@ bis
 
 71–350 kW
 
-70.–
+70.–80.–
 
 bis
 
@@ -1974,8 +1983,6 @@ bis
 –
 
 351–1'000 kW
-
-80.–
 
 bis
 
@@ -1991,12 +1998,16 @@ nach Zeitaufwand
 
 Kontrolle von Holzfeuerungen bis 70 kW
 
+30.–
+
 5.21.5
 
-übrige Kontrollen und Nachkontrollen von nach Zeitaufwand
+übrige Kontrollen und Nachkontrollen von
 Feuerungsanlagen
 
-5.21.6
+nach Zeitaufwand
+
+5.21.6 4
 
 Tankvignetten (je Stück)
 
@@ -2004,12 +2015,12 @@ Tankvignetten (je Stück)
 
 bis
 
-50.–
+200.–
 
 5.21.7
 
-Bewilligung zum Verbrennen von Wald-,
-Feld- und Gartenabfällen
+Bewilligung zum Verbrennen von Wald-, Feld- und
+Gartenabfällen
 
 50.–
 
@@ -2024,22 +2035,20 @@ bis
 400.–
 
 Vermietung oder leihweise Abgabe von Geräten
-(Rohrabdruckgerät, Tensiometer, andere
-Messgeräte) je Tag und Stück, je nach Gerät
-
-30.–
+(Rohrabdruckgerät, Tensiometer, andere Messgeräte) je Tag
+und Stück, je nach Gerät
 
 bis
 
 90.–
 
-Gesundheits– und Sozialdirektion
+Gesundheits– und Sozialdirektion 4
+
 6.1
 
-Berufsausübungsbewilligung für
-Gesundheitsfachpersonen
+Berufsausübungsbewilligung für Gesundheitsfachpersonen
 
-300.–
+500.–
 
 bis
 
@@ -2047,10 +2056,7 @@ bis
 
 6.2
 
-Bewilligung der Stellvertretungen von
-Gesundheitsfachpersonen
-
-200.–
+Bewilligung der Stellvertretungen von Gesundheitsfachpersonen 300.–
 
 bis
 
@@ -2058,34 +2064,21 @@ bis
 
 6.3
 
-Betriebsbewilligungen gemäss Art. 38 Abs. 1 Ziff. 1– 800.–
-3 Gesundheitsgesetz
+Betriebsbewilligungen gemäss Art. 38 Abs. 1 Ziff. 1–3
+Gesundheitsgesetz
+
+800.–
 
 bis
 
-5'000.–
+20'000.–
 
 6.4
 
-Betriebsbewilligungen gemäss Art. 38 Abs. 1 Ziff. 4– 300.–
-7 sowie Art. 84 Gesundheitsgesetz
+Betriebsbewilligungen gemäss Art. 38 Abs. 1 Ziff. 4–7 sowie Art.
+84 Gesundheitsgesetz
 
-bis
-
-2'500.–
-
-6.5
-
-Verfügungen im Zusammenhang mit Kontrollen
-
-nach Zeitaufwand
-
-6.6
-
-Bewilligung zur Herstellung von Heilmitteln (Art. 80
-Gesundheitsgesetz)
-
-400.–
+230.–
 
 bis
 
@@ -2093,38 +2086,61 @@ bis
 
 6.7
 
-Bewilligung zur Abgabe nicht
-verschreibungspflichtiger Arzneimittel (Art. 85
-Gesundheitsgesetz)
-
-200.–
-
-bis
+Bewilligung zur Abgabe nicht verschreibungspflichtiger
+Arzneimittel (Art. 85 Gesundheitsgesetz)
 
 800.–
 
+bis
+
+1'400.–
+
 6.8
 
-… 3
+Bewilligung für die Aufnahme von Personen in Privathaushalte,
+Heime oder ähnliche Einrichtungen (Art. 44 Sozialhilfegesetz)
+
+800.–
+
+bis
+
+5'000.–
+
+6.9
+
+Aushändigung oder Weiterleitung der Aufzeichnungen gemäss
+Art. 45 Abs. 4 Gesundheitsgesetz auf Verlangen der Patientin
+oder des Patienten nach Ablauf der gesetzten Abholungsfrist (je
+Krankheitsgeschichte)
+
+10.–
+
+6.10
+
+Abgabe einer Unbedenklichkeitserklärung
+
+50.–
+
+…
 
 Volkswirtschaftsdirektion
 
 7.1
 
-Verfügung über Einwendungen gegen
-Flugveranstaltung und Aussenlandung
+Verfügung über Einwendungen gegen Flugveranstaltung und
+Aussenlandung
 
 7.2
 
 Arbeitsgesetzgebung:
-
-7.3
 
 200.–
 
 bis
 
 500.–
+
+7.3
 
 7.2.1
 
@@ -2150,14 +2166,13 @@ bis
 
 Betriebsbewilligung
 
-die Hälfte des für die
-Plangenehmigung erhobenen
-Betrages
+die Hälfte des für die Plangenehmigung
+erhobenen Betrages
 
 7.2.4
 
-Bewilligung zur Beschäftigung von
-Jugendlichen unter 15 Jahren
+Bewilligung zur Beschäftigung von Jugendlichen
+unter 15 Jahren
 
 7.2.5
 
@@ -2171,8 +2186,7 @@ bis
 
 7.2.6
 
-Verfügung nach Art. 51 und 52
-Arbeitsgesetz
+Verfügung nach Art. 51 und 52 Arbeitsgesetz
 
 100.–
 
@@ -2198,12 +2212,9 @@ im Minimum
 Personenbeförderung
 7.4.1
 
-Bewilligung von Transporten von
-Schülerinnen- und Schülern oder von
-Arbeiterinnen- und Arbeitern sowie von
-Werkverkehr
-
-150.–
+Bewilligung von Transporten von Schülerinnen- und 150.–
+Schülern oder von Arbeiterinnen- und Arbeitern
+sowie von Werkverkehr
 
 bis
 
@@ -2213,11 +2224,11 @@ bis
 
 übrige Bewilligungen
 
-200.–
-
 bis
 
 1'000.–
+
+200.–
 
 Viehverpfändung:
 7.5.1
@@ -2240,9 +2251,9 @@ Mitteilung, Löschungsermächtigung
 
 7.5.4
 
-für Eintragungen anderer Amtsstellen als
-das Verschreibungsamt am ordentlichen
-Standort der Pfandsache
+für Eintragungen anderer Amtsstellen als das
+Verschreibungsamt am ordentlichen Standort der
+Pfandsache
 
 15.–
 
@@ -2264,6 +2275,10 @@ nach Zeitaufwand
 im Minimum
 
 7.7
+
+7.8
+
+7.9
 
 200.–
 
@@ -2292,9 +2307,8 @@ bis
 Ruhetagsgesetzgebung:
 7.7.1
 
-Bewilligung für das saisonale oder
-tageweise Offenhalten von
-Geschäftslokalen
+Bewilligung für das saisonale oder tageweise
+Offenhalten von Geschäftslokalen
 
 50.–
 
@@ -2304,20 +2318,16 @@ bis
 
 7.7.2
 
-Ausnahmebewilligung für Tätigkeiten und 100.–
-Veranstaltungen an öffentlichen
-Ruhetagen
+Ausnahmebewilligung für Tätigkeiten und
+Veranstaltungen an öffentlichen Ruhetagen
+
+100.–
 
 bis
 
 400.–
 
-7.8
-
 Bewilligung gemäss Spielgesetzgebung:
-
-7.9
-
 7.8.1
 
 Lottomatch
@@ -2348,19 +2358,18 @@ bis
 
 1'000.–
 
-Bewilligung gemäss Lotteriegesetzgebung:
-
-7.10
-
-7.9.1
-
-Verlosungen bei Unterhaltungsanlässen
-
 100.–
 
 bis
 
 400.–
+
+Bewilligung gemäss Lotteriegesetzgebung:
+7.9.1
+
+Verlosungen bei Unterhaltungsanlässen
+
+7.10
 
 7.9.2
 
@@ -2386,8 +2395,8 @@ bis
 
 7.9.4
 
-das gewerbsmässige Vermitteln und
-Eingehen von Wetten
+das gewerbsmässige Vermitteln und Eingehen von
+Wetten
 
 300.–
 
@@ -2397,8 +2406,8 @@ bis
 
 7.9.5
 
-Beaufsichtigung von Bewilligungen
-gemäss Lotteriegesetzgebung
+Beaufsichtigung von Bewilligungen gemäss
+Lotteriegesetzgebung
 
 nach Zeitaufwand
 
@@ -2423,3 +2432,7 @@ Fassung gemäss Regierungsratsbeschluss vom 16. August 2011; A 2011, 1103; in Kr
 3
 
 Fassung gemäss Regierungsratsbeschluss vom 4. Dezember 2012; A 2012, 1883; in Kraft seit 1. Januar 2013
+
+4
+
+Fassung gemäss Regierungsratsbeschluss vom 10. Dezember 2013, A 2013, 2053; in Kraft seit 1. Januar 2014
