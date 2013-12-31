@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "112.5"
 title: "Gesetz über die Zahl und den Umfang der Verwaltungsbezirke"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/28334/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/28335/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6032"
 format: "pdf"
 ---
@@ -63,9 +63,11 @@ Art. 4
 
 Greyerzbezirk
 
-Der Greyerzbezirk besteht aus folgenden sechsundzwanzig Gemeinden:
-Bas-Intyamon, Botterens, Broc, Bulle, Cerniat, Charmey, Châtel-surMontsalvens, Corbières, Crésuz, Echarlens, Grandvillard, Gruyères,
-Hauteville, Haut-Intyamon, Jaun, Marsens, Morlon, Le Pâquier, Pont-enOgoz, Pont-la-Ville, Riaz, La Roche, Sâles, Sorens, Vaulruz, Vuadens.
+Der Greyerzbezirk besteht aus folgenden fünfundzwanzig Gemeinden:
+Bas-Intyamon, Botterens, Broc, Bulle, Châtel-sur-Montsalvens, Corbières,
+Crésuz, Echarlens, Grandvillard, Gruyères, Hauteville, Haut-Intyamon,
+Jaun, Marsens, Morlon, Le Pâquier, Pont-en-Ogoz, Pont-la-Ville, Riaz, La
+Roche, Sâles, Sorens, Val-de-Charmey, Vaulruz, Vuadens.
 Art. 5
 
 Seebezirk
@@ -669,5 +671,13 @@ Murten
 1.1.2013
 
 11.09.2012
+
+Cerniat, Charmey
+
+Val-de-Charmey
+
+1.1.2014
+
+09.10.2013
 
 7
