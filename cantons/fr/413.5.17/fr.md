@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "413.5.17"
 title: "Verordnung über den Taxpunktwert des Tarifs der Leistungen des Schulzahnpflegedienstes"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/25513/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/25514/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5640"
 format: "pdf"
 ---
@@ -27,7 +27,7 @@ Arrête :
 Art. 1
 1 La valeur du point du tarif des prestations du Service dentaire scolaire est
 
-fixée à 3 fr. 30 pour la pédodontie.
+fixée à 3 fr. 50 pour la pédodontie.
 
 2 La valeur du point du tarif des prestations du Service dentaire scolaire
 
