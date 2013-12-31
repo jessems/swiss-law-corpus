@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "370.100"
 title: "Einführungsgesetz zum Bundesgesetz über die Familienzulagen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/85069/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85073/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17248"
 format: "pdf"
 ---
@@ -34,6 +34,7 @@ c) die Finanzierung der Aufwendungen und den Lastenausgleich.
 
 2. Mitwirkung
 
+1
 Die diesem Gesetz unterstellten Personen, die Arbeitgebenden, die Verwaltungs- und Rechtspflegeorgane, insbesondere die zuständigen Steuerbehörden
 und AHV-Zweigstellen, sind verpflichtet, den zuständigen Organen kostenlos die
 für den Vollzug dieses Gesetzes erforderlichen Auskünfte zu erteilen und die
@@ -42,7 +43,6 @@ elektronisch zur Verfügung gestellt werden oder von diesen bei den Dateninhaben
 2
 Die Ausbildungs- und Lehrstätten sowie die Schulträger haben den Familienausgleichskassen auf Anfrage hin unentgeltlich Auskünfte über die Art und
 Dauer der Ausbildung von bezugsberechtigten Personen zu erteilen.
-1
 
 §3
 
@@ -63,7 +63,7 @@ II. Unterstellung
 
 Die Unterstellung unter dieses Gesetz richtet sich nach Bundesrecht.
 
-SRSZ 1.2.2013
+SRSZ 1.1.2015
 
 1
 
@@ -80,6 +80,7 @@ Die Unterstellung unter dieses Gesetz richtet sich nach Bundesrecht.
 
 3. Kassenzugehörigkeit
 
+1
 Der Familienausgleichskasse Schwyz werden alle Arbeitgebenden und Selbstständigerwerbenden angeschlossen, die nicht einer anderen von einer AHVAusgleichskasse geführten Familienausgleichskasse angehören. Nichterwerbstätige werden bei der Familienausgleichskasse Schwyz angeschlossen.
 2
 Der Anschluss von Arbeitgebenden und Selbstständigerwerbenden an eine
@@ -88,19 +89,18 @@ Kassenzugehörigkeit nach Art. 64 AHVG gegeben ist.
 3
 Gemeinwesen sowie öffentliche Verwaltungen, Betriebe, Anstalten und übrige
 Körperschaften des kantonalen öffentlichen Rechts werden der Familienausgleichskasse Schwyz angeschlossen.
-1
 
 III. Arten und Höhe der Familienzulagen
 §77
 
 1. Höhe der Zulagen
 
+1
 Der Kantonsrat legt auf Antrag des Regierungsrates die Höhe der Kinder- und
 Ausbildungszulagen fest.
 2
 Kinder- und Ausbildungszulagen entsprechen mindestens den Ansätzen gemäss
 FamZG.
-1
 
 §8
 
@@ -109,7 +109,7 @@ FamZG.
 Es besteht Anspruch auf eine Geburtszulage nach Art. 3 Abs. 3 FamZG für alle
 diesem Gesetz unterstellten Personen.
 2
-Die Höhe der Zulage beträgt Fr. 1 000.--.
+Die Höhe der Zulage beträgt Fr. 1000.--.
 1
 
 IV. Zuständigkeiten und Organisation der Familienausgleichskassen
@@ -119,6 +119,7 @@ IV. Zuständigkeiten und Organisation der Familienausgleichskassen
 
 Unter dem Namen „Familienausgleichskasse Schwyz“ besteht eine kantonale
 Familienausgleichskasse als öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit. Ihre Führung ist der Ausgleichskasse Schwyz übertragen.
+
 1
 
 2
@@ -159,6 +160,7 @@ erfolgt über die im Kanton Schwyz tätigen Familienausgleichskassen.
 
 Die Familienausgleichskassen sind jährlich zu revidieren.
 Die den Familienausgleichskassen angeschlossenen Arbeitgebenden sind periodisch auf die Einhaltung der gesetzlichen Vorschriften hin zu prüfen.
+
 1
 2
 
@@ -180,7 +182,7 @@ Bericht und unterbreitet die Jahresrechnung zur Genehmigung.
 7. Steuerbefreiung
 
 Die Familienausgleichskassen gemäss diesem Gesetz sind steuerbefreit.
-SRSZ 1.2.2013
+SRSZ 1.1.2015
 
 3
 
@@ -273,7 +275,7 @@ folgenden Jahres die Angaben über die Lohnsummen, die beitragspflichtigen
 Einkommen sowie die ausbezahlten Zulagen auszuweisen.
 3
 Die Zahlungen in den Lastenausgleich sind innert 30 Tagen nach der Rechnungsstellung fällig. Nach Ablauf der Fälligkeit wird ein Verzugszins gemäss Art.
-26 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)15 bzw. Art. 41bis ff. der Verordnung über die Alters- und Hinterlassenenversicherung (AHVV) 16 in Rechnung gestellt.
+26 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) 15 bzw. Art. 41bis ff. der Verordnung über die Alters- und Hinterlassenenversicherung (AHVV) 16 in Rechnung gestellt.
 4
 Der Regierungsrat bestimmt das Verfahren.
 1
@@ -296,7 +298,7 @@ der Beitragsleistungen nach diesem Gesetz anteilmässig an die Familienausgleich
 9. Berichterstattung
 
 Die Familienausgleichskassen stellen der Familienausgleichskasse Schwyz unentgeltlich die geprüfte Jahresrechnung und die notwendigen statistischen Angaben zu.
-SRSZ 1.2.2013
+SRSZ 1.1.2015
 
 5
 
@@ -329,18 +331,13 @@ Bestimmungen der Bundesgesetzgebung über Schuldbetreibung und Konkurs 18
 vollstreckbaren gerichtlichen Urteilen gleichgestellt.
 1
 
-§ 28
-
-2. Abänderung dieses Gesetzes
-
-Der Kantonsrat ist ermächtigt, dieses Gesetz unter Vorbehalt des fakultativen
-Referendums den jeweiligen Änderungen des Bundesrechts anzupassen.
+§ 28 19
 
 § 29
 
 3. Aufhebung bisherigen Rechts
 
-Mit Inkrafttreten dieses Gesetzes wird das kantonale Gesetz über die Familienzulagen vom 17. April 2002 19 aufgehoben.
+Mit Inkrafttreten dieses Gesetzes wird das kantonale Gesetz über die Familienzulagen vom 17. April 2002 20 aufgehoben.
 
 § 30
 
@@ -358,7 +355,7 @@ Der Reservefonds der Familienausgleichskasse Schwyz mit Stand vom 31. Dezember 2
 6
 
 370.100
-§ 30a 20
+§ 30a 21
 
 Übergangsbestimmung zur Änderung vom 28. Juni 2012
 
@@ -374,20 +371,22 @@ werden nach bisherigem Recht eingefordert.
 5. Vollzug
 
 Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
-§ 32
+§ 32 22
 
-6. Volksabstimmung, Inkrafttreten
+6. Referendum, Inkrafttreten
 
-Dieses Gesetz wird der Volksabstimmung unterbreitet.
-Es wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
-3
-Es tritt am 1. Januar 200921 in Kraft.
-1
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 2
+Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+3
+Es tritt am 1. Januar 2009 in Kraft. 23
+1
 
 1
 
-GS 22-18 mit Änderungen vom 28. Juni 2012 (GS 23-46).
+GS 22-18 mit Änderungen vom 28. Juni 2012 (GS 23-46), vom 25. September 2013 (KRB
+Anpassung an neue Kantonsverfassung, GS 23-80ah) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+2
 Angenommen in der Volksabstimmung vom 28. September 2008 mit 24 266 Ja gegen 6114
 Nein (Abl 2008 2036); Änderungen vom 28. Juni 2012 in der Volksabstimmung vom 23. September 2012 mit 31 494 Ja gegen 12 152 Nein (Abl 2012 2261).
 3
@@ -423,14 +422,17 @@ Fassung vom 28. Juni 2012.
 18
 SR 281.1.
 19
-GS 20-297.
+Aufgehoben am 25. September 2013.
 20
-Neu eingefügt am 28. Juni 2012.
+GS 20-297.
 21
-Abl 2008 1450; Änderungen vom 28. Juni 2012 sind am 1. Januar 2013 in Kraft getreten
-(Abl 2012 1765).
-2
-
-SRSZ 1.2.2013
+Neu eingefügt am 28. Juni 2012.
+22
+Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
+23
+Abl 2008 1450; Änderungen vom 28. Juni 2012 am 1. Januar 2013 (Abl 2012 1765), vom
+25. September 2013 am 1. Januar 2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1.
+Januar 2014 (Abl 2013 2974) in Kraft getreten.
+SRSZ 1.1.2015
 
 7
