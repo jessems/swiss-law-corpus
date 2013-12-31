@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.21"
 title: "Grossratsbeschluss betreffend die Umschreibung der evangelisch-reformierten Kirchgemeinden des Kantons Bern"
 lang: "fr"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/118612/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/118616/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21511"
 format: "pdf"
 ---
@@ -108,11 +108,9 @@ Court
 Court
 Sorvilier
 
-Diesse
+Diesse [Teneur du 6. 11. 2013]
 
-Diesse
-Lamboing
-Prêles
+Plateau de Diesse
 
 Grandval
 
@@ -153,14 +151,13 @@ Renan
 
 Renan (BE)
 
-Rondchâtel
+Rondchâtel [Teneur du 6. 11. 2013]
 
 La Heutte
 Orvin
 Péry
-Plagne
 Romont (BE)
-Vauffelin
+Sauge
 
 Saint-Imier
 
@@ -273,16 +270,15 @@ Bargen
 
 Bargen (BE)
 
-Büren a. A. und Meienried
+Büren a. A. et Meienried
 
 Büren an der Aare
 Meienried
 
-Diessbach
+Diessbach [Teneur du 6. 11. 2013]
 
 Büetigen
-Localité de Busswil bei Büren de la commune de
-Lyss
+Localité de Busswil (BE) de la commune de Lyss
 Diessbach bei Büren
 Dotzigen
 
@@ -307,10 +303,9 @@ Ins
 Müntschemier
 Treiten
 
-Kallnach-Niederried
+Kallnach-Niederried [Teneur du 6. 11. 2013]
 
 Kallnach
-Niederried bei Kallnach
 
 Kappelen-Werdt
 
@@ -320,9 +315,9 @@ Leuzigen
 
 Leuzigen
 
-Lyss
+Lyss [Teneur du 6. 11. 2013]
 
-Lyss (sans la localité de Busswil)
+Lyss (sans la localité de Busswil [BE])
 
 Oberwil bei Büren
 
@@ -334,10 +329,10 @@ Radelfingen
 
 Radelfingen
 
-Rapperswil-Bangerten
+Rapperswil-Bangerten [Teneur du 6. 11. 2013]
 
 Bangerten
-Rapperswil (BE)
+Rapperswil (BE) (sans la localité de Ruppoldsried)
 
 Rüti bei Büren
 
@@ -662,7 +657,6 @@ politiques de Frauenkappelen et de Wohlen jusqu'à l'embouchure du Burggrabenbac
 b Kirchgemeinde Bümpliz (paroisse de Bümpliz)
 Cette paroisse est constituée, sur le territoire communal de Berne, par le territoire de Bümpliz situé au sud
 de la ligne du chemin de fer Berne–Neuchâtel. La limite suit cette ligne de chemin de fer, de la lisière est
-
 de la forêt d'Unterholz jusqu'au Stöckacker; puis elle passe àl a limite ouest du dépôt BN, au nord de la
 ligne du chemin de fer Berne–Fribourg, entre les immeubles sis aux nos 176 et 180 de la Freiburgstrasse,
 longe le côté sud de la Weissensteinstrasse, puis la lisière de la forêt du Könizberg jusqu'au sud-ouest du
@@ -671,6 +665,7 @@ commune municipale de Bümpliz (réunie à la commune municipale de Berne) jusqu
 Schalenboden, à la cote 602 (carte nationale 1:25 000). Suivant la limite communale de la ville de Berne et
 englobant Hohliebe, Hinterer Rehhag, Bottigenmoos, Stägenwald, Matzenriedwald, Brucheren, Osthang,
 Hollerengraben, Chline Forst et Riedbach, elle atteint la Grabenmatt, au sud de la borne no 10 de la limite
+
 communale de Frauenkappelen. Elle se dirige ensuite vers le sud jusqu'au Gäbelbach, qu'elle suit en
 direction est jusqu'à la cote 519, pour longer enfin la lisière est de la forêt d'Unterholz en direction sud
 jusqu'à la ligne du chemin de fer Berne–Neuchâtel.
@@ -721,13 +716,13 @@ elle atteint l'Altenbergsteg. Enfin, elle suit le cours de l'Aar en aval jusqu'a
 g Kirchgemeinde Markus (paroisse St-Marc)
 Cette paroisse comprend, sur le territoire de la commune municipale de Berne, les quartiers du Breitfeld,
 du Wankdorffeld, du Wylergut et du Löchligut, et est délimitée comme suit: partant de l'Aar, elle longe la
-
 limite communale Berne/Ittigen jusqu'à la Papiermühlestrasse; elle suit cette dernière jusqu'à la GeneralGuisan-Platz, puis suit la Rodtmattstrasse (les deux côtés), la Militärstrasse (les deux côtés) jusqu'à la
 Breitenrainplatz, la Stauffacherstrasse (les deux côtés), la Scheibenstrasse (les deux côtés); elle longe
 ensuite les lignes CFF jusqu'au Polygonbrücke, passe entre les nos 31 et 33/35 de la Polygonstrasse,
 traverse la Haldenstrasse en direction nord-ouest et passe au nord-est de la dernière maison de la
 Jurastrasse jusqu'au point situé à quelque 200 m en amont du barrage; de là, elle suit la rive de l'Aar en
 aval jusqu'à la limite communale Berne/Ittigen.
+
 h Kirchgemeinde Matthäus Bern und Bremgarten (paroisse St-Matthieu)
 Cette paroisse comprend, sur le territoire de la commune municipale de Berne, le territoire sis au nord de
 la Studerstrasse avec prolongement en ligne droite des deux côtés jusqu'à l'Aar, toute la presqu'île de
@@ -778,7 +773,6 @@ marchandises (incluse), le Forsthaus (inclus) et, de là, va en ligne droite dan
 retourner au Wohlensee.
 m Kirchgemeinde Petrus (paroisse St-Pierre)
 Cette paroisse comprend, sur le territoire de la commune municipale de Berne, les quartiers de
-
 Brunnadern et du Murifeld, avec les limites suivantes: partant de la limite sud de l'immeuble Waisenhaus,
 la limite de la paroisse suit le chemin en bordure du Schosshaldenholz jusqu'à la Zollgasse; de là, elle suit
 la limite communale Berne/Ostermundigen jusqu'à la voie ferrée Berne–Thoune à l'Innerer Melchenbühl;
@@ -787,6 +781,7 @@ cours de l'Aar, la lisière est de la forêt du Dählhölzli, le Dählenweg, la 
 jusqu'à la hauteur du no 36; par la limite entre les nos 23 et 25 de l'Alpenstrasse, elle atteint la
 Habsburgstrasse qu'elle suit avant d'emprunter la Seminarstrasse jusqu'à la Brunnadernstrasse; dans
 celle-ci, elle suit la limite arrière des numéros pairs (nord-est) jusqu'au no 11 de l'Ensingerstrasse, la limite
+
 arrière (nord-ouest) des nos 11 à 3 de l'Ensingerstrasse et du no 36 de la Muristrasse, traverse la
 Muristrasse au sud-est du no 21, l'Egelsee par son axe longitudinal, la cuvette du Wyssloch, passe au sud
 du groupe de maisons composé des nos 92, 92a et 92b de la Schosshaldenstrasse jusqu'au
@@ -815,17 +810,17 @@ Belp, Belpberg, Toffen
 Belp
 Toffen
 
-Bernisch Messen
+Bernisch Messen [Teneur du 13. 11. 2013]
 
-Etzelkofen
-Mülchi
-Ruppoldsried (arrondissement administratif du
-Seeland)
-Scheunen, arrondissement administratif de BerneMittelland (sans Oberscheunen) (font aussi partie
-de la paroisse de Bernisch- Messen les
-communes soleuroises de Messen, de
-Brunnental, de Balm bei Messen, d'Oberramsern
-et de Gächliwil)
+Localités d'Etzelkofen et de Mülchi de la
+commune municipale de Fraubrunnen
+Localité de Ruppoldsried de la commune
+municipale de Rapperswil (BE)
+Localité de Scheunen de la commune municipale
+de Jegenstorf (sans Oberscheunen)
+(font aussi partie de la paroisse de BernischMessen les communes soleuroises de Messen,
+de Brunnental, de Balm bei Messen,
+d'Oberramsern et de Gächliwil)
 
 Biglen
 
@@ -845,11 +840,11 @@ Gerzensee
 
 Gerzensee
 
-Grafenried [Teneur du 11. 3. 2013]
+Grafenried [Teneur du 6. 11. 2013]
 
-Fraubrunnen
-Grafenried
-Zauggenried
+Fraubrunnen (sans les localités d'Etzelkofen, de
+Mülchi, de Büren zum Hof, de Limpach et de
+Schalunen)
 
 Grosshöchstetten
 
@@ -863,15 +858,14 @@ Guggisberg
 
 Guggisberg
 
-Jegenstorf-Urtenen
+Jegenstorf-Urtenen [Teneur du 13. 11. 2013]
 
 Iffwil
 Jegenstorf
 Mattstetten
-Münchringen
-De Scheunen, seulement le hameau
-d'Oberscheunen
-Urtenen-Schönbühl
+De la localité de Scheunen de la commune
+municipale de Jegenstorf, seulement le hameau
+de Oberscheunen Urtenen- Schönbühl
 Zuzwil (BE)
 
 Ittigen
@@ -882,16 +876,13 @@ Kehrsatz
 
 Kehrsatz
 
-Kirchdorf
+Kirchdorf [Teneur du 6. 11. 2013]
 
 Gelterfingen
-Jaberg
-Kienersrüti (arrondissement administratif de
-Thoune)
 Kirchdorf (BE)
 Mühledorf (BE)
 Noflen
-Uttigen (arrondissement administratif de Thoune)
+Uttigen
 
 Kirchlindach
 
@@ -912,11 +903,10 @@ Laupen
 Kriechenwil
 Laupen
 
-Limpach
+Limpach [Teneur du 6. 11. 2013]
 
-Büren zum Hof
-Limpach
-Schalunen
+Localités de Büren zum Hof, Limpach et
+Schalunen de la commune de Fraubrunnen
 
 Linden
 
@@ -943,13 +933,12 @@ Münchenwiler-Clavaleyres, Bernisch Murten
 Clavaleyres
 Münchenwiler
 
-Münsingen
+Münsingen [Teneur du 6. 11. 2013]
 
 Allmendingen
 Münsingen
 Rubigen
 Tägertschi
-Trimstein
 
 Muri-Gümligen
 
@@ -963,9 +952,8 @@ Oberbalm
 
 Oberbalm
 
-Oberdiessbach
+Oberdiessbach [Teneur du 6. 11. 2013]
 
-Bleiken bei Oberdiessbach
 Brenzikofen
 Freimettigen
 Herbligen
@@ -1047,10 +1035,10 @@ Paroisses
 
 Communes municipales/communes mixtes
 
-Amsoldingen
+Amsoldingen [Teneur du 6. 11. 2013]
 
 Amsoldingen
-Höfen
+Localité de Höfen de la commune de StockenHöfen
 Längenbühl
 Zwieselberg
 
@@ -1089,10 +1077,10 @@ Heiligenschwendi
 Hilterfingen
 Oberhofen am Thunersee
 
-Reutigen
+Reutigen [Teneur du 6. 11. 2013]
 
-Niederstocken
-Oberstocken
+Localités de Niederstocken et d'Oberstocken de la
+commune de Stocken-Höfen
 Reutigen
 
 Schwarzenegg
@@ -1248,9 +1236,10 @@ Hofstetten bei Brienz
 Oberried am Brienzersee
 Schwanden bei Brienz
 
-Gadmen
+Gadmen [Teneur du 6. 11. 2013]
 
-Gadmen
+Localité de Gadmen de la commune
+d'Innertkirchen
 
 Grindelwald
 
@@ -1276,9 +1265,9 @@ Habkern
 
 Habkern
 
-Innertkirchen
+Innertkirchen [Teneur du 6. 11. 2013]
 
-Innertkirchen
+Innertkirchen (sans la localité de Gadmen)
 
 Lauterbrunnen
 
@@ -1307,6 +1296,12 @@ Unterseen
 Appendice
 6.6.2012 AGC
 ROB 12–88; en vigueur dès le 1. 1. 2013
-Modification
+
+Modifications
 11.3.2013 AGC
 ROB 13–37; en vigueur dès le 1. 6. 2013
+6.11.2013 L
+ROB 13–97 (II.); L sur l'organisation du Conseil-exécutif et de l'administration (L d'organisation, LOCA); en
+vigueur dès le 1. 1. 2014
+13.11.2013 L
+ROB 13–100 (II.); L sur les droits politiques (LDP); en vigueur dès le 1. 1. 2014
