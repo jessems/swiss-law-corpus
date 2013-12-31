@@ -1,16 +1,16 @@
 ---
 jurisdiction: "SZ"
 number: "213.310"
-title: "Verordnung über die Ablösung von Grunddienstbarkeiten alten Rechts"
+title: "Gesetz über die Ablösung von Grunddienstbarkeiten alten Rechts"
 lang: "de"
-version: "1978-09-14"
-source: "https://www.lexfind.ch/tolv/81670/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/81675/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16568"
 format: "pdf"
 ---
 
 213.310
-Verordnung über die Ablösung von Grunddienstbarkeiten alten Rechts
+Gesetz über die Ablösung von Grunddienstbarkeiten alten Rechts
 
 1
 
@@ -18,8 +18,7 @@ Verordnung über die Ablösung von Grunddienstbarkeiten alten Rechts
 
 Der Kantonsrat des Kantons Schwyz,
 in Anwendung von Art. 20 des Schlusstitels zum Zivilgesetzbuch, gestützt auf
-2
-§ 91 des Einführungsgesetzes zum Zivilgesetzbuch,
+§ 91 des Einführungsgesetzes zum Zivilgesetzbuch, 2
 
 beschliesst:
 §1
@@ -58,7 +57,7 @@ ihre Ansprüche geltend zu machen.
 1
 
 Der Ablösungsbetrag wird den Grundpfandgläubigern des herrschenden Grundstücks in der Reihenfolge ihrer Pfandrechte ausbezahlt.
-SRSZ 31.1.2000
+SRSZ 1.1.2015
 
 1
 
@@ -66,7 +65,6 @@ SRSZ 31.1.2000
 2
 
 Soweit die Grundpfandgläubiger nicht Anspruch erheben, ist der Ablösungsbetrag dem Eigentümer des herrschenden Grundstücks auszuhändigen.
-
 §7
 1
 
@@ -78,22 +76,25 @@ wurde, trägt die Kosten.
 2
 
 §8
-Für die Ablösung von Dienstbarkeiten in öffentlichen Waldungen gilt die
-Forstgesetzgebung.
+Für die Ablösung von Dienstbarkeiten in öffentlichen Waldungen gilt die Forstgesetzgebung.
 §9
-Das Gesetz über die Ablösung von Grundlasten und Beschränkung von Zugrech3
-ten vom l0. August 1899 wird aufgehoben.
-§ 10
-Diese Verordnung wird dem fakultativen Referendum nach § 31 Abs. 1 der
-Kantonsverfassung unterstellt.
+Das Gesetz über die Ablösung von Grundlasten und Beschränkung von Zugrechten vom l0. August 1899 3 wird aufgehoben.
+§ 10 4
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 § 11
 Der Regierungsrat ist mit dem Vollzug beauftragt.
 1
 
-GS 14-102 mit einer Änderung (Ingress) vom 14. September 1978 (EG zum ZGB, GS 17-95).
+Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
+14-102 mit Änderungen vom 14. September 1978 (EG zum ZGB, GS 17-95) und vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80q).
+2
 GS 17-94.
 3
+
 GS 3-208.
-2
+
+4
+
+Fassung vom 25. September 2013.
 
 2
