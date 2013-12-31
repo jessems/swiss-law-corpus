@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "831.31"
 title: "Verordnung des Regierungsrates zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/831.31/versions/531/show_as_json"
+version: "2014-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/831.31/versions/883/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18482"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Regierungsrates zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
 
-vom 11.12.2007 (Stand 01.01.2013)
+vom 11.12.2007 (Stand 01.01.2014)
 
 # 1. Allgemeine Bestimmungen
 
@@ -43,7 +43,8 @@ vom 11.12.2007 (Stand 01.01.2013)
 
 - 1. für einen Notfalltransport in der Schweiz;
 - 2. für eine notwendige Verlegung;
-- 3. \* für den Transport zum nächstgelegenen medizinischen Behandlungsort oder zu Tagesstrukturen.
+- 3. \* für den Transport zum nächstgelegenen medizinischen Behandlungsort;
+- 4. \* für den Transport von Bezügerinnen und Bezügern einer IV-Rente oder einer IV-Hilflosenentschädigung zu einer Tagesstruktur.
 
 <sup>2</sup> Für den Transport zum nächstgelegenen medizinischen Behandlungsort oder zu Tagesstrukturen werden nur die Kosten vergütet, die dem günstigsten Tarif der öffentlichen Transportmittel für Fahrten auf dem direkten Weg entsprechen, sofern die versicherte Person wegen ihrer Behinderung nicht auf die Benützung eines anderen Transportmittels angewiesen ist. \*
 
@@ -57,7 +58,7 @@ vom 11.12.2007 (Stand 01.01.2013)
 
 <sup>1</sup> Die Vergütung für ausgewiesene Krankheits- und Behinderungskosten ist an die anspruchsberechtigten Bezügerinnen und Bezüger einer jährlichen Ergänzungsleistung auszurichten.
 
-<sup>2</sup> Von Zahnärzten und Zahnärztinnen, Hörzentren und Elektrobetten-Lieferanten in Rechnung gestellte Kosten, die ausgewiesen und noch nicht bezahlt sind, können diesen direkt vergütet werden.
+<sup>2</sup> Von Zahnärztinnen und Zahnärzten, Hörzentren, Elektrobetten-Lieferanten, der Pro Senectute und anerkannten Spitexorganisationen in Rechnung gestellte Kosten, die ausgewiesen und noch nicht bezahlt sind, können diesen direkt vergütet werden. \*
 
 # 2. Heim-, Spital- oder Kuraufenthalte
 
@@ -111,16 +112,16 @@ vom 11.12.2007 (Stand 01.01.2013)
 
 <sup>3</sup> Bezügerinnen und Bezüger einer Hilflosenentschädigung der IV haben vorgängig den Anspruch auf einen Assistenzbeitrag bei der IV zu prüfen. Dem Gesuch um Kostenübernahme durch die Ergänzungsleistung ist die Verfügung der IV-Stelle über die Ablehnung des Assistenzbeitrages beizulegen. \*
 
-###### § 11 Familienangehörige
+###### § 11 Familienangehörige und Partnerin oder Partner in faktischer Lebensgemeinschaft \*
 
-<sup>1</sup> Kosten für Pflege und Betreuung von zu Hause wohnenden Bezügerinnen und Bezügern mit einer Hilflosenentschädigung für mittelschwere oder schwere Hilflosigkeit durch Familienangehörige werden nur vergütet, wenn die betreffenden Familienangehörigen:
+<sup>1</sup> Kosten für Pflege und Betreuung von zu Hause wohnenden Bezügerinnen und Bezügern mit einer Hilflosenentschädigung für mittelschwere oder schwere Hilflosigkeit durch Familienangehörige oder durch die Partnerin oder den Partner in faktischer Lebensgemeinschaft werden nur vergütet, wenn diese Personen: \*
 
 - 1. nicht in der EL-Berechnung eingeschlossen sind und
 - 2. durch die Pflege und Betreuung eine länger dauernde, wesentliche Erwerbseinbusse erleiden.
 
 <sup>2</sup> Die Kosten werden im Umfang des Erwerbsausfalls vergütet, höchstens jedoch mit 40 000 Franken pro Jahr (einschliesslich der Sozialversicherungsabgaben).
 
-<sup>3</sup> Kosten für hauswirtschaftliche Leistungen durch Familienangehörige, Spitexorganisationen oder Dritte werden nicht zusätzlich vergütet. \*
+<sup>3</sup> Kosten für hauswirtschaftliche Leistungen durch Familienangehörige, die Partnerin oder den Partner in faktischer Lebensgemeinschaft, Spitexorganisationen oder Dritte werden nicht zusätzlich vergütet. \*
 
 <sup>4</sup> Eine Vergütung darf erst ausgerichtet werden, nachdem das Gesundheitsamt die Kosten geprüft und genehmigt hat. \*
 
@@ -217,9 +218,12 @@ ABl. 50/2007
 |---|---|---|---|---|
 | Erlass | 11.12.2007 | 01.01.2008 | Erstfassung | ABl. 50/2007 |
 | § 4 Abs. 1, 3. | 27.11.2012 | 01.01.2013 | geändert | 48/2012 |
+| § 4 Abs. 1, 3. | 03.12.2013 | 01.01.2014 | geändert | 49/2013 |
+| § 4 Abs. 1, 4. | 03.12.2013 | 01.01.2014 | eingefügt | 49/2013 |
 | § 4 Abs. 2 | 27.11.2012 | 01.01.2013 | eingefügt | 48/2012 |
 | § 4 Abs. 3 | 27.11.2012 | 01.01.2013 | eingefügt | 48/2012 |
 | § 5a | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
+| § 5a Abs. 2 | 03.12.2013 | 01.01.2014 | geändert | 49/2013 |
 | § 6 Abs. 1 | 27.11.2012 | 01.01.2013 | geändert | 48/2012 |
 | § 6 Abs. 1, 1. | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
 | § 6 Abs. 1, 2. | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
@@ -244,7 +248,10 @@ ABl. 50/2007
 | § 9a | 27.11.2012 | 01.01.2013 | eingefügt | 48/2012 |
 | § 10 Abs. 2 | 27.11.2012 | 01.01.2013 | geändert | 48/2012 |
 | § 10 Abs. 3 | 27.11.2012 | 01.01.2013 | eingefügt | 48/2012 |
+| § 11 | 03.12.2013 | 01.01.2014 | Titel geändert | 49/2013 |
+| § 11 Abs. 1 | 03.12.2013 | 01.01.2014 | geändert | 49/2013 |
 | § 11 Abs. 3 | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
+| § 11 Abs. 3 | 03.12.2013 | 01.01.2014 | geändert | 49/2013 |
 | § 11 Abs. 4 | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
 | § 13 Abs. 1 | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
 | § 13 Abs. 2 | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
