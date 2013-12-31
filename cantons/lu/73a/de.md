@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "73a"
 title: "Besoldungsverordnung für das Staatspersonal"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/60026/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/60028/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11355"
 format: "pdf"
 ---
@@ -12,11 +12,10 @@ format: "pdf"
 Nr. 73a
 Besoldungsverordnung
 für das Staatspersonal
-vom 24. September 2002* (Stand 1. Juni 2013)
+vom 24. September 2002* (Stand 1. Januar 2014)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die §§ 25 Absatz 4, 27, 32, 35, 37 Absatz 2, 38, 41, 42 Absatz 4 und 81
-Absatz 1 des Personalgesetzes vom 26. Juni 2001 1, 2
+gestützt auf die §§ 25 Absatz 4, 27, 32, 35, 37 Absatz 2, 38, 41, 42 Absatz 2 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001 1, 2
 auf Antrag des Finanzdepartementes,
 beschliesst:
 
@@ -24,26 +23,24 @@ I. Allgemeine Bestimmungen
 §1
 
 Geltungsbereich
-
-1
-
 Diese Verordnung gilt für die Angestellten des Kantons und seiner öffentlichrechtlichen rechtsfähigen Anstalten und Körperschaften sowie für die Angestellten der
 übrigen Gemeinwesen, soweit das Personalgesetz angewendet wird. Sie gilt nicht für die
 Lehrpersonen und die Fachpersonen der schulischen Dienste der öffentlichen Schulen
 des Kantons und der Gemeinden. 3
+1
+
 2
 
 Besondere rechtsetzende Bestimmungen des Kantons und der übrigen Gemeinwesen
 bleiben vorbehalten.
 
 § 24
-
 * G 2002 379; Abkürzung BVO
 1
-SRL Nr. 51. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+SRL Nr. 51
 2
-Fassung des Ingresses gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012
-(G 2011 319).
+Fassung des Ingresses gemäss Änderung vom 21. Mai 2013, in Kraft seit dem 1. Januar 2014
+(G 2013 254).
 3
 Fassung gemäss Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 91).
 4
@@ -179,7 +176,6 @@ c. den bewilligten Mitteln.
 2
 
 Interne Quervergleiche und die Lage auf dem Arbeitsmarkt können ergänzend berücksichtigt werden.
-
 3
 Angestellte, die mit einer Lohnfestlegung nicht einverstanden sind, können innert 20
 Tagen seit der Mitteilung schriftlich ein Gespräch mit der zuständigen Behörde verlangen. Die zuständige Behörde begründet die Lohnfestlegung in der Regel mündlich.
@@ -234,6 +230,7 @@ a. durch eine vom Regierungsrat beschlossene generelle Lohnanpassung,
 b. durch strukturelle Lohnanpassungen und
 c. durch individuelle Lohnanpassungen.
 2
+
 Lohnerhöhungen werden im Rahmen der vom Regierungsrat bewilligten Mittel
 gewährt. Generelle und individuelle Lohnanpassungen treten mit Wirkung auf den
 1. März in Kraft.
@@ -304,6 +301,7 @@ Funktionszulage
 1
 
 Den Angestellten kann eine Funktionszulage zugesprochen werden, wenn ihnen Arbeiten übertragen werden, die nicht mit ihrer Stelle verbunden sind.
+
 2
 
 Die Höhe der Funktionszulage wird insbesondere durch den Wert der zusätzlichen
@@ -338,6 +336,7 @@ a. besonders anforderungs- und erfolgreiche Projektarbeit,
 b. ausserordentlich gute Leistungen, die nicht bereits mit der individuellen Lohnanpassung abgegolten sind.
 
 2
+
 Leistungszulagen gemäss Absatz 1a können jederzeit ausgerichtet werden. Diejenigen
 gemäss Absatz 1b werden jährlich zum Zeitpunkt der individuellen Lohnanpassung ausgerichtet. Sie sind Bestandteil der vom Regierungsrat für individuelle Lohnanpassungen
 gesprochenen Mittel.
@@ -395,7 +394,6 @@ Die Vergütungen für Überstunden, Nacht- und Sonntagsarbeit sowie Pikettdienst
 1
 
 2
-
 Die zuständige Behörde kann den Angestellten durch Entscheid Vergütungen
 zusprechen.
 
@@ -627,14 +625,12 @@ und die dazugehörende Infrastruktur zur Verfügung stellt. Anspruch hat, wer im
 nicht zu seiner Wohnung gehören. 26
 
 2
-
 Bei der Festsetzung der Höhe der Kanzleientschädigung ist der auf die Erfüllung der
 Dienstpflichten entfallende Teil der allgemeinen Geschäftsunkosten der Angestellten zu
 beachten. Insbesondere sind zu berücksichtigen:
 a. die Benützung von eigenen Geschäftsräumen,
 b. die Benützung von eigenen technischen Hilfsmitteln,
 c. die Erledigung von Sekretariatsarbeiten durch eigenes Personal. 27
-
 3
 
 Die Departemente, die Staatskanzlei und die Gerichte können stundenweise entlöhnte
@@ -687,31 +683,46 @@ In Ausnahmefällen kann die oberste Verwaltungsbehörde des Gemeinwesens vor Err
 Die Ausrichtung einer Abfindung ist ausgeschlossen, wenn der oder dem wegen dauernder Arbeitsunfähigkeit entlassenen Angestellten keine Entschädigung gemäss § 24
 der Personalverordnung ausgerichtet wird. 29
 
-§ 33
+§ 33 30
 
 Dienstaltersgeschenk
-Stellt die zuständige Behörde fest, dass der Bezug des Dienstaltersgeschenks nicht in
-Form von Urlaub möglich ist, ist 1⁄48 der Jahresbesoldung pro fünf Tage Dauer eines
-Dienstaltersgeschenks auszurichten.
+Bei Teilzeitbeschäftigung besteht ein anteilmässiger Anspruch auf das Dienstaltersgeschenk.
+1
 
-§ 34
+2
 
-Dienstjahre
-Die bis zum 31. Dezember 1989 anrechenbaren Dienstjahre werden nach dem bis zu
-diesem Zeitpunkt gültigen Recht berechnet.
-
+In Ausnahmefällen kann das Dienstaltersgeschenk im gegenseitigen Einvernehmen
+ganz oder teilweise in Form von Geld ausgerichtet werden. In diesem Fall ist 1⁄24 der
+Jahresbesoldung oder ein entsprechender Teilbetrag davon als Dienstaltersgeschenk
+auszurichten.
 28
+
 Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der
 Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007
 (G 2007 33), wurde die Bezeichnung «Amt für Hochbauten und Immobilien» durch «Dienststelle Immobilien» ersetzt.
 29
 Eingefügt durch Änderung vom 14. Oktober 2008, in Kraft seit dem 1. Januar 2009 (G 2008 375).
+30
+Fassung gemäss Änderung vom 21. Mai 2013, in Kraft seit dem 1. Januar 2014 (G 2013 254).
 
 Nr. 73a
 
-§ 35
+§ 34 31
 
 13
+Dienstjahre
+
+1
+
+Die Dienstjahre werden längstens bis zum 65. Altersjahr berücksichtigt. Wurde das
+Arbeitsverhältnis unterbrochen, werden die Dienstjahre vor dem Unterbruch mitgezählt.
+2
+
+Die bis zum 31. Dezember 1989 anrechenbaren Dienstjahre werden nach dem bis zu
+diesem Zeitpunkt gültigen Recht berechnet.
+
+§ 35
+
 Leistungen im Todesfall
 
 1
@@ -723,12 +734,11 @@ Teilpensum bemisst sich diese Leistung nach dem Beschäftigungsgrad.
 
 Hinterlässt die oder der Angestellte eine Ehegattin oder einen Ehegatten, eine eingetragene Partnerin oder einen eingetragenen Partner, minderjährige Kinder oder bei Fehlen
 dieser Erben andere Personen, denen gegenüber eine Unterstützungspflicht bestand, ist
-die Besoldung mit den Sozialzulagen für einen weiteren Monat zu entrichten. 30
+die Besoldung mit den Sozialzulagen für einen weiteren Monat zu entrichten. 32
 
 § 36
 
 Bezug der Sozialversicherungsprämien
-
 Die Sozialversicherungsprämien werden jeweils von der Besoldung abgezogen. Soweit
 sie zufolge Leistungen Dritter bei Arbeitsverhinderung den Sozialversicherungen nicht
 geschuldet sind, werden sie teilweise für Massnahmen zugunsten des Personals verwendet und teilweise dem Personalhilfsfonds zugewiesen. Der Regierungsrat bestimmt jährlich den Anteil.
@@ -750,16 +760,13 @@ Zur Sicherung familienrechtlicher Unterhalts- und Unterstützungspflichten kann 
 oder der Angestellte künftige Besoldungsforderungen so weit abtreten oder verpfänden,
 als sie pfändbar sind; auf Ansuchen eines Beteiligten setzt das Betreibungsamt am
 Wohnsitz des oder der Angestellten den nach Artikel 93 des Bundesgesetzes über
-Schuldbetreibung und Konkurs vom 11. April 1889 31 unpfändbaren Betrag fest.
+Schuldbetreibung und Konkurs vom 11. April 1889 33 unpfändbaren Betrag fest.
 
-2
-
-Die Abtretung und die Verpfändung künftiger Besoldungsforderungen zur Sicherung
-anderer Verbindlichkeiten sind nichtig.
-
-30
 31
+32
+33
 
+Fassung gemäss Änderung vom 21. Mai 2013, in Kraft seit dem 1. Januar 2014 (G 2013 254).
 Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
 SR 281.1
 
@@ -767,14 +774,16 @@ SR 281.1
 
 Nr. 73a
 
+2
+Die Abtretung und die Verpfändung künftiger Besoldungsforderungen zur Sicherung
+anderer Verbindlichkeiten sind nichtig.
+
 VIII. Schlussbestimmungen
 § 39
 
 Festsetzung der Besoldung per 1. Januar 2003
-
-1
-
 Der nach bisherigem Recht per 1. Januar 2003 festgelegte Lohn ist der Lohn nach neuem Recht.
+1
 
 2
 Die Zuordnung der beruflichen Tätigkeit zu einer Funktion und einer Lohnklasse
@@ -784,12 +793,12 @@ gemäss dieser Verordnung und der Besoldungsordnung wird den Angestellten bis
 § 40
 
 Aufhebung eines Erlasses
-
-Die Besoldungsverordnung für das Staatspersonal vom 11. Juli 1989 32 wird aufgehoben.
+Die Besoldungsverordnung für das Staatspersonal vom 11. Juli 1989 34 wird aufgehoben.
 
 § 41
 
 Inkrafttreten
+
 Die Verordnung tritt am 1. Januar 2003 in Kraft. Sie ist zu veröffentlichen.
 
 Luzern, 24. September 2002
@@ -797,7 +806,7 @@ Im Namen des Regierungsrates
 Der Schultheiss: Ulrich Fässler
 Der Staatsschreiber: Viktor Baumeler
 
-32
+34
 
 K 1989 1398 und G 1990 97 und 220 (SRL Nr. 73a)
 
