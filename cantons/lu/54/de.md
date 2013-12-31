@@ -3,388 +3,243 @@ jurisdiction: "LU"
 number: "54"
 title: "Verordnung über die Massnahmen bei einem grösseren Stellenabbau"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/52677/de"
+version: "2014-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/54/versions/2256/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9895"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 54
-Verordnung
-über die Massnahmen bei einem grösseren
-Stellenabbau (Sozialplan)
-vom 10. Februar 2004* (Stand 1. Januar 2011)
+54
+
+Verordnung<br>über die Massnahmen bei einem grösseren Stellenabbau
+
+(Sozialplan)
+
+vom 10.02.2004 (Stand 01.01.2014)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die §§ 25 und 26 des Personalgesetzes vom 26. Juni 2001 1,
+
+gestützt auf die §§ 25 und 26 des Personalgesetzes vom 26. Juni 2001[^1],
+
 auf Antrag des Finanzdepartementes,
+
 beschliesst:
 
-I. Allgemeine Bestimmungen
-§1
+# 1 Allgemeine Bestimmungen
 
-Ziel des Sozialplans
+###### § 1 Ziel des Sozialplans
 
-Das Ziel des Sozialplans ist es, den Angestellten, die von einem Stellenabbau betroffen
-sind, bei der internen oder externen Stellensuche die bestmögliche Unterstützung zu gewähren und einen allfälligen Stellenverlust oder eine Pensenreduktion sozial verträglich
-zu gestalten sowie Härtefälle zu vermeiden oder zu mildern.
+<sup>1</sup> Das Ziel des Sozialplans ist es, den Angestellten, die von einem Stellenabbau betroffen sind, bei der internen oder externen Stellensuche die bestmögliche Unterstützung zu gewähren und einen allfälligen Stellenverlust oder eine Pensenreduktion sozial verträglich zu gestalten sowie Härtefälle zu vermeiden oder zu mildern.
 
-§2
+###### § 2 Geltungsbereich
 
-Geltungsbereich
-Diese Verordnung gilt für die kantonale Verwaltung (einschliesslich kantonale Schulen) sowie die Gerichte bei Umstrukturierungen oder Reorganisationsmassnahmen, die
-zu einem Abbau einer Vielzahl von Arbeitsverhältnissen führen. Vorbehalten bleibt § 4
-Unterabsatz a. 2
-1
+<sup>1</sup> Diese Verordnung gilt für die kantonale Verwaltung (einschliesslich kantonale Schulen) sowie die Gerichte bei Umstrukturierungen oder Reorganisationsmassnahmen, die zu einem Abbau einer Vielzahl von Arbeitsverhältnissen führen. Vorbehalten bleibt § 4 Unterabsatz a. \*
 
-2
+<sup>2</sup> Eine der folgenden Voraussetzungen muss bei der Anwendung des Sozialplans für das einzelne Arbeitsverhältnis erfüllt sein:
 
-Eine der folgenden Voraussetzungen muss bei der Anwendung des Sozialplans für das
-einzelne Arbeitsverhältnis erfüllt sein:
-* G 2004 47
-1
-SRL Nr. 51
-2
-Gemäss Änderung vom 20. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 376), wurde
-Absatz 1 neu gefasst und Absatz 3 aufgehoben.
+- a. Veränderung wesentlicher Bestandteile des Arbeitsverhältnisses bedingt durch die Umstrukturierung oder Reorganisation, wie insbesondere Pensenreduktion oder Funktionsänderung.
+- b. Beendigung des Arbeitsverhältnisses bedingt durch die Umstrukturierung oder Reorganisation.
 
-2
+<sup>3</sup> … \*
 
-Nr. 54
+###### § 3 Anwendung des Sozialplans
 
-a. Veränderung wesentlicher Bestandteile des Arbeitsverhältnisses bedingt durch die
-Umstrukturierung oder Reorganisation, wie insbesondere Pensenreduktion oder
-Funktionsänderung.
-b. Beendigung des Arbeitsverhältnisses bedingt durch die Umstrukturierung oder Reorganisation.
-3
+<sup>1</sup> Der Regierungsrat beschliesst jeweils bei Umstrukturierungen oder Reorganisationsmassnahmen über die Anwendung des Sozialplans und legt fest, für welche Organisationseinheiten er gilt.
 
-…3
+###### § 4 Ausschluss
 
-§3
+<sup>1</sup> Der Sozialplan findet keine Anwendung, wenn die Betroffenen
 
-Anwendung des Sozialplans
+- a. in einem befristeten Arbeitsverhältnis stehen; davon ausgenommen sind Lehrpersonen und Fachpersonen der schulischen Dienste, die länger als fünf Jahre ununterbrochen in einem befristeten Arbeitsverhältnis oder Lehrauftrag mit mindestens einem 25-Prozent-Pensum gearbeitet haben,
+- b. sich bei einem Stellenverlust nicht bei der zuständigen kantonalen Amtsstelle für Arbeitslose anmelden und sich nicht im Sinne der Erlasse zur Arbeitslosenversicherung aktiv bemühen, eine neue Stelle zu finden oder sich neu zu orientieren,
+- c. eine zumutbare Arbeitsstelle im Sinne der Erlasse zur Arbeitslosenversicherung beim Kanton oder bei Dritten ausschlagen oder
+- d. selber kündigen.
 
-Der Regierungsrat beschliesst jeweils bei Umstrukturierungen oder Reorganisationsmassnahmen über die Anwendung des Sozialplans und legt fest, für welche Organisationseinheiten er gilt.
+# 2 Massnahmen im Sozialplan
 
-§4
+## 2.1 Grundsätze
 
-Ausschluss
+###### § 5
 
-Der Sozialplan findet keine Anwendung, wenn die Betroffenen
-a. in einem befristeten Arbeitsverhältnis stehen; davon ausgenommen sind Lehrpersonen und Fachpersonen der schulischen Dienste, die länger als fünf Jahre ununterbrochen in einem befristeten Arbeitsverhältnis oder Lehrauftrag mit mindestens einem
-25-Prozent-Pensum gearbeitet haben,
-b. sich bei einem Stellenverlust nicht bei der zuständigen kantonalen Amtsstelle für
-Arbeitslose anmelden und sich nicht im Sinne der Erlasse zur Arbeitslosenversicherung aktiv bemühen, eine neue Stelle zu finden oder sich neu zu orientieren,
-c. eine zumutbare Arbeitsstelle im Sinne der Erlasse zur Arbeitslosenversicherung
-beim Kanton oder bei Dritten ausschlagen oder
-d. selber kündigen.
+<sup>1</sup> Für alle Massnahmen gemäss den §§ 10 bis 17 besteht ein Maximalanspruch im Gegenwert von zwölf Monatslöhnen.
 
-II. Massnahmen im Sozialplan
-1. Grundsätze
-§5
-1
+<sup>2</sup> Vorrang vor allen anderen Massnahmen hat die Unterstützung bei der Suche nach einer neuen Stelle. Die verschiedenen Massnahmen sind kombinier- und kumulierbar.
 
-Für alle Massnahmen gemäss den §§ 10 bis 17 besteht ein Maximalanspruch im Gegenwert von zwölf Monatslöhnen.
+<sup>3</sup> Von allen Beteiligten wird ein kooperatives Verhalten verlangt.
 
-2
+## 2.2 Vorsorgliche Massnahmen
 
-Vorrang vor allen anderen Massnahmen hat die Unterstützung bei der Suche nach einer
-neuen Stelle. Die verschiedenen Massnahmen sind kombinier- und kumulierbar.
-3
+###### § 6 Personalfluktuation
 
-Von allen Beteiligten wird ein kooperatives Verhalten verlangt.
+<sup>1</sup> Als erste vorsorgliche Massnahme ist die Personalfluktuation auszunützen.
 
-3
-Gemäss Änderung vom 20. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 376), wurde
-Absatz 1 neu gefasst und Absatz 3 aufgehoben.
+###### § 7 Förderung der Teilzeitarbeit
 
-Nr. 54
+<sup>1</sup> Zur Erhaltung der Beschäftigung ist die Reduktion der Arbeitspensen zu fördern. Dabei ist auf die betrieblichen und die individuellen Bedürfnisse Rücksicht zu nehmen.
 
-3
+###### § 8 Stellenbesetzung
 
-2. Vorsorgliche Massnahmen
-§6
+<sup>1</sup> Für den Ersatz von austretenden Angestellten und für die Besetzung neu geschaffener Stellen gilt ein besonderes Bewilligungsverfahren. Der Regierungsrat legt fest, für welche Organisationseinheiten und Funktionsbereiche dieses Verfahren zur Anwendung kommt.
 
-Personalfluktuation
-Als erste vorsorgliche Massnahme ist die Personalfluktuation auszunützen.
+<sup>2</sup> Als Bewilligungsorgan wird die Konferenz der Departementssekretäre, erweitert durch eine Vertreterin oder einen Vertreter der obersten Gerichte, eingesetzt. Die Dienststelle Personal[^2] nimmt mit beratender Stimme an dessen Sitzungen teil.
 
-§7
+<sup>3</sup> Vor der Stellenbesetzung mit einer externen Bewerberin oder einem externen Bewerber muss der Nachweis erbracht werden, dass intern keine geeigneten Angestellten gefunden werden konnten.
 
-Förderung der Teilzeitarbeit
+<sup>4</sup> Die Dienststelle Personal erlässt die notwendigen Weisungen.
 
-Zur Erhaltung der Beschäftigung ist die Reduktion der Arbeitspensen zu fördern. Dabei
-ist auf die betrieblichen und die individuellen Bedürfnisse Rücksicht zu nehmen.
+<sup>5</sup> Der Regierungsrat kann in besonderen Fällen den zuständigen Departementen, der Staatskanzlei und den obersten Gerichten die Befugnis erteilen, besondere Weisungen zu erlassen und darin ein eigenes Bewilligungsorgan zu bezeichnen. \*
 
-§8
+###### § 9 Stellenbewirtschaftung
 
-Stellenbesetzung
+<sup>1</sup> Der internen Stellenvermittlung dient die zentrale interne Stellenbewirtschaftung.
 
-1
+## 2.3 Berufliche Unterstützung
 
-Für den Ersatz von austretenden Angestellten und für die Besetzung neu geschaffener
-Stellen gilt ein besonderes Bewilligungsverfahren. Der Regierungsrat legt fest, für welche Organisationseinheiten und Funktionsbereiche dieses Verfahren zur Anwendung
-kommt.
-2
+###### § 10 Beratung und Betreuung
 
-Als Bewilligungsorgan wird die Konferenz der Departementssekretäre, erweitert durch
-eine Vertreterin oder einen Vertreter der obersten Gerichte, eingesetzt. Die Dienststelle
-Personal 4 nimmt mit beratender Stimme an dessen Sitzungen teil.
+<sup>1</sup> Die Suche nach einer neuen Arbeitsstelle hat Vorrang vor allen anderen Massnahmen.
 
-3
-Vor der Stellenbesetzung mit einer externen Bewerberin oder einem externen Bewerber muss der Nachweis erbracht werden, dass intern keine geeigneten Angestellten gefunden werden konnten.
-4
+<sup>2</sup> Während der Stellensuche oder der Zeit der beruflichen Neuorientierung haben die Betroffenen Anspruch auf persönliche Betreuung und Beratung.
 
-Die Dienststelle Personal 5 erlässt die notwendigen Weisungen.
+<sup>3</sup> Die Bereichspersonalleiterinnen und -leiter der Dienststelle Personal oder die zuständigen Personaldienste stehen den Betroffenen als erste Anlaufstellen zur Verfügung. Die Dienststelle Personal bezeichnet geeignete Beratungsstellen und Beratungspersonen.
 
-5
-Der Regierungsrat kann in besonderen Fällen den zuständigen Departementen, der
-Staatskanzlei und den obersten Gerichten die Befugnis erteilen, besondere Weisungen
-zu erlassen und darin ein eigenes Bewilligungsorgan zu bezeichnen. 6
+###### § 11 Qualifizierungsmassnahmen
 
-§9
+<sup>1</sup> Angestellten mit entsprechendem Potenzial werden zur Erhöhung der internen oder externen Arbeitsmarktfähigkeit Beiträge an Qualifizierungsmassnahmen, wie namentlich Aus- und Weiterbildung oder Umschulung, ausgerichtet.
 
-Stellenbewirtschaftung
+<sup>2</sup> Der Entscheid über einen Beitrag an Qualifizierungsmassnahmen muss innerhalb eines Jahres seit dem Beschluss des Regierungsrates über die Anwendung des Sozialplans gefällt werden.
 
-Der internen Stellenvermittlung dient die zentrale interne Stellenbewirtschaftung.
+###### § 12 Beitragsleistung
 
-4
-Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der
-Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007
-(G 2007 33), wurde in den §§ 8, 10, 21 und 23 die Bezeichnung «Personalamt» durch «Dienststelle Personal» ersetzt.
-5
-Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der
-Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007
-(G 2007 33), wurde in den §§ 8, 10, 21 und 23 die Bezeichnung «Personalamt» durch «Dienststelle Personal» ersetzt.
-6
-Eingefügt durch Änderung vom 8. Juni 2004, in Kraft seit dem 1. März 2004 (G 2004 329).
+<sup>1</sup> Der finanzielle Beitrag für die Massnahmen gemäss den §§ 10 und 11 beträgt pro Angestellte oder Angestellten maximal 40 000 Franken. Das Beitragsmaximum berechnet sich nach dem jeweiligen Beschäftigungsgrad. \*
 
-4
+<sup>2</sup> Für die Stellensuche sowie für die Teilnahme an Aus- oder Weiterbildungen beziehungsweise Umschulungen ist den Angestellten besoldeter Urlaub zu gewähren.
 
-Nr. 54
+## 2.4 Geldwerte Leistungen
 
-3. Berufliche Unterstützung
-§ 10
-1
+###### § 13 Abfindung
 
-Beratung und Betreuung
-Die Suche nach einer neuen Arbeitsstelle hat Vorrang vor allen anderen Massnahmen.
+<sup>1</sup> Voraussetzung, Anspruch und Höhe der Abfindungsleistungen richten sich nach § 25 des Personalgesetzes vom 26. Juni 2001[^3] sowie nach § 32 der Besoldungsverordnung für das Staatspersonal vom 24. September 2002[^4].
 
-2
+<sup>2</sup> Angestellte, die im Zeitpunkt der Beendigung des Arbeitsverhältnisses das 63. Altersjahr vollendet haben, haben keinen Anspruch auf eine Abfindung. \*
 
-Während der Stellensuche oder der Zeit der beruflichen Neuorientierung haben die Betroffenen Anspruch auf persönliche Betreuung und Beratung.
-3
+###### § 14 \* Vorzeitige Pensionierung
 
-Die Bereichspersonalleiterinnen und -leiter der Dienststelle Personal oder die zuständigen Personaldienste stehen den Betroffenen als erste Anlaufstellen zur Verfügung. Die
-Dienststelle Personal bezeichnet geeignete Beratungsstellen und Beratungspersonen.
+<sup>1</sup> Für Angestellte, die zum Zeitpunkt der Beendigung des Arbeitsverhältnisses das 58. Altersjahr vollendet haben und sich vorzeitig pensionieren lassen, bezahlt der Kanton der Luzerner Pensionskasse eine freiwillige Eintrittsleistung gemäss dem Reglement der Luzerner Pensionskasse[^5]. Diese soll die Altersrente bei der vorzeitigen Pensionierung höchstens bis zu jenem Betrag erhöhen, welcher der Altersrente entspricht, die der oder die Angestellte erhalten hätte, wenn er oder sie bis zum 63. Altersjahr weitergearbeitet hätte. Die freiwillige Eintrittsleistung darf die Summe von zwölf Monatslöhnen nicht übersteigen. Auf Wunsch der oder des Angestellten kann diese Leistung auch als Abfindung gemäss § 13 ausgerichtet werden. \*
 
-§ 11
+<sup>2</sup> Personen gemäss Absatz 1 erhalten neben ihrer Altersrente ab dem 62. Altersjahr die AHV-Ersatzrente gemäss dem Reglement der Luzerner Pensionskasse. § 5 Absatz 1 findet keine Anwendung. \*
 
-Qualifizierungsmassnahmen
+<sup>3</sup> Die Absätze 1 und 2 gelten sinngemäss auch bei einer Teilpensionierung, welche der Überbrückung des sukzessiven Abbaus des Arbeitspensums dient.
 
-1
+###### § 15 Lohnüberbrückung
 
-Angestellten mit entsprechendem Potenzial werden zur Erhöhung der internen oder externen Arbeitsmarktfähigkeit Beiträge an Qualifizierungsmassnahmen, wie namentlich
-Aus- und Weiterbildung oder Umschulung, ausgerichtet.
-2
+<sup>1</sup> Angestellte, denen eine neue Stelle zugesichert ist, welche aber nicht sofort angetreten werden kann, erhalten bis zum Antritt der neuen Stelle während längstens sechs Monaten eine Lohnüberbrückung, maximal bis zur Höhe der bisherigen Besoldung. Den Angestellten können während der Zeit der Lohnüberbrückung zumutbare Aufgaben innerhalb der kantonalen Verwaltung oder im Gerichtsbereich zugewiesen werden.
 
-Der Entscheid über einen Beitrag an Qualifizierungsmassnahmen muss innerhalb eines
-Jahres seit dem Beschluss des Regierungsrates über die Anwendung des Sozialplans gefällt werden.
+<sup>2</sup> … \*
 
-§ 12
+###### § 16 Kompensationszahlungen
 
-Beitragsleistung
-Der finanzielle Beitrag für die Massnahmen gemäss den §§ 10 und 11 beträgt pro Angestellte oder Angestellten maximal 40 000 Franken. Das Beitragsmaximum berechnet
-sich nach dem jeweiligen Beschäftigungsgrad. 7
-1
+<sup>1</sup> Angestellte, die nach der Beendigung des Arbeitsverhältnisses bei der internen oder externen Stellensuche eine neue Arbeitsstelle finden, die zu einer Besoldungseinbusse führt, erhalten während sechs Monaten Kompensationszahlungen bis zur Höhe der bisherigen Besoldung. \*
 
-2
+<sup>2</sup> … \*
 
-Für die Stellensuche sowie für die Teilnahme an Aus- oder Weiterbildungen beziehungsweise Umschulungen ist den Angestellten besoldeter Urlaub zu gewähren.
+###### § 17 Umzugskosten
 
-4. Geldwerte Leistungen
-§ 13
+<sup>1</sup> Ist für den Antritt der neuen Stelle ein Wohnortswechsel erforderlich, werden die direkten Umzugskosten im Umfang von maximal 4000 Franken übernommen. Der Umzug muss nach dem Zeitpunkt des Beschlusses des Regierungsrates über die Anwendung des Sozialplans und spätestens ein Jahr nach dem Wechsel des Arbeitsortes erfolgen.
 
-Abfindung
+###### § 18 Härtefälle
 
-1
+<sup>1</sup> Aus sozialen Gründen kann der Regierungsrat auf Antrag des Begutachtungsgremiums im Einzelfall von den Voraussetzungen des Sozialplans abweichen.
 
-Voraussetzung, Anspruch und Höhe der Abfindungsleistungen richten sich nach § 25
-des Personalgesetzes vom 26. Juni 2001 8 sowie nach § 32 der Besoldungsverordnung
-für das Staatspersonal vom 24. September 2002 9.
-2
-Angestellte, die im Zeitpunkt der Beendigung des Arbeitsverhältnisses das 63. Altersjahr vollendet haben, haben keinen Anspruch auf eine Abfindung. 10
+# 3 Zuständigkeiten
 
-7
-8
-9
+###### § 19 Regierungsrat
 
-Fassung gemäss Änderung vom 20. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 376).
-SRL Nr. 51. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-SRL Nr. 73a
+<sup>1</sup> Der Regierungsrat beschliesst
 
-Nr. 54
+- a. auf Antrag des betroffenen Departementes, der Staatskanzlei oder der obersten Gerichte über die Anwendung des Sozialplans gemäss § 3 sowie das besondere Bewilligungsverfahren bei Stellenbesetzungen gemäss § 8,
+- b. auf Antrag des Begutachtungsgremiums in Härtefällen gemäss § 18.
 
-§ 14 11
+###### § 20 Zuständige Behörde für die übrigen Sozialmassnahmen
 
-5
-Vorzeitige Pensionierung
+<sup>1</sup> Für die übrigen Sozialmassnahmen im Zusammenhang mit der Umsetzung des Sozialplans gelten die Zuständigkeiten gemäss § 66 des Personalgesetzes.
 
-1
+###### § 21 Begutachtungsgremium
 
-Für Angestellte, die zum Zeitpunkt der Beendigung des Arbeitsverhältnisses das
-58. Altersjahr vollendet haben und sich vorzeitig pensionieren lassen, bezahlt der Kanton der Luzerner Pensionskasse eine freiwillige Eintrittsleistung gemäss § 45 Absatz 5
-der Verordnung über die Luzerner Pensionskasse vom 11. Mai 1999 12. Diese soll die
-Altersrente bei der vorzeitigen Pensionierung höchstens bis zu jenem Betrag erhöhen,
-welcher der Altersrente entspricht, die der oder die Angestellte erhalten hätte, wenn er
-oder sie bis zum 63. Altersjahr weitergearbeitet hätte. Die freiwillige Eintrittsleistung
-darf die Summe von zwölf Monatslöhnen nicht übersteigen. Auf Wunsch der oder des
-Angestellten kann diese Leistung auch als Abfindung gemäss § 13 ausgerichtet werden. 13
-2
+<sup>1</sup> Zur Sicherstellung einer rechtsgleichen Anwendung des Sozialplans wird ein Begutachtungsgremium eingesetzt.
 
-Personen gemäss Absatz 1 erhalten neben ihrer Altersrente ab dem 62. Altersjahr die
-AHV-Ersatzrente gemäss § 26 der Verordnung über die Luzerner Pensionskasse. § 5
-Absatz 1 findet keine Anwendung.
+<sup>2</sup> Das Gremium setzt sich wie folgt zusammen:
 
-3
-Die Absätze 1 und 2 gelten sinngemäss auch bei einer Teilpensionierung, welche der
-Überbrückung des sukzessiven Abbaus des Arbeitspensums dient.
+- a. zwei Vertreterinnen oder Vertreter der betroffenen Departemente, der Staatskanzlei oder der betroffenen Gerichte,
+- b. zwei Vertreterinnen oder Vertreter der Personalorganisationen,
+- c. Vorsteherin oder Vorsteher der Dienststelle Personal.
 
-§ 15
+<sup>3</sup> Den Vorsitz des Begutachtungsgremiums hat die Vorsteherin oder der Vorsteher der Dienststelle Personal inne.
 
-Lohnüberbrückung
+<sup>4</sup> Das Begutachtungsgremium tritt nach Bedarf zusammen.
 
-1
+###### § 22 Aufgaben des Begutachtungsgremiums
 
-Angestellte, denen eine neue Stelle zugesichert ist, welche aber nicht sofort angetreten
-werden kann, erhalten bis zum Antritt der neuen Stelle während längstens sechs Monaten eine Lohnüberbrückung, maximal bis zur Höhe der bisherigen Besoldung. Den Angestellten können während der Zeit der Lohnüberbrückung zumutbare Aufgaben innerhalb der kantonalen Verwaltung oder im Gerichtsbereich zugewiesen werden.
-2
+<sup>1</sup> Das Begutachtungsgremium hat folgende Aufgaben:
 
-… 14
+- a. Stellungnahme zuhanden des Regierungsrates über die Anwendung des Sozialplans gemäss § 3 sowie das besondere Bewilligungsverfahren bei Stellenbesetzungen gemäss § 8,
+- b. Antragstellung an den Regierungsrat in Härtefällen gemäss § 18,
+- c. Stellungnahme im konkreten Einzelfall zuhanden der zuständigen Behörde gemäss § 20,
+- d. jährliche Berichterstattung an den Regierungsrat über den Vollzug des Sozialplans.
 
-§ 16
+# 4 Schlussbestimmungen
 
-Kompensationszahlungen
-Angestellte, die nach der Beendigung des Arbeitsverhältnisses bei der internen oder externen Stellensuche eine neue Arbeitsstelle finden, die zu einer Besoldungseinbusse
-führt, erhalten während sechs Monaten Kompensationszahlungen bis zur Höhe der bisherigen Besoldung. 15
-1
+###### § 23 Finanzierung
 
-2
+<sup>1</sup> Die Kosten für die Massnahmen des Sozialplans sind durch die Dienststelle Personal zu budgetieren.
 
-… 16
+<sup>2</sup> Für nicht budgetierte Massnahmen des Sozialplans sind Nachtragskredite gemäss § 15 des Gesetzes über die Steuerung der Finanzen und Leistungen vom 13. September 2010[^6] anzubegehren. \*
 
-10
+###### § 24 Inkrafttreten
 
-Fassung gemäss Änderung vom 9. März 2010, in Kraft seit dem 1. April 2010 (G 2010 55).
-Fassung gemäss Änderung vom 8. Juni 2004, in Kraft seit dem 1. März 2004 (G 2004 329).
-SRL Nr. 131. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-13
-Fassung gemäss Änderung vom 9. März 2010, in Kraft seit dem 1. April 2010 (G 2010 55).
-14
-Aufgehoben durch Änderung vom 8. Juni 2004, in Kraft seit dem 1. März 2004 (G 2004 329).
-15
-Fassung gemäss Änderung vom 20. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 376).
-16
-Aufgehoben durch Änderung vom 8. Juni 2004, in Kraft seit dem 1. März 2004 (G 2004 329).
-11
-12
+<sup>1</sup> Die Verordnung tritt am 1. März 2004 in Kraft. Sie ist zu veröffentlichen.
 
-6
+G 2004 47
 
-Nr. 54
+# Änderungstabelle - nach Paragraf
 
-§ 17
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 10.02.2004 | 01.03.2004 | Erstfassung | G 2004 47 |
+| § 2 Abs. 1 | 20.11.2007 | 01.01.2008 | geändert | G 2007 376 |
+| § 2 Abs. 3 | 20.11.2007 | 01.01.2008 | aufgehoben | G 2007 376 |
+| § 8 Abs. 5 | 08.06.2004 | 01.03.2004 | eingefügt | G 2004 329 |
+| § 12 Abs. 1 | 20.11.2007 | 01.01.2008 | geändert | G 2007 376 |
+| § 13 Abs. 2 | 09.03.2010 | 01.04.2010 | geändert | G 2010 55 |
+| § 14 | 08.06.2004 | 01.03.2004 | geändert | G 2004 329 |
+| § 14 Abs. 1 | 03.12.2013 | 01.01.2014 | geändert | G 2013 620 |
+| § 14 Abs. 2 | 03.12.2013 | 01.01.2014 | geändert | G 2013 620 |
+| § 15 Abs. 2 | 08.06.2004 | 01.03.2004 | aufgehoben | G 2004 329 |
+| § 16 Abs. 1 | 20.11.2007 | 01.01.2008 | geändert | G 2007 376 |
+| § 16 Abs. 2 | 08.06.2004 | 01.03.2004 | aufgehoben | G 2004 329 |
+| § 23 Abs. 2 | 17.12.2010 | 01.01.2011 | geändert | G 2010 394 |
 
-Umzugskosten
+# Änderungstabelle - nach Beschlussdatum
 
-Ist für den Antritt der neuen Stelle ein Wohnortswechsel erforderlich, werden die direkten Umzugskosten im Umfang von maximal 4000 Franken übernommen. Der Umzug
-muss nach dem Zeitpunkt des Beschlusses des Regierungsrates über die Anwendung des
-Sozialplans und spätestens ein Jahr nach dem Wechsel des Arbeitsortes erfolgen.
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 10.02.2004 | 01.03.2004 | Erlass | Erstfassung | G 2004 47 |
+| 08.06.2004 | 01.03.2004 | § 8 Abs. 5 | eingefügt | G 2004 329 |
+| 08.06.2004 | 01.03.2004 | § 14 | geändert | G 2004 329 |
+| 08.06.2004 | 01.03.2004 | § 15 Abs. 2 | aufgehoben | G 2004 329 |
+| 08.06.2004 | 01.03.2004 | § 16 Abs. 2 | aufgehoben | G 2004 329 |
+| 20.11.2007 | 01.01.2008 | § 2 Abs. 1 | geändert | G 2007 376 |
+| 20.11.2007 | 01.01.2008 | § 2 Abs. 3 | aufgehoben | G 2007 376 |
+| 20.11.2007 | 01.01.2008 | § 12 Abs. 1 | geändert | G 2007 376 |
+| 20.11.2007 | 01.01.2008 | § 16 Abs. 1 | geändert | G 2007 376 |
+| 09.03.2010 | 01.04.2010 | § 13 Abs. 2 | geändert | G 2010 55 |
+| 17.12.2010 | 01.01.2011 | § 23 Abs. 2 | geändert | G 2010 394 |
+| 03.12.2013 | 01.01.2014 | § 14 Abs. 1 | geändert | G 2013 620 |
+| 03.12.2013 | 01.01.2014 | § 14 Abs. 2 | geändert | G 2013 620 |
 
-§ 18
-
-Härtefälle
-Aus sozialen Gründen kann der Regierungsrat auf Antrag des Begutachtungsgremiums
-im Einzelfall von den Voraussetzungen des Sozialplans abweichen.
-
-III. Zuständigkeiten
-§ 19
-
-Regierungsrat
-
-Der Regierungsrat beschliesst
-a. auf Antrag des betroffenen Departementes, der Staatskanzlei oder der obersten Gerichte über die Anwendung des Sozialplans gemäss § 3 sowie das besondere Bewilligungsverfahren bei Stellenbesetzungen gemäss § 8,
-b. auf Antrag des Begutachtungsgremiums in Härtefällen gemäss § 18.
-
-§ 20
-
-Zuständige Behörde für die übrigen Sozialmassnahmen
-
-Für die übrigen Sozialmassnahmen im Zusammenhang mit der Umsetzung des Sozialplans gelten die Zuständigkeiten gemäss § 66 des Personalgesetzes.
-
-§ 21
-
-Begutachtungsgremium
-
-1
-
-Zur Sicherstellung einer rechtsgleichen Anwendung des Sozialplans wird ein Begutachtungsgremium eingesetzt.
-2
-
-Das Gremium setzt sich wie folgt zusammen:
-zwei Vertreterinnen oder Vertreter der betroffenen Departemente, der Staatskanzlei
-oder der betroffenen Gerichte,
-– zwei Vertreterinnen oder Vertreter der Personalorganisationen,
-– Vorsteherin oder Vorsteher der Dienststelle Personal.
-
-–
-
-3
-
-Den Vorsitz des Begutachtungsgremiums hat die Vorsteherin oder der Vorsteher der
-Dienststelle Personal inne.
-4
-
-Das Begutachtungsgremium tritt nach Bedarf zusammen.
-
-Nr. 54
-
-§ 22
-
-7
-Aufgaben des Begutachtungsgremiums
-
-Das Begutachtungsgremium hat folgende Aufgaben:
-a. Stellungnahme zuhanden des Regierungsrates über die Anwendung des Sozialplans
-gemäss § 3 sowie das besondere Bewilligungsverfahren bei Stellenbesetzungen gemäss § 8,
-b. Antragstellung an den Regierungsrat in Härtefällen gemäss § 18,
-c. Stellungnahme im konkreten Einzelfall zuhanden der zuständigen Behörde gemäss
-§ 20,
-d. jährliche Berichterstattung an den Regierungsrat über den Vollzug des Sozialplans.
-
-IV. Schlussbestimmungen
-§ 23
-
-Finanzierung
-Die Kosten für die Massnahmen des Sozialplans sind durch die Dienststelle Personal
-zu budgetieren.
-1
-
-2
-
-Für nicht budgetierte Massnahmen des Sozialplans sind Nachtragskredite gemäss § 15
-des Gesetzes über die Steuerung der Finanzen und Leistungen vom 13. September
-2010 17 anzubegehren. 18
-
-§ 24
-Inkrafttreten
-Die Verordnung tritt am 1. März 2004 in Kraft. Sie ist zu veröffentlichen.
-Luzern, 10. Februar 2004
-Im Namen des Regierungsrates
-Der Schultheiss: Kurt Meyer
-Der Staatsschreiber: Viktor Baumeler
-
-17
-18
-
-SRL Nr. 600 (G 2010 252)
-Fassung gemäss Änderung vom 17. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 394).
+[^1]: SRL Nr. 51
+[^2]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 8, 10, 21 und 23 die Bezeichnung «Personalamt» durch «Dienststelle Personal» ersetzt.
+[^3]: SRL Nr. 51. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^4]: SRL Nr. 73a
+[^5]: SRL Nr. 135. Auf dieses Reglement wird im Folgenden nicht mehr hingewiesen.
+[^6]: SRL Nr. 600 (G 2010 252)
