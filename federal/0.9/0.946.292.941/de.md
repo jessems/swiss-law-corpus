@@ -4,8 +4,8 @@ sr: "0.946.292.941"
 eli: "https://fedlex.data.admin.ch/eli/cc/1954/521_537_421"
 title: "Handelsabkommen vom 30. März 1954 zwischen der Schweizerischen Eidgenossenschaft und der Republik Kuba"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/521_537_421/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1954-521_537_421-20080101-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/521_537_421/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1954-521_537_421-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ und der Republik Kuba
 Abgeschlossen am 30. März 1954
 Inkrafttreten am 14. April 1954
 
-(Stand am 1. Januar 2008)
+(Stand am 1. Januar 2014)
 
 Die Regierung der Schweizerischen Eidgenossenschaft
 und
@@ -28,6 +28,7 @@ vom Wunsche geleitet, die bestehenden traditionellen Freundschaftsbande zwischen
 den beiden Ländern durch den Grundsatz der in unbedingter und uneingeschränkter
 Form zu gewährenden Gleichbehandlung enger zu gestalten,
 haben vereinbart, ihre Handelsbeziehungen auf folgende Grundlage zu stellen.
+
 Art. I
 1. Die hohen vertragschliessenden Parteien verpflichten sich, einander gegenseitig
 unbedingt und uneingeschränkt die Behandlung der meistbegünstigten Nation in
@@ -102,7 +103,7 @@ jedes Gesuch, welches ihr unter Berufung auf die Klauseln des vorliegenden Abkom
 
 SR 0.631.112.514
 
-Abk. mit Kuba
+Handelsabk. mit Kuba
 
 0.946.292.941
 
@@ -121,17 +122,19 @@ Ausgefertigt in Havanna am 30. März 1954 in 4 Exemplaren, wovon zwei in franzö
 Für die Regierung der
 Schweizerischen Eidgenossenschaft:
 
-Für die Regierung der
+Für die Regierung
+der
 Republik Kuba
 
 Ernest Schlatter
 
-Miguel Angel Campa
+Miguel Angel
+Campa
 
 3
 
-Letzte Verlängerung - bis zum 31. Dez. 2010 - durch Briefwechsel vom 22. Okt./
-15. Nov. 2007 (AS 2008 3707).
+Letzte Verlängerung – bis zum 31. Dez. 2016 – durch Notenaustausch vom
+17. Nov. 2011, 30. Dez. 2013 und 14. April 2014 (AS 2014 4069).
 
 3
 
