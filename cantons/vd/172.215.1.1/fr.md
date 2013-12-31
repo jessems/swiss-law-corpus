@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "172.215.1.1"
 title: "ARRÊTÉ sur la composition des départements et les noms des services de l'administration"
 lang: "fr"
-version: "2013-03-01"
-source: "https://www.lexfind.ch/tolv/124562/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/124569/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22358"
 format: "pdf"
 ---
 
-Adopté le 02.07.2012, entrée en vigueur le 01.07.2012 - Etat au 01.03.2013 (en vigueur)
+Adopté le 02.07.2012, entrée en vigueur le 01.07.2012 - Etat au 01.01.2014 (en vigueur)
 
 ARRÊTÉ
 172.215.1.1
@@ -23,19 +23,26 @@ vu l'article 14 du règlement du 2 juillet 2012 sur les départements de l'admin
 vu le préavis de la Chancellerie d'Etat
 arrête
 
-Art. 1 1
+Art. 1 1, 3
 1
 
-Le Département de la sécurité et de l'environnement comprend les services suivants :
+Le Département du territoire et de l'environnement comprend les services suivants :
+–
+–
+–
+–
+–
 
-– Secrétariat général
-– Police cantonale
-– Service des automobiles et de la navigation
-– Service de la sécurité civile et militaire
-– Direction générale de l'environnement
-– Service de la consommation et des affaires vétérinaires.
 2
+
+Secrétariat général
+Service du développement territorial
+Service des automobiles et de la navigation
+Direction générale de l'environnement
+Service de la consommation et des affaires vétérinaires.
+
 Ce département comprend l'entité stratégique suivante : Bureau de l'égalité entre femmes et hommes.
+
 3
 
 Ce département est chargé des relations avec l'Etablissement d'assurance contre l'incendie et les éléments naturels du
@@ -60,48 +67,65 @@ Service des affaires culturelles
 Service de protection de la jeunesse
 Service de l'enseignement spécialisé et de l'appui à la formation.
 
-Art. 3 2
+Art. 3 2, 3
 1
 
-Le Département de l'intérieur comprend les services suivants :
+Le Département des institutions et de la sécurité comprend les services suivants :
+–
+–
+–
+–
+–
+–
 
-– Secrétariat général
-– Service juridique et législatif
-– Service du développement territorial
-– Service pénitentiaire
-– Service des communes et du logement.
 2
+
+Secrétariat général
+Service juridique et législatif
+Police cantonale
+Service pénitentiaire
+Service de la sécurité civile et militaire
+Service des communes et du logement.
+
 Le Ministère public est administrativement rattaché à ce département.
+
 Art. 4
 1
 
 Le Département de la santé et de l'action sociale comprend les services et institutions suivants :
+–
+–
+–
+–
+–
 
-– Secrétariat général
-– Service des assurances sociales et de l'hébergement
-– Service de prévoyance et d'aide sociales
-– Service de la santé publique
-– Hospices cantonaux.
 2
+
+Secrétariat général
+Service des assurances sociales et de l'hébergement
+Service de prévoyance et d'aide sociales
+Service de la santé publique
+Hospices cantonaux.
+
 La Chancellerie d'Etat et le Contrôle cantonal des finances sont rattachés administrativement à ce département.
+
+172.215.1.1
+
+A. composition des départements et noms des services
+
 Art. 5
 1
 
 Le Département de l'économie et du sport comprend les services suivants :
 –
 –
+–
+–
+–
+–
 
 Secrétariat général
 Service de l'emploi
-
-172.215.1.1
-–
-–
-–
-–
-
-A. composition des départements et noms des services
-
 Service de l'agriculture
 Service de l'éducation physique et du sport
 Service de la population
@@ -111,25 +135,40 @@ Art. 6
 1
 
 Le Département des infrastructures et des ressources humaines comprend les services suivants :
+–
+–
+–
+–
+–
 
-– Secrétariat général
-– Service des routes
-– Direction des systèmes d'information
-– Service du personnel de l'Etat de Vaud
-– Service de la mobilité.
 2
+
+Secrétariat général
+Service des routes
+Direction des systèmes d'information
+Service du personnel de l'Etat de Vaud
+Service de la mobilité.
+
 Ce département comprend l'entité stratégique suivante : Office de l'accueil de jour des enfants.
+
 Art. 7
 1
 
 Le Département des finances et des relations extérieures comprend les services suivants :
+–
+–
+–
+–
 
-– Secrétariat général
-– Administration cantonale des impôts
-– Service d'analyse et de gestion financières
-– Service immeubles, patrimoine et logistique.
 2
+
+Secrétariat général
+Administration cantonale des impôts
+Service d'analyse et de gestion financières
+Service immeubles, patrimoine et logistique.
+
 Ce département comprend les entités stratégiques suivantes : Statistique Vaud et Office des affaires extérieures.
+
 Art. 8
 1
 
@@ -140,12 +179,12 @@ Art. 9
 
 La Chancellerie d'Etat est chargée de l'exécution du présent arrêté qui entre en vigueur le 1er juillet 2012.
 
+en vigueur
+Etat au 01.01.2014
+
 Tableau des modifications ( AdésA )
 
 172.215.1.1
-
-en vigueur
-Etat au 01.03.2013
 
 Arrêté sur la composition des départements et les noms des
 services de l'administration (AdésA)
@@ -201,9 +240,42 @@ Art.
 Alinéa(s)
 1
 
+172.215.1.1-03
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+
+(RA/FAO 24.01.2014)
+
+historique
+
+ev le 01.01.2014
+
+(RA/FAO 24.01.2014)
+
+bloc le 15.01.2014
+Actes liés
+Art.
+1
+
+Alinéa(s)
+1
+
+3
+
+1
+
 En vigueur le
 
 Etat
+Modification
+
+historique
+
 Modification
 
 historique
@@ -219,6 +291,7 @@ lien vers acte en vigueur
 Arrêté sur la composition des départements et les noms des services de
 l'administration (AdésA)
 du 02.07.2012
+
 Préambule
 Comm. A : Actuellement règlement
 RSV 172.215.1)
