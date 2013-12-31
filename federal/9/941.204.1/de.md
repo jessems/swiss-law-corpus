@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/608"
 title: "Verordnung des EJPD vom 10. September 2012 über die Mengenangabe im Offenverkauf und auf Fertigpackungen (MeAV-EJPD)"
 short: "MeAV-EJPD"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/608/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-608-20130101-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/608/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-608-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ auf Fertigpackungen
 941.204.1
 
 (MeAV-EJPD)
-vom 10. September 2012 (Stand am 1. Januar 2013)
+vom 10. September 2012 (Stand am 1. Januar 2014)
 
 Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
 gestützt auf die Artikel 3 Absatz 4, 5 Absatz 2, 8 Absatz 3, 10 Absätze 3 und 4,
@@ -74,7 +74,7 @@ SR 941.204
 
 941.204.1
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 2 Abweichend von Artikel 3 Absatz 2 MeAV ist bei tiefgekühlten und gefrorenen
 
@@ -250,7 +250,7 @@ SR 817.0
 941.204.1
 Art. 9
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Kontrolle von Fertigpackungen gleicher Nennfüllmenge
 (Anhang 3 Ziff. 631 MeAV)
@@ -310,19 +310,17 @@ nicht angegeben ist.
 
 5
 
-ÖNORM M 7135:2000 11 01. Die Norm ist erhältlich bei Austrian Standards,
-www.as-search.at, in Deutsch (Presslinge aus naturbelassenem Holz oder naturbelassener
-Rinde – Pellets und Briketts – Anforderungen und Prüfbestimmungen) und Englisch
-(Compressed wood or compressed bark in natural state – Pellets and briquettes –
-Requirements and test specifications) oder kann eingesehen werden beim Eidgenössischen Institut für Metrologie (METAS), 3003 Bern-Wabern.
+ÖNORM M 7135:2000 11 01. Die Norm ist erhältlich bei Austrian Standards
+(www.as-search.at) in Deutsch (Presslinge aus naturbelassenem Holz oder naturbelassener Rinde – Pellets und Briketts – Anforderungen und Prüfbestimmungen) und Englisch
+(Compressed wood or compressed bark in natural state – Pellets and briquettes – Requirements and test specifications) oder kann eingesehen werden beim Eidgenössischen Institut für Metrologie (METAS), 3003 Bern-Wabern.
 
 5
 
 941.204.1
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
-Anhang 2
+Anhang 26
 (Art. 2 Bst. f)
 
 Stückverkauf von Früchten und Gemüsen
@@ -331,6 +329,8 @@ Stückverkauf von Früchten und Gemüsen
 In jedem Fall zum Stückverkauf zugelassene Früchte und Gemüse
 Folgende Früchte und Gemüse dürfen in jedem Fall nach Stückzahl verkauft
 werden:
+
+6
 
 6
 
@@ -349,7 +349,7 @@ Kaktusfeige (Stacheln)
 Kiwi
 Kiwi-Gold
 Kokosnuss
-Litschis
+Litschi
 Mango
 Papaya
 Persimon
@@ -359,7 +359,7 @@ Tamarillo
 
 Zitrusfrüchte
 
-Grapefruits
+Grapefruit
 Limette
 Pomelo
 Sweetie
@@ -367,36 +367,50 @@ Zitrone
 
 Kräuter
 
+Kräuter im Bund
 Kräuter im Topf
 
 Gemüse
 
-Artischocken
+Artischocke
 Karotten im Bund
-Gurke
-Knoblauch
-Kohlraben
+
+Fassung gemäss Ziff. I Abs. 1 der V des EJPD vom 18. Nov. 2013, in Kraft seit
+1. Jan. 2014 (AS 2013 4539).
 
 Mengenangabe im Offenverkauf und auf Fertigpackungen. V des EJPD
 
 941.204.1
 
+Gurke
+Knoblauch
+Kohlrabi
 Paprika (Peperoni)
 Portugiesischer Caldo Verde
 Portugiesischer Grelos
+Radiesli im Bund
+Salatköpfe wie Batavia, Eichblatt, Eisberg,
+Endivien, Kopfsalat, Lattich, Lollo
+Blumenkohl
 Twin (1 Blumenkohl und 1 Broccoli)
 Twin (1 Blumenkohl und 1 Romanesco)
 Zuckermais
 Frischzwiebeln im Bund (3 Stück)
-Gemüsezwiebeln
+Gemüsezwiebel
 Zwiebelzopf
-Kürbis
+
 2
+
+Kürbis
 
 Kürbis in verschiedenen Formen
 
-Für den sofortigen Verzehr zum Stückverkauf zugelassene
-Früchte und Gemüse
+Melonen
+
+Melone, ausgenommen Wassermelonen
+
+Für den sofortigen Verzehr zum Stückverkauf zugelassene Früchte
+und Gemüse
 Zusätzlich zu den in Ziffer 1 aufgeführten Früchten und Gemüsen dürfen
 Früchte und Gemüse, die zum sofortigen Verzehr bestimmt sind, nach
 Stückzahl verkauft werden.
@@ -405,9 +419,9 @@ Stückzahl verkauft werden.
 
 941.204.1
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
-Anhang 3
+Anhang 37
 (Art. 6)
 
 Fertigpackungen von Waren mit Abtropfgewicht
@@ -419,8 +433,8 @@ Apparatur
 
 Für die Bestimmung des Abtropfgewichts sind Analysensiebe nach der
 Empfehlung der Organisation Internationale de Métrologie Légale
-(OIML-Empfehlung) R 87 (Ausgabe 2004)6 mit einer Maschenweite von
-2,5 mm und einer Drahtdicke von 1,12 mm zu verwenden.
+(OIML-Empfehlung) R 87 (Ausgabe 2004)8 mit einer Maschenweite von
+2,5 mm und einer Drahtdicke von 1,0 mm zu verwenden.
 
 1.2
 
@@ -475,13 +489,17 @@ Zeiträume zur Bestimmung des Abtropfgewichts
 Die Zeiträume, innerhalb derer die Anforderungen nach Artikel 22 Absatz 1
 MeAV eingehalten werden müssen, richten sich nach der OIML-Empfehlung 87 Annex C (Ausgabe 2004).
 
-6
+7
+8
 
 8
 
-Die Empfehlungen sind einsehbar unter www.oiml.org/publications. Auskünfte über
-OIML-Empfehlungen können beim Eidgenössischen Institut für Metrologie (METAS),
-3003 Bern-Wabern angefordert werden.
+Bereinigt gemäss Ziff. I Abs. 2 der V des EJPD vom 18. Nov. 2013, in Kraft seit
+1. Jan. 2014 (AS 2013 4539).
+Die Empfehlungen sind auf Französisch einsehbar unter
+www.oiml.org/fr/publications/recommandations. Auskünfte über OIML-Empfehlungen
+können beim Eidgenössischen Institut für Metrologie (METAS), 3003 Bern-Wabern
+angefordert werden.
 
 Mengenangabe im Offenverkauf und auf Fertigpackungen. V des EJPD
 
@@ -493,25 +511,26 @@ Es gelten insbesondere folgende Zeiträume:
 – für Obst, Gemüse und sonstige pflanzliche Lebensmittel: 30 Tage nach
 Sterilisation bis Ablauf des Mindesthaltbarkeitsdatums;
 – für Produkte mit gesalzenem Fisch, Marinaden mit Fischerzeugnissen,
-Crevetten, Muscheln und Ähnlichem: 14 Tage ab Herstellung;
+Crevetten, Muscheln und Ähnlichem: 2–14 Tage ab Herstellung;
 – für kleine Wurstwaren und andere Fleischerzeugnisse: 5 Tage nach Sterilisation bis Ablauf des Mindesthaltbarkeitsdatums.
 
 9
 
 941.204.1
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
-Anhang 4
+Anhang 49
 (Art. 7)
 
 Fertigpackungen von tiefgekühlten Waren
 1
 
 Apparatur
-Für die Bestimmung des Nettogewichts sind Analysensiebe nach der Empfehlung der Organisation Internationale de Métrologie Légale
-(OIML-Empfehlung) R 87 (Ausgabe 2004)7 mit einer Maschenweite von
-2,5 mm und einer Drahtdicke von 1,12 mm zu verwenden.
+Für die Bestimmung des Nettogewichts sind Analysensiebe nach der
+Empfehlung der Organisation Internationale de Métrologie Légale
+(OIML-Empfehlung) R 87 (Ausgabe 2004)10 mit einer Maschenweite von
+2,5 mm und einer Drahtdicke von 1,0 mm zu verwenden.
 
 2
 
@@ -568,13 +587,17 @@ aufweisen.
 
 Die Abtropfzeit beträgt zwei Minuten.
 
-7
+9
+10
 
 10
 
-Die Empfehlungen sind einsehbar unter www.oiml.org/publications. Auskünfte über
-OIML-Empfehlungen können beim Eidgenössischen Institut für Metrologie (METAS),
-3003 Bern-Wabern angefordert werden.
+Bereinigt gemäss Ziff. I Abs. 2 der V des EJPD vom 18. Nov. 2013, in Kraft seit
+1. Jan. 2014 (AS 2013 4539).
+Die Empfehlungen sind auf Französisch einsehbar unter
+www.oiml.org/fr/publications/recommandations. Auskünfte über OIML-Empfehlungen
+können beim Eidgenössischen Institut für Metrologie (METAS), 3003 Bern-Wabern
+angefordert werden.
 
 Mengenangabe im Offenverkauf und auf Fertigpackungen. V des EJPD
 
@@ -608,7 +631,7 @@ Die Abtropfzeit beträgt zwei Minuten.
 
 941.204.1
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Anhang 5
 (Art. 8)
@@ -893,7 +916,7 @@ Bei Mehl wird unabhängig von der verstrichenen Zeit seit dem massgebenden Zeitp
 
 941.204.1
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Anhang 6
 (Art. 9)
