@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "180.101"
 title: "Verordnung über die Entlöhnung des Staatspersonals"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/181049/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/181052/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32119"
 format: "pdf"
 ---
@@ -247,7 +247,7 @@ ziell belohnt werden, insbesondere durch Ausrichtung von Spon-
 
 Schaffhauser Rechtsbuch 1997
 
-1/2006
+1/2014
 
 5
 
@@ -267,34 +267,35 @@ Form Bericht erstattet.
 § 12
 Jubiläumsgabe
 
+6
+
 Mitarbeiterinnen und Mitarbeiter erhalten nach 15 beim Kanton
 geleisteten Dienstjahren eine Jubiläumsgabe von Fr. 2'000.--, nach
-25 und nach 40 Dienstjahren eine Jubiläumsgabe in der Höhe eines Zwölftels des Jahresbruttolohnes.
+25 und 40 Dienstjahren eine Jubiläumsgabe in der Höhe eines
+Zwölftels des Jahresbruttolohnes oder zusätzliche freie Tage. Es
+besteht unter Vorbehalt von Abs. 7 kein Anspruch auf eine finan4)
+zielle Ausrichtung.
 2 Für den Jubiläumstag wird ein freier Arbeitstag gewährt. Er soll
 nach Möglichkeit am Jubiläumstag bezogen werden.
-3 Bei Teilzeitbeschäftigung oder wechselndem Beschäftigungsgrad
+3
+Bei Teilzeitbeschäftigung oder wechselndem Beschäftigungsgrad
 ist für die Berechnung der Jubiläumsgabe der in den letzten zwölf
 Monaten bezogene Lohn massgebend.
 4 Bei Wiedereintritt werden frühere Dienstjahre angerechnet, ebenfalls die beim Kanton absolvierten Lehrjahre. Nicht berücksichtigt
 wird die nebenamtliche Tätigkeit.
-5 Die Jubiläumsgabe kann, sofern es der Dienstbetrieb zulässt, in
-Form von zusätzlichen freien Tagen, längstens 22 Arbeitstagen,
-bezogen werden.
-6 Über Gesuche um volle oder teilweise Umwandlung der Jubiläumsgabe in zusätzliche freie Tage entscheidet die vorgesetzte
-Stelle. Die Personaldienste sind über den Entscheid zu informieren.
-1
-
-6. Abschnitt:
-
-Verschiedene Entschädigungen
-
-§ 13
-Kommissionen
-
+5 Die Jubiläumsgabe muss in Form von zusätzlichen freien Tagen,
+längstens 22 Arbeitstagen, bezogen werden, soweit nichts anderes
+geregelt ist. 24-Stunden-Betriebe, das Erziehungsdepartement für
+Lehrpersonen sowie die Sonderschulen (für den Schulbetrieb) im
+Einvernehmen mit dem Erziehungsdepartement legen den Bezug
+der Jubiläumsgabe in zusätzlichen freien Tagen oder eine finanziel4)
+le Ausrichtung in eigener Kompetenz fest.
 6
-
-1 Der Vorsitz oder die Teilnahme an Sitzungen im Zusammenhang
-mit dem Arbeitsverhältnis inkl. Protokollführung wird nicht speziell
+Der Zeitpunkt des Bezuges von zusätzlichen freien Tagen wird im
+Einvernehmen mit der Mitarbeiterin oder dem Mitarbeiter festgelegt
+4)
+und muss innerhalb von fünf Jahren nach dem Jubiläum liegen.
+1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -302,8 +303,24 @@ Schaffhauser Rechtsbuch 1997
 
 Lohnverordnung
 
+7 Eine finanzielle Abgeltung von zusätzlichen freien Tagen ist nur
+möglich, wenn vor Ablauf von fünf Jahren nach dem Jubiläum ein
+Austritt aus dem Staatsdienst erfolgt und die freien Tage bis zum
+Austritt aus dienstlichen Gründen oder wegen Krankheit oder Unfall
+nicht mehr bezogen werden können. Endet das Arbeitsverhältnis
+infolge Todesfall, werden verbliebene freie Tage nicht abgegol5)
+ten.
+
+6. Abschnitt:
+
+Verschiedene Entschädigungen
+
+§ 13
+1 Der Vorsitz oder die Teilnahme an Sitzungen im Zusammenhang Kommissionen
+mit dem Arbeitsverhältnis inkl. Protokollführung wird nicht speziell
 entschädigt, gilt aber als Arbeitszeit und wird entsprechend entschädigt oder kompensiert.
 2 Mitarbeiterinnen oder Mitarbeiter, welche das Protokoll für Kommissionen des Kantonsrates führen, erhalten ein Sitzungsgeld.
+
 § 14
 Besondere
 Der Regierungsrat setzt die Entschädigung fest für
@@ -318,20 +335,34 @@ die Entwicklung der Teuerung einzubeziehen.
 1
 
 § 15
-1 Die Entschädigungen für Stellvertretungen, die nicht anderweitig Stellvertretungen
+Die Entschädigungen für Stellvertretungen, die nicht anderweitig Stellvertretungen
 festgelegt sind, werden vom Regierungsrat festgesetzt.
-2 Die durch Ämterkumulation verursachten Stellvertretungskosten
+2
+Die durch Ämterkumulation verursachten Stellvertretungskosten
 sind von den Amtsinhaberinnen und Amtsinhabern selbst zu tragen.
+1
+
+Schaffhauser Rechtsbuch 1997
+
+1/2014
+
+7
+
+180.101
+
+Lohnverordnung
 
 7. Abschnitt:
 
 Schlussbestimmungen
 
 § 16
-Die Verordnung über die Arbeitsverhältnisse des Staatspersonals Änderung
-(Personalverordnung) vom 14. Dezember 2004 wird wie folgt ge- bisherigen
+Änderung
+bisherigen
 Rechtes
-ändert:
+
+Die Verordnung über die Arbeitsverhältnisse des Staatspersonals
+(Personalverordnung) vom 14. Dezember 2004 wird wie folgt geändert:
 §
 
 10 Abs. 1 und Abs. 2 lit. a
@@ -343,16 +374,6 @@ sind, aber eine vergleichbare Tätigkeit ausüben.
 Einvernehmen mit dem Personalamt an
 a) Mitarbeiterinnen und Mitarbeiter in den Lohnbändern 1 bis 9;
 1
-
-Schaffhauser Rechtsbuch 1997
-
-1/2006
-
-7
-
-180.101
-
-Lohnverordnung
 
 §
 
@@ -383,7 +404,15 @@ bis 17 sechs Monate; im Arbeitsvertrag kann eine kürzere
 Frist bis zu den Grenzen von lit. a vereinbart werden.
 1
 
+8
+
+Schaffhauser Rechtsbuch 1997
+
+Lohnverordnung
+
 §
+
+180.101
 
 19 Abs. 1 Ingress
 
@@ -397,20 +426,13 @@ der Mitarbeiter folgende Personen hinterlässt
 29 Abs. 2
 
 Die Übernahme bedarf einer Bewilligung der Anstellungsbehörde im Einvernehmen mit dem zuständigen Personaldienst, wenn
-die Gefahr eines Interessenskonfliktes besteht oder die Abwesenheit während der ordentlichen Arbeitszeit bei einem Vollpensum mehr als 15 Tage im Kalenderjahr beträgt. Die 15 Tage übersteigende Abwesenheit vom Arbeitsplatz ist zu kompensieren,
-oder der Lohn ist entsprechend zu reduzieren. Für Teilzeitbeschäftigte bestimmt sich die Grenze anteilmässig. Soweit der Regierungsrat Anstellungsbehörde ist, wird die Bewilligung durch
-2
-
-8
-
-Schaffhauser Rechtsbuch 1997
-
-Lohnverordnung
-
-180.101
-
+die Gefahr eines Interessenskonfliktes besteht oder die Abwesenheit während der ordentlichen Arbeitszeit bei einem Vollpensum mehr als 15 Tage im Kalenderjahr beträgt. Die 15 Tage
+übersteigende Abwesenheit vom Arbeitsplatz ist zu kompensieren, oder der Lohn ist entsprechend zu reduzieren. Für Teilzeitbeschäftigte bestimmt sich die Grenze anteilmässig. Soweit der
+Regierungsrat Anstellungsbehörde ist, wird die Bewilligung durch
 die Departementsvorsteherin oder den Departementsvorsteher im
 Einvernehmen mit dem zuständigen Personaldienst erteilt.
+2
+
 §
 
 31 Abs. 1
@@ -442,6 +464,18 @@ zuviel bezogener Ferien
 Mitarbeiterinnen haben bei Schwangerschaft und Mutterschaft
 Anspruch auf einen bezahlten Urlaub von vier Monaten, sofern
 das Arbeitsverhältnis bis zur Niederkunft über neun Monate gedauert hat. Hat das Arbeitsverhältnis weniger als neun Monate
+1
+
+Schaffhauser Rechtsbuch 1997
+
+1/2014
+
+9
+
+180.101
+
+Lohnverordnung
+
 gedauert, besteht Anspruch auf zwei Monate Lohnzahlung und
 Leistungen im Ausmass der Mutterschaftsentschädigung gemäss
 EO. Die Berechnung der Leistungen richtet sich nach § 43 bzw.
@@ -450,19 +484,7 @@ EO. Diese fallen dem Arbeitgeber zu.
 2 Der bezahlte Schwangerschafts- bzw. Mutterschaftsurlaub beginnt in der Regel zwei Wochen vor dem errechneten Tag der
 Niederkunft. Die Vorgesetzte oder der Vorgesetzte kann der Mitarbeiterin ausnahmsweise gestatten, bis längstens zur Niederkunft zu arbeiten. Die Krankenanstalten und das Erziehungsdepartement für Lehrpersonen legen den Beginn des bezahlten
 Schwangerschafts- bzw. Mutterschaftsurlaubes in eigener Kompetenz fest.
-1
-
 Die Verordnung über die Spesenvergütungen an das Staatspersonal vom 14. Januar 1992 wird wie folgt geändert:
-Schaffhauser Rechtsbuch 1997
-
-1/2006
-
-9
-
-180.101
-
-Lohnverordnung
-
 §
 
 5 Abs. 1
@@ -480,38 +502,21 @@ vergütet wird.
 die neue
 Lohnstruktur
 
-In-Kraft-Treten
-
 10
 
-Der Regierungsrat genehmigt die Lohnbandzuteilungen aller in
+1 Der Regierungsrat genehmigt die Lohnbandzuteilungen aller in
 die neue Lohnstruktur zu überführenden Funktionen.
 2 Gestützt darauf nimmt der zuständige Personaldienst in Absprache mit den Vorgesetzten die individuelle Einreihung (Lohnband,
 Lohn, Bandposition) der Mitarbeiterinnen und Mitarbeiter vor. Er
 gibt die Einreihung durch schriftliche Mitteilung bekannt. Die Mitteilung enthält einen Hinweis auf das Verfahren vor der Ombudsstelle
 für die Überführung.
-3 Die Einreihung in die neuen Lohnbänder erfolgt auf der Basis des
+3
+Die Einreihung in die neuen Lohnbänder erfolgt auf der Basis des
 aktuellen Lohns. Der Regierungsrat legt die Einzelheiten fest, insbesondere den Einbau einer allfälligen Treueprämie sowie die Entschädigungen und Zulagen, welche in den für die Überführung
 massgebenden Lohn einzurechnen sind.
 4 Mitarbeiterinnen und Mitarbeiter, deren Lohn unter dem Minimum
 des neu vorgesehenen Lohnbands liegt, werden bei der Einreihung
 auf das entsprechende Lohnbandminimum angehoben. Mitarbeiterinnen und Mitarbeiter von aufholenden Funktionen, deren Lohn
-sich bereits in den unteren Bandpositionen bis zur oberen Grenze
-der mittleren Bandposition befindet, werden abgestuft angehoben.
-Der Regierungsrat legt die Einzelheiten fest.
-5 Mitarbeiterinnen und Mitarbeiter, deren Lohn über dem Maximum
-des neu vorgesehenen Lohnbands liegt, erhalten so lange keine
-generellen und individuellen Lohnerhöhungen, bis ihr Lohn innerhalb des Lohnbands liegt. Ist dies nach drei Jahren nicht der Fall,
-wird der Lohn auf das Maximum des neuen Lohnbands festgesetzt.
-1
-
-§ 18
-1
-Diese Verordnung tritt am 1. November 2005 in Kraft.
-2 Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben.
-3 Sie löst in Anwendung von Art. 45 in Verbindung mit Art. 47
-Abs. 2 des Personalgesetzes das Dekret über die Besoldungen,
-die Zulagen und die Ferienregelung der dem Personalgesetz un-
 
 Schaffhauser Rechtsbuch 1997
 
@@ -519,7 +524,20 @@ Lohnverordnung
 
 180.101
 
-terstellten Arbeitnehmer des Kantons (Besoldungsdekret) vom 25.
+sich bereits in den unteren Bandpositionen bis zur oberen Grenze
+der mittleren Bandposition befindet, werden abgestuft angehoben.
+Der Regierungsrat legt die Einzelheiten fest.
+5 Mitarbeiterinnen und Mitarbeiter, deren Lohn über dem Maximum
+des neu vorgesehenen Lohnbands liegt, erhalten so lange keine
+generellen und individuellen Lohnerhöhungen, bis ihr Lohn innerhalb des Lohnbands liegt. Ist dies nach drei Jahren nicht der Fall,
+wird der Lohn auf das Maximum des neuen Lohnbands festgesetzt.
+§ 18
+1 Diese Verordnung tritt am 1. November 2005 in Kraft.
+In-Kraft-Treten
+2 Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben.
+3 Sie löst in Anwendung von Art. 45 in Verbindung mit Art. 47
+Abs. 2 des Personalgesetzes das Dekret über die Besoldungen,
+die Zulagen und die Ferienregelung der dem Personalgesetz unterstellten Arbeitnehmer des Kantons (Besoldungsdekret) vom 25.
 Januar 1971 ab.
 4 § 52 Abs. 3 Satz 2 der Personalverordnung vom 14. Dezember
 2004 wird aufgehoben.
@@ -532,17 +550,13 @@ Fussnoten:
 Kantonale Pensionskasse Schaffhausen.
 3) Fassung gemäss RRB vom 19. Oktober 2010, in Kraft getreten am
 1. Januar 2011 (Amtsblatt 2010, S. 1897).
+4) Fassung gemäss RRB vom 3. Dezember 2013, in Kraft getreten am
+1. Januar 2014 (Amtsblatt 2013, S.1797).
+5) Eingefügt durch RRB vom 3. Dezember 2013, in Kraft getreten am
+1. Januar 2014 (Amtsblatt 2013, S. 1797).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2014
 
 11
-
-180.101
-
-12
-
-Lohnverordnung
-
-Schaffhauser Rechtsbuch 1997
