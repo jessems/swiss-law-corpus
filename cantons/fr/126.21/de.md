@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "126.21"
 title: "Tarif der Verwaltungsgebühren"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/23182/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/23183/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5274"
 format: "pdf"
 ---
@@ -407,8 +407,8 @@ Bewilligung für ein Notariatspraktikum
 Erneuerung der Bewilligung
 
 600
-100
-100
+120
+120
 
 19.
 
@@ -583,3 +583,9 @@ die Amtliche Gesetzessammlung aufzunehmen und im Sonderdruck
 herauszugeben.
 
 7
+
+Verwaltungsgebühren – T
+
+126.21
+
+8
