@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "172.311"
 title: "Quellensteuerverordnung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/81886/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/81888/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16614"
 format: "pdf-layout"
 ---
@@ -39,19 +39,31 @@ Personenbezeichnungen beziehen sich in gleicher Weise auf Angehörige beider Ges
 
 <sup>2</sup> Naturalleistungen werden zum Marktwert angerechnet, soweit nicht auf Pauschalansätze gemäss Bundesrecht abgestellt werden kann.
 
-###### § 4 2. Steuertarife – a) Im Allgemeinen
+###### § 4[^6] 2. Steuertarife – a) Im Allgemeinen
 
-<sup>1</sup> Der Steuerabzug an der Quelle richtet sich nach den Tarifen für:
+<sup>1</sup> Der Steuerabzug an der Quelle richtet sich nach folgenden Tarifen:
 
-- a) Alleinstehende;
-- b) in rechtlich und tatsächlich ungetrennter Ehe lebende Ehepaare mit einem Erwerbseinkommen in der Schweiz;
-- c) in rechtlich und tatsächlich ungetrennter Ehe lebende Ehepaare, die beide hauptberuflich in der Schweiz erwerbstätig sind.
+- a) Tarif A für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende und verwitwete Personen, die nicht mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben;
+- b) Tarif B für in rechtlich und tatsächlich ungetrennter Ehe lebende Ehegatten, bei welchen nur ein Ehegatte erwerbstätig ist;
+- c) Tarif C für in rechtlich und tatsächlich ungetrennter Ehe lebende Ehegatten, bei welchen beide Ehegatten erwerbstätig sind;
+- d) Tarif D für Personen, die im Sinne von § 89 Abs. 2 StG[^7] eine Nebenerwerbstätigkeit ausüben oder Ersatzeinkünfte von Versicherungseinrichtungen erhalten;
+- e) Tarif E für Personen, die im vereinfachten Abrechnungsverfahren gemäss § 39a StG besteuert werden;
+- f) Tarif H für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende und verwitwete Personen, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten;
+- g) Tarif L für Grenzgänger nach dem Abkommen vom 11. August 1971 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen (DBA-D)[^8], welche die Voraussetzungen für den Tarif A erfüllen;
+- h) Tarif M für Grenzgänger nach dem DBA-D, welche die Voraussetzungen für den Tarif B erfüllen;
+- i) Tarif N für Grenzgänger nach dem DBA-D, welche die Voraussetzungen für den Tarif C erfüllen;
+- j) Tarif O für Grenzgänger nach dem DBA-D, welche die Voraussetzungen für den Tarif D erfüllen;
+- k) Tarif P für Grenzgänger nach dem DBA-D, welche die Voraussetzungen für den Tarif H erfüllen.
 
-<sup>2</sup> Der Nebenerwerbstarif gemäss § 89 Abs. 2 Buchstabe a StG wird angewendet, wenn die wöchentliche Arbeitszeit weniger als 15 Stunden und das monatliche Bruttoeinkommen weniger als 2 000 Franken beträgt.
+<sup>2</sup> Für den Steuerabzug massgebend sind die Verhältnisse im Zeitpunkt der Auszahlung, Überweisung, Gutschrift oder Verrechnung der steuerbaren Leistung.
 
-<sup>3</sup> Für den Steuerabzug massgebend sind die Verhältnisse im Zeitpunkt der Auszahlung, Überweisung, Gutschrift oder Verrechnung der steuerbaren Leistung.
+###### § 4a[^9] b) Härtefälle
 
-###### § 5 b) Auf Ersatzeinkünften
+<sup>1</sup> Auf Gesuch von steuerpflichtigen Personen nach § 4 Abs. 1 mit dem Tarif A, B, C oder H, die Unterhaltsbeiträge leisten, kann die kantonale Steuerverwaltung zur Milderung von Härtefällen bei der Anwendung der Tarife Kinderabzüge bis zur Höhe der Unterhaltsbeiträge berücksichtigen.
+
+<sup>2</sup> Werden Unterhaltsbeiträge bei der Anwendung der Tarife nach Abs. 1 berücksichtigt, so wird im Folgejahr die effektive Steuerschuld von steuerpflichtigen Personen mit diesen Tarifen von Amtes wegen nachberechnet.
+
+###### § 5[^10] b) Ersatzeinkünfte
 
 <sup>1</sup> Auf Taggeldern und übrigen Ersatzeinkünften ist der Quellensteuerabzug zusammen mit den Arbeitseinkünften nach dem entsprechenden Quellensteuertarif gemäss § 4 vorzunehmen. Vorbehalten bleibt § 89 Abs. 2 Buchstabe b StG.
 
@@ -69,9 +81,7 @@ Personenbezeichnungen beziehen sich in gleicher Weise auf Angehörige beider Ges
 
 <sup>2</sup> Steuerpflichtige Personen, die nachträglich ordentlich veranlagt wurden, unterliegen auch in den Folgejahren dieser Besteuerung, selbst wenn die Limite nach § 93 Abs. 2 StG vorübergehend oder dauernd unterschritten wird.
 
-###### § 8 b) Wechsel zwischen Quellensteuerpflicht und ordentlicher
-
-Veranlagung
+###### § 8 b) Wechsel zwischen Quellensteuerpflicht und ordentlicher Veranlagung
 
 <sup>1</sup> Bei Erhalt der Niederlassungsbewilligung oder bei Heirat mit einer Person, die das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt, unterliegen bisher der Quellensteuer unterworfene Personen ab Beginn des folgenden Monats der ordentlichen Veranlagung.
 
@@ -99,7 +109,7 @@ Der Steuerabzug bestimmt sich, vorbehältlich § 94 Abs. 2 StG, nach den §§ 4 
 
 <sup>2</sup> Ist bei Gruppen der Anteil des einzelnen Mitgliedes nicht bekannt oder schwer zu ermitteln, wird für die Satzbestimmung das durchschnittliche Tageseinkommen pro Kopf berechnet.
 
-###### § 13[^6] 4. Bezugsgrenze
+###### § 13[^11] 4. Bezugsgrenze
 
 Ein Steuerabzug an der Quelle entfällt, wenn die steuerbaren Bruttoeinkünfte die für die direkte Bundessteuer festgelegte Limite nicht erreichen. Für Kapitalleistungen aus Vorsorge beträgt die Limite zweitausend Franken.
 
@@ -117,7 +127,7 @@ Soweit keine besonderen Verfahrensbestimmungen bestehen, richtet sich das Verfah
 
 Beruht der streitige Quellensteuerabzug sowohl auf Bundesrecht wie auf kantonalem Recht, richtet sich das Verfahren auch hinsichtlich der direkten Bundessteuer nach den für die Anfechtung und Überprüfung einer Verfügung über kantonalrechtliche Quellensteuern massgebenden kantonalen Verfahrensvorschriften.
 
-###### § 17[^7] 3. Mitwirkung anderer Behörden
+###### § 17[^12] 3. Mitwirkung anderer Behörden
 
 Die Gemeinden, die kantonale Fremdenpolizei und das kantonale Amt für Industrie, Gewerbe und Arbeit sind verpflichtet, der kantonalen Steuerverwaltung nach deren Weisung kostenlos quellensteuerrelevante Sachverhalte zu melden.
 
@@ -130,14 +140,14 @@ Die Schuldner der steuerbaren Leistungen sind verpflichtet, sämtliche zur richt
 - c) den Steuerabzug auch dann vorzunehmen, wenn die steuerpflichtige Person in einem anderen Kanton der Besteuerung unterliegt;
 - d) steuerpflichtige Personen, die der nachträglichen Veranlagung gemäss § 93 Abs. 2 StG unterliegen, der kantonalen Steuerverwaltung alljährlich unaufgefordert mit den nötigen Angaben zu melden.
 
-###### § 19 b) Abrechnungsperiode
+###### § 19[^13] b) Abrechnungsperiode
 
 <sup>1</sup> Die Abrechnungsperiode gemäss § 92 Abs. 1 Buchstabe c StG beträgt:
 
-- a) drei Kalendermonate für Arbeitgeber mit weniger als zehn quellensteuerpflichtigen Personen;
+- a) drei Kalendermonate für Arbeitgeber mit weniger als zehn quellensteuerpflichtigen Personen, wobei die Steuerbeträge jeweils pro Kalendermonat zu berechnen und zu deklarieren sind;
 - b) sechs Kalendermonate für Hypothekarschuldner;
 - c) ein Kalenderjahr für juristische Personen bezüglich der Leistungen, die deren Organen ausgerichtet werden;
-- d) einen Kalendermonat in den übrigen Fällen.
+- d) einen Kalendermonat in den übrigen Fällen und für Schuldner der steuerbaren Leistungen, welche elektronisch über den hierzu zur Verfügung gestellten Kanal abrechnen.
 
 <sup>2</sup> Die kantonale Steuerverwaltung ist ermächtigt, abweichende Vereinbarungen zu treffen.
 
@@ -149,23 +159,25 @@ Die Schuldner der steuerbaren Leistungen sind verpflichtet, sämtliche zur richt
 
 <sup>3</sup> Im Übrigen sind die Schuldner der steuerbaren Leistungen nach den §§ 95 bis 97 StG zur ungekürzten Auszahlung oder Gutschrift ermächtigt, wenn ein Doppelbesteuerungsabkommen die steuerpflichtige Person von einer Besteuerung im Kanton befreit.
 
-###### § 20a[^8] d) Meldepflicht der Arbeitgeber
+###### § 20a[^14] d) Meldepflicht der Arbeitgeber
 
-Arbeitgeber haben die Beschäftigung von Personen, die nach §§ 87 oder 94 Abs. 1 Bst. a StG quellensteuerpflichtig sind, der kantonalen Steuerverwaltung innert acht Tagen ab Stellenantritt auf dem hierfür vorgesehenen Formular zu melden.
+<sup>1</sup> Arbeitgeber haben die Beschäftigung von Personen, die nach §§ 87 oder 94 Abs. 1 StG quellensteuerpflichtig sind, der kantonalen Steuerverwaltung innert acht Tagen ab Stellenantritt auf dem hierfür vorgesehenen Formular zu melden.
+
+<sup>2</sup> Arbeitgeber, welche elektronisch über den hierzu zur Verfügung gestellten Kanal abrechnen, können diese Meldung mittels monatlicher Abrechnung vornehmen.
 
 ###### § 21 5. Steuerbezug – a) Fälligkeit
 
 Die an der Quelle zu erhebende Steuer ist im Zeitpunkt der Auszahlung, Überweisung, Gutschrift oder Verrechnung der steuerbaren Leistung fällig.
 
-###### § 22[^9] b) Abrechnungs- und Zahlungsfristen
+###### § 22[^15] b) Abrechnungs- und Zahlungsfristen
 
 <sup>1</sup> Die Schuldner der steuerbaren Leistungen haben innert 30 Tagen nach Ablauf der Abrechnungsperiode im Sinne von § 19 der kantonalen Steuerverwaltung eine Abrechnung einzureichen.
 
-<sup>1a</sup> Nach Rechnungsstellung durch die Steuerverwaltung ist der Steuerbetrag innert 30 Tagen zu bezahlen.
+<sup>2</sup> Nach Rechnungsstellung durch die kantonale Steuerverwaltung ist der Steuerbetrag innert 30 Tagen zu bezahlen.
 
-<sup>2</sup> Die Steuerverwaltung ist ermächtigt, abweichende Vereinbarungen zu treffen.
+<sup>3</sup> Die kantonale Steuerverwaltung ist ermächtigt, abweichende Vereinbarungen zu treffen.
 
-###### § 23[^10] c) Zinsen
+###### § 23[^16] c) Zinsen
 
 <sup>1</sup> Auf Quellensteuern, deren Abrechnungen verspätet eingereicht werden, sowie auf in Rechnung gestellten Quellensteuern, die nicht fristgerecht überwiesen werden, wird ein Verzugszins berechnet.
 
@@ -189,7 +201,7 @@ Erlassgesuche im Sinne von § 194 StG können nur die steuerpflichtigen Personen
 
 Die Bestimmungen der Steuerbezugsverordnung vom 19. Dezember 2000 über Vollstreckungsverfahren und Steuersicherung gelten sinngemäss.
 
-###### § 27[^11] 8. Bezugsprovision
+###### § 27[^17] 8. Bezugsprovision
 
 <sup>1</sup> Die Schuldner der steuerbaren Leistungen erhalten für ihre Mitwirkung Bezugsprovisionen in der Höhe von 4 Prozent des Steuerbetrags. Die kantonale Steuerverwaltung regelt die Modalitäten.
 
@@ -211,24 +223,35 @@ Die Bestimmungen der Steuerbezugsverordnung vom 19. Dezember 2000 über Vollstre
 
 Der Besteuerung nach den Vorschriften dieser Verordnung sind alle nach dem 31. Dezember 2000 ausbezahlten, überwiesenen, gutgeschriebenen oder verrechneten Leistungen unterworfen. Zuvor angefallene Leistungen werden nach bisherigem Recht besteuert.
 
+###### § 29a[^18] 1a. Übergangsbestimmung zur Änderung vom 10. Dezember 2013
+
+Für die Anwendung der geänderten Bestimmungen gilt das Übergangsrecht von § 29 analog mit Stichtag 31. Dezember 2013.
+
 ###### § 30 2. In-Kraft-Treten und Aufhebung bisherigen Rechts
 
-Diese Verordnung tritt rückwirkend auf den 1. Januar 2001 in Kraft[^12] und ersetzt die Verordnung über die Quellensteuer vom 20. Dezember 1994.[^13]
+Diese Verordnung tritt rückwirkend auf den 1. Januar 2001 in Kraft[^19] und ersetzt die Verordnung über die Quellensteuer vom 20. Dezember 1994.[^20]
 
 ###### § 31 3. Veröffentlichung
 
 Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 20-56 mit Änderungen vom 4. Juni 2002 (GS 20-213), vom 19. Dezember 2006 (GS 21-108) und vom 15. Dezember 2009 (GS 22-85b).
+[^1]: GS 20-56 mit Änderungen vom 4. Juni 2002 (GS 20-213), vom 19. Dezember 2006 (GS 21-108), vom 15. Dezember 2009 (GS 22-85b) und vom 10. Dezember 2013 (GS 23-95).
 [^2]: SRSZ 172.200.
 [^3]: SR 642.11.
 [^4]: Fassung vom 15. Dezember 2009 (Abs. 2 neu).
 [^5]: SR 822.41.
-[^6]: Fassung vom 19. Dezember 2006.
-[^7]: Fassung vom 19. Dezember 2006.
-[^8]: Fassung vom 15. Dezember 2009.
-[^9]: Abs. 1 und 1a (neu) in der Fassung vom 19. Dezember 2006.
-[^10]: Abs. 1 in der Fassung vom 19. Dezember 2006.
-[^11]: Abs. 3 neu eingefügt am 15. Dezember 2009.
-[^12]: Abl 2001 348. Inkrafttreten der Änderungen vom 4. Juni 2002 am 1. Juni 2002 (Abl 2002 957), vom 19. Dezember 2006 am 1. Januar 2007 (Abl 2006 2297) und vom 15. Dezember 2009 am 1. Januar 2010 (Abl 2009 2933).
-[^13]: GS 18-523.
+[^6]: Abs. 1 und 2 in der Fassung vom und Abs. 3 aufgehoben am 10. Dezember 2013.
+[^7]: SRSZ 172.200.
+[^8]: SR 0.672.913.62.
+[^9]: Neu eingefügt am 10. Dezember 2013.
+[^10]: Überschrift in der Fassung vom 10. Dezember 2013.
+[^11]: Fassung vom 19. Dezember 2006.
+[^12]: Fassung vom 19. Dezember 2006.
+[^13]: Abs. 1 Bst. a und d in der Fassung vom 10. Dezember 2013.
+[^14]: Fassung vom 10 Dezember 2013.
+[^15]: Abs. 1 in der Fassung vom 19. Dezember 2006; Abs. 2 und 3 in der Fassung vom und Abs. 1a aufgehoben am 10. Dezember 2013.
+[^16]: Abs. 1 in der Fassung vom 19. Dezember 2006.
+[^17]: Abs. 3 neu eingefügt am 15. Dezember 2009.
+[^18]: Neu eingefügt am 10. Dezember 2013.
+[^19]: Abl 2001 348; Änderungen vom 4. Juni 2002 am 1. Juni 2002 (Abl 2002 957), vom 19. Dezember 2006 am 1. Januar 2007 (Abl 2006 2297), vom 15. Dezember 2009 am 1. Januar 2010 (Abl 2009 2933) und vom 10. Dezember 2013 am 1. Januar 2014 (Abl 2013 2979) in Kraft getreten.
+[^20]: GS 18-523.
