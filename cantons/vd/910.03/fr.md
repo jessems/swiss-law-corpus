@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "910.03"
 title: "LOI sur l'agriculture vaudoise"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/135798/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/135799/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24253"
 format: "pdf"
 ---
 
-Adopté le 07.09.2010, entrée en vigueur le 01.01.2011 - Etat au 01.01.2011 (en vigueur)
+Adopté le 07.09.2010, entrée en vigueur le 01.01.2011 - Etat au 01.01.2014 (en vigueur)
 
 LOI
 sur l'agriculture vaudoise
@@ -56,6 +56,7 @@ c.
 d.
 e.
 f.
+
 g.
 
 favoriser le maintien d'une agriculture productrice, la création d'une valeur ajoutée, l'innovation et la conquête
@@ -77,17 +78,25 @@ Champ d'application
 1
 La présente loi s'applique à tous les secteurs de l'agriculture qui comprend :
 a.
+b.
+c.
 
 la production de denrées se prêtant à la consommation et à la transformation et provenant de la culture de
 végétaux et de la garde d'animaux de rente ;
-b. le traitement, le stockage et la vente des produits dans l'exploitation de production ;
-c. l'exploitation de surfaces proches de leur état naturel.
+le traitement, le stockage et la vente des produits dans l'exploitation de production ;
+l'exploitation de surfaces proches de leur état naturel.
+
 2
+
 Elle s'applique de manière restreinte et dans une mesure similaire à la loi fédérale sur l'agriculture A, à l'horticulture
 productrice, à la pêche exercée à titre professionnel, à la pisciculture et à l'apiculture.
 3
 
 Les législations spéciales, relatives à la viticulture Bet aux améliorations foncières C, sont réservées.
+
+910.03
+
+L. agriculture
 
 Art. 4
 Statut du conjoint non exploitant
@@ -98,11 +107,6 @@ par son travail ou sa contribution financière.
 
 Le département Aencourage la mise en valeur des compétences du conjoint non exploitant par une offre appropriée en
 matière de formation et de vulgarisation.
-
-910.03
-
-L. agriculture
-
 Art. 5
 Terminologie
 1
@@ -178,6 +182,10 @@ de surfaces agricoles.
 
 Il évalue l'impact de ces projets sur l'exploitation agricole et la prise en compte des intérêts de l'agriculture.
 
+910.03
+
+Agriculture en général
+
 TITRE II
 
 FORMATION, RECHERCHE ET VULGARISATION
@@ -204,10 +212,6 @@ Ces établissements contribuent à la mise en oeuvre de la politique agricole.
 
 Ils peuvent délivrer des diplômes d'école pour des formations spécifiques.
 
-910.03
-
-Agriculture en général
-
 Art. 13
 Formation professionnelle initiale et supérieure
 1
@@ -221,10 +225,15 @@ l'agriculture, notamment celle de la paysanne professionnelle.
 
 L'aide financière peut couvrir jusqu'à l'entier des coûts de ces formations, y compris les frais des examens. Elle est
 calculée notamment en fonction :
-a. des exigences fédérales en la matière ;
-b. des accords intercantonaux de mise en œuvre.
+a.
+b.
 4
+
+des exigences fédérales en la matière ;
+des accords intercantonaux de mise en œuvre.
+
 Les formations initiale et supérieure peuvent être déléguées.
+
 Art. 14
 Hautes écoles spécialisées
 1
@@ -277,14 +286,26 @@ La législation fédérale définit les bénéficiaires, les domaines d'activit�
 3
 
 Sont prioritaires les activités :
+a.
+b.
 
-a. de formation continue visant le développement de l'esprit d'entreprise ;
-b. de conseil d'exploitation permettant à l'agriculture d'assurer sa fonction productive ;
-c. d'appui technique dans le domaine de la préservation des ressources et de l'environnement ;
-d. d'animation de projets collectifs et recherche de collaborations avec d'autres acteurs dans l'espace rural ;
-e. d'amélioration de la qualité, de l'hygiène et de la différenciation des produits indigènes.
+de formation continue visant le développement de l'esprit d'entreprise ;
+de conseil d'exploitation permettant à l'agriculture d'assurer sa fonction productive ;
+
+910.03
+c.
+d.
+e.
 4
+
+L. agriculture
+
+d'appui technique dans le domaine de la préservation des ressources et de l'environnement ;
+d'animation de projets collectifs et recherche de collaborations avec d'autres acteurs dans l'espace rural ;
+d'amélioration de la qualité, de l'hygiène et de la différenciation des produits indigènes.
+
 Tout ou partie des tâches de formation continue et de vulgarisation peuvent être déléguées.
+
 Art. 17
 Système de connaissance
 1
@@ -312,11 +333,6 @@ reliant notamment les producteurs et les transformateurs aux consommateurs.
 
 Il privilégie les stratégies visant à fédérer, responsabiliser et unir les producteurs, ainsi que la coopération pour le
 développement de nouveaux produits et de nouveaux marchés.
-
-910.03
-
-L. agriculture
-
 4
 
 Il encourage la promotion et la qualité des produits agricoles, leur différenciation sur le marché ainsi que la proximité et la
@@ -359,9 +375,14 @@ Image de l'agriculture vaudoise
 1
 Le département peut soutenir par une aide financière les initiatives collectives de promotion coordonnées de l'image de
 l'agriculture vaudoise, notamment :
-a. l'organisation de manifestions de promotion ;
-b. les actions de promotion ciblée valorisant la production vaudoise.
+a.
+b.
+
+l'organisation de manifestions de promotion ;
+les actions de promotion ciblée valorisant la production vaudoise.
+
 2
+
 L'aide financière peut couvrir l'entier de ces mesures lorsqu'elles sont d'envergure exceptionnelle ou qu'elles sont
 ordonnées par l'Etat.
 Art. 23
@@ -373,12 +394,14 @@ services ou ayant bénéficié de subventions, ainsi que dans les établissement
 
 La législation en matière de marchés publics Aest réservée.
 
+910.03
+
+Agriculture en général
+
 Chapitre III
-
-Promotion et valorisation des produits
-
 SECTION I
 
+Promotion et valorisation des produits
 PRODUITS AGRICOLES
 
 Art. 24
@@ -388,13 +411,19 @@ Le département peut soutenir par une aide financière les initiatives collectiv
 d'interprofessions ayant pour objet :
 a.
 
+b.
+c.
+d.
+
 des campagnes de promotion des ventes de produits identifiés par un signe de qualité public, par la marque
 prévue à l'article 26 ou par une marque détenue à titre prépondérant par des producteurs, des organisations
 agricoles ou des organismes régionaux ;
-b. la reconnaissance par un signe distinctif de qualité ou de provenance ;
-c. la promotion de l'élevage au travers de structures régionales ;
-d. des actions visant à favoriser le rapprochement de l'agriculture avec les consommateurs.
+la reconnaissance par un signe distinctif de qualité ou de provenance ;
+la promotion de l'élevage au travers de structures régionales ;
+des actions visant à favoriser le rapprochement de l'agriculture avec les consommateurs.
+
 2
+
 L'aide financière couvre 30% des coûts et des prestations en nature. Aucune réduction n'est opérée en vertu de l'affectation
 des moyens découlant des articles 37 et 38.
 3
@@ -407,11 +436,6 @@ de l'économie.
 Le département peut soutenir la coopération intercantonale ou transfrontalière ayant pour but le développement, la
 promotion et la certification des produits agricoles par une aide financière calculée notamment en fonction des accords
 intercantonaux.
-
-910.03
-
-Agriculture en général
-
 Art. 25
 Désignation "Produit fermier"
 1
@@ -474,7 +498,11 @@ Projets de développement régional agricole
 Le département peut soutenir par une aide financière et offrir des prestations de services lors de l'étude et de la phase de
 démarrage de projets de développement régional agricole au sens des articles 93, alinéa 1, lettre c) et 107, alinéa 1, lettre d)
 LAgr A.
+
+910.03
 2
+
+L. agriculture
 
 L'aide financière est fixée notamment en fonction de l'intervention de la Confédération et des critères du droit fédéral.
 
@@ -522,10 +550,7 @@ Le département mesure et valorise l'impact de l'agriculture dans l'économie ca
 Il peut soutenir par une aide financière les organisations qui offrent des prestations d'observation des marchés agricoles
 aux niveaux cantonal, régional ou national.
 
-910.03
 Chapitre IV
-
-L. agriculture
 
 Promotion de l'agriculture de montagne
 
@@ -550,11 +575,9 @@ Le département coordonne l'application de la politique agricole avec les autres
 d'estivage en concertation avec l'ensemble des milieux intéressés.
 
 Chapitre V
-
-Solidarité professionnelle
-
 SECTION I
 
+Solidarité professionnelle
 TAXES PROFESSIONNELLES
 
 Art. 35
@@ -572,13 +595,17 @@ hautes-tiges.
 Le producteur est soumis à la taxe à partir d'une surface cultivée minimale, par branche de production. Il doit annoncer la
 totalité des surfaces concernées qu'il exploite.
 4
+5
 
 Le service est compétent pour percevoir les taxes auprès des assujettis.
 
-5
-
 Les décisions d'assujettissement peuvent être contestées par voie de réclamation au sens de la loi vaudoise sur la
 procédure administrative A.
+
+910.03
+
+Agriculture en général
+
 Art. 36
 Montant et modalités
 1
@@ -605,13 +632,18 @@ assujettis, sous déduction des frais administratifs engendrés pour l'Etat.
 
 La subvention est destinée à financer les tâches d'intérêt public suivantes :
 a.
+b.
+c.
+d.
 
 l'information des producteurs sur les conditions du marché des fruits ou des légumes, y compris les enquêtes et
 les contrôles nécessaires ;
-b. la promotion commerciale, écologique et pédagogique des fruits et légumes de provenance vaudoise ;
-c. la tenue, sur la base d'enquêtes périodiques, du rôle des producteurs assujettis ;
-d. la formation continue, le perfectionnement professionnel et le conseil technique.
+la promotion commerciale, écologique et pédagogique des fruits et légumes de provenance vaudoise ;
+la tenue, sur la base d'enquêtes périodiques, du rôle des producteurs assujettis ;
+la formation continue, le perfectionnement professionnel et le conseil technique.
+
 4
+
 La subvention couvre l'entier des coûts liés à l'exécution de ces tâches, sous réserve de l'obtention d'autres subventions,
 fédérales ou cantonales.
 
@@ -626,10 +658,6 @@ Une contribution financière perçue auprès de ses membres par une organisation
 production ou de l'agriculture vaudoise peut être étendue par le Conseil d'Etat à tous les professionnels de la branche
 concernée pour autant qu'elle ne puisse pas bénéficier de mesures analogues en vertu du droit fédéral ou cantonal (art. 35,
 36 et 37 de la présente loi).
-
-910.03
-
-Agriculture en général
 2
 
 Est réputée représentative toute organisation regroupant plus de 60% des exploitations agricoles vaudoises concernées par
@@ -644,12 +672,15 @@ deux tiers de leurs membres.
 Le Conseil d'Etat déclare la force obligatoire pour les contributions qui sont affectées exclusivement à :
 a.
 b.
+c.
 
 la promotion de la qualité et des ventes des produits agricoles ;
 l'adaptation de la production et de l'offre aux exigences du marché par l'amélioration et la diffusion de la
 connaissance de la production et des marchés ;
-c. la mutualisation des risques naturels ou climatiques.
+la mutualisation des risques naturels ou climatiques.
+
 5
+
 L'organisation est tenue de percevoir et de gérer les contributions professionnelles conformément aux conditions de
 l'alinéa 4. Ces contributions ne doivent pas servir à financer l'administration de l'organisation et l'ensemble des
 contributeurs doit avoir accès ou bénéficier de manière équitable des prestations auxquelles les contributions sont affectées.
@@ -674,6 +705,11 @@ montant ne peut dépasser 10'000 francs par assujetti et par contribution.
 
 Sont exclus du cercle des assujettis les producteurs cultivant une surface inférieure à 0,2 hectare ou détenant moins
 de 5 unités de gros bétail dans le secteur de production concerné par la contribution.
+
+910.03
+
+L. agriculture
+
 5
 
 En cas d'utilisation non conforme ou impossible des contributions perçues, ainsi qu'en cas de violation des règles de
@@ -710,13 +746,17 @@ Institutions de crédits agricoles
 1
 Les institutions de crédits agricoles sont :
 a.
+b.
+c.
 
 le "Fonds d'investissements agricoles" (ci-après : le FIA), chargé de l'application des dispositions de la loi
 fédérale sur l'agriculture en matière d'aide aux exploitations paysannes et de crédits d'investissements ;
-b. le "Fonds d'investissement rural" (ci-après : le FIR), chargé du soutien cantonal à l'investissement rural ;
-c. l'"Office vaudois de cautionnement agricole" (ci-après : l'OVCA), qui assure le cautionnement de prêts
+le "Fonds d'investissement rural" (ci-après : le FIR), chargé du soutien cantonal à l'investissement rural ;
+l'"Office vaudois de cautionnement agricole" (ci-après : l'OVCA), qui assure le cautionnement de prêts
 bancaires destinés à la trésorerie des exploitations agricoles.
+
 2
+
 Les FIA et FIR sont des établissements de droit public dotés de la personnalité juridique, indépendants de l'administration
 cantonale, à l'exception de sa gestion et de sa surveillance financières. L'OVCA est une société coopérative de droit privé
 créée avec le soutien de l'Etat et déclarée d'intérêt public.
@@ -740,10 +780,7 @@ Le FIA est constitué de fonds fédéraux et de fonds cantonaux.
 
 Le FIR est constitué de fonds cantonaux dont la dotation de base est de 120 millions de francs.
 
-910.03
 3
-
-L. agriculture
 
 Les remboursements des prêts sont affectés à l'octroi de nouveaux prêts.
 
@@ -756,13 +793,19 @@ Le Conseil d'Etat nomme pour la durée d'une législature les membres du Conseil
 Le Conseil d'administration, en tant qu'organe commun, gère et administre ces établissements.
 
 Art. 44
-Frais d'administration et de gestion
+Frais d'administration et de gestion1
 1
 L'Etat couvre l'entier des frais d'administration et de gestion du FIA par une subvention.
 2
 
 Les frais d'administration et de gestion du FIR sont couverts, dans l'ordre, par les intérêts produits par les liquidités
-disponibles du fonds et par une contribution annuelle pouvant être perçue auprès des bénéficiaires de prêts.
+disponibles du fonds, par une contribution annuelle pouvant être perçue auprès des bénéficiaires de prêts et, cas échéant,
+par la subvention prévue à l'alinéa suivant.
+2bis
+
+Une subvention forfaitaire peut être accordée au FIR pour couvrir une partie de ses frais d'administration et de gestion.
+Le département est compétent pour l'octroi et le suivi de la subvention. Les dispositions du titre VIII de la présente loi
+s'appliquent pour le surplus.
 3
 
 En cas de délégation, les frais d'administration et de gestion du FIR sont versés sous la forme d'une aide financière à
@@ -771,6 +814,11 @@ l'organisation chargée de la gérance.
 
 Les autorités, organes, offices et établissements de l'Etat et des communes prêtent gratuitement leur concours à
 l'application du présent Titre.
+
+910.03
+
+Agriculture en général
+
 5
 
 Les actes, tels que contrats de prêts, reconnaissances de dettes, réquisitions au Registre foncier, titres hypothécaires,
@@ -831,14 +879,18 @@ a.
 b.
 c.
 
+d.
+
 la reprise et l'acquisition d'entreprises agricoles ou d'immeubles complémentaires ;
 les investissements des entreprises ou des groupements d'entreprises agricoles ;
 les investissements des groupements d'entreprises, ou de personnes morales à prépondérance agricole
 regroupées en filières, pour le stockage, la transformation et la commercialisation collective des produits
 agricoles ;
-d. l'aménagement d'infrastructures d'intérêt régional dans l'espace rural, dans le cadre de projets de développement
+l'aménagement d'infrastructures d'intérêt régional dans l'espace rural, dans le cadre de projets de développement
 régional agricole au sens de l'article 107, alinéa 1, lettre d) LAgr A.
+
 2
+
 Des prêts extraordinaires, ne dépassant pas 70% du coût total de l'investissement prévu, peuvent également être octroyés
 en vue de favoriser :
 a.
@@ -848,9 +900,6 @@ la reprise d'exploitation par de jeunes agriculteurs hors du cadre familial ou d
 les investissements des entreprises agricoles pour lesquels la présente loi prévoit d'allouer des prêts du FIR en
 vertu du Titre V.
 
-910.03
-
-Agriculture en général
 3
 
 Le FIR peut accorder des crédits-relais jusqu'à 100% du coût d'un investissement prévu aux alinéas précédents, dans
@@ -864,14 +913,24 @@ Bénéficiaires
 1
 Peuvent être mis au bénéfice de prêts du FIR, à condition que leur centre d'exploitation soit situé dans le canton :
 a.
+b.
 
 les personnes physiques qui disposent économiquement d'une entreprise agricole, d'une entreprise d'horticulture
 productrice ou d'une exploitation d'estivage ;
-b. les personnes morales majoritairement en mains d'exploitants qui disposent de telles entreprises ou d'une
+les personnes morales majoritairement en mains d'exploitants qui disposent de telles entreprises ou d'une
 exploitation d'estivage ;
-c. les communes qui sont propriétaires d'entreprises agricoles affermées ou d'installations d'intérêt régional dans
+
+910.03
+
+L. agriculture
+
+c.
+
+les communes qui sont propriétaires d'entreprises agricoles affermées ou d'installations d'intérêt régional dans
 l'espace rural au sens de l'article 48, alinéa 1, lettre d).
+
 2
+
 Les vignerons tâcherons, ainsi que les pêcheurs, pisciculteurs et apiculteurs professionnels, peuvent bénéficier uniquement
 des prêts individuels liés à la reprise et au développement de l'exploitation.
 Art. 50
@@ -895,11 +954,18 @@ Art. 51
 Restitution
 1
 Tout ou partie d'un prêt sera restituée en cas :
-a. de changement d'utilisation d'un immeuble grevé de droits de gage en faveur du FIR ;
-b. d'aliénation à un tiers d'un immeuble grevé de droits de gage en faveur du FIR ;
-c. de diminution de la valeur réelle des gages ;
-d. de non respect des conditions et des charges.
+a.
+b.
+c.
+d.
+
+de changement d'utilisation d'un immeuble grevé de droits de gage en faveur du FIR ;
+d'aliénation à un tiers d'un immeuble grevé de droits de gage en faveur du FIR ;
+de diminution de la valeur réelle des gages ;
+de non respect des conditions et des charges.
+
 2
+
 Le remploi dans des investissements agricoles améliorant la structure de l'entreprise ou dans la constitution d'un capital de
 prévoyance permet de lever cette obligation.
 Art. 52
@@ -950,22 +1016,21 @@ Chapitre IV
 Office vaudois de cautionnement agricole
 
 Art. 55
-Cautionnement agricole
+Cautionnement agricole1
 1
 Le Grand Conseil octroie la garantie financière de l'Etat à l'OVCA.
-
-910.03
-
-L. agriculture
-
 2
 
-Le Conseil d'Etat peut soutenir l'OVCA par une aide financière annuelle non limitée dans le temps, au titre de sa
+Le département peut soutenir l'OVCA par une aide financière annuelle non limitée dans le temps, au titre de sa
 participation aux frais de gestion et de prévention des risques financiers.
 3
 
 Cette aide financière est octroyée sous la forme d'un forfait ne devant pas dépasser 50% des coûts annuels de
 fonctionnement de l'OVCA.
+
+910.03
+
+Agriculture en général
 
 TITRE V
 
@@ -1004,11 +1069,16 @@ Il peut soutenir par une aide financière les organisations professionnelles agr
 3
 
 L'aide financière est calculée notamment en fonction :
+a.
+b.
+c.
 
-a. des objectifs cantonaux et fédéraux en matière d'environnement ;
-b. de l'impact potentiel sur l'environnement ;
-c. de l'intérêt pour le secteur agricole et de son implication.
+des objectifs cantonaux et fédéraux en matière d'environnement ;
+de l'impact potentiel sur l'environnement ;
+de l'intérêt pour le secteur agricole et de son implication.
+
 4
+
 Le département peut réaliser, ou faire exécuter sur mandat, des études générales de concepts de réduction des charges sur
 l'environnement provenant de la culture du sol et de la détention des animaux.
 Art. 58
@@ -1019,12 +1089,18 @@ de projets collectifs agro-environnementaux qui peuvent en principe bénéficier
 2
 
 L'aide financière ne peut pas dépasser le 75% des coûts. Elle est calculée notamment en fonction :
+a.
+b.
+c.
+d.
 
-a. de l'intérêt du projet par rapport aux objectifs de l'article 56, alinéa 1 ;
-b. des critères mentionnés à l'article 57, alinéa 3 ;
-c. de la participation de la Confédération ;
-d. d'autres aides financières prévues par les législations en matière de protection de l'environnement.
+de l'intérêt du projet par rapport aux objectifs de l'article 56, alinéa 1 ;
+des critères mentionnés à l'article 57, alinéa 3 ;
+de la participation de la Confédération ;
+d'autres aides financières prévues par les législations en matière de protection de l'environnement.
+
 3
+
 Pour la réalisation des mesures prévues dans le cadre de ces projets, une aide financière peut être accordée aux
 organisations qui les portent à titre subsidiaire si aucun autre financement n'est possible, notamment sur la base de la
 législation cantonale. Les critères de l'alinéa 2 sont applicables à son calcul.
@@ -1051,10 +1127,9 @@ calculées notamment en fonction de la surface, du type de culture et du pourcen
 rendement moyen de la culture en mode de production biologique.
 
 910.03
-
-Agriculture en général
-
 Chapitre II
+
+L. agriculture
 
 Autonomie et potentiel énergétique agricole
 
@@ -1140,16 +1215,17 @@ L'Etat veille à l'établissement de conditions optimales pour la sélection zoo
 
 Le Conseil d'Etat définit les stations de fécondation et les périmètres protégés où le séjour et la transhumance des colonies
 d'abeilles sont interdits.
+
+910.03
+
+Agriculture en général
+
 Art. 69
 Lutte contre l'abandon des terres
 1
 Afin de maintenir en terres cultivées des parcelles dont la situation topographique est particulièrement difficile, le
 département peut octroyer des aides individuelles, calculées à la surface, aux exploitants qui en assument la culture et
 l'entretien.
-
-910.03
-
-L. agriculture
 
 TITRE VI
 
@@ -1171,14 +1247,22 @@ végétaux Asur l'ensemble du territoire vaudois.
 2
 
 Il doit notamment :
+a.
+b.
+c.
+d.
+e.
 
-a. surveiller la situation phytosanitaire du territoire et en informer les autorités fédérales ;
-b. collaborer à l'exécution des mesures préventives ;
-c. ordonner les mesures de lutte et, le cas échéant, procéder à l'exécution forcée de ces mesures ;
-d. assurer l'information auprès des producteurs et des autres milieux intéressés ;
-e. coordonner ses activités avec les autres cantons et la Confédération.
 3
+
+surveiller la situation phytosanitaire du territoire et en informer les autorités fédérales ;
+collaborer à l'exécution des mesures préventives ;
+ordonner les mesures de lutte et, le cas échéant, procéder à l'exécution forcée de ces mesures ;
+assurer l'information auprès des producteurs et des autres milieux intéressés ;
+coordonner ses activités avec les autres cantons et la Confédération.
+
 Le Conseil d'Etat peut déclarer obligatoire la lutte contre des organismes ne figurant pas dans la législation fédérale.
+
 4
 
 Le Conseil d'Etat détermine les compétences respectives du département, des services et des communes, les modalités de
@@ -1232,6 +1316,11 @@ Prévention des risques dans l'agriculture
 Le département peut soutenir, par une aide financière à hauteur de 35%, les actions ou les programmes des organisations
 professionnelles en matière de prévention des risques liés à l'activité agricole, notamment en matière d'accident, de maladie
 ou de responsabilité civile.
+
+910.03
+
+L. agriculture
+
 Art. 76
 Démarches d'assainissement financier
 1
@@ -1246,10 +1335,6 @@ Bourses de formation
 1
 Une bourse d'encouragement aux formations professionnelles supérieures peut être octroyée aux personnes justifiant d'une
 situation économique difficile les empêchant d'entreprendre une telle formation.
-
-910.03
-
-Agriculture en général
 2
 
 La bourse est versée sous la forme d'une aide individuelle forfaitaire, déterminée en fonction des coûts facturés pour la
@@ -1271,11 +1356,14 @@ Types de subventions
 1
 Le département peut accorder des subventions, au sens de la loi sur les subventions A, à des tiers :
 a.
+b.
 
 sous forme d'indemnités, en compensation de l'accomplissement de tâches dont la présente loi prévoit la
 délégation ;
-b. sous forme d'aides financières, lorsque la présente loi le prévoit expressément.
+sous forme d'aides financières, lorsque la présente loi le prévoit expressément.
+
 2
+
 Les subventions sont fixées annuellement ou par projet, selon la nature des activités. Elles ne peuvent être octroyées pour
 une durée excédant 5 ans qu'aux conditions de l'article 15 de la loi sur les subventions ou si une durée plus longue résulte,
 directement ou indirectement, du droit fédéral.
@@ -1319,9 +1407,14 @@ Art. 81
 Base de calcul
 1
 Les subventions sont fixées par la prise en compte, sur base annuelle ou par projet :
-a. des coûts, au sens de l'article 82, d'une part ;
-b. des ressources, au sens de l'article 83, d'autre part.
+a.
+b.
+
+des coûts, au sens de l'article 82, d'une part ;
+des ressources, au sens de l'article 83, d'autre part.
+
 2
+
 Les coûts dont le subventionnement est prévu par la présente loi équivalent aux coûts reconnus par le département selon
 l'article 82. La subvention ne peut toutefois excéder le montant des coûts nets, résultant de la déduction préalable des
 ressources (art. 83).
@@ -1330,9 +1423,14 @@ Coûts
 1
 Les coûts pouvant être pris en considération sont ceux correspondant à l'accomplissement économe et efficace de
 l'activité, à savoir :
+
+Agriculture en général
+
 a.
 b.
 c.
+
+910.03
 
 les frais reconnus d'étude ou de réalisation, notamment en infrastructures, matériel et personnel ;
 le gain manqué du fait de la diminution de rendement agricole causée par l'activité subventionnée ;
@@ -1343,17 +1441,18 @@ Art. 83
 Ressources
 1
 Les ressources à prendre en compte sont :
-a. les revenus et la fortune du bénéficiaire, dans la mesure d'une participation raisonnable ;
-b. la participation exigible de tiers qui profitent de l'activité subventionnée ;
-c. les produits générés par l'activité, y compris les tierces subventions.
+a.
+b.
+c.
+
+les revenus et la fortune du bénéficiaire, dans la mesure d'une participation raisonnable ;
+la participation exigible de tiers qui profitent de l'activité subventionnée ;
+les produits générés par l'activité, y compris les tierces subventions.
+
 2
+
 La réaffectation du produit de taxes professionnelles ou de contributions déclarées obligatoires en vertu des articles 35 et
 suivants, peut être considérée au titre de participation du bénéficiaire.
-
-910.03
-
-L. agriculture
-
 Art. 84
 Modalités de calcul
 1
@@ -1424,13 +1523,19 @@ Collaborations au plan fédéral, intercantonal ou transfrontalier
 1
 Dans les limites des dispositions qui précèdent, le chef du département peut octroyer des subventions d'un montant annuel
 n'excédant pas 50'000 francs à des organismes de droit public et à des personnes morales de droit privé, qui :
+
+910.03
+
+L. agriculture
+
 a.
-b.
 
 concrétisent une collaboration intercantonale ou transfrontalière à l'élaboration, la coordination, la recherche et
 l'amélioration des politiques publiques dans les domaines visés par la présente loi ;
 interviennent ou ont été fondés pour permettre l'application de la législation fédérale, d'un accord intercantonal
 ou d'un accord de coopération transfrontalière.
+
+b.
 
 Art. 91
 Suivi et contrôle de gestion
@@ -1452,9 +1557,6 @@ de recueil d'informations auprès des bénéficiaires indirects, des intéressé
 de contrôle ponctuel par sondage ;
 d'analyses comparatives.
 
-910.03
-
-Agriculture en général
 3
 
 L'article 19 de la loi sur les subventions Aest applicable aux bénéficiaires directs et indirects de la subvention. Cas échéant,
@@ -1516,6 +1618,10 @@ conformément à la loi sur les contraventions A.
 
 Demeurent réservées les sanctions prévues par les législations spécifiques.
 
+910.03
+
+Agriculture en général
+
 Chapitre II
 
 Contrôles et inspections dans les exploitations
@@ -1555,11 +1661,6 @@ Gestion des données agricoles
 1
 Le département gère un système d'information lui permettant d'assurer de manière efficace les tâches qui lui incombent en
 vertu des dispositions fédérales et cantonales sur l'agriculture.
-
-910.03
-
-L. agriculture
-
 2
 
 Toutes les données agricoles publiques relevées auprès des exploitations sont recensées par ce système, sous réserve
@@ -1578,7 +1679,6 @@ fixé, sous la forme prescrite et gratuitement.
 TITRE X
 
 DISPOSITIONS TRANSITOIRES ET FINALES
-
 Art. 102
 Abrogations
 1
@@ -1616,6 +1716,11 @@ d'investissements agricoles" (FIA/AEP) à l'entrée en vigueur de la présente l
 Les fonds cantonaux du FIA se composent d'un montant minimal de 10'812'528 francs pour l'aide aux exploitations
 paysannes, auquel s'ajoutent les montants constitués au titre de réserves ou de provisions pour couverture des pertes sur
 débiteurs à la date d'entrée en vigueur de la présente loi.
+
+910.03
+
+L. agriculture
+
 3
 
 La "Fondation d'investissement rural" est renommée "Fonds d'investissement rural" (FIR), en application de l'article 41,
@@ -1642,14 +1747,17 @@ Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publier
 lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 Entrée en vigueur : 01.01.2011
 
-910.03
+en vigueur
+Etat au 01.01.2014
 
 Tableau des modifications ( LVLAgr )
 
-en vigueur
-Etat au 01.01.2011
+910.03
 
 Loi sur l'agriculture vaudoise (LVLAgr)
+
+910.03-01
+
 du 07.09.2010
 
 (RA/FAO 21/24.09.2010)
@@ -1658,6 +1766,44 @@ ev le 01.01.2011
 
 (RA/FAO 24/28/31.12.2010)
 
+modif. en
+
+(RA/FAO 20.12.2013)
+
+ev le 01.01.2014
+
+(RA/FAO 11.03.2014)
+
+bloc le 10.12.2013
+Actes liés
+Art.
+44
+
+Alinéa(s)
+2
+
+44
+55
+
+En vigueur le
+
+Etat
+Modification
+
+historique
+
+2bis
+
+Introduction
+
+historique
+
+2
+
+Modification
+
+historique
+
 Tableau des commentaires (LVLAgr)
 
 910.03
@@ -1665,6 +1811,7 @@ lien vers acte en vigueur
 
 Loi sur l'agriculture vaudoise (LVLAgr)
 du 07.09.2010
+
 Préambule
 Comm. A : Constitution du Canton de Vaud du 14.04.2003 (RSV 101.01)
 Comm. B : Loi fédérale du 29.04.1998 sur l’agriculture (RS 910.1)
@@ -1725,9 +1872,9 @@ Art. 29
 
 lien vers article
 
-Comm. A : Loi fédérale du 29.04.1998 sur l’agriculture (RS 910.1)
-
 en vigueur
+
+Comm. A : Loi fédérale du 29.04.1998 sur l’agriculture (RS 910.1)
 
 Art. 35
 
