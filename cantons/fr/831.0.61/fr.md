@@ -3,149 +3,121 @@ jurisdiction: "FR"
 number: "831.0.61"
 title: "Verordnung über den kantonalen Fonds für die Prävention und Bekämpfung der Spielsucht"
 lang: "fr"
-version: "2010-05-01"
-source: "https://www.lexfind.ch/tolv/30518/fr"
+version: "2014-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/831.0.61/versions/5557/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6336"
-format: "pdf"
+format: "lexwork"
 ---
 
 831.0.61
-Ordonnance
-du 17 mars 2009
 
-concernant la création d’un Fonds cantonal de prévention
-et de lutte contre le jeu excessif
+Ordonnance concernant la création d'un Fonds cantonal de prévention et de lutte contre le jeu excessif
 
-Le Conseil d’Etat du canton de Fribourg
-Vu l’article 18 de la Convention intercantonale du 7 janvier 2005 sur la
-surveillance, l’autorisation et la répartition du bénéfice de loteries et paris
-exploités sur le plan intercantonal ou sur l’ensemble de la Suisse ;
+du 17.03.2009 (version entrée en vigueur le 01.01.2014)
+
+Le Conseil d'Etat du canton de Fribourg
+
+Vu l'article 18 de la Convention intercantonale du 7 janvier 2005 sur la surveillance, l'autorisation et la répartition du bénéfice de loteries et paris exploités sur le plan intercantonal ou sur l'ensemble de la Suisse;
+
 Sur la proposition de la Direction de la santé et des affaires sociales,
 
-Arrête :
-Art. 1
-Constitution
-Un Fonds cantonal de prévention et de lutte contre le jeu excessif (ciaprès : le Fonds) est constitué.
-Art. 2
+Arrête:
 
-But
+###### Art. 1 Constitution
 
-Le Fonds a pour but de soutenir des mesures de prévention et de lutte
-contre la dépendance au jeu.
-Art. 3
+<sup>1</sup> Un Fonds cantonal de prévention et de lutte contre le jeu excessif (ci-après: le Fonds) est constitué.
 
-Ressources
+###### Art. 2 But
 
-Le Fonds est alimenté par :
-a) le produit des taxes sur les loteries et paris dues en vertu de l’article 18
-de la Convention intercantonale du 7 janvier 2005 sur la surveillance,
-l’autorisation et la répartition du bénéfice de loteries et paris exploités
-sur le plan intercantonal ou sur l’ensemble de la Suisse ;
-b) les legs et dons consentis en sa faveur ;
-c) le produit de la fortune du Fonds ;
-d) toutes les autres ressources qui peuvent lui être affectées.
-Art. 4
+<sup>1</sup> Le Fonds a pour but de soutenir des mesures de prévention et de lutte contre la dépendance au jeu et le surendettement.
 
-Commission
+###### Art. 3 Ressources
 
-1
+<sup>1</sup> Le Fonds est alimenté par:
 
-Il est institué une Commission d’utilisation du Fonds (ci-après : la
-Commission) qui instruit et préavise les demandes de subventions et qui
+- a) le produit des taxes sur les loteries et paris dues en vertu de l'article 18 de la Convention intercantonale du 7 janvier 2005 sur la surveillance, l'autorisation et la répartition du bénéfice de loteries et paris exploités sur le plan intercantonal ou sur l'ensemble de la Suisse;
+- b) les legs et dons consentis en sa faveur;
+- c) le produit de la fortune du Fonds;
+- d) toutes les autres ressources qui peuvent lui être affectées.
 
-1
+###### Art. 4 Commission
 
-Fonds de prévention et de lutte contre le jeu excessif – O
+<sup>1</sup> Il est institué une Commission d'utilisation du Fonds (ci-après: la Commission) qui instruit et préavise les demandes de subventions et qui peut également élaborer et proposer des projets. Elle veille à une utilisation adéquate des moyens.
 
-831.0.61
+<sup>2</sup> La Commission se compose de sept à onze membres nommés par le Conseil d'Etat.
 
-peut également élaborer et proposer des projets. Elle veille à une utilisation
-adéquate des moyens.
-2 La Commission est composée de cinq à sept membres nommés par le
-Conseil d’Etat.
-3 La Commission est rattachée administrativement à la Direction de la santé
-et des affaires sociales (ci-après : la Direction).
-4 Le secrétariat est assumé par le Service de l’action sociale.
-Art. 5
+<sup>3</sup> La Commission est rattachée administrativement à la Direction de la santé et des affaires sociales (ci-après: la Direction).
 
-Utilisation du Fonds
+<sup>4</sup> Le secrétariat est assumé par le Service de l'action sociale.
 
-1 Sur le préavis de la Commission, la Direction décide de l’utilisation du
+###### Art. 5 Utilisation du Fonds
 
-Fonds, et notamment de l’octroi et du montant de subventions à des projets
-de prévention et de lutte contre le jeu excessif, et de la participation à des
-collaborations intercantonales.
-2 Elle soumet au Conseil d’Etat, pour approbation, les décisions d’octroi de
-subvention d’un montant supérieur à 50 000 francs.
-Art. 6
+<sup>1</sup> Sur le préavis de la Commission, la Direction décide de l'utilisation du Fonds, et notamment de l'octroi et du montant de subventions à des projets de prévention et de lutte contre le jeu excessif ainsi que le surendettement, et de la participation à des collaborations intercantonales.
 
-Gestion du Fonds et surveillance
+<sup>2</sup> Elle soumet au Conseil d'Etat, pour approbation, les décisions d'octroi de subvention d'un montant supérieur à 50'000 francs.
 
-1 Le Fonds est géré par le Service de l’action sociale. Il est intégré au bilan
+###### Art. 6 Gestion du Fonds et surveillance
 
-de l’Etat.
-2 L’utilisation du Fonds est soumise à la surveillance de la Direction.
-3 L’Inspection des finances contrôle les comptes du Fonds.
-Art. 7
+<sup>1</sup> Le Fonds est géré par le Service de l'action sociale. Il est intégré au bilan de l'Etat.
 
-Bénéficiaires
+<sup>2</sup> L'utilisation du Fonds est soumise à la surveillance de la Direction.
 
-1 En principe, seules les institutions actives dans le canton de Fribourg dans
+<sup>3</sup> L'Inspection des finances contrôle les comptes du Fonds.
 
-la prévention et la lutte contre le jeu excessif et ayant leur siège social dans
-le canton de Fribourg depuis au moins trois ans peuvent bénéficier d’une
-aide financière.
-2 Les contributions convenues entre la Conférence romande de la loterie et
-des jeux (CRLJ) et la Conférence latine des affaires sanitaires et sociales
-(CLASS) sont réservées.
-Art. 8
+###### Art. 7 Bénéficiaires
 
-Demande de subvention
+<sup>1</sup> En principe, seules les institutions actives dans le canton de Fribourg dans la prévention et la lutte contre le jeu excessif ou le surendettement et ayant leur siège social dans le canton de Fribourg depuis au moins trois ans peuvent bénéficier d'une aide financière.
 
-1 La demande de subvention est adressée par écrit à la Commission, avec
+<sup>2</sup> Les contributions convenues entre la Conférence romande de la loterie et des jeux (CRLJ) et la Conférence latine des affaires sanitaires et sociales (CLASS) sont réservées.
 
-un dossier à l’appui.
-2 La Commission instruit le dossier et requiert toutes les informations
-complémentaires ou les pièces justificatives nécessaires auprès de
-l’institution qui a formé la demande.
-Art. 9
-Contenu de la demande de subvention
-La demande doit mentionner notamment :
-2
+###### Art. 8 Demande de subvention
 
-Fonds de prévention et de lutte contre le jeu excessif – O
+<sup>1</sup> La demande de subvention est adressée par écrit à la Commission, avec un dossier à l'appui.
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
+<sup>2</sup> La Commission instruit le dossier et requiert toutes les informations complémentaires ou les pièces justificatives nécessaires auprès de l'institution qui a formé la demande.
 
-831.0.61
+###### Art. 9 Contenu de la demande de subvention
 
-la mission de l’institution et ses compétences spécifiques ;
-la genèse du projet concerné par la demande de subvention ;
-les buts et objectifs du projet ;
-la typologie du public cible ;
-les résultats obtenus si le projet est déjà en cours ou les expériences
-faites avec des projets similaires ;
-le budget de l’année en cours, les comptes et le bilan du dernier
-exercice de l’institution qui présente la demande ;
-les subventions étatiques ou privées perçues par l’institution ;
-le montant de la subvention sollicitée ;
-la durée planifiée et, le cas échéant, les mesures prises pour une
-pérennisation du projet.
+<sup>1</sup> La demande doit mentionner notamment:
 
-Art. 10
-Décision de la Direction
-La décision de la Direction est communiquée par écrit à l’institution qui a
-présenté la demande.
-Art. 11
-Entrée en vigueur
-Cette ordonnance entre en vigueur le 1er avril 2009.
+- a) la mission de l'institution et ses compétences spécifiques;
+- b) la genèse du projet concerné par la demande de subvention;
+- c) les buts et objectifs du projet;
+- d) la typologie du public cible;
+- e) les résultats obtenus si le projet est déjà en cours ou les expériences faites avec des projets similaires;
+- f) le budget de l'année en cours, les comptes et le bilan du dernier exercice de l'institution qui présente la demande;
+- g) les subventions étatiques ou privées perçues par l'institution;
+- h) le montant de la subvention sollicitée;
+- i) la durée planifiée et, le cas échéant, les mesures prises pour une pérennisation du projet.
 
-3
+###### Art. 10 Décision de la Direction
+
+<sup>1</sup> La décision de la Direction est communiquée par écrit à l'institution qui a présenté la demande.
+
+###### Art. 11 Entrée en vigueur
+
+<sup>1</sup> Cette ordonnance entre en vigueur le 1<sup>er</sup> avril 2009.
+
+2009_029
+
+# Tableau des modifications – Par date d'adoption
+
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 17.03.2009 | Acte | acte de base | 01.04.2009 | 2009_029 |
+| 27.04.2010 | Art. 5 | modifié | 01.05.2010 | 2010_055 |
+| 09.12.2013 | Art. 2 | modifié | 01.01.2014 | 2013_125 |
+| 09.12.2013 | Art. 4 | modifié | 01.01.2014 | 2013_125 |
+| 09.12.2013 | Art. 5 | modifié | 01.01.2014 | 2013_125 |
+| 09.12.2013 | Art. 7 | modifié | 01.01.2014 | 2013_125 |
+
+# Tableau des modifications – Par article
+
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 17.03.2009 | 01.04.2009 | 2009_029 |
+| Art. 2 | modifié | 09.12.2013 | 01.01.2014 | 2013_125 |
+| Art. 4 | modifié | 09.12.2013 | 01.01.2014 | 2013_125 |
+| Art. 5 | modifié | 27.04.2010 | 01.05.2010 | 2010_055 |
+| Art. 5 | modifié | 09.12.2013 | 01.01.2014 | 2013_125 |
+| Art. 7 | modifié | 09.12.2013 | 01.01.2014 | 2013_125 |
