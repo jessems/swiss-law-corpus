@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "831.4"
 title: "Loi sur l'harmonisation et la coordination des prestations sociales"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/60647/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/60648/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11478"
 format: "pdf"
 ---
@@ -15,11 +15,12 @@ février
 2005
 
 Loi
-sur l'harmonisation et la coordination
-des prestations sociales (LHaCoPS)
+sur l'harmonisation et la coordination des prestations
+sociales (LHaCoPS)
 
 Etat au
-1er janvier 2007
+er
+1 janvier 2014
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 34 de la Constitution de la République et Canton de Neuchâtel, du
@@ -66,7 +67,9 @@ partenariat;
 d) le-la partenaire qui partage le domicile du-de la titulaire du droit;
 e) les parents, lorsque le-la titulaire du droit est mineur-e ou en première
 formation;
-FO 2005 No 19
+o
+
+FO 2005 N 19
 1)
 RSN 101
 2)
@@ -124,40 +127,110 @@ Le revenu déterminant tient compte des prestations accordées aux membres
 de l'unité économique de référence et, le cas échéant, de celles auxquelles ils
 ont renoncé.
 
-CHAPITRE 5
-Echange d'informations
-Base centralisée
-de données
-sociales
+CHAPITRE 53)
+Système d'information BACEDOS
+Généralités
 
-Art. 7
-
-1
-
-L'Etat crée une base centralisée de données sociales.
-
+Art. 74) 1Les données nécessaires à l'application de la présente loi sont
+gérées dans une base centralisée de données sociales (BACEDOS).
 2
 
-La base centralisée contient les données relatives à l'unité économique de
-référence et au calcul du revenu déterminant unifié.
+La BACEDOS répertorie, pour les prestations requises et octroyées au sens
+de la présente loi, la composition de l'unité économique de référence, le
+revenu déterminant unifié ainsi que les autres données nécessaires pour
+l'examen du droit et le calcul des prestations.
 3
 
-Elle répertorie les prestations accordées ou refusées et indique, le cas
-échéant, le montant de chacune d'elles.
+Elle répertorie les coordonnées personnelles des personnes faisant partie de
+l'unité économique de référence, les prestations complémentaires AVS/AI ainsi
+que les prestations accordées ou refusées et indique, le cas échéant, le
+montant de chacune d'elles et la période pour laquelle elles sont octroyées.
 4
 
-Le Conseil d'Etat édicte les dispositions complémentaires relatives au contenu
-de la base centralisée, à son accès et à la transmission des données.
-Echange
-d'informations
-
-Art. 8 1Les services compétents pour l'octroi de prestations se réfèrent aux
-informations de la base centralisée.
-2
-
-Ils transmettent à la base centralisée toute donnée utile.
+Les données nécessaires des membres de l’unité économique de référence
+autres que le conjoint, le partenaire enregistré fédéral ou cantonal et les
+3)
+4)
 
 2
+
+er
+
+Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 janvier 2014
+er
+Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 janvier 2014
+
+831.4
+enfants sont récoltées moyennant leur consentement préalable. A cette fin,
+seules les informations nécessaires pour les obtenir leur sont communiquées.
+5
+
+Elle répertorie de même les données nécessaires contenues dans les
+registres d'impôt ainsi que celles figurant dans la base de données des
+personnes.
+6
+
+Le département en charge de l'action sociale est le maître de la BACEDOS.
+
+7
+
+Le Conseil d'Etat édicte les dispositions complémentaires relatives au
+contenu, aux droits d'accès des collaborateurs figurant dans l'article 8 et les
+modalités de communication des données sensibles ou non entre ces
+dernières.
+Traitement des
+données et droits
+d'accès
+
+Art. 85) 1Les guichets sociaux régionaux et les services compétents pour
+l'octroi de prestations échangent, par l'intermédiaire de la BACEDOS, les
+données mentionnées à l'article 7 qui leur sont nécessaires. Ils enregistrent
+ces données dans la BACEDOS et y accèdent par une communication en
+ligne.
+2
+
+Ces services ont de plus accès directement aux données au sens de l'article
+7, alinéa 5, si cet accès est nécessaire à l'accomplissement des tâches qui leur
+incombent. Sont réservés les accès aux autres données prévus par leur
+législation.
+3
+
+Le Conseil d'Etat est compétent pour établir si et à quelles conditions d'autres
+autorités octroyant des prestations sociales ont également accès aux données
+sensibles ou non de la BACEDOS.
+4
+
+Les autorités citées à l'article 8, alinéas 1 et 3, informent les personnes dont
+les données sont traitées, sur l'utilisation de ces données dans le cadre de la
+BACEDOS. La personne concernée doit au moins recevoir les informations
+suivantes:
+a) l'identité du maître du fichier;
+b) les finalités du traitement pour lequel les données sont collectées;
+c) les catégories de destinataires des données si la communication des
+données est envisagée;
+d) le droit d'accéder aux données la concernant;
+e) les conséquences liées au refus de sa part de fournir les données
+personnelles demandées.
+5
+
+Les organes responsables de l'organisation, la gestion et l'exploitation de la
+BACEDOS ont accès à cette base et exploitent les données sensibles ou non
+qui y sont répertoriées pour l'exécution de leurs tâches.
+6
+
+Pour le surplus, la Convention intercantonale relative à la protection des
+données et à la transparence dans les cantons du Jura et de Neuchâtel
+(CPDT-JUNE), du 9 mai 20126), s'applique.
+
+5)
+6)
+
+er
+
+Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 janvier 2014
+RSN 150.30
+
+3
 
 831.4
 CHAPITRE 6
@@ -165,7 +238,7 @@ Organisation
 Guichets sociaux
 régionaux
 
-Art. 9
+Art. 97)
 
 1
 
@@ -177,11 +250,16 @@ L'Etat participe par le versement d'indemnités aux charges de fonctionnement
 des guichets sociaux qu'il reconnaît.
 3
 
-Il définit les principes de fonctionnement des guichets sociaux et veille à la
-formation de leur personnel.
+Par charge de fonctionnement, il faut entendre les frais de personnel des
+guichets sociaux régionaux répartis selon les modalités fixées à l'article 65 de
+la loi sur l'action sociale (LASoc), du 25 juin 19968).
+4
+
+L'Etat définit les principes de fonctionnement des guichets sociaux et veille à
+la formation de leur personnel.
 Procédure
 
-Art. 10 1Toute personne qui demande une prestation s'adresse en principe
+Art. 109) 1Toute personne qui demande une prestation s'adresse en principe
 au guichet social de sa région.
 2
 
@@ -189,8 +267,7 @@ Le guichet social examine la demande et fournit une information sur le droit
 aux prestations.
 3
 
-Si la personne confirme sa demande, le dossier est transmis aux services
-compétents pour décision.
+Le dossier est transmis aux services compétents pour décision.
 
 CHAPITRE 7
 Dispositions d'exécution, transitoire et finales
@@ -208,12 +285,16 @@ Le Conseil d'Etat arrête les dispositions nécessaires à l'exécution de
 
 Il détermine les prestations soumises à la loi.
 
-Disposition
-transitoire
+Dispositions
+transitoires
 
-Art. 12 Les demandes en suspens au moment où la prestation est soumise à
-la présente loi sont régies par le nouveau droit.
+Art. 1210) 1Les demandes déposées auprès des services compétents pour
+l'octroi d'une prestation avant que celle-ci ne soit soumise à la présente loi sont
+en principe traitées par ces services.
+2
 
+Les services compétents appliquent en principe le droit en vigueur au moment
+du dépôt de ces demandes.
 Référendum
 facultatif
 
@@ -234,4 +315,18 @@ Il pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
 Loi promulguée par le Conseil d'Etat le 27 avril 2005.
 L'entrée en vigueur est fixée avec effet au 1er mai 2005.
 
-3
+7)
+
+er
+
+Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 janvier 2014
+RSN 831.0
+9)
+er
+Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 janvier 2014
+10)
+er
+Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 janvier 2014
+8)
+
+4
