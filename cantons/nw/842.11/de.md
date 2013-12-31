@@ -3,14 +3,14 @@ jurisdiction: "NW"
 number: "842.11"
 title: "Vollziehungsverordnung zum Einführungsgesetz zur Bundesgesetzgebung betreffend die Fischerei"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/63520/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/63523/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12108"
 format: "pdf"
 ---
 
-842.11 Vollziehungsverordnung zum Einführungsgesetz zur Bundesgesetzgebung
-betreffend die Fischerei (Fischereiverordnung)
+842.11 Vollziehungsverordnung zum Einführungsgesetz zur Bundesgesetzgebung betreffend die
+Fischerei (Kantonale Fischereiverordnung, kFV) 20
 vom 14. Juni 1969 1
 Der Landrat,
 gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 10 des Einführungsgesetzes zur
@@ -95,8 +95,8 @@ angefochten werden.
 2 Verfügungen der Direktion können binnen 20 Tagen nach erfolgter Zustellung schriftlich und begründet beim
 Regierungsrat angefochten werden.
 3 Verfügungen und Entscheide des Regierungsrates sowie Entscheide der Direktion können binnen 20 Tagen nach
-
 erfolgter Zustellung beim Verwaltungsgericht angefochten werden.
+
 II.
 
 FISCHEREIBERECHTIGUNG
@@ -183,11 +183,9 @@ ihre infolge Widerhandlungen gegen Fischereivorschriften auferlegten Bussen und 
 welche die anfallenden Fortpflanzungsprodukte nicht unverzüglich dem Kanton abliefern;
 
 2. 14
-
-welche ihre Fangstatistik betreffend das abgelaufene Jahr trotz Mahnung nicht abgeben.
-
 § 9
 
+welche ihre Fangstatistik betreffend das abgelaufene Jahr trotz Mahnung nicht abgeben.
 Aufhebung von Patent oder Pacht
 
 1 Die zuständige Direktion hat die Fischereiberechtigung mit sofortiger Wirkung aufzuheben, wenn der Patentinhaber
@@ -212,13 +210,12 @@ Neuverpachtung des Pachtkreises durch Mindererlös entsteht.
 2.
 
 Patentfischerei
+Geltungsbereich der Patente 20
 
 § 10
 
-Geltungsbereich der Patente
-
 Das auf den Namen des Fischereiberechtigten ausgestellte Patent ist nicht übertragbar und gilt nur für den darin
-bezeichneten Patentkreis.
+bezeichneten Patentkreis; vorbehalten bleibt § 13a.
 § 11
 
 Patentarten
@@ -257,6 +254,18 @@ Zur Ausübung der Sportfischerei vom Ufer aus werden Jahrespatente für das lauf
 
 Für den Krebsfang kann die zuständige Direktion eine beschränkte Zahl von Jahrespatenten abgeben, sofern der
 Krebsfang durch den Regierungsrat nicht ganz oder teilweise verboten wird.
+§ 13a
+
+5. Gäste-Zusatzpatent 20
+
+1 Wer ein Jahres-Sportpatent besitzt, kann ein Gäste-Zusatzpatent erwerben. Dieses wird nur als Jahrespatent
+abgegeben und gilt für den selben Zeitraum wie das Sportpatent.
+2 Das Gäste-Zusatzpatent berechtigt die Inhaberin oder den Inhaber des Sportpatents, auf seinem Boot, in seiner
+Anwesenheit und unter seiner Begleitung einen Gast, der über kein Patent verfügt, die Sportfischerei ausüben zu lassen.
+3 Es darf nicht für Gäste, die das 16. Altersjahr oder eine Voraussetzung gemäss § 8 Abs. 1 Ziff. 2–5 und Abs. 2 nicht
+erfüllen, genutzt werden; die Inhaberin oder der Inhaber des Sportpatents hat die Einhaltung der Voraussetzungen zu
+prüfen.
+
 § 14
 
 Ausstellung des Patentes 17
@@ -264,7 +273,8 @@ Ausstellung des Patentes 17
 1 Die Fischereipatente werden durch das Amt erteilt. Tagespatente können auf den Gemeindekanzleien gelöst werden.
 2 Die Gesuchstellerin oder der Gesuchsteller haben sich darüber auszuweisen, dass gegen sie kein
 Ausschliessungsgrund gemäss § 8 besteht.
-3 An Sportfischerinnen und Sportfischer darf für den gleichen Patentkreis nur ein Patent abgegeben werden.
+3 An Sportfischerinnen und Sportfischer darf für den gleichen Patentkreis nur ein Patent abgegeben werden;
+vorbehalten bleibt die zusätzliche Abgabe eines Gäste-Zusatzpatents. 20
 
 § 15
 
@@ -275,8 +285,6 @@ Patenttaxen 16
 
 1.
 
-2.
-
 Gewerbepatent für Berufsfischer:
 Kantonseinwohner
 
@@ -285,6 +293,7 @@ Fr.
 1100.–
 
 Nichtkantonseinwohner
+2.
 
 Fr.
 
@@ -302,16 +311,17 @@ Fr.
 
 210.–
 
-Jahrespatent für Sportfischer
-(innerer oder äusserer See):
+Kantonseinwohner (Sportfischer)
 
-3.
+Fr.
 
-Jahrespatent für Sportfischer
+45.–
 
-(innerer und äusserer See):
+Nichtkantonseinwohner (Sportfischer)
 
-4.
+Fr.
+
+90.–
 
 Kantonseinwohner
 
@@ -324,6 +334,18 @@ Nichtkantonseinwohner
 Fr.
 
 310.–
+
+Kantonseinwohner (Sportfischer)
+
+Fr.
+
+65.–
+
+Nichtkantonseinwohner (Sportfischer)
+
+Fr.
+
+130.–
 
 Kantonseinwohner
 
@@ -377,25 +399,25 @@ Fr.
 
 110.–
 
-Kantonseinwohner
+Jahrespatent für Sportfischer
+(innerer oder äusserer See):
 
-Fr.
+2a. 20
 
-83.–
+Gäste-Zusatzpatent
+(innerer oder äusserer See):
 
-Nichtkantonseinwohner
+3.
 
-Fr.
+Jahrespatent für Sportfischer
+(innerer und äusserer See):
 
-165.–
+3a. 20
 
-Fr.
+Gäste-Zusatzpatent
+(innerer und äusserer See):
 
-28.–
-
-Fr.
-
-42.–
+4.
 
 Monatspatent für Sportfischer
 (innerer und äusserer See)
@@ -422,9 +444,30 @@ je Kalenderjahr
 9.
 
 Uferpatent (innerer und äusserer See)
+
 je Kalenderjahr
 
 10.
+
+Kantonseinwohner
+
+Fr.
+
+83.–
+
+Nichtkantonseinwohner
+
+Fr.
+
+165.–
+
+Fr.
+
+28.–
+
+Fr.
+
+42.–
 
 Jugend-Sportpatent (innerer oder äusserer See),
 je Kalenderjahr
@@ -435,7 +478,6 @@ Jugend-Sportpatent (innerer und äusserer See),
 je Kalenderjahr
 
 2 Als Kantonseinwohner gelten Personen mit zivilrechtlichem Wohnsitz im Kanton; als Touristen gelten Personen, für
-
 die gemäss Art. 11 des Fremdenverkehrsgesetzes 5 eine Kurtaxe entrichtet wird.
 3 Im Patent ist die Bewilligung zur Verwendung eines Bootes inbegriffen; davon ausgenommen sind die Patente
 gemäss Abs. 1 Ziff. 8 und 9.
@@ -458,7 +500,6 @@ Gehilfen
 müssen mindestens 15 Jahre alt sein, und im übrigen finden auch auf sie die Bestimmungen der Paragraphen 8 und 10
 Anwendung.
 2 Für jeden Gehilfen ist jährlich bei der zuständigen Direktion gegen die Entrichtung einer Gebühr von Fr. 50.– eine
-
 Gehilfenkarte zu lösen. 12
 3 … 14
 
@@ -497,6 +538,7 @@ schriftlich eingereichte Angebote mitberücksichtigt werden müssen.
 Bewerber festzustellen; befinden sich darunter bisherige Pächter oder in der Pachtkreisgemeinde wohnhafte Bewerber,
 werden die Pachtkreise unter Vorbehalt von § 22 zum Pachtzins von 150 Prozent des Schatzungswertes an einen oder
 mehrere dieser Bewerber abgegeben.
+
 3 Sind nur andere Bewerber verblieben, wird die Versteigerung fortgesetzt, und die Pachtkreise werden unter
 Vorbehalt von § 22 zum Höchstangebot abgegeben.
 4 An der Versteigerung dürfen nur solche Personen bieten, gegen die kein Ausschliessungsgrund gemäss § 8 besteht.
@@ -578,6 +620,7 @@ Namen lautende Ausweise zu lösen, die für die Dauer eines Kalenderjahres gegen
 
 1 Bei Stauhaltungen ist der Inhaber einer Fischerkarte oder eines Vereinsausweises berechtigt, einen Gast zum
 Fischfang mit sich zu nehmen; gleichzeitig dürfen insgesamt höchstens zwei Ruten verwendet werden.
+
 2 Bei Fliessgewässern kann der Inhaber einer Fischerkarte oder eines Vereinsausweises den Fischfang an seiner
 Stelle durch einen Gast ausüben lassen; der Gast hat die Fischerkarte beziehungsweise den Vereinsausweis auf sich zu
 tragen.
@@ -604,15 +647,12 @@ Rutschungen, Trockenheit, Fischkrankheiten usw. begründen keinen Anspruch auf �
 Pachtvertrages.
 
 III.
-
-AUSÜBUNG DER FISCHEREI
-
 § 30
 
+AUSÜBUNG DER FISCHEREI
 Uferbegehungsrecht
 
 1 Das Betreten von privaten Grundstücken zur Ausübung der Fischerei ist nur mit Erlaubnis des Grundeigentümers
-
 gestattet.
 2 Das Betreten von Korporationsgütern, Wäldern und Alpen zur Ausübung der Fischerei ist unter Vorbehalt von § 31
 gestattet.
@@ -622,9 +662,9 @@ gestattet.
 Schadenhaftung
 
 1 Die Fischerei ist so auszuüben, dass das Privateigentum nicht geschädigt wird.
-2 Die Patentinhaber und Pächter sind für Schäden, die sie, ihre Gehilfen oder die Inhaber von Fischerkarten oder
-Vereinsausweisen bei der Ausübung des Fischfangs verursachen, den Geschädigten haftbar; den Kanton trifft keine
-Haftbarkeit für den Fischereischaden.
+2 Die Patentinhaber und Pächter sind für Schäden, die sie, ihre Gehilfen, die Gäste oder die Inhaber von Fischerkarten
+oder Vereinsausweisen bei der Ausübung des Fischfangs verursachen, den Geschädigten haftbar; den Kanton trifft
+keine Haftbarkeit für den Fischereischaden. 20
 
 § 32
 
@@ -642,11 +682,11 @@ Pachtfischerei 17
 1 Ausserhalb des Vierwaldstättersees darf der Fischfang nur mit der Rute betrieben werden.
 2 Der Fischereiberechtigte darf höchstens zwei Angelruten verwenden; gesetzte Angelruten sind zu überwachen.
 
-§ 34 –36
+§ 34–36
 
 … 17
 
-§ 37 –40
+§ 37–40
 
 … 14
 
@@ -701,15 +741,13 @@ in fliessenden Pachtgewässern gefangene Forelle
 
 3.
 
-in Gewässern unter 800 m Meereshöhe gefangene Kanadische
+in Gewässern unter 800 m Meereshöhe gefangene Kanadische 35 cm
 Seeforelle (Salvelinus namaycush)
-
-35 cm
 
 4.
 
-in Gewässern über 800 m Meereshöhe gefangene Kanadische Forelle
-(Salvelinus namaycush)
+in Gewässern über 800 m Meereshöhe gefangene Kanadische
+Forelle (Salvelinus namaycush)
 
 30 cm
 
@@ -729,8 +767,8 @@ Aesche
 3 Werden Fische oder Krebse gefangen, die diese Mindestmasse nicht aufweisen, sind sie sorgfältig vom Fanggerät zu
 lösen und ins gleiche Gewässer zurückzusetzen.
 4 Für die Fischerei im Vierwaldstättersee gelten die Fangmindestmasse gemäss den Ausführungsbestimmungen zur
-
 Vereinbarung über die Fischerei im Vierwaldstättersee 5 . 14
+
 § 43
 
 Laichfischfang
@@ -765,6 +803,7 @@ kann verbindliche Weisungen erteilen.
 2. kantonale Fischzuchtanstalt
 
 1 Der Kanton unterhält eine Fischzuchtanstalt, die nach den Weisungen der zuständigen Direktion zu führen ist; der für
+
 den Betrieb erforderliche Kredit ist jährlich im Voranschlag festzusetzen.
 2 Das Brut- und Zuchtmaterial der kantonalen Anstalt ist nach Massgabe der Bedürfnisse für die Fischereigewässer
 des Kantons zu verwenden.
@@ -794,7 +833,6 @@ Fangstatistik
 und die gemäss § 27 zugelassenen Inhaber von Fischerkarten und Vereinsausweisen sind verpflichtet, eine Fangstatistik
 zu führen.
 2 Das amtliche Formular für die Fangstatistik wird beim Erwerb der Fischereiberechtigung abgegeben. 11
-
 3 Die Fangstatistik über das abgelaufene Jahr ist spätestens bis zum 10. Januar unaufgefordert bei der zuständigen
 
 Direktion 4 einzureichen.
@@ -811,7 +849,7 @@ Bestandeskontrollen
 Die zuständige Direktion kann im Bedarfsfall zu fischereiwirtschaftlichen und wissenschaftlichen Zwecken mit geeigneten
 Untersuchungsmethoden Bestandeskontrollen durchführen; die Pächter haben die damit zusammenhängenden
 Vorkehren ohne Entschädigung zu dulden.
-§ 49 bis
+§ 49bis
 
 Förderung 14
 
@@ -847,7 +885,6 @@ Unterhaltsarbeiten an Fischgewässern 14
 
 dergleichen vom 1. Oktober bis 1. März nicht vorgenommen werden; Ausnahmen kann das Amt 17 bewilligen.
 2 Das Reinigen von Teichen, die als Fischgewässer gelten, oder mit Fischgewässern in Verbindung stehen, darf nur
-
 mit Bewilligung des Amtes 17 erfolgen, diese wird in der Regel während der Schonzeit nicht erteilt.
 3 Die Bewilligung ist spätestens vier Wochen vor der geplanten Reinigung einzuholen.
 
@@ -871,7 +908,6 @@ Halten von Wasservögeln
 
 Besitzer von Enten und andern Wasservögeln sind verpflichtet, diese während der Fischereischonzeiten durch
 Einzäunungen von den Laichplätzen fernzuhalten.
-
 VI.
 § 55
 
@@ -879,7 +915,6 @@ AUFSICHT ÜBER DIE FISCHEREI
 Aufsichtsorgane
 
 1 Neben den von der zuständigen Direktion bezeichneten Fischereiaufsehern und dem Sachbearbeiter des Amtes 17
-
 sind die Wildhüter, Polizeiorgane sowie die kantonalen Förster verpflichtet, den Vollzug der Vorschriften über die
 Fischerei zu überwachen. 14
 2 Als private Fischereiaufseher gelten die von Fischereivereinen oder Pächtern mit Zustimmung der zuständigen
@@ -946,8 +981,8 @@ Strafverfahren
 1 Die zuständige Direktion kann vor Abschluss der Untersuchung Einsicht in die Akten verlangen und
 Ergänzungsanträge einreichen.
 2 Im übrigen richten sich die Untersuchung und Beurteilung von Übertretungen der eidgenössischen und kantonalen
-Vorschriften über die Fischerei nach der Schweizerischen Strafprozessordnung (StPO) 18 . 19
 
+Vorschriften über die Fischerei nach der Schweizerischen Strafprozessordnung (StPO) 18 . 19
 VIII.
 
 ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
@@ -1003,6 +1038,7 @@ Begriffsänderung 17
 Sachkunde-Nachweis abgegeben werden.
 2 Die Gültigkeitsdauer der Patente, welche ohne Sachkunde-Nachweis abgegeben werden, ist bis zum Ablauf der
 Jahresfrist gemäss Abs. 1 beschränkt.
+
 3 Für die Pachtfischerei ist bis spätestens am 31. Dezember 2010 der Sachkunde-Nachweis zu erbringen.
 
 § 66
@@ -1111,3 +1147,7 @@ SR 312.0
 19
 
 Fassung gemäss Landratsbeschluss vom 9. Juni 2010, A 2010, 1031, 1575, in Kraft seit 1. Januar 2011
+
+20
+
+Fassung gemäss Landratsbeschluss vom 23. Oktober 2013, A 2013, 1760; A 2014, 9; in Kraft seit 1. Januar 2014
