@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "177.41"
 title: "Verordnung des Grossen Rates über die berufliche Vorsorge des Staatspersonals und der Lehrpersonen"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/91727/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/91734/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18403"
 format: "pdf"
 ---
@@ -12,38 +12,38 @@ format: "pdf"
 177.41
 
 Verordnung des Grossen Rates über die berufliche
-Vorsorge des Staatspersonals und der Lehrkräfte
+Vorsorge des Staatspersonals und der Lehrpersonen *
 (Pensionskassenverordnung)
-vom 13. April 2005 (Stand 1. Januar 2006)
+vom 13. April 2005 (Stand 1. Januar 2014)
 
 1. Allgemeine Bestimmungen
 § 1
 Pensionskasse Thurgau
-1 Die berufliche Vorsorge für das Staatspersonal und die Lehrkräfte wird von der
-Pensionskasse Thurgau getragen.
+1 Die Pensionskasse Thurgau gewährleistet die berufliche Vorsorge für das Staatspersonal und die Lehrpersonen im Sinne des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge BVG1). *
 2 Die Pensionskasse Thurgau ist eine selbständige öffentlich-rechtliche Anstalt des
-Kantons.
+Kantons und gilt als vollkapitalisiert. *
 § 2
 Aufsicht
-1 Die Pensionskasse Thurgau steht unter der Aufsicht des Regierungsrates. Dieser
-genehmigt das Reglement1) sowie Verträge für Versicherungsverhältnisse gemäss
-§ 5 Absatz 3.
-2 Die Jahresrechnung ist dem Regierungsrat zur Genehmigung zu unterbreiten.
-§ 3
-Staatsgarantie
-1 Der Kanton haftet für die Verpflichtungen der Pensionskasse Thurgau, soweit deren eigene Mittel nicht ausreichen.
-2 Die Haftung erlischt endgültig, wenn der Deckungsgrad der Pensionskasse Thurgau während drei aufeinander folgenden Jahren über 115 % liegt.
+1 Die genehmigte Jahresrechnung ist dem Regierungsrat, dem Grossen Rat und allen
+angeschlossenen Arbeitgeberinnen und Arbeitgebern zur Kenntnis zu bringen. *
+2 … *
+§ 3*
+
+…
+
 § 4
-Verhältnis zum BVG
-1 Die Pensionskasse Thurgau gewährleistet die obligatorische berufliche Vorsorge
-nach Massgabe des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und
-Invalidenvorsorge (BVG)2). Sie ist im Register für berufliche Vorsorge eingetragen
-und steht vorsorgerechtlich unter der diesbezüglichen gesetzlichen Aufsicht.
+1 … *
+
+*
+
+§ 5
+Kreis der Versicherten
+1 Obligatorisch bei der Pensionskasse Thurgau versichert sind die vom Kanton besoldeten Personen und die Lehrpersonen an den thurgauischen Volksschulen. *
+2 Das oberste Organ kann weitere Institutionen, die eine öffentliche Aufgabe erfüllen
+oder in einem Bezug zum Kanton oder zu den Gemeinden stehen, in die Pensionskasse Thurgau aufnehmen. *
 
 1)
-2)
 
-177.42
 SR 831.40
 
 * Änderungstabelle am Schluss des Erlasses
@@ -54,57 +54,51 @@ SR 831.40
 
 GR Pensionskassenverordnung (PKVO)
 
-§ 5
-Kreis der Versicherten
-1 Obligatorisch bei der Pensionskasse Thurgau versichert sind die vom Kanton besoldeten Personen, die Lehrkräfte an den thurgauischen Volksschulen und Kindergärten sowie das Personal der Kassenverwaltung.
-2 Der Regierungsrat kann Ausnahmen vorsehen oder Personal von Unternehmungen,
-an denen der Kanton beteiligt ist, dieser Verordnung unterstellen. Er schliesst entsprechende Anschlussverträge ab.
-3 Die Pensionskasse Thurgau kann ausserdem versichern:
-1.
-weiteres Personal von thurgauischen Schulgemeinden;
-2.
-Personal von weiteren öffentlich-rechtlichen Körperschaften im Kanton Thurgau, namentlich von Politischen Gemeinden;
-3.
-Personal von Institutionen, die eine kantonale Aufgabe erfüllen.
-Das Versicherungsverhältnis wird zwischen der Pensionskasse Thurgau und der Arbeitgeberin oder dem Arbeitgeber geregelt.
+Das Versicherungsverhältnis zwischen der Pensionskasse Thurgau und der Arbeitgeberin oder dem Arbeitgeber wird in einem Vertrag geregelt. *
+1. * …
+2. * …
+3. * …
+3
+
 § 6
 Versicherungsgrundsätze
 1 Die Vorsorgepläne für die Altersleistungen richten sich nach dem Beitragsprimat.
-2 Das Leistungsziel für die Altersrente liegt bei 50 % der beitragspflichtigen Besoldung bei einer Standardkarriere von 40 Jahren.
+2 … *
 § 7
 Finanzierung
-1 Die Beiträge der Arbeitgeberinnen oder der Arbeitgeber sowie der Arbeitnehmerinnen oder der Arbeitnehmer werden im Reglement 1) festgelegt. Die Beitragsrahmen
-betragen für die Sparversicherung je 5 bis 10 % und für die Risikoversicherung je 1
-bis 2 % der beitragspflichtigen Besoldung.
+1 Die Beiträge der Arbeitgeberinnen oder der Arbeitgeber sowie der Arbeitnehmerinnen oder der Arbeitnehmer werden in folgendem Verhältnis festgelegt: *
+1. * bei der Sparversicherung:
+56 % zu 44 %;
+2. * bei der Risikoversicherung:
+56 % zu 44 %;
+3. * bei den Verwaltungskosten:
+56 % zu 44 %;
+4. * bei den Sanierungsbeiträgen:
+56 % zu 44 %.
+2 Die Beitragsrahmen betragen für die Sparversicherung je 6 bis 12 %, für die Risikoversicherung je 0 bis 2 %, für die Verwaltungskosten je 0 bis 1 % und für Sanierungsbeiträge je 0 bis 2 % der beitragspflichtigen Besoldung. *
+3 Mit Arbeitgeberinnen oder Arbeitgebern, die gemäss § 5 Absatz 2 neu beitreten,
+kann die Kasse höhere Beiträge festlegen. *
 § 8
 Anpassung der Renten
-1 Die Kasse legt nach Anhörung des Regierungsrates fest, wann und in welchem
-Ausmass die Renten angepasst werden. Sie berücksichtigt dabei die generelle
-Lohnanpassung bei den aktiven Versicherten, das Ausmass der effektiven Teuerung
-und die finanzielle Situation der Kasse.
+1 Das oberste Organ legt nach Anhörung der Arbeitgeberinnen oder der Arbeitgeber
+fest, wann und in welchem Ausmass die Renten angepasst werden. Es berücksichtigt
+dabei den Umwandlungssatz und die finanzielle Situation der Kasse. *
 2 Die Anpassungszulagen werden von der Kasse mit den Renten ausgerichtet.
-3 Die Anpassungszulagen gehen zu Lasten der Arbeitgeberinnen oder der Arbeitgeber, soweit sie nicht freiwillig von der Kasse übernommen werden. Sie werden in
-Prozenten der beitragspflichtigen Besoldung abgerechnet und mit den Beiträgen erhoben.
-
-1)
-
-2
-
-177.42
-
-GR Pensionskassenverordnung (PKVO)
-
-177.41
-
-Für den Ausgleich der Differenzen zwischen den Zahlungen der Arbeitgeberinnen
-oder der Arbeitgeber und den ausgerichteten Zulagen führt die Kasse einen Ausgleichsfonds.
-5 Liegt der Deckungsgrad der Kasse über 107,5 %, gehen die Zulagen zu ihren Lasten.
-4
+3 … *
+4 … *
+5 … *
 
 2. Versicherung der Mitglieder des Regierungsrates
 § 9
 Grundsatz
 1 Die Mitglieder des Regierungsrates sind Versicherte der Pensionskasse Thurgau.
+
+2
+
+GR Pensionskassenverordnung (PKVO)
+
+177.41
+
 § 10
 Ruhegehalt
 1 Bis zum Einsetzen der Altersrente der Pensionskasse Thurgau haben die Mitglieder
@@ -126,31 +120,35 @@ der Pensionskasse Thurgau abgelöst. Die Altersrente wird auf dem seit dem Amtsa
 8 Das Ruhegehalt samt allfälligen Anpassungszulagen wird durch die Pensionskasse
 Thurgau ausgerichtet, geht aber zu Lasten der Staatsrechnung.
 
+3. Übergangs- und Schlussbestimmungen
+§ 11
+Übergangsrecht
+1 Ruhegehälter an frühere Mitglieder des Regierungsrates, die nicht durch eine Altersrente der Kasse abgelöst wurden, werden gemäss dem sie begründenden Recht
+weiterhin zu Lasten der Staatsrechnung ausgerichtet.
+2 … *
+3 … *
+4 … *
+5 … *
+6 … *
+7 … *
+
 3
 
 177.41
 
 GR Pensionskassenverordnung (PKVO)
 
-3. Übergangs- und Schlussbestimmungen
-§ 11
-Übergangsrecht
-1 Ruhegehälter an frühere Mitglieder des Regierungsrates, die nicht durch eine Altersrente der Kasse abgelöst wurden, werden gemäss dem sie begründenden Recht
-weiterhin zu Lasten der Staatsrechnung ausgerichtet.
-2 Die altrechtlichen Rentenzulagen an Rentenbezügerinnen oder Rentenbezüger der
-früheren Thurgauischen Lehrerpensionskasse werden weiterhin ausgerichtet und wie
-die Renten angepasst.
-3 Die Ende 2005 laufenden Familien-, Kinder- und Ausbildungszulagen an Rentenbezügerinnen oder Rentenbezüger werden auf dem Stand per 31. Dezember 2005
-wie folgt reduziert: Im Jahr 2006 auf 75 %, im Jahr 2007 auf 50 %, im Jahr 2008 auf
-25 % und im Jahr 2009 erlöschen sie ganz. Sie erlöschen in jedem Fall, wenn die
-Anspruchsberechtigung nicht mehr gegeben ist.
-4 Die noch laufenden Härtefall-Familienzulagen gemäss Pensionskassenverordnung
-vom 18. Dezember 1996 werden wie die Zulagen gemäss Absatz 3 schrittweise reduziert.
-5 Die Finanzierung der Zulagen gemäss den Absätzen 2, 3 und 4 erfolgt zusammen
-mit den Anpassungszulagen.
-6 Der von der Pensionskasse des Thurgauischen Staatspersonals per 31. Dezember 2003 ausgewiesene Fehlbetrag von 76 894 833.62 Franken wird per 31. Dezember 2005 durch den Kanton nachfinanziert.
-7 Die für die gleitende Absenkung des Umwandlungssatzes fehlenden Mittel werden
-durch den Kanton finanziert.
+Für den versicherungstechnischen Barwert der bis 2008 aufgelaufenen Teuerungszulage per 31. Dezember 2013 und für die gleitende Absenkung des Umwandlungs satzes bis zum 31. Dezember 2015 werden der Pensionskasse des Kantons Thurgau
+per 1. Januar 2014 total 53 Millionen Franken vergütet. *
+9 Der Kanton leistet für alle angeschlossenen Arbeitgeberinnen und Arbeitgeber
+einen Beitrag von mindestens 28 Millionen Franken bis zu maximal 56 Millionen
+Franken als einmaligen Sanierungsbeitrag, unter der Bedingung, dass auch die
+Arbeitnehmerinnen und Arbeitnehmer einen dem Verhältnis gemäss § 7 Absatz 1
+Ziffer 4 entsprechenden Sanierungsbeitrag von mindestens 22 Millionen Franken bis
+zu maximal 44 Millionen Franken leisten. *
+10 Der Kanton leistet nach erfolgtem Sanierungsschritt gemäss § 11 Absatz 9 zur Erreichung eines Deckungsgrades von 100 % eine Einlage als Arbeitgeberbeitragsreserve mit Verwendungsverzicht von maximal 50 Millionen Franken. Der Regierungsrat regelt die Einzelheiten. *
+8
+
 § 12
 Aufhebung bisherigen Rechtes
 1 Die Verordnung des Grossen Rates über die berufliche Vorsorge des Staatspersonals und der Lehrkräfte (Pensionskassenverordnung) vom 18. Dezember 1996 wird
@@ -164,3 +162,200 @@ Inkrafttreten
 4
 
 In Kraft gesetzt auf den 1. Januar 2006.
+
+177.41
+
+GR Pensionskassenverordnung (PKVO)
+
+Änderungstabelle - Nach Paragraph
+Element
+Erlass
+Erlasstitel
+§ 1 Abs. 1
+§ 1 Abs. 2
+§ 2 Abs. 1
+§ 2 Abs. 2
+§3
+§4
+§ 4 Abs. 1
+§ 5 Abs. 1
+§ 5 Abs. 2
+§ 5 Abs. 3
+§ 5 Abs. 3, 1.
+§ 5 Abs. 3, 2.
+§ 5 Abs. 3, 3.
+§ 6 Abs. 2
+§ 7 Abs. 1
+§ 7 Abs. 1, 1.
+§ 7 Abs. 1, 2.
+§ 7 Abs. 1, 3.
+§ 7 Abs. 1, 4.
+§ 7 Abs. 2
+§ 7 Abs. 3
+§ 8 Abs. 1
+§ 8 Abs. 3
+§ 8 Abs. 4
+§ 8 Abs. 5
+§ 11 Abs. 2
+§ 11 Abs. 3
+§ 11 Abs. 4
+§ 11 Abs. 5
+§ 11 Abs. 6
+§ 11 Abs. 7
+§ 11 Abs. 8
+§ 11 Abs. 9
+§ 11 Abs. 10
+
+Beschluss
+13.04.2005
+23.10.2013
+23.10.2013
+23.10.2013
+23.10.2013
+23.10.2013
+23.10.2013
+23.10.2013
+23.10.2013
+23.10.2013
+23.10.2013
+23.10.2013
+23.10.2013
+23.10.2013
+23.10.2013
+23.10.2013
+23.10.2013
+23.10.2013
+23.10.2013
+23.10.2013
+23.10.2013
+23.10.2013
+23.10.2013
+23.10.2013
+23.10.2013
+23.10.2013
+23.10.2013
+23.10.2013
+23.10.2013
+23.10.2013
+23.10.2013
+23.10.2013
+23.10.2013
+23.10.2013
+23.10.2013
+23.10.2013
+
+Inkrafttreten
+01.01.2006
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+Titel geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+
+Amtsblatt
+ABl. 16/2005
+44/2013
+44/2013
+44/2013
+44/2013
+44/2013
+44/2013
+44/2013
+44/2013
+44/2013
+44/2013
+44/2013
+44/2013
+44/2013
+44/2013
+44/2013
+44/2013
+44/2013
+44/2013
+44/2013
+44/2013
+44/2013
+44/2013
+44/2013
+44/2013
+44/2013
+44/2013
+44/2013
+44/2013
+44/2013
+44/2013
+44/2013
+44/2013
+44/2013
+44/2013
+44/2013
+
+5
