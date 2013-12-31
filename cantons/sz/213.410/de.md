@@ -1,17 +1,17 @@
 ---
 jurisdiction: "SZ"
 number: "213.410"
-title: "Verordnung über die Bereinigung der dinglichen Rechte, die Anlage und Führung des eidgenössischen Grundbuches"
+title: "Gesetz über die Bereinigung der dinglichen Rechte, die Anlage und Führung des eidgenössischen Grundbuches"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/85640/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85645/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17411"
 format: "pdf"
 ---
 
 213.410
-Verordnung über die Bereinigung der dinglichen Rechte, die Anlage und
-Führung des eidgenössischen Grundbuches 1
+Gesetz über die Bereinigung der dinglichen Rechte, die Anlage und Führung des
+eidgenössischen Grundbuches 1
 (Vom 26. Februar 1958) 2
 
 Der Kantonsrat des Kantons Schwyz, 3
@@ -34,43 +34,44 @@ Grundbuches.
 2. Beginn der Bereinigung
 
 1
+
 Bereinigung und Anlage des Grundbuches erfolgen nach Abschluss der Grundbuchvermessung.
 2
 Der Regierungsrat setzt den Beginn der Bereinigungsarbeiten in den einzelnen
 Gemeinden im Einvernehmen mit den Gemeinderäten fest.
-
 §34
 
 3. Organe
 a) Bereinigungsbeamter
 
+1
+
 Die Durchführung der Bereinigung und die Anlage des Grundbuches obliegen
 dem Grundbuchverwalter oder den vom Regierungsrat gewählten kantonalen
 Bereinigungsbeamten, die als Notare wahlfähig sein müssen.
 2
-Die kantonalen Bereinigungsbeamten erfüllen die nach Massgabe dieser Verordnung dem Grundbuchverwalter obliegenden Aufgaben. Sie sind berechtigt,
-im Rahmen des Bereinigungsverfahrens Rechtsgeschäfte öffentlich zu beurkunden.
+Die kantonalen Bereinigungsbeamten erfüllen die nach Massgabe dieses Gesetzes dem Grundbuchverwalter obliegenden Aufgaben. Sie sind berechtigt, im
+Rahmen des Bereinigungsverfahrens Rechtsgeschäfte öffentlich zu beurkunden.
 3
 Der Regierungsrat ordnet im Einvernehmen mit dem zuständigen Grundbuchverwalter den Einsatz der kantonalen Bereinigungsbeamten.
-1
-
-SRSZ 1.2.2012
-
-1
-
-213.410
 §45
 
 b) Hilfspersonal
 
+1
+
 Der Grundbuchverwalter ist befugt, für die Bereinigung und Anlage des Grundbuches Hilfspersonal anzustellen.
 2
 Diese Angestellten müssen als Notare wahlfähig sein.
-3
-Sie sind berechtigt, im Rahmen des Bereinigungsverfahrens Rechtsgeschäfte
-öffentlich zu beurkunden.
+SRSZ 1.1.2015
+
 1
 
+213.410
+3
+
+Sie sind berechtigt, im Rahmen des Bereinigungsverfahrens Rechtsgeschäfte
+öffentlich zu beurkunden.
 §5
 
 c) Grundbuchinspektor
@@ -78,12 +79,15 @@ c) Grundbuchinspektor
 Der Grundbuchinspektor hat:
 a) das Bereinigungsverfahren und die Anlage des Grundbuches zu überwachen
 und den Grundbuchverwalter in grundbuchrechtlichen Fragen zu beraten;
-b) die vom Kantonsgericht gemäss dieser Verordnung zu erlassenden Weisungen zu entwerfen und zu beantragen;
+b) die vom Kantonsgericht gemäss diesem Gesetz zu erlassenden Weisungen
+zu entwerfen und zu beantragen;
 c) das Grundbuch und die Hilfsregister vor der Inkraftsetzung zu überprüfen;
 d) dem Kantonsgericht alljährlich über den Stand des Verfahrens in den einzelnen Grundbuchkreisen zu berichten.
 §6
 
 d) Kantonsgericht
+
+1
 
 Das Kantonsgericht erlässt die erforderlichen Weisungen an die Grundbuchverwalter.
 2
@@ -92,17 +96,15 @@ des Grundbuches innert einer von ihm zu bestimmenden Frist zum Abschluss zu
 bringen.
 3
 Es beurteilt Beschwerden gegen den Grundbuchinspektor und die Grundbuchverwalter.
-1
-
 §7
 
 4. Mitwirkung des Grundbuchgeometers
 
+1
+
 Der Grundbuchverwalter kann die Mithilfe des Grundbuchgeometers beanspruchen.
 2
 Der Grundbuchgeometer ist verpflichtet, auf Ersuchen des Grundbuchverwalters bei der Bereinigung und Anlage des Grundbuches mitzuwirken.
-1
-
 §8
 
 5. Grundlagen der Bereinigung
@@ -112,7 +114,8 @@ bilden:
 a) das kantonale Grundbuch mit den Hilfsregistern,
 b) die bisherigen Konzept- und Hypothekarprotokolle und Belege,
 c) die Akten früherer Bereinigungsverfahren,
-d) die Pläne, das Flächenverzeichnis, das Eigentümerverzeichnis und das Korrelationsregister des Vermessungswerkes,
+d) die Pläne, das Flächenverzeichnis, das Eigentümerverzeichnis und das
+Korrelationsregister des Vermessungswerkes,
 e) die Verzeichnisse der öffentlichen Wege mit privater Unterhaltspflicht,
 f) die Schatzungen der kantonalen Güterschatzungskommission und die notariellen Register über die Feuerversicherungsverträge.
 2
@@ -124,8 +127,10 @@ f) die Schatzungen der kantonalen Güterschatzungskommission und die notariellen
 
 1. Anwendungsbereich
 
-Zur Feststellung der Rechtsverhältnisse an den einzelnen Grundstücken ist das
-in §§ 10-12 umschriebene Ergänzungsverfahren durchzuführen:
+1
+
+Zur Feststellung der Rechtsverhältnisse an den einzelnen Grundstücken ist
+das in §§ 10-12 umschriebene Ergänzungsverfahren durchzuführen:
 a) für die Grundstücke von Bund, Kanton, Bezirken und Gemeinden, Eisenbahnunternehmungen und Körperschaften des kantonalen Rechts sowie für
 die Kirchengüter in allen Grundbuchkreisen;
 b) für die übrigen Grundstücke, soweit die Bereinigungsverfahren nach dem
@@ -134,26 +139,26 @@ der privatrechtlichen Grunddienstbarkeiten vom 1. Juni / 9. Juli 1910 nicht
 abgeschlossen sind.
 2
 Das Kantonsgericht bestimmt, wo das frühere Bereinigungsverfahren abzuschliessen oder das Ergänzungsverfahren durchzuführen ist.
-1
-
 § 10
 
 2. Bereinigungsblätter
 
+1
+
 Der Grundbuchverwalter legt für jedes Grundstück, für welches das Ergänzungsverfahren durchzuführen ist, je ein Bereinigungsblatt an.
 2
-Sämtliche im kantonalen Grundbuch bezüglich dieser Grundstücke enthaltenen Buchungen sowie die noch vorhandenen Anmeldungen früherer Ergänzungsverfahren sind nach erfolgter Bereinigung gemäss §§ 13-48 von Amtes wegen in
-das Bereinigungsblatt zu übertragen.
+Sämtliche im kantonalen Grundbuch bezüglich dieser Grundstücke enthaltenen Buchungen sowie die noch vorhandenen Anmeldungen früherer Ergänzungsverfahren sind nach erfolgter Bereinigung gemäss §§ 13-48 von Amtes
+wegen in das Bereinigungsblatt zu übertragen.
 3
 Der Grundbuchverwalter kann auch in andern, in § 9 nicht erwähnten Fällen
 Bereinigungsblätter anlegen.
 4
 Das Kantonsgericht bestimmt die Form der Bereinigungsblätter.
-1
-
 § 11
 
 3. Aufforderung zur Anmeldung
+
+1
 
 Nach Anlage der Bereinigungsblätter in einer Gemeinde oder in einem Teil der
 Gemeinde erlässt der Grundbuchverwalter im Amtsblatt und in den übrigen
@@ -165,15 +170,13 @@ Die Bereinigungsblätter werden während der gleichen Frist auf dem Grundbuchamt
 3
 Mit der Aufforderung zur Anmeldung ist die Rechtsandrohung zu verbinden,
 dass nicht angemeldete dingliche Rechte erlöschen.
-1
-
 § 12
 
 4. Stellungnahme der Grundeigentümer
 
 Der Grundbuchverwalter unterbreitet die eingegangenen Anmeldungen den
 Grundeigentümern zur Stellungnahme.
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 3
 
@@ -196,12 +199,12 @@ c) wie die bisherigen Buchungen als Eintragungen, Vormerkungen und Anmerkungen n
 2. Nichteintragungsfähige Rechte des früheren Rechts
 
 1
-Soweit diese Verordnung für nicht eintragungsfähige altrechtliche Verhältnisse
+
+Soweit dieses Gesetz für nicht eintragungsfähige altrechtliche Verhältnisse
 nicht eine zwangsweise Löschung, Ablösung oder Umwandlung in eine eintragungsfähige Form vorschreibt, hat der Grundbuchverwalter eine freiwillige Löschung, Ablösung oder Umwandlung unter den Beteiligten anzustreben.
 2
 Kommt eine Vereinbarung zwischen den Beteiligten nicht zustande, so ist das
 nicht eintragungsfähige Recht im Grundbuch anzumerken.
-
 § 15 6
 
 3. Löschung überflüssiger und bedeutungsloser Buchungen
@@ -214,6 +217,7 @@ wenn nötig wird dafür die Löschungsbewilligung der Beteiligten oder eine rich
 a) Anordnung
 
 1
+
 Der Grundbuchverwalter hat jeden Grundeigentümer und, soweit nötig, andere
 Beteiligte zu den Fragen der §§ 13-48 einzuvernehmen und nötigenfalls einen
 Augenschein durchzuführen.
@@ -221,16 +225,14 @@ Augenschein durchzuführen.
 Die Einvernahmen sollen in der Regel in der Gemeinde stattfinden, in der die
 Bereinigung durchgeführt wird. Die Gemeinden haben für die Einvernahmen ein
 geeignetes Lokal zur Verfügung zu stellen.
-
 § 17
+1
 
 b) Protokollierung
 
-1
 Die Erklärungen des Grundeigentümers und der übrigen Beteiligten sind im
 kantonalen Grundbuch oder im Bereinigungsblatt oder in einem besonderen
 Protokoll anzugeben, insbesonders:
-
 4
 
 213.410
@@ -242,11 +244,12 @@ Bewilligung erforderlich ist,
 d) die Anerkennung einer neugefassten oder ergänzten Buchung, soweit nicht §
 18 zur Anwendung gelangt.
 2
-Geben die Beteiligten die Erklärung mündlich ab, so haben sie den bereinigten
-Grundbuchinhalt zu unterzeichnen.
+Geben die Beteiligten die Erklärung mündlich ab, so haben sie den bereinigten Grundbuchinhalt zu unterzeichnen.
 § 18
 
 5. Abschluss neuer Rechtsgeschäfte
+
+1
 
 Der Abschluss neuer Rechtsgeschäfte ist erforderlich:
 a) bei Umwandlung altrechtlicher dinglicher Rechte in eine eintragungsfähige
@@ -257,8 +260,6 @@ des ihr zugrundeliegenden Rechtsgeschäftes.
 Bei Dienstbarkeiten und Grundlasten, für die kein oder nur ein mangelhafter
 Rechtsgrundausweis vorhanden ist, soll der Grundbuchverwalter auf Abschluss
 eines neuen Rechtsgeschäftes dringen.
-1
-
 § 19
 
 6. Mitteilungen
@@ -271,10 +272,10 @@ getroffen werden, sind den Beteiligten gemäss Art. 969 ZGB anzuzeigen.
 a) Beschwerde
 
 1
+
 Alle Verfügungen des Grundbuchverwalters können von den Beteiligten innert
 30 Tagen seit der schriftlichen Mitteilung der Verfügung durch Beschwerde
-beim Kantonsgericht angefochten werden, soweit diese Verordnung nicht die
-gerichtliche Klage vorschreibt.
+beim Kantonsgericht angefochten werden, soweit dieses Gesetz nicht die gerichtliche Klage vorschreibt.
 2
 Diese Vorschrift findet auch Anwendung, wenn Streit darüber besteht, ob ein
 dingliches Recht als Dienstbarkeit oder als Grundlast oder als selbständiges,
@@ -282,19 +283,18 @@ dauerndes Recht zu behandeln ist.
 3
 Der Grundbuchverwalter führt ein Verzeichnis über alle Beschwerdefälle und
 vermerkt darin die Art der Erledigung.
-
 § 21
 
 b) Klage
 
-Kann im Bereinigungsverfahren zwischen den Beteiligten über Bestand, Inhalt,
-Umfang und Rang eines Rechtes eine Verständigung nicht erzielt werden, so hat
-der Grundbuchverwalter die gerichtliche Erledigung zu veranlassen.
-2
-In gleicher Weise hat der Grundbuchverwalter vorzugehen, wenn sich die Beteiligten über den Gesamtwert einer Grundlast nicht einigen können.
 1
 
-SRSZ 1.2.2012
+Kann im Bereinigungsverfahren zwischen den Beteiligten über Bestand, Inhalt, Umfang und Rang eines Rechtes eine Verständigung nicht erzielt werden,
+so hat der Grundbuchverwalter die gerichtliche Erledigung zu veranlassen.
+2
+In gleicher Weise hat der Grundbuchverwalter vorzugehen, wenn sich die
+Beteiligten über den Gesamtwert einer Grundlast nicht einigen können.
+SRSZ 1.1.2015
 
 5
 
@@ -304,26 +304,26 @@ SRSZ 1.2.2012
 c) Parteirollen
 
 1
-Der Grundbuchverwalter setzt der in Absatz 2 bezeichneten Partei durch eingeschriebenen Brief eine Frist von einem Monat zur gerichtlichen Geltendmachung
-ihres Anspruches an. Zugleich teilt er ihr mit, dass im Unterlassungsfalle Verzicht auf den Anspruch angenommen wird.
+
+Der Grundbuchverwalter setzt der in Absatz 2 bezeichneten Partei durch eingeschriebenen Brief eine Frist von einem Monat zur gerichtlichen Geltendmachung ihres Anspruches an. Zugleich teilt er ihr mit, dass im Unterlassungsfalle
+Verzicht auf den Anspruch angenommen wird.
 2
 Die Frist zur Klage wird angesetzt:
 a) dem Grundeigentümer, der den Bestand eines im kantonalen Grundbuch
 eingetragenen Rechtes bestreitet oder den Bestand eines bisher nicht eingetragenen oder von der bisherigen Eintragung abweichenden Rechtes behauptet;
 b) in allen andern Fällen dem Berechtigten. Ist der Berechtigte nicht bekannt,
 so wird er durch Veröffentlichung im Amtsblatt unter Androhung des Rechtsverlustes zur Klage aufgefordert.
-
 § 23 8
 
 d) Zuständigkeit
 
 1
+
 Die Klage ist bei dem nach der Schweizerischen Zivilprozessordnung zuständigen Gericht anhängig zu machen.
 2
 …
 3
 Die richterlichen Behörden teilen dem Grundbuchverwalter die Klageeinreichung und deren Erledigung von Amtes wegen mit.
-
 § 24
 
 e) Vorläufige Eintragung
@@ -339,6 +339,7 @@ Sämtliche im Verlaufe des Bereinigungsverfahrens erforderlichen Eintragungen,
 
 B. Grundeigentum
 § 26
+1
 
 1. Gemeinschaftliches Eigentum
 
@@ -347,10 +348,7 @@ Miteigentum oder als Gesamteigentum zu betrachten ist.
 2
 Bei Miteigentum ist abzuklären, zu welchen Bruchteilen die einzelnen Eigentümer berechtigt sind.
 3
-Bei Gesamteigentum ist der rechtliche Charakter des Gesamthandverhältnisses
-anzugeben.
-1
-
+Bei Gesamteigentum ist der rechtliche Charakter des Gesamthandverhältnisses anzugeben.
 6
 
 213.410
@@ -358,8 +356,8 @@ anzugeben.
 
 2. Bezeichnung des heutigen Eigentümers
 
-Sind Grundstücke nicht auf den Namen des heutigen Eigentümers im kantonalen Grundbuch eingetragen, so veranlasst der Grundbuchverwalter die Beteiligten zur Vornahme der erforderlichen Übertragungen. Weigern sie sich, so trägt er
-den heutigen Eigentümer von Amtes wegen ein.
+Sind Grundstücke nicht auf den Namen des heutigen Eigentümers im kantonalen Grundbuch eingetragen, so veranlasst der Grundbuchverwalter die Beteiligten zur Vornahme der erforderlichen Übertragungen. Weigern sie sich, so trägt
+er den heutigen Eigentümer von Amtes wegen ein.
 § 28
 
 3. Stockwerkeigentum
@@ -379,7 +377,8 @@ C. Dienstbarkeiten und Grundlasten
 Bei den im kantonalen Grundbuch eingetragenen Dienstbarkeiten und Grundlasten hat der Grundbuchverwalter insbesondere zu prüfen:
 a) ob das beschränkte dingliche Recht als Dienstbarkeit oder als Grundlast
 (Grunddienstbarkeit oder Personaldienstbarkeit, Realgrundlast oder Personalgrundlast) zu behandeln sei;
-b) ob eine Dienstbarkeit mit dem Inhalt einer gesetzlichen Eigentumsbeschränkung des Privatrechtes übereinstimme und deshalb gelöscht werden könne;
+b) ob eine Dienstbarkeit mit dem Inhalt einer gesetzlichen Eigentumsbeschränkung des Privatrechtes übereinstimme und deshalb gelöscht werden
+könne;
 c) ob eine Dienstbarkeit oder Grundlast alles Interesse für den Berechtigten
 verloren habe;
 d) ob sich mehrere Eintragungen im kantonalen Grundbuch auf die gleiche
@@ -395,7 +394,7 @@ a) Eigentumsbeschränkungen
 Altrechtliche Veräusserungsverbote, Grundpfandbeschränkungen, Erbteilungserklärungen und dgl., Zug-, Kaufs-, Vorkaufs- und Rückkaufsrechte sind ohne
 Rücksicht auf den Fortbestand schuldrechtlicher Verhältnisse von Amtes wegen
 zu löschen.
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 7
 
@@ -404,30 +403,31 @@ SRSZ 1.2.2012
 
 b) Eigentumsrechte an Pflanzen auf fremdem Boden
 
+1
+
 Eigentumsrechte an Pflanzen auf fremdem Boden sind im Einverständnis der
 Beteiligten entweder abzulösen oder als übertragbare Dienstbarkeiten gemäss
 Art. 781 ZGB zugunsten des Pflanzeneigentümers einzutragen.
 2
 Können sich die Beteiligten nicht verständigen, wird das Recht angemerkt.
-1
-
 § 32
 
 c) Charakter altrechtlicher Dienstbarkeiten und Grundlasten
 
 Altrechtliche Dienstbarkeiten und Grundlasten sind als Grunddienstbarkeiten
-oder Realgrundlasten zu behandeln, soweit sich aus dem bisherigen Grundbucheintrag oder dem schuldrechtlichen Grundgeschäft nicht die Errichtung zugunsten einer bestimmten Person ergibt.
+oder Realgrundlasten zu behandeln, soweit sich aus dem bisherigen Grundbucheintrag oder dem schuldrechtlichen Grundgeschäft nicht die Errichtung
+zugunsten einer bestimmten Person ergibt.
 § 33
 
 d) Zehnten und Grundzinse
 
 1
+
 Zehnten und Grundzinse des früheren Rechtes, welche nach geltendem Recht
 nicht als Grundlasten eingetragen werden können, sind abzulösen.
 2
-Die Vorschriften des Zivilgesetzbuches über die Ablösung von Grundlasten sind
-dabei sinngemäss anwendbar.
-
+Die Vorschriften des Zivilgesetzbuches über die Ablösung von Grundlasten
+sind dabei sinngemäss anwendbar.
 § 34
 
 3. Wegdienstbarkeiten
@@ -440,20 +440,20 @@ nicht deutlich ergibt, dass das Wegrecht zugleich zugunsten bestimmter Grundstü
 4. Bereinigung der Verzeichnisse öffentlicher Wege mit privater
 Unterhaltspflicht
 
+1
+
 Die Gemeinden sind verpflichtet, bei der Einführung des eidgenössischen
 Grundbuches ihre Verzeichnisse über die öffentlichen Wege mit privater Unterhaltspflicht zu bereinigen.
 2
 Wege und Strassen, welche als Eigentum der Gemeinden oder Bezirke vermessen wurden, sind als deren Eigentum im Grundbuch einzutragen.
 3
 Das Kantonsgericht erlässt die für die einheitliche Gestaltung der Verzeichnisse erforderlichen Weisungen.
-1
-
 § 36
 
 5. Gesamtwertangabe bei Grundlasten
 
-Enthält das kantonale Grundbuch keine Angaben des Gesamtwertes einer Grundlast, so sind die Beteiligten verhalten, dem Grundbuchverwalter den Gesamtwert
-mitzuteilen.
+Enthält das kantonale Grundbuch keine Angaben des Gesamtwertes einer
+Grundlast, so sind die Beteiligten verhalten, dem Grundbuchverwalter den Gesamtwert mitzuteilen.
 8
 
 213.410
@@ -468,14 +468,14 @@ Im Anschluss an die Bereinigung des Eigentums, der Dienstbarkeiten, Grundlasten,
 2. Ablösung des überlangenden Kapitals
 a) innerhalb der Sicherheitsgrenze
 
-Überlangende Grundpfandrechte, die sich auf dem primär haftenden Grundstück
-innerhalb der Sicherheitsgrenze befinden, sind vom Grundbuchverwalter auf den
-subsidiär haftenden Grundstücken von Amtes wegen zu löschen.
+Überlangende Grundpfandrechte, die sich auf dem primär haftenden Grundstück innerhalb der Sicherheitsgrenze befinden, sind vom Grundbuchverwalter
+auf den subsidiär haftenden Grundstücken von Amtes wegen zu löschen.
 § 39
 
 aa) Bestimmung der Sicherheitsgrenze
 
 1
+
 Als Sicherheitsgrenze gilt bei landwirtschaftlichen Grundstücken der Schätzungswert gemäss Bundesgesetz über die Entschuldung landwirtschaftlicher
 Heimwesen, bei nicht landwirtschaftlichen Grundstücken der Steuerschatzungswert.
 2
@@ -483,17 +483,16 @@ Massgebend sind die im Zeitpunkt der Löschung geltenden Schätzungsprotokolle d
 der Grundbuchverwalter eine Schätzung durch die Kommission zu veranlassen,
 wenn die Grundpfandgläubiger der Löschung des überlangenden Kapitals nicht
 schriftlich zustimmen.
-
 § 40
 
 bb) Rechtsmittel
 
 1
-Die Löschung ist den aus dem Grundpfand Berechtigten schriftlich mitzuteilen. Diese können innert 30 Tagen mittels Beschwerde an den Regierungsrat die
-Eigenschaft des Grundstückes als landwirtschaftliches oder nicht landwirtschaftliches oder die Schatzungssumme anfechten.
+
+Die Löschung ist den aus dem Grundpfand Berechtigten schriftlich mitzuteilen. Diese können innert 30 Tagen mittels Beschwerde an den Regierungsrat
+die Eigenschaft des Grundstückes als landwirtschaftliches oder nicht landwirtschaftliches oder die Schatzungssumme anfechten.
 2
 Der Regierungsrat kann von Amtes wegen eine Expertise anordnen.
-
 § 41
 
 b) ausserhalb der Sicherheitsgrenze
@@ -508,7 +507,7 @@ bb) Umwandlung in Gesamtpfandrechte
 
 Gehören die primär und subsidiär haftenden Grundstücke dem gleichen Eigentümer, so ist die Pfandforderung als Gesamtpfandrecht gemäss Art. 798 Abs. 1
 ZGB im Grundbuch einzutragen. Gleichzeitig sind die Überlangungen zu löschen.
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 9
 
@@ -516,6 +515,8 @@ SRSZ 1.2.2012
 § 43 9
 
 cc) Abzahlung der Grundpfandschuld
+
+1
 
 Gehören die Grundstücke verschiedenen Eigentümern, so fordert der Grundbuchverwalter den Eigentümer des primär haftenden Grundstückes auf, die
 Pfandschuld innert drei Monaten nebst den ausstehenden pfandversicherten
@@ -525,21 +526,19 @@ Die Schwyzer Kantonalbank ist verpflichtet, solche Grundpfandforderungen
 zum Nennwert nebst den pfandversicherten Zinsguthaben zu übernehmen.
 3
 Die Überlangungen sind in jedem Falle zu löschen.
-1
-
 § 44
 
 3. Aufhebung von Pfandrechten mit verschiedenem
 Pfandhaftumfang
 
 1
+
 Gesamtpfandrechte mit unterschiedlichem Pfandhaftumfang sind nach Möglichkeit auf alle mitverpfändeten Grundstücke auszudehnen oder es ist die
-Pfandsumme aufzuteilen und bei landwirtschaftlichen Grundstücken nach Massgabe des Schätzungswertes, bei andern Grundstücken nach Massgabe des Steuerwertes auf die einzelnen Grundstücke zu verlegen, unter tunlicher Wahrung
-des Ranges.
+Pfandsumme aufzuteilen und bei landwirtschaftlichen Grundstücken nach Massgabe des Schätzungswertes, bei andern Grundstücken nach Massgabe des
+Steuerwertes auf die einzelnen Grundstücke zu verlegen, unter tunlicher Wahrung des Ranges.
 2
 Der Schuldner ist befugt, bei Weigerung des Gläubigers das Pfandrecht mit
 einer Kündigungsfrist von drei Monaten abzulösen.
-
 § 45 10
 
 4. Umwandlung altrechtlicher Pfandrechte
@@ -576,19 +575,21 @@ II. Anlage und Führung des Grundbuches
 1. Anlage des Hauptbuches
 a) Grundsatz
 
+1
+
 Die bestehenden Hauptbücher werden in Buchform geführt.
 Die Hauptbücher des eidgenössischen Grundbuches werden in Kartothekform
 geführt.
-1
 2
 
 § 50
 
 b) Liegenschaftsbeschreibung
 
+1
+
 Die Liegenschaftsbeschreibung wird in das Hauptbuchblatt aufgenommen.
 Bei Verwendung von Kollektivblättern sind besondere Liegenschaftsbeschreibungen herzustellen.
-1
 2
 
 § 51 13
@@ -596,6 +597,7 @@ Bei Verwendung von Kollektivblättern sind besondere Liegenschaftsbeschreibungen
 c) Grundbuch- und Planparzelle
 
 1
+
 Grundbuch- und Planparzellen haben ihrem Umfang nach und in der Numerierung übereinzustimmen.
 2
 Umfasst eine in das kantonale Grundbuch aufgenommene Liegenschaft mehrere Planparzellen oder setzt sich die Planparzelle aus mehreren Grundbuchparzellen zusammen, so ist das Verfahren über Teilung oder Vereinigung von Liegenschaften gemäss Art. 153-158 der eidgenössischen Grundbuchverordnung
@@ -604,7 +606,6 @@ durchzuführen.
 Wenn eine Vereinigung mehrerer Liegenschaften zu einer der Planparzelle
 entsprechenden Grundbuchparzelle nicht durchgeführt werden kann, so ist der
 Grundbuchplan zu ändern.
-
 § 52
 
 d) Selbständige Numerierung
@@ -617,22 +618,23 @@ Kollektivblätter zusammengefasst.
 
 e) Verweisungen
 
-In der Rubrik «alte Nummern» des Hauptbuchblattes wird die bisherige Nummer
-des kantonalen Grundbuches oder Bereinigungsblattes eingetragen.
+In der Rubrik «alte Nummern» des Hauptbuchblattes wird die bisherige Nummer des kantonalen Grundbuches oder Bereinigungsblattes eingetragen.
 §§ 54 - 55 14
 § 56
 
 2. Urkundenprotokoll
 
-Der Notar führt ein Urkundenprotokoll, in welches alle Eintragungen, Vormerkungen und Anmerkungen aufgenommen werden, welche im Grundbuch zu
-verbuchen sind.
 1
 
-SRSZ 1.2.2012
+Der Notar führt ein Urkundenprotokoll, in welches alle Eintragungen, Vormerkungen und Anmerkungen aufgenommen werden, welche im Grundbuch zu
+verbuchen sind.
+SRSZ 1.1.2015
 
 11
 
 213.410
+2
+
 Die Einschreibung in das Urkundenprotokoll gilt zugleich als Anmeldung zur
 Eintragung in das Grundbuch, soweit in der Urkunde nicht ausdrücklich etwas
 anderes bestimmt wird.
@@ -641,18 +643,17 @@ Das Urkundenprotokoll ist zugleich Belegsammlung.
 4
 Das Kantonsgericht erteilt den Notariaten Weisungen über die Anlage und
 Führung des Urkundenprotokolls und bestimmt, welche Belege separat zu ordnen sind.
-2
-
 § 57
 
 3. Hilfsregister
+
+1
 
 Eigentümerverzeichnis und Gläubigerregister werden gemeindeweise in Kartothekform geführt.
 2
 Die übrigen durch die eidgenössische Grundbuchverordnung vorgeschriebenen
 Register werden unter Verwendung der amtlichen Formulare für den ganzen
 Grundbuchkreis geführt.
-1
 
 2. Aufnahme der Grundstücke
 § 58
@@ -665,6 +666,8 @@ Schutthalden, Firnen und Gletscher.
 
 2. Eisenbahngrundstücke
 
+1
+
 Bis zur Einführung eines besonderen Grundbuches für die dem öffentlichen
 Verkehr dienenden Eisenbahnen werden die Eisenbahngrundstücke in das
 Grundbuch aufgenommen.
@@ -672,8 +675,6 @@ Grundbuch aufgenommen.
 Die für diese Grundstücke anzulegenden Hauptbuchblätter sind mit der Bezeichnung «Eisenbahngrundstück» zu versehen.
 3
 Die Eintragung von Pfandrechten auf den Blättern von Eisenbahngrundstücken, für welche das Bundesrecht ein besonderes Pfandbuch vorsieht, ist unzulässig. Die Pfandrechtskolonne des Hauptbuchblattes ist mit einem entsprechenden Vermerk zu sperren.
-1
-
 § 60
 
 3. Korporationsgrundstücke
@@ -686,7 +687,8 @@ Das Grundbuchrecht des Zivilgesetzbuches findet auf Grundstücke von Korporation
 
 1. Anmerkung öffentlich-rechtlicher Eigentumsbeschränkungen
 
-Öffentlichrechtliche Eigentumsbeschränkungen sowie die Aufhebung oder Verminderung solcher Beschränkungen können auf Begehren der zuständigen Behörde im Grundbuch angemerkt werden.
+Öffentlichrechtliche Eigentumsbeschränkungen sowie die Aufhebung oder Verminderung solcher Beschränkungen können auf Begehren der zuständigen
+Behörde im Grundbuch angemerkt werden.
 12
 
 213.410
@@ -701,6 +703,7 @@ Anmerkungsfähig sind öffentlichrechtliche Sondernutzungsrechte und dgl. an
 3. Anmerkung von öffentlichen Wegen mit privater Unterhaltspflicht
 
 1
+
 Öffentliche Wege mit privater Unterhaltspflicht sind von Amtes wegen im
 Grundbuch anzumerken.
 2
@@ -710,6 +713,8 @@ III. Inkraftsetzung des Grundbuches
 § 65
 
 1. Öffentliche Auflage, Einsprachen
+
+1
 
 Sind sämtliche Hauptbuchblätter für eine Gemeinde oder einen Teil der Gemeinde angelegt und die Hilfsregister erstellt, so hat der Grundbuchverwalter
 Hauptbuch und Hilfsregister für 4 Wochen öffentlich aufzulegen. Die Auflage ist
@@ -723,13 +728,12 @@ dem Grundbuch hervorgehen.
 Innert 4 Wochen von der Publikation an kann jedermann, der ein Interesse
 glaubhaft macht, Einsprache erheben. Mit der Einsprache kann nur geltend
 gemacht werden, dass Übertragungen aus dem kantonalen Grundbuch oder den
-Bereinigungsblättern in das eidgenössische Grundbuch unrichtig oder lückenhaft
-vorgenommen wurden. Die Anmeldung neuer Rechte oder Lasten ist ausgeschlossen.
-1
-
+Bereinigungsblättern in das eidgenössische Grundbuch unrichtig oder lückenhaft vorgenommen wurden. Die Anmeldung neuer Rechte oder Lasten ist ausgeschlossen.
 § 66 16
 
 2. Verfügung des Kantonsgerichtes
+
+1
 
 Nach Abschluss des Einspracheverfahrens überprüft der Grundbuchinspektor
 Hauptbuch und Hilfsregister und beantragt dem Kantonsgericht die Inkraftsetzung des Grundbuches.
@@ -737,25 +741,26 @@ Hauptbuch und Hilfsregister und beantragt dem Kantonsgericht die Inkraftsetzung 
 Das Kantonsgericht veröffentlicht seinen Beschluss im Amtsblatt. Es gibt dem
 Regierungsrat und dem Eidgenössischen Justiz- und Polizeidepartement davon
 Kenntnis.
-1
-
 § 67
 
 3. Schliessung des kantonalen Grundbuches
 
 1
-Auf den Tag des Inkrafttretens des eidgenössischen Grundbuches ist das kantonale Grundbuch zu schliessen.
+
+Auf den Tag des Inkrafttretens des eidgenössischen Grundbuches ist das
+kantonale Grundbuch zu schliessen.
 2
 Die bisherigen Bücher und die Bereinigungsbelege sind zu archivieren.
-3
-Das Kantonsgericht bestimmt, welche Belege nach Ablauf von 10 Jahren seit
-Inkraftsetzung des eidgenössischen Grundbuches vernichtet werden können.
-
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 13
 
 213.410
+3
+
+Das Kantonsgericht bestimmt, welche Belege nach Ablauf von 10 Jahren seit
+Inkraftsetzung des eidgenössischen Grundbuches vernichtet werden können.
+
 IV. Übergangs- und Schlussbestimmungen
 §§ 68 - 70 17
 § 71
@@ -764,48 +769,101 @@ IV. Übergangs- und Schlussbestimmungen
 
 Der Regierungsrat setzt die Gebühren fest, welche der Grundbuchverwalter für
 die Bereinigung und Anlage des Grundbuches erheben darf.
-§ 72
+§ 72 18
 
-4. Vollzug
+4. Referendum, Publikation, Inkrafttreten
 
-Der Regierungsrat ist mit dem Vollzug beauftragt.18
 1
-GS 14-82 mit Änderungen vom 13. April 1967 (GS 15-386), vom 4. Dezember 1970 (GS 15822), vom 13. Januar 1972 (GS 16-112), vom 14. September 1978 (EG zum ZGB, GS 17-96),
-vom 18. November 2009 (Justizverordnung, GS 22-82s) und vom 23. November 2011 (Umsetzung Teilrevision ZGB, GS 23-18c).
+
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
+2
+Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+3
+Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
+des Inkrafttretens.19
+
+1
+
+Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
+14-82 mit Änderungen vom 13. April 1967 (GS 15-386), vom 4. Dezember 1970 (GS 15-822),
+vom 13. Januar 1972 (GS 16-112), vom 14. September 1978 (EG zum ZGB, GS 17-96), vom 18.
+November 2009 (Justizverordnung, GS 22-82s), vom 23. November 2011 (Umsetzung Teilrevision
+ZGB, GS 23-18c) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS
+23-97).
 2
 Vom Bundesrat genehmigt am 11. Juli 1958.
 3
+
 Ingress in der Fassung vom 23. November 2011.
+
 4
+
 Fassung vom 4. Dezember 1970.
+
 5
+
 Abs. 2 in der Fassung vom 14. September 1978.
+
 6
+
 Fassung vom 23. November 2011.
+
 7
+
 Abs. 1 in der Fassung vom 23. November 2011.
+
 8
+
 Abs. 1 in der Fassung vom und Abs. 2 aufgehoben am 18. November 2009.
+
 9
+
 Abs. 2 in der Fassung vom 23. November 2011.
+
 10
+
 Abs. 3 aufgehoben am 23. November 2011.
+
 11
+
 Fassung vom 23. November 2011.
+
 12
+
 Abs. 1 in der Fassung vom 13. Januar 1972. Abs. in der Fassung vom 23. November 2011.
+
 13
+
 Abs. 2 in der Fassung vom 23. November 2011.
-14
-Aufgehoben am 23. November 2011.
-15
-Aufgehoben am 14. September 1978.
-16
-Abs. 1 in der Fassung vom 23. November 2011.
-17
-Aufgehoben am 14. September 1978.
-18
-Änderungen vom 18. November 2009 sind am 1. Januar 2011 (Abl 2010 1508) und vom 23.
-November 2011 (Abl 2012 238) in Kraft getreten.
 
 14
+
+Aufgehoben am 23. November 2011.
+
+15
+
+Aufgehoben am 14. September 1978.
+
+16
+
+Abs. 1 in der Fassung vom 23. November 2011.
+
+17
+
+Aufgehoben am 14. September 1978.
+
+18
+
+Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
+
+14
+
+213.410
+19
+
+Änderungen vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), vom 23. November 2011 (Abl 2012 238) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in
+Kraft getreten.
+
+SRSZ 1.1.2015
+
+15
