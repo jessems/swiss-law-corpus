@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "805"
 title: "Verordnung über die universitären Medizinalberufe"
 lang: "de"
-version: "2013-12-01"
-source: "https://www.lexfind.ch/tolv/59058/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/59059/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11179"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 805
 Verordnung
 über die universitären Medizinalberufe
-vom 28. April 2009* (Stand 1. Dezember 2013)
+vom 28. April 2009* (Stand 1. Januar 2014)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 16 Absatz 1, 17 Absatz 2, 20 Absätze 1c und 2, 21, 22 Absatz 1,
@@ -60,46 +60,48 @@ Zuständigkeiten
 Für Entscheide im Zusammenhang mit der Berufsausübungs-, der Stellvertreter- und
 der Assistentenbewilligung sowie der Führung einer Zweigpraxis sind zuständig
 a. die Dienststelle Gesundheit bei Ärztinnen und Ärzten, Apothekerinnen und Apothekern, Zahnärztinnen und -ärzten sowie Chiropraktorinnen und Chiropraktoren,
-b. die Dienststelle Lebensmittelkontrolle und Veterinärwesen bei Tierärztinnen und
--ärzten. 3
+b. der Veterinärdienst 3 bei Tierärztinnen und -ärzten. 4
 2
-
 Die zuständige Dienststelle gemäss Absatz 1 ist zudem für die Publikation der erteilten
-Bewilligungen, der Entzüge oder des anderweitigen Erlöschens von Bewilligungen gemäss § 21 des Gesundheitsgesetzes vom 13. September 2005 4 zuständig. Sie meldet
+Bewilligungen, der Entzüge oder des anderweitigen Erlöschens von Bewilligungen gemäss § 21 des Gesundheitsgesetzes vom 13. September 2005 5 zuständig. Sie meldet
 dem Eidgenössischen Departement des Innern die Erteilung, die Verweigerung, den
-Entzug und jede Änderung der Bewilligung zur selbständigen Berufsausübung, insbesondere jede Einschränkung der Bewilligung zur Berufsausübung sowie Disziplinarmassnahmen. 5
+Entzug und jede Änderung der Bewilligung zur selbständigen Berufsausübung, insbesondere jede Einschränkung der Bewilligung zur Berufsausübung sowie Disziplinarmassnahmen. 6
 3
 
-Für die Befreiung von Ärztinnen und Ärzten, Apothekerinnen und Apothekern, Zahnärztinnen und -ärzten sowie von Chiropraktorinnen und Chiropraktoren vom Berufsgeheimnis im Sinn von Artikel 321 Ziffer 2 des Schweizerischen Strafgesetzbuches 6 ist
-die Dienststelle Gesundheit zuständig. 7
+Für die Befreiung von Ärztinnen und Ärzten, Apothekerinnen und Apothekern, Zahnärztinnen und -ärzten sowie von Chiropraktorinnen und Chiropraktoren vom Berufsgeheimnis im Sinn von Artikel 321 Ziffer 2 des Schweizerischen Strafgesetzbuches 7 ist
+die Dienststelle Gesundheit zuständig. 8
 
 §4
 
 Bewilligungsgesuch
-Das Bewilligungsgesuch ist einzureichen:
-a. der Dienststelle Gesundheit in den Berufen gemäss § 3 Absatz 1a,
-b. der Dienststelle Lebensmittelkontrolle und Veterinärwesen im Beruf gemäss § 3 Absatz 1b. 8
+
 1
 
+Das Bewilligungsgesuch ist einzureichen:
+a. der Dienststelle Gesundheit in den Berufen gemäss § 3 Absatz 1a,
+b. dem Veterinärdienst im Beruf gemäss § 3 Absatz 1b. 9
 2
+
 Dem Gesuch sind beizufügen:
 a. das entsprechende Diplom, bei Ärztinnen und Ärzten sowie Chiropraktorinnen und
 Chiropraktoren zudem die Weiterbildungstitel,
 b. ein Auszug aus dem Zentralstrafregister oder ein gleichwertiges Dokument des Herkunftsstaates,
 
 3
-
+Gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563), wurde in
+den §§ 3 und 4 die Bezeichnung «Dienststelle Lebensmittelkontrolle und Veterinärwesen» durch «Veterinärdienst» ersetzt.
+4
 Fassung gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34).
+5
 SRL Nr. 800. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-Fassung gemäss Änderung vom 29. Oktober 2013, in Kraft seit dem 1. Dezember 2013 (G 2013 570).
 6
-SR 311.0
+Fassung gemäss Änderung vom 29. Oktober 2013, in Kraft seit dem 1. Dezember 2013 (G 2013 570).
 7
-Fassung gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34).
+SR 311.0
 8
 Fassung gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34).
-4
-5
+9
+Fassung gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34).
 
 Nr. 805
 
@@ -109,7 +111,7 @@ c. Unterlagen über eine genügende Berufshaftpflichtversicherung oder über and
 gleichwertige Sicherheiten. Ausserdem ist die Praxis- oder Betriebsadresse anzugeben.
 3
 Bei ausländischen Diplomen oder ausländischen Weiterbildungstiteln ist zusätzlich die
-Anerkennung der Medizinalberufekommission gemäss dem Bundesgesetz über die universitären Medizinalberufe (Medizinalberufegesetz) vom 23. Juni 2006 9 einzureichen.
+Anerkennung der Medizinalberufekommission gemäss dem Bundesgesetz über die universitären Medizinalberufe (Medizinalberufegesetz) vom 23. Juni 2006 10 einzureichen.
 4
 
 Die zuständige Dienststelle gemäss Absatz 1 kann weitere Unterlagen verlangen.
@@ -118,21 +120,21 @@ Die zuständige Dienststelle gemäss Absatz 1 kann weitere Unterlagen verlangen.
 
 Kantonale Aufsichtsbehörden
 
-Die zuständige Dienststelle 10 gemäss § 3 Absatz 1 beaufsichtigt Personen, die im Kanton einen universitären Medizinalberuf fachlich selbständig ausüben.
+Die zuständige Dienststelle 11 gemäss § 3 Absatz 1 beaufsichtigt Personen, die im Kanton einen universitären Medizinalberuf fachlich selbständig ausüben.
 
 §6
 
-Berufsbezeichnungen und Titel 11
+Berufsbezeichnungen und Titel 12
 Für die Berufsbezeichnungen gelten die Bestimmungen des eidgenössischen Medizinalberufegesetzes und der bundesrätlichen Verordnung über Diplome, Ausbildung, Weiterbildung und Berufsausübung in den universitären Medizinalberufen vom 27. Juni
-2007 12.
+2007 13.
 
 1
 
 2
 Akademische Titel sind so zu verwenden, wie sie verliehen wurden. Titel, die über die
-akademische Qualifikation täuschen können, dürfen nur unter Nennung des Namens oder des Ortes der verleihenden Hochschule oder des Herkunftsstaates verwendet werden. 13
+akademische Qualifikation täuschen können, dürfen nur unter Nennung des Namens oder des Ortes der verleihenden Hochschule oder des Herkunftsstaates verwendet werden. 14
 
-§ 7 14
+§ 7 15
 
 Meldepflichten
 Eröffnung, Verlegung und Aufgabe der Praxis oder der Apotheke sind der zuständigen
@@ -149,27 +151,28 @@ einzureichen, welche diese Bewilligung erteilt hat.
 
 Angehörige ausländischer Staaten, die aufgrund staatsvertraglicher Bestimmungen
 während längstens 90 Tagen pro Kalenderjahr einen universitären Medizinalberuf in der
-9
+
+10
 
 SR 811.11. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde in
 den §§ 5 und 7 die Bezeichnung «zuständige Behörde» durch «zuständige Dienststelle» ersetzt.
-11
-Fassung gemäss Änderung vom 16. März 2012, in Kraft seit dem 1. Mai 2012 (G 2012 83).
 12
-SR 811.112.0. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+Fassung gemäss Änderung vom 16. März 2012, in Kraft seit dem 1. Mai 2012 (G 2012 83).
 13
-Eingefügt durch Änderung vom 16. März 2012, in Kraft seit dem 1. Mai 2012 (G 2012 83).
+SR 811.112.0. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 14
+Eingefügt durch Änderung vom 16. März 2012, in Kraft seit dem 1. Mai 2012 (G 2012 83).
+15
 Fassung gemäss Änderung vom 29. Oktober 2013, in Kraft seit dem 1. Dezember 2013 (G 2013 570).
-10
+11
 
 4
 
 Nr. 805
 
 Schweiz ohne Bewilligung selbständig ausüben dürfen, müssen sich gemäss dem Verfahren melden, das im Bundesgesetz über die Meldepflicht und die Nachprüfung der
-Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen vom 14. Dezember 2012 15 festgelegt ist.
+Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen vom 14. Dezember 2012 16 festgelegt ist.
 4
 
 Dienstleistungserbringerinnen und -erbringer nach den Absätzen 2 und 3 dürfen ihren
@@ -187,7 +190,6 @@ enthalten.
 1
 
 2
-
 Für die Aufzeichnungen über die abgegebenen und die hergestellten Arzneimittel gelten die Bestimmungen der eidgenössischen und der kantonalen Heilmittelgesetzgebung.
 
 §9
@@ -215,10 +217,11 @@ b. die Betreibung als offensichtlich aussichtslos gilt.
 Die Betreibung gilt dann als offensichtlich aussichtslos, wenn in den vorausgegangenen zwei Jahren gegenüber dem Patienten oder der Patientin ein Verlustschein ausgestellt wurde.
 
 4
+
 Vorbehalten bleiben die Unterhalts- und Unterstützungspflichten der Angehörigen und
 der Verwandten.
 
-15
+16
 
 SR 935.01
 
@@ -260,7 +263,7 @@ Grundsätzen der Chiropraktik.
 Sie dürfen
 a. Röntgenbilder des Bewegungsapparates anfertigen,
 b. im Rahmen der Berufsausübung diejenigen Arzneimittel anwenden, die von der
-Dienststelle Gesundheit bezeichnet werden 16.
+Dienststelle Gesundheit bezeichnet werden 17.
 3
 
 Sie dürfen keine Arzneimittel der Abgabekategorien A, B, C und D abgeben. Sie sind
@@ -282,7 +285,7 @@ für die Herstellung und den Grosshandel gemäss der Heilmittelgesetzgebung des
 Bundes,
 d. unter Einhaltung der Vorschriften der Chemikaliengesetzgebung mit Chemikalien
 umzugehen,
-16
+17
 
 Fassung gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34).
 
@@ -376,13 +379,13 @@ Organentnahme
 Die Entnahme von Organen, Geweben oder Zellen menschlichen oder tierischen
 Ursprungs sowie der Umgang mit daraus hergestellten Produkten (Transplantationsprodukte), die zur Transplantation auf den Menschen bestimmt sind, richten sich nach den
 Bestimmungen des Bundesgesetzes über die Transplantation von Organen, Geweben
-oder Zellen (Transplantationsgesetz) vom 8. Oktober 2004 17.
+oder Zellen (Transplantationsgesetz) vom 8. Oktober 2004 18.
 2
 Unabhängige Instanz im Sinn von Artikel 13 Absatz 2i des Transplantationsgesetzes
 für die Zustimmung zur Entnahme von Organen, Geweben oder Zellen ist die kantonale
 Ethikkommission.
 
-17
+18
 
 SR 810.21. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
@@ -409,7 +412,7 @@ soweit die Gesetzgebung nichts anderes vorsieht.
 
 Aufhebung eines Erlasses
 
-Die Verordnung über die Medizinalpersonen vom 17. Dezember 1985 18 wird aufgehoben.
+Die Verordnung über die Medizinalpersonen vom 17. Dezember 1985 19 wird aufgehoben.
 
 § 23
 
@@ -422,6 +425,6 @@ Im Namen des Regierungsrates
 Der Präsident: Max Pfister
 Der Staatsschreiber: Markus Hodel
 
-18
+19
 
 G 1985 192 (SRL Nr. 805)
