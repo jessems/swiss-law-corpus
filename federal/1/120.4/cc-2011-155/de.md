@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/155"
 title: "Verordnung vom 4. März 2011 über die Personensicherheitsprüfungen (PSPV)"
 short: "PSPV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/155/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-155-20130101-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/155/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-155-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 120.4
 
 (PSPV)
-vom 4. März 2011 (Stand am 1. Januar 2013)
+vom 4. März 2011 (Stand am 1. Januar 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 19 Absätze 1, 3 und 4, 21 Absätze 1, 4 und 5 sowie 30 des
@@ -155,7 +155,7 @@ ausgerüstet werden;
 c.
 
 Angehörige der Armee, wenn:
-1. ernst zunehmende Anzeichen oder Hinweise bestehen, dass diese sich
+1. ernstzunehmende Anzeichen oder Hinweise bestehen, dass diese sich
 selbst oder Dritte mit der persönlichen Waffe gefährden könnten, oder
 2. Anzeichen oder Hinweise auf einen drohenden Missbrauch der persönlichen Waffe durch sie oder durch Dritte bestehen.
 
@@ -986,7 +986,8 @@ Risikomanager/innen der Departemente und der Bundeskanzlei
 
 Bereinigt gemäss Ziff. II der V vom 9. März 2012 (AS 2012 1153), Art. 15 Ziff. 1 der
 V vom 17. Okt. 2012 über die elektronische Kriegführung und die Funkaufklärung
-(AS 2012 5527) und Ziff. I 1 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3631).
+(AS 2012 5527), Ziff. I 1 der V vom 15. Juni 2012 (Neugliederung der Departemente)
+(AS 2012 3631) und Ziff. I 1 der V vom 4. Sept. 2013 (Reorganisation im Bereich Lebensmittelsicherheit und Veterinärwesen), in Kraft seit 1. Jan. 2014 (AS 2013 3041).
 
 15
 
@@ -1036,19 +1037,19 @@ Parlamentsgeschäfte, Stv. und Mitarbeiter/innen
 
 Bundesamt für Gesundheit
 
-Kader der Abteilungen Lebensmittelsicherheit,
-Strahlenschutz und Chemikalien
+Kader der Abteilungen Strahlenschutz und
+Chemikalien
 
 Bundesarchiv
 
 sämtliche
 
-Bundesamt für
+Bundesamt für Lebensmittelsicherheit und
 Veterinärwesen
 
-Direktor/in des Instituts für Viruskrankheiten und
-Immunprophylaxe IVI und Stv.
-Leiter/in Biosicherheit des Instituts für Viruskrankheiten und Immunprophylaxe IVI
+Direktor/in des Instituts für Virologie und
+Immunologie (IVI) und
+Stv. Leiter/in Biosicherheit IVI
 
 16
 
@@ -1123,7 +1124,10 @@ Chef/in Stab der Amtsleitung und Stv.
 Chef/in Information und Kommunikation und
 Stv.
 Abteilungschefinnen/Abteilungschefs und Stv.
-
+Mitarbeiter/innen mit Zugang zu Informationen
+und Material ab Klassifizierungsstufe
+VERTRAULICH oder zu militärischen Anlagen
+ab Schutzzone 2
 17
 
 120.4
@@ -1134,10 +1138,6 @@ Sicherheit der Eidgenossenschaft
 
 Funktionen
 
-Mitarbeiter/innen mit Zugang zu Informationen
-und Material ab Klassifizierungsstufe
-VERTRAULICH oder zu militärischen Anlagen
-ab Schutzzone 2
 Adjunktinnen/Adjunkte der Direktionsbereichsleiter/innen
 Assistentinnen/Assistenten der Direktionsmitglieder
 Adjunktinnen/Adjunkte der Abteilungschefinnen/Abteilungschefs
@@ -1206,9 +1206,14 @@ militärisches Personal nach Artikel 47 MG
 
 GS-VBS
 Support Chef/in VBS und GS
-18
 
 Sekretärinnen/Sekretäre Chef/in VBS und GS
+
+Stab Chef/in VBS
+
+Chef/in und Stv.
+
+18
 
 120.4
 
@@ -1218,7 +1223,6 @@ Verwaltungseinheiten
 
 Funktionen
 
-Stab Chef/in VBS
 – Nachrichtendienstliche
 Aufsicht
 – Bundesratsgeschäfte
@@ -1226,7 +1230,6 @@ Aufsicht
 – Planung / Controlling
 – Inspektorat
 
-Chef/in und Stv.
 sämtliche
 sämtliche
 sämtliche
@@ -1321,6 +1324,10 @@ Logistikbasis der Armee
 
 sämtliche
 
+Führungsunterstützungsbasis
+
+sämtliche
+
 19
 
 120.4
@@ -1330,10 +1337,6 @@ Sicherheit der Eidgenossenschaft
 Verwaltungseinheiten
 
 Funktionen
-
-Führungsunterstützungsbasis
-
-sämtliche
 
 Gruppe armasuisse
 
@@ -1539,6 +1542,10 @@ Leiter/in Ressort Europa/Zentralasien
 
 Personensicherheitsprüfungen
 
+Verwaltungseinheiten
+
+Funktionen
+
 Bundesamt für wirtschaftliche sämtliche
 Landesversorgung
 ETH-Bereich
@@ -1601,7 +1608,6 @@ Mitarbeiter/innen der Schweiz. Unfalluntersuchungsstelle
 Mitarbeiter/innen Civil Aviation Safety Office
 (CASO)
 Mitarbeiter/innen Informatiksicherheit
-
 23
 
 120.4

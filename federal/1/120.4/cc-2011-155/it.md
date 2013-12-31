@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/155"
 title: "Ordinanza del 4 marzo 2011 sui controlli di sicurezza relativi alle persone (OCSP)"
 short: "OCSP"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/155/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-155-20130101-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/155/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-155-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui controlli di sicurezza relativi alle persone
 120.4
 
 (OCSP)
-del 4 marzo 2011 (Stato 1° gennaio 2013)
+del 4 marzo 2011 (Stato 1° gennaio 2014)
 
 Il Consiglio federale svizzero,
 visti gli articoli 19 capoversi 1, 3 e 4, 21 capoversi 1, 4 e 5 nonché 30 della legge
@@ -100,7 +100,7 @@ i dati ai sensi dell’articolo 20 capoverso 2 lettere a–d LMSI. Per la verifi
 necessari ai controlli di sicurezza relativi alle persone, il servizio specializzato
 CSP CaF ha un accesso diretto mediante procedura di richiamo ai registri e alle
 banche dati di cui all’articolo 19 capoverso 1. Al riguardo esso può rivolgersi direttamente anche alle autorità di sicurezza della Confederazione e dei Cantoni.
-4 ...6
+4 …6
 
 Capitolo 2: Modalità del controllo di sicurezza relativo alle persone
 Sezione 1: Persone sottoposte al controllo
@@ -341,8 +341,8 @@ Svizzera nell’ambito di una missione ufficiale;
 
 Nuovo testo giusta il n. III 1 dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
 (RU 2011 5903).
-Introdotto dall’art. 25 n. 1 dell’O GEVER del 30 nov. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6669).
+Introdotto dall’art. 25 n. 1 dell’Ordinanza GEVER del 30 nov. 2012, in vigore dal
+1° gen. 2013 (RU 2012 6669).
 RS 172.010.441
 Nuovo testo giusta il n. III 1 dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
 (RU 2011 5903).
@@ -1004,8 +1004,9 @@ Gestori dei rischi dei Dipartimenti e della Cancelleria federale
 
 Aggiornato n. II dell’O del 9 mar. 2012 (RU 2012 1153), dall’art. 15 n. 1 dell’O del
 17 ott. 2012 sulla condotta della guerra elettronica e sull’esplorazione radio (RU 2012
-5527) e dal n. I 1 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore
-dal 1° gen. 2013 (RU 2012 3631).
+5527), dal n. I 1 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti) (RU 2012
+3631) e dal n. I 1 dell’O del 4 set. 2013 (Riorganizzazione del settore della sicurezza
+alimentare e della veterinaria), in vigore dal 1° gen. 2014 (RU 2013 3041).
 
 15
 
@@ -1050,36 +1051,30 @@ Unità amministrative
 Funzioni
 
 SG-DFI
-Pianificazione e
-coordinamento degli affari
+Pianificazione e coordinamento
+degli affari
 
-Capo del servizio Affari del Consiglio federale
-e del Parlamento, supplente e collaboratori
+Capo del servizio Affari del Consiglio federale e
+del Parlamento, supplente e collaboratori
 
 Ufficio federale della sanità
 pubblica
 
-Quadri delle Divisioni sicurezza delle derrate
-alimentari, radioprotezione e prodotti chimici
+Quadri delle Divisioni radioprotezione e prodotti
+chimici
 
 Archivio federale
 
 Tutte
 
+Ufficio federale della sicurezza Direttore dellʼIstituto di virologia e di immunoloalimentare e di veterinaria
+gia (IVI) e supplente Responsabile della sicurezza
+biologica dellʼIVI
 16
 
 Controlli di sicurezza relativi alle persone
 
 120.4
-
-Unità amministrative
-
-Funzioni
-
-Ufficio federale di veterinaria
-
-Direttore dell’Istituto di virologia e di immunoprofilassi IVI e supplente
-Responsabile della sicurezza biologica dell’Istituto di virologia e di immunoprofilassi IVI
 
 2.4 Dipartimento federale di giustizia e polizia
 Unità amministrative
@@ -1109,12 +1104,12 @@ Tutte
 Diritto, ispettorato e compiti
 speciali:
 – Servizio giuridico e dei ricorsi Tutte
-Tutte
 – Ispettorato delle finanze
-Incaricato della trasparenza DFGP
-– Compiti speciali
 Tutte
+– Compiti speciali
+Incaricato della trasparenza DFGP
 – Informatica
+Tutte
 Centro servizi informatici
 CSI-DFGP
 
@@ -1141,6 +1136,15 @@ Capisettore e vice
 Collaboratori scientifici (giuristi)
 Impiegati specialisti
 
+Ufficio federale
+della migrazione
+In generale
+
+Capi degli ambiti direzionali e sost
+Capo dello Stato maggiore della direzione e sost
+Capo Informazione e comunicazione e sost
+Capidivisione e sost
+Collaboratori che hanno accesso a informazioni e
 17
 
 120.4
@@ -1151,15 +1155,6 @@ Sicurezza della Confederazione
 
 Funzioni
 
-Ufficio federale
-della migrazione
-In generale
-
-Capi degli ambiti direzionali e sost
-Capo dello Stato maggiore della direzione e sost
-Capo Informazione e comunicazione e sost
-Capidivisione e sost
-Collaboratori che hanno accesso a informazioni e
 materiale a partire dal livello di classificazione
 CONFIDENZIALE oppure alle zone protette 2 o
 alle zone protette di livello superiore di impianti
@@ -1169,7 +1164,6 @@ Assistenti dei membri della direzione
 Aggiunti dei capidivisione
 Assistenti dei capidivisione
 Addetti per la migrazione
-
 Servizi linguistici
 
 Tutte
@@ -1222,12 +1216,6 @@ Tutte
 
 Sezione Gestione delle audizioni Tutte
 
-18
-
-Controlli di sicurezza relativi alle persone
-
-120.4
-
 2.5 Dipartimento federale della difesa, della protezione della popolazione
 e dello sport
 Unità amministrative
@@ -1245,6 +1233,15 @@ Supporto capo del DDPS e SG
 Segretari del capo del DDPS e del SG
 
 Stato maggiore del capo del
+
+Capo e sost
+
+18
+
+Controlli di sicurezza relativi alle persone
+
+Unità amministrative
+
 DDPS
 – Vigilanza sulle attività
 informative
@@ -1253,7 +1250,10 @@ informative
 – Pianificazione e controlling
 – Ispettorato
 
-Capo e sost
+120.4
+
+Funzioni
+
 Tutte
 Tutte
 Tutte
@@ -1322,17 +1322,6 @@ Ufficio dell’uditore in capo
 Tutte
 
 Aggruppamento Difesa
-
-19
-
-120.4
-
-Sicurezza della Confederazione
-
-Unità amministrative
-
-Funzioni
-
 Stato maggiore dell’esercito
 
 Tutte
@@ -1358,6 +1347,15 @@ Tutte
 Base logistica dell’esercito
 
 Tutte
+19
+
+120.4
+
+Sicurezza della Confederazione
+
+Unità amministrative
+
+Funzioni
 
 Base d’aiuto alla condotta
 
@@ -1417,12 +1415,6 @@ Ufficio federale dello sport
 Nessuna funzione supplementare
 
 2.6 Dipartimento federale delle finanze
-20
-
-Controlli di sicurezza relativi alle persone
-
-120.4
-
 Unità amministrative
 
 Funzioni
@@ -1437,11 +1429,21 @@ Portavoce
 Collaboratori Affari del Consiglio federale o
 Affari parlamentari
 Capo e collaboratori Logistica / Gestione degli
+
+20
+
+Controlli di sicurezza relativi alle persone
+
+Unità amministrative
+
+120.4
+
+Funzioni
+
 atti
 Capo e sost. Sicurezza
 Incaricato della sicurezza informatica Confederazione
 Responsabile specialista SAP Dipartimento
-
 Segreteria di Stato per
 le questioni finanziarie
 internazionali
@@ -1486,6 +1488,17 @@ Capo Personale e organizzazione
 Capo Finanze e uscite
 Capo e collaboratori Ispettorato delle finanze
 Capo e collaboratori Acquisto di prestazioni
+informatica
+Capo e sost. Tassa d’esenzione dall’obbligo
+militare
+
+Amministrazione federale
+delle dogane
+
+Personale civile per impieghi internazionali
+Coordinatori Learning Management System
+Personale addetto al rilascio di certificati elettronici
+Capo Acquisti I e Acquisti IV
 21
 
 120.4
@@ -1496,16 +1509,6 @@ Sicurezza della Confederazione
 
 Funzioni
 
-informatica
-Capo e sost. Tassa d’esenzione dall’obbligo
-militare
-Amministrazione federale
-delle dogane
-
-Personale civile per impieghi internazionali
-Coordinatori Learning Management System
-Personale addetto al rilascio di certificati elettronici
-Capo Acquisti I e Acquisti IV
 Collaboratori Ufficio centrale antifrode doganale
 Collaboratori sezione Veicoli e tasse sul traffico
 stradale
@@ -1514,7 +1517,6 @@ Collaboratori team MOBE con accesso a RIPOL
 Collaboratori uffici doganali aeroportuali con
 accesso a RIPOL
 Collaboratori con accesso a sistemi classificati
-
 Corpo delle guardie di confine Tutte
 Ufficio federale dell’informatica Tutte
 e della telecomunicazione
@@ -1551,6 +1553,15 @@ Capo Direzione economia esterna
 Capo Relazioni economiche bilaterali
 Capo Strategia e coordinazione – Relazioni
 economiche bilaterali
+Caposettore Politica dei controlli all’esportazione
+Caposettore Sanzioni
+Caposettore Controlli all’esportazione / Prodotti
+industriali
+Caposettore Controlli all’esportazione / Materiale
+bellico
+Caposettore Americhe
+Caposettore Medio Oriente e Africa
+Caposettore Asia / Oceania
 
 22
 
@@ -1562,15 +1573,6 @@ Unità amministrative
 
 Funzioni
 
-Caposettore Politica dei controlli all’esportazione
-Caposettore Sanzioni
-Caposettore Controlli all’esportazione / Prodotti
-industriali
-Caposettore Controlli all’esportazione / Materiale
-bellico
-Caposettore Americhe
-Caposettore Medio Oriente e Africa
-Caposettore Asia / Oceania
 Caposettore Europa / Asia centrale
 Ufficio federale per
 l’approvvigionamento
@@ -1617,21 +1619,10 @@ militari
 
 Istituto federale di ricerca
 per la foresta, la neve ed il
+paesaggio (WSL)
 
 Collaboratori che hanno accesso a informazioni e
 materiale a partire dal livello di classificazione
-23
-
-120.4
-
-Sicurezza della Confederazione
-
-Unità amministrative
-
-Funzioni
-
-paesaggio (WSL)
-
 CONFIDENZIALE oppure alle zone protette 2 o
 alle zone protette di livello superiore di impianti
 militari
@@ -1646,6 +1637,12 @@ materiale a partire dal livello di classificazione
 CONFIDENZIALE oppure alle zone protette 2 o
 alle zone protette di livello superiore di impianti
 militari
+
+23
+
+120.4
+
+Sicurezza della Confederazione
 
 2.8 Dipartimento federale dell’ambiente, dei trasporti, dell’energia
 e delle comunicazioni
@@ -1695,16 +1692,6 @@ Radiazioni non ionizzanti
 
 Caposezione e collaboratori scientifici
 
-24
-
-Controlli di sicurezza relativi alle persone
-
-120.4
-
-Unità amministrative
-
-Funzioni
-
 Ufficio federale dell’aviazione
 civile
 
@@ -1720,6 +1707,16 @@ Ufficio federale delle strade
 Collaboratori con accesso a informazioni e materiale a partire dal livello di classificazione
 CONFIDENZIALE oppure a impianti militari a
 partire dalla zona protetta 2
+
+24
+
+Controlli di sicurezza relativi alle persone
+
+120.4
+
+Unità amministrative
+
+Funzioni
 
 Ufficio federale
 delle comunicazioni
@@ -1766,21 +1763,8 @@ della gestione e della Delegazione
 delle Commissioni della gestione
 Controllo parlamentare
 dell’amministrazione
-30
 
 Tutte
-
-Elenco secondo comunicazione dei Servizi del Parlamento.
-
-25
-
-120.4
-
-Sicurezza della Confederazione
-
-Unità amministrative
-
-Funzioni
 
 Segreteria della vigilanza
 parlamentare sulle finanze
@@ -1802,6 +1786,20 @@ Segreteria delle Commissioni
 della politica di sicurezza
 
 Tutte
+
+30
+
+Elenco secondo comunicazione dei Servizi del Parlamento.
+
+25
+
+120.4
+
+Sicurezza della Confederazione
+
+Unità amministrative
+
+Funzioni
 
 Settore Relazioni internazionali
 e lingue
@@ -1851,6 +1849,11 @@ Tutte, eccettuato il procuratore generale della Confederazione e il sostituto pr
 
 6. Funzioni per le quali deve essere eseguito un controllo di sicurezza
 relativo alle persone in virtù di trattati internazionali
+Oltre che per le funzioni elencate sopra, un controllo di sicurezza relativo alle persone deve essere eseguito anche quando tale controllo è previsto da convenzioni
+internazionali sulla protezione delle informazioni o da altri accordi internazionali.
+Ciò può essere il caso ad esempio quando la persona interessata deve poter accedere,
+all’estero, a informazioni classificate o a zone militari vietate.
+
 31
 32
 
@@ -1859,20 +1862,9 @@ relativo alle persone in virtù di trattati internazionali
 Elenco secondo comunicazione del Tribunale penale federale.
 Elenco secondo comunicazione del Ministero pubblico della Confederazione.
 
+120.4
+
 Controlli di sicurezza relativi alle persone
-
-120.4
-
-Oltre che per le funzioni elencate sopra, un controllo di sicurezza relativo alle persone deve essere eseguito anche quando tale controllo è previsto da convenzioni
-internazionali sulla protezione delle informazioni o da altri accordi internazionali.
-Ciò può essere il caso ad esempio quando la persona interessata deve poter accedere,
-all’estero, a informazioni classificate o a zone militari vietate.
-
-27
-
-120.4
-
-Sicurezza della Confederazione
 
 Allegato 233
 (art. 5 cpv. 1)
@@ -1935,14 +1927,14 @@ Tutte
 
 33
 
-28
-
 Aggiornato dal n. III 1 dell’O del 30 nov. 2011 (RU 2011 5903) e dal n. II dell’O del
 9 mar. 2012, in vigore dal 1° apr. 2012 (RU 2012 1153).
 
+27
+
 120.4
 
-Controlli di sicurezza relativi alle persone
+Sicurezza della Confederazione
 
 4. Forze aeree
 Formazioni
@@ -2013,11 +2005,11 @@ Bat log san, bat osp, cp san
 
 Tutte
 
-29
+28
 
 120.4
 
-Sicurezza della Confederazione
+Controlli di sicurezza relativi alle persone
 
 9. Truppe della Sicurezza militare (trp Sic mil)
 Formazioni
@@ -2084,13 +2076,13 @@ prevedere eccezioni
 
 34
 
-30
-
 «Giudice della truppa» non è una funzione della giustizia militare.
+
+29
 
 120.4
 
-Controlli di sicurezza relativi alle persone
+Sicurezza della Confederazione
 
 13. SM del Consiglio federale
 Formazioni
@@ -2121,12 +2113,11 @@ alle persone in virtù di trattati internazionali
 Il livello di controllo delle funzioni per le quali è necessario un controllo di sicurezza relativo alle persone in virtù di trattati internazionali si fonda sui requisiti del
 pertinente accordo.
 
-31
+30
+
+Controlli di sicurezza relativi alle persone
 
 120.4
-
-Sicurezza della Confederazione
-
 Allegato 3
 (art. 31 cpv. 2)
 
@@ -2135,6 +2126,12 @@ Modifica del diritto vigente
 
 35
 
+Le mod. possono essere consultate alla RU 2011 1031.
+
+31
+
+120.4
+
 32
 
-Le mod. possono essere consultate alla RU 2011 1031.
+Sicurezza della Confederazione
