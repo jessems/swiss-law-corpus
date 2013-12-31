@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.1"
 title: "Sozialhilfegesetz"
 lang: "de"
-version: "2013-10-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.1/versions/1408/show_as_json"
+version: "2014-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.1/versions/1577/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14880"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sozialhilfegesetz
 
 (SHG)
 
-vom 27.09.1998 (Stand 01.10.2013)
+vom 27.09.1998 (Stand 01.01.2014)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -218,9 +218,9 @@ als Gesetz:[^2]
 
 ###### Art. 24 Kostenpflicht a) Kostentragung und Kostenersatzpflicht
 
-<sup>1</sup> Kostentragung und Kostenersatzpflicht richten sich sachgemäss nach dem Bundesgesetz über die Zuständigkeit für die Unterstützung Bedürftiger.[^5]
+<sup>1</sup> Die Kostentragung der aufgrund des Aufenthalts zuständigen politischen Gemeinde und die Kostenersatzpflicht der aufgrund des Unterstützungswohnsitzes zuständigen politischen Gemeinde richten sich sachgemäss nach dem Bundesgesetz über die Zuständigkeit für die Unterstützung Bedürftiger[^5].\*
 
-<sup>2</sup> Die Heimatgemeinde trägt die Kosten, wenn der Kanton St.Gallen nach den Bestimmungen der Bundesgesetzgebung über die Zuständigkeit für die Unterstützung Bedürftiger Heimatkanton ist.
+<sup>2</sup> Die Heimatgemeinde trägt die Kosten, wenn der Kanton St.Gallen nach den Bestimmungen der Bundesgesetzgebung über die Zuständigkeit für die Unterstützung Bedürftiger Heimatkanton ist. Die Kostenpflicht der Heimatgemeinde besteht nicht, wenn ausschliesslich politische Gemeinden des Kantons St.Gallen beteiligt sind.\*
 
 ###### Art. 25 b) Verbot der Abschiebung
 
@@ -264,19 +264,32 @@ als Gesetz:[^2]
 
 ###### Art. 30\* …
 
-###### Art. 31 Qualitätsprüfung
+###### Art. 30a\* Qualitätsanforderungen
 
-<sup>1</sup> Das zuständige Departement[^8] überprüft die stationären Einrichtungen periodisch auf ihre Qualität.
+<sup>1</sup> Stationäre Einrichtungen für Betagte erfüllen qualitative Mindestanforderungen an Pflege und Betreuung in stationären Einrichtungen.
 
-<sup>2</sup> Es teilt den politischen Gemeinden im Einzugsgebiet das Resultat der Prüfung mit.
+<sup>2</sup> Sie erfüllen die qualitativen Mindestanforderungen an Pflege und Betreuung, wenn insbesondere:
+
+- a) die Einrichtung über konzeptionelle Grundlagen betreffend Leistungen sowie Führung und Organisation verfügt, welche:
+  -  auf die Sicherstellung des Wohls der betreuten Person ausgerichtet sind;
+  -  die Qualitätsentwicklung und -sicherung unterstützen;
+- b) Leitung und Personal persönlich und fachlich geeignet sind;
+- c) die Zahl der Mitarbeitenden den Anforderungen der Pflege und Betreuung entspricht;
+- d) Bauten und Ausstattung zweckmässig sind und den Bedürfnissen der betreuten Personen entsprechen;
+- e) der Betrieb wirtschaftlich gesichert erscheint;
+- f) die interne Aufsicht sichergestellt ist.
+
+###### Art. 31\* …
 
 ###### Art. 32\* Private Betagten- und Pflegeheime a) Betriebsbewilligung
 
-<sup>1</sup> Wer ein privates Betagten- oder Pflegeheim mit mehr als fünf Plätzen betreibt, bedarf einer Betriebsbewilligung des zuständigen Departementes[^9], soweit keine Leistungsvereinbarung nach Art. 28 Abs. 2 Bst. b dieses Gesetzes vorliegt.
+<sup>1</sup> Wer ein privates Betagten- oder Pflegeheim mit mehr als fünf Plätzen betreibt, bedarf einer Betriebsbewilligung des zuständigen Departementes[^8], soweit keine Leistungsvereinbarung nach Art. 28 Abs. 2 Bst. b dieses Gesetzes vorliegt.
 
 ###### Art. 33\* b) Aufsicht
 
-<sup>1</sup> Die zuständige Stelle der Gemeinde beaufsichtigt die Heime, soweit eine Leistungsvereinbarung nach Art. 28 Abs. 2 Bst. b dieses Gesetzes vorliegt. Die zuständige Stelle des Staates beaufsichtigt die übrigen Heime.
+<sup>1</sup> Die zuständige Stelle der Gemeinde beaufsichtigt die Heime, soweit eine Leistungsvereinbarung nach Art. 28 Abs. 2 Bst. b dieses Erlasses vorliegt. Die zuständige Stelle des Staates beaufsichtigt die übrigen Heime.\*
+
+<sup>2</sup> Die für die Aufsicht zuständige Stelle überprüft die Einhaltung der qualitativen Mindestanforderungen nach Art. 30a dieses Erlasses.\*
 
 ###### Art. 34 c) Verordnung
 
@@ -285,14 +298,19 @@ als Gesetz:[^2]
 - a) Voraussetzungen und Verfahren zur Erteilung und zum Entzug der Betriebsbewilligung;
 - b) die Heimaufsicht.
 
-###### Art. 35 Fachkommission für Altersfragen
+###### Art. 35 Fachkommission für Altersfragen a) Aufgaben\*
 
-<sup>1</sup> Das zuständige Departement[^10] kann eine Fachkommission für Altersfragen einsetzen. Die politischen Gemeinden sind vertreten.
+<sup>1</sup> Das zuständige Departement[^9] setzt eine Fachkommission für Altersfragen ein. Vertreten sind insbesondere politische Gemeinden und stationäre Einrichtungen für Betagte.\*
 
-<sup>2</sup> Die Fachkommission für Altersfragen berät die zuständigen Dienststellen von Staat und politischen Gemeinden in:
+<sup>2</sup> Die Fachkommission für Altersfragen:\*
 
-- a) Angelegenheiten der ambulanten und stationären Betagtenbetreuung;
-- b) Koordination der Tätigkeit öffentlicher und privater Institutionen im Bereich einer ganzheitlichen Alterspolitik.
+- a)\* berät die zuständigen Stellen von Kanton und politischen Gemeinden in Angelegenheiten der ambulanten und stationären Betagtenbetreuung;
+- b)\* berät die zuständigen Stellen von Kanton und politischen Gemeinden in der Koordination der Tätigkeit öffentlicher und privater Institutionen im Bereich einer ganzheitlichen Alterspolitik;
+- c)\* erarbeitet Richtlinien zu den Qualitätsanforderungen an Pflege und Betreuung nach Art. 30a dieses Erlasses.
+
+###### Art. 35a\* Qualitative Mindestanforderungen
+
+<sup>1</sup> Die Regierung erlässt qualitative Mindestanforderungen an Pflege und Betreuung durch Verordnung.
 
 ## (3.2.) 2. Stationäre Einrichtungen für schutzbedürftige Personen
 
@@ -311,7 +329,7 @@ als Gesetz:[^2]
 
 <sup>1</sup> Die Regierung anerkennt beitragsberechtigte Institutionen. Die politischen Gemeinden werden angehört.
 
-<sup>2</sup> Das zuständige Departement:[^11]
+<sup>2</sup> Das zuständige Departement:[^10]
 
 - a) genehmigt Voranschlag und Betriebsrechnung;
 - b) bestimmt das anrechenbare Kostgeld;
@@ -334,13 +352,13 @@ als Gesetz:[^2]
 
 <sup>1</sup> Die politische Gemeinde sorgt für die Unterbringung von Kindern, Jugendlichen und Erwachsenen, die der betreuenden Sozialhilfe in einer stationären Einrichtung bedürfen.
 
-<sup>2</sup> Vorbehalten bleiben die Bestimmungen der Gesetzgebung über die soziale Sicherung und Integration von Menschen mit Behinderung[^12] und über Staatsbeiträge an die Sonderschulen[^13].
+<sup>2</sup> Vorbehalten bleiben die Bestimmungen der Gesetzgebung über die soziale Sicherung und Integration von Menschen mit Behinderung[^11] und über Staatsbeiträge an die Sonderschulen[^12].
 
 ###### Art. 39a\* Gemischte Einrichtungen a) Begriff
 
 <sup>1</sup> Eine natürliche oder juristische Person gilt als gemischte Einrichtung, wenn sie:
 
-- a) wenigstens drei Personen aufnehmen kann, deren Betreuung, Pflege oder Beschäftigung nach der besonderen Gesetzgebung über Einrichtungen für Menschen mit Behinderung[^14], Betagten- und Pflegeheime[^15], Kinder- und Jugendheime[^16] oder die Aufnahme von Pflegekindern[^17] einer Bewilligung des zuständigen Departementes bedarf;
+- a) wenigstens drei Personen aufnehmen kann, deren Betreuung, Pflege oder Beschäftigung nach der besonderen Gesetzgebung über Einrichtungen für Menschen mit Behinderung[^13], Betagten- und Pflegeheime[^14], Kinder- und Jugendheime[^15] oder die Aufnahme von Pflegekindern[^16] einer Bewilligung des zuständigen Departementes bedarf;
 - b) nicht unter eine Bewilligungspflicht der besonderen Gesetzgebung nach Bst. a dieser Bestimmung fällt.
 
 ###### Art. 39b\* b) Bewilligungspflicht
@@ -393,11 +411,11 @@ als Gesetz:[^2]
 <sup>1</sup> Die zuständige politische Gemeinde trägt bei Unterbringung in ein Kinder- oder Jugendheim:
 
 - a) zwei Drittel der Leistungsabgeltung nach Abzug der Beiträge der Unterhaltspflichtigen sowie der weiteren gesetzlichen Kostenträger;
-- b) die Beiträge der Unterhaltspflichtigen nach Art. 22 der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE[^18], wenn diese nicht leistungsfähig sind.
+- b) die Beiträge der Unterhaltspflichtigen nach Art. 22 der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE[^17], wenn diese nicht leistungsfähig sind.
 
 <sup>2</sup> Der Staat trägt den verbleibenden Betrag der Leistungsabgeltung auf Basis der erteilten Kostenübernahmegarantie sowie ein allfälliges Defizit.
 
-<sup>3</sup> Die Kostentragung bei strafrechtlicher Unterbringung richtet sich nach der Schweizerischen Jugendstrafprozessordnung[^19].
+<sup>3</sup> Die Kostentragung bei strafrechtlicher Unterbringung richtet sich nach der Schweizerischen Jugendstrafprozessordnung[^18].
 
 ###### Art. 44\* …
 
@@ -412,42 +430,42 @@ als Gesetz:[^2]
 
 # (5.) V. Schlussbestimmungen
 
-###### Art. 46 [^20]
+###### Art. 46 [^19]
 
-###### Art. 47 [^21]
+###### Art. 47 [^20]
 
-###### Art. 48 [^22]
+###### Art. 48 [^21]
 
-###### Art. 49 [^23]
+###### Art. 49 [^22]
 
-###### Art. 50 [^24]
+###### Art. 50 [^23]
 
-###### Art. 51 [^25]
+###### Art. 51 [^24]
 
-###### Art. 52 [^26]
+###### Art. 52 [^25]
 
-###### Art. 53 [^27]
+###### Art. 53 [^26]
 
-###### Art. 54 [^28]
+###### Art. 54 [^27]
 
 ###### Art. 55 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Aufgehoben werden:
 
-- a) Einführungsgesetz zur Bundesgesetzgebung über die Familienzulagen in der Landwirtschaft vom 8. Juni 1953;[^29]
-- b) Gesetz über die öffentliche Fürsorge vom 18. Mai 1964;[^30]
-- c) Grossratsbeschluss über Beiträge an das Frauenhaus St.Gallen vom 14. Januar 1993;[^31]
-- d) Grossratsbeschluss über die Übergangsregelung zur Heimvereinbarung vom 8. Januar 1987.[^32]
+- a) Einführungsgesetz zur Bundesgesetzgebung über die Familienzulagen in der Landwirtschaft vom 8. Juni 1953;[^28]
+- b) Gesetz über die öffentliche Fürsorge vom 18. Mai 1964;[^29]
+- c) Grossratsbeschluss über Beiträge an das Frauenhaus St.Gallen vom 14. Januar 1993;[^30]
+- d) Grossratsbeschluss über die Übergangsregelung zur Heimvereinbarung vom 8. Januar 1987.[^31]
 
 ###### Art. 56 Übergangsbestimmungen a) laufende Unterstützung
 
-<sup>1</sup> Bei Vollzugsbeginn dieses Gesetzes laufende Unterstützung wird nach dem Gesetz über die öffentliche Fürsorge vom 18. Mai 1964[^33] ausgerichtet.
+<sup>1</sup> Bei Vollzugsbeginn dieses Gesetzes laufende Unterstützung wird nach dem Gesetz über die öffentliche Fürsorge vom 18. Mai 1964[^32] ausgerichtet.
 
 <sup>2</sup> Die Rückerstattung richtet sich nach neuem Recht. Die Frist nach Art. 21 Abs. 2 dieses Gesetzes beginnt mit dessen Vollzugsbeginn zu laufen.
 
 ###### Art. 57 b) Gemeindebeitrag an die Invalidenversicherung
 
-<sup>1</sup> Die politische Gemeinde bezahlt den Beitrag nach Art. 15 des Einführungsgesetzes zur Bundesgesetzgebung über die Alters-, Hinterlassenen- und Invalidenversicherung vom 13. Januar 1994[^34] in der Fassung vor Aufhebung durch das Sozialhilfegesetz innert vier Jahren seit Vollzugsbeginn des Sozialhilfegesetzes.
+<sup>1</sup> Die politische Gemeinde bezahlt den Beitrag nach Art. 15 des Einführungsgesetzes zur Bundesgesetzgebung über die Alters-, Hinterlassenen- und Invalidenversicherung vom 13. Januar 1994[^33] in der Fassung vor Aufhebung durch das Sozialhilfegesetz innert vier Jahren seit Vollzugsbeginn des Sozialhilfegesetzes.
 
 <sup>2</sup> Sie bestimmt Zahl und Höhe der Raten.
 
@@ -465,7 +483,7 @@ als Gesetz:[^2]
 
 ###### Art. 61 Finanzreferendum
 
-<sup>1</sup> Dieses Gesetz untersteht dem obligatorischen Finanzreferendum.[^35]
+<sup>1</sup> Dieses Gesetz untersteht dem obligatorischen Finanzreferendum.[^34]
 
 nGS 33–104
 
@@ -481,10 +499,23 @@ nGS 33–104
 | Art. 16<sup>ter</sup> | eingefügt | 2013-005 | 06.08.2013 | 01.10.2013 |
 | Art. 18 | geändert | 42–55 | 23.01.2007 | *keine Angabe* |
 | Art. 18 | geändert | 47–149 | 24.04.2012 | 01.01.2013 |
+| Art. 24, Abs. 1 | geändert | 2014-037 | 28.01.2014 | 01.01.2014 |
+| Art. 24, Abs. 2 | geändert | 2014-037 | 28.01.2014 | 01.01.2014 |
 | Art. 28 | geändert | 46–7 | 14.12.2010 | *keine Angabe* |
 | Art. 30 | aufgehoben | 43–38 | 23.09.2007 | *keine Angabe* |
+| Art. 30a | eingefügt | 2014-028 | 28.01.2014 | 01.01.2014 |
+| Art. 31 | aufgehoben | 2014-028 | 28.01.2014 | 01.01.2014 |
 | Art. 32 | geändert | 47–149 | 24.04.2012 | 01.01.2013 |
 | Art. 33 | geändert | 47–149 | 24.04.2012 | 01.01.2013 |
+| Art. 33, Abs. 1 | geändert | 2014-028 | 28.01.2014 | 01.01.2014 |
+| Art. 33, Abs. 2 | eingefügt | 2014-028 | 28.01.2014 | 01.01.2014 |
+| Art. 35 | Artikeltitel geändert | 2014-028 | 28.01.2014 | 01.01.2014 |
+| Art. 35, Abs. 1 | geändert | 2014-028 | 28.01.2014 | 01.01.2014 |
+| Art. 35, Abs. 2 | geändert | 2014-028 | 28.01.2014 | 01.01.2014 |
+| Art. 35, Abs. 2, a) | geändert | 2014-028 | 28.01.2014 | 01.01.2014 |
+| Art. 35, Abs. 2, b) | geändert | 2014-028 | 28.01.2014 | 01.01.2014 |
+| Art. 35, Abs. 2, c) | eingefügt | 2014-028 | 28.01.2014 | 01.01.2014 |
+| Art. 35a | eingefügt | 2014-028 | 28.01.2014 | 01.01.2014 |
 | Art. 39 | geändert | 47–139 | 07.08.2012 | 01.01.2013 |
 | Art. 39a | eingefügt | 47–139 | 07.08.2012 | 01.01.2013 |
 | Art. 39b | eingefügt | 47–139 | 07.08.2012 | 01.01.2013 |
@@ -532,6 +563,19 @@ nGS 33–104
 | 06.08.2013 | 01.10.2013 | Art. 16 | Artikeltitel geändert | 2013-005 |
 | 06.08.2013 | 01.10.2013 | Art. 16<sup>bis</sup> | eingefügt | 2013-005 |
 | 06.08.2013 | 01.10.2013 | Art. 16<sup>ter</sup> | eingefügt | 2013-005 |
+| 28.01.2014 | 01.01.2014 | Art. 24, Abs. 1 | geändert | 2014-037 |
+| 28.01.2014 | 01.01.2014 | Art. 24, Abs. 2 | geändert | 2014-037 |
+| 28.01.2014 | 01.01.2014 | Art. 30a | eingefügt | 2014-028 |
+| 28.01.2014 | 01.01.2014 | Art. 31 | aufgehoben | 2014-028 |
+| 28.01.2014 | 01.01.2014 | Art. 33, Abs. 1 | geändert | 2014-028 |
+| 28.01.2014 | 01.01.2014 | Art. 33, Abs. 2 | eingefügt | 2014-028 |
+| 28.01.2014 | 01.01.2014 | Art. 35 | Artikeltitel geändert | 2014-028 |
+| 28.01.2014 | 01.01.2014 | Art. 35, Abs. 1 | geändert | 2014-028 |
+| 28.01.2014 | 01.01.2014 | Art. 35, Abs. 2 | geändert | 2014-028 |
+| 28.01.2014 | 01.01.2014 | Art. 35, Abs. 2, a) | geändert | 2014-028 |
+| 28.01.2014 | 01.01.2014 | Art. 35, Abs. 2, b) | geändert | 2014-028 |
+| 28.01.2014 | 01.01.2014 | Art. 35, Abs. 2, c) | eingefügt | 2014-028 |
+| 28.01.2014 | 01.01.2014 | Art. 35a | eingefügt | 2014-028 |
 
 [^1]: ABl 1997, 1769.
 [^2]: Abgekürzt SHG. Vom Grossen Rat erlassen am 5. Mai 1998; in der Volksabstimmung angenommen worden und rechtsgültig geworden am 27. September 1998; in Vollzug ab 1. Januar 1999.
@@ -540,18 +584,18 @@ nGS 33–104
 [^5]: BG über die Zuständigkeit für die Unterstützung Bedürftiger (Zuständigkeitsgesetz) vom 24. Juni 1977, SR 851.1.
 [^6]: Departement für Inneres und Militär; Art. 22 lit. h GeschR, sGS 141.3.
 [^7]: Departement für Inneres und Militär; Art. 22 lit. h GeschR, sGS 141.3.
-[^8]: Departement für Inneres und Militär; Art. 22 lit. h GeschR, sGS 141.3.
-[^9]: Departement des Inneres; Art. 22 Bst. h GeschR, sGS 141.3.
+[^8]: Departement des Inneres; Art. 22 Bst. h GeschR, sGS 141.3.
+[^9]: Departement des Innern; Art. 22 lit. h GeschR, sGS 141.3.
 [^10]: Departement für Inneres und Militär; Art. 22 lit. h GeschR, sGS 141.3.
-[^11]: Departement für Inneres und Militär; Art. 22 lit. h GeschR, sGS 141.3.
-[^12]: sGS 381.4.
-[^13]: sGS 213.95.
-[^14]: Art. 8 des Gesetzes über die Förderung der sozialen Sicherung und Integration von Menschen mit Behinderung, sGS 381.4.
-[^15]: Art. 32 des Sozialhilfegesetzes, sGS 381.1.
-[^16]: Art. 2 der Verordnung über Kinder- und Jugendheime, sGS 912.4.
-[^17]: Art. 7<sup>bis</sup> des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch, sGS 911.1; in der Fassung gemäss Einführungsgesetz zur Bundesgesetzgebung über das Kindes- und Erwachsenenschutzrecht vom 24. April 2012, sGS 912.5.
-[^18]: sGS 381.31.
-[^19]: SR 312.1.
+[^11]: sGS 381.4.
+[^12]: sGS 213.95.
+[^13]: Art. 8 des Gesetzes über die Förderung der sozialen Sicherung und Integration von Menschen mit Behinderung, sGS 381.4.
+[^14]: Art. 32 des Sozialhilfegesetzes, sGS 381.1.
+[^15]: Art. 2 der Verordnung über Kinder- und Jugendheime, sGS 912.4.
+[^16]: Art. 7<sup>bis</sup> des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch, sGS 911.1; in der Fassung gemäss Einführungsgesetz zur Bundesgesetzgebung über das Kindes- und Erwachsenenschutzrecht vom 24. April 2012, sGS 912.5.
+[^17]: sGS 381.31.
+[^18]: SR 312.1.
+[^19]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^20]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^21]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^22]: Änderungen bisherigen Rechts werden nicht aufgeführt.
@@ -560,11 +604,10 @@ nGS 33–104
 [^25]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^26]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^27]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^28]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^29]: nGS 19–81 (sGS 373.1).
-[^30]: nGS 28–48 (sGS 381.1).
-[^31]: nGS 28–17 (sGS 382.1).
-[^32]: nGS 27–24 (sGS 387.2).
-[^33]: nGS 28–48 (sGS 381.1).
-[^34]: sGS 350.1.
-[^35]: Art.6 RIG, sGS 125.1.
+[^28]: nGS 19–81 (sGS 373.1).
+[^29]: nGS 28–48 (sGS 381.1).
+[^30]: nGS 28–17 (sGS 382.1).
+[^31]: nGS 27–24 (sGS 387.2).
+[^32]: nGS 28–48 (sGS 381.1).
+[^33]: sGS 350.1.
+[^34]: Art. 6 RIG, sGS 125.1.
