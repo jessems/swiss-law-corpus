@@ -1,630 +1,557 @@
 ---
 jurisdiction: "VS"
 number: "935.200"
-title: "Verordnung über die Ausübung der Bergführer-, Schneesportlehrer- und Wanderleiterberufe sowie das gewerbsmässige Anbieten von Sportaktivitäten mit erhöhten Sicherheitsanforderungen"
+title: "Verordnung über das Bergführerwesen und das Anbieten weiterer Risikoaktivitäten"
 lang: "de"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/99064/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/243834/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19387"
 format: "pdf"
 ---
 
 935.200
--1-
 
 Verordnung
-über die Ausübung der Bergführer-,
-Schneesportlehrer- und Wanderleiterberufe sowie
-das gewerbsmässige Anbieten von Sportaktivitäten
-mit erhöhten Sicherheitsanforderungen
-vom 15. April 2008
+über das Bergführerwesen und das Anbieten
+weiterer Risikoaktivitäten
+(VBRA)
+vom 18.12.2013 (Stand 01.01.2014)
+
 Der Staatsrat des Kantons Wallis
 eingesehen den Artikel 57 Absatz 2 der Kantonsverfassung;
-eingesehen das Gesetz über die Ausübung der Bergführer-, Schneesportlehrerund Wanderleiterberufe sowie das gewerbsmässige Anbieten von
-Sportaktivitäten mit erhöhten Sicherheitsanforderungen vom 11. Oktober
-2007 (nachfolgend das Gesetz):
-auf Antrag des Departements für Volkswirtschaft und Raumentwicklung,
+eingesehen das Gesetz über das Bergführerwesen und das Anbieten weiterer Risikoaktivitäten vom 11. Oktober 2007 (GBRA);
+auf Antrag des Departements für Volkswirtschaft, Energie und Raumentwicklung,
 verordnet:
 
-1. Abschnitt:
-
-Organisation
-
+1 Organisation
 Art. 1
+
 Zuständige Behörde
-Die zuständige kantonale Behörde ist die Dienststelle, die für den Tourismus
-zuständig ist (nachfolgend die Dienststelle).
+
+Die zuständige kantonale Behörde ist die Dienststelle, die für den Tourismus zuständig ist (nachfolgend: die Dienststelle).
+1
+
 Art. 2
+
 Kantonale Kommission
+
+Die Dienststelle stützt sich auf die Kompetenz einer kantonalen Kommission, die das beratende Organ des Staates auf dem Gebiet ist.
 1
-Die Dienststelle stützt sich auf die Kompetenz einer kantonalen Kommission,
-die das beratende Organ des Staates auf dem Gebiet ist.
-2
+
 Der Staatsrat ernennt, nachdem er die betroffenen Berufsorganisationen
-angehört hat, die "Kantonale Kommission der Bergführer, Schneesportlehrer
-und Wanderleiter sowie des gewerbsmässigen Anbietens von Sportaktivitäten
-mit erhöhten Sicherheitsanforderungen"; dabei berücksichtigt er die
-verschiedenen betroffenen Berufe und sorgt dafür, dass die sprachlichen und
-geografischen Regionen unter den Mitgliedern ausgewogen vertreten sind.
+angehört hat, die "Kantonale Kommission über das Bergführerwesen und
+das Anbieten weiterer Risikoaktivitäten (KBRA)"; dabei berücksichtigt er die
+verschiedenen betroffenen Berufe und sorgt dafür, dass die sprachlichen
+und geografischen Regionen unter den Mitgliedern ausgewogen vertreten
+sind.
+2
 
-2. Abschnitt:
+Die Dienststelle führt für die Dienststelle Kontrollen bei juristischen und natürlichen Personen durch, die eine Tätigkeit nach dem Gesetz ausüben.
+3
 
-Definitionen und Tätigkeitsbereiche
+* Änderungstabellen am Schluss des Erlasses
 
+1
+
+935.200
+2 Bewilligungen
+2.1 Allgemeines
 Art. 3
-Bergführer
-1
-Der Bergführer ist eine Berufsperson, die Personen führt, begleitet oder
-ausbildet bei Wanderungen und Expeditionen im Gebirge oder bei Tätigkeiten
-wie:
-a) Bergsteigen (im Sommer und im Winter);
-b) Sportklettern, Klettern am Fels und auf dem Eis;
-c) Wandern und Trekking (im Sommer und im Winter);
-d) Wanderungen abseits der Pisten und Gletscherpfaden (Ski, Langlauf,
-Snowboard, Telemark und Schneeschuh);
 
-935.200
--2e) Heliski;
-f) Klettersteige, Tyrolinas.
-2
-Er ist in allen Naturräumen tätig, grundsätzlich in solchen, die nicht gesichert
-sind und in denen es technisches Material zum Vorankommen braucht.
-Art. 4
-Bergführeraspirant
-1
-Der Bergführeraspirant darf seine Kunden überall führen, wenn er direkt von
-einem Bergführer begleitet wird.
-2
-Der Bergführeraspirant kann seine Tätigkeit unter der direkten
-Verantwortung eines Führerbüros in den folgenden Bereichen ohne
-Begleitung eines Bergführers ausüben:
-a) leichte Schnee- und Gletschertouren im Sommer, leichte Wanderungen (L)
-nach der Schwierigkeitsbewertung des SAC;
-b) leichte Fels- und kombinierte Touren im Sommer (L) nach der
-Schwierigkeitsbewertung des SAC;
-c) Skifahren abseits der Pisten in Skigebieten, die von Bergbahnen bedient
-werden, auch auf angrenzenden Gletscherrouten;
-d) Klettersteige und Tyrolinas.
-3
-In den folgenden Fällen kann der Bergführeraspirant auf alleinige
-Verantwortung Kunden führen:
-a) Sportklettern in der Halle und in Kletterschulen:
-- Zu- und Abstiege auf Wegen,
-- eine Seillänge ab Einstieg,
-- Mehrseillängenrouten mit Einstieg unterhalb 1300 M.ü.M.
-b) Wandern
-- im Sommer Route des Schwierigkeitsgrads T3 der Berg- und
-Alpintouren des SAC,
-- im Winter Route des Schwierigkeitsgrads WT3 der Schneeschuhtouren
-des SAC.
-Art. 5
-
-Schneesportlehrer (BBT), Ski-, Snowboard-, Telemark- und
-Langlauflehrer (Grad III)
-1
-Der Schneesportlehrer, der Ski-, Snowboard-, Telemark- und Langlauflehrer
-Grad III ist eine Berufsperson, die Personen in allen Bereichen (auf der Piste
-und abseits der Piste) des Gleitens auf Schnee begleitet und ausbildet.
-2
-Nur der Schneesportlehrer, der Ski-, Snowboard-, Telemark- und
-Langlauflehrer, der den Grad III innehat, darf Abfahrten abseits der Pisten
-durchführen, unter der Voraussetzung, dass:
-a) diese direkt vom Gipfel der Bergbahnen her zugänglich sind;
-b) diese keine Gletscherquerungen beinhalten, es sei denn, es handle sich um
-eine markierte und gesicherte Piste, die zum offiziellen Skigebiet gehört;
-c) es für diese keine besonderen technischen Mittel für die Abfahrt braucht.
-3
-Der Schneesportlehrer, der Ski-, Snowboard-, Telemark- und Langlauflehrer,
-der den Grad III innehat, darf auch auf alleinige Verantwortung Kunden auf
-Ski- (Felle) und Schneeschuhwanderungen führen, unter der Voraussetzung,
-dass:
-a) diese nur in einem Gelände ohne alpine Gefahren stattfinden (keine
-Gletscher, keine extremen Abhänge, mit leichtem Zugang, in der Nähe der
-
-935.200
--3Bergbahnen);
-b) diese zum Zweck der Anleitung und der Abwechslung durchgeführt
-werden;
-c) es für diese keine besonderen technischen Mittel zum Vorankommen
-braucht.
-Art. 6
-Wanderleiter
-1
-Der Wanderleiter ist eine Berufsperson, die Personen führt, begleitet oder
-ausbildet bei Wanderungen im Gebirge oder bei Tätigkeiten wie:
-a) Wandern und Trekking (im Sommer und im Winter);
-b) Wanderungen abseits der Pisten (Schneeschuhe);
-c) Animation in der Natur;
-d) Entdeckung der Umwelt und Sensibilisierung für diese.
-2
-Er ist in allen Natur- und Kulturräumen tätig, in denen es kein technisches
-Material für das Vorankommen braucht. Sein Tätigkeitsgebiet ist auf den
-Schwierigkeitsgrad T3 oder WT3 beschränkt.
-Art. 7
-Wanderleiteraspirant
-1
-Der Wanderleiteraspirant darf Kunden führen, wenn er direkt von einem
-Wanderleiter begleitet wird.
-2
-In den folgenden Fällen kann der Wanderleiteraspirant auf alleinige
-Verantwortung Kunden führen:
-a) Wanderungen und Tätigkeiten auf Routen des Schwierigkeitsgrads T2;
-b) Wanderungen und Tätigkeiten auf Routen des Schwierigkeitsgrads WT2,
-nachdem er die Winterausbildung erfolgreich abgeschlossen hat.
-Art. 8
-Höhlenführer
-Der Höhlenführer ist eine Berufsperson, die Personen mit Hilfe von
-besonderem Material oder ohne solches Material unter der Erde führt und
-begleitet (Höhlen, Vertiefungen).
-Art. 9
-
-Führer oder Leiter mit besonderen Geräten und Hilfsmitteln auf
-Wasserläufen
-1
-Der Raftingführer oder -leiter ist eine Berufsperson, die Personen bei der
-Abfahrt in Bächen an Bord von geprüften aufblasbaren Booten führt und
-begleitet, die mehrere Personen transportieren können (mindestens zwei
-nebeneinander). Je nach Wassermenge und Bett des Wasserlaufs kann der
-Führer besondere Techniken und Materialien zu Hilfe nehmen.
-2
-Der Canyoning-Führer oder -Leiter ist eine Berufsperson, die Personen beim
-Abstieg durch Schluchten und Wasserläufe (Besammlung, Sprung, Gleiten,
-Schwimmen) führt und begleitet. Er kann besondere Techniken und
-besonderes Material zu Hilfe nehmen.
-Art. 10
-Tauchlehrer
-Der Tauchlehrer ist eine Berufsperson, die Personen unter Wasser mit
-besonderem Material führt und begleitet.
-
-935.200
--4Art. 11
-Flug- und Sprunglehrer mit besonderen Geräten und Hilfsmitteln
-1
-Der Flug- und Sprunglehrer mit besonderen Geräten und Hilfsmitteln ist eine
-Berufsperson, die Personen mit Hilfe von besonderen Geräten und
-Hilfsmitteln, namentlich Hängegleitern betreut.
-2
-Hängegleiter sind alle Fluggeräte, mit denen man im Laufschritt starten kann,
-namentlich Deltagleiter und Gleitschirme, soweit sie unmittelbar nach dem
-Start für Neigungs- und für Gleitflug verwendet werden.
-Art. 12
-Ausnahmen
-1
-Als vorübergehende Tätigkeit im Sinn von Artikel 10 Absatz 1 des Gesetzes
-gilt jede Tätigkeit, die von einer Person ausgeübt wird, die nicht im Wallis
-Wohnsitz hat, Kunden von ausserhalb des Kantons begleitet, über eine
-Ausbildung verfügt, die der in dieser Verordnung geforderten gleichwertig ist,
-und eine Versicherungsdeckung im Sinn von Artikel 21 dieser Verordnung
-vorweisen kann.
-2
-Die Gesuche um Ausnahmebewilligungen nach Artikel 10 Absatz 3 des
-Gesetzes müssen 90 Tage vor dem Beginn der Tätigkeit schriftlich bei der
-Dienststelle eingereicht werden. Diese entscheidet nach Anhörung der
-Kommission.
-
-3. Abschnitt:
-
-Anforderungen für den Erhalt der
-Bewilligungen
-
-Art. 13
 Berufsausübungsbewilligungen
+
+Die Dienststelle erteilt Berufspersonen die Bewilligung zur Ausübung der
+Aktivitäten gemäss Artikel 2 des kantonalen Gesetzes.
 1
-Die Dienststelle verleiht die Berufsausübungsbewilligung allen
-Berufspersonen, die ihre Tätigkeit gemäss dem 2. Abschnitt gewerbsmässig
-anbieten.
+
+Die Dienststelle erteilt die Berufsausübungsbewilligung der natürlichen Person, die nachweist, dass sie die erforderlichen Ausbildungs- und Weiterbildungskurse besucht hat, und dass sie Gewähr für die Einhaltung der Pflichten bietet, welche von der Gesetzgebung über das Bergführerwesen und
+das Anbieten weiterer Risikoaktivitäten auferlegt werden.
 2
-Die Dienststelle verleiht die Berufsausübungsbewilligung der Person, die
-nachweist, dass sie die erforderlichen Ausbildungs- und Weiterbildungskurse
-besucht hat.
+
+Die Berufsausübungsbewilligung für Aktivitäten, die nicht dem Bundesrecht
+unterstehen, wird für die Dauer der entsprechenden Versicherungsdeckung
+ausgestellt.
 3
-Die Berufsausübungsbewilligung wird für die Dauer der entsprechenden
-Versicherungsdeckung ausgestellt.
-4
+
 Die Ausstellung der Berufsausübungsbewilligung wird mit einer Vignette
 nachgewiesen.
-Art. 14
+4
+
+Art. 4
+
 Betriebsbewilligung - Unternehmen und Organisationen
+
+Die Dienststelle stellt Unternehmen und Organisationen nach Artikel 7 Absatz 2 des kantonalen Gesetzes eine Betriebsbewilligung aus.
 1
-Die Dienststelle stellt Unternehmen und Organisationen nach Artikel 7
-Absatz 2 des Gesetzes eine Betriebsbewilligung aus.
+
+Die Betriebsbewilligung für Aktivitäten, die nicht dem Bundesrecht unterliegen, wird für die Dauer der entsprechenden Versicherungsdeckung ausgestellt.
 2
-Die Betriebsbewilligung wird für die Dauer der entsprechenden
-Versicherungsdeckung ausgestellt.
+
+Die Ausstellung der Betriebsbewilligung wird mit einer Vignette nachgewiesen. Sie muss in den Räumlichkeiten des Unternehmens oder der Organisation so angebracht werden, dass sie für die Kundschaft sichtbar ist.
 3
-Die Ausstellung der Betriebsbewilligung wird mit einer Vignette
-nachgewiesen. Sie muss in den Räumlichkeiten des Unternehmens oder der
-Organisation so angebracht werden, dass sie für die Kundschaft sichtbar ist.
+
+2.2 Spezifische Anforderungen an die angebotene Aktivität
+Art. 5
+
+Anforderungen für den Betrieb einer Bergsteigerschule oder eines Bergführerbüros
+
+Damit eine Betriebsbewilligung für eine Bergsteigerschule oder eines Bergführerbüros erteilt wird, müssen die Gesuchsteller über einen eidgenössischen Fachausweis für Bergführer verfügen.
+1
+
+2
 
 935.200
--5Art. 15
-
-Anforderungen für den Betrieb einer Bergsteigerschule oder eines
-Bergführerbüros
-1
-Damit eine Betriebsbewilligung für eine Bergsteigerschule oder eines
-Bergführerbüros erteilt wird, müssen die Gesuchsteller über einen
-Fachausweis für Bergführer (BBT) verfügen.
 2
-Das Gesuch muss folgende Informationen enthalten:
-a) zur Organisation: verantwortliche Mitglieder, Direktor, Personal,
-Ausbildung und Stellvertreter;
-b) zu den Strukturen: Büro, Verkaufsstellen;
-c) zu den Tätigkeiten: Programm, Dokumentation;
-d) administrativer Art: Versicherungsnachweise für UVG und Haftpflicht.
-3
-Der Gesuchsteller muss in der Bergsteigerschule und im Bergführerbüro tätig
-sein.
-Art. 16
 
-Anforderungen für den Betrieb einer Schneesport-, Ski-,
-Snow-board-, Langlauf- oder Telemarkschule
-1
-Damit eine Betriebsbewilligung für eine Schneesport-, Ski-, Snowboard-,
-Langlauf- oder Telemarkschule erteilt wird, muss der Gesuchsteller über einen
-Fachausweis für Schneesportlehrer (BBT) verfügen.
-2
 Das Gesuch muss folgende Informationen enthalten:
-a) zur Organisation: verantwortliche Mitglieder, Direktor, Personal,
+
+a)
+b)
+c)
+d)
+
+bezüglich Organisation: verantwortliche Mitglieder, Direktor, Personal,
 Ausbildung und Stellvertreter;
-b) zu den Strukturen: Büro, Verkaufsstellen, Besammlungsplätze;
-c) zu den Tätigkeiten: Art des Unterrichts, Programm, Dokumentation;
-d) administrativer Art: Versicherungsnachweise für UVG und Haftpflicht.
+bezüglich Strukturen: Büro, Verkaufsstellen;
+bezüglich Tätigkeiten: Programm, Dokumentation;
+administrativer Art: Nachweis einer Berufshaftpflichtversicherung.
+
+Der Gesuchsteller muss in der Bergsteigerschule und im Bergführerbüro
+tätig sein.
 3
+
+Art. 6
+
+Anforderung für den Betrieb eines Kletterbüros
+
+Damit eine Betriebsbewilligung für ein Kletterbüro erteilt wird, muss der Gesuchsteller über einen eidgenössischen Fachausweis für Kletterer verfügen.
+1
+
+2
+
+Das Gesuch muss folgende Informationen enthalten:
+
+a)
+b)
+c)
+d)
+3
+
+bezüglich Organisation: verantwortliche Mitglieder, Direktor, Personal,
+Ausbildung und Stellvertreter;
+bezüglich Strukturen: Büro, Verkaufsstellen;
+bezüglich Tätigkeiten: Programm, Dokumentation;
+administrativer Art: Nachweis einer Berufshaftpflichtversicherung.
+
+Der Gesuchsteller muss im Kletterbüro tätig sein.
+
+Art. 7
+
+Anforderungen für den Betrieb einer Schneesport-, Ski-, Langlauf-, Snow-board- oder Telemarkschule
+
+Damit eine Betriebsbewilligung für eine Schneesport-, Ski-, Langlauf-,
+Snowboard- oder Telemarkschule erteilt wird, muss der Gesuchsteller über
+einen eidgenössischen Fachausweis für Schneesportlehrer verfügen.
+1
+
+2
+
+Das Gesuch muss folgende Informationen enthalten:
+
+a)
+b)
+c)
+d)
+
+bezüglich Organisation: verantwortliche Mitglieder, Direktor, Personal,
+Ausbildung und Stellvertreter;
+bezüglich Strukturen: Büro, Verkaufsstellen, Besammlungsplätze;
+bezüglich Tätigkeiten: Art des Unterrichts, Programm, Dokumentation;
+administrativer Art: Nachweis einer Berufshaftpflichtversicherung.
+
 Der Direktor muss den Kurs für Direktorenaspiranten erfolgreich besucht
 haben.
-4
-Die Schule muss zudem nachweisen, dass mindestens 20 Prozent der von ihr
-angestellten Personen pro Sportart den eidgenössischen Fachausweis als
-Schneesportlehrer (BBT) oder den Grad III haben und mindestens 50 Prozent
-der Personen eine Ausbildung haben (ISIA, SSSA, SSBS, J+S).
-5
-Das Personal ohne Ausbildung muss über eine mindestens fünftägige interne
-Ausbildung unter der Verantwortung eines Inhabers des Grades III verfügen.
-6
-Die Schneesportlehrer (BBT) und Personen, die den Grad III innehaben,
-müssen ihr Patent erneuern (Verpflichtung zum Besuch von
-Weiterbildungskursen (WBK)), die übrigen ausgebildeten Angestellten (Grad
-II, Lehrer für Kinder; ISIA) müssen ihre WBK absolviert haben.
-Art. 17
-Anforderungen für den Betrieb eines Wanderleiterbüros
-1
-Damit eine Bewilligung für den Betrieb eines Wanderleiterbüros erteilt wird,
-muss der Gesuchsteller über einen Fachausweis als Wanderleiter verfügen.
-2
-Das Gesuch muss folgende Informationen enthalten:
-a) zur Organisation: verantwortliche Mitglieder, Direktor, Personal,
-Ausbildung und Stellvertreter;
-b) zu den Strukturen: Büro, Verkaufsstellen;
-c) zu den Tätigkeiten: Programm, Dokumentation;
-d) administrativer Art: Versicherungsnachweise für UVG und Haftpflicht.
-
-935.200
 3
 
--6Der Gesuchsteller muss in einem Wanderleiterbüro tätig sein.
+3
+
+935.200
+Die Schule muss zudem nachweisen, dass mindestens 20 Prozent der von
+ihr angestellten Personen pro Sportart den eidgenössischen Fachausweis
+als Schneesportlehrer, einen Fachausweis als Instruktor +VT+TR (SSSA)
+oder einen Fachausweis als Instruktor (SSBS) haben, und dass mindestens
+50 Prozent der Personen eine Ausbildung haben (ISIA, SSSA, SSBS, J+S).
+4
+
+Das Personal, das nicht über eine in Absatz 4 dieses Artikels genannte
+Ausbildung verfügt, muss über eine mindestens fünftägige interne Ausbildung unter der Verantwortung eines Schneesportlehrers mit eidg. Fachausweis oder eines Inhabers des Fachausweises als Instruktor +VT+TR verfügen.
+5
+
+Die Schneesportlehrer und Instruktor +VT+TR müssen ihre Berufsausübungsbewilligung erneuern (Verpflichtung zum Besuch von Weiterbildungskursen), die übrigen ausgebildeten Angestellten (Instruktor, Lehrer für Kinder; ISIA) müssen ihre Weiterbildungskurse absolviert haben.
+6
+
+Art. 8
+
+Anforderungen für den Betrieb eines Wanderleiterbüros
+
+Damit eine Bewilligung für den Betrieb eines Wanderleiterbüros erteilt wird,
+muss der Gesuchsteller über einen eidgenössischen Fachausweis als Wanderleiter verfügen.
+1
+
+2
+
+Das Gesuch muss folgende Informationen enthalten:
+
+a)
+b)
+c)
+d)
+3
+
+bezüglich Organisation: verantwortliche Mitglieder, Direktor, Personal,
+Ausbildung und Stellvertreter;
+bezüglich Strukturen: Büro, Verkaufsstellen;
+bezüglich Tätigkeiten: Programm, Dokumentation;
+administrativer Art: Nachweis einer Berufshaftpflichtversicherung.
+
+Der Gesuchsteller muss in einem Wanderleiterbüro tätig sein.
+
+Art. 9
+
+Anforderungen für die Ausübung von anderen gewerbsmässigen Tätigkeiten
+
+Damit die Bewilligung für eine andere gewerbsmässige Tätigkeit im Sinne
+von Artikel 2 Absatz 2 des kantonalen Gesetzes erteilt wird, muss der Gesuchsteller über die entsprechenden vom SBFI anerkannten Fachausweise
+verfügen.
+1
+
+2
+
+Das Gesuch muss folgende Informationen enthalten:
+
+a)
+b)
+4
+
+bezüglich Organisation: verantwortliche Mitglieder, Direktor, Personal,
+Ausbildung und Stellvertreter;
+bezüglich Strukturen: Büro, Verkaufsstellen;
+
+935.200
+c)
+d)
+
+bezüglich Tätigkeiten: Programm, Dokumentation;
+administrativer Art: Nachweis einer Berufshaftpflichtversicherung.
+
+Der Gesuchsteller muss in den entsprechenden Geschäftseinheiten tätig
+sein.
+3
+
+Die Aktivitäten Canyoning, River-Rafting, Wildwasserfahrten und BungeeJumping, mit Ausnahme der Aktivitäten von Schaustellern, die über eine Bewilligung gemäss Artikel 25 der Verordnung vom 4. September 2002 über
+das Gewerbe der Reisenden verfügen, unterliegen einer Zertifizierung gemäss der Bundesgesetzgebung.
+4
+
+2.3 Bewilligungsverfahren
+Art. 10
+
+Bewilligungsgesuch
+
+Die Gesuche für eine Berufsausübungs- oder Betriebsbewilligung müssen
+bei der Dienststelle auf dem entsprechenden kantonalen amtlichen Formular
+eingereicht werden.
+1
+
+Art. 11
+
+Gebühren
+
+Die Gebühren für die Erteilung, die Erneuerung und den Entzug einer Bewilligung betreffend Aktivitäten, die nicht dem Bundesgesetz unterstellt sind,
+betragen 25 Franken pro Jahr. Ausnahme für die Personen die im Besitz ei ner Bundesbewilligung sind.
+1
+
+2.4 Verzeichnis der Bewilligungen
+Art. 12
+1
+
+Inhalt
+
+Das Verzeichnis beinhaltet folgende Daten:
+
+a)
+b)
+c)
+d)
+e)
+
+Name und Vorname beziehungsweise Firmenname des Bewilligungsinhabers;
+Postadresse;
+Bewilligungsart;
+Datum des Ablaufs der Bewilligung;
+Internet-Auftritt des Bewilligungsinhabers, sofern dieser freiwillig bekannt gegeben wurde.
+
+5
+
+935.200
+Das Verzeichnis wird auf der Internetseite des Kantons Wallis und einmal
+im Jahr im Kantonalen Amtsblatt veröffentlicht; es wird von der Dienststelle
+nachgeführt.
+2
+
+3 Erstausbildung und Weiterbildung
+Art. 13
+
+Bergführer
+
+Personen, die Bergführer werden wollen, müssen über eine der folgenden
+Ausbildungen verfügen:
+1
+
+a)
+b)
+
+eidgenössischer Fachausweis für Bergführer;
+Ausweis der IVBV.
+
+Art. 14
+
+Bergführeraspirant
+
+Personen, die Bergführeraspiranten werden wollen, müssen über den provisorischen Fachausweis für Bergführeraspiranten, der vom SBV ausgestellt
+wird, verfügen.
+1
+
+Art. 15
+
+Kletterführer
+
+Personen, die Kletterführer werden wollen, müssen über die Auszeichnung
+Kletterführer mit eidgenössischem Fachausweis im Sinne von Artikel 43
+BBG oder über einen vom SBFI anerkannten gleichwertigen ausländischen
+Fähigkeitsausweis verfügen.
+1
+
+Art. 16
+
+Schneesportlehrer, Ski-, Langlauf-, Snowboard- und Telemarklehrer
+
+Personen, die Schneesportlehrer, Ski-, Langlauf-, Snowboard- und Telemarklehrer werden wollen, müssen über eine der folgenden Ausbildungen
+verfügen:
+1
+
+a)
+b)
+c)
+
+eidgenössischer Fachausweis für Schneesportlehrer;
+Fachausweis als Instruktor, +VT+TR, von der SSSA ausgestellt;
+Fachausweis als Instruktor des SSBS.
+
+Der eidgenössische Fachausweis für Schneesportlehrer berechtigt zum
+Unterricht des Gerätes, für das die Person den Fachausweis für Instruktor
++VT+TR erhalten hat, und gelegentlich in dem Fach, für das sie das Modul
+"Zweit-Gerät" erhalten hat.
+2
+
+6
+
+935.200
+Der Fachausweis für Instruktor der SSBS berechtigt nur zum Snowboardunterricht.
+3
+
+Der Fachausweis für Instruktor Skilehrer +VT+TR der SSSA berechtigt nur
+zum Skiunterricht.
+4
+
+Der Fachausweis für Instruktor Snowboard +VT+TR der SSSA berechtigt
+nur zum Snowboardunterricht.
+5
+
+Der Fachausweis für Instruktor Telemark +VT+TR der SSSA berechtigt nur
+zum Telemarkunterricht.
+6
+
+Der Fachausweis für Instruktor Langlauf +VT+TR der SSSA berechtigt nur
+zum Langlaufunterricht.
+7
+
+Art. 17
+
+Wanderleiter
+
+Personen, die Wanderleiter werden wollen, müssen über die Auszeichnung
+"Wanderleiter mit eidgenössischem Fachausweis" im Sinne von Artikel 43
+BBG oder über einen von der UIMLA anerkannten gleichwertigen ausländischen Fähigkeitsausweis verfügen.
+1
 
 Art. 18
 
-Anforderungen für die Ausübung von weiteren gewerbsmässigen
-Tätigkeiten
+Canyoningführer oder -leiter
+
+Personen, die Canyoningführer oder -leiter von werden wollen, müssen
+über eine der nachfolgenden Ausbildung verfügen:
 1
-Damit die Bewilligung zur Ausübung einer gewerbsmässigen Tätigkeit im
-Sinne von Artikel 2 Absatz 2 des Gesetzes erteilt wird, muss der Gesuchsteller
-über die entsprechenden Fachausweise verfügen.
-2
-Das Gesuch muss folgende Informationen enthalten:
-a) zur Organisation: verantwortliche Mitglieder, Direktor, Personal,
-Ausbildung und Stellvertreter;
-b) zu den Strukturen: Büro, Verkaufsstellen;
-c) zu den Tätigkeiten: Programm, Dokumentation;
-d) administrativer Art: Versicherungsnachweise für UVG und Haftpflicht.
-3
-Der Gesuchsteller muss in den entsprechenden Geschäftseinheiten tätig sein.
+
+a)
+b)
+
+Fachausweis für Canyoningleiter, anerkannt von der SBFI;
+Fachausweis für Bergführer mit Zusatzausbildung in Canyoning, anerkannt von ASGM und UIAGM.
+
 Art. 19
-Zugangsbeschränkungen und -verbote - Höhlen
-Aus Naturschutz- oder Sicherheitsgründen können auf ein begründetes
-Gesuch der Schweizerischen Gesellschaft für Höhlenforschung
-vorübergehende oder endgültige Zugangsbeschränkungen und -verbote für
-gewisse Höhlen erlassen werden.
 
-4. Abschnitt:
+River-Rafting und Wildwasserfahrten
 
-Bewilligungsverfahren
+Personen, die River-Rafting-Führer werden wollen, müssen über eine vom
+SBFI anerkannte Ausbildung.
+1
 
 Art. 20
-Zuständige Behörde
-Die Gesuche für Berufsausübungs- oder Betriebsbewilligungen müssen bei
-der Dienststelle eingereicht werden.
-Art. 21
-Form und Inhalt des Bewilligungsgesuchs
+
+Weiterbildungskurse
+
+Als Weiterbildungskurse gelten die von den jeweiligen Berufsverbänden
+angebotenen oder anerkannten Kurse.
 1
-Das Gesuch muss eine Beschreibung der Tätigkeiten, der Organisation und
-der Verantwortung im Betrieb und die nötigen Ausbildungsbestätigungen
-enthalten.
+
+Personen, die eine Bewilligung benötigen, sind verpflichtet, eine Weiterbildung im Sinn von Artikel 15 der Bundesverordnung zu besuchen.
 2
-Es enthält ebenfalls den Nachweis der Versicherungsdeckung für
-Berufshaftpflicht gemäss Artikel 12 des Gesetzes und einen Nachweis über
-die Unfallversicherung. Dem Nachweis werden die Quittungen über die
-Zahlung
-der
-Prämien
-beigelegt.
-Die
-Deckung
-bei
-der
-Berufshaftpflichtversicherung muss für die Selbständigerwerbenden, die
-Schulen und die Unternehmen mindestens zehn Millionen Franken umfassen.
-3
-Falls der Gesuchsteller nicht Schweizer ist, muss er eine Aufenthalts- und
-eine Arbeitsbewilligung haben.
-Art. 22
-Fristen
-Die Gesuche müssen mindestens 90 Tage vor der Aufnahme der Tätigkeiten
-eingereicht werden.
+
+7
 
 935.200
--7-
+Art. 21
 
-5. Abschnitt:
+Leistungsvereinbarungen
 
-Ausbildung und Weiterbildung
+Gibt es kein angemessener Ausbildung oder Weiterbildungsangebot, so
+überträgt die Dienststelle die Ausbildung mittels Leistungsvereinbarungen an
+Dritte.
+1
+
+In der Leistungsvereinbarung werden die Arten und die Einzelheiten der
+Ausbildung, der Weiterbildung, der Prüfungen und der Beschwerden festgehalten.
+2
+
+4 Schlussbestimmungen
+Art. 22
+
+Aufhebungen
+
+Alle dieser Verordnung widersprechende Bestimmungen sind aufgehoben,
+insbesondere die Verordnung über die Ausübung der Bergführer-, Schneesportlehrer- und Wanderleiterberufe sowie das gewerbsmässige Anbieten
+von Sportaktivitäten mit erhöhten Sicherheitsanforderungen vom 15. April
+2008.
+1
 
 Art. 23
-Bergführer
-Personen, die Bergführer werden wollen, müssen über eine der folgenden
-Ausbildungen verfügen:
-a) eidgenössischer Fachausweis für Bergführer (BBT);
-b) Ausweis der IVBV.
-Art. 24
-Bergführeraspirant
-Personen, die Bergführeraspiranten werden wollen, müssen über den
-provisorischen Fachausweis für Bergführeraspiranten, der vom SBV
-ausgestellt und von der IVBV anerkannt wird, verfügen.
-Art. 25
 
-Schneesportlehrer,
-Ski-,
-Snowboard-,
-Telemarkund
-Langlauf-lehrer Grad III
+Inkrafttreten
+
+Die vorliegende Verordnung wird im Kantonalen Amtsblatt veröffentlicht,
+und tritt am 1. Januar 2014 in Kraft.
 1
-Personen, die Schneesportlehrer, Ski-, Snowboard-, Telemark- und
-Langlauflehrer mit Grad III werden wollen, müssen über eine der folgenden
-Ausbildungen verfügen:
-a) eidgenössischer Fachausweis für Schneesportlehrer (BBT);
-b) Grad III, der von der SSSA ausgestellt wurde;
-c) Fachausweis als Lehrer (Grad III) des SSBS.
-2
-Der eidgenössische Fachausweis für Schneesportlehrer (BBT) berechtigt
-zum Unterricht in dem Fach, für das die Person den Grad III erhalten hat, und
-gelegentlich in dem Fach, für das sie den Grad I oder Assistent erhalten hat.
-3
-Der Fachausweis für Lehrer der SSBS berechtigt nur zum
-Snowboardunterricht.
-4
-Der Fachausweis für Skilehrer der SSSA berechtigt nur zum Skiunterricht.
-5
-Der Fachausweis für Snowboardlehrer der SSSA berechtigt nur zum
-Snowboardunterricht.
-6
-Der Fachausweis für Telemarklehrer der SSSA berechtigt nur zum
-Telemarkunterricht.
-7
-Der Fachausweis für Langlauflehrer der SSSA berechtigt nur zum
-Langlaufunterricht.
-Art. 26
-Wanderleiter
-Personen, die Wanderleiter werden wollen, müssen über eine der folgenden
-Ausbildungen verfügen:
-a) Fachausweis für Wanderleiter, der vom Staat anerkannt wird;
-b) Fachausweis, der von der UIMLA anerkannt wird.
-Art. 27
-Wanderleiteraspirant
-Personen, die Wanderleiter werden wollen, müssen über den provisorischen
-Fachausweis für Wanderleiter, der von der AFAM ausgestellt wird, verfügen.
-Art. 28
-Höhlenführer
-Personen, die Höhlenführer werden wollen, müssen über eine Ausbildung
-verfügen, die von der SGH anerkannt wird.
 
-935.200
--8Art. 29
+A1 Anhang 1
+Art. A1-1
 
-Führer oder Leiter mit besonderen Geräten und Hilfsmitteln auf
-Wasserläufen
+Abkürzungsverzeichnis
+
 1
-Personen, die Rafting-Guide werden wollen, müssen über eine Ausbildung
-verfügen, die vom Staat anerkannt wird.
-2
-Personen, die Canyoning-Führer oder -Leiter werden wollen, müssen über
-eine der folgenden Ausbildungen verfügen:
-a) Fachausweis als Canyoning-Leiter, der vom Staat anerkannt wird.
-b) Fachausweis als Bergführer mit einer Zusatzausbildung in Canyoning, der
-vom SBV und von der IVBV anerkannt wird.
-Art. 30
-Tauchlehrer
-Personen, die Tauchlehrer werden wollen, müssen über eine Ausbildung einer
-Fachstelle verfügen, die vom SUSV anerkannt wird.
-Art. 31
-Flug- und Sprunglehrer mit besonderen Geräten und Hilfsmitteln
-Personen, die Flug- und Sprunglehrer mit besonderen Geräten und
-Hilfsmitteln werden wollen, müssen über eine Ausbildung verfügen, die vom
-SHV anerkannt wird.
-Art. 32
-Weiterbildungskurse
-1
-Die Weiterbildungskurse für Bergführer werden vom SBV und vom Staat
-organisiert.
-2
-Die Weiterbildungskurse für Schneesportlehrer werden von der SSSA und
-vom Staat organisiert.
-3
-Die Weiterbildungskurse für Ski-, Telemark- und Langlauflehrer werden von
-der SSSA und vom Staat organisiert.
-4
-Die Weiterbildungskurse für Snowboardlehrer werden von der SSSA, von
-der SSBS und vom Staat organisiert.
-5
-Die Weiterbildungskurse für Wanderleiter werden von der ASAM und der
-AFAM organisiert und vom Staat anerkannt.
-6
-Die Weiterbildungskurse für Höhlenführer werden von der SGH erteilt.
-7
-Die Weiterbildungskurse für Rafting-Führer und -Leiter werden vom Staat
-anerkannt.
-8
-Die Weiterbildungskurse für Canyoning-Führer und -Leiter werden vom
-SBV organisiert und vom Staat anerkannt.
-9
-Die Weiterbildungskurse für Tauchlehrer werden von einer Stelle organisiert,
-die vom SUSV anerkannt wird.
-10
-Die Weiterbildungskurse für Flug- und Sprunglehrer mit besonderen
-Geräten und Hilfsmitteln werden vom SHV anerkannt.
-11
-Weiterbildungskurse, die vom Bundesrecht anerkannt werden, bleiben
-vorbehalten.
-Art. 33
-Leistungsvereinbarungen
-1
-Gibt es kein angemessenes Ausbildungsangebot, so überträgt die Dienststelle
-die Ausbildung mit Leistungsvereinbarungen Dritten.
-
-935.200
--9In der Leistungsvereinbarung werden die Arten und die Einzelheiten der
-Ausbildung, der Prüfungen und der Beschwerden festgehalten.
-2
-
-6. Abschnitt:
-
-Kontrolle
-
-Art. 34
-Kontrollen
-Die Dienststelle führt Kontrollen bei juristischen und natürlichen Personen
-durch, die eine Tätigkeit nach dem Gesetz ausüben.
-Art. 35
-Register
-1
-Für jede Tätigkeit, die dem Gesetz unterstellt ist, enthält das Register für die
-natürlichen Personen folgende Informationen:
-a) Name, Vorname;
-b) Namen der Eltern;
-c) genaue Adresse;
-d) Art der Tätigkeit;
-e) Datum der Prüfungen;
-f) Datum der Ausstellung der Fachausweise;
-g) Nachweise über die absolvierte Weiterbildung.
-2
-Es enthält ausserdem für jede juristische Person, die dem Gesetz unterstellt
-ist, folgende Informationen:
-a) Firmenbezeichnung;
-b) Rechtsform;
-c) Status des Unternehmens (aktiv/gelöscht);
-d) Adresse, Ort, Geschäftstelefonnummer, allenfalls Internet-Adresse.
-Art. 36
-Diese Verordnung wird im Amtsblatt veröffentlicht, um am 1. Mai 2008 in
-Kraft zu treten.
-So beschlossen im Staatsrat, zu Sitten, den 15. April 2008
-Der Präsident des Staatsrats: Jean-Jacques Rey-Bellet
-Der Staatskanzler: Henri v. Roten
-
-935.200
-- 10 -
-
-ABKÜRZUNGSVERZEICHNIS
 
 Abkürzung
-AFAM
-ASAM
-SBV
-SAC
-SUSV
-SHV
-ISIA
-J+S
-UVG
-BBT
-HPfV
-SSBS
-SSSA
-T2
-
-WT2
-
-T3
 
 Bedeutung
-Verein der Ausbildung Wanderleiter
-Verband der Schweizer Wanderleiter
-Schweizer Bergführerverband
-Schweizer Alpen-Club
-Schweizer
-Unterwasser-Sport-Verband
-Schweizerischer Hängegleiter
-Verband
-International Ski Instructors
-Association
-Jugend & Sport
-Bundesgesetz vom 20. März 1981
-über die Unfallversicherung
-Bundesamt für Berufsbildung und
-Technologie
-Haftpflichtversicherung
-Schweizer Snowboard
-Schulungsverband
-Swiss Snow Sports Association
-Bergwanderung. Weg mit
-ununterbrochenem Verlauf. Falls
-markiert: weiss-rot-weiss. Manchmal
-steiles Gelände, Sturzgefahr nicht
-ausgeschlossen. Anforderungen:
-Ziemlich trittfest sein.
-Trekkingschuhe empfohlen.
-Elementare Orientierungsfähigkeit.
-Schneeschuhwanderung. Gelände: bis
-25 Grad. Insgesamt flach oder wenig
-steil. Steilhänge in der Nähe.
-Lawinengefahr. Keine Rutsch- oder
-Sturzgefahr. Anforderungen:
-Kenntnisse in der Beurteilung der
-Lawinensituation.
-Anspruchsvolle Bergwanderung. Der
-Weg ist im Gelände nicht unbedingt
-überall sichtbar. Die exponierten
-Passagen können mit Seilen und
 
-935.200
-- 11 -
+BBG
 
-WT3
+Berufsbildungsgesetz
+
+ISIA
+
+International Ski Instructors Association
 
 IVBV
+
+Internationale Vereinigung der Bergführerverbände
+
+J+S
+
+Jugend & Sport
+
+SBFI
+
+Staatssekretariat für Bildung, Forschung und Innovation
+
+SBV
+
+Schweizerischer Bergführerverband
+
+8
+
+935.200
+Abkürzung
+
+Bedeutung
+
+SSBS
+
+Schweizer Snowboard Schulungsverband
+
+SSSA
+
+Swiss Snow Sports Association
+
+TR
+
+Modul Tourismus + Recht im Schneesport
+
 UIMLA
 
-Powered by TCPDF (www.tcpdf.org)
+Union of International Mountain Leaders Associations
 
-Ketten gesichert werden; allenfalls ist
-für das Gleichgewicht eine Stützung
-mit den Händen notwendig. Falls
-markiert: weiss-rot-weiss. Einige
-exponierte Passagen mit Sturzgefahr,
-Geröllhalden, gemischte Hänge mit
-Felsen ohne Weg. Anforderungen:
-Sehr trittfest sein, gute
-Trekkingschuhe. Durchschnittliche
-Orientierungsfähigkeit. Elementare
-Bergerfahrung.
-Anspruchsvolle
-Schneeschuhwanderung. Gelände: bis
-30 Grad. Insgesamt wenig bis
-mittelsteil. Gefahren: Lawinengefahr.
-Geringe Rutschgefahr, kurze,
-risikolose Rutscher. Anforderungen:
-Kenntnis der Lawinensituation.
-Internationale Vereinigung der
-Bergführerverbände
-Union of International Mountain
-Leaders Associations
+VT
+
+Modul Varianten + Touren
+
+9
+
+935.200
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+18.12.2013
+
+10
+
+Inkrafttreten
+01.01.2014
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+Quelle Publikation
+BO/Abl. 52/2013
+
+935.200
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+
+Beschluss
+18.12.2013
+
+Inkrafttreten
+01.01.2014
+
+Änderung
+Erstfassung
+
+Quelle Publikation
+BO/Abl. 52/2013
+
+11
