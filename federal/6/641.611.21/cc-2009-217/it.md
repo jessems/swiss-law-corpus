@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/217"
 title: "Ordinanza del DATEC del 3 aprile 2009 concernente la prova del bilancio ecologico globale positivo dei carburanti ottenuti da materie prime rinnovabili (Ordinanza sull'ecobilancio dei carburanti, OECarb)"
 short: "OECarb"
 lang: "it"
-version: "2009-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/217/20090415/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-217-20090415-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/217/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-217-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DATEC
 concernente la prova del bilancio ecologico globale positivo
 dei carburanti ottenuti da materie prime rinnovabili
 (Ordinanza sull’ecobilancio dei carburanti, OECarb)
-del 3 aprile 2009 (Stato 15 aprile 2009)
+del 3 aprile 2009 (Stato 1° gennaio 2014)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e
 delle comunicazioni (DATEC),
@@ -146,7 +146,7 @@ tal fine e il tipo di risorsa idrica utilizzato.
 
 2
 
-Ordinanza sull’ecobilancio dei carburanti
+O sull’ecobilancio dei carburanti
 
 Art. 6
 
@@ -247,11 +247,11 @@ allegare alla prova le apposite norme.
 2 L’UFAM è responsabile del riconoscimento di tale equivalenza secondo il capo-
 
 verso 1.
-3 Di regola, l’UFAM esonera dall’obbligo di fornire le indicazioni di cui agli articoli
+3 Di regola, l’UFAM esonera dall’obbligo di fornire le indicazioni di cui agli arti-
 
-4 e 5 il richiedente che dimostra che i carburanti sono stati prodotti nel rispetto delle
-esigenze ecologiche secondo gli articoli 5–16 dell’ordinanza del 7 dicembre 19982
-sui pagamenti diretti.
+coli 4 e 5 il richiedente che dimostra che i carburanti sono stati prodotti nel rispetto
+delle esigenze ecologiche secondo gli articoli 11–25 dell’ordinanza del 23 ottobre
+20132 sui pagamenti diretti.3
 
 Sezione 3: Procedura di verifica
 Art. 11
@@ -279,6 +279,7 @@ viale e la diversità biologica.
 2 Una minaccia sussiste sempre se:
 
 2
+3
 
 4
 
@@ -306,8 +307,10 @@ la coltivazione delle materie prime non rispetta la buona prassi tecnica
 secondo l’articolo 4 lettera d.
 
 RS 910.13
+Nuovo testo giusta il n. 7 dell’all. 9 all’O del 23 ott. 2013 sui pagamenti diretti, in vigore
+dal 1° gen. 2014 (RU 2013 4145).
 
-Ordinanza sull’ecobilancio dei carburanti
+O sull’ecobilancio dei carburanti
 
 Art. 13
 
@@ -323,11 +326,11 @@ carico inquinante.
 
 a.
 
-le serie di dati della banca dati ecologica della centrale ecoinvent3 o di banche dati di qualità equivalente in termini di verificabilità, trasparenza e controllo da parte di terzi;
+le serie di dati della banca dati ecologica della centrale ecoinvent4 o di banche dati di qualità equivalente in termini di verificabilità, trasparenza e controllo da parte di terzi;
 
 b.
 
-il metodo della scarsità ecologica4 o altri metodi di qualità equivalente in
+il metodo della scarsità ecologica5 o altri metodi di qualità equivalente in
 termini di verificabilità, trasparenza e completezza.
 
 Art. 14
@@ -364,13 +367,13 @@ della Direzione generale delle dogane.
 ranti che il richiedente può prevedibilmente produrre sulla base delle indicazioni
 fornite.
 
-3
 4
+5
 
-Internet: http://www.econinvent.ch
+Internet: www.econinvent.ch
 UFAM, Ökobilanzen: Methoden der ökologischen Knappheit – Ökofaktoren 2006,
 Umwelt-Wissen n. 0906, Berna 2008. La pubblicazione, disponibile in tedesco e
-in inglese, può essere scaricata dal sito http://www.bafu.admin.ch.
+in inglese, può essere scaricata dal sito www.bafu.admin.ch.
 
 5
 
