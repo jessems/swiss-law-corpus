@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 05.01"
 title: "Règlement d’application de la loi sur la promotion de l’agriculture"
 lang: "fr"
-version: "2013-03-04"
-source: "https://www.lexfind.ch/tolv/178245/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/178246/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31686"
 format: "pdf"
 ---
@@ -24,8 +24,9 @@ vu la loi sur la promotion de l'agriculture, du 21 octobre 2004 (ci-après : la 
 arrête :
 
 Chapitre I Dispositions générales
-Art. 1 (4) Autorité compétente
-Le département chargé de l'agriculture, soit pour lui la direction générale de l'agriculture (ci-après : la direction générale), est chargé de l'exécution de la loi et du présent règlement.
+Art. 1 (12) Autorité compétente
+Le département chargé de l'agriculture, soit pour lui la direction générale de l'agriculture (ci-après : la direction générale), est chargé de l'exécution de la loi et du présent règlement,
+sous réserve des attributions expressément conférées aux commissions instituées par la loi.
 Art. 2 (4) Commission d'attribution du fonds de promotion agricole
 Missions
 
@@ -63,19 +64,19 @@ e) tout autre expert, en fonction des besoins.
 7 Elle désigne un vice-président, choisi parmi ses membres, qui supplée le président en l'absence de ce dernier.
 8 Elle tient un procès-verbal de ses séances et son secrétariat est assuré par la direction générale.
 Art. 3 Commission d'attribution du fonds de compensation agricole
-1 La commission d'attribution du fonds de compensation agricole (ci-après : la commission de compensation) est composée de 7 membres, nommés par le Conseil d'Etat, et
-comprend :(6)
-a) 1 représentant de la direction générale (3), qui la préside;
+1 La commission d'attribution du fonds de compensation agricole (ci-après : la commission de compensation) est chargée de l'affectation du fonds de compensation agricole, destiné à
+financer les mesures prévues au chapitre IV de la loi. (12)
+2 La commission de compensation est composée de 7 membres, nommés par le Conseil d'Etat, et comprend :
+a) 1 représentant de la direction générale, qui la préside;
 b) 1 représentant de la grande culture;
 c) 1 représentant de l'élevage;
 d) 1 représentant de la viticulture;
 e) 1 représentant de la culture maraîchère;
 f) 1 représentant de l'arboriculture fruitière;
-g) 1 représentant de l'horticulture.
-2 La commission de compensation se réunit en fonction des besoins.
-3 Sous réserve des compétences de l'office fédéral de l'agriculture et de la direction générale (3), elle est chargée, après étude, de statuer sur les demandes de prêts qui lui sont
-soumises.
-4 Elle élabore des directives fixant les principes d'octroi de prêts et subventions en matière d'améliorations structurelles. La direction générale est chargée d'appliquer ces directives. (5)
+g) 1 représentant de l'horticulture.(12)
+3 Elle désigne un vice-président, choisi parmi ses membres, qui supplée le président en l'absence de ce dernier. (12)
+4 Sous réserve des compétences de l'Office fédéral de l'agriculture et de la direction générale, elle est chargée, après étude, de statuer sur les demandes de prêts et subventions
+assorties qui lui sont soumises. Elle édicte les directives nécessaires à cet effet.(12)
 5 Elle tient un procès-verbal de ses séances et son secrétariat est assuré par la direction générale (3).
 
 Chapitre II Production
@@ -83,9 +84,9 @@ Art. 4 Soutien du canton
 1 Durant la phase de mise en œuvre de modes de production particulièrement respectueux de l'environnement et des espèces animales, dont l'agriculture biologique, la direction
 générale apporte un soutien approprié, notamment en fonction des unités de main d'œuvre standard (ci-après : UMOS) ou réelle de l'exploitation. (5)
 2 L'aide n'est versée que si l'exploitation exige le travail d'au moins 0,25 UMOS.
-3 Sous réserve d'une reconversion sectorielle ou parcellaire, elle est octroyée durant les 2 années suivant le début de la mise en œuvre de ces modes de production. (5)
-4 La direction générale (3) peut faire appel à des experts, afin de déterminer si les modes de production concernés sont particulièrement respectueux de l'environnement et des espèces
-animales.
+3 La direction générale (3) peut faire appel à des experts, afin de déterminer si les modes de production concernés sont particulièrement respectueux de l'environnement et des espèces
+animales.(12)
+4 Les modalités de traitement des dossiers et d'octroi des subventions sont réglées par voie de directives. (12)
 
 Chapitre III Promotion et commercialisation
 Art. 5 Principe
@@ -98,8 +99,8 @@ Art. 5A (5) Projets novateurs
 2 Les demandes de soutien financier doivent être déposées auprès de la direction générale.
 3 La décision d'octroi peut être assortie de conditions et charges.
 4 Les modalités de traitement des dossiers et d'octroi des subventions sont réglées par voie de directive.
-Art. 6 Sensibilisation et éducation à l'agriculture et à l'alimentation
 
+Art. 6 Sensibilisation et éducation à l'agriculture et à l'alimentation
 1 La direction générale (3) collabore avec le département de l'instruction publique, de la culture et du sport (8), en vue de la prise en compte des rôles et fonctions de l'agriculture dans
 les programmes d'étude des disciplines scolaires concernées, de la promotion d'une alimentation saine et équilibrée et du développement du goût.
 2 Elle encourage les activités éducatives touchant à l'agriculture, en particulier celles liées à la découverte des tâches agricoles, aux méthodes de production et de distribution des
@@ -143,7 +144,7 @@ canton, le présent règlement ou les directives édictées par la commission de
 2 Ces prêts sont versés soit pour des mesures propres à la Confédération, soit en complément des aides fédérales, sous forme d'une majoration des forfaits prévus par la
 Confédération, soit pour des mesures propres au canton.
 Art. 12 Ayants droit
-1 Les prêts ne sont versés que si l'exploitation exige le travail d'au moins 0,75 UMOS.
+1 Les prêts ne sont versés que si l'exploitation exige le travail d'au moins 0,75 UMOS, sous réserve de l'article 19, lettre a. (12)
 2 Des facteurs supplémentaires pour le calcul des UMOS peuvent être pris en considération pour des branches de production spéciale, ou dans certaines conditions particulières.
 3 Les fermiers peuvent bénéficier de prêts à la condition qu'ils soient titulaires d'un bail à ferme d'une durée, en principe, au moins équivalente à celle du prêt accordé.
 Art. 13 Procédure
@@ -168,13 +169,23 @@ dernière.
 2 S'il apparaît, sur la base de ce rapport, que les conditions ayant présidé à l'octroi du prêt ne sont plus remplies, le remboursement total ou partiel de ce dernier peut être exigé.
 Art. 16 Garanties
 1 Les prêts sont, si possible, consentis contre des garanties réelles; à défaut, des garanties personnelles peuvent être exigées.
-2 Il appartient à la direction générale (3) d'évaluer si la garantie proposée est suffisante.
-3 Elle peut compenser les remboursements annuels avec les prestations de la Confédération et du canton versées à l'emprunteur.
+2 Peuvent être garantis sur le versement des paiements directs, pour autant que le montant annuel des contributions couvre celui de l'annuité du prêt :
+a) les prêts inférieurs à 50 000 F;
+b) les prêts accordés au titre de l'aide initiale, pour autant qu'aucune garantie conforme à l'alinéa 1 ne puisse être fournie;
+c) les prêts accordés au titre de l'aide d'urgence;
+d) les prêts collectifs.(12)
+3 Il appartient à la direction générale (3) d'évaluer si la garantie proposée est suffisante. (12)
+4 Elle peut compenser les remboursements annuels avec les prestations de la Confédération et du canton versées à l'emprunteur. (12)
 Art. 17 Révocation des prêts
 Les prêts peuvent être révoqués par la direction générale (3), conformément aux conditions prévues dans les ordonnances fédérales visées à l'article 11 et dans le présent règlement,
 et, notamment, en cas de cessation d'exploitation, d'aliénation partielle ou totale de cette dernière, ou de non-respect des conditions et charges stipulées.
 Art. 18 Remboursement des prêts
-La direction générale (3) peut fixer un remboursement annuel inférieur au montant prévu par la Confédération.
+1 La direction générale (3) peut fixer un remboursement annuel inférieur au montant prévu par la Confédération.
+
+2 Elle peut compenser les remboursements annuels avec les prestations de la Confédération et du canton versées à l'emprunteur. (12)
+3 En matière d'aide initiale, le remboursement du prêt doit intervenir dans un délai maximal de 12 ans, mais au plus tard l'année au cours de laquelle l'exploitant atteint l'âge de
+l'AVS.(12)
+4 En matière d'aide d'urgence, le remboursement du prêt doit intervenir dans un délai maximal de 24 mois. (12)
 Art. 18A(5) Interdiction de concurrencer les entreprises existantes
 Publication
 
@@ -188,9 +199,21 @@ l’agriculture, du 7 décembre 1998, peuvent adresser leurs observations à la 
 Section 2 Crédits d'investissements
 Art. 19(5) Mesures individuelles – types de prêts
 Les différents types de prêts pouvant être octroyés par le canton pour des mesures individuelles sont les suivants :
-a) une aide initiale pour les exploitations exigeant au moins 1 UMOS et dont l'âge de l'exploitant ne dépasse pas 40 ans révolus, s'élevant à 100 000 F.
+a) une aide initiale accordée indépendamment de l'âge de l'exploitant, en fonction du barème suivant :
+1° dès 0,5 UMOS :
+
+50 000 F
+
+2° dès 0,75 UMOS :
+
+75 000 F
+
+3° dès 1 UMOS
+
+: 100 000 F
+
 A partir de 1,25 UMOS, cette aide correspond aux forfaits prévus par la Confédération dans l'ordonnance de l'Office fédéral de l'agriculture sur les aides à l'investissement et les
-mesures d'accompagnement social dans l'agriculture, du 26 novembre 2003;
+mesures d'accompagnement social dans l'agriculture, du 26 novembre 2003, lesquels peuvent être majorés de 20% au plus; (12)
 b) une aide pour des mesures individuelles s'inscrivant dans le cadre de l'article 46, alinéa 7, de l'ordonnance sur les améliorations structurelles dans l’agriculture, du 7 décembre
 1998, ainsi que pour des maisons d'habitation, des bâtiments d'exploitation destinés, soit aux animaux consommant des fourrages grossiers, soit aux porcs et à la volaille,
 conformément à l'annexe 4 de l'ordonnance de l'Office fédéral de l'agriculture sur les aides à l'investissement et les mesures d'accompagnement social dans l'agriculture, du 26
@@ -204,8 +227,9 @@ d) une aide pour l'acquisition de machines destinées à la transformation, au c
 Cette aide s'élève au maximum à 50% du coût de l'investissement;
 e) une aide pour l'acquisition de machines et véhicules d'exploitation.
 Cette aide s'élève au maximum à 40% du coût de l'investissement;
-f) une aide pour les infrastructures destinées à la vente directe de produits provenant principalement de l'exploitation et pour la création de chambres d'hôtes.
-Cette aide s'élève au maximum à 50% du coût de l'investissement;
+f) une aide d'urgence accordée par la direction générale visant à remédier à un manque provisoire de liquidités.
+Cette aide s'élève au maximum à 50% des paiements directs déterminés selon le dernier décompte annuel ou, en l'absence de ceux-ci, à 10% du chiffre d'affaires déterminé
+selon la dernière déclaration fiscale mais au maximum à 100 000 F;(12)
 g) une aide pour tout projet considéré, par la commission de compensation, comme judicieux pour l'exploitation.
 Art. 19A(5) Mesures collectives – types de prêts
 Les différents types de prêts pouvant être octroyés par le canton pour des mesures collectives sont les suivants :
@@ -220,9 +244,8 @@ Art. 20 Subvention assortie aux crédits d'investissement
 
 Section 3 Désendettement
 Art. 21 Limite d'intervention
-1 Des prêts peuvent être accordés pour convertir des dettes portant intérêt, si ces dernières s'élèvent à 70% au moins de la valeur de rendement.
-2 A la suite de l'octroi des prêts, les dettes portant intérêt ne peuvent pas être abaissées en dessous d'un montant représentant le 50% de la valeur de rendement.
-3 L'article 22A demeure entièrement réservé. (7)
+1 Des prêts peuvent être accordés au titre de l'aide aux exploitations paysannes, aux conditions prévues par le droit fédéral. (12)
+2 L'article 22A demeure entièrement réservé. (12)
 Art. 22 Subvention assortie au désendettement
 1 Une subvention annuelle peut être assortie aux prêts, afin de couvrir tout ou partie de la différence entre la charge financière avant l'octroi de l'aide et celle en résultant, à la condition
 que cette dernière soit supérieure.
@@ -237,7 +260,7 @@ antérieures.
 3 L'allocation à des tiers est octroyée à concurrence d'un taux de 50% des frais ou pertes liés à l'événement, mais ne peut excéder le montant de 50 000 F.
 4 L'exploitant doit faire une demande écrite dûment motivée, comprenant notamment un descriptif détaillé des surcoûts.
 
-Chapitre V Subventions au titre des améliorations structurelles
+Chapitre V(12) Subventions au titre des améliorations structurelles et mesures sociales
 Section 1 Prime pour l'arrachage de vignes
 Art. 23 Principe
 La direction générale (3) octroie, au titre de subvention, une prime à l'arrachage volontaire de vignes sises dans le cadastre viticole à destination vinicole commerciale, mais peu propices
@@ -251,6 +274,7 @@ Art. 26 Caractéristiques des vignes prises en considération
 l’ordonnance sur le vin), et à l'article 7, alinéa 1, de la loi sur la viticulture, du 17 mars 2000 (ci-après : la loi sur la viticulture). (5)
 2 Ces vignes doivent être situées sur le territoire du canton de Genève, être incluses dans le cadastre viticole à destination vinicole commerciale et être situées en dehors d’une zone à
 bâtir.
+
 3 Elles doivent être peu propices à la culture de la vigne, soit ne pas répondre aux critères énoncés à l'article 2, alinéa 2, de l'ordonnance sur le vin. Peuvent également être prises en
 considération, à titre exceptionnel, les vignes qui, même si elles répondent aux dits critères, ne font pas partie d'une entité viticole significative, en regard du cadastre viticole.(5)
 4 Elles doivent être plantées depuis au moins 3 ans et être entretenues.
@@ -265,7 +289,6 @@ a) le nom et l'adresse du propriétaire et de l'exploitant;
 b) le nom de la commune et, le cas échéant, le lieu-dit où se trouve la parcelle;
 c) le numéro cadastral de la parcelle;
 d) la surface concernée en m 2 ;
-
 e) la variété plantée sur la parcelle au moment de la requête;
 f) la date de l'arrachage.
 3 Lorsque le requérant n'est pas propriétaire de la vigne, il doit joindre à la requête l'accord écrit du propriétaire.
@@ -281,9 +304,37 @@ bénéficiaire.
 Art. 33 Non-respect des conditions et charges
 En cas de non-respect, par le bénéficiaire, des conditions et charges liées à l'octroi des primes, la direction générale (3) peut exiger la restitution totale ou partielle de ces dernières.
 
-Section 2 Projets définis par la commission de compensation
+Section 2(12) Projets de développement régional
+Art. 33A(12) Principe
+Les mesures incluses dans un projet de développement régional au sens de l'article 93, alinéa 1, lettre c, de la loi fédérale sur l'agriculture, du 29 avril 1998, ainsi que les études liées
+au développement d'un tel projet, peuvent être soutenues.
+Art. 33B(12) Taux de subventionnement
+Le taux de subventionnement correspond au minimum à la contrepartie cantonale légale prévue par l'ordonnance fédérale sur les améliorations structurelles dans l’agriculture, du 7
+décembre 1998, mais ne peut excéder 40% du coût du projet donnant droit à des contributions.
+
+Section 3(12) Soutien pour perte de surface agricole utile
+Art. 33C(12) Principe
+Une indemnité peut être octroyée pour les dommages résultant de la perte de surface agricole utile (SAU) située en zone agricole, consécutive à une modification du régime des zones.
+Art. 33D(12) Conditions d'octroi
+L'indemnité est octroyée aux conditions suivantes :
+a) l'exploitation exige le travail d'au moins 0,5 UMOS;
+b) l'exploitant n'est pas propriétaire de la parcelle considérée;
+c) l'exploitant n'a pas atteint l'âge de l'AVS au moment du dépôt de la demande;
+d) l'exploitant a exploité la parcelle considérée au minimum pendant 6 ans avant l'entrée en vigueur de la loi de modification de zone.
+Art. 33E (12) Procédure
+1 La demande d'indemnité doit être déposée dans les 6 mois suivant la perte effective de surface auprès de la direction générale, qui examine et instruit les requêtes.
+2 Le requérant doit notamment fournir la preuve qu'il a exploité la surface considérée pendant plus de 6 ans.
+3 La direction générale est habilitée à procéder à toute vérification utile et à requérir toute indication supplémentaire nécessaire à l'instruction de la demande.
+4 La décision d'octroi peut être assortie de conditions et de charges.
+Art. 33F(12) Indemnité
+1 Le montant de l'indemnité s'élève au maximum à 30 000 F/ha.
+2 Il est déterminé en fonction des cultures pratiquées durant les 6 années précédant la perte effective de surface.
+3 A cet effet, le requérant doit fournir la preuve des types de cultures pratiquées.
+
+Section 4(12) Projets d'améliorations structurelles
 Art. 34(5) Autres subventions
-1 La direction générale peut accorder des subventions pour soutenir des projets s'inscrivant dans le cadre des directives édictées par la commission de compensation.
+1 La direction générale peut accorder des subventions pour soutenir des projets s'inscrivant dans le cadre des directives édictées par la commission de compensation et des
+enveloppes financières allouées par cette dernière.(12)
 2 Une subvention destinée à couvrir tout ou partie des frais de fonctionnement des entités actives en matière d'améliorations structurelles peut également être accordée.
 
 Chapitre VI Préservation de l'espace rural et des ressources naturelles
@@ -295,14 +346,15 @@ Mesure d'aménagement
 1987, est assurée par les versements effectués au fonds de compensation agricole par le fonds de compensation institué par l’article 30D de cette même loi. (9)
 Autre projet
 
-2 Subsidiairement, tout autre projet conduisant à une perte de la surface agricole utile en zone agricole, tel que les opérations de renaturation de cours d'eau ou les travaux routiers, fait
-l'objet d'une compensation financière.(9)
+2 Subsidiairement, tout autre projet conduisant à une perte de surface agricole utile, tel que les mesures d'aménagement non visées à l'alinéa 1, les opérations de renaturation de cours
+d'eau ou les travaux routiers, fait l'objet d'une compensation financière.(12)
 3 Cette compensation est due soit par la Confédération, le canton ou les communes concernées et alimente le fonds de compensation agricole.
 Elle s’élève, en principe, à :
 a) 8 F/m2 en cas de perte définitive de la surface agricole utile;
 b) 3 F/m2 dans tous les autres cas. (9)
 4 La compensation est exigible dès l’ouverture du chantier.
 5 La direction générale (3) perçoit les compensations financières auprès de la Confédération et des communes sur la base des déclarations d’ouverture de chantier qui lui sont
+
 communiquées par le département de l’urbanisme(10). Les entités du canton qui doivent s’acquitter d’une compensation financière la versent spontanément à la direction générale (3)
 dès qu’elle est exigible.
 
@@ -331,7 +383,9 @@ e) prendre toutes les mesures appropriées de lutte pour détruire les foyers d'
 f) interdire la plantation de plantes-hôtes sensibles à des organismes nuisibles;
 g) séquestrer les marchandises contaminées ou présumées contaminées par des organismes nuisibles particulièrement dangereux;
 h) informer les intéressés sur l'évolution et l'importance des organismes nuisibles, ainsi que sur les possibilités de lutte conformes aux principes d'une production respectueuse de
-l'environnement.
+l'environnement;
+i) veiller à une utilisation appropriée des moyens de production tels que les engrais, les produits phytosanitaires et le matériel végétal de multiplication, par l'application des
+dispositions fédérales en la matière.(12)
 Art. 38 Obligations
 1 Tout propriétaire, fermier, usufruitier et en général toute personne ayant, à titre quelconque, la jouissance d'un bien-fonds ou de plantes-hôtes d'organismes nuisibles, peut être requis
 par la direction générale(3) de prendre les mesures suivantes :
@@ -348,7 +402,6 @@ Art. 40 Collaboration
 2 Elle exécute ses tâches conformément aux directives, en particulier, de l'office fédéral de l'agriculture et des stations fédérales de recherches agronomiques.
 3 Elle peut déléguer certaines tâches de contrôle et de lutte aux communes, ainsi qu'aux organisations professionnelles reconnues.
 Art. 41 Contrôles
-
 L'accès aux propriétés privées ou publiques par les contrôleurs munis d'une pièce de légitimation délivrée par l'autorité compétente, doit être facilité.
 Art. 42 Mesures financières
 1 La direction générale (3) est autorisée à recevoir de la Confédération les fonds destinés à subventionner les mesures de contrôle et la lutte.
@@ -384,6 +437,7 @@ collectives de travail.
 contribution annuelle au fonds viti-vinicole et au fonds de promotion agricole.
 
 Chapitre IX Dispositions finales et transitoires
+
 Art. 46 Emoluments
 1 Les demandes formulées en vertu du présent règlement peuvent faire l'objet d'un émolument perçu en fonction du barème suivant :
 a) pour les subventions :
@@ -400,9 +454,7 @@ a) pour les subventions :
 600 F
 
 4° au-delà de 100 000 et jusqu'à 1 000 000 F 1 000 F
-5°
-
-au-delà de 1 000 000 F
+5° au-delà de 1 000 000 F
 
 10 000 F
 
@@ -416,11 +468,9 @@ b) pour les prêts :
 250 F
 
 3° au-delà de 300 000 et jusqu'à 500 000 F
-
-400 F
-
 4° au-delà de 500 000 F
 
+400 F
 500 F (7)
 
 2 Lorsque le traitement d'une demande de contributions ou de prêts nécessite des démarches administratives complémentaires, du fait notamment d'indications incomplètes ou
@@ -432,7 +482,10 @@ a) le règlement concernant les avances aux caisses locales de crédit agricole 
 b) le règlement relatif aux crédits d'investissement dans l'agriculture et à l'aide aux exploitations paysannes, du 8 août 1963;
 c) le règlement permettant d'octroyer des prêts aux entreprises maraîchères et horticoles sinistrées, du 10 juillet 1985;
 d) le règlement concernant la station phytosanitaire cantonale, du 3 décembre 1963;
-e) le règlement concernant le service d'inspection et de consultation en matière d'économie laitière, du 3 juillet 1996. (5)
+e) le règlement concernant le service d'inspection et de consultation en matière d'économie laitière, du 3 juillet 1996; (5)
+f) le règlement d'application de la loi sur la répression des fraudes dans le commerce des engrais et autres produits employés en agriculture, du 13 juin 1903; (12)
+g) le règlement concernant l'emploi de produits toxiques pour la protection des végétaux, du 1 er septembre 1976; (12)
+h) le règlement concernant l'utilisation de certains produits toxiques en agriculture et dans l'industrie des denrées alimentaires, du 7 mars 1969. (12)
 Art. 48 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er janvier 2005.
 Art. 49(7) Dispositions transitoires
@@ -482,3 +535,7 @@ a. :35/3
 03.09.2012 03.09.2012
 11. n.t. : rectification selon 7C/1, B 2 05 (36/1)
 04.03.2013 04.03.2013
+12. n. : 4/4, ( d. : 16/2-3 >> 16/3-4) 16/2, 18/2, 18/3, 18/4, ( d. : section 2 du chap. V >> section 4 du chap. V) section 2 du chap. V, 33A, 33B, section 3 du chap. V, 33C, 33D, 24.07.2013 01.01.2014
+33E, 33F, 37/i, 47/f, 47/g, 47/h;
+n.t. : 1, 3/1, 3/2, 3/3, 3/4, 12/1, 19/a, 19/f, 21/1, chap. V, section 4 du chap. V, 34/1, 35/2;
+a. : 4/3 (d. : 4/4 >> 4/3), 21/2 ( d. : 21/3 >> 21/2)
