@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "673.325"
 title: "Allgemeine Versicherungsbedingungen für die Gebäudewasserversicherung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/5994/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/5996/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1575"
 format: "pdf"
 ---
@@ -13,19 +13,18 @@ format: "pdf"
 
 Allgemeine Versicherungsbedingungen für die
 Gebäudewasserversicherung (AVB Gebäudewasser)
-Vom 27. April 2012 (Stand 1. Januar 2013)
+Vom 27. April 2012 (Stand 1. Januar 2014)
 
 Der Verwaltungsrat der Aargauischen Gebäudeversicherung,
 gestützt auf § 36 Abs. 3 des Gesetzes über die Gebäudeversicherung (Gebäudeversicherungsgesetz, GebVG) vom 19. September 2006 1),
 beschliesst:
 § 1
 Versicherungsobjekte
-Die Aargauische Gebäudeversicherung (AGV) betreibt im Kanton eine Versicherung zur Deckung von Wasserschäden an Gebäuden.
-
 1
-
+Die Aargauische Gebäudeversicherung (AGV) betreibt im Kanton eine Versicherung zur Deckung von Wasserschäden an Gebäuden.
 § 2
 Deckungsumfang
+1
 Die Gebäudewasserversicherung deckt das in der Police bezeichnete Gebäude
 gegen Schäden, die entstehen durch
 a)
@@ -48,8 +47,6 @@ a)
 Rückstau aus der Abwasserkanalisation des versicherten Gebäudes,
 b)
 Grundwasser.
-1
-
 1)
 
 SAR 673.100
@@ -62,7 +59,6 @@ AGS 2012/3-12
 673.325
 § 3
 Nebenleistungen
-1
 Die Gebäudeversicherung ersetzt zudem
 a)
 Kosten für das Suchen (Lecksuchkosten) und Freilegen geborstener sowie das
@@ -88,6 +84,9 @@ e)
 Schadenminderungskosten, die nach einem versicherten Schadensereignis
 durch geeignete Massnahmen entstehen, um die versicherten Sachen zu retten
 oder den daran entstandenen Schaden zu vermindern.
+
+1
+
 § 4
 Zusatzversicherung
 Es kann eine Zusatzversicherung mit folgendem Leistungsumfang abgeschlossen
@@ -122,7 +121,6 @@ eine Bauzeitversicherung (steigende Versicherung) besteht.
 
 § 5
 Ausschlüsse
-1
 Von der Gebäudewasserversicherung ausgeschlossen sind:
 a)
 Schäden, die durch Bodensenkung, schlechten Baugrund oder im Wesentlichen durch fehlerhafte Konstruktion oder mangelhaften Unterhalt verursacht
@@ -157,13 +155,13 @@ entstanden sind,
 l)
 Schäden zufolge kriegerischer Ereignisse, Neutralitätsverletzungen, Unruhen
 aller Art, Erdbeben, Veränderungen der Atomkernstruktur.
+1
 
 3
 
 673.325
 § 6
 Sorgfaltspflichten
-1
 Die Versicherten sind zur Sorgfalt verpflichtet und haben namentlich die nach den
 Umständen gebotenen Massnahmen zum Schutz des versicherten Gebäudes gegen
 die versicherten Gefahren zu treffen. Insbesondere haben sie die Wasserleitungen,
@@ -176,6 +174,8 @@ sein, es sei denn, die Heizungsanlage werde unter angemessener Kontrolle in Betr
 gehalten.
 3
 Mieterinnen beziehungsweise Mieter von Gebäuden sind auf diese Sorgfaltspflichten aufmerksam zu machen.
+1
+
 § 7
 Obliegenheiten im Schadenfall
 Die Versicherten haben bei Eintritt eines versicherten Ereignisses
@@ -209,16 +209,13 @@ die Gefahrserhöhung durch ein Gebot der Menschlichkeit veranlasst worden
 ist.
 § 9
 Berechnung der Entschädigung
-Die Entschädigung wird berechnet auf der Basis der Schadensumme, unter Berücksichtigung der Nebenleistungen und einer allfälligen Kürzung.
-
 1
-
+Die Entschädigung wird berechnet auf der Basis der Schadensumme, unter Berücksichtigung der Nebenleistungen und einer allfälligen Kürzung.
 4
 
 673.325
 § 10
 Ermittlung der Schadensumme
-1
 Die Schadensumme entspricht den Wiederherstellungskosten, im Maximum jedoch
 dem Versicherungswert der obligatorischen Gebäudeversicherung. Die Schadensumme an Gebäuden mit einer Altersentwertung von mehr als 35 % berechnet sich
 nach dem Zeitwert. Sie ist in diesem Fall um den Mehrwert, der sich durch die Wiederherstellung ergibt, zu kürzen.
@@ -230,6 +227,8 @@ Ist ein Gebäude zum Abbruch bestimmt, entspricht die Schadensumme maximal
 dem Abbruchwert.
 4
 Wird innerhalb von drei Jahren ein Schaden nicht behoben, entspricht die Schadensumme dem Zeitwert der nicht wiederhergestellten Sache am Schadentag.
+1
+
 § 11
 Automatische Anpassung an die Teuerung
 Versicherungswert und Prämie werden alljährlich auf den Prämienverfall (1. Januar) gestützt auf den Zürcher Index der Wohnbaupreise angepasst, wenn die Veränderung der Baukosten 2 % oder mehr beträgt. Bruchteile von Indexpunkten werden bis
@@ -276,8 +275,10 @@ Konkurs der Versicherungsnehmerin beziehungsweise des Versicherungsnehmers
 1
 Fällt die Versicherungsnehmerin beziehungsweise der Versicherungsnehmer in
 Konkurs, so endet der Vertrag mit der Konkurseröffnung.
+
 § 15
 Prämienberechnung und Fälligkeit
+1
 Für die Prämienberechnung ist der Versicherungswert der obligatorischen Gebäudeversicherung massgebend.
 2
 Der Verwaltungsrat der AGV setzt den Prämientarif fest. Er kann Selbstbehalte
@@ -285,8 +286,6 @@ vorsehen.
 3
 Die Prämie wird mit Versicherungsbeginn, die wiederkehrende Jahresprämie mit
 Beginn des Kalenderjahres fällig und ist an dem in der Rechnung bezeichneten Datum zahlbar.
-1
-
 § 16
 Einstellung der Leistungspflicht
 1
@@ -296,10 +295,9 @@ vom Ablauf der Mahnfrist an bis zur vollständigen Zahlung der Prämien und Kost
 (Deckungsunterbruch).
 § 17
 Handänderung
+1
 Wechselt das Eigentum am versicherten Gebäude, gehen die Rechte und Pflichten
 aus der Gebäudewasserversicherung auf die Erwerberin beziehungsweise den Erwerber über.
-
-1
 
 6
 
@@ -316,50 +314,31 @@ unter Rückerstattung der auf die nicht abgelaufene Versicherungszeit entfallend
 Prämie an die Erwerberin beziehungsweise den Erwerber.
 § 18
 Doppelversicherung
-Hat der bzw. die Versicherte gegen dieselbe Gefahr eine weitere Gebäudewasserversicherung abgeschlossen, haftet die AGV nur anteilsmässig.
-
 1
-
+Hat der bzw. die Versicherte gegen dieselbe Gefahr eine weitere Gebäudewasserversicherung abgeschlossen, haftet die AGV nur anteilsmässig.
 § 19
 Verjährung
 Die Forderungen aus dem Versicherungsvertrag verjähren zwei Jahre nach Eintritt
 der Tatsache, welche die Leistungspflicht begründet.
-
 1
 
 § 20
-Einsprache
-Gegen Entscheidungen der Gebäudeversicherung kann innert 30 Tagen nach Zustellung Einsprache erhoben werden. Diese muss schriftlich erfolgen und einen Antrag mit kurzer Begründung enthalten. Allfällige Beweismittel sind beizulegen oder
-zu bezeichnen.
-2
-Die Gebäudeversicherung überprüft ihren Entscheid und die Vorbringen in der
-Einsprache und erlässt einen schriftlich begründeten Entscheid.
+Rechtsstreitigkeiten *
 1
+Bei Rechtsstreitigkeiten steht der zivile Rechtsweg offen. *
+2
+Für das Verfahren sind die Vorschriften der Schweizerischen Zivilprozessordnung
+(Zivilprozessordnung, ZPO) vom 19. Dezember 2008 1) anwendbar. *
+§ 21 *
 
-§ 21
-Beschwerde
-Gegen Einspracheentscheide kann innert 30 Tagen nach Zustellung eine Beschwerde beim Spezialverwaltungsgericht eingereicht werden. *
-2
-Für das Verfahren sind die für das Verwaltungsgericht geltenden Vorschriften
-anwendbar.
-3
-…*
-1
+…
 
 § 22
 Ergänzendes Recht
 Ergänzend zu den Bestimmungen dieser Verordnung gelten diejenigen des Bundesgesetzes über den Versicherungsvertrag (Versicherungsvertragsgesetz, VVG)
-vom 2. April 1908 1).
-
+vom 2. April 1908 2).
 1
 
-1)
-
-SR 221.229.1
-
-7
-
-673.325
 § 23
 Übergangsrecht
 1
@@ -367,6 +346,16 @@ Für die im Zeitpunkt des Inkrafttretens der AVB Gebäudewasser bestehenden Vers
 2
 Die im Zeitpunkt des Inkrafttretens der AVB Gebäudewasser hängigen Verfahren
 sowie eingetretenen Schadenfälle werden nach bisherigem Recht beurteilt.
+
+1)
+2)
+
+SR 272
+SR 221.229.1
+
+7
+
+673.325
 § 24
 Inkrafttreten
 Die AVB Gebäudewasser treten am 1. Juli 2012 in Kraft.
@@ -389,22 +378,42 @@ TROGLIA
 Beschluss
 26.10.2012
 26.10.2012
+16.08.2013
+16.08.2013
+16.08.2013
+16.08.2013
 
 Inkrafttreten
 01.01.2013
 01.01.2013
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
 
 Element
 § 21 Abs. 1
 § 21 Abs. 3
+§ 20
+§ 20 Abs. 1
+§ 20 Abs. 2
+§ 21
 
 Änderung
+geändert
+aufgehoben
+Titel geändert
+geändert
 geändert
 aufgehoben
 
 AGS Fundstelle
 AGS 2012/7-26
 AGS 2012/7-26
+AGS 2013/6-9
+AGS 2013/6-9
+AGS 2013/6-9
+AGS 2013/6-9
 
 9
 
@@ -412,23 +421,43 @@ AGS 2012/7-26
 
 Änderungstabelle - Nach Paragraph
 Element
+§ 20
+§ 20 Abs. 1
+§ 20 Abs. 2
+§ 21
 § 21 Abs. 1
 § 21 Abs. 3
 
 10
 
 Beschluss
+16.08.2013
+16.08.2013
+16.08.2013
+16.08.2013
 26.10.2012
 26.10.2012
 
 Inkrafttreten
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
 01.01.2013
 01.01.2013
 
 Änderung
+Titel geändert
+geändert
+geändert
+aufgehoben
 geändert
 aufgehoben
 
 AGS Fundstelle
+AGS 2013/6-9
+AGS 2013/6-9
+AGS 2013/6-9
+AGS 2013/6-9
 AGS 2012/7-26
 AGS 2012/7-26
