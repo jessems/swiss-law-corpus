@@ -4,8 +4,8 @@ sr: "817.022.109"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/802"
 title: "Ordinanza del DFI del 23 novembre 2005 concernente i cereali, le leguminose, le proteine vegetali e i loro derivati"
 lang: "it"
-version: "2010-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/802/20101101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-802-20101101-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/802/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-802-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ le proteine vegetali e i loro derivati
 
 817.022.109
 
-del 23 novembre 2005 (Stato 1° novembre 2010)
+del 23 novembre 2005 (Stato 1° gennaio 2014)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 4 capoverso 2, 25 capoversi 2 e 5 e 27 capoverso 3 dell’ordinanza
@@ -133,7 +133,7 @@ Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° 
 Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010
 (RU 2010 4639).
 
-Cereali, leguminose, proteine vegetali e loro derivati
+Cereali, leguminose, proteine vegetali e loro derivati. O del DFI
 
 f.
 
@@ -235,8 +235,8 @@ Malto, farina di malto, estratto di malto
 1 Il malto, la farina di malto e l’estratto di malto vengono ottenuti da cereali germi-
 
 nati e seccati.
-
 2 L’estratto di malto può essere ottenuto anche da una mescolanza di malto e orzo
+
 con aggiunta di enzimi naturalmente presenti nel malto.14
 
 Sezione 2: Requisiti
@@ -244,7 +244,6 @@ Art. 11
 1 Il tenore di acqua dei prodotti di macinazione non deve essere superiore al 15,5 per
 
 cento in massa. È fatto salvo il capoverso 5 lettera a.15
-
 2 Le farine normali devono presentare i seguenti tenori di sostanze minerali (tenore
 
 di ceneri) (riferiti alla sostanza secca):
@@ -298,7 +297,7 @@ Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° 
 Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010
 (RU 2010 4639).
 
-Cereali, leguminose, proteine vegetali e loro derivati
+Cereali, leguminose, proteine vegetali e loro derivati. O del DFI
 
 817.022.109
 
@@ -307,7 +306,6 @@ abbiano un elevato tenore naturale di acido ascorbico.16
 4 L’acerola in polvere può contenere ingredienti che fungono da supporto quali
 
 amido o maltodestrina fino al 70 per cento in massa.17
-
 5 Le fecole (amidi) devono soddisfare i seguenti requisiti:
 
 a.
@@ -332,6 +330,7 @@ aventi azione analoga.
 Sezione 4: Caratterizzazione
 Art. 13
 1 Per il malto, la farina di malto e l’estratto di malto nonché per la farina integrale
+
 speciale deve essere deve essere indicato il genere di cereale (p. es. malto d’orzo,
 farina integrale di segale).19
 2 Aggiunte secondo l’articolo 11 capoverso 3, comprese le sostanze fonti naturali di
@@ -364,11 +363,9 @@ biscotteria)20
 Sezione 1:21 Disposizione generale
 Art. 13a
 1 Gli articoli di panetteria sono derrate alimentari ottenute mediante cottura al forno
-
 o procedimenti simili (p. es. estrusione) da prodotti di macinazione e altri ingredienti
 come cereali, leguminose, amido, sorte di zuccheri, grassi, uova o componenti delle
 uova.
-
 2 Essi si suddividono nei seguenti sottogruppi:
 
 a.
@@ -407,11 +404,9 @@ Denominazione specifica
 1 Solo il pane normale può essere designato come «pane bianco», «pane semibian-
 
 co», «pane bigio» o «pane integrale».
-
 2 I pani speciali devono essere designati in modo corrispondente (p. es. come pane di
 
 segale, pane di farro, pane Graham, pane di cinque cereali, pane al latte, treccia al
-
 20
 21
 22
@@ -430,7 +425,7 @@ Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° 
 Abrogato dal n. I dell’O del DFI del 15 nov. 2006, con effetto dal 1° gen. 2007
 (RU 2006 4965).
 
-Cereali, leguminose, proteine vegetali e loro derivati
+Cereali, leguminose, proteine vegetali e loro derivati. O del DFI
 
 817.022.109
 
@@ -484,7 +479,6 @@ e preparazioni di frutta.
 2 Gli articoli di biscotteria sono articoli di panetteria fine che, se conservati corret-
 
 tamente, si conservano almeno un mese.
-
 25
 26
 27
@@ -565,12 +559,13 @@ Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° 
 Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010
 (RU 2010 4639).
 
-Cereali, leguminose, proteine vegetali e loro derivati
+Cereali, leguminose, proteine vegetali e loro derivati. O del DFI
 
 817.022.109
 
-3 Le paste alimentari sterilizzate sono paste alimentari fresche, che però sono sterilizzate prima di essere messe in commercio.
+3 Le paste alimentari sterilizzate sono paste alimentari fresche, che però sono steri-
 
+lizzate prima di essere messe in commercio.
 Art. 22
 
 Requisiti
@@ -578,11 +573,9 @@ Requisiti
 1 Il tenore di acqua di paste alimentari secche di ogni specie non deve superare
 
 13 per cento in massa.
-
 2 L’acidità titolabile delle paste alimentari secche non deve superare 10 ml di NaOH
 
 (1 mol/l) per 100 g; sono eccettuate le paste alimentari all’uovo.
-
 3 L’aggiunta di proteine di uova e di proteine di glutine, di grasso commestibile e di
 
 olio commestibile nonché di sale commestibile è permessa.
@@ -593,7 +586,6 @@ Denominazione specifica
 1 I prodotti designati come «paste alimentari» possono essere fabbricati unicamente
 
 con prodotti di macinazione del frumento.
-
 2 Se le paste alimentari vengono fabbricate con altri prodotti di macinazione (p. es.
 
 farina di segale, orzo, avena, farro o soia), ciò dev’essere indicato nella denominazione specifica.
@@ -612,11 +604,14 @@ c.
 
 il latte.
 
-4 Nella denominazione specifica si può accennare alle uova («paste alimentari
+4 Nella
+
+denominazione specifica si può accennare alle uova («paste alimentari
 all’uovo», «tagliatelle all’uovo») quando il prodotto contiene almeno 135 g di uova
 in guscio o congelate oppure 36 g di polvere di uovo intero per kg di prodotti di
 macinazione. Se vengono impiegate conserve di uova, il rapporto tra albume e tuorlo
 deve corrispondere a quello dell’uovo intero.
+
 5 Nella denominazione specifica si può accennare al latte («paste alimentari al lat-
 
 te»), quando il prodotto contiene almeno 20 g di sostanza secca del latte per kg di
@@ -640,7 +635,6 @@ Tofu e tempeh32
 1 Il tofu è un prodotto ottenuto da fagioli di soia e acqua con l’aggiunta di una
 
 sostanza coagulante con o senza sottrazione di liquidi.
-
 2 Per la coagulazione possono essere usate le sostanze che figurano nell’allegato.
 3 ...33
 4 Il tempeh è un prodotto di fagioli di soia fermentato con colture adatte (p. es.
@@ -668,7 +662,6 @@ Budini e creme
 
 di macinazione, amido, latte e prodotti di latte, grasso, uova, sorte di zuccheri, acqua
 o altri ingredienti.
-
 2 Essi possono contenere ingredienti che conferiscono sapore, come frutta, succo di
 
 frutta, cacao, farina di mandorle, noci macinate, frutta secca o costituenti di frutta e
@@ -697,7 +690,7 @@ RS 817.022.21
 Nuovo testo giusta il n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010
 (RU 2010 4639).
 
-Cereali, leguminose, proteine vegetali e loro derivati
+Cereali, leguminose, proteine vegetali e loro derivati. O del DFI
 
 817.022.109
 
@@ -710,45 +703,57 @@ Per semi oleosi s’intendono semi vegetali sotto forma di piccoli granulati com
 semi di colza, girasole, lino, papavero o sesamo, utilizzati prevalentemente nella
 produzione di oli vegetali oppure, macinati o interi, quali ingredienti di altre derrate
 alimentari.
-Art. 27b
+Art. 27b37
 
 Semi di chia
 
 1 I semi di chia (Salvia hispanica) e i semi di chia macinati possono essere impiegati
 
-in articoli di panetteria fino al 5 per cento del prodotto finale.
-2 Essi
+fino al 10 per cento del prodotto finale in:
+a.
 
-devono corrispondere alle specifiche di cui nell’allegato della decisione
-2009/827/CE37.
+articoli di panetteria;
+
+b.
+
+cereali per prima colazione;
+
+c.
+
+miscele di frutta, noci e semi.
+
+2 I semi di chia in quanto tali possono essere venduti ai consumatori solamente
+
+preconfezionati.
+3 I semi preconfezionati di chia necessitano di una caratterizzazione aggiuntiva che
+
+informi i consumatori del fatto che la dose giornaliera non deve superare i 15 g.
+4 I semi di chia devono soddisfare i requisiti di cui all’allegato I della decisione di
+
+esecuzione 2013/50/UE38.
 
 Capitolo 7: Adeguamento dell’allegato
-Art. 28
-L’Ufficio federale della sanità pubblica adegua regolarmente l’allegato della presente ordinanza allo stato attuale della scienza e della tecnica nonché al diritto dei più
-importanti partner commerciali della Svizzera.
-
-Capitolo 8: Entrata in vigore
-Art. 29
-La presente ordinanza entra in vigore il 1° gennaio 2006.
-
-Disposizione transitoria della modifica del 13 ottobre 201038
-Le derrate alimentari che non corrispondono alla modifica del 13 ottobre 2010 della
-presente ordinanza possono essere importate, fabbricate e caratterizzate secondo il
-diritto previgente fino al 31 ottobre 2011 (un anno dopo l’entrata in vigore). Esse
-possono essere consegnate ai consumatori fino a esaurimento delle scorte.
+Art. 2839
+L’Ufficio federale della sicurezza alimentare e di veterinaria adegua regolarmente
+l’allegato della presente ordinanza allo stato attuale della scienza e della tecnica
+nonché al diritto dei più importanti partner commerciali della Svizzera.
 
 36
 37
-
 38
+
+39
 
 Introdotto dal n. I dell’O del DFI del 13 ott. 2010, in vigore dal 1° nov. 2010
 (RU 2010 4639).
-Dec. 2009/827/CE della Commissione, del 13 ott. 2009, che autorizza l’immissione sul
-mercato dei semi di chia (Salvia hispanica) in qualità di nuovo ingrediente alimentare a
-norma del regolamento (CE) n. 258/97 del Parlamento europeo e del Consiglio,
-GU L 294 dell’11.11.2009, pag. 14.
-RU 2010 4639
+Nuovo testo giusta il n. I dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4975).
+Decisione di esecuzione 2013/50/UE della Commissione, del 22 gennaio 2013, che
+autorizza un ampliamento dell’uso dei semi di chia (Salvia hispanica) in qualità di nuovo
+ingrediente alimentare ai sensi del regolamento (CE) n. 258/97 del Parlamento europeo e
+del Consiglio, GU L 21 del 24.1.2013, pag. 34.
+Nuovo testo giusta il n. I dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4975).
 
 11
 
@@ -756,14 +761,31 @@ RU 2010 4639
 
 Derrate alimentari e oggetti d’uso
 
+Capitolo 8: Entrata in vigore
+Art. 29
+La presente ordinanza entra in vigore il 1° gennaio 2006.
+
+Disposizione transitoria della modifica del 13 ottobre 201040
+Le derrate alimentari che non corrispondono alla modifica del 13 ottobre 2010 della
+presente ordinanza possono essere importate, fabbricate e caratterizzate secondo il
+diritto previgente fino al 31 ottobre 2011 (un anno dopo l’entrata in vigore). Esse
+possono essere consegnate ai consumatori fino a esaurimento delle scorte.
+
+40
+
+12
+
+RU 2010 4639
+
+817.022.109
+
+Cereali, leguminose, proteine vegetali e loro derivati. O del DFI
+
 Allegato
 (art. 24 cpv. 2)
 
 Sostanze coagulanti ammesse per la produzione di tofu
 Possono essere usati come sostanze coagulanti per la produzione di tofu:
-
-12
-
 1.
 
 nigari (cloruro di magnesio e solfato di magnesio),
@@ -787,3 +809,11 @@ acidi alimentari,
 6.
 
 colture di batteri acidolattici ineccepibili dal punto di vista della salute.
+
+13
+
+817.022.109
+
+14
+
+Derrate alimentari e oggetti d’uso
