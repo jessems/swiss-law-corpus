@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/704"
 title: "Ordonnance du 28 septembre 2007 sur l'admission des moniteurs de conduite et sur l'exercice de leur profession (Ordonnance sur les moniteurs de conduite, OMCo)"
 short: "OMCo"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/704/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-704-20100101-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/704/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-704-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 sur l’admission des moniteurs de conduite et sur l’exercice
 de leur profession
 (Ordonnance sur les moniteurs de conduite, OMCo)
-du 28 septembre 2007 (Etat le 1er janvier 2010)
+du 28 septembre 2007 (Etat le 1er janvier 2014)
 
 Le Conseil fédéral suisse,
 vu les art. 15, al. 3, 25, al. 2, let. c, 103, al. 1, et 106, al. 1, de la loi du
@@ -76,13 +76,13 @@ RS 741.51
 1
 
 741.522
-f.
+f.3
 
 Circulation routière
 
-stage de formation, la formation d’élèves conducteurs dispensée par des
-futurs moniteurs de conduite sous la surveillance de l’école professionnelle
-et décrite aux modules B7, A7 et C7 de l’annexe 1.
+stage de formation, la formation d’élèves conducteurs décrite aux modules
+B7, A7 et C7 de l’annexe 1 et dispensée par de futurs moniteurs de conduite
+sous la surveillance des prestataires de modules reconnus.
 
 Section 2
 
@@ -129,6 +129,7 @@ Catégories des autorisations
 Les catégories suivantes d’autorisations d’enseigner la conduite sont accordées:
 
 3
+4
 
 2
 
@@ -146,7 +147,7 @@ véhicules automobiles et ensembles de véhicules des
 catégories B et BE, de la sous-catégorie B1 et de la catégorie
 spéciale F; formation permettant d’obtenir l’autorisation de
 transporter des personnes à titre professionnel au sens de
-l’art. 25 OAC3 avec des véhicules des catégories précitées;
+l’art. 25 OAC4 avec des véhicules des catégories précitées;
 
 c.
 
@@ -159,9 +160,11 @@ l’autorisation de transporter des personnes à titre
 professionnel au sens de l’art. 25 OAC avec des véhicules de
 la catégorie C ou de la sous-catégorie C1.
 
+Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4705).
 RS 741.51
 
-Ordonnance sur les moniteurs de conduite
+O sur les moniteurs de conduite
 
 Art. 5
 
@@ -172,11 +175,9 @@ Conditions
 1 L’autorisation d’enseigner la conduite de la catégorie B est accordée aux personnes
 
 qui:
-a.
-
-sont titulaires du brevet fédéral de moniteur de conduite, pour autant que
-celui-ci couvre les compétences énumérées dans l’annexe 1, ch. 1;
-
+a.5 sont titulaires du brevet fédéral de moniteur de conduite (accomplissement
+du module B), pour autant que celui-ci couvre les compétences énumérées à
+l’annexe 1, ch. 1;
 b.
 
 sont titulaires d’un permis de conduire de durée illimitée de la catégorie B et
@@ -185,7 +186,7 @@ avoir compromis la sécurité routière par une infraction aux règles de la cir
 
 c.
 
-sont titulaires de l’autorisation de transporter des personnes à titre professionnel au sens de l’art. 25 OAC4;
+sont titulaires de l’autorisation de transporter des personnes à titre professionnel au sens de l’art. 25 OAC6;
 
 d.
 
@@ -199,12 +200,8 @@ a.
 
 sont titulaires de l’autorisation d’enseigner de la catégorie B;
 
-b.
-
-ont obtenu la qualification supplémentaire de moniteur de conduite de motocycle (accomplissement du module A) dans le cadre du brevet fédéral de
-moniteur de conduite, pour autant que cette qualification couvre les matières
-énumérées dans l’annexe 1, ch. 2.
-
+b.7 sont titulaires du brevet fédéral de moniteur de conduite de motocycle
+(accomplissement du module A), pour autant que celui-ci couvre les compétences énumérées à l’annexe 1, ch. 2.
 3 L’autorisation d’enseigner la conduite de la catégorie C est accordée aux personnes
 
 qui:
@@ -212,12 +209,8 @@ a.
 
 sont titulaires de l’autorisation d’enseigner de la catégorie B;
 
-b.
-
-ont obtenu la qualification supplémentaire de moniteur de conduite de
-camion (accomplissement du module C) dans le cadre du brevet fédéral de
-moniteur de conduite, pour autant que cette qualification couvre les compétences énumérées dans l’annexe 1, ch. 3.
-
+b.8 sont titulaires du brevet fédéral de moniteur de conduite de camion (accomplissement du module C), pour autant que celui-ci couvre les compétences
+énumérées à l’annexe 1, ch. 3.
 4 L’enseignement de la conduite d’ensembles de véhicules requiert le permis de
 
 conduire de la catégorie correspondante.
@@ -229,34 +222,44 @@ Octroi de l’autorisation d’enseigner la conduite
 2 Pour les personnes domiciliées à l’étranger, l’autorisation d’enseigner la conduite
 
 est accordée par le canton dans lequel elles travaillent le plus souvent.
+
+5
+6
+7
+8
+
+Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4705).
+RS 741.51
+Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4705).
+Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4705).
+
+3
+
+741.522
+
+Circulation routière
+
 3 L’autorisation d’enseigner la conduite est illimitée dans le temps et valable dans
 
 toute la Suisse.
 4 L’autorisation d’enseigner la conduite est inscrite dans le permis de conduire.
 
-4
+Art. 79
 
-RS 741.51
+Brevets fédéraux
 
-3
+1 L’organisation du monde du travail responsable des brevets fédéraux de moniteur
 
-741.522
-Art. 7
+de conduite, de moniteur de conduite de motocycle et de moniteur de conduite de
+camion veille à ce que les personnes en formation soient à même de dispenser un
+enseignement de la conduite qualitativement élevé.
+2 L’identification des modules et des prestataires ainsi que le programme de la
 
-Circulation routière
-
-Brevet fédéral de moniteur de conduite et qualifications
-supplémentaires
-
-1 L’organisation du monde du travail responsable du brevet fédéral de moniteur de
-
-conduite veille à ce que les candidats soient à même de dispenser une formation
-qualitativement élevée.
-2 L’identification des modules et des prestataires, le programme de la formation
-
-professionnelle menant à l’obtention du brevet fédéral de moniteur de conduite et
-l’accomplissement des modules A et C nécessitent l’approbation de l’Office fédéral
-des routes (OFROU).
+formation professionnelle menant à l’obtention des brevets fédéraux nécessitent
+l’approbation de l’Office fédéral des routes (OFROU).
 
 Section 3
 
@@ -267,7 +270,7 @@ Art. 8
 Condition
 
 Les moniteurs de conduite doivent en tout temps être titulaires de l’autorisation de
-transporter des personnes à titre professionnel au sens de l’art. 25 OAC5.
+transporter des personnes à titre professionnel au sens de l’art. 25 OAC10.
 Art. 9
 
 Obligation d’annoncer le début et la fin des activités professionnelles
@@ -283,7 +286,7 @@ Véhicules servant aux écoles de conduite
 1 Les véhicules utilisés par les moniteurs de conduite pour l’enseignement pratique
 
 de la conduite doivent être conformes aux prescriptions concernant les véhicules
-servant aux examens (annexe 12, ch. V, OAC6).
+servant aux examens (annexe 12, ch. V, OAC11).
 2 Dans les véhicules de la catégorie B, le moniteur de conduite doit disposer des
 
 mêmes pédales que l’élève conducteur et, dans les véhicules des catégories C et D
@@ -292,24 +295,27 @@ l’embrayage. Font exception les véhicules de remplacement.
 3 L’al. 2 ne s’applique pas à l’enseignement de la conduite sur des véhicules adaptés
 
 à des élèves conducteurs handicapés physiquement et reconnus par l’autorité
+
+9
+10
+11
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4705).
+RS 741.51
+RS 741.51
+
+O sur les moniteurs de conduite
+
+741.522
+
 d’admission. Un frein de stationnement à freinage modérable facilement accessible
 par le moniteur de conduite suffit.
 4 Les véhicules servant aux écoles de conduite doivent être équipés de rétroviseurs
 supplémentaires offrant au moniteur de conduite un angle de vue comparable à celui
 de l’élève conducteur. Font exception les miroirs d’accostage et les antéviseurs.
-
-5
-6
-
-4
-
-RS 741.51
-RS 741.51
-
-Ordonnance sur les moniteurs de conduite
-
-741.522
-
 5 Dans les véhicules servant aux écoles de conduite, le compteur de vitesse et les
 
 indicateurs servant à contrôler le fonctionnement du véhicule doivent être visibles
@@ -361,19 +367,19 @@ une carte de formation pour chaque élève conducteur, sur laquelle sont indiqu�
 l’heure, le degré de formation et, le cas échéant, les examens de conduite
 qu’il a effectués;
 
+5
+
+741.522
 b.
+
+Circulation routière
 
 une fiche hebdomadaire indiquant, par jour ouvrable et par semaine, les
 leçons pratiques calculées en minutes et, pour les moniteurs salariés, également les leçons théoriques.
 
 2 Les moyens de contrôle doivent être utilisés et mis à jour en permanence.
 
-5
-
-741.522
 Art. 16
-
-Circulation routière
 
 Obligations des propriétaires d’écoles de conduite
 
@@ -415,60 +421,9 @@ les documents selon l’al. 1, let. b, à leur siège. Sur demande, les document
 
 Section 4
 
-Interdiction de consommer de l’alcool et contrôles
+…
 
-Art. 17
-
-Interdiction de consommer de l’alcool
-
-Les moniteurs de conduite ne doivent en aucun cas exercer leur activité professionnelle s’ils présentent une alcoolémie de 0,10 pour mille ou plus ou s’ils ont, dans
-l’organisme, une quantité d’alcool correspondant à ce taux.
-Art. 18
-
-Procédure
-
-La violation de l’interdiction de consommer de l’alcool est constatée conformément
-aux art. 10 à 17 de l’ordonnance du 28 mars 2007 sur le contrôle de la circulation
-routière7. Sont réservés les art. 19 à 21 de la présente ordonnance.
-Art. 19
-
-Acceptation des résultats du contrôle au moyen de l’éthylomètre
-
-La violation de l’interdiction de consommer de l’alcool est constatée lorsque le
-résultat le plus bas des deux mesures au moyen de l’éthylomètre correspond à une
-alcoolémie de 0,10 pour mille ou plus, mais de moins de 0,80 pour mille et que le
-moniteur de conduite reconnaît ce résultat.
-7
-
-6
-
-RS 741.013
-
-Ordonnance sur les moniteurs de conduite
-
-Art. 20
-
-741.522
-
-Analyse de sang
-
-Il y a lieu d’ordonner une analyse de sang lorsque le résultat le plus bas des deux
-mesures au moyen de l’éthylomètre correspond à une alcoolémie de 0,10 pour mille
-ou plus, mais de moins de 0,80 pour mille et que le moniteur de conduite ne reconnaît pas ce résultat.
-Art. 21
-
-Notification à l’autorité compétente
-
-L’autorité chargée de l’octroi et du retrait de l’autorisation d’enseigner la conduite
-doit être informée:
-a.
-
-par la police, du résultat reconnu du contrôle effectué au moyen de
-l’éthylomètre;
-
-b.
-
-par l’autorité qui a ordonné l’analyse de sang, du résultat de celle-ci.
+Art. 17 à 2112
 
 Section 5
 
@@ -483,6 +438,15 @@ Obligation de suivre des cours de perfectionnement
 dès l’octroi de celle-ci, suivre dans le courant de chaque période de cinq ans au
 moins cinq jours de sept heures de cours de perfectionnement dans les domaines
 suivants:
+
+12
+
+6
+
+Abrogés par le ch. I de l’O du 29 nov. 2013, avec effet au 1er janv. 2014 (RO 2013 4705).
+
+O sur les moniteurs de conduite
+
 a.
 
 aspects psychopédagogiques de l’enseignement de la conduite;
@@ -507,6 +471,8 @@ f.
 
 conduite respectueuse de l’environnement et économe en énergie.
 
+741.522
+
 2 Les titulaires d’une autorisation d’enseigner la conduite des catégories A et C
 
 doivent, par catégorie, suivre au moins deux jours de sept heures de cours de perfectionnement supplémentaires spécifiques.
@@ -514,20 +480,13 @@ doivent, par catégorie, suivre au moins deux jours de sept heures de cours de p
 
 cours de perfectionnement suivi. Cette attestation n’est délivrée qu’aux moniteurs
 ayant participé aux cours dans leur intégralité.
-Art. 23
+Art. 2313
 
 Autorisation pour l’organisation de cours de perfectionnement
 
 L’organisation de cours de perfectionnement pour les moniteurs de conduite requiert
 une autorisation. Cette dernière est accordée par le canton dans lequel l’organisateur
-du cours a son siège, d’entente avec l’organisation du monde du travail responsable
-du brevet fédéral de moniteur de conduite.
-
-7
-
-741.522
-
-Circulation routière
+du cours a son siège, avec l’accord de l’organisation du monde du travail responsable des brevets fédéraux de moniteur de conduite, de moniteur de conduite de motocycle et de moniteur de conduite de camion.
 
 Section 6
 Surveillance, mesures administratives et dispositions pénales
@@ -548,9 +507,23 @@ outre les organisateurs de cours ainsi que le déroulement des cours.
 le cas échéant, un rapport au canton de domicile des moniteurs.
 4 Les cantons peuvent déléguer les activités visées aux al. 1 et 2 et à l’art. 25 à des
 
-tiers, en particulier à l’organisation du monde du travail responsable du brevet
-fédéral de moniteur de conduite.
+tiers, en particulier à l’organisation du monde du travail responsable des brevets
+fédéraux de moniteur de conduite, de moniteur de conduite de motocycle et de
+moniteur de conduite de camion.14
+13
+14
+
+Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4705).
+Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4705).
+
+7
+
+741.522
 Art. 25
+
+Circulation routière
 
 Examen de contrôle
 
@@ -578,24 +551,14 @@ ce que les cours de perfectionnement soient accomplis dans le délai supplément
 2 Si le moniteur de conduite n’observe pas l’interdiction de consommer de l’alcool,
 
 les prescriptions relatives à l’exercice de sa profession (art. 8 à 16) ou à la formation
-à la conduite selon l’OAC8, l’autorité cantonale prendra les mesures suivantes:
+à la conduite selon l’OAC15, l’autorité cantonale prendra les mesures suivantes:
 a.
-
-8
-
-8
 
 un avertissement:
 1. dans les cas sans gravité,
 2. lorsque, durant son activité professionnelle, le moniteur de conduite
 présente une alcoolémie de 0,10 pour mille ou plus, mais de moins de
 0,50 pour mille ou qu’il a, dans l’organisme, une quantité d’alcool correspondant à ce taux;
-
-RS 741.51
-
-Ordonnance sur les moniteurs de conduite
-
-741.522
 
 b.
 
@@ -617,11 +580,22 @@ L’autorisation d’enseigner la conduite doit être retirée pour une durée i
 lorsque:
 a.
 
-le moniteur de conduite n’est plus en possession de l’autorisation de transport professionnel de personnes au sens de l’art. 25 OAC9 ou si la sécurité
+15
+16
+
+8
+
+le moniteur de conduite n’est plus en possession de l’autorisation de transport professionnel de personnes au sens de l’art. 25 OAC16 ou si la sécurité
+RS 741.51
+RS 741.51
+
+O sur les moniteurs de conduite
+
+741.522
+
 des courses d’apprentissage n’est plus garantie pour d’autres motifs; en
 fonction des raisons établies, l’autorisation d’enseigner la conduite peut être
 limitée à certaines catégories ou à l’enseignement théorique;
-
 b.
 
 le moniteur de conduite abuse gravement de sa situation ou manifeste des
@@ -655,21 +629,8 @@ Dispositions pénales
 
 1 Est puni de l’amende quiconque:
 
-a.
-
-9
-
-enfreint les dispositions relatives à la durée du travail et de l’enseignement
-pratique ou à l’interdiction de consommer de l’alcool;
-
-RS 741.51
-
-9
-
-741.522
-
-Circulation routière
-
+a.17 enfreint les dispositions relatives à la durée du travail et de l’enseignement
+pratique;
 b.
 
 ne tient pas à jour les documents de contrôle prescrits ou fait obstacle aux
@@ -698,6 +659,17 @@ malgré un retrait du permis de conduire, donne des leçons de conduite pratique
 incite un de ses employés à commettre une infraction au sens de l’al. 1 ou qui ne l’en
 empêche pas dans la mesure de ses possibilités est puni de l’amende.
 
+17
+
+Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4705).
+
+9
+
+741.522
+
+Circulation routière
+
 Section 7
 
 Dispositions finales
@@ -721,24 +693,13 @@ faire inscrire l’autorisation d’enseigner la conduite dans leur permis de co
 format carte de crédit ou, s’ils ne disposent pas d’un tel permis, d’en faire la
 demande au plus tard une année après l’entrée en vigueur de la présente ordonnance.
 Des permis des nouvelles catégories B, C et A seront délivrés, sans examen ni
-formation complémentaire, respectivement aux détenteurs des permis des catégories I, II et IV. Par ailleurs, l’autorisation pour le transport de personnes à titre professionnel au sens de l’art. 25 OAC10 doit être accordée et inscrite dans le permis de
+formation complémentaire, respectivement aux détenteurs des permis des catégories I, II et IV. Par ailleurs, l’autorisation pour le transport de personnes à titre professionnel au sens de l’art. 25 OAC18 doit être accordée et inscrite dans le permis de
 conduire. Les restrictions (p.ex. enseignement de la conduite sans cours de théorie
 de la circulation) et autorisations en vigueur sont maintenues.
 2 Les détenteurs d’un permis de la catégorie III conservent leurs droits et ne sont pas
 
 tenus d’échanger leur permis. Le canton de domicile règle, dans des cas particuliers,
 l’obligation de suivre des cours de perfectionnement en se référant à l’art. 22.
-
-10
-
-10
-
-RS 741.51
-
-Ordonnance sur les moniteurs de conduite
-
-741.522
-
 3 La formation selon l’ancien droit peut être suivie pendant les deux ans suivant
 
 l’entrée en vigueur de la présente ordonnance. Quiconque souhaite suivre la formation selon l’ancien droit doit avoir réussi l’examen préalable avant l’entrée en
@@ -758,87 +719,98 @@ Entrée en vigueur
 1 La présente ordonnance entre en vigueur le 1er janvier 2008.
 2 L’annexe 2 de la présente ordonnance est applicable jusqu’au 31 décembre 2009.
 
-11
+18
+
+10
+
+RS 741.51
 
 741.522
 
-Circulation routière
+O sur les moniteurs de conduite
 
-Annexe 1
+Annexe 119
 (art. 5)
 
 1. Brevet de moniteur de conduite:
 compétences requises pour le module B
-Module B1 Processus d’apprentissage Les personnes en formation connaissent
-les facteurs susceptibles d’influencer le
-processus d’apprentissage; elles sont
-capables d’engager ce processus, d’en
-assurer le suivi et de l’évaluer de manière
-efficace et durable.
-Module B2 Communication et climat
+Module B1 Processus
 d’apprentissage
 
-Les personnes en formation connaissent
-les formes de dialogue et de communication appropriées et sont, de ce fait,
-capables de générer un climat
-d’apprentissage positif et favorable dans le
-rapport pédagogique enseignant/élève.
+Les personnes en formation connaissent les
+facteurs susceptibles d’influencer le processus d’apprentissage; elles sont capables
+d’engager ce processus, d’en assurer le suivi
+et de l’évaluer de manière efficace et durable.
 
-Module B3 Bases légales
-Planification des cours
+Module B2 Communication et
+climat d’apprentissage
+
+Les personnes en formation connaissent les
+formes de dialogue et de communication
+appropriées et sont, de ce fait, capables de
+générer un climat d’apprentissage positif et
+favorable dans le rapport pédagogique
+enseignant/élève.
+
+Module B3 Bases légales;
+planification des cours
 et enseignement
 
-Les personnes en formation sont en
-mesure de planifier, de réaliser et
-d’évaluer un enseignement dans le
-domaine du droit de la circulation routière.
+Les personnes en formation sont en mesure
+de planifier, de réaliser et d’évaluer un
+enseignement dans le domaine du droit
+de la circulation routière.
 
 Module B4 Technique automobile
-et physique
-Planification
-de la formation
+et physique;
+planification de la
+formation
 
 Les personnes en formation sont capables,
-compte tenu des bases théoriques acquises
-dans le domaine de la technique automobile, de planifier les phases de la
-formation et de transposer ces connaissances à l’ensemble de la planification de
+compte tenu des bases théoriques de la
+technique automobile et de la physique
+appliquée à la conduite, de planifier et de
+réaliser des phases d’apprentissage ainsi que
+de transposer ces connaissances à
+l’ensemble de la planification de
 l’enseignement.
 
 Module B5 Sensibilisation au trafic
 
 Les personnes en formation sont capables
 de transmettre de manière convaincante les
-éléments de sensibilisation du trafic ainsi
-que de développer et de consolider, chez
-les élèves conducteurs, l’attitude et le
-comportement adéquats.
+éléments de sensibilisation au trafic ainsi
+que de développer et de consolider, chez les
+élèves conducteurs, l’attitude et le comportement adéquats.
 
-Module B6 Comportement dans
-le trafic
-Planification de
-l’enseignement pratique
-de la conduite
+19
 
-Les personnes en formation sont en
-mesure, au vu des règles de la circulation
-en vigueur et de la théorie de la circulation, de se comporter de manière
-exemplaire dans le trafic et, de ce fait,
-d’exercer un effet positif sur les élèves
-conducteurs. Elles sont en outre capables
-de planifier les phases de l’enseignement
-pratique.
+Nouvelle teneur selon le ch. II de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4705).
 
-12
-
-Ordonnance sur les moniteurs de conduite
+11
 
 741.522
 
+Circulation routière
+
+Module B6 Comportement
+dans le trafic;
+planification de
+l’enseignement pratique
+de la conduite
+
+Les personnes en formation sont en mesure,
+au vu des règles de la circulation en vigueur
+et de la théorie de la circulation, de se comporter de manière exemplaire dans le trafic
+et, de ce fait, d’exercer un effet positif sur
+les élèves conducteurs. Elles sont en outre
+capables de planifier les phases de l’enseignement pratique.
+
 Module B7 Stage de formation
 
-Les personnes en formation sont en
-mesure de former intégralement, sous la
-surveillance de l’école professionnelle,
+Les personnes en formation sont en mesure
+de former intégralement, sous la surveillance des prestataires de modules reconnus,
 cinq élèves conducteurs jusqu’à ce qu’ils
 soient aptes à se présenter à l’examen.
 
@@ -849,149 +821,130 @@ obtenus
 
 Les moniteurs de conduite sont en mesure
 de former des élèves conducteurs de sorte
-qu’ils soient capables de rouler dans le
-trafic conformément aux règles de la
-circulation, de manière sûre, courtoise,
-responsable et respectueuse de
-l’environnement.
+qu’ils soient capables de rouler dans le trafic
+conformément aux règles de la circulation,
+de manière sûre, courtoise, responsable et
+respectueuse de l’environnement.
 
-2. Qualification supplémentaire de moniteur de conduite de motocycle:
+2. Brevet de moniteur de conduite de motocycle:
 compétences requises pour le module A
 Module A4 Technique des
-motocycles et physique
-Planification
-de la formation
+motocycles et physique;
+planification de la
+formation
 
 Les personnes en formation sont capables,
 compte tenu des bases théoriques de la
-technique des motocycles et de la
-physique, de planifier les phases de la
-formation.
+technique des motocycles et de la physique,
+de planifier les phases de la formation.
 
 Module A6 Sensibilisation au trafic
-et comportement dans
-le trafic
-Planification de
-l’enseignement pratique
-de la conduite
+et comportement
+dans le trafic;
+planification de l’enseignement pratique de la
+conduite
 
-Les personnes en formation sont en
-mesure, au vu des règles de la circulation
-en vigueur et de la théorie de la circulation, de se comporter de manière
-exemplaire dans le trafic et, de ce fait,
-d’exercer un effet positif sur les élèves
-conducteurs. Elles sont en outre capables
-de planifier les phases de l’enseignement
-pratique dans le trafic routier en tenant
-compte de la particularité des motocycles.
+Les personnes en formation sont en mesure,
+au vu des règles de la circulation en vigueur
+et de la théorie de la circulation, de se comporter de manière exemplaire dans le trafic
+et, de ce fait, d’exercer un effet positif sur
+les élèves conducteurs. Elles sont en outre
+capables de planifier les phases de l’enseignement pratique dans le trafic routier en
+tenant compte de la particularité des motocycles.
 
 Module A7 Stage de formation
 
-Les personnes en formation sont en
-mesure de former intégralement, sous la
-surveillance de l’école professionnelle,
+Les personnes en formation sont en mesure
+de former intégralement, sous la surveillance des prestataires de modules reconnus,
 trois élèves conducteurs jusqu’à ce qu’ils
 soient aptes à se présenter à l’examen.
 
+12
+
+741.522
+
+O sur les moniteurs de conduite
+
+Les moniteurs de conduite de motocycle
 Module A8 Examen: compétence
+de moniteur de conduite sont en mesure de former des élèves
+conducteurs de sorte qu’ils soient capables
+acquise à partir des
+éléments de qualification de conduire un motocycle dans le trafic
+conformément aux règles de la circulation,
+obtenus
+de manière sûre, courtoise, responsable et
+respectueuse de l’environnement.
+
+3. Brevet de moniteur de conduite de camion:
+compétences requises pour le module C
+Module C3 Bases légales; planification des cours et
+enseignement
+
+Les personnes en formation sont en mesure
+de planifier, de réaliser et d’évaluer une
+formation dans le domaine du droit de la
+circulation routière axée sur les poids lourds
+et leurs remorques.
+
+Module C4 Technique des véhicules
+utilitaires, physique
+appliquée à la conduite
+et chargements;
+planification de la
+formation
+
+Les personnes en formation sont capables,
+au vu des bases théoriques et pratiques de la
+technique des véhicules utilitaires, de la
+physique appliquée à la conduite, des chargements et de leur arrimage, de planifier et
+de réaliser les phases de la formation.
+
+Module C6 Sensibilisation au trafic
+et comportement
+dans le trafic;
+planification de
+l’enseignement pratique
+de la conduite
+
+Les personnes en formation sont en mesure,
+au vu des règles de la circulation en vigueur,
+de la théorie de la circulation et des spécificités des véhicules lourds, de se comporter
+de manière exemplaire dans le trafic et, de
+ce fait, d’exercer un effet positif sur les
+élèves conducteurs. Elles sont en outre
+capables de planifier les phases de l’enseignement pratique.
+
+Module C7 Stage de formation
+
+Les personnes en formation sont en mesure
+de former intégralement, sous la surveillance des prestataires de modules reconnus,
+trois élèves conducteurs jusqu’à ce qu’ils
+soient aptes à se présenter à l’examen.
+
+Module C8 Examen: compétence
 de moniteur de conduite
 acquise à partir des éléments de qualification
 obtenus
 
-Les moniteurs de conduite sont en mesure
-de former des élèves conducteurs de sorte
-qu’ils soient capables de conduire un
-motocycle dans le trafic conformément
-aux règles de la circulation, de manière
-sûre, courtoise, responsable et
-respectueuse de l’environnement.
-
+Les moniteurs de conduite de camion sont
+en mesure de former des élèves conducteurs
+de sorte qu’ils soient capables de rouler avec
+des voitures automobiles lourdes et leurs
+remorques dans le trafic conformément aux
+règles de la circulation, de manière sûre,
+courtoise, responsable et respectueuse de
+l’environnement.
 13
 
 741.522
 
 Circulation routière
 
-3. Qualification supplémentaire de moniteur de conduite de camion:
-compétences requises pour le module C
-Module C3 Bases légales
-Planification des cours
-et enseignement
+Annexe 220
 
-Les personnes en formation sont en
-mesure de planifier, de réaliser et
-d’évaluer une formation dans le domaine
-du droit de la circulation routière axée sur
-les poids lourds et leurs remorques.
-
-Module C4 Technique des véhicules
-utilitaires, physique
-appliquée à la conduite
-et chargements
-Planification
-de la formation
-
-Les personnes en formation sont capables,
-au vu des bases théoriques et pratiques de
-la technique des véhicules utilitaires, de la
-physique appliquée à la conduite, des
-chargements et de leur arrimage, de
-planifier et de réaliser les phases de la
-formation.
-
-Module C6 Sensibilisation au trafic
-et comportement dans
-le trafic
-Planification de
-l’enseignement pratique
-de la conduite
-
-Les personnes en formation sont en
-mesure, au vu des règles de la circulation
-en vigueur et de la théorie de la circulation, de se comporter de manière
-exemplaire dans le trafic et, de ce fait,
-d’exercer un effet positif sur les élèves
-conducteurs. Elles sont en outre capables
-de planifier les phases de l’enseignement
-pratique.
-
-Module C7 Stage de formation
-
-Les personnes en formation sont en
-mesure de former intégralement, sous la
-surveillance de l’école professionnelle,
-trois élèves conducteurs jusqu’à ce qu’ils
-soient aptes à se présenter à l’examen.
-
-Module C8 Examen: compétence
-de moniteur de conduite
-acquise à partir des
-éléments de qualification
-obtenus
-
-Les moniteurs de conduite sont en mesure
-de former des élèves conducteurs de sorte
-qu’ils soient capables de rouler avec des
-camions dans le trafic conformément aux
-règles de la circulation, de manière sûre,
-courtoise, responsable et respectueuse de
-l’environnement.
+20
 
 14
 
-Ordonnance sur les moniteurs de conduite
-
-741.522
-Annexe 211
-
-11
-
 Applicable jusqu’au 31 déc. 2009 (voir art. 32 al. 2 ci-devant).
-
-15
-
-741.522
-
-16
-
-Circulation routière
