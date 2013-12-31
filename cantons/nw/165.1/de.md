@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "165.1"
 title: "Gesetz über das öffentlichrechtliche Arbeitsverhältnis"
 lang: "de"
-version: "2013-03-01"
-source: "https://www.lexfind.ch/tolv/67890/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/67892/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13231"
 format: "pdf"
 ---
@@ -44,8 +44,8 @@ Art. 3
 Gemeindeordnung oder in einem Reglement keine abweichenden Bestimmungen erlassen, ist für deren Mitarbeiterinnen
 und Mitarbeiter die kantonale Personalgesetzgebung sinngemäss anwendbar.
 2 An die Stelle des Landrates tritt die Gemeindeversammlung, an die Stelle des Regierungsrates der administrative
-
-Rat. 18
+Rat. Bei der Anpassung der Lohnsumme für das folgende Jahr gemäss Art. 33 Abs. 2 Ziff. 2 und Abs. 3 ist der Beschluss
+des Landrates sinngemäss verbindlich. 23
 3 Die Entlöhnung der Lehrpersonen der Schulgemeinden richtet sich nach Art. 23 des Bildungsgesetzes 19 . 18
 
 Art. 4
@@ -150,10 +150,26 @@ BEGRÜNDUNG UND DAUER DES ARBEITSVERHÄLTNISSES
 
 Art. 10
 
-Ausschreibung
+Ausschreibung 23
 
-1 Offene Stellen sind öffentlich auszuschreiben.
-2 Bleibt eine Ausschreibung ohne Erfolg oder ist deren Ergebnis ungenügend, kann die Stelle neu ausgeschrieben
+1 Offene Stellen sind zumindest im elektronischen Stellenanzeiger der Arbeitgeberin oder des Arbeitgebers im Internet
+öffentlich auszuschreiben.
+2 Mit Ausnahme der Stellen, bei denen der Regierungsrat oder der Landrat Anstellungsinstanz ist, kann auf eine
+Ausschreibung verzichtet werden, bei:
+
+1.
+
+bis zu einem Jahr befristete Stellen;
+
+2.
+
+Stellen, die durch eine bereits bei der Arbeitgeberin oder dem Arbeitgeber angestellte Person besetzt werden; oder
+
+3.
+
+Stellen mit einem Teilpensum von bis zu 30 Prozent.
+
+3 Bleibt eine Ausschreibung ohne Erfolg oder ist deren Ergebnis ungenügend, kann die Stelle neu ausgeschrieben
 oder auf dem Berufungsweg besetzt werden.
 
 Art. 11
@@ -190,8 +206,8 @@ Begründung
 
 1 Das Arbeitsverhältnis wird durch einen schriftlichen Vertrag begründet.
 2 Der Arbeitsvertrag wird durch die Anstellungsinstanz beziehungsweise durch den Regierungsrat für die vom Landrat
-
 gewählten Mitarbeiterinnen und Mitarbeiter abgeschlossen.
+
 Art. 15
 
 Inpflichtnahme
@@ -274,7 +290,6 @@ Vereinbarung der Ziele, der Förderung der Zusammenarbeit und der beruflichen En
 Leistungsbeurteilung.
 2 Das Personalgespräch findet jährlich statt; für einzelne Personalkategorien kann der Regierungsrat Ausnahmen
 festlegen.
-
 3 Die Leistungsbeurteilung ist im Rahmen des Beschwerderechtes nicht anfechtbar.
 
 2.
@@ -371,7 +386,6 @@ Art. 30
 
 1 Der Funktionslohn ist die Abgeltung der Anforderungen und Belastungen einer Stelle, unabhängig von der Leistung
 und der Erfahrung.
-
 2 Der Leistungslohn ist der jährlich durch die Vorgesetzten neu festgelegte individuelle Lohnanteil.
 
 Art. 31
@@ -408,10 +422,9 @@ um den Betrag, der sich aus der Erweiterung oder Verminderung des Leistungsauftr
 2.
 
 um den Betrag für generelle sowie leistungsbezogene Lohnanpassungen.
+3 Der Landrat kann die Lohnsumme des Kantons und der Gemeinden zusätzlich anpassen, um dem Arbeitsmarkt oder
 
-3 Der Landrat kann die Lohnsumme zusätzlich anpassen, um dem Arbeitsmarkt oder der Lohnstruktur Rechnung zu
-tragen.
-
+der Lohnstruktur Rechnung zu tragen. 23
 Art. 34
 
 3. Nachtragskredit 18
@@ -444,8 +457,8 @@ durch geeignete Massnahmen.
 Art. 38
 
 Versicherungen
-1. Krankentaggeld
 
+1. Krankentaggeld
 Die Arbeitgeberin beziehungsweise der Arbeitgeber schliesst für das Personal eine Kollektivkrankentaggeldversicherung
 ab; der Regierungsrat setzt die Beteiligung der Versicherten an den Prämienzahlungen fest.
 Art. 39
@@ -458,8 +471,10 @@ Art. 40
 
 3. Berufliche Vorsorge
 
-Die berufliche Vorsorge richtet sich nach der Gesetzgebung über die kantonale Pensionskasse 3 .
+1 Die berufliche Vorsorge richtet sich nach der Gesetzgebung über die kantonale Pensionskasse 3 .
+2 Der Regierungsrat legt im Rahmen der bewilligten Kredite die besonderen Sparpläne fest, die für das Personal
 
+gelten; Art. 17 Abs. 3 des Pensionskassengesetzes 3 bleibt vorbehalten. 22
 Art. 41
 
 Mitsprache- und Vorschlagsrecht
@@ -527,6 +542,7 @@ Tätigkeitsbereich und Stellvertretung
 
 Mitarbeiterinnen und Mitarbeiter können verpflichtet werden, Arbeiten auszuführen, für die sie nicht ausdrücklich
 angestellt worden sind, soweit ihnen dies aufgrund ihrer Voraussetzungen und Fähigkeiten sowie ihrer bisherigen
+
 Tätigkeit zugemutet werden kann. Insbesondere besteht eine Stellvertretungspflicht.
 Art. 48
 
@@ -544,8 +560,8 @@ Mitgliedschaft in Behörden
 beziehungsweise der zuständigen Gerichtsbehörde erforderlich.
 2 Die Mitgliedschaft in der Behörde darf die Aufgabenerfüllung nicht beeinträchtigen.
 3 Gleichzeitig ist festzulegen, ob für die Beanspruchung während der ordentlichen Arbeitszeit ein Lohnabzug zu
-
 erfolgen hat.
+
 Art. 50
 
 Wohnsitz
@@ -617,6 +633,10 @@ Art. 54
 
 Beendigungsarten
 
+Art. 54
+
+Beendigungsarten
+
 Das Arbeitsverhältnis endet durch:
 1.
 
@@ -645,8 +665,8 @@ Tod.
 Art. 55
 
 Kündigung
-
 1. Grundsatz, Zuständigkeit
+
 1 Das Arbeitsverhältnis kann von jeder Vertragspartei gekündigt werden.
 2 Für die Kündigung der Arbeitgeberin beziehungsweise des Arbeitgebers sind zuständig:
 
@@ -737,7 +757,6 @@ die Mitarbeiterin oder der Mitarbeiter mangelnde Fach-, Führungs- oder Sozialko
 4a. 18
 die Mitarbeiterin oder der Mitarbeiter ungenügend mit Vorgesetzten und Mitarbeitenden im Sinne der
 gemeinsamen Zielsetzung kooperiert;
-
 5.
 
 die Mitarbeiterin oder der Mitarbeiter die vertraglichen oder gesetzlichen Verpflichtungen verletzt hat;
@@ -750,6 +769,7 @@ korrekten Aufgabenerfüllung nicht vereinbar ist.
 2 Soll die Kündigung mangels erforderlicher Fach-, Führungs- oder Sozialkompetenz beziehungsweise wegen
 mangelnder Kooperationsbereitschaft oder ungenügender Leistungen ausgesprochen werden, ist der Mitarbeiterin
 beziehungsweise dem Mitarbeiter vorgängig eine angemessene Bewährungsfrist einzuräumen 18 .
+3 Im ersten Anstellungsjahr ist die Einräumung einer Bewährungsfrist nicht erforderlich. 23
 
 Art. 60
 
@@ -799,29 +819,18 @@ gleichwertigen Arbeitsplatz abgelehnt wird.
 
 Art. 65
 
-Abgangsentschädigung
+Abgangsentschädigung 23
 
-1 Die Mitarbeiterin beziehungsweise der Mitarbeiter hat nach erfolgter Kündigung durch die Arbeitgeberin oder den
-Arbeitgeber sowie bei Auflösung des Arbeitsverhältnisses im gegenseitigen Einvernehmen einen Anspruch auf eine
-Abgangsentschädigung, wenn sie beziehungsweise er:
-
-1.
-
-mindestens während 15 Jahren bei der gleichen Arbeitgeberin beziehungsweise dem gleichen Arbeitgeber
-angestellt war; und
-
-2.
-
-mindestens das 45. Altersjahr begonnen hat.
-
-2 Die Höhe der Abgangsentschädigung richtet sich grundsätzlich nach den Vorschriften von Art. 339c OR, wobei sie
-mindestens 2/13 und höchstens 13/13 Monatsbetreffnissen der bisherigen Jahresbesoldung entspricht.
+1 Endigt ein Arbeitsverhältnis durch Kündigung der Arbeitgeberin oder des Arbeitgebers oder durch Auflösung des
+Arbeitsverhältnisses im gegenseitigen Einvernehmen, kann eine Abgangsentschädigung in der Höhe von höchstens der
+Hälfte der bisherigen Jahresbesoldung geleistet werden.
+2 Der Regierungsrat entscheidet im Einzelfall über Auszahlung und Höhe der Abgangsentschädigung.
 
 Art. 66
 
 Nichtige Kündigung
-1. Gründe
 
+1. Gründe
 Eine Kündigung durch die Arbeitgeberin oder den Arbeitgeber ist nichtig, wenn sie:
 1.
 
@@ -910,6 +919,7 @@ Arbeitgeber bezahlt in diesem Falle bis zur Erreichung des ordentlichen AHV-Alte
 Pensionskassengesetzgebung versichert waren. Bei Teilzeit-Mitarbeiterinnen und -Mitarbeitern werden sie anteilsmässig
 ausbezahlt, wobei das durchschnittliche Arbeitspensum der letzten fünf Jahre massgebend ist. 13
 3 Die Übergangsrente wird gekürzt, sofern das anrechenbare Einkommen mehr als 80 Prozent der vor der vorzeitigen
+
 Pensionierung erzielten Bruttoentlöhnung beträgt. Als anrechenbares Einkommen gelten Leistungen von Pensionskasse,
 AHV, IV, Unfallversicherung, Militärversicherung und entsprechenden ausländischen Sozialversicherungen.
 4 Bei einer vorzeitigen Pensionierung im gegenseitigen Einvernehmen kann der Regierungsrat zusätzlich eine
@@ -1111,6 +1121,7 @@ die Benützung von Parkplätzen durch Mitarbeiterinnen und Mitarbeiter;
 Detailbestimmungen betreffend das interne Verfahren gemäss Art. 18;
 
 16a. 15 Detailbestimmungen betreffend den Datenschutz;
+
 17.
 
 die Bewilligung der Mitgliedschaft in Behörden.
@@ -1140,9 +1151,9 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum; es ist im Amtsblatt zu veröffentlichen.
 2 Es tritt auf den 1. Januar 1999 in Kraft und ist in die Gesetzessammlung aufzunehmen.
 3 Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Gesetz vom 24. April
+
 1994 über das Arbeitsverhältnis der Beamten und Angestellten (Beamtengesetz) 8 und die Vollziehungsverordnung
 vom 19. April 1990 zum Gesetz über das Arbeitsverhältnis der Beamten und Angestellten (Beamtenverordnung) 9 .
-
 Endnoten
 1
 
@@ -1227,3 +1238,11 @@ SR 220
 21
 
 Fassung gemäss Landratsbeschluss vom 21. November 2012, A 2012, 1789; A 2013, 322; in Kraft seit 1. März 2013
+
+22
+
+Fassung gemäss Landratsbeschluss vom 25. September 2013, A 2013, 1582; A 2014, 9; in Kraft seit 1. Januar 2014
+
+23
+
+Fassung gemäss Landratsbeschluss vom 23. Oktober 2013, A 2013, 1757; A 2014, 9; in Kraft seit 1. Januar 2014
