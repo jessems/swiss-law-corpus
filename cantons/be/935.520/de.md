@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.520"
 title: "Lotterieverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/99571/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/99580/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19471"
 format: "pdf"
 ---
@@ -392,7 +392,7 @@ Gesamtausgabe die Direktionskompetenz übersteigt.
 4 Vorbehalten bleiben die Befugnisse des Bernjurassischen Rats gemäss Artikel 15 und 19 des Gesetzes
 
 vom 13. September 2004 über das Sonderstatut des Berner Juras und über die französischsprachige
-Minderheit des zweisprachigen Amtsbezirks Biel [Sonderstatutsgesetz, SStG] [BSG 102.1]). [Eingefügt am
+Minderheit des zweisprachigen Amtsbezirks Biel [Sonderstatutsgesetz, SStG] [BSG 102.1]. [Eingefügt am
 2. 11. 2005]
 
 Art. 32 [Fassung vom 7. 11. 2012]
@@ -432,6 +432,10 @@ kantonaler Bedeutung kann der Beitragssatz erhöht werden.
 
 Verwaltung des Lotteriefonds kann die Frist auf Gesuch hin verlängern.
 6 Beiträge können mit Auflagen und Bedingungen versehen werden.
+7 Es werden in der Regel keine Beiträge aus dem Lotteriefonds gesprochen, wenn ein Vorhaben in den
+
+Genuss von Mitteln aus dem Sportfonds oder dem Kulturförderungsfonds gelangt. [Eingefügt am 13. 11.
+2013]
 
 Art. 36
 Beiträge für Bauten und Anlagen
@@ -526,3 +530,5 @@ BAG 09–119, in Kraft am 1. 1. 2010
 7.11.2012 V
 über die Organisation der kantonalen Kulturförderung und die Kulturkommissionen, BAG 12–105 (Art. 35),
 in Kraft am 1. 1. 2013
+13.11.2013 V
+Kantonale Kulturförderungsverordnung, BAG 13–103 (Art. 50), in Kraft am 1. 1. 2014

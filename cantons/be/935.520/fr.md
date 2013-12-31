@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.520"
 title: "Lotterieverordnung"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/99571/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/99580/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19471"
 format: "pdf"
 ---
@@ -432,7 +432,10 @@ possible de dépasser cette limite pour des projets d'importance cantonale.
 
 l'administration du Fonds de loterie peut prolonger ce délai.
 6 Les subventions peuvent être assorties de conditions et de charges.
+7 En règle générale, aucune subvention n'est accordée sur le Fonds de loterie à un projet qui bénéficie
 
+déjà d'une subvention prélevée sur le Fonds du sport ou sur le Fonds d'encouragement des activités
+culturelles. [Introduit le 13. 11. 2013]
 Art. 36
 Subventions pour des bâtiments et des installations
 1 Les subventions pour des bâtiments et des installations sont en règle générale promises sur
@@ -530,3 +533,6 @@ en vigueur dès le 1. 1. 2010
 7.11.2012 O
 ROB 12–105 (art. 35); O sur l'organisation de l'encouragement cantonal des activités culturelles et sur les
 commissions culturelles (OOCC); en vigueur dès le 1. 1. 2013
+13.11.2013 O
+ROB 13–103 (art. 50); O sur l'encouragement des activités culturelles (OEAC); en vigueur dès le 1. 1.
+2014
