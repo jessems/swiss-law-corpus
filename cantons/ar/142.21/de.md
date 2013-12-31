@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.21"
 title: "Personalgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/8996/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/8997/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2481"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Personalgesetz
 (PG)
-vom 24. Oktober 2005 (Stand 1. Januar 2013)
+vom 24. Oktober 2005 (Stand 1. Januar 2014)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 69 der Verfassung des Kantons Appenzell A.Rh. vom
@@ -826,8 +826,17 @@ Spesen
 
 Die Angestellten haben Anspruch auf Ersatz für berufsbedingte Auslagen
 (Spesenentschädigung). Die Besoldungsverordnung4) regelt das Nähere.
+III. Personalvorsorge und Lohnfortzahlung
+Art. 38
+1
 
 1)
+
+(3.3.)
+
+Personalvorsorge
+
+…*
 
 BVO (bGS 142.211)
 BVO (bGS 142.211)
@@ -842,38 +851,29 @@ BVO (bGS 142.211)
 
 Ausserrhodische Gesetzessammlung
 
-III. Personalvorsorge und Lohnfortzahlung
-Art. 38
-
 142.21
-(3.3.)
 
-Personalvorsorge
-
-1
-
-Der Kanton führt nach den Vorschriften des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge 5) unter dem Namen
-«Pensionskasse AR» eine selbständige Vorsorgeeinrichtung des öffentlichen Rechts.
 2
 
-Der Beitritt zur Pensionskasse ist für alle der beruflichen Vorsorge unterstehenden Angestellten des Kantons obligatorisch. Über Ausnahmen entscheidet der Regierungsrat.
+Die der obligatorischen beruflichen Vorsorge unterstehenden Angestellten
+sind bei der Pensionskasse AR versichert. Über Ausnahmen entscheidet der
+Regierungsrat. *
 3
 
-Der Pensionskasse können sich auch die Gemeinden des Kantons, öffentliche Körperschaften und Anstalten sowie private Institutionen und Unternehmungen von öffentlichem Interesse anschliessen.
+…*
+
 4
 
-Die Finanzierung der Pensionskasse beruht auf dem Beitragsprimat. Die
-Beiträge zur Finanzierung der Altersgutschriften und der Risikoversicherung
-tragen der Kanton resp. die übrigen Arbeitgeber sowie die jeweilig Versicherten je zur Hälfte. Der Kanton resp. die übrigen Arbeitgeber tragen die
-Verwaltungskosten.
+…*
+
 5
 
-Die Leistungen der Pensionskasse richten sich nach einem einheitlichen
-Versicherungsplan. Bei vorzeitiger Pensionierung berechnen sich die Rentenleistungen nach versicherungstechnischen Grundsätzen.
+…*
+
 6
 
-Das Nähere regelt die Verordnung über die Pensionskasse des Kantons
-Appenzell Ausserrhoden.
+…*
+
 Art. 39
 
 Leistungen bei vorzeitiger Pensionierung
@@ -891,16 +891,7 @@ veränderten Verhältnissen anpassen.
 
 Der Regierungsrat entscheidet endgültig.
 
-5)
-
-BVG (SR 831.40)
-
-15
-
-142.21
 Art. 40
-
-Ausserrhodische Gesetzessammlung
 
 Lohnfortzahlung bei Krankheit
 
@@ -923,6 +914,17 @@ Lohnfortzahlung bei Unfall
 Die Angestellten sind nach den Vorschriften des Bundesgesetzes über die
 Unfallversicherung1) gegen die Folgen von Berufs- und Nichtberufsunfällen
 versichert.
+
+1)
+
+UVG (SR 832.20)
+
+15
+
+142.21
+
+Ausserrhodische Gesetzessammlung
+
 2
 
 Bei Arbeitsunfähigkeit infolge Unfall erhalten die Angestellten eine Lohnfortzahlung während 730 Kalendertagen pro Fall. Während der ersten 6 Monate beträgt die Lohnfortzahlung 100 % des Lohnes, im Anschluss daran
@@ -938,7 +940,7 @@ Lohnfortzahlung bei Mutterschaft
 1
 
 Die Lohnfortzahlung bei Mutterschaft richtet sich unter Vorbehalt von Abs.
-2 nach dem Erwerbsersatzgesetz2).
+2 nach dem Erwerbsersatzgesetz1).
 2
 
 Die Lohnfortzahlung beträgt 100 % des Lohnes und dauert 112 Kalendertage. Der Mutterschaftsurlaub beginnt frühestens 14 Kalendertage vor der voraussichtlichen Geburt des Kindes und ist zusammenhängend zu beziehen.
@@ -946,20 +948,7 @@ Die Lohnfortzahlung beträgt 100 % des Lohnes und dauert 112 Kalendertage. Der M
 
 Der Kanton schliesst für den Teil der Lohnfortzahlung, welcher die Leistungen nach EOG übersteigt, eine Versicherung ab. Die Prämien werden je zur
 Hälfte vom Kanton und den Angestellten getragen.
-
-1)
-2)
-
-16
-
-UVG (SR 832.20)
-EOG (SR 834.1)
-
-Ausserrhodische Gesetzessammlung
-
 Art. 43
-
-142.21
 
 Lohnfortzahlung bei militärischen und ähnlichen Dienstleistungen
 
@@ -968,7 +957,7 @@ Lohnfortzahlung bei militärischen und ähnlichen Dienstleistungen
 Bei militärischen und ähnlichen Dienstleistungen (insbesondere Zivildienst,
 Schutzdienst, Rotkreuzdienst) erhalten Angestellte während 3 Monaten pro
 Jahr eine Lohnfortzahlung in der Höhe von 100 % des Lohnes. Nach Ablauf
-dieser Frist erhalten sie die Leistungen nach dem Erwerbsersatzgesetz3).
+dieser Frist erhalten sie die Leistungen nach dem Erwerbsersatzgesetz2).
 Art. 44
 
 Weitere Regelungen zur Lohnfortzahlung
@@ -978,6 +967,19 @@ Weitere Regelungen zur Lohnfortzahlung
 Kinder- und Ausbildungszulagen werden während der gesamten Dauer der
 Lohnfortzahlungspflicht ausgerichtet. Zulagen für ausserfamiliäre Kinderbetreuung werden während der ersten 6 Monate der Arbeitsverhinderung ausgerichtet. Die weiteren Entschädigungen sind von der Lohnfortzahlungspflicht ausgenommen, sofern diese während der Arbeitsverhinderung nicht
 trotzdem anfallen.
+
+1)
+2)
+
+16
+
+EOG (SR 834.1)
+EOG (SR 834.1)
+
+Ausserrhodische Gesetzessammlung
+
+142.21
+
 2
 
 Der Regierungsrat kann die Lohnfortzahlung kürzen oder entziehen, wenn
@@ -1006,16 +1008,6 @@ Zusätzliche Versicherungen
 
 Der Kanton und die Angestellten können den Abschluss zusätzlicher Kollektiv-Versicherungen, wie namentlich einer überobligatorischen Krankenoder Unfallversicherung, vereinbaren. Die dafür anfallenden Prämien gehen
 vollumfänglich zu Lasten der oder des Angestellten.
-3)
-
-EOG (SR 834.1)
-
-17
-
-142.21
-
-Ausserrhodische Gesetzessammlung
-
 IV. Weitere Leistungen
 Art. 46
 
@@ -1042,7 +1034,16 @@ Auch bei mehrmaliger Auszahlung entsteht kein Rechtsanspruch auf Ausrichtung ein
 
 Die Besoldungsverordnung1) regelt das Nähere.
 
+1)
+
+BVO (bGS 142.211)
+
+17
+
+142.21
 Art. 47
+
+Ausserrhodische Gesetzessammlung
 
 Dienstaltersgeschenk
 
@@ -1061,7 +1062,7 @@ durchschnittlichen Beschäftigungsgrad der letzten 10 Jahre.
 Dienstaltersgeschenke werden nur an Angestellte in ungekündigter Stellung ausgerichtet.
 5
 
-Die Besoldungsverordnung2) regelt das Nähere.
+Die Besoldungsverordnung1) regelt das Nähere.
 
 Art. 48
 
@@ -1074,24 +1075,9 @@ a)
 die hinterbliebene Ehegattin oder den hinterbliebenen Ehegatten;
 abis) * die hinterbliebene Partnerin oder den hinterbliebenen Partner einer
 eingetragenen Partnerschaft;
-
-1)
-2)
-
-18
-
-BVO (bGS 142.211)
-BVO (bGS 142.211)
-
-Ausserrhodische Gesetzessammlung
-
 b)
-
-142.21
-
 hinterbliebene minderjährige Kinder, sofern keine Auszahlung nach
 lit. a erfolgt.
-
 2
 
 Führt der Todesfall bei den anspruchsberechtigten Hinterbliebenen zu einer finanziellen Notlage, so kann der Regierungsrat auf Gesuch die Dauer
@@ -1116,7 +1102,17 @@ b)
 2
 
 Der Ferienanspruch nach Abs. 1 lit. b entsteht ab Beginn des Kalenderjahres, in welchem die oder der Angestellte das 50. Altersjahr vollendet.
+1)
+
+18
+
+BVO (bGS 142.211)
+
+Ausserrhodische Gesetzessammlung
+
 Art. 50
+
+142.21
 
 Ferienbezug
 
@@ -1145,13 +1141,7 @@ zusammengerechnet.
 
 Der Bezug des Mutterschaftsurlaubes nach Art. 42 hat keine Kürzung des
 Ferienanspruches zur Folge.
-
-19
-
-142.21
 Art. 52
-
-Ausserrhodische Gesetzessammlung
 
 Feiertage und Freitage
 
@@ -1180,6 +1170,12 @@ einzureichen. Der Arbeitgeber kann die Bewilligung des Urlaubes an Bedingungen k
 Der Arbeitgeber kann in Absprache mit dem Personalamt der oder dem
 Angestellten unbezahlten Urlaub bis maximal 6 Monate gewähren, sofern
 dies ohne Störung des Betriebsablaufes möglich ist.
+19
+
+142.21
+
+Ausserrhodische Gesetzessammlung
+
 3
 
 Bezahlten oder teilweise bezahlten Urlaub bewilligt der Arbeitgeber in Absprache mit dem Personalamt. Die Angestellten haben sich allfällige Lohnersatzzahlungen an den Lohn anrechnen zu lassen.
@@ -1200,16 +1196,6 @@ werden. Sofern das Erwerbsersatzgesetz1) für solche Kurse eine Entschädigung v
 
 Für längere internationale Einsätze kann Angestellten bezahlter Urlaub
 gewährt werden.
-1)
-
-20
-
-EOG (SR 834.1)
-
-Ausserrhodische Gesetzessammlung
-
-142.21
-
 3
 
 Für die Aus- und Weiterbildung für Tätigkeiten im Rahmen ausserschulischer Jugendarbeit sowie für unentgeltliche Einsätze in diesem Bereich erhalten Angestellte bis zum vollendeten 30. Altersjahr insgesamt bis zu 5 Arbeitstage bezahlten Urlaub pro Kalenderjahr.
@@ -1240,7 +1226,17 @@ Förderung der Angestellten
 
 Der Kanton unterstützt und fördert die funktionsbezogenen Fähigkeiten, die
 langfristig flexible Einsatzbereitschaft sowie die Fach-, Selbst- und Sozialkompetenz der Angestellten.
+1)
+
+20
+
+EOG (SR 834.1)
+
+Ausserrhodische Gesetzessammlung
+
 2
+
+142.21
 
 Er unterstützt und fördert zudem die:
 
@@ -1266,16 +1262,9 @@ Der Arbeitgeber entscheidet in Absprache mit dem Personalamt über eine
 teilweise oder vollständige Übernahme von Aus- und Weiterbildungskosten
 in Form von:
 a)
-
-Lohnfortzahlung bei Verhinderung der Arbeitsleistung;
-
-21
-
-142.21
 b)
 
-Ausserrhodische Gesetzessammlung
-
+Lohnfortzahlung bei Verhinderung der Arbeitsleistung;
 Übernahme der übrigen Kosten, namentlich Kurskosten, Prüfungsgebühren oder Spesen.
 
 5
@@ -1308,6 +1297,11 @@ das Verhalten der oder des Angestellten ausspricht.
 
 Auf Verlangen hat sich das Zeugnis auf Angaben über die Art und Dauer
 des Arbeitsverhältnisses zu beschränken.
+21
+
+142.21
+
+Ausserrhodische Gesetzessammlung
 
 4. Abschnitt: Pflichten der Angestellten
 I. Im Allgemeinen
@@ -1327,14 +1321,7 @@ sich nach den gesetzlichen Vorschriften, dem Stellenbeschrieb, dem schriftlichen
 
 Wenn es die Umstände erfordern und soweit dies zumutbar ist, kann der
 Arbeitgeber der oder dem Angestellten eine andere Arbeit, eine andere Aufgabe oder einen anderen Arbeitsort zuweisen.
-
-22
-
-Ausserrhodische Gesetzessammlung
-
 Art. 59
-
-142.21
 
 Arbeitspflicht und Treuepflicht
 
@@ -1365,7 +1352,14 @@ Die Verordnung regelt das Nähere und kann verschiedene Arbeitszeitmodelle vorse
 
 Die Departementsvorsteherinnen und -vorsteher sowie die Leiterinnen und
 Leiter der Stabsstellen des Regierungsrates legen für ihre Bereiche die Arbeitszeitmodelle fest.
+
+22
+
+Ausserrhodische Gesetzessammlung
+
 Art. 61
+
+142.21
 
 Pikettdienst und ausserordentliche Arbeitszeit
 
@@ -1395,13 +1389,6 @@ Art. 62
 
 Angestellte sind zur Leistung von Überstunden verpflichtet, sofern diese
 notwendig und zumutbar sind.
-
-23
-
-142.21
-
-Ausserrhodische Gesetzessammlung
-
 2
 
 Überstunden sind nur auf Anweisung der vorgesetzen Stelle zu leisten.
@@ -1431,7 +1418,12 @@ müssen der vorgesetzten Stelle umgehend gemeldet werden.
 Der Arbeitgeber kann bei Arbeitsunfähigkeit infolge Krankheit oder Unfall
 jederzeit ein ärztliches Zeugnis verlangen. Dauert die Arbeitsunfähigkeit länger als 3 Arbeitstage, ist unaufgefordert ein ärztliches Zeugnis einzureichen,
 sofern der Arbeitgeber nicht ausdrücklich darauf verzichtet.
+23
+
+142.21
 Art. 64
+
+Ausserrhodische Gesetzessammlung
 
 Vertrauensärztliche Untersuchung
 
@@ -1450,17 +1442,12 @@ Folge zu leisten.
 
 Die Vertrauensärztin oder der Vertrauensarzt ist gegenüber der zuständigen Stelle im notwendigen Umfang vom Arztgeheimnis befreit.
 Art. 65
-1
 
 Öffentliche Ämter und Nebentätigkeiten
 
+1
+
 Die Annahme oder Ausübung eines öffentlichen Amtes oder einer Nebentätigkeit ist dem Arbeitgeber in jedem Fall zu melden.
-24
-
-Ausserrhodische Gesetzessammlung
-
-142.21
-
 2
 
 Führt die Annahme oder Ausübung eines öffentlichen Amtes oder einer
@@ -1486,12 +1473,18 @@ b)
 c)
 d)
 
+24
+
 die Wohnsitznahme an einem bestimmten Ort;
 die Erreichung des Arbeitsortes innerhalb einer bestimmten Zeit;
 die Verwendung bestimmter Geräte, Arbeitskleider oder Sicherheitsvorrichtungen;
 Massnahmen zur Prävention.
 
+Ausserrhodische Gesetzessammlung
+
 Art. 67
+
+142.21
 
 Einschränkung des Streikrechts
 
@@ -1510,17 +1503,6 @@ Die Bearbeitung von Daten richtet sich nach dem Datenschutzgesetz1).
 2
 
 Bei einem Versicherungsverhältnis des Kantons mit privaten Versicherungsgesellschaften ist er befugt, die für die Bearbeitung der Versicherungsfälle erforderlichen Daten der Gesellschaft bekannt zu geben. Diese hat sicherzustellen, dass die Daten nicht zweckentfremdet werden.
-
-1)
-
-bGS 146.1
-
-25
-
-142.21
-
-Ausserrhodische Gesetzessammlung
-
 IV. Massnahmen bei ungenügender Leistung oder Pflichtverletzung (4.4.)
 Art. 69
 1
@@ -1555,6 +1537,16 @@ Mehrere Massnahmen können miteinander verbunden werden.
 
 Die Verordnung regelt das Verfahren.
 
+1)
+
+bGS 146.1
+
+25
+
+142.21
+
+Ausserrhodische Gesetzessammlung
+
 5. Abschnitt: Rechtsschutz
 Art. 70
 
@@ -1585,16 +1577,6 @@ Verfügungen der übrigen Arbeitgeber können mit Rekurs beim Regierungsrat ange
 
 Beschwerde und Rekurs haben keine aufschiebende Wirkung; vorbehalten
 bleibt das Gesetz über die Verwaltungsrechtspflege1).
-1)
-
-26
-
-VRPG (bGS 143.1)
-
-Ausserrhodische Gesetzessammlung
-
-142.21
-
 5
 
 Beschwerde- und Rekursverfahren sind kostenlos. Bei missbräuchlichem
@@ -1606,28 +1588,43 @@ Privatrechtliche Arbeitsverhältnisse
 
 1
 
-Der Rechtsschutz für privatrechtlich Angestellte richtet sich nach den Vorschriften des OR1) und des Gerichtsstandsgesetzes2).
+Der Rechtsschutz für privatrechtlich Angestellte richtet sich nach den Vorschriften des OR2) und des Gerichtsstandsgesetzes3).
 Art. 72
 
 Gleichstellungsgesetz
 
 1
 
-Für Streitigkeiten im Anwendungsbereich des Gleichstellungsgesetzes3)
+Für Streitigkeiten im Anwendungsbereich des Gleichstellungsgesetzes4)
 richtet sich der Rechtsschutz für öffentlichrechtliche Arbeitsverhältnisse nach
 Art. 70 und für privatrechtliche Arbeitsverhältnisse nach Art. 71.
+
+1)
+
+VRPG (bGS 143.1)
+SR 220
+3)
+GestG (SR 272)
+4)
+GlG (SR 151.1)
+2)
+
+26
+
+Ausserrhodische Gesetzessammlung
 
 6. Abschnitt: Schluss- und Übergangsbestimmungen
 Art. 73
 
+142.21
 (6.)
 
 Ausführungsvorschriften
 
 1
 
-Der Kantonsrat erlässt die Besoldungsverordnung 4) sowie die Verordnung
-über die Pensionskasse des Kantons Appenzell Ausserrhoden5) und der Regierungsrat erlässt die übrigen Ausführungsvorschriften.
+Der Kantonsrat erlässt die Besoldungsverordnung1) sowie die Verordnung
+über die Pensionskasse des Kantons Appenzell Ausserrhoden2) und der Regierungsrat erlässt die übrigen Ausführungsvorschriften.
 Art. 74
 
 Aufhebung bisherigen Rechts
@@ -1642,46 +1639,17 @@ Insbesondere werden aufgehoben:
 
 a)
 b)
-
-die Angestelltenverordnung vom 16. November 19926);
-die Verordnung vom 11. Dezember 2001 über die Anstellung der Lehrenden an den kantonalen Schulen7);
-
-1)
-
-SR 220
-GestG (SR 272)
-3)
-GlG (SR 151.1)
-4)
-BVO (bGS 142.211)
-5)
-bGS 142.213
-6)
-bGS 142.211 (lf. Nr. 749)
-7)
-bGS 413.12 (lf. Nr. 764)
-2)
-
-27
-
-142.21
 c)
 d)
 3
 
-f)
-g)
-h)
-
-j)
-
-1)
-
-die Verordnung vom 16. Dezember 1997 über die Anstellungsverhältnisse an den kantonalen Spitälern1);
+die Angestelltenverordnung vom 16. November 19923);
+die Verordnung vom 11. Dezember 2001 über die Anstellung der Lehrenden an den kantonalen Schulen4);
+die Verordnung vom 16. Dezember 1997 über die Anstellungsverhältnisse an den kantonalen Spitälern5);
 die Verordnung vom 8. Januar 1991 über die Dienstverhältnisse des
-Betriebspersonals des kantonalen Tiefbauamtes2).
+Betriebspersonals des kantonalen Tiefbauamtes6).
 
-Geändert werden:3)
+Geändert werden:7)
 
 a)
 b)
@@ -1689,56 +1657,58 @@ c)
 d)
 e)
 
-i)
+Gesetz vom 24. September 2000 über Schule und Bildung8);
+Gesetz vom 12. März 2000 über die öffentliche Krankenpflege9);
+Polizeigesetz vom 13. Mai 200210)
+Verordnung vom 10. Dezember 2002 zum Polizeigesetz11);
+Verordnung vom 15. November 1999 über die Besoldung und die berufliche Vorsorge der Mitglieder des Regierungsrates12);
 
-Ausserrhodische Gesetzessammlung
+1)
 
-Gesetz vom 24. September 2000 über Schule und Bildung4);
-Gesetz vom 12. März 2000 über die öffentliche Krankenpflege5);
-Polizeigesetz vom 13. Mai 20026)
-Verordnung vom 10. Dezember 2002 zum Polizeigesetz7);
-Verordnung vom 15. November 1999 über die Besoldung und die berufliche Vorsorge der Mitglieder des Regierungsrates8);
-Verordnung vom 26. März 2001 über die Anstellung der Lehrenden an
-den Volksschulen9);
-Verordnung vom 8. Juni 2000 über den Betrieb des Spitalverbundes
-AR10);
-Verordnung vom 23. Oktober 1995 über die Gebäude- und Grundstückversicherung (Assekuranzverordnung)11);
-Verordnung vom 8. Februar 1997 über die Organisation der Ausgleichskasse12);
-Verordnung vom 16. November 1992 zum Bundesgesetz über die Invalidenversicherung13).
-
-bGS 812.111.1 (lf. Nr. 654)
-bGS 713.1 (lf. Nr. 355)
+BVO (bGS 142.211)
+bGS 142.213
 3)
-Die Änderungen wurden in den betroffenen Erlassen eingefügt.
+bGS 142.211 (lf. Nr. 749)
 4)
-bGS 411.0
+bGS 413.12 (lf. Nr. 764)
 5)
-bGS 812.11
+bGS 812.111.1 (lf. Nr. 654)
 6)
-bGS 521.1
+bGS 713.1 (lf. Nr. 355)
 7)
-bGS 521.11
+Die Änderungen wurden in den betroffenen Erlassen eingefügt.
 8)
-bGS 142.13
+bGS 411.0
 9)
-bGS 412.21
+bGS 812.11
 10)
-bGS 812.111
+bGS 521.1
 11)
-bGS 862.11
+bGS 521.11
 12)
-bGS 831.1
-13)
-bGS 832.21
+bGS 142.13
 2)
 
-28
+27
+
+142.21
+f)
+g)
+h)
+i)
+j)
 
 Ausserrhodische Gesetzessammlung
 
-Art. 75
+Verordnung vom 26. März 2001 über die Anstellung der Lehrenden an
+den Volksschulen1);
+Verordnung vom 8. Juni 2000 über den Betrieb des Spitalverbundes
+AR2);
+Verordnung vom 23. Oktober 1995 über die Gebäude- und Grundstückversicherung (Assekuranzverordnung)3);
+Verordnung vom 8. Februar 1997 über die Organisation der Ausgleichskasse4);
+Verordnung vom 16. November 1992 zum Bundesgesetz über die Invalidenversicherung5).
 
-142.21
+Art. 75
 
 Neues Recht
 
@@ -1766,8 +1736,29 @@ Art. 76
 
 Die zuletzt bezogenen Löhne werden in die neuen Arbeitsverträge übernommen. Vorbehalten bleiben Lohnanpassungen infolge des Ausgleichs
 lohnrelevanter Änderungen aufgrund der Auswirkungen der Globalbilanz.
-Zulagen und Spesen werden nach den neuen Bestimmungen in der Besoldungsverordnung1) und deren Ausführungsvorschriften ausgerichtet.
+Zulagen und Spesen werden nach den neuen Bestimmungen in der Besoldungsverordnung6) und deren Ausführungsvorschriften ausgerichtet.
+
+1)
+
+bGS 412.21
+bGS 812.111
+bGS 862.11
+4)
+bGS 831.1
+5)
+bGS 832.21
+6)
+BVO (bGS 142.211)
+2)
+3)
+
+28
+
+Ausserrhodische Gesetzessammlung
+
 Art. 77
+
+142.21
 
 Übergangsbestimmung betreffend ordentliche und vorzeitige
 Pensionierung
@@ -1780,8 +1771,6 @@ a)
 
 b)
 
-1)
-
 Lehrende treten am Ende des Semesters und die übrigen Angestellten
 am Ende des Monates in den Ruhestand, in dem sie das 63. Altersjahr
 vollendet haben.
@@ -1790,14 +1779,6 @@ mindestens 5 Jahre gedauert hat, bezahlt der Kanton bis zum Eintritt
 der ordentlichen AHV-Rente eine Überbrückungsrente. Die individuell
 berechnete Überbrückungsrente ergibt sich aus der mutmasslichen
 einfachen AHV-Altersrente im Verhältnis zum durchschnittlichen Beschäftigungsgrad der letzten 5 Jahre.
-
-BVO (bGS 142.211)
-
-29
-
-142.21
-
-Ausserrhodische Gesetzessammlung
 
 2
 
@@ -1829,58 +1810,118 @@ Januar 2006; Abl. 2006, S. 5).
 1. Januar 2008 (RRB vom 20. November 2007; Abl. 2007, S. 1207)
 2)
 
-30
-
-Ausserrhodische Gesetzessammlung
+29
 
 142.21
+
+Ausserrhodische Gesetzessammlung
 
 Änderungstabelle - Nach Beschluss
 Beschluss
 20.08.2007
 04.06.2012
+10.06.2013
+10.06.2013
+10.06.2013
+10.06.2013
+10.06.2013
+10.06.2013
+
+30
 
 Inkrafttreten
 01.01.2008
 01.01.2013
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
 
 Element
 Art. 48 Abs. 1, abis)
 Art. 2 Abs. 1
+Art. 38 Abs. 1
+Art. 38 Abs. 2
+Art. 38 Abs. 3
+Art. 38 Abs. 4
+Art. 38 Abs. 5
+Art. 38 Abs. 6
 
 Änderung
 eingefügt
 geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 
 Lf. Nr. / Abl.
 999 / 2007, S. 837
 1223 / 2012, S. 724
-
-31
-
-142.21
+1246 / 2013, S. 697
+1246 / 2013, S. 697
+1246 / 2013, S. 697
+1246 / 2013, S. 697
+1246 / 2013, S. 697
+1246 / 2013, S. 697
 
 Ausserrhodische Gesetzessammlung
+
+142.21
 
 Änderungstabelle - Nach Artikel
 Element
 Art. 2 Abs. 1
+Art. 38 Abs. 1
+Art. 38 Abs. 2
+Art. 38 Abs. 3
+Art. 38 Abs. 4
+Art. 38 Abs. 5
+Art. 38 Abs. 6
 Art. 48 Abs. 1, abis)
-
-32
 
 Beschluss
 04.06.2012
+10.06.2013
+10.06.2013
+10.06.2013
+10.06.2013
+10.06.2013
+10.06.2013
 20.08.2007
 
 Inkrafttreten
 01.01.2013
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
 01.01.2008
 
 Änderung
 geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 eingefügt
 
 Lf. Nr. / Abl.
 1223 / 2012, S. 724
+1246 / 2013, S. 697
+1246 / 2013, S. 697
+1246 / 2013, S. 697
+1246 / 2013, S. 697
+1246 / 2013, S. 697
+1246 / 2013, S. 697
 999 / 2007, S. 837
+
+31
