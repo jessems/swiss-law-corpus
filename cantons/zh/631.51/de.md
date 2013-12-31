@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "631.51"
 title: "Verordnung über die Organisation des kantonalen Steueramtes"
 lang: "de"
-version: "2009-02-01"
-source: "https://www.lexfind.ch/tolv/127811/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/127814/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22800"
 format: "pdf"
 ---
@@ -25,9 +25,8 @@ A. Auftrag und Gliederung
 genössischen Steuergesetze.
 § 2. Das Steueramt ist wie folgt gegliedert:
 Gliederung
-a. Bereich Finanzen mit den Dienstabteilungen Rechnungswesen
-und Controlling, Bundessteuer, Quellensteuer und Allgemeine
-Dienste,
+a. Bereich Finanzen mit den Dienstabteilungen Rechnungswesen und
+Controlling, Bundessteuer, Quellensteuer und Allgemeine Dienste,
 b. Bereich Produktion mit den Divisionen Süd, Nord, Stadt Zürich,
 Bau, Konsum, Dienstleistungen und Bücherrevision sowie der
 Dienstabteilung Wertschriften und der Dienstabteilung Inventarkontrolle und Erbschaftssteuer,
@@ -44,18 +43,16 @@ a. die Chefin oder der Chef des Bereichs Finanzen,
 b. die Chefin oder der Chef des Bereichs Produktion,
 c. die Chefin oder der Chef des Bereichs Logistik,
 d. die Chefin oder der Chef des Bereichs Recht,
-
-1. 4. 09 - 64
+e. die Chefin oder der Chef des Stabsbereichs Qualitätssteuerung,
+f. die Konsulentin oder der Konsulent Steuergesetzgebung,
+g. die Konsulentin oder der Konsulent Unternehmenssteuern.
+1. 1. 14 - 83
 
 1
 
 631.51
 
 Verordnung über die Organisation des kantonalen Steueramtes
-
-e. die Chefin oder der Chef des Stabsbereichs Qualitätssteuerung,
-f. die Konsulentin oder der Konsulent Steuergesetzgebung,
-g. die Konsulentin oder der Konsulent Unternehmenssteuern.
 
 B. Geschäftsleitung und Kommission Rechtsetzung
 Geschäftsleitung
@@ -83,8 +80,7 @@ Controlling
 § 6. Die Dienstabteilung Rechnungswesen und Controlling erfüllt
 folgende Aufgaben:
 a. Rechnungsführung für das Steueramt,
-b. Mitwirkung bei der Vorbereitung des Globalbudgets und des
-Konsolidierten Entwicklungs- und Finanzplans,
+b. Mitwirkung bei der Vorbereitung des Globalbudgets und des Konsolidierten Entwicklungs- und Finanzplans,
 c. Controlling über die Einhaltung der Vorgaben des Globalbudgets
 und des Konsolidierten Entwicklungs- und Finanzplans.
 
@@ -96,6 +92,9 @@ a. Eröffnung von Steuerveranlagungen und Bezug der direkten Bundessteuer,
 b. Repartition der kantonalen Anteile an der direkten Bundessteuer,
 c. Durchführung des Erlassverfahrens hinsichtlich der direkten Bundessteuer,
 d. Bezug von Nachsteuern und Bussen hinsichtlich der direkten Bundessteuer,
+e. Festsetzung und Bezug von Bussen wegen Verletzung von Verfahrenspflichten,
+f. Veranlagung der direkten Bundessteuer für Personen ohne Staatssteuerpflicht sowie in anderen Sonderfällen,
+g. Ausarbeitung von Meldungen für die AHV-Kassen.
 
 2
 
@@ -103,19 +102,16 @@ Verordnung über die Organisation des kantonalen Steueramtes
 
 631.51
 
-e. Festsetzung und Bezug von Bussen wegen Verletzung von Verfahrenspflichten,
-f. Veranlagung der direkten Bundessteuer für Personen ohne Staatssteuerpflicht sowie in anderen Sonderfällen,
-g. Ausarbeitung von Meldungen für die AHV-Kassen.
 § 8. Die Dienstabteilung Quellensteuer erfüllt folgende Aufgaben: c. Dienstabteilung
 a. Vollzug der Bestimmungen über die Quellensteuern,
 Quellensteuer
 b. Entscheid in Streitigkeiten über Steuerpflicht und Steuerabzug bei
 den Quellensteuern,
 c. Entscheid über Einsprachen gegen die Festsetzung der Quellensteuern,
-d. Vertretung des Kantons in Rechtsmittelverfahren vor Rekurskommission hinsichtlich der Quellensteuern,
+d.3 Vertretung des Kantons in Rechtsmittelverfahren vor dem Steuerrekursgericht hinsichtlich der Quellensteuern,
 e. Prüfung und Genehmigung von Spesenreglementen.
-§ 9. Die Dienstabteilung Allgemeine Dienste erfüllt folgende Auf- d. Dienstabteilung
-gaben:
+§ 9. Die Dienstabteilung Allgemeine Dienste erfüllt folgende d. Dienstabteilung
+Aufgaben:
 Allgemeine
 a. Vertretung des Kantons in zugewiesenen Inkassoverfahren,
 Dienste
@@ -139,9 +135,10 @@ und Gemeindesteuern und direkte Bundessteuer sowie Festset- Stadt Zürich,
 zung des Rückerstattungsanspruchs bei der Verrechnungssteuer, Bau, Dienstleistungen und
 b. Entscheid über Einsprachen gegen die Einschätzung und die Fest- Konsum
 setzung des Rückerstattungsanspruchs bei der Verrechnungssteuer,
-c. Vertretung des Kantons in Rechtsmittelverfahren vor Rekurskommission hinsichtlich der Staats- und Gemeindesteuern, der
+c.3 Vertretung des Kantons in Rechtsmittelverfahren vor dem Steuerrekursgericht hinsichtlich der Staats- und Gemeindesteuern, der
 direkten Bundessteuer und der Verrechnungssteuer.
-1. 4. 09 - 64
+
+1. 1. 14 - 83
 
 3
 
@@ -157,7 +154,7 @@ a. Durchführung von Buchprüfungen im Einschätzungsverfahren,
 b. Einschätzung der von den Divisionen zugewiesenen Steuerpflichtigen für Staats- und Gemeindesteuern und direkte Bundessteuer
 sowie Festsetzung des Rückerstattungsanspruchs bei der Verrechnungssteuer,
 c. Entscheid über Einsprachen gegen die Einschätzung und die Festsetzung des Rückerstattungsanspruchs bei der Verrechnungssteuer,
-d. Vertretung des Kantons in Rechtsmittelverfahren vor Rekurskommission hinsichtlich der Staats- und Gemeindesteuern, der
+d.3 Vertretung des Kantons in Rechtsmittelverfahren vor dem Steuerrekursgericht hinsichtlich der Staats- und Gemeindesteuern, der
 direkten Bundessteuer und der Verrechnungssteuer.
 
 c. Dienstabteilung
@@ -177,14 +174,16 @@ d. Dienstabteilung
 Inventarkontrolle
 und Erbschaftssteuer
 
-§ 13. Die Dienstabteilung Inventarkontrolle und Erbschaftssteuer erfüllt folgende Aufgaben:
+§ 13. Die Dienstabteilung Inventarkontrolle und Erbschaftssteuer
+erfüllt folgende Aufgaben:
 a. Vertretung des Kantons bei der Inventarisation und die Prüfung
 der Inventare der Gemeindebehörden,
 b. Einschätzung von verstorbenen Steuerpflichtigen und deren Ehegatten sowie von Erbengemeinschaften für Staats- und Gemeindesteuern und direkte Bundessteuer sowie Festsetzung des Rückerstattungsanspruchs bei der Verrechnungssteuer,
 c. Einschätzung der ergänzenden Vermögenssteuer bei mehreren
 Steuerpflichtigen,
 d. Entscheid über Einsprachen gegen die Einschätzung und die Festsetzung des Rückerstattungsanspruchs bei der Verrechnungssteuer,
-e. Vertretung des Kantons in Rechtsmittelverfahren vor Rekurskommission hinsichtlich der Staats- und Gemeindesteuern, der
+3
+e. Vertretung des Kantons in Rechtsmittelverfahren vor dem Steuerrekursgericht hinsichtlich der Staats- und Gemeindesteuern, der
 direkten Bundessteuer und der Verrechnungssteuer,
 f. Durchführung von Gemeindesteuerausscheidungen,
 g. Entscheid über Einsprachen hinsichtlich der Gemeindesteuerausscheidungen,
@@ -229,7 +228,7 @@ e. Vertretung des Kantons in Beschwerdeverfahren vor Verwaltungsgericht und Bund
 Vorbehalten bleiben §§ 13 lit. k und 17 lit. b,
 f. Betrieb der juristischen Bibliothek und Datenbank.
 
-1. 4. 09 - 64
+1. 1. 14 - 83
 
 5
 
@@ -317,14 +316,16 @@ einzelnen Organisationseinheiten des Steueramtes näher umschreiben
 und ihnen besondere Aufgaben oder neue Geschäfte zuweisen.
 § 25. Diese Verordnung tritt am 1. Februar 2009 in Kraft.
 
-1
-2
-
 Inkrafttreten
+
+1
 
 OS 64, 16; Begründung siehe ABl 2009, 46.
 LS 631.1.
+3 Fassung gemäss RRB vom 28. August 2013 (OS 68, 379; ABl 2013-09-13). In
+Kraft seit 1. Januar 2014.
+2
 
-1. 4. 09 - 64
+1. 1. 14 - 83
 
 7
