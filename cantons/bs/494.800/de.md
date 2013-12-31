@@ -3,236 +3,202 @@ jurisdiction: "BS"
 number: "494.800"
 title: "Verordnung über die Verwendung des Kunstkredits"
 lang: "de"
-version: "2009-12-03"
-source: "https://www.lexfind.ch/tolv/18615/de"
+version: "2014-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/494.800/versions/2765/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4343"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kunstkredit: Verordnung
-
 494.800
 
-Verordnung über die Verwendung des Kunstkredits 1)
-Vom 11. Juni 1991 (Stand 3. Dezember 2009)
+Verordnung über die Verwendung des Kunstkredits \*
+
+Vom 11. Juni 1991 (Stand 1. Januar 2014)
+
 Der Regierungsrat des Kantons Basel-Stadt
+
 beschliesst:
 
-§ 1.
+###### § 1 Aufgaben und Zielsetzungen des Kunstkredits
 
-Aufgaben und Zielsetzungen des Kunstkredits
+<sup>1</sup> Unter der Bezeichnung Kunstkredit leistet der Kanton Finanzhilfen zur Förderung des künstlerischen Schaffens auf dem Gebiet der bildenden Kunst unter Einbezug von interdisziplinären Projekten, die mit bildender Kunst in Zusammenhang stehen. \*
 
-Der Kunstkredit dient der Förderung des künstlerischen Schaffens
-auf dem Gebiet der bildenden Kunst unter Einbezug von interdisziplinären Projekten, die mit bildender Kunst in Zusammenhang stehen.
-2
-Der Kunstkredit fördert in erster Linie die Kunst im öffentlichen
-Raum. Er wird durch weitere Massnahmen der Förderung in der bildenden Kunst ergänzt.
-1
+<sup>2</sup> … \*
 
-§ 2.
+###### § 2 \* Zuständigkeiten
 
-Kunstkreditkommission (Kommission)
+<sup>1</sup> Die Kunstkreditkommission (Kommission) entscheidet über die Verwendung der Fördermittel gemäss den Vorschriften dieser Verordnung.
 
-Über die Verwendung der Mittel des Kunstkredits entscheidet die
-Kommission gemäss den Vorschriften dieser Verordnung.
-1
+<sup>2</sup> Das Präsidialdepartement entscheidet über die Verwendung der Mittel zur Pflege und zum Unterhalt der Sammlung "Kunstkredit Basel-Stadt" sowie zur Veröffentlichung der Förderaktivitäten.
 
-§ 3.
+###### § 3 Zusammensetzung und Wahl der Kommission
 
-Zusammensetzung und Wahl der Kommission
+<sup>1</sup> Die Kommission besteht aus neun Mitgliedern. Sie wird – unter Vorbehalt von Abs. 2 – auf Antrag des Präsidialdepartementes vom Regierungsrat gewählt. \*
 
-Die Kommission besteht aus elf Mitgliedern. Sie wird – unter Vorbehalt von Abs. 2 – auf Antrag des Präsidialdepartementes vom Regierungsrat gewählt.
-2
-Der Kommission gehören von Amtes wegen an: 2)
-a)
-der Vorsteher oder die Vorsteherin des Präsidialdepartementes (als Präsident oder Präsidentin),
-b)
-ein Vertreter oder eine Vertreterin des Bau- und Verkehrsdepartements.
-3
-Im Übrigen setzt sich die Kommission zusammen aus:
-a)
-4 Kunstsachverständigen,
-b)
-5 Künstlern oder Künstlerinnen.
-4
-Bei der Zusammensetzung der Kommission sind die verschiedenen
-Interessengruppen angemessen zu berücksichtigen.
-5
-Organisationen und Kommissionen, die sich mit bildender Kunst in
-der Region beschäftigen, sowie Künstlerinnen und Künstler, die nach
-§ 8 berechtigt sind, am Kunstkreditprogramm teilzunehmen, können
-dem Präsidialdepartement Wahlvorschläge unterbreiten.
-1
+<sup>2</sup> Der Kommission gehören von Amtes wegen an:
 
-Infolge Regierungs- und Verwaltungsreform RV09 sind etliche Zuständigkeiten innerhalb der kantonalen Verwaltung geändert worden. Mit der Zuständigkeitsverordnung vom 9. 12. 2008, § 3 Ziff. 49 (wirksam seit 1. 1. 2009,
-publiziert am 18. 3. 2009, SG 153.110) ist die vorliegende Verordnung an die
-damals neuen Zuständigkeitsregelungen angepasst worden (betr. §§ 3 Abs.
-1, 2 al. 1 und al. 2, 5 und 6; 6 Abs. 1; 7 Abs. 3).
-2)
-Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder
--buchstaben.
-1)
+- a) \* ein Vertreter oder eine Vertreterin des Präsidialdepartementes (als Vorsitzender oder Vorsitzende),
+- b) ein Vertreter oder eine Vertreterin des Bau- und Verkehrsdepartements.
 
-1
+<sup>3</sup> Im Übrigen setzt sich die Kommission zusammen aus: \*
 
-494.800
+- a) Kunstsachverständigen,
+- b) Künstlern und Künstlerinnen (Kunstschaffenden).
 
-Förderung von Wissenschaft, Kunst und Kultur
+<sup>4</sup> Bei der Zusammensetzung der Kommission sind die verschiedenen Interessengruppen angemessen zu berücksichtigen. Anzustreben ist eine Vertretung der Gruppierung der Kunstschaffenden mit mindestens drei Sitzen. \*
 
-Die Kommission hat bei der Ausarbeitung der Wahlanträge des Präsidialdepartementes beratende Funktion.
-7
-Die Amtsdauer der Künstlermitglieder beträgt zwei Jahre und kann
-um weitere zwei Jahre verlängert werden. Die Amtsdauer der übrigen
-Mitglieder beträgt vier Jahre.
-8
-In der unmittelbar anschliessenden Amtsdauer sind die Mitglieder
-der Kommission nicht wieder wählbar.
-9
-Das Mandat als Kommissionsmitglied ist persönlich auszuüben. Die
-von Amtes wegen bestimmten Mitglieder können sich ausnahmsweise
-vertreten lassen.
-6
+<sup>5</sup> Organisationen und Kommissionen, die sich mit bildender Kunst in der Region beschäftigen, sowie Kunstschaffenden, die nach § 8 berechtigt sind, am Kunstkreditprogramm teilzunehmen, können dem Präsidialdepartement Wahlvorschläge unterbreiten. \*
 
-§ 4.
+<sup>6</sup> Die Kommission hat bei der Ausarbeitung der Wahlanträge des Präsidialdepartementes beratende Funktion.
 
-Programm der Kommission
+<sup>7</sup> Die Amtsdauer der Mitglieder beträgt vier Jahre. \*
 
-Die Kommission stellt ein Jahresprogramm auf, in welchem sie die
-Bedingungen der einzelnen Aufgaben (Aufträge, Wettbewerbe, Ankäufe usw.) festlegt.
-2
-Das Programm bedarf der Genehmigung durch den Regierungsrat.
-3
-Die Kunstkreditkommission kann auch ausserhalb des Jahresprogramms tätig werden. Wettbewerbe sind dabei öffentlich auszuschreiben.
-1
+<sup>8</sup> In der unmittelbar anschliessenden Amtsdauer sind die Mitglieder der Kommission nicht wieder wählbar.
 
-§ 5.
+<sup>9</sup> Das Mandat als Kommissionsmitglied ist persönlich auszuüben. Die von Amtes wegen bestimmten Mitglieder können sich ausnahmsweise vertreten lassen.
 
-Tätigkeitsbereich der Kommission
+###### § 4 Kunstkreditprogramm \*
 
-Der Kunstkredit soll in erster Linie zur künstlerischen Gestaltung
-öffentlicher Gebäude, Plätze und Anlagen, die im Eigentum des
-Kantons stehen oder ihm zur Benutzung überlassen sind, verwendet
-werden.
-2
-Im Rahmen des Jahresprogramms können auch Gebäude, Plätze
-und Anlagen anderer öffentlich-rechtlicher oder privater Institutionen berücksichtigt werden. Dabei müssen sich die Institutionen im
-Voraus verpflichten, das festgelegte Verfahren und den Entscheid der
-Kommission zu akzeptieren.
-3
-Die Kommission arbeitet nach Möglichkeit mit der Fachgruppe für
-bildende Kunst des Kulturrates des Kantons Basel-Landschaft zusammen.
-1
+<sup>1</sup> Die Kommission stellt ein Jahresprogramm auf, in welchem sie die Bedingungen der einzelnen Aufgaben (Aufträge, Wettbewerbe, Ankäufe usw.) festlegt.
 
-§ 6.
+<sup>2</sup> Das Programm bedarf der Genehmigung durch den Regierungsrat.
 
-Organisation und Verfahren
+<sup>3</sup> Die Kommission kann auch ausserhalb des Jahresprogramms tätig werden. \*
 
-Die Kommission untersteht dem Präsidialdepartement. Dieses führt
-das Sekretariat des Kunstkredits.
-2
-Sitzungen der Kommission finden nach Bedarf oder auf Verlangen
-von drei Mitgliedern statt.
-3
-Die Kommission ist beschlussfähig, wenn mindestens sechs Mitglieder anwesend sind.
-4
-Die Kommission entscheidet mit dem relativen Mehr. Bei Stimmengleichheit hat der Präsident oder die Präsidentin durch doppelte Zählung seiner oder ihrer Stimme den Stichentscheid.
-5
-Für die Beurteilung von Aufträgen und Wettbewerben sowie bei
-Ankäufen kann die Kommission auf ihren Antrag hin durch den Regierungsrat ergänzt werden. Die Kommission kann auch bestimmte
-Aufgaben einem Ausschuss übertragen.
-1
+###### § 5 Verwendung des Kunstkredits \*
 
-2
+<sup>1</sup> Der Kunstkredit dient insbesondere der Förderung von Projekten, dem Tätigen von Ankäufen sowie dem Sprechen von Werkbeiträgen und von Anerkennungspreisen[^1]. Bei den Projekten kann es sich um künstlerische, um Kunst vermittelnde sowie um kuratorische Projekte handeln. Weiter soll der Kunstkredit auch zur künstlerischen Gestaltung öffentlicher Gebäude, Plätze und Anlagen, die im Eigentum des Kantons stehen oder ihm zur Benutzung überlassen sind, verwendet werden. \*
 
-Kunstkredit: Verordnung
+<sup>2</sup> Im Rahmen des Jahresprogramms können auch Gebäude, Plätze und Anlagen anderer öffentlich-rechtlicher oder privater Institutionen berücksichtigt werden. Dabei müssen sich die Institutionen im Voraus verpflichten, das festgelegte Verfahren und den Entscheid der Kommission zu akzeptieren.
 
-§ 7.
+<sup>3</sup> … \*
 
-494.800
+<sup>4</sup> Die angekauften Werke werden Teil der Sammlung "Kunstkredit Basel-Stadt", welche seit 1919 regionale Kunstgeschichte dokumentiert. Bestand und Betreuung der Sammlung an einem Standort im Kanton Basel-Stadt sind zu gewährleisten. \*
 
-Ausführung von Entwürfen
+###### § 6 Organisation und Verfahren
 
-Über die Ausführung der von der Kommission ausgewählten Arbeiten, die mit staatlichen Mitteln finanziert werden, entscheidet der Regierungsrat.
-2
-Die Kommission, die den Wettbewerb juriert oder den Auftrag erteilt hat, bleibt zuständig für künstlerische Fragen der Ausführung.
-Sie entscheidet insbesondere über Änderungen des Werkes bei der
-Ausführung.
-3
-Erfolgt die Ausführung eines Werkes zu Lasten des Baukredits, so
-betreut das Bau- und Verkehrsdepartement die damit verbundenen
-technischen und administrativen Arbeiten.
-4
-Das vollendete Werk wird von der Kommission abgenommen. Hält
-sich der Künstler oder die Künstlerin an den von der Kommission
-gutgeheissenen und zur Ausführung bestimmten Entwurf, so ist die
-Kommission verpflichtet, das Werk abzunehmen.
-1
+<sup>1</sup> Die Kommission untersteht dem Präsidialdepartement. Dieses führt das Kommissionssekretariat. \*
 
-§ 8.
+<sup>2</sup> Sitzungen der Kommission finden nach Bedarf oder auf Verlangen von drei Mitgliedern statt.
 
-Teilnahmeberechtigung
+<sup>3</sup> Die Kommission ist beschlussfähig, wenn mindestens fünf Mitglieder anwesend sind. \*
 
-Die Mittel des Kunstkredits dürfen nur für Werke von Künstlern
-und Künstlerinnen verwendet werden, die:
-a)
-Bürger oder Bürgerinnen des Kantons sind oder
-b)
-seit mindestens einem Jahr in den Kantonen Basel-Stadt oder
-Basel-Landschaft wohnen oder
-c)
-zum Basler Künstlerkreis gehören und sich dadurch durch
-Zugehörigkeit zu einer baslerischen Berufsorganisation oder
-durch regelmässige Beteiligung an Basler Veranstaltungen
-ausgewiesen haben.
-2
-Der Regierungsrat kann auf Antrag der Kommission Ausnahmen
-bewilligen.
-1
+<sup>4</sup> Die Kommission entscheidet mit dem relativen Mehr. Bei Stimmengleichheit hat der Vorsitzende oder die Vorsitzende durch doppelte Zählung seiner oder ihrer Stimme den Stichentscheid. \*
 
-§ 9.
+<sup>5</sup> Für die Beurteilung von Aufträgen und Wettbewerben sowie bei Ankäufen kann die Kommission ergänzt werden. Die Kommission kann auch bestimmte Aufgaben einem Ausschuss übertragen. Beides bedarf der Genehmigung durch das Präsidialdepartement. \*
 
-Preise und Entschädigungen
+###### § 7 Ausführung von Projekten an Bauten (Kunst am Bau) und im öffentlichen Raum \*
 
-Bei engeren Wettbewerben wird der Auftrag zur Ausführung ohne
-Zusprechung eines Preises oder einer Entschädigung erteilt. Die übrigen Teilnehmer erhalten die festgesetzte Entschädigung.
-2
-Bei allgemeinen Wettbewerben setzt die Kommission Preise und
-Entschädigungen fest. Die Auftragserteilung erfolgt hier zusätzlich
-zum Preis.
-3
-Wird ein zur Ausführung bestimmtes Kunstwerk aus Gründen, die
-nicht der Künstler oder die Künstlerin zu verantworten hat, nicht ausgeführt, setzt die Kommission eine angemessene Entschädigung fest.
-1
+<sup>1</sup> Die Entscheide der Kommission in Bezug auf Projekte an Bauten (Kunst am Bau) oder in Bezug auf Kunst im öffentlichen Raum werden dem Regierungsrat zur Kenntnis gebracht. \*
 
-§ 10.
-Bei Streitigkeiten aus der Arbeit der Kommission oder des Sekretariats versucht die Kommission, nach Anhörung der Beteiligten eine
-Einigung zu erzielen.
-1
+<sup>2</sup> Die Kommission ist zuständig für künstlerische Fragen der Ausführung. Sie entscheidet insbesondere über Änderungen des Werkes bei der Ausführung. \*
 
-3
+<sup>3</sup> Erfolgt die Ausführung eines Werkes zu Lasten des Baukredits, so betreut das Bau- und Verkehrsdepartement die damit verbundenen technischen und administrativen Arbeiten.
 
-494.800
+<sup>4</sup> Das vollendete Werk wird von der Kommission abgenommen. Hält sich der oder die Kunstschaffende an den von der Kommission gutgeheissenen und zur Ausführung bestimmten Entwurf, so ist die Kommission verpflichtet, das Werk abzunehmen. \*
 
-Förderung von Wissenschaft, Kunst und Kultur
+###### § 8 Teilnahmeberechtigung
 
-Falls dies nicht möglich ist, unterbreitet die Kommission den Fall
-dem Regierungsrat. 3)
-2
+<sup>1</sup> Die Mittel des Kunstkredits dürfen nur für Werke und Projekte von Kunstschaffenden, Kuratierenden und Vermittelnden verwendet werden, \*
 
-§ 11.
+- a) die Bürger oder Bürgerinnen des Kantons sind oder
+- b) die seit mindestens einem Jahr in den Kantonen Basel-Stadt oder Basel-Landschaft wohnen oder
+- c) deren Werk in engem Bezug zur Stadt Basel steht oder die sich regelmässig an Basler Veranstaltungen beteiligen.
 
-Rechenschaftsablegung
+<sup>2</sup> Der Regierungsrat kann auf Antrag der Kommission Ausnahmen bewilligen.
 
-Die Kommission legt im Rahmen der Juryberichte Rechenschaft ab
-über die Verwendung des Kredits. Die Berichte sind dem Regierungsrat zu unterbreiten und der Öffentlichkeit zugänglich zu machen.
-1
+###### § 9 Preise und Entschädigungen
 
-Diese Verordnung ist zu publizieren; sie wird am 1. Oktober 1991
-wirksam und ersetzt das Reglement über die Verwendung des Kunstkredites vom 23. Dezember 1968.
+<sup>1</sup> Bei Wettbewerben legt die Kommission allfällige Preis und Entschädigung fest. \*
 
-3)
+<sup>2</sup> … \*
 
-4
+<sup>3</sup> Wird ein zur Ausführung bestimmtes Kunstwerk aus Gründen, die nicht der oder die Kunstschaffende zu verantworten hat, nicht ausgeführt, setzt die Kommission eine angemessene Entschädigung fest. \*
 
-§ 10 Abs. 2 in der Fassung des RRB vom 20. 1. 2009 (wirksam seit 3. 12.
-2009).
+###### § 10
+
+<sup>1</sup> Bei Streitigkeiten aus der Arbeit der Kommission oder des Sekretariats versucht die Kommission, nach Anhörung der Beteiligten eine Einigung zu erzielen.
+
+<sup>2</sup> Falls dies nicht möglich ist, wird die Leitung der Abteilung Kultur zur Lösungssuche beigezogen. Kann nach wie vor keine Einigung gefunden werden, so entscheidet die Abteilung Kultur, ob die Angelegenheit der Vorsteherin bzw. dem Vorsteher des Präsidialdepartements oder dem Regierungsrat zur Entscheidung unterbreitet wird. Der Regierungsrat entscheidet endgültig. \*
+
+###### § 11 \* Rechenschaftsablegung
+
+<sup>1</sup> Die Kommission legt im Rahmen der Juryberichte Rechenschaft ab über die Verwendung der Mittel des Kunstkredits. Die Berichte sind dem Regierungsrat zur Kenntnis zu bringen und der Öffentlichkeit zugänglich zu machen.
+
+Diese Verordnung ist zu publizieren; sie wird am 1. Oktober 1991 wirksam und ersetzt das Reglement über die Verwendung des Kunstkredites vom 23. Dezember 1968.
+
+KB 15.06.1991
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 11.06.1991 | 01.10.1991 | Erlass | Erstfassung | KB 15.06.1991 |
+| 09.12.2008 | 01.01.2009 | Erlasstitel | geändert | - |
+| 05.11.2013 | 01.01.2014 | § 1 Abs. 1 | geändert | - |
+| 05.11.2013 | 01.01.2014 | § 1 Abs. 2 | aufgehoben | - |
+| 05.11.2013 | 01.01.2014 | § 2 | totalrevidiert | - |
+| 05.11.2013 | 01.01.2014 | § 3 Abs. 1 | geändert | - |
+| 05.11.2013 | 01.01.2014 | § 3 Abs. 2, lit. a) | geändert | - |
+| 05.11.2013 | 01.01.2014 | § 3 Abs. 3 | geändert | - |
+| 05.11.2013 | 01.01.2014 | § 3 Abs. 4 | geändert | - |
+| 05.11.2013 | 01.01.2014 | § 3 Abs. 5 | geändert | - |
+| 05.11.2013 | 01.01.2014 | § 3 Abs. 7 | geändert | - |
+| 05.11.2013 | 01.01.2014 | § 4 | Titel geändert | - |
+| 05.11.2013 | 01.01.2014 | § 4 Abs. 3 | geändert | - |
+| 05.11.2013 | 01.01.2014 | § 5 | Titel geändert | - |
+| 05.11.2013 | 01.01.2014 | § 5 Abs. 1 | geändert | - |
+| 05.11.2013 | 01.01.2014 | § 5 Abs. 3 | aufgehoben | - |
+| 05.11.2013 | 01.01.2014 | § 5 Abs. 4 | eingefügt | - |
+| 05.11.2013 | 01.01.2014 | § 6 Abs. 1 | geändert | - |
+| 05.11.2013 | 01.01.2014 | § 6 Abs. 3 | geändert | - |
+| 05.11.2013 | 01.01.2014 | § 6 Abs. 4 | geändert | - |
+| 05.11.2013 | 01.01.2014 | § 6 Abs. 5 | geändert | - |
+| 05.11.2013 | 01.01.2014 | § 7 | Titel geändert | - |
+| 05.11.2013 | 01.01.2014 | § 7 Abs. 1 | geändert | - |
+| 05.11.2013 | 01.01.2014 | § 7 Abs. 2 | geändert | - |
+| 05.11.2013 | 01.01.2014 | § 7 Abs. 4 | geändert | - |
+| 05.11.2013 | 01.01.2014 | § 8 Abs. 1 | geändert | - |
+| 05.11.2013 | 01.01.2014 | § 9 Abs. 1 | geändert | - |
+| 05.11.2013 | 01.01.2014 | § 9 Abs. 2 | aufgehoben | - |
+| 05.11.2013 | 01.01.2014 | § 9 Abs. 3 | geändert | - |
+| 05.11.2013 | 01.01.2014 | § 10 Abs. 2 | geändert | - |
+| 05.11.2013 | 01.01.2014 | § 11 | totalrevidiert | - |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 11.06.1991 | 01.10.1991 | Erstfassung | KB 15.06.1991 |
+| Erlasstitel | 09.12.2008 | 01.01.2009 | geändert | - |
+| § 1 Abs. 1 | 05.11.2013 | 01.01.2014 | geändert | - |
+| § 1 Abs. 2 | 05.11.2013 | 01.01.2014 | aufgehoben | - |
+| § 2 | 05.11.2013 | 01.01.2014 | totalrevidiert | - |
+| § 3 Abs. 1 | 05.11.2013 | 01.01.2014 | geändert | - |
+| § 3 Abs. 2, lit. a) | 05.11.2013 | 01.01.2014 | geändert | - |
+| § 3 Abs. 3 | 05.11.2013 | 01.01.2014 | geändert | - |
+| § 3 Abs. 4 | 05.11.2013 | 01.01.2014 | geändert | - |
+| § 3 Abs. 5 | 05.11.2013 | 01.01.2014 | geändert | - |
+| § 3 Abs. 7 | 05.11.2013 | 01.01.2014 | geändert | - |
+| § 4 | 05.11.2013 | 01.01.2014 | Titel geändert | - |
+| § 4 Abs. 3 | 05.11.2013 | 01.01.2014 | geändert | - |
+| § 5 | 05.11.2013 | 01.01.2014 | Titel geändert | - |
+| § 5 Abs. 1 | 05.11.2013 | 01.01.2014 | geändert | - |
+| § 5 Abs. 3 | 05.11.2013 | 01.01.2014 | aufgehoben | - |
+| § 5 Abs. 4 | 05.11.2013 | 01.01.2014 | eingefügt | - |
+| § 6 Abs. 1 | 05.11.2013 | 01.01.2014 | geändert | - |
+| § 6 Abs. 3 | 05.11.2013 | 01.01.2014 | geändert | - |
+| § 6 Abs. 4 | 05.11.2013 | 01.01.2014 | geändert | - |
+| § 6 Abs. 5 | 05.11.2013 | 01.01.2014 | geändert | - |
+| § 7 | 05.11.2013 | 01.01.2014 | Titel geändert | - |
+| § 7 Abs. 1 | 05.11.2013 | 01.01.2014 | geändert | - |
+| § 7 Abs. 2 | 05.11.2013 | 01.01.2014 | geändert | - |
+| § 7 Abs. 4 | 05.11.2013 | 01.01.2014 | geändert | - |
+| § 8 Abs. 1 | 05.11.2013 | 01.01.2014 | geändert | - |
+| § 9 Abs. 1 | 05.11.2013 | 01.01.2014 | geändert | - |
+| § 9 Abs. 2 | 05.11.2013 | 01.01.2014 | aufgehoben | - |
+| § 9 Abs. 3 | 05.11.2013 | 01.01.2014 | geändert | - |
+| § 10 Abs. 2 | 05.11.2013 | 01.01.2014 | geändert | - |
+| § 11 | 05.11.2013 | 01.01.2014 | totalrevidiert | - |
+
+[^1]: § 5 Abs. 1: Bei Anerkennungspreisen darf die Preissumme im Einzelfall die Höhe der Preissumme des Kulturpreises der Stadt Basel nicht überschreiten (Fussnote ist Bestandteil des Erlasses).
