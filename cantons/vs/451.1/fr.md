@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "451.1"
 title: "Gesetz über den Natur- und Heimatschutz"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/94621/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/94623/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18760"
 format: "pdf"
 ---
@@ -384,6 +384,10 @@ sur la dissémination dans l’environnement.
 2
 La lutte contre les organismes envahissants est organisée et réalisée en étroite
 collaboration et d’entente avec les communes concernées.
+3
+Les autorités compétentes ou le tiers mandaté ont droit au libre accès sur le
+domaine privé pour toutes les tâches découlant de la lutte contre les
+organismes envahissants, après information publique.5
 Art. 18
 Liaison et équilibre écologiques
 Le canton et les communes, veillent, dans le cadre de l'aménagement du
@@ -725,8 +729,9 @@ de travaux non soumis à autorisation de construire.
 3
 En cas d’inexécution d’un ordre de rétablissement des lieux, l’autorité
 compétente ordonne ou prend, à l’échéance du délai imparti, les mesures
-nécessaires aux frais du défaillant. Le défaillant peut en outre être tenu de
-fournir une compensation appropriée lorsque le dommage ne peut être réparé.
+nécessaires aux frais du défaillant. L’autorité peut exiger que ce dernier fasse
+l’avance des frais prévisibles. Le défaillant peut en outre être tenu de fournir
+une compensation appropriée lorsque le dommage ne peut être réparé.5
 4
 Lorsqu’une autorité n’exécute pas ses tâches, le département ordonne ou
 prend les mesures nécessaires aux frais de la défaillante.
@@ -768,22 +773,32 @@ législation cantonale sur les constructions.
 6
 Les gains illicites seront confisqués conformément à l'article 59 du Code
 pénal suisse.
-Art. 35 4
+Art. 34bis 5
 1
+
+Police
+
+Les polices cantonale et municipale prêtent leur aide aux autorités chargées
+de l’application de la présente loi qui le demandent.
+
+451.1
+- 13 En particulier, elles enquêtent, de leur propre initiative, sur des infractions
+ainsi que sur mandat des autorités.
+2
+
+Art. 35 4
 
 Procédure
 
-La LPJA est applicable dans la mesure où la procédure n'est pas réglée par
-les dispositions fédérales ou par celles figurant dans les procédures décisives.
+1
+
+La loi sur la procédure et la juridiction administratives (LPJA) est applicable
+dans la mesure où la procédure n’est pas réglée par les dispositions fédérales
+ou par celles des procédures décisives. 5
 2
 Abrogé
-
-451.1
-- 13 Art. 36
+Art. 36 4
 Abrogé
-
-4
-
 Art. 37 4
 Abrogé
 
@@ -827,7 +842,9 @@ les mots «24 LPN» et «24a LPN» sont supprimés.
 La loi d'application du code civil suisse du 24 mars 1998 est modifiée
 comme suit:
 art. 215 al. 1 let. a): les mots «et de l'article 186» sont supprimés.
-Art. 41
+
+451.1
+- 14 Art. 41
 Votation populaire et entrée en vigueur
 1
 La présente loi est soumise au référendum facultatif.
@@ -837,9 +854,7 @@ Ainsi adopté en deuxième lecture au Grand Conseil, à Sion, le 13 novembre
 1998.
 Le président du Grand Conseil: François Gay
 Les secrétaires: Grégoire Dayer, Hans-Peter Constantin
-
-451.1
-- 14 Intitulé et modifications
+Intitulé et modifications
 
 Publication
 
@@ -866,6 +881,11 @@ le protection de l'environnement (LcPE) du
 Modification du 14.09.2011
 BO No 38/2011
 52/2011
+5
+Modification du 16 mai 2013 (loi cantonale BO No 36/2013, BO
+sur la protection des eaux du 16 mai 2013, art.
+No 52/2013
+51)
 1
 
 Powered by TCPDF (www.tcpdf.org)
@@ -878,3 +898,4 @@ vigueur
 
 26.04.2011
 1.01.2012
+01.01.14
