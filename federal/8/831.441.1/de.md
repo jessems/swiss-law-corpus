@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/543_543_543"
 title: "Verordnung vom 18. April 1984 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVV 2)"
 short: "BVV 2"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/543_543_543/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-543_543_543-20130101-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/543_543_543/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-543_543_543-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 831.441.1
 
 (BVV 2)
-vom 18. April 1984 (Stand am 1. Januar 2013)
+vom 18. April 1984 (Stand am 1. Januar 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 97 Absatz 1 des Bundesgesetzes vom 25. Juni 19821
@@ -607,9 +607,9 @@ c.32 für den Zeitraum vom 1. Januar 2004 bis zum 31. Dezember 2004: mindestens 
 d.33 für den Zeitraum vom 1. Januar 2005 bis zum 31. Dezember 2007: mindestens mit 2,5 Prozent;
 e.34 für den Zeitraum vom 1. Januar 2008 bis zum 31. Dezember 2008: mindestens mit 2,75 Prozent;
 f.35 für den Zeitraum vom 1. Januar 2009 bis zum 31. Dezember 2011: mindestens mit 2 Prozent;
-g.36 für den Zeitraum ab 1. Januar 2012: mindestens mit 1,5 Prozent.
-Art. 12a–12b37
-
+g.36 für den Zeitraum vom 1. Januar 2012 bis zum 31. Dezember 2013: mindestens mit 1,5 Prozent;
+h.37 für den Zeitraum ab 1. Januar 2014: mindestens mit 1,75 Prozent.
+Art. 12a–12b38
 30
 31
 32
@@ -618,6 +618,7 @@ Art. 12a–12b37
 35
 36
 37
+38
 
 10
 
@@ -633,8 +634,10 @@ Eingefügt durch Ziff. I der V vom 5. Sept. 2007 (AS 2007 4441). Fassung gemäss
 der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5189).
 Eingefügt durch Ziff. I der V vom 22. Okt. 2008 (AS 2008 5189). Fassung gemäss Ziff. I
 der V vom 2. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5035).
-Eingefügt durch Ziff. I der V vom 2. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5035).
+Eingefügt durch Ziff. I der V vom 2. Nov. 2011 (AS 2011 5035). Fassung gemäss Ziff. I
+der V vom 30. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4141).
+Eingefügt durch Ziff. I der V vom 30. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4141).
 Eingefügt durch Ziff. I der V vom 23. Okt. 2002 (AS 2002 3904). Aufgehoben durch
 Ziff. I der V vom 18. Aug. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 4279 4653).
 
@@ -649,10 +652,10 @@ Massgebendes Alter für die Berechnung der Altersgutschrift
 
 Das für die Berechnung der Altersgutschrift massgebende Alter des Versicherten
 ergibt sich aus der Differenz zwischen dem laufenden Kalenderjahr und dem Geburtsjahr.
-Art. 1438
+Art. 1439
 
 Das Alterskonto invalider Versicherter
-(Art. 15, 34 Abs. 1 Bst. b BVG und 18 FZG39)40
+(Art. 15, 34 Abs. 1 Bst. b BVG und 18 FZG40)41
 
 1 Die Vorsorgeeinrichtung muss das Alterskonto eines Invaliden, dem sie eine Rente
 
@@ -665,7 +668,7 @@ Berechnungsgrundlage für die Altersgutschriften während der Invalidität.
 
 invalid ist, so hat er Anspruch auf eine Freizügigkeitsleistung in der Höhe seines
 weitergeführten Altersguthabens.
-Art. 1541
+Art. 1542
 
 Vorgehen bei Teilinvalidität
 (Art. 15 und 34 Abs. 1 Bst. b BVG)
@@ -699,13 +702,13 @@ entfallendes Altersguthaben
 
 handeln. Das auf die weitergeführte Erwerbstätigkeit entfallende Altersguthaben ist
 dem Altersguthaben eines voll erwerbstätigen Versicherten gleichgestellt und wird
-bei Beendigung des Arbeitsverhältnisses nach den Artikeln 3–5 des FZG42 behandelt.
+bei Beendigung des Arbeitsverhältnisses nach den Artikeln 3–5 des FZG43 behandelt.
 
-38
 39
 40
 41
 42
+43
 
 Siehe auch die SchlB der Änd. vom 18. Aug. 2004 am Ende dieses Erlasses.
 SR 831.42
@@ -723,19 +726,19 @@ Art. 16
 Alters-, Hinterlassenen- und Invalidenversicherung
 
 Bestimmung der Freizügigkeitsleistung nach dem Obligatorium
-(Art. 15 BVG und 18 FZG43)44
+(Art. 15 BVG und 18 FZG44)45
 
 1 Bei der Übertragung der Freizügigkeitsleistung muss die Vorsorgeeinrichtung das
 
 nach dem BVG erworbene Altersguthaben gesondert angeben. Hat der Versicherte
 das 50. Altersjahr erreicht, muss sie auch den Stand des Altersguthabens zu diesem
-Zeitpunkt angeben …45.
+Zeitpunkt angeben …46.
 2 Als Bestandteile des nach dem BVG erworbenen Altersguthabens gelten auch die
 
 Zinsen, die sich aus einem Zinssatz ergeben, der über dem Mindestzinssatz nach
-Artikel 12 liegt.46
+Artikel 12 liegt.47
 
-3a. Abschnitt:47 Auflösung von Verträgen
+3a. Abschnitt:48 Auflösung von Verträgen
 Art. 16a
 
 Berechnung des Deckungskapitals
@@ -743,22 +746,21 @@ Berechnung des Deckungskapitals
 
 1 Bei der Auflösung von Verträgen zwischen Versicherungseinrichtungen und Vor-
 
-sorgeeinrichtungen, die dem FZG48 unterstehen, entspricht das Deckungskapital dem
+sorgeeinrichtungen, die dem FZG49 unterstehen, entspricht das Deckungskapital dem
 Betrag, den die Versicherungseinrichtung beim Abschluss eines neuen Vertrags im
 gleichen Zeitpunkt für den gleichen Versicherten- und Rentnerbestand mit den
 gleichen Leistungen von der Vorsorgeeinrichtung verlangen würde. Vertragsabschlusskosten für einen Neuabschluss werden nicht mitgerechnet. Der technische
-Zinssatz entspricht höchstens dem oberen Grenzwert nach Artikel 8 der Freizügigkeitsverordnung vom 3. Oktober 199449.
+Zinssatz entspricht höchstens dem oberen Grenzwert nach Artikel 8 der Freizügigkeitsverordnung vom 3. Oktober 199450.
 2 Versicherungseinrichtungen, welche das Geschäft der beruflichen Vorsorge betrei-
 
 ben, müssen die Berechnung des Deckungskapitals gemäss Absatz 1 regeln und die
-Regelung von der Eidgenössischen Finanzmarktaufsicht50 genehmigen lassen.
+Regelung von der Eidgenössischen Finanzmarktaufsicht51 genehmigen lassen.
 3 Die
 
 Vorsorgeeinrichtung, welche Rentner an eine andere Vorsorgeeinrichtung
 abgibt, muss dieser sämtliche Auskünfte erteilen, welche diese zur Berechnung und
 Ausrichtung der Leistungen benötigt.
 
-43
 44
 45
 46
@@ -766,6 +768,7 @@ Ausrichtung der Leistungen benötigt.
 48
 49
 50
+51
 
 12
 
@@ -800,11 +803,11 @@ die laufenden Renten entsprechend den bisherigen reglementarischen Bestimmungen
 weiter aus.
 
 4. Abschnitt: Versicherungsleistungen
-Art. 1751
-Art. 1852
+Art. 1752
+Art. 1853
 
 Koordinierter Lohn für die Berechnung der Hinterlassenenund Invalidenleistungen
-(Art. 24 Abs. 4 und 34 Abs. 1 Bst. a BVG)53
+(Art. 24 Abs. 4 und 34 Abs. 1 Bst. a BVG)54
 
 1 Im Todesfall oder bei Eintritt der Invalidität entspricht der koordinierte Lohn wäh-
 
@@ -819,12 +822,12 @@ angefallenen Lohnes bestimmt.
 3 War der Versicherte während des Jahres vor dem Versicherungsfall wegen Krank-
 
 heit, Unfall oder aus ähnlichen Gründen nicht voll erwerbsfähig, so wird der koordinierte Jahreslohn aufgrund des Lohnes bei voller Erwerbsfähigkeit berechnet.
-Art. 1954
+Art. 1955
 
-51
 52
 53
 54
+55
 
 Aufgehoben durch Ziff. I der V vom 18. Aug. 2004, mit Wirkung seit 1. Jan. 2005
 (AS 2004 4279 4653).
@@ -844,7 +847,7 @@ Alters-, Hinterlassenen- und Invalidenversicherung
 Anspruch des Ehegatten bei Scheidung und der Partnerin
 oder des Partners bei gerichtlicher Auflösung der eingetragenen
 Partnerschaft auf Hinterlassenenleistungen
-(Art. 19 Abs. 3 und 19a BVG)55
+(Art. 19 Abs. 3 und 19a BVG)56
 
 1 Der geschiedene Ehegatte ist nach dem Tod seines früheren Ehegatten der Witwe
 
@@ -855,7 +858,7 @@ die Ehe mindestens zehn Jahre gedauert hat; und
 
 b.
 
-dem geschiedenen Ehegatten im Scheidungsurteil eine Rente oder eine Kapitalabfindung für eine lebenslängliche Rente zugesprochen wurde.56
+dem geschiedenen Ehegatten im Scheidungsurteil eine Rente oder eine Kapitalabfindung für eine lebenslängliche Rente zugesprochen wurde.57
 
 1bis Bei gerichtlicher Auflösung der eingetragenen Partnerschaft ist die ehemalige
 eingetragene Partnerin oder der ehemalige eingetragene Partner beim Tod seiner
@@ -869,28 +872,28 @@ die eingetragene Partnerschaft mindestens zehn Jahre gedauert hat; und
 b.
 
 der ehemaligen Partnerin oder dem ehemaligen Partner im Auflösungsurteil
-eine Rente oder eine Kapitalabfindung für eine lebenslängliche Rente zugesprochen wurde.57
+eine Rente oder eine Kapitalabfindung für eine lebenslängliche Rente zugesprochen wurde.58
 
 2 Die Leistungen der Vorsorgeeinrichtung können jedoch um jenen Betrag gekürzt
 
 werden, um den sie zusammen mit den Leistungen der übrigen Versicherungen,
 insbesondere AHV und IV, den Anspruch aus dem Scheidungsurteil oder dem Urteil
-über die Auflösung der eingetragenen Partnerschaft übersteigen.58
-Art. 20a59
+über die Auflösung der eingetragenen Partnerschaft übersteigen.59
+Art. 20a60
 
 Von der versicherten Person einbezahlte Beiträge
 (Art. 20a Abs. 1 Bst. c BVG)
 
 Unter die von der versicherten Person einbezahlten Beiträge nach Artikel 20a Absatz 1 Buchstabe c BVG fallen auch die von ihr geleisteten Einkaufssummen.
 
-55
-
 56
-57
 
+57
 58
 
 59
+
+60
 
 14
 
@@ -910,7 +913,7 @@ Eingefügt durch Ziff. I der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005
 BVV 2
 
 5. Abschnitt: …
-Art. 21–2360
+Art. 21–2361
 
 6. Abschnitt:
 Überentschädigung und Koordination mit anderen
@@ -918,7 +921,7 @@ Sozialversicherungen
 Art. 24
 
 Ungerechtfertigte Vorteile
-(Art. 34a BVG)61
+(Art. 34a BVG)62
 
 1 Die Vorsorgeeinrichtung kann die Hinterlassenen- und Invalidenleistungen kürzen,
 
@@ -930,22 +933,22 @@ ausgerichtet werden, wie Renten oder Kapitalleistungen mit ihrem Rentenumwandlun
 mit Ausnahme von Hilflosenentschädigungen, Abfindungen und ähnlichen Leistungen. Bezügern von Invalidenleistungen wird überdies das weiterhin erzielte oder
 zumutbarerweise noch erzielbare Erwerbs- oder Ersatzeinkommen angerechnet, mit
 Ausnahme des Zusatzeinkommens, welches während der Teilnahme an Massnahmen zur Wiedereingliederung nach Artikel 8a des Bundesgesetzes vom 19. Juni
-195962 über die Invalidenversicherung erzielt wird.63
+195963 über die Invalidenversicherung erzielt wird.64
 2bis Nach Erreichen des AHV-Rentenalters gelten auch Altersleistungen in- und
 ausländischer Sozialversicherungen und Vorsorgeeinrichtungen, mit Ausnahme von
 Hilflosenentschädigungen, Abfindungen und ähnlichen Leistungen als anrechenbare
 Einkünfte. Die Vorsorgeeinrichtung kann ihre Leistungen kürzen, soweit sie zusammen mit andern anrechenbaren Einkünften 90 Prozent des Betrags übersteigen,
 der bei einer Überentschädigungsberechnung unmittelbar vor dem Rentenalter als
 mutmasslich entgangener Verdienst zu betrachten war. Dieser Betrag muss dem
-Teuerungszuwachs zwischen dem Erreichen des Rentenalters und dem Berechnungszeitpunkt angepasst werden. Die Verordnung vom 16. September 198764 über
-die Anpassung der laufenden Hinterlassenen- und Invalidenrenten an die Preisentwicklung ist sinngemäss anwendbar.65
+Teuerungszuwachs zwischen dem Erreichen des Rentenalters und dem Berechnungszeitpunkt angepasst werden. Die Verordnung vom 16. September 198765 über
+die Anpassung der laufenden Hinterlassenen- und Invalidenrenten an die Preisentwicklung ist sinngemäss anwendbar.66
 
-60
 61
 62
 63
 64
 65
+66
 
 Aufgehoben durch Ziff. I der V vom 18. Aug. 2004, mit Wirkung seit 1. Jan. 2005
 (AS 2004 4279 4653).
@@ -967,7 +970,7 @@ Alters-, Hinterlassenen- und Invalidenversicherung
 3 Die Einkünfte der Witwe oder des Witwers oder der überlebenden eingetragenen
 
 Partnerin oder des überlebenden eingetragenen Partners und der Waisen werden
-zusammengerechnet.66
+zusammengerechnet.67
 4 Der Leistungsberechtigte muss der Vorsorgeeinrichtung über alle anrechenbaren
 
 Einkünfte Auskunft geben.
@@ -975,10 +978,10 @@ Einkünfte Auskunft geben.
 
 zung jederzeit überprüfen und ihre Leistungen anpassen, wenn die Verhältnisse sich
 wesentlich ändern.
-Art. 2567
+Art. 2568
 
 Koordination mit der Unfall- und Militärversicherung
-(Art. 34a BVG)68
+(Art. 34a BVG)69
 
 1 Ist die Unfallversicherung oder die Militärversicherung für den gleichen Versiche-
 
@@ -989,21 +992,20 @@ Artikel 24 kürzen.
 Vorsorgeeinrichtung ist nicht verpflichtet, Leistungsverweigerungen oder
 -kürzungen der Unfallversicherung oder der Militärversicherung auszugleichen,
 wenn diese die Leistungsverweigerungen oder -kürzungen nach Artikel 21 des
-Bundesgesetzes vom 6. Oktober 200069 über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG), Artikel 37 und 39 des Bundesgesetzes vom 20. März
-198170 über die Unfallversicherung, Artikel 65 oder 66 des Bundesgesetzes vom 19.
-Juni 199271 über die Militärversicherung vorgenommen haben.72
-3 …73
+Bundesgesetzes vom 6. Oktober 200070 über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG), Artikel 37 und 39 des Bundesgesetzes vom 20. März
+198171 über die Unfallversicherung, Artikel 65 oder 66 des Bundesgesetzes vom 19.
+Juni 199272 über die Militärversicherung vorgenommen haben.73
+3 …74
 
-Art. 2674
+Art. 2675
 
 Krankengelder als Lohnersatz
-(Art. 34a Abs. 1 und 26 Abs. 2 BVG)75
+(Art. 34a Abs. 1 und 26 Abs. 2 BVG)76
 
 Die Vorsorgeeinrichtung kann den Anspruch auf Invalidenleistung bis zur Erschöpfung des Taggeldanspruchs aufschieben, wenn:
 
-66
-
 67
+
 68
 69
 70
@@ -1012,6 +1014,7 @@ Die Vorsorgeeinrichtung kann den Anspruch auf Invalidenleistung bis zur Erschöp
 73
 74
 75
+76
 
 16
 
@@ -1045,7 +1048,7 @@ b.
 
 die Taggeldversicherung vom Arbeitgeber mindestens zur Hälfte mitfinanziert wurde.
 
-7. Abschnitt:76 Rückgriff
+7. Abschnitt:77 Rückgriff
 Art. 27
 
 Subrogation
@@ -1084,7 +1087,7 @@ Dritten für den gleichen Zeitraum geschuldeten Ersatz den entsprechenden Schade
 sicherten Person, ihren Hinterlassenen und weiteren Begünstigten nach Artikel 20a
 BVG gewahrt. Kann nur ein Teil des vom Dritten geschuldeten Ersatzes eingebracht
 werden, so sind daraus zuerst die Ansprüche der versicherten Person, ihrer Hinterlassenen und weiterer Begünstigter nach Artikel 20a BVG zu befriedigen.
-76
+77
 
 Eingefügt durch Ziff. I der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4279 4653).
@@ -1121,7 +1124,7 @@ Einschränkung des Rückgriffs
 1 Ein Rückgriffsrecht gegen den Ehegatten oder die eingetragene Partnerin oder den
 
 eingetragenen Partner der versicherten Person, deren Verwandte in auf- und absteigender Linie oder mit ihr in gemeinsamem Haushalt lebende Personen steht der
-Vorsorgeeinrichtung nur zu, wenn sie den Versicherungsfall absichtlich oder grobfahrlässig herbeigeführt haben.77
+Vorsorgeeinrichtung nur zu, wenn sie den Versicherungsfall absichtlich oder grobfahrlässig herbeigeführt haben.78
 2 Die gleiche Einschränkung gilt für den Rückgriffsanspruch aus einem Berufsunfall
 
 gegen den Arbeitgeber der versicherten Person, gegen dessen Familienangehörige
@@ -1129,7 +1132,7 @@ und gegen dessen Arbeitnehmerinnen und Arbeitnehmer.
 3 Die Einschränkung des Rückgriffsrechts der Vorsorgeeinrichtung entfällt, wenn
 
 und soweit die Person, gegen welche Rückgriff genommen wird, obligatorisch
-haftpflichtversichert ist.78
+haftpflichtversichert ist.79
 Art. 27d
 
 Verträge
@@ -1137,12 +1140,12 @@ Verträge
 
 Die Vorsorgeeinrichtung, der das Rückgriffsrecht nach Artikel 34b BVG zusteht,
 kann mit Sozialversicherungen, denen das Rückgriffsrecht nach Artikeln 72–75
-ATSG79 zusteht und mit anderen Beteiligten Vereinbarungen treffen, um die Erledigung der Regressfälle zu vereinfachen.
-
-77
+ATSG80 zusteht und mit anderen Beteiligten Vereinbarungen treffen, um die Erledigung der Regressfälle zu vereinfachen.
 
 78
+
 79
+80
 
 18
 
@@ -1162,7 +1165,7 @@ Verhältnis zwischen Vorsorgeeinrichtung
 und rückgriffsberechtigten Sozialversicherungen
 (Art. 34b BVG)
 
-Ist die Vorsorgeeinrichtung nebst anderen Sozialversicherungen am Rückgriff gemäss Artikel 34b BVG bzw. Artikel 72 ff. ATSG80 beteiligt, besteht unter ihnen
+Ist die Vorsorgeeinrichtung nebst anderen Sozialversicherungen am Rückgriff gemäss Artikel 34b BVG bzw. Artikel 72 ff. ATSG81 beteiligt, besteht unter ihnen
 Gesamtgläubigerschaft. Die Versicherungen sind einander im Verhältnis der von
 ihnen zu erbringenden kongruenten Leistungen ausgleichspflichtig.
 Art. 27f
@@ -1189,27 +1192,27 @@ d.
 
 durch die AHV/IV.
 
-8. Abschnitt:81 Verfahren bei Teil- oder Gesamtliquidation
+8. Abschnitt:82 Verfahren bei Teil- oder Gesamtliquidation
 Art. 27g
 
 Anspruch auf freie Mittel bei Teil- oder Gesamtliquidation
-(Art. 53d Abs. 1 BVG und Art. 23 Abs. 1 FZG82)83
+(Art. 53d Abs. 1 BVG und Art. 23 Abs. 1 FZG83)84
 
 1 Bei einer Teil- oder Gesamtliquidation besteht bei einem individuellen Austritt ein
 
-individueller Anspruch, bei einem kollektiven Austritt ein individueller oder kollektiver Anspruch auf einen Anteil der freien Mittel.84
+individueller Anspruch, bei einem kollektiven Austritt ein individueller oder kollektiver Anspruch auf einen Anteil der freien Mittel.85
 1bis Die Vorsorgeeinrichtungen, welche die Anforderungen der Vollkapitalisierung
 erfüllen, weisen freie Mittel aus, wenn die Wertschwankungsreserven ihren Zielwert
 erreicht haben. Für die Berechnung der freien Mittel muss sich die Einrichtung auf
 eine kaufmännische und technische Bilanz mit Erläuterungen abstützen, aus denen
-die tatsächliche finanzielle Lage deutlich hervorgeht.85
+die tatsächliche finanzielle Lage deutlich hervorgeht.86
 
-80
 81
 82
 83
 84
 85
+86
 
 SR 830.1
 Eingefügt durch Ziff. I der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005
@@ -1231,7 +1234,7 @@ Alters-, Hinterlassenen- und Invalidenversicherung
 2 Bei wesentlichen Änderungen der Aktiven oder der Passiven zwischen dem Stich-
 
 tag der Teilliquidation oder der Gesamtliquidation und der Übertragung der Mittel
-sind die zu übertragenden freien Mittel entsprechend anzupassen.86
+sind die zu übertragenden freien Mittel entsprechend anzupassen.87
 3 Die versicherungstechnischen Fehlbeträge werden nach Artikel 44 ermittelt. Ein
 
 allfälliger Abzug eines versicherungstechnischen Fehlbetrages erfolgt individuell bei
@@ -1250,7 +1253,7 @@ kollektiver anteilsmässiger Anspruch auf die Rückstellungen und Schwankungsres
 zu tragen, den das austretende Kollektiv zur Bildung der Rückstellungen und
 Schwankungsreserven geleistet hat. Der Anspruch auf Rückstellungen besteht jedoch nur, soweit auch versicherungstechnische Risiken übertragen werden. Der
 Anspruch auf Schwankungsreserven entspricht anteilsmässig dem Anspruch auf das
-Spar- und Deckungskapital.87
+Spar- und Deckungskapital.88
 2 Über einen kollektiven Anspruch auf Rückstellungen und Schwankungsreserven
 
 bei einem kollektiven Austritt entscheidet das paritätische Organ oder das zuständige
@@ -1264,15 +1267,15 @@ jedem Fall kollektiv an die neue Vorsorgeeinrichtung zu übertragen.
 
 tag der Teilliquidation oder der Gesamtliquidation und der Übertragung der Mittel
 sind die zu übertragenden Rückstellungen und Schwankungsreserven entsprechend
-anzupassen.88
+anzupassen.89
 5 Der kollektive Anspruch auf Rückstellungen und Schwankungsreserven besteht
 
 nicht, wenn die Teil- oder Gesamtliquidation der Vorsorgeeinrichtung durch die
 Gruppe, welche kollektiv austritt, verursacht wurde.
 
-86
 87
 88
+89
 
 20
 
@@ -1287,7 +1290,7 @@ Fassung gemäss Ziff. I der V vom 1. April 2009, in Kraft seit 1. Juni 2009
 
 BVV 2
 
-9. Abschnitt:89 Aufbewahrung von Vorsorgeunterlagen
+9. Abschnitt:90 Aufbewahrung von Vorsorgeunterlagen
 Art. 27i
 
 Pflicht zur Aufbewahrung von Vorsorgeunterlagen
@@ -1307,7 +1310,7 @@ b.
 
 Unterlagen betreffend die Konten bzw. die Policen der versicherten Person;
 
-c.90 Unterlagen betreffend die relevanten Vorgänge während der Versicherungsdauer wie Einkäufe, Barauszahlungen sowie Auszahlungen von Vorbezügen
+c.91 Unterlagen betreffend die relevanten Vorgänge während der Versicherungsdauer wie Einkäufe, Barauszahlungen sowie Auszahlungen von Vorbezügen
 für Wohneigentum und Austrittsleistungen bei Scheidung oder Auflösung
 der eingetragenen Partnerschaft;
 d.
@@ -1345,8 +1348,8 @@ dem die versicherte Person ihr 100. Altersjahr vollendet hat oder vollendet hät
 
 sorgeunterlagen bei der bisherigen Vorsorgeeinrichtung zehn Jahre nach der Überweisung der Austrittsleistung der versicherten Person auf die neue Vorsorgeeinrichtung oder auf eine Einrichtung, welche Freizügigkeitskonten oder -policen führt.
 
-89
 90
+91
 
 Eingefügt durch Ziff. I der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4279 4653).
@@ -1464,7 +1467,7 @@ der Arbeitnehmer die geschuldeten Beiträge selbst bezahlen.
 2 Die Kosten für das Inkasso gehen zu Lasten des Arbeitnehmers.
 
 3. Kapitel: Organisation
-1. Abschnitt: Oberstes Organ91
+1. Abschnitt: Oberstes Organ92
 Art. 33
 (Art. 51 und 51a BVG)
 
@@ -1472,7 +1475,7 @@ Das oberste Organ einer Vorsorgeeinrichtung muss aus mindestens vier Mitgliedern
 bestehen. In begründeten Einzelfällen, insbesondere während einer Liquidation,
 kann die Aufsichtsbehörde ausnahmsweise weniger Mitglieder bewilligen.
 
-91
+92
 
 Fassung gemäss Ziff. I der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 3435).
@@ -1483,8 +1486,8 @@ Fassung gemäss Ziff. I der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2
 
 Alters-, Hinterlassenen- und Invalidenversicherung
 
-2. Abschnitt: Revisionsstelle92
-Art. 3493
+2. Abschnitt: Revisionsstelle93
+Art. 3494
 
 Unabhängigkeit
 (Art. 52a Abs. 1 BVG)
@@ -1533,8 +1536,8 @@ ligten Personen. Ist die Revisionsstelle eine Personengesellschaft oder eine jur
 Mitglieder des obersten Leitungs- oder Verwaltungsorgans und für andere Personen
 mit Entscheidfunktion.
 
-92
 93
+94
 
 24
 
@@ -1547,7 +1550,7 @@ Fassung gemäss Ziff. I der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2
 
 BVV 2
 
-Art. 3594
+Art. 3595
 
 Aufgaben
 (Art. 52c Abs. 1 Bst. b und c BVG)
@@ -1563,19 +1566,19 @@ Personen ihre Vermögensverhältnisse offenlegen.
 
 einrichtung ganz oder teilweise Dritten übertragen, so prüft die Revisionsstelle auch
 deren Tätigkeit ordnungsgemäss.
-Art. 35a95
+Art. 35a96
 
 Besondere Aufgaben bei Unterdeckung einer Vorsorgeeinrichtung
-(Art. 52c Abs. 1 und 2 BVG)96
+(Art. 52c Abs. 1 und 2 BVG)97
 
 1 Liegt
 
 eine Unterdeckung vor, so klärt die Revisionsstelle spätestens bei ihrer
 ordentlichen Prüfung ab, ob die Meldung an die Aufsichtsbehörde nach Artikel 44
 erfolgt ist. Bei fehlender Meldung erstattet sie der Aufsichtsbehörde unverzüglich
-Bericht.97
+Bericht.98
 
-2 Sie hält in ihrem jährlichen Bericht insbesondere fest:98
+2 Sie hält in ihrem jährlichen Bericht insbesondere fest:99
 
 a.
 
@@ -1596,11 +1599,11 @@ ob die Wirksamkeit der Massnahmen zur Behebung der Unterdeckung überwacht wird 
 
 konzept hin.
 
-94
 95
 96
 97
 98
+99
 
 Fassung gemäss Ziff. I der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 3435).
@@ -1616,7 +1619,7 @@ Fassung gemäss Ziff. I der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2
 25
 
 831.441.1
-Art. 3699
+Art. 36100
 
 Alters-, Hinterlassenen- und Invalidenversicherung
 
@@ -1649,13 +1652,13 @@ ihr Mandat abläuft; oder
 c.
 
 ihr die Zulassung nach dem Revisionsaufsichtsgesetz vom 16. Dezember
-2005100 entzogen wurde.
+2005101 entzogen wurde.
 
-3. Abschnitt: Experte für berufliche Vorsorge101
-Art. 37102
-Art. 38103
-Art. 39104
-Art. 40105
+3. Abschnitt: Experte für berufliche Vorsorge102
+Art. 37103
+Art. 38104
+Art. 39105
+Art. 40106
 
 Unabhängigkeit
 (Art. 52a Abs. 1 BVG)
@@ -1664,13 +1667,13 @@ Unabhängigkeit
 
 und seine Empfehlungen müssen objektiv gebildet worden sein. Die Unabhängigkeit
 darf weder tatsächlich noch dem Anschein nach beeinträchtigt sein.
-99
 100
 101
 102
 103
 104
 105
+106
 
 26
 
@@ -1736,29 +1739,29 @@ Entscheidfunktion.
 Art. 41
 
 Verhältnis zur Aufsichtsbehörde
-(Art. 52e, 62 Abs. 1 und 62a BVG)106
+(Art. 52e, 62 Abs. 1 und 62a BVG)107
 
 Der Experte muss bei der Ausübung seines Mandates die Weisungen der Aufsichtsbehörde befolgen. Er muss die Aufsichtsbehörde unverzüglich orientieren, wenn die
 Lage der Vorsorgeeinrichtung ein rasches Einschreiten erfordert oder wenn sein
 Mandat abläuft.
-Art. 41a107
+Art. 41a108
 
 Besondere Aufgaben bei Unterdeckung einer Vorsorgeeinrichtung
-(Art. 52e und 65d BVG)108
+(Art. 52e und 65d BVG)109
 
 1 Liegt eine Unterdeckung vor, erstellt der Experte jährlich einen versicherungstech-
 
 nischen Bericht.
 
-106
+107
 
 Fassung gemäss Ziff. I der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 3435).
 Eingefügt durch Ziff. I der V vom 27. Okt. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4643).
-108 Fassung gemäss Ziff. I der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012
+109 Fassung gemäss Ziff. I der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 3435).
-107
+108
 
 27
 
@@ -1794,7 +1797,7 @@ a.
 
 der Experte für berufliche Vorsorge dies als notwendig erachtet, oder
 
-b.109 ihr weniger als hundert aktive Versicherte angehören, bei Vorsorgeeinrichtungen, die nach dem 31. Dezember 2005 errichtet worden sind, wenn ihr
+b.110 ihr weniger als hundert aktive Versicherte angehören, bei Vorsorgeeinrichtungen, die nach dem 31. Dezember 2005 errichtet worden sind, wenn ihr
 weniger als dreihundert aktive Versicherte angehören.
 2 Über Art und Ausmass der Rückdeckung entscheidet das nach den reglementari-
 
@@ -1804,10 +1807,10 @@ ein.
 4 Besteht die Rückdeckung in einer zusätzlichen Reserve, so ist diese gesondert aus-
 
 zuweisen.
-Art. 44110
+Art. 44111
 
 Unterdeckung
-(Art. 65, 65c, 65d Abs. 4 und 72a–72g BVG)111
+(Art. 65, 65c, 65d Abs. 4 und 72a–72g BVG)112
 
 1 Eine
 
@@ -1815,15 +1818,15 @@ Unterdeckung besteht, wenn am Bilanzstichtag das nach anerkannten
 Grundsätzen durch den Experten für berufliche Vorsorge berechnete versicherungstechnisch notwendige Vorsorgekapital nicht durch das dafür verfügbare Vorsorgevermögen gedeckt ist. Die Einzelheiten für die Ermittlung der Unterdeckung sind im
 Anhang festgelegt.
 
-109
+110
 
 Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 4279).
 Fassung gemäss Ziff. I der V vom 27. Okt. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4643).
-111 Fassung gemäss Ziff. I der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012
+112 Fassung gemäss Ziff. I der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 3435).
-110
+111
 
 28
 
@@ -1833,7 +1836,7 @@ BVV 2
 
 2 Vorsorgeeinrichtungen im System der Vollkapitalisierung sowie Vorsorgeeinrich-
 
-tungen im System der Teilkapitalisierung, die einen Ausgangsdeckungsgrad unterschreiten (Art. 72e BVG), müssen die Aufsichtsbehörde, den Arbeitgeber, die Versicherten sowie die Rentnerinnen und Rentner angemessen informieren:112
+tungen im System der Teilkapitalisierung, die einen Ausgangsdeckungsgrad unterschreiten (Art. 72e BVG), müssen die Aufsichtsbehörde, den Arbeitgeber, die Versicherten sowie die Rentnerinnen und Rentner angemessen informieren:113
 a.
 
 über die Unterdeckung, insbesondere über deren Ausmass und die Ursachen.
@@ -1855,7 +1858,7 @@ der Massnahmen. Diese Information muss periodisch erfolgen.
 die Vorsorgeeinrichtung zusätzlich darlegen, dass die Massnahmen nach Artikel 65d
 Absatz 3 Buchstaben a und b BVG für die Behebung der Unterdeckung ungenügend
 sind.
-Art. 44a113
+Art. 44a114
 
 Arbeitgeberbeitragsreserven mit Verwendungsverzicht bei
 Unterdeckung
@@ -1878,8 +1881,8 @@ Reserven zu entnehmen.
 
 Deckungsgrad mit und ohne Zurechnung dieser Reserve zum verfügbaren Vermögen.
 
-112
 113
+114
 
 Fassung gemäss Ziff. I der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 3435).
@@ -1889,7 +1892,7 @@ Eingefügt durch Ziff. I der V vom 27. Okt. 2004, in Kraft seit 1. Jan. 2005
 29
 
 831.441.1
-Art. 44b114
+Art. 44b115
 
 Alters-, Hinterlassenen- und Invalidenversicherung
 
@@ -1906,10 +1909,10 @@ Verwendungsverzicht zugunsten der Vorsorgeeinrichtung aufgelöst.
 
 Fall einer Teilliquidation der Vorsorgeeinrichtung in Unterdeckung ist die
 AGBR mit Verwendungsverzicht soweit zugunsten der Anspruchsberechtigten aufzulösen, als sie sich auf das zu übertragende, ungedeckte Vorsorgekapital bezieht.
-Art. 44c115
-Art. 45116
+Art. 44c116
+Art. 45117
 
-Art. 46117
+Art. 46118
 
 Leistungsverbesserungen von Sammel- und
 Gemeinschaftseinrichtungen bei nicht vollständig
@@ -1919,7 +1922,7 @@ geäufneten Wertschwankungsreserven
 1 Sammel-
 
 und Gemeinschaftseinrichtungen, die dem Freizügigkeitsgesetz vom
-17. Dezember 1993118 unterstellt sind, dürfen bei nicht vollständig geäufneten
+17. Dezember 1993119 unterstellt sind, dürfen bei nicht vollständig geäufneten
 Wertschwankungsreserven Leistungsverbesserungen gewähren, wenn:
 a.
 
@@ -1938,19 +1941,19 @@ Artikel 68a BVG.
 richtungen mit mehreren wirtschaftlich oder finanziell eng miteinander verbundenen
 Arbeitgebern.
 
-114
+115
 
 Eingefügt durch Ziff. I der V vom 27. Okt. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4643).
 Ursprünglich: Art. 44a. Eingefügt durch Ziff. I der V vom 23. Okt. 2002 (AS 2002 3904).
 Aufgehoben durch Ziff. I der V vom 10. und 22. Juni 2011, mit Wirkung seit 1. Jan. 2012
 (AS 2011 3435).
-116 Aufgehoben durch Ziff. I der V vom 10. und 22. Juni 2011, mit Wirkung seit 1. Jan. 2012
+117 Aufgehoben durch Ziff. I der V vom 10. und 22. Juni 2011, mit Wirkung seit 1. Jan. 2012
 (AS 2011 3435).
-117 Fassung gemäss Ziff. I der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012
+118 Fassung gemäss Ziff. I der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 3435).
-118 SR 831.42
-115
+119 SR 831.42
+116
 
 30
 
@@ -1958,39 +1961,38 @@ Aufgehoben durch Ziff. I der V vom 10. und 22. Juni 2011, mit Wirkung seit 1. Ja
 
 BVV 2
 
-2. Abschnitt: Rechnungswesen und Rechnungslegung119
-Art. 47120
+2. Abschnitt: Rechnungswesen und Rechnungslegung120
+Art. 47121
 
 Ordnungsmässigkeit
-(Art. 65a Abs. 5 und 71 Abs. 1 BVG)121
+(Art. 65a Abs. 5 und 71 Abs. 1 BVG)122
 
 1 Vorsorgeeinrichtungen sowie andere Einrichtungen, die nach ihrem Zweck der
 
 beruflichen Vorsorge dienen, wie Freizügigkeitseinrichtungen, Einrichtungen für
 anerkannte Vorsorgeformen nach Artikel 82 BVG, Anlagestiftungen, Auffangeinrichtung und Sicherheitsfonds, sind für die Erstellung der Jahresrechnung verantwortlich. Die Jahresrechnung besteht aus der Bilanz, der Betriebsrechnung und dem
-Anhang. Sie enthält die Vorjahreszahlen.122
+Anhang. Sie enthält die Vorjahreszahlen.123
 2 Die Vorsorgeeinrichtungen haben die Jahresrechnung nach den Fachempfehlungen
 
-zur Rechnungslegung Swiss GAAP FER 26123 in der Fassung vom 1. Januar 2004
+zur Rechnungslegung Swiss GAAP FER 26124 in der Fassung vom 1. Januar 2014
 aufzustellen und zu gliedern. Auf andere Einrichtungen, die nach ihrem Zweck der
-beruflichen Vorsorge dienen, finden die Fachempfehlungen sinngemäss Anwendung.124
+beruflichen Vorsorge dienen, finden die Fachempfehlungen sinngemäss Anwendung.125
 3 Der
 
 Anhang enthält ergänzende Angaben und Erläuterungen zur Vermögensanlage, zur Finanzierung und zu einzelnen Positionen der Bilanz und der Betriebsrechnung. Auf Ereignisse nach dem Bilanzstichtag ist einzugehen, wenn diese die
 Beurteilung der Lage der Vorsorgeeinrichtung erheblich beeinflussen.
 
-4 Im übrigen gelten die Artikel 957–964 des Obligationenrechts125 über die kaufmännische Buchführung.
+4 Im übrigen gelten die Artikel 957–964 des Obligationenrechts126 über die kaufmännische Buchführung.
 
-Art. 48126
+Art. 48127
 
 Bewertung
 (Art. 65a Abs. 5 und 71 Abs. 1 BVG)
 
 Die Aktiven und die Passiven sind nach den Fachempfehlungen zur Rechnungslegung Swiss GAAP FER 26 zu bewerten. Für die für versicherungstechnische
 Risiken notwendigen Rückstellungen ist der aktuelle Bericht des Experten für die
-berufliche Vorsorge nach Artikel 53 Absatz 2 BVG massgebend.
+berufliche Vorsorge nach Artikel 53 Absatz 2 BVG128 massgebend.
 
-119
 120
 121
 122
@@ -1998,6 +2000,8 @@ berufliche Vorsorge nach Artikel 53 Absatz 2 BVG massgebend.
 124
 125
 126
+127
+128
 
 Fassung gemäss Ziff. I der V vom 24. April 1996, in Kraft seit 1. Juli 1996
 (AS 1996 1494).
@@ -2008,17 +2012,18 @@ Fassung gemäss Ziff. I der V vom 24. März 2004, in Kraft seit 1. April 2004
 Fassung gemäss Ziff. I der V vom 24. März 2004, in Kraft seit 1. April 2004
 (AS 2004 1709).
 Siehe www.fer.ch/inhalt/home/home/news.html; Bezugsquelle der Publikation:
-Verlag SKV, Hans-Huberstr. 4, 8002 Zürich; http://verlagskv.ch
-Fassung gemäss Ziff. I der V vom 24. März 2004, in Kraft seit 1. April 2004
-(AS 2004 1709).
+Verlag SKV, Hans-Huber-Strasse 4, 8002 Zürich (www.verlagskv.ch).
+Fassung gemäss Ziff. I der V vom 13. Nov. 2013, in Kraft seit 1. Jan. 2013
+(AS 2013 4143).
 SR 220
 Fassung gemäss Ziff. I der V vom 24. März 2004, in Kraft seit 1. April 2004
 (AS 2004 1709).
+Dieser Art. wurde aufgehoben. Heute: nach Art. 52e BVG.
 
 31
 
 831.441.1
-Art. 48a127
+Art. 48a129
 
 Alters-, Hinterlassenen- und Invalidenversicherung
 
@@ -2039,9 +2044,9 @@ c.
 
 die Kosten für Marketing und Werbung;
 
-d.128 die Kosten für die Makler- und Brokertätigkeit;
-e.129 die Kosten für die Revisionsstelle und den Experten für berufliche Vorsorge;
-f.130 die Kosten für die Aufsichtsbehörden.
+d.130 die Kosten für die Makler- und Brokertätigkeit;
+e.131 die Kosten für die Revisionsstelle und den Experten für berufliche Vorsorge;
+f.132 die Kosten für die Aufsichtsbehörden.
 2 Die Verwaltungskosten sind nach den Regeln der Fachempfehlungen zur Rech-
 
 nungslegung Swiss GAAP FER 26 auszuweisen.
@@ -2050,15 +2055,25 @@ nungslegung Swiss GAAP FER 26 auszuweisen.
 ausgewiesen werden, so muss die Höhe des in diese Anlagen investierten Vermögens im Anhang der Jahresrechnung separat ausgewiesen werden. Die betreffenden
 Anlagen sind einzeln unter Angabe der ISIN (International Securities Identification
 Number), des Anbieters, des Produktenamens, des Bestandes und des Marktwertes
-per Stichtag aufzuführen. Das oberste Organ muss jährlich die Gewichtung analysieren und über die Weiterführung dieser Anlagepolitik befinden.131
+per Stichtag aufzuführen. Das oberste Organ muss jährlich die Gewichtung analysieren und über die Weiterführung dieser Anlagepolitik befinden.133
 
-2a. Abschnitt:132 Transparenz
-Art. 48b133
+2a. Abschnitt:134 Transparenz
+Art. 48b135
 
 Information der Vorsorgewerke
 (Art. 65a Abs. 4 BVG)
 
 1 Die Sammeleinrichtungen müssen jedes Vorsorgewerk darüber informieren:
+
+129
+130
+131
+132
+133
+134
+135
+
+32
 
 a.
 
@@ -2067,17 +2082,6 @@ wie viele Beiträge oder Prämien, aufgegliedert nach Spar-, Risiko-, und Kosten
 b.
 
 wie viele Beiträge oder Prämien, aufgegliedert nach Spar-, Risiko- und Kostenanteil, auf das Vorsorgewerk entfallen.
-
-2 Sie müssen jedes Vorsorgewerk darüber informieren:
-127
-128
-129
-130
-131
-132
-133
-
-32
 
 Eingefügt durch Ziff. I der V vom 24. März 2004, in Kraft seit 1. April 2004
 (AS 2004 1709).
@@ -2098,6 +2102,8 @@ Fassung gemäss Ziff. I der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2
 
 BVV 2
 
+2 Sie müssen jedes Vorsorgewerk darüber informieren:
+
 a.
 
 welche freien Mittel oder Überschüsse aus Versicherungsverträgen sie insgesamt erzielt haben;
@@ -2110,7 +2116,7 @@ c.
 
 welcher Anteil der Überschüsse auf das Vorsorgewerk entfällt.
 
-Art 48c134
+Art 48c136
 
 Information der Versicherten
 (Art. 86b Abs. 2 BVG)
@@ -2121,8 +2127,8 @@ selbst betreffen, im Anhang zu der Jahresrechnung ausweisen.
 2 Die Vorsorgekommission muss Informationen, die das Vorsorgewerk betreffen,
 
 den Versicherten auf Anfrage hin schriftlich mitteilen.
-Art. 48d135
-Art. 48e136
+Art. 48d137
+Art. 48e138
 
 Rückstellungen und Schwankungsreserven
 (Art. 65b BVG)
@@ -2130,39 +2136,108 @@ Rückstellungen und Schwankungsreserven
 Die Vorsorgeeinrichtung legt in einem Reglement Regeln zur Bildung von Rückstellungen und Schwankungsreserven fest. Dabei ist der Grundsatz der Stetigkeit zu
 beachten.
 
-2b. Abschnitt:137 Integrität und Loyalität der Verantwortlichen
-Art. 48f
+2b. Abschnitt:139 Integrität und Loyalität der Verantwortlichen
+Art. 48f140
 
 Anforderungen an die Geschäftsführung und Vermögensverwaltung
 (Art. 51b Abs. 1 BVG)
 
-1 Personen, welche die Geschäftsführung einer Vorsorgeeinrichtung oder einer
-Einrichtung, die nach ihrem Zweck der beruflichen Vorsorge dient, ausüben, müssen
-gründliche praktische und theoretische Kenntnisse im Bereich der beruflichen Vorsorge nachweisen.
+1 Personen,
+
+die mit der Geschäftsführung einer Vorsorgeeinrichtung oder einer
+Einrichtung, die nach ihrem Zweck der beruflichen Vorsorge dient, betraut werden,
+müssen gründliche praktische und theoretische Kenntnisse im Bereich der beruflichen Vorsorge nachweisen.
+
 2 Personen
 
 und Institutionen, die mit der Vermögensverwaltung betraut werden,
 müssen dazu befähigt sein und Gewähr bieten, dass sie insbesondere die Anforderungen nach Artikel 51b Absatz 1 BVG erfüllen und die Artikel 48g–48l einhalten.
+Nicht als Vermögensverwaltung gelten Unterhalt und Betrieb von Immobilien.
 
-134
+136
 
 Fassung gemäss Ziff. I der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 3435).
 Aufgehoben durch Ziff. I der V vom 10. und 22. Juni 2011, mit Wirkung seit 1. Jan. 2012
 (AS 2011 3435).
-136 Eingefügt durch Ziff. I der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005
+138 Eingefügt durch Ziff. I der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4279 4653).
-137 Eingefügt durch Ziff. I der V vom 18. Aug. 2004 (AS 2004 4279 4653). Fassung gemäss
+139 Eingefügt durch Ziff. I der V vom 18. Aug. 2004 (AS 2004 4279 4653). Fassung gemäss
 Ziff. I der V vom 10. und 22. Juni 2011, in Kraft seit 1. Aug. 2011 (AS 2011 3435). Siehe
 auch die UeB dieser Änd. am Schluss des Textes.
-135
+140 Fassung gemäss Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1349).
+137
 
 33
 
 831.441.1
-Art. 48g
 
 Alters-, Hinterlassenen- und Invalidenversicherung
+
+3 Bei Personengesellschaften und juristischen Personen gelten die Anforderungen
+
+nach den Absätzen 1 und 2 auch für die Mitglieder des obersten Leitungs- oder
+Verwaltungsorgans und andere Personen mit Entscheidfunktion.
+4 Mit der Vermögensverwaltung dürfen als externe Personen und Institutionen nur
+
+betraut werden:
+a.
+
+registrierte Vorsorgeeinrichtungen nach Artikel 48 BVG;
+
+b.
+
+Anlagestiftungen nach Artikel 53g BVG;
+
+c.
+
+öffentlich-rechtliche Versicherungseinrichtungen nach Artikel 67 Absatz 1
+BVG;
+
+d.
+
+Banken nach dem Bankengesetz vom 8. November 1934141;
+
+e.
+
+Effektenhändler nach dem Börsengesetz vom 24. März 1995142;
+
+f.
+
+Fondsleitungen, Vermögensverwalterinnen und -verwalter kollektiver Kapitalanlagen nach dem Kollektivanlagengesetz vom 23. Juni 2006143;
+
+g.
+
+Versicherungsunternehmen nach dem Versicherungsaufsichtsgesetz vom
+17. Dezember 2004144;
+
+h.
+
+im Ausland tätige Finanzintermediäre, die der Aufsicht einer ausländischen
+Aufsichtsbehörde unterstehen.
+
+5 Die Oberaufsichtskommission kann andere Personen oder Institutionen auf Gesuch
+
+hin für die Vermögensverwaltung als befähigt erklären, wenn sie die Voraussetzungen nach Absatz 2 erfüllen. Sie befristet die Befähigungserklärung auf drei Jahre.
+6 Keine Befähigungserklärung benötigen:
+
+a.
+
+Arbeitgeber, die das Vermögen ihrer Vorsorgeeinrichtungen verwalten;
+
+b.
+
+Arbeitgeberverbände, die das Vermögen ihrer Verbandseinrichtungen verwalten;
+
+c.
+
+Arbeitnehmerverbände, die das Vermögen ihrer Verbandseinrichtungen
+verwalten.
+
+7 Die Oberaufsichtskommission erlässt Weisungen über die Anforderungen an die
+
+Aufsicht der im Ausland tätigen Finanzintermediäre. Sie kann sich dabei auf Angaben der Finanzmarktaufsicht stützen.
+Art. 48g
 
 Prüfung der Integrität und Loyalität der Verantwortlichen
 (Art. 51b Abs. 1 BVG)
@@ -2171,7 +2246,24 @@ Prüfung der Integrität und Loyalität der Verantwortlichen
 
 richtung oder einer Einrichtung, die nach ihrem Zweck der beruflichen Vorsorge
 dient, erfolgt regelmässig bei der Prüfung der Gründungsvoraussetzungen nach
-Artikel 13 der Verordnung vom 10. und 22. Juni 2011138 über die Aufsicht in der
+
+141
+142
+143
+144
+
+34
+
+SR 952.0
+SR 954.1
+SR 951.31
+SR 961.01
+
+831.441.1
+
+BVV 2
+
+Artikel 13 der Verordnung vom 10. und 22. Juni 2011145 über die Aufsicht in der
 beruflichen Vorsorge.
 2 Personelle Wechsel im obersten Organ, in der Geschäftsführung, Verwaltung oder
 
@@ -2212,9 +2304,7 @@ Eigengeschäfte
 Personen und Institutionen, die mit der Vermögensverwaltung betraut sind, müssen
 im Interesse der Einrichtung handeln. Sie dürfen insbesondere nicht:
 
-138
-
-34
+145
 
 a.
 
@@ -2225,20 +2315,21 @@ b.
 
 in einem Titel oder in einer Anlage handeln, solange die Einrichtung mit
 diesem Titel oder dieser Anlage handelt und sofern der Einrichtung daraus
-
-SR 831.435.1
-
-831.441.1
-
-BVV 2
-
 ein Nachteil entstehen kann; dem Handel gleichgestellt ist die Teilnahme an
 solchen Geschäften in anderer Form;
+
 c.
 
 Depots der Einrichtung ohne einen in deren Interesse liegenden wirtschaftlichen Grund umschichten.
 
+SR 831.435.1
+
+35
+
+831.441.1
 Art. 48k
+
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 Abgabe von Vermögensvorteilen
 (Art. 53a Bst. b BVG)
@@ -2270,7 +2361,7 @@ Beim obersten Organ erfolgt diese Offenlegung gegenüber der Revisionsstelle.
 mögensverwaltung der Einrichtung betraut sind, müssen dem obersten Organ jährlich eine schriftliche Erklärung darüber abgeben, dass sie sämtliche Vermögensvorteile nach Artikel 48k abgeliefert haben.
 
 3. Abschnitt: Anlage des Vermögens
-Art. 49139
+Art. 49146
 
 Begriff des Vermögens
 (Art. 71 Abs. 1 BVG)
@@ -2278,23 +2369,23 @@ Begriff des Vermögens
 1 Als Vermögen im Sinne der Artikel 50–59 gilt die in der kaufmännischen Bilanz
 
 ausgewiesene Summe der Aktiven, ohne einen allfälligen Verlustvortrag.
-
-139
-
-Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 4651).
-
-35
-
-831.441.1
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
 2 Zum Vermögen können auch Rückkaufswerte aus Kollektivversicherungsverträgen
 
 hinzugerechnet werden. Sie sind als Forderung im Sinne von Artikel 53 Absatz 1
 Buchstabe b zu betrachten.
-Art. 49a140
+
+146
+
+36
+
+Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 4651).
+
+831.441.1
+
+BVV 2
+
+Art. 49a147
 
 Führungsverantwortung und Aufgaben des obersten Organs
 (Art. 51 Abs. 1 und 2, 53a und 71 Abs. 1 BVG)
@@ -2314,7 +2405,7 @@ b.
 
 Es stellt die Regeln auf, die bei der Ausübung der Aktionärsrechte der Vorsorgeeinrichtung zur Anwendung gelangen.
 
-c.141 Es trifft die zur Umsetzung der Artikel 48f–48l geeigneten organisatorischen
+c.148 Es trifft die zur Umsetzung der Artikel 48f–48l geeigneten organisatorischen
 Massnahmen.
 d.
 
@@ -2324,7 +2415,7 @@ Es legt die Anforderungen fest, welche die Personen und Einrichtungen erfüllen 
 
 Normen und Regelwerke von allgemein anerkannten Organisationen und Verbänden
 beziehen.
-Art. 50142
+Art. 50149
 
 Sicherheit und Risikoverteilung
 (Art. 71 Abs. 1 BVG)
@@ -2338,41 +2429,42 @@ bewirtschaften und überwachen.
 
 Erfüllung der Vorsorgezwecke gewährleistet ist. Die Beurteilung der Sicherheit
 erfolgt insbesondere in Würdigung der gesamten Aktiven und Passiven sowie der
-Struktur und der zu erwartenden Entwicklung des Versichertenbestandes.143
+Struktur und der zu erwartenden Entwicklung des Versichertenbestandes.150
 3 Sie muss bei der Anlage des Vermögens die Grundsätze der angemessenen Risiko-
 
 verteilung einhalten; die Mittel müssen insbesondere auf verschiedene Anlagekategorien, Regionen und Wirtschaftszweige verteilt werden.
+4 Erweiterungen der Anlagemöglichkeiten nach den Artikeln 53–56 und 56a Absät-
 
-140
+ze 1 und 5 sowie 57 Absätze 2 und 3 sind gestützt auf ein Anlagereglement nach den
+Anforderungen von Artikel 49a möglich, sofern die Einhaltung der Absätze 1–3 im
+Anhang der Jahresrechnung schlüssig dargelegt werden kann.151
+147
 
 Eingefügt gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 4651).
 Fassung gemäss Ziff. I der V vom 10. und 22. Juni 2011, in Kraft seit 1. Aug. 2011
 (AS 2011 3435). Siehe auch die UeB dieser Änd. am Schluss des Textes.
-142 Fassung gemäss Ziff. I der V vom 20. März 2000, in Kraft seit 1. April 2000
+149 Fassung gemäss Ziff. I der V vom 20. März 2000, in Kraft seit 1. April 2000
 (AS 2000 1265).
-143 Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
+150 Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 4651).
-141
+151 Eingefügt durch Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 4651).
+148
 
-36
+37
 
 831.441.1
 
-BVV 2
+Alters-, Hinterlassenen- und Invalidenversicherung
 
-4 Erweiterungen der Anlagemöglichkeiten nach den Artikeln 53–56 und 56a Absät-
-
-ze 1 und 5 sowie 57 Absätze 2 und 3 sind gestützt auf ein Anlagereglement nach den
-Anforderungen von Artikel 49a möglich, sofern die Einhaltung der Absätze 1–3 im
-Anhang der Jahresrechnung schlüssig dargelegt werden kann.144
 5 Sind die Voraussetzungen nach Absatz 4 für eine Erweiterung der Anlagemöglich-
 
 keiten nicht erfüllt, so trifft die Aufsichtsbehörde die angemessenen Massnahmen.
-Sie kann auch die Anpassung der Vermögensanlage verlangen.145
+Sie kann auch die Anpassung der Vermögensanlage verlangen.152
 6 Die Einhaltung der Artikel 53–57 entbindet nicht von der Beachtung der Vor-
 
-schriften nach den Absätzen 1–3. Dies gilt nicht für Anlagen nach Artikel 54 Absatz 2 Buchstaben c und d.146
+schriften nach den Absätzen 1–3. Dies gilt nicht für Anlagen nach Artikel 54 Absatz 2 Buchstaben c und d.153
 Art. 51
 
 Ertrag
@@ -2386,12 +2478,14 @@ Liquidität
 
 Die Vorsorgeeinrichtung muss darauf achten, dass sie die Versicherungs- und die
 Freizügigkeitsleistungen bei deren Fälligkeit erbringen kann. Sie sorgt für eine entsprechende Aufteilung ihres Vermögens in kurz-, mittel- und langfristige Anlagen.
-Art. 53147
+Art. 53154
 
 Zulässige Anlagen
-(Art. 71 Abs. 1 BVG)
 
+(Art. 71 Abs. 1 BVG)
 1 Als Anlagen für das Vermögen einer Vorsorgeeinrichtung sind zulässig:
+
+152
 
 a.
 
@@ -2410,31 +2504,26 @@ Bauland;
 d.
 
 Aktien, Partizipations- und Genussscheine und ähnliche Wertschriften und
-Beteiligungen sowie Genossenschaftsanteilscheine; Beteiligungen an Gesell-
-
-144
-
-Eingefügt durch Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 4651).
-Eingefügt durch Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 4651).
-146 Eingefügt durch Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 4651).
-147 Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 4651).
-145
-
-37
-
-831.441.1
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-schaften sind zugelassen, wenn sie an einer Börse kotiert sind oder an einem
+Beteiligungen sowie Genossenschaftsanteilscheine; Beteiligungen an Gesellschaften sind zugelassen, wenn sie an einer Börse kotiert sind oder an einem
 anderen geregelten, dem Publikum offen stehenden Markt gehandelt werden;
+
 e.
 
 Alternative Anlagen ohne Nachschusspflichten, wie Hedge Funds, Rohstoffe, Private Equity, Insurance Linked Securities; vom Verbot nachschusspflichtiger Anlagen kann im Rahmen von Artikel 50 Absatz 4 nicht abgewichen werden.
+
+Eingefügt durch Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 4651).
+Eingefügt durch Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 4651).
+154 Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 4651).
+153
+
+38
+
+831.441.1
+
+BVV 2
 
 2 Die zulässigen Anlagen nach Absatz 1 Buchstaben a–d können mittels Direktanla-
 
@@ -2442,7 +2531,7 @@ gen, kollektiver Anlagen oder derivativer Finanzinstrumente gemäss den Artikeln
 und 56a erfolgen. Alternative Anlagen dürfen nur mittels diversifizierter kollektiver
 Anlagen, diversifizierter Zertifikate oder diversifizierter strukturierter Produkte
 vorgenommen werden.
-Art. 54148
+Art. 54155
 
 Begrenzung einzelner Schuldner
 (Art. 71 Abs. 1 BVG)
@@ -2475,29 +2564,14 @@ Deckungslücken, Schuldübernahmen für Teuerungszulagen oder Nachfinanzierungen
 3 Die Absätze 1 und 2 gelten auch im Falle derivativer Produkte wie strukturierte
 
 Produkte oder Zertifikate.
-Art. 54a149
+Art. 54a156
 
 Begrenzung einzelner Gesellschaftsbeteiligungen
 (Art. 71 Abs. 1 BVG)
 
 Anlagen in Beteiligungen nach Artikel 53 Absatz 1 Buchstabe d dürfen sich bezogen
 auf das Gesamtvermögen höchstens auf 5 Prozent pro Gesellschaft belaufen.
-
-148
-149
-
-38
-
-Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 4651).
-Eingefügt durch Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 4651).
-
-831.441.1
-
-BVV 2
-
-Art. 54b150
+Art. 54b157
 
 Begrenzung bei der Anlage in einzelne Immobilien und
 bei deren Belehnung
@@ -2510,7 +2584,22 @@ Gesamtvermögen höchstens auf fünf Prozent pro Immobilie belaufen.
 
 darf eine einzelne Immobilie höchstens zu 30 Prozent ihres Verkehrswertes belehnt
 werden.
-Art. 55151
+155
+
+Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 4651).
+Eingefügt durch Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 4651).
+157 Eingefügt durch Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 4651).
+156
+
+39
+
+831.441.1
+Art. 55158
+
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 Kategoriebegrenzungen
 (Art. 71 Abs. 1 BVG)
@@ -2548,14 +2637,14 @@ e.
 
 für Fremdwährungen ohne Währungssicherung.
 
-Art. 56152
+Art. 56159
 
 Kollektive Anlagen
 (Art. 71 Abs. 1 BVG)
 
 1 Kollektive Anlagen sind gemeinschaftlich angelegte Vermögensteile verschiedener
 
-Anleger. Ihnen gleichgestellt sind institutionelle Anlagefonds, welche ausschliesslich einer Vorsorgeeinrichtung dienen.153
+Anleger. Ihnen gleichgestellt sind institutionelle Anlagefonds, welche ausschliesslich einer Vorsorgeeinrichtung dienen.160
 2 Die Vorsorgeeinrichtung kann sich an kollektiven Anlagen beteiligen, sofern:
 
 a.
@@ -2567,29 +2656,32 @@ b.
 die Organisationsform der kollektiven Anlage bezüglich Festlegung der Anlagerichtlinien, Kompetenzregelung, Anteilsermittlung, sowie Kauf und
 Rücknahme der Anteile so geregelt ist, dass die Interessen der daran beteiligten Vorsorgeeinrichtungen in nachvollziehbarer Weise gewahrt sind;
 
-150
-
-Eingefügt durch Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 4651).
-Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 4651).
-152 Fassung gemäss Ziff. I der V vom 20. März 2000, in Kraft seit 1. April 2000
-(AS 2000 1265).
-153 Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 4651).
-151
-
-39
-
-831.441.1
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-c.154 die Vermögenswerte im Konkursfall der Kollektivanlage oder deren Depotbank zugunsten der Anleger ausgesondert werden können.
+c.161 die Vermögenswerte im Konkursfall der Kollektivanlage oder deren Depotbank zugunsten der Anleger ausgesondert werden können.
 3 Für die Einhaltung der Begrenzungen nach den Artikeln 54, 54a, 54b Absatz 1 und
 
 55 sind die in den kollektiven Anlagen enthaltenen direkten Anlagen mit einzurechnen. Die schuldner-, gesellschafts- und immobilienbezogenen Begrenzungen nach
-den Artikeln 54, 54a und 54b Absatz 1 gelten als eingehalten, wenn:155
+den Artikeln 54, 54a und 54b Absatz 1 gelten als eingehalten, wenn:162
+
+158
+
+Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 4651).
+Fassung gemäss Ziff. I der V vom 20. März 2000, in Kraft seit 1. April 2000
+(AS 2000 1265).
+160 Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 4651).
+161 Eingefügt durch Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 4651).
+162 Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 4651).
+159
+
+40
+
+831.441.1
+
+BVV 2
+
 a.
 
 die direkten Anlagen der kollektiven Anlage angemessen diversifiziert sind;
@@ -2603,7 +2695,7 @@ des Gesamtvermögens der Vorsorgeeinrichtung beträgt.
 4 Beteiligungen an kollektiven Anlagen sind den direkten Anlagen gleichgestellt,
 
 wenn sie die Anforderungen nach den Absätzen 2 und 3 einhalten.
-Art. 56a156
+Art. 56a163
 
 Derivative Finanzinstrumente
 (Art. 71 Abs. 1 BVG)
@@ -2623,33 +2715,14 @@ können, müssen gedeckt sein.
 Hebelwirkung ausüben.
 5 Die Begrenzungen nach den Artikeln 54, 54a, 54b und 55 sind unter Einbezug der
 
-derivativen Finanzinstrumente einzuhalten.157
+derivativen Finanzinstrumente einzuhalten.164
 6 Für die Einhaltung der Deckungspflicht und der Begrenzungen sind die Verpflich-
 
 tungen massgebend, die sich für die Vorsorgeeinrichtung aus den derivativen Finanzinstrumenten bei Wandlung in die Basisanlage im extremsten Fall ergeben können.
 7 In der Jahresrechnung müssen alle laufenden derivativen Finanzinstrumente voll-
 
 umfänglich dargestellt werden.
-
-154
-
-Eingefügt durch Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 4651).
-Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 4651).
-156 Eingefügt durch Ziff. I der V vom 24. April 1996, in Kraft seit 1. Juli 1996
-(AS 1996 1494).
-157 Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 4651).
-155
-
-40
-
-831.441.1
-
-BVV 2
-
-Art. 57158
+Art. 57165
 
 Anlagen beim Arbeitgeber
 (Art. 71 Abs. 1 BVG)
@@ -2664,17 +2737,33 @@ gebunden ist.
 Anlagen und Beteiligungen beim Arbeitgeber dürfen zusammen
 5 Prozent des Vermögens nicht übersteigen.
 
+163
+
+Eingefügt durch Ziff. I der V vom 24. April 1996, in Kraft seit 1. Juli 1996
+(AS 1996 1494).
+Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 4651).
+165 Fassung gemäss Ziff. I der V vom 24. März 2004, in Kraft seit 1. April 2004
+(AS 2004 1709).
+164
+
+41
+
+831.441.1
+
+Alters-, Hinterlassenen- und Invalidenversicherung
+
 3 Anlagen in Immobilien, die dem Arbeitgeber zu mehr als 50 Prozent ihres Wertes
 
-für Geschäftszwecke dienen, dürfen fünf Prozent des Vermögens nicht übersteigen.159
+für Geschäftszwecke dienen, dürfen fünf Prozent des Vermögens nicht übersteigen.166
 4 Die
 
 Forderungen der Vorsorgeeinrichtung gegenüber dem Arbeitgeber sind zu
-marktüblichen Ansätzen zu verzinsen.160
+marktüblichen Ansätzen zu verzinsen.167
 
-Art. 58161
+Art. 58168
 
-Sicherstellung der Forderungen gegenüber dem Arbeitgeber162
+Sicherstellung der Forderungen gegenüber dem Arbeitgeber169
 (Art. 71 Abs. 1 BVG)
 
 1 Die Ansprüche gegen den Arbeitgeber müssen wirksam und ausreichend sicher-
@@ -2685,44 +2774,15 @@ gestellt werden.
 a.
 
 die Garantie des Bundes, eines Kantons, einer Gemeinde oder einer dem
-Bankengesetz vom 8. November 1934163 unterstehenden Bank; die Garantie
+Bankengesetz vom 8. November 1934170 unterstehenden Bank; die Garantie
 muss auf die Vorsorgeeinrichtung lauten sowie unwiderruflich und unübertragbar sein;
 
-b.164 Grundpfänder bis zu zwei Dritteln des Verkehrswertes; Grundpfänder auf
+b.171 Grundpfänder bis zu zwei Dritteln des Verkehrswertes; Grundpfänder auf
 Grundstücken des Arbeitgebers, welche ihm zu mehr als 50 Prozent ihres
-Wertes für Geschäftszwecke dienen, gelten nicht als Sicherstellung.165
+Wertes für Geschäftszwecke dienen, gelten nicht als Sicherstellung.172
 3 Die Aufsichtsbehörde kann im Einzelfall andere Arten der Sicherstellung zulassen.
 
-158
-159
-160
-161
-162
-163
-164
-165
-
-Fassung gemäss Ziff. I der V vom 24. März 2004, in Kraft seit 1. April 2004
-(AS 2004 1709).
-Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 4651).
-Eingefügt durch Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 4651).
-Fassung gemäss Ziff. I der V vom 1. Juni 1993, in Kraft seit 1. Juli 1993 (AS 1993 1881).
-Fassung gemäss Ziff. I der V vom 24. März 2004, in Kraft seit 1. April 2004
-(AS 2004 1709).
-SR 952.0
-Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 4651).
-Fassung gemäss Ziff. I der V vom 24. März 2004, in Kraft seit 1. April 2004
-(AS 2004 1709).
-
-41
-
-831.441.1
-Art. 58a166
-
-Alters-, Hinterlassenen- und Invalidenversicherung
+Art. 58a173
 
 Meldepflicht
 (Art. 71 Abs. 1 BVG)
@@ -2736,12 +2796,42 @@ nicht überwiesen sind.
 nicht zweifelsfrei nach Artikel 57 Absätze 1 und 2 auf diese Weise angelegt werden
 dürfen, muss sie ihrer Aufsichtsbehörde von dieser Neuanlage mit ausreichender
 Begründung Meldung erstatten.
+
+166
+167
+168
+169
+170
+171
+172
+173
+
+42
+
+Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 4651).
+Eingefügt durch Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 4651).
+Fassung gemäss Ziff. I der V vom 1. Juni 1993, in Kraft seit 1. Juli 1993 (AS 1993 1881).
+Fassung gemäss Ziff. I der V vom 24. März 2004, in Kraft seit 1. April 2004
+(AS 2004 1709).
+SR 952.0
+Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 4651).
+Fassung gemäss Ziff. I der V vom 24. März 2004, in Kraft seit 1. April 2004
+(AS 2004 1709).
+Eingefügt durch Ziff. I der V vom 1. Juni 1993, in Kraft seit 1. Juli 1993 (AS 1993 1881).
+
+831.441.1
+
+BVV 2
+
 3 Die
 
 Vorsorgeeinrichtung muss ihre Revisionsstelle über Meldungen nach den
-Absätzen 1 und 2 unverzüglich informieren.167
+Absätzen 1 und 2 unverzüglich informieren.174
 
-Art. 59168
+Art. 59175
 
 Anwendbarkeit der Anlagevorschriften auf andere Einrichtungen
 der beruflichen Vorsorge
@@ -2760,9 +2850,9 @@ c.
 
 Sicherheitsfonds.
 
-Art. 60169
+Art. 60176
 
-5. Kapitel:170
+5. Kapitel:177
 Einkauf, versicherbarer Lohn und versicherbares Einkommen
 Art. 60a
 
@@ -2777,18 +2867,21 @@ Vorsorgeplans (Art. 1g).
 
 Höchstbetrag der Einkaufssumme reduziert sich um ein Guthaben in der
 Säule 3a, soweit es die aufgezinste Summe der jährlichen gemäss Artikel 7 Absatz 1
-Buchstabe a der Verordnung vom 13. November 1985171 über die steuerliche Ab-
+Buchstabe a der Verordnung vom 13. November 1985178 über die steuerliche Abzugsberechtigung für Beiträge an anerkannte Vorsorgeformen vom Einkommen
+höchstens abziehbaren Beiträge ab vollendetem 24. Altersjahr der versicherten
+Person übersteigt. Bei der Aufzinsung kommen die jeweils gültigen BVG-Mindestzinssätze zur Anwendung.
+3 Hat eine versicherte Person Freizügigkeitsguthaben, die sie nicht nach Artikel 3
 
-166
-167
-168
-169
-170
-171
+und 4 Absatz 2bis FZG179 in eine Vorsorgeeinrichtung übertragen musste, reduziert
+sich der Höchstbetrag der Einkaufssumme um diesen Betrag.
 
-42
+174
+175
+176
+177
+178
+179
 
-Eingefügt durch Ziff. I der V vom 1. Juni 1993, in Kraft seit 1. Juli 1993 (AS 1993 1881).
 Fassung gemäss Ziff. I der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 3435).
 Fassung gemäss Ziff. I der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012
@@ -2798,24 +2891,21 @@ AS 2009 1667).
 Eingefügt durch Ziff. I der V vom 27. Nov. 2000 (AS 2000 3086). Fassung gemäss Ziff. I
 der V vom 10. Juni 2005, in Kraft seit 1. Jan. 2006 (AS 2005 4279).
 SR 831.461.3
+SR 831.42
+
+43
 
 831.441.1
+Art. 60b180
 
-BVV 2
-
-zugsberechtigung für Beiträge an anerkannte Vorsorgeformen vom Einkommen
-höchstens abziehbaren Beiträge ab vollendetem 24. Altersjahr der versicherten
-Person übersteigt. Bei der Aufzinsung kommen die jeweils gültigen BVG-Mindestzinssätze zur Anwendung.
-3 Hat eine versicherte Person Freizügigkeitsguthaben, die sie nicht nach Artikel 3
-
-und 4 Absatz 2bis FZG172 in eine Vorsorgeeinrichtung übertragen musste, reduziert
-sich der Höchstbetrag der Einkaufssumme um diesen Betrag.
-Art. 60b173
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 Sonderfälle
 (Art. 79b Abs. 2 BVG)
 
-1 Für Personen, die aus dem Ausland zuziehen und die noch nie einer Vorsorgeeinrichtung in der Schweiz angehört haben, darf in den ersten fünf Jahren nach Eintritt
+1 Für Personen, die aus dem Ausland zuziehen und die noch nie einer Vorsorgeein-
+
+richtung in der Schweiz angehört haben, darf in den ersten fünf Jahren nach Eintritt
 in eine schweizerische Vorsorgeeinrichtung die jährliche Zahlung in Form eines
 Einkaufs 20 Prozent des reglementarischen versicherten Lohnes nicht überschreiten.
 Nach Ablauf der fünf Jahre muss die Vorsorgeeinrichtung den Versicherten, die sich
@@ -2855,20 +2945,7 @@ Grenzbetrages nach Artikel 8 Absatz 1 BVG, so muss er jede seiner Vorsorgeeinric
 Versicherten auf seine Informationspflicht hin.
 3 Für Versicherte, die am 1. Januar 2006 das 50. Altersjahr vollendet haben, gilt bei
 
-zu diesem Zeitpunkt bestehenden Vorsorgeverhältnissen die Begrenzung des ver172
-173
-
-SR 831.42
-Fassung gemäss Ziff. I der V vom 24. Sept. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 4587).
-
-43
-
-831.441.1
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-sicherbaren Lohns oder des versicherbaren Einkommens für die Risiken Tod und
+zu diesem Zeitpunkt bestehenden Vorsorgeverhältnissen die Begrenzung des versicherbaren Lohns oder des versicherbaren Einkommens für die Risiken Tod und
 Invalidität nach Artikel 79c BVG nicht.
 Art. 60d
 
@@ -2878,64 +2955,91 @@ Einkauf und Wohneigentumsvorbezug
 In den Fällen, in denen eine Rückzahlung des Vorbezugs für die Wohneigentumsförderung nach Artikel 30d Absatz 3 Buchstabe a BVG nicht mehr zulässig ist, darf
 das Reglement der Vorsorgeeinrichtung freiwillige Einkäufe zulassen, soweit sie
 zusammen mit den Vorbezügen die reglementarisch maximal zulässigen Vorsorgeansprüche nicht überschreiten.
+180
 
-6. Kapitel:174 Besondere Bestimmungen
-Art. 60e175
+44
 
-Gebühr für besonderen Aufwand176
+Fassung gemäss Ziff. I der V vom 24. Sept. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 4587).
+
+831.441.1
+
+BVV 2
+
+6. Kapitel:181 Besondere Bestimmungen
+Art. 60e182
+
+Gebühr für besonderen Aufwand183
 
 1 In den Fällen nach Artikel 86a Absatz 5 BVG wird eine Gebühr erhoben, wenn die
 
-Datenbekanntgabe zahlreiche Kopien oder andere Vervielfältigungen oder besondere Nachforschungen erfordert. Die Höhe dieser Gebühr entspricht den in den Artikeln 14 und 16 der Verordnung vom 10. September 1969177 über Kosten und Entschädigungen im Verwaltungsverfahren festgesetzten Beträgen.
+Datenbekanntgabe zahlreiche Kopien oder andere Vervielfältigungen oder besondere Nachforschungen erfordert. Die Höhe dieser Gebühr entspricht den in den Artikeln 14 und 16 der Verordnung vom 10. September 1969184 über Kosten und Entschädigungen im Verwaltungsverfahren festgesetzten Beträgen.
 2 Für Publikationen nach Artikel 86a Absatz 4 BVG wird eine kostendeckende
 
 Gebühr erhoben.
 3 Die Gebühr kann wegen Bedürftigkeit der gebührenpflichtigen Person oder aus
 
 anderen wichtigen Gründen ermässigt oder erlassen werden.
-Art. 60ebis 178 Beschwerdelegitimation des BSV
+Art. 60ebis 185 Beschwerdelegitimation des BSV
 Das BSV ist berechtigt, gegen Entscheide der kantonalen Gerichte und des Bundesverwaltungsgerichts beim Bundesgericht Beschwerde zu erheben.
 
-174
+7. Kapitel:186 Schlussbestimmungen
+1. Abschnitt: Aufhebung und Änderung bisherigen Rechts187
+Art. 60f188
+
+Aufhebung bisherigen Rechts
+
+1 Die Verordnung vom 7. Dezember 1987189 über die Ausnahmen von der Schwei-
+
+gepflicht in der beruflichen Vorsorge und über die Auskunftspflicht der AHV/IVOrgane wird aufgehoben.
+2 Die Verordnung vom 17. Februar 1988190 über die Verpfändung von Ansprüchen
+
+einer Vorsorgeeinrichtung wird aufgehoben.191
+
+181
+182
+183
+184
+185
+186
+187
+188
+189
+190
+191
 
 Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2909).
 Ursprünglich Art. 60b (AS 2005 5257).
 Eingefügt durch Ziff. I der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 3435).
-177 SR 172.041.0
-178 Eingefügt durch Ziff. I der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012
+SR 172.041.0
+Eingefügt durch Ziff. I der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 3435).
-175
-176
+Ursprünglich 5. Kap. vor Art. 61.
+Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2909).
+Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2909); ursprünglich Art. 60c (AS 2005 5257).
+[AS 1988 97]
+[AS 1988 382]
+Eingefügt durch Ziff. I der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4279 4653).
 
-44
+45
 
 831.441.1
-
-BVV 2
-
-7. Kapitel:179 Schlussbestimmungen
-1. Abschnitt: Aufhebung und Änderung bisherigen Rechts180
-Art. 60f181
-
-Aufhebung bisherigen Rechts
-
-1 Die Verordnung vom 7. Dezember 1987182 über die Ausnahmen von der Schwei-
-
-gepflicht in der beruflichen Vorsorge und über die Auskunftspflicht der AHV/IVOrgane wird aufgehoben.
-2 Die Verordnung vom 17. Februar 1988183 über die Verpfändung von Ansprüchen
-
-einer Vorsorgeeinrichtung wird aufgehoben.184
 Art. 61
+
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 Verordnung über die Alters- und Hinterlassenenversicherung
 
-Die Verordnung vom 31. Oktober 1947185 über die Alters- und Hinterlassenenversicherung wird wie folgt geändert:
-…186
-Art. 62187
+Die Verordnung vom 31. Oktober 1947192 über die Alters- und Hinterlassenenversicherung wird wie folgt geändert:
+…193
+Art. 62194
 
-1a. Abschnitt:188
+1a. Abschnitt:195
 Ausführungsbestimmungen zu Buchstabe e der
 Übergangsbestimmungen der 1. BVG-Revision
 Art. 62a
@@ -2946,40 +3050,8 @@ Rentenalter der Frauen (Art. 13 BVG).
 
 a.
 
-179
-180
-181
-182
-183
-184
-185
-186
-187
-188
-
 den Zeitpunkt, für den der Mindestumwandlungssatz nach Artikel 14 Absatz 2 BVG und Buchstabe b der Übergangsbestimmungen zur Änderung
 vom 3. Oktober 2003 der 1. BVG-Revision angewandt wird;
-Ursprünglich 5. Kap. vor Art. 61.
-Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2909).
-Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2909); ursprünglich Art. 60c (AS 2005 5257).
-[AS 1988 97]
-[AS 1988 382]
-Eingefügt durch Ziff. I der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4279 4653).
-SR 831.101. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-Die Änd. können unter AS 1984 543 konsultiert werden.
-Aufgehoben durch Ziff. IV 50 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-Eingefügt durch Ziff. I der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4279 4653).
-
-45
-
-831.441.1
-
-Alters-, Hinterlassenen- und Invalidenversicherung
 
 b.
 
@@ -2991,7 +3063,7 @@ c.
 den anwendbaren Umwandlungssatz bei der Berechnung der Invalidenrente
 nach Artikel 24 Absatz 2 BVG.
 
-1b. Abschnitt:189
+1b. Abschnitt:196
 Übergangsbestimmungen der Ausführungsbestimmungen von
 Buchstabe e der Übergangsbestimmungen der 1. BVG-Revision
 Art. 62b
@@ -3003,6 +3075,25 @@ Anspruch auf Rente für Frauen mit den Jahrgängen 1942 und 1943
 res haben Frauen der Jahrgänge 1942 und 1943 Anspruch auf eine Altersleistung,
 wenn sie keine weitere Erwerbstätigkeit mehr ausüben und auch nicht als arbeitslos
 gemeldet sind.
+192
+193
+194
+
+SR 831.101. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+Die Änd. können unter AS 1984 543 konsultiert werden.
+Aufgehoben durch Ziff. IV 50 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+195 Eingefügt durch Ziff. I der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4279 4653).
+196 Eingefügt durch Ziff. I der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4279 4653).
+
+46
+
+831.441.1
+
+BVV 2
+
 2 Für Frauen mit Jahrgang 1942 darf der Vorbezug der Altersleistungen zu keinem
 
 tieferen Umwandlungssatz als 7,20 Prozent führen.
@@ -3051,32 +3142,35 @@ Mindestumwandlungssatz Frauen
 6.85
 6.80
 
-189
-
-46
-
-Eingefügt durch Ziff. I der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4279 4653).
-
-831.441.1
-
-BVV 2
-
 2. Abschnitt: Inkrafttreten
 Art. 63
 Diese Verordnung tritt am 1. Januar 1985 in Kraft.
 
-Schlussbestimmung der Änderung vom 23. Oktober 2002190
-Schlussbestimmungen der Änderung vom 24. März 2004191
+Schlussbestimmung der Änderung vom 23. Oktober 2002197
+Schlussbestimmungen der Änderung vom 24. März 2004198
 1 Die Vorsorgeeinrichtungen müssen ihre Reglemente und ihre Organisation bis zum
 
 31. Dezember 2004 den neuen Bestimmungen dieser Änderung anpassen.
+
+197
+198
+
+AS 2002 3904. Aufgehoben durch Ziff. IV 50 der V vom 22. Aug. 2007 zur formellen
+Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+AS 2004 1709
+
+47
+
+831.441.1
+
+Alters-, Hinterlassenen- und Invalidenversicherung
+
 2 Für beim Inkrafttreten dieser Änderung bestehende Anlagen und Beteiligungen
 
 beim Arbeitgeber sowie für Grundpfänder nach Artikel 58 Absatz 2 Buchstabe b
 gelten die neuen Begrenzungen ab 1. Januar 2006.
 
-Schlussbestimmungen der Änderung vom 18. August 2004192
+Schlussbestimmungen der Änderung vom 18. August 2004199
 a. Mindestumwandlungssatz und ordentliches Rentenalter für bestimmte Jahrgänge
 (Bst. b der Übergangsbestimmungen der 1. BVG-Revision)
 
@@ -3122,26 +3216,16 @@ Mindestumwandlungssatz Männer
 6.85
 6.80
 
-190
-191
-192
-
-AS 2002 3904. Aufgehoben durch Ziff. IV 50 der V vom 22. Aug. 2007 zur formellen
-Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-AS 2004 1709
-AS 2004 4279 4653
-
-47
-
-831.441.1
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
 b. Freizügigkeitsleistung nach Art. 14 Abs. 4
 (Bst. b der Übergangsbestimmungen der 1. BVG-Revision)
 
 Entsteht der Anspruch auf eine Invalidenrente vor dem 1. Januar 2005 und erlischt er
 nach diesem Datum, weil der Versicherte nicht mehr invalid ist, so wird die Freizügigkeitsleistung aufgrund folgender Grössen berechnet:
+
+199
+
+48
+
 a.
 
 bis zum 31. Dezember 2004: der koordinierte Lohn nach Artikel 14 Absatz 3
@@ -3153,6 +3237,12 @@ b.
 nach dem 1. Januar 2005: der bisherige koordinierte Lohn nach Artikel 14
 Absatz 3, erhöht um 5,9 Prozent und die Altersgutschriften, die ab dem
 1. Januar 2005 gelten.
+
+AS 2004 4279 4653
+
+BVV 2
+
+831.441.1
 
 c. Koordinierter Lohn für die Berechnung der Hinterlassenen- und
 Invalidenleistungen
@@ -3166,7 +3256,7 @@ d. Reglementarische Bestimmungen zur Teil- oder Gesamtliquidation
 
 Die Anpassung der Reglemente und Verträge muss spätestens drei Jahre nach Inkrafttreten dieser Verordnungsänderung abgeschlossen sein.
 
-Schlussbestimmungen der Änderung vom 10. Juni 2005193
+Schlussbestimmungen der Änderung vom 10. Juni 2005200
 a. Formelle Anpassung
 Die Vorsorgeeinrichtungen müssen die formelle Anpassung der Reglemente innerhalb von zwei Jahren nach Inkrafttreten dieser Änderung vornehmen.
 b. Anlagestrategien
@@ -3178,38 +3268,22 @@ c. Versicherungsprinzip
 Guthaben in Vorsorgeeinrichtungen, welche bei Inkrafttreten dieser Änderung
 bereits bestehen und die den Anforderungen von Artikel 1h nicht genügen, dürfen ab
 diesem Datum nicht mehr weiter geäufnet werden.
-193
-
-48
-
-AS 2005 4279
-
-BVV 2
-
-831.441.1
-
 d. Mindestalter für den Altersrücktritt
 Vorsorgeeinrichtungen können bisherige reglementarische Bestimmungen, die ein
 tieferes Rentenalter als 58 Jahre vorsahen, während fünf Jahren ab Inkrafttreten
 dieser Änderung für jene Versicherten beibehalten, die am 31. Dezember 2005 bei
 ihnen versichert waren.
 
-Schlussbestimmung der Änderung vom 19. September 2008194
+Schlussbestimmung der Änderung vom 19. September 2008201
 Die Vorsorgeeinrichtungen und die Einrichtungen nach Artikel 59 müssen bis zum
 1. Januar 2011 die Anlage des Vermögens an die Bestimmungen dieser Änderung
 anpassen.
 
-Übergangsbestimmung zur Änderung vom 10. und 22. Juni 2011195
-Die Vorsorgeeinrichtungen müssen ihre Reglemente und Verträge sowie ihre Organisation bis zum 31. Dezember 2012 den Artikeln 48f Absätze 1 und 2, 48g–48l und
-49a Absatz 2 in der Fassung der Änderung vom 10. und 22. Juni 2011 anpassen. Die
-erstmalige Prüfung nach den neuen Bestimmungen erfolgt für das Rechnungsjahr
-2012.
+200
+201
 
-194
-195
-
+AS 2005 4279
 AS 2008 4651
-AS 2011 3435
 
 49
 
@@ -3217,7 +3291,23 @@ AS 2011 3435
 
 Alters-, Hinterlassenen- und Invalidenversicherung
 
-Anhang196
+Übergangsbestimmung zur Änderung vom 10. und 22. Juni 2011202
+Die Vorsorgeeinrichtungen müssen ihre Reglemente und Verträge sowie ihre Organisation bis zum 31. Dezember 2012 den Artikeln 48f Absätze 1 und 2, 48g–48l und
+49a Absatz 2 in der Fassung der Änderung vom 10. und 22. Juni 2011 anpassen. Die
+erstmalige Prüfung nach den neuen Bestimmungen erfolgt für das Rechnungsjahr
+2012.
+
+202
+
+50
+
+AS 2011 3435
+
+831.441.1
+
+BVV 2
+
+Anhang203
 (Art. 44 Abs. 1)
 
 Ermittlung der Unterdeckung
@@ -3245,9 +3335,15 @@ notwendiger Verstärkungen (z.B. für steigende Lebenserwartung).
 
 deckung im Sinne von Artikel 44 Absatz 1 vor.
 
-196
-
-50
+203
 
 Eingefügt durch Ziff. II der V vom 21. Mai 2003 (AS 2003 1725). Fassung gemäss
 Ziff. II der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3435).
+
+51
+
+831.441.1
+
+52
+
+Alters-, Hinterlassenen- und Invalidenversicherung
