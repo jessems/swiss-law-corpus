@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "916.472"
 title: "Reglement betreffend die Kosten und Entschädigungen im Bereich Veterinärwesen"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/93659/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/93661/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18617"
 format: "pdf"
 ---
@@ -71,7 +71,7 @@ c) Erstellung eines Rapportes /Stunde
 80 Pkt.
 d) Intervention/Stunde
 80 Pkt.
-Art. 3
+Art. 3 1
 
 Erhobene Gebühren
 Lebensmittel
@@ -82,49 +82,43 @@ Entschädigungen
 
 im
 
-3.1 Erhobene Gebühren und Entschädigungen an nicht tierärztliche
-Kontrolleure im Zusammenhang mit der Schlachtung von Tieren
-(gemäss VSFK Art. 63 und 64)
-Tierkontrolle vor und nach der Schlachtung:
-a) Grundgebühr pro Besuch der Schlachtanlage
-Fr.
-b) Tier der Rindergattung, älter als 6 Wochen
-Fr.
-c) Tier der Rindergattung, jünger als 6 Wochen
-Fr.
-d) Schaf, Ziege
-Fr.
-e) Lamm (Schlachtgewicht weniger als 12 kg), Zicklein
-Fr.
-f) Schwein
-g) Ferkel
-h) Pferd
-i) anderes Schlachtvieh
-j) Klauenzuchtwild
-k) Wildschwein
-
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-
 Bereich
 
-20.-12.-8.-8.-3.--1
-8.-3.-12.-8.-8.-8.--
-
-3.2 Erhobene Gebühren für Leistungen, Kontrollen und
+3.1 Erhobene Gebühren für die Schlachttier- und Fleischuntersuchung
+(gemäss Art. 63 und 64 VSFK)
+Tierkontrolle vor und nach der Schlachtung:
+a) Grundgebühr pro Besuch der Schlachtanlage
+Fr. 20.-b) Tier der Rindergattung, älter als 6 Wochen
+Fr. 12.-c) Tier der Rindergattung, jünger als 6 Wochen
+Fr.
+8.-d) Schaf, Ziege
+Fr.
+5.-e) Schwein
+Fr.
+8.-f) Ferkel
+Fr.
+3.-g) Pferd
+Fr. 12.-h) anderes Schlachtvieh
+Fr.
+8.-i) Klauenzuchtwild
+Fr.
+8.-j) Wildschwein
+Fr.
+8.-3.2 Erhobene Gebühren für Leistungen, Kontrollen und
 120 Pkt. / Stunde
 spezielle Bewilligungen im Sinne von Art. 45 Abs. 2
 Bst. b bis e des Lebensmittelgesetzes vom 9. Oktober
 1992
+Art. 3a 1
+
+Gebühren für die Tätigkeiten des Veterinäramtes in Anwendung
+des Veterinärgesetzes vom 16. Juni 2011
+pro Stunde 120 Pkt.
+Tierärztliche Praxisbewilligung 500 Pkt.
+
 Art. 4
 4.1
 4.2
-
-4.2.1
 
 Erhobene Gebühren und Entschädigungen im Bereich Tierseuchen
 Grundgebühr pro Betrieb
@@ -135,11 +129,11 @@ Tiere, die Verfassung der Berichte inkl. elektronische, die
 Verpackung und den Versand der Berichte und des erhobenen
 Materials.
 Bei grossräumigen Interventionen in einer Region wird ein
-besonderer Tarif erlassen.
-Blutentnahme
 
 916.472
--3a) Rindvieh (ausgenommen der unter b aufgeführten Arten)
+-3besonderer Tarif erlassen.
+Blutentnahme
+a) Rindvieh (ausgenommen der unter b aufgeführten Arten)
 8 Pkt.
 pro Tier
 b) Mutterkühe, Maststiere (in Freilaufhaltung), Zuchtstiere
@@ -177,19 +171,17 @@ Grossvieh
 80 Pkt.
 4.2.11 Wartezeit verursacht durch mangelhafte Vorbereitung oder 148 Pkt.
 zuwenig Personal und Infrastruktur pro Stunde
-Art. 5
+4.2.1
+
+Art. 5 1
 5.1
-5.1.1
-
-5.1.2
-
-5.1.3
 
 5.2
-5.2.1
 
-Entschädigungen im tierärztlichen Bereich
-Amtliche Verrichtungen auf Verlangen des Kantonstierarztes
+5.3
+
+Entschädigungen Tierärzte und Fachexperten
+Für amtliche Verrichtungen auf Verlangen des Kantonstierarztes
 Besondere Verrichtungen (praktische Verrichtungen)
 pro Stunde
 148 Pkt.
@@ -212,35 +204,29 @@ b) Reisezeit
 70 Pkt. / Stunde
 c) Portokosten
 gemäss Quittung
-Nichtamtliche Verrichtungen auf Verlangen des Kantonstierarztes
-Besondere Verrichtungen (praktische
 
 916.472
--4-
+-41
 
-5.2.2
-
-Art. 6
-
-Verrichtungen)
-pro Stunde
-pro Halbtag (< 4h15)
-pro ganzer Tag (8h30)
-Verschiedenes
-a) spezielle Berichte
-b) Reisezeit
-c) Portokosten
-
-40 Pkt.
-140 Pkt.
-230 Pkt.
-30 Pkt. / Stunde
-30 Pkt. / Stunde
-gemäss Quittung
-
-Entschädigungen im Bereich Bienenkrankheiten
-
-a) Kantonale Bieneninspektoren:
+Art. 5a
+Entschädigungen Fachassistenten
+Für amtliche Verrichtungen auf Verlangen des Kantonstierarztes
+5a.1 Besondere Verrichtungen (praktische Verrichtungen)
+pro Stunde 40 Pkt.
+pro Halbtag (<4h15) 160 Pkt.
+pro ganzer Tag (8h30) 280 Pkt.
+5a.2 Bildungskurs
+pro Halbtag (<4h15) 120 Pkt.
+pro ganzer Tag (8h30) 200 Pkt.
+5a.3 Verschiedenes
+a) Bescheinigungen, Bewilligungen, spezielle Berichte / Stunde 30 Pkt.
+b) Reisezeit / Stunde 30 Pkt.
+c) Portokosten gemäss Quittung
+Art. 6 1
+Andere Funktionen
+6.1
+a) Kantonale Bieneninspektoren, Schätzungs-Experten im
+Bereich Seuchen:
 pro Stunde
 pro Halbtag (< 4h15)
 pro ganzer Tag (8h30)
@@ -249,13 +235,18 @@ pro ganzer Tag (8h30)
 140 Pkt.
 230 Pkt.
 
-b) Regionale Inspektoren und Hilfsbieneninspektoren, Schätzungs-Experten
+b) Regionale Inspektoren und Hilfsbieneninspektoren
 pro Stunde
+pro Halbtag (< 4h15)
+pro ganzer Tag (8h30)
+
 30 Pkt.
-pro Halbtag (< 4h15)
 120 Pkt.
-pro ganzer Tag (8h30)
 200 Pkt.
+
+6.2 Bildungskurs
+pro Halbtag (<4h15) 120 Pkt.
+pro ganzer Tag (8h30) 200 Pkt.
 Art. 7
 7.1
 
@@ -278,7 +269,8 @@ Reisekosten pro km
 Die Entschädigungen werden pro Stunde berechnet, aber Maximum
 bis zur Entschädigung pro Halbtag, gegebenenfalls pro Tag
 
-Art. 8
+916.472
+-5Art. 8
 Schlussbestimmungen
 1
 Das vorliegende Reglement hebt das Reglement betreffend die Kosten und
@@ -289,5 +281,20 @@ Das vorliegende Reglement, im Amtsblatt veröffentlicht, tritt am 1. Januar
 So beschlossen im Staatsrat zu Sitten, den 10. Februar 2010.
 Der Präsident des Staatsrates: Claude Roch
 Der Staatskanzler: Henri v. Roten
+Titel und Änderungen
+Reglement betreffend die Kosten und
+Entschädigungen im Bereich
+Veterinärwesen vom 10. Februar 2010
+1
+Änderung vom 2. Oktober 2013
 
 Powered by TCPDF (www.tcpdf.org)
+
+Veröffentlichung
+
+Inkrafftreten
+01.01.10
+
+Abl. Nr. 41/2013
+
+01.01.14

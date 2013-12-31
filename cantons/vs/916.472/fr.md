@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "916.472"
 title: "Reglement betreffend die Kosten und Entschädigungen im Bereich Veterinärwesen"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/93659/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/93661/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18617"
 format: "pdf"
 ---
@@ -68,37 +68,40 @@ c) établissement de rapport /heure
 80 pts.
 d) intervention /heure
 80 pts.
-Art. 3
+Art. 3 1
 
 Emoluments perçus en matière de denrées alimentaires
 
-3.1 Emoluments perçus et indemnités versées aux contrôleurs non
-vétérinaires en relation avec l'abattage des animaux (selon OAbCv Art.
-63 et 64)
-Contrôle du bétail avant et après l'abattage:
+3.1 Emoluments perçus et indemnités versées en relation avec le contrôle des
+animaux avant l'abattage et le contrôle des viandes (selon art. 63 et 64
+OAbCV)
+Contrôle des animaux avant et après l'abattage:
 a) taxe de base par visite de l'établissement d'abattage
 Fr. 20.-b) animal de l'espèce bovine âgé de plus de 6 semaines
 Fr. 12.-c) animal de l'espèce bovine âgé de moins de 6 semaines
 Fr.
 8.-d) mouton, chèvre
 Fr.
-8.-e) agneau, cabris
+5.-e) porc
 Fr.
-3.--1
-f) porc
+8.-f) porcelet
 Fr.
-8.-g) porcelet
+3.-g) cheval
+Fr. 12.-h) autre bétail de boucherie
 Fr.
-3.-h) cheval
-Fr. 12.-i) autre bétail de boucherie
+8.-i) gibier d'élevage à onglons
 Fr.
-8.-j) gibier d'élevage à onglons
-Fr.
-8.-k) sanglier
+8.-j) sanglier
 Fr.
 8.-3.2 Emoluments perçus pour prestations, contrôles et autorisations 120 pts. /heure
 particuliers visés à l'art. 45, al. 2, let. b à e, de la loi du 9
 octobre 1992 sur les denrées alimentaires
+Art. 3a 1
+
+Emoluments perçus pour les activités de l'Office en application de
+la loi vétérinaire cantonale du 16 juin 2011
+par heure 120 pts
+autorisation de pratiquer la médecine vétérinaire 500 pts
 Art. 4
 4.1
 4.2
@@ -115,21 +118,18 @@ Lors d'interventions généralisées dans une région, un tarif
 spécial peut être édicté.
 Prélèvement de sang
 a) Bovins (à l'exception des types cités en b) par animal
-b) Vaches allaitantes, taureaux à l'engrais (en stabulation
-libre), taureaux d'élevage et buffles (dès 12 mois) par animal
-c) Porcs par animal
-d) Chèvres, moutons, cervidés, camélidés par animal
 
 26 pts.
 
 8 pts.
-15 pts.
-15 pts.
-8 pts.
 
 916.472
--3e) Volailles par animal
-Prélèvement de sang dans les abattoirs (toutes catégories
+-3b) Vaches allaitantes, taureaux à l'engrais (en stabulation
+libre), taureaux d'élevage et buffles (dès 12 mois) par animal
+c) Porcs par animal
+d) Chèvres, moutons, cervidés, camélidés par animal
+e) Volailles par animal
+4.2.2 Prélèvement de sang dans les abattoirs (toutes catégories
 d'animaux) par animal
 4.2.3 Prélèvement de lait
 4.2.4 Prélèvement d'arrière-faix
@@ -146,21 +146,17 @@ gros bétail
 4.2.11 Temps d'attente occasionné par un manque de préparation ou
 mise à disposition insuffisante de personnel et d'infrastructure
 par heure
-4.2.2
+Art. 5 1
 
-Art. 5
 5.1
-5.1.1
-
-5.1.2
-
-5.1.3
 
 5.2
-5.2.1
 
-5.2.2
+5.3
 
+15 pts.
+15 pts.
+8 pts.
 9 pts.
 8 pts.
 6 pts.
@@ -174,7 +170,7 @@ Art. 5
 80 pts.
 148 pts.
 
-Indemnités versées dans le domaine vétérinaire
+Indemnités versées aux vétérinaires officiels ou experts officiels
 Activités du vétérinaire officiel ou du vétérinaire
 délégué sur ordre du vétérinaire cantonal
 Activités spéciales (vacations pratiques)
@@ -192,36 +188,33 @@ par demi-journée (<4 h15.)
 par journée entière (8h30)
 390 pts.
 Divers
-a) certificats, autorisations, rapports spéciaux
-80 pts. / heure
-b) temps de déplacement
-70 pts. / heure
+a) certificats, autorisations, rapports spéciaux / heure
+80 pts
+b) temps de déplacement / heure
+70 pts
 c) frais de port
 selon quittance
-Activités de la personne non vétérinaire mandatée sur
-ordre vétérinaire cantonal
-Activités spéciales (vacations pratiques)
-par heure
-40 pts.
-par demi-journée (< 4h15)
-140 pts.
-par journée entière (8h30)
-230 pts.
-Divers
+
+Art. 5a 1 Indemnités versées aux assistants officiels
+Pour des vacations officielles sur mandat du vétérinaire cantonal
 
 916.472
--4a) rapports spéciaux
-b) temps de déplacement
-c) frais de port
-Art. 6
-
-30 pts. / heure
-30 pts. / heure
-selon quittance
-
-Indemnités versées en matière de maladie des abeilles
-
-a) Inspecteurs cantonaux:
+-45a.1 Vacations spéciales (tâches pratiques)
+par heure 40 pts
+par demi-journée (<4h15) 160 pts
+par journée entière (8h30) 280 pts
+5a.2 Cours de formation
+par demi-journée (<4h15) 120 pts
+par journée entière (8h30) 200 pts
+5a.3 Divers
+a) Inspections, autorisations, rapports spéciaux / heure 30 Pts
+b) Temps de déplacement / heure 30 Pts
+c) frais de port selon quittance
+Art. 6 1
+Autres fonctions
+6.1
+a) Inspecteurs cantonaux des ruchers, taxateurs en matière
+d'épizooties:
 par heure
 par demi-journée (< 4h15)
 par journée entière (8h30)
@@ -230,7 +223,7 @@ par journée entière (8h30)
 140 pts.
 230 pts.
 
-b) Inspecteurs régionaux et suppléants, experts taxateurs
+b) Inspecteurs régionaux et suppléants
 par heure
 par demi-journée (< 4h15)
 par journée entière (8h30)
@@ -239,6 +232,9 @@ par journée entière (8h30)
 120 pts.
 200 pts.
 
+6.2 cours de formation
+par demi-journée (<4h15) 120 pts
+par journée entière (8h30) 200 pts
 Art.7
 7.1
 
@@ -263,7 +259,8 @@ Les indemnités se calculent sur une base horaire, mais au maximum
 jusqu'à concurrence de l'indemnité par demi-jour, le cas échéant par
 jour
 
-Art. 8
+916.472
+-5Art. 8
 Dispositions finales
 1
 Le présent règlement abroge le règlement fixant les frais et indemnités dans
@@ -274,5 +271,21 @@ janvier 2010.
 Ainsi décidé en Conseil d'Etat, à Sion le 10 février 2010.
 Le président du Conseil d'Etat: Claude Roch
 Le chancelier: Henri v. Roten
+Intitulé et modifications
+Règlement fixant les frais et les indemnités
+dans le domaine vétérinaire du 10 février
+2010
+1
+Modification du 2 octobre 2013
 
 Powered by TCPDF (www.tcpdf.org)
+
+Publication
+
+Entrée en
+vigueur
+01.01.10
+
+BO No 41/2013
+
+01.01.14
