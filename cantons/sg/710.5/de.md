@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "710.5"
 title: "Gesetz zur Förderung des öffentlichen Verkehrs"
 lang: "de"
-version: "2010-09-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/710.5/versions/96/show_as_json"
+version: "2014-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/710.5/versions/1224/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15644"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>zur Förderung des öffentlichen Verkehrs
 
 (GöV)
 
-vom 25.09.1988 (Stand 03.08.2010)
+vom 25.09.1988 (Stand 01.01.2014)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -105,19 +105,19 @@ als Gesetz:[^3]
 
 <sup>1</sup> Anrechenbare Kosten sind:
 
-- a)\* für technische Massnahmen: Kosten für Landerwerb, Projektierung und Bau sowie für die erstmalige Beschaffung von Fahrzeugen nach Art. 8 lit. b dieses Gesetzes nach Abzug einer zumutbaren Eigenleistung des Beitragsempfängers und von Leistungen des Bundes oder Dritter;
+- a)\* für technische Massnahmen: Kosten für Landerwerb, Projektierung und Bau sowie für die erstmalige Beschaffung von Fahrzeugen nach Art. 8 lit. b dieses Erlasses nach Abzug einer zumutbaren Eigenleistung des Beitragsempfängers und von Leistungen des Bundes oder Dritter;
 - b)\* für betriebliche Massnahmen bei Versuchsbetrieben: nach der Planrechnung ungedeckte Kosten des bestellten Verkehrsangebots;
 - c)\* …
-- d) für Tarifverbunde: Verwaltungskosten und die durch den Tarifverbund entstehende Kostenunterdeckung bei den beteiligten Verkehrsunternehmen.
+- d)\* für Tarifverbunde: Verwaltungskosten und die durch den Tarifverbund entstehende Kostenunterdeckung bei den beteiligten Verkehrsunternehmen. Ausgenommen sind Verwaltungskosten und Kostenunterdeckung, die durch Abgeltungen abgedeckt werden.
 
 ###### Art. 14 Höhe
 
-<sup>1</sup> Der Staat trägt:
+<sup>1</sup> Der Kanton trägt:\*
 
-- a)\* die anrechenbaren Kosten für technische Massnahmen nach Art. 13 lit. a dieses Gesetzes;
+- a)\* die anrechenbaren Kosten für technische Massnahmen nach Art. 13 Bst. a dieses Gesetzes;
 - b)\* 40 Prozent der anrechenbaren Kosten für betriebliche Massnahmen bei Versuchsbetrieben nach Art. 13 lit. b dieses Gesetzes. Soweit diese Ortsverkehr mit regionaler Bedeutung betreffen, werden 25 Prozent der anrechenbaren Kosten übernommen;
 - c)\* …
-- d) 40 Prozent der anrechenbaren Kosten für Tarifverbunde nach Art. 13 lit. d dieses Gesetzes.
+- d)\* 50 Prozent der anrechenbaren Kosten für Tarifverbunde nach Art. 13 Bst. d dieses Erlasses.
 
 ###### Art. 15 Voraussetzungen
 
@@ -148,7 +148,9 @@ als Gesetz:[^3]
 
 <sup>1</sup> Politische Gemeinden, denen aus der Förderungsmassnahme unmittelbarer Nutzen erwächst, tragen die nichtgedeckten anrechenbaren Kosten.
 
-<sup>2</sup> Diese Bestimmung wird auf technische Massnahmen nach Art. 8 dieses Gesetzes nicht angewendet.
+<sup>2</sup> Diese Bestimmung wird auf technische Massnahmen nach Art. 8 dieses Erlasses nicht angewendet.\*
+
+<sup>3</sup> Die nichtgedeckten anrechenbaren Kosten aus Tarifverbunden werden nach Art. 4 des Einführungsgesetzes zum eidgenössischen Eisenbahngesetz vom 7. Februar 1971[^9] auf die politischen Gemeinden verteilt.\*
 
 ###### Art. 18 Vorschüsse
 
@@ -173,7 +175,63 @@ als Gesetz:[^3]
 
 ###### Art. 20 Eidgenössische Transportgesetzgebung
 
-<sup>1</sup> Der Staat kann Zusatzleistungen und Tariferleichterungen nach der eidgenössischen Transportgesetzgebung[^9] verlangen. Die Übernahme der Entschädigung durch den Staat und die politischen Gemeinden richtet sich nach Art. 14 und 17 dieses Gesetzes.
+<sup>1</sup> Der Staat kann Zusatzleistungen und Tariferleichterungen nach der eidgenössischen Transportgesetzgebung[^10] verlangen. Die Übernahme der Entschädigung durch den Staat und die politischen Gemeinden richtet sich nach Art. 14 und 17 dieses Gesetzes.
+
+## (3.5.) 5. Beiträge aus verkehrsrelevanten Einrichtungen\*
+
+###### Art. 20a\* Beitragspflicht a) Grundsatz
+
+<sup>1</sup> Die Betreiberin oder der Betreiber einer verkehrsrelevanten Einrichtung beteiligt sich an der Abgeltung der ungedeckten Kosten des öffentlichen Verkehrs, wenn die Einrichtung:
+
+- a) allein oder zusammen mit benachbarten verkehrsrelevanten Einrichtungen überwiegende Ursache dafür ist, dass der Standort durch den öffentlichen Verkehr neu erschlossen oder die bestehende Erschliessung ausgebaut wurde oder werden muss;
+- b) einen erheblichen Einfluss darauf hat, dass die bestehende Erschliessung des Standorts durch den öffentlichen Verkehr aufrecht erhalten werden muss;
+- c) in der Nähe einer nach Abs. 1 Bst. a oder b dieser Bestimmung beitragspflichtigen Einrichtung liegt und einen Nutzen aus der Erschliessung durch den öffentlichen Verkehr zieht.
+
+<sup>2</sup> Verkehrsrelevante Einrichtungen sind Bauten und Anlagen, die:
+
+- a) ganzjährig oder saisonal betrieben werden;
+- b) während der Betriebsdauer nach Abs. 2 Bst. a dieser Bestimmung an wenigstens drei Tagen je Woche geöffnet sind;
+- c) wenigstens 50 öffentlich zugängliche Parkplätze haben.
+
+<sup>3</sup> Kann die verkehrsrelevante Einrichtung nicht einer bestimmten Betreiberin oder einem bestimmten Betreiber zugeordnet werden, ist die Grundeigentümerin oder der Grundeigentümer beitragspflichtig.
+
+###### Art. 20b\* b) Ausnahme
+
+<sup>1</sup> Keine Beitragspflicht besteht bei verkehrsrelevanten Einrichtungen, die von der öffentlichen Hand betrieben werden.
+
+###### Art. 20c\* Beitragshöhe a) Grundsatz
+
+<sup>1</sup> Die Beitragshöhe richtet sich nach den ungedeckten Kosten der Angebote des öffentlichen Verkehrs, welche die verkehrsrelevante Einrichtung erschliessen, und nach dem Nutzen aus diesen Angeboten für die Beitragspflichtige oder den Beitragspflichtigen.
+
+<sup>2</sup> Der Beitrag beträgt höchstens:
+
+- a) 75 Prozent der ungedeckten Kosten des bestellten Verkehrsangebots;
+- b) 100 Prozent der Abgeltung des Kantons nach Art. 1 Bst. c und Art. 2 des Einführungsgesetzes zum eidgenössischen Eisenbahngesetz vom 7. Februar 1971[^11].
+
+###### Art. 20d\* b) bei mehreren Beitragspflichtigen
+
+<sup>1</sup> Leisten mehrere Beitragspflichtige Beiträge an ein Angebot des öffentlichen Verkehrs, ist die Summe ihrer Beiträge nicht höher als der Höchstsatz nach Art. 20c Abs. 2 dieses Erlasses.
+
+###### Art. 20e\* c) Festlegung 1. durch Vereinbarung
+
+<sup>1</sup> Der Beitrag wird durch Vereinbarung zwischen der oder dem Beitragspflichtigen und der Standortgemeinde festgelegt.
+
+<sup>2</sup> Die Vereinbarung bedarf der Genehmigung des zuständigen Departementes.
+
+<sup>3</sup> Das zuständige Departement kann die Standortgemeinde anweisen, mit der Betreiberin oder dem Betreiber einer verkehrsrelevanten Einrichtung Verhandlungen über einen Beitrag aufzunehmen.
+
+###### Art. 20f\* 2. durch Verfügung
+
+<sup>1</sup> Das zuständige Departement legt den Beitrag durch Verfügung fest, wenn:
+
+- a) sich die oder der Beitragspflichtige und die Standortgemeinde nicht auf einen Beitrag einigen können;
+- b) eine Vereinbarung nicht genehmigt wird und innert zwei Monaten nach Rechtskraft des Entscheids über die Nichtgenehmigung keine neue, genehmigungsfähige Vereinbarung zustande kommt.
+
+###### Art. 20g\* Bezug und Aufteilung der Beiträge
+
+<sup>1</sup> Die Standortgemeinde zieht den Beitrag jährlich ein.
+
+<sup>2</sup> Der Beitrag wird nach den Bestimmungen der Einführungsgesetzgebung zum Eisenbahngesetz[^12] an den Gemeindeanteil angerechnet.
 
 # (4.) IV. Organisation
 
@@ -206,7 +264,7 @@ als Gesetz:[^3]
 
 ###### Art. 24 Departement
 
-<sup>1</sup> Das zuständige Departement:[^10]
+<sup>1</sup> Das zuständige Departement:[^13]
 
 - a) vollzieht dieses Gesetz, soweit nichts anderes bestimmt ist;
 - b)\* setzt Beiträge für betriebliche Massnahmen bei Versuchsbetrieben sowie an Tarifverbunde fest und schliesst die Vereinbarungen ab;
@@ -223,7 +281,7 @@ als Gesetz:[^3]
 
 <sup>1</sup> Der Verkehrskommission gehören an:
 
-- a) der Vorsteher des zuständigen Departementes[^11] als Vorsitzender;
+- a) der Vorsteher des zuständigen Departementes[^14] als Vorsitzender;
 - b) je ein Vertreter der Regionalplanungsgruppen;
 - c) ein Vertreter des Bundes;
 - d)\* höchstens fünf von der Regierung gewählte Verkehrsfachleute.
@@ -257,9 +315,9 @@ als Gesetz:[^3]
 
 # (5.) V. Schlussbestimmungen
 
-###### Art. 30 [^12]
+###### Art. 30 [^15]
 
-###### Art. 31 [^13]
+###### Art. 31 [^16]
 
 ###### Art. 32 Übergangsbestimmungen a) Staatsbeiträge
 
@@ -278,7 +336,7 @@ als Gesetz:[^3]
 
 ###### Art. 35 Finanzreferendum
 
-<sup>1</sup> Dieses Gesetz untersteht nach Art. 6 des Gesetzes über Referendum und Initiative[^14] dem obligatorischen Finanzreferendum.
+<sup>1</sup> Dieses Gesetz untersteht nach Art. 6 des Gesetzes über Referendum und Initiative[^17] dem obligatorischen Finanzreferendum.
 
 nGS 40–76
 
@@ -298,19 +356,34 @@ nGS 40–76
 | Art. 9, Abs. 1, d) | geändert | 32–19 | 09.01.1997 | *keine Angabe* |
 | Art. 10 | aufgehoben | 33–110 | 18.06.1998 | *keine Angabe* |
 | Art. 13, Abs. 1, a) | geändert | 33–110 | 18.06.1998 | *keine Angabe* |
+| Art. 13, Abs. 1, a) | geändert | 2013-006 | 06.08.2013 | 01.01.2014 |
 | Art. 13, Abs. 1, b) | geändert | 32–19 | 09.01.1997 | *keine Angabe* |
 | Art. 13, Abs. 1, c) | aufgehoben | 33–110 | 18.06.1997 | *keine Angabe* |
+| Art. 13, Abs. 1, d) | geändert | 2013-006 | 06.08.2013 | 01.01.2014 |
+| Art. 14, Abs. 1 | geändert | 2013-006 | 06.08.2013 | 01.01.2014 |
 | Art. 14, Abs. 1, a) | geändert | 33–110 | 18.06.1998 | *keine Angabe* |
+| Art. 14, Abs. 1, a) | geändert | 2013-006 | 06.08.2013 | 01.01.2014 |
 | Art. 14, Abs. 1, b) | geändert | 32–19 | 09.01.1997 | *keine Angabe* |
 | Art. 14, Abs. 1, c) | aufgehoben | 33–110 | 18.06.1998 | *keine Angabe* |
+| Art. 14, Abs. 1, d) | geändert | 2013-006 | 06.08.2013 | 01.01.2014 |
 | Art. 15, Abs. 1 | geändert | 32–19 | 09.01.1997 | *keine Angabe* |
 | Art. 15, Abs. 1, a) | aufgehoben | 32–19 | 09.01.1997 | *keine Angabe* |
 | Art. 16 | aufgehoben | 32–102 | 06.11.1997 | *keine Angabe* |
 | Gliederungstitel 3.1<sup>bis</sup>. | eingefügt | 45–77 | 03.08.2010 | *keine Angabe* |
 | Art. 16<sup>bis</sup> | eingefügt | 45–77 | 03.08.2010 | *keine Angabe* |
 | Art. 17 | geändert | 43–38 | 23.09.2007 | *keine Angabe* |
+| Art. 17, Abs. 2 | geändert | 2013-006 | 06.08.2013 | 01.01.2014 |
+| Art. 17, Abs. 3 | eingefügt | 2013-006 | 06.08.2013 | 01.01.2014 |
 | Art. 19, Abs. 1, b) | geändert | 32–19 | 09.01.1997 | *keine Angabe* |
 | Art. 19, Abs. 2 | aufgehoben | 33–110 | 18.06.1998 | *keine Angabe* |
+| Gliederungstitel 3.5. | eingefügt | 2014-021 | 06.08.2013 | 01.01.2014 |
+| Art. 20a | eingefügt | 2014-021 | 06.08.2013 | 01.01.2014 |
+| Art. 20b | eingefügt | 2014-021 | 06.08.2013 | 01.01.2014 |
+| Art. 20c | eingefügt | 2014-021 | 06.08.2013 | 01.01.2014 |
+| Art. 20d | eingefügt | 2014-021 | 06.08.2013 | 01.01.2014 |
+| Art. 20e | eingefügt | 2014-021 | 06.08.2013 | 01.01.2014 |
+| Art. 20f | eingefügt | 2014-021 | 06.08.2013 | 01.01.2014 |
+| Art. 20g | eingefügt | 2014-021 | 06.08.2013 | 01.01.2014 |
 | Art. 21 | geändert | 45–77 | 03.08.2010 | *keine Angabe* |
 | Art. 22 | geändert | 45–77 | 03.08.2010 | *keine Angabe* |
 | Art. 23, Abs. 1 | geändert | 32–19 | 09.01.1997 | *keine Angabe* |
@@ -363,18 +436,36 @@ nGS 40–76
 | 03.08.2010 | *keine Angabe* | Art. 16<sup>bis</sup> | eingefügt | 45–77 |
 | 03.08.2010 | *keine Angabe* | Art. 21 | geändert | 45–77 |
 | 03.08.2010 | *keine Angabe* | Art. 22 | geändert | 45–77 |
+| 06.08.2013 | 01.01.2014 | Art. 13, Abs. 1, a) | geändert | 2013-006 |
+| 06.08.2013 | 01.01.2014 | Art. 13, Abs. 1, d) | geändert | 2013-006 |
+| 06.08.2013 | 01.01.2014 | Art. 14, Abs. 1 | geändert | 2013-006 |
+| 06.08.2013 | 01.01.2014 | Art. 14, Abs. 1, a) | geändert | 2013-006 |
+| 06.08.2013 | 01.01.2014 | Art. 14, Abs. 1, d) | geändert | 2013-006 |
+| 06.08.2013 | 01.01.2014 | Art. 17, Abs. 2 | geändert | 2013-006 |
+| 06.08.2013 | 01.01.2014 | Art. 17, Abs. 3 | eingefügt | 2013-006 |
+| 06.08.2013 | 01.01.2014 | Gliederungstitel 3.5. | eingefügt | 2014-021 |
+| 06.08.2013 | 01.01.2014 | Art. 20a | eingefügt | 2014-021 |
+| 06.08.2013 | 01.01.2014 | Art. 20b | eingefügt | 2014-021 |
+| 06.08.2013 | 01.01.2014 | Art. 20c | eingefügt | 2014-021 |
+| 06.08.2013 | 01.01.2014 | Art. 20d | eingefügt | 2014-021 |
+| 06.08.2013 | 01.01.2014 | Art. 20e | eingefügt | 2014-021 |
+| 06.08.2013 | 01.01.2014 | Art. 20f | eingefügt | 2014-021 |
+| 06.08.2013 | 01.01.2014 | Art. 20g | eingefügt | 2014-021 |
 
 [^1]: ABl 1987, 1999.
-[^2]: aufgehoben, nGS 25-61 (sGS 111.1).
+[^2]: Aufgehoben, nGS 25-61 (sGS 111.1).
 [^3]: Abgekürzt GöV. nGS 23–80. Vom Grossen Rat erlassen am 13. April 1988; in der Volksabstimmung angenommen worden und rechtsgültig geworden am 25. September 1988; in Vollzug ab 1. Januar 1989.
 [^4]: Art. 56 des eidgenössischen Eisenbahngesetzes vom 20. Dezember 1957, SR 742.101.
 [^5]: sGS 713.1.
 [^6]: Siehe Art. 22 lit. a dieses G.
 [^7]: Siehe Art. 22 lit. a dieses G.
 [^8]: Siehe Art. 22 lit. a dieses G.
-[^9]: BG über den Transport im öffentlichen Verkehr (Transportgesetz) vom 4. Oktober 1985, SR 742.40; eidgV über den Transport im öffentlichen Verkehr (Transportverordnung) vom 5. November 1986, SR 742.401.
-[^10]: Volkswirtschaftsdepartement; Art. 21 lit. d GeschR, sGS 141.3.
-[^11]: Volkswirtschaftsdepartement; Art. 21 lit. d GeschR, sGS 141.3.
-[^12]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^13]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^14]: sGS 125.1.
+[^9]: sGS 713.1.
+[^10]: BG über den Transport im öffentlichen Verkehr (Transportgesetz) vom 4. Oktober 1985, SR 742.40; eidgV über den Transport im öffentlichen Verkehr (Transportverordnung) vom 5. November 1986, SR 742.401.
+[^11]: sGS 713.1.
+[^12]: Art. 3 und 7 Bst. d des Einführungsgesetzes zum eidgenössischen Eisenbahngesetz (sGS 713.1) sowie Art. 16 der Verordnung zum Einführungsgesetz zum eidgenössischen Eisenbahngesetz (sGS 713.11).
+[^13]: Volkswirtschaftsdepartement; Art. 21 lit. d GeschR, sGS 141.3.
+[^14]: Volkswirtschaftsdepartement; Art. 21 lit. d GeschR, sGS 141.3.
+[^15]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^16]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^17]: sGS 125.1.
