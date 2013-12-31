@@ -3,265 +3,109 @@ jurisdiction: "VD"
 number: "612.50"
 title: "LOI sur l'assainissement financier au sens de l'article 165 de la Constitution du Canton de Vaud du 14 avril 2003"
 lang: "fr"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/135693/fr"
+version: "2014-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/612.50?id=aeb20c71-8731-425c-bcd8-29649c2819e9"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24241"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 27.04.2010, entrée en vigueur le 01.07.2010 - Etat au 01.01.2014 (en vigueur)
-
 LOI
-612.50
-sur l'assainissement financier au sens de l'article 165 de la Constitution du Canton de
-Vaud du 14 avril 2003
+
+sur l'assainissement financier au sens de l'article 165 de la Constitution du Canton de Vaud du 14 avril 2003
+
 (LAFin)
+
 du 27 avril 2010
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
-vu l'article 165 de la Constitution du 14 avril 2003 du Canton de Vaud (Cst-VD) A
+vu l'article 165 de la Constitution du 14 avril 2003 du Canton de Vaud (Cst-VD)[^1]
+
 vu le projet de loi présenté par le Conseil d'Etat
+
 décrète
 
-Chapitre I
-
-Dispositions générales
-
-Art. 1
-Objet
-1
-La présente loi a pour objet de concrétiser le mécanisme d'assainissement financier prévu par l'article 165 Cst-VD A.
-Art. 2
-Principe
-1
-Lorsque le compte de fonctionnement de l'Etat présente un solde négatif avant amortissement des éléments du patrimoine
-administratif, les autorités cantonales prennent des mesures d'assainissement portant sur le montant dudit solde.
-Art. 3
-Compte de fonctionnement
-1
-Le solde du compte de fonctionnement est établi conformément à la loi sur les finances.
-Art. 4
-Mesures d'assainissement
-1
-Constituent des mesures d'assainissement celles qui engendrent une diminution de charges inscrites au budget de
-fonctionnement.
-2
-
-Les augmentations des recettes ne peuvent être retenues au titre de mesures d'assainissement.
-
-Art. 5
-Effets des mesures d'assainissement
-1
-Les mesures d'assainissement relevant de la compétence du Conseil d'Etat doivent en principe déployer leurs effets sur
-l'exercice budgétaire en cours.
-2
-
-Si cela n'est pas possible, elles sont portées au budget de l'année suivante.
-
-3
+# Chapitre I Dispositions générales
 
-Les mesures de rang législatif déploient leurs effets sur le budget de l'année suivante. Elles sont limitées à un exercice
-budgétaire.
+###### Art. 1 Objet
 
-Chapitre II
+<sup>1</sup> La présente loi a pour objet de concrétiser le mécanisme d'assainissement financier prévu par l'article 165 Cst-VD[^1] .
 
-Procédure
+###### Art. 2 Principe[^2]
 
-Art. 6
-Conseil d'Etat
-1
-Lorsque le Conseil d'Etat constate que les conditions de l'article 2 sont réunies, il :
-–
-–
+<sup>1</sup> Lorsque le compte de résultat opérationnel de l'Etat présente un solde négatif avant amortissement des éléments du patrimoine administratif, les autorités cantonales prennent des mesures d'assainissement portant sur le montant dudit solde.
 
-prend les mesures d'assainissement qui relèvent de sa compétence ;
-propose au Grand Conseil les mesures d'assainissement qui nécessitent l'adoption, la modification ou
-l'abrogation d'une loi ou d'un décret.
+###### Art. 3 Compte de résultat opérationnel[^3]
 
-2
+<sup>1</sup> Le solde du compte de résultat opérationnel est établi conformément à la loi sur les finances[^4] .
 
-Le Conseil d'Etat rapporte sur les mesures relevant de sa compétence et présente les projets de lois et de décrets relatifs
-aux mesures de la compétence du Grand Conseil en même temps qu'il lui soumet les comptes de l'Etat.
-Art. 7
-Grand Conseil
-1
-Les projets de lois ou de décrets relatifs aux mesures d'assainissement sont présentés au Grand Conseil sous la forme d'un
-décret ordonnant la convocation des électeurs.
-2
+###### Art. 4 Mesures d'assainissement
 
-Ce décret indique, pour chaque projet de loi ou de décret, l'augmentation du coefficient au sens de l'article 2 de la loi sur
-les impôts directs cantonaux (LI) Adont l'effet financier équivaut à la mesure proposée.
+<sup>1</sup> Constituent des mesures d'assainissement celles qui engendrent une diminution de charges inscrites au budget de fonctionnement.
 
-612.50
+<sup>2</sup> Les augmentations des recettes ne peuvent être retenues au titre de mesures d'assainissement.
 
-L. sur l'assainissement financier
+###### Art. 5 Effets des mesures d'assainissement
 
-3
+<sup>1</sup> Les mesures d'assainissement relevant de la compétence du Conseil d'Etat doivent en principe déployer leurs effets sur l'exercice budgétaire en cours.
 
-Le Grand Conseil se prononce à la fois sur les projets de lois ou de décrets, qu'il peut amender conformément à la loi sur
-le Grand Conseil B, et sur les augmentations du coefficient au sens de l'article 2 LI d'effet équivalent.
-4
+<sup>2</sup> Si cela n'est pas possible, elles sont portées au budget de l'année suivante.
 
-Il peut émettre des recommandations de vote.
+<sup>3</sup> Les mesures de rang législatif déploient leurs effets sur le budget de l'année suivante. Elles sont limitées à un exercice budgétaire.
 
-5
+# Chapitre II Procédure
 
-Si le refus d'entrer en matière sur une ou plusieurs des mesures proposées ou les amendements apportés aux projets de lois
-ou de décrets entraîne une diminution des mesures d'assainissement au point qu'elles n'atteignent plus le montant fixé
-conformément à l'article 2 de la présente loi, le projet de décret ordonnant la convocation des électeurs est renvoyé au
-Conseil d'Etat afin que celui-ci en présente un nouveau, respectivement qu'il rapporte sur de nouvelles mesures relevant de
-sa compétence.
-Art. 8
-Scrutin populaire
-1
-Les lois et décrets relatifs aux mesures d'assainissement prises en vertu de la présente loi sont soumis au référendum
-obligatoire.
-2
+###### Art. 6 Conseil d'Etat
 
-Pour chaque mesure d'assainissement, le vote oppose dans une question la loi ou le décret proposé à l'augmentation du
-coefficient au sens de l'article 2 LI Adont l'effet financier équivaut à la mesure proposée.
-3
+<sup>1</sup> Lorsque le Conseil d'Etat constate que les conditions de l'article 2 sont réunies, il :
 
-L'électeur doit obligatoirement choisir l'un des deux termes de l'alternative décrite à l'alinéa précédent. Il ne peut les
-choisir tous les deux ni n'en choisir aucun.
-4
+- prend les mesures d'assainissement qui relèvent de sa compétence ;
+- propose au Grand Conseil les mesures d'assainissement qui nécessitent l'adoption, la modification ou l'abrogation d'une loi ou d'un décret.
 
-Les bulletins sur lesquels les deux termes de l'alternative sont choisis et ceux sur lesquels aucun terme de l'alternative n'est
-choisi sont nuls.
-5
+<sup>2</sup> Le Conseil d'Etat rapporte sur les mesures relevant de sa compétence et présente les projets de lois et de décrets relatifs aux mesures de la compétence du Grand Conseil en même temps qu'il lui soumet les comptes de l'Etat.
 
-La proposition qui récolte le plus grand nombre de suffrages est acceptée. En cas d'égalité, la mesure d'assainissement est
-réputée acceptée.
-6
+###### Art. 7 Grand Conseil
 
-Pour le surplus, la loi sur l'exercice des droits politiques est applicable aux scrutins organisés en vertu de la présente loi.
+<sup>1</sup> Les projets de lois ou de décrets relatifs aux mesures d'assainissement sont présentés au Grand Conseil sous la forme d'un décret ordonnant la convocation des électeurs.
 
-Art. 9
-Effets du scrutin
-1
-Les lois ou décrets adoptés en vote populaire entrent en vigueur le 1er janvier de l'année suivant le scrutin.
-2
+<sup>2</sup> Ce décret indique, pour chaque projet de loi ou de décret, l'augmentation du coefficient au sens de l'article 2 de la loi sur les impôts directs cantonaux (LI)[^5] dont l'effet financier équivaut à la mesure proposée.
 
-Les augmentations du coefficient au sens de l'article 2 LI Aacceptées en vote populaire sont reportées dans la loi annuelle
-d'impôt de l'année suivant le scrutin.
+<sup>3</sup> Le Grand Conseil se prononce à la fois sur les projets de lois ou de décrets, qu'il peut amender conformément à la loi sur le Grand Conseil[^6] , et sur les augmentations du coefficient au sens de l'article 2 LI d'effet équivalent.
 
-Chapitre III
+<sup>4</sup> Il peut émettre des recommandations de vote.
 
-Disposition finale
+<sup>5</sup> Si le refus d'entrer en matière sur une ou plusieurs des mesures proposées ou les amendements apportés aux projets de lois ou de décrets entraîne une diminution des mesures d'assainissement au point qu'elles n'atteignent plus le montant fixé conformément à l'article 2 de la présente loi, le projet de décret ordonnant la convocation des électeurs est renvoyé au Conseil d'Etat afin que celui-ci en présente un nouveau, respectivement qu'il rapporte sur de nouvelles mesures relevant de sa compétence.
 
-Art. 10
-1
+###### Art. 8 Scrutin populaire
 
-Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1,
-lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
-Entrée en vigueur : 01.07.2010
+<sup>1</sup> Les lois et décrets relatifs aux mesures d'assainissement prises en vertu de la présente loi sont soumis au référendum obligatoire.
 
-en vigueur
-Etat au 01.01.2014
+<sup>2</sup> Pour chaque mesure d'assainissement, le vote oppose dans une question la loi ou le décret proposé à l'augmentation du coefficient au sens de l'article 2 LI[^5] dont l'effet financier équivaut à la mesure proposée.
 
-Tableau des modifications ( LAFin )
+<sup>3</sup> L'électeur doit obligatoirement choisir l'un des deux termes de l'alternative décrite à l'alinéa précédent. Il ne peut les choisir tous les deux ni n'en choisir aucun.
 
-612.50
+<sup>4</sup> Les bulletins sur lesquels les deux termes de l'alternative sont choisis et ceux sur lesquels aucun terme de l'alternative n'est choisi sont nuls.
 
-Loi sur l'assainissement financier au sens de l'article 165 de la
-Constitution du Canton de Vaud du 14 avril 2003 (LAFin)
+<sup>5</sup> La proposition qui récolte le plus grand nombre de suffrages est acceptée. En cas d'égalité, la mesure d'assainissement est réputée acceptée.
 
-612.50-01
+<sup>6</sup> Pour le surplus, la loi sur l'exercice des droits politiques[^7] est applicable aux scrutins organisés en vertu de la présente loi.
 
-du 27.04.2010
+###### Art. 9 Effets du scrutin
 
-(RA/FAO 11.05.2010)
+<sup>1</sup> Les lois ou décrets adoptés en vote populaire entrent en vigueur le 1er janvier de l'année suivant le scrutin.
 
-ev le 01.07.2010
+<sup>2</sup> Les augmentations du coefficient au sens de l'article 2 LI[^5] acceptées en vote populaire sont reportées dans la loi annuelle d'impôt de l'année suivant le scrutin.
 
-(RA/FAO 06.07.2010)
+# Chapitre III Disposition finale
 
-modif. en
+###### Art. 10
 
-(RA/FAO 18.12.2012)
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
-ev le 01.01.2014
-
-(RA/FAO 17.12.2013)
-
-bloc le 11.12.2013
-Actes liés
-Art.
-2
-3
-
-Alinéa(s)
-1
-
-En vigueur le
-
-Etat
-Modification
-
-historique
-
-Modification
-
-historique
-
-Tableau des commentaires (LAFin)
-
-612.50
-
-en vigueur
-
-lien vers acte en vigueur
-
-Loi sur l'assainissement financier au sens de l'article 165 de la Constitution du
-Canton de Vaud du 14 avril 2003 (LAFin)
-du 27.04.2010
-
-Préambule
-Comm. A :
-
-Art. 1
-
-lien vers article
-
-Comm. A :
-
-Art. 3
-
-Art. 8
-
-Loi du 20.09.2005 sur les finances (RSV 610.11)
-
-lien vers article
-
-Comm. A :
-
-Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
-
-Comm. B :
-
-Loi du 08.05.2007 sur le Grand Conseil ( RSV 171.01)
-
-lien vers article
-
-Comm. A :
-
-Art. 9
-
-Constitution du Canton de Vaud du 14.04.2003 (RSV 101.01)
-
-lien vers article
-
-Comm. A :
-
-Art. 7
-
-Constitution du Canton de Vaud du 14.04.2003 (RSV 101.01)
-
-Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
-
-lien vers article
-
-Comm. A :
-
-Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
+[^1]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[^2]: Historique: Modif. 1 du 11.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2014)
+[^3]: Historique: Modif. 1 du 11.12.2012 (Modification Art. 3; entrée en vigueur au 01.01.2014)
+[^4]: Loi du 20.09.2005 sur les finances (BLV 610.11)
+[^5]: Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
+[^6]: Loi du 08.05.2007 sur le Grand Conseil ( BLV 171.01)
+[^7]: Loi du 05.10.2021 sur l'exercice des droits politiques (BLV 160.01)
