@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "140.200"
 title: "Gesetz über die amtlichen Veröffentlichungen"
 lang: "de"
-version: "2008-11-01"
-source: "https://www.lexfind.ch/tolv/84181/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/84187/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17045"
 format: "pdf"
 ---
@@ -25,7 +25,6 @@ I. Allgemeine Bestimmungen
 
 Amtliche Veröffentlichungen
 
-1
 Die amtlichen Veröffentlichungen erfolgen im Amtsblatt und nach Massgabe
 dieses Gesetzes in andern Publikationsorganen. Die rechtsetzenden Erlasse werden auch in elektronischer Form verfügbar gemacht.
 2
@@ -34,6 +33,7 @@ eignen, werden durch öffentliche Auflage amtlich bekannt gemacht. Die öffentli
 3
 In Notfällen genügt eine vorläufige Bekanntmachung des wesentlichen Inhalts
 durch Anschlag, Verbreitung durch die Medien oder auf andere Weise. Die ordentliche Veröffentlichung ist sobald wie möglich nachzuholen.
+1
 
 §2
 
@@ -45,6 +45,7 @@ Die amtlichen Veröffentlichungen werden, soweit sie nicht durch die Rechtsordnu
 Wirkung
 
 Mit dem Tag der amtlichen Veröffentlichung gilt deren Inhalt als bekannt.
+2
 Rechtsetzende Erlasse und Konkordate verpflichten den Einzelnen nur, sofern
 sie nach diesem Gesetz bekannt gemacht worden sind.
 3
@@ -53,7 +54,6 @@ kantonale Erlasse am Tag nach der Veröffentlichung im Amtsblatt in Kraft,
 referendumspflichtige Erlasse am Tag nach der Annahme durch das Volk oder
 am Tag nach unbenütztem Ablauf der Referendumsfrist.
 1
-2
 
 II. Amtliche Publikationsorgane
 
@@ -62,13 +62,13 @@ II. Amtliche Publikationsorgane
 
 Zweck
 
-1
 Das Amtsblatt des Kantons Schwyz ist das allgemeine Publikationsorgan für
 amtliche Bekanntmachungen im Kanton.
 2
 Es erscheint in der Regel wöchentlich.
+1
 
-SRSZ 1.2.2009
+SRSZ 1.1.2015
 
 1
 
@@ -92,7 +92,6 @@ bestimmen, welche Anzeigen in den nichtamtlichen Teil des Amtsblattes aufgenomme
 
 Systematische Gesetzsammlung
 
-1
 Die systematische Gesetzsammlung (SRSZ) ist eine mindestens jährlich nachgeführte und nach Sachgebieten geordnete Sammlung der geltenden Erlasse.
 2
 In die systematische Gesetzsammlung werden aufgenommen:
@@ -107,6 +106,7 @@ in Abs. 2 Bst. d genannten Behörden, die
 a) lediglich einen eng begrenzten, bestimmbaren Adressatenkreis betreffen,
 oder
 b) deren Gültigkeitsdauer auf höchstens zwei Jahre befristet ist.
+1
 
 §76
 
@@ -115,56 +115,68 @@ Rechtswirkung
 Für rechtsetzende Erlasse ist die Veröffentlichung im Amtsblatt rechtswirksam
 und massgebend.
 §87
+
+Sprachliche Gleichstellung
+
+Sämtliche Personen- und Funktionsbezeichnungen in rechtsetzenden Erlassen
+beziehen sich gleichermassen auf Frauen und Männer, sofern sich im Einzelnen
+nicht etwas anderes ergibt.
 III. Gebühren
 §9
 
 Gebührenpflicht
 
 Für den Bezug des Amtsblattes und der Gesetzsammlung sowie für Veröffentlichungen im Amtsblatt werden Gebühren erhoben.
-2
-Die gebührenpflichtigen Behörden und Amtsstellen können die Publikationsgebühren den Personen auferlegen, welche die amtliche Veröffentlichung verursacht haben.
+
 1
 
 2
 
 140.200
+Die gebührenpflichtigen Behörden und Amtsstellen können die Publikationsgebühren den Personen auferlegen, welche die amtliche Veröffentlichung verursacht haben.
+3
 Der Regierungsrat legt die Gebührenansätze fest, bezeichnet die gebührenpflichtigen Veröffentlichungen und bestimmt die Personen und Amtsstellen,
 denen das Amtsblatt und die Gesetzsammlung unentgeltlich zugestellt werden.
-3
+2
 
 IV. Schlussbestimmungen
 § 10
 
 Abänderung und Aufhebung bisherigen Rechts
 
-1
-§ 92 des Gesetzes vom 29. Oktober 1969 über die Organisation der Gemeinden und Bezirke8 wird wie folgt geändert:
+§ 92 des Gesetzes vom 29. Oktober 1969 über die Organisation der Gemeinden und Bezirke 8 wird wie folgt geändert:
 
+1
+
+1
 Die Gemeindeordnungen und Reglemente können auf der Gemeindekanzlei
 eingesehen und bezogen werden.
 2
 Die Genehmigung von Gemeindeordnungen und Reglementen durch den Regierungsrat wird im Amtsblatt veröffentlicht.
-1
 
 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 a) die Verordnung vom 23. Dezember 1933 über das Amtsblatt des Kantons
 Schwyz; 9
-b) der Kantonsratsbeschluss vom 27. Januar 1971 über die Rechtskrafterklärung der neuen Gesetzsammlung.10
+b) der Kantonsratsbeschluss vom 27. Januar 1971 über die Rechtskrafterklärung der neuen Gesetzsammlung. 10
+
 2
 
-§ 11
+§ 11 11
 
-Veröffentlichung, Inkrafttreten
+Referendum, Publikation, Inkrafttreten
 
-Dieses Gesetz wird der Volksabstimmung unterbreitet.
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
+2
 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.11
+Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
+des Inkrafttretens. 12
 1
-2
 
 1
-GS 17-681 mit Änderung vom 23. Mai 2007 (Öffentlichkeits- und Datenschutzgesetz, GS 21153c).
+
+GS 17-681 mit Änderung vom 23. Mai 2007 (Öffentlichkeits- und Datenschutzgesetz, GS 21153c), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80c) und
+vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 2
 Angenommen in der Volksabstimmung vom 18. Oktober 1987 mit 16 631 Ja gegen 9272 Nein
 (AbI 1987 1016).
@@ -177,16 +189,26 @@ Fassung vom 23. Mai 2007.
 6
 Fassung vom 23. Mai 2007.
 7
-Aufgehoben am 23. Mai 2007.
+Neu eingefügt am 25. September 2013.
 8
 SRSZ 152.100.
 9
 GS 11-203.
 10
 GS 16-2.
-11
-In Kraft getreten am 1. Januar 1988 (GS 17-683); Änderung vom 23. Mai 2007 am 1. November 2008 (Abl 2008 2245).
 
-SRSZ 1.2.2009
+SRSZ 1.1.2015
 
 3
+
+140.200
+11
+
+Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
+In Kraft getreten am 1. Januar 1988 (GS 17-683); Änderungen vom 23. Mai 2007 am 1.
+November 2008 (Abl 2008 2245), vom 25. September 2013 am 1. Januar 2014 (Abl 2013
+2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+
+12
+
+4
