@@ -4,8 +4,8 @@ sr: "0.946.292.941"
 eli: "https://fedlex.data.admin.ch/eli/cc/1954/521_537_421"
 title: "Accordo commerciale del 30 marzo 1954 tra la Confederazione Svizzera e la Repubblica di Cuba"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/521_537_421/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1954-521_537_421-20080101-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/521_537_421/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1954-521_537_421-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,13 +19,14 @@ Repubblica di Cuba
 Concluso il 30 marzo 1954
 Entrata in vigore il 14 aprile 1954
 
-(Stato 1° gennaio 2008)
+(Stato 1° gennaio 2014)
 
 Il Governo della Confederazione Svizzera
 e il Governo della Repubblica di Cuba,
 animati dal desiderio di rafforzare in vincoli di tradizionale amicizia esistenti tra i due
 Paesi mediante il principio della parità di trattamento incondizionata a illimitata,
 hanno convenuto di fondare le loro relazioni commerciali sulle basi seguenti:
+
 Art. I
 1. Le Alte Parti Contraenti s’impegnano a concedersi reciprocamente il trattamento
 incondizionato e illimitato della nazione più favorita per tutto quanto concerne i dazi e
@@ -45,8 +46,7 @@ incondizionatamente concesso per le merci originarie dell’altra Alta Parte Con
 
 RU 1954 421
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc.
-della presente Raccolta.
+Dal testo originale francese.
 
 1
 
@@ -101,7 +101,7 @@ RS 0.631.112.514
 
 0.946.292.941
 
-Acc. con Cuba
+Acc. commerciale con Cuba
 
 Art. VIII
 1. Il presente Accordo entra in vigore 15 giorni dopo la data della sua firma e rimane
@@ -129,8 +129,8 @@ Miguel Angel Campa
 
 3
 
-La validità é stata nuovamente prorogata, fino al 31 dic. 2010, mediante scambio di lettere
-dei 22 ott./15 nov. 2007 (RU 2008 3707).
+La validità é stata nuovamente prorogata, fino al 31 dic. 2016, mediante scambio di note del
+17 nov. 2011/30 dic. 2013/14 apr. 2014 (RU 2014 4069).
 
 3
 

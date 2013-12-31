@@ -4,8 +4,8 @@ sr: "0.946.292.941"
 eli: "https://fedlex.data.admin.ch/eli/cc/1954/521_537_421"
 title: "Accord commercial du 30 mars 1954 entre la Confédération Suisse et la République de Cuba"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/521_537_421/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1954-521_537_421-20080101-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/521_537_421/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1954-521_537_421-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ et la République de Cuba
 Conclu le 30 mars 1954
 Entrée en vigueur le 14 avril 1954
 
-(Etat le 1er janvier 2008)
+(Etat le 1er janvier 2014)
 
 Le Gouvernement de la Confédération Suisse
 et le Gouvernement de la République de Cuba,
@@ -27,6 +27,7 @@ animés du désir de renforcer les liens de traditionnelle amitié existant entr
 pays moyennant le principe de l’égalité de traitement sous forme inconditionnelle et
 illimitée,
 ont convenu d’établir leurs relations commerciales sur les bases suivantes:
+
 Art. I
 1. Les Hautes Parties Contractantes s’engagent à s’accorder réciproquement le traitement inconditionnel et illimité de la nation la plus favorisée pour tout ce qui concerne les droits de douane avec leurs surtaxes, droits consulaires et autres droits et
 taxes de tous genres qui sont ou pourraient être appliqués lors de l’importation et de
@@ -80,11 +81,12 @@ Contractante un traitement non moins favorable que celui qui est octroyé au tra
 marchandises en transit provenant d’un pays tiers ou destinées à ce dernier.
 Art. VI
 Dans la mesure où cela n’est pas contraire à la législation fiscale en vigueur à la date
-de la signature du présent accord, chacune des Hautes Parties Contractantes s’engage
-à ne pas appliquer aux produits importés du territoire de l’autre Haute Partie
+de la signature du présent accord, chacune des Hautes Parties Contractantes s’engage à ne pas appliquer aux produits importés du territoire de l’autre Haute Partie
 Contractante des taxes ou autres impôts intérieurs quelconques qui seraient supérieurs à ceux touchant directement ou indirectement les produits similaires d’origine
 nationale.
-
+Art. VII
+Le Gouvernement de chacune des Hautes Parties Contractantes examinera avec
+bienveillance toute demande que le Gouvernement de l’autre Haute Partie Contractante pourrait lui soumettre, se rapportant à l’application des clauses du présent accord.
 1
 
 2
@@ -93,11 +95,8 @@ RS 0.631.112.514
 
 0.946.292.941
 
-Ac. avec Cuba
+Ac. commercial avec Cuba
 
-Art. VII
-Le Gouvernement de chacune des Hautes Parties Contractantes examinera avec
-bienveillance toute demande que le Gouvernement de l’autre Haute Partie Contractante pourrait lui soumettre, se rapportant à l’application des clauses du présent accord.
 Art. VIII
 1. Le présent accord entrera en vigueur 15 jours après la date de sa signature et
 restera en vigueur jusqu’au 31 décembre 19562 à moins qu’il ne prenne fin avant
@@ -124,8 +123,8 @@ Miguel Angel Campa
 
 2
 
-Prorogé en dernier lieu jusqu’au 31 déc. 2010 par l’échange de lettres des
-22 oct./15 nov. 2007 (RO 2008 3707).
+Prorogé en dernier lieu jusqu’au 31 déc. 2016 par échanges de notes des
+17 nov. 2011/30 déc. 2013/14 avr. 2014 (RO 2014 4069).
 
 3
 
