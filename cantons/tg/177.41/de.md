@@ -3,79 +3,72 @@ jurisdiction: "TG"
 number: "177.41"
 title: "Verordnung des Grossen Rates über die berufliche Vorsorge des Staatspersonals und der Lehrpersonen"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/177.41/versions/389/show_as_json"
+version: "2014-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/177.41/versions/867/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18403"
 format: "lexwork"
 ---
 
 177.41
 
-Verordnung des Grossen Rates über die berufliche Vorsorge des Staatspersonals und der Lehrkräfte
+Verordnung des Grossen Rates über die berufliche Vorsorge des Staatspersonals und der Lehrpersonen \*
 
 (Pensionskassenverordnung)
 
-vom 13.04.2005 (Stand 01.01.2006)
+vom 13.04.2005 (Stand 01.01.2014)
 
 # 1. Allgemeine Bestimmungen
 
 ###### § 1 Pensionskasse Thurgau
 
-<sup>1</sup> Die berufliche Vorsorge für das Staatspersonal und die Lehrkräfte wird von der Pensionskasse Thurgau getragen.
+<sup>1</sup> Die Pensionskasse Thurgau gewährleistet die berufliche Vorsorge für das Staatspersonal und die Lehrpersonen im Sinne des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge BVG[^1]. \*
 
-<sup>2</sup> Die Pensionskasse Thurgau ist eine selbständige öffentlich-rechtliche Anstalt des Kantons.
+<sup>2</sup> Die Pensionskasse Thurgau ist eine selbständige öffentlich-rechtliche Anstalt des Kantons und gilt als vollkapitalisiert. \*
 
 ###### § 2 Aufsicht
 
-<sup>1</sup> Die Pensionskasse Thurgau steht unter der Aufsicht des Regierungsrates. Dieser genehmigt das Reglement[^1] sowie Verträge für Versicherungsverhältnisse gemäss § 5 Absatz 3.
+<sup>1</sup> Die genehmigte Jahresrechnung ist dem Regierungsrat, dem Grossen Rat und allen angeschlossenen Arbeitgeberinnen und Arbeitgebern zur Kenntnis zu bringen. \*
 
-<sup>2</sup> Die Jahresrechnung ist dem Regierungsrat zur Genehmigung zu unterbreiten.
+<sup>2</sup> … \*
 
-###### § 3 Staatsgarantie
+###### § 3 \* …
 
-<sup>1</sup> Der Kanton haftet für die Verpflichtungen der Pensionskasse Thurgau, soweit deren eigene Mittel nicht ausreichen.
-
-<sup>2</sup> Die Haftung erlischt endgültig, wenn der Deckungsgrad der Pensionskasse Thurgau während drei aufeinander folgenden Jahren über 115 % liegt.
-
-###### § 4 Verhältnis zum BVG
-
-<sup>1</sup> Die Pensionskasse Thurgau gewährleistet die obligatorische berufliche Vorsorge nach Massgabe des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)[^2]. Sie ist im Register für berufliche Vorsorge eingetragen und steht vorsorgerechtlich unter der diesbezüglichen gesetzlichen Aufsicht.
+###### § 4 \*
 
 ###### § 5 Kreis der Versicherten
 
-<sup>1</sup> Obligatorisch bei der Pensionskasse Thurgau versichert sind die vom Kanton besoldeten Personen, die Lehrkräfte an den thurgauischen Volksschulen und Kindergärten sowie das Personal der Kassenverwaltung.
+<sup>1</sup> Obligatorisch bei der Pensionskasse Thurgau versichert sind die vom Kanton besoldeten Personen und die Lehrpersonen an den thurgauischen Volksschulen. \*
 
-<sup>2</sup> Der Regierungsrat kann Ausnahmen vorsehen oder Personal von Unternehmungen, an denen der Kanton beteiligt ist, dieser Verordnung unterstellen. Er schliesst entsprechende Anschlussverträge ab.
+<sup>2</sup> Das oberste Organ kann weitere Institutionen, die eine öffentliche Aufgabe erfüllen oder in einem Bezug zum Kanton oder zu den Gemeinden stehen, in die Pensionskasse Thurgau aufnehmen. \*
 
-<sup>3</sup> Die Pensionskasse Thurgau kann ausserdem versichern:
-
-- 1. weiteres Personal von thurgauischen Schulgemeinden;
-- 2. Personal von weiteren öffentlich-rechtlichen Körperschaften im Kanton Thurgau, namentlich von Politischen Gemeinden;
-- 3. Personal von Institutionen, die eine kantonale Aufgabe erfüllen.
-
-Das Versicherungsverhältnis wird zwischen der Pensionskasse Thurgau und der Arbeitgeberin oder dem Arbeitgeber geregelt.
+<sup>3</sup> Das Versicherungsverhältnis zwischen der Pensionskasse Thurgau und der Arbeitgeberin oder dem Arbeitgeber wird in einem Vertrag geregelt. \*
 
 ###### § 6 Versicherungsgrundsätze
 
 <sup>1</sup> Die Vorsorgepläne für die Altersleistungen richten sich nach dem Beitragsprimat.
 
-<sup>2</sup> Das Leistungsziel für die Altersrente liegt bei 50 % der beitragspflichtigen Besoldung bei einer Standardkarriere von 40 Jahren.
+<sup>2</sup> … \*
 
 ###### § 7 Finanzierung
 
-<sup>1</sup> Die Beiträge der Arbeitgeberinnen oder der Arbeitgeber sowie der Arbeitnehmerinnen oder der Arbeitnehmer werden im Reglement[^3] festgelegt. Die Beitragsrahmen betragen für die Sparversicherung je 5 bis 10 % und für die Risikoversicherung je 1 bis 2 % der beitragspflichtigen Besoldung.
+<sup>1</sup> Die Beiträge der Arbeitgeberinnen oder der Arbeitgeber sowie der Arbeitnehmerinnen oder der Arbeitnehmer werden in folgendem Verhältnis festgelegt: \*
+
+- 1. \* bei der Sparversicherung:
+- 2. \* bei der Risikoversicherung:
+- 3. \* bei den Verwaltungskosten:
+- 4. \* bei den Sanierungsbeiträgen:
+
+<sup>2</sup> Die Beitragsrahmen betragen für die Sparversicherung je 6 bis 12 %, für die Risikoversicherung je 0 bis 2 %, für die Verwaltungskosten je 0 bis 1 % und für Sanierungsbeiträge je 0 bis 2 % der beitragspflichtigen Besoldung. \*
+
+<sup>3</sup> Mit Arbeitgeberinnen oder Arbeitgebern, die gemäss § 5 Absatz 2 neu beitreten, kann die Kasse höhere Beiträge festlegen. \*
 
 ###### § 8 Anpassung der Renten
 
-<sup>1</sup> Die Kasse legt nach Anhörung des Regierungsrates fest, wann und in welchem Ausmass die Renten angepasst werden. Sie berücksichtigt dabei die generelle Lohnanpassung bei den aktiven Versicherten, das Ausmass der effektiven Teuerung und die finanzielle Situation der Kasse.
+<sup>1</sup> Das oberste Organ legt nach Anhörung der Arbeitgeberinnen oder der Arbeitgeber fest, wann und in welchem Ausmass die Renten angepasst werden. Es berücksichtigt dabei den Umwandlungssatz und die finanzielle Situation der Kasse. \*
 
 <sup>2</sup> Die Anpassungszulagen werden von der Kasse mit den Renten ausgerichtet.
 
-<sup>3</sup> Die Anpassungszulagen gehen zu Lasten der Arbeitgeberinnen oder der Arbeitgeber, soweit sie nicht freiwillig von der Kasse übernommen werden. Sie werden in Prozenten der beitragspflichtigen Besoldung abgerechnet und mit den Beiträgen erhoben.
-
-<sup>4</sup> Für den Ausgleich der Differenzen zwischen den Zahlungen der Arbeitgeberinnen oder der Arbeitgeber und den ausgerichteten Zulagen führt die Kasse einen Ausgleichsfonds.
-
-<sup>5</sup> Liegt der Deckungsgrad der Kasse über 107,5 %, gehen die Zulagen zu ihren Lasten.
+<sup>3–5</sup> … \*
 
 # 2. Versicherung der Mitglieder des Regierungsrates
 
@@ -107,17 +100,13 @@ Das Versicherungsverhältnis wird zwischen der Pensionskasse Thurgau und der Arb
 
 <sup>1</sup> Ruhegehälter an frühere Mitglieder des Regierungsrates, die nicht durch eine Altersrente der Kasse abgelöst wurden, werden gemäss dem sie begründenden Recht weiterhin zu Lasten der Staatsrechnung ausgerichtet.
 
-<sup>2</sup> Die altrechtlichen Rentenzulagen an Rentenbezügerinnen oder Rentenbezüger der früheren Thurgauischen Lehrerpensionskasse werden weiterhin ausgerichtet und wie die Renten angepasst.
+<sup>2–7</sup> … \*
 
-<sup>3</sup> Die Ende 2005 laufenden Familien-, Kinder- und Ausbildungszulagen an Rentenbezügerinnen oder Rentenbezüger werden auf dem Stand per 31. Dezember 2005 wie folgt reduziert: Im Jahr 2006 auf 75 %, im Jahr 2007 auf 50 %, im Jahr 2008 auf 25 % und im Jahr 2009 erlöschen sie ganz. Sie erlöschen in jedem Fall, wenn die Anspruchsberechtigung nicht mehr gegeben ist.
+<sup>8</sup> Für den versicherungstechnischen Barwert der bis 2008 aufgelaufenen Teuerungszulage per 31. Dezember 2013 und für die gleitende Absenkung des Umwandlungssatzes bis zum 31. Dezember 2015 werden der Pensionskasse des Kantons Thurgau per 1. Januar 2014 total 53 Millionen Franken vergütet. \*
 
-<sup>4</sup> Die noch laufenden Härtefall-Familienzulagen gemäss Pensionskassenverordnung vom 18. Dezember 1996 werden wie die Zulagen gemäss Absatz 3 schrittweise reduziert.
+<sup>9</sup> Der Kanton leistet für alle angeschlossenen Arbeitgeberinnen und Arbeitgeber einen Beitrag von mindestens 28 Millionen Franken bis zu maximal 56 Millionen Franken als einmaligen Sanierungsbeitrag, unter der Bedingung, dass auch die Arbeitnehmerinnen und Arbeitnehmer einen dem Verhältnis gemäss § 7 Absatz 1 Ziffer 4 entsprechenden Sanierungsbeitrag von mindestens 22 Millionen Franken bis zu maximal 44 Millionen Franken leisten. \*
 
-<sup>5</sup> Die Finanzierung der Zulagen gemäss den Absätzen 2, 3 und 4 erfolgt zusammen mit den Anpassungszulagen.
-
-<sup>6</sup> Der von der Pensionskasse des Thurgauischen Staatspersonals per 31. Dezember 2003 ausgewiesene Fehlbetrag von 76 894 833.62 Franken wird per 31. Dezember 2005 durch den Kanton nachfinanziert.
-
-<sup>7</sup> Die für die gleitende Absenkung des Umwandlungssatzes fehlenden Mittel werden durch den Kanton finanziert.
+<sup>10</sup> Der Kanton leistet nach erfolgtem Sanierungsschritt gemäss § 11 Absatz 9 zur Erreichung eines Deckungsgrades von 100 % eine Einlage als Arbeitgeberbeitragsreserve mit Verwendungsverzicht von maximal 50 Millionen Franken. Der Regierungsrat regelt die Einzelheiten. \*
 
 ###### § 12 Aufhebung bisherigen Rechtes
 
@@ -125,7 +114,7 @@ Das Versicherungsverhältnis wird zwischen der Pensionskasse Thurgau und der Arb
 
 ###### § 13 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^4].
+<sup>1</sup> Diese Verordnung tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^2].
 
 ABl. 16/2005
 
@@ -134,8 +123,41 @@ ABl. 16/2005
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 13.04.2005 | 01.01.2006 | Erstfassung | ABl. 16/2005 |
+| Erlasstitel | 23.10.2013 | 01.01.2014 | geändert | 44/2013 |
+| § 1 Abs. 1 | 23.10.2013 | 01.01.2014 | geändert | 44/2013 |
+| § 1 Abs. 2 | 23.10.2013 | 01.01.2014 | geändert | 44/2013 |
+| § 2 Abs. 1 | 23.10.2013 | 01.01.2014 | geändert | 44/2013 |
+| § 2 Abs. 2 | 23.10.2013 | 01.01.2014 | aufgehoben | 44/2013 |
+| § 3 | 23.10.2013 | 01.01.2014 | aufgehoben | 44/2013 |
+| § 4 | 23.10.2013 | 01.01.2014 | Titel geändert | 44/2013 |
+| § 4 Abs. 1 | 23.10.2013 | 01.01.2014 | aufgehoben | 44/2013 |
+| § 5 Abs. 1 | 23.10.2013 | 01.01.2014 | geändert | 44/2013 |
+| § 5 Abs. 2 | 23.10.2013 | 01.01.2014 | geändert | 44/2013 |
+| § 5 Abs. 3 | 23.10.2013 | 01.01.2014 | geändert | 44/2013 |
+| § 5 Abs. 3, 1. | 23.10.2013 | 01.01.2014 | aufgehoben | 44/2013 |
+| § 5 Abs. 3, 2. | 23.10.2013 | 01.01.2014 | aufgehoben | 44/2013 |
+| § 5 Abs. 3, 3. | 23.10.2013 | 01.01.2014 | aufgehoben | 44/2013 |
+| § 6 Abs. 2 | 23.10.2013 | 01.01.2014 | aufgehoben | 44/2013 |
+| § 7 Abs. 1 | 23.10.2013 | 01.01.2014 | geändert | 44/2013 |
+| § 7 Abs. 1, 1. | 23.10.2013 | 01.01.2014 | eingefügt | 44/2013 |
+| § 7 Abs. 1, 2. | 23.10.2013 | 01.01.2014 | eingefügt | 44/2013 |
+| § 7 Abs. 1, 3. | 23.10.2013 | 01.01.2014 | eingefügt | 44/2013 |
+| § 7 Abs. 1, 4. | 23.10.2013 | 01.01.2014 | eingefügt | 44/2013 |
+| § 7 Abs. 2 | 23.10.2013 | 01.01.2014 | eingefügt | 44/2013 |
+| § 7 Abs. 3 | 23.10.2013 | 01.01.2014 | eingefügt | 44/2013 |
+| § 8 Abs. 1 | 23.10.2013 | 01.01.2014 | geändert | 44/2013 |
+| § 8 Abs. 3 | 23.10.2013 | 01.01.2014 | aufgehoben | 44/2013 |
+| § 8 Abs. 4 | 23.10.2013 | 01.01.2014 | aufgehoben | 44/2013 |
+| § 8 Abs. 5 | 23.10.2013 | 01.01.2014 | aufgehoben | 44/2013 |
+| § 11 Abs. 2 | 23.10.2013 | 01.01.2014 | aufgehoben | 44/2013 |
+| § 11 Abs. 3 | 23.10.2013 | 01.01.2014 | aufgehoben | 44/2013 |
+| § 11 Abs. 4 | 23.10.2013 | 01.01.2014 | aufgehoben | 44/2013 |
+| § 11 Abs. 5 | 23.10.2013 | 01.01.2014 | aufgehoben | 44/2013 |
+| § 11 Abs. 6 | 23.10.2013 | 01.01.2014 | aufgehoben | 44/2013 |
+| § 11 Abs. 7 | 23.10.2013 | 01.01.2014 | aufgehoben | 44/2013 |
+| § 11 Abs. 8 | 23.10.2013 | 01.01.2014 | eingefügt | 44/2013 |
+| § 11 Abs. 9 | 23.10.2013 | 01.01.2014 | eingefügt | 44/2013 |
+| § 11 Abs. 10 | 23.10.2013 | 01.01.2014 | eingefügt | 44/2013 |
 
-[^1]: 177.42
-[^2]: SR 831.40
-[^3]: 177.42
-[^4]: In Kraft gesetzt auf den 1. Januar 2006.
+[^1]: SR 831.40
+[^2]: In Kraft gesetzt auf den 1. Januar 2006.
