@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "631.413"
 title: "Studien- und Prüfungsreglement der Pädagogischen Hochschule Schwyz"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/86203/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/86206/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17532"
 format: "pdf-layout"
 ---
@@ -15,7 +15,7 @@ format: "pdf-layout"
 
 Der Hochschulrat der Pädagogischen Hochschule Schwyz,
 
-gestützt auf § 16 Abs. 2 Bst. k der Verordnung über die Hochschulen vom 23. Mai 2012,[^2]
+gestützt auf § 16 Abs. 2 Bst. k des Hochschulgesetzes vom 23. Mai 2012,[^2]
 
 beschliesst:
 
@@ -331,15 +331,15 @@ Können disziplinarische Schwierigkeiten nicht anders gelöst werden, stehen fol
 
 # VII. Verfahrens- und Schlussbestimmungen
 
-###### § 29 Rechtspflege
+###### § 29[^3] Rechtspflege
 
 <sup>1</sup> Gegen Entscheide des Prorektors Ausbildung kann innert zehn Tagen schriftlich und begründet Beschwerde beim Rektor erhoben werden.
 
-<sup>2</sup> Im Weiteren richtet sich das Verfahren nach § 28 der Verordnung über die Hochschulen.
+<sup>2</sup> Im Weiteren richtet sich das Verfahren nach § 28 des Hochschulgesetzes.
 
-###### § 30 Übergangsbestimmung
+###### § 30[^4] Übergangsbestimmung
 
-<sup>1</sup> Die im Zeitpunkt des Inkrafttretens der Verordnung über die Hochschulen laufenden Studiengänge werden nach den Bestimmungen durchgeführt und abgeschlossen, die zu Beginn des jeweiligen Studienganges gültig waren.
+<sup>1</sup> Die im Zeitpunkt des Inkrafttretens des Hochschulgesetzes[^5] laufenden Studiengänge werden nach den Bestimmungen durchgeführt und abgeschlossen, die zu Beginn des jeweiligen Studienganges gültig waren.
 
 <sup>2</sup> Studierende, die ihr Studium an der PHZ nach EDK-anerkanntem Studienplan bis am 31.7.2013 abschliessen, aber im Laufe von 2013 noch Nachprüfungen absolvieren müssen, erhalten ein PHZ-Diplom, welches vom Präsidenten des Hochschulrats und dem Rektor der PHSZ unterzeichnet wird.
 
@@ -353,8 +353,11 @@ Der Rektor erlässt die für den Vollzug notwendigen Weisungen und Richtlinien.
 
 <sup>1</sup> Dieses Reglement wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Es tritt per 1. August 2013 in Kraft.[^3]
+<sup>2</sup> Es tritt per 1. August 2013 in Kraft.[^6]
 
-[^1]: GS 23-73.
+[^1]: GS 23-73 mit Änderungen vom 29. November 2013 (HRB Anpassung an neue Kantonsverfassung, GS 23-99).
 [^2]: SRSZ 631.410.
-[^3]: Abl 2013 714.
+[^3]: Abs. 2 in der Fassung vom 29. November 2013.
+[^4]: Abs. 1 in der Fassung vom 29. November 2013.
+[^5]: Inkraftgetreten am 1. August 2013 als Verordnung über die Hochschulen.
+[^6]: Abl 2013 714; Änderungen vom 29. November 2013 am 1. Januar 2014 (Abl 2014 3) in Kraft getreten.
