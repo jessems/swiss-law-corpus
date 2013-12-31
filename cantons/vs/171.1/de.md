@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.1"
 title: "Gesetz über die Organisation der Räte und die Beziehungen zwischen den Gewalten"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/95056/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/95057/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18819"
 format: "pdf"
 ---
@@ -1233,15 +1233,19 @@ Er leitet die Politik des Staates, koordiniert die Tätigkeit seiner Mitglieder
 und entscheidet über Zuständigkeitskonflikte unter den Departementen.
 3
 Er erlässt sein eigenes Organisationsreglement.
-Art. 87
-Notstand
+Art. 87 7
+
+Ausserordentliche Lage
+
 1
-Im Falle eines Notstandes, der dringliches Handeln erfordert, kann der
-Staatsrat alle Massnahmen treffen, die geeignet sind, die Regierungs-,
-Verwaltungs- und Gerichtstätigkeit soweit als möglich zu gewährleisten.
+
+Im Falle einer ausserordentlichen Lage kann der Staatsrat alle Massnahmen
+treffen, die geeignet sind, die Regierungs-, Verwaltungs- und Gerichtstätigkeit
+soweit als möglich zu gewährleisten.7
 2
-Die Bestimmungen des Gesetzes über die Organisation im Katastrophenfall
-und bei ausserordentlichen Lagen bleiben vorbehalten.
+Vorbehalten bleiben die besonderen Bestimmungen des Gesetzes über den
+Bevölkerungsschutz und die Bewältigung von besonderen und
+ausserordentlichen Lagen.7
 3
 Der Staatsrat unterbreitet dem Grossen Rat einen Bericht über die unter
 diesen Umständen getroffenen Massnahmen.
@@ -2103,7 +2107,6 @@ Art. 126
 n.W.: Art. 129, 133
 6
 Änderung vom 16. Juni 2010: n.W.: Art. 100
-a.: aufgehoben; n.: neu; n.W: neuer Wortlaut
 
 Powered by TCPDF (www.tcpdf.org)
 
@@ -2134,5 +2137,13 @@ Abl. Nr. 13/2009
 1.1.2011
 
 Abl. Nr. 28/2010
+a.: aufgehoben; n.: neu; n.W: neuer Wortlaut
+7
+Änderung vom 15. Februar 2013 (Gesetz über Abl. Nr. 9/2013, BO
+den Bevölkerungsschutz und die Bewältigung
+No 52/2013
+von besonderen und ausserordentlichen Lagen
+vom 15. Februar 2013, Art. 45)
 
 1.1.2011
+01.01.14
