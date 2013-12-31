@@ -1,48 +1,41 @@
 ---
 jurisdiction: "SZ"
 number: "542.210"
-title: "Kantonale Verordnung über die Lotterien und Wetten"
+title: "Kantonales Gesetz über die Lotterien und Wetten"
 lang: "de"
-version: "2006-12-01"
-source: "https://www.lexfind.ch/tolv/83783/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83786/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16966"
 format: "pdf"
 ---
 
 542.210
-Kantonale Verordnung über die Lotterien und Wetten
+Kantonales Gesetz über die Lotterien und Wetten
 
-1 2
+1
 
 (Vom 8. April 1998)
 
-Der Kantonsrat des Kantons Schwyz,
-
-3
-
-gestützt auf das Bundesgesetz betreffend Lotterien und gewerbsmässige Wet4
-ten und die Interkantonale Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal und gesamtschweizerisch durch5
-geführten Lotterien und Wetten sowie auf § 40 Bst. e der Kantonsverfassung,
+Der Kantonsrat des Kantons Schwyz,2
+gestützt auf das Bundesgesetz betreffend Lotterien und gewerbsmässige Wetten3 und die Interkantonale Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal und gesamtschweizerisch durchgeführten Lotterien,
 
 beschliesst:
 
 I. Allgemeines
-§1
-
-6
+§14
 
 Zweck und Geltungsbereich
 
 1
 
-Diese Verordnung regelt die folgenden, nach dem Bundesgesetz den Kantonen
+Dieses Gesetz regelt die folgenden, nach dem Bundesgesetz den Kantonen
 vorbehaltenen Lotterieveranstaltungen:
 a) die Lotterien nach kantonalem Recht;
 b) die Kleinlotterien nach eidgenössischem Recht;
 c) den Handel mit Prämienlosen;
 d) die gewerbsmässigen Wetten.
 2
-Sie regelt überdies den Vollzug der interkantonalen Vereinbarung über die
+Es regelt überdies den Vollzug der interkantonalen Vereinbarung über die
 Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal und
 gesamtschweizerisch durchgeführten Lotterien und Wetten.
 §2
@@ -54,10 +47,8 @@ mit Einsätzen gespielt werden, die das Gewinnen und Verlieren erheblicher
 Beträge in verhältnismässig kurzer Zeit ermöglichen, wodurch das Spiel den
 Unterhaltungscharakter verliert.
 
-II. Lotteriegesetz
+II. Lotteriegesetz 5
 §3
-
-7
 
 1. Lotterien nach kantonalem Recht
 a) Begriff
@@ -69,7 +60,7 @@ Unterhaltungsanlass veranstaltet werden, deren Gewinne nicht in Geldbeträgen
 bestehen und bei denen die Ausgabe der Lose, die Losziehung und die Ausrichtung der Gewinne im unmittelbaren Zusammenhang mit dem Unterhaltungsanlass erfolgen (Art. 2 Lotteriegesetz).
 2
 Lottoveranstaltungen gelten als Unterhaltungsanlass.
-SRSZ 1.2.2007
+SRSZ 1.1.2015
 
 1
 
@@ -122,9 +113,7 @@ In der Abrechnung sind detailliert anzugeben und zu belegen:
 a) das Total der verkauften Lose bzw. Karten, beim Lotto auf amtlichem Formular separat nach Gang;
 b) beim Lotto Art und Wert der pro Gang abgegebenen Gewinne;
 c) Höhe des Lotterieertrages.
-§8
-
-8
+§86
 
 2. Kleinlotterien nach eidgenössischem Recht
 
@@ -142,9 +131,7 @@ Wer gewerbsmässig Handel mit Prämienlosen betreibt, oder wer gewerbsmässig
 Wetten am Totalisator abschliesst, bedarf einer Bewilligung des zuständigen
 Departementes.
 III. Abgaben
-§ 10
-
-9
+§ 10 7
 
 Abgaben
 
@@ -165,24 +152,18 @@ Lossumme von Fr. 5001.-.
 3
 Für Kleinlotterien nach eidgenössischem Recht werden Gebühren nach der
 kantonalen Gebührenordnung erhoben.
-IV. Interkantonale Vereinbarung
-§ 11
-
-11
-
-10
+IV. Interkantonale Vereinbarung 8
+§ 11 9
 
 Zuständigkeiten
 
 1
 
-Dem Regierungsrat obliegt die Verteilung der Mittel aus dem Lotteriefonds und
-die Verwendung der Abgaben zur Prävention und Spielsuchtbekämpfung.
+Dem Regierungsrat obliegt die Verteilung der Mittel aus dem Lotteriefonds
+und die Verwendung der Abgaben zur Prävention und Spielsuchtbekämpfung.
 2
 Die Verwaltung des Lotteriefonds sowie die Erteilung der Durchführungsbewilligungen obliegen den vom Regierungsrat bezeichneten Departementen.
-§ 12
-
-12
+§ 12 10
 
 Mittelverwendung
 
@@ -203,17 +184,13 @@ e) Sportorganisationen, Sportveranstaltungen und Sporteinrichtungen im Kanton.
 3
 Mit der Zusicherung eines Betrags kann dessen Empfänger verpflichtet werden, dem zuständigen Departement über die Verwendung und Wirkung der
 Mittel Bericht zu erstatten.
-SRSZ 1.2.2007
+SRSZ 1.1.2015
 
 3
 
 542.210
-V. Strafen und Massnahmen
-§ 13
-
-14
-
-13
+V. Strafen und Massnahmen 11
+§ 13 12
 
 Strafandrohung und Massnahmen
 
@@ -224,86 +201,95 @@ missachtet, wird mit Busse bestraft.
 2
 Ausserdem kann das zuständige Departement dem Veranstalter die Bewilligung für Lotterien und für gewerbsmässige Wetten während einem bis fünf
 Jahren verweigern. In leichten Fällen kann eine Verwarnung verfügt werden.
-VI. Schlussbestimmungen
-§ 14
 
-16
-
-15
+VI. Schlussbestimmungen 13
+§ 14 14
 
 Aufhebung eines Erlasses
 
-Mit dem Inkrafttreten dieser Verordnung wird die Kantonale Vollziehungsverordnung zum Bundesgesetz betreffend die Lotterien und die gewerbsmässigen
-17
-Wetten vom 29. Juni 1926 aufgehoben.
-§ 15
+Mit dem Inkrafttreten dieses Erlasses wird die Kantonale Vollziehungsverordnung zum Bundesgesetz betreffend die Lotterien und die gewerbsmässigen
+Wetten vom 29. Juni 192615 aufgehoben.
+§ 15 16
 
-18
-
-Referendum, Inkrafttreten
+Referendum, Publikation, Inkrafttreten
 
 1
 
-Diese Verordnung wird dem faktischen Referendum gemäss § 31 Abs. 1 der
-Kantonsverfassung unterstellt.
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 2
-Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzessammlung aufgenommen.
+Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-19
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
+des Inkrafttretens.17
 
 1
-2
-3
-4
-5
-6
-7
-8
 
-GS 19-301 mit Änderung vom 14. Dezember 2005 (GS 21-48).
-Erlasstitel in der Fassung vom 14. Dezember 2005.
+Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
+19-301 mit Änderung vom 14. Dezember 2005 (GS 21-48) und vom 17. Dezember 2013 (RRB
+Anpassung an neue Kantonsverfassung, GS 23-97).
+2
 Ingress in der Fassung vom 14. Dezember 2006.
+3
+
 SR 935.51.
-SRSZ 100.000.
+
+4
+
 Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 14. Dezember 2006.
-Fassung vom 14. Dezember 2005.
+
+5
+
 Fassung vom 14. Dezember 2005.
 
+6
+
+Fassung vom 14. Dezember 2005.
+
+7
+
+Abs. 1 Bst. c aufgehoben am 14. Dezember 2005, die bisherigen Bst. d und e werden zu Bst. c
+und d. Abs. 3 neu eingefügt am 14. Dezember 2005.
+8
+Neu eingefügt am 14. Dezember 2005.
 9
 
-Abs. 1 Bst. c aufgehoben am 14. Dezember 2005; die bisherigen Bst. d und e werden zu Bst. c
-und d. Abs. 3 neu eingefügt am 14. Dezember 2005.
-10
 Neu eingefügt am 14. Dezember 2005.
+
+10
+
+Neu eingefügt am 14. Dezember 2005.
+
 11
+
+Fassung vom 14. Dezember 2005, bisheriger Titel IV. wird zu V.
+
 12
+
+Fassung vom 14. Dezember 2005, bisheriger § 11 wird zu § 13.
+
 13
+
+Fassung vom 14. Dezember 2005, bisheriger Titel V. wird zu VI.
+
 14
+
+Fassung vom 14. Dezember 2005, bisheriger § 12 wird zu § 14.
+
 15
-16
-17
+
+GS 10-247.
 
 4
 
-Neu eingefügt am 14. Dezember 2005.
-Neu eingefügt am 14. Dezember 2005.
-Fassung vom 14. Dezember 2005; bisheriger Titel IV. wird zu V.
-Fassung vom 14. Dezember 2005; bisheriger § 11 wird zu § 13.
-Fassung vom 14. Dezember 2005; bisheriger Titel V. wird zu VI.
-Fassung vom 14. Dezember 2005; bisheriger § 12 wird zu § 14.
-GS 10-247.
-
 542.210
-18
+16
 
-Fassung vom 14. Dezember 2005; bisheriger § 13 wird zu § 15.
-
-19
-
+Nummerierung in der Fassung vom 14. Dezember 2005, bisheriger § 13 wird zu § 15; Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
+17
 In Kraft getreten am 1. Oktober 1998 (Abl 1998 860); Änderung vom 14. Dezember 2005 am
-1. Dezember 2006 (Abl 2006 2043).
+1. Dezember 2006 (Abl 2006 2043) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013
+2974) in Kraft getreten.
 
-SRSZ 1.2.2007
+SRSZ 1.1.2015
 
 5
