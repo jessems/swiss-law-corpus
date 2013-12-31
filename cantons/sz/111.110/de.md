@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "111.110"
 title: "Verordnung über das Einwohnermeldewesen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/84598/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/84599/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17142"
 format: "pdf"
 ---
@@ -18,9 +18,9 @@ Verordnung über das Einwohnermeldewesen
 (Vom 17. Dezember 2008)
 
 Der Kantonsrat des Kantons Schwyz,
-in Ausführung des Bundesgesetzes über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister vom 23. Juni 2006 (Registerharmonisierungsgesetz, RHG)2 sowie Art. 50e Abs. 3 des Bundesgesetzes vom
-20. Dezember 1946 über die Alters- und Hinterlassenenversicherung (AHVG),3
-gestützt auf § 40 Bst. e der Kantonsverfassung,4 nach Einsicht in Bericht und
+in Ausführung des Bundesgesetzes über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister vom 23. Juni 2006 (Registerharmonisierungsgesetz, RHG) 2 sowie Art. 50e Abs. 3 des Bundesgesetzes vom
+20. Dezember 1946 über die Alters- und Hinterlassenenversicherung (AHVG), 3
+gestützt auf § 40 Bst. e der Kantonsverfassung, 4 nach Einsicht in Bericht und
 Vorlage des Regierungsrates,
 
 beschliesst:
@@ -57,14 +57,12 @@ c) die Schriften aufbewahrt;
 d) für die elektronische Führung des Einwohnerregisters sorgt;
 e) den gesetzlich vorgesehenen elektronischen Datenaustausch mit den zuständigen Behörden und Amtsstellen vornimmt;
 
-SRSZ 1.2.2010
+SRSZ 1.2.2014
 
 1
 
 111.110
-f)
-
-die erforderlichen Einwohnerregisterdaten an berechtigte Behörden, Amtsstellen und Dritte weitergibt;
+f) die erforderlichen Einwohnerregisterdaten an berechtigte Behörden, Amtsstellen und Dritte weitergibt;
 g) den Schutz der Registerdaten und deren Wiederherstellbarkeit sicherstellt.
 2
 Die Bauverwaltung:
@@ -126,7 +124,7 @@ Verfügung.
 Verwendung der AHV-Versichertennummer
 
 Die nach Art. 50e Abs. 2 des Bundesgesetzes vom 20. Dezember 1946 über
-die Alters- und Hinterlassenenversicherung (AHVG)5 vorgesehenen Stellen und
+die Alters- und Hinterlassenenversicherung (AHVG) 5 vorgesehenen Stellen und
 Institutionen können die AHV-Versichertennummer für die Erfüllung ihrer gesetzlichen Aufgaben systematisch verwenden.
 2
 Der Regierungsrat kann weiteren Stellen und Institutionen die systematische
@@ -141,23 +139,22 @@ IV. Melde- und Auskunftspflichten
 
 Meldepflicht
 
+1
 Wer in eine Gemeinde zuzieht, in ihr umzieht oder aus ihr wegzieht, hat dies
 innert 14 Tagen dem Einwohneramt zu melden.
 2
-Meldepflichtig sind auch Änderungen bei der Zugehörigkeit zu einer öffentlichrechtlichen Religionsgemeinschaft sowie der Aufenthalt in einem Kollektivhaushalt im Sinne von Art. 2 der Registerharmonisierungsverordnung vom 21. November 2007 (RHV).6
+Meldepflichtig sind auch Änderungen bei der Zugehörigkeit zu einer öffentlichrechtlichen Religionsgemeinschaft sowie der Aufenthalt in einem Kollektivhaushalt im Sinne von Art. 2 der Registerharmonisierungsverordnung vom 21. November 2007 (RHV). 6
 3
 Von der Meldepflicht ist befreit, wer sich nicht länger als drei aufeinander
 folgende Monate oder nicht länger als insgesamt drei Monate innerhalb eines
 Jahres in einer Gemeinde aufhält.
 4
-Die Meldepflicht und –frist ausländischer Personen richtet sich nach der Ausländer- bzw. Asylgesetzgebung.7
-1
+Die Meldepflicht und –frist ausländischer Personen richtet sich nach der Ausländer- bzw. Asylgesetzgebung. 7
 
 § 11
 
 Mitwirkungspflicht
 
-1
 Die Meldepflichtigen haben wahrheitsgetreu die zur Erfüllung der gesetzlichen
 Aufgaben notwendigen Auskünfte zur Person zu erteilen.
 2
@@ -165,6 +162,7 @@ Sie haben die erforderlichen Unterlagen und Nachweise vorzulegen.
 3
 Das Einwohneramt kann die Meldepflichtigen nötigenfalls zur Erhebung der
 Daten nach § 6 persönlich vorladen.
+1
 
 § 12
 
@@ -176,7 +174,7 @@ a) Vermieterinnen, Vermieter und Liegenschaftsverwaltungen über wohnhafte,
 ein-, um- oder ausziehende Mieterinnen und Mieter;
 b) Arbeitgebende über die bei ihnen beschäftigten Personen;
 c) Logisgebende über die in ihrem Haushalt wohnenden Personen.
-SRSZ 1.2.2010
+SRSZ 1.2.2014
 
 3
 
@@ -191,7 +189,7 @@ zur Bestimmung oder Nachführung des Wohnungsidentifikators zu melden.
 2
 Wer gewerbsmässig Gäste länger als drei Monate beherbergt, hat diese zu
 melden. Die Meldepflicht bei der Beherbergung ausländischer Personen nach
-der Ausländergesetzgebung8 bleibt vorbehalten.
+der Ausländergesetzgebung 8 bleibt vorbehalten.
 3
 Die Leiterinnen und Leiter von Kollektivhaushalten haben per Jahresende alle
 meldepflichtigen Bewohnerinnen und Bewohner zu erheben und bis 15. Januar
@@ -275,7 +273,7 @@ Grundsatz
 
 Die Bearbeitung, Beschaffung und Bekanntgabe von amtlichen Personendaten
 richtet sich nach dem Gesetz über die Öffentlichkeit der Verwaltung und den
-Datenschutz,9 soweit diese Verordnung nichts anderes bestimmt.
+Datenschutz, 9 soweit diese Verordnung nichts anderes bestimmt.
 § 20
 
 Amtshilfe
@@ -287,6 +285,7 @@ Einwohnerregisters erforderlich sind.
 
 Bekanntgabe von Einwohnerregisterdaten
 
+1
 Das Einwohneramt ist berechtigt und verpflichtet, Behörden, Amtsstellen und
 öffentlich-rechtlichen Körperschaften laufend diejenigen Daten zu übermitteln,
 welche diese zur Erfüllung ihrer Aufgaben benötigen.
@@ -301,18 +300,16 @@ Umzug und Wegzug.
 Dritten darf das Einwohneramt Personendaten nach Massgabe von § 12 des
 Gesetzes über die Öffentlichkeit der Verwaltung und den Datenschutz bekannt
 geben.
-1
 
 § 22
 
 Datensperre
 
+1
 Wer ein schutzwürdiges Interesse glaubhaft macht, kann vom Gemeinderat
 verlangen, dass er die Bekanntgabe bestimmter Personendaten aus dem Einwohnerregister sperrt.
 
-1
-
-SRSZ 1.2.2010
+SRSZ 1.2.2014
 
 5
 
@@ -338,12 +335,11 @@ Der Regierungsrat bezeichnet die gebührenpflichtigen Tätigkeiten und legt die
 Gebührenansätze fest.
 
 VIII. Rechtsschutz und Sanktionen
-§ 24
+§ 24 10
 
 Rechtspflege
 
-Das Verfahren vor dem Einwohneramt richtet sich nach der Verordnung über die
-Verwaltungsrechtspflege.10
+Das Verfahren vor dem Einwohneramt richtet sich nach dem Verwaltungsrechtspflegegesetz. 11
 § 25
 
 Strafbestimmung
@@ -356,14 +352,14 @@ IX. Schlussbestimmungen
 
 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die Niederlassung und den Aufenthalt von Schweizern vom 14. Mai 198711 aufgehoben.
+Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die Niederlassung und den Aufenthalt von Schweizern vom 14. Mai 1987 12 aufgehoben.
 § 27
 
 Änderung von Erlassen
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 a) Gesetz über die Öffentlichkeit der Verwaltung und den Datenschutz vom 23.
-Mai 2007 12
+Mai 2007 13
 6
 
 111.110
@@ -373,7 +369,7 @@ Mai 2007 12
 Das Einwohneramt kann auf Gesuch hin neben den in Abs. 1 erwähnten Daten
 Heimatort bzw. Staatsangehörigkeit, Datum und Ort des Zuzugs und des Wegzugs einer einzelnen Person oder einer Mehrzahl von Personen bekannt geben,
 wenn dafür ein berechtigtes Interesse glaubhaft gemacht wird.
-b) Kantonales Gesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz (Migrationsgesetz) vom 21. Mai 2008 13
+b) Kantonales Gesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz (Migrationsgesetz) vom 21. Mai 2008 14
 
 § 10
 1
@@ -391,17 +387,18 @@ Abmeldungen dem zuständigen kantonalen Amt weiter.
 
 Referendum, Vollzug, Inkrafttreten
 
-1
 Diese Verordnung wird dem fakultativen Referendum nach § 31 Abs. 1 der
 Kantonsverfassung unterstellt.
 2
 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.14
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens. 15
+1
 
 1
 
-GS 22-54.
+GS 22-54 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+2
 SR 431.02.
 3
 SR 831.10.
@@ -418,17 +415,19 @@ SR 142.20.
 9
 SRSZ 140.410.
 10
-SRSZ 234.110.
+Fassung vom 17. Dezember 2013.
 11
-GS 17-659; SRSZ 111.110.
+SRSZ 234.110.
 12
-GS 21-153; SRSZ 140.410.
+GS 17-659; SRSZ 111.110.
 13
-GS 22-8; SRSZ 111.210.
+GS 21-153; SRSZ 140.410.
 14
-1. Januar 2009 (Abl 2009 307).
-2
+GS 22-8; SRSZ 111.210.
+15
+1. Januar 2009 (Abl 2009 307); Änderungen vom 17. Dezember 2013 am 1. Januar 2014
+(Abl 2013 2974) in Kraft getreten.
 
-SRSZ 1.2.2010
+SRSZ 1.2.2014
 
 7
