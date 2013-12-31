@@ -1,21 +1,22 @@
 ---
 jurisdiction: "SZ"
 number: "612.110"
-title: "Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule"
+title: "Personal- und Besoldungsgesetz für die Lehrpersonen an der Volksschule"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/84829/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/84837/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17196"
 format: "pdf"
 ---
 
 612.110
-Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule 1
+Personal- und Besoldungsgesetz für die Lehrpersonen an der Volksschule (PGL)
+1
+
 (Vom 27. Juni 2002)
 
 Der Kantonsrat des Kantons Schwyz,
-gestützt auf § 40 Buchstabe e der Kantonsverfassung, 2 nach Einsicht in Bericht
-und Vorlage des Regierungsrates,
+nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
 I. Allgemeine Bestimmungen
@@ -23,10 +24,9 @@ I. Allgemeine Bestimmungen
 
 Gegenstand
 
-Diese Verordnung regelt das Arbeitsverhältnis und die Besoldung der an den
-öffentlichen Volksschulen tätigen Lehrpersonen.
+Dieses Gesetz regelt das Arbeitsverhältnis und die Besoldung der an den öffentlichen Volksschulen tätigen Lehrpersonen.
 2
-Sie regelt ferner die Besoldung des Therapiepersonals an den öffentlichen
+Es regelt ferner die Besoldung des Therapiepersonals an den öffentlichen
 Volksschulen. Der Regierungsrat kann das Arbeitsverhältnis des Therapiepersonals abweichend von dieser Verordnung regeln.
 1
 
@@ -48,7 +48,8 @@ Rechtsnatur
 Das Arbeitsverhältnis zwischen den Schulträgern und den Lehrpersonen ist
 öffentlich-rechtlich.
 2
-Kann dieser Verordnung oder ihren Vollzugserlassen keine Vorschrift entnommen werden, gilt ergänzend das Dienstrecht für das Kantonspersonal.
+Kann diesem Gesetz oder seinen Vollzugserlassen keine Vorschrift entnommen
+werden, gilt ergänzend das Dienstrecht für das Kantonspersonal.
 1
 
 §4
@@ -57,7 +58,7 @@ Begründung
 a) Vertrag
 
 Das Arbeitsverhältnis wird durch schriftlichen Vertrag begründet.
-§53
+§52
 
 b) Anstellungsbehörde
 
@@ -100,7 +101,6 @@ Das Arbeitsverhältnis von Stellvertretungen ist befristet.
 Das Arbeitsverhältnis kann überdies befristet werden, wenn eine Lehrperson
 voraussichtlich nur während einer begrenzten Zeitdauer beschäftigt werden
 kann.
-
 1
 2
 
@@ -145,7 +145,7 @@ es wie ein unbefristetes Arbeitsverhältnis gekündigt werden.
 
 2
 
-§ 12 4
+§ 12 3
 
 Kündigungsschutz
 a) Verfahren
@@ -207,15 +207,15 @@ SRSZ 1.2.2014
 
 Auflösung aus wichtigen Gründen
 
-1
 Das Arbeitsverhältnis kann aus wichtigen Gründen jederzeit aufgelöst werden.
 Das rechtliche Gehör ist vor der Auflösung zu gewähren. Die Auflösung hat
 schriftlich und mit Begründung zu erfolgen.
 2
 Als wichtiger Grund gilt jeder Umstand, bei dessen Vorhandensein nach Treu
 und Glauben die Fortsetzung des Arbeitsverhältnisses nicht zumutbar ist.
+1
 
-§ 16 5
+§ 16 4
 
 Vorzeitige Pensionierung
 a) Zeitpunkt
@@ -226,14 +226,14 @@ Einhaltung der Kündigungsfrist jeweils auf Ende eines Semesters vorzeitig pensi
 Die Anstellungsbehörde kann eine Lehrperson nach Vollendung des 63. Altersjahres und im gegenseitigen Einvernehmen in den vorzeitigen Ruhestand versetzen.
 1
 
-§ 17 6
+§ 17 5
 
 b) Überbrückungsrente
 
 1
 Lehrpersonen, die sich vorzeitig pensionieren lassen oder die vorzeitig in den
 Ruhestand versetzt werden, haben frühestens ab Vollendung des 63. Altersjahres Anspruch auf eine monatliche Überbrückungsrente, wenn sie nach Massgabe
-der Verordnung über die Pensionskasse des Kantons Schwyz eine ganze Altersrente erhalten. Der Anspruch erlischt mit Erreichen des ordentlichen AHVRentenalters.
+des Gesetzes über die Pensionskasse des Kantons Schwyz 6 eine ganze Altersrente erhalten. Der Anspruch erlischt mit Erreichen des ordentlichen AHVRentenalters.
 2
 Die Höhe der Überbrückungsrente entspricht grundsätzlich der maximalen
 AHV-Altersrente, multipliziert mit dem durchschnittlichen Beschäftigungsgrad
@@ -696,10 +696,10 @@ Stellvertretungen, für die Versicherungsbeiträge der Arbeitgeber sowie für di
 
 Kantonsbeiträge
 
-Die Beitragsleistung nach der Verordnung über die Volksschule setzt voraus,
-dass die Schulträger diese Verordnung einhalten und die Anstellungsverträge mit
-den Lehrpersonen und Stellvertretungen sofort nach Abschluss dem zuständigen
-Departement einreichen. Der Regierungsrat kürzt oder verweigert die Beitragsleistungen, wenn die Beitragsvoraussetzungen nicht eingehalten werden.
+Die Beitragsleistung nach dem Volksschulgesetz setzt voraus, dass die Schulträger dieses Gesetz einhalten und die Anstellungsverträge mit den Lehrpersonen
+und Stellvertretungen sofort nach Abschluss dem zuständigen Departement
+einreichen. Der Regierungsrat kürzt oder verweigert die Beitragsleistungen, wenn
+die Beitragsvoraussetzungen nicht eingehalten werden.
 § 48 17
 VI. Rechtsschutz
 § 49
@@ -727,6 +727,7 @@ SRSZ 1.2.2014
 612.110
 Vorbehalten bleiben die Verfahrensregelungen bei Diskriminierungen im
 Erwerbsleben.
+
 4
 
 § 50
@@ -740,7 +741,9 @@ VII. Übergangs- und Schlussbestimmungen
 
 Besitzstandgarantie
 
-Die Schulträger reihen ihre Lehrpersonen mit dem Inkrafttreten dieser Verordnung auf den 1. Januar 2003 nach den neuen Lohnansätzen ein. Bei der Einreihung sind die nach neuem Recht anrechenbaren Dienstjahre massgebend.
+Die Schulträger reihen ihre Lehrpersonen mit dem Inkrafttreten dieses Erlasses
+auf den 1. Januar 2003 nach den neuen Lohnansätzen ein. Bei der Einreihung
+sind die nach neuem Recht anrechenbaren Dienstjahre massgebend.
 2
 Ist die Jahresbesoldung nach neuem Recht geringer als nach altem Recht, wird
 der Besitzstand des Jahres 2002 (Grundgehalt, Jahreszulage, Dienstalterszulagen, Teuerungszulage) garantiert. Der nach altem Recht berechnete Betrag wird
@@ -751,7 +754,7 @@ so lange ausgerichtet, bis die Besoldung nach neuem Recht höher ist.
 
 Aufhebung bisherigen Rechts
 
-Mit Inkrafttreten dieser Verordnung wird die Verordnung über die Besoldung der
+Mit Inkrafttreten dieses Erlasses wird die Verordnung über die Besoldung der
 Lehrkräfte an den Volksschulen vom 20. November 1968 18 aufgehoben.
 § 53
 
@@ -816,10 +819,11 @@ Im Übrigen regelt der Erziehungsrat die Einzelheiten der Weiter- und Zusatzausb
 
 § 51
 c) Auftragsurlaub
-1
 Die Anstellungsbehörden können Lehrkräfte zur Ausführung bestimmter Aufträge vom Unterricht beurlauben.
 2
 Die Besoldung während des Urlaubs geht zu Lasten des Auftraggebers.
+1
+
 §§ 52-54 werden aufgehoben.
 § 56 Abs. 2
 Er stellt die Lehrer und das übrige Personal der Schule an, soweit die Anstellungskompetenz nicht dem Schulrat oder der Schulleitung übertragen worden
@@ -847,17 +851,15 @@ SRSZ 1.2.2014
 
 Die Anstellungsvoraussetzungen, das Arbeitsverhältnis und die Besoldung der
 Lehrer richten sich nach den kantonalen Vorschriften.
-
 3
 
-§ 54
+§ 54 21
 
-Referendum, Vollzug
+Referendum, Publikation
 
-Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der
-Kantonsverfassung unterstellt.
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 2
-Sie wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten in die Gesetzsammlung aufgenommen.
+Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
 Der Regierungsrat wird mit dem Vollzug beauftragt.
 1
@@ -866,22 +868,23 @@ Der Regierungsrat wird mit dem Vollzug beauftragt.
 
 Inkrafttreten
 
-Diese Verordnung tritt am 1. Januar 2003 21 in Kraft.
+Diese Verordnung tritt am 1. Januar 2003 22 in Kraft.
 1
 
-GS 20-306 mit Änderungen vom 19. Mai 2004 (PensionskassenV, GS 20-567), vom 24. Juni
-2004 (GS 20-575), vom 19. Oktober 2005 (V über die Volksschule, GS 21-38b) und vom 28.
-März 2012 (GS 23-29).
+Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
+20-306 mit Änderungen vom 19. Mai 2004 (PensionskassenV, GS 20-567), vom 24. Juni 2004
+(GS 20-575), vom 19. Oktober 2005 (V über die Volksschule, GS 21-38b), vom 28. März 2012
+(GS 23-29) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 2397).
 2
-SRSZ 100.000.
-3
 Bst. b in der Fassung vom 28. März 2012.
-4
+3
 Abs. 3 in der Fassung vom 28. März 2012.
-5
+4
 Abs. 1 in der Fassung vom 19. Mai 2004.
-6
+5
 Fassung vom 19. Mai 2004.
+6
+SRSZ 145.210.
 7
 Abs. 2 und 3 in der Fassung vom 28. März 2012.
 8
@@ -911,8 +914,11 @@ SRSZ 611.210.
 20
 SRSZ 152.100.
 21
-Abl 2002 2118; Änderungen vom 19. Mai 2004 und vom 24. Juni 2004 sind am 1. Januar
-2005 (Abl 2004 1418, 1530), vom 19. Oktober 2005 am 1. August 2006 (Abl 2006 1058) und
-vom 28. März 2012 am 1. August 2013 (Abl 2012 1538) in Kraft getreten.
+Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
+22
+Abl 2002 2118; Änderungen vom 19. Mai 2004 und vom 24. Juni 2004 am 1. Januar 2005
+(Abl 2004 1418, 1530), vom 19. Oktober 2005 am 1. August 2006 (Abl 2006 1058), vom 28.
+März 2012 am 1. August 2013 (Abl 2012 1538) und vom 17. Dezember 2013 am 1. Januar
+2014 (Abl 2013 2974) in Kraft getreten.
 
 14
