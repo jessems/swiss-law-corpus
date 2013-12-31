@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "111.1"
 title: "Verfassung des Kantons Solothurn"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/76282/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/76285/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15261"
 format: "pdf"
 ---
 
 111.1
 Verfassung des Kantons Solothurn (KV)
-Vom 8. Juni 1986 (Stand 1. August 2013)
+Vom 8. Juni 1986 (Stand 1. Januar 2014)
 
 Das Volk des Kantons Solothurn,
 im Bewusstsein seiner Verantwortung vor Gott für Mensch, Gemeinschaft
@@ -103,7 +103,7 @@ Die Zensur ist untersagt.
 111.1
 Art. 13 Versammlungs- und Vereinigungsfreiheit
 1
-Jeder hat das Recht, sich mit anderen zu versammeln und zu Vereinigungen zusammenzuschliessen oder Versammlungen und Vereinigungen fernzubleiben.
+Jeder hat das Recht, sich mit anderen zu versammeln und zu Vereinigun gen zusammenzuschliessen oder Versammlungen und Vereinigungen fernzubleiben.
 2
 Versammlungen und Kundgebungen auf öffentlichem Grund dürfen nur
 eingeschränkt oder verboten werden, wenn eine ernste und unmittelbare
@@ -382,7 +382,8 @@ l)
 weitere Beschlüsse, welche die Gesetzgebung obligatorisch der
 Volksabstimmung unterstellt.
 2
-Bei der Vorlage eines Gesetzes oder Beschlusses kann der Kantonsrat neben der Abstimmung über das Ganze auch eine solche über einzelne Bestimmungen mit oder ohne Varianten beschliessen.
+Bei der Vorlage eines Gesetzes oder Beschlusses kann der Kantonsrat
+neben der Abstimmung über das Ganze auch eine solche über einzelne Bestimmungen mit oder ohne Varianten beschliessen.
 Art. 36 Fakultative Volksabstimmungen
 1
 Auf Begehren von 1500 Stimmberechtigten oder fünf Einwohnergemeinden werden der Volksabstimmung unterbreitet:
@@ -425,10 +426,11 @@ Vorhaben von allgemeiner Tragweite kann eine Vernehmlassung durchgeführt werden
 8
 
 111.1
+2
+
 Die Vernehmlassungen sind amtlich anzukündigen. Das Recht zur Stellungnahme steht jedem zu.
 3
 Die Stellungnahmen sind öffentlich zugänglich.
-2
 
 2.8. Sicherung der Volksrechte
 Art. 40
@@ -484,8 +486,7 @@ Die Amteien sind die Wahlkreise für die Kantonsratswahlen.*
 Art. 44 Amtei- und Bezirksorgane
 1
 Amteiorgane sind die Oberämter, die Amtschreibereien und die Gerichte
-der Amtei. Das Gesetz kann bestimmen, dass für die Amteien Solothurn-Lebern und Bucheggberg-Wasseramt ein Oberamt und eine Amtschreiberei
-geführt wird.*
+der Amtei. Das Gesetz kann bestimmen, dass für die Amteien Solothurn-Lebern und Bucheggberg-Wasseramt ein Oberamt und eine Amtschreiberei geführt wird.*
 2
 Das Gesetz regelt ihre Zuständigkeit und Organisation.
 
@@ -516,7 +517,8 @@ Art. 47 Bestandes-, Gebiets- und Grenzänderungen
 Die Bildung, Vereinigung oder Auflösung und die Änderung im Bestand
 und Gebiet der Einwohner-, Bürger- und Kirchgemeinden bedürfen der Zustimmung der beteiligten Gemeinden und des Kantonsrates.
 2
-Grenzänderungen, die keine wesentliche Änderung im Gebiet der Gemeinde bedeuten, können durch Beschluss der beteiligten Gemeinden
+Grenzänderungen, die keine wesentliche Änderung im Gebiet der
+Gemeinde bedeuten, können durch Beschluss der beteiligten Gemeinden
 oder aus wichtigen Gründen auf Antrag einer dieser Gemeinden durch den
 Regierungsrat vorgenommen werden. Sein Entscheid kann von den beteiligten Gemeinden an den Kantonsrat weitergezogen werden.
 Art. 48 Zusammenarbeit, Zweckverbände
@@ -529,10 +531,11 @@ Mitwirkung; das Gesetz regelt die Einzelheiten.
 10
 
 111.1
+3
+
 Wenn regionale Aufgaben nur gemeinsam sinnvoll lösbar sind, kann das
 Gesetz die Gemeinden verpflichten, Zweckverbände zu bilden oder solchen
 beizutreten.
-3
 
 3.4. Einwohnergemeinden
 Art. 49 Zugehörigkeit, Gebietshoheit
@@ -644,12 +647,14 @@ Die vom Volk oder vom Kantonsrat gewählten Mitglieder von Behörden
 und Beamten geloben bei Amtsantritt, Verfassung und Gesetz zu beachten.
 Art. 63 Öffentlichkeit
 1
-Die Beratungen des Kantonsrates und des Regierungsrates sind öffentlich, soweit schützenswerte private oder öffentliche Interessen nicht entgegenstehen.
+Die Beratungen des Kantonsrates und des Regierungsrates sind öffentlich,
+soweit schützenswerte private oder öffentliche Interessen nicht entgegenstehen.
 2
 Das Gesetz regelt das Recht auf Einsichtnahme in amtliche Akten.
 Art. 64 Verantwortlichkeit
 1
-Der Kanton, die Gemeinden und die anderen Träger öffentlicher Aufgaben haften für den Schaden, der in Ausübung öffentlicher Tätigkeit Dritten widerrechtlich zugefügt wird.
+Der Kanton, die Gemeinden und die anderen Träger öffentlicher Aufgaben haften für den Schaden, der in Ausübung öffentlicher Tätigkeit Dritten
+widerrechtlich zugefügt wird.
 2
 Das Gesetz umschreibt die Haftung in weiteren Fällen. Es regelt die Verantwortlichkeit der Behörden, Beamten und Angestellten.
 Art. 65 Immunität
@@ -785,11 +790,12 @@ Nach der Bundesverfassung vom 18. April 1999 sind es die Artikel 45, 141 und
 15
 
 111.1
+2
+
 Weitere Zuständigkeiten können dem Kantonsrat durch Gesetz eingeräumt werden.
 3
 Durch die Gesetzgebung ist die Erteilung wichtiger Konzessionen dem
 Kantonsrat zu übertragen.
-2
 
 5.3. Regierungsrat und Verwaltung
 Art. 77 Stellung
@@ -957,10 +963,10 @@ Strafverfolgungsbehörden sind die Staatsanwaltschaft, die Jugendanwaltschaft, d
 18
 
 111.1
-Das Gesetz regelt die Strafbefehlskompetenz des Oberstaatsanwalts, der
-Staatsanwälte, der Jugendanwälte, der Untersuchungsbeamten, der Friedensrichter sowie die Befugnis von Verwaltungsbehörden, Strafen zu verfügen.*
 3
 
+Das Gesetz regelt die Strafbefehlskompetenz des Oberstaatsanwalts, der
+Staatsanwälte, der Jugendanwälte, der Untersuchungsbeamten, der Friedensrichter sowie die Befugnis von Verwaltungsbehörden, Strafen zu verfügen.*
 Art. 91 Verwaltungsgerichtsbarkeit
 1
 Die Verwaltungsgerichtsbarkeit wird ausgeübt durch
@@ -1089,10 +1095,11 @@ für beide Geschlechter gleich.
 Der Schulbesuch ist innerhalb der gesetzlich festgelegten Dauer obligatorisch.
 Art. 105 Öffentliche Schulen
 1
-Die Einwohnergemeinden errichten und führen die Volksschulen; der Kindergarten ist Teil der Volksschule. Der Kanton beteiligt sich an den
-Kosten.*
+Die Einwohnergemeinden errichten und führen die Volksschulen mit Ausnahme der sonderpädagogischen Institutionen; der Kindergarten ist Teil
+der Volksschule. Der Kanton beteiligt sich an den Kosten.*
 2
-Der Kanton errichtet und führt die übrigen öffentlichen Schulen.
+Der Kanton errichtet und führt sonderpädagogische Institutionen und die
+übrigen öffentlichen Schulen.*
 3
 Alle öffentlichen Schulen stehen unter der Aufsicht des Kantons.
 Art. 106 Berufs- und Weiterbildung
@@ -1120,7 +1127,6 @@ und stehen unter der Aufsicht des Kantons.
 Der gleiche Grundsatz gilt auch für privaten Unterricht während der obligatorischen Schulzeit, der anstelle des Schulbesuches tritt.
 3
 Der Kanton kann Privatschulen unterstützen.
-
 21
 
 111.1
@@ -1280,10 +1286,10 @@ allfällige weitere Einnahmen.
 24
 
 111.1
-Zweckverbände finanzieren ihre Ausgaben aus Leistungen der Mitglieder
-sowie aus Gebühren und Beiträgen. Sie erheben keine Steuern.
 2
 
+Zweckverbände finanzieren ihre Ausgaben aus Leistungen der Mitglieder
+sowie aus Gebühren und Beiträgen. Sie erheben keine Steuern.
 Art. 132 Kantonale Steuern
 1
 Der Kanton kann folgende Steuern erheben:
@@ -1397,9 +1403,10 @@ unterbreiten.
 26
 
 111.1
+5
+
 Lehnt das Volk die Verfassung oder einen Teil davon ab, so erarbeitet die
 Revisionsbehörde einen zweiten Entwurf. Wird auch dieser vom Volk abgelehnt, so ist das Revisionsverfahren gescheitert.
-5
 
 8.2. Übergangsbestimmungen
 Art. 140 Inkrafttreten
@@ -1491,7 +1498,8 @@ Gewährleistung der Bundesversammlung der Änderungen vom:
 30. November 2008 am 4. März 2013 (SR), 11. März 2013 (NR);
 26. September 2010 am 12. September 2011 (SR), 29. September 2011 (NR);
 11. März 2012 am 4. März 2013 (SR), 11. März 2013 (NR);
-23. September 2012 am 16. September 2013 (SR), 23. September 2013 (NR).
+23. September 2012 am 16. September 2013 (SR), 23. September 2013 (NR);
+14. April 2013 am 17. September 2014 (SR), 24. September 2014 (NR).
 
 28
 
@@ -1840,6 +1848,8 @@ Art. 74
 26.09.2010
 11.03.2012
 23.09.2012
+14.04.2013
+14.04.2013
 
 01.01.2011
 01.01.2011
@@ -1847,6 +1857,8 @@ Art. 74
 01.08.2012
 11.03.2012
 01.08.2013
+01.01.2014
+01.01.2014
 
 Art. 74 Abs. 1,
 b)
@@ -1890,6 +1902,8 @@ Art. 105 Abs. 1
 Art. 111
 Art. 121 Abs. 5
 Art. 58 Abs. 4
+Art. 105 Abs. 1
+Art. 105 Abs. 2
 
 30
 
@@ -1976,11 +1990,15 @@ geändert
 aufgehoben
 eingefügt
 eingefügt
+geändert
+geändert
 
 GS 105, 196
 GS 105, 196
 GS 2012, 15
 GS 2012, 67
+GS 2013, 11
+GS 2013, 11
 
 -
 
@@ -2279,6 +2297,8 @@ Art. 91 Abs. 1,
 e)
 Art. 91bis
 Art. 105 Abs. 1
+Art. 105 Abs. 1
+Art. 105 Abs. 2
 Art. 111
 Art. 121 Abs. 5
 Art. 127
@@ -2445,6 +2465,8 @@ aufgehoben
 
 28.11.2004
 26.09.2010
+14.04.2013
+14.04.2013
 26.09.2010
 11.03.2012
 04.12.1994
@@ -2454,6 +2476,8 @@ aufgehoben
 
 01.08.2005
 01.08.2012
+01.01.2014
+01.01.2014
 01.08.2012
 11.03.2012
 16.12.1994
@@ -2463,6 +2487,8 @@ aufgehoben
 
 eingefügt
 geändert
+geändert
+geändert
 aufgehoben
 eingefügt
 aufgehoben
@@ -2471,8 +2497,14 @@ geändert
 eingefügt
 
 GS 105, 196
+GS 2013, 11
+GS 2013, 11
 GS 105, 196
 GS 2012, 15
 -
 
 32
+
+111.1
+
+33
