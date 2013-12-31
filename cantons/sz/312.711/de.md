@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "312.711"
 title: "Verordnung über den Weinbau"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/82103/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82106/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16659"
 format: "pdf"
 ---
@@ -18,8 +18,8 @@ Verordnung über den Weinbau (WBV)
 
 Der Regierungsrat des Kantons Schwyz,
 in Ausführung der Art. 60 ff. des Bundesgesetzes über die Landwirtschaft (LwG)
-vom 29. April 19982 sowie der Verordnung über den Rebbau und die Einfuhr
-von Wein (Weinverordnung) vom 14. November 2007,3
+vom 29. April 1998 2 sowie der Verordnung über den Rebbau und die Einfuhr
+von Wein (Weinverordnung) vom 14. November 2007, 3
 
 beschliesst:
 I. Zuständigkeiten
@@ -59,9 +59,10 @@ Bewilligungspflicht
 
 Neuanpflanzungen, die der Weinerzeugung dienen, sind bewilligungspflichtig
 (Art. 60 Abs. 1 LwG).
+
 1
 
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 1
 
@@ -133,6 +134,7 @@ Das Produktionsgebiet umfasst den Kanton Schwyz gemäss Anhang 1.
 
 Mischverhältnis
 
+1
 Der nach dem Namen des Kantons bezeichnete und in Verkehr gebrachte AOCWein muss aus Trauben des Kantons Schwyz hergestellt sein.
 2
 Wird die Lage als Zusatzbezeichnung aufgeführt, müssen die Trauben aus der
@@ -142,7 +144,6 @@ Wird der Name der Gemeinde als zusätzliche Bezeichnung aufgeführt, muss
 mindestens 60% des Weines aus Trauben der entsprechenden Gemeinde stammen.
 4
 Vorbehalten bleibt der deklarationsfreie Verschnitt nach Lebensmittelrecht.
-1
 
 § 10
 
@@ -154,14 +155,14 @@ nur die im Anhang 2 aufgeführten Rebsorten angebaut werden.
 
 Methoden des Anbaus und der Weinbereitung
 
-1
 Die Rebberge müssen nach der guten fachlichen Praxis bewirtschaftet werden.
 Sie umfasst die Anbauformen Draht- und Stickelbau in der Falllinie oder auf
 Kleinterrassen.
 2
 Die Weinbereitung muss nach den Methoden der guten önologischen Praxis
-sowie gemäss Anhang 1 der Verordnung des EDI über alkoholische Getränke4
+sowie gemäss Anhang 1 der Verordnung des EDI über alkoholische Getränke 4
 erfolgen.
+1
 
 § 12
 
@@ -177,11 +178,12 @@ Es gelten die Höchsterträge pro Flächeneinheit gemäss Art. 21 Abs. 6 der Wei
 
 Analyse und sensorische Prüfung, Resultate, Ausschluss
 
-1
 Weine, die eine kontrollierte Ursprungsbezeichnung beanspruchen, werden
 beim Inverkehrbringen stichprobenweise einer Analyse und sensorischen Prü-
 
-SRSZ 1.2.2011
+1
+
+SRSZ 1.1.2015
 
 3
 
@@ -208,21 +210,21 @@ Genügt ein Los Wein den Anforderungen nicht, wird es von der Verwendung der
 kontrollierten Ursprungsbezeichnung ausgeschlossen.
 
 IV. Schlussbestimmungen
-§ 15
+§ 15 5
 
 Verfahren und Gebühren
 
-1
-Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege.5
-2
+Das Verfahren richtet sich nach dem Verwaltungsrechtspflegegesetz. 6
 Die Gebühren werden nach der Gebührenordnung für die Verwaltung und der
-Rechtspflege6 erhoben.
+Rechtspflege 7 erhoben.
+1
+2
 
 § 16
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung über den Weinbau vom 19. September 20017 wird aufgehoben.
+Die Verordnung über den Weinbau vom 19. September 2001 8 wird aufgehoben.
 § 17
 
 Inkrafttreten
@@ -230,7 +232,7 @@ Inkrafttreten
 Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
 2
-Sie tritt rückwirkend auf den 1. Juli 2009 in Kraft.8
+Sie tritt rückwirkend auf den 1. Juli 2009 in Kraft. 9
 1
 
 4
@@ -261,6 +263,7 @@ Wangen SZ
 - Sonnenrain (Rüteli, Nuolen)
 
 Schübelbach
+
 - Buttikon
 
 Tuggen
@@ -276,7 +279,9 @@ Freienbach**
 Wollerau**
 
 - Studenbühl
-** Die Weine der Gemeinden Freienbach und Wollerau dürfen die
+
+** Die Weine der Gemeinden
+Freienbach und Wollerau dürfen die
 Namen Leutschen oder Leutschner
 tragen.
 
@@ -287,7 +292,7 @@ Chiemer Gold, Chiemer Rubin
 
 Steinen
 
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 5
 
@@ -363,20 +368,24 @@ Zweigelt
 * Die Verwendung von international gängigen Synonyma ist möglich.
 1
 
-GS 22-96.
+GS 22-96 mit Änderung vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung,
+GS 23-97).
+2
 SR 910.1.
 3
 SR 916.140.
 4
 SR 817.022.110.
 5
-SRSZ 234.110.
+Abs. 1 in der Fassung vom 17. Dezember 2013.
 6
-SRSZ 173.111.
+SRSZ 234.110.
 7
-SRSZ 312.711; GS 20-161.
+SRSZ 173.111.
 8
-Abl 2010 517.
-2
+SRSZ 312.711; GS 20-161.
+9
+Abl 2010 517; Änderung vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in
+Kraft getreten.
 
 6
