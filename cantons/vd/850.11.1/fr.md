@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.11.1"
 title: "RÈGLEMENT d'application de la loi du 24 janvier 2006 d'aide aux personnes recourant à l'action médico-sociale"
 lang: "fr"
-version: "2013-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/fda97385-dc1c-4bbc-af66-72a459ab5fb2/html"
+version: "2014-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/590d040d-b875-4d47-84e4-746e122d2d59/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18372"
 format: "portal-html"
 ---
@@ -367,13 +367,13 @@ arrête
 
 <sup>1</sup> En cas de requête par un couple au sens de l'article 30 de la loi[^1] , dont l'un des membres demeure à domicile, le calcul du revenu déterminant tient compte dans une mesure raisonnable et par des références comparatives, du niveau de vie antérieur ainsi que du lieu de domicile de ce dernier. L'article 37 est applicable.
 
-###### Art. 41 Contribution d'un tiers en cas de libéralités (Art. 31 loi)[^39]
+###### Art. 41 Dessaisissement (Art. 31 loi)[^39]
 
-<sup>1</sup> Le SASH examine sous l'angle des cas dignes d'intérêts prévus par l'article 36, alinéa 4, les situations de personnes qui réaliseraient les conditions d'octroi de l'aide individuelle si elles ne s'étaient pas dessaisies de leurs ressources ou parts de fortune au sens de la législation sur les PC AVS/AI.
+<sup>1</sup> Le calcul du revenu déterminant prend en compte le montant de la fortune dessaisie conformément aux modalités de la législation sur les PC AVS/AI.
 
-<sup>2</sup> La subsidiarité de l'aide individuelle implique pour les requérants l'obligation d'entreprendre toute démarche utile auprès des personnes ou organismes qui ont bénéficié du dessaisissement, afin d'éviter ou limiter la prise en charge financière par l'Etat.
+<sup>2</sup> L'aide individuelle peut être accordée à titre d'avance, pour autant que le remboursement soit garanti par reconnaissance de dette ou titre hypothécaire. Les documents doivent notamment indiquer le montant dû et le débiteur ; leur réalisation ne doit, en principe, pas excéder une année.
 
-<sup>3</sup> En cas d'impossibilité avérée de restitution de tout ou partie du montant dessaisi, l'aide individuelle est avancée et le département exerce l'action alimentaire conformément à l'article 329, alinéa 3 CCS.
+<sup>3</sup> Dans les cas de rigueur, en tenant compte des principes de proportionnalité et d'égalité de traitement, une aide individuelle peut être accordée nonobstant l'absence de garantie au sens de l'alinéa 2. Cette aide est considérée comme avance et est remboursable par les héritiers du bénéficiaire pour autant qu'ils tirent profit de la succession.
 
 ###### Art. 42 Avance en attente de prestations (Art. 32 loi)[^40]
 
