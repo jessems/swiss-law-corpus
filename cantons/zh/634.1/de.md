@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "634.1"
 title: "Verordnung über die Durchführung des Bundesgesetzes über die direkte Bundessteuer"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/122472/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/122477/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22094"
 format: "pdf"
 ---
@@ -23,7 +23,7 @@ wendung der Art. 41 und 208 ff. des Bundesgesetzes über die direkte Bemessung
 Bundessteuer vom 14. Dezember 1990 / 9. Oktober 19984 (DBG) veranlagt und erhoben.
 2 Im Kalenderjahr 1999 ist eine nach Art. 40 und 42 ff. DBG4 ausgefüllte Steuererklärung einzureichen. Es finden jedoch die Abzüge
 und Tarife nach Art. 208 ff. DBG4 Anwendung.
-3 Die im Durchschnitt der Jahre 1997 und 1998 angefallenen ausserordentlichen Aufwendungen im Sinne von Art. 218 Abs. 5 DBG4 werden von den für die Steuerperioden 1999 und 2000 zu Grunde gelegten
+3 Die im Durchschnitt der Jahre 1997 und 1998 angefallenen ausserordentlichen Aufwendungen im Sinne von Art. 218 Abs. 5 DBG4 werden von den für die Steuerperioden 1999 und 2000 zugrunde gelegten
 steuerbaren Einkommen abgezogen.
 
 B. Behörden
@@ -37,10 +37,10 @@ Bundessteuer
 steuer wird den folgenden Organen übertragen:
 a. dem Steueramt und seinen Fachstäben, Divisionen und Dienstabteilungen,
 b. den Gemeindesteuerämtern,
-c. den Steuerrekurskommissionen,
+c.10 dem Steuerrekursgericht,
 d. dem Verwaltungsgericht.
 
-1. 10. 10 - 70
+1. 1. 14 - 83
 
 1
 
@@ -50,13 +50,17 @@ und Verfahren
 
 Verordnung über die Durchführung der direkten Bundessteuer
 
-§ 4.7 Soweit Organisation und Verfahren nicht bundesrechtlich
+§ 4.10 Soweit Organisation und Verfahren nicht bundesrechtlich
 geregelt sind, sind die Bestimmungen des kantonalen Rechts über die
-Organisation des Steueramtes, der Gemeindesteuerämter, der Steuerrekurskommissionen und des Verwaltungsgerichts sowie über das Verfahren vor diesen Behörden sinngemäss auf die Bundessteuerbehörden anwendbar.
+Organisation des Steueramtes, der Gemeindesteuerämter, des Steuerrekursgerichts und des Verwaltungsgerichts sowie über das Verfahren
+vor diesen Behörden sinngemäss auf die Bundessteuerbehörden anwendbar.
 
 II. Steueramt
 Geschäftsleitung und
 Fachstäbe7
+
+Dienstabteilung
+Bundessteuer7
 
 § 5. 1 Der Geschäftsleitung kommen zu:
 a. die Leitung und Überwachung des Vollzugs der direkten Bundessteuer (Art. 104 Abs. 1 DBG4),
@@ -68,48 +72,60 @@ d. die Orientierung der Steuerbehörden über Gesetzgebung und
 Rechtsprechung zur direkten Bundessteuer.
 2 Die Geschäftsleitung kann Aufgaben auf die Fachstäbe und die
 Dienstabteilung Inspektorat übertragen.6
-
-Dienstabteilung
-Bundessteuer7
-
 § 6. Der Dienstabteilung Bundessteuer7 kommen zu:
-a. die Mitwirkung bei der Veranlagung nach Massgabe der Vorschriften dieser Verordnung,
+die Mitwirkung bei der Veranlagung nach Massgabe der Vorschriften dieser Verordnung,
 b. die Führung des Registers der Steuerpflichtigen (Art. 122 DBG4),
 c.8
-d.7 die Erhebung von Beschwerden gegen Veranlagungsverfügungen
-und Einspracheentscheide bei den Steuerrekurskommissionen
-(Art. 141 Abs. 1 DBG4),
+d.10 die Erhebung von Beschwerden gegen Veranlagungsverfügungen
+und Einspracheentscheide beim Steuerrekursgericht (Art. 141
+Abs. 1 DBG4),
 e. der gesamte Steuerbezug (Art. 160 ff. DBG4),
-f. die Durchführung des Steuererklärungsverfahrens und die Veranlagung der Steuer für natürliche Personen ohne Staatssteuerpflicht (Art. 3 Abs. 5 DBG4),
+f.
+die Durchführung des Steuererklärungsverfahrens und die Veranlagung der Steuer für natürliche Personen ohne Staatssteuerpflicht (Art. 3 Abs. 5 DBG4),
 g. die Durchführung des Steuererklärungsverfahrens für die direkte
 Bundessteuer und ab Kalenderjahr 2000 auch für die Staats- und
 Gemeindesteuern bei juristischen Personen,
 h. der Erlass von Haftungsverfügungen (Art. 13 und 55 DBG4),
-i. die Antragstellung im Steuererlassverfahren an die Eidgenössische Erlasskommission und die Vertretung des Kantons in dieser
+i.
+die Antragstellung im Steuererlassverfahren an die Eidgenössische Erlasskommission und die Vertretung des Kantons in dieser
 Kommission, einschliesslich der Vertretung in Quellensteuerfällen
-(Art.102 Abs. 4 und 167 DBG4),
+(Art. 102 Abs. 4 und 167 DBG4),
+a.
+
 2
 
 Verordnung über die Durchführung der direkten Bundessteuer
 
+j.9
+k.
+l.
+m.
+n.
+o.
+p.
+q.
+r.
+s.9
+
 634.1
 
-j.9 der Entscheid über den Erlass von Steuerbeträgen bis zu der vom
+der Entscheid über den Erlass von Steuerbeträgen bis zu der vom
 Eidgenössischen Finanzdepartement festgesetzten Höhe,
-k. der Entscheid über die Rückforderung von bezahlten Steuern
+der Entscheid über die Rückforderung von bezahlten Steuern
 (Art. 168 Abs. 3 DBG4),
-l. die Sicherstellung von Steuerforderungen (Art. 169 Abs. 1 und
+die Sicherstellung von Steuerforderungen (Art. 169 Abs. 1 und
 Art. 173 DBG4),
-m. der Entscheid über die Löschung im Handelsregister (Art. 171
+der Entscheid über die Löschung im Handelsregister (Art. 171
 DBG4),
-n. der Entscheid über den Eintrag im Grundbuch (Art. 172 DBG4),
-o. die Festsetzung von Bussen wegen Verletzung von Verfahrenspflichten (Art. 174 DBG4),
-p. die Festsetzung des Pauschalanteils des Bundes am Quellensteuerertrag (Art. 17 Abs. 2 QStV5),
-q. die Abrechnung mit dem Bund (Art. 196 DBG4),
-r. die Repartition der kantonalen Anteile an der direkten Bundessteuer (Art. 111 Abs. 2 und 197 DBG4),
-9
-s. die Vertretung des Staates in diesen Verfahren vor Gericht und die
-Ergreifung von Rechtsmitteln, soweit diese Verordnung keine andere Stelle für zuständig erklärt.
+der Entscheid über den Eintrag im Grundbuch (Art. 172 DBG4),
+die Festsetzung von Bussen wegen Verletzung von Verfahrenspflichten (Art. 174 DBG4),
+die Festsetzung des Pauschalanteils des Bundes am Quellensteuerertrag (Art. 17 Abs. 2 QStV5),
+die Abrechnung mit dem Bund (Art. 196 DBG4),
+die Repartition der kantonalen Anteile an der direkten Bundessteuer (Art. 111 Abs. 2 und 197 DBG4),
+die Vertretung des Staates in diesen Verfahren vor Gericht und
+die Ergreifung von Rechtsmitteln, soweit diese Verordnung keine
+andere Stelle für zuständig erklärt.
+
 § 7.7 Den Divisionen und der Dienstabteilung Inventarkontrolle/ Divisionen und
 Dienstabteilung
 Erbschaftssteuer kommen zu:
@@ -122,7 +138,9 @@ c. die Einleitung der Veranlagung, wenn Verjährung droht (Art. 120
 Abs. 3 lit. a DBG4),
 d. die Mitwirkung bei besonderen Untersuchungsmassnahmen der
 Eidgenössischen Steuerverwaltung (Art. 190 DBG4),
-e. die Vertretung des Staates im Beschwerdeverfahren vor den Steuerrekurskommissionen.
+10
+e. die Vertretung des Staates im Beschwerdeverfahren vor dem
+Steuerrekursgericht.
 § 8. Der Dienstabteilung Spezialdienste7 kommen zu:
 Dienstabteilung
 7
@@ -131,7 +149,7 @@ hinterziehung, die Ermittlung der Nachsteuergrundlagen sowie die
 Festsetzung von Nachsteuern und Bussen wegen Steuerhinterziehung (Art. 175, 176, 177, 178 und 181 DBG4),
 b. die Strafanzeige wegen Steuerbetrugs und Veruntreuung von Quellensteuern (Art. 188 Abs. 1 DBG4),
 
-1. 10. 10 - 70
+1. 1. 14 - 83
 
 3
 
@@ -139,21 +157,22 @@ b. die Strafanzeige wegen Steuerbetrugs und Veruntreuung von Quellensteuern (Art
 
 Verordnung über die Durchführung der direkten Bundessteuer
 
-c. der Erlass von Haftungsverfügungen (Art. 177 Abs. 1 und 179 Abs. 1
-DBG4),
+c. der Erlass von Haftungsverfügungen (Art. 177 Abs. 1 und 179
+Abs. 1 DBG4),
 d.7 die Vertretung des Staates in diesen Verfahren vor Strafuntersuchungsbehörden, vor Gerichten und die Ergreifung der Rechtsmittel.
 Dienstabteilung
 Recht
 
 § 9.7 Der Dienstabteilung Recht kommen zu:
-a. der Entscheid über Steuerbefreiungen (Art. 56 DBG4) und die
-Vertretung des Staates in diesen Verfahren vor Gerichten sowie die
-Ergreifung von Rechtsmitteln,
-b.9 die Erhebung von Beschwerden gegen Beschwerdeentscheide der
-Steuerrekurskommissionen beim Verwaltungsgericht (Art. 145
-Abs. 2 in Verbindung mit Art. 141 Abs. 1 DBG4) und von Beschwerden beim Bundesgericht (Art. 146 DBG4),
-c. die Vertretung des Staates im Beschwerdeverfahren vor dem Verwaltungsgericht und dem Bundesgericht, soweit diese Verordnung
-keine andere Stelle für zuständig erklärt.
+der Entscheid über Steuerbefreiungen (Art. 56 DBG4) und die
+Vertretung des Staates in diesen Verfahren vor Gerichten sowie
+die Ergreifung von Rechtsmitteln,
+b.10 die Erhebung von Beschwerden gegen Beschwerdeentscheide des
+Steuerrekursgerichts beim Verwaltungsgericht (Art. 145 Abs. 2 in
+Verbindung mit Art. 141 Abs. 1 DBG4) und von Beschwerden
+beim Bundesgericht (Art. 146 DBG4),
+c. die Vertretung des Staates im Beschwerdeverfahren vor dem Verwaltungsgericht und dem Bundesgericht, soweit diese Verordnung keine andere Stelle für zuständig erklärt.
+a.
 
 Dienstabteilung
 Quellensteuer7
@@ -176,10 +195,11 @@ Eidgenössischen Finanzdepartement festgesetzten Höhe.
 
 Übrige Dienstabteilungen
 
-§ 11.9 Die Dienstabteilungen Wertschriften und Logistik sowie die
-Gruppe Inspektorat stehen der Dienstabteilung Bundessteuer und den
-Divisionen einschliesslich der Dienstabteilung Inventarkontrolle/Erbschaftssteuer im Rahmen ihrer Aufgaben und Befugnisse auch für die
-Belange der direkten Bundessteuer zur Verfügung.
+§ 11.9 Die Dienstabteilungen Wertschriften und Logistik sowie
+die Gruppe Inspektorat stehen der Dienstabteilung Bundessteuer und
+den Divisionen einschliesslich der Dienstabteilung Inventarkontrolle/
+Erbschaftssteuer im Rahmen ihrer Aufgaben und Befugnisse auch für
+die Belange der direkten Bundessteuer zur Verfügung.
 
 4
 
@@ -206,12 +226,13 @@ von Steuerpflichtigen (Art. 159 Abs. 1 DBG4),
 h. die Mitwirkung bei der Erhebung der Quellensteuern nach Massgabe der Quellensteuerverordnungen I2 und II3.
 
 IV. Rechtsmittelinstanzen7
-§ 13.7 1 Die Steuerrekurskommissionen sind erste Beschwerde- Steuerrekurskommissionen
-instanz.
-2 Ausgenommen sind Beschwerden gegen Entscheide über Nachsteuern und Bussen sowie Steuererlass.9
+§ 13.10 1 Das Steuerrekursgericht ist erste Beschwerdeinstanz.
+Steuerrekurs2 Ausgenommen sind Beschwerden gegen Entscheide über Nach- gericht
+steuern und Bussen, Sicherstellung sowie Steuererlass.
 § 14.7 1 Das Verwaltungsgericht ist zweite Beschwerdeinstanz.
 Verwaltungs2 Für Beschwerden gegen Entscheide über Nachsteuern und Bus- gericht
-sen sowie Steuererlass ist allein das Verwaltungsgericht zuständig.9
+sen, Sicherstellung sowie Steuererlass ist allein das Verwaltungsgericht
+zuständig.10
 
 C. Ordentliches Veranlagungsverfahren
 I. Vorbereitungsverfahren
@@ -219,7 +240,7 @@ I. Vorbereitungsverfahren
 pflichtigen natürlichen Personen mit Wohnsitz im Kanton von den
 Gemeindesteuerämtern, für alle übrigen Steuerpflichtigen von der
 Dienstabteilung Bundessteuer7 erstellt.
-1. 10. 10 - 70
+1. 1. 14 - 83
 
 5
 
@@ -278,7 +299,7 @@ Verordnung über die Durchführung der direkten Bundessteuer
 3 Erhebt der Einsprecher eine Sprungbeschwerde oder gelangt die
 Veranlagungsbehörde zur Überzeugung, eine solche sei zweckmässig,
 holt diese die erforderliche Zustimmung ein und übergibt die Sache an
-die Dienstabteilung Bundessteuer zur Weiterleitung an die Steuerrekurskommissionen (Art. 132 Abs. 2 DBG4).
+die Dienstabteilung Bundessteuer zur Weiterleitung an das Steuerrekursgericht (Art. 132 Abs. 2 DBG4).10
 
 § 22.7 1 Die Dienstabteilung Bundessteuer, die Division oder die EinspracheDienstabteilung Inventarkontrolle/Erbschaftssteuer eröffnet den Ein- entscheid
 spracheentscheid dem Einsprecher.
@@ -305,7 +326,7 @@ termine sowie die kantonalen Einzahlungsstellen öffentlich bekannt
 § 28.9 Zahlstellen sind die Zürcher Kantonalbank mit ihren Filia- Zahlstellen
 len und die Poststellen (Art. 163 Abs. 3 DBG4).
 
-1. 10. 10 - 70
+1. 1. 14 - 83
 
 7
 
@@ -363,9 +384,17 @@ Verordnung über die Durchführung der direkten Bundessteuer
 
 634.1
 
-3 Der einstufige Instanzenzug gemäss § 14 Abs. 2 gilt für Nachsteuerund Bussenverfahren, die entweder die Steuerperioden ab 2001 oder
-sowohl solche als auch frühere Steuerperioden betreffen. Soweit Verfahren ausschliesslich Steuerperioden vor 2001 zu Grunde liegen, sind
-die Steuerrekurskommissionen als einzige Beschwerdeinstanz zuständig.
+3 Der einstufige Instanzenzug gemäss § 14 Abs. 2 gilt für Nachsteuer- und Bussenverfahren, die entweder die Steuerperioden ab 2001
+oder sowohl solche als auch frühere Steuerperioden betreffen. Soweit
+Verfahren ausschliesslich Steuerperioden vor 2001 zugrunde liegen,
+sind die Steuerrekurskommissionen als einzige Beschwerdeinstanz
+zuständig.
+
+Übergangsbestimmung zur Änderung vom 28. August 2013
+(OS 68, 381)
+Für Geschäfte betreffend Sicherstellung, die im Zeitpunkt des
+Inkrafttretens dieser Revision vor dem Steuerrekursgericht hängig
+sind, bleibt das Steuerrekursgericht zuständig.
 
 1
 
@@ -380,8 +409,10 @@ LS 631.41.
 2004.
 9 Fassung gemäss RRB vom 30. Juni 2010 (OS 65, 469; ABl 2010, 1481). In Kraft
 seit 1. August 2010.
+10 Fassung gemäss RRB vom 28. August 2013 (OS 68, 381; ABl 2013-09-13). In
+Kraft seit 1. Januar 2014.
 2
 
-1. 10. 10 - 70
+1. 1. 14 - 83
 
 9
