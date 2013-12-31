@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "170.11"
 title: "LOI sur la responsabilité de l'Etat, des communes et de leurs agents"
 lang: "fr"
-version: "2011-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/93dd13db-ed66-4ef1-8d77-3e441d66cf08/html"
+version: "2014-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/170.11?id=9e3f74cd-f946-4a4c-8e5a-1356734402f1"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22115"
 format: "portal-html"
 ---
@@ -39,22 +39,21 @@ décrète
 
 <sup>1</sup> Les agents qui exercent la fonction publique cantonale sont, notamment :
 
-| 1. | les membres du Grand Conseil ; |
-|---|---|
-| 2. | les membres du Conseil d'Etat ; |
-| 3. | les membres du Tribunal cantonal ; |
-| 3bis. | les membres du Tribunal administratif ; |
-| 4. | les professeurs de l'Université ; |
-| 5. | les magistrats de l'ordre judiciaire ; |
-| 6. | les magistrats du Ministère public ; |
-| 7. | ... |
-| 8. | les membres des commissions permanentes et temporaires ; |
-| 9. | les collaborateurs de l'Etat au sens de loi sur le personnel de l'Etat de Vaud <sup>[^4]</sup> ; |
-| 10. | ... |
-| 11. | le personnel rétribué par un établissement public doté de la personnalité juridique ; |
-| 12. | les agents de corporations de droit public ; |
-| 13. | les agents des personnes privées, physiques ou morales, chargées de tâches de droit public ; |
-| 14. | le médiateur administratif. |
+- 1. les membres du Grand Conseil;
+- 2. les membres du Conseil d'Etat;
+- 3. les membres du Tribunal cantonal;
+- 3bis. ...
+- 4. les professeurs de l'Université;
+- 5. les magistrats de l'ordre judiciaire;
+- 6. les magistrats du Ministère public;
+- 7. les membres de la Cour des comptes;
+- 8. les membres des commissions permanentes et temporaires;
+- 9. les collaborateurs de l'Etat au sens de loi sur le personnel de l'Etat de Vaud[^4];
+- 10. ...
+- 11. le personnel rétribué par un établissement public doté de la personnalité juridique;
+- 12. les agents de corporations de droit public;
+- 13. les agents des personnes privées, physiques ou morales, chargées de tâches de droit public;
+- 14. le médiateur administratif.
 
 <sup>2</sup> Exercent la fonction publique communale, les membres des autorités, les fonctionnaires, les employés et les autres agents des corporations communales.
 
@@ -80,7 +79,7 @@ décrète
 
 ###### Art. 8
 
-<sup>1</sup> Les dispositions du code des obligations relatives aux obligations résultant d'actes illicites sont, au surplus, applicables par analogie à titre de droit cantonal.
+<sup>1</sup> Les dispositions du code des obligations[^5] relatives aux obligations résultant d'actes illicites sont, au surplus, applicables par analogie à titre de droit cantonal.
 
 # Chapitre III Responsabilité de l'agent envers la corporation publique
 
@@ -110,7 +109,7 @@ décrète
 
 ###### Art. 13
 
-<sup>1</sup> Les dispositions du code des obligations relatives aux obligations résultant d'actes illicites sont, au surplus, applicables par analogie à titre de droit cantonal.
+<sup>1</sup> Les dispositions du code des obligations[^5] relatives aux obligations résultant d'actes illicites sont, au surplus, applicables par analogie à titre de droit cantonal.
 
 # Chapitre IV Procédure
 
@@ -136,7 +135,7 @@ décrète
 
 <sup>5</sup> Si le Grand Conseil ordonne le procès, son bureau agit au nom de l'Etat et en avise la partie adverse.
 
-###### Art. 17[^5]
+###### Art. 17[^6]
 
 <sup>1</sup> La cause est jugée par la juridiction civile ordinaire.
 
@@ -152,9 +151,9 @@ décrète
 
 <sup>7</sup> ...
 
-###### Art. 18[^6]
+###### Art. 18[^7]
 
-<sup>1</sup> Le Code de procédure civile suisse[^7] est applicable aux procédures fondées sur la présente loi.
+<sup>1</sup> Le Code de procédure civile suisse[^8] est applicable aux procédures fondées sur la présente loi.
 
 <sup>2</sup> ...
 
@@ -164,7 +163,7 @@ décrète
 
 <sup>1</sup> Le Conseil d'Etat ne peut intenter une action directe ou récursoire fondée sur les articles 9 et 10 contre un agent de l'ordre judiciaire sans l'accord du Tribunal cantonal.
 
-###### Art. 20[^8]
+###### Art. 20[^9]
 
 ...
 
@@ -210,8 +209,8 @@ décrète
 [^2]: Historique: Modif. 4 du 03.05.2005 (Modification Art. 2; entrée en vigueur au 01.07.2005)
 [^3]: Historique: Modif. 1 du 08.09.1971 (Modification Al. 1 ch.7; entrée en vigueur au 01.10.1971) / Modif. 2 du 18.12.1989 (Introduction Al. 1 ch.3bis; entrée en vigueur au 01.07.1991) / Modif. 3 du 18.01.2005 (Modification Al. 1 ch.9; entrée en vigueur au 01.05.2005; Abrogation Al. 1 ch.10; entrée en vigueur au 01.05.2005) / Modif. 5 du 09.01.2007 (Abrogation Al. 1 ch.7; entrée en vigueur au 01.01.2007) / Modif. 6 du 19.05.2009 (Introduction Al. 1 ch.14; entrée en vigueur au 01.09.2009) / Modif. 7 du 19.05.2009 (Modification Al. 1 ch.6; entrée en vigueur au 01.01.2011) / Modif. 9 du 12.03.2013 (Abrogation Al. 1 ch.3bis; entrée en vigueur au 01.01.2014; Modification Al. 1 ch.7; entrée en vigueur au 01.01.2014)
 [^4]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-[^5]: Historique: Modif. 8 du 16.12.2009 (Modification Al. 1,2; entrée en vigueur au 01.01.2011; Abrogation Al. 3-7; entrée en vigueur au 01.01.2011)
-[^6]: Historique: Modif. 8 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011; Abrogation Al. 2,3; entrée en vigueur au 01.01.2011)
-[^7]: Code de procédure civile suisse du 19.12.2008 (RS 272)
-[^8]: Historique: Modif. 8 du 16.12.2009 (Abrogation Art. 20; entrée en vigueur au 01.01.2011)
-[^9]: Code des obligations du 30 mars 1911, RS 220
+[^5]: Code des obligations du 30 mars 1911, RS 220
+[^6]: Historique: Modif. 8 du 16.12.2009 (Modification Al. 1,2; entrée en vigueur au 01.01.2011; Abrogation Al. 3-7; entrée en vigueur au 01.01.2011)
+[^7]: Historique: Modif. 8 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011; Abrogation Al. 2,3; entrée en vigueur au 01.01.2011)
+[^8]: Code de procédure civile suisse du 19.12.2008 (RS 272)
+[^9]: Historique: Modif. 8 du 16.12.2009 (Abrogation Art. 20; entrée en vigueur au 01.01.2011)
