@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "912.5"
 title: "Einführungsgesetz zur Bundesgesetzgebung über das Kindes- und Erwachsenenschutzrecht"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/912.5/versions/1430/show_as_json"
+version: "2014-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/912.5/versions/1480/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17113"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz<br>zur Bundesgesetzgebung über das Kindes- und Erwachsenensc
 
 (EG-KES)
 
-vom 24.04.2012 (Stand 01.01.2013)
+vom 24.04.2012 (Stand 01.01.2014)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -76,11 +76,11 @@ als Gesetz:[^2]
 
 ###### Art. 9 Verantwortlichkeit
 
-<sup>1</sup> Der Kanton hat für die nach Art. 454 ZGB zu vergütenden Schadenersatz- und Genugtuungsansprüche ein Rückgriffsrecht auf die Trägerschaft der Kindes- und Erwachsenenschutzbehörde.
+<sup>1</sup> Der Kanton hat für die nach Art. 454 ZGB zu vergütenden Schadenersatz- und Genugtuungsansprüche ein Rückgriffsrecht auf die Trägerschaft der Kindes- und Erwachsenenschutzbehörde oder auf die nach Art. 33 des Sozialhilfegesetzes vom 27. September 1998[^11] für die Aufsicht zuständige Stelle.\*
 
-<sup>2</sup> Hat die Trägerschaft der Kindes- und Erwachsenenschutzbehörde dem Kanton nach Abs. 1 dieser Bestimmung Ersatz zu leisten, so steht ihr der Rückgriff auf die Personen zu, die den Schaden vorsätzlich oder grobfahrlässig verursacht haben.
+<sup>2</sup> Hat die Trägerschaft der Kindes- und Erwachsenenschutzbehörde oder die nach Art. 33 des Sozialhilfegesetzes vom 27. September 1998[^12] für die Aufsicht zuständige Stelle dem Kanton nach Abs. 1 dieser Bestimmung Ersatz zu leisten, so steht ihr der Rückgriff auf die Personen zu, die den Schaden vorsätzlich oder grobfahrlässig verursacht haben.\*
 
-<sup>3</sup> Soweit das Bundesrecht keine abweichende Regelung enthält, werden die Bestimmungen des Verantwortlichkeitsgesetzes vom 7. Dezember 1959[^11] sachgemäss angewendet.
+<sup>3</sup> Soweit das Bundesrecht keine abweichende Regelung enthält, werden die Bestimmungen des Verantwortlichkeitsgesetzes vom 7. Dezember 1959[^13] sachgemäss angewendet.
 
 # (3.) III. Verfahren
 
@@ -88,14 +88,14 @@ als Gesetz:[^2]
 
 ###### Art. 10 Anwendbares Recht a) Kindes- und Erwachsenenschutzbehörde
 
-<sup>1</sup> Für das Verfahren vor der Kindes- und Erwachsenenschutzbehörde werden, soweit das ZGB oder dieser Erlass keine Regelung enthält, die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 1965[^12] über das Verfahren vor Verwaltungsbehörden sachgemäss angewendet.
+<sup>1</sup> Für das Verfahren vor der Kindes- und Erwachsenenschutzbehörde werden, soweit das ZGB oder dieser Erlass keine Regelung enthält, die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 1965[^14] über das Verfahren vor Verwaltungsbehörden sachgemäss angewendet.
 
 ###### Art. 11 b) gerichtliche Beschwerdeinstanzen
 
 <sup>1</sup> Soweit das ZGB oder dieser Erlass keine Regelung enthält, werden sachgemäss angewendet:
 
-- a) vor der Verwaltungsrekurskommission die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 1965[^13] über das Rekursverfahren;
-- b) vor dem Kantonsgericht die Bestimmungen der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008[^14].
+- a) vor der Verwaltungsrekurskommission die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 1965[^15] über das Rekursverfahren;
+- b) vor dem Kantonsgericht die Bestimmungen der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008[^16].
 
 ###### Art. 12 Protokoll
 
@@ -133,7 +133,7 @@ als Gesetz:[^2]
 
 - a) Antragstellung auf Neuregelung der elterlichen Sorge (Art. 134 Abs. 1 ZGB);
 - b) Genehmigung von Unterhaltsverträgen sowie Neuregelung der elterlichen Sorge bei Einigkeit der Eltern (Art. 134 Abs. 3 und Art. 287 ZGB);
-- c) Antragstellung zur Anordnung einer Kindesvertretung im Scheidungs- oder Trennungsprozess (Art. 299 Abs. 2 Bst. b der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008[^15]);
+- c) Antragstellung zur Anordnung einer Kindesvertretung im Scheidungs- oder Trennungsprozess (Art. 299 Abs. 2 Bst. b der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008[^17]);
 - d) Zustimmung zur Adoption des bevormundeten Kindes (Art. 265 Abs. 3 ZGB);
 - e) Entgegennahme der Zustimmungserklärung von Vater und Mutter zur Adoption (Art. 265 a Abs. 2 ZGB);
 - f) Übertragung der elterlichen Sorge auf den Vater (Art. 298 Abs. 2 ZGB) oder von einem Elternteil auf den anderen auf gemeinsamen Antrag der unverheirateten Eltern (Abs. 3);
@@ -156,7 +156,7 @@ als Gesetz:[^2]
 - g) Vollstreckung (Art. 450 g ZGB);
 - h) Auskunftserteilung über das Vorliegen und die Wirkungen einer Massnahme des Erwachsenenschutzes (Art. 451 Abs. 2 ZGB) und Gewährung des Akteneinsichtsrechts (Art. 449 b ZGB);
 - i) Übertragung der bestehenden Massnahme an die Behörde des neuen Wohnsitzes (Art. 442 und 444 ZGB);
-- j) Ausübung des Strafantragsrechts (Art. 30 Abs. 2 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^16]).
+- j) Ausübung des Strafantragsrechts (Art. 30 Abs. 2 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^18]).
 
 ###### Art. 20 d) Vorsorgliche Massnahmen
 
@@ -292,35 +292,35 @@ als Gesetz:[^2]
 
 # (6.) VI. Schlussbestimmungen
 
-###### Art. 41 [^17]
+###### Art. 41 [^19]
 
-###### Art. 42 [^18]
+###### Art. 42 [^20]
 
-###### Art. 43 [^19]
+###### Art. 43 [^21]
 
-###### Art. 44 [^20]
+###### Art. 44 [^22]
 
-###### Art. 45 [^21]
+###### Art. 45 [^23]
 
-###### Art. 46 [^22]
+###### Art. 46 [^24]
 
-###### Art. 47 [^23]
+###### Art. 47 [^25]
 
-###### Art. 48 [^24]
+###### Art. 48 [^26]
 
-###### Art. 49 [^25]
+###### Art. 49 [^27]
 
-###### Art. 50 [^26]
+###### Art. 50 [^28]
 
-###### Art. 51 [^27]
+###### Art. 51 [^29]
 
-###### Art. 52 [^28]
+###### Art. 52 [^30]
 
-###### Art. 53 [^29]
+###### Art. 53 [^31]
 
-###### Art. 54 [^30]
+###### Art. 54 [^32]
 
-###### Art. 55 [^31]
+###### Art. 55 [^33]
 
 ###### Art. 56 Vollzugsbeginn
 
@@ -333,12 +333,16 @@ nGS 47–149
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 47–149 | 24.04.2012 | 01.01.2013 |
+| Art. 9, Abs. 1 | geändert | 2014-028 | 28.01.2014 | 01.01.2014 |
+| Art. 9, Abs. 2 | geändert | 2014-028 | 28.01.2014 | 01.01.2014 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 24.04.2012 | 01.01.2013 | Erlass | Grunderlass | 47–149 |
+| 28.01.2014 | 01.01.2014 | Art. 9, Abs. 1 | geändert | 2014-028 |
+| 28.01.2014 | 01.01.2014 | Art. 9, Abs. 2 | geändert | 2014-028 |
 
 [^1]: ABl 2011, 2846 ff.
 [^2]: Abgekürzt EG-KES. Vom Kantonsrat erlassen am 21. Februar 2012; nach unbenützter Referendumsfrist rechtsgültig geworden am 24. April 2012; Art. 2 bis 4 in Vollzug ab 1. Juli 2012, übrige Bestimmungen in Vollzug ab 1. Januar 2013.
@@ -350,14 +354,14 @@ nGS 47–149
 [^8]: sGS 151.2.
 [^9]: SR 935.61.
 [^10]: sGS 151.2.
-[^11]: sGS 161.1.
-[^12]: sGS 951.1.
-[^13]: sGS 951.1.
-[^14]: SR 272.
-[^15]: SR 272.
-[^16]: SR 311.0.
-[^17]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^18]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^11]: sGS 381.1.
+[^12]: sGS 381.1.
+[^13]: sGS 161.1.
+[^14]: sGS 951.1.
+[^15]: sGS 951.1.
+[^16]: SR 272.
+[^17]: SR 272.
+[^18]: SR 311.0.
 [^19]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^20]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^21]: Änderungen bisherigen Rechts werden nicht aufgeführt.
@@ -371,3 +375,5 @@ nGS 47–149
 [^29]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^30]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^31]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^32]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^33]: Änderungen bisherigen Rechts werden nicht aufgeführt.
