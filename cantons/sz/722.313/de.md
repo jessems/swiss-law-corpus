@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "722.313"
 title: "Verordnung zum Schutze der Gebiete Schwantenau, Roblosen, Breitried, Schützenried, Oberer Sihlsee und Allmig"
 lang: "de"
-version: "1994-08-29"
-source: "https://www.lexfind.ch/tolv/85701/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85705/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17421"
 format: "pdf-layout"
 ---
@@ -210,9 +210,9 @@ Wird die zur Pflege notwendige Nutzung unterlassen, entfällt der Anspruch auf B
 
 Widerhandlungen gegen diese Verordnung werden nach den Vorschriften der Verordnung über den Strafprozess im Kanton Schwyz vom 28. August 1974[^8] mit Haft oder Busse bestraft.
 
-###### § 22 Rechtsmittel
+###### § 22[^9] Rechtsmittel
 
-Verfügungen, die in Anwendung der vorstehenden Bestimmungen erlassen werden, können nach Massgabe der Verordnung über die Verwaltungsrechtspflege vom 6. Juni 1974[^9] angefochten werden.
+Verfügungen, die in Anwendung der vorstehenden Bestimmungen erlassen werden, können nach Massgabe des Verwaltungsrechtspflegegesetzes vom 6. Juni 1974[^10] angefochten werden.
 
 ###### § 23 Fachkommission
 
@@ -220,15 +220,15 @@ Das zuständige Departement kann für den Vollzug dieser Verordnung eine beraten
 
 ###### § 24 Aufhebung bisherigen Rechts und von öffentlichen Wegen
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung werden die Beschlüsse des Justizdepartementes vom 24. August 1990 über eine Planungszone für das Gebiet Schwantenau-Roblosen[^10] sowie über eine Planungszone für das Gebiet Breitried/Schützenried, Oberer Sihlsee und Allmig[^11] aufgehoben.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung werden die Beschlüsse des Justizdepartementes vom 24. August 1990 über eine Planungszone für das Gebiet Schwantenau-Roblosen[^11] sowie über eine Planungszone für das Gebiet Breitried/Schützenried, Oberer Sihlsee und Allmig[^12] aufgehoben.
 
 <sup>2</sup> Öffentliche Wege innerhalb der Schutzgebiete, die in den Schutzplänen nicht als öffentlich begehbar gekennzeichnet sind, werden aufgehoben.
 
 ###### § 25 Inkrafttreten
 
-Diese Verordnung tritt mit der Publikation im Amtsblatt in Kraft und wird in die Gesetzsammlung aufgenommen.
+Diese Verordnung tritt mit der Publikation im Amtsblatt in Kraft und wird in die Gesetzsammlung aufgenommen.[^13]
 
-[^1]: GS 18-481.
+[^1]: GS 18-481 mit Änderung vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SRSZ 400.100.
 [^3]: SRSZ 721.110
 [^4]: SR 451.
@@ -236,6 +236,8 @@ Diese Verordnung tritt mit der Publikation im Amtsblatt in Kraft und wird in die
 [^6]: SRSZ 721.110.
 [^7]: SRSZ 721.111.
 [^8]: SRSZ 233.110.
-[^9]: SRSZ 234.110.
-[^10]: GS 18-56.
-[^11]: GS 18-59.
+[^9]: Fassung vom 17. Dezember 2013.
+[^10]: SRSZ 234.110.
+[^11]: GS 18-56.
+[^12]: GS 18-59.
+[^13]: Änderung vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
