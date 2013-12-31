@@ -1,22 +1,22 @@
 ---
 jurisdiction: "SZ"
 number: "215.111"
-title: "Vollzugsverordnung zur Verordnung über das Bergregal und die Nutzung des Untergrundes"
+title: "Vollzugsverordnung zum Gesetz über das Bergregal und die Nutzung des Untergrundes"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/82184/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82187/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16673"
 format: "pdf"
 ---
 
 215.111
-Vollzugsverordnung zur Verordnung über das Bergregal und die Nutzung des
+Vollzugsverordnung zum Gesetz über das Bergregal und die Nutzung des
 Untergrundes 1
 (Vom 30. Mai 2000)
 
 Der Regierungsrat des Kantons Schwyz,
-gestützt auf §§ 32 Abs. 2, 33 Abs. 3, 39 Abs. 3 und 46 der Verordnung über
-das Bergregal und die Nutzung des Untergrundes (VBNU),2
+gestützt auf §§ 32 Abs. 2, 33 Abs. 3, 39 Abs. 3 und 46 des Gesetzes über das
+Bergregal und die Nutzung des Untergrundes vom 10. Februar 1999 (GBNU), 2
 
 beschliesst:
 
@@ -35,15 +35,15 @@ Regierungsrat
 
 Der Regierungsrat:
 a) übt die Oberaufsicht über die Verwaltung des Bergregals und des Untergrundes aus;
-b) entscheidet über den Rückkauf einer Konzession (§ 20 VBNU);
-c) erklärt, ob der Kanton das Heimfallsrecht (§ 21 VBNU) beanspruchen will.
+b) entscheidet über den Rückkauf einer Konzession (§ 20 GBNU);
+c) erklärt, ob der Kanton das Heimfallsrecht (§ 21 GBNU) beanspruchen will.
 §33
 
 Volkswirtschaftsdepartement
 
 Das Volkswirtschaftsdepartement:
-a) erlässt kantonale Nutzungspläne (§ 31 VBNU);
-b) erteilt die Rahmenkonzession (§ 35 VBNU).
+a) erlässt kantonale Nutzungspläne (§ 31 GBNU);
+b) erteilt die Rahmenkonzession (§ 35 GBNU).
 §44
 
 Amt für Raumentwicklung
@@ -51,13 +51,13 @@ Amt für Raumentwicklung
 Das Amt für Raumentwicklung:
 a) erteilt die Konzession oder die Bewilligung für die Nutzung des Bergregals
 oder des Untergrundes;
-b) erteilt das Enteignungsrecht (§ 11 VBNU);
-c) ist Aufsichtsbehörde im Sinne von § 37 VBNU.
+b) erteilt das Enteignungsrecht (§ 11 GBNU);
+c) ist Aufsichtsbehörde im Sinne von § 37 GBNU.
 2
 Das Amt für Raumentwicklung ist im Übrigen in den weiteren Belangen zuständig, in denen nicht eine andere Instanz hiefür bezeichnet ist.
 1
 
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 1
 
@@ -68,7 +68,6 @@ III. Verfahren und Koordination
 1. Inhalt des Gesuchs
 a) Rahmenkonzession
 
-1
 Das Rahmenkonzessionsgesuch muss folgende Unterlagen enthalten:
 a) Angaben zur Person des Gesuchstellers sowie dessen Unterschrift;
 b) Katasterplan mit Angaben über die Grundeigentumsverhältnisse;
@@ -76,12 +75,12 @@ c) Situations- oder Baupläne;
 d) Angaben über Art und Umfang der konzessionspflichtigen Nutzung.
 2
 Diese Unterlagen können auch mit dem Gesuch für den Erlass des Nutzungsplanes eingereicht werden.
+1
 
 §6
 
 b) Konzession
 
-1
 Das Konzessionsgesuch muss zusätzlich zu den in § 5 verlangten Angaben
 folgende Unterlagen enthalten:
 a) Machbarkeitsstudie mit Sicherheitsnachweis;
@@ -91,12 +90,12 @@ d) Nachweis der Finanzierung und einer angemessenen Haftpflichtversicherung.
 2
 Diese Unterlagen können auch zusammen mit dem allfälligen Baugesuch für
 die konzessionspflichtige Nutzung eingereicht werden.
+1
 
 §7
 
 c) Bewilligungspflichtige Nutzungen
 
-1
 Geht dies nicht aus dem Baugesuch hervor oder ist für die bewilligungspflichtige Nutzung gar kein Baubewilligungsverfahren erforderlich, muss das Bewilligungsgesuch folgende Unterlagen enthalten:
 a) Angaben zur Person des Gesuchstellers sowie dessen Unterschrift;
 b) Katasterplan mit Angaben über die Grundeigentumsverhältnisse;
@@ -110,6 +109,7 @@ Bei der bewilligungspflichtigen gewerblichen Nutzung von Höhlen sind zusätzlic
 a) Nutzungskonzept;
 b) Sicherheitskonzept und Konzept einer Rettungsorganisation;
 c) Nachweis einer angemessenen Haftpflichtversicherung.
+1
 
 §8
 
@@ -123,7 +123,6 @@ Die zuständige Behörde kann bei Bedarf weitere Unterlagen verlangen.
 
 2. Einreichung
 
-1
 Das Gesuch für die Nutzung des Bergregals oder des Untergrundes ist der
 Standortgemeinde einzureichen.
 2
@@ -133,6 +132,7 @@ Vorhaben ein kommunales Nutzungsplanverfahren erforderlich ist.
 Die Standortgemeinde leitet das Gesuch mit einer ersten Stellungnahme an die
 zuständige Behörde weiter, wenn weder ein kommunales Nutzungsplan- noch
 ein Baubewilligungsverfahren erforderlich ist oder wenn der Erlass eines kantonalen Nutzungsplanes verlangt wird.
+1
 
 § 10 6
 
@@ -140,7 +140,7 @@ ein Baubewilligungsverfahren erforderlich ist oder wenn der Erlass eines kantona
 
 Das Gesuch für die Nutzung des Bergregals oder des Untergrundes wird gleichzeitig und am gleichen Ort mit dem Nutzungsplanentwurf oder dem Baugesuch
 von der dafür zuständigen Behörde öffentlich aufgelegt. Die Auflagedauer richtet
-sich nach dem massgebenden Verfahren (§ 34 VBNU).
+sich nach dem massgebenden Verfahren (§ 34 GBNU).
 2
 Gleichzeitig mit der Publikation des Nutzungsplanentwurfes oder des Baugesuches wird die Auflage des Gesuchs für die Nutzung des Bergregals oder des
 Untergrundes gesondert im Amtsblatt publiziert. Diese Publikation muss auf die
@@ -160,21 +160,21 @@ Gegen das Rahmenkonzessionsgesuch kann während der Auflagefrist bei der
 für den Erlass des Nutzungsplanes zuständigen Behörde Einsprache erhoben
 werden. Wird das Rahmenkonzessionsgesuch zusammen mit einem kantonalen
 Nutzungsplan aufgelegt, richtet sich die Einsprachebefugnis nach § 11 des
-Planungs- und Baugesetzes.8 Erfolgt die Auflage zusammen mit einem kommunalen Nutzungsplan, richtet sich die Einsprachebefugnis nach § 25 Abs. 3 des
-Planungs- und Baugesetzes.9
+Planungs- und Baugesetzes. 8 Erfolgt die Auflage zusammen mit einem kommunalen Nutzungsplan, richtet sich die Einsprachebefugnis nach § 25 Abs. 3 des
+Planungs- und Baugesetzes. 9
 2
 Gegen das Konzessions- oder Bewilligungsgesuch kann während der Auflagefrist Einsprache erhoben werden. Öffentlich-rechtliche Einsprachen sind nach
-Massgabe der Verordnung über die Verwaltungsrechtspflege10 bei der für das
-massgebende Verfahren zuständigen Behörde (§ 34 VBNU), privatrechtliche
-Einsprachen nach Massgabe der Schweizerischen Zivilprozessordnung11 beim
-zuständigen Einzelrichter am Ort der gelegenen Sache einzureichen.
+Massgabe des Verwaltungsrechtspflegegesetzes 10 bei der für das massgebende
+Verfahren zuständigen Behörde (§ 34 GBNU), privatrechtliche Einsprachen
+nach Massgabe der Schweizerischen Zivilprozessordnung 11 beim zuständigen
+Einzelrichter am Ort der gelegenen Sache einzureichen.
 3
 Die für die Erteilung der Rahmenkonzession, der Konzession oder der Bewilligung zuständige Behörde beurteilt öffentlich-rechtliche Einsprachen gegen das
 Gesuch für die Nutzung des Bergregals oder des Untergrundes, der Einzelrichter
 im summarischen Verfahren privatrechtliche Einsprachen gegen das Konzessions- oder Bewilligungsgesuch.
 1
 
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 3
 
@@ -189,8 +189,8 @@ kommunalen Nutzungsplanverfahren der Gemeinderat für die Koordination nach
 den Grundsätzen von §§ 13-15 verantwortlich.
 2
 Ist für die konzessions- oder bewilligungspflichtige Tätigkeit gleichzeitig ein
-Baubewilligungsverfahren notwendig, so erfolgt die Koordination nach den Bestimmungen des Planungs- und Baugesetzes13 und der Vollzugsverordnung zum
-Planungs- und Baugesetz.14
+Baubewilligungsverfahren notwendig, so erfolgt die Koordination nach den Bestimmungen des Planungs- und Baugesetzes 13 und der Vollzugsverordnung zum
+Planungs- und Baugesetz. 14
 3
 Ist kein Baubewilligungsverfahren erforderlich, so koordiniert das Amt für
 Raumentwicklung nach den Grundsätzen von §§ 13-15.
@@ -200,7 +200,6 @@ Raumentwicklung nach den Grundsätzen von §§ 13-15.
 
 b) Verfahren
 
-1
 Bedarf das Vorhaben zur Nutzung des Bergregals oder des Untergrundes der
 Bewilligung oder Zustimmung weiterer Instanzen des Bundes, Kantons, Bezirkes
 oder der Gemeinde, so leitet die koordinierende Behörde das Gesuch zusammen
@@ -212,6 +211,7 @@ Im kommunalen Nutzungsplanverfahren leitet der Gemeinderat die gegen das
 Rahmenkonzessionsgesuch erhobenen Einsprachen an das Volkswirtschaftsdepartement weiter.
 3
 Die koordinierende Behörde berücksichtigt bei ihren Entscheiden die Entscheide der anderen zuständigen Instanzen.
+1
 
 § 14 16
 
@@ -235,17 +235,18 @@ zu.
 
 d) Eröffnung
 
-1
 Die koordinierende Behörde eröffnet die Entscheide über das Gesuch für die
 Nutzung des Bergregals oder des Untergrundes sowie die Einsprachen zusammen mit ihren eigenen Entscheiden und allen weiteren Verfügungen und Entscheiden kantonaler und kommunaler Instanzen.
+
+1
 
 4
 
 215.111
 Sämtliche Entscheide sind den Parteien gleichzeitig zuzustellen.
 Gegen die Entscheide über das Gesuch für die Nutzung des Bergregals oder
-des Untergrundes sowie gegen Einspracheentscheide kann nach den Vorschriften der Verordnung über die Verwaltungsrechtspflege17 Beschwerde erhoben
-werden.
+des Untergrundes sowie gegen Einspracheentscheide kann nach den Vorschriften des Verwaltungsrechtspflegegesetzes 17 Beschwerde erhoben werden.
+
 2
 3
 
@@ -284,25 +285,25 @@ g) einmalige und jährlich wiederkehrende Konzessionsabgaben;
 h) allfällige Nebenbestimmungen.
 3
 In der Konzession können zusätzlich folgende Punkte geregelt werden:
-a) Wiederherstellungs- oder Sicherungsmassnahmen (§ 22 Abs. 2 VBNU);
-b) Indexierung der wiederkehrenden Abgaben (§ 44 Abs. 2 VBNU);
-c) Aufteilung der einmaligen Abgabe (§ 43 Abs. 2 VBNU);
-d) Möglichkeit der periodischen Neufestsetzung der Ansätze für wiederkehrende Abgaben (§ 42 Abs. 3 VBNU).
+a) Wiederherstellungs- oder Sicherungsmassnahmen (§ 22 Abs. 2 GBNU);
+b) Indexierung der wiederkehrenden Abgaben (§ 44 Abs. 2 GBNU);
+c) Aufteilung der einmaligen Abgabe (§ 43 Abs. 2 GBNU);
+d) Möglichkeit der periodischen Neufestsetzung der Ansätze für wiederkehrende Abgaben (§ 42 Abs. 3 GBNU).
 1
 
 § 19
 
 9. Bewilligung
 
-1
 In der Bewilligung für die Nutzung des Bergregals oder des Untergrundes
 müssen sinngemäss mindestens die in § 18 Abs. 2 Buchst. a, b, c und f dieser
 Verordnung umschriebenen Punkte geregelt sein.
 2
 Die Bewilligung für Vorbereitungsmassnahmen muss zusätzlich die Art der
 Wiederherstellung und Rekultivierung regeln.
+1
 
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 5
 
@@ -313,13 +314,13 @@ IV. Gebühren und Abgaben
 1. Gebühren
 
 Für die Festsetzung der Gebühren ist die Gebührenordnung für die Verwaltung
-und die Rechtspflege im Kanton Schwyz vom 20. Januar 197518 massgebend.
+und die Rechtspflege im Kanton Schwyz vom 20. Januar 1975 18 massgebend.
 § 21
 
 2. Einmalige Abgabe
 
 Die Konzessionsbehörde legt die einmalige Konzessionsabgabe im Rahmen von
-§ 43 Abs. 1 VBNU nach den Kriterien in § 42 VBNU fest.
+§ 43 Abs. 1 GBNU nach den Kriterien in § 42 GBNU fest.
 § 22
 
 3. Wiederkehrende Abgabe
@@ -338,40 +339,42 @@ Basierend auf dem Marktwert der dem Untergrund entzogenen Bruttoenergiemenge bet
 2
 Die Konzessionsbehörde legt die jährliche Konzessionsabgabe für die Nutzung
 von Kavernen und Stollen sowie andere Bauten und Anlagen im Rahmen von
-§ 44 Abs. 2 VBNU nach den Kriterien in § 42 VBNU fest.
+§ 44 Abs. 2 GBNU nach den Kriterien in § 42 GBNU fest.
 
 V. Schluss- und Übergangsbestimmungen
 § 23 19
 
 1. Geplante und bestehende Nutzungen
 
-1
 Ist bei Inkrafttreten dieser Verordnung das Verfahren für den Erlass eines kantonalen oder kommunalen Nutzungsplanes bereits eingeleitet oder abgeschlossen, so ist das Rahmenkonzessionsgesuch direkt beim Volkswirtschaftsdepartement einzureichen.
 2
 Das Konzessions- oder Bewilligungsgesuch für eine bereits bestehende Nutzung des Bergregals oder des Untergrundes ist beim Amt für Raumentwicklung
 einzureichen.
+1
 
 § 24
 
 2. Inkrafttreten
 
-Diese Verordnung tritt am 1. Juli 2000 in Kraft.20
+Diese Verordnung tritt am 1. Juli 2000 in Kraft. 20
 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+
 1
 2
 
 1
-GS 19-615 mit Änderungen vom 18. Juni 2008 (VVzPBG, GS 22-19b) und vom 7. Dezember
-2010 (Anpassung StPO und JV, GS 22-131k).
-2
-SRSZ 215.110.
+GS 19-615 mit Änderungen vom 18. Juni 2008 (VVzPBG, GS 22-19b), vom 7. Dezember 2010
+(Anpassung StPO und JV, GS 22-131k) und vom 17. Dezember 2013 (RRB Anpassung an neue
+Kantonsverfassung, GS 23-97).
 
 6
 
 215.111
-3
+2
 
+SRSZ 215.110.
 Fassung vom 18. Juni 2008.
+4
 Fassung vom 18. Juni 2008.
 5
 Abs. 2 in der Fassung vom 18. Juni 2008.
@@ -404,10 +407,11 @@ SRSZ 173.111.
 19
 Abs. 1 und 2 in der Fassung vom 18. Juni 2008.
 20
-Abl 2000 851; Änderungen vom 18. Juni 2008 sind am 1. Juli 2008 (Abl 2008 1323) und
-vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714) in Kraft getreten.
-4
+Abl 2000 851; Änderungen vom 18. Juni 2008 am 1. Juli 2008 (Abl 2008 1323), vom 7.
+Dezember 2010 am 1. Januar 2011 (Abl 2010 2714) und vom 17. Dezember 2013 (RRB
+Anpassung an neue Kantonsverfassung, GS 23-97) in Kraft getreten.
+3
 
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 7
