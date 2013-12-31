@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "110.111"
 title: "Bürgerrechtsverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/82127/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82129/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16664"
 format: "pdf-layout"
 ---
@@ -44,10 +44,6 @@ Der Regierungsrat ist zuständig:
 - a) für Bericht und Antrag zuhanden des Bundes um Erteilung der eidgenössischen Einbürgerungsbewilligung (Art. 13 f. BüG) sowie zur Wiedereinbürgerung (Art. 25 BüG) und erleichterten Einbürgerung (Art. 32 BüG);
 - b) zur Entgegennahme von Erhebungsaufträgen des Bundes (Art. 37 BüG) und deren Weiterleitung an die Einbürgerungsbehörde oder Polizei (§ 15 Abs. 2 kBüG);
 - c) für die Zustimmung zur Nichtigerklärung einer Einbürgerung durch die Bundesinstanz (Art. 41 Abs. 1 BüG);
-
-| SRSZ 1.2.2013. | 1 |
-|---|---|
-
 - d) für die Zustimmung zum Entzug des Schweizer Bürgerrechts (Art. 48 BüG);
 - e) für die Entlassung aus dem Kantonsbürgerrecht (§ 16 kBüG);
 - f) für den Vollzug der ordentlichen Einbürgerungen und für das Mitteilungsverfahren in Bürgerrechtsfällen.
@@ -117,9 +113,6 @@ Ich halte mich an die Gesetze von Bund, Kanton und Gemeinde, kenne meine Rechte 
 
 <sup>2</sup> Die Einbürgerungsbehörde bestimmt, ob die Charta zusammen mit dem Gesuch unterzeichnet einzureichen ist oder ob die Unterzeichnung erst an der persönlichen Anhörung erfolgt.
 
-| SRSZ 1.2.2013. | 3 |
-|---|---|
-
 ###### § 10 Ausnahmen
 
 <sup>1</sup> Minderjährige und Personen mit einer psychischen oder geistigen Beeinträchtigung haben die Voraussetzungen entsprechend ihren Fähigkeiten zu erfüllen.
@@ -161,13 +154,13 @@ Ich halte mich an die Gesetze von Bund, Kanton und Gemeinde, kenne meine Rechte 
 
 <sup>3</sup> Nach Einreichung des Gesuchs eintretende Änderungen im Personen- und Familienstand, im Namen, im Bürgerrecht und in der Adresse sowie Geburten und Todesfälle in der Familie sind der Einbürgerungsbehörde unverzüglich zu melden.
 
-###### § 13 Publikation
+###### § 13[^4] Publikation
 
 <sup>1</sup> Innert drei Monaten nach Eingang des vollständigen Gesuchs ist dieses im Amtsblatt und in ortsüblicher Weise zu publizieren.
 
 <sup>2</sup> Sind die Voraussetzungen von § 7 Abs. 2 kBüG nicht erfüllt, so ist ohne Publikation auf das Gesuch nicht einzutreten.
 
-<sup>3</sup> Ein Nichteintretensbeschluss kann innert 20 Tagen nach der Verordnung über die Verwaltungsrechtspflege vom 6. Juni 1974[^4] beim Verwaltungsgericht angefochten werden.
+<sup>3</sup> Ein Nichteintretensbeschluss kann innert 20 Tagen nach dem Verwaltungsrechtspflegegesetz vom 6. Juni 1974[^5] beim Verwaltungsgericht angefochten werden.
 
 ###### § 14 Anhörung
 
@@ -197,9 +190,6 @@ Ich halte mich an die Gesetze von Bund, Kanton und Gemeinde, kenne meine Rechte 
 
 Nach Rechtskraft der Einbürgerung stellt der Regierungsrat dem Neubürger eine Bürgerrechtsurkunde aus.
 
-| SRSZ 1.2.2013. | 5 |
-|---|---|
-
 # IV. Weitere Bürgerrechtsverfahren
 
 ###### § 18 Wiedereinbürgerung und erleichterte Einbürgerung
@@ -216,7 +206,7 @@ Gesuche um Wiedereinbürgerung oder um erleichterte Einbürgerung sind auf amtli
 
 ###### § 20
 
-<sup>1</sup> Soweit für die gebührenpflichtigen Verrichtungen der kantonalen Behörden nicht die Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz vom 20. Januar 1975[^5] massgebend ist, werden je nach Arbeitsaufwand folgende Gebühren erhoben:
+<sup>1</sup> Soweit für die gebührenpflichtigen Verrichtungen der kantonalen Behörden nicht die Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz vom 20. Januar 1975[^6] massgebend ist, werden je nach Arbeitsaufwand folgende Gebühren erhoben:
 
 | a) ordentliche Einbürgerung Einzelpersonen Fr. 100.-- bis 500.-- |
 |---|
@@ -242,22 +232,23 @@ Gesuche um Wiedereinbürgerung oder um erleichterte Einbürgerung sind auf amtli
 
 Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
 
-- a) Vollziehungsverordnung zum eidgenössischen und kantonalen Gesetz über Erwerb und Verlust des Bürgerrechts vom 7. Dezember 1970;[^6]
-- b) Regierungsratsbeschluss betreffend den Eid oder das Handgelübde der Neubürger vom 5. Juni 1943;[^7]
-- c) Verordnung über vorläufige Regelungen zur Erteilung des Gemeindebürgerrechts vom 26. August 2003.[^8]
+- a) Vollziehungsverordnung zum eidgenössischen und kantonalen Gesetz über Erwerb und Verlust des Bürgerrechts vom 7. Dezember 1970;[^7]
+- b) Regierungsratsbeschluss betreffend den Eid oder das Handgelübde der Neubürger vom 5. Juni 1943;[^8]
+- c) Verordnung über vorläufige Regelungen zur Erteilung des Gemeindebürgerrechts vom 26. August 2003.[^9]
 
 ###### § 23 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 2013 in Kraft.[^9]
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2013 in Kraft.[^10]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 23-36.
+[^1]: GS 23-36 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SR 141.0.
 [^3]: SRSZ 110.100.
-[^4]: SRSZ 234.110.
-[^5]: SRSZ 173.111.
-[^6]: GS 15-825; SRSZ 110.111.
-[^7]: GS 12-324; SRSZ 110.112.
-[^8]: GS 20-409; SRSZ 110.113.
-[^9]: Abl 2012 1386. SRSZ 1.2.2013. 7
+[^4]: Abs. 3 in der Fassung vom 17. Dezember 2013.
+[^5]: SRSZ 234.110.
+[^6]: SRSZ 173.111.
+[^7]: GS 15-825; SRSZ 110.111.
+[^8]: GS 12-324; SRSZ 110.112.
+[^9]: GS 20-409; SRSZ 110.113.
+[^10]: Abl 2012 1386; Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
