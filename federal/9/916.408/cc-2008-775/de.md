@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/775"
 title: "Verordnung vom 29. Oktober 2008 über das Informationssystem für den öffentlichen Veterinärdienst (ISVet-V)"
 short: "ISVet-V"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/775/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-775-20130101-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/775/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-775-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ für den öffentlichen Veterinärdienst
 916.408
 
 (ISVet-V)
-vom 29. Oktober 2008 (Stand am 1. Januar 2013)
+vom 29. Oktober 2008 (Stand am 1. Januar 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 54a des Tierseuchengesetzes vom 1. Juli 19661 (TSG),
@@ -73,15 +73,6 @@ Zweck des ISVet
 
 Das ISVet dient der Bearbeitung der Daten, die Bund und Kantone zur Durchführung der Vollzugsaufgaben des öffentlichen Veterinärdiensts in den Bereichen
 Tierseuchen, Tierschutz und Lebensmittelhygiene benötigen.
-Art. 3
-
-Begriffe
-
-Die folgenden Ausdrücke bedeuten:
-a.
-
-beauftragte Dritte: Personen oder Organisationen, die von der zuständigen
-Behörde für die Durchführung von gesetzlichen Vollzugsaufgaben in den
 
 AS 2008 5589
 1
@@ -90,10 +81,19 @@ SR 916.40
 1
 
 916.408
+Art. 3
 
 Landwirtschaft
 
+Begriffe
+
+Die folgenden Ausdrücke bedeuten:
+a.
+
+beauftragte Dritte: Personen oder Organisationen, die von der zuständigen
+Behörde für die Durchführung von gesetzlichen Vollzugsaufgaben in den
 Bereichen Tierseuchen, Tierschutz und Lebensmittelhygiene vertraglich beigezogen werden;
+
 b.
 
 Betrieb: wiederkehrende Dienstleistungen und Bereitstellen der technischen
@@ -104,10 +104,7 @@ c.
 Weiterentwicklung: Ausbau des ISVet, insbesondere Anpassungen aufgrund
 von neuen gesetzlichen Vorgaben;
 
-d.
-
-BLK: Bundeseinheit für die Lebensmittelkette des Bundesamtes für Veterinärwesen (BVET), des Bundesamtes für Gesundheit (BAG) und des Bundesamtes für Landwirtschaft (BLW);
-
+d.2 BLK: Bundeseinheit für die Lebensmittelkette des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen (BLV) und des Bundesamtes für Landwirtschaft (BLW);
 e.
 
 Zugangsstation: Einrichtung, die, gekoppelt mit einer Lizenz, den Zugriff
@@ -118,9 +115,9 @@ Art. 4
 
 Systemverantwortung
 
-1 Das BVET sorgt für den Betrieb des ISVet und stellt die Verfügbarkeit des Sys-
+1 Das BLV3 sorgt für den Betrieb des ISVet und stellt die Verfügbarkeit des Systems
 
-tems sicher.
+sicher.
 2 Es:
 
 a.
@@ -147,14 +144,24 @@ schaftlichen Betrieb und die zur Gewährleistung des Datenschutzes und der Daten
 
 Gewährleistung des Datenschutzes und der Datensicherheit erforderlichen Massnahmen verantwortlich. Die Kantone stellen insbesondere durch technische und
 organisatorische Massnahmen den sicheren Zugang zum ISVet sicher.
-Art. 5
-
-Fachstelle
-
-Die Fachstelle des BVET für das ISVet (Fachstelle) ist zuständig für:
+2
+3
 
 2
 
+Fassung gemäss Ziff. I 14 der V vom 4. Sept. 2013 (Reorganisation im Bereich Lebensmittelsicherheit und Veterinärwesen), in Kraft seit 1. Jan. 2014 (AS 2013 3041).
+Ausdruck gemäss Ziff. I 14 der V vom 4. Sept. 2013 (Reorganisation im Bereich Lebensmittelsicherheit und Veterinärwesen), in Kraft seit 1. Jan. 2014 (AS 2013 3041). Diese
+Änd. wurde im ganzen Erlass vorgenommen.
+
+Informationssystem für den öffentlichen Veterinärdienst
+
+Art. 5
+
+916.408
+
+Fachstelle
+
+Die Fachstelle des BLV für das ISVet (Fachstelle) ist zuständig für:
 a.
 
 die Unterstützung der Anwenderinnen und Anwender sowie deren Information über technische Aspekte, Neuerungen und Änderungen;
@@ -162,10 +169,6 @@ die Unterstützung der Anwenderinnen und Anwender sowie deren Information über 
 b.
 
 die technischen und fachlichen Anpassungen, Verbesserungen und Korrekturen des ISVet;
-
-Informationssystem für den öffentlichen Veterinärdienst
-
-916.408
 
 c.
 
@@ -191,8 +194,7 @@ Gemeinsamer Ausschuss
 
 1 Der gemeinsame Ausschuss besteht aus vier Vertreterinnen und Vertretern des
 
-BVET und vier Vertreterinnen und Vertretern der Kantone. Er organisiert sich
-selbst.
+BLV und vier Vertreterinnen und Vertretern der Kantone. Er organisiert sich selbst.
 2 Er:
 
 a.
@@ -201,7 +203,7 @@ wirkt mit bei der Erstellung des Jahresbudgets für den Betrieb des ISVet;
 
 b.
 
-berät das BVET im Hinblick auf fachliche und finanzielle Aspekte des Betriebs;
+berät das BLV im Hinblick auf fachliche und finanzielle Aspekte des Betriebs;
 
 c.
 
@@ -235,6 +237,12 @@ a.
 
 das Krisenmanagement bei Seuchenausbrüchen;
 
+3
+
+916.408
+
+Landwirtschaft
+
 b.
 
 die Verwaltung von Projekten, Fällen, Bewilligungen, Berichten und Dokumenten;
@@ -246,13 +254,7 @@ die Systemeinstellungen und die Anwenderverwaltung.
 3 Die im ISVet gespeicherten Daten werden entweder aus anderen Datenbanken
 
 übernommen oder direkt ins ISVet eingegeben.
-
-3
-
-916.408
 Art. 8
-
-Landwirtschaft
 
 Inhalt des ISVet
 
@@ -306,9 +308,15 @@ Art. 9
 1 Die kantonalen Vollzugsbehörden erfüllen ihre Meldepflichten über das ISVet,
 
 soweit das Bundesrecht dies vorsieht.
-2 In dringlichen Fällen nach Artikel 57 Absatz 2 TSG kann das BVET anordnen,
+2 In dringlichen Fällen nach Artikel 57 Absatz 2 TSG kann das BLV anordnen, dass
 
-dass ihm weitere Daten über das ISVet gemeldet werden müssen.
+ihm weitere Daten über das ISVet gemeldet werden müssen.
+
+4
+
+Informationssystem für den öffentlichen Veterinärdienst
+
+916.408
 
 5. Abschnitt: Zugriff auf das ISVet
 Art. 10
@@ -319,13 +327,6 @@ Zugriffsrechte
 2 Die Erteilung oder die Änderung der Zugriffsrechte erfolgt aufgrund eines entsprechenden schriftlichen Gesuchs an die Fachstelle.
 3 Für kantonale Anwenderinnen und Anwender ist das Gesuch durch die zuständige
 Vollzugsbehörde zu stellen.
-
-4
-
-Informationssystem für den öffentlichen Veterinärdienst
-
-916.408
-
 4 Die Rechte und die Pflichten der kantonalen Anwenderinnen und Anwender sowie
 
 ihre Verantwortlichkeiten sind in den Nutzungsvereinbarungen festzulegen.
@@ -339,11 +340,9 @@ a.
 die Mitarbeiterinnen und Mitarbeiter der kantonalen Vollzugsbehörden im
 Zuständigkeitsbereich der jeweiligen Behörde;
 
-b.
-
-die Mitarbeiterinnen und Mitarbeiter des BVET, des BAG, des BLW und
-der BLK, die im Zusammenhang mit den Vollzugs- und Berichterstattungsaufgaben des Bundes Daten eingeben oder bearbeiten;
-
+b.4 die Mitarbeiterinnen und Mitarbeiter des BLV, des BLW und der BLK, die
+im Zusammenhang mit den Vollzugs- und Berichterstattungsaufgaben des
+Bundes Daten eingeben oder bearbeiten;
 c.
 
 die Mitarbeiterinnen und Mitarbeiter der Fachstelle.
@@ -352,10 +351,9 @@ Art. 12
 
 Zugriff im Abrufverfahren auf die Vollzugsdaten
 
-1 Die Mitarbeiterinnen und Mitarbeiter der kantonalen Vollzugsbehörden sowie die
-
-Mitarbeiterinnen und Mitarbeiter des BVET, des BAG, des BLW und der BLK nach
-Artikel 11 Buchstabe b haben Zugriff im Abrufverfahren auf die folgenden Vollzugsdaten:
+Die Mitarbeiterinnen und Mitarbeiter der kantonalen Vollzugsbehörden sowie die
+Mitarbeiterinnen und Mitarbeiter des BLV, des BLW und der BLK nach Artikel 11
+Buchstabe b haben Zugriff im Abrufverfahren auf die folgenden Vollzugsdaten:5
 a.
 
 Daten, die sie selber in das System eingegeben haben;
@@ -369,9 +367,9 @@ c.
 Daten aus einer anderen als der eigenen Verwaltungseinheit, soweit sie für
 die Erfüllung der Vollzugsaufgaben erforderlich sind.
 
-2 Die Administratorinnen und Administratoren des BVET haben Zugriff im Abruf-
+2 Die Administratorinnen und Administratoren des BLV haben Zugriff im Abrufver-
 
-verfahren auf alle Vollzugsdaten, die zur Erfüllung ihrer Aufgaben erforderlich sind,
+fahren auf alle Vollzugsdaten, die zur Erfüllung ihrer Aufgaben erforderlich sind,
 insbesondere auf die Daten, die sie zur Unterstützung der Anwenderinnen und
 Anwender benötigen.
 Art. 13
@@ -379,9 +377,21 @@ Art. 13
 Zugriff im Abrufverfahren auf die Systemdaten
 
 Auf die Systemdaten haben Zugriff im Abrufverfahren:
+4
+5
+
+Fassung gemäss Ziff. I 14 der V vom 4. Sept. 2013 (Reorganisation im Bereich Lebensmittelsicherheit und Veterinärwesen), in Kraft seit 1. Jan. 2014 (AS 2013 3041).
+Fassung gemäss Ziff. I 14 der V vom 4. Sept. 2013 (Reorganisation im Bereich Lebensmittelsicherheit und Veterinärwesen), in Kraft seit 1. Jan. 2014 (AS 2013 3041).
+
+5
+
+916.408
+
+Landwirtschaft
+
 a.
 
-die Administratorinnen und Administratoren des BVET;
+die Administratorinnen und Administratoren des BLV;
 
 b.
 
@@ -400,13 +410,6 @@ Datenschutzes erforderlichen Massnahmen sind im Rahmen des Auftrags festzulegen.
 2 Beauftragten Dritten kann der Zugriff im Abrufverfahren gewährt werden, soweit
 
 keine besonders schützenswerten Daten betroffen sind. Der Zugriff auf Daten von
-
-5
-
-916.408
-
-Landwirtschaft
-
 Betrieben darf ihnen nur gewährt werden, wenn dadurch ein Rückschluss auf Persönlichkeitsprofile ausgeschlossen ist.
 
 6. Abschnitt: Bekanntgabe von Daten
@@ -415,11 +418,13 @@ Art. 15
 Bekanntgabe von Daten an Behörden zur Erfüllung
 ihrer gesetzlichen Aufgaben
 
-1 Das BVET, das BLW, die BLK und die kantonalen Vollzugsbehörden können
+1 Das
 
+BLV, das BLW, die BLK und die kantonalen Vollzugsbehörden können
 besonders schützenswerte Daten aus dem ISVet anderen Behörden bekannt geben,
 wenn dies ein Gesetz im formellen Sinn vorsieht. Die Bekanntgabe erfolgt in Form
 von Listen, Berichten oder elektronischen Datensätzen.
+
 2 Im Rahmen von koordinierten Vollzugsaufgaben in den Bereichen Tierseuchen,
 
 Tierschutz und Lebensmittelhygiene können nicht besonders schützenswerte Daten
@@ -430,36 +435,23 @@ Art. 16
 Bekanntgabe von Daten für wissenschaftliche
 und statistische Zwecke
 
-1 Ist
+1 Ist das BLV aufgrund von schweizerischem oder internationalem Recht zur Erstel-
 
-das BVET aufgrund von schweizerischem oder internationalem Recht zur
-Erstellung von Berichten verpflichtet, so gibt es die dafür benötigten Daten aus dem
-ISVet in anonymisierter Form bekannt.
-
+lung von Berichten verpflichtet, so gibt es die dafür benötigten Daten aus dem ISVet
+in anonymisierter Form bekannt.
 2 Es
 
 berücksichtigt dabei die Anforderungen des Bundesstatistikgesetzes vom
-9. Oktober 19922.
+9. Oktober 19926.
 
 Art. 17
 
 Bekanntgabe von Daten an Private
 
-Das BVET, das BLW, die BLK und die kantonalen Vollzugsbehörden können
-Personen- und Betriebsdaten aus dem ISVet Privaten bekannt geben, wenn dafür
-eine gesetzliche Grundlage besteht oder die Betroffenen eingewilligt haben.
+Das BLV, das BLW, die BLK und die kantonalen Vollzugsbehörden können Personen- und Betriebsdaten aus dem ISVet Privaten bekannt geben, wenn dafür eine
+gesetzliche Grundlage besteht oder die Betroffenen eingewilligt haben.
 
-7. Abschnitt: Datenschutz, Informatiksicherheit und Archivierung
-Art. 18
-
-Datenschutz
-
-Das BVET, das BAG, das BLW, die BLK und die kantonalen Vollzugsbehörden
-sorgen dafür, dass die Bestimmungen zum Datenschutz eingehalten werden. Für die
-hierfür notwendigen organisatorischen und technischen Massnahmen erlässt das
-BVET ein Bearbeitungsreglement.
-
-2
+6
 
 6
 
@@ -467,18 +459,26 @@ SR 431.01
 
 Informationssystem für den öffentlichen Veterinärdienst
 
-Art. 19
-
 916.408
+
+7. Abschnitt: Datenschutz, Informatiksicherheit und Archivierung
+Art. 187
+
+Datenschutz
+
+Das BLV, das BLW, die BLK und die kantonalen Vollzugsbehörden sorgen dafür,
+dass die Bestimmungen zum Datenschutz eingehalten werden. Für die hierfür notwendigen organisatorischen und technischen Massnahmen erlässt das BLV ein
+Bearbeitungsreglement.
+Art. 19
 
 Rechte der betroffenen Personen
 
 1 Die Rechte der Personen, über die im ISVet Daten bearbeitet werden, insbesondere
 
 das Auskunfts-, das Berichtigungs- und das Löschungsrecht, richten sich nach dem
-Bundesgesetz vom 19. Juni 19923 über den Datenschutz.
+Bundesgesetz vom 19. Juni 19928 über den Datenschutz.
 2 Will eine betroffene Person Rechte geltend machen, so hat sie sich über ihre Identität auszuweisen und ein schriftliches Gesuch bei der Vollzugsbehörde des Kantons,
-in dem sie ihren Wohnsitz hat, oder beim BVET einzureichen.
+in dem sie ihren Wohnsitz hat, oder beim BLV einzureichen.
 
 Art. 20
 
@@ -492,8 +492,8 @@ Informatiksicherheit
 
 1 Die Massnahmen zur Gewährleistung der Informatiksicherheit richten sich nach
 
-der Bundesinformatikverordnung vom 26. September 20034.
-2 Das BVET sorgt dafür, dass die Bestimmungen über die Systemsicherheit Teil der
+der Bundesinformatikverordnung vom 26. September 20039.
+2 Das BLV sorgt dafür, dass die Bestimmungen über die Systemsicherheit Teil der
 
 Nutzungsvereinbarungen mit den Kantonen sowie der für die technische Wartung
 des Systems mit Dritten abgeschlossenen Leistungsvereinbarungen sind.
@@ -505,8 +505,27 @@ Archivierung und Löschung der Daten
 
 1 Die Archivierung der Daten richtet sich nach den Vorschriften des Archivierungs-
 
-gesetzes vom 26. Juni 19985.
+gesetzes vom 26. Juni 199810.
 2 Die Löschung der Daten erfolgt nach spätestens 30 Jahren.
+
+7
+8
+9
+
+10
+
+Fassung gemäss Ziff. I 14 der V vom 4. Sept. 2013 (Reorganisation im Bereich Lebensmittelsicherheit und Veterinärwesen), in Kraft seit 1. Jan. 2014 (AS 2013 3041).
+SR 235.1
+[AS 2003 3687, 2007 3401 Art. 22 Abs. 2, 2010 635 Anhang Ziff. 2, 2011 4491.
+AS 2011 6093 Art. 29 Abs. 1]. Siehe heute: die Bundesinformatikverordnung vom
+9. Dez. 2011 (SR 172.010.58).
+SR 152.1
+
+7
+
+916.408
+
+Landwirtschaft
 
 8. Abschnitt: Finanzierung des ISVet
 Art. 23
@@ -519,23 +538,6 @@ von 100 000 Franken jährlich.
 
 Zugangsstationen. Für Kantone mit mehr als zwei Zugangsstationen werden für die
 zusätzlichen Zugangsstationen reduzierte Beiträge vorgesehen.
-3
-4
-
-5
-
-SR 235.1
-[AS 2003 3687, 2007 3401 Art. 22 Abs. 2, 2010 635 Anhang Ziff. 2, 2011 4491. AS 2011
-6093 Art. 29 Abs. 1]. Siehe heute: die Bundesinformatikverordnung vom 9. Dez. 2011
-(SR 172.010.58).
-SR 152.1
-
-7
-
-916.408
-
-Landwirtschaft
-
 3 Das Entgelt der Kantone für die Zugangsstationen wird in der Nutzungsverein-
 
 barung geregelt.
@@ -549,27 +551,27 @@ Art. 24
 
 Vollzug
 
-Das Eidgenössische Departement des Innern6 kann Ausführungsvorschriften erlassen.
+Das Eidgenössische Departement des Innern11 kann Ausführungsvorschriften erlassen.
 Art. 25
 
 Aufhebung bisherigen Rechts
 
-Artikel 65b der Tierseuchenverordnung vom 27. Juni 19957 wird aufgehoben.
+Artikel 65b der Tierseuchenverordnung vom 27. Juni 199512 wird aufgehoben.
 Art. 26
 
 Änderung bisherigen Rechts
 
-…8
+…13
 Art. 27
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2009 in Kraft.
 
-6
+11
 
-7
-8
+12
+13
 
 8
 
@@ -582,7 +584,7 @@ Die Änderung kann unter AS 2008 5589 konsultiert werden.
 
 Informationssystem für den öffentlichen Veterinärdienst
 
-Anhang
+Anhang14
 (Art. 8 Abs. 3 und 10)
 
 Inhalt des ISVet und Zugriffsrechte
@@ -592,45 +594,38 @@ Inhalt des ISVet und Zugriffsrechte
 Abkürzungen
 Anwenderrollen
 
-BVET-Admin Mitarbeiterinnen oder Mitarbeiter des BVET mit Administratorrolle
-für das ISVet
-BVET-MA
+BLV-Admin
 
-Mitarbeiterinnen oder Mitarbeiter des BVET und des Instituts für
-Viruskrankheiten und Immunprophylaxe (IVI), falls das BVET für
-die Einheit zuständig ist
+Mitarbeiter/innen des BLV mit Administratorrolle für das ISVet
+
+BLV-MA
+
+Mitarbeiter/innen des BLV und des Instituts für Virologie und
+Immunologie (IVI), falls das BLV für die Einheit zuständig ist
 
 KV-Admin
 
-Mitarbeiterinnen oder Mitarbeiter der für die Einheit zuständigen
-kantonalen Veterinärbehörde mit Administratorrolle
+Mitarbeiter/innen der für die Einheit zuständigen kantonalen
+Veterinärbehörde mit Administratorrolle
 
 KV-MA
 
-Mitarbeiterinnen oder Mitarbeiter der für die Einheit zuständigen
-kantonalen Veterinärbehörde
+Mitarbeiter/innen der für die Einheit zuständigen kantonalen
+Veterinärbehörde
 
 Andere MA
 
-Mitarbeiterinnen oder Mitarbeiter des BVET, des IVI oder einer
-kantonalen Veterinärbehörde ohne Zuständigkeit für die Einheit
+Mitarbeiter/innen des BLV, des IVI oder einer kantonalen
+Veterinärbehörde ohne Zuständigkeit für die Einheit
 
 BLK-MA
 
-Mitarbeiterinnen oder Mitarbeiter der BLK
-
-BAG-MA
-
-Mitarbeiterinnen oder Mitarbeiter des BAG, die sich mit Aufgaben
-im Zusammenhang mit den Betriebsbewilligungen nach Artikel 13
-der Lebensmittel und Gebrauchsgegenständeverordnung vom
-23. November 20059 (LGV) befassen
+Mitarbeiter/innen der BLK
 
 BLW-MA
 
-Mitarbeiterinnen oder Mitarbeiter des BLW, die sich mit Aufgaben
-im Tierschutzbereich im Zusammenhang mit dem ökologischen
-Leistungsnachweis befassen
+Mitarbeiter/innen des BLW, die sich mit Aufgaben im Tierschutzbereich im Zusammenhang mit dem ökologischen Leistungsnachweis
+befassen
 
 1.2
 
@@ -638,22 +633,35 @@ Datenquellen
 
 1
 
-Daten nach Artikel 15 Absatz 1 Buchstabe f der Landwirtschaftlichen Datenverordnung vom 7. Dezember 199810;
+Daten nach Artikel 15 Absatz 1 Buchstabe f der Landwirtschaftlichen Datenverordnung vom 7. Dezember 199815;
 
 2
 
 Tierverkehr-Datenbank (TVD) nach den Artikeln 3 und 4 der
-TVD-Verordnung vom 23. November 200511;
+TVD-Verordnung vom 23. November 200516;
 
-9
-10
-11
+3
 
-SR 817.02
+Betriebs- und Unternehmensregister (BUR) nach dem Anhang der
+Verordnung vom 30. Juni 199317 über das Betriebs- und Unternehmensregister;
+
+4
+
+Eingabe durch zuständige Organisationseinheit (BLV, kantonale
+Veterinärbehörde);
+
+14
+15
+16
+
+17
+
+Bereinigt gemäss Ziff. I 14 der V vom 4. Sept. 2013 (Reorganisation im Bereich Lebensmittelsicherheit und Veterinärwesen), in Kraft seit 1. Jan. 2014 (AS 2013 3041).
 SR 919.117.71
-[AS 2005 5573, 2007 4477 Ziff. IV 75 4659 Ziff. II 6167 Anhang Ziff. 3, 2008 2275 Ziff.
-II 2 3579 5879, 2009 4255 Anhang Ziff. 1, 2010 2531. AS 2011 5453 Anhang 2 Ziff. I].
-Siehe heute: die V vom 26. Okt. 2011 (SR 916.404.1).
+[AS 2005 5573, 2007 4477 Ziff. IV 75 4659 Ziff. II 6167 Anhang Ziff. 3, 2008 2275
+Ziff. II 2 3579 5879, 2009 4255 Anhang Ziff. 1, 2010 2531. AS 2011 5453 Anhang 2
+Ziff. I]. Heute: nach den Art. 4‒8 der V vom 26. Okt. 2011 (SR 916.404.1).
+SR 431.903
 
 9
 
@@ -661,25 +669,15 @@ Siehe heute: die V vom 26. Okt. 2011 (SR 916.404.1).
 
 Landwirtschaft
 
-3
-
-Betriebs- und Unternehmensregister (BUR) nach dem Anhang der
-Verordnung vom 30. Juni 199312 über das Betriebs- und Unternehmensregister;
-
-4
-
-Eingabe durch zuständige Organisationseinheit (BVET, kantonale
-Veterinärbehörde);
-
 5
 
-Labor-Datenbank des BVET nach Artikel 312 Absatz 4 der Tierseuchenverordnung vom 27. Juni 199513;
+Labor-Datenbank des BLV nach Artikel 312 Absatz 4 der Tierseuchenverordnung vom 27. Juni 199518;
 
 6
 
 Landeskartenwerk und geotechnisches Kartenwerk nach Anhang 1
 Identifikatoren 42 und 48 der Geoinformationsverordnung vom
-21. Mai 200814;
+21. Mai 200819;
 
 7
 
@@ -736,20 +734,6 @@ Definierte Verknüpfung zwischen zwei Einheiten,
 z.B. Verknüpfung zwischen einem Tierhalter und seinem Betrieb,
 gestützt auf die Begriffe der Tierseuchen-, Tierschutz- oder Lebensmittelgesetzgebung.
 
-12
-13
-14
-
-10
-
-SR 431.903
-SR 916.401
-SR 510.620
-
-Informationssystem für den öffentlichen Veterinärdienst
-
-916.408
-
 Dateneingabeformular
 
 Standardisiertes Formular zur Erfassung von Daten.
@@ -760,6 +744,18 @@ Natürliche oder juristische Person, die für die Anwenderinnen und
 Anwender für die Durchführung ihrer Vollzugsaufgaben relevant ist,
 z.B. ein Betrieb mit landwirtschaftlichen Nutztieren, ein Schlachthof
 oder eine Tierhalterin oder ein Tierhalter.
+
+18
+19
+
+10
+
+SR 916.401
+SR 510.620
+
+Informationssystem für den öffentlichen Veterinärdienst
+
+916.408
 
 Fall
 
@@ -823,22 +819,19 @@ Zugriffsart und Inhalt
 Datenherkunft
 
 Anwenderin/Anwender
-BVETAdmin
+BLV-Admin
 
-BVETMA
+BLV-MA
 
-KVAdmin
+KV-Admin
 
-KVMA
+KV-MA
 
-Andere
-MA
+Andere MA
 
-BLKMA
+BLK-MA
 
-BAGMA
-
-BLWMA
+BLW-MA
 
 A
 A
@@ -851,9 +844,6 @@ A
 
 A
 A
-
-B
-B
 
 B
 B
@@ -906,12 +896,6 @@ B
 B
 B
 
-B
-B
-B
-B
-B
-
 A
 
 A
@@ -919,8 +903,6 @@ A
 A
 
 A
-
-B
 
 B
 
@@ -982,69 +964,82 @@ AGIS-Nr.1 der Person bzw. der Betriebsform
 1.3 Bezeichnung der Einheit: Person (Kategorie)
 Kategorie: TVD-Person/AGIS-Person
 Art der amtlichen Funktion nach Tierseuchen-, Tierschutz- oder
-Lebensmittelgesetzgebung (z.B. amtliche Tierärztin oder amtlicher Tierarzt, Kantonsapothekerin oder Kantonsapotheker)
-Art der nicht amtlichen Funktion nach Tierseuchen-, Tierschutz-,
-Lebensmittel- oder Landwirtschaftsgesetzgebung (z.B. Alpmeisterin oder Alpmeister, landwirtschaftliche Beraterin oder
-landwirtschaftlicher Berater)
+Lebensmittelgesetzgebung (z. B. amtliche Tierärztin oder amtlicher Tierarzt, Kantonsapothekerin oder Kantonsapotheker)
+Art der nicht amtlichen Funktion nach Tierseuchen-, Tierschutz-, Lebensmittel- oder Landwirtschaftsgesetzgebung (z. B.
+Alpmeisterin oder Alpmeister, landwirtschaftliche Beraterin
+oder landwirtschaftlicher Berater)
 Weitere Bezeichnungen (Verwaltungseinheit, Projektressource)
 1.4 Bezeichnung der Einheit: Betrieb (Kategorie)
 Kategorie: TVD-Betrieb/AGIS-Betrieb
-Kategorie des Betriebs nach Tierseuchen-, Tierschutz-, Lebensmittel- oder Landwirtschaftsgesetzgebung (z.B. Schlachthof,
-Heimtierzucht, Futterküche)
+Kategorie des Betriebs nach Tierseuchen-, Tierschutz-, Lebensmittel- oder Landwirtschaftsgesetzgebung (z. B. Schlachthof, Heimtierzucht, Futterküche)
 
 13
 
 Datenherkunft
 
 Anwenderin/Anwender
-BVETAdmin
+BLV-Admin
 
-BVETMA
+BLV-MA
 
-KVAdmin
+KV-Admin
 
-KVMA
+KV-MA
 
-Andere
-MA
+Andere MA
 
-BLKMA
+BLK-MA
 
-BAGMA
-
-BLWMA
+BLW-MA
 
 7
 2
 1
+
+B
+B
+A
+
+B
+B
+B
+
+B
+B
+A
+
+B
+B
+A
+
+B
+B
+B
+
+B
+B
+B
+
+B
+B
+B
+
 4
 3
 1
 
-B
-B
-A
 A
 B
 B
 
-B
-B
-B
 A
 B
 B
 
-B
-B
-A
 A
 B
 B
 
-B
-B
-A
 A
 B
 B
@@ -1052,27 +1047,11 @@ B
 B
 B
 B
-B
-B
-B
 
 B
 B
 B
-B
-B
-B
 
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
 B
 B
 B
@@ -1101,9 +1080,6 @@ B
 B
 B
 
-B
-B
-
 1, 4
 
 A
@@ -1120,8 +1096,6 @@ B
 
 B
 
-B
-
 4
 
 A
@@ -1133,8 +1107,6 @@ A
 A
 
 D
-
-B
 
 B
 
@@ -1157,9 +1129,6 @@ A
 
 B
 D
-
-B
-B
 
 B
 B
@@ -1175,32 +1144,27 @@ Zugriffsart und Inhalt
 
 1.5 Eigenschaft der Kategorie (Person)
 Vollzugsrelevante Informationen, die im Zusammenhang mit
-einer bestimmten Kategorie stehen (z.B. absolvierte Kurse,
+einer bestimmten Kategorie stehen (z. B. absolvierte Kurse,
 Datum des Erwerbs eines bestimmten Diploms, Beruf)
 1.6 Geografische Karten
 Geografische Karten mit abgebildeten Betrieben
 
-14
-
 Datenherkunft
 
 Anwenderin/Anwender
-BVETAdmin
+BLV-Admin
 
-BVETMA
+BLV-MA
 
-KVAdmin
+KV-Admin
 
-KVMA
+KV-MA
 
-Andere
-MA
+Andere MA
 
-BLKMA
+BLK-MA
 
-BAGMA
-
-BLWMA
+BLW-MA
 
 4
 
@@ -1211,8 +1175,6 @@ A
 A
 
 A
-
-F
 
 F
 
@@ -1236,34 +1198,6 @@ B
 
 B
 
-B
-
-916.408
-
-Informationssystem für den öffentlichen Veterinärdienst
-
-Zugriffsart und Inhalt
-
-Datenherkunft
-
-Anwenderin/Anwender
-BVETAdmin
-
-BVETMA
-
-KVAdmin
-
-KVMA
-
-Andere
-MA
-
-BLKMA
-
-BAGMA
-
-BLWMA
-
 4
 
 A
@@ -1273,8 +1207,6 @@ A
 A
 
 A
-
-F
 
 F
 
@@ -1295,26 +1227,6 @@ B
 F
 
 B
-
-F
-
-F
-
-2, 5, 9
-
-A, B
-
-A, B
-
-A, B
-
-A, B
-
-B
-
-F
-
-F
 
 F
 
@@ -1329,6 +1241,15 @@ Projekte, an denen die Einheit beteiligt ist
 – Erstellungsdatum des Projekts
 – Startdatum
 – Abschlussdatum
+
+14
+
+916.408
+
+Informationssystem für den öffentlichen Veterinärdienst
+
+Zugriffsart und Inhalt
+
 2.1.2 Tierinformation betreffend Bovine Virus-Diarrhoe
 (BVD)
 – Tieridentifikation (TVD-Nummer)
@@ -1346,19 +1267,9 @@ Projekte, an denen die Einheit beteiligt ist
 – Angaben zu den Laborresultaten auf Einzeltierebene
 (Datum der Probenahme, Testresultat, Labor-ID,
 Laborreferenz, Methode, Material, Tierart)
-
-15
-
-916.408
-
-Landwirtschaft
-
-Zugriffsart und Inhalt
-
 2.1.3 Aufgabe auf der Einheit (Übersicht)
 – Datum
-– Name der Vollzugsaktionen, die auf der Einheit unternommen
-werden (z.B. Impfung)
+– Name der Vollzugsaktionen, die auf der Einheit unternommen werden (z. B. Impfung)
 – Quelle der Aktion (Fall oder Projekt)
 – Name der für die Erledigung der Aktion zuständigen Einheit
 – Für die Erledigung vorgesehenes Datum
@@ -1368,43 +1279,41 @@ werden (z.B. Impfung)
 – Tiertyp1
 – Anzahl1
 – Datum (Zahlerhebung)1
-2.2.2 Seuchenstatus
-– Seuche (Name)
-– Code der Tierseuche nach der Weltorganisation für Tiergesundheit (OIE)
-– Status: Verdächtig, Verseucht, Frei, Unbekannt
-– Status gesetzt durch
-– Datum des Seuchenausbruches
-– Identifikationsnummer des Falles
-2.2.3 Beziehungen
-– Beziehungsart
-– Zieleinheit
-– Datum von
-– Datum bis
-– Hinweis, ob die Beziehung von anderen kantonalen Veterinärbehörden gesehen werden kann
-– Fleischkontrollnummer (nur für Fleischkontrolleure oder
-Schlachthöfe)
 
-16
+15
 
 Datenherkunft
 
 Anwenderin/Anwender
-BVETAdmin
+BLV-Admin
 
-BVETMA
+BLV-MA
 
-KVAdmin
+KV-Admin
 
-KVMA
+KV-MA
 
-Andere
-MA
+Andere MA
 
-BLKMA
+BLK-MA
 
-BAGMA
+BLW-MA
 
-BLWMA
+2, 5, 9
+
+A, B
+
+A, B
+
+A, B
+
+A, B
+
+B
+
+F
+
+F
 
 7
 
@@ -1422,8 +1331,6 @@ B
 
 F
 
-F
-
 1, 2, 4
 
 A
@@ -1438,9 +1345,56 @@ F
 
 B
 
-F
-
 B
+
+916.408
+
+Landwirtschaft
+
+Zugriffsart und Inhalt
+
+2.2.2 Seuchenstatus
+– Seuche (Name)
+– Code der Tierseuche nach der Weltorganisation für Tiergesundheit (OIE)
+– Status: Verdächtig, Verseucht, Frei, Unbekannt
+– Status gesetzt durch
+– Datum des Seuchenausbruches
+– Identifikationsnummer des Falles
+2.2.3 Beziehungen
+– Beziehungsart
+– Zieleinheit
+– Datum von
+– Datum bis
+– Hinweis, ob die Beziehung von anderen kantonalen Veterinärbehörden gesehen werden kann
+– Fleischkontrollnummer (nur für Fleischkontrolleure oder
+Schlachthöfe)
+2.2.4 Fälle (Haupt- und Übersichtsmaske)
+– Identifikationsnummer des Falles
+– Falltyp: Bewilligungsgesuch, Tierbewegungsgesuch, Mangel, Seuche, Andere
+– Meldungsdatum
+– Eröffnungsdatum
+– Abschlussdatum
+– Verknüpfte Fälle (Name der Einheit, Beziehung, Fall-ID,
+Falltyp, Meldedatum, Eröffnungsdatum, Abschlussdatum)
+
+16
+
+Datenherkunft
+
+Anwenderin/Anwender
+BLV-Admin
+
+BLV-MA
+
+KV-Admin
+
+KV-MA
+
+Andere MA
+
+BLK-MA
+
+BLW-MA
 
 4
 
@@ -1458,8 +1412,6 @@ B
 
 F
 
-F
-
 1, 2, 4
 
 A
@@ -1476,7 +1428,21 @@ B2
 
 B2
 
-B2
+4
+
+A
+
+A
+
+A
+
+A
+
+C, E
+
+B
+
+B3
 
 916.408
 
@@ -1484,15 +1450,6 @@ Informationssystem für den öffentlichen Veterinärdienst
 
 Zugriffsart und Inhalt
 
-2.2.4 Fälle (Haupt- und Übersichtsmaske)
-– Identifikationsnummer des Falles
-– Falltyp: Bewilligungsgesuch, Tierbewegungsgesuch, Mangel,
-Seuche, Andere
-– Meldungsdatum
-– Eröffnungsdatum
-– Abschlussdatum
-– Verknüpfte Fälle (Name der Einheit, Beziehung, Fall-ID,
-Falltyp, Meldedatum, Eröffnungsdatum, Abschlussdatum)
 2.2.4.1 Fälle – detaillierte Information (Niveau 2):
 Bewilligungsgesuch
 – Bewilligungsart
@@ -1515,89 +1472,6 @@ Tierbewegungsgesuch
 – Identifikationsnummer der Bewilligung
 – Eröffnungsdatum
 – Eröffnet durch wen (zuständige Person)
-
-17
-
-Datenherkunft
-
-Anwenderin/Anwender
-BVETAdmin
-
-BVETMA
-
-KVAdmin
-
-KVMA
-
-Andere
-MA
-
-BLKMA
-
-BAGMA
-
-BLWMA
-
-4
-
-A
-
-A
-
-A
-
-A
-
-C, E
-
-B
-
-B3
-
-B4
-
-4
-
-A
-
-A
-
-A
-
-A
-
-C
-
-B
-
-B3
-
-F
-
-4
-
-A
-
-A
-
-A
-
-A
-
-C
-
-B
-
-F
-
-F
-
-916.408
-
-Landwirtschaft
-
-Zugriffsart und Inhalt
-
 – Name der Gesuchstellerin/des Gesuchstellers
 – Gesuchsergebnis
 – Quelleneinheit (Name, Adresse)
@@ -1608,6 +1482,64 @@ Zugriffsart und Inhalt
 – Abschlussdatum
 – Name der Person, die das Gesuch abgeschlossen hat
 – Erfassung von Mängelarten und Aktionen
+
+17
+
+Datenherkunft
+
+Anwenderin/Anwender
+BLV-Admin
+
+BLV-MA
+
+KV-Admin
+
+KV-MA
+
+Andere MA
+
+BLK-MA
+
+BLW-MA
+
+4
+
+A
+
+A
+
+A
+
+A
+
+C
+
+B
+
+F
+
+4
+
+A
+
+A
+
+A
+
+A
+
+C
+
+B
+
+F
+
+916.408
+
+Landwirtschaft
+
+Zugriffsart und Inhalt
+
 2.2.4.3 Fälle – detaillierte Information (Niveau 2): Mangel
 – Name der betroffenen Person/des betroffenen Betriebs
 – Identifikationsnummer (Dossiernummer)
@@ -1623,53 +1555,6 @@ Ereignis
 – Schweregrad
 – Zu beheben bis
 – Behoben am
-
-18
-
-Datenherkunft
-
-4
-
-Anwenderin/Anwender
-BVETAdmin
-
-BVETMA
-
-KVAdmin
-
-KVMA
-
-Andere
-MA
-
-BLKMA
-
-BAGMA
-
-BLWMA
-
-A
-
-A
-
-A
-
-A
-
-C
-
-C
-
-F
-
-F
-
-916.408
-
-Informationssystem für den öffentlichen Veterinärdienst
-
-Zugriffsart und Inhalt
-
 2.2.4.4 Fälle – detaillierte Information (Niveau 2): Seuche
 – Name der betroffenen Person/des betroffenen Betriebs
 – Identifikationsnummer (Dossiernummer)
@@ -1683,6 +1568,64 @@ Ereignis
 – Status: Verdächtig, Verseucht, Frei, Unbekannt
 – Ausgewählte Seuchenausbruchsantwort
 – Fall befreit: Ja/Nein
+
+18
+
+Datenherkunft
+
+Anwenderin/Anwender
+BLV-Admin
+
+BLV-MA
+
+KV-Admin
+
+KV-MA
+
+Andere MA
+
+BLK-MA
+
+BLW-MA
+
+4
+
+A
+
+A
+
+A
+
+A
+
+C
+
+C
+
+F
+
+4
+
+A
+
+A
+
+A
+
+A
+
+C
+
+B
+
+F
+
+916.408
+
+Informationssystem für den öffentlichen Veterinärdienst
+
+Zugriffsart und Inhalt
+
 2.2.4.5 Fälle – detaillierte Information (Niveau 2): Andere
 – Name der Person, die den Fall gemeldet hat/auslösendes
 Ereignis
@@ -1698,89 +1641,6 @@ Ereignis
 Person
 – Gültigkeitsdatum
 – Verknüpfte Bewilligungen
-
-19
-
-Datenherkunft
-
-Anwenderin/Anwender
-BVETAdmin
-
-BVETMA
-
-KVAdmin
-
-KVMA
-
-Andere
-MA
-
-BLKMA
-
-BAGMA
-
-BLWMA
-
-4
-
-A
-
-A
-
-A
-
-A
-
-C
-
-B
-
-F
-
-F
-
-4
-
-A
-
-A
-
-A
-
-A
-
-C
-
-C
-
-F
-
-F
-
-4
-
-A
-
-A
-
-A
-
-A
-
-C
-
-B
-
-B4
-
-F
-
-916.408
-
-Landwirtschaft
-
-Zugriffsart und Inhalt
-
 2.2.6 Restriktionen
 – Identifikationsnummer
 – Restriktionsart
@@ -1796,40 +1656,57 @@ Analyse)
 – Identifikation des Tieres
 – Testresultat
 – Bemerkung
-2.2.8 Quelleneinheit für ein Krankheitsereignis
-– Antworttyp für einen Seuchenausbruch
-– Identifikationsnummer für das Seuchenereignis
-– Typ des Seuchenereignisses
-– Stufe des Risikos
-– Anfangsdatum des Ereignisses
-– Enddatum
-– Ursprungsfall
-– Zieleinheit
-– Datum des Beginns der Überwachung
-– Datum des Endes der Überwachung
-– Aktiv (ja/nein)
 
-20
+19
 
 Datenherkunft
 
 Anwenderin/Anwender
-BVETAdmin
+BLV-Admin
 
-BVETMA
+BLV-MA
 
-KVAdmin
+KV-Admin
 
-KVMA
+KV-MA
 
-Andere
-MA
+Andere MA
 
-BLKMA
+BLK-MA
 
-BAGMA
+BLW-MA
 
-BLWMA
+4
+
+A
+
+A
+
+A
+
+A
+
+C
+
+C
+
+F
+
+4
+
+A
+
+A
+
+A
+
+A
+
+C
+
+B
+
+F
 
 4
 
@@ -1844,8 +1721,6 @@ A
 F, E
 
 F, E
-
-F
 
 F
 
@@ -1865,32 +1740,24 @@ B
 
 F
 
-F
-
-4
-
-A
-
-A
-
-A
-
-A
-
-F, E
-
-F, E
-
-F
-
-F
-
 916.408
 
-Informationssystem für den öffentlichen Veterinärdienst
+Landwirtschaft
 
 Zugriffsart und Inhalt
 
+2.2.8 Quelleneinheit für ein Krankheitsereignis
+– Antworttyp für einen Seuchenausbruch
+– Identifikationsnummer für das Seuchenereignis
+– Typ des Seuchenereignisses
+– Stufe des Risikos
+– Anfangsdatum des Ereignisses
+– Enddatum
+– Ursprungsfall
+– Zieleinheit
+– Datum des Beginns der Überwachung
+– Datum des Endes der Überwachung
+– Aktiv (ja/nein)
 2.2.9 Zieleinheit für ein Krankheitsereignis
 – Antworttyp für einen Seuchenausbruch
 – Identifikationsnummer für das Seuchenereignis
@@ -1905,41 +1772,28 @@ Zugriffsart und Inhalt
 – Aktiv (ja/nein)
 2.2.10 Dokumente (Übersichtsmaske)
 – Name des Dokuments
-– Typ des Dokuments (Serienbrief, Instruktion, Richtlinie usw.)
+– Typ des Dokuments (Serienbrief, Instruktion, Richtlinie
+usw.)
 – Erstellungsdatum
-2.2.11 Spezifische Vollzugsdokumente zu einer Einheit
-Im Rahmen von Vollzugsfällen erarbeitete Dokumente, die sich
-auf eine Einheit beziehen
-2.3 Tiere (TVD)
-2.3.1 Auflistung der einzelnen Tiere des Betriebes
-– TVD-Identifikationsnummer des Tieres
-– Name
-– Geburtsdatum
-– Geschlecht: Weiblich: Ja/Nein
-– Rasse
-– TVD-Status (lebend, tot, Aufenthalt unbekannt)
 
-21
+20
 
 Datenherkunft
 
 Anwenderin/Anwender
-BVETAdmin
+BLV-Admin
 
-BVETMA
+BLV-MA
 
-KVAdmin
+KV-Admin
 
-KVMA
+KV-MA
 
-Andere
-MA
+Andere MA
 
-BLKMA
+BLK-MA
 
-BAGMA
-
-BLWMA
+BLW-MA
 
 4
 
@@ -1956,6 +1810,20 @@ F, E
 F, E
 
 F
+
+4
+
+A
+
+A
+
+A
+
+A
+
+F, E
+
+F, E
 
 F
 
@@ -1975,7 +1843,57 @@ F
 
 F
 
-F
+916.408
+
+Informationssystem für den öffentlichen Veterinärdienst
+
+Zugriffsart und Inhalt
+
+2.2.11 Spezifische Vollzugsdokumente zu einer Einheit
+Im Rahmen von Vollzugsfällen erarbeitete Dokumente, die sich
+auf eine Einheit beziehen
+2.3 Tiere (TVD)
+2.3.1 Auflistung der einzelnen Tiere des Betriebes
+– TVD-Identifikationsnummer des Tieres
+– Name
+– Geburtsdatum
+– Geschlecht: Weiblich: Ja/Nein
+– Rasse
+– TVD-Status (lebend, tot, Aufenthalt unbekannt)
+2.3.2 Tierbewegungen
+– Datum
+– Name der Quelleneinheit oder der Zieleinheit
+– TVD-Identifikationsnummer des Betriebes
+– Bewegungsrichtung
+– Tieridentifikation
+2.4 Vollzugsprojekt Bluetongue-Impfkampagne
+– Anzahl Schafe und Ziegen sowie Impfdatum und
+verwendeter Impfstoff
+– Tieridentifikation (TVD-Nummer) der Rinder
+– Name
+– Geburtsdatum
+– Impfstatus des Tieres
+– Angabe zu den Impfdaten und verwendeten Impfstoffen
+– Bemerkungen zum Tier
+
+21
+
+Datenherkunft
+
+Anwenderin/Anwender
+BLV-Admin
+
+BLV-MA
+
+KV-Admin
+
+KV-MA
+
+Andere MA
+
+BLK-MA
+
+BLW-MA
 
 4
 
@@ -1986,8 +1904,6 @@ C
 C
 
 C
-
-F
 
 F
 
@@ -2009,57 +1925,7 @@ F
 
 B
 
-F
-
 B
-
-916.408
-
-Landwirtschaft
-
-Zugriffsart und Inhalt
-
-2.3.2 Tierbewegungen
-– Datum
-– Name der Quelleneinheit oder der Zieleinheit
-– TVD-Identifikationsnummer des Betriebes
-– Bewegungsrichtung
-– Tieridentifikation
-2.4 Vollzugsprojekt Bluetongue-Impfkampagne
-– Anzahl Schafe und Ziegen sowie Impfdatum und
-verwendeter Impfstoff
-– Tieridentifikation (TVD-Nummer) der Rinder
-– Name
-– Geburtsdatum
-– Impfstatus des Tieres
-– Angabe zu den Impfdaten und verwendeten Impfstoffen
-– Bemerkungen zum Tier
-3. Systemdaten
-– Referenzlisten
-– Systemkonfigurationen für Vollzugsabläufe (Profile)
-– Dateneingabeformulare
-
-22
-
-Datenherkunft
-
-Anwenderin/Anwender
-BVETAdmin
-
-BVETMA
-
-KVAdmin
-
-KVMA
-
-Andere
-MA
-
-BLKMA
-
-BAGMA
-
-BLWMA
 
 2
 
@@ -2074,8 +1940,6 @@ B
 F
 
 B
-
-F
 
 B
 
@@ -2095,49 +1959,42 @@ F
 
 F
 
-F
-
-A
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
-B
-
 916.408
 
-Informationssystem für den öffentlichen Veterinärdienst
+Landwirtschaft
 
 Zugriffsart und Inhalt
 
 Datenherkunft
 
 Anwenderin/Anwender
-BVETAdmin
+BLV-Admin
 
-BVETMA
+BLV-MA
 
-KVAdmin
+KV-Admin
 
-KVMA
+KV-MA
 
-Andere
-MA
+Andere MA
 
-BLKMA
+BLK-MA
 
-BAGMA
+BLW-MA
 
-BLWMA
+A
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
 
 4
 
@@ -2155,75 +2012,67 @@ F
 
 F
 
-F
-
-4
-
-A
-
-A
-
-A
-
-A
-
-F
-
-A
-
-A
-
-A
-
-4
-
-A
-
-F
-
-A
-
-F
-
-F
-
-F
-
-F
-
-F
-
-4. Anwenderdaten
-4.1 Anwenderverwaltung
-– Login-Einstellungen: Login-Name, Domain, Aktiv
-– Persönliche Details: Name, Vorname, Sprache, für die Person
-zuständige Veterinärbehörde
-– Grundeinstellung für die Benutzung der Filter im System
-(Suchfunktionen)
-– Grundeinstellung für die Benutzung der Optionen zur Anzeige
-der Suchergebnisse
-– Sicherheitseinstellung (Rollenzuteilung im System)
 4.2 Eigene Benutzerkonfiguration
 Einstellung der eigenen Benutzerkonfiguration durch
 die Anwenderin oder den Anwender selbst
-4.3 Benutzerkonfiguration durch Administratorinnen und
-Administratoren
+
+4
+
+A
+
+A
+
+A
+
+A
+
+F
+
+A
+
+A
+
+4.3 Benutzerkonfiguration durch Administrator/innen
 Einstellung der Benutzerkonfiguration für Mitarbeiterinnen und
-Mitarbeiter durch Administratorinnen und Administratoren
+Mitarbeiter durch Administrator/innen
+
+4
+
+A
+
+F
+
+A
+
+F
+
+F
+
+F
+
+F
+
+3. Systemdaten
+– Referenzlisten
+– Systemkonfigurationen für Vollzugsabläufe (Profile)
+– Dateneingabeformulare
+4. Anwenderdaten
+4.1 Anwenderverwaltung
+– Login-Einstellungen: Login-Name, Domain, Aktiv
+– Persönliche Details: Name, Vorname, Sprache, für die
+Person zuständige Veterinärbehörde
+– Grundeinstellung für die Benutzung der Filter im System
+(Suchfunktionen)
+– Grundeinstellung für die Benutzung der Optionen zur
+Anzeige der Suchergebnisse
+– Sicherheitseinstellung (Rollenzuteilung im System)
+
 1
 2
 3
-4
 
-23
+22
 
 Keine Mutationsrechte für Daten, die aus der Datenbank des BLW (AGIS), der TVD oder dem BUR importiert werden oder vom Bundesamt für Statistik stammen.
 Ausschliesslich Beziehungen, die aus AGIS oder der TVD stammen, sichtbar.
-Zugriff ausschliesslich auf die Angaben über Bewilligungen nach Art. 13 LGV.
 Zugriff ausschliesslich auf die Angaben zu Mangelfällen im Tierschutzbereich.
-
-916.408
-
-24
-
-Landwirtschaft
