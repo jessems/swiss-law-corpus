@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
 title: "Bundesgesetz vom 22. Juni 1979 über die Raumplanung (Raumplanungsgesetz, RPG)"
 short: "RPG"
 lang: "de"
-version: "2012-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20121101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1573_1573_1573-20121101-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1573_1573_1573-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 700
 
 (Raumplanungsgesetz, RPG)1
-vom 22. Juni 1979 (Stand am 1. November 2012)
+vom 22. Juni 1979 (Stand am 1. Januar 2014)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 22quater und 34sexies der Bundesverfassung2,3
@@ -165,7 +165,7 @@ c.
 nachteilige Auswirkungen auf die natürlichen Lebensgrundlagen, die Bevölkerung und die Wirtschaft vermieden oder gesamthaft gering gehalten
 werden.
 
-Raumplanung. BG
+Raumplanungsgesetz
 
 Art. 4
 
@@ -325,7 +325,7 @@ SR 451
 Fassung gemäss Ziff. II 2 des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007
 (AS 2007 2701; BBl 2005 5351 5391)
 
-Raumplanung. BG
+Raumplanungsgesetz
 
 Art. 11
 
@@ -452,7 +452,7 @@ Eingefügt durch Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
 Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
 (AS 2007 3637; BBl 2005 7097).
 
-Raumplanung. BG
+Raumplanungsgesetz
 
 Art. 16b14
 
@@ -601,7 +601,7 @@ Fassung gemäss Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. April 1996
 Fassung gemäss Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. April 1996
 (AS 1996 965; BBl 1994 III 1075).
 
-Raumplanung. BG
+Raumplanungsgesetz
 
 Art. 2420
 
@@ -743,7 +743,7 @@ Fassung gemäss Ziff. I des BG vom 23. Dez. 2011, in Kraft seit 1. Nov. 2012
 Eingefügt durch Ziff. I des BG vom 23. Dez. 2011, in Kraft seit 1. Nov. 2012
 (AS 2012 5535; BBl 2011 7083 7097).
 
-Raumplanung. BG
+Raumplanungsgesetz
 
 700
 
@@ -897,7 +897,7 @@ Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000
 Eingefügt durch Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997
 (AS 1996 965; BBl 1994 III 1075).
 
-Raumplanung. BG
+Raumplanungsgesetz
 
 Art. 26
 
@@ -1006,18 +1006,26 @@ die Bundesrechtspflege.
 2 Kantone und Gemeinden sind zur Beschwerde berechtigt gegen Entscheide letzter
 
 kantonaler Instanzen über:
+a.
 
 46
 47
 48
 49
-50
 
 14
 
-a.
-
 Entschädigungen als Folge von Eigentumsbeschränkungen (Art. 5);
+
+Bezeichnung gemäss nicht veröffentlichtem BRB vom 17. Mai 2000.
+Fassung gemäss Anhang Ziff. 64 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Eingefügt durch Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997
+(AS 1996 965; BBl 1994 III 1075).
+Fassung gemäss Anhang Ziff. 64 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+
+Raumplanungsgesetz
 
 b.
 
@@ -1027,40 +1035,32 @@ c.
 
 Bewilligungen im Sinne der Artikel 24–24d und 37a.50
 
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 17. Mai 2000.
-Fassung gemäss Anhang Ziff. 64 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Eingefügt durch Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 965; BBl 1994 III 1075).
-Fassung gemäss Anhang Ziff. 64 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
-(AS 2007 3637; BBl 2005 7097).
-
-Raumplanung. BG
-
 700
+
+3 Das Bundesamt für Landwirtschaft ist zur Beschwerde berechtigt gegen Entscheide
+
+über Vorhaben, die Fruchtfolgeflächen beanspruchen.51
 
 6. Titel: Schlussbestimmungen
 Art. 35
 
-Fristen für Nutzungspläne51
+Fristen für Nutzungspläne52
 
 1 Die Kantone sorgen dafür, dass
 
 a.
 
-…52
+…53
 
 b.
 
 die Nutzungspläne rechtzeitig erstellt werden, spätestens jedoch acht Jahre
 nach Inkrafttreten dieses Gesetzes vorliegen.
 
-2 …53
+2 …54
 3 Nutzungspläne, die beim Inkrafttreten dieses Gesetzes gültig sind, bleiben nach
 
-kantonalem Recht in Kraft bis zur Genehmigung durch die zuständige Behörde.54
+kantonalem Recht in Kraft bis zur Genehmigung durch die zuständige Behörde.55
 Art. 36
 
 Einführende Massnahmen der Kantone
@@ -1068,31 +1068,23 @@ Einführende Massnahmen der Kantone
 1 Die Kantone erlassen die für die Anwendung dieses Gesetzes nötigen Vorschriften.
 2 Solange das kantonale Recht keine anderen Behörden bezeichnet, sind die Kantons-
 
-regierungen ermächtigt, vorläufige Regelungen zu treffen, insbesondere Planungszonen (Art. 27) zu bestimmen und einschränkende Bestimmungen zum Bauen ausserhalb der Bauzonen (Art. 27a) zu erlassen.55
+regierungen ermächtigt, vorläufige Regelungen zu treffen, insbesondere Planungszonen (Art. 27) zu bestimmen und einschränkende Bestimmungen zum Bauen ausserhalb der Bauzonen (Art. 27a) zu erlassen.56
 3 Solange keine Bauzonen bestehen und das kantonale Recht nichts anderes vorsieht,
 
 gilt das weitgehend überbaute Gebiet als vorläufige Bauzone.
-Art. 37
 
-Vorübergehende Nutzungszonen
-
-1 Sind
-
-besonders geeignete Landwirtschaftsgebiete, besonders bedeutsame Landschaften oder Stätten unmittelbar gefährdet und werden innerhalb einer vom Bundesrat festgesetzten Frist die erforderlichen Massnahmen nicht getroffen, so kann der
-Bundesrat vorübergehende Nutzungszonen bestimmen. Innerhalb solcher Zonen darf
-nichts unternommen werden, was die Nutzungsplanung nachteilig beeinflussen
-könnte.
-
-2 Sobald Nutzungspläne vorliegen, hebt der Bundesrat vorübergehende Nutzungs-
-
-zonen auf.
-
+50
 51
 52
 53
 54
 55
+56
 
+Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
+(AS 2007 3637; BBl 2005 7097).
+Eingefügt durch Anhang Ziff. 5 des BG vom 22. März 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3463 3863; BBl 2012 2075).
 Fassung gemäss Ziff. II 27 des BG vom 20. März 2008 zur formellen Bereinigung des
 Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
 Aufgehoben durch Ziff. II 27 des BG vom 20. März 2008 zur formellen Bereinigung des
@@ -1110,7 +1102,21 @@ Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007
 
 Landes-, Regional- und Ortsplanung
 
-Art. 37a56
+Art. 37
+
+Vorübergehende Nutzungszonen
+
+1 Sind
+
+besonders geeignete Landwirtschaftsgebiete, besonders bedeutsame Landschaften oder Stätten unmittelbar gefährdet und werden innerhalb einer vom Bundesrat festgesetzten Frist die erforderlichen Massnahmen nicht getroffen, so kann der
+Bundesrat vorübergehende Nutzungszonen bestimmen. Innerhalb solcher Zonen darf
+nichts unternommen werden, was die Nutzungsplanung nachteilig beeinflussen
+könnte.
+
+2 Sobald Nutzungspläne vorliegen, hebt der Bundesrat vorübergehende Nutzungs-
+
+zonen auf.
+Art. 37a57
 
 Zonenfremde gewerbliche Bauten und Anlagen ausserhalb
 von Bauzonen
@@ -1118,7 +1124,7 @@ von Bauzonen
 Der Bundesrat regelt, unter welchen Voraussetzungen Zweckänderungen gewerblich
 genutzter Bauten und Anlagen zulässig sind, die vor dem 1. Januar 1980 erstellt wurden oder seither als Folge von Änderungen der Nutzungspläne zonenwidrig geworden
 sind.
-Art. 3857
+Art. 3858
 Art. 39
 
 Referendum und Inkrafttreten
@@ -1126,9 +1132,9 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 198058
+Datum des Inkrafttretens: 1. Januar 198059
 
-Übergangsbestimmungen zur Änderung vom 17. Dezember 201059
+Übergangsbestimmungen zur Änderung vom 17. Dezember 201060
 1 Die betroffenen Kantone passen ihre Richtpläne innerhalb einer Frist von drei Jahren
 
 nach dem Inkrafttreten dieser Änderung an deren Anforderungen an und sorgen dafür,
@@ -1140,10 +1146,10 @@ Lenkungsabgaben.
 
 bis die Kantone und Gemeinden die nötigen Vorkehrungen getroffen haben.
 
-56
 57
 58
 59
+60
 
 16
 

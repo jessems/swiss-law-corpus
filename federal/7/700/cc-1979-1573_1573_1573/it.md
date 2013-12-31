@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
 title: "Legge federale del 22 giugno 1979 sulla pianificazione del territorio (Legge sulla pianificazione del territorio, LPT)"
 short: "LPT"
 lang: "it"
-version: "2012-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20121101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1573_1573_1573-20121101-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1573_1573_1573-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla pianificazione del territorio
 700
 
 (Legge sulla pianificazione del territorio, LPT)1
-del 22 giugno 1979 (Stato 1° novembre 2012)
+del 22 giugno 1979 (Stato 1° gennaio 2014)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 22quater e 34sexies della Costituzione federale2 (Cost.);3
@@ -82,7 +82,7 @@ FF 1978 I 959
 
 700
 
-Sistemazione del territorio
+Sistemazione nazionale, regionale e locale del territorio
 
 3 Le autorità incaricate di compiti pianificatori badano di lasciare alle autorità loro
 
@@ -171,7 +171,7 @@ pianificatorio.
 
 2
 
-Pianificazione del territorio. LF
+L sulla pianificazione del territorio
 
 Art. 5
 
@@ -245,7 +245,7 @@ Paesi limitrofi in quanto i loro provvedimenti possano ripercuotersi oltre confi
 
 700
 
-Sistemazione del territorio
+Sistemazione nazionale, regionale e locale del territorio
 
 Art. 8
 
@@ -325,7 +325,7 @@ RS 451
 Nuovo testo giusta il n. II 2 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007
 (RU 2007 2701; FF 2005 4777 4817).
 
-Pianificazione del territorio. LF
+L sulla pianificazione del territorio
 
 700
 
@@ -375,7 +375,7 @@ Zone edificabili
 Le zone edificabili comprendono i terreni idonei all’edificazione:
 a.
 
-già edificati in larga misura o
+già edificati in larga misura; o
 
 b.
 
@@ -396,7 +396,7 @@ Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° set. 200
 
 700
 
-Sistemazione del territorio
+Sistemazione nazionale, regionale e locale del territorio
 
 rare la compensazione ecologica; devono essere tenute per quanto possibile libere da
 costruzioni, in sintonia con le loro differenti funzioni e comprendono:
@@ -463,7 +463,7 @@ FF 1996 III 457).
 Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007
 (RU 2007 3637; FF 2005 6303).
 
-Pianificazione del territorio. LF
+L sulla pianificazione del territorio
 
 700
 
@@ -541,7 +541,7 @@ Nuovo testo giusta il n. I della LF del 6 ott. 1995, in vigore dal 1° apr. 1996
 
 700
 
-Sistemazione del territorio
+Sistemazione nazionale, regionale e locale del territorio
 
 secondo i piani approvati dall’ente pubblico oppure di anticipare le spese d’urbanizzazione giusta il diritto cantonale.19
 Art. 20
@@ -572,7 +572,7 @@ dell’autorità.
 a.
 
 gli edifici o gli impianti sono conformi alla funzione prevista per la zona
-d’utilizzazione e
+d’utilizzazione; e
 
 b.
 
@@ -598,7 +598,7 @@ In deroga all’articolo 22 capoverso 2 lettera a, possono essere rilasciate aut
 
 a.
 
-la loro destinazione esige un’ubicazione fuori della zona edificabile, e
+la loro destinazione esige un’ubicazione fuori della zona edificabile; e
 
 b.
 
@@ -609,7 +609,7 @@ Nuovo testo giusta il n. I della LF del 6 ott. 1995, in vigore dal 1° apr. 1996
 Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° set. 2000
 (RU 2000 2042; FF 1996 III 457).
 
-Pianificazione del territorio. LF
+L sulla pianificazione del territorio
 
 Art. 24a21
 
@@ -681,7 +681,7 @@ FF 2005 6303).
 
 700
 
-Sistemazione del territorio
+Sistemazione nazionale, regionale e locale del territorio
 
 aziende accessorie di cui al capoverso 1bis. In ogni caso, il lavoro prestato in questo
 settore dell’azienda deve essere svolto principalmente dalla famiglia del gestore.28
@@ -741,7 +741,7 @@ FF 2011 6315 6329).
 Introdotto dal n. I della LF del 23 dic. 2011, in vigore dal 1° nov. 2012 (RU 2012 5535;
 FF 2011 6315 6329).
 
-Pianificazione del territorio. LF
+L sulla pianificazione del territorio
 
 Art. 24d35
 
@@ -821,7 +821,7 @@ Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 200
 
 700
 
-Sistemazione del territorio
+Sistemazione nazionale, regionale e locale del territorio
 
 Sezione 3: Competenza e procedura
 Art. 25
@@ -894,7 +894,7 @@ Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° set. 200
 Introdotto dal n. I della LF del 6 ott. 1995, in vigore dal 1° gen. 1997 (RU 1996 965;
 FF 1994 III 971).
 
-Pianificazione del territorio. LF
+L sulla pianificazione del territorio
 
 Art. 27
 
@@ -960,7 +960,7 @@ tenuto conto in tutto il presente testo.
 
 700
 
-Sistemazione del territorio
+Sistemazione nazionale, regionale e locale del territorio
 
 Titolo quinto: Protezione giuridica
 Art. 33
@@ -992,14 +992,6 @@ zioni generali sull’amministrazione della giustizia federale.
 2 I Cantoni e i Comuni sono legittimati a ricorrere contro le decisioni cantonali di
 
 ultima istanza concernenti:
-
-47
-48
-49
-50
-
-14
-
 a.
 
 le indennità per restrizioni della proprietà (art. 5);
@@ -1013,6 +1005,19 @@ c.
 
 le autorizzazioni ai sensi degli articoli 24–24d e 37a.50
 
+3 L’Ufficio
+
+federale dell’agricoltura è legittimato a ricorrere contro le decisioni
+riguardanti progetti che richiedono superfici per l’avvicendamento delle colture.51
+
+47
+48
+49
+50
+51
+
+14
+
 Nuovo testo giusta il n. 64 dell'all. alla L del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 Introdotto dal n. I della LF del 6 ott. 1995, in vigore dal 1° gen. 1997 (RU 1996 965;
@@ -1021,30 +1026,29 @@ Nuovo testo giusta il n. 64 dell'all. alla L del 17 giu. 2005 sul Tribunale ammi
 federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 2007
 (RU 2007 3637; FF 2005 6303).
+Introdotto dal n. 5 dell’all. alla LF del 22 mar. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3463 3863; FF 2012 1757).
 
-Pianificazione del territorio. LF
+L sulla pianificazione del territorio
 
 700
 
 Titolo sesto: Disposizioni finali
 Art. 35
 
-Termini per i piani d’utilizzazione51
+Termini per i piani d’utilizzazione52
 
 1 I Cantoni provvedono affinché:
 
-a.
-
-... 52
-
+a.53 ...
 b.
 
 i piani d’utilizzazione siano elaborati in tempo utile, o comunque presenti
 otto anni dopo l’entrata in vigore della legge.
 
-2 ...53
+2 ...54
 3 I piani d’utilizzazione vigenti al momento dell’entrata in vigore della presente
-legge rimangono validi secondo il diritto cantonale fintanto che non saranno approvati dall’autorità competente.54
+legge rimangono validi secondo il diritto cantonale fintanto che non saranno approvati dall’autorità competente.55
 
 Art. 36
 
@@ -1055,7 +1059,7 @@ Misure introduttive dei Cantoni
 
 nali sono autorizzati ad emanare ordinamenti provvisori, in particolare a stabilire
 zone di pianificazione (art. 27) e ad emanare disposizioni restrittive per costruzioni
-fuori delle zone edificabili (art. 27a).55
+fuori delle zone edificabili (art. 27a).56
 3 In assenza di zone edificabili e salvo diversa disposizione del diritto cantonale, il
 
 comprensorio già largamente edificato vale quale zona edificabile provvisoria.
@@ -1072,11 +1076,11 @@ influire negativamente sulla pianificazione dell’utilizzazione.
 2 Appena i piani d’utilizzazione sono presenti, il Consiglio federale abroga le zone di
 utilizzazione transitorie.
 
-51
 52
 53
 54
 55
+56
 
 Nuovo testo giusta il n. II 27 della LF del 20 mar. 2008 concernente l'aggiornamento
 formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
@@ -1093,9 +1097,9 @@ Nuovo testo giusta il n. I della LF del 23 mar. 2007, in vigore dal 1° set. 200
 
 700
 
-Sistemazione del territorio
+Sistemazione nazionale, regionale e locale del territorio
 
-Art. 37a56
+Art. 37a57
 
 Edifici e impianti utilizzati a scopi commerciali, esterni alla zona
 edificabile e non conformi alla destinazione della zona
@@ -1103,7 +1107,7 @@ edificabile e non conformi alla destinazione della zona
 Il Consiglio federale stabilisce a quali condizioni sono autorizzati i cambiamenti di
 destinazione degli edifici e impianti utilizzati a scopi commerciali eretti prima del
 1° gennaio 1980 o non più conformi alla destinazione della zona in seguito a modifica dei piani d’utilizzazione.
-Art. 3857
+Art. 3858
 Art. 39
 
 Referendum e entrata in vigore
@@ -1111,9 +1115,9 @@ Referendum e entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 198058
+Data dell’entrata in vigore: 1° gennaio 198059
 
-Disposizioni transitorie della modifica del 17 dicembre 201059
+Disposizioni transitorie della modifica del 17 dicembre 201060
 1 I Cantoni interessati adeguano i propri piani direttori alle esigenze della presente
 
 modifica entro un termine di tre anni dall’entrata in vigore della stessa e provvedono
@@ -1125,10 +1129,10 @@ d’incentivazione.
 questo termine non saranno autorizzate abitazioni secondarie fino a
 quando i Cantoni e i Comuni non avranno adottato i necessari provvedimenti.
 
-56
 57
 58
 59
+60
 
 16
 
