@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "131.1"
 title: "Gesetz über die Wahlen und Abstimmungen"
 lang: "de"
-version: "2013-08-03"
-source: "https://bgs.zg.ch/api/de/texts_of_law/131.1/versions/1277/show_as_json"
+version: "2014-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/131.1/versions/1286/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20756"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Wahlen und Abstimmungen
 
 (Wahl- und Abstimmungsgesetz, WAG)
 
-Vom 28. September 2006 (Stand 3. August 2013)
+Vom 28. September 2006 (Stand 1. Januar 2014)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -99,7 +99,7 @@ beschliesst:
 
 <sup>2</sup> Bei Wahlen erhalten die Stimmberechtigten in jedem Fall auch einen leeren Wahlzettel.
 
-<sup>3</sup> Das Stimmmaterial ist so rechtzeitig zu versenden, dass es für Abstimmungen in der viertletzten Woche vor dem Abstimmungstag und für Wahlen spätestens am zweitletzten Dienstag vor dem Wahltag bei den Stimmberechtigten eintrifft.
+<sup>3</sup> Das Stimmmaterial ist so rechtzeitig zu versenden, dass es für Abstimmungen in der viertletzten Woche vor dem Abstimmungstag und für Wahlen spätestens in der drittletzten Woche vor dem Wahltag bei den Stimmberechtigten eintrifft. \*
 
 <sup>4</sup> Der Gemeinderat kann beschliessen, dass Abstimmungsvorlagen mit Erläuterung pro Haushalt nur einmal zugestellt werden, es sei denn, ein stimmberechtigtes Haushaltmitglied verlange die persönliche Zustellung.
 
@@ -220,6 +220,24 @@ beschliesst:
 
 <sup>3</sup> Die kommunalen Wahl- und Abstimmungsergebnisse werden vom Gemeinderat veröffentlicht.
 
+## 1.6. Elektronische Datenverarbeitung \*
+
+###### § 23a \* Elektronische Erfassung und Auswertung der Wahl- und Stimmzettel
+
+<sup>1</sup> Der Kanton unterhält ein EDV-Programm, das
+
+- a) die Stimmbüros der Einwohnergemeinden bei der Übertragung des Inhalts der Wahl- und Stimmzettel in elektronischer Form unterstützt;
+- b) den so erfassten Inhalt der Wahl- und Stimmzettel auswertet;
+- c) die Ergebnisse der Wahl oder Abstimmung ermittelt;
+- d) die Daten zwischen den Stimmbüros der Einwohnergemeinden und der Staatskanzlei übermittelt;
+- e) die erforderlichen statistischen Auswertungen vornimmt.
+
+<sup>2</sup> Das EDV-Programm kann für kantonale und eidgenössische Urnenwahlen und -abstimmungen zum Einsatz kommen; über seinen Einsatz entscheidet die Staatskanzlei.
+
+<sup>3</sup> Wenn die Staatskanzlei den Einsatz des EDV-Programms anordnet, sind die Einwohnergemeinden verpflichtet, dieses zu verwenden.
+
+<sup>4</sup> Das EDV-Programm wird den Einwohnergemeinden für kantonale und eidgenössische Urnenwahlen und -abstimmungen kostenlos zur Verfügung gestellt. Bei Gesamterneuerungswahlen steht dieses auch für gemeindliche Wahlen kostenlos zur Verfügung.
+
 # 2. Abstimmungen
 
 ###### § 24 Ausschreibung
@@ -259,13 +277,13 @@ beschliesst:
 
 ###### § 29 \* Ausschreibung
 
-<sup>1</sup> Sämtliche Wahlen sind von der Staatskanzlei zehn Wochen vor dem Wahltag unter Angabe des Termins für allfällige Ergänzungswahlen und zweite Wahlgänge im Majorzverfahren im Amtsblatt auszuschreiben.
+<sup>1</sup> Sämtliche Wahlen sind von der Staatskanzlei zwölf Wochen vor dem Wahltag unter Angabe des Termins für allfällige Ergänzungswahlen und zweite Wahlgänge im Majorzverfahren im Amtsblatt auszuschreiben. Allfällige Ergänzungswahlen und zweite Wahlgänge im Majorzverfahren sind am Freitag nach dem Wahltag im Amtsblatt auszuschreiben. Die Gemeinden reichen den Ausschreibungstext bis spätestens am Dienstag nach dem Wahltag, 17.00 Uhr, der Staatskanzlei ein. \*
 
 ###### § 30 Termin der Gesamterneuerungswahlen
 
 <sup>1</sup> Die Gesamterneuerungswahlen der Mitglieder des Regierungsrates und des Kantonsrates finden jeweils am ersten Oktobersonntag, diejenigen der richterlichen Behörden am letzten Sonntag im Juni, diejenigen der Mitglieder des Ständerates gleichzeitig mit den Nationalratswahlen statt.
 
-<sup>2</sup> Ergänzungswahlen finden am sechsten Sonntag nach der Hauptwahl statt.
+<sup>2</sup> … \*
 
 <sup>3</sup> Der Regierungsrat kann die Wahltermine verschieben, wenn besondere Verhältnisse es nahe legen.
 
@@ -275,32 +293,40 @@ beschliesst:
 
 ###### § 31 Einreichung; Wahlanmeldeschluss
 
-<sup>1</sup> Die Wahlvorschläge sind bis zum achtletzten Montag vor dem Wahltag, 17.00 Uhr, einzureichen, und zwar \*
+<sup>1</sup> Die Wahlvorschläge sind bis zum zehntletzten Montag vor dem Wahltag, 17.00 Uhr, einzureichen, und zwar \*
 
 - a) für die Wahlen der Mitglieder des Ständerates, des Regierungsrates, des Verwaltungs-, Ober-, Kantons- und Strafgerichtes der Staatskanzlei;
 - b) für die Mitglieder des Kantonsrates der Gemeindekanzlei.
 
-<sup>2</sup> Ist der achtletzte Montag ein gesetzlicher Feiertag, so sind die Wahlvorschläge bis 17.00 Uhr des darauffolgenden Dienstags einzureichen. \*
+<sup>2</sup> Ist der zehntletzte Montag vor dem Wahltag ein gesetzlicher Feiertag, so sind die Wahlvorschläge bis zum darauf folgenden Dienstag, 12.00 Uhr, einzureichen. \*
 
 <sup>3</sup> Die Gemeindekanzlei gibt der Staatskanzlei von den eingereichten Wahlvorschlägen für die Kantonsratswahlen umgehend Kenntnis.
 
-###### § 32 Inhalt
+###### § 32 Inhalt bei Proporzwahlen \*
 
 <sup>1</sup> Jeder Wahlvorschlag muss eine zu seiner Unterscheidung von anderen Wahlvorschlägen geeignete Bezeichnung enthalten. Diese darf nicht irreführend sein oder gegen die guten Sitten verstossen.
 
 <sup>2</sup> Werden mehrere Wahlvorschläge mit der gleichen Bezeichnung eingereicht, so sind sie in der Reihenfolge ihres Eingangs zu nummerieren.
 
-<sup>3</sup> Der Wahlvorschlag darf nicht mehr Namen enthalten, als Mandate zu vergeben sind. Der gleiche Name darf bei Majorzwahlen nur einmal, bei Proporzwahlen höchstens zweimal geschrieben werden.
+<sup>3</sup> Der Wahlvorschlag darf nicht mehr Namen enthalten, als Mandate zu vergeben sind. Der gleiche Name darf höchstens zweimal geschrieben werden. \*
 
 <sup>4</sup> Jede vorgeschlagene Person muss unterschriftlich bestätigen, dass sie den Wahlvorschlag annimmt. Fehlt die Bestätigung, so wird ihr Name gestrichen.
 
+###### § 32a \* Inhalt bei Majorzwahlen
+
+<sup>1</sup> Bei Majorzwahlen darf ein Wahlvorschlag nicht mehr Namen enthalten, als Mandate zu vergeben sind. Weitere Wahlvorschläge für gleiche Personen sind ungültig.
+
+<sup>2</sup> Der Wahlvorschlag enthält eine allfällige Partei oder Gruppierung, die den Wahlvorschlag einreicht und auf dem Beiblatt gemäss § 39 Abs. 1a dieses Gesetzes aufzuführen ist.
+
+<sup>3</sup> Jede vorgeschlagene Person muss unterschriftlich bestätigen, dass sie den Wahlvorschlag annimmt. Fehlt die Bestätigung, fällt der Wahlvorschlag dahin.
+
 ###### § 33 Unterzeichnung
 
-<sup>1</sup> Jeder Wahlvorschlag muss von zehn Stimmberechtigten des betreffenden Wahlkreises eigenhändig unterzeichnet sein. Die Unterschrift kann nicht zurückgezogen werden.
+<sup>1</sup> Jeder Wahlvorschlag muss von zehn Stimmberechtigten des betreffenden Wahlkreises, die nicht selbst auf demselben Wahlvorschlag aufgeführt sind, unterzeichnet sein. Die Unterschrift kann nicht zurückgezogen werden. Hat eine Person mehr als einen Wahlvorschlag pro Wahlart unterzeichnet, werden ihre Unterschriften von allen Wahlvorschlägen für diese Wahlart gestrichen. \*
 
 <sup>2</sup> Die erstunterzeichnende Person gilt als Vertreterin des betreffenden Wahlvorschlages, sofern nicht ausdrücklich etwas anderes festgelegt wurde. Wer den Wahlvorschlag vertritt, ist berechtigt und verpflichtet, die zur Beseitigung von Mängeln erforderlichen Erklärungen rechtsverbindlich abzugeben.
 
-<sup>3</sup> Hat jemand mehr als einen Wahlvorschlag unterzeichnet, sind alle seine Unterschriften ungültig. Das ist den Vertreterinnen oder Vertretern des Wahlvorschlages mitzuteilen, damit allenfalls Ersatzunterschriften beigebracht werden können. Diese sind bis am Mittwoch nach dem Wahlanmeldeschluss, 17.00 Uhr, einzureichen.
+<sup>3</sup> Hat jemand mehr als einen Wahlvorschlag pro Wahlart unterzeichnet, sind alle seine Unterschriften ungültig. Das ist den Vertreterinnen oder Vertretern des Wahlvorschlags mitzuteilen, damit allenfalls Ersatzunterschriften beigebracht werden können. Diese sind bis am Mittwoch nach dem Wahlanmeldeschluss, 17.00 Uhr, einzureichen. \*
 
 ###### § 34 Mehrfach Vorgeschlagene
 
@@ -308,7 +334,7 @@ beschliesst:
 
 <sup>2</sup> Die Staatskanzlei streicht unverzüglich jene Vorgeschlagenen, deren Name bereits auf einem Wahlvorschlag aus einer anderen Gemeinde steht. Sie teilt die Streichungen den betroffenen Gemeinden so rasch wie möglich mit.
 
-<sup>3</sup> Beim Majorzverfahren darf dieselbe Kandidatin oder derselbe Kandidat auf mehreren Wahlvorschlägen aufgeführt werden.
+<sup>3</sup> … \*
 
 ###### § 35 Behebung von Mängeln; Bereinigung
 
@@ -328,7 +354,7 @@ beschliesst:
 
 <sup>4</sup> Verlangt die Vertreterin oder der Vertreter des Wahlvorschlages nichts anderes, werden die Ersatzvorschläge am Ende des Wahlvorschlages angereiht.
 
-###### § 37 Listen
+###### § 37 Listen bei Proporzwahlen \*
 
 <sup>1</sup> Die bereinigten Wahlvorschläge heissen Listen.
 
@@ -336,11 +362,17 @@ beschliesst:
 
 <sup>3</sup> Die Listen werden mit den Bezeichnungen im Amtsblatt veröffentlicht. \*
 
+###### § 37a \* Bereinigte Wahlvorschläge bei Majorzwahlen
+
+<sup>1</sup> Bei Majorzwahlen werden die bereinigten Wahlvorschläge in alphabetischer Reihenfolge der Nachnamen der kandidierenden Amtsinhaberinnen und Amtsinhaber und danach der neu Kandidierenden samt einer allfälligen Partei oder Gruppierung, die den Wahlvorschlag eingereicht hat, im Amtsblatt veröffentlicht.
+
 ###### § 38 \* …
 
 ###### § 39 Erstellung und Zustellung der Wahlzettel
 
-<sup>1</sup> Für sämtliche Listen werden Wahlzettel erstellt, auf denen die Listenbezeichnung und Kandidatenangaben (mindestens Familien- und Vornamen, Jahrgang und Wohnadresse) vorgedruckt sind, sowie Wahlzettel ohne Vordruck. \*
+<sup>1</sup> Bei Proporzwahlen werden für sämtliche Listen Wahlzettel, auf denen die Listenbezeichnung und Kandidatenangaben (Nach- und Vornamen, Jahrgang, Berufsbezeichnung, Wohnadresse, gegebenenfalls der Zusatz "bisher") vorgedruckt sind, sowie Wahlzettel ohne Vordruck erstellt. \*
+
+<sup>1a</sup> Bei Majorzwahlen wird pro Wahl ein einziger leerer Wahlzettel erstellt, der so viele leere Linien enthält, wie Personen in die betreffende Behörde zu wählen sind. Diesem Wahlzettel wird ein Beiblatt zur Information beigelegt, auf dem zuerst alle kandidierenden Amtsinhaberinnen und Amtsinhaber und danach alle neu Kandidierenden in alphabetischer Reihenfolge der Nachnamen aufgeführt sind. Das Beiblatt enthält Nach- und Vornamen, Jahrgang, Berufsbezeichnung, Wohnadresse, gegebenenfalls den Zusatz "bisher" sowie eine allfällige Partei oder Gruppierung, die den Wahlvorschlag eingereicht hat. \*
 
 <sup>2</sup> Den Stimmberechtigten wird ein vollständiger Satz aller Wahlzettel ihres Wahlkreises zugestellt.
 
@@ -357,6 +389,8 @@ beschliesst:
 <sup>1</sup> Werden Personen gewählt, die nach § 20 der Kantonsverfassung nicht gleichzeitig Mitglieder derselben Behörde sein dürfen, und tritt niemand von den Gewählten freiwillig zurück, so scheidet aus, wer die kleinere Stimmenzahl erreicht hat. Bei Stimmengleichheit entscheidet das Los.
 
 <sup>2</sup> Bei einer Unvereinbarkeit gemäss § 21 Abs. 2 der Kantonsverfassung teilt die betroffene Person der Staatskanzlei innert sieben Tagen mit, auf welches Amt sie verzichtet. Unterlässt sie diese Mitteilung, stellt der Kantonsrat ihre Nichtwählbarkeit fest.
+
+<sup>3</sup> Wird entgegen § 45 Abs. 2 der Kantonsverfassung ein Mitglied des Regierungsrats in einen der eidgenössischen Räte oder ein Mitglied der eidgenössischen Räte in den Regierungsrat gewählt, erklärt es dem Regierungsrat innert vierzehn Tagen schriftlich, auf welches Amt es verzichtet. Sofern kein Nachrücken gemäss § 51 dieses Gesetzes erfolgt, ordnet der Regierungsrat sofort eine Ergänzungswahl an. Das Mitglied darf das Amt, auf das es verzichtet, bis zur Übernahme des Amts durch eine Nachfolgerin oder einen Nachfolger ausüben. \*
 
 ### 3.1.2. Proporzwahlen
 
@@ -382,11 +416,11 @@ beschliesst:
 
 ###### § 44 Bereinigung der veränderten Wahlzettel
 
-<sup>1</sup> Die veränderten Wahlzettel sind inhaltlich zu bereinigen. Zu diesem Zwecke sind zu streichen:
+<sup>1</sup> Die veränderten Wahlzettel sind zu bereinigen. Als ungültige Stimmen sind zu streichen: \*
 
-- a) die mehr als zweimal geschriebenen Kandidatennamen;
-- b) Namen, die auf keiner Liste stehen;
-- c) unleserliche und ungenügend bezeichnete Kandidatennamen.
+- a) \* Namen von Personen, die nicht kandidieren und somit auf keiner Liste stehen;
+- b) \* Namen, die nicht klar einer kandidierenden Person zugeordnet werden können;
+- c) \* mehr als zweimal geschriebene Namen der gleichen kandidierenden Person.
 
 <sup>2</sup> Enthält ein Wahlzettel mehr Namen, als Mitglieder der betreffenden Behörde zu wählen sind, werden die überzähligen Namen gestrichen, und zwar von unten nach oben und von rechts nach links.
 
@@ -439,6 +473,10 @@ beschliesst:
 
 <sup>1</sup> Lehnt jemand die Wahl ab oder wird während der Amtsperiode ein Sitz frei, so erklärt der Gemeinderat bei Kantonsratswahlen und der Regierungsrat bei Regierungsratswahlen[^2] die erste Ersatzkandidatin oder den ersten Ersatzkandidaten für gewählt. Der Beschluss ist im Amtsblatt zu publizieren.
 
+<sup>2</sup> Kann oder will eine Ersatzperson das Amt nicht antreten, so rückt die nachfolgende an ihre Stelle. \*
+
+<sup>3</sup> Lehnt die Ersatzperson die Wahl ab, gilt der Verzicht für die ganze Legislatur. \*
+
 ###### § 52 Ergänzungswahl
 
 <sup>1</sup> Kann ein Sitz nicht durch Nachrücken besetzt werden, ordnet der Regierungsrat eine Ergänzungswahl an. Sofern weniger als drei Mitglieder der Behörde zu wählen sind, kommt das Majorzverfahren (§§ 53 ff.) zur Anwendung.
@@ -451,13 +489,72 @@ beschliesst:
 
 <sup>5</sup> Keine Ergänzungswahl wird durchgeführt, wenn im betreffenden Jahr Gesamterneuerungswahlen stattfinden und die Vakanz bis zum Ende der laufenden Amtsperiode nicht mehr als sechs Monate beträgt.
 
+### 3.1.2.a Wahl des Kantonsrates \*
+
+###### § 52a \* Verfahren
+
+<sup>1</sup> Soweit die nachfolgenden Bestimmungen nichts anderes regeln, richtet sich die Wahl des Kantonsrats nach den §§ 1–23 sowie den §§ 29–52 dieses Gesetzes. Ausgenommen sind die §§ 46–49.
+
+<sup>2</sup> Die Wahl des Kantonsrats wird nach dem doppelt-proportionalen Sitzzuteilungsverfahren durchgeführt.
+
+###### § 52b \* Zuständigkeit
+
+<sup>1</sup> Die Sitzverteilung erfolgt durch die Staatskanzlei.
+
+###### § 52c \* Listengruppen
+
+<sup>1</sup> Listen mit gleicher Bezeichnung bilden im Kanton eine Listengruppe.
+
+<sup>2</sup> Wurde eine Liste nur in einem Wahlkreis eingereicht, gilt diese Liste ebenfalls als Listengruppe.
+
+<sup>3</sup> Eine Listengruppe nimmt an der Sitzverteilung nur teil, wenn ihre Liste wenigstens in einem Wahlkreis mindestens 5 % aller Parteistimmen des betreffenden Wahlkreises oder im gesamten Kanton mindestens 3 % aller Parteistimmen erhält.
+
+<sup>4</sup> Listenverbindungen sind ausgeschlossen.
+
+###### § 52d \* Oberzuteilung auf die Listengruppen
+
+<sup>1</sup> Die Parteistimmenzahl einer Liste wird durch die Zahl der im betreffenden Wahlkreis zu vergebenden Sitze geteilt und zur nächstgelegenen ganzen Zahl gerundet. Das Ergebnis heisst Wählerzahl der Liste.
+
+<sup>2</sup> In jeder Listengruppe werden die Wählerzahlen der Listen zusammengezählt. Die Summe wird durch den Kantons-Wahlschlüssel geteilt und zur nächstgelegenen ganzen Zahl gerundet. Das Ergebnis bezeichnet die Zahl der Sitze der betreffenden Listengruppe.
+
+<sup>3</sup> Im Rahmen der Vorgehensweise gemäss Abs. 2 legt die Staatskanzlei den Kantons-Wahlschlüssel so fest, dass 80 Sitze vergeben werden.
+
+<sup>4</sup> Kommt es zu gleichwertigen Rundungsmöglichkeiten, entscheidet das Los.
+
+###### § 52e \* Unterzuteilung auf die Listen
+
+<sup>1</sup> Die Parteistimmenzahl einer Liste wird durch den Wahlkreis-Divisor und den Listengruppen-Divisor geteilt und zur nächstgelegenen ganzen Zahl gerundet. Das Ergebnis bezeichnet die Zahl der Sitze dieser Liste.
+
+<sup>2</sup> Die Staatskanzlei legt für jeden Wahlkreis einen Wahlkreis-Divisor fest und für jede Listengruppe einen Listengruppen-Divisor so fest, dass beim Vorgehen gemäss Abs. 1
+
+- a) jeder Wahlkreis die ihm gemäss § 38 der Kantonsverfassung zugewiesene Zahl von Sitzen erhält;
+- b) jede Listengruppe die ihr gemäss Oberzuteilung zustehende Zahl von Sitzen erhält.
+
+<sup>3</sup> Kommt es zu gleichwertigen Rundungsmöglichkeiten, entscheidet das Los.
+
+###### § 52f \* Sitzverteilung innerhalb der Listen
+
+<sup>1</sup> Die einer Liste zugewiesenen Sitze werden nach Massgabe der Kandidatinnen- bzw. Kandidatenstimmen auf die kandidierenden Personen verteilt. Bei gleicher Stimmenzahl erhält die auf der Liste zuerst genannte Person den Sitz.
+
+<sup>1a</sup> In jedem Wahlkreis bekommt die stimmenstärkste Liste mindestens einen Sitz.
+
+<sup>2</sup> Die nicht gewählten Personen sind Ersatzleute in der Reihenfolge der erzielten Kandidatinnen- bzw. Kandidatenstimmen.
+
+<sup>3</sup> Werden einer Liste mehr Sitze zugeteilt, als sie Kandidatinnen- bzw. Kandidaten enthält, gelten die Bestimmungen über die Ergänzungswahl (§ 52).
+
 ### 3.1.3. Majorzwahlen
 
-###### § 53 Ausfüllen, Auswerten und Bereinigen der Wahlzettel
+###### § 53 Bereinigung der Wahlzettel bei der Auswertung \*
 
-<sup>1</sup> Für das Ausfüllen, Auswerten und Bereinigen der Wahlzettel gelten sinngemäss die Bestimmungen über das Proporzverfahren (§§ 42 und 44).
+<sup>1</sup> Die Wahlzettel werden inhaltlich bereinigt. Zu diesem Zwecke sind zu streichen: \*
 
-<sup>2</sup> Auf veränderten Wahlzetteln sind die mehr als einmal geschriebenen Kandidatennamen zu streichen.
+<sup>a)</sup> die mehr als einmal geschriebenen Kandidatennamen; \*
+
+<sup>b)</sup> Namen, die im Rahmen des Wahlanmeldeverfahrens nicht form- und fristgerecht eingereicht worden sind; \*
+
+<sup>c)</sup> unleserliche und ungenügend bezeichnete Kandidatennamen. \*
+
+<sup>2</sup> Enthält ein Wahlzettel mehr Namen, als Mitglieder der betreffenden Behörde zu wählen sind, werden die überzähligen Namen gestrichen, und zwar von unten nach oben und von rechts nach links. \*
 
 ###### § 54 Zusammenstellung der Ergebnisse
 
@@ -477,9 +574,11 @@ beschliesst:
 
 <sup>1</sup> Erreichen im ersten Wahlgang weniger Kandidatinnen oder Kandidaten das absolute Mehr, als Mandate zu vergeben sind, oder konnten aus einem anderen Grund nicht alle Sitze besetzt werden, findet im betreffenden Wahlkreis ein zweiter Wahlgang statt.
 
-<sup>2</sup> Der Regierungsrat setzt den Wahltag fest.
+<sup>2</sup> Zweite Wahlgänge finden am achten Sonntag nach der Hauptwahl statt. \*
 
-<sup>3</sup> Wahlvorschläge sind bis zum achtletzten Montag vor dem Wahltag, 17.00 Uhr, einzureichen. Es können auch neue Kandidatinnen oder Kandidaten vorgeschlagen werden. \*
+<sup>3</sup> Wahlvorschläge sind bis zum siebtletzten Montag vor dem Wahltag, 17.00 Uhr, einzureichen. Es können auch neue Kandidatinnen oder Kandidaten vorgeschlagen werden. \*
+
+<sup>3a</sup> Für die Wahl der Mitglieder des Ständerats setzt der Regierungsrat den Wahltag sowie die Frist für die Einreichung der Wahlvorschläge jeweils so fest, dass die Teilnahme der gewählten Ständerätinnen bzw. Ständeräte an den Gesamterneuerungswahlen des Bundesrats gewährleistet ist. Es können auch neue Kandidatinnen oder Kandidaten vorgeschlagen werden. \*
 
 <sup>4</sup> Beim zweiten Wahlgang entscheidet das relative Mehr. In der Reihenfolge der erhaltenen Stimmen sind so viele Kandidatinnen oder Kandidaten für gewählt zu erklären, als noch Mandate zu besetzen sind. Bei Stimmengleichheit entscheidet das Los.
 
@@ -513,7 +612,7 @@ beschliesst:
 
 ###### § 61 Ausschreibung
 
-<sup>1</sup> Die Staatskanzlei schreibt sämtliche Wahlen zehn Wochen vor dem Wahltag im Amtsblatt aus. Gleichzeitig ist der Termin für allfällige Nachwahlen anzugeben. \*
+<sup>1</sup> Die Staatskanzlei schreibt sämtliche Wahlen zwölf Wochen vor dem Wahltag im Amtsblatt aus. Gleichzeitig ist der Termin für allfällige Nachwahlen anzugeben. Allfällige Ergänzungswahlen und zweite Wahlgänge im Majorzverfahren sind am Freitag nach dem Wahltag im Amtsblatt auszuschreiben. Die Gemeinden reichen den Ausschreibungstext bis spätestens am Dienstag nach dem Wahltag, 17.00 Uhr, der Staatskanzlei ein. \*
 
 ###### § 62 Ergänzungswahlen
 
@@ -535,7 +634,7 @@ beschliesst:
 
 <sup>1</sup> Die Direktion des Innern beaufsichtigt die Durchführung der Nationalratswahlen und trifft die von Bundesrechts wegen erforderlichen Massnahmen.
 
-<sup>2</sup> Die Staatskanzlei schreibt die Wahl spätestens zehn Wochen vor dem Wahltag im Amtsblatt aus.
+<sup>2</sup> Die Staatskanzlei schreibt die Wahlen spätestens zwölf Wochen vor dem Wahltag im Amtsblatt aus. \*
 
 <sup>3</sup> Bei der Staatskanzlei
 
@@ -546,7 +645,7 @@ beschliesst:
 
 ###### § 65 Wahlanmeldeschluss
 
-<sup>1</sup> Wahlanmeldeschluss gemäss Art. 21 BPR ist der achtletzte Montag vor dem ordentlichen Wahltag. Die Wahlvorschläge müssen spätestens an diesem Tag um 17.00 Uhr bei der Staatskanzlei eintreffen.
+<sup>1</sup> Wahlanmeldeschluss gemäss Art. 21 BPR ist der zehntletzte Montag vor dem ordentlichen Wahltag. Die Wahlvorschläge müssen an diesem Tag spätestens um 17.00 Uhr bei der Staatskanzlei eintreffen. \*
 
 # 4. Strafbestimmungen
 
@@ -580,9 +679,13 @@ beschliesst:
 
 <sup>2</sup> Bei Abstimmungs- und Wahlbeschwerden (§ 67 Abs. 1 Bst. b) ist ausserdem glaubhaft zu machen, dass die behaupteten Unregelmässigkeiten nach Art und Umfang geeignet waren, das Abstimmungs- oder Wahlergebnis wesentlich zu beeinflussen.
 
-###### § 69 Beschwerdeentscheid
+###### § 69 Beschwerdeentscheid und Nachzählung \*
 
-<sup>1</sup> Stellt der Regierungsrat auf Beschwerde hin oder von Amtes wegen Unregelmässigkeiten fest, so trifft er, wenn möglich vor Schluss des Abstimmungs- und Wahlverfahrens, die notwendigen Verfügungen zur Behebung der Mängel. Er kann auch die Nachprüfung der Resultate anordnen.
+<sup>1</sup> Stellt der Regierungsrat auf Beschwerde hin oder von Amtes wegen Unregelmässigkeiten fest, so trifft er, wenn möglich vor Schluss des Abstimmungs- und Wahlverfahrens, die notwendigen Verfügungen zur Behebung der Mängel. \*
+
+<sup>2</sup> Bei einem knappen Ausgang einer Abstimmung oder einer Majorzwahl ordnet er eine Nachzählung an. \*
+
+<sup>3</sup> Der Regierungsrat bestimmt in der Wahl- und Abstimmungsverordnung, unter welchen Voraussetzungen der Ausgang einer Abstimmung oder einer Majorzwahl als knapp gilt. \*
 
 # 6. Schluss- und Übergangsbestimmungen
 
@@ -619,26 +722,126 @@ GS 28, 883
 | 27.08.2009 | 01.05.2010 | § 56 Abs. 3 | geändert | GS 30, 457 |
 | 27.08.2009 | 01.05.2010 | § 60 Abs. 2 | geändert | GS 30, 457 |
 | 27.08.2009 | 01.05.2010 | § 61 Abs. 1 | geändert | GS 30, 457 |
+| 02.05.2013 | 01.01.2014 | § 8 Abs. 3 | geändert | GS 2013/034 |
+| 02.05.2013 | 01.01.2014 | Titel 1.6. | eingefügt | GS 2013/034 |
+| 02.05.2013 | 01.01.2014 | § 23a | eingefügt | GS 2013/034 |
+| 02.05.2013 | 01.01.2014 | § 29 Abs. 1 | geändert | GS 2013/034 |
+| 02.05.2013 | 01.01.2014 | § 30 Abs. 2 | aufgehoben | GS 2013/034 |
+| 02.05.2013 | 01.01.2014 | § 31 Abs. 1 | geändert | GS 2013/034 |
+| 02.05.2013 | 01.01.2014 | § 31 Abs. 2 | geändert | GS 2013/034 |
+| 02.05.2013 | 01.01.2014 | § 33 Abs. 1 | geändert | GS 2013/034 |
+| 02.05.2013 | 01.01.2014 | § 33 Abs. 3 | geändert | GS 2013/034 |
+| 02.05.2013 | 01.01.2014 | § 41 Abs. 3 | eingefügt | GS 2013/034 |
+| 02.05.2013 | 01.01.2014 | § 44 Abs. 1 | geändert | GS 2013/034 |
+| 02.05.2013 | 01.01.2014 | § 44 Abs. 1, a) | geändert | GS 2013/034 |
+| 02.05.2013 | 01.01.2014 | § 44 Abs. 1, b) | geändert | GS 2013/034 |
+| 02.05.2013 | 01.01.2014 | § 44 Abs. 1, c) | geändert | GS 2013/034 |
+| 02.05.2013 | 01.01.2014 | § 51 Abs. 2 | eingefügt | GS 2013/034 |
+| 02.05.2013 | 01.01.2014 | § 51 Abs. 3 | eingefügt | GS 2013/034 |
+| 02.05.2013 | 01.01.2014 | Titel 3.1.2.a | eingefügt | GS 2013/034 |
+| 02.05.2013 | 01.01.2014 | § 52a | eingefügt | GS 2013/034 |
+| 02.05.2013 | 01.01.2014 | § 52b | eingefügt | GS 2013/034 |
+| 02.05.2013 | 01.01.2014 | § 52c | eingefügt | GS 2013/034 |
+| 02.05.2013 | 01.01.2014 | § 52d | eingefügt | GS 2013/034 |
+| 02.05.2013 | 01.01.2014 | § 52e | eingefügt | GS 2013/034 |
+| 02.05.2013 | 01.01.2014 | § 52f | eingefügt | GS 2013/034 |
+| 02.05.2013 | 01.01.2014 | § 56 Abs. 3 | geändert | GS 2013/034 |
+| 02.05.2013 | 01.01.2014 | § 56 Abs. 3a | eingefügt | GS 2013/034 |
+| 02.05.2013 | 01.01.2014 | § 61 Abs. 1 | geändert | GS 2013/034 |
+| 02.05.2013 | 01.01.2014 | § 64 Abs. 2 | geändert | GS 2013/034 |
+| 02.05.2013 | 01.01.2014 | § 65 Abs. 1 | geändert | GS 2013/034 |
+| 02.05.2013 | 01.01.2014 | § 69 | Titel geändert | GS 2013/034 |
+| 02.05.2013 | 01.01.2014 | § 69 Abs. 1 | geändert | GS 2013/034 |
+| 02.05.2013 | 01.01.2014 | § 69 Abs. 2 | eingefügt | GS 2013/034 |
+| 02.05.2013 | 01.01.2014 | § 69 Abs. 3 | eingefügt | GS 2013/034 |
 | 23.05.2013 | 03.08.2013 | § 67 Abs. 2 | geändert | GS 2013/042 |
+| 29.08.2013 | 01.01.2014 | § 29 Abs. 1 | geändert | GS 2013/081 |
+| 29.08.2013 | 01.01.2014 | § 32 | Titel geändert | GS 2013/081 |
+| 29.08.2013 | 01.01.2014 | § 32 Abs. 3 | geändert | GS 2013/081 |
+| 29.08.2013 | 01.01.2014 | § 32a | eingefügt | GS 2013/081 |
+| 29.08.2013 | 01.01.2014 | § 34 Abs. 3 | aufgehoben | GS 2013/081 |
+| 29.08.2013 | 01.01.2014 | § 37 | Titel geändert | GS 2013/081 |
+| 29.08.2013 | 01.01.2014 | § 37a | eingefügt | GS 2013/081 |
+| 29.08.2013 | 01.01.2014 | § 39 Abs. 1 | geändert | GS 2013/081 |
+| 29.08.2013 | 01.01.2014 | § 39 Abs. 1a | eingefügt | GS 2013/081 |
+| 29.08.2013 | 01.01.2014 | § 53 | Titel geändert | GS 2013/081 |
+| 29.08.2013 | 01.01.2014 | § 53 Abs. 1 | geändert | GS 2013/081 |
+| 29.08.2013 | 01.01.2014 | § 53 Abs. a) | eingefügt | GS 2013/081 |
+| 29.08.2013 | 01.01.2014 | § 53 Abs. b) | eingefügt | GS 2013/081 |
+| 29.08.2013 | 01.01.2014 | § 53 Abs. c) | eingefügt | GS 2013/081 |
+| 29.08.2013 | 01.01.2014 | § 53 Abs. 2 | geändert | GS 2013/081 |
+| 29.08.2013 | 01.01.2014 | § 56 Abs. 2 | geändert | GS 2013/081 |
+| 29.08.2013 | 01.01.2014 | § 56 Abs. 3 | geändert | GS 2013/081 |
+| 29.08.2013 | 01.01.2014 | § 61 Abs. 1 | geändert | GS 2013/081 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 28.09.2006 | 16.12.2006 | Erstfassung | GS 28, 883 |
+| § 8 Abs. 3 | 02.05.2013 | 01.01.2014 | geändert | GS 2013/034 |
+| Titel 1.6. | 02.05.2013 | 01.01.2014 | eingefügt | GS 2013/034 |
+| § 23a | 02.05.2013 | 01.01.2014 | eingefügt | GS 2013/034 |
 | § 29 | 27.08.2009 | 01.05.2010 | totalrevidiert | GS 30, 457 |
+| § 29 Abs. 1 | 02.05.2013 | 01.01.2014 | geändert | GS 2013/034 |
+| § 29 Abs. 1 | 29.08.2013 | 01.01.2014 | geändert | GS 2013/081 |
+| § 30 Abs. 2 | 02.05.2013 | 01.01.2014 | aufgehoben | GS 2013/034 |
 | § 31 Abs. 1 | 27.08.2009 | 01.05.2010 | geändert | GS 30, 457 |
+| § 31 Abs. 1 | 02.05.2013 | 01.01.2014 | geändert | GS 2013/034 |
 | § 31 Abs. 2 | 27.08.2009 | 01.05.2010 | geändert | GS 30, 457 |
+| § 31 Abs. 2 | 02.05.2013 | 01.01.2014 | geändert | GS 2013/034 |
+| § 32 | 29.08.2013 | 01.01.2014 | Titel geändert | GS 2013/081 |
+| § 32 Abs. 3 | 29.08.2013 | 01.01.2014 | geändert | GS 2013/081 |
+| § 32a | 29.08.2013 | 01.01.2014 | eingefügt | GS 2013/081 |
+| § 33 Abs. 1 | 02.05.2013 | 01.01.2014 | geändert | GS 2013/034 |
+| § 33 Abs. 3 | 02.05.2013 | 01.01.2014 | geändert | GS 2013/034 |
+| § 34 Abs. 3 | 29.08.2013 | 01.01.2014 | aufgehoben | GS 2013/081 |
+| § 37 | 29.08.2013 | 01.01.2014 | Titel geändert | GS 2013/081 |
 | § 37 Abs. 3 | 27.08.2009 | 01.05.2010 | geändert | GS 30, 457 |
+| § 37a | 29.08.2013 | 01.01.2014 | eingefügt | GS 2013/081 |
 | § 38 | 27.08.2009 | 01.05.2010 | aufgehoben | GS 30, 457 |
 | § 39 Abs. 1 | 27.08.2009 | 01.05.2010 | geändert | GS 30, 457 |
+| § 39 Abs. 1 | 29.08.2013 | 01.01.2014 | geändert | GS 2013/081 |
+| § 39 Abs. 1a | 29.08.2013 | 01.01.2014 | eingefügt | GS 2013/081 |
+| § 41 Abs. 3 | 02.05.2013 | 01.01.2014 | eingefügt | GS 2013/034 |
+| § 44 Abs. 1 | 02.05.2013 | 01.01.2014 | geändert | GS 2013/034 |
+| § 44 Abs. 1, a) | 02.05.2013 | 01.01.2014 | geändert | GS 2013/034 |
+| § 44 Abs. 1, b) | 02.05.2013 | 01.01.2014 | geändert | GS 2013/034 |
+| § 44 Abs. 1, c) | 02.05.2013 | 01.01.2014 | geändert | GS 2013/034 |
 | § 45 Abs. 2 | 27.08.2009 | 01.05.2010 | geändert | GS 30, 457 |
 | § 48 | 27.08.2009 | 01.05.2010 | aufgehoben | GS 30, 457 |
+| § 51 Abs. 2 | 02.05.2013 | 01.01.2014 | eingefügt | GS 2013/034 |
+| § 51 Abs. 3 | 02.05.2013 | 01.01.2014 | eingefügt | GS 2013/034 |
 | § 52 Abs. 4 | 27.08.2009 | 01.05.2010 | geändert | GS 30, 457 |
+| Titel 3.1.2.a | 02.05.2013 | 01.01.2014 | eingefügt | GS 2013/034 |
+| § 52a | 02.05.2013 | 01.01.2014 | eingefügt | GS 2013/034 |
+| § 52b | 02.05.2013 | 01.01.2014 | eingefügt | GS 2013/034 |
+| § 52c | 02.05.2013 | 01.01.2014 | eingefügt | GS 2013/034 |
+| § 52d | 02.05.2013 | 01.01.2014 | eingefügt | GS 2013/034 |
+| § 52e | 02.05.2013 | 01.01.2014 | eingefügt | GS 2013/034 |
+| § 52f | 02.05.2013 | 01.01.2014 | eingefügt | GS 2013/034 |
+| § 53 | 29.08.2013 | 01.01.2014 | Titel geändert | GS 2013/081 |
+| § 53 Abs. 1 | 29.08.2013 | 01.01.2014 | geändert | GS 2013/081 |
+| § 53 Abs. a) | 29.08.2013 | 01.01.2014 | eingefügt | GS 2013/081 |
+| § 53 Abs. b) | 29.08.2013 | 01.01.2014 | eingefügt | GS 2013/081 |
+| § 53 Abs. c) | 29.08.2013 | 01.01.2014 | eingefügt | GS 2013/081 |
+| § 53 Abs. 2 | 29.08.2013 | 01.01.2014 | geändert | GS 2013/081 |
+| § 56 Abs. 2 | 29.08.2013 | 01.01.2014 | geändert | GS 2013/081 |
 | § 56 Abs. 3 | 27.08.2009 | 01.05.2010 | geändert | GS 30, 457 |
+| § 56 Abs. 3 | 02.05.2013 | 01.01.2014 | geändert | GS 2013/034 |
+| § 56 Abs. 3 | 29.08.2013 | 01.01.2014 | geändert | GS 2013/081 |
+| § 56 Abs. 3a | 02.05.2013 | 01.01.2014 | eingefügt | GS 2013/034 |
 | § 60 Abs. 2 | 27.08.2009 | 01.05.2010 | geändert | GS 30, 457 |
 | § 61 Abs. 1 | 27.08.2009 | 01.05.2010 | geändert | GS 30, 457 |
+| § 61 Abs. 1 | 02.05.2013 | 01.01.2014 | geändert | GS 2013/034 |
+| § 61 Abs. 1 | 29.08.2013 | 01.01.2014 | geändert | GS 2013/081 |
+| § 64 Abs. 2 | 02.05.2013 | 01.01.2014 | geändert | GS 2013/034 |
+| § 65 Abs. 1 | 02.05.2013 | 01.01.2014 | geändert | GS 2013/034 |
 | § 67 Abs. 2 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 69 | 02.05.2013 | 01.01.2014 | Titel geändert | GS 2013/034 |
+| § 69 Abs. 1 | 02.05.2013 | 01.01.2014 | geändert | GS 2013/034 |
+| § 69 Abs. 2 | 02.05.2013 | 01.01.2014 | eingefügt | GS 2013/034 |
+| § 69 Abs. 3 | 02.05.2013 | 01.01.2014 | eingefügt | GS 2013/034 |
 
 [^1]: BGS 111.1
 [^2]: Der Passus «(...) und der Regierungsrat bei Regierungsratswahlen (...)» ist mit dem Inkrafttreten der Änderung von § 78 Abs. 2 und 3 der Kantonsverfassung (BGS 111.1, GS 2013/023) (Majorzwahl für den Regierungsrat) obsolet geworden ist. Es ist im Regierungsrat kein Nachrücken mehr möglich. Die Kantonsverfassung als übergeordneter Erlass geht dem Gesetz vor. Der genannte Teil des Gesetzes darf daher nicht mehr angewendet werden.
