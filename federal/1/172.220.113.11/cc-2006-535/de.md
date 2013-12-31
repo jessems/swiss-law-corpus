@@ -4,8 +4,8 @@ sr: "172.220.113.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/535"
 title: "Verordnung vom 12. Dezember 2005 über das wissenschaftliche Personal der Eidgenössischen Technischen Hochschule Zürich"
 lang: "de"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/535/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-535-20080801-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/535/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-535-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 über das wissenschaftliche Personal
 der Eidgenössischen Technischen Hochschule Zürich
-vom 12. Dezember 2005 (Stand am 1. August 2008)
+vom 12. Dezember 2005 (Stand am 1. Januar 2014)
 
 Die Schulleitung der Eidgenössischen Technischen Hochschule Zürich,
 gestützt auf Artikel 3 Absatz 1 der Personalverordnung ETH-Bereich
@@ -63,7 +63,7 @@ SR 172.220.113
 
 172.220.113.11
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 2. Abschnitt: Assistentinnen und Assistenten
 Art. 5
@@ -128,7 +128,19 @@ mit jährlicher Anpassung aufgrund der Leistungsbeurteilung.
 3 Die Ansätze gemäss Absatz 2 Buchstaben a und b werden von der Schulleitung
 
 festgelegt.
+
+2
+
+2
+
+[AS 2001 1665, 2003 209, 2004 2963, 2005 1099. AS 2008 6437]. Siehe heute: die V
+vom 1. Juli 2008 (SR 414.133.1).
+
+Wissenschaftliches Personal der ETH Zürich. V
+
 Art. 7
+
+172.220.113.11
 
 Dauer der Anstellung
 (Art. 20 PVO-ETH)
@@ -136,16 +148,6 @@ Dauer der Anstellung
 1 Assistentinnen und Assistenten gemäss Artikel 5 Absatz 2 werden für höchstens
 
 sechs Jahre befristet angestellt.
-2
-
-2
-
-SR 414.133.1
-
-Wissenschaftliches Personal der ETH Zürich
-
-172.220.113.11
-
 2 Oberassistentinnen und Oberassistenten werden für höchstens sechs Jahre befristet
 
 angestellt.
@@ -197,19 +199,16 @@ Verantwortungsbereich der oder des Vorgesetzten wahr. Sie übernehmen zudem
 administrative und infrastrukturelle Aufgaben und sie verfügen über eine anerkannte
 akademische Ausstrahlung im nationalen und internationalen Umfeld.
 5 Das wissenschaftliche Personal ist verantwortlich für die wenn immer rechtlich
-mögliche Abgabe ihrer wissenschaftlichen Publikationen gemäss der Open-AccessPolicy der ETH Zürich an den hochschuleigenen Dokumentenserver (Selbstarchivierung).3
-
-3
-
-Eingefügt durch Ziff. I der V der Schulleitung vom 1. Juli 2008, in Kraft seit 1. Aug.
-2008 (AS 2008 4297).
+mögliche Abgabe ihrer wissenschaftlichen Publikationen gemäss der Open-Access-
 
 3
 
 172.220.113.11
-Art. 10
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
+
+Policy der ETH Zürich an den hochschuleigenen Dokumentenserver (Selbstarchivierung).3
+Art. 10
 
 Selbständige wissenschaftliche Tätigkeit und Weiterbildung
 (Art. 15 Abs. 1 ETH-Gesetz vom 4. Okt. 19914)
@@ -257,6 +256,11 @@ Anstellungsvoraussetzungen
 venten ohne Berufserfahrung angestellt werden.
 2 Als wissenschaftliche Assistenz II können angestellt werden:
 
+3
+4
+
+4
+
 a.
 
 Hochschulabsolventinnen und -absolventen mit Doktorat;
@@ -265,6 +269,14 @@ b.
 
 Hochschulabsolventinnen und -absolventen mit in der Regel mindestens
 drei Jahren Berufserfahrung, welche ein entsprechendes Fachwissen vorweisen können.
+
+Eingefügt durch Ziff. I der V der Schulleitung vom 1. Juli 2008, in Kraft seit
+1. Aug. 2008 (AS 2008 4297).
+SR 414.110
+
+Wissenschaftliches Personal der ETH Zürich. V
+
+172.220.113.11
 
 3 Als
 
@@ -276,17 +288,7 @@ Berufserfahrung angestellt werden.
 
 schaftlichen Mitarbeiterinnen und Mitarbeitern gelten die Artikel 4 und 9 dieser
 Verordnung sinngemäss.
-4
-
-4
-
-SR 414.110
-
-Wissenschaftliches Personal der ETH Zürich
-
 Art. 13
-
-172.220.113.11
 
 Lohn
 
@@ -331,6 +333,12 @@ angestellten wissenschaftlichen Mitarbeiterinnen und Mitarbeiter an Veranstaltun
 
 ETH ist für die wissenschaftlichen Mitarbeiterinnen und Mitarbeiter unentgeltlich.
 
+5
+
+172.220.113.11
+
+Bundesrat und Bundesverwaltung
+
 4. Abschnitt:
 Unbefristet angestellte wissenschaftliche Mitarbeiterinnen
 und Mitarbeiter
@@ -355,12 +363,6 @@ die Senior Scientists I und II.
 3 Die Senior Scientists II sind Personen, die zusätzlich zur Qualifikation gemäss
 
 Absatz 1:
-5
-
-172.220.113.11
-
-Bundespersonal
-
 a.
 
 international anerkannt sind und gemäss internationalem Massstab für eine
@@ -402,27 +404,62 @@ Art. 20
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
-
 5
 
 6
 
 [AS 2002 564]
 
+Wissenschaftliches Personal der ETH Zürich. V
+
+172.220.113.11
+
+7
+
+172.220.113.11
+
+Bundespersonal
+
+Anhang A
+(Art. 3 Abs. 1)
+
+Funktionsbezeichnungen
+ETHZ-ETHL-Verordnung6
+
+Funktionsraster ETH-Bereich7
+
+Funktionsbezeichnung ETH Zürich
+
+Code
+
+Assistent/-in
+
 Wiss. Assistenz
 Wiss. und höhere wiss. Mitarbeitende
 
+Doktorand/-in
+Post-Doktorand/-in
+Oberassistent I
+Oberassistent II
+
+1011
+1022
+1023
+1024
+
+06
+08
+09
+10
+
 Wiss. Mitarbeiter/-in
 
-7
-
-6
-7
-
-Höhere wiss. Mitarbeitende
-Höhere wiss. Mitarbeitende
-
+Wiss. Assistenz
 Wiss. und höhere wiss. Mitarbeitende
+
+1011
+1022
+1023
 
 Wiss. Gruppenleitung
 
@@ -431,144 +468,114 @@ Wiss. Assistenz II
 Wiss. Mitarbeitende I
 Wiss. Mitarbeitende I
 
-Doktorand/-in
-Post-Doktorand/-in
-Oberassistent I
-Oberassistent II
+06
+08
+09
+09
 
-Funktionsbezeichnung ETH Zürich
+Wiss. und höhere wiss. Mitarbeitende
+
+Höhere wiss. Mitarbeitende
 
 1024
 
-1011
-1022
-1023
+Wiss. Gruppenleitung
 
-1011
-1022
-1023
-1024
-
-Code
-
-V des ETH-Rates vom 13. Nov. 2003 über die Eidgenössischen Technischen Hochschulen Zürich und Lausanne (SR 414.110.37).
-Anhang 1 zur PVO-ETH.
+Höhere wiss. Mitarbeitende
 
 Höhere wiss.
 Mitarbeiter/-innen
 
-Wiss. Assistenz
-Wiss. und höhere wiss. Mitarbeitende
+6
+7
 
-Assistent/-in
-
-Wiss. Gruppenleitung
-
-Funktionsraster ETH-Bereich7
-
-ETHZ-ETHL-Verordnung6
-
-Funktionsbezeichnungen
-
-Wissenschaftliches Personal der ETH Zürich
-
-1112
-
-1111
-
-10
-
-10
-
-06
-08
-09
-09
-
-06
-08
-09
-10
+8
 
 Code als VorgeFunktionsstufe
 setzter/Vorgesetzte
 
-Anhang A
-(Art. 3 Abs. 1)
+1111
+
+V des ETH-Rates vom 13. Nov. 2003 über die Eidgenössischen Technischen Hochschulen Zürich und Lausanne (SR 414.110.37).
+Anhang 1 zur PVO-ETH.
+
+10
+1112
+
+10
+
+Wissenschaftliches Personal der ETH Zürich
 
 172.220.113.11
 
-Leitende wiss. Mitarbeitende
-(Senior Scientist/MER)
-Wiss. Fachbereichsleitung
+ETHZ-ETHL-Verordnung
 
-Leitende wiss. Mitarbeitende
-(Senior Scientist/MER)
-Wiss. Fachbereichsleitung
+Funktionsraster ETH-Bereich
+
+Funktionsbezeichnung ETH Zürich
+
+Code
 
 Leitende wiss.
 Mitarbeiter/-innen
 
+Leitende wiss. Mitarbeitende
+(Senior Scientist/MER)
+Wiss. Fachbereichsleitung
+
+Senior Scientist I
+Senior Scientist II
+Senior Scientist I
+Senior Scientist II
+
+1033
+1034
+
+Leitende wiss. Mitarbeitende
+(Senior Scientist/MER)
+Wiss. Fachbereichsleitung
+
+Senior Scientist I
+Senior Scientist II
+Senior Scientist I
+Senior Scientist II
+
+1033
+1034
+
 Titularprofessor/-in
 
-8
-
-Funktionsraster ETH-Bereich
-
-ETHZ-ETHL-Verordnung
-
-Bundespersonal
-
-Senior Scientist I
-Senior Scientist II
-Senior Scientist I
-Senior Scientist II
-
-Senior Scientist I
-Senior Scientist II
-Senior Scientist I
-Senior Scientist II
-
-Funktionsbezeichnung ETH Zürich
-
-1033
-1034
-
-1033
-1034
-
-Code
-
-1122
-1123
-
-1122
-1123
-
-12
-13
-12
-13
-
-12
-13
-12
-13
+9
 
 Code als Vorgesetz- Funktionsstufe
 ter/Vorgesetzte
 
-172.220.113.11
+1122
+1123
+
+12
+13
+12
+13
+
+1122
+1123
+
+12
+13
+12
+13
 
 172.220.113.11
 
-Wissenschaftliches Personal der ETH Zürich
+Bundespersonal
 
-Anhang B
-(Art. 13 Bst. a und b)
+Anhang B8
+(Art. 6 Abs. 2 Bst. a und b, 13 Bst. a und b)
 
-Lohnansätze 2006
-Kategorie
+Lohnansätze 2014
+1. Doktorand/-in und Wiss. Assistenz I
+BG
 
 1. Jahr
 
@@ -576,31 +583,114 @@ Kategorie
 
 3. Jahr
 
-Doktorand/-in/Wiss. Assistenz I
+5%
+10 %
+15 %
+20 %
+25 %
+30 %
+35 %
+40 %
+45 %
+50 %
+55 %
+60 %
+65 %
+70 %
+75 %
+80 %
+85 %
+90 %
+95 %
+100 %
 
-62 000.–
+3 515
+7 030
+10 545
+14 060
+17 575
+21 090
+24 605
+28 120
+31 635
+35 150
+38 665
+47 040
+47 890
+49 210
+52 725
+56 240
+59 755
+63 270
+66 785
+70 300
 
-66 000.–
+3 765
+7 530
+11 295
+15 060
+18 825
+22 590
+26 355
+30 120
+33 885
+37 650
+41 415
+48 540
+50 360
+52 710
+56 475
+60 240
+64 005
+67 770
+71 535
+75 300
 
-70 000.–
+4 016
+8 032
+12 048
+16 064
+20 080
+24 096
+28 112
+32 128
+36 144
+40 160
+44 176
+50 040
+52 840
+56 224
+60 240
+64 256
+68 272
+72 288
+76 304
+80 320
 
-Post-Doktorand/-in/Wiss. Assistenz II
+BG = Beschäftigungsgrad
 
-78 000.–
+2. Postdoktorand/-in und Wiss. Assistenz II
+BG
 
-82 000.–
+1. Jahr
 
-86 000.–
+2. Jahr
 
-Andere
+3. Jahr
 
-variabel gemäss Leistungsbeurteilung/
-Personalgespräch
+100 %
 
-9
+85 750
 
-172.220.113.11
+90 050
+
+94 400
+
+BG = Beschäftigungsgrad, Teilzeit möglich
+
+8
 
 10
 
-Bundespersonal
+Fassung gemäss Ziff. I der V der Schulleitung ETHZ vom 10. Dez. 2013, in Kraft seit
+1. Jan. 2014 (AS 2014 161).

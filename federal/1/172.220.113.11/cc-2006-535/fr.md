@@ -4,8 +4,8 @@ sr: "172.220.113.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/535"
 title: "Ordonnance du 12 décembre 2005 sur le personnel scientifique de l'Ecole polytechnique fédérale de Zurich"
 lang: "fr"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/535/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-535-20080801-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/535/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-535-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ l’Ecole polytechnique fédérale de Zurich
 
 172.220.113.11
 
-du 12 décembre 2005 (Etat le 1er août 2008)
+du 12 décembre 2005 (Etat le 1er janvier 2014)
 
 La Direction de l’Ecole polytechnique fédérale de Zurich,
 vu l’art. 3, al. 1, de l’ordonnance du 15 mars 2001 sur le personnel du domaine
@@ -68,7 +68,7 @@ RS 172.220.113
 
 172.220.113.11
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
 
 Section 2
 
@@ -144,14 +144,14 @@ Durée de l’engagement
 
 maximum.
 2 Les premiers assistants sont engagés pour une période de six ans au maximum.
-
 2
 
 2
 
-RS 414.133.1
+[RO 1991 2567. RO 2001 1665 art. 36]. Voir actuellement l’O du 1er juil. 2008
+(RS 414.133.1).
 
-Personnel scientifique de l'Ecole polytechnique fédérale de Zurich
+Personnel scientifique de l’Ecole polytechnique fédérale de Zurich. O
 
 172.220.113.11
 
@@ -206,7 +206,7 @@ Zurich.3
 
 3
 
-Introduit par le ch. I de l’O de la direction de l’EPF de Zurich du 1er juillet 2008,
+Introduit par le ch. I de l’O de la direction de l’EPF de Zurich du 1er juil. 2008,
 en vigueur depuis le 1er août 2008 (RO 2008 4297).
 
 3
@@ -214,7 +214,7 @@ en vigueur depuis le 1er août 2008 (RO 2008 4297).
 172.220.113.11
 Art. 10
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
 
 Activité scientifique autonome et perfectionnement
 (art. 15, al. 1, de la loi du 4 oct. 1991 sur les EPF4)
@@ -285,7 +285,7 @@ déterminée.
 
 RS 414.110
 
-Personnel scientifique de l'Ecole polytechnique fédérale de Zurich
+Personnel scientifique de l’Ecole polytechnique fédérale de Zurich. O
 
 Art. 13
 
@@ -356,14 +356,14 @@ senior scientists I et II.
 
 172.220.113.11
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
 
 3 Les senior scientists I et II sont des personnes qui possèdent les qualifications
 
 énumérées à l’al. 1 et:
 a.
 
-qui sont reconnues au niveau international et, conformément aux critères internationaux, entrent en ligne de compte pour une chaire, ou
+qui sont reconnues au niveau international et, conformément aux critères internationaux, entrent en ligne de compte pour une chaire; ou
 
 b.
 
@@ -413,207 +413,292 @@ La présente ordonnance entre en vigueur le 1er janvier 2006.
 
 [RO 2002 564]
 
+172.220.113.11
+
+Personnel scientifique de l’Ecole polytechnique fédérale de Zurich. O
+
+Annexe A
+(art. 3, al. 1)
+
+Désignation des fonctions
+Ordonnance EPFZ-EPFL6
+
+Grille des fonctions EPF7
+
+Désignation de la fonction à l’EPF
+de Zurich
+
+Code
+
+Assistant
+
 Assistant scientifique
 Collaborateur scientifique et
 collaborateur scientifique supérieur
-Responsable d’un groupe scientifique
-
-Collaborateur scientifique et
-collaborateur scientifique supérieur
-Responsable d’un groupe scientifique
-
-Collaborateur scientifique
-
-Collaborateur scientifique
-supérieur
-
-7
-
-Collaborateur scientifique
-supérieur
-Collaborateur scientifique
-supérieur
-
-Assistant scientifique I
-Assistant scientifique II
-Collaborateur scientifique I
-Collaborateur scientifique I
 
 Candidat au doctorat
 Postdoctorant
 Premier assistant I
 Premier assistant II
 
-Désignation de la fonction à l’EPF
-de Zurich
-
-1024
-
-1011
-1022
-1023
-
 1011
 1022
 1023
 1024
 
-Code
+06
+08
+09
+10
 
-O du 13 nov. 2003 du Conseil des EPF sur les écoles polytechniques fédérales de Zurich et de Lausanne (RS 414.110.37).
-Annexe 1 de l’OPers-EPF.
+Collaborateur scientifique
 
 Assistant scientifique
 Collaborateur scientifique et
 collaborateur scientifique supérieur
+Responsable d’un groupe scientifique
 
-Assistant
+Assistant scientifique I
+Assistant scientifique II
+Collaborateur scientifique I
+Collaborateur scientifique I
+
+1011
+1022
+1023
+
+06
+08
+09
+09
+
+Collaborateur scientifique et
+collaborateur scientifique supérieur
+Responsable d’un groupe scientifique
+
+Collaborateur scientifique
+supérieur
+Collaborateur scientifique
+supérieur
+
+1024
+
+Collaborateur scientifique
+supérieur
 
 6
 7
 
-Grille des fonctions EPF7
-
-Ordonnance EPFZ-EPFL6
-
-Désignation des fonctions
-
-Personnel scientifique de l'Ecole polytechnique fédérale de Zurich
-
-1112
-
-1111
+7
 
 Code en tant
 que supérieur
 hiérarchique
 
-10
+1111
 
-10
-
-06
-08
-09
-09
-
-06
-08
-09
-10
+O du 13 nov. 2003 du Conseil des EPF sur les écoles polytechniques fédérales de Zurich et de Lausanne (RS 414.110.37).
+Annexe 1 de l’OPers-EPF.
 
 Echelon de
 fonction
 
-Annexe A
-(art. 3, al. 1)
+10
+1112
+
+10
 
 172.220.113.11
 
-8
-
-Professeur titulaire
-
-Collaborateur scientifique dirigeant
-
-Collaborateur scientifique
-dirigeant
-
-Responsable d’un domaine scientifique
-
-Collaborateur scientifique dirigeant
-
-Responsable d’un domaine scientifique
-
-Grille des fonctions EPF
+Conseil fédéral et administration fédérale
 
 Ordonnance EPFZ-EPFL
 
-Personnel fédéral
-
-Senior scientist I
-Senior scientist II
-Senior scientist I
-Senior scientist II
-
-Senior scientist I
-Senior scientist II
-Senior scientist I
-Senior scientist II
+Grille des fonctions EPF
 
 Désignation de la fonction à l’EPF
 de Zurich
 
-1033
-1034
-
-1033
-1034
-
 Code
 
-1122
-1123
+Collaborateur scientifique
+dirigeant
 
-1122
-1123
+Collaborateur scientifique dirigeant
+
+Senior scientist I
+Senior scientist II
+Senior scientist I
+Senior scientist II
+
+1033
+1034
+
+Senior scientist I
+Senior scientist II
+Senior scientist I
+Senior scientist II
+
+1033
+1034
+
+Responsable d’un domaine scientifique
+Professeur titulaire
+
+Collaborateur scientifique dirigeant
+Responsable d’un domaine scientifique
+
+8
 
 Code en tant
 que supérieur
 hiérarchique
 
-12
-13
-12
-13
-
-12
-13
-12
-13
-
 Echelon de
 fonction
 
-172.220.113.11
+1122
+1123
+
+12
+13
+12
+13
+
+1122
+1123
+
+12
+13
+12
+13
+
+Personnel scientifique de l’Ecole polytechnique fédérale de Zurich. O
 
 172.220.113.11
 
-Personnel scientifique de l'Ecole polytechnique fédérale de Zurich
+Annexe B8
+(art. 6, al. 2, let. a et b, 13, let. a et b)
 
-Annexe B
-(art. 13, let. a et b)
+Salaires 2014
+1. Candidat au doctorat et assistant scientifique I
+TO
 
-Salaires 2006
-Catégorie
+1ère année
 
-1re année
+2ème année
 
-2e année
+3ème année
 
-3e année
+5%
+10 %
+15 %
+20 %
+25 %
+30 %
+35 %
+40 %
+45 %
+50 %
+55 %
+60 %
+65 %
+70 %
+75 %
+80 %
+85 %
+90 %
+95 %
+100 %
 
-Candidat au doctorat/assistant
-scientifique I
+3 515
+7 030
+10 545
+14 060
+17 575
+21 090
+24 605
+28 120
+31 635
+35 150
+38 665
+47 040
+47 890
+49 210
+52 725
+56 240
+59 755
+63 270
+66 785
+70 300
 
-62 000.–
+3 765
+7 530
+11 295
+15 060
+18 825
+22 590
+26 355
+30 120
+33 885
+37 650
+41 415
+48 540
+50 360
+52 710
+56 475
+60 240
+64 005
+67 770
+71 535
+75 300
 
-66 000.–
+4 016
+8 032
+12 048
+16 064
+20 080
+24 096
+28 112
+32 128
+36 144
+40 160
+44 176
+50 040
+52 840
+56 224
+60 240
+64 256
+68 272
+72 288
+76 304
+80 320
 
-70 000.–
+TO = taux d’occupation
 
-Postdoctorant/assistant scientifique II
+2. Postdoctorant et assistant scientifique II
+TO
 
-78 000.–
+1ère année
 
-82 000.–
+2ème année
 
-86 000.–
+3ème année
 
-Autres
+100 %
 
-varie en fonction de l’appréciation des
-prestations/entretien d’évaluation
+85 750
+
+90 050
+
+94 400
+
+TO = taux d’occupation, occupation partielle possible
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du 10 déc. 2013 de la direction de l’EPFZ , en
+vigueur depuis le 1er janv. 2014 (RO 2014 161).
 
 9
 
@@ -621,4 +706,4 @@ prestations/entretien d’évaluation
 
 10
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
