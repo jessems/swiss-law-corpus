@@ -3,15 +3,18 @@ jurisdiction: "NW"
 number: "642.21_Anhang"
 title: "Konditionen für die Kunden des EWN (Konditionen EWN) (Anhang)"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/181380/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/181381/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32148"
 format: "pdf"
 ---
 
-642.21_Anhang 1
+642.21_Anhang
+
+1
+
 PREISKONDITIONEN – EINSPEISUNG
-Vergütungstarif – Tarif R 2013
+Vergütungstarif – Tarif R 2014
 
 Vergütungshöhe Wirkenergie
 exkl. MWST
@@ -28,7 +31,7 @@ Einfachtarif (ET) Rp./kWh
 
 16.0
 
-Tarif Erzeuger R3***
+Tarif Erzeuger R3**
 
 Einfachtarif (ET) Rp./kWh
 
@@ -48,27 +51,33 @@ exkl. MWST
 
 Einfachtarif (Rp./kWh)
 
-8.60
+8.20
 
-8.60
+8.20
 
 –
 
 Übergangsrabatt (%)*
 
-5%
+–
 
-12%
+6%
 
 –
 
-Übergangsrabatt (%)**
+PREISKONDITIONEN 2014 – ENERGIE
+Energie
 
-0%
+Abgabe in Niederspannung 0.4 kV
+Einfachtarif
 
-0%
+*
 
-–
+gültig für einen jährlichen Energiebezug (HT+NT < 1'000'000 kWh)
+
+**
+
+BFE, Bundesamt für Energie, quartalsweise Veröffentlichung der Marktpreise
 
 Energie
 
@@ -90,53 +99,51 @@ exkl. MWST
 
 Hochtarif (Rp./kWh)
 
-8.60
+8.20
 
-8.60
+8.20
 
-8.60
+8.20
 
-7.60
+7.20
 
 Niedertarif (Rp./kWh)
 
-5.80
+5.50
 
-5.80
+5.50
 
-5.80
+5.50
 
-7.60
+7.20
 
 Übergangsrabatt (%)*
 
-5%
+–
 
-12%
+6%
 
-5%
+–
 
-0%
+–
 
-Übergangsrabatt (%)**
+Doppeltarif
 
-0%
+*
 
-0%
+gültig für einen jährlichen Energiebezug (HT+NT) < 1'000'000 kWh
 
-0%
-
-0%
-
+Abgabe in Mittelspannung 30 kV
+Doppeltarif
 Hochtarif (Rp./kWh)
 
 –
 
 –
 
-8.60
+8.20
 
-7.60
+7.20
 
 Niedertarif (Rp./kWh)
 
@@ -144,60 +151,14 @@ Niedertarif (Rp./kWh)
 
 –
 
-5.80
+5.50
 
-7.60
+7.20
 
-Übergangsrabatt (%)*
-
-–
-
-–
-
-5%
-
-0%
-
-Übergangsrabatt (%)**
-
-–
-
-–
-
-0%
-
-0%
-
-PREISKONDITIONEN 2013 – ENERGIE
-Energie
-
-Abgabe in Niederspannung 0.4 kV
-Einfachtarif
-
-Doppeltarif
-
-Abgabe in Mittelspannung 30 kV
-Doppeltarif
-
-*
-
-gültig für einen jährlichen Energiebezug (HT+NT < 1'000'000 kWh
-
-**
-
-gültig für einen jährlichen Energiebezug (HT+NT) > 1'000'000 kWh
-
-***
-
-BFE, Bundesamt für Energie, quartalsweise Veröffentlichung der Marktpreise
-
-Übergangsrabatt gültig für jährlichen Energiebezug (HT+NT)
-= 100'000 kWh bis < 1'000'000 kWh
-Auf den Energiepreisansätzen der Grundversorgung gewährt das EWN ab dem 1. Januar 2013 einen Übergangsrabatt.
-Eine Rabattminderung bleibt vorbehalten, falls eine Reduktion der Energiepreise und/oder der Netznutzungspreise von
-einem zuständigen Organ verfügt würde.
-
-Kunden mit einem jährlichen Energiebezug (HT+NT) > 1'000'000 kWh erhalten keinen Rabatt.
+Übergangsrabatt gültig für jährlichen Energiebezug (HT+NT) = 100'000 kWh
+Auf den Energiepreisansätzen der Grundversorgung gewährt das EWN ab dem 1. Januar 2014 nur noch bei den
+Landwirtschaftskunden einen Übergangsrabatt. Eine Rabattminderung bleibt vorbehalten, falls eine Reduktion der
+Energiepreise und/oder der Netznutzungspreise von einem zuständigen Organ verfügt würde.
 Ersatzenergie*
 
 Tarif G
@@ -223,9 +184,9 @@ Niedertarif (Rp./kWh)
 *
 
 Falls die Energielieferung durch den Drittlieferanten nicht oder nicht umfassend abgewickelt wird, kommen die
-Preise für Ersatzenergielieferung für den Endkunden zur Anwendung.
 
-PREISKONDITIONEN 2013 – NETZNUTZUNG
+Preise für Ersatzenergielieferung für den Endkunden zur Anwendung.
+PREISKONDITIONEN 2014 – NETZNUTZUNG
 Netznutzung
 
 Tarif N
@@ -254,13 +215,46 @@ Arbeitspreis Hochtarif (Rp./kWh)
 
 7.00
 
-3.30
+3.50
 
 Arbeitspreis Niedertarif (Rp./kWh)
 
 4.40
 
 4.40
+
+2.40
+
+Leistungspreis (CHF/kW/Monat)
+
+–
+
+–
+
+4.50
+
+Grundpreis (CHF/Monat)
+(CHF 48.10 Lastgangmessung)
+
+10.50
+
+10.50
+
+*69.00
+
+Arbeitspreis Hochtarif (Rp./kWh)
+
+–
+
+–
+
+2.70
+
+Arbeitspreis Niedertarif (Rp./kWh)
+
+–
+
+–
 
 1.80
 
@@ -272,47 +266,26 @@ Leistungspreis (CHF/kW/Monat)
 
 4.50
 
-Grundpreis (davon CHF 48.10 für
-Lastgangmessung) (CHF/Monat)
-
-10.50
-
-10.50
-
-97.00
-
-Arbeitspreis Hochtarif (Rp./kWh)
+Grundpreis* (CHF/Monat)
+(CHF 48.10 Lastgangmessung)
 
 –
 
 –
 
-2.50
+*126.00
 
-Arbeitspreis Niedertarif (Rp./kWh)
+Tarif N
 
-–
+Tarif L
 
-–
+Tarif G/I
 
-1.70
+exkl. MWST
 
-Leistungspreis (CHF/kW/Monat)
+exkl. MWST
 
-–
-
-–
-
-4.50
-
-Grundpreis (davon CHF 48.10 für
-Lastgangmessung) (CHF/Monat)
-
-–
-
-–
-
-154.00
+exkl. MWST
 
 Arbeitspreis Hochtarif (Rp./kWh)
 
@@ -338,59 +311,69 @@ Leistungspreis (CHF/kW/Monat)
 
 4.60
 
-Grundpreis (davon CHF 48.10 für
-Lastgangmessung) (CHF/Monat)
+Grundpreis* (CHF/Monat)
+(CHF 48.10 Lastgangmessung)
 
 –
 
 –
 
-882.00
+*882.00
 
 Abgaben an Kanton Nidwalden (Rp./kWh)
 
-0.92
+1.00
 
-0.92
+1.00
 
-0.92
+1.00
 
-Systemdienstleistungen Swissgrid SDL
+Systemdienstleistungen Swissgrid SDL (Rp./kWh)
+
+0.64
+
+0.64
+
+0.64
+
+Förderabgaben erneuerbare Energien (Rp./kWh)
+
+0.50
+
+0.50
+
+0.50
+
+Bundesabgabe zum Schutz der Gewässer und Fische 0.10
 (Rp./kWh)
 
-0.31
+0.10
 
-0.31
-
-0.31
-
-Förderabgaben erneuerbare Energien
-(Rp./kWh)
-
-0.35
-
-0.35
-
-0.35
+0.10
 
 Abgabe in Niederspannung 0.4 kV
 Einfach-/Doppeltarif und Leistung
 
+*
+
+Telefonleitung vorausgesetzt
+
 Abgabe in Mittelspannung 30 kV
 Doppeltarif und Leistung
 
+*
+
+Telefonleitung vorausgesetzt
+
+Netznutzung
+
 Abgabe in Hochspannung
 
+*
+
+Telefonleitung vorausgesetzt
+
 Zuzügliche Abgaben
-
-Bundesabgabe zum Schutz der Gewässer
-und Fische (Rp./kWh)
-
-0.10
-
-0.10
-
-0.10
 
 Blindenergie (Rp./kVarh)
 
@@ -403,4 +386,4 @@ Blindenergie (Rp./kVarh)
 Endnoten
 1
 
-Fassung gemäss Verwaltungsratsbeschluss vom 23. August 2012, A 2012, 1909; in Kraft seit 1. Januar 2013
+Fassung gemäss Verwaltungsratsbeschluss vom 26. August 2013, A 2013, 2109; in Kraft seit 1. Januar 2014
