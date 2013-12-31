@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.1224"
 title: "REGLEMENT über die Anstellung und Weiterbildung der Lehrpersonen an den Volksschulen"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/90488/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/90491/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18218"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 REGLEMENT
 über die Anstellung und Weiterbildung der Lehrpersonen
 an den Volksschulen (AWR)
-(vom 12. Februar 2008 1 ; Stand am 1. August 2013)
+(vom 12. Februar 2008 1 ; Stand am 1. Januar 2014)
 
 Der Regierungsrat und der Erziehungsrat des Kantons Uri,
 gestützt auf Artikel 45 und 48 Absatz 1 der Verordnung vom 22. April 1998
@@ -588,7 +588,7 @@ Gestalten und Hauswirtschaft
 
 Diplom Technisches Gestalten und Hauswirtschaft
 
-3
+4
 
 Lehrperson (ohne Lehrdiplom für
 Oberstufe)
@@ -618,19 +618,11 @@ Lehrperson für Sport
 Heilpädagogisches
 Zentrum
 
-Stufen
-übergreifend
-
-2
-
-Lohnklasse
+Stufen übergreifend
 
 Sportdiplom ESSM
 
 4
-
-ETH oder Uni Abschluss
-
 5
 
 Lehrperson für Musik
@@ -657,11 +649,24 @@ Diplom Logopädie
 
 Schulleitung
 
-Lehrdiplom und Zusatzausbildung
-(CAS oder vergleichbar)
+Lehrdiplom und Zusatzausbildung (CAS oder vergleichbar)
 
 6
 
 Lehrdiplom und Diplom als Schulleiter/Schulleiterin (DAS)
 
 7
+
+Fassung gemäss RRB und ERB vom 29. Mai 2013 und 4. Juni 2013, in Kraft gesetzt auf den 1. Januar 2014
+(AB vom 14. Juni 2013).
+
+2
+
+2
+
+ETH oder Uni Abschluss
+
+___________
+2
+
+Lohnklasse
