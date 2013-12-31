@@ -3,197 +3,163 @@ jurisdiction: "GR"
 number: "170.420"
 title: "Verordnung für die nebenamtlichen Mitarbeitenden des Kantons Graubünden"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/49817/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/263475/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9410"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-170.420
+Verordnung für die nebenamtlichen Mitarbeitenden des Kantons Graubünden
 
-Verordnung für die nebenamtlichen Mitarbeitenden
-des Kantons Graubünden
-Gestützt auf Art. 69 des Personalgesetzes (PG) 1)
+Vom 27. Mai 2008 (Stand 1. Januar 2014)
+
+Gestützt auf Art. 69 des Personalgesetzes (PG)[^1]
+
 von der Regierung erlassen am 27. Mai 2008
-Art. 1
-Diese Verordnung regelt die öffentlich-rechtlichen Amtsverhältnisse der Geltungsbereich,
-Rechtsnatur
-nebenamtlichen Mitarbeitenden gemäss Artikel 3 Absatz 4 PG 2).
-Art. 2
-Der Anhang zu dieser Verordnung mit der Übersicht über die Kategorien Anhang
-der nebenamtlichen Mitarbeitenden bildet integrierenden Bestandteil. 3)
-Art. 3
-Die Instanz für Neu- und Wiederwahlen ist in der Regel im Gesetz oder Wahlinstanz
-im Anhang festgelegt. Wo dies fehlt, ist das Departement Wahlinstanz.
-Art. 4
-1
-Ständige Kommissionen werden auf eine Amtsperiode von vier Jahren Dauer der
-gewählt. In besonderen Fällen können auch andere Kategorien von neben- Amtsverhältnisse
-amtlichen Mitarbeitenden auf eine Amtsperiode gewählt werden.
-2
-Neuwahlen innerhalb der Amtsperiode gelten für deren Rest.
-3
-Übrige nebenamtliche Mitarbeitende, die auf längere Dauer eine erweiterte Verwaltungsaufgabe erfüllen, werden auf unbefristete Zeit gewählt.
-Ist die Aufgabe vorübergehender Natur, erfolgt eine befristete Wahl.
-Art. 5
-1
-Die Amtsperiode endet am 30. Juni. Es besteht kein Anspruch auf Beendigung des
-AmtsverhältnisWiederwahl.
-ses,
-2
-Eine Nichtwiederwahl ist der betroffenen Person in der Regel mindestens 1. Ablauf der
-Amtsperiode
-zwei Monate im Voraus mitzuteilen.
 
-1) BR 170.400
-2) BR 170.400
-3) Der Anhang ist im Internet publiziert unter: www.poa.gr.ch/publikationen.htm
+###### Art. 1 Geltungsbereich, Rechtsnatur
 
-1.07.2009
+<sup>1</sup> Diese Verordnung regelt die öffentlich-rechtlichen Amtsverhältnisse der nebenamtlichen Mitarbeitenden gemäss Artikel 3 Absatz 4 PG[^2].
 
-1
+###### Art. 2 Anhang
 
-170.420
+<sup>1</sup> Der Anhang zu dieser Verordnung mit der Übersicht über die Kategorien der nebenamtlichen Mitarbeitenden bildet integrierenden Bestandteil.[^3]
 
-2. Befristetes
-Amtsverhältnis
+###### Art. 3 Wahlinstanz
 
-3. Auflösung
+<sup>1</sup> Die Instanz für Neu- und Wiederwahlen ist in der Regel im Gesetz oder im Anhang festgelegt. Wo dies fehlt, ist das Departement Wahlinstanz.
 
-4. Erreichen der
-Altersgrenze
+###### Art. 4 Dauer der Amtsverhältnisse
 
-5. Aus wichtigen
-Gründen
+<sup>1</sup> Ständige Kommissionen werden auf eine Amtsperiode von vier Jahren gewählt. In besonderen Fällen können auch andere Kategorien von nebenamtlichen Mitarbeitenden auf eine Amtsperiode gewählt werden.
 
-6. Aufhebung der
-Aufgabe
+<sup>2</sup> Neuwahlen innerhalb der Amtsperiode gelten für deren Rest.
 
-7. Zuständige
-Instanz
+<sup>3</sup> Übrige nebenamtliche Mitarbeitende, die auf längere Dauer eine erweiterte Verwaltungsaufgabe erfüllen, werden auf unbefristete Zeit gewählt. Ist die Aufgabe vorübergehender Natur, erfolgt eine befristete Wahl.
 
-Anwendung des
-Personalrechts
+###### Art. 5 Beendigung des Amtsverhältnisses, 1. Ablauf der Amtsperiode
 
-Verordnung für die nebenamtlichen Mitarbeitenden des Kantons GR
+<sup>1</sup> Die Amtsperiode endet am 30. Juni. Es besteht kein Anspruch auf Wiederwahl.
 
-Art. 6
-Befristete Amtsverhältnisse enden mit dem Zeitpunkt der Befristung.
-Art. 7
-Das Amtsverhältnis kann beidseitig unter Einhaltung einer zweimonatigen
-Frist auf das Ende eines Monats aufgelöst werden.
-Art. 8
-1
-Die Altersgrenze wird Ende des Geburtsmonats, in welchem das 70. Altersjahr erfüllt wird, erreicht. Die Wahlinstanz kann in begründeten Fällen
-von dieser Regelung abweichen.
-2
-Kantonale Mitarbeitende können eine nebenamtliche Funktion in der Regel längstens bis zum Ausscheiden aus dem kantonalen Dienst ausüben,
-wenn sie die nebenamtliche Funktion auf Grund ihrer Tätigkeit beim Kanton innehaben.
-Art. 9
-Aus wichtigen Gründen kann das Amtsverhältnis der nebenamtlichen
-Mitarbeitenden beidseitig ohne Einhaltung der Frist jederzeit aufgelöst
-werden.
-2
-Wichtig ist ein Grund, wenn namentlich die Fortsetzung des Amtsverhältnisses unzumutbar ist.
-1
+<sup>2</sup> Eine Nichtwiederwahl ist der betroffenen Person in der Regel mindestens zwei Monate im Voraus mitzuteilen.
 
-Art. 10
-Die Aufhebung der Aufgabe ist der betroffenen Person in der Regel mindestens zwei Monate im Voraus mitzuteilen.
-Art. 11
-1
-Für die Auflösung von Amtsverhältnissen ist die Wahlinstanz zuständig.
-2
-Entscheide über die Auflösung von Amtsverhältnissen können mit Verwaltungsbeschwerde angefochten werden. Entscheidet die Regierung
-erstinstanzlich, ist der Entscheid endgültig.
-Art. 12
-Für die Geheimhaltungspflicht, die Aktenedition, das Zeugnis vor Gericht,
-die Information der Medien, den Rechtsbeistand, den Ausstand und den
-Datenschutz gelten sinngemäss die Bestimmungen des Personalgesetzes 1)
-und der Personalverordnung 2) sowie des kantonalen Datenschutzgesetzes 3).
-1) BR 170.400
-2) BR 170.410
-3) BR 171.100
+###### Art. 6 2. Befristetes Amtsverhältnis
 
-2
+<sup>1</sup> Befristete Amtsverhältnisse enden mit dem Zeitpunkt der Befristung.
 
-1.07.2009
+###### Art. 7 3. Auflösung
 
-Verordnung für die nebenamtlichen Mitarbeitenden des Kantons GR
+<sup>1</sup> Das Amtsverhältnis kann beidseitig unter Einhaltung einer zweimonatigen Frist auf das Ende eines Monats aufgelöst werden.
 
-170.420
+###### Art. 8 \* 4. Amtszeitbeschränkung
 
-Art. 13
-Die Ansätze der Arbeitsentschädigungen pro Tag richten sich nach dem Arbeitsentschädigung,
-Personalgesetz 1).
-1. Ansätze
-2
-Die Wahlinstanz ist nach Anhören des Personal- und Organisationsamtes
-(POA) für die Einreihung neuer Funktionen in die Klassen zuständig.
-1
+<sup>1</sup> Die Amtszeit der auf Amtsperiode gewählten nebenamtlichen Mitarbeitenden ist auf insgesamt zwölf Jahre beschränkt.
 
-Art. 14
-1
-Dauert die Inanspruchnahme einschliesslich Reisezeit weniger als vier 2. Berechnung
-Stunden, wird nur die Hälfte der Arbeitsentschädigung pro Tag ausgerichtet.
-2
-Finden verschiedene Sitzungen oder Augenscheine am gleichen Tage
-statt, wird nur eine ganze beziehungsweise eine halbe Arbeitsentschädigung pro Tag ausgerichtet.
-3
-Aktenstudium und Ausarbeitung von Anträgen, Entscheiden und Berichten werden nach Zeitaufwand vergütet. Als Stundenansatz gilt der achte
-Teil der Arbeitsentschädigung pro Tag.
-Art. 15
-1
-Die Wahlinstanz kann anstelle der oder zusätzlich zur Arbeitsentschädi- 3. Ausnahmen
-gung pro Tag eine Jahrespauschale festsetzen oder Gebühren oder Gebührenanteile als Entschädigung überlassen.
-2
-Allfällige Jahrespauschalen richten sich nach dem Aufwand.
-Art. 16
-Die Unterkunfts-, Verpflegungs- und Fahrspesen richten sich nach den Be- Spesenentschädigung
-stimmungen der Personalverordnung 2).
-Art. 17
-Kantonale Mitarbeitende haben nur Anspruch auf eine Arbeitsentschädi- Entschädigung an
-gung, wenn die Tätigkeiten, wie Teilnahme an Sitzungen, Aktenstudium kantonale
-Mitarbeitende
-und Ausarbeitung von Anträgen, Berichten, Entscheiden und dergleichen,
-3)
-ausserhalb der Betriebszeit gemäss Arbeitszeitverordnung stattfinden
-und die Mitwirkung nicht zum eigentlichen Aufgabenbereich gehört.
-Art. 18
-Die jährlichen Pauschalentschädigungen werden im vierten Quartal Auszahlung
-durch das POA ausbezahlt.
-2
-Die Departemente und Dienststellen sind für die Auszahlung der übrigen
-Entschädigungen verantwortlich.
-1
+<sup>2</sup> Die Wahlinstanz kann in begründeten Fällen die Amtszeit auf höchstens 16 Jahre verlängern oder die Amtszeitbeschränkung gänzlich aufheben.
 
-1) BR 170.400
-2) BR 170.410
-3) BR 170.415
+<sup>3</sup> Die Aufhebung der Amtszeitbeschränkung kommt insbesondere in Betracht für:
 
-1.07.2009
+- a) kantonale Mitarbeitende, welche die nebenamtliche Funktion aufgrund ihrer Tätigkeit beim Kanton innehaben;
+- b) Interessenvertreterinnen und Interessenvertreter;
+- c) Expertinnen und Experten.
 
-3
+###### Art. 9 5. Aus wichtigen Gründen
 
-170.420
+<sup>1</sup> Aus wichtigen Gründen kann das Amtsverhältnis der nebenamtlichen Mitarbeitenden beidseitig ohne Einhaltung der Frist jederzeit aufgelöst werden.
 
-Vorbereitung von
-Entscheiden
+<sup>2</sup> Wichtig ist ein Grund, wenn namentlich die Fortsetzung des Amtsverhältnisses unzumutbar ist.
 
-Inkrafttreten,
-Aufhebung
-bisherigen Rechts
+###### Art. 10 6. Aufhebung der Aufgabe
 
-Verordnung für die nebenamtlichen Mitarbeitenden des Kantons GR
+<sup>1</sup> Die Aufhebung der Aufgabe ist der betroffenen Person in der Regel mindestens zwei Monate im Voraus mitzuteilen.
 
-Art. 19
-Entscheide über Wahlen und Auflösungen von Amtsverhältnissen werden
-durch das POA vorbereitet.
-Art. 20
-Diese Verordnung tritt am 1. Juli 2008 in Kraft und ersetzt die Verordnung
-für die nebenamtlichen Mitarbeiter des Kantons Graubünden vom 23. Dezember 1991 1).
+###### Art. 11 7. Zuständige Instanz
 
-1) AGS 1991, 2616
+<sup>1</sup> Für die Auflösung von Amtsverhältnissen ist die Wahlinstanz zuständig.
 
-4
+<sup>2</sup> Entscheide über die Auflösung von Amtsverhältnissen können mit Verwaltungsbeschwerde angefochten werden. Entscheidet die Regierung erstinstanzlich, ist der Entscheid endgültig.
 
-1.07.2009
+###### Art. 12 Anwendung des Personalrechts
+
+<sup>1</sup> Für die Geheimhaltungspflicht, die Aktenedition, das Zeugnis vor Gericht, die Information der Medien, den Rechtsbeistand, den Ausstand und den Datenschutz gelten sinngemäss die Bestimmungen des Personalgesetzes[^4] und der Personalverordnung[^5] sowie des kantonalen Datenschutzgesetzes[^6].
+
+###### Art. 13 Arbeitsentschädigung, 1. Ansätze
+
+<sup>1</sup> Die Ansätze der Arbeitsentschädigungen pro Tag richten sich nach dem Personalgesetz[^7].
+
+<sup>2</sup> Die Wahlinstanz ist nach Anhören des Personalamtes (PA) für die Einreihung neuer Funktionen in die Klassen zuständig.
+
+###### Art. 14 2. Berechnung
+
+<sup>1</sup> Dauert die Inanspruchnahme einschliesslich Reisezeit weniger als vier Stunden, wird nur die Hälfte der Arbeitsentschädigung pro Tag ausgerichtet.
+
+<sup>2</sup> Finden verschiedene Sitzungen oder Augenscheine am gleichen Tage statt, wird nur eine ganze beziehungsweise eine halbe Arbeitsentschädigung pro Tag ausgerichtet.
+
+<sup>3</sup> Aktenstudium und Ausarbeitung von Anträgen, Entscheiden und Berichten werden nach Zeitaufwand vergütet. Als Stundenansatz gilt der achte Teil der Arbeitsentschädigung pro Tag.
+
+###### Art. 15 3. Ausnahmen
+
+<sup>1</sup> Die Wahlinstanz kann anstelle der oder zusätzlich zur Arbeitsentschädigung pro Tag eine Jahrespauschale festsetzen oder Gebühren oder Gebührenanteile als Entschädigung überlassen.
+
+<sup>2</sup> Allfällige Jahrespauschalen richten sich nach dem Aufwand.
+
+###### Art. 16 Spesenentschädigung
+
+<sup>1</sup> Die Unterkunfts-, Verpflegungs- und Fahrspesen richten sich nach den Bestimmungen der Personalverordnung[^8].
+
+###### Art. 17 \* Kantonale Mitarbeitende
+
+<sup>1</sup> Nebenamtliche Mitarbeitende, die in einem Arbeitsverhältnis zur kantonalen Verwaltung stehen, haben keinen Anspruch auf Vergütungen wie Pauschalen, Tag- oder Sitzungsgelder.
+
+<sup>2</sup> Die für die Ausübung der nebenamtlichen Tätigkeit aufgewendete Zeit gilt als Arbeitszeit.
+
+###### Art. 18 Auszahlung
+
+<sup>1</sup> Die jährlichen Pauschalentschädigungen werden im vierten Quartal durch das PA ausbezahlt.
+
+<sup>2</sup> Die Departemente und Dienststellen sind für die Auszahlung der übrigen Entschädigungen verantwortlich.
+
+###### Art. 19 Vorbereitung von Entscheiden
+
+<sup>1</sup> Entscheide über Wahlen und Auflösungen von Amtsverhältnissen werden durch das PA vorbereitet.
+
+###### Art. 19a \* Änderungen bisherigen Rechts[^9]
+
+###### Art. 19b \* Übergangsbestimmung
+
+<sup>1</sup> Frühere, volle Amtsjahre werden an die Amtszeitbeschränkung gemäss Artikel 8 angerechnet.
+
+###### Art. 20 Inkrafttreten, Aufhebung bisherigen Rechts
+
+<sup>1</sup> Diese Verordnung tritt am 1. Juli 2008 in Kraft und ersetzt die Verordnung für die nebenamtlichen Mitarbeiter des Kantons Graubünden vom 23. Dezember 1991[^10].
+
+Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 27.05.2008 | 01.07.2008 | Erlass | Erstfassung | - |
+| 10.12.2013 | 01.01.2014 | Art. 8 | totalrevidiert | - |
+| 10.12.2013 | 01.01.2014 | Art. 17 | totalrevidiert | - |
+| 10.12.2013 | 01.01.2014 | Art. 19a | eingefügt | - |
+| 10.12.2013 | 01.01.2014 | Art. 19b | eingefügt | - |
+
+Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 27.05.2008 | 01.07.2008 | Erstfassung | - |
+| Art. 8 | 10.12.2013 | 01.01.2014 | totalrevidiert | - |
+| Art. 17 | 10.12.2013 | 01.01.2014 | totalrevidiert | - |
+| Art. 19a | 10.12.2013 | 01.01.2014 | eingefügt | - |
+| Art. 19b | 10.12.2013 | 01.01.2014 | eingefügt | - |
+
+[^1]: BR 170.400
+[^2]: BR 170.400
+[^3]: Der Anhang ist im Internet publiziert unter: www.pa.gr.ch
+[^4]: BR 170.400
+[^5]: BR 170.410
+[^6]: BR 171.100
+[^7]: BR 170.400
+[^8]: BR 170.410
+[^9]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^10]: AGS 1991, 2616
