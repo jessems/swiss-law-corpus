@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "211.211"
 title: "Ausführungsbestimmungen zum Kindes- und Adoptionsrecht"
 lang: "de"
-version: "2013-02-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/211.211/versions/558/show_as_json"
+version: "2014-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/211.211/versions/809/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13206"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>zum Kindes- und Adoptionsrecht
 
-vom 06.12.1977 (Stand 01.02.2013)
+vom 06.12.1977 (Stand 01.01.2014)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -76,6 +76,12 @@ beschliesst:
 
 ###### Art. 6a \* …
 
+###### Art. 6b \* Zuständigkeit des Sozialamts
+
+<sup>1</sup> Das Sozialamt ist zuständig für:
+
+- a. Die Entgegennahmen von Meldungen und die Beaufsichtigung der Dienstleistungsangebote in der Familienpflege (Art. 20a bis Art. 20f der Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption vom 19. Oktober 1977; PAVO; SR 211.222.338).
+
 ###### Art. 7 \* Adoptionsverfahren
 
 <sup>1</sup> Unter Vorbehalt abweichender Bestimmungen des Bundesrechts sind die Bestimmungen des Verwaltungsverfahrensrechts anwendbar.
@@ -113,6 +119,7 @@ geändert durch
 - die Ausführungsbestimmungen über die Anpassung des Verordnungsrechts des Regierungsrats an die Justizreform im Bereich der Zivil- und Strafrechtspflege (Ausführungsbestimmungen zur Justizreform) vom 6. Dezember 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 86),
 - die AB zur V betreffend die Einführung des Kindes- und Erwachsenenschutzrechts vom 26. Juni 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 48)
 - das Kinder- und Jugendförderungsgesetz vom 6. Dezember 2012, in Kraft seit 1. Februar 2013 (OGS 2012, 69 und OGS 2013, 2)
+- Nachtrag vom 19. November 2013, in Kraft seit 1. Januar 2014 (OGS 2013, 48)
 
 OGS 1978, 26
 
@@ -137,6 +144,7 @@ OGS 1978, 26
 | 26.06.2012 | 01.01.2013 | Art. 12 Abs. 1 | geändert | OGS 2012, 48 |
 | 06.12.2012 | 01.02.2013 | Art. 4 Abs. 3 | eingefügt | OGS 2012, 69 |
 | 06.12.2012 | 01.02.2013 | Art. 5a | eingefügt | OGS 2012, 69 |
+| 19.11.2013 | 01.01.2014 | Art. 6b | eingefügt | OGS 2013, 48 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -153,6 +161,7 @@ OGS 1978, 26
 | Art. 6 | 26.06.2012 | 01.01.2013 | totalrevidiert | OGS 2012, 48 |
 | Art. 6a | 20.04.2004 | 01.01.2003 | eingefügt | OGS 2004, 31 |
 | Art. 6a | 26.06.2012 | 01.01.2013 | aufgehoben | OGS 2012, 48 |
+| Art. 6b | 19.11.2013 | 01.01.2014 | eingefügt | OGS 2013, 48 |
 | Art. 7 | 20.04.2004 | 01.01.2003 | totalrevidiert | OGS 2004, 31 |
 | Art. 7 | 26.06.2012 | 01.01.2013 | totalrevidiert | OGS 2012, 48 |
 | Art. 8 | 26.06.2012 | 01.01.2013 | aufgehoben | OGS 2012, 48 |
