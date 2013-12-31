@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080"
 title: "Ordonnance du 10 novembre 1993 sur l'assurance militaire (OAM)"
 short: "OAM"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20130101-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’assurance militaire
 833.11
 
 (OAM)
-du 10 novembre 1993 (Etat le 1er janvier 2013)
+du 10 novembre 1993 (Etat le 1er janvier 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -195,16 +195,17 @@ les cours du train et les cours vétérinaires;
 
 i.
 
-les cours pour maréchaux-ferrants.
+les cours pour maréchaux-ferrants;
 
-Art. 414
+j.14 les cours pour sanitaires.
+Art. 415
 
 Exercices de tir hors du service
 
 1 Est réputé participant à des exercices de tir hors du service, au sens de l’art. 1a,
 
 al. 1, let. g, ch. 2, de la loi, quiconque est autorisé, en qualité de tireur astreint ou de
-tireur volontaire selon l’ordonnance du 5 décembre 2003 sur le tir hors du service15,
+tireur volontaire selon l’ordonnance du 5 décembre 2003 sur le tir hors du service16,
 à participer:
 a.
 
@@ -245,21 +246,18 @@ Activité militaire volontaire ou de sport militaire hors du service
 1 Est réputé participant à une activité militaire volontaire ou de sport militaire hors
 
 du service, au sens de l’art. 1a, al. 1, let. g, ch. 3, de la loi, notamment, quiconque est
-autorisé à participer, en vertu des prescriptions, ou prend part, en qualité de moniteur, d’aide ou de personne auxiliaire:16
+autorisé à participer, en vertu des prescriptions, ou prend part, en qualité de moniteur, d’aide ou de personne auxiliaire:17
+a.
 
 14
 15
 16
-
-a.
+17
 
 aux cours, concours et exercices organisés par la troupe hors du service;
 
-b.
-
-aux cours, exercices, examens et concours organisés à l’échelon national,
-régional, cantonal et local par les associations, sociétés et organisations militaires;
-
+Introduite par le ch. I de l’O du 30 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3861).
 Nouvelle teneur selon l’art. 57 de l’O du 5 déc. 2003 sur le tir, en vigueur depuis le
 1er janv. 2004 (RO 2003 5119).
 RS 512.31
@@ -271,6 +269,11 @@ Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1
 833.11
 
 Assurance militaire
+
+b.
+
+aux cours, exercices, examens et concours organisés à l’échelon national,
+régional, cantonal et local par les associations, sociétés et organisations militaires;
 
 c.
 
@@ -284,40 +287,40 @@ d.
 2 Lors de manifestations militaires internationales ou de sport militaire, sont seuls
 
 réputés participants les membres de la délégation suisse au sens de l’art. 1a, al. 1,
-let. g, ch. 3, de la loi.17
+let. g, ch. 3, de la loi.18
 Art. 6
 
 Civils engagés au service de l’armée et de la protection civile
 
 1 Est réputé civil, au sens de l’art. 1a, al. 1, let. g, ch. 4, de la loi, notamment, qui-
 
-conque participe à des exercices de l’armée et à des services d’instruction de la protection civile:18
+conque participe à des exercices de l’armée et à des services d’instruction de la protection civile:19
 a.
 
 comme volontaire engagé au service de l’armée ou de la protection civile
 (cadet, éclaireur);
 
-b.19 comme figurant dans des exercices du service sanitaire, du service de protection AC, des troupes de sauvetage, du service d’assistance ainsi que dans des
+b.20 comme figurant dans des exercices du service sanitaire, du service de protection AC, des troupes de sauvetage, du service d’assistance ainsi que dans des
 exercices de la protection civile.
 2 Est également réputé civil, au sens de l’art. 1a, al. 1, let. g, ch. 4, de la loi, quicon-
 
 que a été engagé par les autorités cantonales et communales pour l’exécution de la
-mobilisation et des exercices correspondants.20
-Art. 721
+mobilisation et des exercices correspondants.21
+Art. 722
 
 Actions de maintien de la paix et bons offices
 
 Est réputé participant à des actions de maintien de la paix et de bons offices de la
 Confédération, au sens de l’art. 1a, al. 1, let. l, de la loi, quiconque participe entre
 autres à des missions, conformément à la loi fédérale du 19 décembre 2003 sur des
-mesures de promotion civile de la paix et de renforcement des droits de l’homme22.
+mesures de promotion civile de la paix et de renforcement des droits de l’homme23.
 
-17
 18
 19
 20
 21
 22
+23
 
 4
 
@@ -337,19 +340,19 @@ RS 193.9
 
 O
 
-Art. 7a23
+Art. 7a24
 
 Service civil
 
 1 Est réputée astreinte au service civil la personne qui accomplit du service civil au
 
-sens de la loi fédérale du 6 octobre 199524 sur le service civil et de l’ordonnance du
-11 septembre 199625 sur le service civil.
+sens de la loi fédérale du 6 octobre 199525 sur le service civil et de l’ordonnance du
+11 septembre 199626 sur le service civil.
 2 L’assurance
 
 militaire déploie également ses effets durant un congé et durant
-l’interruption d’une période d’affectation.26
-Art. 827
+l’interruption d’une période d’affectation.27
+Art. 828
 
 Primes des assurés à titre professionnel
 
@@ -359,7 +362,7 @@ montant maximum du gain annuel assuré selon l’art. 15, auquel s’ajoute le m
 de la prime que les autres employés de la Confédération versent pour leur assuranceaccidents non professionnels.
 2 Le montant annuel de la partie des primes afférente au risque de maladie des assu-
 
-rés à titre professionnel est réduit de:28
+rés à titre professionnel est réduit de:29
 a.
 
 48 % si leur salaire est égal ou inférieur au montant maximal de la classe de
@@ -377,24 +380,24 @@ ou inférieur au montant maximal de la classe 16 dans l’échelon d’évaluati
 
 3 Le salaire déterminant pour la réduction est celui défini à l’art. 36 de l’ordonnance
 
-du 3 juillet 2001 sur le personnel de la Confédération (OPers)29, y compris la prime
+du 3 juillet 2001 sur le personnel de la Confédération (OPers)30, y compris la prime
 de fonction, l’allocation spéciale et celle liée au marché de l’emploi selon les art. 46,
 48 et 50 OPers.
-4 La prime est due mensuellement et est directement déduite du salaire.30
-
-23
+4 La prime est due mensuellement et est directement déduite du salaire.31
 
 24
+
 25
 26
 27
 28
 29
 30
+31
 
-Introduit par l’appendice 3 ch. 8 de l’O du 11 sept. 1996 sur le service civil
-(RO 1996 2685). Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis
-le 1er janv. 1998 (RO 1997 2751).
+Introduit par l’app. 3 ch. 8 de l’O du 11 sept. 1996 sur le service civil (RO 1996 2685).
+Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1er janv. 1998
+(RO 1997 2751).
 RS 824.0
 RS 824.01
 Introduit par le ch.I de l’O du 27 nov. 2000, en vigueur depuis le 1er janv. 2001
@@ -416,13 +419,13 @@ Assurance militaire
 5 La partie des primes afférente au risque de maladie des assurés à titre professionnel
 
 engagés à temps partiel est égale à celle qu’ils devraient verser s’ils avaient été
-engagés à plein temps.31
+engagés à plein temps.32
 6 L’obligation de verser la partie des primes afférente au risque de maladie est sus-
 
 pendue lorsque l’assuré à titre professionnel accomplit un service ou exerce une
 activité de plus de 60 jours consécutifs, pour lesquels il aurait été couvert par
-l’assurance militaire sans devoir payer de primes.32
-Art. 8a33
+l’assurance militaire sans devoir payer de primes.33
+Art. 8a34
 
 Assurance de base facultative pour retraités
 
@@ -447,13 +450,13 @@ Suspension de l’assurance
 
 La suspension de l’assurance selon l’art. 3, al. 2, de la loi est limitée aux accidents
 professionnels assurés à titre obligatoire en vertu de la loi fédérale du 20 mars 1981
-sur l’assurance-accidents34. L’assurance militaire couvre les trajets de l’aller et du
+sur l’assurance-accidents35. L’assurance militaire couvre les trajets de l’aller et du
 retour effectués lorsque l’assuré se rend à son travail.
 
-31
 32
 33
 34
+35
 
 6
 
@@ -477,7 +480,7 @@ Art. 10
 
 Coordination avec les prestations de la troupe, du Service sanitaire
 de la Base logistique de l’armée (BLA), de la protection civile,
-du service civil et du régime des allocations pour perte de gain35
+du service civil et du régime des allocations pour perte de gain36
 
 1 Pendant le service militaire, le droit au traitement est assuré par le service médical
 
@@ -487,7 +490,7 @@ de la troupe à la décharge de l’assurance militaire.
 sonnel médical civil ou dans des établissements civils, auxquels le service médical
 de la troupe, le médecin responsable de la protection civile ou l’organe compétent en
 matière de service civil a recouru ou auxquels l’assuré a directement recouru en cas
-d’urgence.36
+d’urgence.37
 3 L’assurance militaire rembourse les frais résultant des examens réalisés à des fins
 
 de dépistage ainsi que des mesures préventives pendant le service, ou des examens
@@ -495,7 +498,7 @@ médicaux effectués à la demande d’organes des commissions de visites sanita
 4 Aussi longtemps qu’un militaire, une personne servant dans la protection civile ou
 
 une personne accomplissant du service civil a droit à une solde, à un argent de poche
-ou à une allocation, en vertu de la loi du 25 septembre 1952 sur le régime des allocations pour perte de gain en faveur des personnes servant dans l’armée, dans le service civil ou dans la protection civile37, son droit à l’indemnité journalière de l’assurance militaire est supprimé.38 L’allocation dont l’assuré se trouve privé selon la loi
+ou à une allocation, en vertu de la loi du 25 septembre 1952 sur le régime des allocations pour perte de gain en faveur des personnes servant dans l’armée, dans le service civil ou dans la protection civile38, son droit à l’indemnité journalière de l’assurance militaire est supprimé.39 L’allocation dont l’assuré se trouve privé selon la loi
 fédérale sur le régime des allocations pour perte de gain, en raison d’un licenciement
 anticipé du service, ne lui est pas remboursée.
 Art. 11
@@ -512,19 +515,19 @@ d’installations médicales appropriées, servent au traitement hospitalier ou 
 médicale et disposant d’un personnel, en suffisance, dûment formé, ainsi que d’installations appropriées, servent au traitement complémentaire en milieu hospitalier ou
 semi-hospitalier et à la réadaptation médicale.
 
-35
 36
 37
 38
+39
 
 Nouvelle teneur selon le ch. I de l’O du 27 avril 2005, en vigueur depuis le 1er juil. 2005
 (RO 2005 2885).
-Nouvelle teneur selon l’appendice 3 ch. 8 de l’O du 11 sept. 1996 sur le service civil, en
-vigueur depuis le 1er oct. 1996 (RO 1996 2685).
-RS 834.1. Actuellement « loi fédérale sur les allocations pour perte de gain en cas de
-service et de maternité ».
-Nouvelle teneur selon l’appendice 3 ch. 8 de l’O du 11 sept. 1996 sur le service civil, en
-vigueur depuis le 1er oct. 1996 (RO 1996 2685).
+Nouvelle teneur selon l’app. 3 ch. 8 de l’O du 11 sept. 1996 sur le service civil, en vigueur
+depuis le 1er oct. 1996 (RO 1996 2685).
+RS 834.1. Actuellement: loi fédérale sur les allocations pour perte de gain en cas de
+service et de maternité.
+Nouvelle teneur selon l’app. 3 ch. 8 de l’O du 11 sept. 1996 sur le service civil, en vigueur
+depuis le 1er oct. 1996 (RO 1996 2685).
 
 7
 
@@ -538,14 +541,14 @@ privés reconnus d’utilité publique non compris aux al. 1 et 2 et qui offrent
 4 Sont réputées centres de dépistage les institutions de l’assurance-invalidité et de
 
 l’assurance-accidents obligatoire servant à l’examen des mesures médicales et professionnelles requises en vue de l’amélioration ou du maintien de la capacité de gain.
-Art. 1239
+Art. 1240
 
 Chiropraticiens, sages-femmes, personnel paramédical
 et laboratoires
 
 Les chiropraticiens, les sages-femmes, les personnes prodiguant des soins sur prescription médicale (personnel paramédical) et les laboratoires autorisés à pratiquer à
 titre indépendant, au sens des art. 44, 45, 47 à 50a, 53 et 54 de l’ordonnance du
-27 juin 1995 sur l’assurance-maladie40, peuvent aussi pratiquer à la charge de l’assurance militaire. Le Département fédéral de l’intérieur (département) peut désigner
+27 juin 1995 sur l’assurance-maladie41, peuvent aussi pratiquer à la charge de l’assurance militaire. Le Département fédéral de l’intérieur (département) peut désigner
 d’autres professions paramédicales qui, dans les limites d’une autorisation cantonale,
 peuvent être exercées à la charge de l’assurance militaire.
 Art. 13
@@ -555,10 +558,10 @@ Conventions
 1 Les conventions réglant la collaboration et les tarifs conformément à l’art. 26 de la
 
 loi, qui ont été conclues entre l’assurance militaire et les médecins, dentistes, chiropraticiens et membres du personnel paramédical, doivent avoir une portée nationale.
-2 …41
+2 …42
 3 Le délai de dénonciation des conventions sur la collaboration et les tarifs est d’au
 
-moins six mois.42
+moins six mois.43
 Art. 14
 
 Coordination des tarifs
@@ -570,16 +573,16 @@ Le département peut édicter des directives.
 2 L’assurance militaire rembourse les médicaments, les spécialités pharmaceutiques
 
 et les analyses de laboratoire, d’après les listes qui ont été établies conformément à
-l’art. 52, al. 1, de la loi fédérale du 18 mars 1994 sur l’assurance-maladie43.44
+l’art. 52, al. 1, de la loi fédérale du 18 mars 1994 sur l’assurance-maladie44.45
 3 Le département peut établir un tarif pour le remboursement des moyens et appa-
 
 reils servant à la guérison.
-39
 40
 41
 42
 43
 44
+45
 
 8
 
@@ -609,11 +612,11 @@ de l’indemnité journalière ou de la rente d’invalidité
 1 Le montant du gain annuel maximum assuré selon l’art. 28, al. 4, de la loi, pris en
 
 compte pour le calcul de l’indemnité journalière et, selon l’art. 40, al. 3, de la loi,
-pour le calcul de la rente d’invalidité s’élève à 149 423 francs.45
+pour le calcul de la rente d’invalidité s’élève à 149 423 francs.46
 2 Le gain qui dépasse le montant maximum du gain assuré n’est pas pris en compte.
 
 Est réservée la détermination du taux d’incapacité de travail selon l’art. 28, al. 3, de
-la loi, ou du taux d’invalidité selon l’art. 16 LPGA.46
+la loi, ou du taux d’invalidité selon l’art. 16 LPGA.47
 Art. 16
 
 Gain assuré dans le cas de l’indemnité journalière
@@ -645,8 +648,8 @@ rémunération en espèces, le salaire qui devrait être versé à un employé d
 qualification, étranger à la famille et effectuant une activité semblable dans la même
 région.
 
-45
 46
+47
 
 Nouvelle teneur selon l’art. 5 de l’O AM du 30 nov. 2012 sur l’adaptation, en vigueur
 depuis le 1er janv. 2013 (RO 2012 7167).
@@ -686,16 +689,16 @@ Cotisations des salariés aux assurances sociales
 doit l’inclure dans le décompte destiné à la caisse de compensation compétente,
 comme s’il s’agissait d’un élément du salaire déterminant au sens de l’AVS.
 L’assurance militaire bonifie à l’employeur, conjointement avec l’indemnité journalière, les cotisations patronales et salariales, afférentes à celle-ci, dues à l’AVS, à
-l’assurance-invalidité, au régime des APG et à l’assurance-chômage.47
+l’assurance-invalidité, au régime des APG et à l’assurance-chômage.48
 2 Si, exceptionnellement, l’indemnité journalière est directement versée à un assuré,
 
 l’assurance militaire verse les cotisations patronales et salariales à la Caisse fédérale
-de compensation et procède au décompte avec cette dernière.48
+de compensation et procède au décompte avec cette dernière.49
 3 Les art. 6quater et 34d du règlement du 31 octobre 1947 sur l’assurance-vieillesse et
 
-survivants (RAVS)49 sur les cotisations dues par les assurés actifs après l’âge de
+survivants (RAVS)50 sur les cotisations dues par les assurés actifs après l’âge de
 64 ans ou après l’âge de 65 ans et sur le salaire de minime importance ne sont pas
-applicables.50
+applicables.51
 Art. 20
 
 Cotisations aux assurances sociales pour les personnes
@@ -706,10 +709,10 @@ aucune activité lucrative
 
 ne de condition indépendante ou à une personne n’exerçant aucune activité lucrative,
 les cotisations patronales et salariales dues à l’AVS, à l’assurance-invalidité et au
-47
 48
 49
 50
+51
 
 10
 
@@ -726,11 +729,11 @@ Nouvelle teneur selon le ch. I de l’O du 30 sept. 2009, en vigueur depuis le 1
 O
 
 régime des APG au taux applicable aux salariés. L’assurance militaire les verse à la
-Caisse fédérale de compensation et procède au décompte avec cette dernière.51
-2 Les dispositions des art. 6quater et 19 RAVS52 concernant les cotisations dues par
+Caisse fédérale de compensation et procède au décompte avec cette dernière.52
+2 Les dispositions des art. 6quater et 19 RAVS53 concernant les cotisations dues par
 les assurés actifs après l’âge de 65 ans ou par les assurées actives après l’âge de
 64 ans ainsi que les rémunérations de minime importance provenant d’une activité
-accessoire ne sont pas applicables.53
+accessoire ne sont pas applicables.54
 
 Art. 21
 
@@ -773,15 +776,7 @@ obligations d’entretien ou d’assistance.
 
 bataires ayant à leur charge un enfant mineur ou qui fait un apprentissage ou des
 études.
-Art. 2254
 
-Mise à contribution des établissements de réadaptation
-de l’assurance-invalidité
-
-L’assurance militaire peut faire appel aux offices régionaux ou communs de
-l’assurance-invalidité ainsi qu’à leurs centres d’observation médicale et profession-
-
-51
 52
 53
 54
@@ -791,16 +786,19 @@ Nouvelle teneur selon le ch. I de l’O du 16 nov. 2005, en vigueur depuis le 1e
 RS 831.101
 Nouvelle teneur selon le ch. I de l’O du 27 avril 2005, en vigueur depuis le 1er juil. 2005
 (RO 2005 2885).
-Nouvelle teneur selon le ch. I de l’O du 18 sept. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2637).
 
 11
 
 833.11
+Art. 2255
 
 Assurance militaire
 
-nelle pour examiner la capacité de réadaptation de l’assuré et en vue d’exécuter et de
+Mise à contribution des établissements de réadaptation
+de l’assurance-invalidité
+
+L’assurance militaire peut faire appel aux offices régionaux ou communs de
+l’assurance-invalidité ainsi qu’à leurs centres d’observation médicale et professionnelle pour examiner la capacité de réadaptation de l’assuré et en vue d’exécuter et de
 coordonner les mesures de réadaptation professionnelle.
 Art. 23
 
@@ -820,7 +818,7 @@ Adaptation des rentes à l’évolution des salaires et des prix
 1 L’année durant laquelle les rentes ont été allouées pour la dernière fois par décision
 
 selon l’art. 49 LPGA est déterminante pour l’adaptation des rentes à l’évolution des
-salaires et des prix selon l’art. 43 de la loi.55
+salaires et des prix selon l’art. 43 de la loi.56
 2 Les rentes sont adaptées en fonction de l’évolution en pour-cent de l’indice des
 
 salaires nominaux et de l’indice suisse des prix à la consommation pour les rentiers
@@ -836,7 +834,24 @@ pour laquelle on n’a pas tenu compte du gain maximum assuré.
 6 Le nouveau montant maximum du gain annuel assuré est au plus pris en considé-
 
 ration pour toutes les rentes.
-7 L’adaptation des rentes est communiquée sans formalité selon l’art. 51 LPGA.56
+7 L’adaptation des rentes est communiquée sans formalité selon l’art. 51 LPGA.57
+
+55
+56
+57
+
+12
+
+Nouvelle teneur selon le ch. I de l’O du 18 sept. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2637).
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3937).
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3937).
+
+833.11
+
+O
 
 Art. 25
 
@@ -846,28 +861,11 @@ Fixation des rentes pour atteinte à l’intégrité
 
 atteinte notable à l’intégrité physique, mentale ou psychique au sens de
 l’art. 48, al. 1, de la loi existe lorsqu’elle équivaut à un vingtième au moins de la
-perte totale d’une fonction vitale comme l’ouïe ou la vue.57
+perte totale d’une fonction vitale comme l’ouïe ou la vue.58
 2 Le taux minimum entraînant l’octroi d’une rente pour atteinte à l’intégrité est fixé à
 
 2,5 % du montant annuel qui sert de base au calcul des rentes selon l’art. 49, al. 4, de
 la loi. La rente pour atteinte à l’intégrité octroyée lors de l’atteinte d’une fonction
-55
-56
-57
-
-12
-
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3937).
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3937).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 3883).
-
-833.11
-
-O
-
 vitale est fixée proportionnellement à la gravité de l’atteinte à l’intégrité échelonnée
 en graduations de 2,5 % entre 2,5 et 50 % du montant annuel qui sert de base au calcul des rentes.
 3 En cas d’atteintes multiples à l’intégrité, les pourcentages des différentes atteintes
@@ -881,7 +879,7 @@ Montant annuel des rentes et valeur annuelle de la rente
 
 1 Le montant annuel servant de base au calcul de la rente pour atteinte à l’intégrité
 
-s’élève à 20 940 francs.58 La rente annuelle est calculée sur la base du montant
+s’élève à 20 940 francs.59 La rente annuelle est calculée sur la base du montant
 annuel de la rente, du taux de l’atteinte à l’intégrité et du taux de responsabilité de la
 Confédération.
 2 L’adaptation du montant annuel des rentes selon l’art. 49, al. 4, de la loi a lieu en
@@ -901,24 +899,21 @@ Examen médical avant le recrutement
 
 préalable ou de la journée d’information, sur la possibilité de se soumettre, avant les
 journées de recrutement, à un examen médical au sens de l’art. 63 de la loi, aux frais
-de l’assurance militaire.59
+de l’assurance militaire.60
 2 Quiconque souhaite se soumettre à un tel examen doit en faire la demande par écrit
-auprès du Service sanitaire de la BLA.60
-3 Le Service sanitaire de la BLA examine la demande et détermine le genre et
-
-l’étendue de l’examen médical.61
+auprès du Service sanitaire de la BLA.61
 
 58
 59
 60
 61
 
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 3883).
 Nouvelle teneur selon l’art. 7 de l’O AM du 29 oct. 2008 sur l’adaptation, en vigueur
 depuis le 1er janv. 2009 (RO 2008 5193).
-Nouvelle teneur selon le ch. 7 de l’appendice 2 à l’O du 10 avril 2002 sur le recrutement,
-en vigueur depuis le 1er mai 2002 (RO 2002 723).
-Nouvelle teneur selon le ch. I de l’O du 27 avril 2005, en vigueur depuis le 1er juil. 2005
-(RO 2005 2885).
+Nouvelle teneur selon le ch. 7 de l’app. 2 à l’O du 10 avril 2002 sur le recrutement, en
+vigueur depuis le 1er mai 2002 (RO 2002 723).
 Nouvelle teneur selon le ch. I de l’O du 27 avril 2005, en vigueur depuis le 1er juil. 2005
 (RO 2005 2885).
 
@@ -928,11 +923,15 @@ Nouvelle teneur selon le ch. I de l’O du 27 avril 2005, en vigueur depuis le 1
 
 Assurance militaire
 
+3 Le Service sanitaire de la BLA examine la demande et détermine le genre et
+
+l’étendue de l’examen médical.62
+
 Section 3
 
 Relations avec des tiers
 
-Art. 2962
+Art. 2963
 
 Coordination en général
 
@@ -973,16 +972,14 @@ différence entre l’invalidité effective et celle qui existait avant le deuxi
 Lorsque l’assurance militaire verse, en vertu de l’art. 4, al. 3, de la loi, une rente
 entière pour l’atteinte au second organe pair, l’assureur-accidents qui devrait allouer
 une rente pour cette seconde atteinte lui verse la valeur capitalisée de cette rente,
-sans allocations de renchérissement, calculée selon les dispositions légales applicables pour lui.
-4 Lorsque l’accident est en rapport avec une atteinte préexistante à la santé, l’assu-
-
-reur compétent au moment de cet accident n’est tenu de verser les prestations que
-pour les suites de celui-ci.
 
 62
+63
 
 14
 
+Nouvelle teneur selon le ch. I de l’O du 27 avril 2005, en vigueur depuis le 1er juil. 2005
+(RO 2005 2885).
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3937).
 
@@ -990,20 +987,25 @@ Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1
 
 O
 
+sans allocations de renchérissement, calculée selon les dispositions légales applicables pour lui.
+4 Lorsque l’accident est en rapport avec une atteinte préexistante à la santé, l’assu-
+
+reur compétent au moment de cet accident n’est tenu de verser les prestations que
+pour les suites de celui-ci.
 5 Lorsqu’une rente est due tant par l’assureur-accidents que par l’assurance militaire,
 
 l’assureur-accidents communique le montant de la rente ou de la rente complémentaire à l’assurance militaire. Les deux assureurs fixent leur rente en fonction des dispositions légales qui leur sont applicables.
-6 …63
+6 …64
 
-Art. 3264
+Art. 3265
 
 Imputation des prestations de l’AVS, de l’AI ou de l’AA
 
 1 En cas de cumul d’une rente de l’assurance militaire avec une rente de l’assurance-
 
 vieillesse et survivants, de l’assurance-invalidité ou de l’assurance-accidents, sont
-entièrement pris en considération, sous réserve des al. 2 et 3:65
-a.66 les rentes de l’assurance-vieillesse et survivants et de l’assurance-invalidité
+entièrement pris en considération, sous réserve des al. 2 et 3:66
+a.67 les rentes de l’assurance-vieillesse et survivants et de l’assurance-invalidité
 ainsi que de l’assurance-accidents lorsqu’elles sont en concours avec les rentes de l’assurance militaire; les rentes de veuves ou de veufs et d’orphelins
 sont cumulées;
 b.
@@ -1022,35 +1024,18 @@ et ne peut être révisée seule.
 3 Les dispositions relatives à la réduction de la rente sont applicables par analogie à
 l’indemnité journalière.
 
-Section 4
-
-Procédure administrative et voies de droit67
-
-Art. 32a68
-
-Préavis
-
-Avant de prendre une décision formelle, l’assurance militaire peut communiquer par
-écrit au requérant le résultat de l’instruction et lui impartir un délai pour faire des
-observations, consulter son dossier ou demander un complément d’instruction.
-63
 64
 65
 66
 67
-68
 
-Abrogé par le ch. I de l’O du 11 sept. 2002, avvec effet au 1er janv. 2003 (RO 2002 3937).
+Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3937).
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3937).
 Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 3883).
 Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 3883).
-Anciennement avant l’art. 33. Nouvelle teneur selon le ch. I de l’O du 27 avril 2005,
-en vigueur depuis le 1er juil. 2005 (RO 2005 2885).
-Introduit par le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3937).
 
 15
 
@@ -1058,13 +1043,24 @@ Introduit par le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv.
 
 Assurance militaire
 
+Section 4
+
+Procédure administrative et voies de droit68
+
+Art. 32a69
+
+Préavis
+
+Avant de prendre une décision formelle, l’assurance militaire peut communiquer par
+écrit au requérant le résultat de l’instruction et lui impartir un délai pour faire des
+observations, consulter son dossier ou demander un complément d’instruction.
 Art. 33
 
 Assistance juridique gratuite dans la procédure administrative
 
 1 Le droit à l’assistance juridique gratuite dans la procédure administrative naît à
 
-condition que:69
+condition que:70
 a.
 
 le requérant soit dans le besoin et ne connaisse pas le droit;
@@ -1079,7 +1075,7 @@ le cas d’assurance soit de grande portée pour le requérant et concerne des
 questions de droit ou de fait difficiles.
 
 1bis Lorsque l’assurance militaire communique un préavis en vertu de l’art. 32a, le
-droit à l’assistance gratuite naît à partir de l’envoi de ce préavis.70
+droit à l’assistance gratuite naît à partir de l’envoi de ce préavis.71
 2 L’assurance militaire se prononce sur les demandes d’assistance juridique gratuite
 
 par décision incidente.
@@ -1089,7 +1085,7 @@ usage, l’assurance militaire engage un avocat de son choix.
 4 La restitution par l’assuré de frais relatifs à l’assistance juridique gratuite à laquelle
 
 il aurait eu droit est exclue.
-Art. 3471
+Art. 3472
 
 Recours formé par l’OFSP
 
@@ -1101,7 +1097,31 @@ tonaux des assurances prévus à l’art. 57 LPGA doivent communiquer leurs déc
 
 décisions visées à l’al. 1.
 
-Section 4a72 Communication de données
+68
+69
+70
+71
+72
+
+16
+
+Anciennement avant l’art. 33. Nouvelle teneur selon le ch. I de l’O du 27 avril 2005,
+en vigueur depuis le 1er juil. 2005 (RO 2005 2885).
+Introduit par le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3937).
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3937).
+Introduit par le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3937).
+Anciennement art. 35. Nouvelle teneur selon le ch. II 99 de l’O du 8 nov. 2006 portant
+adaptation d’ordonnances du Conseil fédéral à la révision totale de la procédure fédérale,
+en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+
+833.11
+
+O
+
+Section 4a73 Communication de données
 Art. 34a
 
 Frais de communication et de publication de données
@@ -1111,32 +1131,7 @@ Frais de communication et de publication de données
 communication de données nécessite de nombreuses copies ou autres reproductions
 ou des recherches particulières. Le montant de cet émolument équivaut à ceux des
 art. 14 et 16 de l’ordonnance du 10 septembre 1969 sur les frais et indemnités en
-procédure administrative73.
-
-69
-70
-71
-
-72
-73
-
-16
-
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3937).
-Introduit par le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3937).
-Anciennement art. 35. Nouvelle teneur selon le ch. II 99 de l’O du 8 nov. 2006 portant
-adaptation d’ordonnances du Conseil fédéral à la révision totale de la procédure fédérale,
-en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
-Introduite par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2919).
-RS 172.041.0
-
-833.11
-
-O
-
+procédure administrative74.
 2 Un
 
 émolument couvrant les frais est perçu pour les publications au sens de
@@ -1145,14 +1140,14 @@ l’art. 95a, al. 4, de la loi.
 3 L’émolument peut être réduit ou remis si la personne assujettie est dans la gêne ou
 pour d’autres justes motifs.
 
-Art. 34b74
-Art. 3575
+Art. 34b75
+Art. 3576
 
-Section 576
+Section 577
 
-Gestion de l’assurance militaire77
+Gestion de l’assurance militaire78
 
-Art. 35a78
+Art. 35a79
 1 La Caisse nationale suisse d’assurance en cas d’accidents (CNA) gère l’assurance
 
 militaire en tant qu’assurance sociale à part entière selon la convention passée entre
@@ -1163,12 +1158,10 @@ personnel.
 3 En cas de demandes en dommages et intérêts pour des affections causées à des
 
 civils et dont répond la Confédération conformément à la loi fédérale du 3 février
-1995 sur l’armée et l’administration militaire79, l’assurance militaire élucide les faits
+1995 sur l’armée et l’administration militaire80, l’assurance militaire élucide les faits
 pour le compte du Centre de dommages du Département fédéral de la défense, de la
-protection de la population et des sports et, le cas échéant, procède à l’appréciation
-médicale.
-Art. 35b80
 
+73
 74
 75
 76
@@ -1177,6 +1170,9 @@ Art. 35b80
 79
 80
 
+Introduite par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2919).
+RS 172.041.0
 Abrogé par le ch. I de l’O du 27 avril 2005, avec effet au 1er juil. 2005 (RO 2005 2885).
 Abrogé par le ch. I de l’O du 22 nov. 2000, avec effet au le 1er janv. 2001
 (RO 2000 2919).
@@ -1187,7 +1183,6 @@ Nouvelle teneur selon le ch. I de l’O du 27 avril 2005, en vigueur depuis le 1
 Nouvelle teneur selon le ch. I de l’O du 27 avril 2005, en vigueur depuis le 1er juil. 2005
 (RO 2005 2885).
 RS 510.10
-Abrogé par le ch. I de l’O du 27 avril 2005, avec effet au 1er juil. 2005 (RO 2005 2885).
 
 17
 
@@ -1195,7 +1190,11 @@ Abrogé par le ch. I de l’O du 27 avril 2005, avec effet au 1er juil. 2005 (RO
 
 Assurance militaire
 
-Section 681
+protection de la population et des sports et, le cas échéant, procède à l’appréciation
+médicale.
+Art. 35b81
+
+Section 682
 
 Dispositions finales
 
@@ -1203,9 +1202,9 @@ Art. 36
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 20 mars 1964 sur l’assurance militaire82 et l’arrêté du Conseil fédéral du 8 mai 1968 mettant les civils au bénéfice de l’assurance militaire83 sont abrogés.
-Art. 3784
-Art. 3885
+L’ordonnance du 20 mars 1964 sur l’assurance militaire83 et l’arrêté du Conseil fédéral du 8 mai 1968 mettant les civils au bénéfice de l’assurance militaire84 sont abrogés.
+Art. 3785
+Art. 3886
 Art. 39
 
 Entrée en vigueur
@@ -1217,9 +1216,11 @@ La présente ordonnance entre en vigueur le 1er janvier 1994.
 83
 84
 85
+86
 
 18
 
+Abrogé par le ch. I de l’O du 27 avril 2005, avec effet au 1er juil. 2005 (RO 2005 2885).
 Anciennement section 5.
 [RO 1964 258, 1971 994, 1983 1826, 1992 2100]
 [RO 1968 630, 1979 14]
