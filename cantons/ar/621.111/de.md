@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "621.111"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/621.111/versions/775/show_as_json"
+version: "2014-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/621.111/versions/836/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2058"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Steuergesetz
 
 (Steuerverordnung)
 
-vom 08.08.2000 (Stand 01.01.2013)
+vom 08.08.2000 (Stand 01.01.2014)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -226,7 +226,7 @@ verordnet:
 
 <sup>2</sup> … \*
 
-###### Art. 30c \* Vereinfachtes Abrechnungsverfahren (Art. 39a StG)
+###### Art. 30c \* Vereinfachtes Abrechnungsverfahren (Art. 39b StG) \*
 
 <sup>1</sup> Sofern sich aus Art. 39a StG und aus den Bestimmungen dieses Artikels nichts anderes ergibt, gelten die Bestimmungen des StG und dieser Verordnung über die Quellensteuer sinngemäss auch im vereinfachten Abrechnungsverfahren.
 
@@ -342,27 +342,42 @@ verordnet:
 
 ## (1.3.) 3. Quellensteuer
 
-### (1.3.1.) A. Natürliche Personen mit steuerrechtlichem Wohnsitz oder Aufenthalt im Kanton
+### (1.3.1.) A. Arbeitnehmerinnen und Arbeitnehmer \*
 
-###### Art. 44 \* Tarifarten (Art. 99 Abs. 1 StG)
+###### Art. 44 \* Tarifarten (Art. 99 Abs. 1, 101, 107 StG) \*
 
-<sup>1</sup> Der Steuerabzug an der Quelle wird nach Tarifen bemessen für:
+<sup>1</sup> Für den Steuerabzug an der Quelle werden die folgenden Tarifcodes den nachstehend aufgeführten Arbeitnehmerinnen und Arbeitnehmern zugewiesen: \*
 
-- a) alleinstehende steuerpflichtige Personen;
-- b) verheiratete, in rechtlich und tatsächlich ungetrennter Ehe lebende Alleinverdienende;
-- c) verheiratete, in rechtlich und tatsächlich ungetrennter Ehe lebende Ehegatten, die beide hauptberuflich erwerbstätig sind;
-- d) im Nebenerwerb tätige steuerpflichtige Personen;
-- e) Leistungen von Versicherungseinrichtungen, welche nicht nach Massgabe des versicherten Verdienstes ausgerichtet werden oder neben allfälligen Erwerbseinkünften ausgerichtet werden.
+- a) \* Tarifcode A: ledigen, geschiedenen, gerichtlich oder tatsächlich getrennt lebenden und verwitweten Personen, die nicht mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben;
+- b) \* Tarifcode B: in rechtlich und tatsächlich ungetrennter Ehe lebenden Ehegatten, bei welchen nur ein Ehegatte erwerbstätig ist;
+- c) \* Tarifcode C: in rechtlich und tatsächlich ungetrennter Ehe lebenden Ehegatten, bei welchen beide Ehegatten erwerbstätig sind;
+- d) \* Tarifcode D: 1. Personen, die eine Nebenerwerbstätigkeit ausüben, für die Nebenerwerbseinkünfte; 2. Personen, für die vom Versicherer bezahlten Ersatzeinkünfte, die neben dem ordentlichen Erwerbseinkommen oder nicht nach Massgabe des versicherten Verdienstes ausgerichtet werden;
+- e) \* Tarifcode E: Personen, die im vereinfachten Abrechnungsverfahren nach Art. 39b StG besteuert werden;
+- f) \* Tarifcode F: Grenzgängerinnen und Grenzgängern nach der Vereinbarung vom 3. Oktober 1974 zwischen der Schweiz und Italien über die Besteuerung der Grenzgänger und den finanziellen Ausgleich zugunsten der italienischen Grenzgemeinden, die in einer italienischen Grenzgemeinde leben und deren Ehemann oder Ehefrau ausserhalb der Schweiz erwerbstätig ist;
+- g) \* Tarifcode H: ledigen, geschiedenen, gerichtlich oder tatsächlich getrennt lebenden und verwitweten Personen, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten;
+- h) \* Tarifcode L: Grenzgängerinnen und Grenzgängern nach dem Abkommen vom 11. August 1971 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen (DBA-D), welche die Voraussetzungen für den Tarifcode A erfüllen;
+- i) \* Tarifcode M: Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche die Voraussetzungen für den Tarifcode B erfüllen;
+- j) \* Tarifcode N: Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche die Voraussetzungen für den Tarifcode C erfüllen;
+- k) \* Tarifcode O: Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche die Voraussetzungen für den Tarifcode D erfüllen;
+- l) \* Tarifcode P: Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche die Voraussetzungen für den Tarifcode H erfüllen.
 
-<sup>2</sup> In den Fällen nach Abs. 1 lit. d und e beträgt der Steuersatz 9 Prozent.
+<sup>2</sup> In den Fällen nach Abs. 1 lit. d beträgt der Steuersatz 9 Prozent. \*
+
+<sup>3</sup> Als Nebenerwerb gemäss Abs. 1 lit. d gelten sämtliche Erwerbstätigkeiten, welche eine quellensteuerpflichtige Person neben einer Haupterwerbstätigkeit ausübt. Als Haupterwerb gilt die Tätigkeit, bei welcher das grösste Bruttoeinkommen erzielt wird. \*
 
 ###### Art. 45 Feuerwehrersatzabgabe (Art. 99 Abs. 2 StG)
 
-<sup>1</sup> Die Tarife gemäss Art. 44 Abs. 1 lit. a–c enthalten die Feuerwehrersatzabgabe.
+<sup>1</sup> Die Tarife gemäss Art. 44 Abs. 1 lit. a–c und g enthalten die Feuerwehrersatzabgabe. \*
 
-###### Art. 46 Nachträgliche Gewährung von Abzügen (Art. 100 Abs. 3 StG)
+###### Art. 46 Nachträgliche Gewährung von Abzügen \*
 
 <sup>1</sup> Ausländische Arbeitnehmerinnen und Arbeitnehmer mit steuerrechtlichem Wohnsitz oder Aufenthalt im Kanton können bis Ende März des auf die Fälligkeit der Leistung folgenden Kalenderjahres bei der Kantonalen Steuerverwaltung schriftlich ein Begehren um nachträgliche Gewährung von Abzügen, die nicht in den Tarifen berücksichtigt sind, einreichen. Zu viel bezahlte Steuern werden zinslos zurückbezahlt.
+
+<sup>2</sup> Auf Gesuch von steuerpflichtigen Personen nach Art. 44 Abs. 1 mit dem Tarifcode A, B, C oder H, die Unterhaltsbeiträge leisten, kann die Kantonale Steuerverwaltung zur Milderung von Härtefällen bei der Anwendung der Tarife Kinderabzüge bis höchstens zur Höhe der Unterhaltsbeiträge berücksichtigen. \*
+
+<sup>3</sup> Wurden Unterhaltsbeiträge bei der Anwendung der Tarife nach Absatz 2 berücksichtigt, so wird im Folgejahr die effektive Steuerschuld von steuerpflichtigen Personen mit dem Tarifcode A, B, C oder H von Amtes wegen nachberechnet. \*
+
+### (1.3.1a.) B. Natürliche Personen mit steuerrechtlichem Wohnsitz oder Aufenthalt im Kanton \*
 
 ###### Art. 47 Nachträgliche ergänzende Veranlagung (Art. 103 Abs. 1 StG)
 
@@ -374,7 +389,7 @@ verordnet:
 
 <sup>2</sup> In Fällen, in denen eine nachträgliche ordentliche Veranlagung durchzuführen ist, kann auf die Erhebung der Quellensteuer verzichtet werden, sofern der Arbeitgeber hinreichende Sicherheit leistet.
 
-### (1.3.2.) B. Gemeinsame Bestimmungen
+### (1.3.2.) C. Gemeinsame Bestimmungen \*
 
 ###### Art. 49 Abrechnungsperiode (Art. 115, 178 StG)
 
@@ -385,6 +400,8 @@ verordnet:
 - c) ein Kalenderjahr für juristische Personen bezüglich der Leistungen, die deren Organen ausgerichtet werden.
 
 <sup>2</sup> In den übrigen Fällen gilt der Kalendermonat als Abrechnungsperiode.
+
+<sup>3</sup> Die Steuerbehörde kann in begründeten Fällen nach Abs. 1 lit. a eine Abrechnungsperiode von einem Kalendermonat anordnen. \*
 
 ###### Art. 50 Bezugsprovision (Art. 116 StG)
 
@@ -649,6 +666,31 @@ Lf. Nr. / Abl. 1125
 | 04.12.2012 | 01.01.2013 | Art. 31a Abs. 2 | eingefügt | 1244 / 2012, S. 1468 |
 | 04.12.2012 | 01.01.2013 | Art. 31b | eingefügt | 1244 / 2012, S. 1468 |
 | 04.12.2012 | 01.01.2013 | Art. 57a | eingefügt | 1244 / 2012, S. 1468 |
+| 17.12.2013 | 01.01.2014 | Art. 30c | Titel geändert | 1264 / 2013, S. 1436 |
+| 17.12.2013 | 01.01.2014 | Titel 1.3.1. | geändert | 1264 / 2013, S. 1436 |
+| 17.12.2013 | 01.01.2014 | Art. 44 | Titel geändert | 1264 / 2013, S. 1436 |
+| 17.12.2013 | 01.01.2014 | Art. 44 Abs. 1 | geändert | 1264 / 2013, S. 1436 |
+| 17.12.2013 | 01.01.2014 | Art. 44 Abs. 1, a) | geändert | 1264 / 2013, S. 1436 |
+| 17.12.2013 | 01.01.2014 | Art. 44 Abs. 1, b) | geändert | 1264 / 2013, S. 1436 |
+| 17.12.2013 | 01.01.2014 | Art. 44 Abs. 1, c) | geändert | 1264 / 2013, S. 1436 |
+| 17.12.2013 | 01.01.2014 | Art. 44 Abs. 1, d) | geändert | 1264 / 2013, S. 1436 |
+| 17.12.2013 | 01.01.2014 | Art. 44 Abs. 1, e) | geändert | 1264 / 2013, S. 1436 |
+| 17.12.2013 | 01.01.2014 | Art. 44 Abs. 1, f) | eingefügt | 1264 / 2013, S. 1436 |
+| 17.12.2013 | 01.01.2014 | Art. 44 Abs. 1, g) | eingefügt | 1264 / 2013, S. 1436 |
+| 17.12.2013 | 01.01.2014 | Art. 44 Abs. 1, h) | eingefügt | 1264 / 2013, S. 1436 |
+| 17.12.2013 | 01.01.2014 | Art. 44 Abs. 1, i) | eingefügt | 1264 / 2013, S. 1436 |
+| 17.12.2013 | 01.01.2014 | Art. 44 Abs. 1, j) | eingefügt | 1264 / 2013, S. 1436 |
+| 17.12.2013 | 01.01.2014 | Art. 44 Abs. 1, k) | eingefügt | 1264 / 2013, S. 1436 |
+| 17.12.2013 | 01.01.2014 | Art. 44 Abs. 1, l) | eingefügt | 1264 / 2013, S. 1436 |
+| 17.12.2013 | 01.01.2014 | Art. 44 Abs. 2 | geändert | 1264 / 2013, S. 1436 |
+| 17.12.2013 | 01.01.2014 | Art. 44 Abs. 3 | eingefügt | 1264 / 2013, S. 1436 |
+| 17.12.2013 | 01.01.2014 | Art. 45 Abs. 1 | geändert | 1264 / 2013, S. 1436 |
+| 17.12.2013 | 01.01.2014 | Art. 46 | Titel geändert | 1264 / 2013, S. 1436 |
+| 17.12.2013 | 01.01.2014 | Art. 46 Abs. 2 | eingefügt | 1264 / 2013, S. 1436 |
+| 17.12.2013 | 01.01.2014 | Art. 46 Abs. 3 | eingefügt | 1264 / 2013, S. 1436 |
+| 17.12.2013 | 01.01.2014 | Titel 1.3.1a. | eingefügt | 1264 / 2013, S. 1436 |
+| 17.12.2013 | 01.01.2014 | Titel 1.3.2. | geändert | 1264 / 2013, S. 1436 |
+| 17.12.2013 | 01.01.2014 | Art. 49 Abs. 3 | eingefügt | 1264 / 2013, S. 1436 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -677,6 +719,7 @@ Lf. Nr. / Abl. 1125
 | Art. 30b | 04.12.2012 | 01.01.2013 | Titel geändert | 1244 / 2012, S. 1468 |
 | Art. 30b Abs. 2 | 04.12.2012 | 01.01.2013 | aufgehoben | 1244 / 2012, S. 1468 |
 | Art. 30c | 04.12.2007 | 01.01.2008 | eingefügt | 1047 / 2007, S. 1305 |
+| Art. 30c | 17.12.2013 | 01.01.2014 | Titel geändert | 1264 / 2013, S. 1436 |
 | Art. 30d | 04.12.2012 | 01.01.2013 | eingefügt | 1244 / 2012, S. 1468 |
 | Art. 31 Abs. 2 | 26.05.2009 | 26.05.2009 | eingefügt | 1113 / 2009, S. 716 |
 | Art. 31a | 04.12.2007 | 01.01.2008 | eingefügt | 1047 / 2007, S. 1305 |
@@ -685,7 +728,31 @@ Lf. Nr. / Abl. 1125
 | Art. 31a Abs. 2 | 04.12.2012 | 01.01.2013 | eingefügt | 1244 / 2012, S. 1468 |
 | Art. 31b | 04.12.2012 | 01.01.2013 | eingefügt | 1244 / 2012, S. 1468 |
 | Art. 43 Abs. 4 | 21.12.2004 | 01.01.2005 | eingefügt | 895 / 2004, S. 1144 |
+| Titel 1.3.1. | 17.12.2013 | 01.01.2014 | geändert | 1264 / 2013, S. 1436 |
 | Art. 44 | 19.12.2000 | 01.01.2001 | totalrevidiert | 744 / 2000, S. 952 |
+| Art. 44 | 17.12.2013 | 01.01.2014 | Titel geändert | 1264 / 2013, S. 1436 |
+| Art. 44 Abs. 1 | 17.12.2013 | 01.01.2014 | geändert | 1264 / 2013, S. 1436 |
+| Art. 44 Abs. 1, a) | 17.12.2013 | 01.01.2014 | geändert | 1264 / 2013, S. 1436 |
+| Art. 44 Abs. 1, b) | 17.12.2013 | 01.01.2014 | geändert | 1264 / 2013, S. 1436 |
+| Art. 44 Abs. 1, c) | 17.12.2013 | 01.01.2014 | geändert | 1264 / 2013, S. 1436 |
+| Art. 44 Abs. 1, d) | 17.12.2013 | 01.01.2014 | geändert | 1264 / 2013, S. 1436 |
+| Art. 44 Abs. 1, e) | 17.12.2013 | 01.01.2014 | geändert | 1264 / 2013, S. 1436 |
+| Art. 44 Abs. 1, f) | 17.12.2013 | 01.01.2014 | eingefügt | 1264 / 2013, S. 1436 |
+| Art. 44 Abs. 1, g) | 17.12.2013 | 01.01.2014 | eingefügt | 1264 / 2013, S. 1436 |
+| Art. 44 Abs. 1, h) | 17.12.2013 | 01.01.2014 | eingefügt | 1264 / 2013, S. 1436 |
+| Art. 44 Abs. 1, i) | 17.12.2013 | 01.01.2014 | eingefügt | 1264 / 2013, S. 1436 |
+| Art. 44 Abs. 1, j) | 17.12.2013 | 01.01.2014 | eingefügt | 1264 / 2013, S. 1436 |
+| Art. 44 Abs. 1, k) | 17.12.2013 | 01.01.2014 | eingefügt | 1264 / 2013, S. 1436 |
+| Art. 44 Abs. 1, l) | 17.12.2013 | 01.01.2014 | eingefügt | 1264 / 2013, S. 1436 |
+| Art. 44 Abs. 2 | 17.12.2013 | 01.01.2014 | geändert | 1264 / 2013, S. 1436 |
+| Art. 44 Abs. 3 | 17.12.2013 | 01.01.2014 | eingefügt | 1264 / 2013, S. 1436 |
+| Art. 45 Abs. 1 | 17.12.2013 | 01.01.2014 | geändert | 1264 / 2013, S. 1436 |
+| Art. 46 | 17.12.2013 | 01.01.2014 | Titel geändert | 1264 / 2013, S. 1436 |
+| Art. 46 Abs. 2 | 17.12.2013 | 01.01.2014 | eingefügt | 1264 / 2013, S. 1436 |
+| Art. 46 Abs. 3 | 17.12.2013 | 01.01.2014 | eingefügt | 1264 / 2013, S. 1436 |
+| Titel 1.3.1a. | 17.12.2013 | 01.01.2014 | eingefügt | 1264 / 2013, S. 1436 |
+| Titel 1.3.2. | 17.12.2013 | 01.01.2014 | geändert | 1264 / 2013, S. 1436 |
+| Art. 49 Abs. 3 | 17.12.2013 | 01.01.2014 | eingefügt | 1264 / 2013, S. 1436 |
 | Art. 52 Abs. 1 | 21.12.2004 | 01.01.2005 | geändert | 895 / 2004, S. 1144 |
 | Art. 52 Abs. 2 | 08.12.2009 | 01.01.2010 | geändert | 1124 / 2009, S. 1638 |
 | Art. 52 Abs. 3 | 21.12.2004 | 01.01.2005 | aufgehoben | 895 / 2004, S. 1144 |
