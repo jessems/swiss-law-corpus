@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Ordonnance du 30 novembre 2012 sur la réduction des émissions de CO<sub>2</sub> (Ordonnance sur le CO<sub>2</sub>)"
 lang: "fr"
-version: "2013-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20130601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20130601-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur la réduction des émissions de CO2
 641.711
 
 (Ordonnance sur le CO2)
-du 30 novembre 2012 (Etat le 1er juin 2013)
+du 30 novembre 2012 (Etat le 1er janvier 2014)
 
 Le Conseil fédéral suisse,
 vu la loi du 23 décembre 2011 sur le CO2 (loi sur le CO2)1,
@@ -69,10 +69,17 @@ Définitions
 
 Art. 2
 Au sens de la présente ordonnance, on entend par:
+a.
+
+voitures de tourisme: les voitures de tourisme au sens de l’art. 11, al. 2,
+let. a, de l’ordonnance du 19 juin 1995 concernant les exigences techniques
+requises pour les véhicules routiers (OETV)2, l’état des véhicules lors de
 
 RO 2012 7005
 1
 RS 641.71
+2
+RS 741.41
 
 1
 
@@ -80,19 +87,14 @@ RS 641.71
 
 Impôts
 
-a.
-
-voitures de tourisme: les voitures de tourisme au sens de l’art. 11, al. 2,
-let. a, de l’ordonnance du 19 juin 1995 concernant les exigences techniques
-requises pour les véhicules routiers (OETV)2, l’état des véhicules lors de
 leur admission définitive à la circulation étant déterminant; ne sont pas
 considérées comme des voitures de tourisme:
 1. les véhicules blindés au sens de l’appendice 2 de l’annexe XI de la directive 2007/46/CE3,
 2. les véhicules équipés de places autorisées pour le transport de personnes en fauteuil roulant;
-
 b.
 
-entreprise: un exploitant d’installations fixes sises sur un emplacement donné;
+entreprise: un exploitant d’installations fixes sises sur un emplacement
+donné;
 
 c.
 
@@ -136,21 +138,19 @@ dans le secteur de l’industrie: 93 % au plus des émissions de 1990.
 
 Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC) demande au Conseil fédéral de prendre des mesures supplémentaires après avoir consulté les cantons et les milieux concernés.
 
-2
 3
 
 2
 
-RS 741.41
 Directive 2007/46/CE du Parlement européen et du Conseil du 5 sept. 2007 établissant un
 cadre pour la réception des véhicules à moteur, de leurs remorques et des systèmes, des
 composants et des entités techniques destinés à ces véhicules (directive-cadre), JO L 263
 du 9.10.2007, p. 1; modifiée en dernier lieu par le R (UE) no 678/2011, JO L 185 du
 15.7.2011, p. 30.
 
-Ordonnance sur le CO2
-
 641.711
+
+O sur le CO2
 
 Section 4
 Prise en compte des réductions d’émissions réalisées à l’étranger
@@ -299,9 +299,9 @@ prouvées. Les réductions d’émissions qui découlent exclusivement de l’oc
 
 4
 
-Ordonnance sur le CO2
-
 641.711
+
+O sur le CO2
 
 d’aides financières ou de fonds provenant du supplément visé à l’art. 15b de la loi du
 26 juin 1998 sur l’énergie6 ne sont pas prises en compte.
@@ -440,9 +440,9 @@ lesquels se fonde le rapport.
 
 6
 
-Ordonnance sur le CO2
-
 641.711
+
+O sur le CO2
 
 Chapitre 3
 Mesures techniques visant à réduire les émissions de CO2 des
@@ -578,9 +578,9 @@ type peuvent fournir à l’Office fédéral des routes (OFROU) les données req
 
 8
 
-Ordonnance sur le CO2
-
 641.711
+
+O sur le CO2
 
 pour le calcul des émissions de CO2 déterminantes jusqu’au 31 janvier suivant
 l’année de référence, notamment pour chaque voiture de tourisme:
@@ -733,9 +733,9 @@ le cadre de l’approche intégrée de la Communauté visant à réduire les ém
 des véhicules légers, version du JO L 140 du 5.06.2009, p. 1.
 Cf. note ad art. 27, al. 1.
 
-Ordonnance sur le CO2
-
 641.711
+
+O sur le CO2
 
 2 Les petits importateurs doivent remplir le rapport d’expertise (formulaire 13.20 A)
 
@@ -862,7 +862,9 @@ structure.
 
 RS 725.13
 
-Ordonnance sur le CO2
+641.711
+
+O sur le CO2
 
 Chapitre 4
 Section 1
@@ -873,8 +875,6 @@ Participation
 Art. 40
 
 Entreprises tenues de participer
-
-641.711
 
 1 Toute entreprise qui exerce une des activités visées à l’annexe 6 est tenue de parti-
 
@@ -1013,11 +1013,11 @@ différentes entreprises couvertes par le SEQE.
 
 RS 814.600
 
-Ordonnance sur le CO2
+641.711
+
+O sur le CO2
 
 Art. 47
-
-641.711
 
 Mise aux enchères de droits d’émission
 
@@ -1164,9 +1164,9 @@ des années précédentes.
 
 16
 
-Ordonnance sur le CO2
-
 641.711
+
+O sur le CO2
 
 3 L’OFEV
 
@@ -1310,9 +1310,9 @@ mes.
 
 18
 
-Ordonnance sur le CO2
-
 641.711
+
+O sur le CO2
 
 5 Il peut demander toutes les informations qui lui sont nécessaires pour ouvrir le
 
@@ -1472,9 +1472,9 @@ b.
 elle rejette au total un volume de gaz à effet de serre supérieur à 100 tonnes
 d’éq.-CO2 par an.
 
-Ordonnance sur le CO2
-
 641.711
+
+O sur le CO2
 
 2 L’ampleur de la réduction des émissions de gaz à effet de serre est fixée par un
 
@@ -1639,11 +1639,11 @@ L’OFEV définit l’engagement de réduction par voie de décision.
 
 22
 
-Ordonnance sur le CO2
+641.711
+
+O sur le CO2
 
 Art. 71
-
-641.711
 
 Améliorations de produits en dehors des installations de production
 de l’entreprise
@@ -1791,11 +1791,11 @@ Garantie pour la sanction
 Si l’entreprise risque de ne pas atteindre son objectif, l’OFEV peut exiger une garantie pour la future sanction jusqu’à la suppression du risque.
 24
 
-Ordonnance sur le CO2
+641.711
+
+O sur le CO2
 
 Art. 78
-
-641.711
 
 Obligation de communiquer les changements dans l’entreprise
 
@@ -1964,9 +1964,9 @@ les modalités de la peine financière infligée à l’exploitant de la central
 RS 814.600
 RS 730.0
 
-Ordonnance sur le CO2
-
 641.711
+
+O sur le CO2
 
 3 Les négociations avec l’exploitant de la centrale sont menées conjointement par
 
@@ -2118,11 +2118,11 @@ séparément.
 
 RS 730.0
 
-Ordonnance sur le CO2
+641.711
+
+O sur le CO2
 
 Art. 92
-
-641.711
 
 Non-respect de l’obligation de compenser
 
@@ -2277,11 +2277,11 @@ la taxe.
 
 30
 
-Ordonnance sur le CO2
+641.711
+
+O sur le CO2
 
 Art. 98
-
-641.711
 
 Périodicité du remboursement pour les entreprises
 exemptées de la taxe
@@ -2433,9 +2433,9 @@ la communication.
 
 32
 
-Ordonnance sur le CO2
-
 641.711
+
+O sur le CO2
 
 4 L’OFEV, l’OFEN et les cantons fixent les critères d’utilisation des aides financiè-
 
@@ -2590,9 +2590,9 @@ la demande lorsque les conditions fixées à l’art. 114 sont remplies.
 RS 616.1
 RS 952.0
 
-Ordonnance sur le CO2
-
 641.711
+
+O sur le CO2
 
 2 La demande de garantie du cautionnement doit contenir:
 
@@ -2755,9 +2755,9 @@ l’année de prélèvement:
 RS 832.10
 RS 833.1
 
-Ordonnance sur le CO2
-
 641.711
+
+O sur le CO2
 
 a.
 
@@ -2894,12 +2894,12 @@ concentration des gaz à effet de serre dans l’atmosphère.
 
 RS 412.10
 
-Ordonnance sur le CO2
+641.711
+
+O sur le CO2
 
 Chapitre 11
 Art. 130
-
-641.711
 
 Exécution
 Autorités d’exécution
@@ -2937,8 +2937,8 @@ Art. 132
 
 Indemnisation des frais
 
-L’indemnisation pour les frais d’exécution s’élève à 2,2 % des recettes de la taxe sur
-le CO2 (recettes). En cas d’augmentation des recettes, le DETEC abaisse le pourcentage en accord avec le Département fédéral des finances.
+L’indemnisation pour les frais d’exécution s’élève à 1,7 % des recettes de la taxe sur
+le CO2 (recettes).28 En cas d’augmentation des recettes, le DETEC abaisse le pourcentage en accord avec le Département fédéral des finances.
 Art. 133
 
 Contrôles et obligation de renseigner
@@ -2952,6 +2952,18 @@ demande de remboursement de la taxe sur le CO2.
 2 Sur demande des autorités d’exécution, les entreprises et personnes contrôlées sont
 
 tenues de:
+
+28
+
+Nouvelle teneur selon le ch. I de l’O du DETEC du 7 nov. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 3841).
+
+39
+
+641.711
+
+Impôts
+
 a.
 
 fournir tous les renseignements nécessaires à l’exécution de la présente ordonnance;
@@ -2959,12 +2971,8 @@ fournir tous les renseignements nécessaires à l’exécution de la présente o
 b.
 
 présenter tous les livres, papiers d’affaires, données électroniques et documents nécessaires à l’exécution de la présente ordonnance.
-39
 
-641.711
 Art. 134
-
-Impôts
 
 Traitement des données
 
@@ -2994,19 +3002,18 @@ d.
 l’OFEV transmet à l’AFD les données nécessaires pour le remboursement de
 la taxe sur le CO2.
 
-2 Le système informatique commun à l’AFD et à l’Organisation suisse de stockage
+2 La Direction générale des douanes et l’Organisation suisse de stockage obligatoire
 
-obligatoire pour carburants et combustibles liquides visé à l’art. 2 de l’ordonnance
-du 20 novembre 1996 sur l’imposition des huiles minérales28 peut être utilisé pour
-l’exécution des dispositions relatives à la compensation des émissions de CO2 pour
-les carburants.
+pour carburants et combustibles liquides (Carbura) peuvent échanger des données
+pour l’exécution des dispositions relatives à la compensation des émissions de CO2
+pour les carburants.29
 Art. 135
 
 Adaptation des annexes
 
 Le DETEC adapte:
 
-28
+29
 
 40
 
@@ -3032,15 +3039,16 @@ e.
 
 l’annexe 11 selon l’augmentation du montant de la taxe (art. 94, al. 1).
 
-RS 641.611
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 23 oct. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 4479).
 
-Ordonnance sur le CO2
+641.711
+
+O sur le CO2
 
 Chapitre 12
 Section 1
 Art. 136
-
-641.711
 
 Dispositions finales
 Abrogation et modification du droit en vigueur
@@ -3049,31 +3057,31 @@ Abrogation du droit en vigueur
 Les ordonnances suivantes sont abrogées:
 1.
 
-ordonnance du 22 juin 2005 sur l’imputation du CO2 29;
+ordonnance du 22 juin 2005 sur l’imputation du CO2 30;
 
 2.
 
-ordonnance du 8 juin 2007 sur le CO230;
+ordonnance du 8 juin 2007 sur le CO231;
 
 3.
 
 ordonnance du DETEC du 27 septembre 2007 sur le registre national des
-échanges de quotas d’émission31;
+échanges de quotas d’émission32;
 
 4.
 
-ordonnance du 24 novembre 2010 sur la compensation du CO232;
+ordonnance du 24 novembre 2010 sur la compensation du CO233;
 
 5.
 
 ordonnance du 16 décembre 2011 sur la réduction des émissions de CO2 des
-voitures de tourisme33.
+voitures de tourisme34.
 
 Art. 137
 
 Modification du droit en vigueur
 
-…34
+…35
 
 Section 2
 
@@ -3105,12 +3113,12 @@ d’émissions réalisées en Suisse.
 
 temps que leurs crédits au sens de l’al. 1, let. b, soient convertis en attestations.
 
-29
 30
 31
 32
 33
 34
+35
 
 [RO 2005 3581, 2007 2915 art. 33, 2012 1195]
 [RO 2007 2915, 2009 5945, 2010 953 2167, 2011 17 art. 6 1945 3331 annexe 3 ch. 15,
@@ -3192,9 +3200,9 @@ un plan de suivi au sens de l’art. 51 au plus tard le 31 mai 2013.
 
 42
 
-Ordonnance sur le CO2
-
 641.711
+
+O sur le CO2
 
 2 Les entreprises qui, à l’entrée en vigueur de la présente ordonnance, exercent une
 
@@ -3210,7 +3218,7 @@ Art. 143
 Installations fixes non prises en compte dans le SEQE
 
 Outre les installations mentionnées à l’art. 43, al. 1, les installations fixes dont le but
-principal est l’élimination des déchets urbains au sens de l’art. 3, al. 1, OTD35 ne
+principal est l’élimination des déchets urbains au sens de l’art. 3, al. 1, OTD36 ne
 sont pas prises en compte jusqu’au 31 décembre 2014.
 Art. 144
 
@@ -3243,7 +3251,7 @@ la taxe sur le CO2 n’est pas remboursée.
 
 ne s’applique pas aux centrales visées par le champs d’application de
 l’arrêté fédéral du 23 mars 2007 concernant la compensation des émissions de CO2
-des centrales à cycles combinés alimentées au gaz36.
+des centrales à cycles combinés alimentées au gaz37.
 
 Art. 146
 
@@ -3253,8 +3261,8 @@ Remboursement de la taxe sur le CO2
 
 le CO2 si les conditions suivantes sont réunies:
 
-35
 36
+37
 
 a.
 
@@ -3292,7 +3300,7 @@ La présente ordonnance entre en vigueur le 1er janvier 2013.
 
 641.711
 
-Ordonnance sur le CO2
+O sur le CO2
 
 Annexe 1
 (art. 1, al. 2)
@@ -3466,14 +3474,14 @@ et de développement de la Suisse.
 
 3. Le ch. 1, let. a, ne s’applique pas:
 
-37
+38
 
 46
 
 a.
 
 aux certificats de réduction des émissions découlant de projets au sens de
-l’art. 12 du Protocole de Kyoto du 11 décembre 199737 enregistrés avant le
+l’art. 12 du Protocole de Kyoto du 11 décembre 199738 enregistrés avant le
 1er janvier 2013;
 
 b.
@@ -3484,7 +3492,7 @@ d’émissions réalisées avant le 1er janvier 2013.
 
 RS 0.814.011
 
-Ordonnance sur le CO2
+O sur le CO2
 
 641.711
 Annexe 3
@@ -3495,7 +3503,7 @@ l’objet d’attestations
 Aucune attestation n’est délivrée pour un projet de réduction des émissions réalisé
 en Suisse si les réductions d’émissions sont obtenues:
 
-38
+39
 
 a.
 
@@ -3514,7 +3522,7 @@ conseil;
 d.
 
 en ayant recours à des carburants provenant de matières premières renouvelables ne répondant pas aux exigences de la loi fédérale du 21 juin 1996 sur
-l’imposition des huiles minérales38 et des dispositions d’exécution pertinentes;
+l’imposition des huiles minérales39 et des dispositions d’exécution pertinentes;
 
 e.
 
@@ -3544,7 +3552,7 @@ Calcul des émissions de CO2 déterminantes
 1
 1.1
 
-Moteur à essence et boîte à vitesses manuelle39:
+Moteur à essence et boîte à vitesses manuelle40:
 CO2 = 0,047 m + 0,561 p + 56,621
 
 1.2
@@ -3573,7 +3581,7 @@ p:
 2
 
 masse combinée des émissions de CO2, exprimée en g/km
-poids à vide au sens de l’art. 7 OETV40, exprimé en kg,
+poids à vide au sens de l’art. 7 OETV41, exprimé en kg,
 de la voiture de tourisme en conditions de marche
 puissance maximale du moteur exprimée en kW
 
@@ -3581,9 +3589,9 @@ Valeur arrondie de la masse de CO2
 
 La masse combinée de CO2 est arrondie comme suit au chiffre entier le plus proche:
 
-39
-
 40
+
+41
 
 48
 
@@ -3604,9 +3612,9 @@ RS 741.41
 
 641.711
 
-Ordonnance sur le CO2
+O sur le CO2
 
-Annexe 541
+Annexe 542
 (art. 28, al. 1)
 
 Calcul de la valeur cible
@@ -3629,7 +3637,7 @@ a:
 
 0,0457 (coefficient angulaire de la droite de la valeur cible)
 
-m: poids à vide au sens de l’art. 7 OETV42, exprimé en kg, de la voiture de tourisme en conditions de marche
+m: poids à vide au sens de l’art. 7 OETV43, exprimé en kg, de la voiture de tourisme en conditions de marche
 Mi,t: poids à vide moyen, exprimé en kg, des voitures de tourisme de l’importateur i immatriculées pour la première fois durant l’année de référence
 Mt-2: poids à vide moyen, exprimé en kg, des voitures de tourisme immatriculées
 pour la première fois en Suisse durant l’avant-dernière année civile précédant l’année de référence
@@ -3651,8 +3659,8 @@ Le poids à vide moyen s’élevait aux valeurs suivantes pour les années indiq
 
 1493 kg
 
-41
 42
+43
 
 Mise à jour selon le ch. I de l’O du DETEC du 3 mai 2013, en vigueur depuis le
 1er juin 2013 (RO 2013 1343).
@@ -3722,15 +3730,14 @@ fours rotatifs ou dans d’autres types de fours avec une capacité de productio
 une capacité de production installée supérieure à 75 tonnes par jour;
 14. fabrication de matériau isolant en laine minérale à partir de verre, de roche
 ou de laitier, avec une capacité de fusion supérieure à 20 tonnes par jour;
-
+15. séchage ou calcination du plâtre ou fabrication de plaques de plâtre ou
+d’autres compositions à base de plâtre, lorsque des unités de combustion
 50
 
-Ordonnance sur le CO2
+O sur le CO2
 
 641.711
 
-15. séchage ou calcination du plâtre ou fabrication de plaques de plâtre ou
-d’autres compositions à base de plâtre, lorsque des unités de combustion
 d’une puissance calorifique totale de combustion supérieure à 20 MW sont
 exploitées;
 16. production de pâte à papier à partir du bois ou d’autres matières fibreuses;
@@ -3816,9 +3823,10 @@ d’électricité) injectés dans des réseaux régionaux de chauffage ou de ref
 
 52
 
-Ordonnance sur le CO2
-
 641.711
+
+O sur le CO2
+
 Annexe 8
 (art. 45, al. 1)
 
@@ -3940,7 +3948,7 @@ Acide adipique
 
 641.711
 
-Ordonnance sur le CO2
+O sur le CO2
 
 Produit
 
@@ -4025,7 +4033,7 @@ Impôts
 Coefficients d’adaptation
 
 Pour les secteurs et les sous-secteurs ne figurant pas dans l’annexe de la décision
-2010/2/UE43, les quantités calculées selon les règles fixées au ch. 1 sont multipliées
+2010/2/UE44, les quantités calculées selon les règles fixées au ch. 1 sont multipliées
 par les coefficients d’adaptation suivants:
 2.1
 
@@ -4059,7 +4067,7 @@ pour 2019: 0,3714
 
 pour 2020: 0,3
 
-43
+44
 
 56
 
@@ -4070,7 +4078,7 @@ directive 2003/87/CE du Parlement européen et du Conseil, la liste des secteurs
 
 641.711
 
-Ordonnance sur le CO2
+O sur le CO2
 
 Annexe 10
 (art. 86, al. 1, et 89, al. 2)
@@ -4158,7 +4166,7 @@ GPL
 1,63
 
 No du tarif
-des douanes44
+des douanes45
 
 2710. 1211
 
@@ -4174,7 +4182,7 @@ ex 2711
 à –161.5 °C
 à 0 °C, 1 bar
 
-44
+45
 
 RS 632.10, annexe
 
@@ -4227,13 +4235,13 @@ de 540 kg/m3
 
 Impôts
 
-Annexe 1145
+Annexe 1146
 (art. 94, al. 2)
 
 Tarif de la taxe sur le CO2 appliquée aux combustibles:
-36 francs par tonne de CO2
+60 francs par tonne de CO2
 No du tarif
-des douanes46
+des douanes47
 
 Désignation de la marchandise
 
@@ -4266,13 +4274,13 @@ Lignites, même agglomérés, sauf le jais:
 Cokes et semi-cokes, de houille, de lignite ou de tourbe,
 même agglomérés; charbon de cornue
 
-85.00
-85.00
-85.00
-85.00
-81.50
-81.50
-102.10
+141.60
+141.60
+141.60
+141.60
+135.60
+135.60
+170.40
 par 1000 l
 à 15 °C
 
@@ -4306,26 +4314,29 @@ contenant du biodiesel et autres que les déchets d’huiles:
 – – – – huiles de chauffage:
 – – – – – extra-légère
 
-84.20
-84.20
-84.20
-90.70
-95,50
+140.40
+140.40
+140.40
+151.20
+159.00
 par 1000 kg
 
 – – – – – moyenne et lourde
 
-45
 46
+47
 
 58
 
-Mise à jour selon la correction du 12 fév. 2013 (RO 2013 543).
+190.20
+
+Nouvelle teneur selon le ch. II de l’O du DETEC du 7 nov. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 3841).
 RS 632.10, annexe
 
-114,20
+641.711
 
-Ordonnance sur le CO2
+O sur le CO2
 
 No du tarif
 des douanes
@@ -4333,8 +4344,6 @@ des douanes
 1999
 
 Désignation de la marchandise
-
-641.711
 
 Montant de
 la taxe en francs
@@ -4345,12 +4354,12 @@ par 1000 l
 
 – – – – – gazole
 
-95,50
+159.00
 par 1000 kg
 
 – – – – – autres
 
-114,20
+190.20
 par 1000 l
 à 15 °C
 
@@ -4382,13 +4391,13 @@ Gaz naturel et autres hydrocarbures gazeux:
 – – autres:
 – – – autres
 
-94.10
+157.80
 
-41.50
-54.60
-63.10
-70.30
-70.30
+69.00
+91.20
+105.60
+117.20
+117.20
 par 1000 kg
 
 2190
@@ -4408,11 +4417,11 @@ de pétrole ou d’huiles de minéraux bitumineux:
 – – non calcinés
 – – calcinés
 
-92.10
-104.20
+153.60
+173.40
 
-104.60
-104.60
+174.00
+174.00
 par 1000 l
 à 15 °C
 
@@ -4424,12 +4433,10 @@ Biodiesel et ses mélanges, ne contenant pas d’huiles de
 pétrole ni de minéraux bitumineux ou en contenant moins
 de 70 % en poids:
 – destinés à d’autres usages (seulement part fossile)
-
-94.10
-
 Combustibles issus d’autres produits de base fossiles
 
-84.20
+157.80
+140.40
 
 59
 

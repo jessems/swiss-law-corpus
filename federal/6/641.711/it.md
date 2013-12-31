@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Ordinanza del 30 novembre 2012 sulla riduzione delle emissioni di CO<sub>2</sub> (Ordinanza sul CO<sub>2</sub>)"
 lang: "it"
-version: "2013-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20130601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20130601-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sulla riduzione delle emissioni di CO2
 641.711
 
 (Ordinanza sul CO2)
-del 30 novembre 2012 (Stato 1° giugno 2013)
+del 30 novembre 2012 (Stato 1° gennaio 2014)
 
 Il Consiglio federale svizzero,
 vista la legge del 23 dicembre 20111 sul CO2 (legge sul CO2),
@@ -618,7 +618,25 @@ Automobili con motori alimentati con gas naturale
 
 Per le automobili con motori alimentati esclusivamente o parzialmente con gas
 naturale, l’UFE riduce il valore delle emissioni di CO2 determinanti della percentuale corrispondente alla quota di biocarburante contenuta nella miscela di gas.
+
+8
+9
+10
+11
+12
+
+RS 741.41
+RS 741.511
+Cfr. nota all’art. 2 lett. a n. 1.
+RS 741.511
+RS 741.41
+
+9
+
+641.711
 Art. 27
+
+Imposte
 
 Innovazioni ecologiche
 
@@ -627,27 +645,6 @@ Innovazioni ecologiche
 tiene conto delle riduzioni delle emissioni di CO2 conseguite grazie
 all’impiego di tecnologie innovative nella misura in cui sono riconosciute secondo
 l’articolo 12 del regolamento (CE) n. 443/200913.
-
-8
-9
-10
-11
-12
-13
-
-RS 741.41
-RS 741.511
-Cfr. nota all’art. 2 lett. a n. 1.
-RS 741.511
-RS 741.41
-Regolamento (CE) n. 443/2009 del Parlamento europeo e del Consiglio, del 23 apr. 2009,
-che definisce i livelli di prestazione in materia di emissioni delle autovetture nuove
-
-9
-
-641.711
-
-Imposte
 
 2 L’importatore deve fornire la prova della riduzione delle emissioni di CO2 sulla
 base del COC.
@@ -690,7 +687,24 @@ che un tale importo sia dovuto.
 3 Per quanto concerne la fatturazione e l’incasso, l’UFE è competente per i grandi
 
 importatori e l’USTRA per i piccoli importatori.
+
+13
+
+14
+
+10
+
+Regolamento (CE) n. 443/2009 del Parlamento europeo e del Consiglio, del 23 apr. 2009,
+che definisce i livelli di prestazione in materia di emissioni delle autovetture nuove
+nell’ambito dell’approccio comunitario integrato finalizzato a ridurre le emissioni di CO2
+dei veicoli leggeri, versione secondo GU L 140 del 5.6.2009, pag. 1.
+Cfr. nota all’art. 27 cpv. 1.
+
+Ordinanza sul CO2
+
 Art. 30
+
+641.711
 
 Procedura per i costruttori
 
@@ -701,19 +715,6 @@ tori di automobili in Svizzera devono trasmettere all’USTRA i dati di cui all�
 2 Per ogni automobile immatricolata per la prima volta, l’UFE calcola singolarmente
 un’eventuale sanzione sulla base dei dati dell’approvazione del tipo o dell’esame
 singolo.
-
-14
-
-10
-
-nell’ambito dell’approccio comunitario integrato finalizzato a ridurre le emissioni di CO2
-dei veicoli leggeri, versione secondo GU L 140 del 5.6.2009, pag. 1.
-Cfr. nota all’art. 27 cpv. 1.
-
-Ordinanza sul CO2
-
-641.711
-
 3 Prima della prima immatricolazione il costruttore deve versare l’importo della
 
 sanzione, ammesso che un tale importo sia dovuto, al servizio competente per
@@ -768,7 +769,12 @@ Decisione
 
 Se l’importatore o il costruttore contesta la fattura o la fattura finale, l’UFE può
 decidere la sanzione.
+11
+
+641.711
 Art. 36
+
+Imposte
 
 Garanzie
 
@@ -776,13 +782,6 @@ Garanzie
 
 acconto o della fattura finale, l’UFE può decidere che da quel momento fino al
 pagamento completo dei suoi debiti sia trattato alla stregua di un piccolo importatore.
-
-11
-
-641.711
-
-Imposte
-
 2 Se ritiene che il pagamento della sanzione o degli interessi sia a rischio, l’UFE può
 
 esigere dall’importatore una garanzia in forma di deposito in denaro o di garanzia
@@ -829,9 +828,6 @@ Imprese tenute a partecipare
 1 Un’impresa è tenuta a partecipare al sistema di scambio di quote di emissioni
 
 (SSQE) se esercita un’attività menzionata nell’allegato 6.
-2 Un’impresa che avvia un’attività secondo l’allegato 6 lo notifica all’UFAM al più
-
-tardi tre mesi dopo l’avvio dell’attività.
 
 15
 
@@ -841,9 +837,12 @@ RS 725.13
 
 Ordinanza sul CO2
 
-Art. 41
-
 641.711
+
+2 Un’impresa che avvia un’attività secondo l’allegato 6 lo notifica all’UFAM al più
+
+tardi tre mesi dopo l’avvio dell’attività.
+Art. 41
 
 Deroga all’obbligo di partecipare
 
@@ -906,26 +905,21 @@ di riduzione delle emissioni che un’impresa deve consegnare annualmente alla
 Confederazione, non sono considerati gli impianti fissi negli ospedali.
 2 L’impresa può chiedere che inoltre non siano considerati i seguenti impianti fissi:
 
-16
-
 a.
 
 gli impianti destinati esclusivamente alla ricerca, allo sviluppo e alla prova
 di nuovi prodotti e processi;
 
+13
+
+641.711
 b.
+
+Imposte
 
 gli impianti destinati principalmente allo smaltimento dei rifiuti speciali
 secondo l’articolo 3 capoverso 2 dell’ordinanza tecnica del 10 dicembre
 199016 sui rifiuti (OTR).
-
-RS 814.600
-
-13
-
-641.711
-
-Imposte
 
 3 Per i combustibili utilizzati negli impianti fissi non considerati la tassa sul CO2 non
 
@@ -978,7 +972,17 @@ assegna una quantità a un prezzo fisso. Il prezzo fisso corrisponde all’esito
 dei diritti di emissione di cui al capoverso 1.
 4 L’UFAM può commissionare le aste a organizzazioni private.
 
+16
+
+14
+
+RS 814.600
+
+Ordinanza sul CO2
+
 Art. 48
+
+641.711
 
 Certificati di riduzione delle emissioni
 
@@ -987,17 +991,11 @@ Certificati di riduzione delle emissioni
 può consegnare è calcolato come segue:
 a.
 
-14
-
 per gli impianti fissi contemplati nel SSQE già nel periodo 2008–2012:
 l’11 per cento del quintuplo dei diritti di emissione assegnati annualmente in
-
-Ordinanza sul CO2
-
-641.711
-
 media in questo periodo; vengono dedotti i certificati di riduzione delle
 emissioni computati in questo lasso di tempo;
+
 b.
 
 per gli impianti fissi e le emissioni di gas serra rimanenti: il 4,5 per cento
@@ -1052,16 +1050,16 @@ Piano di monitoraggio
 
 piano di monitoraggio al più tardi tre mesi dopo la scadenza del termine di notifica
 di cui all’articolo 40 capoverso 2.
-2 L’impresa
-
-che partecipa al SSQE su domanda sottopone per approvazione
-all’UFAM un piano di monitoraggio al più tardi tre mesi dopo la scadenza del termine della domanda di cui all’articolo 42 capoverso 2.
-
 15
 
 641.711
 
 Imposte
+
+2 L’impresa
+
+che partecipa al SSQE su domanda sottopone per approvazione
+all’UFAM un piano di monitoraggio al più tardi tre mesi dopo la scadenza del termine della domanda di cui all’articolo 42 capoverso 2.
 
 3 Il piano di monitoraggio deve stabilire in che modo l’impresa assicura che:
 
@@ -1119,6 +1117,9 @@ Obbligo di notifica in caso di cambiamenti all’interno di un’impresa
 SSQE
 
 L’impresa SSQE notifica senza indugio all’UFAM:
+
+16
+
 a.
 
 qualsiasi cambiamento che potrebbe incidere sull’assegnazione dei diritti di
@@ -1128,7 +1129,11 @@ b.
 
 qualsiasi modifica delle informazioni di contatto.
 
+Ordinanza sul CO2
+
 Art. 54
+
+641.711
 
 Compiti dei Cantoni
 
@@ -1136,13 +1141,6 @@ Compiti dei Cantoni
 
 cui agli articoli 40 capoverso 2 e 53 e se le informazioni trasmesse sono complete e
 comprensibili.
-
-16
-
-Ordinanza sul CO2
-
-641.711
-
 2 L’UFAM mette a disposizione dei Cantoni le informazioni che servono a tale
 
 scopo.
@@ -1191,20 +1189,19 @@ scambio di quote di emissioni (Registro dello scambio di quote di emissioni).
 2 Le imprese e le persone che intendono scambiare diritti di emissione e certificati di
 
 riduzione delle emissioni devono avere un conto personale.
+
+17
+
+641.711
 Art. 58
+
+Imposte
 
 Apertura del conto
 
 1 Le imprese e le persone di cui all’articolo 57 devono presentare una domanda di
 
 apertura del conto all’UFAM.
-
-17
-
-641.711
-
-Imposte
-
 2 La domanda deve contenere:
 
 a.
@@ -1275,7 +1272,6 @@ iscritti nel Registro dello scambio di quote di emissioni.
 2 Le modifiche relative all’effettivo dei diritti di emissione e dei certificati di ridu-
 
 zione delle emissioni sono valide solamente se sono iscritte nel Registro dello scambio di quote di emissioni.
-
 18
 
 Ordinanza sul CO2
@@ -1842,19 +1838,7 @@ finanziari o di fondi ottenuti dai supplementi secondo l’articolo 15b della le
 3 Per il computo delle riduzioni delle emissioni conseguite mediante investimenti
 
 secondo il capoverso 1 lettera b, sono determinanti le emissioni medie di CO2 generate dalla produzione di energia elettrica in Svizzera.
-
-17
-18
-
-RS 814.600
-RS 730.0
-
-25
-
-641.711
 Art. 84
-
-Imposte
 
 Contratto di compensazione
 
@@ -1863,17 +1847,26 @@ Contratto di compensazione
 
 a.
 
+17
+18
+
 i requisiti posti alle misure di compensazione;
 
+RS 814.600
+RS 730.0
+
+25
+
+641.711
 b.
+c.
+d.
+
+Imposte
 
 le prescrizioni relative ai rapporti sull’evoluzione delle emissioni di CO2 della centrale;
 le prescrizioni relative ai rapporti sulle misure di compensazione adottate dal
 gestore della centrale in Svizzera e all’estero;
-
-c.
-d.
-
 i dettagli della pena convenzionale sotto forma di una prestazione in denaro
 che il gestore della centrale deve fornire qualora le emissioni di CO2 non
 vengano compensate conformemente al contratto.
@@ -1923,6 +1916,11 @@ Deroga all’obbligo di compensazione in caso di piccole quantità
 1 L’obbligo di cui all’articolo 86 capoverso 1 non si applica alle persone che nei tre
 
 anni precedenti hanno immesso in consumo quantità di carburanti la cui utilizzazione energetica comporta emissioni inferiori a 1000 tonnellate di CO2 l’anno.
+2 La deroga all’obbligo di compensazione dura fino all’inizio dell’anno in cui le
+
+emissioni di CO2, prodotte dall’utilizzazione energetica della quantità di carburante
+immessa in consumo, sono superiori a 1000 tonnellate di CO2.
+
 19
 
 26
@@ -1931,13 +1929,9 @@ RS 641.61
 
 Ordinanza sul CO2
 
-641.711
-
-2 La deroga all’obbligo di compensazione dura fino all’inizio dell’anno in cui le
-
-emissioni di CO2, prodotte dall’utilizzazione energetica della quantità di carburante
-immessa in consumo, sono superiori a 1000 tonnellate di CO2.
 Art. 88
+
+641.711
 
 Raggruppamenti di compensazione
 
@@ -1994,17 +1988,7 @@ la consegna di attestati per le riduzioni delle emissioni conseguite in Svizzera
 misura corrispondente alle riduzioni delle emissioni comprovate. Non sono considerate le riduzioni delle emissioni riconducibili esclusivamente al versamento di aiuti
 finanziari o di fondi ottenuti dai supplementi secondo l’articolo 15b della legge del
 26 giugno 199820 sull’energia.
-
-20
-
-RS 730.0
-
-27
-
-641.711
 Art. 91
-
-Imposte
 
 Adempimento dell’obbligo di compensazione
 
@@ -2016,6 +2000,17 @@ compensazione entro il 1° giugno dell’anno successivo.
 2 Per l’adempimento dell’obbligo di compensazione dell’anno 2020 sono computate
 
 esclusivamente le riduzioni delle emissioni conseguite quell’anno.
+
+20
+
+RS 730.0
+
+27
+
+641.711
+
+Imposte
+
 3 Le riduzioni delle emissioni conseguite attraverso progetti condotti autonomamen-
 
 te devono essere comprovate sulla base di un rapporto di monitoraggio conforme ai
@@ -2050,11 +2045,6 @@ Art. 93
 Oggetto della tassa
 
 Sono sottoposte alla tassa sul CO2 la produzione, l’estrazione e l’importazione di:
-
-21
-
-28
-
 a.
 
 carbone;
@@ -2064,17 +2054,15 @@ b.
 altri combustibili secondo l’articolo 2 capoverso 1 della legge sul CO2, purché siano assoggettati all’imposta sugli oli minerali conformemente alla
 legge federale del 21 giugno 199621 sull’imposizione degli oli minerali.
 
-RS 641.61
-
-Ordinanza sul CO2
-
 Art. 94
-
-641.711
 
 Aliquota della tassa
 
 1 L’aliquota della tassa è aumentata come segue:
+
+21
+
+28
 
 a.
 
@@ -2085,14 +2073,24 @@ cento di quelle del 1990;
 b.
 
 a partire dal 1° gennaio 2016:
-1. a 72 franchi per tonnellata di CO2, se nel 2014 le emissioni di CO2
-derivanti dai combustibili sono state superiori al 76 per cento di quelle
-del 1990,
-2. a 84 franchi per tonnellata di CO2, se nel 2014 le emissioni di CO2
-derivanti dai combustibili sono state superiori al 78 per cento di quelle
-del 1990;
+
+RS 641.61
+
+Ordinanza sul CO2
+
+1.
+2.
 
 c.
+
+641.711
+
+a 72 franchi per tonnellata di CO2, se nel 2014 le emissioni di CO2
+derivanti dai combustibili sono state superiori al 76 per cento di quelle
+del 1990,
+a 84 franchi per tonnellata di CO2, se nel 2014 le emissioni di CO2
+derivanti dai combustibili sono state superiori al 78 per cento di quelle
+del 1990;
 
 a partire dal 1° gennaio 2018:
 1. a 96 franchi per tonnellata di CO2, se nel 2016 le emissioni di CO2
@@ -2142,12 +2140,7 @@ c.
 le imprese con impegno di riduzione (art. 31 cpv. 1 lett. b della legge sul
 CO2).
 
-29
-
-641.711
 Art. 97
-
-Imposte
 
 Domanda di restituzione per imprese esentate dalla tassa sul CO2
 
@@ -2163,6 +2156,12 @@ l’elenco dettagliato delle tasse sul CO2 versate;
 b.
 
 le fatture relative alle tasse sul CO2 versate;
+
+29
+
+641.711
+
+Imposte
 
 c.
 
@@ -2230,19 +2229,20 @@ Periodicità della restituzione per utilizzo a scopo non energetico
 3 Non sussiste più alcun diritto alla restituzione per combustibili che oltre due anni
 
 prima della presentazione della domanda sono stati utilizzati a scopo non energetico.
-30
-
-Ordinanza sul CO2
-
 Art. 101
-
-641.711
 
 Conservazione dei giustificativi
 
 Tutti i giustificativi necessari per la restituzione devono essere conservati per un
 periodo di cinque anni e devono essere presentati, su richiesta, all’AFD.
+
+30
+
+Ordinanza sul CO2
+
 Art. 102
+
+641.711
 
 Importo minimo ed emolumento sull’importo della restituzione
 
@@ -2296,12 +2296,6 @@ Accordo programmatico
 1 In base alle informazioni di cui all’articolo 105, l’UFAM e l’UFE concludono con
 
 il Cantone un accordo programmatico volto ad accordare l’aiuto finanziario globale.
-31
-
-641.711
-
-Imposte
-
 2 Oggetto dell’accordo programmatico sono in particolare:
 
 a.
@@ -2315,6 +2309,11 @@ la prestazione del Cantone;
 c.
 
 il contributo globale erogato dalla Confederazione;
+31
+
+641.711
+
+Imposte
 
 d.
 
@@ -2367,9 +2366,6 @@ Resoconto e verifica
 
 Cantone presenta annualmente all’UFAM un resoconto sull’utilizzazione
 dell’aiuto finanziario globale. Il resoconto contiene informazioni riguardanti:
-
-32
-
 a.
 
 le riduzioni di emissioni realizzate complessivamente e suddivise per singolo
@@ -2387,11 +2383,9 @@ d.
 
 gli investimenti indotti.
 
-Ordinanza sul CO2
-
-641.711
-
 2 L’UFAM verifica a campione:
+
+32
 
 a.
 
@@ -2400,6 +2394,10 @@ l’esecuzione dei singoli provvedimenti;
 b.
 
 l’utilizzazione dell’aiuto finanziario globale.
+
+Ordinanza sul CO2
+
+641.711
 
 3 Il Cantone mette a disposizione, su richiesta, dell’UFAM i documenti necessari per
 
@@ -2463,20 +2461,22 @@ mutuo.
 
 ai sensi della legge federale dell’8 novembre 193423 sulle banche o da un altro
 idoneo mutuante.
+3 La fideiussione può assicurare del tutto o in parte il mutuo garantito. Può ammon-
+
+tare a tre milioni di franchi al massimo.
+
 22
+23
 
 RS 616.1
+RS 952.0
 
 33
 
 641.711
+Art. 115
 
 Imposte
-
-3 La fideiussione può assicurare del tutto o in parte il mutuo garantito. Può ammon-
-
-tare a tre milioni di franchi al massimo.
-Art. 115
 
 Garanzia della fideiussione
 
@@ -2550,11 +2550,7 @@ Finanziamento
 sioni.
 3 La somma delle fideiussioni non può mai superare i 500 milioni di franchi.
 
-23
-
 34
-
-RS 952.0
 
 Ordinanza sul CO2
 
@@ -2811,8 +2807,8 @@ Art. 132
 
 Indennizzo per le spese d’esecuzione
 
-L’indennizzo per le spese d’esecuzione ammonta al 2,2 per cento dei proventi della
-tassa sul CO2 (proventi). Qualora aumentino i proventi, il DATEC, d’intesa con il
+L’indennizzo per le spese d’esecuzione ammonta all’1,7 per cento dei proventi della
+tassa sul CO2 (proventi).28 Qualora aumentino i proventi, il DATEC, d’intesa con il
 Dipartimento federale delle finanze, riduce adeguatamente la percentuale.
 Art. 133
 
@@ -2824,21 +2820,26 @@ so, in particolare presso le imprese SSQE, le imprese con impegno di riduzione, 
 imprese e le persone soggette al pagamento della tassa nonché le imprese e le persone che presentano una domanda di restituzione della tassa sul CO2.
 2 Su richiesta devono essere forniti alle autorità esecutive:
 
-38
-
 a.
+
+28
+
+38
 
 tutte le informazioni rilevanti ai fini dell’esecuzione della presente ordinanza;
 
-b.
-
-tutti i libri contabili, i documenti commerciali, i dati elettronici e gli atti rilevanti ai fini dell’esecuzione della presente ordinanza.
+Nuovo testo giusta il n. I dell’O del DATEC del 7 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3841).
 
 Ordinanza sul CO2
 
-Art. 134
+b.
 
 641.711
+
+tutti i libri contabili, i documenti commerciali, i dati elettronici e gli atti rilevanti ai fini dell’esecuzione della presente ordinanza.
+
+Art. 134
 
 Trattamento dei dati
 
@@ -2869,19 +2870,17 @@ d.
 l’UFAM trasmette all’AFD i dati necessari alla restituzione della tassa sul
 CO2.
 
-2 Il sistema informatico comune dell’AFD e dell’Organizzazione svizzera di scorte
+2 La Direzione generale delle dogane e l’Organizzazione svizzera di scorte obbliga-
 
-obbligatorie per carburanti e combustibili liquidi di cui all’articolo 2 dell’ordinanza
-del 20 novembre 199628 sull’imposizione degli oli minerali può essere utilizzato per
-l’esecuzione delle disposizioni relative alla compensazione delle emissioni di CO2
-dei carburanti.
+torie per carburanti e combustibili liquidi (Carbura) possono scambiarsi i dati necessari per l’esecuzione delle disposizioni relative alla compensazione delle emissioni
+di CO2 dei carburanti.29
 Art. 135
 
 Adeguamento degli allegati
 
 Il DATEC adegua:
 
-28
+29
 
 a.
 
@@ -2906,7 +2905,8 @@ e.
 l’allegato 11: proporzionalmente all’aumento dell’aliquota della tassa
 (art. 94 cpv. 1).
 
-RS 641.611
+Nuovo testo giusta il n. 1 dell’all. all’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4479).
 
 39
 
@@ -2923,32 +2923,32 @@ Diritto previgente: abrogazione
 Le seguenti ordinanze sono abrogate:
 1.
 
-ordinanza del 22 giugno 200529 sul computo delle riduzioni delle emissioni
+ordinanza del 22 giugno 200530 sul computo delle riduzioni delle emissioni
 di CO2;
 
 2.
 
-ordinanza dell’8 giugno 200730 sul CO2;
+ordinanza dell’8 giugno 200731 sul CO2;
 
 3.
 
-ordinanza del DATEC del 27 settembre 200731 relativa al Registro nazionale
+ordinanza del DATEC del 27 settembre 200732 relativa al Registro nazionale
 dello scambio di quote di emissioni;
 
 4.
 
-ordinanza del 24 novembre 201032 sulla compensazione del CO2;
+ordinanza del 24 novembre 201033 sulla compensazione del CO2;
 
 5.
 
-ordinanza del 16 dicembre 201133 sulla riduzione delle emissioni di CO2
+ordinanza del 16 dicembre 201134 sulla riduzione delle emissioni di CO2
 delle automobili.
 
 Art. 137
 
 Modifica del diritto vigente
 
-…34
+…35
 
 Sezione 2: Disposizioni transitorie
 Art. 138
@@ -2977,12 +2977,12 @@ le altre imprese e persone: in attestati per le riduzioni di emissioni conseguit
 
 crediti di cui al capoverso 1 lettera b siano convertiti in attestati.
 
-29
 30
 31
 32
 33
 34
+35
 
 40
 
@@ -3076,7 +3076,7 @@ Impianti fissi non considerati nel SSQE
 
 Oltre agli impianti menzionati nell’articolo 43 capoverso 1, fino al 31 dicembre
 2014 anche gli impianti fissi il cui scopo principale è lo smaltimento di rifiuti urbani
-secondo l’articolo 3 capoverso 1 OTR35 non sono considerati.
+secondo l’articolo 3 capoverso 1 OTR36 non sono considerati.
 Art. 144
 
 Impegno di riduzione delle emissioni di gas serra
@@ -3106,7 +3106,7 @@ la tassa sul CO2 non è restituita.
 
 2 Il capoverso 1 non si applica alle centrali previste nel campo d’applicazione del
 
-decreto federale del 23 marzo 200736 sull’obbligo di compensazione delle emissioni
+decreto federale del 23 marzo 200737 sull’obbligo di compensazione delle emissioni
 di CO2 per le centrali a ciclo combinato.
 Art. 146
 
@@ -3129,8 +3129,8 @@ partecipazione al SSQE dal 2013.
 di determinazione di un impegno di riduzione è respinta, l’impresa deve rendere gli
 importi restituiti provvisoriamente, compresi gli interessi.
 
-35
 36
+37
 
 42
 
@@ -3321,12 +3321,12 @@ rifiuto del computo.
 
 3 Il numero 1 lettera a non si applica ai seguenti certificati:
 
-37
+38
 
 a.
 
 certificati di riduzione delle emissioni nell’ambito di progetti secondo
-l’articolo 12 del Protocollo di Kyoto dell’11 dicembre 199737 registrati prima del 1° gennaio 2013;
+l’articolo 12 del Protocollo di Kyoto dell’11 dicembre 199738 registrati prima del 1° gennaio 2013;
 
 b.
 
@@ -3349,7 +3349,7 @@ sono rilasciati attestati
 Per i progetti di riduzione delle emissioni realizzati in Svizzera non sono rilasciati
 attestati se le riduzioni delle emissioni sono conseguite mediante:
 
-38
+39
 
 46
 
@@ -3369,7 +3369,7 @@ attività di ricerca e sviluppo o informazione e consulenza;
 d.
 
 l’impiego di carburanti provenienti da materie prime rinnovabili che non
-soddisfano i requisiti della legge federale del 21 giugno 199638 sull’imposizione degli oli minerali e delle relative disposizioni d’esecuzione;
+soddisfano i requisiti della legge federale del 21 giugno 199639 sull’imposizione degli oli minerali e delle relative disposizioni d’esecuzione;
 
 e.
 
@@ -3396,7 +3396,7 @@ Calcolo delle emissioni di CO2 determinanti
 
 1.1
 
-Motore a benzina e cambio a comando manuale39:
+Motore a benzina e cambio a comando manuale40:
 CO2 = 0,047 m + 0,561 p + 56,621
 
 1.2
@@ -3427,16 +3427,16 @@ p:
 
 massa combinata delle emissioni di CO2 in g/km
 peso a vuoto del veicolo in prontezza di marcia in kg secondo
-l’articolo 7 OETV40
+l’articolo 7 OETV41
 potenza massima del motore in kW
 
 Arrotondamento della massa di CO2
 
 La massa di CO2 combinato è arrotondata come segue:
 
-39
-
 40
+
+41
 
 a.
 
@@ -3458,7 +3458,7 @@ RS 741.41
 
 Imposte
 
-Allegato 541
+Allegato 542
 (art. 28 cpv. 1)
 
 Calcolo dell’obiettivo
@@ -3482,7 +3482,7 @@ a:
 0,0457 (coefficiente angolare della retta del valore auspicato)
 
 m: peso a vuoto del veicolo in prontezza di marcia in kg secondo l’articolo 7
-OETV42
+OETV43
 Mi,t: peso a vuoto medio in kg delle automobili dell’importatore i immatricolate
 per la prima volta nell’anno di riferimento
 Mt-2:peso a vuoto medio in kg delle automobili immatricolate per la prima volta
@@ -3494,9 +3494,9 @@ Peso a vuoto medio
 
 Il peso a vuoto medio era nel:
 
-41
-
 42
+
+43
 
 48
 
@@ -3874,7 +3874,7 @@ Ordinanza sul CO2
 Fattori di adeguamento
 
 Per i settori e i sottosettori non menzionati nell’allegato della decisione
-2010/2/UE43, le quantità calcolate secondo il numero 1 sono moltiplicate per i seguenti fattori di adeguamento:
+2010/2/UE44, le quantità calcolate secondo il numero 1 sono moltiplicate per i seguenti fattori di adeguamento:
 2.1
 
 per il 2013: 0,8
@@ -3907,7 +3907,7 @@ per il 2019: 0,3714
 
 per il 2020: 0,3
 
-43
+44
 
 Decisione 2010/2/UE della Commissione, del 24 dic. 2009, che determina, a norma della
 direttiva 2003/87/CE del Parlamento europeo e del Consiglio, un elenco dei settori e dei
@@ -3926,7 +3926,7 @@ Allegato 10
 
 Carburanti le cui emissioni di CO2 devono essere compensate
 Voce della tariffa
-doganale44
+doganale45
 
 2710. 1211
 ex 2710. 1211
@@ -4025,9 +4025,9 @@ a 15 °C
 a –161.5 °C
 a 0 °C, 1 bar
 
-44
+45
 
-RS 632.10, all.
+RS 632.10, All.
 
 56
 
@@ -4049,13 +4049,13 @@ a un potere calorifico a una densità*
 
 Ordinanza sul CO2
 
-Allegato 1145
+Allegato 1146
 (art. 94 cpv. 2)
 
 Tariffa della tassa sul CO2 sui combustibili:
-36 franchi per tonnellata di CO2
+60 franchi per tonnellata di CO2
 Voce della tariffa
-doganale46
+doganale47
 
 Designazione della merce
 
@@ -4089,13 +4089,13 @@ Ligniti, anche agglomerate, escluso il giavazzo:
 Coke e semi-coke di carbon fossile, di lignite o di torba,
 anche agglomerati; carbone di storta
 
-85.00
-85.00
-85.00
-85.00
-81.50
-81.50
-102.10
+141.60
+141.60
+141.60
+141.60
+135.60
+135.60
+170.40
 ogni 1000 l
 a 15 °C
 
@@ -4129,33 +4129,33 @@ residui di oli:
 – – – – oli per il riscaldamento:
 – – – – – extraleggeri
 
-84.20
-84.20
-84.20
-90.70
-95.50
+140.40
+140.40
+140.40
+151.20
+159.00
 ogni 1000 kg
 
-1999
-
-45
+– – – – – medi e pesanti
 
 46
 
-– – – – – medi e pesanti
-– – – – altri distillati e prodotti:
+47
 
-114.20
+190.20
 
-Aggiornato dalla correzione del 12 feb. 2013 (RU 2013 543).
-RS 632.10, all.
+Nuovo testo giusta il n. II dell’O del DATEC del 7 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3841).
+RS 632.10, All.
 
 57
 
 641.711
 
 Voce della tariffa
-doganale46
+doganale
+
+1999
 
 Imposte
 
@@ -4163,17 +4163,19 @@ Designazione della merce
 
 Aliquota della
 tassa in fr.
+
+– – – – altri distillati e prodotti:
 ogni 1000 l
 a 15 °C
 
 – – – – – gasolio
 
-95.50
+159.00
 ogni 1000 kg
 
 – – – – – altri
 
-114.20
+190.20
 ogni 1000 l
 a 15 °C
 
@@ -4205,13 +4207,13 @@ Gas di petrolio e altri idrocarburi gassosi:
 – – altri:
 – – – altri
 
-94.10
+157.80
 
-41.50
-54.60
-63,10
-70.30
-70.30
+69.00
+91.20
+105.60
+117.20
+117.20
 ogni 1000 kg
 
 2190
@@ -4231,11 +4233,11 @@ di petrolio o di minerali bituminosi:
 – – non calcinato
 – – calcinato
 
-92.10
-104.20
+153.60
+173.40
 
-104.60
-104.60
+174.00
+174.00
 ogni 1000 l
 a 15 °C
 
@@ -4251,5 +4253,5 @@ di petrolio o di minerali bituminosi:
 – destinati ad altri usi (soltanto quota fossile)
 Combustibili derivanti da altre materie prime fossili
 
-94.10
-84.20
+157.80
+140.40

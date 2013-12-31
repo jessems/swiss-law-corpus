@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Verordnung vom 30. November 2012 über die Reduktion der CO<sub>2</sub>-Emissionen (CO<sub>2</sub>-Verordnung)"
 lang: "de"
-version: "2013-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20130601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20130601-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 641.711
 
 (CO2-Verordnung)
-vom 30. November 2012 (Stand am 1. Juni 2013)
+vom 30. November 2012 (Stand am 1. Januar 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf das CO2-Gesetz vom 23. Dezember 20111 (CO2-Gesetz),
@@ -144,10 +144,9 @@ nung berechtigten Unternehmen und Personen anrechnen lassen.
 2
 
 Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates vom 5. Sept. 2007 zur
-Schaffung eines Rahmens für die Genehmigung von Kraftfahrzeugen und
-Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen
-Einheiten für diese Fahrzeuge (Rahmenrichtlinie), ABl. L 263 vom 9.10.2007, S. 1;
-zuletzt geändert durch Verordnung (EU) Nr. 678/2011, ABl. L 185 vom 15.7.2011, S. 30.
+Schaffung eines Rahmens für die Genehmigung von Kraftfahrzeugen und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für
+diese Fahrzeuge (Rahmenrichtlinie), ABl. L 263 vom 9.10.2007, S. 1; zuletzt geändert
+durch Verordnung (EU) Nr. 678/2011, ABl. L 185 vom 15.7.2011, S. 30.
 
 641.711
 
@@ -694,7 +693,6 @@ Sanktion nach Artikel 13 des CO2-Gesetzes zu entrichten, sofern eine solche gesc
 3 Für die Rechnungsstellung und das Inkasso ist bei Grossimporteuren das BFE und
 
 bei Kleinimporteuren das ASTRA zuständig.
-
 Art. 30
 
 Verfahren für Hersteller
@@ -707,8 +705,8 @@ oder Einzelprüfung dem ASTRA die Daten nach Artikel 24 Absatz 1 einzureichen.
 migung oder der Einzelprüfung für jeden erstmals in Verkehr gesetzten Personenwagen einzeln.
 3 Vor dem erstmaligen Inverkehrsetzen hat der Hersteller die Sanktion, sofern eine
 
-solche geschuldet ist, der für das Inkasso zuständigen Stelle nach Artikel 29
-Absatz 3 zu entrichten.
+solche geschuldet ist, der für das Inkasso zuständigen Stelle nach Artikel 29 Absatz 3 zu entrichten.
+
 13
 
 10
@@ -733,12 +731,10 @@ Art. 32
 
 Zahlungsfrist für Grossimporteure
 
-1 Der
+1 Der Grossimporteur hat die Sanktion unter Berücksichtigung der geleisteten An-
 
-Grossimporteur hat die Sanktion unter Berücksichtigung der geleisteten
-Anzahlungen nach Artikel 33 innert 30 Tagen nach Erhalt der Schlussrechnung zu
+zahlungen nach Artikel 33 innert 30 Tagen nach Erhalt der Schlussrechnung zu
 entrichten.
-
 2 Eine allfällige Rückerstattung erfolgt innerhalb der gleichen Frist.
 
 Art. 33
@@ -936,11 +932,9 @@ Art. 45
 
 Maximal zur Verfügung stehende Menge der Emissionsrechte
 
-1 Das
+1 Das BAFU berechnet die jährlich für die Gesamtheit der EHS-Unternehmen ma-
 
-BAFU berechnet die jährlich für die Gesamtheit der EHS-Unternehmen
-maximal zur Verfügung stehende Menge der Emissionsrechte nach Anhang 8.
-
+ximal zur Verfügung stehende Menge der Emissionsrechte nach Anhang 8.
 2 Es behält jährlich 5 Prozent dieser Emissionsrechte zurück, um sie neuen Markt-
 
 teilnehmern und EHS-Unternehmen mit einer wesentlichen Kapazitätserweiterung
@@ -969,8 +963,7 @@ Versteigerung von Emissionsrechten
 regelmässig an die EHS-Unternehmen.
 2 Es kann die Versteigerung bei Verdacht auf Wettbewerbsabreden oder unzulässige
 
-Verhaltensweisen marktbeherrschender Unternehmen abbrechen, ohne einen
-Zuschlag zu erteilen.
+Verhaltensweisen marktbeherrschender Unternehmen abbrechen, ohne einen Zuschlag zu erteilen.
 3 An EHS-Unternehmen, die nur wenige Emissionsrechte benötigen, vergibt das
 
 BAFU Emissionsrechte zu einem Festpreis. Der Festpreis entspricht dem Ergebnis
@@ -1013,8 +1006,7 @@ Art. 49
 onsminderungszertifikate, die das EHS-Unternehmen abgeben kann, wird mit Wirkung ab Beginn des Folgejahres neu berechnet, wenn:
 a.
 
-eine physische Änderung mindestens einer ortsfesten Anlage zu einer
-wesentlichen Erweiterung oder Verringerung der installierten Produktionskapazität oder Feuerungswärmeleistung führt;
+eine physische Änderung mindestens einer ortsfesten Anlage zu einer wesentlichen Erweiterung oder Verringerung der installierten Produktionskapazität oder Feuerungswärmeleistung führt;
 
 b.
 
@@ -1433,8 +1425,7 @@ am Stand der im Unternehmen verwendeten Technik;
 
 c.
 
-an den bereits realisierten treibhausgaswirksamen Massnahmen sowie an
-deren Wirkung;
+an den bereits realisierten treibhausgaswirksamen Massnahmen sowie an deren Wirkung;
 
 d.
 
@@ -1745,14 +1736,11 @@ der Umfang der Emissionsverminderungen nach Artikel 71, die jedes Unternehmen an
 
 e.
 
-die Menge der Emissionsminderungszertifikate, die jedes Unternehmen
-abgibt;
+die Menge der Emissionsminderungszertifikate, die jedes Unternehmen abgibt;
 
 f.
 
-die Menge der Gutschriften nach Artikel 138 Absatz 1 Buchstabe b, die
-jedes Unternehmen an die Erfüllung der Verminderungsverpflichtung
-anrechnen lässt;
+die Menge der Gutschriften nach Artikel 138 Absatz 1 Buchstabe b, die jedes Unternehmen an die Erfüllung der Verminderungsverpflichtung anrechnen lässt;
 
 g.
 
@@ -2816,11 +2804,15 @@ Art. 132
 
 Aufwandsentschädigung
 
-Die Entschädigung für den Vollzugsaufwand beträgt 2,2 Prozent der Einnahmen aus
-der CO2-Abgabe (Einnahmen). Das UVEK reduziert den Prozentsatz bei einer
+Die Entschädigung für den Vollzugsaufwand beträgt 1,7 Prozent der Einnahmen aus
+der CO2-Abgabe (Einnahmen).27 Das UVEK reduziert den Prozentsatz bei einer
 Erhöhung der Einnahmen im Einvernehmen mit dem Eidgenössischen Finanzdepartement angemessen.
+27
 
 38
+
+Fassung gemäss Ziff. I der V des UVEK vom 7. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3841).
 
 641.711
 
@@ -2878,17 +2870,17 @@ d.
 das BAFU der EZV die Daten, die für die Rückerstattung der CO2-Abgabe
 erforderlich sind.
 
-2 Das gemeinsame EDV-System der EZV und der Schweizerischen Pflichtlageror-
+2 Die Oberzolldirektion und die Schweizerische Pflichtlagerorganisation für flüssige
 
-ganisation für flüssige Treib- und Brennstoffe nach Artikel 2 der Mineralölsteuerverordnung vom 20. November 199627 kann für den Vollzug der Bestimmungen
-über die Kompensation der CO2-Emissionen von Treibstoffen verwendet werden.
+Treib- und Brennstoffe (Carbura) können Daten für den Vollzug der Bestimmungen
+über die Kompensation der CO2-Emissionen von Treibstoffen austauschen.28
 Art. 135
 
 Anpassung der Anhänge
 
 Das UVEK passt an:
 
-27
+28
 
 a.
 
@@ -2902,7 +2894,8 @@ c.
 
 Anhang 5 Ziffer 3: zur Festlegung des durchschnittlichen Leergewichts der
 jeweils im Jahr zuvor erstmals in Verkehr gesetzten Personenwagen;
-SR 641.611
+Fassung gemäss Anhang Ziff. 1 der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4479).
 
 39
 
@@ -2928,29 +2921,29 @@ Aufhebung bisherigen Rechts
 Folgende Verordnungen werden aufgehoben:
 1.
 
-CO2-Anrechnungsverordnung vom 22. Juni 200528;
+CO2-Anrechnungsverordnung vom 22. Juni 200529;
 
 2.
 
-CO2-Verordnung vom 8. Juni 200729;
+CO2-Verordnung vom 8. Juni 200730;
 
 3.
 
-Verordnung des UVEK vom 27. September 200730 über das nationale Emissionshandelsregister;
+Verordnung des UVEK vom 27. September 200731 über das nationale Emissionshandelsregister;
 
 4.
 
-CO2-Kompensationsverordnung vom 24. November 201031;
+CO2-Kompensationsverordnung vom 24. November 201032;
 
 5.
 
-Verordnung vom 16. Dezember 201132 über die Verminderung der CO2Emissionen von Personenwagen.
+Verordnung vom 16. Dezember 201133 über die Verminderung der CO2Emissionen von Personenwagen.
 
 Art. 137
 
 Änderung bisherigen Rechts
 
-…33
+…34
 
 2. Abschnitt: Übergangsbestimmungen
 Art. 138
@@ -2961,12 +2954,12 @@ Umwandlung nicht verwendeter Emissionsrechte
 
 am 30. Juni 2014 umgewandelt:
 
-28
 29
 30
 31
 32
 33
+34
 
 40
 
@@ -3082,7 +3075,7 @@ Im EHS nicht berücksichtigte ortsfeste Anlagen
 
 Zusätzlich zu den in Artikel 43 Absatz 1 erwähnten Anlagen werden bis zum
 31. Dezember 2014 auch ortsfeste Anlagen, deren Hauptzweck die Entsorgung von
-Siedlungsabfällen nach Artikel 3 Absatz 1 TVA34 ist, nicht berücksichtigt.
+Siedlungsabfällen nach Artikel 3 Absatz 1 TVA35 ist, nicht berücksichtigt.
 Art. 144
 
 Verpflichtung zur Verminderung der Treibhausgasemissionen
@@ -3111,7 +3104,7 @@ die CO2-Abgabe wird nicht zurückerstattet.
 
 2 Absatz 1 gilt nicht für Kraftwerke gemäss dem Geltungsbereich des Bundesbe-
 
-schlusses vom 23. März 200735 über die Kompensation der CO2-Emissionen von
+schlusses vom 23. März 200736 über die Kompensation der CO2-Emissionen von
 Gaskombikraftwerken.
 Art. 146
 
@@ -3121,8 +3114,8 @@ Rückerstattung der CO2-Abgabe
 
 Unternehmen:
 
-34
 35
+36
 
 42
 
@@ -3287,9 +3280,7 @@ Nicht anrechenbare Emissionsverminderungen im Ausland
 1. Folgende Emissionsminderungszertifikate werden nicht angerechnet:
 a.
 
-Zertifikate über Emissionsverminderungen, die nicht in einem der am
-wenigsten entwickelten Länder (Least Developed Countries, LDC) gemäss
-Liste der Organisation der Vereinten Nationen (UNO) erzielt wurden;
+Zertifikate über Emissionsverminderungen, die nicht in einem der am wenigsten entwickelten Länder (Least Developed Countries, LDC) gemäss Liste der Organisation der Vereinten Nationen (UNO) erzielt wurden;
 
 b.
 
@@ -3326,11 +3317,11 @@ der Anrechnung gebieten.
 
 3. Ziffer 1 Buchstabe a gilt nicht für:
 
-36
+37
 
 a.
 
-Emissionsminderungszertifikate aus Projekten nach Artikel 12 des KyotoProtokolls vom 11. Dezember 199736, die vor dem 1. Januar 2013 registriert
+Emissionsminderungszertifikate aus Projekten nach Artikel 12 des KyotoProtokolls vom 11. Dezember 199737, die vor dem 1. Januar 2013 registriert
 wurden;
 
 b.
@@ -3353,7 +3344,7 @@ Emissionsverminderungen im Inland,
 für die keine Bescheinigungen ausgestellt werden
 Für ein Projekt zur Emissionsverminderung im Inland werden keine Bescheinigungen ausgestellt, wenn die Emissionsverminderungen erzielt werden durch:
 
-37
+38
 
 46
 
@@ -3371,7 +3362,7 @@ Forschung und Entwicklung oder Information und Beratung;
 
 d.
 
-den Einsatz von Treibstoffen aus erneuerbaren Rohstoffen, die den Anforderungen des Mineralölsteuergesetzes vom 21. Juni 199637 und der dazugehörigen Ausführungsvorschriften nicht entsprechen;
+den Einsatz von Treibstoffen aus erneuerbaren Rohstoffen, die den Anforderungen des Mineralölsteuergesetzes vom 21. Juni 199638 und der dazugehörigen Ausführungsvorschriften nicht entsprechen;
 
 e.
 
@@ -3399,7 +3390,7 @@ Berechnung der massgebenden CO2-Emissionen
 
 1.1
 
-Benzinmotor und Getriebe mit Handschaltung38:
+Benzinmotor und Getriebe mit Handschaltung39:
 CO2 = 0,047 m + 0,561 p + 56,621
 
 1.2
@@ -3428,7 +3419,7 @@ p:
 2
 
 kombinierte Masse der CO2-Emissionen in g/km
-Leergewicht des Personenwagens nach Artikel 7 VTS39 über die
+Leergewicht des Personenwagens nach Artikel 7 VTS40 über die
 technischen Anforderungen an Strassenfahrzeuge in fahrbereitem
 Zustand in kg
 Motorhöchstleistung in kW
@@ -3437,8 +3428,8 @@ Rundung der CO2-Masse
 
 Die kombinierte CO2-Masse wird wie folgt auf die nächste ganze Zahl gerundet:
 
-38
 39
+40
 
 a.
 
@@ -3458,7 +3449,7 @@ SR 741.41
 
 Steuern
 
-Anhang 540
+Anhang 541
 (Art. 28 Abs. 1)
 
 Berechnung der Zielvorgabe
@@ -3482,10 +3473,9 @@ a:
 
 0,0457 (Steigung der Zielwertgerade)
 
-m: Leergewicht des Personenwagens nach Artikel 7 VTS41 über die technischen
+m: Leergewicht des Personenwagens nach Artikel 7 VTS42 über die technischen
 Anforderungen an Strassenfahrzeuge in fahrbereitem Zustand in kg
-Mi,t: durchschnittliches Leergewicht der im Referenzjahr erstmals in Verkehr
-gesetzten Personenwagen des Importeurs i in kg
+Mi,t: durchschnittliches Leergewicht der im Referenzjahr erstmals in Verkehr gesetzten Personenwagen des Importeurs i in kg
 Mt-2:durchschnittliches Leergewicht der in der Schweiz im vorletzten Kalenderjahr vor dem Referenzjahr erstmals in Verkehr gesetzten Personenwagen in
 kg
 
@@ -3506,8 +3496,8 @@ Das durchschnittliche Leergewicht betrug im Jahr:
 
 1493 kg
 
-40
 41
+42
 
 48
 
@@ -3572,8 +3562,7 @@ von über 50 t pro Tag;
 12. Herstellung von Glas einschließlich Glasfasern mit einer Schmelzkapazität
 von über 20 t pro Tag;
 13. Herstellung von keramischen Erzeugnissen wie Dachziegeln, Ziegelsteinen,
-feuerfesten Steinen, Fliesen, Steinzeug oder Porzellan durch Brennen mit
-einer installierten Produktionskapazität von über 75 t pro Tag;
+feuerfesten Steinen, Fliesen, Steinzeug oder Porzellan durch Brennen mit einer installierten Produktionskapazität von über 75 t pro Tag;
 14. Herstellung von Dämmmaterial aus Mineralwolle unter Verwendung von
 Glas, Stein oder Schlacke mit einer Schmelzkapazität von über 20 t pro Tag;
 
@@ -3877,7 +3866,7 @@ CO2-Verordnung
 
 Anpassungsfaktoren
 
-Für Sektoren und Teilsektoren, die nicht im Anhang des Beschlusses 2010/2/EU42
+Für Sektoren und Teilsektoren, die nicht im Anhang des Beschlusses 2010/2/EU43
 aufgeführt sind, werden die nach Ziffer 1 berechneten Mengen mit den folgenden
 Anpassungsfaktoren multipliziert:
 2.1
@@ -3912,7 +3901,7 @@ für das Jahr 2019: 0,3714
 
 für das Jahr 2020: 0,3
 
-42
+43
 
 Beschluss 2010/2/EU der Kommission vom 24. Dez. 2009 zur Festlegung eines Verzeichnisses der Sektoren und Teilsektoren, von denen angenommen wird, dass sie einem
 erheblichen Risiko einer Verlagerung von CO2-Emissionen ausgesetzt sind, gemäss der
@@ -3930,7 +3919,7 @@ Anhang 10
 (Art. 86 Abs. 1 und 89 Abs. 2)
 
 Treibstoffe, deren CO2-Emissionen kompensiert werden müssen
-Zolltarifnummer43
+Zolltarifnummer44
 
 2710. 1211
 ex 2710. 1211
@@ -4031,7 +4020,7 @@ bei 15 °C
 bei –161.5 °C
 bei 0 °C, 1 bar
 
-43
+44
 
 SR 632.10 Anhang
 
@@ -4065,12 +4054,12 @@ von 540 kg/m3
 CO2-Verordnung
 
 641.711
-Anhang 1144
+Anhang 1145
 (Art. 94 Abs. 2)
 
 Tarif der CO2-Abgabe auf Brennstoffen:
-36 Franken pro Tonne CO2
-Zolltarifnummer45 Warenbezeichnung
+60 Franken pro Tonne CO2
+Zolltarifnummer46 Warenbezeichnung
 
 Abgabesatz
 Fr.
@@ -4100,13 +4089,13 @@ Braunkohle, auch agglomeriert, ausgenommen Jett:
 Koks und Schwelkoks, aus Steinkohle, Braunkohle oder
 Torf, auch agglomeriert; Retortenkohle
 
-85.00
-85.00
-85.00
-85.00
-81.50
-81.50
-102.10
+141.60
+141.60
+141.60
+141.60
+135.60
+135.60
+170.40
 je 1000 l
 bei 15 °C
 
@@ -4140,47 +4129,51 @@ als Ölabfälle:
 – – – – Heizöle zu Feuerungszwecken:
 – – – – – extraleicht
 
-84.20
-84.20
-84.20
-90.70
-95.50
+140.40
+140.40
+140.40
+151.20
+159.00
 je 1000 kg
 
-1999
-
-44
-45
-
 – – – – – mittel und schwer
-– – – – andere Destillate und Produkte:
 
-114.20
+45
+46
 
-Bereinigt gemäss Berichtigung vom 12. Febr. 2013 (AS 2013 543).
+190.20
+
+Fassung gemäss Ziff. II der V des UVEK vom 7. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3841).
 SR 632.10 Anhang
 
 57
 
 641.711
 
+Zolltarifnummer
+
+1999
+
 Steuern
 
-Zolltarifnummer45 Warenbezeichnung
+Warenbezeichnung
 
 Abgabesatz
 Fr.
+
+– – – – andere Destillate und Produkte:
 je 1000 l
 bei 15 °C
 
 – – – – – Gasöl
 
-95.50
+159.00
 je 1000 kg
 
 – – – – – andere
 
-114.20
+190.20
 je 1000 l
 bei 15 °C
 
@@ -4212,13 +4205,13 @@ Erdgas und andere gasförmige Kohlenwasserstoffe:
 – – andere:
 – – – andere
 
-94.10
+157.80
 
-41.50
-54.60
-63.10
-70.30
-70.30
+69.00
+91.20
+105.60
+117.20
+117.20
 je 1000 kg
 
 2190
@@ -4238,11 +4231,11 @@ Erdölen oder Ölen aus bituminösen Mineralien:
 – – nicht calciniert
 – – calciniert
 
-92.10
-104.20
+153.60
+173.40
 
-104.60
-104.60
+174.00
+174.00
 je 1000 l
 bei 15 °C
 
@@ -4259,5 +4252,5 @@ weniger als 70 %:
 – zu anderen Zwecken (nur fossiler Anteil)
 Brennstoffe aus anderen fossilen Ausgangsstoffen
 
-94.10
-84.20
+157.80
+140.40
