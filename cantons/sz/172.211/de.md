@@ -3,23 +3,18 @@ jurisdiction: "SZ"
 number: "172.211"
 title: "Vollzugsverordnung zum Steuergesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/83308/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83310/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16868"
 format: "pdf"
 ---
 
 172.211
-Vollzugsverordnung zum Steuergesetz (VVStG)
-
-1
-
+Vollzugsverordnung zum Steuergesetz (VVStG) 1
 (Vom 22. Mai 2001)
-
 Der Regierungsrat des Kantons Schwyz,
 gestützt auf §§ 15 Abs. 4, 27 Abs. 2, 32 Abs. 3, 41 Abs. 2, 122 Abs. 2 und
 142 Abs. 3 des Steuergesetzes vom 9. Februar 2000 (StG),2
-
 beschliesst:
 I. Allgemeine Bestimmungen
 §1
@@ -40,6 +35,7 @@ Geschlechter.
 Die Stellung eingetragener Partnerinnen und Partner im Sinne des
 eidgenössischen Partnerschaftsgesetzes4 entspricht in dieser Verordnung
 derjenigen von Ehegatten.
+
 II. Besteuerung der natürlichen Personen
 §3
 
@@ -51,6 +47,8 @@ dem der Kinderabzug gemäss § 35 Abs. 1 Buchstabe c StG zusteht.
 
 2. Personengemeinschaften (§§ 10 Abs. 1 und 11 Abs. 2 StG)
 
+1
+
 Einfache Gesellschaften, Kollektiv- und Kommanditgesellschaften, die infolge
 anhaltender Ungewissheit über die Beteiligungsverhältnisse als selbstständige
 Steuersubjekte besteuert werden, haben keinen Anspruch auf die Sozialabzüge
@@ -61,9 +59,8 @@ die Erbfolge.
 3
 Selbstständig besteuerte Personengemeinschaften haben gegenüber der Veranlagungsbehörde eine Vertretung zu bezeichnen. Im Unterlassungsfall gelten amtliche Mitteilungen an die Gemeinschaft als rechtsgültig eröffnet, wenn sie einem
 handlungsfähigen Gesellschafter bzw. Erben zugestellt wurden.
-1
 
-SRSZ 1.2.2011
+SRSZ 1.2.2014
 
 1
 
@@ -73,13 +70,13 @@ SRSZ 1.2.2011
 3. Besteuerung nach dem Aufwand (§ 15 StG)
 
 1
+
 Für die Festlegung des steuerbaren Einkommens wird die Verordnung über die
 Besteuerung nach dem Aufwand bei der direkten Bundessteuer5 sinngemäss angewendet.
 2
 Das steuerbare Vermögen wird unter Berücksichtigung des dem Aufwand entsprechenden steuerbaren Einkommens festgelegt. Es entspricht wenigstens dem
 Gesamtbetrag, der sich aus den in § 15 Abs. 2 StG erwähnten Vermögenswerten
 ergibt.
-
 §6
 
 4. Bewertung der Naturalbezüge (§ 17 Abs. 2 StG)
@@ -92,13 +89,6 @@ StG)
 a) Überführung vom Geschäfts- ins Privatvermögen
 
 Überführungen vom Geschäfts- ins Privatvermögen sind zum Verkehrswert abzurechnen.
-2
-Bezüglich land- und forstwirtschaftlicher Liegenschaften (Boden, Ökonomieund falls mitverpachtet Wohngebäude), die den Bestimmungen der landwirtschaftlichen Pachtgesetzgebung unterstehen, kann die steuerpflichtige Person
-als Überführungswert den aktuellen Ertragswert beantragen. Der Überführungswert entspricht jedoch mindestens dem Einkommenssteuerwert. Mit dem Antrag
-hat die steuerpflichtige Person ihr Einverständnis zu einer Nachbesteuerung zu
-erklären für den Fall, dass bei einer späteren Veräusserung ein höherer Erlös erzielt wird oder eine Umnutzung stattfindet.
-1
-
 §87
 
 b) Verweis auf Bundessteuerrecht
@@ -116,21 +106,21 @@ f) der Liquidationsgewinnbesteuerung bei definitiver Aufgabe der selbstständige
 6. Erträge aus beweglichem Vermögen (§ 21 StG)
 
 1
+
 Hinsichtlich der Einkünfte aus der Veräusserung oder Rückzahlung von Obligationen mit überwiegender Einmalverzinsung gelten die Ausführungsvorschriften
 des Bundessteuerrechts.
-
 2
-
-172.211
 Die Rückzahlung von Grundkapital, das aus Reserven liberiert wurde (Gratisaktien und Gratisnennwerterhöhungen), ist im Zeitpunkt der Rückzahlung zu besteuern.
-2
-
 § 10
 
 7. Erträge aus unbeweglichem Vermögen (§ 22 StG)
 
 Für die Anwendung des Abzugs bei dauerhafter räumlicher Unternutzung der
 selbstbewohnten Liegenschaft gelten die Ausführungsvorschriften des Bundessteuerrechts.
+
+2
+
+172.211
 § 11
 
 8. Einkünfte aus Vorsorge (§ 23 StG)
@@ -143,6 +133,7 @@ Selbstvorsorge gelten die Ausführungsvorschriften des Bundessteuerrechts.
 a) Fahrkosten (§ 27 Abs. 1 Buchstabe a StG)
 
 1
+
 Als notwendige Kosten für Fahrten zwischen Wohn- und Arbeitsstätte können
 die Abonnementskosten der öffentlichen Verkehrsmittel abgezogen werden,
 wenn die Entfernung zwischen Wohnung und Arbeitsplatz mehr als ein Kilometer
@@ -165,21 +156,15 @@ in der Regel nicht angerechnet werden.
 Der Abzug für Fahrkosten zum Zwecke der Verpflegung ist auf die Höhe der abzugsfähigen Mehrkosten bei auswärtiger Verpflegung gemäss § 13 beschränkt.
 5
 Voraussetzung für den Abzug von Fahrkosten ist, dass diese nicht vom Arbeitgeber getragen oder rückerstattet werden.
-
 § 13
 
 b) Mehrkosten für auswärtige Verpflegung (§ 27 Abs. 1
 Buchstabe b StG)
 
 1
+
 Mehrkosten für Verpflegung können nach den für die direkte Bundessteuer
 massgebenden Pauschalansätzen abgezogen werden:
-
-SRSZ 1.2.2011
-
-3
-
-172.211
 a) wenn die steuerpflichtige Person wegen grosser Entfernung zwischen Wohnund Arbeitsstätte oder wegen kurzer Essenspause eine Hauptmahlzeit nicht
 zu Hause einnehmen kann;
 b) bei durchgehender Schicht- oder Nachtarbeit.
@@ -187,11 +172,18 @@ b) bei durchgehender Schicht- oder Nachtarbeit.
 Nur der halbe Abzug ist zulässig, wenn die Verpflegung in einem Personalrestaurant des Arbeitgebers eingenommen werden kann oder durch einen angemessenen Beitrag des Arbeitgebers verbilligt wird.
 3
 Der Schichtarbeit ist die gestaffelte oder unregelmässige Arbeitszeit gleichgestellt, wenn beide Hauptmahlzeiten nicht zur üblichen Zeit zu Hause eingenommen werden können.
+
+SRSZ 1.2.2014
+
+3
+
+172.211
 § 14
 
 c) Auswärtiger Wochenaufenthalt (§ 27 Abs. 1 Buchstabe c StG)
 
 1
+
 Steuerpflichtige mit auswärtigem Arbeitsort, denen die alltägliche Rückkehr an
 den steuerrechtlichen Wohnsitz nicht möglich ist oder nicht zugemutet werden
 kann, können die notwendigen Mehrkosten für den auswärtigen Aufenthalt abziehen.
@@ -204,23 +196,23 @@ ein Zimmer abziehbar.
 4
 Als notwendige Fahrkosten sind abziehbar die Kosten der regelmässigen Heimkehr an den steuerlichen Wohnsitz sowie die Fahrkosten zwischen auswärtiger
 Unterkunft und Arbeitsstätte gemäss § 12.
-
 § 15
 
 d) Besondere Berufskosten von Expatriates (§ 27 StG)
 
 1
+
 Vorübergehend in der Schweiz tätige leitende Angestellte und Spezialisten (Expatriates) können zusätzlich zu den in den §§ 12 und 13 geregelten besondere
 Berufskosten in Abzug bringen.
 2
 Die bundessteuerliche Expatriates-Verordnung8 findet sinngemäss Anwendung.
-
 § 16
 
 10. Kosten des Privatvermögens
 a) Pauschale für die Verwaltung und Verwahrung von Wertschriften (§ 32 Abs. 3 Buchstabe a StG)
 
 1
+
 Für die Verwaltung und Verwahrung von Wertschriften und Guthaben durch
 Drittpersonen können pauschal 3 Promille des Steuerwerts, maximal 6000 Franken, abgezogen werden.
 2
@@ -228,10 +220,6 @@ Werden höhere Abzüge geltend gemacht, sind grundsätzlich sowohl die tatsächl
 sich bei Belastung einer Pauschalgebühr durch die Drittperson die Aufteilung in
 abzugsfähige und nicht abzugsfähige Kosten nicht nachweisen, kann die Pauschale von 3 Promille über das betragliche Maximum von Abs. 1 hinaus in Abzug gebracht werden, sofern die bezahlte Pauschalgebühr mindestens 3 Promille
 beträgt und betragsmässig nachgewiesen wird.
-
-4
-
-172.211
 § 17
 
 b) Liegenschaftskosten (§ 32 Abs. 2 und 3 Buchstabe b StG)
@@ -246,6 +234,10 @@ a) Berufliche Vorsorge und gebundene Selbstvorsorge
 (§ 33 Abs. 1 Buchstaben d und e StG)
 
 Hinsichtlich der Abzüge für die berufliche Vorsorge und die gebundene Selbstvorsorge gelten die Ausführungsvorschriften des Bundessteuerrechts.
+
+4
+
+172.211
 § 19 9
 
 b) Krankheits- und Unfallkosten sowie behinderungsbedingte
@@ -258,6 +250,7 @@ Hinsichtlich der Abzüge für Krankheits- und Unfallkosten sowie behinderungsbed
 a) Kinderabzug (§ 35 Abs. 1 Buchstaben c und d StG)
 
 1
+
 Bei Kindern unter gemeinsamer Sorge nicht gemeinsam besteuerter Eltern
 steht der Kinderabzug jenem Elternteil zu, der für das Kind Unterhaltsbeiträge
 gemäss § 33 Abs. 1 Buchstabe c StG erhält. Werden keine Unterhaltsbeiträge
@@ -270,7 +263,6 @@ tatsächlichen Betreuung des Kindes hat.
 Bei volljährigen, in Ausbildung stehenden Kindern kommt der Kinderabzug
 jenem Elternteil zu, der mehr als die Hälfte des gesamten Unterhalts des Kindes
 trägt.
-
 § 21
 
 b) Abzug für Alleinerziehende (§ 35 Abs. 1 Buchstabe e StG)
@@ -282,18 +274,13 @@ auf den Kinderabzug von § 35 Abs. 1 Buchstabe c StG hat.
 
 13. Einkommenssteuersatz (§ 36 StG)
 
+1
+
 Der Einkommenssteuersatz nach § 36 Abs. 1 StG wird auf vier Dezimalstellen
 gerundet.
 2
 Der prozentuale Umfang von Beteiligungsrechten gemäss § 36 Abs. 3 StG
 berechnet sich nach den Ausführungsvorschriften des Bundessteuerrechts.
-1
-
-SRSZ 1.2.2011
-
-5
-
-172.211
 § 23 12
 
 14. Rentensatz (§ 37 StG)
@@ -305,6 +292,8 @@ eine lebenslängliche Rente umzurechnen sind.
 
 15. Steuerfreies Vermögen (§ 40 Abs. 4 StG)
 
+1
+
 Zum Hausrat gehören die Gegenstände, die zur üblichen Einrichtung einer
 Wohnung gehören und tatsächlich Wohnzwecken dienen, namentlich Möbel,
 Teppiche, Bilder, Küchen- und Gartengeräte, Geschirr, Bücher sowie Geräte der
@@ -315,14 +304,19 @@ Alltags, namentlich Kleider, Schmuck, Sportgeräte, Foto- und Filmapparate.
 3
 Nicht zum Hausrat oder zu den persönlichen Gebrauchsgegenständen zählen
 namentlich Motorfahrzeuge, Boote, Flugzeuge, Reitpferde, wertvolle Kunstgegenstände und Sammlungen.
-1
 
+SRSZ 1.2.2014
+
+5
+
+172.211
 § 25 13
 
 16. Bewertung des Vermögens
 a) Wertpapiere, Beteiligungsrechte und Forderungen (§ 44 StG)
 
 1
+
 Der Verkehrswert von Wertpapieren und Forderungen wird wie folgt bestimmt:
 a) für kotierte Wertpapiere gilt vorbehältlich Buchstabe b der Börsenkurs am
 Bemessungsstichtag;
@@ -341,15 +335,11 @@ Gesellschaft versteuerte stille Reserven, haben die Gesellschafter zudem ihren
 Anteil an den Reserven zu versteuern. Liegenschaften sind zu dem für die Vermögensbesteuerung massgebenden Wert zu berücksichtigen.
 3
 Stammeinlagen bei Gesellschaften mit beschränkter Haftung und Genossenschaftsanteile sind wie nicht kotierte Wertpapiere zu bewerten.
-
 § 26
 
 b) Kunstgegenstände und Sammlungen
 
-Zur Wertbestimmung von Kunstgegenständen und Sammlungen ist der Versicherungswert heranzuziehen, soweit nicht von der steuerpflichtigen Person nach6
-
-172.211
-gewiesen wird oder andere Anhaltspunkte dafür vorhanden sind, dass die
+Zur Wertbestimmung von Kunstgegenständen und Sammlungen ist der Versicherungswert heranzuziehen, soweit nicht von der steuerpflichtigen Person nachgewiesen wird oder andere Anhaltspunkte dafür vorhanden sind, dass die
 Versicherungssumme nicht dem Verkehrswert entspricht.
 § 27
 
@@ -365,15 +355,19 @@ a) Verweis auf Bundessteuerrecht
 Soweit keine abweichenden kantonalen Vorschriften bestehen, gelten die Ausführungsvorschriften des Bundessteuerrechts zur zeitlichen Bemessung bei der
 einjährigen Gegenwartsbesteuerung sinngemäss.
 § 29
+1
 
 b) Wechsel zwischen Quellensteuerpflicht und ordentlicher
 Veranlagung (§§ 53 Abs. 1 und 2 und 87 Abs. 2 StG)
 
-1
 Heiratet eine an der Quelle besteuerte Person eine Person, die dem ordentlichen Veranlagungsverfahren unterliegt, wird das neu ordentlich zu besteuernde
 Einkommen für die erste gemeinsame Veranlagung ab Beginn des folgenden
 Monats wie bei einem Zuzug aus dem Ausland erfasst.
+6
+
+172.211
 2
+
 Steuerpflichtige Personen, die nach einer Scheidung oder Trennung von einem
 ordentlich besteuerten Ehegatten der Besteuerung an der Quelle unterstehen,
 werden für die angebrochene Steuerperiode bis zum Monatsende nach dem
@@ -398,11 +392,7 @@ und 85 StG);
 d) Umstrukturierungen sowie Ersatzbeschaffungen von Beteiligungen (§§ 67
 und 68 Abs. 1a StG).
 § 31 15
-SRSZ 1.2.2011
 
-7
-
-172.211
 IV. Organisation und Verfahren
 § 32
 
@@ -414,6 +404,8 @@ sind.
 
 2. Kantonale Steuerkommission (§ 126 StG)
 
+1
+
 Der Regierungsrat bezeichnet die Ersatzmitglieder aus der Verwaltung, die den
 Präsidenten der Steuerkommission bei Verhinderung zu vertreten haben.
 2
@@ -421,7 +413,12 @@ Der Vorsteher des Finanzdepartementes ernennt die Sekretäre der Steuerkommissio
 3
 Im Übrigen konstituiert sich die Steuerkommission selbst. Sie ist beschlussfähig, wenn die absolute Mehrheit der Mitglieder mitwirkt. Die Abteilungen sind
 beschlussfähig, wenn alle Mitglieder mitwirken. Bei Verhinderung eines Mitgliedes bezeichnet der Präsident der Steuerkommission ein Ersatzmitglied. Das Weitere regelt der Regierungsrat in einer separaten Weisung.
-1
+
+SRSZ 1.2.2014
+
+7
+
+172.211
 
 § 34
 
@@ -434,6 +431,8 @@ der ersten Aufforderung oder in einer nachfolgenden Mahnung ausdrücklich erwäh
 § 36 17
 
 5. Amtshilfe bei Steuerdomizil in mehreren Kantonen (§ 131 StG)
+
+1
 
 Unterliegt eine steuerpflichtige Person mit Wohnsitz oder Sitz im Kanton auf
 Grund wirtschaftlicher Zugehörigkeit auch in anderen Kantonen der Steuerpflicht, teilt die kantonale Steuerverwaltung ihre Steuerveranlagung einschliesslich der interkantonalen Steuerausscheidung und allfälliger Abweichungen gegenüber der Steuererklärung kostenlos den Steuerbehörden der anderen Kantone
@@ -448,22 +447,17 @@ c) für die erste Steuerperiode, wenn eine der Besteuerung nach § 93 StG
 unterliegende Person nach einem Wechsel des steuerrechtlichen Wohnsitzes
 bzw. Aufenthalts aus einem anderen Kanton am Ende der Steuerperiode
 ihren steuerrechtlichen Wohnsitz oder Aufenthalt im Kanton hat.
-1
-
-8
-
-172.211
 § 37
 
 6. Aktenführung (§§ 134 und 135 StG)
 
 1
+
 Die Steuerbehörden erstellen über wesentliche Amtshandlungen, die
 aktenmässig keinen anderweitigen Niederschlag finden, eine kurze Aktennotiz.
 2
 Eingaben und Kopien der ausgehenden Briefe und Verfügungen sind in den
 Steuerakten geordnet aufzubewahren.
-
 § 38
 
 7. Akteneinsicht (§ 134 StG)
@@ -471,24 +465,43 @@ Steuerakten geordnet aufzubewahren.
 Die Akteneinsicht wird in der Regel durch Auflage der verlangten Akten bei der
 kantonalen Steuerverwaltung gewährt. Im Übrigen erlässt das Finanzdepartement die notwendigen Weisungen.
 § 39 18
+1
 
 8. Zustellungen im Steuererklärungsverfahren (§ 136 StG)
 
-1
 Steueramtliche Mahnungen, Strafverfügungen und andere Anordnungen infolge
 Nichteinreichens der Steuererklärung oder Einreichens einer mangelhaften Steuererklärung sind der steuerpflichtigen Person zuzustellen.
+
+8
+
+172.211
 2
+
 Die Zustellung erfolgt an einen vertraglichen Vertreter, wenn bis zum Bearbeitungszeitpunkt eine schriftliche Vollmacht bei der zuständigen Behörde unaufgefordert eingereicht wurde. Vorbehalten bleiben die Zustellung amtlicher Sendungen bei Personengemeinschaften nach § 4 Abs. 3 und die Rücksendung an den
 nichtunterzeichnenden Ehegatten gemäss § 49 Abs. 3.
 3
 Vertragliche Vertreter können unter Verwendung eines amtlichen Vollmachtformulars die Zustellung sämtlicher Korrespondenz inklusive Steuererklärung
 und Rechnung an sich verlangen.
+§ 39a 19
 
+8a. Unzustellbarkeit (§ 137 Abs. 2 StG)
+
+1
+
+Unterlässt es die steuerpflichtige Person mit unbekanntem Aufenthalt oder mit
+Wohnsitz oder Sitz im Ausland auf Aufforderung hin, eine Zustelladresse oder
+Vertretung in der Schweiz zu bezeichnen, kann eine Verfügung oder ein
+Entscheid ohne Publikation im Amtsblatt rechtswirksam durch Ablage in die
+Akten eröffnet werden.
+2
+Davon ausgenommen sind Steuerstrafsachen.
 § 40
 
 9. Steuererklärung im ordentlichen Veranlagungsverfahren
 a) Aufforderung zur Einreichung der Steuererklärung
 (§ 142 Abs. 1 StG)
+
+1
 
 Das Steuererklärungsverfahren wird sowohl durch persönliche Zustellung der
 Steuererklärungsformulare an die steuerpflichtigen Personen als auch durch
@@ -504,21 +517,16 @@ hatte. Für Steuerpflichtige ohne steuerrechtlichen Wohnsitz oder Aufenthalt im
 Kanton ist diejenige Gemeinde zuständig, in der sich am Ende der Steuerperiode
 der grösste Teil der steuerbaren Werte befand. Im Übrigen erlässt die kantonale
 Steuerverwaltung die notwendigen Weisungen.
-1
-
-SRSZ 1.2.2011
-
-9
-
-172.211
 § 41
 
 b) Fehlende Zustellung der Steuererklärung (§ 142 Abs. 1 StG)
 
 Wer kein Steuererklärungsformular erhält, hat ein solches zu verlangen.
-§ 42 19
+§ 42 20
 
 c) Amtliche Steuererklärung (§ 142 Abs. 2 StG)
+
+1
 
 Personen, die im Kanton nur auf Grund wirtschaftlicher Zugehörigkeit
 steuerpflichtig sind, können an Stelle der amtlichen Steuererklärung eine Kopie
@@ -527,7 +535,14 @@ der Steuererklärung des Wohnsitz- oder Sitzkantons einreichen.
 Personen ohne steuerrechtlichen Wohnsitz oder Sitz in der Schweiz genügen
 ihrer Deklarationspflicht, indem sie eine Kopie der Steuererklärung desjenigen
 Kantons einreichen, in dem sich der grösste Teil der steuerbaren Werte befindet.
+
+SRSZ 1.2.2014
+
+9
+
+172.211
 3
+
 Juristische Personen, die ihren steuerrechtlichen Sitz während einer Steuerperiode in einen anderen Kanton verlegt haben, können die Steuererklärung desjenigen Kantons einreichen, in dem sich am Ende der Steuerperiode der steuerrechtliche Sitz befindet. Dies gilt sinngemäss auch für quellensteuerpflichtige
 Personen mit nachträglicher ordentlicher Veranlagung gemäss § 93 Abs. 2 StG
 bei Wegzug in einen anderen Kanton mit einjähriger Postnumerandobesteuerung.
@@ -539,24 +554,24 @@ Vertretungsvollmachten auf ausserkantonalen Steuererklärungen, die auf der im
 Kanton Schwyz eingereichten Kopie nicht durchgestrichen werden, gelten bis zu
 einem allfälligen Widerruf auch für das Verfahren vor den Schwyzer
 Steuerbehörden.
-1
-
 § 43
 
 d) Einreichungsstelle (§ 142 Abs. 2 StG)
 
 Natürliche Personen haben ihre Steuererklärung bei der Gemeinde, juristische
 Personen bei der kantonalen Steuerverwaltung einzureichen. Vorbehalten bleiben abweichende Regelungen durch die kantonale Steuerverwaltung.
-§ 44 20
+§ 44 21
 
 e) Einreichungsfrist (§ 142 Abs. 3 StG)
 aa) Für die reguläre Deklaration natürlicher Personen
 
 Natürliche Personen haben ihre Steuererklärung für die vorangegangene
 Steuerperiode jeweils bis zum 31. März einzureichen.
-§ 45 21
+§ 45 22
 
 bb) Für die Deklaration natürlicher Personen in Sonderfällen
+
+1
 
 Innert 30 Tagen seit Zustellung der Steuerformulare haben eine
 Steuererklärung einzureichen:
@@ -565,21 +580,16 @@ steuerpflichtigen Person für die laufende Steuerperiode bis zum Todestag;
 b) der ordentlichen Veranlagung unterliegende Personen, die zum Steuerabzug
 an der Quelle wechseln, für die laufende Steuerperiode bis zum ersten
 Quellensteuermonat.
-1
-
-10
-
-172.211
+2
 Unverzüglich eine Steuererklärung einzureichen haben:
 a) Steuerpflichtige, die ins Ausland wegziehen, für die laufende Steuerperiode
 bis zum Wegzugstag;
 b) Steuerpflichtige mit steuerrechtlichem Wohnsitz oder Aufenthalt im Ausland,
 die ihre wirtschaftliche Steuerpflicht im Kanton Schwyz beenden, für die
 laufende Steuerperiode bis zur Beendigung der Steuerpflicht.
-2
-
-§ 46 22
+§ 46 23
 § 47
+1
 
 dd) Für die Deklaration juristischer Personen
 
@@ -590,11 +600,15 @@ Bei Konkurs und bei Beendigung der Steuerpflicht infolge Wegzugs ins Ausland ode
 mit steuerrechtlichem Sitz im Ausland ist unverzüglich eine Steuererklärung einzureichen. Das Gleiche gilt für juristische Personen mit Handelsregistereintrag
 bei Antragstellung auf Löschung und für solche ohne Handelsregistereintrag bei
 Abschluss der Liquidation.
-1
+10
 
-§ 48 23
+172.211
+
+§ 48 24
 
 f) Fristerstreckung
+
+1
 
 Die Frist zur Einreichung der Steuererklärung und der Beilagen kann aus zureichenden Gründen erstreckt werden. Gesuche um Erstreckung der Frist sind vor
 Ablauf der Frist mit schriftlicher Begründung der Amtsstelle zu unterbreiten, der
@@ -609,36 +623,33 @@ Fristverlängerungen gemäss Abs. 1.
 Fristverlängerungen für die reguläre Deklaration natürlicher und juristischer
 Personen über den 31. Dezember des auf das Steuerjahr folgenden
 Kalenderjahres sind nur in besonders begründeten Härtefällen zulässig.
-1
-
-§ 49
+§ 49 25
 
 g) Mahnverfahren (§ 142 Abs. 4 StG)
 
+1
+
 Steuerpflichtige, welche die Steuererklärung oder die Beilagen nicht rechtzeitig
-einreichen, werden von der Amtsstelle, bei welcher die Steuererklärung einzureichen ist, vorerst mit uneingeschriebener Sendung gemahnt. Wird der Mahnung
-nicht Folge gegeben, erfolgt unter Ansetzung einer Frist von acht Tagen und unter Hinweis auf die Folgen der Unterlassung eine weitere Mahnung, die mit eingeschriebener Sendung zuzustellen ist. Die Mahnfrist ist nicht erstreckbar.
+einreichen, werden von der Amtsstelle, bei welcher die Steuererklärung
+einzureichen ist, vorerst mit gewöhnlicher Post gemahnt. Wird der Mahnung
+nicht Folge gegeben, erfolgt unter Ansetzung einer Frist von acht Tagen und
+unter Hinweis auf die Folgen der Unterlassung eine weitere Mahnung mit
+Zustellungsnachweis. Die Mahnfrist ist nicht erstreckbar.
 2
 Mangelhaft ausgefüllte Formulare oder Beilagen werden von der Amtsstelle,
 der die Steuererklärung einzureichen ist, unter Ansetzung einer Frist von acht
-Tagen zur Ergänzung an die steuerpflichtige Person zurückgesandt. Wird diese
+Tagen zur Ergänzung an die steuerpflichte Person zurückgesandt. Wird diese
 Frist nicht beachtet, erfolgt unter gleicher Fristansetzung und unter Hinweis auf
-die Folgen der Unterlassung eine eingeschriebene Mahnung. Die Mahnfrist ist
-nicht erstreckbar.
-1
-
-SRSZ 1.2.2011
-
-11
-
-172.211
+die Folgen der Unterlassung eine Mahnung mit Zustellungsnachweis. Die
+Mahnfrist ist nicht erstreckbar.
+3
 Steuererklärungen, die entgegen dem Erfordernis gemeinsamer Unterzeichnung
 gemäss § 133 Abs. 2 StG nur mit der Unterschrift eines Ehegatten eingereicht
-werden, sind dem nichtunterzeichnenden Ehegatten mit eingeschriebener Sendung zurückzusenden. Dabei ist ihm eine Frist von acht Tagen zur Nachholung
-der Unterschrift und Wiedereinreichung der Formulare anzusetzen. Die steuerpflichtige Person ist auf die Folgen einer allfälligen Unterlassung hinzuweisen.
-
-3
-
+werden, sind dem nichtunterzeichnenden Ehegatten unter Zustellungsnachweis
+zurückzusenden. Dabei ist ihm eine Frist von acht Tagen zur Nachholung der
+Unterschrift und Wiedereinreichung der Formulare anzusetzen. Die
+steuerpflichtige Person ist auf die Folgen einer allfälligen Unterlassung
+hinzuweisen.
 § 50
 
 h) Wiederherstellung der Einreichungsfrist (§ 142 Abs. 5 StG)
@@ -652,15 +663,24 @@ Erwerbstätigkeit (§§ 143 Abs. 2 und 144 Abs. 3 StG)
 
 Die Aufzeichnungs- und Aufbewahrungspflicht natürlicher Personen mit selbstständiger Erwerbstätigkeit richtet sich nach den Ausführungsvorschriften des
 Bundessteuerrechts.
+
+SRSZ 1.2.2014
+
+11
+
+172.211
+
 § 52
 
 k) Prüfung durch die Gemeinden
 
 Die eingegangenen Steuererklärungen und Beilagen werden durch die Gemeinden auf Vollständigkeit und formelle Richtigkeit geprüft und an die kantonale
 Steuerverwaltung weitergeleitet.
-§ 53 24
+§ 53 26
 
 10. Eröffnung der Veranlagung (§ 150 StG)
+
+1
 
 Die Veranlagungsbehörde setzt in der Veranlagungsverfügung nebst dem in
 § 150 Abs. 1 StG genannten Verfügungsinhalt fest:
@@ -669,25 +689,21 @@ soweit notwendig diesbezügliche Änderungen während der Steuerperiode;
 b) bei juristischen Personen, welche konfessionelle Zwecke verfolgen, die Zuordnung zur Kirchgemeinde dieser Konfession.
 2
 Veranlagungsverfügungen sind in der Regel mit A-Post zuzustellen. Die
-kantonale Steuerverwaltung bezeichnet die Ausnahmen (Einschreiben).
-1
-
+kantonale Steuerverwaltung bezeichnet die Ausnahmen (Versand mit
+Zustellungsnachweis).
 § 54
 
 11. Einsprache
 a) Vorverfahren (§ 153 StG)
 
 1
+
 Die Leitung der zuständigen Abteilung entscheidet, ob die Voraussetzungen für
 eine mündliche Anhörung gegeben sind und verfügt deren Durchführung.
 2
 Vor der Überweisung der Einsprache an die Steuerkommission informiert die
 Abteilung den Einsprecher über das Ergebnis und den beabsichtigten Abschluss
 des Vorverfahrens sowie die Kostenregelung vor der Steuerkommission.
-
-12
-
-172.211
 § 55
 
 b) Parteientschädigung (§ 154 StG)
@@ -696,60 +712,62 @@ Für Zusprechung und Bemessung der Parteientschädigung durch die kantonale
 Steuerkommission ist das Ergebnis des Vorverfahrens mit zu berücksichtigen.
 Insbesondere besteht kein Anspruch auf Parteientschädigung, wenn eine
 Teilgutheissung der Einsprache nicht über das Ergebnis des Vorverfahrens
-hinausgeht. Im Übrigen findet § 74 der Verordnung über die Verwaltungsrechtspflege25 Anwendung.
+hinausgeht. Im Übrigen findet § 74 der Verordnung über die Verwaltungsrechtspflege27 Anwendung.
 § 56
 
 12. Besondere Verfahren
 a) Haftungsverfügungen (§§ 125 Abs. 2 und 190 StG)
 
 1
+
 Im Verfahren zur Festsetzung individueller Haftungsanteile an offenen Forderungen kommen der kantonalen Steuerverwaltung dieselben Befugnisse zu wie
 im Veranlagungsverfahren.
 2
 Bei Einsprachen und Beschwerden gegen Haftungsverfügungen ist der Umfang
 der verfügten Haftungsansprüche Anfechtungsgegenstand.
-
 § 57
+1
 
 b) Steuerbefreiung (§ 165 StG)
 
 Gesuche um Gewährung der Steuerbefreiung für juristische Personen sind zusammen mit den Statuten oder der Stiftungsurkunde, mit allfälligen Reglementen und, soweit bereits vorhanden, mit der Jahresrechnung einzureichen.
+
+12
+
+172.211
 2
+
 Die Steuerbefreiung entbindet nicht von der Pflicht, jährlich eine Steuererklärung mit der Jahresrechnung einzureichen. Änderungen der Statuten und Reglemente sind der Steuerverwaltung gleichzeitig mitzuteilen.
 3
 Der kantonalen Steuerverwaltung kommen dieselben Befugnisse zu wie im Veranlagungsverfahren.
-1
-
 § 58
 
 13. Inventar (§§ 178 ff. StG)
 
-Für die Aufnahme des Inventars nach den §§ 178 bis 183 StG gilt die Verordnung über die Errichtung des Nachlassinventars für die direkte Bundessteuer26
+1
+
+Für die Aufnahme des Inventars nach den §§ 178 bis 183 StG gilt die Verordnung über die Errichtung des Nachlassinventars für die direkte Bundessteuer28
 sinngemäss.
 2
 Die Frist zur Aufnahme des Inventars richtet sich nach Art. 154 Abs. 1 des
-Bundesgesetzes über die direkte Bundessteuer.27
-1
+Bundesgesetzes über die direkte Bundessteuer.29
 
 V. Steuerstrafrecht
-§ 59 28
+§ 59 30
 
 1. Beurteilung durch das Verwaltungsgericht (§§ 216 ff. StG)
 
-Hält die kantonale Steuerverwaltung an der Anklage fest, ergänzt sie diese im
-Hinblick auf die Anforderungen von Art. 325 der Schweizerischen Strafprozessordnung.29 Das Verwaltungsgericht setzt hiezu eine angemessene Frist.
-2
-Die angeklagte Person hat ihre Beweisanträge innert zehn Tagen seit Aufforderung durch das Verwaltungsgericht zu stellen und zu begründen.
 1
 
-SRSZ 1.2.2011
-
-13
-
-172.211
+Hält die kantonale Steuerverwaltung an der Anklage fest, ergänzt sie diese im
+Hinblick auf die Anforderungen von Art. 325 der Schweizerischen Strafprozessordnung.31 Das Verwaltungsgericht setzt hiezu eine angemessene Frist.
+2
+Die angeklagte Person hat ihre Beweisanträge innert zehn Tagen seit Aufforderung durch das Verwaltungsgericht zu stellen und zu begründen.
 § 60
 
 2. Parteientschädigung
+
+1
 
 Anspruch auf Parteientschädigung besteht im Verfahren vor Steuerkommission
 und Verwaltungsgericht.
@@ -760,22 +778,26 @@ eines Anklagerückzugs innert der Frist zur Anklageergänzung nach § 59 Abs. 1
 eingestellt oder wird die Busse auf Grund eines innert derselben Frist gestellten
 Antrages der Steuerverwaltung herabgesetzt, wird hiefür keine Parteientschädigung ausgerichtet.
 3
-Im Übrigen findet § 74 Abs. 1 der Verordnung über die Verwaltungsrechtspflege30 sinngemäss Anwendung.
-1
-
+Im Übrigen findet § 74 Abs. 1 der Verordnung über die Verwaltungsrechtspflege32 sinngemäss Anwendung.
 § 61
 
 3. Revisionsverfahren
 
 Ein rechtskräftig erledigtes Steuerstrafverfahren betreffend Verfahrenspflichtverletzung oder Steuerhinterziehung kann in sinngemässer Anwendung der §§ 61 ff.
-der Verordnung über die Verwaltungsrechtspflege31 in Revision gezogen werden.
+der Verordnung über die Verwaltungsrechtspflege33 in Revision gezogen werden.
 Das weitere Verfahren richtet sich nach den Bestimmungen über das
 Steuerstrafverfahren.
-§ 62 32
+§ 62 34
 
 4. Vertretung bei Steuervergehen und weiteren Delikten
 
 Die kantonale Steuerverwaltung vertritt in den mit Steuerforderungen zusammenhängenden Strafverfahren die geschädigten Gemeinwesen.
+
+SRSZ 1.2.2014
+
+13
+
+172.211
 VI. Schlussbestimmungen
 § 63
 
@@ -783,32 +805,31 @@ VI. Schlussbestimmungen
 a) Allgemein
 
 1
+
 Diese Verordnung findet erstmals Anwendung auf die im Kalenderjahr 2001 zu
 Ende gehende Steuerperiode. Veranlagungen bis und mit Steuerjahr 2000 werden nach bisherigem Recht vorgenommen.
 2
-Ausschliesslich neues Recht gilt hinsichtlich Organisation der kantonalen Steuerkommission (§ 33), Steuerausweis (§ 35), Akteneinsicht (§ 38) und Haftungsverfügungen (§ 56).
 
-§ 64 33
+Ausschliesslich neues Recht gilt hinsichtlich Organisation der kantonalen Steuerkommission (§ 33), Steuerausweis (§ 35), Akteneinsicht (§ 38) und Haftungsverfügungen (§ 56).
+§ 64 35
 § 65
 
 c) Strafuntersuchungen
 
 1
+
 Strafuntersuchungen, die vor dem 1. Januar 2001 eingeleitet wurden, werden
 nach bisherigem Recht weitergeführt oder eingestellt. Die Weiterziehbarkeit von
 Verfügungen und Entscheiden und das Verfahren vor nächster Instanz richten
 sich nach neuem Recht.
 2
 Auf Strafuntersuchungen, die nach dem 31. Dezember 2000 eingeleitet werden, ist ausschliesslich neues Recht anwendbar.
-
-14
-
-172.211
-§ 65a 34
+§ 65a 36
 
 d) Teilrevision 2006
 
 1
+
 Die geänderten Bestimmungen finden erstmals auf die im Kalenderjahr 2007
 zu Ende gehende Steuerperiode Anwendung.
 2
@@ -823,32 +844,34 @@ nach bisherigem Recht.
 5
 § 53 Abs. 2 findet Anwendung für den Versand von Veranlagungsverfügungen
 ab dem 1. Januar 2008.
-
-§ 65b 35
+§ 65b 37
 
 e) Teilrevision 2009
 
 1
+
 Die geänderten Bestimmungen finden erstmals Anwendung:
 a) § 31 auf die im Kalenderjahr 2010 zu Ende gehende Steuerperiode;
 b) §§ 8 Bst. f, 22 Abs. 2 und 3 sowie 23 Randtitel, Abs.1 und 2 auf die
 Steuerperiode 2011.
 2
 Die übrigen Bestimmungen finden periodenunabhängig ab sofort Anwendung.
-
 § 66
+1
 
 2. Inkrafttreten und Aufhebung bisherigen Rechts
 
-Diese Verordnung tritt rückwirkend auf den 1. Januar 2001 in Kraft.36
+Diese Verordnung tritt rückwirkend auf den 1. Januar 2001 in Kraft.38
 Auf den gleichen Zeitpunkt werden aufgehoben:
-a) die Vollzugsverordnung zum Steuergesetz vom 10. Oktober 1980;37
-b) der Regierungsratsbeschluss über konjunkturpolitische Steuererleichterungen vom 19. Februar 1979;38
-c) der Regierungsratsbeschluss über die Steuererhebung für Kultuszwecke vom
-23. April 1958.39
-1
+a) die Vollzugsverordnung zum Steuergesetz vom 10. Oktober 1980;39
 2
 
+14
+
+172.211
+b) der Regierungsratsbeschluss über konjunkturpolitische Steuererleichterungen vom 19. Februar 1979;40
+c) der Regierungsratsbeschluss über die Steuererhebung für Kultuszwecke vom
+23. April 1958.41
 § 67
 
 3. Veröffentlichung
@@ -857,9 +880,10 @@ Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
 
 1
+
 GS 20-77 mit Änderungen vom 16. Dezember 2003 (GS 20-478), vom 21. Dezember 2004
-(GS 20-637), vom 21. November 2006 (GS 21-97), vom 15. Dezember 2009 (GS 22-85a) und
-vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131i).
+(GS 20-637), vom 21. November 2006 (GS 21-97), vom 15. Dezember 2009 (GS 22-85a), vom
+7. Dezember 2010 (Anpassung StPO und JV, GS 22-131i) und vom 10. Dezember 2013 (GS 2396a).
 2
 SRSZ 172.200.
 3
@@ -869,18 +893,13 @@ SR 211.231.
 5
 SR 642.123.
 6
-Überschrift in der Fassung vom 21. November 2006.
+Überschrift in der Fassung vom 21. November 2006; Abs. 2 aufgehoben am 10. Dezember
+2013.
 7
 Bst. e neu eingefügt am 21. November 2006 und Bst. f am 15. Dezember 2009.
-
-SRSZ 1.2.2011
-
-15
-
-172.211
 8
-
 SR 642.118.3.
+9
 Fassung vom 21. November 2006; bisherige Abs. 2 und 3 aufgehoben.
 10
 Fassung vom 21. November 2006; Abs. 2 neu.
@@ -901,50 +920,61 @@ Abs. 2 Bst. c in der Fassung vom 21. November 2006.
 18
 Überschrift und Abs. 3 (neu) in der Fassung vom 21. November 2006.
 19
+Neu eingefügt am 10. Dezember 2013.
+20
 Abs. 1 und 2 in der Fassung vom 16. Dezember 2003; Abs. 5 (neu) in der Fassung vom 21.
 Dezember 2004.
-20
-Fassung vom 21. November 2006.
 21
-Fassung vom 21. November 2006; bisheriger Abs. 3 aufgehoben.
+Fassung vom 21. November 2006.
 22
-Aufgehoben am 21. November 2006.
+Fassung vom 21. November 2006; bisheriger Abs. 3 aufgehoben.
 23
-Abs. 2 und 3 in der Fassung vom 21. November 2006.
+Aufgehoben am 21. November 2006.
 24
-Abs. 2 in der Fassung vom 21. November 2006.
+Abs. 2 und 3 in der Fassung vom 21. November 2006.
 25
-SRSZ 234.110.
+Fassung vom 10. Dezember 2013.
 26
-SR 642.113.
+Abs. 2 in der Fassung vom 10. Dezember 2013.
 27
-SR 642.11.
+SRSZ 234.110.
 28
-Abs. 1 in der Fassung vom 7. Dezember 2010.
+SR 642.113.
 29
-SR 312.
+SR 642.11.
 30
-SRSZ 234.110.
+Abs. 1 in der Fassung vom 7. Dezember 2010.
 31
-SRSZ 234.110.
+SR 312.
 32
-Fassung vom 15. Dezember 2009.
+SRSZ 234.110.
 33
-Aufgehoben am 15. Dezember 2009.
+SRSZ 234.110.
 34
-Neu eingefügt am 21. November 2006.
+Fassung vom 15. Dezember 2009.
 35
-Neu eingefügt am 15. Dezember 2009.
+Aufgehoben am 15. Dezember 2009.
 36
-Änderungen vom 16. Dezember 2003 sind am 1. Januar 2004 (Abl 2003 2082), vom 21. Dezember 2004 am 1. Januar 2005 (Abl 2004 2195), vom 21. November 2006 am 1. Januar
-2007 (Abl 2006 2047), vom 15. Dezember 2009 am 1. Januar 2010 (Abl 2009 2933) und vom
-7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714) in Kraft getreten.
+Neu eingefügt am 21. November 2006.
 37
-GS 17-281.
+Neu eingefügt am 15. Dezember 2009.
+
+SRSZ 1.2.2014
+
+15
+
+172.211
 38
-GS 17-132.
+
+Änderungen vom 16. Dezember 2003 am 1. Januar 2004 (Abl 2003 2082), vom 21. Dezember 2004 am 1. Januar 2005 (Abl 2004 2195), vom 21. November 2006 am 1. Januar
+2007 (Abl 2006 2047), vom 15. Dezember 2009 am 1. Januar 2010 (Abl 2009 2933), vom 7.
+Dezember 2010 am 1. Januar 2011 (Abl 2010 2714) und vom 10. Dezember 2013 am 1.
+Januar 2014 (Abl 2013 2981) in Kraft getreten.
 39
+GS 17-281.
+40
+GS 17-132.
+41
 GS 14-117.
-9
 
 16
