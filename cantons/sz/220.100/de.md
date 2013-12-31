@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "220.100"
 title: "Gesetz über das kantonale Strafrecht"
 lang: "de"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/84960/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/84964/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17220"
 format: "pdf-layout"
 ---
@@ -25,7 +25,7 @@ beschliesst:
 
 Die zur Rechtsetzung zuständigen Behörden des Kantons, der Bezirke und der Gemeinden sind befugt, auf Widerhandlungen gegen ihre Erlasse Busse anzudrohen.
 
-###### § 2[^4] 2. Anwendung der allgemeinen Bestimmmungen des StGB
+###### § 2[^4] 2. Anwendung der allgemeinen Bestimmungen des StGB
 
 Die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches (Art. 1 bis 110) sowie das Jugendstrafgesetz gelten auch für das dem Kanton vorbehaltene Strafrecht, soweit dieses nicht eine abweichende Regelung vorsieht.
 
@@ -131,21 +131,17 @@ Mit Inkrafttreten dieses Gesetzes sind aufgehoben:
 
 ###### § 31[^33] 3. Kompetenzdelegation
 
-<sup>1</sup> Der Kantonsrat ist im Sinne des § 31 Abs. 1 der Kantonsverfassung befugt:
+Der Regierungsrat erlässt die zum Vollzug des schweizerischen Strafgesetzbuches und dieses Gesetzes erforderlichen Vollzugsvorschriften.
 
-- a) die Vorschriften dieses Gesetzes abzuändern.
+###### § 32[^34] 4. Referendum, Publikation, Inkrafttreten
 
-<sup>2</sup> Der Regierungsrat erlässt die zum Vollzug des schweizerischen Strafgesetzbuches und dieses Gesetzes erforderlichen Vollzugsvorschriften.
-
-###### § 32 4. Genehmigung und Inkraftsetzung
-
-<sup>1</sup> Dieses Gesetz wird der Volksabstimmung unterbreitet. Es bedarf der Genehmigung des Bundesrates.[^34]
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung. Es bedarf der Genehmigung des Bundesrates.[^35]
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt der Inkraftsetzung.[^35]
+<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^36]
 
-[^1]: GS 16-120 mit Änderungen vom 25. März 1992 (GS 18-220), vom 15. Februar 2006 (Rechtspflegeerlasse; GS 21-61e) und vom 18. Februar 2009 (KOBV, GS 22-60a).
+[^1]: GS 16-120 mit Änderungen vom 25. März 1992 (GS 18-220), vom 15. Februar 2006 (Rechtspflegeerlasse; GS 21-61e), vom 18. Februar 2009 (KOBV, GS 22-60a), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80aa) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: Angenommen in der Volksabstimmung vom 5. März 1972 mit 7311 Ja gegen 4657 Nein (Abl 1972 265).
 [^3]: Fassung vom 15. Februar 2006.
 [^4]: Fassung vom 15. Februar 2006.
@@ -177,6 +173,7 @@ Mit Inkrafttreten dieses Gesetzes sind aufgehoben:
 [^30]: Buchstabe b aufgehoben am 25. März 1992.
 [^31]: GS 12-204.
 [^32]: Aufgehoben am 25. März 1992.
-[^33]: Abs. 1 Bst. b aufgehoben am 25. März 1992.
-[^34]: Vom Bundesrat am 26. September 1972 genehmigt.
-[^35]: Am 13. Oktober 1972 in Kraft getreten (Abl 1972 1075); Änderungen vom 25. März 1992 am 1. Juli 1992 (Abl 1992 770), vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090) und vom 18. Februar 2009 am 1. September 2009 (Abl 2009 1986).
+[^33]: Abs. 1 aufgehoben am 25. September 2013.
+[^34]: Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
+[^35]: Vom Bundesrat am 26. September 1972 genehmigt.
+[^36]: Am 13. Oktober 1972 in Kraft getreten (Abl 1972 1075); Änderungen vom 25. März 1992 am 1. Juli 1992 (Abl 1992 770), vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090), vom 18. Februar 2009 am 1. September 2009 (Abl 2009 1986), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
