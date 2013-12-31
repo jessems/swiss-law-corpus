@@ -3,932 +3,2306 @@ jurisdiction: "BE"
 number: "811.01"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/105903/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/105926/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20182"
 format: "pdf"
 ---
 
-811.01
-2. Dezember 1984
+1
 
-Gesundheitsgesetz (GesG) [Titel Fassung vom 6. 2. 2001]
+811.01
+
+Gesundheitsgesetz * (GesG)
+vom 02.12.1984 (Stand 01.01.2014)
+
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
 beschliesst:
-I. Aufgaben von Staat und Gemeinden
-1. Allgemeine Bestimmungen
+
+1 Aufgaben von Staat und Gemeinden
+1.1 Allgemeine Bestimmungen
 Art. 1
-1. Grundsatz
-1 Staat und Gemeinden schützen und fördern die Gesundheit der Bevölkerung unter Beachtung der
+Grundsatz
+1
+Staat und Gemeinden schützen und fördern die Gesundheit der Bevölkerung
+unter Beachtung der Selbstverantwortung jedes Bürgers. Sie treffen die notwendigen Massnahmen im Bereiche des öffentlichen Gesundheitswesens. Dieses umfasst die öffentliche Gesundheitspflege und die Gesundheitspolizei.
+2
 
-Selbstverantwortung jedes Bürgers. Sie treffen die notwendigen Massnahmen im Bereiche des
-öffentlichen Gesundheitswesens. Dieses umfasst die öffentliche Gesundheitspflege und die
-Gesundheitspolizei.
-2 Sie erfüllen ihre Aufgaben unter Berücksichtigung der Tätigkeit von öffentlichen und privaten
+Sie erfüllen ihre Aufgaben unter Berücksichtigung der Tätigkeit von öffentlichen und privaten Institutionen des Gesundheitswesens.
+3
 
-Institutionen des Gesundheitswesens.
-3 Vorbehalten bleiben die besonderen Vorschriften des Bundesrechts sowie von interkantonalen
-
-Vereinbarungen und kantonalen Erlassen im Bereich des Gesundheits- und Fürsorgewesens, namentlich
-der Gesetzgebung über die Spitäler, über die Epidemien und über das Fürsorgewesen. [Fassung vom 16.
-3. 1993]
-
+Vorbehalten bleiben die besonderen Vorschriften des Bundesrechts sowie
+von interkantonalen Vereinbarungen und kantonalen Erlassen im Bereich des
+Gesundheits- und Fürsorgewesens, namentlich der Gesetzgebung über die
+Spitäler, über die Epidemien und über das Fürsorgewesen. *
 Art. 2
-2. Gesundheitspflege
-2.1 Im allgemeinen
-Die öffentliche Gesundheitspflege umfasst insbesondere Vorschriften und Massnahmen zur
+
+Gesundheitspflege
+1 Im allgemeinen
+1
+Die öffentliche Gesundheitspflege umfasst insbesondere Vorschriften und
+Massnahmen zur
 a
+b
+c
+d
 
 Verhütung von Krankheiten und Unfällen,
-
-b
-
 Früherkennung von Krankheiten,
-
-c
-
 Behandlung von Kranken und Verunfallten und
-
-d
-
 Wiedereingliederung.
 
+* Änderungstabellen am Schluss des Erlasses
+1984 d 191 | f 197
+
+811.01
+
+2
+
 Art. 3
-2.2 Im besonderen
-2.2.1 Koordination, Prävention
-1 Staat und Gemeinden fördern die Koordination zwischen ambulanter und stationärer Pflege.
-2 Sie sorgen für eine angemessene Gesundheitsförderung und anerkannte Prävention. [Fassung vom 6. 2.
 
-2001]
-3 Sie können freiwillige medizinische Vorsorgeuntersuchungen und andere vorbeugende Massnahmen
+2 Im besonderen
+2.1 Koordination, Prävention
+1
+Staat und Gemeinden fördern die Koordination zwischen ambulanter und stationärer Pflege.
+2
 
-durchführen lassen oder durchführen.
-Art. 4 [Fassung vom 19. 1. 2010]
-2.2.2 Institutionen und Projekte
-1 Der Kanton kann im Interesse der öffentlichen Gesundheitspflege Institutionen betreiben und Projekte
+Sie sorgen für eine angemessene Gesundheitsförderung und anerkannte Prävention. *
+3
 
-durchführen oder Beiträge an Institutionen und für Projekte gewähren, insbesondere in folgenden
-Bereichen:
+Sie können freiwillige medizinische Vorsorgeuntersuchungen und andere vorbeugende Massnahmen durchführen lassen oder durchführen.
+Art. 4 *
+2.2 Institutionen und Projekte
+1
+Der Kanton kann im Interesse der öffentlichen Gesundheitspflege Institutionen betreiben und Projekte durchführen oder Beiträge an Institutionen und für
+Projekte gewähren, insbesondere in folgenden Bereichen:
 a
-
-Gesundheitsförderung, Prävention und ausreichende Versorgung,
-
 b
-
-Aufklärung, Beratung, Früherkennung und Wiedereingliederung,
-
 c
-
-Behandlung, besondere Behandlungsmodelle und vernetzte Versorgung,
-
 d
-
-Aus-, Weiter- und Fortbildung,
-
 e
 
-Erhebung und Auswertung von Grundlagen betreffend den Gesundheitszustand und die
-Versorgung der Bevölkerung.
+Gesundheitsförderung, Prävention und ausreichende Versorgung,
+Aufklärung, Beratung, Früherkennung und Wiedereingliederung,
+Behandlung, besondere Behandlungsmodelle und vernetzte Versorgung,
+Aus-, Weiter- und Fortbildung,
+Erhebung und Auswertung von Grundlagen betreffend den Gesundheitszustand und die Versorgung der Bevölkerung.
+2
+Er kann mit Anbieterinnen und Anbietern von Leistungen nach Absatz 1 Leistungsverträge abschliessen, in denen Art, Menge und Qualität der Leistungen,
+deren Abgeltung und die Qualitätssicherung geregelt werden.
+Art. 4a *
+2.3 Übertragbare Krankheiten
+1
+Die Bekämpfung der übertragbaren Krankheiten des Menschen gemäss eidgenössischer Epidemien- und Tuberkulosegesetzgebung wird durch Verordnung des Regierungsrates geregelt.
+2
 
-2 Er kann mit Anbieterinnen und Anbietern von Leistungen nach Absatz 1 Leistungsverträge abschliessen,
-
-in denen Art, Menge und Qualität der Leistungen, deren Abgeltung und die Qualitätssicherung geregelt
-werden.
-Art. 4a [Eingefügt am 16. 3. 1993]
-2.2.3 Übertragbare Krankheiten
-1 Die Bekämpfung der übertragbaren Krankheiten des Menschen gemäss eidgenössischer Epidemien-
-
-und Tuberkulosegesetzgebung wird durch Verordnung des Regierungsrates geregelt.
-2 Beiträge für die Bekämpfung der übertragbaren Krankheiten des Menschen werden gemäss der
-
-eidgenössischen und kantonalen Epidemien- und Tuberkulosegesetzgebung ausgerichtet.
+Beiträge für die Bekämpfung der übertragbaren Krankheiten des Menschen
+werden gemäss der eidgenössischen und kantonalen Epidemien- und Tuberkulosegesetzgebung ausgerichtet.
 Art. 5
-3. Gesundheitspolizei
-1 Zur Verhinderung oder Beseitigung von Gefahren für die Gesundheit werden gesundheitspolizeiliche
+Gesundheitspolizei
+1
+Zur Verhinderung oder Beseitigung von Gefahren für die Gesundheit werden
+gesundheitspolizeiliche Vorschriften erlassen und Massnahmen getroffen.
+2
 
-Vorschriften erlassen und Massnahmen getroffen.
-2 Dieses Gesetz und die Verordnungen des Regierungsrates regeln insbesondere die Aufsicht über
-
-[Einleitungssatz Fassung vom 19. 1. 2010]
-
+Dieses Gesetz und die Verordnungen des Regierungsrates regeln insbesondere die Aufsicht über *
 a
 
 die Berufe des Gesundheitswesens,
 
+3
+
+811.01
+
 b
+c*
+d*
+e*
+f*
 
 den Verkehr mit Heilmitteln,
-
-c
-
-den Verkehr mit Chemikalien, [Fassung vom 19. 1. 2010]
-
-d
-
-den Verkehr mit Lebensmitteln, [Fassung vom 19. 1. 2010]
-
-e
-
+den Verkehr mit Chemikalien,
+den Verkehr mit Lebensmitteln,
 die Schwimmbäder und
+das Bestattungswesen.
 
-f
-
-das Bestattungswesen. [Eingefügt am 19. 1. 2010]
-
-2. Die Organisation des öffentlichen Gesundheitswesens
+1.2 Die Organisation des öffentlichen Gesundheitswesens
 Art. 6
-1. Grundsatz
-Staat und Gemeinden vollziehen dieses Gesetz gemäss den nachstehenden Bestimmungen.
+Grundsatz
+1
+Staat und Gemeinden vollziehen dieses Gesetz gemäss den nachstehenden
+Bestimmungen.
 Art. 7
-2. Aufgaben des Staates
-2.1 Regierungsrat
+
+Aufgaben des Staates
+1 Regierungsrat
+1
 Der Regierungsrat führt die Oberaufsicht über das öffentliche Gesundheitswesen.
-Art. 8 [Fassung vom 10. 3. 1993]
-2.2 Gesundheits- und Fürsorgedirektion [Fassung vom 10. 3. 1993]
-1 Die Gesundheits- und Fürsorgedirektion vollzieht dieses Gesetz, soweit hierfür nicht andere Behörden
+Art. 8 *
+2 Gesundheits- und Fürsorgedirektion
+1
+Die Gesundheits- und Fürsorgedirektion vollzieht dieses Gesetz, soweit hierfür nicht andere Behörden oder Institutionen als zuständig bezeichnet sind.
+2
 
-oder Institutionen als zuständig bezeichnet sind.
-2 Sie entscheidet über die Befreiung vom Berufsgeheimnis im Sinne von Artikel 321 Ziffer 2 des
+Sie entscheidet über die Befreiung vom Berufsgeheimnis im Sinne von Artikel
+321 Ziffer 2 des Schweizerischen Strafgesetzbuches1).
+3
 
-Schweizerischen Strafgesetzbuches [SR 311.0].
-3 Die zuständige Stelle [Fassung vom 29. 10. 1997] der Gesundheits- und Fürsorgedirektion erteilt und
+Die zuständige Stelle der Gesundheits- und Fürsorgedirektion erteilt und entzieht die in diesem Gesetz vorgesehenen Bewilligungen. *
+4
 
-entzieht die in diesem Gesetz vorgesehenen Bewilligungen.
-4 ... [Aufgehoben am 29. 10. 1997]
+…*
 
 Art. 9
-2.3 Sanitätskollegium; besondere Kommissionen
+3 Sanitätskollegium; besondere Kommissionen
+1
+Das Sanitätskollegium berät den Regierungsrat, die zuständigen Direktionen
+sowie die Polizei- und Gerichtsbehörden in Fachfragen im Rahmen dieses Gesetzes. Die Mitglieder werden auf Antrag der Gesundheits- und Fürsorgedirektion vom Regierungsrat gewählt. *
+2
 
-1 Das Sanitätskollegium berät den Regierungsrat, die zuständigen Direktionen sowie die Polizei- und
+Der Regierungsrat ist ermächtigt, für besondere Fragen des Gesundheitswesens weitere Kommissionen einzusetzen.
+3
 
-Gerichtsbehörden in Fachfragen im Rahmen dieses Gesetzes. Die Mitglieder werden auf Antrag der
-Gesundheits- und Fürsorgedirektion [Fassung vom 10. 3. 1993] vom Regierungsrat gewählt.
-2 Der Regierungsrat ist ermächtigt, für besondere Fragen des Gesundheitswesens weitere Kommissionen
+Der Regierungsrat regelt durch Verordnung Aufgaben, Organisation und Geschäftsgang des Sanitätskollegiums und der Kommissionen.
 
-einzusetzen.
-3 Der Regierungsrat regelt durch Verordnung Aufgaben, Organisation und Geschäftsgang des
+1)
 
-Sanitätskollegiums und der Kommissionen.
+SR 311.0
+
+811.01
+
+4
+
 Art. 10
-2.4 Gesundheitsplanung und Auswertung
-1 Die Gesundheits- und Fürsorgedirektion [Fassung vom 10. 3. 1993] erstellt eine Gesundheitsplanung und
+4 Gesundheitsplanung und Auswertung
+1
+Die Gesundheits- und Fürsorgedirektion erstellt eine Gesundheitsplanung und
+wertet damit gemachte Erfahrungen aus. *
+2
 
-wertet damit gemachte Erfahrungen aus.
-2 Die Genehmigung der Grundsätze der Gesundheitsplanung erfolgt durch den Grossen Rat.
-3 Die durch öffentliche Gelder unterstützten Institutionen des Gesundheitswesens haben der Gesundheits-
+Die Genehmigung der Grundsätze der Gesundheitsplanung erfolgt durch den
+Grossen Rat.
+3
 
-und Fürsorgedirektion [Fassung vom 10. 3. 1993] unter Wahrung des Persönlichkeitsschutzes jene
-Angaben zur Verfügung zu stellen, welche zur Planung und Auswertung erforderlich sind. Liefern nicht
-unterstützte Institutionen entsprechende Unterlagen freiwillig, so kann ihnen der daraus entstehende
-Aufwand angemessen entschädigt werden.
-Art. 11
-... [Aufgehoben am 28. 3. 2006]
+Die durch öffentliche Gelder unterstützten Institutionen des Gesundheitswesens haben der Gesundheits- und Fürsorgedirektion unter Wahrung des Persönlichkeitsschutzes jene Angaben zur Verfügung zu stellen, welche zur Planung und Auswertung erforderlich sind. Liefern nicht unterstützte Institutionen
+entsprechende Unterlagen freiwillig, so kann ihnen der daraus entstehende
+Aufwand angemessen entschädigt werden. *
+Art. 11 *
+
+…
+
 Art. 12
-4. Aufgaben der Gemeinden
-1 Den Gemeinden obliegt die örtliche Gesundheitspflege und -polizei. Sie erfüllen zudem die Aufgaben,
+Aufgaben der Gemeinden
+1
+Den Gemeinden obliegt die örtliche Gesundheitspflege und -polizei. Sie erfüllen zudem die Aufgaben, die ihnen die Gesetzgebungen über das Gesundheitswesen zuweist und vollziehen die Verfügungen der zuständigen Behörden
+und Organe.
+2
 
-die ihnen die Gesetzgebungen über das Gesundheitswesen zuweist und vollziehen die Verfügungen der
-zuständigen Behörden und Organe.
-2 Staatliche Aufgaben im Bereiche des öffentlichen Gesundheitswesens können auf Gemeinden
+Staatliche Aufgaben im Bereiche des öffentlichen Gesundheitswesens können
+auf Gemeinden übertragen werden.
+3
 
-übertragen werden.
-3 Die Gemeinden können sich zur Bewältigung von Aufgaben des öffentlichen Gesundheitswesens
+Die Gemeinden können sich zur Bewältigung von Aufgaben des öffentlichen
+Gesundheitswesens zusammenschliessen.
+4
 
-zusammenschliessen.
-4 In jeder Einwohner- und gemischten Gemeinde und in jedem Gemeindeverband, dem eine Aufgabe im
-
-Bereiche des öffentlichen Gesundheitswesens übertragen ist, bestehen eine oder mehrere
-Gesundheitsbehörden. Wenn das Organisationsreglement nichts anderes bestimmt, ist der Gemeinderat
-zuständig.
+In jeder Einwohner- und gemischten Gemeinde und in jedem Gemeindeverband, dem eine Aufgabe im Bereiche des öffentlichen Gesundheitswesens
+übertragen ist, bestehen eine oder mehrere Gesundheitsbehörden. Wenn das
+Organisationsreglement nichts anderes bestimmt, ist der Gemeinderat zuständig.
 Art. 13
-5. Öffentliche und private Institutionen
-1 Aufgaben des Staates und der Gemeinden können öffentlichen und privaten Institutionen übertragen
+Öffentliche und private Institutionen
+1
+Aufgaben des Staates und der Gemeinden können öffentlichen und privaten
+Institutionen übertragen werden.
+2
 
-werden.
-2 Der Regierungsrat erlässt eine Verordnung über die Anforderungen an die Organisation,
+Der Regierungsrat erlässt eine Verordnung über die Anforderungen an die Organisation, Rechnungsführung, Leitung und Beaufsichtigung subventionierter
+Institutionen.
+3
 
-Rechnungsführung, Leitung und Beaufsichtigung subventionierter Institutionen.
-3 Einzelheiten werden in den jeweiligen Beschlüssen geregelt.
+Einzelheiten werden in den jeweiligen Beschlüssen geregelt.
 
-II. Tätigkeiten des Gesundheitswesens [Titel Fassung vom 6. 2. 2001]
-1. Allgemeine Bestimmungen
-Art. 14 [Fassung vom 6. 2. 2001]
-1. Begriffe
-1 Eine Tätigkeit des Gesundheitswesens übt aus, wer berufsmässig oder gegen Entgelt in eigener
+5
 
-fachlicher Verantwortung oder unter fachlicher Aufsicht
+811.01
+
+2 Tätigkeiten des Gesundheitswesens *
+2.1 Allgemeine Bestimmungen
+Art. 14 *
+Begriffe
+1
+Eine Tätigkeit des Gesundheitswesens übt aus, wer berufsmässig oder gegen
+Entgelt in eigener fachlicher Verantwortung oder unter fachlicher Aufsicht
 a
 
-Krankheiten, Verletzungen und andere Störungen der körperlichen und seelischen Gesundheit
-an Menschen fachkundig feststellt, behandelt oder zu deren Vorbeugung
-Behandlungsmassnahmen trifft;
-
+Krankheiten, Verletzungen und andere Störungen der körperlichen und
+seelischen Gesundheit an Menschen fachkundig feststellt, behandelt oder
+zu deren Vorbeugung Behandlungsmassnahmen trifft;
 b
-
 die Geburtshilfe ausübt;
-
 c
-
 Heilmittel herstellt, vertreibt, verschreibt, abgibt oder anwendet.
+2
+Eine Gesundheitsfachperson (Fachperson) ist eine Person, die eine Tätigkeit
+des Gesundheitswesens nach Artikel 15 ausübt.
+Art. 15 *
 
-2 Eine Gesundheitsfachperson (Fachperson) ist eine Person, die eine Tätigkeit des Gesundheitswesens
+Berufsausübungsbewilligung
+1 Grundsatz
+1
+Wer eine Tätigkeit des Gesundheitswesens ausübt, für die aus Gründen der
+Qualitätssicherung für den Gesundheitsschutz erhöhte Anforderungen gestellt
+werden müssen, benötigt eine Berufsausübungsbewilligung der zuständigen
+Stelle der Gesundheits- und Fürsorgedirektion.
+2
 
-nach Artikel 15 ausübt.
-Art. 15 [Fassung vom 6. 2. 2001]
-2. Berufsausübungsbewilligung
-2.1 Grundsatz
-1 Wer eine Tätigkeit des Gesundheitswesens ausübt, für die aus Gründen der Qualitätssicherung für den
+Der Regierungsrat bestimmt die einzelnen bewilligungspflichtigen Tätigkeiten
+oder Berufe.
+3
 
-Gesundheitsschutz erhöhte Anforderungen gestellt werden müssen, benötigt eine
-Berufsausübungsbewilligung der zuständigen Stelle der Gesundheits- und Fürsorgedirektion.
-2 Der Regierungsrat bestimmt die einzelnen bewilligungspflichtigen Tätigkeiten oder Berufe.
-3 Vorbehalten bleibt die Bewilligungspflicht für die selbstständige Ausübung eines universitären
-
-Medizinalberufs nach den Bestimmungen des Bundesgesetzes vom 23. Juni 2006 über die universitären
-Medizinalberufe (Medizinalberufegesetz, MedBG [SR 811.11]). [Eingefügt am 19. 1. 2010]
-Art. 15a [Eingefügt am 6. 2. 2001]
-2.2 Ausnahmen
-Von der Bewilligungspflicht nach Artikel 15 sind diejenigen Fachpersonen ausgenommen, die
+Vorbehalten bleibt die Bewilligungspflicht für die selbstständige Ausübung eines universitären Medizinalberufs nach den Bestimmungen des Bundesgesetzes vom 23. Juni 2006 über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG1)). *
+Art. 15a * 2 Ausnahmen
+1
+Von der Bewilligungspflicht nach Artikel 15 sind diejenigen Fachpersonen
+ausgenommen, die
 a
-
-unter fachlicher Aufsicht und Verantwortung einer Fachperson mit der entsprechenden
-Berufsausübungsbewilligung stehen; die Fachpersonen unter Aufsicht müssen ihrer Tätigkeit
-entsprechend fachlich ausgebildet sein;
-
 b
 
-in anderen Kantonen oder im Ausland zur Berufsausübung berechtigt sind und in Einzelfällen von
-einer behandelnden Fachperson mit der entsprechenden Berufsausübungsbewilligung
-beigezogen werden;
+1)
 
+unter fachlicher Aufsicht und Verantwortung einer Fachperson mit der entsprechenden Berufsausübungsbewilligung stehen; die Fachpersonen unter Aufsicht müssen ihrer Tätigkeit entsprechend fachlich ausgebildet sein;
+in anderen Kantonen oder im Ausland zur Berufsausübung berechtigt sind
+und in Einzelfällen von einer behandelnden Fachperson mit der entsprechenden Berufsausübungsbewilligung beigezogen werden;
+SR 811.11
+
+811.01
 c
+
+6
 
 nach internationaler Übereinkunft berufstätig sein dürfen.
 
-Art. 15b [Eingefügt am 6. 2. 2001]
-2.3 Bewilligungsvoraussetzungen
-1 Die Berufsausübungsbewilligung wird erteilt, wenn die Fachperson
-
+Art. 15b * 3 Bewilligungsvoraussetzungen
+1
+Die Berufsausübungsbewilligung wird erteilt, wenn die Fachperson
 a
 
-einen nach Staatsvertrag, Bundesrecht, interkantonalem oder kantonalem Recht anerkannten
-Fähigkeitsausweis besitzt,
-
+einen nach Staatsvertrag, Bundesrecht, interkantonalem oder kantonalem
+Recht anerkannten Fähigkeitsausweis besitzt,
 b
-
 die erforderliche praktische Erfahrung hat,
+c * vertrauenswürdig ist sowie physisch und psychisch Gewähr für eine
+einwandfreie Berufsausübung bietet.
+d* …
+e* …
+f* …
+g* …
+2
+Die Bewilligungsvoraussetzungen für die selbstständige Ausübung eines universitären Medizinalberufs richten sich nach Artikel 36 MedBG. *
+3
 
-c
+Die Bewilligung kann mit bestimmten Einschränkungen fachlicher, zeitlicher
+und räumlicher Art oder mit Auflagen verbunden werden. *
+4
 
-vertrauenswürdig ist sowie physisch und psychisch Gewähr für eine einwandfreie
-Berufsausübung bietet. [Fassung vom 19. 1. 2010]
+Die Gesuchstellerin oder der Gesuchsteller hat alle erforderlichen Unterlagen
+zur Beurteilung des Gesuchs oder der Einhaltung von Auflagen und Bedingungen beizubringen.1)
+5
 
-d-g ... [Aufgehoben am 19. 1. 2010]
-2 Die Bewilligungsvoraussetzungen für die selbstständige Ausübung eines universitären Medizinalberufs
+Der Regierungsrat bestimmt durch Verordnung unter Vorbehalt anders lautender staatsvertraglicher Bestimmungen, unter welchen Voraussetzungen ausländische Fähigkeitsausweise anerkannt werden können. Er kann die Anerkennung insbesondere davon abhängig machen, dass der ausländische Staat Gegenrecht hält.2)
+Art. 16 *
 
-richten sich nach Artikel 36 MedBG. [Fassung vom 19. 1. 2010]
-3 Die Bewilligung kann mit bestimmten Einschränkungen fachlicher, zeitlicher und räumlicher Art oder mit
+Betriebsbewilligung
+1 Grundsatz
+1
+Die Führung von Betrieben, in denen bewilligungspflichtige Tätigkeiten ausgeübt werden, setzt eine Betriebsbewilligung der zuständigen Stelle der Gesundheits- und Fürsorgedirektion voraus, sofern die Räumlichkeiten und Einrichtungen oder die angebotenen Dienstleistungen zum Schutz der Gesundheit eine
+staatliche Kontrolle erfordern. *
+2
 
-Auflagen verbunden werden. [Fassung vom 19. 1. 2010]
-4 Die Gesuchstellerin oder der Gesuchsteller hat alle erforderlichen Unterlagen zur Beurteilung des
+Der Regierungsrat bezeichnet die bewilligungspflichtigen Betriebe und regelt
+die Qualitätskontrollen.
+1)
+2)
 
-Gesuchs oder der Einhaltung von Auflagen und Bedingungen beizubringen. [Die Absätzen 4 und 5
-entsprechen den bisherigen Absätze 3 und 4]
-5 Der Regierungsrat bestimmt durch Verordnung unter Vorbehalt anders lautender staatsvertraglicher
+Die Absätzen 4 und 5 entsprechen den bisherigen Absätze 3 und 4
+Die Absätzen 4 und 5 entsprechen den bisherigen Absätze 3 und 4
 
-Bestimmungen, unter welchen Voraussetzungen ausländische Fähigkeitsausweise anerkannt werden
-können. Er kann die Anerkennung insbesondere davon abhängig machen, dass der ausländische Staat
-Gegenrecht hält. [Die Absätzen 4 und 5 entsprechen den bisherigen Absätze 3 und 4]
-Art. 16 [Fassung vom 6. 2. 2001]
-3. Betriebsbewilligung
-3.1 Grundsatz
-1 Die Führung von Betrieben, in denen bewilligungspflichtige Tätigkeiten ausgeübt werden, setzt eine
+7
 
-Betriebsbewilligung der zuständigen Stelle der Gesundheits- und Fürsorgedirektion voraus, sofern die
-Räumlichkeiten und Einrichtungen oder die angebotenen Dienstleistungen zum Schutz der Gesundheit
-eine staatliche Kontrolle erfordern. [Fassung vom 19. 1. 2010]
-2 Der Regierungsrat bezeichnet die bewilligungspflichtigen Betriebe und regelt die Qualitätskontrollen.
+811.01
 
-Art. 16a [Eingefügt am 6. 2. 2001]
-3.2 Ausnahmen
-Keine Betriebsbewilligung nach diesem Gesetz benötigen diejenigen Betriebe, die im Besitz einer
-Betriebsbewilligung nach Spital- oder Fürsorgegesetzgebung oder nach anderen kantonalen oder
-eidgenössischen Spezialbestimmungen sind.
-Art. 16b [Eingefügt am 6. 2. 2001]
-3.3 Bewilligungsvoraussetzungen
-1 Die Betriebsbewilligung wird erteilt, wenn
-
+Art. 16a * 2 Ausnahmen
+1
+Keine Betriebsbewilligung nach diesem Gesetz benötigen diejenigen Betriebe, die im Besitz einer Betriebsbewilligung nach Spital- oder Fürsorgegesetzgebung oder nach anderen kantonalen oder eidgenössischen Spezialbestimmungen sind.
+Art. 16b * 3 Bewilligungsvoraussetzungen
+1
+Die Betriebsbewilligung wird erteilt, wenn
 a
 
-je nach Betrieb die zweckmässigen Räumlichkeiten, Einrichtungen und Ausrüstungen vorhanden
-sind,
-
+je nach Betrieb die zweckmässigen Räumlichkeiten, Einrichtungen und
+Ausrüstungen vorhanden sind,
 b
-
 die fachliche Verantwortung bei Fachpersonen mit der entsprechenden
 Berufsausübungsbewilligung liegt,
-
 c
-
-der Betrieb zweckmässig organisiert ist und der Einsatz fachlich hinreichend ausgebildeten
-Personals gewährleistet wird und
-
+der Betrieb zweckmässig organisiert ist und der Einsatz fachlich hinreichend ausgebildeten Personals gewährleistet wird und
 d
-
 eine Betriebshaftpflichtversicherung abgeschlossen ist.
+2
+Die Betriebsbewilligung kann natürlichen oder juristischen Personen sowie
+Handelsgesellschaften erteilt werden. Sie kann befristet oder mit Auflagen oder
+Bedingungen erteilt werden, wenn die konkreten Umstände dies erfordern.
+3
 
-2 Die Betriebsbewilligung kann natürlichen oder juristischen Personen sowie Handelsgesellschaften erteilt
+Die Gesuchstellerin oder der Gesuchsteller hat alle erforderlichen Unterlagen
+zur Beurteilung des Gesuchs oder der Einhaltung von Auflagen und Bedingungen beizubringen.
+Art. 17 *
 
-werden. Sie kann befristet oder mit Auflagen oder Bedingungen erteilt werden, wenn die konkreten
-Umstände dies erfordern.
-3 Die Gesuchstellerin oder der Gesuchsteller hat alle erforderlichen Unterlagen zur Beurteilung des
+Administrative Massnahmen
+1 Entzug der Bewilligung
+1
+Die zuständige Stelle der Gesundheits- und Fürsorgedirektion entzieht eine
+Berufsausübungs- oder eine Betriebsbewilligung, wenn deren Voraussetzungen nicht mehr erfüllt sind oder nachträglich Tatsachen festgestellt werden, auf
+Grund derer sie hätte verweigert werden müssen.
+Art. 17a * 2 Disziplinarmassnahmen
+1
+Bei Verletzung beruflicher Pflichten oder anderer gesundheitsrechtlicher Vorschriften kann die zuständige Stelle der Gesundheits- und Fürsorgedirektion
+die in Artikel 43 MedBG vorgesehenen Disziplinarmassnahmen gegen die Inhaberin oder den Inhaber einer Berufsausübungsbewilligung anordnen.
 
-Gesuchs oder der Einhaltung von Auflagen und Bedingungen beizubringen.
-Art. 17 [Fassung vom 19. 1. 2010]
-4. Administrative Massnahmen
-4.1 Entzug der Bewilligung
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion entzieht eine Berufsausübungs- oder eine
-Betriebsbewilligung, wenn deren Voraussetzungen nicht mehr erfüllt sind oder nachträglich Tatsachen
-festgestellt werden, auf Grund derer sie hätte verweigert werden müssen.
-Art. 17a [Fassung vom 19. 1. 2010]
-4.2 Disziplinarmassnahmen
-Bei Verletzung beruflicher Pflichten oder anderer gesundheitsrechtlicher Vorschriften kann die zuständige
-Stelle der Gesundheits- und Fürsorgedirektion die in Artikel 43 MedBG vorgesehenen
-Disziplinarmassnahmen gegen die Inhaberin oder den Inhaber einer Berufsausübungsbewilligung
-anordnen.
-Art. 17b [Eingefügt am 19. 1. 2010]
-4.3 Massnahmen gegen Inhaberinnen oder Inhaber einer Betriebsbewilligung
-1 Bei Verletzung betrieblicher Pflichten oder anderer gesundheitsrechtlicher Vorschriften kann die
+811.01
 
-zuständige Stelle der Gesundheits- und Fürsorgedirektion folgende Massnahmen gegen die Inhaberin
-oder den Inhaber einer Betriebsbewilligung anordnen:
+8
+
+Art. 17b *
+
+3 Massnahmen gegen Inhaberinnen oder Inhaber einer Betriebsbewilligung
+1
+Bei Verletzung betrieblicher Pflichten oder anderer gesundheitsrechtlicher
+Vorschriften kann die zuständige Stelle der Gesundheits- und Fürsorgedirektion folgende Massnahmen gegen die Inhaberin oder den Inhaber einer
+Betriebsbewilligung anordnen:
 a
+b
+c
 
 eine Verwarnung,
-
-b
-
 einen Verweis,
-
-c
-
-eine Busse bis zu 20 000 Franken.
-
-2 Bei schwerer oder wiederholter Verletzung betrieblicher Pflichten oder anderer gesundheitsrechtlicher
-
-Vorschriften kann eine Betriebsbewilligung entzogen werden.
-Art. 18 [Fassung vom 19. 1. 2010]
-
-4.4 Verjährung
+eine Busse bis zu 20'000 Franken.
+2
+Bei schwerer oder wiederholter Verletzung betrieblicher Pflichten oder anderer gesundheitsrechtlicher Vorschriften kann eine Betriebsbewilligung entzogen
+werden.
+Art. 17c * 4 Meldepflicht
+1
+Die Gerichts- und Verwaltungsbehörden melden der zuständigen Stelle der
+Gesundheits- und Fürsorgedirektion unverzüglich Vorfälle, bei denen berufliche
+oder betriebliche Pflichten verletzt worden sein könnten.
+Art. 18 *
+5 Verjährung *
+1
 Die Verfolgungsverjährung richtet sich nach Artikel 46 MedBG.
-Art. 19 [Fassung vom 6. 2. 2001]
-5. Freie Tätigkeiten
-5.1 Grundsatz und Einschränkungen
-1 Tätigkeiten des Gesundheitswesens, die nach Artikel 15 nicht bewilligungspflichtig sind, können
+Art. 19 *
 
-grundsätzlich frei ausgeübt werden.
-2 Dienstleistungserbringende nach Absatz 1 dürfen
+Freie Tätigkeiten
+1 Grundsatz und Einschränkungen
+1
+Tätigkeiten des Gesundheitswesens, die nach Artikel 15 nicht bewilligungspflichtig sind, können grundsätzlich frei ausgeübt werden.
+2
 
 a
 
-keine diagnostische oder behandelnde Tätigkeit ausüben, welche die Kenntnisse einer
-Fachperson voraussetzt;
+Dienstleistungserbringende nach Absatz 1 dürfen
 
+keine diagnostische oder behandelnde Tätigkeit ausüben, welche die
+Kenntnisse einer Fachperson voraussetzt;
 b
-
 keine ansteckenden Krankheiten nach Epidemiengesetzgebung behandeln;
-
 c
+keine irreführende oder unwahre Werbung betreiben und keine Titel und
+Berufsbezeichnungen verwenden, die zu Täuschung über ihre Ausbildung
+Anlass geben können.
+3
+Der Regierungsrat kann festlegen, dass bestimmte freie Tätigkeiten wegen
+möglicher Gefährdung nur durch Personen ausgeübt werden dürfen, die unter
+fachlicher Aufsicht und Verantwortung einer Fachperson stehen.
 
-keine irreführende oder unwahre Werbung betreiben und keine Titel und Berufsbezeichnungen
-verwenden, die zu Täuschung über ihre Ausbildung Anlass geben können.
+9
 
-3 Der Regierungsrat kann festlegen, dass bestimmte freie Tätigkeiten wegen möglicher Gefährdung nur
+811.01
 
-durch Personen ausgeübt werden dürfen, die unter fachlicher Aufsicht und Verantwortung einer
-Fachperson stehen.
-Art. 19a [Eingefügt am 6. 2. 2001]
-5.2 Aufsichtsrechtliche Massnahmen
-1 Die zuständige Stelle der Gesundheits- und Fürsorgedirektion kann eine bewilligungsfreie Tätigkeit
+Art. 19a * 2 Aufsichtsrechtliche Massnahmen
+1
+Die zuständige Stelle der Gesundheits- und Fürsorgedirektion kann eine bewilligungsfreie Tätigkeit verbieten oder einschränken, wenn sie die Gesundheit
+der behandelten Personen gefährdet oder schädigt.
+2
 
-verbieten oder einschränken, wenn sie die Gesundheit der behandelten Personen gefährdet oder schädigt.
-2 Bei begründetem Verdacht auf eine Gesundheitsgefährdung kann die zuständige Stelle der
+Bei begründetem Verdacht auf eine Gesundheitsgefährdung kann die zuständige Stelle der Gesundheits-und Fürsorgedirektion den Nachweis der Gesundheitsverträglichkeit verlangen. Sie kann die Tätigkeit vorsorglich verbieten,
+wenn das zum Schutz der Betroffenen notwendig erscheint.
+Art. 20 *
+Mitteilungen, Veröffentlichung
+1
+Fachpersonen, die für ihre Tätigkeit einer Bewilligung bedürfen, haben der zuständigen Stelle der Gesundheits- und Fürsorgedirektion das Praxisdomizil sowie die definitive Aufgabe ihrer Tätigkeit zu melden.
+2
 
-Gesundheits-und Fürsorgedirektion den Nachweis der Gesundheitsverträglichkeit verlangen. Sie kann die
-Tätigkeit vorsorglich verbieten, wenn das zum Schutz der Betroffenen notwendig erscheint.
-Art. 20 [Fassung vom 6. 2. 2001]
-6. Mitteilungen, Veröffentlichung
-1 Fachpersonen, die für ihre Tätigkeit einer Bewilligung bedürfen, haben der zuständigen Stelle der
+Inhaberinnen und Inhaber einer Berufsausübungs- oder Betriebsbewilligung
+werden in einem öffentlichen Register der zuständigen Stelle der Gesundheitsund Fürsorgedirektion aufgeführt. Die Einsichtnahme ist kostenlos.
+3
 
-Gesundheits- und Fürsorgedirektion das Praxisdomizil sowie die definitive Aufgabe ihrer Tätigkeit zu
-melden.
-2 Inhaberinnen und Inhaber einer Berufsausübungs- oder Betriebsbewilligung werden in einem
+Die Gesundheits- und Fürsorgedirektion kann die Register nach Absatz 2
+durch ein Abrufverfahren im Internet öffentlich zugänglich machen. *
+4
 
-öffentlichen Register der zuständigen Stelle der Gesundheits- und Fürsorgedirektion aufgeführt. Die
-Einsichtnahme ist kostenlos.
-3 Die Gesundheits- und Fürsorgedirektion kann die Register nach Absatz 2 durch ein Abrufverfahren im
+Der Entzug einer Berufsausübungs- oder Betriebsbewilligung oder das Verbot
+einer Tätigkeit des Gesundheitswesens wird veröffentlicht, wenn dies im Interesse der Öffentlichkeit geboten erscheint.1)
+Art. 21 *
+Ausführungsbestimmungen, Vorbehalt übergeordneten Rechts
+1
+Der Regierungsrat erlässt durch Verordnung ausführende Bestimmungen
+über die Zulassung zu Tätigkeiten des Gesundheitswesens.
+2
 
-Internet öffentlich zugänglich machen. [Fassung vom 19. 1. 2010]
-4 Der Entzug einer Berufsausübungs- oder Betriebsbewilligung oder das Verbot einer Tätigkeit des
+Vorbehalten bleiben abweichende Bestimmungen nach Staatsvertrags-, Bundes- und interkantonalem Recht.
 
-Gesundheitswesens wird veröffentlicht, wenn dies im Interesse der Öffentlichkeit geboten erscheint.
-[Entspricht dem bisherigen Absatz 3]
+2.2 Rechte und Pflichten der Gesundheitsfachpersonen *
+Art. 22 *
+Berufspflichten
+1
+Die Berufspflichten der Fachpersonen richten sich nach Artikel 40 MedBG.
+2
 
-Art. 21 [Fassung vom 6. 2. 2001]
-7. Ausführungsbestimmungen, Vorbehalt übergeordneten Rechts
-1 Der Regierungsrat erlässt durch Verordnung ausführende Bestimmungen über die Zulassung zu
+Vorbehalten bleiben die nachfolgenden Bestimmungen dieses Abschnitts sowie die Vorschriften über die Rechte der Patientinnen und Patienten.
 
-Tätigkeiten des Gesundheitswesens.
-2 Vorbehalten bleiben abweichende Bestimmungen nach Staatsvertrags-, Bundes- und interkantonalem
+1)
 
-Recht.
-2. Rechte und Pflichten der Gesundheitsfachpersonen [Titel Fassung vom 6. 2. 2001]
-Art. 22 [Fassung vom 19. 1. 2010]
-1. Berufspflichten
-1 Die Berufspflichten der Fachpersonen richten sich nach Artikel 40 MedBG.
-2 Vorbehalten bleiben die nachfolgenden Bestimmungen dieses Abschnitts sowie die Vorschriften über die
+Entspricht dem bisherigen Absatz 3
 
-Rechte der Patientinnen und Patienten.
-Art. 23 [Fassung vom 19. 1. 2010]
-2. Weigerung aus Gewissensgründen
-1 Die Fachperson kann die Mitwirkung an einer Behandlung verweigern, die ihren ethischen oder
+811.01
 
-religiösen Überzeugungen widerspricht. Dies gilt nicht in Fällen, in denen die Behandlung erforderlich ist,
-um eine schwere und unmittelbare Gefahr für die Gesundheit der Patientin oder des Patienten
-abzuwenden.
-2 Allfällige Gewissenskonflikte sind der Patientin oder dem Patienten vor Behandlungsbeginn bekannt zu
+10
 
-geben. Die Fachperson muss ihre Haltung der Arbeitgeberin oder dem Arbeitgeber offenlegen und
-frühzeitig mögliche Vorbehalte anmelden.
-Art. 24
-... [Aufgehoben am 19. 1. 2010]
-Art. 25 [Fassung vom 6. 2. 2001]
-4. Persönliche Ausübung, Stellvertretung
-1 Die Fachperson hat ihre bewilligte Tätigkeit persönlich auszuüben. Sie kann einzelne Verrichtungen an
+Art. 23 *
+Weigerung aus Gewissensgründen
+1
+Die Fachperson kann die Mitwirkung an einer Behandlung verweigern, die ihren ethischen oder religiösen Überzeugungen widerspricht. Dies gilt nicht in
+Fällen, in denen die Behandlung erforderlich ist, um eine schwere und unmittelbare Gefahr für die Gesundheit der Patientin oder des Patienten abzuwenden.
+2
 
-Personen unter ihrer fachlichen Aufsicht und Verantwortung übertragen, wenn diese dafür hinreichend
-qualifiziert sind und die allenfalls erforderlichen Fähigkeitsausweise besitzen.
-2 Die Fachperson darf sich nur durch eine andere Fachperson vertreten lassen, die als Inhaberin oder
+Allfällige Gewissenskonflikte sind der Patientin oder dem Patienten vor Behandlungsbeginn bekannt zu geben. Die Fachperson muss ihre Haltung der
+Arbeitgeberin oder dem Arbeitgeber offenlegen und frühzeitig mögliche Vorbehalte anmelden.
+Art. 24 *
 
-Inhaber einer Berufsausübungsbewilligung zur Ausübung derselben Tätigkeit berechtigt ist.
-3 Die Fachperson kann wegen Krankheit, Ferien oder anderweitiger vorübergehender Verhinderung mit
+…
 
-Bewilligung der zuständigen Stelle der Gesundheits- und Fürsorgedirektion durch eine Person vertreten
-werden, die die fachlichen Voraussetzungen erfüllt, aber nicht Inhaberin einer Berufsausübungsbewilligung
-ist.
-Art. 26 [Fassung vom 6. 2. 2001]
-5. Dokumentationspflicht
-1 Die Fachperson hat über die Behandlung einer Patientin oder eines Patienten fortlaufend
+Art. 25 *
+Persönliche Ausübung, Stellvertretung
+1
+Die Fachperson hat ihre bewilligte Tätigkeit persönlich auszuüben. Sie kann
+einzelne Verrichtungen an Personen unter ihrer fachlichen Aufsicht und Verantwortung übertragen, wenn diese dafür hinreichend qualifiziert sind und die allenfalls erforderlichen Fähigkeitsausweise besitzen.
+2
 
-Aufzeichnungen zu führen und den Behandlungsverlauf angemessen zu dokumentieren. Die
-Dokumentation muss insbesondere die Sachverhaltsfeststellungen, die Diagnose, die angeordneten
-Therapieformen sowie Ablauf und Gegenstand der Aufklärung enthalten.
-2 Die Behandlungsdokumentation ist unter Beachtung der erforderlichen Sicherheitsmassnahmen so
+Die Fachperson darf sich nur durch eine andere Fachperson vertreten lassen,
+die als Inhaberin oder Inhaber einer Berufsausübungsbewilligung zur Ausübung derselben Tätigkeit berechtigt ist.
+3
 
-lange aufzubewahren, als sie für die Gesundheit der Patientin oder des Patienten von Interesse ist,
-mindestens aber während zehn Jahren. Der Regierungsrat kann für bestimmte Tätigkeiten längere
-Aufbewahrungsfristen vorsehen, wenn dies im Interesse der Patientinnen und Patienten liegt.
-3 Bei Praxisaufgabe besteht die Aufbewahrungspflicht im Rahmen von Absatz 2 weiter. Die Fachperson
+Die Fachperson kann wegen Krankheit, Ferien oder anderweitiger vorübergehender Verhinderung mit Bewilligung der zuständigen Stelle der Gesundheitsund Fürsorgedirektion durch eine Person vertreten werden, die die fachlichen
+Voraussetzungen erfüllt, aber nicht Inhaberin einer Berufsausübungsbewilligung ist.
+Art. 26 *
+Dokumentationspflicht
+1
+Die Fachperson hat über die Behandlung einer Patientin oder eines Patienten
+fortlaufend Aufzeichnungen zu führen und den Behandlungsverlauf angemessen zu dokumentieren. Die Dokumentation muss insbesondere die Sachverhaltsfeststellungen, die Diagnose, die angeordneten Therapieformen sowie Ablauf und Gegenstand der Aufklärung enthalten.
+2
 
-hat zu gewährleisten, dass die Behandlungsdokumentation unter Wahrung der Schweigepflicht verwaltet
-und den berechtigten Patientinnen und Patienten der Zugang dazu ermöglicht wird.
-4 Die Fachperson kann sich auf Grund einer schriftlichen Vereinbarung mit der Patientin oder dem
+Die Behandlungsdokumentation ist unter Beachtung der erforderlichen Sicherheitsmassnahmen so lange aufzubewahren, als sie für die Gesundheit der
+Patientin oder des Patienten von Interesse ist, mindestens aber während zehn
+Jahren. Der Regierungsrat kann für bestimmte Tätigkeiten längere Aufbewahrungsfristen vorsehen, wenn dies im Interesse der Patientinnen und Patienten
+liegt.
 
-Patienten von ihrer Aufbewahrungspflicht befreien, indem sie die Behandlungsdokumentation der
-nachbehandelnden Fachperson oder der Patientin oder dem Patienten übergibt.
-5 Wenn die vorschriftsmässige Aufbewahrung der Behandlungsdokumentation durch die Fachperson nicht
+11
 
-gewährleistet wird, kann die zuständige Stelle der Gesundheits- und Fürsorgedirektion die
-Ersatzvornahme durch eine von ihr bezeichnete Stelle auf Kosten der Fachperson anordnen.
-Art. 27 [Fassung vom 6. 2. 2001]
-6. Schweigepflicht
-1 Die Fachperson ist verpflichtet, über alles, was ihr Patientinnen und Patienten im Zusammenhang mit
+811.01
 
-der Behandlung mitteilen und was sie dabei wahrnimmt, gegenüber Drittpersonen Stillschweigen zu
-bewahren.
-2 Die Schweigepflicht entfällt, wenn die Patientin oder der Patient oder die zuständige Stelle der
+3
 
-Gesundheits- und Fürsorgedirektion zur Auskunftserteilung ermächtigt hat oder wenn auf Grund einer
-gesetzlichen Bestimmung eine Auskunftspflicht oder ein Auskunftsrecht besteht.
+Bei Praxisaufgabe besteht die Aufbewahrungspflicht im Rahmen von Absatz 2
+weiter. Die Fachperson hat zu gewährleisten, dass die Behandlungsdokumentation unter Wahrung der Schweigepflicht verwaltet und den berechtigten Patientinnen und Patienten der Zugang dazu ermöglicht wird.
+4
 
-Art. 28 [Fassung vom 6. 2. 2001]
-7. Auskunftspflicht, Auskunftsrecht
-1 Die Fachperson hat im Rahmen ihrer Berufsausübung festgestellte aussergewöhnliche Todesfälle
+Die Fachperson kann sich auf Grund einer schriftlichen Vereinbarung mit der
+Patientin oder dem Patienten von ihrer Aufbewahrungspflicht befreien, indem
+sie die Behandlungsdokumentation der nachbehandelnden Fachperson oder
+der Patientin oder dem Patienten übergibt.
+5
 
-unverzüglich den zuständigen Strafverfolgungsbehörden anzuzeigen.
-2 Sie ist ohne Rücksicht auf die Bindung an das Berufsgeheimnis ermächtigt, den
+Wenn die vorschriftsmässige Aufbewahrung der Behandlungsdokumentation
+durch die Fachperson nicht gewährleistet wird, kann die zuständige Stelle der
+Gesundheits- und Fürsorgedirektion die Ersatzvornahme durch eine von ihr bezeichnete Stelle auf Kosten der Fachperson anordnen.
+Art. 27 *
+Schweigepflicht
+1
+Die Fachperson ist verpflichtet, über alles, was ihr Patientinnen und Patienten
+im Zusammenhang mit der Behandlung mitteilen und was sie dabei wahrnimmt, gegenüber Drittpersonen Stillschweigen zu bewahren.
+2
 
-Strafverfolgungsbehörden Wahrnehmungen zu melden, die auf ein Verbrechen oder Vergehen gegen Leib
-und Leben, die öffentliche Gesundheit oder die sexuelle Integrität schliessen lassen.
-3 Sie ist ohne Rücksicht auf die Bindung an das Berufsgeheimnis ermächtigt, den zuständigen Behörden
+Die Schweigepflicht entfällt, wenn die Patientin oder der Patient oder die zuständige Stelle der Gesundheits- und Fürsorgedirektion zur Auskunftserteilung
+ermächtigt hat oder wenn auf Grund einer gesetzlichen Bestimmung eine Auskunftspflicht oder ein Auskunftsrecht besteht.
+Art. 28 *
+Auskunftspflicht, Auskunftsrecht
+1
+Die Fachperson hat im Rahmen ihrer Berufsausübung festgestellte aussergewöhnliche Todesfälle unverzüglich den zuständigen Strafverfolgungsbehörden
+anzuzeigen.
+2
 
-Wahrnehmungen zu melden, die bei einer im Rahmen des Straf- und Massnahmenvollzugs oder des
-Vollzugs der fürsorgerischen Unterbringung [Fassung vom 1. 2. 2012] behandelten Person auf
-Gemeingefährlichkeit oder bei erkannter Gemeingefährlichkeit auf deren Veränderung schliessen lassen.
-4 Sie ist von der Anzeigepflicht an die Staatsanwaltschaft für ein von Amtes wegen zu verfolgendes
+Sie ist ohne Rücksicht auf die Bindung an das Berufsgeheimnis ermächtigt,
+den Strafverfolgungsbehörden Wahrnehmungen zu melden, die auf ein Verbrechen oder Vergehen gegen Leib und Leben, die öffentliche Gesundheit oder
+die sexuelle Integrität schliessen lassen.
+3
 
-Verbrechen nach Artikel 48 Absatz 1 des Einführungsgesetzes vom 11. Juni 2009 zur
-Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung (EG ZSJ) [BSG 271.1]
-befreit. [Fassung vom 11. 6. 2009]
-5 Weitere spezialgesetzliche Auskunftspflichten und Auskunftsrechte bleiben vorbehalten.
+Sie ist ohne Rücksicht auf die Bindung an das Berufsgeheimnis ermächtigt,
+den zuständigen Behörden Wahrnehmungen zu melden, die bei einer im Rahmen des Straf- und Massnahmenvollzugs oder des Vollzugs der fürsorgerischen Unterbringung behandelten Person auf Gemeingefährlichkeit oder bei
+erkannter Gemeingefährlichkeit auf deren Veränderung schliessen lassen. *
 
-Art. 29
-... [Aufgehoben am 19. 1. 2010]
-Art. 30
-... [Aufgehoben am 19. 1. 2010]
-Art. 30a [Eingefügt am 6. 2. 2001]
-10. Notfalldienstpflicht
-10.1 Grundsatz
-1 Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte sowie Hebammen und Entbindungspfleger mit
+811.01
 
-Berufsausübungsbewilligung sind verpflichtet, sich an einem Notfalldienst zu beteiligen. Sie sind für die
-Organisation des ambulanten Notfalldienstes selbst besorgt oder können dessen Organisation den
-Berufsverbänden übertragen.
-2 In Ortschaften mit mindestens zwei öffentlichen Apotheken sind deren Inhaberinnen und Inhaber
+12
 
-verpflichtet, die Notfallversorgung mit Heilmitteln zu gewährleisten.
-3 Die zuständige Stelle der Gesundheits- und Fürsorgedirektion ist über die Organisation des ambulanten
+4
 
-Notfalldienstes zu orientieren. Sie regelt die Organisation des ambulanten Notfalldienstes, wenn diese
-nicht anderweitig sichergestellt ist, und entscheidet bei Streitigkeiten aus der Notfalldienstpflicht.
-Art. 30b [Eingefügt am 6. 2. 2001]
-10.2 Ausnahmen
-1 Die Organisatoren des Notfalldienstes können bei Vorliegen eines wichtigen Grundes eine Person auf
+Sie ist von der Anzeigepflicht an die Staatsanwaltschaft für ein von Amtes wegen zu verfolgendes Verbrechen nach Artikel 48 Absatz 1 des Einführungsgesetzes vom 11. Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung
+und zur Jugendstrafprozessordnung (EG ZSJ)1) befreit. *
+5
 
-Gesuch hin von der Notfalldienstpflicht befreien oder sie von dieser Pflicht ausschliessen.
-2 Von der Notfalldienstpflicht befreite oder ausgeschlossene Fachpersonen können wieder in Pflicht
+Weitere spezialgesetzliche Auskunftspflichten und Auskunftsrechte bleiben
+vorbehalten.
+Art. 29 *
 
-genommen werden, wenn der Befreiungs- oder Ausschlussgrund weggefallen oder wenn es zur
-Sicherstellung der Versorgung notwendig ist.
-3 Fachpersonen, die keinen Notfalldienst leisten, haben eine Ersatzabgabe an die Organisatoren des
+…
 
-Notfalldienstes zu entrichten. Die Ersatzabgabe beträgt 500 Franken pro Notfalldienst, jedoch höchstens
-15 000 Franken pro Jahr. [Fassung vom 19. 1. 2010]
-Art. 31 [Fassung vom 19. 1. 2010]
-11. Heilmittelversorgung
-11.1 Grundsatz
-1 Der Umgang mit Heilmitteln richtet sich nach der Heilmittelgesetzgebung des Bundes sowie den
+Art. 30 *
 
-Vorschriften dieses Gesetzes und den darauf gestützten Ausführungsbestimmungen des Regierungsrates.
-2 Ärztinnen und Ärzte sowie Zahnärztinnen und Zahnärzte dürfen Arzneimittel in Notfällen, bei
+…
 
-Hausbesuchen und bei Erstversorgung abgeben.
+Art. 30a *
 
-3 Der Regierungsrat regelt die Anwendung von Arzneimitteln durch Fachpersonen.
+Notfalldienstpflicht
+1 Grundsatz
+1
+Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte sowie Hebammen und
+Entbindungspfleger mit Berufsausübungsbewilligung sind verpflichtet, sich an
+einem Notfalldienst zu beteiligen. Sie sind für die Organisation des ambulanten
+Notfalldienstes selbst besorgt oder können dessen Organisation den Berufsverbänden übertragen.
+2
 
-Art. 32 [Fassung vom 6. 2. 2001]
-11.2 Privatapotheken
-1 Die zuständige Stelle der Gesundheits- und Fürsorgedirektion ermächtigt zur Führung einer
+In Ortschaften mit mindestens zwei öffentlichen Apotheken sind deren Inhaberinnen und Inhaber verpflichtet, die Notfallversorgung mit Heilmitteln zu
+gewährleisten.
+3
 
-Privatapotheke
+Die zuständige Stelle der Gesundheits- und Fürsorgedirektion ist über die Organisation des ambulanten Notfalldienstes zu orientieren. Sie regelt die Organisation des ambulanten Notfalldienstes, wenn diese nicht anderweitig sichergestellt ist, und entscheidet bei Streitigkeiten aus der Notfalldienstpflicht.
+Art. 30b * 2 Ausnahmen
+1
+Die Organisatoren des Notfalldienstes können bei Vorliegen eines wichtigen
+Grundes eine Person auf Gesuch hin von der Notfalldienstpflicht befreien oder
+sie von dieser Pflicht ausschliessen.
+2
+
+Von der Notfalldienstpflicht befreite oder ausgeschlossene Fachpersonen
+können wieder in Pflicht genommen werden, wenn der Befreiungs- oder Ausschlussgrund weggefallen oder wenn es zur Sicherstellung der Versorgung notwendig ist.
+3
+
+Fachpersonen, die keinen Notfalldienst leisten, haben eine Ersatzabgabe an
+die Organisatoren des Notfalldienstes zu entrichten. Die Ersatzabgabe beträgt
+500 Franken pro Notfalldienst, jedoch höchstens 15'000 Franken pro Jahr. *
+1)
+
+BSG 271.1
+
+13
+
+811.01
+
+Art. 31 *
+
+Heilmittelversorgung
+1 Grundsatz
+1
+Der Umgang mit Heilmitteln richtet sich nach der Heilmittelgesetzgebung des
+Bundes sowie den Vorschriften dieses Gesetzes und den darauf gestützten
+Ausführungsbestimmungen des Regierungsrates.
+2
+
+Ärztinnen und Ärzte sowie Zahnärztinnen und Zahnärzte dürfen Arzneimittel
+in Notfällen, bei Hausbesuchen und bei Erstversorgung abgeben.
+3
+
+Der Regierungsrat regelt die Anwendung von Arzneimitteln durch Fachpersonen.
+Art. 32 *
+2 Privatapotheken
+1
+Die zuständige Stelle der Gesundheits- und Fürsorgedirektion ermächtigt zur
+Führung einer Privatapotheke
 a
 
-Ärztinnen und Ärzte in Ortschaften, in denen die Notfallversorgung mit Arzneimitteln nicht durch
-mindestens zwei öffentliche Apotheken gewährleistet ist;
-
+Ärztinnen und Ärzte in Ortschaften, in denen die Notfallversorgung mit
+Arzneimitteln nicht durch mindestens zwei öffentliche Apotheken
+gewährleistet ist;
 b
+eine Institution des Gesundheitswesens, soweit diese zur Erfüllung ihres
+Auftrags darauf angewiesen ist und wenn die fachliche Verantwortung bei
+einer Apothekerin oder einem Apotheker oder bei einer Ärztin oder einem
+Arzt mit Berufsausübungsbewilligung liegt.
+2
+Für die Erteilung der Bewilligung gelten im Übrigen sinngemäss die Vorschriften von Artikel 16b.
+Art. 33 *
+3 Heilmittelbestände
+1
+Die Fachpersonen haben ihre Heilmittelbestände nach den Regeln der Fachkunde zu halten. Die zuständige Stelle der Gesundheits- und Fürsorgedirektion
+überprüft die Einhaltung dieser Vorschriften durch periodische, stichprobenartige Inspektionen.
+Art. 34 *
+Forschung am Menschen
+1
+Medizinische Forschungsuntersuchungen am Menschen sind nur mit Bewilligung der kantonalen Ethikkommission zulässig.
 
-eine Institution des Gesundheitswesens, soweit diese zur Erfüllung ihres Auftrags darauf
-angewiesen ist und wenn die fachliche Verantwortung bei einer Apothekerin oder einem
-Apotheker oder bei einer Ärztin oder einem Arzt mit Berufsausübungsbewilligung liegt.
+811.01
 
-2 Für die Erteilung der Bewilligung gelten im Übrigen sinngemäss die Vorschriften von Artikel 16b.
+14
 
-Art. 33 [Fassung vom 6. 2. 2001]
-11.3 Heilmittelbestände
-Die Fachpersonen haben ihre Heilmittelbestände nach den Regeln der Fachkunde zu halten. Die
-zuständige Stelle der Gesundheits- und Fürsorgedirektion überprüft die Einhaltung dieser Vorschriften
-durch periodische, stichprobenartige Inspektionen.
-Art. 34 [Fassung vom 6. 2. 2001]
-12. Forschung am Menschen
-1 Medizinische Forschungsuntersuchungen am Menschen sind nur mit Bewilligung der kantonalen
+2
 
-Ethikkommission zulässig.
-2 Urteilsfähige Personen dürfen nur in eine medizinische Forschungsuntersuchung einbezogen werden,
+Urteilsfähige Personen dürfen nur in eine medizinische Forschungsuntersuchung einbezogen werden, wenn sie nach vorgängiger vollständiger und verständlicher Aufklärung schriftlich eingewilligt haben. Der Regierungsrat bestimmt in Übereinstimmung mit den gesamtschweizerisch anerkannten Regeln,
+unter welchen Bedingungen ausnahmsweise medizinische Forschungsuntersuchungen an minderjährigen, urteilsunfähigen oder unter umfassender Beistandschaft stehenden Personen zulässig sind. *
+3
 
-wenn sie nach vorgängiger vollständiger und verständlicher Aufklärung schriftlich eingewilligt haben. Der
-Regierungsrat bestimmt in Übereinstimmung mit den gesamtschweizerisch anerkannten Regeln, unter
-welchen Bedingungen ausnahmsweise medizinische Forschungsuntersuchungen an minderjährigen,
-urteilsunfähigen oder unter umfassender Beistandschaft stehenden Personen [Fassung vom 1. 2. 2012]
-zulässig sind.
-3 Medizinische Forschungsuntersuchungen dürfen nur von wissenschaftlich qualifizierten Personen und
+Medizinische Forschungsuntersuchungen dürfen nur von wissenschaftlich
+qualifizierten Personen und unter Einhaltung der einschlägigen fachlichen
+Grundsätze erfolgen.
+4
 
-unter Einhaltung der einschlägigen fachlichen Grundsätze erfolgen.
-4 Der Regierungsrat erlässt in Übereinstimmung mit den gesamtschweizerisch anerkannten Regeln
-
-nähere Bestimmungen, insbesondere
+Der Regierungsrat erlässt in Übereinstimmung mit den gesamtschweizerisch
+anerkannten Regeln nähere Bestimmungen, insbesondere
 a
+b
 
 zum Schutz der Versuchspersonen,
-
-b
-
 zu Wahl, Zusammensetzung, Aufgaben und Arbeitsweise der Ethikkommission.
 
-Art. 35 [Fassung vom 6. 2. 2001]
-13. Obduktion
-1 Eine Obduktion kann durchgeführt werden, wenn die verstorbene Person oder an ihrer Stelle die
+Art. 35 *
+Obduktion
+1
+Eine Obduktion kann durchgeführt werden, wenn die verstorbene Person
+oder an ihrer Stelle die nächsten Angehörigen oder eine ihr nahe stehende
+Person ausdrücklich eingewilligt haben.
+2
 
-nächsten Angehörigen oder eine ihr nahe stehende Person ausdrücklich eingewilligt haben.
-2 Die Entnahme eines Organs zur Sicherung der Diagnose ist möglich, wenn die berechtigten Personen
+Die Entnahme eines Organs zur Sicherung der Diagnose ist möglich, wenn
+die berechtigten Personen nichts anderes verfügt haben.
+3
 
-nichts anderes verfügt haben.
-3 Vorbehalten bleiben die Vorschriften des Strafverfahrens sowie besondere Anordnungen der
+Vorbehalten bleiben die Vorschriften des Strafverfahrens sowie besondere
+Anordnungen der zuständigen Stelle der Gesundheits- und Fürsorgedirektion
+zur Sicherung der Diagnose.
+Art. 35a * Organ- und Gewebeentnahme *
+1
+Die Entnahme von Organen und Gewebe zu Transplantationszwecken richtet
+sich nach der Transplantationsgesetzgebung des Bundes. *
+2
 
-zuständigen Stelle der Gesundheits- und Fürsorgedirektion zur Sicherung der Diagnose.
-Art. 35a [Eingefügt am 6. 2. 2001]
-14. Organ- und Gewebeentnahme [Fassung vom 28. 11. 2006]
-1 Die Entnahme von Organen und Gewebe zu Transplantationszwecken richtet sich nach der
+Die Entnahme von Gewebe bei Verstorbenen zu Forschungszwecken ist zulässig, wenn die verstorbene Person oder an ihrer Stelle die nächsten Angehörigen oder eine ihr nahe stehende Person nichts anderes verfügt haben. *
+3
 
-Transplantationsgesetzgebung des Bundes. [Fassung vom 28. 11. 2006]
-2 Die Entnahme von Gewebe bei Verstorbenen zu Forschungszwecken ist zulässig, wenn die verstorbene
+Die Entnahme von Organen und Gewebe bei Verstorbenen zu anderen
+Zwecken ist nur zulässig, wenn die verstorbene Person oder an ihrer Stelle die
+nächsten Angehörigen oder eine ihr nahe stehende Person ausdrücklich eingewilligt haben. *
 
-Person oder an ihrer Stelle die nächsten Angehörigen oder eine ihr nahe stehende Person nichts anderes
-verfügt haben. [Fassung vom 28. 11. 2006]
-3 Die Entnahme von Organen und Gewebe bei Verstorbenen zu anderen Zwecken ist nur zulässig, wenn
+15
 
-die verstorbene Person oder an ihrer Stelle die nächsten Angehörigen oder eine ihr nahe stehende Person
-ausdrücklich eingewilligt haben. [Fassung vom 28. 11. 2006]
-4 Die Bevölkerung ist auf angemessene Weise über die Rechte und Pflichten bei der Organentnahme zu
+811.01
 
-informieren.
-Art. 35b... [Aufgehoben am 28. 11. 2006]
+4
 
-Art. 36
-... [Aufgehoben am 19. 1. 2010]
+Die Bevölkerung ist auf angemessene Weise über die Rechte und Pflichten
+bei der Organentnahme zu informieren.
+Art. 35b *
+Art. 36 *
+
+…
+
 Art. 37
-16. Todesfeststellung
-Die Todesfeststellung richtet sich nach der Transplantationsgesetzgebung des Bundes. [Fassung vom 28.
-11. 2006]
-
-Art. 38 [Fassung vom 6. 2. 2001]
-17. Ausführungsbestimmungen
-Der Regierungsrat erlässt durch Verordnung ausführende Bestimmungen über die Rechte und Pflichten
-der Fachpersonen. Er kann den Erlass und den Vollzug von Ausführungsbestimmungen betreffend die
-Berufsausübung und die Fort- und Weiterbildung an interkantonale Institutionen, an Private oder an die
+Todesfeststellung
+1
+Die Todesfeststellung richtet sich nach der Transplantationsgesetzgebung des
+Bundes. *
+Art. 38 *
+Ausführungsbestimmungen
+1
+Der Regierungsrat erlässt durch Verordnung ausführende Bestimmungen
+über die Rechte und Pflichten der Fachpersonen. Er kann den Erlass und den
+Vollzug von Ausführungsbestimmungen betreffend die Berufsausübung und die
+Fort- und Weiterbildung an interkantonale Institutionen, an Private oder an die
 Gesundheits- und Fürsorgedirektion delegieren.
-3. ... [Titel aufgehoben am 6. 2. 2001]
-III. Rechte und Pflichten der Patientinnen und Patienten [Titel Fassung vom 6. 2. 2001]
-1. Allgemeine Bestimmungen [Titel eingefügt am 6. 2. 2001]
-Art. 39 [Fassung vom 6. 2. 2001]
-1. Aufklärung
-1 Die Fachperson hat die Patientin oder den Patienten im Rahmen ihrer Zuständigkeit vollständig,
 
-angemessen und verständlich aufzuklären.
-2 Die Aufklärung hat sich insbesondere zu erstrecken auf
+2.3 … *
+3 Rechte und Pflichten der Patientinnen und Patienten *
+3.1 Allgemeine Bestimmungen *
+Art. 39 *
+Aufklärung
+1
+Die Fachperson hat die Patientin oder den Patienten im Rahmen ihrer Zuständigkeit vollständig, angemessen und verständlich aufzuklären.
+2
 
 a
 
-den Gesundheitszustand der Patientin oder des Patienten und im Rahmen der Zuständigkeit der
-Fachperson auf die entsprechende Diagnose,
+Die Aufklärung hat sich insbesondere zu erstrecken auf
 
+den Gesundheitszustand der Patientin oder des Patienten und im Rahmen der Zuständigkeit der Fachperson auf die entsprechende Diagnose,
 b
-
-den Gegenstand, die Modalitäten, den Zweck, die Risiken, die Vor- und Nachteile und die Kosten
-der beabsichtigten vorbeugenden, diagnostischen oder therapeutischen Massnahmen und
-
+den Gegenstand, die Modalitäten, den Zweck, die Risiken, die Vor- und
+Nachteile und die Kosten der beabsichtigten vorbeugenden, diagnostischen oder therapeutischen Massnahmen und
 c
-
 die Behandlungsalternativen.
+3
+Die Aufklärung hat mit der gebotenen Schonung zu erfolgen, wenn vorauszusehen ist, dass sie die Patientin oder den Patienten übermässig belastet oder
+den Krankheitsverlauf ungünstig beeinflusst. Sie kann ausnahmsweise unterbleiben, wenn sofortiges Handeln notwendig ist. Die Patientinnen und Patienten sind in diesem Fall aufzuklären, sobald es ihr Zustand erlaubt.
 
-3 Die Aufklärung hat mit der gebotenen Schonung zu erfolgen, wenn vorauszusehen ist, dass sie die
+811.01
 
-Patientin oder den Patienten übermässig belastet oder den Krankheitsverlauf ungünstig beeinflusst. Sie
-kann ausnahmsweise unterbleiben, wenn sofortiges Handeln notwendig ist. Die Patientinnen und
-Patienten sind in diesem Fall aufzuklären, sobald es ihr Zustand erlaubt.
-Art. 39a [Eingefügt am 6. 2. 2001]
-2. Einsicht, Herausgabe
-1 Die Fachperson hat den Patientinnen und Patienten auf Verlangen Einsicht in alle sie betreffenden
+16
 
-Behandlungsunterlagen zu gewähren und diese zu erläutern. Die Patientinnen und Patienten können die
-Herausgabe der Behandlungsunterlagen verlangen.
-2 Die Einsichtnahme ist unentgeltlich. [Fassung vom 31. 3. 2008]
-3 Das Einsichts- und Herausgaberecht gilt nicht
+Art. 39a * Einsicht, Herausgabe
+1
+Die Fachperson hat den Patientinnen und Patienten auf Verlangen Einsicht in
+alle sie betreffenden Behandlungsunterlagen zu gewähren und diese zu erläutern. Die Patientinnen und Patienten können die Herausgabe der Behandlungsunterlagen verlangen.
+2
+
+Die Einsichtnahme ist unentgeltlich. *
+
+3
+
+Das Einsichts- und Herausgaberecht gilt nicht
 
 a
-
-für persönliche Aufzeichnungen der Fachperson, die nicht Bestandteil der eigentlichen
-Behandlungsdokumentation sind oder
-
 b
 
+für persönliche Aufzeichnungen der Fachperson, die nicht Bestandteil der
+eigentlichen Behandlungsdokumentation sind oder
 für Daten betreffend Drittpersonen, wenn deren schützenswerte Interessen vorgehen.
 
-Art. 40 [Fassung vom 6. 2. 2001]
-3. Einwilligung
-3.1 Grundsatz
-1 Die Fachperson darf eine Massnahme nur durchführen, wenn die Patientin oder der Patient nach
+Art. 40 *
 
-vorgängiger Aufklärung eingewilligt hat.
-2 In Notfällen wird die Zustimmung vermutet, wenn die Massnahme dringlich und unerlässlich ist, um eine
+Einwilligung
+1 Grundsatz
+1
+Die Fachperson darf eine Massnahme nur durchführen, wenn die Patientin
+oder der Patient nach vorgängiger Aufklärung eingewilligt hat.
+2
 
-unmittelbare und schwere Gefährdung des Lebens oder der Gesundheit der Patientin oder des Patienten
-abzuwenden, und wenn keine entgegenstehende Meinungsäusserung bekannt ist. Die Aufklärung ist
-nachzuholen, sobald die Umstände es erlauben.
-Art. 40a
-... [Aufgehoben am 1. 2. 2012]
-Art. 40b
-... [Aufgehoben am 1. 2. 2012]
-Art. 40c [Eingefügt am 6. 2. 2001]
-4. Ausführungsbestimmungen
-Der Regierungsrat erlässt durch Verordnung ausführende Bestimmungen über die Rechte und Pflichten
-der Patientinnen und Patienten.
-2. ... [Aufgehoben am 1. 2. 2012]
-Art. 41 bis Art. 41e
-... [Aufgehoben am 1. 2. 2012]
-IV. Finanzielles [Titel Fassung vom 6. 2. 2001]
+In Notfällen wird die Zustimmung vermutet, wenn die Massnahme dringlich
+und unerlässlich ist, um eine unmittelbare und schwere Gefährdung des
+Lebens oder der Gesundheit der Patientin oder des Patienten abzuwenden,
+und wenn keine entgegenstehende Meinungsäusserung bekannt ist. Die Aufklärung ist nachzuholen, sobald die Umstände es erlauben.
+Art. 40a *
+
+…
+
+Art. 40b *
+
+…
+
+Art. 40c * Ausführungsbestimmungen
+1
+Der Regierungsrat erlässt durch Verordnung ausführende Bestimmungen
+über die Rechte und Pflichten der Patientinnen und Patienten.
+
+3.2 … *
+Art. 41 *
+
+…
+
+Art. 41a *
+
+…
+
+Art. 41b *
+
+…
+
+Art. 41c *
+
+…
+
+17
+
+811.01
+
+Art. 41d *
+
+…
+
+Art. 41e *
+
+…
+
+4 Finanzielles *
 Art. 42
 Kosten für Gesundheitspolizei und Verwaltung
-Der Staat und die Gemeinden tragen die ihnen aus dem Vollzug dieses Gesetzes entstehenden Kosten
-für die Gesundheitspolizei und die Verwaltung.
-Art. 43
-... [Aufgehoben am 27. 11. 2000]
-Art. 43 a
-... [Aufgehoben am 27. 11. 2000]
+1
+Der Staat und die Gemeinden tragen die ihnen aus dem Vollzug dieses Gesetzes entstehenden Kosten für die Gesundheitspolizei und die Verwaltung.
+Art. 43 *
+
+…
+
+Art. 43a *
+
+…
+
 Art. 44
 Vorbehalt
+1
 Soweit Spezialgesetzgebungen Finanzierungen vorsehen, gelangen jene Vorschriften zur Anwendung.
 Art. 45
 Gebühren
-Die Erhebung von Gebühren richtet sich nach den Vorschriften des Gesetzes über den Finanzhaushalt
-des Staates Bern [Aufgehoben durch G vom 26. 3. 2002 über die Steuerung von Finanzen und Leistungen, BSG
-620.0].
-Art. 45a bis 45d
-... [Aufgehoben am 5. 6. 2005]
-V. Rechtspflege, Strafbestimmungen und Einführung des Gesetzes [Titel Fassung vom 6. 2. 2001]
-1. Rechtspflege und Strafbestimmungen
-Art. 46 [Fassung vom 17. 9. 1992]
+1
+Die Erhebung von Gebühren richtet sich nach den Vorschriften des Gesetzes
+über den Finanzhaushalt des Staates Bern1).
+Art. 45a *
 
-1. Rechtspflege
-Für Rechtsmittel gegen Verfügungen und für Klagen gegenüber Staat und Gemeinden gelten die
-Vorschriften des Gesetzes über die Verwaltungsrechtspflege [BSG 155.21] und des Gemeindegesetzes
-[BSG 170.11].
-Art. 47 [Fassung vom 6. 2. 2001]
-2. Strafbestimmungen
-2.1 Verstoss gegen Vorschriften
-Mit Busse bis zu 50 000 Franken wird bestraft, [Fassung vom 14. 12. 2004]
+…
+
+Art. 45b *
+
+…
+
+Art. 45c *
+
+…
+
+Art. 45d *
+
+…
+
+5 Rechtspflege, Strafbestimmungen und Einführung des
+Gesetzes *
+5.1 Rechtspflege und Strafbestimmungen
+Art. 46 *
+Rechtspflege
+1
+Für Rechtsmittel gegen Verfügungen und für Klagen gegenüber Staat und
+Gemeinden gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege2) und des Gemeindegesetzes3).
+1)
+
+2)
+3)
+
+Aufgehoben durch G vom 26. 3. 2002 über die Steuerung von Finanzen und Leistungen, BSG
+620.0
+BSG 155.21
+BSG 170.11
+
+811.01
+
+18
+
+Art. 47 *
+
+Strafbestimmungen
+1 Verstoss gegen Vorschriften
+1
+Mit Busse bis zu 50'000 Franken wird bestraft, *
 a
 
-wer eine nach diesem Gesetz bewilligungspflichtige Tätigkeit oder einen bewilligungspflichtigen
-Betrieb ohne Bewilligung oder auf Grund einer durch unwahre Angaben erwirkten Bewilligung
-ausübt beziehungsweise betreibt;
-
 b
-
-wer gegenüber der Bewilligungsbehörde unwahre Angaben von erheblicher Bedeutung macht,
-um eine Berufsausübungs- oder Betriebsbewilligung zu erhalten;
-
 c
-
-wer sich als Vertreterin oder Vertreter eines bewilligungspflichtigen Berufs ausgibt, ohne über
-den entsprechenden Titel zu verfügen;
-
 d
 
-wer eine Tätigkeit des Gesundheitswesens unter Missachtung eines Verbots oder von Auflagen
-nach Artikel 19a ausübt.
+wer eine nach diesem Gesetz bewilligungspflichtige Tätigkeit oder einen
+bewilligungspflichtigen Betrieb ohne Bewilligung oder auf Grund einer
+durch unwahre Angaben erwirkten Bewilligung ausübt beziehungsweise
+betreibt;
+wer gegenüber der Bewilligungsbehörde unwahre Angaben von erheblicher Bedeutung macht, um eine Berufsausübungs- oder Betriebsbewilligung zu erhalten;
+wer sich als Vertreterin oder Vertreter eines bewilligungspflichtigen Berufs
+ausgibt, ohne über den entsprechenden Titel zu verfügen;
+wer eine Tätigkeit des Gesundheitswesens unter Missachtung eines Verbots oder von Auflagen nach Artikel 19a ausübt.
 
-Art. 48 [Fassung vom 14. 12. 2004]
-2.2 Andere Widerhandlungen
-Wer anderen Vorschriften dieses Gesetzes oder der auf ihm beruhenden Erlasse zuwiderhandelt, wird mit
-Busse bestraft. In schweren Fällen oder bei wiederholten Zuwiderhandlungen kann auf Busse bis zu 50
-000 Franken erkannt werden.
+Art. 48 *
+2 Andere Widerhandlungen
+1
+Wer anderen Vorschriften dieses Gesetzes oder der auf ihm beruhenden Erlasse zuwiderhandelt, wird mit Busse bestraft. In schweren Fällen oder bei wiederholten Zuwiderhandlungen kann auf Busse bis zu 50'000 Franken erkannt
+werden.
 Art. 49
-2.3 Widerhandlungen in Geschäftsbetrieben durch Beauftragte
-1 Wird eine Widerhandlung beim Besorgen der Angelegenheiten einer juristischen Person, Kollektiv- oder
+3 Widerhandlungen in Geschäftsbetrieben durch Beauftragte
+1
+Wird eine Widerhandlung beim Besorgen der Angelegenheiten einer juristischen Person, Kollektiv- oder Kommanditgesellschaft, Einzelfirma oder Personengesamtheit ohne Rechtspersönlichkeit oder sonst in Ausübung geschäftlicher oder dienstlicher Verrichtungen für einen anderen begangen, so sind die
+Strafbestimmungen auf diejenigen natürlichen Personen anwendbar, welche
+die Tat verübt haben.
+2
 
-Kommanditgesellschaft, Einzelfirma oder Personengesamtheit ohne Rechtspersönlichkeit oder sonst in
-Ausübung geschäftlicher oder dienstlicher Verrichtungen für einen anderen begangen, so sind die
-Strafbestimmungen auf diejenigen natürlichen Personen anwendbar, welche die Tat verübt haben.
-2 Der Geschäftsherr, Arbeitgeber, Auftraggeber oder Vertretene, der es vorsätzlich oder fahrlässig in
+Der Geschäftsherr, Arbeitgeber, Auftraggeber oder Vertretene, der es vorsätzlich oder fahrlässig in Verletzung einer Rechtspflicht unterlässt, eine Widerhandlung des Untergebenen, Beauftragten oder Vertreters abzuwenden oder in
+ihren Wirkungen aufzuheben, untersteht den Strafbestimmungen, die für den
+entsprechend handelnden Täter gelten.
+3
 
-Verletzung einer Rechtspflicht unterlässt, eine Widerhandlung des Untergebenen, Beauftragten oder
-Vertreters abzuwenden oder in ihren Wirkungen aufzuheben, untersteht den Strafbestimmungen, die für
-den entsprechend handelnden Täter gelten.
-3 Ist der Geschäftsherr, Arbeitgeber, Auftraggeber oder Vertretene eine juristische Person, Kollektiv- oder
+Ist der Geschäftsherr, Arbeitgeber, Auftraggeber oder Vertretene eine juristische Person, Kollektiv- oder Kommanditgesellschaft, Einzelfirma oder Personengesamtheit ohne Rechtspersönlichkeit, so wird Absatz 2 auf die schuldigen
+Organe, Organmitglieder, geschäftsführenden Gesellschafter, tatsächlich
+leitenden Personen oder Liquidatoren angewendet.
 
-Kommanditgesellschaft, Einzelfirma oder Personengesamtheit ohne Rechtspersönlichkeit, so wird Absatz
-2 auf die schuldigen Organe, Organmitglieder, geschäftsführenden Gesellschafter, tatsächlich leitenden
-Personen oder Liquidatoren angewendet.
-Art. 49a [Eingefügt am 6. 2. 2001]
-2.4 Information
-Die Gerichte teilen rechtskräftige Urteile betreffend Pflichtverletzungen von Fachpersonen der
-zuständigen Stelle der Gesundheits- und Fürsorgedirektion mit.
+19
+
+811.01
+
+Art. 49a * 4 Information
+1
+Die Gerichte teilen rechtskräftige Urteile betreffend Pflichtverletzungen von
+Fachpersonen der zuständigen Stelle der Gesundheits- und Fürsorgedirektion
+mit.
 Art. 50
-3. Einziehung;
-Verfall unrechtmässig erworbener Vermögensvorteile
-1 Die zuständige Stelle [Fassung vom 29. 10. 1997] der Gesundheits- und Fürsorgedirektion [Fassung vom
+Einziehung; Verfall unrechtmässig erworbener Vermögensvorteile
+1
+Die zuständige Stelle der Gesundheits- und Fürsorgedirektion ist zur
+administrativen Einziehung von Einrichtungen und Gegenständen befugt, die
+einer verbotenen Tätigkeit dienen oder gedient haben. *
+2
 
-10. 3. 1993] ist zur administrativen Einziehung von Einrichtungen und Gegenständen befugt, die einer
+Vermögensvorteile, die aufgrund einer Verletzung dieses Gesetzes oder der
+gestützt darauf erlassenen Ausführungsbestimmungen und Verfügungen erlangt wurden, verfallen ohne Rücksicht auf die Strafbarkeit der Verletzung zugunsten des Staates Bern.
+3
 
-verbotenen Tätigkeit dienen oder gedient haben.
-2 Vermögensvorteile, die aufgrund einer Verletzung dieses Gesetzes oder der gestützt darauf erlassenen
+Besitzt jemand Vermögenswerte, durch die er einen unrechtmässigen Vorteil
+erlangt hat, nicht mehr, so steht dem Staate ihm gegenüber eine Ersatzforderung in der Höhe des unrechtmässigen Vorteils zu.
 
-Ausführungsbestimmungen und Verfügungen erlangt wurden, verfallen ohne Rücksicht auf die Strafbarkeit
-der Verletzung zugunsten des Staates Bern.
-3 Besitzt jemand Vermögenswerte, durch die er einen unrechtmässigen Vorteil erlangt hat, nicht mehr, so
-
-steht dem Staate ihm gegenüber eine Ersatzforderung in der Höhe des unrechtmässigen Vorteils zu.
-2. Einführungs- und Übergangsbestimmungen
+5.2 Einführungs- und Übergangsbestimmungen
 Art. 51
 Bewilligungen
-Bei Inkrafttreten dieses Gesetzes bestehende Bewilligungen behalten ihre Gültigkeit für die vorgesehene
-Dauer. Ein Widerruf oder Entzug richtet sich nach den Vorschriften dieses Gesetzes.
+1
+Bei Inkrafttreten dieses Gesetzes bestehende Bewilligungen behalten ihre
+Gültigkeit für die vorgesehene Dauer. Ein Widerruf oder Entzug richtet sich
+nach den Vorschriften dieses Gesetzes.
 Art. 52
 Privatapotheken
-1 Ärzte, welche beim Inkrafttreten dieses Gesetzes eine Privatapotheke führen, für welche die
+1
+Ärzte, welche beim Inkrafttreten dieses Gesetzes eine Privatapotheke führen,
+für welche die Voraussetzungen von Artikel 29 Absatz 2 nicht erfüllt sind, sind
+zu deren Weiterführung während längstens zehn Jahren berechtigt, sofern die
+fachlich einwandfreie Führung der Apotheke gewährleistet ist und die erforderlichen Einrichtungen vorhanden sind. Sie haben der Gesundheitsdirektion innert
+eines Jahres Meldung zu erstatten.
+2
 
-Voraussetzungen von Artikel 29 Absatz 2 nicht erfüllt sind, sind zu deren Weiterführung während
-längstens zehn Jahren berechtigt, sofern die fachlich einwandfreie Führung der Apotheke gewährleistet ist
-und die erforderlichen Einrichtungen vorhanden sind. Sie haben der Gesundheitsdirektion innert eines
-Jahres Meldung zu erstatten.
-2 Bewilligungsgesuche gemäss Artikel 29 sind innert eines Jahres seit Inkrafttreten dieses Gesetzes bei
+Bewilligungsgesuche gemäss Artikel 29 sind innert eines Jahres seit Inkrafttreten dieses Gesetzes bei der Gesundheitsdirektion einzureichen.
+3
 
-der Gesundheitsdirektion einzureichen.
-3 Fallen die Bewilligungsvoraussetzungen für eine bestehende Privatapotheke nach Inkrafttreten dieses
+Fallen die Bewilligungsvoraussetzungen für eine bestehende Privatapotheke
+nach Inkrafttreten dieses Gesetzes durch die Eröffnung einer weiteren öffentlichen Apotheke weg, so ist der Arzt ebenfalls zur Weiterführung während längstens zehn Jahren berechtigt.
 
-Gesetzes durch die Eröffnung einer weiteren öffentlichen Apotheke weg, so ist der Arzt ebenfalls zur
-Weiterführung während längstens zehn Jahren berechtigt.
-3. Schlussbestimmungen
+811.01
+
+20
+
+5.3 Schlussbestimmungen
 Art. 53
 Inkrafttreten
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens [RRB Nr. 4718 vom 19. Dezember 1984:
-1. Das Gesundheitsgesetz wird unter Vorbehalt von Ziffer 2 auf den 1. Januar 1985 in Kraft gesetzt.
-2. Die Bestimmungen über die Ergotherapeuten (Art. 38 Buchst. d), Ernährungsberater (Art. 38
-Buchst. e), Leiter medizinischer Labors mit Einschluss der Betriebsbewilligung (Art. 17 und Art.
-38 Buchst. h) und Psychotherapeuten (Art. 38 Buchst. k) treten mit dem Erlass der
-entsprechenden Verordnung in Kraft.
-dieses Gesetzes.
+1
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 Art. 54
 Aufhebung früherer Erlasse
-Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz vom 14. März 1865 über die Ausübung der
-medizinischen Berufsarten aufgehoben.
-Art. 55
-... [Aufgehoben am 16. 3. 1993]
+1
+Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz vom 14. März 1865
+über die Ausübung der medizinischen Berufsarten aufgehoben.
+Art. 55 *
+
+…
+
+T1 Übergangsbestimmungen der Änderung vom 16.03.1993 *
+Art. T1-1 *
+1
+Der Fonds zur Krankheitsbekämpfung wird auf den 1. Januar 1994 aufgelöst.
+Ein allfälliger Aktiv- oder Passivsaldo ist im Jahre 1994 bei der Lastenverteilung
+zwischen Staat und Gemeinden gemäss Artikel 43 des Gesundheitsgesetzes
+zu berücksichtigen.
+
+T2 Übergangsbestimmungen der Änderung vom 06.02.2001 *
+Art. T2-1 *
+1
+Die für Ärztinnen und Ärzte geltenden Bestimmungen dieses Gesetzes und
+seiner Ausführungserlasse sind auf Tierärztinnen und Tierärzte sinngemäss anwendbar, solange diese nicht einer speziellen Gesetzgebung des Kantons oder
+des Bundes unterstehen.
+2
+
+Die vor Inkrafttreten dieser Gesetzesbestimmungen ausgestellten Bewilligungen behalten ihre Gültigkeit. Vorbehalten bleiben
+a
+b
+
+Bewilligungen für Tätigkeiten des Gesundheitswesens nach Artikel 15 und
+für Betriebe nach Artikel 16, die neu nicht mehr der Bewilligungspflicht unterstehen, sowie
+eine gegebenenfalls vom Regierungsrat auf dem Verordnungsweg vorgesehene beschränkte Bewilligungsdauer.
+
 Bern, 16. Februar 1984
+
 Im Namen des Grossen Rates
 Der Präsident: Bärtschi
 Der Vizestaatsschreiber: Nuspliger
-Anhang
-2.12.1984 G
-GS 1984/191, in Kraft am 1. 1. 1985
-Änderungen
-17.9.1992 D
-GS 1992/332, in Kraft am 15. 12. 1992
-10.3.1993 V
 
-GS 1993/211, in Kraft am 1. 1. 1993
-16.3.1993 G
-GS 1993/233, in Kraft am 1. 1. 1994
-II.
-Der Fonds zur Krankheitsbekämpfung wird auf den 1. Januar 1994 aufgelöst. Ein allfälliger Aktiv- oder
-Passivsaldo ist im Jahre 1994 bei der Lastenverteilung zwischen Staat und Gemeinden gemäss Artikel 43
-des Gesundheitsgesetzes zu berücksichtigen.
-25.6.1996 G
-BAG 97–3, in Kraft am 1. 2. 1997
-29.10.1997 V
-BAG 97–95, in Kraft am 1. 1. 1998
-9.9.1997 G
-über das Fürsorgewesen, BAG 98–12 (II.), in Kraft am 1. 7. 1998
-27.11. 2000 G
-über den Finanz- und Lastenausgleich, BAG 01–48 (Art. 53), in Kraft am 1. 1. 2002
-29.11.2000 G
-BAG 01–43, in Kraft am 1. 8. 2001
-6.2.2001 G
-BAG 01–83, in Kraft am 1. 1. 2002
-III.
-Übergangsbestimmungen
-1. Die für Ärztinnen und Ärzte geltenden Bestimmungen dieses Gesetzes und seiner
-Ausführungserlasse sind auf Tierärztinnen und Tierärzte sinngemäss anwendbar, solange diese
-nicht einer speziellen Gesetzgebung des Kantons oder des Bundes unterstehen.
-2. Die vor Inkrafttreten dieser Gesetzesbestimmungen ausgestellten Bewilligungen behalten ihre
-Gültigkeit. Vorbehalten bleiben
-a
+21
 
-Bewilligungen für Tätigkeiten des Gesundheitswesens nach Artikel 15 und für Betriebe
-nach Artikel 16, die neu nicht mehr der Bewilligungspflicht unterstehen, sowie
+811.01
 
-b
+RRB Nr. 4718 vom 19. Dezember 1984:
+1. Das Gesundheitsgesetz wird unter Vorbehalt von Ziffer 2 auf den 1. Januar
+1985 in Kraft gesetzt.
+2. Die Bestimmungen über die Ergotherapeuten (Art. 38 Bst. d), Ernährungsberater (Art. 38 Bst. e), Leiter medizinischer Labors mit Einschluss der
+Betriebsbewilligung (Art. 17 und Art. 38 Bst. h) und Psychotherapeuten (Art. 38
+Bst. k) treten mit dem Erlass der entsprechenden Verordnung in Kraft.
 
-eine gegebenenfalls vom Regierungsrat auf dem Verordnungsweg vorgesehene
-beschränkte Bewilligungsdauer.
+811.01
 
-14.12.2004 G
-über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
-5.6.2005 G
-Spitalversorgungsgesetz, BAG 05–106 (Art. 109), in Kraft am 1. 1. 2006
-28.3.2006 G
-über die Regierungsstatthalterinnen und Regierungsstatthalter, BAG 08–134 (Art. 17), in Kraft am 1. 1.
-2010
-28.11.2006 G
-BAG 07–51, in Kraft am 1. 7. 2007
-31.3.2008 G
-Datenschutzgesetz, BAG 08–102 (II.), in Kraft am 1. 12. 2008
-11.6.2009 EG
-zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung, BAG 09–148 (Art.
-97),[BAG 10–5], in Kraft am 1. 1. 2011
-19.1.2010 G
-BAG 10–86, in Kraft am 1. 1. 2011
-1.2.2012 G
-über den Kindes- und Erwachsenenschutz, BAG 12 –47 (Art. 84), in Kraft am 1. 1. 2013
+22
+
+Änderungstabelle - nach Beschluss
+Beschluss
+02.12.1984
+17.09.1992
+10.03.1993
+10.03.1993
+10.03.1993
+10.03.1993
+16.03.1993
+16.03.1993
+16.03.1993
+16.03.1993
+16.03.1993
+25.06.1996
+09.09.1997
+29.10.1997
+29.10.1997
+29.10.1997
+27.11.2000
+27.11.2000
+29.11.2000
+29.11.2000
+29.11.2000
+29.11.2000
+06.02.2001
+06.02.2001
+06.02.2001
+06.02.2001
+06.02.2001
+06.02.2001
+06.02.2001
+06.02.2001
+06.02.2001
+06.02.2001
+06.02.2001
+06.02.2001
+06.02.2001
+06.02.2001
+06.02.2001
+06.02.2001
+06.02.2001
+06.02.2001
+06.02.2001
+06.02.2001
+
+Inkrafttreten
+01.01.1985
+15.12.1992
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1994
+01.01.1994
+01.01.1994
+01.01.1994
+01.01.1994
+01.02.1997
+01.07.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.2002
+01.01.2002
+01.08.2001
+01.08.2001
+01.08.2001
+01.08.2001
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+
+Element
+Erlass
+Art. 46
+Art. 8
+Art. 9 Abs. 1
+Art. 10 Abs. 1
+Art. 10 Abs. 3
+Art. 1 Abs. 3
+Art. 4a
+Art. 55
+Titel T1
+Art. T1-1
+Art. 22
+Art. 22
+Art. 8 Abs. 3
+Art. 8 Abs. 4
+Art. 50 Abs. 1
+Art. 43
+Art. 43a
+Art. 45a
+Art. 45b
+Art. 45c
+Art. 45d
+Erlasstitel
+Art. 3 Abs. 2
+Titel 2
+Art. 14
+Art. 15
+Art. 15a
+Art. 15b
+Art. 16
+Art. 16a
+Art. 16b
+Art. 19
+Art. 19a
+Art. 20
+Art. 21
+Titel 2.2
+Art. 25
+Art. 26
+Art. 27
+Art. 28
+Art. 30a
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+
+BAG-Fundstelle
+1984 d 191 | f 197
+1992 d 332 | f 346
+1993 d 221 | f 224
+1993 d 221 | f 224
+1993 d 221 | f 224
+1993 d 221 | f 224
+1993 d 233 | f 245
+1993 d 233 | f 245
+1993 d 233 | f 245
+1993 d 233 | f 245
+1993 d 233 | f 245
+97-3
+98-12
+97-95
+97-95
+97-95
+01-48
+01-48
+01-43
+01-43
+01-43
+01-43
+01-83
+01-83
+01-83
+01-83
+01-83
+01-83
+01-83
+01-83
+01-83
+01-83
+01-83
+01-83
+01-83
+01-83
+01-83
+01-83
+01-83
+01-83
+01-83
+01-83
+
+23
+Beschluss
+06.02.2001
+06.02.2001
+06.02.2001
+06.02.2001
+06.02.2001
+06.02.2001
+06.02.2001
+06.02.2001
+06.02.2001
+06.02.2001
+06.02.2001
+06.02.2001
+06.02.2001
+06.02.2001
+06.02.2001
+06.02.2001
+06.02.2001
+06.02.2001
+06.02.2001
+06.02.2001
+14.12.2004
+14.12.2004
+05.06.2005
+05.06.2005
+05.06.2005
+05.06.2005
+28.03.2006
+28.11.2006
+28.11.2006
+28.11.2006
+28.11.2006
+28.11.2006
+28.11.2006
+31.03.2008
+11.06.2009
+19.01.2010
+19.01.2010
+19.01.2010
+19.01.2010
+19.01.2010
+19.01.2010
+19.01.2010
+19.01.2010
+19.01.2010
+19.01.2010
+
+811.01
+Inkrafttreten
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2007
+01.01.2007
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2010
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.12.2008
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+
+Element
+Art. 30b
+Art. 32
+Art. 33
+Art. 34
+Art. 35
+Art. 35a
+Art. 38
+Titel 2.3
+Titel 3
+Titel 3.1
+Art. 39
+Art. 39a
+Art. 40
+Art. 40c
+Titel 4
+Titel 5
+Art. 47
+Art. 49a
+Titel T2
+Art. T2-1
+Art. 47 Abs. 1
+Art. 48
+Art. 45a
+Art. 45b
+Art. 45c
+Art. 45d
+Art. 11
+Art. 35a
+Art. 35a Abs. 1
+Art. 35a Abs. 2
+Art. 35a Abs. 3
+Art. 35b
+Art. 37 Abs. 1
+Art. 39a Abs. 2
+Art. 28 Abs. 4
+Art. 4
+Art. 5 Abs. 2
+Art. 5 Abs. 2, c
+Art. 5 Abs. 2, d
+Art. 5 Abs. 2, e
+Art. 5 Abs. 2, f
+Art. 15 Abs. 3
+Art. 15b Abs. 1, c
+Art. 15b Abs. 1, d
+Art. 15b Abs. 1, e
+
+Änderung
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+
+BAG-Fundstelle
+01-83
+01-83
+01-83
+01-83
+01-83
+01-83
+01-83
+01-83
+01-83
+01-83
+01-83
+01-83
+01-83
+01-83
+01-83
+01-83
+01-83
+01-83
+01-83
+01-83
+06-129
+06-129
+05-106
+05-106
+05-106
+05-106
+08-134, 09-90
+07-51
+07-51
+07-51
+07-51
+07-51
+07-51
+08-102
+09-148, 10-44
+10-86
+10-86
+10-86
+10-86
+10-86
+10-86
+10-86
+10-86
+10-86
+10-86
+
+811.01
+Beschluss
+19.01.2010
+19.01.2010
+19.01.2010
+19.01.2010
+19.01.2010
+19.01.2010
+19.01.2010
+19.01.2010
+19.01.2010
+19.01.2010
+19.01.2010
+19.01.2010
+19.01.2010
+19.01.2010
+19.01.2010
+19.01.2010
+19.01.2010
+19.01.2010
+01.02.2012
+01.02.2012
+01.02.2012
+01.02.2012
+01.02.2012
+01.02.2012
+01.02.2012
+01.02.2012
+01.02.2012
+01.02.2012
+01.02.2012
+13.06.2013
+13.06.2013
+
+24
+Inkrafttreten
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2014
+01.01.2014
+
+Element
+Art. 15b Abs. 1, f
+Art. 15b Abs. 1, g
+Art. 15b Abs. 2
+Art. 15b Abs. 3
+Art. 16 Abs. 1
+Art. 17
+Art. 17a
+Art. 17b
+Art. 18
+Art. 20 Abs. 3
+Art. 22
+Art. 23
+Art. 24
+Art. 29
+Art. 30
+Art. 30b Abs. 3
+Art. 31
+Art. 36
+Art. 28 Abs. 3
+Art. 34 Abs. 2
+Art. 40a
+Art. 40b
+Titel 3.2
+Art. 41
+Art. 41a
+Art. 41b
+Art. 41c
+Art. 41d
+Art. 41e
+Art. 17c
+Art. 18
+
+Änderung
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+Titel geändert
+
+BAG-Fundstelle
+10-86
+10-86
+10-86
+10-86
+10-86
+10-86
+10-86
+10-86
+10-86
+10-86
+10-86
+10-86
+10-86
+10-86
+10-86
+10-86
+10-86
+10-86
+12-47
+12-47
+12-47
+12-47
+12-47
+12-47
+12-47
+12-47
+12-47
+12-47
+12-47
+13-89
+13-89
+
+25
+
+811.01
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Erlasstitel
+Art. 1 Abs. 3
+Art. 3 Abs. 2
+Art. 4
+Art. 4a
+Art. 5 Abs. 2
+Art. 5 Abs. 2, c
+Art. 5 Abs. 2, d
+Art. 5 Abs. 2, e
+Art. 5 Abs. 2, f
+Art. 8
+Art. 8 Abs. 3
+Art. 8 Abs. 4
+Art. 9 Abs. 1
+Art. 10 Abs. 1
+Art. 10 Abs. 3
+Art. 11
+Titel 2
+Art. 14
+Art. 15
+Art. 15 Abs. 3
+Art. 15a
+Art. 15b
+Art. 15b Abs. 1, c
+Art. 15b Abs. 1, d
+Art. 15b Abs. 1, e
+Art. 15b Abs. 1, f
+Art. 15b Abs. 1, g
+Art. 15b Abs. 2
+Art. 15b Abs. 3
+Art. 16
+Art. 16 Abs. 1
+Art. 16a
+Art. 16b
+Art. 17
+Art. 17a
+Art. 17b
+Art. 17c
+Art. 18
+Art. 18
+Art. 19
+
+Beschluss
+02.12.1984
+06.02.2001
+16.03.1993
+06.02.2001
+19.01.2010
+16.03.1993
+19.01.2010
+19.01.2010
+19.01.2010
+19.01.2010
+19.01.2010
+10.03.1993
+29.10.1997
+29.10.1997
+10.03.1993
+10.03.1993
+10.03.1993
+28.03.2006
+06.02.2001
+06.02.2001
+06.02.2001
+19.01.2010
+06.02.2001
+06.02.2001
+19.01.2010
+19.01.2010
+19.01.2010
+19.01.2010
+19.01.2010
+19.01.2010
+19.01.2010
+06.02.2001
+19.01.2010
+06.02.2001
+06.02.2001
+19.01.2010
+19.01.2010
+19.01.2010
+13.06.2013
+19.01.2010
+13.06.2013
+06.02.2001
+
+Inkrafttreten
+01.01.1985
+01.01.2002
+01.01.1994
+01.01.2002
+01.01.2011
+01.01.1994
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.1993
+01.01.1998
+01.01.1998
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.2010
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2011
+01.01.2002
+01.01.2002
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2002
+01.01.2011
+01.01.2002
+01.01.2002
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2014
+01.01.2011
+01.01.2014
+01.01.2002
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+
+BAG-Fundstelle
+1984 d 191 | f 197
+01-83
+1993 d 233 | f 245
+01-83
+10-86
+1993 d 233 | f 245
+10-86
+10-86
+10-86
+10-86
+10-86
+1993 d 221 | f 224
+97-95
+97-95
+1993 d 221 | f 224
+1993 d 221 | f 224
+1993 d 221 | f 224
+08-134, 09-90
+01-83
+01-83
+01-83
+10-86
+01-83
+01-83
+10-86
+10-86
+10-86
+10-86
+10-86
+10-86
+10-86
+01-83
+10-86
+01-83
+01-83
+10-86
+10-86
+10-86
+13-89
+10-86
+13-89
+01-83
+
+811.01
+Element
+Art. 19a
+Art. 20
+Art. 20 Abs. 3
+Art. 21
+Titel 2.2
+Art. 22
+Art. 22
+Art. 22
+Art. 23
+Art. 24
+Art. 25
+Art. 26
+Art. 27
+Art. 28
+Art. 28 Abs. 3
+Art. 28 Abs. 4
+Art. 29
+Art. 30
+Art. 30a
+Art. 30b
+Art. 30b Abs. 3
+Art. 31
+Art. 32
+Art. 33
+Art. 34
+Art. 34 Abs. 2
+Art. 35
+Art. 35a
+Art. 35a
+Art. 35a Abs. 1
+Art. 35a Abs. 2
+Art. 35a Abs. 3
+Art. 35b
+Art. 36
+Art. 37 Abs. 1
+Art. 38
+Titel 2.3
+Titel 3
+Titel 3.1
+Art. 39
+Art. 39a
+Art. 39a Abs. 2
+Art. 40
+Art. 40a
+Art. 40b
+
+26
+Beschluss
+06.02.2001
+06.02.2001
+19.01.2010
+06.02.2001
+06.02.2001
+25.06.1996
+09.09.1997
+19.01.2010
+19.01.2010
+19.01.2010
+06.02.2001
+06.02.2001
+06.02.2001
+06.02.2001
+01.02.2012
+11.06.2009
+19.01.2010
+19.01.2010
+06.02.2001
+06.02.2001
+19.01.2010
+19.01.2010
+06.02.2001
+06.02.2001
+06.02.2001
+01.02.2012
+06.02.2001
+06.02.2001
+28.11.2006
+28.11.2006
+28.11.2006
+28.11.2006
+28.11.2006
+19.01.2010
+28.11.2006
+06.02.2001
+06.02.2001
+06.02.2001
+06.02.2001
+06.02.2001
+06.02.2001
+31.03.2008
+06.02.2001
+01.02.2012
+01.02.2012
+
+Inkrafttreten
+01.01.2002
+01.01.2002
+01.01.2011
+01.01.2002
+01.01.2002
+01.02.1997
+01.07.1998
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2013
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2002
+01.01.2002
+01.01.2011
+01.01.2011
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2013
+01.01.2002
+01.01.2002
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.01.2011
+01.07.2007
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.12.2008
+01.01.2002
+01.01.2013
+01.01.2013
+
+Änderung
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+
+BAG-Fundstelle
+01-83
+01-83
+10-86
+01-83
+01-83
+97-3
+98-12
+10-86
+10-86
+10-86
+01-83
+01-83
+01-83
+01-83
+12-47
+09-148, 10-44
+10-86
+10-86
+01-83
+01-83
+10-86
+10-86
+01-83
+01-83
+01-83
+12-47
+01-83
+01-83
+07-51
+07-51
+07-51
+07-51
+07-51
+10-86
+07-51
+01-83
+01-83
+01-83
+01-83
+01-83
+01-83
+08-102
+01-83
+12-47
+12-47
+
+27
+Element
+Art. 40c
+Titel 3.2
+Art. 41
+Art. 41a
+Art. 41b
+Art. 41c
+Art. 41d
+Art. 41e
+Titel 4
+Art. 43
+Art. 43a
+Art. 45a
+Art. 45a
+Art. 45b
+Art. 45b
+Art. 45c
+Art. 45c
+Art. 45d
+Art. 45d
+Titel 5
+Art. 46
+Art. 47
+Art. 47 Abs. 1
+Art. 48
+Art. 49a
+Art. 50 Abs. 1
+Art. 55
+Titel T1
+Art. T1-1
+Titel T2
+Art. T2-1
+
+811.01
+Beschluss
+06.02.2001
+01.02.2012
+01.02.2012
+01.02.2012
+01.02.2012
+01.02.2012
+01.02.2012
+01.02.2012
+06.02.2001
+27.11.2000
+27.11.2000
+29.11.2000
+05.06.2005
+29.11.2000
+05.06.2005
+29.11.2000
+05.06.2005
+29.11.2000
+05.06.2005
+06.02.2001
+17.09.1992
+06.02.2001
+14.12.2004
+14.12.2004
+06.02.2001
+29.10.1997
+16.03.1993
+16.03.1993
+16.03.1993
+06.02.2001
+06.02.2001
+
+Inkrafttreten
+01.01.2002
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2002
+01.01.2002
+01.01.2002
+01.08.2001
+01.01.2006
+01.08.2001
+01.01.2006
+01.08.2001
+01.01.2006
+01.08.2001
+01.01.2006
+01.01.2002
+15.12.1992
+01.01.2002
+01.01.2007
+01.01.2007
+01.01.2002
+01.01.1998
+01.01.1994
+01.01.1994
+01.01.1994
+01.01.2002
+01.01.2002
+
+Änderung
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+01-83
+12-47
+12-47
+12-47
+12-47
+12-47
+12-47
+12-47
+01-83
+01-48
+01-48
+01-43
+05-106
+01-43
+05-106
+01-43
+05-106
+01-43
+05-106
+01-83
+1992 d 332 | f 346
+01-83
+06-129
+06-129
+01-83
+97-95
+1993 d 233 | f 245
+1993 d 233 | f 245
+1993 d 233 | f 245
+01-83
+01-83
