@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/828"
 title: "Verordnung des EDI vom 13. November 2012 über den Datenaustausch für die Prämienverbilligung (VDPV-EDI)"
 short: "VDPV-EDI"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/828/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-828-20130101-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/828/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-828-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung des EDI
 über den Datenaustausch für die Prämienverbilligung
 (VDPV-EDI)
-vom 13. November 2012 (Stand am 1. Januar 2013)
+vom 13. November 2012 (Stand am 1. Januar 2014)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 106c Absatz 2 und 106d Absatz 2 der Verordnung
@@ -121,19 +121,23 @@ Standard für den Datenaustausch
 Verbundsteilnehmerinnen müssen für die Meldeprozesse nach Artikel 5
 Absatz 1 die Struktur und Semantik der zu meldenden Daten (Meldeformat), die
 Aktionen, Reaktionen und Optionen der am Verbund Beteiligten (Verhalten) sowie
-die Grundlagen zur technischen Einbindung in den Verbund (Meldungsübermittlung) gemäss dem «Konzept Datenaustausch Prämienverbilligung», Version 2.0
-vom 9. Juli 20128, (PV-Standard) einhalten.
+die Grundlagen zur technischen Einbindung in den Verbund (Meldungsübermittlung) gemäss dem «Konzept Datenaustausch Prämienverbilligung», Version 2.2
+vom 15. Juli 20138, (PV-Standard) einhalten.9
+
 2 Ziffer 3.2.4 des PV-Standards ist nicht anwendbar, es sei denn das kantonale Recht
 
 sieht eine zeitliche Beschränkung im Sinne dieser Ziffer vor.
 
 8
+9
 
 2
 
 Das Dokument ist einsehbar unter www.bag.admin.ch/vdpv
+Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4525).
 
-Datenaustausch für die Prämienverbilligung
+Datenaustausch für die Prämienverbilligung. V des EDI
 
 Art. 7
 
@@ -149,7 +153,7 @@ prozesse nach Artikel 5 Absatz 1 notwendigen Daten.
 das kantonale Recht dies vorsieht.
 3 Die kantonalen Stellen nach Artikel 106b Absatz 1 KVV dürfen Änderungen beim
 
-Betrag der jährlichen Ergänzungsleistung nach dem ELG9, die den Pauschalbetrag
+Betrag der jährlichen Ergänzungsleistung nach dem ELG10, die den Pauschalbetrag
 für die obligatorische Krankenpflegeversicherung nicht beeinflussen, nicht melden.
 Art. 8
 
@@ -161,7 +165,7 @@ die Meldeprozesse nach Artikel 5 Absatz 1 mit den Daten nach Artikel 7 Absatz 1
 zu testen.
 2 Das Testverfahren ist im «Test- und Einführungskonzept Datenaustausch Prämien-
 
-verbilligung», Version 1.0 vom 9. Juli 201210, festgelegt.
+verbilligung», Version 2.1 vom 21. August 201311, festgelegt.12
 Art. 9
 
 Übergangsbestimmung
@@ -174,11 +178,14 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 
-9
 10
+11
+12
 
 SR 831.30
 Das Dokument ist einsehbar unter www.bag.admin.ch/vdpv
+Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4525).
 
 3
 
