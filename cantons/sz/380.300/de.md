@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "380.300"
 title: "Gesetz über soziale Einrichtungen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/85870/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85875/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17465"
 format: "pdf"
 ---
@@ -25,7 +25,6 @@ I. Allgemeine Bestimmungen
 
 1. Inhalt und Zweck
 
-1
 Dieses Gesetz regelt:
 a) die Zuständigkeiten des Kantons und der Gemeinden betreffend soziale
 Einrichtungen;
@@ -34,12 +33,12 @@ c) die Finanzierung der einzelnen Einrichtungen.
 2
 Es will in besonderen persönlichen Lebenssituationen unter Beachtung der
 individuellen Eigenständigkeit und Selbstverantwortung eine angepasste Beratung und Betreuung sicherstellen.
+1
 
 §2
 
 2. Geltungsbereich
 
-1
 Als soziale Einrichtungen gelten insbesondere:
 a) Einrichtungen für Menschen mit Behinderungen (Behindertenheime, Tagesstätten, Werkstätten),
 b) Einrichtungen für Betagte und Pflegebedürftige (Alters- und Pflegeheime),
@@ -54,18 +53,19 @@ unterstehen.
 Keine sozialen Einrichtungen im Sinne dieses Gesetzes sind Einrichtungen des
 Straf- und Massnahmevollzugs gemäss Schweizerischem Strafgesetzbuch, Spitäler und Spezialkliniken, Durchgangsheime für Asylsuchende, ambulante Dienste
 gemäss Gesundheitsverordnung, Sonderschuldienste sowie nicht stationäre
-Heimplätze gemäss Pflegekinderverordnung3.
+Heimplätze gemäss Pflegekinderverordnung 3.
+1
 
 §3
 
 3. Subsidiarität
 
-1
 Individuelle und institutionelle Leistungen nach diesem Gesetz werden subsidiär erbracht.
 2
 Subsidiarität bedeutet:
+1
 
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 1
 
@@ -83,12 +83,12 @@ mehr bedarfsgerecht ist.
 
 4. Planungs- und Koordinationskompetenz
 
-1
 Der Kanton plant und koordiniert die erforderlichen sozialen Einrichtungen auf
 kantonaler Ebene. Er berücksichtigt dabei gesamtschweizerische und interkantonale Planungen.
 2
 Er legt insbesondere Bedarfsrichtwerte für jene Einrichtungen fest, für die er
 selber zuständig ist oder für die er nach der Bundesgesetzgebung Planungsinstanz ist.
+1
 
 §5
 
@@ -163,7 +163,6 @@ Sie beraten Betreuungsbedürftige, vermitteln Plätze in geeigneten Einrichtunge
 
 4. Jugendförderung
 
-1
 Jugendarbeit ist Aufgabe der Gemeinden. Neben der institutionellen ist auch
 die offene Jugendarbeit zu fördern.
 2
@@ -171,32 +170,33 @@ Die Gemeinden können Initiativen Dritter mit finanziellen oder sachlichen
 Mitteln unterstützen oder bieten selber geeignete Angebote an.
 3
 Der Kanton führt eine Koordinationsstelle für Jugendfragen.
+1
 
 § 12
 
 5. Kinder- und Jugendberatung
 
-1
 Die Gemeinden sorgen dafür, dass Kinder und Jugendliche eine fachgerechte
 Beratung für ihre Probleme in Anspruch nehmen können.
 2
 Das Angebot steht auch Erziehungsberechtigten offen.
 3
 Diese Beratungsangebote sind mit anderen Angeboten zu koordinieren.
+1
 
 § 13
 
 6. Familienergänzende Kinderbetreuung
 
-1
 Die Gemeinden können bei Bedarf private Einrichtungen für die familienergänzende Kinderbetreuung unterstützen oder eigene Angebote führen.
 2
 Bei Gewährung von finanziellen Beiträgen schliesst der Gemeinderat mit dem
 Träger der Einrichtung eine Leistungsvereinbarung ab.
 3
 Darin sind mindestens das Angebot, die Beiträge der Benützer und die Beitragsleistung der Gemeinde zu regeln.
+1
 
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 3
 
@@ -206,24 +206,24 @@ III. Bewilligung
 
 1. Bewilligungspflicht
 
-1
 Einer kantonalen Bewilligung bedürfen:
 a) die Errichtung, die Erweiterung und der Betrieb von Einrichtungen für Menschen mit Behinderungen,
 b) die Errichtung, die Erweiterung und der Betrieb von Einrichtungen für Betagte und Pflegebedürftige,
-c) die Errichtung, die Erweiterung und der Betrieb von Einrichtungen der stationären Heimpflege,4
+c) die Errichtung, die Erweiterung und der Betrieb von Einrichtungen der stationären Heimpflege, 4
 d) die gewerbsmässige Vermittlung von Pflege- und Betreuungsplätzen.
 2
 Der Regierungsrat legt die Bewilligungspflicht und die Zuständigkeit im Einzelnen fest und regelt die Bewilligungsvoraussetzungen sowie das -verfahren.
+1
 
 § 15
 
 2. Aufnahme in Listen
 
-1
 Der Regierungsrat entscheidet über die Aufnahme von Einrichtungen in die
-kantonale Pflegeheimliste gemäss Art. 39 KVG5 und die Liste gemäss der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE).
+kantonale Pflegeheimliste gemäss Art. 39 KVG 5 und die Liste gemäss der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE).
 2
 Er bestimmt die Voraussetzungen für eine Aufnahme.
+1
 
 IV. Finanzierung
 § 16
@@ -257,18 +257,17 @@ Der Regierungsrat ist ermächtigt, im Sinne von Absatz 1 Leistungsvereinbarungen
 Vorbehalten bleibt die Zuständigkeit des Kantonsrates für Beiträge an den
 Neubau, die bauliche Veränderung, die bauliche Erneuerung, den Erwerb von
 Liegenschaften oder die Beteiligung an interkantonalen Trägerschaften.
-
 3
 
 § 18
 
 b) Verfahren
 
-1
 Der Regierungsrat regelt die Voraussetzungen und das Verfahren für die Gewährung von Bau- und Betriebsbeiträgen.
 2
 Die Betriebsbeiträge sind Leistungspauschalen und werden zusammen mit
 einer Leistungsvereinbarung als Globalkredite oder -budgets gesprochen.
+1
 
 § 19 6
 
@@ -304,12 +303,12 @@ Die ungedeckten Pflegekosten werden von den Gemeinden nach ihrer Einwohnerzahl g
 Der Regierungsrat erlässt insbesondere Bestimmungen über:
 a) die Berechnung und Festlegung der Höchsttaxen in den Alters- und Pflegeheimen,
 b) die Kostenbeteiligung der versicherten Person,
-c) die vorrangige Anrechnung von Leistungen gemäss dem Versicherungsvertragsgesetz8 und Ergänzungsleistungen gemäss dem Bundesgesetz über
-Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung,9
+c) die vorrangige Anrechnung von Leistungen gemäss dem Versicherungsvertragsgesetz 8 und Ergänzungsleistungen gemäss dem Bundesgesetz über
+Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, 9
 d) das Durchführungs- und Abrechnungsverfahren.
 1
 
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 5
 
@@ -318,7 +317,6 @@ SRSZ 1.2.2011
 
 4. Weitere Einrichtungen
 
-1
 Die Gemeinden tragen subsidiär die Kosten der Einrichtungen gemäss § 10,
 sofern die betreuungsbedürftige Person oder die gesetzlich Verpflichteten die
 Kosten nicht decken können.
@@ -329,20 +327,21 @@ entscheidet die zuständige Stelle der Gemeinde.
 Der Kanton kann Beiträge an den Neu- und Umbau von Kinder- und Jugendheimen gewähren, wenn ein Bedürfnis nachgewiesen ist und sich die Gemeinden angemessen beteiligen.
 4
 Der Regierungsrat regelt die Höhe der anrechenbaren Baukosten und entscheidet endgültig über den Kantonsbeitrag.
+1
 
 V. Verfahren
 § 21
 
 1. Verfahrensrecht
 
-1
 Soweit Bundesrecht und dieses Gesetz nichts anderes bestimmen, findet auf
-das Verfahren die Verordnung über die Verwaltungsrechtspflege10 Anwendung.
+das Verfahren das Verwaltungsrechtspflegegesetz 10 Anwendung.
 2
 Der Regierungsrat regelt die Zuständigkeit und das Schlichtungsverfahren bei
 Streitigkeiten zwischen invaliden Personen und Institutionen.
 3
 Er kann Schlichtungsverfahren für weitere Streitigkeiten vorsehen.
+1
 
 § 22
 
@@ -361,13 +360,13 @@ Die Höhe der Rückerstattung richtet sich nach der Dauer der zweckentfremdeten 
 
 3. Leistungs- und Kostenerfassung
 
-1
 Die vom Kanton bewilligten Einrichtungen, die auf der Pflegeheimliste aufgeführt sind oder Kantonsbeiträge erhalten, sind verpflichtet:
 a) die Vorgaben bezüglich Planung, Leistungsabgeltung, Kostenrechnung,
 Qualitätssicherung und Statistik zu erfüllen.
 b) die geforderten Daten zu erheben und Unterlagen zu liefern, um Betriebsvergleiche zu ermöglichen.
 2
 Kommen Einrichtungen diesen Verpflichtungen nicht nach, kann der Regierungsrat Beiträge kürzen oder andere geeignete Massnahmen ergreifen.
+1
 
 6
 
@@ -385,26 +384,16 @@ Das zuständige Amt kann von diesen Einrichtungen ergänzende Unterlagen
 verlangen.
 1
 
-§ 25
-
-2. Abänderungen dieses Gesetzes
-
-Der Kantonsrat ist ermächtigt, dieses Gesetz unter Vorbehalt des fakultativen
-Referendums den jeweiligen Änderungen des Bundesrechts, insbesondere bei
-Änderungen der Pflegefinanzierung, anzupassen.
-2
-Dabei ist er befugt, den Wechsel von der Objekt- zur Subjektfinanzierung vorzunehmen.
-1
-
+§ 25 11
 § 26
 
 3. Aufhebung und Änderung von Erlassen
 
-Das Gesetz über Beiträge an Werkstätten und Wohnheime für Behinderte11 wird
-aufgehoben.
-2
-Das Gesetz über die Sozialhilfe vom 18. Mai 198312 wird wie folgt geändert:
 1
+Das Gesetz über Beiträge an Werkstätten und Wohnheime für Behinderte 12
+wird aufgehoben.
+2
+Das Gesetz über die Sozialhilfe vom 18. Mai 1983 13 wird wie folgt geändert:
 
 § 12 Abs. 2 (neu)
 2
@@ -412,38 +401,39 @@ Um Sozialhilfe fachgerecht zu gewähren, können mehrere Gemeinden einen
 regionalen Sozialdienst führen. Die Gemeinderäte der beteiligten Gemeinwesen
 schliessen dazu einen Zusammenarbeitsvertrag ab.
 § 25 Abs. 3a (neu)
-3a
 Wirtschaftliche Hilfe, die als Vorschuss im Hinblick auf Leistungen einer
 Sozialversicherung, einer Privatversicherung oder eines Dritten gewährt worden
 ist und für die rückwirkend Nachzahlungen entrichtet werden, ist zurückzuerstatten. Das Vorschuss leistende Gemeinwesen kann bei der Versicherung oder
 beim Dritten die direkte Auszahlung der Nachzahlung im Umfang der geleisteten
 Vorschüsse verlangen.
+3a
+
 §§ 28 - 32 und 33 Abs. 1 Bst. c werden aufgehoben.
-§ 39a (neu)
-
-Übergangsbestimmung zur Änderung vom ….
-
+§ 39a (neu) Übergangsbestimmung zur Änderung vom ….
 Sind Baubeiträge nach diesem Gesetz geleistet worden, so sind bei Zweckentfremdung eines Heims die Beiträge der öffentlichen Hand durch den Beitragsempfänger zurückzuerstatten. Die Rückerstattungspflicht erlischt nach 20 Jahren seit Baubeginn. Die Höhe der Rückerstattung richtet sich nach der Dauer der
 zweckentfremdeten Benützung.
-SRSZ 1.2.2011
+§ 27 14
+
+4. Referendum, Publikation, Inkrafttreten
+
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
+2
+Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+1
+
+SRSZ 1.1.2015
 
 7
 
 380.300
-§ 27
-
-4. Volksabstimmung, Vollzug, Inkrafttreten
-
-Dieses Gesetz wird der Volksabstimmung unterbreitet.
-Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
-3
 Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
-des Inkrafttretens.13
-1
-2
+des Inkrafttretens. 15
+
+3
 
 1
-GS 21-124 mit Änderung vom 20. Mai 2010 (KRB Neuordnung Pflegefinanzierung, GS 22102b).
+GS 21-124 mit Änderungen vom 20. Mai 2010 (KRB Neuordnung Pflegefinanzierung, GS 22102b), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80aj) und
+vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 2
 Angenommen in der Volksabstimmung vom 17. Juni 2007 mit 20 537 Ja gegen 9004 Nein
 (Abl 2007 1088).
@@ -464,11 +454,16 @@ SR 831.30.
 10
 SRSZ 234.110.
 11
-SRSZ 362.400; GS 17-240.
+Aufgehoben am 25. September 2013.
 12
-SRSZ 380.100.
+SRSZ 362.400; GS 17-240.
 13
-1. Januar 2008 (Abl 2007 2051). Änderung vom 20. Mai 2010 ist am 1. Januar 2011 (Abl
-2010 2418) in Kraft getreten.
+SRSZ 380.100.
+14
+Überschrift und Abs. 1 in der Fassung vom 17. Dezember 2013.
+15
+1. Januar 2008 (Abl 2007 2051); Änderungen vom 20. Mai 2010 am 1. Januar 2011 (Abl
+2010 2418), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) und vom 17.
+Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
 
 8
