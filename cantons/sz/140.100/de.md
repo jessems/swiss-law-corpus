@@ -3,13 +3,13 @@ jurisdiction: "SZ"
 number: "140.100"
 title: "Gesetz über die Haftung des Gemeinwesens und die Verantwortlichkeit seiner Funktionäre"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/84861/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/84864/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17202"
 format: "pdf-layout"
 ---
 
-# Gesetz über die Haftung des Gemeinwesens und die Verantwortlichkeit seiner Funktionäre[^1]
+# Gesetz über die Haftung des Gemeinwesens und die Verantwortlichkeit seiner Funktionäre (Staatshaftungsgesetz)[^1]
 
 (Vom 20. Februar 1970)[^2]
 
@@ -118,7 +118,7 @@ Die Rechtmässigkeit formell rechtskräftiger Verfügungen und Entscheide darf i
 
 <sup>1</sup> Verbrechen, Vergehen oder Übertretungen, welche Funktionäre in Ausübung ihrer amtlichen Tätigkeit begehen, werden nach den Vorschriften des Schweizerischen Strafgesetzbuches und des kantonalen Einführungsrechts bestraft.
 
-<sup>2</sup> Vorbehalten bleibt § 104 der Justizverordnung.
+<sup>2</sup> Vorbehalten bleibt § 104 des Justizgesetzes.
 
 # IV. Disziplinarische Verantwortlichkeit
 
@@ -130,7 +130,7 @@ Die Rechtmässigkeit formell rechtskräftiger Verfügungen und Entscheide darf i
 
 ###### § 19 Disziplinarmassnahmen – a) gegen Behörden und Kommissionen
 
-<sup>1</sup> Die Behörden sind befugt, ein ordnungswidriges Verhalten ihrer Mitglieder oder der ihnen untergeordneten Behörden oder Kommissionen und ihrer Mitglieder mit einem Verweis oder einer Busse bis Fr. 200.- zu ahnden.
+<sup>1</sup> Die Behörden sind befugt, ein ordnungswidriges Verhalten ihrer Mitglieder oder der ihnen untergeordneten Behörden oder Kommissionen und ihrer Mitglieder mit einem Verweis oder einer Busse bis Fr. 200.-- zu ahnden.
 
 <sup>2</sup> Bei wiederholten oder schweren Verfehlungen, insbesondere bei Einleitung einer Strafuntersuchung wegen Verletzung der Amtspflicht, können Mitglieder von Behörden und Kommissionen auf die Dauer von 6 Monaten oder bis zum Abschluss des Strafverfahrens im Amt eingestellt werden.
 
@@ -141,7 +141,7 @@ Die Rechtmässigkeit formell rechtskräftiger Verfügungen und Entscheide darf i
 <sup>1</sup> Gegen Funktionäre im Sinne des § 1 Abs. 2 Buchstabe b und d kann die Aufsichtsbehörde folgende Disziplinarmassnahmen anordnen:
 
 - a) Verweis;
-- b) Busse bis Fr. 200.-;
+- b) Busse bis Fr. 200.--;
 - c) Versetzung in eine andere Gehaltsklasse oder Zuweisung einer andern Tätigkeit;
 - d) Einstellung oder Kürzung der Besoldungserhöhung;
 - e) vorübergehende Einstellung im Amt mit Entzug der Besoldung.
@@ -152,7 +152,7 @@ Die Rechtmässigkeit formell rechtskräftiger Verfügungen und Entscheide darf i
 
 <sup>1</sup> Vor der Anordnung einer Disziplinarmassnahme ist der Beschuldigte anzuhören.
 
-<sup>2</sup> Die Disziplinarverfügung ist dem Fehlbaren schriftlich zu eröffnen. Er kann dagegen Beschwerde nach Massgabe des Gesetzes über die Verwaltungsrechtspflege führen.
+<sup>2</sup> Die Disziplinarverfügung ist dem Fehlbaren schriftlich zu eröffnen. Er kann dagegen Beschwerde nach Massgabe des Verwaltungsrechtspflegegesetzes führen.
 
 # V. Schlussbestimmungen
 
@@ -186,19 +186,21 @@ Die §§ 43-47 werden aufgehoben und durch folgenden § 43 ersetzt:
 
 ###### § 23 Aufhebung früheren Rechts
 
-Die §§ 13 und 14 der Verordnung vom 20. November 1968 über die Besoldung der Behörden und das Dienstverhältnis des Staatspersonals[^11] werden aufgehoben.
+Die §§ 13 und 14 der Verordnung vom 20. November 1968 über die Besoldung der Behörden und das Dienstverhältnis des Staatspersonals werden aufgehoben.[^11]
 
 ###### § 24 Genehmigung
 
 § 14 Abs. 3 bedarf der Genehmigung durch die Bundesversammlung.[^12]
 
-###### § 25 Inkraftsetzung
+###### § 25[^13] Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz wird der Volksabstimmung unterbreitet.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Der Regierungsrat wird mit dem Vollzug beauftragt.[^13]
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 15-733 mit Änderungen vom 6. Juni 1974 (GS 16-474), vom 26. Oktober 1994 (GS 18-538), vom 22. März 2000 (PBV, GS 19-567), vom 24. Oktober 2007 (VRP, GS 21-148a) und vom 18. November 2009 (Justizverordnung, GS 22-82l).
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^14]
+
+[^1]: GS 15-733 mit Änderungen vom 6. Juni 1974 (GS 16-474), vom 26. Oktober 1994 (GS 18-538), vom 22. März 2000 (PBV, GS 19-567), vom 24. Oktober 2007 (VRP, GS 21-148a), vom 18. November 2009 (Justizverordnung, GS 22-82l) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: Angenommen in der Volksabstimmung von 24. Mai 1970 mit 6194 Ja gegen 3825 Nein (AbI 1970 486).
 [^3]: Abs. 3 neu eingefügt am 26. Oktober 1994 und Abs. 2 Bst. c in der Fassung vom 22. März 2000.
 [^4]: Buchstabe a in der Fassung vom 6. Juni 1974.
@@ -210,4 +212,5 @@ Die §§ 13 und 14 der Verordnung vom 20. November 1968 über die Besoldung der 
 [^10]: GS 12-204.
 [^11]: GS 15-737.
 [^12]: Von der Bundesversammlung am 8. Juni 1971 genehmigt (Abl 1971 616).
-[^13]: Am 1. August 1971 in Kraft getreten (AbI 1971 615); Änderungen vom 26. Oktober 1994 am am 1. Januar 1996 (GS 18-538), vom 22. März 2000 am 1. Juli 2000 (Abl 2000 819), vom 24. Oktober 2007 am 1. Januar 2009 (Abl 2008 2697) und vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508).
+[^13]: Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 17. Dezember 2013.
+[^14]: Am 1. August 1971 in Kraft getreten (AbI 1971 615); Änderungen vom 26. Oktober 1994 am am 1. Januar 1996 (GS 18-538), vom 22. März 2000 am 1. Juli 2000 (Abl 2000 819), vom 24. Oktober 2007 am 1. Januar 2009 (Abl 2008 2697), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
