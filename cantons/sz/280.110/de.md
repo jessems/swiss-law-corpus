@@ -1,21 +1,21 @@
 ---
 jurisdiction: "SZ"
 number: "280.110"
-title: "Verordnung über den Rechtsanwaltsberuf"
+title: "Kantonales Anwaltsgesetz"
 lang: "de"
-version: "2002-09-01"
-source: "https://www.lexfind.ch/tolv/82203/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82207/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16679"
 format: "pdf-layout"
 ---
 
-# Verordnung über den Rechtsanwaltsberuf (Anwaltsverordnung; AnwV)[^1]
+# Kantonales Anwaltsgesetz (KAnwG)[^1]
 
 (Vom 29. Mai 2002)
 
 Der Kantonsrat des Kantons Schwyz,
 
-gestützt auf § 40 lit. h der Verfassung des eidgenössischen Standes Schwyz vom 23. Oktober 1898[^2] und in Ausführung von Art. 34 des Bundesgesetzes über die Freizügigkeit der Anwältinnen und Anwälte vom 23. Juni 2000,[^3]
+in Ausführung von Art. 34 des Bundesgesetzes über die Freizügigkeit der Anwältinnen und Anwälte vom 23. Juni 2000,[^2]
 
 beschliesst:
 
@@ -23,7 +23,7 @@ beschliesst:
 
 ###### § 1 1. Gegenstand
 
-<sup>1</sup> Diese Verordnung regelt die Ausübung des Rechtsanwaltsberufes im Kanton Schwyz.
+<sup>1</sup> Dieses Gesetz regelt die Ausübung des Rechtsanwaltsberufes im Kanton Schwyz.
 
 <sup>2</sup> Sie vollzieht das Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte.
 
@@ -57,7 +57,7 @@ beschliesst:
 
 ###### § 6 4. Zuständigkeiten
 
-<sup>1</sup> Die Anwaltskommission erfüllt alle Aufgaben gemäss dem Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte und gemäss dieser Verordnung. Sie:
+<sup>1</sup> Die Anwaltskommission erfüllt alle Aufgaben gemäss dem Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte und gemäss diesem Gesetz. Sie:
 
 - a) nimmt die Anwaltsprüfung ab und erteilt das Rechtsanwaltspatent;
 - b) führt das Anwaltsregister des Kantons Schwyz (Art. 5 Abs. 3 BGFA);
@@ -134,7 +134,7 @@ Die Disziplinarmassnahmen und die Meldepflicht richten sich nach dem Bundesrecht
 
 <sup>1</sup> Die Anwaltskommission wird von Amtes wegen oder auf Anzeige hin tätig. Die Anzeige erstattende Person oder Behörde ist nicht Partei des Disziplinarverfahrens.
 
-<sup>2</sup> Soweit das Bundesrecht für das Disziplinarverfahren keine Vorschriften enthält, sind die Bestimmungen der Verordnung über die Verwaltungsrechtspflege[^4] anwendbar.
+<sup>2</sup> Soweit das Bundesrecht für das Disziplinarverfahren keine Vorschriften enthält, sind die Bestimmungen des Verwaltungsrechtspflegegesetzes[^3] anwendbar.
 
 <sup>3</sup> Die Beschlüsse der Anwaltskommission sind der betroffenen Anwältin oder dem betroffenen Anwalt sowie den im Bundesrecht vorgesehenen Behörden schriftlich zu eröffnen.
 
@@ -146,13 +146,13 @@ Wird ein Berufsausübungsverbot ausgesprochen, so ist es im Amtsblatt zu veröff
 
 ###### § 18 1. Rechtsschutz
 
-<sup>1</sup> Gegen Entscheide der Anwaltskommission und ihrer Präsidentin oder ihres Präsidenten kann beim Verwaltungsgericht des Kantons Schwyz nach den Vorschriften der Verordnung über die Verwaltungsrechtspflege Beschwerde erhoben werden.
+<sup>1</sup> Gegen Entscheide der Anwaltskommission und ihrer Präsidentin oder ihres Präsidenten kann beim Verwaltungsgericht des Kantons Schwyz nach den Vorschriften des Verwaltungsrechtspflegegesetzes Beschwerde erhoben werden.
 
 <sup>2</sup> Gegen Eintragungen ins Anwaltsregister des Kantons Schwyz steht das Beschwerderecht auch dem Anwaltsverband des Kantons Schwyz zu.
 
 ###### § 19 2. Gebühren
 
-<sup>1</sup> Die Anwaltskommission erhebt für ihre Amtshandlungen nach dieser Verordnung Gebühren nach der Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz.[^5]
+<sup>1</sup> Die Anwaltskommission erhebt für ihre Amtshandlungen nach diesem Gesetz Gebühren nach der Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz.[^4]
 
 <sup>2</sup> Das Kantonsgericht setzt die Gebühren für die Anwaltsprüfung, die Eignungsprüfung sowie das Gespräch zur Prüfung der beruflichen Fähigkeiten im Reglement fest.
 
@@ -162,19 +162,19 @@ Wird ein Berufsausübungsverbot ausgesprochen, so ist es im Amtsblatt zu veröff
 
 ###### § 20 1. Vollzug
 
-Der Regierungsrat ist mit dem Vollzug dieser Verordnung beauftragt.
+Der Regierungsrat ist mit dem Vollzug dieses Gesetzes beauftragt.
 
 ###### § 21 2. Änderung bisherigen Rechts
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-- a) Zivilprozessordnung vom 25. Oktober 1974:[^6]
+- a) Zivilprozessordnung vom 25. Oktober 1974:[^5]
 
 § 132 Abs. 2
 
 <sup>2</sup> Wird der Zeuge von der Pflicht zur Geheimhaltung entbunden, so ist er zur Aussage verpflichtet. Eine Anwältin oder ein Anwalt ist auch dann berechtigt, die Aussage zu verweigern, wenn sie oder er von der Pflicht zur Geheimhaltung entbunden wird.
 
-- b) Verordnung über den Strafprozess im Kanton Schwyz vom 28. August 1974:[^7]
+- b) Verordnung über den Strafprozess im Kanton Schwyz vom 28. August 1974:[^6]
 
 § 18 Abs. 1 und 3
 
@@ -182,7 +182,7 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 
 Absatz 3 wird aufgehoben.
 
-- c) Verordnung über die Verwaltungsrechtspflege vom 6. Juni 1974:[^8]
+- c) Verordnung über die Verwaltungsrechtspflege vom 6. Juni 1974:[^7]
 
 § 15 Abs. 2, 3 und 4
 
@@ -194,36 +194,35 @@ Absatz 4 wird aufgehoben.
 
 ###### § 22 3. Aufhebung bisherigen Rechts
 
-Mit Inkrafttreten dieser Verordnung werden folgende Erlasse aufgehoben:
+Mit Inkrafttreten dieses Erlasses werden folgende Erlasse aufgehoben:
 
-- a) Gesetz betreffend die Ausübung des Rechtsanwalts-Berufes vom 23. November 1905;[^9]
-
-### b) Reglement über die Ausübung des Anwaltsberufes durch Anwälte mit ausserkantonalem Patent vom 5. Oktober 1984.[^10]
+- a) Gesetz betreffend die Ausübung des Rechtsanwalts-Berufes vom 23. November 1905;[^8]
+- b) Reglement über die Ausübung des Anwaltsberufes durch Anwälte mit ausserkantonalem Patent vom 5. Oktober 1984.[^9]
 
 ###### § 23 4. Übergangsbestimmungen
 
-<sup>1</sup> Die zur Berufsausübung im Kanton Schwyz zugelassenen Anwältinnen und Anwälte mit einer Geschäftsadresse im Kanton Schwyz werden mit Inkrafttreten dieser Verordnung von Amtes wegen im Anwaltsregister des Kantons Schwyz eingetragen. Sie haben bis spätestens drei Monate nach Inkrafttreten dieser Verordnung der Anwaltskommission eine Bescheinigung ihrer Unabhängigkeit gemäss Art. 8 Abs. 1 lit. d BGFA einzureichen. Im Unterlassungsfall wird die Eintragung wieder gelöscht. Das Anwaltsregister des Kantons Schwyz wird nach Ablauf dieser Frist vollständig im Amtsblatt veröffentlicht.
+<sup>1</sup> Die zur Berufsausübung im Kanton Schwyz zugelassenen Anwältinnen und Anwälte mit einer Geschäftsadresse im Kanton Schwyz werden mit Inkrafttreten dieses Erlasses von Amtes wegen im Anwaltsregister des Kantons Schwyz eingetragen. Sie haben bis spätestens drei Monate nach Inkrafttreten dieses Erlasses der Anwaltskommission eine Bescheinigung ihrer Unabhängigkeit gemäss Art. 8 Abs. 1 lit. d BGFA einzureichen. Im Unterlassungsfall wird die Eintragung wieder gelöscht. Das Anwaltsregister des Kantons Schwyz wird nach Ablauf dieser Frist vollständig im Amtsblatt veröffentlicht.
 
 <sup>2</sup> Personen, die auf Grund bisherigen schwyzerischen Rechts über ein Anwaltspatent verfügen und als Anwältin oder Anwalt praktizieren wollen, werden auf Ersuchen ins Anwaltsregister eingetragen.
 
-<sup>3</sup> Die bestehende Prüfungskommission bleibt bis zum Inkrafttreten dieser Verordnung und bis zur Bestellung der Anwaltskommission im Amt.
+<sup>3</sup> Die bestehende Prüfungskommission bleibt bis zum Inkrafttreten dieses Erlasses und bis zur Bestellung der Anwaltskommission im Amt.
 
-###### § 24 5. Referendum und Inkrafttreten
+###### § 24[^10] 5. Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Diese Verordnung wird dem fakultativen Referendum unterstellt.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
 <sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^11]
 
-[^1]: Abl 2002 918.
-[^2]: SRSZ 100.000.
-[^3]: SR 935.61.
-[^4]: SRSZ 234.110.
-[^5]: SRSZ 173.111.
-[^6]: SRSZ 232.110.
-[^7]: SRSZ 233.110.
-[^8]: SRSZ 234.110.
-[^9]: GS 5-272.
-[^10]: GS 17-504.
-[^11]: In Kraft getreten am 1. September 2002 (Abl 2002 1346).
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: Abl 2002 918 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^2]: SR 935.61.
+[^3]: SRSZ 234.110.
+[^4]: SRSZ 173.111.
+[^5]: SRSZ 232.110.
+[^6]: SRSZ 233.110.
+[^7]: SRSZ 234.110.
+[^8]: GS 5-272.
+[^9]: GS 17-504.
+[^10]: Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
+[^11]: In Kraft getreten am 1. September 2002 (Abl 2002 1346); Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
