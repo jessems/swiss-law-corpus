@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "177.112"
 title: "Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/177.112/versions/615/show_as_json"
+version: "2014-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/177.112/versions/865/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18147"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals
 
-vom 09.12.2003 (Stand 01.01.2013)
+vom 09.12.2003 (Stand 01.01.2014)
 
 # 1. Allgemeine Bestimmungen
 
@@ -197,8 +197,8 @@ vom 09.12.2003 (Stand 01.01.2013)
 <sup>2</sup> Unter Vorbehalt abweichender Regelungen kann ein Anstellungs- oder Praktikumsverhältnis nach Ablauf der Probezeit beidseitig auf das Ende eines Monats unter Einhaltung folgender Fristen aufgelöst werden:
 
 - 1. 1 Monat im 1. Dienstjahr;
-- 2. 2 Monate vom 2. bis 9. Dienstjahr;
-- 3. 3 Monate ab dem 10. Dienstjahr.
+- 2. \* 3 Monate ab dem 2. Dienstjahr.
+- 3. \* …
 
 ###### § 20 Kündigungsfristen und -termine im Besonderen
 
@@ -312,7 +312,7 @@ vom 09.12.2003 (Stand 01.01.2013)
 
 ###### § 31 Altersrücktritt
 
-<sup>1</sup> Der altersmässige Rücktritt der Mitarbeiterinnen und Mitarbeiter kann zwischen dem vollendeten 60. und dem vollendeten 65. Altersjahr erfolgen.
+<sup>1</sup> Der altersmässige Rücktritt der Mitarbeiterinnen und Mitarbeiter kann zwischen dem vollendeten 58. und dem vollendeten 65. Altersjahr erfolgen. \*
 
 <sup>2</sup> Soweit es die betrieblichen Verhältnisse zulassen, kann ein gestaffelter Altersrücktritt im Sinne einer Teilpensionierung gewählt werden.
 
@@ -322,7 +322,7 @@ vom 09.12.2003 (Stand 01.01.2013)
 
 <sup>1</sup> Das Dienstverhältnis endet auf Ende des Monats, in welchem die Mitarbeiterin oder der Mitarbeiter das 65. Altersjahr vollendet.
 
-<sup>2</sup> Eine Weiterbeschäftigung nach Vollendung des 65. Altersjahrs ist nur in Ausnahmefällen möglich, sofern eine solche im besonderen Interesse des Kantons liegt. Es ist ein neues, befristetes Dienstverhältnis zu begründen, wobei keine Probezeit angesetzt wird.
+<sup>2</sup> Eine Weiterbeschäftigung nach Vollendung des 65. Altersjahrs ist nur in Ausnahmefällen möglich, sofern eine solche im besonderen Interesse des Kantons liegt. Das Dienstverhältnis ist in diesen Fällen in ein befristetes Dienstverhältnis umzuwandeln, wobei keine Probezeit angesetzt wird. \*
 
 <sup>3</sup> Vom Regierungsrat auf Amtsdauer gewählte Mitarbeiterinnen und Mitarbeiter werden in der Regel bis auf Ende des Monats wiedergewählt, in welchem sie das 65. Altersjahr vollenden.
 
@@ -408,7 +408,7 @@ vom 09.12.2003 (Stand 01.01.2013)
 
 <sup>1</sup> Den Mitarbeiterinnen und Mitarbeitern steht pro Kalenderjahr folgender Ferienanspruch zu:
 
-- 1. \* 30 Arbeitstage während der Ausbildungszeit, längstens jedoch bis zum vollendeten 25. Altersjahr;
+- 1. \* 30 Arbeitstage während der Ausbildungszeit, längstens jedoch bis zum vollendeten 25. Altersjahr. Vorbehalten bleibt die Verwendung von fünf Ferientagen innerhalb der Ausbildungszeit für das obligatorische Lehrlingslager oder für gleichwertige Veranstaltungen gemäss den Richtlinien des Personalamtes;
 - 2. \* 27 Arbeitstage bis und mit dem Kalenderjahr, in welchem das 20. Altersjahr vollendet wird;
 - 3. \* 23 Arbeitstage bis zum Kalenderjahr, in welchem das 49. Altersjahr vollendet wird;
 - 4. \* 27 Arbeitstage bis zum Kalenderjahr, in welchem das 59. Altersjahr vollendet wird;
@@ -755,6 +755,8 @@ vom 09.12.2003 (Stand 01.01.2013)
 
 <sup>1</sup> Die Ausübung von Nebenbeschäftigungen und die Übernahme öffentlicher Ämter ist zulässig, wenn sie die dienstliche Aufgabenerfüllung nicht beeinträchtigen, mit dem Dienstverhältnis vereinbar sind und keine Interessenkollisionen zur Folge haben.
 
+<sup>1<sup>bis</sup></sup> Der maximale Beschäftigungsgrad aller entgeltlichen Haupt- und Nebenbeschäftigungen darf 110 % nicht übersteigen. In begründeten Fällen können zeitlich beschränkte Ausnahmen bewilligt werden. \*
+
 <sup>2</sup> Mitarbeiterinnen und Mitarbeiter haben ihre vorgesetzte Stelle zu informieren, bevor sie ein öffentliches Amt übernehmen oder eine Nebenbeschäftigung aufnehmen. Vorbehalten bleiben Ämter mit Amtszwang.
 
 ###### § 75 Bewilligungspflicht
@@ -845,9 +847,9 @@ vom 09.12.2003 (Stand 01.01.2013)
 
 ###### § 88a \* Übergangsrecht
 
-<sup>1</sup> Sperrfristen nach § 25 Absatz 4, die vor dem 31. Januar 2006 eingetreten sind, richten sich nach bisherigem Recht.
+<sup>1</sup> Für Dienstverhältnisse, die beim Inkrafttreten der vorliegenden Verordnung bereits gekündigt, aber noch nicht aufgelöst sind, gilt bisheriges Recht. \*
 
-<sup>2</sup> Mitarbeiterinnen und Mitarbeiter mit Mehrfachanstellungen, die über dem Maximum gemäss § 4a dieser Verordnung liegen, haben eine Reduktion auf das zulässige Mass in der Regel per 31. Juli 2006 zu veranlassen. Kommen sie dieser Verpflichtung nicht nach, kann der Kanton die Kündigung einer Teilbeschäftigung mit einer Kündigungsfrist von einem Monat aussprechen.
+<sup>2</sup> Kündigungen, welche nach Inkrafttreten der vorliegenden Verordnung und vor dem 1. Juli 2014 ausgesprochen werden, richten sich nach bisherigem Recht. \*
 
 ###### § 89 Inkraftsetzung
 
@@ -864,14 +866,19 @@ ABl. 50/2003
 | § 6 Abs. 1 | 23.11.2010 | 01.01.2011 | geändert | ABl. 47/2010 |
 | § 8 Abs. 2 | 25.09.2012 | 01.01.2013 | geändert | ABl. 40/2012 |
 | § 17 Abs. 1, 4. | 23.11.2010 | 01.01.2011 | geändert | ABl. 47/2010 |
+| § 19 Abs. 2, 2. | 19.11.2013 | 01.01.2014 | geändert | ABl. 47/2013 |
+| § 19 Abs. 2, 3. | 19.11.2013 | 01.01.2014 | aufgehoben | ABl. 47/2013 |
 | § 25 Abs. 4 | 16.01.2006 | 01.01.2006 | geändert | ABl. 3/2006 |
 | § 27 Abs. 1, 1. | 27.11.2007 | 01.01.2008 | geändert | ABl. 48/2007 |
 | § 27 Abs. 2 | 27.11.2007 | 01.01.2008 | geändert | ABl. 48/2007 |
 | Titel 4.6. | 16.01.2006 | 01.01.2006 | geändert | ABl. 3/2006 |
 | § 30 | 16.01.2006 | 01.01.2006 | Titel geändert | ABl. 3/2006 |
+| § 31 Abs. 1 | 19.11.2013 | 01.01.2014 | geändert | ABl. 47/2013 |
+| § 32 Abs. 2 | 19.11.2013 | 01.01.2014 | geändert | ABl. 47/2013 |
 | § 35 Abs. 1 | 27.11.2007 | 01.01.2008 | geändert | ABl. 48/2007 |
 | § 36 Abs. 1 | 25.09.2012 | 01.01.2013 | geändert | ABl. 40/2012 |
 | § 42 Abs. 1, 1. | 27.11.2007 | 01.01.2008 | geändert | ABl. 48/2007 |
+| § 42 Abs. 1, 1. | 19.11.2013 | 01.01.2014 | geändert | ABl. 47/2013 |
 | § 42 Abs. 1, 2. | 27.11.2007 | 01.01.2008 | geändert | ABl. 48/2007 |
 | § 42 Abs. 1, 3. | 27.11.2007 | 01.01.2008 | geändert | ABl. 48/2007 |
 | § 42 Abs. 1, 4. | 27.11.2007 | 01.01.2008 | geändert | ABl. 48/2007 |
@@ -885,8 +892,11 @@ ABl. 50/2003
 | § 64a | 13.12.2011 | 01.01.2012 | eingefügt | ABl. 51/2011 |
 | § 65 Abs. 1 | 25.09.2012 | 01.01.2013 | geändert | ABl. 40/2012 |
 | § 65a | 25.09.2012 | 01.01.2013 | eingefügt | ABl. 40/2012 |
+| § 74 Abs. 1<sup>bis</sup> | 19.11.2013 | 01.01.2014 | eingefügt | ABl. 47/2013 |
 | § 87 | 27.11.2007 | 01.01.2008 | geändert | ABl. 48/2007 |
 | § 88a | 16.01.2006 | 01.01.2006 | eingefügt | ABl. 3/2006 |
+| § 88a Abs. 1 | 19.11.2013 | 01.01.2014 | geändert | ABl. 47/2013 |
+| § 88a Abs. 2 | 19.11.2013 | 01.01.2014 | geändert | ABl. 47/2013 |
 
 [^1]: SR 220
 [^2]: 172.33
