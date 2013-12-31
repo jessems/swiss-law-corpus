@@ -3,1421 +3,2523 @@ jurisdiction: "BE"
 number: "812.11"
 title: "Spitalversorgungsgesetz"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/105542/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/105565/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20147"
 format: "pdf"
 ---
 
+1
+
 812.11
-5 juin 2005
 
 Loi
 sur les soins hospitaliers (LSH)
+du 13.06.2013 (état au 01.01.2014)
+
 Le Grand Conseil du canton de Berne,
-en application de l’article 41 de la Constitution cantonale [RSB 101.1],
-vu la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal) [RS 832.10],
+en application de l’article 41 de la Constitution cantonale 1), vu la loi fédérale du
+18 mars 1994 sur l’assurance-maladie (LAMal)2),
 sur proposition du Conseil-exécutif,
 arrête:
-1. Dispositions générales
+
+1 Dispositions générales
 Art. 1
 But
-1 La présente loi a pour but d’assurer la couverture des besoins du canton en soins hospitaliers et
-
-préhospitaliers.
-2 Les soins hospitaliers recouvrent les soins aigus somatiques et psychiatriques, gériatrie et réadaptation
-
-incluses, dispensés dans les hôpitaux ou dans les autres institutions de soins aigus.
+1
+La présente loi a pour but d’assurer la couverture de la population du canton
+en soins hospitaliers et en prestations de sauvetage, de même que la relève
+professionnelle nécessaire dans le domaine de la santé.
 Art. 2
 Objet
+1
 La présente loi règle
 a
-
-la planification des soins hospitaliers et préhospitaliers,
-
 b
-
-les structures de soins selon la liste des hôpitaux,
-
 c
 
-la commande des prestations hospitalières et préhospitalières,
-
-d
-
-le financement des soins hospitaliers et préhospitaliers relevant de la compétence du canton,
-
-e
-
-l’organisation des institutions cantonales de soins hospitaliers et préhospitaliers,
-
-f
-
-l’offre de places de formation et de perfectionnement pour les professions de la santé désignées
-par le Conseil-exécutif,
-
-g
-
-l’octroi des autorisations aux prestataires de soins hospitaliers et préhospitaliers du canton,
-
-h
-
-la surveillance du secteur hospitalier et préhospitaliers,
-
-i
-
-les instruments permettant d’assurer la couverture en soins lorsque celle-ci est menacée.
+les soins hospitaliers, qui recouvrent les soins aigus somatiques et
+psychiatriques, réadaptation incluse, dispensés dans les hôpitaux, les
+maisons de naissance ou les autres institutions de soins aigus;
+le sauvetage, qui englobe les soins d’urgence prodigués aux patients et
+aux patientes jusqu’à leur admission dans un hôpital;
+la mise à disposition de places de formation et de perfectionnement pour
+le personnel qualifié nécessaire et les autres mesures requises pour
+garantir la relève professionnelle.
 
 Art. 3
 Principes
-1 Les soins hospitaliers et préhospitaliers sont accessibles à tous, conformes aux besoins, de bonne
-
-qualité et économiques.
-2 Par un pilotage adéquat, le canton s’assure que les fonds publics engagés produisent des effets
-
-optimaux selon les principes énoncés à l’alinéa 1.
-3 Il peut soutenir la réalisation d’essais-pilotes visant à optimiser les soins hospitaliers et préhospitaliers.
-
-2. Soins hospitaliers
-2.1 Fondements
-Art. 4
-Planification des soins
-1 La Direction de la santé publique et de la prévoyance sociale planifie les soins hospitaliers au sens de
-
-l’article 1, alinéa 2 en faveur de la population du canton, ainsi que les places de formation et de
-
-perfectionnement requises.
-2 La planification des soins fixe les objectifs à atteindre, détermine les besoins à couvrir et les coûts des
-
-prestations à fournir et concrétise les structures de soins devant assurer ces prestations.
-3 Elle se fonde en particulier sur les données relatives aux prestations, sur les comparaisons
-
-intercantonales et sur les résultats de la recherche en soins hospitaliers, en tenant compte de l’évolution
-démographique, des progrès de la médecine et du plan directeur cantonal.
-4 Elle prend en considération les secteurs de la chaîne des soins situés en amont et en aval dans la
-
-planification selon l’alinéa 2.
-5 Elle coordonne le type et le volume des prestations fournies par les prestataires dans le canton et, si
-
-besoin est, par des prestataires extracantonaux.
-Art. 5
-Compétence
-1 Le Conseil-exécutif approuve la planification des soins et en donne connaissance au Grand Conseil.
-2 La planification des soins est en principe révisée tous les quatre ans.
-
-Art. 6
-Liste des hôpitaux
-Sur la base de la planification des soins, le Conseil-exécutif dresse la liste cantonale des hôpitaux
-conformément aux dispositions de la LAMal.
-Art. 7
-Commission des soins hospitaliers
-1 Le Conseil-exécutif institue une commission chargée de le conseiller dans toutes les questions ayant
-
-trait aux soins hospitaliers.
-2 Il en définit la composition et les tâches, en nomme les membres et décide de la constitution de sous-
-
-commissions spécialisées.
-Art. 8
-Organe de médiation
-Le Conseil-exécutif peut désigner un organe de médiation pour le secteur hospitalier.
-2.2 Prestataires
-Art. 9
-Définition, prestataires publics et privés
-1 Les prestataires au sens de la présente loi sont les institutions de soins hospitaliers selon l’article 1,
-
-alinéa 2.
-2 Se fondant sur la planification des soins, le Conseil-exécutif désigne les prestataires chargés d’assurer
-
-les soins hospitaliers dans le canton.
-3 La désignation des prestataires obéit à des critères objectifs, en particulier la sécurité des soins
-
-médicaux et la rentabilité.
-4 Les prestataires sont notamment les centres hospitaliers régionaux, les institutions psychiatriques, les
-
-hôpitaux universitaires et d’autres fournisseurs cantonaux, extracantonaux ou intercantonaux.
-5 Les organismes responsables des prestataires peuvent être publics ou privés.
-
-Art. 10
-Centres hospitaliers régionaux (CHR)
-1 Le Conseil-exécutif désigne en qualité de dernière instance cantonale [Teneur du 10. 4. 2008] les centres
-
-hospitaliers régionaux (CHR) chargés d’assurer les soins de base dans les régions.
-2 Dans le cadre de conventions particulières, les CHR peuvent être chargés de fournir des prestations de
-
-la médecine de pointe et d’assumer des tâches relevant de l’enseignement et de la recherche en
-complétant l’offre des hôpitaux universitaires.
-
-3 Ils peuvent se voir attribuer d’autres tâches par voie de contrat de prestations.
-4 Le Conseil-exécutif tient compte d’autres prestataires cantonaux, extracantonaux et intercantonaux pour
-
-assurer les soins de base si leur intervention est indiquée du point de vue des soins médicaux, de la
-couverture des besoins ou de la rentabilité.
-Art. 11
-Institutions de soins psychiatriques
-1 Le Conseil-exécutif désigne les prestataires chargés de couvrir les besoins du canton en soins
-
-psychiatriques.
-2 La désignation des prestataires est réglée à l’article 9.
-3 Les soins psychiatriques peuvent être assurés par
-
-a
-
-les CHR,
-
-b
-
-les cliniques psychiatriques cantonales,
-
-c
-
-l’hôpital psychiatrique universitaire,
-
-d
-
-d’autres prestataires cantonaux, extracantonaux ou intercantonaux.
-
-Art. 12
-Hôpitaux universitaires
-1. Médecine de pointe
-1 En leur qualité de centres médicaux, les hôpitaux universitaires sont chargés de couvrir les besoins du
-
-canton en prestations de la médecine de pointe.
-2 Le Conseil-exécutif peut faire appel à d’autres prestataires cantonaux, extracantonaux ou
-
-intercantonaux pour assurer les prestations de la médecine de pointe si leur intervention est indiquée du
-point de vue des soins médicaux ou de la rentabilité.
-Art. 13
-2. Enseignement et recherche
-1 Les hôpitaux universitaires fournissent des prestations relevant de l’enseignement et de la recherche en
-
-faveur de l’Université de Berne.
-2 La fourniture des prestations est réglée par voie de conventions particulières fondées sur la législation
-
-sur l’Université.
-3 Les hôpitaux universitaires et l’Université s’accordent des droits de représentation appropriés au sein de
-
-leurs organes de direction. Le Conseil-exécutif règle les modalités de détail.
-4 Les hôpitaux universitaires peuvent fournir des prestations relevant de l’enseignement et de la
-
-recherche en faveur de tiers, à condition que ces coûts soient couverts et que cette activité ne les
-empêche pas de remplir leurs engagements envers l’Université de Berne et le canton.
-5 L’Université de Berne peut commander des prestations relevant de l’enseignement et de la recherche à
-
-d’autres prestataires si celles-ci sont plus avantageuses du point de vue des coûts ou nécessaires pour
-assurer la qualité.
-Art. 14
-3. Autres tâches
-1 Les hôpitaux universitaires fournissent des prestations relevant des soins de base en plus de celles de
-
-la médecine de pointe, pour autant qu’elles soient économiques et nécessaires du point de vue de la
-formation, de l’enseignement et de la recherche oude la couverture en soins.
-2 Ils peuvent se voir attribuer d’autres tâches par voie de contrat de prestations.
-
-Art. 15
-Autres prestataires
-L’autorité compétente commande des prestations à d’autres prestataires cantonaux, extracantonaux ou
-intercantonaux inscrits sur la liste des hôpitaux si leur intervention est indiquée du point de vue des soins
-médicaux, de la couverture des besoins ou de la rentabilité.
-
-2.3 Contrats de prestations
-Art. 16
-Conclusion
-1 L’autorité compétente conclut des contrats-cadres et des contrats de prestations annuels avec les
-
-prestataires de soins hospitaliers.
-2 Elle respecte les directives de la planification des soins et garantit la couverture en soins hospitaliers
-
-dans l’ensemble du canton.
-Art. 17
-Obligation d’admission et de soins
-1 Les prestataires ont l’obligation d’admettre et de soigner les patients et les patientes dans les domaines
-
-couverts par les contrats de prestations.
-2 Dans le cadre défini à l’alinéa 1, ils sont en particulier tenus d’admettre toutes les personnes domiciliées
-
-dans le canton de Berne, sans distinction d’âge, de sexe, d’origine ou de couverture d’assurance.
-3 La Direction de la santé publique et de la prévoyance sociale prend les mesures requises pour
-
-coordonner la prise en charge des patients et des patientes.
-4 Les prestataires sont tenus de remettre les informations nécessaires pour coordonner la prise en charge
-
-des patients et des patientes.
-Art. 18
-Conditions générales
-La conclusion d’un contrat de prestations est soumise aux conditions générales suivantes:
-a
-
-le prestataire possède et applique un programme d’assurance-qualité;
-
-b
-
-il remet dans les délais à la Direction de la santé publique et de la prévoyance sociale toutes les
-informations requises pour la planification des soins, l’assurance-qualité et le contrôle comparatif
-des coûts des prestations;
-
-c
-
-il met à disposition un nombre suffisant de places de formation et de perfectionnement pour les
-professions de la santé désignées par le Conseil-exécutif ou fournit une contribution financière
-équivalente couvrant les coûts; le Conseil-exécutif règle les modalités de détail.
-
-Art. 19
-Conditions relatives au droit du personnel
-1 L’autorité compétente conclut des contrats de prestations uniquement avec les prestataires qui ont signé
-
-une convention collective de travail avec les associations de personnel compétentes, qui ont adhéré à la
-convention de la branche ou qui garantissent à leur personnel des conditions de travail conformes à la
-convention de la branche, en particulier en ce qui concerne le temps de travail, la rémunération et les
-prestations sociales.
-2 En l’absence de convention collective de travail, le Conseil-exécutif fixe les exigences minimales à
-
-respecter en matière de conditions d’engagement et de travail, en particulier en ce qui concerne le temps
-de travail, la rémunération et les prestations sociales.
-3 L’article 41, alinéa 2 est réservé.
-
-Art. 20
-Autres conditions
-L’autorité compétente peut imposer des conditions supplémentaires à la conclusion d’un contrat de
-prestations. Elle peut en particulier exiger du prestataire qu’il
-a
-
-prenne en charge des patients et des patientes en urgence et collabore si nécessaire avec un
-service de sauvetage dans les limites des prestations commandées par le canton;
-
-b
-
-respecte les principes de la mise en réseau des soins;
-
-c
-
-couvre d’autres besoins particuliers des patients et des patientes, tels que l’aumônerie ou le
-service social;
-
-d
-
-collabore avec d’autres prestataires ou avec des services d’appui dans une mesure indiquée du
-point de vue des soins médicaux, de la couverture des besoins ou de la rentabilité.
-
-Art. 21
-Contrat-cadre
-1 Le contrat-cadre règle les principes généraux régissant la fourniture des prestations.
-2 Il fixe en particulier
-
-a
-
-les prestations commandées par le canton,
-
-b
-
-le système de rétribution,
-
-c
-
-les modalités essentielles de la fourniture des prestations,
-
-d
-
-l’éventuelle collaboration avec d’autres prestataires,
-
-e
-
-l’assurance-qualité,
-
-f
-
-la remise des données et des informations requises.
-
-3 Il est conclu en règle générale pour une durée de quatre ans.
-
-Art. 22
-Contrat de prestations annuel
-1 Le contrat de prestations annuel règle dans le détail les droits et les devoirs du canton et du prestataire
-
-pour l’année considérée dans le cadre défini à l’article 21.
-2 Il fixe en particulier
-
-a
-
-le type et le volume des prestations à fournir,
-
-b
-
-la rétribution des prestations,
-
-c
-
-les détails de la rétribution.
-
-Art. 23
-Compétence
-1 Le Conseil-exécutif conclut les contrats-cadres.
-2 La Direction de la santé publique et de la prévoyance sociale est compétente pour conclure les contrats
-
-de prestations annuels, dans les limites des ressources allouées par le Grand Conseil.
-Art. 24
-Contrôle
-1 La Direction de la santé publique et de la prévoyance sociale contrôle
-
-a
-
-les conditions fixées pour la conclusion du contrat,
-
-b
-
-les droits et les devoirs du prestataire, [Teneur du 30. 11. 2007]
-
-c
-
-les objectifs de prestations et de qualité convenus, [Teneur du 30. 11. 2007]
-
-d
-
-les effets visés.
-
-2 Le prestataire est tenu de remettre au service compétent de la Direction de la santé publique et de la
-
-prévoyance sociale les données nécessaires à ce contrôle.
-Art. 25
-Violation d’un contrat
-1 En cas de violation des obligations convenues dans un contrat de prestations, la Direction de la santé
-
-publique et de la prévoyance sociale peut supprimer tout ou partie de la rétribution due au prestataire.
-2 En cas de violation grave, le contrat peut être résilié avec effet immédiat.
-
-Art. 26
-
-Modification des circonstances
-1 Lorsque le prestataire n’est pas en mesure de remplir les obligations qui lui incombent en raison de
-
-changements importants et imprévisibles, le contrat est adapté aux circonstances.
-2 Le prestataire est tenu d’aviser immédiatement la Direction de la santé publique et de la prévoyance
-
-sociale dès qu’il est confronté à une modification des circonstances selon l’alinéa 1, faute de quoi une
-adaptation est exclue.
-Art. 27
-Aliénation de l’exploitation
-En cas d’aliénation de l’exploitation pendant la durée de validité d’un contrat, l’autorité compétente peut le
-résilier avec effet immédiat.
-Art. 28
-Couverture des besoins en l’absence de contrat de prestations
-1 Le Conseil-exécutif peut obliger par voie de décision un prestataire à fournir des prestations en
-
-l’absence de contrat de prestations si la couverture en soins l’exige.
-2 Il fixe le type, le volume et les modalités des prestations.
-3 Il détermine la rétribution selon des critères économiques et en se fondant sur une comparaison des
-
-coûts et des prestations d’autres prestataires. Les contributions versées par l’assurance-maladie, par
-l’assurance-accidents et par d’autres garants sont prises en compte dans le calcul.
-4 Il peut imposer d’autres charges ou conditions si la couverture des besoins l’exige.
-
-2.4 Financement
-Art. 29
-Fondement et ampleur de la rétribution
-1 Le canton participe aux coûts d’exploitation et d’investissement des prestataires uniquement sur la base
-
-d’un contrat de prestations. Est réservé le versement de contributions rétribuant les prestations fournies
-sur indication médicale à des patients et patientes bernois par des prestataires extracantonaux ainsi que
-les prestations imposées à un prestataire cantonal en l’absence de contrat.
-2 Le versement de contributions cantonales pour couvrir une perte d’exploitation est en principe exclu.
-3 Le Grand Conseil alloue les ressources financières requises pour les soins hospitaliers dans le cadre du
-
-budget.
-4 Le canton verse ses contributions sous forme d’avances périodiques sur les montants prévus. Les
-
-avances font l’objet d’un décompte au moins une fois par année sur la base des prestations effectivement
-fournies.
-Art. 30
-Rétribution des prestations
-1 Le canton verse ses contributions aux frais de séjour et de traitement des patients et des patientes sous
-
-forme de forfaits axés sur les prestations et fixés selon des critères uniformes, en tenant compte des
-prescriptions du droit fédéral.
-2 Il verse des contributions particulières pour les prestations non rétribuées selon l’alinéa 1.
-3 Ces contributions particulières peuvent notamment être versées pour
-
-a
-
-des prestations non rétribuées sur la base de la LAMal ou de la loi fédérale du 20 mars 1981 sur
-l’assurance-accidents (LAA) [RS 832.20],
-
-b
-
-des prestations de base fixes nécessaires pour assurer l’existence des structures de soins,
-
-c
-
-des prestations fournies par les prestataires pour la formation pratique dans les professions de la
-santé désignées par le Conseil-exécutif, pour autant que ces dépenses ne soient pas comprises
-dans les tarifs négociés conformément à la LAMal.
-
-Art. 31
-Rétribution des investissements
-
-1 Les investissements des prestataires sont rétribués par le canton sous forme de contributions distinctes
-
-ou de rétribution incluse dans les forfaits axés sur les prestations au sens de l’article 30, alinéa 1.
-2 Les investissements doivent être conformes à la planification des soins.
-3 Le Conseil-exécutif règle la procédure de versement des contributions aux investissements.
-
-Art. 32
-Autres contributions financières
-1 Dans les limites du budget, la Direction de la santé publique et de la prévoyance sociale peut verser
-
-d’autres contributions financières lorsque le maintien ou le développement des structures de soins ne
-peuvent pas être assurés autrement et que la population ou le personnel seraient touchés de manière
-insupportable sans son intervention.
-2 Les institutions hospitalières qui ont conclu un contrat de prestations avec le canton peuvent bénéficier
-
-de ces contributions, en particulier pour financer
-a
-
-un plan social en cas de suppression de postes due à la planification des soins du canton,
-
-b
-
-la liquidation d’une institution hospitalière.
-
-Art. 33
-Mesures destinées à assurer la relève
-Dans les limites du budget, la Direction de la santé publique et de la prévoyance sociale peut prendre des
-mesures destinées à assurer la relève professionnelle nécessaire lorsque la couverture des besoins est
-menacée par une pénurie de personnel suffisamment qualifié dans les professions de la santé désignées
-par le Conseil-exécutif sur la base de l’article 2, lettre f .
-Art. 34
-Fonds d’investissements hospitaliers
-1 Aussi longtemps que le canton verse des contributions distinctes pour financer les investissements
-
-selon l’article 31, le canton gère un Fonds d’investissements hospitaliers au titre de financement spécial
-conformément à la législation sur le pilotage des finances et des prestations.
-2 Le Grand Conseil verse au Fonds d’investissements hospitaliers un montant annuel prélevé sur les
-
-fonds publics.
-3 L’utilisation des ressources dufonds est du ressort de l’organe compétent selon le régime ordinaire des
-
-compétences enmatière d’autorisation de dépenses.
-2.5 Organisation
-2.5.1 Centres hospitaliers régionaux
-Art. 35
-Principe
-1 Les CHR sont les institutions désignées par le Conseil-exécutif selon l’article 10 dont la mission est
-
-d’assurer les soins de base dans le cadre de la planification cantonale.
-2 L’étendue de leur activité est définie dans les contrats de prestations.
-3 Les CHR peuvent exercer d’autres tâches lorsque
-
-a
-
-celles-ci sont objectivement proches de leur domaine d’activité principal et que
-
-b
-
-l’organisme responsable en assume seul l’entière responsabilité, y compris pour tous les
-engagements financiers qui en découlent.
-
-4 Ils constituent chacun une entité juridique et organisationnelle.
-
-Art. 36
-Participation
-1 Le canton participe aux CHR.
-2 Il détient au moins la majorité du capital et des voix de l’institution.
-
-3 Le Conseil-exécutif peut exceptionnellement arrêter des modalités de participation dérogeant à celles
-
-spécifiées à l’alinéa 2, lorsqu’il forme avec d’autres collectivités publiques au moins un groupe détenant la
-majorité du capital et des voix de l’institution.
-Art. 37
-Forme juridique
-1 Les CHR sont gérés sous forme de sociétés anonymes selon les articles 620 ss du Code des
-
-obligations (CO) [RS 220]. Ils poursuivent un but de service public au sens de la législation sur les impôts.
-2 Le Conseil-exécutif est autorisé à créer, à dissoudre ou à liquider des sociétés anonymes au nom du
-
-canton ou à y prendre des participations et à les vendre.
-Art. 38
-Organisation
-L’organisation des CHR est régie par le CO et par les statuts.
-Art. 39
-Exercice des droits de participation
-1 Le Conseil-exécutif exerce les droits et assume les obligations incombant au canton en sa qualité
-
-d’actionnaire des CHR.
-2 Il peut déléguer l’exercice des droits de participation à une ou plusieurs Directions.
-3 Lors de la désignation du conseil d’administration d’un CHR, il tient compte demanière appropriée des
-
-intérêts régionaux en exerçant ses droits d’actionnaire. Les représentants du canton ne peuvent pas faire
-partie de l’administration cantonale.
-4 La surveillance par le Contrôle des finances est régie par la loi cantonale du 1er décembre 1999 sur le
-
-Contrôle des finances (LCCF) [RSB 622.1].
-Art. 40
-Indépendance dans la gestion
-1 Les CHR sont responsables de leur gestion dans les limites des dispositions contractuelles convenues.
-2 Le canton s’efforce de leur accorder la marge de manoeuvre adéquate et conforme au droit.
-3 Les CHR mettent à profit leur marge de manœuvre.
-
-2.5.2 Institutions psychiatriques cantonales
-Art. 41
-1 1 Les cliniques psychiatriques cantonales et l’hôpital psychiatrique universitaire au sens de l’article 11,
-
-alinéa 3, lettres b et c constituent des unités administratives assimilées aux offices de la Direction de la
-santé publique et de la prévoyance sociale au sens de la loi du 20 juin 1995 sur l’organisation du Conseilexécutif et de l’administration (loi d’organisation, LOCA) [RSB 152.01].
-2 Les rapports de service sont régis par la législation cantonale sur le personnel.
-3 La gestion financière, les dépenses et les autorisations de dépenses, le pilotage des finances et des
-
-prestations ainsi que les principes régissant la perception des émoluments sont réglés par la législation
-cantonale sur le pilotage des finances et des prestations.
-4 Le Grand Conseil peut décider de confier la direction des institutions psychiatriques cantonales à des
-
-sociétés anonymes au sens des articles 620 ss CO.
-5 En pareil cas, le canton détient au moins la majorité du capital et des voix des institutions. Au surplus,
-
-les dispositions relatives à l’organisation des CHR sont applicables par analogie.
-2.5.3 Hôpitaux universitaires
-Art. 42
-Hôpital de l’Ile
-1 L’Hôpital de l’Ile de Berne est réputé hôpital universitaire au sens des articles 12 ss.
-2 Le Grand Conseil peut décider de confier la direction de l’hôpital universitaire à une société anonyme au
-
-sens des articles 620 ss CO.
-3 En pareil cas, le canton détient au moins la majorité du capital et des voix de l’institution. Les
-
-dispositions relatives à l’organisation des CHR sont applicables par analogie.
-Art. 43
-Services psychiatriques universitaires
-Les Services psychiatriques universitaires (SPU) sont réputés hôpital universitaire au sens de l’article 11,
-alinéa 3, lettre c et des articles 12 ss.
-2.5.4 Autres organisations
-Art. 44
-1 Le canton peut fonder d’autres organisations indépendantes ou y prendre des participations si cela est
-
-nécessaire pour assurer les soins hospitaliers, en particulier pour l’exploitation d’infrastructures ou la
-fourniture de prestations communes.
-2 Les conditions sont en principe les mêmes que celles fixées pour la participation du canton à un CHR. Il
-
-peut être renoncé à l’affectation à un but de service public au sens de la législation sur les impôts. Le
-Conseil-exécutif peut exceptionnellement arrêter des modalités de participation dérogeant à celles
-spécifiées à l’article 36, alinéas 2 et 3 pour garantir une couverture en soins appropriée.
-2.6 Activité médicale privée dans les institutions cantonales
-Art. 45
-Définition
-Est considérée comme activité médicale privée l’activité exercée
-a
-
-personnellement par un médecin dans le cadre du traitement hospitalier, semi-hospitalier ou
-ambulatoire de patients et patientes du prestataire ou de consultations en son cabinet et
-d’expertises privées;
-
-b
-
-dans une institution cantonale ou une institution dans laquelle le canton détient une participation;
-
-c
-
-en recourant à l’infrastructure du prestataire;
-
-d
-
-dans le cadre du rapport de service ou à titre indépendant sur la base d’un accord contractuel
-particulier entre le médecin et le prestataire;
-
-e
-
-contre paiement d’honoraires par le patient ou la patiente ou versement d’une allocation spéciale
-par le prestataire en sus du traitement de base.
-
-Art. 46
-Autorisation
-Le prestataire peut autoriser des médecins-chefs, des médecins principaux et des médecins agréés
-possédant un cabinet à l’extérieur de l’hôpital à exercer une activité médicale privée.
-Art. 47
-Rétribution
-1. Principe
-Les médecins habilités sont tenus de verser au prestataire une contribution couvrant l’intégralité des
-charges d’infrastructure, des charges pour biens, services et marchandises et des charges de personnel
-occasionnées par l’activité privée. L’article 49 est réservé.
-Art. 48
-2. Contribution forfaitaire
-1 Le prestataire peut percevoir la contribution sous forme forfaitaire.
-2 S’il opte pour le système forfataire, il est tenu de l’appliquer à tous les médecins exerçant une activité
-
-médicale privée en faveur des patients et patientes de l’hôpital.
-3 Le Conseil-exécutif fixe le taux de la contribution forfaitaire par voie d’ordonnance.
-
-Art. 49
-
-3. Indemnité
-1 Si l’activité médicale privée est exercée dans le cadre d’un rapport de service avec le prestataire, ce
-
-dernier peut verser au médecin une indemnité liée aux prestations et aux résultats, ajoutée au traitement
-de base. En pareil cas, les créances liées à l’activité médicale privée sont cédées au prestataire.
-2 Le Conseil-exécutif fixe les critères d’octroi ainsi que les montants minimal et maximal de l’indemnité.
-
-3. Soins préhospitaliers
-3.1 Fondements
-Art. 50
-Planification des soins
-1 La Direction de la santé publique et de la prévoyance sociale planifie les soins préhospitaliers en faveur
-
-de la population du canton, ainsi que les places de formation et de perfectionnement requises.
-2 Les articles 4 et 5 sont applicables par analogie.
-
-Art. 51
-Gestion des ressources
-1 Le service compétent de la Direction de la santé publique et de la prévoyance sociale assure une
-
-gestion uniforme des ressources des prestataires.
-2 Le Conseil-exécutif peut autoriser la Direction de la santé publique et de la prévoyance sociale à édicter
-
-les prescriptions nécessaires à cet effet.
-Art. 52
-Commission des soins préhospitaliers
-1 Le Conseil-exécutif peut instituer une commission chargée de le conseiller dans toutes les questions
-
-ayant trait aux soins préhospitaliers.
-2 Il en définit la composition et les tâches, en nomme les membres et décide de la constitution de sous-
-
-commissions spécialisées.
-3.2 Prestataires
-Art. 53
-Centrale d’appels sanitaires urgents
-1 L’alarme, l’engagement et la conduite opérationnelle des services de sauvetage sont assurés dans
-
-l’ensemble du canton par une centrale d’appels sanitaires urgents (CASU) exploitée par le canton.
-2 Le Conseil-exécutif peut confier l’exploitation de la CASU à un tiers.
-3 La CASU exploite un numéro d’appel d’urgence unique pour l’ensemble du canton.
-
-Art. 54
-Conduite des interventions
-1 La CASU conduit et coordonne les interventions de sauvetage dans l’ensemble du canton.
-2 Elle donne l’ordre d’intervenir aux services de sauvetage appropriés.
-3 Elle est habilitée à imposer des directives à l’ensemble des prestataires de soins préhospitaliers dans le
-
-cadre de la planification et de la conduite des interventions.
-Art. 55
-Services de sauvetage régionaux
-1 Les services de sauvetage régionaux sont chargés de couvrir les besoins de la population en soins
-
-préhospitaliers.
-2 Le Conseil-exécutif définit les zones d’intervention des services de sauvetage régionaux.
-3 Les zones d’intervention sont définies de telle sorte que les services de sauvetage puissent porter
-
-secours aux personnes en détresse dans des délais acceptables du point de vue médical.
-
-4 Sont déterminants en particulier les critères de l’accessibilité, de la densité démographique et de la
-
-rentabilisation.
-Art. 56
-Sites et coordination
-1 Les services de sauvetage régionaux exploitent un centre d’intervention dans la zone qui leur a été
-
-attribuée.
-2 Ils peuvent exploiter des centres d’ambulances en sus du centre d’intervention.
-3 Ils coordonnent leur activité avec un ou plusieurs prestataire de soins aigus qui remplissent les
-
-conditions de prise en charge des urgences.
-Art. 57
-Autres prestataires
-L’autorité compétente peut déléguer par voie de contrat de prestations des tâches relevant des soins
-préhospitaliers à d’autres services de sauvetage cantonaux, extracantonaux ou intercantonaux, en
-particulier à des services spécialisés dans le sauvetage aquatique et aérien.
-Art. 58
-Médecins
-1 Le canton encourage les médecins exerçant à titre privé à contribuer aux soins préhospitaliers.
-2 La Direction de la santé publique et de la prévoyance sociale peut charger des médecins exerçant à titre
-
-privé de fournir des soins préhospitaliers si leur intervention est nécessaire pour couvrir les besoins.
-3 Elle veille à ce que ces médecins disposent de la formation et de l’équipement requis et règle leur
-
-indemnisation.
-3.3 Contrats de prestations
-Art. 59
-Conclusion
-L’autorité compétente conclut des contrats-cadres et des contrats de prestations annuels avec
-l’organisme responsable de la CASU et les prestataires de soins préhospitaliers.
-Art. 60
-Conditions
-1 La conclusion d’un contrat de prestations est subordonnée aux conditions générales suivantes:
-
-a
-
-le prestataire se conforme aux directives de la CASU et lui transmet toutes les informations
-requises pour la planification et la conduite des interventions;
-
-b
-
-il coordonne son activité avec un ou plusieurs prestataires de soins aigus possédant une
-structure adéquate de prise en charge des urgences;
-
-c
-
-il établit et applique un programme d’assurance-qualité;
-
-d
-
-il s’engage à respecter, dans le cadre du contrat, les exigences du canton pour les véhicules et le
-matériel;
-
-e
-
-il remet dans les délais à la Direction de la santé publique et de la prévoyance sociale toutes les
-informations requises pour la planification des soins, l’assurance-qualité et le contrôle comparatif
-des coûts des prestations;
-
-f
-
-il met à disposition un nombre suffisant de places de formation et de perfectionnement pour les
-professions du sauvetage ou fournit une contribution financière équivalente couvrant les coûts.
-
-2 Le Conseil-exécutif peut imposer des conditions supplémentaires à la conclusion d’un contrat de
-
-prestations. Il peut en particulier exiger du prestataire qu’il collabore avec d’autres prestataires ou avec
-des services d’appui dans une mesure indiquée du point de vue des soins médicaux, de la couverture en
-soins ou de la rentabilité.
-Art. 61
-
-Dispositions applicables
-Les articles 19 et 21 à 28 sont applicables par analogie.
-3.4 Financement
-Art. 62
-Rétribution des prestations
-1. Exploitation
-1 Le canton rétribue aux prestataires les prestations convenues selon les principes fixés dans la LAMal et
-
-la LAA.
-2 Si le canton commande des prestations non couvertes par les tarifs négociés selon l’alinéa 1, leur
-
-rétribution doit être réglée séparément dans le contrat de prestations.
-3 Les articles 29 à 33 sont applicables par analogie.
-
-Art. 63
-2. Investissements
-1 Le canton participe au financement des véhicules, des installations et des équipements nécessaires
-
-pour fournir les prestations qu’il a commandées, pour autant que les coûts ne soient pas couverts par les
-contributions aux coûts d’exploitation prévues à l’article 62. L’article 34 est applicable.
-2 Le Conseil-exécutif édicte des dispositions sur les conditions d’octroi et l’étendue des contributions aux
-
-investissements.
-3.5 Organisation
-Art. 64
-Services de sauvetage régionaux
-1 Les services de sauvetage régionaux peuvent être exploités sous forme d’institutions juridiquement
-
-autonomes, par un CHR ou par une collectivité publique.
-2 Ils sont organisés sous forme de structure autonome tenant leur propre comptabilité.
-3 Si la couverture en soins préhospitaliers ne peut pas être assurée autrement, le Conseil-exécutif peut
-
-obliger un CHR à exploiter un service de sauvetage.
-Art. 65
-Organisation cantonale en matière de sauvetage
-1 Le Conseil-exécutif peut créer une organisation cantonale réunissant la CASU et les services de
-
-sauvetage régionaux.
-2 Cette organisation remplace les prestataires selon les articles 53, 59 et 64.
-
-Art. 66
-Participation
-1 Le canton participe aux organisations désignées à l’article 64 si son engagement est nécessaire pour
-
-assurer des soins préhospitaliers suffisants dans le cadre de la planification des soins.
-2 Lorsqu’il prend une participation dans une telle organisation, il détient au moins la majorité du capital et
-
-des voix.
-Art. 67
-Dispositions applicables
-Les articles 37 à 40 sont applicables par analogie aux organisations citées aux articles 65 et 66.
-4. Essais-pilotes
-Art. 68
-Nouveaux modèles pour l’organisation des soins de santé
-1 Le canton peut promouvoir des essais-pilotes destinés à tester des méthodes, programmes,
-
-réglementations, formes ou procédures partiellement ou entièrement nouveaux pour l’organisation des
-soins de santé.
-2 Les essais doivent
-
-a
-
-tenir compte des besoins des patients et des patientes;
-
-b
-
-viser des améliorations au niveau médical, stratégique ou économique;
-
-c
-
-s’accompagner d’un controlling;
-
-d
-
-faire l’objet d’une évaluation.
-
-3 Le canton conclut des contrats de prestations avec les prestataires participant aux essais-pilotes.
-4 Les ressources financières requises pour les essais-pilotes sont présentées dans la planification des
-
-soins ou dans un rapport spécifique.
-5 Le Grand Conseil est informé du déroulement et des résultats des essais-pilotes par le biais de la
-
-planification des soins ou du rapport spécifique.
-Art. 69
-Dispositions dérogatoires
-Le Conseil-exécutif peut édicter des dispositions dérogeant à la présente loi pour la réalisation d’essaispilotes. L’article 44 LOCA [RSB 152.01] est applicable.
-5. Surveillance, autorisation et protection des données
-Art. 70
-Principe
-1 Tous les prestataires de soins hospitaliers et préhospitaliers sont soumis à la surveillance du canton,
-
-qu’ils aient conclu ou non un contrat de prestations.
-2 Le service compétent de la Direction de la santé publique et de la prévoyance sociale vérifie si les
-
-prestataires remplissent les conditions légales pour exercer leur activité et fournissent des prestations de
-bonne qualité.
-Art. 71
-Autorisation d’exploiter
-1. Prestataires de soins hospitaliers
-1 Les prestataires de soins hospitaliers au sens de l’article 1, alinéa 2 doivent être titulaires d’une
-
-autorisation d’exploiter.
-2 Le service compétent de la Direction de la santé publique et de la prévoyance sociale délivre
-
-l’autorisation lorsque le prestataire
-a
-
-fournit les garanties requises pour que les patients et patientes bénéficient d’un traitement
-médical et de soins professionnels;
-
-b
-
-décrit son offre en matière de traitements et de soins dans un programme d’exploitation;
-
-c
-
-dispose des locaux et des équipements nécessaires à l’exploitation;
-
-d
-
-possède une structure adéquate de prise en charge des urgences;
-
-e
-
-atteste avoir conclu une assurance responsabilité civile professionnelle suffisante.
-
-3 L’autorisation peut être assortie de conditions ou de charges ou délivrée pour une durée limitée.
-4 Les prestataires sont tenus de remettre toutes les informations utiles à l’autorité de surveillance
-
-cantonale, de lui donner accès aux dossiers ainsi qu’aux locaux et aux équipements et de la soutenir dans
-tous les domaines dans la mesure nécessaire pour qu’elle puisse assumer son mandat. Leurs organes et
-leurs auxiliaires ne peuvent pas invoquer d’obligations légales de garder le secret vis-à-vis de l’autorité de
-surveillance.
-Art. 72
-2. Prestataires de soins préhospitaliers
-1 Les prestataires de soins préhospitaliers qui exercent à titre professionnel et contre rémunération dans
-
-le canton de Berne doivent être titulaires d’une autorisation d’exploiter.
-2 Le service compétent de la Direction de la santé publique et de la prévoyance sociale délivre
-
-l’autorisation lorsque le prestataire dispose
-a
-
-des moyens de sauvetage terrestres ou aériens, des installations et des équipements ainsi que
-des ressources matérielles et humaines nécessaires à l'exploitation,
-
-b
-
-d’un raccordement à la CASU,
-
-c
-
-d’une direction pour l’exploitation et d’une direction médicale,
-
-d
-
-d’une assurance responsabilité civile professionnelle suffisante.
-
-a
-3 L’article 71, alinéas 3 et 4 est applicable par analogie.
-4 Les professionnels et professionnelles de la santé qui fournissent des soins préhospitaliers dans le
-
-cadre de l’obligation de porter assistance prescrite par la loi du 2 décembre 1984 sur la santé publique
-(LSP) [RSB 811.01] n’ont pas besoin d’une autorisation d’exploiter en vertu de la présente loi.
-Art. 73
-Mesures de surveillance
-1. Révocation de l’autorisation
-Le service compétent de la Direction de la santé publique et de la prévoyance sociale révoque une
-autorisation d’exploiter s’il prend ultérieurement connaissance de faits sur la base desquels l’autorisation
-aurait dû être refusée.
-Art. 74
-2. Avertissement
-Le service compétent de la Direction de la santé publique et de la prévoyance sociale adresse un
-avertissement menaçant de retirer l’autorisation d’exploiter au prestataire qui viole ses devoirs
-professionnels, ne respecte pas des charges ou des conditions ou contrevient d’une autre manière aux
-dispositions de la présente loi ou de ses textes d’application.
-Art. 75
-3. Retrait de l’autorisation
-1 Le service compétent de la Direction de la santé publique et de la prévoyance sociale retire l’autorisation
-
-d’exploiter
-a
-
-lorsque plusieurs des conditions fixées pour l’octroi de l’autorisation ne sont plus remplies;
-
-b
-
-lorsque le titulaire viole de manière continue ou répétée en dépit d’un avertissement ou viole
-gravement ses devoirs professionnels;
-
-c
-
-lorsque le titulaire ne respecte pas de manière continue ou répétée en dépit d’un avertissement
-ou ne respecte manifestement pas des charges ou des conditions;
-
-d
-
-lorsque le titulaire viole de manière continue ou répétée en dépit d’un avertissement ou viole
-gravement les dispositions de la présente loi ou de ses textes d’application.
-
-2 L’autorisation peut être entièrement ou partiellement retirée pour une période déterminée ou
-
-indéterminée.
-Art. 76
-Communication de données
-1 Tous les prestataires de soins hospitaliers et préhospitaliers sont tenus de remettre dans les délais au
-
-canton toutes les données requises pour la surveillance et la planification.
-2 Les données et résultats principaux font l’objet d’une publication appropriée.
-
-Art. 77
-Autorité de surveillance pour la protection des données
-Le Conseil-exécutif peut prévoir par voie d’ordonnance que les prestataires de soins remplissant des
-tâches cantonales doivent désigner une autorité de surveillance pour la protection des données. En pareil
-
-cas, le Bureau de surveillance cantonal exerce la haute surveillance.
-6. Dispositions pénales
-Art. 78
-Indications fausses
-Celui ou celle qui aura délibérément fourni des indications fausses sur des faits essentiels ou caché de
-tels faits dans l’intention d’obtenir une autorisation au sens des articles 71 et 72, d’empêcher qu’il lui soit
-apporté une restriction ou d’éviter son retrait sera puni ou punie d’une amende de 100 000 francs au
-maximum.
-Art. 79
-Prestation de soins sans autorisation
-Celui ou celle qui agit en qualité de prestataire de soins au sens de l’article 1, alinéa 2 ou des articles
-53ss sans l’autorisation de l’autorité compétente, en se fondant sur une autorisation obtenue illicitement ou
-en outrepassant l’autorisation délivrée sera puni ou punie d’une amende de 100 000 francs au maximum.
-Art. 80
-Infraction dans la gestion
-1 Si l’infraction a été commise dans la gestion d’une personne morale, d’une société en nom collectif ou
-
-d’une société en commandite, celle ci est solidairement responsable de l’amende, des émoluments et des
-frais.
-2 Elle peut exercer les droits de partie dans la procédure pénale.
-
-7. Voies de droit
-Art. 81
-1 Les décisions rendues en vertu de la présente loi peuvent faire l’objet d’un recours conformément aux
-
-dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA) [RSB 155.21].
-2 Le Tribunal administratif connaît en instance unique des actions portant sur les contrats de droit public
-
-selon la présente loi.
-8. Dispositions transitoires
-8.1 Introduction des nouveaux instruments de pilotage
-Art. 82
-Nouveaux instruments de pilotage
-1 Le Conseil-exécutif approuve la première planification des soins dans les deux ans suivant l’entrée en
-
-vigueur de la présente loi.
-2 La planification des soins sert de fondement à la conclusion des premiers contrats-cadres selon la
-
-présente loi.
-3 Avant l’adoption de la planification des soins, les prestataires sont désignés par le Conseil-exécutif dans
-
-les deux moins suivant l’entrée en vigueur de la présente loi.
-4 Sous réserve de l’article 83, la Direction de la santé publique et de la prévoyance sociale conclut des
-
-contrats de prestations annuels au sens de la présente loi avec les prestataires désignés selon l’alinéa 3
-avant la conclusion des contrats-cadres.
-Art. 83
-Validité de l’ancien droit
-Les déterminations de tâches, les contrats de délégation de tâches et le financement des hôpitaux
-continuent d’être régis par la loi du 2 décembre 1973 sur les hôpitaux et les écoles préparant aux
-professions hospitalières (loi sur les hôpitaux, LH) [Abrogée par L du 5. 6. 2005 sur les soins hospitaliers
-(LSH); RSB 812.11 et ROB 05–141] pendant la première année suivant l’entrée en vigueur de la présente loi.
-8.2 Transfert des hôpitaux de district et des hôpitaux régionaux aux nouveaux organismes
-responsables
-
-Art. 84
-Maintien provisoire des organismes responsables
-Les organismes responsables des hôpitaux selon les articles 29 et 30a LH continuent de gérer leurs
-exploitations pendant une année après l’entrée en vigueur de la présente loi.
-Art. 85
-Désignation des CHR
-Le Conseil-exécutif désigne les CHR selon l’article 10 dans les deux mois suivant l’entrée en vigueur de la
-présente loi.
-Art. 86
-Reprise de l’infrastructure
-1 Sont transférés au canton, sous réserve de l’article 87 et de l’article 91, alinéas 3 et 4, un an après
-
-l’entrée en vigueur de la présente loi, la propriété et les droits réels limités concernant
-a
-
-les terrains et les constructions, installations et équipements situés ou non sur ces terrains, qui
-appartiennent à cette date aux organismes responsables selon l’article 29 LH [Abrogée par L du
-5. 6. 2005 sur les soins hospitaliers (LSH); RSB 812.11 et ROB 05–141];
-
-b
-
-les terrains et les constructions, installations et équipements situés ou non sur ces terrains, qui
-appartiennent à une commune et qui sont utilisés par un hôpital de district ou un hôpital régional
-pour fournir des soins hospitaliers.
-
-2 Il n’est pas perçu d’impôts ni d’émoluments pour l’inscription au registre foncier du transfert de propriété
-
-des immeubles repris selon l’alinéa 1.
-Art. 87
-Droit de superficie
-1 Les organismes responsables des hôpitaux selon les articles 29 et 30a LH peuvent déclarer vouloir
-
-conserver la propriété des terrains.
-2 Cette déclaration est soumises au délai selon l’article 93, alinéa 3.
-3 En pareil cas, un droit de superficie selon les articles 779ss CCS [RS 210] est établi en faveur du canton
-
-au moment du transfert des autres droits selon l’article 86.
-4 Le droit de superficie est établi à titre gracieux, pour 100 ans.
-5 Les constructions font retour au propriétaire avant l’expiration du droit de superficie si les terrains ne
-
-sont plus affectés aux soins hospitaliers.
-6 En cas de retour anticipé des constructions, le montant de l’indemnité pour les constructions,
-
-installations et équipements est fixé selon l’article 102, alinéa 3.
-Art. 88
-Reprise des exploitations
-1 Sont transférés au canton, sous réserve des articles 90 et 91, alinéa 3, un an après l’entrée en vigueur
-
-de la présente loi
-a
-
-les participations des organismes responsables selon l’article 29 LH [Abrogée par L du 5. 6. 2005
-sur les soins hospitaliers (LSH); RSB 812.11 et ROB 05–141] aux sociétés d’exploitation des hôpitaux
-de district et des hôpitaux régionaux,
-
-b
-
-les participations des communes aux organismes responsables selon l’article 30a LH,
-
-c
-
-tous les autres actifs et passifs d’exploitation des organismes responsables selon l’article 29 LH
-ainsi que l’ensemble des droits et des obligations liés à l’exploitation, sous réserve de l’article
-105.
-
-2 Les reprises selon l’alinéa 1 sont exonérées de tout impôt et émolument cantonaux.
-3 Les fondations non autonomes (fonds) servant aux soins hospitaliers doivent impérativement être
-
-transférées au canton, qui est tenu de veiller à ce que les ressources de ces fonds continuent d’être
-affectées aux même buts.
-
-Art. 89
-Obligation d’informer
-Les organismes responsables selon les articles 29 et 30a LH ainsi que les communes qui cèdent des
-objets sont tenus de communiquer au canton toutes les informations importantes dans le cadre de la
-reprise selon les articles 86 et 88.
-Art. 90
-Exceptions
-1 Les syndicats hospitaliers de Fraubrunnen, Grosshöchstetten, Sumiswald, Schwarzenburg et Wattenwil
-
-ne participent pas à la reprise selon les articles 86 et 88, ni à l’indemnisation forfaitaire selon l’article 94.
-2 Sont exclues les participations des syndicats hospitaliers cités à l’alinéa 1 aux organismes responsables
-
-selon l’article 30a LH et aux sociétés d’exploitation hospitalière.
-Art. 91
-Désignation des objets
-1 Le Conseil-exécutif désigne définitivement dans les deux mois suivant l’entrée en vigueur de la présente
-
-loi les objets qui doivent impérativement être cédés au canton.
-2 Sont considérés comme objets, sous réserve de l’article 87, les terrains, constructions, installations,
-
-équipements et exploitations nécessaires pour assurer le maintien des hôpitaux existants à cette date ainsi
-que le développement de l’infrastructure hospitalière.
-3 Les organismes responsables selon l’article 29 LH désignent, dans un délai d’un an à compter de
-
-l’entrée en vigueur de la présente loi, quels sont les objets exclus de la reprise par le canton parmi ceux
-que le Conseil-exécutif n’a pas désignés selon l’alinéa 1.
-4 Les organismes responsables selon l’article 30a LH ou les sociétés d’exploitation hospitalière sont
-
-autorisés à vendre, dans un délai d’un an à compter de l’entrée en vigueur de la présente loi, les objets
-que le Conseil-exécutif n’a pas désignés selon l’alinéa 1.
-5 Sous réserve de l’article 87, les terrains, constructions, installations et équipements constituant une
-
-seule entité ne peuvent être exclus de la reprise ou vendus au sens des alinéas 3 et 4 que globalement.
-Art. 92
-Transfert des objets aux CHR ou à d’autres institutions
-1 Le Conseil-exécutif peut décider que les objets ainsi que les droits et obligations cités aux articles 86 et
-
-88 soient transférés directement à un CHR ou à une autre institution.
-2 En pareil cas, les prescriptions régissant la reprise par le canton sont applicables par analogie.
-
-Art. 93
-Options des organismes responsables
-1 Celui ou celle qui cède des objets au canton selon les articles 86 et 88 peut choisir entre une indemnité
-
-forfaitaire conformément aux articles 94 à 101 et un droit au rachat de la propriété conformément aux
-articles 102 à 104.
-2 Celui ou celle qui opte pour le droit au rachat de la propriété reçoit une indemnité selon l’article 96 lors
-
-de la reprise des objets par le canton. Il ou elle ne peut prétendre à aucune autre indemnisation.
-3 L’option choisie doit être communiquée à la Direction de la santé publique et de la prévoyance sociale
-
-dans les six mois suivant l’entrée en vigueur de la présente loi. Si aucune réponse ne lui parvient dans ce
-délai, le modèle de l’indemnité forfaitaire est appliqué.
-Art. 94
-Indemnité forfaitaire
-1 Le canton verse aux organismes responsables selon l’article 29 LH et aux communes qui cèdent des
-
-objets une indemnité forfaitaire globale pour la reprise de tous les objets selon les articles 86 et 88.
-2 Le Conseil-exécutif fixe lemontant de l’indemnité forfaitaire conformément aux articles 95 et 96 dans les
-
-deux mois suivant l’entrée en vigueur de la présente loi.
-Art. 95
-
-Calcul de l’indemnité forfaitaire
-1. Terrains
-Les terrains désignés selon l’article 91, alinéa 1 sont pris en compte dans le calcul de l’indemnité
-forfaitaire en appliquant les taux suivants (montant par m2 selon l’attestation du registre foncier à la date
-de la reprise):
-Lieu
-
-Classe de situation
-
-CHF par m2
-
-Berne, Bienne, Thoune
+1
+Les soins hospitaliers et le sauvetage sont accessibles à tous, conformes aux
+besoins, de bonne qualité et économiques.
+2
+
+Le canton et les fournisseurs de prestations assurent la gestion intégrée des
+soins et s’emploient conjointement à promouvoir les soins palliatifs.
+1)
+
+RSB 101.1
+RS 832.10
+* Tableaux des modifications à la fin du document
+13-89
+2)
+
+812.11
+
+2
 
 3
 
-150.–
+Par un pilotage adéquat, le canton s’assure que les fonds publics engagés
+produisent des effets optimaux selon les principes énoncés aux alinéas 1 et 2.
+4
 
-Berthoud, Interlaken, Langenthal 2
+Il vérifie la qualité des soins et des prestations de sauvetage.
 
-75.–
+5
 
-Autres
-
-50.–
-
+Les hôpitaux et les maisons de naissance répertoriés utilisent la langue
+officielle de l’arrondissement administratif où ils sont situés, les services de
+sauvetage celle de l’arrondissement administratif où l’intervention a lieu, les
+hôpitaux universitaires les deux langues officielles du canton.
+Art. 4
+Commissions
 1
+Le Conseil-exécutif peut, par voie d’ordonnance, instituer des commissions
+chargées de le conseiller dans les questions techniques.
+2
 
-Art. 96
-2. Constructions, installations et équipements
-1 Les objets désignés selon l’article 91, alinéa 1 sont indemnisés sur la base des contributions aux
+Il fixe leur composition, définit leurs tâches et nomme leurs membres.
 
-investissements versées par les communes entre 1987 et 2001, pour autant que les objets ainsi financés
-aient été approuvés par le canton.
-2 Les contributions aux investissements prises en compte sont soumises à un amortissement annuel
+3
 
-dégressif de dix pour cent. Elles sont calculées le dernier jour de l’année d’entrée en vigueur de la
-présente loi.
-3 L’amortissement est calculé à partir du début de l’année correspondant à la moyenne entre l’année
+Il peut, par voie d’ordonnance, déléguer la compétence de nommer les
+membres des commissions à la Direction de la santé publique et de la
+prévoyance sociale.
+Art. 5
+Organe de médiation
+1
+Le Conseil-exécutif peut conclure avec une personne ou une institution
+appropriée un contrat de prestations concernant la gestion d’un organe de
+médiation pour les patients et les patientes des hôpitaux et des maisons de
+naissance répertoriés situés dans le canton de Berne et pour les patients et les
+patientes du secteur du sauvetage.
+Art. 6
 
-d’approbation et l’année du décompte final de l’investissement.
-Art. 97
-Dettes d’investissement et droits de gage
-1 Le canton ne reprend pas les dettes des syndicats hospitaliers ou des communes participant à un
+Planification des soins
+1. Contenu
+1
+La Direction de la santé publique et de la prévoyance sociale planifie les
+prestations à la population définies à l’article 2.
+2
 
-organisme responsable selon les articles 29 et 30a LH dans la mesure où elles ont servi à couvrir les
-coûts de construction et d’installation des hôpitaux de district et des hôpitaux régionaux non pris en charge
-par le canton.
-2 Les sociétés d’exploitation selon l’article 88, alinéa 1, lettre a ou les organismes responsables selon
+La planification des soins fixe les objectifs à atteindre, détermine les besoins
+à couvrir, estime les conséquences financières des prestations à fournir et
+concrétise les structures de soins devant assurer ces prestations.
+3
 
-l’article 30a LH repris par le canton doivent être libérés de toute dette selon l’alinéa 1 par les communes
-ou les syndicats concernés dans un délai d’un an à compter de l’entrée en vigueur de la présente loi.
-3 Les organismes responsables ou les communes veillent à ce que les droits de gage grevant des objets
+Elle se fonde en particulier sur les données relatives aux prestations, les
+comparaisons entre cantons et les résultats de la recherche en soins
+hospitaliers, en tenant compte de l’évolution démographique, des progrès de la
+médecine et du plan directeur cantonal.
+4
 
-dont ils sont propriétaires et qui doivent être cédés au canton soient rachetés dans un délai d’un an à
-compter de l’entrée en vigueur de la présente loi.
-Art. 98
-Répartition de l’indemnité forfaitaire
-1. entre les organismes responsables
-L’indemnité forfaitaire est répartie entre les organismes responsables selon l’article 29 LH et les
-communes qui ont cédé des objets au canton selon les articles 86 et 88 en appliquant si cela se justifie les
-critères fixés pour le calcul de l’indemnité.
-Art. 99
-2. entre les communes
-1 L’indemnité forfaitaire versée à l’organisme responsable est répartie entre les communes concernées en
+Elle prend en considération les secteurs de la chaîne des soins situés en
+amont et en aval dans la réalisation des tâches définies à l’alinéa 2.
 
-fonction des règles convenues pour le versement des contributions communales.
-2 Les réglementations spéciales des organismes responsables sont réservées.
+3
 
-Art. 100
-Commission arbitrale
-1 Une commission arbitrale de cinq membres est instituée pour régler la reprise des hôpitaux de district et
+812.11
 
-des hôpitaux régionaux.
-2 La commission arbitrale
+5
+
+Elle coordonne le type et le volume des prestations assurées par les
+fournisseurs dans le canton et, si cela est adéquat ou que la législation
+fédérale l’exige, par des fournisseurs hors canton.
+Art. 7
+2. Approbation et révision
+1
+Le Conseil-exécutif approuve la planification des soins et en donne
+connaissance au Grand Conseil.
+2
+
+La planification des soins est en principe révisée tous les quatre ans.
+
+Art. 8
+
+Contrats de prestations
+1. But
+1
+Le canton peut conclure des contrats de prestations avec des fournisseurs
+pour assurer la couverture en soins de santé. Dans le domaine des soins
+hospitaliers, ces prestations sont fournies en plus des mandats inscrits dans la
+liste des hôpitaux selon l’article 39 LAMal.
+Art. 9
+2. Contenu
+1
+Les contrats de prestations au sens de la présente loi règlent en particulier
+a
+b
+c
+d
+e
+
+les prestations à fournir,
+l’indemnisation,
+les objectifs et la vérification de leur réalisation,
+l’éventuelle obligation de collaborer,
+la remise des données et des informations requises.
+2
+Lorsque des contrats de prestations sont conclus avec des fournisseurs non
+soumis aux obligations de la présente loi, ces derniers peuvent être contraints
+par contrat à s’y conformer.
+Art. 10
+3. Violation du contrat
+1
+En cas de violation des obligations convenues dans un contrat de prestations,
+le service compétent de la Direction de la santé publique et de la prévoyance
+sociale peut, après une sommation infructueuse, réduire l’indemnisation,
+cesser son versement ou, si elle a déjà été versée, exiger son remboursement
+assorti d’intérêts.
+2
+
+En cas de violation grave, le contrat de prestations peut être résilié avec effet
+immédiat.
+
+812.11
+
+4
+
+Art. 11
+4. Aliénation de l’exploitation
+1
+En cas d’aliénation de l’exploitation pendant la durée de validité d’un contrat
+de prestations, le service compétent de la Direction de la santé publique et de
+la prévoyance sociale peut le résilier avec effet immédiat.
+Art. 12
+Couverture des besoins
+1
+Le Conseil-exécutif peut obliger par voie de décision un fournisseur à assurer
+des prestations si la couverture en soins n’est plus garantie. Dans le secteur du
+sauvetage, il peut y obliger un centre hospitalier régional (CHR).
+2
+
+Il fixe le type, le volume et les modalités des prestations.
+
+3
+
+La rémunération des prestations se fait conformément à l’article 49 LAMal.
+Les prestations qui ne sont pas rémunérées selon l’article 49 LAMal le sont
+selon les dispositions relatives aux autres contributions. Dans le secteur du
+sauvetage, l’indemnisation est régie par l’article 100.
+4
+
+Le Conseil-exécutif peut imposer d’autres charges ou conditions si la
+couverture des besoins l’exige.
+Art. 13
+Contributions à des organisations
+1
+Le service compétent de la Direction de la santé publique et de la prévoyance
+sociale peut, dans le cadre des dépenses autorisées, accorder des
+contributions à des organisations du secteur hospitalier et du sauvetage. De
+telles contributions sont en particulier octroyées à des organisations qui
+assument un travail de fond ou des tâches de coordination.
+
+2 Soins hospitaliers
+2.1 Généralités
+Art. 14
+Fournisseurs de prestations
+1
+Sont réputées fournisseurs de prestations les institutions de soins hospitaliers
+selon l’article 2, lettre a.
+2
+
+Les organismes responsables des fournisseurs de prestations peuvent être
+publics ou privés.
+Art. 15
+Domaines de soins
+1
+Les CHR ainsi que d’autres fournisseurs de prestations sont chargés
+d’assurer la couverture des besoins de la région en soins hospitaliers de base.
+
+5
+
+812.11
+
+2
+
+Les services psychiatriques régionaux (SPR), les CHR et d’autres
+fournisseurs de prestations sont chargés d’assurer la couverture des besoins
+de la région en soins psychiatriques de base.
+3
+
+En règle générale, les hôpitaux universitaires sont chargés d’assurer la
+couverture des besoins du canton en prestations de la médecine de pointe.
+Art. 16
+Désignation des CHR et des SPR
+1
+Le Conseil-exécutif désigne en qualité de dernière instance cantonale les
+CHR et les SPR.
+2
+
+Une entité juridique peut être désignée à la fois CHR et SPR. Les entités
+juridiques des hôpitaux universitaires peuvent également être désignées CHR
+et SPR.
+3
+
+Si la Fondation de l’Hôpital de l’Ile est désignée CHR ou SPR, le contrat avec
+l’Hôpital de l’Ile selon l’article 36 doit contenir les règles nécessaires. Les
+dispositions relatives à la forme juridique, à l’organisation et à la participation
+ne sont pas applicables.
+Art. 17
+
+Liste des hôpitaux et des maisons de naissance
+1. Mandats de prestations
+1
+Le canton garantit la couverture des soins en attribuant aux fournisseurs de
+prestations, sur la base de la planification des soins, des mandats de
+prestations selon la liste des hôpitaux conformément à l’article 39 LAMal.
+2
+
+Le Conseil-exécutif arrête la liste des hôpitaux et des maisons de naissance
+par voie de décision conformément à l’article 8 de la loi du 6 juin 2000 portant
+introduction des lois fédérales sur l’assurance-maladie, sur l’assuranceaccidents et sur l’assurance militaire (LiLAMAM)1).
+Art. 18
+2. Critères
+1
+Le Conseil-exécutif tient compte des critères de la législation sur l’assurancemaladie pour évaluer et choisir les hôpitaux et les maisons de naissance à
+répertorier.
+2
+
+Il peut préciser les critères au sens de l’alinéa 1 par voie d’ordonnance.
+
+3
+
+Il considère également en particulier
 
 a
 
-vérifie, à la demande d’un organisme responsable selon l’article 29 ou 30a LH ou d’une
-commune, le montant de l’indemnité forfaitaire calculé par le Conseil-exécutif selon les articles 95
-et 96;
+1)
+
+l’offre de consultation sociale et la gestion administrative des patients
+selon l’article 52,
+RSB 842.11
+
+812.11
+b
+
+6
+
+la mise à disposition d’une aumônerie hospitalière selon l’article 53.
+
+2.2 Fournisseurs de prestations cantonaux
+2.2.1 Centres hospitaliers régionaux
+Art. 19
+Forme juridique
+1
+Les CHR sont gérés sous forme de sociétés anonymes selon les articles 620
+ss du Code des obligations (CO) 2). Ils poursuivent un but de service public au
+sens de la législation sur les impôts.
+2
+
+Le Conseil-exécutif prend, au nom du canton, les mesures nécessaires à
+l’aménagement des CHR en sociétés anonymes et à la participation du canton
+à ces dernières. Pour ce faire, il est autorisé en particulier à fonder, à
+dissoudre, à diviser ou à fusionner des sociétés anonymes ou à y prendre des
+participations ou à les vendre.
+Art. 20
+Organisation
+1
+L’organisation des CHR est régie par le CO et les statuts.
+Art. 21
+Participation
+1
+Le canton participe aux CHR.
+2
+
+Il détient la majorité du capital et des voix dans ces institutions.
+
+3
+
+Le Conseil-exécutif peut exceptionnellement arrêter des modalités de
+participation dérogeant à celles spécifiées à l’alinéa 2 lorsqu’il forme avec
+d’autres collectivités publiques ou des institutions aux mains des pouvoirs
+publics un groupe détenant la majorité du capital et des voix du CHR concerné
+ou pour garantir une couverture en soins appropriée.
+Art. 22
+
+Exercice des droits de participation
+1. Généralités
+1
+Le Conseil-exécutif exerce les droits et assume les obligations lui incombant
+en sa qualité d’actionnaire des CHR.
+2
+
+Il peut déléguer l’exercice des droits de participation à une ou plusieurs
+Directions.
+
+2)
+
+RS 220
+
+7
+
+812.11
+
+3
+
+Lors de la désignation du conseil d’administration d’un CHR, il tient compte
+de manière appropriée des intérêts régionaux en exerçant ses droits
+d’actionnaire. Les membres du conseil d’administration ne peuvent pas faire
+partie de l’administration cantonale.
+4
+
+La surveillance par le Contrôle des finances est régie par la loi cantonale du
+1er décembre 1999 sur le Contrôle des finances (LCCF) 1).
+Art. 23
+2. Stratégie de propriétaire
+1
+Le Conseil-exécutif arrête des consignes sur l’exercice des droits de
+participation.
+Art. 24
+Regroupement
+1
+Le regroupement d’un CHR avec un ou plusieurs CHR ou avec un ou
+plusieurs autres fournisseurs de prestations est soumis à l’approbation du
+Conseil-exécutif.
+Art. 25
+Indépendance dans la gestion
+1
+Les CHR sont responsables de leur gestion.
+2
+
+Le canton s’efforce d’accorder aux CHR la marge de manoeuvre adéquate
+dans les limites fixées par le droit.
+3
+
+Les CHR mettent à profit leur marge de manœuvre.
+
+Art. 26
+Autres tâches et activités
+1
+Les CHR peuvent se voir attribuer, en plus des mandats de prestations,
+d’autres tâches par la Direction de la santé publique et de la prévoyance
+sociale par voie de contrat de prestations.
+2
+
+Les CHR peuvent exercer d’autres activités lorsque celles-ci sont
+matériellement proches de leurs mandats de prestations ou de leurs tâches. Ils
+peuvent accomplir en particulier des tâches relevant de l’enseignement et de la
+recherche en complément de l’offre des hôpitaux universitaires.
+Art. 27
+
+Holding suprarégionale
+1. Forme juridique et dispositions applicables
+1
+Le Conseil-exécutif peut, au nom du canton, regrouper deux ou plusieurs
+CHR en une holding hospitalière suprarégionale lorsque ceux-ci en font
+conjointement la demande.
+1)
+
+RSB 622.1
+
+812.11
+
+8
+
+2
+
+La holding hospitalière est gérée sous forme de société anonyme selon les
+articles 620 ss CO et poursuit un but de service public au sens de la législation
+sur les impôts.
+3
+
+Les articles 19, alinéa 2 à 25 sont applicables à la holding hospitalière par
+analogie.
+4
+
+L’article 19, alinéa 1 et les articles 20, 24 et 26 sont applicables aux CHR
+regroupés en holding.
+Art. 28
+2. Participation de la holding hospitalière aux CHR
+1
+La holding hospitalière participe aux CHR désignés par le Conseil-exécutif.
+2
+
+Elle détient la majorité du capital et des voix.
+
+3
+
+Elle peut exceptionnellement, avec l’accord du Conseil-exécutif, arrêter des
+modalités de participation dérogeant à celles spécifiées à l’alinéa 2 lorsqu’elle
+forme avec d’autres collectivités publiques ou des institutions aux mains des
+pouvoirs publics un groupe détenant la majorité du capital et des voix du CHR
+concerné ou pour garantir une couverture en soins appropriée.
+Art. 29
+
+3. Participation de la holding hospitalière à d’autres fournisseurs
+de prestations
+1
+La holding hospitalière peut participer à d’autres fournisseurs de prestations
+si cela est nécessaire pour assurer une couverture en soins appropriée.
+Art. 30
+4. Exercice des droits de participation
+1
+Lors de la désignation des membres des conseils d’administration des CHR,
+la holding hospitalière tient compte de manière appropriée des intérêts
+régionaux en exerçant ses droits d’actionnaire.
+2
+
+Les membres des conseils d’administration ne peuvent pas faire partie de
+l’administration cantonale.
+Art. 31
+5. Indépendance dans la gestion
+1
+Les CHR sont responsables de leur gestion au sein de la holding.
+2
+
+La holding hospitalière s’efforce de leur accorder la marge de manœuvre
+adéquate dans les limites fixées par le droit.
+3
+
+Les CHR mettent à profit leur marge de manœuvre.
+
+9
+
+812.11
+
+2.2.2 Services psychiatriques régionaux
+Art. 32
+Forme juridique
+1
+Les SPR sont gérés sous forme de sociétés anonymes selon les articles 620
+ss CO. Ils poursuivent un but de service public au sens de la législation sur les
+impôts.
+2
+
+Le Conseil-exécutif prend, au nom du canton, les mesures nécessaires à
+l’aménagement des SPR en sociétés anonymes et à la participation du canton
+à ces dernières. Pour ce faire, il est en particulier autorisé à fonder, à
+dissoudre, à diviser ou à fusionner des sociétés anonymes ou à y prendre des
+participations ou à les vendre.
+Art. 33
+Dispositions applicables
+1
+Les articles 20 à 26 sont applicables aux SPR par analogie.
+
+2.2.3 Hôpitaux universitaires
+Art. 34
+Tâches
+1
+Les hôpitaux universitaires sont chargés d’assurer la couverture des besoins
+du canton en prestations de la médecine de pointe.
+2
+
+Ils fournissent des prestations relevant de l’enseignement et de la recherche
+en faveur de l’Université de Berne.
+3
+
+Ils fournissent des prestations relevant des soins de base en plus de celles de
+la médecine de pointe, pour autant qu’elles soient économiques et nécessaires
+du point de vue de la formation, de l’enseignement et de la recherche ou de la
+couverture en soins.
+4
+
+En plus des mandats de prestations, ils peuvent se voir attribuer d’autres
+tâches par la Direction de la santé publique et de la prévoyance sociale par
+voie de contrat de prestations.
+5
+
+Ils peuvent fournir des prestations relevant de l’enseignement et de la
+recherche en faveur de tiers, à condition que leurs coûts soient couverts et que
+cette activité ne les empêche pas de remplir leurs engagements conformément
+aux alinéas 1 à 4.
+Art. 35
+Hôpitaux universitaires
+1
+Sont réputés hôpitaux universitaires l’Hôpital de l’Ile de Berne et les Services
+psychiatriques universitaires (SPU).
+
+812.11
+
+10
+
+Art. 36
+Contrat avec l’Hôpital de l’Ile
+1
+Le Conseil-exécutif et l’organe compétent de la Fondation de l’Hôpital de l’Ile
+règlent par contrat, en particulier, la gestion, l’organisation et les rapports de
+propriété de l’Hôpital de l’Ile.
+2
+
+Le Conseil-exécutif soumet les principes du contrat au Grand Conseil pour
+approbation.
+Art. 37
+Forme juridique des SPU
+1
+Les SPU sont gérés sous forme de sociétés anonymes selon les articles 620
+ss CO. Ils poursuivent un but de service public au sens de la législation sur les
+impôts.
+2
+
+Le Conseil-exécutif prend, au nom du canton, les mesures nécessaires à
+l’aménagement des SPU en sociétés anonymes et à la participation du canton
+à ces dernières. Pour ce faire, il est en particulier autorisé à fonder, à
+dissoudre, à diviser ou à fusionner des sociétés anonymes ou à y prendre des
+participations ou à les vendre.
+Art. 38
+Dispositions applicables
+1
+Les articles 20 à 26 sont applicables aux SPU par analogie.
+Art. 39
+Enseignement et recherche
+1
+La fourniture des prestations dans le domaine de l’enseignement et de la
+recherche est réglée sur la base de la législation sur l’Université.
+2
+
+Les hôpitaux universitaires et l’Université de Berne s’accordent des droits de
+représentation appropriés au sein de leurs organes de direction. Le Conseilexécutif règle les modalités de détail par voie d’ordonnance.
+3
+
+L’Université de Berne peut commander des prestations relevant de
+l’enseignement et de la recherche à d’autres fournisseurs de prestations si
+celles-ci sont plus avantageuses du point de vue des coûts ou nécessaires
+pour assurer la qualité de l’enseignement et de la recherche.
+
+2.3 Autres organisations
+Art. 40
+1
+Le Conseil-exécutif peut fonder d’autres organisations indépendantes ou y
+faire prendre au canton des participations si cela est nécessaire pour assurer
+les soins hospitaliers, en particulier pour l’exploitation d’infrastructures ou la
+fourniture de prestations en commun.
+
+11
+
+812.11
+
+2
+
+Il peut être renoncé à l’affectation à un but de service public au sens de la
+législation sur les impôts.
+
+2.4 Pilotage du volume des prestations
+2.4.1 Pilotage par les partenaires tarifaires
+Art. 41
+1
+Les fournisseurs de prestations et les assureurs prennent des mesures
+propres à éviter une augmentation du volume des prestations non justifiée du
+point de vue médical.
+
+2.4.2 Pilotage subsidiaire par le canton
+Art. 42
+Arrêté du Grand Conseil
+1
+Si la Direction de la santé publique et de la prévoyance sociale constate une
+augmentation du volume des prestations non justifiée du point de vue médical
+dans un domaine de soins, le Grand Conseil peut, sur proposition du Conseilexécutif, charger la Direction de la santé publique et de la prévoyance sociale
+de prélever une taxe d’incitation.
+Art. 43
+
+Taxe d’incitation pour les soins aigus somatiques
+1. Conditions générales
+1
+Une taxe d’incitation est prélevée lorsque
+a
 
 b
 
-répartit l’indemnité forfaitaire entre les organismes responsables selon l’article 29 LH et les
-communes qui ont cédé des objets au canton selon les articles 86 et 88;
+le casemix global des patients et des patientes bernois en soins aigus
+somatiques de tous les hôpitaux répertoriés situés dans le canton de
+Berne a augmenté de plus de 6,1 pour cent par rapport à celui de l’année
+précédente pendant la première année suivant l’entrée en vigueur de la
+présente loi, et de plus de 2,5 pour cent pendant les années suivantes, et
+que
+l’augmentation en pour cent du casemix est supérieure à l’augmentation
+enregistrée en moyenne par l’ensemble des hôpitaux répertoriés de
+Suisse.
 
+Art. 44
+2. Somme globale
+1
+La somme des taxes d’incitation s’obtient en multipliant les facteurs suivants:
+a
+b
+
+20 pour cent de la part cantonale au prix de base de référence des
+hôpitaux non universitaires,
+le total des casemix dépassés.
+
+812.11
+
+12
+
+Art. 45
+3. Calcul individuel
+1
+La Direction de la santé publique et de la prévoyance sociale prélève une
+taxe d’incitation auprès de chaque hôpital répertorié situé dans le canton de
+Berne qui a dépassé son casemix individuel de l’année précédente de plus de
+6,1 pour cent pendant la première année suivant l’entrée en vigueur de la
+présente loi, et de plus de 2,5 pour cent pendant les années suivantes.
+2
+
+Le montant de la taxe d’incitation prélevée auprès d’un hôpital répertorié
+correspond proportionnellement à sa part des casemix individuels dépassés
+par rapport à la somme globale visée à l’article 44.
+Art. 46
+
+Taxe d’incitation pour la psychiatrie et la réadaptation
+1. Conditions générales
+1
+Une taxe d’incitation est prélevée lorsque
+a
+
+le volume global des prestations fournies aux patients et aux patientes
+bernois en psychiatrie et en réadaptation de tous les hôpitaux répertoriés
+situés dans le canton de Berne a augmenté de plus de 6,1 pour cent par
+rapport à celui de l’année précédente pendant la première année suivant
+l’entrée en vigueur de la présente loi, et de plus de 2,5 pour cent pendant
+les années suivantes, et que
+b
+l’augmentation en pour cent du volume des prestations est supérieure à
+l’augmentation enregistrée en moyenne par l’ensemble des hôpitaux
+répertoriés de Suisse.
+2
+Le volume des prestations est calculé en prenant comme référence les
+paramètres servant à fixer les forfaits visés à l’article 49, alinéa 1 LAMal.
+Art. 47
+2. Somme globale
+1
+La somme des taxes d’incitation s’obtient en multipliant les facteurs suivants:
+a
+b
+
+20 pour cent des forfaits visées à l’article 49, alinéa 1 LAMal,
+le total des volumes de prestations dépassés.
+
+Art. 48
+3. Calcul individuel
+1
+La Direction de la santé publique et de la prévoyance sociale prélève une
+taxe d’incitation auprès de chaque hôpital répertorié situé dans le canton de
+Berne qui a dépassé son volume de prestations de plus de 6,1 pour cent
+pendant la première année suivant l’entrée en vigueur de la présente loi, et de
+plus de 2,5 pour cent pendant les années suivantes.
+
+13
+
+812.11
+
+2
+
+Le montant de la taxe d’incitation prélevée auprès d’un hôpital répertorié
+correspond proportionnellement à sa part des volumes de prestations
+individuels dépassés par rapport à la somme globale visée à l’article 47.
+
+2.5 Obligations
+Art. 49
+Admission, soins et premiers secours
+1
+Dans les limites des mandats de prestations qui leur sont attribués selon
+l’article 39, alinéa 1, lettre e LAMal, les hôpitaux et les maisons de naissance
+répertoriés sont tenus de prendre en charge et de soigner les personnes
+domiciliées dans le canton de Berne.
+2
+
+Les hôpitaux et les maisons de naissance répertoriés situés dans le canton
+de Berne sont tenus de prodiguer les premiers secours.
+3
+
+Ces obligations doivent être remplies sans discrimination. Elles sont valables
+en particulier quels que soient l’âge, le sexe, l’origine ou la couverture
+d’assurance des patients et des patientes.
+Art. 50
+Convention collective de travail
+1
+Les hôpitaux et les maisons de naissance répertoriés situés dans le canton
+de Berne concluent une convention collective de travail de la branche ou
+offrent à leur personnel des conditions de travail conformes à ladite convention,
+en particulier en ce qui concerne le temps de travail, la rémunération et les
+prestations sociales.
+2
+
+En l’absence de convention collective de travail, le Conseil-exécutif fixe les
+exigences minimales à respecter en matière de conditions d’engagement et de
+travail, en particulier en ce qui concerne le temps de travail, la rémunération et
+les prestations sociales.
+Art. 51
+Rapport sur les indemnités
+1
+Les hôpitaux répertoriés situés dans le canton de Berne publient un rapport
+sur le total des indemnités qu’ils ont versées aux groupes de personnes
+suivants:
+a
+b
 c
 
-contrôle, à la demande d’une commune concernée, la répartition de l’indemnité reçue par un
-organisme responsable selon l’article 29 LH entre les communes affiliées; dans ce cas, il peut
-être fait appel à la commission arbitrale au plus tôt un an après la fixation de l’indemnité versée à
-l’organisme responsable.
+les membres de leur organe de gestion stratégique,
+les membres de leur direction,
+les cadres de leurs cliniques et des unités organisationnelles appartenant
+au même niveau hiérarchique.
 
-3 Les décisions de la commission arbitrale sont définitives.
-4 Le Tribunal administratif nomme dans les deux mois suivant l’entrée en vigueur de la présente loi le
+812.11
 
-président ou la présidente ainsi que deux membres de la commission arbitrale, les deux autres étant
-désignés respectivement par l’Association des communes bernoises et par le Conseil-exécutif.
+14
+
+2
+
+Les hôpitaux répertoriés de sociétés oeuvrant dans plusieurs cantons
+mentionnent dans leur rapport les indemnités versées aux personnes occupant
+des postes analogues à ceux visés à l’alinéa 1.
+3
+
+Sont réputées indemnités, par analogie, les indemnités figurant à l’article
+663bbis, alinéa 2 CO.
+4
+
+Les hôpitaux répertoriés publient en outre tous les prêts et crédits en cours
+consentis aux membres de leur organe de gestion stratégique et de leur
+direction.
+5
+
+Les indications sur les indemnités et les crédits sont analogues à celles
+prévues par l’article 663bbis, alinéa 4 CO.
+6
+
+Les hôpitaux répertoriés publient le rapport sur les indemnités en annexe à
+leur bilan et sur leur site internet.
+Art. 52
+Gestion administrative des patients et consultation sociale
+1
+Les hôpitaux répertoriés situés dans le canton de Berne exploitent chacun un
+service de gestion administrative des patients ainsi qu’un service de
+consultation sociale ouvert aux patients et aux patientes et à leurs proches.
+2
+
+Ces deux services assurent ensemble la coordination interne et externe à
+l’hôpital des prestations sociales, infirmières et médicales.
+Art. 53
+Aumônerie
+1
+Les hôpitaux répertoriés situés dans le canton de Berne disposent d’une
+aumônerie ouverte aux patients et aux patientes et à leurs proches.
+Art. 54
+Présentation des comptes
+1
+Les hôpitaux et les maisons de naissance répertoriés situés dans le canton
+de Berne établissent leurs comptes annuels sur la base d’un modèle de
+présentation des comptes reconnu à l’échelle nationale ou internationale.
+2
+
+S’ils font partie d’un groupe de sociétés et que les biens immobiliers
+indispensables à leur exploitation appartiennent à une autre société du groupe,
+celle-ci applique ce modèle aux immeubles que l’hôpital ou la maison de
+naissance utilise dans le canton de Berne.
+3
+
+Le Conseil-exécutif définit par voie d’ordonnance le modèle de présentation
+des comptes à appliquer.
+
+15
+
+812.11
+
+Art. 55
+Comptabilité analytique
+1
+Les hôpitaux répertoriés situés dans le canton de Berne tiennent une
+comptabilité analytique complète et certifiée.
+2
+
+Le Conseil-exécutif définit par voie d’ordonnance le modèle de comptabilité
+analytique à appliquer.
+Art. 56
+Gestion du cycle de vie
+1
+Les hôpitaux et les maisons de naissance répertoriés gèrent le cycle de vie
+de leur infrastructure.
+2
+
+Ils informent de cette gestion le service compétent de la Direction de la santé
+publique et de la prévoyance sociale et lui communiquent la part de la
+rémunération visée à l’article 49a LAMal imputée aux coûts d’investissement,
+déduction faite des coûts d’utilisation des immobilisations.
+3
+
+La Direction de la santé publique et de la prévoyance sociale définit,
+d’entente avec les hôpitaux et les maisons de naissance répertoriés, les
+indicateurs de la gestion du cycle de vie à lui présenter, à quelle fréquence et
+sous quelle forme.
+4
+
+Le Conseil-exécutif règle les détails par voie d’ordonnance.
+
+Art. 57
+Sanctions
+1
+En cas de violation partielle ou totale des obligations énoncées aux articles
+49 à 56, le service compétent de la Direction de la santé publique et de la
+prévoyance sociale prélève auprès du fournisseur de prestations pour l’année
+considérée un montant déterminé conformément aux alinéas 2 à 5.
+2
+
+En cas de violation de l’obligation énoncée à l’article 49, le montant prélevé
+pour l’année considérée correspond au maximum à 36 francs
+a
+
+par sortie hospitalière enregistrée dans le secteur des soins aigus
+somatiques,
+b
+par journée de soins fournie en mode hospitalier dans les secteurs de la
+réadaptation et de la psychiatrie.
+3
+En cas de violation de l’obligation énoncée à l’article 50, le montant prélevé
+correspond au maximum à 0,1 pour cent de la masse salariale de l’année
+considérée soumise à cotisation selon la loi fédérale du 20 décembre 1946 sur
+l’assurance-vieillesse et survivants (LAVS)1).
+
+1)
+
+RS 831.10
+
+812.11
+
+16
+
+4
+
+En cas de violation des obligations énoncées aux articles 52 à 56, le montant
+prélevé pour l’année considérée correspond au maximum à douze francs
+a
+
+par sortie hospitalière enregistrée dans le secteur des soins aigus
+somatiques,
+b
+par journée de soins fournie en mode hospitalier dans les secteurs de la
+réadaptation et de la psychiatrie.
+5
+Le service compétent de la Direction de la santé publique et de la prévoyance
+sociale adapte chaque année les montants maximaux prévus aux alinéas 2 et
+4 à l’indice suisse des prix à la consommation.
+
+2.6 Financement
+2.6.1 Rémunération forfaitaire
+Art. 58
+1
+La rémunération forfaitaire des traitements hospitaliers par le canton est régie
+par la législation fédérale sur l’assurance-maladie et par la LiLAMAM.
+
+2.6.2 Autres contributions
+Art. 59
+
+Indemnisation des prestations ambulatoires en milieu hospitalier
+1. But
+1
+Afin de promouvoir les traitements ambulatoires en milieu hospitalier, la
+Direction de la santé publique et de la prévoyance sociale peut, dans le cadre
+des dépenses autorisées, indemniser des prestations ambulatoires fournies
+par les hôpitaux et les maisons de naissance répertoriés situés dans le canton
+de Berne, sur la base de contrats de prestations.
+2
+
+L’indemnité octroyée par le canton s’ajoute à celle versée par les assureursmaladie.
+Art. 60
+2. Conditions
+1
+Les traitements ambulatoires en milieu hospitalier peuvent faire l’objet d’une
+indemnisation supplémentaire à condition qu’ils figurent sur la liste cantonale
+des prestations ambulatoires en milieu hospitalier selon l’article 62.
+Art. 61
+3. Forfaits
+1
+Les prestations ambulatoires en milieu hospitalier sont indemnisées sous
+forme de forfaits sur la base de valeurs normatives.
+
+17
+
+812.11
+
+Art. 62
+4. Dispositions d’exécution
+1
+La Direction de la santé publique et de la prévoyance sociale établit la liste
+des prestations ambulatoires en milieu hospitalier conjointement avec les
+hôpitaux et les maisons de naissance répertoriés. Le Conseil-exécutif édicte
+les règles de calcul des forfaits par voie d’ordonnance.
+Art. 63
+
+Indemnisation des prestations de gestion intégrée des soins
+1. But
+1
+Afin d’assurer des soins conformes aux besoins et économiques, la Direction
+de la santé publique et de la prévoyance sociale peut, dans le cadre des
+dépenses autorisées, indemniser des prestations de gestion intégrée des soins
+fournies par les hôpitaux et les maisons de naissance répertoriés situés dans
+le canton de Berne, sur la base de contrats de prestations.
+Art. 64
+2. Conditions
+1
+Les prestations de gestion intégrée des soins peuvent être indemnisées à
+condition qu’elles soient conformes à la planification des soins du canton et
+que le tarif selon la LAMal ne couvre pas les coûts.
+Art. 65
+3. Forfaits
+1
+Les prestations de gestion intégrée des soins sont indemnisées sous forme
+de forfaits sur la base de valeurs normatives.
+Art. 66
+Indemnisation de prestations supplémentaires
+1
+Afin de contribuer à optimiser les soins, la Direction de la santé publique et de
+la prévoyance sociale peut, dans le cadre des dépenses autorisées,
+indemniser des prestations fournies par les hôpitaux et les maisons de
+naissance répertoriés situés dans le canton de Berne sur la base de contrats
+de prestations, lorsque ces prestations ne sont pas financées en vertu de
+l’article 49 LAMal.
+2
+
+Elle peut indemniser en particulier les prestations fournies par les centres de
+consultation en matière de grossesse et les services d’information et de conseil
+en matière d’analyse prénatale.
+Art. 67
+
+Indemnisation des prestations de base fixes
+1. But
+1
+Dans le cadre des dépenses autorisées, la Direction de la santé publique et
+de la prévoyance sociale peut indemniser des prestations de base fixes
+fournies par les hôpitaux et les maisons de naissance répertoriés.
+
+812.11
+
+18
+
+Art. 68
+2. Conditions
+1
+Les prestations de base fixes peuvent être indemnisées
+a
+b
+
+si, malgré une exploitation efficace, elles ne peuvent être financées par
+les prestations d’assurances et celles des patients et patientes finançant
+personnellement leur séjour et
+si elles sont nécessaires pour assurer la couverture en soins selon la
+planification du canton ou qu’elles le soient devenues parce que la
+situation a changé considérablement depuis la dernière planification.
+
+Art. 69
+3. Forfaits
+1
+Les prestations de base fixes sont indemnisées sous forme de forfaits sur la
+base de valeurs normatives.
+Art. 70
+
+Contributions aux restructurations
+1. But
+1
+Afin de promouvoir les restructurations au sens de la planification des soins,
+la Direction de la santé publique et de la prévoyance sociale peut, dans le
+cadre des dépenses autorisées, accorder des contributions aux hôpitaux et aux
+maisons de naissance répertoriés situés dans le canton de Berne.
+2
+
+Ces contributions peuvent être octroyées à titre de participation à la
+reconversion de l’infrastructure, aux coûts de liquidation, aux plans sociaux,
+aux mesures d’accompagnement visant à fidéliser le personnel et à l’aide au
+démarrage de la partie restructurée de l’exploitation.
+Art. 71
+2. Conditions
+1
+Les contributions peuvent être octroyées à condition que la mesure de
+restructuration
+a
+b
+c
+d
+e
+
+soit conforme à la planification des soins du canton;
+s’accorde avec le plan d’affaires du fournisseur de prestations;
+fasse l’objet d’un projet détaillé;
+ne puisse être financée par la rémunération forfaitaire selon l’article 49a
+LAMal, par des prestations d’assurances, par des contributions privées ou
+par des fonds propres et
+paraisse viable à long terme avec un financement assuré sur six ans au
+moins.
+
+19
+
+812.11
+
+Art. 72
+3. Type de contributions
+1
+Les contributions peuvent être octroyées sous forme
+a
+b
+c
+
+de cautionnements conformément aux articles 492 à 512 CO,
+de prêts avec intérêts,
+d’indemnités.
+2
+Le Conseil-exécutif règle par voie d’ordonnance les intérêts perçus sur les
+prêts et les modalités de leur remboursement.
+Art. 73
+
+Cautionnements et prêts destinés à assurer les liquidités
+1. But
+1
+Afin d’assurer aux hôpitaux et aux maisons de naissance répertoriés des
+liquidités suffisantes en cas d’investissement, la Direction de la santé publique
+et de la prévoyance sociale peut, dans le cadre des dépenses autorisées, leur
+accorder des cautionnements conformément aux articles 492 à 512 CO et des
+prêts avec intérêts.
+Art. 74
+2. Conditions
+1
+Les cautionnements et les prêts peuvent être octroyés à condition
+a
+b
+c
+d
+
+que l’investissement soit conforme à la planification des soins du canton;
+qu’il s’accorde avec le plan d’affaires du fournisseur de prestations;
+qu’il fasse l’objet d’un projet détaillé et
+que le volume total des immobilisations puisse être entièrement financé
+par les recettes escomptées.
+
+Art. 75
+3.Dispositions complémentaires
+1
+Le Conseil-exécutif règle par voie d’ordonnance les intérêts perçus sur les
+prêts et les modalités de leur remboursement.
+Art. 76
+
+Subventions aux investissements
+1. But
+1
+La Direction de la santé publique et de la prévoyance sociale peut, dans le
+cadre des dépenses autorisées, octroyer aux hôpitaux et aux maisons de
+naissance répertoriés des subventions aux investissements nécessaires pour
+assurer la couverture en soins dont les coûts ne sont pas couverts par la
+rémunération forfaitaire selon l’article 49a LAMal.
+
+812.11
+
+20
+
+Art. 77
+2. Conditions
+1
+Les contributions peuvent être octroyées à condition que l’investissement
+a
+b
+c
+d
+e
+
+soit conforme à la planification des soins du canton;
+s’accorde avec le plan d’affaires du fournisseur de prestations;
+fasse l’objet d’un projet détaillé;
+ne puisse être financé par des prestations d’assurances, par des
+contributions privées ou par des fonds propres et
+ne puisse être réalisé au moyen d’un prêt ou d’un cautionnement selon
+l’article 73.
+
+Art. 78
+
+Obligation de rembourser
+1. Conditions
+1
+Le service compétent de la Direction de la santé publique et de la prévoyance
+sociale exige le remboursement de la contribution aux restructurations selon
+l’article 70 et de la subvention aux investissements selon l’article 76 lorsque le
+ou la bénéficiaire
+a
+b
+c
+d
+e
+f
+
+a obtenu la contribution sur la base de données fausses ou incomplètes;
+n’utilise pas la contribution aux fins convenues;
+enfreint des charges ou des conditions liées à l’octroi de la contribution;
+reçoit après coup des contributions aux investissements de tiers;
+modifie l’affectation de l’objet ou l’aliène;
+est rayé de la liste des hôpitaux ou des maisons de naissance.
+
+Art. 79
+2. Calcul
+1
+En cas de modification de l’affectation, d’aliénation ou de radiation de la liste
+des hôpitaux ou des maisons de naissance, le montant à rembourser est
+calculé en fonction du cycle de vie de l’infrastructure.
+Art. 80
+3. Cas de rigueur
+1
+Il peut être renoncé partiellement ou entièrement au remboursement dans les
+cas de rigueur.
+
+2.6.3 Droit de recours
+Art. 81
+1
+Le service compétent de la Direction de la santé publique et de la prévoyance
+sociale fait valoir les droits transférés au canton selon l’article 79a LAMal.
+
+21
+
+812.11
+
+2
+
+Il peut déléguer cette tâche à un tiers par contrat et décider que les
+fournisseurs de prestations de soins hospitaliers et de sauvetage transmettent
+directement à ce tiers les données qu’ils sont tenus de remettre selon l’article
+127, alinéa 1, lettre h.
+
+3 Sauvetage
+3.1 Fournisseurs de prestations
+3.1.1 Centrale d’appels sanitaires urgents
+Art. 82
+Tâches
+1
+La centrale d’appels sanitaires urgents conduit et coordonne les interventions
+de sauvetage dans l’ensemble du canton.
+2
+
+Elle donne l’ordre d’intervenir aux services de sauvetage appropriés, les plus
+proches géographiquement du lieu de l’intervention.
+3
+
+Elle est habilitée à imposer des directives à l’ensemble des fournisseurs de
+prestations de sauvetage dans le cadre de la planification et de la conduite des
+interventions.
+4
+
+Elle exploite un numéro d’appel d’urgence unique pour l’ensemble du canton.
+
+Art. 83
+Organisation
+1
+La centrale d’appels sanitaires urgents est exploitée par le canton.
+2
+
+Le service compétent de la Direction de la santé publique et de la prévoyance
+sociale peut confier l’exploitation de la centrale d’appels sanitaires urgents à un
+tiers par voie de contrat de prestations.
+3
+
+Si cela s’avère nécessaire pour améliorer la couverture du sauvetage, il peut
+confier l’exploitation de la centrale d’appels sanitaires urgents dans une ou
+plusieurs parties du territoire cantonal à un tiers par voie de contrat de
+prestations.
+
+3.1.2 Services de sauvetage régionaux
+Art. 84
+Tâches
+1
+Les services de sauvetage régionaux sont chargés de couvrir les besoins de
+la population en prestations de sauvetage.
+2
+
+Ils exploitent un centre d’intervention et les centres d’ambulances nécessaires
+dans la zone qui leur a été attribuée.
+
+812.11
+
+22
+
+Art. 85
+Organisation
+1
+Les prestations de sauvetage peuvent être fournies
+a
+b
+c
+
+par un service de sauvetage privé,
+par un CHR,
+par une autre collectivité publique.
+2
+Les services de sauvetage régionaux sont organisés sous forme de
+structures autonomes tenant leur propre comptabilité.
+Art. 86
+Participation du canton
+1
+L’organe cantonal compétent en matière d’autorisation de dépenses décide
+de la participation du canton aux services de sauvetage régionaux, si son
+engagement est nécessaire pour assurer des prestations de sauvetage
+suffisantes selon la planification des soins.
+2
+
+Lorsqu’il prend une participation, le canton détient la majorité du capital et des
+voix.
+3
+
+Les dispositions relatives à l’organisation et à la participation des CHR sont
+applicables par analogie.
+
+3.1.3 Autres fournisseurs de prestations
+Art. 87
+1
+Le service compétent de la Direction de la santé publique et de la prévoyance
+sociale peut déléguer par voie de contrat de prestations des tâches relevant du
+sauvetage à d’autres services de sauvetage cantonaux, hors canton ou
+intercantonaux, en particulier à des services spécialisés dans le sauvetage
+aquatique et aérien.
+
+3.1.4 Organisation cantonale de sauvetage
+Art. 88
+1
+Le Conseil-exécutif peut créer une organisation cantonale de sauvetage
+réunissant la centrale d’appels sanitaires urgents et les services de sauvetage
+régionaux.
+
+3.2 Gestion des ressources
+Art. 89
+1
+Le Conseil-exécutif peut régler par voie d’ordonnance l’acquisition et
+l’utilisation uniformes de l’infrastructure des fournisseurs de prestations.
+
+23
+
+812.11
+
+2
+
+Il peut déléguer cette compétence à la Direction de la santé publique et de la
+prévoyance sociale par voie d’ordonnance.
+
+3.3 Obligations
+Art. 90
+Intervention
+1
+Les fournisseurs de prestations s’engagent à intervenir dans la mesure des
+prestations convenues.
+Art. 91
+Normes techniques de la centrale d’appels sanitaires urgents
+1
+La centrale d’appels sanitaires urgents respecte les normes techniques
+d’exploitation fixées par la Police cantonale.
+Art. 92
+Obligation de sauver
+1
+Les services de sauvetage régionaux et les autres mandataires selon les
+articles 87 et 88 sont tenus de fournir les prestations de sauvetage sans
+discrimination, en particulier quels que soient l’âge, le sexe, l’origine ou la
+couverture d’assurance des personnes qui en bénéficient.
+Art. 93
+Directives de la centrale d’appels sanitaires urgents
+1
+Les services de sauvetage régionaux et les autres fournisseurs de prestations
+au sens de l’article 87 sont tenus de se conformer aux instructions de la
+centrale d’appels sanitaires urgents et de lui transmettre toutes les informations
+requises pour la planification et la conduite des interventions.
+Art. 94
+Coordination avec les hôpitaux
+1
+Les services de sauvetage régionaux et l’organisation cantonale de
+sauvetage coordonnent leur activité avec un ou plusieurs fournisseurs de soins
+aigus qui remplissent les conditions de prise en charge des urgences.
+Art. 95
+Autres obligations
+1
+L’article 50 pour l’ensemble des fournisseurs de prestations et l’article 56 pour
+ceux au sens des articles 84, 87 et 88 sont applicables par analogie.
+Art. 96
+Sanctions
+1
+En cas de violation partielle ou totale des obligations énoncées aux articles
+92, 50 ou 56, le service compétent de la Direction de la santé publique et de la
+prévoyance sociale prélève auprès du fournisseur de prestations concerné un
+montant déterminé conformément aux alinéas 2 à 5.
+
+812.11
+
+24
+
+2
+
+En cas de violation des obligations énoncées à l’article 92, le montant prélevé
+correspond au nombre de sauvetages enregistrés durant l’année considérée
+multiplié au maximum par 36 francs.
+3
+
+En cas de violation des obligations énoncées à l’article 50, le montant prélevé
+correspond au maximum à 0,1 pour cent de la masse salariale soumise à
+cotisation selon la LAVS1) durant l’année considérée.
+4
+
+En cas de violation des obligations énoncées à l’article 56, le montant prélevé
+correspond au nombre de sauvetages enregistrés durant l’année considérée
+multiplié au maximum par douze francs.
+5
+
+Le service compétent de la Direction de la santé publique et de la prévoyance
+sociale adapte les montants maximaux prévus aux alinéas 2 et 4 chaque
+année à l’indice suisse des prix à la consommation.
+
+3.4 Contrats de prestations
+Art. 97
+Conclusion
+1
+Le service compétent de la Direction de la santé publique et de la prévoyance
+sociale conclut les contrats de prestations avec les fournisseurs de prestations
+de sauvetage.
+Art. 98
+Contenu
+1
+Outre les éléments mentionnés à l’article 9, alinéa 1, le contrat de prestations
+précise les centres d’ambulances nécessaires que le fournisseur de
+prestations gère dans sa zone d’intervention.
+Art. 99
+Contrat avec un tiers
+1
+Pour fournir les prestations convenues, les services de sauvetage régionaux
+peuvent mandater
+a
+
+les services de sauvetage cantonaux ou hors canton titulaires d’une
+autorisation cantonale d’exploiter,
+b
+les médecins établis titulaires d’une autorisation du canton de Berne
+d’exercer la profession.
+2
+Le contrat est conclu par écrit et porté à la connaisance du service compétent
+de la Direction de la santé publique et de la prévoyance sociale.
+
+1)
+
+RS 831.10
+
+25
+
+812.11
+
+3.5 Financement
+Art. 100
+Subventionnement des prestations
+1
+Le canton subventionne la centrale d’appels sanitaires urgents et les services
+de sauvetage par contrat de prestations.
+2
+
+Les subventions correspondent à la différence entre les coûts normatifs du
+fournisseur de prestations et ses revenus.
+3
+
+Les coûts normatifs correspondent aux charges de fournisseurs de
+prestations comparables.
+4
+
+Le montant des coûts normatifs tient compte en particulier
+
+a
+b
+c
+
+des coûts d’exploitation et d’investissement,
+de la collaboration avec d’autres fournisseurs de prestations,
+de la nature des mandats attribués aux divers centres d’ambulances.
+5
+Figurent en particulier parmi les revenus
+a
+b
+c
+
+les contributions des assurances privées et des assurances sociales,
+les contributions des patients et des patientes,
+l’indemnisation des prestations fournies pour l’organisme responsable du
+fournisseur de prestations,
+d
+les prestations appréciables en argent de cet organisme.
+6
+Le Conseil-exécutif règle les détails du barème des coûts normatifs et du
+subventionnement des prestations par voie d’ordonnance.
 Art. 101
-Participation aux bénéfices
-En cas de vente dans les dix ans d’objets repris dans le cadre de l’article 86 par le canton ou par une
-institution selon l’article 92, les anciens propriétaires ou, à leur place, les communes qui participaient à
-l’organisme responsable reçoivent une part proportionnelle des éventuels bénéfices.
+Constructions et installations du canton
+1
+Le canton peut mettre les constructions et installations dont il est propriétaire
+à la disposition des fournisseurs de prestations si cela s’avère approprié
+économiquement.
 Art. 102
+Dispositions applicables
+1
+Les articles 70 à 72 ainsi que 76 à 80 sont applicables par analogie aux
+fournisseurs de prestations de sauvetage.
+
+812.11
+
+26
+
+4 Formation et perfectionnement
+4.1 Dispositions générales
+Art. 103
+1
+Le service compétent de la Direction de la santé publique et de la prévoyance
+sociale peut prendre des mesures touchant la formation postgrade en
+médecine et en pharmacie ainsi que la formation et le perfectionnement dans
+les professions de la santé non universitaires, quand la relève pour les soins
+hospitaliers et le sauvetage est menacée.
+2
+
+A cet effet, il peut conclure des contrats de prestations avec les fournisseurs
+de prestations ou avec d’autres organisations appropriées.
+3
+
+Le Conseil-exécutif désigne par voie d’ordonnance les professions de la
+santé non universitaires concernées.
+
+27
+
+812.11
+
+4.2 Formation postgrade en médecine et en pharmacie
+Art. 104
+Obligation
+1
+Les fournisseurs de prestations du secteur hospitalier participent à la
+formation postgrade en médecine et en pharmacie reconnue par la loi fédérale
+du 23 juin 2006 sur les professions médicales universitaires (loi sur les
+professions médicales, LPMéd)1) s’ils emploient du personnel médical et
+pharmaceutique et si l’organisation responsable en vertu de la LPMéd les a
+reconnus comme établissements de formation.
+Art. 105
+Indemnisation
+1
+Le service compétent de la Direction de la santé publique et de la prévoyance
+sociale peut conclure des contrats de prestations avec les fournisseurs qui
+dispensent des formations postgrades en médecine et en pharmacie
+reconnues par la LPMéd.
+2
+
+Le Conseil-exécutif règle les détails du montant de l’indemnité par voie
+d’ordonnance. Il fixe les forfaits et tient compte en particulier de la prestation de
+travail des personnes en formation.
+
+4.3 Formation et perfectionnement dans les professions de la santé non
+universitaires
+4.3.1 Formation et perfectionnement pratiques
+Art. 106
+Obligation
+1
+Les fournisseurs de prestations du secteur hospitalier et du secteur du
+sauvetage participent à la formation et au perfectionnement pratiques dans les
+professions de la santé non universitaires désignées par le Conseil-exécutif.
+Art. 107
+Stratégie de formation
+1
+Chaque fournisseur établit une stratégie de formation.
+2
+
+La stratégie de formation indique les conditions requises en exploitation et les
+objectifs ainsi que les thèmes de la formation et du perfectionnement pratiques
+dans les professions de la santé non universitaires désignées par le Conseilexécutif.
+
+1)
+
+RS 811.11
+
+812.11
+
+28
+
+Art. 108
+Prestation de formation et de perfectionnement
+1
+Le service compétent de la Direction de la santé publique et de la prévoyance
+sociale fixe la prestation de formation et de perfectionnement à réaliser par
+chaque fournisseur de prestations durant l’exercice annuel. Pour ce faire, il se
+fonde sur la planification cantonale des soins et sur les consignes cantonales
+relatives au calcul du potentiel de formation.
+2
+
+Les consignes cantonales relatives au calcul du potentiel de formation
+prennent notamment en compte
+a
+
+l’effectif du personnel du fournisseur de prestations exerçant une
+profession de la santé non universitaire;
+b
+la structure de l’entreprise du fournisseur de prestations;
+c
+les prestations diagnostiques, thérapeutiques, infirmières et obstétriques
+du fournisseur de prestations dans les secteurs hospitalier et ambulatoire.
+3
+Le fournisseur de prestations peut organiser la formation et le
+perfectionnement lui-même ou en charger un autre fournisseur de prestations
+établi dans le canton de Berne.
+4
+
+Le Conseil-exécutif fixe la pondération applicable à chaque place de
+formation et de perfectionnement par voie d’ordonnance et édicte les
+consignes relatives au calcul du potentiel de formation des fournisseurs de
+prestations.
+Art. 109
+Indemnisation
+1
+A la fin de l’exercice annuel, le fournisseur de prestations communique au
+service compétent de la Direction de la santé publique et de la prévoyance
+sociale, pour chaque profession de la santé non universitaire, le nombre de
+semaines de formation et de perfectionnement qui ont eu lieu pendant ledit
+exercice.
+2
+
+Le service compétent de la Direction de la santé publique et de la prévoyance
+sociale indemnise le fournisseur pour la prestation de formation et de
+perfectionnement réalisée pendant l’exercice annuel. Il déduit du montant
+versé les sommes que le fournisseur de prestations touche en vertu de la
+LAMal.
+3
+
+ll peut verser des avances périodiques au fournisseur de prestations durant
+l’exercice pour la formation et le perfectionnement convenus.
+4
+
+Le Conseil-exécutif règle les détails du versement de l’indemnité par voie
+d’ordonnance.
+
+29
+
+812.11
+
+Art. 110
+Versement compensatoire
+1
+Si la prestation de formation et de perfectionnement est inférieure au volume
+convenu, le fournisseur de prestations s’acquitte d’un versement
+compensatoire.
+2
+
+Le montant du versement compensatoire correspond à trois fois la différence
+entre l’indemnité prévue pour la formation et le perfectionnement et celle due
+pour la prestation effectivement fournie durant l’exercice annuel.
+3
+
+L’obligation du versement compensatoire naît par le dépassement d’une
+marge de tolérance. Les détails relatifs au versement compensatoire et en
+particulier le montant de la marge de tolérance sont réglés par le Conseilexécutif par voie d’ordonnance.
+4
+
+Si le fournisseur de prestations peut prouver qu’il n’est pas responsable du
+dépassement de la marge de tolérance, il est renoncé au versement
+compensatoire.
+Art. 111
+Délégation de compétences
+1
+Le Conseil-exécutif peut déléguer à la Direction de la santé publique et de la
+prévoyance sociale ses compétences concernant la réglementation de la
+formation et du perfectionnement dans les professions de la santé non
+universitaires par voie d’ordonnance.
+
+4.3.2 Formation et perfectionnement théoriques du personnel des
+fournisseurs de prestations
+Art. 112
+But
+1
+Afin de garantir la relève dans les professions de la santé non universitaires,
+le service compétent de la Direction de la santé publique et de la prévoyance
+sociale peut octroyer aux fournisseurs de prestations établis dans le canton de
+Berne des subventions à la formation et au perfectionnement théoriques de
+leur personnel.
+2
+
+La Direction de la santé publique et de la prévoyance sociale soumet un
+rapport annuel au Conseil-exécutif. Ce rapport porte en particulier sur le
+montant des subventions accordées.
+
+812.11
+
+30
+
+Art. 113
+Conditions
+1
+Des subventions peuvent être octroyées pour la formation et le
+perfectionnement du personnel du fournisseur de prestations quand il s’agit
+d’une profession de la santé non universitaire reconnue par le Conseil-exécutif,
+dont le besoin est attesté dans la planification cantonale des soins.
+Art. 114
+Montant des subventions
+1
+Les subventions couvrent les coûts de formation et de perfectionnement que
+les institutions qui les organisent facturent aux fournisseurs de prestations ou
+aux personnes engagées par ceux-ci.
+
+5. Essais pilotes et innovation médicale
+Art. 115
+Essais pilotes
+1
+La Direction de la santé publique et de la prévoyance sociale peut réaliser ou,
+dans le cadre des dépenses autorisées, subventionner des essais pilotes
+destinés à tester des méthodes, stratégies, réglementations, formes ou
+procédures entièrement ou partiellement nouvelles
+a
+
+dans les domaines des soins hospitaliers, du sauvetage, de la formation
+et du perfectionnement ainsi que dans leurs secteurs de coopération,
+b
+dans les domaines à la jonction entre le champ d’application de la
+présente loi ainsi que de ceux de la loi du 2 décembre 1984 sur la santé
+publique (LSP)1) et de la loi du 11 juin 2001 sur l’aide sociale (LASoc) 2),
+dès lors que les essais pilotes concernent la prise en charge en amont et
+en aval.
+2
+Les essais pilotes doivent respecter les principes suivants:
+a
+b
+c
+
+tenir compte des besoins des patients et des patientes;
+viser des améliorations au niveau médical, stratégique ou économique;
+s’accompagner d’un controlling et faire l’objet d’une évaluation.
+3
+Le service compétent de la Direction de la santé publique et de la prévoyance
+sociale règle la réalisation et le subventionnement des essais pilotes dans des
+contrats de prestations conclus avec les fournisseurs de prestations ou avec
+d’autres organisations appropriées.
+4
+
+Les ressources financières requises pour les essais pilotes sont présentées
+dans la planification des soins ou dans un rapport spécifique.
+1)
+2)
+
+RSB 811.01
+RSB 860.1
+
+31
+
+812.11
+
+5
+
+Le Grand Conseil est informé du déroulement et des résultats des essais
+pilotes par la planification des soins ou le rapport spécifique.
+6
+
+Le Conseil-exécutif peut édicter des ordonnances exploratoires dérogeant à
+la présente loi pour la réalisation d’essais pilotes. L’article 44 de la loi du 20 juin
+1995 sur l’organisation du Conseil-exécutif et de l’administration (loi
+d’organisation, LOCA)1) est applicable.
+Art. 116
+Subventions à l’innovation médicale
+1
+Le service compétent de la Direction de la santé publique et de la prévoyance
+sociale peut octroyer aux hôpitaux universitaires et aux autres hôpitaux
+répertoriés des subventions visant à promouvoir des innovations médicales
+spécifiques, dans le cadre des dépenses autorisées.
+2
+
+De telles subventions ne sont allouées que si les coûts de l’innovation
+médicale ne peuvent pas être couverts par la rémunération forfaitaire selon
+l’article 49a LAMal, par des prestations d’assurances, par des subventions ou
+des indemnités d’autres collectivités ou par des contributions de personnes
+privées.
+
+6 Rapport juridique entre les fournisseurs de prestations et les
+patients et les patientes
+Art. 117
+1
+Le rapport juridique établi, dans le cadre de l’assurance obligatoire des soins,
+entre les hôpitaux et les maisons de naissance répertoriés ainsi que les
+services de sauvetage situés dans le canton de Berne d’une part, et les
+patients et les patientes d’autre part, se fonde sur un contrat de droit public.
+
+7 Surveillance et autorisation d’exploiter
+Art. 118
+Surveillance
+1
+Quiconque fournit des prestations dans le champ d’application de la présente
+loi est soumis à la surveillance du canton.
+2
+
+Le service compétent de la Direction de la santé publique et de la prévoyance
+sociale vérifie périodiquement si les fournisseurs de prestations remplissent les
+conditions légales pour exercer leur activité.
+
+1)
+
+RSB 152.01
+
+812.11
+
+32
+
+Art. 119
+Autorisation d’exploiter
+1
+Quiconque fournit des prestations dans le champ d’application de la présente
+loi doit être titulaire d’une autorisation d’exploiter.
+Art. 120
+Hôpitaux et maisons de naissance
+1
+Le service compétent de la Direction de la santé publique et de la prévoyance
+sociale délivre l’autorisation d’exploiter l’hôpital ou la maison de naissance
+lorsque le fournisseur de prestations
+a
+b
+c
+d
+e
+f
+g
+
+donne la garantie que les patients et les patientes bénéficient d’un
+traitement médical et de soins professionnels;
+dispose de locaux et d’équipements médicaux adéquats;
+assure la fourniture adéquate des médicaments;
+définit son offre de traitements et de soins dans un programme
+d’exploitation;
+applique un système approprié d’assurance de la qualité;
+possède une structure adéquate de prise en charge des urgences et
+atteste avoir conclu une assurance responsabilité civile professionnelle
+suffisante.
+
+Art. 121
+Services de sauvetage
+1
+Le service compétent de la Direction de la santé publique et de la prévoyance
+sociale délivre l’autorisation d’exploiter le service de sauvetage lorsque le
+fournisseur de prestations dispose
+a
+b
+c
+
+d’une direction pour l’exploitation et d’une direction médicale,
+du personnel qualifié nécessaire,
+des moyens de sauvetage terrestres ou aériens, des installations et des
+équipements ainsi que des ressources matérielles nécessaires à
+l’exploitation,
+d
+d’un raccordement à la centrale d’appels sanitaires urgents,
+e
+d’un programme d’exploitation décrivant son offre,
+f
+d’un système approprié d’assurance de la qualité et
+g
+d’une assurance responsabilité civile professionnelle suffisante.
+2
+Si le fournisseur de prestations est titulaire d’une autorisation d’exploiter d’un
+autre canton, celle-ci est reconnue selon les dispositions de la loi fédérale du 6
+octobre 1995 sur le marché intérieur (LMI)1).
+
+1)
+
+RS 943.02
+
+33
+
+812.11
+
+Art. 122
+Restrictions à l’autorisation d’exploiter
+1
+L’autorisation d’exploiter peut être délivrée partiellement, pour une durée
+limitée, ou être assortie de conditions ou de charges.
+Art. 123
+Retrait et extinction de l’autorisation d’exploiter
+1
+Le service compétent de la Direction de la santé publique et de la prévoyance
+sociale retire l’autorisation d’exploiter lorsque les conditions d’octroi ne sont
+plus remplies ou s’il constate ultérieurement que celle-ci n’aurait pas dû être
+délivrée.
+2
+
+L’autorisation s’éteint avec la cessation de l’activité.
+
+Art. 124
+Mesures envers les titulaires d’une autorisation d’exploiter
+1
+En cas de violation du devoir de diligence lié à l’entreprise, de non-respect
+des conditions ou des charges dont l’autorisation est assortie ou d’infraction
+aux dispositions de la législation sur les soins hospitaliers, le service
+compétent de la Direction de la santé publique et de la prévoyance sociale
+peut ordonner envers le ou la titulaire d’une autorisation d’exploiter les
+mesures suivantes:
+a
+b
+c
+
+un avertissement,
+une amende de 200'000 francs au plus,
+le retrait de l’autorisation.
+2
+L’autorisation peut être entièrement ou partiellement retirée pour une période
+déterminée ou indéterminée ou être convertie en une autorisation limitée dans
+le temps.
+Art. 125
+Surveillance par des tiers
+1
+Dans le cadre de sa mission de surveillance, le service compétent de la
+Direction de la santé publique et de la prévoyance sociale peut mandater des
+tiers pour effectuer des contrôles auprès des fournisseurs de prestations et
+pour lui rendre rapport.
+Art. 126
+Prescription
+1
+La poursuite administrative se prescrit par deux ans à compter de la date à
+laquelle le service compétent de la Direction de la santé publique et de la
+prévoyance sociale a eu connaissance des faits déterminants.
+
+812.11
+
+34
+
+2
+
+Le délai de prescription est interrompu par tout acte d’instruction ou de
+procédure que le service compétent de la Direction de la santé publique et de
+la prévoyance sociale, une autorité de poursuite pénale ou un tribunal opère en
+rapport avec les faits déterminants.
+3
+
+La poursuite administrative se prescrit en tout cas par dix ans à compter du
+jour où les faits incriminés se sont produits.
+
+8 Remise, publication et protection des données
+Art. 127
+
+Remise des données
+1. Obligation
+1
+Les fournisseurs de prestations remettent dans le délai imparti au service
+compétent de la Direction de la santé publique et de la prévoyance sociale
+toutes les données nécessaires pour
+a
+
+la planification des soins hospitaliers, la planification du sauvetage ainsi
+que les mesures requises pour garantir la relève professionnelle,
+b
+le contrôle comparatif de la qualité,
+c
+le contrôle comparatif des coûts des prestations,
+d
+la vérification du respect des obligations légales,
+e
+la vérification de la réalisation des objectifs et des effets inscrits dans les
+contrats de prestations selon l’article 8,
+f
+la vérification de l’indemnité inscrite dans les contrats de prestations selon
+l’article 8,
+g
+la vérification de la part cantonale de la rémunération selon l’article 49a,
+alinéa 1 LAMal,
+h
+l’exercice du droit de recours du canton selon l’article 79a LAMal.
+2
+Les données sont rendues anonymes afin d’exclure tout recoupement avec
+d’autres personnes que les fournisseurs de prestations.
+3
+
+Le Conseil-exécutif règle les modalités de détail par voie d’ordonnance. Il
+peut notamment préciser la nature et le volume des données ainsi que la date
+de remise.
+
+35
+
+812.11
+
+Art. 128
+2. Sanction
+1
+Si un fournisseur de prestations ne communique pas les données requises ou
+ne respecte pas les consignes du Conseil-exécutif en la matière, le service
+compétent de la Direction de la santé publique et de la prévoyance sociale
+perçoit de sa part un montant de douze francs au maximum
+a
+
+par sortie hospitalière enregistrée l’année considérée dans le secteur des
+soins aigus,
+b
+par journée de soins en mode hospitalier fournie l’année considérée dans
+les secteurs de la réadaptation ou de la psychiatrie,
+c
+par intervention enregistrée l’année considérée dans le secteur du
+sauvetage.
+2
+Le service compétent de la Direction de la santé publique et de la prévoyance
+sociale adapte chaque année le montant selon l’alinéa 1 à l’indice suisse des
+prix à la consommation.
+Art. 129
+Publication des données
+1
+La Direction de la santé publique et de la prévoyance sociale est habilitée à
+traiter les données relevées selon les consignes de la Confédération auprès
+des fournisseurs de prestations et à les publier sous une forme permettant
+d’identifier ces derniers.
+2
+
+Elle peut par ailleurs publier dans un média accessible à tous les données
+suivantes concernant les fournisseurs de prestations:
+a
+b
+c
+
+le résultat du contrôle comparatif de la qualité,
+le résultat du contrôle comparatif des coûts des prestations,
+l’état et le refinancement de l’infrastructure des hôpitaux et des maisons
+de naissance répertoriés.
+3
+Internet est en particulier considéré comme média accessible à tous.
+Art. 130
+Protection des données
+1
+Les fournisseurs de prestations auxquels des tâches cantonales sont
+déléguées, les commissions au sens de l’article 4 et l’organe de médiation au
+sens de l’article 5 sont soumis aux dispositions de la loi cantonale du 19 février
+1986 sur la protection des données (LCPD)1).
+
+1)
+
+RSB 152.04
+
+812.11
+
+36
+
+9 Obligation de collaborer et d’informer
+Art. 131
+Obligation de collaborer
+1
+Les fournisseurs de prestations renseignent gratuitement le service
+compétent de la Direction de la santé publique et de la prévoyance sociale ou
+la personne mandatée par ce dernier, leur permettent de consulter les dossiers
+sans frais, leur donnent accès aux terrains, exploitations, locaux et
+équipements et les soutiennent dans tous les domaines dans la mesure
+nécessaire à l’accomplissement des tâches du canton.
+2
+
+Leurs organes et leurs auxiliaires ne peuvent pas invoquer d’obligations
+légales ou contractuelles de garder le secret vis-à-vis du service compétent de
+la Direction de la santé publique et de la prévoyance sociale ou de la personne
+mandatée par ce dernier.
+Art. 132
+Obligation d’informer
+1
+Les titulaires d’une autorisation d’exploiter du canton de Berne informent le
+service compétent de la Direction de la santé publique et de la prévoyance
+sociale
+a
+
+au préalable de toute modification majeure concernant le programme
+d’exploitation, la prise en charge des urgences ou la fourniture des
+médicaments;
+b
+immédiatement de toute autre modification majeure susceptible de
+compromettre l’accomplissement des tâches publiques qui leur sont
+déléguées.
+2
+Les titulaires d’une autorisation d’exploiter d’un autre canton informent le
+service compétent de la Direction de la santé publique et de la prévoyance
+sociale de leur activité sur le territoire bernois.
+3
+
+Les autorités judiciaires et administratives annoncent sans retard au service
+compétent de la Direction de la santé publique et de la prévoyance sociale les
+faits susceptibles de constituer une violation du devoir de diligence lié à
+l’entreprise.
+
+10 Dispositions pénales
+Art. 133
+
+Indications fausses
+
+37
+
+812.11
+
+1
+
+Quiconque aura sciemment fourni des indications fausses sur des faits
+essentiels ou caché de tels faits dans l’intention d’obtenir une autorisation
+d’exploiter, d’empêcher qu’il lui soit apporté des restrictions ou d’éviter son
+retrait sera puni d’une amende de 100'000 francs au plus.
+Art. 134
+Exercice de l’activité sans autorisation
+1
+Si un fournisseur de prestations agit sans l’autorisation d’exploiter de l’autorité
+compétente, en se fondant sur une autorisation obtenue illicitement ou en
+outrepassant l’autorisation délivrée, les personnes responsables seront punies
+d’une amende de 100'000 francs au plus.
+Art. 135
+Violation d’autres obligations
+1
+Si un fournisseur de prestations viole d’autres obligations qui lui incombent en
+vertu de la présente loi, les personnes responsables seront punies d’une
+amende de 60'000 francs au plus, ou de 100'000 francs au plus en cas de
+récidive.
+Art. 136
+Infraction dans la gestion
+1
+Si l’infraction a été commise dans la gestion d’une personne morale, d’une
+société en nom collectif ou d’une société en commandite, celle-ci est
+solidairement responsable de l’amende, des émoluments et des frais.
+2
+
+Elle peut exercer les droits de partie dans la procédure pénale.
+
+11 Voies de droit
+Art. 137
+1
+Les décisions rendues en vertu de la présente loi peuvent faire l’objet d’un
+recours conformément aux dispositions de la loi du 23 mai 1989 sur la
+procédure et la juridiction administratives (LPJA)1).
+2
+
+Le Tribunal administratif connaît en instance cantonale unique des actions
+portant sur les contrats de droit public selon la présente loi.
+
+1)
+
+RSB 155.21
+
+812.11
+
+38
+
+12 Compensation de créances
+Art. 138
+1
+Le canton peut compenser ses créances envers un fournisseur de prestations
+avec les créances du fournisseur de prestations envers le canton dès lors que
+les unes et les autres sont exigibles et se fondent sur la législation sur
+l’assurance-maladie ou sur les soins hospitaliers.
+
+13 Autorisation de dépenses
+Art. 139
+1
+Le Grand Conseil arrête en règle générale tous les quatre ans un crédit-cadre
+concernant
+a
+b
+c
+d
+e
+f
+g
+
+le subventionnement des essais pilotes,
+le subventionnement de l’innovation médicale,
+l’indemnisation des prestations ambulatoires en milieu hospitalier,
+l’indemnisation des prestations de gestion intégrée des soins,
+l’indemnisation des prestations supplémentaires,
+l’indemnisation des prestations de base fixes,
+l’indemnisation de la formation postgrade en médecine et en pharmacie.
+2
+La Direction de la santé publique et de la prévoyance sociale décide de
+l’utilisation du crédit-cadre.
+3
+
+a
+b
+
+Elle est compétente pour autoriser les dépenses concernant
+
+l’indemnisation des fournisseurs de prestations de sauvetage,
+la formation et le perfectionnement dans les professions de la santé non
+universitaires.
+4
+La compétence pour l’autorisation d’autres dépenses est régie par la
+Constitution cantonale et par la législation sur le pilotage des finances et des
+prestations.
+
+39
+
+812.11
+
+14 Dispositions transitoires
+14.1 Transfert des hôpitaux de district et des hôpitaux régionaux aux
+nouveaux organismes responsables
+Art. 140
+
+Répartition de l’indemnité forfaitaire
+entre les communes
+1
+L’indemnité forfaitaire versée par le canton à un organisme responsable au
+sens de l’article 29 de la loi du 2 décembre 1973 sur les hôpitaux et les écoles
+préparant aux professions hospitalières (loi sur les hôpitaux, LH) 1) est répartie
+entre les communes concernées en fonction des règles convenues pour le
+versement des contributions communales.
+2
+
+Les réglementations spéciales des organismes responsables sont réservées.
+
+Art. 141
+Commission arbitrale
+1
+Une commission arbitrale de cinq membres est instituée pour régler la reprise
+des hôpitaux de district et des hôpitaux régionaux.
+2
+
+Le Tribunal administratif nomme le président ou la présidente ainsi que deux
+membres de la commission arbitrale, les deux autres membres étant désignés
+respectivement par l’Association des communes bernoises et par le Conseilexécutif.
+3
+
+A la demande d’une commune concernée, la commission arbitrale contrôle la
+répartition de l’indemnité forfaitaire du canton reçue par un organisme
+responsable au sens de l’article 29 LH entre les communes affiliées.
+4
+
+Le Conseil-exécutif dissout la commission aussitôt que tous les délais de
+prescription assortissant la répartition de l’indemnité forfaitaire du canton sont
+échus sans dépôt de demande ou que les procédures correspondantes sont
+achevées.
+Art. 142
+Participation aux bénéfices
+1
+En cas de vente par un CHR jusqu’au 31 décembre 2015 d’objets repris par
+les organismes responsables au sens des articles 29 et 30a LH, les anciens
+propriétaires ou, à leur place, les communes qui participaient à l’organisme
+responsable reçoivent une part proportionnelle des éventuels bénéfices.
+
+1)
+
+http://www.lexfind.ch/dtah/23464/fr/
+
+812.11
+
+40
+
+Art. 143
+Droits de superficie
+1
+Les droits de superficie accordés à un CHR lors du transfert des hôpitaux de
+district et des hôpitaux régionaux aux nouveaux organismes responsables sont
+établis à titre gracieux, pour 100 ans.
+2
+
+Les constructions font retour au propriétaire avant l’expiration du droit de
+superficie si les terrains ne sont plus affectés aux soins hospitaliers.
+3
+
+En cas de retour anticipé des constructions, le montant de l’indemnité pour
+les constructions, installations et équipements est fixé par la commission
+d’estimation des lettres de rente.
+Art. 144
+
 Droit au rachat de la propriété
 1. Principe
-1 Lorsque les terrains ne sont plus utilisés comme infrastructure hospitalière dans les cinquante ans
+1
+Lorsque les terrains ne sont plus utilisés comme infrastructure hospitalière
+dans les 50 ans suivant la date du transfert au nouvel organisme responsable
+et que le droit au rachat de la propriété est exercé, les terrains ainsi que
+l’ensemble des constructions, installations et équipements qui y sont situés
+sont rétrocédés à l’ancien propriétaire ou à l’ancienne propriétaire.
+2
 
-suivant la date du transfert au canton et que le droit au rachat de la propriété est exercé, les terrains ainsi
-que l’ensemble des constructions, installations et équipements qui y sont situés sont rétrocédés à l’ancien
-propriétaire.
-2 Les terrains sont rétrocédés gratuitement.
-3 Les constructions, installations et équipements font l’objet d’une indemnisation en faveur du canton. Le
+Les terrains sont rétrocédés gratuitement.
 
-montant de l’indemnité est fixé par la commission d’estimation des lettres de rentes.
-Art. 103
+3
+
+Les constructions, installations et équipements font l’objet d’une
+indemnisation en faveur du nouvel organisme responsable. Le montant de
+l’indemnité est fixé par la commission d’estimation des lettres de rente.
+Art. 145
 2. Exercice
-1 Les anciens organismes responsables selon l’article 29 LH [Abrogée par L du 5. 6. 2005 sur les soins
+1
+Les anciens organismes responsables au sens de l’article 29 LH et les
+communes qui ont cédé des objets au canton décident à la majorité de
+l’exercice du droit au rachat de la propriété dans les six mois suivant la fixation
+de l’indemnité conformément à l’article 144, alinéa 3.
+2
 
-hospitaliers (LSH); RSB 812.11 et ROB 05–141] et les communes qui ont cédé des objets au canton décident
+Si à la date du changement d’affectation des objets, les anciens organismes
+responsables n’existent plus ou que leur composition a été modifiée, les
+communes qui participaient à l’organisme responsable décident de l’exercice
+du droit au rachat de la propriété.
+3
 
-à la majorité de l’exercice du droit au rachat de la propriété dans les six mois suivant la fixation de
-l’indemnité selon l’article 102, alinéa 3.
-2 Si à la date du changement d’affectation des objets, les anciens organismes responsables n’existent
+L’écoulement du délai sans qu’il ait été utilisé vaut renonciation au droit au
+rachat.
 
-plus ou que leur composition a été modifiée, les communes qui participaient à l’organisme responsable
-décident de l’exercice du droit au rachat de la propriété.
-3 Les organismes responsables selon les articles 29 et 30a LH peuvent convenir d’autres dispositions
+41
 
-réglant l’exercice du droit au rachat de la propriété lors du choix selon l’article 93.
-4 L’écoulement du délai sans qu’il soit utilisé vaut renonciation du droit au rachat.
+812.11
 
-Art. 104
+Art. 146
 3. Conséquences
-1 Si le droit au rachat de la propriété est exercé, les objets concernés reviennent à l’organisme
+1
+Si le droit au rachat de la propriété est exercé, les objets concernés
+reviennent à l’organisme responsable ou à la commune qui les avait cédés au
+canton.
+2
 
-responsable ou à la commune qui les avait cédés au canton. Lorsque l’organisme responsable n’existe
-plus ou que sa composition a été modifiée, l’objet est transféré en copropriété aux communes qui
-participaient initialement à l’organisme responsable en proportion de leur obligation de contribuer valable
-en 2005.
-2 Les organismes responsables selon l’article 29 ou 30a LH peuvent convenir d’une autre réglementation
-
-quant à l’exercice du droit au rachat de la propriété lors du choix selon l’article 93.
-Art. 105
-
+Lorsque l’organisme responsable n’existe plus ou que sa composition a été
+modifiée, l’objet est transféré en copropriété aux communes qui participaient
+initialement à l’organisme responsable en proportion de leur obligation de
+contribuer telle qu’elle était fixée en 2005.
+Art. 147
 Responsabilité
-1 Pendant dix ans à compter de la reprise des hôpitaux de district et des hôpitaux régionaux, les
+1
+Pendant dix ans à compter de la reprise des hôpitaux de district et des
+hôpitaux régionaux, les organismes responsables selon l’article 29 LH ou, s’ils
+n’existent plus, les communes qui y participaient, répondent des dettes nées
+sur la base d’un fait antérieur à la reprise et dont les coûts n’ont pas été
+couverts ou n’auraient pu l’être par des contributions cantonales aux coûts
+d’exploitation des hôpitaux de district et des hôpitaux régionaux conformément
+aux modalités de financement en vigueur avant la reprise.
+2
 
-organismes responsables selon l’article 29 LH ou, s’ils n’existent plus, les communes qui y participaient,
-répondent des dettes nées sur la base d’un fait antérieur à la reprise et dont les coûts n’ont pas été ou
-n’auraient pas pu être couverts par des contributions cantonales aux coûts d’exploitation des hôpitaux de
-district et des hôpitaux régionaux conformément aux modalités de financement en vigueur avant la reprise.
-2 L’alinéa 1 est applicable par analogie aux organismes responsables qui n’ont pas fait valoir leurs droits
+L’alinéa 1 est applicable par analogie aux organismes responsables qui n’ont
+pas fait valoir leurs droits et dont les recettes s’en sont trouvées réduites ou les
+dépenses augmentées.
+3
 
-et dont les recettes s’en sont ainsi trouvées réduites ou les dépenses augmentées.
-3 Les alinéas 1 et 2 sont applicables par analogie aux communes qui participaient à un organisme
+Les alinéas 1 et 2 sont applicables par analogie aux communes qui
+participaient à un organisme responsable selon l’article 30a LH.
 
-responsable selon l’article 30a LH.
-Art. 106
-Sortie d’un syndicat hospitalier
-1 Les communes affiliées à un syndicat hospitalier peuvent déclarer sans condition leur sortie du syndicat
+14.2 Autonomisation des cliniques psychiatriques cantonales et des
+SPU sous forme de sociétés anonymes
+Art. 148
+Modalités
+1
+Les cliniques psychiatriques cantonales et les SPU sont autonomisés et
+transformés en sociétés anonymes dans les trois ans suivant l’entrée en
+vigueur de la présente loi.
+2
 
-auplus tôt pour la fin de l’année suivant l’entrée en vigueur de la présente loi.
-2 Les dispositions contraires des règlements des syndicats ne sont pas applicables. L’article 108 est
+Ce changement de statut est exonéré de tous les impôts et émoluments
+cantonaux et communaux.
+Art. 149
+Activité médicale privée
+1
+Jusqu’à leur autonomisation, les cliniques psychiatriques cantonales et les
+SPU prélèvent auprès des personnes visées à l’alinéa 3 une contribution de 41
+pour cent des honoraires provenant de leur activité médicale privée.
 
-réservé.
-Art. 107
-Dissolution d’un syndicat hospitalier
-Sous réserve de l’article 108, le syndicat hospitalier qui ne souhaite pas assumer d’autres tâches ou des
-tâches nouvelles doit être dissous au plus tôt un an et au plus tard cinq ans après l’entrée en vigueur de la
-présente loi.
-Art. 108
-Maintien d’un syndicat
-Lorsqu’un syndicat hospitalier assume également d’autres tâches que celles relevant des soins
-hospitaliers, la sortie des communes et la dissolution du syndicat sont régis par les dispositions du
-syndicat de communes concerné.
-9. Dispositions finales
-Art. 109
+812.11
+2
+
+42
+
+Est considérée comme activité médicale privée l’activité exercée
+
+a
+
+personnellement par un ou une médecin dans le cadre du traitement
+hospitalier ou ambulatoire de patients et patientes des cliniques
+psychiatriques cantonales ou des SPU ou de consultations en son
+cabinet,
+b
+à l’aide de l’infrastructure des cliniques psychiatriques cantonales ou des
+SPU,
+c
+dans le cadre du rapport de service ou à titre indépendant sur la base
+d’un accord contractuel à cet effet entre le ou la médecin et les cliniques
+psychiatriques cantonales ou les SPU et
+d
+contre paiement d’honoraires par le patient ou la patiente.
+3
+Les cliniques psychiatriques cantonales et les SPU peuvent convenir d’une
+activité médicale privée par contrat écrit passé avec
+a
+b
+c
+
+les médecins-chefs et les médecins-cheffes,
+les médecins dirigeants et les médecins dirigeantes,
+les médecins agréés et les médecins agréées exerçant en cabinet privé
+hors de l’établissement.
+
+14.3 Prestations ambulatoires en milieu hospitalier
+Art. 150
+1
+Tant que la liste des prestations ambulatoires en milieu hospitalier et les
+règles de calcul des forfaits visées à l’article 62 ne sont pas établies, la
+Direction de la santé publique et de la prévoyance sociale peut indemniser, par
+contrat de prestations, les hôpitaux et les maisons de naissance répertoriés
+situés dans le canton de Berne pour les soins ambulatoires fournis lorsque
+ceux-ci ne peuvent être assurés autrement et que l’absence de tels soins aurait
+des conséquences insupportables pour la population.
+
+14.4 Gestion du cycle de vie
+Art. 151
+1
+Tant que les indicateurs et les modalités de présentation des données visés à
+l’article 56, alinéa 3 ne sont pas définis, la gestion du cycle de vie est régie par
+les articles 11 et 12 de l’ordonnance du 2 novembre 2011 portant introduction
+de la révision du 21 décembre 2007 de la loi fédérale sur l’assurance-maladie
+(OiLAMal)1).
+1)
+
+RSB 842.111.2
+
+43
+
+812.11
+
+14.5 Autres dispositions transitoires
+Art. 152
+Utilisation des ressources du fonds
+1
+Les dépenses autorisées avant le 1er janvier 2012 pour la rétribution des
+investissements selon l’article 31 de la loi du 5 juin 2005 sur les soins
+hospitaliers (LSH 2005)1) sont financées par le Fonds d’investissements
+hospitaliers.
+Art. 153
+Dissolution du fonds
+1
+Le Conseil-exécutif dissout le Fonds d’investissements hospitaliers lorsque
+toutes les dépenses au sens de l’article 152 ont été comptabilisées.
+2
+
+Les éventuels montants restants lors de la dissolution sont attribués au
+compte de fonctionnement du canton.
+Art. 154
+Obligation de rembourser
+1
+Le service compétent de la Direction de la santé publique et de la prévoyance
+sociale exige le remboursement de la contribution à un projet d’investissement
+accordée selon l’article 31 LSH 2005 lorsque le ou la bénéficiaire
+a
+b
+c
+d
+e
+f
+
+a obtenu la subvention sur la base de données fausses ou incomplètes;
+n’utilise pas la subvention aux fins convenues;
+enfreint les charges ou les conditions liées à l’octroi de la subvention;
+reçoit après coup des contributions aux investissements de tiers;
+modifie l’affectation de l’objet ou l’aliène;
+est rayée de la liste des hôpitaux ou des maisons de naissance.
+2
+En cas de changement d’affectation, d’aliénation ou de radiation de la liste
+des hôpitaux ou des maisons de naissance, le montant à rembourser est
+calculé selon les taux d’amortissement moyens suivants:
+a
+b
+c
+d
+
+6 pour cent pour les CHR,
+4,5 pour cent pour les SPR,
+6,5 pour cent pour les hôpitaux universitaires,
+5 pour cent pour les cliniques publiques de réadaptation.
+3
+Dans les cas de rigueur, il peut être renoncé à une partie ou à la totalité du
+remboursement.
+
+1)
+
+http:/www.lexfind.ch/dtah/56513/fr/
+
+812.11
+
+44
+
+15 Dispositions finales
+Art. 155
+Dispositions d’exécution
+1
+Le Conseil-exécutif édicte les dispositions d’exécution nécessaires.
+Art. 156
 Modification d’actes législatifs
+1
 Les actes législatifs suivants sont modifiés:
-1. Loi du 20 juin 1995 sur l’organisation du Conseil-exécutif et de l’administration (loi d’organisation,
-LOCA) [RSB 152.01]
-2. Loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA) [RSB 155.21]
-3. Loi du 5 septembre 1996 sur l’Université (LUni) [RSB 436.11]
-4. Loi du 11 mars 1998 sur les situations extraordinaires (LExtra) [Abrogée par L du 24. 6. 2004 sur la
-protection de la population et sur la protection civile (LCPPCi); RSB 521.1]
+1.
+2.
+3.
+4.
 
-5. Loi du 21 mai 2000 sur les impôts (LI) [RSB 661.11]
-6. Loi du 2 décembre 1984 sur la santé publique (LSP) [RSB 811.01]
-7. Loi du 11 juin 2001 sur l’aide sociale (LASoc) [RSB 860.1]
-Art. 110
+Loi du 21 mai 2000 sur les impôts (LI)1)
+Loi du 2 décembre 1984 sur la santé publique (LSP)2)
+Loi du 6 juin 2000 portant introduction des lois fédérales sur l’assurancemaladie, sur l’assurance-accidents et sur l’assurance militaire
+(LiLAMAM)3)
+Loi du 11 juin 2001 sur l’aide sociale (LASoc)4)
+
+Art. 157
 Abrogation d’actes législatifs
+1
 Les actes législatifs suivants sont abrogés:
-1. loi du 2 décembre 1973 sur les hôpitaux et les écoles préparant aux professions hospitalières (loi
-sur les hôpitaux, LH) (RSB 812.11),
-2. décret du 5 février 1975 concernant les dépenses de l’Etat en faveur des hôpitaux et la répartition
-des charges conformément à la loi sur les hôpitaux (décret sur les hôpitaux, DH) (RSB 812.111).
+1.
+2.
 
-Art. 111
+loi du 5 juin 2005 sur les soins hospitaliers (LSH) (RSB 812.11),
+arrêté du Grand Conseil du 8 novembre 1978 concernant la planification
+hospitalière 1978 (RSB 812.221).
+
+Art. 158
 Entrée en vigueur
-1 Le Conseil-exécutif fixe la date d’entrée en vigueur de la présente loi.
-2 En cas d’entrée en vigueur échelonnée, le Conseil-exécutif désigne les dispositions de l’ancien droit qui
+1
+Le Conseil-exécutif fixe la date de l’entrée en vigueur de la présente loi.
+2
 
-sont abrogées.
-3 Il peut édicter d’autres dispositions transitoires nécessaires à l’entrée en vigueur échelonnée.
+Il peut édicter d’autres dispositions transitoires nécessaires à l’entrée en
+vigueur échelonnée.
 
-Berne, le 22 avril 2004
+Berne, le 13 juin 2013
+
 Au nom du Grand Conseil,
-le président: Rychiger
-le vice-chancelier: Krähenbühl
-ACE no 3697 du 30 novembre 2005: [ROB 05–141]
-1. Entrée en vigueur de la loi sur les soins hospitaliers
-1.1 La loi du 5 juin 2005 sur les soins hospitaliers (LSH) entre en vigueur le 1er janvier 2006, sous
-réserve des chiffres 1.2 et 1.3.
-1.2 Les articles 29 à 32 entrent en vigueur le 1er janvier 2007.
-1.3 L’article 109, chiffre 4 n’entre pas en vigueur.
-2. Abrogation de la loi sur les hôpitaux
-2.1 La loi du 2 décembre 1973 sur les hôpitaux et les écoles préparant aux professions hospitalières
-(loi sur les hôpitaux, LH; RSB 812.11) est abrogée au 1er janvier 2006, sous réserve du chiffre
-2.2.
-2.2 Les articles 23, 28, 29 à 30a, 35, 40 à 43, 45 à 53 et 55a à 55d sont abrogés le 1er janvier 2007.
-Ils ne sont plus applicables dès 2006 aux écoles préparant aux professions hospitalières.
-3. Abrogation du décret sur les hôpitaux
-3.1 Le décret du 5 février 1975 concernant les dépenses de l’Etat en faveur des hôpitaux et la
-répartition des charges conformément à la loi sur les hôpitaux (décret sur les hôpitaux, DH; RSB
-812.111) est abrogé le 1er janvier 2007, sous réserve des chiffres 3.2 à 3.4.
-3.2 Les articles 24a à 24c sont abrogés le 1er janvier 2006.
-3.3 Les articles 37 à 40 sont abrogés le 1er janvier 2008.
-3.4 Le décret sur les hôpitaux n’est plus applicable dès 2006 aux écoles préparant aux professions
-hospitalières, à l’exception des articles 37 à 40 qui le seront encore en 2006.
-4. Abrogation de la loi du 11 mars 1998 sur les situations extraordinaires (LExtra; RSB 521.1)
-Les articles 30, 63 et 65 LExtra sont abrogés le 1er janvier 2006.
-5. Abrogation de l'arrêté du Conseil-exécutif (ACE) du 17 août 2005
-L'ACE no 2458 du 17 août 2005 est abrogé et remplacé par le présent arrêté.
-Appendice
-5.6.2005 L
-ROB 05–106; en vigueur dès le 1. 1. 2006 et le 1. 1. 2007
-Modifications
-30.11.2007 L
-ROB 08–3; en vigueur dès le 1. 2. 2008
-10.4.2008 L
-ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
+le président: Antener
+la vice-chancelière: Aeschmann
+
+ACE n° 1564 du 20 novembre 2013:
+entrée en vigueur le 1er janvier 2014
+1)
+2)
+3)
+4)
+
+RSB 661.11
+RSB 811.01
+RSB 842.11
+RSB 860.1
+
+45
+
+812.11
+
+Tableau des modifications par date de décision
+Décision
+13.06.2013
+
+Entrée en
+vigueur
+01.01.2014
+
+Elément
+
+Modification
+
+Référence ROB
+
+Texte législatif
+
+première version
+
+13-89
+
+812.11
+
+46
+
+Tableau des modifications par disposition
+Elément
+
+Décision
+
+Texte législatif
+
+13.06.2013
+
+Entrée en
+vigueur
+01.01.2014
+
+Modification
+
+Référence ROB
+
+première version
+
+13-89
