@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "141.1.2"
 title: "Chronologisches Verzeichnis der Gemeindezusammenschlüsse, -aufteilungen und -namensänderungen"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/31346/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/31348/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6467"
 format: "pdf"
 ---
@@ -258,7 +258,9 @@ Chandon et de Léchelles
 
 32. D du 14 novembre 1995 relatif à la fusion des communes
 de Farvagny-le-Grand, Farvagny-le-Petit, Grenilles et
-Posat 1995
+Posat
+
+1995
 
 569
 
@@ -620,6 +622,13 @@ de Büchslen et Morat
 2012
 
 082
+
+81. L du 9 octobre 2013 relative à la fusion des communes de
+Cerniat et Charmey
+
+2013
+
+090
 
 1922
 
