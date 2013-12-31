@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "551.61"
 title: "Verordnung über die Gebühren der Kantonspolizei"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/21086/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/21087/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4813"
 format: "pdf"
 ---
@@ -38,10 +38,10 @@ Spezialverordnung geregelt.
 kantonaler Bestimmungen oder des Bundesrechts erhoben werden.
 Art. 2
 Fahrten und Kosten Dritter
-Für die Benützung von Fahrzeugen wird eine Pauschalgebühr von 50
+Für die Benützung von Fahrzeugen wird eine Pauschalgebühr von 60
 Franken pro Fahrt und Fahrzeug erhoben.
 2 Für Fahrten ausserhalb des Kantons wird jedoch eine Gebühr von 1.50
-Franken pro Kilometer und Fahrzeug, mindestens aber 50 Franken pro
+Franken pro Kilometer und Fahrzeug, mindestens aber 60 Franken pro
 Fahrt erhoben. Bei Benützung öffentlicher Verkehrsmittel entspricht die
 Gebühr den tatsächlichen Fahrkosten.
 3 Für die Benützung von Wasserfahrzeugen werden folgende Gebühren
@@ -58,10 +58,10 @@ Fr.
 
 a) leichtes Boot, je Stunde
 
-60.–
+70.–
 
 b) Motorschiff, je Stunde
-175.–
+210.–
 4 Leistungen Dritter werden zu kostendeckenden Preisen berechnet und
 verrechnet.
 Art. 3
@@ -97,21 +97,21 @@ Berichts
 werden
 Fr.
 
-a) Pauschalgebühr
+a) Gebühr je nach Zeitaufwand
 
-50.–
+60.– bis 240.–
 
 b) Erstellung eines Plans, je nach Zeitaufwand
 
-200.– bis 1000.–
+240.– bis 1200.–
 
 c) Erstellung einer Skizze, je nach Zeitaufwand
 
-50.– bis 200.–
+60.– bis 240.–
 
 d) Fotografie
 
-10.–
+12.–
 
 Art. 6
 b) Kopien
@@ -128,11 +128,11 @@ a) Schwarz-Weiss-Fotokopie
 
 b) Farbfotokopie
 
-5.–
+6.–
 
 c) grossformatiger Plan
 
-70.–
+80.–
 
 2
 
@@ -142,7 +142,7 @@ Kantonspolizei, Gebühren – V
 
 Die Gebühren nach Absatz 1 gelten ebenfalls für Fotokopien von
 Berichten und anderen Dokumenten, die für Versicherungen bestimmt sind.
-Es wird jedoch zusätzlich eine Pauschalgebühr von 20 Franken erhoben.
+Es wird jedoch zusätzlich eine Pauschalgebühr von 25 Franken erhoben.
 
 2
 
@@ -154,39 +154,42 @@ Bestätigungen und andere Auskünfte
 
 1 Für Bestätigungen und andere Auskünfte der Kantonspolizei wird eine
 
-Pauschalgebühr von 30 Franken erhoben.
-Bestätigungen und andere Dokumente für amtliche Stellen sind
-gebührenfrei.
-2
+Pauschalgebühr von 35 Franken erhoben.
+
+2…
 
 Art. 8
+
 Material
-1 Das für gerichtspolizeiliche Verrichtungen benützte Material wird zu
+
+Das für gerichtspolizeiliche Verrichtungen benützte Material wird zu
 kostendeckenden Preisen verrechnet. Vorbehalten sind die folgenden
 Pauschalbeträge nach den Absätzen 2–5.
 2 Für das von Fachstellen, namentlich vom gerichtspolizeilichen
 Erkennungsdienst (ED) und von der Unfalltechnischen Gruppe (UTG)
 verwendete Material werden folgende Gebühren erhoben:
+1
+
 Fr.
 
 a) Bestandesaufnahme
 
-50.–
+60.–
 
 b) Wangenschleimhautabstrich
 
-300.–
+360.–
 
 c) DNA-Spurenanalyse
 
-700.–
+840.–
 
 d) Test zur Abklärung einer Vergewaltigung
 e) Videoaufnahme (gefilmte Einvernahme,
 Rekonstruierung usw.)
 
-160.–
-50.–
+190.–
+60.–
 
 3 Für das bei einem Verkehrsunfall benützte Material wird erhoben:
 
@@ -194,10 +197,10 @@ Fr.
 
 a) Einsatz auf einer Kantons- oder Gemeindestrasse
 
-30.–
+35.–
 
 b) Einsatz auf einer Autobahn oder einer Autostrasse
-50.–
+60.–
 4 Das Nachfüllen von Löschgeräten und der Ersatz von Material zur
 Bekämpfung der Verschmutzung durch Kohlenwasserstoffe werden
 getrennt in Rechnung gestellt.
@@ -207,22 +210,20 @@ Fr.
 
 a) Alkoholtest
 
-40.–
+50.–
+
+b) Wägen eines Fahrzeuges
+
+60.–
 3
 
 Kantonspolizei, Gebühren – V
 
-551.61
-
-b) Wägen eines Fahrzeuges
-
-50.–
-
 c) Drogentest
-
-40.–
-
 Art. 9
+
+551.61
+50.–
 
 Besondere Verrichtungen
 
@@ -232,10 +233,13 @@ Fr.
 a) Ausnahmsweise Zustellung von Gerichtsakten oder
 Verfügungen
 
-50.–
+60.–
 
 b) Zustellungen und Vorführbefehle der Betreibungsämter:
 1. mit Ortsverschiebung
+
+60.–
+
 2. ohne Ortsverschiebung
 c) Materielle Vollzugshandlungen bei einem gerichtlichen
 Entscheid oder einer Verfügung (Ausweisung eines
@@ -245,15 +249,16 @@ Behörde
 angeforderten
 gerichtspolizeilichen
 Handlungen, je Stunde und Beamten
+
+35.–
+
 d) Einziehung von Kontrollschildern
 e) Einstellen von Fahrzeugen, Schiffen und Materialien in
 den Räumen des Staates, pro Tag:
 
-50.–
-30.–
+85.–
 
-50.–
-70.–
+60.–
 
 1. Fahrrad
 –
@@ -313,16 +318,17 @@ ab dem 31. Tag
 vom 1. bis zum 30. Einstellungstag
 
 35.–
-4
-
-Kantonspolizei, Gebühren – V
 
 –
 
 ab dem 31. Tag
 
-551.61
 15.–
+4
+
+Kantonspolizei, Gebühren – V
+
+551.61
 
 6. Anhänger, je nach Grösse
 –
@@ -377,7 +383,7 @@ von
 Telefonkontrollen, gefilmten Einvernahmen, je Stunde
 und Beamten
 
-100.–
+120.–
 
 f)
 g)
@@ -385,27 +391,34 @@ h)
 i)
 j)
 
-50.–
-100.–
-100.–
-100.–
-100.–
+60.–
+120.–
+120.–
+120.–
+120.–
 
-80.–
-50.–
+100.–
+60.–
 
 n) Informatikarbeiten:
 1. Datenrettung, je Stunde und Beamten
 
-100.–
+120.–
 
 2. Datenanalyse, je Stunde und Beamten
 
-100.–
+120.–
 
 3. Datenaufbewahrung, je Einheit von 10 Go
 
-200.–
+240.–
+
+Art. 10
+Verfahren
+Die Gebühren nach den Artikeln 2–9 werden von der Kantonspolizei
+direkt der zuständigen oder ersuchenden Behörde fakturiert und bei dieser
+erhoben.
+1
 
 5
 
@@ -413,18 +426,14 @@ Kantonspolizei, Gebühren – V
 
 551.61
 
-Art. 10
-Verfahren
-1 Die Gebühren nach den Artikeln 2–9 werden von der Kantonspolizei
-direkt der zuständigen oder ersuchenden Behörde fakturiert und bei dieser
-erhoben.
-2
 Die Bestimmungen über die Kosten in Straf-, Zivil- oder
 Verwaltungssachen sind für die gerichtliche Festlegung und das Inkasso
 dieser Auslagen durch die Behörde anwendbar.
 3 Die Gebühren nach den Artikeln 6 Abs. 2 und 7 Abs. 1 werden jedoch
 von der Kantonspolizei direkt den Schuldnern fakturiert und bei diesen
 einkassiert. Die Artikel 14 und 15 sind anwendbar.
+2
+
 C. Dienstleistungen hauptsächlich im Interesse von Privatpersonen
 Art. 11
 
@@ -435,10 +444,10 @@ erhoben:
 Fr.
 
 a) Abgabe eines Arbeitsbuches ARV
-15.–
+17.–
 b) Befreiung von der Pflicht, ein Arbeitsbuch ARV oder
 eine Arbeitgeberkontrolle zu führen
-30.–
+35.–
 c) Bewilligungen an
 private
 Organisationen
@@ -447,13 +456,13 @@ vorübergehende
 Strassenverkehrsoder
 Schifffahrtsbeschränkungen, je nach Ausmass und
 Dauer der Einschränkungen
-100.– bis 800.–
+120.– bis 960.–
 Pro Augenschein
-100.–
+120.–
 d) Erteilen von Ausweisen in dringlichen Fällen ausserhalb
 der Öffnungszeiten des Amtes für Strassenverkehr und
 Schifffahrt
-100.–
+120.–
 e) Erteilen einer Sonderbewilligung in dringlichen Fällen
 für eine Fahrt am Sonntag, Feiertag oder für eine
 Nachtfahrt, ausserhalb der Öffnungszeiten des Amtes
@@ -466,20 +475,21 @@ Stellungnahmen
 der
 Kantonspolizei im Interesse von Privatpersonen, je nach
 Dringlichkeit der Arbeit
-30.– bis 500.–
+35.– bis 600.–
 Art. 12
 Spezialdienste
 1 Für die nachstehenden besonderen Dienste werden folgende Gebühren
 erhoben:
+Fr.
+
+a) Verkehrsdienst ohne oder mit eingeschränktem
+Ordnungsdienst bei Veranstaltungen (Umzüge, Rennen,
 6
 
 Kantonspolizei, Gebühren – V
 
 551.61
-Fr.
 
-a) Verkehrsdienst ohne oder mit eingeschränktem
-Ordnungsdienst bei Veranstaltungen (Umzüge, Rennen,
 gewerbliche, sportliche oder kulturelle Anlässe, Feste,
 Versammlungen usw.), je Stunde und Beamten
 Artikel 1 Abs. 2 ist anwendbar, wenn aufwändige
@@ -496,13 +506,13 @@ ausserdienstliche Anlässe sind gebührenfrei.
 b) Begleitung von Spezialtransporten im Sinne der
 Strassenverkehrsgesetzgebung, je Stunde und Beamten
 
-80.–
+100.–
 
-80.–
+100.–
 
 c) Begleitung von Geldtransporten, je Stunde und Beamten
 
-100.–
+120.–
 
 d) Tauchereinsatz, je Stunde und Beamten
 e) Einsatz eines Polizeihundes mit Führer, ab dem 4. Tag,
@@ -514,20 +524,17 @@ g) Einsatz von Beamten für Such- und Rettungsaktionen
 zugunsten von Personen, ab dem 4. Tag, bei grobem
 Verschulden ab dem 1. Tag, je Stunde und Beamten
 
-100.–
+120.–
 
 h) Beherbergung eines Hundes, pauschal
 
+120.–
+120.–
 100.–
-100.–
-80.–
 20.–
 
 i) Abschleppen eines Fahrzeuges:
 1. am Tag
-
-200.–
-
 2. in der Nacht
 j) Kontrolle
 von
@@ -537,14 +544,21 @@ bei
 grenzüberschreitenden Leerflügen einen Flugplatz auf
 freiburgischem Kantonsgebiet benützen:
 
-250.–
+240.–
+300.–
 
 1. für die Kontrolle der Ausweispapiere, pauschal
+85.–
 2. für die Kontrolle der Ausweispapiere und die
 Zollkontrolle, pauschal
+120.–
+k) Übrige besondere Dienste, die hauptsächlich im
+Interesse von Privatpersonen erbracht werden, je Stunde
+und Beamten, Spezialisten oder zivilen Mitarbeiter
+100.– bis 120.–
+2 Bei besonderen Gefahren oder besonders schwierigen Arbeiten können
 
-70.–
-100.–
+die Gebühren nach Absatz 1 bis zum doppelten Betrag erhöht werden.
 
 7
 
@@ -552,25 +566,15 @@ Kantonspolizei, Gebühren – V
 
 551.61
 
-k) Übrige besondere Dienste, die hauptsächlich im
-Interesse von Privatpersonen erbracht werden, je Stunde
-und Beamten, Spezialisten oder zivilen Mitarbeiter
-80.– bis 100.–
-2 Bei besonderen Gefahren oder besonders schwierigen Arbeiten können
-die Gebühren nach Absatz 1 bis zum doppelten Betrag erhöht werden.
 Art. 13
-
 Alarme
-
 1 Für Alarmanschlüsse bei der Kantonspolizei werden folgende Gebühren
-
 erhoben:
-
 Fr.
 
 a) einmalige Anschlussgebühr
 
-620.–
+700.–
 
 b) Monatsabonnement
 75.–
@@ -589,8 +593,8 @@ a) 1. Fehlalarm während eines Jahres
 b) jeder weitere Fehlalarm
 innerhalb eines Kalenderjahres
 
-100.–
-300.–
+120.–
+360.–
 
 Art. 14
 Verfahren
@@ -606,12 +610,6 @@ Ermässigung und Erlass
 Die Gebühren können von der Sicherheits- und Justizdirektion in den im
 Gesetz über die Verwaltungsrechtspflege vorgesehenen Fällen von Amtes
 wegen oder auf Antrag ermässigt oder erlassen werden.
-8
-
-Kantonspolizei, Gebühren – V
-
-551.61
-
 D. Schlussbestimmungen
 Art. 16
 
@@ -619,7 +617,13 @@ Aufhebung bisherigen Rechts
 
 Der Beschluss vom 22. Dezember 1987 über die Gebühren der
 Kantonspolizei (SGF 551.61) wird aufgehoben.
+8
+
+Kantonspolizei, Gebühren – V
+
 Art. 17
+
+551.61
 
 Inkrafttreten
 
