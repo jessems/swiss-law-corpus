@@ -1,21 +1,21 @@
 ---
 jurisdiction: "SZ"
 number: "312.421"
-title: "Vollzugsverordnung zur Veterinärverordnung"
+title: "Veterinärverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/82026/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82030/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16642"
 format: "pdf-layout"
 ---
 
-# Vollzugsverordnung zur Veterinärverordnung[^1]
+# Veterinärverordnung (VetV)[^1]
 
 (Vom 14. Februar 2012)
 
 Der Regierungsrat des Kantons Schwyz,
 
-gestützt auf § 46 Abs. 1 der Veterinärverordnung vom 26. Oktober 2011,[^2]
+gestützt auf § 46 Abs. 1 des Veterinärgesetzes vom 26. Oktober 2011,[^2]
 
 beschliesst:
 
@@ -138,10 +138,10 @@ Mit Inkrafttreten dieser Verordnung werden aufgehoben:
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 23-26.
+[^1]: GS 23-26 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SRSZ 312.420.
 [^3]: SR 910.91.
 [^4]: SR 910.13.
 [^5]: SRSZ 312.421; GS 18-212.
 [^6]: SRSZ 582.312; GS 19-270.
-[^7]: Abl 2012 533.
+[^7]: Abl 2012 533; Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
