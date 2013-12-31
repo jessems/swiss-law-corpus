@@ -1,15 +1,15 @@
 ---
 jurisdiction: "SZ"
 number: "364.110"
-title: "Verordnung zum Bundesgesetz über die Arbeitsvermittlung und zum Bundesgesetz über die Arbeitslosenversicherung"
+title: "Einführungsgesetz zum Arbeitsvermittlungsgesetz und zum Arbeitslosenversicherungsgesetz"
 lang: "de"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/83774/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83780/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16965"
 format: "pdf-layout"
 ---
 
-# Verordnung zum Bundesgesetz über die Arbeitsvermittlung und zum Bundesgesetz über die Arbeitslosenversicherung[^1]
+# Einführungsgesetz zum Arbeitsvermittlungsgesetz und zum Arbeitslosenversicherungsgesetz[^1]
 
 (Vom 12. September 1991)
 
@@ -23,7 +23,7 @@ beschliesst:
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Diese Verordnung regelt die Durchführung der Bundesgesetzgebung über die Arbeitsvermittlung und die Arbeitslosenversicherung.
+<sup>1</sup> Dieses Gesetz regelt die Durchführung der Bundesgesetzgebung über die Arbeitsvermittlung und die Arbeitslosenversicherung.
 
 <sup>2</sup> Der Regierungsrat bezeichnet das für den Vollzug zuständige Departement.
 
@@ -110,7 +110,7 @@ Die Kosten der Arbeitslosenversicherung gehen im Rahmen der bundesrechtlichen Vo
 
 ###### § 12 Vollzug
 
-<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieser Verordnung notwendigen Ausführungsbestimmungen.
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes notwendigen Ausführungsbestimmungen.
 
 <sup>2</sup> Das KIGA ist für den Vollzug zuständig, soweit nichts anderes vorgesehen ist.
 
@@ -122,22 +122,22 @@ Kantonale Rekursbehörde im Sinne von Art. 101 AVIG ist das Verwaltungsgericht.
 
 ###### § 14 Aufhebung früherer Erlasse
 
-Mit Inkrafttreten dieser Verordnung werden aufgehoben:
+Mit Inkrafttreten dieses Erlasses werden aufgehoben:
 
 - 1. Verordnung zum Bundesgesetz über die Arbeitsvermittlung vom 5. Dezember 1975.[^11]
 - 2. Verordnung zum Bundesgesetz über die Arbeitslosenversicherung vom 5. Dezember 1975.[^12]
 
-###### § 15 Referendum
+###### § 15[^13] Referendum, Publikation, Inkrafttreten
 
-Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung unterstellt.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-###### § 16 Veröffentlichung, Inkrafttreten
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^14]
 
-<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^13]
+###### § 16[^15]
 
-[^1]: GS 18-149 mit Änderung vom 26. Februar 1997 (Abl 1997 341).
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 18-149 mit Änderungen vom 26. Februar 1997 (Abl 1997 341) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SR 823.11.
 [^3]: SR 837.0.
 [^4]: Abs. 2 in der Fassung vom 26. Februar 1997; in Kraft getreten am 1. Januar 1998 (Abl 1998 68).
@@ -149,4 +149,6 @@ Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kanto
 [^10]: Fassung vom 26. Februar 1997.
 [^11]: GS 16-733.
 [^12]: GS 16-737.
-[^13]: Am 1. Januar 1992 in Kraft getreten (Abl 1991 1455).
+[^13]: Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
+[^14]: Am 1. Januar 1992 in Kraft getreten (Abl 1991 1455); Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^15]: Aufgehoben am 17. Dezember 2013.
