@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/735"
 title: "Ordonnance du 26 novembre 2003 sur le marché des ufs (Ordonnance sur les ufs, OO)"
 short: "OO"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/735/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-735-20120101-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/735/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-735-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le marché des œufs
 916.371
 
 (Ordonnance sur les œufs, OO)
-du 26 novembre 2003 (Etat le 1er janvier 2012)
+du 26 novembre 2003 (Etat le 1er janvier 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture (LAgr)1,
@@ -72,7 +72,7 @@ RS 916.01
 916.371
 Art. 4
 
-Agriculture
+Production agricole
 
 Trafic de marché5
 
@@ -131,13 +131,14 @@ Nouvelle teneur selon le ch. 58 de l’annexe 4 à l’O du 1er nov. 2006 sur le
 en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 RS 631.0
 RS 631.01
-Nouvelle teneur selon le ch. I de l’O du 23 juin 2004 (RO 2004 3061).
+Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er juil. 2004
+(RO 2004 3061).
 Le tarif d’usage peut être obtenu auprès de la Direction générale des douanes,
 Monbijoustrasse 40, 3003 Berne.
 
 916.371
 
-Marché des œufs
+O sur les œufs
 
 3 La mise en œuvre de ces dispositions est régie par la législation sur les denrées
 
@@ -169,50 +170,7 @@ d’attribution. Il publie la campagne dans la Feuille officielle suisse du comm
 4 Les contributions ne doivent pas dépasser un tiers de la valeur marchande que le
 
 produit agricole possède au début de la campagne.
-Art. 8
-
-Contribution à l’investissement
-
-1 Sur demande, les producteurs ayant droit à des paiements directs conformément à
-
-l’art. 2 de l’ordonnance du 7 décembre 1998 sur les paiements directs (OPD)13, et
-satisfaisant aux exigences prévues au titre 3a de ladite ordonnance, touchent une
-contribution à l’investissement pour la transformation ou la construction d’un poulailler. Cette contribution est allouée uniquement pour les poulaillers destinés aux
-poules pondeuses, poulettes, jeunes coqs et poussins (à l’exception des poulets de
-chair), ainsi qu’aux poules et coqs d’élevage (souches ponte et engraissement).14
-2 Les producteurs ne touchent pas de contribution à l’investissement si la capacité du
-
-poulailler est inférieure à une unité de gros bétail (UGB) et si un crédit d’investissement a été accordé pour sa transformation ou sa construction, conformément à
-l’ordonnance du 7 décembre 1998 sur les améliorations structurelles15.
-3 La contribution à l’investissement s’élève à 600 francs par UGB, mais équivaut au
-
-maximum à la moitié des coûts de construction.
-
-12
-13
-14
-15
-
-Nouvelle teneur selon le ch. 58 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RO 2007 1469).
-RS 910.13
-Nouvelle teneur selon le ch. I de l’O du 23 juin 2004 (RO 2004 3061).
-RS 913.1
-
-3
-
-916.371
-
-Agriculture
-
-4 La demande doit être présentée à l’office avant le début des travaux de construc-
-
-tion au moyen du formulaire prévu à cet effet et comporter les indications utiles. A
-partir du 1er octobre 2006, il ne sera plus possible de présenter des demandes.
-5 L’office verse 50 % de la contribution à l’investissement avant le début des travaux
-
-de construction et 50 % après l’achèvement du projet. Le requérant doit prouver à
-l’office, par une attestation écrite de l’autorité communale compétente, que les travaux de construction ont commencé et que le projet est achevé.
+Art. 813
 
 Section 5
 
@@ -224,33 +182,45 @@ Exécution
 
 L’office est chargé de l’exécution de la présente ordonnance, dans la mesure où
 celle-ci n’en dispose pas autrement.
-Art. 1016
+Art. 1014
 Art. 11
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 7 décembre 1998 sur le marché des œufs17 est abrogée.
+L’ordonnance du 7 décembre 1998 sur le marché des œufs15 est abrogée.
+
+12
+13
+14
+15
+
+Nouvelle teneur selon le ch. 58 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+Abrogé par le ch. 13 de l’annexe 9 à l’O du 23 oct. 2013 sur les paiements directs, avec
+effet au 1er janv. 2014 (RO 2013 4145).
+Abrogés par le ch. IV 73 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[RO 1999 126, 2001 2513, 2002 2841]
+
+3
+
+916.371
 Art. 12
+
+Production agricole
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-16
-17
-
 4
 
-Abrogés par le ch. IV 73 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-[RO 1999 126, 2001 2513, 2002 2841]
-
-Marché des œufs
+O sur les œufs
 
 916.371
-Annexe18
+Annexe16
 
-18
+16
 
 Abrogée par le ch. 9 de l’annexe 7 à l’O du 26 oct. 2011 sur les produits agricoles, avec
 effet au 1er janv. 2012 (RO 2011 5325).
@@ -261,4 +231,4 @@ effet au 1er janv. 2012 (RO 2011 5325).
 
 6
 
-Agriculture
+Production agricole
