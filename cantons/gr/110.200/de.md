@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "110.200"
 title: "Gesetz über Einteilung des Kantons Graubünden in Bezirke und Kreise"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/50610/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/50613/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9558"
 format: "pdf"
 ---
@@ -57,7 +57,7 @@ B vom 27. Mai 2008, 67; GRP 2008/2009, 69; am 1. Januar 2009 in Kraft getreten.
 am 1. Januar 2009 in Kraft getreten.
 5) Feldis/Veulden, Scheid, Trans und Tumegl/Tomils zur Gemeinde Tomils vereinigt; GRB vom 28. August 2008; B vom 27. Mai 2008, 49; GRP 2008/2009, 76;
 am 1. Januar 2009 in Kraft getreten.
-01.01.2013
+01.01.2014
 
 1
 
@@ -104,7 +104,7 @@ Dezember 2008; B vom 19. August 2008, 533; GRP 2008/2009, 424; am 1. Januar 2009
 
 2
 
-01.01.2013
+01.01.2014
 
 Gesetz über Einteilung des Kantons Graubünden in Bezirke und Kreise
 
@@ -164,7 +164,7 @@ Kraft getreten.
 8) Fuldera, Lü, Müstair, Sta. Maria V.M., Tschierv und Valchava zur Gemeinde Val
 Müstair vereinigt; GRB vom 28. August 2008; B vom 3. Juni 2008, 167; GRP
 2008/2009, 78; am 1. Januar 2009 in Kraft getreten.
-01.01.2013
+01.01.2014
 
 3
 
@@ -232,7 +232,7 @@ vereinigt; GRB vom 11. Februar 2009; B vom 4. November 2009, 895; GRP
 
 4
 
-01.01.2013
+01.01.2014
 
 Gesetz über Einteilung des Kantons Graubünden in Bezirke und Kreise
 3.
@@ -263,7 +263,7 @@ am 1. Januar 2009 in Kraft getreten.
 5) Praden und Tschiertschen zur Gemeinde Tschiertschen-Praden vereinigt; GRB
 vom 9. Dezember 2008; B vom 9. September 2008, 681; GRP 2008/2009, 430;
 am 1. Januar 2009 in Kraft getreten.
-01.01.2013
+01.01.2014
 
 5
 
@@ -328,7 +328,7 @@ GRB vom 1. September 2006; B vom 30. Mai 2006, 331; GRP 2006/2007, 272
 
 6
 
-01.01.2013
+01.01.2014
 
 Gesetz über Einteilung des Kantons Graubünden in Bezirke und Kreise
 
@@ -337,7 +337,6 @@ Gesetz über Einteilung des Kantons Graubünden in Bezirke und Kreise
 
 XI.
 1.
-2.
 
 110.200
 
@@ -348,16 +347,12 @@ Valzeina 4).
 Bezirk Surselva umfassend:
 Kreis Disentis mit den Gemeinden Breil/Brigels, Disentis/Mustér,
 Medel (Lucmagn), Schlans 5), Sumvitg, Tujetsch und Trun 6);
-Kreis Ilanz mit den Gemeinden Castrisch, Falera, Flond 7), Ilanz,
-Laax, Ladir, Luven, Pitasch, Riein, Ruschein, Sagogn, Schluein,
-Schnaus, Sevgein, Valendas 8) und Versam 9);
 
 1) Grüsch, Fanas und Valzeina zur Gemeinde Grüsch vereinigt; GRB vom 7.
 
 Dezember 2010; B vom 24. August 2010, 401; GRP 2010/2011, 372; am 1.
 Januar 2011 in Kraft getreten
-2)
-Grüsch, Fanas und Valzeina zur Gemeinde Grüsch vereinigt; GRB vom 7.
+2) Grüsch, Fanas und Valzeina zur Gemeinde Grüsch vereinigt; GRB vom 7.
 Dezember 2010; B vom 24. August 2010, 401; GRP 2010/2011, 372; am 1.
 Januar 2011 in Kraft getreten
 3) Seewis im Prättigau
@@ -370,16 +365,7 @@ getreten
 6) Schlans und Trun zur Gemeinde Trun vereinigt; GRB vom 7. Dezember 2011;
 B vom 9. August 2011, 931; GRP 2011/2012, 462; am 1. Januar 2012 in Kraft
 getreten
-7) Flond und Surcuolm zur Gemeinde Mundaun vereinigt; GRB vom 9. Dezember
-2008; B vom 19. August 2008, 547; GRP 2008/2009, 426; am 1. Januar 2009 in
-Kraft getreten.
-8) Safien, Tenna, Valendas und Versam zur Gemeinde Safiental vereinigt; GRB
-vom 23. Oktober 2012; B vom 3. Juli 2012, 613; GRP 2012/2013, 249; am 1.
-Januar 2013 in Kraft getreten.
-9) Safien, Tenna, Valendas und Versam zur Gemeinde Safiental vereinigt; GRB
-vom 23. Oktober 2012; B vom 3. Juli 2012, 613; GRP 2012/2013, 249; am 1.
-Januar 2013 in Kraft getreten.
-01.01.2013
+01.01.2014
 
 7
 
@@ -387,18 +373,73 @@ Januar 2013 in Kraft getreten.
 
 Gesetz über Einteilung des Kantons Graubünden in Bezirke und Kreise
 
+2.
+
+Kreis Ilanz mit den Gemeinden Castrisch 1), Falera, Flond 2), Ilanz 3),
+Laax, Ladir 4), Luven 5), Pitasch 6), Riein 7), Ruschein 8), Sagogn,
+Schluein, Schnaus 9), Sevgein 10), Valendas 11) und Versam 12);
+
+1) Castrisch, Duvin, Ilanz, Ladir, Luven, Pigniu, Pitasch, Riein, Rueun, Ruschein,
+
+Schnaus, Sevgein und Siat zur Gemeinde Ilanz/Glion vereinigt; GRB vom 21.
+Oktober 2013; B vom 18. Juni 2013, 135; GRP 2013/2014, 203; am 1. Januar
+2014 in Kraft getreten.
+2) Flond und Surcuolm zur Gemeinde Mundaun vereinigt; GRB vom 9. Dezember
+2008; B vom 19. August 2008, 547; GRP 2008/2009, 426; am 1. Januar 2009 in
+Kraft getreten.
+3) Castrisch, Duvin, Ilanz, Ladir, Luven, Pigniu, Pitasch, Riein, Rueun, Ruschein,
+Schnaus, Sevgein und Siat zur Gemeinde Ilanz/Glion vereinigt; GRB vom 21.
+Oktober 2013; B vom 18. Juni 2013, 135; GRP 2013/2014, 203; am 1. Januar
+2014 in Kraft getreten.
+4) Castrisch, Duvin, Ilanz, Ladir, Luven, Pigniu, Pitasch, Riein, Rueun, Ruschein,
+Schnaus, Sevgein und Siat zur Gemeinde Ilanz/Glion vereinigt; GRB vom 21.
+Oktober 2013; B vom 18. Juni 2013, 135; GRP 2013/2014, 203; am 1. Januar
+2014 in Kraft getreten.
+5) Castrisch, Duvin, Ilanz, Ladir, Luven, Pigniu, Pitasch, Riein, Rueun, Ruschein,
+Schnaus, Sevgein und Siat zur Gemeinde Ilanz/Glion vereinigt; GRB vom 21.
+Oktober 2013; B vom 18. Juni 2013, 135; GRP 2013/2014, 203; am 1. Januar
+2014 in Kraft getreten.
+6) Castrisch, Duvin, Ilanz, Ladir, Luven, Pigniu, Pitasch, Riein, Rueun, Ruschein,
+Schnaus, Sevgein und Siat zur Gemeinde Ilanz/Glion vereinigt; GRB vom 21.
+Oktober 2013; B vom 18. Juni 2013, 135; GRP 2013/2014, 203; am 1. Januar
+2014 in Kraft getreten.
+7) Castrisch, Duvin, Ilanz, Ladir, Luven, Pigniu, Pitasch, Riein, Rueun, Ruschein,
+Schnaus, Sevgein und Siat zur Gemeinde Ilanz/Glion vereinigt; GRB vom 21.
+Oktober 2013; B vom 18. Juni 2013, 135; GRP 2013/2014, 203; am 1. Januar
+2014 in Kraft getreten.
+8) Castrisch, Duvin, Ilanz, Ladir, Luven, Pigniu, Pitasch, Riein, Rueun, Ruschein,
+Schnaus, Sevgein und Siat zur Gemeinde Ilanz/Glion vereinigt; GRB vom 21.
+Oktober 2013; B vom 18. Juni 2013, 135; GRP 2013/2014, 203; am 1. Januar
+2014 in Kraft getreten.
+9) Castrisch, Duvin, Ilanz, Ladir, Luven, Pigniu, Pitasch, Riein, Rueun, Ruschein,
+Schnaus, Sevgein und Siat zur Gemeinde Ilanz/Glion vereinigt; GRB vom 21.
+Oktober 2013; B vom 18. Juni 2013, 135; GRP 2013/2014, 203; am 1. Januar
+2014 in Kraft getreten.
+10) Castrisch, Duvin, Ilanz, Ladir, Luven, Pigniu, Pitasch, Riein, Rueun, Ruschein,
+Schnaus, Sevgein und Siat zur Gemeinde Ilanz/Glion vereinigt; GRB vom 21.
+Oktober 2013; B vom 18. Juni 2013, 135; GRP 2013/2014, 203; am 1. Januar
+2014 in Kraft getreten.
+11) Safien, Tenna, Valendas und Versam zur Gemeinde Safiental vereinigt; GRB
+vom 23. Oktober 2012; B vom 3. Juli 2012, 613; GRP 2012/2013, 249; am 1.
+Januar 2013 in Kraft getreten.
+12) Safien, Tenna, Valendas und Versam zur Gemeinde Safiental vereinigt; GRB
+vom 23. Oktober 2012; B vom 3. Juli 2012, 613; GRP 2012/2013, 249; am 1.
+Januar 2013 in Kraft getreten.
+
+8
+
+01.01.2014
+
+Gesetz über Einteilung des Kantons Graubünden in Bezirke und Kreise
+
 3.
 
-4.
-5.
+110.200
 
 Kreis Lumnezia/Lugnez mit den Gemeinden Camuns 1), Cumbel 2),
-Duvin, Degen 3), Lumbrein 4), Morissen 5), St. Martin, Surcasti 6),
-Surcuolm 7), Tersnaus 8), Uors-Peiden 9), Vals, Vignogn 10), Vella 11)
-und Vrin 12);
-Kreis Ruis mit den Gemeinden Andiast, Obersaxen, Pigniu, Rueun,
-Siat und Waltensburg/Vuorz;
-Kreis Safien mit den Gemeinden Safien 13) und Tenna 14).
+Duvin 3), Degen 4), Lumbrein 5), Morissen 6), St. Martin, Surcasti 7),
+Surcasti 7), Surcuolm 8), Tersnaus 9), Uors-Peiden 10), Vals,
+Vignogn 11), Vella 12) und Vrin 13);
 
 1) Camuns, Surcasti, Tersnaus und Uors-Peiden zur Gemeinde Suraua vereinigt;
 
@@ -407,53 +448,59 @@ GRB vom 27. November 2001; B vom 11. September 2001, 407; GRP
 2) Cumbel, Degen, Lumbrein, Morissen, Suraua, Vignogn, Vella und Vrin zur
 Gemeinde Lumnezia vereinigt; GRB vom 5. Dezember 2012; B vom 28.
 August 2012, 667; GRP 2012/2013, 505; am 1. Januar 2013 in Kraft getreten.
-3) Cumbel, Degen, Lumbrein, Morissen, Suraua, Vignogn, Vella und Vrin zur
-Gemeinde Lumnezia vereinigt; GRB vom 5. Dezember 2012; B vom 28.
-August 2012, 667; GRP 2012/2013, 505; am 1. Januar 2013 in Kraft getreten.
+3) Castrisch, Duvin, Ilanz, Ladir, Luven, Pigniu, Pitasch, Riein, Rueun, Ruschein,
+Schnaus, Sevgein und Siat zur Gemeinde Ilanz/Glion vereinigt; GRB vom 21.
+Oktober 2013; B vom 18. Juni 2013, 135; GRP 2013/2014, 203; am 1. Januar
+2014 in Kraft getreten.
 4) Cumbel, Degen, Lumbrein, Morissen, Suraua, Vignogn, Vella und Vrin zur
 Gemeinde Lumnezia vereinigt; GRB vom 5. Dezember 2012; B vom 28.
 August 2012, 667; GRP 2012/2013, 505; am 1. Januar 2013 in Kraft getreten.
 5) Cumbel, Degen, Lumbrein, Morissen, Suraua, Vignogn, Vella und Vrin zur
 Gemeinde Lumnezia vereinigt; GRB vom 5. Dezember 2012; B vom 28.
 August 2012, 667; GRP 2012/2013, 505; am 1. Januar 2013 in Kraft getreten.
-6) Camuns, Surcasti, Tersnaus und Uors-Peiden zur Gemeinde Suraua vereinigt;
-siehe FN zu Camuns
-7)
-Flond und Surcuolm zur Gemeinde Mundaun vereinigt; GRB vom 9. Dezember
-2008; B vom 19. August 2008, 547; GRP 2008/2009, 426; am 1. Januar 2009 in
-Kraft getreten.
-8) Camuns, Surcasti, Tersnaus und Uors-Peiden zur Gemeinde Suraua vereinigt;
-siehe FN zu Camuns
-9) Camuns, Surcasti, Tersnaus und Uors-Peiden zur Gemeinde Suraua vereinigt;
-siehe FN zu Camuns
-10) Cumbel, Degen, Lumbrein, Morissen, Suraua, Vignogn, Vella und Vrin zur
+6) Cumbel, Degen, Lumbrein, Morissen, Suraua, Vignogn, Vella und Vrin zur
 Gemeinde Lumnezia vereinigt; GRB vom 5. Dezember 2012; B vom 28.
 August 2012, 667; GRP 2012/2013, 505; am 1. Januar 2013 in Kraft getreten.
+7) Camuns, Surcasti, Tersnaus und Uors-Peiden zur Gemeinde Suraua vereinigt;
+siehe FN zu Camuns
+8) Flond und Surcuolm zur Gemeinde Mundaun vereinigt; GRB vom 9. Dezember
+2008; B vom 19. August 2008, 547; GRP 2008/2009, 426; am 1. Januar 2009 in
+Kraft getreten.
+9) Camuns, Surcasti, Tersnaus und Uors-Peiden zur Gemeinde Suraua vereinigt;
+siehe FN zu Camuns
+10) Camuns, Surcasti, Tersnaus und Uors-Peiden zur Gemeinde Suraua vereinigt;
+siehe FN zu Camuns
 11) Cumbel, Degen, Lumbrein, Morissen, Suraua, Vignogn, Vella und Vrin zur
 Gemeinde Lumnezia vereinigt; GRB vom 5. Dezember 2012; B vom 28.
 August 2012, 667; GRP 2012/2013, 505; am 1. Januar 2013 in Kraft getreten.
 12) Cumbel, Degen, Lumbrein, Morissen, Suraua, Vignogn, Vella und Vrin zur
 Gemeinde Lumnezia vereinigt; GRB vom 5. Dezember 2012; B vom 28.
 August 2012, 667; GRP 2012/2013, 505; am 1. Januar 2013 in Kraft getreten.
-13) Safien, Tenna, Valendas und Versam zur Gemeinde Safiental vereinigt; GRB
-vom 23. Oktober 2012; B vom 3. Juli 2012, 613; GRP 2012/2013, 249; am 1.
-Januar 2013 in Kraft getreten.
-14) Safien, Tenna, Valendas und Versam zur Gemeinde Safiental vereinigt; GRB
-vom 23. Oktober 2012; B vom 3. Juli 2012, 613; GRP 2012/2013, 249; am 1.
-Januar 2013 in Kraft getreten.
+13) Cumbel, Degen, Lumbrein, Morissen, Suraua, Vignogn, Vella und Vrin zur
+Gemeinde Lumnezia vereinigt; GRB vom 5. Dezember 2012; B vom 28.
+August 2012, 667; GRP 2012/2013, 505; am 1. Januar 2013 in Kraft getreten.
+01.01.2014
 
-8
-
-01.01.2013
-
-Gesetz über Einteilung des Kantons Graubünden in Bezirke und Kreise
+9
 
 110.200
 
+Gesetz über Einteilung des Kantons Graubünden in Bezirke und Kreise
+
+4.
+5.
+
+Änderungen
+
+Bezirkshauptort
+
+Kreis Ruis mit den Gemeinden Andiast, Obersaxen, Pigniu 1),
+Rueun 2), Siat 3) und Waltensburg/Vuorz;
+Kreis Safien mit den Gemeinden Safien 4) und Tenna 5).
+
 Art. 2
 1
-Die Vorschriften des kantonalen Gemeindegesetzes 1) über die Einge- Änderungen
-meindung und über die Festsetzung und Änderung von Gemeindegrenzen
+Die Vorschriften des kantonalen Gemeindegesetzes 6) über die Eingemeindung und über die Festsetzung und Änderung von Gemeindegrenzen
 finden sinngemäss auf die zum gleichen Bezirk gehörenden Kreise Anwendung.
 2
 Die Festsetzung und Änderung von Gemeinde- und Kreisgrenzen gilt
@@ -463,8 +510,7 @@ ohne weiteres auch für den Bezirk.
 Gesetzes erfolgen.
 Art. 3
 1
-Die Bezirke sind befugt, ihren Hauptort mittels Volksabstimmung zu be- Bezirkshauptort
-zeichnen. Wenn mindestens 10 Prozent aller Bezirksgemeinden es verlangen, muss eine Volksabstimmung durchgeführt werden.
+Die Bezirke sind befugt, ihren Hauptort mittels Volksabstimmung zu bezeichnen. Wenn mindestens 10 Prozent aller Bezirksgemeinden es verlangen, muss eine Volksabstimmung durchgeführt werden.
 2
 Das Gesamtgericht legt fest, in welcher Gemeinde die Verwaltung des
 Bezirksgerichtes geführt wird.
@@ -472,14 +518,43 @@ Bezirksgerichtes geführt wird.
 Wird auf die Bestimmung eines Hauptortes gemäss Absatz 1 verzichtet,
 ist jene Gemeinde Hauptort, in der die Verwaltung des Bezirksgerichtes
 geführt wird.
+
+1) Castrisch, Duvin, Ilanz, Ladir, Luven, Pigniu, Pitasch, Riein, Rueun, Ruschein,
+
+Schnaus, Sevgein und Siat zur Gemeinde Ilanz/Glion vereinigt; GRB vom 21.
+Oktober 2013; B vom 18. Juni 2013, 135; GRP 2013/2014, 203; am 1. Januar
+2014 in Kraft getreten.
+2) Castrisch, Duvin, Ilanz, Ladir, Luven, Pigniu, Pitasch, Riein, Rueun, Ruschein,
+Schnaus, Sevgein und Siat zur Gemeinde Ilanz/Glion vereinigt; GRB vom 21.
+Oktober 2013; B vom 18. Juni 2013, 135; GRP 2013/2014, 203; am 1. Januar
+2014 in Kraft getreten.
+3) Castrisch, Duvin, Ilanz, Ladir, Luven, Pigniu, Pitasch, Riein, Rueun, Ruschein,
+Schnaus, Sevgein und Siat zur Gemeinde Ilanz/Glion vereinigt; GRB vom 21.
+Oktober 2013; B vom 18. Juni 2013, 135; GRP 2013/2014, 203; am 1. Januar
+2014 in Kraft getreten.
+4) Safien, Tenna, Valendas und Versam zur Gemeinde Safiental vereinigt; GRB
+vom 23. Oktober 2012; B vom 3. Juli 2012, 613; GRP 2012/2013, 249; am 1.
+Januar 2013 in Kraft getreten.
+5) Safien, Tenna, Valendas und Versam zur Gemeinde Safiental vereinigt; GRB
+vom 23. Oktober 2012; B vom 3. Juli 2012, 613; GRP 2012/2013, 249; am 1.
+Januar 2013 in Kraft getreten.
+6) BR 175.050
+
+10
+
+01.01.2014
+
+Gesetz über Einteilung des Kantons Graubünden in Bezirke und Kreise
+
+110.200
+
 Art. 4
 Mit dem In-Kraft-Treten dieses Gesetzes wird das gleichnamige Gesetz Aufhebung
 bisherigen Rechts
-vom 1. April 1851 2) aufgehoben.
+vom 1. April 1851 1) aufgehoben.
 
-1) BR 175.050
-2) aRB 17 und Änderungen gemäss Sachwortregister BR
+1) aRB 17 und Änderungen gemäss Sachwortregister BR
 
-01.01.2013
+01.01.2014
 
-9
+11
