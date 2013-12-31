@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/352"
 title: "Ordonnance de l'OFROU du 22 mai 2008 concernant l'ordonnance sur le contrôle de la circulation routière (OOCCR-OFROU)"
 short: "OOCCR-OFROU"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/352/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-352-20130101-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/352/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-352-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ la circulation routière
 741.013.1
 
 (OOCCR-OFROU)
-du 22 mai 2008 (Etat le 1er janvier 2013)
+du 22 mai 2008 (Etat le 1er janvier 2014)
 
 L’Office fédéral des routes (OFROU),
 en accord avec la Direction générale des douanes, l’Institut fédéral de métrologie1
@@ -227,21 +227,55 @@ en cas de contrôles de vitesse par tronçon:
 2. 6 km/h pour une valeur mesurée de 101 à 150 km/h,
 3. 7 km/h pour une valeur mesurée à partir de 151 km/h;
 
-g.
+g.6 en cas de contrôles par véhicule-suiveur avec un cinémomètre vidéo autorisé
+à cet effet et d’évaluation automatique de la mesure au moyen d’un logiciel
+approuvé: marge de sécurité automatique, non influençable par le personnel
+chargé des contrôles et de l’évaluation, conformément au certificat d’approbation de l’Institut fédéral de métrologie;
+h.7 en cas de contrôles par véhicule-suiveur autres que ceux définis à la let. g:
+valeurs indiquées au tableau de l’annexe 1;
+i.8
 
-en cas de contrôles par véhicule-suiveur, les valeurs indiquées au tableau de
-l’annexe 1 et en cas de mesures de vitesse effectuées au moyen d’un véhicule-suiveur sans système calibré:
+en cas de mesures de vitesse effectuées au moyen d’un véhicule-suiveur sans
+système calibré, les marges de sécurité suivantes:
 1. 15 km/h pour une valeur mesurée inférieure ou égale à 100 km/h,
-2. 15 % pour une valeur mesurée à partir de 101 km/h,
-3. ou une marge fixée par l’Institut fédéral de métrologie dans des cas particuliers.
+2. 15 % pour une valeur mesurée à partir de 101 km/h, ou
+3. une marge fixée par l’Institut fédéral de métrologie dans des cas particuliers;
+
+j.9
+
+en cas de calculs de vitesse sur la base d’un procédé approuvé de mesures de
+distance entre les véhicules:
+1. 5 km/h pour une valeur mesurée inférieure ou égale à 100 km/h,
+2. 6 km/h pour une valeur mesurée de 101 à 150 km/h,
+3. 7 km/h pour une valeur mesurée à partir de 151 km/h.
 
 2 Pour les enregistrements de tachygraphes et d’enregistreurs de fin de parcours ainsi
 
 que d’enregistreurs de données, il convient de déduire de la vitesse enregistrée:
+6
+7
+8
+9
+
+4
+
+Nouvelle teneur selon le ch. I de l’O de l’OFROU du 3 déc. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 4675).
+Introduite par le ch. I de l’O de l’OFROU du 3 déc. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 4675).
+Introduite par le ch. I de l’O de l’OFROU du 3 déc. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 4675).
+Introduite par le ch. I de l’O de l’OFROU du 3 déc. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 4675).
+
+Contrôle de la circulation routière. O de l’OFROU
+
+741.013.1
+
 a.
 
 10 km/h, s’il s’agit de tachygraphes analogiques (art. 100, al. 1, let. b, de l’O
-du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers, OETV6) et d’enregistreurs de fin de parcours analogiques;
+du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers, OETV10) et d’enregistreurs de fin de parcours analogiques;
 
 b.
 
@@ -256,11 +290,6 @@ c.
 
 combinaison avec des détecteurs à boucle à induction non homologué, il convient de
 déduire de la vitesse mesurée:
-
-6
-
-4
-
 a.
 
 5 km/h pour une valeur mesurée inférieure ou égale à 50 km/h;
@@ -269,13 +298,7 @@ b.
 
 10 % pour une valeur mesurée à partir de 51 km/h.
 
-RS 741.41
-
-Contrôle de la circulation routière. O de l’OFROU
-
 Art. 9
-
-741.013.1
 
 Documentation
 
@@ -300,6 +323,9 @@ Contrôle de la durée du travail, de la conduite et du repos
 Art. 11
 Le logiciel de contrôle utilisé pour le contrôle de la durée du travail, de la conduite
 et du repos doit répondre au moins aux exigences suivantes:
+
+10
+
 a.
 
 extraction des données depuis la carte de conducteur sans tachygraphe
@@ -316,6 +342,14 @@ numérisation des disques d’enregistrement;
 d.
 
 saisie manuelle des données;
+
+RS 741.41
+
+5
+
+741.013.1
+
+Circulation routière
 
 e.
 
@@ -344,12 +378,6 @@ j.
 
 dépouillement statistique ainsi que remise des données à d’autres exploitants
 de données.
-
-5
-
-741.013.1
-
-Circulation routière
 
 Chapitre 4
 
@@ -381,6 +409,9 @@ Marge de sécurité pour les pèse-roues
 
 être déduite de la charge calculée par essieu ou du poids effectif calculé en cas de
 mesures effectuées au moyen de pèse-roues. Dans ce cas, la valeur calculée est:
+
+6
+
 a.
 
 la plus basse des deux valeurs mesurées lorsque l’aiguille se positionne entre
@@ -395,13 +426,14 @@ c.
 la valeur mesurée affichée par les appareils dotés d’un affichage numérique,
 déduction faite de la moitié de l’échelon réel.
 
+Contrôle de la circulation routière. O de l’OFROU
+
+741.013.1
+
 2 Lorsqu’un certain poids doit obligatoirement être atteint, une marge de sécurité de
 
 3 % doit être ajoutée aux charges par essieu calculées ou aux poids effectifs calculés.
 Dans ce cas, la valeur calculée est:
-
-6
-
 a.
 
 la plus élevée des deux valeurs mesurées lorsque l’aiguille se positionne
@@ -415,10 +447,6 @@ c.
 
 la valeur mesurée affichée par les appareils dotés d’un affichage numérique,
 à laquelle on ajoutera la moitié de l’échelon réel.
-
-Contrôle de la circulation routière. O de l’OFROU
-
-741.013.1
 
 Chapitre 5
 Contrôle des dimensions de véhicules au moyen d’installations de
@@ -454,45 +482,36 @@ Section 1
 Contrôle de la capacité de conduire
 Mesures du taux d’alcool dans l’haleine
 
-Art. 17 et 187
+Art. 17 et 1811
 Art. 19
 
 Notice d’emploi
 
-Les éthylotests8 doivent être utilisés conformément à la notice d’emploi du fabricant.
+Les éthylotests12 doivent être utilisés conformément à la notice d’emploi du fabricant.
+
+11
+
+Abrogés par le ch. I de l’O de l’OFROU du 7 nov. 2011, avec effet au 1er janv. 2012
+(RO 2011 5645).
+
+7
+
+741.013.1
 Art. 20
+
+Circulation routière
 
 Marge de sécurité
 
 Aucune déduction ne sera faite aux valeurs mesurées à l’aide de l’éthylotest.
-Art. 219
+Art. 2113
 
 Dysfonctionnement de l’appareil
 
 En cas de dysfonctionnement de l’appareil ou de doutes quant à la précision des
 mesures, l’appareil ne peut être utilisé à nouveau qu’après avoir fait l’objet d’un
 entretien au sens de l’art. 7, al. 1, let. b, de l’ordonnance du DFJP du 28 mai 2011
-
-7
-8
-
-9
-
-Abrogés par le ch. I de l’O de l’OFROU du 7 nov. 2011, avec effet au 1er janv. 2012
-(RO 2011 5645).
-Nouvelle expression selon le ch. I de l’O de l’OFROU du 7 nov. 2011, en vigueur depuis
-le 1er janv. 2012 (RO 2011 5645). Il a été tenu compte de cette modification dans tout le
-présent texte.
-Nouvelle teneur selon le ch. I de l’O de l’OFROU du 7 nov. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5645).
-
-7
-
-741.013.1
-
-Circulation routière
-
-sur les instruments de mesure d’alcool dans l’air expiré (OIAA)10 et d’un ajustage au
+sur les instruments de mesure d’alcool dans l’air expiré (OIAA)14 et d’un ajustage au
 sens de l’art. 7, al. 1, let. c, OIAA.
 
 Section 2
@@ -532,8 +551,26 @@ Contre-expertise
 1 Si l’autorité compétente ordonne une contre-expertise suivant une analyse, elle est
 
 tenue de signaler au laboratoire mandaté qu’il doit réaliser une contre-expertise.
-2 Le laboratoire qui a réalisé la première analyse mettra à la disposition de l’expert
 
+12
+
+13
+14
+
+8
+
+Nouvelle expression selon le ch. I de l’O de l’OFROU du 7 nov. 2011, en vigueur depuis
+le 1er janv. 2012 (RO 2011 5645). Il a été tenu compte de cette modification dans tout le
+présent texte.
+Nouvelle teneur selon le ch. I de l’O de l’OFROU du 7 nov. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5645).
+RS 941.210.4
+
+Contrôle de la circulation routière. O de l’OFROU
+
+741.013.1
+
+2 Le laboratoire qui a réalisé la première analyse mettra à la disposition de l’expert
 chargé d’effectuer la contre-expertise l’échantillon en question ainsi que, si besoin
 est, les procès-verbaux de mesure de la série correspondante.
 3 L’expert doit commenter le résultat de la contre-expertise.
@@ -549,19 +586,10 @@ Conservation d’échantillons et d’enregistrements
 
 a.
 
-10
-
-8
-
 conserver, pendant au moins un an ou sur ordre de l’autorité d’enquête jusqu’à la fin de la procédure, les échantillons de sang et d’urine qui subsistent
-RS 941.210.4
-
-Contrôle de la circulation routière. O de l’OFROU
-
-741.013.1
-
 après les analyses, dans leur récipient d’origine, dans un congélateur à une
 température de moins 18 degrés Celsius ou inférieure;
+
 b.
 
 conserver pendant au moins cinq ans tous les documents et enregistrements
@@ -591,6 +619,12 @@ doivent être mis en sûreté.
 
 conformément à l’annexe 3.
 
+9
+
+741.013.1
+
+Circulation routière
+
 Section 4
 
 Reconnaissance des laboratoires
@@ -618,12 +652,6 @@ titre provisoire.
 
 demande remplit les exigences formelles et que le laboratoire a réussi un examen
 d’aptitude.
-9
-
-741.013.1
-
-Circulation routière
-
 3 L’OFROU peut retirer la reconnaissance provisoire si le laboratoire ne remplit plus
 
 les conditions requises.
@@ -645,6 +673,9 @@ Art. 30
 Retrait de la reconnaissance définitive des laboratoires
 
 L’OFROU peut retirer la reconnaissance définitive, notamment lorsque le laboratoire:
+
+10
+
 a.
 
 ne participe pas à un examen d’aptitude, sans justification;
@@ -667,27 +698,22 @@ e.
 ne satisfait pas aux exigences de la présente ordonnance ou des instructions
 de l’OFROU.
 
+Contrôle de la circulation routière. O de l’OFROU
+
 Art. 31
+
+741.013.1
 
 Reconnaissance de la direction d’un laboratoire
 
 1 L’OFROU reconnaît comme directeur d’un laboratoire ou comme suppléant du
 
 directeur les personnes qui possèdent une formation de haute école complète sanctionnée par un diplôme, de préférence en chimie, en biochimie ou en pharmacie, et
-une solide expérience dans leur domaine de spécialité (analyses d’alcoolémie, toxicologie médico-légale).11
+une solide expérience dans leur domaine de spécialité (analyses d’alcoolémie, toxicologie médico-légale).15
 2 La demande de reconnaissance doit être accompagnée d’un curriculum vitae et des
 
 références sur le parcours professionnel de l’intéressé.
 3 L’OFROU peut autoriser des dérogations aux exigences de l’al. 1.
-
-11
-
-10
-
-Nouvelle teneur selon le ch. I de l’O de l’OFROU du 7 nov. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5645).
-
-Contrôle de la circulation routière. O de l’OFROU
 
 Section 5
 
@@ -696,8 +722,6 @@ Assurance qualité des laboratoires
 Art. 32
 
 Contrôles externes de la qualité
-
-741.013.1
 
 1 Les laboratoires doivent participer aux examens d’aptitude régulièrement organisés
 
@@ -724,23 +748,32 @@ locaux, aux appareils, aux dossiers et aux journaux et leur fournir des renseign
 qualité.
 4 Si un laboratoire est accrédité par le service d’accréditation suisse prévu à l’art. 5
 
-de l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation12, il n’est pas
+de l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation16, il n’est pas
 procédé aux audits au sens de l’al. 1. Le laboratoire doit cependant déposer après
 chaque audit une liste de vérification conforme aux instructions de l’OFROU. Les
 audits organisés par l’OFROU en cas d’indices d’irrégularités demeurent réservés.
 
+15
+16
+
+Nouvelle teneur selon le ch. I de l’O de l’OFROU du 7 nov. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5645).
+RS 946.512
+
+11
+
+741.013.1
+
 Section 6
+
+Circulation routière
 
 Preuve de la présence de stupéfiants dans le sang
 
 Art. 34
 La présence de stupéfiants au sens de l’art. 2, al. 2, de l’ordonnance du 13 novembre
-1962 sur les règles de la circulation routière13 est considérée comme prouvée lorsque
+1962 sur les règles de la circulation routière17 est considérée comme prouvée lorsque
 leur quantité dans le sang atteint ou dépasse les valeurs suivantes:
-
-12
-13
-
 a.
 
 THC
@@ -783,15 +816,6 @@ MDMA
 
 15 µg/L
 
-RS 946.512
-RS 741.11
-
-11
-
-741.013.1
-
-Circulation routière
-
 Chapitre 7
 
 Contrôle des véhicules
@@ -820,6 +844,14 @@ régie par les instructions de l’annexe 5.
 
 points 1 à 5, 7 et 40 du rapport d’inspection (annexe 5) et les éventuelles contestations.
 
+17
+
+12
+
+RS 741.11
+
+Contrôle de la circulation routière. O de l’OFROU
+
 Chapitre 8
 
 Communications des cantons
@@ -827,6 +859,8 @@ Communications des cantons
 Art. 37
 
 Transmission des communications à l’OFROU
+
+741.013.1
 
 1 Les cantons transmettent à la banque de données centralisée de l’OFROU (art. 47,
 
@@ -855,32 +889,26 @@ moyen des formulaires mis à disposition par l’Office fédéral des transports
 autres cas, il convient de remettre à cet office une copie du rapport de dénonciation
 destiné à l’autorité d’enquête.
 
-12
-
-Contrôle de la circulation routière. O de l’OFROU
-
-741.013.1
-
-Chapitre 914 Dispositions finales15
-Art. 38a16
+Chapitre 918 Dispositions finales19
+Art. 38a20
 
 Disposition transitoire de la modification du 7 novembre 2011
 
 Les éthylotests qui peuvent être mis sur le marché selon l’ancien droit jusqu’au
-31 décembre 2012 conformément à l’OIAA17 doivent satisfaire aux exigences de
-l’art. 17, al. 2 et 3, de l’ancien droit18.
+31 décembre 2012 conformément à l’OIAA21 doivent satisfaire aux exigences de
+l’art. 17, al. 2 et 3, de l’ancien droit22.
 Art. 39
 
-Entrée en vigueur19
+Entrée en vigueur23
 
 La présente ordonnance entre en vigueur le 1er octobre 2008.
 
-14
-15
-16
-17
 18
 19
+20
+21
+22
+23
 
 Nouvelle teneur selon le ch. I de l’O de l’OFROU du 7 nov. 2011, en vigueur depuis le
 1er janv. 2012 (RO 2011 5645).
@@ -899,8 +927,8 @@ Introduit par le ch. I de l’O de l’OFROU du 7 nov. 2011, en vigueur depuis l
 
 Circulation routière
 
-Annexe 120
-(art. 8, al. 1, let. g)
+Annexe 124
+(art. 8, al. 1, let. h)
 
 Marge de sécurité lors de contrôles par véhicule-suiveur
 Méthode de mesure
@@ -909,20 +937,19 @@ Marge de sécurité* sur un tronçon
 d’au moins:
 200 m
 
-Tachygraphe sans Distance
+Tachygraphe
+avec
 calculatrice
+
+Tachygraphe
+avec
+calculatrice
+et vidéo
+
+Distance
 constante
 
-Evaluation manuelle de
-–
-l’enregistrement du tachygraphe.
-En plus, déduction des propres
-erreurs inscrites au procèsverbal selon certificat
-d’étalonnage.
-Tachygraphe avec Distance
 Valeur moyenne sur toute la –
-calculatrice
-constante
 longueur du tronçon mesuré ou
 fenêtre de mesure coulissante
 pour déterminer quel est le
@@ -934,12 +961,10 @@ libre
 longueur du tronçon mesuré.
 Distance variable, plus grande
 à la fin qu’au début.
-Tachygraphe avec Distance
+Distance
 Valeur moyenne sur toute la 15
-calculatrice et
 constante
 longueur du tronçon mesuré ou
-vidéo
 fenêtre de mesure coulissante
 pour déterminer quel est le
 parcours le plus rapide sur
@@ -957,15 +982,7 @@ du tronçon. Distance variable.
 
 500 m
 
-1000m
-
-2000 m
-
-15
-
-10
-
-10
+1000 m 2000 m
 
 15
 
@@ -1002,9 +1019,10 @@ du tronçon. Distance variable.
 La marge de sécurité est définie en km/h pour les vitesses inférieures ou égales
 à 100 km/h et en pour cent pour les vitesses supérieures à 100 km/h.
 
-20
+24
 
-RO 2008 2733
+Nouvelle teneur selon le ch. II al. 1 de l’O de l’OFROU du 3 déc. 2013, en vigueur depuis
+le 1er janv. 2014 (RO 2013 4675).
 
 14
 
@@ -1012,7 +1030,7 @@ RO 2008 2733
 
 Contrôle de la circulation routière. O de l’OFROU
 
-Annexe 221
+Annexe 225
 (art. 22, al. 1, et 26, al. 1)
 
 Rapport lorsqu’une personne est suspectée d’incapacité
@@ -1091,15 +1109,16 @@ d’alcool
 Après l’événement
 Quoi/quantité?
 
-21
+25
 
 de
 
 Fin de la consommation
 d’alcool
 
-Mise à jour selon le ch. I de l’O de l’OFROU du 7 nov. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5645).
+Mise à jour selon le ch. I de l’O de l’OFROU du 7 nov. 2011 (RO 2011 5645) et le
+ch. II al. 2 de l’O de l’OFROU du 3 déc. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4675).
 
 15
 
@@ -1186,16 +1205,16 @@ a. de 0,50 ‰ ou plus, mais de moins de 0,80 ‰, si l’intéressé conduisait
 véhicule automobile;
 b. de 0,50 ‰ ou plus, mais de moins de 1,10 ‰, si l’intéressé conduisait un
 véhicule non motorisé ou un cyclomoteur;
-c. de 0,10 ‰ ou plus, mais de moins de 0,80 ‰, si l’intéressé travaillait
-comme moniteur de conduite;
-d. de 0,10 ‰ ou plus, mais de moins de 0,80 ‰, si l’intéressé conduisait un
-véhicule automobile pour effectuer un transport transfrontalier de
-personnes soumis à concession ou à autorisation.
+
 16
 
 741.013.1
 
 Contrôle de la circulation routière. O de l’OFROU
+
+c. de 0,10 ‰ ou plus, mais de moins de 0,50 ‰, si l’intéressé est soumis à
+l’interdiction de conduire sous l’influence de l’alcool au sens de l’art. 2a,
+al. 1, de l’ordonnance du 13 novembre 1962 sur les règles de la circulation routière26.
 
 11
 
@@ -1269,6 +1288,10 @@ Consommation de médicaments
 Le médecin a été chargé par … de procéder à un prélèvement de sang/
 de récolter un échantillon d’urine, conformément à l’art. 12 de l’ordonnance
 du 28 mars 2007 sur le contrôle de la circulation routière (OCCR).
+
+26
+
+RS 741.11
 
 17
 
@@ -1710,7 +1733,7 @@ Copie au laboratoire chargé de l’analyse du sang/des urines
 
 Contrôle de la circulation routière. O de l’OFROU
 
-Annexe 4
+Annexe 427
 (art. 35)
 
 Rapport d’inspection portant sur le contrôle de l’état technique
@@ -1731,9 +1754,14 @@ Heure:
 
 Signe distinctif de nationalité et plaque de contrôle du véhicule:
 
+4a.
+
+Signe distinctif de nationalité et plaque de contrôle de la remorque/
+semi-remorque:
+
 5.
 
-Signe distinctif de nationalité et plaque de contrôle de la remorque/semiremorque
+Numéro du châssis:
 
 6.
 
@@ -1757,6 +1785,8 @@ d)
 5
 6
 7
+
+27
 
 e)
 f)
@@ -1794,6 +1824,9 @@ Les «autocars» sont des véhicules à moteur lourds affectés au transport de 
 comportant, outre le siège du conducteur, plus de huit places assises (catégorie M2 plus de
 3,50 t ou M3).
 
+Mise à jour selon le ch. II al. 2 de l’O de l’OFROU du 3 déc. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 4675).
+
 23
 
 741.013.1
@@ -1803,6 +1836,10 @@ Circulation routière
 7.
 
 Entreprise de transport/adresse:
+
+7a.
+
+Numéro de la licence de transport:
 
 8.
 
@@ -1832,8 +1869,8 @@ l)
 
 contrôlés
 
-
 Dispositif de freinage et
+
 éléments du dispositif de
 freinage
 Dispositif d’échappement
