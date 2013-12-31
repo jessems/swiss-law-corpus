@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "120.100"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/70739/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/70741/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14012"
 format: "pdf"
 ---
@@ -249,7 +249,7 @@ Sofern nichts anderes bestimmt ist, konstituiert sich die Kommission selbst.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2013
+1/2014
 
 5
 
@@ -271,7 +271,7 @@ Art. 17
 Dienst- und
 Besoldungsverhältnisse
 
-1 Die Gemeinde ordnet die Dienst- und Besoldungsverhältnisse ihrer Behördemitglieder und der in ihrem Dienst stehenden Personen.
+Die Gemeinde ordnet die Dienst- und Besoldungsverhältnisse ihrer Behördemitglieder und der in ihrem Dienst stehenden Personen.
 2 Soweit Vorschriften fehlen, gelten die Bestimmungen über das
 4)
 Dienstverhältnis des Staatspersonals sinngemäss.
@@ -285,6 +285,8 @@ Die Behörden und die im Dienst der Gemeinde stehenden Personen sind für ihre A
 2 Die vermögensrechtliche Verantwortung richtet sich nach dem
 5)
 Haftungsgesetz .
+
+1
 
 Art. 18
 1
@@ -301,9 +303,9 @@ a) der Gemeinderat;
 b) die Gemeindepräsidentin oder der Gemeindepräsident;
 c) die Gemeindeschreiberin oder der Gemeindeschreiber;
 d) die Rechnungs- oder Geschäftsprüfungskommission;
-e) die Bürgerversammlung oder die Bürgerkommission.
-3
-Bei Gemeinden mit Einwohnerrat tritt dieser als Organ an die Stelle der Gemeindeversammlung. Vorbehalten bleiben Art. 49 f.
+e) die Bürgerversammlung, die Bürgerkommission oder die Ein29)
+bürgerungskommission.
+3 Bei Gemeinden mit Einwohnerrat tritt dieser als Organ an die Stelle der Gemeindeversammlung. Vorbehalten bleiben Art. 49 f.
 
 6
 
@@ -341,6 +343,7 @@ Art. 23
 Dem Büro kommen die in diesem Gesetz sowie im Wahlgesetz
 bestimmten Aufgaben zu.
 2 Es ist zugleich Büro der Gemeindeversammlung.
+1/2014
 1
 
 2)
@@ -562,7 +565,9 @@ die in Ausübung der Aufsichtsbefugnis der Gemeindeversammlung
 
 Schaffhauser Rechtsbuch 1997
 
-1/2008 11
+1/2008
+
+11
 
 120.100
 
@@ -663,7 +668,9 @@ Sie kann in Form einer einfachen Anregung oder eines ausgearbeiteten Entwurfs ei
 
 Schaffhauser Rechtsbuch 1997
 
-1/2008 13
+1/2008
+
+13
 
 120.100
 
@@ -769,7 +776,9 @@ Referate fest und teilt sie seinen Mitgliedern zu.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2008 15
+1/2008
+
+15
 
 120.100
 
@@ -862,7 +871,9 @@ mit dem Ratsmitglied, dessen Amtsbereich betroffen ist. Der Gemeinderat ist an d
 
 Schaffhauser Rechtsbuch 1997
 
-1/2013 17
+1/2013
+
+17
 
 120.100
 
@@ -955,7 +966,9 @@ des Einwohnerrates, an denen die Rechnung beziehungsweise der
 
 Schaffhauser Rechtsbuch 1997
 
-1/2008 19
+1/2008
+
+19
 
 120.100
 
@@ -1038,7 +1051,9 @@ zu beschliessen. Sie ist nur zulässig:
 a) zur Speisung von Fonds, die das übergeordnete Recht vorschreibt;
 Schaffhauser Rechtsbuch 1997
 
-1/2008 21
+1/2008
+
+21
 
 120.100
 
@@ -1135,7 +1150,9 @@ Ein Bilanzfehlbetrag ist innert längstens fünf Jahren abzuschreiben. Bilanzfeh
 
 Schaffhauser Rechtsbuch 1997
 
-1/2010 23
+1/2010
+
+23
 
 120.100
 
@@ -1232,14 +1249,17 @@ c) Logisgeber über die in ihrem Haushalt wohnenden Personen.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2010 25
+1/2010
+
+25
 
 120.100
 
 Gemeindegesetz
 
 Art. 92
-
+Wohnungsidentifikator und
+nummerierung
 26)
 
 1
@@ -1255,15 +1275,6 @@ Art. 93
 Straf26)
 bestimmung
 
-Wer seine Melde-, die Wahrheits- oder Auskunftspflicht verletzt,
-wird im Rahmen der Strafbefugnis des Gemeinderates mit Busse
-bestraft.
-Art. 94
-
-Übermittlung
-der Einwohnerregisterdaten
-bei Wegzug 26)
-
 26
 
 26)
@@ -1277,6 +1288,17 @@ Art. 95
 Bekanntgabe
 von Einwohner26)
 registerdaten
+
+26)
+
+Wer seine Melde-, die Wahrheits- oder Auskunftspflicht verletzt,
+wird im Rahmen der Strafbefugnis des Gemeinderates mit Busse
+bestraft.
+Art. 94
+
+Übermittlung
+der Einwohnerregisterdaten
+bei Wegzug 26)
 
 26)
 
@@ -1295,10 +1317,6 @@ auf elektronischem Weg und in verschlüsselter Form zeitverzugslos
 auf die kantonale Plattform «Personendaten».
 
 Schaffhauser Rechtsbuch 1997
-
-Wohnungsidentifikator und
-26)
-nummerierung
 
 Gemeindegesetz
 
@@ -1333,35 +1351,39 @@ Der Entscheid über die Erteilung des Gemeindebürgerrechts auf Erteilung des
 Antrag des Gemeinderates obliegt dem durch die Gemeindeverfas- Bürgerrechts
 sung bestimmten Organ der Einwohnergemeinde.
 Art. 98
-In der Gemeindeverfassung kann der Entscheid über die Erteilung Bürgerdes Gemeindebürgerrechts auch einer Bürgerversammlung oder versammlung
-und Bürgereiner Bürgerkommission übertragen werden.
+Die Einbürgerungskommission besteht aus der in der Gemeinde- Einbürgerungs29)
+kommission,
+verfassung bestimmten Anzahl von Stimmberechtigten.
+Bürgerver2 Die Bürgerversammlung besteht aus den Stimmberechtigten der
+sammlung und
+Gemeinde, die das Gemeindebürgerrecht besitzen. Sie wählt die Bürger29)
 kommission
-2
-Die Bürgerversammlung besteht aus den Stimmberechtigten der
-Gemeinde, die das Gemeindebürgerrecht besitzen. Sie wählt die
 Versammlungspräsidentin oder den -präsidenten, die Vizepräsidentin oder den -präsidenten sowie die erforderlichen Stimmenzählerinnen und Stimmenzähler.
-3
-Die Bürgerkommission besteht aus der in der Gemeindeverfassung bestimmten Anzahl von Stimmberechtigten, die das Gemeindebürgerrecht besitzen.
+3 Die Bürgerkommission besteht aus der in der Gemeindeverfassung bestimmten Anzahl von Stimmberechtigten, die das Gemeindebürgerrecht besitzen.
 1
 
 Schaffhauser Rechtsbuch 1997
 
-1/2010 27
+1/2014
+
+27
 
 120.100
 
 Gemeindegesetz
 
-4 Die Gemeindeschreiberin oder der Gemeindeschreiber ist zuständig für das Protokoll der Bürgerversammlung oder der Bürgerkommission.
+4 Die Gemeindeschreiberin oder der Gemeindeschreiber ist zu29)
+ständig für das Protokoll.
 
 4. Gemeindearchiv
 Art. 99
 Aufbewahrung
 wichtiger Akten
 
-1 Urkunden, Protokolle und die übrigen wichtigen Akten der Gemeinde müssen im Archiv aufbewahrt werden.
+Urkunden, Protokolle und die übrigen wichtigen Akten der Gemeinde müssen im Archiv aufbewahrt werden.
 2 Der Regierungsrat erlässt Vorschriften über die Einrichtung und
 Ordnung der Archive sowie die Aufsicht darüber und legt die Mindestdauer für die Aufbewahrung von Verwaltungsakten fest.
+1
 
 IV. Zusammenarbeit der Gemeinden
 1.
@@ -1383,8 +1405,7 @@ b) Aufgaben anderen Gemeinden übertragen;
 c) gemeinsame Verwaltungsstellen, Einrichtungen und öffentlichrechtliche Anstalten schaffen;
 d) Einrichtungen anderer Gemeinden benützen und deren Personal beanspruchen;
 e) sich an Unternehmen des privaten Rechts beteiligen.
-2
-Die Gemeinden begründen eine solche Zusammenarbeit durch
+2 Die Gemeinden begründen eine solche Zusammenarbeit durch
 den Abschluss entsprechender Verträge beziehungsweise mit der
 Zustimmung zur Verbandsordnung.
 3 Ist eine Aufgabe anders nicht zu erfüllen, kann der Regierungsrat
@@ -1392,7 +1413,8 @@ zwei oder mehrere Gemeinden zur Zusammenarbeit verpflichten.
 
 Art. 101
 1 Der Kanton fördert die Zusammenarbeit unter den Gemeinden.
-2 Er kann sich an der Zusammenarbeit beteiligen.
+2
+Er kann sich an der Zusammenarbeit beteiligen.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -1456,7 +1478,9 @@ Verbandsordnung
 
 Schaffhauser Rechtsbuch 1997
 
-1/2010 29
+1/2010
+
+29
 
 120.100
 
@@ -1577,7 +1601,9 @@ bedarf der Genehmigung durch den Kantonsrat.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2010 31
+1/2010
+
+31
 
 120.100
 
@@ -1675,7 +1701,9 @@ zum Ergebnis der Untersuchung zu äussern.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2010 33
+1/2010
+
+33
 
 120.100
 
@@ -1793,7 +1821,9 @@ Zuständigkeiten bleiben vorbehalten.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011 35
+1/2011
+
+35
 
 120.100
 
@@ -1886,7 +1916,9 @@ wohnergemeinden zu erhebenden Einbürgerungsgebühren festge2
 
 Schaffhauser Rechtsbuch 1997
 
-1/2010 37
+1/2010
+
+37
 
 120.100
 
@@ -1988,7 +2020,9 @@ gierungsrat in Kraft gesetzt.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2013 39
+1/2014
+
+39
 
 120.100
 
@@ -2063,3 +2097,16 @@ Fassung gemäss G vom 21. November 2011, in Kraft getreten am
 1. Januar 2013 (Amtsblatt 2011, S. 1591, Amtsblatt 2012, S. 320).
 
 Schaffhauser Rechtsbuch 1997
+
+Gemeindegesetz
+
+120.100
+
+29) Fassung gemäss G vom 21. Januar 2013, in Kraft getreten am
+1. Januar 2014 (Amtsblatt 2013, S. 137, S. 670).
+
+Schaffhauser Rechtsbuch 1997
+
+1/2014
+
+41
