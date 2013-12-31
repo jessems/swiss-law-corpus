@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "401.100"
 title: "Schulgesetz"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/235/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/236/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/45"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 401.100
 
 Schulgesetz
-Vom 17. März 1981 (Stand 1. August 2013)
+Vom 17. März 1981 (Stand 1. Januar 2014)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf die §§ 28–35 und 38bis der Kantonsverfassung,
@@ -34,8 +34,8 @@ Kinder unterrichtet werden. *
 2
 …*
 § 1a * Funktions-, Berufs- und Personenbezeichnungen
-Die in diesem Gesetz verwendeten Funktions-, Berufs- und Personenbezeichnungen beziehen sich auf beide Geschlechter.
 1
+Die in diesem Gesetz verwendeten Funktions-, Berufs- und Personenbezeichnungen beziehen sich auf beide Geschlechter.
 
 * Änderungstabellen am Schluss des Erlasses
 AGS Bd. 10 S. 529
@@ -46,7 +46,6 @@ AGS Bd. 10 S. 529
 
 § 2
 Öffentliche Schulen
-1
 Als öffentliche Schulen unterstehen diesem Gesetz:
 a) * …
 b) * Volksschule, bestehend aus Kindergarten, Primarschule und Oberstufe,
@@ -56,8 +55,11 @@ d) * …
 2
 Die öffentlichen Schulen sind unselbstständige öffentlich-rechtliche Anstalten; sie
 sind politisch und konfessionell neutral.
+1
+
 § 3
 Recht auf Schulbesuch
+1
 Kinder und Jugendliche mit Aufenthalt im Kanton haben das Recht, diejenigen
 öffentlichen Schulen zu besuchen, die ihren Fähigkeiten entsprechen und deren Anforderungen sie erfüllen.
 2
@@ -68,8 +70,6 @@ Für Kinder und Jugendliche mit Aufenthalt im Kanton ist der Unterricht an den
 4
 Für Schülerinnen und Schüler mit Wohnsitz im Kanton ist der Unterricht an öffentlichen Mittelschulen unentgeltlich. Von Schülerinnen und Schülern mit Wohnsitz
 ausserhalb des Kantons sowie von Studierenden an der aargauischen Maturitätsschule für Erwachsene wird in der Regel ein Schulgeld erhoben. Der Regierungsrat definiert den Wohnsitz. *
-1
-
 § 4*
 Schulpflicht
 Alle Kinder und Jugendlichen mit Aufenthalt im Kanton unterstehen der Schulpflicht. Sie beginnt mit dem Eintritt in den Kindergarten und dauert elf Jahre oder
@@ -93,10 +93,12 @@ schulpflichtigen Kinder die Meldepflicht der Inhaber der elterlichen Sorge gegen
 401.100
 § 5*
 Hinausschieben der Schulpflicht *
-1
 Die Schulpflege kann auf Gesuch der Eltern den späteren Eintritt in den Kindergarten gestatten. *
+1
+
 § 6
 Unentgeltlicher Schulort Volksschule *
+1
 Die Schulpflicht ist in der Regel in den öffentlichen Schulen der Wohngemeinde
 oder des Schulkreises, zu dem die Wohngemeinde gehört, zu erfüllen.
 2
@@ -106,8 +108,6 @@ das die Gemeinde erhebt, darf höchstens kostendeckend sein. *
 3
 Kinder und Jugendliche mit Aufenthalt in Heimen erfüllen ihre Schulpflicht in den
 Heimschulen oder den öffentlichen Schulen der Region.
-1
-
 § 7
 Unterrichtszeiten
 1
@@ -129,8 +129,8 @@ Unterrichtszeiten fest. Dabei berücksichtigt er die Bedürfnisse der Kinder und
 Familien. *
 § 8
 Versicherung
-Die Schulträger versichern die Schüler gegen die Folgen von Unfällen im Zusammenhang mit dem Schulbetrieb und übernehmen die Prämien. Sie sorgen für angemessene Unfallverhütung. Der Regierungsrat erlässt die Vorschriften.
 1
+Die Schulträger versichern die Schüler gegen die Folgen von Unfällen im Zusammenhang mit dem Schulbetrieb und übernehmen die Prämien. Sie sorgen für angemessene Unfallverhütung. Der Regierungsrat erlässt die Vorschriften.
 
 1)
 
@@ -159,29 +159,26 @@ Begabungen jedes einzelnen Kinds, unabhängig von seinem sozialen, kulturellen
 und religiösen Hintergrund. *
 § 11
 Gliederung
+1
 Die Volksschule gliedert sich in die Primarschule von 5 Jahren und die Oberstufe
 von 4 Jahren. *
-
-1
-
 § 12
 Unterricht
+1
 Aufbau und Gestaltung des Unterrichts sowie die Zahl der vorgeschriebenen und
 der freiwilligen Wochenstunden nehmen Rücksicht auf den Entwicklungsstand des
 Schülers; die Anforderungen richten sich nach der Vorbildung und dem Aufnahmevermögen der Altersstufe.
 2
 …*
-1
-
 § 13
 Lehrplan
+1
 Der Lehrplan enthält die Bereiche Sprachen, Mathematik und Naturwissenschaften, Sozial- und Geisteswissenschaften (inklusive Ethik und Religionen), Musik,
 Kunst und Gestaltung, Bewegung und Gesundheit. *
 2
 Der Regierungsrat regelt für Primarschule und Oberstufe die einzelnen Unterrichtsbereiche, die Zahl der Unterrichtslektionen und ihre Dauer, die Lernziele und
 die Stoffauswahl sowie die Anforderungen an die Schülerinnen und Schüler bezüglich ihrer Selbst- und Sozialkompetenzen durch Verordnung. Er beachtet dabei die
 interkantonale Harmonisierung der Lehrpläne. *
-1
 
 4
 
@@ -190,8 +187,8 @@ interkantonale Harmonisierung der Lehrpläne. *
 
 Er regelt für den Kindergarten die Unterrichtsdauer sowie die Richtziele der
 Selbst-, Sozial- und Sachkompetenzen durch Verordnung. *
-
 § 13a * Laufbahnentscheide
+1
 Die Promotion innerhalb der Primarschule und der Oberstufe findet aufgrund eines
 leistungsbezogenen und selektiven Notenzeugnisses statt. Vorbehalten bleibt die
 Promotion von Schülerinnen und Schülern in der 1. Klasse der Primarschule sowie
@@ -201,10 +198,9 @@ Für den Stufen- und Typenwechsel gilt ein Empfehlungsverfahren. Bei fehlender
 Übereinstimmung zwischen der Schulpflege und den Eltern der betroffenen Schülerin oder des betroffenen Schülers können Stufen- und Typenwechsel von einer Prüfung abhängig gemacht werden.
 3
 Der Regierungsrat regelt die Einzelheiten zu allen schulischen Laufbahnentscheiden.
-1
-
 § 14
 Schülerzahl der Abteilungen
+1
 Die Schülerzahl der Abteilungen soll dem Lehrer die besondere Förderung des
 einzelnen Kindes ermöglichen. Sie wird vom Regierungsrat nach Anhören des Erziehungsrates festgelegt, darf jedoch auf die Dauer an der Primarschule 28, an der
 Oberstufe 25 beziehungsweise an Realschulen von Oberstufenzentren 22 Schüler
@@ -218,9 +214,8 @@ Das Departement Bildung, Kultur und Sport verteilt die Ressourcen für die Einsc
 definierten Zuteilungskriterien. Diese umfassen insbesondere die pädagogischen
 Kriterien, die regionale Verteilung der schulischen Angebote und die finanziellen
 Ressourcen. *
-1
-
 § 14a * Ressourcenzuteilung
+1
 Die Ressourcenzuteilung erfolgt im Rahmen der vom Grossen Rat im Budget für
 die Schulen festgelegten Mittel.
 2
@@ -228,7 +223,6 @@ Sie bemisst sich nach den Stundentafeln und den pädagogischen Bedürfnissen der
 jeweiligen Schulstufen und Schultypen, der besonderen Belastungssituation von
 Lehrpersonen und Schulleitungen sowie den sozioökonomischen Strukturen der
 Schulträger.
-1
 
 1)
 
@@ -244,6 +238,7 @@ auf Zusatzlektionen fest.
 4
 Das zuständige Departement kann die Schulträger zur Bildung regionaler Angebote verpflichten, wenn dies für eine pädagogisch sinnvolle und wirtschaftlich effiziente Schulorganisation angezeigt ist, namentlich für Abteilungen mit kritischer Schülerzahlgrösse.
 § 15 * Besondere schulische Bedürfnisse
+1
 Für Kinder, die den Anforderungen einer 1. Primarklasse voraussichtlich noch
 nicht zu genügen vermögen und für die ein Unterricht gemäss Absatz 2 oder eine
 Sonderschulung nicht angezeigt ist, sind Einschulungsklassen zu bilden. *
@@ -267,8 +262,6 @@ tragfähigen Regel-, Einschulungs- oder Kleinklassen gefördert werden. *
 6
 Der Regierungsrat regelt die Einzelheiten, insbesondere die Ressourcenzuteilung
 und die Modalitäten der Unterstützung durch Verordnung. *
-1
-
 § 16
 Lehrmittel
 1
@@ -279,10 +272,9 @@ Sie stellen Musikinstrumente leihweise oder als Übungsgelegenheit zur Verfügun
 Der Regierungsrat legt die obligatorischen Lehrmittel fest. *
 § 17
 Besondere Einrichtungen *
+1
 Über den lehrplanmässigen Unterricht hinaus können die Gemeinden besondere
 Einrichtungen für den Instrumental- und Gesangsunterricht sowie für schulunterstützende Angebote wie namentlich die Aufgabenhilfe führen. *
-
-1
 
 6
 
@@ -292,8 +284,8 @@ Einrichtungen für den Instrumental- und Gesangsunterricht sowie für schulunter
 …
 
 § 18a * Klassenlehrer
-1
 Die Schulpflege bestimmt für jede Abteilung einen hauptverantwortlichen Klassenlehrer.
+1
 
 2.2.1bis. Kindergarten *
 § 18b * Bildungsziel
@@ -356,28 +348,23 @@ Zusammenarbeit unter den Typen ist zu fördern. *
 Der Fächerabtausch unter den Lehrern ist innerhalb der Schultypen und typenübergreifend gestattet. *
 § 24
 Eintritt, Übertritt
+1
 Die Schüler besuchen den Schultyp, dessen Anforderungen sie erfüllen; für einen
 späteren Übertritt sind die Voraussetzungen zu schaffen.
-
-1
-
 § 25
 Realschule
+1
 Die Realschule vermittelt eine breite Grundausbildung und schafft durch ein differenziertes Unterrichtsangebot die Voraussetzungen für eine berufliche Ausbildung.
 2
 Für Schüler mit lückenhaften Vorkenntnissen oder einseitiger Begabung bietet sie
 zusätzlichen Unterricht an.
 3
 …*
-1
-
 § 26
 Sekundarschule
+1
 Die Sekundarschule vermittelt eine erweiterte Grundausbildung und schafft die
 Voraussetzungen für eine berufliche Ausbildung.
-
-1
-
 8
 
 401.100
@@ -389,13 +376,12 @@ Für Schüler mit einseitiger Begabung bietet sie zusätzlichen Unterricht an.
 
 § 27
 Bezirksschule
+1
 Die Bezirksschule schafft durch eine umfassende Grundausbildung die Voraussetzung für den Eintritt in die Mittelschulen und für die berufliche Ausbildung.
 2
 Sie richtet sich nach den eidgenössischen Vorschriften für Maturitätsschulen aus.
 3
 …*
-1
-
 § 27a * Berufswahljahr, Werkjahr, Integrations- und Berufsfindungsklasse Volksschule
 1
 Das Berufswahljahr führt Jugendliche durch ein gezieltes Unterrichtsangebot zur
@@ -448,13 +434,13 @@ Unterstützungsangebote zur Verfügung.
 4
 Der Regierungsrat regelt die Einzelheiten.
 § 29a * Angebot und Durchführung
+1
 Die Gemeinden bieten den Sprachheilunterricht an. Der Regierungsrat legt den
 Umfang fest. Bei den übrigen Massnahmen werden Angebot und Umfang mittels
 kantonaler Planung festgelegt.
 2
 Der Besuch des Sprachheilunterrichts setzt eine Abklärung durch eine Fachperson
 und die Zuweisung durch die Schulpflege voraus.
-1
 
 2.4. Mittelschulen
 § 30
@@ -463,17 +449,13 @@ Bildungsziel
 Die Mittelschulen führen zur Hochschulreife oder schliessen mit einem eidgenössischen, beziehungsweise kantonalen Fähigkeitsausweis ab.
 § 31
 Zweiter Bildungsweg
-Sonderkurse als Schulen des zweiten Bildungsweges können an höheren Fachschulen, an Berufsschulen und an Mittelschulen geführt werden.
-
 1
-
+Sonderkurse als Schulen des zweiten Bildungsweges können an höheren Fachschulen, an Berufsschulen und an Mittelschulen geführt werden.
 § 32
 Eintritt
+1
 Die Mittelschulen und die Sonderkurse stehen allen Schülern offen, die sich über
 die nötige Vorbildung ausweisen und den Anforderungen genügen.
-
-1
-
 § 33
 Organisation
 Der Grosse Rat beschliesst über Errichtung und Standort der Mittelschulen; er
@@ -512,6 +494,7 @@ Behörden stehen in Kontakt mit ihnen und informieren sie über das Schulgescheh
 Den Eltern steht das Recht zu, eine Elternversammlung zu bilden; ihre Vertreter
 sind von der Schulleitung und den Schulbehörden anzuhören.
 § 36a * Mitwirkungspflichten der Eltern
+1
 Die Eltern beziehungsweise Pflegeeltern müssen die Lehrpersonen oder die Schulleitung über Verhaltensänderungen ihres Kinds oder über Ereignisse, die sich in
 dessen Umfeld abspielen, informieren, soweit dies für den Schulalltag von Bedeutung ist.
 2
@@ -522,8 +505,6 @@ Schulleitung oder einer Lehrperson angeordneten Elternveranstaltungen oder Gespr
 Strafe vorgeladen werden. Folgen die Eltern beziehungsweise Pflegeeltern der Vorladung nicht, spricht die Schulpflege eine Busse aus. Im Wiederholungsfall erstattet
 die Schulpflege von Amtes wegen Strafanzeige bei der Staatsanwaltschaft für die
 Bezirke. Die Eltern beziehungsweise Pflegeeltern sind mit einer Busse von mindestens Fr. 600.– bis höchstens Fr. 1'000.– zu bestrafen. *
-1
-
 11
 
 401.100
@@ -606,6 +587,7 @@ Ausschlusses gemäss Absatz 1 lit. d und e während der Unterrichtszeit nicht ge
 1
 
 § 38c * 3. Anordnung durch Schulpflegen
+1
 Die Schulpflegen können folgende Disziplinarmassnahmen anordnen:
 a)
 schriftlicher Verweis;
@@ -614,7 +596,8 @@ gemeinnützige Arbeitsleistung bis maximal sechs unterrichtsfreie Halbtage;
 c)
 vorbeugender Ausschluss aus besonderen Schulveranstaltungen wie insbesondere Lagern oder Projektwochen;
 d)
-Versetzung in eine andere Abteilung der gleichen Klasse innerhalb des Schulorts oder des Gemeindeverbands oder einer anderen Gemeinde;
+Versetzung in eine andere Abteilung der gleichen Klasse innerhalb des
+Schulorts oder des Gemeindeverbands oder einer anderen Gemeinde;
 e)
 befristeter oder dauernder Ausschluss aus Wahlfächern, in denen sich das
 fehlbare Verhalten zeigt;
@@ -623,14 +606,10 @@ befristeter vollständiger oder teilweiser Schulausschluss bis höchstens sechs
 Schulwochen pro Schuljahr;
 g)
 Wegweisung von der Schule nach Vollendung der Schulpflicht.
-
-1
-
 § 38d * 4. Anordnung durch das Departement Bildung, Kultur und Sport
+1
 Das Departement Bildung, Kultur und Sport kann auf Antrag der Schulpflege einen befristeten vollständigen oder teilweisen Schulausschluss bis höchstens zwölf
 Schulwochen pro Schuljahr verfügen.
-
-1
 
 13
 
@@ -654,12 +633,13 @@ Die Kosten für eine angemessene Beschäftigung tragen die Eltern. Im Falle von
 Schülerinnen und Schülern, die in Einrichtungen der Sonderschulung geschult und
 betreut werden, richtet sich die Finanzierung und Kostenverteilung nach den kantonalen Bestimmungen zur Sonderschulung.
 3
-Die Schulleitung plant rechtzeitig die Wiedereingliederung. Die Wohnortsgemeinde kann die Eltern zur Gewährleistung des schulischen Wiedereinstiegs
-des Kinds verpflichten, an die entstandenen Kosten einen Beitrag von höchstens
+Die Schulleitung plant rechtzeitig die Wiedereingliederung. Die Wohnortsgemeinde kann die Eltern zur Gewährleistung des schulischen Wiedereinstiegs des
+Kinds verpflichten, an die entstandenen Kosten einen Beitrag von höchstens
 Fr. 1'000.– pro Monat zu leisten. Die Wohnortsgemeinde erlässt eine Kostenverfügung. Dagegen kann innert 30 Tagen von der Zustellung an Beschwerde beim Departement Bildung, Kultur und Sport geführt werden. *
 4
 Der Regierungsrat regelt die Einzelheiten zum Schulausschluss.
 § 38f * 6. Rechtsmittel
+1
 Disziplinarmassnahmen, die von Lehrpersonen an der Volksschule angeordnet
 werden, sind nicht mittels Beschwerde anfechtbar und sofort vollstreckbar.
 2
@@ -675,7 +655,6 @@ die Wegweisung von der Schule nach Vollendung der Schulpflicht;
 c)
 der Schulausschluss für die Dauer eines Verfahrens um Einweisung in ein
 Erziehungsheim.
-1
 
 14
 
@@ -726,6 +705,7 @@ Die Lehrpersonen einer Schule bilden die Lehrerkonferenz. *
 Als Vertreter der Lehrerschaft nehmen die Rektoren an den Sitzungen der Schulpflege, beziehungsweise der Aufsichtskommission mit beratender Stimme teil.
 § 48
 Kantonalkonferenz
+1
 Die Lehrer aller öffentlichen Schulen des Kantons oder ihre Delegierten bilden die
 Kantonalkonferenz. Sie organisiert und konstituiert sich selbst; ihre Statuten bedürfen der Genehmigung durch das Erziehungsdepartement 1).
 2
@@ -734,7 +714,6 @@ und begutachtet Schulangelegenheiten zuhanden des Erziehungsrates und des Erzieh
 Erziehungsdepartement 1).
 3
 Sie hat das Vorschlagsrecht für die Wahl von vier Mitgliedern des Erziehungsrates.
-1
 
 1)
 
@@ -770,12 +749,11 @@ Weitermeldung gemäss Art. 12bis der Interkantonalen Vereinbarung über die Aner
 § 50b * …
 § 51
 Aufsicht und Beratung *
+1
 Die Inspektoren üben die pädagogische und fachliche Aufsicht über den Unterricht
 an den öffentlichen und privaten Schulen aus; sie beraten die Lehrer.
 2
 Sie stehen den Schulbehörden als Berater zur Verfügung.
-1
-
 § 51a * Meldung an Schulleitung
 Hat eine Schülerin oder ein Schüler ein Verbrechen oder Vergehen begangen,
 durch das die physische, psychische oder sexuelle Integrität einer anderen Person
@@ -820,8 +798,9 @@ Oberstufe oder eine Sonderschule führen, sind im Rahmen der zulässigen Schüle
 solchen Schulen bestehen, unter den gleichen Voraussetzungen aufzunehmen wie
 Kinder mit Aufenthalt in der Gemeinde selbst. *
 4
-Der Regierungsrat legt den Rahmen fest, innerhalb dessen die Gemeinden untereinander das Schulgeld vereinbaren können. Für die Fälle, in denen sich die Gemeinden nicht einigen können, regelt der Regierungsrat die Höhe der Schulgelder.
-Diese decken in der Regel die Vollkosten, mindestens jedoch die zusätzlichen Kosten im Einzelfall, die durch den Schulbesuch entstehen. *
+Der Regierungsrat legt den Rahmen fest, innerhalb dessen die Gemeinden untereinander das Schulgeld vereinbaren können. Für die Fälle, in denen sich die Gemeinden nicht einigen können, regelt der Regierungsrat die Höhe der Schulgelder. Diese
+decken in der Regel die Vollkosten, mindestens jedoch die zusätzlichen Kosten im
+Einzelfall, die durch den Schulbesuch entstehen. *
 5
 Schulen der Primarschulstufe können durch Beschluss des Grossen Rates aufgehoben werden, wenn die Schülerzahl dauernd weniger als zwölf beträgt. *
 
@@ -901,9 +880,9 @@ Wenn sich die betroffenen Gemeinden nicht über die Form der Zusammenarbeit
 einigen können, kann der Grosse Rat die Bildung eines Verbands und der Regierungsrat den Abschluss eines Vertrags anordnen. Die betroffenen Gemeinden sind
 vorher anzuhören. *
 § 57a * Angebote für besondere schulische Bedürfnisse
+1
 Für die Koordination zwischen den Gemeinden im Bereich von besonderen schulischen Bedürfnissen im Sinne von § 15 dieses Gesetzes und von Sonderschulen gilt
 sinngemäss § 57.
-1
 
 4.2. Privatschulen und private Schulung *
 § 58 * Bewilligung; Nachweis des genügenden Unterrichts
@@ -930,25 +909,24 @@ SAR 428.500
 Bei privater Schulung schulpflichtiger Kinder durch die Eltern, Pflegeeltern oder
 durch eine Drittperson ausserhalb einer Privatschule muss der genügende Unterricht
 nachgewiesen werden. Die Einzelheiten regelt der Regierungsrat.
-
 § 58a * Aufsicht
+1
 Privatschulen und private Schulung stehen unter staatlicher Aufsicht.
 2
 Bestehen begründete Zweifel, ob die Bewilligungsvoraussetzungen weiterhin erfüllt werden, kann die Bewilligungsbehörde Anordnungen zur Klärung und Behebung von Missständen treffen. Sind die Bewilligungsvoraussetzungen nicht mehr
 oder nicht mehr vollständig erfüllt, kann die Bewilligungsbehörde die notwendigen
 Massnahmen treffen und allenfalls die Bewilligung entziehen.
-1
-
 § 58b * Instrumentalunterricht, Therapien und Schuldienste *
-1
 Schulpflichtige Kinder, die ihren Wohnsitz im Kanton Aargau haben und eine
 Privatschule besuchen oder privat geschult werden, haben zu den gleichen Bedingungen Zugang zum Instrumentalunterricht sowie zu den Therapien und Schuldiensten wie die Kinder an den öffentlichen Schulen. *
+1
+
 § 58c * Lehrpersonen an Privatschulen; Weiterbildung
+1
 Lehrpersonen, die an Privatschulen im Kanton Aargau schulpflichtige Kinder unterrichten, haben die Pflicht, sich in geeigneter Weise weiterzubilden.
 2
 Die vom Kanton Aargau angebotenen Weiterbildungskurse stehen den Lehrpersonen an Privatschulen im Kanton Aargau zu denselben Bedingungen zur Verfügung
 wie den Lehrpersonen an den öffentlichen Schulen. Davon ausgenommen sind Kurse, die dem Erwerb einer höheren Qualifikation dienen.
-1
 
 5. Schuldienste
 § 59
@@ -957,16 +935,14 @@ Organisation
 Der Grosse Rat ordnet die Schuldienste und regelt durch Dekret ihren Umfang und
 Betrieb, einschliesslich der Verpflichtungen der Eltern und der Schulträger.
 § 60 * Jugendpsychiatrischer Dienst
-Der Kanton sorgt für die Bereitstellung eines Jugendpsychiatrischen Dienstes.
-
 1
-
+Der Kanton sorgt für die Bereitstellung eines Jugendpsychiatrischen Dienstes.
 § 60a * Schulpsychologische Dienste
+1
 Der Kanton sorgt für ein genügendes Angebot an Schulpsychologischen Diensten.
 2
 Er kann die Führung der Dienste mittels Leistungsvereinbarungen öffentlichen
 oder privaten Körperschaften übertragen.
-1
 
 20
 
@@ -975,8 +951,8 @@ oder privaten Körperschaften übertragen.
 
 Der Regierungsrat legt die Leistungsvereinbarungsperioden, das Kontrollverfahren
 und die Finanzierungsgrundsätze fest.
-
 § 61 * Berufs-, Studien- und Laufbahnberatung
+1
 Der Kanton sorgt für ein genügendes Angebot an Berufs-, Studien- und Laufbahnberatungsdiensten für alle Jugendlichen ab dem 8. Schuljahr, für Erwachsene vor,
 während und nach einer Ausbildung sowie für die familiären und schulischen Bezugspersonen dieser Anspruchsgruppen.
 2
@@ -985,35 +961,27 @@ oder privaten Körperschaften übertragen.
 3
 Der Regierungsrat legt die Leistungsvereinbarungsperioden, das Kontrollverfahren
 und die Finanzierungsgrundsätze fest.
-1
-
 § 61a * Schulsozialarbeit
+1
 Die Schulträger können eine Schulsozialarbeiterin oder einen Schulsozialarbeiter
 bestellen.
 2
 Der Regierungsrat regelt die fachliche Unterstützung der Schulsozialarbeiterinnen
 und Schulsozialarbeiter sowie der Schulträger.
-1
-
 § 62
 Schularzt
-Für jede öffentliche und private Schule ist ein Schularzt zu bestellen, der die Gesundheitserziehung fördert, die gesundheitlichen Verhältnisse in der Schule überwacht und für vorbeugende Massnahmen sorgt.
-
 1
-
+Für jede öffentliche und private Schule ist ein Schularzt zu bestellen, der die Gesundheitserziehung fördert, die gesundheitlichen Verhältnisse in der Schule überwacht und für vorbeugende Massnahmen sorgt.
 § 63
 Schulzahnpflege
+1
 Die Schulzahnpflege bezweckt die Erhaltung gesunder Zähne, wobei den vorbeugenden Massnahmen besondere Bedeutung zukommt.
 2
 Die Schulgemeinden sind verpflichtet, die Schulzahnpflege durchzuführen.
-1
-
 § 64
 Lehrmittel
-Zur Beschaffung der Lehr- und Lernmittel unterhält der Kanton einen Lehrmittelverlag und ein didaktisches Zentrum.
-
 1
-
+Zur Beschaffung der Lehr- und Lernmittel unterhält der Kanton einen Lehrmittelverlag und ein didaktisches Zentrum.
 § 65 * Mediotheken
 Jede Standortgemeinde unterhält für ihre Schule eine Mediothek.
 
@@ -1134,24 +1102,21 @@ ohne weiteren Entscheid der Schulpflege aufgenommen. *
 5
 …*
 § 73a * Weiterbildung
+1
 Der Kanton kann für Mitglieder von Schulpflegen Weiterbildungskurse anbieten.
 2
 Er verrechnet die Kosten der Gemeinde oder dem Gemeindeverband weiter.
-1
-
 § 74
 Kompetenzgeld
 Zur Bestreitung besonderer nicht voraussehbarer Bedürfnisse der Schule ist der
-Schulpflege alljährlich im Voranschlag ein angemessener Kredit einzuräumen.
-
+Schulpflege alljährlich ein angemessener Budgetkredit einzuräumen. *
 1
 
 § 75
 Beschwerderecht
+1
 Gegen Entscheide der Schulpflege kann innert 30 Tagen von der Zustellung an
 Beschwerde beim Schulrat des Bezirks geführt werden.Vorbehalten bleibt die Zuständigkeit der Bezirksgerichtspräsidentin beziehungsweise des Bezirksgerichtspräsidenten gemäss § 37a Abs. 4 sowie die für dieses Verfahren geltenden Fristen. *
-
-1
 
 7.2. Schulrat des Bezirks
 § 76
@@ -1178,10 +1143,9 @@ Vollzug der Weisungen höherer Instanzen.
 Er entscheidet über Beschwerden gegen Entscheide der Schulpflegen des Bezirks,
 wenn es sich nicht um solche des Strafverfahrens gemäss § 37a handelt. *
 § 78 * Beschwerderecht
+1
 Gegen Entscheide des Schulrats des Bezirks kann innert 30 Tagen von der Zustellung an Beschwerde beim Regierungsrat geführt werden; vorbehalten bleibt § 38f
 Abs. 2 dieses Gesetzes.
-
-1
 
 7.3. Erziehungsrat
 § 79
@@ -1191,6 +1155,7 @@ Der Erziehungsrat besteht aus 11 Mitgliedern; den Vorsitz führt der Vorsteher d
 Erziehungsdepartementes 1); die übrigen Mitglieder werden vom Grossen Rat gewählt, 4 Mitglieder auf Vorschlag der Kantonalkonferenz.
 § 80
 Aufgaben
+1
 Der Erziehungsrat ist als vorberatende Behörde des Regierungsrats und beratende
 Behörde des Departements Bildung, Kultur und Sport in allen Schulfragen von
 grundsätzlicher Bedeutung anzuhören. *
@@ -1201,8 +1166,6 @@ die Prüfungen in den öffentlichen Schulen;
 b)
 die Schulorganisation, soweit sie nicht dem Regierungsrat oder dem Departement Bildung, Kultur und Sport überlassen ist, insbesondere die Zusammenarbeit zwischen den einzelnen Stufen und Typen;
 c) * das Lehrmittelwesen.
-1
-
 § 81
 Genehmigung durch den Regierungsrat
 1
@@ -1228,10 +1191,9 @@ Schulversuche
 1
 Der Erziehungsrat kann für örtlich und zeitlich begrenzte Schulversuche die Einrichtung besonderer Schul- und Unterrichtsformen gestatten.
 § 85 * Beschwerderecht
+1
 Gegen Entscheide des Erziehungsrats kann innert 30 Tagen von der Zustellung an
 Beschwerde beim Regierungsrat geführt werden.
-
-1
 
 7.4. Erziehungsdepartement 1)
 § 86
@@ -2383,6 +2345,7 @@ Beschluss
 08.11.2011
 06.12.2011
 06.12.2011
+08.05.2012
 
 32
 
@@ -2407,6 +2370,7 @@ Inkrafttreten
 01.08.2013
 01.01.2013
 01.01.2013
+01.01.2014
 
 Element
 § 66 Abs. 1
@@ -2429,6 +2393,7 @@ Element
 § 91 Abs. 4
 § 37 Abs. 3
 § 38d Abs. 2
+§ 74 Abs. 1
 
 Änderung
 geändert
@@ -2449,6 +2414,7 @@ eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 geändert
 geändert
 
@@ -2473,6 +2439,7 @@ AGS 2012/7-4
 AGS 2012/7-4
 AGS 2012/6-3
 AGS 2012/6-3
+AGS 2013/7-1
 
 401.100
 
@@ -3207,6 +3174,7 @@ Titel 4.2.
 § 73 Abs. 4
 § 73 Abs. 5
 § 73a
+§ 74 Abs. 1
 § 75 Abs. 1
 
 Beschluss
@@ -3268,6 +3236,7 @@ Beschluss
 08.11.2011
 01.03.2005
 17.12.2002
+08.05.2012
 16.03.2010
 
 Inkrafttreten
@@ -3329,6 +3298,7 @@ Inkrafttreten
 01.08.2013
 01.08.2005
 01.01.2005
+01.01.2014
 01.01.2011
 
 Änderung
@@ -3391,12 +3361,12 @@ aufgehoben
 aufgehoben
 eingefügt
 geändert
+geändert
 
 § 76 Abs. 1
 § 76 Abs. 2
 § 76 Abs. 3
 § 77 Abs. 1
-§ 77 Abs. 3
 § 77 Abs. 3
 
 01.03.2005
@@ -3404,18 +3374,15 @@ geändert
 01.03.2005
 08.11.2011
 18.03.2008
-16.03.2010
 
 01.08.2005
 01.07.2000
 01.08.2005
 01.08.2013
 01.01.2009
-01.01.2011
 
 geändert
 aufgehoben
-geändert
 geändert
 geändert
 geändert
@@ -3479,6 +3446,7 @@ AGS 2006 S. 133
 AGS 2012/7-4
 AGS 2005 S. 254
 AGS 2004 S. 157
+AGS 2013/7-1
 AGS 2010/5-3, AGS
 2010/5-4
 AGS 2005 S. 254
@@ -3486,13 +3454,22 @@ AGS 2000 S. 89
 AGS 2005 S. 254
 AGS 2012/7-4
 AGS 2008 S. 416
-AGS 2010/5-3, AGS
-2010/5-4
 
 35
 
 401.100
 Element
+§ 77 Abs. 3
+
+Beschluss
+16.03.2010
+
+Inkrafttreten
+01.01.2011
+
+Änderung
+geändert
+
 § 78
 § 80 Abs. 1
 § 80 Abs. 2, lit. c)
@@ -3514,9 +3491,6 @@ Element
 § 91 Abs. 3
 § 91 Abs. 4
 
-36
-
-Beschluss
 04.12.2007
 01.03.2005
 01.03.2005
@@ -3538,7 +3512,6 @@ Beschluss
 08.11.2011
 08.11.2011
 
-Inkrafttreten
 01.01.2009
 01.08.2005
 01.08.2005
@@ -3560,7 +3533,6 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 
-Änderung
 totalrevidiert
 geändert
 eingefügt
@@ -3582,7 +3554,11 @@ aufgehoben
 aufgehoben
 aufgehoben
 
+36
+
 AGS Fundstelle
+AGS 2010/5-3, AGS
+2010/5-4
 AGS 2008 S. 363
 AGS 2005 S. 254
 AGS 2005 S. 254
