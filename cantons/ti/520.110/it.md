@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "520.110"
 title: "Regolamento sulla protezione civile"
 lang: "it"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/129644/it"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/129648/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23070"
 format: "pdf"
 ---
@@ -54,19 +54,27 @@ Art. 3
 protezione civile) nelle forme previste dalla legge.
 2I comprensori delle Regioni di protezione civile sono i seguenti:
 a) Regione TreValli: Distretti di Riviera, Leventina e Blenio;
-b) Regione Bellinzonese: Distretto di Bellinzona, esclusi i Comuni di Isone e Medeglia;
+1
+b) Regione Bellinzonese: Distretto di Bellinzona, escluso il Comune di Isone;
 c) Regione Locarno e Vallemaggia: Distretti di Locarno e Vallemaggia;
 d) Regione Lugano-Campagna: Circoli della Magliasina, Sessa, Breno, Capriasca, Taverne e
-Agno, escluso il Comune di Muzzano, Comuni di Cadempino, Cureglia, Lamone, Isone e
-Medeglia;
-e) Regione Lugano-Città: Comuni di Lugano e Muzzano, Circoli di Carona, Sonvico e Vezia,
-esclusi i Comuni di Cadempino, Cureglia e Lamone;
+2
+Agno, escluso il Comune di Muzzano, Comuni di Cadempino, Cureglia, Lamone e Isone;
+e) Regione Lugano-Città: Comuni di Lugano e Muzzano, Circoli di Paradiso e Vezia, esclusi i
+3
+Comuni di Cadempino, Cureglia e Lamone;
 f) Regione Mendrisiotto: Distretto di Mendrisio e Circolo del Ceresio.
-3Le Regioni suddividono il loro territorio tenendo conto delle direttive federali e cantonali.
-b. Compiti
-
 1
 
+Lett. modificata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
+Lett. modificata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
+3
+Lett. modificata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
+2
+
+3Le Regioni suddividono il loro territorio tenendo conto delle direttive federali e cantonali.
+
+b. Compiti
 Art. 4
 La Regione esercita tutte le attribuzioni che la legge assegna ai Comuni, riservato
 quanto previsto dall’articolo 7 del presente regolamento, ed in particolare:
@@ -130,27 +138,35 @@ a) allarmare la popolazione in tempo di pace;
 b) comunicare alla Regione le mutazioni del controllo degli abitanti concernenti i militi;
 c) effettuare tempestivamente i controlli richiesti dalla Regione per gli assenti ingiustificati dai
 servizi;
-d) segnalare al Dipartimento ogni modifica o variante effettuata dal proprietario nella
-realizzazione del progetto di costruzione per il quale è stata rilasciata la licenza edilizia;
 
-2
-
+d)
 e)
 f)
 
+segnalare al Dipartimento ogni modifica o variante effettuata dal proprietario nella
+realizzazione del progetto di costruzione per il quale è stata rilasciata la licenza edilizia;
 segnalare al Dipartimento tutte le notifiche concernenti gli interventi edili che i proprietari di
 edifici intendono effettuare;
 segnalare al Dipartimento ogni abuso in materia di edilizia di protezione civile.
 
-Commissione cantonale consultiva (CCC)
+Conferenza dei Presidenti e dei Comandanti
+4
+delle Regioni di protezione civile
+5
+1Il Dipartimento e le Regioni costituiscono la Conferenza dei Presidenti e dei
 Art. 8
-Il Dipartimento nomina una Commissione cantonale consultiva per l’esame di problemi
-generali in materia di protezione civile e ne definisce i compiti e le competenze.
-Conferenza dei Presidenti delle Regioni
-1Le Regioni costituiscono la Conferenza dei Presidenti.
+Comandanti delle Regioni di protezione civile.
+2La Conferenza è presieduta dal Direttore del Dipartimento e si riunisce almeno una volta all’anno
+per discutere temi di portata generale.
+Commissione cantonale di protezione civile
+6
+(CCPCi)
+7
+1Il Dipartimento nomina una Commissione cantonale di protezione civile per l’esame di
 Art. 9
-2Il Cantone e la Conferenza dei Presidenti delle Regioni si riuniscono almeno una volta all’anno
-per discutere sull’impostazione e su altri temi di portata generale.
+problemi generali e ne definisce compiti e competenze.
+2La Commissione cantonale è composta dal Capo sezione del militare e della protezione della
+popolazione e dai Comandanti delle Regioni di protezione civile.
 Capitolo terzo
 Militi e istruzione
 Volontari e naturalizzati
@@ -174,20 +190,35 @@ legge federale del 4 ottobre 2002 sulla protezione della popolazione e sulla pro
 (LPPC).
 Istruzione
 (art. 15 LPCi)
-1L’iter di formazione dei militi incorporati nella protezione civile si compone dei seguenti
+8
+1La formazione dei militi incorporati nella protezione civile si compone dei seguenti
 Art. 13
 moduli:
-istruzione generale di base;
-istruzione tecnica di base;
+istruzione di base;
 istruzione specialistica;
+istruzione complementare per specialisti;
 istruzione quadri.
-2Non esiste il diritto ad accedere automaticamente alla formazione tecnica di base.
+2Non esiste il diritto ad accedere automaticamente all’istruzione specialistica.
 3Il Dipartimento stabilisce i contenuti dell’istruzione e ne sorveglia l’esecuzione.
 Cambiamenti di funzione e di incorporazione
-1La Regione può modificare la funzione iniziale del milite fino al termine dell’istruzione
+1La Regione può richiedere all’ufficiale di reclutamento di modificare la funzione iniziale
 Art. 14
-generale di base, dandone immediata comunicazione al Dipartimento.
+9
+del milite fino al termine dell’istruzione di base.
+4
+
+Nota marginale modificata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
+Art. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
+6
+Nota marginale modificata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
+7
+Art. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
+8
+Art. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
+5
+
 2Il cambiamento di Regione avviene per decisione delle Regioni interessate, con comunicazione al
+
 Dipartimento.
 Capitolo quarto
 Formazioni specialistiche e di intervento
@@ -198,19 +229,14 @@ formazioni di primo scaglione sono costituite dai primi elementi necessari all�
 2Il Dipartimento può ordinare alla Regione la creazione di ulteriori formazioni specialistiche.
 3Il Dipartimento emana le necessarie disposizioni per l’istruzione, l’equipaggiamento e le
 attrezzature speciali.
-
-3
-
 Costi
-1I costi per l’equipaggiamento, per le attrezzature e per i veicoli sono per principio a
+
+10
+
+1I costi per il finanziamento di quanto previsto dall’art. 48 cpv. 1 LPCi sono ripartiti tra
 Art. 16
-carico delle Regioni;
-2Il Cantone partecipa ai costi del materiale per le formazioni di primo intervento.
-3Il Dipartimento decide in merito all’alienazione di materiale, mezzi ed equipaggiamento forniti dal
-Cantone o da questo finanziato; in quest’ultimo caso, alla Regione è versata una parte del ricavo
-in proporzione ai costi d’acquisto da essa sostenuti.
-Nel caso di vendita, i partner della protezione della popolazione hanno la priorità.
-4I costi per l’impiego ordinato dalla Regione di protezione civile sono a carico di quest’ultima, quelli
+Regioni e Cantone dando priorità alle formazioni di primo intervento.
+2I costi per l’impiego ordinato dalla Regione di protezione civile sono a carico di quest’ultima, quelli
 ordinati dal Cantone o da altre Regioni, al di fuori del comprensorio regionale sono, per principio, a
 carico di chi ha ordinato l’intervento; in casi eccezionali, il Cantone può assumersi tali oneri.
 
@@ -228,7 +254,8 @@ Costruzioni protette
 Zone di valutazione
 1La raccolta dei dati e la determinazione delle zone di valutazione sono aggiornate di
 Art. 19
-regola ogni quattro anni.
+11
+regola ogni cinque anni.
 2Le zone di valutazione possono essere in casi eccezionali estese oltre i confini comunali se
 attraverso questa operazione si ottiene una compensazione ottimale dei posti protetti.
 3Il fabbisogno di posti protetti nelle zone di valutazione è coperto quando esiste un posto protetto
@@ -251,6 +278,14 @@ rifugi e delle sirene d’allarme.
 legittimazione.
 3Il proprietario e il possessore dell’edificio devono essere preventivamente avvisati e possono
 presenziare al sopralluogo.
+9
+
+Cpv. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
+Art. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
+11
+Cpv. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
+10
+
 Raggruppamento di rifugi
 Art. 22
 Per assicurare entro un congruo termine la realizzazione di rifugi collettivi, il proprietario
@@ -261,11 +296,7 @@ Collaudo
 1Per l’esecuzione del collaudo il Dipartimento fissa una tassa dell’importo massimo di
 Art. 23
 fr. 500.-- da versare alla Regione che effettua il collaudo.
-
-4
-
 2Se il collaudo deve essere ripetuto poiché la costruzione non ottempera le condizioni tecniche
-
 stabilite dalla legislazione e dalle prescrizioni in materia, la tassa è nuovamente dovuta.
 3Se il collaudo non può essere eseguito per impedimenti causati dal proprietario, l’ente incaricato
 fattura le spese.
@@ -301,37 +332,98 @@ costruzione e è incassata dal Cantone.
 tassa di decisione.
 3La tassa per ogni collaudo è dovuta dal proprietario dell’immobile alla Regione che ne esegue il
 collaudo.
+12
+
+Capitolo quinto bis
+Sistemi di allarme
+
+Impianti di allarme combinati
+(art. 28a LPCi)
+13
+Art. 28a I costi generati dagli impianti di allarme combinati saranno sopportati metà ciascuno
+dalla Regione e dal gestore degli impianti di accumulazione.
 Capitolo sesto
 Contributi sostitutivi
+
+12
+13
+
+Capitolo introdotto dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
+Art. introdotto dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
+
 Ammontare e Incasso
 (art. 35 cpv. 1 LPCi)
+14
 1Il Dipartimento fissa l’ammontare dei contributi sostitutivi.
 Art. 29
 2Il Dipartimento fissa all’inizio di ogni anno i contributi sostitutivi a dipendenza del numero dei posti
 protetti obbligatori dei rifugi e ne dà pubblicazione sul Foglio ufficiale.
-3I contributi sono incassati dal Comune, prima dell’inizio dei lavori, e figurano in un conto separato.
-4L’incasso e la gestione dei contributi sostitutivi possono essere affidati alla Regione che tiene un
-conto particolare dove gli stessi vengono contabilizzati separatamente per Comune.
+3La fatturazione e l’incasso dei contributi sono compito del Cantone. 15
+4…16
 Impiego
-(art. 36 cpv. 1 LPCi)
+17
+(art. 36 LPCi)
 Art. 30
 L’impiego dei contributi sostitutivi deve essere approvato e autorizzato dal
 Dipartimento, il quale tiene il controllo dei contributi sostitutivi incassati, conservati e spesi.
 Utilizzo per altri scopi di protezione civile
-(art. 36 cpv. 3 e 4 LPCi)
+18
+(art. 36 LPCi)
+19
 Art. 31
-Il Dipartimento, sentiti il Comune interessato, la Regione coinvolta e la Commissione
-consultiva cantonale, potrà definire le priorità sull’impiego dei contributi sostitutivi per altri scopi di
+Il Dipartimento definisce le priorità sull’impiego dei contributi sostitutivi per altri scopi di
 protezione civile.
+Utilizzo dei fondi
+20
+Art. 31a 1Per i rifugi pubblici e il rinnovo dei rifugi obbligatori, i fondi sono prelevati
+sussidiariamente:
+a) dal conto contributi sostitutivi della Regione di PCi versati nel Comune dove è ubicato il
+rifugio;
+b) dal Fondo contributi sostitutivi del Cantone dall’importo disponibile del Comune dove è
+ubicato il rifugio;
+c) dal conto contributi sostitutivi della Regione di PCi dall’importo disponibile in percentuale di
+quei Comuni con un grado di copertura superiore al 100%;
+d) dal Fondo contributi sostitutivi del Cantone dall’importo disponibile;
+e) dai mezzi propri del Comune interessato.
+2Per gli altri scopi di PCi a favore di una Regione, i fondi sono prelevati sussidiariamente:
+a) dal conto contributi sostitutivi della Regione dall’importo disponibile in percentuale di quei
+Comuni con un grado di copertura superiore al 100%;
+b) eventualmente dal fondo del Cantone dall’importo disponibile;
+c) dai mezzi propri della Regione interessata.
+3Per gli altri scopi di PCi a favore del Cantone, i fondi sono prelevati sussidiariamente:
+a) dal Fondo contributi sostitutivi del Cantone dall’importo disponibile;
+b) dai mezzi propri del Cantone.
 Modalità di impiego dei contributi sostitutivi
-
-5
-
 1I contributi sostitutivi sono versati al beneficiario in base all’avanzamento dei lavori o
 Art. 32
 dietro fattura controllata e accettata.
 2L’ultima rata è versata di regola al termine della prestazione riconosciuta e dopo l’approvazione
 della liquidazione finale.
+14
+
+Norma transitoria introdotta dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
+Norma transitoria dell’articolo 29
+Riversamento dei contributi sostitutivi decisi fino al 31 dicembre 2013
+1I Comuni riversano alle Regioni, al più tardi entro il 30 giugno 2017, i contributi sostitutivi in giacenza
+decisi fino al 31 dicembre 2011; il riversamento può avvenire in rate annuali di almeno un quarto
+dell’importo, con scadenza alla fine di giugno.
+2I Comuni riversano alle Regioni i contributi sostitutivi in giacenza decisi tra il 1° gennaio 2012 e il 31
+dicembre 2013; il riversamento ha luogo entro il 30 giugno 2014. Per gli anni seguenti fino al conguaglio
+del 2018, il riversamento avrà luogo ogni anno entro il 30 giugno.
+3Le Regioni riversano al Cantone i contributi sostitutivi decisi tra il 1° gennaio 2012 e il 31 dicembre
+2013; il riversamento, di cui al cpv. 2, ha luogo entro ogni 30 luglio.
+15
+Cpv. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
+16
+Cpv. abrogato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
+17
+Nota marginale modificata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
+18
+Nota marginale modificata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
+19
+Art. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
+20
+Art. introdotto dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
 
 Rimedi di diritto
 1Contro le decisioni in materia di contributi sostitutivi è data facoltà di reclamo al
@@ -355,8 +447,9 @@ di costruzioni di rifugi, del loro equipaggiamento ed arredamento e della loro m
 Dipartimento fissa un congruo termine per la realizzazione delle misure correttive.
 2Se il termine assegnato scade infruttuosamente, il Dipartimento adotta le misure necessarie.
 3Le spese sono a carico del proprietario.
-4Se la realizzazione del rifugio non è più possibile, il proprietario è tenuto a versare al Comune il
-contributo sostitutivo e al Cantone l’eventuale multa.
+4Se la realizzazione del rifugio non è più possibile, il proprietario è tenuto a versare al Cantone il
+21
+contributo sostitutivo e l’eventuale multa.
 5Rimane riservato il procedimento penale.
 Capitolo ottavo
 Disposizioni finali
@@ -372,4 +465,6 @@ esecutivi ed entra in vigore il 1° luglio 2008.
 
 Pubblicato nel BU 2008, 320.
 
-6
+21
+
+Cpv. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
