@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/791"
 title: "Ordonnance du 26 novembre 2003 sur les marchés du bétail de boucherie et de la viande (Ordonnance sur le bétail de boucherie, OBB)"
 short: "OBB"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/791/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-791-20120101-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/791/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-791-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,11 @@ format: "pdf"
 Ordonnance
 sur les marchés du bétail de boucherie et de la viande
 (Ordonnance sur le bétail de boucherie, OBB)
-du 26 novembre 2003 (Etat le 1er janvier 2012)
+du 26 novembre 2003 (Etat le 1er janvier 2014)
 
 Le Conseil fédéral suisse,
-vu les art. 21, al. 2, 22, al. 4, 23, al. 1, 48, al. 2, 49, 51, al. 1, et 177 de la loi
-du 29 avril 1998 sur l’agriculture (LAgr)1,2
+vu les art. 21, al. 2, 22, al. 4, 49, 51, al. 1, et 177 de la loi du 29 avril 1998
+sur l’agriculture1,2
 arrête:
 
 Chapitre 1
@@ -64,8 +64,8 @@ RO 2003 5473
 1
 RS 910.1
 2
-Nouvelle teneur selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er août 2006
-(RO 2006 2539).
+Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3977).
 3
 RS 916.01
 4
@@ -76,12 +76,12 @@ Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1e
 
 916.341
 
-Agriculture
+Production agricole
 
 c.
 
 les animaux de l’espèce porcine abattus dans des entreprises qui accueillent
-chaque année moins de 1200 unités d’abattage, et
+chaque année moins de 1200 unités d’abattage; et
 
 d.
 
@@ -149,7 +149,7 @@ RS 916.40
 Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6427).
 
-Bétail de boucherie
+O sur le bétail de boucherie
 
 916.341
 
@@ -181,29 +181,15 @@ Art. 5
 
 Systèmes de taxation et de classification
 
-1 L’Office fédéral de l’agriculture (office) définit les systèmes de taxation et de clas-
+1 L’Office fédéral de l’agriculture (OFAG) définit les systèmes de taxation et de
 
-sification sur la base des critères mentionnés à l’art. 4.
+classification sur la base des critères mentionnés à l’art. 4.12
 2 Il désigne les appareils techniques nécessaires à la taxation de la qualité des ani-
 
 maux abattus de l’espèce porcine et définit leur utilisation et leur surveillance.
 3 Les investissements et les coûts d’exploitation des appareils techniques sont assu-
 
 més par les abattoirs.
-
-Chapitre 3
-
-Marchés publics
-
-Art. 612
-
-Désignation
-
-1 L’organisation mandatée en vertu de l’art. 26, al. 1, let. b, désigne, pour l’année
-
-civile, les marchés publics des animaux des espèces bovine et ovine. La désignation
-se fait en accord avec les cantons et les organisations paysannes et requiert
-l’approbation de l’office.
 
 10
 11
@@ -213,15 +199,28 @@ Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 
 (RO 2007 6427).
 Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6427).
-Nouvelle teneur selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er août 2006
-(RO 2006 2539).
+Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3977).
 
 3
 
 916.341
 
-Agriculture
+Production agricole
 
+Chapitre 3
+
+Marchés publics
+
+Art. 613
+
+Désignation
+
+1 L’organisation mandatée en vertu de l’art. 26, al. 1, let. b, désigne, pour l’année
+
+civile, les marchés publics des animaux des espèces bovine et ovine. La désignation
+se fait en accord avec les cantons et les organisations paysannes et requiert
+l’approbation de l’OFAG.
 2 Ne peut être désigné comme marché public qu’un marché sur lequel, entre le
 
 1er juillet et le 30 juin précédant l’année civile, au moins 50 animaux en moyenne
@@ -251,7 +250,7 @@ amenés et mis en adjudication ainsi que sur ceux attribués dans le cadre du d�
 et attribués.
 2 Les animaux amenés sur les marchés publics doivent être mis en adjudication par
 
-appel public.13
+appel public.14
 Art. 8
 
 Contributions à l’infrastructure dans la région de montagne
@@ -263,14 +262,8 @@ pour autant qu’il s’agisse de mesures collectives.
 2 Par région de montagne en relation avec les marchés publics, on entend les zones
 
 de montagne I à IV au sens de l’ordonnance du 7 décembre 1998 sur le cadastre de
-la production agricole et la délimitation de zones14. Pour le classement selon les
+la production agricole et la délimitation de zones15. Pour le classement selon les
 zones, l’emplacement des marchés est déterminant. Si le marché est situé hors de la
-région de montagne, des contributions à l’infrastructure sont octroyées lorsque plus
-de deux tiers des animaux qui y étaient commercialisés durant l’année civile précédente provenaient directement de la région de montagne.15
-3 La contribution s’élève à 50 % des coûts imputables, mais ne doit pas dépasser
-
-50 000 francs par projet.
-
 13
 14
 15
@@ -279,14 +272,19 @@ de deux tiers des animaux qui y étaient commercialisés durant l’année civil
 
 Nouvelle teneur selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er août 2006
 (RO 2006 2539).
+Nouvelle teneur selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er août 2006
+(RO 2006 2539).
 RS 912.1
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6427).
 
-Bétail de boucherie
+O sur le bétail de boucherie
 
 916.341
 
+région de montagne, des contributions à l’infrastructure sont octroyées lorsque plus
+de deux tiers des animaux qui y étaient commercialisés durant l’année civile précédente provenaient directement de la région de montagne.16
+3 La contribution s’élève à 50 % des coûts imputables, mais ne doit pas dépasser
+
+50 000 francs par projet.
 4 Sont imputables les coûts suivants:
 
 a.
@@ -327,13 +325,13 @@ plans de construction;
 
 b.
 
-autorisation de construire exécutoire, et
+autorisation de construire exécutoire; et
 
 c.
 
-preuve que le projet a été publié dans la feuille officielle du canton, conformément aux art. 12 et 12a de la loi fédérale du 1er juillet 1966 sur la protection de la nature et du paysage16.
+preuve que le projet a été publié dans la feuille officielle du canton, conformément aux art. 12 et 12a de la loi fédérale du 1er juillet 1966 sur la protection de la nature et du paysage17.
 
-2 Le canton examine la demande et la transmet à l’office pour décision, accompa-
+2 Le canton examine la demande et la transmet à l’OFAG18 pour décision, accompa-
 
 gnée de sa proposition. Il y joint, le cas échéant, les conditions et charges cantonales.
 3 L’office se prononce sur la demande et accorde la contribution au requérant par
@@ -343,9 +341,25 @@ fondant sur l’estimation des coûts, et le solde sur la base du décompte déf
 la fin des travaux.
 4 Les acquisitions peuvent être effectuées seulement après que la contribution a fait
 
-l’objet d’une décision exécutoire. L’office peut autoriser une acquisition anticipée si
-l’attente de l’entrée en force de la décision comporte de graves inconvénients. Une
+l’objet d’une décision exécutoire. L’OFAG peut autoriser une acquisition anticipée
+si l’attente de l’entrée en force de la décision comporte de graves inconvénients. Une
 telle autorisation ne donne cependant pas le droit de prétendre à une contribution.
+
+16
+17
+18
+
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6427).
+RS 451
+Nouvelle expression selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 3977). Il a été tenu compte de cette mod. dans tout le texte.
+
+5
+
+916.341
+
+Production agricole
 
 Chapitre 4
 
@@ -361,17 +375,9 @@ cas d’offre saisonnière excédentaire ou d’autres excédents temporaires,
 l’organisation mandatée en vertu de l’art. 26, al. 1, let. b et c, peut:
 a.
 
-16
-
 arrêter et opérer le dégagement des marchés publics surveillés;
-RS 451
 
-5
-
-916.341
 b.
-
-Agriculture
 
 arrêter et mettre sur pied des campagnes de stockage et des campagnes de
 ventes à prix réduits.
@@ -387,13 +393,13 @@ Art. 11
 
 Dégagement du marché
 
-1 Les détenteurs d’une part de contingent tarifaire selon l’art. 21 sont tenus de pren-
+1 Les détenteurs d’une part de contingent selon l’art. 21 sont tenus de prendre en
 
-dre en charge, conformément à leur part aux 10 % prévus, des animaux non achetés
-aux enchères sur les marchés publics surveillés.
+charge, conformément à leur part aux 10 % prévus, des animaux non achetés aux
+enchères sur les marchés publics surveillés.19
 2 La participation en pour-cent au dégagement du marché est notifiée aux détenteurs
-d’une part de contingent tarifaire par voie de décision, en même temps que les parts
-de contingent tarifaire selon l’art. 21, al. 2.
+d’une part de contingent20 par voie de décision, en même temps que les parts de
+contingent selon l’art. 21, al. 2.
 3 Les animaux non achetés aux enchères sont attribués aux personnes assujetties à la
 
 prise en charge obligatoire par l’organisation mandatée aux prix usuels pratiqués sur
@@ -402,16 +408,32 @@ Art. 12
 
 Garantie du dégagement du marché
 
-1 Les
+1 Les détenteurs d’une part de contingent peuvent être contraints par l’organisation
 
-détenteurs d’une part de contingent tarifaire peuvent être contraints par
-l’organisation mandatée de fournir des sûretés pour le dégagement du marché s’il
-existe des doutes concernant leur solvabilité.
-
+mandatée de fournir des garanties pour le dégagement du marché s’il existe des
+doutes concernant leur solvabilité.21
 2 Le montant des sûretés est fixé en fonction du volume des parts de contingent
 
 concernées, mais il ne doit pas dépasser 300 000 francs.
+
+19
+20
+21
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3977).
+Nouvelle expression selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 3977). Il a été tenu compte de cette mod. dans tout le texte.
+Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3977).
+
+O sur le bétail de boucherie
+
 Art. 13
+
+916.341
 
 Campagnes de stockage et de ventes à prix réduits
 
@@ -429,12 +451,8 @@ grâce à des contributions.
 4 Les contributions allouées pour les ventes à prix réduits ne doivent pas dépasser le
 
 tiers de la valeur marchande de la viande au moment de la réduction des prix.
-5 L’organisation mandatée établit les factures de l’office et les lui transmet.
-6 L’office verse les contributions.
-
-6
-
-Bétail de boucherie
+5 L’organisation mandatée établit les factures de l’OFAG et les lui transmet.
+6 L’OFAG verse les contributions.
 
 Chapitre 5
 Section 1
@@ -445,8 +463,6 @@ Répartition des contingents tarifaires
 Art. 14
 
 Contingent tarifaire no 5 «viande rouge»
-
-916.341
 
 1 Le contingent tarifaire no 5 «viande rouge» (produite principalement à partir de
 
@@ -482,7 +498,10 @@ CTP no 5.7: autres viandes.
 2 Le contingent tarifaire partiel «autres viandes» comprend les catégories de viande
 
 et de produits à base de viande suivantes (CV):
-a.17 CV no 5.71: viande et abats des animaux de l’espèce bovine, sans les morceaux parés de la cuisse de boeuf;
+a.22 CV no 5.71: viande et abats des animaux de l’espèce bovine, sans les morceaux parés de la cuisse de boeuf;
+
+22
+
 b.
 
 CV no 5.72: morceaux parés de la cuisse de bœuf; par morceaux parés de la
@@ -491,16 +510,21 @@ cuisse de bœuf, on entend les coins, tranches carrées et pièces rondes parés
 c.
 
 CV no 5.73: viande des animaux de l’espèce chevaline;
+Nouvelle teneur selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er août 2006
+(RO 2006 2539).
 
-d.18
+7
 
-CV no 5.74: viande et abats des animaux de l’espèce ovine;
+916.341
 
+Production agricole
+
+d.23 CV no 5.74: viande et abats des animaux de l’espèce ovine;
 e.
 
 CV no 5.75: viande des animaux de l’espèce caprine;
 
-f.19
+f.24
 
 CV no 5.76: abats des animaux des espèces porcine, chevaline et caprine;
 
@@ -517,11 +541,6 @@ Contingent tarifaire no 6 «viande blanche»
 1 Le contingent tarifaire no 6 «viande blanche» (produite principalement à partir
 
 d’aliments concentrés) est subdivisé en contingents tarifaires partiels (CTP):
-
-17
-18
-19
-
 a.
 
 CTP no 6.1: jambon séché à l’air;
@@ -529,19 +548,6 @@ CTP no 6.1: jambon séché à l’air;
 b.
 
 CTP no 6.2: jambon en boîte et jambon cuit;
-
-Nouvelle teneur selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er août 2006
-(RO 2006 2539).
-Nouvelle teneur selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er août 2006
-(RO 2006 2539).
-Nouvelle teneur selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er août 2006
-(RO 2006 2539).
-
-7
-
-916.341
-
-Agriculture
 
 c.
 
@@ -573,9 +579,7 @@ Art. 16
 Répartition des catégories de viande et de produits à base de viande
 et fixation des quantités à importer
 
-1 L’office fixe au plus une fois pour chaque période d’importation, par voie de déci-
-
-sion, la quantité à importer en ce qui concerne les catégories de viande et de produits
+1 L’OFAG fixe au plus une fois pour chaque période d’importation, par voie de décision, la quantité à importer en ce qui concerne les catégories de viande et de produits
 à base de viande ou les morceaux de viande qui y sont contenus, compte tenu de la
 situation du marché et après avoir consulté les milieux concernés, représentés par les
 organisations chargées des tâches prévues à l’art. 26. Par aloyaux en général, on
@@ -586,7 +590,21 @@ faux-filets.
 soumises aux dispositions prévues à l’al. 1.
 3 Par période d’importation, on entend:
 
-a.20 pour la viande des animaux de l’espèce bovine ainsi que la viande de porc en
+23
+24
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er août 2006
+(RO 2006 2539).
+Nouvelle teneur selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er août 2006
+(RO 2006 2539).
+
+O sur le bétail de boucherie
+
+916.341
+
+a.25 pour la viande des animaux de l’espèce bovine ainsi que la viande de porc en
 demi-carcasses: quatre semaines;
 b.
 
@@ -600,7 +618,7 @@ c.
 pour toutes les autres catégories de viande et de produits à base de viande:
 l’année civile.
 
-4 Dans des cas exceptionnels fondés, l’office peut:
+4 Dans des cas exceptionnels fondés, l’OFAG peut:
 
 a.
 
@@ -611,39 +629,28 @@ b.
 fixer une seconde quantité de viande et d’abats selon l’al. 3, let. b, à importer.
 
 4bis Les périodes d’importation visées aux al. 3 et 4 ne doivent ni se chevaucher ni
-dépasser l’année civile.21
-
-20
-21
-
-8
-
-Nouvelle teneur selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er août 2006
-(RO 2006 2539).
-Introduit par le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er août 2006
-(RO 2006 2539).
-
-Bétail de boucherie
-
-916.341
-
+dépasser l’année civile.26
 5 On parle de cas exceptionnels fondés selon l’al. 4 lorsque les milieux concernés
 
-soumettent à l’office des propositions décidées à une majorité de deux tiers aussi
+soumettent à l’OFAG des propositions décidées à une majorité de deux tiers aussi
 bien à l’échelon de la production qu’à celui de la transformation et du commerce.
-6 En cas de force majeure conduisant à des problèmes logistiques, l’office peut, à
+6 En cas de force majeure conduisant à des problèmes logistiques, l’OFAG peut, à
 
 titre exceptionnel, prolonger raisonnablement la période d’importation prévue pour
-les parts de contingent tarifaire attribuées et payées. Une demande dans ce sens doit
-être présentée à l’office avant la fin de la période d’importation.
-Art. 16a22
+les parts de contingent attribuées et payées. Une demande dans ce sens doit être
+présentée à l’OFAG avant la fin de la période d’importation.
+Art. 16a27
 
-Report de parts de contingent tarifaire non utilisées
+Report de parts de contingent non utilisées
 
-Sur demande écrite et motivée, l’office peut reporter sur la période d’importation
+Sur demande écrite et motivée, l’OFAG peut reporter sur la période d’importation
 suivante de la même année civile des quantités non utilisées de parts de contingent
-tarifaire d’une catégorie de viande, acquises par voie d’adjudication et payées,
-lorsque:
+d’une catégorie de viande, acquises par voie d’adjudication et payées, lorsque:
+
+25
+26
+27
+
 a.
 
 la quantité s’élève à au moins 500 kg et représente au plus 5 % des parts de
@@ -651,10 +658,23 @@ contingent attribuées et reportées pour être utilisées, et
 
 b.
 
-la demande parvient à l’office avant la fin de la période d’importation.
+la demande parvient à l’OFAG avant la fin de la période d’importation.
+
+Nouvelle teneur selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er août 2006
+(RO 2006 2539).
+Introduit par le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er août 2006
+(RO 2006 2539).
+Introduit par le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5447).
+
+9
+
+916.341
+
+Production agricole
 
 Section 2
-Attribution des parts de contingent tarifaire par voie de mise
+Attribution des parts de contingent par voie de mise
 en adjudication
 Art. 17
 
@@ -662,49 +682,34 @@ Mise en adjudication
 
 1 Les contingents tarifaires partiels 5.1 à 5.6, 6.1 à 6.3 ainsi que les quantités de
 
-viande à importer, fixées par l’office, appartenant aux catégories de viande et de
+viande à importer, fixées par l’OFAG, appartenant aux catégories de viande et de
 produits à base de viande 5.72, 5.73, 5.75, 5.76, 6.41 et 6.42 sont entièrement mis en
 adjudication.
-2 Le volume des importations fixé par l’office conformément à l’art. 16, appartenant
-
-aux catégories de viande et de produits à base de viande 5.71 et 5.74, est mis en
+2 Le volume des importations fixé par l’OFAG conformément à l’art. 16, appartenant aux catégories de viande et de produits à base de viande 5.71 et 5.74, est mis en
 adjudication à raison de 90 %.
 3 Compte
 
-tenu des offres qui lui sont parvenues, l’office peut, au moment de
+tenu des offres qui lui sont parvenues, l’OFAG peut, au moment de
 l’attribution, augmenter ou diminuer de 25 % au maximum la quantité mise en adjudication, appartenant aux catégories de viande et de produits à base de viande 5.71 à
 5.76, 6.41 et 6.42. Les autres dispositions sont publiées dans l’appel d’offres.
-
-22
-
-Introduit par le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 5447).
-
-9
-
-916.341
-Art. 1823
-
-Agriculture
+Art. 1828
 
 Conditions et dispositions particulières pour l’attribution des
-parts de contingent tarifaire de viande kascher
+parts de contingent de viande kascher
 
-1 Des parts de contingent tarifaire prélevées sur les contingents partiels 5.3 et 5.4
+1 Des parts de contingent prélevées sur les contingents partiels 5.3 et 5.4 sont attribuées à des personnes physiques ainsi qu’à des personnes et communautés de personnes morales appartenant à la communauté juive:
 
-sont attribuées à des personnes physiques ainsi qu’à des personnes et communautés
-de personnes morales appartenant à la communauté juive:
 a.
 
 qui s’engagent à livrer la viande importée exclusivement aux points de vente
-de viande kascher reconnus, ou
+de viande kascher reconnus; ou
 
 b.
 
 qui s’engagent à commercialiser la viande importée exclusivement dans
 leurs propres points de vente de viande kascher reconnus.
 
-2 L’office reconnaît un point de vente:
+2 L’OFAG reconnaît un point de vente:
 
 a.
 
@@ -722,59 +727,50 @@ majorité de la population du lieu.
 correspondent aux trimestres.
 4 Par enchère, 40 % au maximum du contingent partiel total mis aux enchères peu-
 
-vent être attribués à un détenteur de parts de contingent tarifaire si:
-a.
+vent être attribués à un détenteur de parts de contingent si:
 
-plus d’un ayant droit à des parts de contingents tarifaires participe à la mise
-aux enchères, et que
-
-b.
-
-la quantité totale des offres pouvant être prise en considération est supérieure
-au contingent partiel mis aux enchères.24
-
-5 Lorsque, en raison de l’application de l’al. 4, le contingent tarifaire mis aux enchè-
-
-res n’a pas été entièrement attribué, la quantité restante est immédiatement remise
-aux enchères et la part de contingent tarifaire maximale n’est plus appliquée.25
-
-23
-24
-25
+28
 
 10
 
 Nouvelle teneur selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er août 2006
 (RO 2006 2539).
-Introduit par le ch. III de l’O du 25 juin 2008, en vigueur depuis le 1er oct. 2008
-(RO 2008 3559).
-Introduit par le ch. III de l’O du 25 juin 2008, en vigueur depuis le 1er oct. 2008
-(RO 2008 3559).
 
-Bétail de boucherie
-
-Art. 18a26
+O sur le bétail de boucherie
 
 916.341
 
+a.
+
+plus d’un ayant droit à des parts de contingents29 participe à la mise aux enchères; et que
+
+b.
+
+la quantité totale des offres pouvant être prise en considération est supérieure
+au contingent partiel mis aux enchères.30
+
+5 Lorsque, en raison de l’application de l’al. 4, le contingent tarifaire mis aux enchè-
+
+res n’a pas été entièrement attribué, la quantité restante est immédiatement remise
+aux enchères et la part de contingent maximale n’est plus appliquée.31
+Art. 18a32
+
 Conditions et dispositions particulières pour l’attribution des
-parts de contingent tarifaire de viande halal
+parts de contingent de viande halal
 
-1 Des parts de contingent tarifaire prélevées sur les contingents partiels 5.5 et 5.6
+1 Des parts de contingent prélevées sur les contingents partiels 5.5 et 5.6 sont attribuées à des personnes physiques ainsi qu’à des personnes et communautés de personnes morales appartenant à la communauté musulmane:
 
-sont attribuées à des personnes physiques ainsi qu’à des personnes et communautés
-de personnes morales appartenant à la communauté musulmane:
 a.
 
 qui s’engagent à livrer la viande importée exclusivement aux points de vente
-de viande halal reconnus, ou
+de viande halal reconnus; ou
 
 b.
 
 qui s’engagent à commercialiser la viande importée exclusivement dans
 leurs propres points de vente de viande halal reconnus.
 
-2 L’office reconnaît un point de vente:
+2 L’OFAG reconnaît un point de vente:
 
 a.
 
@@ -792,37 +788,31 @@ doit être rédigée au moins dans une langue officielle, comprise par la majori
 correspondent aux trimestres.
 4 Par enchère, 40 % au maximum du contingent partiel total mis aux enchères peu-
 
-vent être attribués à un détenteur de parts de contingent tarifaire si:
+vent être attribués à un détenteur de parts de contingent si:
+
+29
+30
+31
+32
+33
+
 a.
 
-plus d’un ayant droit à des parts de contingents tarifaires participe à la mise
-aux enchères, et que
+plus d’un ayant droit à des parts de contingents participe à la mise aux enchères; et que
 
 b.
 
 la quantité totale des offres pouvant être prise en considération est supérieure
-au contingent partiel mis aux enchères.27
+au contingent partiel mis aux enchères.33
 
-5 Lorsque, en raison de l’application de l’al. 4, le contingent tarifaire mis aux enchè-
-
-res n’a pas été entièrement attribué, la quantité restante est immédiatement remise
-aux enchères et la part de contingent tarifaire maximale n’est plus appliquée.28
-Art. 19
-
-Délai de paiement
-
-1 L’importation au taux du contingent (TC) ou à droit nul est licite seulement lorsque
-
-la totalité du prix de l’adjudication a été payé.
-
-26
-27
-28
-
-Introduit par le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er août 2006
-(RO 2006 2539).
+Nouvelle expression selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 3977). Il a été tenu compte de cette mod. dans tout le texte.
 Introduit par le ch. III de l’O du 25 juin 2008, en vigueur depuis le 1er oct. 2008
 (RO 2008 3559).
+Introduit par le ch. III de l’O du 25 juin 2008, en vigueur depuis le 1er oct. 2008
+(RO 2008 3559).
+Introduit par le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er août 2006
+(RO 2006 2539).
 Introduit par le ch. III de l’O du 25 juin 2008, en vigueur depuis le 1er oct. 2008
 (RO 2008 3559).
 
@@ -830,13 +820,24 @@ Introduit par le ch. III de l’O du 25 juin 2008, en vigueur depuis le 1er oct.
 
 916.341
 
-Agriculture
+Production agricole
 
-2 Ne sont pas soumises à la disposition prévue à l’al. 1 les parts de contingent tari-
+5 Lorsque, en raison de l’application de l’al. 4, le contingent tarifaire mis aux enchè-
 
-faire attribuées pour la durée d’une période contingentaire (année civile) et les parts
-des contingents 101, 102 et 301 selon l’annexe 2 de l’ordonnance du 8 mars 2002
-sur le libre-échange29.30 L’importation au TC ou à droit nul est licite seulement:
+res n’a pas été entièrement attribué, la quantité restante est immédiatement remise
+aux enchères et la part de contingent maximale n’est plus appliquée.34
+Art. 19
+
+Délai de paiement
+
+1 L’importation au taux du contingent (TC) ou à droit nul est licite seulement lorsque
+
+la totalité du prix de l’adjudication a été payé.
+2 Ne sont pas soumises à la disposition prévue à l’al. 1 les parts de contingent attri-
+
+buées pour la durée d’une période contingentaire (année civile) et les parts des
+contingents 101, 102 et 301 selon l’annexe 2 de l’ordonnance du 8 mars 2002 sur le
+libre-échange35.36 L’importation au TC ou à droit nul est licite seulement:
 a.
 
 si le premier tiers du prix de l’adjudication a été payé avant l’importation du
@@ -845,7 +846,7 @@ premier tiers de la part de contingent attribuée;
 b.
 
 si le deuxième tiers du prix de l’adjudication a été payé avant l’importation
-du deuxième tiers de la part de contingent attribuée, et
+du deuxième tiers de la part de contingent attribuée; et
 
 c.
 
@@ -856,42 +857,37 @@ du troisième tiers de la part de contingent attribuée.
 
 a.
 
-en ce qui concerne les parts de contingent tarifaire attribuées pour la durée
-d’une période contingentaire et les parts des contingents 101 et 102 selon
-l’annexe 2 de l’ordonnance du 8 mars 2002 sur le libre-échange, de 90 jours
-pour le premier tiers du prix de l’adjudication, de 120 jours pour le deuxième tiers et de 150 jours pour le troisième tiers, à compter de la date à laquelle est rendue la décision;
+en ce qui concerne les parts de contingent attribuées pour la durée d’une période contingentaire et les parts des contingents 101 et 102 selon l’annexe 2
+de l’ordonnance du 8 mars 2002 sur le libre-échange, de 90 jours pour le
+premier tiers du prix de l’adjudication, de 120 jours pour le deuxième tiers et
+de 150 jours pour le troisième tiers, à compter de la date à laquelle est rendue la décision;
 
 b.
 
-en ce qui concerne les autres parts de contingent tarifaire, de 30 jours à
-compter de la date à laquelle est rendue la décision.31
+en ce qui concerne les autres parts de contingent, de 30 jours à compter de la
+date à laquelle est rendue la décision.37
 
-4 …32
+4 …38
 
 Art. 20
 
 Garantie
 
-1 Quiconque fait parvenir à l’office une garantie bancaire ou une autre garantie
+1 Quiconque fait parvenir à l’OFAG une garantie bancaire ou une autre garantie
 
-admise selon l’art. 49 de l’ordonnance du 5 avril 2006 sur les finances de la Confédération33 avant d’importer au taux du contingent ou à droit nul peut être exempté
-des dispositions figurant à l’art. 19, al. 1 et 2.34
-2 La garantie correspond au sixième du montant qui a été facturé au requérant pour
+admise selon l’art. 49 de l’ordonnance du 5 avril 2006 sur les finances de la Confé-
 
-les parts de contingent de viande achetées aux enchères pendant la deuxième année
-civile précédant la période contingentaire concernée.35
-
-29
-
-30
-31
-32
-33
 34
 35
 
+36
+37
+38
+
 12
 
+Introduit par le ch. III de l’O du 25 juin 2008, en vigueur depuis le 1er oct. 2008
+(RO 2008 3559).
 [RO 2002 1158, 2004 4599 4971, 2005 569, 2006 867 annexe ch. 3 2901 2995 annexe 4
 ch. II 8 4659, 2007 1469 annexe 4 ch. 22 2273 3417. RO 2008 3519 art. 7]. Voir
 actuellement l’O du 18 juin 2008 (RS 632.421.0).
@@ -901,35 +897,36 @@ Nouvelle teneur selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er
 (RO 2006 2539).
 Introduit par le ch. I de l’O du 9 juin 2006 (RO 2006 2539). Abrogé par le ch. III de l’O
 du 25 juin 2008, avec effet au 1er oct. 2008 (RO 2008 3559).
-RS 611.01
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6427).
-Nouvelle teneur selon le ch. III de l’O du 25 juin 2008, en vigueur depuis le 1er oct. 2008
-(RO 2008 3559).
 
-Bétail de boucherie
+O sur le bétail de boucherie
 
 916.341
 
-3 Pour ce qui est des personnes qui n’avaient pas droit à une part de contingent tari-
+dération39 avant d’importer au taux du contingent ou à droit nul peut être exempté
+des dispositions figurant à l’art. 19, al. 1 et 2.40
+2 La garantie correspond au sixième du montant qui a été facturé au requérant pour
 
-faire pendant la deuxième année précédant la période contingentaire en question, la
+les parts de contingent de viande achetées aux enchères pendant la deuxième année
+civile précédant la période contingentaire concernée.41
+3 Pour ce qui est des personnes qui n’avaient pas droit à une part de contingent
+
+pendant la deuxième année précédant la période contingentaire en question, la
 garantie correspond à la moyenne du prix de l’adjudication déterminant dû pour la
 période en question. Le prix de l’adjudication déterminant correspond au total des
 prix de l’adjudication fixés par décision.
-4 L’office fixe le montant de la garantie par voie de décision.
+4 L’OFAG fixe le montant de la garantie par voie de décision.
 
 Section 3
-Attribution des parts de contingent tarifaire sur la base
-d’une prestation en faveur de la production suisse
+Attribution des parts de contingent tarifaire sur la base d’une
+prestation en faveur de la production suisse
 Art. 21
 
-Attribution des parts de contingent tarifaire
+Attribution des parts de contingent
 
-1 Les parts de contingent tarifaire pour les catégories de viande et de produits à base
+1 Les parts de contingent pour les catégories de viande et de produits à base de
 
-de viande 5.71 et 5.74 sont attribuées à raison de 10 % sur la base d’une prestation
-en faveur de la production suisse.
+viande 5.71 et 5.74 sont attribuées à raison de 10 % sur la base d’une prestation en
+faveur de la production suisse.
 2 Les parts aux 10 % sont attribuées en fonction de la prestation de l’ayant droit en
 
 faveur de la production suisse, proportionnellement à l’ensemble des prestations
@@ -953,69 +950,141 @@ concernée.
 4 Un animal ne peut être pris en compte qu’une seule fois dans le calcul de la presta-
 
 tion en faveur de la production suisse.
-Art. 23
+39
+40
+41
 
-Demandes de parts de contingent tarifaire
+RS 611.01
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6427).
+Nouvelle teneur selon le ch. III de l’O du 25 juin 2008, en vigueur depuis le 1er oct. 2008
+(RO 2008 3559).
 
-Les demandes de parts de contingent tarifaire doivent être envoyées à l’office, au
-moyen du formulaire prévu à cet effet, au plus tard le 15 août précédant le début de
-la période contingentaire.
-Art. 24
-
-Utilisation des parts de contingent tarifaire
-
-Les détenteurs d’une part de contingent tarifaire peuvent importer les quantités
-fixées par l’office en vertu de l’art. 16 conformément aux parts qui leur ont été attribuées.
 13
 
 916.341
+Art. 23
+
+Production agricole
+
+Demandes de parts de contingent
+
+Les demandes de parts de contingent doivent être envoyées à l’OFAG, au moyen du
+formulaire prévu à cet effet, au plus tard le 15 août précédant le début de la période
+contingentaire.
+
+Section 3a
+Attribution des parts de contingent selon le nombre d’animaux
+abattus42
+Art. 24
+
+Utilisation des parts de contingent
+
+Les détenteurs d’une part de contingent peuvent importer les quantités fixées par
+l’OFAG en vertu de l’art. 16 conformément aux parts qui leur ont été attribuées.
+Art. 24a43
+Art. 24b44
+
+Demandes de parts de contingents selon le nombre
+d’animaux abattus
+
+1 Pour toute demande de part de contingent selon le nombre d’animaux abattus le
+
+numéro du PGI et le numéro BDTA selon l’art. 2, let. e, ou 21, al. 5, de l’ordonnance du 26 octobre 2011 sur la BDTA45 sont requis.
+2 Les demandes doivent être déposées au plus tard le 31 août précédant le début de la
+période contingentaire via le portail Internet Agate.
+3 Sont déterminants pour l’attribution des parts de contingent, les numéros de PGI
+
+enregistrés le 31 août précédant le début de la période contingentaire.
 
 Section 4
-
-Agriculture
 
 Renonciation à la répartition
 
 Art. 25
-1 La répartition des pâtés, des terrines, des granulés de viande destinés à la fabri-
+1 Les produits suivants des contingents n°05 et 06 ne sont pas soumis à une régle-
 
-cation industrielle de soupes et de sauces prêtes à l’emploi, de la farine et de la
-poudre de viande ainsi que d’autres produits semblables (ex 0210.1991,
-ex 0210.2010, 0210.9911, 0210.9912, ex 0210.9961, ex 0210.9971, ex 0210.9981,
-1602.2071, ex 1602.3110, ex 1602.3210, ex 1602.3910, ex 1602.4191,
-ex 1602.4210, ex 1602.4910, ex 1602.5091, 1602.9011) faisant partie des contingents tarifaires nos 5 et 6 n’est pas réglementée.36
+mentation de l’attribution des parts de contingent:
+
+42
+43
+44
+45
+
+14
+
+a.
+
+pâtés et terrines des numéros tarifaires 1602.2071, 1602.4910, 1602.5091,
+1602.9011;
+
+b.
+
+granulés de viande, farine et poudre de viande et autres produits semblables
+des numéros tarifaires 0210.1991, 0210.2010, 0210.9911, 0210.9912,
+
+Introduit par le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3977).
+Entre en vigueur ultérieurement.
+Introduit par le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3977).
+RS 916.404.1
+
+O sur le bétail de boucherie
+
+916.341
+
+0210.9961, 0210.9971, 0210.9981, 1602.2071, 1602.3110, 1602.3210,
+1602.3910, 1602.4191, 1602.4210, 1602.4910, 1602.5091, 1602.9011.46
 2 La répartition des abats comestibles destinés à la fabrication de conserves pour
 
 animaux et de gélatine (ex 0206.3091, ex 0206.4191 et ex 0206.4991) faisant partie
-du CTP n° 5.7 n’est pas réglementée. Les importations sont soumises aux dispositions de l’art. 14 de la loi du 18 mars 2005 sur les douanes37.38
+du CTP n° 5.7 n’est pas réglementée. Les importations sont soumises aux dispositions de l’art. 14 de la loi du 18 mars 2005 sur les douanes47.48
 
-Section 539
+Section 549
 Viande bovine de premier choix
 Art. 25a
 1 La viande bovine de premier choix (High Quality Beef) peut être importée dans le
 
 cadre du contingent tarifaire partiel no 5.711 lorsque la personne assujettie à
 l’obligation de déclarer conformément à l’art. 26 de la loi du 18 mars 2005 sur les
-douanes40 présente une attestation au bureau de douane lors de la procédure douanière.
+douanes50 présente une attestation au bureau de douane lors de la procédure douanière.
 2 L’attestation doit:
 
 a.
 
-36
-37
-38
-39
-
-40
-41
-
-14
-
 attester qu’il s’agit de High Quality Beef selon les critères du ch. 5 des Obligations du 12 avril 1979 contractées par la Suisse en matière d’importation
-de viande bovine41;
+de viande bovine51;
 
-Nouvelle teneur selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er août 2006
-(RO 2006 2539).
+b.
+
+correspondre au formulaire figurant à l’annexe 1 du Règlement (CE)
+no 810/2008 de la Commission du 11 août 2008 portant ouverture et mode
+de gestion des contingents tarifaires pour les viandes bovines de haute qualité, fraîches, réfrigérées ou congelées et pour la viande de buffle congelée52
+(nouvelle version);
+
+c.
+
+être établie en français, allemand, italien ou en anglais; et
+
+d.
+
+être signée par l’autorité désignée du pays fournisseur et munie d’un timbre
+officiel.
+
+3 Le bureau de douane contrôle l’attestation.
+
+46
+47
+48
+49
+
+50
+51
+52
+
+Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3977).
 RS 631.0
 Nouvelle teneur de la phrase selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le
 1er janv. 2008 (RO 2007 6427).
@@ -1025,28 +1094,13 @@ Nouvelle teneur selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er 
 (RO 2009 6369).
 RS 631.0
 RS 0.632.231.53
+JO L 219 du 14.8.2008, p. 3
 
-Bétail de boucherie
+15
 
 916.341
 
-b.
-
-correspondre au formulaire figurant à l’annexe 1 du Règlement (CE)
-no 810/2008 de la Commission du 11 août 2008 portant ouverture et mode
-de gestion des contingents tarifaires pour les viandes bovines de haute qualité, fraîches, réfrigérées ou congelées et pour la viande de buffle congelée42
-(nouvelle version);
-
-c.
-
-être établie en français, allemand, italien ou en anglais, et
-
-d.
-
-être signée par l’autorité désignée du pays fournisseur et munie d’un timbre
-officiel.
-
-3 Le bureau de douane contrôle l’attestation.
+Production agricole
 
 Chapitre 6
 
@@ -1056,17 +1110,14 @@ Art. 26
 
 Appel d’offres
 
-1 L’office confie à une ou plusieurs organisations privées les tâches suivantes:
+1 L’OFAG confie à une ou plusieurs organisations privées les tâches suivantes:
 
-a.
-
-taxation, sur les marchés publics surveillés, de la qualité des animaux abattus
+a.53 taxation, sur les marchés publics surveillés, de la qualité des animaux abattus
 des espèces bovine, porcine, chevaline, ovine et caprine ainsi que des animaux sur pied des espèces bovine et ovine;
-
 b.
 
 désignation et surveillance des marchés publics pour les animaux sur pied
-des espèces bovine et ovine, ainsi que dégagement des marchés publics surveillés, et
+des espèces bovine et ovine, ainsi que dégagement des marchés publics surveillés; et
 
 c.
 
@@ -1074,12 +1125,12 @@ organisation de campagnes de stockage et de ventes à prix réduits.
 
 2 Le transfert des tâches est effectué conformément à la loi fédérale du 16 décembre
 
-1994 sur les marchés publics43.44
+1994 sur les marchés publics54.55
 Art. 27
 
 Conventions de prestations
 
-1 L’office confie les tâches par le biais d’une ou de plusieurs conventions de presta-
+1 L’OFAG confie les tâches par le biais d’une ou de plusieurs conventions de presta-
 
 tions. Ces conventions règlent la portée, la procédure, les conditions et la rétribution
 des prestations exigées.
@@ -1090,22 +1141,7 @@ et financier, vis-à-vis de toute organisation ou entreprise de l’économie ca
 ont l’obligation de tenir une comptabilité analytique d’exploitation, comprenant une
 ventilation par poste de frais et par secteur d’activité de l’exploitation permettant
 une répartition des charges et produits par secteur de prestations.
-4 Les prestataires sont soumis à la surveillance de l’office.
-
-42
-43
-44
-
-JO L 219 du 14.8.2008, p. 3
-RS 172.056.1
-Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 5447).
-
-15
-
-916.341
-
-Agriculture
+4 Les prestataires sont soumis à la surveillance de l’OFAG.
 
 Chapitre 7
 
@@ -1115,16 +1151,48 @@ Art. 28
 
 Exécution
 
-L’office est chargé de l’exécution de la présente ordonnance, dans la mesure où
+L’OFAG est chargé de l’exécution de la présente ordonnance, dans la mesure où
 celle-ci n’en dispose pas autrement.
 Art. 29
 
 Abrogation du droit en vigueur
 
 L’ordonnance du 7 décembre 1998 sur les marchés du bétail de boucherie et de la
-viande45 est abrogée.
-Art. 30 à 3546
-Art. 35a47
+viande56 est abrogée.
+53
+54
+55
+
+16
+
+Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3977).
+RS 172.056.1
+Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5447).
+
+O sur le bétail de boucherie
+
+Art. 3057
+
+916.341
+
+Dispositions transitoires relatives à la modification du
+6 novembre 2013
+
+1 Pour la période contingentaire 2015, l’ensemble des animaux de l’espèce bovine
+
+acquis aux enchères sur des marchés publics surveillés sont imputables pour
+l’attribution selon l’art. 22, al. 1, let. a.
+2 Pour la période contingentaire 2015, la période allant du 1er janvier au 30 juin 2014
+est valable comme période de référence pour l’attribution selon l’art. 24. Pour
+l’attribution, il est tenu compte du nombre d’animaux abattus lorsque l’abattoir a
+indiqué, au moment de l’annonce de l’abattage à la banque de données sur le trafic
+des animaux, son propre numéro BDTA ou le numéro BDTA de la personne visée à
+l’art. 24, al. 3.
+
+Art. 31 à 3558
+Art. 35a59
 Art. 36
 
 Entrée en vigueur
@@ -1135,32 +1203,30 @@ Entrée en vigueur
 2 L’art. 7, al. 2, entre en vigueur le 1er juillet 2004.
 3 Les art. 8, 9 et 17, al. 3, entrent en vigueur le 1er janvier 2007.
 
-45
-46
-47
-
-16
+56
+57
+58
+59
 
 [RO 1999 111, 2000 401, 2001 314 2091 annexe ch. 18 2880, 2002 3495]
+Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3977).
 Abrogés par le ch. IV 72 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 Introduit par le ch. I de l’O du 9 juin 2006 (RO 2006 2539). Abrogé par le ch. I de l’O du
 26 oct. 2011, avec effet au 1er janv. 2012 (RO 2011 5447).
 
-Bétail de boucherie
-
-916.341
-Annexe48
-(art. 1)
-
-48
-
-Abrogée par le ch. I de l’O du 26 oct. 2011, avec effet au 1er janv. 2012 (RO 2011 5447).
-
 17
 
 916.341
 
+Production agricole
+
+Annexe60
+(art. 1)
+
+60
+
 18
 
-Agriculture
+Abrogée par le ch. I de l’O du 26 oct. 2011, avec effet au 1er janv. 2012 (RO 2011 5447).
