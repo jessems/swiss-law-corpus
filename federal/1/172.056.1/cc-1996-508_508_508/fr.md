@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/508_508_508"
 title: "Loi fédérale du 16 décembre 1994 sur les marchés publics (LMP)"
 short: "LMP"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20130101-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les marchés publics
 172.056.1
 
 (LMP)
-du 16 décembre 1994 (Etat le 1er janvier 2013)
+du 16 décembre 1994 (Etat le 1er janvier 2014)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 85, ch. 1, de la constitution1;
@@ -82,7 +82,7 @@ FF 1994 IV 995
 
 172.056.1
 
-Règlements pour l'administration
+Conseil fédéral et administration fédérale
 
 d.4 les services postaux et les services des automobiles de la Poste Suisse, pour
 autant que leurs activités ne concurrencent pas celles de tiers non soumis à
@@ -145,12 +145,12 @@ sente loi:
 
 2
 
-Nouvelle teneur selon le ch. 3 de l’appendice à loi du 30 avril 1997 sur l’organisation de
-la Poste, en vigueur depuis le 1er janv. 1998 (RO 1997 2465; FF 1996 III 1260).
-Introduite par l’art. 25 ch. 1 de la LF du 22 juin 2007 sur l’Inspection fédérale de la
-sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2007 5635; FF 2006 8383).
-Introduite par l’art. 27 de la loi du 12 juin 2009 sur les musées et les collections,
-en vigueur depuis le 1er janv. 2010 (RO 2009 5113 6427; FF 2007 6437).
+Nouvelle teneur selon le ch. 3 de l’app. à LF du 30 avril 1997 sur l’organisation de la
+Poste, en vigueur depuis le 1er janv. 1998 (RO 1997 2465; FF 1996 III 1260).
+Introduite par l’art. 25 ch. 1 de la LF du 22 juin 2007 sur l’IFSN, en vigueur depuis le
+1er janv. 2009 (RO 2007 5635; FF 2006 8383).
+Introduite par l’art. 27 de la LF du 12 juin 2009 sur les musées et les collections, en
+vigueur depuis le 1er janv. 2010 (RO 2009 5113 6427; FF 2007 6437).
 Introduite par l’art. 26 ch. 1 de la LF de l’Ass. féd. du 17 juin 2011 sur l’Institut fédéral de
 métrologie, en vigueur depuis le 1er janv. 2013 (RO 2011 6515; FF 2010 7305).
 
@@ -240,7 +240,7 @@ d.
 
 172.056.1
 
-Règlements pour l'administration
+Conseil fédéral et administration fédérale
 
 2.
 
@@ -271,7 +271,7 @@ même nature, la valeur des marchés sera calculée sur la base:
 a.
 
 de la valeur effective des marchés successifs adjugés au cours des douze
-mois précédents ou
+mois précédents; ou
 
 b.
 
@@ -311,9 +311,9 @@ b.
 pour les prestations fournies en Suisse, il n’adjuge le marché qu’à un soumissionnaire observant les dispositions relatives à la protection des travailleurs et les conditions de travail. Les prescriptions en vigueur au lieu où la
 prestation est fournie sont déterminantes;
 
-Mis à jour selon l’art. 1 de l’O du DFE du 23 nov. 2011 sur l’adaptation des valeurs seuils
-des marchés publics pour les années 2012 et 2013, en vigueur du 1er janv. 2012 au
-31 déc. 2013 (RO 2011 5581).
+Mis à jour selon l’art. 1 de l’O du DEFR du 2 déc. 2013 sur l’adaptation des valeurs seuils
+des marchés publics pour les années 2014 et 2015, en vigueur du 1er janv. 2014 au
+31 déc. 2015 (RO 2013 4395).
 Nouvelle expression selon le ch. I 2 de l’O du 15 juin 2012 (Réorganisation des
 départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655).
 
@@ -397,7 +397,7 @@ ils font l’objet d’une procédure de faillite.
 172.056.1
 Art. 12
 
-Règlements pour l'administration
+Conseil fédéral et administration fédérale
 
 Spécifications techniques
 
@@ -495,7 +495,7 @@ Négociations
 
 a.
 
-l’appel d’offres le prévoit ou
+l’appel d’offres le prévoit; ou
 
 b.
 
@@ -523,7 +523,7 @@ ments concernant l’appel d’offres.
 10
 11
 
-Nouvelle teneur selon le ch. 3 de l’appendice à la loi du 30 avril 1997 sur l’organisation
+Nouvelle teneur selon le ch. 3 de l’appendice à la LF du 30 avril 1997 sur l’organisation
 de la Poste, en vigueur depuis le 1er janv. 1998 (RO 1997 2465; FF 1996 III 1260).
 Introduit par le ch. 1 de l’annexe à la LF du 18 mars 2011 (6e révision de l’AI, premier
 volet), en vigueur depuis le 1er janv. 2012 (RO 2011 5659; FF 2010 1647).
@@ -532,7 +532,7 @@ volet), en vigueur depuis le 1er janv. 2012 (RO 2011 5659; FF 2010 1647).
 
 172.056.1
 
-Règlements pour l'administration
+Conseil fédéral et administration fédérale
 
 3 L’adjudication pour des biens largement standardisés peut se faire exclusivement
 
@@ -609,8 +609,8 @@ d’autres fournitures et services.
 
 8
 
-Nouvelle teneur selon le ch. 11 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur
-depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 17 juin 2005 sur le TAF, en
+vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 
 Marchés publics. LF
 
@@ -689,17 +689,17 @@ la décision concernant l’inscription des soumissionnaires sur la liste prévu
 l’art. 10.
 
 RS 172.021
-Nouvelle teneur selon le ch. 11 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur
-depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-Nouvelle teneur selon le ch. 11 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur
-depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 17 juin 2005 sur le TAF, en
+vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 17 juin 2005 sur le TAF, en
+vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 
 9
 
 172.056.1
 Art. 30
 
-Règlements pour l'administration
+Conseil fédéral et administration fédérale
 
 Délai de recours
 
@@ -760,13 +760,13 @@ prévue à l’art. 32, al. 2, ou 33.
 
 10
 
-Nouvelle teneur selon le ch. 11 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur
-depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-Nouvelle teneur selon le ch. 11 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur
-depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 17 juin 2005 sur le TAF, en
+vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 17 juin 2005 sur le TAF, en
+vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 RS 170.32
-Nouvelle teneur selon le ch. 11 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur
-depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+Nouvelle teneur selon le ch. 11 de l’annexe à la LF du 17 juin 2005 sur le TAF, en
+vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 
 Marchés publics. LF
 
@@ -811,4 +811,4 @@ ACF du 11 déc. 1995
 
 12
 
-Règlements pour l'administration
+Conseil fédéral et administration fédérale

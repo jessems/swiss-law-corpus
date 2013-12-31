@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/508_508_508"
 title: "Bundesgesetz vom 16. Dezember 1994 über das öffentliche Beschaffungswesen (BöB)"
 short: "BöB"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20130101-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 172.056.1
 
 (BöB)
-vom 16. Dezember 1994 (Stand am 1. Januar 2013)
+vom 16. Dezember 1994 (Stand am 1. Januar 2014)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 85 Ziffer 1 der Bundesverfassung1,
@@ -78,7 +78,7 @@ BBl 1994 IV 950
 
 172.056.1
 
-Weisungen an die Verwaltung
+Bundesrat und Bundesverwaltung
 
 d.4 die Post- und Automobildienste der Schweizerischen Post, soweit sie nicht
 Tätigkeiten in Konkurrenz zu Dritten ausüben, welche dem GATT-Übereinkommen nicht unterstehen. Die Automobildienste der Schweizerischen Post
@@ -127,8 +127,7 @@ Aufträge an Behinderteninstitutionen, Wohltätigkeitseinrichtungen und Strafans
 
 b.
 
-Aufträge, die im Rahmen von Agrar- oder Ernährungshilfsprogrammen
-erteilt werden;
+Aufträge, die im Rahmen von Agrar- oder Ernährungshilfsprogrammen erteilt werden;
 
 c.
 
@@ -181,8 +180,7 @@ Ausländische Anbieter und Anbieterinnen
 Dieses Gesetz ist anwendbar auf Angebote von Anbietern und Anbieterinnen aus:
 a.
 
-den Vertragsstaaten des GATT-Übereinkommens über das öffentliche
-Beschaffungswesen, soweit diese Staaten Gegenrecht gewähren;
+den Vertragsstaaten des GATT-Übereinkommens über das öffentliche Beschaffungswesen, soweit diese Staaten Gegenrecht gewähren;
 
 b.
 
@@ -204,9 +202,8 @@ durch Kauf, Leasing, Miete, Pacht oder Mietkauf;
 
 b.
 
-Dienstleistungsauftrag: Vertrag zwischen der Auftraggeberin und einem
-Anbieter oder einer Anbieterin über die Erbringung einer Dienstleistung
-nach Anhang 1 Annex 4 des GATT-Übereinkommens;
+Dienstleistungsauftrag: Vertrag zwischen der Auftraggeberin und einem Anbieter oder einer Anbieterin über die Erbringung einer Dienstleistung nach
+Anhang 1 Annex 4 des GATT-Übereinkommens;
 
 c.
 
@@ -236,7 +233,7 @@ b.
 
 172.056.1
 
-Weisungen an die Verwaltung
+Bundesrat und Bundesverwaltung
 
 c.
 
@@ -251,9 +248,8 @@ nach Artikel 2 Absatz 2 BöB,
 Durchführung ihrer in der Schweiz ausgeübten Tätigkeit im Bereich des
 Personentransports vergeben.8
 
-2 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung9 passt die
-Schwellenwerte im Einvernehmen mit dem Eidgenössischen Finanzdepartement
-(EFD) periodisch den Vorgaben des GATT-Übereinkommens an.
+2 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)9
+passt die Schwellenwerte im Einvernehmen mit dem Eidgenössischen Finanzdepartement (EFD) periodisch den Vorgaben des GATT-Übereinkommens an.
 
 Art. 7
 
@@ -264,9 +260,7 @@ Auftragswert
 Gesetzes zu umgehen.
 2 Vergibt die Auftraggeberin für die Realisierung eines Bauwerkes mehrere Bauauf-
 
-träge, so ist deren Gesamtwert massgebend. Der Bundesrat legt den Wert der
-einzelnen Bauaufträge fest, die auf jeden Fall den Bestimmungen dieses Gesetzes
-unterstehen. Er bestimmt, welchen prozentualen Anteil sie am Gesamtbauwerk ausmachen müssen (Bagatellklausel).
+träge, so ist deren Gesamtwert massgebend. Der Bundesrat legt den Wert der einzelnen Bauaufträge fest, die auf jeden Fall den Bestimmungen dieses Gesetzes unterstehen. Er bestimmt, welchen prozentualen Anteil sie am Gesamtbauwerk ausmachen müssen (Bagatellklausel).
 3 Vergibt
 
 die Auftraggeberin mehrere gleichartige Liefer- oder Dienstleistungsaufträge oder teilt sie einen Liefer- oder Dienstleistungsauftrag in mehrere gleichartige Einzelaufträge (Lose), so berechnet sich der Auftragswert aufgrund:
@@ -276,8 +270,7 @@ des tatsächlichen Wertes der während der vergangenen zwölf Monate vergebenen 
 
 b.
 
-des geschätzten Wertes der wiederkehrenden Aufträge, die in den zwölf
-Monaten nach der Vergabe des ersten Auftrages vergeben werden.
+des geschätzten Wertes der wiederkehrenden Aufträge, die in den zwölf Monaten nach der Vergabe des ersten Auftrages vergeben werden.
 
 4 Enthält ein Auftrag die Option auf Folgeaufträge, so ist der Gesamtwert mass-
 
@@ -299,9 +292,9 @@ a.
 4
 
 Die Auftraggeberin achtet in allen Phasen des Verfahrens auf die Gleichbehandlung der inländischen und der ausländischen Anbieter und Anbieterinnen.
-Fassung gemäss Art. 1 der V des EVD vom 23. Nov. 2011 über die Anpassung der
-Schwellenwerte im öffentlichen Beschaffungswesen für die Jahre 2012 und 2013, in Kraft
-vom 1. Jan. 2012 bis 31. Dez. 2013 (AS 2011 5581).
+Bereinigt gemäss Art. 1 der V des WBF vom 2. Dez. 2013 über die Anpassung der
+Schwellenwerte im öffentlichen Beschaffungswesen für die Jahre 2014 und 2015, in Kraft
+vom 1. Jan. 2014 bis 31. Dez. 2015 (AS 2013 4395).
 Ausdruck gemäss Ziff. I 2 der V vom 15. Juni 2012 (Neugliederung der Departemente), in
 Kraft seit 1. Jan. 2013 (AS 2012 3655).
 
@@ -325,9 +318,7 @@ erbringen, die Gleichbehandlung von Frau und Mann in Bezug auf die Lohngleichhei
 d.
 
 Sie wahrt den vertraulichen Charakter sämtlicher vom Anbieter oder der
-Anbieterin gemachten Angaben. Vorbehalten bleiben die nach der
-Zuschlagserteilung zu publizierenden Mitteilungen und die im Rahmen von
-Artikel 23 Absätze 2 und 3 zu erteilenden Auskünfte.
+Anbieterin gemachten Angaben. Vorbehalten bleiben die nach der Zuschlagserteilung zu publizierenden Mitteilungen und die im Rahmen von Artikel 23 Absätze 2 und 3 zu erteilenden Auskünfte.
 
 2 Der Auftraggeberin steht das Recht zu, die Einhaltung der Arbeitsschutzbestim-
 
@@ -386,7 +377,7 @@ den Verpflichtungen aus Artikel 8 nicht nachkommen;
 
 172.056.1
 
-Weisungen an die Verwaltung
+Bundesrat und Bundesverwaltung
 
 e.
 
@@ -466,12 +457,11 @@ Ausschreibung
 1 Jeder geplante Auftrag, der im offenen oder im selektiven Verfahren vergeben
 
 wird, muss einzeln ausgeschrieben werden.
-2
+2 Auftraggeberinnen nach Artikel 2 Absatz 2 und die Automobildienste der Schwei-
 
-Auftraggeberinnen nach Artikel 2 Absatz 2 und die Automobildienste der Schweizerischen Post, soweit sie Aufträge zur Durchführung ihrer in der Schweiz ausgeübten Tätigkeit im Bereich des Personentransports vergeben, dürfen statt dessen
+zerischen Post, soweit sie Aufträge zur Durchführung ihrer in der Schweiz ausgeübten Tätigkeit im Bereich des Personentransports vergeben, dürfen statt dessen
 Aufträge, die für einen bestimmten Zeitraum geplant sind, gesamthaft in einer einzigen Publikation veröffentlichen. Sie dürfen diese Aufträge auch im Rahmen eines
 Prüfungssystems nach Artikel 10 ausschreiben.10
-
 Art. 19
 
 Formvorschriften
@@ -496,8 +486,7 @@ es wird in der Ausschreibung darauf hingewiesen; oder
 
 b.
 
-kein Angebot erscheint als das wirtschaftlich günstigste nach Artikel 21
-Absatz 1.
+kein Angebot erscheint als das wirtschaftlich günstigste nach Artikel 21 Absatz 1.
 
 2 Der Bundesrat regelt das Verfahren nach den Grundsätzen der Vertraulichkeit, der
 
@@ -521,7 +510,7 @@ in Kraft seit 1. Jan. 1998 (AS 1997 2465; BBl 1996 III 1306).
 
 172.056.1
 
-Weisungen an die Verwaltung
+Bundesrat und Bundesverwaltung
 
 1bis Teilt die Auftraggeberin die zu beschaffenden Leistungen in Teilleistungen
 (Lose) auf, so kann sie festlegen, dass ein einzelner Anbieter oder eine einzelne
@@ -574,10 +563,9 @@ e.
 
 die ausschlaggebenden Merkmale und Vorteile des berücksichtigten Angebotes.
 
-3 Die
+3 Die Auftraggeberin muss Informationen nach Absatz 2 nicht liefern, wenn da-
 
-Auftraggeberin muss Informationen nach Absatz 2 nicht liefern, wenn
-dadurch:
+durch:
 
 11
 12
@@ -669,7 +657,7 @@ in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 172.056.1
 Art. 29
 
-Weisungen an die Verwaltung
+Bundesrat und Bundesverwaltung
 
 Anfechtbare Verfügungen
 
@@ -807,4 +795,4 @@ BRB vom 11. Dez. 1995
 
 12
 
-Weisungen an die Verwaltung
+Bundesrat und Bundesverwaltung
