@@ -3,223 +3,384 @@ jurisdiction: "BE"
 number: "661.312.56"
 title: "Verordnung über die Berufskosten"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/109581/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/109593/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20565"
 format: "pdf"
 ---
 
+1
+
 661.312.56
-18. Oktober 2000
 
 Verordnung
-über die Berufskosten (Berufskostenverordnung, BKV)
+über die Berufskosten * (Berufskostenverordnung, BKV)
+vom 18.10.2000 (Stand 01.01.2014)
+
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 74 Buchstabe c des Steuergesetzes vom 21. Mai 2000 (StG) [BSG 661.11],
+gestützt auf Artikel 74 Buchstabe c des Steuergesetzes vom 21. Mai 2000
+(StG)1),
 auf Antrag der Finanzdirektion,
 beschliesst:
-1. Einleitung
+
+1 Einleitung
 Art. 1
 Geltungsbereich
-1 Diese Verordnung regelt die Abzugsmöglichkeit der Berufskosten bei unselbstständiger Erwerbstätigkeit
+1
+Diese Verordnung regelt die Abzugsmöglichkeit der Berufskosten bei unselbstständiger Erwerbstätigkeit und legt die dafür geltenden Teilpauschalen fest. *
+2
 
-und legt die dafür geltenden Pauschalen und Teilpauschalen fest.
-2 Beiträge der Arbeitgeberin oder des Arbeitgebers an die Berufskosten sind im Lohnausweis aufzuführen
-
-und von der steuerpflichtigen Person in der Steuererklärung anzugeben.
+Beiträge der Arbeitgeberin oder des Arbeitgebers an die Berufskosten sind im
+Lohnausweis aufzuführen und von der steuerpflichtigen Person in der Steuererklärung anzugeben.
 Art. 2
 Berufskosten
-1 Als steuerlich abziehbare Berufskosten gelten jene Aufwendungen, die für die Erzielung von
+1
+Als steuerlich abziehbare Berufskosten gelten jene Aufwendungen, die für die
+Erzielung von Erwerbseinkünften des gleichen Steuerjahres erforderlich sind
+und in einem direkten ursächlichen Zusammenhang dazu stehen.
+2
 
-Erwerbseinkünften des gleichen Steuerjahres erforderlich sind und in einem direkten ursächlichen
-Zusammenhang dazu stehen.
-2 Als Berufskosten abziehbar sind nebst den in Artikel 31 StG [BSG 661.11] explizit aufgeführten Kosten
-
-insbesondere die notwendigen Mehrkosten der Unterkunft bei auswärtigem Wochenaufenthalt.
-3 Nicht als Berufskosten abziehbar sind:
+Als Berufskosten abziehbar sind nebst den in Artikel 31 StG 2) explizit aufgeführten Kosten insbesondere die notwendigen Mehrkosten der Unterkunft bei
+auswärtigem Wochenaufenthalt.
+3
 
 a
-
-Aufwendungen für den Unterhalt der steuerpflichtigen Person und ihrer Familie;
-
 b
-
-der durch die berufliche Stellung der steuerpflichtigen Person bedingte Mehraufwand;
-
 c
+1)
 
+Nicht als Berufskosten abziehbar sind:
+Aufwendungen für den Unterhalt der steuerpflichtigen Person und ihrer
+Familie;
+der durch die berufliche Stellung der steuerpflichtigen Person bedingte
+Mehraufwand;
 die Ausbildungskosten;
+
+BSG 661.11
+BSG 661.11
+* Änderungstabellen am Schluss des Erlasses
+00-96
+2)
+
+2
+
+661.312.56
 
 d
 
-Kosten, die von der Arbeitgeberin bzw. dem Arbeitgeber oder einer Drittperson übernommen
-wurden.
+Kosten, die von der Arbeitgeberin bzw. dem Arbeitgeber oder einer Drittperson übernommen wurden.
 
-2. Wahlrecht
-Art. 3
-Grundsatz
-Die steuerpflichtige Person kann entweder den Pauschalabzug vornehmen oder die tatsächlichen Kosten
-geltend machen. Das Wahlrecht kann in jeder Steuerperiode neu geltend gemacht werden.
-Art. 4
+2 Mitarbeit von Ehegatten *
+Art. 3 *
+
+…
+
+Art. 4 *
 Ehegatten
-1 Ehegatten können unabhängig voneinander entscheiden, ob sie einen Pauschalabzug oder die
+1
+Bei Mitarbeit eines Ehegatten im Beruf, Geschäft oder Gewerbe des anderen
+Ehegatten ist ein Berufskostenabzug nur zulässig, wenn ein Arbeitsverhältnis
+besteht und hierüber mit den Sozialversicherungen abgerechnet wird.
 
-tatsächlichen Kosten geltend machen möchten.
-2 Bei Mitarbeit eines Ehegatten im Beruf, Geschäft oder Gewerbe des anderen Ehegatten ist ein
+3. ... *
+Art. 5 *
 
-Berufskostenabzug nur zulässig, wenn ein Arbeitsverhältnis besteht und hierüber mit den
-Sozialversicherungen abgerechnet wird.
-3. Pauschalabzug
-Art. 5
+…
 
-1 Der Pauschalabzug beträgt 20 Prozent des Nettolohnes, jedoch höchstens 7'200 Franken [Fassung vom
-
-17. 10. 2007] pro Jahr.
-2 Die Finanzdirektion passt den maximal zulässigen Abzug entsprechend an, sobald die Teilpauschalen
-
-nach Artikel 6 Absatz 2 verändert werden.
-3 Wird der Pauschalabzug geltend gemacht, sind daneben keine weiteren Berufskosten abziehbar.
-
-4. Tatsächliche Kosten
+4 Tatsächliche Kosten oder Teilpauschalen *
 Art. 6
 Grundsätze
-1 Abziehbar sind die im Folgenden umschriebenen nachgewiesenen tatsächlichen Kosten oder die
+1
+Abziehbar sind die im Folgenden umschriebenen nachgewiesenen tatsächlichen Kosten oder die entsprechenden Teilpauschalen.
+2
 
-entsprechenden Teilpauschalen.
-2 Die Teilpauschalen bestimmen sich nach den vom Eidgenössischen Finanzdepartement für die
+Die Teilpauschalen bestimmen sich nach den vom Eidgenössischen Finanzdepartement für die Veranlagung der direkten Bundessteuer festgesetzten Ansätzen.
+3
 
-Veranlagung der direkten Bundessteuer festgesetzten Ansätzen.
-3 Die Teilpauschalen sind entsprechend zu kürzen, wenn die unselbstständige Erwerbstätigkeit bloss
-
-während eines Teils des Jahres oder als Teilzeitarbeit ausgeübt wird.
+Die Teilpauschalen sind entsprechend zu kürzen, wenn die unselbstständige
+Erwerbstätigkeit bloss während eines Teils des Jahres oder als Teilzeitarbeit
+ausgeübt wird.
 Art. 7
 Fahrkosten
-1 Als notwendige Kosten für Fahrten zwischen Wohn- und Arbeitsstätte können bei Benützung der
+1
+Als notwendige Kosten für Fahrten zwischen Wohn- und Arbeitsstätte können
+bei Benützung der öffentlichen Verkehrsmittel die tatsächlich entstehenden Auslagen abgezogen werden.
+2
 
-öffentlichen Verkehrsmittel die tatsächlich entstehenden Auslagen abgezogen werden.
-2 Bei Benützung privater Fahrzeuge sind als notwendige Kosten nur die Auslagen abziehbar, die bei
+Bei Benützung privater Fahrzeuge sind als notwendige Kosten nur die Auslagen abziehbar, die bei Benützung der öffentlichen Verkehrsmittel anfallen würden.
+3
 
-Benützung der öffentlichen Verkehrsmittel anfallen würden.
-3 Steht kein öffentliches Verkehrsmittel zur Verfügung oder ist dessen Benützung objektiv nicht zumutbar,
+Steht kein öffentliches Verkehrsmittel zur Verfügung oder ist dessen Benützung objektiv nicht zumutbar, so können die Kosten des privaten Fahrzeugs gemäss den Teilpauschalen nach Artikel 6 Absatz 2 abgezogen werden. Der
+Nachweis höherer berufsnotwendiger Kosten bleibt vorbehalten.
 
-so können die Kosten des privaten Fahrzeugs gemäss den Teilpauschalen nach Artikel 6 Absatz 2
-abgezogen werden. Der Nachweis höherer berufsnotwendiger Kosten bleibt vorbehalten.
-4 Für die Hin- und Rückfahrt über Mittag ist der Fahrkostenabzug auf die Höhe des vollen Abzugs für
+3
 
-auswärtige Verpflegung beschränkt.
+661.312.56
+
+4
+
+Für die Hin- und Rückfahrt über Mittag ist der Fahrkostenabzug auf die Höhe
+des vollen Abzugs für auswärtige Verpflegung beschränkt.
 Art. 8
 Mehrkosten für Verpflegung
-1 Mehrkosten für Verpflegung liegen vor:
-
+1
+Mehrkosten für Verpflegung liegen vor:
 a
 
-wenn die steuerpflichtige Person wegen grosser Entfernung zwischen Wohn- und Arbeitsstätte
-oder wegen kurzer Essenspause eine Hauptmahlzeit nicht zu Hause einnehmen kann; oder
-
+wenn die steuerpflichtige Person wegen grosser Entfernung zwischen
+Wohn- und Arbeitsstätte oder wegen kurzer Essenspause eine Hauptmahlzeit nicht zu Hause einnehmen kann; oder
 b
-
 bei durchgehender Schicht- oder Nachtarbeit.
+2
+Abziehbar sind die Kosten gemäss den Teilpauschalen nach Artikel 6 Absatz
+2. Der Nachweis höherer Kosten ist ausgeschlossen.
+3
 
-2 Abziehbar sind die Kosten gemäss den Teilpauschalen nach Artikel 6 Absatz 2. Der Nachweis höherer
+Nur der halbe Abzug ist zulässig, wenn die Verpflegung von der Arbeitgeberin
+oder dem Arbeitgeber anders als in bar verbilligt wird (Abgabe von Gutscheinen) oder wenn sie in einer Kantine, einem Personalrestaurant oder einer Gaststätte der Arbeitgeberin oder des Arbeitgebers eingenommen werden kann. *
+4
 
-Kosten ist ausgeschlossen.
-3 Nur der halbe Abzug ist zulässig, wenn die Verpflegung von der Arbeitgeberin oder dem Arbeitgeber
+Kein Abzug ist mangels Mehrkosten zulässig, wenn die Arbeitgeberin bzw. der
+Arbeitgeber bei der Bewertung von Naturalbezügen die von den Steuerbehörden festgelegten Ansätze unterschreitet oder wenn sich die steuerpflichtige Person zu Preisen verpflegen kann, die unter diesen Bewertungsansätzen liegen.
+5
 
-anders als in bar verbilligt wird (Abgabe von Gutscheinen) oder wenn sie in einer Kantine, einem
-Personalrestaurant oder einer Gaststätte der Arbeitgeberin oder des Arbeitgebers eingenommen werden
-kann. [Fassung vom 17. 10. 2007]
-4 Kein Abzug ist mangels Mehrkosten zulässig, wenn die Arbeitgeberin bzw. der Arbeitgeber bei der
+Der Schichtarbeit ist die gestaffelte (unregelmässige) Arbeitszeit gleichgestellt,
+sofern beide Hauptmahlzeiten nicht zur üblichen Zeit zu Hause eingenommen
+werden können.
+6
 
-Bewertung von Naturalbezügen die von den Steuerbehörden festgelegten Ansätze unterschreitet oder
-wenn sich die steuerpflichtige Person zu Preisen verpflegen kann, die unter diesen Bewertungsansätzen
-liegen.
-5 Der Schichtarbeit ist die gestaffelte (unregelmässige) Arbeitszeit gleichgestellt, sofern beide
-
-Hauptmahlzeiten nicht zur üblichen Zeit zu Hause eingenommen werden können.
-6 Die Arbeitgeberin oder der Arbeitgeber muss die Anzahl Tage mit Schicht- oder Nachtarbeit sowie den
-
-Arbeitsort auf Verlangen bescheinigen. [Fassung vom 17. 10. 2007]
+Die Arbeitgeberin oder der Arbeitgeber muss die Anzahl Tage mit Schichtoder Nachtarbeit sowie den Arbeitsort auf Verlangen bescheinigen. *
 Art. 9
 Übrige Berufskosten
-1 Als übrige Berufskosten können die für die Berufsausübung erforderlichen Auslagen für
+1
+Als übrige Berufskosten können die für die Berufsausübung erforderlichen
+Auslagen für Berufswerkzeuge (inkl. EDV-Hard- und -Software), Fachliteratur,
+privates Arbeitszimmer, Berufskleider, besonderen Schuh- und Kleiderverschleiss, Schwerarbeit usw. abgezogen werden.
+2
 
-Berufswerkzeuge (inkl. EDV-Hard- und -Software), Fachliteratur, privates Arbeitszimmer, Berufskleider,
-besonderen Schuh- und Kleiderverschleiss, Schwerarbeit usw. abgezogen werden.
-2 Die Kosten für ein Arbeitszimmer in der Privatwohnung sind abziehbar, wenn folgende drei Bedingungen
-
-erfüllt sind:
+Die Kosten für ein Arbeitszimmer in der Privatwohnung sind abziehbar, wenn
+folgende drei Bedingungen erfüllt sind:
 a
-
-am Arbeitsort besteht keine zumutbare Möglichkeit, die Berufsarbeiten zu erledigen,
-
 b
 
+am Arbeitsort besteht keine zumutbare Möglichkeit, die Berufsarbeiten zu
+erledigen,
 in der privaten Wohnung ist für die Berufsarbeiten ein Arbeitszimmer ausgeschieden,
+
+4
+
+661.312.56
 
 c
 
-das Zimmer wird hauptsächlich und regelmässig für einen wesentlichen Teil der Berufsarbeit
-benützt.
-
-3 Abziehbar sind die Kosten gemäss der Teilpauschale nach Artikel 6 Absatz 2. Der Nachweis höherer
-
-Kosten bleibt vorbehalten.
+das Zimmer wird hauptsächlich und regelmässig für einen wesentlichen
+Teil der Berufsarbeit benützt.
+3
+Abziehbar sind die Kosten gemäss der Teilpauschale nach Artikel 6 Absatz 2.
+Der Nachweis höherer Kosten bleibt vorbehalten.
 Art. 10
 Mitgliederbeiträge
-Abziehbar sind die Mitgliederbeiträge an Berufsverbände, sofern die Mitgliedschaft mit der
-Erwerbstätigkeit in Zusammenhang steht.
+1
+Abziehbar sind die Mitgliederbeiträge an Berufsverbände, sofern die Mitgliedschaft mit der Erwerbstätigkeit in Zusammenhang steht.
 Art. 11
 Weiterbildungs- und Umschulungskosten
-1 Abziehbar sind Weiterbildungskosten, sofern sie
-
+1
+Abziehbar sind Weiterbildungskosten, sofern sie
 a
-
-von der steuerpflichtigen Person selber getragen werden und
-
 b
 
-der Auffrischung oder der Vertiefung von Kenntnissen dienen, die mit der gegenwärtigen
-Berufsausübung unmittelbar zusammenhängen.
-
-2 Umschulungskosten, die entstehen, weil die steuerpflichtige Person durch äussere Umstände veranlasst
-
-worden ist, einen Berufswechsel vorzunehmen, sind abziehbar.
+von der steuerpflichtigen Person selber getragen werden und
+der Auffrischung oder der Vertiefung von Kenntnissen dienen, die mit der
+gegenwärtigen Berufsausübung unmittelbar zusammenhängen.
+2
+Umschulungskosten, die entstehen, weil die steuerpflichtige Person durch
+äussere Umstände veranlasst worden ist, einen Berufswechsel vorzunehmen,
+sind abziehbar.
 Art. 12
 Auswärtiger Wochenaufenthalt
-1 Steuerpflichtige, die an den Arbeitstagen am Arbeitsort bleiben und dort übernachten müssen
+1
+Steuerpflichtige, die an den Arbeitstagen am Arbeitsort bleiben und dort übernachten müssen (sog.Wochenaufenthalt), jedoch regelmässig für die freien
+Tage an den steuerlichen Wohnsitz zurückkehren, können die Mehrkosten für
+den auswärtigen Aufenthalt abziehen.
+2
 
-(sog.Wochenaufenthalt), jedoch regelmässig für die freien Tage an den steuerlichen Wohnsitz
-zurückkehren, können die Mehrkosten für den auswärtigen Aufenthalt abziehen.
-2 Die Mehrkosten für Verpflegung können gemäss den Teilpauschalen nach Artikel 6 Absatz 2 abgezogen
+Die Mehrkosten für Verpflegung können gemäss den Teilpauschalen nach Artikel 6 Absatz 2 abgezogen werden. Der Nachweis höherer Kosten ist ausgeschlossen.
+3
 
-werden. Der Nachweis höherer Kosten ist ausgeschlossen.
-3 Als notwendige Mehrkosten der Unterkunft sind die ortsüblichen Auslagen für ein Zimmer abziehbar.
-4 Als notwendige Fahrkosten sind die Kosten der regelmässigen Heimkehr an den steuerlichen Wohnsitz
+Als notwendige Mehrkosten der Unterkunft sind die ortsüblichen Auslagen für
+ein Zimmer abziehbar.
+4
 
-und die Fahrkosten nach Artikel 7 abziehbar.
+Als notwendige Fahrkosten sind die Kosten der regelmässigen Heimkehr an
+den steuerlichen Wohnsitz und die Fahrkosten nach Artikel 7 abziehbar.
 Art. 13
 Nebenerwerb
-Für die mit einer unselbstständigen Nebenerwerbstätigkeit verbundenen Berufskosten kann eine
-Teilpauschale nach Artikel 6 Absatz 2 abgezogen werden. Der Nachweis höherer Kosten bleibt
-vorbehalten.
-5. Sitzungsgelder
+1
+Für die mit einer unselbstständigen Nebenerwerbstätigkeit verbundenen
+Berufskosten kann eine Teilpauschale nach Artikel 6 Absatz 2 abgezogen werden. Der Nachweis höherer Kosten bleibt vorbehalten.
+
+5
+
+661.312.56
+
+5 Sitzungsgelder
 Art. 14
+1
 80 Franken pro Sitzung gelten als Unkostenersatz.
-6. Schlussbestimmungen
+
+6 Schlussbestimmungen
 Art. 15
 Aufhebung eines Erlasses
-Die Gewinnungskostenverordnung vom 19. Oktober 1994 (BSG 661.312.56) wird aufgehoben.
+1
+Die Gewinnungskostenverordnung vom 19. Oktober 1994 (BSG 661.312.56)
+wird aufgehoben.
 Art. 16
-
 Inkrafttreten
+1
 Diese Verordnung tritt am 1. Januar 2001 in Kraft.
+
 Bern, 18. Oktober 2000
+
 Im Namen des Regierungsrates
 Die Präsidentin: Andres
 Der Staatsschreiber: Nuspliger
-Anhang
-18.10.2000 V
-BAG 00–96, in Kraft am 1. 1. 2001
-Änderungen
-17.10.2007 V
-BAG 07–111, in Kraft am 1. 1. 2008
+
+6
+
+661.312.56
+
+Änderungstabelle - nach Beschluss
+Beschluss
+18.10.2000
+03.12.2003
+17.10.2007
+17.10.2007
+04.12.2013
+04.12.2013
+04.12.2013
+04.12.2013
+04.12.2013
+04.12.2013
+04.12.2013
+
+Inkrafttreten
+01.01.2001
+01.01.2005
+01.01.2008
+01.01.2008
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+
+Element
+Erlass
+Erlasstitel
+Art. 8 Abs. 3
+Art. 8 Abs. 6
+Art. 1 Abs. 1
+Titel 2
+Art. 3
+Art. 4
+Titel 3.
+Art. 5
+Titel 4
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+
+BAG-Fundstelle
+00-96
+04-33
+07-111
+07-111
+14-7
+14-7
+14-7
+14-7
+14-7
+14-7
+14-7
+
+7
+
+661.312.56
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Erlasstitel
+Art. 1 Abs. 1
+Titel 2
+Art. 3
+Art. 4
+Titel 3.
+Art. 5
+Titel 4
+Art. 8 Abs. 3
+Art. 8 Abs. 6
+
+Beschluss
+18.10.2000
+03.12.2003
+04.12.2013
+04.12.2013
+04.12.2013
+04.12.2013
+04.12.2013
+04.12.2013
+04.12.2013
+17.10.2007
+17.10.2007
+
+Inkrafttreten
+01.01.2001
+01.01.2005
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2008
+01.01.2008
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+00-96
+04-33
+14-7
+14-7
+14-7
+14-7
+14-7
+14-7
+14-7
+07-111
+07-111
