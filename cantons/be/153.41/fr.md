@@ -1,454 +1,1022 @@
 ---
 jurisdiction: "BE"
 number: "153.41"
-title: "Gesetz über die Bernische Pensionskasse"
+title: "Gesetz über die kantonalen Pensionskassen"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/125632/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/125636/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22499"
 format: "pdf"
 ---
 
 153.41
-30 juin 1993
+18 mai 2014
 
-Loi sur la Caisse de pension bernoise (LCPB)
+Loi
+sur les caisses de pension cantonales (LCPC)
 Le Grand Conseil du canton de Berne,
-vu l'article 50, 2e alinéa de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse,
-survivants et invalidité (LPP)[RS 831.40],
+en exécution de l'article 95 de la Constitution cantonale [RSB 101.1] et de l'article 50 de la loi fédérale du
+25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP) [RS 831.40],
 sur proposition du Conseil-exécutif,
 arrête:
-I. Dispositions générales
-Article premier
-Statut juridique, raison sociale, siège
-1 La «Caisse de pension bernoise» (CPB) est un établissement de droit public du canton de Berne
-
-possédant la personnalité juridique.
-2 La CPB a son siège dans le canton de Berne. Le Conseil-exécutif désigne la commune-siège.
-
+1. Dispositions générales
+Art. 1
+Objet
+La présente loi régit l'organisation de la Caisse de pension bernoise (CPB) et de la Caisse d'assurance du
+corps enseignant bernois (CACEB) et définit leurs tâches et leurs compétences.
 Art. 2
-But
-1 La CPB assure contre les conséquences économiques de la vieillesse, de l'invalidité et du décès les
+Forme juridique et siège
+1 La CPB et la CACEB sont des établissements de droit public du canton de Berne dotés de la
 
-personnes qui travaillent au service du canton; elle peut fournir assistance dans les cas d'urgence.
-2 Elle peut conclure des conventions d'affiliation écrites avec d'autres organismes assumant des tâches
+personnalité juridique.
+2 Elles ont leur siège dans le canton de Berne et sont inscrites au registre du commerce.
 
-publiques et d'autres institutions, appelées ci-après organisations affiliées, qui sont en liaison permanente
-avec le canton de Berne ou avec l'une des Eglises nationales.
 Art. 3
-Relation avec la LPP
-1 La CPB participe à l'assurance obligatoire prévue par la loi fédérale sur la prévoyance professionnelle
+Tâches
+1 La CPB et la CACEB assurent les salariés des employeurs qui leur sont affiliés contre les
 
-vieillesse, survivants et invalidité (LPP)[RS 831.40].
-2 Elle fournit des prestations conformément à ses règlements, étant entendu qu'elle verse au moins les
+conséquences économiques de la vieillesse, de l'invalidité et du décès.
+2 Elles accomplissent leurs tâches dans le cadre fixé par la législation fédérale sur la prévoyance
 
-prestations prévues par la LPP.
-II. Fortune, équilibre financier et financement [Teneur du 5. 6. 2007]
+professionnelle vieillesse, survivants et invalidité.
+3 Elles peuvent assumer d'autres tâches ayant un lien de connexité matérielle avec le domaine de tâches
+
+qui leur incombe en vertu de la présente loi. Les coûts afférents sont à la charge du mandant.
+2. Affiliation
 Art. 4
-Fortune
-1 La fortune est alimentée par les cotisations des membres, du canton et des organisations affiliées, par
+Employeurs affiliés à la CPB et personnes assurées
+1 Les employeurs suivants sont affiliés à la CPB:
 
-les prestations de libre passage et les rachats, les contributions volontaires, les excédents éventuels des
-contrats d'assurance ainsi que les rendements des placements et autres recettes. [Teneur du 13. 6. 2000]
-2 Elle est inscrite au bilan conformément aux prescriptions de la LPP, déduction faite des réserves pour
+a
 
-fluctuation des cours et des provisions arrêtées par la CPB. [Teneur du 13. 6. 2000]
-Art. 4a [Introduit le 13. 6. 2000]
-Maintien de l'équilibre financier
-1 Toute amélioration surobligatoire des prestations en faveur des ayants droit ou toute réduction des
+le canton,
 
-cotisations des employés et des employeurs nécessite un degré de couverture au moins égal à 100 pour
-cent et la garantie de l'équilibre financier de la CPB.
-2 En cas de dégradation durable des finances de la CPB, la commission administrative arrête les mesures
+b
 
-d'assainissement nécessaires. Les organisations affiliées fournissent une contribution proportionnelle aux
-frais des éventuelles mesures d'assainissement.
-3 Les organisations affiliées peuvent alimenter des réserves de cotisations à la CPB, destinées à couvrir
+l'Université,
 
-leurs obligations de paiement futures; ces réserves doivent être clairement délimitées dans les comptes de
-la CPB et inscrites à part.
+c
+
+la Haute école spécialisée bernoise,
+
+d
+
+la Haute école pédagogique germanophone.
+
+2 D'autres employeurs qui ont un lien avec le canton ou avec une Eglise nationale ou qui accomplissent
+
+des tâches publiques du canton peuvent conclure un contrat d'affiliation avec la CPB.
+3 La CPB assure
+
+a
+
+les personnes ayant des rapports de travail avec le canton, l'Université, la Haute école
+spécialisée bernoise ou la Haute école pédagogique germanophone et dont les conditions
+d'engagement sont régies par la loi du 16 septembre 2004 sur le personnel (LPers) [RSB 153.01],
+dans la mesure où la législation spéciale n'en dispose pas autrement;
+
+b
+
+les personnes salariées par les employeurs affiliés par contrat, selon les modalités de celui-ci.
+
 Art. 5
-Bases de calcul des cotisations
-1 Le montant des cotisations des affiliés et des employeurs est déterminé sur la base du gain assuré.
-
-Celui-ci correspond au traitement annuel déterminant diminué des déductions de coordination.
-2 Sont considérées comme déductions de coordination
+Employeurs affiliés à la CACEB et personnes assurées
+1 Les employeurs suivants sont affiliés à la CACEB:
 
 a
 
-une déduction de six pour cent du traitement annuel déterminant et
+le canton,
 
 b
 
-une déduction fixe dont le montant est arrêté par la commission administrative en tenant compte
-des rentes AVS/AI.
+les communes dans la mesure où elles sont responsables de la scolarité obligatoire.
 
-3 En cas d'activité à temps partiel, la déduction de coordination fixe est établie en fonction du degré
+2 D'autres employeurs qui exercent une activité dans le cadre du système éducatif du canton ou qui ont
 
-d'occupation.
-Art. 6 [Teneur du 5. 6. 2007]
-Cotisations périodiques, répartition des cotisations [Teneur du 5. 6. 2007]
-1 Les employeurs ainsi que les employés et employées versent des cotisations périodiques représentant
+un lien avec le système éducatif du canton peuvent conclure un contrat d'affiliation avec la CACEB.
+3 La CACEB assure
 
-au total de 18 à 24 pour cent du gain assuré.
-2 Les employeurs assument au moins 50 mais au plus 60 pour cent des cotisations périodiques visant à
+a
 
-financer les prestations.
-Art. 7 [Teneur du 5. 6. 2007]
-Cotisations pour augmentation du gain assuré [Teneur du 5. 6. 2007]
-1 Les employeurs versent une cotisation de 180 pour cent pour toute augmentation du gain assuré
+les personnes ayant des rapports de travail avec le canton ou avec une commune, dans la
+mesure où elle est responsable de la scolarité obligatoire, et dont les conditions d'engagement
+sont régies par la loi du 20 janvier 1993 sur le statut du corps enseignant (LSE) [RSB 430.250];
 
-intervenant sans modification du degré d’occupation.
-2 Les employés et employées versent, pour chaque augmentation du gain assuré intervenant sans
+b
 
-modification du degré d’occupation, une cotisation comme suit:
-Age au moment de l’augmentation du gain assuré Cotisation en pourcentage de l’augmentation du
-gain assuré
-25 à 44
+les personnes salariées par les employeurs affiliés par contrat, selon les modalités de celui-ci.
 
-40
+Art. 6
+Transfert en cas de résiliation du contrat d'affiliation
+Un contrat d'affiliation ne peut être résilié que si les bénéficiaires de rente quittent la CPB ou la CACEB en
+même temps que les personnes assurées de l'employeur affilié contractuellement. Sont réservées les
+dispositions du droit fédéral relatives à la résiliation du contrat d'affiliation pour cause d'insolvabilité de
+l'employeur.
+3. Plans de prévoyance
+Art. 7
+Plans de prévoyance
+1 La CPB et la CACEB proposent un plan de prévoyance standard pour les personnes assurées.
+2 La CPB propose un plan de prévoyance dérogatoire pour les personnes assurées de la Police
 
-45 à 49
+cantonale.
+3 Au surplus, la CPB et la CACEB peuvent proposer des plans de prévoyance dérogatoires
 
-80
+a
 
-50 à 59
+à titre exceptionnel pour certaines catégories de personnes assurées des employeurs affiliés
+selon la présente loi,
 
-100
+b
 
-3 Après l’âge de 60 ans, les cotisations pour augmentation du gain assuré représentent au total 500 pour
+pour les personnes assurées des employeurs affiliés contractuellement.
 
-cent de chaque augmentation du gain assuré intervenant sans modification du degré d’occupation. Les
-employeurs assument 50 pour cent des cotisations à verser.
 Art. 8
-Cotisations dans des cas particuliers [Teneur du 5. 6. 2007]
-1 Le canton et les membres de la Police cantonale versent, en raison de la réglementation spéciale de
-
-celle-ci, des cotisations périodiques supplémentaires représentant au total trois à six pour cent du gain
-assuré. Le canton en assume au moins 50 mais au plus 60 pour cent. [Teneur du 5. 6. 2007]
-2 Pour les membres de l'assurance-risque qui peuvent prétendre uniquement à des prestations de
-
-survivants et d'invalidité en vertu des exigences minimales de la LPP [RS 831.40], la cotisation des
-employeurs et des affiliés s'élève à un pour cent du traitement coordonné conformément à l'article 8 LPP
-[RS 831.40].
-3 En cas de licenciement non fautif de membres d’entreprises affiliées ou de départ d’un membre du
-
-Conseil-exécutif, l’organisation affiliée ou le canton indemnise la CPB pour les prestations
-supplémentaires et les pertes de recettes résultant de réglementations spéciales applicables en cas de
-licenciement non fautif, ainsi que les charges administratives supplémentaires qui lui ont été
-occasionnées. [Teneur du 16. 9. 2004]
+Primauté des cotisations
+Par principe, les prestations de prévoyance vieillesse de la CPB et de la CACEB sont fonction des
+cotisations versées.
 Art. 9
+Valeur de référence pour le plan de prévoyance vieillesse
+1 Le plan de prévoyance standard repose sur un âge ordinaire de la retraite à 65 ans révolus.
+2 Le plan de prévoyance de la Police cantonale repose sur un âge ordinaire de la retraite à 62 ans
 
-... [Abrogé le 5. 6. 2007]
+révolus.
+4. Fortune de prévoyance et financement
+4.1 Fortune de prévoyance et garantie de l'Etat
 Art. 10
-... [Abrogé le 5. 6. 2007]
-Art. 11 [Teneur du 5. 6. 2007]
-Mesures en cas de découvert important [Teneur du 5. 6. 2007]
-1 Pour résorber un découvert important, il est possible de percevoir pendant une période limitée de la part
+Fortune de prévoyance
+La fortune de prévoyance de la CPB et de la CACEB est alimentée par les cotisations des employeurs et
+des personnes assurées, les prestations de libre passage et les rachats, les rendements des placements,
+les contributions volontaires ainsi que d'autres recettes.
 
-des employeurs ainsi que des employés et employées, outre des mesures concernant les prestations
-conformément au règlement, des contributions d’assainissement représentant au total dix pour cent au
-plus du gain assuré.
-2 Les employeurs assument au moins 50 mais au plus 60 pour cent des contributions d’assainissement.
+Art. 11
+Principe de la capitalisation partielle, plan de financement
+1 Les engagements contractés par la CPB et la CACEB en vertu du droit de la prévoyance doivent être
 
-III. Délégation de compétences en matière législative
+partiellement couverts par la fortune de prévoyance conformément aux dispositions ci-après (système de
+capitalisation partielle).
+2 La CPB et la CACEB élaborent un plan de financement conforme aux dispositions de la législation
+
+fédérale régissant le financement en capitalisation partielle.
+3 Le plan de financement garantit que le degré de couverture visé de 100 pour cent est atteint d'ici la fin
+
+2034.
+4 L'autorité cantonale compétente arrête le plan de financement sous réserve de son approbation par
+
+l'Autorité bernoise de surveillance des institutions de prévoyance et des fondations.
+5 La CPB et la CACEB rendent régulièrement compte à l'autorité cantonale compétente de l'exécution du
+
+plan de financement.
 Art. 12
-La CPB édicte des dispositions concernant [Teneur du 5. 6. 2007]
-a
-
-son organisation;
-
-b
-
-l'affiliation et les conditions d'admission à la CPB;
-
-c
-
-ses prestations, cotisations et contributions; [Teneur du 5. 6. 2007]
-
-d
-
-la fixation du traitement annuel déterminant conformément à l'article 5, 1er alinéa et
-
-e
-
-l'exécution adéquate de la prévoyance professionnelle.
-
-IV. Compétences du Conseil-exécutif
+Garantie de l'Etat
+Le canton garantit la couverture des prestations de la CPB et de la CACEB dans la mesure où la
+législation fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité le prévoit pour un
+financement en capitalisation partielle.
 Art. 13
-1 Le Conseil-exécutif approuve les règlements de la CPB concernant [Teneur du 5. 6. 2007]
+Passage à la capitalisation complète et levée de la garantie de l'Etat
+1 Dès que la CPB ou la CACEB remplit les exigences de la capitalisation complète au sens des
 
-a
+dispositions de la législation fédérale, son financement est régi par le système de capitalisation complète.
+2 La garantie de l'Etat disparaît lorsque la CPB ou la CACEB remplit les exigences de la capitalisation
 
-l'affiliation (naissance et fin, exceptions, sections des assurances, catégories de personnel
-engagé selon des conditions particulières);
+complète et dispose de suffisamment de réserves de fluctuation de valeur.
+3 A partir du moment où le financement de la CPB ou de la CACEB est régi par le système de la
 
-b
-
-la fixation du traitement annuel déterminant conformément à l'article 5, 1er alinéa;
-
-c
-
-les principes régissant les prestations, et [Teneur du 5. 6. 2007]
-
-d
-
-la fixation des cotisations et contributions. [Introduite le 5. 6. 2007]
-
-2 Il décide des cas dans lesquels le canton prend à sa charge une part appropriée de la somme de rachat.
-
-Cette réglementation est limitée aux personnes à l'engagement desquelles le canton porte un intérêt
-particulier. En règle générale, des prêts remboursables seront accordés. Il en informe le Grand Conseil de
-manière appropriée.
-3 Il définit la stratégie à adopter par la collectivité responsable de l’établissement. [Teneur du 14. 12. 2004]
-4 Il établit dans le cadre de l’article 15, alinéa 2 le profil requis des représentants et des représentantes du
-
-canton en tant qu’employeur à la commission administrative. [Teneur du 14. 12. 2004]
-5 Il nomme les représentants et les représentantes de l'employeur à la commission administrative. Il
-
-désigne, dans la délégation des employeurs, une représentation équitable des organisations affiliées, dans
-la mesure où ces dernières ne disposent pas d'une représentation propre en fonction du nombre de leurs
-membres. [Teneur du 14. 12. 2004]
-6 Il peut édicter des dispositions sur la révision périodique de rentes versées suite à un licenciement qui
-
-n'est pas dû à la faute de la personne concernée ainsi que sur la garantie de l'application des dispositions
-réglementaires en matière de surassurance. [Ancien alinéa 5]
-V. Organisation, administration
+capitalisation complète, et jusqu'au moment où la garantie de l'Etat disparaît, la CPB ou la CACEB affecte
+au moins la moitié de l'excédent des produits aux réserves de fluctuation de valeur.
+4.2 Cotisations
 Art. 14
-Organes
-Les organes de la CPB sont
+Cotisations
+1 Les employeurs et les personnes assurées versent
 
 a
 
-la commission administrative composée paritairement conformément à l'article 51 LPP [RS
-831.40],
+des cotisations d'épargne pour financer les prestations de vieillesse;
 
 b
 
-l'assemblée des délégués des assurés et
+des primes de risque pour financer les prestations d'invalidité et de décès et pour couvrir les frais
+administratifs;
 
 c
 
-la direction.
+des cotisations pour l'exécution du plan de financement.
 
-a) Commission administrative
+2 Le canton et les personnes assurées de la Police cantonale versent en outre des cotisations pour
+
+financer les rentes de raccordement.
 Art. 15
-Composition et constitution
-1 La commission administrative se compose de 10 à 14 membres, la moitié d'entre eux représentant les
+Salaire assuré
+1 Le salaire assuré correspond au salaire annuel déterminant diminué de la déduction de coordination.
+2 La CPB et la CACEB définissent les éléments qui rentrent dans le salaire déterminant.
+3 La déduction de coordination correspond au plus bas des montants suivants:
 
-affiliés et l'autre moitié les employeurs, les organisations affiliées devant à cet égard être prises en
-considération de manière équitable.
-2 Les membres de la commission administrative possèdent les connaissances nécessaires, notamment
-
-dans les domaines de la stratégie, de la conduite, de l’évaluation des risques et des assurances sociales
-ainsi que les compétences personnelles nécessaires, en particulier la capacité à travailler en équipe et à
-prendre des décisions. Les détails sont fixés dans le profil requis. [Teneur du 14. 12. 2004]
-3 La période de fonction des membres de la commission administrative est de quatre ans. La commission
-
-se constitue elle-même. [Anciens alinéas 2 et 3]
-4 La commission administrative est habilitée à constituer des comités chargés de donner des préavis ou
-
-de régler de façon autonome certaines affaires et à faire appel à des tiers pour la conseiller. [Anciens
-alinéas 2 et 3]
-
-Art. 16
-Tâches et attributions
-La commission administrative est l'organe dirigeant suprême; elle exerce la surveillance, le contrôle sur la
-gestion et représente la CPB à l'extérieur. Elle est en particulier compétente pour
 a
 
-édicter tous les règlements nécessaires;
+30 pour cent du salaire annuel déterminant ou
 
 b
 
-décider de toutes les affaires qui ne relèvent pas expressément de la compétence d'autres
-organes;
+87,5 pour cent du montant maximal de la rente de vieillesse de l'AVS multiplié par le taux
+d'occupation exprimé en centièmes.
+
+4 La CPB et la CACEB peuvent déroger à la déduction de coordination pour les personnes assurées d'un
+
+employeur affilié contractuellement, dans la mesure où le contrat le prévoit.
+Art. 16
+Cotisations d'épargne
+1 Sous réserve des alinéas 2 et 4, les cotisations d'épargne des employeurs et des personnes assurées
+
+représentent au total les pourcentages suivants du salaire assuré:
+Age de la personne assurée
+
+Cotisation
+d'épargne CPB
+
+Cotisation
+d'épargne CACEB
+
+à partir de 25 ans
+
+9 à 13
+
+8 à 14
+
+à partir de 30 ans
+
+10 à 14
+
+8 à 14
+
+à partir de 35 ans
+
+12,5 à 16,5
+
+11,5 à 17,5
+
+à partir de 40 ans
+
+15,5 à 19,5
+
+15 à 21
+
+à partir de 45 ans
+
+18,5 à 22,5
+
+18 à 24
+
+à partir de 50 ans
+
+22 à 26
+
+21 à 27
+
+à partir de 55 ans
+
+25 à 29
+
+24,5 à 30,5
+
+2 Pour les personnes assurées de la Police cantonale, les cotisations d'épargne du canton et des
+
+personnes assurées représentent au total les pourcentages suivants du salaire assuré:
+Age de la personne assurée
+
+Cotisation d'épargne CPB
+Police cantonale
+
+à partir de 25 ans
+
+12 à 16
+
+à partir de 30 ans
+
+13 à 17
+
+à partir de 35 ans
+
+15,5 à 19,5
+
+à partir de 40 ans
+
+18,5 à 22,5
+
+à partir de 45 ans
+
+21,5 à 25,5
+
+à partir de 50 ans
+
+25 à 29
+
+à partir de 55 ans
+
+28 à 32
+
+3 Des cotisations d'épargne inférieures aux pourcentages fixés aux alinéas 1 et 2 peuvent être prévues
+
+pour les personnes assurées de plus de 65 ans.
+4 La CPB et la CACEB peuvent prévoir d'autres cotisations d'épargne pour les plans de prévoyance
+
+dérogeant au plan standard selon l'article 7, alinéa 3.
+Art. 17
+Bonification intégrale des cotisations d'épargne
+Les cotisations d'épargne sont intégralement portées au crédit de l'avoir d'épargne de la personne
+assurée.
+Art. 18
+Primes de risque
+Le montant des primes de risque est déterminé en se référant aux principes actuariels et sur la base de
+valeurs empiriques.
+Art. 19
+Cotisations pour l'exécution du plan de financement
+Le montant des cotisations pour l'exécution du plan de financement est fonction des consignes figurant
+dans le plan de financement.
+Art. 20
+Part des cotisations d'épargne, des primes de risque et des cotisations pour l'exécution du plan de
+financement à la charge de l'employeur
+
+1 Les employeurs affiliés selon la présente loi prennent à leur charge 50 pour cent au moins et 60 pour
+
+cent au plus du montant total des cotisations d'épargne, des primes de risque et des cotisations pour
+l'exécution du plan de financement.
+2 Les employeurs affiliés contractuellement peuvent prendre à leur charge une part plus élevée.
+
+Art. 21
+Cotisations destinées à financer les rentes de raccordement de la Police cantonale
+Le total des cotisations du canton et des personnes assurées de la Police cantonale destinées à financer
+les rentes de raccordement de la Police cantonale représente trois pour cent au plus du salaire assuré.
+Art. 22
+Part des rentes de raccordement de la Police cantonale à la charge de l'employeur
+Le canton prend à sa charge 50 pour cent des cotisations destinées à financer les rentes de
+raccordement de la Police cantonale.
+Art. 23
+Décision relative au montant des cotisations et des primes
+1 L'autorité cantonale compétente arrête
+
+a
+
+le montant des cotisations d'épargne et des primes de risque, sous réserve de l'alinéa 4,
+
+b
+
+le montant des cotisations pour l'exécution du plan de financement,
 
 c
 
-conclure des conventions d'affiliation et des conventions de libre passage;
+le montant des cotisations destinées à financer les rentes de raccordement de la Police
+cantonale.
+
+2 Elle statue périodiquement en la matière, mais au plus tard lors d'une hausse ou d'une baisse des
+
+cotisations ou des primes.
+3 La CPB et la CACEB présentent chacune une proposition motivée. L'autorité cantonale compétente
+
+peut s'écarter de la proposition présentée.
+4 Pour les plans de prévoyance dérogeant au plan standard selon l'article 7, alinéa 3, lettre b, les
+
+modalités de fixation du montant des cotisations d'épargne et des primes de risque sont régies par le
+contrat d'affiliation.
+4.3 Mesures en cas de défaut d'exécution du plan de financement
+Art. 24
+Mesures
+1 Si les consignes figurant dans le plan de financement ne sont pas respectées, en particulier si le degré
+
+de couverture imposé n'est pas atteint, la CPB ou la CACEB élabore un plan d'assainissement pour
+atteindre le degré de couverture imposé.
+2 Le plan d'assainissement est limité dans le temps. Il contient des mesures conformes à la législation
+
+fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité.
+3 La CPB et la CACEB peuvent prélever les cotisations d'assainissement suivantes auprès des
+
+employeurs:
+a
+
+jusqu'à 10 pour cent du salaire assuré lorsque le degré de couverture au début de
+l'assainissement est inférieur de plus de 20 points de pourcentage au degré de couverture
+imposé;
+
+b
+
+jusqu'à 8 pour cent du salaire assuré lorsque le degré de couverture au début de
+l'assainissement est inférieur de 15 à 20 points de pourcentage au degré de couverture imposé;
+
+c
+
+jusqu'à 6 pour cent du salaire assuré lorsque le degré de couverture au début de
+l'assainissement est inférieur de 10 à 15 points de pourcentage au degré de couverture imposé;
 
 d
 
-fixer la politique de placement à long terme, édicter les directives de placement et en surveiller
-l'application;
+jusqu'à 4 pour cent du salaire assuré lorsque le degré de couverture au début de
+l'assainissement est inférieur de 5 à 10 points de pourcentage au degré de couverture imposé;
 
 e
 
-nommer les membres de la direction et fixer leurs compétences;
+jusqu'à 2 pour cent du salaire assuré lorsque le degré de couverture au début de
+l'assainissement est inférieur de 1 à 5 points de pourcentage au degré de couverture imposé.
 
-f
+4 Les employeurs prennent à leur charge 50 pour cent des mesures d'assainissement. Si les avoirs
 
-définir ce qui doit être inscrit au registre du commerce;
-
-g
-
-établir un règlement régissant les rapports de travail;
-
-h
-
-préparer l'assemblée des assurés;
-
-i
-
-approuver le rapport et les comptes annuels; [Teneur du 14. 12. 2004]
-
-k
-
-préparer les affaires à l’intention de l’assemblée des délégués des assurés et [Teneur du 14. 12.
-2004]
-
-l
-
-établir un règlement régissant l'information des membres. [Ancienne lettre k]
-
-b) Assemblée des délégués des assurés
-Art. 17
-Composition et élection
-1 L'assemblée des délégués des assurés se compose de membres de la CPB élus par les assurés pour
-
-une durée de quatre ans. Les organisations affiliées ainsi que les différentes régions du canton doivent
-être représentées de façon équitable.
-2 L'assemblée des délégués des assurés fixe dans un règlement, sur proposition de la commission
-
-administrative, la procédure d'élection, le nombre de ses membres et son organisation.
-Art. 18
-
-Tâches et attributions
-1 L’assemblée des délégués des assurés prend connaissance du rapport et des comptes annuels ainsi
-
-que du rapport de l’organe de contrôle et de l’expert ou de l’experte agréée en matière de prévoyance
-professionnelle. [Teneur du 14. 12. 2004]
-2 Elle émet des propositions sur toutes les questions relatives à la CPB et est informée chaque année par
-
-la commission administrative et la direction du déroulement des affaires.
-3 Elle établit dans le cadre de l’article 15, alinéa 2 le profil requis des représentants et des représentantes
-
-des salariés à la commission administrative et élit ces représentants et ces représentantes. [Teneur du 14.
-12. 2004]
-
-c) Direction
-Art. 19
-Tâches, organisation, personnel
-1 La direction est subordonnée à la commission administrative.
-2 Elle s'occupe des affaires courantes de la CPB et participe avec voix consultative à toutes les réunions
-
-de la commission administrative et de ses comités ainsi qu'à l'assemblée des délégués des assurés ou s'y
-fait représenter par un ou une employé(e) exerçant des fonctions dirigeantes.
-3 Les membres de la direction et du personnel sont engagés conformément aux dispositions du Code des
-
-obligations.
-VI. Contrôle
-Art. 20
-1 Le Conseil-exécutif charge un organe de contrôle de vérifier chaque année la gestion, la comptabilité et
-
-le placement de la fortune en vertu des dispositions de la LPP.
-2 La commission administrative charge un ou une expert agréé(e) en matière de prévoyance
-
-professionnelle de vérifier périodiquement la CPB au sens des dispositions de la LPP [RS 831.40].
-VII. Voies de droit
-Art. 21
-1 Le Tribunal administratif tranche les litiges opposant la Caisse, les employeurs et les ayants droit. Sur
-
-requête de l'ayant droit, la Caisse doit préciser et motiver son point de vue par écrit.
-2 La procédure est régie par la LPP [RS 831.40] et la loi sur la procédure et la juridiction administratives
-
-[RSB 155.21].
-
-VIII. Dispositions transitoires et finales
-Art. 22
-Successeur juridique, fortune de la Caisse
-1 La CPB succède en droit à l'établissement de droit public non autonome dénommé «Caisse d'assurance
-
-de l'administration de l'Etat de Berne» (CAB).
-2 A l'entrée en vigueur de la présente loi, la CPB reprend la fortune de la CAB et les droits et obligations
-
-de cette dernière.
-3 Le Conseil-exécutif règle les détails concernant le transfert des valeurs corporelles à la CPB.
-
-Art. 23
-Droits acquis, prestations d'assurance
-1 Les ayants droit de la CAB conservent l'intégralité des droits qu'ils ont acquis.
-2 Les principes régissant les prestations de la CAB, y compris les réglementations spéciales concernant le
-
-Conseil-exécutif et la Police cantonale, doivent être repris dans les règlements de la CPB, sous réserve de
-modifications de la législation fédérale.
-Art. 24
-
-Personnel
-1 Les agents de la CAB qui étaient employés jusqu'alors en vertu des dispositions de droit public
-
-bénéficient de la totalité des droits acquis pour la période de fonction en cours. Ils restent soumis au droit
-cantonal sur le personnel jusqu'à la fin de cette période. Ils peuvent en tout temps transformer leur contrat
-de travail en un contrat soumis aux dispositions du Code des obligations.
-2 Les droits qu'ils ont acquis pendant leur engagement à la CAB concernant le traitement, les prestations
-
-sociales, le droit aux vacances et les prestations de la Caisse de pension sont garantis aux agents de la
-CAB dont l'engagement selon le droit public est transformé en engagement selon le Code des obligations
-lors du passage de la CAB à la CPB.
+d'épargne sont rémunérés à un taux inférieur au taux minimal fixé par la législation fédérale, la différence
+de rémunération est réputée constituer une participation des salariés aux mesures d'assainissement.
 Art. 25
-Mesures préparatoires
-La commission administrative de la CAB prend les mesures requises et édicte les règlements nécessaires
-en vue de l'entrée en vigueur de la loi.
+Décision relative au montant des cotisations d'assainissement
+1 L'autorité cantonale compétente arrête le montant des cotisations d'assainissement.
+2 Elle statue périodiquement en la matière, mais au plus tard lors d'une hausse ou d'une baisse des
+
+cotisations d'assainissement.
+3 La CPB et la CACEB présentent chacune une proposition motivée. L'autorité cantonale compétente
+
+peut s'écarter de la proposition présentée.
+5. Organisation
+5.1 Organes
 Art. 26
-Rapports avec l'administration cantonale
-1 Le Conseil-exécutif rédige des directives sur les rapports de l'administration cantonale et de la CPB.
-2 Les droits et obligations mutuels de la CPB et du canton de Berne en tant qu'employeur relatifs à
+1 La CPB et la CACEB ont chacune les organes suivants:
 
-l'exécution de la prévoyance professionnelle du personnel feront l'objet d'un contrat de droit public.
+a
+
+une commission administrative,
+
+b
+
+une assemblée des délégués,
+
+c
+
+un directeur ou une directrice.
+
+2 La composition, la période de fonction, l'élection ou la nomination des membres et les tâches des
+
+organes sont régies par les dispositions ci-après.
+5.2 Commission administrative
 Art. 27
-Modification de textes législatifs
-1. La loi sur le personnel du 5 novembre 1992 [RSB 153.01] est modifiée comme suit:
-2. Le décret sur l'organisation de la Direction des finances du 17 septembre 1992 [Abrogé par L du
-20. 6. 1995 sur l'organisation du Conseil-exécutif et de l'administration; RSB 152.01] est modifié
-comme suit:
+Composition
+1 La commission administrative se compose de dix membres au plus.
+2 Une moitié des membres représente les salariés et l'autre moitié représente les employeurs.
+3 Les employeurs affiliés contractuellement sont pris en considération de manière équitable.
+
 Art. 28
-Abrogation d'un texte législatif
-Le décret du 16 mai 1989 sur la Caisse d'assurance de l'administration de l'Etat de Berne (Décret sur la
-Caisse d'assurance) est abrogé.
+Période de fonction
+1 La période de fonction des membres de la commission administrative est de quatre ans.
+2 Le mandat des membres élus ou nommés en cours de période court jusqu'à la fin la période de fonction.
+
 Art. 29
+Tâches et attributions
+1 La commission administrative assure la direction générale. Il lui incombe les tâches, les attributions et
+
+les responsabilités revenant à l'organe paritaire en vertu de la législation fédérale sur la prévoyance
+professionnelle vieillesse, survivants et invalidité.
+2 Elle propose au canton
+
+a
+
+le montant des cotisations d'épargne et des primes de risque,
+
+b
+
+le montant des cotisations destinées à financer les rentes de raccordement de la Police
+cantonale,
+
+c
+
+le plan de financement,
+
+d
+
+le montant des cotisations pour l'exécution du plan de financement,
+
+e
+
+le montant des cotisations d'assainissement.
+
+5.3 Assemblée des délégués
+
+Art. 30
+Composition
+L'assemblée des délégués se compose de personnes assurées.
+Art. 31
+Période de fonction
+La période de fonction de l'assemblée des délégués est de quatre ans.
+Art. 32
+Tâches et attributions
+1 L'assemblée des délégués définit par voie de règlement le nombre de ses membres, la procédure
+
+d'élection et l'organisation. Ce règlement est soumis à l'approbation de la commission administrative.
+2 L'assemblée des délégués
+
+a
+
+établit le profil requis des représentants et des représentantes des salariés à la commission
+administrative;
+
+b
+
+élit les représentants et les représentantes des salariés à la commission administrative;
+
+c
+
+peut présenter des propositions à la commission administrative.
+
+3 Elle est informée au moins une fois par an de la marche des affaires par la commission administrative.
+
+5.4 Directeur ou directrice
+Art. 33
+1 Le directeur ou la directrice s'occupe des affaires courantes.
+2 Il ou elle participe avec voix consultative aux séances de la commission administrative.
+
+6. Droit du personnel
+Art. 34
+Les rapports de travail du personnel de la CPB et de la CACEB sont régis par le Code des obligations du
+31 mars 1911 (CO) [RS 220].
+7. Protection des données
+Art. 35
+1 Le traitement des données est régi par la loi du 19 février 1986 sur la protection des données (LCPD)
+
+[RSB 152.04].
+2 Dans la mesure où la législation fédérale sur la prévoyance professionnelle vieillesse, survivants et
+
+invalidité contient des dispositions ayant trait à la protection des données, celles-ci doivent être
+appliquées.
+3 Les employeurs sont autorisés à fournir à la caisse de pension les données requises sous forme
+
+électronique.
+8. Autorités cantonales
+8.1 Cotisations et primes
+Art. 36
+Grand Conseil
+Le Grand Conseil arrête le montant des cotisations d'épargne et des primes de risque pour les plans de
+prévoyance dérogeant au plan standard selon l'article 7, alinéa 3, lettre a.
+Art. 37
+Conseil-exécutif
+1 Le Conseil-exécutif arrête le montant des autres cotisations d'épargne et primes de risque. Les
+
+compétences des employeurs affiliés contractuellement pour les cotisations et primes des plans de
+prévoyance dérogeant au plan standard selon l'article 7, alinéa 3, lettre b sont réservées.
+2 Le Conseil-exécutif arrête en outre
+
+a
+
+le montant des cotisations destinées à financer les rentes de raccordement de la Police
+cantonale,
+
+b
+
+le montant des cotisations pour l'exécution du plan de financement,
+
+c
+
+le montant des cotisations d'assainissement.
+
+3 Il arrête le plan de financement, sous réserve d'approbation par l'Autorité bernoise de surveillance des
+
+institutions de prévoyance et des fondations et prend connaissance du rapport relatif à son exécution.
+Art. 38
+Consultation
+1 L'Université, la Haute école spécialisée bernoise, la Haute école pédagogique germanophone ou les
+
+communes, dans la mesure où elles sont responsables de la scolarité obligatoire, sont consultées dans la
+mesure où elles sont concernées par les décisions du Grand Conseil ou du Conseil-exécutif. L'Association
+des communes bernoises peut être consultée à la place des communes.
+2 Les employeurs affiliés contractuellement sont consultés dans la mesure où ils sont concernés par les
+
+décisions du Conseil-exécutif relatives au montant des cotisations d'assainissement.
+8.2 Nomination des représentants des employeurs à la commission administrative
+Art. 39
+1 Le Conseil-exécutif établit le profil requis des représentants et des représentantes des employeurs à la
+
+commission administrative.
+2 Il nomme les représentants et les représentantes des employeurs à la commission administrative.
+
+9. Voies de droit
+Art. 40
+1 Le Tribunal administratif tranche les litiges opposant la CPB ou la CACEB, les employeurs et les ayants
+
+droit.
+2 La procédure est régie par la LPP et la loi du 23 mai 1989 sur la procédure et la juridiction
+
+administratives (LPJA) [RSB 155.21].
+10. Dispositions transitoires
+10.1 Contrats d'affiliation et remboursement des prestations garanties par le canton
+Art. 41
+Contrats d'affiliation
+1 Les employeurs qui assuraient jusqu'ici des salariés auprès de la CPB ou de la CACEB peuvent rester
+
+affiliés à la CPB ou à la CACEB.
+2 La CPB et la CACEB adaptent les contrats conclus avec les employeurs affiliés pour les rendre
+
+conformes aux dispositions de la présente loi à la date d'entrée en vigueur de celle-ci.
+Art. 42
+Remboursement des prestations garanties par le canton
+1 L'employeur affilié contractuellement à la CPB ou à la CACEB qui résilie son contrat d'affiliation après le
+
+1er janvier 2014 rembourse au canton les prestations dont celui-ci a garanti la couverture pour la CPB ou
+la CACEB (garantie de l'Etat).
+2 Le montant à rembourser par l'employeur diminue d'un vingtième par année à compter du 1er janvier
+
+2014.
+10.2 Personnes déjà assurées auprès de la CPB
+Art. 43
+
+1 Peuvent rester assurées auprès de la CPB les personnes qui étaient assurées auprès de cet
+
+établissement le jour précédant l'entrée en vigueur de la présente loi parce qu'elles ont des rapports de
+travail avec le canton ou avec une commune, dans la mesure où elle est responsable de la scolarité
+obligatoire, et que leurs conditions d'engagement sont régies par la loi du 20 janvier 1993 sur le statut du
+corps enseignant (LSE).
+2 La CPB règle les modalités de détail.
+
+10.3 Reconnaissance de dette pour diminuer le découvert
+Art. 44
+Reconnaissance de dette du canton
+1 A la date d'entrée en vigueur de la présente loi, le Conseilexécutif reconnaît une dette envers la CPB et
+
+la CACEB afin de réduire leur découvert.
+2 Le montant de la reconnaissance de dette correspond au montant du découvert technique à combler
+
+pour couvrir les engagements envers les bénéficiaires de rente à la date d'entrée en vigueur de la
+présente loi, calculé avec un taux d'intérêt technique de trois pour cent. Les principes d'établissement du
+bilan de la CPB et de la CACEB en vigueur au 31 décembre 2011 sont applicables pour calculer à quelle
+part de la fortune de prévoyance totale correspondent les engagements envers les bénéficiaires de rente.
+Art. 45
+Amortissement et rémunération de la dette
+1 Le canton amortit et rémunère la dette reconnue.
+2 L'amortissement annuel représente au moins un quarantième du montant de départ de la dette. Il est
+
+échu au 31 décembre de l'année en cours.
+3 La rémunération annuelle du solde de la dette au 1er janvier est échue au 31 décembre de la même
+
+année. Le taux d'intérêt correspond
+a
+
+au taux d'intérêt de base lorsque le degré de couverture au 31 décembre de l'année précédente
+est inférieur à 105 pour cent;
+
+b
+
+au taux d'intérêt de base moins 0,5 pour cent lorsque le degré de couverture au 31 décembre de
+l'année précédente est compris entre 105 et 115 pour cent;
+
+c
+
+au taux d'intérêt de base moins un pour cent lorsque le degré de couverture au 31 décembre de
+l'année précédente est supérieur à 115 pour cent.
+
+4 Le taux d'intérêt de base correspond au taux d'intérêt annuel moyen de la dette de trésorerie à moyen et
+
+long terme du canton de Berne au 31 décembre de l'année précédente.
+Art. 46
+Participation des communes et compensation des transferts de charges entre le canton et les communes
+1 Les communes participent pour un quart aux intérêts rémunérant la dette reconnue par le canton envers
+
+la CACEB. Le montant de la dette à la date d'entrée en vigueur de la présente loi est déterminant pour
+calculer les charges d'intérêt.
+2 Les transferts de charges entre le canton et les communes résultant de la participation des communes
+
+aux intérêts rémunérant la dette reconnue et de l'abrogation de l'article 15 de la loi du 20 janvier 1993 sur
+le statut du corps enseignant (LSE) [RSB 430.250] sont imputés à la compensation des charges à partir du
+moment où ils interviennent, conformément à l'article 29b de la loi du 27 novembre 2000 sur la
+péréquation financière et la compensation des charges (LPFC) [RSB 631.1].
+Art. 47
+Participation des autres employeurs
+1 L'employeur affilié contractuellement à la CPB ou à la CACEB qui résilie son contrat d'affiliation après la
+
+date d'entrée en vigueur de la présente loi rembourse au canton sa part de la dette que le canton a
+reconnue envers la CPB ou la CACEB.
+2 Le montant de la dette à la date d'entrée en vigueur de la présente loi est déterminant. La part de
+
+l'employeur correspond à la part que la masse des salaires assurés par l'employeur représente par rapport
+à la masse totale des salaires assurés à la date d'entrée en vigueur de la présente loi.
+3 Le montant à rembourser par l'employeur diminue d'un dixième par an après la date d'entrée en vigueur
+
+de la présente loi.
+10.4 Plan de financement
+Art. 48
+1 Le plan de financement est édicté au 1er janvier 2014.
+2 Le degré de couverture initial pour les engagements totaux de la CPB ou de la CACEB correspond
+
+a
+
+au degré de couverture à la date d'entrée en vigueur de l'article 44 si celui-ci est inférieur à 80
+pour cent;
+
+b
+
+à 80 pour cent si le degré de couverture à la date d'entrée en vigueur de l'article 44 est supérieur
+à ce chiffre, la différence constituant une réserve de fluctuations de valeur.
+
+3 Le degré de couverture est calculé en application des dispositions de la législation fédérale relatives au
+
+calcul du découvert.
+4 Le degré de couverture initial des engagements envers les assurés actifs est également calculé sur la
+
+base de la situation à la date d'entrée en vigueur de l'article 44 et compte tenu du degré de couverture
+initial des engagements totaux selon l'alinéa 2.
+5 Le plan de financement fait état des degrés de couverture initiaux.
+
+10.5 Avoir d'épargne initial
+Art. 49
+1 A la date d'entrée en vigueur de la présente loi, la CPB et la CACEB créditent aux personnes assurées
+
+un avoir d'épargne initial égal au montant de leur prestation de sortie.
+2 Le montant de la prestation de sortie est calculé conformément au règlement de prévoyance en vigueur
+
+le jour précédant l'entrée en vigueur de la présente loi.
+10.6 Contributions individuelles de transition
+Art. 50
+Principe et but
+1 Le canton finance une contribution individuelle de transition pour toute personne assurée le jour
+
+précédant l'entrée en vigueur de la présente loi et à la date d'entrée en vigueur de la présente loi.
+2 La contribution de transition compense tout ou partie de la diminution unique des prestations résultant
+
+du passage de la primauté des prestations à la primauté des cotisations.
+Art. 51
+Montant
+1 Le montant de la contribution de transition correspond à la cotisation qui, avec l'avoir d'épargne de base,
+
+les cotisations d'épargne et le taux d'intérêt de projection, donne à l'âge de la retraite une rente de
+vieillesse du même montant que la rente de vieillesse qui aurait été acquise, en vertu du règlement de
+prévoyance en vigueur le jour précédant l'entrée en vigueur de la présente loi, selon un calcul comparatif
+effectué à cette date,
+a
+
+à 60 ans révolus pour les personnes assurées de la Police cantonale,
+
+b
+
+à 63 ans révolus pour les autres personnes assurées à la CPB,
+
+c
+
+à 65 ans révolus pour les personnes assurées à la CACEB.
+
+2 Le calcul comparatif est effectué sur la base des hypothèses et paramètres suivants:
+
+a
+
+un avoir d'épargne de base égal au montant de la prestation de sortie le jour précédant l'entrée
+en vigueur de la présente loi, en application des paramètres réglementaires de calcul des
+prestations en vigueur au 31 décembre 2011 et déduction faite des avoirs d'épargne individuels,
+
+b
+
+des cotisations d'épargne définies ci-après des employeurs et des personnes assurées, en
+pourcentage total du salaire assuré calculé conformément à l'article 15, alinéas 1 à 3 le jour
+précédant l'entrée en vigueur de la présente loi:
+Age de la personne
+assurée
+
+Cotisations
+d'épargne CPB
+
+Cotisations
+d'épargne CPB –
+Police cantonale
+
+Cotisations
+d'épargne CACEB
+
+à partir de 25 ans
+
+11
+
+14
+
+10
+
+à partir de 30 ans
+
+12
+
+15
+
+10
+
+à partir de 35 ans
+
+14,5
+
+17,5
+
+13,5
+
+à partir de 40 ans
+
+17,5
+
+20,5
+
+17
+
+à partir de 45 ans
+
+20,5
+
+23,5
+
+20
+
+à partir de 50 ans
+
+24
+
+27
+
+23
+
+à partir de 55 ans
+
+27
+
+30
+
+26,5
+
+c
+
+un taux d'intérêt de projection de 2 pour cent,
+
+d
+
+les taux de conversion suivants:
+1. 5,75 pour cent pour les personnes assurées de la Police cantonale,
+2. 6,14 pour cent pour les autres personnes assurées auprès de la CPB,
+3. 5,91 pour cent pour les personnes assurées auprès de la CACEB,
+
+e
+
+un taux d'escompte de 2 pour cent.
+
+3 Si le résultat du calcul n'est pas un montant positif, il n'est pas versé de contribution de transition.
+
+Art. 52
+Droit
+1 La contribution de transition est portée au crédit de l'avoir d'épargne de la personne assurée.
+2 Elle est versée par tranches annuelles, le 31 décembre de chaque année.
+3 La tranche annuelle correspond au montant total de la contribution de transition divisé par le nombre
+
+d'années restant jusqu'à l'âge de la retraite ordinaire en vigueur antérieurement, sans dépasser dix ans.
+4 L'âge de la retraite ordinaire en vigueur antérieurement est réputé être
+
+a
+
+60 ans révolus pour les personnes assurées de la Police cantonale,
+
+b
+
+63 ans révolus pour les autres personnes assurées de la CPB,
+
+c
+
+65 ans pour les personnes assurées de la CACEB.
+
+5 La tranche annuelle porte intérêt. Le taux applicable est le taux d'intérêt de projection.
+6 Les tranches non encore versées sont immédiatement créditées en cas de décès ou d'invalidité de la
+
+personne assurée.
+7 Dans les autres cas de prévoyance, ainsi qu'en cas de sortie de la CPB ou de la CACEB, la tranche due
+
+au titre de l'année en cours est immédiatement créditée pro rata temporis. Les tranches non versées
+cessent d'être dues.
+8 Le Conseil-exécutif peut édicter des règles qui dérogent aux dispositions du présent article, en
+
+particulier concernant les transferts de personnes assurées entre la CPB et la CACEB.
+Art. 53
+Modalités de détail
+La CPB et la CACEB règlent les modalités de détail et calculent les contributions de transition.
+10.7 Dispositions de droit financier
+Art. 54
+
+Autorisation de dépenses
+Le Conseil-exécutif autorise
+a
+
+les dépenses liées à la reconnaissance de dette, à son amortissement et à sa rémunération,
+
+b
+
+les dépenses liées aux contributions de transition.
+
+Art. 55
+Inscription au bilan sans incidence sur le résultat
+Sont imputées sur le capital propre du canton sans incidence sur le résultat
+a
+
+la dette reconnue selon l'article 44,
+
+b
+
+les provisions constituées pour les cotisations apparaissant nécessaires au 1er janvier 2014 pour
+respecter le plan de financement,
+
+c
+
+les provisions constituées pour les contributions de transition.
+
+10.8 Commissions administratives et assemblées des délégués
+Art. 56
+1 Les périodes de fonction en cours des membres des organes de la CPB et de la CACEB prennent fin
+
+comme suit:
+a
+
+trois ans après l'entrée en vigueur de la présente loi pour les membres de la commission
+administrative de la CPB,
+
+b
+
+deux ans et six mois après l'entrée en vigueur de la présente loi pour les délégués de la CPB,
+
+c
+
+deux ans et sept mois après l'entrée en vigueur de la présente loi pour les membres de la
+commission administrative de la CACEB,
+
+d
+
+un an et sept mois après l'entrée en vigueur de la présente loi pour les délégués de la CACEB.
+
+2 La période de fonction des membres des commissions administratives et des assemblées des délégués
+
+élus en vertu de la présente loi débute le premier jour suivant l'expiration de la période de fonction visée à
+l'alinéa 1.
+10.9 Prestations
+Art. 57
+Augmentation des prestations de risque limitée dans le temps
+1 La CPB et la CACEB accordent une augmentation de la prestation de risque lorsqu'une personne
+
+assurée devient invalide ou décède dans les trois ans suivant l'entrée en vigueur de la présente loi.
+2 L'augmentation est accordée uniquement pour les personnes qui étaient déjà assurées auprès de la
+
+CPB ou de la CACEB le jour précédant l'entrée en vigueur de la présente loi.
+3 L'augmentation est un montant fixe en francs.
+4 Elle correspond à la différence entre
+
+a
+
+la prestation qui aurait été versée à la personne assurée en vertu du règlement de prévoyance
+en vigueur le jour précédant l'entrée en vigueur de la présente loi et
+
+b
+
+la prestation versée à la personne assurée en vertu du règlement de prévoyance en vigueur à la
+date de son invalidité ou de son décès, en comptant la totalité de la contribution de transition.
+
+5 Si la différence est un montant négatif, la prestation de risque n'est pas réduite.
+
+Art. 58
+Dispositions transitoires applicables aux prestations de la CPB
+1 La CPB compense les baisses du taux d'intérêt technique réalisées entre le 31 décembre 2011 et la
+
+date d'entrée en vigueur de la présente loi par une réduction des prestations, en particulier en augmentant
+la durée ordinaire de cotisation.
+2 Elle prévoit une réglementation transitoire convenable pour la réduction des prestations, en particulier
+
+pour la suppression des rentes de raccordement financées collectivement.
+3 Elle définit au surplus les modalités d'adaptation des prestations qui résultent de la transition entre
+
+l'ancien droit et le nouveau droit.
+4 Les réglementations transitoires ne donnent pas lieu à un financement supplémentaire de la part des
+
+employeurs affiliés.
+Art. 59
+Dispositions transitoires applicables aux prestations de la CACEB
+1 La CACEB compense une baisse du taux d'intérêt technique supérieure à 0,5 pour cent réalisée entre le
+
+31 décembre 2011 et la date d'entrée en vigueur de la présente loi en réduisant les prestations.
+2 Elle prévoit une réglementation transitoire convenable pour la réduction des prestations.
+3 Elle définit au surplus les modalités d'adaptation des prestations qui résultent de la transition entre
+
+l'ancien droit et le nouveau droit.
+4 Les réglementations transitoires ne donnent pas lieu à un financement supplémentaire de la part des
+
+employeurs affiliés.
+11. Dispositions finales
+Art. 60
+Modification d'un acte législatif
+La loi du 20 janvier 1993 sur le statut du corps enseignant (LSE) (RSB 430.250), y compris la modification
+du 9 septembre 2013, est modifiée comme suit:
+Art. 61
+Abrogation d'actes législatifs
+Les actes législatifs suivants sont abrogés:
+1. loi du 30 juin 1993 sur la Caisse de pension bernoise (LCPB) (RSB 153.41),
+2. loi du 14 décembre 2004 sur la Caisse d'assurance du corps enseignant bernois (LCACEB)
+(RSB 430.261).
+Art. 62
 Entrée en vigueur
-1 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
-2 Il peut décider l'entrée en vigueur anticipée de certaines dispositions.
+1 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi, au plus tard au 1er janvier 2016.
+2 Il peut décider que la présente loi entre en vigueur avec effet rétroactif dans la mesure où la législation
 
-Berne, 30 juin 1993
+fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité l'exige.
+Berne, le 9 septembre 2013
 Au nom du Grand Conseil,
-le président: Bieri
-le vice-chancelier: Krähenbühl
-ACE no 4162 du 1er décembre 1993: entrée en vigueur le 1er janvier 1994.
-Les articles 1er, 2e alinéa, 13, 1er et 4e alinéas, 20, 1er alinéa et 22, 3e alinéa entrent en vigueur le 1er
-décembre 1993.
-L'article 25 entre en vigueur avec effet rétroactif le 27 septembre 1993.
+le président: Antener
+la vice-chancelière: Aeschmann
+ACE no 1046 du 27 août 2014:
+1. La loi du 18 mai 2014 sur les caisses de pension cantonales (LCPC) entre en vigueur le 1er
+janvier 2015. Le chiffre 2 est réservé.
+2. Les articles 11, 12, 13, l'article 29, alinéa 2, lettre c, l'article 37, alinéa 3 et les articles 38, 42 et
+48 entrent en vigueur avec effet rétroactif au 1er janvier 2014.
 Appendice
-30.6.1993 L
-BL 1993/475; en vigueur dès le 1. 1. 1994
-Modifications
-19.11.1998 L
-
-ROB 99–35 (II.); L sur le statut général de la fonction publique; en vigueur dès le 1. 7. 1999
-Dispositions transitoires
-1. Les collaboratrices et les collaborateurs qui, avant le 31 décembre 2002, pouvaient prétendre au
-versement d'une rente de raccordement de la CPB conformément à l'article 27a LPers continuent
-de la toucher conformément aux principes applicables au versement des prestations de la CPB.
-2. Les prestations accordées en vertu des réglementations spéciales édictées en application de
-l'article 15, 2e alinéa LSE continuent d'être versées selon les mêmes conditions après le 31
-décembre 2002.
-13.6.2000 L
-ROB 00–119; en vigueur dès le 1. 12. 2000
-Dispositions transitoires
-1. Le montant du découvert de la réserve mathématique de la CPB au 31 décembre 1999 est
-totalement payé par le canton d'ici le 30 novembre 2010. La dette correspondante est inscrite
-pour la première fois au bilan 2000 du canton.
-2. La Direction des finances fixe, après audition de la CPB, les modalités d'amortissement de la
-dette, notamment les échéances des remboursements.
-3. Le canton verse un intérêt de quatre pour cent par an sur la dette jusqu'à ce qu'elle soit amortie.
-27.3.2002 L
-ROB 02–65 (art. 13); L sur les prestations financières accordées aux membres du gouvernement; en
-vigueur dès le 1. 1. 2003
-16.9.2004 L
-ROB 05–45 (art. 117); L sur le personnel (LPers); en vigueur dès le 1. 7. 2005
-14.12.2004 L
-ROB 05–29 (art. 56); L sur la Caisse d'assurance du corps enseignant bernois (LCACEB); en vigueur dès
-le 1. 1. 2007
-5.6.2007 L
-ROB 07–136; en vigueur dès le 1. 1. 2008
+18.5.2014 L
+ROB 14–74; en vigueur dès le 1. 1. 2014 et le 1. 1. 2015

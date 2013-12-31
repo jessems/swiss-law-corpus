@@ -1,459 +1,1006 @@
 ---
 jurisdiction: "BE"
 number: "153.41"
-title: "Gesetz über die Bernische Pensionskasse"
+title: "Gesetz über die kantonalen Pensionskassen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/125632/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/125636/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22499"
 format: "pdf"
 ---
 
 153.41
-30. Juni 1993
+18. Mai 2014
 
 Gesetz
-über die Bernische Pensionskasse (BPKG)
+über die kantonalen Pensionskassen (PKG)
 Der Grosse Rat des Kantons Bern,
-gestützt auf Artikel 50 Absatz 2 des Bundesgesetzes vom 25. Juni 1982 über die Berufliche Alters-,
-Hinterlassenen- und Invalidenvorsorge [SR 831.40] (BVG),
+in Ausführung von Artikel 95 der Kantonsverfassung [BSG 101.1] und Artikel 50 des Bundesgesetzes vom
+25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) [SR 831.40],
 auf Antrag des Regierungsrates,
 beschliesst:
-I. Allgemeines
+1. Allgemeines
 Art. 1
-Rechtsform, Name, Sitz
-1 Die «Bernische Pensionskasse» (BPK) ist eine öffentlichrechtliche Anstalt des Kantons Bern mit eigener
+Gegenstand
+Dieses Gesetz regelt die Organisation der Bernischen Pensionskasse (BPK) und der Bernischen
+Lehrerversicherungskasse (BLVK) und legt ihre Aufgaben und Zuständigkeiten fest.
+Art. 2
+Rechtsform und Sitz
+1 Die BPK und die BLVK sind öffentlich-rechtliche Anstalten des Kantons Bern mit eigener
 
 Rechtspersönlichkeit.
-2 Die BPK hat ihren Sitz im Kanton Bern. Der Regierungsrat bestimmt die Sitzgemeinde.
+2 Sie haben ihren Sitz im Kanton Bern und sind im Handelsregister eingetragen.
 
-Art. 2
-Zweck
-1 Die BPK versichert die im Dienst des Kantons stehenden Personen gegen die wirtschaftlichen Folgen
-
-von Alter, Tod und Invalidität und kann Unterstützungen in Notlagen leisten.
-2 Sie kann mit anderen Trägern öffentlicher Aufgaben und weiteren Institutionen, im folgenden
-
-angeschlossene Organisationen genannt, welche mit dem Kanton Bern oder einer der Landeskirchen in
-ständiger Verbindung stehen, schriftliche Anschlussvereinbarungen abschliessen.
 Art. 3
-Verhältnis zum BVG
-1 Die BPK nimmt an der obligatorischen Versicherung nach dem Bundesgesetz über die berufliche Alters-,
+Aufgaben
+1 Die BPK und die BLVK versichern Arbeitnehmerinnen und Arbeitnehmer gegen die wirtschaftlichen
 
-Hinterlassenen- und Invalidenvorsorge [SR 831.40] (BVG) teil.
-2 Sie erbringt die Leistungen gemäss ihren Reglementen, in jedem Fall mindestens die Leistungen nach
+Folgen von Alter, Invalidität und Tod.
+2 Sie erfüllen ihre Aufgabe im Rahmen der Bundesgesetzgebung über die berufliche Alters-,
 
-BVG.
-II. Vermögen, finanzielles Gleichgewicht und Finanzierung [Titel Fassung vom 5. 6. 2007]
+Hinterlassenen- und Invalidenvorsorge.
+3 Sie können weitere Aufgaben übernehmen, die in einem sachlichen Zusammenhang mit dem
+
+Aufgabenbereich nach diesem Gesetz stehen. Wer den Auftrag erteilt, trägt die Kosten.
+2. Anschlüsse
 Art. 4
-Vermögen
-1 Das Vermögen wird durch Beiträge der Mitglieder, des Kantons und der angeschlossenen
+An die BPK angeschlossene Arbeitgeber und versicherte Personen
+1 Der BPK angeschlossen sind die folgenden Arbeitgeber:
 
-Organisationen, durch Freizügigkeitsleistungen und Einkäufe, freiwillige Zuwendungen, allfällige
-Überschüsse aus Versicherungsverträgen sowie durch die Erträge der Anlagen und weitere Einnahmen
-geäufnet. [Fassung vom 13. 6. 2000]
-2 Es wird im Rahmen der Vorschriften des BVG unter Abzug der Kursschwankungsreserven und der von
+a
 
-der BPK beschlossenen Rückstellungen bilanziert. [Fassung vom 13. 6. 2000]
-Art. 4a [Eingefügt am 13. 6. 2000]
-Erhaltung des finanziellen Gleichgewichts
-1 Überobligatorische Leistungsverbesserungen zugunsten der anspruchsberechtigten Personen oder eine
+der Kanton,
 
-Senkung der Arbeitnehmer- und Arbeitgeberbeiträge dürfen nur vorgenommen werden, wenn der
-Deckungsgrad mindestens 100 Prozent beträgt und das finanzielle Gleichgewicht der BPK gesichert ist.
-2 Die Verwaltungskommission leitet im Falle einer dauernden finanziellen Verschlechterung der BPK die
+b
 
-notwendigen Sanierungsmassnahmen ein. Die angeschlossenen Organisationen haben an allfällige
-Sanierungsmassnahmen anteilmässig beizutragen.
+die Universität,
 
-3 Die angeschlossenen Organisationen können im Hinblick auf ihre zukünftigen Zahlungsverpflichtungen
+c
 
-bei der BPK Beitragsreserven äufnen, die in der Rechnung klar abzugrenzen und gesondert auszuweisen
-sind.
+die Berner Fachhochschule,
+
+d
+
+die deutschsprachige Pädagogische Hochschule.
+
+2 Mit Vertrag können sich der BPK weitere Arbeitgeber anschliessen, die einen Bezug zum Kanton oder
+
+zu einer der Landeskirchen haben oder die öffentliche Aufgaben des Kantons erfüllen.
+3 Die BPK versichert
+
+a
+
+die Personen, die in einem Arbeitsverhältnis zum Kanton, zur Universität, zur Berner
+Fachhochschule oder zur deutschsprachigen Pädagogischen Hochschule stehen und deren
+Anstellungsbedingungen sich nach dem Personalgesetz vom 16. September 2004 (PG) [BSG
+153.01] richten, sofern die besondere Gesetzgebung nichts anderes regelt,
+
+b
+
+die Angestellten der mit Vertrag angeschlossenen Arbeitgeber gemäss Anschlussvertrag.
+
 Art. 5
-Bemessungsgrundlagen für die Beiträge
-1 Der versicherte Verdienst bildet die Grundlage für die Höhe der Arbeitnehmer- und Arbeitgeberbeiträge.
-
-Er entspricht dem massgebenden Jahreslohn vermindert um die Koordinationsabzüge.
-2 Als Koordinationsabzüge werden berücksichtigt
+An die BLVK angeschlossene Arbeitgeber und versicherte Personen
+1 Der BLVK angeschlossen sind die folgenden Arbeitgeber:
 
 a
 
-ein prozentualer Koordinationsabzug von sechs Prozent des massgebenden Jahreslohnes und
+der Kanton,
 
 b
 
-ein summenmässiger Koordinationsabzug, der in Anlehnung an die jeweils geltenden AHV/IVRenten durch die Verwaltungskommission festgelegt wird.
+die Gemeinden, soweit sie Trägerinnen der Volksschule sind.
 
-3 Bei Teilzeitbeschäftigten richtet sich der summenmässige Koordinationsabzug nach dem
+2 Mit Vertrag können sich der BLVK weitere Arbeitgeber anschliessen, die im Kanton im Bildungswesen
 
-Beschäftigungsgrad.
-Art. 6 [Fassung vom 5. 6. 2007]
-Wiederkehrende Beiträge, Aufteilung der Beiträge
-1 Die Arbeitgeberinnen und Arbeitgeber sowie die Arbeitnehmerinnen und Arbeitnehmer entrichten
+tätig sind oder einen Bezug dazu haben.
+3 Die BLVK versichert
 
-wiederkehrende Beiträge von insgesamt 18 bis 24 Prozent des versicherten Verdienstes.
-2 Die Arbeitgeberinnen und Arbeitgeber tragen mindestens 50 Prozent und höchstens 60 Prozent der
+a
 
-wiederkehrenden Beiträge zur Finanzierung der Leistungen.
-Art. 7 [Fassung vom 5. 6. 2007]
-Verdiensterhöhungsbeiträge
-1 Die Arbeitgeberinnen und Arbeitgeber entrichten einen Verdiensterhöhungsbeitrag von 180 Prozent
+die Personen, die in einem Arbeitsverhältnis zum Kanton oder zu einer Gemeinde, soweit sie
+Trägerin der Volksschule ist, stehen und deren Anstellungsbedingungen sich nach dem Gesetz
+vom 20. Januar 1993 über die Anstellung der Lehrkräfte (LAG) [BSG 430.250] richten,
 
-jeder Erhöhung des versicherten Verdienstes bei gleichbleibendem Beschäftigungsgrad.
-2 Die Arbeitnehmerinnen und Arbeitnehmer entrichten von jeder Erhöhung des versicherten Verdienstes
+b
 
-bei gleichbleibendem Beschäftigungsgrad einen Verdiensterhöhungsbeitrag von
-Alter im Zeitpunkt der Erhöhung des versicherten Verdiensterhöhungsbeitrag in Prozenten der
-Verdienstes
-Erhöhung
-25 bis 44
+die Angestellten der mit Vertrag angeschlossenen Arbeitgeber gemäss Anschlussvertrag.
 
-40
+Art. 6
+Wechsel bei Auflösung der Anschlussverträge
+Ein Anschlussvertrag kann nur aufgelöst werden, wenn neben den Versicherten auch die
+Rentenbezügerinnen und Rentenbezüger des mit Vertrag angeschlossenen Arbeitgebers die BPK bzw. die
+BLVK verlassen. Vorbehalten bleiben die bundesrechtlichen Bestimmungen über die Auflösung bei
+Zahlungsunfähigkeit des Arbeitgebers.
+3. Vorsorgepläne
+Art. 7
+Vorsorgepläne
+1 Die BPK und die BLVK bieten für die Versicherten einen Standardvorsorgeplan an.
+2 Für die Versicherten der Kantonspolizei bietet die BPK einen abweichenden Vorsorgeplan an.
+3 Im Übrigen können die BPK und die BLVK abweichende Vorsorgepläne anbieten
 
-45 bis 49
+a
 
-80
+ausnahmsweise für einzelne Versichertenkategorien der mit diesem Gesetz angeschlossenen
+Arbeitgeber,
 
-50 bis 59
+b
 
-100
+für die Versicherten der mit Vertrag angeschlossenen Arbeitgeber.
 
-3 Nach dem 60. Altersjahr betragen die Verdiensterhöhungsbeiträge insgesamt 500 Prozent jeder
-
-Erhöhung des versicherten Verdienstes bei gleichbleibendem Beschäftigungsgrad, wovon die
-Arbeitgeberinnen und Arbeitgeber 50 Prozent der zu entrichtenden Beiträge tragen.
 Art. 8
-Beiträge in Sonderfällen [Fassung vom 5. 6. 2007]
-1 Der Kanton und die Mitglieder der Kantonspolizei entrichten für ihre Sonderregelung zusätzliche
-
-wiederkehrende Beiträge von insgesamt drei bis sechs Prozent des versicherten Verdienstes. Davon trägt
-der Kanton mindestens 50 und höchstens 60 Prozent. [Fassung vom 5. 6. 2007]
-2 Für Mitglieder der Risikoversicherung, die ausschliesslich Hinterlassenen- und Invalidenleistungen nach
-
-den Mindestvorschriften gemäss BVG beanspruchen können, beträgt der Arbeitgeber- und
-Arbeitnehmerbeitrag je ein Prozent des koordinierten Lohnes gemäss Artikel 8 BVG [SR 831.40].
-3 Die angeschlossenen Organisationen oder der Kanton haben der BPK die Mehrleistungen und die
-
-Mindereinnahmen sowie den administrativen Mehraufwand zurückzuerstatten, die durch
-Sonderregelungen bei unverschuldeter Entlassung von Mitgliedern angeschlossener Betriebe sowie beim
-Ausscheiden eines Mitglieds des Regierungsrates aus dem Amt anfallen. [Fassung vom 16. 9. 2004]
+Beitragsprimat
+Die Altersvorsorgeleistungen der BPK und der BLVK richten sich vom Grundsatz her nach den geleisteten
+Beiträgen.
 Art. 9
-... [Aufgehoben am 5. 6. 2007]
+Eckwert für den Altersvorsorgeplan
+1 Der Standardvorsorgeplan geht davon aus, dass das ordentliche Rentenalter bei der Vollendung des 65.
 
+Altersjahrs erreicht wird.
+2 Der Vorsorgeplan für die Versicherten der Kantonspolizei geht davon aus, dass das ordentliche
+
+Rentenalter bei der Vollendung des 62. Altersjahrs erreicht wird.
+4. Vorsorgevermögen und Finanzierung
+4.1 Vorsorgevermögen und Staatsgarantie
 Art. 10
-... [Aufgehoben am 5. 6. 2007]
-Art. 11 [Fassung vom 5. 6. 2007]
-Massnahmen bei erheblicher Unterdeckung
-1 Zur Behebung einer erheblichen Unterdeckung können von den Arbeitgeberinnen und Arbeitgebern
+Vorsorgevermögen
+Das Vorsorgevermögen der BPK und der BLVK wird durch die Beiträge der Arbeitgeber und der
+Versicherten, durch die Freizügigkeitsleistungen und die Einkäufe, die Erträge der Anlagen, die freiwilligen
+Zuwendungen und durch weitere Einnahmen geäufnet.
 
-sowie von den Arbeitnehmerinnen und Arbeitnehmern neben leistungsseitigen Massnahmen nach
-Reglement befristet Sanierungsbeiträge von insgesamt höchstens zehn Prozent des versicherten
-Verdienstes erhoben werden.
-2 Die Arbeitgeberinnen und Arbeitgeber tragen mindestens 50 und höchstens 60 Prozent der
+Art. 11
+Grundsatz Teilkapitalisierung, Finanzierungsplan
+1 Die vorsorgerechtlichen Verpflichtungen der BPK und der BLVK müssen teilweise durch das
 
-Sanierungsbeiträge.
-III. Delegation von Rechtsetzungsbefugnissen
+Vorsorgevermögen gedeckt sein gemäss den folgenden Bestimmungen (System der Teilkapitalisierung).
+2 Die BPK und die BLVK erarbeiten einen Finanzierungsplan gemäss den bundesrechtlichen
+
+Bestimmungen über die Teilkapitalisierung.
+3 Der Finanzierungsplan gewährleistet, dass ein Zieldeckungsgrad von 100 Prozent bis Ende des Jahres
+
+2034 erreicht wird.
+4 Die zuständige kantonale Behörde beschliesst den Finanzierungsplan unter Vorbehalt der
+
+Genehmigung der Bernischen BVG- und Stiftungsaufsicht.
+5 Die BPK und die BLVK erstatten der zuständigen kantonalen Behörde regelmässig Bericht über die
+
+Erfüllung des Finanzierungsplans.
 Art. 12
-Die BPK erlässt Bestimmungen über [Fassung vom 5. 6. 2007]
-a
-
-ihre Organisation,
-
-b
-
-die Mitgliedschaft und die Voraussetzungen der Aufnahme in die BPK,
-
-c
-
-ihre Leistungen und Beiträge, [Fassung vom 5. 6. 2007]
-
-d
-
-die Festsetzung des massgebenden Jahreslohnes gemäss Artikel 5 Absatz 1 und
-
-e
-
-die zweckmässige Durchführung der beruflichen Vorsorge.
-
-IV. Kompetenzen des Regierungsrates
+Staatsgarantie
+Der Kanton garantiert die Deckung für die Leistungen der BPK und der BLVK, soweit die
+Bundesgesetzgebung über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge dies für eine
+Teilkapitalisierung vorsieht.
 Art. 13
-1 Der Regierungsrat genehmigt die Reglemente der BPK über die [Fassung vom 5. 6. 2007]
+Übergang zur Vollkapitalisierung und Aufhebung der Staatsgarantie
+1 Sobald die BPK oder die BLVK die Anforderungen der Vollkapitalisierung gemäss den
 
-a
+bundesrechtlichen Bestimmungen erfüllen, richtet sich die Finanzierung nach dem System der
+Vollkapitalisierung.
+2 Die Staatsgarantie entfällt, sobald die BPK bzw. die BLVK die Anforderungen der Vollkapitalisierung
 
-Grundsätze der Mitgliedschaft (Beginn und Ende, Ausnahmen, Versicherungsabteilungen,
-Personalkategorien mit besonderen Anstellungsbedingungen),
+erfüllt und genügende Wertschwankungsreserven besitzt.
+3 Ab dem Zeitpunkt, da sich die Finanzierung der BPK bzw. der BLVK nach dem System der
 
-b
-
-Grundsätze zur Bestimmung des massgebenden Jahreslohnes gemäss Artikel 5 Absatz 1 und
-
-c
-
-Grundsätze betreffend Leistungen und
-
-d
-
-Festsetzung der Beiträge. [Eingefügt am 5. 6. 2007]
-
-2 Er entscheidet, in welchen Fällen der Kanton einen angemessenen Anteil an der Einkaufssumme
-
-übernimmt. Er beschränkt sich dabei auf Personen, an deren Anstellung der Kanton ein besonderes
-Interesse hat. In der Regel sind rückzahlbare Darlehen zu gewähren. Er orientiert über diese Fälle in
-geeigneter Form den Grossen Rat.
-3 Er formuliert die Trägerschaftsstrategie. [Fassung vom 14. 12. 2004]
-4 Er erlässt im Rahmen von Artikel 15 Absatz 2 ein Anforderungsprofil für die Arbeitgebervertreterinnen
-
-und Arbeitgebervertreter des Kantons in der Verwaltungskommission. [Fassung vom 14. 12. 2004]
-5 Er wählt die Arbeitgebervertreterinnen und Arbeitgebervertreter in die Verwaltungskommission. Er
-
-bezeichnet eine angemessene Arbeitgebervertretung der angeschlossenen Organisationen, sofern diesen
-nach Massgabe der Zahl ihrer Mitglieder nicht eine Vertretung zusteht. [Fassung vom 14. 12. 2004]
-6 Er kann Bestimmungen erlassen zur periodischen Revision von Rentenleistungen infolge
-
-unverschuldeter Entlassung sowie zur Sicherstellung der Anwendung der reglementarischen
-Überversicherungsbestimmungen. [Entspricht dem bisherigen Absatz 5]
-V. Organisation, Verwaltung
+Vollkapitalisierung richtet, und bis zum Zeitpunkt, da die Staatsgarantie entfällt, weist die BPK bzw. die
+BLVK mindestens die Hälfte des Ertragsüberschusses den Wertschwankungsreserven zu.
+4.2 Beiträge
 Art. 14
-Organe
-Die Organe der BPK sind
+Beiträge
+1 Die Arbeitgeber und die Versicherten leisten
+
 a
 
-die gemäss Artikel 51 BVG [SR 831.40] paritätisch zusammengesetzte Verwaltungskommission,
+Sparbeiträge zur Finanzierung der Altersleistungen,
 
 b
 
-die Delegiertenversammlung der Versicherten und
+Risikobeiträge zur Finanzierung der Leistungen im Invaliditäts- und Todesfall sowie zur Deckung
+der Verwaltungskosten,
 
 c
 
-die Direktion.
+Beiträge zur Erfüllung des Finanzierungsplans.
 
-a) Verwaltungskommission
+2 Der Kanton und die Versicherten der Kantonspolizei leisten zusätzlich Beiträge zur Finanzierung der
+
+Überbrückungsrenten der Kantonspolizei.
 Art. 15
-Zusammensetzung und Konstituierung
-1 Die Verwaltungskommission besteht aus 10–14 Mitgliedern, je zur Hälfte aus Vertreterinnen und
+Versicherter Lohn
+1 Der versicherte Lohn entspricht dem massgebenden Jahreslohn vermindert um den
 
-Vertretern der Arbeitnehmer und Arbeitgeber, wobei die angeschlossenen Organisationen angemessen zu
-berücksichtigen sind.
-2 Ihre Mitglieder decken die nötigen fachlichen Kenntnisse insbesondere in den Bereichen Strategie,
+Koordinationsbetrag.
+2 Die BPK und die BLVK regeln, welche Lohnbestandteile massgebend sind.
+3 Der Koordinationsbetrag entspricht dem tieferen der folgenden beiden Beträge:
 
-Führung, Risikobeurteilung und Sozialversicherungswesen und die nötigen persönlichen Kompetenzen
-insbesondere in den Bereichen Teamfähigkeit und Entscheidkraft ab. Das Anforderungsprofil regelt die
-Einzelheiten. [Fassung vom 14. 12. 2004]
-3 Die Amtsdauer der Mitglieder der Verwaltungskommission beträgt vier Jahre. Die
-
-Verwaltungskommission konstituiert sich selbst. [Die Absätze 3 und 4 entsprechen den bisherigen Absätzen 2
-und 3]
-4 Die Verwaltungskommission kann Ausschüsse zur Vorberatung sowie selbständigen Erledigung ihrer
-
-Geschäfte bilden und Dritte zur Beratung beiziehen. [Die Absätze 3 und 4 entsprechen den bisherigen
-Absätzen 2 und 3]
-
-Art. 16
-Aufgaben und Kompetenzen
-Die Verwaltungskommission übt die oberste Leitung sowie die Aufsicht und Kontrolle über die
-Geschäftsführung aus. Sie vertritt die BPK nach aussen und ist insbesondere zuständig für
 a
 
-den Erlass aller erforderlichen Reglemente,
+30 Prozent des massgebenden Jahreslohns,
 
 b
 
-den Entscheid über alle Geschäfte, die nicht ausdrücklich in die Zuständigkeit anderer Organe
-fallen,
+87,5 Prozent des Höchstbetrags der AHV-Altersrente multipliziert mit dem Beschäftigungsgrad in
+Hundertsteln.
+
+4 Die BPK und die BLVK können für die Versicherten eines mit Vertrag angeschlossenen Arbeitgebers
+
+vom Koordinationsbetrag abweichen, sofern der Vertrag dies vorsieht.
+Art. 16
+Sparbeiträge
+1 Unter Vorbehalt der Absätze 2 und 4 betragen die Sparbeiträge der Arbeitgeber und Versicherten
+
+gesamthaft in Prozenten des versicherten Lohns:
+Alter der Versicherten
+
+Sparbeiträge BPK
+
+Sparbeiträge BLVK
+
+ab 25 Jahren
+
+9 bis 13
+
+8 bis 14
+
+ab 30 Jahren
+
+10 bis 14
+
+8 bis 14
+
+ab 35 Jahren
+
+12,5 bis 16,5
+
+11,5 bis 17,5
+
+ab 40 Jahren
+
+15,5 bis 19,5
+
+15 bis 21
+
+ab 45 Jahren
+
+18,5 bis 22,5
+
+18 bis 24
+
+ab 50 Jahren
+
+22 bis 26
+
+21 bis 27
+
+ab 55 Jahren
+
+25 bis 29
+
+24,5 bis 30,5
+
+2 Für die Versicherten der Kantonspolizei betragen die Sparbeiträge des Kantons und der Versicherten
+
+gesamthaft in Prozenten des versicherten Lohns:
+Alter der Versicherten
+
+Sparbeiträge BPK Kantonspolizei
+
+ab 25 Jahren
+
+12 bis 16
+
+ab 30 Jahren
+
+13 bis 17
+
+ab 35 Jahren
+
+15,5 bis 19,5
+
+ab 40 Jahren
+
+18,5 bis 22,5
+
+ab 45 Jahren
+
+21,5 bis 25,5
+
+ab 50 Jahren
+
+25 bis 29
+
+ab 55 Jahren
+
+28 bis 32
+
+3 Für Versicherte, die über 65 Jahre alt sind, können tiefere Sparbeiträge als die in den Absätzen 1 und 2
+
+festgelegten vorgesehen werden.
+4 Die BPK und die BLVK können andere Sparbeiträge für vom Standardvorsorgeplan abweichende
+
+Vorsorgepläne gemäss Artikel 7 Absatz 3 vorsehen.
+Art. 17
+Vollumfängliche Gutschrift der Sparbeiträge
+Die Sparbeiträge werden dem Sparguthaben der versicherten Person vollumfänglich gutgeschrieben.
+Art. 18
+Risikobeiträge
+Die Höhe der Risikobeiträge richtet sich nach versicherungstechnischen Grundsätzen und nach
+Erfahrungswerten.
+Art. 19
+Beiträge zur Erfüllung des Finanzierungsplans
+Die Höhe der Beiträge zur Erfüllung des Finanzierungsplans richtet sich nach den Vorgaben im
+Finanzierungsplan.
+Art. 20
+Arbeitgeberanteil an den Sparbeiträgen, Risikobeiträgen und Beiträgen zur Erfüllung des
+Finanzierungsplans
+1 Die mit diesem Gesetz angeschlossenen Arbeitgeber tragen mindestens 50 und höchstens 60 Prozent
+
+der Gesamtheit der Sparbeiräge, der Risikobeiträge sowie der Beiträge zur Erfüllung des
+Finanzierungsplans.
+2 Die mit Vertrag angeschlossenen Arbeitgeber können einen höheren Anteil tragen.
+
+Art. 21
+Beiträge zur Finanzierung der Überbrückungsrenten der Kantonspolizei
+Die Beiträge des Kantons und der Versicherten der Kantonspolizei zur Finanzierung der
+Überbrückungsrenten der Kantonspolizei betragen gesamthaft höchstens drei Prozent des versicherten
+Lohns.
+Art. 22
+Arbeitgeberanteil an den Überbrückungsrenten der Kantonspolizei
+Der Kanton trägt 50 Prozent der Beiträge zur Finanzierung der Überbrückungsrenten der Kantonspolizei.
+Art. 23
+Beschluss über die Höhe der Beiträge
+1 Die zuständige kantonale Behörde beschliesst
+
+a
+
+unter Vorbehalt von Absatz 4 über die Höhe der Sparbeiträge und der Risikobeiträge,
+
+b
+
+über die Höhe der Beiträge zur Erfüllung des Finanzierungsplans,
 
 c
 
-den Abschluss von Anschlussvereinbarungen und von Freizügigkeitsabkommen,
+über die Höhe der Beiträge zur Finanzierung der Überbrückungsrenten der Kantonspolizei.
+
+2 Sie beschliesst periodisch, spätestens aber bei einer Erhöhung oder Senkung der Beiträge.
+3 Die BPK und die BLVK stellen Antrag und begründen ihn. Die zuständige kantonale Behörde kann vom
+
+Antrag abweichen.
+4 Der Anschlussvertrag regelt, wie die Höhe der Sparbeiträge und der Risikobeiträge für die vom
+
+Standardvorsorgeplan abweichenden Vorsorgepläne gemäss Artikel 7 Absatz 3 Buchstabe b festgelegt
+wird.
+4.3 Massnahmen bei Nichterreichen des Finanzierungsplans
+Art. 24
+Massnahmen
+1 Werden die Vorgaben des Finanzierungsplans, insbesondere die vorgegebenen Deckungsgrade nicht
+
+erreicht, erarbeitet die BPK bzw. die BLVK einen Sanierungsplan zum Erreichen der vorgegebenen
+Deckungsgrade.
+2 Der Sanierungsplan ist befristet und enthält Massnahmen gemäss der Bundesgesetzgebung über die
+
+berufliche Alters-, Hinterlassenen- und Invalidenvorsorge.
+3 Die BPK bzw. die BLVK kann von den Arbeitgebern folgende Sanierungsbeiträge erheben:
+
+a
+
+bis zu 10 Prozent des versicherten Lohns, wenn die Deckungsgrade zu Beginn der Sanierung um
+mehr als 20 Prozentpunkte unter den Vorgaben liegen,
+
+b
+
+bis zu 8 Prozent des versicherten Lohns, wenn die Deckungsgrade zu Beginn der Sanierung
+zwischen 15 und 20 Prozentpunkten unter den Vorgaben liegen,
+
+c
+
+bis zu 6 Prozent des versicherten Lohns, wenn die Deckungsgrade zu Beginn der Sanierung
+zwischen 10 und 15 Prozentpunkten unter den Vorgaben liegen,
 
 d
 
-die Bestimmung der langfristigen Anlagepolitik, den Erlass von Anlagerichtlinien und deren
-Überwachung,
+bis zu 4 Prozent des versicherten Lohns, wenn die Deckungsgrade zu Beginn der Sanierung
+zwischen 5 und 10 Prozentpunkten unter den Vorgaben liegen,
 
 e
 
-die Ernennung der Mitglieder der Direktion und die Regelung deren Kompetenzen,
+bis zu 2 Prozent des versicherten Lohns, wenn die Deckungsgrade zu Beginn der Sanierung
+zwischen 1 und 5 Prozentpunkten unter den Vorgaben liegen.
 
-f
+4 Der Anteil der Arbeitgeberseite an den Massnahmen zur Sanierung beträgt 50 Prozent. Allfällige
 
-den Entscheid über alle im Handelsregister einzutragenden Tatsachen,
-
-g
-
-die Regelung der Arbeitsverhältnisse in einem Reglement,
-
-h
-
-die Vorbereitung der Versichertenversammlung,
-
-i
-
-die Genehmigung des Jahresberichts und der Jahresrechnung, [Fassung vom 14. 12. 2004]
-
-k
-
-die Behandlung der Geschäfte zuhanden der Delegiertenversammlung der Versicherten und
-[Fassung vom 14. 12. 2004]
-
-l
-
-die Regelung der Information der Mitglieder. [Entspricht dem bisherigen Buchstaben k]
-
-b) Delegiertenversammlung der Versicherten
-Art. 17
-Zusammensetzung und Wahl
-1 Die Delegiertenversammlung der Versicherten setzt sich aus Mitgliedern der BPK zusammen. Diese
-
-werden von den Versicherten für die Dauer von vier Jahren gewählt. Die angeschlossenen Organisationen
-und die Landesteile sind angemessen zu berücksichtigen.
-2 Die Delegiertenversammlung der Versicherten regelt auf Antrag der Verwaltungskommission das
-
-Wahlverfahren, ihre Mitgliederzahl und ihre Organisation in einem Reglement.
-Art. 18
-Aufgaben und Kompetenzen
-
-1 Die Delegiertenversammlung der Versicherten nimmt Kenntnis vom Jahresbericht und von der
-
-Jahresrechnung sowie vom Bericht der Kontrollstelle und der anerkannten Expertin oder des anerkannten
-Experten für berufliche Vorsorge. [Fassung vom 14. 12. 2004]
-2 Sie besitzt in allen Belangen der BPK ein Vorschlagsrecht und wird alljährlich von der
-
-Verwaltungskommission und der Direktion über den Geschäftsverlauf orientiert.
-3 Sie erlässt im Rahmen von Artikel 15 Absatz 2 ein Anforderungsprofil für die Arbeitnehmervertreterinnen
-
-und Arbeitnehmervertreter in der Verwaltungskommission und wählt die Arbeitnehmervertreterinnen und
-Arbeitnehmervertreter der Verwaltungskommission. [Fassung vom 14. 12. 2004]
-c) Direktion
-Art. 19
-Aufgaben, Organisation, Personal
-1 Die Direktion ist der Verwaltungskommission unterstellt.
-2 Sie besorgt die laufenden Geschäfte der BPK und nimmt mit beratender Stimme an allen Sitzungen der
-
-Verwaltungskommission und deren Ausschüssen sowie der Delegiertenversammlung der Versicherten teil
-oder lässt sich durch eine leitende Angestellte bzw. einen leitenden Angestellten vertreten.
-3 Die Direktion und das Personal werden gemäss den Bestimmungen des Obligationenrechtes angestellt.
-
-VI. Kontrolle
-Art. 20
-1 Der Regierungsrat beauftragt eine Kontrollstelle mit der jährlichen Prüfung der Geschäftsführung, des
-
-Rechnungswesens und der Vermögensanlage nach den Vorschriften des BVG.
-2 Die Verwaltungskommission beauftragt mit der periodischen Prüfung der BPK eine anerkannte Expertin
-
-oder einen anerkannten Experten für berufliche Vorsorge nach den Vorschriften gemäss BVG.
-VII. Rechtspflege
-Art. 21
-1 Streitigkeiten zwischen der Kasse, Arbeitgebern und anspruchsberechtigten Personen werden vom
-
-Verwaltungsgericht entschieden. Auf Begehren der anspruchsberechtigten Person hat die Kasse ihren
-Standpunkt schriftlich festzuhalten und zu begründen.
-2 Das Verfahren richtet sich nach dem BVG und dem Gesetz über die Verwaltungsrechtspflege [BSG
-
-155.21].
-
-VIII. Übergangs- und Schlussbestimmungen
-Art. 22
-Rechtsnachfolge, Kassenvermögen
-1 Die BPK ist Rechtsnachfolgerin der unselbständigen öffentlichrechtlichen Anstalt «Versicherungskasse
-
-der bernischen Staatsverwaltung» (VKS).
-2 Mit der Inkraftsetzung des Gesetzes übernimmt die BPK das vorhandene Kassenvermögen der VKS
-
-und die damit verbundenen Rechte und Pflichten.
-3 Der Regierungsrat regelt das Nähere betreffend die Übertragung der bestehenden Sachwerte an die
-
-BPK.
-Art. 23
-Rechte der anspruchsberechtigten Personen, Versicherungsleistungen
-1 Die von den anspruchsberechtigten Personen der VKS erworbenen Rechte bleiben vollumfänglich
-
-erhalten.
-2 Die Leistungsgrundsätze der VKS sind samt den Sonderregelungen für den Regierungsrat und für das
-
-Polizeikorps unter Vorbehalt von Änderungen der Bundesgesetzgebung in die Reglemente der BPK zu
-übernehmen.
-Art. 24
-
-Personal
-1 Den Angestellten der VKS, die bisher im öffentlichrechtlichen Anstellungsverhältnis standen, wird der
-
-Besitzstand für die laufende Amtszeit vollumfänglich gewahrt. Für sie gilt bis zum Ende der laufenden
-Amtszeit weiterhin das Personalrecht des Kantons. Sie können jederzeit das Arbeitsverhältnis in ein
-solches nach Obligationenrecht umwandeln.
-2 Den aus dem öffentlichrechtlichen in ein obligationenrechtliches Anstellungsverhältnis wechselnden
-
-Mitarbeiterinnen und Mitarbeitern der VKS ist für die Dauer der Anstellung bei der BPK der Besitzstand
-zum Zeitpunkt des Wechsels in die BPK bezüglich Besoldung, Sozialleistungen, Ferienanspruch und
-Pensionskassenleistungen zu gewährleisten.
+Verzinsungen der Sparguthaben unter dem bundesrechtlichen Mindestzinssatz gelten als Anteil der
+Arbeitnehmerseite an den Massnahmen zur Sanierung.
 Art. 25
-Vorbereitende Massnahmen
-Die Verwaltungskommission der VKS trifft die notwendigen Massnahmen und erlässt die erforderlichen
-Reglemente im Hinblick auf das Inkrafttreten des Gesetzes.
+
+Beschluss über die Höhe der Sanierungsbeiträge
+1 Die zuständige kantonale Behörde beschliesst über die Höhe der Sanierungsbeiträge.
+2 Sie beschliesst periodisch, spätestens aber bei einer Erhöhung oder Senkung der Sanierungsbeiträge.
+3 Die BPK oder die BLVK stellen Antrag und begründen ihn. Die zuständige kantonale Behörde kann vom
+
+Antrag abweichen.
+5. Organisation
+5.1 Organe
 Art. 26
-Verkehr mit der kantonalen Verwaltung
-1 Der Regierungsrat erlässt Weisungen über den Verkehr der kantonalen Verwaltung mit der BPK.
-2 Die gegenseitigen Rechte und Pflichten bei der Durchführung der Personalvorsorge sind zwischen der
+1 Die BPK und die BLVK verfügen je über die folgenden Organe:
 
-BPK und dem Kanton Bern als Arbeitgeber in einem öffentlichrechtlichen Vertrag festzuhalten.
+a
+
+die Verwaltungskommission,
+
+b
+
+die Delegiertenversammlung,
+
+c
+
+die Direktorin oder den Direktor.
+
+2 Zusammensetzung, Amtsdauer, Wahl und Aufgaben richten sich nach den folgenden Bestimmungen.
+
+5.2 Verwaltungskommission
 Art. 27
-Änderung von Erlassen
-1 Das Personalgesetz vom 5. November 1992 [Aufgehoben durch Personalgesetz vom 16. 9. 2004; BSG
+Zusammensetzung
+1 Die Verwaltungskommission besteht aus höchstens zehn Mitgliedern.
+2 Die Mitglieder vertreten je zur Hälfte die Arbeitnehmer- und die Arbeitgeberseite.
+3 Die mit Vertrag angeschlossenen Arbeitgeber sind angemessen zu berücksichtigen.
 
-153.01] wird wie folgt geändert:
-2 Das Dekret über die Organisation der Finanzdirektion vom 17. September 1992 [Aufgehoben durch G
-
-vom 20. 6. 1995 über die Organisation des Regierungsrates und der Verwaltung; BSG 152.01] wird wie folgt
-
-geändert:
 Art. 28
-Aufhebung eines Erlasses
-Das Dekret vom 16. Mai 1989 über die Versicherungskasse der bernischen Staatsverwaltung
-(Versicherungskassendekret) wird aufgehoben.
+Amtsdauer
+1 Die Amtsdauer der Mitglieder der Verwaltungskommission beträgt vier Jahre.
+2 Ersatzwahlen erfolgen für den Rest der Amtsdauer.
+
 Art. 29
+Aufgaben und Befugnisse
+1 Die Verwaltungskommission nimmt die Gesamtleitung wahr. Ihr obliegen die Aufgaben, die Befugnisse
+
+und die Verantwortung, die dem paritätischen Organ gemäss der Bundesgesetzgebung über die berufliche
+Alters-, Hinterlassenen- und Invalidenvorsorge zukommen.
+2 Sie stellt dem Kanton Antrag
+
+a
+
+zur Höhe der Sparbeiträge und der Risikobeiträge,
+
+b
+
+zur Höhe der Beiträge zur Finanzierung der Überbrückungsrenten der Kantonspolizei,
+
+c
+
+zum Finanzierungsplan,
+
+d
+
+zur Höhe der Beiträge zur Erfüllung des Finanzierungsplans,
+
+e
+
+zur Höhe der Sanierungsbeiträge.
+
+5.3 Delegiertenversammlung
+Art. 30
+Zusammensetzung
+Die Delegiertenversammlung setzt sich aus Versicherten zusammen.
+Art. 31
+Amtsdauer
+Die Amtsdauer der Delegierten beträgt vier Jahre.
+
+Art. 32
+Aufgaben und Befugnisse
+1 Die Delegiertenversammlung regelt die Zahl ihrer Mitglieder, das Wahlverfahren für die
+
+Delegiertenversammlung und die Organisation in einem Reglement. Dieses Reglement bedarf der
+Genehmigung durch die Verwaltungskommission.
+2 Die Delegiertenversammlung
+
+a
+
+erlässt ein Anforderungsprofil für die Vertreterinnen und Vertreter der Arbeitnehmerseite in der
+Verwaltungskommission,
+
+b
+
+wählt die Vertreterinnen und Vertreter der Arbeitnehmerseite in die Verwaltungskommission,
+
+c
+
+kann der Verwaltungskommission Vorschläge unterbreiten.
+
+3 Sie wird mindestens einmal jährlich von der Verwaltungskommission über den Geschäftsverlauf
+
+orientiert.
+5.4 Direktorin oder Direktor
+Art. 33
+1 Die Direktorin oder der Direktor besorgt die laufenden Geschäfte.
+2 Sie oder er nimmt mit beratender Stimme an den Sitzungen der Verwaltungskommission teil.
+
+6. Personalrecht
+Art. 34
+Das Arbeitsverhältnis der Angestellten der BPK und der BLVK richtet sich nach dem Schweizerischen
+Obligationenrecht vom 31. März 1911 (OR) [SR 220].
+7. Datenschutz
+Art. 35
+1 Die Bearbeitung von Personendaten richtet sich nach dem Datenschutzgesetz vom 19. Februar 1986
+
+(KDSG) [BSG 152.04].
+2 Soweit die Bundesgesetzgebung über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+
+datenschutzrechtliche Regelungen trifft, sind diese anzuwenden
+3 Die Arbeitgeber sind berechtigt, der Pensionskasse die erforderlichen Daten in elektronischer Form zu
+
+liefern.
+8. Kantonale Behörden
+8.1 Beiträge
+Art. 36
+Grosser Rat
+Der Grosse Rat beschliesst über die Höhe der Sparbeiträge und der Risikobeiträge, soweit vom
+Standardvorsorgeplan abweichende Vorsorgepläne gemäss Artikel 7 Absatz 3 Buchstabe a betroffen sind.
+Art. 37
+Regierungsrat
+1 Der Regierungsrat beschliesst über die Höhe der übrigen Sparbeiträge und Risikobeiträge. Vorbehalten
+
+bleiben die Kompetenzen der mit Vertrag angeschlossenen Arbeitgeber für Beiträge für die vom
+Standardvorsorgeplan abweichenden Vorsorgepläne gemäss Artikel 7 Absatz 3 Buchstabe b.
+2 Der Regierungsrat beschliesst im Weiteren über die Höhe
+
+a
+
+der Beiträge zur Finanzierung der Überbrückungsrenten der Kantonspolizei,
+
+b
+
+der Beiträge zur Erfüllung des Finanzierungsplans,
+
+c
+
+der Sanierungsbeiträge.
+
+3 Er beschliesst unter Vorbehalt der Genehmigung der Bernischen BVG- und Stiftungsaufsicht über den
+
+Finanzierungsplan und nimmt Kenntnis vom Bericht über dessen Erfüllung.
+Art. 38
+Anhörung
+1 Die Universität, die Berner Fachhochschule, die deutschsprachige Pädagogische Hochschule oder die
+
+Gemeinden, soweit sie Trägerinnen der Volksschule sind, werden angehört, soweit sie von den
+Beschlüssen des Grossen Rats oder des Regierungsrats betroffen sind. Anstelle der Gemeinden kann der
+Verband Bernischer Gemeinden angehört werden.
+2 Die mit Vertrag angeschlossenen Arbeitgeber werden angehört, soweit sie vom Beschluss des
+
+Regierungsrats über die Höhe der Sanierungsbeiträge betroffen sind.
+8.2 Wahl der Arbeitgebervertretung in die Verwaltungskommission
+Art. 39
+1 Der Regierungsrat erlässt ein Anforderungsprofil für die Arbeitgebervertretung in der
+
+Verwaltungskommission.
+2 Er wählt die Vertreterinnen und Vertreter der Arbeitgeber in die Verwaltungskommissionen.
+
+9. Rechtspflege
+Art. 40
+1 Streitigkeiten zwischen der BPK bzw. der BLVK, Arbeitgebern und anspruchsberechtigten Personen
+
+werden vom Verwaltungsgericht beurteilt.
+2 Das Verfahren richtet sich nach dem BVG und dem Gesetz vom 23. Mai 1989 über die
+
+Verwaltungsrechtspflege (VRPG) [BSG 155.21].
+10. Übergangsbestimmungen
+10.1 Anschlussverträge und Rückerstattung der garantierten Deckung der Leistungen
+Art. 41
+Anschlussverträge
+1 Die Arbeitgeber, die bisher Arbeitnehmerinnen und Arbeitnehmer bei der BPK bzw. der BLVK versichert
+
+haben, können weiterhin der BPK bzw. der BLVK angeschlossen bleiben.
+2 Die BPK und die BLVK passen die Verträge mit den angeschlossenen Arbeitgebern auf den Zeitpunkt
+
+des Inkrafttretens dieses Gesetzes den Vorgaben dieses Gesetzes an.
+Art. 42
+Rückerstattung der garantierten Deckung der Leistungen
+1 Löst ein mit Vertrag angeschlossener Arbeitgeber den Anschlussvertrag mit der BPK bzw. der BLVK auf
+
+einen Zeitpunkt nach dem 1. Januar 2014 auf, erstattet er dem Kanton die von diesem gegenüber der BPK
+bzw. der BLVK garantierte Deckung für die Leistungen (Staatsgarantie).
+2 Der zu erstattende Betrag reduziert sich ab dem 1. Januar 2014 jährlich um einen Zwanzigstel.
+
+10.2 Bereits bei der BPK versicherte Personen
+Art. 43
+1 Weiterhin bei der BPK versichert bleiben können diejenigen Personen, die am Tag vor dem Inkrafttreten
+
+dieses Gesetzes bei der BPK versichert sind, weil sie in einem Arbeitsverhältnis zum Kanton oder zu einer
+Gemeinde, soweit sie Trägerin der Volksschule ist, stehen und deren Anstellungsbedingungen sich nach
+dem Gesetz vom 20. Januar 1993 über die Anstellung der Lehrkräfte (LAG) richten.
+2 Die BPK regelt das Nähere.
+
+10.3 Schuldanerkennung zur Verringerung der Unterdeckung
+Art. 44
+
+Schuldanerkennung des Kantons
+1 Der Regierungsrat anerkennt auf den Zeitpunkt des Inkrafttretens dieses Gesetzes eine Schuld
+
+gegenüber der BPK bzw. der BLVK zur Verringerung von deren Unterdeckung.
+2 Die Höhe der Schuldanerkennung entspricht der Höhe des versicherungstechnischen Fehlbetrags zur
+
+Deckung der Verpflichtungen gegenüber den Rentnerinnen und Rentnern zum Zeitpunkt des Inkrafttretens
+dieses Gesetzes, wobei ein technischer Zinssatz von drei Prozent angenommen wird. Für die Berechnung
+des Anteils des Vorsorgevermögens, das den Verpflichtungen gegenüber den Rentnerinnen und Rentnern
+am gesamthaft vorhandenen Vorsorgevermögen zuzuordnen ist, gelten die am 31. Dezember 2011
+gültigen Bilanzierungsgrundsätze der BPK und der BLVK.
+Art. 45
+Amortisation und Verzinsung
+1 Der Kanton amortisiert und verzinst die anerkannte Schuld.
+2 Die jährliche Amortisation beträgt mindestens einen Vierzigstel des ursprünglich geschuldeten Betrags
+
+und ist per 31. Dezember des laufenden Jahres fällig.
+3 Die jährliche Verzinsung der per 1. Januar bestehenden Restschuld ist per 31. Dezember des gleichen
+
+Jahres fällig. Der Zinssatz entspricht
+a
+
+dem Basiszinssatz, wenn der Deckungsgrad am 31. Dezember des Vorjahres weniger als 105
+Prozent beträgt,
+
+b
+
+dem Basiszinssatz abzüglich 0,5 Prozentpunkte, wenn der Deckungsgrad am 31. Dezember des
+Vorjahres zwischen 105 und 115 Prozent beträgt,
+
+c
+
+dem Basiszinssatz abzüglich eines Prozentpunkts, wenn der Deckungsgrad am 31. Dezember
+des Vorjahres mehr als 115 Prozent beträgt.
+
+4 Der Basiszinssatz entspricht jeweils dem durchschnittlichen Jahreszinssatz der mittel- bis langfristigen
+
+Tresorerieschulden des Kantons Bern am 31. Dezember des Vorjahres.
+Art. 46
+Beteiligung der Gemeinden und Kompensation der Lastenverschiebung Kanton – Gemeinden
+1 Die Gemeinden beteiligen sich zu einem Viertel am Zinsaufwand für die vom Kanton gegenüber der
+
+BLVK anerkannte Schuld. Massgebend für die Berechnung des Zinsaufwands ist die Höhe der Schuld zum
+Zeitpunkt des Inkrafttretens dieses Gesetzes.
+2 Die Lastenverschiebungen zwischen dem Kanton und den Gemeinden als Folge der Beteiligung der
+
+Gemeinden am Zinsaufwand für die anerkannte Schuld sowie als Folge der Aufhebung von Artikel 15 des
+Gesetzes vom 20. Januar 1993 über die Anstellung der Lehrkräfte (LAG) [BSG 430.250] werden ab dem
+Zeitpunkt ihres Eintretens dem Lastenausgleich gemäss Artikel 29b des Gesetzes vom 27. November
+2000 über den Finanz- und Lastenausgleich (FILAG) [BSG 631.1] angerechnet.
+Art. 47
+Beteiligung der übrigen Arbeitgeber
+1 Löst ein mit Vertrag angeschlossener Arbeitgeber den Anschlussvertrag mit der BPK bzw. der BLVK
+
+nach dem Zeitpunkt des Inkrafttretens dieses Gesetzes auf, erstattet er dem Kanton anteilmässig die von
+diesem gegenüber der BPK bzw. der BLVK anerkannte Schuld.
+2 Massgebend ist die Höhe der Schuld zum Zeitpunkt des Inkrafttretens dieses Gesetzes. Der Anteil
+
+entspricht dem Anteil der durch den Arbeitgeber versicherten Lohnsumme an der Gesamtheit der
+versicherten Lohnsumme zum Zeitpunkt des Inkrafttretens dieses Gesetzes.
+3 Der zu erstattende Betrag reduziert sich ab dem Zeitpunkt des Inkrafttretens dieses Gesetzes jährlich
+
+um einen Zehntel.
+10.4 Finanzierungsplan
+Art. 48
+1 Der Finanzierungsplan wird auf den 1. Januar 2014 erlassen.
+2 Der Ausgangsdeckungsgrad für sämtliche Verpflichtungen der BPK bzw. der BLVK entspricht
+
+a
+
+dem Deckungsgrad zum Zeitpunkt des Inkrafttretens von Artikel 44, falls dieser unter 80 Prozent
+liegt,
+
+b
+
+80 Prozent, falls der Deckungsgrad zum Zeitpunkt des Inkrafttretens von Artikel 44 über diesem
+Wert liegt, wobei die Differenz eine Wertschwankungsreserve darstellt.
+
+3 Der Deckungsgrad berechnet sich nach den bundesrechtlichen Bestimmungen über die Berechnung
+
+einer Unterdeckung.
+4 Der Ausgangsdeckungsgrad für die Verpflichtungen gegenüber den aktiven Versicherten berechnet sich
+
+ebenfalls aufgrund der Verhältnisse zum Zeitpunkt des Inkrafttretens von Artikel 44 und unter
+Berücksichtigung des Ausgangsdeckungsgrades für sämtliche Verpflichtungen gemäss Absatz 2.
+5 Die Ausgangsdeckungsgrade werden im Finanzierungsplan festgehalten.
+
+10.5 Anfangssparguthaben
+Art. 49
+1 Die BPK und die BLVK schreiben den Versicherten auf den Zeitpunkt des Inkrafttretens dieses Gesetzes
+
+ein Anfangssparguthaben in der Höhe der Austrittsleistung gut.
+2 Die Höhe der Austrittsleistung berechnet sich nach dem am Tag vor dem Inkrafttreten dieses Gesetzes
+
+gültigen Vorsorgereglement.
+10.6 Individuelle Übergangseinlagen
+Art. 50
+Grundsatz und Ziel
+1 Der Kanton leistet eine individuelle Übergangseinlage für jede Person, die am Tag vor dem Inkrafttreten
+
+dieses Gesetzes und zum Zeitpunkt des Inkrafttretens dieses Gesetzes versichert ist.
+2 Die Übergangseinlage gleicht die einmalige Leistungseinbusse ganz oder teilweise aus, die aus dem
+
+Wechsel vom Leistungs- zum Beitragsprimat entsteht.
+Art. 51
+Höhe
+1 Die Übergangseinlage ist so bemessen, dass sie, im Sinne einer Vergleichsrechnung am Tag vor dem
+
+Inkrafttreten dieses Gesetzes, zusammen mit dem Basissparguthaben, den Sparbeiträgen und dem
+Projektionszins zu einer Altersrente führt, die derjenigen entspricht, die sich nach dem am Tag vor dem
+Inkrafttreten dieses Gesetzes geltenden Vorsorgereglement ergeben würde
+a
+
+für die Versicherten der Kantonspolizei bei Vollendung des 60. Altersjahres,
+
+b
+
+für die übrigen bei der BPK Versicherten bei Vollendung des 63. Altersjahres,
+
+c
+
+für die bei der BLVK Versicherten bei Vollendung des 65. Altersjahres.
+
+2 Der Vergleichsrechnung liegen folgende Annahmen und Parameter zugrunde:
+
+a
+
+ein Basissparguthaben in der Höhe der Austrittsleistung am Tag vor dem Inkrafttreten dieses
+Gesetzes, wobei die am 31. Dezember 2011 gültigen reglementarischen Leistungsparameter
+gelten und die Guthaben auf den individuellen Sparkonti abgezogen werden,
+
+b
+
+die folgenden Sparbeiträge der Arbeitgeber und Versicherten gesamthaft in Prozenten des nach
+Artikel 15 Absatz 1 bis 3 berechneten versicherten Lohns am Tag vor dem Inkrafttreten dieses
+Gesetzes:
+Alter der Versicherten
+
+Sparbeiträge BPK
+
+Sparbeiträge BPK
+Kantonspolizei
+
+Sparbeiträge BLVK
+
+ab 25 Jahren
+
+11
+
+14
+
+10
+
+ab 30 Jahren
+
+12
+
+15
+
+10
+
+ab 35 Jahren
+
+14,5
+
+17,5
+
+13,5
+
+ab 40 Jahren
+
+17,5
+
+20,5
+
+17
+
+ab 45 Jahren
+
+20,5
+
+23,5
+
+20
+
+ab 50 Jahren
+
+24
+
+27
+
+23
+
+ab 55 Jahren
+
+27
+
+30
+
+26,5
+
+c
+
+ein Projektionszinssatz von 2 Prozent,
+
+d
+
+die folgenden Umwandlungssätze:
+1. 5,75 Prozent für die Versicherten der Kantonspolizei,
+2. 6,14 Prozent für die übrigen bei der BPK Versicherten,
+3. 5,91 Prozent für die bei der BLVK Versicherten,
+
+e
+
+ein Diskontierungssatz von 2 Prozent.
+
+3 Ergibt die Berechnung keinen positiven Betrag, wird keine individuelle Übergangseinlage geleistet.
+
+Art. 52
+Anspruch
+1 Die Übergangseinlage wird zugunsten des Sparguthabens der versicherten Person geleistet.
+2 Sie wird in jährlichen Teilbeträgen, jeweils am 31. Dezember, geleistet.
+3 Der jährliche Teilbetrag ergibt sich aus dem Gesamtbetrag der Übergangseinlage, geteilt durch die
+
+Anzahl Jahre, die der versicherten Person bis zum bisherigen ordentlichen Rentenalter verbleiben,
+höchstens aber geteilt durch 10.
+4 Als bisheriges ordentliches Rentenalter gilt:
+
+a
+
+für die Versicherten der Kantonspolizei: bei Vollendung des 60. Altersjahres,
+
+b
+
+für die übrigen bei der BPK Versicherten: bei Vollendung des 63. Altersjahres,
+
+c
+
+für die bei der BLVK Versicherten: bei Vollendung des 65. Altersjahres.
+
+5 Der jährliche Teilbetrag wird verzinst. Der Zinssatz entspricht dem Projektionszinssatz.
+6 Bei Tod oder Invalidität der versicherten Person werden die noch ausstehenden Teilbeträge sofort
+
+geleistet.
+7 In den übrigen Vorsorgefällen und bei Austritt aus der BPK oder der BLVK wird der für das betreffende
+
+Jahr geschuldete Teilbetrag sofort pro rata temporis geleistet. Der übrige noch ausstehende Restbetrag
+verfällt.
+8 Der Regierungsrat kann von diesem Artikel abweichende Regelungen treffen, insbesondere im Fall von
+
+Übertritten von der BPK in die BLVK oder umgekehrt.
+Art. 53
+Einzelheiten
+Die BPK und die BLVK regeln die Einzelheiten und berechnen die Übergangseinlagen.
+10.7 Finanzhaushaltsrechtliche Bestimmungen
+Art. 54
+
+Zuständigkeit für Ausgaben
+Der Regierungsrat bewilligt
+a
+
+die mit der Schuldanerkennung, deren Amortisation und deren Verzinsung verbundenen
+Ausgaben,
+
+b
+
+die mit den Übergangseinlagen verbundenen Ausgaben.
+
+Art. 55
+Erfolgsneutrale Bilanzierung
+Zulasten des Eigenkapitals des Kantons erfolgsneutral bilanziert werden:
+a
+
+die anerkannte Schuld gemäss Artikel 44,
+
+b
+
+die Rückstellungen für die am 1. Januar 2014 erkennbaren Beiträge zur Erfüllung des
+Finanzierungsplans,
+
+c
+
+die Rückstellung für die Übergangseinlagen.
+
+10.8 Verwaltungskommissionen und Delegiertenversammlungen
+Art. 56
+1 Die laufenden Amtsdauern der Mitglieder der Organe der BPK und der BLVK enden wie folgt:
+
+a
+
+Verwaltungskommission der BPK: drei Jahre nach dem Inkrafttreten dieses Gesetzes,
+
+b
+
+Delegierte der BPK: zwei Jahre und sechs Monate nach dem Inkrafttreten dieses Gesetzes,
+
+c
+
+Verwaltungskommission der BLVK: zwei Jahre und sieben Monate nach dem Inkrafttreten dieses
+Gesetzes,
+
+d
+
+Delegierte der BLVK: ein Jahr und sieben Monate nach dem Inkrafttreten dieses Gesetzes.
+
+2 Die Amtsdauer der nach diesem Gesetz gewählten Mitglieder der Verwaltungskommissionen und der
+
+Delegierten beginnt am ersten Tag nach dem Ablauf der entsprechenden Amtsdauer nach Absatz 1.
+10.9 Leistungen
+Art. 57
+Befristete Erhöhung der Risikoleistungen
+1 Die BPK und die BLVK gewähren eine Erhöhung der Risikoleistung, wenn eine versicherte Person
+
+während der ersten drei Jahre nach Inkrafttreten dieses Gesetzes invalid wird oder stirbt.
+2 Die Erhöhung wird nur denjenigen Personen gewährt, die bereits am Tag vor dem Inkrafttreten dieses
+
+Gesetzes bei der BPK bzw. der BLVK versichert waren.
+3 Sie entspricht einem festen Frankenbetrag.
+4 Sie entspricht der Differenz zwischen
+
+a
+
+der Leistung, die für die betreffende Person nach dem am Tag vor dem Inkrafttreten dieses
+Gesetzes gültigen Vorsorgereglement ausbezahlt worden wäre, und
+
+b
+
+der Leistung, die für die betreffende Person nach dem zum Zeitpunkt der Invalidität bzw. des
+Todes gültigen Vorsorgereglement ausbezahlt wird, wobei die Übergangseinlagen vollumfänglich
+eingerechnet werden.
+
+5 Ergibt die Differenz einen negativen Betrag, wird kein Abzug auf der Risikoleistung vorgenommen.
+
+Art. 58
+Übergangsbestimmung für die Leistungen der BPK
+1 Die BPK gleicht die Senkungen des technischen Zinssatzes, die zwischen dem 31. Dezember 2011 und
+
+dem Zeitpunkt des Inkrafttretens dieses Gesetzes vorgenommen wurden, mit Leistungssenkungen aus,
+insbesondere mit der Erhöhung der ordentlichen Versicherungsdauer.
+2 Sie sieht eine angemessene Übergangsregelung für die Leistungssenkungen vor, insbesondere für den
+
+Wegfall der kollektiv finanzierten Überbrückungsrente.
+
+3 Sie regelt im Übrigen die Anpassungen der Leistungen, die sich aus dem Übergang von der bisherigen
+
+zur neuen gesetzlichen Regelung ergeben.
+4 Die Übergangsregelungen werden von den angeschlossenen Arbeitgebern nicht zusätzlich finanziert.
+
+Art. 59
+Übergangsbestimmung für die Leistungen der BLVK
+1 Die BLVK gleicht eine Senkung des technischen Zinssatzes, die zwischen dem 31. Dezember 2011 und
+
+dem Zeitpunkt des Inkrafttretens dieses Gesetzes vorgenommen wurde und mehr als 0,5 Prozentpunkte
+beträgt, mit Leistungssenkungen aus.
+2 Sie sieht eine angemessene Übergangsregelung für die Leistungssenkungen vor.
+3 Sie regelt im Übrigen die Anpassungen der Leistungen, die sich aus dem Übergang von der bisherigen
+
+zur neuen gesetzlichen Regelung ergeben.
+4 Die Übergangsregelungen werden von den angeschlossenen Arbeitgebern nicht zusätzlich finanziert.
+
+11. Schlussbestimmungen
+Art. 60
+Änderung eines Erlasses
+Das Gesetz vom 20. Januar 1993 über die Anstellung der Lehrkräfte (LAG), mit Änderung vom 9.
+September 2013, wird wie folgt geändert: [BSG 430.250]
+Art. 61
+Aufhebung von Erlassen
+Folgende Erlasse werden aufgehoben:
+1. Gesetz vom 30. Juni 1993 über die Bernische Pensionskasse (BPKG) (BSG 153.41),
+2. Gesetz vom 14. Dezember 2004 über die Bernische Lehrerversicherungskasse (BLVKG) (BSG
+430.261).
+Art. 62
 Inkrafttreten
-1 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
-2 Er kann einzelne Bestimmungen vorzeitig in Kraft setzen.
+1 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens, spätestens auf den 1. Januar 2016.
+2 Er kann das Gesetz rückwirkend in Kraft setzen, soweit die Bundesgesetzgebung über die berufliche
 
-Bern, 30. Juni 1993
+Alters-, Hinterlassenen- und Invalidenvorsorge dies erfordert.
+Bern, 9. September 2013
 Im Namen des Grossen Rates
-Der Präsident: Bieri
-Der Vizestaatsschreiber: Krähenbühl
-RRB Nr. 4162 vom 1. Dezember 1993:
-Inkraftsetzung auf den 1. Januar 1994:
-Die Artikel 1 Absatz 2, 13 Absätze 1 und 4, 20 Absatz 1 und 22 Absatz 3 treten auf den 1. Dezember
-1993, Artikel 25 rückwirkend auf den 27. September 1993 in Kraft.
+Der Präsident: Antener
+Die Vizestaatsschreiberin: Aeschmann
+RRB Nr. 1046 vom 27. August 2014:
+1. Das Gesetz vom 18. Mai 2014 über die kantonalen Pensionskassen (PKG) tritt am 1. Januar
+2015 in Kraft. Vorbehalten bleibt Ziffer 2.
+2. Die Artikel 11, 12, 13, 29 Absatz 2 Buchstabe c, 37 Absatz 3, 38, 42 und 48 treten rückwirkend
+auf den 1. Januar 2014 in Kraft.
+.
 Anhang
-30.6.1993 G
-GS 1993/454, in Kraft am 1. 12. 1993 bzw. am 1. 1. 1994
-Änderungen
-19.11.1998 G
-
-über das öffentliche Dienstrecht, BAG 99–35 (II.), in Kraft am 1. 7. 1999
-Übergangsbestimmungen
-1. Mitarbeiterinnen und Mitarbeitern, die vor dem 31. Dezember 2002 gegenüber der BPK einen
-Anspruch auf eine Überbrückungsrente nach Artikel 27a PG erworben haben, wird diese Rente
-weiterhin nach den BPK-Leistungsgrundsätzen ausgerichtet.
-2. Laufende Leistungen, welche aufgrund der gestützt auf Artikel 15 Absatz 2 LAG erlassenen
-Sonderregelungen zugesprochen worden sind, werden unter den bisherigen Voraussetzungen
-auch nach dem 31. Dezember 2002 ausgerichtet.
-13.6.2000 G
-BAG 00–119, in Kraft am 1. 12. 2000
-Übergangsbestimmungen
-1. Das per 31. Dezember 1999 fehlende Deckungskapital der Kasse wird durch den Kanton bis am
-30. November 2010 einbezahlt. Der Kanton nimmt die entsprechende Schuld erstmals im Jahre
-2000 in die Bilanz auf.
-2. Die Finanzdirektion legt nach Anhörung der Kasse die Modalitäten der Tilgung der
-Schuldverpflichtung fest, namentlich die Fälligkeitstermine für die Rückzahlung.
-3. Der Kanton verzinst die Schuld, soweit sie nicht getilgt ist, zu vier Prozent jährlich.
-27.3.2002 G
-über die finanziellen Leistungen an die Mitglieder des Regierungsrates, BAG 02–65 (Art. 13), in Kraft am
-1. 1. 2003
-16.9.2004 G
-Personalgesetz, BAG 05–45 (Art. 117), in Kraft am 1. 7. 2005
-14.12.2004 G
-über die Bernische Lehrerversicherungskasse, BAG 05–29 (Art. 56), in Kraft am 1. 1. 2007
-5.6.2007 G
-BAG 07–136, in Kraft am 1. 1. 2008
+9.9.2013 G
+BAG 14–74, in Kraft am 1. 1. 2015 bzw. 1. 1. 2014
