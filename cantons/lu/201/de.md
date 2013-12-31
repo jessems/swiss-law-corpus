@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "201"
 title: "Verordnung über das Zivilstandswesen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/56148/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/56150/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10572"
 format: "pdf"
 ---
@@ -12,171 +12,350 @@ format: "pdf"
 Nr. 201
 Verordnung
 über das Zivilstandswesen
-vom 25. September 2001* (Stand 1. Januar 2013)
+vom 25. September 2001 (Stand 1. Januar 2014)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf § 98 Absatz 2a des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000 1,
+gestützt auf § 98 Absatz 2a des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 20001,
 auf Antrag des Justiz-, Gemeinde- und Kulturdepartementes,
 beschliesst:
 
-I. Organisation
-§ 12
+1 Organisation
+§ 1*
 
 Zivilstandskreise
-
 Im Kanton Luzern bestehen die im Anhang aufgeführten Zivilstandskreise und Zivilstandsämter.
+1
 
-§ 1a 3
+§ 1a *
 
 Räumlichkeiten
-
 Die Standortgemeinde des Zivilstandsamtes stellt diesem zweckdienliche Räumlichkeiten zur Verfügung.
+1
 
-§ 1b 4
+§ 1b *
 
 Anzeige von Todesfällen
 Gemeinden, in denen kein Zivilstandsamt besteht, bezeichnen für die Entgegennahme
 und Weiterleitung von Todesanzeigen über die in der Wohngemeinde verstorbenen Personen eine Amtsstelle.
-
-* G 2001 437
 1
+
+§ 2
+1
+
+1
+
+*
+
+Finanzierung
+Die Gemeinde trägt die Kosten des Zivilstandswesens.
 SRL Nr. 200
-2
-Fassung gemäss Änderung vom 10. Mai 2005, in Kraft seit dem 1. Juli 2005 (G 2005 186).
-3
-Fassung gemäss Änderung vom 10. Mai 2005, in Kraft seit dem 1. Juli 2005 (G 2005 186).
-4
-Eingefügt durch Änderung vom 11. November 2003, in Kraft seit dem 1. Januar 2004 (G 2003 383).
+Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+
+G 2001 437
 
 2
 
 Nr. 201
 
-§2
+2
+
+Die Kosten der zentralen Datenbank gemäss Artikel 45a des Schweizerischen Zivilgesetzbuches vom 10. Dezember 19072 (ZGB) werden entsprechend der Bevölkerungszahl
+der Gemeinden gemäss der kantonalen Bevölkerungsstatistik (ständige Wohnbevölkerung am Ende des Vorjahres des Rechnungsjahres) aufgeteilt und von der kantonalen
+Aufsichtsbehörde den Zivilstandsämtern in Rechnung gestellt. *
+
+§ 3
+
+Aufsicht
+
+Das Justiz- und Sicherheitsdepartement 3 ist die kantonale Aufsichtsbehörde im Zivilstandswesen.
 1
-
-Finanzierung
-
-Die Gemeinde trägt die Kosten des Zivilstandswesens.
 
 2
 
-Die Kosten der zentralen Datenbank gemäss Artikel 45a des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 5 (ZGB) werden entsprechend der Bevölkerungszahl
-der Gemeinden gemäss der kantonalen Bevölkerungsstatistik (ständige Wohnbevölkerung am Ende des Vorjahres des Rechnungsjahres) aufgeteilt und von der kantonalen
-Aufsichtsbehörde den Zivilstandsämtern in Rechnung gestellt. 6
+…*
 
-§3
+3
 
-Aufsicht
-Das Justiz- und Sicherheitsdepartement 7 ist die kantonale Aufsichtsbehörde im Zivilstandswesen.
+…*
 
-1
+4
 
-2–4
+…*
 
-…8
-
-§ 49
+§ 4*
 
 Weitere Zuständigkeiten und Behörden
 
+Die Dienststelle Gemeinden, Handelsregister und Staatsarchiv 4 ist zuständig für das
+Erfassen ausländischer Entscheidungen und Urkunden über den Zivilstand auf Grund
+von Verfügungen der Aufsichtsbehörde (Art. 2 Abs. 2a ZStV 5).
 1
 
-Das Amt für Gemeinden ist zuständig für das Erfassen ausländischer Entscheidungen
-und Urkunden über den Zivilstand auf Grund von Verfügungen der Aufsichtsbehörde
-(Art. 2 Abs. 2a ZStV 10).
 2
 
-Der Gemeinderat am Auffindungsort ist über das Auffinden eines Findelkindes zu benachrichtigen (Art. 38 Abs. 1 ZStV 11).
+Der Gemeinderat am Auffindungsort ist über das Auffinden eines Findelkindes zu benachrichtigen (Art. 38 Abs. 1 ZStV).
 
-§ 4a 12
+§ 4a *
 
 Gerichtsurteile und Verwaltungsverfügungen
-
-1
-
 Für Gerichtsurteile und Verwaltungsverfügungen, die im Kanton Luzern zu beurkunden sind, sind die Zivilstandsämter in folgender Reihenfolge zuständig:
-a. das Zivilstandsamt am luzernischen Wohnsitz einer der betroffenen Personen,
-b. das Zivilstandsamt am luzernischen Heimatort einer der betroffenen Personen,
-c. das Zivilstandsamt am Sitz der Behörde, die erstinstanzlich entschieden hat.
-
+a.
+das Zivilstandsamt am luzernischen Wohnsitz einer der betroffenen Personen,
+b.
+das Zivilstandsamt am luzernischen Heimatort einer der betroffenen Personen,
+c.
+das Zivilstandsamt am Sitz der Behörde, die erstinstanzlich entschieden hat.
 2
-
 Verwaltungsverfügungen des Bundes werden vom Zivilstandsamt am Heimatort einer
 der betroffenen Personen beurkundet.
-
-5
-
-SR 210
-Eingefügt durch Änderung vom 11. November 2003, in Kraft seit dem 1. Januar 2004 (G 2003 383).
-7
-Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
-(G 2003 89), wurde in den §§ 3, 4 und 6–8 die Bezeichnung «Justiz-, Gemeinde- und Kulturdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
-8
-Aufgehoben durch Änderung vom 11. November 2003, in Kraft seit dem 1. Januar 2004
-(G 2003 383).
-9
-Fassung gemäss Änderung vom 10. Mai 2005, in Kraft seit dem 1. Juli 2005 (G 2005 186).
-10
-SR 211.112.2 (Zivilstandsverordnung vom 28. April 2004)
-11
-SR 211.112.2 (Zivilstandsverordnung vom 28. April 2004)
-12
-Eingefügt durch Änderung vom 10. Mai 2005, in Kraft seit dem 1. Juli 2005 (G 2005 186).
-6
-
-Nr. 201
-
-3
+1
 
 3
 
 Die Gerichte und die Verwaltungsbehörden legen fest, welches Zivilstandsamt gemäss
-Absatz 1a oder b für die Beurkundung zuständig ist, und teilen diesem ihr Urteil oder ihre Verfügung nach Eintritt der Rechtskraft mit.
+Absatz 1a oder b für die Beurkundung zuständig ist, und teilen diesem ihr Urteil oder
+ihre Verfügung nach Eintritt der Rechtskraft mit.
+2
+3
 
-II. Geschäftsführung
-§5
+4
+
+5
+
+SR 210
+Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
+(G 2003 89), wurde in den §§ 3, 4 und 6–8 die Bezeichnung «Justiz-, Gemeinde- und Kulturdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
+Gemäss Änderung vom 25. Juni 2013, in Kraft seit dem 1. Januar 2014 (G 2013 286), wurde die
+Bezeichnung «Amt für Gemeinden» durch «Dienststelle Gemeinden, Handelsregister und
+Staatsarchiv» ersetzt.
+SR 211.112.2 (Zivilstandsverordnung vom 28. April 2004)
+
+Nr. 201
+
+3
+
+2 Geschäftsführung
+§ 5
+1
 
 Amtssprache
-
 Die Register werden in deutscher Sprache geführt.
 
-§§ 6–8 13
-§9
-Veröffentlichung von Zivilstandsfällen
-Zivilstandsfälle werden nur auf Verlangen und mit dem Einverständnis aller Betroffenen
-veröffentlicht.
+§ 6*
 
-III. Schlussbestimmungen
+…
+
+§ 7*
+
+…
+
+§ 8*
+
+…
+
+§ 9
+
+Veröffentlichung von Zivilstandsfällen
+Zivilstandsfälle werden nur auf Verlangen und mit dem Einverständnis aller Betroffenen veröffentlicht.
+1
+
+3 Schlussbestimmungen
 § 10
+1
 
 Aufhebung eines Erlasses
 
-Die Verordnung über das Zivilstandswesen vom 29. Oktober 1953 14 wird aufgehoben.
+Die Verordnung über das Zivilstandswesen vom 29. Oktober 19536 wird aufgehoben.
 
 § 11
 
 Inkrafttreten
 
-Die Verordnung tritt unter Vorbehalt der Genehmigung durch den Bund 15 am 1. Januar
+Die Verordnung tritt unter Vorbehalt der Genehmigung durch den Bund7 am 1. Januar
 2002 in Kraft. Sie ist zu veröffentlichen.
+1
 
-Luzern, 25. September 2001
-Im Namen des Regierungsrates
-Der Schultheiss: Anton Schwingruber
-Der Staatsschreiber: Viktor Baumeler
-13
-14
-15
+6
+7
 
-Aufgehoben durch Änderung vom 11. November 2003, in Kraft seit dem 1. Juli 2004 (G 2003 383).
 V XIV 910 (SRL Nr. 203)
 Vom Bund genehmigt am 4. Dezember 2001.
 
 4
 
 Nr. 201
-Anhang 16
+
+Änderungstabelle - nach Paragraf
+Element
+Erlass
+§1
+§ 1a
+§ 1b
+§ 2 Abs. 2
+§ 3 Abs. 2
+§ 3 Abs. 3
+§ 3 Abs. 4
+§4
+§ 4a
+§6
+§7
+§8
+Anhang 1
+
+Beschlussdatum
+25.09.2001
+10.05.2005
+10.05.2005
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+10.05.2005
+10.05.2005
+11.11.2003
+11.11.2003
+11.11.2003
+04.12.2012
+
+Inkrafttreten
+01.01.2002
+01.07.2005
+01.07.2005
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.07.2005
+01.07.2005
+01.07.2004
+01.01.2004
+01.01.2004
+01.01.2013
+
+Änderung
+Erstfassung
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+Inhalt geändert
+
+Fundstelle G
+G 2001 437
+G 2005 186
+G 2005 186
+G 2003 383
+G 2003 383
+G 2003 383
+G 2003 383
+G 2003 383
+G 2005 186
+G 2005 186
+G 2003 383
+G 2003 383
+G 2003 383
+G 2012 349
+
+Nr. 201
+
+5
+
+Änderungstabelle - nach Beschlussdatum
+Beschlussdatum
+25.09.2001
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+10.05.2005
+10.05.2005
+10.05.2005
+10.05.2005
+04.12.2012
+
+Inkrafttreten
+01.01.2002
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.07.2004
+01.01.2004
+01.01.2004
+01.07.2005
+01.07.2005
+01.07.2005
+01.07.2005
+01.01.2013
+
+Element
+Erlass
+§ 1b
+§ 2 Abs. 2
+§ 3 Abs. 2
+§ 3 Abs. 3
+§ 3 Abs. 4
+§6
+§7
+§8
+§1
+§ 1a
+§4
+§ 4a
+Anhang 1
+
+Änderung
+Erstfassung
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+Inhalt geändert
+
+Fundstelle G
+G 2001 437
+G 2003 383
+G 2003 383
+G 2003 383
+G 2003 383
+G 2003 383
+G 2003 383
+G 2003 383
+G 2003 383
+G 2005 186
+G 2005 186
+G 2005 186
+G 2005 186
+G 2012 349
+
+Nr. 201-A1
+
+1
+Anhang 1
+(Stand 01.01.2013)
 
 Luzerner Zivilstandskreise (§ 1a)
 Im Kanton Luzern bestehen die folgenden Zivilstandskreise und Zivilstandsämter:
@@ -196,7 +375,7 @@ Alberswil, Altbüron, Altishofen, Dagmersellen,
 Ebersecken, Egolzwil, Ettiswil, Fischbach,
 Gettnau, Grossdietwil, Hergiswil, Luthern,
 Menznau, Nebikon, Pfaffnau, Reiden, Roggliswil,
-Schötz, Ufhusen, Wauwil, Wikon, Willisau, Zell 17
+Schötz, Ufhusen, Wauwil, Wikon, Willisau, Zell
 
 Ebikon
 
@@ -217,7 +396,7 @@ Hochdorf
 
 Aesch, Altwis, Ballwil, Ermensee, Eschenbach,
 Hitzkirch, Hochdorf, Hohenrain, Inwil,
-Römerswil, Schongau 18
+Römerswil, Schongau
 
 Horw
 
@@ -236,7 +415,7 @@ Luzern
 Luzern
 
 Greppen, Luzern, Malters, Meggen,
-Schwarzenberg,Vitznau und Weggis 19
+Schwarzenberg,Vitznau und Weggis
 
 Oberer
 Sempachersee
@@ -252,26 +431,11 @@ Sursee
 Beromünster, Büron, Buttisholz, Geuensee,
 Grosswangen, Knutwil, Mauensee, Nottwil,
 Oberkirch, Rickenbach, Schenkon, Schlierbach,
-Sursee, Triengen 20
+Sursee, Triengen
 
 Wolhusen
 
 Wolhusen
 
 Doppleschwand, Entlebuch, EscholzmattMarbach, Flühli, Hasle, Romoos, Ruswil,
-Schüpfheim, Werthenstein, Wolhusen 21
-
-16
-
-Eingefügt durch Änderung vom 11. November 2003, in Kraft seit dem 1. Januar 2004 (G 2003 383).
-Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 349).
-18
-Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 476).
-19
-Fassung gemäss Änderung vom 15. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 460).
-Der Zivilstandskreis Luzerner Seegemeinden wurde aufgehoben.
-20
-Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 349).
-21
-Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 349).
-17
+Schüpfheim, Werthenstein, Wolhusen
