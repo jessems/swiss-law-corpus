@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "832.105"
 title: "Verordnung über die obligatorische Krankenversicherung und die individuellen Prämienverbilligungen"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/94029/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/94034/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18677"
 format: "pdf"
 ---
@@ -119,23 +119,25 @@ Prämienverbilligung gewähren.
 Art. 5
 Referenzprämien für kantonale Prämienverbilligung
 1
-Die Referenzprämien sind jene, die jährlich vom Bund festgelegt werden.
-2
-Für die individuelle Prämienverbilligung von jungen Erwachsenen zwischen
-19 und 25 Jahren wird die Referenzprämie für Erwachsene angewendet.
+Die Referenzprämien für Erwachsene und junge Erwachsene zwischen 19
+und 25 Jahren sowie für Kinder sind jene, die jährlich vom Bund festgelegt
+werden.1
 
 832.105
--3Art. 6
+-32
+
+Aufgehoben1
+
+Art. 6
 Berechnung
 1
-Die individuelle Prämienverbilligung beträgt gemäss einer vom Staatsrat
-festgelegten degressiven Einkommensskala minimal 20 Prozent bis maximal
-100 Prozent der Referenzprämie.
+Die Prozentsätze der individuellen Prämienverbilligung werden auf
+Grundlage der Referenzprämie gemäss einer vom Staatsrat festgelegten
+degressiven Einkommensskala berechnet.2
 2
-Für Familien, denen eine Prämienverbilligung zwischen 20 bis 100 Prozent
-gewährt wird, liegt die finanzielle Unterstützung an Kinder und junge
-Erwachsene bis 20 Jahren nicht unter 50 Prozent der durchschnittlichen
-Referenzprämie.
+Für Familien, denen eine Prämienverbilligung gewährt wird, liegt die
+finanzielle Unterstützung an Kinder und junge Erwachsene bis 20 Jahren nicht
+unter 50 Prozent der durchschnittlichen Referenzprämie.2
 3
 Junge Erwachsene zwischen 21 und 25 Jahren, die sich noch in Ausbildung
 befinden und denen eine Prämienverbilligung von weniger als 50 Prozent
@@ -146,14 +148,13 @@ gewährt wird, können bei der Ausgleichskasse des Kantons Wallis
 Die Durchschnittsprämien gelten auch für Versicherte, die eine Versicherung
 mit Franchise abgeschlossen haben.
 5
-Empfänger
-von
-Ergänzungsleistungen
-der
-AHV/IV
-und
-Sozialhilfeempfänger wird eine Prämienverbilligung gewährt, die 100 Prozent
-der Referenzprämie entspricht.
+Empfängern von AHV/IV-Ergänzungsleistungen und Sozialhilfeempfängern
+wird eine Prämienverbilligung gewährt, die 100 Prozent der Referenzprämie
+entspricht. Das Anrecht auf Prämienverbilligung beginnt ab dem ersten Tag
+des Monats, nachdem die Ergänzungsleistungen oder Sozialhilfe anerkannt
+wurden. Falls das Anrecht auf Ergänzungsleistungen oder Sozialhilfe beendet
+wird, bleibt das Anrecht auf Prämienverbilligung bis zum Ende des laufenden
+Jahres gültig.1
 6
 Die individuelle Prämienverbilligung darf die tatsächliche obligatorische
 Krankenversicherungsprämie nicht überschreiten.
@@ -169,47 +170,44 @@ c) die familiären Verhältnisse der betreffenden Personen.
 Art. 8
 Massgebendes Einkommen
 1
-Das massgebende Einkommen für die Gewährung der finanziellen
+Das massgebende Einkommen für eine Gewährung der finanziellen
 Unterstützung entspricht dem Nettoeinkommen vor den persönlichen
-Abzügen (Ziffer 24) der Steuerrechnung. Dabei wird die Steuerperiode
+Abzügen (Ziffer 2400) der Steuerrechnung. Dabei wird die Steuerperiode
 berücksichtigt, die zwei Jahre vor dem Jahr liegt, für welches eine individuelle
-Prämienverbilligung angestrebt wird (Jahr x – 2 Jahre). Zum Einkommen wird
-fünf Prozent des neu eingeschätzten Nettovermögens und Kapitalleistungen
-dazugerechnet. Vorbehalten bleibt die massgebende Steuerperiode bei
-Sondergesuchen gemäss Artikel 12 der vorliegenden Verordnung oder für
-Personen, die gemäss Artikel 10 Absatz 4 der vorliegenden Verordnung nach
-einer Ausbildung erwerbstätig werden.
-2
-Die im Ausland erworbenen Einkommens- und Vermögenselemente werden
-in der Berechnung des massgebenden Einkommens mitberücksichtigt.
-3
-Das neu eingeschätzte Nettovermögen entspricht dem neu eingeschätzten
-Bruttovermögen abzüglich Schulden und Pauschalabzüge. Der Wert der
-Gebäude wird auf Grund eines durch den Staatsrat festgelegten Koeffizienten
-neu eingeschätzt.
+Prämienverbilligung angestrebt wird (Jahr x - 2 Jahre). Zum Einkommen
+wird:1
+a) fünf Prozent des eingeschätzten Nettovermögens sowie die Beiträge für
+die verschiedenen, anerkannten individuellen Altersvorsorgen (3. Säule)
+bis zum Maximalbetrag des Angestelltenlohns, den im Ausland
+erworbenen Einkommens- und Vermögenselementen sowie der negativen
+Einkommen aus Liegenschaften dazugerechnet;1
 
 832.105
--4Die Versicherten oder Familien, deren neu eingeschätztes Bruttovermögen
-einen durch den Staatsrat festgelegten Betrag überschreitet, haben kein
-Anrecht auf finanzielle Unterstützung.
+-4b) die aufgrund des Familienrechts oder einer Vereinbarung bezahlten
+Unterhaltsbeiträge sowie die erhaltenen Kapitalleistungen abgezogen.1
+2
+Das eingeschätzte Nettovermögen entspricht dem eingeschätzten
+Bruttovermögen abzüglich Schulden und Pauschalabzüge. Der Wert der
+Gebäude wird auf der Grundlage eines durch den Staatsrat festgelegten
+Koeffizienten eingeschätzt.1
+3
+Die Versicherten oder Familien, deren eingeschätztes Bruttovermögen einen
+durch den Staatsrat festgelegten Betrag überschreitet, haben kein Anrecht auf
+finanzielle Unterstützung.1
+4
+Das massgebende Einkommen basierend auf der Ermessenseinschätzung gibt
+keinen Anlass zu einer Prämienverbilligung.1
 5
-Vom massgebenden Einkommen werden die aufgrund des Familienrechts
-oder einer Vereinbarung bezahlten Unterhaltsbeiträge abgezogen.
-6
-Negative
-Einkommen
-aus
-Liegenschaften
-werden
-für
-die
-Prämienverbilligung nicht einbezogen.
-7
 Für quellenbesteuerte Personen entspricht das Einkommen 80 Prozent des im
 Vorjahr oder im laufenden Jahr der Steuer unterliegenden Bruttoeinkommens
-zuzüglich die Vermögenselemente.
-4
-
+zuzüglich der Vermögenselemente.1
+6
+Vorbehalten bleibt die massgebende Steuerperiode bei Sondergesuchen
+gemäss Artikel 12 der vorliegenden Verordnung oder für Personen, die
+gemäss Artikel 10 Absatz 4 der vorliegenden Verordnung nach einer
+Ausbildung erwerbstätig werden.1
+7
+Aufgehoben1
 Art. 9
 Berücksichtigte Personen
 1
@@ -247,19 +245,19 @@ persönlichen Verhältnisse werden im folgenden Jahr berücksichtigt.
 4
 Wenn sich seit der Mitteilung der Gewährung der individuellen
 Prämienverbilligung das massgebende Einkommen gegenüber dem
-vorangegangenen Jahr wesentlich und dauernd verändert hat, beispielsweise
-bei Personen, die nach einer Ausbildung erwerbstätig werden, wird die
-Gewährung einer Prämienverbilligung aufgrund der Steuerperiode berechnet,
-die dem Jahr der finanziellen Unterstützung vorangeht (Jahr X – 1 Jahr).
-5
-Wenn sich die finanzielle Situation im Jahr vor der finanziellen
-Unterstützung 30 Prozent oder mehr vom massgebenden Einkommen
-unterscheidet, kann aus Billigkeitsgründen auf begründetes Gesuch hin, das
-massgebende Einkommen auf der Grundlage der vom Gesuchsteller
-ausgefüllten Steuererklärung des Jahres vor der angestrebten individuellen
 
 832.105
--5Prämienverbilligung berechnet werden.
+-5vorangegangenen Jahr wesentlich und dauernd erhöht hat, beispielsweise bei
+Personen, die nach einer Ausbildung erwerbstätig werden, wird die
+Gewährung einer Prämienverbilligung aufgrund der Steuerperiode berechnet,
+die dem Jahr der finanziellen Unterstützung vorangeht (Jahr X - 1 Jahr).1
+5
+Wenn die finanzielle Situation im Jahr vor der finanziellen Unterstützung im
+Sinne von Artikel 8 um 30 Prozent oder mehr vom massgebenden
+Einkommen gesunken ist, kann aus Billigkeitsgründen auf begründetes
+Gesuch hin das massgebende Einkommen auf der Grundlage der vom
+Gesuchsteller ausgefüllten Steuererklärung des Jahres vor der angestrebten
+individuellen Prämienverbilligung berechnet werden.1
 6
 Wenn sich die finanzielle Situation während des Jahres, für das eine
 finanzielle Unterstützung gewährt wurde, stark verschlechtert, befindet die
@@ -309,7 +307,9 @@ c) Versicherte im Alter von 18 bis 20 Jahren, die nicht den gleichen
 steuerlichen und gesetzlichen Wohnsitz haben wie ihre Eltern im Sinne
 von Artikel 9 Absatz 2 der vorliegenden Verordnung;2 de la présente
 ordonnance;
-d) Verlegung des Wohnsitzes in den Kanton Wallis für Empfänger von
+
+832.105
+-6d) Verlegung des Wohnsitzes in den Kanton Wallis für Empfänger von
 Ergänzungsleistungen der AHV/IV und Sozialhilfeempfänger im Sinne
 von Artikel 10 Absatz 8 der vorliegenden Verordnung;
 e) ausserordentliche Fälle im Sinne von Artikel 4 der vorliegenden
@@ -319,9 +319,6 @@ Allgemeine Informationspflicht
 Personen, denen eine individuelle Prämienverbilligung gewährt wird, müssen
 die Ausgleichskasse unverzüglich über alle dauerhaften Änderungen der
 persönlichen oder materiellen Situation informieren.
-
-832.105
--6-
 
 3. Abschnitt:
 
@@ -349,9 +346,10 @@ b) sie erstatten die gewährte finanzielle Unterstützung zurück, die namentlic
 wegen Tod, Wegzug ins Ausland oder einem länger als 60 Tage
 währenden Militärdienst im laufenden Jahr nicht von den Prämien in
 Abzug gebracht werden konnte;
-c) sie übergeben dem Kanton auf Anfrage die nötigen Informationen, um die
-Gewährung einer Prämienverbilligung zu bearbeiten, im Besonderen eine
-Namensliste aller ihrer Versicherten im Wallis.
+c) auf Anfrage übergeben sie dem Kanton Personendaten im Sinne von
+Artikel 105g der Bundesverordnung über die Krankenversicherung vom
+27. Juni 1995 (KVV) sowie Daten aller ihrer Versicherten im Wallis in
+Zusammenhang mit der Deckung der KVG-Versicherung.1
 Art. 15
 Aufgaben der Ausgleichskasse
 1
@@ -367,7 +365,9 @@ e) sie bereitet die Zahlungsaufträge für die individuelle Prämienverbilligung
 und die Zahlungsausstände vor;
 f) sie informiert gemäss KVV die Versicherer der Begünstigten einer
 finanziellen Unterstützung;
-g) sie erteilt Auskünfte an die Versicherten, die Versicherer und die
+
+832.105
+-7g) sie erteilt Auskünfte an die Versicherten, die Versicherer und die
 Gemeindeverwaltungen;
 h) sie erstellt eine Abrechnung über die Verwaltungskosten;
 i) sie stellt der Dienststelle für Gesundheitswesen alle nötigen Informationen
@@ -380,9 +380,7 @@ Art. 16
 Aufgaben des Departements
 Die Dienststelle für Gesundheitswesen führt die vom Departement
 übertragenen Aufgaben aus, namentlich:
-
-832.105
--7a) sie informiert die Versicherten gemäss Artikel 23 dieser Verordnung;
+a) sie informiert die Versicherten gemäss Artikel 23 dieser Verordnung;
 b) sie schlägt dem Staatsrat die Einkommensgrenzen und die anzuwendende
 Skala für die finanzielle Unterstützung vor;
 c) sie zahlt die finanzielle Unterstützung gemäss den durch die
@@ -424,10 +422,15 @@ muss vom Empfänger oder dessen Erben zurückerstattet werden.
 2
 Die Rückerstattung wird nicht verlangt, wenn die betreffende Person
 gutgläubig war und die Rückerstattung sie übermässig belasten würde.
-3
+
+832.105
+-8Auf Information der Ausgleichskasse sind die Krankenversicherungen
+beauftragt, die Rückerstattungsgesuche des laufenden Jahres zu verwalten.1
+4
 Die Ausgleichskasse wird in Zusammenarbeit mit der Dienststelle für
 Gesundheitswesen mit der Behandlung der Rückerstattungsgesuche
-beauftragt.
+beauftragt.1
+3
 
 4. Abschnitt:
 
@@ -438,9 +441,7 @@ Art. 20
 Zuständige Behörde
 Die Dienststelle für Gesundheitswesen ist die zuständige Behörde bei
 Nichtbezahlung der Prämien und bei der Regelung von Zahlungsausständen.
-
-832.105
--8Art. 21
+Art. 21
 Grundsatz und Vorgehen
 1
 Die Bestimmungen im Bereich der Nichtbezahlung der Prämien und der
@@ -487,7 +488,9 @@ Dienststelle für Sozialwesen gemäss einem vom Staatsrat festgelegten
 Pauschalsatz in Rechnung. Der Staatsrat ist beauftragt, diesen gemäss dem
 Gesetz über die Harmonisierung der Finanzierung der Sozialsysteme sowie
 der Systeme für die soziale und berufliche Eingliederung zwischen den
-Gemeinden aufzuteilen.
+
+832.105
+-9Gemeinden aufzuteilen.
 
 5. Abschnitt:
 
@@ -502,9 +505,7 @@ Gewährung von individuellen Prämienverbilligungen.
 2
 Bei Bedarf erteilen die kantonalen und kommunalen Verwaltungen sowie die
 Versicherer unentgeltlich zusätzliche Auskünfte.
-
-832.105
--9Art. 24
+Art. 24
 Rechtsweg
 1
 Die Entscheide über die Gewährung einer individuellen Prämienverbilligung
@@ -536,4 +537,32 @@ So angenommen im Staatsrat zu Sitten, den 16. November 2011.
 Der Präsident des Staatsrates: Jacques Melly
 Der Staatskanzler: Philipp Spörri
 
+832.105
+- 10 -
+
 Powered by TCPDF (www.tcpdf.org)
+
+Titel und Änderungen
+
+Veröffentlichung
+
+Inkrafftreten
+
+Verordnung über die obligatorische
+Krankenversicherung und die individuellen
+Prämienverbilligungen vom 16. November
+2011
+1
+Änderung vom 18.09.2013
+2
+Änderung vom 19. Februar 2014
+
+Abl. Nr. 48/2011
+
+01.01.2012
+
+Abl. Nr. 39/2013
+Abl. Nr. 9/2014
+
+01.01.2014
+01.01.14
