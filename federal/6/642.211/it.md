@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624"
 title: "Ordinanza del 19 dicembre 1966 sull'imposta preventiva (OIPrev)"
 short: "OIPrev"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1585_1641_1624-20130101-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1585_1641_1624-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’imposta preventiva
 642.211
 
 (OIPrev)1
-del 19 dicembre 1966 (Stato 1° gennaio 2013)
+del 19 dicembre 1966 (Stato 1° gennaio 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 73 capoverso 1 della legge federale del 13 ottobre 19652 su l’imposta
@@ -2092,36 +2092,8 @@ federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
 
 Imposte
 
-Art. 69
-2. Rimborso
-senza previa
-istanza
-
-1 I Cantoni il cui periodo di tassazione è di più di un anno possono
-
-prescrivere nelle disposizioni d’esecuzione che, per gli anni in cui non
-deve essere consegnata una dichiarazione d’imposta cantonale, l’imposta preventiva sia rimborsata d’ufficio alle persone fisiche che non
-chiedono il rimborso conformemente all’articolo 31 capoverso 3 della
-legge.
-2 L’ammontare rimborsato senza istanza non può eccedere l’80 per
-
-cento dell’imposta rimborsata per l’anno precedente in base all’ultima
-istanza, non compresa l’imposta afferente ai redditi straordinari (buoni, azioni gratuite, eccedenze di liquidazione, vincite alle lotterie,
-ecc.); le somme inferiori a 50 franchi non sono rimborsate senza
-istanza.
-3 Chiunque ha ottenuto il rimborso dell’imposta preventiva senza pre-
-
-via istanza è tenuto a presentarne una, sia a richiesta speciale dell’autorità, sia prima di lasciare il Cantone, e in ogni caso al momento in
-cui deve consegnare una dichiarazione d’imposta ai termini del diritto
-cantonale; l’istanza deve menzionare tutti i dati necessari all’accertamento esatto del diritto al rimborso per l’anno per il quale esso è stato
-concesso senza previa istanza e al conguaglio delle differenze in più o
-in meno.
-4 Chiunque non soddisfa alle obbligazioni di cui al capoverso 3 è tenu-
-
-to a restituire l’ammontare rimborsatogli senza previa istanza. È riservata l’apertura del procedimento penale.
-5 Gli eredi rispondono in solido delle obbligazioni di cui ai capoversi 3
-
-e 4.
+Art. 6970
+2. ...
 
 Titolo III. Disposizione finale
 Art. 70
@@ -2131,29 +2103,11 @@ Entrata in vigore
 2 A partire da tale data sono abrogate le ordinanze del Dipartimento
 
 federale delle finanze e delle dogane concernenti l’imposta preventiva,
-n. 1a del 20 novembre 194470, n. 2 del 30 giugno 194471, n. 3, del
-21 gennaio 194672, n. 4b del 19 dicembre 195173, e l’ordinanza del
-31 agosto 194574 per garantire i diritti fiscali in materia di assicurazioni.
+n. 1a del 20 novembre 194471, n. 2 del 30 giugno 194472, n. 3, del
+21 gennaio 194673, n. 4b del 19 dicembre 195174, e l’ordinanza del
+31 agosto 194575 per garantire i diritti fiscali in materia di assicurazioni.
 
-70
-71
-72
-73
-74
-
-32
-
-[CS 6 346]
-[CS 6 349]
-[CS 6 351]
-[RU 1951 1314]
-[CS 6 356]
-
-Imposta preventiva. O
-
-642.211
-
-Disposizioni finali della modifica del 22 novembre 200075
+Disposizioni finali della modifica del 22 novembre 200076
 1 Le nuove disposizioni sono applicabili alle prestazioni imponibili
 
 che scadono dopo il 31 dicembre 2000. L’articolo 24a è applicabile ai
@@ -2164,20 +2118,41 @@ decorre dopo il 31 dicembre 2000.
 le cartelle ipotecarie e le rendite fondiarie emesse in serie dopo il
 31 dicembre 2000.
 
-Disposizione transitoria della modifica del 15 ottobre 200876
+Disposizione transitoria della modifica del 15 ottobre 200877
 La presente modifica è applicabile alle prestazioni imponibili che
 scadono dopo il 31 dicembre 2008.
 
-Disposizione transitoria della modifica del 18 giugno 201077
-Le disposizioni modificate sono applicabili alle prestazioni imponibili
-che scadono dopo il 31 luglio 2010.
-
+70
+71
+72
+73
+74
 75
 76
 77
 
+32
+
+Abrogato dal n. II 4 dell’all. all’O del 14 ago. 2013 sulle basi temporali dell’imposta
+federale diretta, con effetto dal 1° gen. 2014 (RU 2013 2773).
+[CS 6 346]
+[CS 6 349]
+[CS 6 351]
+[RU 1951 1314]
+[CS 6 356]
 RU 2000 2994
 RU 2008 5073
+
+Imposta preventiva. O
+
+642.211
+
+Disposizione transitoria della modifica del 18 giugno 201078
+Le disposizioni modificate sono applicabili alle prestazioni imponibili
+che scadono dopo il 31 luglio 2010.
+
+78
+
 RU 2010 2963
 
 33

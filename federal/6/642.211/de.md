@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624"
 title: "Verordnung vom 19. Dezember 1966 über die Verrechnungssteuer (Verrechnungssteuerverordnung, VStV)"
 short: "VStV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1585_1641_1624-20130101-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1585_1641_1624-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 642.211
 
 (Verrechnungssteuerverordnung, VStV)1
-vom 19. Dezember 1966 (Stand am 1. Januar 2013)
+vom 19. Dezember 1966 (Stand am 1. Januar 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 73 Absatz 1 des Bundesgesetzes vom 13. Oktober 19652
@@ -2016,66 +2016,19 @@ Verrechnungssteuerverordnung
 
 642.211
 
-Art. 69
-2. Rückerstattung ohne
-Antrag
-
-1 Die Kantone mit mehrjähriger Veranlagungsperiode können in ihren
-
-Vollzugsvorschriften anordnen, dass in den Jahren, in denen eine
-kantonale Steuererklärung nicht einzureichen ist, den natürlichen Personen, die nicht gemäss Artikel 31 Absatz 3 des Gesetzes eine Rückerstattung beantragen, die Steuer von Amtes wegen zurückerstattet
-wird.
-2 Der ohne Antrag zurückerstattete Betrag darf höchstens 80 Prozent
-
-der aufgrund des letzten Antrages für das vorangegangene Jahr zurückerstatteten Steuer ausmachen, unter Ausschluss der ausserordentliche Einkünfte (Bonus, Gratisaktien, Liquidationsüberschuss, Lotteriegewinn u.dgl.) belastenden Steuer; Beträge unter 50 Franken werden
-nicht ohne Antrag zurückerstattet.
-3 Wer,
-
-ohne einen Antrag gestellt zu haben, Verrechnungssteuern
-zurückerhalten hat, ist verpflichtet, aufgrund besonderer behördlicher
-Aufforderung oder vor dem Wegzug aus dem Kanton und sonst auf den
-nächsten Zeitpunkt, an dem nach dem kantonalen Recht eine Steuererklärung abzugeben ist, einen Rückerstattungsantrag einzureichen; der
-Antrag hat alle Angaben zu enthalten, die für die genaue Ermittlung des
-Rückerstattungsanspruchs im Jahre der antraglosen Rückerstattung und
-für den Ausgleich von Mehr- oder Minderbeträgen erforderlich sind.
-
-4 Wer seinen Verpflichtungen nach Absatz 3 nicht nachkommt, hat den
-
-ihm ohne seinen Antrag zurückerstatteten Betrag zurückzuzahlen.
-Vorbehalten bleibt die Einleitung eines Strafverfahrens.
-5 Die Erben treten solidarisch in die Verpflichtungen nach den Absät-
-
-zen 3 und 4 ein.
+Art. 6970
+2. …
 
 Dritter Titel: Schlussbestimmung
 Art. 70
 1 Diese Verordnung tritt am 1. Januar 1967 in Kraft.
 2 Auf den gleichen Zeitpunkt sind die Verfügungen des Eidgenössischen Finanz- und
 
-Zolldepartements Nr. 1 a vom 20. November 194470, Nr. 2 vom 30. Juni 194471, Nr. 3
-vom 21. Januar 194672 und Nr. 4 b vom 19. Dezember 195173 über die Verrechnungssteuer sowie vom 31. August 194574 über die Sicherung der Steueransprüche bei
+Zolldepartements Nr. 1 a vom 20. November 194471, Nr. 2 vom 30. Juni 194472, Nr. 3
+vom 21. Januar 194673 und Nr. 4 b vom 19. Dezember 195174 über die Verrechnungssteuer sowie vom 31. August 194575 über die Sicherung der Steueransprüche bei
 Versicherungen aufgehoben.
 
-70
-71
-72
-73
-74
-
-[BS 6 338]
-
-[BS 6 341]
-[BS 6 343]
-[AS 1951 1274]
-[BS 6 348]
-
-33
-
-642.211
-
-Steuern
-
-Schlussbestimmungen der Änderung vom 22. November 200075
+Schlussbestimmungen der Änderung vom 22. November 200076
 1 Die geänderten Bestimmungen gelten für die nach dem 31. Dezember 2000 fällig
 
 werdenden steuerbaren Leistungen. Artikel 24a gilt für Fälle, in denen die Frist nach
@@ -2084,20 +2037,39 @@ Artikel 4a Absatz 2 des Gesetzes nach dem 31. Dezember 2000 abläuft.
 
 neu ausgegebenen Obligationen, Serienschuldbriefe und Seriengülten.
 
-Übergangsbestimmung zur Änderung vom 15. Oktober 200876
+Übergangsbestimmung zur Änderung vom 15. Oktober 200877
 Diese Änderung gilt für die nach dem 31. Dezember 2008 fällig werdenden
 steuerbaren Leistungen.
 
-Übergangsbestimmung zur Änderung vom 18. Juni 201077
+Übergangsbestimmung zur Änderung vom 18. Juni 201078
 Die geänderten Bestimmungen gelten für die nach dem 31. Juli 2010 fällig
 werdenden steuerbaren Leistungen.
 
+70
+71
+72
+73
+74
 75
 76
 77
+78
 
-34
-
+Aufgehoben durch Anhang Ziff. 4 der V vom 14. Aug. 2013 über die zeitliche Bemessung
+der direkten Bundessteuer, mit Wirkung seit 1. Jan. 2014 (AS 2013 2773).
+[BS 6 338]
+[BS 6 341]
+[BS 6 343]
+[AS 1951 1274]
+[BS 6 348]
 AS 2000 2994
 AS 2008 5073
 AS 2010 2963
+
+33
+
+642.211
+
+34
+
+Steuern
