@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "511.11"
 title: "Gesetz über die Kantonspolizei"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/511.11/versions/4076/show_as_json"
+version: "2014-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/511.11/versions/4240/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15502"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über die Kantonspolizei
 
-Vom 23.09.1990 (Stand 01.01.2013)
+Vom 23.09.1990 (Stand 01.01.2014)
 
 Der Kantonsrat von Solothurn
 
@@ -63,11 +63,11 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat legt die Organisation im Dienstreglement fest.
 
-###### § 8\* 3. Personalbestand
+###### § 8\* 3. Polizeikorps\*
 
-<sup>1</sup> Der Regierungsrat bestimmt die Zahl der Korpsangehörigen und die Zahl der Offizierspensen.
+<sup>1</sup> …\*
 
-<sup>2</sup> Polizisten und Polizeiliche Sicherheitsassistenten (PSA) bilden das Polizeikorps. Die Tätigkeit als Polizist setzt den eidgenössischen Fachausweis voraus, die Tätigkeit als Polizeilicher Sicherheitsassistent das entsprechende Zertifikat.\*
+<sup>2</sup> Polizisten und Polizeiliche Sicherheitsassistenten (PSA) bilden das Polizeikorps.\*
 
 ###### § 9\* II. Dienstrecht 1. Geltung der Gesetzgebung über das Staatspersonal
 
@@ -75,13 +75,13 @@ beschliesst:
 
 ###### § 10\* 2. Polizeischule a) Allgemein
 
-<sup>1</sup> Das Kommando nimmt Schweizer Bürger und Schweizer Bürgerinnen, welche die erforderlichen charakterlichen, geistigen und körperlichen Voraussetzungen erfüllen, als Polizeianwärter oder Polizeianwärterinnen im Anstellungsverhältnis nach der Gesetzgebung über das Staatspersonal in die Polizeischule auf.
+<sup>1</sup> Das Kommando nimmt Schweizer Bürger, welche die erforderlichen charakterlichen, geistigen und körperlichen Voraussetzungen erfüllen, als Polizeianwärter im Anstellungsverhältnis nach der Gesetzgebung über das Staatspersonal in die Polizeischule auf.\*
 
 <sup>2</sup> Unter denselben Voraussetzungen nimmt das Kommando Personen als Polizeiliche Sicherheitsassistenten (PSA) im Anstellungsverhältnis nach der Gesetzgebung über das Staatspersonal in das Polizeikorps auf. Die Paragraphen 11-13 sowie 15-18 gelten sinngemäss.\*
 
 ###### § 10<sup>bis</sup>\* Auslagerung der Aus- und Weiterbildung der Angehörigen der Kantonspolizei und Beitritt zum Konkordat
 
-<sup>1</sup> Die Ausbildung der Polizeianwärterinnen und -anwärter sowie die Weiterbildung der Polizeiangehörigen erfolgt an der Interkantonalen Polizeischule Hitzkirch. Die Ausbildung zum Polizeilichen Sicherheitsassistenten (PSA) erfolgt an der Interkantonalen Polizeischule Hitzkirch.\*
+<sup>1</sup> Die Ausbildung der Polizeianwärter sowie die Weiterbildung der Polizeiangehörigen erfolgt an der Interkantonalen Polizeischule Hitzkirch. Die Ausbildung zum Polizeilichen Sicherheitsassistenten (PSA) erfolgt an der Interkantonalen Polizeischule Hitzkirch.\*
 
 <sup>2</sup> Zu diesem Zweck tritt der Kanton Solothurn dem Konkordat vom 25. Juni 2003 über Errichtung und Betrieb einer Interkantonalen Polizeischule Hitzkirch bei.
 
@@ -108,7 +108,7 @@ beschliesst:
 
 ###### § 13\* 3. Polizeikorps a) Anstellung von Korpsangehörigen
 
-<sup>1</sup> Die Anstellung von Korpsangehörigen richtet sich nach der Gesetzgebung über das Staatspersonal. Korpsangehörige müssen Schweizer Bürger oder Schweizer Bürgerinnen sein und eine Polizeischule erfolgreich abgeschlossen haben.
+<sup>1</sup> Die Anstellung von Korpsangehörigen richtet sich nach der Gesetzgebung über das Staatspersonal. Korpsangehörige müssen Schweizer Bürger sein. Die Tätigkeit als Polizist setzt den eidgenössischen Fachausweis voraus, die Tätigkeit als Polizeilicher Sicherheitsassistent das entsprechende Zertifikat.\*
 
 <sup>2</sup> Für die Anstellung von Offizieren ist der Regierungsrat zuständig. Er kann vom Anstellungserfordernis einer abgeschlossenen Polizeirekrutenschule absehen.
 
@@ -245,11 +245,15 @@ beschliesst:
 
 <sup>4</sup> Für die Benachrichtigung der Angehörigen der in Gewahrsam genommenen Person sowie der Sozialbehörden ist Artikel 214 der Schweizerischen Strafprozessordnung sinngemäss anzuwenden.\*
 
-###### § 31<sup>bis</sup>\* Massnahmen gemäss Bundesgesetz zur Wahrung der inneren Sicherheit
+<sup>5</sup> Die Rechtmässigkeit des Gewahrsams ist auf Antrag der betroffenen Person vom Haftrichter zu überprüfen. Der Antrag hat keine aufschiebende Wirkung.\*
 
-<sup>1</sup> Die Kantonspolizei ist zur Sicherstellung von Propagandamaterial gemäss Artikel 13a des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit vom 21. März 1997 (BWIS) befugt und zur Allgemeinen Information der zuständigen Bundesbehörde gemäss Artikel 8 lit. f der Verordnung über Massnahmen zur Wahrung der inneren Sicherheit vom 27. Juni 2001 (VWIS) verpflichtet. Die Kantonspolizei kann Polizeigewahrsam, Rayonverbote sowie Meldeauflagen gemäss den Artikels 24b, 24d und 24e BWIS anordnen.
+###### § 31<sup>bis</sup>\* Massnahmen gemäss Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen und gemäss Bundesgesetz über Massnahmen zur Wahrung der inneren Sicherheit\*
+
+<sup>1</sup> Die Kantonspolizei kann Rayonverbote, Meldeauflagen sowie Polizeigewahrsam gemäss den Artikeln 4, 6 und 8 des Konkordates über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007[^6] anordnen.\*
 
 <sup>2</sup> Der Haftrichter ist die zur Prüfung des angeordneten Polizeigewahrsams zuständige Instanz.
+
+<sup>3</sup> Die Kantonspolizei ist zur Sicherstellung von Propagandamaterial gemäss Artikel 13e des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit (BWIS) vom 21. März 1997[^7] befugt und zur Meldung an die zuständige Bundesbehörde gemäss Artikel 6 der Verordnung über verwaltungspolizeiliche Massnahmen und über Informationssysteme des Bundesamtes für Polizei vom 4. Dezember 2009[^8] verpflichtet.\*
 
 ###### § 31<sup>ter</sup>\* Fesselung
 
@@ -296,11 +300,56 @@ beschliesst:
 
 ###### § 34<sup>bis</sup>\* 4<sup>bis</sup>. Durchsuchungen
 
-<sup>1</sup> Die Kantonspolizei kann Personen und Räume durchsuchen, wenn die Umstände ein sofortiges Handeln nötig machen, um eine gegenwärtige und erhebliche Gefahr für Leib und Leben oder die Freiheit einer Person abzuwehren.
+<sup>1</sup> Die Kantonspolizei kann Personen und Räume durchsuchen, wenn die Umstände ein sofortiges Handeln nötig machen, um eine gegenwärtige Gefahr für Leib und Leben oder die Freiheit einer Person abzuwehren.\*
 
 <sup>2</sup> Die Kantonspolizei kann Räume durchsuchen, wenn die Umstände ein sofortiges Handeln nötig machen, um eine Person zur Vor-, Zu- oder Rückführung in Gewahrsam zu nehmen und die begründete Annahme besteht, dass sie sich in den zu durchsuchenden Räumen befindet.
 
 <sup>3</sup> Durchsuchungen und Untersuchungen im Strafverfahren richten sich nach der Schweizerischen Strafprozessordnung.
+
+###### § 34<sup>ter</sup>\* 4<sup>ter</sup>. Sicherstellung a) Gründe und Durchführung
+
+<sup>1</sup> Die Kantonspolizei kann unter Angabe des Grundes Sachen sicherstellen zur
+
+- a) Verhütung einer Straftat gegen Leib und Leben oder eines gemeingefährlichen Verbrechens und Vergehens;
+- b) Abwehr einer gegenwärtigen Gefahr für die öffentliche Sicherheit und Ordnung;
+- c) Abklärung der Eigentumsverhältnisse und zum Schutz vor Verlust und Beschädigung.
+
+<sup>2</sup> Die Sachen werden gekennzeichnet und in amtliche Verwahrung genommen. Über die sichergestellten Sachen wird ein Verzeichnis geführt.
+
+<sup>3</sup> Die betroffene Person ist zu informieren, dass sie eine beschwerdefähige Verfügung betreffend Sicherstellung und eine Kopie des Verzeichnisses nach Absatz 2 verlangen kann.
+
+###### § 34<sup>quater</sup>\* b) Definitive Einziehung, Verwertung und Vernichtung
+
+<sup>1</sup> Die Kantonspolizei verfügt die definitive Einziehung von Sachen, welche die Sicherheit von Menschen gefährden. In der Verfügung kann angeordnet werden, dass die Sachen verwertet oder vernichtet werden.
+
+<sup>2</sup> Sichergestellte Sachen werden insbesondere verwertet,
+
+- a) wenn die Sachen trotz Aufforderung sowie Androhung der Verwertungsfolge nicht innert dreier Monate abgeholt werden;
+- b) wenn niemand Anspruch auf die Sachen erhebt;
+- c) wenn die Sachen schneller Wertverminderung unterliegen;
+- d) wenn die Verwahrung, Pflege und Erhaltung der Sachen mit unverhältnismässig hohen Kosten oder Schwierigkeiten verbunden ist.
+
+<sup>3</sup> Sichergestellte Sachen werden vernichtet, wenn eine Verwertung nicht möglich ist.
+
+<sup>4</sup> Der Regierungsrat regelt die Verwertung und Vernichtung in einer Verordnung.
+
+###### § 34<sup>quinquies</sup>\* c) Herausgabe der sichergestellten Sachen und des Erlöses
+
+<sup>1</sup> Sind die Voraussetzungen für die Sicherstellung weggefallen, hat die Kantonspolizei die Sachen derjenigen Person, bei der sie sichergestellt worden sind, unter Vorbehalt von Absatz 2 herauszugeben.
+
+<sup>2</sup> Erheben mehrere Personen Anspruch auf herauszugebende Sachen oder ist die Berechtigung an den Sachen aus anderen Gründen zweifelhaft, so setzt die Kantonspolizei den Ansprechern eine angemessene Frist zur gerichtlichen Klage an. Nach unbenutztem Ablauf dieser Frist wird die Verwahrung aufgehoben und die Sachen werden derjenigen Person herausgegeben, bei welcher sie sichergestellt worden sind.
+
+<sup>3</sup> Sind die Sachen verwertet worden, ist der Erlös herauszugeben.
+
+<sup>4</sup> Für rechtmässig verwertete Sachen nach § 34<sup>quater</sup> Absatz 2 Buchstabe b oder c besteht kein Anspruch auf Herausgabe des Erlöses.
+
+###### § 34<sup>sexies</sup>\* d) Kosten für die Sicherstellung, Verwahrung, Verwertung und Vernichtung
+
+<sup>1</sup> Die notwendigen Aufwendungen für die Sicherstellung und Verwahrung sowie die Kosten für die Verwertung und Vernichtung sind von der nach § 27 verantwortlichen Person zu erstatten.
+
+<sup>2</sup> Die Kantonspolizei kann die Herausgabe der Sachen oder des Erlöses von der Zahlung der Kosten abhängig machen.
+
+<sup>3</sup> Wird die Bezahlung nach erfolgloser Ansetzung einer angemessenen Frist verweigert, können die Sachen verwertet oder vernichtet werden.
 
 ###### § 35 5. Befragung
 
@@ -308,7 +357,37 @@ beschliesst:
 
 <sup>2</sup> Die Zeugnisverweigerungsrechte nach Artikel 168-176 der Schweizerischen Strafprozessordnung sind anwendbar.\*
 
-###### § 36 6. Ausschreibung
+###### § 35<sup>bis</sup>\* Kantonales Bedrohungsmanagement a) Gefährderermahnung
+
+<sup>1</sup> Die Kantonspolizei kann Personen, die Anlass zur Annahme geben, dass sie eine Straftat begehen werden, auf ihr Verhalten ansprechen und sie über das gesetzeskonforme Verhalten sowie die Folgen der Missachtung informieren. Unter Androhung der Strafverfolgung kann sie Personen zu diesem Zweck vorladen.
+
+<sup>2</sup> Die Kantonspolizei kann Massnahmen nach Absatz 1 am Aufenthaltsort von Personen vornehmen, wenn Anlass zur Annahme besteht, dass sie ein Verbrechen oder ein Vergehen begehen werden.
+
+<sup>3</sup> Die Ermahnung kann auch schriftlich erfolgen.
+
+###### § 35<sup>ter</sup>\* b) Orientierung potentieller Opfer, Meldung an weitere Personen und an Behörden
+
+<sup>1</sup> Die Kantonspolizei kann Daten nach § 6 Absätze 2, 3 und 4 des Informations- und Datenschutzgesetzes (InfoDG) vom 21. Februar 2001[^9] von Personen mit erhöhter Gewaltbereitschaft an gefährdete Personen sowie an weitere Personen und Behörden weitergeben, wenn dies zur Abwehr oder Verhütung einer ernsthaften Gefahr erforderlich und geeignet ist.
+
+<sup>2</sup> Die Kantonspolizei hat bei der Orientierung und Meldung nach Absatz 1 die Persönlichkeitsrechte des Gefährders soweit als möglich zu wahren.
+
+<sup>3</sup> Orientierung und Meldung nach Absatz 1 erfolgen in der Regel unter gleichzeitiger Information des Gefährders. Die Mitteilung kann aufgeschoben oder unterlassen werden, wenn der Aufschub oder die Unterlassung zum Schutz überwiegender öffentlicher oder privater Interessen notwendig ist.
+
+###### § 35<sup>quater</sup>\* c) Gefährdungsmeldung an die Kantonspolizei
+
+<sup>1</sup> Behörden nach § 3 InfoDG[^10] dürfen der Kantonspolizei Gefährdungsmeldungen betreffend Personen erstatten, bei denen eine erhöhte, gegen Dritte gerichtete Gewaltbereitschaft vorliegen könnte.
+
+<sup>2</sup> Das Melderecht nach Absatz 1 steht auch Heilpersonen im Sinne des Gesundheitsgesetzes vom 27. Januar 1999[^11] zu.
+
+<sup>3</sup> Die Kantonspolizei prüft die Meldungen nach den Absätzen 1 und 2 und ergreift die notwendigen Massnahmen.
+
+###### § 35<sup>quinquies</sup>\* d) Daten von Personen mit hoher Gewaltbereitschaft
+
+<sup>1</sup> Die Kantonspolizei kann zur Abwehr von Gefahren und Verhütung von Straftaten Daten nach § 6 Absätze 2, 3 und 4 InfoDG[^12] von Personen bearbeiten, bei denen aufgrund ihres Verhaltens oder ihrer Äusserungen eine hohe, gegen Dritte gerichtete Gewaltbereitschaft anzunehmen ist.
+
+<sup>2</sup> Der Regierungsrat regelt die Einzelheiten in einer Verordnung.
+
+###### § 36 6. Ausschreibung, verdeckte Registrierung und gezielte Kontrolle\*
 
 <sup>1</sup> Die Kantonspolizei schreibt im Schweizerischen Polizeianzeiger eine Person aus, deren Aufenthaltsort unbekannt ist, wenn
 
@@ -318,11 +397,72 @@ beschliesst:
 - d) die Voraussetzungen von § 32 vorliegen;
 - e) sie vermisst wird.
 
+<sup>1<sup>bis</sup></sup> Die Kantonspolizei kann zur Abwehr von Gefahren für die öffentliche Sicherheit sowie zur Strafverfolgung Personen, Fahrzeuge und Container im Schengener Informationssystem zwecks verdeckter Registrierung ausschreiben und gezielt kontrollieren, sofern die Voraussetzungen nach Artikel 33 Absatz 2 oder 3 der Verordnung über den nationalen Teil des Schengener Informationssystems (N-SIS) und das SIRENE-Büro vom 7. Mai 2008[^13] erfüllt sind.\*
+
 <sup>2</sup> Die Ausschreibung wird widerrufen, sobald der Grund entfallen ist.
 
 ###### § 36<sup>bis</sup>\* Überwachung des Fernmeldeverkehrs
 
-<sup>1</sup> Die Kantonspolizei ist zur Anordnung der Überwachung des Fernmeldeverkehrs im Rahmen der Suche und Rettung vermisster Personen gemäss der Bundesgesetzgebung[^6] zuständig.
+<sup>1</sup> Die Kantonspolizei ist zur Anordnung der Überwachung des Fernmeldeverkehrs im Rahmen der Suche und Rettung vermisster Personen gemäss der Bundesgesetzgebung[^14] zuständig.
+
+###### § 36<sup>ter</sup>\* Observation
+
+<sup>1</sup> Die Kantonspolizei kann Personen oder Sachen an allgemein zugänglichen Orten verdeckt sowie mit technischen Geräten beobachten und dabei insbesondere Bild- und Tonaufzeichnungen machen, wenn
+
+- a) aufgrund konkreter Anhaltspunkte anzunehmen ist, dass ein Verbrechen oder Vergehen vor der Ausführung steht und
+- b) mildere Massnahmen aussichtslos wären oder die Verhinderung der Straftat unverhältnismässig erschweren würden.
+
+<sup>2</sup> Die Observation ist zudem zur Planung und Vorbereitung des Zugriffs auf eine Person zwecks Anhaltung oder vorläufiger Festnahme zulässig.
+
+<sup>3</sup> Hat eine Observation einen Monat gedauert, bedarf ihre Fortsetzung der Genehmigung durch den Haftrichter.
+
+<sup>4</sup> Die Kantonspolizei teilt der direkt betroffenen Person spätestens nach Beendigung der Massnahme Grund, Art und Dauer der Observation mit. Artikel 283 Absatz 2 der Schweizerischen Strafprozessordnung (StPO) vom 5. Oktober 2007[^15] gilt sinngemäss.
+
+<sup>5</sup> Die Aufzeichnungen sind sofort auszuwerten und spätestens nach 30 Tagen zu löschen. Vorbehalten bleibt die Verwendung der Daten zu Beweiszwecken in einem Strafverfahren und die Weitergabe der Daten gemäss § 16<sup>ter</sup> InfoDG[^16].
+
+###### § 36<sup>quater</sup>\* Einsatz von Bild- und Tonaufzeichnungsgeräten bei Veranstaltungen zur Beweissicherung
+
+<sup>1</sup> Die Kantonspolizei kann im Zusammenhang mit Veranstaltungen und Kundgebungen an allgemein zugänglichen Orten Personen oder Personengruppen sowie deren Äusserungen auf Bild- und Tonträger aufnehmen, wenn aufgrund von Anhaltspunkten anzunehmen ist, dass es zu Straftaten kommen könnte und die Aufzeichnungen der Beweissicherung dienen.
+
+<sup>2</sup> Die Massnahme darf auch durchgeführt werden, wenn Personen unvermeidbar betroffen werden, von welchen keine Störung oder Gefährdung der öffentlichen Sicherheit und Ordnung ausgeht.
+
+<sup>3</sup> Die Aufzeichnungen sind sofort auszuwerten und spätestens nach 96 Stunden zu löschen. Vorbehalten bleibt die Verwendung der Daten zu Beweiszwecken in einem Strafverfahren und die Weitergabe der Daten gemäss § 16<sup>ter</sup> InfoDG[^17].
+
+<sup>4</sup> Der Kommandant der Kantonspolizei kann die längere Aufbewahrung zu Dokumentations- und Schulungszwecken anordnen. Die datenschutzkonforme Bearbeitung der Aufzeichnungen richtet sich nach § 16 InfoDG[^18].
+
+###### § 36<sup>quinquies</sup>\* Verdeckte Vorermittlung
+
+<sup>1</sup> Die Kantonspolizei kann zur Erkennung und Verhinderung von Verbrechen und Vergehen an allgemein zugänglichen Orten sowie in virtuellen Begegnungsräumen im Internet, die einem grösseren Benutzerkreis offen stehen, eine verdeckte Vorermittlung durchführen, wenn
+
+- a) aufgrund konkreter Anhaltspunkte anzunehmen ist, dass es zu einer strafbaren Handlung nach Artikel 286 Absatz 2 StPO[^19] oder Artikel 260 des Schweizerischen Strafgesetzbuches (StGB) vom 21. Dezember 1937[^20] kommen könnte und
+- b) die besondere Schwere oder Eigenart der Straftat die Massnahme rechtfertigt und
+- c) mildere Massnahmen erfolglos geblieben sind, aussichtslos wären oder die Erkennung und Verhinderung der Straftat unverhältnismässig erschweren würden und
+- d) der Haftrichter die Massnahme genehmigt.
+
+<sup>2</sup> Die Kantonspolizei stellt den Antrag an den Haftrichter innert 24 Stunden seit Anordnung der verdeckten Vorermittlung.
+
+<sup>3</sup> Als verdeckte Vorermittelnde können Angehörige eines schweizerischen oder ausländischen Polizeikorps eingesetzt werden.
+
+<sup>4</sup> Der Kommandant der Kantonspolizei kann verdeckte Vorermittelnde mit einer Legende ausstatten und ihnen Anonymität zusichern.
+
+<sup>5</sup> Fliessen die im Rahmen einer verdeckten Vorermittlung gewonnenen Erkenntnisse nicht in ein Strafverfahren ein, sind sie innert 100 Tagen zu löschen beziehungsweise zu vernichten.
+
+<sup>6</sup> Die Kantonspolizei teilt der direkt betroffenen Person spätestens nach Beendigung der Massnahme mit, dass gegen sie verdeckt vorermittelt worden ist. Artikel 298 Absätze 2 und 3 StPO[^21] gelten sinngemäss.
+
+<sup>7</sup> Die Artikel 141, 150 f. und 287-297 StPO[^22] gelten sinngemäss.
+
+###### § 36<sup>sexies</sup>\* Alkohol-Testkäufe
+
+<sup>1</sup> Die Kantonspolizei kann zur Überprüfung der Einhaltung der altersabhängigen Abgabebeschränkungen Testkäufe anordnen oder durchführen.
+
+<sup>2</sup> Die Ergebnisse von Testkäufen können in Straf- und Verwaltungsverfahren verwendet werden, wenn die folgenden Voraussetzungen erfüllt sind:
+
+- a) die beigezogenen Jugendlichen und die Inhaber ihrer elterlichen Sorge der Teilnahme an den Testkäufen schriftlich zugestimmt haben;
+- b) die Testkäufe von der Polizei oder von anerkannten Fachorganisationen durchgeführt werden;
+- c) die beigezogenen Jugendlichen daraufhin geprüft worden sind, ob sie sich für den vorgesehenen Einsatz eignen und sie zureichend darauf vorbereitet worden sind;
+- d) die Jugendlichen ihren Einsatz anonym leisten und dabei von einer erwachsenen Person begleitet werden;
+- e) keine Massnahmen getroffen werden, die das wahre Alter der Jugendlichen verschleiern;
+- f) der Testkauf umgehend protokolliert und dokumentiert wird.
 
 ###### § 37 7. Wegweisung und Fernhaltung
 
@@ -337,34 +477,38 @@ beschliesst:
 
 <sup>3</sup> Absatz 1 gilt sinngemäss für Personenansammlungen sowie für die Fernhaltung von Tieren und Gegenständen.\*
 
-###### § 37<sup>bis</sup> 7. Wegweisung und Rückkehrverbot bei häuslicher Gewalt (Art. 28b Abs. 4 ZGB) a) Grundsatz\*
+###### § 37<sup>bis</sup> 7. Wegweisung und Rückkehrverbot bei häuslicher Gewalt (Art. 28b Abs. 4 ZGB[^23]) a) Grundsatz\*
 
-<sup>1</sup> Die Kantonspolizei kann eine Person, die Familiengenossen ernsthaft gefährdet oder mit Gewalt bedroht, aus der gemeinsamen Wohnung und deren unmittelbarer Umgebung wegweisen und ihr die Rückkehr für längstens 10 Tage verbieten.
+<sup>1</sup> Die Kantonspolizei kann eine Person, die Familiengenossen ernsthaft gefährdet oder mit Gewalt bedroht, aus der gemeinsamen Wohnung und deren unmittelbarer Umgebung wegweisen und ihr die Rückkehr für längstens 14 Tage verbieten.\*
 
 <sup>2</sup> Die Wegweisung und das Rückkehrverbot können sich auf weitere klar bezeichnete Orte beziehen, insbesondere auf den Arbeitsort oder den Schulort der gefährdeten Personen.
 
 ###### § 37<sup>ter</sup>\* b) Verfügung
 
-<sup>1</sup> Der weggewiesenen Person ist die Massnahme mit schriftlicher Verfügung zu eröffnen. Sie hat das Recht, sich vorher mündlich zur Sache zu äussern. Die Verfügung tritt sofort in Kraft und bestimmt:
+<sup>1</sup> Der weggewiesenen Person ist die Massnahme mit schriftlicher Verfügung zu eröffnen. Sie hat das Recht, sich vorher mündlich zur Sache zu äussern. Die Verfügung tritt im Zeitpunkt der Eröffnung in Kraft und bestimmt:\*
 
 - a) auf welche Orte sich Wegweisung und Rückkehrverbot beziehen;
 - b) bis wann das Rückkehrverbot gilt.
 
+<sup>1<sup>bis</sup></sup> Ist die persönliche Aushändigung der Verfügung trotz sachdienlicher Nachforschungen nicht möglich, wird die weggewiesene Person durch geeignete Bekanntmachung am Ort, wo sie wohnt oder sich gewöhnlich aufhält, aufgefordert, sich sofort bei der Polizei zu melden. Meldet sie sich innert dreier Tage nicht, wird die Verfügung im Amtsblatt veröffentlicht.\*
+
 <sup>2</sup> Die Verfügung weist darauf hin,
 
 - a) welches die Folgen der Missachtung der Verfügung sind;
-- b) dass das Rückkehrverbot während seiner Dauer beim Haftrichter schriftlich angefochten werden kann und einer Anfechtung keine aufschiebende Wirkung zukommt;
+- b)\* dass das Rückkehrverbot innert 10 Tagen seit Zustellung beim Haftrichter schriftlich angefochten werden kann und einer Anfechtung keine aufschiebende Wirkung zukommt;
 - c) dass sich das Rückkehrverbot nach § 37<sup>sexies</sup> verlängern kann;
-- d) welche Beratungs- und Therapieangebote zur Verfügung stehen.
+- d)\* welche Beratungs- und Therapieangebote zur Verfügung stehen;
+- e)\* welchen Behörden die Verfügung zugestellt wird.
 
 <sup>3</sup> Die Kantonspolizei teilt den gefährdeten Personen schriftlich mit:
 
 - a) auf welche Orte sich Wegweisung und Rückkehrverbot beziehen;
 - b) welche Beratungs- und Opferhilfestellen zur Verfügung stehen;
 - c) dass sie den Zivilrichter anrufen können;
-- d) dass sie Strafantrag stellen können.
+- d)\* dass sie Strafantrag stellen können;
+- e)\* welchen Behörden die Verfügung zugestellt wird.
 
-<sup>4</sup> Die Kantonspolizei meldet Wegweisung und Rückkehrverbot der Kindes- und Erwachsenenschutzbehörde am Wohnort und am Aufenthaltsort der weggewiesenen Person. Die Kindes- und Erwachsenenschutzbehörde prüft die nötigen Massnahmen.\*
+<sup>4</sup> Die Kantonspolizei meldet Wegweisung und Rückkehrverbot der Bewährungshilfe sowie der Kindes- und Erwachsenenschutzbehörde am Wohnort und am Aufenthaltsort der weggewiesenen Person. Die Kindes- und Erwachsenenschutzbehörde prüft die nötigen Massnahmen.\*
 
 ###### § 37<sup>quater</sup>\* c) Vollzug
 
@@ -374,7 +518,7 @@ beschliesst:
 
 ###### § 37<sup>quinquies</sup>\* d) Rechtsmittel
 
-<sup>1</sup> Während der Dauer des Rückkehrverbots kann die weggewiesene Person die Verfügung beim Haftrichter schriftlich anfechten.
+<sup>1</sup> Die weggewiesene Person kann die Verfügung innert 10 Tagen seit Zustellung beim Haftrichter schriftlich anfechten.\*
 
 <sup>2</sup> Der Haftrichter prüft die Verfügung aufgrund der Akten. Er kann eine mündliche Verhandlung anordnen.
 
@@ -382,13 +526,13 @@ beschliesst:
 
 <sup>4</sup> Die Anfechtung hat keine aufschiebende Wirkung.
 
-###### § 37<sup>sexies</sup>\* e) Verlängerung
+###### § 37<sup>sexies</sup>\* e) Verlängerung bei zivilrechtlichen Verfahren\*
 
-<sup>1</sup> Hat die gefährdete Person innert sieben Tagen nach Wegweisung beim Zivilrichter um Anordnung von Schutzmassnahmen ersucht, verlängert sich das Rückkehrverbot bis zum Entscheid des Zivilrichters, längstens um zehn Tage.
+<sup>1</sup> Ersucht die gefährdete Person während der Geltungsdauer des Rückkehrverbots beim Zivilrichter um Anordnung von Schutzmassnahmen nach Artikel 28b Absatz 2 oder Artikel 172 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 (ZGB)[^24] oder Artikel 276 der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 (ZPO)[^25], verlängert sich das Rückkehrverbot bis zum Entscheid des Zivilrichters, längstens um vierzehn Tage.\*
 
-<sup>2</sup> Der Zivilrichter informiert den Haftrichter und die Kantonspolizei unverzüglich über den Eingang des Gesuchs.
+<sup>2</sup> Der Zivilrichter informiert den Haftrichter und die Kantonspolizei über die Einleitung eines Zivilverfahrens nach Absatz 1.\*
 
-<sup>3</sup> Er teilt den Zeitpunkt seines Entscheids den betroffenen Personen, dem Haftrichter und der Kantonspolizei unverzüglich schriftlich mit.
+<sup>3</sup> Der Zivilrichter teilt seinen Entscheid den betroffenen Personen, dem Haftrichter und der Kantonspolizei unverzüglich schriftlich mit.\*
 
 ###### § 38 8. Betreten privater Grundstücke
 
@@ -408,6 +552,10 @@ beschliesst:
 
 <sup>4</sup> Die Kantonspolizei hat dem durch Waffengebrauch Verletzten den nötigen Beistand zu leisten.
 
+###### § 39<sup>bis</sup>\* 10. Feuerverbot
+
+<sup>1</sup> Der Kommandant der Polizei Kanton Solothurn kann zur Verhinderung von Bränden unter Androhung der Strafverfolgung ein allgemeines oder teilweises Feuerverbot erlassen, sofern dies aufgrund von anhaltender Trockenheit oder anderer Umstände nötig ist. Feuerverbote treten sofort in Kraft.
+
 # 6. Polizeiliche Daten
 
 ###### § 40 I. Grundsatz
@@ -422,27 +570,25 @@ beschliesst:
 
 <sup>2</sup> Die Kantonspolizei darf besonders schützenswerte Personendaten und Persönlichkeitsprofile bearbeiten, soweit es zur Erfüllung ihrer Aufgaben, insbesondere zur Verfolgung von Straftaten, erforderlich ist.
 
-<sup>3</sup> Sie darf Personendaten auch anders als bei der betroffenen Person erheben, wenn die Verfolgung von Straftaten es erfordert. Ist die Kantonspolizei so vorgegangen, so muss die betroffene Person nachträglich informiert werden, sofern nicht wichtige Interessen der Strafverfolgung entgegenstehen oder die nachträgliche Mitteilung mit einem unverhältnismässigen Aufwand verbunden wäre.
+<sup>3</sup> Soweit es zur Verfolgung von Straftaten und zur Erfüllung der Aufgaben nach §§ 35<sup>bis</sup> - 35<sup>quinquies</sup> erforderlich ist, darf die Kantonspolizei Personendaten auch bei Drittpersonen und Behörden erheben. Vorbehalten bleiben die Bestimmungen des Berufsgeheimnisses und besondere gesetzliche Schweigepflichten. Ist die Kantonspolizei so vorgegangen, so muss die betroffene Person nachträglich informiert werden, sofern nicht wichtige Interessen der Strafverfolgung entgegenstehen oder die nachträgliche Mitteilung mit einem unverhältnismässigen Aufwand verbunden wäre.\*
+
+<sup>4</sup> Die Kantonspolizei kann durch ein Abrufverfahren Einsicht in alle Daten des kantonalen Einwohnerregisters nehmen, die sie für die Erfüllung ihrer Aufgaben benötigt.\*
 
 ###### § 42 III. Amtshilfe
 
 <sup>1</sup> Andern Amtsstellen, Behörden und Gemeinden dürfen Informationen nur übermittelt werden, wenn dies zur Erfüllung der Aufgaben des Informationsempfängers erforderlich ist.
 
-###### § 43 IV. Rechte Betroffener 1. Einsichtsrecht
+###### § 43 Berichterstattung\*
 
-<sup>1</sup> Jedermann kann in die Aufzeichnungen über seine Person Einsicht nehmen. Ausgenommen sind die Akten in hängigen Verfahren.
+<sup>1</sup> Die Kantonspolizei erstellt und veröffentlicht jährlich einen Bericht über die ergriffenen Massnahmen gemäss §§ 35<sup>quinquies</sup>, 36<sup>ter</sup>, 36<sup>quater</sup> und 36<sup>quinquies</sup>.\*
 
-###### § 44 2. Berichtigung
-
-<sup>1</sup> Fehlerhafte Aufzeichnungen sind von Amtes wegen zu berichtigen.
-
-<sup>2</sup> Der Betroffene kann beim Kommando die Berichtigung unrichtiger Aufzeichnungen beantragen.
+###### § 44\* …
 
 # 7. Privatdetektive und private Sicherheitsunternehmen
 
 ###### § 45 Bewilligungspflicht
 
-<sup>1</sup> Die gewerbsmässige Ausübung folgender Tätigkeiten bedarf einer Bewilligung des Departementes des Innern[^7]:
+<sup>1</sup> Die gewerbsmässige Ausübung folgender Tätigkeiten bedarf einer Bewilligung des Departementes des Innern[^26]:
 
 - a) der Schutz und die Überwachung von Personen;
 - b) die Bewachung von Grundstücken, Gebäuden, gefährlichen Gütern, Werttransporten und dergleichen;
@@ -494,7 +640,7 @@ beschliesst:
 
 ###### § 52 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz über die Kantonspolizei vom 26. März 1961[^8] ist aufgehoben.
+<sup>1</sup> Das Gesetz über die Kantonspolizei vom 26. März 1961[^27] ist aufgehoben.
 
 ###### § 53 Inkrafttreten
 
@@ -561,6 +707,53 @@ GS 91, 746
 | 25.01.2012 | 01.01.2013 | § 37<sup>ter</sup> Abs. 4 | geändert | GS 2012, 8 |
 | 11.03.2012 | 01.07.2012 | § 29 Abs. 1<sup>bis</sup> | eingefügt | GS 2012, 16 |
 | 11.03.2012 | 01.07.2012 | § 29 Abs. 2 | geändert | GS 2012, 16 |
+| 27.08.2013 | 01.01.2014 | § 8 | Sachüberschrift geändert | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 8 Abs. 1 | aufgehoben | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 8 Abs. 2 | geändert | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 10 Abs. 1 | geändert | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 10<sup>bis</sup> Abs. 1 | geändert | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 13 Abs. 1 | geändert | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 31 Abs. 3 | geändert | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 31 Abs. 5 | eingefügt | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 31<sup>bis</sup> | Sachüberschrift geändert | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 31<sup>bis</sup> Abs. 1 | geändert | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 31<sup>bis</sup> Abs. 3 | eingefügt | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 34<sup>bis</sup> Abs. 1 | geändert | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 34<sup>ter</sup> | eingefügt | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 34<sup>quater</sup> | eingefügt | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 34<sup>quinquies</sup> | eingefügt | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 34<sup>sexies</sup> | eingefügt | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 35<sup>bis</sup> | eingefügt | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 35<sup>ter</sup> | eingefügt | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 35<sup>quater</sup> | eingefügt | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 35<sup>quinquies</sup> | eingefügt | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 36 | Sachüberschrift geändert | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 36 Abs. 1<sup>bis</sup> | eingefügt | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 36<sup>ter</sup> | eingefügt | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 36<sup>quater</sup> | eingefügt | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 36<sup>quinquies</sup> | eingefügt | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 36<sup>sexies</sup> | eingefügt | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 37<sup>bis</sup> | Sachüberschrift geändert | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 37<sup>bis</sup> Abs. 1 | geändert | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 37<sup>ter</sup> Abs. 1 | geändert | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 37<sup>ter</sup> Abs. 1<sup>bis</sup> | eingefügt | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 37<sup>ter</sup> Abs. 2, b) | geändert | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 37<sup>ter</sup> Abs. 2, d) | geändert | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 37<sup>ter</sup> Abs. 2, e) | eingefügt | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 37<sup>ter</sup> Abs. 3, d) | geändert | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 37<sup>ter</sup> Abs. 3, e) | eingefügt | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 37<sup>ter</sup> Abs. 4 | geändert | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 37<sup>quinquies</sup> Abs. 1 | geändert | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 37<sup>sexies</sup> | Sachüberschrift geändert | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 37<sup>sexies</sup> Abs. 1 | geändert | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 37<sup>sexies</sup> Abs. 2 | geändert | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 37<sup>sexies</sup> Abs. 3 | geändert | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 39<sup>bis</sup> | eingefügt | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 41 Abs. 3 | geändert | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 41 Abs. 4 | eingefügt | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 43 | Sachüberschrift geändert | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 43 Abs. 1 | geändert | GS 2013, 36 |
+| 27.08.2013 | 01.01.2014 | § 44 | aufgehoben | GS 2013, 36 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -569,14 +762,20 @@ GS 91, 746
 | Erlass | 23.09.1990 | 01.01.1991 | Erstfassung | GS 91, 746 |
 | § 6 Abs. 1 | 08.11.2000 | 01.08.2001 | geändert | - |
 | § 8 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
+| § 8 | 27.08.2013 | 01.01.2014 | Sachüberschrift geändert | GS 2013, 36 |
+| § 8 Abs. 1 | 27.08.2013 | 01.01.2014 | aufgehoben | GS 2013, 36 |
 | § 8 Abs. 2 | 15.05.2007 | 01.10.2007 | eingefügt | - |
+| § 8 Abs. 2 | 27.08.2013 | 01.01.2014 | geändert | GS 2013, 36 |
 | § 9 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
 | § 10 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
+| § 10 Abs. 1 | 27.08.2013 | 01.01.2014 | geändert | GS 2013, 36 |
 | § 10 Abs. 2 | 15.05.2007 | 01.10.2007 | eingefügt | - |
 | § 10<sup>bis</sup> | 11.05.2004 | 01.09.2004 | eingefügt | - |
 | § 10<sup>bis</sup> Abs. 1 | 15.05.2007 | 01.10.2007 | geändert | - |
+| § 10<sup>bis</sup> Abs. 1 | 27.08.2013 | 01.01.2014 | geändert | GS 2013, 36 |
 | § 11 Abs. 1 | 08.11.2000 | 01.08.2001 | geändert | - |
 | § 13 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
+| § 13 Abs. 1 | 27.08.2013 | 01.01.2014 | geändert | GS 2013, 36 |
 | § 14 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
 | § 16 Abs. 1 | 08.11.2000 | 01.08.2001 | aufgehoben | - |
 | § 18<sup>bis</sup> | 05.11.2003 | 01.09.2005 | eingefügt | - |
@@ -593,8 +792,13 @@ GS 91, 746
 | § 31 Abs. 2 | 10.03.2010 | 01.01.2011 | geändert | - |
 | § 31 Abs. 3 | 10.03.2010 | 01.01.2011 | geändert | - |
 | § 31 Abs. 3 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 31 Abs. 3 | 27.08.2013 | 01.01.2014 | geändert | GS 2013, 36 |
 | § 31 Abs. 4 | 10.03.2010 | 01.01.2011 | geändert | - |
+| § 31 Abs. 5 | 27.08.2013 | 01.01.2014 | eingefügt | GS 2013, 36 |
 | § 31<sup>bis</sup> | 15.05.2007 | 01.10.2007 | eingefügt | - |
+| § 31<sup>bis</sup> | 27.08.2013 | 01.01.2014 | Sachüberschrift geändert | GS 2013, 36 |
+| § 31<sup>bis</sup> Abs. 1 | 27.08.2013 | 01.01.2014 | geändert | GS 2013, 36 |
+| § 31<sup>bis</sup> Abs. 3 | 27.08.2013 | 01.01.2014 | eingefügt | GS 2013, 36 |
 | § 31<sup>ter</sup> | 15.05.2007 | 01.10.2007 | eingefügt | - |
 | § 32 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
 | § 32 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
@@ -603,26 +807,81 @@ GS 91, 746
 | § 33<sup>bis</sup> | 10.03.2010 | 01.01.2011 | totalrevidiert | - |
 | § 34 Abs. 1 | 10.03.2010 | 01.01.2011 | geändert | - |
 | § 34<sup>bis</sup> | 10.03.2010 | 01.01.2011 | eingefügt | - |
+| § 34<sup>bis</sup> Abs. 1 | 27.08.2013 | 01.01.2014 | geändert | GS 2013, 36 |
+| § 34<sup>ter</sup> | 27.08.2013 | 01.01.2014 | eingefügt | GS 2013, 36 |
+| § 34<sup>quater</sup> | 27.08.2013 | 01.01.2014 | eingefügt | GS 2013, 36 |
+| § 34<sup>quinquies</sup> | 27.08.2013 | 01.01.2014 | eingefügt | GS 2013, 36 |
+| § 34<sup>sexies</sup> | 27.08.2013 | 01.01.2014 | eingefügt | GS 2013, 36 |
 | § 35 Abs. 2 | 10.03.2010 | 01.01.2011 | geändert | - |
+| § 35<sup>bis</sup> | 27.08.2013 | 01.01.2014 | eingefügt | GS 2013, 36 |
+| § 35<sup>ter</sup> | 27.08.2013 | 01.01.2014 | eingefügt | GS 2013, 36 |
+| § 35<sup>quater</sup> | 27.08.2013 | 01.01.2014 | eingefügt | GS 2013, 36 |
+| § 35<sup>quinquies</sup> | 27.08.2013 | 01.01.2014 | eingefügt | GS 2013, 36 |
+| § 36 | 27.08.2013 | 01.01.2014 | Sachüberschrift geändert | GS 2013, 36 |
+| § 36 Abs. 1<sup>bis</sup> | 27.08.2013 | 01.01.2014 | eingefügt | GS 2013, 36 |
 | § 36<sup>bis</sup> | 07.11.2007 | 01.04.2008 | eingefügt | - |
+| § 36<sup>ter</sup> | 27.08.2013 | 01.01.2014 | eingefügt | GS 2013, 36 |
+| § 36<sup>quater</sup> | 27.08.2013 | 01.01.2014 | eingefügt | GS 2013, 36 |
+| § 36<sup>quinquies</sup> | 27.08.2013 | 01.01.2014 | eingefügt | GS 2013, 36 |
+| § 36<sup>sexies</sup> | 27.08.2013 | 01.01.2014 | eingefügt | GS 2013, 36 |
 | § 37 Abs. 1 | 15.05.2007 | 01.10.2007 | geändert | - |
 | § 37 Abs. 2 | 15.05.2007 | 01.10.2007 | eingefügt | - |
 | § 37 Abs. 3 | 15.05.2007 | 01.10.2007 | eingefügt | - |
 | § 37<sup>bis</sup> | 15.05.2007 | 01.10.2007 | Sachüberschrift geändert | - |
+| § 37<sup>bis</sup> | 27.08.2013 | 01.01.2014 | Sachüberschrift geändert | GS 2013, 36 |
+| § 37<sup>bis</sup> Abs. 1 | 27.08.2013 | 01.01.2014 | geändert | GS 2013, 36 |
 | § 37<sup>ter</sup> | 05.11.2003 | 01.08.2005 | eingefügt | - |
+| § 37<sup>ter</sup> Abs. 1 | 27.08.2013 | 01.01.2014 | geändert | GS 2013, 36 |
+| § 37<sup>ter</sup> Abs. 1<sup>bis</sup> | 27.08.2013 | 01.01.2014 | eingefügt | GS 2013, 36 |
+| § 37<sup>ter</sup> Abs. 2, b) | 27.08.2013 | 01.01.2014 | geändert | GS 2013, 36 |
+| § 37<sup>ter</sup> Abs. 2, d) | 27.08.2013 | 01.01.2014 | geändert | GS 2013, 36 |
+| § 37<sup>ter</sup> Abs. 2, e) | 27.08.2013 | 01.01.2014 | eingefügt | GS 2013, 36 |
+| § 37<sup>ter</sup> Abs. 3, d) | 27.08.2013 | 01.01.2014 | geändert | GS 2013, 36 |
+| § 37<sup>ter</sup> Abs. 3, e) | 27.08.2013 | 01.01.2014 | eingefügt | GS 2013, 36 |
 | § 37<sup>ter</sup> Abs. 4 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 37<sup>ter</sup> Abs. 4 | 27.08.2013 | 01.01.2014 | geändert | GS 2013, 36 |
 | § 37<sup>quater</sup> | 05.11.2003 | 01.08.2005 | eingefügt | - |
 | § 37<sup>quinquies</sup> | 05.11.2003 | 01.08.2005 | eingefügt | - |
+| § 37<sup>quinquies</sup> Abs. 1 | 27.08.2013 | 01.01.2014 | geändert | GS 2013, 36 |
 | § 37<sup>sexies</sup> | 05.11.2003 | 01.08.2005 | eingefügt | - |
+| § 37<sup>sexies</sup> | 27.08.2013 | 01.01.2014 | Sachüberschrift geändert | GS 2013, 36 |
+| § 37<sup>sexies</sup> Abs. 1 | 27.08.2013 | 01.01.2014 | geändert | GS 2013, 36 |
+| § 37<sup>sexies</sup> Abs. 2 | 27.08.2013 | 01.01.2014 | geändert | GS 2013, 36 |
+| § 37<sup>sexies</sup> Abs. 3 | 27.08.2013 | 01.01.2014 | geändert | GS 2013, 36 |
+| § 39<sup>bis</sup> | 27.08.2013 | 01.01.2014 | eingefügt | GS 2013, 36 |
 | § 40 Abs. 2 | 10.03.2010 | 01.01.2011 | eingefügt | - |
 | § 41 | 21.02.2001 | 01.01.2003 | totalrevidiert | - |
+| § 41 Abs. 3 | 27.08.2013 | 01.01.2014 | geändert | GS 2013, 36 |
+| § 41 Abs. 4 | 27.08.2013 | 01.01.2014 | eingefügt | GS 2013, 36 |
+| § 43 | 27.08.2013 | 01.01.2014 | Sachüberschrift geändert | GS 2013, 36 |
+| § 43 Abs. 1 | 27.08.2013 | 01.01.2014 | geändert | GS 2013, 36 |
+| § 44 | 27.08.2013 | 01.01.2014 | aufgehoben | GS 2013, 36 |
 | § 49 | 10.03.2010 | 01.01.2011 | totalrevidiert | - |
 
 [^1]: KRV 1990 S. 29 und 140 sowie Beilage nach S.180.
 [^2]: SR 312.0.
 [^3]: BGS 511.513.
 [^4]: BGS 321.3.
-[^5]: SR 272.
-[^6]: Bundesgesetz betreffend die Überwachung des Post- und Fernmeldeverkehrs vom 6. Oktober 2000 (BÜPF; SR 780.1).
-[^7]: Im ganzen Erlass infolge der Departementszusammenlegung von 1995 anderes Departement.
-[^8]: GS 82, 52.
+[^5]: SR 312.0.
+[^6]: BGS 511.514.
+[^7]: SR 120.
+[^8]: SR 120.52.
+[^9]: BGS 114.1.
+[^10]: BGS 114.1.
+[^11]: BGS 811.11.
+[^12]: BGS 114.1.
+[^13]: SR 362.0.
+[^14]: Bundesgesetz betreffend die Überwachung des Post- und Fernmeldeverkehrs vom 6. Oktober 2000 (BÜPF; SR 780.1).
+[^15]: SR 312.0.
+[^16]: BGS 114.1.
+[^17]: BGS 114.1.
+[^18]: BGS 114.1.
+[^19]: SR 312.0.
+[^20]: SR 311.0.
+[^21]: SR 312.0.
+[^22]: SR 312.0.
+[^23]: SR 210.
+[^24]: SR 210.
+[^25]: SR 272.
+[^26]: Im ganzen Erlass infolge der Departementszusammenlegung von 1995 anderes Departement.
+[^27]: GS 82, 52.
