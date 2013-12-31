@@ -1,21 +1,21 @@
 ---
 jurisdiction: "SZ"
 number: "280.211"
-title: "Reglement zur Anwaltsverordnung"
+title: "Anwaltsreglement"
 lang: "de"
-version: "2003-02-05"
-source: "https://www.lexfind.ch/tolv/84379/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/84381/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17081"
 format: "pdf-layout"
 ---
 
-# Reglement zur Anwaltsverordnung[^1]
+# Anwaltsreglement[^1]
 
 (Vom 14. Januar 2003)
 
 Das Kantonsgericht Schwyz,
 
-gestützt auf §§ 9, 10 Abs. 2 und 19 Abs. 2 der Verordnung über den Rechtsanwaltsberuf vom 29. Mai 2002,[^2]
+gestützt auf §§ 9, 10 Abs. 2 und 19 Abs. 2 des kantonalen Anwaltsgesetzes vom 29. Mai 2002,[^2]
 
 beschliesst:
 
@@ -39,7 +39,7 @@ Dieses Reglement regelt:
 
 - a) Geburts- oder Heimatschein,
 - b) Straf- und Betreibungsregisterauszug,
-- c) Ausweis über den Erwerb eines Hochschulabschlusses im Sinne von § 8 lit. a Anwaltsverordnung,
+- c) Ausweis über den Erwerb eines Hochschulabschlusses im Sinne von § 8 lit. a kantonales Anwaltsgesetz,
 - d) kurze Darstellung des Lebenslaufes, Studienganges und der bisherigen praktischen Tätigkeit,
 - e) Ausweis über die Bezahlung der Gebühr für die Zulassung zum Praktikum.
 
@@ -53,7 +53,7 @@ Dieses Reglement regelt:
 
 ###### § 4 3. Vertretungsbefugnis
 
-<sup>1</sup> Zum Praktikum zugelassene Personen sind während ihrer Tätigkeit auf einer Anwaltskanzlei zur Parteivertretung im Sinne von § 2 Abs. 1 Anwaltsverordnung berechtigt.
+<sup>1</sup> Zum Praktikum zugelassene Personen sind während ihrer Tätigkeit auf einer Anwaltskanzlei zur Parteivertretung im Sinne von § 2 Abs. 1 kantonales Anwaltsgesetz berechtigt.
 
 <sup>2</sup> Die für die Ausbildung verantwortliche Person meldet der Anwaltskommission Beginn und Ende des Praktikums auf ihrer Kanzlei.
 
@@ -149,7 +149,7 @@ Die Gebühr für die Zulassung zum Praktikum wird durch die Anwaltskommission fe
 
 <sup>1</sup> Die Gebühren für die kantonale Anwaltsprüfung bzw. die Eignungsprüfung betragen:
 
-| a) für eine ganze Prüfung | Fr. 1'000.-- |
+| a) für eine ganze Prüfung | Fr. 1000.-- |
 |---|---|
 | b) für eine schriftliche Arbeit bzw. Wiederholung | Fr. 200.-- |
 | c) für die mündliche Prüfung bzw. Wiederholung | Fr. 500.-- |
@@ -184,8 +184,8 @@ Die Gebühren für ein Gespräch zur Prüfung der beruflichen Fähigkeiten betra
 
 <sup>3</sup> Nach dem Inkrafttreten wird das Reglement im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: Abl 2003 202.
+[^1]: Abl 2003 202 mit Änderungen vom 16. Dezember 2013 (GGE 2013 3).
 [^2]: SRSZ 280.110.
 [^3]: SRSZ 213.511.
 [^4]: GS 13-415.
-[^5]: In Kraft getreten am 5. Februar 2003.
+[^5]: In Kraft getreten am 5. Februar 2003; Änderungen vom 16. Dezember 2013 am 1. Januar 2014 (Abl 2014 82) in Kraft getreten.
