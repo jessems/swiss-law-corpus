@@ -1,33 +1,33 @@
 ---
 jurisdiction: "SZ"
 number: "771.110"
-title: "Kantonale Fischereiverordnung"
+title: "Kantonales Fischereigesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/83761/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83765/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16962"
 format: "pdf-layout"
 ---
 
-# Kantonale Fischereiverordnung (KFV)[^1]
+# Kantonales Fischereigesetz (KFG)[^1]
 
 (Vom 18. März 2009)
 
 Der Kantonsrat des Kantons Schwyz,
 
-in Ausführung von Art. 22 des Bundesgesetzes über die Fischerei (BGF) vom 21. Juni 1991,[^2] gestützt auf § 40 Bst. e der Kantonsverfassung (KV) vom 23. Oktober 1898[^3] sowie § 9 des Gesetzes über die Fischerei (FiG) vom 10. Mai 1965,[^4] nach Einsicht in Bericht und Vorlage des Regierungsrates,
+in Ausführung von Art. 22 des Bundesgesetzes über die Fischerei (BGF) vom 21. Juni 1991[^2] sowie § 9 des Gesetzes über die Fischerei (FiG) vom 10. Mai 1965,[^3] nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
 
 # I. Allgemeine Bestimmungen
 
-###### § 1 Zweck
+###### § 1[^4] Zweck
 
-Diese Verordnung regelt den Vollzug des Bundesgesetzes über die Fischerei und des Gesetzes über die Fischerei.
+Dieses Gesetz regelt den Vollzug des Bundesgesetzes über die Fischerei und die Ausübung der Fischerei gemäss dem Gesetz über die Fischerei.
 
-###### § 2 Geltungsbereich
+###### § 2[^5] Geltungsbereich
 
-<sup>1</sup> Diese Verordnung gilt für öffentliche und private Gewässer.
+<sup>1</sup> Dieses Gesetz gilt für öffentliche und private Gewässer.
 
 <sup>2</sup> Abweichende Vereinbarungen mit den Nachbarkantonen über die Fischerei in den Grenzgewässern bleiben vorbehalten.
 
@@ -222,7 +222,7 @@ Der Kanton sorgt dafür, dass die Lebensräume von Fischen, Krebsen und Fischnä
 
 ###### § 23 c) Technische Eingriffe in Gewässer
 
-Technische Eingriffe in Gewässer (Art. 8 ff. BGF) erfordern eine Stellungnahme der zuständigen Fischereibehörde. Im Übrigen richtet sich das Baubewilligungsverfahren nach dem Planungs- und Baugesetz.[^5]
+Technische Eingriffe in Gewässer (Art. 8 ff. BGF) erfordern eine Stellungnahme der zuständigen Fischereibehörde. Im Übrigen richtet sich das Baubewilligungsverfahren nach dem Planungs- und Baugesetz.[^6]
 
 ###### § 24 2. Bewirtschaftung – a) Grundsatz
 
@@ -289,9 +289,9 @@ Das zuständige Amt sorgt für die Information und Beratung der Behörden sowie 
 
 ###### § 31 1. Verwaltungsverfahren
 
-<sup>1</sup> Das Verfahren für den Erlass und die Anfechtung von Verfügungen und Entscheiden richtet sich nach der Verordnung über die Verwaltungsrechtspflege.[^6]
+<sup>1</sup> Das Verfahren für den Erlass und die Anfechtung von Verfügungen und Entscheiden richtet sich nach dem Verwaltungsrechtspflegegesetz.[^7]
 
-<sup>2</sup> Abweichende Bestimmungen dieser Verordnung und des Bundesrechts bleiben vorbehalten.
+<sup>2</sup> Abweichende Bestimmungen dieses Gesetzes und des Bundesrechts bleiben vorbehalten.
 
 ###### § 32 2. Verwaltungsmassnahmen und polizeiliche Befugnisse
 
@@ -340,21 +340,23 @@ Personen, die zwischen dem 1. Januar 2004 und dem 31. Dezember 2008 mindestens e
 
 ###### § 36 3. Aufhebung bisherigen Rechts
 
-Die Kantonale Fischereiverordnung vom 9. September 1976[^7] wird aufgehoben.
+Die Kantonale Fischereiverordnung vom 9. September 1976[^8] wird aufgehoben.
 
-###### § 37 4. Referendum, Vollzug und Inkrafttreten
+###### § 37[^9] 4. Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung unterstellt.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^8]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^10]
 
-[^1]: GS 22-62.
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 22-62 mit Änderungen vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80as) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SR 923.0.
-[^3]: SRSZ 100.000.
-[^4]: SRSZ 771.100.
-[^5]: SRSZ 400.100.
-[^6]: SRSZ 234.110.
-[^7]: GS 16-789.
-[^8]: 1. Januar 2010 (Abl 2009 2821).
+[^3]: SRSZ 771.100.
+[^4]: Fassung vom 25. September 2013.
+[^5]: Abs. 1 in der Fassung vom 25. September 2013.
+[^6]: SRSZ 400.100.
+[^7]: SRSZ 234.110.
+[^8]: GS 16-789.
+[^9]: Abs. 1 und 2 in der Fassung vom 25. September 2013, Überschrift in der Fassung vom 17. Dezember 2013.
+[^10]: 1. Januar 2010 (Abl 2009 2821); Änderungen vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
