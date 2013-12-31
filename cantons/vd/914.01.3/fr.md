@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "914.01.3"
 title: "RÈGLEMENT sur le crédit agricole"
 lang: "fr"
-version: "2011-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/521452ba-bcc0-4308-a6cb-19bdf702d385/html"
+version: "2014-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2356d49d-7279-4b13-90c9-a4e55ad68da0/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24255"
 format: "portal-html"
 ---
@@ -35,7 +35,7 @@ arrête
 
 <sup>1</sup> Le présent règlement définit les principes, l'organisation, la surveillance et la procédure en matière de financement des besoins d'investissements et de trésorerie de l'agriculture vaudoise.
 
-<sup>2</sup> Il s'applique aux établissements de droit public institués par la loi sur l'agriculture vaudoise que sont le "Fonds d'investissements agricoles" (ci-après : FIA) et le "Fonds d'investissement rural" (ci-après : FIR).
+<sup>2</sup> Il s'applique aux établissements de droit public institués par la loi sur l'agriculture vaudoise[^1] que sont le "Fonds d'investissements agricoles" (ci-après : FIA) et le "Fonds d'investissement rural" (ci-après : FIR).
 
 <sup>3</sup> La législation sur les améliorations foncières est réservée.
 
@@ -49,34 +49,37 @@ arrête
 
 ###### Art. 3 Coordination[^5]
 
-<sup>1</sup> Les FIA et FIR coordonnent leurs interventions entre eux ainsi qu'avec l'Office vaudois de cautionnement agricole (ci-après : OVCA), le service en charge de l'agriculture (ci-après : le service), le service en charge de l'économie, du logement et du tourisme (pour la politique du logement et la politique d'appui au développement économique), le service en charge des améliorations foncières (pour les contributions aux améliorations structurelles) ainsi que le service en charge de l'énergie.
+<sup>1</sup> Les FIA et FIR coordonnent leurs interventions entre eux ainsi qu'avec l'Office vaudois de cautionnement agricole (ci-après : OVCA), le service en charge de l'agriculture (ci-après : le service)[^6], les services en charge de l'économie, du logement, des améliorations foncières (pour les contributions aux améliorations structurelles) ainsi que de l'énergie.
 
-<sup>2</sup> En cas de besoin, le département en charge de l'agriculture (ci-après : le département) coordonne les règles et les activités des institutions de crédit agricole avec celles des autres départements.
+<sup>2</sup> En cas de besoin, le département en charge de l'agriculture[^6] (ci-après : le département) coordonne les règles et les activités des institutions de crédit agricole avec celles des autres départements.
 
 ## Section I Conseil d'administration
 
-###### Art. 4 Fonctions[^6]
+###### Art. 4 Fonctions[^7]
 
 <sup>1</sup> Le conseil d'administration (ci-après : le conseil) est l'organe responsable de la gestion et de l'administration du FIA et du FIR.
 
 <sup>2</sup> Il a pour tâches :
 
 - a. d'assurer la liaison avec les services de l'Etat et les établissements qui collaborent ou participent au financement de l'agriculture vaudoise ;
-- b. de mettre en place un système de contrôle interne au sens de la loi sur les finances[^7] et de définir les règles de gestion des risques financiers ;
+- b. de mettre en place un système de contrôle interne au sens de la loi sur les finances[^8] et de définir les règles de gestion des risques financiers ;
 - c. d'élaborer annuellement un budget de fonctionnement et de trésorerie du FIA et du FIR qu'il transmet au service ;
 - d. de présenter le rapport d'activité et les comptes annuels au Conseil d'Etat.
 
 <sup>3</sup> Il prend toutes les mesures utiles pour sauvegarder les intérêts du FIA et du FIR et peut faire appel à des experts spécialisés en cas de besoin.
 
-###### Art. 5 Composition[^8]
+###### Art. 5 Composition[^9]
 
-<sup>1</sup> Le conseil est composé de sept à onze membres
+<sup>1</sup> Le conseil est composé de sept à onze membres dont :
 
-<sup>2</sup> Le Conseil d'Etat nomme pour la durée d'une législature les membres du conseil et désigne le président et le vice-président.
+- a. un représentant de l'Etat en la personne du chef du service en charge de l'agriculture[^6] ;
+- b. un représentant de l'organisation professionnelle faîtière de l'agriculture vaudoise.
 
-<sup>3</sup> Le chef du service en charge de l'agriculture y représente l'Etat. En cas d'empêchement, un remplaçant désigné par le Conseil d'Etat assiste aux séances du conseil.
+<sup>2</sup> Les autres membres du conseil disposent des compétences et qualités nécessaires à l'exercice de ces fonctions.
 
-<sup>4</sup> Les membres sont rééligibles. La durée de leur fonction ne peut dépasser trois législatures, à l'exception du membre représentant l'Etat.
+<sup>3</sup> Le Conseil d'Etat nomme pour la durée d'une législature les membres du conseil et désigne le président et le vice-président. En cas d'empêchement du chef du service en charge de l'agriculture, un remplaçant désigné par le Conseil d'Etat assiste aux séances du conseil.
+
+<sup>4</sup> Les membres sont rééligibles. La durée de leur fonction ne peut dépasser trois législatures, à l'exception des membres représentant l'Etat et l'organisation professionnelle faîtière de l'agriculture vaudoise.
 
 ###### Art. 6 Quorum et majorité
 
@@ -84,9 +87,9 @@ arrête
 
 <sup>2</sup> Il prend ses décisions à la majorité relative. Le président participe au vote. Sa voix est prépondérante.
 
-###### Art. 7 Indemnités[^9]
+###### Art. 7 Indemnités[^10]
 
-<sup>1</sup> Les membres du conseil touchent une indemnité de séance et de déplacement fixée par le Conseil d'Etat en vertu de la loi sur l'organisation du Conseil d'Etat.
+<sup>1</sup> La rémunération des membres du conseil et le remboursement de leurs frais sont fixés par un règlement du conseil soumis à l'approbation du Conseil d'Etat.
 
 ###### Art. 8 Secrétaire du conseil
 
@@ -120,7 +123,7 @@ arrête
 
 <sup>3</sup> Le service est compétent pour l'octroi et le suivi des indemnités versées en compensation de la réalisation des tâches de gestion déléguées.
 
-<sup>4</sup> Pour le surplus, les dispositions du règlement d'application de la loi sur les subventions[^10] sont applicables.
+<sup>4</sup> Pour le surplus, les dispositions du règlement d'application de la loi sur les subventions[^11] sont applicables.
 
 ## Section III Procédure
 
@@ -134,7 +137,7 @@ arrête
 
 <sup>4</sup> Sous réserve d'une autorisation anticipée émanant de l'organisme en charge de la gérance, le requérant ne peut entreprendre aucun investissement avant la décision d'octroi du prêt.
 
-###### Art. 14 Examen préalable[^11]
+###### Art. 14 Examen préalable[^12]
 
 <sup>1</sup> La requête est préalablement examinée par l'organisme en charge de la gérance.
 
@@ -172,17 +175,17 @@ arrête
 
 ###### Art. 18 Représentation
 
-<sup>1</sup> Le conseil représente le FIA et le FIR à l'égard des tiers. Il a le droit de plaider, de transiger et de compromettre. Le conseil agit en coordination avec le service en charge des affaires juridiques dans les cas impliquant une éventuelle responsabilité de l'Etat.
+<sup>1</sup> Le conseil représente le FIA et le FIR à l'égard des tiers. Il a le droit de plaider, de transiger et de compromettre. Le conseil agit en coordination avec le service en charge des affaires juridiques[^6] dans les cas impliquant une éventuelle responsabilité de l'Etat.
 
-###### Art. 19 Signatures[^12]
+###### Art. 19 Signatures[^13]
 
 <sup>1</sup> Le président, le gérant et son remplaçant engagent le FIA et le FIR par leur signature individuelle. Ils peuvent substituer leurs pouvoirs.
 
-<sup>2</sup> Les opérations financières exigent la signature de deux personnes pouvant engager le FIA ou le FIR. Ils sont ensuite contrôlés et signés par le service en charge des finances de l'Etat , conformément aux directives en vigueur.
+<sup>2</sup> Les opérations financières exigent la signature de deux personnes pouvant engager le FIA ou le FIR. Ils sont ensuite contrôlés et signés par le service en charge des finances de l'Etat[^6] , conformément aux directives en vigueur.
 
 ###### Art. 20 Garanties exigées
 
-<sup>1</sup> Les prêts octroyés par le FIA ou le FIR font l'objet d'une garantie réelle sous forme de gage immobilier au sens des articles 793 et suivants du Code civil .
+<sup>1</sup> Les prêts octroyés par le FIA ou le FIR font l'objet d'une garantie réelle sous forme de gage immobilier au sens des articles 793 et suivants du Code civil[^14] .
 
 <sup>2</sup> A défaut de garanties réelles sous forme de gage immobilier, des garanties personnelles, notamment le cautionnement ou une police d'assurance-vie, peuvent exceptionnellement se substituer à celles-ci lorsque les charges sont largement supportables pour le débiteur.
 
@@ -192,7 +195,7 @@ arrête
 
 <sup>2</sup> L'exercice comptable coïncide avec l'année civile.
 
-<sup>3</sup> Les comptabilités du FIA et du FIR sont tenues par le service en charge des finances de l'Etat avec signature conjointe des personnes pouvant engager les FIA et FIR.
+<sup>3</sup> Les comptabilités du FIA et du FIR sont tenues par le service en charge des finances de l'Etat[^6] avec signature conjointe des personnes pouvant engager les FIA et FIR.
 
 <sup>4</sup> Les comptes du FIA et du FIR sont révisés par le Contrôle Cantonal des Finances. Ce dernier atteste également de l'existence du système de contrôle interne et de son fonctionnement conforme et continu.
 
@@ -229,7 +232,7 @@ arrête
 
 ###### Art. 25 Nouvelles prestations fédérales et cantonales
 
-<sup>1</sup> Les demandes de versement des nouvelles prestations fédérales sont adressées à la Confédération par le conseil en temps utile. Le conseil en tient informé les services en charge de l'agriculture et des finances de l'Etat.
+<sup>1</sup> Les demandes de versement des nouvelles prestations fédérales sont adressées à la Confédération par le conseil en temps utile. Le conseil en tient informé les services en charge de l'agriculture et des finances de l'Etat.[^6]
 
 <sup>2</sup> Les demandes de nouvelles prestations cantonales sont adressées par le conseil au département dans le respect des échéances budgétaires.
 
@@ -241,7 +244,7 @@ arrête
 
 ## Section I Prêts
 
-###### Art. 27 Principes[^13]
+###### Art. 27 Principes[^15]
 
 <sup>1</sup> Le conseil fixe dans les limites légales les taux forfaitaires applicables par type de prêt.
 
@@ -266,7 +269,7 @@ arrête
 <sup>2</sup> Cette disposition comprend :
 
 - a. la reprise en fermage de l'exploitation par l'achat du capital-fermier ;
-- b. l'acquisition du domaine familial aux conditions de la loi fédérale sur le droit foncier rural[^14] ;
+- b. l'acquisition du domaine familial aux conditions de la loi fédérale sur le droit foncier rural[^16] ;
 - c. l'achat d'immeubles ou d'entreprises agricoles de tiers à un prix non surfait au sens de la loi fédérale sur le droit foncier rural.
 
 <sup>3</sup> Le FIR peut aussi intervenir en faveur des propriétaires d'une entreprise agricole sise dans le Canton de Vaud pour l'acquisition d'immeubles agricoles limitrophes sis sur le territoire de cantons voisins, à l'exclusion des logements et à la condition que l'opération améliore notablement les structures de l'entreprise et que les biens-fonds acquis se situent dans le rayon usuel d'exploitation.
@@ -276,7 +279,7 @@ arrête
 <sup>1</sup> Un prêt extraordinaire peut être octroyé en cas de reprise du capital-fermier, du capital-plantes, des biens meubles ou immeubles de l'exploitation :
 
 - a. par un jeune agriculteur, lorsqu'il a achevé une formation agricole et qu'il est âgé de moins de 35 ans au moment de la demande ainsi que dans les cas où l'acquisition ne peut pas être réalisée à la valeur de rendement agricole au sens du droit foncier rural ;
-- b. dans les zones difficiles, soit les régions de montagne et d'estivage au sens de l'ordonnance fédérale sur le cadastre de la production agricole et la délimitation de zones[^15] , ou les régions menacées répondant aux critères de l'ordonnance de l'Office fédéral de l'agriculture sur les aides à l'investissement et les mesures d'accompagnement social dans l'agriculture[^16] .
+- b. dans les zones difficiles, soit les régions de montagne et d'estivage au sens de l'ordonnance fédérale sur le cadastre de la production agricole et la délimitation de zones[^17] , ou les régions menacées répondant aux critères de l'ordonnance de l'Office fédéral de l'agriculture sur les aides à l'investissement et les mesures d'accompagnement social dans l'agriculture[^18] .
 
 ###### Art. 30 Investissements des entreprises ou des groupements d'entreprises agricoles (art. 48 al. 1 let. b LVLAgr)
 
@@ -304,7 +307,7 @@ arrête
 
 <sup>1</sup> Un prêt extraordinaire peut être octroyé lors :
 
-- a. de la construction ou de la rénovation de bâtiments ruraux ou d'habitations selon le standard Minergie ou une autre norme équivalente reconnue par le service en charge de l'énergie ;
+- a. de la construction ou de la rénovation de bâtiments ruraux ou d'habitations selon le standard Minergie ou une autre norme équivalente reconnue par le service en charge de l'énergie[^6] ;
 - b. de la réalisation, dans des bâtiments d'exploitation, d'un concept technique, documenté, dont les performances énergétiques sont supérieures à celles usuelles dans la pratique.
 
 <sup>2</sup> Le service en charge de l'énergie préavise les concepts techniques dont la réalisation fait l'objet d'une demande de prêt en tenant compte de l'efficacité énergétique et de la sécurité des installations.
@@ -321,9 +324,9 @@ arrête
 
 <sup>1</sup> Un prêt extraordinaire peut être octroyé lors de la création, dans les exploitations agricoles, d'installations d'intérêt local de valorisation des déchets organiques d'origine agricole, par méthanisation ou compostage.
 
-<sup>2</sup> Une coordination préalable avec le service en charge du Plan de Gestion des Déchets et avec le service en charge de l'énergie est impérative pour l'octroi de ces prêts.
+<sup>2</sup> Une coordination préalable avec le service en charge du Plan de Gestion des Déchets[^6] et avec le service en charge de l'énergie est impérative pour l'octroi de ces prêts.
 
-###### Art. 36 Crédits-relais (art. 48 al. 3 LVLAgr)[^17]
+###### Art. 36 Crédits-relais (art. 48 al. 3 LVLAgr)[^19]
 
 <sup>1</sup> Un prêt extraordinaire peut être octroyé à titre d'avance de fonds pour des investissements pouvant bénéficier de prêts du FIR jusqu'à concurrence du montant :
 
@@ -338,7 +341,7 @@ arrête
 
 ###### Art. 37 Règle générale
 
-<sup>1</sup> Les personnes physiques ou morales ne peuvent bénéficier d'un prêt du FIR qu'à la condition d'être exploitantes d'une entreprise agricole ou d'une entreprise d'horticulture productrice au sens de l'article 7 de la loi fédérale sur le droit foncier rural[^14] .
+<sup>1</sup> Les personnes physiques ou morales ne peuvent bénéficier d'un prêt du FIR qu'à la condition d'être exploitantes d'une entreprise agricole ou d'une entreprise d'horticulture productrice au sens de l'article 7 de la loi fédérale sur le droit foncier rural[^16] .
 
 <sup>2</sup> Les exploitations d'estivage font exception à cette règle.
 
@@ -348,7 +351,7 @@ arrête
 
 ###### Art. 39 Communes
 
-<sup>1</sup> Les communes propriétaires d'entreprises agricoles peuvent bénéficier des prêts du FIR à condition qu'elles les afferment dans le respect des conditions légales au sens de la loi fédérale sur le bail à ferme agricole[^18] et de ses dispositions cantonales spécifiques[^19] .
+<sup>1</sup> Les communes propriétaires d'entreprises agricoles peuvent bénéficier des prêts du FIR à condition qu'elles les afferment dans le respect des conditions légales au sens de la loi fédérale sur le bail à ferme agricole[^20] et de ses dispositions cantonales spécifiques[^21] .
 
 <sup>2</sup> Les communes propriétaires d'alpages ne sont pas incluses dans le cercle des bénéficiaires de prêts du FIR.
 
@@ -358,13 +361,23 @@ arrête
 
 <sup>2</sup> Ils peuvent aussi bénéficier de prêts individuels liés au développement de leur exploitation, notamment pour l'acquisition du matériel et des biens meubles nécessaires à leur activité, à l'exception de ce qui a trait au logement.
 
+###### Art. 40a Fortune[^22]
+
+<sup>1</sup> Si la fortune épurée du requérant dépasse 1'600'000 francs avant l'investissement, l'aide à l'investissement est réduite de 20'000 francs par tranche supplémentaire de 40'000 francs.
+
+<sup>2</sup> La fortune épurée comprend le total des éléments de la fortune, déduction faite des capitaux empruntés, des cultures pérennes et des biens meubles servant à l'exploitation, patrimoine financier exclu. Si les requérants sont mariés, un montant de 400'000 francs est déduit de cette fortune épurée.
+
+<sup>3</sup> Les terrains à bâtir doivent être pris en compte à la valeur vénale usuelle dans la localité, à l'exception des parcelles de dégagement affectées à l'exploitation agricole.
+
+<sup>4</sup> Lorsque le requérant est une société de personnes, la moyenne arithmétique de la fortune épurée des sociétaires est déterminante.
+
 ## Section III Conditions et charges
 
-###### Art. 41 Contribution annuelle (art. 44 al. 2 LVLAgr)[^20]
+###### Art. 41 Contribution annuelle (art. 44 al. 2 LVLAgr)[^23]
 
 <sup>1</sup> Les bénéficiaires de prêts versent au FIR une contribution annuelle.
 
-<sup>2</sup> Le taux maximum de la contribution annuelle ne peut pas dépasser 1% du prêt nominal.
+<sup>2</sup> Le taux maximum de la contribution annuelle ne peut pas dépasser 1% du prêt nominal, déduction faite des remboursements déjà opérés.
 
 <sup>3</sup> Le conseil fixe annuellement le taux de la contribution en fonction du budget de fonctionnement du FIR de l'exercice suivant.
 
@@ -428,7 +441,7 @@ arrête
 - a. adopter le préavis du canton à l'attention de l'Office fédéral de l'agriculture (art. 26 al. 4 de l'ordonnance fédérale sur les mesures d'accompagnement social dans l'agriculture OMAS[^3] ) ;
 - b. rendre une décision de réduction ou de refus du versement, ainsi que de remboursement des aides (art. 27 al. 2 OMAS).
 
-###### Art. 48 Compétences de l'organisme en charge de la gérance[^21]
+###### Art. 48 Compétences de l'organisme en charge de la gérance[^24]
 
 <sup>1</sup> L'organisme en charge de la gérance du FIA reçoit et instruit les demandes des agriculteurs domiciliés dans le Canton de Vaud, effectue le suivi des dossiers en cours et communique les données utiles à l'Office fédéral de l'agriculture et au service.
 
@@ -465,22 +478,23 @@ arrête
 [^2]: Ordonnance du 07.12.1998 sur les améliorations structurelles dans l'agriculture (RS 913.1)
 [^3]: Ordonnance du 26.11.2003 sur les mesures d’accompagnement social dans l’agriculture (RS 914.11)
 [^4]: Loi fédérale du 29.04.1998 sur l’agriculture (RS 910.1)
-[^5]: Historique: Modif. 1 du 30.04.2014 (Modification Al. 1; entrée en vigueur au 01.01.2014; Introduction Art. 40a; entrée en vigueur au 01.01.2014)
-[^6]: Historique: Modif. 2 du 22.04.2026 (Modification Al. 1; entrée en vigueur au 22.04.2026; Modification Al. 2, c; entrée en vigueur au 22.04.2026; Introduction Art. 36, Al. 1, c; entrée en vigueur au 22.04.2026)
-[^7]: Loi du 20.09.2005 sur les finances (BLV 610.11)
-[^8]: Historique: Modif. 1 du 30.04.2014 (Modification Al. 1-4; entrée en vigueur au 01.01.2014; Introduction Art. 40a; entrée en vigueur au 01.01.2014)
-[^9]: Historique: Modif. 1 du 30.04.2014 (Modification Al. 1; entrée en vigueur au 01.01.2014; Introduction Art. 40a; entrée en vigueur au 01.01.2014)
-[^10]: Règlement du 22.11.2006 d'application de la loi du 22.02.2005 sur les subventions ( BLV 610.15.1)
-[^11]: Historique: Modif. 2 du 22.04.2026 (Modification Al. 2-3; entrée en vigueur au 22.04.2026; Modification Al. 3, b; entrée en vigueur au 22.04.2026; Introduction Art. 36, Al. 1, c; entrée en vigueur au 22.04.2026)
-[^12]: Historique: Modif. 2 du 22.04.2026 (Modification Al. 1-2; entrée en vigueur au 22.04.2026; Introduction Art. 36, Al. 1, c; entrée en vigueur au 22.04.2026)
-[^13]: Historique: Modif. 2 du 22.04.2026 (Modification Al. 4,8; entrée en vigueur au 22.04.2026; Introduction Art. 36, Al. 1, c; entrée en vigueur au 22.04.2026)
-[^14]: Loi fédérale du 04.10.1991 sur le droit foncier rural (RS 211.412.11)
-[^15]: Ordonnance du 07.12.1998 sur le cadastre de la production agricole et la délimitation de zones (RS 912.1)
-[^16]: Ordonnance du 26.11.2003 sur les aides à l'investissement et les mesures d'accompagnement social dans l'agriculture (RS 913.211)
-[^17]: Historique: Modif. 2 du 22.04.2026 (Introduction Al. 1, c; entrée en vigueur au 22.04.2026)
-[^18]: Loi fédérale du 04.10.1985 sur le bail à ferme agricole (RS 221.213.2)
-[^19]: Loi du 10.09.1986 d'application de la loi fédérale du 04.10.1985 sur le bail à ferme agricole (BLV 221.313)
-[^20]: Historique: Modif. 1 du 30.04.2014 (Introduction Art. 40a; entrée en vigueur au 01.01.2014; Modification Al. 2; entrée en vigueur au 01.01.2014)
-[^21]: Historique: Modif. 2 du 22.04.2026 (Introduction Art. 36, Al. 1, c; entrée en vigueur au 22.04.2026; Modification Al. 1; entrée en vigueur au 22.04.2026)
-[^22]: Voir l'organigramme de l'Etat de Vaud
-[^23]: Code civil suisse du 10 décembre 1907, RS 210
+[^5]: Historique: Modif. 1 du 30.04.2014 (Modification Al. 1; entrée en vigueur au 01.01.2014)
+[^6]: Voir l'organigramme de l'Etat de Vaud
+[^7]: Historique: Modif. 2 du 22.04.2026 (Modification Al. 1; entrée en vigueur au 22.04.2026; Modification Al. 2, c; entrée en vigueur au 22.04.2026; Introduction Art. 36, Al. 1, c; entrée en vigueur au 22.04.2026)
+[^8]: Loi du 20.09.2005 sur les finances (BLV 610.11)
+[^9]: Historique: Modif. 1 du 30.04.2014 (Modification Al. 1-4; entrée en vigueur au 01.01.2014)
+[^10]: Historique: Modif. 1 du 30.04.2014 (Modification Al. 1; entrée en vigueur au 01.01.2014)
+[^11]: Règlement du 22.11.2006 d'application de la loi du 22.02.2005 sur les subventions ( BLV 610.15.1)
+[^12]: Historique: Modif. 2 du 22.04.2026 (Modification Al. 2-3; entrée en vigueur au 22.04.2026; Modification Al. 3, b; entrée en vigueur au 22.04.2026; Introduction Art. 36, Al. 1, c; entrée en vigueur au 22.04.2026)
+[^13]: Historique: Modif. 2 du 22.04.2026 (Modification Al. 1-2; entrée en vigueur au 22.04.2026; Introduction Art. 36, Al. 1, c; entrée en vigueur au 22.04.2026)
+[^14]: Code civil suisse du 10 décembre 1907, RS 210
+[^15]: Historique: Modif. 2 du 22.04.2026 (Modification Al. 4,8; entrée en vigueur au 22.04.2026; Introduction Art. 36, Al. 1, c; entrée en vigueur au 22.04.2026)
+[^16]: Loi fédérale du 04.10.1991 sur le droit foncier rural (RS 211.412.11)
+[^17]: Ordonnance du 07.12.1998 sur le cadastre de la production agricole et la délimitation de zones (RS 912.1)
+[^18]: Ordonnance du 26.11.2003 sur les aides à l'investissement et les mesures d'accompagnement social dans l'agriculture (RS 913.211)
+[^19]: Historique: Modif. 2 du 22.04.2026 (Introduction Al. 1, c; entrée en vigueur au 22.04.2026)
+[^20]: Loi fédérale du 04.10.1985 sur le bail à ferme agricole (RS 221.213.2)
+[^21]: Loi du 10.09.1986 d'application de la loi fédérale du 04.10.1985 sur le bail à ferme agricole (BLV 221.313)
+[^22]: Historique: Modif. 1 du 30.04.2014 (Introduction Art. 40a; entrée en vigueur au 01.01.2014)
+[^23]: Historique: Modif. 1 du 30.04.2014 (Modification Al. 2; entrée en vigueur au 01.01.2014)
+[^24]: Historique: Modif. 2 du 22.04.2026 (Introduction Art. 36, Al. 1, c; entrée en vigueur au 22.04.2026; Modification Al. 1; entrée en vigueur au 22.04.2026)
