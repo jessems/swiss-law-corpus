@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX B/25/8"
 title: "Vollzugsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe"
 lang: "de"
-version: "2006-05-07"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20B/25/8/versions/1127/show_as_json"
+version: "2014-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20B/25/8/versions/1387/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7424"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ IX B/25/8
 
 Vollzugsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe
 
-Vom 21.03.2006 (Stand 07.05.2006)
+Vom 21.03.2006 (Stand 01.01.2014)
 
 Der Regierungsrat,
 
@@ -54,7 +54,7 @@ verordnet:
 
 ###### Art. 5 Fachstelle für Brandschutz und Feuerwehr
 
-<sup>1</sup> Die Fachstelle für Brandschutz und Feuerwehr ist nach Massgabe der Vollzugsverordnung zum Brandschutzgesetz[^3] zuständig zur Bewilligung und Überwachung von Verkauf und Lagerung von pyrotechnischen Gegenständen zu Vergnügungszwecken im Sinne von Artikel 44 des Sprengstoffgesetzes. Sie informiert über die erteilten Bewilligungen die betroffenen Gemeinden.
+<sup>1</sup> Die Glarnersach ist nach Massgabe der Verordnung zum Gesetz über den Brandschutz und die Feuerwehr [^3] zuständig zur Bewilligung und Überwachung von Verkauf und Lagerung von pyrotechnischen Gegenständen zu Vergnügungszwecken im Sinne von Artikel 44 des Bundesgesetzes über explosionsgefährliche Stoffe. Sie informiert über die erteilten Bewilligungen die betroffenen Gemeinden. \*
 
 ###### Art. 6 Inkrafttreten
 
@@ -67,12 +67,14 @@ SBE IX/7 403
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 21.03.2006 | 07.05.2006 | Erlass | Erstfassung | SBE IX/7 403 |
+| 05.11.2013 | 01.01.2014 | Art. 5 Abs. 1 | geändert | SBE 2013 42 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.03.2006 | 07.05.2006 | Erstfassung | SBE IX/7 403 |
+| Art. 5 Abs. 1 | 05.11.2013 | 01.01.2014 | geändert | SBE 2013 42 |
 
 [^1]: GS I A/1/1
 [^2]: GS IX B/25/7
