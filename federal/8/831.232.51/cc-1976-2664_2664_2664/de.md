@@ -5,31 +5,31 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664"
 title: "Verordnung des EDI vom 29. November 1976 über die Abgabe von Hilfsmitteln durch die Invalidenversicherung (HVI)"
 short: "HVI"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2664_2664_2664-20130101-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2664_2664_2664-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnung
+Verordnung des EDI
 über die Abgabe von Hilfsmitteln
-durch die Invalidenversicherung
+durch die Invalidenversicherung1
 
 831.232.51
 
-(HVI)1
-vom 29. November 1976 (Stand am 1. Januar 2013)
+(HVI)2
+vom 29. November 1976 (Stand am 1. Januar 2014)
 
-Das Eidgenössische Departement des Innern,
-gestützt auf die Artikel 14 und 14bis der Verordnung vom 17. Januar 19612 über
-die Invalidenversicherung (IVV),3
-verordnet:
+Das Eidgenössische Departement des Innern (EDI),
+gestützt auf die Artikel 14 und 14bis der Verordnung vom 17. Januar 19613 über
+die Invalidenversicherung (IVV),
+verordnet:4
 
 1. Abschnitt: Anwendungsbereich
 Art. 1
 1 Die Verordnung umschreibt den Anspruch auf Hilfsmittel sowie auf Ersatzleistun-
 
-gen nach den Artikeln 21–21ter des Bundesgesetzes vom 19. Juni 19594 über die
-Invalidenversicherung (IVG) sowie die Vergütung von Hilfsmitteln nach Artikel 21quater Absatz 1 Buchstaben a–c IVG.5
+gen nach den Artikeln 21–21ter des Bundesgesetzes vom 19. Juni 19595 über die
+Invalidenversicherung (IVG) sowie die Vergütung von Hilfsmitteln nach Artikel 21quater Absatz 1 Buchstaben a–c IVG.6
 2 Für die Abgabe von Behandlungsgeräten, die einen notwendigen Bestandteil einer
 
 medizinischen Eingliederungsmassnahme im Sinne der Artikel 12 und 13 IVG bilden und die nicht in der im Anhang enthaltenen Liste aufgeführt sind, gelten die
@@ -47,15 +47,18 @@ oder für die Selbstsorge notwendig sind.
 
 AS 1976 2664
 1
-Abkürzung gemäss Art. 8 der V des EDI vom 28. Aug. 1978 über die Abgabe von Hilfsmitteln durch die Altersversicherung (HVA), in Kraft seit 1. Jan. 1979 (AS 1978 1387).
+Fassung gemäss Ziff. I der V des EDI vom 21. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4521).
 2
-SR 831.201
+Abkürzung gemäss Art. 8 der V des EDI vom 28. Aug. 1978 über die Abgabe von Hilfsmitteln durch die Altersversicherung (HVA), in Kraft seit 1. Jan. 1979 (AS 1978 1387).
 3
-Fassung gemäss Ziff. I der V des EDI vom 28. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6849).
+SR 831.201
 4
-SR 831.20
+Fassung gemäss Ziff. I der V des EDI vom 21. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4521).
 5
+SR 831.20
+6
 Fassung gemäss Ziff. I der V des EDI vom 28. Nov. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6849).
 
@@ -63,13 +66,13 @@ Fassung gemäss Ziff. I der V des EDI vom 28. Nov. 2012, in Kraft seit 1. Jan. 2
 
 831.232.51
 
-Invalidenversicherung
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 2 Anspruch auf die in dieser Liste mit (*) bezeichneten Hilfsmittel besteht nur,
 
 soweit diese für die Ausübung einer Erwerbstätigkeit oder die Tätigkeit im Aufgabenbereich, für die Schulung, die Ausbildung, die funktionelle Angewöhnung
 oder für die in der zutreffenden Ziffer des Anhangs ausdrücklich genannte Tätigkeit
-notwendig sind.6
+notwendig sind.7
 3 Der Anspruch erstreckt sich auch auf das invaliditätsbedingt notwendige Zubehör
 
 und die invaliditätsbedingten Anpassungen.
@@ -77,13 +80,13 @@ und die invaliditätsbedingten Anpassungen.
 
 schaftlicher Ausführung. Durch eine andere Ausführung bedingte zusätzliche Kosten
 hat der Versicherte selbst zu tragen. Nennt die Liste im Anhang für ein Hilfsmittel
-keines der Instrumente, die in Artikel 21quater IVG7 vorgesehen sind, so werden die
-effektiven Kosten vergütet.8
+keines der Instrumente, die in Artikel 21quater IVG8 vorgesehen sind, so werden die
+effektiven Kosten vergütet.9
 5 Begnügt sich ein Versicherter, der Anspruch auf ein in der Liste des Anhangs auf-
 
 geführtes Hilfsmittel hat, mit einem andern, kostengünstigeren Hilfsmittel, das dem
-gleichen Zwecke wie das ihm zustehende dient, so ist ihm dieses selbst dann abzugeben, wenn es in der Liste nicht aufgeführt ist.9
-Art. 310
+gleichen Zwecke wie das ihm zustehende dient, so ist ihm dieses selbst dann abzugeben, wenn es in der Liste nicht aufgeführt ist.10
+Art. 311
 
 Abgabeform
 
@@ -93,7 +96,7 @@ etwas anderes bestimmt wird.
 2 Kostspielige Hilfsmittel, die ihrer Art nach auch für andere Versicherte Verwen-
 
 dung finden können, werden leihweise abgegeben.
-Art. 3bis 11
+Art. 3bis 12
 
 Vergütung von Hilfsmitteln
 
@@ -113,12 +116,12 @@ die Mietkosten für ein gemietetes Hilfsmittel übernehmen.
 
 2 Die Höhe der Vergütungen ist im Anhang festgelegt.
 
-6
 7
 8
 9
 10
 11
+12
 
 2
 
@@ -134,7 +137,7 @@ Fassung gemäss Ziff. I der V des EDI vom 22. Nov. 2007, in Kraft seit 1. Jan. 2
 Eingefügt durch Ziff. I der V des EDI vom 22. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6039).
 
-Abgabe von Hilfsmitteln
+Abgabe von Hilfsmitteln durch die Invalidenversicherung. V des EDI
 
 Art. 4
 
@@ -142,11 +145,11 @@ Art. 4
 
 Überlassung zu weiterem Gebrauch
 
-1 Fallen die Anspruchsvoraussetzungen von Artikel 21 Absatz 1 IVG12 dahin, so
+1 Fallen die Anspruchsvoraussetzungen von Artikel 21 Absatz 1 IVG13 dahin, so
 
 können leihweise abgegebene Hilfsmittel dem Versicherten zu weiterem Gebrauch
 überlassen werden, solange er sie zur Fortbewegung, zur Herstellung des Kontaktes
-mit der Umwelt oder zur Selbstsorge benötigt. …13
+mit der Umwelt oder zur Selbstsorge benötigt. …14
 2 Dem Versicherten steht jederzeit das Recht zu, leihweise abgegebene Hilfsmittel
 
 zu einem angemessenen Kaufpreis als Eigentum zu erwerben.
@@ -157,7 +160,7 @@ Rücknahme zur Weiterverwendung
 Leihweise abgegebene Hilfsmittel, auf die kein Anspruch mehr besteht und die dem
 Versicherten nicht zu weiterem Gebrauch überlassen werden, sind zurückzuerstatten
 und von der Versicherung bis zur Weiterverwendung in geeigneten Depots zu lagern.
-Art. 614
+Art. 615
 
 Sorgfaltspflicht
 
@@ -165,7 +168,7 @@ Sorgfaltspflicht
 2 Wird ein Hilfsmittel wegen Verletzung der Sorgfaltspflicht vorzeitig gebrauchs-
 
 untauglich, so hat der Versicherte eine angemessene Entschädigung zu leisten.
-Art. 6bis 15
+Art. 6bis 16
 
 Zweckmässige Verwendung
 
@@ -175,7 +178,7 @@ b entsprechend ihrem vorgesehenen Zweck zu verwenden.
 2 Um eine Zweckentfremdung von Hilfsmitteln zu verhindern, kann die Abgabe mit
 Auflagen verbunden werden. Wird ein Hilfsmittel wegen Nichtbeachtung der Auflagen vorzeitig gebrauchsuntauglich, so hat der Versicherte eine angemessene Entschädigung zu leisten.
 
-Art. 716
+Art. 717
 
 Gebrauchstraining, Reparatur und Betrieb
 
@@ -188,11 +191,11 @@ ein von der Versicherung abgegebenes Hilfsmittel trotz sorgfältigem
 Gebrauch repariert, angepasst oder teilweise erneuert werden, so übernimmt die
 Versicherung die Kosten, sofern nicht ein Dritter ersatzpflichtig ist. Von den Versicherten kann eine Kostenbeteiligung verlangt werden. Die Höhe der Kostenbeteiligung ist im Anhang festgelegt.
 
-12
 13
 14
 15
 16
+17
 
 SR 831.20
 Letzter Satz aufgehoben durch Ziff. I der V des EDI vom 13. Nov. 1985 (AS 1985 2010).
@@ -207,7 +210,7 @@ Fassung gemäss Ziff. I der V des EDI vom 22. Nov. 2007, in Kraft seit 1. Jan. 2
 
 831.232.51
 
-Invalidenversicherung
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 3 An die Kosten für den Betrieb und den Unterhalt von Hilfsmitteln gewährt die
 
@@ -220,7 +223,7 @@ nicht übernommen.
 einen monatlichen Beitrag. Dieser ist im Anhang festgelegt.
 
 3. Abschnitt: Ersatzleistungen
-Art. 817
+Art. 818
 
 Anspruch auf Kostenvergütung für Hilfsmittel
 
@@ -256,16 +259,16 @@ den Beruf auszuüben oder
 
 c.
 
-besondere Fähigkeiten zu erwerben, welche die Aufrechterhaltung des Kontakts mit der Umwelt ermöglichen.18
+besondere Fähigkeiten zu erwerben, welche die Aufrechterhaltung des Kontakts mit der Umwelt ermöglichen.19
 
 2 Die monatliche Vergütung darf weder den Betrag des monatlichen Erwerbsein-
 
 kommens der versicherten Person noch den anderthalbfachen Mindestbetrag der
-ordentlichen Altersrente übersteigen.19
+ordentlichen Altersrente übersteigen.20
 
-17
 18
 19
+20
 
 4
 
@@ -276,23 +279,23 @@ Fassung gemäss Ziff. I der V des EDI vom 13. Nov. 1985, in Kraft seit 1. Jan. 1
 Fassung gemäss Ziff. I der V des EDI vom 6. Nov. 1998, in Kraft seit 1. Jan. 1999
 (AS 1998 3024).
 
-Abgabe von Hilfsmitteln
+Abgabe von Hilfsmitteln durch die Invalidenversicherung. V des EDI
 
 831.232.51
 
 4. Abschnitt: Schlussbestimmung
 Art. 10
-1 Die Verordnung vom 4. August 197220 über die Abgabe von Hilfsmitteln durch die
+1 Die Verordnung vom 4. August 197221 über die Abgabe von Hilfsmitteln durch die
 Invalidenversicherung in Sonderfällen (HV) wird aufgehoben.
 2 Diese Verordnung tritt am 1. Januar 1977 in Kraft.
 
-Schlussbestimmung zur Änderung vom 22. November 200721
-Übergangsbestimmung zur Änderung vom 25. Mai 201122
+Schlussbestimmung zur Änderung vom 22. November 200722
+Übergangsbestimmung zur Änderung vom 25. Mai 201123
 Für Anträge auf eine Hörgeräteversorgung, die vor Inkrafttreten der Änderung vom
 25. Mai 2011 eingereicht wurden, ist diese Änderung erst sechs Jahre nach Abgabe
 des Hörgerätes anwendbar.
 
-Übergangsbestimmungen zur Änderung vom 28. November 201223
+Übergangsbestimmungen zur Änderung vom 28. November 201224
 1 Anträge auf Schreibmaschinen, Schreibtelefone, Mobiltelefone mit spezieller
 Software und Faxgeräte, die vor Inkrafttreten der Änderung vom 28. November
 2012 eingereicht wurden, werden nach bisherigem Recht beurteilt.
@@ -300,10 +303,10 @@ Software und Faxgeräte, die vor Inkrafttreten der Änderung vom 28. November
 
 mäss Artikel 7 Absatz 2 auch nach Inkrafttreten der Änderung vom 28. November 2012 durch die Versicherung übernommen.
 
-20
 21
 22
 23
+24
 
 [AS 1972 1752]
 AS 2007 6039. Aufgehoben durch Ziff. I der V des EDI vom 28. Nov. 2012, mit Wirkung
@@ -315,9 +318,9 @@ AS 2011 2665
 
 831.232.51
 
-Invalidenversicherung
+Alters-, Hinterlassenen- und Invalidenversicherung
 
-Anhang24
+Anhang25
 
 Liste der Hilfsmittel
 1
@@ -364,7 +367,7 @@ nicht oder nur ungenügend zu beeinflussen ist.
 
 3
 
-24
+25
 
 6
 
@@ -379,10 +382,10 @@ Ziff. II der V des EDI vom 19. Dez. 1996 (AS 1997 563), Ziff. I der V des EDI vo
 16. Dez. 1999 (AS 2000 616), vom 18. Dez. 2000 (AS 2000 3085), vom 17. Nov. 2003
 (AS 2003 4069), Ziff. II der V des EDI vom 22. Nov. 2007 (AS 2007 6039), Ziff. I der
 V des EDI vom 24. Nov. 2009 (AS 2009 6555), vom 17. März 2010 (AS 2010 1053),
-vom 25. Mai 2011 (AS 2011 2665) und Ziff. II der V des EDI vom 28. Nov. 2012, in
-Kraft seit 1. Jan. 2013 (AS 2012 6849).
+vom 25. Mai 2011 (AS 2011 2665), Ziff. II der V des EDI vom 28. Nov. 2012
+(AS 2012 6849) und vom 21. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4521).
 
-Abgabe von Hilfsmitteln
+Abgabe von Hilfsmitteln durch die Invalidenversicherung. V des EDI
 
 4
 
@@ -455,7 +458,7 @@ Jährlicher Höchstbeitrag: 1500 Franken.
 
 5.07
 
-Invalidenversicherung
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 Hörgeräte bei Schwerhörigkeit,
 sofern das Hörvermögen durch ein solches Gerät namhaft verbessert wird
@@ -479,20 +482,19 @@ Belege ausgerichtet.
 Das Bundesamt für Sozialversicherungen legt die Beteiligung der Versicherung an externen Komponenten von implantierten und knochenverankerten
 Hörgeräten sowie Mittelohrimplantaten fest.
 Die Dienstleistungspauschale für die Anpassung und die Nachbetreuung für
-knochenverankerte Hörgeräte und Mittelohrimplantate beträgt 1000 Franken.
+knochenverankerte Hörgeräte und Mittelohrimplantate beträgt für Erwachsene 1000 Franken bei monauraler Versorgung und 1500 Franken bei binauraler Versorgung. Für Kinder unter 18 Jahren beträgt sie 1300 Franken bei
+monauraler Versorgung und 1950 Franken bei binauraler Versorgung.
 Die Pauschale wird gegen Vorlage des gesamten Rechnungsbetrages und der
 entsprechenden Belege ausgerichtet.
-Die Pauschale für Batteriekosten bei Cochlea-Implantaten beträgt pro Kalenderjahr 400 Franken bei monauraler Versorgung und 800 Franken bei
-binauraler Versorgung. Die Pauschale für Batteriekosten bei knochenverankerten Hörgeräten sowie Mittelohrimplantaten beträgt pro Kalenderjahr
-60 Franken bei monauraler Versorgung und 120 Franken bei binauraler
-Versorgung.
+Die Pauschale für Batteriekosten bei Cochlea-Implantaten beträgt pro Kalenderjahr 400 Franken bei monauraler Versorgung und 800 Franken bei binauraler Versorgung. Die Pauschale für Batteriekosten bei knochenverankerten
+Hörgeräten sowie Mittelohrimplantaten beträgt pro Kalenderjahr 60 Franken
+bei monauraler Versorgung und 120 Franken bei binauraler Versorgung.
 5.07.2* Härtefallregelung Hörgeräteversorgung
 Das Bundesamt für Sozialversicherungen legt fest, in welchen Fällen über
 der Pauschale nach Ziffer 5.07 liegende Beiträge an monaurale und binaurale Versorgungen ausgerichtet werden können.
-
 8
 
-Abgabe von Hilfsmitteln
+Abgabe von Hilfsmitteln durch die Invalidenversicherung. V des EDI
 
 831.232.51
 
@@ -501,7 +503,7 @@ Der Höchstvergütungsbetrag für die apparative Versorgung und die Nachbetreuun
 kann höchstens alle sechs Jahre beantragt werden; ein früherer Ersatz der
 Hörgeräte vor Ablauf dieser Frist ist möglich, wenn eine wesentliche Veränderung der Hörfähigkeit dies erfordert.
 Die Kostenvergütung wird direkt an die nach der Verordnung vom
-25. Mai 201125 über die Zulassung von Pädakustikern und Pädakustikerinnen zugelassenen Pädakustikerinnen und Pädakustiker ausgerichtet.
+25. Mai 201126 über die Zulassung von Pädakustikern und Pädakustikerinnen zugelassenen Pädakustikerinnen und Pädakustiker ausgerichtet.
 Die Pauschale für Batteriekosten beträgt pro Kalenderjahr 60 Franken bei
 monauraler Versorgung und 120 Franken bei binauraler Versorgung.
 Die Reparaturpauschale richtet sich nach Ziff. 5.07.
@@ -539,7 +541,7 @@ Rollstühle ohne motorischen Antrieb:
 Sofern anstelle eines Rollstuhls ein Kinder-Buggy abgegeben wird, beträgt
 die Kostenbeteiligung für Kinder unter 30 Monaten 300 Franken. Die Abgabe erfolgt leihweise.
 
-25
+26
 
 SR 831.201.26
 
@@ -549,7 +551,7 @@ SR 831.201.26
 
 9.02
 
-Invalidenversicherung
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 Elektrorollstühle:
 Für Versicherte, die einen gewöhnlichen Rollstuhl nicht bedienen und sich
@@ -594,7 +596,7 @@ erfolgt leihweise.
 
 10
 
-Abgabe von Hilfsmitteln
+Abgabe von Hilfsmitteln durch die Invalidenversicherung. V des EDI
 
 831.232.51
 
@@ -644,7 +646,7 @@ beteiligen. Hilfsmittel, deren Anschaffungskosten den Betrag von
 
 831.232.51
 
-Invalidenversicherung
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 13.03* Der Behinderung individuell angepasste Arbeitsflächen:
 Bei der Abgabe von Geräten, die auch eine gesunde Person in gewöhnlicher
@@ -684,7 +686,7 @@ Der Höchstbeitrag für Signalanlagen beträgt 1300 Franken.
 
 12
 
-Abgabe von Hilfsmitteln
+Abgabe von Hilfsmitteln durch die Invalidenversicherung. V des EDI
 
 831.232.51
 
@@ -712,25 +714,22 @@ Für schwer sprech- und schreibbehinderte Versicherte, die zur Pflege des
 täglichen Kontakts mit der Umwelt auf ein solches Gerät angewiesen sind
 und über die notwendigen intellektuellen und motorischen Fähigkeiten zur
 Bedienung eines solchen Geräts verfügen. Die Abgabe erfolgt leihweise.
-15.03 Abspielgeräte für Tonträger,
-sofern eine gelähmte versicherte Person, die nicht in der Lage ist, selbstständig Bücher zu lesen, zum Abspielen von auf Tonträger gesprochener
-Literatur auf einen solchen Behelf angewiesen ist. Der Höchstbeitrag beträgt
-200 Franken. Die Abgabe erfolgt leihweise.
+15.03 …
 15.04 Seitenwendegeräte,
-sofern eine versicherte Person, welche die Voraussetzungen von Ziffer 15.03
-erfüllt, ein solches Gerät anstelle eines Tonbandgerätes benötigt.
-Die Abgabe erfolgt leihweise.
+sofern eine gelähmte versicherte Person, die nicht in der Lage ist, selbstständig Bücher oder Zeitschriften zu lesen, auf einen solchen Behelf angewiesen
+ist. Die Abgabe erfolgt leihweise.
 15.05 Umweltkontrollgeräte,
 sofern eine schwerstgelähmte versicherte Person, die nicht in einem Spital
 oder einer spezialisierten Institution für Chronischkranke untergebracht ist,
 nur durch diese Vorrichtung mit der Umwelt in Kontakt treten kann oder
 sofern ihr dadurch die selbstständige Fortbewegung mit dem Elektrofahrstuhl innerhalb ihres Wohnbereichs ermöglicht wird. Die Abgabe erfolgt
 leihweise.
+
 13
 
 831.232.51
 
-Invalidenversicherung
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 15.06 SIP-Videophones,
 sofern es einer gehörlosen oder hochgradig schwerhörigen versicherten
@@ -740,8 +739,8 @@ herzustellen und sie über die notwendigen intellektuellen und motorischen
 Fähigkeiten zur Bedienung eines Videophones verfügt. Die Abgabe erfolgt
 leihweise. Der Höchstbeitrag beträgt 1700 Franken inklusive MWST.
 15.07 Beiträge an massgefertigte Kleider,
-sofern ein Versicherter wegen Zwerg- oder Riesenwuchses oder wegen
-skelettaler Deformationen keine Serienkonfektion tragen kann.
+sofern die versicherte Person wegen Störungen des Wachstums oder wegen
+skelettaler Deformationen keine Serienkonfektionen tragen kann.
 15.08 Sturzhelme für Epileptiker und Hämophile
 15.09 Ellbogen- und Knieschoner für Hämophile
 15.10 Spezielle Rehab-Kinder-Autositze für Kinder
