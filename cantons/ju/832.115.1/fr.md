@@ -1,10 +1,10 @@
 ---
 jurisdiction: "JU"
 number: "832.115.1"
-title: "Arrêté concernant la réduction des primes dans l'assurance-maladie pour l'année 2013"
+title: "Arrêté concernant la réduction des primes dans l'assurance-maladie pour l'année 2014"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/46211/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/46213/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8647"
 format: "pdf"
 ---
@@ -13,8 +13,8 @@ format: "pdf"
 
 Arrêté
 concernant la réduction des primes dans l'assurance-maladie
-pour l'année 2013
-du 23 octobre 2012
+pour l'année 2014
+du 22 octobre 2013
 
 Le Gouvernement de la République et Canton du Jura,
 vu les articles 7 à 9 de l'ordonnance du 25 octobre 2011 concernant la
@@ -22,7 +22,7 @@ réduction des primes dans l'assurance-maladie1),
 arrête :
 
 Article premier 1 Le revenu imposable taxé définitivement pour l'année
-fiscale 2011 sert de base de calcul.
+fiscale 2012 sert de base de calcul.
 2
 
 Le revenu imposable selon avis de taxation (chiffre 690) subit les corrections
@@ -81,24 +81,24 @@ Art. 2 1 La réduction maximale correspond au pourcentage ci-dessous de la
 prime de l'assureur qui offre, sur l'ensemble du territoire cantonal, la prime la
 plus avantageuse :
 57%
-58%
+55%
 
 pour les adultes
 pour les adultes de moins de 25 ans révolus
-pour les adultes de moins de 25 ans révolus en
-formation
+pour les adultes de moins de 25 ans révolus
+en formation
 pour les enfants de moins de 18 ans révolus
 2
 
-61%
+58%
 89%
 
 La réduction maximale s'élève mensuellement aux montants suivants :
 
 a) pour les adultes
 b) pour les adultes de moins de 25 ans révolus
-c) pour les adultes de moins de 25 ans révolus en
-formation
+c) pour les adultes de moins de 25 ans révolus
+en formation
 d) pour les enfants de moins de 18 ans révolus
 
 fr.
@@ -118,7 +118,7 @@ réductions de primes, ainsi que les réductions mensuelles et annuelles
 accordées en fonction des différents paliers du revenu déterminant, sont fixés
 dans le tableau joint en annexe2) au présent arrêté.
 Art. 4 Une réduction de prime supplémentaire est allouée mensuellement
-aux parents ayant un ou des enfants à charge en 2013, dont le revenu
+aux parents ayant un ou des enfants à charge en 2014, dont le revenu
 déterminant est inférieur à 10 000 francs, de la manière suivante :
 a) pour les familles monoparentales, par adulte
 b) pour les familles biparentales, par adulte
@@ -129,27 +129,27 @@ fr.
 50.–
 25.–
 
-Art. 5 L'arrêté du 2 novembre 2011 concernant la réduction des primes dans
-l'assurance-maladie pour l'année 2012 est abrogé.
+Art. 5 L'arrêté du 23 octobre 2012 concernant la réduction des primes dans
+l'assurance-maladie pour l'année 2013 est abrogé.
 
 2
 
 832.115.1
 
-Art. 6 Le présent arrêté entre en vigueur le 1er janvier 2013.
-Delémont, le 23 octobre 2012
+Art. 6 Le présent arrêté entre en vigueur le 1er janvier 2014.
+Delémont, le 22 octobre 2013
 
 AU NOM DU GOUVERNEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
-La présidente : Elisabeth Baume-Schneider
-Le chancelier : Sigismond Jacquod
+Le président : Michel Probst
+Le chancelier : Jean-Christophe Kübler
 
 1)
 2)
 
 RSJU 832.115
 Ce tableau n'est pas publié dans le Recueil systématique du droit jurassien, mais il se
-trouve dans le Journal officiel 2012, n° 39, p. 801
+trouve dans le Journal officiel 2013, n° 40, p. 793
 
 3
 
