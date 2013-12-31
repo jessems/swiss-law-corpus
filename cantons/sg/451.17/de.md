@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "451.17"
 title: "Vereinbarung über die Erfüllung polizeilicher Aufgaben auf dem Gebiet der Stadt St.Gallen"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/451.17/versions/35/show_as_json"
+version: "2014-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/451.17/versions/1930/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15693"
 format: "lexwork"
 ---
@@ -13,152 +13,187 @@ format: "lexwork"
 
 Vereinbarung<br>über die Erfüllung polizeilicher Aufgaben auf dem Gebiet der Stadt St.Gallen
 
-vom 22.09.1981 (Stand 27.10.2009)
+vom 19.05.2015 (Stand 01.01.2014)
 
-Der Regierungsrat des Kantons St.Gallen und der Stadtrat St.Gallen
+Die Regierung des Kantons St.Gallen und der Stadtrat St.Gallen
 
 beschliessen
 
-gestützt auf Art. 24 Abs. 2 des Polizeigesetzes vom 10. April 1980,[^1]\*
+gestützt auf Art. 24 Abs. 2 des Polizeigesetzes vom 10. April 1980[^1]
 
 folgende Vereinbarung:[^2]
 
-# (1.) I. Zusammenarbeit von Kantonspolizei und Stadtpolizei
+# (1.) I. Zuständigkeiten von Stadtpolizei und Kantonspolizei
 
-###### Art. 1
+# (1.1.) 1. Zuständigkeiten der Stadtpolizei
+
+## (1.a.) a) Gemeindepolizeiliche Aufgaben
+
+###### Art. 1 Grundsatz
+
+<sup>1</sup> Auf dem Gebiet der Stadt St.Gallen erfüllt die Stadtpolizei die gemeindepolizeilichen Aufgaben im Sinn von Art. 13 des Polizeigesetzes vom 10. April 1980[^3].
+
+<sup>2</sup> Zur Ausübung der Sicherheitspolizei nach Art. 13 Bst. a des Polizeigesetzes vom 10. April 1980[^4] gehören auch:
+
+- a) Entgegennahme und Weiterleitung von Meldungen strafbarer Handlungen, Durchführung erster Massnahmen am Tatort wie Erkundung, Sicherung des Tatortes und der Beweise, sowie unmittelbare Mitfahndung und polizeitaktische Einsätze gegen Täterinnen und Täter;
+- b) Entgegennahme von Unfallmeldungen, Erste Hilfe, Absicherung der Unfallstelle und Massnahmen zur Verhinderung weiterer Unfälle.
+
+## (1.b.) b) Übertragung kantonaler Aufgaben
+
+###### Art. 2 Übertragene Aufgaben
+
+<sup>1</sup> Der Stadtpolizei obliegen als übertragene kantonale Aufgaben:
+
+- a) polizeiliche Überwachung des rollenden Verkehrs, Tatbestandsaufnahme bei Verkehrs-, Bau- und Betriebsunfällen sowie Erstattung von Anzeigen bei Verletzung von Verkehrsvorschriften im rollenden Verkehr. Ausgenommen sind die Autobahn A 1 sowie deren Ein- und Ausfahrten;
+- b) Durchführung des Verkehrsunterrichts in den städtischen Schulen;
+- c) weitere Aufgaben, die der Stadtpolizei nach besonderen Vorschriften[^5] übertragen werden.
+
+###### Art. 3 Leistungskatalog
+
+<sup>1</sup> Kantonspolizei und Stadtpolizei umschreiben die übertragenen Aufgaben im Einzelnen in einem Leistungskatalog.
+
+<sup>2</sup> Die Änderung bestehender Zuständigkeiten und die Übertragung neuer Aufgaben bedürfen der Absprache zwischen der Regierung und dem Stadtrat.
+
+# (1.2.) 2. Zuständigkeit der Kantonspolizei
+
+###### Art. 4 Strassenverkehr
+
+<sup>1</sup> Die Kantonspolizei kann auch auf dem Gebiet der Stadt St.Gallen selbständig verkehrspolizeiliche Massnahmen treffen, wenn sie bei Ausübung ihrer Aufgaben eine Verletzung von Strassenverkehrsvorschriften[^6] feststellt und die Umstände es erfordern.
+
+# (2.) II. Zusammenarbeit von Stadtpolizei und Kantonspolizei
+
+# (2.1.) 1. Gegenseitige Unterstützung
+
+###### Art. 5 Voraussetzungen
 
 <sup>1</sup> Die Stadtpolizei kann zur Unterstützung der Kantonspolizei angefordert werden bei:
 
 - a) schweren Kriminalfällen;
-- b) grösseren sicherheitspolizeilichen Einsätzen;
+- b) grösseren Einsätzen;
 - c) interkantonalen Einsätzen.
 
-###### Art. 2
+<sup>2</sup> Die Kantonspolizei kann zur Unterstützung der Stadtpolizei bei grösseren Einsätzen angefordert werden.
 
-<sup>1</sup> Die Kantonspolizei kann in Notfällen zur Unterstützung der Stadtpolizei bei der Erfüllung sicherheitspolizeilicher Aufgaben angefordert werden.
-
-<sup>2</sup> Sie kann auch auf dem Gebiet der Stadt St.Gallen selbständig verkehrspolizeiliche Massnahmen treffen, wenn sie bei Ausübung ihrer Aufgaben eine Verletzung von Strassenverkehrsvorschriften[^3] feststellt und die Umstände es erfordern.
-
-###### Art. 3
+###### Art. 6 Gewährung der Unterstützung
 
 <sup>1</sup> Die Unterstützung wird gewährt, soweit Kantonspolizei oder Stadtpolizei nicht eigene dringlichere Aufgaben zu erfüllen haben.
 
-###### Art. 4
+###### Art. 7 Zuständigkeiten
 
-<sup>1</sup> Um Unterstützung ersuchen:
+<sup>1</sup> Die Kommandantin oder der Kommandant des ersuchenden Polizeikorps beantragt die Unterstützung.
 
-- a) bei schweren Kriminalfällen das kantonale Polizeikommando;
-- b) in den übrigen Fällen der Vorsteher des Justiz- und Polizeidepartementes oder der Vorstand der städtischen Polizeiverwaltung, in dringenden Fällen das zuständige Polizeikommando.
+<sup>2</sup> Die Kommandantin oder der Kommandant des ersuchten Polizeikorps gewährt die Unterstützung im Rahmen der zur Verfügung stehenden Ressourcen.
 
-###### Art. 5
+<sup>3</sup> Die Kommandantin oder der Kommandant des ersuchenden und des ersuchten Polizeikorps informieren die Vorsteherin oder den Vorsteher des zuständigen Departementes bzw. der zuständigen Direktion über beantragte und gewährte Unterstützungen.
 
-<sup>1</sup> Die Unterstützung wird kostenlos gewährt.
+<sup>4</sup> Die zur Verfügung gestellten Unterstützungskräfte unterstehen im Einsatz der Einsatzleitung des ersuchenden Polizeikorps. Im Übrigen unterstehen sie dem Personalrecht ihres angestammten Polizeikorps.
 
-<sup>2</sup> Vorbehalten bleiben Entschädigungen bei interkantonalen Einsätzen. Sie richten sich sachgemäss nach den von den Kantonen vereinbarten Ansätzen.[^4]
+# (2.2.) 2. Informationsaustausch
 
-###### Art. 6
+###### Art. 8 Zugang zu Informationen und Daten
 
 <sup>1</sup> Kantonspolizei und Stadtpolizei unterrichten sich gegenseitig über Vorfälle und Erkenntnisse, die für beide Polizeikorps von Interesse sein können.
 
-<sup>2</sup> Polizeiakten und Register stehen beiden Polizeikorps gegenseitig offen, soweit dies zur Erfüllung ihrer Aufgaben notwendig ist.
+<sup>2</sup> Polizeiliche Daten und Register stehen beiden Polizeikorps gegenseitig offen, soweit dies für die Erfüllung ihrer Aufgaben notwendig ist.
 
-###### Art. 7
+# (2.3.) 3. Weitere Zusammenarbeit
 
-<sup>1</sup> Kantonspolizei und Stadtpolizei arbeiten bei der Aus- und Weiterbildung der Korpsangehörigen sowie bei der Beschaffung von Material und Ausrüstungsgegenständen zusammen.
+###### Art. 9 Aus- und Weiterbildung sowie Beschaffungswesen
 
-# (2.) II. Sicherheitspolizeiliche Aufgaben der Stadtpolizei
+<sup>1</sup> Kantonspolizei und Stadtpolizei arbeiten bei der Aus- und Weiterbildung der Korpsangehörigen sowie bei der Beschaffung von Infrastruktur, Material und Ausrüstung zusammen.
 
-###### Art. 8
-
-<sup>1</sup> Zu den sicherheitspolizeilichen Aufgaben der Stadtpolizei gehören:
-
-- a) Entgegennahme und Weiterleiten von Meldungen strafbarer Handlungen, Durchführung erster Massnahmen am Tatort wie Erkundung, Sicherung des Tatortes und der Beweise, sowie unmittelbare Mitfahndung und polizeitaktische Einsätze gegen Täter;
-- b) Entgegennahme von Unfallmeldungen, Erste Hilfe, Absicherung der Unfallstelle und Massnahmen zur Verhinderung weiterer Unfälle.
-
-# (3.) III. Übertragung kantonaler Aufgaben
-
-###### Art. 9\*
-
-<sup>1</sup> Der Stadt obliegen als übertragene kantonale Aufgaben:
-
-- a) polizeiliche Überwachung des rollenden Verkehrs, Tatbestandsaufnahme bei Verkehrs-, Bau- und Betriebsunfällen sowie Erstattung von Anzeigen bei Verletzung von Verkehrsvorschriften im rollenden Verkehr. Ausgenommmen sind die Nationalstrasse N 1/SN 1 sowie deren Ein- und Ausfahrten;
-- b) Durchführung des Verkehrsunterrichts in den städtischen Schulen;
-- c) weitere Aufgaben, die der Stadtpolizei nach besonderen gesetzlichen Vorschriften übertragen werden.[^5]
-
-###### Art. 10\*
-
-<sup>1</sup> Die Änderung bestehender Zuständigkeiten und die Übertragung neuer Aufgaben bedürfen der vorherigen Absprache zwischen der Regierung des Kantons St.Gallen und dem Stadtrat St.Gallen.
-
-###### Art. 11\*
-
-<sup>1</sup> Der Kanton St.Gallen leistet der Stadt St.Gallen für die Erfüllung der übertragenen kantonalen Polizeiaufgaben eine jährliche Entschädigung von Fr. 8 400 000.–.
-
-<sup>2</sup> Massgebend ist der Stand des Landesindexes der Konsumentenpreise vom Juni 2009[^6]. Die Entschädigung wird jährlich dem Indexstand vom Juni des der Fälligkeit vorangehenden Jahres angepasst.
-
-<sup>3</sup> Der Kanton St.Gallen überweist die Entschädigung bis 30. Juni.
-
-<sup>4</sup> Die Entschädigung wird alle vier Jahre überprüft, nächstmals mit dem Voranschlag 2014. Vorbehalten bleibt eine vorzeitige Anpassung der Entschädigung bei Änderungen nach Art. 10 dieser Vereinbarung.
-
-# (4.) IV. Übertritt von Angehörigen der Stadtpolizei in die Kantonspolizei
-
-###### Art. 12
+###### Art. 10 Übertritt von Angehörigen der Stadtpolizei in die Kantonspolizei
 
 <sup>1</sup> Geeigneten Angehörigen der Stadtpolizei steht bei Bedarf der Übertritt in die Dienststelle Stadtfahndung der Kantonspolizei offen.
 
-<sup>2</sup> Der Anteil ehemaliger Angehöriger der Stadtpolizei in der Dienststelle Stadtfahndung beträgt in der Regel einen Viertel des Gesamtbestandes, darf aber die Zahl von acht Beamten höchstens vorübergehend unterschreiten.
+<sup>2</sup> Der Anteil ehemaliger Angehöriger der Stadtpolizei in der Dienststelle Stadtfahndung beträgt in der Regel einen Viertel des Gesamtbestandes, darf aber die Zahl von acht Polizistinnen und Polizisten höchstens vorübergehend unterschreiten.
 
-###### Art. 13
+###### Art. 11 Praktika bei der Kantonspolizei
 
-<sup>1</sup> Angehörige der Stadtpolizei können auf bestimmte Zeit als Praktikanten bei der Kriminalpolizei der Kantonspolizei beschäftigt werden.
+<sup>1</sup> Angehörige der Stadtpolizei können auf bestimmte Zeit als Praktikantinnen oder Praktikanten bei der Kriminalpolizei der Kantonspolizei beschäftigt werden.
 
-<sup>2</sup> Sie unterstehen in den dienstlichen Belangen dem kantonalen Polizeikommando. Für den Schaden, den sie Dritten widerrechtlich zufügen, haftet der Kanton nach Verantwortlichkeitsgesetz.[^7]
+<sup>2</sup> Sie unterstehen in dienstlichen Belangen dem kantonalen Polizeikommando. Für den Schaden, den sie Dritten widerrechtlich zufügen, haftet der Kanton nach dem Verantwortlichkeitsgesetz vom 7. Dezember 1959[^7].
 
-<sup>3</sup> Im übrigen untersteht das Dienstverhältnis der Praktikanten dem städtischen Personalrecht. Die Entlöhnung erfolgt durch die Stadt.
+<sup>3</sup> Im Übrigen untersteht das Dienstverhältnis der Praktikantinnen und Praktikanten dem städtischen Personalrecht.
 
-# (5.) V. Schlussbestimmungen
+# (3.) III. Entschädigungen
 
-###### Art. 14
+# (3.1.) 1. Entschädigung für Unterstützungsleistungen
 
-<sup>1</sup> Diese Vereinbarung kann von jeder Partei unter Beachtung einer zweijährigen Frist auf Ende eines Jahres gekündigt werden, erstmals auf den 31. Dezember 1984.
+###### Art. 12 Unentgeltlichkeit
 
-###### Art. 15
+<sup>1</sup> Die Unterstützung nach Art. 5 dieser Vereinbarung wird unentgeltlich gewährt.
 
-<sup>1</sup> Die Vereinbarung betreffend das Verhältnis zwischen der Kantonspolizei und der Stadtpolizei St.Gallen vom 28. Dezember 1978[^8] wird aufgehoben.
+<sup>2</sup> Vorbehalten bleiben Entschädigungen:
 
-###### Art. 16
+- a) bei interkantonalen Einsätzen. Sie richten sich sachgemäss nach den von den Kantonen vereinbarten Ansätzen[^8];
+- b) die von Dritten bezahlt werden. Sie werden nach Massgabe der eingesetzten Polizeikräfte zwischen Kantonspolizei und Stadtpolizei aufgeteilt.
 
-<sup>1</sup> Diese Vereinbarung wird rückwirkend ab 1. Juli 1980 angewendet.
+# (3.2.) 2. Entschädigung für die übertragenen kantonalen Aufgaben
 
-<sup>2</sup> Die Vergütung für die Durchführung des Verkehrsunterrichts in den städtischen Schulen, die Führung des Bezirksgefängnisses St.Gallen und die Erfüllung der in der Einführungsverordnung zum Bundesgesetz über den Strassenverkehr[^9] übertragenen Aufgaben wird rückwirkend ab 1. Januar 1980 entrichtet.
+###### Art. 13 Jährliche Entschädigung
 
-nGS 39–86
+<sup>1</sup> Die Parteien gehen für die Erfüllung der übertragenen Aufgaben nach Art. 2 dieser Vereinbarung von personellen Ressourcen im Umfang von 6500 Stellenprozenten bei der Stadtpolizei aus. Grundlage ist der Leistungskatalog nach Art. 3 dieser Vereinbarung mit Stand vom 5. September 2013.
+
+<sup>2</sup> Der Kanton leistet der Stadt St.Gallen je 100 Stellenprozent eine jährliche Entschädigung von pauschal Fr. 100 000.–, insgesamt somit Fr. 6 500 000.–.
+
+<sup>3</sup> Die Stadtpolizei behält Bussen-, Gebühren- und andere Erträge ein, die sie aus den übertragenen Aufgaben erzielt. Diese Erträge werden nicht an die Entschädigung angerechnet.
+
+<sup>4</sup> Der Kanton überweist die Entschädigung jeweils bis 30. Juni des laufenden Jahres.
+
+###### Art. 14 Anpassung an die Teuerung
+
+<sup>1</sup> Die Entschädigung nach Art. 13 dieser Vereinbarung beruht auf dem Landesindex der Konsumentenpreise vom Juni 2013 (Basis Dezember 2010)[^9].
+
+<sup>2</sup> Erhöht sich der Landesindex der Konsumentenpreise, Stand Juni, um wenigstens drei Prozent gegenüber dem Ausgangswert oder dem Indexstand bei der letzten Anpassung, wird die Entschädigung auf das Folgejahr dem neuen Indexstand angepasst.
+
+###### Art. 15 Anpassung infolge Änderung der übertragenen kantonalen Aufgaben
+
+<sup>1</sup> Bei Änderung bestehender Zuständigkeiten oder Übertragung neuer Aufgaben nach Art. 3 Abs. 2 dieser Vereinbarung vereinbaren Regierung und Stadtrat die jährliche Entschädigung auf das Budget des Folgejahres hin neu.
+
+###### Art. 16 Abgeltungen aus besonderen Zusammenarbeitsvereinbarungen
+
+<sup>1</sup> Abgeltungen, die aus besonderen Zusammenarbeitsvereinbarungen geleistet werden, insbesondere die Entschädigungen für Schwerverkehrskontrollen gemäss Leistungsvereinbarung mit dem Bund, werden der Stadt St.Gallen zusätzlich zur Entschädigung nach Art. 13 dieser Vereinbarung ausgerichtet.
+
+# (4) IV. Schlussbestimmungen
+
+###### Art. 17 Vollzugsbeginn
+
+<sup>1</sup> Diese Vereinbarung wird rückwirkend ab 1. Januar 2014 angewendet.
+
+<sup>2</sup> Sie ersetzt die Vereinbarung über die Erfüllung polizeilicher Aufgaben auf dem Gebiet der Stadt St.Gallen vom 22. September 1981 mit allen Nachträgen[^10].
+
+###### Art. 18 Überprüfung der Entschädigung
+
+<sup>1</sup> Die Parteien überprüfen wenigstens alle fünf Jahre, nächstmals mit dem Budget 2019, ob die pauschale Entschädigung nach Art. 13 dieser Vereinbarung noch angemessen ist.
+
+<sup>2</sup> Vorbehalten bleibt eine vorzeitige Anpassung der jährlichen Entschädigung nach Art. 15 dieser Vereinbarung.
+
+###### Art. 19 Kündigung
+
+<sup>1</sup> Diese Vereinbarung kann von jeder Partei unter Wahrung einer zweijährigen Frist auf Ende eines Kalenderjahres gekündigt werden, erstmals auf 31. Dezember 2018.
+
+nGS 2015-062
 
 # \* Änderungstabelle - Nach Bestimmung
 
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 39–86 | 22.09.1981 | 01.07.1980 |
-| Ingress | geändert | 19-8 | 09.08.1983 | *keine Angabe* |
-| Art. 9 | geändert | 19-8 | 09.08.1983 | *keine Angabe* |
-| Art. 10 | geändert | 36-70 | 26.06.2001 | *keine Angabe* |
-| Art. 11 | geändert | 44-112 | 27.10.2009 | *keine Angabe* |
+| Erlass | Grunderlass | 2015-062 | 19.05.2015 | 01.01.2014 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
-| 22.09.1981 | 01.07.1980 | Erlass | Grunderlass | 39–86 |
-| 09.08.1983 | *keine Angabe* | Ingress | geändert | 19-8 |
-| 09.08.1983 | *keine Angabe* | Art. 9 | geändert | 19-8 |
-| 26.06.2001 | *keine Angabe* | Art. 10 | geändert | 36-70 |
-| 27.10.2009 | *keine Angabe* | Art. 11 | geändert | 44-112 |
+| 19.05.2015 | 01.01.2014 | Erlass | Grunderlass | 2015-062 |
 
 [^1]: sGS 451.1.
-[^2]: nGS 16–66. In Vollzug ab 1. Juli 1980.
-[^3]: Strassenverkehr, SR 741; EV zum eidg Strassenverkehrsgesetz, sGS 711.1.
-[^4]: Vgl. Art. 8 Abs. 2 der interkantonalen Vereinbarung über die polizeiliche Zusammenarbeit, sGS 451.21; Verwaltungsvereinbarung über die Kosten interkantonaler Polizeieinsätze, AS 1980, 1434.
-[^5]: Vgl. insbesondere Art. 17, 17<sup>bis</sup>, 19, 24 und 25 EV zum eidg Strassenverkehrsgesetz, sGS 711.1; Art. 4 der VV zur eidgenössischen Sprengstoffgesetzgebung, sGS 452.4; Art. 4 der VV zur Gesetzgebung über die Arbeit in Industrie, Gewerbe und Handel, sGS 511.11.
-[^6]: 103,6 Punkte (Basis Dezember 2005).
+[^2]: In Vollzug ab 1. Januar 2014.
+[^3]: sGS 451.1.
+[^4]: sGS 451.1.
+[^5]: Vgl. insbesondere Art. 17, 17bis, 19, 24 und 25 EV zum eidg. Strassenverkehrsgesetz, sGS 711.1; Art. 4 der VV zur eidgenössischen Sprengstoffgesetzgebung, sGS 452.4; Art. 4 der VV zur Gesetzgebung über die Arbeit in Industrie, Gewerbe und Handel, sGS 511.11.
+[^6]: Strassenverkehr SR 741; EV zum eidg Strassenverkehrsgesetz sGS 711.1.
 [^7]: sGS 161.1.
-[^8]: nGS 13–120 (sGS 451.17).
-[^9]: sGS 711.1.
+[^8]: Vgl. Art. 8 Abs. 2 der interkantonalen Vereinbarung über die polizeiliche Zusammenarbeit vom 21. Januar 1976, sGS 451.21; Vereinbarung über die interkantonalen Polizeieinsätze (IKAPOL) vom 6. April 2006.
+[^9]: 99,3 Punkte.
+[^10]: nGS 39–86; 42–18; 44–112.
