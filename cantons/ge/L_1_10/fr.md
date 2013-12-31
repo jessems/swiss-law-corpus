@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 10"
 title: "Loi sur les routes"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/172645/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/172646/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31163"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ Pour le surplus, l’utilisation du réseau routier par les autres modes de tran
 3 Les lignes de transports publics à fréquence élevée font, en principe, partie du réseau primaire ou secondaire.
 Art. 3C (27) Compétences
 Le Conseil d’Etat édicte les dispositions d’exécution et établit la carte de la hiérarchie du réseau routier. La carte est réexaminée tous les quatre ans et, au besoin, remaniée. La carte
-fait l’objet d’un rapport au Grand Conseil, qui peut formuler ses recommandations par voie de résolution dans un délai de six mois.
+fait l’objet d’un rapport au Grand Conseil,qui peut formuler ses recommandations par voie de résolution dans un délai de six mois.
 
 Section 2B (27) Classification administrative et désaffectation des voies publiques
 Art. 4 (27) Classification administrative
@@ -193,9 +193,9 @@ commune.
 2 Les dispositions de l’article 7 sont réservées. (8)
 Art. 23 Dépenses
 Les dépenses résultant des travaux et de l’acquisition des terrains nécessaires sont à la charge des communes.
-Art. 24 Subsides de l’Etat
-Lorsque l’ouvrage envisagé présente un intérêt général suffisant, le Conseil d’Etat peut proposer au Grand Conseil de subventionner les travaux, si la situation financière de la
-commune intéressée ne lui permet pas d’en assumer la charge complète.
+Art. 24(38) Subventions d'investissement
+Lorsque l'ouvrage envisagé présente un intérêt général suffisant, le Conseil d'Etat peut proposer au Grand Conseil l'octroi de subventions d'investissement, si la situation financière de
+la commune intéressée ne lui permet pas d'en assumer la charge complète.
 Art. 25 Entretien
 1 L’exécution des travaux d’entretien des voies publiques communales incombe aux communes.
 2 L’entretien des voies publiques communales comprend la mise en état des chaussées et de leurs dépendances, l’entretien des ouvrages d’art et le nettoiement de la chaussée.
@@ -341,9 +341,9 @@ Section 6 Dispositions diverses
 Art. 50 Vente de chemin
 Sauf disposition légale contraire, aucun chemin privé ne peut être vendu ou aliéné séparément de la ou des propriétés qu’il dessert; réciproquement, aucune parcelle ne peut être
 vendue ou aliénée sans le chemin ou la partie de chemin qui en dépend ou sans être assuré d’un autre accès à la voie publique.
+
 Art. 51 Trottoirs et ouvrages d’écoulement
 En ce qui concerne les chemins existants, l’autorité communale est compétente pour ordonner l’établissement de trottoirs et d’ouvrages pour l’écoulement des eaux pluviales. Dans ce
-
 cas, les frais sont répartis conformément aux articles 42 et 43.
 Art. 52 Lois et règlements applicables
 1 Les lois et règlements sur la propreté, la salubrité et la sécurité publiques, ainsi que sur la circulation, sont applicables aux chemins privés soumis aux dispositions du présent
@@ -427,7 +427,6 @@ les frais qui en résultent sont entièrement à la charge des bénéficiaires d
 si le déplacement a lieu moins de 10 ans après l’établissement des ouvrages existants.
 
 Section 2 Protection des voies publiques
-
 § 1 Dispositions générales
 Art. 63 Interdiction générale
 1 Il est interdit de porter atteinte aux voies publiques et à leurs parties intégrantes et accessoires tels que talus, murs, arbres, clôtures, fossés, aqueducs, conduites, indicateurs,
@@ -506,8 +505,8 @@ Art. 81 Surveillance et accès
 ordonnances de l’autorité compétente. (16)
 2 Ils sont tenus de faciliter l’exercice de leur mandat aux agents chargés de l’application de la loi et de ses règlements; ils doivent répondre sans délai à toute demande de
 renseignement.
-Art. 82 Travaux d’office
 
+Art. 82 Travaux d’office
 1 En cas d’urgence, les mesures qui n’ont pas été exécutées dans les 24 heures qui suivent la notification sont entreprises d’office.
 2 Toutefois, en cas de dommage imminent, l’autorité compétente peut prendre immédiatement les mesures nécessaires. Elle en informe les intéressés dans les délais les plus courts.
 3 Dans les autres cas, si le délai d’exécution est expiré sans résultat, il n’est procédé d’office aux mesures ordonnées qu’à l’échéance d’un nouveau délai de 5 jours au moins, imparti
@@ -584,8 +583,8 @@ Art. 99 Clause abrogatoire
 Sont abrogés :
 a) la loi générale, du 15 juin 1895, sur les routes, la voirie et les cours d’eau (et son annexe);
 b) les articles 30 et 32 de la loi, du 9 mars 1929, sur l’extension des voies de communication et l’aménagement des quartiers ou localités;
-c) la loi du 26 octobre 1954 concernant la classification des routes communales principales;
 
+c) la loi du 26 octobre 1954 concernant la classification des routes communales principales;
 d) les annexes à la loi sur les routes. (7)
 
 RSG
@@ -681,6 +680,7 @@ Entrée en vigueur
 22.09.2011
 15.05.2012
 03.09.2012
+04.10.2013
 
 01.01.2009
 18.05.2010
@@ -689,6 +689,7 @@ Entrée en vigueur
 27.09.2011
 15.05.2012
 03.09.2012
+01.01.2014
 
 Modifications et commentaires :
 1. a. : 93-95
@@ -737,3 +738,4 @@ c. ad 4/2, 96/2 : pour consultation, s’adresser au département des constructi
 35. n.t. : rectification selon 216A/3a, B 1 01 (13/2, 46/2, 68/2)
 36. n.t. : rectification selon 7C/1, B 2 05 (13/2, 46/2, 68/2)
 37. n.t. : rectification selon 7C/1, B 2 05 (5/2, 28/2a, 75, 90/2)
+38. n.t. : 24
