@@ -3,104 +3,96 @@ jurisdiction: "BL"
 number: "341.11"
 title: "Verordnung zum Gesetz über die Motorfahrzeugsteuer"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/9749/de"
+version: "2014-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/341.11/versions/1841/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2726"
-format: "pdf"
+format: "lexwork"
 ---
 
-1
-
 341.11
 
-Verordnung1
-zum Gesetz über die Verkehrsabgaben
-Vom 7. Dezember 1993
+Verordnung<br>zum Gesetz über die Motorfahrzeugsteuer
 
-2
+Vom 21.01.2014 (Stand 01.01.2014)
 
-341.11
+Der Regierungsrat des Kantons Basel-Landschaft,
 
-a.
-b.
+gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1],
 
-die Eidgenossenschaft;
-die Halter und Halterinnen von Fahrzeugen mit CD-, CC- oder AT-Kontrollschildern gemäss Artikel 86 der Verordnung vom 27. Oktober 19761 über die
-Zulassung von Personen und Fahrzeugen zum Strassenverkehr (VZV);
-die Konsularbeamten und -angestellten mit blauem Identitätsausweis des
-Protokolldienstes für höchstens zwei Fahrzeuge, sofern ihr Staat Gegenrecht
-hält;
-Halter und Halterinnen von Fahrzeugen, die ausschliesslich der Feuerwehr
-oder dem Zivilschutz dienen;
-die privaten und öffentlichen Unternehmungen für vom Bund konzessionierte
-Kursfahrzeuge des öffentlichen Verkehrs (Automobilkonzession I), die ausschliesslich dem öffentlichen Verkehr dienen.
-
-c.
-
-d.
-GS 31.495
-e.
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 3 Absatz 2 und
-§ 15 Absatz 2 des Gesetzes vom 25. Juni 19812 über die Verkehrsabgaben,
 beschliesst:
-§1
-Berechnungsgrundsätze der Verkehrssteuer
-1
-Die tägliche Verkehrssteuer wird anhand der Jahressteuer sowie von 365 Tagen
-berechnet.
-2
-Die Verkehrssteuer wird auf ganze Franken ab- oder aufgerundet.
-3
-Für den Zeitraum vom 27. Dezember bis einschliesslich 5. Januar wird die Verkehrssteuer bei Ausserverkehrssetzungen von Fahrzeugen weder erhoben noch
-zurückerstattet.
-§2
-Halbjährliche Bezahlung der Verkehrssteuer
-1
-Die Verkehrssteuer kann auf Gesuch hin für schwere Motorwagen und deren
-Anhänger halbjährlich entrichtet werden.
-2
-Gesuche um halbjährliche Zahlungsweise werden in der Regel nur bewilligt,
-wenn den bisherigen Verpflichtungen ohne Verzug nachgekommen wurde.
-3
-Jede der beiden Zahlungen wird mit einem Zuschlag von 10 Franken belastet.
 
-§5
-Teilweise Befreiung von der Verkehrssteuer
-Vom Bund konzessionierte Kursfahrzeuge des öffentlichen Verkehrs (Automobilkonzession I), mit denen konzessionierte und private Fahrten ausgeführt werden,
-sind zu 90% von der Verkehrssteuer befreit.
-§ 5a2
-Besteuerung von Anhängern
-Die Verkehrssteuern für Anhänger werden bis zum 31. Dezember 2004 bis zu
-einem Gesamtgewicht von 18 Tonnen erhoben.
-§6
-Aufhebung bisherigen Rechts
-Die Regierungsratsverordnung vom 18. September 19843 zum Gesetz über die
-Verkehrsabgaben wird aufgehoben.
-§7
-Inkrafttreten
-Diese Regierungsratsverordnung tritt am 1. Januar 1994 in Kraft.
+###### § 1 Bezahlung der Motorfahrzeugsteuer
 
-§3
-Rückerstattung der Verkehrssteuer
-Rückerstattungen ins Ausland oder per Post innerhalb des Kantons werden nur
-bei Beträgen ab 20 Franken vorgenommen. Beträge unter 20 Franken werden
-ohne Verzinsung gutgeschrieben.
-§4
-Befreiung von der Verkehrssteuer
-Keine Verkehrssteuer haben zu entrichten:
+<sup>1</sup> In begründeten Fällen kann die Bezahlung der Motorfahrzeugsteuer für Fahrzeuge gemäss § 7 Absatz 1 Buchstaben e und f des Gesetzes über die Motorfahrzeugsteuer und deren Anhänger ausnahmsweise in halbjährlichen Raten bewilligt werden.
 
-1
-2
+<sup>2</sup> Pro Rate ist ein Zuschlag von CHF 15 zu entrichten.
 
-Fassung vom 19. Dezember 2000 (GS 33.1495), in Kraft seit 1. Januar 2001.
-GS 27.762, SGS 341
+<sup>3</sup> Gesuche um halbjährliche Ratenzahlung werden in der Regel bewilligt, wenn den bisherigen Verpflichtungen ohne Verzug nachgekommen wurde.
 
-66 - 1.1.2001
+<sup>4</sup> Für den Zeitraum vom 27. Dezember bis einschliesslich 5. Januar wird die Motorfahrzeugsteuer bei Ausserverkehrssetzungen von Fahrzeugen weder erhoben noch zurückerstattet.
 
-1
-2
-3
+###### § 2 Berechnungsgrundsätze der Motorfahrzeugsteuer
 
-SR 741.51
-Fassung vom 19. Dezember 2000 (GS 33.1495), in Kraft seit 1. Januar 2001.
-GS 28.662, SGS 341.11
+<sup>1</sup> Die Motorfahrzeugsteuer für ein angebrochenes Jahr wird pro Tag berechnet.
+
+<sup>2</sup> Der Tagessteuersatz beträgt 1/365 der Jahressteuer.
+
+<sup>3</sup> Die Motorfahrzeugsteuer wird auf ganze Franken ab- oder aufgerundet.
+
+###### § 3 Steuerermässigungen für Personenwagen
+
+<sup>1</sup> Für Personenwagen mit weniger als 120 g CO2-Ausstoss je Kilometer werden folgende Steuerermässigungen gewährt, wobei die jährliche Verkehrssteuer in jedem Fall mindestens CHF 60 beträgt:
+
+- a. 119 bis 110 g CO2 je Kilometer CHF 150;
+- b. weniger als 110 g CO2 je Kilometer CHF 300.
+
+###### § 4 Steuerzuschläge für Personenwagen
+
+<sup>1</sup> Für Personenwagen mit mehr als 139 g CO2-Ausstoss je Kilometer werden folgende Steuerzuschläge erhoben:
+
+- a. 140 bis 159 g CO2 je Kilometer CHF 75;
+- b. 160 bis 179 g CO2 je Kilometer CHF 150;
+- c. über 179 g CO2 je Kilometer CHF 300.
+
+###### § 5 Steuerermässigung für Lastwagen und Sattelschlepper
+
+<sup>1</sup> Für Lastwagen und Sattelschlepper mit EURO6-Abgasnorm und besser wird eine Steuerermässigung von 25% gewährt.
+
+###### § 6 Steuerzuschläge für Lastwagen und Sattelschlepper
+
+<sup>1</sup> Für Lastwagen und Sattelschlepper, welche nicht mindestens die EURO3-Abgasnorm erfüllen, wird ein Steuerzuschlag von 25% erhoben.
+
+###### § 7 Rückerstattung der Motorfahrzeugsteuer
+
+<sup>1</sup> Rückerstattungen der Motorfahrzeugsteuer werden nur bei Beträgen ab CHF 30 vorgenommen. Beträge unter CHF 30 werden ohne Verzinsung gutgeschrieben.
+
+###### § 8 Befreiung von der Motorfahrzeugsteuer
+
+<sup>1</sup> Keine Motorfahrzeugsteuer haben zu entrichten:
+
+- a. der Bund;
+- b. die Halter und Halterinnen von Fahrzeugen mit CD-, CC- oder AT-Kontrollschildern gemäss Art. 86 der Verordnung vom 27. Oktober 1976[^2] über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr (VZV);
+- c. die Konsularbeamten und Konsularangestellten mit blauem Identitätsausweis des Protokolldienstes für höchstens 2 Fahrzeuge, sofern ihr Staat Gegenrecht hält;
+- d. Halter und Halterinnen von Fahrzeugen, die ausschliesslich der Feuerwehr oder dem Zivilschutz dienen;
+- e. die privaten und öffentlichen Unternehmungen für vom Bund konzessionierte Kursfahrzeuge des öffentlichen Verkehrs (Automobilkonzession I), die ausschliesslich dem öffentlichen Verkehr dienen.
+
+###### § 9 Teilweise Befreiung von der Motorfahrzeugsteuer
+
+<sup>1</sup> Vom Bund konzessionierte Kursfahrzeuge des öffentlichen Verkehrs (Automobilkonzession I), mit denen konzessionierte und private Fahrten ausgeführt werden, sind zu 90% von der Motorfahrzeugsteuer befreit.
+
+GS 2014.007
+
+# Änderungstabelle - Nach Beschlussdatum
+
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 21.01.2014 | 01.01.2014 | Erlass | Erstfassung | GS 2014.007 |
+
+# Änderungstabelle - Nach Paragraf
+
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 21.01.2014 | 01.01.2014 | Erstfassung | GS 2014.007 |
+
+[^1]: GS 29.276, SGS 100
+[^2]: SR 741.51
