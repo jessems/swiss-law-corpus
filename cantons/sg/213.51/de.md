@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "213.51"
 title: "Gesetz über den Lohn der Volksschullehrer"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/76666/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/76669/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15348"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Gesetz
 über den Lohn der Volksschullehrer
-vom 30. November 1971 (Stand 1. Januar 2013)
+vom 30. November 1971 (Stand 1. Januar 2014)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrates vom 24. März 19711 Kenntnis genommen und
@@ -35,10 +35,8 @@ Art. 2*
 Lohn
 a) Lehrer und Kindergärtnerinnen
 
+Die Träger der öffentlichen Volksschule richten den wählbaren Lehrern und Kindergärtnerinnen jährlich folgenden Lohn aus:
 1
-
-Die Träger der öffentlichen Volksschule richten den wählbaren Lehrern und
-Kindergärtnerinnen jährlich folgenden Lohn aus:
 
 1
 2
@@ -60,6 +58,11 @@ Kindergärtne- Primarlehrer
 rinnen Fr.
 sowie Arbeitsund Hauswirtschaftslehrerinnen Fr.
 
+Schulische
+Heilpädagogen
+ohne Lehrdiplom für Regelklassen
+oder Kindergarten Fr.
+
 A1
 A2
 A3
@@ -80,6 +83,14 @@ C5
 C6
 C7
 C8
+C9
+C 10
+D1
+D2
+D3
+D4
+D5
+D6
 
 48 732.15
 50 682.15
@@ -101,8 +112,7 @@ C8
 73 586.65
 73 586.65
 73 586.65
-
-2
+73 586.65
 
 60 428.30
 63 352.70
@@ -124,71 +134,29 @@ C8
 92 592.45
 92 592.45
 92 592.45
+92 592.45
 
-Schulische
-OberstufenlehHeilpädagogen rer sowie Schuohne Lehrdilische Heilpäplom für Redagogen mit
-gelklassen oder Lehrdiplom
-Kindergarten für RegelklasFr.
-sen oder Kindergarten Fr.
 67 251.40
-76 706.20
 69 687.95
-80 019.50
 72 124.55
-83 332.85
 72 124.55
-83 332.85
 76 023.25
-86 743.75
 79 921.90
-90 155.95
 83 820.65
-93 566.85
 87 719.40
-96 979.05
 91 618.15
-96 979.05
 91 618.15
-96 979.05
 91 618.15
-96 979.05
 91 618.15
 94 054.65
-100 194.80
 96 491.20
-103 410.60
 98 927.70
-106 627.60
 101 364.30
-109 843.40
 103 800.90
-113 060.45
 103 800.90
-113 060.45
 103 800.90
-113 060.45
 103 800.90
-113 060.45
-
-213.51
-Klasse/Stufe
-
-Kindergärtne- Primarlehrer
-rinnen Fr.
-sowie Arbeitsund Hauswirtschaftslehrerinnen Fr.
-
-C9
-C 10
-D1
-D2
-D3
-D4
-D5
-D6
-
-73 586.65
-
-92 592.45
+103 800.90
 
 74 561.05
 75 535.45
@@ -204,28 +172,48 @@ D6
 97 660.65
 98 635.10
 
-Art. 2bis*
-
-Schulische
-OberstufenlehHeilpädagogen rer sowie Schuohne Lehrdilische Heilpäplom für Redagogen mit
-gelklassen oder Lehrdiplom
-Kindergarten für RegelklasFr.
-sen oder Kindergarten Fr.
-103 800.90
-113 060.45
-113 060.45
 104 775.20
-113 547.05
 105 749.55
-114 034.85
 106 725.20
-114 522.65
 107 699.55
+
+2
+
+Oberstufenlehrer sowie
+Schulische
+Heilpädagogen
+mit Lehrdiplom für Regelklassen
+oder Kindergarten Fr.
+76 706.20
+80 019.50
+83 332.85
+83 332.85
+86 743.75
+90 155.95
+93 566.85
+96 979.05
+96 979.05
+96 979.05
+96 979.05
+100 194.80
+103 410.60
+106 627.60
+109 843.40
+113 060.45
+113 060.45
+113 060.45
+113 060.45
+113 060.45
+113 060.45
+113 547.05
+114 034.85
+114 522.65
 115 009.20
 
-b) Fachlehrkräfte für Therapien und Stützunterricht
+213.51
+Art. 2bis*
 
-1
+b) Fachlehrkräfte für Therapien und Stützunterricht
 
 Der Lohn für Primarlehrer sowie Arbeits- und Hauswirtschaftslehrerinnen wird
 ausbezahlt:
@@ -233,7 +221,7 @@ a) den Fachlehrkräften für Deutschunterricht für Fremdsprachige;
 b) den Fachlehrkräften für Nachhilfe- und Stützunterricht;
 c) den Legasthenietherapeutinnen;
 d) den Hilfslogopädinnen.
-2
+1
 
 Der Lohn für Schulische Heilpädagogen ohne Lehrdiplom für Regelklassen oder
 Kindergarten wird ausbezahlt:
@@ -242,7 +230,7 @@ Kindergarten wird ausbezahlt:
 Kindergarten;
 3. den Fachlehrkräften für Psychomotorik ohne Lehrdiplom für Regelklassen
 oder Kindergarten.
-3
+2
 
 Der Lohn für Schulische Heilpädagogen mit Lehrdiplom für Regelklassen oder
 Kindergarten wird ausbezahlt:
@@ -250,10 +238,8 @@ a) den Logopädinnen mit Lehrdiplom für Regelklassen oder Kindergarten;
 b) den Fachlehrkräften für Rhythmik mit Lehrdiplom für Regelklassen oder Kindergarten;
 c) den Fachlehrkräften für Psychomotorik mit Lehrdiplom für Regelklassen oder
 Kindergarten.
-
 3
 
-213.51
 4
 
 Voraussetzung ist ein anerkanntes Diplom.
@@ -262,22 +248,25 @@ Art. 2ter*
 
 Anfangseinstufung
 
-1
-
 Die Anfangseinstufung erfolgt:
 a) in die Klasse A 1;
 b) unter Anrechnung von früherer Berufstätigkeit oder Kindererziehung in der
 Familie auf eine höhere Stufe oder in eine höhere Klasse.
-2
+1
 
 Die Regierung kann durch Verordnung für Primarlehrer den Lohn der Klasse A1
 und A2 bis höchstens zum Betrag des Lohns der Klasse A3 erhöhen, soweit und
 solange es die Gewinnung wahlfähiger Lehrer und Kindergärtnerinnen erfordert.
 Sie hört die Schulgemeinden vorgängig an.
-3
+2
 
 Macht die Regierung eine Lohnerhöhung nach Abs. 2 dieser Bestimmung rückgängig, werden im Rahmen bestehender Arbeitsverhältnisse aus diesem Anlass
 keine Löhne gesenkt.
+3
+
+3
+
+213.51
 Art. 2quater* Lohn in der Klasse
 a) allgemein
 1
@@ -286,42 +275,42 @@ Der Lehrer wird im folgenden Jahr auf der nächsten Stufe der Klasse entlöhnt.
 
 Art. 2quinquies* b) besondere Fälle
 1. Ausrichten einer besonderen Leistungsprämie
-1
-
 Erbringt der Lehrer aussergewöhnliche Leistungen, kann ihm eine besondere
 Leistungsprämie ausgerichtet werden.
+1
+
 Art. 2sexies*
 
 2. Aussetzen des Stufenanstiegs oder Rückstufung
 
-1
-
 Erbringt der Lehrer ungenügende Leistungen, kann er im folgenden Jahr auf der
 gleichen oder auf der nächsttieferen Stufe entlöhnt werden.
-Art. 2septies* Beförderung in die nächste Klasse
 1
+
+Art. 2septies*
+
+Beförderung in die nächste Klasse
 
 Wird der Lehrer auf der höchsten Stufe der Klasse entlöhnt und erbringt er gute
 Leistungen, wird er im folgenden Jahr auf der tiefsten Stufe der nächsten Klasse
 entlöhnt.
+1
+
 2
 
 Der Schulrat beurteilt die Leistung.
 
 Art. 2octies*
-1
 
 Vorschriften der Regierung
 
 Die Regierung regelt durch Verordnung:
 a) die Anrechnung früherer Tätigkeit bei der Anfangseinstufung;
-
-4
-
-213.51
 b) die Höhe und das Verfahren für das Ausrichten einer besonderen Leistungsprämie;
 c) das Verfahren für das Aussetzen des Stufenanstiegs oder die Rückstufung;
 d) das Verfahren für die Beförderung in die nächste Klasse.
+1
+
 Art. 2novies*
 
 …
@@ -330,33 +319,35 @@ Art. 3*
 
 Besondere Lohneinstufungen
 
+Die Regierung regelt durch Verordnung die Lohneinstufung von Fachlehrern und
+von nicht wählbaren Lehrern.
 1
 
-Die Regierung regelt durch Verordnung die Lohneinstufung von Fachlehrern
-und von nicht wählbaren Lehrern.
 Art. 3bis*
 
 Wegentschädigung
 
+Lehrer, die in verschiedenen Schulgemeinden unterrichten, erhalten eine Wegentschädigung.
 1
 
-Lehrer, die in verschiedenen Schulgemeinden unterrichten, erhalten eine Wegentschädigung.
 2
+
+4
 
 Die Regierung regelt durch Verordnung die Ansätze.*
 
+213.51
 Art. 3ter*
 
 13. Monatslohn
 
+Ein Zwölftel des jährlichen Lohns gemäss Art. 2 Abs. 1 wird zusätzlich als 13. Monatslohn ausgerichtet.
 1
-
-Ein Zwölftel des jährlichen Lohns gemäss Art. 2 Abs. 1 wird zusätzlich als
-13. Monatslohn ausgerichtet.
-2
 
 Der 13. Monatslohn wird gesamthaft im Monat Dezember oder je zur Hälfte in
 den Monaten Juni und Dezember ausbezahlt.
+2
+
 Art. 4*
 
 …
@@ -365,13 +356,13 @@ Art. 4bis*
 
 Klassenlehrer-Zulage
 
-1
-
 Je Schulklasse wird ein Dreissigstel des Jahreslohns in Klasse/Stufe B1 mit
 13. Monatslohn als Klassenlehrer-Zulage ausgerichtet.
-2
+1
 
 Der Schulrat beschliesst die Verteilung, wenn mehrere Personen die Verantwortung für die Schulklasse tragen.
+2
+
 Art. 5*
 
 Lohnzulage
@@ -381,26 +372,18 @@ a) Lehrer mit mehr als drei Klassen: Fr. 3948.–
 b) Primarlehrer mit drei Klassen und wenigstens 16 Schülern: Fr. 2632.20
 1
 
-5
-
-Ausgeglichener Indexstand vom November 1982 mit 125,1 Punkten (Basis September 1977
-= 100 Indexpunkte).
-
-5
-
-213.51
-2
-
 Lehrer, die durch eine hohe Schülerzahl oder aus anderen Gründen übermässig
 belastet sind, können hiefür angemessen entschädigt werden. Die Regierung erlässt durch Verordnung nähere Vorschriften.*
+2
+
 Art. 6*
 
 Sozialzulagen
 a) Familienzulage
 
+Für die Familienzulagen gelten sachgemäss die Vorschriften für das Staatspersonal.6
 1
 
-Für die Familienzulagen gelten sachgemäss die Vorschriften für das Staatspersonal.6
 2
 
 Das zuständige Departement erlässt Richtlinien.
@@ -409,19 +392,30 @@ Art. 7
 
 b) Kinderzulage
 
-1
-
 Für jedes nichterwerbende Kind unter 18 Jahren, für dessen Unterhalt der Lehrer
 aufkommt, wird eine jährliche Kinderzulage in gleicher Höhe wie dem Staatspersonal ausbezahlt.7*
-2
+1
 
+5
+6
+7
+
+Ausgeglichener Indexstand vom November 1982 mit 125,1 Punkten (Basis September 1977 =
+100 Indexpunkte).
+Art. 29 BesV, sGS 143.2.
+Art 30 BesV, sGS 143.2.
+
+5
+
+213.51
 Für Kinder, die in Ausbildung stehen oder wegen Invalidität nicht mehr als zur
 Hälfte erwerbsfähig sind, erhöht sich die Altersgrenze bis zum zurückgelegten
-20. Altersjahr. Der Schulrat kann Kinderzulagen auch nach Vollendung des
-20. Altersjahres gewähren.
+20. Altersjahr. Der Schulrat kann Kinderzulagen auch nach Vollendung des 20. Altersjahres gewähren.
+2
+
 3
 
-Im übrigen findet das Gesetz über die Kinderzulagen 8 Anwendung.
+Im übrigen findet das Gesetz über die Kinderzulagen8 Anwendung.
 
 Art. 8*
 
@@ -431,71 +425,65 @@ Art. 9*
 
 d) Geburtszulage
 
-1
-
 Bei der Geburt eines Kindes wird eine Zulage in gleicher Höhe wie dem Staatspersonal ausgerichtet.9*
-2
+1
 
 Eine Lehrerin hat Anspruch auf die Geburtszulage, wenn das Arbeitsverhältnis
 nach der Geburt weitergeführt wird. Er entfällt soweit der Ehemann eine Geburtszulage beanspruchen kann.
+2
 
-6
-7
-8
-9
-
-6
-
-Art. 29 BesV, sGS 143.2.
-Art 30 BesV, sGS 143.2.
-sGS 371.1.
-Art. 34 ff. VStD, sGS 143.20.
-
-213.51
 Art. 10*
 
 Treueprämien
 
+Die Träger der öffentlichen Primar- und Sekundarschulen sind verpflichtet, ihren
+Lehrern bei guter, pflichtgetreuer Arbeitsleistung nach Vollendung des 10. und des
+20. Arbeitsjahres im Kanton den Betrag eines halben Monatslohnes gemäss Art. 2
+und 5 dieses Gesetzes auszurichten.
 1
-
-Die Träger der öffentlichen Primar- und Sekundarschulen sind verpflichtet, ihren Lehrern bei guter, pflichtgetreuer Arbeitsleistung nach Vollendung des
-10. und des 20. Arbeitsjahres im Kanton den Betrag eines halben Monatslohnes
-gemäss Art. 2 und 5 dieses Gesetzes auszurichten.
-2
 
 Die Treueprämie wird anteilmässig ausgerichtet, wenn der Lehrer nach mindestens 15-jähriger10 Tätigkeit alters- oder invaliditätshalber, durch Tod oder wegen
 unverschuldeter Entlassung aus dem Schuldienst ausscheidet. Die Arbeitsleistung
-in einem verlängerten Arbeitsverhältnis nach Art. 74 Abs. 2 des Volksschulgesetzes vom 13. Januar 198311 wird bei der Berechnung der Arbeitsjahre nicht mitgezählt.
-3
+in einem verlängerten Arbeitsverhältnis nach Art. 74 Abs. 2 des Volksschulgesetzes
+vom 13. Januar 198311 wird bei der Berechnung der Arbeitsjahre nicht mitgezählt.
+2
 
 Der Schulrat kann anstelle der Treueprämie einen bezahlten Urlaub gewähren,
 wenn eine einwandfreie Stellvertretung gewährleistet ist.
+3
+
 Art. 10bis*
 
-Versicherungspflicht
-a) Pensionsversicherung
+…
 
-1
-
-Der gewählte Lehrer hat sich der kantonalen Lehrerversicherungskasse anzuschliessen.
-2
-
-Die Regierung erlässt durch Verordnung Vorschriften über die kantonale Lehrerversicherungskasse, insbesondere über die vermögensrechtlichen Ansprüche
-bei Rücktritt, unverschuldeter Nichtwiederwahl und Entlassung.*
 Art. 10ter*
 
 b) Unfallversicherung
 
+Die Schulgemeinde versichert die Lehrer gegen Betriebs- und Nichtbetriebsunfälle.
 1
 
-Die Schulgemeinde versichert die Lehrer gegen Betriebs- und Nichtbetriebsunfälle.
+8
+9
+10
+11
+
+6
+
+sGS 371.1.
+Art. 34 ff. VStD, sGS 143.20.
+Praxis: 10-jährige; vgl. für das Staatspersonal Art. 39 Abs. 3 VStD, sGS 143.20, in der Fassung
+gemäss IV. Nachtrag vom 29. Juni 2004, nGS 39–102.
+sGS 213.1.
+
+213.51
 2
 
 Sie übernimmt die Prämien für die Versicherung gegen Betriebsunfälle.
 
+Sie kann die Prämien für die Versicherung gegen Nichtbetriebsunfälle übernehmen.
 3
 
-Sie kann die Prämien für die Versicherung gegen Nichtbetriebsunfälle übernehmen.
 Art. 11*
 
 …
@@ -508,23 +496,13 @@ Art. 11ter*
 
 …
 
-10
-11
-
-Praxis: 10-jährige; vgl. für das Staatspersonal Art. 39 Abs. 3 VStD, sGS 143.20, in der Fassung
-gemäss IV. Nachtrag vom 29. Juni 2004, nGS 39–102.
-sGS 213.1.
-
-7
-
-213.51
 Art. 11quater* …
 Art. 11quinquies* Lohnfortzahlung
-1
-
 Für die Lohnfortzahlung bei Arbeitsunfähigkeit wegen Krankheit oder Unfall,
 Mutterschaft, Dienstleistung in Armee, Zivilschutz und Feuerwehr sowie Leistung
 von zivilem Ersatzdienst wird das Personalgesetz vom 25. Januar 201112 sachgemäss angewendet.
+1
+
 Art. 12*
 
 …
@@ -542,111 +520,111 @@ Art. 14bis*
 Urlaub
 a) öffentliches Amt
 
-1
-
 Für die Ausübung eines öffentlichen Amtes gewährt der Schulrat jährlich bis 15
 Tage bezahlten Urlaub.
+1
+
 Art. 14ter*
 
 b) Bildung
 
-1
-
 Gewählte Lehrer13 haben nach fünfjähriger Tätigkeit in der betreffenden Schulgemeinde Anspruch auf bezahlten Bildungsurlaub von höchstens einem halben Semester, wenn sie wenigstens fünfzehn Jahre, und von einem weiteren halben Semester, wenn sie wenigstens fünfundzwanzig Jahre an einer öffentlichen Volksschule im Kanton unterrichtet haben.*
-2
-
-Der Anspruch ist spätestens zu Beginn des Schuljahres geltend zu machen, in
-dem der Lehrer das 55. Altersjahr erfüllt.*
-3
-
-Der Schulrat kann bei Erfüllung der erwähnten Bedingungen einen Bildungsurlaub oder die Aktivitäten während eines Bildungsurlaubes anordnen. Das zuständige Departement14 erlässt Richtlinien.*
+1
 
 12
 13
-14
-
-8
 
 sGS 143.1.
 Art. 64 ff. VSG, sGS 213.1.
-Erziehungsdepartement; Art. 23 Bst. a GeschR, sGS 141.3.
+
+7
 
 213.51
-Art. 14quater* c) übrige Fälle
-1
-
-Muss der Dienst aus anderen Gründen als Krankheit, Unfall, Schwangerschaft
-und Niederkunft, Militär- und Zivildienst oder Ausübung eines öffentlichen Amtes ausgesetzt werden und können dazu nicht die Schulferien benützt werden, so
-ist beim Schulrat um Urlaub nachzusuchen.
+Der Anspruch ist spätestens zu Beginn des Schuljahres geltend zu machen, in
+dem der Lehrer das 55. Altersjahr erfüllt.*
 2
+
+Der Schulrat kann bei Erfüllung der erwähnten Bedingungen einen Bildungsurlaub oder die Aktivitäten während eines Bildungsurlaubes anordnen. Das zuständige Departement14 erlässt Richtlinien.*
+3
+
+Art. 14quater* c) übrige Fälle
+Muss der Dienst aus anderen Gründen als Krankheit, Unfall, Schwangerschaft
+und Niederkunft, Militär- und Zivildienst oder Ausübung eines öffentlichen Amtes
+ausgesetzt werden und können dazu nicht die Schulferien benützt werden, so ist
+beim Schulrat um Urlaub nachzusuchen.
+1
 
 Der Schulrat beschliesst über Gewährung und Dauer. Besoldeter Urlaub wird nur
 ausnahmsweise gewährt.
+2
+
 Art. 15*
 
 Lohnnachgenuss
 
-1
-
 Stirbt ein Lehrer vor dem Übertritt in den Ruhestand, so wird der zuletzt bezogene Lohn den Hinterlassenen, für deren Unterhalt der Verstorbene bis zu seinem
 Tod ganz oder teilweise aufgekommen ist, für den Sterbemonat und für zwei weitere Monate ausgerichtet.
-2
+1
 
 Als Hinterlassene gelten der Ehegatte, die Kinder, die Eltern, die Enkel und die
 Geschwister des Verstorbenen.
-3
+2
 
 Sind keine bezugsberechtigten Hinterlassenen vorhanden, so wird der Lohn nur
 für den Sterbemonat ausgerichtet.
+3
+
 Art. 16*
 
 Pflichtpensum
 
-1
-
 Die Ansätze gemäss Art. 2 und 5 dieses Gesetzes entsprechen der Zahl der
 Pflichtlektionen für Lehrer mit vollem Lehrpensum. Für Arbeits- und Hauswirtschaftslehrerinnen entsprechen sie der Höchstzahl der Pflichtlektionen.
-2
+1
 
 Lehrer, die zu Beginn des Schuljahres das 55. Altersjahr erfüllt haben, werden bei
 gleichem Lohn um zwei Lektionen je Woche entlastet. Lehrer, die zu Beginn des
 Schuljahres das 60. Altersjahr erfüllt haben, werden bei gleicher Entlöhnung um
 drei Lektionen je Woche entlastet.
-3
+2
 
 Erreichen Arbeits- und Hauswirtschaftslehrerinnen sowie Lehrbeauftragte die
 Höchstzahl der Pflichtlektionen nicht, so wird der Lohn anteilmässig gekürzt.
+3
+
+14
+
+8
+
+Erziehungsdepartement; Art. 23 Bst. a GeschR, sGS 141.3.
+
+213.51
 Art. 16bis*
 
 Überstunden
 a) allgemein
 
-1
-
 Überstunden werden entschädigt, wenn sie nicht innert dreier Schuljahre durch
 Unterschreiten des Pflichtpensums ausgeglichen werden.
+1
+
+Als Überstunden gelten Lektionen, die auf Anordnung oder mit Zustimmung des
+Schulrates über das Pflichtpensum hinaus erteilt werden.
 2
 
-Als Überstunden gelten Lektionen, die auf Anordnung oder mit Zustimmung
-des Schulrates über das Pflichtpensum hinaus erteilt werden.
-
-9
-
-213.51
 Art. 16ter*
 
 b) für Lehrer
 
-1
-
 Als Entschädigung wird bei Daueraufträgen ein Dreissigstel der Ansätze nach
 Art. 2 und 5 dieses Gesetzes je zusätzlich geleistete Jahreswochenlektion ausgerichtet. Zur Entschädigung von Einzelstunden wird dieser Betrag durch 40 geteilt.
-Art. 16quater* c) für Kindergärtnerinnen
 1
 
+Art. 16quater* c) für Kindergärtnerinnen
 Als Entschädigung wird bei Daueraufträgen ein Vierundzwanzigstel der Ansätze
-nach Art. 2 dieses Gesetzes je geleistete Jahreswochenlektion ausgerichtet. Zur
-Entschädigung von Einzelstunden wird dieser Betrag durch 40 geteilt.*
+nach Art. 2 dieses Gesetzes je geleistete Jahreswochenlektion ausgerichtet. Zur Entschädigung von Einzelstunden wird dieser Betrag durch 40 geteilt.*
+1
+
 Art. 17*
 
 …
@@ -655,21 +633,20 @@ Art. 18*
 
 Anpassung
 
-1
-
 Die Regierung passt den Lohn und die Lohnzulagen im gleichen Verhältnis wie
 den Lohn für das Staatspersonal an.
+1
+
 Art. 19*
 
 Teuerungsausgleich an die Rentenbezüger der Lehrerversicherungskasse
 
+Zum Ausgleich der Teuerung erhalten die Rentenbezüger der kantonalen Lehrerversicherungskasse Teuerungszulagen.
 1
 
-Zum Ausgleich der Teuerung erhalten die Rentenbezüger der kantonalen Lehrerversicherungskasse Teuerungszulagen.
+Die Teuerungszulagen werden von der kantonalen Lehrerversicherungskasse aufgebracht und mit den Renten ausbezahlt.
 2
 
-Die Teuerungszulagen werden von der kantonalen Lehrerversicherungskasse
-aufgebracht und mit den Renten ausbezahlt.
 3
 
 Die Regierung erlässt die näheren Vorschriften.*
@@ -678,18 +655,21 @@ Art. 19bis*
 
 Allgemeines Aussetzen des Stufenanstiegs
 
-1
-
 Die Regierung kann den Stufenanstieg nach Art. 2quater dieses Gesetzes ausnahmsweise vollständig oder teilweise aussetzen, wenn die Finanzlage des Staates oder
 die Wirtschaftslage es erfordert.
+1
+
+9
+
+213.51
 Art. 20
 
 Kursbeiträge
 
-1
-
 Erziehungsdepartement und Erziehungsrat fördern in Zusammenarbeit mit der
 Pädagogischen Hochschule, den Seminaren, dem Verband St.Gallischer Schulgemeinden und den Lehrerverbänden die berufliche Fortbildung der Lehrer.*
+1
+
 2
 
 Die Träger der öffentlichen Volksschulen gewähren an die Kosten Beiträge.
@@ -698,16 +678,13 @@ Die Träger der öffentlichen Volksschulen gewähren an die Kosten Beiträge.
 
 Die Regierung erlässt die näheren Vorschriften.*
 
-10
-
-213.51
 Art. 21*
 
 Aufhebung bisherigen Rechtes
 
+Das Gesetz über den Lohn der Volksschullehrer vom 21. März 196615 wird aufgehoben.
 1
 
-Das Gesetz über den Lohn der Volksschullehrer vom 21. März 196615 wird aufgehoben.
 Art. 22*
 
 …
@@ -743,12 +720,12 @@ Recht vorausgesetzten Anzahl Dienstjahre ausbezahlt, der nach vollendetem
 17
 18
 
+10
+
 nGS 6, 459.
 Überholt durch Vollzug.
 nGS 16–78.
 nGS 39–72.
-
-11
 
 213.51
 
@@ -782,6 +759,7 @@ Art. 9
 Art. 9, Abs. 1
 Art. 10
 Art. 10bis
+Art. 10bis
 Art. 10bis, Abs. 2
 Art. 10ter
 Art. 11
@@ -790,8 +768,8 @@ Art. 11ter
 Art. 11quater
 Art. 11quinquies
 Art. 12
-
-12
+Art. 13
+Art. 14
 
 Änderungstyp
 Grunderlass
@@ -822,6 +800,7 @@ geändert
 geändert
 geändert
 eingefügt
+aufgehoben
 geändert
 eingefügt
 aufgehoben
@@ -829,6 +808,8 @@ aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
+aufgehoben
+aufgehoben
 aufgehoben
 
 nGS-Fundstelle
@@ -860,9 +841,12 @@ nGS-Fundstelle
 9, 868
 47–31
 18–9
+2013-009
 33–89
 18–9
 25–71
+47–31
+47–31
 47–31
 47–31
 47–31
@@ -898,9 +882,12 @@ Erlassdatum
 05.12.1974
 25.01.2011
 13.01.1983
+09.06.2013
 05.11.1998
 13.01.1989
 08.11.1990
+25.01.2011
+25.01.2011
 25.01.2011
 25.01.2011
 25.01.2011
@@ -936,6 +923,9 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.01.2014
+keine Angabe
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -945,10 +935,10 @@ keine Angabe
 keine Angabe
 keine Angabe
 
+11
+
 213.51
 Bestimmung
-Art. 13
-Art. 14
 Art. 14bis
 Art. 14bis
 Art. 14bis
@@ -975,8 +965,6 @@ Art. 21
 Art. 22
 
 Änderungstyp
-aufgehoben
-aufgehoben
 eingefügt
 geändert
 geändert
@@ -1003,8 +991,6 @@ geändert
 aufgehoben
 
 nGS-Fundstelle
-47–31
-47–31
 16–78
 18–9
 23–2
@@ -1031,8 +1017,6 @@ nGS-Fundstelle
 25–71
 
 Erlassdatum
-25.01.2011
-25.01.2011
 03.12.1981
 13.01.1983
 07.01.1988
@@ -1059,8 +1043,6 @@ Erlassdatum
 08.11.1990
 
 Vollzugsbeginn
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1096,6 +1078,11 @@ eingefügt
 geändert
 eingefügt
 geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
 
 nGS-Fundstelle
 7, 818
@@ -1107,6 +1094,11 @@ nGS-Fundstelle
 16–78
 18–9
 18–9
+18–9
+19–4
+23–2
+23–2
+24–5
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -1119,9 +1111,21 @@ Erlassdatum
 03.12.1981
 13.01.1983
 13.01.1983
+13.01.1983
+05.01.1984
+07.01.1988
+07.01.1988
+12.01.1989
+
+12
 
 Vollzugsbeginn
 01.01.1972
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1141,16 +1145,14 @@ Art. 16bis
 Art. 20, Abs. 1
 Art. 10bis
 Art. 14bis
-
-13
+Art. 14ter
+Art. 5, Abs. 1
+Art. 14bis
+Art. 14ter, Abs. 2
+Art. 6
 
 213.51
 Erlassdatum
-13.01.1983
-05.01.1984
-07.01.1988
-07.01.1988
-12.01.1989
 13.01.1989
 08.11.1990
 08.11.1990
@@ -1185,8 +1187,15 @@ Erlassdatum
 25.01.2011
 25.01.2011
 25.01.2011
-
-14
+25.01.2011
+25.01.2011
+25.01.2011
+25.01.2011
+25.01.2011
+25.01.2011
+25.01.2011
+25.01.2011
+25.01.2011
 
 Vollzugsbeginn
 keine Angabe
@@ -1228,13 +1237,12 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 
 Bestimmung
-Art. 14ter
-Art. 5, Abs. 1
-Art. 14bis
-Art. 14ter, Abs. 2
-Art. 6
 Art. 10ter
 Art. 4
 Art. 5, Abs. 2
@@ -1269,14 +1277,18 @@ Art. 3ter
 Art. 4bis
 Art. 5
 Art. 9
+Art. 10
+Art. 11bis
+Art. 11ter
+Art. 11quater
+Art. 11quinquies
+Art. 12
+Art. 13
+Art. 14
+Art. 15
 
 Änderungstyp
 eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
 aufgehoben
 eingefügt
 aufgehoben
@@ -1309,14 +1321,18 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
 
 nGS-Fundstelle
-18–9
-19–4
-23–2
-23–2
-24–5
 18–9
 25–71
 25–71
@@ -1351,86 +1367,57 @@ nGS-Fundstelle
 47–31
 47–31
 47–31
+47–31
+47–31
+47–31
+47–31
+47–31
+47–31
+47–31
+47–31
+47–31
+
+13
 
 213.51
 Erlassdatum
 25.01.2011
 25.01.2011
 25.01.2011
-25.01.2011
-25.01.2011
-25.01.2011
-25.01.2011
-25.01.2011
-25.01.2011
-25.01.2011
-25.01.2011
-25.01.2011
 25.09.2012
 25.09.2012
+09.06.2013
+
+14
 
 Vollzugsbeginn
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 01.01.2013
 01.01.2013
+01.01.2014
 
 Bestimmung
-Art. 10
-Art. 11bis
-Art. 11ter
-Art. 11quater
-Art. 11quinquies
-Art. 12
-Art. 13
-Art. 14
-Art. 15
 Art. 16
 Art. 18
 Art. 21
 Art. 2ter
 Art. 14quater
+Art. 10bis
 
 Änderungstyp
 geändert
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
 geändert
 geändert
 geändert
 geändert
-geändert
-geändert
+aufgehoben
 
 nGS-Fundstelle
 47–31
 47–31
 47–31
-47–31
-47–31
-47–31
-47–31
-47–31
-47–31
-47–31
-47–31
-47–31
 47–115
 47–115
-
-15
+2013-009
