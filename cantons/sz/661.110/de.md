@@ -1,21 +1,19 @@
 ---
 jurisdiction: "SZ"
 number: "661.110"
-title: "Verordnung über Ausbildungsbeiträge"
+title: "Gesetz über Ausbildungsbeiträge"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/82225/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82232/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16683"
 format: "pdf-layout"
 ---
 
-# Verordnung über Ausbildungsbeiträge[^1]
+# Gesetz über Ausbildungsbeiträge[^1]
 
 (Vom 29. Mai 2002)
 
 Der Kantonsrat des Kantons Schwyz,
-
-gestützt auf § 40 Buchst. e der Kantonsverfassung,[^2]
 
 nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
@@ -25,7 +23,7 @@ beschliesst:
 
 ###### § 1 Grundsatz
 
-<sup>1</sup> Der Kanton richtet nach Massgabe dieser Verordnung Beiträge an die Kosten der beruflichen Aus- und Weiterbildung aus, wenn die erforderlichen Mittel anderweitig nicht zur Verfügung stehen.
+<sup>1</sup> Der Kanton richtet nach Massgabe diesem Gesetz Beiträge an die Kosten der beruflichen Aus- und Weiterbildung aus, wenn die erforderlichen Mittel anderweitig nicht zur Verfügung stehen.
 
 <sup>2</sup> Ausbildungsbeiträge werden in Form von nicht rückzahlbaren Stipendien oder von Studiendarlehen gewährt.
 
@@ -53,7 +51,7 @@ beschliesst:
 
 <sup>2</sup> Der einmal begründete stipendienrechtliche Wohnsitz bleibt bis zum Erwerb eines neuen bestehen.
 
-###### § 5[^3] b) Abgeleiteter Wohnsitz
+###### § 5[^2] b) Abgeleiteter Wohnsitz
 
 Die Person, die um Ausbildungsbeiträge nachsucht, hat stipendienrechtlichen Wohnsitz im Kanton, wenn sich der zivilrechtliche Wohnsitz der Eltern oder des Elternteils, der zuletzt die elterliche Sorge innehatte, hier befindet oder die zuletzt zuständige Kindes- und Erwachsenenschutzbehörde hier ihren Sitz hat.
 
@@ -178,33 +176,33 @@ Wer Ausbildungsbeiträge bezieht, ist verpflichtet, dem zuständigen Amt Änderu
 
 ###### § 20 Verfahren, Rechtsmittel
 
-Verfahren und Rechtsmittel richten sich nach der Verordnung über die Verwaltungsrechtspflege.[^4]
+Verfahren und Rechtsmittel richten sich nach dem Verwaltungsrechtspflegegesetz.[^3]
 
 # V. Übergangs- und Schlussbestimmungen
 
 ###### § 21 Übergangsbestimmung
 
-Für Ausbildungsbeiträge, die vor dem Inkrafttreten dieser Verordnung zugesichert worden sind, gilt das bisherige Recht.
+Für Ausbildungsbeiträge, die vor dem Inkrafttreten dieses Erlasses zugesichert worden sind, gilt das bisherige Recht.
 
 ###### § 22 Vollzug
 
-Der Regierungsrat erlässt die Ausführungsvorschriften zu dieser Verordnung.
+Der Regierungsrat erlässt die Ausführungsvorschriften zu diesem Gesetz.
 
 ###### § 23 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieser Verordnung wird die Verordnung vom 12. September 1975 über die Gewährung von Stipendien und Studiendarlehen[^5] aufgehoben.
+Mit dem Inkrafttreten dieses Erlasses wird die Verordnung vom 12. September 1975 über die Gewährung von Stipendien und Studiendarlehen[^4] aufgehoben.
 
-###### § 24 Referendum, Inkrafttreten
+###### § 24[^5] Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung unterstellt.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
 <sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^6]
 
-[^1]: GS 20-214 mit Änderungen vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch (GS 23-14l).
-[^2]: SRSZ 100.000.
-[^3]: Fassung vom 14. September 2011.
-[^4]: SRSZ 234.110.
-[^5]: GS 16-706, 17-847.
-[^6]: Am 1. Juli 2003 in Kraft getreten (Abl 2003 738). Änderungen vom 14. September 2011 am 1. Januar 2013 (Abl 2012 2962) in Kraft getreten.
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 20-214 mit Änderungen vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch (GS 23-14l) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^2]: Fassung vom 14. September 2011.
+[^3]: SRSZ 234.110.
+[^4]: GS 16-706, 17-847.
+[^5]: Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
+[^6]: Am 1. Juli 2003 in Kraft getreten (Abl 2003 738). Änderungen vom 14. September 2011 am 1. Januar 2013 (Abl 2012 2962) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
