@@ -4,8 +4,8 @@ sr: "0.740.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/257"
 title: "Accordo del 21 giugno 1999 fra la Confederazione Svizzera e la Comunità europea sul trasporto di merci e di passeggeri su strada e per ferrovia (con allegati e atto finale)"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/257/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-257-20110101-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/257/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-257-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale l’8 ottobre 19992
 Ratificato con strumenti depositati il 16 ottobre 2000
 Entrato in vigore il 1° giugno 2002
 
-(Stato 1° gennaio 2011)
+(Stato 1° gennaio 2014)
 
 La Confederazione Svizzera,
 in appresso denominata «la Svizzera»,
@@ -1487,9 +1487,9 @@ Ordinamento generale e trasporto combinato
 Allegato 114
 
 Disposizioni applicabili
-Conformemente all’articolo 52 paragrafo 6 del presente Accordo la Svizzera applica
-disposizioni legali equivalenti alle disposizioni menzionate qui di seguito:
-Disposizioni pertinenti del diritto comunitario
+Conformemente all’articolo 52, paragrafo 6, del presente Accordo la Svizzera
+applica disposizioni legali equivalenti alle disposizioni menzionate qui di seguito:
+Disposizioni pertinenti del diritto dell’Unione
 
 Sezione 1: Accesso alla professione
 Direttiva 96/26/CE del Consiglio, del 29 aprile 1996, riguardante l’accesso alla
@@ -1501,8 +1501,7 @@ dalla direttiva 98/76/CE del Consiglio del 1° ottobre 1998 (GU L 277 del
 
 Sezione 2: Norme sociali
 Regolamento (CEE) n. 3821/85 del Consiglio, del 20 dicembre 1985, relativo all’apparecchio di controllo nel settore dei trasporti su strada (GU L 370 del 31.12.1985,
-pag. 8), modificato da ultimo dal regolamento (CE) n. 68/2009 della Commissione
-del 23 gennaio 2009 (GU L 21, 24.1.2009, pag. 3).
+pag. 8), modificato da ultimo dal regolamento (UE) n. 1266/2009 della Commissione del 16 dicembre 2009 (GU L 339, 22.12.2009, pag. 3).
 Regolamento (CE) n. 484/2002 del Parlamento europeo e del Consiglio, del 1° marzo 2002, che modifica i regolamenti (CEE) n. 881/92 e (CEE) n. 3118/93 del Consiglio al fine di istituire un attestato di conducente (GU L 76 del 19.3.2002, pag. 1).
 Ai fini del presente Accordo:
 a.
@@ -1522,77 +1521,113 @@ la Confederazione Svizzera può esentare cittadini di altri Stati, diversi da
 quelli menzionati alla lettera b), dall’obbligo di essere muniti dell’attestato
 di conducente solo previa consultazione e accordo della Comunità europea.
 
-Direttiva 2003/59/CE del Parlamento europeo e del Consiglio, del 15 luglio 2003,
-sulla qualificazione iniziale e formazione periodica dei conducenti di taluni veicoli
-stradali adibiti al trasporto di merci o passeggeri, che modifica il regolamento (CEE)
+Direttiva 2002/15/CE del Parlamento europeo e del Consiglio, dell’11 marzo 2002,
+concernente l’organizzazione dell’orario di lavoro delle persone che effettuano
+operazioni mobili di autotrasporto (GU L 80 del 23.3.2002, pag. 35).
+
 14
 
 28
 
-Nuovo testo giusta l’art. 1 della Dec. n. 1/2010 del Comitato dei trasporti terrestri
-Comunità/Svizzera del 22 dic. 2010, in vigore dal 1° gen. 2011(RU 2011 611).
+Nuovo testo giusta l’art. 1 della Dec. n. 1/2013 del Comitato dei trasporti terrestri
+Comunità/Svizzera del 6 dic. 2013, in vigore dal 1° gen. 2014 (RU 2014 225).
 
 Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
 0.740.72
 
-3820/85 del Consiglio e la direttiva 91/439/CEE del Consiglio e che abroga la direttiva 76/914/CEE del Consiglio (GU L 226 del 10.9.2003, pag. 4).
-Direttiva 2006/22/CE del Parlamento europeo e del Consiglio, del 15 marzo 2006,
-sulle norme minime per l’applicazione dei regolamenti (CEE) n. 3820/85 e (CEE)
-n. 3821/85 del Consiglio relativi a disposizioni in materia sociale nel settore dei
-trasporti su strada e che abroga la direttiva 88/599/CEE del Consiglio (GU L 102
-dell’ 11.4.2006, pag. 35).
+Direttiva 2003/59/CE del Parlamento europeo e del Consiglio, del 15 luglio 2003,
+sulla qualificazione iniziale e formazione periodica dei conducenti di taluni veicoli
+stradali adibiti al trasporto di merci o passeggeri, che modifica il regolamento (CEE)
+n. 3820/85 del Consiglio e la direttiva 91/439/CEE del Consiglio e che abroga la
+direttiva 76/914/CEE del Consiglio (GU L 226 del 10.9.2003, pag. 4).
 Regolamento (CE) n. 561/2006 del Parlamento europeo e del Consiglio, del
 15 marzo 2006, relativo all’armonizzazione di alcune disposizioni in materia sociale
 nel settore dei trasporti su strada e che modifica i regolamenti del Consiglio (CEE)
 n. 3821/85 e (CE) n. 2135/98 e abroga il regolamento (CEE) n. 3820/85 del Consiglio (GU L 102 del 11.4.2006, pag. 1).
-Regolamento (CE) n. 68/2009 della Commissione, del 23 gennaio 2009, che adegua
-per la nona volta al progresso tecnico il regolamento (CEE) n. 3821/85 del Consiglio
-relativo all’apparecchio di controllo nel settore dei trasporti su strada (GU L 21 del
-24.1.2009, pag. 3).
+Direttiva 2006/22/CE del Parlamento europeo e del Consiglio, del 15 marzo 2006,
+sulle norme minime per l’applicazione dei regolamenti (CEE) n. 3820/85 e (CEE)
+n. 3821/85 relativi a disposizioni in materia sociale nel settore dei trasporti su strada
+e che abroga la direttiva 88/599/CEE del Consiglio (GU L 102 dell’11.4.2006, pag.
+35), modificata da ultimo dalla direttiva 2009/5/CE della Commissione, del 30
+gennaio 2009 (GU L 29 del 31.1.2009, pag. 45).
+Regolamento (UE) n. 581/2010 della Commissione, del 1° luglio 2010, sui periodi
+massimi per il trasferimento dei dati pertinenti dalle unità elettroniche di bordo e
+dalle carte del conducente (GU L 168 del 2.7.2010, pag. 16).
 
 Sezione 3: Norme tecniche
 Veicoli a motore
-Regolamento (CE) n. 2411/98 del Consiglio, del 3 novembre 1998, relativo al riconoscimento intracomunitario del segno distintivo dello Stato membro di immatricolazione dei veicoli a motore e dei loro rimorchi (GU L 299 del 10.11.1998, pag. 1).
-Direttiva 91/542/CEE del Consiglio, del 1° ottobre 1991, che modifica la direttiva
-88/77/CEE concernente il ravvicinamento delle legislazioni degli Stati membri
-relative ai provvedimenti da prendere contro l’emissione di gas inquinanti prodotti
-dai motori ad accensione spontanea destinati alla propulsione di veicoli (GU L 295
-del 25.10.1991, pag. 1).
+Direttiva 70/157/CEE del Consiglio, del 6 febbraio 1970, concernente il ravvicinamento delle legislazioni degli Stati Membri relative al livello sonoro ammissibile e
+al dispositivo di scappamento dei veicoli a motore (GU L 42 del 23.2.1970, pag. 16),
+modificata da ultimo dalla direttiva 2007/34/CE della Commissione, del 14 giugno
+2007 (GU L 155 del 15.6.2007, pag. 49).
+Direttiva 88/77/CEE del Consiglio, del 3 dicembre 1987, concernente il ravvicinamento delle legislazioni degli Stati Membri relative ai provvedimenti da prendere
+contro l’emissione di inquinanti gassosi e di particolato prodotti dai motori ad
+accensione spontanea destinati alla propulsione di veicoli e l’emissione di inquinanti
+gassosi prodotti dai motori ad accensione comandata alimentati con gas naturale o
+con gas di petrolio liquefatto destinati alla propulsione di veicoli (GU L 36 del
+9.2.1988, pag. 33), modificata da ultimo dalla direttiva 2001/27/CE della Commissione, del 10 aprile 2001 (GU L 107 del 18.4.2001, pag. 10).
+Direttiva 91/671/CEE del Consiglio, del 16 dicembre 1991, per il ravvicinamento
+delle legislazioni degli Stati Membri relative all’uso obbligatorio delle cinture di
+sicurezza sugli autoveicoli di peso inferiore a 3,5 tonnellate (GU L 373 del
+31.12.1991, pag. 26), modificata dalla direttiva 2003/20/CE del Parlamento europeo
+e del Consiglio, dell’8 aprile 2003 (GU L 115 del 9.5.2003, pag. 63).
 Direttiva 92/6/CEE del Consiglio, del 10 febbraio 1992, concernente il montaggio e
 l’impiego di limitatori di velocità per talune categorie di autoveicoli nella Comunità
-(GU L 57 del 23.2.1992, pag. 27), modificata da ultimo dalla direttiva 2002/85/CE
-del Parlamento europeo e del Consiglio del 5 novembre 2002 (GU L 327 del
-4.12.2002, pag. 8).
-Direttiva 92/24/CEE del Consiglio, del 31 marzo 1992, relativa ai dispositivi di
-limitazione della velocità o sistemi analoghi di limitazione della velocità montati a
-bordo di talune categorie di veicoli a motore (GU L 129 del 14.5.1992, pag. 154).
-Direttiva 92/97/CEE del Consiglio, del 10 novembre 1992, che modifica la direttiva
-70/157/CEE concernente il ravvicinamento delle legislazioni degli Stati membri
-relative al livello sonoro ammissibile e al dispositivo di scappamento dei veicoli a
-motore (GU L 371 del 19.12.1992, pag. 1).
-Direttiva 96/53/CE del Consiglio, del 25 luglio 1996, che stabilisce, per taluni veicoli stradali che circolano nella Comunità, le dimensioni massime autorizzate nel
-traffico nazionale e internazionale e i pesi massimi autorizzati nel traffico interna29
+(GU L 57 del 2.3.1992, pag. 27), modificata dalla direttiva 2002/85/CE del Parla29
 
 0.740.72
 
 Ordinamento generale e trasporto combinato
 
-zionale (GU L 235 del 17.9.1996, pag. 59), modificata da ultimo dalla direttiva
-2002/7/CE del Parlamento europeo e del Consiglio del 18 febbraio 2002 (GU L 67
-del 9.3.2002, pag. 47).
+mento europeo e del Consiglio del 5 novembre 2002 (GU L 327 del 4.12.2002,
+pag. 8).
+Direttiva 92/24/CEE del Consiglio, del 31 marzo 1992, relativa ai dispositivi di
+limitazione della velocità o sistemi analoghi di limitazione della velocità montati a
+bordo di talune categorie di veicoli a motore (GU L 129 del 14.5.1992, pag. 154),
+modificata dalla direttiva 2004/11/CE del Parlamento europeo e del Consiglio
+dell’11 febbraio 2004 (GU L 44 del 14.2.2004, pag. 19).
+Direttiva 96/53/CE del Consiglio, del 25 luglio 1996, che stabilisce, per taluni veicoli stradali che circolano nella Comunità, le dimensioni massime autorizzate nel
+traffico nazionale e internazionale e i pesi massimi autorizzati nel traffico internazionale (GU L 235 del 17.9.1996, pag. 59), modificata dalla direttiva 2002/7/CE del
+Parlamento europeo e del Consiglio del 18 febbraio 2002 (GU L 67 del 9.3.2002,
+pag. 47).
+Regolamento (CE) n. 2411/98 del Consiglio, del 3 novembre 1998, relativo al riconoscimento intracomunitario del segno distintivo dello Stato membro di immatricolazione dei veicoli a motore e dei loro rimorchi (GU L 299 del 10.11.1998, pag. 1).
 Direttiva 2000/30/CE del Parlamento europeo e del Consiglio, del 6 giugno 2000,
-relativa ai controlli tecnici su strada dei veicoli commerciali circolanti nella Comunità (GU L 203 del 10.8.2000, pag. 1).
-Direttiva 2003/20/CE del Parlamento europeo e del Consiglio, dell’8 aprile 2003,
-che modifica la direttiva 91/671/CEE del Consiglio per il ravvicinamento delle
-legislazioni degli Stati membri relative all’uso obbligatorio delle cinture di sicurezza
-sugli autoveicoli di peso inferiore a 3,5 tonnellate (GU L 115 del 9.5.2003, pag. 63).
-Direttiva 2003/26/CE della Commissione, del 3 aprile 2003, che adegua al progresso
-tecnico la direttiva 2000/30/CE del Parlamento europeo e del Consiglio relativamente ai limitatori di velocità e alle emissioni di gas di scarico dei veicoli commerciali
-(GU L 90 dell’8.4.2003, pag. 37).
+relativa ai controlli tecnici su strada dei veicoli commerciali circolanti nella Comunità (GU L 203 del 10.8.2000, pag. 1), modificata da ultimo dalla direttiva
+2010/47/UE della Commissione, del 5 luglio 2010 (GU L 173 dell’8.7.2010,
+pag. 33).
+Direttiva 2005/55/CE del Parlamento europeo e del Consiglio, del 28 settembre
+2005, concernente il ravvicinamento delle legislazioni degli Stati membri relative ai
+provvedimenti da prendere contro l’emissione di inquinanti gassosi e di particolato
+prodotti dai motori ad accensione spontanea destinati alla propulsione di veicoli e
+l’emissione di inquinanti gassosi prodotti dai motori ad accensione comandata
+alimentati con gas naturale o con gas di petrolio liquefatto destinati alla propulsione
+di veicoli (GU L 275 del 20.10.2005, pag. 1), modificata da ultimo dalla direttiva
+2008/74/CE della Commissione, del 18 luglio 2008 (GU L 192 del 19.7.2008, pag.
+51).
 Direttiva 2009/40/CE del Parlamento europeo e del Consiglio, del 6 maggio 2009,
 concernente il controllo tecnico dei veicoli a motore e dei loro rimorchi (rifusione;
 GU L 141 del 6.6.2009, pag. 12).
+Regolamento (CE) n. 595/2009 del Parlamento europeo e del Consiglio, del
+18 giugno 2009, relativo all’omologazione dei veicoli a motore e dei motori riguardo
+alle emissioni dei veicoli pesanti (euro VI) e all’accesso alle informazioni relative
+alla riparazione e alla manutenzione del veicolo e che modifica il regolamento (CE)
+n. 715/2007 e la direttiva 2007/46/CE e che abroga le direttive 80/1269/CEE,
+2005/55/CE e 2005/78/CE (GU L 188 del 18.7.2009, pag. 1), modificato dal regolamento (UE) n. 582/2011 della Commissione, del 25 maggio 2011 (GU L 167 del
+25.6.2011, pag. 1).
+Regolamento (UE) n. 582/2011 della Commissione, del 25 maggio 2011, recante
+attuazione e modifica del regolamento (CE) n. 595/2009 del Parlamento europeo e
+del Consiglio per quanto riguarda le emissioni dei veicoli pesanti (Euro VI) e recante
+30
+
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
+
+0.740.72
+
+modifica degli allegati I e III della direttiva 2007/46/CE del Parlamento europeo e
+del Consiglio (GU L 167 del 25.6.2011, pag. 1), modificato dal regolamento (UE)
+n. 64/2012 della Commissione, del 23 gennaio 2012 (GU L 28 del 31.1.2012,
+pag. 1).
 Trasporto di merci pericolose
 Direttiva 95/50/CE del Consiglio, del 6 ottobre 1995, sull’adozione di procedure
 uniformi in materia di controllo dei trasporti su strada di merci pericolose (GU L
@@ -1600,62 +1635,28 @@ uniformi in materia di controllo dei trasporti su strada di merci pericolose (GU
 Parlamento europeo e del Consiglio del 17 giugno 2008 (GU L 162 del 21.6.2008,
 pag. 11).
 Direttiva 2008/68/CE del Parlamento europeo e del Consiglio, del 24 settembre
-2008, relativa al trasporto interno di merci pericolose (GU L 260, 30.9.2008, pag.
-13).
-Ai fini del presente Accordo le seguenti deroghe alla direttiva 2008/68/CE si applicano in Svizzera:
+2008, relativa al trasporto interno di merci pericolose (GU L 260 del 30.9.2008,
+pag. 13), modificata da ultimo dalla direttiva 2012/45/UE della Commissione, del
+3 dicembre 2012 (GU L 332 del 4.12.2012, pag. 18).
+Ai fini del presente Accordo, alla Svizzera si applicano le seguenti deroghe alla
+direttiva 2008/68/CE:
 
 1. Trasporto su strada
-Deroghe per la Svizzera ai sensi dell’articolo 6 paragrafo 2 lettera a) della direttiva
-2008/68/CE del 24 settembre 2008 relativa al trasporto interno di merci pericolose
+Deroghe per la Svizzera a norma dell’articolo 6, paragrafo 2, lettera a) della direttiva 2008/68/CE, del 24 settembre 2008, relativa al trasporto interno di merci
+pericolose
 RO-a-CH-1
-Oggetto: trasporto di combustibile diesel e gasolio per riscaldamento (N° ONU
+Oggetto: trasporto di combustibile diesel e gasolio per riscaldamento (numero ONU
 1202) in container cisterna.
-Riferimento all’allegato I sezione I.1 della presente direttiva: 1.1.3.6 e 6.8
+Riferimento all’allegato I capo I.1 della presente direttiva: 1.1.3.6 e 6.8
 Contenuto dell’allegato della direttiva: esenzioni relative alle quantità trasportate per
-unità di trasporto, norme relative alla costruzione di cisterne.
-Contenuto della normativa nazionale: container cisterna non costruiti ai sensi del
-punto 6.8 ma secondo la normativa nazionale, con una capacità pari o inferiore a
-30
-
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
-
-0.740.72
-
-1210 litri e che sono utilizzati per il trasporto di gasolio da riscaldamento o combustibile diesel con numero ONU 1202 possono beneficiare delle esenzioni di cui al
-n. 1.1.3.6 dell’ADR.
-Riferimento iniziale alla normativa nazionale: appendice 1.1.3.6.3 (b) e 6.14
-dell’ordinanza sul trasporto di merci pericolose su strada (SDR; RS 741.621).
+unità di trasporto, regolamenti concernenti la costruzione di cisterne.
+Contenuto della normativa nazionale: i container cisterna non costruiti conformemente al punto 6.8 ma alla legislazione nazionale, che hanno capacità inferiore o
+pari a 1210 litri e sono utilizzati per il trasporto di combustibile diesel o gasolio per
+riscaldamento (numero ONU 1202), possono beneficiare delle esenzioni stabilite al
+punto 1.1.3.6 dell’ADR.
+Riferimento iniziale alla normativa nazionale: appendice 1 numeri 1.1.3.6.3 lettera b) e 6.14 dell’ordinanza del 29 novembre 2002 concernente il trasporto di merci
+pericolose su strada (SDR; RS 741.621).
 Data di scadenza: 1° gennaio 2017.
-RO-a-CH-2
-Oggetto: esenzione dall’obbligo di detenere un documento di trasporto per determinate quantità di merci pericolose come specificato al punto 1.1.3.6.
-Riferimento all’allegato I sezione I.1 della presente direttiva: 1.1.3.6 e 5.4.1.
-Contenuto dell’allegato della direttiva: obbligo di avere un documento di trasporto.
-Contenuto della normativa nazionale: il trasporto di container vuoti non puliti appartenenti alla categoria di trasporto 4 e di bombole di gas per apparecchi respiratori
-(per interventi di emergenza o come attrezzature per immersioni), in quantità non
-superiori ai limiti di cui al punto 1.1.3.6, non è soggetto all’obbligo di detenere un
-documento di trasporto di cui al punto 5.4.1.
-Riferimento iniziale alla normativa nazionale: appendice 1 punto 1.1.3.6.3 (c)
-dell’ordinanza sul trasporto di merci pericolose su strada (SDR; RS 741.621).
-Data di scadenza: 1° gennaio 2017.
-RO-a-CH-3
-Oggetto: trasporti di cisterne vuote non pulite da parte di aziende che servono strutture di stoccaggio per liquidi pericolosi per l’acqua.
-Riferimento all’allegato I sezione I.1 della presente direttiva: 6.5, 6.8 e 8.2 e 9.
-Contenuto dell’allegato della direttiva: costruzione, equipaggiamento e ispezione di
-cisterne e veicoli; formazione dei conducenti.
-Contenuto della normativa nazionale: i veicoli e cisterne/container vuoti non puliti
-utilizzati da imprese che forniscono assistenza a impianti di stoccaggio di liquidi
-pericolosi per l’acqua, utilizzati per contenere liquidi mentre le cisterne fisse sonno
-sottoposte ad interventi di assistenza non sonno soggetti agli obblighi di costruzione,
-equipaggiamento e ispezione né agli obblighi in materia di etichettatura e marcatura
-con pannello arancione previste dall’ADR. Sono soggetti a obblighi speciali in
-materia di etichettatura e identificazione e non è obbligatorio che il conducente
-abbia seguito la formazione di cui al punto 8.2.
-Riferimento iniziale alla normativa nazionale: appendice 1 punto 1.1.3.6.10
-dell’ordinanza sul trasporto di merci pericolose su strada (SDR; RS 741.621).
-Data di scadenza: 1° gennaio 2017.
-Deroghe per la Svizzera ai sensi dell’articolo 6 paragrafo 2 lettera b) punto i) della
-direttiva 2008/68/CE del 24 settembre 2008, relativa al trasporto interno di merci
-pericolose.
 
 31
 
@@ -1663,111 +1664,289 @@ pericolose.
 
 Ordinamento generale e trasporto combinato
 
+RO-a-CH-2
+Oggetto: esenzione dall’obbligo di detenere un documento di trasporto per determinate quantità di merci pericolose come specificato al punto 1.1.3.6.
+Riferimento all’allegato I, capo I.1 della presente direttiva: 1.1.3.6 e 5.4.1.
+Contenuto dell’allegato della direttiva: obbligo di detenere un documento di trasporto.
+Contenuto della normativa nazionale: il trasporto di container vuoti e non puliti
+appartenenti alla categoria di trasporto 4 e di bombole per gas, piene o vuote, per gli
+apparecchi di respirazione utilizzate dai servizi di emergenza o come attrezzature
+subacquee, in quantità non superiori ai limiti stabiliti al punto 1.1.3.6, non è soggetto
+all’obbligo di detenere un documento di trasporto di cui al punto 5.4.1.
+Riferimento iniziale alla normativa nazionale: appendice 1 numero 1.1.3.6.3 (c)
+dell’ordinanza del 29 novembre 2002 concernente il trasporto di merci pericolose su
+strada (SDR; RS 741.621).
+Data di scadenza: 1° gennaio 2017.
+RO-a-CH-3
+Oggetto: trasporti di cisterne vuote non pulite da parte delle imprese che gestiscono
+impianti di stoccaggio di liquidi pericolosi per l’acqua.
+Riferimento all’allegato I, capo I.1 della presente direttiva: 6.5, 6.8, 8.2 e 9.
+Contenuto dell’allegato della direttiva: costruzione, equipaggiamento e ispezione
+delle cisterne e dei veicoli; formazione del conducente.
+Contenuto della normativa nazionale: i veicoli e cisterne/container vuoti non puliti
+utilizzati da imprese che forniscono assistenza a impianti di stoccaggio di liquidi
+pericolosi per l’acqua, utilizzati per contenere liquidi mentre le cisterne fisse sono
+sottoposte ad interventi di assistenza, non sono soggetti agli obblighi di costruzione,
+equipaggiamento e ispezione né agli obblighi in materia di etichettatura e marcatura
+con pannello arancione previsti dall’ADR. Sono soggetti a obblighi speciali in
+materia di etichettatura e identificazione e non è obbligatorio che il conducente
+abbia seguito la formazione di cui al punto 8.2.
+Riferimento iniziale alla normativa nazionale: appendice 1 numero 1.1.3.6.10
+dell’ordinanza del 29 novembre 2002 concernente il trasporto di merci pericolose su
+strada (SDR; RS 741.621).
+Data di scadenza: 1° gennaio 2017.
+Deroghe per la Svizzera a norma dell’articolo 6, paragrafo 2, lettera b), punto i),
+della direttiva 2008/68/CE, del 24 settembre 2008, relativa al trasporto interno di
+merci pericolose.
 RO-bi-CH-1
 Oggetto: trasporto di rifiuti domestici contenenti merci pericolose a impianti per lo
 smaltimento dei rifiuti.
-Riferimento all’allegato I sezione I.1. della presente direttiva: punti 2, 4.1.10, 5.2
-e 5.4.
-Contenuto dell’allegato della direttiva: classificazione, imballaggio combinato,
-etichettatura e indicazioni poste sull’imballaggio, documentazione.
-Contenuto della normativa nazionale: le norme contengono disposizioni relative alla
-classificazione semplificata di rifiuti domestici contenenti merci pericolose (domestiche) svolta da un esperto riconosciuto dall’autorità competente, all’uso di recipienti adeguati e alla formazione del conducente. I rifiuti domestici che non possono
-essere classificati dall’esperto possono essere trasportati presso un centro di trattamento in piccole quantità identificate per imballaggio e unità di trasporto.
-Riferimento iniziale alla normativa nazionale: appendice 1 punto 1.1.3.7 dell’ordinanza sul trasporto di merci pericolose su strada (SDR; RS 741.621).
-Commenti: queste norme si applicano solo al trasporto di rifiuti domestici contenenti
-merci pericolose tra i siti pubblici per il trattamento e gli impianti per lo smaltimento
-dei rifiuti.
-Data di scadenza: 1°gennaio 2017
-RO-bi-CH-2
-Oggetto: trasporto per la restituzione di fuochi d’artificio
-Riferimento all’allegato I sezione I.1 della presente direttiva: 2.1.2, 5.4
-Contenuto dell’allegato della direttiva: classificazione e documentazione.
-Contenuto della normativa nazionale: allo scopo di facilitare il trasporto per la
-restituzione di fuochi d’artificio con numeri ONU 0335, 0336 e 0337 dai dettaglianti
-ai fornitori, sono previste esenzioni relative all’indicazione della massa netta e della
-classificazione del prodotto sul documento di trasporto.
-Riferimento iniziale alla normativa nazionale: appendice 1 punto 1.1.3.8 dell’ordinanza sul trasporto di merci pericolose su strada (SDR; RS 741.621).
-Commenti il controllo dettagliato del contenuto esatto di ogni elemento invenduto in
-ogni confezione è praticamente impossibile per i prodotti destinati alla vendita al
-dettaglio.
-Data di scadenza: 1° gennaio 2017
-RO-bi-CH-3
-Oggetto: certificato di formazione ADR per i viaggi compiuti al fine di trasportare
-veicoli guasti, di svolgere riparazioni, di acquisire esperienza nella guida di cisterne/container e per viaggi compiuti su veicoli cisterna da esperti responsabili
-dell’esame dei veicoli in questione.
-Riferimento all’allegato I sezione I.1 della presenta direttiva: 8.2.1.
+
 32
 
 Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
 0.740.72
 
+Riferimento all’allegato I, capo I.1. della presente direttiva: 2, 4.1.10, 5.2
+e 5.4.
+Contenuto dell’allegato della direttiva: classificazione, imballaggio combinato,
+etichettatura e indicazioni poste sull’imballaggio, documentazione.
+Contenuto della normativa nazionale: le norme contengono disposizioni relative alla
+classificazione semplificata di rifiuti domestici contenenti merci pericolose (domestiche) svolta da un esperto riconosciuto dall’autorità competente, all’uso di recipienti adeguati e alla formazione del conducente. I rifiuti domestici che non possono
+essere classificati dall’esperto possono essere trasportati presso un centro di trattamento in piccole quantità identificate per imballaggio e unità di trasporto.
+Riferimento iniziale alla normativa nazionale: appendice 1 numero 1.1.3.7
+dell’ordinanza del 29 novembre 2002 concernente il trasporto di merci pericolose su
+strada (SDR; RS 741.621).
+Osservazioni: queste norme si applicano solo al trasporto di rifiuti domestici contenenti merci pericolose tra i siti pubblici per il trattamento e gli impianti per lo smaltimento dei rifiuti.
+Data di scadenza: 1°gennaio 2017.
+RO-bi-CH-2
+Oggetto: trasporto per la restituzione di fuochi d’artificio.
+Riferimento all’allegato I, capo I.1 della presente direttiva: 2.1.2, 5.4
+Contenuto dell’allegato della direttiva: classificazione e documentazione.
+Contenuto della normativa nazionale: allo scopo di facilitare il trasporto per la
+restituzione di fuochi d’artificio con numeri ONU 0335, 0336 e 0337 dai dettaglianti
+ai fornitori, sono previste esenzioni relative all’indicazione della massa netta e della
+classificazione del prodotto sul documento di trasporto.
+Riferimento iniziale alla normativa nazionale: appendice 1 numero 1.1.3.8
+dell’ordinanza del 29 novembre 2002 concernente il trasporto di merci pericolose su
+strada (SDR; RS 741.621).
+Osservazioni: il controllo dettagliato del contenuto esatto di ogni elemento invenduto in ogni confezione è praticamente impossibile per i prodotti destinati alla
+vendita al dettaglio.
+Data di scadenza: 1° gennaio 2017
+RO-bi-CH-3
+Oggetto: certificato di formazione ADR per i viaggi compiuti al fine di trasportare
+veicoli guasti, i viaggi relativi a riparazioni, i viaggi effettuati per esaminare veicoli
+cisterna/cisterne e i viaggi compiuti su veicoli cisterna da esperti responsabili
+dell’esame del veicolo in questione.
+Riferimento all’allegato I, capo I.1 della presente direttiva: 8.2.1.
 Contenuto dell’allegato della direttiva: i conducenti dei veicoli devono seguire
 appositi corsi di formazione.
-Contenuto della normativa nazionale: la formazione e i certificati ADR non sono
-richiesti nel caso di viaggi finalizzati a trasportare veicoli guasti o per eseguire prove
-relative alle riparazioni, viaggi effettuati su veicoli cisterna per acquisire esperienza
-in questo campo e viaggi compiuti da esperti responsabili dell’esame dei veicoli
-cisterna.
-Riferimento iniziale alla normativa nazionale: istruzioni del 30 settembre 2008 del
-Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC) sul trasporto su strada di merci pericolose.
-Commenti in alcuni casi i veicoli guasti o sottoposti a riparazioni e i veicoli cisterna
-che vengono preparati per un’ispezione tecnica o sottoposti a controlli durante tale
-ispezione contengono ancora merci pericolose.
-Le disposizioni di cui ai punti 1.3 e 8.2.3 rimangono di applicazione.
-Data di scadenza: 1° gennaio 2017.
-
-2. Trasporto per ferrovia
-Deroghe per la Svizzera ai sensi dell’articolo 6 paragrafo 2 lettera a) della direttiva
-2008/68/CE del 24 settembre 2008, relativa al trasporto interno di merci pericolose
-RA-a-CH-1
-Oggetto: trasporto di combustibile diesel e gasolio per riscaldamento (numero ONU
-1202) in container cisterna.
-Riferimento all’allegato II capo II.1 della presente direttiva: 6.8
-Contenuto dell’allegato della direttiva: norme relative alla costruzione delle cisterne.
-Contenuto della normativa nazionale: sono autorizzati i container cisterna non
-costruiti ai sensi del punto 6.8 ma secondo la normativa nazionale, con una capacità
-pari o inferiore a 1210 l e che sono utilizzati per il trasporto di gasolio da riscaldamento o combustibile diesel con numero ONU 1202.
-Riferimento iniziale alla normativa nazionale: allegato all’ordinanza del DATEC del
-3 dicembre 1996 relativa al trasporto di merci pericolose per ferrovia e tramite
-impianti di trasporto a fune (RSD; RS 742.401.6) e appendice 1 capitolo 6.14
-dell’ordinanza relativa al trasporto di merci pericolose su strada (SDR; RS 741.621).
-Data di scadenza: 1° gennaio 2017.
-RA-a-CH-2
-Oggetto: obbligo di documento di trasporto
-Riferimento all’allegato II capo II.1 della presente direttiva: 5.4.1.1.1
-Contenuto dell’allegato della direttiva: informazioni di carattere generale richieste
-nel documento di trasporto.
 33
 
 0.740.72
 
 Ordinamento generale e trasporto combinato
 
+Contenuto della normativa nazionale: la formazione e i certificati ADR non sono
+richiesti nel caso di viaggi finalizzati a trasportare veicoli guasti o per eseguire prove
+relative alle riparazioni, viaggi effettuati su veicoli cisterna per esaminare il veicolo
+cisterna o la sua cisterna e viaggi compiuti da esperti responsabili dell’esame del
+veicolo cisterna.
+Riferimento iniziale alla normativa nazionale: istruzioni del 30 settembre 2008 del
+Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC) sul trasporto su strada di merci pericolose.
+Osservazioni: in alcuni casi i veicoli guasti o sottoposti a riparazioni e i veicoli
+cisterna che vengono preparati per un’ispezione tecnica o sottoposti a controlli
+durante tale ispezione contengono ancora merci pericolose.
+Le disposizioni di cui al capitolo 1.3 e al punto 8.2.3 rimangono applicabili.
+Data di scadenza: 1° gennaio 2017.
+
+2. Trasporto per ferrovia
+Deroghe per la Svizzera a norma dell’articolo 6, paragrafo 2, lettera a), della
+direttiva 2008/68/CE, del 24 settembre 2008, relativa al trasporto interno di merci
+pericolose
+RA-a-CH-1
+Oggetto: trasporto di combustibile diesel e gasolio per riscaldamento (numero ONU
+1202) in container cisterna.
+Riferimento all’allegato II, capo II.1 della presente direttiva: 6.8.
+Contenuto dell’allegato della direttiva: regolamenti concernenti la costruzione di
+cisterne.
+Contenuto della normativa nazionale: sono autorizzati i container cisterna non
+costruiti ai sensi del punto 6.8 ma secondo la normativa nazionale, con una capacità
+pari o inferiore a 1210 litri e che sono utilizzati per il trasporto di gasolio da riscaldamento o combustibile diesel con numero ONU 1202.
+Riferimento iniziale alla normativa nazionale: allegato all’ordinanza del DATEC del
+3 dicembre 1996 relativa al trasporto di merci pericolose per ferrovia e tramite
+impianti di trasporto a fune (RSD, RS 742.401.6) e appendice 1 numero 6.14
+dell’ordinanza del 29 novembre 2002 concernente il trasporto di merci pericolose su
+strada (SDR, RS 741.621).
+Data di scadenza: 1° gennaio 2017.
+RA-a-CH-2
+Oggetto: obbligo di documento di trasporto.
+Riferimento all’allegato II, capo II.1, della presente direttiva: 5.4.1.1.1.
+Contenuto dell’allegato della direttiva: informazioni di carattere generale richieste
+nel documento di trasporto.
+34
+
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
+
+0.740.72
+
 Contenuto della normativa nazionale: uso di un termine collettivo nel documento di
 trasporto e di un elenco allegato contenente le informazioni obbligatorie come
 stabilito sopra.
-Riferimento iniziale alla normativa nazionale: allegato all’ordinanza del DATEC del
-3 dicembre 1996 relativa al trasporto di merci pericolose per ferrovia e tramite
+Riferimento iniziale alla normativa nazionale: allegato dell’ordinanza del DATEC
+del 3 dicembre 1996 relativa al trasporto di merci pericolose per ferrovia e tramite
 impianti di trasporto a fune (RSD, RS 742.401.6).
 Data di scadenza: 1° gennaio 2017.
+Direttiva 2010/35/UE del Parlamento europeo e del Consiglio, del 16 giugno 2010,
+in materia di attrezzature a pressione trasportabili e che abroga le direttive del Consiglio 76/767/CEE, 84/525/CEE, 84/526/CEE, 84/527/CEE e 1999/36/CE (GU
+L 165 del 30.6.2010, pag. 1).
 
 Sezione 4: Diritti di accesso e di transito ferroviario
+Direttiva 91/440/CEE del Consiglio, del 29 luglio 1991, relativa allo sviluppo delle
+ferrovie comunitarie (GU L 237 del 24.8.1991, pag. 25).
 Direttiva 95/18/CE del Consiglio, del 19 giugno 1995, relativa alle licenze delle
 imprese ferroviarie (GU L 143 del 27.6.1995, pag. 70).
 Direttiva 95/19/CE del Consiglio, del 19 giugno 1995, riguardante la ripartizione
 delle capacità di infrastruttura ferroviaria e la riscossione dei diritti per l’utilizzo
 dell’infrastruttura (GU L 143 del 27.6.1995, pag. 75).
-Direttiva 91/440/CEE del Consiglio, del 29 luglio 1991, relativa allo sviluppo delle
-ferrovie comunitarie (GU L 237 del 24.8.1991, pag. 25).
+Direttiva 2004/49/CE del Parlamento europeo e del Consiglio, del 29 aprile 2004,
+relativa alla sicurezza delle ferrovie comunitarie e recante modifica della direttiva
+95/18/CE del Consiglio relativa alle licenze delle imprese ferroviarie e della direttiva
+2001/14/CE relativa alla ripartizione della capacità di infrastruttura ferroviaria,
+all’imposizione dei diritti per l’utilizzo dell’infrastruttura ferroviaria e alla certificazione di sicurezza (direttiva sulla sicurezza delle ferrovie) (GU L 164 del 30.4.2004,
+pag. 44), modificata da ultimo dalla direttiva 2009/149/CE della Commissione, del
+27 novembre 2009 (GU L 313 del 28.11.2009, pag. 65).
+Regolamento (CE) n. 62/2006 della Commissione, del 23 dicembre 2005, relativo
+alla specifica tecnica di interoperabilità per il sottosistema Applicazioni telematiche
+per il trasporto merci del sistema ferroviario transeuropeo convenzionale (GU L 13
+del 18.1.2006, pag. 1), modificato dal regolamento (UE) n. 328/2012 della Commissione, del 17 aprile 2012 (GU L 106 del 18.4.2012, pag. 14).
+Regolamento (CE) n. 653/2007 della Commissione, del 13 giugno 2007, sull’uso di
+un formato europeo comune per i certificati di sicurezza e i relativi modelli di
+domanda conformemente all’articolo 10 della direttiva 2004/49/CE del Parlamento
+europeo e del Consiglio e sulla validità dei certificati di sicurezza rilasciati
+nell’ambito della direttiva 2001/14/CE del Parlamento europeo e del Consiglio
+(GU L 153 del 14.6.2007, pag. 9), modificato dal regolamento (UE) n. 445/2011
+della Commissione, del 10 maggio 2011 (GU L 122 dell’11.5.2011, pag. 22).
+
+35
+
+0.740.72
+
+Ordinamento generale e trasporto combinato
+
+Decisione 2007/756/CE della Commissione, del 9 novembre 2007, che adotta una
+specifica comune per il registro di immatricolazione nazionale di cui all’articolo 14,
+paragrafi 4 e 5, delle direttive 96/48/CE e 2001/16/CE (GU L 305 del 23.11.2007,
+pag. 30), modificata dalla decisione 2011/107/UE della Commissione, del 10 febbraio 2011 (GU L 43 del 17.2.2011, pag. 33).
+Direttiva 2008/57/CE del Parlamento europeo e del Consiglio, del 17 giugno 2008,
+relativa all’interoperabilità del sistema ferroviario comunitario (rifusione) (GU L
+191 del 18.7.2008, pag. 1), modificata da ultimo dalla direttiva 2013/9/UE della
+Commissione, dell’11 marzo 2013 (GU L 68 del 12.3.2013, pag. 55).
+Decisione 2008/163/CE della Commissione, del 20 dicembre 2007, relativa alla
+specifica tecnica di interoperabilità concernente la «sicurezza nelle gallerie ferroviarie» nel sistema ferroviario transeuropeo convenzionale e ad alta velocità (GU L 64
+del 7.3.2008, pag. 1), modificata da ultimo dalla decisione 2012/464/UE della
+Commissione, del 23 luglio 2012 (GU L 217 del 14.8.2012, pag. 20).
+Decisione 2008/164/CE della Commissione, del 21 dicembre 2007, relativa ad una
+specifica tecnica di interoperabilità concernente le «persone a mobilità ridotta» nel
+sistema ferroviario transeuropeo convenzionale e ad alta velocità (GU L 64 del
+7.3.2008, pag. 72), modificata dalla decisione 2012/464/UE della Commissione, del
+23 luglio 2012 (GU L 217 del 14.8.2012, pag. 20).
+Decisione 2008/232/CE della Commissione, del 21 febbraio 2008, relativa a una
+specifica tecnica di interoperabilità per il sottosistema «materiale rotabile» del
+sistema ferroviario transeuropeo ad alta velocità (GU L 84 del 26.3.2008, pag. 132),
+modificata dalla decisione 2012/464/UE della Commissione, del 23 luglio 2012 (GU
+L 217 del 14.8.2012, pag. 20).
+Regolamento (CE) n. 352/2009 della Commissione, del 24 aprile 2009, relativo
+all’adozione di un metodo comune di determinazione e di valutazione dei rischi di
+cui all’articolo 6, paragrafo 3, lettera a), della direttiva 2004/49/CE del Parlamento
+europeo e del Consiglio (GU L 108 del 29.4.2009, pag. 4).
+Decisione 2010/713/UE della Commissione, del 9 novembre 2010, concernente i
+moduli per le procedure di valutazione della conformità, dell’idoneità all’impiego e
+della verifica CE da utilizzare per le specifiche tecniche di interoperabilità adottate
+nell’ambito della direttiva 2008/57/CE del Parlamento europeo e del Consiglio (GU
+L 319 del 4.12.2010, pag. 1).
+Regolamento (UE) n. 1158/2010 della Commissione, del 9 dicembre 2010, relativo a
+un metodo di sicurezza comune per valutare la conformità ai requisiti di ottenimento
+di certificati di sicurezza della rete ferroviaria (GU L 326 del 10.12.2010, pag. 11).
+Regolamento (UE) n. 1169/2010 della Commissione, del 10 dicembre 2010, concernente un metodo di sicurezza comune per la valutazione della conformità ai requisiti
+per ottenere un’autorizzazione di sicurezza per l’infrastruttura ferroviaria (GU L 327
+dell’11.12.2010, pag. 13).
+Regolamento (UE) n. 201/2011 della Commissione, del 1° marzo 2011, relativo al
+modello di dichiarazione di conformità a un tipo autorizzato di veicolo ferroviario
+(GU L 57 del 2.3.2011, pag. 8).
+
+36
+
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
+
+0.740.72
+
+Decisione 2011/229/UE della Commissione, del 4 aprile 2011, relativa alla specifica
+tecnica di interoperabilità riguardante il sottosistema «Materiale rotabile – Rumore»
+del sistema ferroviario transeuropeo convenzionale (GU L 99 del 13.4.2011, pag. 1),
+modificata dalla decisione 2012/464/UE della Commissione, del 23 luglio 2012 (GU
+L 217 del 14.8.2012, pag. 20).
+Decisione 2011/274/UE della Commissione, del 26 aprile 2011, relativa a una specifica tecnica di interoperabilità per il sottosistema «Energia» del sistema ferroviario
+transeuropeo convenzionale (GU L 126 del 14.5.2011, pag. 1), modificata dalla
+decisione 2012/464/UE della Commissione, del 23 luglio 2012 (GU L 217 del
+14.8.2012, pag. 20).
+Decisione 2011/275/UE della Commissione, del 26 aprile 2011, relativa a una specifica tecnica di interoperabilità per il sottosistema «Infrastruttura» del sistema ferroviario transeuropeo convenzionale (GU L 126 del 14.5.2011, pag. 53), modificata
+dalla decisione 2012/464/UE della Commissione, del 23 luglio 2012 (GU L 217 del
+14.8.2012, pag. 20).
+Decisione 2011/291/UE della Commissione, del 26 aprile 2011, relativa ad una
+specifica tecnica di interoperabilità per il sottosistema «Locomotive e materiale
+rotabile per il trasporto di passeggeri» del sistema ferroviario transeuropeo convenzionale (GU L 139 del 26.5.2011, pag. 1), modificata da ultimo dalla decisione
+2012/464/UE della Commissione, del 23 luglio 2012 (GU L 217 del 14.8.2012,
+pag. 20).
+Regolamento (UE) n. 445/2011 della Commissione, del 10 maggio 2011, relativo ad
+un sistema di certificazione dei soggetti responsabili della manutenzione di carri
+merci e che modifica il regolamento (CE) n. 653/2007 (GU L 122 dell’11.5.2011,
+pag. 22).
+Regolamento (UE) n. 454/2011 della Commissione, del 5 maggio 2011, relativo alle
+specifiche tecniche di interoperabilità per il sottosistema «applicazioni telematiche
+per i passeggeri» del sistema ferroviario transeuropeo (GU L 123 del 12.5.2011,
+pag. 11), modificato dal regolamento (UE) n. 665/2012 della Commissione, del
+20 luglio 2012 (GU L 194 del 21.7.2012, pag. 1).
+Decisione di esecuzione 2011/633/UE della Commissione, del 15 settembre 2011,
+concernente le specifiche comuni del registro delle infrastrutture ferroviarie (GU
+L 256 dell’1.10.2011, pag. 1).
+Decisione di esecuzione 2011/665/UE della Commissione, del 4 ottobre 2011,
+relativa al registro europeo dei tipi di veicoli ferroviari autorizzati (GU L 264
+dell’8.10.2011, pag. 32).
+Decisione 2012/88/UE della Commissione, del 25 gennaio 2012, relativa alla specifica tecnica di interoperabilità per i sottosistemi «controllo-comando e segnalamento» del sistema ferroviario transeuropeo (GU L 51 del 23.2.2012, pag. 1).
+Decisione 2012/757/UE della Commissione, del 14 novembre 2012, relativa alla
+specifica tecnica di interoperabilità per il sottosistema «Esercizio e gestione del
+traffico» del sistema ferroviario nell’Unione europea e che modifica la decisione
+2007/756/CE (GU L 345 del 15.12.2012, pag. 1).
+
+37
+
+0.740.72
+
+Ordinamento generale e trasporto combinato
+
+Regolamento (UE) n. 1077/2012 della Commissione, del 16 novembre 2012, relativo a un metodo di sicurezza comune per la supervisione da parte delle autorità
+nazionali preposte alla sicurezza dopo il rilascio di un certificato di sicurezza o di
+un’autorizzazione di sicurezza (GU L 320 del 17.11.2012, pag. 3).
+Regolamento (UE) n. 1078/2012 della Commissione, del 16 novembre 2012, relativo a un metodo di sicurezza comune per il monitoraggio che devono applicare le
+imprese ferroviarie, i gestori dell’infrastruttura che hanno ottenuto un certificato di
+sicurezza o un’autorizzazione di sicurezza e i soggetti responsabili della manutenzione (GU L 320 del 17.11.2012, pag. 8).
+Regolamento (UE) n. 321/2013 della Commissione, del 13 marzo 2013 , relativo alla
+specifica tecnica di interoperabilità per il sottosistema «materiale rotabile – carri
+merci» del sistema ferroviario nell’Unione europea e che abroga la decisione
+2006/861/CE della Commissione (GU L 104 del 12.4.2013, pag. 1).
 
 Sezione 5: Altri settori
 Direttiva 92/82/CEE del Consiglio, del 19 ottobre 1992, relativa al ravvicinamento
 delle aliquote di accisa sugli oli minerali (GU L 316 del 31.10.1992, pag. 19).
 Direttiva 2004/54/CE del Parlamento europeo e del Consiglio, del 29 aprile 2004,
-relativa ai requisiti minimi di sicurezza per le gallerie della Rete stradale transeuropea (GU L 167 del 30.4.2004, pag. 39).
+relativa ai requisiti minimi di sicurezza per le gallerie della rete stradale transeuropea (GU L 167 del 30.4.2004, pag. 39).
+Direttiva 2008/96/CE del Parlamento europeo e del Consiglio, del 19 novembre
+2008, sulla gestione della sicurezza delle infrastrutture stradali (GU L 319 del
+29.11.2008, pag. 59).
 
-34
+38
 
 Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
@@ -1798,7 +1977,7 @@ catena alpina, sarà di 300 CHF per un veicolo che non soddisfa le norme EURO,
 che rispetta almeno la norma EURO II. La tariffa è applicata secondo le modalità di
 cui all’articolo 40.
 
-35
+39
 
 0.740.72
 
@@ -1838,7 +2017,7 @@ Rilasciata a: .................................................................,
 
 16
 
-36
+40
 
 Sigla distintiva dello Stato: (A) Austria (dal 1° gennaio 1997), (B) Belgio,
 (DK) Danimarca, (D) Germania, (GR) Grecia, (E) Spagna, (F) Francia, (FIN) Finlandia,
@@ -1905,7 +2084,7 @@ Per «veicolo» s’intende un veicolo a motore immatricolato in uno Stato membr
 veicolo combinato di cui almeno il veicolo a motore sia immatricolato in uno Stato
 membro, adibiti esclusivamente al trasporto merci.
 
-37
+41
 
 0.740.72
 
@@ -1916,7 +2095,7 @@ Il titolare è tenuto a rispettare sul territorio di ogni Stato membro le dispos
 legislative, regolamentari e amministrative in vigore in tale Stato, in particolare
 quelle in materia di trasporto e di circolazione.
 
-38
+42
 
 Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
@@ -1962,7 +2141,7 @@ le attività dell’impresa.
 
 5. I trasporti di medicinali, apparecchi e attrezzature mediche, nonché di altri articoli necessari in caso di soccorsi urgenti, soprattutto in caso di calamità naturali.
 
-39
+43
 
 0.740.72
 
@@ -2064,7 +2243,7 @@ autorizzazione.
 24
 25
 
-40
+44
 
 RS 0.741.619.136
 RS 0.741.619.163
@@ -2175,7 +2354,7 @@ RS 0.741.619.372
 RS 0.741.619.518
 RS 0.741.619.636
 
-41
+45
 
 0.740.72
 
@@ -2230,7 +2409,7 @@ all’Italia passando per l’Austria.
 31
 32
 
-42
+46
 
 RS 0.741.619.654
 RS 0.741.619.367
@@ -2243,10 +2422,12 @@ Allegato 6
 
 Esenzioni dal limite di peso e dal divieto di circolare
 la notte e la domenica
-I. Esenzione dal limite di peso per il periodo che scade il 31 dicembre 2004
+I. Esenzione dal limite di peso per il periodo che scade il 31 dicembre
+2004
 Per viaggi che hanno origine all’estero a destinazione della zona svizzera vicina alla
 frontiera33 (e viceversa), sono autorizzate eccezioni, senza versamento di corrispettivi in denaro, per merci di qualunque tipo fino ad un peso totale di 40 t e, per il trasporto di contenitori ISO di 40 piedi in traffico combinato, fino a 44 t. Alcuni uffici
 doganali applicano pesi inferiori in funzione delle caratteristiche della rete stradale.
+
 II. Altre esenzioni dal limite di peso
 Per viaggi che hanno origine all’estero e destinati ad una località situata oltre la zona
 svizzera vicina alla frontiera34 (e viceversa) e per il transito attraverso la Svizzera
@@ -2294,7 +2475,7 @@ doganale.
 La zona vicina alla frontiera è definita nell’all. 4 del verbale della 5a riunione del Comitato misto istituito nel quadro dell’Acc. del 1992, svoltasi a Bruxelles il 2 apr. 1998. In linea di massima, si tratta di una zona di un raggio di 10 km misurato a partire dall’ufficio
 doganale.
 
-43
+47
 
 0.740.72
 b)
@@ -2317,7 +2498,7 @@ mandato legale di prestazione di servizi.
 Per agevolare le procedure di autorizzazione, possono essere rilasciate autorizzazioni valide per un periodo massimo di dodici mesi per un numero indeterminato di
 viaggi, a condizione che questi siano della stessa natura.
 
-44
+48
 
 Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
@@ -2370,7 +2551,7 @@ occasionale per il fatto di essere effettuati con una certa frequenza.
 2.3 I servizi occasionali possono essere offerti da un gruppo di trasportatori
 che agiscono per conto del medesimo committente.
 
-45
+49
 
 0.740.72
 
@@ -2406,7 +2587,7 @@ esercenti.
 2. La validità massima dell’autorizzazione è di cinque anni.
 3. L’autorizzazione definisce quanto segue:
 
-46
+50
 
 a)
 
@@ -2478,10 +2659,10 @@ esecuzione dei regolamenti del Consiglio (CEE) n. 684/92 e (CE) n. 12/98 del Con
 con riguardo ai documenti di trasporto dei viaggiatori mediante autobus. GU L 268 del
 3.10.1998, pag. 10.
 [RU 1999 721, 2000 2103 all. n. II 5, 2005 1167 all. n. II 5, 2008 3547.
-RU 2009 6027 art. 82 n. 1]. Vedi ora l'O del 4 nov. 2009 sul trasporto di viaggiatori
+RU 2009 6027 art. 82 n. 1]. Vedi ora l’O del 4 nov. 2009 sul trasporto di viaggiatori
 (RS 745.11).
 
-47
+51
 
 0.740.72
 Art. 4
@@ -2538,7 +2719,7 @@ notificate ai trasportatori interessati.
 A decorrere dal 1º gennaio 2000, qualora un servizio internazionale di autobus esistente comprometta gravemente la redditività economica di un servizio ferroviario comparabile sulle tratte dirette interessate, l’autorità competente di una parte contraente può, con l’Accordo del Comitato misto,
 sospendere ovvero ritirare l’autorizzazione ad esercitare un servizio internazionale di autobus dopo un preavviso di 6 mesi al trasportatore.
 
-48
+52
 
 Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
@@ -2587,10 +2768,10 @@ dell’articolo 2, paragrafo 3 del presente allegato.
 37
 
 [RU 1999 721, 2000 2103 all. n. II 5, 2005 1167 all. n. II 5, 2008 3547.
-RU 2009 6027 art. 82 n. 1]. Vedi ora l'O del 4 nov. 2009 sul trasporto di viaggiatori
+RU 2009 6027 art. 82 n. 1]. Vedi ora l’O del 4 nov. 2009 sul trasporto di viaggiatori
 (RS 745.11).
 
-49
+53
 
 0.740.72
 
@@ -2633,7 +2814,7 @@ Titoli di trasporto
 specializzati, devono essere muniti, per tutta la durata del viaggio, di un titolo di
 trasporto individuale o collettivo sul quale figurano:
 
-50
+54
 
 –
 
@@ -2697,7 +2878,7 @@ ha fornito informazioni inesatte sui dati necessari per ottenere il rilascio del
 3. L’autorità di rilascio ritira l’autorizzazione se il titolare non soddisfa più alle condizioni che ne hanno determinato il rilascio in base al presente Accordo e in particolare in seguito a richiesta in tal senso avanzata dalle autorità competenti della
 parte contraente sul territorio della quale è stabilito il trasportatore. Esse ne informano immediatamente le autorità competenti dell’altra parte contraente.
 
-51
+55
 
 0.740.72
 
@@ -2714,7 +2895,7 @@ Tali sanzioni sono in funzione della gravità dell’infrazione commessa dal tit
 della licenza comunitaria, o dell’analoga licenza svizzera per i trasportatori svizzeri,
 e del numero totale delle copie conformi di cui egli dispone per il suo traffico internazionale.
 
-52
+56
 
 Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
@@ -2857,7 +3038,7 @@ RS 0.741.619.372
 RS 0.741.619.518
 RS 0.741.619.636
 
-53
+57
 
 0.740.72
 
@@ -2902,7 +3083,7 @@ Svezia
 49
 50
 
-54
+58
 
 RS 0.741.619.654
 RS 0.741.619.367
@@ -2942,7 +3123,7 @@ caso di mancato rispetto di questi impegni da parte degli operatori svizzeri;
 
 le condizioni di prenotazione.
 
-55
+59
 
 0.740.72
 
@@ -2955,7 +3136,7 @@ Fatte salve le disposizioni dell’articolo 40, paragrafi 3b e 5, le tariffe pre
 (a) per i trasporti su un itinerario in Svizzera la cui distanza è inferiore o superiore a 300 km, esse sono modificate in maniera proporzionale per tener conto del rapporto di distanza effettivamente percorsa in Svizzera;
 (b) esse sono proporzionali alla categoria per peso del veicolo.
 
-56
+60
 
 Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
@@ -2990,7 +3171,7 @@ Joseph Deiss
 Joschka Fischer
 Hans van den Broek
 
-57
+61
 
 0.740.72
 
@@ -3037,7 +3218,7 @@ dell’articolo 100 dell’Accordo SEE52.
 51
 52
 
-58
+62
 
 RS 0.632.401.2
 FF 1992 IV 481
@@ -3085,10 +3266,10 @@ per i veicoli pesanti di 30 minuti per ogni punto di attraversamento tra la
 Svizzera e l’Unione (misurati dall’entrata nel primo ufficio doganale fino
 allo sdoganamento presso il secondo).
 
-59
+63
 
 0.740.72
 
-60
+64
 
 Ordinamento generale e trasporto combinato
