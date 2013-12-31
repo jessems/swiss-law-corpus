@@ -3,403 +3,251 @@ jurisdiction: "FR"
 number: "835.11"
 title: "Reglement über die familienergänzenden Tagesbetreuungseinrichtungen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/20835/de"
+version: "2014-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/835.11/versions/5679/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4766"
-format: "pdf"
+format: "lexwork"
 ---
 
 835.11
-Reglement
-vom 27. September 2011
 
-über die familienergänzenden
-Tagesbetreuungseinrichtungen (FBR)
+Reglement über die familienergänzenden Tagesbetreuungseinrichtungen
+
+(FBR)
+
+vom 27.09.2011 (Fassung in Kraft getreten am 01.01.2014)
+
 Der Staatsrat des Kantons Freiburg
-gestützt auf das Gesetz vom 9. Juni 2011 über die familienergänzenden
-Tagesbetreuungseinrichtungen (FBG);
+
+gestützt auf das Gesetz vom 9. Juni 2011 über die familienergänzenden Tagesbetreuungseinrichtungen (FBG);
+
 auf Antrag der Direktion für Gesundheit und Soziales,
 
 beschliesst:
-Art. 1
 
-Organisation
+###### Art. 1 Organisation
 
-1 Der Staatsrat:
+<sup>1</sup> Der Staatsrat:
 
-a) setzt zu Beginn jedes Jahres zur Festlegung des finanziellen Beitrags
-des Staates die durchschnittlichen Kosten der Einrichtungen fest (Art. 9
-Abs. 5 FBG);
-b) beschliesst
-eine
-allfällige
-Delegation
-des
-Einzugs
-der
-Arbeitgeberbeiträge (Art. 10 Abs. 3 FBG);
-c) bezeichnet die Mitglieder der beratenden Kommission aus
-Vertreterinnen und Vertretern der Arbeitgeber und des Staates (Art. 10
-Abs. 4 FBG).
-2 Die Direktion für Gesundheit und Soziales (die Direktion):
+- a) setzt zu Beginn jedes Jahres zur Festlegung des finanziellen Beitrags des Staates die durchschnittlichen Kosten der Einrichtungen fest (Art. 9 Abs. 5 FBG);
+- b) beschliesst eine allfällige Delegation des Einzugs der Arbeitgeberbeiträge (Art. 10 Abs. 3 FBG);
+- c) bezeichnet die Mitglieder der beratenden Kommission aus Vertreterinnen und Vertretern der Arbeitgeber und des Staates (Art. 10 Abs. 4 FBG).
 
-a) erlässt nach Anhörung der betroffenen Kreise Richtlinien und
-Empfehlungen für die Festlegung der Voraussetzungen für die
-Erteilung der Bewilligung und die Betreuung;
-b) fällt die Entscheide über den finanziellen Beitrag des Staates (Art. 9
-FBG);
-c) veröffentlicht das Bezugssystem nach Artikel 12 Abs. 2 FBG;
-d) fällt die Entscheide über den Beitrag für besondere Betreuung nach
-Artikel 13 FBG;
-e) entscheidet über die Beitragsgesuche für die Schaffung von
-Betreuungsplätzen in Krippen (Art. 17 FBG);
-1
+<sup>2</sup> Die Direktion für Gesundheit und Soziales (die Direktion):
 
-Familienergänzende Tagesbetreuungseinrichtungen – R
+- a) erlässt nach Anhörung der betroffenen Kreise Richtlinien und Empfehlungen für die Festlegung der Voraussetzungen für die Erteilung der Bewilligung und die Betreuung;
+- b) fällt die Entscheide über den finanziellen Beitrag des Staates (Art. 9 FBG);
+- c) veröffentlicht das Bezugssystem nach Artikel 12 Abs. 2 FBG;
+- d) fällt die Entscheide über den Beitrag für besondere Betreuung nach Artikel 13 FBG;
+- e) entscheidet über die Beitragsgesuche für die Schaffung von Betreuungsplätzen in Krippen (Art. 17 FBG);
+- f) entscheidet über die Beitragsgesuche für die Schaffung von ausserschulischen Betreuungsplätzen (Art. 18 FBG).
 
-f) entscheidet über die Beitragsgesuche für die
-ausserschulischen Betreuungsplätzen (Art. 18 FBG).
+<sup>3</sup> Das Jugendamt (das Amt):
 
-835.11
-Schaffung
+- a) erteilt die Betreuungsbewilligung, nimmt die Tätigkeitsanmeldungen entgegen und registriert sie;
+- b) beaufsichtigt die Betreuungsstätten oder delegiert die Zuständigkeit an Dritte;
+- c) überwacht die von den Gemeinden durchgeführte Abklärung des Bedarfs an Betreuungsplätzen;
+- d) erfasst das Angebot an Betreuungsplätzen;
+- e) erfasst und kontrolliert die Zahl der tatsächlich geleisteten Betreuungsstunden nach Artikel 9 Abs. 3 und 4 FBG;
+- f) legt in Zusammenarbeit mit der Finanzverwaltung die Anforderungen für das Rechnungsmodell in den subventionierten Einrichtungen fest;
+- g) überweist den finanziellen Beitrag des Staates und der Arbeitgeber an die Betreuungseinrichtungen (Art. 9 und 10 FBG);
+- h) entscheidet über die Beitragsgesuche für die Grundausbildung und Weiterbildung des pädagogischen Fachpersonals (Art. 14 und 15 FBG);
+- i) berät die Gemeinden und die Betreuungseinrichtungen.
 
-von
+###### Art. 2 Ausserschulische Betreuung (Art. 4 FBG)
 
-3 Das Jugendamt (das Amt):
+<sup>1</sup> Die vorschulischen Betreuungseinrichtungen können Kindergartenkindern eine ausserschulische Betreuung anbieten.
 
-a) erteilt die Betreuungsbewilligung, nimmt die Tätigkeitsanmeldungen
-entgegen und registriert sie;
-b) beaufsichtigt die Betreuungsstätten oder delegiert die Zuständigkeit an
-Dritte;
-c) überwacht die von den Gemeinden durchgeführte Abklärung des
-Bedarfs an Betreuungsplätzen;
-d) erfasst das Angebot an Betreuungsplätzen;
-e) erfasst und kontrolliert die Zahl der tatsächlich geleisteten
-Betreuungsstunden nach Artikel 9 Abs. 3 und 4 FBG;
-f) legt in Zusammenarbeit mit der Finanzverwaltung die Anforderungen
-für das Rechnungsmodell in den subventionierten Einrichtungen fest;
-g) überweist den finanziellen Beitrag des Staates und der Arbeitgeber an
-die Betreuungseinrichtungen (Art. 9 und 10 FBG);
-h) entscheidet über die Beitragsgesuche für die Grundausbildung und
-Weiterbildung des pädagogischen Fachpersonals (Art. 14 und 15 FBG);
-i) berät die Gemeinden und die Betreuungseinrichtungen.
-Art. 2
+###### Art. 3 Koordination (Art. 5 FBG)
 
-Ausserschulische Betreuung (Art. 4 FBG)
+<sup>1</sup> Für eine möglichst gute Koordination der ausserschulischen Betreuungsangebote mit den Schulzeiten hören die Gemeinden ihre Schulbehörden an.
 
-Die vorschulischen Betreuungseinrichtungen können Kindergartenkindern
-eine ausserschulische Betreuung anbieten.
-Art. 3
+###### Art. 4 Bedarfsabklärung (Art. 6 FBG)
 
-Koordination (Art. 5 FBG)
+<sup>1</sup> Die Gemeinden oder Gemeindeverbände ermitteln nach einem überprüfbaren Verfahren die Zahl und die Art der Betreuungsplätze, die zur Bedarfsdeckung nötig sind.
 
-Für eine möglichst gute Koordination der ausserschulischen
-Betreuungsangebote mit den Schulzeiten hören die Gemeinden ihre
-Schulbehörden an.
-Art. 4
-Bedarfsabklärung (Art. 6 FBG)
-1 Die Gemeinden oder Gemeindeverbände ermitteln nach einem
-überprüfbaren Verfahren die Zahl und die Art der Betreuungsplätze, die zur
-Bedarfsdeckung nötig sind.
-2 Die Abklärung stützt sich auf objektive Kriterien wie etwa statistisch
-belegte Daten, Erhebungen bei der betroffenen Bevölkerung oder
-Vergleiche.
+<sup>2</sup> Die Abklärung stützt sich auf objektive Kriterien wie etwa statistisch belegte Daten, Erhebungen bei der betroffenen Bevölkerung oder Vergleiche.
 
-2
+<sup>3</sup> Für den Vorschulbereich umfasst sie zumindest den Bedarf an Kindertagesstätten und Tagesfamilien sowie an Einrichtungen, deren erster Zweck in der Sozialisierung der Kinder besteht.
 
-Familienergänzende Tagesbetreuungseinrichtungen – R
+<sup>4</sup> Für den ausserschulischen Bereich umfasst sie den Bedarf nach einer Betreuung, die es ermöglicht, Familien- und Berufsleben miteinander zu vereinbaren.
 
-835.11
+<sup>5</sup> Das Amt unterstützt die Gemeinden bei der Bedarfsabklärung, indem es sie berät und Abklärungsinstrumente bereitstellt.
 
-Für den Vorschulbereich umfasst sie zumindest den Bedarf an
-Kindertagesstätten und Tagesfamilien sowie an Einrichtungen, deren erster
-Zweck in der Sozialisierung der Kinder besteht.
-4 Für den ausserschulischen Bereich umfasst sie den Bedarf nach einer
-Betreuung, die es ermöglicht, Familien- und Berufsleben miteinander zu
-vereinbaren.
-5 Das Amt unterstützt die Gemeinden bei der Bedarfsabklärung, indem es
-sie berät und Abklärungsinstrumente bereitstellt.
-6 Die Abklärungsergebnisse werden dem Amt und in geeigneter Weise auch
-den Bürgerinnen und Bürgern mitgeteilt.
-3
+<sup>6</sup> Die Abklärungsergebnisse werden dem Amt und in geeigneter Weise auch den Bürgerinnen und Bürgern mitgeteilt.
 
-Art. 5
+###### Art. 5 Verträge (Art. 6 FGB)
 
-Verträge (Art. 6 FGB)
+<sup>1</sup> Die Verträge nach Artikel 6 FBG regeln zumindest:
 
-1 Die Verträge nach Artikel 6 FBG regeln zumindest:
+- a) die Art und die Modalitäten der Betreuung und die Zahl der Betreuungsplätze;
+- b) die Höhe des Gemeindebeitrags und die Art seiner Gewährung;
+- c) die Grundsätze der Tarifgestaltung;
+- d) die Art der Genehmigung des Voranschlags, der Jahresrechnung, der Tarifskala und des Tätigkeitsberichts;
+- e) den Austausch von Daten zwischen Gemeinde und Betreuungseinrichtung.
 
-a) die Art und die Modalitäten der Betreuung und die Zahl der
-Betreuungsplätze;
-b) die Höhe des Gemeindebeitrags und die Art seiner Gewährung;
-c) die Grundsätze der Tarifgestaltung;
-d) die Art der Genehmigung des Voranschlags, der Jahresrechnung, der
-Tarifskala und des Tätigkeitsberichts;
-e) den
-Austausch
-von
-Daten
-zwischen
-Gemeinde
-und
-Betreuungseinrichtung.
-2 Die Gemeinden können von den Einrichtungen zur Planung notwendige
-anonymisierte Statistikdaten sowie den Voranschlag, die Jahresrechnung
-und den Tätigkeitsbericht verlangen.
-3 Für die Übermittlung von Personendaten gelten die allgemeinen
-Grundsätze des Datenschutzes. Die Gemeinden können insbesondere eine
-Aufstellung der in der Gemeinde wohnhaften Kinder, die die
-Betreuungseinrichtung besuchen und einen Gemeindebeitrag erhalten, der
-von diesen Kindern genutzten Leistungen und des von den Eltern bezahlten
-Tarifs verlangen. Die Übermittlung von Verzeichnissen, in denen
-steuerbare Einkommen aufgeführt sind, ist nur dort zulässig, wo sich die
-Gemeinde an der Finanzierung einer auf dem steuerbaren Einkommen
-beruhenden Sozialskala beteiligt.
-4 Der Staat kann den Gemeinden Musterverträge zur Verfügung stellen.
-5 Die Gemeinden übermitteln dem Amt eine Kopie der Verträge.
+<sup>2</sup> Die Gemeinden können von den Einrichtungen zur Planung notwendige anonymisierte Statistikdaten sowie den Voranschlag, die Jahresrechnung und den Tätigkeitsbericht verlangen.
 
-3
+<sup>3</sup> Für die Übermittlung von Personendaten gelten die allgemeinen Grundsätze des Datenschutzes. Die Gemeinden können insbesondere eine Aufstellung der in der Gemeinde wohnhaften Kinder, die die Betreuungseinrichtung besuchen und einen Gemeindebeitrag erhalten, der von diesen Kindern genutzten Leistungen und des von den Eltern bezahlten Tarifs verlangen. Die Übermittlung von Verzeichnissen, in denen steuerbare Einkommen aufgeführt sind, ist nur dort zulässig, wo sich die Gemeinde an der Finanzierung einer auf dem steuerbaren Einkommen beruhenden Sozialskala beteiligt.
 
-Familienergänzende Tagesbetreuungseinrichtungen – R
+<sup>4</sup> Der Staat kann den Gemeinden Musterverträge zur Verfügung stellen.
 
-835.11
+<sup>5</sup> Die Gemeinden übermitteln dem Amt eine Kopie der Verträge.
 
-Art. 6
-Bedarfsdeckung (Art. 6 FBG)
-Die Gemeinden führen ein Verzeichnis der gemeindeeigenen oder
-vertraglich verpflichteten Tagesbetreuungseinrichtungen mit dem Spektrum
-der angebotenen Leistungen.
-Art. 7
+###### Art. 6 Bedarfsdeckung (Art. 6 FBG)
 
-Finanzieller Beitrag des Staates (Art. 9 FBG)
+<sup>1</sup> Die Gemeinden führen ein Verzeichnis der gemeindeeigenen oder vertraglich verpflichteten Tagesbetreuungseinrichtungen mit dem Spektrum der angebotenen Leistungen.
 
-Für einen Entscheid unterbreiten die Einrichtungen dem Staat in der
-vorgeschriebenen Form und Frist eine Abrechnung der tatsächlich
-geleisteten Betreuungsstunden.
-2 Der Beitrag für die Einrichtungen nach Artikel 9 Abs. 4 FBG wird je nach
-den tatsächlichen Kosten jeder Einrichtung entsprechend entrichtet; der
-Stundentarif, der nach Absatz 1 dieses Artikels für die Kindertagesstätten
-beschlossen wurde, darf nicht überschritten werden. Der Beitrag des Staates
-darf den Beitrag der Gemeinden nicht übersteigen.
-3 Der finanzielle Beitrag wird bis zur Höhe von 80 % der mutmasslichen
-Subvention in vierteljährlichen Raten überwiesen. Der Restbetrag wird
-entrichtet, nachdem die Betreuungseinrichtungen den Finanzabschluss und
-die Jahresaufstellung der tatsächlich geleisteten Stunden vorgelegt haben.
-1
+###### Art. 7 Finanzieller Beitrag des Staates (Art. 9 FBG)
 
-Art. 8
+<sup>1</sup> Für einen Entscheid unterbreiten die Einrichtungen dem Staat in der vorgeschriebenen Form und Frist eine Abrechnung der tatsächlich geleisteten Betreuungsstunden.
 
-Finanzieller Beitrag der Arbeitgeber und der
-Selbstständigerwerbenden (Art. 10 FBG)
-1 Als Arbeitgeber oder Selbstständigerwerbende gelten nach FBG alle
-Personen, die dem Freiburger Gesetz über die Familienzulagen unterstellt
-sind.
-2 Der finanzielle Beitrag wird von den im Kanton Freiburg tätigen
-Familienzulagenkassen eingezogen; diese überweisen ihn dem Staat.
-3 Die Arbeitgeber und die Selbstständigerwerbenden müssen alle Auskünfte
-erteilen, die für die Abgabepflicht, die Festsetzung und die Erhebung des
-Beitrags notwendig sind. Wenn Angaben trotz Mahnung fehlen, wird von
-Amts wegen veranlagt.
-4 Der Beitrag wird in Form einer Anzahlung überwiesen, und die
-Schlussabrechnung wird am Ende des Geschäftsjahres erstellt. Das Amt
-teilt den Betrag unter den Betreuungseinrichtungen auf und entrichtet den
-Beitrag.
-5 Der Staatsrat kann den Einzug der finanziellen Beiträge an ein Dachorgan
-der Familienzulagenkassen delegieren und die Modalitäten im
-Delegationserlass festlegen.
-6 Die beratende Kommission aus Vertreterinnen und Vertretern der
-Arbeitgeber und des Staates zählt fünf bis sieben Mitglieder, wobei drei
-davon die Arbeitgeber vertreten. Sie ist administrativ dem Amt
-4
+<sup>2</sup> Der Beitrag für die Einrichtungen nach Artikel 9 Abs. 4 FBG wird je nach den tatsächlichen Kosten jeder Einrichtung entsprechend entrichtet; der Stundentarif, der nach Absatz 1 dieses Artikels für die Kindertagesstätten beschlossen wurde, darf nicht überschritten werden. Der Beitrag des Staates darf den Beitrag der Gemeinden nicht übersteigen.
 
-Familienergänzende Tagesbetreuungseinrichtungen – R
+<sup>3</sup> Der finanzielle Beitrag wird bis zur Höhe von 80 % der mutmasslichen Subvention in vierteljährlichen Raten überwiesen. Der Restbetrag wird entrichtet, nachdem die Betreuungseinrichtungen den Finanzabschluss und die Jahresaufstellung der tatsächlich geleisteten Stunden vorgelegt haben.
 
-835.11
+###### Art. 8 Finanzieller Beitrag der Arbeitgeber und der Selbstständigerwerbenden (Art. 10 FBG)
 
-angegliedert und den allgemeinen einschlägigen Regeln unterworfen. Die
-Personen, die die Arbeitgeber vertreten, werden von den
-Arbeitgeberdachorganisationen vorgeschlagen.
-Art. 8a
+<sup>1</sup> Als Arbeitgeber oder Selbstständigerwerbende gelten nach FBG alle Personen, die dem Freiburger Gesetz über die Familienzulagen unterstellt sind.
 
-Fonds der Arbeitgeber und der Selbstständigerwerbenden (Art.
-10 FBG)
-1 Es wird ein Fonds geschaffen, aus dem der finanzielle Beitrag der
-Arbeitgeber und der Selbstständigerwerbenden zu einem festen Satz an die
-familienergänzenden Betreuungseinrichtungen verteilt werden soll.
-2 Eine positive Differenz zwischen dem Beitrag der Arbeitgeber und der
-Selbstständigerwerbenden an den Staat und dem Beitrag an die
-Betreuungseinrichtungen für dasselbe Jahr dient der Speisung des Fonds.
-3 Eine negative Differenz zwischen dem Beitrag der Arbeitgeber und der
-Selbstständigerwerbenden an den Staat und dem Beitrag an die
-Betreuungseinrichtungen für dasselbe Jahr wird vom Fonds gedeckt.
-4 Der Fonds darf keine Unterdeckung aufweisen.
-5 Der Fonds wird vom Jugendamt verwaltet. Er wird in der Staatsbilanz
+<sup>2</sup> Der finanzielle Beitrag wird von den im Kanton Freiburg tätigen Familienzulagenkassen eingezogen; diese überweisen ihn dem Staat.
 
-ausgewiesen.
+<sup>3</sup> Die Arbeitgeber und die Selbstständigerwerbenden müssen alle Auskünfte erteilen, die für die Abgabepflicht, die Festsetzung und die Erhebung des Beitrags notwendig sind. Wenn Angaben trotz Mahnung fehlen, wird von Amts wegen veranlagt.
 
-6 Das kantonale Finanzinspektorat kontrolliert die Rechnungen des Fonds.
+<sup>4</sup> Der Beitrag wird in Form einer Anzahlung überwiesen, und die Schlussabrechnung wird am Ende des Geschäftsjahres erstellt. Das Amt teilt den Betrag unter den Betreuungseinrichtungen auf und entrichtet den Beitrag.
 
-Art. 9
-Finanzieller Beitrag der Gemeinden (Art. 11 FBG)
-Die Gemeinden passen ihren finanziellen Beitrag an, um den
-Betreuungseinrichtungen die Einführung degressiver Tarifskalen zu
-ermöglichen.
-Art. 10
-Voraussetzungen (Art. 12 FBG)
-1
-Die Deckung eines Bedarfs gilt als erwiesen, wenn die
-Betreuungseinrichtung einen Belegungsgrad von über 85 % ausweist.
-2 Falls der Belegungsgrad von 85 % nicht erreicht wird, kann der
-finanzielle Beitrag des Staates und der Arbeitgeber während höchstens 2
-Jahren gewährt werden.
-Art. 11
+<sup>5</sup> Der Staatsrat kann den Einzug der finanziellen Beiträge an ein Dachorgan der Familienzulagenkassen delegieren und die Modalitäten im Delegationserlass festlegen.
 
-Beitrag für besondere Betreuung (Art. 13 FBG)
+<sup>6</sup> Die beratende Kommission aus Vertreterinnen und Vertretern der Arbeitgeber und des Staates zählt fünf bis sieben Mitglieder, wobei drei davon die Arbeitgeber vertreten. Sie ist administrativ dem Amt angegliedert und den allgemeinen einschlägigen Regeln unterworfen. Die Personen, die die Arbeitgeber vertreten, werden von den Arbeitgeberdachorganisationen vorgeschlagen.
 
-1 Im Rahmen des Voranschlags kann der Staat einen Teil der Kosten für
+###### Art. 8a Fonds der Arbeitgeber und der Selbstständigerwerbenden (Art. 10 FBG)
 
-besondere Betreuung übernehmen, sofern die Situation dies erfordert.
-Es wird nach den Grundsätzen der Gerechtigkeit und
-Verhältnismässigkeit sowie nach den von der Direktion bestimmten
-Kriterien festgesetzt, welcher Betrag übernommen wird.
-2
+<sup>1</sup> Es wird ein Fonds geschaffen, aus dem der finanzielle Beitrag der Arbeitgeber und der Selbstständigerwerbenden zu einem festen Satz an die familienergänzenden Betreuungseinrichtungen verteilt werden soll.
 
-5
+<sup>2</sup> Eine positive Differenz zwischen dem Beitrag der Arbeitgeber und der Selbstständigerwerbenden an den Staat und dem Beitrag an die Betreuungseinrichtungen für dasselbe Jahr dient der Speisung des Fonds.
 
-835.11
+<sup>3</sup> Eine negative Differenz zwischen dem Beitrag der Arbeitgeber und der Selbstständigerwerbenden an den Staat und dem Beitrag an die Betreuungseinrichtungen für dasselbe Jahr wird vom Fonds gedeckt.
 
-Familienergänzende Tagesbetreuungseinrichtungen – R
+<sup>4</sup> Der Fonds darf keine Unterdeckung aufweisen.
 
-3 Die Betreuungseinrichtungen sind verpflichtet, die Mehrkosten gegenüber
+<sup>5</sup> Der Fonds wird vom Jugendamt verwaltet. Er wird in der Staatsbilanz ausgewiesen.
 
-einer
-ordentlichen
-Betreuung
-Betreuungseinrichtung auszuweisen.
+<sup>6</sup> Das kantonale Finanzinspektorat kontrolliert die Rechnungen des Fonds.
 
-in
+###### Art. 9 Finanzieller Beitrag der Gemeinden (Art. 11 FBG)
 
-der
+<sup>1</sup> Die Gemeinden passen ihren finanziellen Beitrag an, um den Betreuungseinrichtungen die Einführung degressiver Tarifskalen zu ermöglichen.
 
-familienergänzenden
+###### Art. 10 Voraussetzungen (Art. 12 FBG)
 
-Art. 12
+<sup>1</sup> Die Deckung eines Bedarfs gilt als erwiesen, wenn die Betreuungseinrichtung einen Belegungsgrad von über 85 % ausweist.
 
-Kosten der Aus- und Weiterbildung des pädagogischen
-Fachpersonals (Art. 14 und 15 FBG)
-Im Rahmen des Voranschlags kann sich der Staat zu 50 % an den Kosten
-der Aus- und Weiterbildungskurse des pädagogischen Fachpersonals
-beteiligen, sofern die Kurse einem Bedarf entsprechen und deren Qualität
-gewährleistet ist.
-Art. 13
+<sup>2</sup> Falls der Belegungsgrad von 85 % nicht erreicht wird, kann der finanzielle Beitrag des Staates und der Arbeitgeber während höchstens 2 Jahren gewährt werden.
 
-Übergangsbestimmungen
-a) Elternbeitrag (Art. 8 FBG)
-Die Betreuungseinrichtungen geben den finanziellen Beitrag des Staates
-und der Arbeitgeber an die Eltern weiter und passen ihre Tarifskalen
-spätestens mit Wirkung auf den 1. Januar 2012 an. Auf diesen Termin hin
-verabschiedet die Direktion eine Umrechnungsskala und legt im
-darauffolgenden Jahr das Bezugssystem fest.
-Art. 14
-b) Finanzielle Unterstützung der Gemeinden (Art. 11 FBG)
-Die Gemeinden passen ihren finanziellen Beitrag bis spätestens auf den 1.
-Januar 2013 an, um den Betreuungseinrichtungen die Einführung
-degressiver und finanziell tragbarer Tarifskalen zu ermöglichen.
-Art. 15
-c) Fonds zur Förderung von Krippenplätzen (Art. 17 FBG)
-1 Den Beitrag können Kindertagesstätten mit mindestens 10 Plätzen
-erhalten, die dauerhaft an 5 Wochentagen und während jährlich 45 Wochen
-eine Betreuung anbieten.
-2
-Die Direktion setzt die Modalitäten fest und erlässt
-Anwendungsrichtlinien.
-Art. 16
+###### Art. 11 Beitrag für besondere Betreuung (Art. 13 FBG)
 
-d) Fonds zur Förderung von ausserschulischen
-Betreuungsplätzen (Art. 18 FBG)
-1
-Den vollen oder teilweisen Beitrag können ausserschulische
-Betreuungseinrichtungen mit mindestens 10 Plätzen erhalten, die dauerhaft
-an 4 Wochentagen und während jährlich 36 Wochen mindestens eine
-Betreuungseinheit (Morgen, Mittag oder Nachmittag) anbieten.
-2 Der volle Beitrag wird an Einrichtungen entrichtet, die dauerhaft an 5
-Wochentagen und während jährlich 45 Wochen für täglich drei
-Betreuungseinheiten geöffnet sind. Für Einrichtungen, die weniger
-Betreuungseinheiten anbieten, wird der Beitrag im Verhältnis zum
-tatsächlichen Angebot gekürzt.
-6
+<sup>1</sup> Im Rahmen des Voranschlags kann der Staat einen Teil der Kosten für besondere Betreuung übernehmen, sofern die Situation dies erfordert.
 
-835.11
+<sup>2</sup> Es wird nach den Grundsätzen der Gerechtigkeit und Verhältnismässigkeit sowie nach den von der Direktion bestimmten Kriterien festgesetzt, welcher Betrag übernommen wird.
 
-Familienergänzende Tagesbetreuungseinrichtungen – R
+<sup>3</sup> Die Betreuungseinrichtungen sind verpflichtet, die Mehrkosten gegenüber einer ordentlichen Betreuung in der familienergänzenden Betreuungseinrichtung auszuweisen.
 
-Die Direktion setzt
-Anwendungsrichtlinien.
+###### Art. 12 Kosten der Aus- und Weiterbildung des pädagogischen Fachpersonals (Art. 14 und 15 FBG)
 
-3
+<sup>1</sup> Im Rahmen des Voranschlags kann sich der Staat zu 25 % an den Kosten der Aus- und Weiterbildungskurse des pädagogischen Fachpersonals beteiligen, sofern die Kurse einem Bedarf entsprechen und deren Qualität gewährleistet ist.
 
-die
+###### Art. 13 Übergangsbestimmungen – Elternbeitrag (Art. 8 FBG)
 
-Modalitäten
+<sup>1</sup> Die Betreuungseinrichtungen geben den finanziellen Beitrag des Staates und der Arbeitgeber an die Eltern weiter und passen ihre Tarifskalen spätestens mit Wirkung auf den 1. Januar 2012 an. Auf diesen Termin hin verabschiedet die Direktion eine Umrechnungsskala und legt im darauffolgenden Jahr das Bezugssystem fest.
 
-fest
+###### Art. 14 Übergangsbestimmungen – Finanzielle Unterstützung der Gemeinden (Art. 11 FBG)
 
-und
+<sup>1</sup> Die Gemeinden passen ihren finanziellen Beitrag bis spätestens auf den 1. Januar 2013 an, um den Betreuungseinrichtungen die Einführung degressiver und finanziell tragbarer Tarifskalen zu ermöglichen.
 
-erlässt
+###### Art. 15 Übergangsbestimmungen – Fonds zur Förderung von Krippenplätzen (Art. 17 FBG)
 
-Art. 17
-Aufhebung bisherigen Rechts
-Das Ausführungsreglement vom 25. November 1996 zum Gesetz über die
-Einrichtungen zur Betreuung von Kindern im Vorschulalter (SGF 835.11)
-wird aufgehoben.
-Art. 18
+<sup>1</sup> Den Beitrag können Kindertagesstätten mit mindestens 10 Plätzen erhalten, die dauerhaft an 5 Wochentagen und während jährlich 45 Wochen eine Betreuung anbieten.
 
-Änderung bisherigen Rechts
-a) Jugend
-Das Jugendreglement vom 17. März 2009 (JuR) (SGF 835.51) wird wie
-folgt geändert:
+<sup>2</sup> Die Direktion setzt die Modalitäten fest und erlässt Anwendungsrichtlinien.
+
+###### Art. 16 Übergangsbestimmungen – Fonds zur Förderung von ausserschulischen Betreuungsplätzen (Art. 18 FBG)
+
+<sup>1</sup> Den vollen oder teilweisen Beitrag können ausserschulische Betreuungseinrichtungen mit mindestens 10 Plätzen erhalten, die dauerhaft an 4 Wochentagen und während jährlich 36 Wochen mindestens eine Betreuungseinheit (Morgen, Mittag oder Nachmittag) anbieten.
+
+<sup>2</sup> Der volle Beitrag wird an Einrichtungen entrichtet, die dauerhaft an 5 Wochentagen und während jährlich 45 Wochen für täglich drei Betreuungseinheiten geöffnet sind. Für Einrichtungen, die weniger Betreuungseinheiten anbieten, wird der Beitrag im Verhältnis zum tatsächlichen Angebot gekürzt.
+
+<sup>3</sup> Die Direktion setzt die Modalitäten fest und erlässt Anwendungsrichtlinien.
+
+###### Art. 17 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Das Ausführungsreglement vom 25. November 1996 zum Gesetz über die Einrichtungen zur Betreuung von Kindern im Vorschulalter (SGF 835.11) wird aufgehoben.
+
+###### Art. 18 Änderung bisherigen Rechts – Jugend
+
+<sup>1</sup> Das Jugendreglement vom 17. März 2009 (JuR) (SGF 835.51) wird wie folgt geändert:
+
 ...
-Art. 19
-b) Befugnisse der Direktionen
-Die Verordnung vom 12. März 2002 über die Zuständigkeitsbereiche der
-Direktionen des Staatsrats und der Staatskanzlei (ZDirV) (SGF 122.0.12)
-wird wie folgt geändert:
-...
-Art. 20
-c) Subventionen
-Das Subventionsreglement vom 22. August 2000 (SubR) (SGF 616.11)
-wird wie folgt geändert:
-...
-Art. 21
-d) Gesundheitsförderung und Prävention
-Das Reglement vom 14. Juni 2004 über Gesundheitsförderung und
-Prävention (SGF 821.0.11) wird wie folgt geändert:
-...
-Art. 22
 
-e) Bekämpfung übertragbarer Krankheiten
-und weitere gesundheitspolizeiliche Massnahmen
-Der Beschluss vom 5. Dezember 2000 über die Bekämpfung übertragbarer
-Krankheiten und weitere gesundheitspolizeiliche Massnahmen (SGF
-821.41.11) wird wie folgt geändert:
+###### Art. 19 Änderung bisherigen Rechts – Befugnisse der Direktionen
+
+<sup>1</sup> Die Verordnung vom 12. März 2002 über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei (ZDirV) (SGF 122.0.12) wird wie folgt geändert:
+
 ...
-Art. 23
-f) Gesundheitsförderung bei Kindern und Jugendlichen
-Nach Artikel 24 des Gesetzes vom 16. Oktober 2001 über die
-Veröffentlichung der Erlasse (VEG) wird das Gesundheitsgesetz vom 16.
-7
 
-Familienergänzende Tagesbetreuungseinrichtungen – R
+###### Art. 20 Änderung bisherigen Rechts – Subventionen
 
-835.11
+<sup>1</sup> Das Subventionsreglement vom 22. August 2000 (SubR) (SGF 616.11) wird wie folgt geändert:
 
-November 1999 (GesG) (SGF 821.0.1) von den Vollzugsorganen für die
-amtlichen Publikationen wie folgt geändert:
 ...
-Art. 24
-Inkrafttreten
-Dieses Reglement tritt am 1. Oktober 2011 in Kraft, mit Ausnahme der
-Artikel 7, 8, 9, 10 und 15, die am 1. Januar 2012 in Kraft treten.
 
-8
+###### Art. 21 Änderung bisherigen Rechts – Gesundheitsförderung und Prävention
+
+<sup>1</sup> Das Reglement vom 14. Juni 2004 über Gesundheitsförderung und Prävention (SGF 821.0.11) wird wie folgt geändert:
+
+...
+
+###### Art. 22 Änderung bisherigen Rechts – Bekämpfung übertragbarer Krankheiten und weitere gesundheitspolizeiliche Massnahmen
+
+<sup>1</sup> Der Beschluss vom 5. Dezember 2000 über die Bekämpfung übertragbarer Krankheiten und weitere gesundheitspolizeiliche Massnahmen (SGF 821.41.11) wird wie folgt geändert:
+
+...
+
+###### Art. 23 Änderung bisherigen Rechts – Gesundheitsförderung bei Kindern und Jugendlichen
+
+<sup>1</sup> Nach Artikel 24 des Gesetzes vom 16. Oktober 2001 über die Veröffentlichung der Erlasse (VEG) wird das Gesundheitsgesetz vom 16. November 1999 (GesG) (SGF 821.0.1) von den Vollzugsorganen für die amtlichen Publikationen wie folgt geändert:
+
+...
+
+###### Art. 24 Inkrafttreten
+
+<sup>1</sup> Dieses Reglement tritt am 1. Oktober 2011 in Kraft, mit Ausnahme der Artikel 7, 8, 9, 10 und 15, die am 1. Januar 2012 in Kraft treten.
+
+2011_090
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 27.09.2011 | Erlass | Grunderlass | 01.10.2011 | 2011_090 |
+| 27.09.2011 | Art. 7 | eingefügt | 01.01.2012 | 2011_090 |
+| 27.09.2011 | Art. 8 | eingefügt | 01.01.2012 | 2011_090 |
+| 27.09.2011 | Art. 9 | eingefügt | 01.01.2012 | 2011_090 |
+| 27.09.2011 | Art. 10 | eingefügt | 01.01.2012 | 2011_090 |
+| 27.09.2011 | Art. 15 | eingefügt | 01.01.2012 | 2011_090 |
+| 02.10.2012 | Art. 8 | geändert | 01.01.2013 | 2012_094 |
+| 04.02.2013 | Art. 8a | eingefügt | 01.01.2013 | 2013_004 |
+| 11.11.2013 | Art. 12 | geändert | 01.01.2014 | 2013_114 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 27.09.2011 | 01.10.2011 | 2011_090 |
+| Art. 7 | eingefügt | 27.09.2011 | 01.01.2012 | 2011_090 |
+| Art. 8 | eingefügt | 27.09.2011 | 01.01.2012 | 2011_090 |
+| Art. 8 | geändert | 02.10.2012 | 01.01.2013 | 2012_094 |
+| Art. 8a | eingefügt | 04.02.2013 | 01.01.2013 | 2013_004 |
+| Art. 9 | eingefügt | 27.09.2011 | 01.01.2012 | 2011_090 |
+| Art. 10 | eingefügt | 27.09.2011 | 01.01.2012 | 2011_090 |
+| Art. 12 | geändert | 11.11.2013 | 01.01.2014 | 2013_114 |
+| Art. 15 | eingefügt | 27.09.2011 | 01.01.2012 | 2011_090 |
