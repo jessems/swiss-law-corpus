@@ -1,21 +1,21 @@
 ---
 jurisdiction: "SZ"
 number: "145.210"
-title: "Verordnung über die Pensionskasse des Kantons Schwyz"
+title: "Gesetz über die Pensionskasse des Kantons Schwyz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/85772/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85780/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17441"
 format: "pdf-layout"
 ---
 
-# Verordnung über die Pensionskasse des Kantons Schwyz[^1]
+# Gesetz über die Pensionskasse des Kantons Schwyz (Pensionskassengesetz, PKG)[^1]
 
 (Vom 19. Mai 2004)
 
 Der Kantonsrat des Kantons Schwyz,
 
-gestützt auf § 40 Buchstabe d der Kantonsverfassung,[^2] nach Einsicht in Bericht und Vorlage des Regierungsrates,
+nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
 
@@ -25,19 +25,19 @@ beschliesst:
 
 <sup>1</sup> Die Pensionskasse des Kantons Schwyz ist eine öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit. Sie hat ihren Sitz in Schwyz.
 
-<sup>2</sup> Die Pensionskasse versichert ihre Mitglieder und deren Hinterlassenen nach Massgabe dieser Verordnung gegen die wirtschaftlichen Folgen von Alter, Invalidität und Tod. Die Pensionskasse ist im Register für die berufliche Vorsorge eingetragen.
+<sup>2</sup> Die Pensionskasse versichert ihre Mitglieder und deren Hinterlassenen nach Massgabe diesem Gesetz gegen die wirtschaftlichen Folgen von Alter, Invalidität und Tod. Die Pensionskasse ist im Register für die berufliche Vorsorge eingetragen.
 
 ###### § 2 Begriffe
 
 <sup>1</sup> Soweit in den folgenden Paragrafen für Personen die männliche Form verwendet wird, gilt diese auch für die weiblichen Personen.
 
-<sup>2</sup> Im Rahmen dieser Verordnung bedeuten die Begriffe:
+<sup>2</sup> Im Rahmen dieses Gesetzes bedeuten die Begriffe:
 
 - a) Pensionskasse: die Pensionskasse des Kantons Schwyz,
 - b) Mitglieder: die aktiven Versicherten sowie die Alters- und Invalidenrentner,
 - c) BVG-Alter: Differenz zwischen dem laufenden Kalender- und dem Geburtsjahr.
 
-###### § 3[^3] Versichertenkreis
+###### § 3[^2] Versichertenkreis
 
 <sup>1</sup> Die Mitgliedschaft bei der Pensionskasse ist obligatorisch für:
 
@@ -309,10 +309,11 @@ Erfüllt der überlebende Ehegatte keine dieser Voraussetzungen, so hat er Anspr
 
 ###### § 27 Höhe der Beiträge
 
-<sup>1</sup> Die Beiträge der aktiven Versicherten in Prozenten des versicherten Jahresverdienstes betragen: im Risikobeiträge Sparbeiträge Total
+<sup>1</sup> Die Beiträge der aktiven Versicherten in Prozenten des versicherten Jahresverdienstes betragen:
 
-| BVG-Alter | (§ 26 Abs. 1 Bst. a) | (§ 26 Abs. 1 Bst. b) | Beiträge |
+| im | Risikobeiträge | Sparbeiträge | Total |
 |---|---|---|---|
+| BVG-Alter | (§ 26 Abs. 1 Bst. a) | (§ 26 Abs. 1 Bst. b) | Beiträge |
 | 18-22 | 0.7 % |  | 0.7 % |
 | 23-34 | 1.5 % | 3.5 % | 5.0 % |
 | 35-44 | 1.5 % | 5.0 % | 6.5 % |
@@ -410,7 +411,7 @@ Nach Ablauf eines Jahres seit Mitgliedschaftsbeginn ist die Höhe der freiwillig
 
 ###### § 36 Altersrenten
 
-Der gemäss § 10 Abs. 4 resultierende Umwandlungssatz wird beim Altersrentenbeginn ab Inkrafttreten dieser Verordnung wie folgt erhöht:
+Der gemäss § 10 Abs. 4 resultierende Umwandlungssatz wird beim Altersrentenbeginn ab Inkrafttreten dieses Erlasses wie folgt erhöht:
 
 | Im Kalenderjahr | Erhöhung in Prozentpunkten |
 |---|---|
@@ -426,17 +427,17 @@ Der gemäss § 10 Abs. 4 resultierende Umwandlungssatz wird beim Altersrentenbeg
 
 ###### § 37 Unbesoldete Urlaube
 
-<sup>1</sup> Beginnt ein unbesoldeter Urlaub von mindestens vier und maximal zwölf Monaten vor Inkrafttreten dieser Verordnung und endet erst danach, läuft die Risikoversicherung ohne Antrag weiter.
+<sup>1</sup> Beginnt ein unbesoldeter Urlaub von mindestens vier und maximal zwölf Monaten vor Inkrafttreten dieses Erlasses und endet erst danach, läuft die Risikoversicherung ohne Antrag weiter.
 
-<sup>2</sup> Beiträge und allfällige Ansprüche auf Risikoleistungen richten sich ab Inkrafttreten dieser Verordnung nach neuem Recht.
+<sup>2</sup> Beiträge und allfällige Ansprüche auf Risikoleistungen richten sich ab Inkrafttreten dieses Erlasses nach neuem Recht.
 
-<sup>3</sup> Der versicherte Jahresverdienst ab Inkrafttreten dieser Verordnung entspricht dem gemäss bisheriger Verordnung massgebenden anrechenbaren Jahresverdienst vor Beginn des Urlaubes.
+<sup>3</sup> Der versicherte Jahresverdienst ab Inkrafttreten dieses Erlasses entspricht dem gemäss bisheriger Verordnung massgebenden anrechenbaren Jahresverdienst vor Beginn des Urlaubes.
 
 ###### § 38 Bisherige Einzelmitglieder und freiwillige Mitglieder
 
 <sup>1</sup> Die Rechte und Pflichten der bisherigen Einzelmitglieder und freiwilligen Mitglieder richten sich sinngemäss nach neuem Recht, insbesondere nach § 5.
 
-<sup>2</sup> Der unter bisherigem Recht eingefrorene versicherte Verdienst wird per Inkrafttreten dieser Verordnung um den seinerzeit beim Einfrieren des versicherten Verdienstes individuell massgebend gewesenen Koordinationsbetrag bzw. Koordinationsabzug erhöht. Der so erhöhte bisherige versicherte Verdienst gilt als neuer eingefrorener versicherter Jahresverdienst nach den Bestimmungen dieser Verordnung.
+<sup>2</sup> Der unter bisherigem Recht eingefrorene versicherte Verdienst wird per Inkrafttreten dieses Erlasses um den seinerzeit beim Einfrieren des versicherten Verdienstes individuell massgebend gewesenen Koordinationsbetrag bzw. Koordinationsabzug erhöht. Der so erhöhte bisherige versicherte Verdienst gilt als neuer eingefrorener versicherter Jahresverdienst nach den Bestimmungen dieses Erlasses.
 
 ###### § 39 Altrechtliche Spareinleger
 
@@ -446,13 +447,13 @@ Der gemäss § 10 Abs. 4 resultierende Umwandlungssatz wird beim Altersrentenbeg
 
 ###### § 40 Bisherige Renten
 
-<sup>1</sup> Renten, die vor Inkrafttreten dieser Verordnung zu laufen begonnen haben, werden weiterhin in der bisherigen Höhe ausgerichtet. Für die Anwartschaften der Rentenbezüger, die eine Rente nach bisherigem Recht beziehen, gelten ab Inkrafttreten ebenfalls die Bestimmungen der neuen Verordnung. Vorbehalten bleiben die nachfolgenden Absätze.
+<sup>1</sup> Renten, die vor Inkrafttreten dieses Erlasses zu laufen begonnen haben, werden weiterhin in der bisherigen Höhe ausgerichtet. Für die Anwartschaften der Rentenbezüger, die eine Rente nach bisherigem Recht beziehen, gelten ab Inkrafttreten ebenfalls die Bestimmungen des neuen Erlasses. Vorbehalten bleiben die nachfolgenden Absätze.
 
-<sup>2</sup> Die bei Inkrafttreten dieser Verordnung nach bisherigem Recht laufenden AHV-Ersatzrenten werden noch während längstens fünf Jahren, ohne Anpassung an die Teuerung, weitergewährt. Der Anspruch auf eine AHV-Ersatzrente erlischt bereits vorher im Todesfall oder ab Anspruchsbeginn auf eine Rente der AHV bzw. Eidg. IV. Die bezogenen AHV-Ersatzrenten werden ab diesem Zeitpunkt durch eine lebenslängliche Kürzung der bisher laufenden Altersrente kompensiert. Die jährliche Kürzung beträgt weiterhin 7.2 % der Summe der insgesamt bezogenen AHV-Ersatzrenten. Dadurch werden auch die mitversicherten Alterskinderrenten und die Hinterlassenenrenten entsprechend gekürzt.
+<sup>2</sup> Die bei Inkrafttreten dieses Erlasses nach bisherigem Recht laufenden AHV-Ersatzrenten werden noch während längstens fünf Jahren, ohne Anpassung an die Teuerung, weitergewährt. Der Anspruch auf eine AHV-Ersatzrente erlischt bereits vorher im Todesfall oder ab Anspruchsbeginn auf eine Rente der AHV bzw. Eidg. IV. Die bezogenen AHV-Ersatzrenten werden ab diesem Zeitpunkt durch eine lebenslängliche Kürzung der bisher laufenden Altersrente kompensiert. Die jährliche Kürzung beträgt weiterhin 7.2 % der Summe der insgesamt bezogenen AHV-Ersatzrenten. Dadurch werden auch die mitversicherten Alterskinderrenten und die Hinterlassenenrenten entsprechend gekürzt.
 
-<sup>3</sup> Für die bisherigen temporären Invaliden- und Ehegattenrenten, die noch vor Inkrafttreten dieser Verordnung zu laufen begonnen haben, wird das Sparguthaben des invaliden bzw. verstorbenen Kassenmitgliedes weiterhin mit Zins und den bisher gültigen Spargutschriftensätzen weitergeführt. Konsequenterweise basieren die entsprechenden Spargutschriften auf den vor Inkrafttreten dieser Verordnung massgebenden koordinierten versicherten Verdiensten. Bei der Ablösung dieser temporär laufenden Invaliden- und Ehegattenrenten wird auch nach Inkrafttreten dieser Verordnung weiterhin der bisherige Umwandlungssatz von 7.2 % angewendet.
+<sup>3</sup> Für die bisherigen temporären Invaliden- und Ehegattenrenten, die noch vor Inkrafttreten dieses Erlasses zu laufen begonnen haben, wird das Sparguthaben des invaliden bzw. verstorbenen Kassenmitgliedes weiterhin mit Zins und den bisher gültigen Spargutschriftensätzen weitergeführt. Konsequenterweise basieren die entsprechenden Spargutschriften auf den vor Inkrafttreten dieses Erlasses massgebenden koordinierten versicherten Verdiensten. Bei der Ablösung dieser temporär laufenden Invaliden- und Ehegattenrenten wird auch nach Inkrafttreten dieses Erlasses weiterhin der bisherige Umwandlungssatz von 7.2 % angewendet.
 
-<sup>4</sup> Beim Tod eines Invalidenrentners, dessen Anspruch auf eine lebenslängliche Invalidenrente bereits unter der Verordnung vom 24. Oktober 1979[^4] oder unter vorher gültigen Verordnungen entstanden ist, entsteht kein Anspruch auf ein Todesfallkapital nach § 17.
+<sup>4</sup> Beim Tod eines Invalidenrentners, dessen Anspruch auf eine lebenslängliche Invalidenrente bereits unter der Verordnung vom 24. Oktober 1979[^3] oder unter vorher gültigen Verordnungen entstanden ist, entsteht kein Anspruch auf ein Todesfallkapital nach § 17.
 
 ###### § 41 Eingetragene gleichgeschlechtliche Partnerschaften
 
@@ -464,13 +465,13 @@ Der gemäss § 10 Abs. 4 resultierende Umwandlungssatz wird beim Altersrentenbeg
 
 ###### § 42 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die Versicherungskasse des Kantons Schwyz vom 11. Mai 1994[^5] aufgehoben.
+Mit dem Inkrafttreten dieses Erlasses wird die Verordnung über die Versicherungskasse des Kantons Schwyz vom 11. Mai 1994[^4] aufgehoben.
 
 ###### § 43 Änderung bisherigen Rechts
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-- a) Personal- und Besoldungsverordnung vom 26. Juni 1991:[^6]
+- a) Personal- und Besoldungsverordnung vom 26. Juni 1991:[^5]
 
 § 21d Abs. 1
 
@@ -482,7 +483,7 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 
 <sup>2</sup> Die Höhe der Überbrückungsrente entspricht grundsätzlich der maximalen AHV-Altersrente, multipliziert mit dem durchschnittlichen Beschäftigungsgrad beim Kanton während der letzten zehn Jahre vor der Pensionierung. Besteht ein Anspruch auf eine Viertelrente, eine halbe Rente oder eine Dreiviertelrente der Eidg. Invalidenversicherung, entspricht die Höhe der Überbrückungsrente drei Vierteln, der Hälfte bzw. einem Viertel davon. Besteht ein Anspruch auf eine ganze Rente der Eidg. Invalidenversicherung, entfällt der Anspruch auf eine Überbrückungsrente.
 
-- b) Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule vom 27. Juni 2002:[^7]
+- b) Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule vom 27. Juni 2002:[^6]
 
 § 16 Abs. 1
 
@@ -494,13 +495,13 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 
 <sup>2</sup> Die Höhe der Überbrückungsrente entspricht grundsätzlich der maximalen AHV-Altersrente, multipliziert mit dem durchschnittlichen Beschäftigungsgrad beim Schulträger während der letzten zehn Jahre vor der Pensionierung. Besteht ein Anspruch auf eine Viertelrente, eine halbe Rente oder eine Dreiviertelrente der Eidg. Invalidenversicherung, entspricht die Höhe der Überbrückungsrente drei Vierteln, der Hälfte bzw. einem Viertel davon. Besteht ein Anspruch auf eine ganze Rente der Eidg. Invalidenversicherung, entfällt der Anspruch auf eine Überbrückungsrente.
 
-###### § 44 Inkraftsetzung
+###### § 44[^7] Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Diese Verordnung untersteht dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^8]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^8]
 
 # Anhang
 
@@ -529,11 +530,11 @@ Entwicklung des modellmässigen Sparguthabens in Prozenten des versicherten Jahr
 | 41 | 189 % | 61 | 655 % |
 | 42 | 204 % | 62 63 | 688 % 722 % |
 
-[^1]: GS 20-551 mit Änderung vom 18. November 2009 (Justizverordnung, GS 22-82o).
-[^2]: SRSZ 100.000.
-[^3]: Abs. 1 Bst. f in der Fassung vom 18. November 2009.
-[^4]: GS 17-163.
-[^5]: GS 18-415.
-[^6]: SRSZ 145.110.
-[^7]: SRSZ 612.110.
-[^8]: 1. Januar 2005 (Abl 2004 1418). Änderung vom 18. November 2009 ist am 1. Januar 2011 (Abl 2010 1508) in Kraft getreten.
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 20-551 mit Änderung vom 18. November 2009 (Justizverordnung, GS 22-82o) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^2]: Abs. 1 Bst. f in der Fassung vom 18. November 2009.
+[^3]: GS 17-163.
+[^4]: GS 18-415.
+[^5]: SRSZ 145.110.
+[^6]: SRSZ 612.110.
+[^7]: Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
+[^8]: 1. Januar 2005 (Abl 2004 1418). Änderungen vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
