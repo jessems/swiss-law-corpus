@@ -4,8 +4,8 @@ sr: "916.131.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/570"
 title: "Verordnung vom 21. August 2013 über die ausserordentliche finanzielle Unterstützung der Verwertung von Birnensaftkonzentrat"
 lang: "de"
-version: "2013-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/570/20130915/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-570-20130915-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/570/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-570-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 über die ausserordentliche finanzielle Unterstützung
 der Verwertung von Birnensaftkonzentrat
-vom 21. August 2013 (Stand am 15. September 2013)
+vom 21. August 2013 (Stand am 1. Januar 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 177 Absatz 1 des Landwirtschaftsgesetzes vom 29. April 19981,
@@ -66,33 +66,22 @@ a.
 den von der Branche festgelegten und vom Bundesamt für Landwirtschaft
 (BLW) anerkannten minimalen Qualitätsvorschriften entspricht; und
 
-b.
-
-dem BLW von einer gewerblichen Mosterei gemäss Artikel 9 Absatz 1 der
-Obst- und Gemüseverordnung vom 7. Dezember 19982 gemeldet wurde.
-
 AS 2013 2779
 1
 SR 910.1
-2
-SR 916.131.11
 
 1
 
 916.131.12
 
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+Landwirtschaftliche Produktion
 
+b.2 dem BLW von einer gewerblichen Mosterei gemäss Artikel 6 der Obstverordnung vom 23. Oktober 20133 gemeldet wurde.
 2 Keine Beiträge werden ausgerichtet für Konzentrat:
 
-a.
-
-das zur Normalversorgung einer Mosterei nach Artikel 4 Absatz 3 der Obstund Gemüseverordnung vom 7. Dezember 1998 gehört;
-
-b.
-
-für dessen Lagerung die Mosterei Beiträge nach Artikel 4 Absatz 1 der Obstund Gemüseverordnung vom 7. Dezember 1998 erhält;
-
+a.4 das zur Normalversorgung einer Mosterei nach Artikel 1 Absatz 6 der Obstverordnung gehört;
+b.5 für dessen Lagerung die Mosterei Beiträge nach Artikel 1 Absatz 1 der
+Obstverordnung erhält;
 c.
 
 das in den Export gelangt;
@@ -139,7 +128,28 @@ den Beitrag je Kilogramm Konzentrat, um den die bietende Person ersucht.
 
 2 Ein Gebot muss eine Mindestmenge von 5000 Kilogramm umfassen.
 3 Eine Person kann höchstens drei Gebote einreichen.
-4 Die Gebote müssen mittels Formular3 beim BLW eingereicht werden.
+
+2
+3
+4
+5
+
+2
+
+Fassung gemäss Art. 12 der Obstverordnung vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3961).
+SR 916.131.11
+Fassung gemäss Art. 12 der Obstverordnung vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3961).
+Fassung gemäss Art. 12 der Obstverordnung vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3961).
+
+Ausserordentliche
+finanzielle Unterstützung der Verwertung von Birnensaftkonzentrat. V
+
+916.131.12
+
+4 Die Gebote müssen mittels Formular6 beim BLW eingereicht werden.
 5 Nach Ablauf der Frist darf ein Gebot weder geändert noch zurückgezogen werden.
 
 Art. 7
@@ -149,24 +159,11 @@ Zuteilung der Beiträge
 1 Die Beiträge werden in aufsteigender Reihenfolge zugeteilt, beginnend beim Gebot
 
 mit dem tiefsten Beitrag pro Kilogramm.
-
-3
-
-2
-
-Das Formular kann kostenlos abgerufen werden beim Bundesamt für Landwirtschaft
-unter www.blw.admin.ch
-
-Ausserordentliche finanzielle Unterstützung
-der Verwertung von Birnensaftkonzentrat
-
-916.131.12
-
 2 Übersteigen die höchsten noch zu berücksichtigenden Gebote die Maximalmenge
+
 von 850 Tonnen, so werden die Mengen der Gebote entsprechend gekürzt. Wird
 dadurch die Mindestmenge nach Artikel 6 Absatz 2 nicht mehr erreicht, so kann die
 bietende Person ihr Gebot zurückziehen.
-
 Art. 8
 
 Auszahlung der Beiträge
@@ -178,8 +175,8 @@ des Konzentrats oder die Kaufverträge, die sie mit den Mostereien abgeschlossen
 hat, einzureichen.
 2 Ist die beitragsberechtigte Person eine gewerbliche Mosterei, die Beiträge nach
 
-Artikel 4 Absatz 1 der Obst- und Gemüseverordnung vom 7. Dezember 19984 erhält,
-so hat sie beim BLW spätestens am 6. Dezember 2013 eine Verwertungsverpflichtung einzureichen.
+Artikel 1 Absatz 1 der Obstverordnung vom 23. Oktober 20137 erhält, so hat sie
+beim BLW spätestens am 6. Dezember 2013 eine Verwertungsverpflichtung einzureichen.8
 3 Das BLW prüft die eingereichten Dokumente und zahlt der beitragsberechtigten
 
 Person den Beitrag aus.
@@ -200,7 +197,23 @@ Art. 11
 Rückerstattung unrechtmässig bezogener Beiträge
 
 Zu Unrecht bezogene Beiträge müssen rückerstattet werden.
+
+6
+7
+8
+
+Das Formular kann kostenlos abgerufen werden beim Bundesamt für Landwirtschaft
+unter www.blw.admin.ch
+SR 916.131.11
+Fassung gemäss Art. 12 der Obstverordnung vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3961).
+
+3
+
+916.131.12
 Art. 12
+
+Landwirtschaftliche Produktion
 
 Vollzug
 
@@ -212,13 +225,3 @@ Inkrafttreten und Geltungsdauer
 Diese Verordnung tritt am 15. September 2013 in Kraft und gilt bis zum 31. Dezember 2015.
 
 4
-
-SR 916.131.11
-
-3
-
-916.131.12
-
-4
-
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
