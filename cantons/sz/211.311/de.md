@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "211.311"
 title: "Vollzugsverordnung zum Kindes- und Erwachsenenschutzrecht"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/84147/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/84149/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17039"
 format: "pdf"
 ---
@@ -59,10 +59,11 @@ b) Amtsbeistandschaft Höfe:
 Feusisberg, Freienbach und Wollerau.
 1
 
-1.2.2013
+SRSZ 1.1.2015
 
 1
 
+211.311
 c)
 
 §4
@@ -152,8 +153,7 @@ Die KESB führen das Verfahren von der Sachverhaltsabklärung bis zum Entscheid.
 Die KESB können zur Aufgabenerfüllung, namentlich zur Sachverhaltsabklärung, weitere Personen beiziehen.
 3
 Sie arbeiten mit den kommunalen Sozialdiensten im Rahmen der Rechtshilfe
-nach § 20 der Verordnung über die Verwaltungsrechtspflege vom 6. Juni 1974 3
-zusammen.
+nach § 20 des Verwaltungsrechtspflegegesetzes 3 zusammen.
 1
 
 § 11
@@ -180,10 +180,12 @@ Vormund
 
 Die Bestimmungen über die Mandatsführung des Beistandes gelten sinngemäss
 für den Vormund einer minderjährigen Person.
-1.2.2013
+
+SRSZ 1.1.2015
 
 3
 
+211.311
 § 14
 
 Beistände
@@ -207,6 +209,7 @@ Die Einzelheiten regeln die KESB.
 
 Entschädigung
 
+1
 Der Mandatsträger erhält je nach den Anforderungen an die Mandatsführung,
 der Höhe des Vermögens und dem zeitlichen Aufwand eine Entschädigung zwischen Fr. 50.-- und Fr. 180.-- pro Stunde.
 2
@@ -216,13 +219,12 @@ erhöht werden.
 Verlangt die Massnahme den Einsatz einer privaten Fachperson, kann diese
 nach dem entsprechenden Berufstarif oder nach den üblichen Ansätzen mit
 einem Abzug von 20 Prozent entschädigt werden.
-1
 
-§ 17
+§ 17 5
 
 Spesenersatz
 
-Fahrspesen und Auslagen richten sich nach den Ansätzen der Vollzugsverordnung zur Personal- und Besoldungsverordnung vom 4. Dezember 2007 5.
+Fahrspesen und Auslagen richten sich nach den Ansätzen der Vollzugsverordnung zum Personalgesetz vom 4. Dezember 2007. 6
 § 18
 
 Kostentragung
@@ -265,7 +267,7 @@ VI. Schlussbestimmungen
 Aufhebung und Änderung bisherigen Rechts
 
 Mit dem Inkrafttreten dieser Vollzugsverordnung wird der Regierungsratsbeschluss über die Aufbewahrung und Anlage von Mündelvermögen bei Banken
-vom 17. Dezember 2002 6 aufgehoben.
+vom 17. Dezember 2002 7 aufgehoben.
 2
 Die Änderung bisherigen Rechts wird im Anhang geregelt.
 1
@@ -274,21 +276,22 @@ Die Änderung bisherigen Rechts wird im Anhang geregelt.
 
 Inkrafttreten
 
-Diese Verordnung tritt am 1. Januar 2013 in Kraft. 7
+Diese Verordnung tritt am 1. Januar 2013 in Kraft. 8
 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
 1
 2
 
-1.2.2013
+SRSZ 1.1.2015
 
 5
 
+211.311
 Anhang
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
 1. Vollzugsverordnung über die Aufgaben und die Gliederung der Departemente
-und der Staatskanzlei vom 11. September 2007 8
+und der Staatskanzlei vom 11. September 2007 9
 
 § 2 Bst. b
 (Dem Departement des Innern sind folgende Aufgaben zugeteilt:)
@@ -299,7 +302,7 @@ b) Ämter:
 - Amt für Kindes- und Erwachsenenschutz Innerschwyz (KESI),
 - Amt für Kindes- und Erwachsenenschutz Ausserschwyz (KESA).
 2. Reglement über die Prüfung und die Wahl der Land- und Gemeindeschreiber
-vom 21. Oktober 1997 9
+vom 21. Oktober 1997 10
 
 § 5 Abs. 1
 1
@@ -307,14 +310,16 @@ Die Prüfung bezieht sich auf Kenntnisse in der Verwaltungsführung sowie in
 den Grundzügen des Staats- und Verwaltungsrechtes von Bund, Kanton und
 Gemeinden sowie des Privatrechts (Personenrecht, Beurkundungsrecht, Kindesund Erwachsenenschutzrecht, Erbrecht), soweit diese Gebiete für die Tätigkeit
 des Gemeindeschreibers von Bedeutung sind.
-3. Kantonale Vollzugsverordnung zum Bundesgesetz über die direkte Bundessteuer vom 20. Dezember 1994 10
+3. Kantonale Vollzugsverordnung zum Bundesgesetz über die direkte Bundessteuer vom 20. Dezember 1994 11
 
 § 9 Abs. 2
-2
 Die Inventaraufnahme und die Siegelung erfolgen durch die Erbschaftsämter
 nach Weisung der kantonalen Steuerverwaltung (Art. 159 DBG).
+
+2
+
 4. Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz
-vom 20. Januar 1975 11
+vom 20. Januar 1975 12
 
 § 16 Ziff. 1
 1 Abfassung und Beurkundung einer öffentlichen
@@ -393,9 +398,11 @@ Verfügungen
 des Schutzbefohlenen
 Die gleiche Gebühr wird erhoben beim endgültigen
 Rückzug des Vermögens.
-1.2.2013
+SRSZ 1.1.2015
 
 7
+
+211.311
 
 15b Prüfung und Vormerkung des Berichtes des überlebenden Ehegatten über das Kindsvermögen:
 ½ Promille des reinen Vermögens, jedoch
@@ -409,7 +416,8 @@ und des Berichtes des Beistandes
 Berichtsperiode
 20 Behandlung anderer Geschäfte
 
-höchstens 100.40.bis 3 000.50.-
+höchstens
+100.40.bis 3 000.50.-
 
 bis
 
@@ -439,11 +447,11 @@ bis
 
 5 000.-
 
-5. Kantonale Zivilstandsverordnung vom 12. November 2003 12
+5. Kantonale Zivilstandsverordnung vom 12. November 2003 13
 
 §8
 Wer ein Kind unbestimmter Abstammung findet, hat sofort die Kindesschutzbehörde des Fundortes zu benachrichtigen.
-6. Gebührentarif für Notare und Grundbuchverwalter sowie freiberufliche Urkundspersonen 13
+6. Gebührentarif für Notare und Grundbuchverwalter sowie freiberufliche Urkundspersonen 14
 
 § 5 Abs. 1 Nr. 7
 7
@@ -459,14 +467,16 @@ bis
 800.-
 
 7. Reglement über die kantonalen Spezialdienste der Volksschule vom 14. Juni
-2006 14
+2006 15
 
 § 2 Abs. 1
-1
 Zur Anmeldung bei der Abteilung Schulpsychologie oder bei der Abteilung
 Logopädie berechtigt sind:
 - Erziehungsberechtigte;
 - Lehrpersonen, Ärzte und Ärztinnen, Schul- und Kindesschutzbehörden.
+
+1
+
 § 4 Bst. a
 (Die Abteilung Schulpsychologie erfüllt in Zusammenhang mit Kindern und
 Jugendlichen mit besonderen Bedürfnissen folgende Aufgaben:)
@@ -480,44 +490,48 @@ Beratung von Schülerinnen und Schülern, Erziehungsberechtigten, Lehrpersonen, 
 und Förderung beteiligten Fachpersonen und Institutionen in schulpsychologischen und behinderungsspezifischen Fragen;
 
 8. Vollzugsverordnung zur Verordnung über Ausbildungsbeiträge vom 30. April
-2003 15
+2003 16
 
 § 16 Abs. 2
-2
 Bei minderjährigen Personen reichen die gesetzliche Vertreterin oder der gesetzliche Vertreter das Gesuch ein.
+
+2
 
 1
 
-GS 23-63.
+GS 23-63 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+2
 SRSZ 210.100.
 3
 SRSZ 234.110.
 4
 SR 211.222.338.
 5
-SRSZ 145.111.
+Fassung vom 17. Dezember 2013.
 6
-GS 20-359.
+SRSZ 145.111.
 7
-Abl 2012 2958.
+GS 20-359.
 8
-SRSZ 143.111.
+Abl 2012 2958; Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in
+Kraft getreten.
 9
-SRSZ 152.113.
+SRSZ 143.111.
 10
-SRSZ 171.111.
+SRSZ 152.113.
 11
-SRSZ 173.111.
+SRSZ 171.111.
 12
-SRSZ 211.111.
+SRSZ 173.111.
 13
-SRSZ 213.512.
+SRSZ 211.111.
 14
-SRSZ 614.211.
+SRSZ 213.512.
 15
+SRSZ 614.211.
+16
 SRSZ 661.111.
-2
 
-1.2.2013
+SRSZ 1.1.2015
 
 9
