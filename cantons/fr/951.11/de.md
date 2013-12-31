@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "951.11"
 title: "Reglement über den Tourismus"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/24997/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/24999/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5564"
 format: "pdf"
 ---
@@ -43,7 +43,8 @@ Art. 2
 Offizielle Grenzen der Tourismusregionen
 (Art. 5 Abs. 2 und 8 Bst. d TG)
 1 Die regionale Tourismusorganisation oder gegebenenfalls die lokale
-Tourismusorganisation des
+Tourismusorganisation
+des
 betroffenen kantonalen
 touristischen
 Entwicklungsschwerpunkts unterbreitet den Entwurf über die Grenzen ihrer
@@ -347,7 +348,7 @@ b) bis zum 31. Oktober über ihr Tätigkeitsprogramm für das folgende
 Geschäftsjahr.
 Art. 23
 Entzug der Anerkennung (Art. 22 TG)
-Erfüllt eine lokale Organisation die gesetzlichen Anforderungen nicht
+1 Erfüllt eine lokale Organisation die gesetzlichen Anforderungen nicht
 mehr, so setzt ihr der FTV in Form einer Verwarnung eine angemessene
 Frist, innerhalb der die Organisation sich den Vorschriften anpassen muss.
 2 Die betroffenen Gemeinden und die betroffene regionale Organisation
@@ -362,7 +363,6 @@ Recht, Aufenthaltstaxen zu erheben.
 den Abschluss der Jahresrechnung. Erhobene, aber nicht verwendete lokale
 Aufenthaltstaxen werden gegebenenfalls dem FTV überwiesen. Dieser setzt
 sie für Leistungen zugunsten der Gäste ein.
-1
 
 7
 
@@ -418,8 +418,8 @@ Beiträge des Marketingfonds (Art. 25 TG)
 
 1 Der Beitrag des Marketingfonds an ein Projekt wird gestützt auf dessen
 
-Ausgabenbudget festgelegt; dieses wird pauschal um 30 % erhöht, um die
-
+Ausgabenbudget festgelegt. Für Projekte in Verbindung mit strategischen
+Kampagnen kann dieser Beitrag um bis zu 30 % erhöht werden, um die
 8
 
 Tourismus – R
@@ -689,11 +689,8 @@ Pauschaltaxe (Art. 37 und 38 TG)
 1 Der Pauschalbetrag nach Artikel 37 und 38 des Gesetzes wird für das
 
 laufende Jahr ab dem 1. März fällig.
-
 2 Unter Vorbehalt von Artikel 41 dieses Reglements kann er nicht aufgeteilt
-
 werden.
-
 3. Erhebung und Inkasso der Taxe
 Art. 50
 
@@ -1004,7 +1001,8 @@ Objekte von grosser Bedeutung und allgemeinem Interesse
 Als Objekte von allgemeinem Interesse und grosser Bedeutung für die
 kantonale Tourismuswirtschaft gelten Objekte:
 a) deren Verschwinden nach Meinung von Sachverständigen einen
-beachtlichen und dauerhaften Einfluss auf die gesamte
+beachtlichen und
+dauerhaften Einfluss auf die gesamte
 Wettbewerbsfähigkeit des Freiburger Tourismusangebots hat und
 b) die ohne besondere Beschränkungen zugänglich sind.
 Art. 75
@@ -1136,10 +1134,11 @@ mindestens einmal in fünf Jahren einer Mehrjahresbilanz; diese Berichte
 werden der Direktion zur Kenntnis gebracht.
 Art. 88
 Wegnetze (Art. 65 TG)
-1 Strecken, die reinen Sportzwecken dienen, gehören nicht zu den
+Strecken, die reinen Sportzwecken dienen, gehören nicht zu den
 offiziellen Freizeitwegnetzen.
 2 Die Genehmigung eines neuen Freizeitwegnetzes oder Netzabschnitts
 durch die Direktion wird im Amtsblatt veröffentlicht.
+1
 
 22
 

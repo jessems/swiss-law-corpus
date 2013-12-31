@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "951.11"
 title: "Reglement über den Tourismus"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/24997/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/24999/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5564"
 format: "pdf"
 ---
@@ -63,11 +63,14 @@ Mandats externes (art. 6 al. 3 LT)
 1 Les organisations touristiques régionales et les sociétés de développement
 
 portent à la connaissance de l’UFT les mandats externes qu’elles assument.
+
 2 Les tâches usuelles des collectivités publiques ne peuvent faire l’objet
+
 d’un mandat à une société de développement que si elles sont en rapport
 direct avec les activités de celle-ci et pour autant seulement que l’ensemble
 des coûts et charges y afférant sont dûment assumés par le mandant.
 2. L’Union fribourgeoise du tourisme (UFT)
+
 Art. 4
 
 Représentation de l’Etat (art. 7 LT)
@@ -371,8 +374,10 @@ de procédure et se détermine par analogie.
 Art. 27
 Contributions du Fonds de marketing (art. 25 LT)
 1 Pour chaque projet, la contribution du Fonds de marketing est décidée sur
-la base du budget des dépenses, augmenté forfaitairement de 30 % pour
-tenir compte des coûts de planification, de préparation et de suivi.
+la base du budget des dépenses. Les projets liés aux campagnes stratégiques
+peuvent bénéficier d’un forfait supplémentaire allant jusqu’à 30 % de la
+contribution pour tenir compte des coûts de planification, de préparation et
+de suivi.
 2 Cette contribution ne peut excéder le montant initialement décidé ; elle est
 en revanche réduite en cas de dépenses effectives inférieures.
 3 Des acomptes peuvent être libérés en fonction des échéances de paiement
@@ -556,8 +561,11 @@ Classification des sociétés de développement (art. 34 al. 2 LT)
 La classification des sociétés de développement mentionne pour chacune
 d’elles les communes concernées.
 Art. 45
+
 Adaptation du tarif selon les prestations (art. 34 al. 2 LT)
+
 1 Toute demande d’adaptation tarifaire en matière de taxe de séjour fondée
+
 sur l’évolution des prestations et services est adressée à l’UFT en la forme
 écrite, accompagnée des justificatifs appropriés.
 2 Après évaluation, l’UFT transmet la demande au Conseil d’Etat,
@@ -655,6 +663,7 @@ b) Bateaux habitables : responsables de l’encaissement
 (art. 40 al. 2 LT)
 L’encaissement de la taxe de séjour due par le propriétaire d’un bateau
 habitable incombe à l’exploitant du port d’attache.
+
 Art. 52
 
 c) Obligation de renseigner (art. 37 al. 2 LT)
@@ -1035,8 +1044,11 @@ pédestres de montagne.
 pluriannuel au moins tous les cinq ans ; ces rapports sont portés à la
 connaissance de la Direction.
 Art. 88
+
 Réseaux (art. 65 LT)
+
 1 Les parcours à vocation et usage sportifs ne font pas partie des réseaux de
+
 randonnée officiels.
 2 L’approbation par la Direction de nouveaux réseaux ou secteurs de
 réseaux de randonnée officiels fait l’objet d’une publication dans la Feuille
