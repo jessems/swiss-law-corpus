@@ -3,19 +3,19 @@ jurisdiction: "SZ"
 number: "143.210"
 title: "Gesetz über die wirkungsorientierte Verwaltungsführung"
 lang: "de"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/85547/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85553/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17394"
 format: "pdf-layout"
 ---
 
-# Verordnung über die wirkungsorientierte Verwaltungsführung (WOV)[^1]
+# Gesetz über die wirkungsorientierte Verwaltungsführung (WOV)[^1]
 
 (Vom 17. März 1999)
 
 Der Kantonsrat des Kantons Schwyz,
 
-gestützt auf § 40 der Kantonsverfassung,[^2] nach Einsicht in Bericht und Vorlage des Regierungsrates,
+nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
 
@@ -25,19 +25,19 @@ beschliesst:
 
 Die wirkungsorientierte Verwaltungsführung (WOV) fördert eine bedarfsgerechte, qualitätsbewusste und wirtschaftliche Versorgung der Bevölkerung mit öffentlichen Gütern und Dienstleistungen.
 
-###### § 2 2. Verwaltungseinheiten
+###### § 2[^2] 2. Verwaltungseinheiten
 
-Departemente, Ämter, Anstalten und Dienststellen werden in der Verordnung als Verwaltungseinheiten bezeichnet.
+Departemente, Ämter, Anstalten und Dienststellen werden im Gesetz als Verwaltungseinheiten bezeichnet.
 
 ###### § 3[^3] 3. Gegenstand
 
-<sup>1</sup> Die Verordnung schafft für Verwaltungseinheiten die rechtlichen Voraussetzungen, damit sie ihre Aufgaben nach den Grundsätzen der wirkungsorientierten Verwaltungsführung (WOV) erfüllen können.
+<sup>1</sup> Das Gesetz schafft für Verwaltungseinheiten die rechtlichen Voraussetzungen, damit sie ihre Aufgaben nach den Grundsätzen der wirkungsorientierten Verwaltungsführung (WOV) erfüllen können.
 
-<sup>2</sup> Zu diesem Zweck enthält die Verordnung besondere Instrumente, Zuständigkeiten und Verfahren, die von den allgemeinen Vorschriften über die Organisation und den Finanzhaushalt abweichen.
+<sup>2</sup> Zu diesem Zweck enthält das Gesetz besondere Instrumente, Zuständigkeiten und Verfahren, die von den allgemeinen Vorschriften über die Organisation und den Finanzhaushalt abweichen.
 
 ###### § 4[^4] 4. Geltungsbereich
 
-<sup>1</sup> Diese Verordnung gilt für diejenigen Verwaltungseinheiten, die mit einem Leistungsauftrag gemäss § 5 ausgestattet sind. Sie gilt nicht für Verträge mit Dritten.
+<sup>1</sup> Das Gesetz gilt für diejenigen Verwaltungseinheiten, die mit einem Leistungsauftrag gemäss § 5 ausgestattet sind. Es gilt nicht für Verträge mit Dritten.
 
 <sup>2</sup> Mit Ausnahme der nachfolgenden Bestimmungen bleiben diese Verwaltungseinheiten an die für die übrige kantonale Verwaltung geltenden Vorschriften gebunden.
 
@@ -130,38 +130,38 @@ Das Globalbudget ist der geplante Nettoaufwand der Laufenden Rechnung einer Verw
 
 Verwaltungseinheiten, die mit einem Globalbudget ausgestattet werden, sind von der qualitativen und quantitativen Bindung von Voranschlagskrediten befreit.
 
-###### § 18 5. Investitionsausgaben
+###### § 18[^17] 5. Investitionsausgaben
 
 <sup>1</sup> Investitionsausgaben können nicht in Globalkredite und Globalbudgets eingestellt werden.
 
-<sup>2</sup> Wird das Strassenwesen mit einem Leistungsauftrag ausgestattet, sind nur noch für den Neubau und für bedeutende Ausbauten von Kantonsstrassen beim Kantonsrat Verpflichtungskredite einzuholen, die für den Kanton einmalige neue Ausgaben von mehr als zwei Millionen Franken zur Folge haben und die dem fakultativen Referendum unterliegen.
+<sup>2</sup> Wird das Strassenwesen mit einem Leistungsauftrag ausgestattet, sind nur noch für den Neubau und für den Ausbau von Hauptstrassen beim Kantonsrat Verpflichtungskredite einzuholen, die für den Kanton einmalige neue Ausgaben von mehr als zwei Mio. Franken zur Folge haben.
 
-# IV.[^17]
+# IV.[^18]
 
-###### §§ 19 - 22[^18]
+###### §§ 19 - 22[^19]
 
 # V. Schlussbestimmungen
 
 ###### § 23 1. Änderung bisherigen Rechts
 
-Die Verordnung über die Vergebung von Arbeiten und Lieferungen (Submissionsverordnung)[^19] vom 6. Februar 1976 wird wie folgt geändert:
+Die Verordnung über die Vergebung von Arbeiten und Lieferungen (Submissionsverordnung)[^20] vom 6. Februar 1976 wird wie folgt geändert:
 
 § 22 Abs. 2
 
 <sup>2</sup> Verfügungen, die der Regierungsrat oder die mit einem Leistungsauftrag nach der Verordnung über die wirkungsorientierte Verwaltung (WOV) ausgestattete und vom Regierungsrat ermächtigte Verwaltungsstellen treffen, können durch Verwaltungsgerichtsbeschwerde beim Verwaltungsgericht angefochten werden.
 
-###### § 24 2. Referendum, Vollzug, Inkrafttreten
+###### § 24[^21] 2. Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Die Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung unterstellt.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten[^20] in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^22]
 
-[^1]: GS 19-384 mit Änderungen vom 25. April 2007 (GS 21-125a), vom 12. Dezember 2007 (GS 21-162), vom 25. April 2012 (Finanzkontrollverordnung, GS 23-34b) und vom 25. Oktober 2012 (GS 23-56).
-[^2]: SRSZ 100.000.
-[^3]: Abs. 2 in der Fassung vom 25. April 2007.
-[^4]: Abs. 1 in der Fassung vom 12. Dezember 2007.
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 19-384 mit Änderungen vom 25. April 2007 (GS 21-125a), vom 12. Dezember 2007 (GS 21-162), vom 25. April 2012 (Finanzkontrollverordnung, GS 23-34b), vom 25. Oktober 2012 (GS 23-56), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80e) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^2]: Fassung vom 25. September 2013.
+[^3]: Abs. 1 und 2 in der Fassung vom 25. September 2013.
+[^4]: Abs. 1 in der Fassung vom 25. September 2013.
 [^5]: Abs. 1 und 2 in der Fassung vom 12. Dezember 2007.
 [^6]: Abs. 1 und 2 (neu) in der Fassung vom 12. Dezember 2007; Überschrift sowie Abs. 3 (neu) in der Fassung vom 25. Oktober 2012.
 [^7]: Neu eingefügt am 25. Oktober 2012.
@@ -174,7 +174,9 @@ Die Verordnung über die Vergebung von Arbeiten und Lieferungen (Submissionsvero
 [^14]: Fassung vom 12. Dezember 2007.
 [^15]: Aufgehoben am 12. Dezember 2007.
 [^16]: Fassung vom 12. Dezember 2007.
-[^17]: Aufgehoben am 12. Dezember 2007.
-[^18]: Aufgehoben am 25. April 2007.
-[^19]: SRSZ 430.110.
-[^20]: 1. Januar 2000 (Abl 2000 33). Inkrafttreten der Änderungen: vom 25. April 2007 am 1. Januar 2008 (Abl 2007 2298), vom 12. Dezember 2007 am 1. Januar 2009 (Abl 2009 2), vom 25. April 2012 am 1. Juli 2012 (Abl 2012 1539) und vom 25. Oktober 2012 am 1. Dezember 2012 (Abl 2012 2758).
+[^17]: Abs. 2 in der Fassung vom 25. September 2013.
+[^18]: Aufgehoben am 12. Dezember 2007.
+[^19]: Aufgehoben am 25. April 2007.
+[^20]: SRSZ 430.110.
+[^21]: Abs. 1 und 2 in der Fassung vom 25. September 2013; Überschrift in der Fassung vom 17. Dezember 2013.
+[^22]: 1. Januar 2000 (Abl 2000 33); Änderungen vom 25. April 2007 am 1. Januar 2008 (Abl 2007 2298), vom 12. Dezember 2007 am 1. Januar 2009 (Abl 2009 2), vom 25. April 2012 am 1. Juli 2012 (Abl 2012 1539), vom 25. Oktober 2012 am 1. Dezember 2012 (Abl 2012 2758), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
