@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.12"
 title: "Vollzugsverordnung zum Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/614.12/versions/4047/show_as_json"
+version: "2014-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.12/versions/4216/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16290"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung zum Gesetz über die Staats- und Gemeindesteuern[^1]
 
-Vom 28.01.1986 (Stand 01.01.2013)
+Vom 28.01.1986 (Stand 01.01.2014)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -65,7 +65,7 @@ beschliesst:[^3]
 
 ###### § 6 Erbengemeinschaften § 15 Abs. 2
 
-<sup>1</sup> Wird eine Erbengemeinschaft als Ganzes besteuert, so ist auf ihr Einkommen § 44 Absatz 1 des Gesetzes (Tarif A) anzuwenden. Satzbestimmend für Einkommen und Vermögen sind ausschliesslich die Steuerfaktoren der Erbschaft.
+<sup>1</sup> Wird eine Erbengemeinschaft als Ganzes besteuert, so ist auf ihr Einkommen § 44 Absatz 1 des Gesetzes anzuwenden. Satzbestimmend für Einkommen und Vermögen sind ausschliesslich die Steuerfaktoren der Erbschaft.\*
 
 ###### § 7\* Mithaftung der Ehegatten § 19 Abs. 1
 
@@ -73,9 +73,9 @@ beschliesst:[^3]
 
 ###### § 8 Selbständige Erwerbstätigkeit; ordnungsgemässe Buchhaltung § 23
 
-<sup>1</sup> Als selbständige Erwerbstätigkeit gilt insbesondere auch der gewerbsmässige Handel mit Liegenschaften und Wertschriften. Besteht im Kanton lediglich eine Steuerpflicht nach § 9 Buchstabe c des Gesetzes, so unterliegen Gewinne aus dem Handel mit Grundstücken der Grundstückgewinnsteuer.
+<sup>1</sup> Als selbständige Erwerbstätigkeit gilt insbesondere auch der gewerbsmässige Handel mit Liegenschaften und Wertschriften.\*
 
-<sup>2</sup> Eine Buchhaltung ist ordnungsgemäss geführt, wenn die Geschäftsvorfälle darin fortlaufend, lückenlos, übersichtlich und klar verzeichnet und belegt sind. Im übrigen richtet sich die Art und Weise der Führung, der Aufbewahrung und der Edition nach den Bestimmungen des Obligationenrechts[^5] (Artikel 957 und 963 Absatz 2).\*
+<sup>2</sup> Eine Buchhaltung ist ordnungsgemäss geführt, wenn die Geschäftsvorfälle darin fortlaufend, lückenlos, übersichtlich und klar verzeichnet und belegt sind. Im übrigen richtet sich die Art und Weise der Führung, der Aufbewahrung und der Verfügbarkeit der Geschäftsbücher nach den Bestimmungen des Obligationenrechts[^5] (Artikel 957 ff.) und der Verordnung über die Führung und Aufbewahrung der Geschäftsbücher[^6].\*
 
 ###### § 9\* …
 
@@ -175,7 +175,7 @@ beschliesst:[^3]
 
 <sup>1</sup> Kinder im Sinne von § 43 Absatz 1 Buchstabe a des Gesetzes sind leibliche Kinder, Adoptiv- und Stiefkinder sowie Pflegekinder, die unentgeltlich zu dauernder Pflege und Erziehung aufgenommen werden.\*
 
-<sup>2</sup> Der Steuerpflichtige muss dann für den Unterhalt eines Kindes aufkommen, wenn das steuerbare Einkommen des Kindes 11000 Franken nicht übersteigt.[^6]
+<sup>2</sup> Der Steuerpflichtige muss dann für den Unterhalt eines Kindes aufkommen, wenn das steuerbare Einkommen des Kindes 11000 Franken nicht übersteigt.[^7]
 
 <sup>3</sup> …\*
 
@@ -205,7 +205,7 @@ beschliesst:[^3]
 
 <sup>1</sup> Die Voraussetzungen und Folgen der erleichterten Besteuerung von Liquidationsgewinnen gemäss § 47<sup>ter</sup> des Gesetzes sowie die Berechnung des steuerbaren Liquidationsgewinnes richten sich, soweit das Gesetz keine Regelung enthält, nach dem Bundesrecht.
 
-<sup>2</sup> Die Verordnung über die Besteuerung der Liquidationsgewinne bei definitiver Aufgabe der selbstständigen Erwerbstätigkeit[^7] ist sinngemäss anwendbar.
+<sup>2</sup> Die Verordnung über die Besteuerung der Liquidationsgewinne bei definitiver Aufgabe der selbstständigen Erwerbstätigkeit[^8] ist sinngemäss anwendbar.
 
 ###### § 29 Steuerbegründende Grundstückveräusserungen § 49 Abs. 2 Buchstabe a
 
@@ -254,6 +254,8 @@ beschliesst:[^3]
 <sup>1<sup>bis</sup></sup> Beteiligungsrechte ohne Kurswert werden in der Regel auf der Basis des Verkehrswertes zu Beginn der Steuerperiode veranlagt. Die steuerpflichtige Person kann schriftlich die Besteuerung zum Verkehrswert am Ende der Steuerperiode verlangen. An dieser Besteuerung wird in den Folgeperioden festgehalten.\*
 
 <sup>1<sup>ter</sup></sup> Bei grundlegender Veränderung der für die Bewertung massgebenden Verhältnisse wie Kapitalerhöhungen und –herabsetzungen, Änderungen der Kapitalstruktur, Neugründungen und Umstrukturierungen sowie Verkauf der Gesellschaft erfolgt die Besteuerung immer zum Verkehrswert am Ende der Steuerperiode.\*
+
+<sup>1<sup>quater</sup></sup> Auf dem Verkehrswert von gesperrten Mitarbeiterbeteiligungen, die im Zeitpunkt des Erwerbs als Einkommen besteuert werden, wird ein Einschlag von 30 % gewährt. Er kann nicht kumuliert werden mit anderen Abzügen für vermögensrechtliche Beschränkungen.\*
 
 <sup>2</sup> Der Verkehrswert von Forderungen ist der Nominalwert, wenn die Verlustwahrscheinlichkeit nicht eine niedrigere Bewertung rechtfertigt.
 
@@ -317,7 +319,7 @@ beschliesst:[^3]
 
 ###### § 43 Gesellschaften mit Beteiligungen § 98
 
-<sup>1</sup> Beteiligungen sind Aktien von Aktiengesellschaften und Kommanditaktiengesellschaften, GmbH-Stammeinlagen, Anteilscheine von Genossenschaften, Partizipationsscheine nach Artikel 656a des Schweizerischen Obligationenrechts[^8] und Genussscheine nach Artikel 657 OR, die einen Anspruch auf einen Anteil am Bilanzgewinn und am Liquidationsergebnis verleihen.\*
+<sup>1</sup> Beteiligungen sind Aktien von Aktiengesellschaften und Kommanditaktiengesellschaften, GmbH-Stammeinlagen, Anteilscheine von Genossenschaften, Partizipationsscheine nach Artikel 656a des Schweizerischen Obligationenrechts[^9] und Genussscheine nach Artikel 657 OR, die einen Anspruch auf einen Anteil am Bilanzgewinn und am Liquidationsergebnis verleihen.\*
 
 <sup>1<sup>bis</sup></sup> Ausländische Beteiligungen sind in sinngemässer Anwendung von Absatz 1 zu beurteilen.\*
 
@@ -359,11 +361,11 @@ beschliesst:[^3]
 
 ###### § 45\* Eigenkapital § 104
 
-<sup>1</sup> Dem einbezahlten Grund- oder Stammkapital steht das Partizipationsscheinkapital nach Artikel 656a des Schweizerischen Obligationenrechts[^9] gleich.
+<sup>1</sup> Dem einbezahlten Grund- oder Stammkapital steht das Partizipationsscheinkapital nach Artikel 656a des Schweizerischen Obligationenrechts[^10] gleich.
 
 <sup>2</sup> Für die Berechnung des verdeckten Eigenkapitals wird in der Regel von dem für die Gewinnsteuer massgeblichen Wert der Aktiven ausgegangen. Weist die Steuerpflichtige höhere Verkehrswerte nach, werden diese berücksichtigt.
 
-<sup>3</sup> Bei Genossenschaften, die als Träger des gemeinnützigen Wohnungsbaus im Sinne von Artikel 51 des Wohnbau- und Eigentumsförderungsgesetzes[^10] anerkannt sind, wird kein verdecktes Eigenkapital aufgerechnet.
+<sup>3</sup> Bei Genossenschaften, die als Träger des gemeinnützigen Wohnungsbaus im Sinne von Artikel 51 des Wohnbau- und Eigentumsförderungsgesetzes[^11] anerkannt sind, wird kein verdecktes Eigenkapital aufgerechnet.
 
 ###### § 46\* Mehrere Geschäftsabschlüsse § 111
 
@@ -379,7 +381,7 @@ beschliesst:[^3]
 
 ###### § 48 Staatssteuerregisterführer § 124
 
-<sup>1</sup> Das Kantonale Steueramt[^11] erstellt ein Pflichtenheft für den Staatssteuerregisterführer.
+<sup>1</sup> Das Kantonale Steueramt[^12] erstellt ein Pflichtenheft für den Staatssteuerregisterführer.
 
 <sup>2</sup> Der Staatssteuerregisterführer ist den Steuerpflichtigen während der Eingabefrist bei der Ermittlung der Steuerfaktoren behilflich.
 
@@ -437,11 +439,11 @@ beschliesst:[^3]
 
 ###### § 57 Kosten von Untersuchungsmassnahmen im Einspracheverfahren § 151 Abs. 3
 
-<sup>1</sup> Die Kosten von Untersuchungsmassnahmen im Einspracheverfahren werden von der Einsprachebehörde nach Massgabe des Gebührentarifs[^12] festgesetzt.
+<sup>1</sup> Die Kosten von Untersuchungsmassnahmen im Einspracheverfahren werden von der Einsprachebehörde nach Massgabe des Gebührentarifs[^13] festgesetzt.
 
 ###### § 58 Kosten und Gebühren im Rekursverfahren § 163
 
-<sup>1</sup> Die Kosten und Gebühren werden nach dem Gebührentarif[^13] berechnet.
+<sup>1</sup> Die Kosten und Gebühren werden nach dem Gebührentarif[^14] berechnet.
 
 <sup>2</sup> Dem Staat sind keine Entscheidgebühren aufzuerlegen.
 
@@ -469,7 +471,7 @@ beschliesst:[^3]
 - f)\* die Kosten der Informatik, die vom Amt für Informatik und Organisation in Rechnung gestellt werden;
 - g) die Kosten des Rekursverfahrens nach Abzug der eingegangenen Gebühren.
 
-<sup>3</sup> Soweit diese Kosten Arbeiten betreffen, die nicht in unmittelbarem Zusammenhang mit der Veranlagung der direkten Staatssteuer stehen (wie Finanzausgleich, Verrechnungssteuer, Meldungen an die AHV-Ausgleichskassen und an die Wehrpflichtersatzverwaltung[^14], Veranlagung und Bezug von kantonalen Nebensteuern oder von eidgenössischen Steuern, Arbeitsbeschaffungsreserven, Steuererlass, Abschreibung und Rückerstattung von Steuerbeträgen, Spezialsteuern usw.), sind sie verhältnismässig zu kürzen.
+<sup>3</sup> Soweit diese Kosten Arbeiten betreffen, die nicht in unmittelbarem Zusammenhang mit der Veranlagung der direkten Staatssteuer stehen (wie Finanzausgleich, Verrechnungssteuer, Meldungen an die AHV-Ausgleichskassen und an die Wehrpflichtersatzverwaltung[^15], Veranlagung und Bezug von kantonalen Nebensteuern oder von eidgenössischen Steuern, Arbeitsbeschaffungsreserven, Steuererlass, Abschreibung und Rückerstattung von Steuerbeträgen, Spezialsteuern usw.), sind sie verhältnismässig zu kürzen.
 
 <sup>4</sup> Mit Ausnahme der Entschädigungen an die Staatssteuerregisterführer wird der Kostenanteil der Einwohnergemeinden unter Berücksichtigung der Zahl der Steuerpflichtigen und der Steuerkraft nach einem vom Finanzdepartement aufzustellenden Schlüssel unter die Einwohnergemeinden verteilt.\*
 
@@ -539,7 +541,7 @@ beschliesst:[^3]
 
 <sup>1<sup>bis</sup></sup> Werden die Mindestwerte für eine Steuerteilung zwischen den Gemeinden nicht erreicht, steht die Gemeindesteuer ausschliesslich der Gemeinde des Veranlagungsortes gemäss § 146 des Gesetzes zu.\*
 
-<sup>2</sup> Vermögenswerte unter 100’000 Franken werden nur ausgeschieden, wenn der darauf entfallende Ertrag 10’000 Franken übersteigt.[^15]
+<sup>2</sup> Vermögenswerte unter 100’000 Franken werden nur ausgeschieden, wenn der darauf entfallende Ertrag 10’000 Franken übersteigt.[^16]
 
 <sup>3</sup> Einkünfte aus Landwirtschaftsbetrieben werden nicht ausgeschieden, wenn\*
 
@@ -564,23 +566,23 @@ beschliesst:[^3]
 
 - a) die Vollzugsverordnung vom 18. Dezember 1970 zum Gesetz über die direkte Staats- und Gemeindesteuer, mit Ausnahme der §§ 3, 4, 7 und 8; § 8 tritt am 1. Januar 1988, die §§ 3, 4 und 7 treten am 1. Januar 1989 ausser Kraft.
 - b) nachstehende Regierungsratsbeschlüsse (RRB):
-  -  RRB vom 10. Februar 1922, Feststellung der Gebührenfreiheit[^16];
-  -  RRB vom 9. Februar 1920, Überprüfung der Feststellungen der Bezirksschätzungskommission[^17];
-  -  RRB vom 26. Februar 1954, Gebührenerhebung bei vorgängiger Überbauung durch den Erwerber des Grundstücks[^18];
-  -  RRB vom 12. September 1919, Berechnung der Handänderungsgebühr bei Teilungen von gemeinschaftlichem Eigentum[^19];
-  -  RRB vom 27. Dezember 1926, Handänderungsgebühren-Praxis bei Gesamthandverhältnissen[^20];
-  -  RRB vom 26. Oktober 1945, Ermässigung bei Abtretungs- und Teilungsverträgen[^21];
-  -  RRB vom 15. Februar 1927, Feststellung des Deckungsbetrages bei Zwangsverwertung von Liegenschaften[^22].
-  -  RRB vom 19. Dezember 1919, Anwendung der reduzierten Erbschaftssteuer bei Vermächtnissen zu Gunsten kantonaler oder allgemein schweizerischer kirchlicher, wohltätiger oder gemeinnütziger Institutionen[^23];
-  -  RRB vom 26. Oktober und 9. November 1894, Verfahren bei der Berechnung der Erbschaftssteuer[^24];
-  -  RRB vom 13. Dezember 1867, Bezug von Gefällen, vorzugsweise der Handänderungsgebühr[^25];
-  -  RRB vom 7. November 1845, Handänderungspflichtigkeit der im Kanton gelegenen Liegenschaften sowie der Beweglichkeiten und Forderungen[^26];
-  -  RRB vom 22. Juni 1897, Unterschlagung von Erbschaftssteuern[^27];
-  -  RRB vom 8. Februar 1946, Befreiung der Begräbnis- und Pflegekosten von der Promillegebühr und Erbschaftssteuer[^28] ;
-  -  RRB vom 27. Dezember 1916, Befreiung des überlebenden Ehegatten von der Erbschaftssteuerpflicht, auch bei Wahl des Eigentums[^29].
-  -  RRB vom 19. März 1963, Gebühren- und Erbschaftssteuerberechnung beim Übergang von Grundstücken nach landwirtschaftlichem Bodenrecht und bäuerlichem Erbrecht[^30]
+  -  RRB vom 10. Februar 1922, Feststellung der Gebührenfreiheit[^17];
+  -  RRB vom 9. Februar 1920, Überprüfung der Feststellungen der Bezirksschätzungskommission[^18];
+  -  RRB vom 26. Februar 1954, Gebührenerhebung bei vorgängiger Überbauung durch den Erwerber des Grundstücks[^19];
+  -  RRB vom 12. September 1919, Berechnung der Handänderungsgebühr bei Teilungen von gemeinschaftlichem Eigentum[^20];
+  -  RRB vom 27. Dezember 1926, Handänderungsgebühren-Praxis bei Gesamthandverhältnissen[^21];
+  -  RRB vom 26. Oktober 1945, Ermässigung bei Abtretungs- und Teilungsverträgen[^22];
+  -  RRB vom 15. Februar 1927, Feststellung des Deckungsbetrages bei Zwangsverwertung von Liegenschaften[^23].
+  -  RRB vom 19. Dezember 1919, Anwendung der reduzierten Erbschaftssteuer bei Vermächtnissen zu Gunsten kantonaler oder allgemein schweizerischer kirchlicher, wohltätiger oder gemeinnütziger Institutionen[^24];
+  -  RRB vom 26. Oktober und 9. November 1894, Verfahren bei der Berechnung der Erbschaftssteuer[^25];
+  -  RRB vom 13. Dezember 1867, Bezug von Gefällen, vorzugsweise der Handänderungsgebühr[^26];
+  -  RRB vom 7. November 1845, Handänderungspflichtigkeit der im Kanton gelegenen Liegenschaften sowie der Beweglichkeiten und Forderungen[^27];
+  -  RRB vom 22. Juni 1897, Unterschlagung von Erbschaftssteuern[^28];
+  -  RRB vom 8. Februar 1946, Befreiung der Begräbnis- und Pflegekosten von der Promillegebühr und Erbschaftssteuer[^29] ;
+  -  RRB vom 27. Dezember 1916, Befreiung des überlebenden Ehegatten von der Erbschaftssteuerpflicht, auch bei Wahl des Eigentums[^30].
+  -  RRB vom 19. März 1963, Gebühren- und Erbschaftssteuerberechnung beim Übergang von Grundstücken nach landwirtschaftlichem Bodenrecht und bäuerlichem Erbrecht[^31]
 
-<sup>2</sup> Ferner wird die Vollzugsverordnung vom 26. Mai 1936 zum Gesetz über die Erhebung einer Billettsteuer[^31] aufgehoben.
+<sup>2</sup> Ferner wird die Vollzugsverordnung vom 26. Mai 1936 zum Gesetz über die Erhebung einer Billettsteuer[^32] aufgehoben.
 
 ## 4.2. Änderung bisherigen Rechts
 
@@ -722,6 +724,10 @@ GS 90, 355
 | 28.09.2010 | 01.01.2011 | § 71 Abs. 1<sup>bis</sup> | eingefügt | - |
 | 22.08.2011 | 01.01.2012 | § 52 Abs. 3 | geändert | GS 2011, 39 |
 | 03.09.2012 | 01.01.2013 | § 2 Abs. 1 | geändert | GS 2012, 55 |
+| 26.08.2013 | 01.01.2014 | § 6 Abs. 1 | geändert | GS 2013, 33 |
+| 26.08.2013 | 01.01.2014 | § 8 Abs. 1 | geändert | GS 2013, 33 |
+| 26.08.2013 | 01.01.2014 | § 8 Abs. 2 | geändert | GS 2013, 33 |
+| 26.08.2013 | 01.01.2014 | § 34 Abs. 1<sup>quater</sup> | eingefügt | GS 2013, 33 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -737,8 +743,11 @@ GS 90, 355
 | § 5 | 22.08.2000 | 01.01.2001 | Sachüberschrift geändert | - |
 | § 5 Abs. 1 | 22.08.2000 | 01.01.2001 | aufgehoben | - |
 | § 5 Abs. 3 | 28.09.2010 | 01.01.2011 | eingefügt | - |
+| § 6 Abs. 1 | 26.08.2013 | 01.01.2014 | geändert | GS 2013, 33 |
 | § 7 | 10.01.1995 | 01.01.1995 | totalrevidiert | - |
+| § 8 Abs. 1 | 26.08.2013 | 01.01.2014 | geändert | GS 2013, 33 |
 | § 8 Abs. 2 | 22.08.2000 | 01.01.2001 | geändert | - |
+| § 8 Abs. 2 | 26.08.2013 | 01.01.2014 | geändert | GS 2013, 33 |
 | § 9 | 28.09.2010 | 01.01.2011 | aufgehoben | - |
 | § 9<sup>bis</sup> | 22.08.2000 | 01.01.2001 | eingefügt | - |
 | § 10 | 20.09.2005 | 01.01.2006 | totalrevidiert | - |
@@ -781,6 +790,7 @@ GS 90, 355
 | § 34 Abs. 1 | 29.10.2007 | 01.01.2008 | geändert | - |
 | § 34 Abs. 1<sup>bis</sup> | 23.09.2003 | 01.01.2004 | eingefügt | - |
 | § 34 Abs. 1<sup>ter</sup> | 23.09.2003 | 01.01.2004 | eingefügt | - |
+| § 34 Abs. 1<sup>quater</sup> | 26.08.2013 | 01.01.2014 | eingefügt | GS 2013, 33 |
 | § 34 Abs. 3 | 10.01.1995 | 01.01.1995 | geändert | - |
 | § 34 Abs. 4 | 22.08.2000 | 01.01.2001 | eingefügt | - |
 | § 36 | 29.10.2007 | 01.01.2008 | totalrevidiert | - |
@@ -839,29 +849,30 @@ GS 90, 355
 [^3]: Die Paragraphen in den Sachüberschriften verweisen auf das Gesetz.
 [^4]: SR 210.
 [^5]: SR 220.
-[^6]: Betrag angepasst durch die Änderung vom 22. September 1992; GS 92, 581.
-[^7]: AS 2010, 717.
-[^8]: SR 220; OR.
-[^9]: SR 220.
-[^10]: SR 843.
-[^11]: Im ganzen Erlasse neue Bezeichnung vom 22. August 2000.
-[^12]: BGS 615.11.
+[^6]: SR 221.431.
+[^7]: Betrag angepasst durch die Änderung vom 22. September 1992; GS 92, 581.
+[^8]: AS 2010, 717.
+[^9]: SR 220; OR.
+[^10]: SR 220.
+[^11]: SR 843.
+[^12]: Im ganzen Erlasse neue Bezeichnung vom 22. August 2000.
 [^13]: BGS 615.11.
-[^14]: Verwaltungsbezeichnung Fassung vom 23. September 2003.
-[^15]: Beträge angepasst durch die Änderung vom 10. Januar 1995.
-[^16]: GS 68,285.
-[^17]: GS 67, 600.
-[^18]: Nicht publiziert.
-[^19]: GS 67, 358.
-[^20]: GS 70, 351.
-[^21]: GS 76, 388.
-[^22]: GS 71,18.
-[^23]: GS 67, 511.
-[^24]: GS 61, 384 und 385.
-[^25]: GS 56,106.
-[^26]: GS 43, 27.
-[^27]: GS 62, 212.
-[^28]: GS 77, 32.
-[^29]: GS 66, 304.
-[^30]: GS 82, 377.
-[^31]: GS 73, 528.
+[^14]: BGS 615.11.
+[^15]: Verwaltungsbezeichnung Fassung vom 23. September 2003.
+[^16]: Beträge angepasst durch die Änderung vom 10. Januar 1995.
+[^17]: GS 68,285.
+[^18]: GS 67, 600.
+[^19]: Nicht publiziert.
+[^20]: GS 67, 358.
+[^21]: GS 70, 351.
+[^22]: GS 76, 388.
+[^23]: GS 71,18.
+[^24]: GS 67, 511.
+[^25]: GS 61, 384 und 385.
+[^26]: GS 56,106.
+[^27]: GS 43, 27.
+[^28]: GS 62, 212.
+[^29]: GS 77, 32.
+[^30]: GS 66, 304.
+[^31]: GS 82, 377.
+[^32]: GS 73, 528.
