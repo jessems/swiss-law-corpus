@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "910.11"
 title: "Landwirtschaftsreglement"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/30041/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/30042/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6266"
 format: "pdf"
 ---
@@ -366,7 +366,6 @@ a) Zuständigkeit
 Betriebshilfe ist die Direktion zuständig.
 2 Die Direktion kann die Befugnis, über Betriebshilfen zu entscheiden, dem
 Amt übertragen, wenn der Betrag nicht mehr als 50 000 Franken beträgt.
-
 Art. 21
 
 b) Verfahren
@@ -647,7 +646,6 @@ Das Amt überprüft periodisch, ob die anerkannten Betriebe und
 Betriebsgemeinschaften die Voraussetzungen der Verordnung über
 landwirtschaftliche Begriffe und die Anerkennung von Betriebsformen
 noch erfüllen.
-
 1
 
 12
@@ -841,12 +839,13 @@ Art. 52
 
 Mindest- und Höchstbetrag des Darlehens
 
-1 Es werden keine Darlehen unter 20 000 Franken gewährt.
+1 Es werden keine Darlehen unter 40 000 Franken gewährt.
 
-Die Summe der Darlehen, einschliesslich des Restbetrags noch nicht
-vollständig zurückbezahlter Darlehen, liegt bei höchstens 500 000 Franken.
-Der Staatsrat kann Ausnahmen beschliessen.
-2
+Pro Projekt darf das Darlehen nach Abzug möglicher anderer
+öffentlicher Hilfen 40 % der Gesamtinvestition nicht überschreiten. Für
+Gemeinschaftsprojekte kann dieser Satz jedoch bis zu 50 % und für
+Projekte im Berggebiet bis zu 70 % ausmachen.
+1bis
 
 16
 
@@ -854,36 +853,40 @@ Landwirtschaftsreglement
 
 910.11
 
+Die Summe der Darlehen, einschliesslich des Restbetrags noch nicht
+vollständig zurückbezahlter Darlehen, liegt bei höchstens 500 000 Franken.
+Der Staatsrat kann Ausnahmen beschliessen.
+2
+
 Art. 53
+
 Weitere Bedingungen (Art. 18 und 19 LandwG)
-1 Bei der Gewährung von Darlehen werden die Anforderungen des Naturund Landschaftsschutzes, des Umwelt- und Tierschutzes, der Raumplanung
+
+1 Bei der Gewährung von Darlehen werden die Anforderungen des Natur-
+
+und Landschaftsschutzes, des Umwelt- und Tierschutzes, der Raumplanung
 und der umweltschonenden Produktion berücksichtigt.
 2 Das Darlehen wird verweigert, wenn Verpflichtungen eingegangen oder
 Massnahmen ergriffen wurden, bevor ein formeller Entscheid gefällt wird.
 Art. 54
-
 Festlegung des Zinssatzes (Art. 16 und 19 Abs. 2 LandwG)
-
-1 Grundsätzlich werden die Darlehen zinslos gewährt.
-2 Ein reduzierter Zins wird jedoch erhoben für:
-
+1 Die Darlehen werden mit einem reduzierten Zinssatz von mindestens 1 %
+bis höchstens 3 % gewährt.
+2 Ein über dem Mindestzins nach Absatz 1 liegender reduzierter Zins wird
+erhoben für:
 a) den Kauf von zusätzlichem Boden,
 b) den Bau von Anlagen und Infrastrukturen oder
 c) Projekte für den Bau oder die Renovation von Infrastrukturen für die
 Verwertung, den Absatz und die Vermarktung landwirtschaftlicher
 Erzeugnisse.
-3 Der Zinssatz beträgt mindestens 1 %. Er darf jedoch nicht mehr als 3 %
-betragen.
+3…
+
 Art. 55
-
 Garantien und Rang der Garantien (Art. 22 LandwG)
-
 1 Die Darlehen sind wenn möglich gegen Realsicherheiten zu gewähren.
-
 Darlehen können aufgrund anderer Garantien gewährt werden, namentlich
 aufgrund:
 a) einer Versicherungspolice,
-
 b) einer Bürgschaft oder
 c) einer solidarischen Verpflichtung.
 2 Das Amt kann akzeptieren, dass die Staatsgarantien im Rang hinter die
@@ -897,25 +900,24 @@ Verfahren (Art. 22 LandwG)
 1 Die Darlehensgesuche müssen an das Amt gerichtet werden.
 2 Im Entscheid legt die zuständige Behörde insbesondere fest:
 
-a) die Höhe des Darlehens;
+a) die Höhe des Darlehens und die Verzinsung;
 b) die Art der Garantien;
-c) die Amortisationsmodalitäten;
-d) gegebenenfalls weitere Bedingungen und Auflagen, insbesondere eine
-allfällige vorzeitige Rückzahlung;
-
 17
 
 Landwirtschaftsreglement
 
 910.11
 
+c) die Amortisationsmodalitäten;
+d) gegebenenfalls weitere Bedingungen und Auflagen, insbesondere eine
+allfällige vorzeitige Rückzahlung;
 e) die Einzelheiten der Auszahlung des Darlehens.
 3 Müssen Grundpfandverschreibungen errichtet werden, so gilt der
 Entscheid als Ausweis zur Eintragung der Grundpfandverschreibung im
 Grundbuch gemäss Artikel 70 des Einführungsgesetzes vom 10. Februar
 2012 zum Schweizerischen Zivilgesetzbuch
-4 Wenn das Darlehen mit einem reduzierten Zins gewährt wird, so legt die
-zuständige Behörde ausserdem den Zinssatz fest.
+4…
+
 Art. 57
 Entscheid
 1 Der Staatsrat entscheidet unter Berücksichtigung von Artikel 3 über die
@@ -929,11 +931,8 @@ Das Amt kann Kontrollen auf dem Betrieb vornehmen, um die Verwendung
 der Darlehen zu überprüfen. Es koordiniert diese Tätigkeiten mit anderen
 Kontrollen gemäss den Grundsätzen nach Artikel 42.
 Art. 59
-
 Rückzahlung
-
 1 Die Rückzahlungsmodalitäten werden je nach Art der vorgeschlagenen
-
 Massnahme und unter Berücksichtigung der wirtschaftlichen Verhältnisse
 der Empfängerin oder des Empfängers festgelegt.
 2 Die Darlehen müssen innerhalb einer Frist von höchsten 15 Jahren
@@ -944,6 +943,13 @@ jedoch auf 3000 Franken für einzelbetriebliche Massnahmen und auf 6000
 Franken für gemeinschaftliche Massnahmen festgelegt.
 4 Die jährlichen Rückzahlungen der Darlehen werden mit den Beiträgen des
 Bundes oder des Kantons an den Kreditnehmer verrechnet.
+
+18
+
+Landwirtschaftsreglement
+
+910.11
+
 3. ABSCHNITT
 Förderung und wirtschaftliche Entwicklung (Art. 23 ff. LandwG)
 Art. 60
@@ -952,12 +958,6 @@ Förderungsmassnahmen
 a) Im Allgemeinen
 Die Leistungen nach Artikel 25 Abs. 1 Bst. b LandwG können in den
 folgenden Bereichen erbracht werden:
-18
-
-Landwirtschaftsreglement
-
-910.11
-
 a) Absatzförderung für landwirtschaftliche Erzeugnisse;
 b) Unterstützungsbeiträge;
 c) Veranstaltungen;
@@ -1005,6 +1005,13 @@ Finanzierungsinstitutionen beitragen.
 2 Sie dienen insbesondere der Unterstützung:
 
 a) der Bekanntheit der landwirtschaftlichen Erzeugnisse;
+
+19
+
+Landwirtschaftsreglement
+
+910.11
+
 b) von Veranstaltungen zur Förderung der Zucht und von
 Selektionstechniken;
 c) von Veranstaltungen zur Absatzförderung landwirtschaftlicher
@@ -1013,12 +1020,6 @@ d) von Initiativen zur qualitativen Verbesserung der landwirtschaftlichen
 Erzeugnisse;
 e) von punktuellen Forschungsprojekten im Zusammenhang mit der
 Förderung landwirtschaftlicher Erzeugnisse.
-19
-
-Landwirtschaftsreglement
-
-910.11
-
 Art. 63
 d) Veranstaltungen
 1 Die Veranstaltungen sollen dem Kanton dank seinen Qualitäten im
@@ -1059,7 +1060,14 @@ b) Gegenseitige Ergänzung der Förderungsmassnahmen (Art.
 93 Abs. 1 Bst. c LwG und 23 Abs. 2 LandwG)
 Die kantonalen Förderungsmassnahmen werden mit den in erster Linie
 landwirtschaftlichen Förderungsmassnahmen des Bundes koordiniert.
+
+20
+
+Landwirtschaftsreglement
+
 Art. 67
+
+910.11
 
 Verfahren
 a) Gesuch
@@ -1077,12 +1085,6 @@ Art. 68
 b) Gesuchsdossier
 
 1 Das Dossier enthält:
-
-20
-
-Landwirtschaftsreglement
-
-910.11
 
 a) die Ziele des Projekts;
 b) die Planung seiner Umsetzung;
@@ -1107,13 +1109,20 @@ c) Prüfung des Gesuchs
 
 1 Das Amt prüft, ob die Anforderungen erfüllt sind.
 2 Unter Berücksichtigung der Besonderheiten jedes Interventionsbereiches
-prüft es jedes Projekt namentlich im Hinblick auf:
 
+prüft es jedes Projekt namentlich im Hinblick auf:
 a) die Geschäftsstrategie und die Verkaufsziele;
 b) das Marktpotential;
 c) die Produktionskapazitäten;
 d) das Absatzverfahren;
+
 e) die Finanzkraft der Gesuchstellerin oder des Gesuchstellers.
+21
+
+Landwirtschaftsreglement
+
+910.11
+
 Art. 70
 Festlegung der Finanzhilfe
 1 Die Finanzhilfe beträgt grundsätzlich nicht mehr als 40 % des gesamten
@@ -1121,16 +1130,11 @@ für das Projekt budgetierten Betrages.
 2 Die Finanzhilfe kann grundsätzlich 50 000 Franken pro Projekt nicht
 überschreiten.
 Art. 71
+
 Gewährung
+
 Im Rahmen des vom Staatsrat beschlossenen Vierjahresprogramms legt die
 Direktion den Betrag für die Finanzhilfe sowie die Einzelheiten für die
-
-21
-
-Landwirtschaftsreglement
-
-910.11
-
 Gewährung fest. Sie kann dem Amt die Befugnis übertragen, über Gesuche
 im Betrag bis 50 000 Franken zu entscheiden.
 Art. 72
@@ -1162,6 +1166,12 @@ b) die Milchproduktion der Herde auf der Alp verarbeitet, d.h. verkäst
 wird;
 c) die Käseproduktion von einem amtlichen Organ oder einer
 Branchenorganisation, deren Produkt anerkannt ist, bestätigt wird;
+22
+
+Landwirtschaftsreglement
+
+910.11
+
 d) die ganze Alp im Kanton Freiburg und dem gemäss der
 Bundesgesetzgebung festgelegten Sömmerungsgebiet gelegen ist.
 2 Weiden, die ausserhalb der in Buchstabe d festgelegten Zone liegen,
@@ -1169,13 +1179,6 @@ können als Teil der Alp betrachtet werden, wenn sie:
 a) Teil des Sömmerungskomplexes der Alp sind und
 b) weniger als die Hälfte der Gesamtfläche des Sömmerungsgebiets
 ausmachen.
-
-22
-
-Landwirtschaftsreglement
-
-910.11
-
 Art. 75
 Produktionsvolumen
 Das Produktionsvolumen wird aufgrund des der «TSM – Treuhand Stelle
@@ -1188,8 +1191,11 @@ einzuholen.
 2 Das Amt kann gemäss dem für Direktzahlungen und Beiträge
 vorgesehenen Verfahren Kontrollen auf dem Betrieb durchführen.
 Art. 77
+
 Verfahren und Gewährung
+
 1 Das Gesuch wird im Rahmen des Verfahrens für die Direktzahlungen an
+
 das Amt gerichtet.
 2 Das Amt teilt den Entscheid über die Gewährung gleichzeitig mit dem
 Entscheid über die Direktzahlungen mit.
@@ -1211,18 +1217,6 @@ ernannt wird.
 
 erhalten. Bei Stimmengleichheit hat die Präsidentin oder der Präsident den
 Stichentscheid.
-Art. 79
-
-Gegenstand
-
-1 Die Projekte und Leistungen, die für den Innovationspreis angemeldet
-
-werden können, müssen namentlich die folgenden Bereiche betreffen:
-
-a) Einrichtungen und Infrastrukturen landwirtschaftlicher Betriebe, oder
-b) die Anpassung der Betriebe an die neuen Bedingungen der Produktion,
-der Vermarktung und der Tierhaltung, oder
-c) die Verwertung von landwirtschaftlichen Erzeugnissen, oder
 
 23
 
@@ -1230,12 +1224,23 @@ Landwirtschaftsreglement
 
 910.11
 
+Art. 79
+Gegenstand
+1 Die Projekte und Leistungen, die für den Innovationspreis angemeldet
+werden können, müssen namentlich die folgenden Bereiche betreffen:
+a) Einrichtungen und Infrastrukturen landwirtschaftlicher Betriebe, oder
+b) die Anpassung der Betriebe an die neuen Bedingungen der Produktion,
+der Vermarktung und der Tierhaltung, oder
+c) die Verwertung von landwirtschaftlichen Erzeugnissen, oder
 d) die Verwertung von Erzeugnissen und die Verwendung von nicht der
 Ernährung dienenden Stoffen insbesondere im Hinblick auf die
 Entwicklung erneuerbarer Energien, oder
 e) die Entwicklung des ländlichen Raumes.
-2 Der Innovationspreis ist Projekten vorbehalten, die vorwiegend im
+Der Innovationspreis ist Projekten vorbehalten, die vorwiegend im
 Kanton Freiburg verwirklicht oder entwickelt wurden.
+
+2
+
 Art. 80
 
 Kriterien
@@ -1245,11 +1250,8 @@ a) Grad der Innovation und Kreativität;
 b) Machbarkeit;
 c) technisches, wirtschaftliches und/oder ökologisches Interesse.
 Art. 81
-
 Preis
-
 1 Der Preis wird alle zwei Jahre für ein oder mehrere Projekte verliehen; er
-
 besteht aus einem Barbetrag von insgesamt 20 000 Franken und einem
 Diplom.
 2 Ist kein Projekt genügend interessant, so kann der Preis nicht verliehen
@@ -1265,17 +1267,6 @@ b) die Streifenfrässaat;
 c) die Mulchsaat;
 d) das Anlegen und Belassen von Grasstreifen, solange sie nicht mit
 Direktzahlungen des Bundes abgegolten werden;
-Art. 83
-
-Bedingungen
-
-1 Beiträge können den Bewirtschafterinnen und Bewirtschaftern gewährt
-
-werden, die mit dem Amt einen Vertrag für mindestens 5 Jahre
-abgeschlossen haben.
-2 Als Bewirtschafterin oder Bewirtschafter gelten Personen, die der
-Definition der Bundesverordnung über landwirtschaftliche Begriffe und die
-Anerkennung von Betriebsformen entsprechen.
 
 24
 
@@ -1283,11 +1274,17 @@ Landwirtschaftsreglement
 
 910.11
 
-Die Bewirtschafterin oder der Bewirtschafter muss sich insbesondere
+Art. 83
+Bedingungen
+1 Beiträge können den Bewirtschafterinnen und Bewirtschaftern gewährt
+werden, die mit dem Amt einen Vertrag für mindestens 5 Jahre
+abgeschlossen haben.
+2 Als Bewirtschafterin oder Bewirtschafter gelten Personen, die der
+Definition der Bundesverordnung über landwirtschaftliche Begriffe und die
+Anerkennung von Betriebsformen entsprechen.
+3 Die Bewirtschafterin oder der Bewirtschafter muss sich insbesondere
 verpflichten, Anbaumethoden zum Schutz landwirtschaftlicher Böden auf
 Flächen von mindestens folgendem Ausmass anzuwenden:
-3
-
 a) 1 Hektare bei Direktsaat, Streifenfrässaat und/oder Mulchsaat;
 b) 25 Aren bei Grasstreifen.
 4 Die Beiträge werden für Parzellen im Talgebiet im Sinn der
@@ -1298,12 +1295,16 @@ Bewirtschafterinnen
 und
 Bewirtschafter Anrecht auf Direktzahlungen haben.
 Art. 84
+
 Festlegung der Beträge
-1 Der Gesamtbetrag der Beiträge wird im Voranschlag im Rahmen der
+
+Der Gesamtbetrag der Beiträge wird im Voranschlag im Rahmen der
 agrarpolitischen Richtlinien festgelegt.
 2 Die Höhe der Beiträge wird aufgrund des Umfangs der betreffenden
 Flächen und der voraussichtlichen Auswirkungen der vereinbarten
 Anbaumethoden und Techniken festgelegt.
+1
+
 Art. 85
 Kontrollen und Gewährung
 1 Das Amt nimmt gemäss dem für Direktzahlungen und Beiträge
@@ -1319,6 +1320,13 @@ Subventionsgesetzes den Entscheid über die Gewährung des Vertrags
 widerrufen, den öffentlich-rechtlichen Vertrag kündigen, den gewährten
 Beitrag kürzen oder verlangen, dass der Beitrag ganz oder teilweise
 zurückerstattet wird.
+
+25
+
+910.11
+
+Landwirtschaftsreglement
+
 D. Betriebshilfen für Betriebe in Schwierigkeiten (Art. 39 LandwG und 78
 ff LwG)
 Art. 87
@@ -1329,17 +1337,7 @@ finanziellen Beteiligung des Kantons an dem in der Bundesgesetzgebung
 vorgesehenen Betriebshilfeprogramm für bäuerliche Betriebe in
 Schwierigkeiten nach Artikel 21 dieses Reglements (Art. 39 Abs. 2
 LandwG und 78 ff. LwG).
-
-1
-
-25
-
-910.11
-
-Landwirtschaftsreglement
-
 2 Die kantonalen Unterstützungsmassnahmen bestehen in der Beratung und
-
 Begleitung von Landwirtschaftsbetrieben in Schwierigkeiten. Sie sollen vor
 allem verhindern, dass auf Sozialhilfemassnahmen im Sinne der
 entsprechenden Gesetzgebung zurückgegriffen werden muss (Art. 39 Abs. 1
@@ -1352,6 +1350,8 @@ sind
 für
 Landwirtschaftsbetriebe bestimmt, deren Leiterin oder Leiter oder ihnen nahe
 stehenden Personen zur Führung nicht mehr in der Lage sind.
+1
+
 Art. 88
 
 Kantonale Unterstützungsmassnahmen
@@ -1380,6 +1380,12 @@ e) vom Amt für Umwelt;
 f) von der Kantonspolizei;
 g) von den Friedensgerichten;
 h) vom betreffenden Oberamtmann;
+26
+
+Landwirtschaftsreglement
+
+910.11
+
 i) vom betreffenden Betreibungsamt und/oder
 j) von der Freiburgischen Vereinigung für den landwirtschaftlichen
 Betriebshelferdienst (SECADA).
@@ -1391,26 +1397,14 @@ b) Verfahren
 
 1 Die Verwaltungseinheiten des Staates melden dem Stab unverzüglich, wenn
 
-ein Landwirtschaftsbetrieb
+ein Landwirtschaftsbetrieb auf kantonale Unterstützungsmassnahmen
 angewiesen sein könnte.
-
-auf
-
-kantonale
-
-Unterstützungsmassnahmen
-26
-
-Landwirtschaftsreglement
-
-910.11
-
 2 Der Stab prüft, ob für den gemeldeten Betrieb Unterstützungsmassnahmen
-
 in Frage kommen.
 3 Er erstellt für Landwirtschaftsbetriebe, für die erwiesenermassen
 Unterstützungsbedarf besteht, einen Sanierungsplan und unterbreitet ihn der
 Direktion zur Genehmigung.
+
 Art. 90
 c) Umsetzung
 Der Sanierungsplan wird mit der Unterstützung aller betroffenen
@@ -1437,6 +1431,12 @@ der Zuchtförderung (Art. 141 ff. LwG) wird vom Amt ausgezahlt, bis die
 Ausführungsbestimmungen des Bundes zur Neugestaltung des
 Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen
 (NFA) in Kraft sind.
+27
+
+Landwirtschaftsreglement
+
+910.11
+
 Art. 92
 
 b) Autonome Landwirtschaftliche Amortisationskasse und
@@ -1449,13 +1449,13 @@ Freiburg, Amt für Landwirtschaft.
 2 Für Finanzhilfegesuche in den Bereichen Strukturverbesserungen und
 soziale Begleitmassnahmen, die zum Zeitpunkt des Inkrafttretens dieses
 Reglements noch hängig sind, gilt das neue Recht.
-27
-
-Landwirtschaftsreglement
-
+Art. 92a c) Darlehen aus dem Landwirtschaftsfonds
+1 Die vor dem Inkrafttreten der Änderung vom 11. November 2013 dieses
+Reglements gewährten Darlehen aus dem Landwirtschaftsfonds unterstehen
+bis zum Abschluss des Projekts dem bisherigen Recht.
+2 Darlehensgesuche, die beim Inkrafttreten dieser Änderung hängig sind,
+unterstehen dem neuen Recht.
 Art. 93
-
-910.11
 
 Aufhebung bisherigen Rechts
 
@@ -1479,6 +1479,12 @@ g) der Beschluss vom 1. März 1988 zur Vorbeugung der durch
 Wühlmäuse verursachten Schäden (SGF 912.5.41);
 h) der Beschluss vom 29. November 1994 über die Unterstützung des
 Nutz- und Schlachtviehabsatzes (SGF 913.0.16);
+28
+
+Landwirtschaftsreglement
+
+910.11
+
 i) das Reglement vom 26. Februar 1985 betreffend die amtliche
 Expertenkommission und das Oberpreisgericht für die Anerkennung
 und die Herdebuchaufnahme des Rindviehs (SGF 913.1.22);
@@ -1497,12 +1503,6 @@ Reglementen, Beschlüssen und Verordnungen
 a) Kommission für Grundstückerwerb
 Das Regelement vom 28. Dezember 1984 betreffend die Kommission für
 Grundstückerwerb (SGF 122.93.12) wird wie folgt geändert:
-28
-
-Landwirtschaftsreglement
-
-910.11
-
 …
 Art. 95
 b) Verwaltungseinheiten
@@ -1524,6 +1524,12 @@ Art. 98
 e) Raumplanung und Bau
 Das Ausführungsreglement vom 18. Dezember 1984 zum Raumplanungsund Baugesetz vom 9. Mai 1983 (SGF 710.11) wird wie folgt geändert:
 …
+29
+
+Landwirtschaftsreglement
+
+910.11
+
 Art. 99
 
 f) Beiträge an die Kosten der Feuerschutzund Feuerbekämpfungsmassnahmen
@@ -1547,12 +1553,6 @@ Art. 101 h) Bodenschutz
 Die Verordnung vom 20. August 2002 über den Bodenschutz (SGF 811.11)
 wird wie folgt geändert:
 …
-29
-
-Landwirtschaftsreglement
-
-910.11
-
 Art. 102 i) Lagerung von Hofdünger
 Der Beschluss vom 20. Januar 1998 über die Lagerung von Hofdünger
 (SGF 812.19) wird wie folgt geändert:
@@ -1571,8 +1571,22 @@ Artikel 24 des Gesetzes vom 16. Oktober 2001 über die Veröffentlichung
 der Erlasse (VEG) den Ausdruck «Meliorationsamt» in den folgenden
 Bestimmungen durch «das für die Bodenverbesserungen zuständige Amt»
 und nehmen die erforderlichen grammatikalischen Anpassungen vor:
-a) Gesetz vom 1. Mai 1996 über die Handänderungs- und
+
+30
+
+910.11
+
+Landwirtschaftsreglement
+
+a) Gesetz vom 1. Mai 1996 über
 Grundpfandrechtssteuern (SGF 635.1.1):
+
+die
+
+Handänderungs-
+
+und
+
 – …
 b) Ausführungsgesetz vom 14. Februar 1961 zum Bundesgesetz vom
 8. März 1960 über die Nationalstrassen (SGF 741.8):
@@ -1586,4 +1600,4 @@ Inkrafttreten
 
 Dieses Reglement wird rückwirkend auf den 1. März 2007 in Kraft gesetzt.
 
-30
+31
