@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "300.100"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/13725/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/13729/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3319"
 format: "pdf"
 ---
@@ -14,11 +14,12 @@ Gesundheitsgesetz
 300.100
 
 Gesundheitsgesetz (GesG)
-Vom 21. September 2011 (Stand 1. Januar 2012)
+Vom 21. September 2011 (Stand 1. Januar 2014)
 Der Grosse Rat des Kantons Basel-Stadt,
 gestützt auf die §§ 26–28 der Verfassung des Kantons Basel-Stadt
-vom 23. März 2005 1), nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 10.0229.01 vom 30. August 2010 sowie in den Bericht der Gesundheits- und Sozialkommission Nr. 10.0229.02 vom 15.
-Juni 2011,
+vom 23. März 2005 1), nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 10.0229.01 vom 30. August 2010 sowie in den Bericht
+der Gesundheits- und Sozialkommission Nr. 10.0229.02 vom 15. Juni
+2011,
 beschliesst:
 
 I. Gegenstand, Geltungsbereich und Zweck
@@ -89,27 +90,32 @@ des Kantons Basel-Stadt (Organisationsgesetz, OG) vom 22. April
 
 II.5. Ethikkommission
 § 6.
-Der Regierungsrat setzt eine unabhängige Ethikkommission ein. Die
-Mitglieder der Kommission legen ihre Interessenbindungen gegenüber der Wahlbehörde offen.
+Der Regierungsrat setzt eine unabhängige Ethikkommission gemäss
+Art. 54 Abs. 1 des Bundesgesetzes über die Forschung am Menschen
+(Humanforschungsgesetz, HFG) vom 30. September 2011 ein. 3)
 2
 Der Regierungsrat strebt kantonsübergreifende Trägerschaften an.
 3
-Die Ethikkommission unterzieht Forschungsvorhaben mit Menschen, menschlichen Organen, Geweben und Zellen sowie damit
-zusammenhängenden Daten einer ethischen Beurteilung und überprüft ihre wissenschaftliche Qualität.
+… 4)
 1
 
+3)
+
 2
+
+§ 6 Abs. 1 in der Fassung des GRB vom 19. 12. 2013 (wirksam seit 1. 1. 2014;
+Geschäftsnr. 13.0984).
 
 Gesundheitsgesetz
 
 300.100
 
-Sie befolgt kantonales, eidgenössisches und internationales Recht
-sowie die nationalen und internationalen Richtlinien und anerkannten Grundsätze von Wissenschaft und Ethik.
-5
-Sie ist die unabhängige Instanz nach Art. 13 Abs. 4 des Bundesgesetzes über die Transplantation von Organen, Geweben und Zellen
-(Transplantationsgesetz) vom 8. Oktober 2004.
+… 5)
+Die Ethikkommission ist die unabhängige Instanz nach Art. 13
+Abs. 4 des Bundesgesetzes über die Transplantation von Organen,
+Geweben und Zellen (Transplantationsgesetz) vom 8. Oktober 2004. 6)
 4
+5
 
 III. Institutionen
 III.1. Spitäler
@@ -148,6 +154,17 @@ ein bedarfsgerechtes Angebot an spitalexterner Gesundheits- und
 Krankenpflege.
 1
 
+§ 6 Abs. 3 aufgehoben durch GRB vom 19. 12. 2013 (wirksam seit 1. 1. 2014;
+Geschäftsnr. 13.0984).
+§ 6 Abs. 4 aufgehoben durch GRB vom 19. 12. 2013 (wirksam seit 1. 1. 2014;
+Geschäftsnr. 13.0984).
+6)
+§ 6 Abs. 5 in der Fassung des GRB vom 19. 12. 2013 (wirksam seit 1. 1. 2014;
+Geschäftsnr. 13.0984).
+4)
+
+5)
+
 3
 
 300.100
@@ -173,7 +190,8 @@ Er bestellt bedarfsgerecht gemeinwirtschaftliche Leistungen.
 Beiträge an die Pflege zu Hause durch Angehörige oder
 Dritte
 
-Dauernd pflegebedürftige Personen mit Wohnsitz im Kanton BaselStadt, die durch Angehörige oder Dritte gepflegt werden, haben Anspruch auf finanzielle Beiträge, sofern ein bedeutender Pflege- und
+Dauernd pflegebedürftige Personen mit Wohnsitz im Kanton Basel-Stadt, die durch Angehörige oder Dritte gepflegt werden, haben
+Anspruch auf finanzielle Beiträge, sofern ein bedeutender Pflege- und
 Betreuungsaufwand notwendig ist und erbracht wird. Die Pflegebedürftigkeit und die Leistungserbringung werden vom zuständigen Departement überprüft.
 2
 Der Regierungsrat legt die weiteren Voraussetzungen für die Beitragsentrichtung sowie die Höhe der Beiträge fest.
@@ -237,7 +255,7 @@ und Riehen die Aufgaben- und Kostenverteilung zwischen dem
 Kanton und den Einwohnergemeinden im Bereich der Pflegeheime,
 der spitalexternen Gesundheits- und Krankenpflege sowie der Beiträge an die Pflege zu Hause.
 2
-Für Kinder und Jugendliche, deren Eltern Wohnsitz in den Einwohnergemeinden Bettingen und Riehen haben, sorgen diese für die entsprechende Zahnpflege. 3)
+Für Kinder und Jugendliche, deren Eltern Wohnsitz in den Einwohnergemeinden Bettingen und Riehen haben, sorgen diese für die entsprechende Zahnpflege. 7)
 1
 
 IV. Rechte der Patientinnen und Patienten
@@ -249,13 +267,15 @@ Patientinnen und Patienten haben insbesondere die folgenden Rechte:
 a)
 grundsätzlich unter den zugelassenen Leistungserbringerinnen und Leistungserbringern frei zu wählen;
 b)
-über den Gesundheitszustand, die Behandlungsmöglichkeiten und die damit verbundenen jeweiligen Vor- und Nachteile aufgeklärt zu werden;
+über den Gesundheitszustand, die Behandlungsmöglichkeiten
+und die damit verbundenen jeweiligen Vor- und Nachteile
+aufgeklärt zu werden;
 c)
 nur mit ihrer jederzeit frei widerrufbaren Einwilligung und
 nach vorangegangener Aufklärung behandelt zu werden;
 1
 
-3)
+7)
 
 § 14 Abs. 2: Siehe hiezu Vertrag (Leistungsvereinbarung) zwischen dem
 Kanton Basel-Stadt und der Einwohnergemeinde Bettingen sowie der Einwohnergemeinde Riehen betreffend Schulzahnpflege Bettingen und Riehen
@@ -274,8 +294,7 @@ d)
 e)
 
 in ihre Dokumentation Einsicht zu nehmen;
-Besuch zu empfangen und sich seelsorgerisch betreuen zu
-lassen. Die Institution regelt die Einzelheiten in einer Hausordnung.
+Besuch zu empfangen und sich seelsorgerisch betreuen zu lassen. Die Institution regelt die Einzelheiten in einer Hausordnung.
 3
 Das Beschwerderecht ist gewährleistet.
 
@@ -292,13 +311,12 @@ IV.3. Besonderheiten bei Urteilsunfähigkeit
 Bei Urteilsunfähigkeit entscheidet nach vorangegangener Aufklärung die Vertretung nach dem mutmasslichen Willen und dem Interesse der Patientin oder des Patienten.
 2
 In dringenden Situationen entscheiden die behandelnden Ärztinnen
-und Ärzte nach dem mutmasslichen Willen und den Interessen der
-Patientin oder des Patienten.
+und Ärzte nach dem mutmasslichen Willen und den Interessen der Patientin oder des Patienten.
 3
-Eine Patientenverfügung der Patientin oder des Patienten ist massgebend, ausser wenn diese gegen gesetzliche Vorschriften verstösst
-oder wenn begründete Zweifel bestehen, dass sie auf freiem Willen
-beruht oder noch dem mutmasslichen Willen der Patientin oder des
-Patienten entspricht.
+Eine Patientenverfügung der Patientin oder des Patienten ist massgebend, ausser wenn diese gegen gesetzliche Vorschriften verstösst oder
+wenn begründete Zweifel bestehen, dass sie auf freiem Willen beruht
+oder noch dem mutmasslichen Willen der Patientin oder des Patienten
+entspricht.
 1
 
 IV.4. Behandlungsabbruch und -verzicht
@@ -319,18 +337,17 @@ Gesundheitsgesetz
 
 300.100
 
-IV.5. Einwilligung bei Einbezug in die Ausbildung und Forschung
+IV.5. Einwilligung bei Einbezug in die Ausbildung 8)
 § 19.
 Patientinnen und Patienten dürfen nur nach vorangegangener Aufklärung und mit ihrer jederzeit frei widerrufbaren Einwilligung in die
-Aus-, Weiter- und Fortbildung sowie Forschung einbezogen werden.
+Aus-, Weiter- und Fortbildung einbezogen werden. 9)
 2
-Urteilsunfähige Personen dürfen in die Forschung oder in die Aus-,
-Weiter- und Fortbildung nur einbezogen werden, wenn gleichwertige
-Erkenntnisse nicht mit urteilsfähigen Personen gewonnen werden
-können. Lässt das Aus-, Weiter-, Fortbildungs- oder Forschungsvorhaben keinen unmittelbaren Nutzen für die urteilsunfähigen Personen
-erwarten, so dürfen die Risiken und Belastungen nur minimal sein.
+Urteilsunfähige Personen dürfen in die Aus-, Weiter- und Fortbildung nur einbezogen werden, wenn gleichwertige Erkenntnisse nicht
+mit urteilsfähigen Personen gewonnen werden können. Lässt das Aus-,
+Weiter- oder Fortbildungsvorhaben keinen unmittelbaren Nutzen für
+die urteilsunfähigen Personen erwarten, so dürfen die Risiken und Belastungen nur minimal sein. 10)
 3
-Im Übrigen gilt für die Forschung § 6.
+… 11)
 1
 
 IV.6. Obduktion
@@ -345,9 +362,31 @@ oder der Kantonsarzt auch gegen den Willen der entscheidungsbefugten Personen ei
 Vorbehalten bleibt die behördlich angeordnete Obduktion zur Feststellung einer strafbaren Handlung oder zur Feststellung der Identität
 der verstorbenen Person.
 5
-Die anatomische Sektion oder die Herstellung anatomischer Präparate zu Aus-, Weiter-, und Fortbildungs- sowie Forschungszwecken ist
-zulässig, wenn die verstorbene Person ihren Körper ausdrücklich hierzu vermacht hat.
+Die anatomische Sektion oder die Herstellung anatomischer Präparate zu Aus-, Weiter- und Fortbildungszwecken ist zulässig, wenn die
+verstorbene Person ihren Körper ausdrücklich hierzu vermacht hat. 12)
 1
+
+Titel IV.5. in der Fassung des GRB vom 19. 12. 2013 (wirksam seit 1. 1. 2014;
+Geschäftsnr. 13.0984).
+9)
+§ 19 Abs. 1 in der Fassung des GRB vom 19. 12. 2013 (wirksam seit 1. 1. 2014;
+Geschäftsnr. 13.0984).
+10)
+§ 19 Abs. 2 in der Fassung des GRB vom 19. 12. 2013 (wirksam seit 1. 1. 2014;
+Geschäftsnr. 13.0984).
+11)
+§ 19 Abs. 3 aufgehoben durch GRB vom 19. 12. 2013 (wirksam seit 1. 1. 2014;
+Geschäftsnr. 13.0984).
+12)
+§ 20 Abs. 5 in der Fassung des GRB vom 19. 12. 2013 (wirksam seit 1. 1. 2014;
+Geschäftsnr. 13.0984).
+8)
+
+7
+
+300.100
+
+Gesundheit
 
 V. Fachpersonen im Gesundheitswesen
 V.1. Grundsatz
@@ -355,12 +394,6 @@ V.1. Grundsatz
 Fachpersonen im Gesundheitswesen sind alle Personen, die berufsmässig diagnostisch, therapeutisch, pflegend oder betreuend tätig sind
 und über eine entsprechende Ausbildung verfügen.
 1
-
-7
-
-300.100
-
-Gesundheit
 
 V.2. Berufsausübung
 § 22.
@@ -393,24 +426,40 @@ Für unselbstständig tätige universitäre Medizinalpersonen gilt im
 Übrigen Art. 40 des Bundesgesetzes über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG) vom 23. Juni 2006 sinngemäss.
 1
 
-V.5. Notfalldienst
-§ 25.
-Selbstständig sowie in ambulanten Einrichtungen oder Apotheken
-unselbstständig tätige Ärztinnen und Ärzte, Zahnärztinnen und
-Zahnärzte, Apothekerinnen und Apotheker, Tierärztinnen und
-Tierärzte sind verpflichtet, Notfalldienst zu leisten.
-2
-Die Notfalldienste sind durch die Berufsverbände zu organisieren.
-Ist der Notfalldienst ungenügend, verfügt das zuständige Departement die erforderlichen Massnahmen.
-3
-Die Berufsverbände können mit Verfügung vom Notfalldienst entbinden und sowohl Mitglieder als auch Nichtmitglieder bei einer Entbindung zu zweckgebundenen Ersatzabgaben verpflichten.
-1
-
 8
 
 Gesundheitsgesetz
 
 300.100
+
+V.5. Notfalldienst
+§ 25.
+Selbstständig sowie in ambulanten Einrichtungen oder Apotheken
+unselbstständig tätige Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte, Apothekerinnen und Apotheker, Tierärztinnen und Tierärzte
+sind verpflichtet, Notfalldienst zu leisten.
+2
+Die Notfalldienste sind durch die Berufsverbände zu organisieren.
+Ist der Notfalldienst ungenügend, verfügt das zuständige Departement die erforderlichen Massnahmen.
+3
+Die Berufsverbände können mit Verfügung vom Notfalldienst entbinden. Bei einer Entbindung verpflichten sie sowohl Mitglieder als
+auch Nichtmitglieder zu zweckgebundenen Ersatzabgaben. 13)
+4
+Die jährliche Abgabe beträgt zwischen CHF 1'000 und CHF 6'000.
+Sie ist abhängig von der Anzahl nicht geleisteter Einsätze. Sie kann in
+folgenden Fällen um die Hälfte reduziert werden: 14)
+a)
+Krankheits- oder unfallbedingte Verhinderung, welche die
+Notfalldienstleistung übermässig erschwert oder verunmöglicht;
+b)
+während der Dauer einer Schwangerschaft und vier Monaten
+nach der Niederkunft;
+c)
+Erreichen einer durch die Berufsverbände zu bestimmenden
+Altersgrenze;
+d)
+bei Alleinerziehung von Kindern, bis zur Vollendung des 7.
+Altersjahres des jüngsten Kindes.
+1
 
 V.6. Schweigepflicht
 § 26.
@@ -431,15 +480,30 @@ Strafgesetzbuches (StGB) vom 21. Dezember 1937 kann in begründeten Fällen das 
 Ausnahmen
 
 Von der Schweigepflicht ist befreit, wer aufgrund einer gesetzlichen
-Bestimmung ein Recht oder eine Pflicht zur Auskunft, Mitteilung
-oder Meldung hat.
-2
+Bestimmung ein Recht oder eine Pflicht zur Auskunft, Mitteilung oder
+Meldung hat.
+1
+
+13)
+
+14)
+
+§ 25 Abs. 3 in der Fassung des GRB vom 19. 12. 2013 (wirksam seit 1. 1. 2013,
+publiziert am 21. 12. 2013; Geschäftsnr. 13.0984).
+§ 25 Abs. 4 beigefügt durch GRB vom 19. 12. 2013 (wirksam seit 1. 1. 2013,
+publiziert am 21. 12. 2013; Geschäftsnr. 13.0984).
+
+9
+
+300.100
+
+Gesundheit
+
 Die Einwilligung zur Erteilung von erforderlichen medizinischen
-Angaben an Weiterbehandelnde und an nächste Angehörige wird
-vermutet.
+Angaben an Weiterbehandelnde und an nächste Angehörige wird vermutet.
 3
-Auskünfte an die Strafuntersuchungs- und Strafverfolgungsbehörden dürfen erteilt werden und werden auf Anfrage erteilt, sofern der
-Verdacht auf Erfüllung eines der folgenden Straftatbestände besteht:
+Auskünfte an die Strafuntersuchungs- und Strafverfolgungsbehörden
+dürfen erteilt werden und werden auf Anfrage erteilt, sofern der Verdacht auf Erfüllung eines der folgenden Straftatbestände besteht:
 a)
 Tötungsdelikte;
 b)
@@ -465,23 +529,21 @@ Verbreiten menschlicher Krankheiten.
 Der Regierungsrat kann weitere Straftatbestände mit vergleichbarem
 Unrechtsgehalt bezeichnen.
 4
-Von der Schweigepflicht gegenüber den zuständigen Behörden, einer Inkassostelle und einer allfälligen Rechtsvertretung ist im Rahmen der erforderlichen Angaben befreit, wer zur Durchsetzung oder
-Abwehr von Forderungen den Rechtsweg beschreiten muss.
+Von der Schweigepflicht gegenüber den zuständigen Behörden, einer
+Inkassostelle und einer allfälligen Rechtsvertretung ist im Rahmen
+der erforderlichen Angaben befreit, wer zur Durchsetzung oder Abwehr von Forderungen den Rechtsweg beschreiten muss.
 5
 Schweigeverpflichtete sind gegenüber den zuständigen Behörden
-von der Schweigepflicht befreit, wenn begründete Zweifel an der Urteilsfähigkeit einer Patientin oder eines Patienten bestehen, medizinische Massnahmen dringend erforderlich sind und die Zustimmung einer allfälligen gesetzlichen Vertretung nicht oder nicht rechtzeitig erlangt werden kann.
-1
-
-9
-
-300.100
-
-Gesundheit
+von der Schweigepflicht befreit, wenn begründete Zweifel an der
+Urteilsfähigkeit einer Patientin oder eines Patienten bestehen, medizinische Massnahmen dringend erforderlich sind und die Zustimmung
+einer allfälligen gesetzlichen Vertretung nicht oder nicht rechtzeitig
+erlangt werden kann.
+2
 
 V.7. Meldepflicht
 § 28.
-Fachpersonen im Gesundheitswesen sowie deren Hilfspersonen haben aussergewöhnliche Todesfälle, von denen sie im Rahmen ihrer
-Tätigkeit Kenntnis erhalten, umgehend dem Institut für Rechtsmedizin zu melden.
+Fachpersonen im Gesundheitswesen sowie deren Hilfspersonen haben aussergewöhnliche Todesfälle, von denen sie im Rahmen ihrer Tätigkeit Kenntnis erhalten, umgehend dem Institut für Rechtsmedizin
+zu melden.
 1
 
 V.8. Dokumentation
@@ -490,13 +552,19 @@ Fachpersonen im Gesundheitswesen legen über jede Patientin und
 jeden Patienten eine Dokumentation an. Diese enthält Angaben über
 die diagnostischen Abklärungen, Untersuchungen und Ergebnisse sowie die therapeutischen und pflegerischen Massnahmen. Aus der Dokumentation muss ersichtlich sein, wer zu welchem Zeitpunkt einen
 Eintrag vorgenommen hat.
-2
-Die Dokumentation ist während zehn Jahren nach Abschluss der
-Behandlung aufzubewahren.
+1
+
+10
+
+Gesundheitsgesetz
+
+300.100
+
+Die Dokumentation ist während zehn Jahren nach Abschluss der Behandlung aufzubewahren.
 3
 Die Patientinnen und Patienten haben das Recht auf eine Kopie der
 Dokumentation, soweit keine schutzwürdigen Interessen Dritter entgegenstehen.
-1
+2
 
 VI. Bewilligungspflichten
 VI.1. Bewilligung zur selbständigen Berufsausübung
@@ -524,13 +592,7 @@ Der Regierungsrat kann einzelne Berufe und Tätigkeiten von der
 Bewilligungspflicht befreien.
 1
 
-10
-
-Gesundheitsgesetz
-
 § 31.
-
-300.100
 
 Bewilligungsgesuch
 
@@ -551,19 +613,23 @@ c)
 physisch und psychisch Gewähr für eine einwandfreie Berufsausübung bietet;
 d)
 nachweist, dass die unselbstständig tätigen Fachpersonen im
-Sinne von § 30 Abs. 1 die Voraussetzungen gemäss Bst. a bis
-c erfüllen.
+Sinne von § 30 Abs. 1 die Voraussetzungen gemäss Bst. a bis c
+erfüllen.
 2
 Der Regierungsrat kann für die einzelnen Berufe und Tätigkeiten
 besondere Vorschriften erlassen.
 1
 
+11
+
+300.100
 § 33.
+
+Gesundheit
 
 Bewilligungsdauer
 
 Bewilligungen werden unbefristet erteilt.
-2
 Die Bewilligung erlischt:
 a)
 mit dem Tod der Inhaberin oder des Inhabers;
@@ -589,6 +655,7 @@ im Fall von Abs. 2 Bst. d unverzüglich nach Fristablauf.
 Im Fall von Abs. 2 Bst. e weist das zuständige Departement die Bewilligungsinhaberin oder den Bewilligungsinhaber sechs Monate vor
 Erlöschen der Bewilligung auf die Regelung in § 33 Abs. 2 Bst. e hin.
 1
+2
 
 § 34.
 
@@ -596,17 +663,10 @@ Bewilligungsentzug
 
 Die Bewilligung wird entzogen, wenn ihre Voraussetzungen nicht
 mehr erfüllt sind oder nachträglich Tatsachen festgestellt werden, aufgrund derer die Bewilligung hätte verweigert werden müssen.
-1
-
-11
-
-300.100
-
-Gesundheit
-
+2
 Das Vorliegen der Bewilligungsvoraussetzungen gemäss § 32 Abs. 1
 Bst. c und d wird vom zuständigen Departement regelmässig überprüft.
-2
+1
 
 § 35.
 
@@ -632,7 +692,16 @@ d)
 ambulanten Einrichtungen;
 e)
 Geburtshäusern;
+1
+
+12
+
+Gesundheitsgesetz
+
+300.100
+
 f)
+
 Organisationen, die medizinische Ferndienstleistungen anbieten;
 g)
 Apotheken;
@@ -658,8 +727,6 @@ das Vorliegen eines angemessenen Qualitätssicherungssystems ist nachgewiesen;
 e)
 das Vorliegen einer Haftpflichtversicherung oder einer anderen, gleichwertigen Sicherheit zur Deckung der Ersatzansprüche der Geschädigten und der Rückgriffsansprüche Dritter
 aus den mit der Tätigkeit verbundenen Risiken ist nachgewiesen.
-1
-
 § 37.
 
 Besondere Voraussetzung Spitäler und Pflegeheime
@@ -667,13 +734,7 @@ Besondere Voraussetzung Spitäler und Pflegeheime
 Das zuständige Departement erteilt einem Spital oder einem Pflegeheim die Betriebsbewilligung, sofern zusätzlich eine zweckentsprechende pharmazeutische Versorgung gewährleistet ist.
 1
 
-12
-
-Gesundheitsgesetz
-
 § 38.
-
-300.100
 
 Besondere Voraussetzung spitalexterne Gesundheits- und
 Krankenpflege
@@ -687,8 +748,7 @@ sofern zusätzlich mindestens eine für Pflege verantwortliche Fachperson im Sin
 Besondere Voraussetzung ambulante Einrichtungen
 
 Das zuständige Departement erteilt einer ambulanten Einrichtung
-die Betriebsbewilligung, sofern zusätzlich die Behandlung durch
-Fachpersonen im Sinne von § 32 Abs. 1 Bst. d gewährleistet ist.
+die Betriebsbewilligung, sofern zusätzlich die Behandlung durch Fachpersonen im Sinne von § 32 Abs. 1 Bst. d gewährleistet ist.
 1
 
 § 40.
@@ -704,11 +764,17 @@ b)
 Vorkehrungen zur Einleitung von Massnahmen im medizinischen Notfall getroffen worden sind.
 1
 
+13
+
+300.100
 § 41.
+
+Gesundheit
 
 Besondere Voraussetzung medizinische Ferndienstleistungen
 
-Das zuständige Departement erteilt einer Einrichtung, welche medizinische Ferndienstleistungen anbietet, die Betriebsbewilligung, sofern zusätzlich die medizinische Leitung die für das Fachgebiet erforderlichen Voraussetzungen im Sinne von § 32 Abs. 1 Bst. d erfüllt.
+Das zuständige Departement erteilt einer Einrichtung, welche medizinische Ferndienstleistungen anbietet, die Betriebsbewilligung, sofern
+zusätzlich die medizinische Leitung die für das Fachgebiet erforderlichen Voraussetzungen im Sinne von § 32 Abs. 1 Bst. d erfüllt.
 1
 
 § 42.
@@ -727,18 +793,12 @@ Unselbstständig tätige Fachpersonen
 
 Das zuständige Departement erteilt einem Betrieb die Bewilligung,
 wenn die im Betrieb unselbstständig tätigen Fachpersonen im Sinne
-von § 30 Abs. 1 die Voraussetzungen gemäss § 32 Abs. 1 Bst. a bis c
-erfüllen.
+von § 30 Abs. 1 die Voraussetzungen gemäss § 32 Abs. 1 Bst. a bis c erfüllen.
 2
 § 33 Abs. 2 Bst. e gilt sinngemäss.
 1
 
-13
-
-300.100
 § 44.
-
-Gesundheit
 
 Bewilligungsgesuch
 
@@ -777,6 +837,12 @@ mehr erfüllt sind oder nachträglich Tatsachen festgestellt werden, aufgrund de
 Das Vorliegen der Bewilligungsvoraussetzungen wird vom zuständigen Departement regelmässig überprüft.
 1
 
+14
+
+Gesundheitsgesetz
+
+300.100
+
 VI.3. Einschränkungen
 § 47.
 Eine Bewilligung kann mit Einschränkungen fachlicher, zeitlicher
@@ -794,12 +860,6 @@ durchführen.
 Der Regierungsrat kann die zum Schutz der Gesundheit erforderlichen Vorschriften für die Berufs- und Tätigkeitsausübung erlassen.
 1
 
-14
-
-Gesundheitsgesetz
-
-300.100
-
 VI.5. Publikation
 § 49.
 Das zuständige Departement veröffentlicht rechtskräftige Entscheide über erteilte Bewilligungen, deren Entzug oder anderweitiges Erlöschen sowie Berufsausübungsverbote.
@@ -816,6 +876,12 @@ Massnahmen ergreifen, um eingetretene oder unmittelbar drohende
 schwere Störungen abzuwenden.
 1
 
+15
+
+300.100
+
+Gesundheit
+
 VII.2. Bekämpfung übertragbarer Krankheiten
 § 51.
 Das zuständige Departement oder die gesundheitspolizeilichen
@@ -831,15 +897,10 @@ Selbstständig tätige Geburtshelferinnen und Geburtshelfer haben
 Anspruch auf Ausrichtung von Inkonvenienzentschädigungen für von
 ihnen geleitete Geburten und Wochenbettbetreuungen, welche Gebärende mit Wohnsitz im Kanton Basel-Stadt betreffen.
 2
-Entschädigungen für Geburten und Wochenbettbetreuungen, welche Gebärende mit Wohnsitz in den Einwohnergemeinden Bettingen
-und Riehen betreffen, werden von diesen ausgerichtet.
+Entschädigungen für Geburten und Wochenbettbetreuungen, welche
+Gebärende mit Wohnsitz in den Einwohnergemeinden Bettingen und
+Riehen betreffen, werden von diesen ausgerichtet.
 1
-
-15
-
-300.100
-
-Gesundheit
 
 VII.4. Werbung
 § 53.
@@ -855,6 +916,12 @@ Bereich nur die Apotheken und Drogerien im Rahmen ihrer Abgabekompetenzen berech
 Ausnahmen vom Verbot der Selbstdispensation regelt der Regierungsrat.
 1
 
+16
+
+Gesundheitsgesetz
+
+300.100
+
 VII.6. Verursacherprinzip
 § 55.
 Kosten für Massnahmen zur Herstellung des ordnungsgemässen Zustandes können der Verursacherin oder dem Verursacher belastet
@@ -868,9 +935,7 @@ Projekte der Gesundheitsförderung und Prävention. Solche Massnahmen und Projek
 a)
 die Bevölkerung hinsichtlich der Gesundheit und der sie beeinflussenden Faktoren zu informieren;
 b)
-die Gesundheitskompetenz der einzelnen Person und der
-Allgemeinheit zu fördern und Anreize zur Verbesserung des
-Gesundheitsverhaltens zu schaffen;
+die Gesundheitskompetenz der einzelnen Person und der Allgemeinheit zu fördern und Anreize zur Verbesserung des Gesundheitsverhaltens zu schaffen;
 c)
 Gesundheitsprobleme frühzeitig zu erkennen und zu verhüten oder zu behandeln;
 d)
@@ -878,15 +943,9 @@ zum Abbau von gesundheitlichen Ungleichheiten beizutragen;
 e)
 die Selbsthilfe zu fördern;
 f)
-die Aus-, Weiter- und Fortbildung von Fachpersonen und
-weiteren in der Gesundheitsförderung und Prävention tätigen Personen zu fördern.
+die Aus-, Weiter- und Fortbildung von Fachpersonen und weiteren in der Gesundheitsförderung und Prävention tätigen
+Personen zu fördern.
 1
-
-16
-
-Gesundheitsgesetz
-
-300.100
 
 VII.8. Missbrauch und Abhängigkeit
 § 57.
@@ -901,6 +960,12 @@ b)
 Betreuung, Behandlung und gesellschaftliche Integration der
 Betroffenen.
 1
+
+17
+
+300.100
+
+Gesundheit
 
 VII.9. Gesundheitsförderung und Prävention bei Kindern und
 Jugendlichen
@@ -933,19 +998,18 @@ Zur Erhöhung der Kenntnisse über Krebserkrankungen in der Bevölkerung führt 
 VII.11. Auflagen und Bedingungen
 § 61.
 Der Regierungsrat kann Leistungsaufträge mit Auflagen und Bedingungen verbinden.
-1
-
-17
-
-300.100
-
-Gesundheit
-
+2
 Er kann Auskünfte verlangen und in Unterlagen Einsicht nehmen.
+3
 Gegenüber Dritten und anderen Behörden ist der Regierungsrat zur
 Wahrung der Geschäftsgeheimnisse verpflichtet.
-2
-3
+1
+
+18
+
+Gesundheitsgesetz
+
+300.100
 
 VIII. Disziplinarmassnahmen und Strafbestimmungen
 VIII.1. Disziplinarmassnahmen
@@ -1000,27 +1064,27 @@ das Verbot der Selbstdispensation verletzt;
 g)
 ohne Berechtigung eine Dokumentation im Sinne von § 29
 verändert oder ganz oder teilweise vernichtet;
-
-18
-
-Gesundheitsgesetz
-
-300.100
-
 h)
-
 gegen eine Ausführungsvorschrift zu diesem Gesetz verstösst,
 deren Übertretung vom Regierungsrat für strafbar erklärt
 wird;
 i)
 gegen eine unter Hinweis auf die Strafdrohung dieser Vorschrift erlassene rechtskräftige Verfügung verstösst.
-2
+
+19
+
+300.100
+
+Gesundheit
+
 Anstiftung, Versuch und Gehilfenschaft sind strafbar.
-3
 Wer fahrlässig handelt, wird mit Busse bis zu CHF 10'000 bestraft. In
 leichten Fällen kann von einer Bestrafung Umgang genommen werden.
 4
 Im Fall einer Wiederholung innert fünf Jahren nach der rechtskräftigen Verurteilung beträgt die Busse mindestens CHF 10'000.
+2
+3
+
 § 64.
 
 Widerhandlungen in Betrieben
@@ -1032,28 +1096,29 @@ die Strafbestimmungen nach § 63 auf diejenige natürliche Person anwendbar, wel
 2
 Die Geschäftsherrin oder der Geschäftsherr, die Arbeitgeberin oder
 der Arbeitgeber, die Auftraggeberin oder der Auftraggeber oder die
-oder der Vertretene, die oder der es vorsätzlich oder fahrlässig in
-Verletzung einer Rechtspflicht unterlässt, eine Widerhandlung der
-oder des Untergebenen, der oder des Beauftragten oder der Vertreterin oder des Vertreters abzuwenden oder in ihren Wirkungen aufzuheben, untersteht den Strafbestimmungen, die für die Person gelten,
-welche die Tat verübt hat.
+oder der Vertretene, die oder der es vorsätzlich oder fahrlässig in Verletzung einer Rechtspflicht unterlässt, eine Widerhandlung der oder
+des Untergebenen, der oder des Beauftragten oder der Vertreterin
+oder des Vertreters abzuwenden oder in ihren Wirkungen aufzuheben,
+untersteht den Strafbestimmungen, die für die Person gelten, welche
+die Tat verübt hat.
 3
 Ist die Geschäftsherrin oder der Geschäftsherr, die Arbeitgeberin
 oder der Arbeitgeber, die Auftraggeberin oder der Auftraggeber oder
 die oder der Vertretene eine juristische Person, Kollektiv- oder Kommanditgesellschaft, Einzelfirma oder Personengesamtheit ohne
-Rechtspersönlichkeit, so wird Abs. 2 auf die schuldigen Organe, Organmitglieder, geschäftsführenden Gesellschafterinnen oder Gesellschafter, tatsächlich leitenden Personen oder Liquidatorinnen oder
-Liquidatoren angewendet.
+Rechtspersönlichkeit, so wird Abs. 2 auf die schuldigen Organe, Organmitglieder, geschäftsführenden Gesellschafterinnen oder Gesellschafter, tatsächlich leitenden Personen oder Liquidatorinnen oder Liquidatoren angewendet.
 1
 
 IX. Vollzugsbestimmungen
 § 65.
-Der Regierungsrat regelt die Einzelheiten. Er erlässt die zum Vollzug dieses Gesetzes sowie des Bundesrechts erforderlichen Verordnungen.
+Der Regierungsrat regelt die Einzelheiten. Er erlässt die zum Vollzug
+dieses Gesetzes sowie des Bundesrechts erforderlichen Verordnungen.
 1
 
-19
+20
+
+Gesundheitsgesetz
 
 300.100
-
-Gesundheit
 
 X. Statistik und Bericht über die Gesundheit der Bevölkerung
 X.1. Statistik
@@ -1084,11 +1149,11 @@ Sie sind innert fünf Jahren nach Wirksamkeit dieses Gesetzes dessen
 Erfordernissen anzupassen.
 1
 
-20
-
-Gesundheitsgesetz
+21
 
 300.100
+
+Gesundheit
 
 XI.3. Aufhebung bisherigen Rechts
 § 70.
@@ -1115,10 +1180,10 @@ Spitalgesetz vom 26. März 1981.
 
 Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum. Der
 Regierungsrat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt
-der Wirksamkeit. 4)
+der Wirksamkeit. 15)
 
-4)
+15)
 
 Wirksam seit 1. 1. 2012.
 
-21
+22
