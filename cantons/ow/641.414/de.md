@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "641.414"
 title: "Ausführungsbestimmungen über die Quellensteuern von natürlichen und juristischen Personen"
 lang: "de"
-version: "2005-03-01"
-source: "https://www.lexfind.ch/tolv/65213/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/65215/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12617"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ausführungsbestimmungen
 über die Quellensteuern von natürlichen und
 juristischen Personen
-vom 16. Januar 1995 (Stand 1. März 2005)
+vom 16. Januar 1995 (Stand 1. Januar 2014)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 33 der Vollziehungsverordnung zum Steuergesetz (VV
 zum StG) vom 18. November 19941),
@@ -26,8 +26,7 @@ Durchführung
 
 1
 
-Für die Durchführung der Quellenbesteuerung ist die kantonale
-Steuerverwaltung zuständig.
+Für die Durchführung der Quellenbesteuerung ist die kantonale Steuerverwaltung zuständig.
 Art. 2 *
 
 Pflichten der kantonalen Steuerverwaltung
@@ -35,27 +34,19 @@ Pflichten der kantonalen Steuerverwaltung
 1
 
 Die kantonale Steuerverwaltung ist verpflichtet, die Quellensteuern in
-Zusammenarbeit mit dem Schuldner oder der Schuldnerin der
-steuerbaren Leistung und den Gemeinden zu beziehen.
+Zusammenarbeit mit dem Schuldner oder der Schuldnerin der steuerbaren Leistung und den Gemeinden zu beziehen.
 Art. 3 *
 
 Pflichten der Einwohnerkontrollen
 
 1
 
-Die
-Einwohnerkontrollstellen
-an
-den
-Aufenthaltsorten
-der
-quellensteuerpflichtigen Personen lassen die von der Abteilung
-Aufenthaltsregelungen erhaltenen Meldungen gemäss Art. 5 dieser
-Ausführungsbestimmungen sowie weitere für den Bezug der
-Quellensteuer benötigte Angaben der kantonalen Steuerverwaltung
-(Abteilung Sondersteuern) zukommen.
+Die Einwohnerkontrollstellen an den Aufenthaltsorten der quellensteuerpflichtigen Personen lassen die von der Abteilung Aufenthaltsregelungen
+erhaltenen Meldungen gemäss Art. 5 dieser Ausführungsbestimmungen
+sowie weitere für den Bezug der Quellensteuer benötigte Angaben der
+kantonalen Steuerverwaltung zukommen. *
 
-1
+1)
 
 GDB 641.41
 
@@ -69,46 +60,28 @@ Pflichten der Arbeitgeber und Arbeitgeberinnen
 1
 
 Die Arbeitgeber und Arbeitgeberinnen sind verpflichtet:
-a. * der kantonalen Steuerverwaltung (Abteilung Sondersteuern)
-tarifbestimmende Änderungen in den Verhältnissen der
-Quellensteuerpflichtigen zu melden und ihr auf Verlangen auch
-weitere, für den Bezug der Quellensteuer benötigte Informationen
-zuzustellen;
-b.
-die steuerbaren Leistungen um die mit deren Auszahlung,
-Überweisung, Gutschrift oder Verrechnung fällig werdende Steuer
-gemäss Tarif zu kürzen; dabei haben sie im Hinblick auf die
-Anwendung des richtigen Steuertarifs (A, B, C oder D) mindestens
-einmal pro Kalenderjahr abzuklären, ob ein Ehepartner oder eine
-Ehepartnerin der quellensteuerpflichtigen Arbeitnehmer oder
-Arbeitnehmerinnen
-die
-Erwerbstätigkeit
-in
-der
-Schweiz
-aufgenommen bzw. aufgegeben hat, und den Tarif, wenn nötig,
-entsprechend anzupassen;
-c. * zu Handen der kantonalen Steuerverwaltung (Abteilung
-Sondersteuern) periodisch die Abrechnung über die Steuerabzüge
-zu erstellen und die Steuerbetreffnisse zu überweisen;
+a. * der kantonalen Steuerverwaltung tarifbestimmende Änderungen in
+den Verhältnissen der Quellensteuerpflichtigen zu melden und ihr
+auf Verlangen auch weitere, für den Bezug der Quellensteuer benötigte Informationen zuzustellen. Quellensteuerpflichtige Personen
+sind der kantonalen Steuerverwaltung innert acht Tagen ab Stellenantritt auf dem dafür vorgesehenen Formular zu melden;
+b. * die steuerbaren Leistungen um die mit deren Auszahlung, Überweisung, Gutschrift oder Verrechnung fällig werdende Steuer gemäss
+Tarif zu kürzen; dabei haben sie im Hinblick auf die Anwendung des
+richtigen Steuertarifs (A, B, C, D oder H) mindestens einmal pro Kalenderjahr abzuklären, ob ein Ehepartner oder eine Ehepartnerin der
+quellensteuerpflichtigen Arbeitnehmer oder Arbeitnehmerinnen die
+Erwerbstätigkeit aufgenommen bzw. aufgegeben hat, und den Tarif,
+wenn nötig, entsprechend anzupassen;
+c. * zu Handen der kantonalen Steuerverwaltung periodisch die Abrechnung über die Steuerabzüge zu erstellen und die Steuerbetreffnisse
+zu überweisen;
 d.
 den Steuerpflichtigen auf Verlangen eine Bescheinigung über den
 Steuerabzug auszustellen.
 Art. 5 *
 
-Meldepflicht der Abteilung Aufenthaltsregelungen
+Meldepflicht der Abteilung Migration *
 
 1
 
-Die
-Abteilung
-Aufenthaltsregelungen
-ist
-verpflichtet,
-den
-Gemeindekanzleien zuhanden der Einwohnerkontrollstellen an den
-Aufenthaltsorten der Steuerpflichtigen Meldungen zu machen über:
+Die Abteilung Migration ist verpflichtet, den Gemeindekanzleien zuhanden der Einwohnerkontrollstellen an den Aufenthaltsorten der Steuerpflichtigen Meldungen zu machen über: *
 a.
 Zu- und Wegzüge sowie
 b.
@@ -121,10 +94,9 @@ Ergänzende ordentliche Veranlagung
 
 Bei der Ermittlung der ergänzenden ordentlichen Veranlagung gemäss
 Art. 115 des Steuergesetzes2) werden Abzüge und steuerfreie Beträge nur
-in die Berechnung einbezogen, soweit sie nicht im Quellensteuertarif
-berücksichtigt werden.
+in die Berechnung einbezogen, soweit sie nicht im Quellensteuertarif berücksichtigt werden.
 
-2
+2)
 
 2
 
@@ -137,20 +109,16 @@ Nachträgliche ordentliche Veranlagung
 
 1
 
-Die nachträgliche ordentliche Veranlagung gemäss Art. 116 des
-Steuergesetzes3) wird durchgeführt, wenn die Bruttoeinkünfte in einem
-Kalenderjahr Fr. 120 000.– übersteigen.
+Die nachträgliche ordentliche Veranlagung gemäss Art. 116 des Steuergesetzes3) wird durchgeführt, wenn die Bruttoeinkünfte in einem Kalenderjahr Fr. 120 000.– übersteigen.
 Art. 8
 
 Tarifkorrekturen
 
 1
 
-Begehren um Verfügung eines andern Tarifs oder einer andern
-Tarifstufe sind von Arbeitgeber- oder Arbeitnehmerseite oder der
-Versicherung (IV, UV, ALV, KUV, BVG usw.) bei der kantonalen
-Steuerverwaltung (Abteilung Sondersteuern) bis Ende März des
-Folgejahres einzureichen. *
+Begehren um Verfügung eines andern Tarifs oder einer andern Tarifstufe sind von Arbeitgeber- oder Arbeitnehmerseite oder der Versicherung
+(IV, UV, ALV, KUV, BVG usw.) bei der kantonalen Steuerverwaltung bis
+Ende März des Folgejahres einzureichen. *
 2
 
 Im Säumnisfall verliert der Arbeitnehmer oder die Arbeitnehmerin einen
@@ -164,8 +132,7 @@ Durchführung
 1
 
 Zuständig für die Durchführung der Quellenbesteuerung der natürlichen
-und juristischen Personen ohne steuerrechtlichen Wohnsitz oder
-Aufenthalt in der Schweiz ist die kantonale Steuerverwaltung, und zwar in
+und juristischen Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz ist die kantonale Steuerverwaltung, und zwar in
 Zusammenarbeit mit den Steuerpflichtigen und den Gemeinden, in denen:
 a.
 der Schuldner oder die Schuldnerin der steuerbaren Leistungen von
@@ -174,8 +141,7 @@ Wohnsitz oder Aufenthalt im Kanton bei Fälligkeit Sitz oder
 Betriebsstätte haben;
 b.
 die im Ausland wohnhaften Künstler und Künstlerinnen, Sportler und
-Sportlerinnen oder Referenten und Referentinnen ihre Tätigkeit
-ausüben;
+Sportlerinnen oder Referenten und Referentinnen ihre Tätigkeit ausüben;
 c.
 die Grundstücke liegen, auf denen Forderungen von im Ausland
 wohnhaften Gläubiger und Gläubigerinnen oder Nutzniesser und
@@ -183,10 +149,10 @@ Nutzniesserinnen durch Grund- oder Faustpfänder gesichert sind.
 2
 
 In allen Fällen erfolgt die Zusammenarbeit mit den Gemeinden, in denen
-der Schuldner oder die Schuldnerin der steuerbaren Leistungen bei
-Fälligkeit Sitz oder Betriebsstätte haben, und in Zweifelsfällen mit den
-durch die kantonale Steuerverwaltung bezeichneten Gemeinden.
-3
+der Schuldner oder die Schuldnerin der steuerbaren Leistungen bei Fälligkeit Sitz oder Betriebsstätte haben, und in Zweifelsfällen mit den durch die
+kantonale Steuerverwaltung bezeichneten Gemeinden.
+
+3)
 
 GDB 641.4
 3
@@ -199,11 +165,7 @@ Vorbehalt internationaler Abkommen
 1
 
 Die Schuldner oder die Schuldnerinnen der steuerbaren Leistung sind
-zur ungekürzten Auszahlung oder Gutschrift der steuerbaren Leistung
-ermächtigt, wenn ein Abkommen des Bundes zur Vermeidung der
-Doppelbesteuerung die Steuerpflichtigen von einer Besteuerung im
-Kanton befreit. Art. 13 und 14 dieser Ausführungsbestimmungen bleiben
-vorbehalten.
+zur ungekürzten Auszahlung oder Gutschrift der steuerbaren Leistung ermächtigt, wenn ein Abkommen des Bundes zur Vermeidung der Doppelbesteuerung die Steuerpflichtigen von einer Besteuerung im Kanton befreit. Art. 13 und 14 dieser Ausführungsbestimmungen bleiben vorbehalten.
 Art. 11
 
 Renten aus Einrichtungen der beruflichen Vorsorge und der
@@ -211,41 +173,27 @@ gebundenen Selbstvorsorge
 
 1
 
-Renten aus Einrichtungen der beruflichen Vorsorge und aus
-anerkannten Formen der gebundenen Selbstvorsorge sind nur dann um
-die Quellensteuer zu kürzen, wenn nicht ein Abkommen des Bundes zur
-Vermeidung der Doppelbesteuerung das Recht zur Besteuerung dem
-Wohnsitzstaat zuweist. Kommt die Besteuerungsbefugnis dem
-ausländischen Wohnsitzstaat zu, so kann der Steuerabzug unterbleiben,
-wenn und solange der Wohnsitz in diesem Staat vom Empfänger oder der
-Empfängerin der steuerbaren Leistung nachgewiesen wird.
+Renten aus Einrichtungen der beruflichen Vorsorge und aus anerkannten Formen der gebundenen Selbstvorsorge sind nur dann um die Quellensteuer zu kürzen, wenn nicht ein Abkommen des Bundes zur Vermeidung der Doppelbesteuerung das Recht zur Besteuerung dem Wohnsitzstaat zuweist. Kommt die Besteuerungsbefugnis dem ausländischen
+Wohnsitzstaat zu, so kann der Steuerabzug unterbleiben, wenn und solange der Wohnsitz in diesem Staat vom Empfänger oder der Empfängerin der steuerbaren Leistung nachgewiesen wird.
 Art. 12
 
-Kapitalleistungen aus Einrichtungen der beruflichen
-Vorsorge und der gebundenen Selbstvorsorge
+Kapitalleistungen aus Einrichtungen der beruflichen Vorsorge und der gebundenen Selbstvorsorge
 
 1
 
 Kapitalleistungen aus Einrichtungen der beruflichen Vorsorge oder aus
 anerkannten Formen der gebundenen Selbstvorsorge sind auch dann um
 die Quellensteuer zu kürzen, wenn sie aufgrund eines Abkommens des
-Bundes zur Vermeidung der Doppelbesteuerung im Wohnsitzstaat
-steuerbar sind.
+Bundes zur Vermeidung der Doppelbesteuerung im Wohnsitzstaat steuerbar sind.
 Art. 13
 
 1
 
 Rückerstattung bei Kapitalleistungen aus Einrichtungen der
-beruflichen Vorsorge oder aus anerkannten Formen der
-gebundenen Selbstvorsorge
+beruflichen Vorsorge oder aus anerkannten Formen der gebundenen Selbstvorsorge
 
-Weist ein Abkommen des Bundes zur Vermeidung einer
-Doppelbesteuerung das Besteuerungsrecht an einer Kapitalleistung aus
-einer Einrichtung der beruflichen Vorsorge oder aus einer anerkannten
-Form der gebundenen Selbstvorsorge dem Wohnsitzstaat zu, so wird die
-Steuer den Steuerpflichtigen zurückerstattet, wenn sie nachweisen, dass
-die Kapitalleistung der zuständigen Steuerbehörde am Wohnsitz bekannt
-ist.
+Weist ein Abkommen des Bundes zur Vermeidung einer Doppelbesteuerung das Besteuerungsrecht an einer Kapitalleistung aus einer Einrichtung der beruflichen Vorsorge oder aus einer anerkannten Form der gebundenen Selbstvorsorge dem Wohnsitzstaat zu, so wird die Steuer den
+Steuerpflichtigen zurückerstattet, wenn sie nachweisen, dass die Kapitalleistung der zuständigen Steuerbehörde am Wohnsitz bekannt ist.
 
 4
 
@@ -257,10 +205,8 @@ der gebundenen Selbstvorsorge
 
 1
 
-Einrichtungen der beruflichen Vorsorge und der gebundenen
-Selbstvorsorge sind verpflichtet, Leistungen an Vorsorgenehmer und
-Vorsorgenehmerinnen oder Begünstigte spätestens 30 Tage vor
-Auszahlung der kantonalen Steuerverwaltung zu melden.
+Einrichtungen der beruflichen Vorsorge und der gebundenen Selbstvorsorge sind verpflichtet, Leistungen an Vorsorgenehmer und Vorsorgenehmerinnen oder Begünstigte spätestens 30 Tage vor Auszahlung der
+kantonalen Steuerverwaltung zu melden.
 3. Gemeinsame Bestimmungen
 Art. 15
 
@@ -269,14 +215,7 @@ Verfahren
 1
 
 Die Vorschriften des Steuergesetzes4) und der Vollziehungsverordnung
-zum Steuergesetz5) über Verfahrensgrundsätze, Nachsteuer- und
-Rechtsmittelverfahren,
-Steuerbezug
-und
-Steuererlass
-sowie
-Steuerstrafrecht finden auf die Erhebung der Quellensteuern sinngemäss
-Anwendung.
+zum Steuergesetz5) über Verfahrensgrundsätze, Nachsteuer- und Rechtsmittelverfahren, Steuerbezug und Steuererlass sowie Steuerstrafrecht finden auf die Erhebung der Quellensteuern sinngemäss Anwendung.
 Art. 16
 
 Fälligkeit
@@ -293,9 +232,7 @@ Abrechnungsperiode
 
 1
 
-Die kantonale Steuerverwaltung bestimmt mittels Verfügung den
-Zeitraum, über den der Schuldner oder die Schuldnerin der steuerbaren
-Leistung abzurechnen haben (Abrechnungsperiode).
+Die kantonale Steuerverwaltung bestimmt mittels Verfügung den Zeitraum, über den der Schuldner oder die Schuldnerin der steuerbaren Leis tung abzurechnen haben (Abrechnungsperiode).
 2
 
 Fehlt eine Verfügung, sind die Abrechnungen durch den Arbeitgeber
@@ -304,48 +241,35 @@ weniger als zehn Steuerpflichtige dem Steuerabzug unterworfen sind,
 vierteljährlich (monatliche bzw. vierteljährliche Abrechnungsperiode) zu
 erstellen. Die vierteljährlichen Abrechnungsperioden enden jeweils per
 31. März, 30. Juni, 30. September und 31. Dezember.
+3
 
-4
-5
+Sofern bei den Quellensteuern für natürliche und juristische Personen
+ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz eine Verfügung fehlt, läuft die Abrechnungsperiode bis zum Ende jenes Monats, in
+dem die Quellensteuer fällig wird.
+4)
+5)
 
 GDB 641.4
 GDB 641.41
 5
 
 641.414
-3
-
-Sofern bei den Quellensteuern für natürliche und juristische Personen
-ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz eine
-Verfügung fehlt, läuft die Abrechnungsperiode bis zum Ende jenes
-Monats, in dem die Quellensteuer fällig wird.
 Art. 18 *
 
 Abrechnungsfrist
 
 1
 
-Die Abrechnungen über die abgezogenen Steuern und die
-Bezugsprovisionen sind durch den Schuldner oder die Schuldnerin der
-steuerbaren
-Leistung
-innert
-30 Tagen
-nach
-Ablauf
-der
-Abrechnungsperiode der kantonalen Steuerverwaltung (Abteilung
-Sondersteuern) einzureichen.
+Die Abrechnungen über die abgezogenen Steuern und die Bezugsprovisionen sind durch den Schuldner oder die Schuldnerin der steuerbaren
+Leistung innert 30 Tagen nach Ablauf der Abrechnungsperiode der kantonalen Steuerverwaltung einzureichen. *
 Art. 19 *
 
 Zahlungsfrist
 
 1
 
-Der Steuerbetrag ist innert 45 Tagen nach Ablauf der
-Abrechnungsperiode vom Schuldner oder der Schuldnerin der
-steuerbaren Leistung der kantonalen Steuerverwaltung (Abteilung
-Sondersteuern) zu überweisen.
+Der Steuerbetrag ist innert 45 Tagen nach Ablauf der Abrechnungsperiode vom Schuldner oder der Schuldnerin der steuerbaren Leistung der
+kantonalen Steuerverwaltung zu überweisen. *
 Art. 20
 
 Verzugszinsen
@@ -365,43 +289,30 @@ Bezugsprovision
 1
 
 Verletzen der Schuldner oder die Schuldnerin der steuerbaren Leistung
-Verfahrenspflichten, so kann die kantonale Steuerverwaltung die
-Bezugsprovision von zwei Prozent herabsetzen. *
+Verfahrenspflichten, so kann die kantonale Steuerverwaltung die Bezugsprovision von zwei Prozent herabsetzen. *
 2
 
 Muss mangels rechtzeitiger Einreichung einer Abrechnung durch die
 kantonale Steuerverwaltung eine Schätzung vorgenommen werden, so
 entfällt die Bezugsprovision.
+4. Übergangs- und Schlussbestimmungen
+Art. 22
+1
+
+Einführung des Steuerabzuges
+
+Der Besteuerung nach den Vorschriften dieser Ausführungsbestimmungen unterliegen alle nach dem 31. Dezember 1994 ausbezahlten, überwiesenen, gutgeschriebenen oder verrechneten Leistungen.
 
 6
 
 641.414
-4. Übergangs- und Schlussbestimmungen
-Art. 22
-
-Einführung des Steuerabzuges
-
-1
-
-Der
-Besteuerung
-nach
-den
-Vorschriften
-dieser
-Ausführungsbestimmungen unterliegen alle nach dem 31. Dezember
-1994 ausbezahlten, überwiesenen, gutgeschriebenen oder verrechneten
-Leistungen.
 Art. 23
 
 Ausserordentliche Einkünfte
 
 1
 
-Soweit der Steuerabzug an der Quelle die ordentliche Veranlagung
-ersetzt, unterliegen die vor dem 1. Januar 1995 zugeflossenen
-ausserordentlichen Einkünfte einer Jahressteuer gemäss Art. 67 des
-Steuergesetzes6).
+Soweit der Steuerabzug an der Quelle die ordentliche Veranlagung ersetzt, unterliegen die vor dem 1. Januar 1995 zugeflossenen ausserordentlichen Einkünfte einer Jahressteuer gemäss Art. 67 des Steuergesetzes6).
 Art. 24
 
 Aufhebung bisherigen Rechts
@@ -427,10 +338,12 @@ geändert durch:
 (OGS 2001, 30),
 - die Ausführungsbestimmungen über das Entlastungsprogramm (GAP)
 für den Staatshaushalt vom 11. Januar 2005, in Kraft seit 1. März 2005
-(OGS 2005, 7)
+(OGS 2005, 7),
+- Nachtrag vom 15. Oktober 2013, in Kraft seit 1.Januar 2014 (OGS 2013,
+44)
 
-6
-7
+6)
+7)
 
 GDB 641.4
 OGS 1980, 66
@@ -459,6 +372,15 @@ Fundstelle
 20.03.2001
 20.03.2001
 11.01.2005
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
 
 01.01.1995
 01.01.2001
@@ -470,6 +392,15 @@ Fundstelle
 01.01.2001
 01.01.2001
 01.03.2005
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
 
 Erlass
 Art. 2
@@ -481,6 +412,15 @@ Art. 8 Abs. 1
 Art. 18
 Art. 19
 Art. 21 Abs. 1
+Art. 3 Abs. 1
+Art. 4 Abs. 1, a.
+Art. 4 Abs. 1, b.
+Art. 4 Abs. 1, c.
+Art. 5
+Art. 5 Abs. 1
+Art. 8 Abs. 1
+Art. 18 Abs. 1
+Art. 19 Abs. 1
 
 Erstfassung
 totalrevidiert
@@ -491,6 +431,15 @@ totalrevidiert
 geändert
 totalrevidiert
 totalrevidiert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
 geändert
 
 OGS 1995, 60
@@ -503,6 +452,15 @@ OGS 2001, 30
 OGS 2001, 30
 OGS 2001, 30
 OGS 2005, 7
+OGS 2013, 44
+OGS 2013, 44
+OGS 2013, 44
+OGS 2013, 44
+OGS 2013, 44
+OGS 2013, 44
+OGS 2013, 44
+OGS 2013, 44
+OGS 2013, 44
 
 8
 
@@ -522,34 +480,61 @@ Fundstelle
 Erlass
 Art. 2
 Art. 3
+Art. 3 Abs. 1
 Art. 4 Abs. 1, a.
+Art. 4 Abs. 1, a.
+Art. 4 Abs. 1, b.
+Art. 4 Abs. 1, c.
 Art. 4 Abs. 1, c.
 Art. 5
+Art. 5
+Art. 5 Abs. 1
+Art. 8 Abs. 1
 Art. 8 Abs. 1
 Art. 18
+Art. 18 Abs. 1
 Art. 19
+Art. 19 Abs. 1
 Art. 21 Abs. 1
 
 16.01.1995
 20.03.2001
 20.03.2001
+15.10.2013
 20.03.2001
+15.10.2013
+15.10.2013
 20.03.2001
+15.10.2013
 20.03.2001
+15.10.2013
+15.10.2013
 20.03.2001
+15.10.2013
 20.03.2001
+15.10.2013
 20.03.2001
+15.10.2013
 11.01.2005
 
 01.01.1995
 01.01.2001
 01.01.2001
+01.01.2014
 01.01.2001
+01.01.2014
+01.01.2014
 01.01.2001
+01.01.2014
 01.01.2001
+01.01.2014
+01.01.2014
 01.01.2001
+01.01.2014
 01.01.2001
+01.01.2014
 01.01.2001
+01.01.2014
 01.03.2005
 
 Erstfassung
@@ -557,21 +542,39 @@ totalrevidiert
 totalrevidiert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+Titel geändert
+geändert
+geändert
+geändert
 totalrevidiert
 geändert
 totalrevidiert
-totalrevidiert
+geändert
 geändert
 
 OGS 1995, 60
 OGS 2001, 30
 OGS 2001, 30
+OGS 2013, 44
 OGS 2001, 30
+OGS 2013, 44
+OGS 2013, 44
 OGS 2001, 30
+OGS 2013, 44
 OGS 2001, 30
+OGS 2013, 44
+OGS 2013, 44
 OGS 2001, 30
+OGS 2013, 44
 OGS 2001, 30
+OGS 2013, 44
 OGS 2001, 30
+OGS 2013, 44
 OGS 2005, 7
 
 9
