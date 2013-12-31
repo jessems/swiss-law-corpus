@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/296"
 title: "Verordnung vom 28. März 2007 über die Kontrolle des Strassenverkehrs (Strassenverkehrskontrollverordnung, SKV)"
 short: "SKV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/296/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-296-20130101-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/296/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-296-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 741.013
 
 (Strassenverkehrskontrollverordnung, SKV)
-vom 28. März 2007 (Stand am 1. Januar 2013)
+vom 28. März 2007 (Stand am 1. Januar 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 30 Absatz 4, 55 Absatz 7, 56 Absatz 1, 57 Absatz 3
@@ -210,8 +210,8 @@ Kontrollen
 1 Die kantonalen Behörden richten die Kontrollen schwerpunktmässig nach sicher-
 
 heitsrelevantem Fehlverhalten, den Gefahrenstellen und der Unterstützung des
-Verlagerungsziels nach dem Verkehrsverlagerungsgesetz vom 8. Oktober 199911
-aus.
+Verlagerungsziels nach dem Güterverkehrsverlagerungsgesetz vom 19. Dezember
+200811 aus.12
 2 Die
 
 Kontrollen erfolgen stichprobenweise, systematisch oder im Rahmen von
@@ -233,12 +233,7 @@ Umleitung von Fahrzeugen
 
 Die Polizei kann Motorfahrzeuge und Anhänger zum Wägen auf Waagen und zu
 umfassenden Kontrollen in Kontrollzentren umleiten.
-Art. 8
-
-Beweiserhebung
-
-Beweise für Widerhandlungen gegen die Verkehrsvorschriften werden nach kantonalem Strafprozessrecht erhoben, soweit das Bundesrecht die Beweiserhebung nicht
-regelt.
+Art. 813
 Art. 9
 
 Einsatz technischer Hilfsmittel
@@ -246,17 +241,20 @@ Einsatz technischer Hilfsmittel
 1 Nach
 
 Möglichkeit sind bei den Kontrollen technische Hilfsmittel einzusetzen,
-insbesondere bei der Kontrolle:12
-a.
+insbesondere bei der Kontrolle:14
 
 10
 11
 12
+13
+14
 
-der Geschwindigkeit;
 SR 631.0
-[AS 2000 2864. AS 2009 5949 Art. 10]. Siehe heute: das Güterverlagerungsgesetz vom
-19. Dez. 2008 (SR 740.1).
+SR 740.1
+Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4671).
+Aufgehoben durch Ziff. I der V vom 29. Nov. 2013, mit Wirkung seit 1. Jan. 2014
+(AS 2013 4671).
 Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 2355).
 
@@ -265,6 +263,10 @@ Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Jan. 2012
 741.013
 
 Strassenverkehr
+
+a.
+
+der Geschwindigkeit;
 
 b.
 
@@ -295,12 +297,14 @@ h.
 der Verwendung eines Telefons ohne Freisprecheinrichtung während der
 Fahrt;
 
-i.13 der Atem-Alkoholkonzentration.
-1bis Für technische Hilfsmittel, die Messzwecken dienen, gelten die Messmittelverordnung vom 15. Februar 200614 und die entsprechenden Ausführungsvorschriften
-des Eidgenössischen Justiz- und Polizeidepartements.15
+i.15 der Atem-Alkoholkonzentration.
+1bis Für technische Hilfsmittel, die Messzwecken dienen, gelten die Messmittelver-
+
+ordnung vom 15. Februar 200616 und die entsprechenden Ausführungsvorschriften
+des Eidgenössischen Justiz- und Polizeidepartements.17
 2 Für die Kontrollen mit technischen Hilfsmitteln regelt das ASTRA im Einverneh-
 
-men mit dem Eidgenössischen Institut für Metrologie:16
+men mit dem Eidgenössischen Institut für Metrologie:18
 a.
 
 die Durchführung und das Verfahren;
@@ -315,7 +319,7 @@ bedingten Sicherheitsabzüge.
 fest.
 4 Zur Erprobung neuer technischer Hilfsmittel kann das ASTRA gestützt auf einen
 
-Prüfbericht des Eidgenössischen Instituts für Metrologie eine befristete Betriebsbewilligung erteilen und die technisch bedingten Sicherheitsabzüge festlegen.17
+Prüfbericht des Eidgenössischen Instituts für Metrologie eine befristete Betriebsbewilligung erteilen und die technisch bedingten Sicherheitsabzüge festlegen.19
 
 2. Kapitel: Kontrolle der Fahrzeugführer und Fahrzeugführerinnen
 1. Abschnitt: Kontrolle der Fahrfähigkeit
@@ -326,12 +330,11 @@ Vortests
 1 Die Polizei kann zur Feststellung des Alkoholkonsums Vortestgeräte verwenden,
 
 die Auskunft über die Alkoholisierung geben.
-
-13
-14
 15
 16
 17
+18
+19
 
 4
 
@@ -382,40 +385,36 @@ des Geräteherstellers.
 
 2 Atem-Alkoholproben sind mit Geräten durchzuführen, die die gemessene Atem-
 
-Alkoholkonzentration (mg/l) mit einem Faktor von 2000 l/kg in den Blutalkoholgehalt (g/kg) umrechnen.18
+Alkoholkonzentration (mg/l) mit einem Faktor von 2000 l/kg in den Blutalkoholgehalt (g/kg) umrechnen.20
 3 Das ASTRA regelt die Handhabung der Geräte zur Durchführung von Atem-
 
-Alkoholproben.19
+Alkoholproben.21
 4 Für die Probe sind zwei Messungen erforderlich. Weichen diese um mehr als
 
 0,10 Promille voneinander ab, so sind zwei neue Messungen vorzunehmen. Ergeben
 auch diese Messungen eine Differenz von mehr als 0,10 Promille und bestehen
 Hinweise auf eine Alkoholisierung, so ist eine Blutuntersuchung anzuordnen.
-5 Die Fahrunfähigkeit gilt als festgestellt, wenn die betroffene Person:
+5 Der tiefere Wert der beiden Messungen kann von der betroffenen Person unter-
+
+schriftlich anerkannt werden, wenn er folgenden Blutalkoholkonzentrationen entspricht:
+
+20
+21
 
 a.
 
-ein Motorfahrzeug geführt hat, der tiefere Wert der beiden Messungen einer
-Blutalkoholkonzentration von 0,50 Promille und mehr, aber weniger als 0,80
-entspricht und die Person diesen Wert unterschriftlich anerkennt;
+bei Personen, die ein Motorfahrzeug geführt haben: 0,50 Promille oder
+mehr, aber weniger als 0,80;
 
 b.
 
-ein motorloses Fahrzeug oder ein Motorfahrrad geführt hat, der tiefere Wert
-der beiden Messungen einer Blutalkoholkonzentration von 0,50 Promille
-und mehr, aber weniger als 1,10 entspricht und die Person diesen Wert unterschriftlich anerkennt.
-
-6 Die Missachtung des Alkoholverbots nach Artikel 2 Absatz 5 VRV20 gilt als
-
-erwiesen, wenn der tiefere Wert der beiden Messungen einer Blutalkoholkonzentra18
-19
-20
+bei Personen, die ein motorloses Fahrzeug oder ein Motorfahrrad geführt
+haben: 0,50 Promille oder mehr, aber weniger als 1,10;
 
 Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 2355).
 Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 2355).
-SR 741.11
 
 5
 
@@ -423,30 +422,30 @@ SR 741.11
 
 Strassenverkehr
 
-tion von 0,10 Promille oder mehr, aber weniger als 0,50 entspricht und die betroffene Person diesen Wert unterschriftlich anerkennt.21
+bei Personen, die dem Verbot nach Artikel 2a Absatz 1 VRV22, unter Alkoholeinfluss zu fahren, unterstehen: 0,10 Promille oder mehr, aber weniger als
+0,50.23
+
+c.
+
+6 …24
 Art. 12
 
 Blut- und Urinuntersuchung
 
 1 Eine Blutuntersuchung ist anzuordnen, wenn:
 
-a.
-
-der tiefere Wert der beiden Atem-Alkoholmessungen:
-1. bei Motorfahrzeugführern und -führerinnen einer Blutalkoholkonzentration von 0,80 Promille und mehr oder bei Führern und Führerinnen
-von motorlosen Fahrzeugen oder von Motorfahrrädern einer Blutalkoholkonzentration von 1,10 Promille und mehr entspricht,
-2. bei Motorfahrzeugführern und -führerinnen einer Blutalkoholkonzentration von 0,50 Promille und mehr, aber weniger als 0,80 oder bei Führern und Führerinnen von motorlosen Fahrzeugen oder von Motorfahrrädern einer Blutalkoholkonzentration von 0,50 Promille und mehr,
-aber weniger als 1,10 entspricht und die betroffene Person das Ergebnis
-der Messungen nicht anerkennt,
-2bis.22 bei Motorfahrzeugführern und -führerinnen im konzessionierten oder
-im bewilligten grenzüberschreitenden Personenverkehr einer Blutalkoholkonzentration von 0,10 Promille oder mehr, aber weniger als
-0,80 Promille entspricht und die betroffene Person das Ergebnis der
-Messungen nicht anerkennt,
-3. einer Blutalkoholkonzentration von 0,30 Promille und mehr entspricht
+a.25 der tiefere Wert der beiden Atem-Alkoholmessungen:
+1. folgenden Blutalkoholkonzentrationen entspricht:
+– bei Personen, die ein Motorfahrzeug geführt haben: 0,80 Promille
+oder mehr
+– bei Personen, die ein motorloses Fahrzeug oder ein Motorfahrrad
+geführt haben: 1,10 Promille oder mehr,
+2. durch die betroffene Person nach Artikel 11 Absatz 5 unterschriftlich
+anerkannt werden könnte, sie den Wert aber nicht anerkannt hat,
+3. einer Blutalkoholkonzentration von 0,30 Promille oder mehr entspricht
 und der Verdacht besteht, dass die betroffene Person zwei Stunden oder
 mehr vor der Kontrolle ein Fahrzeug in angetrunkenem Zustand geführt
 hat;
-
 b.
 
 Hinweise dafür bestehen, dass die kontrollierte Person wegen einer anderen
@@ -464,22 +463,7 @@ dafür bestehen, dass die betroffene Person wegen einer anderen Substanz als Alk
 3 Steht nicht fest, welche von mehreren Personen ein Fahrzeug geführt hat, so kön-
 
 nen alle in Frage kommenden Personen den Untersuchungen unterzogen werden.
-
-21
-22
-
-6
-
-Eingefügt durch Ziff. I 1 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2),
-in Kraft seit 1. Jan. 2010 (AS 2009 5959).
-Eingefügt durch Ziff. I 1 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2),
-in Kraft seit 1. Jan. 2010 (AS 2009 5959).
-
-Strassenverkehrskontrollverordnung
-
 Art. 13
-
-741.013
 
 Pflichten der Polizei
 
@@ -487,10 +471,30 @@ Pflichten der Polizei
 
 a.
 
+22
+23
+24
+
+25
+
+6
+
 die Weigerung, an der Durchführung eines Vortests oder der Atem-Alkoholprobe mitzuwirken, die Anordnung der Blutprobe zur Folge hat (Art. 55
 Abs. 3 SVG);
+SR 741.11
+Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4671).
+Eingefügt durch Ziff. I 1 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2)
+(AS 2009 5959). Aufgehoben durch Ziff. I der V vom 29. Nov. 2013, mit Wirkung seit
+1. Jan. 2014 (AS 2013 4671).
+Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4671).
+
+Strassenverkehrskontrollverordnung
 
 b.
+
+741.013
 
 die Anerkennung des Ergebnisses der Atem-Alkoholprobe die Einleitung
 massnahme- und strafrechtlicher Verfahren zur Folge hat.
@@ -535,13 +539,7 @@ Form und den Inhalt des entsprechenden Protokolls fest.
 
 auf eine andere Ursache der Fahrunfähigkeit als Alkohol hinweisen, so kann die
 zuständige Behörde den Arzt oder die Ärztin von der Untersuchungspflicht entbinden.
-
-7
-
-741.013
 Art. 16
-
-Strassenverkehr
 
 Begutachtung durch Sachverständige
 
@@ -549,10 +547,17 @@ Begutachtung durch Sachverständige
 
 behörde durch anerkannte Sachverständige hinsichtlich ihrer Bedeutung für die
 Fahrfähigkeit begutachten zu lassen, wenn:
+
+7
+
+741.013
+
+Strassenverkehr
+
 a.
 
 eine die Fahrfähigkeit herabsetzende Substanz im Blut nachgewiesen wird
-und es sich dabei nicht um Alkohol oder eine in Artikel 2 Absatz 2 VRV23
+und es sich dabei nicht um Alkohol oder eine in Artikel 2 Absatz 2 VRV26
 aufgeführte Substanz handelt;
 
 b.
@@ -578,12 +583,12 @@ b.
 sich über umfassende theoretische Kenntnisse und praktische Erfahrungen
 für die Interpretation chemischer Analyseergebnisse hinsichtlich ihrer Bedeutung für die Fahrfähigkeit ausweisen können.
 
-Art. 17
+Art. 1727
 
 Andere Feststellung der Fahrunfähigkeit
 
 Die Angetrunkenheit oder der Einfluss einer anderen die Fahrfähigkeit herabsetzenden Substanz als Alkohol kann auch aufgrund von Zustand und Verhalten der verdächtigten Person oder durch Ermittlung über den Konsum festgestellt werden,
-namentlich wenn die Atem-Alkoholprobe, der Betäubungsmittel- oder Arzneimittelvortest oder die Blutprobe nicht vorgenommen werden konnten. Vorbehalten bleiben weitergehende Bestimmungen des kantonalen Prozessrechts.
+namentlich wenn die Atem-Alkoholprobe, der Betäubungsmittel- oder Arzneimittelvortest oder die Blutprobe nicht vorgenommen werden konnten.
 Art. 18
 
 Verfahren
@@ -598,11 +603,14 @@ Diplomaten und Diplomatinnen und Personen mit ähnlichem Status
 Gegenüber Führern und Führerinnen mit diplomatischen oder konsularischen Vorrechten und Immunitäten dürfen ohne ihre Zustimmung keine Untersuchungen zur
 Feststellung der Fahrunfähigkeit angeordnet werden.
 
-23
+26
+27
 
 8
 
 SR 741.11
+Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4671).
 
 Strassenverkehrskontrollverordnung
 
@@ -611,13 +619,13 @@ Strassenverkehrskontrollverordnung
 2. Abschnitt:
 Kontrolle der Arbeits-, Lenk- und Ruhezeit der berufsmässigen
 Motorfahrzeugführer und -führerinnen
-Art. 2024
+Art. 2028
 
 Kontrollen
 
 1 Kontrolliert werden die Arbeits-, Lenk- und Ruhezeit der Motorfahrzeugführer und
 
--führerinnen, die der ARV 125 und der ARV 226 unterstehen.
+-führerinnen, die der ARV 129 und der ARV 230 unterstehen.
 2 Bei den der ARV 1 unterstehenden Führern und Führerinnen stellen die kantonalen
 
 Behörden sicher, dass jährlich mindestens 3 Prozent der Arbeitstage kontrolliert
@@ -675,13 +683,10 @@ der Verdacht einer Widerhandlung durch den Arbeitgeber besteht.
 3 Die Kontrollen nach Absatz 2 werden an die Anzahl Kontrollen nach Artikel 20
 
 angerechnet.
-4 Anstelle einer Kontrolle vor Ort kann die Kontrolle anhand von Kontrolldokumen-
 
-ten erfolgen. Erfasst ein Betrieb sämtliche Daten mit Kontrollmitteln nach Artikel 13
-
-24
-25
-26
+28
+29
+30
 
 Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 4929).
@@ -694,8 +699,11 @@ SR 822.222
 
 Strassenverkehr
 
-Buchstaben b, c und d ARV 127 oder Artikel 16a ARV 228, so können die Daten der
-Kontrollbehörde in der von ihr verlangten Form und unter Einhaltung der notwendigen Sicherheitsvorkehrungen auch auf elektronischem Weg übermittelt werden.29
+4 Anstelle einer Kontrolle vor Ort kann die Kontrolle anhand von Kontrolldokumen-
+
+ten erfolgen. Erfasst ein Betrieb sämtliche Daten mit Kontrollmitteln nach Artikel 13
+Buchstaben b, c und d ARV 131 oder Artikel 16a ARV 232, so können die Daten der
+Kontrollbehörde in der von ihr verlangten Form und unter Einhaltung der notwendigen Sicherheitsvorkehrungen auch auf elektronischem Weg übermittelt werden.33
 5 Nach Möglichkeit sind mindestens die Kontrollmittel eines Monats in die Aus-
 
 wertung einzubeziehen.
@@ -754,10 +762,9 @@ Kontrolle von Nutzfahrzeugen
 
 1 Es wird mindestens eines der folgenden Kontrollverfahren durchgeführt:
 
-27
-28
-29
-30
+31
+32
+33
 
 10
 
@@ -769,24 +776,26 @@ b.
 
 Prüfung der Dokumente betreffend:
 1. eine kürzlich erfolgte Kontrolle des technischen Zustandes (Abs. 4),
-2. die letzte periodische Nachprüfung nach Artikel 33 VTS30 oder nach
-ausländischem Recht;
 
 SR 822.221
 SR 822.222
 Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 4929).
-SR 741.41
 
 Strassenverkehrskontrollverordnung
 
+2.
+
 741.013
+
+die letzte periodische Nachprüfung nach Artikel 33 VTS34 oder nach
+ausländischem Recht;
 
 c.
 
 technische Prüfung auf Wartungsmängel betreffend einen, mehrere oder die
 Gesamtheit der Prüfpunkte nach Anhang I Ziffer 10 der Richtlinie
-2000/30/EG31;
+2000/30/EG35;
 
 d.
 
@@ -814,13 +823,33 @@ Art. 25
 
 Abgaswartungskontrolle
 
-1 Die Polizei kontrolliert bei Fahrzeugen, die nach Artikel 59a VRV32 der Abgas-
+1 Die Polizei kontrolliert bei Fahrzeugen, die nach Artikel 59a VRV36 der Abgas-
 
 wartung unterstehen, anhand des Abgas-Wartungsdokuments (Art. 35 Abs. 4
-VTS33), ob der Halter oder die Halterin die Abgaswartung durchgeführt hat.
+VTS37), ob der Halter oder die Halterin die Abgaswartung durchgeführt hat.
 2 Sie kann in Zusammenarbeit mit der Zulassungsbehörde im Verkehr Abgas-Nach-
 
 kontrollen nach Artikel 36 VTS durchführen.
+
+34
+35
+
+36
+37
+
+SR 741.41
+Richtlinie 2000/30/EG des Europäischen Parlaments und des Rates vom 6. Juni 2000 über
+die technische Unterwegskontrolle von Nutzfahrzeugen, die in der Gemeinschaft am
+Strassenverkehr teilnehmen (ABl. L 203 vom 10.8.2000, S. 1; zuletzt geändert durch
+Richtlinie 2003/26/EG, ABl. L 90 vom 8.4.2003, S. 37)
+SR 741.11
+SR 741.41
+
+11
+
+741.013
+
+Strassenverkehr
 
 2. Abschnitt: Gefahrgutkontrollen
 Art. 26
@@ -829,31 +858,7 @@ Strassenkontrollen
 
 1 Die Kontrolle von Gefahrguttransporten auf der Strasse muss nach der Prüfliste
 
-nach Anhang I der Richtlinie 95/50/EG34 erfolgen.
-
-31
-
-32
-33
-34
-
-Richtlinie 2000/30/EG des Europäischen Parlaments und des Rates vom 6. Juni 2000 über
-die technische Unterwegskontrolle von Nutzfahrzeugen, die in der Gemeinschaft am
-Strassenverkehr teilnehmen (ABl. L 203 vom 10.8.2000, S. 1; zuletzt geändert durch
-Richtlinie 2003/26/EG, ABl. L 90 vom 8.4.2003, S. 37)
-SR 741.11
-SR 741.41
-Richtlinie 95/50/EG des Rates vom 6. Okt. 1995 über einheitliche Verfahren für die
-Kontrolle von Gefahrguttransporten auf der Strasse (ABl. L 249 vom 17.10.1995, S. 35),
-zuletzt geändert durch die Richtlinie 2008/54/EG des Europäischen Parlaments und
-des Rates vom 17. Juni 2008 (ABl. L 162 vom 21.6.2008, S. 11), (siehe AS 2009 3139).
-
-11
-
-741.013
-
-Strassenverkehr
-
+nach Anhang I der Richtlinie 95/50/EG38 erfolgen.
 2 Die kantonalen Behörden stellen sicher, dass ein repräsentativer Anteil der Gefahr-
 
 guttransporte auf der Strasse kontrolliert wird.
@@ -894,6 +899,19 @@ heitsrisiko entsteht. Die Proben werden einem vom Kanton anerkannten Laboratoriu
 
 Durchführung der Transporte untersagt oder es können die Verpackungen beschlagnahmt werden.
 
+38
+
+12
+
+Richtlinie 95/50/EG des Rates vom 6. Okt. 1995 über einheitliche Verfahren für die
+Kontrolle von Gefahrguttransporten auf der Strasse (ABl. L 249 vom 17.10.1995, S. 35),
+zuletzt geändert durch die Richtlinie 2008/54/EG des Europäischen Parlaments und
+des Rates vom 17. Juni 2008 (ABl. L 162 vom 21.6.2008, S. 11), (siehe AS 2009 3139).
+
+Strassenverkehrskontrollverordnung
+
+741.013
+
 4. Kapitel: Massnahmen
 1. Abschnitt: Wiederherstellung des vorschriftsgemässen Zustandes
 Art. 29
@@ -907,12 +925,6 @@ und zu überwachen.
 3 Bei Missachtung der Abgas-Wartungspflicht ordnet die Polizei an, dass die War-
 
 tung nachgeholt wird.
-
-12
-
-Strassenverkehrskontrollverordnung
-
-741.013
 
 2. Abschnitt: Verhinderung der Weiterfahrt und Ausweisabnahme
 Art. 30
@@ -930,11 +942,10 @@ b.
 in einem die sichere Führung ausschliessenden Zustand ein Fahrzeug führt,
 für das ein Führerausweis nicht erforderlich ist;
 
-c.
-
-eine durch Atem-Alkoholprobe ermittelte Blutalkoholkonzentration von
-0,50 Promille und mehr aufweist;
-
+c.39 eine durch Atem-Alkoholprobe ermittelte Blutalkoholkonzentration von
+0,50 Promille oder mehr aufweist;
+cbis.40 eine durch Atem-Alkoholprobe ermittelte Blutalkoholkonzentration von
+0,10 Promille oder mehr aufweist, sofern er oder sie dem Verbot nach Artikel 2a Absatz 1 VRV, unter Alkoholeinfluss zu fahren, untersteht;
 d.
 
 eine Auflage missachtet, die das Sehvermögen betrifft;
@@ -946,7 +957,7 @@ die der Behinderung oder Körpergrösse angepasst sind;
 
 f.
 
-ein Fahrzeug führt, das nach Artikel 72 VZV35 ohne Fahrzeugausweis und
+ein Fahrzeug führt, das nach Artikel 72 VZV41 ohne Fahrzeugausweis und
 ohne Kontrollschilder verkehren darf, wenn Gründe nach Artikel 32 vorliegen.
 
 Art. 31
@@ -956,11 +967,24 @@ Abnahme des Lernfahr- oder des Führerausweises
 1 Die Polizei nimmt den Lernfahr- oder den Führerausweis auf der Stelle ab, wenn
 
 der Führer oder die Führerin:
-a.
+39
+40
+41
 
-offensichtlich angetrunken erscheint oder eine durch Atem-Alkoholprobe
-ermittelte Blutalkoholkonzentration von 0,80 Promille und mehr aufweist;
+Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4671).
+Eingefügt durch Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4671).
+SR 741.51
 
+13
+
+741.013
+
+Strassenverkehr
+
+a.42 offensichtlich angetrunken erscheint oder eine durch Atem-Alkoholprobe
+ermittelte Blutalkoholkonzentration von 0,80 Promille oder mehr aufweist;
 b.
 
 aus anderen Gründen offensichtlich fahrunfähig erscheint;
@@ -993,17 +1017,7 @@ durch grobe Verletzung von Verkehrsregeln einen Verkehrsunfall verursacht, bei d
 
 rie, Unterkategorie oder Spezialkategorie hat bis zur Rückgabe des Ausweises oder
 bis zum Entscheid der Entzugsbehörde die Abnahme des Lernfahr- oder des Führerausweises für alle Kategorien, Unterkategorien und Spezialkategorien zur Folge.
-
-35
-
-SR 741.51
-
-13
-
-741.013
 Art. 32
-
-Strassenverkehr
 
 Abnahme des Fahrzeugausweises und der Kontrollschilder
 
@@ -1035,6 +1049,17 @@ Abnahme des Lernfahrausweises, Führerausweises und Fahrzeugausweises
 und die Verhinderung der Weiterfahrt sind schriftlich zu bestätigen unter Hinweis
 auf die gesetzliche Wirkung dieser Massnahmen.
 
+42
+
+14
+
+Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4671).
+
+Strassenverkehrskontrollverordnung
+
+741.013
+
 2 Abgenommene
 
 Lernfahrausweise und Führerausweise sind der Entzugsbehörde
@@ -1056,22 +1081,12 @@ Fahrzeugen zulässig, wenn sie sich offensichtlich in einem nicht vorschriftsgem
 2 Die Abnahme ausländischer Fahrzeugausweise und Kontrollschilder ist auch bei
 
 deren missbräuchlichen Verwendung zulässig. Artikel 60 Ziffer 4 zweiter Satz der
-Verkehrsversicherungsverordnung vom 20. November 195936 bleibt vorbehalten.
+Verkehrsversicherungsverordnung vom 20. November 195943 bleibt vorbehalten.
 3 Die nach Absatz 1 angeordneten Massnahmen sind aufzuheben, wenn sich das
 
 beanstandete Fahrzeug wieder in vorschriftsgemässem Zustand befindet. Kann der
 vorschriftsgemässe Zustand nicht wiederhergestellt werden, so annulliert die kantonale Behörde die Ausweise und vernichtet oder entwertet die Kontrollschilder. Sie
 sendet die Ausweise an die Zulassungsbehörde unter Hinweis auf die Vernichtung
-36
-
-14
-
-SR 741.31
-
-Strassenverkehrskontrollverordnung
-
-741.013
-
 oder Entwertung der Kontrollschilder. Der Halter oder die Halterin kann verlangen,
 dass ihm oder ihr entwertete Kontrollschilder zurückgegeben werden oder die Vernichtung bestätigt wird.
 Art. 35
@@ -1091,6 +1106,16 @@ nommen werden.
 
 Fahrzeug sich in einem Zustand befindet, der die Weiterfahrt ohne schwere Gefährdung des Verkehrs ausschliesst.
 
+43
+
+SR 741.31
+
+15
+
+741.013
+
+Strassenverkehr
+
 3. Abschnitt: Meldungen der Polizei
 Art. 36
 
@@ -1098,7 +1123,7 @@ Verzeigungen
 
 Die Polizei meldet Verzeigungen wegen Widerhandlungen gegen Strassenverkehrsvorschriften der für den Strassenverkehr zuständigen Behörde des Kantons, in dem
 der Täter oder die Täterin wohnt. Keine Meldung ist zu erstatten, wenn die Verzeigung gestützt auf Artikel 6 Absatz 3 letzter Satz des Ordnungsbussengesetzes vom
-24. Juni 197037 erfolgt.
+24. Juni 197044 erfolgt.
 Art. 37
 
 Verdacht auf fehlende Fahreignung
@@ -1120,15 +1145,6 @@ diplomatischen oder konsularischen Vorrechten und Immunitäten unverzüglich dem
 Eidgenössischen Departement für auswärtige Angelegenheiten. Dasselbe gilt, wenn
 nach Artikel 35 Absatz 3 die Weiterfahrt verhindert werden musste. Die Meldung
 erfolgt unter Angabe des Fahrzeugs und der Personalien des Führers oder der Führerin.
-37
-
-SR 741.03
-
-15
-
-741.013
-
-Strassenverkehr
 
 5. Kapitel:
 Informationen und Meldungen zwischen der Schweiz und
@@ -1145,7 +1161,17 @@ können die Behörden des ausländischen Staates ersuchen, gegenüber den betref
 2 Begehen die Führer und Führerinnen schweizerischer Fahrzeuge oder schweizeri-
 
 sche Unternehmen in einem Mitgliedstaat der Europäischen Union schwerwiegende
-oder wiederholte Verstösse und führen die kantonalen Behörden daraufhin im entsprechenden Unternehmen eine Betriebskontrolle durch, so informieren sie den
+oder wiederholte Verstösse und führen die kantonalen Behörden daraufhin im ent44
+
+16
+
+SR 741.03
+
+Strassenverkehrskontrollverordnung
+
+741.013
+
+sprechenden Unternehmen eine Betriebskontrolle durch, so informieren sie den
 meldenden oder den ersuchenden Staat über das Ergebnis.
 Art. 41
 
@@ -1175,14 +1201,7 @@ zuständigen Behörden des Staates, in dem das Fahrzeug zugelassen ist. Die kant
 
 zugelassenen Nutzfahrzeug schwerwiegende Mängel festgestellt, so informieren die
 kantonalen Behörden den meldenden oder den ersuchenden Staat über die getroffenen Massnahmen.
-
-16
-
-Strassenverkehrskontrollverordnung
-
 Art. 43
-
-741.013
 
 Meldungen von Mitgliedstaaten der Europäischen Union
 
@@ -1202,6 +1221,11 @@ a.
 
 die bei Gefahrgutkontrollen erhobenen Daten nach Artikel 48 Buchstabe b
 Ziffer 1;
+17
+
+741.013
+
+Strassenverkehr
 
 b.
 
@@ -1214,7 +1238,7 @@ Artikel 48 Buchstabe b Ziffer 3;
 
 d.
 
-die Anzahl der im Kanton niedergelassenen und die Anzahl der kontrollierten Betriebe, die der ARV 138 unterstehen;
+die Anzahl der im Kanton niedergelassenen und die Anzahl der kontrollierten Betriebe, die der ARV 145 unterstehen;
 
 e.
 
@@ -1244,16 +1268,6 @@ melden.
 
 das Meldeverfahren bei Verstössen gegen die Bestimmungen über die Personenbeförderung und die Zulassung als Strassentransportunternehmung.
 
-38
-
-SR 822.221
-
-17
-
-741.013
-
-Strassenverkehr
-
 2. Abschnitt: Berichterstattung des ASTRA
 Art. 46
 Das ASTRA erstattet:
@@ -1263,10 +1277,21 @@ der Europäischen Kommission:
 1. jährlich einen Bericht über die Gefahrgutkontrollen,
 2. jedes zweite Jahr einen Bericht über die Arbeits-, Lenk- und Ruhezeitkontrollen sowie über die technischen Kontrollen;
 
-b.
+b.46 dem Weltverkehrsforum (International Transport Forum, ITF) der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung (OECD) jedes
+zweite Jahr einen Bericht über die Arbeits-, Lenk- und Ruhezeitkontrollen.
 
-dem Sekretariat der Konferenz der europäischen Verkehrsminister (CEMT)
-jedes zweite Jahr einen Bericht über die Arbeits-, Lenk- und Ruhezeitkontrollen.
+45
+46
+
+18
+
+SR 822.221
+Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4671).
+
+Strassenverkehrskontrollverordnung
+
+741.013
 
 3. Abschnitt: Datenbearbeitung
 Art. 47
@@ -1282,11 +1307,8 @@ a.
 
 der Erstellung von Statistiken über die Kontrolltätigkeit nach dieser Verordnung;
 
-b.
-
-der Berichterstattung an die Europäische Kommission und an das Sekretariat
-der CEMT über die Kontrolltätigkeit nach dieser Verordnung.
-
+b.47 der Berichterstattung an die Europäische Kommission und an das ITF über
+die Kontrolltätigkeit nach dieser Verordnung.
 3 Es dürfen keine Daten bearbeitet werden (Art. 44–46 und 48), die sich auf eine
 
 bestimmte oder bestimmbare Person beziehen.
@@ -1299,9 +1321,10 @@ Art. 48
 Inhalt der Datenbank
 
 Die Datenbank enthält:
-a.
 
-18
+47
+
+a.
 
 als Statistikdaten:
 1. Art der Kontrolle,
@@ -1311,17 +1334,10 @@ als Statistikdaten:
 5. Art und Anzahl der kontrollierten Fahrzeuge sowie Anzahl der kontrollierten Fahrzeugführer und Fahrzeugführerinnen,
 6. Staatsangehörigkeit der kontrollierten Fahrzeugführer und Fahrzeugführerinnen,
 7. Immatrikulationsstaat der kontrollierten Fahrzeuge,
+8. Art und Anzahl der festgestellten Widerhandlungen,
+9. Art und Anzahl der angeordneten Massnahmen;
 
-Strassenverkehrskontrollverordnung
-
-8.
-9.
 b.
-
-741.013
-
-Art und Anzahl der festgestellten Widerhandlungen,
-Art und Anzahl der angeordneten Massnahmen;
 
 als Berichtsdaten:
 1. über Gefahrgutkontrollen:
@@ -1331,12 +1347,25 @@ Güter in beförderten Tonnen oder in Tonnenkilometern,
 – Anzahl der kontrollierten Fahrzeuge, aufgeschlüsselt nach Immatrikulationsstaat,
 – Art und Anzahl der festgestellten Widerhandlungen,
 – Art und Anzahl der angeordneten Massnahmen,
-2. über technische Kontrollen:
+
+Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4671).
+
+19
+
+741.013
+2.
+
+3.
+
+Strassenverkehr
+
+über technische Kontrollen:
 – Anzahl der kontrollierten Nutzfahrzeuge, aufgeschlüsselt nach
 Fahrzeugklasse und Immatrikulationsstaat,
 – Art und Anzahl der festgestellten Mängel,
 – Art und Anzahl der angeordneten Massnahmen,
-3. über Kontrollen der Arbeits-, Lenk- und Ruhezeit:
+über Kontrollen der Arbeits-, Lenk- und Ruhezeit:
 – Anzahl der bei Strassenkontrollen kontrollierten Fahrzeugführer
 und Fahrzeugführerinnen, aufgeschlüsselt nach Staatsangehörigkeit sowie Personen- und Güterverkehr,
 – Anzahl der bei Betriebskontrollen kontrollierten Fahrzeugführer
@@ -1365,22 +1394,29 @@ den Vollzugsbehörden bei den in dieser Verordnung vorgesehenen Betriebskontroll
 c.
 
 in anderer Weise die nach dieser Verordnung vorgesehenen Kontrolltätigkeiten vorsätzlich behindert oder zu vereiteln versucht.
-19
 
-741.013
 Art. 50
-
-Strassenverkehr
 
 Übergangsbestimmung
 
-In Abweichung von Artikel 20 müssen in den Jahren 2008 und 2009 jährlich lediglich 2 Prozent der Arbeitstage der der ARV 139 unterstehenden Fahrzeugführer und
+In Abweichung von Artikel 20 müssen in den Jahren 2008 und 2009 jährlich lediglich 2 Prozent der Arbeitstage der der ARV 148 unterstehenden Fahrzeugführer und
 -führerinnen kontrolliert werden.
-Art. 50a40
+
+48
+
+20
+
+SR 822.221
+
+Strassenverkehrskontrollverordnung
+
+Art. 50a49
+
+741.013
 
 Übergangsbestimmung zur Änderung vom 4. November 2009
 
-Atem-Alkoholmessgeräte41, welche die Anforderungen nach Artikel 11 Absatz 2
+Atem-Alkoholmessgeräte50, welche die Anforderungen nach Artikel 11 Absatz 2
 Buchstabe a nicht erfüllen, dürfen bis spätestens am 31. Dezember 2011 verwendet
 werden.
 Art. 51
@@ -1389,13 +1425,17 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
-39
-40
-41
+49
+50
 
-20
-
-SR 822.221
 Eingefügt durch Ziff. I 1 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2),
 in Kraft seit 1. Jan. 2010 (AS 2009 5959).
 Heute: Atemalkoholtestgeräte
+
+21
+
+741.013
+
+22
+
+Strassenverkehr
