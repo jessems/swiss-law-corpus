@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.21"
 title: "Gesetz über das Arbeitsverhältnis des Staatspersonals"
 lang: "de"
-version: "2010-08-04"
-source: "https://bgs.zg.ch/api/de/texts_of_law/154.21/versions/852/show_as_json"
+version: "2014-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/154.21/versions/1292/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19930"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Gesetz<br>über das Arbeitsverhältnis des Staatspersonals
 
 (Personalgesetz)
 
-Vom 1. September 1994 (Stand 4. August 2010)
+Vom 1. September 1994 (Stand 1. Januar 2014)
 
 Der Kantonsrat des Kantons Zug,
 
-gestützt auf § 41 Bst. b und e der Kantonsverfassung[^1],
+gestützt auf § 41 Bst. b der Kantonsverfassung[^1], \*
 
 beschliesst:
 
@@ -33,7 +33,7 @@ beschliesst:
 
 <sup>3</sup> Der Kanton als Arbeitgeber wird, sofern dieses Gesetz nicht ausdrücklich etwas anderes bestimmt, durch den Regierungsrat vertreten, im Bereich der Justizverwaltung durch das Obergericht bzw. das Verwaltungsgericht, im Bereich der Ombudsstelle durch die Ombudsperson jeweils für die ihrer Aufsicht unterstehenden Mitarbeiterinnen und Mitarbeiter. \*
 
-<sup>4</sup> Mit Bezug auf die Leiterinnen und Leiter der Ämter ist diese Zuständigkeitsordnung zwingend. Bezüglich der übrigen Angestellten kann der Regierungsrat seine gesetzlichen Zuständigkeiten an die Direktionen delegieren und diese zur Subdelegation an die ihnen direkt unterstellten Chefbeamtinnen oder Chefbeamten ermächtigen. Für das Obergericht und das Verwaltungsgericht gilt diese Regelung sinngemäss. \*
+<sup>4</sup> Der Regierungsrat kann seine gesetzlichen Zuständigkeiten, mit Ausnahme der Anstellung und Entlassung von Amtsleitenden, an die Direktionen delegieren und diese zur Subdelegation an die ihnen direkt Unterstellten ermächtigen, jedoch ohne Ermächtigung zur weiteren Subdelegation. Für das Obergericht und das Verwaltungsgericht gilt diese Regelung sinngemäss. \*
 
 <sup>5</sup> Wo aufgrund von Spezialgesetzen eine vom Personalgesetz abweichende Zuständigkeitsregelung gilt, ist die Ermächtigung zur Kompetenzdelegation sinngemäss anwendbar. \*
 
@@ -41,9 +41,9 @@ beschliesst:
 
 <sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter stehen in einem öffentlich-rechtlichen Arbeitsverhältnis.
 
-<sup>2</sup> Lehrlinge, Aushilfspersonal und Hilfskräfte werden durch zivilrechtlichen Arbeitsvertrag angestellt. Soweit dieser keine abweichenden Bestimmungen enthält, finden die Vorschriften des Obligationenrechts Anwendung.
+<sup>2</sup> Mit Lernenden gemäss Bundesgesetz über die Berufsbildung wird ein Lehrvertrag nach dem Obligationenrecht abgeschlossen. \*
 
-<sup>3</sup> Beim Vorliegen besonderer Verhältnisse können weitere Personalkategorien durch zivilrechtlichen Arbeitsvertrag angestellt werden. \*
+<sup>3</sup> … \*
 
 ###### § 3 Teilzeitbeschäftigung
 
@@ -59,7 +59,7 @@ beschliesst:
 
 <sup>2</sup> Die Arbeitsverträge von Mitarbeiterinnen und Mitarbeitern, deren Anstellung nach den Vorschriften der Kantonsverfassung der Bestätigung durch den Kantonsrat bedarf, werden mit entsprechendem Vorbehalt abgeschlossen.
 
-<sup>3</sup> Die Anstellung durch zivilrechtlichen Arbeitsvertrag (§ 2 Abs. 2 und 3) erfolgt durch die zuständige Direktion bzw. durch die Präsidentinnen oder Präsidenten des Obergerichts bzw. des Verwaltungsgerichts im Einvernehmen mit der Finanzdirektion. \*
+<sup>3</sup> Der Arbeitsvertrag kann in besonderen Fällen, namentlich bei Ausbildungs- und Praktikumsverhältnissen sowie Aushilfen oder Hilfskräften, hinsichtlich Beendigung des Arbeitsverhältnisses, Arbeitszeit, Besoldung und Ferien von diesem Gesetz abweichen. \*
 
 ###### § 5 Dauer
 
@@ -124,6 +124,14 @@ beschliesst:
 <sup>4</sup> Bevor eine Kündigung ausgesprochen wird, ist die Angemessenheit weniger weitreichender Massnahmen zu erwägen wie förmliche Erteilung eines Verweises, Gehaltskürzung, Aufschub oder Verweigerung der Treue- und Erfahrungszulage, Zuweisung anderer Arbeit, Versetzung an eine andere Stelle (Funktionsänderung) oder Androhung der Entlassung. \*
 
 <sup>5</sup> Die förmliche Erteilung eines Verweises sowie die Zuweisung anderer Arbeit fallen in die Zuständigkeit der Leiterinnen oder Leiter der Ämter und Abteilungen; für die Androhung der Entlassung sind die Direktionen zuständig. \*
+
+###### § 10<sup>bis</sup> \* Vorsorgliche Massnahmen
+
+<sup>1</sup> Eine Mitarbeiterin oder ein Mitarbeiter kann freigestellt werden, wenn öffentliche oder betriebliche Interessen dies erfordern.
+
+<sup>2</sup> Die zuständige Instanz entscheidet über Weiterausrichtung, Kürzung oder Entzug des Lohns. Über eine Nach- oder Rückzahlung wird spätestens mit dem Entscheid über die Fortsetzung des Arbeitsverhältnisses entschieden. Der Lohn kann insbesondere dann ganz oder teilweise entzogen bzw. zurückgefordert werden, wenn die freigestellte Person wiederholt oder schwer ihre Berufspflichten verletzt oder in anderer Weise ihre Vertrauenswürdigkeit schwer beeinträchtigt hat.
+
+<sup>3</sup> Vor der Kürzung oder dem Entzug des Lohns ist der Mitarbeiterin oder dem Mitarbeiter das rechtliche Gehör zu gewähren.
 
 ###### § 11 Nichtige Kündigung
 
@@ -203,13 +211,17 @@ beschliesst:
 
 <sup>1</sup> Das Arbeitsverhältnis endigt mit dem Ende des Monats, für Lehrerinnen und Lehrer mit dem Ende des Schulhalbjahres, in welchem das 65. Altersjahr erfüllt wird.
 
+<sup>2</sup> Im Einzelfall können Angestellte auf deren Wunsch hin längstens bis zur Erfüllung des 70. Altersjahrs weiter beschäftigt werden. Dies setzt das Einverständnis des Arbeitgebenden voraus. \*
+
 ## 3.7. Vorzeitige Pensionierung
 
 ###### § 21 \* Vorzeitiger Altersrücktritt
 
-<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter können sich ab dem Beginn des auf die Vollendung des 60. Altersjahres folgenden Monats vorzeitig altershalber pensionieren lassen.
+<sup>1</sup> Die Arbeitnehmenden können sich ab dem Beginn des auf die Vollendung des 58. Altersjahrs folgenden Monats vorzeitig altershalber pensionieren lassen. \*
 
-<sup>2</sup> Mitarbeitende, die sich vorzeitig pensionieren lassen, haben bis zum Erreichen der ordentlichen AHV-Altersgrenze oder bis zum Bezug einer IV-Rente gegenüber dem Kanton Anspruch auf eine Überbrückungsrente. Diese beträgt 90 Prozent der maximalen AHV-Altersrente. Der ausgerichtete Gesamtbetrag darf die Summe von drei Jahresüberbrückungsrenten nicht übersteigen; erfolgt die vorzeitige Pensionierungmehr als drei Jahre vor der AHV-Altersgrenze, wird dieser Maximalbetrag gleichmässig auf die Bezugsdauer aufgeteilt. Bei Teilzeitbeschäftigten reduziert sich die Überbrückungsrente anteilsmässig.
+<sup>2</sup> Mitarbeitende, die sich vorzeitig pensionieren lassen, haben bis zum Erreichen der ordentlichen AHV-Altersgrenze oder bis zum Bezug einer IV-Rente gegenüber dem Kanton Anspruch auf eine Überbrückungsrente, sofern sie mindestens 10 Jahre ununterbrochen beim Kanton Zug tätig waren. Die Überbrückungsrente beträgt 90 Prozent der maximalen AHV-Altersrente. Der ausgerichtete Gesamtbetrag darf die Summe von drei Jahresüberbrückungsrenten nicht übersteigen; erfolgt die vorzeitige Pensionierung mehr als drei Jahre vor der AHV-Altersgrenze, wird dieser Maximalbetrag gleichmässig auf die Bezugsdauer aufgeteilt. Bei Teilzeitbeschäftigten reduziert sich die Überbrückungsrente anteilsmässig. \*
+
+<sup>3</sup> Die Überbrückungsrente wird nach Massgabe des durchschnittlichen Beschäftigungsumfangs während der gesamten Anstellungsdauer beim Kanton Zug berechnet. \*
 
 ###### § 22 Versetzung in den Ruhestand
 
@@ -263,13 +275,35 @@ beschliesst:
 
 <sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter haben die ihnen übertragenen Aufgaben sorgfältig auszuführen und die berechtigten Interessen des Kantons in guten Treuen zu wahren.
 
+###### § 28<sup>bis</sup> \* Meldung von Missständen
+
+<sup>1</sup> Stellen Mitarbeiterinnen und Mitarbeiter in Ausübung ihrer beruflichen Tätigkeit einen Missstand innerhalb der Organisation oder Institution fest, namentlich strafbare Handlungen oder anderweitige Unregelmässigkeiten, und geben die vorgesetzten Stellen der Meldung keine Folge oder verweigern sie die Entbindung vom Amtsgeheimnis, können die Mitarbeiterinnen oder Mitarbeiter den Missstand einer Meldestelle anzeigen.
+
+<sup>2</sup> Wer unter den Voraussetzungen nach Abs. 1 in Treu und Glauben einen Missstand meldet, verstösst nicht gegen die Sorgfalts- und Interessenwahrungspflicht und darf deswegen in der beruflichen Stellung nicht benachteiligt werden.
+
+<sup>3</sup> Die Mitarbeiterinnen oder Mitarbeiter verstossen gegen die Treuepflicht, wenn sie das Recht auf Meldung offensichtlich missbrauchen.
+
+<sup>4</sup> Der Regierungsrat bestimmt eine Meldestelle und regelt deren Aufgaben und Kompetenzen.
+
+###### § 28<sup>ter</sup> \* Meldung von strafbaren Handlungen
+
+<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter müssen strafbare Handlungen, die von Amtes wegen verfolgt werden und die ihnen in Ausübung ihrer beruflichen Tätigkeit bekannt werden, nach Absprache mit der vorgesetzten Stelle der Polizei oder Staatsanwaltschaft mit allen sachdienlichen Angaben anzeigen. Vorbehalten bleiben abweichende gesetzliche Regelungen.
+
+<sup>2</sup> Auf eine Anzeige kann mit Zustimmung der vorgesetzten Stelle verzichtet werden, wenn es sich um eine Übertretung handelt und im Falle einer Verurteilung von Strafe abzusehen wäre.
+
+###### § 28<sup>quater</sup> \* Verbot der Annahme von Geschenken
+
+<sup>1</sup> Mitarbeiterinnen und Mitarbeitern ist es verboten, Geschenke oder andere Vorteile, die im Zusammenhang mit dem Arbeitsverhältnis stehen, für sich oder andere zu fordern, anzunehmen oder sich versprechen zu lassen.
+
+<sup>2</sup> Von diesem Verbot ausgenommen ist die Annahme von Geschenken von geringem Wert sowie von wissenschaftlichen und kulturellen Auszeichnungen.
+
 ###### § 29 Amtsgeheimnis
 
-<sup>1</sup> Den Mitarbeiterinnen und Mitarbeitern ist untersagt, Drittpersonen und anderen Amtsstellen Tatsachen mitzuteilen, die sie bei der Ausübung ihres Amtes erfahren und an denen ein öffentliches Geheimhaltungsinteresse oder ein Persönlichkeitsschutzinteresse besteht oder die gemäss besonderer Vorschrift geheimzuhalten sind.
+<sup>1</sup> Den Mitarbeiterinnen und Mitarbeitern ist unter Vorbehalt von § 28<sup>bis</sup> und § 28<sup>ter</sup> untersagt, Drittpersonen und anderen Amtsstellen Tatsachen mitzuteilen, die sie bei der Ausübung ihres Amtes erfahren und an denen ein öffentliches Geheimhaltungsinteresse oder ein Persönlichkeitsschutzinteresse besteht oder die gemäss besonderer Vorschrift geheim zu halten sind. \*
 
 <sup>2</sup> Die Pflicht zur Wahrung des Amtsgeheimnisses bleibt nach Auflösung des Arbeitsverhältnisses bestehen.
 
-<sup>3</sup> Zur Mitteilung geheimzuhaltender Tatsachen an Drittpersonen und andere Amtsstellen sowie zur Erfüllung der Zeugnispflicht in gerichtlichen Verfahren bedürfen Mitarbeiterinnen und Mitarbeiter der Entbindung vom Amtsgeheimnis durch die Direktionsvorsteherin/den Direktionsvorsteher bzw. die Präsidentinnen/Präsidenten des Obergerichts bzw. des Verwaltungsgerichts.
+<sup>3</sup> Zur Mitteilung geheim zu haltender Tatsachen an Drittpersonen und andere Amtsstellen sowie zur Erfüllung der Zeugnispflicht in gerichtlichen Verfahren bedürfen Mitarbeiterinnen und Mitarbeiter unter Vorbehalt von § 28<sup>bis</sup> und § 28<sup>ter</sup> der Entbindung vom Amtsgeheimnis durch die Direktionsvorsteherin oder den Direktionsvorsteher bzw. durch die Präsidentin oder den Präsidenten des Obergerichts bzw. des Verwaltungsgerichts. \*
 
 ###### § 30 Arbeitszeit
 
@@ -305,7 +339,7 @@ beschliesst:
 
 <sup>1</sup> Die Ausübung eines öffentlichen Nebenamtes darf die dienstliche Aufgabenerfüllung nicht beeinträchtigen. Sie bedarf der Bewilligung.
 
-<sup>2</sup> Für die Ausübung eines öffentlichen Nebenamtes wird bezahlter Urlaub bis zu 12 Arbeitstagen pro Kalenderjahr gewährt. Bei Teilzeitpensum wird der Urlaub anteilsmässig berechnet.
+<sup>2</sup> Soweit die Ausübung eines öffentlichen Nebenamts nicht in der arbeitsfreien Zeit möglich ist, wird bezahlter Urlaub bis zu 12 Arbeitstagen pro Kalenderjahr gewährt. Bei Teilzeitpensum wird der Urlaub anteilsmässig berechnet. \*
 
 ###### § 35 Nebenerwerb
 
@@ -329,11 +363,11 @@ beschliesst:
 
 <sup>2</sup> Bei unverschuldetem Abbruch der Ausbildung seitens der oder des Mitarbeitenden besteht keine Rückzahlungspflicht.
 
-<sup>3</sup> Bei Austritt aus dem Staatsdienst innerhalb von drei Jahren nach Beendigung der Ausbildung sind die während der Ausbildung vom Kanton übernommenen Ausbildungskosten und Ausbildungsspesen sowie die Lohn- und Sozialkosten anteilmässig wie folgt zurückzuerstatten:
+<sup>3</sup> Bei Austritt aus dem Staatsdienst innerhalb von drei Jahren nach Beendigung der Ausbildung sind die während der Ausbildung vom Kanton übernommenen Ausbildungskosten und Ausbildungsspesen sowie die Lohn- und Sozialkosten anteilmässig zurückzuerstatten. Der Regierungsrat regelt die Höhe der Rückerstattungspflicht. \*
 
-- a) bei Austritt im 1. Jahr nach Beendigung der Ausbildung zu 70 %;
-- b) bei Austritt im 2. Jahr nach Beendigung der Ausbildung zu 50 %;
-- c) bei Austritt im 3. Jahr nach Beendigung der Ausbildung zu 30 %.
+- a) \* …
+- b) \* …
+- c) \* …
 
 Bei unverschuldeter Beendigung des Dienstverhältnisses vor Ablauf der Verpflichtungszeit besteht keine Rückzahlungspflicht.
 
@@ -646,7 +680,7 @@ Bei unverschuldeter Beendigung des Dienstverhältnisses vor Ablauf der Verpflich
 
 ###### § 51 Anpassung an die Preisentwicklung
 
-<sup>1</sup> Das Gehalt basiert auf einem Landesindex der Konsumentenpreise von 116,7 Indexpunkten per Ende Oktober 2008 (Ende Mai 1993 = 100). \*
+<sup>1</sup> Das Gehalt basiert auf einem Landesindex der Konsumentenpreise von 100,4 Indexpunkten per Ende Oktober 2008 (Basis Dezember 2010 = 100). \*
 
 <sup>2</sup> Der Regierungsrat kann die Gehälter jeweils auf Jahresanfang unter Vorbehalt der Budgetgenehmigung durch den Kantonsrat ganz oder teilweise der Teuerung anpassen. Dabei können Teuerungseffekte, die auf fiskal- oder umweltpolitische Massnahmen des Bundes zurückzuführen sind, ausgeklammert werden. \*
 
@@ -707,13 +741,20 @@ Bei unverschuldeter Beendigung des Dienstverhältnisses vor Ablauf der Verpflich
 
 <sup>2</sup> Besondere Arbeitsleistungen wie Einsatz an arbeitsfreien Tagen, Nacht-, Pikett- und Schichtdienst sowie Überstundenarbeit werden mit Freizeit oder finanziell abgegolten.
 
-###### § 56<sup>bis</sup> \* Rechtsschutz
+###### § 56<sup>bis</sup> \* Rechtsschutz und Kostenersatz \*
 
-<sup>1</sup> Die zuständige Direktion kann den Mitarbeitenden unentgeltlich Rechtsschutz gewähren, wenn sie in Erfüllung ihrer Amtspflicht von Dritten für Folgen aus gesetzmässigen Handlungen verantwortlich gemacht werden oder wenn sie in Ausübung des Dienstes zu Schaden kommen und Forderungen dafür gegenüber Dritten einzuklagen haben.
+<sup>1</sup> Die zuständige Direktion gewährt den Mitarbeiterinnen und Mitarbeitern unentgeltlich Rechtsschutz, wenn diese in Erfüllung ihrer Amtspflicht von Dritten für Folgen aus gesetzmässigen Handlungen verantwortlich gemacht werden oder in Ausübung des Dienstes zu Schaden kommen und Forderungen dafür gegenüber Dritten einzuklagen haben. \*
 
-###### § 57 Reisechecks
+<sup>2</sup> Ergibt das Verfahren, dass die Mitarbeiterin bzw. der Mitarbeiter die Amtspflichten vorsätzlich oder grobfahrlässig verletzt hat, kann sie bzw. er zur Rückerstattung der Kosten verpflichtet werden. \*
 
-<sup>1</sup> Den Mitarbeiterinnen und Mitarbeitern sowie den pensionierten Mitarbeiterinnen und Mitarbeitern können verbilligte Reisechecks der Schweizerischen Reisekasse abgegeben werden. Der Regierungsrat setzt den Arbeitgeberbeitrag fest. Die Anspruchsberechtigung ist nach dem Familienstand und den Unterhaltsverpflichtungen abzustufen.
+###### § 57 Weitere Massnahmen und Leistungen \*
+
+<sup>1</sup> Den Mitarbeiterinnen und Mitarbeitern sowie den pensionierten Mitarbeiterinnen und Mitarbeitern können verbilligte Reisechecks der Schweizerischen Reisekasse abgegeben werden. Der Regierungsrat setzt den Arbeitgeberbeitrag fest. Die Anspruchsberechtigung ist nach dem Familienstand und den Unterhaltsverpflichtungen sowie dem Beschäftigungsgrad abzustufen. \*
+
+<sup>2</sup> Beiträge können gewährt werden für \*
+
+- a) den Betrieb oder die Unterstützung von Einrichtungen zugunsten der Mitarbeiterinnen und Mitarbeiter;
+- b) Massnahmen und Leistungen zugunsten eines ökologischen, gesundheitsbewussten und sicherheitsfördernden Verhaltens der Mitarbeiterinnen und Mitarbeiter.
 
 ## 5.4. Entlöhnung während der Verhinderung an der Arbeitsleistung
 
@@ -731,7 +772,7 @@ Bei unverschuldeter Beendigung des Dienstverhältnisses vor Ablauf der Verpflich
 
 <sup>1</sup> Absenzen wegen Krankheit oder Unfall sind den Leiterinnen bzw. den Leitern der Ämter und Abteilungen sofort zu melden. Dauert die Abwesenheit länger als drei Tage, ist ein Arztzeugnis einzureichen, das sich über den Grad und die voraussichtliche Dauer der Arbeitsunfähigkeit ausspricht. Wird der Aufforderung zur Einreichung eines Arztzeugnisses keine Folge geleistet, kann die Gehaltszahlung gesperrt werden.
 
-<sup>2</sup> Bei länger dauernder Arbeitsunfähigkeit wegen Krankheit oder Unfall können periodisch weitere Arztzeugnisse verlangt oder Untersuchungen durch die Kantonsärztin oder den Kantonsarzt oder durch Spezialärztinnen oder Spezialärzte angeordnet werden.
+<sup>2</sup> In begründeten Fällen können weitere Arztzeugnisse verlangt sowie Untersuchungen durch die Kantonsärztin bzw. den Kantonsarzt oder durch Spezialärztinnen bzw. Spezialärzte angeordnet werden. \*
 
 ###### § 59 Abtretung von Versicherungs- und Ersatzansprüchen
 
@@ -825,7 +866,7 @@ Bei unverschuldeter Beendigung des Dienstverhältnisses vor Ablauf der Verpflich
 
 <sup>3</sup> Wird bei Beschwerden gegen die Beendigung des Arbeitsverhältnisses eine Rechtsverletzung festgestellt, so sind mit dem Feststellungsentscheid gleichzeitig die gemäss diesem Gesetz bei Beendigung des Arbeitsverhältnisses geschuldeten finanziellen Leistungen zuzusprechen. Unter Vorbehalt der Nichtigkeit ist die Aufhebung der das Arbeitsverhältnis beendigenden Verfügung ausgeschlossen.
 
-<sup>4</sup> Das Verfahren ist rasch durchzuführen und, sofern es nicht mutwillig veranlasst wurde, bis zu einem Streitwert von 20000 Franken kostenlos.
+<sup>4</sup> Das Verfahren ist rasch durchzuführen und, sofern es nicht mutwillig veranlasst wurde, bis zu einem Streitwert von 30'000 Franken kostenlos. \*
 
 <sup>5</sup> Bei zivilrechtlichen Arbeitsverhältnissen richtet sich die Rechtspflege nach den Bestimmungen des Obligationenrechts und der Zivilprozessordnung.
 
@@ -837,27 +878,19 @@ Bei unverschuldeter Beendigung des Dienstverhältnisses vor Ablauf der Verpflich
 
 ###### § 72 Übergangsrecht
 
-<sup>1</sup> Mitarbeiterinnen und Mitarbeiter, deren Amtsdauer im Zeitpunkt des Inkrafttretens dieses Gesetzes noch nicht abgelaufen ist, haben Anspruch auf Wahrung des Besitzstandes in dem Sinne, dass bis zum Ablauf ihrer Amtsdauer das bisherige Recht einschliesslich der Rechtsfolgen der Beendigung des Arbeitsverhältnisses anwendbar bleibt.
+<sup>1</sup> Ansprüche aus dem Wechsel vom zivilrechtlichen ins öffentlich-rechtliche Arbeitsverhältnis gemäss § 2 berechnen sich ab Datum des Inkraftsetzens dieser Gesetzesänderung. Eine Rückwirkung ist ausgeschlossen. \*
 
-<sup>2</sup> Die vom Volk gewählten hauptamtlichen Richterinnen und Richter haben zudem Anspruch auf Wahrung des Besitzstandes in dem Sinne, dass ihre Besoldungen, soweit sie über die Ansätze dieses Gesetzes hinausgehen, solange unverändert bleiben, bis die Gehälter gemäss diesem Gesetz zuzüglich Teuerungszulagen die Höhe der bisherigen Besoldungen erreichen.
+<sup>2</sup> … \*
 
-<sup>3</sup> Die rechtlichen Wirkungen von Arbeitsverhältnissen, die noch vor dem Inkrafttreten dieses Gesetzes enden, richten sich nach bisherigem Recht.
+<sup>3</sup> … \*
 
-<sup>4</sup> Die männlichen Mitarbeiter, die im Zeitpunkt des Inkrafttretens dieses Gesetzes das 60. Altersjahr überschritten haben und in ungekündigter Stellung sind, haben über die Altersgrenze hinaus bis zum Ende des Monats bzw. des Schulhalbjahres, in welchem sie das 65. Altersjahr erfüllen, Anspruch auf Fortsetzung des Arbeitsverhältnisses nach den Bestimmungen dieses Gesetzes.
+<sup>4</sup> … \*
 
-<sup>5</sup> Zur Wahrung des Besitzstandes wird Mitarbeiterinnen und Mitarbeitern, die vor Inkrafttreten dieses Gesetzes das 35. Dienstjahr vollendet, das 40. Dienstjahr aber noch nicht erfüllt haben, das zweite Dienstaltersgeschenk nach Vollendung des 40. Dienstjahres ausgerichtet. Beim Ausscheiden nach 30 Dienstjahren wird das zweite Dienstaltersgeschenk anteilsmässig ausgerichtet.
+<sup>5</sup> … \*
 
-<sup>6</sup> Mitarbeiterinnen und Mitarbeitern, welche die Voraussetzungen für den Anspruch auf Familienzulage nicht erfüllen, die jedoch nach bisherigem Recht anspruchsberechtigt waren, wird, sofern sie nicht höher als in der 8. Gehaltsklasse eingereiht sind, die bisher ausbezahlte Familienzulage weiterhin wie folgt ausgerichtet:
+<sup>6</sup> … \*
 
-- a) für die Dauer von zwei Jahren ab Inkrafttreten dieses Gesetzes zu 75 Prozent;
-- b) für weitere zwei Jahre zu 50 Prozent.
-
-<sup>7</sup> Mitarbeiterinnen und Mitarbeitern, die innerhalb von vier Jahren nach Inkrafttreten dieses Gesetzes aus Alters- oder Invaliditätsgründen aus dem Arbeitsverhältnis ausscheiden und bei Beendigung des Arbeitsverhältnisses mindestens 15 Jahre ununterbrochen im Dienste des Kantons tätig waren, erhalten anstelle des Besoldungsnachgenusses gemäss bisherigem Recht für die Dauer von sechs Monaten eine teilweise Gehaltsfortzahlung. Diese beträgt
-
-- a) für die Dauer von zwei Jahren ab Inkrafttreten dieses Gesetzes 75 Prozent,
-- b) für die beiden folgenden Jahre 50 Prozent
-
-der Differenz zwischen der Pensionskassenrente zuzüglich einer allfälligen Überbrückungsrente und dem zuletzt bezogenen Gehalt einschliesslich Teuerungs- und Sozialzulagen, jedoch ohne Treue- und Erfahrungszulage.
+<sup>7</sup> … \*
 
 ###### § 73 Vollzug
 
@@ -869,9 +902,19 @@ der Differenz zwischen der Pensionskassenrente zuzüglich einer allfälligen Üb
 
 <sup>4</sup> Die Verantwortung für die Verwaltungstätigkeit liegt beim Regierungsrat, im Bereich der Justizverwaltung beim Obergericht und beim Verwaltungsgericht.
 
+###### § 73<sup>bis</sup> \* Personalamt
+
+<sup>1</sup> Das Personalamt betreut das Personalwesen des Kantons und unterstützt den Regierungsrat sowie die Direktionen und Gerichte in personellen Angelegenheiten.
+
+<sup>2</sup> Die Personalverordnung legt fest, für welche Personalgeschäfte das Einvernehmen mit dem Personalamt erforderlich ist.
+
+<sup>3</sup> Das Personalamt verkehrt mit den Ämtern direkt, mit den Direktionen in der Regel über das Direktionssekretariat.
+
+<sup>4</sup> Soweit seine Aufgaben dies erfordern, holt das Personalamt von den Direktionen und Ämtern die notwendigen Informationen ein. Es nimmt Einsicht in die Daten des zentralen Personalinformationssystems.
+
 ###### § 74 Aufhebung und Änderung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden alle widersprechenden Vorschriften aufgehoben, insbesondere das Gesetz über das Dienstverhältnis und die Besoldung der hauptamtlichen Beamten und Angestellten vom 27. Oktober 1960[^3].
+<sup>1</sup> Mit dem Inkrafttreten dieser Gesetzesänderung werden alle widersprechenden Vorschriften aufgehoben, insbesondere das Gesetz über das Dienstverhältnis und die Besoldung der hauptamtlichen Beamten und Angestellten vom 27. Oktober 1960[^3]. \*
 
 <sup>2</sup> Auf den gleichen Zeitpunkt werden folgende Erlasse geändert:[^4]
 
@@ -934,31 +977,89 @@ GS 24, 535
 | 17.05.2010 | 04.08.2010 | § 45 Abs. 6 | eingefügt | GS 30, 551 |
 | 27.05.2010 | 04.08.2010 | § 1 Abs. 2 | geändert | GS 30, 551 |
 | 27.05.2010 | 04.08.2010 | § 1 Abs. 3 | geändert | GS 30, 551 |
+| 29.08.2013 | 01.01.2014 | § 20 Abs. 2 | eingefügt | GS 2013/065 |
+| 29.08.2013 | 01.01.2014 | § 21 Abs. 1 | geändert | GS 2013/065 |
+| 29.08.2013 | 01.01.2014 | § 21 Abs. 2 | geändert | GS 2013/065 |
+| 29.08.2013 | 01.01.2014 | § 21 Abs. 3 | eingefügt | GS 2013/065 |
+| 31.10.2013 | 01.01.2014 | Ingress | geändert | GS 2014/001 |
+| 31.10.2013 | 01.01.2014 | § 1 Abs. 4 | geändert | GS 2014/001 |
+| 31.10.2013 | 01.01.2014 | § 2 Abs. 2 | geändert | GS 2014/001 |
+| 31.10.2013 | 01.01.2014 | § 2 Abs. 3 | aufgehoben | GS 2014/001 |
+| 31.10.2013 | 01.01.2014 | § 4 Abs. 3 | geändert | GS 2014/001 |
+| 31.10.2013 | 01.01.2014 | § 10<sup>bis</sup> | eingefügt | GS 2014/001 |
+| 31.10.2013 | 01.01.2014 | § 28<sup>bis</sup> | eingefügt | GS 2014/001 |
+| 31.10.2013 | 01.01.2014 | § 28<sup>ter</sup> | eingefügt | GS 2014/001 |
+| 31.10.2013 | 01.01.2014 | § 28<sup>quater</sup> | eingefügt | GS 2014/001 |
+| 31.10.2013 | 01.01.2014 | § 29 Abs. 1 | geändert | GS 2014/001 |
+| 31.10.2013 | 01.01.2014 | § 29 Abs. 3 | geändert | GS 2014/001 |
+| 31.10.2013 | 01.01.2014 | § 34 Abs. 2 | geändert | GS 2014/001 |
+| 31.10.2013 | 01.01.2014 | § 37<sup>ter</sup> Abs. 3 | geändert | GS 2014/001 |
+| 31.10.2013 | 01.01.2014 | § 37<sup>ter</sup> Abs. 3, a) | aufgehoben | GS 2014/001 |
+| 31.10.2013 | 01.01.2014 | § 37<sup>ter</sup> Abs. 3, b) | aufgehoben | GS 2014/001 |
+| 31.10.2013 | 01.01.2014 | § 37<sup>ter</sup> Abs. 3, c) | aufgehoben | GS 2014/001 |
+| 31.10.2013 | 01.01.2014 | § 51 Abs. 1 | geändert | GS 2014/001 |
+| 31.10.2013 | 01.01.2014 | § 56<sup>bis</sup> | Titel geändert | GS 2014/001 |
+| 31.10.2013 | 01.01.2014 | § 56<sup>bis</sup> Abs. 1 | geändert | GS 2014/001 |
+| 31.10.2013 | 01.01.2014 | § 56<sup>bis</sup> Abs. 2 | eingefügt | GS 2014/001 |
+| 31.10.2013 | 01.01.2014 | § 57 | Titel geändert | GS 2014/001 |
+| 31.10.2013 | 01.01.2014 | § 57 Abs. 1 | geändert | GS 2014/001 |
+| 31.10.2013 | 01.01.2014 | § 57 Abs. 2 | eingefügt | GS 2014/001 |
+| 31.10.2013 | 01.01.2014 | § 58<sup>bis</sup> Abs. 2 | geändert | GS 2014/001 |
+| 31.10.2013 | 01.01.2014 | § 70 Abs. 4 | geändert | GS 2014/001 |
+| 31.10.2013 | 01.01.2014 | § 72 Abs. 1 | geändert | GS 2014/001 |
+| 31.10.2013 | 01.01.2014 | § 72 Abs. 2 | aufgehoben | GS 2014/001 |
+| 31.10.2013 | 01.01.2014 | § 72 Abs. 3 | aufgehoben | GS 2014/001 |
+| 31.10.2013 | 01.01.2014 | § 72 Abs. 4 | aufgehoben | GS 2014/001 |
+| 31.10.2013 | 01.01.2014 | § 72 Abs. 5 | aufgehoben | GS 2014/001 |
+| 31.10.2013 | 01.01.2014 | § 72 Abs. 6 | aufgehoben | GS 2014/001 |
+| 31.10.2013 | 01.01.2014 | § 72 Abs. 7 | aufgehoben | GS 2014/001 |
+| 31.10.2013 | 01.01.2014 | § 73<sup>bis</sup> | eingefügt | GS 2014/001 |
+| 31.10.2013 | 01.01.2014 | § 74 Abs. 1 | geändert | GS 2014/001 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 01.09.1994 | 01.01.1995 | Erstfassung | GS 24, 535 |
+| Ingress | 31.10.2013 | 01.01.2014 | geändert | GS 2014/001 |
 | § 1 Abs. 2 | 27.05.2010 | 04.08.2010 | geändert | GS 30, 551 |
 | § 1 Abs. 3 | 27.05.2010 | 04.08.2010 | geändert | GS 30, 551 |
 | § 1 Abs. 4 | 28.10.1999 | 01.01.2000 | geändert | GS 26, 527 |
+| § 1 Abs. 4 | 31.10.2013 | 01.01.2014 | geändert | GS 2014/001 |
 | § 1 Abs. 5 | 28.10.1999 | 01.01.2000 | geändert | GS 26, 527 |
+| § 2 Abs. 2 | 31.10.2013 | 01.01.2014 | geändert | GS 2014/001 |
 | § 2 Abs. 3 | 28.10.1999 | 01.01.2000 | geändert | GS 26, 527 |
+| § 2 Abs. 3 | 31.10.2013 | 01.01.2014 | aufgehoben | GS 2014/001 |
 | § 4 Abs. 1 | 28.10.1999 | 01.01.2000 | geändert | GS 26, 527 |
 | § 4 Abs. 3 | 28.10.1999 | 01.01.2000 | eingefügt | GS 26, 527 |
+| § 4 Abs. 3 | 31.10.2013 | 01.01.2014 | geändert | GS 2014/001 |
 | § 9 Abs. 3 | 28.10.1999 | 01.01.2000 | geändert | GS 26, 527 |
 | § 10 Abs. 2 | 28.10.1999 | 01.01.2000 | geändert | GS 26, 527 |
 | § 10 Abs. 4 | 28.08.2008 | 01.01.2009 | geändert | GS 29, 933 |
 | § 10 Abs. 5 | 28.08.2008 | 01.01.2009 | geändert | GS 29, 933 |
+| § 10<sup>bis</sup> | 31.10.2013 | 01.01.2014 | eingefügt | GS 2014/001 |
 | § 14 Abs. 3 | 28.10.1999 | 01.01.2000 | geändert | GS 26, 527 |
 | § 17 Abs. 4 | 28.10.1999 | 01.01.2000 | geändert | GS 26, 527 |
 | § 20 | 31.08.2006 | 01.01.2008 | totalrevidiert | GS 29, 435 |
+| § 20 Abs. 2 | 29.08.2013 | 01.01.2014 | eingefügt | GS 2013/065 |
 | § 21 | 31.08.2006 | 01.01.2008 | totalrevidiert | GS 29, 435 |
+| § 21 Abs. 1 | 29.08.2013 | 01.01.2014 | geändert | GS 2013/065 |
+| § 21 Abs. 2 | 29.08.2013 | 01.01.2014 | geändert | GS 2013/065 |
+| § 21 Abs. 3 | 29.08.2013 | 01.01.2014 | eingefügt | GS 2013/065 |
 | § 25 Abs. 2 | 29.03.2007 | 01.01.2007 | geändert | GS 29, 203 |
 | § 26 Abs. 4 | 28.10.1999 | 01.01.2000 | aufgehoben | GS 26, 527 |
+| § 28<sup>bis</sup> | 31.10.2013 | 01.01.2014 | eingefügt | GS 2014/001 |
+| § 28<sup>ter</sup> | 31.10.2013 | 01.01.2014 | eingefügt | GS 2014/001 |
+| § 28<sup>quater</sup> | 31.10.2013 | 01.01.2014 | eingefügt | GS 2014/001 |
+| § 29 Abs. 1 | 31.10.2013 | 01.01.2014 | geändert | GS 2014/001 |
+| § 29 Abs. 3 | 31.10.2013 | 01.01.2014 | geändert | GS 2014/001 |
+| § 34 Abs. 2 | 31.10.2013 | 01.01.2014 | geändert | GS 2014/001 |
 | § 37<sup>bis</sup> | 26.11.2006 | 01.01.2008 | eingefügt | GS 29, 33 |
 | § 37<sup>ter</sup> | 26.11.2006 | 01.01.2008 | eingefügt | GS 29, 33 |
+| § 37<sup>ter</sup> Abs. 3 | 31.10.2013 | 01.01.2014 | geändert | GS 2014/001 |
+| § 37<sup>ter</sup> Abs. 3, a) | 31.10.2013 | 01.01.2014 | aufgehoben | GS 2014/001 |
+| § 37<sup>ter</sup> Abs. 3, b) | 31.10.2013 | 01.01.2014 | aufgehoben | GS 2014/001 |
+| § 37<sup>ter</sup> Abs. 3, c) | 31.10.2013 | 01.01.2014 | aufgehoben | GS 2014/001 |
 | § 44 | 26.02.2009 | 01.01.2009 | totalrevidiert | GS 30, 115 |
 | § 44 Abs. 1, p), 11. | 25.01.2007 | 01.01.2008 | geändert | GS 29, 123 |
 | § 44 Abs. 1, q), 9. | 25.01.2007 | 01.01.2008 | geändert | GS 29, 123 |
@@ -980,6 +1081,7 @@ GS 24, 535
 | § 46 Abs. 4 | 28.10.1999 | 01.07.2000 | aufgehoben | GS 26, 527 |
 | § 48 Abs. 2 | 28.10.1999 | 01.01.2000 | geändert | GS 26, 527 |
 | § 51 Abs. 1 | 26.02.2009 | 01.01.2009 | geändert | GS 30, 115 |
+| § 51 Abs. 1 | 31.10.2013 | 01.01.2014 | geändert | GS 2014/001 |
 | § 51 Abs. 2 | 04.05.2006 | 15.07.2006 | geändert | GS 28, 721 |
 | § 52 | 29.03.2007 | 01.01.2007 | totalrevidiert | GS 29, 203 |
 | § 54 Abs. 1 | 28.10.1999 | 01.01.2000 | geändert | GS 26, 527 |
@@ -987,11 +1089,28 @@ GS 24, 535
 | § 55 Abs. 4 | 04.05.1995 | 01.08.1995 | geändert | GS 25, 139 |
 | § 55 Abs. 5 | 04.05.1995 | 01.08.1995 | geändert | GS 25, 139 |
 | § 56<sup>bis</sup> | 30.11.2006 | 01.01.2008 | eingefügt | GS 29, 33 |
+| § 56<sup>bis</sup> | 31.10.2013 | 01.01.2014 | Titel geändert | GS 2014/001 |
+| § 56<sup>bis</sup> Abs. 1 | 31.10.2013 | 01.01.2014 | geändert | GS 2014/001 |
+| § 56<sup>bis</sup> Abs. 2 | 31.10.2013 | 01.01.2014 | eingefügt | GS 2014/001 |
+| § 57 | 31.10.2013 | 01.01.2014 | Titel geändert | GS 2014/001 |
+| § 57 Abs. 1 | 31.10.2013 | 01.01.2014 | geändert | GS 2014/001 |
+| § 57 Abs. 2 | 31.10.2013 | 01.01.2014 | eingefügt | GS 2014/001 |
 | § 58<sup>bis</sup> | 28.08.2008 | 01.01.2009 | eingefügt | GS 29, 933 |
+| § 58<sup>bis</sup> Abs. 2 | 31.10.2013 | 01.01.2014 | geändert | GS 2014/001 |
 | § 60 Abs. 1, a) | 28.10.1999 | 01.01.2000 | geändert | GS 26, 527 |
 | § 60 Abs. 3 | 28.10.1999 | 01.01.2000 | aufgehoben | GS 26, 527 |
 | § 61 Abs. 4 | 28.10.1999 | 01.01.2000 | geändert | GS 26, 527 |
 | § 69 Abs. 2 | 23.11.1999 | 01.01.2000 | geändert | GS 26, 471 |
+| § 70 Abs. 4 | 31.10.2013 | 01.01.2014 | geändert | GS 2014/001 |
+| § 72 Abs. 1 | 31.10.2013 | 01.01.2014 | geändert | GS 2014/001 |
+| § 72 Abs. 2 | 31.10.2013 | 01.01.2014 | aufgehoben | GS 2014/001 |
+| § 72 Abs. 3 | 31.10.2013 | 01.01.2014 | aufgehoben | GS 2014/001 |
+| § 72 Abs. 4 | 31.10.2013 | 01.01.2014 | aufgehoben | GS 2014/001 |
+| § 72 Abs. 5 | 31.10.2013 | 01.01.2014 | aufgehoben | GS 2014/001 |
+| § 72 Abs. 6 | 31.10.2013 | 01.01.2014 | aufgehoben | GS 2014/001 |
+| § 72 Abs. 7 | 31.10.2013 | 01.01.2014 | aufgehoben | GS 2014/001 |
+| § 73<sup>bis</sup> | 31.10.2013 | 01.01.2014 | eingefügt | GS 2014/001 |
+| § 74 Abs. 1 | 31.10.2013 | 01.01.2014 | geändert | GS 2014/001 |
 
 [^1]: BGS 111.1
 [^2]: BGS 162.1 (I, 373)
