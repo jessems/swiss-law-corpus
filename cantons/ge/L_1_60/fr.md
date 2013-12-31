@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 60"
 title: "Loi sur l’application de la loi fédérale sur les chemins pour piétons et les chemins de randonnée pédestre"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/172338/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/172339/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31136"
 format: "pdf"
 ---
@@ -135,9 +135,9 @@ Les plans adoptés en vertu de la présente loi seront pris en compte par le dé
 modération du trafic.
 Art. 17 Remplacement des chemins
 Le département impose le remplacement du chemin touché aux frais de l’auteur de l’atteinte lorsque les conditions posées par la législation fédérale sont remplies.
-Art. 18 Subsides de l’Etat
-Lorsque l’intérêt de l’ouvrage envisagé dépasse un cadre strictement communal, le Conseil d’Etat peut proposer au Grand Conseil de financer sa réalisation en tenant compte de la
-situation financière de la commune concernée.
+Art. 18(6) Subventions d'investissement
+Lorsque l'intérêt de l'ouvrage envisagé dépasse un cadre strictement communal, le Conseil d'Etat peut proposer au Grand Conseil l'octroi de subventions d'investissement, si la
+situation financière de la commune intéressée ne lui permet pas d'en assumer la charge complète.
 
 Titre IV Dispositions finales et transitoires
 Art. 19 Dispositions transitoires
@@ -166,12 +166,14 @@ Entrée en vigueur
 18.05.2010
 01.01.2011
 03.09.2012
+04.10.2013
 
 29.05.2004
 30.05.2006
 18.05.2010
 01.01.2011
 03.09.2012
+01.01.2014
 
 Modifications :
 1. n.t. : 14/3
@@ -179,3 +181,4 @@ Modifications :
 3. n.t. : rectification selon 7C/1, B 2 05 (2)
 4. n.t. : rectification selon 7C/1, B 2 05 (13/2)
 5. n.t. : rectification selon 7C/1, B 2 05 (2, 14/2, 14/4)
+6. n.t. : 18
