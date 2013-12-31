@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "400.100"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2011-04-01"
-source: "https://www.lexfind.ch/tolv/83561/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83564/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16917"
 format: "pdf-layout"
 ---
@@ -111,7 +111,7 @@ Die davon betroffenen Grundeigentümer sind in geeigneter Weise in das Verfahren
 
 <sup>2</sup> Hernach wird er unter Bekanntgabe im Amtsblatt während 30 Tagen in den betreffenden Gemeinden öffentlich aufgelegt.
 
-<sup>3</sup> Während der Auflagefrist können die betroffenen Gemeinden und wer durch den Nutzungsplan in seinen Interessen berührt ist, beim zuständigen Departement schriftlich Einsprache erheben. Gegen den Einspracheentscheid können sie die Rechtsmittel gemäss Verordnung über die Verwaltungsrechtspflege ergreifen.
+<sup>3</sup> Während der Auflagefrist können die betroffenen Gemeinden und wer durch den Nutzungsplan in seinen Interessen berührt ist, beim zuständigen Departement schriftlich Einsprache erheben. Gegen den Einspracheentscheid können sie die Rechtsmittel gemäss Verwaltungsrechtspflegegesetz ergreifen.
 
 <sup>4</sup> Zur Einsprache und Beschwerde sind überdies juristische Personen befugt, die zum Zeitpunkt der Rechtsmitteleingabe ihren statutarischen Sitz nachweislich seit mindestens zehn Jahren im Kanton Schwyz haben. Zudem müssen sich diese statutengemäss zur Hauptsache dem Natur- und Heimatschutz oder verwandten, rein ideellen Zwecken widmen.
 
@@ -143,7 +143,7 @@ Die davon betroffenen Grundeigentümer sind in geeigneter Weise in das Verfahren
 
 <sup>3</sup> Planungszonen werden mit der öffentlichen Auflage für jedermann verbindlich. Die Auflage ist den Grundeigentümern schriftlich mitzuteilen, wenn ihre Adressen bekannt sind.
 
-<sup>4</sup> Während der Auflagefrist von 30 Tagen kann, wer durch die Planungszone in seinen Interessen berührt ist, beim Gemeinderat Einsprache erheben. Gegen den Einspracheentscheid sind die Rechtsmittel gemäss Verordnung über die Verwaltungsrechtspflege zulässig.
+<sup>4</sup> Während der Auflagefrist von 30 Tagen kann, wer durch die Planungszone in seinen Interessen berührt ist, beim Gemeinderat Einsprache erheben. Gegen den Einspracheentscheid sind die Rechtsmittel gemäss Verwaltungsrechtspflegegesetz zulässig.
 
 ###### § 15[^13] 3. Kommunale Nutzungspläne – a) Planungspflicht, Gemeindeautonomie
 
@@ -228,7 +228,7 @@ Die davon betroffenen Grundeigentümer sind in geeigneter Weise in das Verfahren
 
 <sup>2</sup> Nach Bedarf enthält er namentlich:
 
-- a) die Bezeichnung der grob zu erschliessenden Baugebiete mit den Anschlussstellen der Groberschliessungsstrassen an das übergeordnete Strassen- netz;
+- a) die Bezeichnung der grob zu erschliessenden Baugebiete mit den Anschlussstellen der Groberschliessungsstrassen an das übergeordnete Strassennetz;
 - b) die Linienführung von Groberschliessungsstrassen, Fuss-, Rad-, Ski- und Schlittelwegen sowie die Lage öffentlicher Plätze (Verkehrsanlagen); dafür können auch Baulinien festgelegt werden;
 - c) Baulinien für den Ausbau bestehender Verkehrsanlagen und die Änderung der Erschliessungsfunktion bestehender Verkehrsanlagen;
 - d) die Linienführung der Leitungen und andere Anlagen für die Versorgung mit Wasser und Energie und für die Abwasserbeseitigung;
@@ -262,7 +262,7 @@ Die davon betroffenen Grundeigentümer sind in geeigneter Weise in das Verfahren
 
 <sup>1</sup> Der Gemeinderat entscheidet über die Einsprachen.
 
-<sup>2</sup> Gegen den Einspracheentscheid können Personen, die durch ihn berührt sind und an seiner Aufhebung oder Änderung ein schutzwürdiges Interesse haben sowie die in § 11 Abs. 4 erwähnten Organisationen Beschwerde gemäss Verordnung über die Verwaltungsrechtspflege erheben.
+<sup>2</sup> Gegen den Einspracheentscheid können Personen, die durch ihn berührt sind und an seiner Aufhebung oder Änderung ein schutzwürdiges Interesse haben sowie die in § 11 Abs. 4 erwähnten Organisationen Beschwerde gemäss Verwaltungsrechtspflegegesetz erheben.
 
 <sup>3</sup> Haben die Entscheide im Einsprache- oder Beschwerdeverfahren eine wesentliche Änderung des Entwurfs zur Folge, so wiederholt der Gemeinderat das Auflage- und Einspracheverfahren.
 
@@ -294,7 +294,7 @@ Die davon betroffenen Grundeigentümer sind in geeigneter Weise in das Verfahren
 
 <sup>3</sup> Wer durch den Plan oder die Sonderbauvorschriften berührt ist und an deren Aufhebung oder Änderung ein schutzwürdiges Interesse hat, kann während der Auflagefrist beim Gemeinderat Einsprache erheben.
 
-<sup>4</sup> Gegen Entscheide des Gemeinderates über den Plan und die Sonderbauvorschriften kann Beschwerde gemäss Verordnung über die Verwaltungsrechtspflege erhoben werden. Über das Baugesuch darf erst entschieden werden, wenn der Gestaltungsplan genehmigt ist.
+<sup>4</sup> Gegen Entscheide des Gemeinderates über den Plan und die Sonderbauvorschriften kann Beschwerde gemäss Verwaltungsrechtspflegegesetz erhoben werden. Über das Baugesuch darf erst entschieden werden, wenn der Gestaltungsplan genehmigt ist.
 
 <sup>5</sup> Gestaltungspläne bedürfen zu ihrer Verbindlichkeit der Genehmigung des Regierungsrates nach § 28 Abs. 2. Mit der Genehmigung wird der Gestaltungsplan für alle Grundeigentümer des Einzugsgebietes verbindlich.
 
@@ -428,7 +428,7 @@ Die davon betroffenen Grundeigentümer sind in geeigneter Weise in das Verfahren
 
 <sup>3</sup> Der Beitragsplan ist während 20 Tagen unter Bekanntgabe im Amtsblatt und in den örtlichen Publikationsorganen öffentlich aufzulegen. Den beitragspflichtigen Eigentümern ist die Auflage und ihr Treffnis überdies schriftlich mitzuteilen, wenn ihre Adressen bekannt sind.
 
-<sup>4</sup> Während der Auflagefrist kann gegen den Beitragsplan nach der Verordnung über die Verwaltungsrechtspflege Einsprache an den Gemeinderat erhoben werden.
+<sup>4</sup> Während der Auflagefrist kann gegen den Beitragsplan nach dem Verwaltungsrechtspflegegesetz Einsprache an den Gemeinderat erhoben werden.
 
 <sup>5</sup> Der rechtskräftige Beitragsplan hat die Wirkung eines vollstreckbaren gerichtlichen Urteils.
 
@@ -712,7 +712,7 @@ Bei Einhaltung des Gebäudeabstandes können die Grenzabstände durch einen Dien
 
 <sup>1</sup> Während der Auflagefrist kann gegen das Bauvorhaben Einsprache erhoben werden.
 
-<sup>2</sup> Öffentlich-rechtliche Einsprachen sind nach Massgabe der Verordnung über die Verwaltungsrechtspflege bei der Bewilligungsbehörde, privatrechtliche Einsprachen nach Massgabe der Justizverordnung beim zuständigen Einzelrichter für den Ort der gelegenen Sache einzureichen.
+<sup>2</sup> Öffentlich-rechtliche Einsprachen sind nach Massgabe des Verwaltungsrechtspflegegesetzes bei der Bewilligungsbehörde, privatrechtliche Einsprachen nach Massgabe des Justizgesetzes beim zuständigen Einzelrichter für den Ort der gelegenen Sache einzureichen.
 
 <sup>3</sup> Spätere Einsprachen sind zulässig, wenn die baulichen Vorkehren aus dem Baugespann und den aufgelegten Plänen nicht deutlich ersichtlich waren oder ihnen widersprechen.
 
@@ -728,7 +728,7 @@ Bei Einhaltung des Gebäudeabstandes können die Grenzabstände durch einen Dien
 
 ###### § 82[^56] f) Beschwerde; Missbräuchliche Einsprachen und Rechtsmittel
 
-<sup>1</sup> Gegen die kommunale und kantonale Baubewilligung sowie den Einspracheentscheid kann nach den Vorschriften der Verordnung über die Verwaltungsrechtspflege Beschwerde an den Regierungsrat erhoben werden.
+<sup>1</sup> Gegen die kommunale und kantonale Baubewilligung sowie den Einspracheentscheid kann nach den Vorschriften des Verwaltungsrechtspflegegesetzes Beschwerde an den Regierungsrat erhoben werden.
 
 <sup>2</sup> Wer offensichtlich unbegründete, böswillige oder trölerische Einsprachen oder Rechtsmittel gegen ein Bauvorhaben erhebt, hat dem Bauherrn nach den Vorschriften des Bundeszivilrechtes (Art. 41 ff. OR) Schadenersatz zu leisten. Über Schadenersatzbegehren entscheidet der Zivilrichter.
 
@@ -782,17 +782,15 @@ Bei Einhaltung des Gebäudeabstandes können die Grenzabstände durch einen Dien
 
 # VI. Schluss-, Straf- und Übergangsbestimmungen
 
-###### § 90[^63] 1. Verordnungen und Anpassungen dieses Gesetzes
+###### § 90[^63] 1. Weitere Vorschriften
 
-Der Kantonsrat ist ermächtigt, unter Vorbehalt des fakultativen Referendums Vorschriften zu erlassen über:
+Der Kantonsrat kann Vorschriften erlassen über:
 
 - a) die Berechnung der Grundeigentümerbeiträge an Verkehrsanlagen;
 - b) die Landumlegung und die Grenzbereinigung;
 - c) Massnahmen zur Förderung der Energieeffizienz;
 - d) Massnahmen für verkehrsintensive Einrichtungen;
 - e) die Förderung, Koordination und Finanzierung der vom Bund mitfinanzierten Verkehrsinfrastrukturen in Agglomerationen.
-
-<sup>2</sup> Der Kantonsrat ist ermächtigt, dieses Gesetz unter Vorbehalt des fakultativen Referendums den jeweiligen Änderungen des Bundesrechts und allfälligen interkantonalen Vereinbarungen anzupassen.
 
 ###### § 91[^64] 2. Vollzug
 
@@ -806,7 +804,7 @@ Der Kantonsrat ist ermächtigt, unter Vorbehalt des fakultativen Referendums Vor
 
 ###### § 92[^65] 3. Strafbestimmungen
 
-<sup>1</sup> Wer Bauten und Anlagen ohne Baubewilligung oder in Abweichung einer Baubewilligung errichtet, ändert oder umnutzt, wird nach den Vorschriften der Justizverordnung und der Schweizerischen Strafprozessordnung mit Busse bis Fr. 50 000.-- bestraft. Bei Gewinnsucht ist die Strafbehörde an den Höchstbetrag der Busse nicht gebunden.
+<sup>1</sup> Wer Bauten und Anlagen ohne Baubewilligung oder in Abweichung einer Baubewilligung errichtet, ändert oder umnutzt, wird nach den Vorschriften des Justizgesetzes und der Schweizerischen Strafprozessordnung mit Busse bis Fr. 50 000.-- bestraft. Bei Gewinnsucht ist die Strafbehörde an den Höchstbetrag der Busse nicht gebunden.
 
 <sup>2</sup> Strafbar ist die vorsätzliche oder fahrlässige Widerhandlung, begangen durch Bauherren, Eigentümer, sonstige Berechtigte, Projektverfasser, Unternehmer und Bauleiter. Versuch, Anstiftung und Gehilfenschaft sind strafbar.
 
@@ -907,13 +905,13 @@ Mai 2000:[^69]
 
 <sup>5</sup> Ist das Rechtsverhältnis zwischen Gemeinde und Versorgungswerk nicht durch Konzession geregelt, so ist innert fünf Jahren ab Inkrafttreten dieses Gesetzes eine Konzession abzuschliessen. Kommt eine Konzession nicht zustande, hat die Gemeinde die Anlagen und Einrichtungen des Versorgungswerkes innert weiteren fünf Jahren gegen Entschädigung des Zeitwertes zu übernehmen und als kommunale Anstalt weiterzuführen.
 
-###### § 95 6. Volksabstimmung, Inkrafttreten
+###### § 95[^79] 6. Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz wird der Volksabstimmung unterstellt.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des lnkrafttretens.[^79]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^80]
 
 ## Übergangsbestimmungen zur Änderung vom 8. Mai 1996
 
@@ -936,7 +934,7 @@ Mai 2000:[^69]
 
 <sup>3</sup> Die beim Inkrafttreten dieser Änderung bei kantonalen Amtsstellen hängigen Baugesuche sind durch diese zu Ende zu führen.
 
-[^1]: GS 17-685 mit Änderungen vom 26. Oktober 1994 (GS 19-10); vom 6. März 1996 (Verordnung über die amtliche Vermessung, GS 19-115); vom 8. Mai 1996 (GS 19-120), vom 16. September 1998 (Geschäftsordnung KR, GS 19-324), vom 15. September 1999 (Strassenverordnung, GS 19-434), vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61k), vom 28. März 2007 (Umsetzung NFA, GS 21-121b), vom 19. September 2007 (GS 21-146), vom 16. September 2009 (Energiegesetz, GS 22-77b), vom 18. November 2009 (JV, GS 22-82ae) und vom 22. April 2009 (EntG, GS 22-72b).
+[^1]: GS 17-685 mit Änderungen vom 26. Oktober 1994 (GS 19-10); vom 6. März 1996 (Verordnung über die amtliche Vermessung, GS 19-115); vom 8. Mai 1996 (GS 19-120), vom 16. September 1998 (Geschäftsordnung KR, GS 19-324), vom 15. September 1999 (Strassenverordnung, GS 19-434), vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61k), vom 28. März 2007 (Umsetzung NFA, GS 21-121b), vom 19. September 2007 (GS 21-146), vom 16. September 2009 (Energiegesetz, GS 22-77b), vom 18. November 2009 (JV, GS 22-82ae), vom 22. April 2009 (EntG, GS 22-72b), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80s) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: Angenommen in der Volksabstimmung vom 6. Dezember 1987 mit 18 900 Ja gegen 15 113 Nein (Abl 1987 1193); Änderungen vom 8. Mai 1996 in der Volksabstimmung vom 1. Dezember 1996 mit 20 121 Ja gegen 10 108 Nein (Abl 1996 1671), vom 28. März 2007 in der Volksabstimmung vom 17. Juni 2007 mit 22 723 Ja gegen 7282 Nein (Abl 2007 1085) und vom 19. September 2007 in der Volksabstimmung vom 25. November 2007 mit 22 244 Ja gegen 4 429 Nein (Abl 2007 2188).
 [^3]: Abs. 1 in der Fassung vom 8. Mai 1996.
 [^4]: Abs. 3 in der Fassung vom 19. September 2007.
@@ -998,7 +996,7 @@ Mai 2000:[^69]
 [^60]: Abs. 1 in der Fassung vom 8. Mai 1996 und Abs. 2 in der Fassung vom 19. September 2007.
 [^61]: Abs. 1 in der Fassung vom 19. September 2007.
 [^62]: SRSZ 173.111.
-[^63]: Überschrift, Abs. 1 Bst. c bis e und Abs. 2 (neu) in der Fassung vom 19. September 2007.
+[^63]: Abs. 1 Bst. c bis e und Abs. 2 (neu) in der Fassung vom 19. September 2007; Überschrift, Abs. 1 Einleitungssatz in der Fassung vom und Abs. 2 aufgehoben am 25. September 2013.
 [^64]: Abs. 1 in der Fassung vom und Abs. 2 bis 4 neu eingefügt am 19. September 2007.
 [^65]: Abs. 1 in der Fassung vom 18. November 2009; Abs. 2 bis 3 in der Fassung vom und Abs. 4 neu eingefügt am 19. September 2007.
 [^66]: Abs. 1 in der Fassung vom 8. Mai 1996 und Abs. 2 in der Fassung vom 19. September 2007.
@@ -1014,4 +1012,5 @@ Mai 2000:[^69]
 [^76]: SRSZ 451.100; GS 16-313.
 [^77]: SRSZ 420.110; GS 18-363.
 [^78]: SRSZ 213.421; GS 17-376.
-[^79]: Am 1. September 1988 in Kraft getreten (GS 17-706); Änderungen vom 26. Oktober 1994 am 1. November 1995 (Abl 1995 1525), vom 6. März 1996 am 1. Juni 1996 (Abl 1996 730), vom 8. Mai 1996 am 1. Januar 1997 (Abl 1996 1738), vom 16. September 1998 am 1. Dezember 1998 (Abl 1998 1332), vom 15. September 1999 am 1. Januar 2000 (Abl 2000 76), vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090), vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398), vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314), vom 16. September 2009 am 1. April 2010 (Abl 2010 450), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508) und vom 22. April 2009 am 1. April 2011 (Abl 2010 2648).
+[^79]: Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
+[^80]: Am 1. September 1988 in Kraft getreten (GS 17-706); Änderungen vom 26. Oktober 1994 am 1. November 1995 (Abl 1995 1525), vom 6. März 1996 am 1. Juni 1996 (Abl 1996 730), vom 8. Mai 1996 am 1. Januar 1997 (Abl 1996 1738), vom 16. September 1998 am 1. Dezember 1998 (Abl 1998 1332), vom 15. September 1999 am 1. Januar 2000 (Abl 2000 76), vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090), vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398), vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314), vom 16. September 2009 am 1. April 2010 (Abl 2010 450), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), vom 22. April 2009 am 1. April 2011 (Abl 2010 2648), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
