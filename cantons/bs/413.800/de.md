@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "413.800"
 title: "Verordnung über die Aufnahmebedingungen der Gymnasien"
 lang: "de"
-version: "2013-08-12"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/413.800/versions/2643/show_as_json"
+version: "2014-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/413.800/versions/3022/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4496"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Aufnahmebedingungen der Gymnasien
 
 (Aufnahmeverordnung Gymnasien)
 
-Vom 9. Dezember 2003 (Stand 12. August 2013)
+Vom 9. Dezember 2003 (Stand 1. Januar 2014)
 
 Der Regierungsrat
 
@@ -36,6 +36,18 @@ beschliesst in Ausführung der §§ 37 und 74 des Schulgesetzes vom 4. April 192
 ###### § 3 Alter
 
 <sup>1</sup> Es werden nur Schülerinnen und Schüler aufgenommen, welche die Maturität spätestens in dem Kalenderjahr erreichen können, in welchem sie 22 Jahre alt werden. Begründete Ausnahmen bleiben vorbehalten.
+
+###### § 3a \* Anmeldung
+
+<sup>1</sup> Die Schülerinnen und Schüler sind durch ihre Erziehungsberechtigten bei der Leitung Mittelschulen und Berufsbildung anzumelden.
+
+<sup>2</sup> Die Leitung Mittelschulen und Berufsbildung setzt die Termine für die Anmeldung fest. Schülerinnen und Schüler, die während des Schuljahres zuziehen, haben sich unverzüglich anzumelden.
+
+###### § 3b \* Zuweisung in ein Gymnasium
+
+<sup>1</sup> Die Leitung Mittelschulen und Berufsbildung trifft die organisatorische Anordnung für die Zuweisung der Schülerinnen und Schüler in ein Gymnasium.
+
+<sup>2</sup> Sie berücksichtigt dabei die Vorgaben für die Schulraumkapazitäten. Die Wünsche der Erziehungsberechtigten in Bezug auf den Schulungsort werden nach Möglichkeit berücksichtigt.
 
 ###### § 4 Aufnahme \*
 
@@ -83,7 +95,7 @@ beschliesst in Ausführung der §§ 37 und 74 des Schulgesetzes vom 4. April 192
 
 ###### § 8 Aufnahmeprüfung
 
-<sup>1</sup> Die zuständige Stelle des Erziehungsdepartements sorgt für die Durchführung der Aufnahmeprüfung. Sie bestimmt in Absprache mit der Volksschulleitung und der Leitung der weiterführenden Schulen die Prüfungsmodalitäten und Prüfungsinhalte. \*
+<sup>1</sup> Die zuständige Stelle des Erziehungsdepartements sorgt für die Durchführung der Aufnahmeprüfung. Sie bestimmt in Absprache mit der Volksschulleitung und der Leitung Mittelschulen und Berufsbildung die Prüfungsmodalitäten und Prüfungsinhalte. \*
 
 <sup>2</sup> Eine nicht bestandene Prüfung kann nicht wiederholt werden.
 
@@ -109,7 +121,7 @@ beschliesst in Ausführung der §§ 37 und 74 des Schulgesetzes vom 4. April 192
 
 ###### § 13 Aufnahmeprüfung: Durchführung und Modalitäten
 
-<sup>1</sup> Die Leitung der weiterführenden Schulen legt in Richtlinien zusammen mit der Volksschulleitung die Regeln der Aufnahmeprüfung fest. \*
+<sup>1</sup> Die Leitung der weiterführenden Schulen[^2] legt in Richtlinien zusammen mit der Volksschulleitung die Regeln der Aufnahmeprüfung fest. \*
 
 <sup>2</sup> Die Aufnahmeprüfung wird von einer Rektorin oder einem Rektor eines Gymnasiums durchgeführt. Sie erfolgt in den Fächern Deutsch, Französisch und Mathematik. Die Rektorin oder der Rektor bestimmt die übrigen Prüfungsmodalitäten. \*
 
@@ -120,6 +132,10 @@ beschliesst in Ausführung der §§ 37 und 74 des Schulgesetzes vom 4. April 192
 ###### § 14 Voraussetzungen
 
 <sup>1</sup> Für die Aufnahme in die 3. Klassen der Gymnasien muss am Ende der Übergangsklasse ein Notendurchschnitt von mindestens 4 in den Fächern Deutsch, Französisch, Englisch, Mathematik und Schwerpunktfach erreicht werden. Dabei darf die Summe der ungenügenden Punkte nicht mehr als 1.5 betragen. Als ungenügender Punkt wird die Differenz zwischen einer ungenügenden Note und der Note 4 verstanden.
+
+<sup>2</sup> In den normalen vierjährigen Klassenzug treten alle Schülerinnen und Schüler ein, die nicht in den beschleunigten dreijährigen Klassenzug eintreten. \*
+
+<sup>3</sup> In den beschleunigten dreijährigen Klassenzug können die Schülerinnen und Schüler eintreten, die die Übergangsklasse wie folgt abschliessen: Der Wert, der sich aus der Summe der Zeugnisnoten der Fächer Deutsch, Französisch, Englisch, Mathematik und Schwerpunktfach weniger die Summe aller Notenabweichungen von 4 nach unten ergibt, wird durch fünf geteilt und ergibt mindestens den Wert 5,0. \*
 
 ###### § 15 Klassenwiederholung
 
@@ -162,7 +178,7 @@ In die Sportklassen werden auf Antrag Schülerinnen und Schüler aufgenommen, we
 
 <sup>2</sup> Für Schülerinnen und Schüler, welche die WBS I am Ende des Schuljahres 2004/2005 abschliessen, gilt die Verordnung über die Aufnahmebedingungen der Gymnasien (Aufnahmeverordnung Gymnasien) vom 9. Mai 2000 weiterhin.
 
-<sup>3</sup> Diese Verordnung ist zu publizieren; sie wird sofort wirksam.[^2]
+<sup>3</sup> Diese Verordnung ist zu publizieren; sie wird sofort wirksam.[^3]
 
 KB 13.12.2003
 
@@ -175,25 +191,33 @@ KB 13.12.2003
 | 29.11.2005 | 01.01.2006 | § 15 a | eingefügt | - |
 | 29.11.2005 | 01.01.2006 | § 15 b | eingefügt | - |
 | 29.11.2005 | 01.01.2006 | § 15 c | eingefügt | - |
-| 04.08.2009 | 10.08.2009 | § 8 Abs. 1 | geändert | - |
 | 04.08.2009 | 10.08.2009 | § 9 | totalrevidiert | - |
 | 04.08.2009 | 10.08.2009 | § 13 Abs. 1 | geändert | - |
 | 04.08.2009 | 10.08.2009 | § 13 Abs. 2 | geändert | - |
 | 04.08.2009 | 10.08.2009 | § 16 | totalrevidiert | - |
+| 31.01.2012 | 01.01.2014 | § 14 Abs. 2 | eingefügt | - |
+| 31.01.2012 | 01.01.2014 | § 14 Abs. 3 | eingefügt | - |
+| 11.06.2013 | 01.01.2014 | § 3a | eingefügt | - |
+| 11.06.2013 | 01.01.2014 | § 3b | eingefügt | - |
 | 11.06.2013 | 12.08.2013 | § 4 | Titel geändert | - |
 | 11.06.2013 | 12.08.2013 | § 4 Abs. 3 | eingefügt | - |
+| 11.06.2013 | 01.01.2014 | § 8 Abs. 1 | geändert | - |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 09.12.2003 | 14.12.2003 | Erstfassung | KB 13.12.2003 |
+| § 3a | 11.06.2013 | 01.01.2014 | eingefügt | - |
+| § 3b | 11.06.2013 | 01.01.2014 | eingefügt | - |
 | § 4 | 11.06.2013 | 12.08.2013 | Titel geändert | - |
 | § 4 Abs. 3 | 11.06.2013 | 12.08.2013 | eingefügt | - |
-| § 8 Abs. 1 | 04.08.2009 | 10.08.2009 | geändert | - |
+| § 8 Abs. 1 | 11.06.2013 | 01.01.2014 | geändert | - |
 | § 9 | 04.08.2009 | 10.08.2009 | totalrevidiert | - |
 | § 13 Abs. 1 | 04.08.2009 | 10.08.2009 | geändert | - |
 | § 13 Abs. 2 | 04.08.2009 | 10.08.2009 | geändert | - |
+| § 14 Abs. 2 | 31.01.2012 | 01.01.2014 | eingefügt | - |
+| § 14 Abs. 3 | 31.01.2012 | 01.01.2014 | eingefügt | - |
 | Titel IVa. | 29.11.2005 | 01.01.2006 | geändert | - |
 | § 15 a | 29.11.2005 | 01.01.2006 | eingefügt | - |
 | § 15 b | 29.11.2005 | 01.01.2006 | eingefügt | - |
@@ -201,4 +225,5 @@ KB 13.12.2003
 | § 16 | 04.08.2009 | 10.08.2009 | totalrevidiert | - |
 
 [^1]: SG 410.100.
-[^2]: Wirksam seit 14. 12. 2003.
+[^2]: § 13 Abs. 1: Umbenennung "Leitung der weiterführenden Schulen" in "Leitung Mittelschulen und Berufsbildung" gemäss RRB vom 17. 12. 2013 (wirksam seit 1. 1. 2014).
+[^3]: Wirksam seit 14. 12. 2003.
