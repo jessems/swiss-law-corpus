@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "131.1"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2013-05-01"
-source: "https://www.lexfind.ch/tolv/126226/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/126239/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22579"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ vermehrt, so erfolgt sie durch Gesetz.
 schlüsse unterliegen der Genehmigung des Regierungsrates.
 2 Der Kantonsrat kann von sich aus die Vereinigung von Schulgemeinden mit der politischen Gemeinde oder mit anderen Schulgemeinden anordnen, wenn die besonderen Verhältnisse der Gemeinden die Vereinigung als zweckmässig erscheinen lassen.
 
-1. 1. 14 - 83
+1. 1. 15 - 87
 
 1
 
@@ -137,7 +137,7 @@ der Behörden stattzufinden habe.
 der Kantonsrat auf Antrag des Regierungsrates und auf Ersuchen der von Gemeindenamen
 Gemeinde.
 
-1. 1. 14 - 83
+1. 1. 15 - 87
 
 3
 
@@ -227,7 +227,7 @@ bürgerrecht
 2 Der Angehörige eines anderen Schweizer Kantons erwirbt das
 Kantonsbürgerrecht mit der Erteilung des Gemeindebürgerrechtes.
 
-1. 1. 14 - 83
+1. 1. 15 - 87
 
 5
 
@@ -318,7 +318,7 @@ Kraftloserklärung des erstausgestellten erteilt werden. Von einer
 Kraftloserklärung kann nach den Umständen des Falles mit Bewilligung des Statthalteramtes Umgang genommen werden, wenn sie als
 offenbar zwecklos erscheint.
 
-1. 1. 14 - 83
+1. 1. 15 - 87
 
 7
 
@@ -412,7 +412,7 @@ wenn sie sich zum Aufenthalt meldet.
 4 Kommt eine Person ihrer Melde- und Auskunftspflicht nicht nach,
 kann die Gemeinde beim Arbeitgeber Auskünfte einholen.
 
-1. 1. 14 - 83
+1. 1. 15 - 87
 
 9
 
@@ -500,7 +500,7 @@ tümern und
 a. der Gemeinde die Angaben zu machen, die für die Vergabe der Liegenschaftsamtlichen Wohnungsnummern und für die Nachführung des GWR verwaltungen
 erforderlich sind,
 
-1. 1. 14 - 83
+1. 1. 15 - 87
 
 11
 
@@ -588,7 +588,7 @@ für Statistik
 die zentrale Informatik- und Kommunikationsplattform des Bundes
 (Sedex) an.
 
-1. 1. 14 - 83
+1. 1. 15 - 87
 
 13
 
@@ -674,7 +674,7 @@ dass sie nicht mit dem Sonntag-Vormittagsgottesdienst zusammenfällt.
 nahme an allen oder einzelnen Gemeindeversammlungen verpflichten
 oder die Gemeindevorsteherschaft ermächtigen, die Teilnahme an einzelnen Gemeindeversammlungen unter Androhung einer Ordnungsbusse obligatorisch zu erklären.
 
-1. 1. 14 - 83
+1. 1. 15 - 87
 
 15
 
@@ -774,7 +774,7 @@ Abstimmung
 mungsfolge bekannt.
 2 Die Abstimmung erfolgt offen, sofern nicht ein Viertel der anwesenden Stimmberechtigten die geheime Abstimmung verlangt.
 
-1. 1. 14 - 83
+1. 1. 15 - 87
 
 17
 
@@ -875,7 +875,7 @@ Rechte5.
 Gegenstand der Gemeindeverwaltung von allgemeinem Interesse eine
 Anfrage an die Gemeindevorsteherschaft zu richten.
 
-1. 1. 14 - 83
+1. 1. 15 - 87
 
 19
 
@@ -964,7 +964,7 @@ Urkunden usw. Aufschluss zu geben hat, von sämtlichen mitwirkenden
 Personen zu unterzeichnen und im Archiv des Bezirksrates und bei der
 betreffenden Amtsstelle aufzubewahren ist.
 
-1. 1. 14 - 83
+1. 1. 15 - 87
 
 21
 
@@ -1059,7 +1059,7 @@ lichung kann sich auf die Bezeichnung des Beschlusses und die Fristansetzung bes
 Gemeinderatskanzlei aufliegt.
 § 68 b.29 Die Gemeindevorsteherschaft sorgt innert angemessener 6. Information
 Frist für eine geeignete Veröffentlichung ihrer Beschlüsse von öffentlichem Interesse und informiert die Bevölkerung über wesentliche Gemeindeangelegenheiten.
-1. 1. 14 - 83
+1. 1. 15 - 87
 
 23
 
@@ -1160,7 +1160,7 @@ Beratungsgegenstände ausgeschlossen werden.53
 § 82. 1 Die besonderen Aufgaben der Schulpflege werden durch 2. Befugnisse
 die Gesetzgebung über das Schulwesen bestimmt.
 
-1. 1. 14 - 83
+1. 1. 15 - 87
 
 25
 
@@ -1242,7 +1242,7 @@ in der Regel nur zulässig, wenn die auf dem Gebiet der politischen
 Gemeinde bestehenden Schul- und Zivilgemeinden63 gänzlich mit der
 politischen Gemeinde verschmolzen werden. Vermag die politische
 Gemeinde diese Voraussetzungen nicht zu erfüllen, so kann der Regierungsrat eine Ausnahme bewilligen.
-1. 1. 14 - 83
+1. 1. 15 - 87
 
 27
 
@@ -1342,7 +1342,7 @@ nach den Vorschriften des GPR5 über die gleichzeitige Abstimmung
 des Gemeinderates abweichende Vorlage und kommt es über diese
 Vorlage zur Volksabstimmung, kann der Gemeinderat den Stimmberechtigten neben der Vorlage des Grossen Gemeinderates auch seinen eigenen, ursprünglichen Antrag unterbreiten.
 
-1. 1. 14 - 83
+1. 1. 15 - 87
 
 29
 
@@ -1427,7 +1427,7 @@ dritten Wahlgang das relative Mehr.
 2 Die Präsidentin oder der Präsident und die Vizepräsidentin oder
 der Vizepräsident werden im geheimen Verfahren gewählt.
 
-1. 1. 14 - 83
+1. 1. 15 - 87
 
 31
 
@@ -1520,7 +1520,7 @@ durch die Gemeindebehörden verlangt werden kann. Gegen deren
 Entscheid ist der Rekurs zulässig.40
 § 115 b.61
 
-1. 1. 14 - 83
+1. 1. 15 - 87
 
 33
 
@@ -1600,7 +1600,7 @@ oder dem Grossen Gemeinderat zur Genehmigung.
 § 124.30 Die Gemeindevorsteherschaft gibt Erläuterungen zur G. Erläuterunwirtschaftlichen Beurteilung von Voranschlag, Spezialbeschlüssen und gen
 Jahresrechnung.
 
-1. 1. 14 - 83
+1. 1. 15 - 87
 
 35
 
@@ -1696,7 +1696,7 @@ sätzen bilanziert.
 § 137.30 1 Das Verwaltungsvermögen wird zum jeweiligen Rest- F. Verwaltungsvermögen
 buchwert bilanziert.
 
-1. 1. 14 - 83
+1. 1. 15 - 87
 
 37
 
@@ -1776,7 +1776,7 @@ meinden und nimmt jährlich Stichproben vor.
 prüfungskommission und die Beschlüsse der Gemeindeversammlung
 oder des Grossen Gemeinderates jeweils bis Ende Juni ein.
 § 146.28
-1. 1. 14 - 83
+1. 1. 15 - 87
 
 39
 
@@ -1865,7 +1865,7 @@ seits den Rechtsmittelweg beschreiten soll:
 a. in Gemeinden mit Grossem Gemeinderat der Grosse Gemeinderat,
 b. in Gemeinden ohne Grossen Gemeinderat die Gemeindevorsteherschaft in gemeinsamer Sitzung mit der Rechnungsprüfungskommission. Der Stichentscheid liegt bei der Präsidentin oder dem Präsidenten der Gemeindevorsteherschaft.
 
-1. 1. 14 - 83
+1. 1. 15 - 87
 
 41
 
@@ -1957,7 +1957,7 @@ Tragbarkeit zu prüfen. Die Ausgaben sind in der Reihenfolge ihrer
 Dringlichkeit vorzunehmen.
 § 7. Für jedes Vorhaben ist jene Variante zu wählen, welche Wirtschaftlichbei gegebener Zielsetzung die wirtschaftlich günstigste Lösung keit
 gewährleistet.
-1. 1. 14 - 83
+1. 1. 15 - 87
 
 43
 
@@ -2046,7 +2046,7 @@ oder für die Vergleichbarkeit von Rechnungen erforderlich sind.
 § 23. Die Investitionsrechnung enthält jene Finanzvorfälle, Investitionsdie bedeutende eigene oder subventionierte Vermögenswerte mit rechnung
 mehrjähriger Nutzungsdauer schaffen.
 
-1. 1. 14 - 83
+1. 1. 15 - 87
 
 45
 
@@ -2121,7 +2121,7 @@ Vorschriften den externen Voranschlag betreffen.
 Gesetzes
 rungsbeschlusses des Kantonsrates folgenden Tag in Kraft2.
 
-1. 1. 14 - 83
+1. 1. 15 - 87
 
 47
 
@@ -2131,7 +2131,7 @@ Gemeindegesetz (GG)
 
 Anhang:
 Verzeichnis der Gemeinden des Kantons Zürich
-Stand 1. Januar 2014
+Stand 1. Januar 2015
 
 Die politischen Gemeinden19
 
@@ -2224,7 +2224,6 @@ Lindau
 Pfäffikon
 Russikon
 
-Sternenberg
 Weisslingen
 Wila
 Wildberg
@@ -2262,7 +2261,7 @@ Unterstammheim
 Volken
 Waltalingen
 
-Bezirk Pfäffikon
+Bezirk Pfäffikon74
 Bauma
 Fehraltorf
 Hittnau
@@ -2285,7 +2284,7 @@ Dachsen
 Dorf
 Feuerthalen
 
-1. 1. 14 - 83
+1. 1. 15 - 87
 
 49
 
@@ -2395,7 +2394,6 @@ Bezirk Affoltern
 Aeugst a. A.
 Affoltern a. A.
 Bonstetten
-Knonau
 Maschwanden
 Mettmenstetten
 Obfelden
@@ -2405,11 +2403,12 @@ Wettswil a. A.
 Affoltern a. A.Aeugst a. A.
 Bonstetten
 Hausen a. A.
-Mettmenstetten
+KnonauMaschwandenMettmenstetten
 ObfeldenOttenbach
 
 Hausen a. A.
 Kappel a. A.
+Knonau
 Rifferswil
 Stallikon
 
@@ -2417,6 +2416,7 @@ Hedingen
 
 Wädenswil
 
+Hütten
 Schönenberg
 Wädenswil
 
@@ -2431,9 +2431,8 @@ Rüschlikon
 Thalwil
 
 Bezirk Horgen
-Hütten
 
-1. 1. 14 - 83
+1. 1. 15 - 87
 
 51
 
@@ -2458,8 +2457,6 @@ Schulgemeinden
 
 Bezirk Meilen
 Küsnacht
-Stäfa
-Zumikon
 
 Erlenbach
 Herrliberg
@@ -2467,29 +2464,29 @@ Hombrechtikon
 Männedorf
 Meilen
 Oetwil a. S.
+Stäfa
 Uetikon a. S.
 Zollikon
+Zumikon
 
 Bezirk Hinwil
-Rüti
-Wetzikon
-
-Rüti
 WetzikonSeegräben
 
 Bubikon
-Fischenthal
 Gossau
 Grüningen
 Hinwil
+Rüti
 
 Seegräben
+Wetzikon
 
 Bäretswil
 Dürnten
+Fischenthal
 Wald
 
-Schwerzenbach Dübendorf
+Schwerzenbach DübendorfSchwerzenbach
 NänikonGreifensee
 Uster
 
@@ -2524,7 +2521,6 @@ Oberstufenschule)
 Wila
 
 Hittnau
-Sternenberg
 
 Mit der politischen
 Gemeinde
@@ -2547,18 +2543,16 @@ Pfäffikon
 Russikon
 Weisslingen
 
-Bezirk Winterthur73
+Bezirk Winterthur
 Dägerlen
 Elgg
 Ellikon a. d. Th.
 Elsau
-Hettlingen
 Hofstetten
-Rickenbach
 Schlatt
 Turbenthal
 
-1. 1. 14 - 83
+1. 1. 15 - 87
 
 Elgg
 Elsau-Schlatt
@@ -2571,6 +2565,8 @@ Wiesendangen
 Altikon
 Dinhard
 Hagenbuch
+Hettlingen
+Rickenbach
 Seuzach
 
 Brütten
@@ -2601,11 +2597,7 @@ Bezirk Andelfingen
 Adlikon
 Andelfingen
 Benken
-Berg a. I.
-Buch a. I.
 Dachsen
-Dorf
-Flaach
 Flurlingen
 Humlikon
 LaufenUhwiesen
@@ -2613,15 +2605,13 @@ Marthalen
 Ossingen
 Trüllikon
 Truttikon
-Volken
 
 Andelfingen
 Feuerthalen
-Flaachtal
+Kreis Uhwiesen Flaachtal
+Marthalen
 Stammertal
-Kreis Uhwiesen
-MarthalenBenkenRheinauTrüllikon
-Ossingen
+OssingenTruttikon
 
 54
 
@@ -2658,7 +2648,6 @@ Embrach
 
 Dietlikon
 Eglisau
-Glattfelden
 RorbasFreiensteinTeufen
 Unteres
 Rafzerfeld
@@ -2669,15 +2658,16 @@ Embrach
 Lufingen
 
 Bassersdorf
+Glattfelden
 Kloten
 Nürensdorf
 Opfikon
 Rafz
 
 Dielsdorf
-NiederhasliNiederglatt
+NiederhasliNiederglattHofstetten
 Otelfingen
-Regensdorf
+RegensdorfBuchsDällikon
 RümlangOberglatt
 Stadel
 
@@ -2685,6 +2675,7 @@ Wehntal
 
 Dällikon
 Niederhasli
+Oberglatt
 Otelfingen
 
 Bezirk Bülach
@@ -2702,7 +2693,6 @@ DänikonHüttikon
 Dielsdorf
 Neerach
 Niederglatt
-Oberglatt
 Regensberg
 Regensdorf
 Rümlang
@@ -2710,7 +2700,7 @@ Stadel
 Steinmaur
 Weiach
 
-1. 1. 14 - 83
+1. 1. 15 - 87
 
 55
 
@@ -2789,7 +2779,7 @@ nummerieren.
 3 Die Pflichten nach Abs. 1 gelten auch für die Bewohner von Wohnungen.
 § 3. Die Verletzung von Pflichten gemäss § 2 Abs. 1 und 3 wird Strafmit Busse bestraft. In leichten Fällen kann ein Verweis erteilt werden. bestimmung
 
-1. 1. 14 - 83
+1. 1. 15 - 87
 
 57
 
@@ -2889,7 +2879,7 @@ seit 1. Januar 2002 (OS 57, 93).
 49 Eingefügt durch G über die politischen Rechte vom 17. November 2003
 (OS 59, 69; ABl 2002, 1507). In Kraft seit 1. Januar 2005 (OS 59, 194).
 
-1. 1. 14 - 83
+1. 1. 15 - 87
 
 59
 
@@ -2956,7 +2946,8 @@ vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
 72 Aufgehoben durch Gesetz über die politischen Rechte vom 23. April 2012 (OS
 68, 133; ABl 2011, 3157). In Kraft seit 1. Mai 2013.
 73 Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
+74 Die Gemeinde Sternenberg wurde nach dem Zusammenschluss mit der Gemeinde Bauma auf 1. Januar 2015 aus der Liste entfernt.
 
-1. 1. 14 - 83
+1. 1. 15 - 87
 
 61
