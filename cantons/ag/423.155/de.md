@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.155"
 title: "Verordnung über die Handelsmittelschule"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/5645/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/5647/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1490"
 format: "pdf"
 ---
@@ -13,12 +13,13 @@ format: "pdf"
 
 Verordnung
 über die Handelsmittelschule (V HMS)
-Vom 19. Mai 2010 (Stand 1. Januar 2012)
+Vom 19. Mai 2010 (Stand 1. Januar 2014)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 24 Abs. 2 des Gesetzes über die Berufs- und Weiterbildung (GBW)
-vom 6. März 2007 1), die §§ 12 und 17 des Dekrets über die Mittelschulen (Mittelschuldekret) vom 20. Oktober 2009 2) sowie die Art. 14 Abs. 3, 23 Abs. 3, 24 Abs.
-2, 25 Abs. 1, 30 Abs. 3 und 35 Abs. 2 der Verordnung über die Berufsmaturität (Berufsmaturitätsverordnung) vom 30. November 1998 3),
+vom 6. März 2007 1), die §§ 12 und 17 des Dekrets über die Mittelschulen (Mittelschuldekret) vom 20. Oktober 2009 2) sowie die Art. 14 Abs. 3, 23 Abs. 3, 24
+Abs. 2, 25 Abs. 1, 30 Abs. 3 und 35 Abs. 2 der Verordnung über die Berufsmaturität
+(Berufsmaturitätsverordnung) vom 30. November 1998 3),
 beschliesst:
 
 1. Allgemeines
@@ -29,7 +30,6 @@ Diese Verordnung regelt die Beurteilungen, die Promotionsentscheide, das Qualifi
 Gymnasium.
 § 2
 Beurteilung
-1
 Die Beurteilung der Schülerinnen und Schüler erfolgt lehrplanbezogen und umfasst
 alle Leistungskomponenten.
 2
@@ -37,6 +37,8 @@ Das Ergebnis der Beurteilung wird in jedem Fach mit einer ganzen oder halben
 Note ausgedrückt. 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenügende Leistungen.
 3
 Die Fachlehrpersonen nehmen die Beurteilungen vor.
+1
+
 1)
 2)
 3)
@@ -51,6 +53,17 @@ AGS 2010 S. 156
 1
 
 423.155
+§ 2a * Nachteilsausgleich
+Schülerinnen und Schüler mit Behinderungen, bei denen die damit verbundenen
+Funktionsstörungen ärztlich beziehungsweise fachpsychologisch nachgewiesen sind,
+haben Anspruch auf einen angemessenen Nachteilsausgleich.
+2
+Die betreffenden Nachweise sind rechtzeitig vor Inanspruchnahme des Nachteilsausgleichs im Hinblick auf Promotionsentscheide und Prüfungen zu erbringen.
+3
+Über Art und Umfang der Massnahmen zum Nachteilsausgleich entscheidet im
+Rahmen von § 2 die Schulleitung.
+1
+
 2. Promotionsentscheide und Zwischenbeurteilung
 § 3
 Promotionsentscheide
@@ -68,15 +81,24 @@ Die Promotionskonferenz setzt die Noten fest und trifft die Promotionsentscheide
 Promotionsfächer
 1
 Promotionsfächer in der 1. Klasse sind:
-Deutsch, Französisch beziehungsweise Italienisch, Englisch, Geschichte und Staatslehre, Volkswirtschaft/Betriebswirtschaft/Recht, Mathematik, Finanz- und Rechnungswesen, Wirtschaftsgeografie, Naturwissenschaften, Information/Kommunikation/Administration (IKA) und Sport.
+Deutsch, Französisch beziehungsweise Italienisch, Englisch, Geschichte und Staatslehre, Volkswirtschaft/Betriebswirtschaft/Recht, Mathematik, Finanz- und
+Rechnungswesen,
+Wirtschaftsgeografie,
+Naturwissenschaften,
+Information/Kommunikation/Administration (IKA) und Sport.
 2
 Promotionsfächer in der 2. Klasse sind:
 a)
 Deutsch, Französisch beziehungsweise Italienisch, Englisch, Geschichte und
-Staatslehre, Volkswirtschaft/Betriebswirtschaft/Recht, Mathematik, Finanzund Rechnungswesen, Information/Kommunikation/Administration, Projektunterricht/Interdisziplinäre Projektarbeit (IDAP) und Sport, sowie
+Staatslehre, Volkswirtschaft/Betriebswirtschaft/ Recht, Mathematik, Finanzund Rechnungswesen, Information/ Kommunikation/Administration, Projektunterricht/Interdisziplinäre Projektarbeit (IDAP) und Sport, sowie
 b)
 entweder das Ergänzungsfach Wirtschaftsgeografie, Naturwissenschaften oder
 Italienisch beziehungsweise Spanisch. Wenn mehr als ein Ergänzungsfach belegt wird, zählt dasjenige mit der besten Note.
+
+2
+
+423.155
+
 § 5
 Definitive Aufnahme, Beförderung
 Schülerinnen und Schüler werden nach der allfälligen Probezeit, welche bis zum
@@ -95,9 +117,6 @@ befördert werden, wenn ihnen für das Erreichen der Lernziele der entsprechende
 Klasse eine günstige Prognose gestellt werden kann.
 1
 
-2
-
-423.155
 § 6
 Nichtbeförderung
 1
@@ -107,11 +126,10 @@ erfüllt, wird nicht befördert.
 Eine freiwillige Repetition gilt als Nichtbeförderung.
 § 7
 Entlassung
+1
 Wer am Ende der Probezeit oder nach bereits einmal erfolgter Nichtbeförderung
 die Voraussetzungen gemäss § 5 nicht beziehungsweise wieder nicht erfüllt, wird
 aus der Schule entlassen.
-1
-
 § 8
 Zeugnis
 1
@@ -121,32 +139,31 @@ Das Zeugnis enthält die Noten sämtlicher Fächer, an den Promotionsterminen de
 Promotionsentscheid und in den Fällen von § 5 Abs. 2 eine zusätzliche Begründung.
 § 9
 Zwischenbeurteilung
+1
 Die Zwischenbeurteilung ist eine Standortbestimmung. Sie wird jeweils am Ende
 des 1. Semesters vorgenommen.
 2
 Die Promotionskonferenz nimmt die Zwischenbeurteilungen vor.
-1
-
 § 10
 Gespräch
+1
 Ergibt die Zwischenbeurteilung eine für den weiteren Ausbildungsverlauf ungünstige Prognose, so führt die zuständige Abteilungslehrperson mit der Schülerin oder
 dem Schüler ein Gespräch zur Klärung der Gründe und über die allenfalls zu treffenden Massnahmen.
+3
 
-1
-
+423.155
 § 11 *
 
 …
 
-3
-
-423.155
 3. Eidgenössisches Fähigkeitszeugnis Kauffrau beziehungsweise
 Kaufmann erweiterte Grundbildung (E-Profil)
 § 12
 Qualifikationsverfahren
 1
-Das Qualifikationsverfahren zur Erlangung des eidgenössischen Fähigkeitszeugnisses Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung (EProfil) richtet sich nach den massgebenden Bestimmungen des Bundes und der Verordnung über die Berufs- und Weiterbildung (VBW) vom 7. November 2007 1).
+Das Qualifikationsverfahren zur Erlangung des eidgenössischen Fähigkeitszeugnisses Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil)
+richtet sich nach den massgebenden Bestimmungen des Bundes und der Verordnung
+über die Berufs- und Weiterbildung (VBW) vom 7. November 2007 1).
 
 4. Berufsmaturität
 4.1. Schulische Prüfung
@@ -186,8 +203,10 @@ SAR 422.211
 
 § 16
 Art und Dauer der Prüfungen
-1
 Die Fächer werden folgendermassen geprüft:
+
+1
+
 Fach
 
 Art
@@ -206,39 +225,35 @@ Mündlich
 
 15 Minuten
 
-Französisch beziehungsweise Italienisch
+Französisch beziehungsweise
+Italienisch
 
 Schriftlich
 
 90 Minuten
 
-Französisch beziehungsweise Italienisch
+Französisch beziehungsweise
+Italienisch
 
-Mündlich (mit Hörverständnis)
-
-40 Minuten
+Mündlich (mit Hörverständnis) 40 Minuten
 
 Englisch
 
 Schriftlich
 
-90 Minuten
-
 Englisch
 
-Mündlich (mit Hörverständnis)
+Mündlich (mit Hörverständnis) 40 Minuten
 
-40 Minuten
+Geschichte und Staatslehre
 
-Geschichte und Staatsleh- Mündlich
-re
+Mündlich
 
 20 Minuten
 
-Volkswirtschaft/Betriebswirtschaft/
-Recht (VBR)
-
 Schriftlich
+Volkswirtschaft/Betriebswirtschaft/Recht
+(VBR)
 
 120 Minuten
 
@@ -254,6 +269,8 @@ Schriftlich
 
 180 Minuten
 
+90 Minuten
+
 § 17
 Fremdsprachen
 1
@@ -262,18 +279,16 @@ Bei Fremdsprachen können anstelle der Schulprüfungen die Ergebnisse von intern
 Prüfungsnoten
 Die Ergebnisse der einzelnen Prüfungen sind in ganzen und halben Noten auszudrücken. 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenügende
 Leistungen.
+2
+Werden schriftliche und mündliche Noten gesetzt, entspricht die Prüfungsnote dem
+ungerundeten Mittel der beiden Noten.
 1
 
 5
 
 423.155
-2
-
-Werden schriftliche und mündliche Noten gesetzt, entspricht die Prüfungsnote dem
-ungerundeten Mittel der beiden Noten.
 § 19
 Verstösse gegen die Prüfungsordnung
-1
 Bei nachgewiesenen unredlichen Handlungen wird die ganze schulische Prüfung
 auf Antrag der Prüfungsleitung durch das Departement Bildung, Kultur und Sport
 für ungültig und nicht bestanden erklärt. Die Kandidatinnen und Kandidaten sind
@@ -286,12 +301,13 @@ hat.
 3
 Auf Gesuch hin kann das letzte Schuljahr wiederholt werden. In diesem Fall zählen
 die Zeugnisnoten des Wiederholungsjahrs für die schulische Prüfung.
+1
+
 § 20
 Prüfungsorganisation
+1
 Für die Organisation und Durchführung der schulischen Prüfung ist die von der
 jeweiligen Schule beauftragte Prüfungsleitung zuständig.
-
-1
 
 4.2. Berufsmaturitätsabschluss und Berufsmaturitätszeugnis
 § 21
@@ -321,10 +337,11 @@ SAR 423.121
 423.155
 § 23
 Notengebung und Antrag
-1
 Der Notenkonvent gemäss § 17 der Verordnung über die Berufsmaturität an Berufsmittelschulen (V Berufsmaturität BMS) vom 7. November 2007 1) setzt die
 Fachnoten fest und stellt dem Departement Bildung, Kultur und Sport Antrag auf
 Bestehen beziehungsweise Nichtbestehen des Berufsmaturitätsabschlusses.
+1
+
 § 24
 Bestehensnorm
 1
@@ -341,13 +358,12 @@ Die Gesamtnote ist der Durchschnitt aus allen Fachnoten der Prüfungsfächer und
 der Fächer ohne schulische Prüfung. Sie wird auf eine Dezimalstelle gerundet.
 § 25
 Entscheid Berufsmaturiätsabschluss
+1
 Das Departement Bildung, Kultur und Sport entscheidet über das Bestehen des
 Berufsmaturitätsabschlusses.
-
-1
-
 § 26
 Wiederholung bei Nichtbestehen, Dispensation
+1
 Wer den Berufsmaturitätsabschluss nicht bestanden hat, erhält das eidgenössische
 Fähigkeitszeugnis Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung
 (E-Profil), sofern die Bedingungen für dessen Erwerb am Ende des Lehrgangs erfüllt
@@ -363,7 +379,6 @@ Wer weder die Bedingungen für das Bestehen des Berufsmaturitätsabschlusses
 noch diejenigen für den Erwerb des eidgenössischen Fähigkeitszeugnisses Kauffrau
 beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil) erfüllt, muss das
 letzte Schuljahr vor einem zweiten Versuch wiederholen.
-1
 
 1)
 
@@ -374,7 +389,6 @@ SAR 422.251
 423.155
 § 27
 Ersatzprüfung
-1
 Wer die Bedingungen für das Bestehen des Berufsmaturitätsabschlusses erfüllt,
 nicht aber diejenigen für den Erwerb des eidgenössischen Fähigkeitszeugnisses
 Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil), kann eine
@@ -382,15 +396,16 @@ Ersatzprüfung für alle ungenügenden Fächer des E-Profils absolvieren. Die Er
 nächsten ordentlichen Prüfungsperiode abgelegt werden.
 2
 Es zählen lediglich die Noten der Ersatzprüfung ohne Berücksichtigung der Vorschlagsnoten.
-§ 28
-Erlangung des Berufsmaturitätszeugnisses
-Das eidgenössische Berufsmaturitätszeugnis erhält, wer den Berufsmaturitätsabschluss bestanden hat und das eidgenössische Fähigkeitszeugnis Kauffrau
-beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil) besitzt.
-
 1
 
+§ 28
+Erlangung des Berufsmaturitätszeugnisses
+1
+Das eidgenössische Berufsmaturitätszeugnis erhält, wer den Berufsmaturitätsabschluss bestanden hat und das eidgenössische Fähigkeitszeugnis Kauffrau
+beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil) besitzt.
 § 29
 Berufsmaturitätszeugnis
+1
 Das Berufsmaturitätszeugnis enthält
 a)
 die Überschrift «Kanton Aargau» und die Bezeichnung der Schule,
@@ -417,8 +432,6 @@ die Unterschrift der Vorsteherin beziehungsweise des Vorstehers des Departements
 k)
 einen Vermerk betreffend die Anerkennung des Berufsmaturitätszeugnisses
 durch den Bund.
-
-1
 
 5. Übergangs- und Schlussbestimmungen
 § 30
@@ -466,6 +479,7 @@ Beschluss
 11.05.2011
 02.11.2011
 02.11.2011
+25.09.2013
 
 10
 
@@ -476,6 +490,7 @@ Inkrafttreten
 01.08.2011
 01.01.2012
 01.01.2012
+01.01.2014
 
 Element
 § 11
@@ -484,6 +499,7 @@ Element
 § 30 Abs. 3
 § 30 Abs. 1
 § 30 Abs. 2
+§ 2a
 
 Änderung
 aufgehoben
@@ -492,6 +508,7 @@ geändert
 eingefügt
 geändert
 geändert
+eingefügt
 
 AGS Fundstelle
 AGS 2011/3-32
@@ -500,11 +517,13 @@ AGS 2011/3-32
 AGS 2011/3-32
 AGS 2011/6-18
 AGS 2011/6-18
+AGS 2013/7-16
 
 423.155
 
 Änderungstabelle - Nach Paragraph
 Element
+§ 2a
 § 11
 § 30 Abs. 1
 § 30 Abs. 1
@@ -513,6 +532,7 @@ Element
 § 30 Abs. 3
 
 Beschluss
+25.09.2013
 11.05.2011
 11.05.2011
 02.11.2011
@@ -521,6 +541,7 @@ Beschluss
 11.05.2011
 
 Inkrafttreten
+01.01.2014
 01.08.2011
 01.08.2011
 01.01.2012
@@ -529,6 +550,7 @@ Inkrafttreten
 01.08.2011
 
 Änderung
+eingefügt
 aufgehoben
 geändert
 geändert
@@ -537,6 +559,7 @@ geändert
 eingefügt
 
 AGS Fundstelle
+AGS 2013/7-16
 AGS 2011/3-32
 AGS 2011/3-32
 AGS 2011/6-18
