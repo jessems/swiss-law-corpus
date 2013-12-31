@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "822.411"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Familienzulagen"
 lang: "de"
-version: "2013-07-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/822.411/versions/820/show_as_json"
+version: "2014-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/822.411/versions/821/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1861"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Einführungsgesetz zum Bundesgesetz über die Familienzulagen
 
 (V zum FamZG)
 
-vom 16.12.2008 (Stand 01.07.2013)
+vom 16.12.2008 (Stand 01.01.2014)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -107,7 +107,7 @@ verordnet:
 
 ###### Art. 14 Beitragssätze (Art. 6 Abs. 3 EG zum FamZG)
 
-<sup>1</sup> Der Beitragssatz beträgt 1.4 Prozent für Arbeitgebende und 1.7 Prozent für Selbständigerwerbende. \*
+<sup>1</sup> Der Beitragssatz beträgt für Arbeitgebende und für Selbständigerwerbende je 1.6 Prozent. \*
 
 ###### Art. 15 Nichterwerbstätige (Art. 8 Abs. 1 und 3 EG zum FamZG) \*
 
@@ -160,6 +160,7 @@ Lf. Nr. / Abl. 1099
 |---|---|---|---|---|
 | 16.12.2008 | 01.01.2009 | Erlass | Erstfassung | 1099 |
 | 29.06.2010 | 01.01.2011 | Art. 14 Abs. 1 | geändert | 1163 / 2010, S. 837 |
+| 18.06.2013 | 01.01.2014 | Art. 14 Abs. 1 | geändert | 1256 / 2013, 472 |
 | 18.06.2013 | 01.07.2013 | Art. 15 | Titel geändert | 1256 / 2013, 472 |
 | 18.06.2013 | 01.07.2013 | Art. 15 Abs. 2 | eingefügt | 1256 / 2013, 472 |
 
@@ -169,6 +170,7 @@ Lf. Nr. / Abl. 1099
 |---|---|---|---|---|
 | Erlass | 16.12.2008 | 01.01.2009 | Erstfassung | 1099 |
 | Art. 14 Abs. 1 | 29.06.2010 | 01.01.2011 | geändert | 1163 / 2010, S. 837 |
+| Art. 14 Abs. 1 | 18.06.2013 | 01.01.2014 | geändert | 1256 / 2013, 472 |
 | Art. 15 | 18.06.2013 | 01.07.2013 | Titel geändert | 1256 / 2013, 472 |
 | Art. 15 Abs. 2 | 18.06.2013 | 01.07.2013 | eingefügt | 1256 / 2013, 472 |
 
