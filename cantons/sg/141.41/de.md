@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.41"
 title: "Ermächtigungsverordnung"
 lang: "de"
-version: "2013-11-01"
-source: "https://www.lexfind.ch/tolv/79337/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/79348/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15975"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.41
 
 Ermächtigungsverordnung
-vom 4. Januar 2011 (Stand 1. November 2013)
+vom 4. Januar 2011 (Stand 1. Januar 2014)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -26,9 +26,9 @@ Handeln im Namen der Staatskanzlei, des Departementes oder einer
 anderen Dienststelle
 a) Grundsatz
 
+Mitarbeiterinnen und Mitarbeiter handeln im Namen der Staatskanzlei, des Departementes oder einer anderen Dienststelle, soweit sie nach dem Anhang zu diesem Erlass dazu ermächtigt sind.
 1
 
-Mitarbeiterinnen und Mitarbeiter handeln im Namen der Staatskanzlei, des Departementes oder einer anderen Dienststelle, soweit sie nach dem Anhang zu diesem Erlass dazu ermächtigt sind.
 2
 
 Vorbehalten bleibt die besondere Ermächtigung in weiteren Erlassen.
@@ -38,15 +38,14 @@ Art. 2
 b) Verwaltungsrechtspflege
 1. Leiterin oder Leiter des Rechtsdienstes
 
-1
-
 Die Leiterin oder der Leiter des Rechtsdienstes:
 a) handelt für das Departement:
-1. wenn dieses die Regierung in Verwaltungsverfahren und in Verfahren
-der Verwaltungsrechtspflege vertritt;
+1. wenn dieses die Regierung in Verwaltungsverfahren und in Verfahren der
+Verwaltungsrechtspflege vertritt;
 2. wenn Verfügungen oder Entscheide des Departementes angefochten werden;
 b) schreibt Verfahren nach Art. 57 und Art. 96 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 19653 ab, wenn Kosten zu erheben oder zu
 verlegen sind;
+1
 
 1
 2
@@ -70,10 +69,8 @@ Art. 3
 
 2. Sachbearbeiterin oder Sachbearbeiter
 
-1
-
-Die Sachbearbeiterin oder der Sachbearbeiter trifft verfahrensleitende Anordnungen nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965
-(VRP)7, insbesondere:
+Die Sachbearbeiterin oder der Sachbearbeiter trifft verfahrensleitende Anordnungen nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965 (VRP)7,
+insbesondere:
 a) Ermittlung des Sachverhalts und Erhebung der Beweise nach Art. 12 VRP;
 b) Fristansetzung nach Art. 17 Abs. 1, Art. 48 Abs. 2 und Art. 50 Abs. 2 VRP;
 c) Einladung zur Vernehmlassung nach Art. 15 Abs. 1 und Art. 53 Abs. 1 VRP;
@@ -81,22 +78,23 @@ d) Erhebung eines Kostenvorschusses nach Art. 96 Abs. 1 VRP;
 e) Sistierung des Verfahrens und Aufhebung der Sistierung;
 f) Abschreibung nach Art. 57 und Art. 96 Abs. 2 VRP, soweit nicht die Leiterin
 oder der Leiter des Rechtsdienstes zuständig ist.
+1
+
 Art. 4
 
 c) Bescheinigung über Rechtsmittel
 
-1
-
 Das Generalsekretariat bescheinigt, ob beim Departement Verfügungen oder
 Entscheide der Vorinstanz angefochten wurden.
+1
+
+Die Staatskanzlei bescheinigt, ob bei der Regierung Verfügungen oder Entscheide
+der Vorinstanz angefochten wurden.
 2
 
-Die Staatskanzlei bescheinigt, ob bei der Regierung Verfügungen oder Entscheide der Vorinstanz angefochten wurden.
 Art. 5
 
 Verfügungen im öffentlichen Beschaffungswesen
-
-1
 
 Soweit nach dem Anhang zu diesem Erlass nicht andere Mitarbeiterinnen oder
 Mitarbeiter dazu ermächtigt sind, erlässt die Amtsleiterin oder der Amtsleiter für
@@ -104,6 +102,8 @@ das Departement Verfügungen nach der Verordnung über das öffentliche Beschaff
 a) Verzeichnisse über geeignete Anbieter;
 b) Ausschreibung, Auswahl und Ausschluss von Anbieterinnen und Anbietern;
 c) den Abbruch des Verfahrens.
+1
+
 4
 5
 6
@@ -123,9 +123,9 @@ Art. 6
 
 Vermittlungsvorstand
 
+Die Sachbearbeiterin oder der Sachbearbeiter vertritt das Departement am Vermittlungsvorstand in Verfahren nach dem Verantwortlichkeitsgesetz vom 7. Dezember 1959.9
 1
 
-Die Sachbearbeiterin oder der Sachbearbeiter vertritt das Departement am Vermittlungsvorstand in Verfahren nach dem Verantwortlichkeitsgesetz vom 7. Dezember 1959.9
 Art. 7
 1
 
@@ -153,30 +153,66 @@ nGS 45–2 (sGS 141.41).
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Anhang 2
+Anhang 3
+Anhang 7
 
 Änderungstyp
 Grunderlass
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
 46–2
+2014-020
+2013-001
+2013-016
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 04.01.2011
+03.12.2013
+11.06.2013
+08.10.2013
+
+Vollzugsbeginn
 01.02.2011
+01.01.2014
+01.07.2013
+01.11.2013
+
+Änderungstyp
+Grunderlass
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+
+nGS-Fundstelle
+46–2
+2013-001
+2013-016
+2014-020
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
+Erlassdatum
 04.01.2011
-01.02.2011
-Erlass
+11.06.2013
+08.10.2013
+03.12.2013
 
 4
 
-Änderungstyp
-Grunderlass
+Vollzugsbeginn
+01.02.2011
+01.07.2013
+01.11.2013
+01.01.2014
 
-nGS-Fundstelle
-46–2
+Bestimmung
+Erlass
+Anhang 3
+Anhang 7
+Anhang 2
 
 141.41
 Anhang
@@ -776,9 +812,10 @@ Bundesgesetzes
 der Reisenden
 
 Leiterin oder
-Leiter und Sachbearbeiterin oder
-Sachbearbeiter der
-Abteilung Ausländer / Gewerbe
+Leiter und
+Sachbearbeiterin
+oder Sachbearbeiter des Bereichs
+Support
 
 9	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
 Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
@@ -786,8 +823,8 @@ Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
 Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
 11	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
 Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
-12	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
-Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
+12	Geändert durch Art. 3 der Verordnung zur Bundesgesetzgebung über Risikoaktivitäten vom
+3. Dezember 2013, nGS 2014-020 (sGS 559.11).
 
 141.41
 Angelegenheit
@@ -820,9 +857,12 @@ gebung über den
 Konsumkredit
 
 Leiterin oder
-Leiter der Hauptabteilung Arbeitsbedingungen und
-Leiterin oder Leiter
-der Abteilung Ausländer / Gewerbe
+Leiter der
+Hauptabteilung
+Zentrale Dienste
+und Leiterin oder
+Leiter des Bereichs
+Support
 
 VD.B.01.07 14 Amt für
 Wirtschaft
@@ -874,12 +914,35 @@ Leiter und Sachbearbeiterin oder
 Sachbearbeiter
 der Abteilung Ausländer / Gewerbe
 
-13	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
-Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
+VD.B.01.09 16 Amt für
+Wirtschaft
+und Arbeit
+
+Erteilen und Entzug
+von Bewilligungen
+für die Ausübung
+bewilligungspflichtiger Aktivitäten
+
+Art. 3 bis 7 und 10
+des Bundesgesetzes
+über das Bergführerwesen und
+Anbieten weiterer
+Risikoaktivitäten
+
+Leiterin oder
+Leiter und
+Sachbearbeiterin
+oder Sachbearbeiter des Bereichs
+Support
+
+13	Geändert durch Art. 3 der Verordnung zur Bundesgesetzgebung über Risikoaktivitäten vom
+3. Dezember 2013, nGS 2014-020 (sGS 559.11).
 14	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
 Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
 15	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
 Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
+16	Eingefügt durch Art. 3 der Verordnung zur Bundesgesetzgebung über Risikoaktivitäten vom
+3. Dezember 2013, nGS 2014-020 (sGS 559.11).
 
 141.41
 Angelegenheit
@@ -888,7 +951,7 @@ Nr.
 Zuständige
 Dienststelle
 
-VD.B.02.01 16 Amt für
+VD.B.02.01 17 Amt für
 Wirtschaft
 und Arbeit
 (als kantonale
@@ -942,7 +1005,7 @@ Leiter und Mitarbeiterin oder
 Mitarbeiter des
 Rechtsdienstes
 
-16	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
+17	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
 Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
 
 141.41
@@ -960,7 +1023,7 @@ Umschreibung
 
 Grundlage
 
-VD.B.02.02 17 Amt für
+VD.B.02.02 18 Amt für
 Wirtschaft
 und Arbeit
 (als kantonale
@@ -983,7 +1046,7 @@ Leiterin oder Leiter
 des Rechtsdienstes:
 kollektiv zu zweien
 
-VD.B.02.03 18 Amt für
+VD.B.02.03 19 Amt für
 Wirtschaft
 und Arbeit
 
@@ -1084,9 +1147,9 @@ Leiterin oder
 Leiter der
 Abteilung Vollzug
 
-17	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
-Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
 18	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
+Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
+19	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
 Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
 
 141.41
