@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10"
 title: "Loi sur l’instruction publique"
 lang: "fr"
-version: "2013-06-22"
-source: "https://www.lexfind.ch/tolv/174460/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/174462/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31331"
 format: "pdf"
 ---
@@ -111,7 +111,7 @@ perturber l’enseignement.
 5 Les enseignants veillent à leur formation continue.
 Dépenses
 
-6 Les dépenses affectées au recyclage et à la formation continue des enseignants figurent au budget de l’Etat.
+6 Les dépenses affectées au recyclage et à la formation continue des enseignants sont prises en charge par l'Etat. (137)
 Art. 7 (132) Degrés d'enseignement
 1 L’instruction publique comprend :
 a) le degré primaire, composé du cycle élémentaire et du cycle moyen;
@@ -415,7 +415,7 @@ d) résiliation des rapports de service pour suppression d’emploi et pour inva
 droit d’être entendu avant toute décision.
 4 L’article 86A de la loi sur l’administration des communes, du 13 avril 1984, est applicable par analogie aux recours contre les décisions relatives au personnel du groupement. (89)
 Art. 33(82) Participation financière de l’Etat et des communes
-1 Un montant annuel est inscrit au budget de l’instruction publique au titre de participation financière aux frais d’animation et de fonctionnement du groupement.
+1 Une subvention annuelle de fonctionnement est octroyée au titre de participation financière aux frais d'animation et de fonctionnement du groupement. (137)
 2 Cette participation se détermine sur la base du budget du groupement. Le budget comprend une contribution parentale, tenant compte de la situation sociale et économique des
 familles. Toutefois, aucun enfant ne doit être exclu des activités parascolaires en raison des ressources modestes de ses parents ou de son répondant ou sa répondante.
 3 Les contributions des communes sont réparties entre elles selon un principe de solidarité défini par le groupement.
@@ -796,7 +796,7 @@ mesure où la loi sur l’information du public, l’accès aux documents et la 
 4 L’article 33 de la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009, est réservé. (131)
 5 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2, du code pénal est le Conseil d’Etat, soit pour lui la conseillère ou le conseiller d’Etat
 chargé du département.
-Art 120B(109) Protection de la personnalité
+Art. 120B(109) Protection de la personnalité
 1 Il est veillé à la protection de la personnalité des fonctionnaires de l'instruction publique, notamment en matière de harcèlement psychologique et de harcèlement sexuel.
 2 Des mesures sont prises pour prévenir, constater et faire cesser toute atteinte à la personnalité.
 3 Les modalités sont fixées par règlement.
@@ -838,32 +838,12 @@ département. Le Conseil d'Etat peut déléguer la compétence de résilier les 
 département agissant d'entente avec l'office du personnel de l'Etat. Il peut autoriser la sous-délégation de cette compétence aux directions d’établissement scolaire agissant d'entente
 avec le service du personnel compétent du département.(109)
 3 Le contrat de remplacement cesse dès qu'il arrive à échéance; il est toutefois révocable en tout temps par les deux parties avec effet immédiat. (109)
-Art. 127 (134) Limite d’âge
-1 La limite d’âge est fixée :
-a) à 62 ans pour l’enseignement primaire;
-b) à 65 ans pour les directeurs et inspecteurs primaires de l’un ou l’autre sexe;
-c) à 65 ans pour l’enseignement secondaire.
-2 Les fonctionnaires qui ont atteint la limite d’âge peuvent rester en fonction jusqu’à la fin de l’année scolaire. Les enseignantes et enseignants de l'enseignement primaire dont le
-montant de la prestation de retraite de la caisse de prévoyance est inférieur à 60% du traitement assuré par la caisse de prévoyance peuvent demander à rester en fonction pour une
-année scolaire supplémentaire. Cette demande peut être renouvelée tant que l’objectif de 60% n’est pas atteint, mais au plus tard jusqu’à la limite d’âge de 65 ans.
-3 Pour le corps enseignant primaire, l'Etat de Genève verse une pension complémentaire, non remboursable, dès le mois où le membre du corps enseignant prend sa retraite, mais au
-plus tôt à 62 ans révolus, et jusqu'au moment où il atteint l'âge ordinaire donnant droit à une rente de l'AVS. Cette pension complémentaire est égale à la rente simple maximale de
-l'AVS. Toutefois, si l'enseignante ou l'enseignant a été mis préalablement au bénéfice des rentes complémentaires qui peuvent être versées dans le cadre du plan d'encouragement à
-la retraite anticipée (PLEND) en vertu de la loi instaurant des mesures d'encouragement à la retraite anticipée, du 15 décembre 1994, le montant cumulé des pensions
-complémentaires en vertu de la présente loi et du PLEND ne peut dépasser le montant qui serait versé à une enseignante ou un enseignant du secondaire dans le cadre du PLEND
-pour une situation analogue.
-4 Pour les enseignants du primaire en activité le 31 août 2002, qui disposaient sous l’ancien droit d'une pension de la CIA majorée, le droit à une pension complémentaire prévu par
-l’alinéa 3 est limité à 1 mois de rente maximale de l’AVS s’ils prennent leur retraite entre le 1er janvier et le 31 décembre 2014. Cette limite est relevée d’un mois chaque année
-subséquente, de sorte que le droit s’élève à 2 mois de rente maximale de l’AVS en cas de retraite entre le 1er janvier et le 31 décembre 2015, à 3 mois en cas de retraite entre le
-1 er janvier et le 31 décembre 2016, et ainsi de suite. En tout état de cause, le nombre de mois de rente maximale AVS payé à ce titre n’excédera pas le nombre de mois séparant la
-prise de la retraite effective de l’âge de 65 ans. En outre, si l'enseignant a été mis préalablement au bénéfice des rentes complémentaires qui peuvent être versées dans le cadre du
-plan d'encouragement à la retraite anticipée (PLEND) en vertu de la loi instaurant des mesures d'encouragement à la retraite anticipée, du 15 décembre 1994, le montant cumulé des
-pensions additionnelles en vertu du présent alinéa et du PLEND ne peut dépasser le montant qui serait versé à une enseignante ou un enseignant du secondaire dans le cadre du
-PLEND pour une situation analogue.
-5 La pension additionnelle est payable mensuellement.
-6 Un fonctionnaire qui occupe dans l’enseignement ou ailleurs diverses fonctions à limites d’âge différentes doit, sous réserve de l'alinéa 2, abandonner la ou les fonctions où la limite
+Art. 127 (138) Retraite
+1 La limite d’âge est fixée à 65 ans pour les enseignants.
+2 Les fonctionnaires qui ont atteint la limite d’âge peuvent rester en fonction jusqu’à la fin de l’année scolaire.
+3 Un fonctionnaire qui occupe dans l’enseignement ou ailleurs diverses fonctions à limites d’âge différentes doit, sous réserve de l’alinéa 2, abandonner la ou les fonctions où la limite
 est atteinte.
-7 S’il perd de ce fait plus du quart de son traitement total, il reçoit jusqu’à sa retraite définitive une compensation lui assurant les trois quarts de son traitement antérieur total.
+4 S’il perd de ce fait plus du quart de son traitement total, il reçoit jusqu’à sa retraite définitive une compensation lui assurant les trois quarts de son traitement antérieur total.
 Art. 127A(124)
 Afin de conserver la collaboration d'un membre de son personnel difficilement remplaçable à brève échéance, et avec son accord, le Conseil d'Etat peut autoriser, dans des cas
 exceptionnels, la cessation des rapports de service au-delà de l'âge limite, mais pas au-delà de 67 ans.
@@ -889,7 +869,6 @@ Art. 129A(109) Résiliation des rapports de service pour motif fondé
 d'Etat chargé du département agissant d'entente avec l'office du personnel de l'Etat. La décision est motivée.
 2 L'autorité compétente est tenue, préalablement à la résiliation, de proposer des mesures de développement et de réinsertion professionnels et de rechercher si un autre poste au sein
 del'administration cantonale correspond aux capacités de l'intéressé. Les modalités sont définies par règlement.
-
 3 Il y a motif fondé lorsque la continuation des rapports de service n'est plus compatible avec le bon fonctionnement de l'administration scolaire, soit notamment en raison de :
 a) l'insuffisance des prestations;
 b) l'inaptitude à remplir les exigences du poste;
@@ -909,6 +888,7 @@ c) prononcés par le Conseil d'Etat à l'encontre d'un membre du personnel ensei
 4° le transfert dans un autre emploi avec le traitement afférent à la nouvelle fonction, pour autant que le membre du personnel dispose des qualifications professionnelles et
 personnelles requises pour occuper le nouveau poste,
 5° la révocation, notamment en cas de violations incompatibles avec la mission éducative.
+
 2 Lorsqu'il prononce la révocation, le Conseil d'Etat peut stipuler que celle-ci déploie un effet immédiat si l'intérêt public le commande, en dérogation au délai de résiliation ordinaire de
 3 mois pour la fin d'un mois.
 Art. 130A(109) Procédure pour sanctions disciplinaires
@@ -970,7 +950,6 @@ Art. 135A(85) Pénurie
 Au cas où sévirait une pénurie d’institutrices et d’instituteurs, le Conseil d’Etat est autorisé à stabiliser dans leurs fonctions certaines catégories du personnel enseignant suppléant à des
 conditions et selon des modalités déterminées par un règlement.
 Art. 136 (71)
-
 Art. 137
 Le département peut utiliser comme remplaçants les fonctionnaires qui ne sont pas titulaires de classe.
 Art. 138
@@ -985,6 +964,7 @@ Les instituteurs ne peuvent, sans l’autorisation du Conseil d’Etat, remplir 
 
 Section 3 Direction des écoles
 Art. 143 (132) Direction générale
+
 La directrice générale ou le directeur général de l’enseignement primaire assure la direction générale des établissements scolaires primaires.
 Art. 144 (132) Direction d’établissement scolaire
 Dans chaque établissement, le département désigne une directrice ou un directeur.
@@ -1050,7 +1030,6 @@ La direction de chaque école est pourvue du personnel administratif nécessaire
 Titre VI(36) Dispositions finales et transitoires
 Chapitre I Clause abrogatoire
 Art. 164
-
 Toutes les dispositions contraires à la présente loi sont abrogées.
 
 Chapitre II Dispositions transitoires
@@ -1066,6 +1045,14 @@ fins d'études, du 18 février 1993, jusqu'à l'entrée en vigueur dans les dive
 la formation professionnelle, du 13 décembre 2002.
 Art. 167 (132) Disposition transitoire relative à la mise en œuvre de l’accord HarmoS et de la convention scolaire romande
 Le Conseil d’Etat fixe le calendrier de mise en œuvre du plan d’études romand de manière à ce qu’il soit entièrement entré en vigueur à la rentrée 2015 au plus tard.
+
+Art. 168 (138) Disposition transitoire relative à l’âge de la retraite pour l’enseignement primaire
+1 Les pensions complémentaires en cours de versement en faveur des enseignants du primaire à la retraite à la date de l’entrée en vigueur de l’article 127, alinéa 1, dans sa teneur
+issue de la loi 11308, du 20 décembre 2013, sont garanties et payées selon les termes de l’article 127, alinéas 2, 2e et 3 e phrases, 3, 4 et 5 dans sa teneur du 23 mars 2013. Il en est
+de même des pensions complémentaires différées en faveur d’enseignants du primaire au bénéfice de prestations du plan d’encouragement à la retraite anticipée (PLEND) à la date de
+l’entrée en vigueur de l’article 127, alinéa 1, dans sa teneur issue de la loi 11308, du 20 décembre 2013.
+2 Les prestations qui seront versées en vertu dudit article excluent le versement de prestations dues selon la loi sur la rente-pont AVS, du 3 octobre 2013, et notamment, selon l’article
+8A de cette dernière.
 
 RSG
 
@@ -1425,6 +1412,8 @@ a. : chap. II du titre II, 24, chap. III du titre II ( d. : chap. IV et VI du ti
 134. n.t. : 127; a. : 132
 135. n. : 7/3; n.t. : 7/1
 136. n.t. : rectification selon 7C/1, B 2 05 (20E, 54B/1)
+137. n.t. : 6A/6, 33/1
+138. n. : 168; n.t. : 127
 
 18.05.2010 18.05.2010
 02.07.2010 31.08.2010
@@ -1443,3 +1432,5 @@ a. : chap. II du titre II, 24, chap. III du titre II ( d. : chap. IV et VI du ti
 14.09.2012 23.03.2013
 26.04.2013 22.06.2013
 03.06.2013 03.06.2013
+04.10.2013 01.01.2014
+20.12.2013 01.01.2014
