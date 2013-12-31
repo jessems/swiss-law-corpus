@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997"
 title: "Ordinanza del 19 giugno 1995 concernente l'approvazione del tipo di veicoli stradali (OATV)"
 short: "OATV"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20130101-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di veicoli stradali
 741.511
 
 (OATV)
-del 19 giugno 1995 (Stato 1° gennaio 2013)
+del 19 giugno 1995 (Stato 1° gennaio 2014)
 
 Il Consiglio federale svizzero,
 visti gli articoli 12, 103, 104d capoverso 5 e 106 della legge federale del
@@ -141,7 +141,7 @@ Introdotta dal n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2
 Introdotta dal n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
 Introdotta dal n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
 
-Approvazione del tipo di veicoli stradali
+Approvazione del tipo di veicoli stradali. O
 
 741.511
 
@@ -279,7 +279,7 @@ Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 200
 Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
 Introdotto dal n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
 
-Approvazione del tipo di veicoli stradali
+Approvazione del tipo di veicoli stradali. O
 
 Art. 825
 
@@ -421,8 +421,8 @@ c.
 
 l’Ufficio federale ha accesso ai dati e ai risultati d’esame.
 
-Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 1° ott. 2000 (RU 2000
-2291).
+Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 1° ott. 2000
+(RU 2000 2291).
 Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
 Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 1° ott. 2000
 (RU 2000 2291).
@@ -431,7 +431,7 @@ Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 200
 Nuovo testo giusta il n. I dell’O del 2 set. 1998, in vigore dal 1° ott. 1998
 (RU 1998 2501).
 
-Approvazione del tipo di veicoli stradali
+Approvazione del tipo di veicoli stradali. O
 
 Art. 15
 
@@ -562,7 +562,7 @@ Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 200
 RS 741.41
 Per. abrogato dal n. I dell’O del 6 set. 2000, con effetto dal 1° ott. 2000 (RU 2000 2291).
 
-Approvazione del tipo di veicoli stradali
+Approvazione del tipo di veicoli stradali. O
 
 Art. 2152
 
@@ -691,7 +691,7 @@ Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° apr. 201
 Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010
 (RU 2009 5805).
 
-Approvazione del tipo di veicoli stradali
+Approvazione del tipo di veicoli stradali. O
 
 741.511
 
@@ -827,8 +827,7 @@ sicurezza, può ordinare un richiamo o, in casi gravi, un divieto di vendita.
 
 12
 
-Introdotto dal n. I dell’O del 2 set. 1998, in vigore dal 1° ott. 1998
-(RU 1998 2501).
+Introdotto dal n. I dell’O del 2 set. 1998, in vigore dal 1° ott. 1998 (RU 1998 2501).
 Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010
 (RU 2009 5805).
 Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010
@@ -836,7 +835,7 @@ Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° apr. 201
 Introdotto dal n. I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010 (RU 2009 5805).
 Introdotto dal n. I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010 (RU 2009 5805).
 
-Approvazione del tipo di veicoli stradali
+Approvazione del tipo di veicoli stradali. O
 
 741.511
 
@@ -880,24 +879,18 @@ L’Ufficio federale può prelevare supplementi fino al 50 per cento dell’emol
 giusta l’appendice 3, segnatamente se:
 a.74 gli atti ufficiali, su richiesta motivata del richiedente, eccezionalmente sono
 trattati in modo prioritario;
+b.75 ...
+c.
+
+il trattamento amministrativo dei giustificativi richiede un impiego straordinario di tempo;
+
+d.76 ...
 
 72
 73
 74
 75
 76
-
-b.
-
-...75
-
-c.
-
-il trattamento amministrativo dei giustificativi richiede un impiego straordinario di tempo;
-
-d.
-
-...76
 
 Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 1° ott. 2000
 (RU 2000 2291).
@@ -992,7 +985,7 @@ Prescrizione
 Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 1° ott. 2000
 (RU 2000 2291).
 
-Approvazione del tipo di veicoli stradali
+Approvazione del tipo di veicoli stradali. O
 
 741.511
 
@@ -1083,7 +1076,7 @@ La presente ordinanza entra in vigore il 1° ottobre 1995.
 
 741.511
 
-Approvazione del tipo di veicoli stradali
+Approvazione del tipo di veicoli stradali. O
 
 Appendice 185
 (art. 3)
@@ -1128,34 +1121,38 @@ regolamentazione ECE e la Svizzera ha ratificato il corrispondente regolamento.
 86
 87
 
-Luci
-– dispositivi d’illuminazione e segnalazione ottica obbligatori e facoltativi;
+Luci:
+– dispositivi d’illuminazione e di segnalazione ottica obbligatori e facoltativi;
 – dispositivi automatici di accensione e commutazione delle luci;
-– dispositivi di protezione contro l’abbagliamento e di modificazione
-dell’effetto luminoso;
-– catarifrangenti prescritti.
+– dispositivi di protezione contro l’abbagliamento e di modificazione dell’effetto luminoso;
 Aggiornata dal n. II cpv. 1 dell’O del 2 set. 1998 (RU 1998 2501), dal n. II cpv. 2 dell’O
 del 6 sett. 2000 (RU 2000 2291), dal n. I dell’O del 3 lug. 2002 (RU 2002 3309), dal n. II
 dell’O del 21 ago. 2002 (RU 2002 3310), dall’art. 29 cpv. 2 n. 5 dell’O del 29 nov. 2002
 concernente il trasporto di merci pericolose su strada (RU 2002 4212), dal n. I dell’O del
-29 mar. 2006 (RU 2006 1681), dal n. II cpv. 1 delle O del 29 nov. 2006 (RU 2007 95) e del
-14 ott. 2009, in vigore dal 1° apr. 2010 (RU 2009 5805).
+29 mar. 2006 (RU 2006 1681), dal n. II cpv. 1 delle O del 29 nov. 2006 (RU 2007 95), del 14
+ott. 2009 (RU 2009 5805) e dal n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4703).
 RS 510.710
 RS 741.41
 
 17
 
 741.511
+–
 
 Circolazione stradale
 
+catarifrangenti prescritti.
+
 Fanno eccezione:
-– i contrassegni luminosi dei tassì e le luci per controllare il tassametro,
-conformemente all’articolo 110 capoverso 2 lettera b OETV;
-– le iscrizioni illuminate sui veicoli della polizia, conformemente all’articolo 110 capoverso 3 lettera c OETV;
-– luci, dinamo e catarifrangenti dei velocipedi.
+– luci, dinamo e catarifrangenti dei velocipedi;
 – luci di lavoro;
-– luci orientabili giusta l’articolo 110 capoverso 3 lettera a OETV.
+– contrassegni luminosi dei tassì e luci per controllare il tassametro, conformemente all’articolo 110 capoverso 2 lettera b OETV;
+– luci orientabili, conformemente all’articolo 110 capoverso 3 lettera c
+OETV;
+– iscrizioni illuminate della polizia, conformemente all’articolo 110 capoverso 3 lettera c OETV;
+– luci di circolazione diurna, conformemente all’articolo 179a capoverso 2 lettera f OETV;
+– luci gialle, conformemente all’articolo 193 capoverso 1 lettera s OETV.
 2.2
 
 Dispositivi di segnalazione
@@ -1186,11 +1183,6 @@ stradale (ONC);
 – cinture di sicurezza degli autoveicoli;
 – cabine di sicurezza, telai di sicurezza e archi di sicurezza (dispositivi
 antiribaltamento) su veicoli a motore agricoli;
-– ancoraggi per le cinture di sicurezza;
-– estintori prescritti;
-– impianti di radiocomunicazione;
-– componenti elettroniche che influiscono sulle caratteristiche concernenti i gas di scarico, il livello sonoro o le prestazioni del veicolo e che non
-corrispondono al modello approvato per il tipo di veicolo.
 
 88
 
@@ -1198,9 +1190,26 @@ corrispondono al modello approvato per il tipo di veicolo.
 
 RS 741.11
 
+Approvazione del tipo di veicoli stradali. O
+
+–
+–
+–
+–
+
 741.511
 
-Approvazione del tipo di veicoli stradali
+ancoraggi per le cinture di sicurezza;
+estintori prescritti;
+impianti di radiocomunicazione;
+componenti elettroniche che influiscono sulle caratteristiche concernenti i gas di scarico, il livello sonoro o le prestazioni del veicolo e che non
+corrispondono al modello approvato per il tipo di veicolo.
+
+19
+
+741.511
+
+Circolazione stradale
 
 Appendice 289
 (art. 17, 18 e 21)
@@ -1267,16 +1276,16 @@ liquidi pericolosi in cisterne
 
 90
 
+20
+
 Nuovo testo giusta il n. II cpv. 2 dell’O del 14 ott. 2009 (RU 2009 5805). Aggiornato
 dal n. I 4 dell’O del 7 dic. 2012 (nuove basi legali in materia di metrologia), in vigore dal
 1° gen. 2013 (RU 2012 7065).
 RS 741.41
 
-19
+Approvazione del tipo di veicoli stradali. O
 
 741.511
-
-Circolazione stradale
 
 Servizio d’esame
 
@@ -1335,11 +1344,11 @@ Grundstrasse 2
 Esame elettrotecnico di veicoli elettrici, a
 energia solare, ibridi, ecc.
 
-20
+21
 
 741.511
 
-Approvazione del tipo di veicoli stradali
+Circolazione stradale
 
 Appendice 391
 (art. 32)
@@ -1413,19 +1422,19 @@ dichiarazione doganale.
 
 92
 
-Aggiornata giusta il n. II cpv. 1 dell’O del 2 set. 1998 (RU 1998 2501), dal n. II cpv. 2
-dell’O del 6 sett. 2000 (RU 2000 2291), dal n. II dell’O del 21 ago. 2002 (RU 2002 3310),
-dal n. II dell’O del 10 giu. 2005 (RU 2005 4193) e dal n. II cpv. 1 delle O del 29 nov. 2006
-(RU 2007 95) e del 14 ott. 2009, in vigore dal 1° apr. 2010 (RU 2009 5805).
-RS 741.51
+22
 
-21
+Aggiornata dal n. II cpv. 1 dell’O del 2 set. 1998 (RU 1998 2501), dal n. II cpv. 2 dell’O
+del 6 sett. 2000 (RU 2000 2291), dal n. II dell’O del 21 ago. 2002 (RU 2002 3310), dal n.
+II dell’O del 10 giu. 2005 (RU 2005 4193) e dal n. II cpv. 1 delle O del 29 nov. 2006 (RU
+2007 95) e del 14 ott. 2009, in vigore dal 1° apr. 2010 (RU 2009 5805).
+RS 741.51
 
 741.511
 
-4
+Approvazione del tipo di veicoli stradali. O
 
-Circolazione stradale
+4
 
 Emolumenti per le approvazioni del tipo di parti staccate di
 veicoli, sistemi di veicoli, accessori d’equipaggiamento e
@@ -1489,8 +1498,6 @@ L’emolumento ammonta a:
 
 8.3
 
-22
-
 ...
 Consegna di dati d’emissione e di consumo di
 carburante su lista o supporto informatico
@@ -1515,50 +1522,45 @@ tempo impiegato
 da 120.– a 180.–
 da 40.– a 60.–
 
-Approvazione del tipo di veicoli stradali
+23
+
+741.511
 
 8.4
 8.5
+
+24
 
 Basi di dati del TARGA completo su CD-ROM
 all’autorità cantonale, per anno (compr. 6 up-date)
 Elaborazioni speciali su liste o supporti di dati
 
-741.511
+Circolazione stradale
 
 150.––
 In funzione del
 tempo impiegato
 
-23
+Approvazione del tipo di veicoli stradali. O
 
 741.511
-
-Circolazione stradale
-
 Appendice 493
 
 93
 
-24
-
 Abrogata dal n. II cpv. 3 dell’O del 29 nov. 2006, con effetto dal 1° feb. 2007 (RU 2007 95).
-
-741.511
-
-Approvazione del tipo di veicoli stradali
-
-Appendice 594
-
-94
-
-Abrogata dal n. II cpv. 3 dell’O del 6 set. 2000, con effetto dal 1° ott. 2000
-(RU 2000 2291).
 
 25
 
 741.511
 
+Circolazione stradale
+
+Appendice 594
+
+94
+
 26
 
-Circolazione stradale
+Abrogata dal n. II cpv. 3 dell’O del 6 set. 2000, con effetto dal 1° ott. 2000
+(RU 2000 2291).
