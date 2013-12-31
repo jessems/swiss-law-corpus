@@ -3,151 +3,178 @@ jurisdiction: "ZH"
 number: "916.21"
 title: "Kantonales Tierseuchengesetz"
 lang: "de"
-version: "2000-01-01"
-source: "https://zh.odat.ch/cc/916.21-028.html"
+version: "2014-01-01"
+source: "https://zh.odat.ch/cc/916.21-083.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22005"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Kantonales Tierseuchengesetz
+Kantonales Tierseuchengesetz (KTSG)
 
-(vom 13. September 1999)[^1]
+(vom 24. September 2012)[^1][^2]
 
 Der Kantonsrat,
 
-nach Einsichtnahme in einen Antrag des Regierungsrates vom 21. Oktober 1998,
+nach Einsichtnahme in die Anträge des Regierungsrates vom 14. September 2011[^3] und der Kommission für soziale Sicherheit und Gesundheit vom 22. Mai 2012[^4],
 
 beschliesst:
 
-# I. Allgemeine Bestimmungen
+# 1. Abschnitt: Einleitung
 
-###### § 1 Zweck
+###### § 1
 
-Dieses Gesetz regelt den Vollzug der eidgenössischen Tierseuchengesetzgebung[^2].
+<sup>1</sup> Direktion im Sinne dieses Gesetzes ist die für das Veterinärwesen zuständige Direktion des Regierungsrates.
 
-###### § 2 Zuständigkeiten
+<sup>2</sup> Sie vollzieht die Tierseuchengesetzgebung, soweit durch Gesetz und Verordnung nichts anderes bestimmt ist.
 
-Die zuständige Direktion vollzieht die eidgenössische Tierseuchengesetzgebung[^2], soweit durch Gesetz und Verordnung nichts anderes bestimmt ist.
+# 2. Abschnitt: Prävention und Bekämpfung von Tierseuchen
 
-Der Regierungsrat regelt Organisation und Aufgaben der Vollzugsorgane. Er kann im Seuchenfall besondere Anordnungen treffen.
+## A. Allgemeine Bestimmungen
 
-###### § 3 Datenaustausch
+###### § 2 Anlagen und Einrichtungen
 
-Die kantonalen und kommunalen Vollzugsorgane geben einander die für den Vollzug dieses Gesetzes geeigneten und erforderlichen Daten und Informationen bekannt. Dazu können auch Angaben über tierschutz- oder tierseuchenrechtlich begründete Straf- und Verwaltungsverfahren gehören.
+<sup>1</sup> Der Kanton erstellt und betreibt Anlagen und weitere Einrichtungen, die der Prävention und der Bekämpfung von Tierseuchen dienen.
 
-###### § 4 Verwaltungsmassnahmen
+<sup>2</sup> Er kann Dritte damit beauftragen, unter Übernahme der Kosten.
 
-Die Vollzugsorgane verfügen die notwendigen Massnahmen bei Verstössen gegen die Tierseuchengesetzgebung. Bei grober oder wiederholter Missachtung von Bestimmungen oder Einzelverfügungen kann ein Verbot für das Halten bestimmter Tierarten ausgesprochen werden.
+###### § 3 Tiergesundheitsdienste
 
-###### § 5 Einrichtungen
+Der Kanton kann Tiergesundheitsdiensten im Sinne des Bundesrechts für Leistungen, die der Tiergesundheit dienen, Subventionen bis zu 100% der anrechenbaren Kosten ausrichten.
 
-Der Staat kann der Tierseuchenbekämpfung dienende Einrichtungen erstellen und betreiben oder deren Leistungen durch Vereinbarung mit Dritten in Anspruch nehmen.
+###### § 4 Tierhalteverbot
 
-Der Regierungsrat kann Subventionen bis zu 40% der beitragsberechtigten Kosten ausrichten.
+Die Direktion kann ein Verbot für das Halten bestimmter Tiergattungen gegenüber Personen aussprechen, die in grober und wiederholter Weise verstossen gegen
 
-###### § 6 Staatliche Leistungen
+- a. Bestimmungen der Tierseuchengesetzgebung,
+- b. gestützt darauf erlassene Verfügungen.
 
-Der Staat entschädigt Tierverluste nach Bundesrecht. Soweit dieses den Kantonen keine Leistungen vorschreibt, kann der Staat
+## B. Umgang mit tierischen Nebenprodukten
 
-- a) in Härtefällen an Schäden wegen Tierseuchen oder anderer übertragbarer Tierkrankheiten Subventionen bis zu 40% des beitragsberechtigten Schadens gewähren,
-- b) die Kosten der Bekämpfung meldepflichtiger Tierseuchen oder anderer übertragbarer Tierkrankheiten ganz oder teilweise übernehmen, wenn dies im öffentlichen Interesse liegt. Dies gilt auch für Vorbeuge- und Diagnosekosten und für Forschungsaufträge.
+###### § 5 Sammeln und Zwischenlagern
 
-###### § 7 Subventionen für Gesundheitsdienste
+<sup>1</sup> Die Gemeinden stellen das Sammeln und Zwischenlagern von tierischen Nebenprodukten sicher, soweit die Verantwortung für die Entsorgung nicht bei der Inhaberin oder dem Inhaber liegt.
 
-Der Staat kann die Tätigkeit von Gesundheitsdiensten im Sinne des Bundesrechts mit Subventionen unterstützen.
+<sup>2</sup> Die Direktion kann die Einzugsgebiete der Sammelstellen festlegen.
 
-# II. Tierische Abfälle
+###### § 6 Verarbeitung
 
-###### § 8 Aufgaben des Staates
+Die Direktion bezeichnet die Anlagen, in denen die tierischen Nebenprodukte verarbeitet, verwertet und verbrannt werden.
 
-Der Staat sorgt durch Vereinbarung mit Dritten dafür, dass eine zweckmässige Infrastruktur für die Entsorgung der tierischen Abfälle zur Verfügung steht, soweit sie der öffentlichen Hand obliegt. Er kann die notwendigen Einrichtungen und Anlagen auch selber erstellen oder betreiben.
+###### § 7 Kosten
 
-###### § 9 Aufgaben der Gemeinden
+<sup>1</sup> Die Direktion überbindet den Gemeinden die dem Kanton für den Transport sowie für die Verarbeitung, Verwertung oder Verbrennung anfallenden Kosten, sofern es sich nicht um Seuchentiere handelt.
 
-Die Gemeinden stellen das Sammeln von tierischen Abfällen sicher, soweit die Entsorgungsverantwortung nicht bei der Abfallinhaberin oder beim Abfallinhaber liegt. Sie errichten und unterhalten regionale Sammelstellen. Der Staat kann die Zahl dieser Sammelstellen vorschreiben und deren Einzugsgebiet festlegen.
+<sup>2</sup> Die Gemeinden können diese Kosten und die ihnen im Rahmen von § 5 anfallenden Kosten auf die Inhaberin oder den Inhaber der tierischen Nebenprodukte überwälzen.
 
-###### § 10 Kosten
+## C. Entschädigungen und Kostenübernahme
 
-Der Anteil der Kosten, welcher auf die Bereitstellung der für die Entsorgung von Tierkörpern infolge Tierseuchen notwendigen Infrastruktur entfällt, wird vom Regierungsrat bestimmt und dem Tierseuchenfonds belastet.
+###### § 8 Entschädigungen – a. Grundsatz
 
-Die verbleibenden Kosten werden nach einem vom Regierungsrat festgelegten Schlüssel den Gemeinden verrechnet.
+<sup>1</sup> Der Kanton entschädigt Tierhalterinnen und Tierhalter:
 
-Die Gemeinden verrechnen die Kosten nach Massgabe des Bundesrechts den Inhaberinnen und Inhabern tierischer Abfälle.
+- a. bei Tierverlusten und Aborten sowie bei tierärztlich zu behandelnden anaphylaktischen Sofortreaktionen und zytotoxischen Reaktionen, sofern ein Zusammenhang mit den behördlich angeordneten Präventionsmassnahmen glaubhaft ist,
+- b. in Härtefällen wegen Tierseuchen oder anderer übertragbarer Krankheiten betreffend Tiergattungen, für die gemäss § 11[^5] Beiträge zu leisten sind.
 
-###### § 11 Weisungsrecht der zuständigen Direktion
+<sup>2</sup> Als Sofortreaktionen gemäss Abs. 1 gelten gesundheitliche Beeinträchtigungen, die innert 72 Stunden auftreten und tierärztlich beurteilt werden.
 
-Die zuständige Direktion kann den Inhaberinnen und Inhabern tierischer Abfälle und den Gemeinden für das Sammeln, Zwischenlagern und Entsorgen der tierischen Abfälle und für die Kostentragung Weisungen erteilen.
+<sup>3</sup> Die Betroffenen melden Schäden gemäss Abs. 1 lit. a der Direktion so, dass Probenahmen möglich sind.
 
-# III. Tierseuchenfonds
+<sup>4</sup> Der Regierungsrat setzt eine Kommission ein aus Vertreterinnen und Vertretern der Tierhalterinnen und Tierhalter, der Bildung, der Veterinärmedizin und der Verbände. Die Kommission berät die zuständige Direktion bei der Beurteilung der Schäden gemäss Abs. 1 lit. a.
 
-###### § 12 Tierseuchenfonds
+###### § 9 b. Höhe der Entschädigung
 
-Für die Finanzierung von Leistungen des Staates an die Bekämpfung von Tierseuchen und anderen übertragbaren Tierkrankheiten wird ein Fonds unterhalten.
+<sup>1</sup> Die Höhe der Entschädigungen beträgt:
 
-###### § 13 Äufnung
+- a. 60–90% des Schadens bei Ansprüchen gestützt auf § 8 Abs. 1 lit. a,
+- b. 20–40% des Schadens bei Ansprüchen gestützt auf § 8 Abs. 1 lit. b.
 
-In den Tierseuchenfonds fallen:
+<sup>2</sup> Der Regierungsrat regelt die Höhe der Entschädigungen nach der eidgenössischen Tierseuchengesetzgebung und gemäss Abs. 1 in einer Verordnung. Er berücksichtigt dabei die Kriterien von § 13 Abs. 2.
 
-- a) die Einnahmen des Staates aus den Gebühren, die auf Grund der Tierseuchen- und Viehhandelsgesetzgebung erhoben werden,
-- b) die Beiträge der Tierhalterinnen und Tierhalter gemäss Absatz 2,
-- c) der Erlös aus der Verwertung der im Rahmen der Tierseuchenbekämpfung übernommenen Tiere,
-- d) die Bundesbeiträge an die Leistungen aus dem Fonds,
-- e) die Erträge des Fondsvermögens. Der Regierungsrat legt fest, welchen Betrag Tierhalterinnen und Tierhalter jährlich in den Fonds zu leisten haben. Er kann nur diejenigen verpflichten, die bei Seuchen Anspruch auf Entschädigung haben. Die jährlichen Beträge dürfen höchstens ein Prozent des Steuerwerts des Tierbestands betragen. Der Kantonsrat weist dem Fonds mit dem Voranschlag jährliche Einlagen im Umfang der Kosten gemäss § 14 Abs. 1 lit. c zu. Reicht das Fondsvermögen zur Bestreitung der Ausgaben nicht aus, ist der Ausgabenüberschuss durch Zuwendungen aus der Laufenden Rechnung zu decken.
+<sup>3</sup> Für die Kürzung, die Verweigerung und die Rückforderung von Entschädigungen gelten Art. 34 und 38 des Tierseuchengesetzes (TSG) vom 1. Juli 1966[^6].
 
-###### § 14 Verwendung der Fondsmittel
+###### § 10 Kostenübernahme
 
-Zu Lasten des Fonds gehen
+<sup>1</sup> Im Zusammenhang mit der Prävention und der Bekämpfung von Tierseuchen oder anderen übertragbaren Krankheiten übernimmt der Kanton nach Massgabe des öffentlichen Interesses ganz oder teilweise die Kosten für:
 
-- a) die Entsorgungskosten und die Staatsbeiträge bei Tierverlusten infolge von Tierseuchen oder anderen übertragbaren Tierkrankheiten,
-- b) die Kosten für Laboruntersuchungen,
-- c) die Kosten für Probenerhebungen sowie für nebenamtliches Personal, welches für die Bekämpfung von Tierseuchen eingesetzt wird,
-- d) die Mittel und Verbrauchsmaterialien für die Prophylaxe, die Diagnostik, die Behandlung und die Tilgung von Tierseuchen,
-- e) die Kosten für Geräte, Fahrzeuge und Aufträge an Dritte zur Bekämpfung von Tierseuchen und anderer übertragbarer Tierkrankheiten,
-- f) der vom Regierungsrat festgelegte Anteil der Kosten für tierische Abfälle,
-- g) die im Zusammenhang mit der Äufnung und Verwendung des Fonds stehenden Verwaltungskosten. Der Regierungsrat kann weitere Ausgaben für den Vollzug der Tierseuchengesetzgebung dem Fonds belasten.
+- a. die Entsorgung von Tierkörpern und anderen tierischen Nebenprodukten, die durch Tierseuchen anfallen,
+- b. Laboruntersuchungen,
+- c. Dienstleistungen und Aufwendungen für Gerätschaften und Verbrauchsmaterial von beauftragten Tierärztinnen und Tierärzten, weiteren beauftragten Personen und Institutionen.
 
-# IV. Auflösung der obligatorischen Viehversicherung
+<sup>2</sup> Der Regierungsrat regelt in einer Verordnung:
 
-###### § 15 Allgemeines
+- a. die gemäss Abs. 1 lit. b zu entschädigenden Laboruntersuchungen,
+- b. die Bemessung der Entschädigungen und des Aufwandersatzes gemäss Abs. 1 lit. c.
 
-Die Versicherungsdeckung erlischt mit dem Inkrafttreten dieses Gesetzes.
+## D. Beiträge von Tierhalterinnen und Tierhaltern
 
-Die Viehversicherungskassen sind innert zwei Jahren nach Inkrafttreten des Gesetzes aufzulösen. Die Mitglieder haben keinen Anspruch auf das Vermögen.
+###### § 11 Grundsatz
 
-Die zuständige Direktion erlässt im kantonalen Amtsblatt einen einmaligen kollektiven Schuldenruf.
+Wer Tiere hält, deren Haltung nach Bundesrecht zu registrieren ist, leistet Beiträge zur Finanzierung der Leistungen in den Bereichen Prävention und Bekämpfung von Tierseuchen. Davon ausgenommen sind Halterinnen und Halter von Hunden.
 
-Der Vorstand erstellt die Bilanz und besorgt die Liquidation.
+###### § 12 Tierhalterbeiträge – a. Ordentliche
 
-###### § 16 Verwendung des Vermögens
+<sup>1</sup> Der Regierungsrat erhebt von den Tierhalterinnen und Tierhaltern jährlich ordentliche Beiträge.
 
-Die Mitgliederversammlung beschliesst über die Verwendung des nach Abzug aller Verbindlichkeiten verbleibenden Vermögens. Es ist bäuerlichen Organisationen zu gemeinnützigen oder Selbsthilfezwecken zu übertragen, namentlich für die gemeinsame Führung von Schlachtkleinanlagen oder für gemeinschaftliche private Viehversicherungslösungen. Die Vermögensübertragung zu Gunsten mehrerer Zwecke ist zulässig.
+<sup>2</sup> Die Beiträge dürfen gesamthaft höchstens einen Drittel der voraussichtlichen ordentlichen jährlichen Aufwendungen für die Prävention und die Bekämpfung von Tierseuchen decken.
 
-Der Übertragungsbeschluss bedarf der Genehmigung durch die zuständige Direktion.
+<sup>3</sup> Vom Steuerwert pro Tiergattung betragen sie höchstens:
 
-###### § 17 Ausserordentliche Liquidation und Überschuldung
+- a. 3% bei Bienenvölkern,
+- b. 1% pro Tier bei allen anderen Tieren.
 
-Kann der Vorstand nicht mehr ordentlich besetzt werden oder nimmt er seine Aufgaben nicht wahr, bestimmt die Gemeinde, wer liquidiert. Wird eine Überschuldung festgestellt, ist der Konkurs anzumelden.
+<sup>4</sup> Der Mindestbeitrag pro Tierhalterin oder Tierhalter beträgt Fr. 30. Der Regierungsrat kann den Mindestbetrag an die Teuerung anpassen.
 
-# V. Straf- und Schlussbestimmungen
+###### § 13 b. Ausserordentliche
 
-###### § 18 Strafbestimmung, Strafverfahren
+<sup>1</sup> Sind besondere Programme zur Prävention oder Bekämpfung von Tierseuchen nötig, kann der Regierungsrat ausserordentliche Tierhalterbeiträge erheben.
 
-Wer Anordnungen gemäss § 4 dieses Gesetzes missachtet oder den gestützt auf § 11 erlassenen Weisungen zuwiderhandelt, wird mit Busse bis zu 40 000 Franken bestraft.
+<sup>2</sup> Er berücksichtigt bei der Festlegung dieser Beiträge:
 
-Wird ein solcher Verstoss beim Besorgen der Angelegenheiten einer juristischen Person, Kollektiv- oder Kommanditgesellschaft, Einzelfirma oder Personengesamtheit ohne Rechtspersönlichkeit oder sonst in Ausübung geschäftlicher oder dienstlicher Tätigkeit für jemand andern begangen, sind die Strafbestimmungen auch auf diejenigen natürlichen Personen anwendbar, welche die Widerhandlung angeordnet haben.
+- a. den Nutzen des durchzuführenden Programms für die öffentliche Gesundheit und das Tierwohl,
+- b. das öffentliche Interesse an der Vermeidung wirtschaftlicher Verluste in der Tierproduktion und am Schutz der Wildtiere,
+- c. die volkswirtschaftlichen Auswirkungen der Tierseuche,
+- d. das Interesse der Tierhalterinnen und Tierhalter an der Durchführung des Programms.
 
-Die Untersuchung und Beurteilung von Widerhandlungen ist Sache der Statthalterämter.
+<sup>3</sup> Die ordentlichen und ausserordentlichen sowie durch den Bund erhobene Tierhalterbeiträge dürfen insgesamt pro Jahr 3% des nach Tiergattungen bemessenen Steuerwertes der Tiere nicht übersteigen.
 
-###### § 19 Aufhebung und Änderung bisherigen Rechts
+###### § 14 Zweckbindung
 
-Das Gesetz über die Viehversicherung und über die Leistungen des Staates an die Bekämpfung von Tierseuchen vom 2. Dezember 1973 wird aufgehoben.
+Die Tierhalterbeiträge und die Gebühren aus dem Viehhandel sowie Schlachtabgaben nach Bundesrecht werden zum Zweck der Prävention und Bekämpfung von Tierseuchen verwendet. Über die Verwendung wird regelmässig Bericht erstattet.
 
-Das Gesetz über die Wahlen und Abstimmungen vom 4. September 1983[^3] wird wie folgt geändert: . . .[^4]
+# 3. Abschnitt: Datenbearbeitung
 
-<sup>161</sup>
+###### § 15 Bearbeitung von Personendaten
 
-[^1]: OS 55, 591. In Kraft seit 1. Januar 2000 (OS 55, 596).
-[^2]: SR 916.40.
-[^3]: .
-[^4]: Text siehe OS 55, 595.
+<sup>1</sup> Die Vollzugsorgane und von diesen beauftragte Dritte sind zur Bearbeitung von Personendaten nach der Tierseuchengesetzgebung ermächtigt. Sie geben einander die für den Vollzug dieser Gesetze geeigneten und erforderlichen Daten bekannt.
+
+<sup>2</sup> Übrige Verwaltungsbehörden, Strafverfolgungsbehörden und Gerichte teilen der Direktion Sachverhalte mit, die für die Bekämpfung von Tierseuchen erheblich sein können, insbesondere die Eröffnung und den Abschluss von Strafverfahren.
+
+<sup>3</sup> Die Direktion informiert die betroffene Person über die Beschaffung von besonderen Personendaten und den Zweck der Datenverarbeitung.
+
+###### § 16 Zentrales Informationssystem des Bundes für den öffentlichen Veterinärdienst
+
+<sup>1</sup> Die Direktion und die von ihr beauftragten Dritten sowie die für die Landwirtschaft zuständige Direktion sind zum Onlinezugriff auf das zentrale Informationssystem des Bundes für den öffentlichen Veterinärdienst berechtigt, sofern sie die Daten für ihre Aufgabenerfüllung benötigen. Im gleichen Umfang sind sie zur Datenbearbeitung berechtigt.
+
+<sup>2</sup> Der Regierungsrat legt den Umfang der Zugriffs- und Bearbeitungsrechte in einer Verordnung fest.
+
+# 4. Abschnitt: Schlussbestimmungen
+
+###### § 17 Übergangsrecht
+
+<sup>1</sup> Der Tierseuchenfonds gemäss dem Kantonalen Tierseuchengesetz vom 13. September 1999 wird weitergeführt, bis der Fondsbestand aufgebraucht ist.
+
+<sup>2</sup> Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes werden 57% des Fondsbestandes dem Kanton zugeführt. Es erfolgen keine neuen Einlagen in den Fonds.
+
+<sup>3</sup> Die im Fonds verbleibenden Mittel werden zur Senkung der ordentlichen und ausserordentlichen Tierhalterbeiträge von Halterinnen und Haltern von Tieren derjenigen Gattungen eingesetzt, für die Beiträge in den Tierseuchenfonds zu leisten waren. Der Mindestbetrag gemäss § 12 Abs. 4 ist in jedem Fall zu entrichten.
+
+###### § 18 Aufhebung bisherigen Rechts
+
+Das Kantonale Tierseuchengesetz vom 13. September 1999 wird aufgehoben.
+
+[^1]: OS 68, 493.
+[^2]: Inkrafttreten: 1. Januar 2014.
+[^3]: ABl 2011, 2741.
+[^4]: ABl 2012, 1161.
+[^5]: Redaktionell bereinigt.
+[^6]: SR 916.40.
