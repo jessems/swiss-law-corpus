@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "172.213"
 title: "Grundstückgewinnsteuerverordnung"
 lang: "de"
-version: "2006-03-01"
-source: "https://www.lexfind.ch/tolv/82660/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82661/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16758"
 format: "pdf-layout"
 ---
@@ -217,25 +217,23 @@ Steuerguthaben werden, soweit keine Verrechnung möglich ist, rückerstattet.
 
 <sup>2</sup> Bankgarantien und Bankbürgschaften sind unverzüglich der kantonalen Steuerverwaltung weiterzuleiten, welche diese nach Eröffnung der Veranlagungsverfügung an die kantonale Finanzverwaltung übermittelt.
 
-###### § 29 d) Geltendmachung
+###### § 29[^11] d) Geltendmachung
 
 <sup>1</sup> Steuerhinterlagen durch Bankchecks sind unverzüglich nach Erhalt einzulösen.
 
-<sup>2</sup> Steuersicherstellungen durch Bankgarantien und Bankbürgschaften sind spätestens mit der Eröffnung der Veranlagung per Einschreiben geltend zu machen.
-
-# IV. Schlussbestimmungen
+<sup>2</sup> Steuersicherstellungen durch Bankgarantien und Bankbürgschaften sind spätestens mit der Eröffnung der Veranlagung geltend zu machen (Versand mit Zustellungsnachweis).
 
 ###### § 30 1. In-Kraft-Treten und Aufhebung bisherigen Rechts
 
-Diese Verordnung tritt rückwirkend auf den 1. Januar 2001 in Kraft. Sie ersetzt die Verordnung betreffend die Erhebung der Grundstückgewinnsteuer vom 4. November 1997.[^11]
+Diese Verordnung tritt rückwirkend auf den 1. Januar 2001 in Kraft. Sie ersetzt die Verordnung betreffend die Erhebung der Grundstückgewinnsteuer vom 4. November 1997.[^12]
 
 ###### § 31 2. Übergangsbestimmung
 
-<sup>1</sup> Die Verordnung betreffend die Erhebung der Grundstückgewinnsteuer vom 4. November 1997[^12] bleibt anwendbar für Veräusserungen, die vor dem 1. Januar 2001 ins Grundbuch eingetragen wurden. Für Veräusserungen ohne Grundbucheintrag ist das Datum des Übergangs der Verfügungsgewalt oder der Beteiligungsrechte massgebend.
+<sup>1</sup> Die Verordnung betreffend die Erhebung der Grundstückgewinnsteuer vom 4. November 1997[^13] bleibt anwendbar für Veräusserungen, die vor dem 1. Januar 2001 ins Grundbuch eingetragen wurden. Für Veräusserungen ohne Grundbucheintrag ist das Datum des Übergangs der Verfügungsgewalt oder der Beteiligungsrechte massgebend.
 
 <sup>2</sup> Vorbehalten bleiben die §§ 247 bis 249 Abs. 1 StG sowie spezialgesetzliche Regelungen über die Verteilung der Erträge der Grundstückgewinnsteuer.
 
-###### § 31a[^13] 2a. Teilrevision 2006
+###### § 31a[^14] 2a. Teilrevision 2006
 
 Umstrukturierungen und Ersatzbeschaffungen, welche nach dem 28. Februar 2006 vorgenommen werden, richten sich nach neuem Recht. Im Übrigen finden die geänderten Bestimmungen auf Veräusserungen Anwendung, bei welchen der Grundbucheintrag bzw. der Übergang der Verfügungsgewalt oder der Beteiligungsrechte nach dem 31. Dezember 2006 stattfindet.
 
@@ -243,7 +241,7 @@ Umstrukturierungen und Ersatzbeschaffungen, welche nach dem 28. Februar 2006 vor
 
 Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 20-97 mit Änderung vom 19. Dezember 2006 (GS 21-109).
+[^1]: GS 20-97 mit Änderung vom 19. Dezember 2006 (GS 21-109) und vom 10. Dezember 2013 (GS 23-96b).
 [^2]: SRSZ 172.200.
 [^3]: Abs. 1 und 4 in der Fassung vom 19. Dezember 2006.
 [^4]: SR 211.412.11.
@@ -253,6 +251,7 @@ Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung auf
 [^8]: Neu eingefügt am 19. Dezember 2006.
 [^9]: Überschrift und Abs. 1 in der Fassung vom 19. Dezember 2006.
 [^10]: SR 220.
-[^11]: Abl 1997 1683. In-Kraft-Treten der Änderung vom 19. Dezember 2006 am 1. März 2006 (§§ 9, 18a und 19) und am 1. Januar 2007 (restliche Bestimmungen; Abl 2006 2299).
-[^12]: Abl 1997 1683.
-[^13]: Neu eingefügt am 19. Dezember 2006.
+[^11]: Abs. 2 in der Fassung vom 10. Dezember 2013.
+[^12]: Abl 1997 1683; Änderungen vom 19. Dezember 2006 am 1. März 2006 (§§ 9, 18a und 19) und am 1. Januar 2007 (restliche Bestimmungen; Abl 2006 2299) und vom 10. Dezember 2013 am 1. Januar 2014 (Abl 2013 2981) in Kraft getreten.
+[^13]: Abl 1997 1683.
+[^14]: Neu eingefügt am 19. Dezember 2006.
