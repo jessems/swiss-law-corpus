@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 35"
 title: "Loi sur l’organisation des Services industriels de Genève"
 lang: "fr"
-version: "2013-06-10"
-source: "https://www.lexfind.ch/tolv/175715/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/175716/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31448"
 format: "pdf"
 ---
@@ -253,14 +253,12 @@ Art. 23 Contrôle de gestion
 Le Conseil d’Etat peut en tout temps faire contrôler la comptabilité des Services industriels ou ordonner tout contrôle de gestion.
 
 Chapitre V Comptabilité et finances
-Art. 24 Comptabilité, exercice comptable
-1 Les états financiers des Services industriels doivent être établis conformément à la loi sur la gestion administrative et financière de l'Etat de Genève, du 7 octobre 1993. (15)
-2 L’exercice comptable est annuel. Il se termine le 31 décembre.
-Art. 25(5) Bilan et compte de résultat
-1 Le bilan et le compte de résultat sont définis selon les principes énoncés dans la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993, et les normes
-internationales IAS.
-2 Les Services industriels tiennent des comptes de résultat et de bilan distincts pour chacun de leurs domaines d’activité, notamment celui de l’usine des Cheneviers et celui du réseau
-primaire. Ils les publient. (9)
+Art. 24(21) Etats financiers
+1 Le référentiel comptable des Services industriels est déterminé en application de la loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013, et de ses dispositions
+d'exécution.
+2 Les Services industriels tiennent et publient des comptes de résultat et de bilan distincts pour chacun de leurs domaines d'activité, notamment celui de l'usine des Cheneviers et celui
+du réseau primaire.
+Art. 25(21)
 Art. 26 Budgets
 1 Les budgets annuels d’exploitation et d’investissement des Services industriels doivent être établis et transmis par le conseil d’administration avant le 15 septembre au Conseil d’Etat.
 Ils sont accompagnés d’un rapport explicatif.
@@ -275,9 +273,9 @@ b) les dépenses d’administration générale;
 c) les dépenses de renouvellement;
 d) les charges financières;
 e) les redevances dues à l’Etat, à la Ville de Genève et autres communes genevoises pour l’utilisation du domaine public;
-
 f) les amortissements effectués en conformité de l’article 25, alinéas 1 et 2;
 g) les intérêts sur les participations au capital de dotation, prévus par l’article 3, alinéa 6.
+
 2 Le solde éventuel est attribué :
 a) aux dépenses d’aménagements, constructions et installations, à concurrence de 30% des investissements nouveaux de l’exercice considéré;
 b) au fonds d’assurance à concurrence de 15% du solde restant jusqu’à ce qu’il atteigne 10% de la valeur comptable des immobilisations portées au bilan;
@@ -345,7 +343,8 @@ Art. 37 Grand Conseil
 Sont soumis à l’approbation du Grand Conseil :
 a) les budgets annuels d’exploitation et d’investissement. Le référendum ne peut s’exercer contre la loi y relative, ni prise dans son ensemble, ni dans l’une ou l’autre de ses
 rubriques;
-b) le rapport annuel de gestion comportant le compte de profits et pertes et le bilan;
+b) les états financiers et le rapport annuel de gestion, conformément à la procédure prévue par l'article 66, lettre b, chiffre 4, de la loi portant règlement du Grand Conseil de la
+République et canton de Genève, du 13 septembre 1985;(21)
 c) les modifications du capital de dotation.
 Art. 38 Conseil d’Etat
 Sont soumis à l’approbation du Conseil d’Etat :
@@ -362,8 +361,8 @@ Art. 39 Justification de la gestion
 1 Le conseil d'administration remet d'office au Conseil d'Etat au plus tard le 31 mars de chaque année pour l'exercice annuel écoulé :
 a) les comptes de clôture;
 b) le rapport de gestion;
-
 c) le rapport du service de contrôle financier et, éventuellement, tout autre rapport de contrôle. (15)
+
 2 Tous dossiers et pièces justificatives peuvent être requis par le Conseil d’Etat.
 Art. 40 Clause abrogatoire
 La loi du 1 er avril 1931 sur l’organisation des Services industriels de la Ville de Genève est abrogée.
@@ -385,7 +384,7 @@ remboursement des montants nécessaires à la compensation prévue aux alinéas 
 par lesdites autorités, respectivement les 20 mars et 25 avril 1973, demeure en vigueur tant qu’il n’est pas abrogé et remplacé par de nouvelles dispositions légales ou réglementaires
 mais au plus pour une durée de 2 ans à dater de l’entrée en vigueur de cette loi. Les nouvelles dispositions ne peuvent porter préjudice aux droits que le personnel en fonction à l’entrée
 en vigueur des nouvelles dispositions tient de ce statut en matière de traitement, ni aux droits que lui confèrent les statuts de la caisse de prévoyance à laquelle il est affilié.
-8 En dérogation à l’article 32, alinéa 2, le pourcentage mentionné dans ce même article et ce même alinéa est porté à 5% pour l’année 2005. (11)
+8 En dérogation à l’article 32, alinéa 2, le pourcentage mentionné dans ce même article et ce même alinéa est porté à 5% pour l’année 2005. (11) (a)
 
 RSG
 
@@ -439,7 +438,9 @@ n.t. : 1/1, 1/5, 16/2i, 16/2q, 25/2, 38/a
 18. a. : 36A/1 (d. : 36A/2 >> 36A/1)
 19. n.t. : rectification selon 7C/1, B 2 05 (36A)
 20. n.t. : 42/8
-a. annulation de la loi 10900 (ad 42/8) (Arrêt TF 2C_226/2012)
+a. annulation de la loi 10900 (ad 42/8)
+(Arrêt TF 2C_226/2012)
+21. n.t. : 24, 37/b; a. : 25
 
 20.11.1998
 17.12.1998
@@ -486,4 +487,8 @@ a. annulation de la loi 10900 (ad 42/8) (Arrêt TF 2C_226/2012)
 11.02.2012
 10.06.2013
 
-Modifications :
+04.10.2013
+
+01.01.2014
+
+Modifications et commentaire :
