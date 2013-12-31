@@ -4,8 +4,8 @@ sr: "810.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/280"
 title: "Verordnung vom 16. März 2007 über die Transplantation von menschlichen Organen, Geweben und Zellen (Transplantationsverordnung)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-280-20130101-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-280-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Organen, Geweben und Zellen
 810.211
 
 (Transplantationsverordnung)
-vom 16. März 2007 (Stand am 1. Januar 2013)
+vom 16. März 2007 (Stand am 1. Januar 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 3, 8 Absatz 8, 9 Absatz 2, 10 Absatz 3,
@@ -36,7 +36,7 @@ a.
 
 den Umgang mit menschlichen Organen, Geweben und Zellen, namentlich:
 1. die Entnahme bei verstorbenen und bei lebenden Personen,
-2. klinische Versuche der Transplantation,
+2. …2
 3. die Transplantation embryonaler oder fötaler Gewebe oder Zellen;
 
 b.
@@ -47,71 +47,56 @@ c.
 
 die Aufgaben im Zusammenhang mit der Führung des Stammzellenregisters.
 
-2 Für den Umgang mit Organen, Geweben oder Zellen zur autogenen Transplanta-
+2 Für den Umgang mit Organen, Geweben und Zellen zur autogenen Transplantation
 
-tion gelten:
-a.
-
-die Artikel 2, 19, 26–33, 37–44, 48, 49 und 56;
-
-b.2
-
-zusätzlich die Artikel 13, 14 Absätze 2 und 3 sowie 15a, wenn die Organe,
+gelten:
+a.3 die Artikel 2, 19, 26, 37–44, 48, 49 und 56;
+b.4 zusätzlich die Artikel 13, 14 Absätze 2 und 3 sowie 15a, wenn die Organe,
 Gewebe und Zellen vor der Übertragung aufbereitet werden.
-
 3 Diese Verordnung gilt nicht für den Umgang mit Transplantatprodukten. Für den
 
 Umgang mit Organen, Geweben oder Zellen, die für die Herstellung autogener
 Transplantatprodukte verwendet werden, gelten die Artikel 48 und 49, für den
-Umgang mit Organen, Geweben oder Zellen, die für die Herstellung allogener
-Transplantatprodukte verwendet werden, zusätzlich die Artikel 3–12.
-
 AS 2007 1961
 1
 SR 810.21
 2
+Aufgehoben durch Anhang 6 Ziff. 1 der V vom 20. Sept. 2013 über klinische Versuche,
+mit Wirkung seit 1. Jan. 2014 (AS 2013 3407).
+3
+Fassung gemäss Anhang 6 Ziff. 1 der V vom 20. Sept. 2013 über klinische Versuche, in
+Kraft seit 1. Jan. 2014 (AS 2013 3407).
+4
 Fassung gemäss Ziff. I der V vom 10. Sept. 2008, in Kraft seit 15. Okt. 2008
 (AS 2008 4461).
 
 1
 
 810.211
-Art. 2
 
 Medizin und Menschenwürde
 
+Umgang mit Organen, Geweben oder Zellen, die für die Herstellung allogener
+Transplantatprodukte verwendet werden, zusätzlich die Artikel 3–12.
+Art. 25
+
 Begriffe
 
-Im Sinne dieser Verordnung gelten als:
+1 Im Sinne dieser Verordnung gelten als:
+
 a.
 
-Umgang: jede Tätigkeit mit Organen, Geweben oder Zellen, namentlich deren Entnahme, Testung, Aufbereitung, Ein- und Ausfuhr, Lagerung und
+Umgang: jede Tätigkeit mit Organen, Geweben und Zellen, namentlich deren Entnahme, Testung, Aufbereitung, Ein- und Ausfuhr, Lagerung und
 Transplantation;
 
 b.
 
-Aufbereitung: jede Tätigkeit mit Organen, Geweben oder Zellen, die dazu
-dient, sie für eine spätere Transplantation bereitzustellen, ohne dass sie in ihren physiologischen Eigenschaften oder in ihren Funktionen verändert werden; als Aufbereitung gilt namentlich auch die Kultivierung;
+Aufbereitung: jede Tätigkeit mit Organen, Geweben und Zellen, die dazu
+dient, sie für eine spätere Transplantation bereitzustellen, ohne dass sie in ihren physiologischen Eigenschaften oder in ihren Funktionen verändert werden; als Aufbereitung gilt namentlich auch die Kultivierung.
 
-c.
+2 Im Übrigen gelten die Begriffsbestimmungen nach Artikel 2 der Verordnung vom
 
-klinischer Versuch: Untersuchung, mit der die Sicherheit oder die Wirksamkeit einer Entnahme oder Transplantation, die dabei angewendeten chirurgischen Techniken sowie die Aufbereitungsmethoden systematisch überprüft
-werden;
-
-d.
-
-Sponsor: Person oder Organisation, die für die Einleitung, das Management
-oder die Finanzierung eines klinischen Versuchs die Verantwortung trägt;
-
-e.
-
-Prüferin oder Prüfer: Person, die für die praktische Durchführung eines klinischen Versuchs sowie für den Schutz der Gesundheit und das Wohlergehen der Versuchspersonen verantwortlich ist; wenn eine Prüferin oder
-ein Prüfer selber einen klinischen Versuch einleitet und die gesamte Verantwortung trägt, gilt sie oder er zugleich als Sponsor;
-
-f.
-
-Versuchspersonen: Personen, die an einem klinischen Versuch teilnehmen
-und denen Organe, Gewebe oder Zellen entnommen oder transplantiert werden oder die einer Kontrollgruppe zugeteilt sind.
+20. September 20136 über klinische Versuche.
 
 2. Kapitel:
 Entnahme von Organen, Geweben oder Zellen bei verstorbenen
@@ -124,9 +109,6 @@ Art. 3
 Nächste Angehörige
 
 Nächste Angehörige nach Artikel 8 Absatz 8 des Transplantationsgesetzes sind:
-
-2
-
 a.
 
 Ehefrau oder Ehemann, eingetragene Partnerin oder eingetragener Partner,
@@ -144,11 +126,7 @@ d.
 
 andere Personen, die der verstorbenen Person nahestehen.
 
-Transplantationsverordnung
-
 Art. 4
-
-810.211
 
 Fehlen einer dokumentierten Zustimmung oder Ablehnung
 
@@ -157,6 +135,20 @@ Fehlen einer dokumentierten Zustimmung oder Ablehnung
 eine Person aus dem Kreis der nächsten Angehörigen angefragt werden, ob ihr eine
 Erklärung der verstorbenen Person zur Spende bekannt ist oder ob sie Personen
 bezeichnen kann, denen eine solche Erklärung bekannt ist.
+
+5
+6
+
+2
+
+Fassung gemäss Anhang 6 Ziff. 1 der V vom 20. Sept. 2013 über klinische Versuche, in
+Kraft seit 1. Jan. 2014 (AS 2013 3407).
+SR 810.305
+
+Transplantationsverordnung
+
+810.211
+
 2 Werden mehrere nächste Angehörige angefragt und sind ihnen unterschiedliche
 
 Erklärungen zur Spende bekannt, so gilt die aktuellste.
@@ -227,12 +219,6 @@ b.
 von den nicht erreichbaren Vertrauenspersonen kein Widerspruch bekannt
 wird.
 
-3
-
-810.211
-
-Medizin und Menschenwürde
-
 2. Abschnitt:
 Feststellung des Todes und vorbereitende medizinische Massnahmen
 Art. 7
@@ -240,7 +226,13 @@ Art. 7
 Feststellung des Todes
 
 Der Tod ist nach den Richtlinien gemäss Anhang 1 Ziffer 1 festzustellen.
+
+3
+
+810.211
 Art. 8
+
+Medizin und Menschenwürde
 
 Dauer der vorbereitenden medizinischen Massnahmen
 
@@ -257,8 +249,6 @@ Information der Lebendspenderin oder des Lebendspenders
 eine Spende in Frage kommende Person vor der Entnahme in mündlicher und
 schriftlicher Form umfassend und verständlich informieren.
 2 Sie informieren die Person namentlich über:
-
-4
 
 a.
 
@@ -305,11 +295,7 @@ j.
 die möglichen psychischen Folgen einer Lebendspende und die Möglichkeit
 einer psychologischen Betreuung;
 
-Transplantationsverordnung
-
 k.
-
-810.211
 
 die zu erwartenden Vorteile und die möglichen Nachteile sowie allfällige
 andere Therapiemöglichkeiten für die Empfängerin oder den Empfänger.
@@ -320,7 +306,14 @@ Bedenkzeit für den Entscheid einräumen.
 4 Sie müssen den Ablauf der Information dokumentieren und die Unterlagen wäh-
 
 rend zehn Jahren aufbewahren.
+
+4
+
+Transplantationsverordnung
+
 Art. 10
+
+810.211
 
 Abklärung betreffend Freiwilligkeit und Unentgeltlichkeit
 der Lebendspende
@@ -343,14 +336,14 @@ Versicherungsschutz
 
 stellen, dass für diese Person mindestens für die Dauer von 12 Monaten ab der
 Entnahme ein Versicherungsvertrag nach dem Versicherungsvertragsgesetz vom
-2. April 19083 besteht für die Risiken Tod und Invalidität, die als Folge der Entnahme eintreten.
+2. April 19087 besteht für die Risiken Tod und Invalidität, die als Folge der Entnahme eintreten.
 2 Im
 
 Todesfall beträgt die Versicherungsleistung 250 000 Franken. Anspruchsberechtigt sind die Hinterbliebenen.
 
 3 Für den Invaliditätsfall ist eine Summe von 250 000 Franken zu versichern. Die
 
-Versicherungsleistung ist nach den Bestimmungen über die Bemessung der Integritätsentschädigung nach Anhang 3 der Verordnung vom 20. Dezember 19824 über
+Versicherungsleistung ist nach den Bestimmungen über die Bemessung der Integritätsentschädigung nach Anhang 3 der Verordnung vom 20. Dezember 19828 über
 die Unfallversicherung zu berechnen.
 Art. 12
 
@@ -360,8 +353,8 @@ Als anderer Aufwand, der nach Artikel 14 Absatz 2 Buchstabe b des Transplantatio
 oder dem Spender im Zusammenhang mit der Entnahme von Organen, Geweben
 oder Zellen entstehen, namentlich:
 
-3
-4
+7
+8
 
 a.
 
@@ -372,15 +365,6 @@ b.
 die Kosten der Abklärungen betreffend die Eignung als Spenderin oder als
 Spender;
 
-SR 221.229.1
-SR 832.202
-
-5
-
-810.211
-
-Medizin und Menschenwürde
-
 c.
 
 die Kosten der lebenslangen Nachverfolgung des Gesundheitszustands der
@@ -390,6 +374,15 @@ d.
 
 die Kosten für den notwendigen Beizug entgeltlicher Hilfen, namentlich
 Haushalthilfen oder Hilfen für die Betreuung von Personen.
+
+SR 221.229.1
+SR 832.202
+
+5
+
+810.211
+
+Medizin und Menschenwürde
 
 4. Kapitel: Umgang mit Organen, Geweben und Zellen
 1. Abschnitt: Allgemeine Bestimmungen
@@ -413,19 +406,13 @@ gelten die Bestimmungen nach Anhang 2 Ziffer 3 sowie die Regeln der Guten Herste
 
 bei reaktivem Testergebnis ist nach Anhang 5 Ziffer 6 vorzugehen.
 
-2. Abschnitt: Meldepflichten5
+2. Abschnitt: Meldepflichten9
 Art. 15
 
-Entnahme von Organen, Geweben und Zellen6
+Entnahme von Organen, Geweben und Zellen10
 
 Die Meldung über die Entnahme von Organen, Geweben oder Zellen beziehungsweise die Transplantation von Geweben oder Zellen muss jeweils bis Ende April für
 das vergangene Kalenderjahr erfolgen und Aufschluss geben über:
-
-5
-6
-
-6
-
 a.
 
 Art und Anzahl der entnommenen Organe oder Gewebe;
@@ -442,16 +429,7 @@ d.
 
 Art der transplantierten Zellen und Anzahl der Zelltransplantationen.
 
-Fassung gemäss Ziff. I der V vom 10. Sept. 2008, in Kraft seit 15. Okt. 2008
-(AS 2008 4461).
-Eingefügt durch Ziff. I der V vom 10. Sept. 2008, in Kraft seit 15. Okt. 2008
-(AS 2008 4461).
-
-Transplantationsverordnung
-
-Art. 15a7
-
-810.211
+Art. 15a11
 
 Lagerung von Blut-Stammzellen aus Nabelschnurblut
 zur autogenen Transplantation
@@ -459,6 +437,23 @@ zur autogenen Transplantation
 Wer Blut-Stammzellen aus Nabelschnurblut zur autogenen Transplantation lagern
 will, muss dies dem Bundesamt für Gesundheit (BAG) vor Beginn der Tätigkeit
 melden.
+
+9
+10
+11
+
+6
+
+Fassung gemäss Ziff. I der V vom 10. Sept. 2008, in Kraft seit 15. Okt. 2008
+(AS 2008 4461).
+Eingefügt durch Ziff. I der V vom 10. Sept. 2008, in Kraft seit 15. Okt. 2008
+(AS 2008 4461).
+Eingefügt durch Ziff. I der V vom 10. Sept. 2008, in Kraft seit 15. Okt. 2008
+(AS 2008 4461).
+
+Transplantationsverordnung
+
+810.211
 
 3. Abschnitt: Bewilligungspflicht und -voraussetzungen
 Art. 16
@@ -506,18 +501,6 @@ Art. 17
 Lagerung von Geweben oder Zellen
 
 Die Bewilligung für die Lagerung von Geweben oder Zellen wird erteilt, wenn:
-
-7
-
-Eingefügt durch Ziff. I der V vom 10. Sept. 2008, in Kraft seit 15. Okt. 2008
-(AS 2008 4461).
-
-7
-
-810.211
-
-Medizin und Menschenwürde
-
 a.
 
 der Betrieb über eine fachtechnisch verantwortliche Person mit der notwendigen Sachkenntnis und Erfahrung verfügt, die in ihrem Tätigkeitsbereich
@@ -528,7 +511,12 @@ b.
 das Qualitätssicherungssystem den Anforderungen nach Anhang 2 Ziffer 1
 entspricht.
 
+7
+
+810.211
 Art. 18
+
+Medizin und Menschenwürde
 
 Ein- und Ausfuhr von Geweben oder Zellen sowie von Organen,
 die nicht nach den Artikeln 16–23 des Transplantationsgesetzes
@@ -554,12 +542,8 @@ oder Zellen
 
 1 Wer gentechnisch veränderte Organe, Gewebe oder Zellen im Rahmen einer Stan-
 
-dardbehandlung transplantieren oder an Dritte abgeben will, braucht eine Bewilligung des BAG.8
+dardbehandlung transplantieren oder an Dritte abgeben will, braucht eine Bewilligung des BAG.12
 2 Die Bewilligung wird erteilt, wenn:
-
-8
-
-8
 
 a.
 
@@ -575,13 +559,6 @@ c.
 
 das Bundesamt für Umwelt (BAFU) der Standardbehandlung im Hinblick
 auf den Schutz der Umwelt und den indirekten Schutz des Menschen zugestimmt hat.
-
-Fassung gemäss Ziff. I der V vom 10. Sept. 2008, in Kraft seit 15. Okt. 2008
-(AS 2008 4461).
-
-Transplantationsverordnung
-
-810.211
 
 4. Abschnitt:
 Pflichten der Inhaberin oder des Inhabers einer Bewilligung
@@ -599,7 +576,17 @@ zustellen.
 
 a.
 
+12
+
+8
+
 Art und Anzahl der erst- und Retransplantationen sowie die Retransplantationsrate;
+Fassung gemäss Ziff. I der V vom 10. Sept. 2008, in Kraft seit 15. Okt. 2008
+(AS 2008 4461).
+
+Transplantationsverordnung
+
+810.211
 
 b.
 
@@ -623,7 +610,7 @@ und das Zeitintervall ihres Auftretens nach der Transplantation;
 
 f.
 
-alle weiteren Daten, welche die Transplantationszentren im Rahmen von nationalen und internationalen Studien oder Registern erheben, sowie die dazugehörigen Auswertungen.9
+alle weiteren Daten, welche die Transplantationszentren im Rahmen von nationalen und internationalen Studien oder Registern erheben, sowie die dazugehörigen Auswertungen.13
 
 3 Das Eidgenössische Departement des Innern kann:
 
@@ -638,9 +625,6 @@ vorschreiben, dass die Transplantationszentren dem BAG weitere Daten zustellen m
 4 Stellt ein Transplantationszentrum ein Transplantationsprogramm vorübergehend
 
 oder dauernd ein, so muss es:
-
-9
-
 a.
 
 unverzüglich die erforderlichen Massnahmen treffen, damit die Transplantationen für Patientinnen und Patienten, die das wünschen, in einem anderen
@@ -650,15 +634,7 @@ b.
 
 die betroffenen Patientinnen und Patienten sowie die Nationale Zuteilungsstelle darüber informieren.
 
-Fassung gemäss Ziff. I der V vom 10. Sept. 2008, in Kraft seit 15. Okt. 2008
-(AS 2008 4461).
-
-9
-
-810.211
 Art. 21
-
-Medizin und Menschenwürde
 
 Pflichten bei der Lagerung
 
@@ -670,6 +646,9 @@ der Gewebe oder Zellen getestet werden können.
 2 Sie oder er muss dem BAG für das vergangene Kalenderjahr jeweils bis Ende
 
 April folgende Daten melden:
+
+13
+
 a.
 
 Art und Anzahl der gelagerten Gewebe;
@@ -681,8 +660,15 @@ Art der gelagerten Zellen und deren Anzahl in Applikationseinheiten;
 c.
 
 Anzahl der Ein- und Ausgänge der Gewebe und der Zellen in Applikationseinheiten.
+Fassung gemäss Ziff. I der V vom 10. Sept. 2008, in Kraft seit 15. Okt. 2008
+(AS 2008 4461).
 
+9
+
+810.211
 Art. 22
+
+Medizin und Menschenwürde
 
 Pflichten bei der Ein- und Ausfuhr
 
@@ -727,13 +713,6 @@ Mitteilung eines reaktiven Testergebnisses an die spendende Person
 1 Ein reaktives Testergebnis darf der spendenden Person erst mitgeteilt werden,
 
 wenn es durch geeignete Methoden bestätigt worden ist.
-
-10
-
-Transplantationsverordnung
-
-810.211
-
 2 Die Mitteilung ist mit dem Angebot einer angemessenen Beratung und Betreuung
 
 zu verbinden.
@@ -748,183 +727,19 @@ Geweben oder Zellen
 Organe, Gewebe oder Zellen, die gentechnisch verändert wurden, müssen mit den
 Worten «gentechnisch verändert» oder «genetisch verändert» gekennzeichnet werden.
 
-5. Kapitel: Klinische Versuche
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 26
-
-Anwendbarkeit der Heilmittelgesetzgebung
-
-1 Die Artikel 6, 7, 8 Absatz 1, 9–12, 20–23, 25 sowie 26a der Verordnung vom
-
-17. Oktober 200110 über klinische Versuche mit Heilmitteln (VKlin) sind anwendbar.
-2 Die in den Artikeln 12 und 20–23 VKlin aufgeführten Pflichten gegenüber dem
-
-Schweizerischen Heilmittelinstitut gelten für klinische Versuche der Transplantation
-von Organen, Geweben oder Zellen gegenüber dem BAG.
-Art. 27
-
-Leitlinie der Guten Klinischen Praxis
-
-Klinische Versuche der Transplantation von Organen, Geweben oder Zellen müssen
-nach der Leitlinie der Guten Klinischen Praxis gemäss Anhang 1 Ziffer 2 durchgeführt werden.
-
-2. Abschnitt: Meldepflicht
-Art. 28
-
-Meldung klinischer Versuche an das BAG
-
-Der Sponsor muss jeden klinischen Versuch, der nicht nach Artikel 31 bewilligungspflichtig ist, vor Beginn dem BAG melden.
-Art. 29
-
-Unterlagen
-
-1 Jeder Meldung eines klinischen Versuchs sind vollständige Unterlagen beizulegen.
-
-Dazu gehören:
-
 10
-
-SR 812.214.2
-
-11
-
-810.211
-
-Medizin und Menschenwürde
-
-a.
-
-die Dokumentation nach der Leitlinie der Guten Klinischen Praxis (Anhang 1 Ziff. 2);
-
-b.
-
-die befürwortende Stellungnahme der zuständigen Ethikkommission sowie
-zusätzliche Dokumente, die diese gutgeheissen hat.
-
-2 Überträgt der Sponsor oder die Prüferin beziehungsweise der Prüfer Aufgaben an
-
-ein Auftragsforschungsinstitut, so ist zudem eine Kopie des Vertrags zwischen den
-beteiligten Parteien beizulegen.
-Art. 30
-
-Freigabe eines klinischen Versuchs
-
-1 Das BAG prüft die Meldung eines klinischen Versuchs innerhalb von 30 Tagen
-
-nach Eingang und teilt allfällige Einwände dem Sponsor unverzüglich mit.
-2 Bestehen keine Einwände oder konnten diese bereinigt werden, so teilt das BAG
-
-dem klinischen Versuch eine Referenznummer zu und gibt diese dem Sponsor
-bekannt. Nach Bekanntgabe der Referenznummer kann mit dem klinischen Versuch
-begonnen werden.
-
-3. Abschnitt:
-Bewilligungspflicht für klinische Versuche der Transplantation
-gentechnisch veränderter Organe, Gewebe oder Zellen
-Art. 31
-1 Wer
-
-klinische Versuche der Transplantation gentechnisch veränderter Organe,
-Gewebe oder Zellen durchführen will, braucht eine Bewilligung des BAG.
-
-2 Die Bewilligung wird erteilt, wenn:
-
-a.
-
-der Betrieb über eine fachtechnisch verantwortliche Person mit der notwendigen Sachkenntnis und Erfahrung verfügt, die in ihrem Tätigkeitsbereich
-weisungsbefugt ist und die Verantwortung für die Qualität trägt;
-
-b.
-
-die Qualität und die biologische Sicherheit der gentechnisch veränderten Organe, Gewebe oder Zellen gegenüber der Versuchsperson sowie für Mensch,
-Tier und Umwelt gewährleistet sind;
-
-c.
-
-die Anforderungen nach den Artikeln 26, 27 und 44 erfüllt sind;
-
-d.
-
-das BAFU dem Versuch im Hinblick auf den Schutz der Umwelt und den
-indirekten Schutz des Menschen zugestimmt hat.
-
-4. Abschnitt: Änderungen, Inspektionen und Verwaltungsmassnahmen
-Art. 32
-
-Änderungen während der Durchführung eines klinischen Versuchs
-
-1 Der Sponsor muss dem BAG jede Änderung der Unterlagen nach Artikel 29 mel-
-
-den.
-12
 
 Transplantationsverordnung
 
 810.211
 
-2 Nimmt
-
-er nach Beginn des klinischen Versuchs wesentliche Änderungen am
-Prüfplan vor, so muss die Prüferin oder der Prüfer dazu die Stellungnahme der
-zuständigen Ethikkommission einholen.
-
-3 Als wesentlich gelten namentlich Änderungen, die:
-
-a.
-
-sich auf die Sicherheit der Versuchspersonen auswirken können;
-
-b.
-
-die anderen von der Ethikkommission beurteilten Daten und Dokumente beeinflussen.
-
-4 Das BAG prüft die Änderungen nach Absatz 2 innerhalb von 30 Tagen nach Ein-
-
-gang der Meldung. Bestehen keine Einwände oder konnten diese bereinigt werden
-und befürwortet die Ethikkommission die Änderungen, so gibt das BAG die Durchführung des Versuchs nach dem geänderten Prüfplan frei.
-5 Nimmt der Sponsor am Prüfplan Änderungen vor, die nicht unter Absatz 3 fallen,
-
-so müssen diese von der Prüferin oder dem Prüfer der Ethikkommission gemeldet
-werden.
-6 Bei
-
-bewilligungspflichtigen Versuchen bedürfen auch alle Änderungen einer
-Bewilligung. Die Inhaberin oder der Inhaber der Bewilligung muss dem BAG dazu
-ein Gesuch mit den von der Ethikkommission gutgeheissenen oder nicht bestrittenen
-Änderungen einreichen.
-Art. 33
-
-Inspektionen und Verwaltungsmassnahmen
-
-1 Das BAG kann jederzeit Inspektionen vornehmen oder vornehmen lassen sowie
-
-sämtliche Unterlagen und Daten einsehen, die einen klinischen Versuch betreffen.
-Es kann die Kantone oder Dritte mit der Durchführung von Inspektionen beauftragen.
-2 Das BAG kann den klinischen Versuch unterbrechen, von der Einhaltung von
-
-Bedingungen und Auflagen abhängig machen oder verbieten, wenn:
-a.
-
-es Gründe zur Annahme hat, dass die Anforderungen nicht mehr erfüllt sind,
-die Unterlagen nach Artikel 29 ohne entsprechende Meldung geändert wurden oder der Versuch nicht gemäss den Unterlagen durchgeführt wird;
-
-b.
-
-neue Informationen hinsichtlich der Unbedenklichkeit oder der wissenschaftlichen Grundlage es erfordern.
-
-3 Ist die Sicherheit der Versuchspersonen nicht gefährdet, so gibt das BAG dem
-
-Sponsor oder der Prüferin beziehungsweise dem Prüfer vor dem Entscheid die
-Möglichkeit zur Stellungnahme. Dazu räumt es eine Frist von einer Woche ein.
-4 Es unterrichtet die zuständige Ethikkommission unverzüglich über die Massnah-
-
-men nach Absatz 2.
-
-13
-
-810.211
-
-Medizin und Menschenwürde
+5. Kapitel:14 Klinische Versuche
+Art. 26
+Für klinische Versuche der Transplantation menschlicher Organe, Gewebe und
+Zellen ist die Verordnung vom 20. September 201315 über klinische Versuche
+anwendbar.
+Art. 27–33
+Aufgehoben
 
 6. Kapitel: Umgang mit embryonalen oder fötalen Geweben oder Zellen
 Art. 34
@@ -972,6 +787,19 @@ Information des betroffenen Paares
 
 ärztlichen Fachperson umfassend und verständlich informiert werden, namentlich
 über:
+14
+15
+
+Fassung gemäss Anhang 6 Ziff. 1 der V über klinische Versuche vom 20. Sept. 2013, in
+Kraft seit 1. Jan. 2014 (AS 2013 3407).
+SR 810.305
+
+11
+
+810.211
+
+Medizin und Menschenwürde
+
 a.
 
 den Zweck und die Art der Verwendung der Gewebe oder Zellen des überzähligen Embryos;
@@ -990,31 +818,7 @@ Art. 37
 Gesuch
 
 1 Das Gesuch um Erteilung einer Bewilligung ist beim BAG einzureichen.
-
-14
-
-Transplantationsverordnung
-
-810.211
-
-2 Für die Transplantation gentechnisch veränderter Organe, Gewebe oder Zellen im
-
-Rahmen eines klinischen Versuchs sind vorzulegen:
-a.
-
-die Unterlagen nach Artikel 29;
-
-b.11 Angaben zu deren Risiken für Mensch, Tier und Umwelt, einschliesslich der
-im Rahmen der Einschliessungsverordnung vom 9. Mai 201212 oder in einem ausländischen Verfahren für geschlossene Systeme erstellten Risikoermittlungen;
-c.
-
-eine Bewertung des mit der Transplantation verbundenen Risikos für
-Mensch, Tier und Umwelt;
-
-d.
-
-eine Beschreibung der für den Schutz von Mensch, Tier und Umwelt notwendigen Sicherheitsmassnahmen, namentlich zur Verhinderung einer Freisetzung von Mikroorganismen in die Umwelt während und nach der Transplantation, beim Transport, bei der Lagerung und der Entsorgung.
-
+2 …16
 3 Für die Transplantation gentechnisch veränderter Organe, Gewebe oder Zellen im
 
 Rahmen einer Standardbehandlung oder für deren Abgabe an Dritte sind vorzulegen:
@@ -1025,23 +829,31 @@ und präklinischen Versuche enthält;
 
 b.
 
-die Unterlagen nach Absatz 2 Buchstaben b–d.
+Angaben zu den Risiken der Organe, Gewebe oder Zellen für Mensch, Tier
+und Umwelt, einschliesslich der im Rahmen der Einschliessungsverordnung
+vom 25. August 199917 oder in einem ausländischen Verfahren für geschlossene Systeme erstellten Risikoermittlungen;
 
-4 Für die Transplantation embryonaler oder fötaler Gewebe oder Zellen im Rahmen
+c.
 
-eines klinischen Versuchs sind vorzulegen:
-a.
+eine Bewertung des mit der Transplantation verbundenen Risikos für
+Mensch, Tier und Umwelt;
 
-die Unterlagen nach Artikel 29;
-
-b.
-
-Unterlagen und Formulare betreffend die Information und die Zustimmung
-der Spenderin oder des betroffenen Paares.
-
+d.
+eine Beschreibung der für den Schutz von Mensch, Tier und Umwelt
+notwendigen Sicherheitsmassnahmen, namentlich zur Verhinderung einer Freisetzung von Mikroorganismen in die Umwelt während und nach der Transplantation,
+beim Transport, bei der Lagerung und der Entsorgung.18
+4 …19
 5 Für die Transplantation embryonaler oder fötaler Gewebe oder Zellen im Rahmen
 
 einer Standardbehandlung sind vorzulegen:
+
+16
+17
+18
+19
+
+12
+
 a.
 
 eine wissenschaftliche Dokumentation, welche die Ergebnisse der klinischen
@@ -1052,7 +864,19 @@ b.
 Unterlagen und Formulare betreffend die Information und die Zustimmung
 der Spenderin oder des betroffenen Paares.
 
+Aufgehoben durch Anhang 6 Ziff. 1 der V vom 20. Sept. 2013 über klinische Versuche,
+mit Wirkung seit 1. Jan. 2014 (AS 2013 3407).
+SR 814.912
+Fassung gemäss Anhang 6 Ziff. 1 der V über klinische Versuche vom 20. Sept. 2013, in
+Kraft seit 1. Jan. 2014 (AS 2013 3407).
+Aufgehoben durch Anhang 6 Ziff. 1 der V vom 20. Sept. 2013 über klinische Versuche,
+mit Wirkung seit 1. Jan. 2014 (AS 2013 3407).
+
+Transplantationsverordnung
+
 Art. 38
+
+810.211
 
 Wissenschaftliche Beurteilung von Bewilligungsgesuchen
 
@@ -1062,20 +886,7 @@ unabhängige Expertinnen und Experten oder unabhängige Gremien beiziehen.
 2 Es bringt Gutachten zu Gesuchen betreffend die Bewilligung klinischer Versuche
 
 der zuständigen Ethikkommission zur Kenntnis.
-
-11
-12
-
-Fassung gemäss Anhang 5 Ziff. 3 der Einschliessungsverordnung vom 9. Mai 2012, in
-Kraft seit 1. Juni 2012 (AS 2012 2777).
-SR 814.912
-
-15
-
-810.211
 Art. 39
-
-Medizin und Menschenwürde
 
 Konsultationsverfahren
 
@@ -1106,14 +917,16 @@ Sachlicher und zeitlicher Umfang der Bewilligung
 
 sie ist nicht übertragbar.
 2 Sie ist längstens fünf Jahre gültig.
-3 Die Bewilligung für einen klinischen Versuch ist bis zum Ende des Versuchs,
+3 …20
 
-jedoch längstens fünf Jahre gültig.
 Art. 42
 
 Sistierung und Entzug
 
 Das BAG kann die Bewilligung sistieren oder entziehen, wenn:
+
+20
+
 a.
 
 die Voraussetzungen für die Erteilung nicht oder nicht mehr erfüllt sind;
@@ -1127,14 +940,19 @@ c.
 
 neue Informationen hinsichtlich der Unbedenklichkeit oder der wissenschaftlichen Grundlage dies erfordern.
 
+Aufgehoben durch Anhang 6 Ziff. 1 der V vom 20. Sept. 2013 über klinische Versuche,
+mit Wirkung seit 1. Jan. 2014 (AS 2013 3407).
+
+13
+
+810.211
 Art. 43
+
+Medizin und Menschenwürde
 
 Veröffentlichung
 
 Das BAG veröffentlicht:
-
-16
-
 a.
 
 einmal jährlich die Inhaberinnen und Inhaber von Bewilligungen mit der
@@ -1145,11 +963,7 @@ b.
 innerhalb von 30 Tagen die Entscheide über Erteilung, Entzug oder Sistierung der Bewilligung und die Mitteilungen betreffend das Erlöschen der
 Bewilligung.
 
-Transplantationsverordnung
-
 Art. 44
-
-810.211
 
 Technische Vorschriften über das Bewilligungs- und Meldewesen
 
@@ -1192,6 +1006,9 @@ Aufgaben in Transplantationszentren
 
 betreffenden Transplantationszentrum die folgenden Prozesse korrekt eingeleitet und
 koordiniert werden:
+
+14
+
 a.
 
 Meldung von Patientinnen und Patienten, die in die Warteliste aufzunehmen
@@ -1200,6 +1017,10 @@ oder daraus zu streichen sind, an die Nationale Zuteilungsstelle;
 b.
 
 Erkennung und Betreuung möglicher Spenderinnen und Spender von Organen, Geweben oder Zellen;
+
+Transplantationsverordnung
+
+810.211
 
 c.
 
@@ -1224,13 +1045,6 @@ Information von Gewebe- und Zellbanken über Spenderinnen und Spender.
 2 Sie ist zuständig für die Qualitätssicherung und Kontrolle der in Absatz 1 aufge-
 
 führten Prozesse.
-
-17
-
-810.211
-
-Medizin und Menschenwürde
-
 3 Sie arbeitet mit der Nationalen Zuteilungsstelle, anderen Transplantationszentren,
 
 den Spitälern sowie mit Gewebe- und Zellbanken zusammen.
@@ -1280,37 +1094,33 @@ Bearbeiten von Personendaten
 1 Die mit dem Vollzug beauftragten Stellen sind befugt, die Personendaten zu bear-
 
 beiten, die sie benötigen, um die ihnen nach dem Transplantationsgesetz übertragenen Aufgaben zu erfüllen.
+
+15
+
+810.211
+
+Medizin und Menschenwürde
+
 2 Sie dürfen Daten, die nicht vertraulich sind, an ausländische Behörden und Institu-
 
 tionen sowie internationale Organisationen weitergeben.
 3 Alle Datenbearbeitungen sowie die Rechte der Personen, deren Daten bearbeitet
 
-werden, richten sich nach dem Bundesgesetz vom 19. Juni 199213 über den Datenschutz.
+werden, richten sich nach dem Bundesgesetz vom 19. Juni 199221 über den Datenschutz.
 Art. 49
 
 Datensicherheit
 
 Die mit dem Vollzug beauftragten Stellen treffen die nach den datenschutzrechtlichen Bestimmungen erforderlichen organisatorischen und technischen Massnahmen, um die bearbeiteten Personendaten vor Verlust und unbefugter Bearbeitung,
 Kenntnisnahme oder Entwendung durch Dritte zu schützen. Sie erstellen namentlich
-
-13
-
-18
-
-SR 235.1
-
-Transplantationsverordnung
-
-810.211
-
-die nach der Verordnung vom 14. Juni 199314 zum Bundesgesetz über den Datenschutz notwendigen Bearbeitungsreglemente.
+die nach der Verordnung vom 14. Juni 199322 zum Bundesgesetz über den Datenschutz notwendigen Bearbeitungsreglemente.
 
 3. Abschnitt: Stammzellenregister
 Art. 50
 
 Führung des Registers
 
-1 Die Blutspende SRK Schweiz AG (Blutspende SRK)15 wird mit der Führung des
+1 Die Blutspende SRK Schweiz AG (Blutspende SRK)23 wird mit der Führung des
 
 Stammzellenregisters nach Artikel 62 des Transplantationsgesetzes beauftragt.
 2 Das BAG schliesst mit der Blutspende SRK zu diesem Zweck eine Vereinbarung
@@ -1337,10 +1147,24 @@ Meldepflicht
 1 Wer die zur Abklärung der Gewebeübereinstimmung notwendigen Daten bearbei-
 
 tet, muss diese der Blutspende SRK melden.
-2 Die Meldung erfolgt in pseudonymisierter Form und umfasst namentlich:
 
-14
-15
+21
+22
+23
+
+16
+
+SR 235.1
+SR 235.11
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
+wurde im ganzen Text vorgenommen.
+
+Transplantationsverordnung
+
+810.211
+
+2 Die Meldung erfolgt in pseudonymisierter Form und umfasst namentlich:
 
 a.
 
@@ -1362,17 +1186,6 @@ e.
 
 die Gewebemerkmale.
 
-SR 235.11
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
-wurde im ganzen Text vorgenommen.
-
-19
-
-810.211
-
-Medizin und Menschenwürde
-
 9. Kapitel: Schlussbestimmungen
 Art. 53
 
@@ -1380,12 +1193,12 @@ Nachführung der Anhänge
 
 Das Eidgenössische Departement des Innern kann die Anhänge 1–6 entsprechend
 der internationalen oder der technischen Entwicklung nachführen. Es nimmt Nachführungen, die sich als technische Handelshemmnisse auswirken können, im Einvernehmen mit dem Eidgenössischen Departement für Wirtschaft, Bildung und
-Forschung16 vor.
+Forschung24 vor.
 Art. 54
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 26. Juni 199617 über die Kontrolle von Transplantaten wird
+Die Verordnung vom 26. Juni 199625 über die Kontrolle von Transplantaten wird
 aufgehoben.
 Art. 55
 
@@ -1401,10 +1214,28 @@ Art. 56
 vor Inkrafttreten dieser Verordnung begonnen wurden, dürfen bis zur nächsten
 wesentlichen Änderung des Versuchsplans oder bis zum Ablauf der Bewilligung,
 längstens aber bis zum 1. Juli 2012, nach den Bestimmungen der Verordnung vom
-26. Juni 199618 über die Kontrolle von Transplantaten weitergeführt werden.
-2 …19
+26. Juni 199626 über die Kontrolle von Transplantaten weitergeführt werden.
+2 …27
 
-Art. 56a20
+24
+
+25
+26
+27
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
+[AS 1996 2309, 1999 1403, 2001 1508 3294 Ziff. II 10, 2002 82]
+[AS 1996 2309, 1999 1403, 2001 1508 3294 Ziff. II 10, 2002 82]
+Aufgehoben durch Ziff. I der V vom 10. Sept. 2008, mit Wirkung seit 15. Okt. 2008
+(AS 2008 4461).
+
+17
+
+810.211
+Art. 56a28
+
+Medizin und Menschenwürde
 
 Übergangsbestimmung zur Änderung vom 10. September 2008
 
@@ -1417,28 +1248,17 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2007 in Kraft.
 
-16
+28
 
-17
 18
-19
-20
 
-20
-
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
-[AS 1996 2309, 1999 1403, 2001 1508 3294 Ziff. II 10, 2002 82]
-[AS 1996 2309, 1999 1403, 2001 1508 3294 Ziff. II 10, 2002 82]
-Aufgehoben durch Ziff. I der V vom 10. Sept. 2008, mit Wirkung seit 15. Okt. 2008
-(AS 2008 4461).
 Eingefügt durch Ziff. I der V vom 10. Sept. 2008, in Kraft seit 15. Okt. 2008
 (AS 2008 4461).
 
 Transplantationsverordnung
 
 810.211
-Anhang 121
+Anhang 129
 (Art. 7, 27, 29 Abs. 1 Bst. a und 51 Abs. 3)
 
 Richtlinien
@@ -1446,53 +1266,50 @@ Richtlinien
 
 Ziffer II 1 und 2 sowie Ziffer III A–C der Medizinisch-ethischen Richtlinien
 der Schweizerischen Akademie der Medizinischen Wissenschaften zur Feststellung des Todes mit Bezug auf Organtransplantationen in der Fassung
-vom 24. Mai 201122.
+vom 24. Mai 201130.
 
 2.
 
-Leitlinie der Guten Klinischen Praxis der Internationalen Harmonisierungskonferenz in der Fassung vom 10. Juni 199623 (ICH-Leitlinie).
+…
 
 3.
 
 Richtlinien der World Marrow Donor Association in der Fassung vom
-1. November 200824.
+1. November 200831.
 
-21
+29
 
-Bereinigt gemäss Ziff. I Abs. 1 der V des EDI vom 12. Jan. 2010 (AS 2010 373) und
-Ziff. I der V des EDI vom 15. Aug. 2011, in Kraft seit 1. Sept. 2011 (AS 2011 3797).
+Bereinigt gemäss Ziff. I Abs. 1 der V des EDI vom 12. Jan. 2010 (AS 2010 373),
+Ziff. I der V des EDI vom 15. Aug. 2011 (AS 2011 3797) und Anhang 6 Ziff. 1 der V
+vom 20. Sept. 2013 über klinische Versuche, in Kraft seit 1. Jan. 2014 (AS 2013 3407).
 Der Text der Richtlinien kann beim Bundesamt für Gesundheit, Abteilung Biomedizin,
 3003 Bern kostenlos eingesehen werden. Er kann bei der Schweizerischen Akademie der
 Medizinischen Wissenschaften, Petersplatz 13, 4051 Basel bezogen oder unter der Internetadresse www.samw.ch > Ethik > Richtlinien abgerufen werden.
-Der Text der Leitlinie kann beim Bundesamt für Gesundheit, Abteilung Biomedizin,
-3003 Bern gegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse www.bag.admin.ch/transplantation/ abgerufen werden.
 Der Text der Richtlinien kann beim Bundesamt für Gesundheit, Abteilung Biomedizin,
 3003 Bern gegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse www.bag.admin.ch/transplantation/ abgerufen werden.
 
-22
+30
 
-23
+31
 
-24
-
-21
+19
 
 810.211
 
 Medizin und Menschenwürde
 
-Anhang 225
+Anhang 232
 (Art. 13, 14 Abs. 1 und 2, 16 Bst. d, 17 Bst. b, 18 Bst. b und 34 Bst. b)
 
 Internationale Regeln zur Sicherheit und Qualitätssicherung
 beim Umgang mit Organen, Geweben und Zellen
 Der Ratgeber des Europarates über die Sicherheit und die Qualitätssicherung von
-Organen, Geweben und Zellen in der Fassung von 200926 ist wie folgt anwendbar:
+Organen, Geweben und Zellen in der Fassung von 200933 ist wie folgt anwendbar:
 
-25
-26
+32
+33
 
-22
+20
 
 1.
 
@@ -1517,31 +1334,31 @@ Abteilung Biomedizin, 3003 Bern kostenlos eingesehen oder gegen Verrechnung in f
 Transplantationsverordnung
 
 810.211
-Anhang 327
+Anhang 334
 (Art. 14 Abs. 2)
 
 Internationale Regeln der Guten Herstellungspraxis
 Als Regeln der Guten Herstellungspraxis (Good Manufacturing Practice; GMP) sind
 folgende Bestimmungen anwendbar:
 
-27
-28
+34
+35
 
-29
+36
 
-30
+37
 
 1.
 
-Richtlinie 2003/94/EG der Kommission vom 8. Oktober 200328 zur Festlegung der Grundsätze und Leitlinien der Guten Herstellungspraxis für Humanarzneimittel und für zur Anwendung beim Menschen bestimmte Prüfpräparate.
+Richtlinie 2003/94/EG der Kommission vom 8. Oktober 200335 zur Festlegung der Grundsätze und Leitlinien der Guten Herstellungspraxis für Humanarzneimittel und für zur Anwendung beim Menschen bestimmte Prüfpräparate.
 
 2.
 
-Leitfaden für die Gute Herstellungspraxis, Humanarzneimittel und Tierarzneimittel der Europäischen Kommission (EudraLex, Band 4)29.
+Leitfaden für die Gute Herstellungspraxis, Humanarzneimittel und Tierarzneimittel der Europäischen Kommission (EudraLex, Band 4)36.
 
 3.
 
-Grundsätze und Leitlinien der Guten Herstellungspraxis nach dem Übereinkommen vom 8. Oktober 197030 zur gegenseitigen Anerkennung von Inspektionen betreffend die Herstellung pharmazeutischer Produkte in der Fassung vom Januar 2009.
+Grundsätze und Leitlinien der Guten Herstellungspraxis nach dem Übereinkommen vom 8. Oktober 197037 zur gegenseitigen Anerkennung von Inspektionen betreffend die Herstellung pharmazeutischer Produkte in der Fassung vom Januar 2009.
 
 Bereinigt gemäss Ziff. II Abs. 2 der V vom 10. Sept. 2008 (AS 2008 4461) und Ziff. I
 Abs. 1 der V des EDI vom 12. Jan. 2010, in Kraft seit 1. Febr. 2010 (AS 2010 373).
@@ -1556,37 +1373,37 @@ Practices (2009)» kann beim Bundesamt für Gesundheit, Abteilung Biomedizin,
 SR 0.812.101. Der Text der Grundsätze und Leitlinien kann beim Bundesamt für Gesundheit, Abteilung Biomedizin, 3003 Bern gegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse www.bag.admin.ch/transplantation/ abgerufen
 werden.
 
-23
+21
 
 810.211
 
 Medizin und Menschenwürde
 
-Anhang 431
+Anhang 438
 (Art. 14 Abs. 3)
 
 Internationale Regeln für den Umgang mit Blut-Stammzellen
 Als Regeln für den Umgang mit Blut-Stammzellen sind folgende Bestimmungen
 anwendbar:
 
-31
-32
+38
+39
 
-33
+40
 
-24
+22
 
 1.
 
 Internationale Normen für die Entnahme, Aufbereitung und Transplantation
 von hämatopoietischen Stammzellen, Vierte Version in der Fassung vom
-Oktober 200832.
+Oktober 200839.
 
 2.
 
 Internationale Normen für die Entnahme, Aufbereitung, Testung, Lagerung,
 Auswahl und Abgabe von Nabelschnurblut, in der Fassung vom Dezember
-200833.
+200840.
 
 Fassung gemäss Ziff. I Abs. 2 der V des EDI vom 12. Jan. 2010, in Kraft seit
 1. Febr. 2010 (AS 2010 373).
@@ -1600,7 +1417,7 @@ oder unter der Internetadresse www.bag.admin.ch/transplantation/ abgerufen werde
 Transplantationsverordnung
 
 810.211
-Anhang 534
+Anhang 541
 (Art. 14 Abs. 3, 23 Abs. 2)
 
 Beurteilung der Spendetauglichkeit, Ausschluss von der Spende,
@@ -1637,12 +1454,12 @@ bei Personen:
 mit Ausnahme von Personen mit Retinoblastom, hämatologischen
 Neoplasien oder malignen Tumoren des Augenhintergrunds.
 
-34
+41
 
 Bereinigt gemäss Ziff. II Abs. 2 der V vom 10. Sept. 2008 (AS 2008 4461) und Ziff. I
 Abs. 1 der V des EDI vom 12. Jan. 2010, in Kraft seit 1. Febr. 2010 (AS 2010 373).
 
-25
+23
 
 810.211
 
@@ -1709,7 +1526,7 @@ d. Toxoplasma gondii;
 e. Herpes-simplex-Virus;
 f. Herpes-Zoster-Virus.
 
-26
+24
 
 Transplantationsverordnung
 
@@ -1775,7 +1592,7 @@ Ist das Testergebnis reaktiv auf HIV, so dürfen Organe und Inseln transplantier
 
 Ist das Testergebnis reaktiv auf HBV, so dürfen Organe und Inseln transplantiert werden, wenn:
 
-27
+25
 
 810.211
 
@@ -1833,7 +1650,7 @@ und positiv auf die Antikörper anti-HBc, so dürfen andere Gewebe oder Zellen t
 
 Die Ziffern 6.3.3 und 6.3.4 gelten für Inseln nicht.
 
-28
+26
 
 Transplantationsverordnung
 
@@ -1889,7 +1706,7 @@ b. Intensivstation;
 c. Operationssäle;
 d. Transplantationskoordination;
 
-29
+27
 
 810.211
 
@@ -1909,7 +1726,7 @@ Mikrobiologisches Laboratorium.
 
 Laboratorium zur Bestimmung der Immunsuppressiva-Serumspiegel.
 
-30
+28
 
 Transplantationsverordnung
 
@@ -1919,16 +1736,16 @@ Anhang 7
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…35
+…42
 
-35
+42
 
 Die Änderungen können unter AS 2007 1961 konsultiert werden.
 
-31
+29
 
 810.211
 
-32
+30
 
 Medizin und Menschenwürde

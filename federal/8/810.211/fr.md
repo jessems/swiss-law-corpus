@@ -4,8 +4,8 @@ sr: "810.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/280"
 title: "Ordonnance du 16 mars 2007 sur la transplantation d'organes, de tissus et de cellules d'origine humaine (Ordonnance sur la transplantation)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-280-20130101-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-280-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 sur la transplantation d’organes, de tissus et de cellules
 d’origine humaine
 (Ordonnance sur la transplantation)
-du 16 mars 2007 (Etat le 1er janvier 2013)
+du 16 mars 2007 (Etat le 1er janvier 2014)
 
 Le Conseil fédéral suisse,
 vu les art. 2, al. 3, 8, al. 8, 9, al. 2, 10, al. 3, 14, al. 4, 15, 24, al. 2, 25, al. 4, 26,
@@ -37,7 +37,7 @@ a.
 l’utilisation d’organes, de tissus et de cellules d’origine humaine, notamment:
 1. leur prélèvement sur des personnes décédées ou sur des personnes
 vivantes,
-2. les essais cliniques de transplantation,
+2.2 …
 3. la transplantation de tissus ou de cellules issus d’embryons ou de fœtus;
 
 b.
@@ -52,30 +52,35 @@ les tâches liées à la tenue du registre des cellules souches.
 
 d’organes, de tissus ou de cellules destinés à une transplantation
 autogène est régie:
-a.
-
-par les art. 2, 19, 26 à 33, 37 à 44, 48, 49 et 56;
-
-b.2 en outre, par les art. 13, 14, al. 2 et 3, et par l’art. 15a lorsque les organes,
+a.3 par les art. 2, 19, 26, 37 à 44, 48, 49 et 56;
+b.4 en outre, par les art. 13, 14, al. 2 et 3, et par l’art. 15a lorsque les organes,
 tissus ou cellules sont préparés avant la transplantation.
+
 3 La présente ordonnance ne s’applique pas à l’utilisation de transplants standardi-
 
-sés. L’utilisation d’organes, de tissus ou de cellules servant à la fabrication de transplants standardisés autogènes est régie par les art. 48 et 49; l’utilisation d’organes,
-de tissus ou de cellules servant à la fabrication de transplants standardisés allogènes
-est régie en outre par les art. 3 à 12.
-RO 2007 1961
+sés. L’utilisation d’organes, de tissus ou de cellules servant à la fabrication de transRO 2007 1961
 1
 RS 810.21
 2
+Abrogé par le ch. 1 de l’annexe 6 à l’O du 20 sept. 2013 sur les essais cliniques, avec
+effet au 1er janv. 2014 (RO 2013 3407).
+3
+Nouvelle teneur selon le ch. 1 de l’annexe 6 à l’O du 20 sept. 2013 sur les essais
+cliniques, en vigueur depuis le 1er janv. 2014 (RO 2013 3407).
+4
 Nouvelle teneur selon le ch. I de l’O du 10 sept. 2008, en vigueur depuis le 15 oct. 2008
 (RO 2008 4461).
 
 1
 
 810.211
-Art. 2
 
 Médecine et dignité humaine
+
+plants standardisés autogènes est régie par les art. 48 et 49; l’utilisation d’organes,
+de tissus ou de cellules servant à la fabrication de transplants standardisés allogènes
+est régie en outre par les art. 3 à 12.
+Art. 25
 
 Définitions
 
@@ -88,30 +93,11 @@ préparation, leur importation, leur exportation, leur stockage et leur transpla
 b.
 
 préparation: toute activité consistant à préparer des organes, des tissus ou
-des cellules en vue d’une transplantation ultérieure, sans modifier leurs propriétés physiologiques ni leurs fonctions; par préparation on entend notamment la culture;
+des cellules en vue d’une transplantation ultérieure, sans modifier leurs propriétés physiologiques ni leurs fonctions; par préparation on entend notamment la culture.
 
-c.
+2 Au surplus, les définitions données à l’art. 2 de l’ordonnance du 20 septembre
 
-essai clinique: toute étude visant à vérifier systématiquement la sécurité ou
-l’efficacité d’un prélèvement ou d’une transplantation et des techniques chirurgicales et méthodes de préparation utilisées à cet effet;
-
-d.
-
-promoteur: toute personne ou organisation qui assume la responsabilité du
-lancement, de la gestion ou du financement d’un essai clinique;
-
-e.
-
-investigateur: toute personne responsable de la réalisation pratique d’un
-essai clinique ainsi que de la protection de la santé et du bien-être des sujets
-de recherche; lorsqu’un investigateur lance lui-même un essai clinique et en
-assume l’entière responsabilité, il est également considéré comme promoteur;
-
-f.
-
-sujet de recherche: toute personne qui participe à un essai clinique et dont
-les organes, tissus ou cellules sont prélevés ou transplantés ou qui appartient
-à un groupe témoin.
+2013 sur les essais cliniques6 sont applicables.
 
 Chapitre 2
 Prélèvement d’organes, de tissus ou de cellules sur des personnes
@@ -124,9 +110,6 @@ Art. 3
 Proches
 
 Sont réputés proches selon l’art. 8, al. 8, de la loi sur la transplantation:
-
-2
-
 a.
 
 le conjoint, le partenaire enregistré ou la personne ayant mené de fait une vie
@@ -145,17 +128,27 @@ d.
 les autres personnes qui entretenaient des liens étroits avec la personne
 décédée.
 
-Ordonnance sur la transplantation
-
 Art. 4
-
-810.211
 
 Absence de documents attestant le consentement ou le refus
 
 1 En l’absence de documents attestant le consentement ou le refus de la personne
 
-décédée, il est demandé à au moins un des proches s’il a connaissance d’une déclaration de don faite par la personne décédée ou s’il peut désigner une autre personne
+décédée, il est demandé à au moins un des proches s’il a connaissance d’une déclara-
+
+5
+6
+
+2
+
+Nouvelle teneur selon le ch. 1 de l’annexe 6 à l’O du 20 sept. 2013 sur les essais cliniques, en vigueur depuis le 1er janv. 2014 (RO 2013 3407).
+RS 810.305
+
+Ordonnance sur la transplantation
+
+810.211
+
+tion de don faite par la personne décédée ou s’il peut désigner une autre personne
 ayant connaissance d’une telle déclaration.
 2 Si plusieurs proches sont consultés et que les déclarations dont ils ont connaissance
 
@@ -354,7 +347,7 @@ Assurance
 1 Quiconque prélève des organes, des tissus ou des cellules sur une personne vivante
 
 doit veiller à ce qu’un contrat d’assurance au sens de la loi du 2 avril 1908 sur le
-contrat d’assurance3 ait été conclu pour cette personne pour les risques de décès et
+contrat d’assurance7 ait été conclu pour cette personne pour les risques de décès et
 d’invalidité liés au prélèvement et pour une durée de douze mois au minimum à
 compter de la date du prélèvement.
 2 En cas de décès, la prestation d’assurance s’élève à 250 000 francs. Le droit à la
@@ -364,7 +357,7 @@ prestation revient aux survivants.
 
 prestation d’assurance est calculée d’après les dispositions sur l’évaluation des
 indemnités pour atteinte à l’intégrité prévues dans l’annexe 3 de l’ordonnance du
-20 décembre 1982 sur l’assurance-accidents4.
+20 décembre 1982 sur l’assurance-accidents8.
 Art. 12
 
 Indemnisation des frais
@@ -373,8 +366,8 @@ Sont considérés comme autres coûts à rembourser en vertu de l’art. 14, al.
 de la loi sur la transplantation tous les frais attestés que le prélèvement d’organes, de
 tissus ou de cellules occasionne au donneur, en particulier:
 
-3
-4
+7
+8
 
 a.
 
@@ -437,13 +430,13 @@ Obligation de déclarer
 
 Art. 15
 
-Prélèvement d’organes, de tissus et de cellules5
+Prélèvement d’organes, de tissus et de cellules9
 
 La déclaration concernant le prélèvement d’organes, de tissus ou de cellules ou la
 transplantation de tissus ou de cellules doit être déposée au plus tard à la fin du mois
 d’avril pour l’année civile écoulée et indiquer:
 
-5
+9
 
 6
 
@@ -468,7 +461,7 @@ Introduit par le ch. I de l’O du 10 sept. 2008, en vigueur depuis le 15 oct. 2
 
 Ordonnance sur la transplantation
 
-Art. 15a6
+Art. 15a10
 
 810.211
 
@@ -489,7 +482,7 @@ Transplantation d’organes
 
 L’autorisation de transplanter des organes est délivrée si:
 
-6
+10
 
 a.
 
@@ -581,10 +574,10 @@ modifiés
 1 Toute personne qui souhaite transplanter, dans le cadre d’un traitement standard,
 
 des organes, des tissus ou des cellules génétiquement modifiés, ou les remettre à des
-tiers, doit être titulaire d’une autorisation de l’OFSP.7
+tiers, doit être titulaire d’une autorisation de l’OFSP.11
 2 L’autorisation est délivrée si:
 
-7
+11
 
 8
 
@@ -654,7 +647,7 @@ f.
 
 toute autre donnée que les centres de transplantation collectent à partir
 d’études ou de registres nationaux et internationaux ainsi que les évaluations
-y relatives.8
+y relatives.12
 
 3 Le Département fédéral de l’intérieur peut:
 
@@ -671,7 +664,7 @@ prévoir que les centres de transplantation soumettent à l’OFSP d’autres do
 
 programme de transplantation doit:
 
-8
+12
 
 a.
 
@@ -784,195 +777,13 @@ Désignation des organes, tissus ou cellules génétiquement modifiés
 Les organes, tissus ou cellules génétiquement modifiés doivent porter la mention
 «génétiquement modifiés».
 
-Chapitre 5
-Section 1
-
-Essais cliniques
-Dispositions générales
-
+Chapitre 513 Essais cliniques
 Art. 26
-
-Application de la législation sur les produits thérapeutiques
-
-1 Les art. 6, 7, 8, al. 1, 9 à 12, 20 à 23, 25 et 26a de l’ordonnance du 17 octobre 2001
-
-sur les essais cliniques de produits thérapeutiques (OClin)9 sont applicables.
-2 Les obligations imposées par les art. 12 et 20 à 23 OClin à l’égard de l’Institut
-
-suisse des produits thérapeutiques sont imposées à l’égard de l’OFSP en ce qui
-concerne les essais cliniques de transplantation d’organes, de tissus ou de cellules.
-Art. 27
-
-Directives des bonnes pratiques cliniques
-
-Les essais cliniques de transplantation d’organes, de tissus ou de cellules doivent
-être conformes aux Directives des bonnes pratiques cliniques visées à l’annexe 1,
-ch. 2.
-
-Section 2
-
-Obligation de déclarer
-
-Art. 28
-
-Déclaration de l’essai clinique à l’OFSP
-
-Le promoteur est tenu de déclarer à l’OFSP tout essai clinique n’exigeant pas
-d’autorisation en vertu de l’art. 31 avant de procéder à la réalisation de l’essai.
-Art. 29
-
-Dossier
-
-1 La personne qui déclare un essai clinique doit déposer un dossier complet compre-
-
-nant:
-
-9
-
-RS 812.214.2
-
-11
-
-810.211
-
-Médecine et dignité humaine
-
-a.
-
-la documentation définie dans les Directives des bonnes pratiques cliniques
-(annexe 1, ch. 2);
-
-b.
-
-l’avis favorable de la commission d’éthique compétente et les documents
-complémentaires que celle-ci a approuvés.
-
-2 Si le promoteur ou l’investigateur délègue certaines tâches à un organisme de
-
-recherche sous contrat, une copie du contrat conclu entre les deux parties doit être
-jointe au dossier.
-Art. 30
-
-Lancement de l’essai clinique
-
-1 L’OFSP examine la déclaration d’un essai clinique dans les 30 jours à compter de
-
-la réception de la déclaration et communique immédiatement ses objections éventuelles au promoteur.
-2 S’il n’a aucune objection à formuler ou si ses objections ont pu être levées, l’OFSP
-
-attribue un numéro de référence à l’essai clinique et le communique au promoteur.
-L’essai clinique peut débuter dès que le numéro de référence a été communiqué.
-
-Section 3
-Autorisation des essais cliniques de transplantation d’organes, de tissus
-ou de cellules génétiquement modifiés
-Art. 31
-1 Toute personne qui souhaite procéder à des essais cliniques de transplantation
-
-d’organes, de tissus ou de cellules génétiquement modifiés doit être titulaire d’une
-autorisation de l’OFSP.
-2 L’autorisation est délivrée si:
-
-12
-
-a.
-
-l’entreprise dispose d’un responsable technique ayant les connaissances et
-l’expérience nécessaires, habilité à donner des instructions dans son domaine
-d’activité et responsable de la qualité;
-
-b.
-
-la qualité et la sécurité biologique des organes, des tissus ou des cellules
-génétiquement modifiés sont garanties vis-à-vis du sujet de recherche et, en
-général, pour l’être humain, les animaux et l’environnement;
-
-c.
-
-les exigences visées aux art. 26, 27 et 44 sont remplies;
-
-d.
-
-l’OFEV a, en considération de la protection de l’environnement et de la protection indirecte de l’être humain, donné son accord pour l’essai.
-
-Ordonnance sur la transplantation
-
-810.211
-
-Section 4
-
-Modifications, inspections et mesures administratives
-
-Art. 32
-
-Modifications apportées en cours d’essai clinique
-
-1 Le promoteur déclare à l’OFSP toute modification des éléments du dossier visé à
-
-l’art. 29.
-2 Si le promoteur apporte des modifications essentielles au protocole après le début
-
-de l’essai clinique, l’investigateur doit obtenir à ce sujet l’avis de la commission
-d’éthique compétente.
-3 Sont notamment réputées essentielles les modifications qui:
-
-a.
-
-risquent d’avoir des effets sur la sécurité des sujets de recherche;
-
-b.
-
-influent sur les autres données et documents évalués par la commission
-d’éthique.
-
-4 L’OFSP examine les modifications visées à l’al. 2 dans les 30 jours à compter de la
-
-réception de la déclaration. S’il n’a aucune objection à formuler ou si ses objections
-ont pu être levées et si la commission d’éthique approuve les modifications, l’OFSP
-donne son accord à la réalisation de l’essai clinique selon le protocole modifié.
-5 Si le promoteur apporte au protocole des modifications ne relevant pas de l’al. 3,
-
-l’investigateur doit les déclarer à la commission d’éthique.
-6 Si
-
-l’essai requiert une autorisation, les modifications doivent elles aussi faire
-l’objet d’une autorisation. Le titulaire de l’autorisation remet à l’OFSP une demande
-indiquant les modifications approuvées ou non contestées par la commission
-d’éthique.
-Art. 33
-
-Inspections et mesures administratives
-
-1 L’OFSP peut, en tout temps, procéder ou faire procéder à des inspections; il peut
-
-également consulter tous les documents et données concernant un essai clinique. Il
-peut charger les cantons ou des tiers d’effectuer des inspections.
-2 Il peut interrompre l’essai clinique, le soumettre à des conditions et des charges ou
-
-l’interdire:
-a.
-
-s’il y a des raisons de penser que les exigences fixées ne sont plus remplies,
-que le dossier visé à l’art. 29 a été modifié sans que les modifications aient
-été déclarées ou que l’essai n’est pas conduit conformément au dossier;
-
-b.
-
-si de nouvelles informations relatives à l’innocuité ou aux bases scientifiques l’exigent.
-
-3 Si la sécurité des sujets de recherche n’est pas mise en danger, l’OFSP donne au
-
-promoteur ou à l’investigateur la possibilité de prendre position avant qu’il rende sa
-décision. Il lui accorde un délai d’une semaine à cet effet.
-4 Il communique immédiatement à la commission d’éthique compétente les mesures
-
-prises en vertu de l’al. 2.
-
-13
-
-810.211
-
-Médecine et dignité humaine
+L’ordonnance du 20 septembre 2013 sur les essais cliniques14 est applicable aux
+essais cliniques de transplantation d’organes, de tissus ou de cellules d’origine
+humaine.
+Art. 27 à 33
+Abrogés
 
 Chapitre 6
 Utilisation de tissus ou de cellules issus d’embryons ou de fœtus
@@ -983,6 +794,10 @@ du personnel et à l’exploitation
 
 L’autorisation de transplanter des tissus ou des cellules issus d’embryons ou de
 fœtus est délivrée si:
+
+13
+14
+
 a.
 
 l’entreprise dispose d’un responsable technique ayant les connaissances et
@@ -994,7 +809,16 @@ b.
 le système d’assurance qualité respecte les exigences fixées dans l’annexe 2,
 ch. 1.
 
+Nouvelle teneur selon le ch. 1 de l’annexe 6 à l’O du 20 sept. 2013 sur les essais
+cliniques, en vigueur depuis le 1er janv. 2014 (RO 2013 3407).
+RS 810.305
+
+11
+
+810.211
 Art. 35
+
+Médecine et dignité humaine
 
 Information de la donneuse
 
@@ -1037,10 +861,6 @@ seront soumis aux fins de protéger le receveur.
 
 consentement ou non.
 
-14
-
-Ordonnance sur la transplantation
-
 Chapitre 7
 
 Procédure d’autorisation
@@ -1049,35 +869,18 @@ Art. 37
 
 Demande
 
-810.211
-
 1 La demande d’autorisation doit être adressée à l’OFSP.
-2 La demande d’autorisation d’un essai clinique de transplantation d’organes, de
-
-tissus ou de cellules génétiquement modifiés doit comprendre:
-a.
-
-le dossier visé à l’art. 29;
-
-b.10 les données concernant les risques pour l’être humain, les animaux et
-l’environnement; ces données doivent aussi comprendre les résultats de
-l’évaluation des risques effectuée en application de l’ordonnance du 9 mai
-2012 sur l’utilisation confinée11 ou menée dans le cadre d’une procédure
-étrangère applicable à l’utilisation d’organismes en milieu confiné;
-c.
-
-l’évaluation des risques liés à la transplantation pour l’être humain, les animaux et l’environnement;
-
-d.
-
-la description des mesures de sécurité nécessaires à la protection de l’être
-humain, des animaux et de l’environnement, notamment pour éviter une dissémination de microorganismes dans l’environnement pendant et après la
-transplantation, ainsi que lors du transport, du stockage et de l’élimination.
-
+2 …15
 3 La demande d’autorisation pour la transplantation, dans le cadre d’un traitement
 
 standard, d’organes, de tissus ou de cellules génétiquement modifiés ou pour leur
 remise à des tiers doit comprendre:
+
+15
+16
+
+12
+
 a.
 
 une documentation scientifique faisant état des résultats des essais cliniques
@@ -1085,27 +888,36 @@ et des examens précliniques;
 
 b.
 
-les documents visés à l’al. 2, let. b à d.
+les données relatives aux risques que les organes, les tissus ou les cellules
+présentent pour l’être humain, l’animal et l’environnement, y compris les
+analyses de risques effectuées en vertu de l’ordonnance du 25 août 1999 sur
+l’utilisation confinée16 ou en vertu d’une procédure à l’étranger relative aux
+systèmes confinés;
 
-4 La demande d’autorisation d’un essai clinique de transplantation de tissus ou de
+Abrogé par le ch. 1 de l’annexe 6 à l’O du 20 sept. 2013 sur les essais cliniques, avec
+effet au 1er janv. 2014 (RO 2013 3407).
+RS 814.912
 
-cellules issus d’embryons ou de fœtus doit comprendre:
-a.
+Ordonnance sur la transplantation
 
-le dossier visé à l’art. 29;
+810.211
 
-b.
+c.
 
-les documents et les formulaires rendant compte de l’information fournie à
-la donneuse ou au couple concerné et de leur consentement.
+une évaluation des risques liés à la transplantation pour l’être humain,
+l’animal et l’environnement;
 
+d.
+
+une description des mesures de sécurité nécessaires à la protection de l’être
+humain, de l’animal et de l’environnement, notamment afin d’empêcher la
+libération de microorganismes dans l’environnement pendant et après la
+transplantation, lors du transport, du stockage et du traitement des déchets.17
+
+4 …18
 5 La demande d’autorisation pour la transplantation, dans le cadre d’un traitement
 
 standard, de tissus ou de cellules issus d’embryons ou de fœtus doit comprendre:
-
-10
-11
-
 a.
 
 une documentation scientifique faisant état des résultats des essais cliniques
@@ -1116,16 +928,7 @@ b.
 les documents et les formulaires rendant compte de l’information fournie à
 la donneuse ou au couple concerné et de leur consentement.
 
-Nouvelle teneur selon le ch. 3 de l’annexe 5 à l’O du 9 mai 2012 sur l’utilisation confinée,
-en vigueur depuis le 1er juin 2012 (RO 2012 2777).
-RS 814.912
-
-15
-
-810.211
 Art. 38
-
-Médecine et dignité humaine
 
 Evaluation scientifique de la demande d’autorisation
 
@@ -1162,23 +965,33 @@ autre manière que les conditions d’octroi de l’autorisation sont remplies.
 2 Il peut, en tout temps, procéder à des inspections complémentaires. Il peut charger
 
 les cantons ou des tiers de procéder à des inspections.
+
+17
+18
+
+Nouvelle teneur selon le ch. 1 de l’annexe 6 à l’O du 20 sept. 2013 sur les essais
+cliniques, en vigueur depuis le 1er janv. 2014 (RO 2013 3407).
+Abrogé par le ch. 1 de l’annexe 6 à l’O du 20 sept. 2013 sur les essais cliniques, avec
+effet au 1er janv. 2014 (RO 2013 3407).
+
+13
+
+810.211
 Art. 41
+
+Médecine et dignité humaine
 
 Etendue et durée de validité de l’autorisation
 
 1 L’autorisation est délivrée au nom du requérant; elle n’est pas transmissible.
 2 Sa durée de validité est de cinq ans au maximum.
-3 L’autorisation délivrée pour un essai clinique est valable jusqu’à la fin de l’essai,
+3 …19
 
-mais pendant cinq ans au maximum.
 Art. 42
 
 Suspension et retrait
 
 L’OFSP peut suspendre ou retirer l’autorisation lorsque:
-
-16
-
 a.
 
 les conditions d’octroi de l’autorisation ne sont pas ou ne sont plus remplies;
@@ -1192,11 +1005,7 @@ c.
 de nouvelles informations relatives à l’innocuité ou aux bases scientifiques
 l’exigent.
 
-Ordonnance sur la transplantation
-
 Art. 43
-
-810.211
 
 Publication
 
@@ -1234,6 +1043,11 @@ Définition et garantie des procédures
 
 définissent notamment les procédures ci-après et assurent leur déroulement
 24 heures sur 24:
+
+19
+
+14
+
 a.
 
 identification et prise en charge des donneurs potentiels d’organes, de tissus
@@ -1243,7 +1057,14 @@ b.
 
 constatation du décès;
 
+Abrogé par le ch. 1 de l’annexe 6 à l’O du 20 sept. 2013 sur les essais cliniques, avec
+effet au 1er janv. 2014 (RO 2013 3407).
+
+Ordonnance sur la transplantation
+
 c.
+
+810.211
 
 information et prise en charge des proches, demande du consentement y
 comprise.
@@ -1280,11 +1101,6 @@ comprise;
 e.
 
 communication au service national des attributions du nom des donneurs;
-17
-
-810.211
-
-Médecine et dignité humaine
 
 f.
 
@@ -1340,6 +1156,11 @@ l’al. 1.
 3 Il collabore avec le service national des attributions, les centres de transplantation
 
 et les banques de tissus et de cellules.
+15
+
+810.211
+
+Médecine et dignité humaine
 
 Section 2
 
@@ -1359,19 +1180,8 @@ institutions étrangères et à des organisations internationales.
 3 Le traitement des données et les droits des personnes qui font l’objet d’un traite-
 
 ment de données sont régis par la loi fédérale du 19 juin 1992 sur la protection des
-données12.
-
-12
-
-18
-
-RS 235.1
-
-Ordonnance sur la transplantation
-
+données20.
 Art. 49
-
-810.211
 
 Sécurité des données
 
@@ -1379,7 +1189,7 @@ Les organes chargés de l’exécution de la législation prennent les mesures t
 et organisationnelles prévues par la législation sur la protection des données pour
 empêcher que des données personnelles ne soient perdues, traitées ou consultées
 sans autorisation, ou encore volées par des tiers. Ils établissent notamment le règlement de traitement prévu par l’ordonnance du 14 juin 1993 relative à la loi fédérale
-sur la protection des données13.
+sur la protection des données21.
 
 Section 3
 
@@ -1391,7 +1201,7 @@ Tenue du registre des cellules souches
 
 1 La tenue du registre des cellules souches visé à l’art. 62 de la loi sur la transplan-
 
-tation est confiée à Transfusion CRS Suisse SA (Transfusion CRS)14.
+tation est confiée à Transfusion CRS Suisse SA (Transfusion CRS)22.
 2 A cet effet, l’OFSP conclut avec Transfusion CRS un accord qui règle notamment
 
 la rémunération, par la Confédération, des tâches déléguées.
@@ -1408,6 +1218,23 @@ ou de l’étranger.
 2 Elle coordonne le prélèvement, le typage tissulaire et la transplantation des cellules
 
 souches hématopoïétiques et assure le suivi de l’état de santé du donneur.
+
+20
+21
+22
+
+16
+
+RS 235.1
+RS 235.11
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
+de cette mod. dans tout le texte.
+
+Ordonnance sur la transplantation
+
+810.211
+
 3 Elle remplit les tâches qui lui sont assignées dans le respect des directives visées à
 
 l’annexe 1, ch. 3.
@@ -1419,9 +1246,6 @@ Obligation de communiquer des données
 
 tissus doit communiquer ces données à Transfusion CRS.
 2 La communication se fait sous une forme pseudonymisée et comprend notamment:
-
-13
-14
 
 a.
 
@@ -1443,17 +1267,6 @@ e.
 
 les caractéristiques tissulaires.
 
-RS 235.11
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
-de cette mod. dans tout le texte.
-
-19
-
-810.211
-
-Médecine et dignité humaine
-
 Chapitre 9
 
 Dispositions finales
@@ -1465,12 +1278,12 @@ Mise à jour des annexes
 Le Département fédéral de l’intérieur peut mettre à jour les annexes 1 à 6 afin de les
 adapter aux évolutions internationales ou aux progrès techniques. Il procède aux
 mises à jour qui pourraient constituer des entraves techniques au commerce en
-accord avec le Département fédéral de l’économie, de la formation et de la recherche15.
+accord avec le Département fédéral de l’économie, de la formation et de la recherche23.
 Art. 54
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 26 juin 1996 sur le contrôle des transplants16 est abrogée.
+L’ordonnance du 26 juin 1996 sur le contrôle des transplants24 est abrogée.
 Art. 55
 
 Modification du droit en vigueur
@@ -1484,10 +1297,25 @@ Dispositions transitoires
 
 cés avant l’entrée en vigueur de la présente ordonnance peuvent être poursuivis
 jusqu’à la prochaine modification essentielle apportée au protocole ou jusqu’à
-l’expiration de l’autorisation, mais jusqu’au 1er juillet 2012 au plus tard, conformément aux dispositions de l’ordonnance du 26 juin 1996 sur le contrôle des transplants17.
-2 …18
+l’expiration de l’autorisation, mais jusqu’au 1er juillet 2012 au plus tard, conformément aux dispositions de l’ordonnance du 26 juin 1996 sur le contrôle des transplants25.
+23
+24
+25
 
-Art. 56a19
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+[RO 1996 2309, 1999 1403, 2001 1508 3294 ch. II 10, 2002 82]
+[RO 1996 2309, 1999 1403, 2001 1508 3294 ch. II 10, 2002 82]
+
+17
+
+810.211
+
+Médecine et dignité humaine
+
+2 …26
+
+Art. 56a27
 
 Dispositions transitoires relative à la modification
 du 10 septembre 2008
@@ -1501,18 +1329,11 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 2007.
 
-15
-16
-17
+26
+27
+
 18
-19
 
-20
-
-La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-[RO 1996 2309, 1999 1403, 2001 1508 3294 ch. II 10, 2002 82]
-[RO 1996 2309, 1999 1403, 2001 1508 3294 ch. II 10, 2002 82]
 Abrogé par le ch. I de l’O du 10 sept. 2008, avec effet au 15 oct. 2008 (RO 2008 4461).
 Introduit par le ch. I de l’O du 10 sept. 2008, en vigueur depuis le 15 oct. 2008
 (RO 2008 4461).
@@ -1520,7 +1341,7 @@ Introduit par le ch. I de l’O du 10 sept. 2008, en vigueur depuis le 15 oct. 2
 Ordonnance sur la transplantation
 
 810.211
-Annexe 120
+Annexe 128
 (art. 7, 27, 29, al. 1, let. a, et 51, al. 3)
 
 Directives
@@ -1529,56 +1350,52 @@ Directives
 Ch. II, chap. 1 et 2, et ch. III, chap. A à C, des directives médico-éthiques de
 l’Académie suisse des sciences médicales relatives au diagnostic de la mort
 dans le contexte de la transplantation d’organes, dans leur version du
-24 mai 201121.
+24 mai 201129.
 
 2.
 
-Directives des bonnes pratiques cliniques de la Conférence internationale sur
-l’harmonisation (Directives ICH), dans leur version du 10 juin 199622.
+…
 
 3.
 
-Lignes directrices de la World Marrow Donor Association (association mondiale des donneurs de moelle), dans leur version du 1er novembre 200823.
+Lignes directrices de la World Marrow Donor Association (association mondiale des donneurs de moelle), dans leur version du 1er novembre 200830.
 
-20
-21
+28
 
-22
-
-23
-
-Mise à jour selon le ch. I al. 1 de l’O du DFI du 12 janv. 2010 (RO 2010 373) et le ch. I
-de l’O du DFI du 15 août 2011, en vigueur depuis le 1er sept. 2011 (RO 2011 3797).
+Mise à jour selon le ch. I al. 1 de l’O du DFI du 12 janv. 2010 (RO 2010 373), le ch. I de
+l’O du DFI du 15 août 2011 (RO 2011 3797) et le ch. 1 de l’annexe 6 à l’O du
+20 sept. 2013 sur les essais cliniques, en vigueur depuis le 1er janv. 2014 (RO 2013 3407).
 Ce texte peut être consulté gratuitement auprès de l’Office fédéral de la santé publique,
 division Biomédecine, 3003 Berne. Il peut être obtenu auprès de l’Académie suisse des
 sciences médicales, Petersplatz 13, 4051 Bâle ou téléchargé à l’adresse Internet
 www.samw.ch > Ethique > Directives.
 Ce texte peut être commandé contre paiement, consulté gratuitement auprès de l’Office
-fédéral de la santé publique, division Biomédecine, 3003 Berne ou téléchargé à l’adresse
-Internet www.bag.admin.ch/transplantation/.
-Ce texte peut être commandé contre paiement, consulté gratuitement auprès de l’Office
 fédéral de le santé publique, division Biomédecine, 3003 Berne ou téléchargé à l’adresse
 Internet www.bag.admin.ch/transplantation/.
 
-21
+29
+
+30
+
+19
 
 810.211
 
 Médecine et dignité humaine
 
-Annexe 224
+Annexe 231
 (art. 13, 14, al. 1 et 2, 16, let. d, 17, let. b, 18, let. b, et 34, let. b)
 
 Règles internationales concernant la sécurité et l’assurance
 qualité applicables à l’utilisation d’organes, de tissus et
 de cellules
 Le Guide sur la sécurité et l’assurance de qualité des organes, tissus et cellules du
-Conseil de l’Europe, dans sa version de 200925, est applicable de la façon suivante:
+Conseil de l’Europe, dans sa version de 200932, est applicable de la façon suivante:
 
-24
-25
+31
+32
 
-22
+20
 
 1.
 
@@ -1602,36 +1419,36 @@ Le Guide sur la sécurité et l’assurance de qualité des organes, tissus et c
 
 Ordonnance sur la transplantation
 
-Annexe 326
+Annexe 333
 (art. 14, al. 2)
 
 Règles internationales de Bonnes pratiques de fabrication
 Les dispositions applicables au titre des règles de Bonnes pratiques de fabrication
 (BPF) sont les suivantes:
 
-26
-27
+33
+34
 
-28
+35
 
-29
+36
 
 1.
 
 Directive 2003/94/CE de la Commission du 8 octobre 2003 établissant les
 principes et lignes directrices de bonnes pratiques de fabrication concernant
 les médicaments à usage humain et les médicaments expérimentaux à usage
-humain27;
+humain34;
 
 2.
 
-Guide de bonnes pratiques de fabrication établies par la Commission européenne pour les médicaments à usage humain et les médicaments vétérinaires, (EudraLex, volume 4)28.
+Guide de bonnes pratiques de fabrication établies par la Commission européenne pour les médicaments à usage humain et les médicaments vétérinaires, (EudraLex, volume 4)35.
 
 3.
 
 Principes et lignes directrices de bonnes pratiques de fabrication établies en
 vertu de la Convention du 8 octobre 1970 pour la reconnaissance mutuelle
-des inspections concernant la fabrication des produits pharmaceutiques29,
+des inspections concernant la fabrication des produits pharmaceutiques36,
 dans leur version de janvier 2009.
 
 Mise à jour selon le ch. II al. 1 de l’O du 10 sept. 2008 (RO 2008 4461) et le ch. I al. 1 de
@@ -1646,13 +1463,13 @@ l’adresse Internet www.bag.admin.ch/transplantation/.
 RS 0.812.101. Ce texte peut être commandé contre paiement, consulté gratuitement
 auprès de l’Office fédéral de la santé publique, division Biomédecine, 3003 Berne ou téléchargé à l’adresse Internet www.bag.admin.ch/transplantation.
 
-23
+21
 
 810.211
 
 Médecine et dignité humaine
 
-Annexe 430
+Annexe 437
 (art. 14, al. 3)
 
 Règles internationales concernant l’utilisation de cellules souches
@@ -1660,22 +1477,22 @@ hématopoïétiques
 Les dispositions applicables à l’utilisation de cellules souches hématopoïétiques sont
 les suivantes:
 
-30
-31
+37
+38
 
-32
+39
 
-24
+22
 
 1.
 
 Normes internationales régissant le prélèvement, la préparation et la transplantation de cellules souches hématopoïétiques, quatrième édition, dans
-leur version d’octobre 200831.
+leur version d’octobre 200838.
 
 2.
 
 Normes internationales régissant le prélèvement, la préparation, la soumission à des tests, le stockage, la sélection et la remise du sang de cordon
-ombilical, dans leur version de décembre 200832.
+ombilical, dans leur version de décembre 200839.
 
 Nouvelle teneur selon le ch. I al. 2 de l’O du DFI du 12 janv. 2010, en vigueur depuis le
 1er fév. 2010 (RO 2010 373).
@@ -1693,7 +1510,7 @@ www.bag.admin.ch/transplantation/.
 Ordonnance sur la transplantation
 
 810.211
-Annexe 533
+Annexe 540
 (art. 14, al. 3, et 23, al. 2)
 
 Evaluation de l’aptitude au don, exclusion du don,
@@ -1732,12 +1549,12 @@ cinq ans;
 2. les personnes atteintes par une affection maligne pour les dons de
 cornée, à l’exception toutefois des personnes atteintes d’un rétinoblastome, d’un néoplasme hématologique ou d’une tumeur maligne susceptible d’affecter le pôle antérieur de l’œil.
 
-33
+40
 
 Mise à jour selon le ch. II al. 1 de l’O du 10 sept. 2008 (RO 2008 4461) et le ch. I al. 1 de
 l’O du DFI du 12 janv. 2010, en vigueur depuis le 1er fév. 2010 (RO 2010 373).
 
-25
+23
 
 810.211
 
@@ -1803,7 +1620,7 @@ d. toxoplasme gondii;
 e. virus Herpes simplex;
 f. virus Herpes Zoster.
 
-26
+24
 
 Ordonnance sur la transplantation
 
@@ -1880,7 +1697,7 @@ En cas de réactivité au test VIH, les organes et les îlots pancréatiques peu
 En cas de réactivité au test VHB, les organes et les îlots pancréatiques peuvent être transplantés si:
 a. le résultat du test de détection de l’antigène de surface du VHB
 (Ag HBs) est positif chez le donneur comme chez le receveur;
-27
+25
 
 810.211
 b.
@@ -1946,7 +1763,7 @@ VHB du donneur est exclue.
 
 Les ch. 6.3.3 et 6.3.4 ne s’appliquent pas aux îlots pancréatiques.
 
-28
+26
 
 Ordonnance sur la transplantation
 
@@ -1994,7 +1811,7 @@ Transplantations du cœur, du poumon, du rein, de l’intestin grêle, du pancr�
 Transplantation du foie:
 – hépatologie (avec expérience de la transplantation aiguë et de l’endoscopie d’urgence).
 
-29
+27
 
 810.211
 
@@ -2024,7 +1841,7 @@ Laboratoire de microbiologie.
 
 Laboratoire de détermination des concentrations sériques pour les immunosuppresseurs.
 
-30
+28
 
 Ordonnance sur la transplantation
 
@@ -2033,16 +1850,16 @@ Annexe 7
 (art. 55)
 
 Modification du droit en vigueur
-…34
+…41
 
-34
+41
 
-Les mod. peuvent être consultées au RO 2007 1961
+Les mod. peuvent être consultées au RO 2007 1961.
 
-31
+29
 
 810.211
 
-32
+30
 
 Médecine et dignité humaine
