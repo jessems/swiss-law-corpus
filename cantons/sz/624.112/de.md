@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "624.112"
 title: "Reglement über die Notengebung und die Promotion an den gymnasialen Maturitätsschulen"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/82418/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82420/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16717"
 format: "pdf"
 ---
@@ -14,8 +14,7 @@ Reglement über die Notengebung und die Promotion an den gymnasialen Maturitäts
 (Vom 24. September 1997)
 
 Der Erziehungsrat des Kantons Schwyz,
-gestützt auf die §§ 13 und 16 der Verordnung über die Mittelschulen vom
-20. Mai 2009, 3
+gestützt auf §§ 13 und 16 des Mittelschulgesetzes vom 20. Mai 2009, 3
 
 beschliesst:
 Vorbemerkung
@@ -53,13 +52,12 @@ gelten die Bestimmungen des Reglementes über die Maturitätsprüfungen, gestüt
 
 Massgebliche Fächer
 
+1
 Massgeblich sind an den Maturitätsschulen folgende Fächer, sofern sie in der
 betreffenden Zeugnisperiode nach dem vom Erziehungsrat genehmigten Lehrplan
 unterrichtet wurden.
 
-1
-
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 1
 
@@ -114,6 +112,7 @@ Dazu kommt das obligatorische Fach Sport. Es wird benotet.
 624.112
 Weitere von den Schulen verpflichtend eingeführte Fächer können benotet und
 bewertet werden.
+
 3
 
 §56
@@ -130,7 +129,6 @@ c) Es dürfen nicht mehr als drei Noten unter 4 vorhanden sein.
 
 Provisorische Promotion
 
-1
 Werden die Bedingungen gemäss § 5 nicht erfüllt, wird der Schüler
 a) am Ende einer Zeugnisperiode, in die er definitiv eingetreten ist, ins Provisorium versetzt;
 b) am Ende eines bereits bestehenden Provisoriums unter Vorbehalt von § 7
@@ -151,6 +149,7 @@ In die Maturaklasse eintreten und nach dem ersten Halbjahreszeugnis in ihr
 verbleiben dürfen nur definitiv promovierte Schüler. Wer zu diesen Zeitpunkten
 ein bestehendes Provisorium nicht aufgeholt hat oder ins Provisorium versetzt
 werden müsste, wird unter Vorbehalt von § 7 Abs. 1 um eine Klasse zurückversetzt. Diese Einschränkungen gelten nicht für Matura-Repetenten.
+1
 
 §7
 
@@ -165,7 +164,7 @@ Wer am Ende des ersten Semesters nach einer Rückversetzung gemäss § 6
 Abs. 1 lit. b nicht definitiv promoviert werden kann, wird von der Schule weggewiesen.
 1
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 3
 
@@ -188,8 +187,8 @@ Ist eine solche Konferenz der Lehrpersonen aus organisatorischen Gründen
 nicht möglich, so kann eine Kommission der Schulleitung die Entscheide treffen.
 1
 
-Arbeits- und Sozialverhalten
 § 10 9
+Arbeits- und Sozialverhalten
 Das Arbeits- und das Sozialverhalten werden in den Semesterzeugnissen fächerbezogen beurteilt.
 2
 Die Beurteilung ist nicht promotionswirksam.
@@ -205,8 +204,7 @@ Verfahren / Rechtsmittel
 
 Verfügungen werden von der Schulleitung erlassen und den Betroffenen schriftlich mitgeteilt.
 2
-Sie können nach den Bestimmungen über die Verwaltungsrechtspflege beim
-Regierungsrat angefochten werden (§ 39 der Verordnung über die Mittelschulen).
+Sie können nach den Bestimmungen der Verwaltungsrechtspflege beim Regierungsrat angefochten werden (§ 39 des Mittelschulgesetzes).
 1
 
 § 12 11
@@ -227,6 +225,7 @@ Inkraftsetzung
 
 Diese Weisungen treten auf den 1. August 1998 in Kraft. 12
 Sie werden im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+
 1
 2
 
@@ -241,39 +240,45 @@ aufgehoben.
 
 1
 
-GS 19-216 mit Änderungen vom 25. Mai 2000 (GS 19-613), vom 25. Oktober 2001 (GS 20164), vom 14. Februar 2008 (GS 22-12), vom 26. November 2009 (GS 22-83) und vom 30.
-November 2012 (GS 23-71).
+GS 19-216 mit Änderungen vom 25. Mai 2000 (GS 19-613), vom 25. Oktober 2001 (GS 20164), vom 14. Februar 2008 (GS 22-12), vom 26. November 2009 (GS 22-83), vom 30. November 2012 (GS 23-71) und vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung,
+GS 23-98).
 2
 Titel in der Fassung vom 26. November 2009.
 3
-SRSZ 623.110.
 4
+
+SRSZ 623.110.
 Fassung vom 26. November 2009.
+
 5
 Abs. 1 Bst. a in der Fassung vom 26. November 2009 und Bst. b in der Fassung vom 25. Mai
-2000. Abs. 1 Bst. c und d in der Fassung vom und Abs. 2 aufgehoben am 14. Februar 2008;
-die bisherigen Abs. 3 und 4 werden zu Abs. 2 und 3.
+2000. Abs. 1 Bst. c und d in der Fassung vom und Abs. 2 aufgehoben am 14. Februar 2008; die
+bisherigen Abs. 3 und 4 werden zu Abs. 2 und 3.
 6
 Fassung vom 25. Oktober 2001; Bst. a in der Fassung vom 14. Februar 2008.
 7
+
 Abs. 4 in der Fassung vom 26. November 2009.
+
 8
+
 Abs. 1 in der Fassung vom 14. November 2009 und Abs. 2 in der Fassung vom 14. Februar
 2008.
 9
 Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 30. November 2012.
 10
-Abs. 2 in der Fassung vom 26. November 2009.
+Abs. 2 in der Fassung vom 12. Dezember 2013.
 11
+
 Fassung vom 14. Februar 2008 (Abs. 2 neu).
-12
-Änderungen vom 25. Mai 2000 (Abl 2000 960) und vom 25. Oktober 2001 (Abl 2001
-1836) sind sofort, vom 14. Februar 2008 am 1. August 2008 (Abl 2008 1272), vom 26.
-November 2009 am 1. Februar 2010 (Abl 2869) und vom 30. November 2012 am 1. August
-2013 (Abl 2013 82) in Kraft getreten.
+Änderungen vom 25. Mai 2000 (Abl 2000 960) und vom 25. Oktober 2001 (Abl 2001 1836)
+sind sofort, vom 14. Februar 2008 am 1. August 2008 (Abl 2008 1272), vom 26. November
+2009 am 1. Februar 2010 (Abl 2869), vom 30. November 2012 am 1. August 2013 (Abl 2013
+82) und vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10) in Kraft getreten.
 13
 GS 17-211.
+12
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 5
