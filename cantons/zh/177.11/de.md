@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.11"
 title: "Personalverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://zh.odat.ch/cc/177.11-075.html"
+version: "2014-01-01"
+source: "https://zh.odat.ch/cc/177.11-083.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22910"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -158,11 +158,11 @@ Der Regierungsrat und die obersten kantonalen Gerichte umschreiben, soweit erfor
 
 <sup>2</sup> Der Lohn kann sich aufgrund einer Individuellen Lohnerhöhung, eines Ausgleichs der Jahresteuerung oder einer Reallohnerhöhung entwickeln.
 
-###### § 17[^6] Individuelle Lohnerhöhungen – a. Einreihungsklasse
+###### § 17[^7] Individuelle Lohnerhöhungen – a. Einreihungsklasse
 
-<sup>1</sup> Angestellten mit der Qualifikation «Gut» kann eine Individuelle Lohnerhöhung bis zwei Lohnstufen pro Kalenderjahr bis zum Maximum der Einreihungsklasse gewährt werden.
+<sup>1</sup> Angestellten mit der Qualifikation «Gut» kann pro Kalenderjahr eine Individuelle Lohnerhöhung um bis zwei Lohnstufen bis zum Maximum der Einreihungsklasse gewährt werden.
 
-<sup>2</sup> Angestellten, die mit mindestens «Sehr gut» qualifiziert werden, kann eine Individuelle Lohnerhöhung um zwei bis fünf Lohnstufen pro Kalenderjahr bis zum Maximum der Einreihungsklasse gewährt werden.
+<sup>2</sup> Angestellten, die mit mindestens «Sehr gut» qualifiziert werden, kann pro Kalenderjahr eine Individuelle Lohnerhöhung um bis fünf Lohnstufen bis zum Maximum der Einreihungsklasse gewährt werden.
 
 ###### § 18[^6] b. Leistungsklassen
 
@@ -172,7 +172,7 @@ Der Regierungsrat und die obersten kantonalen Gerichte umschreiben, soweit erfor
 
 <sup>3</sup> Der Regierungsrat regelt die Lohnentwicklung bei der Überführung in die neue Klasse.
 
-<sup>4</sup> Angestellten in der ersten Leistungsklasse, die mit mindestens «Sehr gut» qualifiziert werden, und Angestellten in der zweiten Leistungsklasse, die mit «Vorzüglich» qualifiziert werden, kann pro Kalenderjahr eine Individuelle Lohnerhöhung um zwei bis fünf Lohnstufen gewährt werden.
+<sup>4</sup> Angestellten in der ersten Leistungsklasse, die mit mindestens «Sehr gut» qualifiziert werden, und Angestellten in der zweiten Leistungsklasse, die mit «Vorzüglich» qualifiziert werden, kann pro Kalenderjahr eine Individuelle Lohnerhöhung um bis fünf Lohnstufen gewährt werden.[^7]
 
 ###### § 19[^6] Rückstufung
 
@@ -186,7 +186,7 @@ Der Regierungsrat und die obersten kantonalen Gerichte umschreiben, soweit erfor
 
 <sup>5</sup> Eine zweite Rückstufung kann frühestens ein Jahr nach der ersten Rückstufung erfolgen. Es ist eine Mitarbeiterbeurteilung durchzuführen und wiederum eine Bewährungsfrist nach Abs. 4 anzusetzen.
 
-###### § 19a[^7] Förderung der Gleichstellung
+###### § 19a[^8] Förderung der Gleichstellung
 
 <sup>1</sup> Bei Individuellen Lohnerhöhungen ist darauf zu achten, dass bei gleicher Leistung das Verhältnis zwischen Frauen und Männern sowie zwischen Angestellten in den unteren, mittleren und oberen Lohnklassen ausgewogen ist.
 
@@ -236,7 +236,7 @@ Die Anstellungsbehörde gewährt Angestellten, denen während mindestens zwei Mo
 
 Die Anstellungsbehörde kann zur Gewinnung oder Erhaltung vorzüglicher Angestellter in wichtiger Stellung ausnahmsweise eine Erhöhung des Lohnes bis auf einen Viertel über den vorgesehenen Höchstlohn gewähren.
 
-###### § 28[^8] Dienstaltersgeschenk
+###### § 28[^9] Dienstaltersgeschenk
 
 <sup>1</sup> Für treue Tätigkeit im Staatsdienst wird den Angestellten nach Vollendung von 10, 15, 20, 30, 35, 45 und 50 Jahren je 15 Arbeitstage besoldeter Urlaub als Dienstaltersgeschenk gewährt. Nach Vollendung von 25 Jahren beträgt der Urlaub 22, nach Vollendung von 40 Jahren 30 Arbeitstage.
 
@@ -297,9 +297,9 @@ Diese gelten für eine ganztägige Beanspruchung und schliessen den Anteil für 
 
 Ersatzmitglieder des Baurekursgerichts erhalten eine Fallpauschale, die das Verwaltungsgericht festlegt. Für Referententätigkeit, Augenscheine und Fachberichte werden zusätzlich die besonderen Vergütungen nach § 31 ausgerichtet.
 
-###### § 36[^9]
+###### § 36[^10]
 
-###### § 37[^10]
+###### § 37[^11]
 
 ###### § 38[^3] Handelsgericht
 
@@ -311,7 +311,7 @@ Ersatzmitglieder des Baurekursgerichts erhalten eine Fallpauschale, die das Verw
 
 <sup>1</sup> Beisitzende der Arbeits- und Mietgerichte sowie die Mitglieder der Paritätischen Schlichtungsbehörden in Miet- und Pachtsachen erhalten ein Taggeld gemäss Lohnklasse 23.[^3]
 
-<sup>2</sup> Die Mitglieder der Paritätischen Schlichtungsbehörde für Streitigkeiten nach dem Gleichstellungsgesetz vom 24. März 1995[^11] erhalten ein Taggeld gemäss Lohnklasse 23. Für die Vorsitzende oder den Vorsitzenden und für deren Stellvertretung gelten die Ansätze für Ersatzmitglieder der Bezirksgerichte; für die Beanspruchung ausserhalb von Sitzungen werden nach Massgabe der geleisteten Arbeit zusätzliche halbe oder ganze Taggelder ausgerichtet.[^3]
+<sup>2</sup> Die Mitglieder der Paritätischen Schlichtungsbehörde für Streitigkeiten nach dem Gleichstellungsgesetz vom 24. März 1995[^12] erhalten ein Taggeld gemäss Lohnklasse 23. Für die Vorsitzende oder den Vorsitzenden und für deren Stellvertretung gelten die Ansätze für Ersatzmitglieder der Bezirksgerichte; für die Beanspruchung ausserhalb von Sitzungen werden nach Massgabe der geleisteten Arbeit zusätzliche halbe oder ganze Taggelder ausgerichtet.[^3]
 
 <sup>3</sup> Den Mitgliedern und Ersatzmitgliedern des Landwirtschaftsgerichts wird ein Taggeld gemäss Lohnklasse 25 ausgerichtet. Die Präsidentin oder der Präsident und deren Stellvertretung erhalten für jede Sitzung ein Taggeld gemäss Lohnklasse 26.
 
@@ -321,7 +321,7 @@ Ersatzmitglieder des Baurekursgerichts erhalten eine Fallpauschale, die das Verw
 
 ###### § 40[^3] Ersatz der Fahrauslagen
 
-Den in §§ 34, 35, 38 und 39 dieser Verordnung genannten Behördenmitgliedern steht der Einsatz der Fahrauslagen vom Wohnort zum Arbeitsort gemäss den Regelungen betreffend den Ersatz der dienstlichen Auslagen zu.
+Den in §§ 34, 35, 38 und 39 dieser Verordnung genannten Behördenmitgliedern steht der Ersatz[^13] der Fahrauslagen vom Wohnort zum Arbeitsort gemäss den Regelungen betreffend den Ersatz der dienstlichen Auslagen zu.
 
 ###### § 41 Kommissionen, weitere Taggelder und Vergütungen
 
@@ -331,7 +331,7 @@ Den in §§ 34, 35, 38 und 39 dieser Verordnung genannten Behördenmitgliedern s
 
 <sup>3</sup> Der Regierungsrat und die obersten kantonalen Gerichte regeln für ihren Zuständigkeitsbereich die Taggelder und Vergütungen weiterer nebenamtlich beschäftigter Behördenmitglieder sowie die Vergütung für andere nebenamtlich ausgeübte Funktionen.
 
-## D. Teuerungszulagen, Reallohnerhöhung[^6], Familienzulagen[^12]
+## D. Teuerungszulagen, Reallohnerhöhung[^6], Familienzulagen[^14]
 
 ### 1. Teuerungszulagen
 
@@ -345,13 +345,13 @@ Den in §§ 34, 35, 38 und 39 dieser Verordnung genannten Behördenmitgliedern s
 
 <sup>4</sup> Der Regierungsrat regelt die Einzelheiten.
 
-### 2. Familienzulagen[^12]
+### 2. Familienzulagen[^14]
 
-###### § 43[^12] Massgebendes Recht
+###### § 43[^14] Massgebendes Recht
 
-Der Anspruch auf Familienzulagen richtet sich nach dem Bundesgesetz über die Familienzulagen vom 24. März 2006[^13] und dem hierzu erlassenen kantonalen Einführungsrecht[^14].
+Der Anspruch auf Familienzulagen richtet sich nach dem Bundesgesetz über die Familienzulagen vom 24. März 2006[^15] und dem hierzu erlassenen kantonalen Einführungsrecht[^16].
 
-###### § 44[^10]
+###### § 44[^11]
 
 ## E. Mitsprache
 
@@ -435,7 +435,7 @@ Die Direktionen erlassen für die Personalausschüsse in ihrem Bereich soweit er
 
 ###### § 53 Inkrafttreten, Aufhebung früheren Rechts
 
-<sup>1</sup> Diese Verordnung tritt nach Genehmigung durch den Kantonsrat[^15] am 1. Juli 1999 in Kraft.
+<sup>1</sup> Diese Verordnung tritt nach Genehmigung durch den Kantonsrat[^17] am 1. Juli 1999 in Kraft.
 
 <sup>2</sup> Auf den gleichen Zeitpunkt wird die Verordnung über das Dienstverhältnis der Beamten der Verwaltung und der Rechtspflege vom 15. Mai 1991 aufgehoben.
 
@@ -445,7 +445,7 @@ Die Direktionen erlassen für die Personalausschüsse in ihrem Bereich soweit er
 
 Anwartschaften auf anteilmässige Auszahlung des Dienstaltersgeschenkes gemäss dem bisherigen § 47 der Vollzugsverordnung zum Personalgesetz, die im Zeitpunkt des Inkrafttretens dieser Verordnungsänderung bereits entstanden, bleiben bestehen.
 
-# Anhang[^16]
+# Anhang[^18]
 
 # Mindest- und Höchstbeträge der Lohnklassen
 
@@ -491,14 +491,16 @@ Anwartschaften auf anteilmässige Auszahlung des Dienstaltersgeschenkes gemäss 
 [^4]: Fassung gemäss RRB vom 11. Februar 2009 (OS 64, 270; ABl 2009, 339). In Kraft seit 1. Juli 2011.
 [^5]: LS 177.111.
 [^6]: Fassung gemäss RRB vom 17. Juni 2009 (OS 65, 98; ABl 2009, 1076). In Kraft seit 1. Januar 2010.
-[^7]: Eingefügt durch RRB vom 17. Juni 2009 (OS 65, 98; ABl 2009, 1076). In Kraft seit 1. Januar 2010.
-[^8]: Fassung gemäss RRB vom 5. Mai 2004 (OS 59, 351). In Kraft seit 1. Januar 2005.
-[^9]: Aufgehoben durch RRB vom 5. Mai 2004 (OS 59, 351). In Kraft seit 1. Januar 2005.
-[^10]: Aufgehoben durch RRB vom 11. Februar 2009 (OS 64, 270; ABl 2009, 339). In Kraft seit 1. Januar 2009.
-[^11]: SR 151.1.
-[^12]: Fassung gemäss RRB vom 11. Februar 2009 (OS 64, 270; ABl 2009, 339). In Kraft seit 1. Januar 2009.
-[^13]: SR 836.2.
-[^14]: LS 836.1, LS 836.11.
-[^15]: Genehmigt am 22. März 1999.
-[^16]: Fassung gemäss RRB vom 2. November 2011 (OS 66, 978; ABl 2011, 3236). In Kraft seit 1. Januar 2012.
-[^17]: Fassung gemäss RRB vom 3. Dezember 2008 (OS 63, 665; ABl 2008, 2285). In Kraft seit 1. Januar 2009.
+[^7]: Fassung gemäss RRB vom 12. Juni 2013 (OS 68, 415; ABl 2013-06-28). In Kraft seit 1. Januar 2014.
+[^8]: Eingefügt durch RRB vom 17. Juni 2009 (OS 65, 98; ABl 2009, 1076). In Kraft seit 1. Januar 2010.
+[^9]: Fassung gemäss RRB vom 5. Mai 2004 (OS 59, 351). In Kraft seit 1. Januar 2005.
+[^10]: Aufgehoben durch RRB vom 5. Mai 2004 (OS 59, 351). In Kraft seit 1. Januar 2005.
+[^11]: Aufgehoben durch RRB vom 11. Februar 2009 (OS 64, 270; ABl 2009, 339). In Kraft seit 1. Januar 2009.
+[^12]: SR 151.1.
+[^13]: Redaktionell berichtigt.
+[^14]: Fassung gemäss RRB vom 11. Februar 2009 (OS 64, 270; ABl 2009, 339). In Kraft seit 1. Januar 2009.
+[^15]: SR 836.2.
+[^16]: LS 836.1, LS 836.11.
+[^17]: Genehmigt am 22. März 1999.
+[^18]: Fassung gemäss RRB vom 2. November 2011 (OS 66, 978; ABl 2011, 3236). In Kraft seit 1. Januar 2012.
+[^19]: Fassung gemäss RRB vom 3. Dezember 2008 (OS 63, 665; ABl 2008, 2285). In Kraft seit 1. Januar 2009.
