@@ -3,498 +3,1174 @@ jurisdiction: "AR"
 number: "612.0"
 title: "Finanzhaushaltsgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/612.0/versions/248/show_as_json"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/7531/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2068"
-format: "lexwork"
+format: "pdf"
 ---
 
 612.0
 
 Finanzhaushaltsgesetz
+(FHG)
+vom 4. Juni 2012 (Stand 1. Januar 2014)
 
-vom 30.04.1995 (Stand 01.01.2011)
-
-Die Landsgemeinde des Kantons Appenzell A.Rh.,
-
-gestützt auf Art. 96 der Kantonsverfassung[^1],
-
+Der Kantonsrat von Appenzell Ausserrhoden,
+gestützt auf Art. 96 der Verfassung des Kantons Appenzell A.Rh. vom 30.
+April 19951),
 beschliesst:
 
-# (1.) I. Geltungsbereich und Grundsätze
+I. Zweck, Geltungsbereich und Grundsätze
+Art. 1
 
-###### Art. 1 \* Geltungsbereich
+(1.)
 
-<sup>1</sup> Dieses Gesetz regelt die Finanzplanung, die Verpflichtungskredite, den Voranschlag, die Jahresrechnung, die Finanzkontrolle, die Finanzaufsicht des Kantons über die Gemeinden sowie die Finanzstatistik.
+Zweck und Geltungsbereich
 
-<sup>2</sup> Es gilt für die kantonalen und kommunalen Behörden und Verwaltungen sowie für die unselbständigen Anstalten, Zweckverbände und für die Gerichte.
+1
 
-###### Art. 2 Grundsätze
+Dieses Gesetz regelt die Steuerung, den Vollzug und die Kontrolle des Finanzhaushaltes von Kanton und Gemeinden.
+2
 
-<sup>1</sup> Die Haushaltsführung richtet sich nach den Grundsätzen der Gesetzmässigkeit, des Haushaltsgleichgewichts, der Sparsamkeit, der Wirksamkeit, der Wirtschaftlichkeit, der Verursacherfinanzierung und der Vorteilsabgeltung.
+Es gilt für die kantonalen und kommunalen Behörden und Verwaltungen
+sowie für die unselbständigen Anstalten und für die Gerichte. Vorbehalten
+bleiben die Zuständigkeiten der kantonalen Finanzkontrolle.
+Art. 2
 
-###### Art. 3 Gesetzmässigkeit der Ausgaben
+Haushaltsgleichgewicht und Schuldenbegrenzung
 
-<sup>1</sup> Ausgaben sind Verwendungen von Finanzvermögen für die öffentliche Aufgabenerfüllung. Sie bedürfen einer hinreichenden gesetzlichen Grundlage.
+1
 
-<sup>2</sup> Reine Umschichtungen des Finanzvermögens gelten nicht als Ausgaben.
+Die Erfolgsrechnung ist mittelfristig auszugleichen. Sie darf nicht mit einem
+Aufwandüberschuss budgetiert werden, wenn ein Bilanzfehlbetrag besteht.
+2
 
-###### Art. 4 Gebundene und neue Ausgaben
+Bilanzfehlbeträge sind innert längstens sieben Jahren abzutragen. Die Abtragung ist im Aufgaben- und Finanzplan vorzusehen und im Voranschlag
+auszuweisen.
+3
 
-<sup>1</sup> Eine Ausgabe ist gebunden, wenn die Behörden insbesondere in bezug auf ihren Umfang und den Zeitpunkt ihrer Vornahme keine erhebliche Handlungsfreiheit besitzen und sie:
+Der Selbstfinanzierungsgrad der Nettoinvestitionen muss im Voranschlag
+mindestens 100 Prozent betragen, wenn der Nettoverschuldungsquotient
+mehr als 200 Prozent beträgt.
 
-- a) durch einen Rechtssatz grundsätzlich und dem Umfange nach vorgeschrieben oder
-- b) die voraussehbare Folge eines von den Stimmberechtigten genehmigten vorausgehenden Grunderlasses oder
-- c) zur Erfüllung der gesetzlich geordneten Verwaltungsaufgaben unbedingt erforderlich ist.
+1)
 
-###### Art. 5 Umbauten und Einrichtungen
+KV (bGS 111.1)
+* vgl. Änderungstabelle am Schluss des Erlasses
+Lf. Nr. / Abl. 1224 / 2012, S. 704
 
-<sup>1</sup> Umbauten oder Sanierungen, die der Erhaltung und dem Unterhalt des Werkes dienen, ohne den Zweck, das Erscheinungsbild oder die vorhandenen Kapazitäten erheblich zu verändern, gelten als gebunden, wenn sachlich, zeitlich und örtlich kein erheblicher Entscheidungsspielraum hinsichtlich der Realisierung des Vorhabens besteht.
+1
 
-<sup>2</sup> Gebunden sind auch Ersatzbeschaffungen von Einrichtungen und Fahrzeugen für den bisherigen Verwendungszweck.
+612.0
+Art. 3
 
-###### Art. 6 Delegation
+Ausserrhodische Gesetzessammlung
 
-<sup>1</sup> Eine Delegation der Finanzkompetenzen vom Volk an das Parlament, an den Regierungsrat oder den Gemeinderat ist nur zulässig, wenn sie
+Sparsamkeit
 
-- a) eine formelle gesetzliche Grundlage hat und
-- b) für ein bestimmtes Gebiet nach Gegenstand und Umfang umschrieben und für den Stimmbürger erkennbar ist.
+1
 
-###### Art. 7 Nettoprinzip
+Ausgabenbedürfnisse sind auf ihre Notwendigkeit und Tragbarkeit zu prüfen. Die Ausgaben sind in der Reihenfolge ihrer Bedeutung und Dringlichkeit
+vorzunehmen.
+Art. 4
 
-<sup>1</sup> Die Zuständigkeit für die Bewilligung neuer Ausgaben richtet sich nach den Nettoausgaben. Zu deren Bestimmung werden die für einen bestimmten Zweck gebundenen Ausgaben von den Gesamtausgaben abgezogen.
+Wirksamkeit und Wirtschaftlichkeit
 
-<sup>2</sup> Abziehbar sind auch die Beiträge Dritter, soweit sie rechtskräftig zugesichert sind, oder wenn eine Ausgabe unter dem Vorbehalt bestimmter Leistungen Dritter bewilligt wird.
+1
 
-###### Art. 8 Finanzierungstransparenz
+Finanzielle Mittel sind wirksam einzusetzen. Zielerreichung und KostenNutzen-Verhältnis sind regelmässig zu prüfen.
+2
 
-<sup>1</sup> Bei allen Anträgen und Vorlagen ist die Finanzierung der damit verbundenen Ausgaben und der Folgekosten auszuweisen.
+Für jedes Vorhaben soll jene Variante gewählt werden, mit welcher die vorgegebenen Ziele volkswirtschaftlich und betriebswirtschaftlich am günstigsten verwirklicht werden.
+Art. 5
 
-<sup>2</sup> Ausserdem sind die Auswirkungen auf den Finanzplan aufzuzeigen.
+Verursacherprinzip und Vorteilsabgeltung
 
-###### Art. 9 Haushaltsgleichgewicht
+1
 
-<sup>1</sup> Die Laufende Rechnung ist mittelfristig auszugleichen.
+Wer besondere Leistungen verursacht, hat in der Regel die zumutbaren
+Kosten zu tragen.
+2
 
-<sup>2</sup> Sie darf nicht mit einem Aufwandüberschuss budgetiert werden, wenn ein Bilanzfehlbetrag besteht, der mehr als fünf Prozent der für das laufende Jahr budgetierten Staats- oder Gemeindesteuer beträgt.
+Für besondere wirtschaftliche Vorteile aus öffentlichen Einrichtungen oder
+Anordnungen sind in der Regel dem Nutzen entsprechende Beiträge einzufordern.
+Art. 6
 
-<sup>3</sup> Bilanzfehlbeträge sind innert längstens sieben Jahren abzutragen.
+Ausgaben
+a) Grundlagen
 
-###### Art. 10 Sparsamkeit
+1
 
-<sup>1</sup> Ausgabenbedürfnisse sind auf ihre Notwendigkeit und Tragbarkeit zu prüfen. Die Ausgaben sind in der Reihenfolge ihrer Bedeutung und Dringlichkeit vorzunehmen.
+Ausgaben sind die Verwendung von Finanzvermögen zur Erfüllung öffentlicher Aufgaben. Reine Umschichtungen im Finanzvermögen gelten nicht als
+Ausgaben.
+2
 
-<sup>2</sup> Bei der Antragstellung ist nachzuweisen, dass die Ausgaben mittelfristig gedeckt sind.
+Jede Ausgabe setzt eine Rechtsgrundlage, einen Voranschlagskredit und
+eine Ausgabenbewilligung des zuständigen Organs voraus.1)
+Art. 7
+1
 
-<sup>3</sup> Teuerungsklauseln sind möglichst zu vermeiden.
+b) Gebundene Ausgaben
 
-###### Art. 11 Wirksamkeit
+Eine Ausgabe gilt als gebunden, wenn die Behörden hinsichtlich ihrer Notwendigkeit, ihres Umfanges und ihres Zeitpunktes keine erhebliche Handlungsfreiheit haben.
 
-<sup>1</sup> Für jedes Vorhaben soll jene Variante gewählt werden, mit welcher die vorgegebenen Ziele volkswirtschaftlich und betriebswirtschaftlich am kostengünstigsten verwirklicht werden.
+1)
 
-###### Art. 12 Verursacherfinanzierung und Vorteilsabgeltung
+2
 
-<sup>1</sup> Wer besondere Leistungen verursacht, hat in der Regel die Kosten zu tragen.
+Art. 99 KV
 
-<sup>2</sup> Für besondere wirtschaftliche Vorteile aus öffentlichen Einrichtungen oder Anordnungen sind in der Regel Vorzugslasten einzufordern.
+Ausserrhodische Gesetzessammlung
 
-<sup>3</sup> Die Erhebung von Abgaben nach dem Verursacherprinzip darf keine wesentliche Veränderung der Staatsquote zur Folge haben.
+2
 
-# (2.) II. Aufbau des Rechnungswesens
+612.0
 
-###### Art. 13 Grundsätze
+Als gebunden gelten namentlich auch die Ausgaben für:
 
-<sup>1</sup> Die Rechnungsführung vermittelt eine klare, vollständige und wahrheitsgetreue Übersicht über den Haushalt, das Vermögen und die Schulden. Zu diesem Zweck werden die Finanzplanung, der Voranschlag, die Bestandesrechnung, die Verwaltungsrechnung, die Verpflichtungskreditkontrolle und die Finanzstatistik geführt.
+a)
 
-<sup>2</sup> Für die Rechnungsführung gelten folgende Grundsätze: Jährlichkeit, Vollständigkeit, Klarheit, Genauigkeit, Wahrheit, Brutto- und Sollverbuchung. Kredite sind für den bezeichneten Zweck gebunden.
+b)
 
-<sup>3</sup> Der Regierungsrat und der Gemeinderat können Kreditreste auf den folgenden Voranschlag übertragen. Sie erstatten im Rahmen der Rechnungsablage Bericht über die vorgenommenen Kreditübertragungen.
+Umbauten, Sanierungen und zeitgemässe Erneuerungen, welche der
+Erhaltung und dem Unterhalt des Werkes dienen, ohne den Zweck
+oder die vorhandenen Kapazitäten erheblich zu verändern;
+Ersatzbeschaffungen von Geräten, Fahrzeugen und Einrichtungen für
+den bisherigen Verwendungszweck einschliesslich der notwendigen
+Anpassungen an neue technische Erfordernisse.
 
-<sup>4</sup> Für Verwaltungsabteilungen, Anstalten und Betriebe können summarische Voranschläge und Rechnungen (Globalbudgets) bewilligt werden. Dabei sind die Leistungen aufzuzeigen. Die Differenz zwischen dem Voranschlag und der Rechnung kann ganz oder teilweise zurückgestellt oder aktiviert werden.
+Art. 8
 
-<sup>5</sup> Im Kanton ist das Budget vor Beginn der Budgetperiode zu beschliessen. Die Gemeinden können eine andere Regelung vorsehen.
+c) Neue Ausgaben
 
-###### Art. 14 Bestandesrechnung
+1
 
-<sup>1</sup> Die Bestandesrechnung enthält die Vermögenswerte und die Verpflichtungen sowie das Eigenkapital oder den Bilanzfehlbetrag.
+Eine Ausgabe gilt als neu, wenn sie nicht im Sinne von Artikel 7 gebunden
+ist. Sie ist als wiederkehrende Ausgabe zu behandeln, wenn sie während einer unbestimmten Zeitdauer periodisch anfällt.
+2
 
-<sup>2</sup> Die Bilanz erfasst die Aktiven und Passiven beim Jahresabschluss.
+Die Zuständigkeit für die Bewilligung neuer Ausgaben richtet sich nach den
+Nettoausgaben. Zu deren Bestimmung werden die für einen bestimmten
+Zweck gebundenen Ausgaben von den Gesamtausgaben abgezogen. Bei
+wiederkehrenden Ausgaben sind die durchschnittlichen Nettoausgaben pro
+Jahr massgebend.
+3
 
-###### Art. 15 Aktiven
+Ausgaben, die sachlich und zeitlich zusammengehören oder sich gegenseitig bedingen, dürfen nicht aufgeteilt werden.
+Art. 9
 
-<sup>1</sup> Die Aktiven setzen sich zusammen aus dem Finanz- und dem Verwaltungsvermögen, den Vorschüssen an Spezialfinanzierungen sowie dem allfälligen Bilanzfehlbetrag.
+Finanzierungstransparenz
 
-<sup>2</sup> Das Finanzvermögen besteht aus jenen Vermögenswerten, die ohne Beeinträchtigung der öffentlichen Aufgabenerfüllung veräussert werden können.
+1
 
-<sup>3</sup> Der vorsorgliche Landerwerb gehört zum Finanzvermögen.
+Bei allen Vorlagen und Anträgen ist die Finanzierung der damit verbundenen Ausgaben auszuweisen. Ausserdem sind die Auswirkungen auf den
+Aufgaben- und Finanzplan aufzuzeigen.
 
-<sup>4</sup> Das Verwaltungsvermögen umfasst jene Vermögenswerte, die unmittelbar der öffentlichen Aufgabenerfüllung dienen.
+II. Haushaltsteuerung und Kredite
+Art. 10
 
-###### Art. 16 Passiven
+(2.)
 
-<sup>1</sup> Die Passiven setzen sich zusammen aus dem Fremdkapital, den Verpflichtungen für Spezialfinanzierungen und dem Eigenkapital.
+Aufgaben- und Finanzplan
 
-<sup>2</sup> Das Fremdkapital umfasst die Schulden, die Rückstellungen und die transitorischen Passiven.
+1
 
-<sup>3</sup> Das Eigenkapital besteht aus jenem Vermögen, das die Summe der Verpflichtungen übersteigt.
+Regierungsrat und Gemeinderat erstellen jährlich einen Aufgaben- und Finanzplan, der die mittelfristige Entwicklung von Leistungen und Finanzen
+aufzeigt. Die Tätigkeit des Gemeinwesens wird zu diesem Zweck in Hauptaufgaben und diese in Aufgabenbereiche gegliedert.
+2
 
-###### Art. 17 Spezialfinanzierungen
+Der Aufgaben- und Finanzplan enthält namentlich:
 
-<sup>1</sup> Spezialfinanzierungen sind zweckgebundene Mittel zur Erfüllung einer öffentlichen Aufgabe. Sie bedürfen einer gesetzlichen Grundlage.
+a)
 
-<sup>2</sup> Die Einlagen in Spezialfinanzierungen dürfen die zweckgebundenen Einnahmen oder die veranschlagten Beträge nicht übersteigen.
+die finanz- und wirtschaftspolitisch relevanten Eckdaten;
 
-<sup>3</sup> Vorschüsse an Spezialfinanzierungen sind lediglich zulässig bei zweckgebundenen Einnahmen, die den Aufwand vorübergehend nicht decken. Schulden und Guthaben von Spezialfinanzierungen sind zu verzinsen.
+3
 
-<sup>4</sup> Der Regierungsrat und der Gemeinderat lösen jene Spezialfinanzierungen auf, deren Verwendungszweck entfällt oder nicht mehr sachgemäss verfolgt werden kann.
+612.0
+b)
 
-###### Art. 18 Eventualverpflichtungen
+c)
+d)
+e)
+f)
 
-<sup>1</sup> Bürgschaften und sonstige Garantien, Pfandbestellungen sowie ähnliche Verpflichtungen zugunsten Dritter werden in einem Zusatz zur Bilanz aufgeführt.
+Ausserrhodische Gesetzessammlung
 
-###### Art. 19 Bewertungsgrundsätze
+eine Übersicht über die Entwicklung der Hauptaufgaben und über die
+strategischen Ziele und die Entwicklung der Leistungen in den einzelnen Aufgabenbereichen;
+eine Übersicht über die geplanten Investitionen;
+die Planrechnungen und den Plangeldfluss;
+den geschätzten Finanzierungsbedarf und die Finanzierungsmöglichkeiten;
+die finanzpolitischen Zielgrössen und die Entwicklung der Finanzkennzahlen.
 
-<sup>1</sup> Die Aktiven werden zu ihrem Beschaffungs- oder Herstellungswert unter Berücksichtigung der den Umständen angemessenen Wertberichtigungen bilanziert.
+3
 
-<sup>2</sup> Die Übertragung vom Finanz- ins Verwaltungsvermögen erfolgt zum Verkehrswert.
+Der Aufgaben- und Finanzplan wird dem Parlament und der Öffentlichkeit
+zur Kenntnis gebracht.
+Art. 11
 
-<sup>3</sup> Die Veräusserung von Vermögenswerten an Dritte erfolgt in der Regel zum Verkehrswert.
+Voranschlag
 
-<sup>4</sup> Darlehen und Beteiligungen sind nach kaufmännischen Grundsätzen zu bewerten.
+1
 
-###### Art. 20 Verwaltungsrechnung
+Mit dem Voranschlag werden die Leistungen des Gemeinwesens und deren Finanzierung für ein Kalenderjahr festgelegt.
+2
 
-<sup>1</sup> Die Verwaltungsrechnung setzt sich zusammen aus der Laufenden Rechnung und der Investitionsrechnung.
+Leitende Grundsätze für die Erstellung des Voranschlages sind Spezifikation, Vollständigkeit, Vergleichbarkeit und Bruttodarstellung.
+3
 
-<sup>2</sup> Sie enthält die der öffentlichen Aufgabenerfüllung dienenden Ausgaben und Einnahmen.
+Der Voranschlag enthält namentlich:
 
-<sup>3</sup> Einnahmen sind Finanzvorfälle, die das Eigenkapital vermehren oder den Bilanzfehlbetrag vermindern, sowie die Verwertung von Verwaltungsvermögen und die Leistungen Dritter an die Schaffung von Verwaltungsvermögen.
+a)
+b)
+c)
 
-<sup>4</sup> Ausgaben sind Verwendungen von Finanzvermögen für die öffentliche Aufgabenerfüllung, d.h. Finanzvorfälle, die das Eigenkapital vermindern oder den Bilanzfehlbetrag erhöhen oder neues Verwaltungsvermögen schaffen.
+die allgemeinen Erläuterungen;
+die vorgeschlagene Erfolgs- und Investitionsrechnung;
+den Anhang mit einer Darlegung der Grundlagen des Voranschlages,
+den Erläuterungen neuer Positionen und wesentlicher Veränderungen
+gegenüber dem Vorjahr sowie mit Informationen zur Finanzierung und
+über die Verwendung der laufenden Verpflichtungskredite.
 
-###### Art. 21 Laufende Rechnung
+Art. 12
 
-<sup>1</sup> Die Laufende Rechnung enthält den Aufwand und Ertrag einer Rechnungsperiode. Diese verändern das Eigenkapital oder den Bilanzfehlbetrag.
+Voranschlagskredit
+a) Wirkung
 
-###### Art. 22 Abschreibungen
+1
 
-<sup>1</sup> Das Verwaltungsvermögen wird nach dem Grundsatz einer finanz- und volkswirtschaftlich angemessenen Selbstfinanzierung der Investitionsausgaben auf dem jeweiligen Restbuchwert der Ausgaben abgeschrieben. Es kann auch objektweise linear abgeschrieben werden. In diesem Falle ist eine Anlagenbuchhaltung zu führen.
+Der Voranschlagskredit ermächtigt dazu, die Jahresrechnung für den bezeichneten Zweck bis zum festgelegten Betrag zu belasten.
+2
 
-<sup>2</sup> Die Abschreibungspraxis ist im Finanzplan darzulegen. Änderungen sind zu begründen.
+Bis der Voranschlag genehmigt wird, sind der Regierungsrat, der Gemeinderat und die Gerichte ermächtigt, die für eine ordentliche Verwaltungstätigkeit unerlässlichen Ausgaben zu tätigen.
+3
 
-<sup>3</sup> Auf Darlehen und Beteiligungen des Verwaltungsvermögens sind nach kaufmännischen Grundsätzen Abschreibungen vorzunehmen.
+Nicht beanspruchte Voranschlagskredite verfallen am Ende des Rechnungsjahres.
 
-<sup>4</sup> Die Abschreibungen der Anstalten und der Spezialfinanzierungen werden mit dem konstituierenden Erlass geregelt.
+4
 
-###### Art. 23 Interne Verrechnungen
+Ausserrhodische Gesetzessammlung
 
-<sup>1</sup> Interne Verrechnungen sind Gutschriften und Belastungen zwischen Amtsstellen.
+Art. 13
 
-<sup>2</sup> Interne Verrechnungen sind vorzunehmen, wenn sie für die genauere Rechnungstellung gegenüber Dritten und Spezialfinanzierungen, für die Sicherstellung der wirtschaftlicheren Aufgabenerfüllung oder für die Vergleichbarkeit von Rechnungen erforderlich sind.
+612.0
 
-###### Art. 24 Investitionsrechnung
+b) Sperrung
 
-<sup>1</sup> Die Investitionsrechnung enthält jene Finanzvorfälle, die bedeutende eigene oder subventionierte Vermögenswerte mit mehrjähriger Nutzungsdauer schaffen.
+1
 
-<sup>2</sup> Sie weist die Brutto- und Nettoinvestitionen, die Selbstfinanzierung sowie den Finanzierungsfehlbetrag oder -überschuss aus.
+Für voraussehbare Ausgaben, für welche bei der Beschlussfassung über
+den Voranschlag die Rechtsgrundlage oder der Verpflichtungskredit noch
+ausstehen, sind die Voranschlagskredite mit einem Sperrvermerk aufzunehmen. Sie bleiben gesperrt, bis die Rechtsgrundlage in Kraft tritt und der Verpflichtungskredit rechtmässig bewilligt ist.
+Art. 14
 
-###### Art. 25 Rechnungsführung ausserhalb der Verwaltungsrechnung
+c) Nachtragskredite
 
-<sup>1</sup> Zur Ermittlung der Leistungsentgelte oder für die wirtschaftliche Betriebsführung kann eine von der Verwaltungsrechnung getrennte Rechnung geführt werden.
+1
 
-<sup>2</sup> Anstalten, Zweckverbände und öffentliche Unternehmen in Privatrechtsform erstatten dem zuständigen Organ Rechnung.
+Der Voranschlag kann mit Nachträgen ergänzt werden. Zuständig ist das
+ordentliche Voranschlagsorgan.
+2
 
-<sup>3</sup> Gegenseitige Leistungen zwischen der Verwaltungsrechnung und den Rechnungen gemäss Abs. 1 und 2 sind auszuweisen.
+Ausgaben, für die im Voranschlag kein oder kein ausreichender Kredit vorgesehen ist, dürfen erst getätigt werden, wenn der Nachtragskredit bewilligt
+worden ist. Vorbehalten bleiben die Vorschriften über Kreditüberschreitungen.
+Art. 15
 
-###### Art. 26 Verpflichtungskredit
+d) Kreditüberschreitungen
 
-<sup>1</sup> Der Verpflichtungskredit gibt die Ermächtigung, bis zu einer bestimmten Summe für einen bestimmten Zweck finanzielle Verpflichtungen einzugehen.
+1
 
-<sup>2</sup> Er ist erforderlich für neue und gebundene Ausgaben:
+Im Voranschlag nicht vorgesehene Ausgaben können der Jahresrechnung
+ohne Einholung eines Nachtragskredites belastet werden, sofern eine der
+folgenden Voraussetzungen erfüllt ist:
+a)
+b)
+c)
+d)
 
-- a) deren Abwicklung sich über mehrere Jahre erstrecken kann und
-- b) ab der Betragsgrenze, von der an sie in die Kompetenz des Regierungsrates oder des Gemeinderates fallen.
+es handelt sich um eine gebundene Ausgabe;
+das Geschäft erträgt ohne nachteilige Folgen für das Gemeinwesen
+keinen Aufschub;
+den Ausgaben stehen im gleichen Rechnungsjahr entsprechende
+sachbezogene Einnahmen gegenüber;
+die Ausgabe ist geringfügig und liegt innerhalb der Kompetenzen des
+jeweiligen Organs.
 
-<sup>3</sup> Hinsichtlich der Finanzkompetenzen sind Kredite für Vorprojekte wie selbständige Kredite zu behandeln.
+2
 
-<sup>4</sup> Die Projektierungskredite für realisierte Projekte werden dem entsprechenden Verpflichtungskredit belastet.
+Regierungsrat und Gemeinderat orientieren mit der Jahresrechnung über
+wesentliche Kreditüberschreitungen.
+Art. 16
 
-###### Art. 27 Verpflichtungskreditarten
+Globalkredit mit Leistungsauftrag
 
-<sup>1</sup> Verpflichtungskredite werden als Objekt-, Rahmen- und Zusatzkredite bewilligt.
+1
 
-<sup>2</sup> Reicht ein Verpflichtungskredit nicht aus, muss ein Zusatzkredit bewilligt werden. Geschieht dies nicht, ergibt sich eine Kreditübertretung (Art. 32).
+Für geeignete Organisationseinheiten kann ein Globalkredit mit Leistungsauftrag bewilligt werden. Es ist eine Kosten- und Leistungsrechnung zu führen.
+2
 
-###### Art. 28 Objektkredit
+Für die Genehmigung von Globalkredit und Leistungsauftrag ist das Voranschlagsorgan zuständig. Es können keine Nachträge genehmigt werden.
+5
 
-<sup>1</sup> Der Objektkredit ist ein Verpflichtungskredit für ein Einzelvorhaben.
+612.0
 
-###### Art. 29 Rahmenkredit
+Ausserrhodische Gesetzessammlung
 
-<sup>1</sup> Der Rahmenkredit ist ein Verpflichtungskredit für ein Programm.
+3
 
-<sup>2</sup> Im Beschluss über den Rahmenkredit wird das zuständige Organ für die Aufteilung in einzelne Objektkredite bestimmt.
+Ein Ertragsüberschuss kann bis zur Hälfte für neue Rücklagen verwendet
+werden, sofern im Leistungsauftrag nichts anderes bestimmt ist. Ein Aufwandüberschuss ist mit Rücklagen zu decken. Ungedeckte Aufwandüberschüsse werden über die Erfolgsrechnung des Gemeinwesens ausgeglichen.
+4
 
-###### Art. 30 Zusatzkredit
+Mit der Jahresrechnung ist ein finanzstatistischer Ausweis nach Artengliederung vorzulegen.
+Art. 17
 
-<sup>1</sup> Zeigt sich vor oder während der Ausführungen eines Projektes, dass der bewilligte Verpflichtungskredit nicht ausreicht, ist vor dem Eingehen neuer Verpflichtungen ein Zusatzkredit einzuholen.
+Verpflichtungskredit
+a) Grundsätze
 
-<sup>2</sup> Preisstandsklauseln sind nur in Ausnahmefällen vorzusehen. Der Verpflichtungskredit erhöht oder verringert sich entsprechend der Vergleichsbasis.
+1
 
-<sup>3</sup> Hinsichtlich der Finanzkompetenz ist der Zusatzkredit als selbständiger Kredit zu behandeln.
+Der Verpflichtungskredit gibt die Ermächtigung, bis zu einer bestimmten
+Summe für einen bestimmten Zweck finanzielle Verpflichtungen einzugehen.
+Er ist erforderlich für neue Ausgaben, welche die Finanzkompetenzen von
+Regierungsrat und Gemeinderat übersteigen.
+2
 
-###### Art. 31 Verfahren
+Der Verpflichtungskredit wird als Objektkredit für ein Einzelvorhaben oder
+als Rahmenkredit für ein Programm gesprochen; er kann sich über mehrere
+Jahre erstrecken. Im Beschluss über den Rahmenkredit wird das zuständige
+Organ für die Aufteilung in einzelne Objektkredite bestimmt.
+3
 
-<sup>1</sup> Die jährlichen Fälligkeiten sind brutto im Voranschlag einzustellen.
+Kredite für Vorprojekte gelten hinsichtlich der Finanzkompetenzen als selbständige Ausgabenbeschlüsse.
+4
 
-<sup>2</sup> Ein Verpflichtungskredit kann netto beschlossen werden, soweit die Beiträge Dritter rechtskräftig zugesichert sind oder wenn er vorbehältlich bestimmter Leistungen Dritter bewilligt wird.
+Der Verpflichtungskredit kann netto beschlossen werden, soweit die Beiträge Dritter rechtskräftig zugesichert sind oder wenn er vorbehältlich bestimmter Leistungen Dritter bewilligt wird. Preisstandsklauseln sind zulässig; der
+Verpflichtungskredit erhöht oder verringert sich entsprechend der Vergleichsbasis.
+5
 
-<sup>3</sup> Die Begehren für Verpflichtungskredite sind dem zuständigen Organ mit einem erläuternden Bericht zu unterbreiten, wenn sie dem fakultativen oder obligatorischen Finanzreferendum unterstellt sind oder vom Parlament beschlossen werden.
+Der Verpflichtungskredit verfällt, wenn der Zweck erreicht ist oder das Vorhaben aufgegeben wird.
+Art. 18
 
-<sup>4</sup> Ein Verpflichtungskredit verfällt, wenn der Zweck erreicht ist oder das Vorhaben aufgegeben wird. Das zuständige Organ kürzt oder hebt Verpflichtungskredite für aufgegebene oder wesentlich reduzierte Vorhaben auf, sofern der Verpflichtungskredit vom Volk oder vom Parlament bewilligt worden ist und die Reduktion betragsmässig die Grenze des fakultativen Finanzreferendums übersteigt. In den übrigen Fällen ist der Regierungsrat oder der Gemeinderat zuständig.
+b) Erhöhung des Verpflichtungskredites
 
-<sup>5</sup> Der Verpflichtungskredit ist unverzüglich nach Abschluss des Vorhabens abzurechnen. Über das Ergebnis ist das für die Krediterteilung zuständige Organ zu informieren.
+1
 
-###### Art. 32 Kreditübertretung
+Zeigt sich vor oder während der Ausführung eines Vorhabens, dass der bewilligte Verpflichtungskredit nicht ausreicht, ist vor dem Eingehen neuer Verpflichtungen ein Zusatzkredit einzuholen. Dieser ist hinsichtlich der Finanzkompetenz als selbständiger Ausgabenbeschluss zu behandeln.
+2
 
-<sup>1</sup> Kann ein Zusatzkredit vor dem Eingehen der Verpflichtungen nur mit bedeutenden nachteiligen Folgen eingeholt werden, unterrichtet der Regierungsrat oder der Gemeinderat das Parlament und die Öffentlichkeit unverzüglich über die zu erwartenden Mehrausgaben, sofern die gesamten Aufwendungen bei neuen Ausgaben betragsmässig die Kompetenzgrenze übersteigen.
+Erträgt die Ausführung eines Vorhabens keinen Aufschub, können Regierungsrat und Gemeinderat unmittelbar dessen Fortsetzung beschliessen.
+Parlament und Öffentlichkeit sind über die zu erwartenden Mehrausgaben
+zu unterrichten.
 
-###### Art. 33 Voranschlagskredit
+6
 
-<sup>1</sup> Mit dem Voranschlagskredit ermächtigen das Parlament oder die Stimmberechtigten den Regierungsrat, das Gericht oder den Gemeinderat, die Verwaltungsrechnung für den bezeichneten Betrag bis zum festgelegten Betrag zu belasten. \*
+Ausserrhodische Gesetzessammlung
 
-<sup>2</sup> Für voraussehbare Ausgaben, für die bei der Beschlussfassung über den Voranschlag die rechtskräftige Bewilligung noch aussteht, sind die Kredite mit einem Sperrvermerk aufzunehmen. Sie bleiben gesperrt, bis die Rechtsgrundlage in Kraft ist.
+Art. 19
 
-###### Art. 34 Nachtragskredit
+612.0
 
-<sup>1</sup> Reicht ein Voranschlagskredit nicht aus, um die vorgesehenen Aufgaben zu erfüllen, ist ein Nachtragskredit einzuholen. Artikel 35 bleibt vorbehalten.
+c) Verfahren
 
-<sup>2</sup> Hinsichtlich der Finanzkompetenz ist der Nachtragskredit als selbständiger Kredit zu behandeln.
+1
 
-###### Art. 35 Kreditüberschreitung
+Dem zuständigen Organ ist für jeden Verpflichtungskredit eine separate
+Vorlage mit einem erläuternden Bericht zu unterbreiten, der auch die durch
+das Vorhaben ausgelösten Folgekosten aufzeigt.
+2
 
-<sup>1</sup> Erträgt eine Ausgabe, für die im Voranschlag kein oder kein ausreichender Kredit bewilligt ist, keinen Aufschub ohne erhebliche nachteilige Folgen für den Kanton oder die Gemeinde, kann der Regierungsrat oder der Gemeinderat die Beanspruchung des Kredits beschliessen.
+Über die Beanspruchung des Verpflichtungskredites ist eine Kontrolle zu
+führen, aus der hervorgeht, welche Verpflichtungen eingegangen wurden
+und welche Verpflichtungen für die Vollendung des Vorhabens noch erforderlich sind. Die jährlichen Fälligkeiten sind brutto im Voranschlag einzustellen.
+3
 
-<sup>2</sup> Kreditüberschreitungen sind ferner zulässig für Ausgaben, denen im gleichen Rechnungsjahr entsprechende sachbezogene Einnahmen gegenüberstehen. Der Regierungsrat oder der Gemeinderat orientiert mit den Nachtragskreditbegehren oder der Rechnungsablage über die beschlossenen Kreditüberschreitungen.
+Der Verpflichtungskredit ist nach Abschluss des Vorhabens abzurechnen.
+Über das Ergebnis ist das zuständige Organ zu informieren.
+Art. 20
 
-# (3.) III. Vollzugsbestimmungen zum Haushaltsablauf
+Spezialfinanzierungen
 
-###### Art. 36 Finanzplan
+1
 
-<sup>1</sup> Der Regierungsrat und die Gemeinderäte erstellen periodisch Finanzpläne.
+Die vollständige oder teilweise Zweckbindung von Einnahmen zur Erfüllung
+einer bestimmten öffentlichen Aufgabe bedarf einer gesetzlichen Grundlage.
+Hauptsteuern dürfen nicht zweckgebunden werden.
+2
 
-<sup>2</sup> Der Finanzplan enthält namentlich:
+In der Spezialfinanzierung sind alle damit zusammenhängenden Aufwände
+und Erträge auszuweisen.
+Art. 21
+1
 
-- a) einen Überblick über Aufwand und Ertrag der Laufenden Rechnung;
-- b) eine Übersicht über die Investitionen;
-- c) eine Schätzung des Finanzbedarfs und die Angabe der Finanzierungsmöglichkeiten (Steuerfuss, Verschuldung usw.);
-- d) eine Übersicht über die Entwicklung des Vermögens und der Schulden;
-- e) Angaben über die Wirksamkeit der Aufgabenerfüllung.
+Berichterstattung
 
-<sup>3</sup> Der Finanzplan wird dem Kantonsrat, dem Gemeindeparlament oder den Stimmberechtigten zur Diskussion und Kenntnisnahme unterbreitet.
+Der Finanzbericht des Regierungsrates oder des Gemeinderates enthält:
 
-###### Art. 37 Voranschlag
+a)
+b)
+c)
+d)
+e)
 
-<sup>1</sup> Der Voranschlag ist nach dem Kontenrahmen für die Verwaltungsrechnung und gemäss dem organisatorischen Aufbau der Verwaltung oder nach Aufgabenbereichen gegliedert.
+den Finanzkommentar der Exekutive;
+die Jahresrechnung samt Vergleich mit Voranschlag und Vorjahr;
+gegebenenfalls eine konsolidierte Rechnung;
+den Prüfbericht des Revisionsorgans;
+Zusatzinformationen nach Bedarf.
 
-<sup>2</sup> Bis der Voranschlag genehmigt ist, sind der Regierungsrat, der Gemeinderat und die Gerichte ermächtigt, die für die Verwaltungstätigkeit unerlässlichen Ausgaben zu tätigen. \*
+Art. 22
 
-###### Art. 38 Rechnung
+Beurteilung der Finanzlage
 
-<sup>1</sup> Die Verwaltungsrechnung ist gleich aufgebaut wie der Voranschlag und wird nach den gleichen Grundsätzen geführt.
+1
 
-<sup>2</sup> Die Verwaltungsrechnung ist insbesondere zu ergänzen durch:
+Regierungsrat und Gemeinderat legen finanzpolitische Zielgrössen für die
+Beurteilung der Finanzlage und eine gesunde Entwicklung des Haushaltes
+fest.
+2
 
-- a) die Bilanz mit dem Vermögens- und Schuldenausweis;
-- b) die Rechnungen der unselbständigen Anstalten;
-- c) die Rechnungen der Legate und Stiftungen;
-- d) die Begründung wesentlicher Abweichungen vom Voranschlag einschliesslich der Nachtragskreditbegehren und Kreditüberschreitungen;
-- e) das Verzeichnis der beanspruchten und noch verfügbaren Verpflichtungskredite für neue Ausgaben, die dem Finanzreferendum unterstanden, sowie der abgerechneten Kreditvorlagen mit der Begründung allfälliger Abweichungen;
-- f) finanzstatistische Angaben, namentlich die funktionale Gliederung;
-- g) Angaben über die Wirksamkeit der Aufgabenerfüllung.
+Für diese Beurteilung der Finanzlage sind massgebend:
 
-###### Art. 39 Regierungsrat und Gemeinderat
+a)
+b)
 
-<sup>1</sup> Der Regierungsrat und der Gemeinderat entscheiden im Rahmen ihrer Finanzkompetenz insbesondere über:
+Nettoverschuldungsquotient;
+Selbstfinanzierungsgrad;
+7
 
-- a) den Entwurf des Voranschlags, der Nachtragskredite und der Jahresrechnung;
-- b) den Finanzplan;
-- c) die einzugehenden Verpflichtungen für die im Voranschlag vorgesehenen Ausgaben, soweit dafür nicht andere Organe ermächtigt sind;
-- d) die Bewilligung der Kreditüberschreitungen und Kreditübertretungen;
-- e) den Erwerb und Verkauf von Grundstücken vorbehältlich eines allfälligen Referendums;
-- f) die Zweckänderung von Verwaltungsvermögen, sofern damit keine baulichen Massnahmen verknüpft sind;
-- g) die Umwandlung nicht mehr benötigten Verwaltungs- in Finanzvermögen;
-- h) die Aufnahme von Mitteln, die der Finanzierung dienen;
-- i) die Organisation des Rechnungswesens und der Belegaufbewahrung.
+612.0
+c)
+3
 
-###### Art. 40 Amtsstellen und Kommissionen
+Ausserrhodische Gesetzessammlung
 
-<sup>1</sup> Die Amtsstellen und Kommissionen sind verantwortlich für:
+Zinsbelastungsanteil.
 
-- a) die sparsame und wirtschaftliche Verwendung ihrer Kredite und der ihnen anvertrauten Vermögenswerte;
-- b) die Geltendmachung finanzieller Ansprüche gegenüber Dritten;
-- c) die Führung der Verpflichtungs- und Voranschlagskreditkontrolle sowie der sonstigen Bücher und Inventare nach anerkannten kaufmännischen Grundsätzen und
-- d) den Nachweis der Wirksamkeit der Aufgabenerfüllung.
+Zusätzlich auszuweisen sind:
 
-<sup>2</sup> Eine Buchung darf nur mit schriftlicher Anweisung (Beleg) der zuständigen Stelle angeordnet werden.
+a)
+b)
+c)
+d)
+e)
 
-<sup>3</sup> Anweisungen im Sinne von Abs. 2 und Zahlungen dürfen in der Regel nicht von der gleichen Person vorgenommen werden.
+Nettovermögen oder -schuld in Franken pro Einwohner;
+Selbstfinanzierungsanteil;
+Kapitaldienstanteil;
+Bruttoverschuldungsanteil;
+Investitionsanteil.
 
-# (4.) IV. Finanzkontrolle
+Art. 23
 
-###### Art. 41 Grundsätze
+Finanzstatistik
 
-<sup>1</sup> Die verwaltungsinterne und die verwaltungsexterne Finanzaufsicht üben ihre Aufsicht und Kontrolle nach den in diesem Gesetz aufgeführten Grundsätzen sowie nach anerkannten Regeln der Revisionstätigkeit aus.
+1
 
-###### Art. 42 Die verwaltungsinterne Finanzaufsicht des Kantons
+Mit der Jahresrechnung wird ein finanzstatistischer Ausweis in funktionaler
+Gliederung erstellt, welcher auch einen Zeitreihenvergleich umfasst.
+2
 
-<sup>1</sup> Die verwaltungsinterne Finanzaufsicht dient der Dienstaufsicht des Regierungsrates. Sie steht den Departementen für die laufende Verwaltungskontrolle zur Verfügung. Ihr obliegen namentlich:
+Diese Statistik ist auf die Vorgaben der eidgenössischen Finanzstatistik abgestimmt und ermöglicht Vergleiche zwischen den Gemeinwesen.
+Art. 24
 
-- a) die laufende Prüfung der Buchführung aller Verwaltungsabteilungen unter rechtlichen, buchhalterischen und wirtschaftlichen Gesichtspunkten;
-- b) die laufende Prüfung der Vermögenswerte und Inventare;
-- c) die laufende Prüfung der Organisation im Kassen- und Rechnungswesen hinsichtlich der Wirksamkeit vorbeugender Kontrollmassnahmen (Systemprüfung);
-- d) die laufende Prüfung der Einhaltung der Vorschriften über den Zahlungsdienst, die Rechnungsführung und die Inventarführung aller Verwaltungsabteilungen;
-- e) die Prüfung der Wirksamkeit der Aufgabenerfüllung und der hierfür eingesetzten Instrumente und Vorkehren (Effektivität, Effizienz und Wirtschaftlichkeit).
+Controlling, Steuerung und Vollzug auf Verwaltungsebene
 
-###### Art. 43 Die verwaltungsexterne Finanzaufsicht des Kantons
+1
 
-<sup>1</sup> Die verwaltungsexterne Finanzaufsicht ist das externe Fachorgan des Kantonsrates. Sie dient der Rechnungsprüfung und muss für ihre Revisionstätigkeit über die nötigen fachlichen Voraussetzungen verfügen.
+Regierungsrat und Gemeinderat schaffen die organisatorischen Voraussetzungen für einen gesetzmässigen Vollzug des Haushaltes. Sie sorgen insbesondere für ein angemessenes Controlling.
+2
 
-<sup>2</sup> Ihr obliegen namentlich:
+Regierungsrat und Gemeinderat entscheiden über:
 
-- a) die Prüfung der Rechnungen des Kantons und seiner unselbständigen Anstalten sowie die Abgabe entsprechender Kontrollberichte (Ergebnisprüfung);
-- b) die Überprüfung, ob die verwaltungsinterne Finanzaufsicht funktionell sachdienlich organisiert ist (Systemprüfung);
-- c) weitere Prüfungen im Auftrag des Kantonsrates oder der Finanzkommission.
+a)
+b)
+c)
+d)
+e)
+3
 
-<sup>3</sup> Die externe Finanzaufsicht kann im Einvernehmen mit der Finanzkommission private Treuhand- und Revisionsgesellschaften sowie Sachverständige beiziehen.
+Die Organisationseinheiten sind verantwortlich für:
 
-<sup>4</sup> Die externe Finanzaufsicht erstattet der Finanzkommission und der staatswirtschaftlichen Kommission, dem Regierungsrat, bei Sonderprüfungen auch dem auftraggebenden Organ, schriftlichen Bericht und stellt wo nötig Anträge für Massnahmen.
+a)
+b)
+c)
+d)
+e)
+8
 
-###### Art. 44 Die verwaltungsexterne Finanzaufsicht der Gemeinde
+Verpflichtungen im Rahmen ihrer Finanzkompetenzen;
+die Zweckänderung von Verwaltungsvermögen, sofern damit keine
+baulichen Massnahmen verknüpft sind;
+die Umwandlung nicht mehr benötigten Verwaltungsvermögens in Finanzvermögen;
+die Aufnahme von Mitteln, die der Finanzierung dienen;
+die Organisation des Rechnungswesens und der Belegaufbewahrung.
+die sparsame und wirtschaftliche Verwendung der ihnen anvertrauten
+Kredite und Vermögenswerte;
+die Geltendmachung finanzieller Ansprüche gegenüber Dritten;
+die Einhaltung der Voranschlags- und Verpflichtungskredite;
+die Führung eines zweckdienlichen Internen Kontrollsystems (IKS);
+den Nachweis der Wirksamkeit der Aufgabenerfüllung.
 
-<sup>1</sup> Die verwaltungsexterne Finanzaufsicht dient der Rechnungsprüfung. Sie muss für ihre Revisionstätigkeit über die nötigen fachlichen Voraussetzungen verfügen.
+Ausserrhodische Gesetzessammlung
 
-<sup>2</sup> Sie wird durch die Rechnungs- oder Geschäftsprüfungskommission (RPK) wahrgenommen. Die RPK kann eine externe, fachkompetente Revisionsfirma zu ihrer Unterstützung heranziehen.
+Art. 25
 
-<sup>3</sup> Aufgabe der verwaltungsexternen Finanzaufsicht ist namentlich:
+612.0
 
-- a) die Prüfung der Rechnungen der Gemeinde und ihrer unselbständigen Anstalten sowie die Abgabe entsprechender Kontrollberichte;
-- b) die Überprüfung, ob die verwaltungsinterne Finanzaufsicht funktionell sachdienlich organisiert ist;
-- c) Prüfungen in Sonderfällen im Auftrag des Gemeinderates oder des Gemeindeparlamentes.
+Internes Kontrollsystem
 
-<sup>4</sup> Die verwaltungsexterne Finanzaufsicht erstattet den Stimmberechtigten oder dem Gemeindeparlament schriftlich Bericht und stellt wo nötig Anträge für Massnahmen.
+1
 
-###### Art. 45 Informationspflicht
+Das Interne Kontrollsystem umfasst regulatorische, organisatorische und
+technische Massnahmen mit dem Ziel:
+a)
+b)
+c)
+d)
+2
 
-<sup>1</sup> Alle Beschlüsse, welche die Rechnungsführung betreffen, sind der verwaltungsinternen und der verwaltungsexternen Finanzaufsicht zur Kenntnis zu bringen.
+das Vermögen zu schützen;
+die rechtmässige und wirtschaftliche Verwendung der Mittel sicherzustellen;
+Fehler und Unregelmässigkeiten bei der Rechnungsführung zu verhindern oder aufzudecken;
+die Ordnungsmässigkeit der Rechnungslegung und die verlässliche
+Berichterstattung zu gewährleisten.
 
-<sup>2</sup> Die der verwaltungsinternen oder der verwaltungsexternen Finanzaufsicht unterstehenden Verwaltungsabteilungen oder Anstalten legen dieser auf Verlangen alle notwendigen Unterlagen vor und erteilen die erforderlichen Auskünfte.
+Das Interne Kontrollsystem hat folgende Mindestanforderungen zu erfüllen:
 
-<sup>3</sup> Die mit der verwaltungsinternen und die mit der verwaltungsexternen Finanzaufsicht betrauten Personen unterstehen dem Amtsgeheimnis.
+a)
+b)
+c)
 
-###### Art. 46 Erledigung von Beanstandungen
+es beruht auf einer aktuellen Risikoanalyse;
+die Zuständigkeiten und die Verantwortung bezüglich der Kontrollen
+sind geregelt;
+die Kontrolltätigkeiten, die Ergebnisse sowie die Korrekturmassnahmen bei festgestellten Fehlern sind dokumentiert.
 
-<sup>1</sup> Die interne und die externe Finanzaufsicht teilen ihren Befund der geprüften Stelle mit.
+3
 
-<sup>2</sup> Soweit sich Beanstandungen ergeben, gelten sie dann als erledigt, wenn die zu ihrer Beseitigung notwendigen Massnahmen eingeleitet sind. Die Finanzaufsicht wacht über die Erledigung der durch sie vorgebrachten Beanstandungen.
+Die Ausgestaltung des Internen Kontrollsystems berücksichtigt das Verhältnis von Kosten und Nutzen.
 
-<sup>3</sup> Entdeckt die Finanzaufsicht eine strafbare Handlung, meldet sie diese den zuständigen Behörden, welche unverzüglich für die gebotenen Massnahmen sorgen.
+III. Rechnungslegung
+Art. 26
 
-<sup>4</sup> Solange in einem solchen Falle die Untersuchung der Finanzaufsicht oder der durch diese beauftragten Fachleute nicht abgeschlossen ist, dürfen ohne deren Zustimmung in der selben Sache weder neue Verpflichtungen eingegangen noch Zahlungen geleistet werden.
+(3.)
 
-# (5.) V. Finanzaufsicht des Kantons über die Gemeinden \*
+Grundsätze
 
-###### Art. 47 \* Regierungsrat
+1
 
-<sup>1</sup> Der Regierungsrat teilt allen Gemeinden das sie betreffende Ergebnis der durchgeführten Prüfungen mit.
+Die Rechnungslegung vermittelt ein Bild der Vermögens-, Finanz- und Ertragslage, das den Tatsachen möglichst entspricht. Sie orientiert sich am
+Harmonisierten Rechnungsmodell für die Kantone und Gemeinden.
+2
 
-<sup>2</sup> Er erstattet dem Kantonsrat jährlich Bericht über die Wirksamkeit und den Vollzug der Finanzaufsicht.
+Grundsätze der Rechnungslegung sind Bruttodarstellung, Periodengerechtigkeit, Fortführung, Wesentlichkeit, Verständlichkeit, Zuverlässigkeit, Vergleichbarkeit und Stetigkeit. Rechnungsperiode ist das Kalenderjahr.
+3
 
-<sup>3</sup> Er erlässt die zum Vollzug notwendigen Bestimmungen und setzt eine beratende Kommission ein.
+Voranschlag und Jahresrechnung sind gleich darzustellen.
 
-###### Art. 48 \* Departement Finanzen
+Art. 27
+1
 
-<sup>1</sup> Das Departement Finanzen vollzieht die Finanzaufsicht. Es erstattet dem Regierungsrat regelmässig Bericht über die Ergebnisse seiner Tätigkeit.
+Jahresrechnung
 
-###### Art. 49 \* Die Gemeinden
+Die Jahresrechnung umfasst:
 
-<sup>1</sup> Die Gemeinden sind zur Mitarbeit verpflichtet und geben dem Departement Finanzen alle für die Ausübung der Finanzaufsicht erforderlichen Angaben.
+a)
 
-<sup>2</sup> Sie stellen dem Departement Finanzen jährlich Jahresrechnung, Voranschlag und Finanzplan zur Verfügung.
+die Erfolgsrechnung;
+9
 
-<sup>3</sup> Das Departement Finanzen kann bei Bedarf weitere Informationen von den Gemeinden verlangen.
+612.0
+b)
+c)
+d)
+e)
 
-###### Art. 50 \* Massnahmenplan der Gemeinde
+Ausserrhodische Gesetzessammlung
 
-<sup>1</sup> Der Gemeinderat legt dem Regierungsrat innert 6 Monaten nach Mitteilung (Art. 47 Abs. 1) einen Massnahmenplan mit verbindlichen Fristen zur Sicherstellung des Haushaltsgleichgewichtes vor, wenn
+die Investitionsrechnung;
+die Geldflussrechnung;
+die Bilanz;
+den Anhang.
 
-- a) das Ergebnis der laufenden Rechnung der drei Vorjahre, unter Berücksichtigung einer Abschreibungsquote von 8% auf dem Restbuchwert des Verwaltungsvermögens, unter Einbezug der Vorschüsse für Spezialfinanzierungen, zu einem Bilanzfehlbetrag führt;
-- b) die Bruttoverschuldung (Fremdkapital) das Zweieinhalbfache des Gesamtertrages aus Steuern und dem Finanzausgleich sowie des Bruttoertrages aus Spezialfinanzierungen (Gewässerschutz / Umweltschutz, Feuerschutz/ Feuerwehr, Wasser-, Elektrizitäts- und Gasversorgung) übersteigt;
-- c) bei Anlagen des Finanzvermögens und bei Eventualverpflichtungen Risiken bestehen.
+Art. 28
 
-<sup>2</sup> Der Massnahmenplan ist vom Regierungsrat zu genehmigen.
+Erfolgsrechnung
 
-###### Art. 51 \* Kantonale Massnahmen und Unterstützung
+1
 
-<sup>1</sup> Reicht die Gemeinde keinen oder keinen genügenden Massnahmenplan ein oder ist sie nicht in der Lage, ihren vom Regierungsrat genehmigten Massnahmenplan fristgerecht einzuhalten, kann der Regierungsrat bis zur Sicherstellung des Haushaltsgleichgewichtes angemessene Massnahmen verfügen, namentlich die Genehmigungspflicht für:
+Die Erfolgsrechnung enthält den gesamten Aufwand und Ertrag einer
+Rechnungsperiode. Auf der ersten Stufe wird das ordentliche und auf der
+zweiten Stufe das ausserordentliche Ergebnis ermittelt. Der Aufwand- oder
+Ertragsüberschuss verändert das Eigenkapital.
+2
 
-- a) Voranschlag und Finanzplan;
-- b) lnvestitionsvorlagen;
-- c) Festlegung des Steuerfusses sowie von Abgaben und Gebühren für die Gemeinde.
+Aufwand und Ertrag gelten als ausserordentlich, wenn mit ihnen in keiner
+Art und Weise gerechnet werden konnte und sie sich der Einflussnahme und
+Kontrolle entziehen. Als ausserordentlich gelten zudem alle Veränderungen
+der Reserven.
+Art. 29
 
-<sup>2</sup> Als Unterstützung zur Sicherstellung des Haushaltsgleichgewichtes kann der Kanton im Rahmen der durch die Verfassung[^2] festgelegten Finanzkompetenzen ausserordentliche finanzielle Beiträge an Gemeinden ausrichten. Sie können aus zinsvergünstigten Darlehen oder Beiträgen bestehen und an die Einhaltung von Auflagen oder die vorgängige Erfüllung von verfügten Massnahmen gebunden werden.
+Investitionsrechnung
 
-# (6.) VI. Übergangsbestimmungen[^3]
+1
 
-###### Art. 52 Inkrafttreten und Anpassung an dieses Gesetz[^4]
+Die Investitionsrechnung umfasst die Investitionsausgaben für Verwaltungsvermögen mit mehrjähriger Nutzungsdauer und stellt diese den Investitionseinnahmen gegenüber.
+2
 
-<sup>1</sup> Dieses Gesetz tritt auf den 1. Januar 1996 in Kraft.
+Regierungsrat und Gemeinderat bestimmen, ab welcher Investitionshöhe
+eine Bilanzierung als Verwaltungsvermögen erfolgt.
+Art. 30
 
-<sup>2</sup> Mit Inkrafttreten dieses Gesetzes sind folgende Erlasse aufgehoben:
+Geldflussrechnung
 
-- a) Verordnung vom 13. November 1979 über die Führung der Gemeinderechnungen (bGS 152.1);
-- b) Verordnung vom 31. Mai 1938 über Vorschriften für die Prüfungskommissionen der Gemeinden (bGS 152.3);
-- c) Verordnung vom 30. November 1916 über die Errichtung und Führung der Landesbuchhaltung (bGS 612.1);
-- d) Verordnung vom 10. Januar 1950 über die Kontrolle des Kassen- und Rechnungswesens (bGS 614.1).
+1
 
-<sup>3</sup> Abgeändertes Recht: Verordnung vom 31. Mai 1938 über die Gemeindekanzleien (bGS 153.1)[^5].
+Die Geldflussrechnung orientiert über Herkunft und Verwendung der flüssigen Mittel, aufgegliedert nach Betriebs-, Investitions- und Finanzierungstätigkeit. Der Saldo zeigt die Veränderung der flüssigen Mittel.
+Art. 31
 
-<sup>4</sup> Die Rechnungsführung der Gemeinden ist per 1. Januar 1997 den Bestimmungen dieses Gesetzes anzupassen.
+Bilanz
 
-Lf. Nr. / Abl. 779
+1
 
-# Änderungstabelle - Nach Beschluss
+Die Bilanz enthält auf der Aktivseite das Finanz- und das Verwaltungsvermögen, auf der Passivseite das Fremd- und das Eigenkapital.
+2
 
-| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
-|---|---|---|---|---|
-| 30.04.1995 | 01.01.1996 | Erlass | Erstfassung | 779 |
-| 13.05.2002 | 01.01.2003 | Art. 1 | totalrevidiert | 773 / 2002, S. 732 |
-| 13.05.2002 | 01.01.2003 | Titel 5. | eingefügt | 773 / 2002, S. 732 |
-| 13.05.2002 | 01.01.2003 | Art. 47 | eingefügt | 773 / 2002, S. 732 |
-| 13.05.2002 | 01.01.2003 | Art. 48 | eingefügt | 773 / 2002, S. 732 |
-| 13.05.2002 | 01.01.2003 | Art. 49 | eingefügt | 773 / 2002, S. 732 |
-| 13.05.2002 | 01.01.2003 | Art. 50 | eingefügt | 773 / 2002, S. 732 |
-| 13.05.2002 | 01.01.2003 | Art. 51 | eingefügt | 773 / 2002, S. 732 |
-| 13.09.2010 | 01.01.2011 | Art. 33 Abs. 1 | geändert | 1173 / 2010, S. 1124 |
-| 13.09.2010 | 01.01.2011 | Art. 37 Abs. 2 | geändert | 1173 / 2010, S. 1124 |
+Das Verwaltungsvermögen besteht aus den Vermögenswerten, die unmittelbar der öffentlichen Aufgabenerfüllung dienen. Alle übrigen Vermögenswerte gehören zum Finanzvermögen.
+3
 
-# Änderungstabelle - Nach Artikel
+Spezialfinanzierungen werden nach Massgabe der Verfügungsfreiheit dem
+Fremd- oder dem Eigenkapital zugeordnet.
+10
 
-| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
-|---|---|---|---|---|
-| Erlass | 30.04.1995 | 01.01.1996 | Erstfassung | 779 |
-| Art. 1 | 13.05.2002 | 01.01.2003 | totalrevidiert | 773 / 2002, S. 732 |
-| Art. 33 Abs. 1 | 13.09.2010 | 01.01.2011 | geändert | 1173 / 2010, S. 1124 |
-| Art. 37 Abs. 2 | 13.09.2010 | 01.01.2011 | geändert | 1173 / 2010, S. 1124 |
-| Titel 5. | 13.05.2002 | 01.01.2003 | eingefügt | 773 / 2002, S. 732 |
-| Art. 47 | 13.05.2002 | 01.01.2003 | eingefügt | 773 / 2002, S. 732 |
-| Art. 48 | 13.05.2002 | 01.01.2003 | eingefügt | 773 / 2002, S. 732 |
-| Art. 49 | 13.05.2002 | 01.01.2003 | eingefügt | 773 / 2002, S. 732 |
-| Art. 50 | 13.05.2002 | 01.01.2003 | eingefügt | 773 / 2002, S. 732 |
-| Art. 51 | 13.05.2002 | 01.01.2003 | eingefügt | 773 / 2002, S. 732 |
+Ausserrhodische Gesetzessammlung
 
-[^1]: KV (bGS 111.1)
-[^2]: Vgl. Art. 76 und Art. 88 KV
-[^3]: Bisher Abschnitt V
-[^4]: Bisher Art. 47 (unverändert)
-[^5]: Die Änderungen wurden im betroffenen Erlass eingefügt.
+Art. 32
+1
+
+612.0
+
+Anhang
+
+Der Anhang der Jahresrechnung:
+
+a)
+
+b)
+c)
+d)
+e)
+f)
+g)
+h)
+
+i)
+j)
+k)
+l)
+m)
+
+nennt die Grundlagen der Rechnungslegung und begründet Abweichungen vom Harmonisierten Rechnungsmodell für die Kantone und
+Gemeinden,
+fasst die Rechnungslegungsgrundsätze einschliesslich der wesentlichen Bilanzierungs- und Bewertungsgrundsätze zusammen,
+bezeichnet die von der Jahresrechnung erfassten Organisationseinheiten,
+zeigt die Ursachen der Veränderungen im Eigenkapital auf (Eigenkapitalnachweis),
+informiert über Bestand und Veränderungen der Anlagen im Verwaltungs- und Finanzvermögen (Anlagespiegel),
+führt die Organisationen auf, an denen das Gemeinwesen kapitalmässig oder anders massgeblich beteiligt ist (Beteiligungsspiegel),
+orientiert über Bestand und Veränderung der Rückstellungen (Rückstellungsspiegel),
+führt die Tatbestände auf, aus denen sich in Zukunft wesentliche Verpflichtungen des Gemeinwesens ergeben können (Gewährleistungsspiegel),
+begründet wesentliche Kreditüberschreitungen,
+gibt Auskunft über wesentliche Ereignisse nach dem Bilanzstichtag,
+verzeichnet die beanspruchten und noch verfügbaren Verpflichtungskredite,
+weist die Finanzkennzahlen aus,
+enthält zusätzliche Angaben, die für die Beurteilung der Vermögens-,
+Finanz- und Ertragslage und der finanziellen Risiken von Bedeutung
+sind.
+
+Art. 33
+
+Konsolidierte Rechnung
+
+1
+
+Mit der Jahresrechnung wird dem zuständigen Organ eine konsolidierte
+Rechnung zur Kenntnisnahme vorgelegt, wenn:
+a)
+
+die finanziellen Risiken bei bedeutenden Beteiligungen an Anstalten,
+Körperschaften und anderen Institutionen nicht verlässlich aus der
+Jahresrechnung ersichtlich sind;
+
+11
+
+612.0
+b)
+
+Ausserrhodische Gesetzessammlung
+
+eine Beurteilung der Finanzlage des Kantons oder der Gemeinde ohne
+konsolidierte Rechnung nicht möglich ist.
+
+2
+
+In die konsolidierte Rechnung sind insbesondere Organisationen aufzunehmen, die wesentlich beeinflusst werden können und bedeutende Beiträge
+oder Entschädigungen erhalten.
+3
+
+Die konsolidierte Rechnung wird nach der Methode der Vollkonsolidierung
+und den Grundsätzen für die Jahresrechnung erstellt. Eine vereinfachte Darstellung ist zulässig.
+4
+
+Der Regierungsrat oder der Gemeinderat bestimmt, welche Angaben die
+betroffenen Organisationen zu melden haben.
+Art. 34
+
+Bilanzierungsgrundsätze
+
+1
+
+Vermögenswerte werden bilanziert, wenn sie einen künftigen wirtschaftlichen Nutzen erbringen oder unmittelbar der öffentlichen Aufgabenerfüllung
+dienen und ihr Wert verlässlich ermittelt werden kann.
+2
+
+Verpflichtungen werden bilanziert, wenn sie auf einem Ereignis in der Vergangenheit beruhen und ihre Erfüllung voraussichtlich zu einem Mittelabfluss führen wird, dessen Höhe verlässlich ermittelt werden kann. Sind Fälligkeit oder Höhe mit Unsicherheiten behaftet, werden Rückstellungen gebildet.
+Art. 35
+
+Bewertungsgrundsätze
+
+1
+
+Finanzvermögen wird mit dem Verkehrswert bilanziert und Fremdkapital
+mit dem Nominalwert.
+2
+
+Verwaltungsvermögen wird erstmalig mit dem Anschaffungs- oder Herstellungswert bilanziert. Übertragungen aus dem Finanzvermögen erfolgen zum
+Verkehrswert.
+3
+
+Die Veräusserung von Vermögenswerten an Dritte erfolgt in der Regel zum
+Verkehrswert.
+Art. 36
+1
+
+Ordentliche Abschreibungen, Wertberichtigungen
+
+Positionen des Verwaltungsvermögens, die durch Nutzung einem Wertverzehr unterliegen, werden linear nach ihrer voraussichtlichen Nutzungsdauer
+abgeschrieben. Regierungsrat und Gemeinderat legen die Abschreibungssätze nach Anlagekategorien fest.
+
+12
+
+Ausserrhodische Gesetzessammlung
+
+612.0
+
+2
+
+Ist bei einer Position eine dauerhafte Wertminderung absehbar, wird deren
+Bilanzwert berichtigt.
+Art. 37
+
+Reserven
+
+1
+
+Zusätzliche Abschreibungen sind zulässig, soweit die Erfolgsrechnung im
+ordentlichen Ergebnis mit einem Ertragsüberschuss schliesst, der nicht anderweitig verwendet wird. Die betroffenen Positionen des Verwaltungsvermögens sind einzeln auszuweisen.
+2
+
+Unter den gleichen Voraussetzungen können im Sinne einer Vorfinanzierung zweckgebundene Reserven für bewilligte Investitionsvorhaben gebildet
+werden. Sie sind über die Nutzungsdauer des Investitionsgutes schrittweise
+aufzulösen.
+
+IV. Finanzkontrolle
+Art. 38
+
+(4.)
+
+Allgemeines
+
+1
+
+Die Finanzkontrolle ist das Fachorgan für die Finanzaufsicht. Sie ist verwaltungsunabhängig und in ihrer Tätigkeit nur Verfassung und Gesetz verpflichtet.
+2
+
+Der Kantonsrat wählt die Mitglieder der kantonalen Finanzkontrolle und bestimmt deren Leitung. Die Anstellungsbedingungen richten sich sinngemäss
+nach den personalrechtlichen Bestimmungen für die kantonale Verwaltung.
+3
+
+Der Kantonsrat kann der kantonalen Finanzkontrolle für die Prüfung der
+Jahresrechnung den Beizug eines anerkannten Revisionsunternehmens bewilligen.
+4
+
+Die Finanzkontrolle in den Gemeinden wird durch die Geschäftsprüfungskommission wahrgenommen. Sie zieht für die Prüfung der Jahresrechnung
+ein anerkanntes Revisionsunternehmen bei.
+Art. 39
+
+Aufgaben
+
+1
+
+Die Finanzkontrolle prüft die Gesetzmässigkeit und die Einhaltung der
+Grundsätze des Finanzhaushaltes. Sie legt ihr jährliches Prüfprogramm
+selbständig fest.
+
+13
+
+612.0
+2
+
+Ausserrhodische Gesetzessammlung
+
+Sie prüft insbesondere:
+
+a)
+b)
+c)
+d)
+e)
+
+die Jahresrechnung;
+die separaten Rechnungen;
+die Verwendung von Krediten;
+die Einrichtung eines gesetzmässigen Internen Kontrollsystems;
+das Risikomanagement der Organisationseinheiten.
+
+3
+
+Sie kann Sachverständige beiziehen, wenn in einzelnen Prüfbereichen besondere Fachkenntnisse erforderlich sind oder eine Aufgabe nicht mit dem
+ordentlichen Personalbestand erfüllt werden kann.
+4
+
+Der Finanzkontrolle dürfen keine Vollzugsaufgaben übertragen werden.
+
+5
+
+Der Kantonsrat kann die kantonale Finanzkontrolle für die Wahrnehmung
+der parlamentarischen Aufsicht beiziehen.
+6
+
+Die kantonale Finanzkontrolle kann Revisionsmandate von öffentlichen Institutionen wahrnehmen. Sie lehnt die Übernahme solcher Aufgaben ab,
+wenn ihr gesetzlicher Auftrag dadurch beeinträchtigt wird.
+Art. 40
+1
+
+Zuständigkeiten der kantonalen Finanzkontrolle
+
+Die kantonale Finanzkontrolle ist zuständig für:
+
+a)
+b)
+c)
+d)
+
+die kantonalen Behörden und die Gerichte;
+die kantonale Verwaltung;
+die selbständigen Anstalten des Kantons;
+weitere Personen und Organisationen, denen die Erfüllung kantonaler
+Aufgaben übertragen ist.
+
+2
+
+Sie kann die Finanzaufsicht auch dort ausüben, wo nach Gesetz eine eigene Revisionsstelle besteht. Sie hat bei subventionierten Organisationen ein
+Einsichtsrecht bezüglich der Verwendung von kantonalen Beiträgen.
+Art. 41
+
+Berichterstattung
+
+1
+
+Die Finanzkontrolle erstattet dem Kantonsrat, dem Gemeindeparlament
+oder den Stimmberechtigten jährlich Bericht.
+2
+
+Sie informiert vorgängig den Regierungsrat oder den Gemeinderat und hört
+ihn an.
+
+14
+
+Ausserrhodische Gesetzessammlung
+
+Art. 42
+
+612.0
+
+Informations- und Auskunftspflicht, Datenschutz
+
+1
+
+Die Finanzkontrolle verkehrt direkt mit denjenigen Stellen, welche geprüft
+werden. Die zu prüfenden Stellen wirken mit, legen alle notwendigen Unterlagen vor und erteilen die erforderlichen Auskünfte.
+2
+
+Die Finanzkontrolle ist berechtigt, sämtliche Personen- und Sachdaten im
+Rahmen der Prüftätigkeit einzusehen und nötigenfalls zu kopieren. Gesammelte Daten dürfen nur zu Prüfzwecken verwendet und nicht weitergegeben
+werden. Personendaten sind nach Abschluss eines Prüf- oder Strafverfahrens zu vernichten.
+Art. 43
+
+Prüfberichte, Beanstandungen, Anzeige
+
+1
+
+Die Finanzkontrolle übergibt den Prüfbericht der geprüften Stelle und
+gleichzeitig dem Regierungsrat, dem Gemeinderat oder dem Aufsichtsorgan
+der jeweiligen Organisation.
+2
+
+Der Prüfbericht enthält Hinweise und Empfehlungen zu den festgestellten
+Sachverhalten sowie allfällige Beanstandungen. Die Finanzkontrolle hat kein
+Weisungsrecht.
+3
+
+Bei Beanstandungen wird eine Frist für die Mängelbehebung angesetzt.
+Die geprüfte Stelle meldet der Finanzkontrolle auf dem Dienstweg die Erledigung unter Beilage einer zureichenden Dokumentation.
+4
+
+Bei begründetem Verdacht auf eine strafbare Handlung erstattet die Finanzkontrolle Anzeige bei der zuständigen Strafverfolgungsbehörde.
+5
+
+Solange die Untersuchung bei einem strafrechtlichen Vorfall nicht abgeschlossen ist, dürfen in der beanstandeten Sache ohne Zustimmung der Finanzkontrolle weder Zahlungen geleistet noch Verpflichtungen eingegangen
+werden.
+
+V. Kantonale Finanzaufsicht über die Gemeinden
+Art. 44
+
+(5.)
+
+Jährliche Prüfung der Finanzlage
+
+1
+
+Der Kanton prüft jährlich die Finanzlage der Gemeinden. Die Gemeinden
+sind zur Mitwirkung verpflichtet und stellen die erforderlichen Unterlagen zur
+Verfügung. Das Ergebnis der Prüfung wird dem Gemeinderat eröffnet.
+
+15
+
+612.0
+
+Ausserrhodische Gesetzessammlung
+
+2
+
+Der Regierungsrat setzt für den Vollzug der Finanzaufsicht eine beratende
+Kommission ein. Er erstattet dem Kantonsrat jährlich Bericht über das Ergebnis der Prüfungen.
+Art. 45
+
+Massnahmenplan, Aufsichtsmassnahmen
+
+1
+
+Wird eine Verletzung der Regeln über das Haushaltsgleichgewicht oder die
+Schuldenbegrenzung festgestellt, ist der Gemeinderat verpflichtet, innert
+sechs Monaten einen Massnahmenplan zu erstellen und dem Regierungsrat
+zur Genehmigung vorzulegen. Der Massnahmenplan enthält verbindliche
+Fristen zur Sicherstellung des Haushaltsgleichgewichtes und der Schuldenbegrenzung.
+2
+
+Wird kein oder ein ungenügender Massnahmenplan vorgelegt, trifft der Regierungsrat die erforderlichen Aufsichtsmassnahmen. Er kann namentlich
+die Genehmigungspflicht vorsehen für:
+a)
+b)
+c)
+
+den Voranschlag sowie den Aufgaben- und Finanzplan;
+geplante Investitionsvorhaben;
+die Festlegung von Steuerfuss, Abgaben und Gebühren.
+
+Art. 46
+
+Unterstützungsdarlehen
+
+1
+
+Der Kanton kann den Gemeinden zur Sicherstellung des Haushaltsgleichgewichtes verzinsliche Darlehen ausrichten. Die Darlehen können mit Auflagen über die Mittelverwendung verbunden und von der vorgängigen Erfüllung verfügter Massnahmen abhängig gemacht werden.
+
+VI. Übergangs- und Schlussbestimmungen
+Art. 47
+
+(6.)
+
+Neubewertungen
+
+1
+
+Mit dem Inkrafttreten dieses Gesetzes erfolgt eine Neubewertung des Finanzvermögens, der Rückstellungen, der Rechnungsabgrenzungsposten,
+der Beteiligungen und Darlehen sowie weiterer ausgewählter Positionen des
+Verwaltungsvermögens.
+2
+
+Die Differenz aus der Neubewertung des Finanzvermögens wird als Neubewertungsreserve im Eigenkapital bilanziert. Sie ist zweckgebunden für
+den Ausgleich künftiger Wertberichtigungen im Finanzvermögen zu verwenden.
+16
+
+Ausserrhodische Gesetzessammlung
+
+612.0
+
+3
+
+Die Differenz aus der Neubewertung des Verwaltungsvermögens wird als
+Aufwertungsreserve im Eigenkapital bilanziert. Sie ist innerhalb von maximal
+zehn Jahren linear über die zweite Stufe der Erfolgsrechnung aufzulösen.
+Regierungsrat und Gemeinderat legen mit der Neubewertung die Amortisationsdauer unveränderlich fest.
+4
+
+Die erste Jahresrechnung nach diesem Gesetz enthält einen Bericht über
+die Neubewertungen. Der Vergleich mit dem Vorjahr entfällt.
+Art. 48
+
+Übergangsfristen
+
+1
+
+Der neue Aufgaben- und Finanzplan wird im Kanton spätestens auf das
+Jahr 2017 und in den Gemeinden spätestens auf das Jahr 2019 eingeführt.
+Bis zu dessen Einführung ist ein Finanzplan nach altem Recht zu erstellen.
+2
+
+Das Interne Kontrollsystem wird im Kanton und in den Gemeinden spätestens im Jahr 2015 eingeführt.
+
+17
+
+Anhang 2: Gliederung der Jahresrechnung
+
+1. Die Erfolgsrechnung ist wie folgt gegliedert:
+a) Personalaufwand;
+b) Sach- und übrigen Betriebsaufwand;
+c) Abschreibungen des Verwaltungsvermögens;
+d) Finanzaufwand;
+e) Einlagen in Fonds und Spezialfinanzierungen;
+f) Transferaufwand;
+g) durchlaufende Beiträge;
+h) ausserordentlicher Aufwand;
+i) Fiskalertrag;
+j) Erträge aus Regalien und Konzessionen;
+k) Entgelte;
+l) verschiedene Erträge;
+m) Finanzertrag;
+n) Entnahmen aus Fonds und Spezialfinanzierungen;
+o) Transferertrag;
+p) durchlaufenden Beiträge;
+q) ausserordentliche Erträge.
+
+2. Die Investitionsrechnung ist wie folgt gegliedert:
+a) Ausgaben für Sachanlagen;
+b) Investitionen auf Rechnung Dritter;
+c) immaterielle Anlagen;
+d) Darlehen;
+e) Beteiligungen und Grundkapitalien;
+f) eigene Investitionsbeiträge;
+g) durchlaufende Investitionsbeiträge;
+h) Übertragung von Sachanlagen in das Finanzvermögen;
+i) Rückerstattungen;
+j) Abgang immaterieller Sachanlagen;
+k) Investitionsbeiträge für eigene Rechnung;
+l) Rückzahlungen von Darlehen;
+m) Übertragungen von Beteiligungen;
+n) Rückzahlungen eigener Investitionsbeiträge;
+o) durchlaufende Investitionsbeiträge.
+
+3. Rückstellungsspiegel
+Im Rückstellungsspiegel sind alle bestehenden Rückstellungen einzeln aufzuführen und nach Kategorien zu
+gliedern.
+Der Rückstellungsspiegel enthält:
+a) Bezeichnung der Rückstellungsart;
+b) Kommentar zur Rückstellungsart;
+c) Stand Rückstellungshöhe Ende Vorjahr in Franken;
+d) Stand Rückstellungen Ende laufendes Jahr in Franken;
+e) Kommentar zur Veränderung der Rückstellung;
+f) Begründung des Weiterbestandes der Rückstellung.
+
+4. Beteiligungsspiegel
+Im Beteiligungsspiegel sind die kapitalmässigen Beteiligungen im Verwaltungsvermögen sowie die
+Organisationen, welche durch das Gemeinwesen massgeblich beeinflusst werden, aufzuführen.
+Der Beteiligungsspiegel enthält pro Organisation:
+a) Name und Rechtsform der Organisation;
+b) Tätigkeiten und zu erfüllende öffentliche Aufgaben;
+c) Gesamtkapital der Organisation und Anteil des Gemeinwesens;
+d) Anschaffungswert und Buchwert der Beteiligung;
+e) wesentliche weitere Beteiligte;
+f) eigene Beteiligungen der Organisation;
+g) Zahlungsströme im Berichtsjahr zwischen Gemeinwesen und Organisation und Angaben zu den erbrachten
+Leistungen der Organisation;
+h) Aussagen zu den spezifischen Risiken, einschliesslich Eventual- und Gewährleistungsverpflichtungen der
+Organisation;
+i) konsolidierte Bilanz sowie konsolidierte Erfolgsrechnung der letzten Jahresrechnung der Organisation mit
+Angaben zu den angewendeten Rechnungslegungsstandards.
+
+5. Gewährleistungsspiegel
+Im Gewährleistungsspiegel sind Tatbestände aufzuführen, aus denen sich in Zukunft eine wesentliche
+Verpflichtung des Gemeinwesens ergeben kann.
+Der Gewährleistungsspiegel umfasst insbesondere:
+a) Eventualverbindlichkeiten, bei denen der Kanton zugunsten Dritter eine Verpflichtung eingeht, insbesondere
+Bürgschaften, Garantieverpflichtungen, Defizitgarantien usw.;
+b) sonstige Sachverhalte mit Eventualcharakter, falls diese noch nicht als Rückstellungen verbucht wurden, wie
+Konventionalstrafen, Reuegelder usw.
+Der Gewährleistungsspiegel enthält pro Fall:
+a) Namen der empfangenden Einheit bzw. des Vertragspartners;
+b) Eigentümerinnen und Eigentümer oder wesentliche Miteigentümerinnen und -eigentümer der empfangenden
+Einheit;
+c) Typologie der Rechtsbeziehung;
+d) Zahlungsströme im Berichtsjahr zwischen Gemeinwesen und empfangender Einheit;
+e) Angaben zu den mit der Gewährleistung gesicherten Leistungen;
+f) je nach Art und Umfang der Gewährleistung spezifische zusätzliche Angaben über die empfangende Einheit
+oder den Vertragspartner.
+
+6. Anlagespiegel
+Der Anlagespiegel enthält die Summe der Anlagebuchwerte (brutto) des Verwaltungsvermögens und die
+kumulierten Abschreibungen zu Beginn und am Ende der Rechnungsperiode sowie die Summe der Anlagen im
+Finanzvermögen.
+Der Anlagespiegel enthält:
+a) Zugänge;
+b) Abgänge und Veräusserungen;
+c) Zuwächse oder Abnahmen während der Periode, die aus Neubewertungen, Wertsteigerungen oder
+Wertverlusten resultieren;
+d) Abschreibungen;
+e) Wechselkursdifferenzen;
+f) andere Bewegungen.
+
+Anhang 1: Gliederung der Bilanz
+
+Die Bilanz ist wie folgt gegliedert:
+- Finanzvermögen
+Umlaufvermögen
+Flüssige Mittel
+Forderungen
+kurzfristige Finanzanlagen
+aktive Rechnungsabgrenzungen
+Vorräte
+Anlagevermögen
+Finanzanlagen
+Sachanlagen
+Forderungen
+Spezialfinanzierungen und Fonds
+- Verwaltungsvermögen
+Anlagevermögen
+Sachanlagen
+Investitionsbeiträge
+Darlehen
+Beteiligungen
+Immaterielle Anlagen
+Total Aktiven
+- Fremdkapital
+kurzfristiges Fremdkapital
+laufende Verpflichtungen
+kurzfristige Finanzverbindlichkeiten
+passive Rechnungsabgrenzungen
+kurzfristige Rückstellungen
+langfristiges Fremdkapital
+langfristige Finanzverbindlichkeiten
+langfristige Rückstellungen
+Spezialfinanzierungen und Fonds
+- Eigenkapital
+Spezialfinanzierungen und Fonds
+Rücklagen Globalbudgetbereiche
+Vorfinanzierungen
+Neubewertungsreserve Finanzvermögen
+Aufwertungsreserve Verwaltungsvermögen
+Bilanzüberschuss
+- Vortrag
+- Jahresergebnis
+Total Passiven
