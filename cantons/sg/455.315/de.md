@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "455.315"
 title: "Verordnung über den Sport-Toto-Fonds"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/455.315/versions/54/show_as_json"
+version: "2014-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/455.315/versions/1281/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16836"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Sport-Toto-Fonds
 
-vom 08.04.2008 (Stand 01.01.2009)
+vom 08.04.2008 (Stand 01.01.2014)
 
 Die Regierung des Kantons St.Gallen
 
@@ -51,6 +51,8 @@ als Verordnung:[^2]
 - a) Bau und Erneuerung von Anlagen, die dem Sport dienen und kostengünstig zugänglich sind;
 - b) Geräte und Material für die Ausübung des Sports. Ausgenommen sind das Verbrauchsmaterial und in der Regel die persönliche Ausrüstung;
 - c) Fördermassnahmen an Ausbildung und Administration;
+- c<sup>bis</sup>)\* kantonale Kurse von Jugend+Sport;
+- c<sup>ter</sup>)\* kantonale Kurse im Erwachsenensport;
 - d) die Förderung von besonderen Anlässen und Aktivitäten;
 - e) Führung und Verwaltung der Interessengemeinschaft St.Galler Sportverbände sowie deren durch die Delegiertenversammlung genehmigten Projekte.
 
@@ -63,7 +65,8 @@ als Verordnung:[^2]
 - a) hoch riskante Sportarten;
 - b) Anlagen, die auf eine vorwiegend kommerzielle Nutzung ausgerichtet sind;
 - c) die Ausrüstung für den Sportunterricht an Schulen;
-- d) Veranstaltungen, die Jugend+Sport[^6] unterstützt;
+- d)\* Veranstaltungen, die Jugend+Sport unterstützt. Vorbehalten sind kantonale Kurse;
+- d<sup>bis</sup>)\* Geldleistungen und Löhne;
 - e) vorwiegend gesellschaftliche Anlässe;
 - f) Investitionen und Auslagen zur Erfüllung öffentlicher Aufgaben.
 
@@ -102,7 +105,7 @@ als Verordnung:[^2]
 - a) das Verfahren zur Prüfung der Gesuche, zur Antragstellung an das Bildungsdepartement und zum Vollzug der Beitragsleistungen;
 - b) eine Ermächtigung, Beiträge zu leisten;
 - c) das Verfahren zur Ablehnung eines Gesuches sowie zur Aussetzung von Beitragsleistungen und zur Rückforderung von geleisteten Beiträgen;
-- d) Kontrolle und Berichterstattung[^7] über die Verwendung der Beiträge und die Veröffentlichung der Berichterstattung;
+- d) Kontrolle und Berichterstattung[^6] über die Verwendung der Beiträge und die Veröffentlichung der Berichterstattung;
 - e) Bekanntgabe und Darstellung der Beiträge als Mittel des Kantons St.Gallen;
 - f) die Verwendung von Fonds-Mitteln als Entschädigung für den Verwaltungsaufwand.
 
@@ -110,7 +113,7 @@ als Verordnung:[^2]
 
 ###### Art. 9 Verfahren a) Verteilung der Mittel
 
-<sup>1</sup> Das Bildungsdepartement verteilt die Mittel aus dem Fonds nach der Vereinbarung.[^8]
+<sup>1</sup> Das Bildungsdepartement verteilt die Mittel aus dem Fonds nach der Vereinbarung.[^7]
 
 <sup>2</sup> Die Sport-Toto-Kommission prüft die Gesuche und sorgt für den Vollzug der Beitragsleistungen.
 
@@ -120,7 +123,7 @@ als Verordnung:[^2]
 
 <sup>1</sup> Ist ein Gesuch abzulehnen oder sind Beitragsleistungen auszusetzen oder geleistete Beiträge zurückzufordern, gibt die Sport-Toto-Kommission der Gesuchstellerin oder dem Gesuchsteller schriftlich Bescheid.
 
-<sup>2</sup> Sie weist die Gesuchstellerin oder den Gesuchsteller auf das Recht hin, eine anfechtbare Verfügung des Bildungsdepartementes nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965[^9] zu erwirken.
+<sup>2</sup> Sie weist die Gesuchstellerin oder den Gesuchsteller auf das Recht hin, eine anfechtbare Verfügung des Bildungsdepartementes nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965[^8] zu erwirken.
 
 ###### Art. 11 c) besonderer Einzelfall
 
@@ -146,19 +149,26 @@ nGS 43–152
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 43–152 | 08.04.2008 | 01.01.2009 |
+| Art. 3, Abs. 2, c<sup>bis</sup>) | eingefügt | 2014-018 | 05.11.2013 | 01.01.2014 |
+| Art. 3, Abs. 2, c<sup>ter</sup>) | eingefügt | 2014-018 | 05.11.2013 | 01.01.2014 |
+| Art. 4, Abs. 1, d) | geändert | 2014-018 | 05.11.2013 | 01.01.2014 |
+| Art. 4, Abs. 1, d<sup>bis</sup>) | eingefügt | 2014-018 | 05.11.2013 | 01.01.2014 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 08.04.2008 | 01.01.2009 | Erlass | Grunderlass | 43–152 |
+| 05.11.2013 | 01.01.2014 | Art. 3, Abs. 2, c<sup>bis</sup>) | eingefügt | 2014-018 |
+| 05.11.2013 | 01.01.2014 | Art. 3, Abs. 2, c<sup>ter</sup>) | eingefügt | 2014-018 |
+| 05.11.2013 | 01.01.2014 | Art. 4, Abs. 1, d) | geändert | 2014-018 |
+| 05.11.2013 | 01.01.2014 | Art. 4, Abs. 1, d<sup>bis</sup>) | eingefügt | 2014-018 |
 
 [^1]: sGS 455.31.
 [^2]: In Vollzug ab 1. Januar 2009.
 [^3]: Art. 3 und 5 des Bundesgesetzes betreffend die Lotterien und die gewerbsmässigen Wetten vom 8. Juni 1923, SR 935.51.
 [^4]: Art. 7 und Art. 24 Abs. 1 zweiter Satz der Interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Lotterien vom 26. Mai 1937/18. Januar 1944, sGS 455.15.
 [^5]: Art. 26 der Vereinbarung.
-[^6]: Vgl. Verordnung des VBS über Jugend+Sport vom 7. November 2002, SR 415.31.
-[^7]: Vgl. Art. 28 der Vereinbarung.
-[^8]: Art. 25 der Vereinbarung.
-[^9]: sGS 951.1, abgekürzt VRP. Gegen Verfügungen des Bildungsdepartementes kann nach Art. 59<sup>bis</sup> VRP Beschwerde beim Verwaltungsgericht erhoben werden.
+[^6]: Vgl. Art. 28 der Vereinbarung.
+[^7]: Art. 25 der Vereinbarung.
+[^8]: sGS 951.1, abgekürzt VRP. Gegen Verfügungen des Bildungsdepartementes kann nach Art. 59<sup>bis</sup> VRP Beschwerde beim Verwaltungsgericht erhoben werden.
