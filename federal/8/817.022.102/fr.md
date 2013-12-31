@@ -4,15 +4,15 @@ sr: "817.022.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/795"
 title: "Ordonnance du DFI du 23 novembre 2005 sur l'eau potable, l'eau de source et l'eau minérale"
 lang: "fr"
-version: "2013-08-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/795/20130827/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-795-20130827-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/795/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-795-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 817.022.102
 Ordonnance du DFI
 sur l’eau potable, l’eau de source et l’eau minérale
-du 23 novembre 2005 (Etat le 27 décembre 2005)
+du 23 novembre 2005 (Etat le 1er janvier 2014)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 4, al. 2, 26, al. 2 et 5, et 27, al. 3, de l’ordonnance du 23 novembre 2005
@@ -49,44 +49,43 @@ Section 2
 
 Eau potable
 
-Art. 2
+Art. 22
 
 Définition
 
-Par eau potable, on entend l’eau qui, à l’état naturel ou après traitement, convient à
-la consommation, à la cuisson d’aliments, à la préparation de mets et au nettoyage
-d’objets entrant en contact avec les denrées alimentaires.
+Par eau potable, on entend l’eau naturelle ou traitée qui convient à la consommation,
+à la cuisson d’aliments, à la préparation de mets et au nettoyage d’objets entrant en
+contact avec les denrées alimentaires.
+
+RO 2005 5929
+1
+RS 817.02
+2
+Nouvelle teneur selon le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 4915).
+
+1
+
+817.022.102
 Art. 3
+
+Denrées alimentaires et objets usuels
 
 Exigences
 
 1 L’eau potable doit être salubre sur les plans microbiologique, chimique et physi-
 
 que.
-
-RO 2005 5929
-1
-RS 817.02
-
-1
-
-817.022.102
-
-Denrées alimentaires et divers objets usuels
-
-2 Elle est réputée telle, à l’endroit où elle est mise à disposition du consommateur:
+2 Elle est réputée telle, à l’endroit où elle est remise à l’utilisateur:3
 
 a.
 
 lorsqu’elle répond aux critères hygiéniques et microbiologiques fixés pour
 l’eau potable dans l’ordonnance du DFI du 23 novembre 2005 sur
-l’hygiène2;
+l’hygiène4;
 
-b.
-
-lorsqu’elle ne dépasse pas les valeurs de tolérance ni les valeurs limites
-fixées pour l’eau potable dans l’ordonnance du 26 juin 1995 sur les substances étrangères et les composants3, et
-
+b.5 lorsqu’elle répond aux critères fixés pour l’eau potable dans l’ordonnance du
+26 juin 1995 sur les substances étrangères et les composants6; et
 c.
 
 lorsque son goût, son odeur et son aspect sont irréprochables.
@@ -103,47 +102,71 @@ toute indication relative à un lieu où est exploitée une source, tout nom de
 source ainsi que tout dessin, illustration ou dénomination susceptible de
 créer une confusion avec une eau minérale naturelle ou une eau de source;
 
-b.
-
-une quelconque mention publicitaire relative à la santé.
-
-Art. 5
+b.7 une quelconque mention publicitaire relative à la santé.
+Art. 58
 
 Information
 
-Toute personne qui exploite des infrastructures d’eau potable pour remettre de l’eau
-potable aux consommateurs est tenue d’informer ceux-ci au moins une fois par année, de manière exhaustive, au sujet de la qualité de l’eau potable.
+Quiconque distribue de l’eau potable par un système d’approvisionnement est tenu
+de fournir au moins une fois par an des informations exhaustives sur la qualité de
+cette eau.
 Art. 6
 
-Infrastructures, moyens et procédés pour l’eau potable
+Infrastructures, moyens, procédés et analyse de l’eau potable9
 
-1 Les infrastructures d’eau potable comprennent les ouvrages de captage ou de trai-
+1 Les
 
-tement, de transport, de stockage et de distribution d’eau potable à des tiers.
+infrastructures d’eau potable comprennent les ouvrages de captage ou de
+traitement, de transport, de stockage et de distribution d’eau potable.10
+
 2 Toute personne qui entend construire ou modifier des infrastructures d’eau potable
-
 doit l’annoncer préalablement à l’autorité cantonale d’exécution compétente.
+
+3
+4
+5
+6
+7
+8
+9
+10
+
+2
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 4915).
+RS 817.024.1
+Nouvelle teneur selon le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 4915).
+RS 817.021.23
+Voir toutefois l’annexe 8 de l’O du DFI du 23 nov. 2005 sur l’étiquetage et la publicité
+des denrées alimentaires (RS 817.022.21).
+Nouvelle teneur selon le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 4915).
+Nouvelle teneur selon le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 4915).
+Nouvelle teneur selon le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 4915).
+
+Eau potable, eau de source et eau minérale. O du DFI
+
+817.022.102
+
 3 Les ouvrages, appareils et équipements des infrastructures d’eau potable doivent
 
 être aménagés, exploités, agrandis ou modifiés conformément aux règles reconnues
-de la technique. L’exploitant est tenu de les faire contrôler et entretenir régulièrement par du personnel spécialement qualifié.
+de la technique. L’exploitant est tenu de les faire contrôler et entretenir régulièrement par du personnel spécialement qualifié. Il réalise périodiquement une analyse
+des dangers pesant sur les ressources en eau, en tenant compte des exigences liées
+aux zones de protection des eaux souterraines définies dans la loi fédérale du
+24 janvier 1991 sur la protection des eaux11.12
 4 Les ouvrages, appareils, équipements et procédés servant au traitement de l’eau
 
 potable ne peuvent être exploités que si l’eau potable traitée répond en tout temps
 aux critères fixés à l’art. 3.
-5 Les procédés de traitement et de désinfection de l’eau potable sont soumis à l’auto-
+5 Les procédés de traitement et de désinfection de l’eau potable sont soumis à
 
-risation de l’Office fédéral de la santé publique (OFSP).
-
-2
-3
-
-2
-
-RS 817.024.1
-RS 817.021.23
-
-Eau potable, eau de source et eau minérale
+l’autorisation de l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires
+(OSAV)13.
 
 Section 3
 
@@ -152,8 +175,6 @@ Eau de source
 Art. 7
 
 Définition
-
-817.022.102
 
 Par eau de source, on entend de l’eau potable conditionnée directement à la source,
 non traitée ou uniquement traitée au moyen des procédés admis pour l’eau minérale
@@ -179,8 +200,27 @@ Etiquetage
 2 Le nom de la source et le nom du lieu de son exploitation doivent figurer en sus
 
 des indications visées à l’art. 2 de l’ordonnance du DFI du 23 novembre 2005 sur
-l’étiquetage et la publicité des denrées alimentaires (OEDAl)4. L’art. 15, al. 3 et
+l’étiquetage et la publicité des denrées alimentaires (OEDAl)14. L’art. 15, al. 3 et
 5 à 7, s’applique également à l’eau de source. La dénomination «eau de source avec
+
+11
+12
+13
+14
+
+RS 814.20
+Nouvelle teneur selon le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 4915).
+Nouvelle expression selon le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 4915). Il a été tenu compte de cette mod. dans tous le texte.
+RS 817.022.21
+
+3
+
+817.022.102
+
+Denrées alimentaires et objets usuels
+
 adjonction de gaz carbonique» est autorisée lorsque l’eau de source a été additionnée
 de dioxyde de carbone.
 3 Sont interdites, pour l’eau de source, toute indication et toute présentation suscep-
@@ -200,33 +240,30 @@ Champ d’application
 
 1 Les dispositions de la présente section s’appliquent à l’eau minérale naturelle qui
 
-est remise au consommateur à titre de denrée alimentaire, conditionnée dans des récipients.
+est remise au consommateur à titre de denrée alimentaire, conditionnée dans des
+récipients.
 2 L’eau minérale naturelle destinée à tout autre usage ne tombe pas sous le coup de
 
 ces dispositions.
-
-4
-
-RS 817.022.21
-
-3
-
-817.022.102
 Art. 11
-
-Denrées alimentaires et divers objets usuels
 
 Définition
 
-Par eau minérale naturelle, on entend une eau souterraine microbiologiquement irréprochable, provenant d’une ou de plusieurs sources naturelles ou de captages souterrains artificiels.
+1 Par eau minérale naturelle, on entend une eau souterraine microbiologiquement
+
+irréprochable, provenant d’une ou de plusieurs sources naturelles ou de captages
+souterrains artificiels.
+2 Par source, on entend une eau souterraine spécifique, définissable d’un point de
+
+vue hydrogéologique.15
 Art. 12
 
 Exigences
 
 1 L’eau minérale naturelle doit se distinguer par sa provenance géologique particu-
 
-lière, par la nature et la quantité de ses composants minéraux, par sa pureté originelle ainsi que par une composition et une température constantes dans les limites
-des variations naturelles. Ces caractéristiques doivent avoir été vérifiées par des procédés scientifiquement reconnus, selon des critères:
+lière, par la nature et la quantité de ses composants minéraux, par sa pureté originelle ainsi que par une composition et une température constantes dans les limites des
+variations naturelles. Ces caractéristiques doivent avoir été vérifiées par des procédés scientifiquement reconnus, selon des critères:
 a.
 
 géologiques et hydrogéologiques;
@@ -245,19 +282,29 @@ pendant au moins une année.
 3 Les résultats de ces analyses doivent être communiqués aux autorités cantonales
 
 d’exécution compétentes. Les documents à remettre sont définis dans l’annexe.
+
+15
+
+4
+
+Introduit par le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4915).
+
+Eau potable, eau de source et eau minérale. O du DFI
+
 Art. 13
+
+817.022.102
 
 Traitements admis et exigences de pureté
 
 1 L’eau minérale naturelle ne peut subir aucun traitement ni aucune adjonction.
 2 En dérogation à l’al. 1, sont admis:
 
-a.
-
-la décantation et la filtration, éventuellement après aération avec de l’air
-hygiéniquement irréprochable, en vue d’éliminer des composants indésirables ou d’en diminuer la quantité, pour autant que l’eau minérale naturelle ne
-soit pas modifiée, par ce traitement, dans ses composants essentiels;
-
+a.16 la décantation et la filtration, éventuellement après aération avec de l’air
+hygiéniquement irréprochable ou de l’air enrichi en ozone, en vue d’éliminer
+des composants indésirables ou d’en diminuer la quantité, pour autant que ce
+traitement ne modifie pas les composants essentiels de l’eau minérale naturelle;
 b.
 
 l’élimination complète ou partielle du dioxyde de carbone par des procédés
@@ -267,6 +314,7 @@ c.
 
 l’adjonction de dioxyde de carbone;
 
+cbis.17 le traitement par l’alumine activée pour éliminer les fluorures ou en diminuer la quantité;
 d.
 
 d’autres traitements pour autant:
@@ -275,23 +323,21 @@ d’autres traitements pour autant:
 essentiels, et
 3. qu’ils ne servent pas à améliorer la qualité hygiénique d’une eau minérale naturelle qui n’est pas irréprochable à la source.
 
-3 Lors de sa remise au consommateur, l’eau minérale naturelle doit satisfaire au
-
-moins aux exigences de pureté applicables à l’eau potable.
-
-4
-
-Eau potable, eau de source et eau minérale
+3 …18
 
 Art. 14
-
-817.022.102
 
 Dénomination spécifique
 
 1 La dénomination spécifique est «eau minérale naturelle». Lorsque du dioxyde de
 
-carbone est libéré dans les conditions normales de pression et de température, la dénomination spécifique est:
+carbone est libéré dans les conditions normales de pression et de température, la
+dénomination spécifique est:
+
+16
+17
+18
+
 a.
 
 «eau minérale naturelle gazeuse» si l’eau a la même teneur en dioxyde de
@@ -300,21 +346,34 @@ limites des tolérances techniques usuelles peut être remplacé par une quantit
 
 b.
 
-«eau minérale naturelle renforcée au gaz de la source» si sa teneur en
-dioxyde de carbone provient de la même source et qu’elle est plus élevée
-qu’à l’émergence de la source après la mise en bouteille;
+«eau minérale naturelle renforcée au gaz de la source» si sa teneur en dioxyde de carbone provient de la même source et qu’elle est plus élevée qu’à
+l’émergence de la source après la mise en bouteille;
 
 c.
 
 «eau minérale naturelle avec adjonction de gaz carbonique» si le dioxyde de
 carbone ajouté ne provient pas de la même source.
 
+Nouvelle teneur selon le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 4915).
+Introduite par le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4915).
+Abrogé par le ch. I de l’O du DFI du 25 nov. 2013, avec effet au 1er janv. 2014
+(RO 2013 4915).
+
+5
+
+817.022.102
+
+Denrées alimentaires et objets usuels
+
 2 Lorsqu’une eau minérale naturelle subit un traitement visé à l’art. 13, al. 2, let. b, la
 
 dénomination spécifique doit être complétée par la mention «totalement dégazéifiée» ou «partiellement dégazéifiée».
-3 Selon la composition, la dénomination spécifique peut être complétée par les men-
+3 Selon
 
-tions suivantes:
+la composition, la dénomination spécifique peut être complétée par les
+mentions suivantes:
 a.
 
 «faiblement minéralisée» si la teneur en sels minéraux, calculée comme
@@ -368,13 +427,6 @@ propre à la source dépasse 250 mg/l;
 
 m. «contient beaucoup d’acide carbonique» si la teneur en dioxyde de carbone
 dépasse 6500 mg/l;
-
-5
-
-817.022.102
-
-Denrées alimentaires et divers objets usuels
-
 n.
 
 «contient peu de gaz carbonique» si la teneur en dioxyde de carbone ne
@@ -388,22 +440,33 @@ Art. 15
 
 Indications complémentaires
 
-1 Sur les récipients, les indications requises à l’art. 2 OEDAl5 doivent être complé-
+1 Sur les récipients, les indications requises à l’art. 2 OEDAl19 doivent être complé-
 
 tées par la mention du lieu d’émergence de la source.
 2 La liste des ingrédients doit être remplacée:
 
+19
+
+6
+
 a.
 
-par l’indication de la quantité des composants caractéristiques de l’eau minérale naturelle, ou
+par l’indication de la quantité des composants caractéristiques de l’eau minérale naturelle; ou
 
 b.
 
 par la mention: «composition conforme aux résultats de l’analyse officiellement reconnue du … (date de l’analyse)».
 
+RS 817.022.21
+
+Eau potable, eau de source et eau minérale. O du DFI
+
+817.022.102
+
 3 Lorsque l’eau minérale naturelle subit une aération au sens de l’art. 13, al. 2, let. a,
 
-ou un traitement au sens de l’art. 13, al. 2, let. d, la nature du traitement doit être indiquée.
+ou un traitement au sens de l’art. 13, al. 2, let. d, la nature du traitement doit être
+indiquée.
 4 Lorsque,
 
 dans une perspective de mise sur le marché, plusieurs sources sont
@@ -418,9 +481,17 @@ sée sous plusieurs noms de marque ou dénominations de fantaisie.
 nés à la vente comportent une dénomination de fantaisie, le lieu ou le nom de la
 source doit être inscrit en caractères au moins aussi grands et aussi visibles que ceux
 de la dénomination de fantaisie. La même règle s’applique à la publicité.
-7 Les dispositions de l’OEDAl concernant l’étiquetage nutritionnel ne sont pas ap-
+7 Les dispositions de l’OEDAl concernant l’étiquetage nutritionnel ne sont pas
+applicables.
+8 L’étiquette de l’eau qui a fait l’objet d’un traitement d’élimination des fluorures
 
-plicables.
+comporte, à proximité de l’indication de la composition analytique, la mention «eau
+soumise à une technique d’adsorption autorisée» ou «eau partiellement défluorisée».20
+9 L’étiquette de l’eau qui a fait l’objet d’un traitement avec de l’air enrichi en ozone
+
+comporte, à proximité de l’indication de la composition analytique, la mention «eau
+soumise à une technique d’oxydation autorisée à l’air ozoné» ou «eau traitée à
+l’ozone».21
 Art. 16
 
 Mentions particulières
@@ -439,17 +510,24 @@ Captage et conditionnement
 1 Toute personne qui entend construire ou modifier des ouvrages de captage, de
 
 transport, de stockage ou de traitement d’eau minérale naturelle exploités à des fins
-commerciales doit l’annoncer préalablement à l’autorité cantonale d’exécution com5
+commerciales doit l’annoncer préalablement à l’autorité cantonale d’exécution
+compétente. Celle-ci informe l’OSAV lorsqu’il s’agit d’un nouveau captage ou d’un
+traitement.
 
-6
+20
+21
 
-RS 817.022.21
+Introduit par le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4915).
+Introduit par le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4915).
 
-Eau potable, eau de source et eau minérale
+7
 
 817.022.102
 
-pétente. Celle-ci informe l’OFSP lorsqu’il s’agit d’un nouveau captage ou d’un traitement.
+Denrées alimentaires et objets usuels
+
 2 Le captage d’une eau minérale naturelle et son transport jusqu’au lieu de condi-
 
 tionnement doivent être effectués de façon que les propriétés chimiques et microbiologiques qui caractérisent l’eau à l’émergence de la source soient conservées dans
@@ -484,9 +562,9 @@ Art. 20
 
 Eau minérale artificielle
 
-1 L’eau minérale artificielle est de l’eau potable additionnée d’eau minérale natu-
+1 L’eau minérale artificielle est de l’eau potable additionnée d’eau minérale naturel-
 
-relle, d’eau-mère, de sels naturels de source ou d’imitations de tels mélanges salins.
+le, d’eau-mère, de sels naturels de source ou d’imitations de tels mélanges salins.
 Une eau minérale naturelle additionnée de sels minéraux est également considérée
 comme de l’eau minérale artificielle.
 2 Lors de sa remise au consommateur, l’eau minérale artificielle doit satisfaire aux
@@ -496,17 +574,16 @@ exigences de pureté applicables à l’eau potable. Au surplus, ses propriété
 potassium, de calcium ou de magnésium des acides carbonique, chlorhydrique ou
 sulfurique, à l’exception des hydrogénosulfates. L’addition de dioxyde de carbone
 est admise.
-
-7
-
-817.022.102
-
-Denrées alimentaires et divers objets usuels
-
 4 La dénomination spécifique est «eau minérale artificielle». Les trois mots doivent
 
 figurer sur l’emballage en caractères de taille égale et de même couleur, directement
 les un à côté des autres.
+8
+
+Eau potable, eau de source et eau minérale. O du DFI
+
+817.022.102
+
 5 L’eau minérale artificielle qui contient au moins 600 mg d’hydrogénocarbonate de
 
 sodium par litre peut porter la désignation «soda».
@@ -522,7 +599,8 @@ Poudre pour la préparation d’eau minérale artificielle
 
 1 La poudre pour la préparation d’eau minérale artificielle est de la poudre permet-
 
-tant d’obtenir une eau minérale artificielle par dissolution dans de l’eau potable, selon le mode d’emploi.
+tant d’obtenir une eau minérale artificielle par dissolution dans de l’eau potable,
+selon le mode d’emploi.
 2 Elle peut contenir de l’hydrogénocarbonate de sodium ou de potassium et de
 
 l’acide citrique ou tartrique pour permettre la formation de dioxyde de carbone. Au
@@ -560,19 +638,20 @@ génocarbonate de sodium ou de potassium et d’acide citrique ou tartrique, per
 d’emploi.
 2 L’art. 4 s’applique par analogie.
 
-8
+9
 
-Eau potable, eau de source et eau minérale
+817.022.102
 
 Section 7
 
-817.022.102
+Denrées alimentaires et objets usuels
 
 Modification de l’annexe
 
 Art. 24
-L’OFSP adapte régulièrement l’annexe de la présente ordonnance selon l’évolution
-des connaissances scientifiques et techniques et des législations des principaux partenaires commerciaux de la Suisse.
+L’OSAV adapte régulièrement l’annexe de la présente ordonnance selon l’évolution
+des connaissances scientifiques et techniques et des législations des principaux
+partenaires commerciaux de la Suisse.
 
 Section 8
 
@@ -582,23 +661,36 @@ Art. 25
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 12 février 1986 sur la reconnaissance des eaux minérales naturelles6 est abrogée.
+L’ordonnance du 12 février 1986 sur la reconnaissance des eaux minérales naturelles22 est abrogée.
+Art. 25a23
+
+Dispositions transitoires de la modification du 25 novembre 2013
+
+1 Les eaux potables, les eaux de source, les eaux minérales naturelles, les eaux
+
+minérales artificielles et les eaux gazeuses non conformes à la modification du 25
+novembre 2013 de la présente ordonnance peuvent être importées, fabriquées et
+étiquetées selon l’ancien droit jusqu’au 31 décembre 2015.
+2 Elles peuvent être remises au consommateur jusqu’à épuisement des stocks.
+
 Art. 26
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-6
+22
+23
+
+10
 
 [RO 1986 443, 1995 3464]
+Introduit par le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4915).
 
-9
+Eau potable, eau de source et eau minérale. O du DFI
 
 817.022.102
-
-Denrées alimentaires et divers objets usuels
-
 Annexe
 (art. 12, al. 3)
 
@@ -637,9 +729,6 @@ sous surveillance constante et avec enregistrement automatique des données.
 2. Aspects physiques et chimiques
 Les documents relatifs aux analyses physiques, chimiques et physico-chimiques de
 l’eau minérale naturelle doivent comporter les informations suivantes:
-
-10
-
 a.
 
 l’évolution de la température de l’eau au point d’émergence de la source ou
@@ -663,9 +752,11 @@ e.
 
 le contenu en gaz dissous: oxygène, anhydride carbonique, hydrogène sulfuré;
 
-Eau potable, eau de source et eau minérale
+11
 
 817.022.102
+
+Denrées alimentaires et objets usuels
 
 f.
 
@@ -674,16 +765,10 @@ le besoin en permanganate de potassium ou le DOC, le contenu en ammonium, nitrit
 
 g.
 
-la radioactivité totale (activité α et β) à l’émergence de la source, et si nécessaire après 10 jours de stockage de l’eau, en Bq/1, ainsi que les isotopes tritium et oxygène18O.
+la radioactivité totale (activité  et ) à l’émergence de la source, et si nécessaire après 10 jours de stockage de l’eau, en Bq/1, ainsi que les isotopes tritium et oxygène18O.
 
 3. Aspects microbiologiques
 Les rapports des analyses microbiologiques doivent également comporter des échantillons prélevés pendant une période prolongée de pluie et à la fin de cette période,
 ainsi que pendant la fonte des neiges.
 
-11
-
-817.022.102
-
 12
-
-Denrées alimentaires et divers objets usuels
