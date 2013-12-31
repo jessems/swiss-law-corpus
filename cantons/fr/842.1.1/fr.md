@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "842.1.1"
 title: "Ausführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/19431/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/19432/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4504"
 format: "pdf"
 ---
@@ -143,10 +143,10 @@ Art. 11
 Aide aux assurés
 a) Conditions
 1 Les assurés de condition économique modeste peuvent présenter une
-demande tendant à la réduction de leurs primes auprès du conseil
-communal qui l’adresse, avec son préavis, à la Caisse AVS.
+demande tendant à la réduction de leurs primes auprès de la Caisse AVS.
 2 Pour les personnes à charge, tels les mineurs, les apprentis, les étudiants,
 la demande est présentée au nom des parents ou du représentant légal.
+3…
 
 3
 
@@ -154,21 +154,25 @@ Assurance-maladie – L
 
 842.1.1
 
-3 Pour les personnes vivant en communauté (domestiques, religieuses, etc.),
+4 La Caisse AVS, au moyen d’une procédure d’appel, ouvre aux communes
 
-il est tenu compte des revenus et de la fortune de chacun de ses membres et,
-le cas échéant, des revenus et de la fortune de la communauté.
+et aux autorités cantonales concernées l’accès aux données des
+bénéficiaires de réduction des primes. La demande doit être motivée par des
+besoins de service, et le traitement des données personnelles doit respecter
+les principes de la législation sur la protection des données.
 Art. 12
-
 b) Ayants droit
-
 Sont considérés comme assurés de condition économiquement modeste les
 personnes dont le revenu déterminant n’atteint pas les limites fixées par le
 Conseil d’Etat.
 Art. 13
-c) Exception
-N’ont pas droit à une réduction des primes les personnes dont le revenu
-brut ou les actifs bruts excèdent les montants fixés par le Conseil d’Etat.
+
+c) Exceptions
+
+N’ont pas droit à une réduction des primes :
+a) les personnes dont le revenu brut ou les actifs bruts excèdent les
+montants fixés par le Conseil d’Etat ;
+b) les personnes qui font l’objet d’une taxation fiscale d’office.
 Art. 14
 
 d) Calcul des revenus
@@ -187,28 +191,23 @@ e) Etendue de la réduction
 
 1 La réduction est calculée en pour-cent d’une moyenne des primes retenues
 
-par les assureurs et selon un échelonnement fixé par le Conseil d’Etat. La
-réduction ne peut pas dépasser 100 % de la prime nette due par l’assuré
-pour l’assurance de base.
-2 Les bénéficiaires de prestations complémentaires à l’AVS et à l’AI ont
-droit à une réduction correspondant à la totalité de la prime nette due pour
-l’assurance de base.
+par les assureurs. Elle ne peut dépasser 100 % de la prime nette due par
+l’assuré pour l’assurance de base.
+2 Le Conseil d’Etat définit la moyenne des primes utile pour le calcul des
+réductions et fixe l’échelonnement de ces dernières.
 Art. 16
 
 Décision et paiement
 
 1 La Caisse AVS rend les décisions relatives à la réduction des primes.
 2 En complément du droit fédéral, le Conseil d’Etat peut fixer les modalités
-
 du versement de la réduction des primes à l’assureur.
+
 Art. 17
 
 Début et fin du droit
 
 1 Le Conseil d’Etat fixe le début et la fin du droit à la réduction des primes.
-2 Le Conseil d’Etat veille à l’information du public et à la coordination de
-
-celle-ci entre ses services et les communes.
 
 4
 
@@ -216,13 +215,14 @@ Assurance-maladie – L
 
 842.1.1
 
-3 Le Service cantonal des contributions met à la disposition de la Caisse
+2 Le Conseil d’Etat veille à l’information du public et à la coordination de
 
+celle-ci entre ses services et les communes.
+3 Le Service cantonal des contributions met à la disposition de la Caisse
 AVS, sur sa demande, la liste des contribuables qui ont potentiellement
 droit à une réduction des primes.
 4 La Caisse AVS envoie aux ayants droit potentiels la formule de demande
 pour la réduction des primes.
-
 Art. 18
 Frais administratifs
 Les frais administratifs liés à la réduction des primes sont fixés par le
@@ -233,21 +233,43 @@ Réexamen
 
 Le droit à la réduction est réexaminé lors de chaque période fiscale.
 Art. 20
-
 Restitution
-
 Lorsque la réduction a été accordée sans droit, le montant correspondant à
 celle-ci doit être restitué par le bénéficiaire ou ses héritiers, sous réserve
 d’une remise. La prescription est de cinq ans à compter de la date du
 versement.
 Art. 21
+
 Renseignements
-1 Les communes et les services de l’administration cantonale fournissent
-gratuitement les informations nécessaires.
+
+1 Les assureurs, les communes et les services de l’administration cantonale
+
+fournissent gratuitement les informations nécessaires. Le traitement des
+données personnelles et leur transfert doivent respecter les principes de la
+législation sur la protection des données, en particulier celui de la
+proportionnalité.
 2 La Caisse AVS peut accéder, par une procédure d’appel, aux données du
 Service cantonal des contributions relatives aux conditions de revenu et de
 fortune nécessaires au calcul du revenu déterminant des requérants, dans le
 respect des règles découlant de la protection des données.
+3 L’organe cantonal compétent pour l’échange des données avec les
+assureurs selon l’article 65 al. 2 LAMal est la Caisse AVS.
+4 Sur demande de la Caisse AVS, les assureurs communiquent à cette
+dernière les données de l’ensemble de leurs assurés fribourgeois
+(notamment par les annonces « Demande de rapport d’assurance » et
+« Effectif des assuré-e-s »), conformément à la législation fédérale. La
+Caisse AVS peut également transmettre aux assureurs, sur demande, l’état
+de l’ensemble des décisions (annonce « Etat des décisions »).
+
+5
+
+Assurance-maladie – L
+
+842.1.1
+
+5 Le Conseil d’Etat fixe le délai dans lequel les assureurs doivent présenter
+
+le décompte annuel pour les réductions des primes.
 CHAPITRE 3
 Voies de droit
 Art. 22
@@ -263,12 +285,6 @@ Tribunal arbitral
 Le tribunal arbitral connaît des litiges visés à l’article 89 de la loi fédérale
 sur l’assurance-maladie et à l’article 57 de la loi fédérale sur l’assuranceaccidents. Son organisation et la procédure sont régies par le chapitre 4 de
 la présente loi.
-5
-
-Assurance-maladie – L
-
-842.1.1
-
 Art. 24
 
 Décision
@@ -292,6 +308,13 @@ Art. 25b
 Qualité pour recourir des communes
 
 …
+
+6
+
+Assurance-maladie – L
+
+842.1.1
+
 CHAPITRE 4
 Tribunal arbitral cantonal
 Art. 26
@@ -307,9 +330,7 @@ fournisseurs de soins désignés de cas en cas par les parties ;
 c) du greffier désigné par son président.
 2 Le président a pour suppléants les autres membres du Tribunal cantonal.
 3 En cas de contestation sur la personne de l’un ou des deux arbitres, le
-
 président la désigne.
-
 4 Le siège du tribunal arbitral est celui du Tribunal cantonal.
 
 Art. 27
@@ -321,16 +342,8 @@ Art. 28
 Procédure
 
 1 Le tribunal arbitral est saisi par la voie de l’action de droit administratif.
-
-6
-
-Assurance-maladie – L
-
-842.1.1
-
-La procédure est régie par le code de procédure et de juridiction
+2 La procédure est régie par le code de procédure et de juridiction
 administrative, sous réserve des dispositions qui suivent.
-2
 
 Art. 29
 a) Demande
@@ -346,14 +359,17 @@ par un organisme de conciliation prévu par une convention.
 4 Le président communique immédiatement un exemplaire de la demande à
 la partie adverse et lui fixe un délai pour répondre et déposer les pièces
 dont elle entend se prévaloir.
+
+7
+
+Assurance-maladie – L
+
+842.1.1
+
 Art. 30
-
 b) Désignation des arbitres
-
 1 Dès que l’échange des écritures est terminé, le président invite les parties
-
 à désigner leurs arbitres dans un délai péremptoire.
-
 2 Si l’une des parties ne s’exécute pas, le président désigne l’arbitre.
 
 Art. 31
@@ -374,14 +390,12 @@ d) Conciliation
 Si la conciliation n’a pas été tentée, le président assigne les parties à son
 audience pour y tenter la conciliation.
 Art. 33
+
 e) Débat
+
 1 En cas d’échec de la tentative de conciliation, le tribunal instruit la cause
+
 immédiatement.
-7
-
-Assurance-maladie – L
-
-842.1.1
 
 2 La procédure doit être simple et rapide.
 
@@ -412,6 +426,12 @@ Indemnités
 
 Les membres du tribunal arbitral sont indemnisés conformément à l’arrêté
 fixant les indemnités des membres des autorités judiciaires.
+8
+
+Assurance-maladie – L
+
+842.1.1
+
 CHAPITRE 5
 Dispositions finales
 Art. 38
@@ -429,11 +449,5 @@ Entrée en vigueur
 Le Conseil d’Etat est chargé de l’exécution de la présente loi dont il fixe la
 date d’entrée en vigueur. 1)
 1) Date d’entrée en vigueur : 1er janvier 1997 (ACE 19.3.1996).
-
-8
-
-Assurance-maladie – L
-
-842.1.1
 
 9
