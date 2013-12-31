@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "380.312"
 title: "Verordnung über Behinderteneinrichtungen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/85881/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85885/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17466"
 format: "pdf"
 ---
@@ -17,9 +17,7 @@ Verordnung über Behinderteneinrichtungen (BehiVO)
 (Vom 13. November 2007)
 
 Der Regierungsrat des Kantons Schwyz,
-gestützt auf § 27 des Gesetzes über soziale Einrichtungen vom 28. März 2007,
-
-2
+gestützt auf § 27 des Gesetzes über soziale Einrichtungen vom 28. März 2007, 2
 
 beschliesst:
 I. Allgemeine Bestimmungen
@@ -27,26 +25,25 @@ I. Allgemeine Bestimmungen
 
 1. Geltungsbereich
 
-1
-
 Diese Verordnung ist anwendbar auf bewilligte Einrichtungen für erwachsene
 Menschen mit Behinderungen.
 2
 Nicht als Einrichtungen gelten Organisationen der privaten Invalidenhilfe und
 Ausbildungsstätten für Fachpersonal nach Art. 74 des Bundesgesetzes über die
-3
-Invalidenversicherung.
+Invalidenversicherung. 3
+1
+
 §2
 
 2. Aufgaben und Zusammenarbeit
-
-1
 
 Die Einrichtungen fördern die berufliche und soziale Eingliederung der Menschen mit Behinderungen unter Beachtung ihrer Eigenständigkeit und Selbstverantwortung.
 2
 Das Departement des Innern berät innerkantonale Einrichtungen bei der Planung neuer Angebote und bei konzeptionellen Fragen.
 3
 Es arbeitet mit allen Einrichtungen und den Sozialversicherungen zusammen.
+1
+
 II. Betrieb von Einrichtungen
 
 A. Bewilligungspflicht und -voraussetzungen
@@ -54,17 +51,15 @@ A. Bewilligungspflicht und -voraussetzungen
 
 1. Bewilligungspflicht
 
-1
-
 Einrichtungen, die fünf und mehr Personen regelmässig entgeltliche oder unentgeltliche Pflege oder Betreuung gewähren, bedürfen einer Bewilligung des
 Departements des Innern.
 2
 Die Bewilligung kann natürlichen oder juristischen Personen erteilt werden.
+1
+
 §4
 
 2. Persönliche Voraussetzungen
-
-1
 
 Wer in leitender Stellung eine Einrichtung führt, hat
 a) in der Regel eine fachbezogene Ausbildung im Bereich des Betreuungsangebotes der Einrichtung,
@@ -72,19 +67,20 @@ b) einen guten Leumund und ist gesund.
 2
 Wird die Bewilligung einer juristischen Person erteilt, so muss mindestens eine
 Person in leitender Stellung die persönlichen Voraussetzungen erfüllen.
-1.2.2008
+1
+
+SRSZ 1.1.2015
 
 1
 
 380.312
+Der Bestand und die Qualifikation des Personals richten sich nach den Betreuungs- und Pflegebedürfnissen der zu betreuenden Personen.
+
 3
 
-Der Bestand und die Qualifikation des Personals richten sich nach den Betreuungs- und Pflegebedürfnissen der zu betreuenden Personen.
 §5
 
 3. Betriebliche Voraussetzungen
-
-1
 
 Jede Einrichtung hat in einem Konzept darzulegen:
 a) Art und Grösse der betreuten Personengruppen;
@@ -93,59 +89,61 @@ c) die Organisations- und Führungsstruktur;
 d) das interne Schlichtungsverfahren für Streitigkeiten zwischen einer betreuten Person und der Einrichtung.
 2
 Die Einrichtung sorgt für eine angemessene Qualitätssicherung nach den Vorgaben des Departements des Innern.
+1
+
 §6
 
 4. Bauliche Voraussetzungen
 
-1
-
 Bauten und Anlagen der Einrichtungen haben die Planungs-, Bau- und Sicherheitsvorschriften einzuhalten.
-Für Einrichtungen, die Bundes- oder Kantonsbeiträge erhalten, gilt das Richtraumprogramm des Kantons.
+2
+Für Einrichtungen, die Bundes- oder Kantonsbeiträge erhalten, gilt das
+Richtraumprogramm des Kantons.
 3
 Dieses wird vom Departement des Innern in Zusammenarbeit mit dem Baudepartement erlassen.
-2
+1
 
 B. Bewilligungsverfahren und Aufsicht
 §7
 
 1. Bewilligungsgesuch
 
-1
-
 Das Gesuch um Erteilung einer Bewilligung ist mindestens vier Monate vor der
 geplanten Eröffnung beim Departement des Innern einzureichen.
 2
 Mit dem Gesuch sind jene Unterlagen einzureichen, die gemäss der Richtlinie
 des Departements des Innern für die Erteilung einer Bewilligung und den Betrieb von Behinderteneinrichtungen erforderlich sind.
+1
+
 §8
 1
 2
+
+2. Bewilligung
 
 Das Departement des Innern erteilt die Bewilligung.
 Diese kann befristet oder mit weiteren Nebenbestimmungen versehen werden.
 
 §9
-1
-
-2. Bewilligung
 
 3. Aufsicht
 
-Das Departement des Innern führt die Aufsicht über die bewilligten Einrichtungen und prüft periodisch, ob die Bewilligungsvoraussetzungen noch erfüllt sind.
+Das Departement des Innern führt die Aufsicht über die bewilligten Einrichtungen und prüft periodisch, ob die Bewilligungsvoraussetzungen noch erfüllt
+sind.
 2
 Es kann dazu Berichte einholen und Kontrollen durch externe Fachleute anordnen.
 3
 Eine Bewilligung kann eingeschränkt oder entzogen werden, wenn einzelne
 Bewilligungsvoraussetzungen nicht mehr erfüllt sind oder auf Beanstandung hin
 nicht innert einer angesetzten Frist wieder hergestellt werden.
+1
+
 2
 
 380.312
 § 10
 
 4. Änderungen
-
-1
 
 Die Einrichtungen haben beabsichtigte Änderungen, die Bewilligungsvoraussetzungen betreffen, unverzüglich dem Departement des Innern zu melden.
 2
@@ -156,40 +154,37 @@ c) Änderungen der Art oder des Umfangs der betreuten Personengruppen;
 d) Wechsel des Bewilligungsinhabers oder der Bewilligungsinhaberin oder der
 leitenden Personen;
 e) wesentliche Änderungen in der Infrastruktur.
+1
 
 C. Betriebsführung
 § 11
 
 1. Rechte und Pflichten der betreuten Personen
 
-1
-
 Alle Mitarbeiterinnen und Mitarbeiter einer Einrichtung achten die Würde, die
 körperliche und geistige Integrität sowie das Selbstbestimmungsrecht der betreuten Personen.
 2
 Die Einrichtungen haben die betreuten Personen oder deren gesetzliche Vertretung beim Eintritt über ihre persönlichen Rechte und Pflichten, über das Konzept und die Organisation sowie über die zuständige Aufsichtsbehörde schriftlich
 zu orientieren.
+1
 
 § 12
 
 2. Verzeichnis der betreuten Personen
 
-1
-
 Die Einrichtungen führen aktuelle Verzeichnisse über die von ihnen betreuten
 Personen.
 2
-Die Einrichtungen haben dem Departement des Innern jederzeit Einsicht in das
-Verzeichnis zu gewähren und auf Verlangen Auskünfte zu erteilen.
+Die Einrichtungen haben dem Departement des Innern jederzeit Einsicht in
+das Verzeichnis zu gewähren und auf Verlangen Auskünfte zu erteilen.
 3
 Die Verzeichnisse enthalten mindestens die Daten gemäss den Richtlinien des
 Departements des Innern zur Leistungsabgeltung und zur Kostenrechnung.
+1
 
 § 13
 
 3. Schlichtungsverfahren
-
-1
 
 Ist das interne Schlichtungsverfahren erfolglos geblieben, so werden auf Gesuch der betreuten Person oder der Einrichtung Streitigkeiten aus einem Betreuungsverhältnis durch eine vom Regierungsrat ernannte Schlichtungsstelle
 behandelt.
@@ -201,8 +196,9 @@ zu.
 Die Schlichtungsstelle klärt den Sachverhalt ab und vermittelt zwischen den
 am Verfahren Beteiligten. Kommt keine Einigung zustande, informiert sie das
 Departement des Innern.
+1
 
-1.2.2008
+SRSZ 1.1.2015
 
 3
 
@@ -217,12 +213,8 @@ Das Departement des Innern erstellt die Bedarfsplanung für den Kanton.
 
 2. Anerkennung innerkantonaler Einrichtungen
 
-1
-
 Der Regierungsrat kann innerkantonale Einrichtungen anerkennen, wenn
-4
-5
-a) sie die Voraussetzungen gemäss IFEG und IVSE erfüllen;
+a) sie die Voraussetzungen gemäss IFEG 4 und IVSE 5 erfüllen;
 b) sie überwiegend erwachsene Menschen mit Behinderungen aufnehmen, die
 zu Leistungen der eidgenössischen Invalidenversicherung berechtigt sind;
 c) ihr Leistungsangebot und Konzept der kantonalen Bedarfsplanung entsprechen;
@@ -231,11 +223,11 @@ d) sie im Besitze einer kantonalen Bewilligung sind.
 Das Gesuch ist beim Departement des Innern einzureichen.
 3
 Der Regierungsrat kann die Anerkennung widerrufen, wenn eine der Voraussetzungen nicht mehr erfüllt ist oder auf Beanstandung hin nicht innert einer angesetzten Frist wieder hergestellt wird.
+1
+
 § 16
 
 3. Leistungsvereinbarungen mit innerkantonalen Einrichtungen
-
-1
 
 Der Kanton und die anerkannten innerkantonalen Einrichtungen regeln die
 gegenseitigen Leistungen in einer Leistungsvereinbarung.
@@ -249,16 +241,18 @@ c) die Bedingungen für die Nachkalkulation und für die Übertragung von Gewinn
 d) die Baubeiträge;
 e) die Qualitätssicherung;
 f) das Controlling und das Berichtswesen.
+1
+
 § 17
 
 4. Ausserkantonale Einrichtungen
 a) Anerkannte Einrichtungen
 
-1
-
 Das Departement des Innern anerkennt in der Regel ausserkantonale Einrichtungen, die der Standortkanton anerkannt und der IVSE unterstellt hat.
 2
 In begründeten Fällen kann es die Anerkennung verweigern oder widerrufen.
+1
+
 § 18
 
 b) Nicht anerkannte Einrichtungen
@@ -276,58 +270,53 @@ A. Betriebs- und Baubeiträge an innerkantonale Einrichtungen
 1. Betriebsbeiträge
 a) Leistungsabgeltung
 
-1
-
 Die Leistungsabgeltung wird für die einzelnen Einrichtungen leistungsbezogen
 als Pauschale im Voraus festgelegt.
 2
 Sie deckt zusammen mit den Leistungen der Betreuten und der Versicherer
 den Aufwand, mit dem die Einrichtung bei wirtschaftlicher Betriebsführung ihr
 Leistungsangebot erbringen kann.
+1
+
 § 20
 
 b) Abgeltungsberechtigte Leistungen
 
-1
-
 Die abgeltungsberechtigten Leistungen werden je Leistungsangebot festgelegt.
 Abgeltungsberechtigt sind Leistungen zugunsten von Menschen mit Behinderungen, die auf institutionelle Hilfe und Betreuung angewiesen sind und die vor
 Eintritt in die Einrichtung
-6
-a) leistungsberechtigt gemäss Bundesgesetz über die Invalidenversicherung
+a) leistungsberechtigt gemäss Bundesgesetz über die Invalidenversicherung 6
 waren, das 18. Altersjahr vollendet und im Zeitpunkt des Heimeintritts das
 ordentliche Rentenalter noch nicht erreicht hatten; oder
 b) invalid im Sinne von Art. 8 des Bundesgesetzes über den allgemeinen Teil
-7
-des Sozialversicherungsrechts waren.
+des Sozialversicherungsrechts 7 waren.
 3
 Sonderfälle regelt das Departement des Innern im Einzelfall.
 4
-Nicht abgeltungsberechtigt sind Leistungen zugunsten von Personen mit Wohnsitz ausserhalb des Kantons Schwyz.
+Nicht abgeltungsberechtigt sind Leistungen zugunsten von Personen mit
+Wohnsitz ausserhalb des Kantons Schwyz.
+1
 2
 
-§ 21
+§ 21 8
 
 c) Leistungen der betreuten Personen
 
-1
-
 Abgeltungsberechtigte Leistungen setzen einen Beitrag der betreuten Person
-oder ihrer gesetzlichen Vertretung voraus. Der Beitrag in einem Wohnheim entspricht der anrechenbaren Tagestaxe gemäss § 4 Abs. 1 des kantonalen Gesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversi8
-cherung. Der Beitrag in Tagesstrukturen entspricht maximal den anrechenbaren
-Kosten gemäss § 16 Abs. 2 der Vollzugsverordnung zum kantonalen Gesetz über
-9
-die Alters-, Hinterlassenen- und Invalidenversicherung.
+oder ihrer gesetzlichen Vertretung voraus. Der Beitrag in einem Wohnheim entspricht der anrechenbaren Tagestaxe gemäss § 4 Abs. 1 des Gesetzes über
+Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung. 9
+Der Beitrag in Tagesstrukturen entspricht maximal den anrechenbaren Kosten
+gemäss § 16 Abs. 2 der Vollzugsverordnung zum Gesetz über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung. 10
 2
-Für Personen, die einer intensiven Betreuung bedürfen, erheben die Einrichtungen einen Betreuungszuschlag. Der Betreuungszuschlag entspricht der verfügten Hilflosenentschädigung gemäss Bundesgesetz über die Invalidenversiche10
-rung.
+Für Personen, die einer intensiven Betreuung bedürfen, erheben die Einrichtungen einen Betreuungszuschlag. Der Betreuungszuschlag entspricht der verfügten Hilflosenentschädigung gemäss Bundesgesetz über die Invalidenversicherung. 11
 3
 Für die Nutzung von Tagesangeboten durch Personen, die sich nicht in einem
 stationären Angebot aufhalten (externe Personen), erheben die Einrichtungen
 einen Verpflegungszuschlag. Der Verpflegungszuschlag richtet sich nach dem
-Naturallohnansatz gemäss Bundesgesetz über die Alters- und Hinterlassenenver11
-sicherung.
-1.2.2008
+Naturallohnansatz gemäss Bundesgesetz über die Alters- und Hinterlassenenversicherung. 12
+1
+
+SRSZ 1.1.2015
 
 5
 
@@ -336,8 +325,6 @@ sicherung.
 
 d) Nachkalkulation und Schwankungsreserve
 
-1
-
 Die Nachkalkulation der Leistungsabgeltungen und des Globalbudgets erfolgt
 jährlich aufgrund der erbrachten Leistungen.
 2
@@ -345,11 +332,11 @@ Gewinne weisen die Einrichtungen einer Schwankungsreserve zu. Verluste
 werden vorab daraus gedeckt oder auf neue Rechnung vorgetragen.
 3
 Das Departement des Innern regelt die Rahmenbedingungen für die Nachkalkulation sowie für die Schwankungsreserve.
+1
+
 § 23
 
 2. Baubeiträge
-
-1
 
 Beitragsberechtigt sind Neubauten, bauliche Veränderungen, Anpassungen an
 neue und zeitgemässe Anforderungen sowie der Erwerb von Liegenschaften im
@@ -359,41 +346,40 @@ Leistungsvereinbarung nachgewiesen ist.
 2
 Das Departement des Innern erlässt Richtlinien über das Verfahren und die
 Ausrichtung von Baubeiträgen.
+1
+
 § 24
 
 3. Investitionszuschlag für Personen mit ausserkantonalem Wohnsitz
 
 1
-
 Die innerkantonalen Einrichtungen verrechnen den betreuten Personen mit
 ausserkantonalem Wohnsitz einen Investitionszuschlag.
 2
 Das Department des Innern legt die Kriterien für die Berechnung des Investitionszuschlags nach den Richtlinien der Interkantonalen Vereinbarung für soziale
-12
-Einrichtungen fest.
+Einrichtungen 13 fest.
 
 B. Betriebsbeiträge an ausserkantonale Einrichtungen
 § 25
 
 Leistungsabgeltung an ausserkantonale Einrichtungen
 
-1
-
-Die Leistungsabgeltung für anerkannte Einrichtungen erfolgt mittels Kostenübernahmegarantie gemäss den Bestimmungen der Interkantonalen Vereinba13
-rung für soziale Einrichtungen.
+Die Leistungsabgeltung für anerkannte Einrichtungen erfolgt mittels Kostenübernahmegarantie gemäss den Bestimmungen der Interkantonalen Vereinbarung für soziale Einrichtungen. 14
 2
 Für nicht anerkannte Einrichtungen gelten die Bestimmungen der vertraglichen
 Vereinbarung.
+1
 
 V. Steuerungsinstrumente
 § 26
-1
 
 1. Leistungs- und Kostenerfassung, Qualitätssicherung
 
 Einrichtungen mit Leistungsvereinbarung sind verpflichtet:
 a) die Steuerungsinstrumente für die Leistungsabgeltung und die Qualitätssicherung nach den Vorgaben der Interkantonalen Vereinbarung für soziale
 Einrichtungen und des Departementes des Innern umzusetzen;
+
+1
 
 6
 
@@ -406,8 +392,6 @@ kürzen oder auf die Erneuerung der Leistungsvereinbarung verzichten.
 
 2. Controlling und Berichtswesen
 
-1
-
 Die Einrichtungen mit Leistungsvereinbarung sind für das interne Leistungsund Finanzcontrolling verantwortlich.
 2
 Sie reichen dem Departement des Innern die verlangten vollständigen Planungen und Berichte termingerecht ein und erteilen die erforderlichen Auskünfte.
@@ -415,21 +399,23 @@ Sie reichen dem Departement des Innern die verlangten vollständigen Planungen u
 Das Departement des Innern nimmt ergänzend zur externen Revisionsstelle
 Prüfungen vor und führt mit den verantwortlichen Personen der Einrichtungen
 mit Leistungsvereinbarung einmal jährlich ein Controllinggespräch.
-VI. Schlussbestimmung
-§ 28
 1
 
-Inkrafttreten
-14
+VI. Schlussbestimmung
+§ 28
 
-Diese Verordnung tritt am 1. Januar 2008 in Kraft.
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 2008 in Kraft. 15
 Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
+1
 2
 
 1
 
-GS 21-150.
+GS 21-150 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+2
 SRSZ 380.300.
 3
 Bundesgesetz über die Invalidenversicherung vom 19. Juni 1959 (SR 831.20)
@@ -444,21 +430,23 @@ SR 831.20.
 7
 SR 830.1.
 8
-SRSZ 362.200.
+Abs. 1 in der Fassung vom 17. Dezember 2013.
 9
-SRSZ 362.211.
+SRSZ 362.200.
 10
-SR 831.20.
+SRSZ 362.211.
 11
-SR 831.10.
+SR 831.20.
 12
-IVSE, SRSZ 380.311.1.
+SR 831.10.
 13
-SRSZ 380.311.1.
+IVSE, SRSZ 380.311.1.
 14
-Abl 2007 2096.
-2
+SRSZ 380.311.1.
+15
+Abl 2007 2096; Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974)
+in Kraft getreten.
 
-1.2.2008
+SRSZ 1.1.2015
 
 7
