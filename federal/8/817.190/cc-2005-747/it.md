@@ -5,16 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/747"
 title: "Ordinanza del 23 novembre 2005 concernente la macellazione e il controllo delle carni (OMCC)"
 short: "OMCC"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/747/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-747-20130101-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/747/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-747-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-817.190
 Ordinanza
 concernente la macellazione e il controllo delle carni
+
+817.190
+
 (OMCC)
-del 23 novembre 2005 (Stato 1° gennaio 2013)
+del 23 novembre 2005 (Stato 1° gennaio 2014)
 
 Il Consiglio federale svizzero,
 visti gli articoli 37 e 46 della legge del 9 ottobre 19921 sulle derrate alimentari,
@@ -242,26 +244,23 @@ b.
 una proposta motivata riguardante la frequenza massima di macellazione
 all’ora e al giorno per ogni specie animale.
 
-2 L’autorità cantonale rilascia l’autorizzazione d’esercizio se da un controllo del
-macello risulta che esso soddisfa i requisiti di cui all’articolo 4 e lo registra conformemente alle disposizioni dell’articolo 7 dell’ordinanza del 27 giugno 199515 sulle
+2 Lʼautorità cantonale rilascia lʼautorizzazione dʼesercizio se da un controllo del
+macello risulta che esso soddisfa i requisiti di cui allʼarticolo 4 e lo registra conformemente alle disposizioni dellʼarticolo 7 dellʼordinanza del 27 giugno 199515 sulle
 epizoozie, sempreché il macello serva alla macellazione di bestiame da macello.
-L’Ufficio federale emana direttive tecniche relative alla registrazione di stabilimenti
-per altre specie animali.
+LʼUfficio federale della sicurezza alimentare e di veterinaria (USAV) emana direttive tecniche relative alla registrazione di stabilimenti per altre specie animali.16
 3 L’autorità cantonale stabilisce nell’autorizzazione d’esercizio la frequenza mas-
 
 sima di macellazione per ogni specie animale autorizzata. Al riguardo tiene conto, in
 particolare, delle caratteristiche dell’impianto di stordimento, dei posti di lavoro per
-i controllori delle carni e della capienza dei locali frigoriferi.16
-4 L’autorizzazione d’esercizio e il numero d’identificazione valgono per il macello
+i controllori delle carni e della capienza dei locali frigoriferi.17
 
-al quale sono stati assegnati e rimangono validi anche dopo un cambiamento di
-proprietario.
 11
 12
 13
 14
 15
 16
+17
 
 4
 
@@ -273,6 +272,8 @@ Abrogata dal n. II 1 dell’O del 16 mag. 2007, con effetto dal 1° lug. 2007
 (RU 2007 2711).
 RS 817.02
 RS 916.401
+Nuovo testo giusta il n. I 8 dell’O del 4 set. 2013 (Riorganizzazione del settore della
+sicurezza alimentare e della veterinaria), in vigore dal 1° gen. 2014 (RU 2013 3041).
 Nuovo testo giusta il n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
 il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
 pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
@@ -281,17 +282,18 @@ Macellazione e controllo delle carni
 
 817.190
 
-5 …17
+4 L’autorizzazione d’esercizio e il numero d’identificazione valgono per il macello
+
+al quale sono stati assegnati e rimangono validi anche dopo un cambiamento di
+proprietario.
+5 …18
 6 Nel caso di nuove costruzioni o di trasformazioni, è possibile rilasciare un’auto-
 
 rizzazione d’esercizio provvisoria della durata massima di tre mesi prima dell’autorizzazione d’esercizio definitiva qualora da una visita in loco risulti che l’azienda
 soddisfa le prescrizioni riguardanti le infrastrutture e le attrezzature. L’autorizzazione provvisoria può essere prorogata una volta per al massimo tre mesi.
 7 L’autorizzazione d’esercizio può essere revocata, qualora:
 
-a.
-
-…18
-
+a.19 …
 b.
 
 le condizioni contenute nell’autorizzazione d’esercizio non siano soddisfatte;
@@ -338,12 +340,22 @@ Divieto di macellazione
 
 1 Non possono essere macellati o uccisi per produrre derrate alimentari:
 
-17
-18
-
 a.
 
+18
+19
+
 animali di età inferiore ai sette giorni;
+
+Abrogato dal n. I dell’O del 29 ott. 2008, con effetto dal 1° gen. 2009 (RU 2008 5169).
+Abrogata dal n. II 1 dell’O del 16 mag. 2007, con effetto dal 1° lug. 2007
+(RU 2007 2711).
+
+5
+
+817.190
+
+Alimenti e oggetti d'uso e consumo
 
 b.
 
@@ -354,15 +366,6 @@ c.
 
 animali di tutte le specie se sono stati somministrati loro medicamenti il cui
 termine d’attesa per la carne non è ancora scaduto;
-Abrogato dal n. I dell’O del 29 ott. 2008, con effetto dal 1° gen. 2009 (RU 2008 5169).
-Abrogata dal n. II 1 dell’O del 16 mag. 2007, con effetto dal 1° lug. 2007
-(RU 2007 2711).
-
-5
-
-817.190
-
-Alimenti e oggetti d'uso e consumo
 
 d.
 
@@ -392,7 +395,7 @@ detentore si impegna ad assumere i costi di un controllo ufficiale dei residui e
 ancora scaduti, gli stessi vanno eliminati.
 3 Il
 
-veterinario ufficiale19 può autorizzare eccezionalmente la macellazione o
+veterinario ufficiale20 può autorizzare eccezionalmente la macellazione o
 l’uccisione degli animali di cui al capoverso 1 lettere a–g.
 
 4 Il veterinario cantonale può ordinare la macellazione o l’uccisione di animali per
@@ -413,6 +416,10 @@ selvaggina, ratiti
 d’allevamento biungulata e i ratiti devono essere macellati in macelli autorizzati.
 2 Al di fuori dei macelli autorizzati sono ammesse:
 
+20
+
+6
+
 a.
 
 le macellazioni di bestiame da macello infortunato se il trasporto degli animali vivi non è opportuno;
@@ -421,30 +428,22 @@ b.
 
 le macellazioni occasionali di volatili da cortile, conigli domestici e ratiti.
 
-3 La selvaggina d’allevamento può essere uccisa e dissanguata all’aperto, ma succes-
-
-sivamente deve essere trasportata in un macello autorizzato. L’eviscerazione
-all’aperto è consentita solo sotto la vigilanza di un veterinario.20
-4 La selvaggina diversa dalla selvaggina d’allevamento biungulata e gli animali
-
-diversi dai mammiferi e dagli uccelli possono essere macellati anche fuori dei ma19
-
-20
-
-6
-
 Nuova espr. giusta il n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
 il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
 pubblico, in vigore dal 1° apr. 2007 (RU 2007 561). Di detta mod. é tenuto conto in tutto
 il presente testo.
-Nuovo testo giusta il n. I dell’O del 29 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 5169).
 
 Macellazione e controllo delle carni
 
 817.190
 
-celli autorizzati. Se le macellazioni in uno stabilimento producono oltre 30 000 kg di
+3 La selvaggina d’allevamento può essere uccisa e dissanguata all’aperto, ma succes-
+
+sivamente deve essere trasportata in un macello autorizzato. L’eviscerazione
+all’aperto è consentita solo sotto la vigilanza di un veterinario.21
+4 La selvaggina diversa dalla selvaggina d’allevamento biungulata e gli animali
+
+diversi dai mammiferi e dagli uccelli possono essere macellati anche fuori dei macelli autorizzati. Se le macellazioni in uno stabilimento producono oltre 30 000 kg di
 carne l’anno, lo stabilimento deve essere munito di un’autorizzazione d’esercizio.
 
 Sezione 3: Bestiame da macello malato o infortunato
@@ -482,6 +481,17 @@ carcassa deve essere refrigerata durante il trasporto. Laddove le condizioni cli
 co e gli intestini sono stati asportati, il veterinario rilascia inoltre un certificato di
 sanità.
 
+21
+
+Nuovo testo giusta il n. I dell’O del 29 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5169).
+
+7
+
+817.190
+
+Alimenti e oggetti d'uso e consumo
+
 Sezione 4: Igiene
 Art. 14
 
@@ -499,12 +509,7 @@ macellazione o la cui macellazione è vietata non abbiano accesso al macello.
 2 Gli animali scaricati in un determinato macello devono esservi macellati. Il veteri-
 
 nario cantonale può, in via eccezionale, autorizzarne il trasporto in un altro luogo.
-7
-
-817.190
 Art. 16
-
-Alimenti e oggetti d'uso e consumo
 
 Protezione contro gli animali infestanti
 
@@ -521,11 +526,11 @@ fasi di lavoro.
 2 Lo stordimento, il dissanguamento, lo scuoiamento e l’eviscerazione degli animali
 
 devono essere eseguiti in modo da evitare qualsiasi contaminazione della carcassa e
-dei prodotti della macellazione.21
+dei prodotti della macellazione.22
 3I
 
 sottoprodotti di origine animale devono essere eliminati conformemente
-all’ordinanza del 23 giugno 200422 concernente l’eliminazione dei sottoprodotti di
+all’ordinanza del 23 giugno 200423 concernente l’eliminazione dei sottoprodotti di
 origine animale.
 4 La carne sequestrata e i sottoprodotti di origine animale non possono entrare in
 
@@ -542,13 +547,28 @@ essere trasferiti in un locale frigorifero, sempreché non debbano essere sezion
 caldo. La diminuzione della temperatura deve essere continua e raggiungere una
 temperatura uguale o inferiore a 7° C per le carcasse, a 4° C per i volatili da cortile e
 i conigli domestici e a 3° C per i prodotti della macellazione.
+
+22
+23
+
+8
+
+Nuovo testo giusta il n. I dell’O del 29 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5169).
+[RU 2004 3079, 2005 4199 all. 3 n. II 9, 2006 5217 all. n. 6, 2007 2711 n. II 2, 2008
+1189. RU 2011 2699 all. 8 n. I]. Vedi ora l’O del 25 mag. 2011 (RS 916.441.22).
+
+Macellazione e controllo delle carni
+
+817.190
+
 2 Durante le operazioni di refrigerazione, un’adeguata aerazione deve garantire che
 
 sulle carni non si formi acqua di condensazione.
 3 Le carcasse a temperatura di macellazione possono essere trasportate non refrige-
 
 rate dal macello al luogo in cui saranno trasformate a condizione che il trasporto non
-duri più di due ore.23
+duri più di due ore.24
 Art. 19
 
 Trattamenti chimici e fisici
@@ -556,24 +576,7 @@ Trattamenti chimici e fisici
 Gli animali, le carcasse e i prodotti della macellazione non possono subire un trattamento chimico o fisico prima del controllo delle carni. Sono ammessi:
 a.
 
-21
-22
-23
-
-8
-
 i metodi di stordimento conformi alla legislazione sulla protezione degli animali;
-
-Nuovo testo giusta il n. I dell’O del 29 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 5169).
-[RU 2004 3079, 2005 4199 all. 3 n. II 9, 2006 5217 all. n. 6, 2007 2711 n. II 2, 2008
-1189. RU 2011 2699 all. 8 n. I]. Vedi ora l’O del 25 mag. 2011 (RS 916.441.22).
-Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4807).
-
-Macellazione e controllo delle carni
-
-817.190
 
 b.
 
@@ -582,7 +585,7 @@ l’elettrostimolazione delle carcasse;
 c.
 
 l’impiego di coadiuvanti tecnologici secondo l’articolo 16 dell’ordinanza del
-23 novembre 200524 sulle derrate alimentari e gli oggetti d’uso per la scottatura dei suini e la spiumatura dei volatili.
+23 novembre 200525 sulle derrate alimentari e gli oggetti d’uso per la scottatura dei suini e la spiumatura dei volatili.
 
 Art. 20
 
@@ -591,7 +594,7 @@ Autocontrollo
 1 L’azienda deve assicurare una sorveglianza sistematica dell’igiene. La sorveglian-
 
 za comprende segnatamente:
-a.25 controlli igienici effettuati quotidianamente, completati da analisi microbiologiche periodiche delle carcasse, delle superfici, delle apparecchiature e
+a.26 controlli igienici effettuati quotidianamente, completati da analisi microbiologiche periodiche delle carcasse, delle superfici, delle apparecchiature e
 delle istallazioni;
 b.
 
@@ -600,35 +603,21 @@ la rilevazione ininterrotta della temperatura nei locali con un volume superiore
 2 La
 
 procedura di riferimento per il prelievo di campioni si fonda sulle norme
-ISO 1760426 e 1859327; il regolamento (CE) n. 2073/200528 disciplina i criteri
-microbiologici.29
-
-3 L’azienda deve registrare per scritto i risultati dei controlli d’igiene, nonché con-
-
-servare la documentazione di cui al capoverso 1 per tre anni e presentarla su richiesta agli organi ufficiali di controllo.
-4 Per il resto si applicano le disposizioni degli articoli 49–55 dell’ordinanza del
-23 novembre 200530 sulle derrate alimentari e gli oggetti d’uso.
-
-Art. 21
-
-Autocontrollo della selvaggina
-
-1 La selvaggina selvatica deve essere controllata prima di essere portata in una
-
-grande azienda. Un attestato riguardante l’autocontrollo deve essere rilasciato
-all’indirizzo del veterinario ufficiale.
-2 Il controllo è svolto dal cacciatore o da una persona designata.
+ISO 1760427 e 1859328; il regolamento (CE) n. 2073/200529 disciplina i criteri
+microbiologici.30
 
 24
 25
 26
-
 27
 
 28
+
 29
 30
 
+Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4807).
 RS 817.02
 Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4807).
@@ -645,7 +634,6 @@ Regolamento (CE) n. 2073/2005 della Commissione, del 15 nov. 2005, sui criteri
 microbiologici applicabili ai prodotti alimentari (GU L 338 del 22.12.2005, pag. 1).
 Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4807).
-RS 817.02
 
 9
 
@@ -653,6 +641,21 @@ RS 817.02
 
 Alimenti e oggetti d'uso e consumo
 
+3 L’azienda deve registrare per scritto i risultati dei controlli d’igiene, nonché con-
+
+servare la documentazione di cui al capoverso 1 per tre anni e presentarla su richiesta agli organi ufficiali di controllo.
+4 Per il resto si applicano le disposizioni degli articoli 49–55 dell’ordinanza del
+23 novembre 200531 sulle derrate alimentari e gli oggetti d’uso.
+
+Art. 21
+
+Autocontrollo della selvaggina
+
+1 La selvaggina selvatica deve essere controllata prima di essere portata in una
+
+grande azienda. Un attestato riguardante l’autocontrollo deve essere rilasciato
+all’indirizzo del veterinario ufficiale.
+2 Il controllo è svolto dal cacciatore o da una persona designata.
 3 È autorizzato a svolgere il controllo solo chi ha frequentato un corso in cui ha
 
 acquisito nozioni riguardanti:
@@ -705,8 +708,14 @@ lo stato di salute;
 d.
 
 i medicamenti somministrati e le registrazioni necessarie conformemente
-agli articoli 26 e 28 dell’ordinanza del 18 agosto 200431 sui medicamenti per
+agli articoli 26 e 28 dell’ordinanza del 18 agosto 200432 sui medicamenti per
 uso veterinario e gli altri trattamenti
+
+RS 817.02
+
+Macellazione e controllo delle carni
+
+817.190
 
 e.
 
@@ -726,12 +735,6 @@ h.
 
 il nome e il cognome del veterinario abitualmente consultato.
 
-RS 812.212.27
-
-Macellazione e controllo delle carni
-
-817.190
-
 2 Nel caso si sospettino delle carenze che potrebbero dar luogo a contestazioni, i
 
 controllori delle carni possono chiedere ai detentori degli animali di completare con
@@ -742,7 +745,7 @@ Notifica degli animali al macello
 
 1 I detentori degli animali destinati alla macellazione devono notificare gli animali al
 
-macello.32
+macello.33
 2 La notifica degli animali al macello deve riportare almeno le seguenti informa-
 
 zioni:
@@ -758,17 +761,16 @@ c.
 
 il numero di animali che si prevede di far macellare;
 
-d. ed e. …33
+d. ed e. …34
 f.
 
 le dichiarazioni sanitarie obbligatorie.
 
-3 L’Ufficio
+3 L’ USAV35 può prescrivere che vengano fornite ulteriori informazioni riguardanti
 
-federale può prescrivere che vengano fornite ulteriori informazioni
-riguardanti la catena alimentare.
-
+la catena alimentare.
 4 Le informazioni devono essere messe a disposizione del veterinario ufficiale senza
+
 indugio.
 5 Il macello deve coordinare la consegna degli animali in modo da non ammetterne
 
@@ -780,6 +782,26 @@ Dichiarazioni sanitarie
 1 Chi consegna animali destinati alla macellazione deve confermare per scritto al
 
 veterinario ufficiale che:
+
+32
+33
+34
+35
+
+RS 812.212.27
+Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4807).
+Abrogate dal n. I dell’O del 15 nov. 2006, con effetto al 1° gen. 2007 (RU 2006 4807).
+Nuova espr. giusta il n. I 8 dell’O del 4 set. 2013 (Riorganizzazione del settore della
+sicurezza alimentare e della veterinaria), in vigore dal 1° gen. 2014 (RU 2013 3041). Di
+detta mod. é tenuto conto in tutto il presente testo.
+
+11
+
+817.190
+
+Alimenti e oggetti d'uso e consumo
+
 a.
 
 gli animali sono sani e non sono stati ammalati né infortunati negli ultimi
@@ -800,27 +822,12 @@ possono produrre residui nella carne in concentrazioni inammissibili.
 termine d’attesa o la sostanza attiva.
 3 Se è prescritto un certificato d’accompagnamento secondo l’articolo 12 dell’ordi-
 
-nanza del 27 giugno 199534 sulle epizoozie, la dichiarazione sanitaria effettuata dal
+nanza del 27 giugno 199536 sulle epizoozie, la dichiarazione sanitaria effettuata dal
 detentore di animali deve figurare su tale documento; per gli equidi deve figurare sul
 passaporto per equide. Per gli equidi macellati prima del 31 dicembre del rispettivo
-32
-33
-34
-
-Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4807).
-Abrogate dal n. I dell’O del 15 nov. 2006, con effetto al 1° gen. 2007 (RU 2006 4807).
-RS 916.401
-
-11
-
-817.190
-
-Alimenti e oggetti d'uso e consumo
-
 anno di nascita, queste indicazioni vanno riportate nell’attestato di registrazione di
-cui all’articolo 22 capoverso 2 dell’ordinanza del 26 ottobre 201135 concernente la
-banca dati sul traffico di animali (BDTA).36
+cui all’articolo 22 capoverso 2 dell’ordinanza del 26 ottobre 201137 concernente la
+banca dati sul traffico di animali (BDTA).38
 Art. 25
 
 Controllo delle entrate
@@ -856,10 +863,26 @@ Art. 26
 Misure conseguenti al controllo delle entrate
 
 1 Senza la dichiarazione sanitaria, gli animali non sono ammessi alla macellazione.
+
+36
+37
+38
+
+12
+
+RS 916.401
+RS 916.404.1
+Nuovo testo giusta il n. II 2 dell’all. 2 dell’O BDTA del 26 ott. 2011, in vigore dal
+1° gen. 2011 (RU 2011 5453).
+
+Macellazione e controllo delle carni
+
+817.190
+
 2 Il
 
 veterinario ufficiale può autorizzare eccezionalmente la macellazione degli
-animali anche se la dichiarazione sanitaria manca o è incompleta.37
+animali anche se la dichiarazione sanitaria manca o è incompleta.39
 
 3 Fintantoché la dichiarazione sanitaria non è disponibile e l’idoneità al consumo
 
@@ -870,22 +893,6 @@ al macello, la carcassa e i prodotti della macellazione sono dichiarati non idon
 consumo.
 5 Se non è ancora stato macellato, l’animale deve essere ucciso al più tardi 24 ore
 dopo il suo arrivo nel macello ed eliminato quale sottoprodotto di origine animale.
-
-35
-36
-37
-
-12
-
-RS 916.404.1
-Nuovo testo giusta il n. II 2 dell’all. 2 dell’O BDTA del 26 ott. 2011, in vigore dal
-1° gen. 2011 (RU 2011 5453).
-Nuovo testo giusta il n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione, il
-perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
-
-Macellazione e controllo delle carni
-
-817.190
 
 Capitolo 4: Controllo degli animali da macello e controllo delle carni
 Sezione 1: Controllo degli animali da macello
@@ -913,15 +920,20 @@ i ratiti;
 
 e.
 
-la selvaggina d’allevamento.38
+la selvaggina d’allevamento.40
 
 2 Nel caso di macellazioni occasionali di volatili da cortile, conigli domestici e ratiti,
 
-il controllo degli animali da macello è effettuato soltanto per campionatura.39
+il controllo degli animali da macello è effettuato soltanto per campionatura.41
 3 Il controllo ha luogo entro 24 ore dall’arrivo degli animali al macello e meno di
 
 24 ore prima della loro macellazione.
 4 Il DFI fissa:
+
+39
+
+40
+41
 
 a.
 
@@ -931,47 +943,34 @@ b.
 
 le misure da adottare in base ai risultati del controllo.
 
+Nuovo testo giusta il n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione, il
+perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
+Nuovo testo giusta il n. I dell’O del 29 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5169).
+Nuovo testo giusta il n. I dell’O del 29 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5169).
+
+13
+
+817.190
 Art. 28
+
+Alimenti e oggetti d'uso e consumo
 
 Controllo degli animali da macello nell’effettivo di provenienza
 
 1 Per i suini, i volatili da cortile, i conigli domestici, i ratiti e la selvaggina d’alle-
 
 vamento il controllo degli animali da macello può essere eseguito nell’effettivo di
-provenienza.40
+provenienza.42
 2 Il controllo degli animali da macello nell’effettivo di provenienza deve essere
 
-eseguito da un veterinario ufficiale, il quale conferma tale controllo con un certificato di sanità.41
+eseguito da un veterinario ufficiale, il quale conferma tale controllo con un certificato di sanità.43
 3 Dopo il controllo gli animali vanno portati al macello seguendo l’itinerario più
 
-diretto, senza entrare in contatto con altri animali non controllati né durante il trasporto né al macello.42 La macellazione deve avvenire entro tre giorni. Nel macello,
+diretto, senza entrare in contatto con altri animali non controllati né durante il trasporto né al macello.44 La macellazione deve avvenire entro tre giorni. Nel macello,
 prima della macellazione, il veterinario ufficiale procede unicamente alla verifica
 dell’identità degli animali e a un controllo globale.
-38
-39
-40
-41
-
-42
-
-Nuovo testo giusta il n. I dell’O del 29 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 5169).
-Nuovo testo giusta il n. I dell’O del 29 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 5169).
-Nuovo testo giusta il n. I dell’O del 29 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 5169).
-Nuovo testo giusta il n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
-il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
-pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
-Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4807).
-
-13
-
-817.190
-
-Alimenti e oggetti d'uso e consumo
-
 4 Se gli animali non sono macellati entro tre giorni dal rilascio del certificato di
 
 sanità, occorre procedere ad un nuovo esame e al rilascio di un nuovo certificato di
@@ -984,7 +983,7 @@ Oggetto del controllo
 
 1 Il bestiame da macello e la selvaggina d’allevamento devono essere sottoposti
 
-sistematicamente al controllo delle carni subito dopo la macellazione.43
+sistematicamente al controllo delle carni subito dopo la macellazione.45
 2 I volatili da cortile, i conigli domestici e i ratiti devono essere sottoposti sistemati-
 
 camente al controllo delle carni nei macelli immediatamente dopo la macellazione;
@@ -992,12 +991,37 @@ se la macellazione è occasionale, i controlli avvengono per campionatura.
 3 La selvaggina diversa dalla selvaggina d’allevamento deve essere sottoposta siste-
 
 maticamente al controllo delle carni nelle grandi aziende; i controlli avvengono per
-campionatura nelle aziende con un’esigua capacità produttiva e nel caso di macellazioni occasionali.44
+campionatura nelle aziende con un’esigua capacità produttiva e nel caso di macellazioni occasionali.46
 4 Se è necessario un esame trichinoscopico secondo l’articolo 31, devono essere
 
 prelevati campioni anche nelle aziende con un’esigua capacità produttiva e nel caso
 di macellazioni occasionali.
+42
+43
+
+44
+45
+46
+
+14
+
+Nuovo testo giusta il n. I dell’O del 29 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5169).
+Nuovo testo giusta il n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
+il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
+pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
+Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4807).
+Nuovo testo giusta il n. I dell’O del 29 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5169).
+Nuovo testo giusta il n. I dell’O del 29 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5169).
+
+Macellazione e controllo delle carni
+
 Art. 30
+
+817.190
 
 Controllo
 
@@ -1032,22 +1056,7 @@ insudiciamenti.
 2 Il DFI disciplina l’esecuzione del controllo delle carni e le modalità di certificazio-
 
 ne dell’idoneità al consumo.
-
-43
-44
-
-14
-
-Nuovo testo giusta il n. I dell’O del 29 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 5169).
-Nuovo testo giusta il n. I dell’O del 29 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 5169).
-
-Macellazione e controllo delle carni
-
 Art. 31
-
-817.190
 
 Analisi di laboratorio
 
@@ -1093,20 +1102,33 @@ e.
 
 nutrie.
 
-3 L’Ufficio federale emana direttive tecniche sul prelievo di campioni, sull’esame
+3 L’USAV emana direttive tecniche sul prelievo di campioni, sull’esame trichino-
 
-trichinoscopico e sul controllo microbiologico delle carni.
+scopico e sul controllo microbiologico delle carni.
 4 Su richiesta dell’azienda, il veterinario cantonale può autorizzare il veterinario
 
-ufficiale a non effettuare l’esame trichinoscopico sui suini domestici .45
+ufficiale a non effettuare l’esame trichinoscopico sui suini domestici.47
 5 Questa autorizzazione può essere rilasciata al veterinario ufficiale solo nel caso di
 
-aziende con un’esigua capacità produttiva ed è valida fino a revoca.46
+aziende con un’esigua capacità produttiva ed è valida fino a revoca.48
+47
+
+Introdotto dal n. I dell’O del 15 nov. 2006 (RU 2006 4807). Nuovo testo giusta il
+n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione, il perfezionamento e
+l’aggiornamento delle persone impiegate nel Servizio veterinario pubblico, in vigore dal
+1° apr. 2007 (RU 2007 561).
+
+15
+
+817.190
+
+Alimenti e oggetti d'uso e consumo
+
 6 L’azienda è tenuta a informare i destinatari della carne suina da essa prodotta che
 
 la carne, i preparati e i prodotti a base di carne provenienti dal suo macello sono
 destinati soltanto al mercato nazionale. L’azienda deve tenere un registro in cui
-annota regolarmente i destinatari della carne suina da essa prodotta.47
+annota regolarmente i destinatari della carne suina da essa prodotta.49
 Art. 32
 
 Decisione
@@ -1116,33 +1138,13 @@ Decisione
 sumo la carcassa e i prodotti della macellazione che risultano adatti per essere utilizzati senza restrizioni come derrate alimentari e che:
 a.
 
-45
-
-46
-47
-
 provengono da un animale che:
 1. è stato macellato in un macello che risponde ai requisiti posti
 dall’articolo 8,
+2. è stato sottoposto al controllo degli animali da macello, qualora sia prescritto,
+3. è stato sottoposto al controllo completo delle carni; e
 
-Introdotto dal n. I dell’O del 15 nov. 2006 (RU 2006 4807). Nuovo testo giusta il
-n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione, il perfezionamento e
-l’aggiornamento delle persone impiegate nel Servizio veterinario pubblico, in vigore dal
-1° apr. 2007 (RU 2007 561).
-Introdotto dal n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4807).
-Introdotto dal n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4807).
-
-15
-
-817.190
-2.
-3.
 b.
-
-Alimenti e oggetti d'uso e consumo
-
-è stato sottoposto al controllo degli animali da macello, qualora sia prescritto,
-è stato sottoposto al controllo completo delle carni; e
 
 soddisfano le altre disposizioni della legislazione sulle derrate alimentari.
 
@@ -1184,6 +1186,19 @@ essere eliminate come sottoprodotti di origine animale.
 3 Il trattamento o il taglio delle parti non idonee al consumo devono avvenire nel
 
 macello.
+
+48
+49
+
+16
+
+Introdotto dal n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4807).
+Introdotto dal n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4807).
+
+Macellazione e controllo delle carni
+
+817.190
+
 4 Su richiesta, il veterinario ufficiale può consentire che il trattamento o il taglio
 
 delle parti non idonee al consumo sia effettuato in un’azienda di sezionamento.
@@ -1201,13 +1216,6 @@ Comunicazione della decisione di contestazione
 1 La decisione di contestazione deve essere motivata e comunicata immediatamente
 
 al rappresentante del macello, all’indirizzo del proprietario della carcassa.
-
-16
-
-Macellazione e controllo delle carni
-
-817.190
-
 2 Per le carcasse intere la decisione deve essere comunicata in ogni caso per scritto;
 
 per i prodotti della macellazione, una comunicazione scritta è necessaria solo se è
@@ -1240,8 +1248,19 @@ Misure nell’effettivo di provenienza
 
 delle carni, riconducibili a carenze nell’effettivo di provenienza o nell’area di caccia,
 devono essere notificate dal veterinario ufficiale al veterinario cantonale. Se gli
-animali provengono dall’estero, la notifica va inviata all’Ufficio federale che adotta i
-provvedimenti necessari.48
+animali provengono dall’estero, la notifica va inviata all’USAV che adotta i provvedimenti necessari.50
+50
+
+Nuovo testo giusta il n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
+il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
+pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
+
+17
+
+817.190
+
+Alimenti e oggetti d'uso e consumo
+
 2 In caso di necessità, l’autorità cantonale competente può ordinare che:
 
 a.
@@ -1260,22 +1279,8 @@ supplementari.
 4 Qualora le prescrizioni sulla registrazione, l’identificazione e il traffico di animali
 
 ad unghia fessa siano disattese, si applica l’articolo 15 dell’ordinanza del 27 giugno
-199549 sulle epizoozie.
-48
-
-49
-
-Nuovo testo giusta il n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
-il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
-pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
-RS 916.401
-
-17
-
-817.190
+199551 sulle epizoozie.
 Art. 39
-
-Alimenti e oggetti d'uso e consumo
 
 Obblighi dell’azienda di macellazione
 
@@ -1284,9 +1289,15 @@ Obblighi dell’azienda di macellazione
 garantire che il controllo degli animali da macello e il controllo delle carni avvengano in condizioni adeguate.
 2 In particolare deve:
 
-a.50 comunicare settimanalmente il programma al veterinario ufficiale indicando
+a.52 comunicare settimanalmente il programma al veterinario ufficiale indicando
 gli orari di macellazione e il numero di animali attesi e segnalare modifiche
 sostanziali al programma almeno il giorno precedente;
+
+51
+52
+
+18
+
 b.
 
 fornire al veterinario ufficiale i certificati d’accompagnamento e altre dichiarazioni sanitarie affinché possa prenderne visione prima del controllo degli
@@ -1322,7 +1333,15 @@ h.
 collaborare al controllo delle carcasse e delle loro parti, segnatamente per i
 prelievi di campioni;
 
+RS 916.401
+Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4807).
+
+Macellazione e controllo delle carni
+
 i.
+
+817.190
 
 occuparsi dell’immediata eliminazione e della conservazione adeguata delle
 carcasse e delle parti contestate.
@@ -1338,19 +1357,7 @@ Obbligo di conservare i dati
 
 Le copie dei risultati dei controlli, delle informazioni sulla catena alimentare, dei
 certificati d’accompagnamento, delle dichiarazioni sullo stato di salute, dei trattamenti e delle decisioni devono essere conservate per un periodo di tre anni.
-
-50
-
-18
-
-Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4807).
-
-Macellazione e controllo delle carni
-
 Art. 41
-
-817.190
 
 Moduli e timbri
 
@@ -1360,16 +1367,27 @@ Capitolo 5: Controllo di animali diversi dai mammiferi e dagli uccelli
 Art. 42
 1 Animali diversi dai mammiferi e dagli uccelli sono controllati per campionatura
 
-dal veterinario ufficiale.51
-2 L’Ufficio federale emana le istruzioni tecniche per il controllo degli animali diversi
+dal veterinario ufficiale.53
+2 L’USAV emana le istruzioni tecniche per il controllo degli animali diversi dai
 
-dai mammiferi e dagli uccelli.
+mammiferi e dagli uccelli.
 
 Capitolo 6: Determinazione del peso di macellazione
 Art. 43
 Il DFI disciplina i particolari relativi alla preparazione delle carcasse degli animali
 delle specie bovina, ovina, caprina, suina ed equina e alla determinazione del peso di
 macellazione.
+
+53
+
+Nuovo testo giusta il n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione, il
+perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
+
+19
+
+817.190
+
+Alimenti e oggetti d'uso e consumo
 
 Capitolo 7: Esecuzione, organi di controllo
 Sezione 1: Disposizioni generali
@@ -1380,37 +1398,19 @@ Competenze, accreditamento
 1 Il Cantone disciplina le competenze del veterinario ufficiale e dell’assistente spe-
 
 cializzato ufficiale addetto al controllo degli animali da macello e al controllo delle
-carni.52
+carni.54
 2 Le
 
-disposizioni dell’articolo 62 dell’ordinanza del 23 novembre 200553 sulle
+disposizioni dell’articolo 62 dell’ordinanza del 23 novembre 200555 sulle
 derrate alimentari e gli oggetti d’uso non si applicano agli organi esecutivi di cui al
 capoverso 1.
-
-51
-
-52
-
-53
-
-Nuovo testo giusta il n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione, il
-perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
-Nuovo testo giusta il n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione, il
-perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
-RS 817.02
-
-19
-
-817.190
 Art. 45
-
-Alimenti e oggetti d'uso e consumo
 
 Ricusa dell’ufficio
 
 Gli organi di controllo devono essere indipendenti dalle aziende da essi controllate.
 Essi devono ricusarsi nei casi previsti dall’articolo 10 della legge federale del
-20 dicembre 196854 sulla procedura amministrativa.
+20 dicembre 196856 sulla procedura amministrativa.
 Art. 46
 
 Controlli da parte del personale dell’azienda
@@ -1419,12 +1419,12 @@ Controlli da parte del personale dell’azienda
 
 personale dell’azienda ad assumere parte dei compiti degli assistenti specializzati
 ufficiali addetti al controllo degli animali da macello e al controllo delle carni
-(art. 57), a condizione che:55
+(art. 57), a condizione che:57
 a.
 
 l’azienda abbia applicato con successo per almeno 12 mesi una corretta prassi igienica e le procedure del sistema HACCP;
 
-b.56 il personale dell’azienda interessato abbia assolto con successo la formazione di assistente specializzato ufficiale addetto al controllo degli animali
+b.58 il personale dell’azienda interessato abbia assolto con successo la formazione di assistente specializzato ufficiale addetto al controllo degli animali
 da macello e al controllo delle carni;
 c.
 
@@ -1440,8 +1440,33 @@ l’azienda garantisca il rispetto delle prescrizioni della legislazione sulle d
 
 2 Per tutta la durata della macellazione deve essere presente almeno un veterinario
 
-ufficiale.57
+ufficiale.59
+54
+
+55
+56
+57
+
+58
+
+20
+
+Nuovo testo giusta il n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione, il
+perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
+RS 817.02
+RS 172.021
+Nuovo testo giusta il n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
+il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
+pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
+Nuovo testo giusta il n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
+il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
+pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
+
+Macellazione e controllo delle carni
+
 Art. 47
+
+817.190
 
 Prelievi di campioni e analisi da parte del personale dell’azienda
 
@@ -1457,32 +1482,7 @@ Art. 48
 Rimunerazione degli organi di controllo
 
 Gli organi di controllo sono rimunerati dal Cantone o dal Comune.
-
-54
-55
-
-56
-
-57
-
-20
-
-RS 172.021
-Nuovo testo giusta il n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
-il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
-pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
-Nuovo testo giusta il n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
-il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
-pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
-Nuovo testo giusta il n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
-il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
-pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
-
-Macellazione e controllo delle carni
-
 Art. 49
-
-817.190
 
 Laboratori
 
@@ -1493,26 +1493,52 @@ trollo degli animali da macello e del controllo delle carni.
 
 devono essere gestiti, valutati ed accreditati secondo la norma europea EN ISO/IEC
 17025 «Criteri generali per la competenza dei laboratori ad eseguire prove e/o
-tarature»58.
+tarature»60.
 3 L’accreditamento e la valutazione dei laboratori di prova sono retti dall’ordinanza
 
-del 17 giugno 199659 sull’accreditamento e la designazione.
+del 17 giugno 199661 sull’accreditamento e la designazione.
 
-Sezione 2: Compiti dell’Ufficio federale
-Art. 50
+Sezione 2: Compiti dell’USAV
+Art. 5062
 
 Piano di controllo nazionale pluriennale
 
-L’Ufficio federale allestisce un piano di controllo nazionale pluriennale congiuntamente all’Ufficio federale della sanità pubblica e all’Ufficio federale dell’agricoltura, dopo aver sentito le autorità cantonali di esecuzione.
+LʼUSAV allestisce un piano di controllo nazionale pluriennale congiuntamente
+allʼUfficio federale dellʼagricoltura (UFAG), dopo aver sentito le autorità cantonali
+di esecuzione.
 Art. 51
 
 Piani di emergenza
 
-1 L’Ufficio federale allestisce piani di emergenza per la gestione delle situazioni
+1 LʼUSAV allestisce piani di emergenza per la gestione delle situazioni di crisi
 
-di crisi congiuntamente all’Ufficio federale della sanità pubblica e all’Ufficio federale dell’agricoltura, dopo aver sentito le competenti autorità cantonali di esecuzione
-e la Direzione generale delle dogane. I piani contengono in particolare informazioni
-su:
+congiuntamente allʼUFAG, dopo aver sentito le competenti autorità cantonali di
+esecuzione e la Direzione generale delle dogane. I piani contengono in particolare
+informazioni su:63
+59
+
+60
+61
+62
+63
+
+Nuovo testo giusta il n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
+il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
+pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
+Il testo di questa norma può essere richiesto al Centro svizzero d’informazione sulle
+regole tecniche (switec), Bürglistrasse 29, 8400 Winterthur (www.snv.ch).
+RS 946.512
+Nuovo testo giusta il n. I 8 dell’O del 4 set. 2013 (Riorganizzazione del settore della
+sicurezza alimentare e della veterinaria), in vigore dal 1° gen. 2014 (RU 2013 3041).
+Nuovo testo giusta il n. I 8 dell’O del 4 set. 2013 (Riorganizzazione del settore della
+sicurezza alimentare e della veterinaria), in vigore dal 1° gen. 2014 (RU 2013 3041).
+
+21
+
+817.190
+
+Alimenti e oggetti d'uso e consumo
+
 a.
 
 gli uffici pubblici e le organizzazioni che devono essere coinvolte;
@@ -1535,23 +1561,11 @@ Art. 52
 
 Progetti pilota
 
-Nell’ambito degli obiettivi della presente ordinanza, l’Ufficio federale può consentire la realizzazione di progetti pilota al fine di sperimentare nuove strategie per i
-controlli d’igiene degli animali, delle carni e degli stabilimenti.
+Nell’ambito degli obiettivi della presente ordinanza, l’USAV può consentire la
+realizzazione di progetti pilota al fine di sperimentare nuove strategie per i controlli
+d’igiene degli animali, delle carni e degli stabilimenti.
 
-58
-59
-
-Il testo di questa norma può essere richiesto al Centro svizzero d’informazione sulle
-regole tecniche (switec), Bürglistrasse 29, 8400 Winterthur (www.snv.ch).
-RS 946.512
-
-21
-
-817.190
-
-Alimenti e oggetti d'uso e consumo
-
-Sezione 3:60 Posizione e compiti dei veterinari cantonali
+Sezione 3:64 Posizione e compiti dei veterinari cantonali
 Art. 53
 
 Posizione
@@ -1559,7 +1573,7 @@ Posizione
 1 Il
 
 veterinario cantonale è la persona designata dal Cantone conformemente
-all’articolo 40 capoverso 5 della legge del 9 ottobre 199261 sulle derrate alimentari.
+all’articolo 40 capoverso 5 della legge del 9 ottobre 199265 sulle derrate alimentari.
 
 2 Sul piano tecnico, i veterinari ufficiali gli sono subordinati.
 
@@ -1601,19 +1615,26 @@ b.
 
 assicurino una manutenzione ineccepibile degli impianti e delle attrezzature;
 
-c.
+c.66 …
+64
 
-…62
+65
+66
+
+22
+
+Nuovo testo giusta il n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
+il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
+pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
+RS 817.0
+Abrogata dal n. I dell’O del 29 ott. 2008, con effetto dal 1° gen. 2009 (RU 2008 5169).
+
+Macellazione e controllo delle carni
+
+817.190
 
 3 La natura e l’intensità dei controlli nei singoli macelli dipendono dai risultati della
 valutazione dei rischi. La valutazione dei rischi tiene conto:
-
-60
-
-61
-62
-
-22
 
 a.
 
@@ -1628,26 +1649,16 @@ c.
 
 dei precedenti dell’azienda in materia di rispetto della legislazione sulle derrate alimentari.
 
-Nuovo testo giusta il n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
-il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
-pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
-RS 817.0
-Abrogata dal n. I dell’O del 29 ott. 2008, con effetto dal 1° gen. 2009 (RU 2008 5169).
-
-Macellazione e controllo delle carni
-
-817.190
-
-Sezione 4:63
+Sezione 4:67
 Compiti dei veterinari ufficiali e degli assistenti specializzati ufficiali
-addetti al controllo degli animali da macello e al controllo delle carni64
+addetti al controllo degli animali da macello e al controllo delle carni68
 Art. 55
 
 Organizzazione
 
 1 Il Cantone impiega per ogni macello un numero sufficiente di veterinari ufficiali e
 
-di supplenti.65
+di supplenti.69
 2 Per la determinazione del numero dei controllori in un macello, il Cantone tiene
 
 conto:
@@ -1656,7 +1667,7 @@ a.
 delle frequenze di macellazione e dei tempi necessari per il controllo degli
 animali da macello e delle carni;
 
-b.66 del tempo necessario per le pause dei veterinari ufficiali;
+b.70 del tempo necessario per le pause dei veterinari ufficiali;
 c.
 
 dell’interesse del macello ad uno svolgimento delle operazioni senza rallentamenti;
@@ -1668,45 +1679,18 @@ dei tempi di presenza che vanno osservati durante le macellazioni.
 3 Il Cantone può impiegare inoltre assistenti specializzati ufficiali addetti al controllo
 
 degli animali da macello e al controllo delle carni. Essi lavorano attenendosi alle
-istruzioni dei veterinari ufficiali.67
-Art. 56
-
-Veterinari ufficiali68
-
-1 I veterinari ufficiali:69
-
-63
-64
-
-65
-
-66
+istruzioni dei veterinari ufficiali.71
 
 67
-
 68
 
 69
 
-a.
+70
 
-dirigono e svolgono il controllo degli animali da macello e delle carni;
+71
 
-b.
-
-prelevano e analizzano campioni oppure li trasmettono a un laboratorio designato dal Cantone;
-
-c.
-
-controllano l’igiene della macellazione e ordinano che vengano colmate le
-lacune;
 Originaria Sez. 5.
-Nuovo testo giusta il n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
-il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
-pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
-Nuovo testo giusta il n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
-il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
-pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
 Nuovo testo giusta il n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
 il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
 pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
@@ -1723,8 +1707,26 @@ pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
 23
 
 817.190
+Art. 56
 
 Alimenti e oggetti d'uso e consumo
+
+Veterinari ufficiali72
+
+1 I veterinari ufficiali:73
+
+a.
+
+dirigono e svolgono il controllo degli animali da macello e delle carni;
+
+b.
+
+prelevano e analizzano campioni oppure li trasmettono a un laboratorio designato dal Cantone;
+
+c.
+
+controllano l’igiene della macellazione e ordinano che vengano colmate le
+lacune;
 
 d.
 
@@ -1761,19 +1763,30 @@ verificano le misure del macello:
 trollo delle carni.
 3 In caso di sospetto possono procedere a controlli e a esami supplementari.
 
-Art. 57
+72
 
-Assistenti specializzati ufficiali addetti al controllo degli animali
-da macello e al controllo delle carni70
-
-1 Gli assistenti specializzati ufficiali addetti al controllo degli animali da macello e al
-controllo delle carni possono:71
-
-70
-
-71
+73
 
 24
+
+Nuovo testo giusta il n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
+il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
+pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
+Nuovo testo giusta il n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
+il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
+pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
+
+Macellazione e controllo delle carni
+
+Art. 57
+
+817.190
+
+Assistenti specializzati ufficiali addetti al controllo degli animali
+da macello e al controllo delle carni74
+
+1 Gli assistenti specializzati ufficiali addetti al controllo degli animali da macello e al
+controllo delle carni possono:75
 
 a.
 
@@ -1795,21 +1808,10 @@ d.
 effettuare il controllo delle carni se il controllo degli animali da macello non
 ha dato luogo a importanti contestazioni.
 
-Nuovo testo giusta il n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
-il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
-pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
-Nuovo testo giusta il n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
-il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
-pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
-
-Macellazione e controllo delle carni
-
-817.190
-
 2 La decisione finale riguardo al controllo delle carni può essere presa dagli assisten-
 
 ti specializzati ufficiali addetti al controllo degli animali da macello e al controllo
-delle carni se non vi sono state contestazioni o se sono stati constatati:72
+delle carni se non vi sono state contestazioni o se sono stati constatati:76
 a.
 
 tumori, cisti e ascessi localizzati;
@@ -1856,8 +1858,27 @@ Art. 58
 Controllo dell’igiene della macellazione
 
 1 Il veterinario ufficiale verifica regolarmente e in funzione dei rischi che il macello:
+74
 
-72
+75
+
+76
+
+Nuovo testo giusta il n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
+il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
+pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
+Nuovo testo giusta il n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
+il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
+pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
+Nuovo testo giusta il n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
+il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
+pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
+
+25
+
+817.190
+
+Alimenti e oggetti d'uso e consumo
 
 a.
 
@@ -1880,16 +1901,6 @@ HACCP garantendo, nella misura del possibile, che le carni:
 2. non contengano materiale a rischio specificato,
 3. non superino i valori limite o i valori di tolleranza per gli insudiciamenti causati dal macello,
 4. non presentino pericoli fisici quali corpi estranei.
-
-Nuovo testo giusta il n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
-il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
-pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
-
-25
-
-817.190
-
-Alimenti e oggetti d'uso e consumo
 
 2I
 
@@ -1915,7 +1926,7 @@ c.
 assumere compiti esecutivi nell’ambito della legislazione sulla protezione
 degli animali o della legislazione sulle epizoozie.
 
-2 Nel singolo caso, il veterinario cantonale può incaricare il veterinario ufficiale di:73
+2 Nel singolo caso, il veterinario cantonale può incaricare il veterinario ufficiale di:77
 
 a.
 
@@ -1932,7 +1943,20 @@ svolgere accertamenti nei macelli conformemente alla legislazione sulla protezio
 3 Il controllo degli animali da macello e delle carni non deve essere pregiudicato dai
 
 compiti di cui ai capoversi 1 e 2.
+
+77
+
+26
+
+Nuovo testo giusta il n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
+il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
+pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
+
+Macellazione e controllo delle carni
+
 Art. 60
+
+817.190
 
 Rapporto sui controlli eseguiti
 
@@ -1940,42 +1964,20 @@ Rapporto sui controlli eseguiti
 
 mali da macello e delle carni nonché degli ulteriori controlli, riassume i relativi dati
 in una statistica e allestisce ogni anno un rapporto generale d’attività, all’indirizzo
-del veterinario cantonale.74
+del veterinario cantonale.78
 2 I risultati del controllo degli animali da macello e del controllo delle carni devono
 
-essere trasmessi in forma elettronica alla banca dati sul traffico di animali (Ordinanza BDTA del 26 ott. 201175) indicando il numero dell’azienda (numero BDTA).
-L’Ufficio federale emana una direttiva tecnica concernente i dati richiesti, le modalità e la frequenza di trasmissione.76
+essere trasmessi in forma elettronica alla banca dati sul traffico di animali (Ordinanza BDTA del 26 ott. 201179) indicando il numero dell’azienda (numero BDTA).
+L’USAV emana una direttiva tecnica concernente i dati richiesti, le modalità e la
+frequenza di trasmissione.80
 3 La documentazione di cui al capoverso 1 deve essere conservata per tre anni civili.
 
-73
-
-74
-
-75
-76
-
-26
-
-Nuovo testo giusta il n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
-il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
-pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
-Nuovo testo giusta il n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
-il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
-pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
-RS 916.404.1
-Nuovo testo giusta il n. II 2 dell’all. 2 dell’O BDTA del 26 ott. 2011, in vigore dal
-1° gen. 2011 (RU 2011 5453).
-
-Macellazione e controllo delle carni
-
-817.190
-
-Sezione 5:77 Notifiche
+Sezione 5:81 Notifiche
 Art. 61
 
 Notifiche all’autorità cantonale
 
-1 Il veterinario ufficiale informa il veterinario cantonale qualora:78
+1 Il veterinario ufficiale informa il veterinario cantonale qualora:82
 
 a.
 
@@ -1999,53 +2001,28 @@ sussistano indizi d’inganno a danno dei consumatori.
 legislazioni sulle derrate alimentari, sulla protezione degli animali e sulle epizoozie.
 Art. 62
 
-Notifiche all’Ufficio federale
+Notifiche all’USAV
 
-1 Il veterinario cantonale presenta all’Ufficio federale, entro il 15 febbraio di ogni
+1 Il veterinario cantonale presenta all’USAV, entro il 15 febbraio di ogni anno, un
 
-anno, un sunto dei rapporti generali degli organi di controllo sull’attività dell’anno
-precedente.79
-2 Il veterinario cantonale comunica all’Ufficio federale l’impiego di sostanze vietate
+sunto dei rapporti generali degli organi di controllo sull’attività dell’anno precedente.83
 
-e il superamento di valori limite constatati durante il controllo delle carni qualora:80
-a.
-
-sussista un serio pericolo per la salute;
-
-b.
-
-la carne sia stata fornita a un numero indeterminato di consumatori o la popolazione di più Cantoni sia in pericolo.
-
-3 Il veterinario cantonale mette a disposizione dell’Ufficio federale, su richiesta:81
-
-77
 78
 
 79
-
 80
-
 81
+82
 
-a.
+83
 
-i rapporti degli organi di controllo;
-
-b.
-
-i risultati delle analisi di laboratorio;
-
-c.
-
-i risultati degli accertamenti svolti sugli effettivi di provenienza del bestiame;
-
+Nuovo testo giusta il n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
+il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
+pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
+RS 916.404.1
+Nuovo testo giusta il n. II 2 dell’all. 2 dell’O BDTA del 26 ott. 2011, in vigore dal
+1° gen. 2011 (RU 2011 5453).
 Originaria Sez. 6.
-Nuovo testo giusta il n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
-il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
-pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
-Nuovo testo giusta il n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
-il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
-pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
 Nuovo testo giusta il n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
 il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
 pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
@@ -2059,7 +2036,32 @@ pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
 
 Alimenti e oggetti d'uso e consumo
 
-d.82 le autorizzazioni di cui all’articolo 8;
+2 Il veterinario cantonale comunica all’USAV l’impiego di sostanze vietate e il
+superamento di valori limite constatati durante il controllo delle carni qualora:84
+
+a.
+
+sussista un serio pericolo per la salute;
+
+b.
+
+la carne sia stata fornita a un numero indeterminato di consumatori o la popolazione di più Cantoni sia in pericolo.
+
+3 Il veterinario cantonale mette a disposizione dell’USAV, su richiesta:85
+
+a.
+
+i rapporti degli organi di controllo;
+
+b.
+
+i risultati delle analisi di laboratorio;
+
+c.
+
+i risultati degli accertamenti svolti sugli effettivi di provenienza del bestiame;
+
+d.86 le autorizzazioni di cui all’articolo 8;
 e.
 
 le dichiarazioni sanitarie.
@@ -2067,7 +2069,7 @@ le dichiarazioni sanitarie.
 4 Il veterinario dirigente presenta i dati all’Ufficio cantonale di veterinaria ai fini
 
 della registrazione nel sistema d’informazione centrale di cui all’articolo 65a
-dell’ordinanza del 27 giugno 199583 sulle epizoozie.84
+dell’ordinanza del 27 giugno 199587 sulle epizoozie.88
 
 Capitolo 8: Emolumenti
 Art. 63
@@ -2077,24 +2079,22 @@ Emolumenti per il controllo degli animali da macello e delle carni
 1 I Cantoni stabiliscono gli emolumenti per il controllo degli animali da macello e
 
 delle carni. Questi sono calcolati in funzione del lavoro necessario per il controllo.
-2 Per il controllo nel macello l’emolumento per ogni animale da macello ammonta85
+2 Per il controllo nel macello l’emolumento per ogni animale da macello ammonta89
 
-a.86 Animali della specie bovina di almeno sei
+a.90 Animali della specie bovina di almeno sei
 settimane
-b.87
 
-82
-83
 84
+
 85
+
 86
 87
 88
+89
+90
 
 28
-
-Animali della specie bovina di età inferiore
-a sei settimane
 
 Franchi
 minimo
@@ -2105,6 +2105,35 @@ massimo
 7.50
 
 12.—
+
+Nuovo testo giusta il n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
+il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
+pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
+Nuovo testo giusta il n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
+il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
+pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
+Nuovo testo giusta il n. II 1 dell’O del 16 mag. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2711).
+RS 916.401
+Introdotto dal n. 4 dell’all. all’O del 15 nov. 2006, in vigore dal 1° gen. 2009
+(RU 2006 5217, 2008 5587 cpv. 1 lett. b).
+Nuovo testo giusta il n. I dell’O del 29 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5169).
+Nuovo testo giusta il n. I dell’O del 29 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5169).
+
+817.190
+
+Macellazione e controllo delle carni
+
+b.91 Animali della specie bovina di età inferiore
+a sei settimane
+
+Franchi
+minimo
+
+Franchi
+massimo
 
 3.—
 
@@ -2158,7 +2187,7 @@ volatili da cortile, conigli domestici
 
 0.20
 
-i.88
+i.92
 
 Selvaggina d’allevamento
 
@@ -2182,31 +2211,13 @@ Altra selvaggina
 
 8.—
 
-Nuovo testo giusta il n. II 1 dell’O del 16 mag. 2007, in vigore dal 1° lug. 2007
-(RU 2007 2711).
-RS 916.401
-Introdotto dal n. 4 dell’all. all’O del 15 nov. 2006, in vigore dal 1° gen. 2009
-(RU 2006 5217, 2008 5587 cpv. 1 lett. b).
-Nuovo testo giusta il n. I dell’O del 29 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 5169).
-Nuovo testo giusta il n. I dell’O del 29 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 5169).
-Nuovo testo giusta il n. I dell’O del 29 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 5169).
-Nuovo testo giusta il n. I dell’O del 29 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 5169).
-
-Macellazione e controllo delle carni
-
-817.190
-
 3 I Cantoni possono fissare inoltre un emolumento di base di 20 franchi al massimo
 
 per ogni visita del macello.
 3bis Per il controllo degli animali da macello nell’effettivo di provenienza i Cantoni
 
 possono fissare un emolumento di base di 30 franchi al massimo e per ogni animale
-da macello un emolumento che non superi la tassa minima di cui al capoverso 2.89
+da macello un emolumento che non superi la tassa minima di cui al capoverso 2.93
 4 Per le attività di cui agli articoli 58 e 59 e per le analisi di laboratorio non possono
 
 essere prelevati emolumenti. Resta salvo l’articolo 45 capoverso 2 della legge del
@@ -2224,6 +2235,22 @@ capoverso 2 lettere b–e della legge del 9 ottobre 1992 sulle derrate alimentar
 calcolati in funzione del tempo impiegato. Le spese sono fatturate separatamente.
 2 I Cantoni stabiliscono la tariffa oraria.
 
+91
+92
+93
+
+Nuovo testo giusta il n. I dell’O del 29 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5169).
+Nuovo testo giusta il n. I dell’O del 29 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5169).
+Introdotto dal n. I dell’O del 29 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5169).
+
+29
+
+817.190
+
+Alimenti e oggetti d'uso e consumo
+
 Capitolo 9: Disposizioni finali
 Art. 65
 
@@ -2234,7 +2261,7 @@ Art. 66
 
 Disposizione transitoria
 
-Le autorizzazioni d’esercizio rilasciate in virtù dell’ordinanza del 1° marzo 199590
+Le autorizzazioni d’esercizio rilasciate in virtù dell’ordinanza del 1° marzo 199594
 sull’igiene delle carni devono essere verificate e adeguate entro il 30 giugno 2006
 conformemente alle disposizioni della presente ordinanza.
 Art. 67
@@ -2246,39 +2273,34 @@ Entrata in vigore
 1° gennaio 2006.
 2 Gli articoli 21–23, 27 capoverso 1 lettere c–f e capoverso 2, 29 capoversi 2 e 3, 31
 
-capoverso 2 lettere a e b, 49 e 56 capoverso 2 entrano in vigore in un secondo tempo.91
+capoverso 2 lettere a e b, 49 e 56 capoverso 2 entrano in vigore in un secondo tempo.95
 
-89
-90
-91
+94
+95
 
-Introdotto dal n. I dell’O del 29 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5169).
+30
+
 [RU 1995 1666, 1998 1575 all. n. 1, 1999 1523 all. n.1, 2003 4955 art. 5,
 2004 3079 art. 43 cpv. 2 n.1 4057 all. 3 n. 2]
 Entrata in vigore: 1° gen. 2007 giusta l’O del 15 nov. 2006 (RU 2006 4809).
 
-29
+Macellazione e controllo delle carni
 
 817.190
-
-Alimenti e oggetti d'uso e consumo
-
-Allegato92
+Allegato96
 (art. 65)
 
 Abrogazione e modifica del diritto vigente
 I
-L’ordinanza del 1° marzo 199593 sull’igiene delle carni è abrogata.
+L’ordinanza del 1° marzo 199597 sull’igiene delle carni è abrogata.
 II
 Le ordinanze qui appresso sono modificate come segue:
-…94
+…98
 
-92
+96
 
-93
-94
-
-30
+97
+98
 
 Aggiornato dal n. 2 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
 il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
@@ -2286,3 +2308,11 @@ pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
 [RU 1995 1666, 1998 1575 all. n. 1, 1999 1523 all. n.1, 2003 4955 art. 5,
 2004 3079 art. 43 cpv. 2 n.1 4057 all. 3 n. 2]
 Le mod. possono essere consultate alla RU 2005 5493.
+
+31
+
+817.190
+
+32
+
+Alimenti e oggetti d'uso e consumo
