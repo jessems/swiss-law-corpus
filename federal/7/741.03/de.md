@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/734_742_666"
 title: "Ordnungsbussengesetz vom 24. Juni 1970 (OBG)"
 short: "OBG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/734_742_666/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-734_742_666-20070101-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/734_742_666/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-734_742_666-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordnungsbussengesetz
 741.03
 
 (OBG)1
-vom 24. Juni 1970 (Stand am 5. September 2006)
+vom 24. Juni 1970 (Stand am 1. Januar 2014)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 37bis der Bundesverfassung2,3
@@ -42,38 +42,37 @@ a.
 bei Widerhandlungen, durch die der Täter Personen gefährdet oder verletzt
 oder Sachschaden verursacht hat;
 
-b.
-
-bei Widerhandlungen, die nicht von einem ermächtigten Polizeiorgan selber
-beobachtet wurden, ausser bei Geschwindigkeitskontrollen und der Feststellung von Übertretungen durch automatische Überwachungsanlagen nach den
-Weisungen des Eidgenössischen Departements für Umwelt, Verkehr, Energie und Kommunikation7;
-
-c.8 bei Widerhandlungen von Jugendlichen, die das 15. Altersjahr noch nicht
+b.7 bei Widerhandlungen, die nicht von einem ermächtigten Polizeiorgan selber
+beobachtet wurden, ausser bei der Feststellung von Übertretungen durch automatische Überwachungsanlagen, die nach dem Messgesetz vom 17. Juni
+20118 zugelassen sind;
+c.9 bei Widerhandlungen von Jugendlichen, die das 15. Altersjahr noch nicht
 vollendet haben;
 AS 1972 734
 1
 Fassung gemäss Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. Sept. 1996
-(AS 1996 1075 1077; BBl 1993 III 769).
+(AS 1996 1075; BBl 1993 III 769).
 2
 [BS 1 3]. Dieser Bestimmung entspricht Art. 82 der Bundesverfassung vom
 18. April 1999 (SR 101).
 3
 Fassung gemäss Art. 44 Ziff. 4 des Jugendstrafgesetzes vom 20. Juni 2003,
-in Kraft seit 1. Jan. 2007 (SR 311.1).
+in Kraft seit 1. Jan. 2007 (AS 2006 3545; BBl 1999 1979).
 4
 BBl 1969 I 1090
 5
 Fassung gemäss Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. Sept. 1996
-(AS 1996 1075 1077; BBl 1993 III 769).
+(AS 1996 1075; BBl 1993 III 769).
 6
 Fassung gemäss Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. Sept. 1996
-(AS 1996 1075 1077; BBl 1993 III 769).
+(AS 1996 1075; BBl 1993 III 769).
 7
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Fassung gemäss Ziff. II des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2014
+(AS 2012 6291, 2013 4669; BBl 2010 8447).
 8
-Fassung gemäss Art. 44 Ziff. 4 des Jugendstrafgesetzes vom 20. Juni 2003,
-in Kraft seit 1. Jan. 2007 (SR 311.1).
+SR 941.20
+9
+Fassung gemäss Art. 44 Ziff. 4 des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2007
+(AS 2006 3545; BBl 1999 1979).
 
 1
 
@@ -92,9 +91,9 @@ Bussenliste
 1 Der Bundesrat stellt nach Anhören der Kantone die Liste der Übertretungen auf, die
 
 durch Ordnungsbussen zu ahnden sind, und bestimmt den Bussenbetrag.
-2 ...9
+2 ...10
 
-Art. 3a10
+Art. 3a11
 
 Zusammentreffen mehrerer Übertretungen
 
@@ -113,43 +112,64 @@ Zuständige Polizeiorgane
 1 Die Kantone und die von ihnen mit der Ausübung der Verkehrspolizei betrauten
 
 Gemeinden bezeichnen die zur Erhebung von Ordnungsbussen ermächtigten Polizeiorgane.
-2 Die Polizeiorgane sind zur Erhebung von Bussen auf der Strasse nur befugt, wenn
+2 Die Angehörigen der Polizeiorgane dürfen Bussen auf der Strasse nur erheben,
 
-sie die Dienstuniform tragen. Die kantonalen Regierungen können für den ruhenden
-Verkehr sowie für ländliche Verhältnisse auf dieses Erfordernis verzichten.
-Art. 511
-Art. 612
+wenn sie die Dienstuniform tragen. Die Kantone können für die Kontrolle des ruhenden Verkehrs sowie für Kontrollen in ländlichen Gebieten auf dieses Erfordernis
+verzichten.12
+Art. 513
 
-Bezahlung
+Vorgehen bei bekanntem Fahrzeugführer
 
-1 Der Täter kann die Busse sofort oder innert 30 Tagen bezahlen.
-2 Bei sofortiger Bezahlung wird eine Quittung ausgestellt, die den Namen des Täters
+1 Wird der Fahrzeugführer anlässlich einer Widerhandlung identifiziert, so kann er
 
-nicht nennt.
-3 Bezahlt der Täter die Busse nicht sofort, so erhält er ein Bedenkfristformular. Zahlt
+die Busse sofort oder innert 30 Tagen bezahlen.
+2 Bezahlt er sofort, so wird eine Quittung ausgestellt, die seinen Namen nicht nennt.
+3 Bezahlt er nicht sofort, so muss er seine Personalien angeben. Bezahlt er die Busse
 
-er innert Frist, so wird das Formular vernichtet. Andernfalls leitet die Polizei das
-ordentliche Verfahren ein.
+nicht fristgerecht, so wird das ordentliche Strafverfahren eingeleitet.
 
-9
 10
 11
 12
+13
 
 2
 
-Aufgehoben durch Ziff. I des BG vom 6. Okt. 1995 (AS 1996 1075; BBl 1993 III 769).
+Aufgehoben durch Ziff. I des BG vom 6. Okt. 1995, mit Wirkung seit 1. Sept. 1996
+(AS 1996 1075; BBl 1993 III 769).
 Eingefügt durch Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. Sept. 1996
-(AS 1996 1075 1077; BBl 1993 III 769).
-Aufgehoben durch Ziff. I des BG vom 6. Okt. 1995 (AS 1996 1075; BBl 1993 III 769).
-Fassung gemäss Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. Sept. 1996
-(AS 1996 1075 1077; BBl 1993 III 769).
+(AS 1996 1075; BBl 1993 III 769).
+Fassung gemäss Ziff. II des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2014
+(AS 2012 6291, 2013 4669; BBl 2010 8447).
+Fassung gemäss Ziff. II des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2014
+(AS 2012 6291, 2013 4669; BBl 2010 8447).
 
 Ordnungsbussengesetz
 
-Art. 713
+Art. 614
 
 741.03
+
+Vorgehen bei unbekanntem Fahrzeugführer
+
+1 Ist nicht bekannt, wer eine Widerhandlung begangen hat, so wird die Busse dem im
+
+Fahrzeugausweis eingetragenen Fahrzeughalter auferlegt.
+2 Dem Halter wird die Busse schriftlich eröffnet. Er kann sie innert 30 Tagen bezah-
+
+len.
+3 Bezahlt er die Busse nicht fristgerecht, so wird das ordentliche Strafverfahren
+
+eingeleitet.
+4 Nennt der Halter Name und Adresse des Fahrzeugführers, der zum Zeitpunkt der
+
+Widerhandlung das Fahrzeug geführt hat, so wird gegen diesen das Verfahren nach
+den Absätzen 2 und 3 eingeleitet.
+5 Kann mit verhältnismässigem Aufwand nicht festgestellt werden, wer der Fahr-
+
+zeugführer ist, so ist die Busse vom Halter zu bezahlen, es sei denn, er macht im
+ordentlichen Strafverfahren glaubhaft, dass das Fahrzeug gegen seinen Willen benutzt wurde und er dies trotz entsprechender Sorgfalt nicht verhindern konnte.
+Art. 715
 
 Kosten
 
@@ -176,9 +196,25 @@ bussenverfahren ablehnen kann.
 2 Lehnt der Täter das Verfahren ab, so werden das ordentliche Strafrecht und die
 
 kantonalen Zuständigkeits- und Verfahrensvorschriften für Übertretungen angewendet.
-3 ...14
+3 ...16
 
+14
+15
+16
+
+Fassung gemäss Ziff. II des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2014
+(AS 2012 6291, 2013 4669; BBl 2010 8447).
+Fassung gemäss Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. Sept. 1996
+(AS 1996 1075; BBl 1993 III 769).
+Aufgehoben durch Ziff. I des BG vom 6. Okt. 1995, mit Wirkung seit 1. Sept. 1996
+(AS 1996 1075; BBl 1993 III 769).
+
+3
+
+741.03
 Art. 11
+
+Strassenverkehr
 
 Ordnungsbusse und ordentliches Verfahren
 
@@ -186,7 +222,7 @@ Ordnungsbusse und ordentliches Verfahren
 2 Stellt der Richter auf Veranlassung eines von der Tat Betroffenen oder des Täters
 
 fest, dass Artikel 2 missachtet wurde, so hebt er die Ordnungsbusse auf und wendet
-das ordentliche Verfahren an.15
+das ordentliche Verfahren an.17
 Art. 12
 
 Ausführung des Gesetzes
@@ -197,24 +233,13 @@ Art. 13
 Inkrafttreten
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
-Datum des Inkrafttretens: 1. Januar 197316
+Datum des Inkrafttretens: 1. Januar 197318
 
-13
-14
-15
-16
-
-Fassung gemäss Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. Sept. 1996
-(AS 1996 1075 1077; BBl 1993 III 769).
-Aufgehoben durch Ziff. I des BG vom 6. Okt. 1995 (AS 1996 1075; BBl 1993 III 769).
-Fassung gemäss Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. Sept. 1996
-(AS 1996 1075 1077; BBl 1993 III 769).
-BRB vom 22. März 1972 (AS 1972 737).
-
-3
-
-741.03
+17
+18
 
 4
 
-Strassenverkehr
+Fassung gemäss Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. Sept. 1996
+(AS 1996 1075; BBl 1993 III 769).
+BRB vom 22. März 1972
