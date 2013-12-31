@@ -3,34 +3,34 @@ jurisdiction: "SZ"
 number: "671.111"
 title: "Reglement über den Fonds zur Förderung der Kultur"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/83483/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83487/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16906"
 format: "pdf"
 ---
 
 671.111
-Reglement über den Fonds zur Förderung der Kultur
+Verordnung über den Fonds zur Förderung der Kultur
 
 1
 
 (Vom 25. Juni 1996)
 
 Der Regierungsrat des Kantons Schwyz,
-gestützt auf § 27 Abs. 3 der Verordnung über den Finanzhaushalt vom
+gestützt auf § 27 Abs. 3 des Gesetzes über den kantonalen Finanzhaushalt vom
 22. Oktober 1986, 2
 
 beschliesst:
-§1
+§13
 
 1. Zweck
 
-1
-Es besteht ein «Fonds zur Förderung der Kultur» (Kulturfonds) als Spezialfonds
-im Sinne von § 27 der Verordnung über den Finanzhaushalt.
+Es besteht ein „Fonds zur Förderung der Kultur“ (Kulturfonds) als Spezialfonds
+im Sinne von § 27 des Gesetzes über den kantonalen Finanzhaushalt. 4
 2
 Die Mittel des Fonds sind zur Förderung des künstlerischen Schaffens und der
 kulturellen Bestrebungen zu verwenden.
+1
 
 §2
 
@@ -58,8 +58,7 @@ g) Ankäufe für die kantonale Kunstsammlung.
 
 b) Förderungsbereiche
 
-Gefördert werden Projekte von kantonaler und regionaler Bedeutung in den
-Bereichen:
+Gefördert werden Projekte von kantonaler und regionaler Bedeutung in den Bereichen:
 a) Literatur und Sprache,
 b) Theater, Tanz und Performance,
 c) Musik,
@@ -68,7 +67,7 @@ e) Angewandte Kunst,
 f) Foto, Film und Video,
 g) Kunsthandwerk,
 h) Brauchtum, Volks- und Landeskunde.
-SRSZ 1.2.2009
+SRSZ 1.1.2015
 
 1
 
@@ -118,17 +117,17 @@ Er entscheidet über die Auszeichnung von Personen und Institutionen.
 1
 2
 
-§93
+§95
 
 6. Bildungsdepartement
 
-1
 Das Bildungsdepartement entscheidet über Ausgaben bis zum Betrag von Fr.
 2000.-.
 2
 Das Sekretariat des Bildungsdepartementes ist die Geschäftsstelle der Kulturkommission.
+1
 
-§ 10 4
+§ 10 6
 
 7. Kulturkommission
 a) Zusammensetzung
@@ -151,8 +150,7 @@ b) Aufgaben
 Die Kulturkommission begutachtet wichtige Fragen im Zusammenhang mit der
 Förderung des kulturellen Lebens.
 2
-Sie kann Aufgaben der Kulturförderung selbst übernehmen, anregen oder
-unterstützen.
+Sie kann Aufgaben der Kulturförderung selbst übernehmen, anregen oder unterstützen.
 3
 Sie entscheidet über Ausgaben zwischen Fr. 2000.- und Fr. 20 000.- und
 stellt dem Regierungsrat Antrag für höhere Ausgaben sowie für die Auszeichnung
@@ -166,32 +164,40 @@ Sie informiert über ihre Tätigkeit und pflegt Kontakte mit anderen Fachgremien
 c) Aufwand
 
 Der Aufwand der Kulturkommission wird dem Fonds belastet.
-§ 13
+§ 13 7
 
 8. Schlussbestimmungen
 
 1
-Die Verordnung über die Förderung des kulturellen Lebens vom 18. Juli 19665
+Die Verordnung über die Förderung des kulturellen Lebens vom 18. Juli 1966 8
 wird aufgehoben.
 2
-Dieses Reglement tritt am 1. Januar 1997 in Kraft.6
+Dieser Erlass tritt am 1. Januar 1997 in Kraft. 9
 3
-Es wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+Er wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
 1
 
-GS 19-143 mit Änderung vom 17. Juni 2008 (GS 22-22ab).
+GS 19-143 mit Änderung vom 17. Juni 2008 (GS 22-22ab) und vom 17. Dezember 2013 (RRB
+Anpassung an neue Kantonsverfassung, GS 23-97).
+2
 SRSZ 144.110.
 3
-Fassung vom 17. Juni 2008.
+Abs. 1 in der Fassung vom 17. Dezember 2013.
 4
-Abs. 2 und 3 in der Fassung vom 17. Juni 2008.
+SRSZ 144.110.
 5
-GS 15-284.
+Fassung vom 17. Juni 2008.
 6
-Änderung vom 17. Juni 2008 ist am 1. Juli 2008 (Abl 2008 1339) in Kraft getreten.
-2
+Abs. 2 und 3 in der Fassung vom 17. Juni 2008.
+7
+Abs. 2 und 3 in der Fassung vom 17. Dezember 2013.
+8
+GS 15-284.
+9
+Änderungen vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339) und vom 17. Dezember
+2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
 
-SRSZ 1.2.2009
+SRSZ 1.1.2015
 
 3
