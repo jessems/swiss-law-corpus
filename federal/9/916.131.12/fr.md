@@ -4,8 +4,8 @@ sr: "916.131.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/570"
 title: "Ordonnance du 21 août 2013 concernant l'aide financière exceptionnelle pour la valorisation du concentré de jus de poire"
 lang: "fr"
-version: "2013-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/570/20130915/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-570-20130915-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/570/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-570-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ pour la valorisation du concentré de jus de poire
 
 916.131.12
 
-du 21 août 2013 (Etat le 15 septembre 2013)
+du 21 août 2013 (Etat le 1er janvier 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 177, al. 1, de la loi du 29 avril 19981 sur l’agriculture,
@@ -73,25 +73,17 @@ RS 910.1
 1
 
 916.131.12
-b.
 
-Production. Importation. Exportation et placement
+Production agricole
 
-qui a été annoncé à l’OFAG par une cidrerie professionnelle en vertu de
-l’art. 9, al. 1, de l’ordonnance du 7 décembre 1998 sur les fruits et les légumes2.
-
+b.2 qui a été annoncé à l’OFAG par une cidrerie professionnelle en vertu de
+l’art. 6 de l’ordonnance du 23 octobre 2013 sur les fruits3.
 2 Aucune contribution n’est accordée pour le concentré:
 
-a.
-
-qui est utilisé pour l’approvisionnement ordinaire d’une cidrerie au sens de
-l’art. 4, al. 3, de l’ordonnance du 7 décembre 1998 sur les fruits et les légumes;
-
-b.
-
-pour le stockage duquel la cidrerie obtient des contributions en vertu de
-l’art. 4, al. 1, de l’ordonnance du 7 décembre 1998 sur les fruits et les légumes;
-
+a.4 qui est utilisé pour l’approvisionnement ordinaire d’une cidrerie au sens de
+l’art.1, al. 6, de l’ordonnance sur les fruits;
+b.5 pour le stockage duquel la cidrerie obtient des contributions en vertu de
+l’art. 1, al. 1, de l’ordonnance sur les fruits;
 c.
 
 qui est exporté;
@@ -139,19 +131,29 @@ la contribution par kilo de concentré que l’enchérisseur demande.
 3 Tout enchérisseur peut soumettre trois offres au maximum.
 4 Les offres doivent être transmises à l’OFAG au moyen du formulaire prévu à cet
 
-effet3.
+effet6.
 5 Après l’expiration du délai, les offres ne peuvent être ni modifiées ni retirées.
 
 2
 3
+4
+5
+6
 
 2
 
+Nouvelle teneur selon l’art. 12 de l’O du 23 oct. 2013 sur les fruits, en vigueur depuis le
+1er janv. 2014 (RO 2013 3961).
 RS 916.131.11
+Nouvelle teneur selon l’art. 12 de l’O du 23 oct. 2013 sur les fruits, en vigueur depuis le
+1er janv. 2014 (RO 2013 3961).
+Nouvelle teneur selon l’art. 12 de l’O du 23 oct. 2013 sur les fruits, en vigueur depuis le
+1er janv. 2014 (RO 2013 3961).
 Le formulaire est disponible gratuitement auprès de l’Office fédéral de l’agriculture,
 à l’adresse www.blw.admin.ch.
 
-Aide financière exceptionnelle pour la valorisation du concentré de jus de poire
+Aide financière exceptionnelle pour la valorisation
+du concentré de jus de poire. O
 
 Art. 7
 
@@ -177,8 +179,9 @@ l’OFAG, au plus tard le 6 décembre 2013, les quittances relatives à l’acha
 concentré ou les contrats d’achat qu’il a conclus avec la ou les cidreries.
 2 Si l’ayant droit est une cidrerie professionnelle qui reçoit des contributions en vertu
 
-de l’art. 4, al. 1, de l’ordonnance du 7 décembre 1998 sur les fruits et les légumes4, il
-doit fournir à l’OFAG, au plus tard le 6 décembre 2013, une déclaration d’engagement pour la valorisation du concentré.
+de l’art. 1, al. 1, de l’ordonnance du 23 octobre 2013 sur les fruits7, il doit fournir à
+l’OFAG, au plus tard le 6 décembre 2013, une déclaration d’engagement pour la
+valorisation du concentré.8
 3 L’OFAG examine les documents fournis et verse la contribution à l’ayant droit.
 
 Art. 9
@@ -205,7 +208,20 @@ Art. 12
 Exécution
 
 L’OFAG est chargé de l’exécution de la présente ordonnance.
+
+7
+8
+
+RS 916.131.11
+Nouvelle teneur selon l’art. 12 de l’O du 23 oct. 2013 sur les fruits, en vigueur depuis le
+1er janv. 2014 (RO 2013 3961).
+
+3
+
+916.131.12
 Art. 13
+
+Production agricole
 
 Entrée en vigueur et durée de validité
 
@@ -213,13 +229,3 @@ La présente ordonnance entre en vigueur le 15 septembre 2013 et a effet jusqu�
 31 décembre 2015.
 
 4
-
-RS 916.131.11
-
-3
-
-916.131.12
-
-4
-
-Production. Importation. Exportation et placement

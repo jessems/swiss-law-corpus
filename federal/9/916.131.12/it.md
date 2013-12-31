@@ -4,8 +4,8 @@ sr: "916.131.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/570"
 title: "Ordinanza del 21 agosto 2013 concernente il sostegno finanziario straordinario per la valorizzazione del concentrato di succo di pera"
 lang: "it"
-version: "2013-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/570/20130915/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-570-20130915-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/570/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-570-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 concernente il sostegno finanziario straordinario per la
 valorizzazione del concentrato di succo di pera
-del 21 agosto 2013 (Stato 15 settembre 2013)
+del 21 agosto 2013 (Stato 1° gennaio 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 177 capoverso 1 della legge del 29 aprile 19981 sull’agricoltura,
@@ -63,36 +63,24 @@ a.
 conforme alle prescrizioni sulla qualità minima stabilite dalla categoria e
 riconosciute dall’Ufficio federale dell’agricoltura (UFAG); e
 
-b.
-
-notificato all’UFAG da una fabbrica di sidro industriale secondo l’articolo 9
-capoverso 1 dell’ordinanza del 7 dicembre 19982 sulla frutta e la verdura.
-
 RU 2013 2779
 1
 RS 910.1
-2
-RS 916.131.11
 
 1
 
 916.131.12
 
-Agricoltura
+Produzione agricola
 
+b.2 notificato all’UFAG da una fabbrica di sidro industriale secondo l’articolo 6
+dell’ordinanza del 23 ottobre 20133 sulla frutta.
 2 Non vengono versati contributi per il concentrato:
 
-a.
-
-facente parte dell’approvvigionamento normale di una fabbrica di sidro
-secondo l’articolo 4 capoverso 3 dell’ordinanza 7 dicembre 1998 sulla frutta
-e la verdura;
-
-b.
-
-per il cui immagazzinamento la fabbrica di sidro riceve contributi secondo
-l’articolo 4 capoverso 1 dell’ordinanza 7 dicembre 1998 sulla frutta e la verdura;
-
+a.4 facente parte dell’approvvigionamento normale di una fabbrica di sidro
+secondo l’articolo 1 capoverso 6 dell’ordinanza sulla frutta;
+b.5 per il cui immagazzinamento la fabbrica di sidro riceve contributi secondo
+l’articolo 1 capoverso 1 dell’ordinanza sulla frutta;
 c.
 
 destinato all’esportazione;
@@ -139,24 +127,35 @@ il contributo per chilogrammo di concentrato che l’offerente richiede.
 
 2 Un’offerta deve contemplare un quantitativo minimo di 5000 chilogrammi.
 3 Una persona può presentare al massimo tre offerte.
-4 Le offerte devono essere presentate all’UFAG utilizzando l’apposito modulo3.
-5 Scaduto il termine di presentazione, l’offerta non può più essere modificata né
+4 Le offerte devono essere presentate all’UFAG utilizzando l’apposito modulo6.
 
-ritirata.
-
+2
 3
+4
+5
+6
 
 2
 
+Nuovo testo giusta l’art. 12 dell’O del 23 ott. 2013 concernente provvedimenti a favore
+della valorizzazione della frutta, in vigore dal 1° gen. 2014 (RU 2013 3961).
+RS 916.131.11
+Nuovo testo giusta l’art. 12 dell’O del 23 ott. 2013 concernente provvedimenti a favore
+della valorizzazione della frutta, in vigore dal 1° gen. 2014 (RU 2013 3961).
+Nuovo testo giusta l’art. 12 dell’O del 23 ott. 2013 concernente provvedimenti a favore
+della valorizzazione della frutta, in vigore dal 1° gen. 2014 (RU 2013 3961).
 Il modulo può essere scaricato gratuitamente dal sito Internet dell’Ufficio federale
 dell’agricoltura sotto www.blw.admin.ch.
 
 Sostegno finanziario straordinario per la valorizzazione
-del concentrato di succo di pera
-
-Art. 7
+del concentrato di succo di pera. O
 
 916.131.12
+
+5 Scaduto il termine di presentazione, l’offerta non può più essere modificata né
+
+ritirata.
+Art. 7
 
 Attribuzione dei contributi
 
@@ -175,11 +174,10 @@ Versamento dei contributi
 
 2013, le ricevute per l’acquisto del concentrato per il quale gli sono stati attribuiti
 contributi o i contratti di compravendita stipulati con le fabbriche di sidro.
-2 Se è una fabbrica di sidro industriale che riceve contributi secondo l’articolo 4
+2 Se è una fabbrica di sidro industriale che riceve contributi secondo l’articolo 1
 
-capoverso 1 dell’ordinanza del 7 dicembre 19984 sulla frutta e la verdura, l’avente
-diritto ai contributi è tenuto a inoltrare all’UFAG, entro il 6 dicembre 2013,
-un’obbligazione di valorizzazione.
+capoverso 1 dell’ordinanza del 23 ottobre 20137 sulla frutta, l’avente diritto ai contributi è tenuto a inoltrare all’UFAG, entro il 6 dicembre 2013, un’obbligazione di
+valorizzazione.8
 3 L’UFAG esamina i documenti presentati e versa il contributo all’avente diritto.
 
 Art. 9
@@ -204,7 +202,20 @@ Art. 12
 Esecuzione
 
 L’UFAG esegue la presente ordinanza.
+
+7
+8
+
+RS 916.131.11
+Nuovo testo giusta l’art. 12 dell’O del 23 ott. 2013 concernente provvedimenti a favore
+della valorizzazione della frutta, in vigore dal 1° gen. 2014 (RU 2013 3961).
+
+3
+
+916.131.12
 Art. 13
+
+Produzione agricola
 
 Entrata in vigore e durata di validità
 
@@ -212,13 +223,3 @@ La presente ordinanza entra in vigore il 15 settembre 2013 e si applica fino al
 31 dicembre 2015.
 
 4
-
-RS 916.131.11
-
-3
-
-916.131.12
-
-4
-
-Agricoltura
