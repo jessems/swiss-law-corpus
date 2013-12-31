@@ -1,361 +1,376 @@
 ---
 jurisdiction: "ZH"
 number: "631.422"
-title: "Weisung der Finanzdirektion zur Durchführung der Quellensteuer für ausländische Arbeitnehmer"
+title: "Weisung der Finanzdirektion zur Durchführung der Quellensteuer für Arbeitnehmerinnen und Arbeitnehmer"
 lang: "de"
-version: "2006-01-01"
-source: "https://zh.odat.ch/cc/631.422-051.html"
+version: "2014-01-01"
+source: "https://zh.odat.ch/cc/631.422-083.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22683"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Weisung der Finanzdirektion zur Durchführung der Quellensteuer für ausländische Arbeitnehmer
+Weisung der Finanzdirektion zur Durchführung der Quellensteuer für Arbeitnehmerinnen und Arbeitnehmer
 
-(vom 30. September 2005)[^1]
+(vom 27. Juni 2013)[^1]
 
 # A. Subjektive Steuerpflicht
 
-1 Nach der Verordnung über die Quellensteuer für ausländische Arbeitnehmer vom 2. Februar 1994 (Quellensteuerverordnung I)[^2]
+1 Nach der Verordnung über die Quellensteuer für ausländische Arbeitnehmer (QVO I)[^2]
 
-unterliegen ausländische Staatsangehörige, welche die fremdenpolizeiliche Niederlassungsbewilligung nicht besitzen, sich jedoch im Kanton aufhalten und eine unselbstständige Erwerbstätigkeit ausüben, der Quellensteuer.
+unterliegen ausländische Staatsangehörige mit steuerrechtlichem Wohnsitz oder Aufenthalt im Kanton, welche die Niederlassungsbewilligung nicht besitzen und eine unselbstständige Erwerbstätigkeit ausüben, der Quellensteuerpflicht (§ 87 Abs. 1 StG[^3]).
 
-Von der Quellensteuerpflicht ausgenommen sind ausländische Arbeitnehmer, die mit einem Ehegatten, der das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt, in rechtlich und tatsächlich ungetrennter Ehe leben.
+2 Von der Quellensteuerpflicht ausgenommen sind ausländische Arbeitnehmende mit steuerrechtlichem Wohnsitz oder Aufenthalt im Kanton, die mit einem Ehegatten, der das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt, in rechtlich und tatsächlich ungetrennter Ehe leben (§ 87 Abs. 2 StG).
 
-2 Arbeitnehmer ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz, die hier insbesondere für kurze Dauer (z. B. mit Bewilligung L), als Wochenaufenthalter oder Grenzgänger in unselbstständiger Stellung erwerbstätig sind, unterliegen ohne Rücksicht auf ihre Staatsangehörigkeit der Quellensteuer.
+3 Arbeitnehmende ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz, die für kurze Dauer (z. B. mit Bewilligung L), als Wochenaufenthalterin bzw. Wochenaufenthalter oder als Grenzgängerin bzw. Grenzgänger im Kanton in unselbstständiger Stellung erwerbstätig sind, unterliegen ohne Rücksicht auf ihre Staatsangehörigkeit der Quellensteuerpflicht (§ 94 StG). Die Quellensteuerpflicht ist dabei auf das Einkommen begrenzt, welches im Zusammenhang mit einer in der Schweiz ausgeübten Erwerbstätigkeit steht (§ 4 Abs. 2 lit. a StG).
 
-3 Im Ausland wohnhafte Arbeitnehmer eines Arbeitgebers mit Sitz oder Betriebsstätte im Kanton unterliegen auch dann der Quellensteuer, wenn sie ihre Erwerbstätigkeit ganz oder teilweise ausserhalb der Schweiz ausüben, sofern das anwendbare Doppelbesteuerungsabkommen (DBA) das Besteuerungsrecht der Schweiz zuweist oder kein Doppelbesteuerungsabkommen zwischen der Schweiz und dem Wohnsitzstaat besteht.
+4 Arbeitnehmende ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz, die für Arbeit im internationalen Verkehr an Bord eines Schiffes oder eines Luftfahrzeuges oder bei einem Transport auf der Strasse Lohn oder andere Vergütungen von einer Arbeitgeberin bzw. einem Arbeitgeber mit Sitz oder Betriebsstätte im Kanton erhalten, unterliegen ohne Rücksicht auf ihre Staatsangehörigkeit der Quellensteuerpflicht (§ 100 StG).
 
-4 Arbeitnehmer ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz, die für Arbeit im internationalen Verkehr an Bord eines Schiffes oder eines Luftfahrzeuges oder bei einem Transport auf der Strasse Lohn oder andere Vergütungen von einem Arbeitgeber mit Sitz oder Betriebsstätte im Kanton erhalten, unterliegen ohne Rücksicht auf ihre Staatsangehörigkeit der Quellensteuer.
+5 Voraussetzung für den Quellensteuerabzug auf dem Erwerbseinkommen ist eine unselbstständige Erwerbstätigkeit (Arbeitsvertrag, Verwaltungsratsmandat etc.).
 
-5 Voraussetzung für den Quellensteuerabzug auf dem Erwerbseinkommen ist eine unselbstständige Erwerbstätigkeit (Arbeitsvertrag; Verwaltungsratsmandat etc.).
+6 Der Arbeitsvertrag kann auch mündlich abgeschlossen sein.
 
-Der Arbeitsvertrag kann auch mündlich abgeschlossen sein.
+7 Handelt es sich um eine Nebenerwerbstätigkeit, so ist zu vermuten, dass es sich dabei um eine unselbstständige Erwerbstätigkeit handelt.
 
-Handelt es sich um eine Nebenerwerbstätigkeit, so ist zu vermuten, dass es sich dabei um eine unselbstständige Erwerbstätigkeit handelt.
-
-6 Die Quellensteuerpflicht beginnt (auch für Unmündige) stets mit Aufnahme der Erwerbstätigkeit.
+8 Die Quellensteuerpflicht beginnt (auch für Minderjährige) stets mit Aufnahme der Erwerbstätigkeit.
 
 # B. Objektive Steuerpflicht
 
 ## I. Erwerbseinkommen
 
-7 Steuerbar sind alle dem Arbeitnehmer oder einer Drittperson im Zusammenhang mit dem Arbeitsverhältnis ausgerichteten oder gutgeschriebenen Entschädigungen, insbesondere der ordentliche Arbeitslohn (Monatssalär, Stunden- bzw. Taglohn, Akkordentschädigungen, Lohn für Überzeit-, Nacht- und Extraarbeiten, Arbeitsprämien), sämtliche Lohnzulagen (Familien- und Kinderzulagen, Essens-, Orts- und Teuerungszulagen etc.), Provisionen, Gratifikationen, Dienstaltersgeschenke, Naturalleistungen (Kost und Logis, Wohnung, Geschäftsauto etc.), Trinkgelder, Pauschalspesen und Abgangsentschädigungen.
+9 Steuerbar sind alle der Arbeitnehmerin bzw. dem Arbeitnehmer oder einer Drittperson im Zusammenhang mit dem Arbeitsverhältnis ausgerichteten oder gutgeschriebenen Entschädigungen, insbesondere der ordentliche Arbeitslohn (Monatslohn, Stunden- bzw. Taglohn, Akkordentschädigungen, Lohn für Überzeit-, Nacht- und Extraarbeiten, Arbeitsprämien), sämtliche Lohnzulagen (Familienzulagen, Essens-, Orts- und Teuerungszulagen etc.), Provisionen, Gratifikationen, Dienstaltersgeschenke, Naturalleistungen (Kost und Logis, Wohnung, Geschäftsauto etc.), Trinkgelder, geldwerte Vorteile aus Mitarbeiterbeteiligungen, Pauschalspesen und Abgangsentschädigungen (§ 88 Abs. 2 StG).
 
-Bonuszahlungen, Provisionen etc., die ein Arbeitnehmer nach einer Wohnsitzverlegung in ein Land, mit dem die Schweiz ein Doppelbesteuerungsabkommen unterhält, erhält, sind ohne Rücksicht auf dessen Staatsangehörigkeit in dem Umfang steuerbar, in dem die Leistungen für in der Schweiz erbrachte Arbeitstätigkeit ausbezahlt werden.
+10 Bonuszahlungen, Provisionen, geldwerte Vorteile aus Mitarbeiterbeteiligungen etc., die eine Arbeitnehmerin oder ein Arbeitnehmer nach einer Wohnsitzverlegung ins Ausland erhält, sind in dem Umfang steuerbar, in dem die Leistungen für in der Schweiz erbrachte Tätigkeiten ausbezahlt werden.
 
-8 Leistungen des Arbeitgebers an Prämien für Kranken-, Unfall-, Vorsorge- und Hinterlassenenversicherung etc. sowie die Bezahlung der Quellensteuer (Nettolohnvereinbarung), die dieser an Stelle des Arbeitnehmers erbringt, sind Bestandteil des steuerbaren Bruttolohnes.
+11 Leistungen der Arbeitgebenden an Prämien für Kranken-, für Unfall-, für Alters- und Hinterlassenenversicherung (AHV) und für die berufliche Vorsorge etc., die diese anstelle der Arbeitnehmenden erbringen, sowie die Bezahlung der Quellensteuern (Nettolohnvereinbarung) bilden Bestandteile des steuerbaren Bruttolohnes.
 
-Handelt es sich um eine ausschliesslich oder überwiegend patronal finanzierte Vorsorgeeinrichtung, ist zwecks Ermittlung des quellensteuerpflichtigen Bruttoeinkommens die Dienstabteilung Quellensteuer des kantonalen Steueramtes zu konsultieren.
+12 Nicht der Quellensteuerpflicht unterliegen reglementarische Leistungen der Arbeitgebenden an rein patronal finanzierte Vorsorgeeinrichtungen sowie Beiträge der Arbeitgebenden an Kollektivkrankentaggeld- bzw. an Kollektiv-UVG-Zusatzversicherungen.
 
-9 Leistungen des Arbeitgebers für den Arbeitsweg (Wegentschädigungen) sowie für die Mehrkosten der Verpflegung an der ständigen Arbeitsstätte sind Bestandteil des steuerbaren Bruttolohnes. Vorbehalten bleibt die verbilligte Abgabe von Lunch-Checks.
+13 Leistungen der Arbeitgeberin bzw. des Arbeitgebers für den Arbeitsweg (Wegentschädigungen) sowie für die Mehrkosten der Verpflegung an der ständigen Arbeitsstätte sind Bestandteil des steuerbaren Bruttolohnes. Vorbehalten bleibt die verbilligte Abgabe von Lunch-Checks bis zu der von der AHV festgelegten Limite.
 
-10 Leistungen des Arbeitgebers für Ersatz von Reisespesen und von anderen besonderen Berufsauslagen sind nur insoweit nicht Bestandteil des steuerbaren Bruttolohnes, als ihnen echte Aufwendungen gegenüberstehen. Die Aufwendungen sind zu belegen. Vorbehalten bleiben Pauschalspesen, die aufgrund eines genehmigten Spesenreglementes ausbezahlt werden, das vom Kanton Zürich akzeptiert wird.
+14 Leistungen der Arbeitgeberin bzw. des Arbeitgebers für den Ersatz von Reisespesen und von anderen Berufsauslagen sind nur insoweit nicht Bestandteil des steuerbaren Bruttolohnes, als ihnen echte geschäftliche Aufwendungen gegenüberstehen. Die Belege zu diesen effektiven Spesenzahlungen sind aufzubewahren. Demgegenüber sind Pauschalspesen, soweit sich diese nicht auf ein genehmigtes Spesenreglement abstützen, quellensteuerpflichtig. Vorbehalten bleibt die Vergütung von besonderen Berufskosten von quellensteuerpflichtigen Arbeitnehmenden gemäss Expatriates-Verordnung[^4].
 
-11 Für die Bewertung von Naturalleistungen gelten in der Regel die Pauschalansätze der eidgenössischen Alters- und Hinterlassenenversicherung.
+15 Für die Bewertung von Naturalleistungen gelten in der Regel die Pauschalansätze der AHV.
 
-12 Steuerbar sind die Bruttoeinkünfte ohne jeden Abzug. Dies gilt insbesondere auch für Beiträge an die eidgenössische AHV/IV, ALV sowie für UVG- und BVG-Prämien.
+16 Steuerbar sind die Bruttoeinkünfte ohne jeden Abzug. Dies gilt insbesondere auch für Beiträge an die eidgenössische AHV/IV, ALV sowie für UVG- und BVG-Prämien.
 
-## II. Ersatzeinkommen
+## II. Ersatzeinkünfte
 
-13 Steuerbar sind alle Ersatzeinkünfte, die mit einer gegenwärtigen, allenfalls vorübergehend eingeschränkten oder unterbrochenen unselbstständigen Erwerbstätigkeit in Zusammenhang stehen. Steuerbar sind somit insbesondere Taggelder (IV, UV, ALV, KUVG etc.), Invaliditätsrenten (IV, UV, berufliche Vorsorge etc.) und Ersatzleistungen haftpflichtiger Dritter.
+17 Steuerbar sind alle Ersatzeinkünfte, die mit einer gegenwärtigen, allenfalls vorübergehend eingeschränkten oder unterbrochenen unselbstständigen Erwerbstätigkeit in Zusammenhang stehen (§ 88 Abs. 2 StG). Steuerbar sind somit insbesondere Taggelder (IV, UV, ALV, KUVG etc.), Invaliditätsrenten (IV, UV, berufliche Vorsorge etc.) und Ersatzleistungen haftpflichtiger Dritter.
 
-An der Quelle zu erfassende Ersatzeinkünfte sind zum Beispiel:
+An der Quelle zu erfassende Ersatzeinkünfte sind z. B.:
 
-- Leistungen des Arbeitgebers, die nicht unmittelbares Entgelt für geleistete Arbeit darstellen (z. B. Abgangsentschädigungen, Konkurrenzverbotsabfindungen etc.);
-- IV-Taggelder, IV-Renten und IV-Kapitalleistungen aus IV und beruflicher Vorsorge sowie gleichgestellter andern Vorsorgeformen;
-- Leistungen der Arbeitslosenversicherung;
-- UVG-Taggelder und UVG-Teilrenten sowie an deren Stelle tretende Kapitalleistungen;
+- Leistungen der Arbeitgebenden, die nicht unmittelbares Entgelt für geleistete Arbeit darstellen (z. B. Abgangsentschädigungen, Konkurrenzverbotsabfindungen etc.),
+- IV-Taggelder, IV-Renten und IV-Kapitalleistungen aus IV und beruflicher Vorsorge sowie gleichgestellter andern Vorsorgeformen,
+- Leistungen der Arbeitslosenversicherung,
+- UVG-Taggelder und UVG-Teilrenten sowie an deren Stelle tretende Kapitalleistungen,
 - Taggelder der Krankenkassen sowie Leistungen haftpflichtiger Dritter für Erwerbsausfall.
 
-14 Keine Ersatzeinkünfte und damit nicht im Quellensteuerverfahren, sondern im ordentlichen Einschätzungsverfahren zu besteuern, sind insbesondere:
+19 Keine Ersatzeinkünfte und damit nicht im Quellensteuerverfahren, sondern im ordentlichen Veranlagungsverfahren zu besteuern, sind insbesondere:
 
-- Renten der AHV;
-- Vollrenten und Integritätsentschädigungen aus UVG;
-- Alters- und Hinterlassenenleistungen aus 2. und 3. Säule a;
+- Renten der AHV,
+- Hilflosenentschädigungen aus AHV, IV, UVG,
+- Vollrenten und Integritätsentschädigungen aus UVG,
+- Alters- und Hinterlassenenleistungen aus 2. und 3. Säule a,
+- Ordentliche und ausserordentliche Ergänzungsleistungen zur AHV, IV,
 - Freizügigkeitsleistungen (Barauszahlungen) aus 2. und 3. Säule a.
 
 # C. Steuerberechnung
 
 ## I. Tarife
 
-15 Die Quellensteuern auf dem Erwerbs- und Ersatzeinkommen werden aufgrund folgender Monatstarife erhoben:
+20 Die Quellensteuern auf den Erwerbs- und Ersatzeinkünften werden aufgrund folgender Monatstarife erhoben (§ 1 der Verordnung der Finanzdirektion über die Tarife für quellensteuerpflichtige Arbeitnehmerinnen und Arbeitnehmer[^5]):
 
-| Tarif A | für alleinstehende Steuerpflichtige (ledige, tatsächlich oder rechtlich getrennt lebende, geschiedene und verwitwete Steuerpflichtige). |
+| Tarif A | für alleinstehende Steuerpflichtige (ledige, getrennt lebende, geschiedene und verwitwete Steuerpflichtige), die nicht mit Kindern im gleichen Haushalt zusammenleben, |
 |---|---|
-| Tarif B | für verheiratete, in rechtlich und tatsächlich ungetrennter Ehe lebende Alleinverdiener sowie verwitwete, tatsächlich oder rechtlich getrennt lebende, geschiedene und ledige Steuerpflichtige, die mit Kindern zusammenleben. |
-| Tarif C | für verheiratete, in rechtlich und tatsächlich ungetrennter Ehe lebende Ehegatten, die beide hauptberuflich erwerbstätig sind. |
-| Tarif D | für im Nebenerwerb tätige Steuerpflichtige. |
-| Tarif G | für Grenzgänger. |
+| Tarif B | für in rechtlich und tatsächlich ungetrennter Ehe lebende Ehegatten \* , bei welchen nur eine Ehegatte erwerbstätig ist, |
+| Tarif C | für in rechtlich und tatsächlich ungetrennter Ehe lebende Ehegatten \* , bei welchen beide Ehegatten \* erwerbstätig sind, und zwar auch dann, wenn diese Erwerbseinkünfte ergänzend ordentlich veranlagt werden, |
+| Tarif D | für Personen mit Nebenerwerbseinkommen und für Personen mit Ersatzeinkünften, |
+| Tarif E | für Personen mit Einkünften, die im vereinfachten Abrechnungsverfahren besteuert werden (§ 37 a StG), |
+| Tarif H | für alleinstehende Steuerpflichtige (ledige, getrennt lebende, geschiedene und verwitwete Steuerpflichtige), die mit Kindern im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten, |
+
+\* Gilt auch für Personen, die in einer eingetragenen Partnerschaft leben.
+
+| Tarif L | für Grenzgängerinnen und Grenzgänger nach dem Abkommen vom 11. August 1971 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen (DBA-D)<sup>[^6]</sup>, welche die Voraussetzungen für eine Einstufung zum Tarif A erfüllen würden, |
+|---|---|
+| Tarif M | für Grenzgängerinnen und Grenzgänger nach dem DBA-D, welche die Voraussetzungen für eine Einstufung zum Tarif B erfüllen würden, |
+| Tarif N | für Grenzgängerinnen und Grenzgänger nach dem DBA-D, welche die Voraussetzungen für eine Einstufung zum Tarif C erfüllen würden, |
+| Tarif O | für Grenzgängerinnen und Grenzgänger nach dem DBA-D, welche die Voraussetzungen für eine Einstufung zum Tarif D erfüllen würden, |
+| Tarif P | für Grenzgängerinnen und Grenzgänger nach dem DBA-D, welche die Voraussetzungen für eine Einstufung zum Tarif H erfüllen würden. |
 
 ## II. Anwendung der Tarife
 
-### 1. Allgemeines
+### 1. Doppelverdienertarif C
 
-16 Für die Quellensteuerpflichtigen gilt die Weisung der Finanzdirektion über Sozialabzüge und Steuertarife analog. Grundsätzlich gelangen folgende Tarife zur Anwendung:
+21 Der Doppelverdienertarif (Tarif C) gelangt zur Anwendung, wenn beide Ehegatten unselbstständig erwerbstätig sind. Es kann sich dabei sowohl um Haupt- wie auch um Nebenerwerbseinkommen handeln.
 
-| Steuerpflichtige | **Steuertarif** |  |  |
-|---|---|---|---|
-|  | A | B | **C** **D** |
-| Ledige, getrennt lebende, geschiedene oder verwitwete Steuerpflichtige sowie verheiratete Doppelverdiener mit einem im Ausland wohnhaften Ehegatten | A 0 \* + Stufen für Kinder |  | \*\* |
-| Verheiratete, in rechtlich und tatsächlich ungetrennter Ehe lebende Alleinverdiener |  | B 0 \* + Stufen für Kinder | \*\* |
-| Ledige, getrennt lebende, geschiedene oder verwitwete Steuerpflichtige, die mit Kindern zusammenleben |  | B 0 \* + Stufen für minderjährige Kinder | \*\* |
-| Verheiratete, in ungetrennter Ehe lebende Doppelverdiener: – Ehemann – Ehefrau |  |  | C 0\*<br>+ Stufen<br>für Kinder<br>C\*<br>\*\*<br>\*\* |
+22 Der Tarif C gelangt auch zur Anwendung, wenn das Erwerbseinkommen eines Ehegatten der Quellensteuer unterliegt, während das Erwerbseinkommen des anderen Ehegatten im ordentlichen Verfahren besteuert wird.
 
-*für Ersatzeinkünfte. (vgl. RZ 31).*
+23 Der Tarif C entfällt auf Begehren einer Arbeitnehmerin bzw. eines Arbeitnehmers bei einem Unterbruch in der Erwerbstätigkeit eines der Ehegatten von mindestens vier Monaten. Das zuständige Gemeindesteueramt hat eine entsprechende neue Tarifeinstufung zu eröffnen.
 
-\* sofern es sich um eine hauptberufliche Erwerbstätigkeit handelt sowie (im Allgemeinen) für
+24 Die Vorschriften zum Tarif C gelten auch für unselbstständig erwerbstätige Personen, die in einer eingetragenen Partnerschaft leben.
 
-\*\* sofern es sich um einen Nebenerwerb handelt sowie für gewisse Ersatzeinkünfte (vgl. RZ 31).
+### 2. Nebenerwerbstarif (Tarif D)
 
-17 Der anwendbare Tarif wird vom zuständigen Gemeindesteueramt mitgeteilt. Zuständig ist die Gemeinde, in welcher der Arbeitnehmer Wohnsitz oder Aufenthalt hat. Bei Arbeitnehmern ohne Wohnsitz oder Aufenthalt in der Schweiz ist die Gemeinde zuständig, in welcher der Arbeitgeber bzw. Versicherer Sitz oder Betriebsstätte hat.
+25 Der Tarif D ist anwendbar für Nebenerwerbstätigkeiten und für Ersatzeinkünfte, die von Versicherern zusätzlich zum Erwerbseinkommen oder nicht nach Massgabe des versicherten Verdienstes ausbezahlt werden (vgl. Merkblatt des kantonalen Steueramtes über die Quellenbesteuerung von Ersatzeinkünften für ausländische Arbeitnehmer). Der Steuersatz beträgt 10% der steuerbaren Bruttoeinkünfte (§ 5 der Verordnung der Finanzdirektion über die Tarife für quellensteuerpflichtige Arbeitnehmerinnen und Arbeitnehmer[^5]).
 
-18 Die Tarifmitteilung erfolgt grundsätzlich ohne Berücksichtigung der Kinderabzüge (ausgenommen Tarifmitteilungen an die Arbeitslosenkassen), enthält jedoch den Hinweis, dass diese vom Arbeitgeber gemäss Kinderzulageordnung zu berücksichtigen sind.
+26 Als Nebenerwerb gelten sämtliche Erwerbstätigkeiten, welche eine quellensteuerpflichtige Arbeitnehmerin bzw. ein quellensteuerpflichtiger Arbeitnehmer neben der Haupterwerbstätigkeit ausübt. Als Haupterwerb gilt die Tätigkeit, bei welcher das grösste Bruttomonatseinkommen erzielt wird.
 
-19 Vorbehalten bleiben Arbeitnehmer, die Abzüge für ihre minderjährigen Kinder, für die keine Kinderzulagen ausbezahlt werden, bzw. für ihre volljährigen Kinder oder für von ihnen unterstützte Personen geltend machen. In diesen Fällen ist in der Mitteilung des zuständigen Gemeindesteueramtes auf die Anzahl der bewilligten Abzüge speziell hinzuweisen (vgl. RZ 45).
+### 3. Quellensteuertarif für Personen mit Einkünften, die über das vereinfachte Abrechnungsverfahren besteuert werden (Tarif E)
 
-20 Fehlt eine Mitteilung des Gemeindesteueramtes zum Zeitpunkt der ersten Lohnzahlung, bestimmt der Arbeitgeber bzw. Versicherer den anwendbaren Tarif aufgrund der von ihm kontrollierten Angaben des Arbeitnehmers und die anwendbare Tarifstufe aufgrund der ausbezahlten Kinderzulagen.
+27 Arbeitnehmende, deren Lohneinkünfte (kleinere Arbeitsentgelte) im Rahmen des vereinfachten Abrechnungsverfahrens besteuert werden, sind nach dem Tarif E quellensteuerpflichtig (§ 37 a StG). Dieser Quellensteuerpflicht können auch Arbeitnehmende unterliegen, die grundsätzlich im ordentlichen Veranlagungsverfahren besteuert werden. Der Steuersatz beträgt 5% der steuerbaren Bruttoeinkünfte (§ 7 der Verordnung der Finanzdirektion über die Tarife für quellensteuerpflichtige Arbeitnehmerinnen und Arbeitnehmer[^5]). Das Verfahren richtet sich nach § 37 a StG sowie nach Art. 17 a–17 d QStV[^7].
 
-21 Weist sich der Arbeitnehmer über seine persönlichen Verhältnisse nicht zuverlässig aus, wendet der Arbeitgeber bzw. Versicherer nachstehende Tarife an:
+### 4. Tarife für deutsche Grenzgängerinnen und Grenzgänger (Tarife L, M, N, O und P)
 
-- für ledige sowie für Arbeitnehmer mit unbestimmtem Zivilstand den Tarif A 0 mit Kirchensteuer;
-- für verheiratete weibliche Arbeitnehmer den Tarif C mit Kirchensteuer;
-- für verheiratete männliche Arbeitnehmer den Tarif C 0 mit Kirchensteuer.
+28 Die Tarife L, M, N, O und P für deutsche Grenzgängerinnen bzw. Grenzgänger gelangen ohne Rücksicht auf die Staatsangehörigkeit zur Anwendung für Arbeitnehmende, die in Deutschland ansässig sind, ihren Arbeitsort im Kanton haben und in der Regel täglich an ihren deutschen Wohnort zurückkehren. Für die Tarife L, M, N, O und P beträgt der Steuersatz je fix 4,5% der steuerbaren Bruttoeinkünfte (§ 6 der Verordnung der Finanzdirektion über die Tarife für quellensteuerpflichtige Arbeitnehmerinnen und Arbeitnehmer[^5]).
 
-22 Kann aufgrund der Umstände davon ausgegangen werden, dass ein verheirateter Arbeitnehmer allein für den Unterhalt der Familie aufkommt, wird er nach Tarif B besteuert. Dies gilt auch, wenn der andere Ehegatte eine Nebenerwerbstätigkeit ausübt.
+29 Bedingung für die Anwendung der (reduzierten) Grenzgängertarife ist, dass der Arbeitgeberin bzw. dem Arbeitgeber pro Kalenderjahr eine (von dieser bzw. diesem aufzubewahrende) Ansässigkeitsbescheinigung der deutschen Finanzbehörden auf dem amtlichen Formular (Gre-1 bzw. Gre-2) vorgelegt wird. Wird diese Bescheinigung nicht beigebracht, sind die ordentlichen Quellensteuertarife (Tarife A, B, C, D, E und H) anzuwenden.
 
-23 Für den Steuerabzug massgebend sind die Verhältnisse im Zeitpunkt der Auszahlung bzw. allenfalls Überweisung, Gutschrift oder Verrechnung der steuerbaren Leistung. Änderungen des Zivilstandes, der Anzahl Kinder- oder Unterstützungsabzüge sowie Aufnahme oder Aufgabe der Erwerbstätigkeit durch den Ehegatten (vgl. RZ 28 und 48) werden ab Beginn des folgenden Monats berücksichtigt.
+30 Grenzgängerinnen bzw. Grenzgänger, die während mehr als 60 Tagen im Jahr aus beruflichen bedingten Gründen verhindert sind, an ihren Wohnsitz in Deutschland zurückzukehren, sind nach den ordentlichen Quellensteuertarifen (Tarife A B, C, D, E und H) zu besteuern. Diese beruflich bedingten Nichtrückkehrtage sind mittels offiziellen Formulars (Gre-3) zu belegen und das Formular ist dem kantonalen Steueramt einzureichen. Das kantonale Steueramt erstellt in Anwendung des massgebenden Tarifs eine Neuberechnung und es werden zu wenig bzw. zu viel abgerechnete Quellensteuern nachgefordert bzw. zurückerstattet.
 
-24 Bei Heirat zweier quellensteuerpflichtiger Ehegatten erfolgt die Tarifänderung ab Beginn des auf die Heirat folgenden Monats.
+### 5. Verfahren zur Tarifeinstufung
 
-25 Streitigkeiten über den anwendbaren Tarif oder die anwendbare Tarifstufe sind durch den Arbeitgeber bzw. Versicherer oder den Arbeitnehmer umgehend, spätestens aber bis Ende März des Folgejahres, dem zuständigen Gemeindesteueramt zur Überprüfung zu unterbreiten.
+31 Der anwendbare Tarif wird vom zuständigen Gemeindesteueramt mitgeteilt (§ 17 QVO I). Zuständig für die Tarifeinstufung ist die Gemeinde, in welcher die Arbeitnehmerin bzw. der Arbeitnehmer den steuerrechtlichen Wohnsitz oder Aufenthalt hat. Bei Arbeitnehmenden ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz ist in der Regel die Gemeinde zuständig, in welcher die Arbeitgeberin bzw. der Arbeitgeber oder der Versicherer Sitz oder Betriebsstätte hat (§ 23 QVO I).
 
-### 2. Doppelverdienertarif (Tarif C)
+32 Die Tarifmitteilung erfolgt grundsätzlich ohne Berücksichtigung der Kinderabzüge (ausgenommen Tarifmitteilungen an die Arbeitslosenkassen), enthält jedoch den Hinweis, dass diese von den Arbeitgebenden gemäss den Familienzulagen, die nach dem Bundesgesetz über die Familienzulagen[^8]
 
-26 Der Doppelverdienertarif (Tarif C) gelangt zur Anwendung, wenn beide Ehegatten in der Schweiz hauptberuflich erwerbstätig sind. Dabei ist die Ehefrau nach Tarifstufe C und der Ehemann nach Tarifstufe C 0 (zuzüglich weiterer Tarifstufen) zu besteuern. Grundsätzlich werden alleine beim Ehemann Tarifstufen für Unterhalts- und Unterstützungsleistungen berücksichtigt.
+ausgerichtet werden, zu berücksichtigen sind.
 
-27 Der Tarif C gelangt auch zur Anwendung, wenn das Erwerbseinkommen eines Ehegatten der Quellensteuer unterliegt, während das hauptberufliche Erwerbseinkommen des anderen Ehegatten (u. a. infolge Salarierung aus dem Ausland) im ordentlichen Verfahren besteuert wird.
+33 Auf Gesuch von quellensteuerpflichtigen Arbeitnehmenden, die nach den Tarifen A, B, C und H quellensteuerpflichtig sind und die Unterhaltsbeiträge leisten, kann das zuständige Gemeindesteueramt zur Milderung von Härtefällen bei der Anwendung der Tarife Kinderabzüge bis höchstens zur Höhe der Unterhaltsbeiträge bewilligen. Dieses Gesuch ist spätestens bis Ende März des Folgejahres einzureichen (§ 24 QVO I). Wurden Unterhaltsbeiträge bei der Anwendung der Tarife berücksichtigt, so wird im Folgejahr die effektive Steuerschuld
 
-28 Der Tarif C entfällt auf Begehren eines Arbeitnehmers bei einem Unterbruch in der Erwerbstätigkeit eines der Ehegatten von mindestens vier Monaten.
+von quellensteuerpflichtigen Arbeitnehmenden mit den Tarifen B, C und H vom kantonalen Steueramt von Amtes wegen neu berechnet.
 
-29 Voraussetzung für eine von den vorstehenden Grundsätzen abweichende Anwendung oder für den Wegfall des Tarifes C ist in jedem Fall eine Mitteilung des Steueramtes der zuständigen Gemeinde.
+34 Sind bei den Tarifeinstufungen Unterhaltsleistungen berücksichtigt worden, so hat das zuständige Gemeindesteueramt nach spätestens zwei Jahren zu überprüfen, ob die notwendigen Voraussetzungen noch erfüllt sind. Ungeachtet dessen sind die quellensteuerpflichtigen Arbeitnehmenden sowie die Arbeitgebenden und die Versicherer verpflichtet, die ihnen bekannten Änderungen in den für die Tarifeinstufung massgebenden Verhältnissen umgehend dem kantonalen Steueramt zu melden.
 
-### 3. Nebenerwerbstarif (Tarif D)
+35 Für die Berechnung der Quellensteuer von Arbeitnehmenden, die mehr als fünf Kinderabzüge oder Unterhaltszahlungen in der Höhe von mehr als fünf Kinderabzügen nachweisen, können beim kantonalen Steueramt entsprechende Zusatztariftabellen bestellt werden.
 
-30 Die Anwendung des Nebenerwerbstarifs von 10% (inkl. Bundessteuer) setzt stets voraus, dass der Arbeitnehmer oder dessen Ehegatte bei einem andern Arbeitgeber eine Haupterwerbstätigkeit (A-, B- oder C-Tarif) ausübt. In der Regel kann davon ausgegangen werden, dass eine Nebenerwerbstätigkeit vorliegt, wenn die wöchentliche Arbeitszeit weniger als 15 Stunden und (kumulativ) das monatliche Bruttoeinkommen weniger als Fr. 2000 betragen.
+36 Für den Quellensteuerabzug massgebend sind die Verhältnisse im Zeitpunkt der Auszahlung bzw. allenfalls Überweisung, Gutschrift oder Verrechnung der steuerbaren Leistung. Änderungen des Zivilstandes, der Anzahl Kinderabzüge sowie die Aufnahme oder Aufgabe der Erwerbstätigkeit des andern Ehegatten werden erst bei der Quellenbesteuerung des folgenden Monats entsprechend berücksichtigt.
 
-31 Der Nebenerwerbstarif von 10% (inkl. Bundessteuer) gelangt bei Ersatzeinkünften zur Anwendung, wenn der Versicherer diese nicht nach Massgabe des versicherten Verdienstes an den Versicherten ausrichtet oder diese neben ein allfälliges Erwerbseinkommen treten können.
+37 Bei Heirat zweier quellensteuerpflichtiger Arbeitnehmenden erfolgt die Tarifänderung ab Beginn des auf die Heirat folgenden Monats. Dies gilt entsprechend bei eingetragenen Partnerschaften.
 
-### 4. Grenzgängertarif (Tarif G)
+38 Fehlt eine Tarifeinstufung des Gemeindesteueramtes zum Zeitpunkt der ersten Lohnzahlung, bestimmt die Arbeitgeberin bzw. der Arbeitgeber oder der Versicherer den anwendbaren Tarif aufgrund der kontrollierten Angaben der Arbeitnehmerin bzw. des Arbeitnehmers und die anwendbare Tarifstufe aufgrund der ausbezahlten Familienzulagen.
 
-32 Der Grenzgängertarif gelangt ohne Rücksicht auf die Staatsangehörigkeit zur Anwendung für Arbeitnehmer, die in Deutschland wohnen, ihren Arbeitsort im Kanton Zürich haben und regelmässig an ihren deutschen Wohnort zurückkehren. Er beträgt 4,5% der steuerbaren Jahreseinkünfte.
+39 Weist sich die Arbeitnehmerin bzw. der Arbeitnehmer über die persönlichen Verhältnisse nicht zuverlässig aus, wendet die Arbeitgeberin bzw. der Arbeitgeber oder der Versicherer nachstehende Tarife an:
 
-Bedingung für die Anwendung des (reduzierten) Grenzgängertarifes ist, dass dem Arbeitgeber pro Kalenderjahr eine (von diesem aufzubewahrende) Ansässigkeitsbescheinigung der deutschen Finanzbehörden auf dem amtlichen Formular (Gre-1 bzw. Gre-2) vorgelegt wird. Wird diese Bescheinigung nicht eingereicht, ist der ordentliche Quellensteuertarif (Tarif A oder B) anzuwenden.
+- für Ledige sowie für Arbeitnehmende mit unbestimmtem Zivilstand den Tarif A0 mit Kirchensteuer,
+- für verheiratete Arbeitnehmende den Tarif C0 mit Kirchensteuer, Es sind keine Kinderabzüge zu gewähren.
 
-33 Grenzgänger, die während mehr als 60 Tagen im Jahr aus beruflichen Gründen verhindert sind, an ihren Wohnsitz in Deutschland zurückzukehren, werden nach dem ordentlichen Quellensteuertarif (Tarif A oder B) besteuert.
+40 Beanstandungen zur mitgeteilten Tarifeinstufung oder zur gewährten Tarifstufe sind durch die Arbeitgeberin bzw. den Arbeitgeber, den Versicherer oder die Arbeitnehmerin bzw. den Arbeitnehmer umgehend, spätestens aber bis Ende März des Folgejahres, dem zuständigen Gemeindesteueramt zur Überprüfung zu unterbreiten (§ 24 QVO I).
 
-Bedingung für eine ausschliessliche Besteuerung des gesamten Erwerbseinkommens im Kanton ist die Bescheinigung des Arbeitgebers auf dem offiziellen Formular (Gre-3) über die Anzahl der Tage, an denen der Grenzgänger aus beruflichen Gründen verhindert ist, an seinen deutschen Wohnsitz zurückzukehren. Dieses Formular ist zusammen mit einer Aufstellung über die Tage der Nichtrückkehr vom Arbeitgeber dem kantonalen Steueramt, Dienstabteilung Quellensteuer, Bändliweg 21, 8090 Zürich-Altstetten, einzureichen.
+41 Änderungen in der Tarifeinstufung sind mittels neuer Mitteilung durch das zuständige Gemeindesteueramt (§ 24 QVO I) oder durch das kantonale Steueramt (§ 25 QVO I) zu eröffnen.
 
 ## III. Berechnung des Quellensteuerabzuges
 
 ### 1. Erwerbseinkommen
 
-34 Für die Berechnung des Steuerabzuges ist der monatliche Bruttolohn massgebend.
+42 Für die Berechnung des Steuerabzuges ist der monatliche Bruttolohn massgebend.
 
-35 Zulagen und Nebenbezüge, wie Akkord-, Überzeit-, Ferien- und Feiertagsentschädigungen, Teuerungszulagen, Kranken- und Unfallgelder, Kinderzulagen und Trinkgelder sind in dem Monat zu berücksichtigen, in welchem die Auszahlung, Überweisung oder Verrechnung erfolgt.
+43 Zulagen und Nebenbezüge, wie Akkord-, Überzeit-, Ferien- und Feiertagsentschädigungen, Teuerungszulagen, Kranken- und Unfallgelder, Familienzulagen und Trinkgelder sind in dem Monat zu berücksichtigen, in welchem die Auszahlung, Überweisung oder Verrechnung erfolgt.
 
-36 Gratifikationen, Treueprämien, 13. Monatslohn und ähnliche Leistungen sind für die Berechnung des Quellensteuerabzuges im Zeitpunkt der effektiven Auszahlung, Überweisung oder Verrechnung mit dem Bruttolohn des entsprechenden Monats zusammenzuzählen.
+44 Gratifikationen, Treueprämien, 13. Monatslohn, geldwerte Vorteile aus Mitarbeiterbeteiligungen und ähnliche Leistungen sind für die Berechnung des Quellensteuerabzuges im Zeitpunkt der effektiven Auszahlung, Überweisung oder Verrechnung mit dem Bruttolohn des entsprechenden Monats zusammenzuzählen.
 
-37 Wird das Arbeitsverhältnis beendet, sind Zahlungen, die bereits mit der Beendigung fällig geworden sind, dem Arbeitnehmer aber erst später geleistet werden, z. B. nachträglich ausbezahlte Ferienentschädigungen, mit dem Bruttolohn des letzten Arbeitsmonats zusammenzuzählen, und es ist auf diesem Total der Quellensteuerabzug zu berechnen. Demgegenüber ist bei Zahlungen, die erst nach Beendigung des Arbeitsverhältnisses fällig werden, z. B. bei nachträglich festgesetzten Bonuszahlungen, der Quellensteuerabzug wie bei einem (zusätzlichen) Monatslohn zu berechnen.
+45 Wird das Arbeitsverhältnis beendet, sind Zahlungen, die bereits mit der Beendigung fällig geworden sind, dem Arbeitnehmenden aber erst später geleistet werden, z. B. nachträglich ausbezahlte Ferienentschädigungen, mit dem Bruttolohn des letzten Arbeitsmonats zusammenzuzählen, und es ist auf diesem Total der Quellensteuerabzug zu berechnen. Demgegenüber ist bei Zahlungen, die erst nach Beendigung des Arbeitsverhältnisses fällig werden, z. B. bei nachträglich festgesetzten Bonuszahlungen, der Quellensteuerabzug wie bei einem (zusätzlichen) Monatslohn zu berechnen.
 
-38 Bei Ein- und Austritt aus dem Arbeitsverhältnis im Verlauf eines Monats bzw. bei vom Monatslohn abweichenden Lohnperioden ist die Quellensteuer anteilsmässig vom Bruttolohn eines vollen Monats zu berechnen.
+46 Bei Ein- und Austritt aus dem Arbeitsverhältnis im Verlauf eines Monats bzw. bei vom Monatslohn abweichenden Lohnperioden ist die Quellensteuer anteilsmässig vom Bruttolohn eines vollen Monats zu berechnen.
 
-Bei im Ausland wohnhaften Arbeitnehmern, die (in der Regel aufgrund einer Kurzaufenthaltsbewilligung) pro Monat jeweils nur tageweise für einen zürcherischen Arbeitgeber arbeiten, ist ebenfalls in einem ersten Schritt der massgebende Quellensteuer-Monatslohn zu ermitteln, indem die pro Tag erzielten Bruttoeinkünfte auf einen Monat (jeweils 20 Arbeitstage) hochgerechnet werden. Der nach Massgabe des so berechneten Monatslohnes und des anwendbaren Tarifs ermittelte Prozentsatz ist für die monatlichen Salärzahlungen zur Anwendung zu bringen.
+47 Bei im Ausland wohnhaften Arbeitnehmenden, die (in der Regel aufgrund einer Kurzaufenthaltsbewilligung) pro Monat jeweils nur tageweise für eine Arbeitgeberin bzw. einen Arbeitgeber mit Sitz oder Betriebsstätte im Kanton arbeiten, ist ebenfalls in einem ersten Schritt der satzbestimmende Bruttomonatslohn zu ermitteln, indem die pro Tag erzielten Bruttoeinkünfte auf einen Monat (jeweils 20 Arbeitstage) hochgerechnet werden. Der gestützt auf diesen satzbestimmenden Bruttomonatslohn und den anwendbaren Tarif ermittelte Prozentsatz ist auf der monatlichen Bruttolohnzahlung zur Anwendung zu bringen.
 
-39 Bei Stundenlohn ist bei Ein- und Austritt aus dem Arbeitsverhältnis im Verlauf eines Monats der Stundenansatz mit der massgebenden Monatsstundenzahl (180) zu multiplizieren, um den vollen Monatslohn zu ermitteln.
+48 Bei Ein- und Austritten im Verlauf eines Monats von Arbeitnehmenden, die im Stundenlohn angestellt sind, hat die Hochrechnung auf den satzbestimmenden Bruttomonatslohn nach dem Verhältnis der effektiv geleisteten Arbeitsstunden zu 180 Arbeitsstunden pro Monat zu erfolgen.
 
-40 Bei Zweiwochenlohn ist der massgebende Prozentsatz der Tariftabelle zu entnehmen, indem das Zweiwochen-Bruttoeinkommen durch die Anzahl Tage der Lohnperiode (14) dividiert und mit der für den Monatstarif massgebenden Anzahl Tage (30) multipliziert wird.
+49 Werden die Lohnzahlungen wöchentlich ausgerichtet, hat vorab eine Satzkorrektur mittels Hochrechnung auf 180 Stunden zu erfolgen. Diese Satzkorrektur kann nachträglich rückgängig gemacht werden, sofern in jeder Woche im entsprechenden Monat Lohnzahlungen vorgenommen werden. Unter diesen Umständen bildet die Summe der wöchentlichen Lohnzahlungen innerhalb eines Monats den massgebenden steuerpflichtigen Bruttolohn.
 
-### 2. Ersatzeinkommen
+### 2. Ersatzeinkünfte
 
-41 Auf Ersatzeinkommen (Taggelder etc.), welches der Arbeitgeber ausbezahlt, wird der Quellensteuerabzug berechnet, indem die Ersatzeinkünfte und allfälliges übriges Erwerbseinkommen zusammengezählt werden und der massgebende Tarif in Anwendung gebracht wird. Wird das Ersatzeinkommen rückwirkend für mehrere Monate ausbezahlt, ist zur Berechnung des Quellensteuerabzuges dieser Betrag auf die Anzahl Monate anteilsmässig aufzuteilen.
+50 Auf Ersatzeinkünften (Taggeldern etc.), welche die Arbeitgeberin bzw. der Arbeitgeber ausbezahlt, wird der Quellensteuerabzug berechnet, indem die Ersatzeinkünfte und allfälliges übriges Erwerbseinkommen zusammengezählt werden und der massgebende Tarif in Anwendung gebracht wird. Werden die Ersatzeinkünfte rückwirkend für mehrere Monate ausbezahlt, so sind diese Ersatzeinkünfte zusammen mit der Lohnzahlung im entsprechenden Monat quellensteuerpflichtig. Der Steuersatz ergibt sich dabei aus der Summe der auf einen Monat umgerechneten Ersatzeinkünfte und der Lohnzahlung im entsprechenden Monat.
 
-42 Auf Ersatzeinkommen (v. a. Arbeitslosentaggelder), welches der Versicherer direkt dem Versicherten ausrichtet, ist der Quellensteuerabzug gemäss dem für die Besteuerung des Arbeitseinkommens massgebenden Quellensteuertarif vorzunehmen.
+51 Auf Ersatzeinkünften (vor allem Arbeitslosentaggeldern), welche der Versicherer direkt der versicherten Person ausrichtet, ist der Quellensteuerabzug gemäss dem für die Besteuerung des Arbeitseinkommens massgebenden Quellensteuertarif vorzunehmen.
 
-43 Vorbehalten bleibt die Quellenbesteuerung von Ersatzeinkommen, welches der Versicherer nicht nach Massgabe des versicherten Verdienstes ausrichtet oder das neben ein allfälliges Erwerbseinkommen treten kann; dieses wird nach dem Tarif für Nebenerwerb (Tarif D) besteuert (vgl. RZ 31).
+52 Richtet dagegen der Versicherer Ersatzeinkünfte aus, die nicht nach Massgabe des versicherten Verdienstes ermittelt werden, oder werden daneben noch Erwerbseinkünfte erzielt, so sind diese Ersatzeinkünfte zum Tarif D zu besteuern (vgl. Rz 25).
 
-44 Kapitalabfindungen für wiederkehrende Leistungen werden unter Berücksichtigung der übrigen Einkünfte zu dem Quellensteuersatz berechnet, der sich ergäbe, wenn an Stelle der einmaligen Leistung eine entsprechende jährliche Leistung ausgerichtet würde. Die Berechnung obliegt dem kantonalen Steueramt, Dienstabteilung Quellensteuer.
+53 Kapitalabfindungen für wiederkehrende Leistungen werden unter Berücksichtigung der übrigen Einkünfte zu dem Quellensteuersatz berechnet, der sich ergäbe, wenn anstelle der einmaligen Leistung eine entsprechende monatliche Leistung ausgerichtet würde (§ 36 StG).
 
-## IV. Tarifkorrekturen
+## IV. Anträge auf Neuveranlagung
 
-45 Werden Ehegatten- oder Kinderalimente bzw. Unterhalts- oder Unterstützungsleistungen für Kinder, für die keine Kinderzulage mehr ausbezahlt wird, oder welche das 18. Altersjahr zurückgelegt haben und sich noch in der beruflichen Ausbildung befinden, oder für erwerbsunfähige oder beschränkt erwerbsfähige Personen geltend gemacht, hat der Arbeitnehmer oder Arbeitgeber bzw. Versicherer unter Beilage der entsprechenden Unterlagen (Scheidungsurteil, Zahlungsbelege etc.) eine Mitteilung des Steueramtes der zuständigen Gemeinde über die anwendbare Tarifstufe bis spätestens Ende März des Folgejahres einzuholen. Die Tarifeinstufung kann auch direkt durch das kantonale Steueramt verfügt werden.
+54 Quellensteuerpflichtige Arbeitnehmende mit steuerrechtlichem Wohnsitz oder Aufenthalt im Kanton können aus folgenden Gründen bis Ende März des Folgejahres beim kantonalen Steueramt eine Neuveranlagung ihrer Quellensteuer beantragen (§ 144 StG):
 
-46 Tarifeinstufungen für Unterhalts- oder Unterstützungsleistungen sind vom zuständigen Gemeindesteueramt für höchstens zwei Jahre mitzuteilen. Bedingung für die Gewährung einer zusätzlichen Tarifstufe ist der Nachweis über entsprechende Leistungen. Nach Ablauf dieser Dauer ist erneut zu prüfen, ob die notwendigen Voraussetzungen noch erfüllt sind.
+- Berücksichtigung der effektiven Beiträge von in den Quellensteuertarifen pauschal eingerechneten Abzügen,
+- Berücksichtigung der weiteren, in den Quellensteuertarifen nicht eingerechneten Abzüge gemäss §§ 31, 32, 34 StG.
 
-47 Weist ein Arbeitnehmer Unterhalts- oder Unterstützungsleistungen gegenüber mehr als fünf bzw. vier (C-Tarif) Personen nach, können beim kantonalen Steueramt, Dienstabteilung Quellensteuer, entsprechende Zusatztariftabellen bestellt werden.
+55 Ist die Arbeitnehmerin bzw. der Arbeitnehmer mit dem Überprüfungsentscheid des Gemeindesteueramtes zur Tarifeinstufung nicht einverstanden, so kann bis Ende März des Folgejahres bzw. innert 30 Tagen nach Zustellung des Überprüfungsentscheids eine Neuveranlagung beantragt werden (§ 25 QVO I).
 
-48 Begehren um Mitteilung eines anderen Tarifs oder einer anderen Tarifstufe, insbesondere bei Arbeitsaufgabe oder vorübergehendem Unterbruch von mehr als vier Monaten Dauer in der Erwerbstätigkeit eines der beiden Ehegatten, sowie Tarifkorrekturen sind vom Arbeitnehmer oder Arbeitgeber bzw. Versicherer beim Steueramt der zuständigen Gemeinde bis Ende März des Folgejahres einzureichen. Im Säumnisfall geht der Arbeitnehmer eines allfälligen Anspruches auf Rückerstattung verlustig.
+56 Die vorgenannten Gründe für eine Neuveranlagung der Quellensteuer können auch quellensteuerpflichtige Arbeitnehmende ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz bis Ende März des Folgejahres geltend machen. Die Abzüge werden bei der Quellenbesteuerung aber nur insoweit gewährt, als diese in Anwendung der internationalen Ausscheidungsregeln überhaupt steuermindernd zu berücksichtigen sind. Vom Ansässigkeitsstaat allenfalls bereits gewährte Steuervergünstigungen sind zu verrechnen.
 
-49 Werden Kinderbetreuungskosten, Schuldzinsen, nicht im Tarif enthaltene Weiterbildungskosten oder Beiträge an anerkannte Formen der gebundenen Selbstvorsorge (3. Säule a) geltend gemacht, oder wird, wenn ein ausserkantonaler Arbeitgeber den Tarif seines Sitzkantons angewandt hat, eine Neuberechnung der Quellensteuern gemäss den zürcherischen Quellensteuertarifen beantragt, kann der Arbeitnehmer oder Arbeitgeber bzw. Versicherer unter Beilage der entsprechenden Unterlagen (z. B. Zinsbescheinigung der Bank etc.) bis spätestens Ende März des Folgejahres ein entsprechendes Gesuch beim kantonalen Steueramt, Dienstabteilung Quellensteuer, Bändliweg 21, 8090 Zürich-Altstetten, zur Rückerstattung allfällig zuviel bezahlter Quellensteuern einreichen.
+57 Das kantonale Steueramt stellt den quellensteuerpflichtigen Arbeitnehmenden ein entsprechendes Antragsformular zur Verfügung.
 
-50 Werden durch Krankheit, Unfall oder Invalidität verursachte Aufwendungen für den Arbeitnehmer, dessen Ehefrau oder Kinder geltend gemacht, kann der Arbeitnehmer oder Arbeitgeber bzw. Versicherer, soweit der Pflichtige diese Kosten selber trägt, unter Beilage der entsprechenden Unterlagen bis spätestens Ende März des Folgejahres ein entsprechendes Gesuch beim kantonalen Steueramt, Dienstabteilung Quellensteuer, Bändliweg 21, 8090 Zürich-Altstetten, zur Rückerstattung allfällig zuviel bezahlter Quellensteuern einreichen.
+58 Allenfalls zu viel bzw. zu wenig erhobene Quellensteuern werden vom kantonalen Steueramt zinslos den Arbeitnehmenden zurückerstattet bzw. von diesen nachgefordert.
+
+59 Wird ein Gesuch um Neuveranlagung der Quellensteuer nach der Frist bis Ende März des Folgejahres eingereicht, so ist der Anspruch auf Neuveranlagung verwirkt. Allfällige Gründe zur Wiederherstellung einer Frist sind zu beachten (§ 15 StV[^9]).
 
 # D. Vorbehalt der Besteuerung im ordentlichen Verfahren
 
-51 Verfügt der Steuerpflichtige über weiteres steuerbares Einkommen, insbesondere aus selbstständiger Erwerbstätigkeit, aus beweglichem oder unbeweglichem Vermögen, aus Alimenten für sich oder für unter seiner elterlichen Gewalt stehende Kinder, aus Verleihung oder Nutzung von Urheberrechten und Patenten, aus Lotterien oder lotterieähnlichen Veranstaltungen sowie Wettbewerben, aus Nutzniessung, Stiftungen, Renten, Pensionen oder erhält er eine Kapitalleistung aus Vorsorge, so wird er für diese Einkünfte nach den allgemeinen Bestimmungen des Steuergesetzes[^3]
+60 Erhält eine quellensteuerpflichtige Person die Niederlassungsbewilligung oder heiratet sie eine Person, die das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt, so wird sie vom Beginn des folgenden Monats im ordentlichen Verfahren eingeschätzt (§ 10 QVO I). Dies gilt auch dann, wenn der andere Ehegatte nicht erwerbstätig ist sowie wenn in einer bereits bestehenden Ehe der eine Ehegatte die Niederlassungsbewilligung oder das Schweizer Bürgerrecht erhält. Die ausländische Arbeitnehmerin bzw. der ausländische Arbeitnehmer ist unter diesen Umständen verpflichtet, eine Steuererklärung gemäss den Bestimmungen des ordentlichen Veranlagungsverfahrens einzureichen. Diese Vorschrift gilt auch für quellensteuerpflichtige Arbeitnehmende, die in eingetragener Partnerschaft leben.
 
-ergänzend veranlagt. Gleiches gilt für Steuerpflichtige mit steuerbarem Vermögen.
+61 Bei tatsächlicher oder rechtlicher Trennung oder Scheidung von einem Ehegatten, der das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt, unterliegen ausländische Arbeitnehmende, welche die Niederlassungsbewilligung nicht besitzen, ab Beginn des folgenden Monats dem Steuerabzug an der Quelle (§ 11 StG). Diese Vorschrift gilt auch für quellensteuerpflichtige Arbeitnehmende, die in eingetragener Partnerschaft leben.
 
-52 In Fällen zeitlicher Dringlichkeit, insbesondere infolge definitiven Verlassens der Schweiz durch den Steuerpflichtigen, kann darauf verzichtet werden, Kapitalleistungen aus Vorsorgeeinrichtungen ergänzend zu veranlagen. Das Gemeindesteueramt kann den Steuerbetrag berechnen und dem Pflichtigen direkt in Rechnung stellen.
+62 Erhält eine Arbeitnehmerin bzw. ein Arbeitnehmer die Lohnzahlungen von einer Arbeitgeberin bzw. von einem Arbeitgeber mit Sitz oder Betriebsstätte im Ausland und werden diese Vergütungen nicht von einer Betriebsstätte oder festen Einrichtung in der Schweiz getragen, erfolgt die Besteuerung im ordentlichen Verfahren, sofern gemäss den Bestimmungen in den massgebenden Doppelbesteuerungsabkommen das Besteuerungsrecht nicht ausschliesslich dem anderen Vertragsstaat zusteht (§ 12 QVO I). Die steuerpflichtige Arbeitnehmerin bzw. der steuerpflichtige Arbeitnehmer hat in diesen Fällen die Zustellung einer Steuererklärung zu verlangen (§ 133 Abs. 1 StG).
 
-53 Erhält ein Arbeitnehmer die Niederlassungsbewilligung oder geht er die Ehe mit einem Ehegatten ein, der das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt, wird er vom Beginn des folgenden Monats an nach den Bestimmungen des Steuergesetzes[^3]
+63 Verfügen quellensteuerpflichtige Arbeitnehmende über weiteres steuerbares Einkommen, insbesondere aus selbstständiger Erwerbstätigkeit, aus beweglichem oder unbeweglichem Vermögen, aus Alimenten für sich oder für unter ihrer elterlichen Gewalt stehende Kin
 
-im ordentlichen Verfahren eingeschätzt. Dies gilt auch dann, wenn der andere Ehegatte nicht erwerbstätig ist sowie wenn in einer bereits bestehenden Ehe der eine Ehegatte die Niederlassungsbewilligung oder das Schweizer Bürgerrecht erhält.
+der, aus Verleihung oder Nutzung von Urheberrechten und Patenten, aus Lotterien oder lotterieähnlichen Veranstaltungen sowie Wettbewerben, aus Nutzniessung, Stiftungen, Renten, Pensionen oder erhält sie Kapitalleistungen aus Vorsorge, so wird für diese Einkünfte nach den allgemeinen Bestimmungen des Steuergesetzes eine ergänzende ordentliche Veranlagung vorgenommen (§ 93 Abs. 1 StG). Gleiches gilt für quellensteuerpflichtige Arbeitnehmende mit steuerbarem Vermögen. Die weiteren Details sind der Weisung der Finanzdirektion über die ergänzende Veranlagung bei der Erhebung von Quellensteuern zu entnehmen.
 
-54 Bei tatsächlicher oder rechtlicher Trennung oder Scheidung von einem Ehegatten, der das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt, unterliegen ausländische Arbeitnehmer, welche die fremdenpolizeiliche Niederlassungsbewilligung nicht besitzen, ab Beginn des folgenden Monats dem Steuerabzug an der Quelle. Der ausländische Arbeitnehmer ist verpflichtet, eine Steuererklärung gemäss den Bestimmungen des ordentlichen Einschätzungsverfahrens einzureichen.
+64 Betragen die dem Steuerabzug an der Quelle unterworfenen Bruttoeinkünfte einer quellensteuerpflichtigen Arbeitnehmerin bzw. eines quellensteuerpflichtigen Arbeitnehmers (ausgenommen Grenzgängerinnen bzw. Grenzgänger, Kurz- und Wochenaufenthalterinnen bzw. -aufenthalter) in einem Kalenderjahr mehr als Fr. 120 000, so wird, wenn steuerrechtlicher Wohnsitz oder Aufenthalt im Kanton besteht, für dieses und die nachfolgenden Jahre bis zum Ende der Quellensteuerpflicht eine nachträgliche ordentliche Veranlagung für das gesamte Einkommen und Vermögen vorgenommen (§ 93 Abs. 2 StG). Dies gilt auch dann, wenn in den Folgejahren die Limite von Fr. 120 000 vorübergehend oder dauernd wieder unterschritten wird. Die Quellensteuer wird dabei an die ordentlich veranlagten Steuern angerechnet. Die weiteren Details können der Weisung der Finanzdirektion über die nachträgliche ordentliche Veranlagung von quellensteuerpflichtigen Arbeitnehmerinnen und Arbeitnehmern entnommen werden.
 
-55 Betragen die dem Steuerabzug an der Quelle unterworfenen Bruttoeinkünfte eines Steuerpflichtigen (ausgenommen Grenzgänger, Kurz- und Wochenaufenthalter) in einem Kalenderjahr mehr als Fr. 120 000, wird, wenn Wohnsitz oder Aufenthalt im Kanton im Sinne des Steuergesetzes[^3]
-
-besteht, für dieses und die nachfolgenden Jahre bis zum Ende der Quellensteuerpflicht eine nachträgliche Veranlagung im ordentlichen Verfahren für das gesamte Einkommen und Vermögen durchgeführt. Dies gilt auch dann, wenn in den Folgejahren die Limite von Fr. 120 000 vorübergehend oder dauernd unterschritten wird.
-
-56 Dauert die Steuerpflicht im Kanton kein volles Kalenderjahr, sind für die Berechnung gemäss RZ 55 die an der Quelle besteuerten, auf zwölf Monate umgerechneten Bruttoeinkünfte massgebend.
-
-57 Die Quellensteuer wird an die im ordentlichen Veranlagungverfahren berechneten Steuern zinslos angerechnet.
-
-58 Unterliegt ein Arbeitnehmer ohnehin der nachträglichen Veranlagung, kann er auf Gesuch hin vom kantonalen Steueramt, Dienstabteilung Quellensteuer, von der Quellensteuerpflicht befreit werden, wenn der Arbeitgeber hinreichende Sicherheit für die Bezahlung der Steuern leistet oder die Bezahlung der Steuern anderweitig als gesichert betrachtet werden kann. Als hinreichende Sicherheit gelten beispielsweise Bankbürgschaften und Garantieerklärungen von Banken mit Sitz oder Betriebsstätte im Kanton.
-
-# E. Pflichten
-
-## I. Pflichten des Schuldners der steuerbaren Leistung
-
-59 Als Schuldner der steuerbaren Leistung gilt ein Arbeitgeber oder Versicherer mit Sitz oder Betriebsstätte im Kanton Zürich. Ausserkantonale Betriebsstätten unterliegen dem Recht ihres (Betriebsstätte-)Kantons. Bei Restaurants können Schuldner der steuerbaren Leistung sowohl der Inhaber, Pächter als auch der Gerant sein.
-
-Arbeitgeber ist derjenige, dem der Arbeitnehmer die Arbeitsleistung schuldet, unter dessen Leitung er tätig wird und dessen Weisungen er zu befolgen hat.
-
-60 Der Arbeitgeber bzw. Versicherer ist verpflichtet, vor Auszahlung der steuerbaren Leistung die Quellensteuerpflicht und den anwendbaren Tarif abzuklären. Handelt es sich beim quellenbesteuerten Arbeitnehmer um einen EG-/EFTA-Bürger, für den der Arbeitgeber noch keine Tarifmitteilung erhalten hat, ist hiefür das entsprechende Anmeldeformular zu verwenden.
-
-Der Quellensteuerabzug hat für sämtliche quellensteuerpflichtigen Arbeitnehmer zum Zeitpunkt der Auszahlung, Überweisung oder Verrechnung der steuerbaren Leistung zu erfolgen.
-
-61 Der Steuerabzug ist ungeachtet allfälliger Lohnpfändungen oder Einsprachen etc. vorzunehmen.
-
-62 Über die in Abzug gebrachten Quellensteuern ist eine Abrechnung auf dem kantonalen Abrechnungsformular zu erstellen. Verwendet der Schuldner der steuerbaren Leistung ein eigenes Abrechnungsformular, müssen sämtliche auf dem offiziellen Abrechnungsformular enthaltenen Angaben aufgeführt sein, namentlich:
-
-- AHV-Nummer des Steuerpflichtigen (11-stellig);
-- Name, Vorname des Steuerpflichtigen;
-- steueranspruchsberechtigte Wohn- oder Aufenthaltsgemeinde;
-- Wohnsitzkanton;
-- Datum des Ein- und Austritts bzw. Tarifwechsels;
-- Bruttosalär (Total der Monatssaläre bei mehrmonatigen Abrechnungsperioden);
-- Tarif (inkl. mit oder ohne Kirchensteuer);
-- Anzahl Kinder bzw. unterstützte Personen;
-- in Abzug gebrachte Quellensteuern (Total der Quellensteuern bei mehrmonatigen Abrechnungsperioden).
-
-63 Versicherer, die Ersatzeinkünfte an quellensteuerpflichtige Personen entrichten, sind verpflichtet, über diese Empfänger von Ersatzeinkünften eine separate Abrechnung zu erstellen.
-
-64 Das kantonale Steueramt, Dienstabteilung Quellensteuer, verfügt den Zeitraum, über den der Schuldner der steuerbaren Leistung abzurechnen hat (Abrechnungsperiode). Fehlt eine solche Verfügung, sind die Abrechnungen monatlich oder, wenn während des ganzen Jahres weniger als zehn Steuerpflichtige dem Steuerabzug unterworfen sind, vierteljährlich zu erstellen (monatliche bzw. vierteljährliche Abrechnungsperiode). Die vierteljährlichen Abrechnungsperioden enden jeweils per 31. März, 30. Juni, 30. September, 31. Dezember.
-
-65 Das kantonale Steueramt, Dienstabteilung Quellensteuer, kann in Abweichung von RZ 64 in Einzelfällen kürzere sowie für Arbeitgeber bzw. Versicherer, die nur über geringe Steuerbetreffnisse abzurechnen haben, auf Gesuch hin längere, höchstens jedoch jährliche Abrechnungsperioden verfügen.
-
-66 Die Verfügung des kantonalen Steueramtes, Dienstabteilung Quellensteuer, über die massgebende Abrechnungsperiode gilt bis zum Zeitpunkt einer neuerlichen Verfügung, auch wenn sich die Anzahl der quellensteuerpflichtigen Arbeitnehmer zwischenzeitlich verändert hat.
-
-67 Das kantonale Steueramt, Dienstabteilung Quellensteuer, kann dem Arbeitgeber bzw. Versicherer auf Gesuch hin die Bewilligung erteilen, unter Aufschub der Abrechnung auf das Ende des Kalenderjahres monatliche oder vierteljährliche Akontozahlungen zu leisten. Die Akontozahlungen haben 95% der effektiv geschuldeten Quellensteuern zu entsprechen.
-
-68 Korrekturen eines bereits abgerechneten Quellensteuerabzuges sind durch den Arbeitgeber bzw. Versicherer vorzunehmen und mit einem entsprechenden Hinweis auf der nächsten Abrechnung zu verrechnen.
-
-69 Die Abrechnungen sind innert 15 Tagen nach Ablauf der Abrechnungsperiode dem kantonalen Steueramt, Dienstabteilung Quellensteuer, Bändliweg 21, 8090 Zürich-Altstetten, einzureichen (Abrechnungsfrist).
-
-70 Die aufgrund der Abrechnung geschuldeten Quellensteuern werden mit dem Ablauf der Abrechnungsfrist fällig und sind innert 30 Tagen mittels Rechnung (ESR) zu bezahlen (Zahlungsfrist).
-
-71 Ist der Arbeitgeber bzw. der Versicherer mit der Bezahlung der Quellensteuer im Verzug, wird er vom kantonalen Steueramt, Dienstabteilung Quellensteuer, gemahnt. Zusammen mit der Mahnung ergeht eine Verfügung über die geschuldeten Quellensteuern. Diese Verfügung entspricht einem Entscheid im Sinne von § 139 StG[^3].
-
-72 Liefert der Arbeitgeber bzw. Versicherer die Quellensteuern nach Ablauf der Abrechnungs- und ordentlichen Zahlungsfrist (45 Tage nach Ablauf der verfügten Abrechnungsperiode) ab, ist bis zum Eingangstag der Quellensteuern ein Verzugszins zu entrichten.
-
-73 Ist der Arbeitgeber bzw. Versicherer mit der Ablieferung der Quellensteuern über mehrere Abrechnungsperioden im Verzug, berechnet sich der Verzugszins aufgrund der durchschnittlich pro Abrechnungsperiode geschuldeten Quellensteuerbeträge.
-
-74 Der Arbeitgeber bzw. Versicherer haftet ohne Rücksicht auf das Verschulden für die Entrichtung der Quellensteuer.
-
-75 Der Arbeitgeber bzw. Versicherer hat dem Arbeitnehmer unaufgefordert die für diesen bestimmten Unterlagen (v. a. Kopie der Tarifeinstufung) weiterzuleiten sowie per Ende Jahr oder Austritt eine Bescheinigung über die Höhe des Quellensteuerabzuges in Form eines Lohnausweises auszustellen.
-
-76 Der Arbeitgeber bzw. Versicherer hat dem Arbeitnehmer auf dessen Verlangen bei jedem Quellensteuerabzug die notwendigen Grundlagen zu liefern, damit dieser die Richtigkeit des Quellensteuerabzuges überprüfen kann.
-
-77 Der Arbeitgeber bzw. Versicherer meldet dem kantonalen Steueramt, Dienstabteilung Quellensteuer, Bändliweg 21, 8090 Zürich-Altstetten:
-
-- mit den monatlichen bzw. vierteljährlichen Quellensteuerabrechnungen oder, wenn besondere Abrechnungsperioden bewilligt wurden, laufend die Ein- und Austritte der quellensteuerpflichtigen Arbeitnehmer;
-- umgehend die Übernahme bzw. Aufgabe eines Betriebes, eine allfällige Verlegung des Geschäftssitzes, Änderungen der Geschäftsbezeichnung, Geschäftsumwandlungen, Pächter-/Inhaberwechsel sowie Betriebsaufgaben.
-
-78 Der Arbeitgeber bzw. Versicherer ist verpflichtet, die für die Überprüfung der Quellenbesteuerung notwendigen Unterlagen während zehn Jahren aufzubewahren und diese bei einer allfälligen Kontrolle dem Revisor vorzulegen.
-
-79 Auf Gesuch hin entbindet das kantonale Steueramt, Dienstabteilung Quellensteuer, den Arbeitgeber bzw. Versicherer von der Pflicht zum Quellensteuerabzug, wenn ein Arbeitnehmer mit Wohnsitz oder Aufenthalt im Kanton den Lohn aus dem Ausland erhält und dieser nicht dem schweizerischen bzw. zürcherischen Arbeitgeber (vgl. RZ 59) zurückbelastet wird.
-
-80 Arbeitgeber bzw. Versicherer, die amtlichen Anordnungen absichtlich oder fahrlässig zuwiderhandeln, können mit einer Ordnungsbusse bestraft werden.
-
-81 Arbeitgeber bzw. Versicherer, die vorsätzlich oder fahrlässig einen Quellensteuerabzug nicht oder nicht richtig vornehmen, können mit Busse bestraft werden (vollendete Steuerhinterziehung).
-
-82 Arbeitgeber bzw. Versicherer, die abgezogene Quellensteuern zum eigenen oder eines Dritten Nutzen verwenden, können mit Gefängnis oder mit Busse bis zu Fr. 30 000 bestraft werden (Veruntreuung).
-
-## II. Pflichten der Gemeinden
-
-83 Die Gemeindesteuerämter nehmen die in ihren Gemeinden quellensteuerpflichtigen Personen in ein besonderes Register auf und melden ihren Steueranspruch dem jeweiligen Arbeitgeber bzw. Versicherer (Formular Q 312 mit einer Kopie für den Steuerpflichtigen und das kantonale Steueramt, Dienstabteilung Quellensteuer, Bändliweg 21, 8090 Zürich-Altstetten) innert eines Monats nach Kenntnisnahme der Quellensteuerpflicht. Auf dem gleichen Formular teilen sie dem jeweiligen Arbeitgeber bzw. Versicherer die persönlichen Verhältnisse des Steuerpflichtigen für eine richtige Tarifeinstufung mit. Handelt es sich um einen ausserkantonalen Arbeitgeber bzw. Versicherer, ist zusätzlich eine Kopie dieser Meldung dem ausserkantonalen Steueramt des Arbeitgebers bzw. Versicherers zuzustellen.
-
-84 Wenn ein Steuerpflichtiger seinen Wohnsitz oder Aufenthalt in eine andere zürcherische Gemeinde verlegt, bleibt er für den Rest des laufenden Steuerjahres in der bisherigen Gemeinde steuerpflichtig.
-
-In das Quellensteuerregister sind aufzunehmen:
-
-- unabhängig vom Arbeitsort alle ausländischen Staatsangehörigen mit Wohnsitz oder Aufenthalt in der Gemeinde, die eine unselbstständige Erwerbstätigkeit ausüben und die fremdenpolizeiliche Niederlassungsbewilligung im Kanton nicht besitzen.
-- alle Personen (Ausländer oder Schweizer) ohne Wohnsitz oder Aufenthalt in der Schweiz, die vorübergehend oder als Grenzgänger oder Wochenaufenthalter eine unselbstständige Erwerbstätigkeit ausüben.
-
-86 Die registrierten Personen sind mit Familienname, Vorname (allenfalls mit Familienname und Vorname beider Ehegatten), Beruf, AHV-Nummer, ZAR-Nummer, Tarifeinstufung, Zivilstand, Konfession, genauer Adresse und genauer Angabe des Arbeitgebers aufzuführen. Die erfassten Angaben bilden die Grundlage für eine korrekte Tarifeinstufung.
-
-87 Die Konfession ist gemäss den Weisungen des Kreisschreibens über die Kirchensteuerpflicht einzutragen.
-
-88 Das Register wird in Form von Blättern (Formular Q 300) oder mittels Datenträger geführt. Die Verwendung eigener Formulare sowie von EDV-Lösungen bedarf der Genehmigung des kantonalen Steueramtes, Dienstabteilung Quellensteuer, Bändliweg 21, 8090 Zürich-Altstetten.
-
-89 Die Gemeindesteuerämter melden umgehend alle ausländischen Staatsangehörigen, welchen die fremdenpolizeiliche Niederlassungsbewilligung erteilt wird, oder welche die Ehe mit einer Person, die das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt, eingehen, dem kantonalen Steueramt, Dienstabteilung Quellensteuer, Bändliweg 21, 8090 Zürich-Altstetten, und dem jeweiligen Arbeitgeber und machen sie auf die Veranlagung des Steuerpflichtigen im ordentlichen Verfahren aufmerksam. Handelt es sich um einen ausserkantonalen Arbeitgeber bzw. Versicherer, ist zusätzlich eine Kopie dieser Meldung dem ausserkantonalen Steueramt des Arbeitgebers bzw. Versicherers zuzustellen.
-
-90 Die Gemeindesteuerämter überprüfen Begehren von Arbeitgebern bzw. Versicherern und Steuerpflichtigen, welche den Tarif sowie die anwendbare Tarifstufe für Unterhalts- und Unterstützungsabzüge betreffen, und entscheiden über Erlassgesuche Quellensteuerpflichtiger.
-
-91 Die Tarifmitteilungen sind dem Arbeitgeber bzw. Versicherer mit einer Kopie für den Steuerpflichtigen schriftlich zuzustellen. Für die Steuererlassgesuche von Steuerpflichtigen sind die Bestimmungen des Steuergesetzes[^3]
-
-und die entsprechenden Ausführungsbestimmungen über Erlass und Abschreibung von Staats- und Gemeindesteuern sinngemäss anwendbar.
-
-92 Die Gemeindesteuerämter stellen quellensteuerpflichtigen Arbeitnehmern, die gemäss ihren Informationen der nachträglichen Veranlagung unterliegen, jedes Jahr die Steuererklärungsformulare zu. Zieht ein solcher Arbeitnehmer in eine andere Gemeinde, informieren sie die neue Wohnsitzgemeinde über diese Pflicht zum Versand der Steuererklärungsformulare.
-
-93 Die Gemeindesteuerämter geben den Steuerpflichtigen sowie den Arbeitgebern bzw. Versicherern die für die korrekte Quellenbesteuerung notwendigen Auskünfte.
-
-# F. Steuerrückerstattung und Steuernachforderung
+# E. Steuerrückerstattung und Steuernachforderung
 
 ## I. Im innerkantonalen Verhältnis
 
-### 1. Steuerrückerstattung
+### 1. Rückerstattungen
 
-94 Hat der Arbeitgeber bzw. Versicherer einen zu hohen Quellensteuerabzug vorgenommen und an das kantonale Steueramt, Dienstabteilung Quellensteuer, überwiesen, wird ihm von diesem die Differenz zurückerstattet oder gutgeschrieben, sofern fristgerecht ein entsprechendes Gesuch gestellt worden ist.
+65 Ist den Arbeitgebenden bzw. den Versicherern bei der Ermittlung des steuerbaren Bruttomonatslohns oder bei der Tarifanwendung ein Fehler unterlaufen und haben sie deswegen einen zu hohen Quellensteuerabzug vorgenommen und an das kantonale Steueramt überwiesen, wird ihnen die zu viel bezogene Quellensteuer zurückerstattet (§ 145 Abs. 2 StG, § 30 QVO I). Die Arbeitgebenden bzw. die Versicherer sowie die quellensteuerpflichtigen Arbeitnehmenden können beim kantonalen Steueramt Rückerstattungsansprüche innert fünf Jahren nach Ablauf des Kalenderjahres, in welchem der Quellensteuerabzug erfolgt ist, geltend machen. Für Rückerstattungsansprüche, welche über
 
-Der Arbeitgeber bzw. Versicherer hat die zuviel abgezogenen Quellensteuern dem Steuerpflichtigen zurückzuerstatten.
+die Frist von fünf Jahren hinausgehen, bleiben die Vorschriften zum Revisionsverfahren vorbehalten (§§ 155 ff. StG).
 
-95 Erscheint eine Rückerstattung an den Steuerpflichtigen durch den Arbeitgeber bzw. Versicherer als schwierig (z. B. bei Arbeitgeberwechsel), kann sie durch das kantonale Steueramt, Dienstabteilung Quellensteuer, vorgenommen werden.
+66 Die Arbeitgeberin bzw. der Arbeitgeber oder der Versicherer hat die zu viel abgezogenen Quellensteuern der quellensteuerpflichtigen Arbeitnehmerin bzw. dem quellensteuerpflichtigen Arbeitnehmer zurückzuerstatten.
 
-96 Unterliegt der Steuerpflichtige der ordentlichen Veranlagung, kann das kantonale Steueramt, Dienstabteilung Quellensteuer, die zuviel bezogenen Quellensteuern zwecks Anrechnung an die im ordentlichen Verfahren geschuldeten Steuern an das zuständige Gemeindesteueramt überweisen.
+67 Erscheint eine Rückerstattung an die quellensteuerpflichtige Arbeitnehmerin bzw. den quellensteuerpflichtigen Arbeitnehmer durch die Arbeitgeberin bzw. den Arbeitgeber oder den Versicherer als schwierig (z.B. bei Arbeitgeberwechsel), kann sie durch das kantonale Steueramt vorgenommen werden.
 
-### 2. Steuernachforderung
+68 Unterliegt die Arbeitnehmerin bzw. der Arbeitnehmer der ordentlichen Veranlagung, kann das kantonale Steueramt den zurückzuerstattenden Betrag zwecks Anrechnung an die ordentliche Steuer (vgl. § 173 StG) an das Gemeindesteueramt überweisen.
 
-97 Hat der Arbeitgeber bzw. Versicherer den Quellensteuerabzug nicht oder ungenügend vorgenommen, verpflichtet ihn das kantonale Steueramt, Dienstabteilung Quellensteuer, zur Nachzahlung. Der Rückgriff des Arbeitgebers bzw. Versicherers auf den Arbeitnehmer bleibt vorbehalten.
+### 2. Nachforderungen
+
+69 Hat die Arbeitgeberin bzw. der Arbeitgeber oder der Versicherer den Quellensteuerabzug nicht oder ungenügend (falsche Ermittlung des Bruttolohnes oder falsche Tarifanwendung) vorgenommen, wird die zu wenig bezogene Quellensteuer nachgefordert. Das kantonale Steueramt kann Nachforderungen innert fünf Jahren nach Ablauf des Kalenderjahres, in welchem der Quellensteuerabzug erfolgt ist, geltend machen (§ 145 Abs. 1 StG, § 29 QVO I). Für Nachforderungsansprüche, welche über die Frist von fünf Jahren hinausgehen, bleiben die Vorschriften zum Nachsteuerverfahren vorbehalten (§§ 160 ff. StG).
+
+70 Die zu wenig bezogenen Quellensteuern werden bei der Arbeitgeberin bzw. beim Arbeitgeber oder beim Versicherer nachgefordert. Der Direktbezug bei der quellensteuerpflichtigen Person bleibt vorbehalten (§ 16 QVO I).
 
 ## II. Im interkantonalen Verhältnis
 
-98 Im interkantonalen Verhältnis werden dem Steuerpflichtigen zuviel bezogene Quellensteuern vom kantonalen Steueramt, Dienstabteilung Quellensteuer, zinslos zurückerstattet; zuwenig bezogene Steuern werden von ihm zinslos nachgefordert.
+71 Im interkantonalen Verhältnis werden den quellensteuerpflichtigen Personen zu viel bezogene Quellensteuern vom kantonalen Steueramt zinslos zurückerstattet; zu wenig bezogene Steuern werden von ihm zinslos nachgefordert (§ 105 StG, § 20 QVO I).
 
-Auf einen Nachbezug kann verzichtet werden, sofern der Betrag die Limite von Fr. 200 pro Jahr nicht erreicht.
+72 Auf einen Nachbezug kann verzichtet werden, sofern der Betrag die Limite von Fr. 200 pro Jahr nicht erreicht.
+
+# F. Pflichten
+
+## I. Pflichten der Schuldnerin bzw. des Schuldners der steuerbaren Leistung
+
+73 Als Schuldnerin bzw. Schuldner der steuerbaren Leistung gilt eine Arbeitgeberin bzw. ein Arbeitgeber oder ein Versicherer mit Sitz oder Betriebsstätte im Kanton. Ausserkantonale Betriebsstätten unterliegen dem Recht ihres (Betriebsstätte-)Kantons. Arbeitgebende mit ausserkantonalem Sitz oder Betriebsstätte, die quellensteuerpflichtige Arbeitnehmende mit steuerrechtlichem Wohnsitz im Kanton Zürich beschäftigen, können deren Quellensteuern freiwillig über das Quellensteuerverfahren des Kantons Zürich abrechnen.
+
+74 Arbeitgebende sind diejenigen, denen die Arbeitnehmenden ihre Arbeitsleistungen schulden, unter deren Leitung sie tätig werden und deren Weisungen sie zu befolgen haben.
+
+75 Die Arbeitgebenden sind verpflichtet, die Anstellung von quellensteuerpflichtigen Arbeitnehmenden innert acht Tagen seit Stellenantritt dem kantonalen Steueramt zu melden (Art. 13a QStV[^7]). Das kantonale Steueramt stellt den Arbeitgebenden das erforderliche Meldeformular zur Verfügung. Übermittelt die Arbeitgeberin bzw. der Arbeitgeber oder der Versicherer die Quellensteuerabrechnungen elektronisch, so kann die Meldung über Neuanstellungen mittels monatlicher Abrechnung erfolgen.
+
+76 Der Quellensteuerabzug hat für sämtliche quellensteuerpflichtigen Arbeitnehmenden zum Zeitpunkt der Auszahlung, Überweisung oder Verrechnung der steuerbaren Leistung zu erfolgen.
+
+77 Der Steuerabzug ist ungeachtet allfälliger Lohnpfändungen oder Einsprachen etc. vorzunehmen.
+
+78 Über die in Abzug gebrachten Quellensteuern ist eine Abrechnung auf dem kantonalen Abrechnungsformular zu erstellen. Verwenden Arbeitgebende eigene Abrechnungsformulare, so müssen sämtliche auf dem offiziellen Abrechnungsformular enthaltenen Angaben aufgeführt sein, namentlich:
+
+- AHVN13 oder Geburtsdatum,
+- Name, Vorname der quellensteuerpflichtigen Arbeitnehmerin bzw. des quellensteuerpflichtigen Arbeitnehmers,
+- steueranspruchsberechtigte Gemeinde,
+- steueranspruchsberechtigter Kanton,
+- Datum des Ein- und Austritts bzw. Tarifwechsels,
+- steuerbarer Bruttomonatslohn (Total der Bruttomonatslöhne pro einzelner Arbeitnehmerin bzw. einzelnem Arbeitnehmer bei mehrmonatigen Abrechnungsperioden),
+- satzbestimmender Bruttomonatslohn,
+- Tarif (inkl. mit oder ohne Kirchensteuer),
+- Anzahl Abzüge für Kinder,
+- in Abzug gebrachte Quellensteuern (Total der Quellensteuern pro einzelner Arbeitnehmerin bzw. einzelnem Arbeitnehmer bei mehrmonatigen Abrechnungsperioden und Total der gesamthaft abgerechneten Quellensteuern).
+
+79 Das kantonale Steueramt kann den Arbeitgebenden bzw. Versicherern die elektronische Abrechnung der Quellensteuer ermöglichen. Für die Erfassung und Aufbewahrung der elektronisch übermittelten Quellensteuerdaten durch das kantonale Steueramt gilt die Weisung der Finanzdirektion über die elektronische Erfassung und Aufbewahrung von Steuerakten sowie die Vernichtung von Papierakten (ab Steuerperiode 2007).
+
+80 Versicherer, die Ersatzeinkünfte an quellensteuerpflichtige Arbeitnehmende entrichten, sind verpflichtet, über diese Empfängerinnen bzw. Empfänger von Ersatzeinkünften eine separate Abrechnung zu erstellen.
+
+81 Das kantonale Steueramt verfügt den Zeitraum, über den die Arbeitgebenden bzw. Versicherer abzurechnen haben (Abrechnungsperiode). Fehlt eine solche Verfügung, sind die Abrechnungen monatlich oder, wenn während des ganzen Jahres weniger als zehn Arbeitnehmende dem Quellensteuerabzug unterworfen sind, vierteljährlich zu erstellen (monatliche bzw. vierteljährliche Abrechnungsperiode). Die vierteljährlichen Abrechnungsperioden enden jeweils per 31. März, per 30. Juni, per 30. September und per 31. Dezember.
+
+82 Das kantonale Steueramt kann in Einzelfällen kürzere sowie für Arbeitgebende bzw. Versicherer, die nur über geringe Steuerbetreffnisse abzurechnen haben, auf Gesuch hin längere, höchstens jedoch jährliche Abrechnungsperioden verfügen.
+
+83 Die Verfügung des kantonalen Steueramtes über die massgebende Abrechnungsperiode gilt bis zum Zeitpunkt einer neuerlichen Verfügung, auch wenn sich die Anzahl der quellensteuerpflichtigen Arbeitnehmenden zwischenzeitlich verändert hat.
+
+84 Das kantonale Steueramt kann den Arbeitgebenden bzw. Versicherern auf Gesuch hin die Bewilligung erteilen, unter Aufschub der Abrechnung auf das Ende des Kalenderjahres monatliche oder vierteljährliche Akontozahlungen zu leisten. Die Akontozahlungen haben 95% der effektiv geschuldeten Quellensteuern zu entsprechen.
+
+85 Korrekturen eines bereits abgerechneten Quellensteuerabzuges sind durch die Arbeitgebenden bzw. Versicherer vorzunehmen und mit entsprechenden Hinweisen auf der nächsten Abrechnung zu verrechnen.
+
+86 Die Abrechnungen sind innert 15 Tagen nach Ablauf der Abrechnungsperiode dem kantonalen Steueramt einzureichen (Abrechnungsfrist, § 13 lit. d QVO I). Für verspätet abgerechnete Quellensteuern werden Ausgleichszinsen belastet (§ 35 Abs. 1 QVO I).
+
+87 Die aufgrund der Abrechnung geschuldeten Quellensteuern werden mit dem Ablauf der Abrechnungsfrist fällig und sind innert 30 Tagen mittels Rechnung (ESR) zu bezahlen (Zahlungsfrist, § 34 Abs. 2 QVO I).
+
+88 Sind Arbeitgebende bzw. Versicherer mit der Bezahlung der Quellensteuer in Verzug, werden diese vom kantonalen Steueramt gemahnt. Zusammen mit der Mahnung ergeht eine Verfügung über die geschuldeten Quellensteuern. Diese Verfügung entspricht einem Entscheid im Sinne von § 139 StG.
+
+89 Liefern Arbeitgebende bzw. Versicherer die Quellensteuern nach Ablauf der Abrechnungs- und ordentlichen Zahlungsfrist (45 Tage nach Ablauf der verfügten Abrechnungsperiode) ab, ist bis zum Erhalt der Quellensteuern ein Verzugszins zu entrichten (§ 35 Abs. 2 QVO I).
+
+90 Sind Arbeitgebende bzw. Versicherer mit der Ablieferung der Quellensteuern über mehrere Abrechnungsperioden im Verzug, berechnen sich die Verzugszinse aufgrund der durchschnittlich pro Abrechnungsperiode geschuldeten Quellensteuerbeträge.
+
+91 Arbeitgebende bzw. Versicherer haften ohne Rücksicht auf das Verschulden für die Entrichtung der Quellensteuer (§ 92 Abs. 3 StG).
+
+92 Arbeitgebende bzw. Versicherer haben den Arbeitnehmenden unaufgefordert die für diese bestimmten Unterlagen (vor allem Kopie der Tarifeinstufung) abzugeben sowie per Ende Jahr oder Austritt eine Bescheinigung über die Höhe des Quellensteuerabzuges in Form eines Lohnausweises auszustellen.
+
+93 Die Arbeitgebenden bzw. Versicherer haben den Arbeitnehmenden auf deren Verlangen bei jedem Quellensteuerabzug die notwendigen Grundlagen zu liefern, damit diese die Richtigkeit des Quellensteuerabzuges überprüfen können.
+
+94 Die Arbeitgebenden bzw. Versicherer melden dem kantonalen Steueramt umgehend die Übernahme bzw. Aufgabe eines Betriebes, die Verlegung des Geschäftssitzes, Änderungen der Geschäftsbezeichnung, Geschäftsumwandlungen, Pächter-/Inhaberwechsel sowie Betriebsaufgaben.
+
+95 Die Arbeitgebenden bzw. Versicherer sind verpflichtet, die für die Überprüfung der Quellenbesteuerung notwendigen Unterlagen während zehn Jahren aufzubewahren und diese bei einer allfälligen Kontrolle dem kantonalen Steueramt vorzulegen.
+
+96 Auf Gesuch hin entbindet das kantonale Steueramt die Arbeitgebenden bzw. Versicherer von der Pflicht zum Quellensteuerabzug, wenn eine Arbeitnehmerin bzw. ein Arbeitnehmer mit steuerrechtlichem Wohnsitz oder Aufenthalt im Kanton den Lohn aus dem Ausland erhält und dieser nicht der schweizerischen Arbeitgeberin bzw. dem schweizerischen Arbeitgeber zurückbelastet wird.
+
+97 Arbeitgebende bzw. Versicherer, die amtlichen Anordnungen absichtlich oder fahrlässig zuwiderhandeln, können mit einer Busse wegen Verletzung von Verfahrenspflichten bestraft werden (§ 234 StG). Diese Sanktion ist den Arbeitgebenden bzw. Versicherern vorgängig anzudrohen.
+
+98 Arbeitgebende bzw. Versicherer, die vorsätzlich oder fahrlässig einen Quellensteuerabzug nicht oder nicht richtig vornehmen, können mit Busse wegen vollendeter Steuerhinterziehung bestraft werden (§ 235 StG). Auch der Versuch zu einer Steuerhinterziehung ist strafbar (§ 236 StG).
+
+99 Arbeitgebende bzw. Versicherer, die abgezogene Quellensteuern zum eigenen oder eines Dritten Nutzen verwenden, können sich wegen Veruntreuung von Quellensteuern strafbar machen (§ 262 StG).
+
+## II. Pflichten der Gemeinden
+
+100 Die Gemeindesteuerämter nehmen die in ihren Gemeinden quellensteuerpflichtigen Arbeitnehmenden in ein besonderes Register auf und melden ihren Steueranspruch den jeweiligen Arbeitgebenden bzw. Versicherern (Formular Q 312 mit einer Kopie für die quellensteuerpflichtige Person und das kantonale Steueramt) innert eines Monats nach Kenntnisnahme der Quellensteuerpflicht. Auf dem gleichen Formular teilen sie den Arbeitgebenden bzw. den Versicherern die persönlichen Verhältnisse der quellensteuerpflichtigen Person für eine richtige Tarifeinstufung mit. Handelt es sich um ausserkantonale Arbeitgebende bzw. Versicherer, ist zusätzlich eine Kopie dieser Meldung dem ausserkantonalen Steueramt der Arbeitgeberin bzw. des Arbeitgebers oder des Versicherers zuzustellen.
+
+101 Wenn eine quellensteuerpflichtige Arbeitnehmerin bzw. ein quellensteuerpflichtiger Arbeitnehmer den steuerrechtlichen Wohnsitz oder Aufenthalt in eine andere zürcherische Gemeinde verlegt, bleibt die Steuerpflicht für den Rest des laufenden Steuerjahres in der bisherigen Gemeinde bestehen.
+
+In das Quellensteuerregister sind aufzunehmen:
+
+- unabhängig vom Arbeitsort alle ausländischen Staatsangehörigen mit steuerrechtlichem Wohnsitz oder Aufenthalt in der Gemeinde, die eine unselbstständige Erwerbstätigkeit ausüben und die Niederlassungsbewilligung nicht besitzen bzw. nicht mit einer Person verheiratet sind, welche die Niederlassungsbewilligung oder das Schweizer Bürgerrecht hat,
+- alle Personen (unabhängig von ihrer Staatsangehörigkeit) ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz, die vorübergehend oder als Grenzgängerin bzw. Grenzgänger eine unselbstständige Erwerbstätigkeit im Kanton ausüben,
+- alle Personen (unabhängig von ihrer Staatsangehörigkeit) ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz, die Wochenaufenthalt im Kanton haben und in der Schweiz einer unselbstständigen Erwerbstätigkeit nachgehen.
+
+103 Die zu registrierenden quellensteuerpflichtigen Arbeitnehmenden sind mit Familienname, Vorname (allenfalls mit Familienname und Vorname beider Ehegatten), Beruf, AHVN13 oder AHVN11, ZEMIS-Nummer, Tarifeinstufung, Zivilstand, Konfession, eigener Adresse sowie mit der Adresse der Arbeitgeberin bzw. des Arbeitgebers zu erfassen.
+
+104 Die Konfession ist gemäss dem Kreisschreiben der Finanzdirektion an die Gemeinderäte, Kirchenpflegen und Gemeindesteuerämter über die Kirchensteuerpflicht einzutragen.
+
+105 Das Register wird in Form von Blättern (Formular Q 300) oder mittels Datenträger geführt. Die Verwendung eigener Formulare sowie von EDV-Lösungen bedarf der Genehmigung des kantonalen Steueramtes.
+
+106 Die Gemeindesteuerämter melden umgehend alle ausländischen Staatsangehörigen, welchen die Niederlassungsbewilligung erteilt wird, oder welche die Ehe mit einer Person, die das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt, eingehen, dem kantonalen Steueramt und den jeweiligen Arbeitgebenden bzw. den Versicherern und machen sie auf die Veranlagung dieser steuerpflichtigen Personen im ordentlichen Verfahren aufmerksam. Handelt es sich um eine ausserkantonale Arbeitgeberin bzw. um einen ausserkantonalen Arbeitgeber oder Versicherer, ist zusätzlich eine Kopie dieser Meldung dem ausserkantonalen Steueramt der Arbeitgeberin bzw. des Arbeitgebers oder des Versicherers zuzustellen. Dementsprechend ist bei Personen vorzugehen, die in eingetragener Partnerschaft leben.
+
+107 Die Gemeindesteuerämter überprüfen Begehren von Arbeitgebenden bzw. Versicherern und von quellensteuerpflichtigen Arbeitnehmenden, welche Fragen zur Tarifeinstufung sowie zur Gewährung von Tarifstufen für Unterhaltsabzüge betreffen (§ 24 QVO I).
+
+108 Die Tarifmitteilungen sind den Arbeitgebenden bzw. den Versicherern mit einer Kopie für die quellensteuerpflichtige Arbeitnehmerin bzw. für den quellensteuerpflichtigen Arbeitnehmer zuzustellen.
+
+109 Die Gemeindesteuerämter stellen quellensteuerpflichtigen Arbeitnehmenden, die gemäss ihren Informationen der nachträglichen ordentlichen Veranlagung unterliegen, jedes Jahr die Steuererklärungsformulare zu. Zieht eine solche Arbeitnehmerin bzw. ein solcher Arbeitnehmer in eine andere Gemeinde, informieren sie die neue Wohnsitzgemeinde über diese Pflicht zum Versand der Steuererklärungsformulare.
+
+110 Die Gemeindesteuerämter erteilen den quellensteuerpflichtigen Arbeitnehmenden sowie den Arbeitgebenden bzw. Versicherern die für die korrekte Quellenbesteuerung notwendigen Auskünfte.
+
+## III. Pflichten des kantonalen Steueramtes
+
+111 Die Quellensteuern werden durch das kantonale Steueramt veranlagt und bezogen. Zuständig ist die Dienstabteilung Quellensteuer, Bändliweg 21, 8090 Zürich.
+
+112 Soweit keine speziellen Regeln zum Quellensteuerrecht greifen, gelten gemäss § 143 StG die allgemeinen Verfahrensvorschriften (§§ 132– 137 StG). Das kantonale Steueramt erteilt den quellensteuerpflichtigen Arbeitnehmenden sowie den Arbeitgebenden bzw. Versicherern die für die korrekte Quellenbesteuerung notwendigen Auskünfte, beurteilt insbesondere Anträge um Neuveranlagungen und Rückerstattungsansprüche und verfügt Nachforderungen. Gegen Entscheide über die Quellensteuer kann beim kantonalen Steueramt innert 30 Tagen schriftlich Einsprache erhoben werden (§ 146 StG, § 27 QVO I).
+
+113 Die Vorschriften im Steuergesetz zum Steuerbezug gelten sinngemäss.
+
+114 Für den Steuererlass der Quellensteuer ist das kantonale Steueramt zuständig. Die entsprechenden Bestimmungen im Steuergesetz finden sinngemäss Anwendung (§§ 183 ff. StG).
 
 # G. Aufteilung des Steuerertrages
 
-99 Das kantonale Steueramt, Dienstabteilung Quellensteuer, erteilt den politischen Gemeinden zuhanden der berechtigten einzelnen Gemeinden vierteljährliche Gutschriften im Umfang der provisorischen Anteile am jeweiligen Steuerertrag, der sich aufgrund der eingereichten Abrechnungen ergibt. Die definitive Abrechnung über das Steuerjahr erfolgt im 2. oder 3. Quartal des Folgejahres.
+115 Das kantonale Steueramt erteilt den politischen Gemeinden zuhanden der berechtigten einzelnen Gemeinden vierteljährliche Gutschriften im Umfang der provisorischen Anteile am jeweiligen Steuerertrag, der sich aufgrund der eingereichten Abrechnungen ergibt. Die definitive Abrechnung über das Steuerjahr erfolgt im 2. oder 3. Quartal des Folgejahres.
 
-100 Das kantonale Steueramt, Dienstabteilung Quellensteuer, erstellt jährlich eine Abrechnung für Bund, Kanton und Gemeinden.
+116 Das kantonale Steueramt erstellt jährlich eine Abrechnung für Bund, Kanton und Gemeinden (§§ 36 ff. QVO I).
 
 # H. Schlussbestimmungen
 
-101 Diese Weisung tritt auf den 1. Januar 2006 in Kraft und ersetzt die Weisung vom 1. Juli 1998. Sie ist in der Gesetzessammlung zu veröffentlichen.
+117 Diese Weisung tritt am 1. Januar 2014 in Kraft und ersetzt die Weisung vom 30. September 2005 (ZStB IB Nr. 28/051). Sie ist in der Gesetzessammlung zu veröffentlichen.
 
-[^1]: OS 60, 427.
-[^2]: 631.41.
-[^3]: 631.1.
+[^1]: OS 68, 281.
+[^2]: LS 631.41.
+[^3]: LS 631.1.
+[^4]: SR 642.118.3.
+[^5]: LS 631.421.
+[^6]: SR 0.672.913.62.
+[^7]: SR 642.118.2.
+[^8]: SR 836.2.
+[^9]: LS 631.11.
