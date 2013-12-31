@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "806.15"
 title: "Arrêté fixant les émoluments perçus par le service de la consommation et des affaires vétérinaires (SCAV)"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/55393/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/55394/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10426"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ consommation et des affaires vétérinaires (SCAV)
 
 Etat au
 er
-1 janvier 2012
+1 janvier 2014
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les denrées alimentaires (LDAl), du 9 octobre 19921);
@@ -49,6 +49,7 @@ Tarif horaire
 
 Article premier14) Les prestations des collaborateurs sont fixées selon le tarif
 suivant:
+
 o
 
 FO 2007 N 8
@@ -79,25 +80,25 @@ RS 942.211
 13)
 RSN 941.01
 14)
-Teneur selon A du 22 avril 2009 (FO 2009 N° 16)
+Teneur selon A du 22 avril 2009 (FO 2009 N° 16) et A du 18 décembre 2013 (FO 2013
+er
+N° 51) avec effet au 1 janvier 2014
 
 1
 
 806.15
-–
-–
-–
-–
+– chimiste cantonal, vétérinaire cantonal et leurs
+adjoints, chef de la police du commerce
+– vétérinaire officiel et collaborateurs scientifiques
+– inspecteurs et contrôleurs
+– autres collaborateurs
+– vérificateurs en métrologie
 
 Émoluments
 
-chimiste cantonal, vétérinaire cantonal et leurs adjoints
-vétérinaire officiel et collaborateurs scientifiques
-inspecteurs, contrôleurs et autres collaborateurs
-vérificateurs en métrologie
-
 180.– / heure
 170.– / heure
+132.– / heure
 110.– / heure
 
 selon l'ordonnance
@@ -187,8 +188,6 @@ Fr.
 Autorisations:
 – autorisation de pratiquer l'insémination
 artificielle
-– autorisation pour pareur d'onglons
-– renouvellement annuel
 
 15)
 
@@ -197,14 +196,11 @@ artificielle
 Fr.
 Fr.
 Fr.
+Fr.
 
-Fr.
-Fr.
 Fr.
 
 100.–
-60.–
-20.–
 er
 
 Teneur selon A du 22 février 2010 (FO 2010 N° 8) avec effet rétroactif au 1 janvier 2010, A
@@ -214,6 +210,8 @@ er
 2011 (FO 2011 N° 51) avec effet au 1 janvier 2011
 
 806.15
+– autorisation pour pareur d'onglons
+– renouvellement annuel
 – autorisation d'organiser une exposition ou un
 marché de bétail, frais de traitement
 – autorisation de pratiquer la transhumance
@@ -222,6 +220,10 @@ collecteur de sous-produits animaux
 – autres autorisations
 2.3.
 
+Fr.
+60.–
+Fr.
+20.–
 selon le tarif horaire
 (art. 1)
 Fr.
@@ -309,8 +311,6 @@ de médicaments vétérinaires
 – contrôles divers
 Animaux trouvés:
 – frais d'enquête et de traitement
-– frais administratifs
-– frais de déplacement
 
 tarif spécial
 
@@ -353,15 +353,19 @@ Fr.
 50.– à 300.–
 
 selon le tarif horaire (art. 1)
-Fr.
-30.–
-Fr.
-1.– / km
 3
 
 806.15
+– frais administratifs
+– frais de déplacement
 – émolument téléphonique
 
+Fr.
+Fr.
+Fr.
+
+30.–
+1.– / km
 2,30 / minute
 
 4.
@@ -384,98 +388,168 @@ doivent être vérifiées, la balance ayant la plus
 grande capacité fait référence pour l'application
 du tarif):
 – jusqu'à 5 kg
-Fr.
-14.– plus de 5 kg jusqu'à 20 kg
-Fr.
-17.– plus de 20 kg jusqu'à 50 kg
-Fr.
-28.– plus de 50 kg jusqu'à 100 kg
-Fr.
-33.– plus de 100 kg jusqu'à 200 kg
-Fr.
-50.– plus de 200 kg jusqu'à 500 kg
-Fr.
-65.– plus de 500 kg jusqu'à 1000 kg
-Fr.
-90.– plus de 1000 kg jusqu'à 2000 kg
-Fr.
-110.– plus de 2000 kg jusqu'à 3000 kg
-Fr.
-140.– plus de 3000 kg
-selon le tarif horaire (art. 1)
-et pour chaque balance supplémentaire:
-– jusqu'à 100 kg
-8.– plus de 100 kg jusqu'à 1000 kg
-40.– plus de 1000 kg jusqu'à 3000 kg
-70.– plus de 3000 kg
-selon le tarif horaire (art. 1)
+– plus de 5 kg jusqu'à 20 kg
 
-4.2.2.
+Fr.
+Fr.
 
-Pour le déplacement et le transport du matériel
-lors du contrôle des stations essence:
-– par station et
-– par pistolet
-– pour une colonne 2 temps
+14.17.-
 
-4.2.3
+– plus de 20 kg jusqu'à 50 kg
+
+Fr.
+
+28.-
+
+– plus de 50 kg jusqu'à 100 kg
+
+Fr.
+
+33.-
+
+– plus de 100 kg jusqu'à 200 kg
+
+Fr.
+
+50.-
+
+– plus de 200 kg jusqu'à 500 kg
+
+Fr.
+
+65.-
+
+– plus de 500 kg jusqu'à 1.000 kg
+
+Fr.
+
+90.- Fr.maximum
+250.- par
+
+– plus de 1.000 kg jusqu'à 2.000 kg
+
+Fr. 110.-
+
+– plus de 2.000 kg jusqu'à 3.000 kg
+– plus de 3.000 kg ou sur rendez-vous
 
 selon l'ordonnance sur les
 émoluments de vérification,
 du 23 novembre 2005
 
-Pour le déplacement, le transport du matériel et
-l'emploi des gaz de référence et d'étalonnage
-ainsi que l'utilisation de l'appareil mesureur de
-filtres gris lors du contrôle des appareils
-mesureurs des gaz d'échappement:
+au
+maximum
+Fr. 170.- par
+client et par
+jour
+
+au
+
+client et par
+jour
+
+Fr. 140.selon le tarif horaire (art. 1)
+et point 4.2.6 let. b ou c
+
+et pour chaque balance supplémentaire:
+– jusqu'à 100 kg
+– plus de 100 kg jusqu'à 200 kg
+
+Fr.
+Fr.
+
+au
+8.maximum
+20.- Fr. 170.- par
+
+– plus de 200 kg jusqu'à 1.000 kg
+
+Fr.
+
+40.-
+
+– plus de 1.000 kg jusqu'à 3.000 kg
+
+Fr.
+
+70.-
+
+client et par
+jour
+au
+maximum
+Fr. 250.- par
+client et par
+jour
+
+– plus de 3.000 kg
+4.2.2.
+
+selon le tarif horaire (art. 1)
+et point 4.2.6 let. b ou c
+Pour le déplacement et le transport du matériel
+lors du contrôle des stations essence:
+au
+– par station et
+Fr. 55.maximum
+– par pistolet
+Fr.
+6.- Fr. 170.- par
+client et par
+jour
+
+4.2.3
+
+4
+
+– pour une colonne 2 temps (seule)
+
+Fr.
+
+Pour le déplacement, le transport du matériel
+et l'emploi des gaz de référence et
+d'étalonnage ainsi que l'utilisation de l'appareil
+mesureur de filtres gris lors du contrôle des
+appareils mesureurs des gaz d'échappement:
 – pour le premier appareil
+
+Fr.
+
+20.-
+
+55.-
+
+806.15
 – par appareil supplémentaire
 – pour les gaz de référence et d'étalonnage
 – pour l'utilisation de l'appareil mesureur de
 filtres gris
+4.2.4.
+
+4.2.5.
+
+4.2.6.
 
 Fr.
 Fr.
-Fr.
 
-55.6.20.-
-
-Fr.
-Fr.
-Fr.
-
-55.25.45.-
+25.45.-
 
 selon le tarif METAS
 
-4.2.4.
-
-Pour l'utilisation de la jauge étalon de 2000 litres:
+Pour l'utilisation de la jauge étalon de 2.000
+litres:
 – par vérification
 Fr.
 150.– pour son déplacement
 selon le tarif horaire (art. 1)
-
-4.2.5.
-
-Pour l'utilisation de la jauge étalon de 60 litres:
-– par vérification
-
-4.2.6.
-
-4
-
+et point 4.2.6 let. b ou c
+Pour l'utilisation des jauges étalons de 30 et 60
+litres:
+– par vérification et station
 Fr.
-
-Pour tous autres travaux, instruments et
+40.Pour tous autres travaux, instruments et
 matériels nécessaires à la vérification:
-
-Fr.
-
-30.-
-
-806.15
 a. travaux
 b. frais de déplacement (véhicule léger)
 
@@ -495,7 +569,7 @@ Certificats de vérification et de contrôle
 
 Fr.
 
-60.-
+60.- pièce
 
 5.
 
@@ -558,9 +632,6 @@ Affaires vétérinaires
 7.1.
 
 Contrôles:
-– contrôle d'une pharmacie privée de vétérinaire
-– contrôle de la remise de médicaments
-vétérinaires à des apiculteurs
 
 Fr.
 
@@ -580,9 +651,14 @@ Fr.
 30.–
 1.- Fr./km
 
-Fr.
+5
 
-150.–
+806.15
+– contrôle d'une pharmacie privée de vétérinaire
+– contrôle de la remise de médicaments
+vétérinaires à des apiculteurs
+
+250.– à 750.-
 
 Fr.
 
@@ -612,13 +688,6 @@ Fr.
 Autorisations:
 – autorisation de pratiquer en qualité de
 médecin-vétérinaire
-
-Fr.
-
-400.– à 600.–
-5
-
-806.15
 – autorisation de pratiquer en qualité d'assistant
 avec diplôme étranger non reconnu équivalent
 – autorisation de pratiquer en qualité de
@@ -633,6 +702,7 @@ vétérinaire
 pharmacie privée de vétérinaire
 – autorisation de remise de médicaments
 vétérinaires à des apiculteurs
+
 7.4.
 
 Blocs d'ordonnances vétérinaires:
@@ -648,7 +718,9 @@ de surveillance, mise en quarantaine:
 
 8.2.
 
-6
+Fr.
+
+400.– à 600.–
 
 Fr.
 
@@ -713,18 +785,27 @@ l'exportation de bovins
 
 Fr.
 
-9.2
-
 établissement d'un certificat pour l'exportation
 
 Fr.
+
+a. premier certificat
+
 Fr.
 
+9.2
+
+6
+
+Fr.
+
+16.–
 60.–
+
+806.15
 
 9.3
 
-a. premier certificat
 b. certificats ultérieurs pour une même
 entreprise, ne nécessitant pas de nouveaux
 contrôles
@@ -764,10 +845,6 @@ selon tarif spécial
 10.
 
 Divers mandats pour tiers
-
-16.–
-
-806.15
 – frais d'analyse
 
 – frais d'expertise
@@ -789,19 +866,13 @@ Fr.
 
 11.
 
-Contrôle de l'indication des prix
+Police du commerce
 
 11.1.
 
-Contrôles ayant donné lieu à contestation,
-prestations
-spéciales et autres contrôles qui ne sont pas
-effectués d'office et qui occasionnent un
-surcroît de travail dépassant le cadre des
-contrôles ordinaires
-
-selon chiffre
-1.2
+Contrôles ayant donné lieu à contestation, Tarif horaire selon
+prestations spéciales dont les émoluments ne articles prévus mais
+au minimum Fr. 30.sont pas fixés par d'autres dispositions
 
 Art. 316) 1Les émoluments fixés aux articles 1 et 2 peuvent être réduits selon
 les règles suivantes:
@@ -827,6 +898,20 @@ Sont abrogées les dispositions légales suivantes:
 cantonal, du 22 janvier 200317);
 - l'arrêté concernant les émoluments perçus par le service vétérinaire
 cantonal, du 12 novembre 200318);
+
+16)
+
+er
+
+Teneur selon A du 21 décembre 2011 (FO 2011 N° 51) avec effet au 1 janvier 2012
+FO 2003 N° 8
+18)
+FO 2003 N° 88
+17)
+
+7
+
+806.15
 - le règlement concernant l'office de vérification en métrologie, du 23
 décembre 199819).
 Entrée en vigueur
@@ -842,16 +927,8 @@ Le présent arrêté entre en vigueur le 1er janvier 2007.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-16)
-
-er
-
-Teneur selon A du 21 décembre 2011 (FO 2011 N° 51) avec effet au 1 janvier 2012
-FO 2003 N° 8
-18)
-FO 2003 N° 88
 19)
-FO 1999 N° 1
-17)
 
-7
+8
+
+FO 1999 N° 1
