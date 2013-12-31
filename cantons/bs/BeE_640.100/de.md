@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BeE 640.100"
 title: "Steuerordnung der Gemeinde Bettingen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/22191/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/22193/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5063"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ BeE 640.100
 Steuerordnung
 
 Steuerordnung der Gemeinde Bettingen 1)
-Vom 7. Dezember 1999 (Stand 1. Januar 2013)
+Vom 7. Dezember 1999 (Stand 1. Januar 2014)
 Die Gemeindeversammlung der Einwohnergemeinde Bettingen,
 gestützt auf § 9 des Gemeindegesetzes vom 17. Oktober 1984 2) und
 auf § 6 der Gemeindeordnung der Einwohnergemeinde Bettingen
@@ -116,8 +116,8 @@ des Bundesgesetzes über Schuldbetreibung und Konkurs gleichgestellt.
 
 Provisorischer Bezug der Einkommens- und Vermögenssteuer 8)
 
-Soweit die Veranlagung der kantonalen Steuer im Zeitpunkt der
-Fälligkeit der Steuer noch nicht vorliegt, findet ein provisorischer Bezug statt.
+Soweit die Veranlagung der kantonalen Steuer im Zeitpunkt der Fälligkeit der Steuer noch nicht vorliegt, findet ein provisorischer Bezug
+statt.
 2
 Der provisorische Bezug erfolgt aufgrund der Steuerrechnung des
 Vorjahres oder aufgrund des voraussichtlichen Steuerbetrags.
@@ -128,10 +128,9 @@ Abschnittstitel II in der Fassung des GVB vom 4. 12. 2007 (wirksam seit 1. 1.
 § 4 Abs. 2 in der Fassung des GVB vom 4. 12. 2007 (wirksam seit 1. 1. 2008,
 publiziert am 3. 12. 2008).
 7)
-§ 5 in der Fassung des GVB vom 4. 12. 2007 (wirksam seit 1. 1. 2008, publi ziert am 3. 12. 2008).
+§ 5 in der Fassung des GVB vom 4. 12. 2007 (wirksam seit 1. 1. 2008, publiziert am 3. 12. 2008).
 8)
-§ 8 Titel in der Fassung des GVB vom 4. 12. 2007 (wirksam seit 1. 1. 2008,
-publiziert am 3. 12. 2008).
+§ 8 Titel in der Fassung des GVB vom 4. 12. 2007 (wirksam seit 1. 1. 2008, pu bliziert am 3. 12. 2008).
 5)
 
 6)
@@ -172,7 +171,9 @@ Steuergesetzes fest.
 
 Einsprache
 
-Gegen die Steuerrechnung oder eine sonstige Verfügung der Gemeinde kann die betroffene Person innert 30 Tagen bei der Gemeindeverwaltung Einsprache erheben.
+Gegen die Steuerrechnung oder eine sonstige Verfügung der
+Gemeinde kann die betroffene Person innert 30 Tagen bei der
+Gemeindeverwaltung Einsprache erheben.
 2
 Einsprache kann auch gegen eine provisorische Steuerrechnung erhoben werden, wenn glaubhaft gemacht wird, dass die voraussichtliche Steuerforderung tiefer ist als der in Rechnung gestellte Betrag.
 3
@@ -201,7 +202,7 @@ Für die Steuerperiode 2001 wird die Einkommenssteuer der natürlichen Personen 
 publiziert am 3. 12. 2008).
 § 10 Abs. 2: Zinssätze siehe Anhang.
 11)
-§ 12 in der Fassung des GVB vom 11. 12. 2001 (wirksam seit 1. 1. 2001, publiziert am 13. 2. 2002);
+§ 12 in der Fassung des GVB vom 11. 12. 2001 (wirksam seit 1. 1. 2001, publi ziert am 13. 2. 2002);
 12)
 § 12 Abs. 2 aufgehoben durch GVB vom 4. 12. 2007 (wirksam seit 1. 1. 2008,
 publiziert am 3. 12. 2008).
@@ -261,11 +262,13 @@ BeE 640.100
 Anhang
 zu § 10 Abs. 2
 
-Vergütungs- und Verzugszins für Steuerzahlungen 2013:
+Vergütungs- und Verzugszins für Steuerzahlungen:
 Der Vergütungs- und Verzugszinssatz ist wie folgt festgelegt worden:
-- Vergütungszins vom 1. 1. – 31. 8. 2013 auf Vorauszahlungen: 1,5 % (GB
-vom 20. 10. 2012, KtBl 2012 II 1852);
-- Verzugszins für das Steuerjahr 2013 auf Steuerausständen: 4 % (GB vom
-20. 10. 2012, KtBl 2012 II 1852).
+- Vergütungszins vom 1. 1. – 31. 8. 2013 auf Vorauszahlungen: 1,5 %,
+Verzugszins für das Steuerjahr 2013 auf Steuerausständen: 4 %
+(GB vom 20. 10. 2012, KtBl 2012 II 1852);
+- Vergütungszins vom 1. 1. - 31. 8. 2014 auf Vorauszahlungen: 1,5 %,
+Verzugszins für das Steuerjahr 2014 auf Steuerausstände: 4 %
+(GB vom 14. 10. 2013 (KtBl 2013 II 1809).
 
 1
