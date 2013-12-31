@@ -4,8 +4,8 @@ sr: "810.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/279"
 title: "Loi fédérale du 8 octobre 2004 sur la transplantation d'organes, de tissus et de cellules (Loi sur la transplantation)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/279/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-279-20130101-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/279/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-279-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Loi fédérale
 sur la transplantation d’organes, de tissus et de cellules
 (Loi sur la transplantation)
-du 8 octobre 2004 (Etat le 1er juillet 2007)
+du 8 octobre 2004 (Etat le 1er janvier 2014)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 119a, al. 1 et 2, de la Constitution1,
@@ -65,6 +65,10 @@ d.
 
 de gamètes, d’ovules imprégnés et d’embryons dans le cadre de la procréation médicalement assistée des êtres humains.
 
+3 L’utilisation d’organes, de tissus ou de cellules destinés à des transplantations
+autogènes est régie par les art. 36 et 50 à 71. Le Conseil fédéral peut, pour les
+organes, les tissus et les cellules destinés à une transplantation autogène, qui sont
+
 RO 2007 1935
 1
 RS 101
@@ -77,10 +81,6 @@ FF 2002 19
 
 Médecine et dignité humaine
 
-3 L’utilisation d’organes, de tissus ou de cellules destinés à des transplantations
-
-autogènes est régie par les art. 36 et 50 à 71. Le Conseil fédéral peut, pour les
-organes, les tissus et les cellules destinés à une transplantation autogène, qui sont
 traités avant la transplantation, édicter des dispositions visant à assurer la qualité et
 la sécurité de l’opération. Les transplants standardisés destinés à des transplantations
 autogènes sont régis par les art. 4, 7, al. 2, let. b, 49 et 63 à 65.
@@ -134,7 +134,7 @@ cellules souches issues de sang ombilical.
 
 2
 
-Loi sur la transplantation
+Transplantation. LF
 
 Chapitre 2
 Section 1
@@ -216,15 +216,16 @@ elle a consenti, avant son décès, à un tel prélèvement;
 b.
 
 le décès a été constaté.
+
+2 En l’absence de tout document attestant le consentement ou le refus de la personne
+
+décédée, il est demandé aux proches s’ils ont connaissance d’une déclaration de don.
 3
 
 810.21
 
 Médecine et dignité humaine
 
-2 En l’absence de tout document attestant le consentement ou le refus de la personne
-
-décédée, il est demandé aux proches s’ils ont connaissance d’une déclaration de don.
 3 Si les proches n’ont pas connaissance d’une telle déclaration, un prélèvement
 
 d’organes, de tissus ou de cellules ne peut être effectué que s’ils y consentent. En
@@ -289,18 +290,18 @@ Indépendance du personnel soignant
 
 1 Le médecin qui constate le décès d’une personne ne peut:
 
-4
-
-Loi sur la transplantation
-
-810.21
-
 a.
+
+4
 
 participer ni au prélèvement ni à la transplantation d’organes, de tissus ou de
 cellules;
 
+Transplantation. LF
+
 b.
+
+810.21
 
 recevoir de directives d’un médecin spécialisé qui participe au prélèvement
 ou à la transplantation.
@@ -378,12 +379,6 @@ g.
 le donneur, capable de discernement mais encore mineur, a donné son
 consentement libre et éclairé, par écrit;
 
-5
-
-810.21
-
-Médecine et dignité humaine
-
 h.
 
 aucun indice ne donne à penser que la personne incapable de discernement
@@ -392,6 +387,12 @@ s’opposerait à un prélèvement;
 i.
 
 une autorité indépendante a donné son autorisation.
+
+5
+
+810.21
+
+Médecine et dignité humaine
 
 3 Les donneurs incapables de discernement sont associés dans toute la mesure du
 
@@ -458,13 +459,9 @@ Champ d’application
 1 La présente section régit l’attribution d’organes lorsque les donneurs n’ont pas
 
 désigné de receveur.
-6
-
-Loi sur la transplantation
-
-810.21
-
 2 Le Conseil fédéral:
+
+6
 
 a.
 
@@ -475,7 +472,11 @@ b.
 peut déclarer la présente section applicable à l’attribution de tissus et de
 cellules.
 
+Transplantation. LF
+
 Art. 17
+
+810.21
 
 Non-discrimination
 
@@ -544,12 +545,8 @@ c.
 
 organise et coordonne au niveau national toutes les activités relatives aux
 attributions;
-7
 
-810.21
 d.
-
-Médecine et dignité humaine
 
 collabore avec les organisations étrangères compétentes pour les attributions.
 
@@ -558,7 +555,12 @@ collabore avec les organisations étrangères compétentes pour les attributions
 conserve durant 10 ans.
 4 Le Conseil fédéral règle la procédure applicable aux attributions.
 
+7
+
+810.21
 Art. 20
+
+Médecine et dignité humaine
 
 Communication des noms des patients nécessitant
 une transplantation
@@ -601,14 +603,7 @@ prêtent à un prélèvement d’organes. Le Conseil fédéral précise les donn
 
 a déclaré sa volonté de donner de son vivant un organe à une personne inconnue sont
 tenus de communiquer le nom de ce donneur potentiel au service national des attributions.
-
-8
-
-Loi sur la transplantation
-
 Art. 23
-
-810.21
 
 Echange d’organes avec l’étranger
 
@@ -625,6 +620,12 @@ sens de l’art. 18, al. 2.
 service national des attributions peut conclure avec des organisations
 d’attribution étrangères des conventions sur la réciprocité des échanges d’organes.
 Ces conventions sont soumises à l’approbation de l’Office fédéral de la santé publique (office).
+
+8
+
+Transplantation. LF
+
+810.21
 
 Section 5
 Prélèvement, stockage, importation, exportation et préparation
@@ -675,12 +676,6 @@ Préparation
 Le Conseil fédéral peut édicter des dispositions sur la préparation des organes, des
 tissus et des cellules. Ce faisant, il tient compte des directives et des normes internationales reconnues.
 
-9
-
-810.21
-
-Médecine et dignité humaine
-
 Section 6
 
 Transplantation
@@ -697,6 +692,12 @@ habilités à transplanter des organes.
 a.
 
 si les exigences relatives aux qualifications professionnelles et à l’exploitation sont remplies;
+
+9
+
+810.21
+
+Médecine et dignité humaine
 
 b.
 
@@ -742,8 +743,6 @@ Aptitude du donneur
 examiner l’aptitude du donneur à cette fin.
 2 Sont exclus des donneurs:
 
-10
-
 a.
 
 les personnes sur lesquelles ont été transplantés des organes, des tissus ou
@@ -753,13 +752,9 @@ b.
 
 les personnes qui ne sont pas visées à la let. a et dont les organes, tissus ou
 cellules peuvent transmettre des agents pathogènes ou être responsables à un
-
-Loi sur la transplantation
-
-810.21
-
 autre titre de la dégradation de l’état de santé du receveur; l’art. 31, al. 2,
 let. c, est réservé.
+
 3 Le Conseil fédéral fixe les exigences relatives à l’aptitude du donneur, la compé-
 
 tence d’établir cette aptitude et les données qui doivent être relevées à cette occasion.
@@ -771,6 +766,13 @@ Obligation d’effectuer des tests
 
 s’assurer qu’ils ont été testés afin de détecter la présence d’agents pathogènes ou
 d’indices d’une telle présence.
+
+10
+
+Transplantation. LF
+
+810.21
+
 2 Le Conseil fédéral détermine notamment:
 
 a.
@@ -828,6 +830,10 @@ Obligation de conserver les enregistrements et les documents
 1 Les enregistrements requis à l’art. 34 et tous les documents importants doivent être
 
 conservés durant 20 ans.
+2 En cas de cessation des activités avant l’expiration de ce délai, tous les enregistre-
+
+ments et documents sont conservés en lieu sûr ou, si cela n’est pas possible, remis à
+l’office.
 
 11
 
@@ -835,33 +841,45 @@ conservés durant 20 ans.
 
 Médecine et dignité humaine
 
-2 En cas de cessation des activités avant l’expiration de ce délai, tous les enregistre-
-
-ments et documents sont conservés en lieu sûr ou, si cela n’est pas possible, remis à
-l’office.
-
 Section 8
 
 Essais cliniques
 
-Art. 36
-1 Les essais cliniques de transplantation d’organes, de tissus ou de cellules d’origine
+Art. 363
+1 Avant d’être effectués, les essais cliniques de transplantation d’organes, de tissus
 
-humaine qui ne sont pas soumis au régime de l’autorisation selon l’art. 38 doivent
-être annoncés à l’office avant leur exécution.
-2 L’office peut interdire un essai clinique ou subordonner son exécution à des condi-
+ou de cellules d’origine humaine requièrent l’autorisation de l’office. Le Conseil
+fédéral peut soustraire au régime de l’autorisation des essais cliniques déterminés ou
+prévoir de les soumettre à une obligation d’annoncer.
+2 L’office vérifie que les organes, tissus ou cellules utilisés dans le cadre de l’essai
 
-tions et charges si les exigences fixées dans la présente loi ne sont pas remplies. Il
-peut contrôler l’exécution d’un essai clinique en tout temps.
-3 Le Conseil fédéral peut, en lieu et place de l’obligation d’annoncer, soumettre au
+clinique remplissent les exigences posées par la présente loi. Il peut contrôler
+l’exécution d’un essai clinique en tout temps.
+3 Le Conseil fédéral édicte des dispositions de procédure. Il peut soumettre à autori-
 
-régime de l’autorisation des essais cliniques déterminés tels que les essais portant
-sur des organes, des tissus ou des cellules obtenus selon les techniques du génie
-génétique.
-4 L’office doit être avisé de la clôture ou de l’interruption des essais cliniques.
-5 Au surplus, les art. 53 à 57 de la loi du 15 décembre 2000 sur les produits théra-
+sation toute modification relative à un essai clinique.
+4 Il peut prévoir une obligation d’annoncer et d’informer, en particulier dans les cas
 
-peutiques (LPTh)3 s’appliquent par analogie aux essais cliniques.
+suivants:
+a.
+
+l’essai clinique est terminé ou interrompu;
+
+b.
+
+des événements indésirables surviennent au cours de l’essai clinique;
+
+c.
+
+des événements survenant lors de l’essai clinique peuvent porter atteinte à la
+sécurité ou à la santé des personnes y participant.
+
+5 Le Conseil fédéral édicte les dispositions requises en vertu des al. 3 et 4 en tenant
+
+compte des réglementations internationales reconnues.
+6 La loi du 30 septembre 2011 relative à la recherche sur l’être humain4 s’applique
+
+en outre aux essais cliniques.
 
 Section 9
 Utilisation de tissus ou de cellules issus d’embryons ou de fœtus
@@ -876,16 +894,25 @@ indépendamment d’une transplantation ultérieure de tissus ou de cellules iss
 l’embryon ou du fœtus.
 2 Il est interdit:
 
+a.
+
 3
+4
 
 12
-
-a.
 
 de conserver artificiellement en vie des embryons surnuméraires entiers
 développés au-delà du septième jour ou des embryons ou des fœtus entiers
 provenant d’avortements dans le but d’y prélever des tissus et des cellules à
 des fins de transplantation;
+
+Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 30 sept. 2011 relative à la recherche
+sur l’être humain, en vigueur depuis le 1er janv. 2014 (RO 2013 3215; FF 2009 7259)
+RS 810.30
+
+Transplantation. LF
+
+810.21
 
 b.
 
@@ -895,13 +922,8 @@ sur une personne désignée par la femme dont la grossesse est interrompue;
 c.
 
 d’utiliser, pour une transplantation, des tissus ou des cellules issus d’embryons ou de fœtus provenant de femmes incapables de discernement.
-RS 812.21
-
-Loi sur la transplantation
 
 Art. 38
-
-810.21
 
 Régime de l’autorisation
 
@@ -968,6 +990,13 @@ Les personnes qui participent à la transplantation ne doivent pas influencer le
 personnel médical qui procède à l’interruption de grossesse ou à la procréation
 médicalement assistée. Elles ne peuvent pas y participer ni donner de directives aux
 personnes qui participent à l’intervention.
+
+13
+
+810.21
+
+Médecine et dignité humaine
+
 Art. 42
 
 Dispositions édictées par le Conseil fédéral
@@ -977,11 +1006,6 @@ a.
 
 les exigences auxquelles doit satisfaire l’information au sens des art. 39 et
 40;
-13
-
-810.21
-
-Médecine et dignité humaine
 
 b.
 
@@ -1064,6 +1088,10 @@ d’enregistrer les données de manière à pouvoir identifier le receveur et
 retracer l’animal sur lequel le prélèvement a été effectué, ainsi que les
 échantillons biologiques prélevés;
 
+Transplantation. LF
+
+810.21
+
 e.
 
 de conserver et, à la demande de l’autorité compétente, de produire les enregistrements et les échantillons biologiques prélevés;
@@ -1072,13 +1100,9 @@ f.
 
 de prendre dans les plus brefs délais, lors de la constatation de faits qui
 peuvent avoir des conséquences importantes en matière de santé publique,
-
-Loi sur la transplantation
-
-810.21
-
 toutes les mesures qui s’imposent et d’en aviser immédiatement les autorités
 compétentes.
+
 Art. 45
 
 Tests obligatoires
@@ -1087,7 +1111,6 @@ Quiconque prélève ou transplante des organes, des tissus ou des cellules d’o
 animale ou des transplants standardisés issus de ceux-ci doit s’assurer qu’ils ont été
 testés afin de détecter la présence d’agents pathogènes ou d’indices d’une telle
 présence.
-
 Art. 46
 
 Sûretés
@@ -1209,7 +1232,8 @@ Transplants standardisés
 Art. 49
 1 En sus des dispositions de la présente loi, les art. 3, 5 à 33, 58 à 67 ainsi que les
 
-art. 84 à 90 LPTh4 s’appliquent par analogie à l’utilisation de transplants standardisés.
+art. 84 à 90 de la loi du 15 décembre 2000 sur les produits thérapeutiques (LPTh)5
+s’appliquent par analogie à l’utilisation de transplants standardisés.
 2 L’Institut suisse des produits thérapeutiques est également compétent pour mener
 
 des inspections concernant les transplants standardisés conformément à l’art. 60,
@@ -1218,21 +1242,20 @@ al. 2, LPTh.
 
 de transplants standardisés issus d’organes, de tissus ou de cellules d’origine
 humaine.
+4 Quiconque prélève des organes, des tissus ou des cellules en vue de la fabrication
 
-4
+de transplants standardisés doit vérifier l’aptitude du donneur au sens de l’art. 36
+LPTh.
+5
 
 16
 
 RS 812.21
 
-Loi sur la transplantation
+Transplantation. LF
 
 810.21
 
-4 Quiconque prélève des organes, des tissus ou des cellules en vue de la fabrication
-
-de transplants standardisés doit vérifier l’aptitude du donneur au sens de l’art. 36
-LPTh.
 5 L’art. 86, al. 1, let. d, LPTh s’applique également à l’utilisation de transplants
 
 standardisés d’origine humaine.
@@ -1300,16 +1323,18 @@ a.
 b.
 
 à la tenue du registre des cellules souches prévu à l’art. 62;
-17
 
-810.21
 c.
-
-Médecine et dignité humaine
 
 au contrôle au sens de l’art. 63.
 
 3 Le Conseil fédéral pourvoit à la rémunération des tâches déléguées.
+
+17
+
+810.21
+
+Médecine et dignité humaine
 
 Art. 55
 
@@ -1364,8 +1389,6 @@ continue du personnel médical.
 
 3 Le coordinateur local veille notamment à ce que:
 
-18
-
 a.
 
 les donneurs et leurs proches soient pris en charge de manière appropriée;
@@ -1375,10 +1398,6 @@ b.
 le nom des donneurs soit communiqué au service national des attributions
 (art. 22).
 
-Loi sur la transplantation
-
-810.21
-
 Section 3
 Obligation de garder le secret et communication des données
 Art. 57
@@ -1387,7 +1406,14 @@ Obligation de garder le secret
 
 Toute personne chargée de l’exécution de la présente loi est tenue de garder le
 secret.
+
+18
+
+Transplantation. LF
+
 Art. 58
+
+810.21
 
 Confidentialité des données
 
@@ -1443,13 +1469,6 @@ dans chaque cas, son consentement par écrit.
 
 Conseil fédéral règle les modalités de la communication des données et
 l’information des personnes concernées.
-
-19
-
-810.21
-
-Médecine et dignité humaine
-
 Art. 60
 
 Echange de données avec les autorités étrangères et les organisations
@@ -1466,10 +1485,16 @@ a.
 des conventions internationales ou des décisions émanant d’organisations
 internationales l’exigent;
 
+19
+
+810.21
+
+Médecine et dignité humaine
+
 b.
 
 cela est indispensable pour prévenir un risque imminent pour la vie ou la
-santé, ou
+santé; ou
 
 c.
 
@@ -1512,13 +1537,6 @@ Art. 62
 
 plantées sur un receveur déterminé. Les données saisies dans le registre ne peuvent
 être utilisées que dans le but susmentionné.
-
-20
-
-Loi sur la transplantation
-
-810.21
-
 3 Sont saisies dans le registre les données nécessaires à l’établissement de la compa-
 
 tibilité des tissus, soit les données concernant:
@@ -1538,6 +1556,10 @@ but mentionné à l’al. 2 l’exige.
 données la concernant soient radiées.
 6 Le Conseil fédéral précise le type des cellules souches gérées dans ce registre.
 
+20
+
+Transplantation. LF
+
 Section 6
 
 Contrôle et mesures
@@ -1545,6 +1567,8 @@ Contrôle et mesures
 Art. 63
 
 Contrôle
+
+810.21
 
 1 L’office s’assure que les dispositions de la présente loi sont respectées. A cet effet,
 
@@ -1592,11 +1616,6 @@ b.
 mettre sous séquestre ou éliminer des organes, des tissus, des cellules ou des
 transplants standardisés qui sont susceptibles de menacer la santé ou ne sont
 pas conformes à la présente loi;
-21
-
-810.21
-
-Médecine et dignité humaine
 
 c.
 
@@ -1616,6 +1635,12 @@ tissus, des cellules ou des transplants standardisés contestés.
 habilités à saisir à la frontière ou dans les entrepôts des douanes les envois
 d’organes, de tissus, de cellules ou de transplants standardisés suspectés et à demander le concours de l’office. Celui-ci procède aux investigations ultérieures nécessaires et prend les mesures qui s’imposent.
 
+21
+
+810.21
+
+Médecine et dignité humaine
+
 Section 7
 
 Financement
@@ -1625,7 +1650,6 @@ Art. 66
 Répartition des tâches
 
 La Confédération et les cantons supportent, chacun dans leur domaine de compétence, les coûts liés à l’exécution de la présente loi.
-
 Art. 67
 
 Emoluments
@@ -1648,17 +1672,11 @@ la prescription et l’exécution de mesures.
 
 la présente loi par les autorités fédérales.
 
-22
-
-Loi sur la transplantation
-
 Section 8
-
-810.21
 
 Voies de droit
 
-Art. 685
+Art. 686
 1 Les décisions prises en application de la présente loi et de ses dispositions
 d’exécution peuvent faire l’objet d’un recours devant le Tribunal administratif
 fédéral.
@@ -1672,7 +1690,7 @@ dure fédérale.
 
 Chapitre 6
 
-Dispositions pénales6
+Dispositions pénales7
 
 Art. 69
 
@@ -1680,13 +1698,26 @@ Délits
 
 1 Est passible de l’emprisonnement ou d’une amende de 200 000 francs au plus, à
 
-moins qu’il n’ait commis une infraction plus grave au sens du code pénal7, quiconque, intentionnellement:
-
-5
-
+moins qu’il n’ait commis une infraction plus grave au sens du code pénal8, quiconque, intentionnellement:
 6
 
 7
+
+8
+
+22
+
+Nouvelle teneur selon le ch. I 11 de l’O de l’Ass. féd. du 20 déc. 2006 concernant
+l’adaptation d’actes législatifs aux disp. de la LF sur le TF et de la LF sur le TAF, en
+vigueur depuis le 1er juil. 2007 (RO 2006 5599; FF 2006 7351).
+A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
+selon la clé de conversion de l’art. 333 al. 2 à 6 CP (RS 311.0), dans la teneur de la LF du
+13 déc. 2002 (RO 2006 3459; FF 1999 1787).
+RS 311.0
+
+Transplantation. LF
+
+810.21
 
 a.
 
@@ -1721,20 +1752,6 @@ f.
 prélève des organes, des tissus ou des cellules sur des personnes vivantes
 mineures ou incapables de discernement, sans que les conditions requises
 soient remplies (art. 13, al. 2 et 3);
-Nouvelle teneur selon le ch. I 11 de l’O de l’Ass. féd. du 20 déc. 2006 concernant
-l’adaptation d’actes législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi
-sur le Tribunal administratif fédéral, en vigueur depuis le 1er juillet 2007 (RO 2006 5599;
-FF 2006 7351).
-A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
-selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
-de la LF du 13 déc. 2002 (RO 2006 3459).
-RS 311.0
-
-23
-
-810.21
-
-Médecine et dignité humaine
 
 g.
 
@@ -1780,6 +1797,13 @@ la donneuse ou du couple concerné (art. 39 et 40).
 2 Si l’auteur agit par métier, il est puni d’un emprisonnement de cinq ans au plus ou
 
 d’une amende de 500 000 francs au plus.
+
+23
+
+810.21
+
+Médecine et dignité humaine
+
 3 Si l’auteur agit par négligence, il est puni d’un emprisonnement de six mois au plus
 
 ou d’une amende de 100 000 francs au plus.
@@ -1791,9 +1815,6 @@ Contraventions
 
 tionnellement ou par négligence, et à condition qu’il n’ait pas commis de délit au
 sens de l’art. 69:
-
-24
-
 a.
 
 contrevient aux dispositions régissant le prélèvement d’organes, de tissus ou
@@ -1813,10 +1834,6 @@ d.
 contrevient aux obligations de communiquer et d’annoncer (art. 20, 21, al. 3,
 22, 24, 29, 36 et 62, al. 4);
 
-Loi sur la transplantation
-
-810.21
-
 e.
 
 accepte, sans y être autorisé, des organes provenant de l’étranger (art. 23,
@@ -1831,7 +1848,7 @@ autorisation ou sans satisfaire aux charges liées à l’octroi de l’autorisa
 g.
 
 contrevient à l’obligation de garder le secret sans avoir enfreint les art. 320
-et 321 du code pénal8 (art. 57);
+et 321 du code pénal9 (art. 57);
 
 h.
 
@@ -1858,10 +1875,21 @@ Art. 71
 Compétence et droit pénal administratif
 
 1 La poursuite et le jugement des infractions incombent aux cantons.
+
+9
+
+24
+
+RS 311.0
+
+Transplantation. LF
+
+810.21
+
 2 Les art. 6 et 7 (infractions commises dans une entreprise) et 15 (faux dans les titres,
 
 obtention frauduleuse d’une constatation fausse) de la loi fédérale du 22 mars 1974
-sur le droit pénal administratif9 sont applicables.
+sur le droit pénal administratif10 sont applicables.
 
 Chapitre 7
 
@@ -1871,36 +1899,13 @@ Art. 72
 
 Abrogation du droit en vigueur
 
-L’arrêté fédéral du 22 mars 1996 sur le contrôle des transplants10 est abrogé.
+L’arrêté fédéral du 22 mars 1996 sur le contrôle des transplants11 est abrogé.
 Art. 73
 
 Modification du droit en vigueur
 
 Les lois mentionnées ci-après sont modifiées comme suit:
-1. Loi fédérale du 18 juin 1993 sur la responsabilité du fait des produits11
-Art. 3, al. 2
-8
-9
-10
-11
-
-RS 311.0
-RS 313.0
-[RO 1996 2296, 2001 1505 2790 annexe ch. 7, 2002 3335 art. 1, 2005 4779]
-RS 221.112.944. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-25
-
-810.21
-
-Médecine et dignité humaine
-
-...
-Art. 5, al. 1bis
-...
-2. Loi fédérale d’organisation judiciaire du 16 décembre 194312
-Art. 100, al. 1, let. z
-...
+…12
 Art. 74
 
 Disposition transitoire
@@ -1927,25 +1932,22 @@ Référendum et entrée en vigueur
 
 Date de l’entrée en vigueur: 1er juillet 200714
 
+10
+11
 12
-
 13
 14
 
+RS 313.0
+[RO 1996 2296, 2001 1505 2790 annexe ch. 7, 2002 3335 art. 1, 2005 4779]
+Les mod. peuvent être consultées au RO 2007 1935.
+[RO 2001 1505]
+ACF du 16 mars 2007
+
+25
+
+810.21
+
 26
 
-[RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
-1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
-1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886
-art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe
-ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1
-1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750
-art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 appendice
-ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2,
-2000 273 annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4
-894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988
-annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1,
-2004 1985 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7, 2006 2003
-ch. III. RO 2006 1205 art. 131 al. 1].
-[RO 2001 1505]
-ACF du 16 mars 2007 (RO 2007 1960).
+Médecine et dignité humaine
