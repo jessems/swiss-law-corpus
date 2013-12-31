@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "172.215.1"
 title: "RÈGLEMENT sur les départements de l'administration"
 lang: "fr"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/104754/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/104756/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20068"
 format: "pdf"
 ---
 
-Adopté le 02.07.2012, entrée en vigueur le 01.07.2012 - Etat au 01.07.2012 (en vigueur)
+Adopté le 02.07.2012, entrée en vigueur le 01.07.2012 - Etat au 01.01.2014 (en vigueur)
 
 RÈGLEMENT
 sur les départements de l'administration
@@ -25,7 +25,7 @@ vu les articles 61, alinéas 1 et 2 de la loi du 11 février 1970 sur l'organisa
 vu le préavis de la Chancellerie d'Etat
 arrête
 
-Art. 1
+Art. 1 1
 1
 
 Les départements portent les noms suivants :
@@ -37,9 +37,9 @@ Les départements portent les noms suivants :
 –
 –
 
-Département de la sécurité et de l'environnement
+Département du territoire et de l'environnement
 Département de la formation, de la jeunesse et de la culture
-Département de l'intérieur
+Département des institutions et de la sécurité
 Département de la santé et de l'action sociale
 Département de l'économie et du sport
 Département des infrastructures et des ressources humaines
@@ -63,15 +63,18 @@ délégations, la coordination des activités touchant plus d'un département es
 –
 –
 –
+–
 
 la Chancellerie d'Etat
 le Collège des secrétaires généraux
 les services à caractère général ou en charge de missions transversales
 les services désignés et les organes institués par le Conseil d'Etat pour des objets, affaires, démarches et projets
 spécifiques
-– les services désignés et les organes institués par deux ou plusieurs départements dans le cadre d'un domaine de
+les services désignés et les organes institués par deux ou plusieurs départements dans le cadre d'un domaine de
 collaboration commun.
+
 2
+
 Lorsqu'il entreprend une démarche ou un projet de portée interdépartementale en y attachant une structure propre, le
 Conseil d'Etat veille à la cohérence entre l'action de cette dernière et le fonctionnement de l'administration, ainsi qu'à la
 qualité et à l'efficacité des liaisons avec les services.
@@ -84,34 +87,32 @@ collaboration que fait naître la nouvelle organisation soit assurée entre les 
 
 Au besoin, il en fixe les modalités par voie d'arrêté.
 
-Art. 5
+Art. 5 1
 1
 
-Les attributions et les domaines relevant de la compétence du Département de la sécurité et de l'environnement sont
+Les attributions et les domaines relevant de la compétence du Département du territoire et de l'environnement sont
 notamment les suivants :
 –
 –
-–
-–
-–
-–
-–
 
-Sécurité publique
+Développement et aménagement du territoire, améliorations foncières
 Circulation et navigation
-Sécurité civile et militaire
-Eaux, protection de l'environnement, énergie
-Forêts, faune et nature
-Défense contre l'incendie et les éléments naturels
-Lutte contre les nuisances
 
 172.215.1
+–
+–
+–
+–
 –
 –
 –
 
 R. départements de l'administration
 
+Eaux, protection de l'environnement, énergie
+Forêts, faune et nature
+Défense contre l'incendie et les éléments naturels
+Lutte contre les nuisances
 Consommation, laboratoire cantonal, poids et mesures
 Affaires vétérinaires
 Egalité entre femmes et hommes.
@@ -139,10 +140,11 @@ Protection de la jeunesse
 Appui à la formation, bourses, orientation scolaire et professionnelle, écoles en santé, psychologie scolaire
 Enseignement spécialisé.
 
-Art. 7
+Art. 7 1
 1
 
-Les attributions et les domaines relevant de la compétence du Département de l'intérieur sont notamment les suivants :
+Les attributions et les domaines relevant de la compétence du Département des institutions et de la sécurité sont
+notamment les suivants :
 –
 –
 –
@@ -150,30 +152,46 @@ Les attributions et les domaines relevant de la compétence du Département de l
 –
 –
 –
+–
+–
+2
 
-Archives cantonales
+Affaires intérieures et régime juridique des institutions (organisation politique, affaires communales et
+préfectorales)
 Logement
 Affaires tutélaires
 Affaires juridiques, justice et législation
-Développement et aménagement du territoire, améliorations foncières
+Sécurité publique
 Affaires pénitentiaires
-Affaires intérieures et régime juridique des institutions (organisation politique, affaires communales et
-préfectorales), mise en oeuvre de la Constitution
-– Affaires ecclésiastiques et religieuses
-– Droits politiques.
-2
+Sécurité civile et militaire
+Affaires ecclésiastiques et religieuses
+Droits politiques.
+
 Le Ministère public est rattaché administrativement à ce département.
-Art. 8
+
+Art. 8 1
 1
 
 Les attributions et les domaines relevant de la compétence du Département de la santé et de l'action sociale sont
 notamment les suivants :
-– Assurances sociales et hébergement
-– Prévoyance et aide sociales
-– Santé publique
-– Hospices cantonaux.
+–
+–
+–
+–
+
+Assurances sociales et hébergement
+Prévoyance et aide sociales
+Santé publique
+Hospices cantonaux.
+
 2
-La Chancellerie d'Etat (y compris la lutte contre le harcèlement) est rattachée administrativement à ce département.
+
+La Chancellerie d'Etat (y compris la lutte contre le harcèlement) est rattachée administrativement à ce département. Elle
+comprend les Archives cantonales.
+3
+
+Le Département de la santé et de l'action sociale est le département de liaison avec le Contrôle cantonal des finances.
+
 Art. 9
 1
 
@@ -195,11 +213,16 @@ Accueil et hébergement des requérants d'asile
 Promotion économique, relations avec l'économie, tourisme
 Police du commerce.
 
+172.215.1
+
+Départements et services
+
 Art. 10
 1
 
 Les attributions et les domaines relevant de la compétence du Département des infrastructures et des ressources humaines
 sont notamment les suivants :
+–
 –
 –
 –
@@ -220,6 +243,7 @@ Direction, stratégie et planification informatiques
 systèmes d'information et de télécommunication
 Mobilité, transports
 Personnel et ressources humaines
+Accueil de jour des enfants.
 
 -
 
@@ -232,14 +256,6 @@ sécurité
 informatiques
 
 des
-
-Départements et services
-
-–
-
-172.215.1
-
-Accueil de jour des enfants.
 
 Art. 11
 1
@@ -291,14 +307,17 @@ Art. 16
 
 La Chancellerie d'Etat est chargée de l'exécution du présent règlement qui entre en vigueur le 1er juillet 2012.
 
+en vigueur
+Etat au 01.01.2014
+
 Tableau des modifications ( RdéA )
 
 172.215.1
 
-en vigueur
-Etat au 01.07.2012
-
 Règlement sur les départements de l'administration (RdéA )
+
+172.215.1-01
+
 du 02.07.2012
 
 (RA/FAO 10.07.2012)
@@ -306,6 +325,61 @@ du 02.07.2012
 ev le 01.07.2012
 
 (RA/FAO 10.07.2012)
+
+modif. en
+
+(RA/FAO 24.01.2014)
+
+ev le 01.01.2014
+
+(RA/FAO 24.01.2014)
+
+bloc le 15.01.2014
+Actes liés
+Art.
+1
+
+Alinéa(s)
+1
+
+5
+
+En vigueur le
+
+Etat
+Modification
+
+historique
+
+1
+
+Modification
+
+historique
+
+7
+
+1
+
+Modification
+
+historique
+
+8
+
+2
+
+Modification
+
+historique
+
+8
+
+3
+
+Introduction
+
+historique
 
 172.215.1
 
@@ -317,6 +391,7 @@ lien vers acte en vigueur
 
 Règlement sur les départements de l'administration (RdéA )
 du 02.07.2012
+
 Préambule
 Comm. A : Loi du 11.02.1970 sur l'organisation du Conseil d’Etat (RSV 172.115)
 
