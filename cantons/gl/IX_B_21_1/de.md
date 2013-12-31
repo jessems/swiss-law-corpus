@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX B/21/1"
 title: "Gesetz über die öffentlichen Ruhetage"
 lang: "de"
-version: "2012-05-06"
-source: "https://www.lexfind.ch/tolv/33312/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/33313/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6801"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 IX B/21/1
 Gesetz über die öffentlichen Ruhetage
 (Ruhetagsgesetz)
-Vom 6. Mai 2012 (Stand 6. Mai 2012)
+Vom 6. Mai 2012 (Stand 1. Januar 2014)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2012)
 
@@ -47,7 +47,8 @@ Toilettenartikel sowie Blumen. Sie werden insbesondere von Lebensmittelgeschäft
 4
 Dienstleistungsbetriebe sind insbesondere Coiffeurgeschäfte, Banken, Versicherungen, Reisebüros und Fitnesszentren, die mit Hilfe von Arbeitsleis tungen materielle oder immaterielle Güter für Konsumentinnen und Konsumenten anbieten.
 5
-Öffentliche Ruhetage gemäss Absatz 1, welche nicht auf einen Sonntag fallen, werden im Sinne des Bundesgesetzes vom 13. März 1964 über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz) den Sonntagen
+Öffentliche Ruhetage gemäss Absatz 1, welche nicht auf einen Sonntag fallen, werden im Sinne des Bundesgesetzes vom 13. März 1964 über die
+Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz) den Sonntagen
 gleichgestellt.
 
 SBE XII/4 254
@@ -156,9 +157,9 @@ die Ausübung von Jagd und Fischerei im Rahmen der bundesrechtlichen und kantona
 c.
 die täglichen Arbeiten in Haus, Hof und Garten, sofern sie nicht Lärm
 oder Störung im Übermass verursachen;
-d.
-Veranstaltungen und Ausstellungen nach Artikel 25a des Gesetzes
-über die Handelspolizei;
+d. * Waren- und Modellausstellungen, Vorführungen und Modeschauen,
+die ausserhalb der Geschäftslokale erfolgen (z.B. Weihnachts- und
+Gewerbeausstellungen);
 e.
 Nothilfearbeiten.
 3
@@ -173,19 +174,16 @@ Das Offenhalten von Verkaufsgeschäften ist am Fahrtsfest in Näfels, an der
 Landsgemeinde in Glarus und an der örtlichen Kirchweih gestattet.
 2
 Der Regierungsrat kann in besonderen Fällen Ausnahmen von diesem Gesetz gestatten.
-3
-Der Regierungsrat kann für Orte mit erheblicher touristischer Bedeutung 1)
-das Offenhalten von Verkaufsgeschäften und Dienstleistungsbetrieben an
-öffentlichen Ruhetagen bewilligen.
-1)
-
-Braunwald, Elm, Filzbach (Beschluss Regierungsrat, 11.12.2012)
 
 3
 
 IX B/21/1
-4
+3
 
+Der Regierungsrat kann für Orte mit erheblicher touristischer Bedeutung 1)
+das Offenhalten von Verkaufsgeschäften und Dienstleistungsbetrieben an
+öffentlichen Ruhetagen bewilligen.
+4
 Die Gemeinden bestimmen höchstens vier Sonntage im Jahr, an denen
 Verkaufsgeschäfte offen gehalten werden dürfen.
 
@@ -229,4 +227,58 @@ Das Gesetz tritt mit der Annahme durch die Landsgemeinde in Kraft.
 Mit Inkrafttreten dieses Gesetzes werden alle entgegenstehenden Bestimmungen aufgehoben, insbesondere das Gesetz vom 6. Mai 1973 über die öffentlichen Ruhetage.
 2
 
+1)
+
 4
+
+Braunwald, Elm, Filzbach (Beschluss Regierungsrat, 11.12.2012)
+
+IX B/21/1
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+04.03.2014
+
+01.01.2014
+
+Art. 6 Abs. 2, d.
+
+geändert
+
+SBE 2014 06
+
+5
+
+IX B/21/1
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 6 Abs. 2, d.
+
+04.03.2014
+
+01.01.2014
+
+geändert
+
+SBE 2014 06
+
+6
