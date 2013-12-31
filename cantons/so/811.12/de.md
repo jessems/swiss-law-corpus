@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "811.12"
 title: "Vollzugsverordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2013-04-01"
-source: "https://www.lexfind.ch/tolv/80681/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/80685/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16333"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 811.12
 Vollzugsverordnung zum
 Gesundheitsgesetz
-Vom 28. Juni 1999 (Stand 1. April 2013)
+Vom 28. Juni 1999 (Stand 1. Januar 2014)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf §§ 26, 27, 28, 47, 50 und 68 des Gesundheitsgesetzes vom
@@ -333,26 +333,31 @@ in qualitativer und quantitativer Hinsicht (Ausbildungsstätten und Mindeststund
 Die §§ 24-26 gelten sinngemäss auch für Tierheilpraktiker- und -heilpraktikerinnen.
 
 2.4. Andere Berufe der Gesundheitspflege (§ 28 Gesundheitsgesetz)
-2.4.1. Augenoptiker und Augenoptikerinnen
+2.4.1. Optometristen und Optometristinnen1)*
 § 27
 Berufsausübung
 1
-Die A-Bewilligung berechtigt zur umfassenden Tätigkeit des Augenoptikerberufes inklusive die Vornahme der objektiven Refraktometrie, die subjektive Brillenglasbestimmung, die Kontaktlinsenanpassung und die kontaktlose Augendruckmessung.
+Die Bewilligung berechtigt zum Verkauf und zur Anfertigung von Brillen
+und anderen Sehhilfen, zur Durchführung von optometrischen Messungen,
+zur Anpassung und Abgabe von Kontaktlinsen und zur kontaktlosen Augendruckmessung.*
 2
-Die B-Bewilligung berechtigt zur Anfertigung und zum Verkauf von Brillen nach ärztlicher Verordnung und zum Verkauf von Fertig-Lesebrillen.
+…*
+
+1)
+
+6
+
+Bisherige Bezeichnung: Augenoptiker und Augenoptiker mit A-Bewilligung bzw.
+eidg. diplomierte Augenoptiker oder Augenoptikerinnen.
+
+811.12
 § 28
 Fachliche Voraussetzungen für die Bewilligung
 1
-Die A-Bewilligung setzt das Diplom über die höhere Fachprüfung als
-eidg. diplomierter Augenoptiker oder eidg. diplomierte Augenoptikerin
-voraus.
-6
-
-811.12
-Die B-Bewilligung setzt den eidg. Fähigkeitsausweis als gelernter Augenoptiker oder als gelernte Augenoptikerin sowie den Nachweis einer mindestens einjährigen unselbständigen Berufspraxis nach abgeschlossener
-Lehre voraus.
+Die Bewilligung wird erteilt, wenn der Bewerber oder die Bewerberin das
+Diplom einer anerkannten Ausbildungsstätte für Optometrie2) nachweist.*
 2
-
+…*
 § 29
 Besondere Berufspflichten
 1
@@ -373,8 +378,8 @@ Die Bewilligung wird erteilt, wenn der Bewerber oder die Bewerberin
 nachweist:
 a)
 das Diplom einer anerkannten Ausbildungsstätte für Dentalhygiene;
-b)
-eine einjährige praktische unselbständige Tätigkeit nach Diplomabschluss.
+b)* eine mindestens zweijährige unselbständige praktische Tätigkeit
+nach Diplomabschluss.
 § 32
 Besondere Berufspflichten
 1
@@ -389,6 +394,10 @@ Fachliche Voraussetzungen für die Berufsausübungsbewilligung
 1
 Die Bewilligung wird erteilt, wenn der Bewerber oder die Bewerberin die
 eidgenössische höhere Fachprüfung für Drogisten und Drogistinnen nachweist.
+
+2)
+
+Bisherige Bezeichnung: Diplom über die höhere Fachprüfung als eidg. diplomierter Augenoptiker oder eidg. diplomierte Augenoptikerin.
 
 7
 
@@ -407,9 +416,9 @@ Die Bewilligung wird erteilt, wenn der Bewerber oder die Bewerberin
 nachweist:
 a)
 das Diplom einer anerkannten Ausbildungsstätte für Ergotherapie;
-b)
-eine mindestens einjährige unselbständige praktische Tätigkeit nach
-Diplomabschluss.
+b)*
+eine mindestens zweijährige unselbständige praktische Tätigkeit
+nach Diplomabschluss.
 2.4.5. Ernährungsberater und Ernährungsberaterinnen
 § 37
 Berufsausübung
@@ -425,10 +434,10 @@ Die Bewilligung wird erteilt, wenn der Bewerber oder die Bewerberin
 nachweist:
 a)
 das Diplom einer anerkannten Ausbildungsstätte für Ernährungsberatung;
-b)
-eine mindestens einjährige unselbständige praktische Tätigkeit nach
-Diplomabschluss.
-2.4.6. Hebammen und Kreispfleger
+b)*
+eine mindestens zweijährige unselbständige praktische Tätigkeit
+nach Diplomabschluss.
+2.4.6. Hebammen und Entbindungspfleger1)*
 § 39
 Berufsausübung
 1
@@ -444,7 +453,11 @@ Die Verabreichung von Medikamenten ist nur nach ärztlicher Verordnung
 gestattet. Davon ausgenommen sind Vitaminpräparate, Schmerzmittel
 während der Geburt und Uterotonikas im Wochenbett.
 
+1)
+
 8
+
+Bisherige Bezeichnung: Kreisspfleger.
 
 811.12
 § 40
@@ -475,9 +488,8 @@ Die Bewilligung wird erteilt, wenn der Bewerber oder die Bewerberin
 nachweist:
 a)
 den eidgenössischen Fähigkeitsausweis als gelernter Hörgeräteakustiker oder als gelernte Hörgeräteakustikerin;
-b)
-eine mindestens einjährige unselbständige praktische Tätigkeit nach
-abgeschlossener Lehre.
+b)* eine mindestens zweijährige unselbständige praktische Tätigkeit
+nach Erwerb des Fähigkeitsausweises.
 § 44
 Besondere Berufspflichten
 1
@@ -507,8 +519,10 @@ nachweist:
 a)
 das Diplom einer anerkannten Ausbildungsstätte für Gesundheitsund Krankenpflege;
 b)*
-eine mindestens zweijährige unselbständige praktische Tätigkeit.
-2.4.9. Leiter und Leiterinnen eines medizinischen Labors
+eine mindestens zweijährige unselbständige praktische Tätigkeit
+nach Diplomabschluss.
+2.4.9. Spezialisten und Spezialistinnen für labormedizinische
+Analytik1)*
 § 47
 Berufsausübung
 1
@@ -521,8 +535,8 @@ und Patientinnen.
 Fachliche Voraussetzungen für die Bewilligung
 1
 Die Bewilligung wird erteilt, wenn der Bewerber oder die Bewerberin die
-Voraussetzungen, die das Bundesrecht für die Betätigung für die Krankenversicherung verlangt, erfüllt1).
-2.4.10. Klinische Logopäden und klinische Logopädinnen
+Voraussetzungen, die das Bundesrecht für die Betätigung für die Krankenversicherung verlangt, erfüllt2).
+2.4.10. Logopäden und Logopädinnen3)*
 § 49
 Berufsausübung
 1
@@ -536,27 +550,30 @@ Die Bewilligung wird erteilt, wenn der Bewerber oder die Bewerberin
 nachweist:
 a)
 das Diplom einer anerkannten Ausbildungsstätte für Logopädie;
-b)
-eine mindestens einjährige unselbständige praktische Tätigkeit nach
-Diplomabschluss.
+b)*
+eine mindestens zweijährige unselbständige praktische Tätigkeit
+nach Diplomabschluss.
+
+1)
+2)
+3)
+
+10
+
+Bisherige Bezeichnung: Leiter und Leiterin eines medizinischen Labors.
+SR 832.102.
+Bisherige Bezeichnung: Klinische Logopäden und klinische Logopädinnen.
+
+811.12
 2.4.11. Medizinische Masseure und medizinische Masseurinnen FA*
 § 51
 Berufsausübung
 1
 Die medizinische Massage umfasst Massagen und Therapien an nicht gesunden Personen, die ausschliesslich auf Anordnung einer Medizinalperson
 erfolgen, und soweit die Behandlungsmethode keine ärztlichen, chiropraktischen oder physiotherapeutischen Fachkenntnisse voraussetzt.
-
-1)
-
-10
-
-SR 832.102.
-
-811.12
+2
 Die Planung der therapeutischen Massnahmen und die Auswahl der geeigneten Techniken und Mittel erfolgen aufgrund einer berufsbezogenen
 Befunderhebung gemäss der ärztlichen oder chiropraktorischen Zuweisung.
-2
-
 § 52
 Fachliche Voraussetzungen für die Bewilligung
 1
@@ -564,9 +581,8 @@ Die Bewilligung wird erteilt, wenn die Bewerberin oder der Bewerber
 nachweist:
 a)*
 den Fähigkeitsausweis;
-b)
-eine mindestens einjährige unselbständige praktische Tätigkeit nach
-Diplomabschluss.
+b)* eine mindestens zweijährige unselbständige praktische Tätigkeit
+nach Diplomabschluss.
 2.4.12. Orthopädisten und Orthopädistinnen
 § 53
 Berufsausübung
@@ -579,9 +595,8 @@ Die Bewilligung wird erteilt, wenn der Bewerber oder die Bewerberin
 nachweist:
 a)
 das eidgenössische Fähigkeitszeugnis als Orthopädist oder Orthopädistin;
-b)
-eine mindestens einjährige unselbständige praktische Tätigkeit nach
-der Lehrabschlussprüfung.
+b)* eine mindestens zweijährige unselbständige praktische Tätigkeit
+nach Erwerb des Fähigkeitszeugnisses.
 2.4.13. Osteopathen und Osteopathinnen
 § 55
 Berufsausübung
@@ -591,7 +606,15 @@ Die Bewilligung berechtigt zur selbständigen Behandlung auf dem Fachgebiet der 
 Fachliche Voraussetzungen für die Bewilligung
 1
 Die Bewilligung wird erteilt, wenn der Bewerber oder die Bewerberin das
-Diplom einer anerkannten Ausbildungsstätte für Osteopathie nachweist.
+von der GDK1) ausgestellte interkantonale Diplom in Osteopathie nachweist.*
+
+1)
+
+Schweizerische Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren.
+
+11
+
+811.12
 2.4.14. Physiotherapeuten und Physiotherapeutinnen
 § 57
 Berufsausübung
@@ -601,10 +624,6 @@ angeordneten Therapieanwendungen an nicht gesunden Personen.
 2
 Die Planung der therapeutischen Massnahmen und die Auswahl der geeigneten Techniken und Mittel erfolgen aufgrund einer berufsbezogenen
 Befunderhebung gemäss der ärztlichen oder chiropraktorischen Zuweisung.
-
-11
-
-811.12
 § 58
 Fachliche Voraussetzungen für die Bewilligung
 1
@@ -629,25 +648,19 @@ Die Bewilligung wird erteilt, wenn der Bewerber oder die Bewerberin
 nachweist:
 a)
 das Diplom einer anerkannten Ausbildungsstätte für Podologie;
-b)
-eine mindestens einjährige unselbständige praktische Tätigkeit.
-2.4.16. Stillberaterinnen und Stillberater
-§ 61
-Berufsausübung
-1
-Die Bewilligung berechtigt zur selbständigen Stillberatung sowie zur
-Aus-, Weiter- und Fortbildung anderer medizinischer Berufe im Bereich der
-Laktation.
-§ 62
-Fachliche Voraussetzungen für die Bewilligung
-1
-Die Bewilligung wird erteilt, wenn die Bewerberin oder der Bewerber
-nachweist:
-a)
-eine abgeschlossene medizinische oder pflegerische Ausbildung;
-b)
-den Ausweis über eine anerkannte abgeschlossene Spezialausbildung.
-2.4.17. Therapeuten und Therapeutinnen der Erfahrungsmedizin
+b)*
+eine mindestens zweijährige unselbständige praktische Tätigkeit
+nach Diplomabschluss.
+2.4.16. …*
+§ 61*
+
+…
+
+§ 62*
+
+…
+
+2.4.17. …*
 § 63*
 
 …
@@ -659,25 +672,28 @@ den Ausweis über eine anerkannte abgeschlossene Spezialausbildung.
 12
 
 811.12
-2.4.18. Zahntechniker und Zahntechnikerinnen
-§ 65
-Berufsausübung
+2.4.18. …*
+§ 65*
+
+…
+
+§ 66*
+
+…
+
+2.4.19. Rettungssanitäter und Rettungssanitäterinnen*
+§ 66bis* Berufsausübung
 1
-Die Bewilligung berechtigt zum Betrieb eines zahntechnischen Labors
-und zum Ausführen zahntechnischer Arbeiten auf Zuweisung eines Zahnarztes oder einer Zahnärztin.
-2
-Verboten sind zahnärztliche Handlungen oder andere Heilbehandlungen
-am Patienten oder an der Patientin. Darunter fallen insbesondere das Beschleifen von Zähnen in der Mundhöhle sowie konservierende, orthodontische, chirurgische und paradontale Behandlungen sowie die Prophylaxetätigkeit.
-3
-Zahntechnische Arbeiten direkt am Patienten oder an der Patientin sind
-nur auf ausdrückliche Zuweisung des behandelnden Zahnarztes oder der
-behandelnden Zahnärztin erlaubt.
-§ 66
-Fachliche Voraussetzungen für die Bewilligung
+Die Bewilligung berechtigt zur Organisation und Leitung von Notfalleinsätzen und Krankentransporten sowie zur Gewährleistung der medizinischen Erstversorgung von Patienten und Patientinnen in Notfall-, Krisenoder Risikosituationen.
+§ 66ter* Fachliche Voraussetzungen für die Bewilligung
 1
-Die Bewilligung wird erteilt, wenn der Bewerber oder die Bewerberin das
-eidgenössische Fähigkeitszeugnis als Zahntechniker oder Zahntechnikerin
-nachweist.
+Die Bewilligung wird erteilt, wenn der Bewerber oder die Bewerberin
+nachweist:
+a)
+das Diplom einer anerkannten Ausbildungsstätte für Rettungssanität;
+b)
+eine mindestens zweijährige unselbständige praktische Tätigkeit
+nach Diplomabschluss.
 
 3. Spitäler und andere Einrichtungen der
 Gesundheitspflege
@@ -690,24 +706,21 @@ Person in den Spitälern und regelt die erforderlichen Fort- und Weiterbildungsp
 Gesuche um Zustimmung gemäss Artikel 13 Absatz 2 Buchstabe i des Bundesgesetzes über die Transplantation von Organen, Geweben und Zellen
 vom 8. Oktober 2004 (Transplantationsgesetz) sind mit dem Nachweis der
 Ausnahmevoraussetzungen beim kantonalen Gesundheitsamt einzureichen. Die Zustimmung des Departementes stellt keine anfechtbare Verfügung dar.
-§ 68* Ethikkommission
-1
-Die Ethikkommission nimmt zu grundsätzlichen Fragen der Diagnostik,
-Behandlung und Pflege Stellung. Sie genehmigt Forschungsuntersuchungen am Menschen und nimmt zu Fragen der Abgeltung von Forschungsaufwendungen Stellung.
-2
-Bei Forschungsuntersuchungen am Menschen, insbesondere Medikamentenstudien, muss die Ethikkommission die Anforderungen der Heilmittelgesetzgebung des Bundes erfüllen.
-3
-Die Ethikkommission erstellt jährlich einen Bericht zuhanden des Departementes.
+§ 68*
+
+…
+
 § 69*
 
 …
-13
 
-811.12
 § 70*
 
 …
 
+13
+
+811.12
 3.2. …*
 § 71*
 
@@ -777,16 +790,15 @@ o)*
 Auszug aus dem Handelsregister;
 p)*
 Nachweis über den Abschluss einer Haftpflichtversicherung.
-
-14
-
-811.12
 § 79
 2. Andere Einrichtungen der Gesundheitspflege
 1
 Das Bewilligungsgesuch ist schriftlich beim Gesundheitsamt einzureichen.
 2
 § 78 dieser Verordnung findet sinngemäss Anwendung.
+14
+
+811.12
 § 79bis* 2. Fachlich verantwortliche Person
 1
 Die Einrichtungen der Gesundheitspflege werden von einer fachlich verantwortlichen Person geleitet. Die fachlich verantwortliche Person muss
@@ -835,6 +847,7 @@ Die stationären Einrichtungen informieren alle eintretenden Patienten
 und Patientinnen bzw. deren Vertreter oder Vertreterin und Angehörige
 in geeigneter und verständlicher Weise über den Betrieb, die Hausordnung
 sowie die Rechte und Pflichten der Patienten und Patientinnen.
+
 15
 
 811.12
@@ -877,8 +890,15 @@ Verordnung über den Psychiatrischen Dienst für Kinder und Jugendliche (PDKJ) d
 1
 Diese Verordnung tritt auf den 1. Januar 2000 in Kraft. Vorbehalten
 bleibt das Einspruchsrecht des Kantonsrates.
-Die Einspruchsfrist ist am 16. September 1999 unbenutzt abgelaufen.
-Publiziert im Amtsblatt vom 24. September 1999.
+§ 86*
+
+3. Übergangsbestimmungen zur Änderung vom 17. September
+2013
+1
+Gesuche, die am 1. Januar 2014 hängig sind, werden nach bisherigem
+Recht beurteilt.
+2
+Bewilligungen für Berufe, die am 1. Januar 2014 nicht mehr bewilligungspflichtig sind, erlöschen am 1. Januar 2014.
 
 1)
 2)
@@ -905,6 +925,17 @@ GS 78, 206 (BGS 816.122).
 GS 74, 505 (BGS 816.123).
 GS 93, 676 (BGS 817.30).
 GS 88, 785 (BGS 815.152).
+
+811.12
+Rettungssanitäter und Rettungssanitäterinnen, die vor dem 1. Januar
+2014 selbständig tätig waren und neu der Bewilligungspflicht unterliegen,
+haben bis 31. März 2014 um eine Bewilligung zu ersuchen.
+3
+
+Die Einspruchsfrist ist am 16. September 1999 unbenutzt abgelaufen.
+Publiziert im Amtsblatt vom 24. September 1999.
+
+17
 
 811.12
 * Änderungstabelle - Nach Beschluss
@@ -968,7 +999,6 @@ Element
 18.09.2012
 18.09.2012
 18.09.2012
-18.09.2012
 
 01.04.2006
 01.04.2006
@@ -1013,7 +1043,6 @@ Element
 01.04.2013
 01.04.2013
 01.04.2013
-01.01.2013
 01.01.2013
 01.01.2013
 
@@ -1062,7 +1091,8 @@ Titel 2.2.
 § 23
 § 78 Abs. 2, n)
 § 78 Abs. 2, o)
-§ 78 Abs. 2, p)
+
+18
 
 Änderung
 totalrevidiert
@@ -1114,7 +1144,6 @@ aufgehoben
 aufgehoben
 geändert
 eingefügt
-eingefügt
 
 GS Fundstelle
 GS 2012, 66
@@ -1135,27 +1164,179 @@ GS 2012, 66
 GS 2012, 66
 GS 2012, 66
 GS 2012, 66
-GS 2012, 66
-
-17
 
 811.12
 Beschluss
 18.09.2012
-
-18
+18.09.2012
+17.09.2013
+17.09.2013
+17.09.2013
+17.09.2013
+17.09.2013
+17.09.2013
+17.09.2013
+17.09.2013
+17.09.2013
+17.09.2013
+17.09.2013
+17.09.2013
+17.09.2013
+17.09.2013
+17.09.2013
+17.09.2013
+17.09.2013
+17.09.2013
+17.09.2013
+17.09.2013
+17.09.2013
+17.09.2013
+17.09.2013
+17.09.2013
+17.09.2013
+17.09.2013
+17.09.2013
+17.09.2013
+17.09.2013
+17.12.2013
 
 Inkrafttreten
 01.01.2013
+01.01.2013
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
 
 Element
+§ 78 Abs. 2, p)
 § 79bis
+Titel 2.4.1.
+§ 27 Abs. 1
+§ 27 Abs. 2
+§ 28 Abs. 1
+§ 28 Abs. 2
+§ 31 Abs. 1, b)
+§ 36 Abs. 1, b)
+§ 38 Abs. 1, b)
+Titel 2.4.6.
+§ 43 Abs. 1, b)
+§ 46 Abs. 1, b)
+Titel 2.4.9.
+Titel 2.4.10.
+§ 50 Abs. 1, b)
+§ 52 Abs. 1, b)
+§ 54 Abs. 1, b)
+§ 56 Abs. 1
+§ 60 Abs. 1, b)
+Titel 2.4.16.
+§ 61
+§ 62
+Titel 2.4.17.
+Titel 2.4.18.
+§ 65
+§ 66
+Titel 2.4.19.
+§ 66bis
+§ 66ter
+§ 86
+§ 68
 
 Änderung
 eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
 
 GS Fundstelle
 GS 2012, 66
+GS 2012, 66
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 61
+
+19
 
 811.12
 * Änderungstabelle - Nach Artikel
@@ -1218,30 +1399,29 @@ Titel 2.2.
 § 23
 § 24 Abs. 2
 § 26bis
+Titel 2.4.1.
+§ 27 Abs. 1
+§ 27 Abs. 2
+§ 28 Abs. 1
+§ 28 Abs. 2
+§ 31 Abs. 1, b)
 § 33
+§ 36 Abs. 1, b)
+§ 38 Abs. 1, b)
+Titel 2.4.6.
+§ 43 Abs. 1, b)
 Titel 2.4.8.
 § 46 Abs. 1, b)
+§ 46 Abs. 1, b)
+Titel 2.4.9.
+Titel 2.4.10.
+§ 50 Abs. 1, b)
 Titel 2.4.11.
 § 52 Abs. 1, a)
+§ 52 Abs. 1, b)
+§ 54 Abs. 1, b)
+§ 56 Abs. 1
 § 58 Abs. 1, b)
-§ 63
-§ 64
-Titel 3.1.
-§ 67
-§ 68
-§ 69
-§ 70
-Titel 3.2.
-§ 71
-§ 72
-§ 73
-§ 74
-§ 75
-§ 76
-§ 77
-§ 78 Abs. 2, n)
-§ 78 Abs. 2, o)
-§ 78 Abs. 2, p)
 
 12.12.2005
 18.09.2012
@@ -1254,30 +1434,29 @@ Titel 3.2.
 18.09.2012
 27.03.2007
 12.12.2005
+17.09.2013
+17.09.2013
+17.09.2013
+17.09.2013
+17.09.2013
+17.09.2013
 27.03.2007
+17.09.2013
+17.09.2013
+17.09.2013
+17.09.2013
 12.12.2005
 12.12.2005
+17.09.2013
+17.09.2013
+17.09.2013
+17.09.2013
 12.12.2005
 12.12.2005
+17.09.2013
+17.09.2013
+17.09.2013
 12.12.2005
-27.03.2007
-27.03.2007
-27.03.2007
-27.03.2007
-27.03.2007
-27.03.2007
-27.03.2007
-27.03.2007
-27.03.2007
-27.03.2007
-27.03.2007
-27.03.2007
-27.03.2007
-27.03.2007
-27.03.2007
-18.09.2012
-18.09.2012
-18.09.2012
 
 01.04.2006
 01.01.2013
@@ -1290,30 +1469,31 @@ Titel 3.2.
 01.04.2013
 01.07.2007
 01.04.2006
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
 01.07.2007
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
 01.04.2006
 01.04.2006
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
 01.04.2006
 01.04.2006
+01.01.2014
+01.01.2014
+01.01.2014
 01.04.2006
-01.07.2007
-01.07.2007
-01.07.2007
-01.07.2007
-01.07.2007
-01.07.2007
-01.07.2007
-01.07.2007
-01.07.2007
-01.07.2007
-01.07.2007
-01.07.2007
-01.07.2007
-01.07.2007
-01.07.2007
-01.01.2013
-01.01.2013
-01.01.2013
+
+20
 
 Änderung
 geändert
@@ -1342,30 +1522,29 @@ aufgehoben
 aufgehoben
 geändert
 eingefügt
-totalrevidiert
-geändert
-geändert
-geändert
 geändert
 geändert
 aufgehoben
+geändert
 aufgehoben
 geändert
 totalrevidiert
-totalrevidiert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 geändert
-eingefügt
-eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 2012, 66
@@ -1384,26 +1563,179 @@ GS 2012, 66
 GS 2012, 66
 GS 2012, 66
 GS 2012, 66
-GS 2012, 66
-GS 2012, 66
-GS 2012, 66
-
-19
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+-
 
 811.12
 Element
+§ 60 Abs. 1, b)
+Titel 2.4.16.
+§ 61
+§ 62
+Titel 2.4.17.
+§ 63
+§ 64
+Titel 2.4.18.
+§ 65
+§ 66
+Titel 2.4.19.
+§ 66bis
+§ 66ter
+Titel 3.1.
+§ 67
+§ 68
+§ 68
+§ 69
+§ 70
+Titel 3.2.
+§ 71
+§ 72
+§ 73
+§ 74
+§ 75
+§ 76
+§ 77
+§ 78 Abs. 2, n)
+§ 78 Abs. 2, o)
+§ 78 Abs. 2, p)
 § 79bis
-
-20
+§ 86
 
 Beschluss
+17.09.2013
+17.09.2013
+17.09.2013
+17.09.2013
+17.09.2013
+27.03.2007
+27.03.2007
+17.09.2013
+17.09.2013
+17.09.2013
+17.09.2013
+17.09.2013
+17.09.2013
+27.03.2007
+27.03.2007
+27.03.2007
+17.12.2013
+27.03.2007
+27.03.2007
+27.03.2007
+27.03.2007
+27.03.2007
+27.03.2007
+27.03.2007
+27.03.2007
+27.03.2007
+27.03.2007
 18.09.2012
+18.09.2012
+18.09.2012
+18.09.2012
+17.09.2013
 
 Inkrafttreten
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.07.2007
+01.07.2007
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.07.2007
+01.07.2007
+01.07.2007
+01.01.2014
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
 01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2014
 
 Änderung
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+totalrevidiert
+totalrevidiert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 
 GS Fundstelle
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 40
+GS 2013, 61
 GS 2012, 66
+GS 2012, 66
+GS 2012, 66
+GS 2012, 66
+GS 2013, 40
+
+21
