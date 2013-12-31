@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "625.12"
 title: "Fischereiverordnung"
 lang: "de"
-version: "2010-02-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/625.12/versions/3734/show_as_json"
+version: "2014-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/625.12/versions/4215/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15374"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Fischereiverordnung
 
 (FiVO)
 
-Vom 25.08.2008 (Stand 01.02.2010)
+Vom 25.08.2008 (Stand 01.01.2014)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -72,13 +72,19 @@ beschliesst:
 
 <sup>4</sup> Jahrespatente für Fischereiaufseher oder Fischereiaufseherinnen und Mitarbeiter oder Mitarbeiterinnen der zuständigen Fachstelle zur Ausübung der Fischereiaufsicht sowie zeitlich und örtlich beschränkte Kollektivpatente für Ausbildungs- und Schnupperkurse sind gebührenfrei.
 
+<sup>5</sup> Das Gastpatent berechtigt den Inhaber oder die Inhaberin eines Jahrespatentes (ohne Jugendpatent) mit einem Gast zu fischen, der die im Rahmen von § 15 Absatz 1 erlaubten Angelgeräte benutzen darf.\*
+
+<sup>6</sup> Vom Gast gefangenen Fische sind in der Fangstatistik des Jahrespatentinhabers einzutragen und werden einem allfälligen Tageskontingent angerechnet.\*
+
+<sup>7</sup> Der Gast muss keinen Nachweis erbringen, dass er ausreichende Kenntnisse über die tierschutzgerechte Ausübung der Fischerei hat. Verantwortlich hierfür und für die Einhaltung der Fischereigesetzgebung ist der Gastpatentinhaber.\*
+
 ###### § 5 Ausserkantonaler Zuschlag
 
 <sup>1</sup> Wer ein Patent zum Grundtarif beziehen will, hat seinen Wohnsitz im Kanton Solothurn oder eine gültige kantonale oder ausserkantonale Jahresfischfangbewilligung nachzuweisen.
 
 <sup>2</sup> Der Zuschlag für ausserkantonale Fischer und Fischerinnen ohne gültige Jahresfischfangbewilligung beträgt 50%.
 
-<sup>3</sup> Bei Jugendpatenten wird kein ausserkantonaler Zuschlag erhoben.
+<sup>3</sup> Bei Jugend- und Gastpatenten wird kein ausserkantonaler Zuschlag erhoben.\*
 
 ###### § 6 Rückerstattung
 
@@ -200,7 +206,7 @@ beschliesst:
 - e) den Fisch mit einem Angelgerät absichtlich an einem anderen Körperteil als dem Maul zu fangen;
 - f) unter Vorbehalt von Absatz zwei, Angelhaken mit Widerhaken zu verwenden.
 
-<sup>2</sup> Wer im Besitz eines Sachkundenachweises ist, darf für die Hegenenfischerei in Stauseen und die Schleppangelfischerei vom Boot aus Angelhaken mit Widerhaken verwenden.
+<sup>2</sup> Wer im Besitz eines Sachkundenachweises ist, darf im Burgäschi- und Inkwilersee Angelhaken mit Widerhaken verwenden.\*
 
 ###### § 17 Köder
 
@@ -316,14 +322,24 @@ GS 103, 63
 | 25.08.2008 | 01.01.2009 | Erlass | Erstfassung | GS 103, 63 |
 | 26.10.1009 | 01.02.2010 | § 10 Abs. 1, d) | eingefügt | - |
 | 26.10.1009 | 01.02.2010 | § 12 Abs. 4 | aufgehoben | - |
+| 05.11.2012 | 01.01.2014 | § 4 Abs. 5 | eingefügt | GS 2012, 72 |
+| 05.11.2012 | 01.01.2014 | § 4 Abs. 6 | eingefügt | GS 2012, 72 |
+| 05.11.2012 | 01.01.2014 | § 4 Abs. 7 | eingefügt | GS 2012, 72 |
+| 05.11.2012 | 01.01.2014 | § 5 Abs. 3 | geändert | GS 2012, 72 |
+| 05.11.2012 | 01.01.2014 | § 16 Abs. 2 | geändert | GS 2012, 72 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 25.08.2008 | 01.01.2009 | Erstfassung | GS 103, 63 |
+| § 4 Abs. 5 | 05.11.2012 | 01.01.2014 | eingefügt | GS 2012, 72 |
+| § 4 Abs. 6 | 05.11.2012 | 01.01.2014 | eingefügt | GS 2012, 72 |
+| § 4 Abs. 7 | 05.11.2012 | 01.01.2014 | eingefügt | GS 2012, 72 |
+| § 5 Abs. 3 | 05.11.2012 | 01.01.2014 | geändert | GS 2012, 72 |
 | § 10 Abs. 1, d) | 26.10.1009 | 01.02.2010 | eingefügt | - |
 | § 12 Abs. 4 | 26.10.1009 | 01.02.2010 | aufgehoben | - |
+| § 16 Abs. 2 | 05.11.2012 | 01.01.2014 | geändert | GS 2012, 72 |
 
 [^1]: BGS 625.11.
 [^2]: GS 87, 747 (BGS 625.12.)
