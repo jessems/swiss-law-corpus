@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.261.11"
 title: "Vorsorgereglement über die Leistungen und Beiträge der Bernischen Lehrerversicherungskasse"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/116171/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/116185/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21217"
 format: "pdf"
 ---
@@ -49,3 +49,5 @@ BAG 11–21, in Kraft am 1. 3. 2011
 BAG 11–135, in Kraft am 1. 1. 2012
 26.6.2013 R
 BAG 13–61, in Kraft am 1. 8. 2013
+20.11.2013 R
+BAG 13–106/14–3, in Kraft am 1. 1. 2014
