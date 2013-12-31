@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "361.511"
 title: "Pflegefinanzierungsverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/86058/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/86062/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17507"
 format: "pdf-layout"
 ---
@@ -45,13 +45,13 @@ Sämtliche Personenbezeichnungen beziehen sich gleichermassen auf Frauen und Mä
 
 # II. Stationäre Pflege
 
-###### § 5 Leistungsangebot und Taxen
+###### § 5[^3] Leistungsangebot und Taxen
 
-<sup>1</sup> Die vom Kanton anerkannten Einrichtungen gemäss Pflegeheimliste erbringen Leistungen im Bereich Pension und Pflege nach der Krankenpflege-Leistungsverordnung (KLV).[^3]
+<sup>1</sup> Die vom Kanton anerkannten Einrichtungen gemäss Pflegeheimliste erbringen Leistungen im Bereich Pension und Pflege einschliesslich Leistungen der Akut- und Übergangspflege nach der Krankenpflege-Leistungsverordnung (KLV).[^4]
 
 <sup>2</sup> Die Einrichtungen berechnen transparent die Taxen für Pension und Pflege je separat aufgrund einer vom Amt für Gesundheit und Soziales anerkannten Kostenrechnung.
 
-<sup>3</sup> Auf Antrag der Einrichtung kann das Amt für Gesundheit und Soziales die Führung einer vereinfachten Kostenrechnung gestatten, wenn in der Regel nur interne Bewohner betreut werden.
+<sup>3</sup> Die Pflegetaxen dürfen ausschliesslich anerkannte Pflegeleistungen gemäss der obligatorischen Krankenpflegeversicherung enthalten. Weitergehende Pflegeleistungen sind der Pensionstaxe zuzuschlagen.
 
 ###### § 6 Taxordnung der Einrichtungen
 
@@ -73,13 +73,13 @@ Sämtliche Personenbezeichnungen beziehen sich gleichermassen auf Frauen und Mä
 
 <sup>1</sup> Die Kostenbeteiligung der versicherten Person beträgt 20 Prozent des höchsten vom Bundesrat festgesetzten Pflegebeitrages.
 
-<sup>2</sup> Leistungen an stationäre Pflege aus Zusatzversicherungen gemäss dem Bundesgesetz über den Versicherungsvertrag[^4] werden bei der Berechnung der Restkosten vorrangig angerechnet.
+<sup>2</sup> Leistungen an stationäre Pflege aus Zusatzversicherungen gemäss dem Bundesgesetz über den Versicherungsvertrag[^6] werden bei der Berechnung der Restkosten vorrangig angerechnet.
 
 <sup>3</sup> Die Prämienanteile für diese Versicherungen werden, soweit Leistungen ausbezahlt werden, vorrangig in Abzug gebracht.
 
 ###### § 9 Koordination mit Ergänzungsleistungen
 
-<sup>1</sup> Wird eine laufende Ergänzungsleistung gemäss dem Bundesgesetz über die Ergänzungsleistungen zur AHV/IV[^5] ausgerichtet, geht diese vor.
+<sup>1</sup> Wird eine laufende Ergänzungsleistung gemäss dem Bundesgesetz über die Ergänzungsleistungen zur AHV/IV[^7] ausgerichtet, geht diese vor.
 
 <sup>2</sup> Bei der Berechnung der Ergänzungsleistungen wird keine Kostenbeteiligung gemäss § 8 Abs. 1 angerechnet.
 
@@ -107,7 +107,7 @@ Sämtliche Personenbezeichnungen beziehen sich gleichermassen auf Frauen und Mä
 
 <sup>1</sup> Wer Beiträge an die Pflegekosten beansprucht, hat seinen Anspruch schriftlich anzumelden und durch Einreichen der Rechnung der Einrichtung sowie der Abrechnung des Krankenversicherers bei der Durchführungsstelle geltend zu machen.
 
-<sup>2</sup> Die Durchführungsstelle legt das Verfahren im Rahmen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)[^6] fest.
+<sup>2</sup> Die Durchführungsstelle legt das Verfahren im Rahmen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)[^8] fest.
 
 <sup>3</sup> Die Höhe des Beitrags wird formlos eröffnet, mit dem Hinweis, dass innert 30 Tagen eine einsprachefähige Verfügung verlangt werden kann.
 
@@ -127,9 +127,9 @@ Sämtliche Personenbezeichnungen beziehen sich gleichermassen auf Frauen und Mä
 
 - a) der Austritt oder der Wechsel in eine andere Einrichtung;
 - b) der Wechsel des Krankenversicherers;
-- c) die Leistungszusage einer Versicherung gemäss dem Bundesgesetz über den Versicherungsvertrag[^7] oder einer Kranken-Zusatzversicherung.
+- c) die Leistungszusage einer Versicherung gemäss dem Bundesgesetz über den Versicherungsvertrag[^9] oder einer Kranken-Zusatzversicherung.
 
-<sup>3</sup> Im Übrigen gilt sinngemäss die allgemeine Meldepflicht gemäss Art. 31 ATSG und Art. 24 der Verordnung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung.[^8]
+<sup>3</sup> Im Übrigen gilt sinngemäss die allgemeine Meldepflicht gemäss Art. 31 ATSG und Art. 24 der Verordnung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung.[^10]
 
 ###### § 16 Rechtspflege
 
@@ -137,11 +137,11 @@ Sämtliche Personenbezeichnungen beziehen sich gleichermassen auf Frauen und Mä
 
 <sup>2</sup> Der Einspracheentscheid kann innert 30 Tagen beim Verwaltungsgericht mit Beschwerde angefochten werden.
 
-<sup>3</sup> Im Übrigen richtet sich das Beschwerdeverfahren nach dem Allgemeinen Teil des Sozialversicherungsrechts.[^9]
+<sup>3</sup> Im Übrigen richtet sich das Beschwerdeverfahren nach dem Allgemeinen Teil des Sozialversicherungsrechts.[^11]
 
 # III. Ambulante Pflege
 
-###### § 17 Leitungserbringer mit Leistungsauftrag
+###### § 17[^12] Leistungserbringer mit Leistungsauftrag
 
 <sup>1</sup> Leistungserbringer mit Leistungsauftrag der Gemeinden haben:
 
@@ -154,13 +154,13 @@ Sämtliche Personenbezeichnungen beziehen sich gleichermassen auf Frauen und Mä
 
 <sup>3</sup> Sie regeln die nach Abzug der Versicherungsleistungen und des Beitrags der versicherten Person verbleibende Restfinanzierung im Leistungsauftrag.
 
-###### § 18 Leistungserbringer ohne Leistungsauftrag
+###### § 18[^13] Leistungserbringer ohne Leistungsauftrag
 
 <sup>1</sup> Für Leistungserbringer ohne Leistungsauftrag einer Gemeinde legt das Amt für Gesundheit und Soziales anrechenbare Höchsttaxen nach Art der Leistungserbringung fest und teilt diese den Gemeinden mit.
 
 <sup>2</sup> Als anrechenbare Kosten für die Berechnung der Höchsttaxen gelten die Vollkosten, zu welchen bei wirtschaftlicher Leistungserbringung die Pflegeleistungen erbracht werden können.
 
-<sup>3</sup> Nach Abzug der Beiträge der Krankenpflegeversicherung und der versicherten Person übernimmt die Wohnsitzgemeinde der behandelten Person die anerkannten und ausgewiesenen Restkosten. Der Anspruch ist vierteljährlich geltend zu machen.
+<sup>3</sup> Nach Abzug der Beiträge der Krankenpflegeversicherung und der versicherten Person übernimmt die Wohnsitzgemeinde der behandelten Person die anerkannten und ausgewiesenen Restkosten.
 
 ###### § 19 Kostenbeteiligung der versicherten Person
 
@@ -173,9 +173,7 @@ Sämtliche Personenbezeichnungen beziehen sich gleichermassen auf Frauen und Mä
 - a) Kinder und Jugendliche bis zum vollendeten 18. Lebensjahr.
 - b) weitere Personen auf Gesuch hin durch die Gemeinde, um Härtefälle zu vermeiden.
 
-###### § 20 Abrechnungsverfahren
-
-Die Leistungserbringer stellen dem Leistungsbezüger die von der obligatorischen Krankenpflegeversicherung und vom Leistungsbezüger geschuldeten Beträge in Rechnung.
+###### § 20[^14]
 
 ###### § 21 Ausnahmen von der Leistungserbringung
 
@@ -188,13 +186,13 @@ Die Leistungserbringer stellen dem Leistungsbezüger die von der obligatorischen
 
 # IV. Akut- und Übergangspflege
 
-###### § 22 Leistungspflicht
+###### § 22[^15] Leistungspflicht
 
 <sup>1</sup> Akut- und Übergangspflege wird auf spitalärztliche Anordnung hin stationär oder ambulant erbracht.
 
-<sup>2</sup> Stationäre Einrichtungen sind verpflichtet, ihren Bewohnern nach einem Spitalaufenthalt Leistungen der Akut- und Übergangspflege zu erbringen.
+<sup>2</sup> Bewohner einer stationären Einrichtung sind verpflichtet, die Leistungen der Akut- und Übergangspflege in der von ihnen bewohnten Einrichtung in Anspruch zu nehmen.
 
-<sup>3</sup> Für Pflegebedürftige, die nicht Bewohner einer Einrichtung sind und für die eine stationäre Akut- und Übergangspflege notwendig ist, sorgt der Kanton für ein geeignetes Angebot.
+<sup>3</sup> Für Pflegebedürftige, die nicht Bewohner einer Einrichtung sind und für die eine stationäre Akut- und Übergangspflege notwendig ist, sorgt der Kanton bei Bedarf für ein geeignetes Angebot.
 
 ###### § 23 Kostenteiler
 
@@ -232,14 +230,14 @@ Der Kanton beteiligt sich zu 55 Prozent an den zwischen den Versicherern und den
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-- a) Vollzugsverordnung zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 21. Dezember 1970[^10]
+- a) Vollzugsverordnung zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 21. Dezember 1970[^16]
 
 | § 7a (neu) | Tagestaxen bei pflegebedürftigen Personen |
 |---|---|
 
 <sup>1</sup> Als anrechenbare Tagestaxen gemäss § 5 Abs. 1 des Gesetzes werden bei pflegebedürftigen Personen höchstens 700 Prozent des auf den Tag umgerechneten Betrages für den allgemeinen Lebensbedarf für Alleinstehende berücksichtigt. Diese Begrenzung gilt nicht, wenn aufgrund einer Schwerstpflegebedürftigkeit höhere Pflegekosten in Rechnung gestellt werden.
 
-<sup>2</sup> Eine Schwerstpflegebedürftigkeit ist ausgewiesen, wenn der zeitliche Pflegebedarf gemäss Art. 7a der Krankenpflege-Leistungsverordnung[^11] höher ist als 240 Minuten pro Tag.
+<sup>2</sup> Eine Schwerstpflegebedürftigkeit ist ausgewiesen, wenn der zeitliche Pflegebedarf gemäss Art. 7a der Krankenpflege-Leistungsverordnung[^17] höher ist als 240 Minuten pro Tag.
 
 <sup>3</sup> Je 20 Minuten höherem Pflegebedarf erhöht sich der Ansatz bei einem Pflegeheimaufenthalt gemäss § 5 Abs. 1 des Gesetzes um 40 Prozent, jedoch höchstens auf 1 100 Prozent.
 
@@ -267,9 +265,9 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 - h) Coxarthrosestühle,
 - i) Aufzugständer (Bettgalgen).
 
-Der Anhang zur Vollzugsverordnung [Liste Hilfsmittel, Pflegehilfs- und Behandlungsgeräte] wird aufgehoben.
+## Der Anhang zur Vollzugsverordnung [Liste Hilfsmittel, Pflegehilfs- und Behandlungsgeräte] wird aufgehoben.
 
-- b) Vollzugsverordnung zur Gesundheitsverordnung vom 23. Dezember 2003[^12]
+- b) Vollzugsverordnung zur Gesundheitsverordnung vom 23. Dezember 2003[^18]
 
 § 4 Bst. e (neu) [Kantonale ambulante Dienste sind (§ 10 Abs. 1 GesV):]
 
@@ -277,20 +275,25 @@ Der Anhang zur Vollzugsverordnung [Liste Hilfsmittel, Pflegehilfs- und Behandlun
 
 ###### § 28 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 2011 in Kraft.[^13]
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2011 in Kraft.[^19]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 22-123..
+[^1]: GS 22-123 mit Änderungen vom 5. November 2013 (GS 23-91).
 [^2]: GS 22-102.
-[^3]: Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) vom 29. September 1995.
-[^4]: SR 221.229.1.
-[^5]: SR 831.30.
-[^6]: ATSG, SR 830.1.
-[^7]: SR 221.229.1.
-[^8]: Verordnung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 15. Januar 1971, SR 831.301.
-[^9]: SR 830.10.
-[^10]: SRSZ 362.211; GS 21-122.
-[^11]: SR 832.112.31.
-[^12]: SRSZ 571.111; GS 20-492.
-[^13]: Abl 2010 2425.
+[^3]: Abs. 1 und 3 in der Fassung vom 5. November 2013.
+[^4]: Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) vom 29. September 1995.
+[^6]: SR 221.229.1.
+[^7]: SR 831.30.
+[^8]: ATSG, SR 830.1.
+[^9]: SR 221.229.1.
+[^10]: Verordnung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 15. Januar 1971, SR 831.301.
+[^11]: SR 830.10.
+[^12]: Überschrift in der Fassung vom 5. November 2013.
+[^13]: Abs. 3 in der Fassung vom 5. November 2013.
+[^14]: Aufgehoben am 5. November 2013.
+[^15]: Abs. 2 und 3 in der Fassung vom 5. November 2013.
+[^16]: SRSZ 362.211; GS 21-122.
+[^17]: SR 832.112.31.
+[^18]: SRSZ 571.111; GS 20-492.
+[^19]: Abl 2010 2425; Änderungen vom 5. November 2013 am 1. Januar 2014 (Abl 2013 2597) in Kraft getreten.
