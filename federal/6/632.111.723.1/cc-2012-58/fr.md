@@ -4,18 +4,16 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/58"
 title: "Ordonnance du DFF du 9 janvier 2012 sur les taux des contributions à l'exportation de produits agricoles de base"
 lang: "fr"
-version: "2013-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20131201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20131201-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
+632.111.723.1
 Ordonnance du DFF
 sur les taux des contributions à l’exportation
 de produits agricoles de base
-
-632.111.723.1
-
-du 9 janvier 2012 (Etat le 1er décembre 2013)
+du 9 janvier 2012 (Etat le 1er janvier 2014)
 
 Le Département fédéral des finances (DFF),
 vu les art. 6, al. 2 à 4, et 7, al. 1, de l’ordonnance du 23 novembre 2011
@@ -65,7 +63,7 @@ l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 
 
 632.111.723.1
 
-Tarif douanier suisse
+Tarif douanier
 
 Annexe4
 (art. 1)
@@ -154,13 +152,13 @@ MMP
 VMP
 BUT
 
-33.95
-175.55
-551.45
+52.45
+181.25
+564.90
 
-37.60
-175.90
-652.00
+44.60
+179.55
+654.85
 
 0.00
 0.00
@@ -168,9 +166,9 @@ BUT
 
 eUE  cUE  d 
 
-33.95
-175.55
-551.45
+52.45
+181.25
+564.90
 
 e monde  c monde  d 
 Somme
@@ -179,9 +177,9 @@ Suisse – autres pays et
 aide intérieure
 fr./100 kg
 
-37.60
-175.90
-652.00
+44.60
+179.55
+654.85
 
 3. Les taux suivants sont applicables aux produits de base dont le rapport de la
 graisse du lait en relation avec la protéine du lait est inférieur à 1,04:
@@ -219,19 +217,20 @@ par 100 kg
 
 =
 
-585.50
+555.10
 
 =
 
-93.30
+147.70
 
-Mise à jour selon le ch. I de l’O du DFF du 9 déc. 2013, en vigueur depuis le
-1er déc. 2013 (RO 2013 4649).
+Mise à jour selon le ch. I des O du DFF du 9 déc. 2013 (RO 2013 4649) et du 7 jan. 2014,
+en vigueur depuis le 1er janv. 2014 (RO 2014 177).
 RS 632.10 annexe
 
 632.111.723.1
 
-Taux des contributions à l’exportation de produits agricoles de base
+Taux des contributions à l’exportation de produits agricoles de base.
+O du DFF
 
 Autres exportations6
 
@@ -262,11 +261,11 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-576.50
+570.80
 
 =
 
-104.00
+124.60
 
 4. Les taux suivants sont applicables aux produits de base dont le rapport de la
 graisse du lait en relation avec la protéine du lait est égal ou supérieur à 1,04:
@@ -297,11 +296,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-672.50
+688.80
 
 =
 
-2.80
+8.70
 
 Autres exportations7
 
@@ -328,11 +327,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-796.60
+800.00
 
 =
 
-–124.90
+–113.80
 
 5. Les taux des contributions à l’exportation calculés sont réduits du montant des
 aides intérieures.
@@ -350,7 +349,7 @@ Sous réserve de l’art. 2, al. 2.
 
 632.111.723.1
 
-Tarif douanier suisse
+Tarif douanier
 
 Numéro du tarif
 des douanes
@@ -418,14 +417,14 @@ vers les autres pays
 38.35a
 28.80c
 
-45.70b
-45.70b
-45.70b
-45.70b
-45.70b
-45.70b
-45.70b
-45.70b
+45.40b
+45.40b
+45.40b
+45.40b
+45.40b
+45.40b
+45.40b
+45.40b
 28.80c
 
 Le taux des contributions à l’exportation se calcule sur la base de la
