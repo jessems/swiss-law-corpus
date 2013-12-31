@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.114"
 title: "Verordnung des Regierungsrates über die Rechtsstellung der Lehrpersonen an den Volksschulen"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/90311/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/90315/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18191"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates über die Rechtsstellung
 der Lehrpersonen an den Volksschulen *
-vom 25. Januar 2005 (Stand 1. Januar 2012)
+vom 25. Januar 2005 (Stand 1. Januar 2014)
 
 1. Allgemeine Bestimmungen
 § 1*
@@ -30,13 +30,15 @@ eine befristete Dauer von einzelnen Bestimmungen abweichen.
 Lehrbefähigung
 1 Für den Unterricht auf einer bestimmten Stufe ist ein von der Schweizerischen
 Konferenz der kantonalen Erziehungsdirektoren (EDK) anerkanntes Lehrdiplom,
-das hierzu berechtigt, oder ein gleichwertiger Abschluss erforderlich. Vorübergehend können auch Personen mit einem stufenfremden anerkannten Lehrdiplom oder
-einem gleichwertigen Abschluss eingesetzt werden.
+das hierzu berechtigt, oder ein gleichwertiger Abschluss erforderlich. Vorübergehend
+können auch Personen mit einem stufenfremden anerkannten Lehrdiplom oder einem gleichwertigen Abschluss eingesetzt werden.
 2 Das Departement für Erziehung und Kultur entscheidet über die Gleichwertigkeit.
 Es kann hierzu Richtlinien erlassen.
-3 Unter Vorbehalt vorübergehender Einsätze dürfen Lehrpersonen nur in den Fächern eingesetzt werden, für die sie eine Lehrbefähigung haben. *
+3 Unter Vorbehalt vorübergehender Einsätze dürfen Lehrpersonen nur in den Fächern
+eingesetzt werden, für die sie eine Lehrbefähigung haben. *
 4 Andere Personen können zur Überbrückung ausgewiesener Notsituationen und mit
 Bewilligung des Amtes für Volksschule eingesetzt werden. *
+5 Für den Unterricht an der Basisstufe ist ein von der EDK anerkanntes Kindergarten- oder Primarlehrdiplom nötig sowie eine vom Amt vorgegebene Weiterbildung. *
 
 * Änderungstabelle am Schluss des Erlasses
 
@@ -67,9 +69,9 @@ Rechtsnatur der Anstellung
 § 7
 Anstellung
 1 Die Anstellung erfolgt in der Schulgemeinde.
-2 Sie bedarf der Genehmigung des Amtes. Dieses legt die Besoldung fest. Unter
-Vorbehalt dringlicher Fälle sind die Anstellungen dem Amt vor Dienstantritt zu unterbreiten.
-3 Unterrichtet eine Lehrperson in mehreren Schulgemeinden, wird sie in jeder Gemeinde angestellt. *
+2 Sie bedarf der Genehmigung des Amtes. Dieses legt die Besoldung fest. Unter Vorbehalt dringlicher Fälle sind die Anstellungen dem Amt vor Dienstantritt zu unterbreiten.
+3 Unterrichtet eine Lehrperson in mehreren Schulgemeinden, wird sie in jeder
+Gemeinde angestellt. *
 4 … *
 
 1)
@@ -106,8 +108,7 @@ Wochenlektionenzahl der vom Ausfall betroffenen Klassen und der Schulbetrieb
 können angemessen angepasst werden. *
 3 Stellvertreterinnen und Stellvertreter erhalten bei einer Stellvertretungsdauer bis zu
 acht Unterrichtswochen 85 %, darüber hinaus 100 % der ordentlichen Besoldung. *
-4 Der Lohnanspruch bei Verhinderung der Arbeitsleistung richtet sich nach jenem
-befristet angestellter Personen gegenüber dem Kanton. *
+4 Der Lohnanspruch bei Verhinderung der Arbeitsleistung richtet sich nach jenem befristet angestellter Personen gegenüber dem Kanton. *
 5 Übernehmen Lehrpersonen im Teilpensum zusätzlich das Pensum einer verhinderten Lehrperson, werden sie nach den gleichen Grundsätzen entschädigt wie für das
 Grundpensum. Ergeben Grundpensum und stellvertretungsweise übernommene Lektionen mehr als ein volles Pensum, werden die über das volle Pensum hinaus gehenden Lektionen zu Ansätzen für Zusatzlektionen entschädigt. *
 
@@ -155,7 +156,7 @@ Altersrücktritt
 1 Die Lehrperson hat das Recht, zwischen dem vollendeten 60. Altersjahr und dem
 vollendeten 65. Altersjahr zurückzutreten. Die Altersleistungen richten sich nach
 dem Reglement der Pensionskasse2). *
-2 Die Erklärung des Altersrücktrittes erfolgt in Form einer Kündigung und unter Be achtung der Kündigungsfristen.
+2 Die Erklärung des Altersrücktrittes erfolgt in Form einer Kündigung und unter Beachtung der Kündigungsfristen.
 
 1)
 2)
@@ -276,13 +277,12 @@ Monaten ohne Beachtung des Semesterendes gekündigt werden, wenn die Sperrfrist
 die rechtzeitige Kündigung auf ein Semesterende verhindert hat.
 § 22
 Abgangsentschädigung
-1 Einer Lehrperson, deren Arbeitsverhältnis durch die Schulgemeinde gekündigt
-oder auf Veranlassung der Schulgemeinde im gegenseitigen Einvernehmen aufgelöst
-wird, ohne dass sie dazu durch ihre Leistungen oder ihr Verhalten begründeten Anlass gegeben hat, kann eine Abgangsentschädigung ausgerichtet werden, wenn sie *
+1 Einer Lehrperson, deren Arbeitsverhältnis durch die Schulgemeinde gekündigt oder
+auf Veranlassung der Schulgemeinde im gegenseitigen Einvernehmen aufgelöst
+wird, ohne dass sie dazu durch ihre Leistungen oder ihr Verhalten begründeten An lass gegeben hat, kann eine Abgangsentschädigung ausgerichtet werden, wenn sie *
 1. * bis zur Auflösung während mindestens fünf Jahren ununterbrochen im thurgauischen Schuldienst gestanden hat und
 2.
-im Zeitpunkt der Auflösung des Arbeitsverhältnisses das 50. Altersjahr
-vollendet und das 63. Altersjahr noch nicht vollendet hat.
+im Zeitpunkt der Auflösung des Arbeitsverhältnisses das 50. Altersjahr vollendet und das 63. Altersjahr noch nicht vollendet hat.
 2 Für die Abgangsentschädigung gilt: *
 1.
 sie wird vom Departement nach Anhörung der Schulgemeinde nach den Umständen des Einzelfalles festgelegt;
@@ -309,13 +309,12 @@ RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
 
 Bei einvernehmlicher Versetzung in den Ruhestand kann unter der Voraussetzung,
 dass die Lehrperson bei Beendigung des Arbeitsverhältnisses das 60. Altersjahr
-vollendet hat, an Stelle einer Abgangsentschädigung ein Zuschuss zum Pensionskassen-Sparguthaben und/oder eine Vorzusatzrente gewährt werden. Ausnahmsweise
-ist dies schon ab vollendetem 58. Altersjahr möglich. Der Regierungsrat regelt die
-Einzelheiten. *
+vollendet hat, an Stelle einer Abgangsentschädigung ein Zuschuss zum Pensionskassen-Sparguthaben und/oder eine Vorzusatzrente gewährt werden. Ausnahmsweise ist
+dies schon ab vollendetem 58. Altersjahr möglich. Der Regierungsrat regelt die Einzelheiten. *
 4 Bei einer Wiederanstellung im thurgauischen Schuldienst innerhalb zweier Jahre
-nach Auflösung des Arbeitsverhältnisses entscheidet das Departement auf Antrag
-der Schulgemeinde, welche die Abgangsentschädigung ausgerichtet hat, über die
-volle oder teilweise Rückerstattung der Entschädigung und die Verteilung zwischen
+nach Auflösung des Arbeitsverhältnisses entscheidet das Departement auf Antrag der
+Schulgemeinde, welche die Abgangsentschädigung ausgerichtet hat, über die volle
+oder teilweise Rückerstattung der Entschädigung und die Verteilung zwischen
 Kanton und Gemeinde.
 3
 
@@ -336,8 +335,8 @@ der Betroffenen den Vorwürfen nachzugehen, und es sind die geeigneten Massnahme
 § 25
 Rechtliche Unterstützung
 1 Die Schulgemeinde unterstützt die Lehrperson, wenn diese im Zusammenhang mit
-der Erfüllung ihrer Aufgaben auf dem Rechtsweg belangt wird oder sich die Beschreitung des Rechtsweges als notwendig und angemessen erweist. *
-2 Dieser Anspruch entfällt bei geringfügigen Übertretungen oder wenn die Lehrper son eine schwerwiegende und offenkundige Pflichtverletzung begangen hat. Sie
+der Erfüllung ihrer Aufgaben auf dem Rechtsweg belangt wird oder sich die Be schreitung des Rechtsweges als notwendig und angemessen erweist. *
+2 Dieser Anspruch entfällt bei geringfügigen Übertretungen oder wenn die Lehrperson eine schwerwiegende und offenkundige Pflichtverletzung begangen hat. Sie
 kann entfallen, wenn die Schulgemeinde, der Kanton oder deren Vertreter Gegenpartei ist oder beiden Parteien Rechtsschutz zu gewähren wäre. *
 
 8
@@ -351,9 +350,10 @@ Ergibt sich ein schuldhaftes Verhalten der Lehrperson, kann eine Kostenrückerst
 
 § 26
 Datenschutz
-1 Die Schulgemeinde darf Daten über eine Lehrperson bearbeiten, die für das Arbeitsverhältnis notwendig sind. Sie führt für jede Lehrperson Personalakten. Berichte über die Lehrperson bilden Bestandteil der Personalakten. *
+1 Die Schulgemeinde darf Daten über eine Lehrperson bearbeiten, die für das
+Arbeitsverhältnis notwendig sind. Sie führt für jede Lehrperson Personalakten. Berichte über die Lehrperson bilden Bestandteil der Personalakten. *
 2 Die Lehrperson hat ein Recht auf Einsicht in die sie betreffenden Akten, auf Berichtigung oder Vernichtung unrichtiger Personaldaten, auf Anbringung eines Vermerkes, wenn weder die Richtigkeit noch die Unrichtigkeit von Personendaten bewiesen werden kann, und auf die Sperrung von Personendaten. *
-3 Die Einsicht kann verweigert oder eingeschränkt werden, wenn wichtige öffentli che Interessen oder offensichtlich schutzwürdige private Interessen Dritter es verlangen. Eine Verweigerung oder Einschränkung ist zu begründen.
+3 Die Einsicht kann verweigert oder eingeschränkt werden, wenn wichtige öffentliche Interessen oder offensichtlich schutzwürdige private Interessen Dritter es verlangen. Eine Verweigerung oder Einschränkung ist zu begründen.
 4 Im Übrigen gilt das kantonale Gesetz über den Datenschutz 1) und die zugehörige
 Verordnung2).
 § 27
@@ -409,7 +409,9 @@ gegeben sind. *
 2 Für J+S-Aus- und Weiterbildungskurse, für die ein Anspruch auf Entschädigung
 aus der Erwerbsersatzordnung besteht, wird bezahlter Urlaub bis zu fünf Tagen pro
 Kalenderjahr gewährt.
-3 Für die Ausübung öffentlicher Ämter oder im Interesse der Allgemeinheit liegender Tätigkeiten und der entsprechenden Ausbildung kann zusätzlich bis zu fünf Tagen pro Kalenderjahr bezahlter Urlaub gewährt werden.
+3 Für die Ausübung öffentlicher Ämter oder im Interesse der Allgemeinheit liegender
+Tätigkeiten und der entsprechenden Ausbildung kann zusätzlich bis zu fünf Tagen
+pro Kalenderjahr bezahlter Urlaub gewährt werden.
 4 Bezahlter Urlaub kann überdies gewährt werden für das Bildungssemester und allgemein, wo dies der Urlaubsgrund rechtfertigt, insbesondere bei im Interesse der
 Schulgemeinde liegender Weiterbildung. *
 § 34 *
@@ -442,8 +444,9 @@ fördern.
 bis zum vollendeten 55. Altersjahr anzutreten. Es ist in der Regel zusammenhängend
 zu beziehen. In begründeten Fällen kann eine Aufteilung bewilligt werden. *
 3 § 49 Absätze 2 und 3 gelten sinngemäss.
-4 Das Departement erlässt ergänzende Richtlinien zum Bildungssemester, namentlich über die Mindestanforderungen an das Bildungsprogramm, die Kostentragung
-unter den Schulen und das Verfahren. *
+4 Das Departement erlässt ergänzende Richtlinien zum Bildungssemester, namentlich
+über die Mindestanforderungen an das Bildungsprogramm, die Kostentragung unter
+den Schulen und das Verfahren. *
 § 36
 Finanzierung und Rückzahlung
 1 Die Besoldung richtet sich nach dem durchschnittlichen Beschäftigungsgrad während der letzten zehn im Kanton Thurgau geleisteten Kalenderjahre vor dem Urlaub.
@@ -509,15 +512,14 @@ Todesfälle:
 1 Tag
 8.12. Begräbnis eines Arbeitskollegen oder einer Arbeitskollegin
 ½ Tag
-3 Unter gleicher Voraussetzung und nämlichem Vorbehalt besteht für die Organisati on der Pflege eines Kindes oder Stiefkindes und die Pflege während der Organisationsphase pro Ereignis ein Anspruch auf bis zu zwei Tage bezahlten Urlaub. Auf
-Verlangen ist ein ärztliches Zeugnis über die Pflegebedürftigkeit des Kindes vorzu weisen.
+3 Unter gleicher Voraussetzung und nämlichem Vorbehalt besteht für die Organisation der Pflege eines Kindes oder Stiefkindes und die Pflege während der Organisationsphase pro Ereignis ein Anspruch auf bis zu zwei Tage bezahlten Urlaub. Auf Verlangen ist ein ärztliches Zeugnis über die Pflegebedürftigkeit des Kindes vorzuweisen.
 4 Bei Vorliegen anderer Gründe, welche die Beanspruchung von Unterrichtszeit notwendig machen, können statt bezahltem Urlaub Lektionenverschiebungen oder unbezahlte Urlaube bewilligt werden.
 § 37a * Schwangerschafts- und Mutterschaftsurlaub
 1 Der Schwangerschaftsurlaub beginnt zwei Wochen vor dem ärztlich bestimmten
 Niederkunftstermin.
 2 Um Kurzeinsätze der Lehrerin oder einer Stellvertretung zu vermeiden, kann die
-Schulgemeinde im Einverständnis mit der Lehrerin den Beginn des Schwangerschaftsurlaubs zur Abgleichung mit dem Schulferienbeginn oder -ende um höchstens zwei Wochen vorverlegen oder um eine Woche Richtung Niederkunftstermin
-verschieben.
+Schulgemeinde im Einverständnis mit der Lehrerin den Beginn des Schwangerschaftsurlaubs zur Abgleichung mit dem Schulferienbeginn oder -ende um höchstens
+zwei Wochen vorverlegen oder um eine Woche Richtung Niederkunftstermin verschieben.
 3 Unterrichtsfreie Zeit, Ausfälle wegen Krankheit oder Unfall, Urlaube sowie Feierund Ruhetage führen nicht zu einer Unterbrechung des Schwangerschafts- und Mutterschaftsurlaubs und geben keinen Anspruch auf Abgeltung oder Nachgewährung.
 
 12
@@ -548,13 +550,13 @@ schliesst sie aus.
 § 39
 Arbeitszeugnis
 1 Jede Lehrperson hat Anspruch auf Ausstellung eines Arbeitszeugnisses, das sich
-über Art und Dauer des Arbeitsverhältnisses sowie über ihre Leistungen und ihr
-Verhalten ausspricht. *
+über Art und Dauer des Arbeitsverhältnisses sowie über ihre Leistungen und ihr Verhalten ausspricht. *
 2 Auf ihr besonderes Verlangen hat sich das Zeugnis auf Angaben über Art und Dauer des Arbeitsverhältnisses zu beschränken.
 § 40
 Information
 1 Der Kanton informiert die Lehrerschaft in geeigneter Form, in der Regel im Voraus
-durch Veröffentlichung im Schulblatt, über grundlegende Veränderungen, Entscheide und Massnahmen im Bereich des Personalrechts, die sich auf grosse Teile von ihr
+durch Veröffentlichung im Schulblatt, über grundlegende Veränderungen, Entscheide
+und Massnahmen im Bereich des Personalrechts, die sich auf grosse Teile von ihr
 oder ihre Gesamtheit auswirken.
 2 Über inhaltliche Belange personalrechtlicher Verfahren muss nicht informiert werden.
 
@@ -575,7 +577,7 @@ Mitwirkung
 1 Unter Vorbehalt abweichender Regelungen in anderen Erlassen gibt der Kanton
 dem Verband Bildung Thurgau und dem Verband Thurgauer Schulgemeinden
 (VTGS) vor Erlass, materieller Änderung oder Aufhebung von personalrechtlichen
-Bestimmungen sowie in grundlegenden Personal-, Führungs- und Organisationsfragen, die sich auf grosse Teile von Lehrerschaft oder Schulgemeinden oder ihre Ge samtheit auswirken, Gelegenheit zur Vernehmlassung. *
+Bestimmungen sowie in grundlegenden Personal-, Führungs- und Organisationsfragen, die sich auf grosse Teile von Lehrerschaft oder Schulgemeinden oder ihre Gesamtheit auswirken, Gelegenheit zur Vernehmlassung. *
 2 Die genannten Partner können in ihrem Bereich Anträge auf Erlass und Vollzug
 personalrechtlicher Bestimmungen stellen.
 
@@ -613,8 +615,9 @@ oder sonderpädagogische Fachperson tätig waren, wird pro Kalenderjahr die voll
 Anrechnung gewährt.
 3 Bei Personen mit Tätigkeiten in anderen Berufen, bei Stütz- und Förderlehrpersonen und bei Personen, welche ihre eigenen Kinder betreuen, geschieht pro Kalenderjahr die Anrechnung zur Hälfte.
 4 Personen nach Absatz 2 ohne feste Anstellung erhalten die volle Anrechnung pro
-400 erteilte Lektionen, Personen nach Absatz 3 die hälftige Anrechnung pro 600 Arbeitsstunden.
-5 Verschiedene Berufserfahrungen nach den Absätzen 2, 3 und 4 können nicht kumuliert werden. Es gilt jeweils die höhere Anrechnung.
+400 erteilte Lektionen, Personen nach Absatz 3 die hälftige Anrechnung pro 600
+Arbeitsstunden.
+5 Verschiedene Berufserfahrungen nach den Absätzen 2, 3 und 4 können nicht kumu liert werden. Es gilt jeweils die höhere Anrechnung.
 2
 
 § 44
@@ -634,9 +637,9 @@ Beginn und Ende des Besoldungsanspruchs
 2 Der Besoldungsanspruch einer Lehrperson endet am 31. Januar, wenn sie die Stelle
 auf Ende des Herbstsemesters verlässt, am 31. Juli, wenn sie die Stelle auf Ende des
 Frühlingssemesters verlässt. *
-3 Bei Beginn oder Ende des Arbeitsverhältnisses während des Semesters bemisst
-sich der Besoldungsanspruch nach den bis zum Beginn oder Ende tatsächlich erteilten beziehungsweise noch zu erteilenden Unterrichtswochen. Die Regelung gilt für
-unbezahlte Urlaube analog. *
+3 Bei Beginn oder Ende des Arbeitsverhältnisses während des Semesters bemisst sich
+der Besoldungsanspruch nach den bis zum Beginn oder Ende tatsächlich erteilten
+beziehungsweise noch zu erteilenden Unterrichtswochen. Die Regelung gilt für unbezahlte Urlaube analog. *
 
 15
 
@@ -655,7 +658,7 @@ Dritter Abschnitt: Lohnposition 09 bis 18;
 4.
 Vierter Abschnitt: Lohnposition 19 und höher.
 2 Mitarbeiterbeurteilungen erfolgen gemäss § 8 der Verordnung des Regierungsrates
-über die Volksschule1). Eine Mitarbeiterbeurteilung ist in jedem Fall in der letzten
+über die Volksschule 1). Eine Mitarbeiterbeurteilung ist in jedem Fall in der letzten
 Lohnposition des ersten, zweiten und dritten Abschnitts durchzuführen. *
 3 Es gibt zwei Beurteilungsstufen:
 1.
@@ -678,9 +681,7 @@ Lohnposition ausgesetzt werden.
 § 46c *
 Anhörungsverfahren
 1 Bei einer ungenügenden Beurteilung kann die Lehrperson innert zehn Tagen beim
-Departement das Gespräch mit einem Ausschuss verlangen, der sich aus je zwei
-Vertretern des Verbandes Bildung Thurgau und des Verbandes Thurgauer Schulgemeinden (VTGS) zusammensetzt. Der Ausschuss wird vom Departement für jedes
-Verfahren neu ernannt. *
+Departement das Gespräch mit einem Ausschuss verlangen, der sich aus je zwei Vertretern des Verbandes Bildung Thurgau und des Verbandes Thurgauer Schulgemeinden (VTGS) zusammensetzt. Der Ausschuss wird vom Departement für jedes Verfahren neu ernannt. *
 
 1)
 
@@ -731,8 +732,8 @@ zurückzuzahlen.
 
 RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
 
-Das Departement befindet über die Verteilung zwischen Kanton und Gemeinde
-und kann aus wichtigen Gründen, namentlich wenn das Arbeitsverhältnis aufgrund
+Das Departement befindet über die Verteilung zwischen Kanton und Gemeinde und
+kann aus wichtigen Gründen, namentlich wenn das Arbeitsverhältnis aufgrund
 betrieblicher Gründe aufgelöst wurde, den Rückzahlungsbetrag kürzen oder erlassen.
 3
 
@@ -799,7 +800,7 @@ vorübergehend von der Arbeitsleistung freigestellt werden. *
 2 Unter Vorbehalt abweichender Weisung darf die Lehrperson im Falle der Freistellung nach erfolgter Kündigung eine Ersatztätigkeit annehmen, ohne Kündigung bedarf die Annahme der ausdrücklichen Zustimmung der Schulgemeinde. Die Annahme ist meldepflichtig. *
 3 Ohne anderslautende Vereinbarung werden die Einkünfte aus einer anderen Erwerbstätigkeit während der Freistellung an den Lohn angerechnet.
 4 Bei Antritt einer neuen Stelle während laufender Kündigungsfrist ist die Auflösung
-des Arbeitsverhältnisses nachträglich so festzusetzen, dass nicht zwei Arbeitsver hältnisse gleichzeitig bestehen.
+des Arbeitsverhältnisses nachträglich so festzusetzen, dass nicht zwei Arbeitsverhältnisse gleichzeitig bestehen.
 § 56
 Weiterbildung
 1 Die Lehrperson ist verpflichtet, sich entsprechend den Bedürfnissen des Unterrichts
@@ -921,12 +922,14 @@ RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 Erlasstitel
 §1
 § 3 Abs. 3
 § 3 Abs. 3
 § 3 Abs. 4
 § 3 Abs. 4
+§ 3 Abs. 5
 §4
 § 4 Abs. 1
 § 4 Abs. 2
@@ -962,16 +965,16 @@ Titel 4.
 § 24 Abs. 1
 § 24 Abs. 1
 § 25 Abs. 1
-§ 25 Abs. 2
-§ 25 Abs. 3
 
 Beschluss
+25.01.2005
 17.11.2009
 01.11.2011
 17.11.2009
 01.11.2011
 13.12.2005
 01.11.2011
+28.05.2013
 16.05.2006
 17.11.2009
 17.11.2009
@@ -1005,18 +1008,18 @@ Beschluss
 17.11.2009
 17.11.2009
 27.11.2007
-17.11.2009
-17.11.2009
 17.11.2009
 17.11.2009
 
 Inkrafttreten
+01.08.2005
 21.11.2009
 01.01.2012
 21.11.2009
 01.01.2012
 01.01.2006
 01.01.2012
+01.01.2014
 01.08.2006
 21.11.2009
 21.11.2009
@@ -1050,18 +1053,18 @@ Inkrafttreten
 21.11.2009
 21.11.2009
 01.01.2008
-21.11.2009
-21.11.2009
 21.11.2009
 21.11.2009
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
 geändert
 eingefügt
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -1087,8 +1090,6 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -1101,12 +1102,14 @@ geändert
 geändert
 
 Amtsblatt
+ABl. 5/2005
 47/2009
 44/2011
 47/2009
 44/2011
 50/2005
 44/2011
+22/2013
 22/2006
 47/2009
 47/2009
@@ -1140,8 +1143,6 @@ Amtsblatt
 47/2009
 47/2009
 48/2007
-47/2009
-47/2009
 47/2009
 47/2009
 
@@ -1152,6 +1153,8 @@ Amtsblatt
 RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
 
 Element
+§ 25 Abs. 2
+§ 25 Abs. 3
 § 26 Abs. 1
 § 26 Abs. 2
 § 28 Abs. 1
@@ -1195,10 +1198,10 @@ Element
 § 46c
 § 46c Abs. 1
 § 46c Abs. 3
-§ 47 Abs. 1
-§ 49 Abs. 1
 
 Beschluss
+17.11.2009
+17.11.2009
 17.11.2009
 17.11.2009
 17.11.2009
@@ -1242,12 +1245,12 @@ Beschluss
 17.11.2009
 01.11.2011
 01.11.2011
-17.11.2009
-17.11.2009
 
 24
 
 Inkrafttreten
+21.11.2009
+21.11.2009
 21.11.2009
 21.11.2009
 21.11.2009
@@ -1291,10 +1294,10 @@ Inkrafttreten
 21.11.2009
 01.01.2012
 01.01.2012
-21.11.2009
-21.11.2009
 
 Änderung
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1338,10 +1341,10 @@ geändert
 eingefügt
 geändert
 geändert
-geändert
-geändert
 
 Amtsblatt
+47/2009
+47/2009
 47/2009
 47/2009
 47/2009
@@ -1385,12 +1388,12 @@ Amtsblatt
 47/2009
 44/2011
 44/2011
-47/2009
-47/2009
 
 RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
 
 Element
+§ 47 Abs. 1
+§ 49 Abs. 1
 § 49 Abs. 3
 § 50 Abs. 2
 Titel 6.
@@ -1429,6 +1432,8 @@ Titel 6.
 § 66b
 
 Beschluss
+17.11.2009
+17.11.2009
 27.11.2007
 16.01.2006
 17.11.2009
@@ -1467,6 +1472,8 @@ Beschluss
 01.11.2011
 
 Inkrafttreten
+21.11.2009
+21.11.2009
 01.01.2008
 01.01.2006
 21.11.2009
@@ -1529,6 +1536,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 geändert
 aufgehoben
@@ -1544,6 +1553,8 @@ geändert
 
 411.114
 Amtsblatt
+47/2009
+47/2009
 48/2007
 3/2006
 47/2009
@@ -1584,7 +1595,7 @@ Amtsblatt
 25
 
 411.114
-Anhang1):
+Anhang1)
 Einreihung Lehrpersonen
 Einsatzbereich
 
@@ -1602,25 +1613,22 @@ Lehrdiplom Textilarbeit/Werken
 Lehrdiplom Textilarbeit/Werken mit Lehrberechtigung für 4 oder
 mehr Unterrichtsfächer
 Lehrdiplom (Bachelor)
-Fachhochschule
-Magglingen
+Fachhochschule Magglingen
 Lehrdiplom der ETH für
 Sport
 Lehrdiplom (Master) für
 Schulmusik
 Lehrdiplom (Master) für
 Musik
-EDK-anerkanntes Lehrdiplom (Master) für die
-Sekundarstufe I oder
-vom Kanton Thurgau
-anerkannter Abschluss
-Primarlehrdiplom
+EDK-anerkannte Diplome für den Kindergarten
+EDK-anerkanntes Lehrdiplom (Bachelor) für
+die Primarstufe
 
 1
 
 Primarschule
 
-Sekundarschule
+Basisstufe
 
 Lohnband
 Fachdiplom
@@ -1629,22 +1637,21 @@ Fachdiplom
 2
 
 3
+
 2
 3
 3
 2
+1
 
-6
-4
+3
 
-1) Fassung gemäss RRV vom 1. November 2011, in Kraft gesetzt auf den 1. Januar
-
-2012.
+1) Fassung gemäss RRB vom 28. Mai 2013, in Kraft getreten auf den 1. Januar 2014.
 
 1
 
 411.114
-Einsatzbereich
+Sekundarschule
 
 Schulische
 Heilpädagogik
@@ -1653,16 +1660,18 @@ Sonderklassen
 
 2
 
-Ausbildung
-
+EDK-anerkanntes Lehrdiplom (Master) für die
+Sekundarstufe I oder
+vom Kanton Thurgau
+anerkannter Abschluss
+Primarlehrdiplom
 Lehrdiplom Textilarbeit/
 Werken oder Hauswirtschaft
 Lehrdiplom Textilarbeit/
 Werken oder Hauswirtschaft mit Lehrberechtigung für 4 oder mehr
 Unterrichtsfächer
 Lehrdiplom (Bachelor)
-Fachhochschule
-Magglingen
+Fachhochschule Magglingen
 Lehrdiplom der ETH für
 Sport
 Lehrdiplom (Master) für
@@ -1676,15 +1685,13 @@ EDK-anerkannter Master-Abschluss für Schulische Heilpädagogik
 EDK-anerkanntes Lehrdiplom (Bachelor) für
 die Primarstufe
 
-Lohnband
-Stufendiplom
-
-Lohnband
-Fachdiplom
+6
+4
 
 3
 
 4
+
 3
 5
 5
@@ -1694,4 +1701,5 @@ Fachdiplom
 6
 
 6
+
 4
