@@ -4,8 +4,8 @@ sr: "172.220.113.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/747"
 title: "Verordnung des ETH-Rates vom 18. September 2003 über die Professorinnen und Professoren der Eidgenössischen Technischen Hochschulen (Professorenverordnung ETH)"
 lang: "de"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/747/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-747-20130701-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/747/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-747-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,8 +14,8 @@ Verordnung des ETH-Rates
 über die Professorinnen und Professoren
 der Eidgenössischen Technischen Hochschulen
 (Professorenverordnung ETH)
-vom 18. September 2003 (Stand am 1. Juli 2013)
-Vom Bundesrat genehmigt am 26. November 2003
+vom 18. September 2003 (Stand am 1. Januar 2014)
+vom Bundesrat genehmigt am 26. November 2003
 
 Der ETH-Rat,
 gestützt auf Artikel 37 Absatz 3 des Bundespersonalgesetzes vom 24. März 20001
@@ -71,7 +71,7 @@ am 18. Febr. 2009 und in Kraft seit 1. Jan. 2009 (AS 2009 809).
 172.220.113.40
 Art. 2
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 Zuständigkeiten
 
@@ -201,7 +201,7 @@ sie die ETH zu entschädigen. Die beiden ETH erlassen die notwendigen Vorschrift
 
 172.220.113.40
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 3. Abschnitt:
 Entstehung, Änderung und Aufhebung des Arbeitsverhältnisses
@@ -332,7 +332,7 @@ davon dürfen drei der entsprechenden ETH nicht angehören. Drei der sechs Mitgl
 
 172.220.113.40
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 3 …8
 4 Professorinnen und Professoren, welche im Zeitpunkt der Wirksamkeit der Kündi-
@@ -341,8 +341,7 @@ gung nach Absatz 1 das 58. Altersjahr vollendet, jedoch die Altersgrenze nach
 Artikel 21 des Bundesgesetzes vom 20. Dezember 19469 über die Alters- und Hinterlassenenversicherung (AHVG) noch nicht erreicht haben und seit zehn Jahren im
 ETH-Bereich angestellt waren, wird eine Altersrente nach den Bestimmungen des
 Vorsorgereglements vom 3. Dezember 200710 des Vorsorgewerks ETH-Bereich für
-die Professorinnen und Professoren der ETH (VR-ETH 2) ausgerichtet. Diese
-Altersrente wird wie eine Invalidenrente nach Artikel 57 VR-ETH 2 berechnet. Die
+die Professorinnen und Professoren der ETH (VR-ETH 2) ausgerichtet. Diese Altersrente wird wie eine Invalidenrente nach Artikel 57 VR-ETH 2 berechnet. Die
 ETH vergüten der Pensionskasse des Bundes den im Zeitpunkt der Auflösung des
 Arbeitsverhältnisses nicht finanzierten Teil der Rente. Die Überbrückungsrente wird
 nicht vom Arbeitgeber finanziert.11
@@ -463,7 +462,7 @@ Lohn
 1 Bei der Anstellung wird der Anfangslohn zwischen dem Minimal- und dem Maxi-
 
 mallohn vereinbart, die für die betreffende Professorenkategorie massgebend sind.
-2 Die Minimal- und Maximallöhne betragen (Stand 2013):
+2 Die Minimal- und Maximallöhne betragen (Stand 2014):
 
 13
 14
@@ -481,22 +480,22 @@ Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt 
 
 172.220.113.40
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 a.
 
-für ordentliche Professorinnen und Professoren 208 233 Franken und
-273 989 Franken;
+für ordentliche Professorinnen und Professoren 209 274 Franken und
+275 359 Franken;
 
 b.
 
-für ausserordentliche Professorinnen und Professoren 178 105 Franken und
-243 861 Franken;
+für ausserordentliche Professorinnen und Professoren 178 996 Franken und
+245 080 Franken;
 
 c.
 
-für Assistenzprofessorinnen und Assistenzprofessoren 147 942 Franken und
-213 699 Franken.17
+für Assistenzprofessorinnen und Assistenzprofessoren 148 682 Franken und
+214 767 Franken.17
 
 3 Bei der Vereinbarung des Anfangslohnes werden die Berufserfahrung, die bishe-
 
@@ -544,8 +543,8 @@ Für die Anpassung der Lohnskala gilt Artikel 28 der Personalverordnung ETHBerei
 
 8
 
-Fassung gemäss Ziff. III der V des ETH-Rates vom 6. Dez. 2012, vom BR genehmigt am
-15. März 2013 und in Kraft seit 1. Jan. 2013 (AS 2013 931).
+Fassung gemäss Ziff. III der V des ETH-Rates vom 26. Sept. 2013, vom BR genehmigt
+am 29. Jan. 2014 und in Kraft seit 1. Jan. 2014 (AS 2014 409).
 Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am
 23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4811).
 Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am
@@ -618,7 +617,7 @@ SR 172.220.113.43
 
 172.220.113.40
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 5. Abschnitt: Urlaub und Absenzen
 Art. 23
@@ -758,7 +757,7 @@ am 18. Febr. 2009 und in Kraft seit 1. Jan. 2009 (AS 2009 809).
 
 172.220.113.40
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 3 Für erwerbsunfähige Kinder (Art. 7 des BG vom 6. Okt. 200026 über den Allgemeinen Teil des Sozialversicherungsrechts) wird sie längstens bis zum Ende des
 Monats ausgerichtet, in dem das 20. Altersjahr vollendet ist.
@@ -773,15 +772,15 @@ Ergänzende Leistungen zur Familienzulage
 Familienzulage, sofern diese tiefer ist als jährlich:
 a.
 
-4409 Franken für das erste zulagenberechtigte Kind;
+4431 Franken für das erste zulagenberechtigte Kind;
 
 b.
 
-2847 Franken für jedes weitere zulagenberechtigte Kind;
+2861 Franken für jedes weitere zulagenberechtigte Kind;
 
 c.
 
-3218 Franken für jedes weitere zulagenberechtigte Kind, welches das
+3234 Franken für jedes weitere zulagenberechtigte Kind, welches das
 16. Altersjahr vollendet hat und in Ausbildung steht oder erwerbsunfähig
 ist.28
 
@@ -827,8 +826,8 @@ Ausübung einer Erwerbstätigkeit dauernd gehindert ist.
 SR 830.1
 Eingefügt durch Ziff. III der V des ETH-Rates vom 11. Dez. 2008, vom BR genehmigt
 am 18. Febr. 2009 und in Kraft seit 1. Jan. 2009 (AS 2009 809).
-Fassung gemäss Ziff. III der V des ETH-Rates vom 6. Dez. 2012, vom BR genehmigt am
-15. März 2013 und in Kraft seit 1. Jan. 2013 (AS 2013 931).
+Fassung gemäss Ziff. III der V des ETH-Rates vom 26. Sept. 2013, vom BR genehmigt
+am 29. Jan. 2014 und in Kraft seit 1. Jan. 2014 (AS 2014 409).
 SR 836.2
 Eingefügt durch Ziff. III der V des ETH-Rates vom 11. Dez. 2008, vom BR genehmigt
 am 18. Febr. 2009 und in Kraft seit 1. Jan. 2009 (AS 2009 809).
@@ -906,7 +905,7 @@ am 18. Febr. 2009 und in Kraft seit 1. Jan. 2009 (AS 2009 809).
 
 172.220.113.40
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 8. Abschnitt: Schutz von Personen- und Gesundheitsdaten
 Art. 33
@@ -1041,4 +1040,4 @@ Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
 16
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
