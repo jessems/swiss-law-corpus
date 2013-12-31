@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "311.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/311.1/versions/1220/show_as_json"
+version: "2014-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/311.1/versions/1401/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15469"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesundheitsgesetz
 
 (GesG)
 
-vom 28.06.1979 (Stand 01.01.2013)
+vom 28.06.1979 (Stand 01.01.2014)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -23,7 +23,7 @@ hat von der Botschaft des Regierungsrates vom 4. April 1978[^1] Kenntnis genomme
 
 erlässt
 
-in Ausführung von Art. 11 der Kantonsverfassung vom 16. November 1890[^2], in Vollzug der eidgenössischen Gesundheitsgesetzgebung,[^3]\*
+in Ausführung von Art. 11 der Kantonsverfassung vom 16. November 1890[^2], in Vollzug der eidgenössischen Gesundheitsgesetzgebung[^3],\*
 
 als Gesetz:[^4]
 
@@ -48,7 +48,7 @@ als Gesetz:[^4]
 
 ###### Art. 3\* b) Departement
 
-<sup>1</sup> Das zuständige Departement:[^5]
+<sup>1</sup> Das zuständige Departement:[^5]\*
 
 - a) leitet und überwacht die öffentliche Gesundheitspflege und die Gesundheitspolizei;
 - a<sup>bis</sup>) wählt Amtsärzte in der erforderlichen Anzahl und bestimmt ihren Zuständigkeitsbereich;
@@ -56,7 +56,7 @@ als Gesetz:[^4]
 - c) erteilt und entzieht die gesundheitspolizeilichen Bewilligungen, soweit nicht andere Organe zuständig sind;
 - d) trifft zur Abwehr und Bekämpfung übertragbarer Krankheiten und anderer Gefährdungen der Gesundheit befristete gesundheitspolizeiliche Massnahmen.
 
-<sup>2</sup> Im Übrigen vollzieht das zuständige Departement[^6] die eidgenössischen, interkantonalen und kantonalen Erlasse, soweit kein anderes Organ zuständig ist.
+<sup>2</sup> Im Übrigen vollzieht das zuständige Departement[^6] die eidgenössischen, interkantonalen und kantonalen Erlasse, soweit kein anderes Organ zuständig ist.\*
 
 ###### Art. 4 c) Gesundheitsrat aa) Zusammensetzung
 
@@ -425,9 +425,15 @@ als Gesetz:[^4]
 - i) Messe- und Ausstellungsräume;
 - j) Festzelte und Festwirtschaften.
 
-<sup>3</sup> Rauchzimmer sind unbediente Räume, die von anderen Räumen des Gebäudes und deren Belüftung und Entlüftung getrennt und als solche gekennzeichnet sind sowie keinem anderen Zweck dienen.
+<sup>3</sup> …\*
 
 ###### Art. 52<sup>quinquies</sup>\* …
+
+###### Art. 52<sup>sexies</sup>\* b) Rauchzimmer[^20]
+
+<sup>1</sup> Rauchzimmer sind abgeschlossene Nebenräume des Betriebs ohne eigene Ausschankeinrichtung wie Buffet oder Bar.
+
+<sup>2</sup> Der Zutritt zum Rauchzimmer ist Personen unter 16 Jahren verboten. Das Zutrittsalter ist am Eingang deutlich anzuschreiben.
 
 ###### Art. 53\* Vorschriften der Regierung
 
@@ -438,7 +444,7 @@ als Gesetz:[^4]
 
 ###### Art. 53<sup>bis</sup>\* Schutz vor Schall und Laser
 
-<sup>1</sup> Die politische Gemeinde vollzieht die Bundesgesetzgebung über den Schutz des Publikums von Veranstaltungen vor gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen.[^20]
+<sup>1</sup> Die politische Gemeinde vollzieht die Bundesgesetzgebung über den Schutz des Publikums von Veranstaltungen vor gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen.[^21]
 
 ###### Art. 54 Örtliche Vorkehren
 
@@ -448,23 +454,23 @@ als Gesetz:[^4]
 
 ###### Art. 54<sup>bis</sup>\* Vollzug
 
-<sup>1</sup> Die eidgenössische Heilmittelgesetzgebung[^21] wird vollzogen durch:
+<sup>1</sup> Die eidgenössische Heilmittelgesetzgebung[^22] wird vollzogen durch:
 
 - a) die Kantonsapotheke;
-- b) das Amt für Gesundheits- und Verbraucherschutz, soweit dies die eidgenössische Heilmittelgesetzgebung vorsieht.[^22]
+- b) das Amt für Gesundheits- und Verbraucherschutz, soweit dies die eidgenössische Heilmittelgesetzgebung vorsieht.[^23]
 
 <sup>2</sup> Das zuständige Departement kann Vollzugsaufgaben regionalen oder anderen kantonalen Inspektoraten übertragen.
 
 ###### Art. 54<sup>ter</sup>\* Verordnungsrecht
 
-<sup>1</sup> Die Regierung regelt durch Verordnung den Vollzug der eidgenössischen Heilmittelgesetzgebung[^23], namentlich:
+<sup>1</sup> Die Regierung regelt durch Verordnung den Vollzug der eidgenössischen Heilmittelgesetzgebung[^24], namentlich:
 
-- a) Abgabe von Arzneimitteln im Detailhandel;[^24]
-- b) Abgabe und Anwendung bei der Berufsausübung;[^25]
-- c) Abgabe von Tierarzneimitteln;[^26]
-- d) Herstellung von Arzneimitteln in kleinen Mengen;[^27]
-- e) Lagerung von Blut und Blutprodukten;[^28]
-- f) klinische Versuche mit Heilmitteln.[^29]
+- a) Abgabe von Arzneimitteln im Detailhandel;[^25]
+- b) Abgabe und Anwendung bei der Berufsausübung;[^26]
+- c) Abgabe von Tierarzneimitteln;[^27]
+- d) Herstellung von Arzneimitteln in kleinen Mengen;[^28]
+- e) Lagerung von Blut und Blutprodukten;[^29]
+- f) klinische Versuche mit Heilmitteln.[^30]
 
 <sup>2</sup> Zum Detailhandel gehören:
 
@@ -488,7 +494,7 @@ als Gesetz:[^4]
 
 <sup>1</sup> Die Kontrollorgane können jederzeit und ohne Voranmeldung Proben erheben sowie in Bestell- und Lieferscheine, Buchhaltungen, Anbau- und Abnahmeverträge und weitere Unterlagen, die im Zusammenhang mit dem Hanfanbau stehen, Einsicht nehmen.
 
-<sup>2</sup> Unabhängig von einem Strafverfahren nach Art. 55 Bst. d dieses Erlasses oder wegen Verstössen gegen das eidgenössische Betäubungsmittelgesetz vom 3. Oktober 1951[^30] kann die zuständige Behörde den angepflanzten Hanf bei einer Verletzung der Meldepflicht:
+<sup>2</sup> Unabhängig von einem Strafverfahren nach Art. 55 Bst. d dieses Erlasses oder wegen Verstössen gegen das eidgenössische Betäubungsmittelgesetz vom 3. Oktober 1951[^31] kann die zuständige Behörde den angepflanzten Hanf bei einer Verletzung der Meldepflicht:
 
 - a) beschlagnahmen;
 - b) vernichten, wenn keine oder keine sofortige gesetzeskonforme Verwertung möglich ist.
@@ -514,29 +520,29 @@ als Gesetz:[^4]
 
 ###### Art. 56 Beschlagnahme
 
-<sup>1</sup> Das zuständige Departement[^31] kann bei Gefahr für die öffentliche Gesundheit beschlagnahmen:
+<sup>1</sup> Das zuständige Departement[^32] kann bei Gefahr für die öffentliche Gesundheit beschlagnahmen:
 
 - a) Einrichtungen oder Geräte, die einer verbotenen Tätigkeit dienen oder gedient haben;
 - b) Stoffe, die unrechtmässig abgegeben worden oder zur unrechtmässigen Abgabe bestimmt sind.
 
 <sup>2</sup> Es verfügt die Rückgabe, sobald keine Gefahr mehr besteht. Ist mit einer dauernden Gefahr zu rechnen, so verfügt es die Verwertung oder die Vernichtung. Der Eigentümer erhält den Verwertungserlös nach Abzug der Kosten.
 
-<sup>3</sup> Die Gesetzgebung über die Strafrechtspflege[^32] bleibt vorbehalten.
+<sup>3</sup> Die Gesetzgebung über die Strafrechtspflege[^33] bleibt vorbehalten.
 
 ###### Art. 57 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Es werden aufgehoben:
 
-- a) das Gesetz über das Sanitätswesen vom 1. Januar 1894;[^33]
-- b) das Nachtragsgesetz zum Gesetz über das Sanitätswesen vom 27. Dezember 1926;[^34]
-- c) das Gesetz betreffend Schutzpockenimpfung vom 4. Januar 1886;[^35]
-- d) der Grossratsbeschluss betreffend Einteilung der Physikatsbezirke vom 14. Mai 1945.[^36]
+- a) das Gesetz über das Sanitätswesen vom 1. Januar 1894;[^34]
+- b) das Nachtragsgesetz zum Gesetz über das Sanitätswesen vom 27. Dezember 1926;[^35]
+- c) das Gesetz betreffend Schutzpockenimpfung vom 4. Januar 1886;[^36]
+- d) der Grossratsbeschluss betreffend Einteilung der Physikatsbezirke vom 14. Mai 1945.[^37]
 
-###### Art. 58 [^37]
+###### Art. 58 [^38]
 
-###### Art. 59 [^38]
+###### Art. 59 [^39]
 
-###### Art. 60 [^39]
+###### Art. 60 [^40]
 
 ###### Art. 61 Übergangsbestimmungen a) Privatapotheken
 
@@ -565,8 +571,11 @@ nGS 15–33
 |---|---|---|---|---|
 | Erlass | Grunderlass | 15–33 | 28.06.1979 | 01.07.1980 |
 | Ingress | geändert | 25–47 | 21.06.1990 | *keine Angabe* |
+| Ingress | geändert | 2014-011 | 19.11.2013 | 01.01.2014 |
 | Art. 2 | geändert | 47–44 | 31.01.2012 | *keine Angabe* |
 | Art. 3 | geändert | 42–55 | 23.01.2007 | *keine Angabe* |
+| Art. 3, Abs. 1 | geändert | 2014-011 | 19.11.2013 | 01.01.2014 |
+| Art. 3, Abs. 2 | geändert | 2014-011 | 19.11.2013 | 01.01.2014 |
 | Art. 5 | geändert | 44–81 | 28.07.2009 | *keine Angabe* |
 | Art. 9 | geändert | 42–55 | 23.01.2007 | *keine Angabe* |
 | Art. 11 | aufgehoben | 44–81 | 28.07.2009 | *keine Angabe* |
@@ -610,7 +619,9 @@ nGS 15–33
 | Art. 52<sup>bis</sup> | geändert | 43–56 | 22.01.2008 | *keine Angabe* |
 | Art. 52<sup>ter</sup> | eingefügt | 41–51 | 01.08.2006 | *keine Angabe* |
 | Art. 52<sup>quater</sup> | geändert | 45–44 | 27.09.2009 | *keine Angabe* |
+| Art. 52<sup>quater</sup>, Abs. 3 | aufgehoben | 2014-011 | 19.11.2013 | 01.01.2014 |
 | Art. 52<sup>quinquies</sup> | aufgehoben | 45–44 | 27.09.2009 | *keine Angabe* |
+| Art. 52<sup>sexies</sup> | eingefügt | 2014-011 | 19.11.2013 | 01.01.2014 |
 | Art. 53 | geändert | 33–68 | 18.06.1998 | *keine Angabe* |
 | Art. 53<sup>bis</sup> | eingefügt | 43–56 | 22.01.2008 | *keine Angabe* |
 | Gliederungstitel 3.5. | geändert | 44-81 | 28.07.2009 | *keine Angabe* |
@@ -688,6 +699,11 @@ nGS 15–33
 | 31.01.2012 | *keine Angabe* | Art. 32<sup>bis</sup> | geändert | 47–44 |
 | 31.01.2012 | *keine Angabe* | Art. 33 | geändert | 47–44 |
 | 24.04.2012 | 01.01.2013 | Art. 35 | geändert | 47-149 |
+| 19.11.2013 | 01.01.2014 | Ingress | geändert | 2014-011 |
+| 19.11.2013 | 01.01.2014 | Art. 3, Abs. 1 | geändert | 2014-011 |
+| 19.11.2013 | 01.01.2014 | Art. 3, Abs. 2 | geändert | 2014-011 |
+| 19.11.2013 | 01.01.2014 | Art. 52<sup>quater</sup>, Abs. 3 | aufgehoben | 2014-011 |
+| 19.11.2013 | 01.01.2014 | Art. 52<sup>sexies</sup> | eingefügt | 2014-011 |
 
 [^1]: ABl 1978, 747.
 [^2]: Aufgehoben, nGS 25–61 (sGS 111.1).
@@ -708,23 +724,24 @@ nGS 15–33
 [^17]: BG über die universitären Medizinalberufe vom 23. Juni 2006, SR 811.11.
 [^18]: Art. 30 Abs. 2 des BG über Arzneimittel und Medizinprodukte vom 1. Dezember 2000, SR 812.21.
 [^19]: BG über die universitären Medizinalberufe vom 23. Juni 2006, SR 811.11.
-[^20]: EidgV über den Schutz des Publikums von Veranstaltungen vor gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen vom 28. Februar 2007, SR 814.49.
-[^21]: SR 812.2.
-[^22]: Art. 30 und 37 der eidg Tierarzneimittelverordnung vom 18. August 2004, SR 812.212.27.
-[^23]: SR 812.2.
-[^24]: Art. 30 des BG über Arzneimittel und Medizinprodukte vom 15. Dezember 2000, SR 812.21; Art. 6 der eidg Arzneimittelbewilligungsverordnung vom 17. Oktober 2001, SR 812.212.1.
-[^25]: Art. 27a der eidg Arzneimittelverordnung vom 17. Oktober 2001, SR 812.212.21.
-[^26]: SR 812.212.27.
-[^27]: Art. 9 Abs. 2 Bst. a, b und c des BG über Arzneimittel und Medizinprodukte vom 15. Dezember 2000, SR 812.21.
-[^28]: Art. 34 Abs. 4 des BG über Arzneimittel und Medizinprodukte vom 15. Dezember 2000, SR 812.21.
-[^29]: Art. 57 Abs. 4 des BG über Arzneimittel und Medizinprodukte vom 15. Dezember 2000, SR 812.21.
-[^30]: SR 812.121.
-[^31]: Gesundheitsdepartement; Art. 26<sup>bis</sup> GeschR, sGS 141.3.
-[^32]: sGS 962.
-[^33]: bGS 2, 3 (sGS 311.1).
-[^34]: bGS 2, 14 (sGS 311.11).
-[^35]: bGS 2, 55 (sGS 313.3).
-[^36]: bGS 2, 15 (sGS 311.15).
-[^37]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^20]: Im ursprünglichen Erlasstext des XII. Nachtrags zum Gesundheitsgesetz (nGS 214-011) war diese Bestimmung mit Art. 52quinquies bezeichnet. Da die erneute Verwendung einer aufgehobenen Bestimmung aus technischen Gründen seit Oktober 2013 nicht mehr möglich ist, wird sie hier als Art. 52sexies bezeichnet und mit einem nächsten Nachtrag formell umbenannt.
+[^21]: EidgV über den Schutz des Publikums von Veranstaltungen vor gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen vom 28. Februar 2007, SR 814.49.
+[^22]: SR 812.2.
+[^23]: Art. 30 und 37 der eidg Tierarzneimittelverordnung vom 18. August 2004, SR 812.212.27.
+[^24]: SR 812.2.
+[^25]: Art. 30 des BG über Arzneimittel und Medizinprodukte vom 15. Dezember 2000, SR 812.21; Art. 6 der eidg Arzneimittelbewilligungsverordnung vom 17. Oktober 2001, SR 812.212.1.
+[^26]: Art. 27a der eidg Arzneimittelverordnung vom 17. Oktober 2001, SR 812.212.21.
+[^27]: SR 812.212.27.
+[^28]: Art. 9 Abs. 2 Bst. a, b und c des BG über Arzneimittel und Medizinprodukte vom 15. Dezember 2000, SR 812.21.
+[^29]: Art. 34 Abs. 4 des BG über Arzneimittel und Medizinprodukte vom 15. Dezember 2000, SR 812.21.
+[^30]: Art. 57 Abs. 4 des BG über Arzneimittel und Medizinprodukte vom 15. Dezember 2000, SR 812.21.
+[^31]: SR 812.121.
+[^32]: Gesundheitsdepartement; Art. 26<sup>bis</sup> GeschR, sGS 141.3.
+[^33]: sGS 962.
+[^34]: bGS 2, 3 (sGS 311.1).
+[^35]: bGS 2, 14 (sGS 311.11).
+[^36]: bGS 2, 55 (sGS 313.3).
+[^37]: bGS 2, 15 (sGS 311.15).
 [^38]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^39]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^40]: Änderungen bisherigen Rechts werden nicht aufgeführt.
