@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "152.210"
 title: "Dekret über die Geschäftsführung des Grossen Rates"
 lang: "de"
-version: "2013-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/152.210/versions/1767/show_as_json"
+version: "2014-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/152.210/versions/1893/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1222"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>über die Geschäftsführung des Grossen Rates
 
 (Geschäftsordnung, GO)
 
-Vom 04.06.1991 (Stand 01.08.2013)
+Vom 04.06.1991 (Stand 01.01.2014)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -227,7 +227,7 @@ beschliesst:
 
 <sup>6</sup> Die Kommission für Aufgabenplanung und Finanzen (KAPF) ist zuständig für die Ermächtigung des Regierungsrates zur vorzeitigen Freigabe von notwendigen Budgetmitteln und Verpflichtungskrediten. Dabei nimmt die KAPF Rücksprache mit der zuständigen Fachkommission. \*
 
-###### § 20 \* Besondere Zuständigkeiten
+###### § 20 \* Kommission für Justiz \*
 
 <sup>1</sup> Die Kommission für Justiz hat zusätzlich die folgenden Zuständigkeiten:
 
@@ -239,9 +239,19 @@ beschliesst:
 - 3<sup>quater</sup>. \* Zustimmung zum Einsatz von Oberrichterinnen und Oberrichtern als Ersatzrichterinnen und Ersatzrichter am Obergericht sowie Festlegung des Umfangs des Einsatzes;
 - 4. Prüfung der fachlichen und persönlichen Eignung von Richterinnen und Richtern, die vom Grossen Rat zu wählen sind.
 
-<sup>2</sup> Die Namen der Einbürgerungswilligen und die Anträge der Kommission werden den Ratsmitgliedern mit der Einladung zur Sitzung schriftlich mitgeteilt.
+<sup>2</sup> … \*
 
-<sup>3</sup> Die Akten der zur Behandlung gelangenden Einbürgerungs- und Begnadigungsgesuche liegen beim Parlamentsdienst zur Einsicht auf.
+<sup>3</sup> Die Akten der zur Behandlung gelangenden Begnadigungsgesuche liegen beim Parlamentsdienst zur Einsicht auf. \*
+
+###### § 20a \* Einbürgerungskommission
+
+<sup>1</sup> Die Einbürgerungskommission beziehungsweise der Grosse Rat kann in Ergänzung zu den von der Gemeinde und vom zuständigen Departement getroffenen Erhebungen und unter Orientierung des zuständigen Departements sowie der Gemeinde eigene Sachverhaltsabklärungen treffen.
+
+<sup>2</sup> Die Einbürgerungskommission beziehungsweise der Grosse Rat kann das zuständige Departement mit weiteren Erhebungen beauftragen.
+
+<sup>3</sup> Die Einbürgerungskommission beziehungsweise der Grosse Rat kann mittels Beschluss und unter Orientierung des zuständigen Departements sowie der Gemeinde die Vornahme eigener Erhebungen ausnahmsweise an einzelne Mitglieder übertragen.
+
+<sup>4</sup> Die Akten der zur Behandlung gelangenden Einbürgerungsgesuche liegen beim Parlamentsdienst zur Einsicht auf.
 
 ###### § 21 \* …
 
@@ -893,6 +903,10 @@ Bd. 13 S. 547
 | 05.06.2012 | 01.08.2013 | § 19 Abs. 6 | eingefügt | 2013/1-12 |
 | 05.06.2012 | 01.08.2013 | Anhang 1 | aufgehoben | 2013/1-12 |
 | 05.06.2012 | 01.08.2013 | Anhang 2 | aufgehoben | 2013/1-12 |
+| 12.03.2013 | 01.01.2014 | § 20 | Titel geändert | 2013/7-05 |
+| 12.03.2013 | 01.01.2014 | § 20 Abs. 2 | aufgehoben | 2013/7-05 |
+| 12.03.2013 | 01.01.2014 | § 20 Abs. 3 | geändert | 2013/7-05 |
+| 12.03.2013 | 01.01.2014 | § 20a | eingefügt | 2013/7-05 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -933,11 +947,15 @@ Bd. 13 S. 547
 | § 19 Abs. 5 | 11.01.2005 | 01.05.2005 | geändert | 2005 S. 82 |
 | § 19 Abs. 6 | 05.06.2012 | 01.08.2013 | eingefügt | 2013/1-12 |
 | § 20 | 11.01.2005 | 01.05.2005 | totalrevidiert | 2005 S. 82 |
+| § 20 | 12.03.2013 | 01.01.2014 | Titel geändert | 2013/7-05 |
 | § 20 Abs. 1, lit. 1. | 08.05.2012 | 01.04.2013 | geändert | 2013/1-08 |
 | § 20 Abs. 1, lit. 3. | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/6-05 |
 | § 20 Abs. 1, lit. 3<sup>bis</sup>. | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-05 |
 | § 20 Abs. 1, lit. 3<sup>ter</sup>. | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-05 |
 | § 20 Abs. 1, lit. 3<sup>quater</sup>. | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-05 |
+| § 20 Abs. 2 | 12.03.2013 | 01.01.2014 | aufgehoben | 2013/7-05 |
+| § 20 Abs. 3 | 12.03.2013 | 01.01.2014 | geändert | 2013/7-05 |
+| § 20a | 12.03.2013 | 01.01.2014 | eingefügt | 2013/7-05 |
 | § 21 | 11.01.2005 | 01.05.2005 | aufgehoben | 2005 S. 82 |
 | § 22 | 11.01.2005 | 01.05.2005 | aufgehoben | 2005 S. 82 |
 | § 23 | 11.01.2005 | 01.05.2005 | aufgehoben | 2005 S. 82 |
