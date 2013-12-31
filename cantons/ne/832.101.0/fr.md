@@ -1,111 +1,125 @@
 ---
 jurisdiction: "NE"
 number: "832.101.0"
-title: "Directive concernant la détermination du prix de pension à charge des parents dans les établissements spécialisés pour mineurs"
+title: "Directive concernant la participation financière journalière à charge du représentant légal dans les institutions d'éducation spécialisée pour mineurs"
 lang: "fr"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/63853/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/63854/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12198"
 format: "pdf"
 ---
 
 832.101.0
-9
-février
-2011
+13
+décembre
+2013
 
 Directive
-concernant la détermination du prix de pension à charge
-des parents dans les établissements spécialisés pour
-mineurs (DIPPPESMin)
+concernant la participation financière journalière à charge
+du représentant légal dans les institutions d'éducation
+spécialisée pour mineurs (DIPReLMin)
 
 Etat au
 er
-1 juillet 2011
+1 janvier 2014
 
-La conseillère d'Etat cheffe du Département de la santé et des affaires
-sociales,
+Le chef du Département de la justice, de la sécurité et de la culture,
 vu la loi sur l'aide financière aux établissements spécialisés pour enfants et
 adolescents du canton (LESEA), du 22 novembre 19671);
 vu le règlement d'exécution de la loi sur l'aide financière aux établissements
-spécialisés pour enfants et adolescents du canton, du 29 mars 19892);
-sur la proposition du service des établissements spécialisés;
-décide:
+spécialisés pour enfants et adolescents du canton (RELESEA), du 29 mars
+19892);
+sur la proposition du service des institutions pour adultes et mineurs (SIAM);
+décide :
 
 Compétences
 
-Article premier3) Le service des institutions pour adultes et mineurs est
-chargé de déterminer la part du prix de pension journalier à charge des parents
-pour leur enfant placé au sein des établissements spécialisés (ci-après: les
-établissements) pour mineurs reconnus au sens de la LESEA et de son
-règlement d'exécution.
+Article premier Le service des institutions pour adultes et mineurs (ci-après:
+SIAM) est chargé de déterminer la participation financière journalière du
+représentant légal pour le mineur dont il a la charge (ci-après: le mineur) placé
+au sein d'une institution d'éducation spécialisée pour mineurs (ci-après:
+l'institution) reconnue au sens de la LESEA et de son règlement d'exécution.
 
 Obligation
 d'entretien
 
-Art. 2 L'obligation des père et mère d'assumer les frais de placement de leurs
-enfants découle de leur devoir d'entretien en vertu des articles 276 et suivants
-du Code civil suisse.
+Art. 2 L'obligation du représentant légal d'assumer les frais de placement du
+mineur découle de son devoir d'entretien en vertu des articles 276 et ss du
+code civil suisse3).
 
 Montant de la
-participation au
-prix de pension
+participation
+financière
+journalière
 
-Art. 3 Le montant de la participation journalière due par les parents, par jour
-de présence effective dans l'établissement, pour la prise en charge de leur
-enfant au sens de l'article 2 est fixé comme suit:
-a) 25 francs s'il s'agit d'un accueil en internat;
-b) 8 francs s'il s'agit d'un accueil en externat;
-c) 5 francs par repas principal (midi et soir) en us de la participation d'externat.
+Art. 3 Le montant de la participation financière journalière par jour de
+présence effective dans l'institution est fixé comme suit:
 
 Mesures
-alternatives
+alternatives ou
+complémentaires
 
 Art. 4 La prise en charge extérieure (PCE), la prise en charge intensive (PCI),
-la préformation et le job-coaching constituent des mesures alternatives, voire
-complémentaires, à l'internat et à l'externat; elles sont facturées par analogie à
-l'art. 3b ci-dessus.
+la préformation et le job-coaching constituent des mesures alternatives ou
+complémentaires à l'internat et à l'externat; elles sont facturées par analogie à
+l'article 3b ci-dessus.
+
+a) 30 francs s'il s'agit d'un accueil en internat;
+b) 8 francs s'il s'agit d'un accueil en externat;
+c) 5 francs par repas principal (midi et soir), en sus de la participation pour
+l'accueil en externat.
 
 o
 
-FO 2011 N 7
+FO 2013 N 51
 1)
 RSN 832.10
 2)
 RSN 832.101
 3)
-er
-Teneur selon A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+RS 210
 
 1
 
 832.101.0
 Exceptions
 
-Art. 5 L'obligation des père et mère d'assumer les frais de placement de leur
-enfant au sens de l'article 2 tombe lorsque le placement fondé sur la loi fédérale
-régissant la condition pénale des mineurs (DPMin), du 20 juin 20034), résulte:
-a) d'une peine prononcée au sens de l'article 11 DPMin, ou;
-b) d'une détention avant jugement ordonnée au sens de l'article 6 DPMin.
+Art. 5 L'obligation du représentant légal d'assumer les frais de placement du
+mineur tombe lorsque le placement résulte:
+a) d'une peine prononcée au sens de l'art. 11 de la Loi fédérale régissant la
+condition pénale des mineurs (DPMin), du 20 juillet 20034);
+b) d'une privation de liberté au sens de l'article 25 DPMin;
+c) d'une détention provisoire et d'une détention pour des motifs de sûreté au
+sens des articles 27 et 28 de la loi fédérale sur la procédure pénale
+applicable aux mineurs (PPMin), du 20 mars 20095).
 
-Accueil mèreenfants
+Accueil mère/père- Art. 6 Lorsqu'un parent est accueilli avec son enfant au sein d'une structure
+enfant
+d'accueil mère/père-enfant, la participation financière due est de:
 
-Art. 6 Lorsqu'un parent est accueilli avec son enfant au sein d'une structure
-d'accueil mère-enfants, la participation au prix de pension due par l'adulte est
-de 60 francs.
+a) 60 francs pour l'adulte non-rentier AI;
+b) 102 francs pour l'adulte rentier AI.
+Fugues
+
+Art. 7 Les journées de fugue sont facturées au représentant légal tant et
+aussi longtemps que la place en institution est réservée, hormis les journées
+d'absence habituellement déjà convenues (week-end, vacances, retour à
+domicile).
 
 Abrogation
 
-Art. 7 La présente directive abroge et remplace la DIPPESMin, du 16
-décembre 20085).
+Art. 8 La présente directive abroge et remplace la Directive concernant la
+détermination du prix de pension à charge des parents dans les
+établissements spécialisés pour mineurs (DIPPPESMin), du 9 février 20116).
 
-Entrée en vigueur Art. 8
+Entrée en vigueur
+
+Art. 9
 
 1
 
-La présente directive entre en vigueur rétroactivement au 1er janvier
+La présente directive entre en vigueur le 1er janvier 2014.
 
-2011.
 2
 
 Elle sera publiée dans la Feuille officielle et insérée au Recueil de la
@@ -113,8 +127,10 @@ législation neuchâteloise.
 
 4)
 5)
+6)
 
 2
 
 RS 311.1
-FO 2009 N° 2
+RS 312.1
+FO 2011 N° 7
