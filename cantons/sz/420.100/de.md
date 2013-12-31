@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "420.100"
 title: "Kantonales Energiegesetz"
 lang: "de"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/86010/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/86014/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17498"
 format: "pdf-layout"
 ---
@@ -63,7 +63,7 @@ Sofern nicht Bundesrecht oder kantonales Recht ein anderes Organ bezeichnen, vol
 - b) die Gebäudetechnik sowie den Elektrizitätsbedarf für die Beleuchtung, Lüftung und Klimatisierung;
 - c) den Höchstanteil an nichterneuerbarer Energien beim zulässigen Wärmebedarf für Raumheizung und Warmwasser bei Neubauten und Erweiterungen von bestehenden Bauten;
 - d) den sommerlichen Wärmeschutz;
-- e) die Ausstellung des freiwilligen Gebäudeenergieausweises der Kantone (GEAK).
+- e) die Ausstellung des freiwilligen Gebäudeenergieausweises der Kantone (GE-AK).
 
 ###### § 7 Zusätzliche Massnahmen
 
@@ -138,7 +138,7 @@ Für die Förderung nach § 14 wird ein Verpflichtungskredit von 5 Mio. Franken 
 
 <sup>1</sup> Werden Massnahmen nach diesem Gesetz im Zusammenhang mit dem Errichten oder Ändern von Bauten umgesetzt, richtet sich das Baubewilligungsverfahren nach den Bestimmungen der Planungs- und Baugesetzgebung.
 
-<sup>2</sup> Im Übrigen richtet sich das Verfahren nach der Verordnung über die Verwaltungsrechtspflege.[^4]
+<sup>2</sup> Im Übrigen richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz.[^4]
 
 ###### § 17 Energienachweis
 
@@ -182,19 +182,20 @@ Widerhandlungen gegen dieses Gesetz oder seine Ausführungsbestimmungen werden n
 
 <sup>3</sup> Vorteile im Sinne von Abs. 2 liegen namentlich vor, wenn eine besonders grosszügige und zweckmässige Anlage der Frei-, Spiel- und Abstellflächen vorgesehen ist, preisgünstiger Wohnraum für Familien geschaffen wird, die Bauten sich gut in die Umgebung einfügen, ein gutes Gesamtbild ergeben, dank verdichtetem Bauen wenig Land verbrauchen und sich architektonisch besonders auszeichnen oder andere im öffentlichen Interesse liegende Mehrleistungen ausgewiesen werden.
 
-###### § 23 Volksabstimmung, Inkrafttreten
+###### § 23[^8] Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz wird der Volksabstimmung unterbreitet.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^8]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^9]
 
-[^1]: GS 22-77.
+[^1]: GS 22-77 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: Angenommen in der Volksabstimmung vom 29. November 2009 mit 31 104 Ja gegen 14 789 Nein (Abl 2009 2725).
 [^3]: SR 730.0.
 [^4]: SRSZ 234.110.
 [^5]: SRSZ 400.100.
 [^6]: SRSZ 420.110; GS 18-363.
 [^7]: SRSZ 400.100; GS 17-685.
-[^8]: Am 1. April 2010 in Kraft getreten (Abl 2010 450).
+[^8]: Überschrift und Abs. 1 in der Fassung vom 17. Dezember 2013.
+[^9]: Am 1. April 2010 in Kraft getreten (Abl 2010 450); Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
