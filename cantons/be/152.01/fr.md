@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.01"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/128448/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/128461/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22883"
 format: "pdf"
 ---
@@ -849,8 +849,8 @@ entrée en vigueur le 1er janvier 1996. L'article 53, chiffre 15 LOCA n'entre en
 1997.
 Annexe 1
 
-à l'article 38 de la loi d'organisation
-Les districts énumérés à l'article 38 de la loi d'organisation se composent des communes suivantes:
+à l'article 38
+Les districts énumérés à l'article 38 se composent des communes suivantes:
 1. District germanophone d'Aarberg, ayant pour chef-lieu Aarberg:
 1. Commune municipale d'Aarberg,
 2. Commune municipale de Bargen (BE),
@@ -951,23 +951,51 @@ Les districts énumérés à l'article 38 de la loi d'organisation se composent 
 24. Commune municipale de Wynigen.
 
 7. District francophone de Courtelary, ayant pour chef-lieu Courtelary:
-1. Commune municipale de Corgémont,
-2. Commune municipale de Cormoret,
-3. Commune municipale de Cortébert,
-4. Commune municipale de Courtelary,
-5. Commune municipale de La Ferrière,
-6. Commune municipale de La Heutte,
-7. Commune municipale de Mont-Tramelan,
-8. Commune municipale d'Orvin,
-9. Commune municipale de Péry,
-10. Commune municipale de Plagne,
+1.
+
+Commune municipale de Corgémont,
+
+2.
+
+Commune municipale de Cormoret,
+
+3.
+
+Commune municipale de Cortébert,
+
+4.
+
+Commune municipale de Courtelary,
+
+5.
+
+Commune municipale de La Ferrière,
+
+6.
+
+Commune municipale de La Heutte,
+
+7.
+
+Commune municipale de Mont-Tramelan,
+
+8.
+
+Commune municipale d'Orvin,
+
+9.
+
+Commune municipale de Péry,
+
+10. ... [Abrogé le 6. 11. 2013]
 11. Commune municipale de Renan (BE),
 12. Commune municipale de Romont (BE),
 13. Commune municipale de Saint-Imier,
+13a. Commune municipale de Sauge, [Introduit le 6. 11. 2013]
 14. Commune municipale de Sonceboz–Sombeval,
 15. Commune municipale de Sonvilier,
 16. Commune municipale de Tramelan,
-17. Commune municipale de Vauffelin,
+17. ... [Abrogé le 6. 11. 2013]
 18. Commune municipale de Villeret.
 8. District germanophone de Cerlier, ayant pour chef-lieu Erlach:
 1. Commune municipale de Brüttelen,
@@ -987,28 +1015,28 @@ Les districts énumérés à l'article 38 de la loi d'organisation se composent 
 1. ... [Abrogé le 24. 2. 2009]
 2. Commune municipale de Bangerten,
 3. Commune municipale de Bätterkinden,
-4. Commune municipale de Büren zum Hof,
+4. ... [Abrogé le 6. 11. 2013]
 5. Commune municipale de Deisswil bei Münchenbuchsee,
 6. Commune municipale de Diemerswil,
-7. Commune municipale d'Etzelkofen,
+7. ... [Abrogé le 6. 11. 2013]
 8. Commune municipale de Fraubrunnen,
-9. Commune municipale de Grafenried,
+9. ... [Abrogé le 6. 11. 2013]
 10. Commune municipale de Jegenstorf,
 11. Commune municipale d'Iffwil,
-12. Commune municipale de Limpach,
+12. ... [Abrogé le 6. 11. 2013]
 13. Commune municipale de Mattstetten,
 14. Commune municipale de Moosseedorf,
-15. Commune municipale de Mülchi,
+15. ... [Abrogé le 6. 11. 2013]
 16. Commune municipale de Münchenbuchsee,
-17. Commune municipale de Münchringen,
+17. ... [Abrogé le 13. 11. 2013]
 18. ... [Abrogé le 7. 11. 2012]
-19. Commune municipale de Schalunen,
-20. Commune municipale de Scheunen,
+19. ... [Abrogé le 6. 11. 2013]
+20. ... [Abrogé le 13. 11. 2013]
 21. Commune municipale d'Urtenen-Schönbühl, [Teneur du 12. 12. 2001]
 22. Commune municipale d'Utzenstorf,
 23. Commune municipale de Wiggiswil,
 24. Commune municipale de Wiler bei Utzenstorf,
-25. Commune municipale de Zauggenried,
+25. ... [Abrogé le 6. 11. 2013]
 26. Commune municipale de Zielebach,
 27. Commune municipale de Zuzwil (BE).
 10. District germanophone de Frutigen, ayant pour chef-lieu Frutigen:
@@ -1065,7 +1093,7 @@ Commune municipale de Biglen,
 
 5.
 
-Commune municipale de Bleiken bei Oberdiessbach,
+... [Abrogé le 6. 11. 2013]
 
 6.
 
@@ -1149,11 +1177,12 @@ Commune municipale de Grosshöchstetten,
 27. ... [Abrogé le 19. 2. 1997]
 
 15. District francophone de La Neuveville, ayant pour chef-lieu La Neuveville:
-1. Commune mixte de Diesse,
-2. Commune mixte de Lamboing,
+1. ... [Abrogé le 6. 11. 2013]
+2. ... [Abrogé le 6. 11. 2013]
 3. Commune municipale de La Neuveville,
 4. Commune mixte de Nods,
-5. Commune municipale de Prêles.
+5. ... [Abrogé le 6. 11. 2013]
+5a. Commune mixte de Plateau de Diesse. [Introduit le 6. 11. 2013]
 16. District germanophone de Nidau, ayant pour chef-lieu Nidau:
 1. Commune municipale d'Aegerten,
 2. Commune municipale de Bellmund,
@@ -1187,21 +1216,21 @@ districts de Bienne et de Nidau.
 1. Commune municipale de Därstetten,
 2. Commune mixte de Diemtigen,
 3. Commune municipale d'Erlenbach im Simmental,
-4. Commune municipale de Niederstocken,
-5. Commune municipale d'Oberstocken,
+4. ... [Abrogé le 6. 11. 2013]
+5. ... [Abrogé le 6. 11. 2013]
 6. Commune municipale d'Oberwil im Simmental,
 7. Commune municipale de Reutigen,
 8. Commune municipale de Spiez,
 9. Commune municipale de Wimmis.
 18. District germanophone d'Oberhasli, ayant pour chef-lieu Meiringen:
-1. Commune municipale de Gadmen,
+1. ... [Abrogé le 6. 11. 2013]
 2. Commune municipale de Guttannen,
 3. Commune municipale de Hasliberg,
 4. Commune municipale d'Innertkirchen, [Teneur du 17. 2. 2003]
 5. Commune municipale de Meiringen,
 6. Commune mixte de Schattenhalb.
 19. District germanophone du Haut-Simmental, ayant pour chef-lieu Blankenburg:
-1. Commune mmunicipale de Boltigen, [Teneur du 5. 5. 2009]
+1. Commune municipale de Boltigen, [Teneur du 5. 5. 2009]
 2. Commune municipale de Lenk,
 3. Commune municipale de St. Stephan,
 4. Commune municipale de Zweisimmen. [Teneur du 30. 1. 2001]
@@ -1253,7 +1282,7 @@ Commune municipale de Jaberg,
 Commune municipale de Kaufdorf,
 
 10. Commune municipale de Kehrsatz,
-11. Commune municipale de Kienersrüti,
+11. ... [Abrogé le 6. 11. 2013]
 12. Commune municipale de Kirchdorf (BE),
 13. Commune municipale de Kirchenthurnen,
 14. Commune municipale de Lohnstorf,
@@ -1283,16 +1312,43 @@ Commune municipale de Kaufdorf,
 9. Commune municipale de Trubschachen.
 
 24. District germanophone de Thoune, ayant pour chef-lieu Thun:
-1. Commune municipale d'Amsoldingen,
-2. Commune municipale de Blumenstein,
-3. Commune municipale de Buchholterberg,
-4. Commune municipale d'Eriz,
-5. Commune municipale de Fahrni,
-6. Commune municipale de Forst-Längenbühl, [Teneur du 8. 8. 2006]
-7. Commune municipale de Heiligenschwendi,
-8. Commune municipale de Heimberg,
-9. Commune municipale de Hilterfingen,
-10. Commune municipale de Höfen,
+1.
+
+Commune municipale d'Amsoldingen,
+
+2.
+
+Commune municipale de Blumenstein,
+
+3.
+
+Commune municipale de Buchholterberg,
+
+4.
+
+Commune municipale d'Eriz,
+
+5.
+
+Commune municipale de Fahrni,
+
+6.
+
+Commune municipale de Forst-Längenbühl, [Teneur du 8. 8. 2006]
+
+7.
+
+Commune municipale de Heiligenschwendi,
+
+8.
+
+Commune municipale de Heimberg,
+
+9.
+
+Commune municipale de Hilterfingen,
+
+10. ... [Abrogé le 6. 11. 2013]
 11. Commune municipale de Homberg,
 12. Commune municipale de Horrenbach–Buchen,
 13. ... [Abrogé le 8. 8. 2006]
@@ -1302,6 +1358,7 @@ Commune municipale de Kaufdorf,
 17. Commune municipale de Schwendibach,
 18. Commune municipale de Sigriswil,
 19. Commune municipale de Steffisburg,
+19a. Commune municipale de Stocken-Höfen, [Introduit le 6. 11. 2013]
 20. Commune municipale de Teuffenthal (BE),
 21. Commune municipale de Thierachern,
 22. Commune municipale de Thun,
@@ -1350,31 +1407,59 @@ Il comprend en outre les eaux du lac de Thoune touchant aux communes riveraines.
 24. ... [Abrogé le 29. 4. 2008]
 25. Commune municipale de Wiedlisbach,
 26. Commune mixte de Wolfisberg.
-
 Annexe 2 [Introduite le 28. 3. 2006]
 à l'article 39a [Teneur du 7. 11. 2012]
 Les régions administratives et les arrondissements administratifs énumérés à l'article 39a se composent
 des communes suivantes:
-1. Région administrative francophone du Jura bernois et arrondissement administratif francophone
-du Jura bernois
-1. Commune mixte de Belprahon,
-2. Commune municipale de Bévilard,
-3. Commune mixte de Champoz,
-4. Commune mixte de Châtelat,
-5. Commune mixte de Corcelles (BE),
-6. Commune municipale de Corgémont,
-7. Commune municipale de Cormoret,
-8. Commune municipale de Cortébert,
+1.
 
-9. Commune municipale de Court,
+Région administrative francophone du Jura bernois et arrondissement administratif francophone
+du Jura bernois
+
+1.
+
+Commune mixte de Belprahon,
+
+2.
+
+Commune municipale de Bévilard,
+
+3.
+
+Commune mixte de Champoz,
+
+4.
+
+Commune mixte de Châtelat,
+
+5.
+
+Commune mixte de Corcelles (BE),
+
+6.
+
+Commune municipale de Corgémont,
+
+7.
+
+Commune municipale de Cormoret,
+
+8.
+
+Commune municipale de Cortébert,
+
+9.
+
+Commune municipale de Court,
+
 10. Commune municipale de Courtelary,
 11. Commune mixte de Crémines,
-12. Commune mixte de Diesse,
+12. ... [Abrogé le 6. 11. 2013]
 13. Commune mixte d'Eschert,
 14. Commune municipale de Grandval,
 15. Commune municipale de La Ferrière,
 16. Commune municipale de La Heutte,
-17. Commune mixte de Lamboing,
+17. ... [Abrogé le 6. 11. 2013]
 18. Commune municipale de La Neuveville,
 19. Commune mixte de Loveresse,
 20. Commune municipale de Malleray,
@@ -1385,9 +1470,10 @@ du Jura bernois
 25. Commune mixte de Nods,
 26. Commune municipale de Perrefitte,
 27. Commune municipale de Péry,
-28. Commune municipale de Plagne,
+28. ... [Abrogé le 6. 11. 2013]
+28a. Commune mixte de Plateau de Diesse, [Introduit le 6. 11. 2013]
 29. Commune mixte de Pontenet,
-30. Commune municipale de Prêles,
+30. ... [Abrogé le 6. 11. 2013]
 31. Commune municipale de Rebévelier,
 32. Commune municipale de Reconvilier,
 33. Commune municipale de Renan (BE),
@@ -1395,6 +1481,7 @@ du Jura bernois
 35. Commune municipale de Romont (BE),
 36. Commune municipale de Saicourt,
 37. Commune municipale de Saint-Imier,
+37a. Commune municipale de Sauge, [Introduit le 6. 11. 2013]
 38. Commune mixte de Saules (BE),
 39. Commune municipale de Schelten,
 40. Commune municipale de Seehof,
@@ -1405,10 +1492,10 @@ du Jura bernois
 45. Commune mixte de Souboz,
 46. Commune municipale de Tavannes,
 47. Commune municipale de Tramelan,
-48. Commune municipale de Vauffelin,
+48. ... [Abrogé le 6. 11. 2013]
 49. Commune municipale de Villeret.
-2. Région administrative bilingue du Seeland
 
+2. Région administrative bilingue du Seeland
 a) Arrondissement administratif de Biel/Bienne
 1. Commune municipale d'Aegerten,
 2. Commune municipale de Bellmund,
@@ -1451,8 +1538,8 @@ b) Arrondissement administratif du Seeland [Teneur du 11. 6. 2009]
 15. Commune municipale de Gals,
 16. Commune municipale de Gampelen,
 17. Commune municipale de Grossaffoltern,
-18. Commune municipale de Hagneck,
 
+18. Commune municipale de Hagneck,
 19. Commune municipale de Hermrigen,
 20. Commune municipale de Jens,
 21. Commune municipale d'Ins,
@@ -1493,9 +1580,9 @@ a) Arrondissement administratif de la Haute-Argovie
 7. Commune municipale de Bleienbach,
 8. ... [Abrogé le 10. 8. 2010]
 9. Commune municipale de Busswil bei Melchnau,
+
 10. Commune municipale d'Eriswil,
 11. Commune municipale de Farnern,
-
 12. Commune municipale de Gondiswil,
 13. Commune municipale de Graben,
 14. ... [Abrogé le 5. 8. 2008]
@@ -1536,8 +1623,8 @@ a) Arrondissement administratif de la Haute-Argovie
 49. Commune municipale de Wangen an der Aare,
 50. Commune municipale de Wangenried,
 51. ... [Abrogé le 29. 4. 2008]
-52. Commune municipale de Wiedlisbach,
 
+52. Commune municipale de Wiedlisbach,
 53. Commune mixte de Wolfisberg,
 54. Commune municipale de Wynau,
 55. Commune municipale de Wyssachen.
@@ -1578,8 +1665,8 @@ b) Arrondissement administratif de l'Emmental
 34. Commune municipale de Sumiswald,
 35. Commune municipale de Trachselwald,
 36. Commune municipale de Trub,
-37. Commune municipale de Trubschachen,
 
+37. Commune municipale de Trubschachen,
 38. Commune municipale d'Utzenstorf,
 39. Commune municipale de Willadingen,
 40. Commune municipale de Wynigen,
@@ -1627,16 +1714,16 @@ Commune municipale de Belp,
 Commune municipale de Bern,
 
 10. Commune municipale de Biglen,
-11. Commune municipale de Bleiken bei Oberdiessbach,
+11. ... [Abrogé le 6. 11. 2013]
 12. Commune municipale de Bolligen,
 13. Commune municipale de Bowil,
 14. Commune municipale de Bremgarten bei Bern,
 15. Commune municipale de Brenzikofen,
-16. Commune municipale de Büren zum Hof,
+16. ... [Abrogé le 6. 11. 2013]
 17. Commune municipale de Clavaleyres,
 18. Commune municipale de Diemerswil,
 19. Commune municipale de Deisswil bei Münchenbuchsee,
-20. Commune municipale d'Etzelkofen,
+20. ... [Abrogé le 6. 11. 2013]
 21. Commune municipale de Fraubrunnen,
 22. Commune municipale de Ferenbalm,
 23. Commune municipale de Frauenkappelen,
@@ -1644,15 +1731,15 @@ Commune municipale de Bern,
 25. Commune municipale de Gelterfingen,
 26. Commune municipale de Gerzensee,
 27. Commune municipale de Golaten,
-28. Commune municipale de Grafenried,
+28. ... [Abrogé le 6. 11. 2013]
 29. Commune municipale de Grosshöchstetten,
 30. Commune municipale de Guggisberg,
 31. Commune municipale de Gurbrü,
 32. Commune municipale de Häutligen,
 33. Commune municipale de Herbligen,
 34. Commune municipale d'Iffwil,
-35. Commune municipale d'Ittigen,
 
+35. Commune municipale d'Ittigen,
 36. Commune municipale de Jaberg,
 37. Commune municipale de Jegenstorf,
 38. Commune municipale de Kaufdorf,
@@ -1666,7 +1753,7 @@ Commune municipale de Bern,
 46. Commune municipale de Kriechenwil,
 47. Commune municipale de Landiswil,
 48. Commune municipale de Laupen,
-49. Commune municipale de Limpach,
+49. ... [Abrogé le 6. 11. 2013]
 50. Commune municipale de Linden,
 51. Commune municipale de Lohnstorf,
 52. Commune municipale de Mattstetten,
@@ -1676,9 +1763,9 @@ Commune municipale de Bern,
 56. Commune municipale de Mühleberg,
 57. Commune municipale de Mühledorf (BE),
 58. Commune municipale de Mühlethurnen,
-59. Commune municipale de Mülchi,
+59. ... [Abrogé le 6. 11. 2013]
 60. Commune municipale de Münchenbuchsee,
-61. Commune municipale de Münchringen,
+61. ... [Abrogé le 13. 11. 2013]
 62. Commune municipale de Münchenwiler,
 63. Commune municipale de Münsingen,
 64. Commune municipale de Muri bei Bern,
@@ -1693,14 +1780,14 @@ Commune municipale de Bern,
 73. Commune municipale d'Oppligen,
 74. Commune municipale d'Ostermundigen,
 75. Commune municipale de Riggisberg,
+
 76. Commune municipale de Rubigen,
 77. Commune municipale de Rüeggisberg,
-
 78. Commune municipale de Rümligen,
 79. Commune municipale de Rüschegg,
 80. ... [Abrogé le 5. 8. 2008]
-81. Commune municipale de Schalunen,
-82. Commune municipale de Scheunen,
+81. ... [Abrogé le 6. 11. 2013]
+82. ... [Abrogé le 13. 11. 2013]
 83. Commune municipale de Schlosswil,
 84. Commune municipale de Stettlen,
 85. Commune municipale de Tägertschi,
@@ -1716,39 +1803,73 @@ Commune municipale de Bern,
 95. Commune municipale de Wileroltigen,
 96. Commune municipale de Wohlen bei Bern,
 97. Commune municipale de Worb,
-98. Commune municipale de Zauggenried,
+98. ... [Abrogé le 6. 11. 2013]
 99. Commune municipale de Zäziwil,
 100. Commune municipale de Zollikofen,
 101. Commune municipale de Zuzwil (BE).
-5. Région administrative germanophone de l'Oberland
-a) Arrondissement administratif de Thoune
-1. Commune municipale d'Amsoldingen,
-2. Commune municipale de Blumenstein,
-3. Commune municipale de Buchholterberg,
-4. Commune municipale de Burgistein,
-5. Commune municipale d'Eriz,
-6. Commune municipale de Fahrni,
-7. Commune municipale de Forst-Längenbühl, [Teneur du 5. 8. 2008]
-8. Commune municipale de Gurzelen,
-9. Commune municipale de Heiligenschwendi,
+5.
+
+Région administrative germanophone de l'Oberland
+
+a)
+
+Arrondissement administratif de Thoune
+
+1.
+
+Commune municipale d'Amsoldingen,
+
+2.
+
+Commune municipale de Blumenstein,
+
+3.
+
+Commune municipale de Buchholterberg,
+
+4.
+
+Commune municipale de Burgistein,
+
+5.
+
+Commune municipale d'Eriz,
+
+6.
+
+Commune municipale de Fahrni,
+
+7.
+
+Commune municipale de Forst-Längenbühl, [Teneur du 5. 8. 2008]
+
+8.
+
+Commune municipale de Gurzelen,
+
+9.
+
+Commune municipale de Heiligenschwendi,
+
 10. Commune municipale de Heimberg,
 11. Commune municipale de Hilterfingen,
-12. Commune municipale de Höfen,
+12. ... [Abrogé le 6. 11. 2013]
 13. Commune municipale de Homberg,
-14. Commune municipale de Horrenbach-Buchen,
-15. Commune municipale de Kienersrüti,
-16. ... [Abrogé le 5. 8. 2008]
 
-17. Commune municipale de Niederstocken,
+14. Commune municipale de Horrenbach-Buchen,
+15. ... [Abrogé le 6. 11. 2013]
+16. ... [Abrogé le 5. 8. 2008]
+17. ... [Abrogé le 6. 11. 2013]
 18. Commune municipale d'Oberhofen am Thunersee,
 19. Commune municipale d'Oberlangenegg,
-20. Commune municipale d'Oberstocken,
+20. ... [Abrogé le 6. 11. 2013]
 21. Commune municipale de Pohlern,
 22. Commune municipale de Reutigen,
 23. Commune municipale de Schwendibach,
 24. Commune municipale de Seftigen,
 25. Commune municipale de Sigriswil,
 26. Commune municipale de Steffisburg,
+26a. Commune municipale de Stocken-Höfen, [Introduit le 6. 11. 2013]
 27. Commune municipale de Teuffenthal (BE),
 28. Commune municipale de Thierachern,
 29. Commune municipale de Thun,
@@ -1777,11 +1898,11 @@ c) Arrondissement administratif de Frutigen et du Bas-Simmental
 6. Commune municipale de Frutigen,
 7. Commune municipale de Kandergrund,
 8. Commune municipale de Kandersteg,
+
 9. Commune municipale de Krattigen,
 10. Commune municipale d'Oberwil im Simmental,
 11. Commune municipale de Reichenbach im Kandertal,
 12. Commune municipale de Spiez,
-
 13. Commune municipale de Wimmis.
 d) Arrondissement administratif d'Interlaken-Oberhasli
 1. Commune municipale de Beatenberg,
@@ -1789,7 +1910,7 @@ d) Arrondissement administratif d'Interlaken-Oberhasli
 3. Commune municipale de Brienz (BE),
 4. Commune mixte de Brienzwiler,
 5. Commune municipale de Därligen,
-6. Commune municipale de Gadmen,
+6. ... [Abrogé le 6. 11. 2013]
 7. Commune municipale de Grindelwald,
 8. Commune municipale de Gsteigwiler,
 9. Commune municipale de Gündlischwand,
@@ -1819,12 +1940,12 @@ Appendice
 ROB 95–116; en vigueur dès le 1. 1. 1996
 Modifications
 19.2.1997 O
+
 ROB 97–27; en vigueur dès le 1. 7. 1996
 1.12.1999 L
 ROB 00–29 (art. 30); L cantonale sur le Contrôle des finances; en vigueur dès le 1. 1. 2001
 30.1.2001 AGC
 ROB 01–54; en vigueur dès le 1. 10. 2001
-
 12.12.2001 L
 ROB 02–5; en vigueur dès le 25. 2. 2002
 26.3.2002 L
@@ -1874,12 +1995,13 @@ ROB 06–39; L concernant l'adaptation de lois à la législation fédérale sur
 personnes du même sexe; en vigueur dès le 1. 1. 2007
 28.3.2006 L
 ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur dès le 1. 1. 2009 [ACE no 2008 du
+
 3. 12. 2008] et le 1. 1. 2010 (ROB 09–90) [ACE no 1248 du 1. 7. 2009]
+
 8.8.2006 AGC
 ROB 06–98; AGC concernant la fusion des communes municipales de Gutenberg et de Madiswil en une
 commune municipale du nom de Madiswil; en vigueur dès le 1. 1. 2007
 8.8.2006 AGC
-
 ROB 06–99; AGC concernant la fusion des communes municipales de Forst et de Längenbühl en une
 commune municipale du nom de Forst-Längenbühl; en vigueur dès le 1. 1. 2007
 28.11.2006 L
@@ -1930,12 +2052,12 @@ de Madiswil en une commune municipale du nom de Madiswil; en vigueur dès le 1. 
 ROB 10–110 (ch. 2); AGC concernant la fusion des communes municipales de Bettenhausen et de
 Bollodingen en une commune municipale du nom de Bettenhausen; en vigueur dès le 1. 1. 2011
 19.10.2010 AGC
+
 ROB 10–111 (ch. 3); AGC concernant la fusion des communes municipales de Wahlern et d'Albliggen en
 une commune municipale du nom de Schwarzenburg; en vigueur dès le 1. 1. 2011
 25.11.2010 AGC
 ROB 10–112 (ch. 2); AGC concernant la fusion des communes municipales de Busswil et de Lyss en une
 commune municipale du nom de Lyss; en vigueur dès le 1. 1. 2011
-
 14.12.2011 L
 ROB 12–7; en vigueur dès le 1. 1. 2012
 1.2.2012 L
@@ -1944,3 +2066,7 @@ ROB 12–47 (art. 84); L sur la protection de l'enfant et de l'adulte (LPEA); en
 ROB 12–83 (II.); L sur les communes (LCo); en vigueur dès le 1. 1. 2013
 7.11.2012 L
 ROB 12–103; en vigueur dès le 1. 1. 2013
+6.11.2013 L
+ROB 13–97; en vigueur dès le 1. 1. 2014
+13.11.2013 L
+ROB 13–100 (II.); L sur les droits politiques (LDP); en vigueur dès le 1. 1. 2014
