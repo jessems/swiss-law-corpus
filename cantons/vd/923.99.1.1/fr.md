@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "923.99.1.1"
 title: "RÈGLEMENT sur l'exercice de la pêche dans le lac de Neuchâtel en 2013, 2014 et 2015"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/97037/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/97039/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19093"
 format: "pdf"
 ---
 
-Adopté le 30.08.2012, entrée en vigueur le 01.01.2013 - Etat au 01.01.2013 (en vigueur)
+Adopté le 30.08.2012, entrée en vigueur le 01.01.2013 - Etat au 01.01.2014 (en vigueur)
 
 RÈGLEMENT
 sur l'exercice de la pêche dans le lac de Neuchâtel en 2013, 2014 et 2015
@@ -386,25 +386,18 @@ Hameçons
 1
 Les lignes et les fils ne peuvent être munis que d'hameçons simples, doubles ou triples.
 Art. 17
-Hameçons munis d'un ardillon
+Hameçons munis d'un ardillon1
 1
-L'utilisation d'hameçons munis d'un ardillon est interdite.
+L'utilisation d'hameçons munis d'un ardillon est permise uniquement aux pêcheurs professionnels et aux pêcheurs de loisir
+titulaires d'une attestation de compétence..
 2
 
-Toutefois, les pêcheurs professionnels et les pêcheurs de loisir, titulaires d'une attestation de compétence, peuvent utiliser
-des hameçons munis d'ardillon pour :
-–
-–
-–
-
-la pêche à la gambe ;
-la pêche à la ligne traînante ;
-la pêche au poisson d'appât vivant.
+…
 
 3
 
-De plus, les pêcheurs professionnels, titulaires d'un permis A ou B, peuvent utiliser des hameçons munis d'un ardillon
-pour la pêche au fil dormant et au fil flottant.
+…
+
 Art. 18
 Fil
 1
@@ -419,6 +412,9 @@ c.
 d.
 e.
 
+f.
+g.
+
 la longueur du fil ne peut dépasser 30 mètres et le nombre d'hameçons est limité à 20 ;
 son usage n'est autorisé que du jour suivant la fin de la période de protection de la truite et de l'omble chevalier
 jusqu'au 15 avril et de la période allant du 1er juillet jusqu'au 15 octobre ;
@@ -429,20 +425,26 @@ l'usage du fil dormant est autorisé exclusivement dans la partie du lac située
 l'embouchure de l'Arnon (coord. 542.325 / 186.250) au port d'Yvonand (coord. 545.850 / 184.175) et à l'ouest
 de la ligne reliant le port de Neuchâtel (coord. 561.625 / 204.425) au barrage antichar situé entre Cudrefin et
 Champmartin (coord. 566.400 / 200.100). Il ne peut par ailleurs pas être posé à l'intérieur du carré fixé par les
-
-Conventions (pêche)
-
-f.
-g.
-Art. 19
-
-923.99.1.1
-
 coordonnées 559.000 / 196.000, 562.000 / 199.000, 560.000 / 201.000 et 557.000 / 198.000 (comprenant les
 hauts-fonds de La Motte) ;
 il doit être posé perpendiculairement à la rive ;
 il doit être ancré et signalé à chaque extrémité par une boille de 5 litres au minimum, munie du nom du
 propriétaire.
+
+Conventions (pêche)
+
+923.99.1.1
+
+Art. 18a
+Torchon1
+1
+Les titulaires d'un permis de pêche professionnelle ont le droit d'utiliser un nombre illimité de torchons.
+2
+
+Les titulaires d'un permis de pêche de loisir ont le droit d'utiliser au maximum 8 torchons.
+
+Art. 19
+
 Lignes
 a) Généralités
 
@@ -472,25 +474,22 @@ Art. 21
 
 b) Ligne plongeante
 
-c) Gambe servant à capturer la perche et les corégones
+c) Gambe servant à capturer la perche et les corégones1
 
 Une seule gambe peut être utilisée, aux conditions suivantes :
-a.
-b.
-c.
-d.
-e.
-f.
+a. son usage est interdit pour la pêche de la perche du 15 avril au 31 mai et pour la pêche des corégones du15 octobre au
+dernier jour du mois de février ;
+b. elle ne peut être utilisée qu'avec 6 hameçons simples au maximum ;
+c. son usage est interdit à partir d'une embarcation mue volontairement et il est interdit d'attacher l'embarcation à une
+boille ou à un engin de pêche ;
+cbis. il est interdit de s'approcher à moins de 50 mètres d'un engin de pêche, si la pêche à la gambe est pratiquée depuis
+une mebarcation non ancrée et à moins de 100 mètres, si la pêche se pratique depuis une embarcation ancrée ;
+d. il est interdit de lancer la gambe depuis une embarcation ;
+e. le lest de la gambe ne peut être fixé qu'à l'extrémité de la ligne ou au-dessus du dernier hameçon ;
+f. pour la gambe à corégones, les leurres doivent se trouver à plus de 20 m au-dessous de la surface du lac ;
 
 Art. 22
 
-son usage est interdit du 15 avril au 31 mai et du 1er novembre au dernier jour du mois de février ;
-elle ne peut être utilisée qu'avec 6 hameçons simples au maximum ;
-son usage est interdit à partir d'une embarcation ancrée ou mue volontairement et il est interdit d'attacher
-l'embarcation à une boille ou à un engin de pêche ou de s'en approcher à moins de 50 mètres ;
-il est interdit de lancer la gambe depuis une embarcation ;
-le lest de la gambe ne peut être fixé qu'à l'extrémité de la ligne ou au-dessus du dernier hameçon ;
-pour la gambe à corégones, les leurres doivent se trouver à plus de 20 m au-dessous de la surface du lac.
 d) Ligne traînante
 
 1
@@ -1240,15 +1239,18 @@ Orconectes limosus
 
 Pacifastacus leniusculus
 
-923.99.1.1
+en vigueur
+Etat au 01.01.2014
 
 Tableau des modifications ( Rpêche-NE )
 
-en vigueur
-Etat au 01.01.2013
+923.99.1.1
 
 Règlement sur l'exercice de la pêche dans le lac de Neuchâtel
 en 2013, 2014 et 2015 (Rpêche-NE )
+
+923.99.1.1-01
+
 du 30.08.2012
 
 (RA/FAO 26.10.2012)
@@ -1256,6 +1258,58 @@ du 30.08.2012
 ev le 01.01.2013
 
 (RA/FAO 26.10.2012)
+
+modif. en
+
+(RA/FAO 18.02.2014)
+
+ev le 01.01.2014
+
+(RA/FAO 18.02.2014)
+
+bloc le 14.01.2014
+Art.
+17
+
+Alinéa(s)
+1
+
+17
+
+2-3
+
+18a
+
+En vigueur le
+
+Etat
+Modification
+
+historique
+
+Abrogation
+
+historique
+
+Introduction
+
+historique
+
+21
+
+1 a,c
+
+Modification
+
+historique
+
+21
+
+1 cbis
+
+Introduction
+
+historique
 
 923.99.1.1
 
