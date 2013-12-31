@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/704"
 title: "Ordinanza del 28 settembre 2007 che disciplina l'esercizio della professione di maestro conducente (Ordinanza sui maestri conducenti, OMaeC)"
 short: "OMaeC"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/704/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-704-20100101-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/704/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-704-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di maestro conducente
 741.522
 
 (Ordinanza sui maestri conducenti, OMaeC)
-del 28 settembre 2007 (Stato 1° gennaio 2010)
+del 28 settembre 2007 (Stato 1° gennaio 2014)
 
 Il Consiglio federale svizzero,
 visti gli articoli 15 capoverso 3, 25 capoverso 2 lettera c, 103 capoverso 1 e
@@ -77,11 +77,11 @@ dell’ordinanza del 27 ottobre 19762 sull’ammissione alla circolazione
 (OAC); le lezioni di guida includono anche l’insegnamento col sussidio di
 simulatori di guida;
 
-f.
+f.3
 
-pratica di formazione: i corsi di formazione per allievi conducenti svolti
-sotto la sorveglianza della scuola professionale, descritti nei moduli B7, A7
-e C7 dell’allegato 1.
+pratica di formazione: corsi di formazione per allievi conducenti descritti
+nei moduli B7, A7 e C7 dell’allegato 1 e svolti sotto la sorveglianza degli
+organizzatori riconosciuti.
 
 Sezione 2: Abilitazione a maestro conducente
 Art. 3
@@ -125,6 +125,7 @@ Sono rilasciate abilitazioni a maestro conducente per le seguenti categorie:
 
 2
 3
+4
 
 2
 
@@ -140,12 +141,23 @@ Categoria B
 
 Veicoli a motore e combinazioni di veicoli delle categorie B
 e BE, della sottocategoria B1 nonché della categoria
-speciale F; formazione per il permesso per il trasporto professionale di persone conformemente all’articolo 25 OAC3
+speciale F; formazione per il permesso per il trasporto professionale di persone conformemente all’articolo 25 OAC4
 con questi veicoli;
+
+RS 741.51
+Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4705).
+RS 741.51
+
+741.522
+
+O sui maestri conducenti
 
 c.
 
 Categoria C
+
+Art. 5
 
 Veicoli a motore e combinazioni di veicoli delle categorie C,
 D, CE e DE, delle sottocategorie C1, D1, C1E e D1E;
@@ -153,24 +165,12 @@ formazione per il permesso per il trasporto professionale
 di persone conformemente all’articolo 25 OAC con veicoli
 della categoria C e della sottocategoria C1.
 
-RS 741.51
-RS 741.51
-
-O sui maestri conducenti
-
-Art. 5
-
-741.522
-
 Requisiti
 
 1 L’abilitazione a maestro conducente della categoria B è rilasciata a chi:
 
-a.
-
-è in possesso di un attestato professionale federale di «maestro conducente»,
-se include le competenze conformemente all’allegato 1 numero 1;
-
+a.5 è in possesso di un attestato professionale federale di «maestro conducente»
+(modulo B), se include le competenze di cui all’allegato 1 numero 1;
 b.
 
 è titolare di una licenza di condurre di durata illimitata della categoria B e
@@ -179,7 +179,7 @@ infrazioni alle norme della circolazione pericolose per la sicurezza del traffic
 
 c.
 
-è in possesso del permesso per il trasporto professionale di persone conformemente all’articolo 25 OAC4; e
+è in possesso del permesso per il trasporto professionale di persone conformemente all’articolo 25 OAC6; e
 
 d.
 
@@ -191,11 +191,11 @@ a.
 
 è in possesso dell’abilitazione a maestro conducente della categoria B; e
 
-b.
+b.7
 
-ha ottenuto la qualifica supplementare di «maestro conducente per motoveicoli» (conclusione del modulo A) nel quadro dell’attestato professionale
-federale di «maestro conducente», se la qualifica supplementare include le
-competenze conformemente all’allegato 1 numero 2.
+è in possesso di un attestato professionale federale di «maestro conducente
+per motoveicoli» (modulo A), se include le competenze di cui all’allegato 1
+numero 2.
 
 3 L’abilitazione a maestro conducente della categoria C è rilasciata a chi:
 
@@ -203,16 +203,32 @@ a.
 
 è in possesso dell’abilitazione a maestro conducente della categoria B; e
 
-b.
-
-ha ottenuto la qualifica supplementare di «maestro conducente per autocarri»
-(conclusione del modulo C) nel quadro dell’attestato professionale federale
-di «maestro conducente», se la qualifica supplementare include le competenze conformemente all’allegato 1 numero 3.
-
+b.8 è in possesso di un attestato professionale federale di «maestro conducente
+per autocarri» (modulo C), se include le competenze di cui all’allegato 1
+numero 3.
 4 Chi intende impartire lezioni di guida con combinazioni di veicoli deve essere in
 
 possesso delle licenze di condurre corrispondenti.
+
+5
+6
+7
+8
+
+Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4705).
+RS 741.51
+Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4705).
+Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4705).
+
+3
+
+741.522
 Art. 6
+
+Circolazione stradale
 
 Rilascio dell’abilitazione a maestro conducente
 
@@ -223,28 +239,19 @@ Rilascio dell’abilitazione a maestro conducente
 Svizzera.
 4 L’abilitazione a maestro conducente è iscritta nella licenza di condurre.
 
-4
+Art. 79
 
-RS 741.51
+Attestati professionali federali
 
-3
+1 L’organizzazione del mondo del lavoro responsabile degli attestati professionali
 
-741.522
-Art. 7
-
-Circolazione stradale
-
-Attestato professionale federale di «maestro conducente»
-e qualifiche supplementari
-
-1 L’organizzazione del mondo del lavoro responsabile dell’attestato professionale
-
-federale di «maestro conducente» garantisce che i candidati siano messi nelle condizioni di impartire lezioni di guida di elevata qualità.
-2 L’identificazione del modulo e dell’offerente come pure il programma quadro
-
-d’insegnamento della formazione professionale per il conseguimento dell’attestato
-professionale federale di «maestro conducente» nonché la conclusione dei moduli A
-e C devono essere approvati dall’Ufficio federale delle strade (USTRA).
+federali di «maestro conducente», «maestro conducente per motoveicoli» e «maestro
+conducente per autocarri» garantisce che i candidati siano messi nelle condizioni di
+impartire lezioni di guida di elevata qualità.
+2 L’identificazione del modulo e degli organizzatori come pure il programma quadro
+d’insegnamento delle formazioni professionali per il conseguimento degli attestati
+professionali federali devono essere approvati dall’Ufficio federale delle strade
+(USTRA).
 
 Sezione 3: Esercizio della professione
 Art. 8
@@ -253,7 +260,7 @@ Requisiti per l’esercizio della professione
 
 Chi svolge l’attività di maestro conducente deve sempre essere in possesso di un
 permesso per il trasporto professionale di persone conformemente all’articolo 25
-OAC5.
+OAC10.
 Art. 9
 
 Obbligo di notifica dell’inizio e della fine dell’attività professionale
@@ -269,7 +276,23 @@ Veicoli per la scuola guida
 1 I veicoli utilizzati dai maestri conducenti nelle lezioni pratiche di guida devono
 
 essere conformi alle prescrizioni concernenti i veicoli per gli esami (allegato 12
-numero V OAC6).
+numero V OAC11).
+
+9
+10
+11
+
+4
+
+Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4705).
+RS 741.51
+RS 741.51
+
+O sui maestri conducenti
+
+741.522
+
 2 Nei veicoli per la scuola guida della categoria B devono essere messe a disposi-
 
 zione del maestro conducente le stesse installazioni con comando a pedale
@@ -280,19 +303,6 @@ eccezione i veicoli di riserva.
 
 fisiche degli allievi conducenti portatori di handicap fisici e ammessi alla circolazione dall’autorità d’ammissione. È sufficiente che il veicolo sia dotato di un freno di
 stazionamento ad azione progressiva facilmente raggiungibile dal maestro conducente.
-
-5
-6
-
-4
-
-RS 741.51
-RS 741.51
-
-O sui maestri conducenti
-
-741.522
-
 4 I veicoli per la scuola guida devono essere muniti di specchi retrovisori supplementari per offrire al maestro conducente una visuale simile a quella dell’allievo
 conducente. Fanno eccezione gli specchi d’accostamento e quelli anteriori.
 5 Sui
@@ -335,7 +345,13 @@ di 55 ore.
 
 indipendenti che dipendenti, possono impartire giornalmente ammonta mediamente
 a nove ore e non può superare 11 ore, da compensare entro sei mesi.
+
+5
+
+741.522
 Art. 15
+
+Circolazione stradale
 
 Mezzi di controllo
 
@@ -356,12 +372,7 @@ anche le lezioni teoriche.
 
 2 I mezzi di controllo vanno compilati regolarmente e tenuti aggiornati.
 
-5
-
-741.522
 Art. 16
-
-Circolazione stradale
 
 Doveri dei proprietari di aziende di scuola guida
 
@@ -401,59 +412,18 @@ questi documenti conformemente al capoverso 1 lettera b presso la propria sede. 
 richiesta, i documenti devono essere messi a disposizione dell’autorità cantonale
 presso la sede della scuola guida o della succursale.
 
-Sezione 4: Divieto di consumare bevande alcoliche e controlli
-Art. 17
+Sezione 4: ...
+Art. 17 a 2112
 
-Divieto di consumare bevande alcoliche
-
-I maestri conducenti non possono svolgere la loro attività professionale se il loro
-tasso alcolemico è pari o superiore allo 0,10 per mille oppure se hanno nell’organismo una quantità di alcol che determina una tale concentrazione.
-Art. 18
-
-Procedura
-
-Per stabilire l’inosservanza del divieto di consumare bevande alcoliche si applica,
-fatti salvi gli articoli 19–21 della presente ordinanza, l’ordinanza del 28 marzo 20077
-sul controllo della circolazione stradale.
-Art. 19
-
-Riconoscimento del risultato del tasso alcolico dell’alito
-
-L’inosservanza del divieto di consumare bevande alcoliche è accertata quando il
-valore più basso delle due misurazioni del tasso alcolico dell’alito corrisponde a un
-tasso alcolemico pari o superiore allo 0,10 per mille ma inferiore allo 0,80 per mille
-e il maestro conducente riconosce l’esito di tali misurazioni.
-7
+12
 
 6
 
-RS 741.013
+Abrogati dal n. I dell’O del 29 nov. 2013, con effetto dal 1° gen. 2014 (RU 2013 4705).
 
 O sui maestri conducenti
 
-Art. 20
-
 741.522
-
-Esame del sangue
-
-Va ordinato un esame del sangue se il valore più basso delle due misurazioni
-del tasso alcolico dell’alito corrisponde a un tasso alcolemico pari o superiore allo
-0,10 per mille, ma inferiore allo 0,80 per mille e il maestro conducente non riconosce l’esito delle misurazioni.
-Art. 21
-
-Notifica alle autorità competenti
-
-Le autorità competenti per il rilascio e la revoca dell’abilitazione a maestro conducente sono informate:
-a.
-
-dalla polizia in merito al risultato riconosciuto dell’analisi del tasso alcolico
-dell’alito;
-
-b.
-
-dalle autorità competenti per l’ordine dell’analisi del sangue in merito al
-risultato di tali analisi.
 
 Sezione 5: Perfezionamento professionale
 Art. 22
@@ -496,19 +466,16 @@ durata di almeno due giornate di sette ore.
 certificato per ogni corso di perfezionamento professionale cui hanno partecipato.
 Questo certificato è rilasciato solo a persone che hanno seguito l’intero corso.
 
-Art. 23
+Art. 2313
 
 Autorizzazione per lo svolgimento di corsi di perfezionamento
 professionale
 
 Per lo svolgimento di corsi di perfezionamento professionale per maestri conducenti
-è necessaria un’autorizzazione. Essa è rilasciata dal Cantone in cui ha sede l’organizzatore del corso, di comune accordo con l’organizzazione del mondo del lavoro
-responsabile dell’attestato professionale federale di «maestro conducente».
-7
-
-741.522
-
-Circolazione stradale
+è necessaria un’autorizzazione. Essa è rilasciata dal Cantone in cui ha sede
+l’organizzatore del corso, di comune accordo con l’organizzazione del mondo del
+lavoro responsabile degli attestati professionali federali di «maestro conducente»,
+«maestro conducente per motoveicoli» e «maestro conducente per autocarri».
 
 Sezione 6:
 Sorveglianza, provvedimenti amministrativi e disposizioni penali
@@ -523,13 +490,25 @@ maestri conducenti che si sono annunciati presso di essi come pure le loro insta
 
 mento professionale da parte dei maestri conducenti annunciati, gli organizzatori dei
 corsi e il loro regolare svolgimento.
+13
+
+Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4705).
+
+7
+
+741.522
+
+Circolazione stradale
+
 3 I Cantoni presso cui i maestri conducenti sono annunciati trasmettono eventual-
 
 mente una notifica anche ai loro rispettivi Cantoni di residenza.
-4 I Cantoni possono delegare a terzi le attività di cui ai capoversi 1 e 2 e all’articolo
+4 I Cantoni possono delegare a terzi le attività di cui ai capoversi 1 e 2 e all’arti-
 
-25, in particolare all’organizzazione del mondo del lavoro responsabile dell’attestato
-professionale federale di «maestro conducente».
+colo 25, in particolare all’organizzazione del mondo del lavoro responsabile degli
+attestati professionali federali di «maestro conducente», «maestro conducente per
+motoveicoli» e «maestro conducente per autocarri».14
 Art. 25
 
 Esame di controllo
@@ -557,12 +536,14 @@ che viene recuperata la formazione entro il termine di proroga.
 2 Se il maestro conducente non osserva il divieto di consumare bevande alcoliche, le
 
 prescrizioni sull’esercizio della professione (art. 8–16) o sulla formazione di guida
-conformemente all’OAC8, l’autorità cantonale dispone:
+conformemente all’OAC15, l’autorità cantonale dispone:
+
+14
+15
+
+8
+
 a.
-
-8
-
-8
 
 un ammonimento:
 1. nei casi di lieve gravità,
@@ -571,13 +552,7 @@ alcolemico pari o superiore allo 0,10 per mille, ma inferiore allo
 0,50 per mille, oppure se ha nell’organismo una quantità di alcol che
 determina una tale concentrazione;
 
-RS 741.51
-
-O sui maestri conducenti
-
 b.
-
-741.522
 
 una revoca a tempo determinato dell’abilitazione a maestro conducente:
 1. nei casi gravi,
@@ -587,7 +562,15 @@ articolo,
 3. se durante l’attività professionale il maestro conducente ha un tasso
 alcolemico pari o superiore allo 0,50 per mille oppure se ha nell’organismo una quantità di alcol che determina una tale concentrazione.
 
+Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4705).
+RS 741.51
+
+O sui maestri conducenti
+
 Art. 27
+
+741.522
 
 Revoca a tempo indeterminato dell’abilitazione a maestro
 conducente
@@ -596,7 +579,7 @@ L’abilitazione a maestro conducente è revocata per un periodo indeterminato s
 a.
 
 il maestro conducente non è più in possesso del permesso per il trasporto
-professionale di persone conformemente all’articolo 25 OAC9 o non è più
+professionale di persone conformemente all’articolo 25 OAC16 o non è più
 garantito, per altri motivi, lo svolgimento sicuro delle corse di scuola guida;
 a seconda del caso, l’abilitazione di maestro conducente può essere limitata
 a singole categorie o alle lezioni teoriche;
@@ -634,13 +617,8 @@ Disposizioni penali
 
 1 È punito con una multa chiunque:
 
-9
-
-a.
-
-violi le disposizioni concernenti la durata del lavoro e la durata delle lezioni
-pratiche oppure il divieto di consumare bevande alcoliche;
-
+a.17 violi le disposizioni concernenti la durata del lavoro e la durata delle lezioni
+pratiche;
 b.
 
 non tenga i mezzi di controllo prescritti o ostacola i controlli;
@@ -654,14 +632,6 @@ d.
 
 impieghi veicoli per la scuola guida non equipaggiati come prescritto;
 
-RS 741.51
-
-9
-
-741.522
-
-Circolazione stradale
-
 e.
 
 impartisca lezioni di guida o segua praticanti in formazione nonostante la
@@ -674,6 +644,18 @@ impartisca lezioni pratiche di guida o segua praticanti in formazione nonostante
 2 È punito con una multa il detentore di una scuola guida con personale dipendente
 
 che induce un maestro conducente a commettere un atto punibile ai sensi del capoverso 1 o che non l’abbia impedito nei limiti delle sue possibilità.
+16
+17
+
+RS 741.51
+Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4705).
+
+9
+
+741.522
+
+Circolazione stradale
 
 Sezione 7: Disposizioni finali
 Art. 30
@@ -696,7 +678,7 @@ in formato carta di credito oppure richiedere un licenza di condurre in formato 
 di credito entro un anno dall’entrata in vigore della presente ordinanza. Per le licenze della precedente categoria I vengono rilasciate le licenze della categoria B, per
 quelle della precedente categoria II quelle della categoria C e per quelle della precedente categoria IV quella della categoria A, senza necessità di sostenere un esame né
 seguire formazioni supplementari. Inoltre va assegnato il permesso per il trasporto
-professionale di persone conformemente all’articolo 25 OAC10 e iscritto nella licenza di condurre. Restano validi i permessi e le limitazioni (p.es. lezioni di guida senza
+professionale di persone conformemente all’articolo 25 OAC18 e iscritto nella licenza di condurre. Restano validi i permessi e le limitazioni (p.es. lezioni di guida senza
 corsi di teoria della circolazione) in vigore.
 2 I titolari delle licenze della precedente categoria III mantengono il loro titolo e
 
@@ -714,16 +696,6 @@ presso l’autorità d’ammissione.
 
 applicano le disposizioni in materia di formazione e esami stabilite nell’allegato 2
 della presente ordinanza.
-10
-
-10
-
-RS 741.51
-
-O sui maestri conducenti
-
-741.522
-
 5 I veicoli per la scuola guida che non adempiono i requisiti secondo l’articolo 10
 
 devono essere adeguatamente equipaggiati entro un anno dall’entrata in vigore della
@@ -735,30 +707,30 @@ Entrata in vigore
 1 La presente ordinanza entra in vigore il 1° gennaio 2008.
 2 L’allegato 2 della presente ordinanza rimane in vigore fino al 31 dicembre 2009.
 
-11
+18
+
+10
+
+RS 741.51
 
 741.522
 
-Circolazione stradale
+O sui maestri conducenti
 
-Allegato 1
+Allegato 119
 (art. 5)
 
 1. Attestato professionale di «maestro conducente»:
 competenze richieste per il modulo B
-Modulo B1
-
-Processi
+Modulo B1 Processi
 d’apprendimento
 
 Conoscere i fattori che influiscono sui
-processi d’apprendimento ed essere in
-grado di avviarli, seguirli e valutarli in
-modo efficace e durevole.
+processi d’apprendimento ed essere in grado
+di avviarli, seguirli e valutarli in modo
+efficace e durevole.
 
-Modulo B2
-
-Comunicazione
+Modulo B2 Comunicazione
 e ambiente
 d’apprendimento
 
@@ -766,33 +738,29 @@ Conoscere le forme appropriate di dialogo e
 di comunicazione ed essere in grado di
 applicarle. Saper creare un’atmosfera
 d’apprendimento positiva e una relazione
-ottimale con gli insegnanti.
+ottimale con gli allievi.
 
-Modulo B3
-
-Basi legali
+Modulo B3 Basi legali
 Pianificazione e
-organizzazione di corsi
+svolgimento di corsi
 
-Pianificare, organizzare e valutare un corso
-nel campo del diritto in materia di circolazione stradale.
+Pianificare, svolgere e valutare un corso di
+formazione nel campo del diritto in materia
+di circolazione stradale.
 
-Modulo B4
-
-Tecnica automobilistica
+Modulo B4 Tecnica automobilistica
 e fisica
 Pianificazione della
 formazione
 
 Basandosi sulle conoscenze teoriche della
-tecnica automobilistica insegnate, essere in
-grado di pianificare i processi di apprendimento e di applicare quanto acquisito in
-questo ambito all’intera pianificazione della
+tecnica automobilistica e della fisica applicata alla guida, essere in grado di pianificare
+e svolgere sequenze di apprendimento
+nonché di applicare quanto acquisito in
+questi ambiti all’intera pianificazione della
 formazione.
 
-Modulo B5
-
-Sensibilizzazione
+Modulo B5 Sensibilizzazione
 al traffico
 
 Saper trasmettere in modo convincente gli
@@ -800,10 +768,8 @@ elementi della sensibilizzazione al traffico
 ed essere in grado di sviluppare e consolidare negli allievi conducenti i relativi
 atteggiamenti e comportamenti.
 
-Modulo B6
-
-Comportamento
-nel traffico –
+Modulo B6 Comportamento
+nel traffico
 Pianificazione delle
 lezioni pratiche di guida
 
@@ -812,130 +778,110 @@ esemplare, tenendo conto delle norme in
 vigore e della teoria della circolazione,
 diventando in questo modo un modello per
 gli allievi conducenti. Saper pianificare le
-relative sequenze didattiche per i corsi di
-formazione pratica della guida.
+sequenze didattiche per la formazione
+pratica alla guida.
 
-Modulo B7
+Modulo B7 Pratica di formazione
 
-Pratica di formazione
+Sotto la sorveglianza di organizzatori di
+moduli riconosciuti, essere in grado di
+formare in modo completo cinque allievi
+conducenti e di prepararli in modo adeguato
+agli esami.
 
-Sotto la sorveglianza della scuola professionale, essere in grado di formare in modo
-completo cinque allievi conducenti e di
-prepararli in modo adeguato agli esami.
+19
 
-12
+Nuovo testo giusta il n. II dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4705).
 
-O sui maestri conducenti
-
-Modulo B8
-
-Esame: Integrazione
-delle competenze
-parziali acquisite
-in una competenza
-complessiva quale
-maestro conducente
+11
 
 741.522
 
-I maestri conducenti sono in grado di
-formare allievi conducenti in modo tale che
-questi saranno in grado di muoversi nel
-traffico nel rispetto delle norme della
-circolazione e degli altri utenti stradali, in
-maniera sicura, responsabile e cosciente
-dell’impatto sull’ambiente.
+Circolazione stradale
 
-2. Qualifica supplementare di «maestro conducente per motoveicoli»:
+I maestri conducenti sono in grado di formaModulo B8 Esame: Integrazione
+delle competenze parziali re allievi conducenti in modo tale che questi
+acquisite in una compe- saranno in grado di muoversi nel traffico nel
+tenza complessiva quale rispetto delle norme della circolazione e
+degli altri utenti stradali, in maniera sicura,
+maestro conducente
+responsabile e cosciente dell’impatto
+sull’ambiente.
+
+2. Attestato professionale di «maestro conducente per motoveicoli»:
 competenze richieste per il modulo A
-Modulo A4
-
-Tecnica del motoveicolo
+Modulo A4 Tecnica del motoveicolo
 e fisica
 Pianificazione della
 formazione
 
 Basandosi sulle conoscenze teoriche della
 tecnica dei motoveicoli e della fisica, essere
-in grado di pianificare processi
-d’apprendimento.
+in grado di pianificare processi di formazione.
 
-Modulo A6
-
-Sensibilizzazione
+Modulo A6 Sensibilizzazione
 al traffico e
 comportamento
-nel traffico – Pianificazione delle lezioni
-pratiche di guida
+nel traffico
+Pianificazione delle
+lezioni pratiche di guida
 
 Sapersi comportare nel traffico in modo
 esemplare, tenendo conto delle norme in
-vigore e della teoria sulla circolazione,
+vigore e della teoria della circolazione,
 diventando in questo modo un modello per
 gli allievi conducenti. Saper pianificare le
-relative sequenze didattiche, tenendo in
-considerazione le peculiarità legate ai
-motoveicoli nel traffico stradale.
+sequenze didattiche, tenendo in considerazione le peculiarità legate ai motoveicoli nel
+traffico stradale.
 
-Modulo A7
+Modulo A7 Pratica di formazione
 
-Pratica di formazione
+Sotto la sorveglianza di organizzatori di
+moduli riconosciuti, essere in grado di
+formare in modo completo tre allievi conducenti e di prepararli in modo adeguato agli
+esami.
 
-Sotto la sorveglianza della scuola professionale, essere in grado di formare in modo
-completo tre allievi conducenti e di prepararli in modo adeguato agli esami.
-
-Modulo A8
-
-Esame: Integrazione
-delle competenze
-parziali acquisite
-in una competenza
-complessiva quale
+Modulo A8 Esame: Integrazione delle I maestri conducenti sono in grado di formare allievi conducenti in modo tale che questi
+competenze parziali
+acquisite in una compe- saranno in grado di muoversi nel traffico
+tenza complessiva quale con il loro motoveicolo nel rispetto delle
+norme della circolazione e degli altri utenti
 maestro conducente
+stradali, in maniera sicura, responsabile e
+cosciente dell’impatto sull’ambiente.
 
-I maestri conducenti sono in grado di
-formare allievi conducenti in modo tale che
-questi saranno in grado di muoversi nel
-traffico con il loro motoveicolo nel rispetto
-delle norme della circolazione e degli altri
-utenti stradali, in maniera sicura, responsabile e cosciente dell’impatto sull’ambiente.
+12
 
-3. Qualifica supplementare di «maestro conducente per autocarri»:
-competenze richieste per il modulo C
-Modulo C3
-
-Basi legali
-Pianificazione e
-organizzazione di corsi
-
-Saper pianificare, organizzare e valutare un
-corso nel campo del diritto in materia di
-circolazione stradale incentrato sugli autoveicoli pesanti con rimorchio.
-
-13
+O sui maestri conducenti
 
 741.522
 
-Circolazione stradale
+3. Attestato professionale di «maestro conducente per autocarri»:
+competenze richieste per il modulo C
+Modulo C3 Basi legali
+Pianificazione e
+svolgimento di corsi
 
-Modulo C4
+Saper pianificare, svolgere e valutare un
+corso di formazione nel campo del diritto in
+materia di circolazione stradale, incentrato
+sugli autoveicoli pesanti con rimorchio.
 
-Tecnica dei veicoli
-commerciali, fisica
-applicata alla guida
-e carico –
+Modulo C4 Tecnica dei veicoli commerciali, fisica applicata
+alla guida e carico
 Pianificazione della
 formazione
 
 Basandosi sulle conoscenze teoriche e
 pratiche della tecnica dei veicoli commerciali e della fisica applicata alla guida, del
 carico e del fissaggio del carico, saper
-pianificare e attuare processi di apprendimento.
+pianificare e svolgere processi di formazione.
 
-Modulo C6
-
-Sensibilizzazione al
-traffico e comportamento nel traffico –
+Modulo C6 Sensibilizzazione
+al traffico e
+comportamento
+nel traffico
 Pianificazione delle
 lezioni pratiche di guida
 
@@ -945,44 +891,37 @@ vigenti e della teoria sulla circolazione
 nonché delle peculiarità dei veicoli pesanti,
 diventando in questo modo un modello per
 gli allievi conducenti. Saper pianificare le
-relative sequenze didattiche per i corsi di
-formazione pratica della guida.
+sequenze didattiche per la formazione
+pratica alla guida.
 
-Modulo C7
+Modulo C7 Pratica di formazione
 
-Pratica di formazione
+Sotto la sorveglianza di organizzatori di
+moduli riconosciuti, essere in grado di
+formare in modo completo cinque allievi
+conducenti e di prepararli in modo adeguato
+agli esami.
 
-Sotto la sorveglianza della scuola professionale, essere in grado di formare in modo
-completo tre allievi conducenti e di prepararli in modo adeguato agli esami.
-
-Modulo C8
-
-I maestri conducenti sono in grado di
-Esame: Integrazione
-delle competenze parziali formare allievi conducenti in modo tale che
-acquisite in una compe- questi saranno in grado di muoversi nel
-tenza complessiva quale traffico con il loro autoveicolo pesante
-munito di rimorchio nel rispetto delle
+I maestri conducenti sono in grado di formaModulo C8 Esame: Integrazione
+delle competenze parziali re allievi conducenti in modo tale che questi
+acquisite in una compe- saranno in grado di muoversi nel traffico
+tenza complessiva quale con il loro autoveicolo pesante munito di
+rimorchio nel rispetto delle norme della
 maestro conducente
-norme della circolazione e degli altri utenti
-stradali, in maniera sicura, responsabile e
-cosciente dell’impatto sull’ambiente.
+circolazione e degli altri utenti stradali, in
+maniera sicura, responsabile e cosciente
+dell’impatto sull’ambiente.
+
+13
+
+741.522
+
+Circolazione stradale
+
+Allegato 220
+
+20
 
 14
 
-O sui maestri conducenti
-
-741.522
-Allegato 211
-
-11
-
-In vigore fino al 31 dic. 2009 (vedi l’art. 32 cpv. 2 qui avanti).
-
-15
-
-741.522
-
-16
-
-Circolazione stradale
+In vigore fino al 31 dic. 2009 (vedi l’art. 32 cpv. 2).
