@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "213.700"
 title: "Einführungsgesetz zum Bundesgesetz über den Grundstückerwerb durch Personen im Ausland"
 lang: "de"
-version: "1988-01-01"
-source: "https://www.lexfind.ch/tolv/82237/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82239/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16684"
 format: "pdf-layout"
 ---
@@ -76,17 +76,19 @@ Für jede Verfügung ist eine Gebühr zu entrichten.
 
 Die Vollzugsverordnung zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland vom 20. November 1984[^5] wird aufgehoben.
 
-###### § 10 Inkrafttreten
+###### § 10[^6] Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz wird der Volksabstimmung unterbreitet.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Es tritt nach Annahme durch das Volk und nach Genehmigung durch den Bundesrat[^6] am 1. Januar 1988 in Kraft.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Es wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+<sup>3</sup> Es tritt nach Annahme durch das Volk und nach Genehmigung durch den Bundesrat[^7] am 1. Januar 1988 in Kraft.[^8] Der Regierungsrat wird mit dem Vollzug beauftragt.
 
-[^1]: GS 17-679.
+[^1]: GS 17-679 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: Angenommen in der Volksabstimmung vom 18. Oktober 1987 mit 15 929 Ja gegen 10 963 Nein (Abl 1987 1015).
 [^3]: SR 211.412.41.
 [^4]: SR 211.412,411.
 [^5]: GS 17-523.
-[^6]: Vom Bundesrat genehmigt am 12. Januar 1988.
+[^6]: Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
+[^7]: Vom Bundesrat genehmigt am 12. Januar 1988.
+[^8]: Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
