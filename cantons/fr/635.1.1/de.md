@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.1.1"
 title: "Gesetz über die Handänderungs- und Grundpfandrechtssteuern"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/25910/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/25914/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5697"
 format: "pdf"
 ---
@@ -14,6 +14,7 @@ Gesetz
 vom 1. Mai 1996
 
 über die Handänderungs- und Grundpfandrechtssteuern
+
 Der Grosse Rat des Kantons Freiburg
 gestützt auf den Artikel 15 Abs. 1 der Staatsverfassung des Kantons
 Freiburg vom 7. Mai 1857;
@@ -27,7 +28,6 @@ Art. 1
 
 I. Steuerhoheit
 1. Staat
-
 Der Staat erhebt:
 a) Handänderungssteuern
 auf
@@ -38,12 +38,8 @@ Grundstücksübertragungen, die Grundstücke im Kanton betreffen
 b) Steuern auf Grundpfandrechten, die zu Lasten von im Kanton
 gelegenen Grundstücken errichtet werden.
 Art. 2
-
 2. Gemeinden
-
-1 Die
-
-Gemeinden können für die auf ihrem Gemeindegebiet gelegenen
+1 Die Gemeinden können für die auf ihrem Gemeindegebiet gelegenen
 Grundstücke eine Zusatzabgabe auf den Handänderungssteuern erheben.
 2 Betrifft ein Geschäft zwei oder mehrere Gemeinden des Kantons, so
 werden die Zusatzabgaben nach Massgabe der Bemessungsgrundlagen zur
@@ -56,15 +52,13 @@ verbindlich.
 
 Handänderungs- und Grundpfandrechtssteuern – G
 
-Art. 3
-
 635.1.1
+
+Art. 3
 
 II. Grundstücksübertragungen
 1. Im Allgemeinen
-
 1 Als Grundstücksübertragungen gelten:
-
 a) jeder rechtliche Erwerb von Eigentum an einem Grundstück,
 einschliesslich der Begründung von selbständigen und dauernden
 Rechten, die im Grundbuch als Grundstücke aufgenommen werden;
@@ -148,9 +142,7 @@ Art. 9
 
 VII. Befreiung von der objektiven Steuerpflicht
 1. Grundstücksübertragungen
-
 1 Von den Handänderungssteuern befreit sind:
-
 a) Grundstücksübertragungen an kantonale Anstalten oder kantonale
 Körperschaften des öffentlichen Rechts oder an Vereinigungen solcher
 Körperschaften, sofern diese Grundstücke für Zwecke des Erziehungs-,
@@ -159,6 +151,7 @@ bestimmt sind;
 b) Grundstücksübertragungen an kirchliche Körperschaften und öffentlichrechtlich anerkannte juristische Personen des Kirchenrechts, soweit die
 Grundstücke unmittelbar und unwiderruflich für einen religiösen,
 erzieherischen oder sozialen Zweck bestimmt sind;
+
 3
 
 Handänderungs- und Grundpfandrechtssteuern – G
@@ -244,9 +237,7 @@ Ehegatten.
 1) Heute: Amt für Landwirtschaft.
 
 Art. 10
-
 2. Grundpfandrechte
-
 Von den Grundpfandrechtssteuern sind befreit:
 a) die gesetzlichen Grundpfandrechte mit oder ohne Eintragung;
 b) die vertragliche Grundpfandverschreibung zugunsten des Verkäufers,
@@ -285,7 +276,7 @@ verzichtet, sowie der Abtretende eines Vorkaufsrechts oder die Person,
 die auf ein solches Recht verzichtet;
 e) der Pfandeigentümer im Zusammenhang mit Grundpfandrechten.
 2 Mehrere Schuldner haften solidarisch für die Bezahlung der Steuern und
-Zusatzabgaben; der Artikel 14 Abs. 2 bleibt jedoch vorbehalten.
+Zusatzabgaben.
 3 Die Erben haften bis zur Höhe ihres Erbanteils solidarisch für die
 Bezahlung der vom Erblasser geschuldeten Steuern und Zusatzabgaben.
 2. KAPITEL
@@ -297,10 +288,8 @@ I. Grundstücksübertragungen
 1 Die Handänderungssteuern berechnen sich auf der Grundlage der
 vereinbarten Leistungen, sofern sie mindestens dem Verkehrswert des
 Grundstücks und seiner Bestandteile oder bei Übertragung eines
-beschränkten dinglichen Rechts dem Realwert entsprechen; für die
-Berechnung des Verkehrswerts und des Realwerts ist der Zeitpunkt des
-Abschlusses des Rechtsgeschäfts massgebend, das die Übertragung
-begründet.
+beschränkten dinglichen Rechts dem Realwert entsprechen; vorbehalten
+sind die Artikel 14 und 15.
 2 Die vereinbarten Leistungen werden als diesen Werten entsprechend
 vermutet. Dazu werden alle Leistungen gezählt, zu denen sich der Erwerber
 gegenüber der anderen Partei oder Dritten verpflichtet; auch das Erlöschen
@@ -314,6 +303,7 @@ a) Recht zum Erwerb eines Grundstücks und Vorkaufsrecht
 Für die Abtretung oder den Verzicht auf ein Recht zum Erwerb eines
 Grundstücks oder auf ein Vorkaufsrecht gilt als Bemessungsgrundlage die
 Leistung für den Erwerb des Rechts.
+
 6
 
 Handänderungs- und Grundpfandrechtssteuern – G
@@ -321,28 +311,21 @@ Handänderungs- und Grundpfandrechtssteuern – G
 635.1.1
 
 Art. 14
-b) Werkvertrag und begonnene Bauarbeiten
-1 Erfolgt die Übertragung in Verbindung mit einem Werkvertrag oder
-bezieht sie sich auf ein im Bau befindliches Gebäude, so gilt als
-Bemessungsgrundlage der Liegenschaftswert und der Wert der
-Bauarbeiten, die bis zum Zeitpunkt des Abschlusses des Rechtsgeschäfts,
-das die Übertragung begründet, ausgeführt worden sind.
-2 Bei der Übertragung von Stockwerkmiteigentumsanteilen ist jeder
-Miteigentümer nur im Verhältnis seiner erworbenen Anteile steuerpflichtig,
-und zwar auf der Grundlage des Liegenschaftswerts und des Werts der
-Bauarbeiten, die bis zum Zeitpunkt des Abschlusses des Rechtsgeschäfts,
-das die Übertragung begründet, am gesamten Grundstück ausgeführt
-worden sind; im übrigen ist für den durch die Ausführung besonderer
-Arbeiten entstandenen Mehrwert an Teilen des Grundstücks, die einem
-Sonderrecht unterstehen, nur der betreffende Miteigentümer steuerpflichtig.
+
+b) Schlüsselfertig verkaufte Liegenschaften
+oder Kaufverträge mit Werkvertrag
+Beim Verkauf einer schlüsselfertigen Liegenschaft oder bei einem
+Kaufvertrag mit Werkvertrag werden die Abgaben auf dem Gesamtpreis
+erhoben, nämlich dem Preis für das Land und jenem für das Bauwerk. Dem
+Eintragungsbegehren für das Grundbuch muss in diesen Fällen der
+Werkvertrag beigelegt werden.
 Art. 15
 
 c) Kostenbeteiligung
 
-Beteiligt sich der Erwerber in Infrastruktur- oder Erschliessungskosten für
-Bauland, so wird als Bemessungsgrundlage zusätzlich der Wert der
-Arbeiten berücksichtigt, die bis zum Abschluss des Rechtsgeschäfts, das
-die Übertragung begründet, durchgeführt worden sind.
+Beteiligt sich der Erwerber an Infrastruktur- oder Erschliessungskosten für
+Bauland, so wird als Bemessungsgrundlage der gesamte Wert der
+Bauarbeiten berücksichtigt, die der Erwerber zu bezahlen hat.
 Art. 16
 d) Periodische Leistungen
 1 Ist bei einer Grundstücksübertragung die Gegenleistung in periodischen
@@ -363,13 +346,6 @@ Steht die Leistung des Erwerbers in einem Missverhältnis zum Wert des
 erworbenen Objekts, so wird der Erwerb vollständig einer entgeltlichen
 Übertragung gleichgestellt, sofern die Umstände nicht darauf schliessen
 lassen, dass diese Wertdifferenz einer Schenkungsabsicht entspricht.
-
-7
-
-Handänderungs- und Grundpfandrechtssteuern – G
-
-635.1.1
-
 Art. 18
 f) Tausch
 Werden gleichwertige Objekte getauscht, so gilt als Bemessungsgrundlage
@@ -377,7 +353,9 @@ der Wert eines Tauschobjekts. Bei unterschiedlichen Werten gilt der höhere
 Wert als Bemessungsgrundlage. Bei einem Aufpreis werden der tiefere
 Wert sowie der Aufpreis als Bemessungsgrundlage berücksichtigt.
 Art. 19
+
 g) Erwerb einer Mehrheitsbeteiligung
+
 Für den Erwerb oder die Vergrösserung einer Beteiligung an einer
 Immobiliengesellschaft gilt als Bemessungsgrundlage der Verkehrswert der
 Grundstücke
@@ -388,7 +366,13 @@ erworbenen
 Aktien
 oder
 Gesellschaftsanteile.
+7
+
+Handänderungs- und Grundpfandrechtssteuern – G
+
 Art. 20
+
+635.1.1
 
 II. Grundpfandrechte
 
@@ -400,7 +384,6 @@ Art. 21
 
 I. Grundstücksübertragungen
 1. Handänderungssteuern
-
 Die Handänderungssteuern werden zum Satz von 1,5 % erhoben.
 Art. 22
 
@@ -409,14 +392,15 @@ Art. 22
 1 Die Zusatzabgabe darf 100 % der Handänderungssteuer nicht übersteigen.
 2 Anwendbar ist der bei Abschluss des Rechtsgeschäftes geltende Satz.
 3 Die Gemeinden teilen dem Grundbuchamt ihres Bezirks den Satz ihrer
-Zusatzabgabe und jede Änderung dieses Satzes mit.
 
+Zusatzabgabe und jede Änderung dieses Satzes mit.
 Art. 23
 
 II. Grundpfandrechte
 
 1 Die Grundpfandrechtssteuern werden zum Satz von 0,75 % erhoben.
 2 Sie werden für Grundpfandrechte, die der Sicherung eines vom Bund in
+
 Anwendung der Gesetzgebung des Bundes über die Wohnbau- und
 Eigentumsförderung gewährten Darlehens dienen, zum Satz von 0,40 %
 erhoben.
@@ -432,21 +416,18 @@ Handänderungs- und Grundpfandrechtssteuern – G
 4. KAPITEL
 Vollzugsbehörden
 Art. 24
-
 I. Behörden
-
 1 Die Vollzugsbehörden sind:
-
 a) der Staatsrat;
 b) die für die Handänderungssteuer zuständige Direktion 1) (die Direktion);
 c) die Grundbuchämter;
-d) der mit dem Inkasso beauftragte Dienst 1).
-1) Heute: kantonaler Finanzdienst.
+d) der mit dem Inkasso beauftragte Dienst 2).
 2 Die Kantonale Steuerverwaltung teilt auf Ersuchen die für die
 Anwendung dieses Gesetzes erforderlichen Elemente mit. Diese Daten
 können durch ein elektronisches Abrufverfahren zugänglich gemacht
 werden.
 1) Heute: Finanzdirektion.
+2) Heute: kantonaler Finanzdienst.
 
 Art. 25
 
@@ -455,12 +436,14 @@ II. Befugnisse
 Der Staatsrat erlässt die erforderlichen Ausführungsbestimmungen zu
 diesem Gesetz und übt die Oberaufsicht aus.
 Art. 26
+
 2. Direktion
+
 1 Die Direktion sorgt für den einheitlichen Vollzug dieses Gesetzes. Sie
+
 erteilt die nötigen Weisungen an die mit dem Vollzug dieses Gesetzes
 beauftragten Verwaltungsorgane und kann Kontrollen durchführen.
 2 Sie entscheidet:
-
 a) über die Einsprachen in den von diesem Gesetz vorgesehenen Fällen;
 b) über die Befreiung von der Steuerpflicht in den Fällen nach Artikel 9
 Abs. 1 Bst. a–ebis; in diesen Fällen kann vorgängig zur
@@ -468,7 +451,6 @@ Grundstücksübertragung ein Steuerbefreiungsgesuch eingereicht
 werden;
 c) über den Erlass der Steuern.
 3 Sie verfügt die in diesem Gesetz für Übertretungen vorgesehenen Bussen
-
 und zeigt dem ordentlichen Strafrichter die Vergehen nach Artikel 58 Abs.
 1 an.
 
@@ -476,11 +458,14 @@ und zeigt dem ordentlichen Strafrichter die Vergehen nach Artikel 58 Abs.
 
 Handänderungs- und Grundpfandrechtssteuern – G
 
+Art. 27
+
 635.1.1
 
-Art. 27
 3. Grundbuchämter
+
 1 Die Grundbuchämter sind Veranlagungs- und Nachsteuerbehörde für die
+
 Steuern und die Zusatzabgaben, welche die in ihrem Grundbuchkreis
 gelegenen Grundstücke betreffen.
 2 Betrifft ein Geschäft Grundstücke, die in zwei oder mehreren Bezirken
@@ -491,8 +476,12 @@ Fläche zugeordnet ist, die Gesamtveranlagung durch.
 von der Steuerpflicht, soweit diese nicht in die Kompetenz der Direktion
 fällt. Sie entscheiden auch über die Rückerstattungsgesuche.
 Art. 28
+
 4. Mit dem Inkasso beauftragter Dienst
-1 Der mit dem Inkasso beauftragte Dienst zieht die Steuern, die
+
+1
+
+Der mit dem Inkasso beauftragte Dienst zieht die Steuern, die
 Zusatzabgaben, die Verzugszinsen und die Bussen ein und führt darüber
 Buch.
 2 Er erhebt für den Staat eine Inkassoprovision, die auf dem Betrag der
@@ -587,8 +576,12 @@ Steuerpflicht nach Artikel 9 Abs. 1 Bst. a–ebis, die Einsprachen in
 Zusammenhang mit Übertretungen und die Einsprachen in Zusammenhang
 mit dem Verzugs- oder Vergütungszins.
 Art. 34
+
 3. Form und Inhalt
-1 Die Einsprache muss schriftlich erhoben und kurz begründet werden
+
+1 Die
+
+Einsprache muss schriftlich erhoben und kurz begründet werden
 sowie die Anträge des Einsprechers enthalten.
 2 Die Einsprachebehörde kann eine zusätzliche Frist zur Ergänzung der
 Begründung gewähren.
@@ -627,17 +620,23 @@ geführt werden.
 2 Entscheide über eine Stundung, eine Ratenzahlung oder einen Erlass sind
 nicht mit Beschwerde anfechtbar.
 Art. 38
+
 2. Verfahren
+
 Das Beschwerdeverfahren richtet sich unter Vorbehalt der nachfolgenden
 Bestimmungen nach dem Gesetz über die Verwaltungsrechtspflege.
-
 Art. 39
+
 3. Aufschiebende Wirkung
+
 Die Beschwerde schiebt die Fälligkeit der Forderung auf, hemmt aber den
 Lauf des Verzugszinses nicht.
 Art. 40
+
 4. Instruktion und Rückzug der Beschwerde
+
 1 Der Präsident der Beschwerdeinstanz instruiert die Beschwerdesache. Er
+
 kann seine Befugnisse durch General- oder Spezialvollmacht an ein anderes
 Mitglied der Beschwerdeinstanz oder an einen GerichtsschreiberBerichterstatter delegierten.
 2 Die Instruktionsbehörde verfügt über dieselben Befugnisse wie die
@@ -656,6 +655,7 @@ Rechtskräftige Entscheide können aus den Gründen und nach dem
 Verfahren nach den Artikeln 188, 189 und 190 des Gesetzes vom 6. Juni
 2000 über die direkten Kantonssteuern, die sinngemäss gelten, revidiert
 werden.
+
 13
 
 Handänderungs- und Grundpfandrechtssteuern – G
@@ -665,19 +665,18 @@ Handänderungs- und Grundpfandrechtssteuern – G
 7. KAPITEL
 Steuerbezug
 Art. 42
-
 I. Zahlungsfrist, Verzugszins
-
 1 Die Steuern und die Zusatzabgaben sind innert einer Frist von 30 Tagen
-
 an den mit dem Inkasso beauftragten Dienst zu entrichten.
 2 Auf den nicht fristgemäss bezahlten Steuern und Zusatzabgaben wird vom
 Zeitpunkt der Fälligkeit an ein Verzugszins zu den von der Direktion
 festgelegten Bedingungen geschuldet.
-
 Art. 43
+
 II. Mahnung, Betreibung
+
 1 Werden die Steuern und die Zusatzabgaben nicht innert 30 Tagen nach der
+
 Fälligkeit entrichtet, so stellt der mit dem Inkasso beauftragte Dienst dem
 Schuldner eine Mahnung zu.
 2 Erfolgt die Bezahlung nicht in der mit der Mahnung angesetzten Frist, so
@@ -686,7 +685,6 @@ kann die Betreibung eingeleitet werden.
 oder ein Teil seiner Vermögensstücke mit Arrest belegt, so kann die
 Betreibung ohne vorgängige Mahnung eingeleitet werden.
 4 Die Inkassokosten gehen zu Lasten des Schuldners.
-
 Art. 44
 
 III. Sicherung
@@ -703,31 +701,30 @@ von der Direktion verfügten Busse für den Schuldner mit einer besonderen
 Härte verbunden, so können auf begründetes Gesuch hin eine Stundung
 oder Ratenzahlungen gewährt werden.
 2 Die Verzugszinsen bleiben geschuldet.
-
 Art. 46
+
 V. Erlass
+
+1
+
 Ausnahmsweise können einem Schuldner, der sich in einer Notlage
 befindet oder für den die Bezahlung aus einem anderen Grund eine zu
 grosse Härte bedeuten würde, Steuern, Zusatzabgaben und Verzugszinsen
 auf Gesuch hin ganz oder teilweise erlassen werden.
 2 Das Erlassgesuch muss schriftlich begründet und unter Beilage der
 notwendigen Beweismittel eingereicht werden.
-1
-
 14
 
 Handänderungs- und Grundpfandrechtssteuern – G
 
 635.1.1
 
+3
+
 Die Direktion entscheidet endgültig, nachdem sie gegebenenfalls die
 Stellungnahme der Gemeinde eingeholt hat, der die Zusatzabgaben
 geschuldet werden.
-
-3
-
 4 Ein Erlassgesuch schiebt die Einsprachefrist nicht auf.
-
 Art. 47
 
 VI. Nachsteuer
@@ -738,14 +735,12 @@ des Schuldners, unvollständig geblieben, weil die zuständige Behörde
 gewisse Tatsachen und Beweismittel nicht kannte, so erhebt die
 Veranlagungsbehörde eine Nachsteuer auf den Steuern und Zusatzabgaben.
 2 Die Anwendung der Strafbestimmungen bleibt vorbehalten.
-
 Art. 48
 
 VII. Rückforderung
 1. Bedingungen
 1 Der Schuldner kann die von ihm bezahlten Steuern, Zusatzabgaben,
 Verzugszinsen oder Bussen zurückfordern, wenn:
-
 a) das steuerpflichtige Geschäft gerichtlich für nichtig erklärt wird;
 b) die Parteien das steuerpflichtige Geschäft rückgängig gemacht haben
 und der Schuldner den Nachweis erbringt, dass die Voraussetzungen für
@@ -787,16 +782,17 @@ I. Übertretungen
 1. Verletzung von Ordnungsvorschriften
 1 Wer einer Pflicht, die ihm nach den Vorschriften dieses Gesetzes oder
 nach einer aufgrund dieses Gesetzes getroffenen Anordnung obliegt, trotz
-Mahnung und
-ohne sich einer Hinterziehung
-oder eines
+Mahnung und ohne sich einer Hinterziehung oder eines
 Hinterziehungsversuchs schuldig zu machen, vorsätzlich oder fahrlässig
 nicht nachkommt, wird mit einer Busse bis zu 1000 Franken bestraft.
 2 In schweren Fällen oder bei Rückfall beträgt die Busse bis zu 10 000
 Franken.
 Art. 52
+
 2. Missachtung der Informations- und Sorgfaltspflicht
+
 1 Wer vorsätzlich oder fahrlässig und ohne sich der Mitwirkung an einer
+
 Hinterziehung schuldig zu machen, den Schuldner oder dessen Vertreter
 nicht über seine Pflicht informiert, das steuerpflichtige Geschäft
 fristgemäss zu melden, wird mit Busse bis zu 1000 Franken bestraft.
@@ -826,10 +822,12 @@ hinterzogenen Steuerbetrags ermässigt.
 
 Handänderungs- und Grundpfandrechtssteuern – G
 
+Art. 54
+
 635.1.1
 
-Art. 54
 b) Versuch
+
 Der Schuldner, der vorsätzlich eine Hinterziehung zu begehen versucht,
 wird mit einer Busse bis zu zwei Dritteln des Betrags bestraft, der bei
 vollendeter Hinterziehung festzusetzen wäre.
@@ -856,8 +854,12 @@ wird diese mit Busse bestraft.
 2 Der Artikel 55 bleibt im übrigen den Organen oder Vertretern der
 juristischen Person gegenüber vorbehalten.
 Art. 57
+
 5. Verfahren
-1 Die Direktion setzt den Zuwiderhandelnden über die Eröffnung des
+
+1
+
+Die Direktion setzt den Zuwiderhandelnden über die Eröffnung des
 Verfahrens in Kenntnis und fordert ihn auf, seine Bemerkungen
 einzureichen.
 2 Sie setzt die Höhe der Busse unter Berücksichtigung der Schwere des
@@ -890,9 +892,7 @@ Art. 59
 1 Für die strafbaren Handlungen nach Artikel 58 Abs. 1 ist der ordentliche
 
 Strafrichter zuständig.
-
 2 Die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches
-
 und das Justizgesetz gelten unter Vorbehalt der besonderen Bestimmungen
 in den Artikeln 65 und 66.
 9. KAPITEL
@@ -918,9 +918,7 @@ Art. 62
 1 Steuer- und Zusatzabgabenforderungen verjähren fünf Jahre nach Eintritt
 
 der Fälligkeit.
-
 2 Sie sind zehn Jahre nach Eintritt der Fälligkeit verwirkt.
-
 Art. 63
 
 4. Rückforderung
@@ -960,10 +958,10 @@ geworden ist, verwirkt.
 10. KAPITEL
 Übergangs- und Schlussbestimmungen
 Art. 67
-
 I. Übergangsrecht
-
-...
+Die mit dem Gesetz vom 8. Oktober 2013 eingeführten Änderungen gelten
+für die ab 1. Januar 2014 abgeschlossenen Rechtsgeschäfte, die die
+Übertragung begründen.
 Art. 68
 
 II. Änderungen
@@ -974,26 +972,32 @@ II. Änderungen
 Zuwendungen unter Lebenden oder von Todes wegen sowie auf den
 Stiftungsurkunden weiterhin gelten.
 2 Dieses Gesetz wird ausserdem wie folgt geändert:
-
 ...
 Art. 69
+
 2. Tarif der Einregistrierungsgebühren
+
 Der Tarif der Einregistrierungsgebühren vom 4. Mai 1934 (SGF 635.2.1a)
 wird wie folgt geändert:
 ...
-Art. 70
-3. Zivilprozessordnung
-Die Zivilprozessordnung vom 28. April 1953 (SGF 270.1) wird wie folgt
-geändert:
+
 19
 
 Handänderungs- und Grundpfandrechtssteuern – G
 
+Art. 70
+
 635.1.1
 
+3. Zivilprozessordnung
+
+Die Zivilprozessordnung vom 28. April 1953 (SGF 270.1) wird wie folgt
+geändert:
 ...
 Art. 71
+
 4. Gesetz über die Gemeinde- und Pfarreisteuern
+
 Das Gesetz vom 10. Mai 1963 über die Gemeinde- und Pfarreisteuern (SGF
 632.1) wird wie folgt geändert:
 ...
@@ -1006,39 +1010,24 @@ Immobilien von Gesellschaften, Vereinen und Stiftungen (SGF 635.3.1)
 wird wie folgt geändert:
 ...
 Art. 73
-
 6. Dekret betreffend die Baulandreserven
-
 Das Dekret vom 11. Mai 1977 betreffend die Baulandreserven (SGF 900.4)
 wird wie folgt geändert:
 ...
 Art. 74
-
 7. Raumplanungs- und Baugesetz
-
 Das Raumplanungs- und Baugesetz vom 9. Mai 1983 (SGF 710.1) wird wie
 folgt geändert:
 ...
 Art. 75
-
 8. Gesetz über das Grundbuch
-
 Das Gesetz vom 28. Februar 1986 über das Grundbuch (SGF 214.5.1) wird
 wie folgt geändert:
 ...
 Art. 76
-
 9. Gesetz über die Katastervermessung
-
 Das Gesetz vom 2. Februar 1988 über die Katastervermessung (SGF
 214.6.1) wird wie folgt geändert:
-...
-Art. 77
-
-10. Gesetz über die Steuer zum Ausgleich der Verminderung
-des Kulturlandes
-Das Gesetz vom 28. September 1993 über die Steuer zum Ausgleich der
-Verminderung des Kulturlandes (SGF 635.6.1) wird wie folgt geändert:
 ...
 
 20
@@ -1047,8 +1036,17 @@ Handänderungs- und Grundpfandrechtssteuern – G
 
 635.1.1
 
+Art. 77
+
+10. Gesetz über die Steuer zum Ausgleich der Verminderung
+des Kulturlandes
+Das Gesetz vom 28. September 1993 über die Steuer zum Ausgleich der
+Verminderung des Kulturlandes (SGF 635.6.1) wird wie folgt geändert:
+...
 Art. 78
+
 III. Inkrafttreten
+
 Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er
 bestimmt das Datum des Inkrafttretens. 1)
 1) Datum des Inkrafttretens: 1. Januar 1997 (StRB 10.9.1996).
