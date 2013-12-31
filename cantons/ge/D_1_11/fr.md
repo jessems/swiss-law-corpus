@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 11"
 title: "Loi sur les indemnités et les aides financières"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/178541/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/178542/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31715"
 format: "pdf"
 ---
@@ -37,9 +37,7 @@ réalisation de tâches d’intérêt public que l’allocataire s’est libreme
 ou déléguées par le droit cantonal.
 3 Les aides financières sont toujours octroyées pour une durée limitée sans toutefois dépasser quatre ans. Elles peuvent être renouvelées.
 4 Le Conseil d’Etat tient l’inventaire exhaustif des indemnités et des aides financières cantonales allouées en distinguant entre les aides financières et les indemnités.
-Art. 3 Forme des indemnités et des aides financières
-Les indemnités et les aides financières prennent notamment les formes suivantes : prestations pécuniaires à fonds perdu, conditions préférentielles accordées lors de prêts,
-cautionnements, prestations en nature, services accordés à titre gracieux ou à des conditions avantageuses.
+Art. 3 (6)
 Art. 4 Exception au champ d'application
 La présente loi s’applique à toutes les indemnités et les aides financières octroyées par le canton, à l’exception notamment des prestations suivantes :
 a) les prestations individuelles découlant de l’aide sociale;
@@ -97,17 +95,17 @@ Art. 11 Contrat de droit public, décision, instances compétentes et procédure
 2 L’octroi d’indemnités revêt la forme d’un contrat écrit de droit public. Elles peuvent être accordées par une décision lorsque la loi le permet et que l’accomplissement des tâches est
 garanti.
 3 Le rejet d’une demande fait l’objet d’une décision.
-
 4 Lorsqu'une indemnité ou une aide financière fait l'objet d'un contrat de droit public, il est adopté par le Conseil d'Etat et annexé au projet de loi soumis au Grand Conseil. L'adoption de
 la loi par le Grand Conseil porte ratification du contrat de droit public.(1)
+
 Art. 12 Forme de la demande
 1 Les indemnités et les aides financières ne sont octroyées que sur requête écrite formée auprès du département concerné.
 2 La requête doit être dûment motivée et accompagnée des pièces justificatives nécessaires.
 3 Le requérant, au moment du dépôt de la demande, puis, pour chaque exercice annuel écoulé, doit présenter ou tenir à disposition, notamment : (1)
-a) son dernier budget et les comptes révisés, établis conformément aux dispositions de la loi sur la gestion administrative et financière de l'Etat de Genève, du 7 octobre 1993, en
-particulier aux normes comptables visées à son article 1. Les entités dont le volume des comptes ne justifie pas la soumission aux normes IPSAS, mais dont la subvention
-annuelle est supérieure à 200 000 F, présentent leurs comptes conformément aux normes Swiss GAAP RPC. Dans les autres cas, le Conseil d'Etat fixe les modalités de
-présentation des états financiers;(1)
+a) son dernier budget et les comptes révisés, établis conformément aux dispositions de la loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013. Les entités
+dont le volume des comptes ne justifie pas la soumission aux normes IPSAS, mais dont la subvention annuelle est supérieure à 200 000 F, présentent leurs comptes
+conformément aux normes Swiss GAAP RPC. Dans les autres cas, le Conseil d'Etat peut fixer le référentiel comptable applicable, en application de la loi sur la gestion
+administrative et financière de l'Etat, du 4 octobre 2013, et de ses dispositions d'application;(6)
 b) un document énumérant toutes les indemnités et les aides financières qu’il perçoit;
 c) son organigramme, son système salarial et ses conditions de travail;
 d) tous autres renseignements requis par l’autorité compétente.
@@ -183,8 +181,8 @@ peut être augmenté, diminué ou supprimé, à l’occasion du vote du budget a
 4 En dérogation à la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993 et, à toute autre loi, notamment la loi annuelle ouvrant au Conseil d’Etat divers
 crédits supplémentaires et complémentaires, aucun dépassement de crédit, par rapport aux montants votés lors du vote du budget annuel, ne peut être autorisé en matière d’aides
 financières.
-
 Art. 26 Naissance et exigibilité de la créance
+
 1 La créance d’un bénéficiaire d’une indemnité ou d’une aide financière naît lorsque :
 a) une loi fondant l’octroi d’une indemnité ou d’une aide financière, et répondant aux exigences de la présente loi, a été votée par le Grand Conseil et est entrée en vigueur et
 que,
@@ -257,12 +255,14 @@ Entrée en vigueur
 18.09.2008
 05.12.2008
 02.07.2010
+04.10.2013
 
 15.01.2008
 08.04.2008
 01.01.2009
 10.02.2009
 31.08.2010
+01.01.2014
 
 Modifications :
 1. n.t. : 11/4, 12/3 phr. 1, 12/3a, 34/2
@@ -270,3 +270,4 @@ Modifications :
 3. n.t. : chap. IX; a. : 33
 4. n.t. : 34/2
 5. n. : 6/3; n.t. : 6/2
+6. n.t. : 12/3a; a. : 3
