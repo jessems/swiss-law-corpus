@@ -1,21 +1,21 @@
 ---
 jurisdiction: "SZ"
 number: "144.210"
-title: "Verordnung über die Finanzkontrolle"
+title: "Gesetz über die Finanzkontrolle"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/86141/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/86144/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17522"
 format: "pdf-layout"
 ---
 
-# Verordnung über die Finanzkontrolle[^1]
+# Gesetz über die Finanzkontrolle (FKG)[^1]
 
 (Vom 25. April 2012)
 
 Der Kantonsrat des Kantons Schwyz,
 
-gestützt auf § 40 der Kantonsverfassung,[^2] nach Einsicht in Bericht und Vorlage des Regierungsrates,
+gestützt auf § 80 der Kantonsverfassung,[^2] nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
 
@@ -163,16 +163,17 @@ Gliederungstitel VI. Finanzkontrolle und §§ 32–37 werden aufgehoben.
 
 § 13 Abs. 2 und 3 werden aufgehoben, bisheriger Abs. 4 wird zu Abs. 2.
 
-###### § 15 Referendum, Vollzug, Inkrafttreten
+###### § 15[^5] Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung unterstellt.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^5]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^6]
 
-[^1]: GS 23-34.
-[^2]: SRSZ 100.000.
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 23-34 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^2]: SRSZ 100.100.
 [^3]: GS 17-599; SRSZ 144.110.
 [^4]: GS 19-384; SRSZ 143.210.
-[^5]: 1. Juli 2012 (Abl 2012 1539).
+[^5]: Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
+[^6]: 1. Juli 2012 (Abl 2012 1539); Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
