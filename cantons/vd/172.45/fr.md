@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.45"
 title: "LOI sur la prévoyance professionnelle de certaines catégories de personnel"
 lang: "fr"
-version: "2007-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a65ab109-c9c7-4db9-bbf0-f1da840cd3f2/html"
+version: "2014-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/d36ba6cb-942a-4f88-8037-8e6ab437c11e/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18470"
 format: "portal-html"
 ---
@@ -31,21 +31,11 @@ décrète
 
 # Chapitre I Personnel âgé de moins de 20 ans[^4]
 
-###### Art. 1[^5]
+###### Art. 1 …[^5]
 
-<sup>1</sup> Pour autant que la loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité le prévoie, les salariés de l'Etat âgés de moins de 20 ans sont assurés par la Caisse de pensions de l'Etat de Vaud pour les risques de décès et d'invalidité, dès le 1er janvier qui suit la date à laquelle ils ont eu 17 ans et jusqu'à l'âge de 20 ans révolus (art. 7 LCP).
+###### Art. 2 …[^6]
 
-<sup>2</sup> Pour les médecins assistants et les bûcherons-tâcherons, mentionnés aux chapitres suivants, l'assurance est prolongée jusqu'au 31 décembre qui suit la date à laquelle ils ont eu 24 ans.
-
-###### Art. 2[^6]
-
-<sup>1</sup> La Caisse de pensions de l'Etat de Vaud leur garantit le versement des prestations minimales obligatoires selon la loi fédérale.
-
-###### Art. 3[^7]
-
-<sup>1</sup> Aucune cotisation n'est prélevée.
-
-<sup>2</sup> L'Etat rembourse annuellement à la Caisse les versements qu'elle a effectués.
+###### Art. 3 …[^7]
 
 # Chapitre II Médecins assistants
 
