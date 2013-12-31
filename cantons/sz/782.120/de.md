@@ -1,35 +1,31 @@
 ---
 jurisdiction: "SZ"
 number: "782.120"
-title: "Verordnung über die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege"
+title: "Gesetz über die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/83632/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83637/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16934"
 format: "pdf-layout"
 ---
 
-# Verordnung über die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege[^1]
+# Gesetz über die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege[^1]
 
 (Vom 9. September 1976)
 
-Der Kantonsrat des Kantons Schwyz,
+Der Kantonsrat des Kantons Schwyz, beschliesst:
 
-gestützt auf § 40 Buchstabe e der Kantonsverfassung,[^2]
+###### § 1[^2] Zweck
 
-beschliesst:
-
-###### § 1[^3] Zweck
-
-<sup>1</sup> Diese Verordnung regelt den Fahrzeugverkehr ausserhalb öffentlicher Strassen im Interesse des Natur- und Landschaftsschutzes, der Forst-, Land- und Alpwirtschaft, des Umweltschutzes, des Jagdwesens und des geordneten Motorsportes.
+<sup>1</sup> Dieses Gesetz regelt den Fahrzeugverkehr ausserhalb öffentlicher Strassen im Interesse des Natur- und Landschaftsschutzes, der Forst-, Land- und Alpwirtschaft, des Umweltschutzes, des Jagdwesens und des geordneten Motorsportes.
 
 <sup>2</sup> Die Verwendung von Motorfahrzeugen im Wald und auf Waldstrassen wird in der Waldgesetzgebung geregelt.
 
 ###### § 2 Geltungsbereich
 
-Die Verordnung gilt für alle Motorfahrzeuge im Sinne von Art. 7 des Bundesgesetzes über den Strassenverkehr, vom 19. Dezember 1958, ferner auch für Motorfahrräder und gleichgestellte Motorfahrzeuge, für Motorschlitten, Raupenfahrzeuge, Luftkissenfahrzeuge und andere geländegängige Fahrzeuge.
+Das Gesetz gilt für alle Motorfahrzeuge im Sinne von Art. 7 des Bundesgesetzes über den Strassenverkehr, vom 19. Dezember 1958, ferner auch für Motorfahrräder und gleichgestellte Motorfahrzeuge, für Motorschlitten, Raupenfahrzeuge, Luftkissenfahrzeuge und andere geländegängige Fahrzeuge.
 
-###### § 3[^4] Verwendungsverbot
+###### § 3[^3] Verwendungsverbot
 
 Die Verwendung von Motorfahrzeugen ist unter Vorbehalt der §§ 4 und 5 verboten:
 
@@ -51,9 +47,9 @@ Vom Verbot des § 3 sind ausgenommen:
 - b) der Motorfahrzeugverkehr der Berechtigten, ausgenommen mit Raupenfahrzeugen, auf privaten Strassen, Wegen und Plätzen, die für den Verkehr mit Motorfahrzeugen bestimmt oder geeignet sind;
 - c) der Einsatz von Motorfahrzeugen auf bewilligten Trainingspisten.
 
-###### § 5 Ausnahmen mit Bewilligung
+###### § 5[^4] Ausnahmen mit Bewilligung
 
-<sup>1</sup> Für den Unterhalt von Strassen- und Materialtransportanlagen oder den Zubringerdienst zu abgelegenen Gebäuden mit Raupenfahrzeugen bewilligt das Polizeidepartement Ausnahmen vom Verbot nach § 3.
+<sup>1</sup> Für den Unterhalt von Strassen- und Materialtransportanlagen oder den Zubringerdienst zu abgelegenen Gebäuden mit Raupenfahrzeugen bewilligt das zuständige Departement Ausnahmen vom Verbot nach § 3.
 
 <sup>2</sup> Für motorsportliche Übungen und Wettkämpfe erteilt das Departement Ausnahmebewilligungen, sofern die Eigentümer der befahrenen Grundstücke ihre Zustimmung geben und die Voraussetzungen gemäss § 1 erfüllt sind.
 
@@ -65,31 +61,34 @@ Vom Verbot des § 3 sind ausgenommen:
 
 <sup>6</sup> Bei Missbrauch kann die Bewilligung entzogen werden.
 
-###### § 6 Rechtsmittel
+###### § 6[^5] Rechtsmittel
 
-Die Verfügungen des Polizeidepartementes können nach Massgabe der Gesetzgebung über die Verwaltungsrechtspflege durch Beschwerde an den Regierungsrat weitergezogen werden.
+Die Verfügungen des zuständigen Departements können gemäss Verwaltungsrechtspflegegesetz durch Beschwerde an den Regierungsrat weitergezogen werden.
 
-###### § 7 Strafbestimmung
+###### § 7[^6] Strafbestimmung
 
-<sup>1</sup> Widerhandlungen gegen Bestimmungen dieser Verordnung werden mit Busse von Fr. 50.- bis Fr. 1000.- oder mit Haft bestraft.
+<sup>1</sup> Widerhandlungen gegen Bestimmungen dieses Gesetzes werden mit Busse von Fr. 50.- bis Fr. 1 000.- bestraft.
 
 <sup>2</sup> Bundesrechtliche Strafbestimmungen bleiben vorbehalten.
 
 ###### § 8 Schlussbestimmung
 
-Mit Inkrafttreten dieser Verordnung wird die Verordnung über die Verwendung von Raupenfahrzeugen, vom 26. Oktober 1972,[^5] aufgehoben.
+Mit Inkrafttreten dieses Erlasses wird die Verordnung über die Verwendung von Raupenfahrzeugen vom 26. Oktober 1972[^7] aufgehoben.
 
-###### § 9 Veröffentlichung
+###### § 9[^8] Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung unterstellt.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten[^6] in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt.
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^9]
 
-[^1]: GS 16-785 und Änderungen vom 21. Oktober 1998 (Abl 1998 1498).
-[^2]: GS 3-161.
-[^3]: Abs. 2 neu eingefügt am 21. Oktober 1998; in Kraft getreten am 1. Januar 1999 (Abl 1999 8).
-[^4]: Bst. b in der Fassung vom 21. Oktober 1998.
-[^5]: GS 16-181.
-[^6]: Am 1. Dezember 1976 in Kraft getreten (GS 16-786).
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 16-785 mit Änderungen vom 21. Oktober 1998 (Abl 1998 1498) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^2]: Abs. 2 neu eingefügt am 21. Oktober 1998; in Kraft getreten am 1. Januar 1999 (Abl 1999 8).
+[^3]: Bst. b in der Fassung vom 21. Oktober 1998.
+[^4]: Abs. 1 in der Fassung vom 17. Dezember 2013.
+[^5]: Fassung vom 17. Dezember 2013.
+[^6]: Abs. 1 in der Fassung vom 17. Dezember 2013.
+[^7]: GS 16-181.
+[^8]: Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
+[^9]: Am 1. Dezember 1976 in Kraft getreten (GS 16-786); Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
