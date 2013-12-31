@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "121.111"
 title: "Verordnung über das Einbürgerungsverfahren"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/129534/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/129542/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23049"
 format: "pdf"
 ---
@@ -253,8 +253,8 @@ Bescheinigung über die Bezahlung der Steuern, [Fassung vom 12. 8. 2009]
 
 g
 
-Bestätigung über den Besuch des Einbürgerungskurses gemäss Artikel 11a, [Eingefügt am 12. 8.
-2009]
+Bestätigung über den erfolgreichen Abschluss des Einbürgerungstests gemäss Artikel 11a,
+[Fassung vom 15. 8. 2012]
 
 h
 
@@ -269,66 +269,75 @@ Gesuchseinreichung bei der Gemeinde sind der Nachweis über den Wohnsitz sowie e
 alle bisherigen Wohn- und Schulorte einzureichen. Vorbehalten bleiben Artikel 11a und 11b. [Fassung vom
 12. 8. 2009]
 
-Art. 11a [Eingefügt am 12. 8. 2009]
-Einbürgerungskurs
+Art. 11a [Fassung vom 15. 8. 2012]
+Einbürgerungstest
 1 Ausländerinnen und Ausländer haben im Rahmen des Einbürgerungsverfahrens bei der Gemeinde
 
-einen von der Gemeinde organisierten Einbürgerungskurs zu besuchen. Die Kurse beinhalten folgende
-Themen:
+einen von dieser Gemeinde organisierten Einbürgerungstest zu absolvieren.
+2 Der Test hat folgende Themen:
+
 a
 
-Aufbau und Organisation des demokratischen Staatswesens,
+Geografie, Geschichte, Sprachen, Religionen und Feiertage der Schweiz und des Kantons Bern,
 
 b
 
-Lebensbedingungen, Arbeiten und Bildung in der Schweiz,
+Demokratie, Föderalismus sowie Rechte und Pflichten der Bürgerinnen und Bürger,
 
 c
 
-Recht im Alltag.
+Soziale Sicherheit, Gesundheit, Arbeit und Bildung.
 
-2 Die Kursdauer darf drei Monate nicht überschreiten und hat sich im Rahmen von 12 bis 18 Lektionen zu
+3 Die Rahmenbedingungen für den Test, den Testrhythmus, die Lernziele und die Lerninhalte werden in
 
-45 Minuten zu bewegen.
-3 Bereits besuchte gleichwertige Kurse sind durch die Gemeinden anzuerkennen.
-4 Die Gemeinden können die Kurse zusammen mit anderen Gemeinden durchführen oder die
+der Wegleitung Einbürgerungsverfahren des Zivilstands- und Bürgerrechtsdienstes des Kantons Bern
+näher geregelt.
+4 Der Einbürgerungstest ist schriftlich und in der Amtssprache des jeweiligen Verwaltungskreises zu
 
-Durchführung an öffentliche oder private Anbieter delegieren.
-5 Über den Besuch wird eine Bestätigung ausgestellt.
-6 Die Kurskosten gehen vollumfänglich zulasten der Kursteilnehmerinnen und Kursteilnehmer.
-7 Vom Einbürgerungskurs befreit sind:
+absolvieren. Er dauert 90 Minuten.
+5 Vom Einbürgerungstest befreit sind Kinder, die zum Zeitpunkt der Gesuchseinreichung unter 16 Jahre
 
-a
+alt sind.
+6 Bei Personen, die geistig behindert sind oder nicht lesen oder schreiben können, ist das Vorgehen von
 
-Kinder, die zum Zeitpunkt der Gesuchseinreichung unter 16 Jahre alt sind,
+Fall zu Fall durch die Gemeinde festzulegen.
+Art. 11b [Fassung vom 15. 8. 2012]
+Bei Bestehen des Einbürgerungstests
+1 Über den erfolgreichen Abschluss des Einbürgerungstests wird eine Bestätigung ausgestellt. Der Test
 
-b
-
-Personen, die in der Schweiz während mindestens dreier Jahre ohne Unterbruch eine
-Volksschule besucht oder einen Bildungsgang der Sekundarstufe II oder der Tertiärstufe
-absolviert haben.
-
-8 Bei Personen, die geistig behindert sind oder nicht lesen oder schreiben können, ist das Vorgehen von
-
-Fall zu Fall festzulegen.
-9 Der Nachweis des Besuches eines Einbürgerungskurses befreit die Gemeinden nicht von der
+gilt als bestanden, wenn 60% oder mehr der Fragen korrekt beantwortet sind. Die Bestätigung hat eine
+Gültigkeit von zwei Jahren.
+2 Der Nachweis des erfolgreich absolvierten Einbürgerungstests befreit die Gemeinden nicht von der
 
 Überprüfung der Eignung gemäss Artikel 14 Buchstaben a und b des Bundesgesetzes vom 29. September
 1952 über Erwerb und Verlust des Schweizer Bürgerrechts (Bürgerrechtsgesetz, BüG) [SR 141.0].
-Art. 11b [Eingefügt am 12. 8. 2009]
+Art. 11c [Eingefügt am 15. 8. 2012]
+Bei Nichtbestehen des Einbürgerungstests
+Wird der Einbürgerungstest beim ersten Mal nicht bestanden, muss die Gesuchstellerin oder der
+Gesuchsteller einen von der Einbürgerungsgemeinde bestimmten Einbürgerungskurs besuchen. Die
+Kursdauer hat sich im Rahmen von 12 bis 18 Lektionen zu 45 Minuten zu bewegen.
+Art. 11d [Eingefügt am 15. 8. 2012]
+Durchführung der Einbürgerungstests und -kurse
+
+1 Die Gemeinden sorgen für die Durchführung der Einbürgerungstests und Einbürgerungskurse. Sie
+
+können die Kurse und Prüfungen zusammen mit anderen Gemeinden durchführen oder an öffentliche oder
+private Anbieter delegieren.
+2 Die Test- und Kurskosten gehen vollumfänglich zulasten der Gesuchstellerinnen oder der Gesuchsteller.
+
+Art. 11e [Eingefügt am 15. 8. 2012]
 Verständigungsfähigkeit
 1 Die Verständigungsfähigkeit in der Amtssprache des jeweiligen Verwaltungskreises wird angenommen,
 
 wenn die Gesuchstellerin oder der Gesuchsteller genügende Sprachkenntnisse zur Verständigung mit
-Behörden, Mitbürgerinnen und Mitbürgern besitzen.
+Behörden, Mitbürgerinnen und Mitbürgern besitzt.
 2 Die Verständigungsfähigkeit wird im Rahmen des Einbürgerungsverfahrens mit einer individuellen
 
 Sprachstandanalyse von einer bis zwei Lektionen zu 45 Minuten durch die Gemeinde überprüft. Die
-Sprachstandanalyse besteht aus einem mündlichen und schriftlichen Teil.
-
+Sprachstandanalyse besteht aus einem mündlichen und einem schriftlichen Teil.
 3 Die Gemeinden können die Sprachstandanalyse zusammen mit anderen Gemeinden durchführen oder
 
-die Durchführung an öffentliche oder private Anbieter delegieren.
+die Durchführung an öffentliche oder private Anbieterinnen und Anbieter übertragen.
 4 Über die absolvierte Sprachstandanalyse wird eine Bestätigung ausgestellt, die über die
 
 Verständigungsfähigkeit der Gesuchstellerin oder des Gesuchstellers im mündlichen und schriftlichen
@@ -454,13 +463,14 @@ der Einbürgerungsgemeinde,
 
 b
 
-dem für die Beurkundung der Einbürgerung zuständigen Zivilsandsamt.
+dem für die Beurkundung der Einbürgerung zuständigen Zivilstandsamt.
 
 2 Die eingereichten Urkunden über den Personenstand werden vom Zivilstandsamt als Beleg zur
 
 Beurkundung der Einbürgerung aufbewahrt. Das Gesuch wird mit allen anderen Unterlagen der Gemeinde
 zurückgesandt, bei der es eingereicht worden war.
 Art. 18
+
 Einbürgerungsurkunde
 Die Gemeinde fertigt die Einbürgerungsurkunde aus und überreicht sie gestützt auf die Mitteilung nach
 Artikel 17 Absatz 1 Buchstabe a.
@@ -475,7 +485,6 @@ innert eines Jahres zu vernichten. Vorbehalten bleiben besondere Aufbewahrungsvo
 Vorschriften über die öffentlichen Archive.
 5. Schlussbestimmungen
 Art. 20
-
 Änderung eines Erlasses
 Der Anhang VA der Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung
 (Gebührenverordnung, GebV [BSG 154.21]) wird wie folgt geändert:
@@ -502,4 +511,12 @@ werden nach bisherigem Recht beurteilt.
 2. Die durch Gesuche gemäss Ziffer 1 eingeleiteten Verfahren sind durch die Gemeindebehörde
 binnen zwei Jahren nach Inkrafttreten dieser Änderung abzuschliessen.
 24.10.2012 V
-über den Kindes- und Erwachsenenschutz , BAG 12–97 (Art. 15), in Kraft am 1. 1. 2013
+über den Kindes- und Erwachsenenschutz, BAG 12–97 (Art. 15), in Kraft am 1. 1. 2013
+15.8.2012 V
+BAG 12–63, in Kraft am 1. 1. 2014
+Übergangsbestimmungen
+1. Gesuche, die bei der Gemeinde vor dem Inkrafttreten dieser Änderung eingereicht worden sind,
+werden nach bisherigem Recht beurteilt.
+
+2. Die durch Gesuche gemäss Ziffer 1 eingeleiteten Verfahren sind durch die Gemeindebehörde
+binnen zwei Jahren nach Inkrafttreten dieser Änderung abzuschliessen.

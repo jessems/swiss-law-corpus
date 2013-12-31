@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "121.111"
 title: "Verordnung über das Einbürgerungsverfahren"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/129534/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/129542/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23049"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 1er mars 2006
 
 Ordonnance
-sur la procédure de naturalisation et d’admission au droit de cité
+sur la procédure de naturalisation et d'admission au droit de cité
 (Ordonnance sur la naturalisation, ONat)
 Le Conseil-exécutif du canton de Berne,
 vu les articles 13, 14, alinéa 7 et 15, alinéa 3 de la loi du 9 septembre 1996 sur le droit de cité cantonal et
@@ -191,9 +191,9 @@ de cité de la commune municipale correspondante.
 3. Naturalisation des ressortissants et ressortissantes étrangers
 Art. 11
 Constitution du dossier
-1 Tout ressortissant étranger qui n’est pas encore enregistré dans les registres suisses doit faire
+1 Tout ressortissant étranger qui n'est pas encore enregistré dans les registres suisses doit faire
 
-enregistrer les données d’état civil le concernant auprès de l’office de l’état civil compétent avant de
+enregistrer les données d'état civil le concernant auprès de l'office de l'état civil compétent avant de
 présenter une demande de naturalisation. Il fournira
 a
 
@@ -214,146 +214,155 @@ un acte attestant de sa nationalité ou de son statut de réfugié,
 
 e
 
-une déclaration de données d’état civil non litigieuses, lorsque les données ne peuvent
+une déclaration de données d'état civil non litigieuses, lorsque les données ne peuvent
 exceptionnellement être attestées.
 
 2 La demande présentée aux autorités communales sera accompagnée
 
 a
 
-d’un document de l’office de l’état civil compétent fournissant des renseignements sur l’état civil
+d'un document de l'office de l'état civil compétent fournissant des renseignements sur l'état civil
 du requérant ou de la requérante,
 
 b
 
-d’attestations de résidence pour la durée prescrite légalement,
+d'attestations de résidence pour la durée prescrite légalement,
 
 c
 
-d’un relevé des lieux de résidence connus, des écoles fréquentées et des emplois occupés
+d'un relevé des lieux de résidence connus, des écoles fréquentées et des emplois occupés
 jusqu'alors,
 
 d
 
-d’un extrait du casier judiciaire central,
+d'un extrait du casier judiciaire central,
 
 e
 
-d’un extrait du registre des poursuites et des faillites concernant les procédures en cours et les
+d'un extrait du registre des poursuites et des faillites concernant les procédures en cours et les
 actes de défaut de biens délivrés dans les cinq dernières années,
 
 f
 
-d’une attestation de paiement des impôts, [Teneur du 12. 8. 2009]
+d'une attestation de paiement des impôts, [Teneur du 12. 8. 2009]
 
 g
 
-d’une attestation de participation au cours de naturalisation au sens de l’article 11a, [Introduite le
-12. 8. 2009]
+d'une attestation de réussite du test de naturalisation visé à l'article 11a, [Teneur du 15. 8. 2012]
 
 h
 
-d’une attestation de capacité de communication dans la langue officielle de l’arrondissement
-administratif concerné, conformément à l’article 11b. [Introduite le 12. 8. 2009]
+d'une attestation de capacité de communication dans la langue officielle de l'arrondissement
+administratif concerné, conformément à l'article 11b. [Introduite le 12. 8. 2009]
 
 3 Seuls un acte de naissance faisant apparaître la filiation, un acte attestant du nom actuel et de la
 
-nationalité sont nécessaires pour les enfants mineurs compris dans la demande d’un de leurs parents. La
-demande présentée aux autorités communales sera accompagnée d’une attestation de résidence et d’un
-relevé des lieux de résidence passés et des écoles fréquentées jusqu’alors. Les articles 11a et 11b sont
+nationalité sont nécessaires pour les enfants mineurs compris dans la demande d'un de leurs parents. La
+demande présentée aux autorités communales sera accompagnée d'une attestation de résidence et d'un
+relevé des lieux de résidence passés et des écoles fréquentées jusqu'alors. Les articles 11a et 11b sont
 réservés. [Teneur du 12. 8. 2009]
-Art. 11a [Introduit le 12. 8. 2009]
-Cours de naturalisation
-1 Dans le cadre de la procédure de naturalisation, les personnes étrangères doivent suivre un cours de
+Art. 11a [Teneur du 15. 8. 2012]
+Test de naturalisation
+1 Dans le cadre de la procédure de naturalisation, les personnes étrangères doivent passer un test de
 
-naturalisation organisé par la commune. Les cours traitent des thèmes suivants:
+naturalisation organisé par la commune.
+2 Le test porte sur les thèmes suivants:
+
 a
 
-structure et organisation de l’Etat démocratique,
+géographie, histoire, langues, religions et jours fériés de la Suisse et du canton de Berne,
 
 b
 
-conditions de vie, travail et formation en Suisse,
+démocratie, fédéralisme, droits et devoirs des citoyens et des citoyennes,
 
 c
 
-droit au quotidien.
+sécurité sociale, santé, travail et formation.
 
-2 Le cours ne doit pas durer plus de trois mois et doit compter douze à dix-huit leçons de 45 minutes.
-3 Les communes doivent reconnaître les cours équivalents déjà suivis.
-4 Les communes peuvent organiser les cours avec d’autres communes ou déléguer cette tâche à des
+3 Les conditions générales applicables au test, à sa périodicité, aux objectifs d'apprentissage et au
 
-prestataires publics ou privés.
-5 Une attestation de participation est délivrée.
-6 Les coûts du cours sont intégralement pris en charge par les participants.
-7 Sont dispensés du cours de naturalisation
+contenu abordé sont réglées en détail dans le guide sur la procédure de naturalisation publié par le
+Service de l'état civil et des naturalisations du canton de Berne.
+4 Le test de naturalisation se fait par écrit dans la langue de l'arrondissement administratif concerné. Sa
 
-a
+durée est de 90 minutes.
+5 Les enfants âgés de moins de 16 ans au moment du dépôt de la demande sont dispensés du test de
 
-les enfants âgés de moins de seize ans au moment du dépôt de la demande,
-
-b
-
-les personnes ayant fréquenté l’école obligatoire en Suisse pendant au moins trois ans sans
-interruption ou achevé une formation du degré secondaire II ou du degré tertiaire.
-
-8 La procédure à suivre concernant les personnes présentant un handicap mental ou ne sachant pas lire
-
-ou écrire doit être réglée au cas par cas.
-9 La preuve de participation à un cours de naturalisation ne dispense pas les communes de l’examen
-
-d’aptitude prévu à l’article 14, lettres a et b de la loi fédérale du 29 septembre 1952 sur l’acquisition et la
-perte de la nationalité suisse (loi sur la nationalité, LN) [RS 141.0].
-Art. 11b [Introduit le 12. 8. 2009]
-Capacité de communication
-1 La capacité de communication dans la langue officielle de l’arrondissement administratif concerné est
-
-reconnue lorsque le requérant ou la requérante dispose de connaissances linguistiques suffisantes pour
-communiquer avec les autorités ainsi qu’avec les concitoyens et concitoyennes.
-2 La commune contrôle, dans le cadre de la procédure de naturalisation, la capacité de communication
-
-par un examen individuel des connaissances linguistiques d’une ou deux leçons de 45 minutes. L’examen
-des connaissances linguistiques comporte une partie écrite et une partie orale.
-3 Les communes peuvent organiser l'examen des connaissances linguistiques avec d’autres communes
-
-ou déléguer cette tâche à des prestataires publics ou privés.
-4 Une attestation relative à l'examen des connaissances linguistiques est délivrée. Elle contient des
-
-informations sur la capacité de communication à l’écrit ainsi qu’à l’oral de la personne qui demande la
 naturalisation.
+6 La procédure à suivre concernant les personnes présentant un handicap mental ou ne sachant pas lire
 
-5 Si les exigences linguistiques requises à l’alinéa 1 ne sont pas remplies, la personne candidate est
+ou écrire est réglée au cas par cas par la commune.
+Art. 11b [Teneur du 15. 8. 2012]
+Réussite du test
+1 Le test est considéré comme réussi lorsqu'au moins 60 pour cent des questions ont reçu une réponse
 
-invitée à suivre un cours de langue.
-6 Les coûts de l’examen des connaissances linguistiques et des cours de langue sont intégralement pris
+correcte. Une attestation de réussite, valable deux ans, est alors délivrée.
+2 L'attestation de réussite ne dispense pas les communes de procéder à l'examen d'aptitude visé à
 
-en charge par la personne qui demande la naturalisation.
-7 Sont dispensés de l’examen des connaissances linguistiques
+l'article 14, lettres a et b de la loi fédérale du 29 septembre 1952 sur l'acquisition et la perte de la
+nationalité suisse (loi sur la nationalité, LN) [RS 141.0].
+Art. 11c [Introduit le 15. 8. 2012]
+Echec
+Le requérant ou la requérante qui ne réussit pas le test à sa première tentative doit suivre un cours de
+naturalisation organisé par la commune. Le cours compte douze à 18 leçons de 45 minutes.
+Art. 11d [Introduit le 15. 8. 2012]
+Organisation du test et du cours
+1 Les communes sont responsables de l'organisation du test et du cours de naturalisation. Elles peuvent
+
+s'associer entre elles pour les organiser ou déléguer cette tâche à des prestataires publics ou privés.
+2 Les coûts du test et du cours sont intégralement pris en charge par les requérants et requérantes.
+
+Art. 11e [Introduit le 15. 8. 2012]
+
+Capacité de compréhension
+1 La capacité de compréhension de la langue officielle de l'arrondissement concerné est reconnue lorsque
+
+le requérant ou la requérante dispose de connaissances linguistiques suffisantes pour communiquer avec
+les autorités ainsi qu'avec les concitoyens et concitoyennes.
+2 Dans le cadre de la procédure de naturalisation, les communes contrôlent la capacité de communication
+
+par un examen individuel des connaissances linguistiques d'une ou deux leçons de 45 minutes. L'examen
+des connaissances linguistiques comporte une partie écrite et une partie orale.
+3 Les communes peuvent s'associer entre elles pour l'organisation de l'examen des connaissances
+
+linguistiques ou déléguer cette tâche à des prestataires publics ou privés.
+4 En cas de réussite de l'examen des connaissances linguistiques, une attestation est délivrée. Elle
+
+contient des informations sur la capacité de communication à l'écrit ainsi qu'à l'oral du requérant ou de la
+requérante.
+5 Si les exigences requises à l'alinéa 1 ne sont pas remplies, le requérant ou la requérante est invitée à
+
+suivre un cours de langue.
+6 Les coûts de l'examen des connaissances linguistiques et des cours de langue sont intégralement pris
+
+en charge par le requérant ou la requérante.
+7 Sont dispensés de l'examen des connaissances linguistiques
 
 a
 
-les personnes candidates dont la langue maternelle est la langue officielle de l’arrondissement
-administratif concerné,
+les requérants et requérantes dont la langue maternelle est une langue officielle de
+l'arrondissement administratif concerné;
 
 b
 
-les enfants âgés de moins de seize ans au moment du dépôt de la demande,
+les enfants âgés de moins de 16 ans au moment du dépôt de la demande;
 
 c
 
-les personnes ayant fréquenté l’école obligatoire en Suisse pendant au moins trois ans sans
-interruption ou achevé une formation du degré secondaire II ou du degré tertiaire,
+les personnes ayant fréquenté l'école obligatoire en Suisse pendant au moins trois ans sans
+interruption ou achevé une formation du degré secondaire II ou du degré tertiaire;
 
 d
 
 les personnes ayant réussi un examen linguistique de niveau A2 dans la langue officielle de
-l’arrondissement administratif concerné, conformément au cadre européen commun de référence
-pour les langues défini par le Conseil de l’Europe.
+l'arrondissement administratif concerné, conformément au cadre européen commun de référence
+pour les langues défini par le Conseil de l'Europe.
 
 8 La procédure à suivre concernant les personnes présentant un handicap mental, ne sachant pas lire ou
 
-écrire ou ne remplissant pas les exigences linguistiques après avoir suivi un cours de langue doit être
-réglée au cas par cas.
+écrire ou ne remplissant pas les exigences linguistiques après avoir suivi un cours de langue est réglée au
+cas par cas.
 Art. 12
 Recevabilité
 1 Une demande de naturalisation est recevable lorsqu’il s’avère que la compétence à raison du lieu est
@@ -386,16 +395,17 @@ d
 
 ne compromet pas la sûreté intérieure ou extérieure de la Suisse.
 
-2 L’enquête concerne également tous les enfants mineurs compris dans la demande d’un de leurs
+2 L'enquête concerne également tous les enfants mineurs compris dans la demande d'un de leurs
 
-parents. Un rapport séparé les concernant est établi conformément à l’article 3 s’ils ont déjà atteint l’âge
-de 16 ans révolus ou s’ils vont probablement l’atteindre au cours de la procédure.
-3 Le service communal compétent se base sur l’enquête effectuée pour soumettre au conseil communal
+parents. Un rapport séparé les concernant est établi conformément à l'article 3 s'ils ont déjà atteint l'âge de
+16 ans révolus ou s'ils vont probablement l'atteindre au cours de la procédure.
+3 Le service communal compétent se base sur l'enquête effectuée pour soumettre au conseil communal
 
-une proposition de promesse d’octroi du droit de cité communal.
-4 D’entente avec les personnes concernées, la demande peut être ajournée pendant deux ans au plus si
+une proposition de promesse d'octroi du droit de cité communal.
 
-les conditions d’admission au droit de cité ne sont pas encore intégralement remplies.
+4 D'entente avec les personnes concernées, la demande peut être ajournée pendant deux ans au plus si
+
+les conditions d'admission au droit de cité ne sont pas encore intégralement remplies.
 Art. 14
 Promesse d'admission au droit de cité communal
 1 L'organe communal compétent promet l’admission au droit de cité communal sous réserve de l’octroi du
@@ -408,7 +418,6 @@ dossier au Service de l’état civil et des naturalisations de l'Office de la p
 
 au requérant ou à la requérante, et le Service de l’état civil et des naturalisations de l’Office de la
 population et des migrations doit en être informé. En pareil cas, le requérant ou la requérante ne peut
-
 présenter une nouvelle demande de naturalisation que si la situation de fait ou de droit s’est modifiée.
 Art. 15
 Autorisation fédérale de naturalisation
@@ -463,12 +472,11 @@ l’échéance de ce délai, ils sont détruits dans l’année qui suit. Les pr
 ainsi que les dispositions régissant les archives publiques sont réservées.
 5. Dispositions finales
 Art. 20
-Modification d’un acte législatif
-L’annexe VA de l’ordonnance du 22 février 1995 fixant les émoluments de l’administration cantonale
+Modification d'un acte législatif
+L'annexe VA de l'ordonnance du 22 février 1995 fixant les émoluments de l'administration cantonale
 (ordonnance sur les émoluments, OEmo) [RSB 154.21] est modifiée comme suit:
 Art. 21
 Abrogation d’un acte législatif
-
 L’ordonnance du 22 janvier 1997 sur la procédure de naturalisation et d’admission au droit de cité
 (ordonnance sur la naturalisation, ONat; RSB 121.111) est abrogée.
 Art. 22
@@ -481,11 +489,18 @@ le chancelier: Nuspliger
 Appendice
 1.3.2006 O
 ROB 06–36; en vigueur dès le 1. 6. 2006
-Modification
+Modifications
 12.8.2009 O
 ROB 09–92; en vigueur dès le 1. 1. 2010
 Dispositions transitoires
-1. Les demandes déposées auprès de la commune avant l’entrée en vigueur de la présente
-modification sont soumises à l’ancien droit.
+1. Les demandes déposées auprès de la commune avant l'entrée en vigueur de la présente
+modification sont soumises à l'ancien droit.
 2. Les autorités communales doivent clore les procédures engagées suite aux demandes déposées
-au sens du chiffre 1 deux ans au plus tard après l’entrée en vigueur de la présente modification.
+au sens du chiffre 1 deux ans au plus tard après l'entrée en vigueur de la présente modification.
+15.8.2012 O
+ROB 12–63; en vigueur dès le 1. 1. 2014
+Dispositions transitoires
+1. Les demandes déposées auprès d'une commune avant l'entrée en vigueur de la présente
+modification sont traitées selon l'ancien droit.
+2. Les autorités communales doivent clore les procédures ouvertes suite aux demandes visées au
+chiffre 1 dans un délai de deux ans dès l'entrée en vigueur de la présente modification.
