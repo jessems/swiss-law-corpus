@@ -1,113 +1,94 @@
 ---
 jurisdiction: "TG"
 number: "641.81"
-title: "Verordnung des Regierungsrates zum Gesetz über die Erbschafts- und Schenkungssteuer"
+title: "Erbschafts- und Schenkungssteuerverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/93210/de"
+version: "2014-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/641.81/versions/2191/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18550"
-format: "pdf"
+format: "lexwork"
 ---
 
 641.81
 
-Verordnung des Regierungsrates zum Gesetz über die
-Erbschafts- und Schenkungssteuer
-vom 4. Dezember 2012 (Stand 1. Januar 2013)
+Erbschafts- und Schenkungssteuerverordnung
 
-§ 1
-Weisungsbefugnis
-1 Die Steuerverwaltung kann den Notariaten Weisungen erteilen. Sie holt vorgängig
-die Stellungnahme des Grundbuch- und Notariatsinspektorats ein.
-§ 2
-Stiefkinder
-1 Stiefkinder stehen zum Ehepartner beziehungsweise zum eingetragenen Partner eines Elternteils nicht in einem zivilrechtlichen Kindsverhältnis.
-§ 3
-Pflegekinder
-1 Ein Pflegekindverhältnis gemäss § 7 Absatz 1bis des Gesetzes liegt vor, wenn es
-sich dabei um ein Familienpflegeverhältnis handelt, das nach den Bestimmungen der
-bundesrätlichen Verordnung über die Aufnahme von Kindern zur Pflege und zur
-Adoption1) begründet worden ist.
-2 Die siebenjährige Mindestdauer des Pflegeverhältnisses muss ununterbrochen angedauert haben.
-§ 4
-Beteiligungen an Finanzgesellschaften
-1 Bei Finanzgesellschaften im Sinn von § 16 Absatz 3 des Gesetzes handelt es sich
-um Kapitalgesellschaften, deren tatsächlicher Zweck darin besteht, Beteiligungen an
-anderen Kapitalgesellschaften als Kapitalanlagen zu halten oder Finanzierungsmittel
-zu beschaffen.
-2 Der Übergang von Anteilen an Finanzgesellschaften ist von der privilegierten Besteuerung ausgenommen.
-§ 5
-Inventaraufnahme
-1 Die Inventaraufnahme erfolgt im ordentlichen oder im vereinfachten Inventarver fahren.
+(ESchV)
 
-1)
+vom 04.12.2012 (Stand 01.01.2014)
 
-SR 211.222.338
+###### § 1 Weisungsbefugnis
 
-* Änderungstabelle am Schluss des Erlasses
+<sup>1</sup> Die Steuerverwaltung kann den Notariaten Weisungen erteilen. Sie holt vorgängig die Stellungnahme des Grundbuch- und Notariatsinspektorats ein.
 
-1
+###### § 2 Stiefkinder
 
-641.81
+<sup>1</sup> Stiefkinder stehen zum Ehepartner beziehungsweise zum eingetragenen Partner eines Elternteils nicht in einem zivilrechtlichen Kindsverhältnis.
 
-Erbschafts- und Schenkungssteuer - RRV
+<sup>2</sup> Bei Tod des leiblichen Elternteils bleibt die Stiefkindschaft zu dessen Ehepartner bestehen. \*
 
-Im Übrigen sind die Bestimmungen der Verordnung über die Errichtung des Nachlassinventars für die direkte Bundessteuer1) betreffend das Verfahren sinngemäss anwendbar, soweit diese Verordnung keine davon abweichende Regelung enthält.
-2
+###### § 3 Pflegekinder
 
-§ 6
-Ordentliches Inventarverfahren
-1 Das Notariat fordert die Erben oder deren Vertreterinnen oder Vertreter unter Fristansetzung und unter Hinweis auf die Straffolgen von § 211 des Gesetzes über die
-Staats- und Gemeindesteuern2) schriftlich auf, sämtliche für die Aufnahme des
-Nachlassinventars notwendigen Unterlagen einzureichen. Das Notariat prüft die eingegangenen Unterlagen und erstellt auf deren Grundlage ein Inventar.
-2 Das Notariat entscheidet, ob der Abschluss der Inventaraufnahme
-1.
-vor Ort mit persönlicher Anwesenheit der Kontaktperson;
-2.
-in den Räumlichkeiten des Notariats mit persönlicher Anwesenheit der Erben
-oder deren Vertretung oder
-3.
-auf schriftlichem Weg erfolgt.
-§ 7
-Vereinfachtes Inventarverfahren
-1 Die Inventaraufnahme kann im vereinfachten Inventarverfahren stattfinden, wenn
-1.
-keine Erbschaftssteuern zu veranlagen sind,
-2.
-sich im Nachlass keine Grundstücke im Sinn von Artikel 655 ZGB 3) befinden
-und
-3.
-das Wertschriftenvermögen nicht über Fr. 100 000.– liegt.
-2 Beim vereinfachten Inventarverfahren erfolgt die Inventaraufnahme auf schriftlichem Weg durch ein den Erben oder deren Vertreter zugestelltes Formular.
-3 Das Formular «Inventaranzeige vereinfachtes Verfahren» ist den Erben oder deren
-Vertretung zuzustellen. Darauf haben diese die Personalien der Erben, die Wertschriften per Todestag sowie allfällige übrige Vermögenswerte aufzuführen. Das
-Formular ist wahrheitsgemäss und vollständig auszufüllen und eigenhändig unterzeichnet an das Notariat zu retournieren.
-4 Das Notariat kann auch bei Erfüllen der in Absatz 1 genannten Voraussetzungen
-oder auf Antrag eines Erben die Inventaraufnahme im ordentlichen Inventarverfah ren durchführen.
-§ 8
-Datenaustausch
-1 Das Notariat übermittelt den Veranlagungsentwurf nach § 25 Absatz 1 des Gesetzes der Steuerverwaltung sowie die übrigen Akten in elektronischer Form.
-1)
-2)
-3)
+<sup>1</sup> Ein Pflegekindverhältnis gemäss § 7 Abs. 1<sup>bis</sup> des Gesetzes liegt vor, wenn es sich dabei um ein Familienpflegeverhältnis handelt, das nach den Bestimmungen der bundesrätlichen Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption[^1] begründet worden ist.
 
-2
+<sup>2</sup> Die siebenjährige Mindestdauer des Pflegeverhältnisses muss ununterbrochen angedauert haben.
 
-SR 642.113
-640.1
-SR 210
+###### § 4 Beteiligungen an Finanzgesellschaften
 
-Erbschafts- und Schenkungssteuer - RRV
+<sup>1</sup> Bei Finanzgesellschaften im Sinn von § 16 Abs. 3 des Gesetzes handelt es sich um Kapitalgesellschaften, deren tatsächlicher Zweck darin besteht, Beteiligungen an anderen Kapitalgesellschaften als Kapitalanlagen zu halten oder Finanzierungsmittel zu beschaffen.
 
-641.81
+<sup>2</sup> Der Übergang von Anteilen an Finanzgesellschaften ist von der privilegierten Besteuerung ausgenommen.
 
-Im Übrigen erfolgt der gegenseitige Informationsaustausch ebenfalls in elektronischer Form.
-2
+###### § 5 Inventaraufnahme
 
-§ 9
-Inkrafttreten
-1 Diese Verordnung sowie das Gesetz betreffend Änderung des Gesetzes über die
-Erbschafts- und Schenkungssteuer vom 9. Mai 2012 treten auf den 1. Januar 2013 in
-Kraft.
+<sup>1</sup> Die Inventaraufnahme erfolgt im ordentlichen oder im vereinfachten Inventarverfahren.
 
-3
+<sup>2</sup> Im Übrigen sind die Bestimmungen der Verordnung über die Errichtung des Nachlassinventars für die direkte Bundessteuer[^2] betreffend das Verfahren sinngemäss anwendbar, soweit diese Verordnung keine davon abweichende Regelung enthält.
+
+###### § 6 Ordentliches Inventarverfahren
+
+<sup>1</sup> Das Notariat fordert die Erben oder deren Vertreterinnen oder Vertreter unter Fristansetzung und unter Hinweis auf die Straffolgen von § 211 des Gesetzes über die Staats- und Gemeindesteuern[^3] schriftlich auf, sämtliche für die Aufnahme des Nachlassinventars notwendigen Unterlagen einzureichen. Das Notariat prüft die eingegangenen Unterlagen und erstellt auf deren Grundlage ein Inventar.
+
+<sup>2</sup> Das Notariat entscheidet, ob der Abschluss der Inventaraufnahme
+
+- 1. vor Ort mit persönlicher Anwesenheit der Kontaktperson;
+- 2. in den Räumlichkeiten des Notariats mit persönlicher Anwesenheit der Erben oder deren Vertretung oder
+- 3. auf schriftlichem Weg erfolgt.
+
+###### § 7 Vereinfachtes Inventarverfahren
+
+<sup>1</sup> Die Inventaraufnahme kann im vereinfachten Inventarverfahren stattfinden, wenn
+
+- 1. keine Erbschaftssteuern zu veranlagen sind,
+- 2. sich im Nachlass keine Grundstücke im Sinn von Art. 655 ZGB[^4] befinden und
+- 3. das Wertschriftenvermögen nicht über Fr. 100'000 liegt.
+
+<sup>2</sup> Beim vereinfachten Inventarverfahren erfolgt die Inventaraufnahme auf schriftlichem Weg durch ein den Erben oder deren Vertreter zugestelltes Formular.
+
+<sup>3</sup> Das Formular «Inventaranzeige vereinfachtes Verfahren» ist den Erben oder deren Vertretung zuzustellen. Darauf haben diese die Personalien der Erben, die Wertschriften per Todestag sowie allfällige übrige Vermögenswerte aufzuführen. Das Formular ist wahrheitsgemäss und vollständig auszufüllen und eigenhändig unterzeichnet an das Notariat zu retournieren.
+
+<sup>4</sup> Das Notariat kann auch bei Erfüllen der in Abs. 1 genannten Voraussetzungen oder auf Antrag eines Erben die Inventaraufnahme im ordentlichen Inventarverfahren durchführen.
+
+###### § 8 Datenaustausch
+
+<sup>1</sup> Das Notariat übermittelt den Veranlagungsentwurf nach § 25 Abs. 1 des Gesetzes der Steuerverwaltung sowie die übrigen Akten in elektronischer Form.
+
+<sup>2</sup> Im Übrigen erfolgt der gegenseitige Informationsaustausch ebenfalls in elektronischer Form.
+
+###### § 9 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung sowie das Gesetz betreffend Änderung des Gesetzes über die Erbschafts- und Schenkungssteuer vom 9. Mai 2012 treten auf den 1. Januar 2013 in Kraft.
+
+49/2012
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 04.12.2012 | 01.01.2013 | Erstfassung | 49/2012 |
+| § 2 Abs. 2 | 26.11.2013 | 01.01.2014 | eingefügt | 48/2013 |
+
+[^1]: SR 211.222.338
+[^2]: SR 642.113
+[^3]: RB 640.1
+[^4]: SR 210
