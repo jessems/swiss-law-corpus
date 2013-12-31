@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "126.1"
 title: "Gesetz über das Staatspersonal"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/79410/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/79412/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15992"
 format: "pdf"
 ---
 
 126.1
 Gesetz über das Staatspersonal
-Vom 27. September 1992 (Stand 1. August 2012)
+Vom 27. September 1992 (Stand 1. Januar 2014)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 86 und 98 der Kantonsverfassung vom 8. Juni 1986
@@ -282,9 +282,10 @@ sinngemäss.*
 Dienstverhältnisses*
 § 24* Freistellung
 1
-Die Anstellungsbehörde kann Angestellte jederzeit freistellen, wenn gewichtige öffentliche oder betriebliche Interessen oder eine Administrativuntersuchung dies erfordern.
+Die Anstellungsbehörde kann Angestellte jederzeit freistellen, wenn
+gewichtige öffentliche oder betriebliche Interessen oder eine Administrativuntersuchung dies erfordern.
 2
-Die Anstellungsbehörde entscheidet über die Weiterausrichtung, die Kürzung oder den Entzug der Besoldung. Bei einer Freistellung aus betrieblichen Gründen ist in jedem Fall die volle Besoldung auszurichten.
+Die Anstellungsbehörde entscheidet über die Weiterausrichtung, die Kürzung oder den Entzug der Besoldung. Bei einer Freistellung aus betriebli chen Gründen ist in jedem Fall die volle Besoldung auszurichten.
 3
 Über eine Nachzahlung wird spätestens mit dem Entscheid über die Fortsetzung oder die Kündigung des Dienstverhältnisses entschieden.
 § 25*
@@ -368,8 +369,8 @@ der oder die Angestellte eine strafbare Handlung begangen hat, die
 nach Treu und Glauben mit der korrekten Aufgabenerfüllung nicht
 vereinbar ist.
 5
-Eine Kündigung durch die Anstellungsbehörde nach Absatz 4 Buchstabe
-b kann nur ausgesprochen werden, wenn dem oder der Angestellten vorgängig eine angemessene Bewährungsfrist eingeräumt und für den Fall
+Eine Kündigung durch die Anstellungsbehörde nach Absatz 4 Buchstabe b
+kann nur ausgesprochen werden, wenn dem oder der Angestellten vorgängig eine angemessene Bewährungsfrist eingeräumt und für den Fall
 der Nichtbewährung die Kündigung angedroht worden ist. Die Verordnung regelt das Verfahren.
 6
 Das Kündigungsverfahren richtet sich nach dem Verwaltungsrechtspflegegesetz.
@@ -445,7 +446,8 @@ Für die disziplinarische Entlassung gilt das Verantwortlichkeitsgesetz.
 
 Entschädigung bei missbräuchlicher Kündigung; Abgangsentschädigung
 1
-Wenn das Gericht die Auflösung des Anstellungsverhältnisses als missbräuchlich beurteilt hat und eine Weiterbeschäftigung am bisherigen Arbeitsplatz oder an einem andern möglichst gleichwertigen Arbeitsplatz
+Wenn das Gericht die Auflösung des Anstellungsverhältnisses als missbräuchlich beurteilt hat und eine Weiterbeschäftigung am bisherigen
+Arbeitsplatz oder an einem andern möglichst gleichwertigen Arbeitsplatz
 nicht möglich ist, hat der oder die Angestellte Anspruch auf eine Entschädigung von mindestens sechs Monatslöhnen und höchstens einem Jahreslohn.
 2
 Der Regierungsrat kann eine Abgangsentschädigung von höchstens einem Jahreslohn zusprechen:
@@ -602,7 +604,7 @@ und die Entschädigungen für die Mitglieder des Regierungsrates.*
 126.1
 Mitglieder des Regierungsrates, welche nicht wiedernominiert oder nicht
 wiedergewählt werden und ohne Anspruch auf Leistungen nach der Verordnung über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
-für die Mitglieder des Regierungsrates1) aus dem Amt ausscheiden, erhalten eine Abgangsentschädigung von sechs Monatslöhnen.*
+für die Mitglieder des Regierungsrates 1) aus dem Amt ausscheiden, erhalten eine Abgangsentschädigung von sechs Monatslöhnen.*
 5
 
 § 45bis* Gesamtarbeitsvertrag
@@ -674,13 +676,15 @@ Während krankheits- oder unfallbedingten Absenzen besteht kein Anspruch auf die
 auf die restliche Besoldung kann gekürzt werden, wenn der Staatsbedienstete die Krankheit oder den Unfall vorsätzlich oder grobfahrlässig herbeigeführt hat.*
 3
 Nach Ablauf der Lohnfortzahlung nach Absatz 1 Buchstabe b haben die
-Staatsbediensteten während zwölf Monaten Anspruch auf ein Krankentaggeld in der Höhe von 70 Prozent der im letzten Monat der Anstellung ausgerichteten Besoldung. Absatz 2 ist anwendbar. Leistungen der Invalidenversicherung, der Kantonalen Pensionskasse Solothurn und anderer Pensionskassen sind anzurechnen. Die ausgerichteten Taggelder und die Verwaltungskosten sind je zur Hälfte durch die Arbeitgeber und die Gesamtheit der dem Gesamtarbeitsvertrag unterstellten Staatsbediensteten zu finanzieren. Der Anteil der Arbeitgeber ist im Verhältnis der Lohnsummen
-der versicherten Personen auf den Kanton und die Einwohnergemeinden
-aufzuteilen.*
+Staatsbediensteten während zwölf Monaten Anspruch auf ein Krankentaggeld in der Höhe von 80 Prozent der im letzten Jahr der Anstellung ausgerichteten durchschnittlichen Bruttomonatsbesoldung inkl. Anteil 13. Monatsgehalt ohne Leistungsbonus. Absatz 2 ist anwendbar. Leistungen der
+Invalidenversicherung, der Kantonalen Pensionskasse Solothurn und anderer Pensionskassen sind anzurechnen. Die Versicherungsprämien sind je zur
+Hälfte durch die Arbeitgeber und die Gesamtheit der dem Gesamtarbeitsvertrag unterstellten Staatsbediensteten zu finanzieren. Der Anteil der
+Arbeitgeber ist im Verhältnis der Lohnsummen der versicherten Personen
+auf den Kanton und die Einwohnergemeinden aufzuteilen.*
 4
-Im Umfang der Fortzahlung der Besoldung nach den Absätzen 1 und 5
-sowie im Umfang der Taggeldleistungen nach Absatz 3 gehen die Ansprü che der Staatsbediensteten gegenüber einer staatlichen Sozialversicherung, einer vom Kanton mitfinanzierten Kranken- und Unfallversicherung
-sowie gegenüber haftpflichtigen Dritten auf den Kanton über.*
+Im Umfang der Fortzahlung der Besoldung nach den Absätzen 1 und 5 sowie im Umfang der Taggeldleistungen nach Absatz 3 gehen die Ansprüche
+der Staatsbediensteten gegenüber einer staatlichen Sozialversicherung, einer vom Kanton mitfinanzierten Kranken- und Unfallversicherung sowie
+gegenüber haftpflichtigen Dritten auf den Kanton über.*
 5
 Der Regierungsrat regelt den Besoldungsanspruch für das befristet angestellte Personal.
 6
@@ -815,7 +819,7 @@ Die Änderungen wurden im entsprechenden Erlass nachgeführt.
 § 61
 Genehmigung durch Bundesbehörden
 1
-§ 53 und die Änderung von § 24 Buchstabe a) Satz 1 des Verantwortlichkeitsgesetzes (§ 58) bedürfen der Genehmigung durch die Bundesversammlung.
+§ 53 und die Änderung von § 24 Buchstabe a) Satz 1 des Verantwortlich keitsgesetzes (§ 58) bedürfen der Genehmigung durch die Bundesversammlung.
 § 62
 Aufhebung widersprechenden Rechts
 1
@@ -1215,18 +1219,21 @@ abis)
 22.03.2011
 22.03.2011
 24.01.2012
+03.07.2013
 
 01.09.2011
 01.09.2011
 01.09.2011
 01.09.2011
 01.08.2012
+01.01.2014
 
 § 26 Abs. 1
 § 26bis
 § 27 Abs. 1
 § 27 Abs. 2
 § 3 Abs. 1
+§ 47 Abs. 3
 
 Änderung
 totalrevidiert
@@ -1272,6 +1279,7 @@ eingefügt
 geändert
 aufgehoben
 geändert
+geändert
 
 GS 9, 2011
 GS 9, 2011
@@ -1279,6 +1287,7 @@ GS 9, 2011
 GS 9, 2011
 GS 9, 2011
 GS 2012, 5
+GS 2013, 29
 
 19
 
@@ -1527,6 +1536,7 @@ Element
 § 47 Abs. 1
 § 47 Abs. 2
 § 47 Abs. 3
+§ 47 Abs. 3
 § 47 Abs. 4
 § 48 Abs. 1
 § 50
@@ -1569,6 +1579,7 @@ Beschluss
 08.11.2000
 08.11.2000
 23.06.2004
+03.07.2013
 23.06.2004
 23.06.2004
 21.02.2001
@@ -1611,6 +1622,7 @@ Inkrafttreten
 01.08.2001
 01.08.2001
 01.01.2005
+01.01.2014
 01.01.2005
 01.01.2005
 01.01.2003
@@ -1655,6 +1667,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 totalrevidiert
 eingefügt
 eingefügt
@@ -1672,6 +1685,7 @@ aufgehoben
 aufgehoben
 
 GS Fundstelle
+GS 2013, 29
 -
 
 21
