@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "622.211"
 title: "Reglement über die Berufsmaturität im Kanton Schwyz"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/84395/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/84397/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17082"
 format: "pdf-layout"
 ---
@@ -15,7 +15,7 @@ format: "pdf-layout"
 
 Der Regierungsrat des Kantons Schwyz,
 
-in Ausführung der eidg. Verordnung vom 30. November 1998 über die Berufsmaturität (Berufsmaturitätsverordnung),[^2] gestützt auf § 51 Abs. 2 der Verordnung vom 19. Mai 1983 über die Berufsbildung und Berufsberatung,[^3]
+in Ausführung der eidg. Verordnung vom 30. November 1998 über die Berufsmaturität (Berufsmaturitätsverordnung),[^2] gestützt auf § 15 Abs. 3 des Gesetzes über Berufsbildung, Berufsberatung und Weiterbildung vom 17. Mai 2006,[^3]
 
 beschliesst:
 
@@ -58,7 +58,7 @@ Das Bildungsdepartement:
 - g) erlässt Wegleitungen für Examinierende, Expertinnen und Experten zu den Abschlussprüfungen;
 - h) stellt die Berufsmaturitätszeugnisse aus;
 - i) ist für die Organisation und Durchführung von Ersatzprüfungen besorgt;
-- j) ….;
+- j) …
 - k) entscheidet in allen Fragen, welche nicht einer anderen Instanz zugewiesen sind.
 
 # III. Zulassung und Aufnahme
@@ -216,9 +216,9 @@ Bei unbegründetem Fernbleiben oder Zurücktreten von der Prüfung erheben die S
 
 ###### § 22 Rechtsmittel
 
-Entscheide, die auf Grund dieses Reglementes gefällt werden, können nach den Vorschriften der Verordnung über die Verwaltungsrechtspflege angefochten werden.
+Entscheide, die auf Grund dieses Reglementes gefällt werden, können nach den Vorschriften des Verwaltungsrechtspflegegesetzes angefochten werden.
 
-# IX. Schlussbestimmungen
+# VIlI. Schlussbestimmungen
 
 ###### § 23[^20]
 
@@ -228,7 +228,7 @@ Entscheide, die auf Grund dieses Reglementes gefällt werden, können nach den V
 
 <sup>2</sup> Das Reglement tritt am 1. Oktober 2000 in Kraft.[^21]
 
-[^1]: GS 19-634 mit Änderungen vom 25. November 2003 (GS 20-460), vom 25. April 2006 (GS 21-65) und vom 17. Juni 2008 (GS 22-22z).
+[^1]: GS 19-634 mit Änderungen vom 25. November 2003 (GS 20-460), vom 25. April 2006 (GS 21-65), vom 17. Juni 2008 (GS 22-22z) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SR 412.103.1.
 [^3]: SRSZ 622.110.
 [^4]: Fassung vom 25. April 2006.
@@ -248,4 +248,4 @@ Entscheide, die auf Grund dieses Reglementes gefällt werden, können nach den V
 [^18]: Abs. 2 in der Fassung vom 17. Juni 2008.
 [^19]: Fassung vom 25. April 2006; bisheriger Abs. 2 aufgehoben.
 [^20]: Aufgehoben am 25. November 2003.
-[^21]: Abl 2000 1499; Änderungen vom 25. November 2003 sind am 1. Januar 2004 (Abl 2003 1942), vom 25. April 2006 am 1. April 2006 (§ 7b) sowie am 1. Januar 2007 (restliche Bestimmungen, Abl 2006 756) und vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339) in Kraft getreten.
+[^21]: Abl 2000 1499; Änderungen vom 25. November 2003 am 1. Januar 2004 (Abl 2003 1942), vom 25. April 2006 am 1. April 2006 (§ 7b) sowie am 1. Januar 2007 (restliche Bestimmungen, Abl 2006 756), vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
