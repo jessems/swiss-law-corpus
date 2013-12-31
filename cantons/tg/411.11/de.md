@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.11"
 title: "Gesetz über die Volksschule"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.11/versions/576/show_as_json"
+version: "2014-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.11/versions/869/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17505"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über die Volksschule
 
-vom 29.08.2007 (Stand 01.01.2013)
+vom 29.08.2007 (Stand 01.01.2014)
 
 # 1. Allgemeine Bestimmungen
 
@@ -72,6 +72,12 @@ vom 29.08.2007 (Stand 01.01.2013)
 ###### § 11 Kindergarten
 
 <sup>1</sup> Der Kindergarten umfasst zwei Jahre. Er bereitet auf die Primarschule vor.
+
+###### § 11a \* Basisstufe
+
+<sup>1</sup> Bei besonderen strukturellen Verhältnissen kann das Departement auf Gesuch hin den Kindergarten und die erste Primarschulklasse als dreijährige Basisstufe oder den Kindergarten und die ersten beiden Primarschulklassen als vierjährige Basisstufe bewilligen.
+
+<sup>2</sup> Der Regierungsrat regelt die Bewilligungsvoraussetzungen. Bewilligungen können mit Auflagen oder Bedingungen verbunden werden.
 
 ###### § 12 Primarschule
 
@@ -518,6 +524,8 @@ ABl. 36/2007
 |---|---|---|---|---|
 | Erlass | 29.08.2007 | 01.01.2008 | Erstfassung | ABl. 36/2007 |
 | § 5 | 03.03.2010 | 01.01.2011 | geändert | ABl. 10/2010 |
+| § 11a | 12.09.2012 | 01.01.2014 | eingefügt | ABl. 38/2012 |
+| § 11a | 12.09.2012 | 01.01.2014 | eingefügt | ABl. 38/2012 |
 | § 16 Abs. 2 | 03.03.2010 | 01.01.2011 | eingefügt | ABl. 10/2010 |
 | § 22 | 29.02.2012 | 01.01.2013 | geändert | ABl. 10/2012 |
 | § 29 | 03.03.2010 | 01.01.2011 | geändert | ABl. 10/2010 |
