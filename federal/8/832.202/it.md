@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/38_38_38"
 title: "Ordinanza del 20 dicembre 1982 sull'assicurazione contro gli infortuni (OAINF)"
 short: "OAINF"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/38_38_38/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-38_38_38-20130101-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/38_38_38/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-38_38_38-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’assicurazione contro gli infortuni
 832.202
 
 (OAINF)
-del 20 dicembre 1982 (Stato 1° gennaio 2013)
+del 20 dicembre 1982 (Stato 1° gennaio 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20001 sulla parte generale del
@@ -130,7 +130,7 @@ RS 833.1
 Introdotta dal n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
 Introdotta dal n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
 Introdotta dal n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-Introdotta da n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6227).
+Introdotta dal n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6227).
 Introdotto dal n. I dell’O del 15 dic. 1997 (RU 1998 151). Abrogato dal n. 3 dell’all. all’O
 del 6 set. 2006 contro il lavoro nero, con effetto dal 1° gen. 2008 (RU 2007 373).
 
@@ -571,10 +571,7 @@ non sono prese in considerazione le indennità versate allo scioglimento del
 rapporto di lavoro, in caso di chiusura o di fusione dell’azienda o in
 circostanze analoghe;
 
-e.
-
-...42
-
+e.42 ...
 3 L’indennità giornaliera è calcolata in base all’ultimo salario ricevuto dall’assi-
 
 curato prima dell’infortunio, inclusi gli elementi del salario non ancora versati che
@@ -1987,20 +1984,23 @@ Assicurazione contro le malattie e gli infortuni
 partecipanti ai corsi come pure gli insegnanti e gli altri membri del personale;
 b.
 
-Art. 85
-
 i laboratori per invalidi e i centri d’integrazione, l’assicurazione coprendo sia
 le persone che vi fanno capo sia il personale.
+
+Art. 85
+
 Aziende di lavoro temporaneo
 
 Le aziende di lavoro temporaneo ai sensi dell’articolo 66 capoverso 1 lettera o della
 legge comprendono il proprio personale e quello di cui fungono da intermediarie.
-Art. 86
+Art. 86125
 
-Aziende e stabilimenti della Confederazione
+Amministrazione federale, aziende e stabilimenti della
+Confederazione
 
-Sono compresi nelle aziende citate all’articolo 66 capoverso 1 lettera p della legge
-anche i Tribunali federali e gli istituti affiliati alla Cassa federale d’assicurazione.
+Sono compresi nel campo d’applicazione dell’articolo 66 capoverso 1 lettera p
+LAINF anche i membri del Consiglio federale, il cancelliere della Confederazione, i
+tribunali della Confederazione e gli istituti affiliati alla Cassa federale d’assicurazione.
 Art. 87
 
 Servizi d’amministrazioni pubbliche
@@ -2028,22 +2028,28 @@ Sono considerati lavori per conto proprio ai sensi dell’articolo 66 capoverso 
 conto della collaborazione del datore di lavoro, esigerà probabilmente almeno 500
 ore di lavoro. Chi esegue detti lavori deve annunciare i propri lavoratori all’INSAI.
 
+125
+
+30
+
+Nuovo testo giusta il n. 3 dell’all. all’O del 29 nov. 2013 sull’organizzazione del
+Consiglio federale, in vigore dal 1° gen. 2014 (RU 2013 4561).
+
+Assicurazione contro gli infortuni. O
+
+832.202
+
 Sezione 3: Altri assicuratori
 Art. 90
-1 Gli
 
 Iscrizione nel registro
+
+1 Gli
 
 assicuratori designati all’articolo 68 della legge possono partecipare alla
 gestione dell’assicurazione contro gli infortuni solo dall’inizio d’un anno civile. A
 tal fine devono presentare una domanda di registrazione all’Ufficio federale entro il
 30 giugno dell’anno precedente.
-
-30
-
-Assicurazione contro gli infortuni. O
-
-832.202
 
 2 La domanda di registrazione va deposta per iscritto, in tre esemplari. Alla stessa
 
@@ -2052,18 +2058,18 @@ a.
 
 per gli istituti di assicurazione privati: i documenti comprovanti l’autorizzazione di praticare l’assicurazione contro gli infortuni;
 
-b.125 per le casse pubbliche d’assicurazione contro gli infortuni: i testi legali e i
+b.126 per le casse pubbliche d’assicurazione contro gli infortuni: i testi legali e i
 regolamenti, con indicazione delle modifiche previste per la gestione
 dell’assicurazione conformemente alla legge;
-c.126 per le casse malati ai sensi della legge federale sull’assicurazione malattie: le
+c.127 per le casse malati ai sensi della legge federale sull’assicurazione malattie: le
 disposizioni degli statuti e regolamenti concernenti l’assicurazione contro gli
 infortuni, con indicazione delle modifiche previste per la gestione dell’assicurazione conformemente alla legge, come pure un originale dell’accordo
 disciplinare la loro collaborazione con un altro assicuratore ai sensi dell’articolo 70 capoverso 2 della legge.
 3 L’Ufficio federale esamina se le condizioni stabilite sono soddisfatte e se il richie-
 
 dente è in grado di gestire l’assicurazione conformemente alla legge. Notifica al
-richiedente, mediante decisione, l’iscrizione al registro o il rigetto della domanda.127
-4 L’Ufficio federale pubblica l’elenco degli assicuratori iscritti nel registro.128
+richiedente, mediante decisione, l’iscrizione al registro o il rigetto della domanda.128
+4 L’Ufficio federale pubblica l’elenco degli assicuratori iscritti nel registro.129
 L’elenco indica pure gli assicuratori con cui le casse malati hanno stipulato un
 accordo di cooperazione (art. 70 cpv. 2 LAINF).
 5 Con l’iscrizione nel registro, gli assicuratori s’impegnano a gestire l’assicurazione
@@ -2076,36 +2082,34 @@ Rapporto
 
 Per ogni anno, gli assicuratori iscritti nel registro devono consegnare all’Ufficio
 federale, entro il 30 giugno dell’anno seguente, il rapporto e i conti previsti
+
+126
+
+Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998
+(RU 1998 151).
+Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998
+(RU 1998 151).
+128 Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998
+(RU 1998 151).
+129 Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998
+(RU 1998 151).
+127
+
+31
+
+832.202
+
+Assicurazione contro le malattie e gli infortuni
+
 all’articolo 109. Gli istituti di assicurazione privati inviano inoltre copia di questi
-documenti all’Autorità federale di sorveglianza sui mercati finanziari129.
+documenti all’Autorità federale di sorveglianza sui mercati finanziari130.
 Art. 92
 
 Scelta dell’assicuratore
 
 La scelta d’una cassa malati implica quella dell’assicuratore con cui la stessa ha
 stipulato un accordo ai sensi dell’articolo 70 capoverso 2 della legge.
-
-125
-
-Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998
-(RU 1998 151).
-Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998
-(RU 1998 151).
-127 Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998
-(RU 1998 151).
-128 Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998
-(RU 1998 151).
-129 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta mod. è
-tenuto conto in tutto il presente testo.
-126
-
-31
-
-832.202
 Art. 93
-
-Assicurazione contro le malattie e gli infortuni
 
 Contratto-tipo
 
@@ -2124,7 +2128,7 @@ Copertura delle spese
 La cassa suppletiva determina nel regolamento l’obbligo dei diversi assicuratori di
 versare contributi. Ne fissa annualmente l’importo. Se un assicuratore contesta i
 contributi impostigli, la cassa suppletiva risolve mediante decisione formale ai sensi
-dell’articolo 5 della legge federale del 20 dicembre 1968130 sulla procedura amministrativa.131
+dell’articolo 5 della legge federale del 20 dicembre 1968131 sulla procedura amministrativa.132
 Art. 95
 
 Attribuzione ad assicuratori
@@ -2133,40 +2137,45 @@ Attribuzione ad assicuratori
 
 vede a che i rischi siano equamente ripartiti e prende in considerazione gl’interessi
 del datore di lavoro e dei lavoratori in questione.
-2 La cassa suppletiva notifica l’affiliazione all’assicuratore e al datore di lavoro interessati mediante decisione formale ai sensi dell’articolo 49 LPGA.132 L’articolo 105
-capoversi 1 e 2 della legge è applicabile 133.
+2 La cassa suppletiva notifica l’affiliazione all’assicuratore e al datore di lavoro interessati mediante decisione formale ai sensi dell’articolo 49 LPGA.133 L’articolo 105
+capoversi 1 e 2 della legge è applicabile 134.
+
+130
+
+131
+132
+133
+134
+
+32
+
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta mod. è
+tenuto conto in tutto il presente testo.
+RS 172.021
+Nuovo testo del per. giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3914).
+Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3914).
+Nuovo testo del per. giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998
+(RU 1998 151).
+
+Assicurazione contro gli infortuni. O
 
 Art. 96
+
+832.202
 
 Altri compiti e rapporto
 
 1 La cassa suppletiva ripartisce tra gli assicuratori designati all’articolo 68 della
 
 legge le spese inerenti l’aiuto reciproco in materia di prestazioni conformemente
-all’articolo 103a capoverso 2.134
+all’articolo 103a capoverso 2.135
 2 L’articolo 91 è applicabile per analogia in esito alla presentazione del rapporto.
 
-130
-131
-
-RS 172.021
-Nuovo testo del per. giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3914).
-132 Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3914).
-133 Nuovo testo del per. giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998
-(RU 1998 151).
-134 Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998
-(RU 1998 151).
-
-32
-
-Assicurazione contro gli infortuni. O
-
-832.202
-
 Sezione 5: Disposizioni comuni
-Art. 97135
+Art. 97136
 
 Cessione d’azienda
 
@@ -2205,8 +2214,23 @@ che implicano il versamento di una rendita o di un’indennità per menomazione
 dell’integrità, gli altri assicuratori devono rimborsare a detto assicuratore una parte
 delle prestazioni assicurative. La loro parte è calcolata in base al rapporto esistente
 tra il guadagno assicurato da ogni singolo assicuratore e il guadagno assicurato
-totale.136
+totale.137
+135
+
+Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998
+(RU 1998 151).
+Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998
+(RU 1998 151).
+137 Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998
+(RU 1998 151).
+136
+
+33
+
+832.202
 Art. 100
+
+Assicurazione contro le malattie e gli infortuni
 
 Obbligo alle prestazioni in caso di reiterato infortunio
 
@@ -2217,21 +2241,7 @@ sino allora alle prestazioni deve parimenti effettuare le prestazioni per il nuo
 infortunio.
 2 Se l’assicurato s’infortuna nuovamente durante la cura per uno o più infortuni, ma
 
-dopo la ripresa di un’attività assicurata, l’assicuratore tenuto ad effettuare le presta135
-136
-
-Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998
-(RU 1998 151).
-Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998
-(RU 1998 151).
-
-33
-
-832.202
-
-Assicurazione contro le malattie e gli infortuni
-
-zioni per il nuovo infortunio effettua pure quelle per gli infortuni precedenti, per
+dopo la ripresa di un’attività assicurata, l’assicuratore tenuto ad effettuare le prestazioni per il nuovo infortunio effettua pure quelle per gli infortuni precedenti, per
 quanto il nuovo infortunio dia diritto a indennità giornaliere. Gli altri assicuratori
 interessati gli rimborsano queste prestazioni, senza indennità di rincaro, in proporzione all’entità causale; in tal modo si liberano dal proprio obbligo di effettuare
 prestazioni. Gli assicuratori interessati possono derogare a questa regola per convenzione, in particolare se il nuovo infortunio ha conseguenze sensibilmente meno gravi
@@ -2272,16 +2282,15 @@ Art. 103
 Cooperazione degli assicuratori
 
 Per quanto l’esiga l’applicazione dell’assicurazione contro gli infortuni, gli assicuratori, se così richiesti, devono gratuitamente dare reciproche informazioni, sugli
-infortuni, le malattie professionali, le prestazioni e la ripartizione nel tariffario dei
-premi.
-
 34
 
 Assicurazione contro gli infortuni. O
 
-Art. 103a137
-
 832.202
+
+infortuni, le malattie professionali, le prestazioni e la ripartizione nel tariffario dei
+premi.
+Art. 103a138
 
 Adempimento di obblighi internazionali
 
@@ -2305,12 +2314,12 @@ Autorità di vigilanza
 1 L’Ufficio federale esercita la vigilanza sull’applicazione uniforme della legge da
 
 parte degli assicuratori.
-2 Esercita inoltre sulla cassa suppletiva la vigilanza delle fondazioni. ...138
+2 Esercita inoltre sulla cassa suppletiva la vigilanza delle fondazioni. ...139
 3 L’Autorità federale di sorveglianza sui mercati finanziari esercita la vigilanza sugli
 
-istituti d’assicurazione sottostanti alla legge federale del 23 giugno 1978139 sulla
+istituti d’assicurazione sottostanti alla legge federale del 23 giugno 1978140 sulla
 sorveglianza degli assicuratori, nei limiti di questa legislazione.
-4 I due uffici coordinano le attività di vigilanza.140
+4 I due uffici coordinano le attività di vigilanza.141
 
 Art. 105
 
@@ -2318,14 +2327,34 @@ Statistiche uniformi
 
 1 D’intesa con gli assicuratori, il Dipartimento emana regole concernenti l’allesti-
 
-mento di statistiche uniformi ai sensi dell’articolo 79 capoverso 1 della legge.141
+mento di statistiche uniformi ai sensi dell’articolo 79 capoverso 1 della legge.142
 2 Le statistiche per le basi attuariali devono segnatamente concernere:
 
 a.
 
 la mortalità dei beneficiari di rendita d’invalidità e per i superstiti;
 
+138
+139
+
+Introdotto dal n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
+Per. abrogato dal n. 4 dell’all. all’O del 27 giu. 1995 sull’assicurazione malattie, con
+effetto dal 1° ott. 1996 (RU 1995 3867).
+140 [RU 1978 1836, 1988 414, 1992 288 all. n. 66 733 disp. fin. art. 7 n. 3 2363 all. n. 2,
+1993 3204, 1995 1328 all. n. 2 3517 I 12 5679, 2000 2355 all. n. 28, 2003 232, 2004 1677
+all. n. 4 2617 all. n. 12. RU 2005 5269 all. n. I 3]. Vedi ora la L del 17 dic. 2004
+(RS 961.01).
+141 Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998
+(RU 1998 151).
+142 Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998
+(RU 1998 151).
+
+35
+
+832.202
 b.
+
+Assicurazione contro le malattie e gli infortuni
 
 le modifiche delle rendite d’invalidità, di assegni per grandi invalidi e di
 rendite complementari;
@@ -2334,27 +2363,7 @@ c.
 
 i nuovi matrimoni delle vedove e dei vedovi;
 
-137
-138
-
-Introdotto dal n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
-Per. abrogato dal n. 4 dell’all. all’O del 27 giu. 1995 sull’assicurazione malattie, con
-effetto dal 1° ott. 1996 (RU 1995 3867).
-139 [RU 1978 1836, 1988 414, 1992 288 all. n. 66 733 disp. fin. art. 7 n. 3 2363 all. n. 2,
-1993 3204, 1995 1328 all. n. 2 3517 I 12 5679, 2000 2355 all. n. 28, 2003 232, 2004 1677
-all. n. 4 2617 all. n. 12. RU 2005 5269 all. n. I 3]. Vedi ora la L del 17 dic. 2004
-(RS 961.01).
-140 Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998
-(RU 1998 151).
-141 Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998
-(RU 1998 151).
-
-35
-
-832.202
 d.
-
-Assicurazione contro le malattie e gli infortuni
 
 l’età degli orfani all’estinzione del diritto alla rendita e l’eventualità d’una
 rendita per orfano di padre e di madre.
@@ -2362,16 +2371,16 @@ rendita per orfano di padre e di madre.
 3 Per ottenere dati sul calcolo dei premi, gli assicuratori allestiscono una statistica
 
 annua dei rischi secondo le aziende o i tipi d’azienda, le classi del tariffario dei
-premi e le branche assicurative ai sensi dell’articolo 89 capoverso 2 della legge.142
+premi e le branche assicurative ai sensi dell’articolo 89 capoverso 2 della legge.143
 4 Per ottenere i dati inerenti la prevenzione degli infortuni e delle malattia professio-
 
 nali, gli assicuratori devono allestire statistiche sulle cause degli infortuni professionali, delle malattie professionali come pure degli infortuni non professionali.
 5 Gli assicuratori mettono a disposizione dell’Ufficio federale di statistica tutti i dati
 disponibili presso il servizio centrale delle statistiche dell’assicurazione contro gli
-infortuni in base all’ordinanza del 15 agosto 1994143 sulle statistiche dell’assicurazione contro gli infortuni, provenienti dai documenti relativi agli infortuni e
+infortuni in base all’ordinanza del 15 agosto 1994144 sulle statistiche dell’assicurazione contro gli infortuni, provenienti dai documenti relativi agli infortuni e
 concernenti i salari e loro modalità, la durata del lavoro e altri indici importanti circa
 gli infortunati. I dettagli sono regolati nell’allegato all’ordinanza del 30 giugno
-1993144 sull’esecuzione di rilevazioni statistiche federali.145
+1993145 sull’esecuzione di rilevazioni statistiche federali.146
 
 Sezione 2: Compiti dei Cantoni
 Art. 106
@@ -2396,10 +2405,10 @@ limiti previsti per il rilevamento delle persone tenute a pagare i contributi de
 
 datori di lavoro il cui personale non è ancora assicurato.
 
-142
 143
 144
 145
+146
 
 36
 
@@ -2452,7 +2461,7 @@ dell’incasso dei premi e addebitate le prestazioni assicurative, comprese le m
 
 3 Le altre entrate devono essere ripartite sui conti di gestione secondo la provenienza
 
-e le uscite secondo le cause.146
+e le uscite secondo le cause.147
 Art. 110
 
 Dotazioni supplementari
@@ -2472,7 +2481,7 @@ le riserve abbiano complessivamente raggiunto almeno il 30 per cento del provent
 annuo totale dei premi, calcolato secondo la media degli ultimi cinque anni. Il capitale delle riserve va proporzionalmente accreditato al conto delle relative branche
 assicurative.
 
-146
+147
 
 Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998
 (RU 1998 151).
@@ -2490,7 +2499,7 @@ devono fruttare interesse al tasso tecnico.
 3 L’assicuratore può inoltre costituire per ogni branca assicurativa una riserva di
 compensazione.
 
-Art. 112147
+Art. 112148
 
 Cambiamento d’assicuratore
 
@@ -2518,29 +2527,29 @@ delle malattie professionali, l’attribuzione dell’azienda ad un grado superi
 operata conformemente all’ordinanza sulla prevenzione degli infortuni. Di regola
 l’azienda verrà attribuita ad un grado con un tasso di premio superiore al precedente
 di almeno il 20 per cento. Se ciò non è possibile nell’ambito del tariffario, il tasso di
-premio del grado più elevato della classe sarà pure aumentato in misura corrispondente148.
+premio del grado più elevato della classe sarà pure aumentato in misura corrispondente149.
 3 I cambiamenti delle tariffe dei premi nonché le ripartizioni delle aziende in classi e
 
 gradi del tariffario dei premi ai sensi dell’articolo 92 capoverso 5 della legge, devono essere comunicati alle aziende interessate almeno due mesi prima dell’inizio del
 nuovo esercizio contabile. Le proposte dei titolari d’azienda in vista della modifica
 della ripartizione per il prossimo esercizio contabile devono essere inoltrate entro gli
-stessi termini.149
+stessi termini.150
 
-147
+148
 
 Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998
 (RU 1998 151).
 Nuovo testo del per. giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998
 (RU 1998 151).
-149 Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998
+150 Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998
 (RU 1998 151).
-148
+149
 
 38
 
 Assicurazione contro gli infortuni. O
 
-Art. 114150
+Art. 114151
 
 832.202
 
@@ -2567,28 +2576,28 @@ nessun premio va prelevato sugli assegni familiari accordati come assegni
 per i figli, per la formazione o per l’economia domestica secondo gli usi
 locali o professionali;
 
-b.151 per i praticanti, i volontari, le persone che si preparano alla scelta d’una professione e le persone occupate in centri d’apprendistato, i premi sono calcolati, dal compimento del 20° anno d’età, sulla base di un importo del 20 per
+b.152 per i praticanti, i volontari, le persone che si preparano alla scelta d’una professione e le persone occupate in centri d’apprendistato, i premi sono calcolati, dal compimento del 20° anno d’età, sulla base di un importo del 20 per
 cento almeno del guadagno massimo giornaliero assicurato e, prima del
 compimento del 20° anno d’età, del 10 per cento almeno;
-c.152 per le persone occupate in centri professionali d’integrazione e nei laboratori
+c.153 per le persone occupate in centri professionali d’integrazione e nei laboratori
 per l’occupazione permanente degli invalidi, i premi sono calcolati sulla base
 di un importo corrispondente almeno a dodici volte l’importo del guadagno
 massimo giornaliero assicurato;
-d.153 nessun premio va prelevato sull’indennità giornaliera dell’assicurazione per
+d.154 nessun premio va prelevato sull’indennità giornaliera dell’assicurazione per
 l’invalidità, le indennità giornaliere dell’assicurazione militare e le indennità
-secondo la legge del 25 settembre 1952154 sulle indennità di perdita di guadagno.
+secondo la legge del 25 settembre 1952155 sulle indennità di perdita di guadagno.
 2 Per gli assicurati occupati presso più datori di lavoro, il salario è preso in conside-
 
 razione per ogni rapporto di lavoro, complessivamente comunque solo fino al raggiungimento del guadagno massimo assicurato. Se la somma dei salari supera l’importo massimo, questo deve essere ripartito tra i singoli rapporti di lavoro in base
-alla quota percentuale del guadagno.155
+alla quota percentuale del guadagno.156
 
-150
 151
 152
 153
-
 154
+
 155
+156
 
 Nuovo testo giusta il n. I dell’O del 16 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5261).
@@ -2612,12 +2621,12 @@ Assicurazione contro le malattie e gli infortuni
 3 Se
 
 la durata dell’occupazione è inferiore ad un anno, l’importo massimo del
-guadagno assicurato è calcolato proporzionalmente.156
+guadagno assicurato è calcolato proporzionalmente.157
 
 4 Se l’assicurazione contro la disoccupazione versa indennità per lavoro ridotto,
 
 indennità per intemperie, assegni per il periodo d’introduzione o assegni di formazione, il datore di lavoro è tenuto a pagare il totale del premio dell’assicurazione
-contro gli infortuni corrispondente alla durata normale del lavoro.157
+contro gli infortuni corrispondente alla durata normale del lavoro.158
 Art. 116
 
 Annotazioni salariali e contabilità
@@ -2634,7 +2643,7 @@ malati, liquidano i conti unicamente con quest’ultima.
 salariali, i documenti contabili che ne permettano la revisione ed altri giustificativi.
 Questo termine decorre dalla fine dell’anno civile per il quale sono state eseguite le
 ultime registrazioni.
-Art. 117158
+Art. 117159
 
 Supplemento per pagamento rateale dei premi e interessi di mora
 
@@ -2647,7 +2656,7 @@ questo termine, deve essere prelevato un interesse mensile di mora dello 0,5 per
 3 Supplementi e interessi di mora non possono essere dedotti dal salario del lavora-
 
 tore.
-Art. 117a159
+Art. 117a160
 
 Interessi compensativi
 
@@ -2660,15 +2669,15 @@ civile per il quale sono stati versati i premi non dovuti.
 3 Sulla differenza tra l’importo dei premi stimato e quello definitivo sono versati
 
 interessi compensativi a partire dalla data d’entrata presso l’assicuratore della dichiarazione di salario completa e secondo norma, sempre che la restituzione non avvenga entro 30 giorni.
-156
 157
 158
+159
 
 Introdotto dal n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
 Introdotto dal n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
 Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998
 (RU 1998 151).
-159 Introdotto dal n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3914).
+160 Introdotto dal n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3914).
 
 40
 
@@ -2687,20 +2696,20 @@ della differenza di massa salariale, sempre che la restituzione non avvenga entr
 
 Art. 118
 
-Procedure di conteggio speciali160
+Procedure di conteggio speciali161
 
 1 I datori di lavoro che conteggiano i salari secondo la procedura di conteggio sem-
 
-plificata di cui agli articoli 2 e 3 della legge del 17 giugno 2005161 contro il lavoro
+plificata di cui agli articoli 2 e 3 della legge del 17 giugno 2005162 contro il lavoro
 nero possono effettuare i conteggi negli stessi periodi nonché secondo le stesse
 regole e sulla base degli stessi documenti valevoli per l’AVS. Non è riscosso il
-supplemento per pagamento rateale dei premi.162
+supplemento per pagamento rateale dei premi.163
 2 Le casse cantonali di compensazione, d’intesa con i datori di lavoro loro affiliati e
 gli assicuratori, possono, contro equo indennizzo, riscuotere i premi unitamente ai
 contributi dell’AVS. Gli articoli 131 e 132 OAVS sono applicabili per le casse di
-compensazione professionali.163
+compensazione professionali.164
 
-Art. 119164
+Art. 119165
 
 Premio minimo
 
@@ -2712,26 +2721,26 @@ Determinazione dei premi
 
 1 L’assicuratore deve indicare al datore di lavoro i tassi dei premi netti dell’assicu-
 
-razione contro gli infortuni professionali e non professionali come pure i supplementi per le spese amministrative, per la prevenzione degli infortuni ed eventualmente per le indennità di rincaro e per i pagamenti rateali.165
+razione contro gli infortuni professionali e non professionali come pure i supplementi per le spese amministrative, per la prevenzione degli infortuni ed eventualmente per le indennità di rincaro e per i pagamenti rateali.166
 2 Decorso l’esercizio contabile, il datore di lavoro deve dichiarare all’assicuratore,
 
 entro il termine fissato da quest’ultimo, i salari determinanti per il calcolo dell’importo definitivo dei premi.
 
-160
+161
 
 Nuovo testo giusta il n. 3 dell’all. all’O del 6 set. 2006 contro il lavoro nero, in vigore dal
 1° gen. 2008 (RU 2007 373).
 RS 822.41
 Nuovo testo giusta il n. 3 dell’all. all’O del 6 set. 2006 contro il lavoro nero, in vigore dal
 1° gen. 2008 (RU 2007 373).
-163 Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998
+164 Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998
 (RU 1998 151).
-164 Nuovo testo giusta il n. I dell’O del 16 nov. 2005, in vigore dal 1° gen. 2006
+165 Nuovo testo giusta il n. I dell’O del 16 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5261).
-165 Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998
+166 Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998
 (RU 1998 151).
-161
 162
+163
 
 41
 
@@ -2742,7 +2751,7 @@ Assicurazione contro le malattie e gli infortuni
 3 Se il datore di lavoro non provvede in merito, l’assicuratore fissa mediante deci-
 
 sione l’importo dovuto.
-Art. 121166
+Art. 121167
 
 Interessi di mora per i premi sostitutivi
 
@@ -2750,9 +2759,9 @@ Se l’importo dei premi sostitutivi è pari a quello semplice dei premi dovuti,
 
 Titolo settimo: Disposizioni diverse
 Capitolo 1: Procedura
-Art. 122167
-Art. 123168
-Art. 123a169
+Art. 122168
+Art. 123169
+Art. 123a170
 
 Diritto di accesso
 
@@ -2782,15 +2791,15 @@ d.
 l’attribuzione iniziale di un’azienda in classi e gradi del tariffario dei premi
 come pure la modifica di questa attribuzione;
 
-e.170 la riscossione di premi sostitutivi e l’attribuzione di un datore di lavoro a un
+e.171 la riscossione di premi sostitutivi e l’attribuzione di un datore di lavoro a un
 assicuratore da parte della cassa suppletiva;
 f.
 
-166
 167
 168
 169
 170
+171
 
 42
 
@@ -2807,7 +2816,7 @@ Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 199
 
 Assicurazione contro gli infortuni. O
 
-Art. 125171
+Art. 125172
 
 832.202
 
@@ -2816,12 +2825,12 @@ Spese di comunicazione e di pubblicazione di dati
 1 Nei casi di cui all’articolo 97 capoverso 6 della legge è riscosso un emolumento se
 
 la comunicazione dei dati richiede numerose copie o altre riproduzioni o ricerche
-particolari.172 L’ammontare dell’emolumento corrisponde agli importi fissati negli
-articoli 14 e 16 dell’ordinanza del 10 settembre 1969173 sulle tasse e spese nella
+particolari.173 L’ammontare dell’emolumento corrisponde agli importi fissati negli
+articoli 14 e 16 dell’ordinanza del 10 settembre 1969174 sulle tasse e spese nella
 procedura amministrativa.
 2 Per le pubblicazioni di cui all’articolo 97 capoverso 4 della legge è riscosso un
 
-emolumento a copertura delle spese.174
+emolumento a copertura delle spese.175
 3 L’emolumento può essere ridotto o condonato in caso di indigenza dell’assogget-
 
 tato o per altri gravi motivi.
@@ -2838,25 +2847,25 @@ danno alla salute.
 2 Finché è tenuto a prestazioni per l’aggravamento in atto del danno alla salute,
 
 l’assicuratore deve pure fornire le prestazioni per conseguenze tardive e ricadute di
-un infortunio pregresso.175 Le prestazioni saranno quindi effettuate dall’assicuratore
+un infortunio pregresso.176 Le prestazioni saranno quindi effettuate dall’assicuratore
 tenuto alle prestazioni per l’infortunio precedente.
 3 Se il beneficiario di una rendita assegnata per un infortunio precedente è vittima di
 
 un altro infortunio che modifica il grado d’invalidità, l’assicuratore tenuto alle
 prestazioni per il primo infortunio deve continuare a versare la rendita concessa fino
-allora. Il secondo assicuratore deve versare una rendita corrispondente alla differenza tra l’invalidità effettiva e quella esistente prima del secondo infortunio. Se l’assicurazione militare assegna, giusta l’articolo 4 capoverso 3 LAM176, assegna la
+allora. Il secondo assicuratore deve versare una rendita corrispondente alla differenza tra l’invalidità effettiva e quella esistente prima del secondo infortunio. Se l’assicurazione militare assegna, giusta l’articolo 4 capoverso 3 LAM177, assegna la
 rendita intera per menomazione al secondo organo geminato, l’assicuratore contro
 gli infortuni che dovrebbe assegnare una rendita per questa seconda menomazione
 versa il valore capitalizzato di detta rendita, senza indennità di rincaro, calcolata
-secondo le disposizioni legali a lui applicabili.177
+secondo le disposizioni legali a lui applicabili.178
 
-171
 172
 173
 174
 175
 176
 177
+178
 
 Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2913).
@@ -2885,9 +2894,9 @@ competente all’evento del nuovo infortunio risponde solo dei postumi di quest�
 tuni sia dell’assicurazione militare, l’assicuratore contro gli infortuni comunica
 all’assicurazione militare l’ammontare della propria rendita o della rendita complementare. Ambedue gli assicuratori determinano le loro rendite secondo le rispettive
 disposizioni legali.
-6 ...178
+6 ...179
 
-Art. 127179
+Art. 127180
 Art. 128
 
 Prestazioni in caso d’infortunio e malattia
@@ -2896,24 +2905,24 @@ Prestazioni in caso d’infortunio e malattia
 
 infortuni è tenuto a versare, per la durata del trattamento ospedaliero dei postumi
 dell’infortunio, le spese di cura, il rimborso delle spese e le indennità giornaliere per
-tutto il danno alla salute. L’assicuratore-malattie versa, a titolo sussidiario, le indennità giornaliere purché non vi sia sovrassicurazione.180
+tutto il danno alla salute. L’assicuratore-malattie versa, a titolo sussidiario, le indennità giornaliere purché non vi sia sovrassicurazione.181
 2 Se un assicurato malato s’infortuna in uno stabilimento di cura, l’assicuratore-
 
 malattie fornisce, per la durata del trattamento ospedaliero della malattia, le prestazioni assicurate per tutto il danno alla salute. L’assicuratore contro gli infortuni è
-liberato dall’obbligo di versare prestazioni per l’importo pari a quello dell’assicuratore-malattie.181
-Art. 129182
+liberato dall’obbligo di versare prestazioni per l’importo pari a quello dell’assicuratore-malattie.182
+Art. 129183
 
-178
 179
 180
+181
 
 Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3914).
 Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3914).
 Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998
 (RU 1998 151).
-181 Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998
+182 Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998
 (RU 1998 151).
-182 Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3914).
+183 Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3914).
 
 44
 
@@ -2922,9 +2931,9 @@ Assicurazione contro gli infortuni. O
 832.202
 
 Titolo ottavo: Giurisdizione
-Art. 130183
-Art. 131184
-Art. 132185
+Art. 130184
+Art. 131185
+Art. 132186
 
 Ricorso interposto dall’Ufficio federale
 
@@ -2935,7 +2944,7 @@ sentenze anche all’Ufficio federale.
 2 Contro le sentenze dei tribunali arbitrali cantonali, dei tribunali cantonali delle
 
 assicurazioni e del Tribunale amministrativo federale, l’Ufficio federale è autorizzato a interporre ricorso al Tribunale federale.
-Art. 133186
+Art. 133187
 
 Titolo nono: Assicurazione facoltativa
 Art. 134
@@ -2947,21 +2956,21 @@ Facoltà d’assicurarsi
 come lavoratore.
 2 Le persone che raggiungono l’età dell’AVS possono stipulare una nuova assicura-
 
-zione facoltativa solo se sono state assicurate d’obbligo durante tutto l’anno precedente.187
+zione facoltativa solo se sono state assicurate d’obbligo durante tutto l’anno precedente.188
 3 L’assicuratore può, nei casi fondati, ovvero se esistono danni alla salute importanti
 
 e duraturi nonché un pericolo particolare ai sensi dell’articolo 78 capoverso 2
-dell’ordinanza del 19 dicembre 1983188 sulla prevenzione degli infortuni, rifiutare di
-concludere un’assicurazione facoltativa.189
+dell’ordinanza del 19 dicembre 1983189 sulla prevenzione degli infortuni, rifiutare di
+concludere un’assicurazione facoltativa.190
 
-183
 184
 185
 186
-
 187
+
 188
 189
+190
 
 Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3914).
 Abrogato dal n. I dell’O del 15 dic. 1997, con effetto dal 1° gen. 1998 (RU 1998 151).
@@ -2994,7 +3003,7 @@ questa attività.
 3 Gli assicuratori di cui all’articolo 68 della legge assicurano a titolo facoltativo le
 
 altre persone le quali, senza occupare lavoratori, esercitano un’attività lucrativa
-indipendente, come pure i loro familiari collaboranti a questa attività.190
+indipendente, come pure i loro familiari collaboranti a questa attività.191
 Art. 136
 
 Base del rapporto assicurativo
@@ -3024,12 +3033,12 @@ tre mesi dopo la cessazione dell’attività lucrativa.
 
 fine di un anno di assicurazione, a condizione di osservare un preavviso, fissato nel
 contratto, che non superi i tre mesi. L’assicuratore beneficia dello stesso diritto. La
-disdetta deve essere in tal caso motivata per iscritto.191
+disdetta deve essere in tal caso motivata per iscritto.192
 4 L’assicuratore può escludere l’assicurato il quale, malgrado comminatoria scritta,
 
 non paga i premi o fa dichiarazioni inveritiere alla conclusione del contratto o in
 merito a un infortunio.
-Art. 138192
+Art. 138193
 
 Base di calcolo dei premi e delle prestazioni in contanti
 
@@ -3037,13 +3046,13 @@ Nei limiti dell’articolo 22 capoverso 1, i premi e le prestazioni in contanti 
 calcolati secondo il guadagno assicurato, il cui importo, pattuito alla conclusione del
 contratto, potrà essere modificato all’inizio di ogni anno civile. Per le persone eser-
 
-190
 191
+192
 
 RU 1985 606
 Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998
 (RU 1998 151).
-192 Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998
+193 Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998
 (RU 1998 151).
 
 46
@@ -3067,7 +3076,7 @@ premio va calcolato tenendo conto che l’assicurazione facoltativa dev’essere
 2 Nell’assicurazione facoltativa non è riscosso alcun premio supplementare per le
 
 indennità di rincaro e per la prevenzione degli infortuni e malattie professionali e
-degli infortuni non professionali.193
+degli infortuni non professionali.194
 Art. 140
 
 Indennità di rincaro
@@ -3080,32 +3089,32 @@ Capitolo 1: Abrogazione d’ordinanza
 Art. 141
 Sono abrogate:
 
-193
 194
 195
 196
 197
 198
+199
 
 a.
 
-l’ordinanza I del 25 marzo 1916194 sull’assicurazione contro gli infortuni;
+l’ordinanza I del 25 marzo 1916195 sull’assicurazione contro gli infortuni;
 
 b.
 
-l’ordinanza II del 3 dicembre 1917195 sull’assicurazione contro gli infortuni;
+l’ordinanza II del 3 dicembre 1917196 sull’assicurazione contro gli infortuni;
 
 c.
 
-l’ordinanza del 17 dicembre 1973196 sulle malattie professionali;
+l’ordinanza del 17 dicembre 1973197 sulle malattie professionali;
 
 d.
 
-l’ordinanza del 9 marzo 1954197 concernente l’assicurazione contro gli infortuni professionali e la prevenzione degli infortuni nell’agricoltura;
+l’ordinanza del 9 marzo 1954198 concernente l’assicurazione contro gli infortuni professionali e la prevenzione degli infortuni nell’agricoltura;
 
 e.
 
-l’ordinanza del 23 dicembre 1966198 che abroga le restrizioni alla libertà
+l’ordinanza del 23 dicembre 1966199 che abroga le restrizioni alla libertà
 contrattuale per le assicurazioni obbligatorie cantonali contro gli infortuni.
 
 Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998
@@ -3123,9 +3132,17 @@ Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 199
 Assicurazione contro le malattie e gli infortuni
 
 Capitolo 2: Modificazioni d’ordinanze
-Art. 142199
-Art. 143 e 144
-... 200
+Art. 142200
+Art. 143
+
+Ordinanza sull’assicurazione per la vecchiaia e per i superstiti
+
+... 201
+Art. 144
+
+Ordinanza sull’assicurazione per l’invalidità
+
+... 202
 
 Capitolo 3: Disposizioni transitorie
 Art. 145
@@ -3134,7 +3151,7 @@ Prestazioni assicurative per malattie professionali
 
 Dall’entrata in vigore della presente ordinanza sono effettuate prestazioni in esito a
 malattie menzionate nell’allegato 1 per le quali, giusta l’ordinanza del 17 dicembre
-1973201 sulle malattie professionali non vi era diritto.
+1973203 sulle malattie professionali non vi era diritto.
 Art. 146
 
 Indennità di rincaro
@@ -3143,7 +3160,7 @@ Nessuna indennità di rincaro è accordata sulle rendite per i superstiti versat
 il diritto precedente ai fratelli e sorelle, genitori o nonni dell’assicurato.
 Art. 147
 
-Decadenza dei contratti d’assicurazione esistenti202
+Decadenza dei contratti d’assicurazione esistenti204
 
 1 Con l’entrata in vigore della legge decadono tutti i contratti d’assicurazione contro
 
@@ -3158,24 +3175,25 @@ avvertire convenientemente gli assicurati in merito al diritto di disdetta.
 
 disdetta secondo il capoverso 2 può essere data per il rischio infortunio, salvo si
 tratti d’assicurazioni sulla vita.
-
-199
 200
 201
 202
+203
+204
 
 48
 
 Abrogato dal n. 4 dell’all. all’O del 27 giu. 1995 sull’assicurazione malattie, con effetto
 dal 1° ott. 1995 (RU 1995 3867).
-Le mod. possono essere consultate alla RU 1983 38.
+La mod. può essere consultata alla RU 1983 38.
+La mod. può essere consultata alla RU 1983 38.
 [RU 1974 47]
 Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998
 (RU 1998 151).
 
 Assicurazione contro gli infortuni. O
 
-Art. 147a203
+Art. 147a205
 
 832.202
 
@@ -3189,20 +3207,20 @@ Capitolo 4: Entrata in vigore
 Art. 148
 La presente ordinanza entra in vigore il 1° gennaio 1984.
 
-Disposizioni finali della modifica del 9 dicembre 1996204
+Disposizioni finali della modifica del 9 dicembre 1996206
 1 Le rendite complementari di cui negli articoli 20 capoverso 2 e 31 capoverso 4
 
 della legge, stabilite prima dell’entrata in vigore della presente modificazione, sono
 rette dal diritto previgente.
-2 Se, conformemente alle disposizioni transitorie della 10a revisione dell’AVS205, le
+2 Se, conformemente alle disposizioni transitorie della 10a revisione dell’AVS207, le
 
 rendite in corso dell’AVS e dell’AI sono sostituite da rendite di vecchiaia o
 d’invalidità del nuovo diritto, non si procede a un nuovo calcolo delle rendite
 complementari.
 
-203
-204
 205
+206
+207
 
 Introdotto dal n. I dell’O del 15 dic. 1997, in vigore dal 1° gen. 1998 (RU 1998 151).
 RU 1996 3456
@@ -3214,7 +3232,7 @@ RS 831.10
 
 Assicurazione contro le malattie e gli infortuni
 
-Allegato 1206
+Allegato 1208
 (art. 14, 77 lett. b)
 
 Malattie professionali
@@ -3263,7 +3281,7 @@ Bromo
 Cadmio e suoi composti
 Carbammati e i loro composti
 Carburo di calcio
-206
+208
 
 50
 
@@ -3451,7 +3469,7 @@ tropicali e subtropicali, per ragioni di lavoro
 
 Assicurazione contro gli infortuni. O
 
-Allegato 2207
+Allegato 2209
 (art. 25 cpv. 1)
 
 Calcolo dell’indennità giornaliera
@@ -3525,7 +3543,7 @@ Indennità giornaliera
 Numero di giorni: 22
 Totale: 22  111.– =
 
-207
+209
 
 fr.
 
@@ -3550,7 +3568,7 @@ Nuovo testo giusta il n. II dell’O del 15 dic. 1997, in vigore dal 1° gen. 19
 
 Assicurazione contro le malattie e gli infortuni
 
-Allegato 3208
+Allegato 3210
 (art. 36 cpv. 2)
 
 Calcolo dell’indennità per menomazione dell’integrità
@@ -3596,7 +3614,7 @@ Deturpazione molto grave del viso
 Perdita di un rene
 Perdita della milza
 
-208
+210
 
 54
 
