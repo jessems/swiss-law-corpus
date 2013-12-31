@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 10"
 title: "Loi sur les forêts"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/173622/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/173624/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31258"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Tableau historique
 du 20 mai 1999
 (Entrée en vigueur : 15 novembre 1999)
 
-Le GRAND CONSEIL de la République et canton de Genève
+Le GRAND CONSEIL de la République et canton de Genève ,
 vu l'article 50 de la loi fédérale sur les forêts, du 4 octobre 1991,
 décrète ce qui suit :
 
@@ -315,7 +315,7 @@ c) des prestations en nature et en services.
 Art. 58 Fonds forestier cantonal
 1 Le fonds forestier cantonal est destiné à financer, en tout ou en partie, les frais liés à l'action du département en matière forestière.
 2 Il est alimenté par :
-a) une annuité budgétaire de l'Etat;
+a) une attribution budgétaire annuelle de l'Etat; (11)
 b) les recettes de la vente des produits des forêts, propriétés du canton;
 c) les taxes perçues à titre de compensation financière conformément à l'article 9;
 d) la perception de la compensation d'avantages financiers considérables conformément à l'article 10;
@@ -407,6 +407,10 @@ Entrée en vigueur
 01.01.2011
 03.09.2012
 
+04.10.2013
+
+01.01.2014
+
 Modifications :
 1. n.t. : 11/2 phr. 1, 47
 2. n.t. : 63-64
@@ -420,3 +424,4 @@ Modifications :
 9. n.t. : rectification selon 7C/1, B 2 05 (63 (note), 63/1)
 10. n.t. : rectification selon 7C/1, B 2 05
 (11/2 phr. 1)
+11. n.t. : 58/2a
