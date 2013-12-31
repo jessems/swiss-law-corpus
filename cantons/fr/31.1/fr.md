@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "31.1"
 title: "Einführungsgesetz zum Strafgesetzbuch"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/24603/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/24604/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5506"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Loi
 du 6 octobre 2006
 
 d’application du code pénal (LACP)
-
 Le Grand Conseil du canton de Fribourg
 Vu le code pénal suisse du 21 décembre 1937, dans sa teneur selon les
 modifications du 13 décembre 2002 et du 24 mars 2006 (ci-après : le code
@@ -26,12 +25,8 @@ Décrète :
 CHAPITRE PREMIER
 Dispositions générales
 Art. 1
-
 Champ d’application
-
-1
-
-La présente loi régit l’application du code pénal. Elle détermine en
+1 La présente loi régit l’application du code pénal. Elle détermine en
 particulier les autorités compétentes et pose les règles en matière
 d’application et d’exécution des sanctions pénales.
 2 Elle fixe aussi les contraventions de police et les dispositions générales
@@ -39,9 +34,7 @@ applicables aux infractions de droit cantonal.
 3 La procédure pénale et les organes chargés de l’administration de la
 justice sont déterminés par la législation spéciale.
 Art. 2
-
 Droit complémentaire
-
 Le Conseil d’Etat édicte les dispositions nécessaires concernant
 notamment :
 a) l’application et l’exécution des sanctions pénales ;
@@ -63,19 +56,17 @@ Art. 3
 
 En général
 
-1
-
 Sauf disposition contraire, la Direction chargée de l’application et de
 l’exécution des sanctions pénales 1) est l’autorité compétente et l’autorité
 d’exécution au sens du code pénal.
 2 Les décisions des autorités administratives sont sujettes à recours
 conformément au code de procédure et de juridiction administrative.
+1
+
 1) Actuellement : Direction de la sécurité et de la justice.
 
 Art. 4
-
 Levée de l’interdiction d’exercer une profession
-
 L’autorité compétente pour lever l’interdiction d’exercer une profession ou
 pour en limiter la durée ou le contenu est le magistrat ou le président du
 tribunal qui a connu de la cause.
@@ -92,12 +83,12 @@ convention établissant le montant des dommages et intérêts ou de
 l’indemnité pour tort moral dû par l’auteur de l’infraction.
 3 La procédure est gratuite.
 4 Lors du jugement, le juge informe le lésé du prescrit de l'article 73 du
+
 code pénal et, le cas échéant, de celui de l'article 240 al. 4 du code de
 procédure pénale.
+
 Art. 6
-
 Violation d’une obligation d’entretien
-
 Les autorités suivantes ont qualité pour porter plainte pour violation d’une
 obligation d’entretien au sens de l’article 217 al. 1 du code pénal :
 a) la commission sociale ;
@@ -109,14 +100,11 @@ c) les justices de paix.
 
 Code pénal – Loi d'application
 
-Art. 7
-
 31.1
 
+Art. 7
 Grâce
-
 1 Le droit de grâce est exercé par le Grand Conseil dans les causes jugées
-
 par les autorités cantonales en application du code pénal, d’une autre loi
 fédérale ou du droit cantonal.
 2 Le recours en grâce, qui doit être motivé, est adressé au Conseil d’Etat.
@@ -127,10 +115,9 @@ renseignements utiles.
 suspension provisoire de la peine prononcée, jusqu’à droit connu sur le
 recours en grâce, notamment lorsque à défaut de cette mesure la grâce
 serait rendue illusoire.
+
 Art. 8
-
 Perquisition en droit pénal administratif
-
 L’autorité compétente pour désigner l’officier public qui assiste à la
 perquisition ordonnée en application de la loi fédérale sur le droit pénal
 administratif est le procureur général.
@@ -151,11 +138,8 @@ sur la justice.
 3 Seules les contraventions de droit cantonal commises sur le territoire du
 canton sont réprimées par le droit fribourgeois.
 Art. 10
-
 Droit applicable
-
 1 Les dispositions des articles 103 à 109 du code pénal sont applicables par
-
 analogie aux infractions au droit cantonal.
 
 3
@@ -164,17 +148,20 @@ Code pénal – Loi d'application
 
 31.1
 
-2
-
 Toutefois, sauf disposition légale contraire, les infractions au droit
 cantonal sont punissables même quand elles ont été commises par
 négligence.
 3 Les dispositions concernant la responsabilité de l’entreprise (art. 102 et
 102a du code pénal) s’appliquent par analogie.
+2
+
 4 Le minimum de l’amende est toujours de 50 francs.
+
 2. Contraventions de police
 Art. 11
+
 Contraventions à des prescriptions ou mesures de police
+
 Est punie d’amende la personne qui :
 a) contrevient aux décisions prises par l’autorité de police pour maintenir
 ou rétablir l’ordre, la sécurité et la tranquillité publics ;
@@ -195,6 +182,30 @@ Est punie d’amende la personne qui :
 a) en causant du désordre ou du tapage, trouble la tranquillité publique ;
 b) ne prend pas les mesures propres à éviter que les cris d’animaux dont
 elle a la garde n’importunent les habitants.
+Art. 12a
+
+Interdiction de se masquer et de porter des objets dangereux
+
+1 La personne qui se rend méconnaissable ou porte des objets propres à
+
+porter atteinte à l’intégrité corporelle ou à causer un dommage matériel lors
+de manifestations impliquant un usage accru du domaine public est punie
+de l’amende.
+2 Le préfet peut, sur le préavis de la Police cantonale et de la commune
+concernée, autoriser des exceptions en rapport avec le but de la
+manifestation.
+
+4
+
+Code pénal – Loi d'application
+
+31.1
+
+Le matériel porté ou utilisé en violation de l’interdiction peut être
+séquestré par la Police cantonale au titre de mesures de sûreté provisoire,
+au sens de l’article 263 al. 3 CPP.
+3
+
 Art. 13
 
 Mendicité
@@ -207,13 +218,6 @@ Soustraction de produits de peu de valeur
 La personne qui, dans le dessein de se les approprier sans droit, soustrait du
 bois sur pied ou des produits agricoles ou horticoles non récoltés de peu de
 valeur est, sur plainte, punie de l’amende.
-
-4
-
-Code pénal – Loi d'application
-
-31.1
-
 CHAPITRE 4
 Exécution des sanctions pénales
 Art. 15
@@ -231,18 +235,25 @@ la législation sur les Etablissements de Bellechasse et sur les prisons.
 2 L’exécution du travail d’intérêt général est régie par la législation
 spéciale.
 Art. 16
-
 b) Début de l’exécution
-
 L’autorité chargée de l’application des sanctions pénales fixe le début de
 l’exécution des jugements entrés en force, à moins que le juge compétent
 n’ait ordonné l’exécution immédiate ou que le condamné n’exécute déjà la
 peine ou la mesure à sa demande.
 Art. 17
+
 c) Frais d’exécution
+
 Le condamné participe aux frais d’exécution des peines et des mesures
 conformément aux dispositions du droit fédéral et du concordat latin sur la
 détention pénale des adultes.
+
+5
+
+Code pénal – Loi d'application
+
+31.1
+
 Art. 18
 
 Peines pécuniaires, amendes et frais de procédure
@@ -251,36 +262,25 @@ Le recouvrement des peines pécuniaires, des amendes et des frais de
 procédure ainsi que les mesures y relatives incombent à l’autorité qui a
 rendu la décision.
 Art. 19
-
 b) Créances et remise de frais
-
 1 Les créances de frais de l’Etat sont soumises à la prescription décennale et
-
 productives d’intérêts. Les dispositions du code des obligations sont
 applicables par analogie.
 2 Le produit des peines pécuniaires et des amendes est, sauf disposition
 contraire, attribué à l’Etat.
 3 Les remises de frais de procédure et le sursis au paiement sont régis par le
 code de procédure pénale.
-5
-
-Code pénal – Loi d'application
-
 Art. 20
-
-31.1
-
 Autres mesures
-
-1
-
-Les autres mesures sont exécutées conformément aux dispositions du
+1 Les autres mesures sont exécutées conformément aux dispositions du
 droit fédéral et de la législation cantonale. L’article 5 est réservé.
 2 Les dispositions réglant le partage des valeurs patrimoniales confisquées
 sont réservées. Le produit des confiscations est, sauf disposition contraire,
 attribué à l’Etat.
 Art. 21
+
 Communication de données personnelles
+
 L’autorité chargée de l’application des sanctions pénales, l’autorité chargée
 de l’assistance de probation et les autorités d’exécution des peines peuvent
 se communiquer, par voie d’appel, les données servant à l’identification des
@@ -289,11 +289,20 @@ prononcées.
 CHAPITRE 5
 Dispositions finales
 Art. 22
+
 Abrogations
+
 Sont abrogées :
 a) la loi du 9 mai 1974 d’application du code pénal (RSF 31.1) ;
 b) la loi du 7 décembre 1967 concernant la modification du tarif, la
 perception et la répartition des amendes (RSF 31.6).
+
+6
+
+Code pénal – Loi d'application
+
+31.1
+
 Art. 23
 Modifications
 Les actes législatifs suivants sont modifiés selon les dispositions figurant
@@ -309,13 +318,6 @@ dans l’annexe, qui fait partie intégrante de la présente loi :
 canton de Fribourg (RSF 210.1) ;
 7. la loi du 20 septembre 1967 sur le notariat (RSF 261.1) ;
 8. le code du 28 avril 1953 de procédure civile (RSF 270.1) ;
-
-6
-
-Code pénal – Loi d'application
-
-31.1
-
 9. le code du 14 novembre 1996 de procédure pénale (CPP) (RSF 32.1) ;
 10. la loi du 2 octobre 1996 sur les Etablissements de Bellechasse (RSF
 341.1.1) ;
@@ -337,6 +339,12 @@ diminution de l’aire agricole (RSF 635.6.1) ;
 (RSF 710.1) ;
 19. la loi du 12 novembre 1964 sur la police du feu et la protection contre
 les éléments naturels (RSF 731.0.1) ;
+7
+
+Code pénal – Loi d'application
+
+31.1
+
 20. la loi du 6 mai 1965 sur l’assurance des bâtiments contre l’incendie et
 les autres dommages (RSF 732.1.1) ;
 21. la loi du 15 décembre 1967 sur les routes (RSF 741.1) ;
@@ -352,12 +360,6 @@ la circulation routière (LALCR) (RSF 781.1) ;
 28. la loi du 26 septembre 1990 sur les allocations familiales (RSF 836.1) ;
 29. la loi du 24 novembre 1859 concernant la sanctification des dimanches
 et fêtes (RSF 865.1) ;
-7
-
-Code pénal – Loi d'application
-
-31.1
-
 30. la loi du 26 septembre 1985 encourageant la construction de logements
 à caractère social (RSF 87.2) ;
 31. la loi du 16 mai 1961 sur l’amélioration des espèces bovine, chevaline
@@ -376,9 +378,15 @@ Entrée en vigueur
 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi. 1)
 1) Date d’entrée en vigueur : 1er janvier 2007 (ACE 28.11.2006).
 
+8
+
+Code pénal – Loi d'application
+
+31.1
+
 ANNEXE
 Modification d’actes législatifs
 Les actes législatifs mentionnés à l’article 23 sont modifiés comme il suit :
 …
 
-8
+9

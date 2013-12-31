@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "31.1"
 title: "Einführungsgesetz zum Strafgesetzbuch"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/24603/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/24604/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5506"
 format: "pdf"
 ---
@@ -213,10 +213,12 @@ a) wer durch Unordnung oder Lärm die öffentliche Ruhe stört;
 b) wer nicht die geeigneten Massnahmen trifft, um die Anwohner vor
 Belästigung durch Schreie von in seiner Obhut stehenden Tieren zu
 schützen.
-Art. 13
-Bettelei
-Wer aus Gewinnsucht oder Arbeitsscheu bettelt oder Kinder oder andere
-von ihm abhängige Personen betteln schickt, wird mit Busse bestraft.
+Art. 12a
+
+Vermummungsverbot und Verbot des Mitführens gefährlicher
+Gegenstände
+1 Wer sich bei Veranstaltungen mit einem gesteigerten Gemeingebrauch
+des öffentlichen Grundes unkenntlich macht oder Gegenstände mit sich
 
 4
 
@@ -224,6 +226,25 @@ Strafgesetzbuch – Einführungsgesetz
 
 31.1
 
+führt, die die körperliche Integrität schädigen oder materielle Schäden
+verursachen können, wird mit Busse bestraft.
+2 Die Oberamtsperson kann, auf Antrag der Kantonspolizei und der
+betroffenen Gemeinde, je nach Zweck der Veranstaltung Ausnahmen
+bewilligen.
+3 Gegenstände, die in Verletzung des Verbots mitgeführt oder verwendet
+werden,
+können
+von
+der
+Kantonspolizei
+als
+provisorische
+Sicherheitsmassnahme im Sinne von Artikel 263 Abs. 3 StPO
+beschlagnahmt werden.
+Art. 13
+Bettelei
+Wer aus Gewinnsucht oder Arbeitsscheu bettelt oder Kinder oder andere
+von ihm abhängige Personen betteln schickt, wird mit Busse bestraft.
 Art. 14
 Entwendung von Gegenständen von geringem Wert
 Wer jemandem stehendes Holz oder ungeerntete Feld- oder Gartenfrüchte
@@ -248,18 +269,20 @@ von Bellechasse und über die Gefängnisse.
 Der Vollzug der gemeinnützigen Arbeit wird durch die
 Spezialgesetzgebung geregelt.
 Art. 16
-
 b) Beginn der Vollstreckung
-
 Das für den Vollzug der strafrechtlichen Sanktionen zuständige Amt
 bestimmt den Beginn der Vollstreckung der rechtskräftigen Urteile, sofern
 nicht der zuständige Richter die sofortige Vollstreckung angeordnet hat
+5
+
+Strafgesetzbuch – Einführungsgesetz
+
+31.1
+
 oder der Verurteilte sich auf eigenes Verlangen bereits im Straf- oder
 Massnahmenvollzug befindet.
 Art. 17
-
 c) Vollzugskosten
-
 Der Verurteilte beteiligt sich gemäss den Bestimmungen des Bundesrechts
 und des Konkordats über den strafrechtlichen Freiheitsentzug an
 Erwachsenen an den Kosten des Straf- oder Massnahmenvollzugs.
@@ -270,12 +293,6 @@ a) Inkasso
 Die Behörde, die den Entscheid erlassen hat, ist für das Inkasso der
 Geldstrafe, der Busse und der Verfahrenskosten sowie für die damit
 zusammenhängenden Massnahmen zuständig.
-
-5
-
-Strafgesetzbuch – Einführungsgesetz
-
-31.1
 
 Art. 19
 b) Forderungen und Kostenerlass
@@ -303,6 +320,13 @@ die für die Bewährungshilfe zuständige Behörde und die
 Strafvollzugsbehörden können einander mit einem Abrufverfahren Daten
 bekannt geben, die zur Identifizierung der verurteilten Personen dienen
 oder die die ausgesprochenen strafrechtlichen Sanktionen betreffen.
+
+6
+
+Strafgesetzbuch – Einführungsgesetz
+
+31.1
+
 5. KAPITEL
 Schlussbestimmungen
 Art. 22
@@ -315,19 +339,11 @@ a) das Einführungsgesetz vom 9. Mai 1974 zum Strafgesetzbuch (SGF
 b) das Gesetz vom 7. Dezember 1967 betreffend Änderung des Tarifs, des
 Bezuges und der Verteilung der Bussen (SGF 31.6).
 Art. 23
-
 Änderung bisherigen Rechts
-
 Folgende Erlasse werden gemäss den Bestimmungen des Anhangs, der
 einen integrierenden Bestandteil dieses Gesetzes bildet, geändert:
 1. das Gesetz vom 23. Mai 1986 über die Einwohnerkontrolle (SGF
 114.21.1);
-6
-
-Strafgesetzbuch – Einführungsgesetz
-
-31.1
-
 2. das Gesetz vom 22. November 1949 über die Gerichtsorganisation
 (SGF 131.0.1);
 3. das Gesetz vom 12. Dezember 2002 über den Anwaltsberuf (AnwG)
@@ -348,6 +364,13 @@ und die Orientierungsschule (Schulgesetz) (SGF 411.0.1);
 -prophylaxe (SGF 413.5.1);
 13. das Gesetz vom 6. Juni 2000 über die direkten Kantonssteuern (DStG)
 (SGF 631.1);
+
+7
+
+Strafgesetzbuch – Einführungsgesetz
+
+31.1
+
 14. das Gesetz vom 1. Mai 1996 über die Handänderungs- und
 Grundpfandrechtssteuern (SGF 635.1.1);
 15. das Gesetz vom 14. Dezember 1967 über die Besteuerung der
@@ -364,12 +387,6 @@ Brand und andere Schäden (SGF 732.1.1);
 21. das Strassengesetz vom 15. Dezember 1967 (SGF 741.1);
 22. das Gesetz vom 26. November 1975 über den Wasserbau (SGF
 743.0.1);
-7
-
-Strafgesetzbuch – Einführungsgesetz
-
-31.1
-
 23. das Gesetz vom 4. Februar 1972 über die öffentlichen Sachen (SGF
 750.1);
 24. das Gesetz vom 12. November 1981 zur Ausführung der
@@ -388,6 +405,13 @@ Pferde- und Kleinviehzucht (SGF 913.0.1);
 32. das Gesetz vom 2. März 1999 über den Wald und den Schutz vor
 Naturereignissen (WSG) (SGF 921.1);
 33. das Gesetz vom 6. November 1986 über die Reklamen (SGF 941.2);
+
+8
+
+Strafgesetzbuch – Einführungsgesetz
+
+31.1
+
 34. das Gesetz vom 19. Februar 1992 über die Spielapparate und die
 Spielsalons (SGF 946.1);
 35. das Gesetz vom 24. September 1991 über die öffentlichen Gaststätten
@@ -403,4 +427,5 @@ ANHANG
 Änderung von Erlassen
 Die in Artikel 23 aufgeführten Erlasse werden wie folgt geändert:
 …
-8
+
+9
