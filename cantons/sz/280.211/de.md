@@ -1,24 +1,24 @@
 ---
 jurisdiction: "SZ"
 number: "280.211"
-title: "Reglement zur Anwaltsverordnung"
+title: "Anwaltsreglement"
 lang: "de"
-version: "2003-02-05"
-source: "https://www.lexfind.ch/tolv/84379/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/84381/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17081"
 format: "pdf"
 ---
 
 280.211
-Reglement zur Anwaltsverordnung
+Anwaltsreglement
 
 1
 
 (Vom 14. Januar 2003)
 
 Das Kantonsgericht Schwyz,
-gestützt auf §§ 9, 10 Abs. 2 und 19 Abs. 2 der Verordnung über den Rechtsan2
-waltsberuf vom 29. Mai 2002,
+gestützt auf §§ 9, 10 Abs. 2 und 19 Abs. 2 des kantonalen Anwaltsgesetzes vom
+29. Mai 2002, 2
 
 beschliesst:
 I. Allgemeine Bestimmungen
@@ -38,23 +38,21 @@ II. Anwaltspraktikum
 
 1. Zulassung zum Praktikum
 
-1
-
 Die Präsidentin oder der Präsident der Anwaltskommission lässt Personen auf
 schriftliches Gesuch zum Anwaltspraktikum zu.
 2
 Dem Gesuch beizulegen sind:
 a) Geburts- oder Heimatschein,
 b) Straf- und Betreibungsregisterauszug,
-c) Ausweis über den Erwerb eines Hochschulabschlusses im Sinne von § 8
-lit. a Anwaltsverordnung,
+c) Ausweis über den Erwerb eines Hochschulabschlusses im Sinne von § 8 lit.
+a kantonales Anwaltsgesetz,
 d) kurze Darstellung des Lebenslaufes, Studienganges und der bisherigen praktischen Tätigkeit,
 e) Ausweis über die Bezahlung der Gebühr für die Zulassung zum Praktikum.
+1
+
 §3
 
 2. Anforderungen an das Praktikum
-
-1
 
 Das Anwaltspraktikum dauert mindestens ein Jahr und ist im Kanton Schwyz
 zu absolvieren.
@@ -63,30 +61,31 @@ Während mindestens einem halben Jahr hat die Ausbildung unter der Aufsicht
 und Verantwortung einer im Anwaltsregister des Kantons Schwyz aufgeführten
 Person zu erfolgen. Die Anwaltskommission bezeichnet die geeigneten Stellen,
 wo die restliche Praktikumszeit erfüllt werden kann.
-SRSZ 31.1.2003
+1
+
+SRSZ 1.2.2014
 
 1
 
 280.211
-3
-
 Die Anwaltskommission kann aus wichtigen Gründen eine andere Gestaltung
 des Praktikums bewilligen.
+
+3
+
 §4
 
 3. Vertretungsbefugnis
 
-1
-
 Zum Praktikum zugelassene Personen sind während ihrer Tätigkeit auf einer
-Anwaltskanzlei zur Parteivertretung im Sinne von § 2 Abs. 1 Anwaltsverordnung
-berechtigt.
+Anwaltskanzlei zur Parteivertretung im Sinne von § 2 Abs. 1 kantonales Anwaltsgesetz berechtigt.
 2
 Die für die Ausbildung verantwortliche Person meldet der Anwaltskommission
 Beginn und Ende des Praktikums auf ihrer Kanzlei.
 3
-Die Vertretungsbefugnis erlischt mit dem Ende des Praktikums auf einer
-Kanzlei, spätestens aber drei Jahre nach der Zulassung zum Anwaltspraktikum.
+Die Vertretungsbefugnis erlischt mit dem Ende des Praktikums auf einer Kanzlei, spätestens aber drei Jahre nach der Zulassung zum Anwaltspraktikum.
+1
+
 III. Kantonale Anwaltsprüfung
 §5
 
@@ -107,8 +106,6 @@ mündlichen Teil wird nur zugelassen, wer den schriftlichen Teil bestanden hat.
 
 3. Schriftliche Prüfung
 
-1
-
 Die schriftliche Prüfung umfasst die Lösung von zwei Aufgaben:
 a) aus dem eidgenössischen und kantonalen Privat- und/oder Strafrecht inklusive Prozess- und Vollstreckungsrecht,
 b) aus dem eidgenössischen und kantonalen Staats- und/oder Verwaltungsrecht.
@@ -122,17 +119,19 @@ Hilfsmittel zur Verfügung stehen, und bestimmen die Prüfungstermine.
 Beurteilt die Mehrheit der Mitglieder der Anwaltskommission eine schriftliche
 Arbeit als ungenügend, kann sie nach Ablauf von mindestens drei Monaten
 wiederholt werden.
-§8
 1
+
+§8
 
 4. Mündliche Prüfung
 
 Die Anwaltskommission setzt jährlich die Termine für die mündlichen Prüfungen fest und veröffentlicht diese im Amtsblatt.
+
+1
+
 2
 
 280.211
-2
-
 Die mündliche Prüfung dauert zwei Stunden und erstreckt sich auf folgende,
 auf die Mitglieder der Anwaltskommission verteilte Fächer:
 a) Privatrecht,
@@ -145,6 +144,8 @@ In den einzelnen Fächern wird auch das wichtigste interkantonale und internatio
 Beurteilt die Mehrheit der Mitglieder der Anwaltskommission die mündliche
 Prüfung als ungenügend, bestimmt die Anwaltskommission, wann die Prüfung
 frühestens wiederholt werden kann.
+2
+
 §9
 
 5. Beurteilung
@@ -156,10 +157,7 @@ und die sprachlichen Fähigkeiten zu berücksichtigen.
 
 6. Eröffnung des Prüfungsergebnisses und Wiederholungen
 
-1
-
-Das Ergebnis der schriftlichen Prüfung wird schriftlich, dasjenige der mündlichen Prüfung in der Regel mündlich eröffnet. Innert 30 Tagen kann eine
-schriftliche Begründung des Ergebnisses verlangt werden.
+Das Ergebnis der schriftlichen Prüfung wird schriftlich, dasjenige der mündlichen Prüfung in der Regel mündlich eröffnet. Innert 30 Tagen kann eine schriftliche Begründung des Ergebnisses verlangt werden.
 2
 Die schriftlichen Prüfungsaufgaben und die mündliche Prüfung können je
 einmal wiederholt werden. Bei zweimaligem Misserfolg gilt die Anwaltsprüfung
@@ -167,14 +165,14 @@ als nicht bestanden.
 3
 Eine nicht bestandene Anwaltsprüfung kann erst nach Ablauf der von der
 Anwaltskommission festgesetzten Frist wiederholt werden.
+1
+
 IV. Anforderungen an die Eignungsprüfung sowie das Gespräch zur Prüfung der
 beruflichen Fähigkeiten für Angehörige von Mitgliedstaaten der EU oder der
 EFTA
 § 11
 
 1. Eignungsprüfung
-
-1
 
 Wer die Eignungsprüfung im Sinne von Art. 31 BGFA ablegen will, hat sich bei
 der Präsidentin oder dem Präsidenten der Anwaltskommission schriftlich anzumelden und folgende Unterlagen beizubringen:
@@ -187,20 +185,21 @@ Die Anwaltskommission legt unter Berücksichtigung der Ausbildung und der
 Berufserfahrung im Einzelfall fest, welche Fächer schriftlich und mündlich
 geprüft werden. Zu berücksichtigen sind insbesondere die Fächer, deren Kenntnis wesentliche Voraussetzung für die Ausübung des Anwaltsberufes in der
 Schweiz ist.
-SRSZ 31.1.2003
+1
+
+SRSZ 1.2.2014
 
 3
 
 280.211
-3
-
 Die Zulassung zur Eignungsprüfung sowie deren Durchführung richtet sich im
 Übrigen nach den Bestimmungen zur Anwaltsprüfung.
+
+3
+
 § 12
 
 2. Gespräch zur Prüfung der beruflichen Fähigkeiten
-
-1
 
 Wer sich einem Gespräch zur Prüfung der beruflichen Fähigkeiten im Sinne
 von Art. 30 bzw. 32 BGFA stellen will, hat sich bei der Präsidentin oder dem
@@ -216,6 +215,7 @@ des Gespräches die praktische Erfahrung zur Vertretung von Parteien vor schweiz
 Hält die Anwaltskommission auf Grund des Gespräches dafür, dass die ersuchende Person praktisch noch nicht in der Lage ist, die Anwaltstätigkeit im
 schweizerischen Recht auszuüben, ordnet sie eine Wiederholung des Gespräches
 an.
+1
 
 V. Gebühren
 § 13
@@ -229,13 +229,14 @@ festgesetzt.
 2. Prüfungsgebühren
 
 1
-
-Die Gebühren für die kantonale Anwaltsprüfung bzw. die Eignungsprüfung betragen:
+Die Gebühren für die kantonale Anwaltsprüfung bzw. die Eignungsprüfung
+betragen:
 a) für eine ganze Prüfung
-Fr. 1'000.-b) für eine schriftliche Arbeit bzw. Wiederholung
+Fr. 1000.-b) für eine schriftliche Arbeit bzw. Wiederholung
 Fr. 200.-c) für die mündliche Prüfung bzw. Wiederholung
 Fr. 500.-2
 Wird die schriftliche Prüfung nicht bestanden, werden Fr. 500.-- zurückerstattet.
+
 § 15
 
 3. Gesprächsgebühr
@@ -243,9 +244,7 @@ Wird die schriftliche Prüfung nicht bestanden, werden Fr. 500.-- zurückerstatt
 Die Gebühren für ein Gespräch zur Prüfung der beruflichen Fähigkeiten betragen:
 a) erstmaliges Gespräch
 Fr. 600.-b) wiederholtes Gespräch
-Fr. 400.--
-
-4
+Fr. 400.-4
 
 280.211
 V. Übergangs- und Schlussbestimmungen
@@ -253,20 +252,17 @@ V. Übergangs- und Schlussbestimmungen
 
 1. Übergangsbestimmungen
 
-1
-
 Vor dem Inkrafttreten dieses Reglements für die kantonale Anwaltsprüfung
 eingegangene Anmeldungen werden nach bisherigem Prüfungsverfahren abgewickelt.
 2
 Bewerber die vor dem Inkrafttreten dieses Reglements die Anwaltsprüfung
 nicht bestanden und sich noch nicht für die Wiederholung der Anwaltsprüfung
 angemeldet haben, legen die Prüfung nach neuem Recht ab.
+1
 
 § 17
 
-2. Abänderung des Prüfungsreglements für Notare
-
-3
+2. Abänderung des Prüfungsreglements für Notare 3
 
 § 1 Abs. 2
 Die Präsidentin oder der Präsident der Prüfungskommission nimmt die Anmeldungen für die Prüfung entgegen, bestimmt den Referenten für die schriftliche
@@ -276,13 +272,9 @@ Prüfung und verteilt die Fächer der Prüfung auf die Mitglieder der Kommission
 
 3. Aufhebung bisherigen Rechts und Inkrafttreten
 
-1
-
 Dieses Reglement tritt mit der Aufhebung des Reglements für die Erteilung
-4
-und den Entzug des Rechtsanwaltspatentes vom 28. Oktober 1952 durch den
-5
-Kantonsrat in Kraft.
+und den Entzug des Rechtsanwaltspatentes vom 28. Oktober 1952 4 durch den
+Kantonsrat in Kraft. 5
 2
 Mit dem Inkrafttreten des Reglements wird der Beschluss über die Gebühren
 für die Anwaltsprüfung vom 18. März 1977 aufgehoben.
@@ -291,16 +283,19 @@ Nach dem Inkrafttreten wird das Reglement im Amtsblatt veröffentlicht und in
 die Gesetzsammlung aufgenommen.
 1
 
-Abl 2003 202.
+1
+
+Abl 2003 202 mit Änderungen vom 16. Dezember 2013 (GGE 2013 3).
 SRSZ 280.110.
 3
 SRSZ 213.511.
 4
 GS 13-415.
 5
-In Kraft getreten am 5. Februar 2003.
+In Kraft getreten am 5. Februar 2003; Änderungen vom 16. Dezember 2013 am 1. Januar
+2014 (Abl 2014 82) in Kraft getreten.
 2
 
-SRSZ 31.1.2003
+SRSZ 1.2.2014
 
 5
