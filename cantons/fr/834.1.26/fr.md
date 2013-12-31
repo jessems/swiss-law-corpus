@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.1.26"
 title: "Beschluss über die Kostenbeteiligung der in Sonderheimen untergebrachten Personen"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/29222/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/29224/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6159"
 format: "pdf"
 ---
@@ -39,8 +39,11 @@ sociales,
 Arrête :
 Art. 1
 1 Les représentants légaux contribuent aux frais de placements de mineurs
+
 dans les institutions spécialisées.
+
 2 Pour les mineurs placés dans les écoles spéciales reconnues par l’Office
+
 fédéral des assurances sociales et pour les mineurs impotents, la
 contribution est de :
 
@@ -50,8 +53,8 @@ Contribution aux frais des institutions spécialisées – A
 
 834.1.26
 
-a) 13 fr. 50 par nuit pour les pensionnaires internes ;
-b) 6 fr. 50 par repas pour les élèves externes ;
+a) 16 francs par nuit pour les pensionnaires internes ;
+b) 8 francs par repas pour les élèves externes ;
 c) 18 francs par jour et 15 francs par nuit pour les mineurs invalides
 confiés à des unités assurant l’accueil temporaire en fin de semaine ou
 durant les vacances et les mineurs qui, en cas de force majeure, sont
