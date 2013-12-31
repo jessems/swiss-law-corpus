@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "213.513"
-title: "Regierungsbeschluss über die Lohnansätze für die Volksschul-Lehrpersonen im Jahr 2013"
+title: "Regierungsbeschluss über die Lohnansätze für die Volksschul-Lehrpersonen im Jahr 2014"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/75089/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/75096/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14923"
 format: "pdf"
 ---
@@ -15,26 +15,27 @@ Gesetzessammlung des Kantons St.Gallen
 
 Regierungsbeschluss
 über die Lohnansätze für die Volksschul-Lehrpersonen im Jahr
-2013
-vom 4. Dezember 2012 (Stand 1. Januar 2013)
+2014
+vom 3. Dezember 2013 (Stand 1. Januar 2014)
 
 Die Regierung
-erlässt in Ausführung von Art. 18 des Gesetzes über den Lohn der Volksschullehrer vom 30. November 19711.
-als Beschluss:2
+erlässt in Ausführung von Art. 18 des Gesetzes über den Lohn der Volksschullehrer vom 30. November 19711
+als Beschluss: 2
 Art. 1
 
 Lohnansätze
 
+Für den Lohn der Volksschul-Lehrpersonen im Jahr 2014 gelten die Ansätze gemäss Anhang zu diesem Beschluss.
 1
 
-Für den Lohn der Volksschul-Lehrpersonen im Jahr 2013 gelten die Ansätze gemäss Anhang zu diesem Beschluss.
 Art. 2
 
 Aufhebung bisherigen Rechts
 
+Der Regierungsbeschluss über die Lohnansätze für die Volksschul-Lehrpersonen
+im Jahr 2013 vom 4. Dezember 20123 wird aufgehoben.
 1
 
-Der Regierungsbeschluss über die Besoldungsansätze für die Volksschul-Lehrpersonen im Jahr 2012 vom 13. Dezember 20113 wird aufgehoben.
 Art. 3
 1
 
@@ -44,14 +45,14 @@ Art. 3
 
 Vollzug
 
-Dieser Beschluss wird im Jahr 2013 angewendet.
+Dieser Beschluss wird im Jahr 2014 angewendet.
 
-sGS 213.51
-Im Amtlichen Schulblatt veröffentlicht am 15. Januar 2013 (SchBl 2013, Nr. 1); in Vollzug ab
-1. Januar 2013.
-nGS 46–103
+sGS 213.51.
+Im Amtlichen Schulblatt veröffentlicht am 15. Januar 2014 (SchBl 2014, Nr. 1); im Amtsblatt
+veröffentlicht am 16. Dezember 2013, ABl 2013, 3439; in Vollzug ab 1. Januar 2014.
+nGS 47-117 (sGS 213.513).
 
-nGS 47–117
+nGS 2014-005
 
 213.513
 
@@ -63,30 +64,32 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-47–117
+2014-005
 
 Erlassdatum Vollzugsbeginn
-04.12.2012
-01.01.2013
+03.12.2013
+01.01.2014
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
-04.12.2012
-01.01.2013
-Erlass
+Erlassdatum Vollzugsbeginn
+03.12.2013
+01.01.2014
 
 2
+
+Bestimmung
+Erlass
 
 Änderungstyp
 Grunderlass
 
 nGS-Fundstelle
-47–117
+2014-005
 
 213.513
 Anhang
 
-Lohn und Lohnzulagen der Volksschul-Lehrpersonen im Jahr 2013
+Lohn und Lohnzulagen der Volksschul-Lehrpersonen im Jahr 2014
 1. Lohn
 Primar-Lehrpersonen
 sowie Arbeits- und
@@ -473,13 +476,13 @@ D4 . . . . . . . . . . . . . . . . . . . .
 Lehrpersonen mit mehr als drei Klassen  . . . . . . . . . . . . . . . . . . . . . . . . . .
 Primar-Lehrpersonen mit drei Klassen und wenigstens 16 Schülerinnen
 und Schülern . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Klassenlehrerzulage Kindergarten / Primarschule  . . . . . . . . . . . . . . . . . .
+Klassenlehrerzulage Kindergarten / Primarschule . . . . . . . . . . . . . . . . . . .
 Klassenlehrerzulage Oberstufe / Kleinklassen  . . . . . . . . . . . . . . . . . . . . . .
 
 3. Sozialzulagen
 Jährliche Kinder- und Ausbildungszulagen für in der Schweiz wohnhafte Kinder:
 – für das erste und zweite Kind je  . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-– für das dritte und jedes weitere Kind je  . . . . . . . . . . . . . . . . . . . . . . .
+– für das dritte und jedes weitere Kinde je . . . . . . . . . . . . . . . . . . . . . . .
 – Ausbildungszulage  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Geburtszulage  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
@@ -497,4 +500,6 @@ Fr.
 1360.—
 
 4. Besondere Leistungsprämien
-Für besondere Leistungsprämien stehen 0,2 Prozent der Lohnsumme der Lehrpersonen der Volksschule, einschliesslich Arbeitgeberbeiträge an die Personalversicherungen, zur Verfügung. Massgebend ist die Rechnung 2012.
+Für besondere Leistungsprämien stehen 0,2 Prozent der Lohnsumme der Lehrpersonen
+der Volksschule, einschliesslich Arbeitgeberbeiträge an die Personalversicherungen,
+zur Verfügung. Massgebend ist die Rechnung 2013.
