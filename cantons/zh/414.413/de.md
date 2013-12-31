@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.413"
 title: "Verordnung über das besondere Aufnahmeverfahren an der Pädagogischen Hochschule"
 lang: "de"
-version: "2010-11-26"
-source: "https://zh.odat.ch/cc/414.413-071.html"
+version: "2014-01-01"
+source: "https://zh.odat.ch/cc/414.413-083.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22349"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -73,11 +73,12 @@ Wer einen Studiengang der Kindergartenstufe mit dem «Bachelor of Pre-Primary Ed
 
 Wer einen Studiengang der Sekundarstufe I mit dem «Master of Arts in Secondary Education» abschliessen will, muss über einen Bachelorabschluss auf Hochschulstufe oder einen gleichwertigen Ausbildungsausweis in einem dem Studium verwandten Fachbereich oder in einem auf der Sekundarstufe unterrichteten Fach verfügen.
 
-###### § 10 Geltungsdauer
+###### § 10[^5] Geltungsdauer
 
-Diese Verordnung gilt bis 31. Dezember 2013.
+Diese Verordnung gilt bis 31. Dezember 2015.
 
 [^1]: OS 65, 877; Begründung siehe ABl 2010, 2612.
 [^2]: Inkrafttreten: 26. November 2010.
 [^3]: LS 414.41.
 [^4]: LS 414.412.
+[^5]: Fassung gemäss RRB vom 20. November 2013 (OS 68, 509; ABl 2013-11-29). In Kraft seit 1. Januar 2014.
