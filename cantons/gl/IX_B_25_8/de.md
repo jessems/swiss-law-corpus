@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX B/25/8"
 title: "Vollzugsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/37543/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/37545/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7424"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 IX B/25/8
 Vollzugsverordnung zum Bundesgesetz über
 explosionsgefährliche Stoffe
-Vom 21. März 2006 (Stand 7. Mai 2006)
+Vom 21. März 2006 (Stand 1. Januar 2014)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung1) und die Einführungsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe 2),
@@ -98,8 +98,10 @@ Fachstelle für Brandschutz und Feuerwehr
 
 1
 
-Die Fachstelle für Brandschutz und Feuerwehr ist nach Massgabe der Vollzugsverordnung zum Brandschutzgesetz 1) zuständig zur Bewilligung und
-Überwachung von Verkauf und Lagerung von pyrotechnischen Gegenständen zu Vergnügungszwecken im Sinne von Artikel 44 des Sprengstoffgesetzes. Sie informiert über die erteilten Bewilligungen die betroffenen Gemeinden.
+Die Glarnersach ist nach Massgabe der Verordnung zum Gesetz über den
+Brandschutz und die Feuerwehr 1) zuständig zur Bewilligung und Überwachung von Verkauf und Lagerung von pyrotechnischen Gegenständen zu
+Vergnügungszwecken im Sinne von Artikel 44 des Bundesgesetzes über explosionsgefährliche Stoffe. Sie informiert über die erteilten Bewilligungen die
+betroffenen Gemeinden. *
 Art. 6
 1
 
@@ -112,3 +114,53 @@ Diese Verordnung tritt nach der Landsgemeinde 2006 sofort in Kraft.
 2
 
 GS V C/1/3
+
+IX B/25/8
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+05.11.2013
+
+01.01.2014
+
+Art. 5 Abs. 1
+
+geändert
+
+SBE 2013 42
+
+3
+
+IX B/25/8
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 5 Abs. 1
+
+05.11.2013
+
+01.01.2014
+
+geändert
+
+SBE 2013 42
+
+4
