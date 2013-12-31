@@ -1,371 +1,249 @@
 ---
 jurisdiction: "UR"
 number: "50.3215"
-title: "REGLEMENT über die Luftseilbahnen mit Personenbeförderung ohne Bundeskonzession und über die Skilifte"
+title: "Reglement über die Luftseilbahnen mit Personenbeförderung ohne Bundeskonzession und über die Skilifte"
 lang: "de"
-version: "1995-06-01"
-source: "https://www.lexfind.ch/tolv/87705/de"
+version: "2014-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/50.3215/versions/885/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17786"
-format: "pdf"
+format: "lexwork"
 ---
 
 50.3215
-REGLEMENT
-über die Luftseilbahnen mit Personenbeförderung ohne
-Bundeskonzession und über die Skilifte (Seilbahnreglement)
-(Regierungsratsbeschluss vom 25. Mai 1982; Stand am 1. Januar 2007)
+
+Reglement<br>über die Luftseilbahnen mit Personenbeförderung ohne Bundeskonzession und über die Skilifte
+
+(Seilbahnreglement)
+
+Vom 25.05.1982 (Stand 01.01.2014)
 
 Der Regierungsrat des Kantons Uri,
-gestützt auf die Verordnung des Bundesrates über die Luftseilbahnen mit
-Personenbeförderung ohne Bundeskonzession und über die Skilifte vom 22.
-März 19721, und auf das Konkordat über die nicht eidgenössisch
-konzessionierten Luftseilbahnen und Skilifte vom 15. Oktober 19512
-(Beitrittsbeschluss des Landrates vom 14. April 1958), und des von der
-Konkordatskonferenz am 18. Oktober 1954 erlassenen Reglementes3,
+
+gestützt auf die Verordnung des Bundesrates über die Luftseilbahnen mit Personenbeförderung ohne Bundeskonzession und über die Skilifte vom 22. März 1972 (SR 743.21), auf das Konkordat über die nicht eidgenössisch konzessionierten Luftseilbahnen und Skilifte vom 15. Oktober 1951 (RB 50.3211) und des von der Konkordatskonferenz am 18. Oktober 1954 erlassenen Reglementes (RB 50.3213),
+
 beschliesst:
-I.
-
-Organisatorisches
-
-Artikel 1
-
-Regierungsrat
 
-1 Dem Regierungsrat obliegt die Aufsicht über die Luftseilbahnen und Skilif-
-
-te.
+# 1 Organisatorisches
 
-2 Der Regierungsrat ist zuständig für die Erteilung, Änderung oder Erneue-
+###### Artikel 1 Regierungsrat
 
-rung sowie für den Widerruf von Betriebsbewilligungen (kantonale Konzession).
-Artikel 2
+<sup>1</sup> Dem Regierungsrat obliegt die Aufsicht über die Luftseilbahnen und Skilifte.
 
-Zuständige Direktionen
+<sup>2</sup> Der Regierungsrat ist zuständig für die Erteilung, Änderung oder Erneuerung sowie für den Widerruf von Betriebsbewilligungen (kantonale Konzession).
 
-1 Der
+###### Artikel 2 Zuständige Direktionen
 
-zuständigen Direktion obliegt der Vollzug der Vorschriften über die
-Luftseilbahnen und Skilifte. Sie vertritt den Kanton bei der Konkordatskonferenz.
-2 Sie kann, wenn Sicherheitsgründe dies erfordern, entsprechende Massnahmen anordnen oder eine Betriebseinstellung verfügen. Allenfalls ist dem
-Regierungsrat der Entzug der Betriebsbewilligung zu beantragen. Dasselbe
-gilt bei fehlendem Versicherungsschutz.
-3 Der Vollzug von Auflagen der Betriebsbewilligung (Artikel 7), welche den
-Skipistenbetrieb betreffen, obliegt der Polizeidirektion.
-___________
-1
-2
-3
+<sup>1</sup> Der zuständigen Direktion obliegt der Vollzug der Vorschriften über die Luftseilbahnen und Skilifte. Sie vertritt den Kanton bei der Konkordatskonferenz.
 
-SR 743.21
-RB 50.3211
-RB 50.3213
+<sup>2</sup> Sie kann, wenn Sicherheitsgründe dies erfordern, entsprechende Massnahmen anordnen oder eine Betriebseinstellung verfügen. Allenfalls ist dem Regierungsrat der Entzug der Betriebsbewilligung zu beantragen. Dasselbe gilt bei fehlendem Versicherungsschutz.
 
-1
+<sup>3</sup> … \*
 
-50.3215
-Artikel 3
+###### Artikel 3 Zuständige Stellen
 
-Zuständige Stellen
+<sup>1</sup> Zuständige kantonale Amtsstelle für Luftseilbahnen und Skilifte ist der Forstdienst Uri, Amt für Lawinenverbau und Meliorationen.
 
-1 Zuständige
+<sup>2</sup> Dem Forstdienst obliegen insbesondere die technischen Prüfungen und Kontrollen, die Meldepflicht gemäss Artikel 14 der eidgenössischen Verordnung, die Flughindernismeldung und die Meldung von Bauluftseilbahnen an die SUVA.
 
-kantonale Amtsstelle für Luftseilbahnen und Skilifte ist der
-Forstdienst Uri, Amt für Lawinenverbau und Meliorationen.
-2 Dem Forstdienst obliegen insbesondere die technischen Prüfungen und
-Kontrollen, die Meldepflicht gemäss Artikel 14 der eidgenössischen Verordnung, die Flughindernismeldung und die Meldung von Bauluftseilbahnen an
-die SUVA.
-3 Die kantonale Skikommission berät die Polizeidirektion bei der Antragstellung und beim Vollzug von Auflagen, welche den Skipistenbetrieb betreffen.
-II. Bau- und betriebsbewilligungspflichtige Anlagen
-Artikel 4
+<sup>3</sup> … \*
 
-Kategorien
+# 2 Bau- und betriebsbewilligungspflichtige Anlagen
 
-1 Bau- und betriebsbewilligungspflichtig sind:
+###### Artikel 4 Kategorien
 
-Kategorie A
-— Bauluftseilbahnen
-Kategorie B
-— Luftseilbahnen von Gast- und Beherbergungsstätten
-Kategorie C
-— Luftseilbahnen ohne gewerbsmässige Personenbeförderung
-Kategorie D
-— Kleinluftseilbahnen mit Transportbehältern bis höchstens 8 Personen
-Kategorie E
-— Skilifte
-Kategorie F
-— Ausstellungsluftseilbahnen
-Kategorie G
-— Sesselbahnen, Schlittenseilbahnen und Schrägaufzüge bis höchstens
-16 Personen je Seilumlauf und bis höchstens 8 Personen je Transportbehälter, oder zu Ausstellungen gehörende Bahnen; als Anlagen im
-Sinne dieser Kategorie gelten auch Rutschbahnen
-Kategorie H
-— Warentransportseile
-2 Warentransportseile können von der Betriebsbewilligungspflicht ausgenommen werden, namentlich wenn sie keine öffentlichen Strassen und
-Wege berühren. Eine Meldepflicht an den Forstdienst besteht aber in allen
-Fällen.
+<sup>1</sup>
 
-2
+- a) Kategorie A: Bauluftseilbahnen
+- b) Kategorie B: Luftseilbahnen von Gast- und Beherbergungsstätten
+- c) Kategorie C: Luftseilbahnen ohne gewerbsmässige Personenbeförderung
+- d) Kategorie D: Kleinluftseilbahnen mit Transportbehältern bis höchstens 8 Personen
+- e) Kategorie E: Skilifte
+- f) Kategorie F: Ausstellungsluftseilbahnen
+- g) Kategorie G: Sesselbahnen, Schlittenseilbahnen und Schrägaufzüge bis höchstens 16 Personen je Seilumlauf und bis höchstens 8 Personen je Transportbehälter, oder zu Ausstellungen gehörende Bahnen; als Anlagen im Sinne dieser Kategorie gelten auch Rutschbahnen
+- h) Kategorie H: Warentransportseile
 
-50.3215
-III. Betriebsbewilligung
-Artikel 5
+<sup>2</sup> Warentransportseile können von der Betriebsbewilligungspflicht ausgenommen werden, namentlich wenn sie keine öffentlichen Strassen und Wege berühren. Eine Meldepflicht an den Forstdienst besteht aber in allen Fällen.
 
-Gesuchseinreichung
+# 3 Betriebsbewilligung
 
-1 Das
+###### Artikel 5 Gesuchseinreichung
 
-Betriebsbewilligungsgesuch (Gesuch um Erteilung der kantonalen
-Konzession) ist vom Bauherrn schriftlich, vierfach der zuständigen Direktion
-einzureichen.
-2 Das Gesuch muss enthalten:
-— Beschrieb der Anlage und des erschlossenen Gebietes
-— Genereller Voranschlag
-— Situation 1:10 000 oder 1:5000 mit eingetragenen Skipisten
-— Längenprofil 1:1000
-— Verzeichnis der durchfahrenen Grundstücke.
-Artikel 6
+<sup>1</sup> Das Betriebsbewilligungsgesuch (Gesuch um Erteilung der kantonalen Konzession) ist vom Bauherrn schriftlich, vierfach der zuständigen Direktion einzureichen.
 
-Vernehmlassungsverfahren
+<sup>2</sup> Das Gesuch muss enthalten:
 
-1 Insbesondere sind Raumplanungsinstanzen, das Amt für Forst- und Jagd-
+- a) Beschrieb der Anlage und des erschlossenen Gebietes
+- b) Genereller Voranschlag
+- c) Situation 1:10000 oder 1:5000 mit eingetragenen Skipisten
+- d) Längenprofil 1:1000
+- e) Verzeichnis der durchfahrenen Grundstücke
 
-wesen, die Natur- und Heimatschutzkommission, die Korporationen und Gemeinden, auf deren Gebiet die Anlage erstellt werden soll, in jedem Falle
-zur Vernehmlassung einzuladen.
-2 Bei Betriebsbewilligungsgesuchen, welche mit Skipisten einen Zusammenhang haben, wird die Stellungnahme der kantonalen Skikommission bezüglich Skipisten und Rettungsorganisation eingeholt.
-Artikel 7
+###### Artikel 6 Vernehmlassungsverfahren
 
-Entscheid
+<sup>1</sup> Insbesondere sind Raumplanungsinstanzen, das Amt für Forst- und Jagdwesen, die Natur- und Heimatschutzkommission, die Korporationen und Gemeinden, auf deren Gebiet die Anlage erstellt werden soll, in jedem Falle zur Vernehmlassung einzuladen.
 
-Der Regierungsrat entscheidet über das Betriebsbewilligungsgesuch. Er
-prüft dabei insbesondere das Bedürfnis zur Erstellung der Anlage. Die Betriebsbewilligung kann unter Auflagen und Bedingungen erteilt werden.
-Artikel 8
+<sup>2</sup> … \*
 
-Dauer der Betriebsbewilligung
+###### Artikel 7 Entscheid
 
-1 Die Betriebsbewilligung wird für 3 bis 20 Jahre erteilt. Die zuständige Di-
+<sup>1</sup> Der Regierungsrat entscheidet über das Betriebsbewilligungsgesuch. Er prüft dabei insbesondere das Bedürfnis zur Erstellung der Anlage. Die Betriebsbewilligung kann unter Auflagen und Bedingungen erteilt werden.
 
-rektion kann eine abgelaufene Betriebsbewilligung um höchstens drei Jahre
-verlängern.
-2 Mit dem Bau der Anlagen ist innert drei Jahren seit der Erteilung der Betriebsbewilligung zu beginnen und ohne grössere Unterbrechung zu beenden, ansonst die Betriebsbewilligung als aufgehoben gilt.
-Artikel 9
+###### Artikel 8 Dauer der Betriebsbewilligung
 
-Entzug der Betriebsbewilligung
+<sup>1</sup> Die Betriebsbewilligung wird für 3 bis 20 Jahre erteilt. Die zuständige Direktion kann eine abgelaufene Betriebsbewilligung um höchstens drei Jahre verlängern.
 
-Der Regierungsrat entzieht wegen schwerer oder wiederholter Verletzung
-der Verordnung, des Konkordates, des Reglementes und der Vorschriften
-die Betriebsbewilligung.
-3
+<sup>2</sup> Mit dem Bau der Anlagen ist innert drei Jahren seit der Erteilung der Betriebsbewilligung zu beginnen und ohne grössere Unterbrechung zu beenden, ansonst die Betriebsbewilligung als aufgehoben gilt.
 
-50.3215
-IV. Baubewilligung
-Artikel 10
+###### Artikel 9 Entzug der Betriebsbewilligung
 
-Forstdienst
+<sup>1</sup> Der Regierungsrat entzieht wegen schwerer oder wiederholter Verletzung der Verordnung, des Konkordates, des Reglementes und der Vorschriften die Betriebsbewilligung.
 
-Für alle Arten von Anlagen erfolgt die technische Überprüfung durch den
-Forstdienst. Der Bauherr hat ihm die entsprechenden ausführungsreifen
-Pläne einzureichen.
-Artikel 11
+# 4 Baubewilligung
 
-Gemeinde
+###### Artikel 10 Forstdienst
 
-Nach Abschluss der technischen Prüfung ist für den Bau von ortsfesten Anlagen in der entsprechenden Gemeinde das ordentliche Baubewilligungsverfahren im Sinne des kantonalen Baugesetzes durchzuführen.
-Artikel 12
+<sup>1</sup> Für alle Arten von Anlagen erfolgt die technische Überprüfung durch den Forstdienst. Der Bauherr hat ihm die entsprechenden ausführungsreifen Pläne einzureichen.
 
-Durchleitungsrechte
+###### Artikel 11 Gemeinde
 
-In jedem Fall müssen vor Baubeginn die Durchleitungsrechte der überfahrenen Grundstücke vorliegen.
-Artikel 13
+<sup>1</sup> Nach Abschluss der technischen Prüfung ist für den Bau von ortsfesten Anlagen in der entsprechenden Gemeinde das ordentliche Baubewilligungsverfahren im Sinne des kantonalen Baugesetzes durchzuführen.
 
-Baubeginn
+###### Artikel 12 Durchleitungsrechte
 
-1 Der Bauherr hat den Baubeginn dem Forstdienst zu melden.
-2 Der Bauherr hat dem Forstdienst vor Baubeginn den Abschluss einer an-
+<sup>1</sup> In jedem Fall müssen vor Baubeginn die Durchleitungsrechte der überfahrenen Grundstücke vorliegen.
 
-gemessenen Haftpflichtversicherung zur Deckung der durch den Bau der
-Anlagen entstehenden Schäden vorzuweisen.
-V. Betriebsbeginn
+###### Artikel 13 Baubeginn
 
-Artikel 14
+<sup>1</sup> Der Bauherr hat den Baubeginn dem Forstdienst zu melden.
 
-Betriebsaufnahme
+<sup>2</sup> Der Bauherr hat dem Forstdienst vor Baubeginn den Abschluss einer angemessenen Haftpflichtversicherung zur Deckung der durch den Bau der Anlagen entstehenden Schäden vorzuweisen.
 
-1 Der Bauherr hat die Erstellung der Anlagen spätestens vor Betriebsauf-
+# 5 Betriebsbeginn
 
-nahme dem Forstdienst zu melden.
+###### Artikel 14 Betriebsaufnahme
 
-2 Der Betrieb wird vom Forstdienst freigegeben, nachdem folgende Aufla-
+<sup>1</sup> Der Bauherr hat die Erstellung der Anlagen spätestens vor Betriebsaufnahme dem Forstdienst zu melden.
 
-gen erfüllt sind:
-— Bauabnahme
-— Vorlegen des Betriebsreglementes
-— Bezeichnen des verantwortlichen Betriebsleiters
-— Kontrolle der Skipisten und Rettungsorganisation durch die kantonale
-Skikommission
-— Vorlage der vorgeschriebenen Versicherungsausweise.
+<sup>2</sup> Der Betrieb wird vom Forstdienst freigegeben, nachdem folgende Auflagen erfüllt sind:
 
-4
+- a) Bauabnahme
+- b) Vorlegen des Betriebsreglementes
+- c) Bezeichnen des verantwortlichen Betriebsleiters
+- d) \* …
+- e) Vorlage der vorgeschriebenen Versicherungsausweise
 
-50.3215
-VI. Versicherungen
-Artikel 15
+# 6 Versicherungen
 
-Höhe der Versicherung / Pistenhaftpflicht
+###### Artikel 15 Höhe der Versicherung / Pistenhaftpflicht
 
-Die zuständige Direktion setzt die Mindesthöhe der Haftpflichtversicherung
-und der übrigen Versicherungen fest. In die Versicherungsverträge ist der
-Satz aufzunehmen: «Das Aussetzen oder Aufhören der Versicherung muss
-von der Versicherungsgesellschaft dem Forstdienst gemeldet werden. Das
-Aussetzen oder Aufhören der Versicherung wird frühestens vierzehn Tage
-nach Eingang der Meldung rechtskräftig».
-Artikel 16
+<sup>1</sup> Die zuständige Direktion setzt die Mindesthöhe der Haftpflichtversicherung und der übrigen Versicherungen fest. In die Versicherungsverträge ist der Satz aufzunehmen: «Das Aussetzen oder Aufhören der Versicherung muss von der Versicherungsgesellschaft dem Forstdienst gemeldet werden. Das Aussetzen oder Aufhören der Versicherung wird frühestens vierzehn Tage nach Eingang der Meldung rechtskräftig».
 
-Skilifte
+###### Artikel 16 Skilifte
 
-Bei Skiliften ist eine Pistenhaftpflichtversicherung abzuschliessen. Bei Trainerskiliften kann die zuständige Direktion gegebenenfalls auf eine solche
-verzichten.
-Artikel 17
+<sup>1</sup> Bei Skiliften ist eine Pistenhaftpflichtversicherung abzuschliessen. Bei Trainerskiliften kann die zuständige Direktion gegebenenfalls auf eine solche verzichten.
 
-Bauluftseilbahnen
+###### Artikel 17 Bauluftseilbahnen
 
-Die Haftpflichtversicherung bei Bauluftseilbahnen muss die Schäden aller
-nicht bei der SUVA versicherten Personen decken, die die Bahn gemäss Artikel 4 der Verordnung benutzen.
-Artikel 18
+<sup>1</sup> Die Haftpflichtversicherung bei Bauluftseilbahnen muss die Schäden aller nicht bei der SUVA versicherten Personen decken, die die Bahn gemäss Artikel 4 der Verordnung benutzen.
 
-Stillegung
+###### Artikel 18 Stillegung
 
-Bei fehlendem Versicherungsschutz ist die Anlage vom Forstdienst sofort
-stillzulegen.
-VII.
+<sup>1</sup> Bei fehlendem Versicherungsschutz ist die Anlage vom Forstdienst sofort stillzulegen.
 
-Sicherheitsvorschriften
+# 7 Sicherheitsvorschriften
 
-Artikel 19
+###### Artikel 19 Konkordat
 
-Konkordat
+<sup>1</sup> Für den Bau und den Betrieb von Seilbahnen und Skiliften gelten die Vorschriften des jeweils gültigen Reglementes des interkantonalen Seilbahnkonkordates.
 
-Für den Bau und den Betrieb von Seilbahnen und Skiliften gelten die Vorschriften des jeweils gültigen Reglementes des interkantonalen Seilbahnkonkordates.
-VIII.
+# 8 Kontrollen
 
-Kontrollen
+###### Artikel 20 Technische Kontrollen
 
-Artikel 20
+<sup>1</sup> Die periodischen technischen Kontrollen werden vom Forstdienst angeordnet.
 
-Technische Kontrollen
+<sup>2</sup> Bei temporären Bauluftseilbahnen erfolgt die technische Kontrolle nur durch die SUVA, bei permanenten Anlagen durch den Kontrollingenieur des Seilbahnkonkordates.
 
-1 Die periodischen technischen Kontrollen werden vom Forstdienst angeord-
+<sup>3</sup> … \*
 
-net.
+###### Artikel 21 Massnahmen
 
-2 Bei
+<sup>1</sup> Je nach Ergebnis der Kontrolle schreibt der Forstdienst dem Inhaber der Betriebsbewilligung die vorzunehmenden Arbeiten vor unter Ansetzung einer Frist je nach sicherungsmässiger Dringlichkeit derselben.
 
-temporären Bauluftseilbahnen erfolgt die technische Kontrolle nur
-durch die SUVA, bei permanenten Anlagen durch den Kontrollingenieur des
-Seilbahnkonkordates.
-5
+<sup>2</sup> Bei temporären Bauluftseilbahnen erfolgen diese Anordnungen direkt durch die SUVA.
 
-50.3215
-3 Für die Kontrollen der Skipisten und der Rettungsorganisation ist die kan-
+###### Artikel 22 Mängel
 
-tonale Skikommission zuständig. Sie beantragt der Polizeidirektion die erforderlichen Massnahmen und informiert hierüber den Forstdienst.
-Artikel 21
+<sup>1</sup> Bei technischen Mängeln, die zu Unfallgefahr Anlass geben können, ist die Anlage vom Forstdienst oder Kontrollingenieur sofort stillzulegen, wenn nötig unter Polizeigewalt.
 
-Massnahmen
+###### Artikel 23 Erleichterungen
 
-1 Je nach Ergebnis der Kontrolle schreibt der Forstdienst dem Inhaber der
+<sup>1</sup> Die zuständige Direktion kann Erleichterungen für besondere Verhältnisse im Rahmen der technischen Sicherheit gewähren.
 
-Betriebsbewilligung die vorzunehmenden Arbeiten vor unter Ansetzung einer Frist je nach sicherungsmässiger Dringlichkeit derselben.
-2 Bei temporären Bauluftseilbahnen erfolgen diese Anordnungen direkt
-durch die SUVA.
-Artikel 22
+# 9 Verschiedene Bestimmungen
 
-Mängel
+###### Artikel 24 Rettungsgerätestelle
 
-Bei technischen Mängeln, die zu Unfallgefahr Anlass geben können, ist die
-Anlage vom Forstdienst oder Kontrollingenieur sofort stillzulegen, wenn
-nötig unter Polizeigewalt.
-Artikel 23
+<sup>1</sup> Der Verband Urner Seilbahnen hat gemäss Regierungsratsbeschluss vom 12. September 1959 eine zentrale Rettungsgerätestelle einzurichten. Sofern eine Bahn diesem Verband beitritt, muss sie, ausser den üblichen Rettungsmitteln, wie Rettungsschlitten, Rettungsschnur usw., keine eigenen Rettungsgeräte halten. Die mit der Rettung beauftragten Personen müssen an kantonalen Rettungskursen teilnehmen. Die Rettungsgeräte werden vom Forstdienst jährlich überprüft.
 
-Erleichterungen
+###### Artikel 25 Beseitigung von Anlagen
 
-Die zuständige Direktion kann Erleichterungen für besondere Verhältnisse
-im Rahmen der technischen Sicherheit gewähren.
-IX. Verschiedene Bestimmungen
-Artikel 24
+<sup>1</sup> Der Inhaber der Konzession hat Anlagen, welche nicht mehr in Betrieb stehen, zu beseitigen. Die entsprechende Konzession fällt dahin.
 
-Rettungsgerätestelle
+<sup>2</sup> Der Regierungsrat kann für die Beseitigung Sicherheiten verlangen.
 
-Der Verband Urner Seilbahnen hat gemäss Regierungsratsbeschluss vom
-12. September 1959 eine zentrale Rettungsgerätestelle einzurichten. Sofern
-eine Bahn diesem Verband beitritt, muss sie, ausser den üblichen Rettungsmitteln, wie Rettungsschlitten, Rettungsschnur usw., keine eigenen Rettungsgeräte halten. Die mit der Rettung beauftragten Personen müssen an
-kantonalen Rettungskursen teilnehmen. Die Rettungsgeräte werden vom
-Forstdienst jährlich überprüft.
-Artikel 25
+###### Artikel 26 Ersatzvornahme
 
-Beseitigung von Anlagen
+<sup>1</sup> Erstellt der Inhaber der Betriebsbewilligung die für einen sicheren Betrieb notwendigen Einrichtungen nicht, unterlässt er insbesondere dringende Unterhaltsarbeiten oder führt er angeordnete Arbeiten nicht aus, und liegt der Betrieb der Anlage im öffentlichen Interesse oder sind Drittpersonen auf den Betrieb der Anlage angewiesen, dann kann die zuständige Direktion die Ersatzvornahme auf Kosten des Inhabers der Betriebsbewilligung anordnen.
 
-1 Der Inhaber der Konzession hat Anlagen, welche nicht mehr in Betrieb
+###### Artikel 27 Strafe
 
-stehen, zu beseitigen. Die entsprechende Konzession fällt dahin.
+<sup>1</sup> Die zuständige Direktion, die Polizeidirektion und der Forstdienst können ihre Anordnungen treffen mit der Androhung von Strafe gemäss Artikel 292 StGB (SR 311.0) wegen Ungehorsam gegen amtliche Verfügungen.
 
-2 Der Regierungsrat kann für die Beseitigung Sicherheiten verlangen.
+###### Artikel 28 Gebühren
 
-Artikel 26
+<sup>1</sup> Verrichtungen nach diesem Reglement sind gebührenpflichtig.
 
-Ersatzvornahme
+<sup>2</sup> Für nicht ortsfeste Kleinskilifte wird die Gebühr abgegolten durch eine jährliche Pauschale, die mit der Konzessionserteilung festgelegt wird.
 
-Erstellt der Inhaber der Betriebsbewilligung die für einen sicheren Betrieb
-notwendigen Einrichtungen nicht, unterlässt er insbesondere dringende Unterhaltsarbeiten oder führt er angeordnete Arbeiten nicht aus, und liegt der
-6
+###### Artikel 29 \* Rechtsmittel
 
-50.3215
-Betrieb der Anlage im öffentlichen Interesse oder sind Drittpersonen auf den
-Betrieb der Anlage angewiesen, dann kann die zuständige Direktion die Ersatzvornahme auf Kosten des Inhabers der Betriebsbewilligung anordnen.
-Artikel 27
+<sup>1</sup> Verfügungen des Amtes für Meliorationen und Seilbahnkontrolle können mit Verwaltungsbeschwerde bei der zuständigen Direktion angefochten werden. Deren Entscheid unterliegt der Verwaltungsgerichtsbeschwerde an das Obergericht, soweit kein Unzulässigkeitsgrund vorliegt.
 
-Strafe
+<sup>2</sup> Entscheidet die zuständige Direktion erstinstanzlich, unterliegt deren Verfügung der Verwaltungsbeschwerde an den Regierungsrat.
 
-Die zuständige Direktion, die Polizeidirektion und der Forstdienst können
-ihre Anordnungen treffen mit der Androhung von Strafe gemäss Artikel 292
-StGB wegen Ungehorsam gegen amtliche Verfügungen.
-Artikel 28
+<sup>3</sup> Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege (RB 2.2345).
 
-Gebühren
+###### Artikel 30 Inkrafttreten
 
-1 Verrichtungen nach diesem Reglement sind gebührenpflichtig.
-2 Für nicht ortsfeste Kleinskilifte wird die Gebühr abgegolten durch eine jähr-
+<sup>1</sup> Dieses Reglement tritt nach der Veröffentlichung im Amtsblatt in Kraft[^1].
 
-liche Pauschale, die mit der Konzessionserteilung festgelegt wird.
-Artikel 294
+<sup>2</sup> Die Ausführungsvorschriften vom 6. Juni 1973 sind aufgehoben.
 
-Rechtsmittel
+AB 13.08.1982
 
-1 Verfügungen des Amtes für Meliorationen und Seilbahnkontrolle können
+# Änderungstabelle - Nach Beschluss
 
-mit Verwaltungsbeschwerde bei der zuständigen Direktion angefochten werden. Deren Entscheid unterliegt der Verwaltungsgerichtsbeschwerde an das
-Obergericht, soweit kein Unzulässigkeitsgrund vorliegt.
-2 Entscheidet die zuständige Direktion erstinstanzlich, unterliegt deren Verfügung der Verwaltungsbeschwerde an den Regierungsrat.
-3 Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege5.
-Artikel 30
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 25.05.1982 | 14.08.1982 | Erlass | Erstfassung | AB 13.08.1982 |
+| 23.03.1994 | 01.06.1995 | Artikel 29 | totalrevidiert | AB 08.04.1994 |
+| 20.08.2013 | 01.01.2014 | Artikel 2 Abs. 3 | aufgehoben | AB 30.08.2013 |
+| 20.08.2013 | 01.01.2014 | Artikel 3 Abs. 3 | aufgehoben | AB 30.08.2013 |
+| 20.08.2013 | 01.01.2014 | Artikel 6 Abs. 2 | aufgehoben | AB 30.08.2013 |
+| 20.08.2013 | 01.01.2014 | Artikel 14 Abs. 2, d) | aufgehoben | AB 30.08.2013 |
+| 20.08.2013 | 01.01.2014 | Artikel 20 Abs. 3 | aufgehoben | AB 30.08.2013 |
 
-Inkrafttreten
+# Änderungstabelle - Nach Artikel
 
-1 Dieses Reglement tritt nach der Veröffentlichung im Amtsblatt in Kraft.6
-2 Die Ausführungsvorschriften vom 6. Juni 1973 sind aufgehoben.
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 25.05.1982 | 14.08.1982 | Erstfassung | AB 13.08.1982 |
+| Artikel 2 Abs. 3 | 20.08.2013 | 01.01.2014 | aufgehoben | AB 30.08.2013 |
+| Artikel 3 Abs. 3 | 20.08.2013 | 01.01.2014 | aufgehoben | AB 30.08.2013 |
+| Artikel 6 Abs. 2 | 20.08.2013 | 01.01.2014 | aufgehoben | AB 30.08.2013 |
+| Artikel 14 Abs. 2, d) | 20.08.2013 | 01.01.2014 | aufgehoben | AB 30.08.2013 |
+| Artikel 20 Abs. 3 | 20.08.2013 | 01.01.2014 | aufgehoben | AB 30.08.2013 |
+| Artikel 29 | 23.03.1994 | 01.06.1995 | totalrevidiert | AB 08.04.1994 |
 
-Altdorf, 25. Mai 1982
-Namens Landammann und Regierungsrat
-des Kantons Uri
-Der Landammann: Hans Danioth
-Der Kanzleidirektor: Dr. Hans Muheim
-
-___________
-4
-5
-6
-
-Fassung gemäss LRB vom 23. März 1994, in Kraft seit 1. Juni 1995
-RB 2.2345
-In Kraft seit 13.8.1982 (AB 13.8.1982)
-
-7
+[^1]: In Kraft gesetzt auf den 14. August 1982 (AB vom 13. August 1982).
