@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.11"
 title: "Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/614.11/versions/4123/show_as_json"
+version: "2014-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.11/versions/4230/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14917"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Staats- und Gemeindesteuern
 
 (Steuergesetz)
 
-Vom 01.12.1985 (Stand 01.01.2013)
+Vom 01.12.1985 (Stand 01.01.2014)
 
 Der Kantonsrat von Solothurn
 
@@ -1618,7 +1618,7 @@ Für Vermögen ab 150'000 Franken beträgt die Steuer 1,0 Promille.
 - b) einfache Gesellschaften und Personengesellschaften über alle Verhältnisse, die für die Veranlagung der Teilhaber von Bedeutung sind, insbesondere über ihren Anteil am Einkommen und Vermögen der Gesellschaft;
 - c) Einrichtungen der beruflichen Vorsorge und der gebundenen Selbstvorsorge über die den Vorsorgenehmern oder Begünstigten erbrachten Leistungen;
 - d)\* die kollektiven Kapitalanlagen mit direktem Grundbesitz über die Verhältnisse, die für die Besteuerung des direkten Grundbesitzes und dessen Erträge massgeblich sind.
-- e)\*
+- e)\* Arbeitgeber über ihre Leistungen an die Arbeitnehmer in Form eines Exemplars des Lohnausweises oder in anderer vom Steueramt genehmigter Form.
 - f)\* Arbeitgeber, die ihren Angestellten Mitarbeiterbeteiligungen einräumen, über alle für deren Veranlagung notwendigen Angaben.
 
 <sup>2</sup> Dem Steuerpflichtigen ist ein Doppel der Bescheinigung zuzustellen.
@@ -3308,6 +3308,7 @@ GS 90, 185
 | 17.03.2010 | 01.01.2011 | § 107 Abs. 3 | eingefügt | - |
 | 17.03.2010 | 01.01.2011 | § 108 Abs. 3 | eingefügt | - |
 | 17.03.2010 | 01.01.2011 | § 141 Abs. 3 | eingefügt | - |
+| 17.03.2010 | 01.01.2014 | § 145 Abs. 1, e) | geändert | GS 105, 72 |
 | 17.03.2010 | 01.01.2011 | § 149 Abs. 4 | geändert | - |
 | 17.03.2010 | 01.01.2011 | § 149 Abs. 5 | aufgehoben | - |
 | 17.03.2010 | 01.01.2011 | § 165 Abs. 1, e) | geändert | - |
@@ -3359,7 +3360,6 @@ GS 90, 185
 | 28.08.2012 | 01.01.2013 | § 115<sup>octies</sup> | eingefügt | GS 2012, 51 |
 | 28.08.2012 | 01.01.2013 | § 116 Abs. 1 | geändert | GS 2012, 51 |
 | 28.08.2012 | 01.01.2013 | § 145 Abs. 1 | geändert | GS 2012, 51 |
-| 28.08.2012 | 01.01.2013 | § 145 Abs. 1, e) | eingefügt | GS 2012, 51 |
 | 28.08.2012 | 01.01.2013 | § 145 Abs. 1, f) | eingefügt | GS 2012, 51 |
 | 28.08.2012 | 01.01.2013 | § 153 Abs. 1, e) | eingefügt | GS 2012, 51 |
 | 28.08.2012 | 01.01.2013 | § 170<sup>bis</sup> Abs. 1, a) | aufgehoben | GS 2012, 51 |
@@ -3663,7 +3663,7 @@ GS 90, 185
 | § 145 Abs. 1 | 30.06.1999 | 01.01.2001 | geändert | - |
 | § 145 Abs. 1 | 28.08.2012 | 01.01.2013 | geändert | GS 2012, 51 |
 | § 145 Abs. 1, d) | 21.10.2007 | 01.01.2008 | geändert | - |
-| § 145 Abs. 1, e) | 28.08.2012 | 01.01.2013 | eingefügt | GS 2012, 51 |
+| § 145 Abs. 1, e) | 17.03.2010 | 01.01.2014 | geändert | GS 105, 72 |
 | § 145 Abs. 1, f) | 28.08.2012 | 01.01.2013 | eingefügt | GS 2012, 51 |
 | § 146 Abs. 1 | 30.06.1999 | 01.01.2001 | geändert | - |
 | § 146 Abs. 1<sup>bis</sup> | 28.06.2006 | 01.01.2007 | eingefügt | - |
