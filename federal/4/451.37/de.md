@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/38"
 title: "Verordnung vom 13. Januar 2010 über den Schutz der Trockenwiesen und -weiden von nationaler Bedeutung (Trockenwiesenverordnung, TwwV)"
 short: "TwwV"
 lang: "de"
-version: "2012-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/38/20120201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-38-20120201-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/38/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-38-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ von nationaler Bedeutung
 451.37
 
 (Trockenwiesenverordnung, TwwV)
-vom 13. Januar 2010 (Stand am 1. Februar 2012)
+vom 13. Januar 2010 (Stand am 1. Januar 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 18a Absätze 1 und 3 des Bundesgesetzes vom 1. Juli 19661
@@ -234,12 +234,12 @@ nach dieser Verordnung.
 
 11 richten sich nach den Artikeln 18 und 19 der Verordnung vom 16. Januar 19914
 über den Natur- und Heimatschutz (NHV).
-3 Umfassen Objekte nach dieser Verordnung Flächen, die nach Artikel 4 der Direkt-
+3 Umfassen Objekte nach dieser Verordnung Flächen, die nach den Artikeln 55–62
 
-zahlungsverordnung vom 7. Dezember 19985 beitragsberechtigt sind, so werden für
-diese Flächen anstelle der Unterhaltsbeiträge nach den Artikeln 18 und 19 NHV
-Beiträge nach Artikel 3 Absatz 3 der Öko-Qualitätsverordnung vom 4. April 20016
-gewährt.
+der Direktzahlungsverordnung vom 23. Oktober 20135 zu Beiträgen berechtigen
+sind, so werden für diese Flächen anstelle der Beiträge für die regelmässige Pflege
+nach den Artikeln 18 und 19 NHV Beiträge nach der Direktzahlungsverordnung
+gewährt.6
 Art. 15
 
 Zusammenarbeit mit der Land- und Waldwirtschaft
@@ -262,7 +262,8 @@ Vollzugshilfe zu den Schutz- und Unterhaltsmassnahmen nach dieser Verordnung.
 
 SR 451.1
 SR 910.13
-SR 910.14
+Fassung gemäss Anhang 9 Ziff. 6 der Direktzahlungsverordnung vom 23. Okt. 2013, in
+Kraft seit 1. Jan. 2014 (AS 2013 4145).
 
 Trockenwiesenverordnung
 
