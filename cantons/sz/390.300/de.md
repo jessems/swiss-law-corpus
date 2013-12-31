@@ -3,26 +3,25 @@ jurisdiction: "SZ"
 number: "390.300"
 title: "Gesetz über die Verbesserung der Wohnverhältnisse in Berggebieten"
 lang: "de"
-version: "2006-04-18"
-source: "https://www.lexfind.ch/tolv/81913/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/81917/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16620"
 format: "pdf"
 ---
 
 390.300
 Gesetz über die Verbesserung der Wohnverhältnisse in Berggebieten
-(Vom 13. Mai 1981)
 
 1
 
-2
+(Vom 13. Mai 1981) 2
 
 Der Kantonsrat des Kantons Schwyz,
 gestützt auf das Bundesgesetz über die Verbesserung der Wohnverhältnisse in
-3
-Berggebieten, vom 20. März 1970, auf Antrag des Regierungsrates,
+Berggebieten, vom 20. März 1970,3 auf Antrag des Regierungsrates,
 
 beschliesst:
+
 §1
 
 Grundsatz
@@ -39,9 +38,7 @@ Der Regierungsrat entscheidet über die Beitragswürdigkeit und die anrechenbare
 genehmigt die Projekte und setzt den Kantonsbeitrag fest.
 2
 Andere Verfügungen trifft das zuständige Departement.
-§3
-
-4
+§34
 
 Kantonsbeitrag
 
@@ -73,8 +70,7 @@ Höchstbeitrag
 Die Bundes-, Kantons- und Bezirksbeiträge betragen zusammen höchstens 50
 Prozent, in Fällen nach § 3 Abs. 2 höchstens 75 Prozent der anrechenbaren
 Kosten.
-
-SRSZ 1.2.2007
+SRSZ 1.1.2015
 
 1
 
@@ -85,66 +81,72 @@ Anwendung des Bundesrechtes
 
 Die Vorschriften des Bundesgesetzes und der dazugehörigen Vollzugsverordnung
 sind sinngemäss auch für die Kantons- und Bezirksbeiträge anwendbar.
-§7
-
-5
+§75
 
 Geltungsdauer
 
 1
 
-Zusicherungen von Kantonsbeiträgen auf Grund dieses Gesetzes dürfen längs6
-tens bis zum Inkrafttreten des Bundesbeschlusses vom 3. Oktober 2003 zur
+Zusicherungen von Kantonsbeiträgen auf Grund dieses Gesetzes dürfen längstens bis zum Inkrafttreten des Bundesbeschlusses vom 3. Oktober 20036 zur
 Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund
 und Kantonen erteilt werden.
 2
 Der Kantonsrat ist ermächtigt, die Geltungsdauer zu verlängern, sofern auch
 der Bund nach diesem Zeitpunkt Beiträge ausrichtet.
-3
-Der Kantonsrat ist unter Vorbehalt des fakultativen Referendums ermächtigt,
-das Gesetz dem Bundesgesetz anzupassen.
 §8
 
 Aufhebung geltenden Rechts
 
 Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Verbesserung
-7
-der Wohnverhältnisse in Berggebieten vom 27. Januar 1971 aufgehoben.
-§9
+der Wohnverhältnisse in Berggebieten vom 27. Januar 19717 aufgehoben.
+§98
 
-Volksabstimmung, Inkrafttreten
+Referendum, Publikation, Inkrafttreten
 
 1
 
-Dieses Gesetz wird der Volksabstimmung unterbreitet.
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
+2
 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-8
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens und ist mit dem
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens9 und ist mit dem
 Vollzug beauftragt.
-2
 
 1
 
-GS 17-341, mit Änderungen vom 24. Januar 1991 (GS 18-91), vom 8. Mai 1996 (PBG, GS 19126), vom 30. Mai 2001 (GS 20-96) und vom 17. Mai 2006 (GS 21-67).
+GS 17-341, mit Änderungen vom 24. Januar 1991 (GS 18-91), vom 8. Mai 1996 (PBG, GS 19126), vom 30. Mai 2001 (GS 20-96), vom 17. Mai 2006 (GS 21-67), vom 25. September 2013
+(KRB Anpassung an neue Kantonsverfassung, GS 23-80ak) und vom 17. Dezember 2013 (RRB
+Anpassung an neue Kantonsverfassung, GS 23-97).
 2
 Angenommen in der Volksabstimmung vom 29. November 1981 mit 15 573 Ja gegen 4677
 Nein (ABI 1981 1023). Vom Eidg. Volkswirtschaftsdepartement genehmigt am 13. Januar 1982.
 3
 SR 844.
 4
-5
-6
-7
-8
 
 Abs. 3 neu eingefügt am 8. Mai 1996.
-Abs. 1 in der Fassung vom 17. Mai 2006.
+
+5
+
+Abs. 1 in der Fassung vom 17. Mai 2006; Abs. 3 aufgehoben am 25. September 2013.
+
+6
+
 BBl 2003 6591.
+
+7
+
 GS 16-4, 16-56, 16-385, 17-23, 17-299.
+
+8
+
+Überschrift und Abs. 1 in der Fassung vom 17. Dezember 2013.
+
+9
 
 Am 1. Januar 1982 in Kraft getreten (GS 17-342); Änderungen vom 24. Januar 1991 am 1.
 Februar 1991 (GS 18-92), vom 8. Mai 1996 am 1. Januar 1997 (Abl 1996 1738), vom 30. Mai
-2001 am 1. Juli 2001 (Abl 2001 1127) und vom 17. Mai 2006 am 18. April 2006 (mit BGÄnderung, AS 2006 1260).
+2001 am 1. Juli 2001 (Abl 2001 1127), vom 17. Mai 2006 am 18. April 2006 (mit BGÄnderung, AS 2006 1260), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) und
+vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
 
 2
