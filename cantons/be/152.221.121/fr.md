@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121"
 title: "Verordnung über die Organisation und die Aufgaben der Gesundheits- und Fürsorgedirektion"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/127520/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/127535/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22769"
 format: "pdf"
 ---
@@ -163,7 +163,11 @@ Commission cantonale pour l'intégration de la population étrangère, [Introdui
 
 p
 
-Conférence de la famille. [Introduite le 1. 6. 2011]
+Conférence de la famille, [Introduite le 1. 6. 2011]
+
+q
+
+Conseil transitoire des Services psychiatriques universitaires de Berne. [Introduite le 18. 12. 2013]
 
 2 Le Conseil-exécutif et la Direction de la santé publique et de la prévoyance sociale peuvent constituer d'autres commissions
 
@@ -316,7 +320,6 @@ matière sociale et de santé publique et conseille les offices pour le relevé 
 22. 11. 2006]
 
 Art. 8a
-
 ... [Abrogé le 21. 1. 2009]
 Art. 9
 4. Autres tâches [Teneur du 22. 11. 2006]
@@ -535,7 +538,6 @@ Office des hôpitaux (ODH)
 1 L'Office des hôpitaux exécute les tâches incombant au canton en vertu de la législation sur les hôpitaux et de la législation sur
 
 publique, pour autant qu'elles ne relèvent pas d'un autre office.
-
 2 Dans le cadre de l'exécution de la législation sur les soins hospitaliers relative à la médecine somatique, au sauvetage et à la
 
 psychiatrie, il est en particulier compétent pour [Teneur du 1. 6. 2011]
@@ -792,10 +794,10 @@ prestations qui leur a été attribué.
 3 L'organisation et les compétences internes sont définies par les institutions psychiatriques [Teneur du 19. 12. 2007] cantonales d
 
 règlement devant être approuvé par le directeur ou la directrice de la santé publique et de la prévoyance sociale.
+4 Sont réservées les prescriptions de l'ordonnance du 18 décembre 2013 sur le conseil transitoire des Services psychiatriques
 
-4 Pour toutes les tâches universitaires déléguées aux institutions psychiatriques [Teneur du 19. 12. 2007] cantonales, les dispositi
-
-dérogatoires de la législation sur l'Université sont réservées.
+universitaires de Berne [RSB 812.51] ainsi que les dispositions dérogatoires de la législation sur l'Université pour toutes les tâches
+universitaires déléguées aux institutions psychiatriques. [Teneur du 18. 12. 2013]
 Art. 18
 ... [Abrogé le 26. 10. 2005]
 Art. 19
@@ -851,8 +853,8 @@ Abrogation d'un acte législatif
 L'ordonnance du 18 octobre 1995 sur l'organisation et les tâches de la Direction de la santé publique et de la prévoyance sociale
 abrogée.
 Art. 22
-Entrée en vigueur
 
+Entrée en vigueur
 1 La présente ordonnance entre en vigueur le 1er février 2001, à l'exception de l'alinéa 2.
 2 L'article 16, alinéa 2, lettre h entre en vigueur le 1er janvier 2002.
 
@@ -879,8 +881,8 @@ ROB 04–01; en vigueur dès le 1. 1. 2004
 ROB 05–71; en vigueur dès le 1. 7. 2005
 26.10.2005 O
 ROB 05–123; en vigueur dès le 1. 1. 2006
-30.11.2005 O
 
+30.11.2005 O
 ROB 06–10 (art. 123); O sur les soins hospitaliers (OSH); en vigueur dès le 1. 1. 2006
 22.11.2006 O
 ROB 07–11; en vigueur dès le 1. 2. 2007
@@ -896,3 +898,5 @@ ROB 11–56; en vigueur dès le 1. 7. 2011
 ROB 11–111 (art. 17); O cantonale sur les médicaments vétérinaires (OCMédV); en vigueur dès le 1. 1. 2012
 24.10.2012 O
 ROB 12–97 (art. 15); O sur la protection de l'enfant et de l'adulte (OPEA); en vigueur dès le 1. 1. 2013
+18.12.2013 O
+ROB 14–16 (art. 6); O sur le conseil transitoire des Services psychiatriques universitaires de Berne; en vigueur dès le 1. 1. 2014
