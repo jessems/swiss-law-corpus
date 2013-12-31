@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "411.100"
 title: "Legge sulla scuola dell’infanzia e sulla scuola elementare"
 lang: "it"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/108861/it"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/108866/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20473"
 format: "pdf"
 ---
@@ -376,29 +376,16 @@ Scuola speciale e servizi specialistici
 Art. 42
 I Municipi collaborano con il Dipartimento nella sistemazione logistica delle classi di
 scuola speciale e dei servizi specialistici.
-Sussidi cantonali per l’edilizia scolastica
-1Il Cantone sussidia obbligatoriamente la costruzione, la riattazione e l’ampliamento
 Art. 43
-degli edifici scolastici e delle relative infrastrutture, secondo i criteri seguenti:
-a) una spesa massima sussidiabile è fissata dal Regolamento per ciascuna aula e palestra o con
-criteri analoghi riferiti al numero di sezioni ospitabili;
-b) il sussidio varia da un minimo del 20 a un massimo del 50%, secondo la forza finanziaria del
-comune;
-c) le caratteristiche tecniche rilevanti per l’uso scolastico devono rispettare le condizioni minime
-fissate dal Regolamento.
-2I progetti devono essere preliminarmente approvati dal Dipartimento.
-3I sussidi sono decisi dal Consiglio di Stato per importi fino al limite consentito dalla Costituzione.
-4Per il resto sono applicabili le disposizioni della Legge sui sussidi cantonali.14
+
+14
+
+…
+
 Consulenza in materia di edilizia scolastica
 15
 Art. 43a In materia di edilizia scolastica i servizi cantonali assicurano la loro consulenza ai
 comuni che ne fanno richiesta.
-14
-15
-
-Cpv. modificato dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 451.
-Art. introdotto dalla L 22.2.2011; in vigore dal 1.6.2011 - BU 2011, 245.
-
 Obbligo di costruzione, di riattazione, di miglioria
 Art. 44
 In caso di necessità, il Consiglio di Stato può ordinare ai comuni e ai consorzi la
@@ -406,6 +393,14 @@ costruzione, la riattazione o l’ampliamento di edifici scolastici come pure in
 Capitolo II
 Frequenza degli allievi
 Frequenza della scuola dell’infanzia e della scuola elementare
+
+14
+
+Art. abrogato dalla L 29.1.2014; in vigore dal 1.1.2014 - BU 2014, 159; precedenti modifiche: BU 2004,
+451; BU 2014, 13.
+15
+Art. introdotto dalla L 22.2.2011; in vigore dal 1.6.2011 - BU 2011, 245.
+
 Art. 45
 I Municipi garantiscono a tutti i bambini domiciliati o residenti nel comune la possibilità
 di frequentare la scuola dell’infanzia, riservate le particolarità ad essa specifiche, e la scuola
@@ -452,15 +447,7 @@ Promovimento, coordinamento, vigilanza
 Capitolo I
 Operatori e organi scolastici cantonali
 Denominazione
-
-16
-17
-
-Capitolo introdotto dalla L 17.3.2009; in vigore dal 12.5.2009 - BU 2009, 203.
-Art. introdotto dalla L 17.3.2009; in vigore dal 12.5.2009 - BU 2009, 203.
-
 18
-
 1Sono operatori e organi scolastici cantonali di promovimento, coordinamento e
 Art. 49
 vigilanza:
@@ -468,9 +455,18 @@ a) gli ispettori di circondario e il rispettivo collegio;
 b) i direttori degli istituti comunali e la rispettiva conferenza;
 c) i capigruppo del servizio di sostegno pedagogico e il rispettivo collegio.
 2Le competenze sono definite dal Regolamento.
-
 Capitolo II
 Organi scolastici comunali
+
+16
+
+Capitolo introdotto dalla L 17.3.2009; in vigore dal 12.5.2009 - BU 2009, 203.
+Art. introdotto dalla L 17.3.2009; in vigore dal 12.5.2009 - BU 2009, 203.
+18
+Art. modificato dalla L 20.6.2013; in vigore dal 1.7.2013 - BU 2013, 357; precedente modifica: BU
+2004, 451.
+17
+
 Denominazione
 Art. 50
 Sono organi scolastici comunali e consortili di promovimento, coordinamento e
@@ -520,20 +516,8 @@ Direzione degli istituti
 1I requisiti e i compiti del direttore e del vicedirettore sono stabiliti dalla Legge della
 Art. 54
 scuola e dal relativo Regolamento.
-18
-
-Art. modificato dalla L 20.6.2013; in vigore dal 1.7.2013 - BU 2013, 357; precedente modifica: BU
-2004, 451.
-19
-Cpv. modificato dalla L 20.6.2013; in vigore dal 1.7.2013 - BU 2013, 357.
-20
-Lett. modificata dalla L 20.6.2013; in vigore dal 1.7.2013 - BU 2013, 357.
-21
-Art. modificato dalla L 20.6.2013; in vigore dal 1.7.2013 - BU 2013, 357.
-
 2Il Municipio ha la facoltà di assegnare altri compiti purché non pregiudichino quelli di cui al cpv. 1.
 3I direttori si riuniscono regolarmente in collegio (conferenza cantonale dei direttori degli istituti
-
 comunali) per l’esame di problemi di ordine pedagogico e organizzativo.
 TITOLO VII
 Norme finali e abrogative
@@ -542,6 +526,14 @@ Art. 55
 Le denominazioni utilizzate nella presente legge che si riferiscono a persone si
 intendono al maschile e al femminile, indipendentemente dalla formulazione adottata.
 Dati personali
+19
+
+Cpv. modificato dalla L 20.6.2013; in vigore dal 1.7.2013 - BU 2013, 357.
+Lett. modificata dalla L 20.6.2013; in vigore dal 1.7.2013 - BU 2013, 357.
+21
+Art. modificato dalla L 20.6.2013; in vigore dal 1.7.2013 - BU 2013, 357.
+20
+
 Art. 56
 Nell’ambito delle loro funzioni e per finalità di ordine scolastico, gli organi scolastici
 cantonali, comunali e consortili possono raccogliere dati personali concernenti allievi, docenti e
@@ -583,6 +575,11 @@ BU 2013, 357 (29 giugno 2013)
 Fino al 31 agosto 2015, per i comuni e i consorzi che non si sono ancora dotati di una direzione in
 base alle modalità definite dalla legge della scuola, rimangono in vigore l’art. 7 cpv. 1 lett. b) e cpv.
 3 e l’art. 54 cpv. 1 della vigente legge sulla scuola dell’infanzia e sulla scuola elementare.
+
+Norma transitoria:
+BU 2014, 159 (29 gennaio 2014)
+I disposti dell’art. 43 restano in vigore per le istanze già accolte e per i progetti inoltrati al
+Dipartimento entro il 31 dicembre 2013.
 
 Pubblicata nel BU 1996, 123.
 
