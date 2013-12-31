@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "624.113"
 title: "Reglement über die Maturitätsprüfungen"
 lang: "de"
-version: "2011-10-01"
-source: "https://www.lexfind.ch/tolv/83850/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83854/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16979"
 format: "pdf"
 ---
@@ -17,11 +17,9 @@ Reglement über die Maturitätsprüfungen
 (Vom 29. Oktober 1998)
 
 Der Erziehungsrat des Kantons Schwyz,2
-gestützt auf §§ 6 und 13 der Verordnung über die Mittelschulen vom
-20. Mai 20092 und auf die Verordnung des Bundesrates bzw. das Reglement
-der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) über
-die Anerkennung von gymnasialen Maturitätsausweisen vom 16. Januar / 15.
-Februar 1995 (MAR),
+gestützt auf §§ 6 und 13 des Mittelschulgesetzes vom 20. Mai 20092 und auf
+die Verordnung des Bundesrates bzw. das Reglement der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) über die Anerkennung von
+gymnasialen Maturitätsschulen vom 16. Januar/15. Februar 1995 (MAR),
 
 beschliesst:
 I. Allgemeine Bestimmungen
@@ -37,10 +35,11 @@ gymnasialen Maturitätsausweisen (Maturitätsanerkennungsreglement - im Folgende
 
 Dauer
 
-1
 Die Maturitätslehrgänge erstrecken sich über vier Jahre, die ordentliche Ausbildungszeit vom Eintritt in die Schulpflicht bis zur Maturitätsprüfung muss
 mindestens zwölf Jahre dauern (Art. 6 MAR). Das Bildungsdepartement kann
 nach Anhören der Schulleitung begründete Ausnahmen bewilligen.
+
+1
 
 Übertritt aus den Schulen der Sekundarstufe I
 2
@@ -55,7 +54,7 @@ Bildungsziel
 
 Das in Art. 5 MAR formulierte Bildungsziel gilt als wegweisende Leitlinie.
 
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 1
 
@@ -79,6 +78,7 @@ Maturitätsfächer
 
 Die Grundlagenfächer, ein Schwerpunktfach, ein Ergänzungsfach und die
 Maturaarbeit bilden die Maturitätsfächer.
+
 1
 
 Grundlagenfächer
@@ -110,6 +110,7 @@ Englisch / Spanisch / Russisch)
 - Bildnerisches Gestalten
 - Musik
 - Bildnerisches Gestalten und Musik
+
 3
 
 -
@@ -145,9 +146,10 @@ Schwerpunktfach belegt werden.
 5
 
 Zusatzfächer
+Als weitere obligatorische Fächer belegen alle Schüler die Fächer Wirtschaft
+und Recht, Philosophie sowie Sport. Die Fächer werden benotet und bewertet.
+
 6
-Als weitere obligatorische Fächer belegen alle Schüler die Fächer Wirtschaft und Recht, Philosophie sowie Sport. Die Fächer werden benotet und
-bewertet.
 
 §55
 
@@ -156,6 +158,7 @@ Grundsatz
 
 Schülerinnen und Schüler müssen allein oder in Gruppen eine grössere eigenständige schriftliche oder schriftlich kommentierte Arbeit erstellen und mündlich präsentieren (Art. 10 MAR). Sie hat die Bedeutung eines Maturitätsfachs
 (gemäss § 4 Abs. 1 bzw. Art. 9 MAR).
+
 1
 
 Ausgestaltung
@@ -164,11 +167,12 @@ Für die Maturaarbeit erlässt jede Schule eine Wegleitung, welche dem Erziehung
 2
 
 Bewertung
-3
 Die Bewertung der Maturaarbeit in Form der Maturitätsnote ergibt sich aufgrund des Arbeitsprozesses, der schriftlichen Arbeit und ihrer Präsentation (Art.
 15 MAR). Für die prozentuale Gewichtung dieser drei Bereiche erlässt der Erziehungsrat einheitliche Richtlinien.
 
-SRSZ 1.2.2012
+3
+
+SRSZ 1.1.2015
 
 3
 
@@ -203,7 +207,6 @@ d) der Regierungsrat.
 
 Maturitätskommission
 
-1
 Der Erziehungsrat wählt eine kantonale Maturitätskommission, deren Mitgliederzahl sich nach dem Umfang der Aufgaben gemäss Abs. 6 richtet. Der zuständige Amtsvorsteher für den Bereich Mittelschulen präsidiert die Kommission von
 Amtes wegen.
 2
@@ -223,6 +226,7 @@ c) Spezielle Aufgaben nach Weisung des Erziehungsrates oder des Bildungsdepartem
 7
 Die Maturitätskommission bezeichnet auf Antrag der Maturitätsschulen die
 zulässigen Hilfsmittel bei den schriftlichen Prüfungen.
+1
 
 4
 
@@ -231,8 +235,7 @@ Die Maturitätskommission ist befugt, einen angemeldeten Schüler aus schwer
 wiegenden Gründen von den Prüfungen auszuschliessen oder wegzuweisen.
 Einer hingegen an den Regierungsrat gerichteten Beschwerde wird die aufschiebende Wirkung versagt.
 9
-Die Mitglieder beziehen die in der Verordnung über die Entschädigung der
-nebenamtlichen Richter, Erziehungsräte und ausserparlamentarischen Kommissionen festgesetzten Vergütungen.
+Die Mitglieder beziehen die im Gesetz über die Entschädigung der nebenamtlichen Richter, Erziehungsräte und ausserparlamentarischen Kommissionsmitglieder festgesetzten Vergütungen.
 10
 Der Rektor und die Fachlehrpersonen, welche Maturitätsnoten erteilen, sowie
 die anwesenden Vertreter der Maturitätskommission bilden die Zensurkonferenz,
@@ -274,7 +277,7 @@ Dem Regierungsrat obliegt:
 a) die Anerkennung kantonaler Maturitätsausweise auf Antrag des Erziehungsrates und der Maturitätskommission;
 b) die endgültige Beurteilung von Gesuchen, welche die eidgenössische Anerkennung von Maturitätsausweisen zum Gegenstand haben. Er leitet Gesuche um eidgenössische Anerkennung mit seinem Bericht und Antrag an
 die Schweizerische Maturitätskommission weiter (Art. 22 Abs. 1 MAR).
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 5
 
@@ -314,13 +317,13 @@ Prüfungstaxe zu entrichten.
 
 Verschiebung der Prüfung
 
-1
 Wenn nach erfolgter Anmeldung die Prüfung ganz oder teilweise aus ärztlich
 bescheinigten, gesundheitlichen Gründen nicht abgelegt werden kann, der Kandidat aber weiterhin das Bestehen der Prüfung anstrebt, ist das Versäumte
 nachzuholen.
 2
 Das Bildungsdepartement entscheidet nach Rücksprache mit der Schule über
 den Zeitpunkt der Nachprüfung. Es entsteht keine Kostenfolge für den Kandidaten.
+1
 
 B. Die schriftlichen Prüfungen
 § 15 13
@@ -346,12 +349,13 @@ Amt für Mittel- und Hochschulen rechtzeitig mit, welche Fächer geprüft werden
 Die schriftliche Prüfung in den musischen Schwerpunkt- und Ergänzungsfächern (Musik, Bildnerisches Gestalten) sowie im Ergänzungsfach Sport kann
 praktische Teilbereiche enthalten.
 Zusätzliche Prüfungsfächer
-4
 Der Kandidat kann in begründeten Fällen beantragen, sich zusätzlich zu den in
 Abs. 1 aufgeführten Fächern in einem Fach nach freier Wahl zur schriftlichen
 Prüfung zu melden, wenn das betreffende Fach an der Maturitätsschule geführt
 wurde. Es wird im Maturitätsausweis ausdrücklich als zusätzliches Prüfungsfach
 bezeichnet.
+
+4
 
 § 16 14
 
@@ -381,8 +385,7 @@ geprüft werden.
 Hilfsmittel, Unredlichkeiten
 
 Die Maturitätskommission bezeichnet auf Antrag der Maturitätsschulen die
-zulässigen Hilfsmittel; zudem kann sie, in Zusammenarbeit mit dem zuständigen
-Amt und den Maturitätsschulen, Richtlinien für die Gestaltung der Schlussprüfungen festlegen.
+zulässigen Hilfsmittel; zudem kann sie, in Zusammenarbeit mit dem zuständigen Amt und den Maturitätsschulen, Richtlinien für die Gestaltung der Schlussprüfungen festlegen.
 2
 Das Benützen unerlaubter Hilfsmittel oder jede andere Unredlichkeit hat die
 sofortige Wegweisung von der Maturitätsprüfung durch die Schulleitung zur
@@ -392,13 +395,14 @@ solchen Betruges vor, entscheidet die Schulleitung über eine Wiederholung der
 Prüfung im entsprechenden Fach.
 1
 
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 7
 
 624.113
 Die Schulleitungen haben die Kandidaten vor der Prüfung ausdrücklich auf
 diese Bestimmungen aufmerksam zu machen.
+
 3
 
 § 19
@@ -473,8 +477,9 @@ Muttersprache
 An allen Maturitätsschulen ist Deutsch die Muttersprache.
 Fremdsprachen
 
-2
 Die mündliche Prüfung in den modernen Fremdsprachen wird in der betreffenden Sprache geführt.
+
+2
 
 Zweisprachige Maturität
 3
@@ -514,7 +519,7 @@ Im Falle von Meinungsverschiedenheiten zwischen Fachlehrer und Experten ist
 § 20 Abs. 3 sinngemäss anzuwenden.
 1
 
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 9
 
@@ -532,7 +537,6 @@ Leistungen; 3,5; 3; 2,5; 2; 1,5 und 1 sind die Noten für ungenügende Leistunge
 
 Maturitätsnoten
 
-1
 Die Maturitätsnoten werden gesetzt:
 a) in den Fächern, in denen eine Maturitätsprüfung stattfindet, je zur Hälfte
 aufgrund der Durchschnittsnote der Schulzeugnisse der letzten beiden Semester, in denen das Fach unterrichtet worden ist (Jahresnote), und der
@@ -543,13 +547,13 @@ c) in der Maturaarbeit gemäss der Bewertung nach § 5, Abs. 3.
 2
 Die Prüfungsnote entspricht dem Durchschnitt der in den Teilprüfungen
 (schriftlich; mündlich) erreichten Noten.
+1
 
 § 29 21
 
 Weitere Bestimmungen zu den Noten
 Auf- oder Abrundung
 
-1
 Ergibt sich bei der Berechnung der Maturitätsnote ein Bruch, der zwischen
 zwei halben Zahlen liegt, so wird die Maturitätsnote nach der Seite der nächsten
 halben oder ganzen Zahl auf- oder abgerundet. Liegt das Ergebnis genau in der
@@ -560,12 +564,14 @@ auf die nächste halbe oder ganze Zahl aufgerundet.
 3
 Ergibt sich bei denjenigen Fächern, in denen keine Maturitätsprüfung stattfindet und somit gemäss § 28 Abs. 1 Bst. b) die Durchschnittsnote der Schulzeugnisse der letzten beiden Semester relevant ist, ein Bruch, der zwischen zwei
 halben Zahlen liegt, so wird auf die nächste halbe oder ganze Zahl aufgerundet.
+1
 
 Anerkennung von nicht an der Schule erworbenen Fächernoten
-5
 Über die Anerkennung von Fächernoten, welche nicht an einer anerkannten
 Maturitätsschule erworben worden sind, entscheidet auf Antrag des Rektors das
 Bildungsdepartement.
+
+5
 
 10
 
@@ -605,40 +611,45 @@ Zusatzfächer:
 16. Sport
 17. Weitere Fächer
 Bestehensnormen
-2
 Das Maturitätszeugnis kann nicht ausgestellt werden, wenn unter den Maturitätsnoten der dreizehn Maturitätsfächer gemäss Abs. 1 dieses Paragrafen
 a) die doppelte Summe aller Notenabweichungen von 4 nach unten grösser ist
 als die Summe aller Notenabweichungen von 4 nach oben, oder
 b) mehr als vier Noten unter 4 vorkommen.
+2
 
 § 32 23
 
 Zensurkonferenz
 
+1
 Nach Abschluss sämtlicher Prüfungen stellt die Zensurkonferenz die Prüfungsergebnisse fest (§ 8 Abs. 11; § 20 Abs. 3). Die Zensurkonferenz besteht aus je
 einer Vertretung der Maturitätsschule und der Maturitätskommission.
-1
 
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 11
 
 624.113
 Haben sämtliche Schüler die Maturitätsprüfung bestanden und liegt keine
-Differenz zwischen Experten und Lehrpersonen über die Noten an den Prüfungen vor, wird die Konferenz nicht einberufen; die Noten werden stellvertretend
-für die Schule durch die Schulleitung und stellvertretend für die Maturitätskommission durch deren Präsidenten oder ein durch ihn beauftragtes Mitglied verifiziert.
+Differenz zwischen Experten und Lehrpersonen über die Noten an den Prüfungen
+vor, wird die Konferenz nicht einberufen; die Noten werden stellvertretend für
+die Schule durch die Schulleitung und stellvertretend für die Maturitätskommission durch deren Präsidenten oder ein durch ihn beauftragtes Mitglied verifiziert.
 3
 Besteht die Gefahr, dass ein oder mehrere Schüler die Prüfung nicht bestehen
 werden oder liegt eine Differenz zwischen Experten und Lehrpersonen über die
 Noten an den Prüfungen vor, muss die Zensurkonferenz zwingend einberufen
-werden. Sie besteht in diesem Fall aus dem Rektor, aus den an den Maturitätsprüfungen mitwirkenden Fachlehrpersonen sowie den anwesenden Experten
-der Maturitätskommission. Den Vorsitz führt der Präsident der Maturitätskommission oder, in seinem Auftrag, ein bezeichnetes Mitglied der Maturitätskommission oder ein Mitarbeiter des Bildungsdepartements. Es wird ein BeschlussProtokoll geführt.
+werden. Sie besteht in diesem Fall aus dem Rektor, aus den an den Maturitätsprüfungen mitwirkenden Fachlehrpersonen sowie den anwesenden Experten der
+Maturitätskommission. Den Vorsitz führt der Präsident der Maturitätskommission
+oder, in seinem Auftrag, ein bezeichnetes Mitglied der Maturitätskommission
+oder ein Mitarbeiter des Bildungsdepartements. Es wird ein Beschluss-Protokoll
+geführt.
 2
 
 § 33
 
 Wiederholung der Prüfung
 
+1
 Ein Kandidat, der die Prüfung nicht bestanden hat, kann erst nach Wiederholung des letzten vollen Schuljahres zu den folgenden ordentlichen Prüfungen
 zugelassen werden.
 2
@@ -651,7 +662,6 @@ Eine dritte Prüfung ist ausgeschlossen.
 5
 Die Regelung gemäss Abs. 2 gilt analog für Repetenten derjenigen Maturitätsfächer, die durch Jahresnoten ein oder mehrere Jahre vor der Matura abgeschlossen werden. Daraus entstehende Unterrichtsdispensationen werden durch
 die Schule geregelt.
-1
 
 § 34 24
 
@@ -676,21 +686,22 @@ Angabe der zweiten Sprache;
 624.113
 h) die Unterschrift des Vorstehers des Bildungsdepartements, des Präsidenten
 der Maturitätskommission sowie des Rektors der Schule.
-§ 35
+§ 35 25
 
 Beschwerdeverfahren
 
-Streitigkeiten, die sich aus der Anwendung dieser Verordnung ergeben, werden
-vom Regierungsrat nach den Vorschriften der Verordnung über die Verwaltungsrechtspflege beurteilt.
+Streitigkeiten, dies sich aus der Anwendung dieses Reglements ergeben, werden
+vom Regierungsrat nach den Vorschriften des Verwaltungsrechtspflegegesetzes
+beurteilt.
 
 IV. Übergangs- und Schlussbestimmungen
-§ 36 25
+§ 36 26
 
 Übergangsbestimmungen
 
 Dieses Reglement findet auf Schüler der Maturitätsschulen, die den Ausbildungsgang vor dem Schuljahr 2008/09 begonnen haben, keine Anwendung. Für
-sie gilt weiterhin das Reglement über die Maturitätsprüfungen in der Fassung
-vor der Änderung vom 14. Februar 2008.
+sie gilt weiterhin das Reglement über die Maturitätsprüfungen in der Fassung vor
+der Änderung vom 14. Februar 2008.
 2
 Vorbehalten bleibt eine Wiederholung der Maturitätsprüfung wegen Nichtbestehens des ersten Versuchs (gemäss § 33). Eine solche Wiederholung erfolgt
 nach bisherigem Recht, wobei die Vorbereitung innerhalb des Unterrichts gemäss dem neuen Recht zu erfolgen hat. Es sind Absprachen zwischen Schulleitung und Kandidat sowie entsprechende Flexibilität notwendig.
@@ -703,54 +714,60 @@ Schüler der Maturitätsschulen.
 
 Aufhebung des bisherigen Rechts
 
-Das Reglement über die Maturitätsprüfungen vom 16. Dezember 198726 und
+Das Reglement über die Maturitätsprüfungen vom 16. Dezember 198727 und
 die seitherigen Abänderungen werden, unter Berücksichtigung von § 36, spätestens auf Ende des Schuljahres 2001/02 aufgehoben.
 § 38
 
 Inkrafttreten
 
-1
-Dieses Reglement tritt am 1. Januar 1999 in Kraft und findet erstmals Anwendung auf die Maturitätsprüfungen am Ende des Schuljahres 2001/02.27
+Dieses Reglement tritt am 1. Januar 1999 in Kraft und findet erstmals Anwendung auf die Maturitätsprüfungen am Ende des Schuljahres 2001/02.28
 2
 Es wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+1
 
 1
+
 GS 19-336 mit Änderungen vom 25. Mai 2000 (GS 19-612), vom 18. Februar 2005 (GS 2110), vom 14. Februar 2008 (GS 22-11), vom 11. September 2009 (Änderung erziehungsrätliche
-Weisungen, GS 22-75b) und vom 6. Juli 2011 (GS 23-9).
+Weisungen, GS 22-75b), vom 6. Juli 2011 (GS 23-9) und vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung, GS 23-98).
 2
 Ingress in der Fassung vom 11. September 2009.
-3
-Abs. 1 in der Fassung vom 11. September 2009.
-
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 13
 
 624.113
-4
+3
+
+Abs. 1 in der Fassung vom 11. September 2009.
 Abs. 1, 2, 4 und 6 (neu) in der Fassung vom 14. Februar 2008 und Abs. 5 in der Fassung vom
 6. Juli 2011.
 5
 Abs. 1 und 3 in der Fassung vom 14. Februar 2008.
+4
+
 6
-Abs. 1 und 2 in der Fassung vom 11. September 2009.
 7
+
+Abs. 1 und 2 in der Fassung vom 11. September 2009.
 Fassung vom 11. September 2009.
+
 8
+
 Abs. 1, 11 und 12 in der Fassung vom 14. Februar 2008; Abs. 6 Bst. c aufgehoben am 11.
 September 2009, bisheriger Bst. d wird zu Bst. c; Abs. 8 aufgehoben am 6. Juli 2011, bisherige
-Abs. 9 bis 12 werden zu Abs. 8 bis 11.
+Abs. 9 bis 12 werden zu Abs. 8 bis 11; Abs. 9 in der Fassung vom 12. Dezember 2013.
 9
 Fassung vom 14. Februar 2008.
 10
-Bst. a und b aufgehoben am 11. September 2009; bisherige Bst. c und d werden zu Bst. a
-und b.
+Bst. a und b aufgehoben am 11. September 2009; bisherige Bst. c und d werden zu Bst. a und
+b.
 11
 Abs. 1 und 2 in der Fassung vom 11. September 2009.
 12
 Abs. 2 in der Fassung vom 11. September 2009.
 13
-Abs. 2 in der Fassung vom 6. Juli 2011; Abs. 3 neu eingefügt am 18. Februar 2005; bisheriger Abs. 3 wird zu Abs. 4.
+Abs. 2 in der Fassung vom 6. Juli 2011; Abs. 3 neu eingefügt am 18. Februar 2005; bisheriger
+Abs. 3 wird zu Abs. 4.
 14
 Abs. 1 in der Fassung vom 11. September 2009.
 15
@@ -769,8 +786,8 @@ Abs. 4 in der Fassung vom 14. Februar 2008.
 20
 Fassung vom 14. Februar 2008.
 21
-Abs. 1 in der Fassung vom 14. Februar 2008; Abs. 2 in der Fassung vom 11. September
-2009; Abs. 3 in der Fassung vom und Abs. 4 aufgehoben am 6. Juli 2011.
+Abs. 1 in der Fassung vom 14. Februar 2008; Abs. 2 in der Fassung vom 11. September 2009;
+Abs. 3 in der Fassung vom und Abs. 4 aufgehoben am 6. Juli 2011.
 22
 Abs. 1 und 2 in der Fassung vom 14. Februar 2008.
 23
@@ -778,14 +795,17 @@ Abs. 1 bis 3 in der Fassung vom 14. Februar 2008.
 24
 Bst, e, f und h in der Fassung vom 14. Februar 2008.
 25
+Fassung vom 12. Dezember 2013.
+26
 Abs. 1 und 2 in der Fassung vom 14. Februar 2008; Abs. 3 neu eingefügt am 11. September
 2009.
-26
-GS 17-751.
 27
-Änderungen vom 25. Mai 2000 sind am 25. Mai 2000 (Abl 2000 958), vom 18. Februar
-2005 am 1. März 2005 (Abl 2005 346), vom 14. Februar 2008 am 1. August 2008 (Abl 2008
-1271), vom 11. September 2009 am 1. Oktober 2009 (Abl 2009 2200) und vom 6. Juli 2011
-am 1. Oktober 2011 (Abl 2011 1587) in Kraft getreten.
+GS 17-751.
+28
+Änderungen vom 25. Mai 2000 am 25. Mai 2000 (Abl 2000 958), vom 18. Februar 2005 am
+1. März 2005 (Abl 2005 346), vom 14. Februar 2008 am 1. August 2008 (Abl 2008 1271), vom
+11. September 2009 am 1. Oktober 2009 (Abl 2009 2200), vom 6. Juli 2011 am 1. Oktober
+2011 (Abl 2011 1587) und vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10) in Kraft
+getreten.
 
 14
