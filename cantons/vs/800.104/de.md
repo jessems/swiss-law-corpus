@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "800.104"
-title: "Beschluss betreffend die beim Vollzug des Gesundheitsgesetzes anfallenden Kosten und Gebühren"
+title: "Beschluss betreffend die beim Vollzug des Gesundheitsgesetzes anfallenden Kosten"
 lang: "de"
-version: "2001-06-15"
-source: "https://www.lexfind.ch/tolv/96443/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/96444/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19021"
 format: "pdf"
 ---
@@ -12,203 +12,272 @@ format: "pdf"
 800.104
 -1-
 
-Beschluss
-betreffend die beim Vollzug des
-Gesundheitsgesetzes anfallenden Kosten und
-Gebühren
-vom 26. März 1997
+Beschluss betreffend die beim Vollzug des
+Gesundheitsgesetzes anfallenden Kosten
+vom 18. Dezember 2013
 Der Staatsrat des Kantons Wallis
-eingesehen das Gesundheitsgesetz vom 9. Februar 1996 und dessen
+eingesehen das Bundesgesetz über die universitären Medizinalberufe vom 23.
+Juni 2006 (Medizinalberufegesetz, MedBG);
+eingesehen das Bundesgesetz über Arzneimittel und Medizinprodukte vom
+15.
+Dezember
+2000
+(Heilmittelgesetz,
+HMG)
+und
+dessen
+Ausführungsbestimmungen;
+eingesehen das Bundesgesetz über die Betäubungsmittel und die psychotropen
+Stoffe vom 3. Oktober 1951 (Betäubungsmittelgesetz, BetmG) und dessen
+Ausführungsbestimmungen;
+eingesehen das Gesundheitsgesetz vom 14. Februar 2008 und dessen
 Ausführungsbestimmungen, insbesondere was die Ausübung und die
 Beaufsichtigung der Gesundheitsberufe, den Betrieb von Krankenanstalten
-und -institutionen sowie die Arzneimittelkontrolle betrifft;
-eingesehen Artikel 88 des Gesetzes über das Verwaltungsverfahren und die
-Verwaltungsrechtspflege;
-auf Antrag des Gesundheitsdepartements,
+und -institutionen;
+eingesehen die Heilmittelverordnung vom 4. März 2009 und die Verordnung
+über biomedizinische Forschung am Menschen vom 4. März 2009;
+eingesehen Artikel 88 und ff des Gesetzes über das Verwaltungsverfahren und
+die Verwaltungsrechtspflege vom 6. Oktober 1976 (VVRG);
+eingesehen das Gesetz betreffend den Tarif der Kosten und Entschädigungen
+vor Gerichts- oder Verwaltungsbehörden vom 11. Februar 2009 (GTar);
+auf Antrag des Departements für Gesundheit, Soziales und Kultur,
 beschliesst:
+
+Kapitel 1:
+
+Allgemeine Bestimmungen
+
 Art. 1
 Allgemeine Bestimmungen
 1
-Dieser Beschluss hat zum Gegenstand:
-a) den Tarif der Gebühren, die für die Erteilung von Bewilligungen sowie für
-andere in Anwendung des Gesundheitsgesetzes vom 9. Februar 1996
-ergangenen Entscheidungen erhoben werden;
-b) die vom Mediator erhobene Gebühr, unter Vorbehalt von Artikel 41
-Absatz 3 der Verordnung vom 20. November 1996 über die Ausübung und
-Beaufsichtigung der Gesundheitsberufe.
+Der vorliegende Beschluss legt die zu beziehenden Gebühren und Spesen,
+insbesondere die Anwendung des Bundesgesetzes über die universitären
+Medizinalberufe vom 23. Juni 2006 (Medizinalberufegesetz, MedBG) und das
+Gesundheitsgesetz
+vom
+14.
+Februar
+2008
+und
+dessen
+Ausführungsbestimmungen, fest.
 2
 Für die im vorliegenden Beschluss nicht vorgesehenen Fälle finden
 sinngemäss die allgemeinen Bestimmungen des Gesetzes betreffend den Tarif
 der Kosten und Entschädigungen vor Gerichts- oder Verwaltungsbehörden
-(GTar) sowie die Bestimmungen über die Entschädigung der Experten und
-Mitglieder von Kommissionen Anwendung.
-Art. 2 1
+vom 11. Februar 2009 (GTar), sowie die Bestimmungen über die
+Entschädigung der Experten und Mitglieder von Kommissionen Anwendung.
+Art. 2
+Zuständige Behörde
+Sofern kein besonderes Gesetz Gegenteiliges vorsieht, ist das Departement für
+Gesundheit, Soziales und Kultur (nachfolgend: das Departement) befugt, die
+Gebühren, die in diesem Beschluss aufgeführt sind, zu erheben. Etwaige
+
+800.104
+-2kantonale Stempelabgaben werden zusätzlich erhoben.
+
+Kapitel 2:
+
 Gebührentarif
-Das Departement für Gesundheit, Sozialwesen und Energie (nachfolgend: das
-Departement) kann folgende Gebühren erheben:
-I. Gesundheitsberufe
-a) Erteilung einer Berufsausübungsbewilligung
-Ärzte
-Fr. 500.-Assistenzärzte
-Fr. 150.-Zahnärzte
-Fr. 500.-Assistenzzahnärzte
-Fr. 150.-Apotheker
-Fr. 500.-Ambulanzpersonal
-Fr. 300.--
 
-800.104
--2Chiropraktiker
-Ernährungsberater
-Drogisten
-Ergotherapeuten
-Krankenschwestern und -pfleger
-Logopäden/Orthophonisten
-Optiker
-Fusspfleger/Podologen
-Physiotherapeuten
-Psychologen/Psychotherapeuten
-Hebammen
+Titel 1:
 
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-
-500.-300.-300.-300.-300.-300.-300.-300.-300.-300.-300.--
-
-b) Verlängerung der Bewilligung
-Fr. 150.-Für die Verlängerungen der Bewilligungen der Assistenzärzte sowie
-der Assistenzzahnärzte werden keine Gebühren erhoben.
-II. Krankenanstalten und -institutionen
-a) Spitäler
-Eröffnung
-Ausbau
-Umbau
-Erneuerung der Bewilligung
-Inspektion
-
-Fr. 1000.-- bis 3000.-Fr. 1500.-Fr. 1500.-Fr. 500.-- bis 1500.-Fr. 1000.--
-
-b) Sozialmedizinische Einrichtungen und Pflegeheime für Betagte
-Eröffnung
-Fr. 1000.-- bis 2000.-Ausbau
-Fr. 1000.-Umbau
-Fr. 1000.-Erneuerung der Bewilligung
-Fr. 500.-- bis 1000.-Inspektion
-Fr. 500.-c) Heilbäder
-Eröffnung
-Ausbau
-Umbau
-Erneuerung der Bewilligung
-Inspektion
-
-Fr. 1000.-- bis 2000.-Fr. 1000.-Fr. 1000.-Fr. 500.-- bis 1000.-Fr. 500.--
-
-d) Spitälern angegliederte medizinisch-technische Institute
-Eröffnung
-Fr. 1000.-- bis 3000.-Ausbau
-Fr. 1500.-Umbau
-Fr. 1500.-Erneuerung der Bewilligung
-Fr. 500.-- bis 1000.-Inspektion
-Fr. 500.-- bis 1000.--
-
-800.104
--3e) Laboratorien für medizinische Analysen
-Eröffnung
-Ausbau
-Umbau
-Erneuerung der Bewilligung
-Inspektion
-
-Fr. 1000.-Fr. 500.-Fr. 500.-Fr. 500.-Fr. 500.--
-
-f) Forschungszentren
-Eröffnung
-Ausbau
-Umbau
-Erneuerung der Bewilligung
-Inspektion
-
-Fr. 1000.-Fr. 500.-Fr. 500.-Fr. 500.-Fr. 500.--
-
-III. Handel mit Arzneimitteln und Medizinprodukten
-Bewilligung zum Inverkehrbringen
-Fr. 1000.-Herstellungsbewilligung
-Fr. 1000.-Grosshandelsbewilligung
-Fr. 1000.-Detailhandelsbewilligung
-a) Öffentliche Apotheke
-Fr. 500.-b) Drogerie
-Fr. 500.-c) Apotheke in einer Anstalt oder Institution
-Fr. 500.-- bis 1000.-IV. Forschung am Menschen
-Eintragung in das Register
-Mitteilung
-Kontrolle
-
-Fr. 150.-Fr. 150.-Fr. 150.--
-
-V. Mediator
-Schlichtungsgesuch
-
-Fr.
-
-40.--
+Gesundheitsberufe
 
 Art. 3
-Inspektionen und Kontrollen
-Für Inspektionen und Kontrollen, die nicht ausdrücklich im vorstehenden
-Artikel aufgeführt sind, erhebt das Departement eine Gebühr, die den
-effektiven Kosten entspricht. Diese Gebühr wird stets erhoben, wenn ein
-Einsatz angefordert oder provoziert wird.
-Art. 4
-Kosten für Analysen; subsidiäre Kosten
+
+Erteilung einer Bewilligung zur Berufsausübung für die
+Gesundheitsberufe
 1
-Die Analysekosten sowie die subsidiären Kosten, die dadurch entstehen, dass
-bestimmte Produkte nicht den gesetzlichen Vorschriften über den Handel mit
-Arzneimitteln und anderen therapeutischen Wirkstoffen entsprechen, werden
-von Fall zu Fall festgesetzt und den Zuwiderhandelnden auferlegt.
+Nach Erteilung einer Bewilligung zur Berufsausübung im Sinne des
+Bundesgesetzes über die universitären Medizinalberufe vom 23. Juni 2006
+(Medizinalberufegesetz, MedBG) werden folgende Gebühren erhoben:
+a) Ärzte, Apotheker, Zahnärzte und Chiropraktoren mit einer Bewilligung
+zur selbstständigen Berufsausübung: 600 Franken
+b) Ärzte, Apotheker, Zahnärzte und Chiropraktoren mit einer Bewilligung
+zur unselbstständigen Berufsausübung: 600 Franken
+c) Assistenzärzte und Assistenzchiropraktoren: 200 Franken
+d) Änderung der befristeten Bewilligung als Assistenzzahnarzt nach altem
+Recht in eine unbefristete Bewilligung zur unselbstständigen
+Berufsausübung: 200 Franken
+e) Verlängerung der Bewilligung: 150 Franken
 2
-Die Analysekosten, die bei Kontrollen gemäss den Bestimmungen über den
-Betrieb von Heilbädern entstehen, werden gestützt auf den Tarif der
-offiziellen Laboratorien für die Lebensmittelkontrolle berechnet und den
+Wenn eine Gesundheitsfachperson, die bereits eine Bewilligung besitzt,
+aufgrund einer Statusänderung eine neue Bewilligung verlangt, wird die
+entsprechende Gebühr erhoben.
+3
+Für die Erteilung einer Unbedenklichkeitsbescheinigung wird eine Gebühr
+von 90 Franken erhoben. Diese ist im Voraus zu entrichten.
+Art. 4
+Erteilung einer Bewilligung für die übrigen Gesundheitsberufe
+Für die Erteilung einer Bewilligung der übrigen Gesundheitsberufe im Sinne
+des das Gesundheitsgesetzes vom 14. Februar 2008 werden folgende
+Gebühren erhoben:
+a) Ambulanzpersonal, Ernährungsberater, Drogisten, Ergotherapeuten,
+Dentalhygieniker, Pflegefachfrauen/-männer,Logopäden/Orthophonisten,
+Optiker, Osteopathen, Fusspfleger/Podologen, Physiotherapeuten,
+Hebammen: 400 Franken
+b) Psychologen/Psychotherapeuten: 400 Franken
+c) Verlängerung der Bewilligung: 150 Franken
+
+Titel 2:
+
+Krankenanstalten und -institutionen
+
+Art. 5
+Erteilung einer Betriebsbewilligung
+Nach der Erteilung einer Betriebsbewilligung im Sinne des
+Gesundheitsgesetzes werden die folgenden Gebühren erhoben:
+a) Spitäler
+- Eröffnung der Einrichtung: 1500 Franken bis 3000 Franken
+- Änderung der Bewilligung: 1500 Franken
+- Erneuerung der Bewilligung: 500 Franken bis 1500 Franken
+- Inspektion: 1000 Franken
+b) Pflegeheime für Betagte, Tages- und Nachtpflegestrukturen sowie
+andere
+Strukturen,
+die
+Langzeitpflege
+anbieten
+und
 
 800.104
--4Betreibern der Anstalt auferlegt.
-Art. 5
-Schlussbestimmungen / Aufgehobene Bestimmungen
+-3bewilligungspflichtig sind:
+- Betriebsbewilligungsverfahren: 1000 Franken bis 2000 Franken
+- Inspektion: 500 Franken
+c) Sozialmedizinische Zentren
+- Betriebsbewilligungsverfahren: 1000 Franken bis 2000 Franken
+- Inspektion: 500 Franken
+d) Heilbäder
+- Eröffnung der Einrichtung: 1000 Franken bis 2000 Franken
+- Änderung der Bewilligung: 200 Franken bis 500 Franken
+- Erneuerung der Bewilligung: 500 Franken bis 1000 Franken
+- Inspektion: 500 Franken
+e) Spitälern angegliederte medizinisch-technische Institute
+- Eröffnung der Einrichtung: 1000 Franken bis 3000 Franken
+- Änderung der Bewilligung: 200 Franken bis 500 Franken
+- Erneuerung der Bewilligung: 500 Franken bis 1000 Franken
+- Inspektion: 500 Franken bis 1000 Franken
+f) Laboratorien für medizinische Analysen
+- Eröffnung der Einrichtung: 1000 Franken
+- Änderung der Bewilligung: 200 Franken bis 500 Franken
+- Erneuerung der Bewilligung: 500 Franken
+- Inspektion: 500 Franken
+g) Einrichtungen, die ambulante Leistungen erbringen
+- Eröffnung der Einrichtung: 1000 Franken
+- Änderung der Bewilligung: 200 Franken bis 500 Franken
+- Erneuerung der Bewilligung: 500 Franken
+- Inspektion: 500 Franken bis 1000 Franken
+h) Zahnkliniken
+- Eröffnung der Einrichtung: 1000 Franken
+- Änderung der Bewilligung: 200 Franken bis 500 Franken
+- Erneuerung der Bewilligung: 500 Franken
+- Inspektion: 500 Franken bis 1000 Franken
+
+Titel 3:
+
+Arzneimittel und Medizinprodukte
+
+Art. 6
+Erteilung einer Betriebsbewilligung
+Nach der Erteilung einer Betriebsbewilligung im Sinne des
+Gesundheitsgesetzes werden die folgenden Gebühren erhoben:
+a) Öffentliche Apotheke: 600 Franken
+b) Apotheke einer Einrichtung oder Institution: 600 Franken bis 1000
+Franken
+c) Privatapotheke in einer Arztpraxis: 300 Franken
+d) Drogerie: 500 Franken
+e) Änderung der Betriebsbewilligung: 500 Franken
+f) Inspektion der nachträglichen Kontrolle von Medizinprodukten gemäss
+Artikel 24 der Medizinprodukteverordnung vom 17. Oktober 2001
+(MepV) 180 Franken / Stunde
+Art. 7
+Andere Bewilligungen
+Nach der Erteilung anderer Bewilligungen aus dem Gesundheitsgesetz oder
+einem anderen kantonalen oder eidgenössischen Gesetz werden die folgenden
+Gebühren erhoben:
+
+800.104
+-4a) Bewilligung für den Versandhandel: 250 Franken
+b) Bewilligung für das Lagern von Blut: 250 Franken
+c) Erneuerung der Bewilligung für das Lagern von Blut: 125 Franken
+d) Bewilligung für Spitäler, um für die Behandlung notwendigen
+Betäubungsmittel anzuschaffen, aufzubewahren und zu verwenden: 200
+Franken
+e) Änderung der Bewilligung: 100 Franken
+f) Verlängerung der Bewilligung: 100 Franken
+g) Andere Bewilligungen oder Bescheinigungen, die von der kantonalen oder
+eidgenössischen Gesetzgebung vorgesehen sind: 150 Franken bis 1000
+Franken
+
+Titel 4:
+Art. 8
+
+Forschung am Menschen
+Erteilung einer Betriebsbewilligung für eine Biobank zu
+Forschungszwecken
+
+Nach der Erteilung einer Betriebsbewilligung für eine Biobank gemäss
+Gesundheitsgesetz werden die folgenden Gebühren erhoben:
+a) Bewilligung: 500 Franken
+b) Änderung der Bewilligung: 200 Franken
+c) Verlängerung der Bewilligung: 200 Franken
+
+Titel 5:
+
+Hotellerie und Restaurationsbetriebe
+
+Art. 9
+Passivrauchen
+Für die Kontrollen zum Rauchverbot in Hotel- und Restaurantbetrieben,
+welche die Dienststelle für Gesundheitswesen im Sinne des
+Gesundheitsgesetzes durchführt, werden die folgenden Gebühren erhoben:
+a) Kontrolle mit Bericht nach einem Gesetzesverstoss gegen den Schutz vor
+Passivrauchen: 300 Franken
+
+Titel 6:
+
+Gemeinsame Bestimmungen
+
+Art. 10
+Inspektionen und Kontrollen
+Für nicht ausdrücklich vorgesehene Inspektionen und Kontrollen erhebt das
+Departement eine Gebühr, die den effektiven Kosten entspricht. Diese Gebühr
+wird stets erhoben, wenn ein Einsatz angefordert oder provoziert wird 180
+Franken pro Stunde.
+Art. 11
+Besondere Leistungen
+Gebühren für besondere Leistungen werden dann erhoben, wenn die Arbeit
+die gewöhnliche Geschäftstätigkeit überschreitet 180 Franken pro Stunde.
+
+Kapitel 3:
+
+Schlussbestimmungen
+
+Art. 12
+Schlussbestimmungen
 1
 Alle Bestimmungen, die im Widerspruch zu diesem Beschluss stehen,
-werden aufgehoben, namentlich der Beschluss vom 7. Dezember 1984
-betreffend die Gebühren, die bei der Ausübung der Gesundheitsberufe im
-Sinne des Gesundheitsgesetzes vom 18. November 1961 anfallen.
+werden aufgehoben, namentlich der Beschluss betreffend die beim Vollzug
+
+800.104
+-5des Gesundheitsgesetzes anfallenden Kosten und Gebühren vom 26. März
+1997 (SGS/VS 800.104).
 2
 Das Departement wird mit dem Vollzug dieses Beschlusses betraut, der im
-Amtsblatt veröffentlicht wird und am 1. April 1997 in Kraft tritt.
-So angenommen im Staatsrat zu Sitten, den 26. März 1997.
-Der Präsident des Staatsrates: Serge Sierro
-Der Staatskanzler: Henri v. Roten
+Amtsblatt veröffentlicht wird und am 1. Januar 2014 in Kraft tritt.
+So angenommen im Staatsrat in Sitten, den 18. Dezember 2013.
+Der Präsident des Staatsrates: Maurice Tornay
+Der Staatskanzler: Philipp Spörri
 Titel und Änderungen
-B betreffend die beim Vollzug des
+Beschluss betreffend die beim Vollzug des
 Gesundheitsgesetzes anfallenden Kosten
-und Gebühren vom 26. März 1997
-1
-Änderung vom 23. Mai 2001: n.W.: Art. 2
-a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
+vom 18. Dezember 2013
 
 Powered by TCPDF (www.tcpdf.org)
 
 Veröffentlichung
-GS/VS 1997, 324
+Abl. Nr. 52/2013
 
 Inkrafftreten
-1.1.1997
-
-GS/VS 2001, 346
-
-15.6.2001
+01.01.14
