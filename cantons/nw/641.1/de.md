@@ -3,14 +3,14 @@ jurisdiction: "NW"
 number: "641.1"
 title: "Gesetz über die sparsame Energienutzung und die Förderung erneuerbarer Energien"
 lang: "de"
-version: "2010-05-01"
-source: "https://www.lexfind.ch/tolv/65025/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/65027/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12574"
 format: "pdf"
 ---
 
-641.1 Gesetz über die sparsame Energienutzung und die Förderung erneuerbarer
-Energien (Kantonales Energiegesetz, kEnG)
+641.1 Gesetz über die sparsame Energienutzung und die Förderung erneuerbarer Energien
+(Kantonales Energiegesetz, kEnG)
 vom 16. Dezember 2009 1
 Der Landrat von Nidwalden,
 gestützt auf Art. 21 und 60 der Kantonsverfassung, in Ausführung von Art. 6, 9, 15 und 19 des eidgenössischen
@@ -71,6 +71,15 @@ Art. 5
 Gemeinderat
 
 Der Gemeinderat vollzieht die Energiegesetzgebung, soweit die Gesetzgebung dafür keine andere Instanz bezeichnet.
+Art. 5a
+
+Elektrizitätsverteilungsunternehmungen 7
+
+1 Die Elektrizitätsverteilungsunternehmungen stellen den Gemeinden die für die Erfüllung ihrer Aufgaben in der
+Energieplanung benötigten Daten zur Verfügung; vorbehalten bleibt die Datenschutzgesetzgebung.
+2 Bei grösserem Aufwand oder zusätzlich nötiger Bearbeitung der Daten kann der Aufwand in Rechnung gestellt
+werden.
+
 Art. 6
 
 Übertragung von Vollzugsaufgaben an Private
@@ -87,6 +96,7 @@ Art. 7
 Interkantonale Vereinbarungen
 
 Der Regierungsrat kann mit anderen Kantonen die gemeinsame Erfüllung oder die Übertragung von Vollzugsaufgaben
+
 gemäss Art. 6 vereinbaren.
 III.
 
@@ -122,7 +132,7 @@ Art. 11
 
 Geltungsbereich, Energienachweis
 
-1 Die Anforderungen gemäss Art. 13 – 22 sind einzuhalten bei:
+1 Die Anforderungen gemäss Art. 13–22 sind einzuhalten bei:
 
 1.
 
@@ -140,7 +150,7 @@ Raumluft;
 4.
 
 Erneuerung, Umbau oder Änderung haustechnischer Anlagen.
-2 Für energierelevante Massnahmen gemäss Art. 13 – 22, die der Baubewilligungspflicht gemäss Baugesetz 3
+2 Für energierelevante Massnahmen gemäss Art. 13–22, die der Baubewilligungspflicht gemäss Baugesetz 3
 
 unterstehen, ist der Nachweis zu erbringen, dass die Vorschriften dieses Gesetzes eingehalten werden
 (Energienachweis).
@@ -184,6 +194,7 @@ Haustechnische Anlagen
 1 Die Neuinstallation ortsfester elektrischer Widerstandsheizungen zur Gebäudeheizung ist nicht zulässig.
 2 Der Ersatz von ortsfesten elektrischen Widerstandsheizungen mit Wasserverteilsystem durch eine ortsfeste
 elektrische Widerstandsheizung ist nicht zulässig.
+
 3 Notheizungen sind in begrenztem Umfang zulässig.
 
 Art. 15
@@ -283,13 +294,13 @@ Wärmenutzung bei Elektrizitätserzeugungsanlagen
 1 Die Erstellung von Elektrizitätserzeugungsanlagen mit fossilen Brennstoffen ist nur zulässig, wenn die dabei
 entstehende Wärme fachgerecht und vollständig genutzt wird. Ausgenommen sind Anlagen, die keine Verbindung zum
 öffentlichen Elektrizitätsnetz haben.
+
 2 Die Erstellung von Elektrizitätserzeugungsanlagen mit erneuerbaren gasförmigen Brennstoffen ist nur zulässig, wenn
 die im Betrieb entstehende Wärme fachgerecht und weitgehend genutzt wird. Diese Anforderung gilt nicht, wenn nur ein
 beschränkter Anteil nicht-landwirtschaftliches Grüngut verwertet wird sowie keine Verbindung zum öffentlichen
 Gasverteilnetz besteht und diese auch nicht mit verhältnismässigem Aufwand hergestellt werden kann.
 3 Die Erstellung von Elektrizitätserzeugungsanlagen mit erneuerbaren festen oder flüssigen Brennstoffen ist nur
 zulässig, wenn die dabei entstehende Wärme fachgerecht und weitgehend genutzt wird.
-
 4 Die Erstellung von Elektrizitätserzeugungsanlagen zur Notstromversorgung sowie für Probeläufe von höchstens 50
 Stunden je Jahr ist ohne Nutzung der im Betrieb entstehenden Wärme zulässig.
 
@@ -298,6 +309,7 @@ Art. 22
 Grenzwert für den Elektrizitätsbedarf
 
 1 Bei Neubauten, Umbauten und Umnutzungen mit einer Energiebezugsfläche (EBF) von mehr als 1000 m2 sind die
+
 Grenzwerte für den jährlichen Elektrizitätsbedarf für Beleuchtung, Lüftung oder Lüftung/Klimatisierung einzuhalten.
 Davon ausgenommen sind Wohnbauten oder Teile davon.
 2 Der Regierungsrat legt die Grenzwerte fest.
@@ -476,7 +488,6 @@ Hängige Verfahren
 
 1 Die beim Inkrafttreten dieses Gesetzes hängigen Bewilligungsverfahren sind nach dem bisherigen Recht zu
 entscheiden.
-
 2 Die beim Inkrafttreten dieses Gesetzes hängigen Rechtsmittelverfahren sind nach dem bisherigen Recht zu
 entscheiden.
 
@@ -523,3 +534,7 @@ A 1996, 2061; A 1997, 51; A 2004, 811, 2035
 6
 
 NG 611.11
+
+7
+
+Fassung gemäss Landratsbeschluss vom 27. März 2913, A 2013, 501, 1060; in Kraft seit 1. Januar 2014
