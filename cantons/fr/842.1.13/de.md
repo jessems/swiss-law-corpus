@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "842.1.13"
 title: "Verordnung über die Verbilligung der Krankenkassenprämien"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/23902/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/23903/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5390"
 format: "pdf"
 ---
@@ -31,9 +31,8 @@ Art. 2
 Einreichen des Gesuches (Art. 11 KVGG)
 
 Das Gesuch zur Verbilligung der Krankenkassenprämien muss bis
-spätestens am 31. August des laufenden Jahres beim Gemeinderat
-eingereicht werden. Die kantonale AHV-Ausgleichskasse (die AHV-Kasse)
-tritt auf Gesuche, die nach dieser Frist eingereicht werden, nicht ein.
+spätestens am 31. August des laufenden Jahres bei der kantonalen AHVAusgleichskasse (die AHV-Kasse) eingereicht werden. Diese tritt auf
+Gesuche, die nach dieser Frist eingereicht werden, nicht ein.
 2 Das Gesuch kann ausnahmsweise später eingereicht werden, wenn die
 Gesuchstellerin oder der Gesuchsteller:
 1
@@ -70,11 +69,22 @@ Art. 4
 
 Ausnahmen (Art. 13 KVGG)
 
+1
+
 Keinen Anspruch auf Prämienverbilligung haben:
 a) Versicherte und Familien, deren Bruttoeinkommen 150 000 Franken
 oder deren Bruttovermögenswerte 1 Million Franken übersteigen (Code
 3.910);
+
 b) Personen, die von Amtes wegen steuerlich veranlagt wurden.
+Für Personen, die von Amtes wegen steuerlich veranlagt wurden, wird
+eine Verbilligung der Krankenkassenprämien trotzdem geprüft und
+gegebenenfalls zugesprochen, wenn die kantonale Steuerverwaltung
+bestätigt, dass die steuerbaren Elemente dennoch genau ermittelt werden
+konnten.
+
+2
+
 Art. 5
 
 Berechnung des Einkommens (Art. 14 KVGG)
@@ -83,7 +93,6 @@ Berechnung des Einkommens (Art. 14 KVGG)
 
 der letzten Steuerveranlagung (Code 4.910) vor dem 1. Januar des
 laufenden Jahres; das Einkommen wird erhöht:
-
 a) für Lohn- und Rentenbezügerinnen und -bezüger um:
 –
 –
@@ -116,20 +125,18 @@ Franken übersteigen (Code 4.310),
 –
 –
 
-– einen Zwanzigstel (5 %) des steuerbaren Vermögens (Code 7.910).
-Bei quellensteuerpflichtigen Personen entspricht das anrechenbare
-Einkommen 80 % des steuerbaren Bruttoeinkommens zuzüglich eines
-Zwanzigstels des steuerbaren Vermögens aufgrund der verfügbaren
-Steuerdaten am 1. Januar des laufenden Jahres.
-2
-
 2
 
 Krankenversicherung, Prämienverbilligung – V
 
 842.1.13
 
-Zivilstandsänderungen (Heirat, eingetragene Partnerschaft, Trennung,
+– einen Zwanzigstel (5 %) des steuerbaren Vermögens (Code 7.910).
+Bei quellensteuerpflichtigen Personen entspricht das anrechenbare
+Einkommen 80 % des steuerbaren Bruttoeinkommens zuzüglich eines
+Zwanzigstels des steuerbaren Vermögens aufgrund der verfügbaren
+Steuerdaten am 1. Januar des laufenden Jahres.
+3 Zivilstandsänderungen (Heirat, eingetragene Partnerschaft, Trennung,
 Scheidung und Todesfall eines Ehegatten oder Partners), die ab dem 1.
 Januar des laufenden Jahres eintreten, werden erst ab dem 1. Tag des
 folgenden Jahres auf der Grundlage der entsprechenden Steuerveranlagung
@@ -142,9 +149,9 @@ gemeldet wurde.
 wird der Anspruch entsprechend den Angaben der Steuerveranlagung, die
 für die Berechnung des anrechenbaren Einkommens verwendet wurden,
 geprüft.
-6 Bei geteiltem Sorgerecht für getrennte oder geschiedene Eltern wird die
-Betreuung der Kinder dem Elternteil angerechnet, der das höhere
-anrechenbare Einkommen hat.
+6 Bei geteiltem Sorgerecht für unverheiratete, getrennte oder geschiedene
+Eltern wird die Betreuung der Kinder dem Elternteil angerechnet, der das
+höhere anrechenbare Einkommen hat.
 7 Für Personen, die in den zwei vorangehenden Jahren keine
 Prämienverbilligung erhalten haben, kann die AHV-Kasse – auf
 begründetes Gesuch der betroffenen Person hin – auf der Grundlage der
@@ -152,7 +159,7 @@ Steuerveranlagung der neuen Steuerperiode befinden, wenn die finanzielle
 Situation aus dem Jahr, das der Prüfung des Anspruchs vorangeht,
 mindestens 30 % vom anrechenbaren Einkommen im Sinne von Absatz 1
 abweicht.
-3
+2
 
 Art. 6
 
@@ -169,24 +176,23 @@ unter der gesetzlichen Einkommensgrenze liegt;
 c) 62 % der regionalen Durchschnittsprämie bei Versicherten und
 Familien, deren anrechenbares Einkommen zwischen 30 und 59,99 %
 unter der gesetzlichen Einkommensgrenze liegt;
-d) 72 % der regionalen Durchschnittsprämie bei Versicherten und
-Familien, deren anrechenbares Einkommen 60 % oder mehr unter der
-gesetzlichen Einkommensgrenze liegt;
-e) 100 % der regionalen Durchschnittsprämie bei Personen, die von der
-Sozialhilfe materiell unterstützt werden.
 3
 
 Krankenversicherung, Prämienverbilligung – V
 
 842.1.13
 
+d) 72 % der regionalen Durchschnittsprämie bei Versicherten und
+Familien, deren anrechenbares Einkommen 60 % oder mehr unter der
+gesetzlichen Einkommensgrenze liegt;
+e) …
 2 Für Kinder und junge Erwachsene in Ausbildung bis zum 25. Altersjahr
-
 beträgt der Ansatz der Verbilligung mindestens 50 % der regionalen
 Durchschnittsprämie.
-3 Der massgebende Betrag der Durchschnittsprämie entspricht demjenigen,
-der vom Eidgenössischen Departement des Innern für die Berechnung der
-Ergänzungsleistungen zur AHV und IV festgelegt wird.
+3 Der massgebende Betrag der Durchschnittsprämie entspricht 95 % des
+vom Eidgenössischen Departement des Innern für die Berechnung der
+Ergänzungsleistungen zur AHV und IV festgelegten Betrags, aufgerundet
+auf den nächsten Franken.
 4 Die Prämienverbilligung darf nicht höher sein als die volle Nettoprämie
 für die obligatorische Krankenpflegeversicherung der versicherten Person.
 Art. 7
@@ -199,8 +205,8 @@ Art. 7a
 Anfang und Ende des Anspruches (Art. 17 KVGG)
 Der Anspruch auf Prämienverbilligung beginnt mit dem ersten Tag des
 Monats, in dem die Voraussetzungen zum ersten Mal erfüllt sind,
-frühestens aber ab dem ersten Tag des Monats, in dem das Gesuch beim
-Gemeinderat eingereicht wird. Er erlischt am letzten Tag des Monats, in
+frühestens aber ab dem ersten Tag des Monats, in dem das Gesuch bei der
+AHV-Kasse eingereicht wird. Er erlischt am letzten Tag des Monats, in
 dem die Voraussetzungen für die Prämienverbilligung wegfallen.
 Art. 8
 Rückerstattungen (Art. 20 KVGG)
@@ -219,7 +225,14 @@ zurückerstattet werden.
 3 Die AHV-Kasse ist zuständig, die Einzelheiten der Rückzahlungen zu
 regeln und entsprechend dem Bundesrecht vom Versicherer die
 persönlichen Angaben der versicherten Personen zu verlangen.
+
+4
+
+Krankenversicherung, Prämienverbilligung – V
+
 Art. 9
+
+842.1.13
 
 Aufhebung bisherigen Rechts
 
@@ -228,12 +241,6 @@ a) der Beschluss vom 17. Februar 1997 über die Kontrolle der
 Krankenversicherung und die Zahlung der Prämien (SGF 842.1.11);
 b) die Verordnung vom 5. Juli 2006 über die Vergütung ausstehender
 Krankenversicherungsprämien an die Gemeinden (SGF 842.1.112);
-4
-
-Krankenversicherung, Prämienverbilligung – V
-
-842.1.13
-
 c) die Vereinbarung vom 4. November 1983 zur Durchführung des
 Gesetzes vom 11. Mai 1982 über die Krankenversicherung (SGF
 842.1.12);
