@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/13"
 title: "Verordnung vom 7. Dezember 1998 über landwirtschaftliche Begriffe und die Anerkennung von Betriebsformen (Landwirtschaftliche Begriffsverordnung, LBV)"
 short: "LBV"
 lang: "de"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20110701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-13-20110701-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-13-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über landwirtschaftliche Begriffe und die Anerkennung
 von Betriebsformen
 (Landwirtschaftliche Begriffsverordnung, LBV)
-vom 7. Dezember 1998 (Stand am 1. Juli 2011)
+vom 7. Dezember 1998 (Stand am 1. Januar 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 177 Absatz 1 des Landwirtschaftgesetzes vom 29. April 19981
@@ -31,8 +31,7 @@ gestützt darauf erlassenen Verordnungen.3
 
 a.
 
-die Anerkennung von Betrieben und von Formen der überbetrieblichen
-Zusammenarbeit;
+die Anerkennung von Betrieben und von Formen der überbetrieblichen Zusammenarbeit;
 
 b.
 
@@ -47,13 +46,10 @@ Bewirtschafter und Bewirtschafterinnen
 1 Als Bewirtschafter oder Bewirtschafterin gilt die natürliche oder juristische Person
 
 oder die Personengesellschaft, die einen Betrieb auf eigene Rechnung und Gefahr
-führt.
+führt und damit das Geschäftsrisiko trägt.4
 2 Führt ein Bewirtschafter oder eine Bewirtschafterin mehrere Produktionsstätten, so
 
 gelten diese zusammen als ein Betrieb.
-3 Führen Ehe- und Konkubinatspartner getrennt mehrere Produktionsstätten, so gel-
-
-ten sie zusammen als ein Bewirtschafter.
 AS 1999 62
 1
 SR 910.1
@@ -63,17 +59,24 @@ Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 3
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4873).
+4
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3901).
 
 1
 
 910.91
 
-Landwirtschaft
+Förderung der Landwirtschaft im Allgemeinen
 
+3 Führen ungetrennt lebende Ehe- und Konkubinatspartner oder Personen in einge-
+
+tragener Partnerschaft mehrere Produktionsstätten, so gelten diese zusammen als ein
+Betrieb.5
 4 Werden auf einem Betrieb Produkte nach dem 2. Titel des LwG hergestellt, so gilt
 
 der Produzent als Bewirtschafter.
-Art. 34
+Art. 36
 
 Standardarbeitskraft
 
@@ -87,8 +90,6 @@ a.
 b.
 
 c.
-
-Art. 4
 
 Landwirtschaftliche Nutzfläche LN (Art. 14)
 1. LN ohne Spezialkulturen (Art. 15)
@@ -119,6 +120,33 @@ zone (mehr als 35 % Neigung)
 Faktoren nach Bst. a plus 20 %
 4. für Hochstamm-Feldobstbäume
 0.001 SAK pro Baum
+
+3 Bei der Berechnung der Zuschläge nach Absatz 2 Buchstabe c werden nur die für
+
+die jeweiligen Direktzahlungen berechtigten Flächen berücksichtigt. Beim Zuschlag
+für Hochstamm-Feldobstbäume nach Absatz 2 Buchstabe c Ziffer 4 werden nur die
+Bäume berücksichtigt, für die Biodiversitätsbeiträge für die Qualität der Stufe I
+ausgerichtet werden.7
+
+5
+6
+7
+
+2
+
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3901).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4873).
+Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3901).
+
+Landwirtschaftliche Begriffsverordnung
+
+Art. 4
+
+910.91
+
 Milchverwerter
 
 1 Als Milchverwerter gelten natürliche und juristische Personen sowie Personen-
@@ -135,17 +163,6 @@ Direktvermarkter
 Als Direktvermarkter gelten Produzenten und Produzentinnen, die eigene Produkte
 ab ihren Betrieben direkt Verbrauchern und Verbraucherinnen verkaufen.
 
-4
-
-2
-
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4873).
-
-Landwirtschaftliche Begriffsverordnung
-
-910.91
-
 2. Abschnitt: Betriebs- und Gemeinschaftsformen
 Art. 6
 
@@ -161,7 +178,7 @@ b.
 
 eine oder mehrere Produktionsstätten umfasst;
 
-c.5 rechtlich, wirtschaftlich, organisatorisch und finanziell selbständig sowie
+c.8 rechtlich, wirtschaftlich, organisatorisch und finanziell selbständig sowie
 unabhängig von anderen Betrieben ist;
 d.
 
@@ -183,7 +200,7 @@ auf der eine oder mehrere Personen tätig sind; und
 
 c.
 
-die eine oder mehrere Tierhaltungen nach Artikel 11 umfasst.6
+die eine oder mehrere Tierhaltungen nach Artikel 11 umfasst.9
 
 2bis In Abweichung von Absatz 2 gilt eine Stallung, welche der Bewirtschafter oder
 die Bewirtschafterin eines anerkannten Betriebes von Dritten pachtet oder mietet, als
@@ -191,47 +208,33 @@ Produktionsstätte dieses Betriebes, wenn:
 
 a.
 
+8
+
+9
+
 der Verpächter, die Verpächterin, der Vermieter oder die Vermieterin keine
 Tiere der selben Kategorie mehr hält, zu deren Haltung die Stallung genutzt
 wird;
-
-b.
-
-der ökologische Leistungsnachweis gemäss Titel 1, Kapitel 3 der Verordnung vom 7. Dezember 19987 über die Direktzahlungen (DZV) an die Landwirtschaft erbracht wird; und
-
-c.
-
-die Bestimmungen der Höchstbestandesverordnung vom 26. November
-20038, der DZV, der Bio-Verordnung vom 22. September 19979 oder anderer Rechtserlasse im Landwirtschaftsbereich eingehalten werden.10
-
-3 Umfasst ein Betrieb mehr als eine Produktionsstätte, so gilt als Betriebszentrum
-
-der Ort, an dem sich das Hauptgebäude oder das Schwergewicht der Betriebstätigkeit befinden.
-4 Die Anforderung von Absatz 1 Buchstabe c ist insbesondere nicht erfüllt, wenn:
-
-5
-
-6
-7
-8
-9
-10
 
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4873). Siehe jedoch die Ausnahmeregelung in Art. 5 Abs. 2
 der Bio-Verordnung vom 22. Sept. 1997 (SR 910.18).
 Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
 (AS 2011 2381).
-SR 910.13
-SR 916.344
-SR 910.18
-Eingefügt durch Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2493).
 
 3
 
 910.91
 
-Landwirtschaft
+Förderung der Landwirtschaft im Allgemeinen
+
+b.10 der ökologische Leistungsnachweis nach den Artikeln 11–25 der Direktzahlungsverordnung vom 23. Oktober 201311 (DZV) erbracht wird; und
+c.12 die Bestimmungen der Höchstbestandesverordnung vom 23. Oktober
+201313, der DZV, der Bio-Verordnung vom 22. September 199714 und anderer Erlasse im Landwirtschaftsbereich eingehalten werden.15
+3 Umfasst ein Betrieb mehr als eine Produktionsstätte, so gilt als Betriebszentrum
+
+der Ort, an dem sich das Hauptgebäude oder das Schwergewicht der Betriebstätigkeit befinden.
+4 Die Anforderung von Absatz 1 Buchstabe c ist insbesondere nicht erfüllt, wenn:
 
 a.
 
@@ -239,38 +242,33 @@ der Bewirtschafter oder die Bewirtschafterin die Entscheide zur Führung des
 Betriebes nicht unabhängig von Bewirtschaftern anderer Betriebe treffen
 kann;
 
-b.
-
-der Bewirtschafter oder die Bewirtschafterin eines anderen Betriebes, oder
-deren Gesellschafter, Genossenschafter, Aktionär oder Vertreter, zu 25 oder
-mehr Prozent am Kapital des Betriebes beteiligt ist; oder
-
+b.16 der Bewirtschafter oder die Bewirtschafterin eines anderen Betriebes oder
+deren Gesellschafter, Genossenschafter, Aktionär oder Vertreter zu 25 oder
+mehr Prozent am Eigen- oder Gesamtkapital des Betriebes beteiligt ist; oder
 c.
 
-die auf dem Betrieb anfallenden Arbeiten ohne anerkannte Gemeinschaftsform nach den Artikeln 10 oder 12 mehrheitlich von anderen Betrieben ausgeführt werden.11
+die auf dem Betrieb anfallenden Arbeiten ohne anerkannte Gemeinschaftsform nach den Artikeln 10 oder 12 mehrheitlich von anderen Betrieben ausgeführt werden.17
 
-Art. 7
-
-Hirtenbetrieb
-
-Als Hirtenbetrieb gilt ein Betrieb nach Artikel 6:
-a.
-
-der sowohl landwirtschaftliche Nutzfläche (Art. 14) als auch Sömmerungsfläche (Art. 24) aufweist;
-
-b.
-
-auf dem der Hirt:
-1. ganzjährig wohnt,
-2. während des ganzen Jahres eigene Tiere hält, und
-3. während der Sömmerungszeit überwiegend Tiere von Dritten im Lohn
-hält.
-
+Art. 718
 Art. 8
 
 Gemeinschaftsweidebetrieb
 
 Als Gemeinschaftsweidebetrieb gilt ein landwirtschaftliches Unternehmen, das:
+
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+
+4
+
 a.
 
 der gemeinschaftlichen Weidehaltung von Tieren dient;
@@ -286,18 +284,34 @@ c.
 d.
 
 von einer öffentlich-rechtlichen Körperschaft, einer Allmendkorporation
-oder einer Personengesellschaft bewirtschaftet wird.12
+oder einer Personengesellschaft bewirtschaftet wird.19
+
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3901).
+SR 910.13
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3901).
+SR 916.344
+SR 910.18
+Eingefügt durch Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2493).
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3901).
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4873).
+Aufgehoben durch Ziff. I der V vom 23. Okt. 2013, mit Wirkung seit 1. Jan. 2014
+(AS 2013 3901).
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3813).
+
+Landwirtschaftliche Begriffsverordnung
 
 Art. 9
+
+910.91
 
 Sömmerungsbetrieb
 
 1 Als Sömmerungsbetrieb gilt ein landwirtschaftliches Unternehmen, das:
-
-11
-12
-
-4
 
 a.
 
@@ -316,16 +330,7 @@ d.
 über Gebäude oder Einrichtungen verfügt, die für die Sömmerung nötig
 sind;
 
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4873).
-Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 3813).
-
-Landwirtschaftliche Begriffsverordnung
-
-910.91
-
-e.13 während der Sömmerung bewirtschaftet wird; und
+e.20 während der Sömmerung bewirtschaftet wird; und
 f.
 
 von andern Sömmerungsbetrieben unabhängig ist.
@@ -350,8 +355,8 @@ b.
 die Betriebe unmittelbar vor dem Zusammenschluss während mindestens
 drei Jahren als selbständige Betriebe geführt wurden;
 
-c.14 jeder der Betriebe beim Zusammenschluss den Mindest-Arbeitsbedarf nach
-Artikel 18 DZV15 erreicht;
+c.21 jeder der Betriebe vor dem Zusammenschluss einen Mindestarbeitsbedarf
+von 0,25 SAK erreicht;
 d.
 
 der Betriebsgemeinschaft das Land (Art. 14) und die betriebsnotwendigen
@@ -361,9 +366,11 @@ e.
 
 der Betriebsgemeinschaft alle Nutztiere und die übrige Fahrhabe der Betriebe zu Eigentum übertragen werden;
 
-f.
+f.22 ein schriftlicher Vertrag über die Betriebsgemeinschaft vorliegt, aus dem ersichtlich ist, dass die Mitglieder die Betriebsgemeinschaft auf eigene Rechnung und Gefahr führen und damit das Geschäftsrisiko tragen;
 
-ein schriftlicher Vertrag über die Betriebsgemeinschaft vorliegt;
+20
+21
+22
 
 g.
 
@@ -375,6 +382,19 @@ h.
 
 die Betriebsgemeinschaft eine Buchhaltung führt, aus der das Betriebsergebnis sowie dessen Aufteilung auf die Mitglieder der Gemeinschaft ersichtlich
 sind.
+
+Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002
+(AS 2002 1378).
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3901).
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3901).
+
+5
+
+910.91
+
+Förderung der Landwirtschaft im Allgemeinen
 
 2 Eine natürliche Person oder eine Personengesellschaft, die den Betrieb einer Akti-
 
@@ -395,38 +415,20 @@ keinem anderen Betrieb und an keiner anderen Betriebsgemeinschaft beteiligt sind
 
 3 Für Betriebe, die auf Grund einer Ausnahmebewilligung nach Artikel 31 Absatz 2
 
-Buchstabe e des Bundesgesetzes vom 4. Oktober 198516 über die landwirtschaftliche
-13
-14
-15
-16
-
-Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002
-(AS 2002 1378).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4873).
-SR 910.13
-SR 221.213.2
-
-5
-
-910.91
-
-Landwirtschaft
-
+Buchstabe e des Bundesgesetzes vom 4. Oktober 198523 über die landwirtschaftliche
 Pacht (LPG) parzellenweise verpachtet waren oder vor dem Zusammenschluss
 bereits einer Betriebsgemeinschaft angehörten, gilt die Frist von drei Jahren nach
 Absatz 1 Buchstabe b nicht.
 4 Die Betriebsgemeinschaft gilt als ein Betrieb.
 
-Art. 1117
+Art. 1124
 
 Tierhaltung
 
 1 Als Tierhaltung gelten Stallungen und Einrichtungen (ohne Weideunterstände oder
 
 Weidstadel) zum regelmässigen Halten von Tieren auf der Produktionsstätte sowie
-auf dem Sömmerungs-, Gemeinschaftsweide- oder Hirtenbetrieb.
+auf dem Sömmerungs- oder Gemeinschaftsweidebetrieb.25
 2 Zu einer Tierhaltung gehören:
 
 a.
@@ -436,8 +438,8 @@ Tierhaltung;
 
 b.
 
-bei Sömmerungs-, Gemeinschaftsweide- und Hirtenbetrieben: die Stallungen
-und Einrichtungen der Betriebe, unabhängig von der Distanz zu deren Zentrum.
+bei Sömmerungs- und Gemeinschaftsweidebetrieben: die Stallungen und
+Einrichtungen der Betriebe, unabhängig von der Distanz zu deren Zentrum.26
 
 3 Die Kantone können im Einzelfall auch Stallungen und Einrichtungen als zur
 
@@ -448,7 +450,27 @@ grösser ist als derjenige nach Absatz 2 Buchstabe a.
 Kantone vorhanden, so besteht in Abweichung von Absatz 2 pro Standortkanton je
 eine Tierhaltung. Die betroffenen Kantone können bestimmen, dass nur eine einzige
 Tierhaltung besteht.
-Art. 11a18
+
+23
+24
+25
+26
+
+6
+
+SR 221.213.2
+Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
+(AS 2011 2381).
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3901).
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3901).
+
+Landwirtschaftliche Begriffsverordnung
+
+Art. 11a27
+
+910.91
 
 Tierhalter und Tierhalterinnen
 
@@ -457,11 +479,8 @@ a.
 
 Bewirtschafter und Bewirtschafterinnen nach Artikel 2, die Tiere halten;
 
-b.
-
-Bewirtschafter und Bewirtschafterinnen von Sömmerungs-, Gemeinschaftsweide- und Hirtenbetrieben, die Tiere halten.
-
-Art. 1219
+b.28 Bewirtschafter und Bewirtschafterinnen von Sömmerungs- und Gemeinschaftsweidebetrieben, die Tiere halten.
+Art. 1229
 
 Betriebszweiggemeinschaft
 
@@ -469,24 +488,7 @@ Betriebszweiggemeinschaft
 
 a.
 
-17
-18
-19
-
-6
-
 mehrere Betriebe Nutztiere gemeinsam halten oder einen Teil ihrer Betriebszweige gemeinsam führen;
-
-Fassung gemäss Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
-(AS 2011 2381).
-Eingefügt durch Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
-(AS 2011 2381).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4873).
-
-Landwirtschaftliche Begriffsverordnung
-
-910.91
 
 b.
 
@@ -518,9 +520,52 @@ die Gemeinschaft ein Mitglied bezeichnet hat, das sie vertritt.
 
 2 Für Betriebe, die auf Grund einer Ausnahmebewilligung nach Artikel 31 Absatz 2
 
-Buchstabe e LPG20 parzellenweise verpachtet waren oder vor der Zusammenarbeit
+Buchstabe e LPG30 parzellenweise verpachtet waren oder vor der Zusammenarbeit
 bereits einer Betriebsgemeinschaft angehörten, gilt die Frist von drei Jahren nach
 Absatz 1 Buchstabe b nicht.
+
+27
+28
+29
+30
+
+Eingefügt durch Ziff. I der V vom 25. Mai 2011, in Kraft seit 1. Juli 2011
+(AS 2011 2381).
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3901).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4873).
+SR 221.213.2
+
+7
+
+910.91
+
+Förderung der Landwirtschaft im Allgemeinen
+
+2a. Abschnitt:31
+Leistungen für die landwirtschaftliche Produktion und
+landwirtschaftsnahe Tätigkeiten
+Art. 12a
+
+Leistungen für die landwirtschaftliche Produktion
+
+1 Als Leistungen für die landwirtschaftliche Produktion gelten landwirtschaftliche
+
+Tätigkeiten von Betrieben und Gemeinschaftsformen, die mit betriebseigenen Flächen, Gebäuden, Einrichtungen, Geräten und Arbeitskräften gegen Entgelt für Dritte
+erbracht werden.
+2 Nicht als Leistungen für die landwirtschaftliche Produktion gelten wirtschaftliche
+
+Tätigkeiten, mit denen keine landwirtschaftliche Tätigkeit verbunden ist, wie die
+Vermietung oder Gebrauchsleihe von Flächen, Gebäuden, Stallungen oder Maschinen an andere Bewirtschafter und Bewirtschafterinnen oder an Dritte.
+Art. 12b
+
+Landwirtschaftsnahe Tätigkeiten
+
+Als landwirtschaftsnahe Tätigkeiten gelten wirtschaftliche Tätigkeiten von Betrieben
+und Gemeinschaftsformen ausserhalb der eigentlichen Produktion sowie ausserhalb
+von Aufbereitung, Lagerung und Verkauf selbstproduzierter landwirtschaftlicher
+Erzeugnisse, sofern diese Tätigkeiten von den Bewirtschaftern und Bewirtschafterinnen, von deren Familie oder von Angestellten des Betriebs oder der Gemeinschaftsform ausgeübt werden und einen Bezug zum Betrieb haben.
 
 3. Abschnitt: Flächen
 Art. 13
@@ -532,9 +577,13 @@ a.
 
 der landwirtschaftlichen Nutzfläche;
 
-b.
+b.32 dem Wald (ohne Weidefläche von Waldweiden) sowie übrigen bestockten
+Flächen;
 
-dem Wald (ohne Weidefläche von Waldweiden);
+31
+32
+
+8
 
 c.
 
@@ -549,16 +598,22 @@ e.
 
 den nicht landwirtschaftlich genutzten Flächen wie Kiesgruben, Steinbrüchen oder Gewässern.
 
+Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3901).
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3901).
+
+Landwirtschaftliche Begriffsverordnung
+
 Art. 14
+
+910.91
 
 Landwirtschaftliche Nutzfläche (LN)
 
 1 Als landwirtschaftliche Nutzfläche gilt die einem Betrieb zugeordnete, für den
 
 Pflanzenbau genutzte Fläche ohne die Sömmerungsfläche (Art. 24), die dem Bewirtschafter ganzjährig zur Verfügung steht. Dazu gehören:
-
-20
-
 a.
 
 die Ackerfläche;
@@ -575,14 +630,6 @@ d.
 
 die Fläche mit Dauerkulturen;
 
-SR 221.213.2
-
-7
-
-910.91
-
-Landwirtschaft
-
 e.
 
 die Fläche mit Kulturen in ganzjährig geschütztem Anbau (Gewächshaus,
@@ -591,13 +638,9 @@ Hochtunnel, Treibbeet);
 f.
 
 die Fläche mit Hecken, Ufer- und Feldgehölzen, die nicht zum Wald nach
-dem Waldgesetz vom 4. Oktober 199121 gehört;
+dem Waldgesetz vom 4. Oktober 199133 gehört;
 
-g.22 die Fläche im Uferbereich von Fliessgewässern mit einer Gerinnesohlenbreite von höchstens 5 m, die unter Einhaltung der besonderen Voraussetzungen und Auflagen nach Artikel 45, 47 und 48 DZV23 als extensiv genutzte Wiese, Streuefläche, Ufergehölz oder als Weide bewirtschaftet wird und
-eine Neigung von höchstens 50 Prozent aufweist (Böschung), und welche:
-1. sich im Eigentum des Bewirtschafters oder der Bewirtschafterin befindet, oder
-2. unabhängig von ihrer Grösse gemäss den massgebenden Bestimmungen
-des LPG24 mit schriftlichem Vertrag gepachtet ist.
+g.34 …
 2 Nicht zur LN gehören Streueflächen, die:
 
 a.
@@ -606,15 +649,15 @@ innerhalb des Sömmerungsgebietes liegen; oder
 
 b.
 
-zu Sömmerungs- oder Gemeinschaftsweidebetrieben gehören.25
+zu Sömmerungs- oder Gemeinschaftsweidebetrieben gehören.35
 
 Art. 15
 
 Spezialkulturen
 
-1 Als Spezialkulturen gelten Reben, Hopfen, Obstanlagen, Beeren, Gemüse, ausser
+1 Als Spezialkulturen gelten Reben, Hopfen, Obstanlagen, Beeren, Gemüse ausser
 
-Konservengemüse, Tabak sowie Heil- und Gewürzpflanzen.
+Konservengemüse, Tabak, Heil- und Gewürzpflanzen sowie Pilze.36
 2 Spezialkulturen belegen Flächen nach Artikel 14 Buchstaben a, d und e.
 
 Art. 16
@@ -623,13 +666,10 @@ Ausschluss von Flächen von der LN
 
 1 Nicht als landwirtschaftliche Nutzfläche gelten:
 
-21
-22
-23
-24
-25
-
-8
+33
+34
+35
+36
 
 a.
 
@@ -637,37 +677,38 @@ Flächen, deren Hauptzweckbestimmung nicht die landwirtschaftliche Nutzung ist;
 
 b.
 
-Flächen oder Teilflächen mit einem hohen Besatz an Problempflanzen wie
-Blacken, Ackerkratzdisteln, Flughafer, Quecken;
+Flächen oder Teilflächen mit einem hohen Besatz an Problempflanzen, insbesondere Blacken, Ackerkratzdisteln, Flughafer, Quecken, Jakobs-Kreuzkraut oder invasiven Neophyten;
 
 c.
 
-weniger als 2 m breite Flächenstreifen nach Artikel 14 Absatz 1 Buchstabe g, die durch Wege oder Flächen, welche nicht zur landwirtschaftlichen
-Nutzfläche zählen, isoliert sind;
+Flächen, die in Bauzonen liegen, die nach dem 31. Dezember 2013 rechtskräftig ausgeschieden wurden;
 
 d.
 
-erschlossenes Bauland;
+erschlossenes Bauland, das bis zum 31. Dezember 2013 rechtskräftig ausgeschieden wurde;
+
+SR 921.0
+Eingefügt durch Ziff. I der V vom 9. Juni 2006 (AS 2006 2493). Aufgehoben durch Ziff. I
+der V vom 23. Okt. 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 3901).
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4873).
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3901).
+
+9
+
+910.91
+
+Förderung der Landwirtschaft im Allgemeinen
 
 e.
 
 Flächen innerhalb von Golf-, Camping-, Flug- und militärischen Übungsplätzen sowie im ausgemarchten Bereich von Eisenbahnen und öffentlichen
 Strassen;
-SR 921.0
-Eingefügt durch Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2493).
-SR 910.13
-SR 221.213.2
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4873).
-
-Landwirtschaftliche Begriffsverordnung
 
 f.
 
-910.91
-
-Flächen im Uferbereich und im ausgemarchten Bereich von Fliessgewässern
-mit einer Gerinnesohlenbreite von mehr als 5 m.26
+Flächen mit Photovoltaik-Anlagen.37
 
 2 Hauptzweckbestimmung ist nicht die landwirtschaftliche Nutzung, wenn:
 
@@ -684,9 +725,9 @@ c.
 
 der Pflegecharakter überwiegt.
 
-3 Flächen nach Absatz 1 Buchstaben d, e und f zählen zur landwirtschaftlichen
+3 Flächen nach Absatz 1 Buchstaben d und e zählen zur landwirtschaftlichen Nutz-
 
-Nutzfläche, wenn der Bewirtschafter oder die Bewirtschafterin nachweist, dass:
+fläche, wenn der Bewirtschafter oder die Bewirtschafterin nachweist, dass:38
 a.
 
 die Flächen ausserhalb des Bereichs der nichtlandwirtschaftlichen Nutzung
@@ -697,17 +738,14 @@ b.
 es sich um eigene oder mit schriftlichem Vertrag gepachtete Flächen nach
 Artikel 14 Absatz 1 Buchstabe a, b, d oder e handelt;
 
-c.
-
-der Pachtvertrag für Flächen nach Absatz 1 Buchstaben e und f schriftlich
-gemäss den massgebenden Bestimmungen des LPG27 abgeschlossen ist; und
-
+c.39 für die Flächen nach Absatz 1 Buchstabe e der Pachtvertrag gemäss den
+massgebenden Bestimmungen des LPG40 schriftlich abgeschlossen ist; und
 d.
 
 die vom Bewirtschafter oder von der Bewirtschafterin zusammenhängend
-bewirtschaftete Fläche mindestens 25 Aren misst.28
+bewirtschaftete Fläche mindestens 25 Aren misst.41
 
-Art. 1729
+Art. 1742
 
 Flächen im Ausland
 
@@ -715,10 +753,21 @@ Flächen im Ausland
 
 Ausland gelegene Flächen gelten als landwirtschaftliche Nutzfläche eines
 Betriebes, wenn:
+
+37
+38
+39
+40
+41
+42
+43
+
+10
+
 a.
 
 sie in der ausländischen Grenzzone nach Artikel 43 des Zollgesetzes vom
-18. März 200530 liegen;
+18. März 200543 liegen;
 
 b.
 
@@ -729,6 +778,23 @@ c.
 
 das Betriebszentrum in der schweizerischen Grenzzone liegt.
 
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3901).
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3901).
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3901).
+SR 221.213.2
+Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5869).
+Fassung gemäss Anhang 4 Ziff. 50 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (AS 2007 1469).
+SR 631.0
+
+Landwirtschaftliche Begriffsverordnung
+
+910.91
+
 2 Als angestammte Flächen gelten Flächen, die mindestens seit dem 1. Mai 1984
 
 ununterbrochen von einem in der schweizerischen Grenzzone wohnenden Produzenten bewirtschaftet werden.
@@ -737,26 +803,8 @@ ununterbrochen von einem in der schweizerischen Grenzzone wohnenden Produzenten 
 bisher nicht angestammt gewesene Fläche ersetzt werden, sofern die abgetretene
 Fläche nicht an einen Produzenten übergeht, der einen Betrieb in der schweizerischen Grenzzone bewirtschaftet.
 4 Die Kantone führen ein Verzeichnis der angestammten Flächen im Ausland.
-26
-27
-28
-29
-30
 
-Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2493).
-SR 221.213.2
-Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5869).
-Fassung gemäss Anhang 4 Ziff. 50 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (AS 2007 1469).
-SR 631.0
-
-9
-
-910.91
 Art. 18
-
-Landwirtschaft
 
 Ackerfläche
 
@@ -766,7 +814,7 @@ setzt sich aus der offenen Ackerfläche und den Kunstwiesen zusammen.
 2 Als offene Ackerfläche gilt die Fläche, auf der einjährige Acker-, Gemüse- und
 
 Beerenkulturen sowie einjährige Gewürz- und Medizinalpflanzen angebaut werden.
-Buntbrache, Rotationsbrache und Säume auf Ackerland zählen zur offenen Ackerfläche.31
+Buntbrache, Rotationsbrache und Säume auf Ackerland zählen zur offenen Ackerfläche.44
 3 Als Kunstwiese gilt die als Wiese angesäte Fläche, die innerhalb einer Fruchtfolge
 
 während mindestens einer Vegetationsperiode bewirtschaftet wird.
@@ -777,7 +825,7 @@ Dauergrünfläche
 1 Als Dauergrünfläche gilt die mit Gräsern und Kräutern bewachsene Fläche ausser-
 
 halb der Sömmerungsflächen (Art. 24). Sie besteht seit mehr als sechs Jahren als
-Dauerwiese oder als Dauerweide.32
+Dauerwiese oder als Dauerweide.45
 2 Als Dauerwiese gilt die Fläche, die jährlich mindestens ein Mal zur Futtergewin-
 
 nung gemäht wird.
@@ -786,26 +834,36 @@ nung gemäht wird.
 oder unproduktive Teile einer Weide sind nicht anrechenbar. Anrechenbar sind hingegen die Weideflächen von Waldweiden ausserhalb der Sömmerungsfläche.
 4 Als Waldweiden gelten die bestockten Weiden (Wytweiden) nach Artikel 2 der
 
-Waldverordnung vom 30. November 199233.
+Waldverordnung vom 30. November 199246.
 5 Heuwiesen im Sömmerungsgebiet gehören zur Dauergrünfläche, wenn:
 
-a.34 sie jährlich gemäht werden und diese Nutzung auf ununterbrochener, langjähriger Tradition beruht; und
+a.47 sie jährlich gemäht werden und diese Nutzung auf ununterbrochener, langjähriger Tradition beruht; und
 b.
+
+44
+45
+46
+47
 
 das geerntete Raufutter zur Winterfütterung auf dem Betrieb verwendet
 wird.
 
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3813).
+Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2493).
+SR 921.01
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4873).
+
+11
+
+910.91
+
+Förderung der Landwirtschaft im Allgemeinen
+
 6 Flächen, die nicht jährlich gemäht werden, sonst aber die Voraussetzungen für
 
 Heuwiesen im Sömmerungsgebiet nach Absatz 5 erfüllen, gehören, soweit sie tatsächlich genutzt werden, ebenfalls zur Dauergrünfläche, wenn:
-
-31
-32
-33
-34
-
-10
-
 a.
 
 sie zusammenhängend mindestens 20 Aren aufweisen;
@@ -818,18 +876,7 @@ c.
 
 es sich um eigene oder gepachtete Flächen handelt.
 
-Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 3813).
-Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2493).
-SR 921.01
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4873).
-
-Landwirtschaftliche Begriffsverordnung
-
 Art. 20
-
-910.91
 
 Grünfläche
 
@@ -868,25 +915,23 @@ e.
 
 Hopfen;
 
-f.
-
-mehrjährige Gemüsekulturen wie Spargeln und Rhabarber;
-
+f.48 mehrjährige Gemüsekulturen wie Spargel, Rhabarber und Pilze im Freiland;
 g.
 
 gärtnerische Freilandkulturen wie Baumschulen und Forstgärten ausserhalb
 des Waldareals;
 
-h.
-
-gepflegte Selven von Edelkastanien und Nussbäumen mit weniger als
-100 Bäumen je Hektare;
-
+h.49 gepflegte Selven von Edelkastanien mit höchstens 100 Bäumen je Hektare;
 i.
 
 mehrjährige Kulturen wie Christbäume und Chinaschilf (Miscanthus).
 
 2 Als Obstanlagen gelten geschlossene Anlagen mit folgenden Pflanzendichten:
+
+48
+49
+
+12
 
 a.
 
@@ -900,7 +945,16 @@ c.
 
 mindestens 100 Bäume je Hektare bei Kirschen und Nussbäumen.
 
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3901).
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3901).
+
+Landwirtschaftliche Begriffsverordnung
+
 Art. 23
+
+910.91
 
 Hecken, Ufer- und Feldgehölze
 
@@ -918,13 +972,6 @@ standortgerechten Sträuchern und Bäumen.
 3 Hecken, Ufer- und Feldgehölze dürfen vom Kanton nicht als Wald ausgeschieden
 
 sein oder nicht gleichzeitig alle drei folgenden Höchstwerte überschreiten:
-
-11
-
-910.91
-
-Landwirtschaft
-
 a.
 
 Fläche mit Einschluss des Krautsaumes höchstens 800 m2;
@@ -960,7 +1007,7 @@ verwendet wird.
 
 2 Die Flächen im Sömmerungsgebiet nach Artikel 1 Absatz 2 der Landwirtschaft-
 
-lichen Zonen-Verordnung vom 7. Dezember 199835 gelten als Sömmerungsflächen,
+lichen Zonen-Verordnung vom 7. Dezember 199850 gelten als Sömmerungsflächen,
 auch wenn sie anders genutzt werden.
 Art. 25
 
@@ -969,36 +1016,40 @@ Gemeinschaftsweiden
 Gemeinschaftsweiden sind Flächen im Eigentum von öffentlich-rechtlichen oder
 privat-rechtlichen Körperschaften, die traditionell von verschiedenen Tierhaltern
 oder Tierhalterinnen gemeinsam als Weide genutzt werden und die zu einem Gemeinschaftsweidebetrieb (Art. 8) gehören.
-Art. 26
+Art. 2651
 
 Sömmerungsweiden
 
-Als Sömmerungsweiden gelten die Flächen mit ausschliesslicher Weidenutzung,
-welche der Sömmerung von Tieren dienen und die zu einem Hirtenbetrieb (Art. 7)
-oder einem Sömmerungsbetrieb (Art. 9) gehören.
+Als Sömmerungsweiden gelten die Flächen mit ausschliesslicher Weidenutzung, die
+der Sömmerung von Tieren dienen und die zu einem Sömmerungsbetrieb (Art. 9)
+gehören.
 
-4. Abschnitt: Nutztiere
-Art. 27
-1 Für die Umrechnung der landwirtschaftlichen Nutztiere der verschiedenen Katego-
-
-rien in Grossvieheinheiten (GVE) gelten die Faktoren im Anhang.
-2 Raufutter verzehrende Tiere sind Tiere der Rindergattung und der Pferdegattung
-
-sowie Schafe, Ziegen, Bisons, Hirsche, Lamas und Alpakas. Für die Umrechnung in
-Raufutter verzehrende Grossvieheinheiten (RGVE) gelten die Faktoren im Anhang.
-3 Massgebend für die Zuordnung eines Tieres zur entsprechenden Altersklasse ist
-
-sein Alter am Stichtag der Erhebung.
-
-35
-
-12
+50
+51
 
 SR 912.1
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3901).
 
-Landwirtschaftliche Begriffsverordnung
+13
 
 910.91
+
+Förderung der Landwirtschaft im Allgemeinen
+
+4. Abschnitt: Nutztiere
+Art. 2752
+1 Für die Umrechnung der landwirtschaftlichen Nutztiere der verschiedenen Katego-
+
+rien in Grossvieheinheiten (GVE) oder raufutterverzehrende Grossvieheinheiten
+(RGVE) gelten die Faktoren im Anhang.
+2 Raufutterverzehrende Nutztiere sind Tiere der Rindergattung und der Pferdegat-
+
+tung sowie Schafe, Ziegen, Bisons, Hirsche, Lamas und Alpakas.
+3 Weitere
+
+Faktoren können im Bedarfsfall vom Bundesamt für Landwirtschaft
+aufgrund der Stickstoff- und Phosphor-Ausscheidung der Tiere festgelegt werden.
 
 5. Abschnitt: Produkte
 Art. 28
@@ -1016,29 +1067,49 @@ b.
 im eigenen Betrieb oder Sömmerungsbetrieb zu Produkten verarbeitet wird,
 die nicht der Selbstversorgung dienen.
 
-Art. 2936
+Art. 2953
 
 3. Kapitel:
 Anerkennung der Betriebs- und Gemeinschaftsformen,
-Flächenüberprüfung37
-Art. 29a38
+Flächenüberprüfung54
+Art. 29a55
 
-Anerkennung der Betriebsformen (Art. 6–9),
-der Betriebsgemeinschaften (Art. 10),
-der Betriebszweiggemeinschaften (Art. 12)
+Anerkennung der Betriebsformen (Art. 6–9), der Betriebsgemeinschaften (Art. 10), der Betriebszweiggemeinschaften (Art. 12)
 
-1 Betriebe,
+1 Betriebe ab einem Mindestarbeitsbedarf von 0,25 SAK, Gemeinschaftsweidebe-
 
-Hirtenbetriebe, Gemeinschaftsweidebetriebe und Sömmerungsbetriebe
-sowie Betriebs- und Betriebszweiggemeinschaften müssen von der zuständigen kantonalen Amtsstelle anerkannt sein.
+triebe und Sömmerungsbetriebe sowie Betriebs- und Betriebszweiggemeinschaften
+müssen von der zuständigen kantonalen Amtsstelle anerkannt sein.56
+52
+53
+54
+55
+56
+
+14
+
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3901).
+Aufgehoben durch Art. 14 der Berg- und Alp-Verordnung vom 8. Nov. 2006,
+mit Wirkung seit 1. Jan. 2007 (AS 2006 4833).
+Ursprünglich vor Art. 30. Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit
+1. Jan. 2004 (AS 2003 4873).
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4873).
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3901).
+
+Landwirtschaftliche Begriffsverordnung
+
+910.91
 
 2 Auf einem landwirtschaftlichen Gewerbe nach dem Bundesgesetz vom 4. Oktober
 
-199139 über das bäuerliche Bodenrecht (BGBB) kann nur ein Betrieb anerkannt
+199157 über das bäuerliche Bodenrecht (BGBB) kann nur ein Betrieb anerkannt
 werden.
-3 Die Miete oder Pacht einer Stallung nach Artikel 6 Absatz 2bis bedarf der Zustimmung durch die nach Artikel 32 zuständige Stelle.40
+3 Die Miete oder Pacht einer Stallung nach Artikel 6 Absatz 2bis bedarf der Zustimmung durch die nach Artikel 32 zuständige Stelle.58
 
-Art. 29b41
+Art. 29b59
 
 Anerkennung bei Betriebsteilungen
 
@@ -1046,38 +1117,11 @@ Betriebe, die aus der Aufteilung eines bestehenden Betriebes hervorgehen, könne
 anerkannt werden, wenn:
 a.
 
-36
-37
-38
-39
-40
-41
-
 der aufgeteilte Betrieb:
+1. bisher mehrere Gewerbe nach BGBB60 umfasste und entsprechend dieser Gewerbe aufgeteilt wird, oder
+2. ein Gewerbe umfasste, das mit Zustimmung der zuständigen Stelle definitiv in mehrere Gewerbe aufgeteilt wird; und
 
-Aufgehoben durch Art. 14 der Berg- und Alp-Verordnung vom 8. Nov. 2006,
-mit Wirkung seit 1. Jan. 2007 (AS 2006 4833).
-Ursprünglich vor Art. 30. Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit
-1. Jan. 2004 (AS 2003 4873).
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4873).
-SR 211.412.11
-Eingefügt durch Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2493).
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4873).
-
-13
-
-910.91
-
-Landwirtschaft
-
-1.
-2.
 b.
-
-bisher mehrere Gewerbe nach BGBB42 umfasste und entsprechend dieser Gewerbe aufgeteilt wird, oder
-ein Gewerbe umfasste, das mit Zustimmung der zuständigen Stelle definitiv in mehrere Gewerbe aufgeteilt wird; und
 
 während mindestens fünf Jahren:
 1. die Bewirtschafter nicht Gesamteigentümer, Miteigentümer oder gemeinsam Pächter von Land, Gebäuden oder Einrichtungen des aufgeteilten Betriebes sind, und
@@ -1086,19 +1130,44 @@ und den Betrieb als Selbstbewirtschafter führt.
 
 Art. 30
 
-Anerkennungsverfahren43
+Anerkennungsverfahren61
 
 1 Die
 
 Anerkennungsgesuche sind mit den nötigen Unterlagen dem zuständigen
-Kanton einzureichen. Der Kanton prüft, ob die Voraussetzungen nach den Artikeln 6–12 erfüllt sind.44
+Kanton einzureichen. Der Kanton prüft, ob die Voraussetzungen nach den Artikeln 6–12 erfüllt sind.62
 
 2 Der Anerkennungsentscheid gilt ab dem Datum der Gesuchseinreichung. Wurde
 
 für eine Gemeinschaftsform ein späterer Vertragsbeginn vereinbart, so gilt der Anerkennungsentscheid ab dem Datum des Vertragsbeginns.
-3 …45
+3 …63
 
-Art. 30a46
+57
+58
+59
+60
+61
+62
+63
+
+SR 211.412.11
+Eingefügt durch Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2493).
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4873).
+SR 211.412.11
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4873).
+Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2493).
+Aufgehoben durch Ziff. I der V vom 9. Juni 2006, mit Wirkung seit 1. Jan. 2007
+(AS 2006 2493).
+
+15
+
+910.91
+
+Förderung der Landwirtschaft im Allgemeinen
+
+Art. 30a64
 
 Überprüfung der Anerkennung
 
@@ -1111,15 +1180,6 @@ der Widerruf gilt.
 
 Wechsel von beteiligten Bewirtschaftern und Bewirtschafterinnen sowie bei einer
 Änderungen des bei der Anerkennung bestehenden Eigentums an den Produktionsstätten oder bei einer Änderung der bei der Anerkennung bestehenden Gewerbepachtverträge. Die Anerkennung wird insbesondere widerrufen, wenn:
-
-42
-43
-44
-45
-46
-
-14
-
 a.
 
 einer oder mehrere der an der Gemeinschaft beteiligten Betriebe die Voraussetzungen nach Artikel 6 Absatz 1 Buchstabe b nicht mehr erfüllt; oder
@@ -1130,19 +1190,12 @@ die Bewirtschafter und Bewirtschafterinnen die Produktionsstätten im Wesentlich
 1. in gemeinsamem Eigentum (Miteigentum) halten, oder
 2. gemeinsam pachten.
 
-SR 211.412.11
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4873).
-Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2493).
-Aufgehoben durch Ziff. I der V vom 9. Juni 2006, mit Wirkung seit 1. Jan. 2007
-(AS 2006 2493).
-Eingefügt durch Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2493).
+3 Massgebend für die Beurteilung der Verhältnisse nach Absatz 2 Buchstabe b sind
 
-Landwirtschaftliche Begriffsverordnung
-
+die Eigentums-, Pacht- und Nutzungsverhältnisse bezüglich der Flächen und Gebäude sowie die Anteile am Ertragswert der Grundstücke und Produktionsstätten ohne
+Wohnungen. Die Ertragswerte der gemeinsam erstellten, gekauften oder gepachteten
+Gebäude werden anteilsmässig den beteiligten Bewirtschaftern und Bewirtschafterinnen angerechnet.65
 Art. 31
-
-910.91
 
 Überprüfung von Flächenangaben und Flächenabgrenzungen
 
@@ -1160,8 +1213,24 @@ Zuständigkeit
 
 1 Zuständig für die Anerkennung der Betriebs- und Gemeinschaftsformen und die
 
-Überprüfung der Flächen ist der Kanton, in dessen Gebiet der Betrieb, der Gemeinschaftsweidebetrieb, der Hirtenbetrieb, der Sömmerungsbetrieb, die Betriebs- oder
-Betriebszweiggemeinschaft oder die Fläche liegt.47
+Überprüfung der Flächen ist der Kanton, in dessen Gebiet der Betrieb, der Gemeinschaftsweidebetrieb, der Sömmerungsbetrieb, die Betriebs- oder Betriebszweiggemeinschaft oder die Fläche liegt.66
+
+64
+65
+66
+
+16
+
+Eingefügt durch Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2493).
+Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3901).
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3901).
+
+Landwirtschaftliche Begriffsverordnung
+
+910.91
+
 2 Besteht zwischen Betrieben in verschiedenen Kantonen eine Abhängigkeit, so ist
 
 für die Prüfung und Anerkennung derjenige Kanton zuständig, in dem sich das
@@ -1170,7 +1239,7 @@ Betriebszentrum des grösseren Betriebes befindet.
 
 schaft oder einer Betriebszweiggemeinschaft zusammen, so ist für die Anerkennung
 derjenige Kanton zuständig, in dem sich das Mitglied befindet, das die Gemeinschaft
-gegen aussen vertritt.48
+gegen aussen vertritt.67
 
 4. Kapitel: Schlussbestimmungen
 Art. 33
@@ -1180,21 +1249,23 @@ Vollzug
 1 Die Kantone vollziehen diese Verordnung.
 2 Das Bundesamt für Landwirtschaft beaufsichtigt den Vollzug.
 
-Art. 3449
-Art. 34a50
+Art. 3468
+Art. 34a69
 
 Übergangsbestimmung zur Änderung vom 26. November 2003
 
 Die bis am 31. Dezember 2003 anerkannten Tierhaltungsgemeinschaften sind den
 Betriebszweiggemeinschaften nach Artikel 12 gleichgestellt.
+Art. 35
 
-47
-48
-49
-50
+Inkrafttreten
 
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4873).
+Diese Verordnung tritt am 1. Januar 1999 in Kraft.
+
+67
+68
+69
+
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4873).
 Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
@@ -1202,51 +1273,60 @@ Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
 Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4873).
 
-15
+17
 
 910.91
-Art. 35
 
-Landwirtschaft
+Förderung der Landwirtschaft im Allgemeinen
 
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Januar 1999 in Kraft.
-
-16
-
-Landwirtschaftliche Begriffsverordnung
-
-910.91
-Anhang51
-(Art. 27)
+Anhang70
+(Art. 27 Abs. 1)
 
 Faktoren für die Umrechnung des Tierbestandes
 in Grossvieheinheiten
 Faktor
 je Tier
 
-Tiere der Rindergattung (Gattung bos) und
-Wasserbüffel (bubalus bubalis)
+1.
+
+Tiere der Rindergattung (Gattung Bos) und
+Wasserbüffel (Bubalus bubalis)
+
+1.1
+
 Kühe
+
+1.1.1
+1.1.2
+
 Milchkühe
 andere Kühe
 
-1,00
-0,80
+1.2
 
 andere Tiere der Rindergattung
+
+1.2.1
+1.2.2
+1.2.3
+1.2.4
+
 über 730 Tage alt
 über 365730 Tage alt
-über 120365 Tage alt
-bis 120 Tage alt
+über 160365 Tage alt
+bis 160 Tage alt
 
-0,60
-0,40
-0,30
-0,10
+2.
 
 Tiere der Pferdegattung
+
+2.1
+2.2
+2.3
+2.4
+2.5
+2.6
+
 Säugende und trächtige Stuten
 Fohlen bei Fuss (im Faktor der Mutter eingerechnet)
 Andere Pferde über 30 Monate alt
@@ -1254,53 +1334,81 @@ Andere Fohlen bis 30 Monate alt
 Maultiere und Maulesel jeden Alters
 Ponys, Kleinpferde und Esel jeden Alters
 
+3.
+
+Schafe
+
+3.1
+3.2
+3.3
+
+Schafe gemolken
+Andere Schafe über 1-jährig
+Jungschafe unter 1-jährig (in den Faktoren der
+weiblichen Tiere eingerechnet)
+Weidelämmer (Mast) unter 1/2-jährig, welche nicht
+den Muttertieren anzurechnen sind (ganzjährige
+Weidelämmermast)
+
+3.4
+
+70
+
+18
+
+Fassung gemäss Ziff. II der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3901).
+
+1,00
+1,00
+0,60
+0,40
+0,33
+0,13
 1,00
 0,00
 0,70
 0,50
 0,40
 0,25
-
-Schafe
-Schafe gemolken
-Andere Schafe über 1-jährig
-Jungschafe unter 1-jährig (in den Faktoren der weiblichen Tiere
-eingerechnet)
-Weidelämmer (Mast) unter 1/2-jährig, welche nicht den Muttertieren
-anzurechnen sind (ganzjährige Weidelämmermast)
-
 0,25
 0,17
-0,0
+0,00
 0,03
 
+Landwirtschaftliche Begriffsverordnung
+
+910.91
+Faktor
+je Tier
+
+4.
+
 Ziegen
+
+4.1
+4.2
+4.3
+
 Ziegen gemolken
 Andere Ziegen über 1-jährig
 Jungziegen unter 1-jährig (im Faktor des weiblichen Tieres eingerechnet)
 Zwergziegen: Nutztierhaltung (grössere Bestände zu Erwerbszwecken)
 
-51
-
-0,2
-0,17
-0,0
-0,085
-
-Fassung gemäss Ziff. II der V vom 26. Nov. 2003 (AS 2003 4873). Bereinigt gemäss
-Ziff. II der V vom 25. Juni 2008 (AS 2008 3813) und vom 25. Mai 2011, in Kraft seit
-1. Juli 2011 (AS 2011 2381).
-
-17
-
-910.91
-
-Landwirtschaft
-
-Faktor
-je Tier
+4.4
+5.
 
 Andere Raufutter verzehrende Nutztiere
+
+5.1
+5.2
+5.3
+5.4
+5.5
+5.6
+5.7
+5.8
+
 Bisons über 3-jährig (erwachsene Zuchttiere)
 Bisons unter 3-jährig (Aufzucht und Mast)
 Damhirsche jeden Alters
@@ -1310,63 +1418,107 @@ Lamas unter 2-jährig
 Alpakas über 2-jährig
 Alpakas unter 2-jährig
 
-0,8
-0,4
-0,1
-0,2
+0,20
+0,17
+0,00
+0,085
+
+0,80
+0,40
+0,10
+0,20
 0,17
 0,11
 0,11
 0,07
 
-Kaninchen
-Produzierende Zibben (= Zibben mit mind. 4 Würfen pro Jahr)
-ab 1. Wurf, inkl. Jungtiere bis zum Beginn der Mast bzw.
-Aufzucht (Alter: ca. 35 Tage)
-Jungtiere (Mast bzw. Aufzucht), Alter: ca. 35 bis 100 Tage
-(5 Umtriebe pro Platz und Jahr)
+6.
 
+Kaninchen
+
+6.1
+
+Produzierende Zibben (= Zibben mit mind. 4 Würfen pro Jahr)
 0,034
+ab 1. Wurf, inkl. Jungtiere bis zum Beginn der Mast bzw. Aufzucht
+(Alter: ca. 35 Tage)
+Jungtiere (Mast bzw. Aufzucht), Alter: ca. 35 bis 100
 0,011
+Tage (5 Umtriebe pro Platz und Jahr)
+
+6.2
+7.
 
 Schweine
+
+7.1
+
+7.6
+
 Säugende Zuchtsauen (4 bis 8 Wochen Säugedauer;
 5,7 bis 10,4 Umtriebe pro Platz)
 Saugferkel (im Faktor der Mutter eingerechnet)
-Nicht säugende Zuchtsauen über 6 Monate alt (ca. 3 Umtriebe pro Platz)
+Nicht säugende Zuchtsauen über 6 Monate alt
+(ca. 3 Umtriebe pro Platz)
 Zuchteber
-Abgesetzte Ferkel (ausgestallt mit ca. 25 kg, 8 bis 12 Umtriebe pro Platz
-oder ausgestallt mit ca. 35 kg, 6 bis 8 Umtriebe pro Platz)
+Abgesetzte Ferkel (ausgestallt mit ca. 25 kg, 8 bis 12 Umtriebe
+pro Platz oder ausgestallt mit ca. 35 kg, 6 bis 8 Umtriebe
+pro Platz)
 Remonten und Mastschweine (ca. 3 Umtriebe pro Platz)
 
+8.
+
+Nutzgeflügel
+
+8.1
+8.2
+8.3
+
+Zuchthennen, Zuchthähne und Legehennen
+Junghennen, Junghähne und Küken (ohne Mastpoulets)
+Mastpoulets jeden Alters (Mastdauer ca. 40 Tage; 6,5 bis
+7,5 Umtriebe pro Platz)
+Truten jeden Alters (ca. 3 Umtriebe pro Platz)
+Trutenvormast (ca. 6 Umtriebe pro Jahr)
+
+7.2
+7.3
+7.4
+7.5
+
+8.4
+8.5
+
 0,55
-0,0
+0,00
 0,26
 0,25
 0,06
 0,17
-
-Nutzgeflügel
-Zuchthennen, Zuchthähne und Legehennen
-Junghennen, Junghähne und Küken (ohne Mastpoulets)
-Mastpoulets jeden Alters (Mastdauer ca. 40 Tage; 6,5 bis 7,5 Umtriebe
-pro Platz)
-Truten jeden Alters (ca. 3 Umtriebe pro Platz)
-Trutenvormast (ca. 6 Umtriebe pro Jahr)
-Trutenausmast
-Strausse bis 13 Monate
-Strausse älter als 13 Monate
-
 0,01
 0,004
 0,004
 0,015
 0,005
+19
+
+910.91
+
+8.6
+8.7
+8.8
+
+20
+
+Förderung der Landwirtschaft im Allgemeinen
+
+Trutenausmast
+Strausse bis 13 Monate
+Strausse älter als 13 Monate
+
+Faktor
+je Tier
+
 0,028
 0,14
 0,26
-
-Weitere Umrechnungsfaktoren können im Bedarfsfall vom Bundesamt für Landwirtschaft auf Grund der Stickstoff- und Phosphor-Ausscheidung der Tiere festgelegt
-werden.
-
-18
