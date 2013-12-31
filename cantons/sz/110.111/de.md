@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "110.111"
 title: "Bürgerrechtsverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/82127/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82129/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16664"
 format: "pdf"
 ---
@@ -17,9 +17,9 @@ Bürgerrechtsverordnung
 (Vom 5. Juni 2012)
 
 Der Regierungsrat des Kantons Schwyz,
-in Ausführung des Bundesgesetzes über Erwerb und Verlust des Schweizer Bürgerrechts vom 29. September 1952 (BüG)2 und gestützt auf § 4 Abs. 3, § 7
+in Ausführung des Bundesgesetzes über Erwerb und Verlust des Schweizer Bürgerrechts vom 29. September 1952 (BüG) 2 und gestützt auf § 4 Abs. 3, § 7
 Abs. 3 sowie § 22 Abs. 3 des Bürgerrechtsgesetzes vom 20. April 2011
-(kBüG),3
+(kBüG), 3
 
 beschliesst:
 I. Allgemeines
@@ -44,7 +44,6 @@ Bundes in Bürgerrechtssachen (Art. 51 Abs. 2 BüG).
 
 Departement des Innern
 
-1
 Das Departement des Innern ist zuständig:
 a) für Bericht und Antrag zuhanden des Bundes um Erteilung der eidgenössischen Einbürgerungsbewilligung (Art. 13 f. BüG) sowie zur Wiedereinbürgerung (Art. 25 BüG) und erleichterten Einbürgerung (Art. 32 BüG);
 b) zur Entgegennahme von Erhebungsaufträgen des Bundes (Art. 37 BüG) und
@@ -52,7 +51,9 @@ deren Weiterleitung an die Einbürgerungsbehörde oder Polizei (§ 15 Abs. 2
 kBüG);
 c) für die Zustimmung zur Nichtigerklärung einer Einbürgerung durch die Bundesinstanz (Art. 41 Abs. 1 BüG);
 
-SRSZ 1.2.2013.
+1
+
+SRSZ 1.2.2014
 
 1
 
@@ -146,7 +147,6 @@ vorliegen.
 
 Charta
 
-1
 Jeder volljährige Gesuchsteller hat eine Charta mit folgendem Inhalt zu unterzeichnen:
 „Ich anerkenne die demokratische und rechtsstaatliche Grundordnung der
 Schweiz und die grundlegenden Werte der schweizerischen Bundesverfassung
@@ -158,8 +158,9 @@ Rechte als Bürger und will alle Pflichten eines Bürgers gewissenhaft erfüllen
 2
 Die Einbürgerungsbehörde bestimmt, ob die Charta zusammen mit dem Gesuch unterzeichnet einzureichen ist oder ob die Unterzeichnung erst an der
 persönlichen Anhörung erfolgt.
+1
 
-SRSZ 1.2.2013.
+SRSZ 1.2.2014
 
 3
 
@@ -168,10 +169,10 @@ SRSZ 1.2.2013.
 
 Ausnahmen
 
-1
 Minderjährige und Personen mit einer psychischen oder geistigen Beeinträchtigung haben die Voraussetzungen entsprechend ihren Fähigkeiten zu erfüllen.
 2
 Die Einbürgerungsbehörden können in Einzelfällen Ausnahmen vorsehen, insbesondere aus Rücksicht auf das Alter, die Gesundheit oder andere ausserordentliche persönliche Umstände des Gesuchstellers.
+1
 
 B. Formelle Voraussetzungen
 § 11
@@ -195,7 +196,6 @@ c) Eltern mit ihren minderjährigen Kindern.
 
 Unterlagen
 
-1
 Dem Gesuch sind insbesondere die folgenden aktuellen Unterlagen beizulegen:
 a) Personenstandsdokumente über Geburt, Geschlecht, Namen, Abstammung
 und Zivilstand;
@@ -220,30 +220,30 @@ einer amtlich beglaubigten Übersetzung ergänzt werden.
 3
 Nach Einreichung des Gesuchs eintretende Änderungen im Personen- und
 Familienstand, im Namen, im Bürgerrecht und in der Adresse sowie Geburten
+1
 
 4
 
 110.111
 und Todesfälle in der Familie sind der Einbürgerungsbehörde unverzüglich zu
 melden.
-§ 13
+§ 13 4
 
 Publikation
 
-1
 Innert drei Monaten nach Eingang des vollständigen Gesuchs ist dieses im
 Amtsblatt und in ortsüblicher Weise zu publizieren.
 2
 Sind die Voraussetzungen von § 7 Abs. 2 kBüG nicht erfüllt, so ist ohne Publikation auf das Gesuch nicht einzutreten.
 3
-Ein Nichteintretensbeschluss kann innert 20 Tagen nach der Verordnung über
-die Verwaltungsrechtspflege vom 6. Juni 19744 beim Verwaltungsgericht angefochten werden.
+Ein Nichteintretensbeschluss kann innert 20 Tagen nach dem Verwaltungsrechtspflegegesetz vom 6. Juni 1974 5 beim Verwaltungsgericht angefochten
+werden.
+1
 
 § 14
 
 Anhörung
 
-1
 Jeder Gesuchsteller wird von der Einbürgerungsbehörde oder einer Delegation
 persönlich angehört. Davon ausgenommen sind Kinder unter dem 12. Altersjahr.
 2
@@ -252,6 +252,7 @@ Zusammenhang mit dem konkreten Gesuch haben oder die Persönlichkeitsrechte des 
 3
 Der Gesuchsteller kann dazu an der Anhörung mündlich oder nachträglich
 schriftlich Stellung nehmen.
+1
 
 § 15
 
@@ -283,7 +284,7 @@ Bürgerrechtsurkunde
 
 Nach Rechtskraft der Einbürgerung stellt der Regierungsrat dem Neubürger eine
 Bürgerrechtsurkunde aus.
-SRSZ 1.2.2013.
+SRSZ 1.2.2014
 
 5
 
@@ -307,17 +308,16 @@ Es legt die einzureichenden Unterlagen fest.
 
 V. Gebühren
 § 20
-1
 Soweit für die gebührenpflichtigen Verrichtungen der kantonalen Behörden
 nicht die Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton
-Schwyz vom 20. Januar 19755 massgebend ist, werden je nach Arbeitsaufwand
+Schwyz vom 20. Januar 1975 6 massgebend ist, werden je nach Arbeitsaufwand
 folgende Gebühren erhoben:
 a) ordentliche Einbürgerung Einzelpersonen
 Fr. 100.-- bis
 500.-b) ordentliche Einbürgerung Ehepaare,
 registrierte Partnerschaften und Familien
-Fr. 100.-- bis 1 000.-die Hälfte der Maximalgebühren
-c) Einbürgerung von Schweizern
+Fr. 100.-- bis 1 000.-c) Einbürgerung von Schweizern
+die Hälfte der Maximalgebühren
 d) Entlassung aus dem Bürgerrecht
 Fr. 100.-- bis
 500.-e) weitere Bürgerrechtsverfahren oder -vorgänge Fr. 100.-- bis
@@ -326,17 +326,18 @@ Die Höchstansätze dieser Gebühren dürfen bis 100 % überschritten werden,
 wenn die Behandlung eines Gesuchs einen überdurchschnittlichen Arbeitsaufwand erfordert.
 3
 Die vom Gemeinderat erlassene Gebührenordnung für das kommunale Einbürgerungsverfahren bedarf der Genehmigung durch den Regierungsrat.
+1
 
 VI. Übergangs- und Schlussbestimmungen
 § 21
 
 Übergangsbestimmung
 
-1
 Für Gesuchsteller, die im Zeitpunkt des Inkrafttretens dieser Verordnung die
 eidgenössische Einbürgerungsbewilligung besitzen, wird das Einbürgerungsverfahren unter Vorbehalt von §§ 7 und 8 nach bisherigem Recht fortgesetzt.
 2
 Für Zuständigkeit und Rechtsmittelverfahren gilt das neue Recht.
+1
 
 6
 
@@ -347,39 +348,43 @@ Aufhebung früheren Rechts
 
 Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
 a) Vollziehungsverordnung zum eidgenössischen und kantonalen Gesetz über
-Erwerb und Verlust des Bürgerrechts vom 7. Dezember 1970;6
+Erwerb und Verlust des Bürgerrechts vom 7. Dezember 1970; 7
 b) Regierungsratsbeschluss betreffend den Eid oder das Handgelübde der
-Neubürger vom 5. Juni 1943;7
-c) Verordnung über vorläufige Regelungen zur Erteilung des Gemeindebürgerrechts vom 26. August 2003.8
+Neubürger vom 5. Juni 1943; 8
+c) Verordnung über vorläufige Regelungen zur Erteilung des Gemeindebürgerrechts vom 26. August 2003. 9
 § 23
 
 Inkrafttreten
 
-Diese Verordnung tritt am 1. Januar 2013 in Kraft.9
+Diese Verordnung tritt am 1. Januar 2013 in Kraft. 10
 Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+
 1
 2
 
 1
 
-GS 23-36.
+GS 23-36 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+2
 SR 141.0.
 3
 SRSZ 110.100.
 4
-SRSZ 234.110.
+Abs. 3 in der Fassung vom 17. Dezember 2013.
 5
-SRSZ 173.111.
+SRSZ 234.110.
 6
-GS 15-825; SRSZ 110.111.
+SRSZ 173.111.
 7
-GS 12-324; SRSZ 110.112.
+GS 15-825; SRSZ 110.111.
 8
-GS 20-409; SRSZ 110.113.
+GS 12-324; SRSZ 110.112.
 9
-Abl 2012 1386.
-2
+GS 20-409; SRSZ 110.113.
+10
+Abl 2012 1386; Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974)
+in Kraft getreten.
 
-SRSZ 1.2.2013.
+SRSZ 1.2.2014
 
 7
