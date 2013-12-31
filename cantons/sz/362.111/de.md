@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "362.111"
 title: "Verordnung über die Beiträge an die Verwaltungskosten der Ausgleichskasse Schwyz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/86045/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/86049/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17504"
 format: "pdf-layout"
 ---
@@ -44,7 +44,9 @@ Die Verwaltungskostenbeiträge bemessen sich in Prozenten der bundesrechtlich fe
 
 <sup>2</sup> Die Lohnsummen gemäss Abs. 1 werden der Lohn- und Preisentwicklung im Sinn von Art. 33<sup>ter</sup> AHVG[^5] angepasst, sofern sich dieser Wert jeweils um 10 Prozent ab Inkrafttreten verändert.
 
-###### § 4[^6] Beiträge der Selbstständigerwerbenden und der versicherten Arbeitnehmer nicht beitragspflichtiger Arbeitgeber
+###### § 3a[^6]
+
+###### § 4[^7] Beiträge der Selbstständigerwerbenden und der versicherten Arbeitnehmer nicht beitragspflichtiger Arbeitgeber
 
 <sup>1</sup> Selbstständigerwerbende entrichten einen Verwaltungskostenbeitrag von 4 Prozent der Beitragssumme.
 
@@ -52,7 +54,7 @@ Die Verwaltungskostenbeiträge bemessen sich in Prozenten der bundesrechtlich fe
 
 ###### § 5 Beiträge der Nichterwerbstätigen
 
-Nichterwerbstätige entrichten einen Verwaltungskostenbeitrag, der dem Höchstansatz gemäss der Verordnung des Eidgenössischen Departements des Innern über den Höchstansatz der Verwaltungskostenbeiträge in der AHV[^7] entspricht.
+Nichterwerbstätige entrichten einen Verwaltungskostenbeitrag, der dem Höchstansatz gemäss der Verordnung des Eidgenössischen Departements des Innern über den Höchstansatz der Verwaltungskostenbeiträge in der AHV[^8] entspricht.
 
 ###### § 6 Ermässigung der Verwaltungskostenbeiträge
 
@@ -64,15 +66,16 @@ Selbstständigerwerbende und Arbeitgeber, die ihren Mitwirkungs- und Zahlungsver
 
 ###### § 8 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 2011 in Kraft.[^8]
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2011 in Kraft.[^9]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 22-124 mit Änderung vom 6. Dezember 2011 (GS 23-21).
+[^1]: GS 22-124 mit Änderungen vom 6. Dezember 2011 (GS 23-21), vom 13. August 2013 (GS 23-75) und vom 25. März 2014 (GS 24-3).
 [^2]: SRSZ 362.100.
 [^3]: Abs. 2 in der Fassung vom 6. Dezember 2011.
 [^4]: SR 831.143.41.
 [^5]: SR 831.10.
-[^6]: Fassung vom 6. Dezember 2011.
-[^7]: SR 831.143.41.
-[^8]: Abl 2010 2600. Änderung vom 6. Dezember 2011 ist am 1. Januar 2012 (Abl 2011 2610) in Kraft getreten.
+[^6]: Aufgehoben am 25. März 2014.
+[^7]: Fassung vom 6. Dezember 2011.
+[^8]: SR 831.143.41.
+[^9]: Abl 2010 2600; Änderungen vom 6. Dezember 2011 am 1. Januar 2012 (Abl 2011 2610) vom 13. August 2013 am 1. Januar 2014 (Abl 2013 1875) und vom 25. März 2014 am 1. Januar 2014 (Abl 2014 1191) in Kraft getreten.
