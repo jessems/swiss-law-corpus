@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "413.111"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/413.111/versions/4075/show_as_json"
+version: "2014-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/413.111/versions/4231/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16242"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Volksschulgesetz
 
-Vom 14.09.1969 (Stand 01.01.2013)
+Vom 14.09.1969 (Stand 01.01.2014)
 
 Der Kantonsrat von Solothurn
 
@@ -67,13 +67,26 @@ beschliesst:
 
 ###### § 5\* Schulträger
 
-<sup>1</sup> Jede Einwohnergemeinde ist verpflichtet, für sich oder in Verbindung mit anderen Gemeinden oder öffentlichen Schulträgern die in diesem Gesetz vorgesehenen Schularten zu führen.\*
+<sup>1</sup> Jede Einwohnergemeinde ist verpflichtet, für sich oder in Verbindung mit anderen Gemeinden oder öffentlichen Schulträgern die in diesem Gesetz vorgesehenen Schularten mit Ausnahme der sonderpädagogischen Institutionen zu führen.\*
+
+<sup>2</sup> Der Kanton ist Schulträger der Heilpädagogischen Sonderschulen. Der Regierungsrat beschliesst die Angebotsplanung und bestimmt die Einzelheiten der Organisation.\*
+
+<sup>3</sup> Der Regierungsrat kann die Führung von weiteren sonderpädagogischen Institutionen, insbesondere von Schulheimen, an öffentlich-rechtliche oder gemeinnützige privatrechtliche Organisationen übertragen, wenn\*
+
+- a) die fachkundige Leitung sichergestellt ist;
+- b) die fachlich angemessene, dem Zweck entsprechende Leistungserbringung gewährleistet ist;
+- c) die baulichen und betrieblichen Verhältnisse der vorgesehenen Verwendung entsprechen;
+- d) die Kosten aus den Anstellungsverhältnissen des Personals die Höchstgrenze bei staatlicher Führung gemäss den Regelungen des Gesamtarbeitsvertrages (GAV) vom 25. Oktober 2004[^1] nicht überschreiten;
+- e) die Rechnungsführung gemäss den Vorgaben des Regierungsrates erfolgt.
 
 ###### § 5<sup>bis</sup>\* Fachliche Leistungsvereinbarungen
 
 <sup>1</sup> Die fachlichen Leistungsvereinbarungen umschreiben für alle kantonalen und kommunalen Volksschulangebote die zu erbringenden Leistungen und die damit verbundenen finanziellen Mittel sowie die Verantwortlichkeiten, die Mitwirkungs- und Kontrollrechte der Trägerschaften.\*
 
-<sup>2</sup> Die kantonale Aufsichtsbehörde handelt die fachliche Leistungsvereinbarung mit der zuständigen kommunalen Aufsichtsbehörde aus.
+<sup>2</sup> Die kantonale Aufsichtsbehörde handelt die fachliche Leistungsvereinbarung aus:\*
+
+- a)\* für die Regelschule: mit der zuständigen kommunalen Aufsichtsbehörde;
+- b)\* für die Sonderpädagogik: mit den Institutionen, denen der Regierungsrat sonderpädagogische Aufgaben überträgt.
 
 <sup>3</sup> Die kantonale Aufsichtsbehörde stellt das Controlling der fachlichen Leistungsvereinbarung sicher.
 
@@ -147,7 +160,7 @@ beschliesst:
 
 <sup>1</sup> Die Bildung neuer und die Aufhebung bestehender Schulen bedürfen der Bewilligung des Departements für Bildung und Kultur.\*
 
-<sup>2</sup> Über die Bildung und die Aufhebung von Abteilungen für Werken und für Hauswirtschaft entscheidet das Departement für Bildung und Kultur[^1].\*
+<sup>2</sup> Über die Bildung und die Aufhebung von Abteilungen für Werken und für Hauswirtschaft entscheidet das Departement für Bildung und Kultur[^2].\*
 
 ###### § 13<sup>bis</sup>\* Schule als pädagogisches Dienstleistungsunternehmen
 
@@ -507,7 +520,7 @@ beschliesst:
 
 <sup>2</sup> Im Vertrag zur Schulkreisbildung sind der Schulort, die Pflichten der Schulortsgemeinde und der übrigen Gemeinden sowie die weitere Organisation der Schule festzulegen.
 
-<sup>3</sup> Für den Zweckverband gelten ergänzend die Bestimmungen des Gemeindegesetzes[^2].
+<sup>3</sup> Für den Zweckverband gelten ergänzend die Bestimmungen des Gemeindegesetzes[^3].
 
 ###### § 43\* Anordnung der Schulkreisbildung
 
@@ -843,6 +856,23 @@ beschliesst:
 
 <sup>5</sup> Es überwacht die Einhaltung der kantonalen Vorgaben.\*
 
+###### § 80<sup>bis</sup>\* Schulleiter der Heilpädagogischen Sonderschulen
+
+<sup>1</sup> Der Schulleiter der Heilpädagogischen Sonderschulen ist verantwortlich für das Erreichen der von der Gesetzgebung vorgegebenen Ziele.
+
+<sup>2</sup> Er führt die Schulen im operativen Bereich. Er hat die Führungsverantwortung im Bereich der Zielbildungs-, Organisations-, Informations-, Kontroll- und Förderungsverantwortung.
+
+<sup>3</sup> Er hat insbesondere folgende Aufgaben:
+
+- a) Personalführung, -selektion und -anstellung, vorbehältlich der Kompetenzen des Volksschulamtes;
+- b) Personalbeurteilung;
+- c) fachliche Leitung;
+- d) administrative Leitung;
+- e) Schulentwicklung;
+- f) internes Qualitätsmanagement;
+- g) Vertretung der Schule gegen aussen sowie Zusammenarbeit mit Institutionen ausserhalb der Schule und mit den Eltern;
+- h) Erfüllung weiterer Aufgaben, die ihm vom Volksschulamt zugewiesen werden.
+
 ###### § 81\* …
 
 ###### § 82\* …
@@ -861,13 +891,15 @@ beschliesst:
 
 ###### § 87<sup>bis</sup>\* Verfahren und Weiterzug von Verfügungen
 
-<sup>1</sup> Der Erlass von Verfügungen und deren Weiterzug richten sich grundsätzlich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen[^3] und dem Gesetz über die Gerichtsorganisation[^4].
+<sup>1</sup> Der Erlass von Verfügungen und deren Weiterzug richten sich grundsätzlich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen[^4] und dem Gesetz über die Gerichtsorganisation[^5].
 
 ###### § 87<sup>ter</sup>\* Beschwerden
 
 <sup>1</sup> Entscheide des Schulleiters können unter Vorbehalt der §§ 87<sup>quater</sup> und 87<sup>quinquies</sup> innert 10 Tagen an die kommunale Aufsichtsbehörde weitergezogen werden.
 
-<sup>2</sup> Entscheide der kommunalen Aufsichtsbehörde können innert 10 Tagen an das Departement weitergezogen werden.
+<sup>1<sup>bis</sup></sup> Entscheide des Schulleiters der Heilpädagogischen Sonderschulen können unter Vorbehalt der §§ 87<sup>quater</sup> und 87<sup>quinquies</sup> innert 10 Tagen an die kantonale Aufsichtsbehörde weitergezogen werden.\*
+
+<sup>2</sup> Entscheide der kommunalen und der kantonalen Aufsichtsbehörde können innert 10 Tagen an das Departement weitergezogen werden.\*
 
 <sup>3</sup> Entscheide des Departements betreffend Genehmigungen nach §§ 14, 14<sup>bis</sup>, 41 und 44 können innert 10 Tagen an den Regierungsrat weitergezogen werden. Entscheide des Departements in allen übrigen Fällen können innert 10 Tagen an das Verwaltungsgericht weitergezogen werden.
 
@@ -879,7 +911,7 @@ beschliesst:
 
 ###### § 87<sup>quinquies</sup>\* Anstände aus dem Anstellungsvertrag
 
-<sup>1</sup> Rechtsschutz und Rechtspflege aus dem Anstellungsvertrag richten sich nach § 53 des Gesetzes über das Staatspersonal[^5].
+<sup>1</sup> Rechtsschutz und Rechtspflege aus dem Anstellungsvertrag richten sich nach § 53 des Gesetzes über das Staatspersonal[^6].
 
 # 7. Übergangs- und Schlussbestimmungen
 
@@ -924,7 +956,7 @@ beschliesst:
 
 ###### § 95<sup>bis</sup>\* Übergangsbestimmung zur Teilrevision vom 27. Juni 2006; Aufhebung von § 64
 
-<sup>1</sup> Lehrpersonen, die bereits vor dem 1. August 2000 die Wählbarkeit erworben haben, und Lehrpersonen, denen das Primarlehrer- und Primarlehrerinnenpatent (Wählbarkeit) aufgrund der Verordnung zur Überführung der Organisationsstrukturen vom Lehrer- und Lehrerinnenseminar zur Pädagogischen Fachhochschule des Kantons Solothurn (Überführungsverordnung PFH) vom 17. Juni 2002[^6] erteilt worden ist, sowie Lehrpersonen, deren Lehrberechtigung gemäss § 3 der Verordnung über die Anerkennung von Lehrdiplomen vom 4. Juli 2000[^7] als gleichwertig anerkannt wurde, gelten im Sinne von § 49 als unterrichtsberechtigt.
+<sup>1</sup> Lehrpersonen, die bereits vor dem 1. August 2000 die Wählbarkeit erworben haben, und Lehrpersonen, denen das Primarlehrer- und Primarlehrerinnenpatent (Wählbarkeit) aufgrund der Verordnung zur Überführung der Organisationsstrukturen vom Lehrer- und Lehrerinnenseminar zur Pädagogischen Fachhochschule des Kantons Solothurn (Überführungsverordnung PFH) vom 17. Juni 2002[^7] erteilt worden ist, sowie Lehrpersonen, deren Lehrberechtigung gemäss § 3 der Verordnung über die Anerkennung von Lehrdiplomen vom 4. Juli 2000[^8] als gleichwertig anerkannt wurde, gelten im Sinne von § 49 als unterrichtsberechtigt.
 
 <sup>2</sup> Für den Entzug vor dem 1. August 2000 erteilter Lehrberechtigungen ist das Departement zuständig.
 
@@ -936,7 +968,7 @@ beschliesst:
 
 <sup>2</sup> Der Regierungsrat kann zur Überführung der geltenden in die neuen Organisationsstrukturen eine Frist von höchstens 5 Jahren festlegen.
 
-<sup>3</sup> Die Änderungen im Gesetz über die Besoldungen der Lehrkräfte an der Volksschule (Lehrerbesoldungsgesetz) vom 8. Dezember 1963[^8] wurden nachgeführt.
+<sup>3</sup> Die Änderungen im Gesetz über die Besoldungen der Lehrkräfte an der Volksschule (Lehrerbesoldungsgesetz) vom 8. Dezember 1963[^9] wurden nachgeführt.
 
 ## 7.2. Übergangs- und Schlussbestimmungen der Teilrevision vom 26. November 2006\*
 
@@ -950,7 +982,7 @@ beschliesst:
 
 ###### § 98\* Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz über heilpädagogische Institutionen (HIG) vom 27. September 1970[^9] wird aufgehoben.
+<sup>1</sup> Das Gesetz über heilpädagogische Institutionen (HIG) vom 27. September 1970[^10] wird aufgehoben.
 
 ###### § 99\* Vollzug
 
@@ -980,6 +1012,23 @@ beschliesst:
 <sup>1</sup> Als Stichtag für das Schuljahr 2012/2013 gilt der 31. Mai 2012.
 
 <sup>2</sup> Als Stichtag für das Schuljahr 2013/2014 gilt der 30. Juni 2013.
+
+## 7.5. Übergangsbestimmung zur Teilrevision vom 4. September 2012\*
+
+###### § 101\* Schulräume und -anlagen der Heilpädagogischen Sonderschulen
+
+<sup>1</sup> Die gemäss § 14 errichteten und betriebenen Schulräume und -anlagen für die Heilpädagogischen Sonderschulen, die im Eigentum der Gemeinden stehen, werden vom Kanton übernommen.
+
+<sup>2</sup> Deren ursprünglicher Anlagenbeschaffungswert abzüglich der Bundes- und Kantonsbeiträge ergibt den Anschaffungswert der Gemeinde. Der Restwert errechnet sich ausgehend vom Anschaffungswert mit einer jährlichen degressiven Abschreibung von acht Prozent bis zum Stichtag.
+
+<sup>3</sup> Die abtretende Gemeinde entscheidet die Art der Übergabe:
+
+- a) Übergabe ins Eigentum: Der Übernahmepreis ergibt sich aus dem Restwert der Anlage und dem Verkehrswert des Grundstücks oder;
+- b) Übergabe im Baurecht: Der Übernahmepreis ergibt sich aus dem Restwert der Anlage. Das Grundstück wird in einem selbstständigen Baurecht abgegeben und mit vier Prozent Baurechtszins verzinst.
+
+Im Streitfall entscheidet die kantonale Schätzungskommission über den Wert des Grundstücks.
+
+<sup>4</sup> Der Regierungsrat legt den Stichtag und die Zuständigkeit für den Vollzug fest.
 
 Inkrafttreten am 15. April 1970.
 
@@ -1274,6 +1323,17 @@ GS 84, 361
 | 24.01.2012 | 01.08.2012 | § 100 | eingefügt | GS 2012, 5 |
 | 25.01.2012 | 01.01.2013 | § 24<sup>ter</sup> Abs. 3, e) | geändert | GS 2012, 8 |
 | 25.01.2012 | 01.01.2013 | § 24<sup>quinquies</sup> Abs. 2 | geändert | GS 2012, 8 |
+| 04.09.2012 | 01.01.2014 | § 5 Abs. 1 | geändert | GS 2012, 57 |
+| 04.09.2012 | 01.01.2014 | § 5 Abs. 2 | eingefügt | GS 2012, 57 |
+| 04.09.2012 | 01.01.2014 | § 5 Abs. 3 | eingefügt | GS 2012, 57 |
+| 04.09.2012 | 01.01.2014 | § 5<sup>bis</sup> Abs. 2 | geändert | GS 2012, 57 |
+| 04.09.2012 | 01.01.2014 | § 5<sup>bis</sup> Abs. 2, a) | eingefügt | GS 2012, 57 |
+| 04.09.2012 | 01.01.2014 | § 5<sup>bis</sup> Abs. 2, b) | eingefügt | GS 2012, 57 |
+| 04.09.2012 | 01.01.2014 | § 80<sup>bis</sup> | eingefügt | GS 2012, 57 |
+| 04.09.2012 | 01.01.2014 | § 87<sup>ter</sup> Abs. 1<sup>bis</sup> | eingefügt | GS 2012, 57 |
+| 04.09.2012 | 01.01.2014 | § 87<sup>ter</sup> Abs. 2 | geändert | GS 2012, 57 |
+| 04.09.2012 | 01.01.2014 | Titel 7.5. | eingefügt | GS 2012, 57 |
+| 04.09.2012 | 01.01.2014 | § 101 | eingefügt | GS 2012, 57 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1290,8 +1350,14 @@ GS 84, 361
 | § 4<sup>bis</sup> | 26.11.2006 | 01.01.2008 | eingefügt | - |
 | § 5 | 26.11.2006 | 01.01.2008 | totalrevidiert | - |
 | § 5 Abs. 1 | 16.05.2007 | 01.01.2008 | geändert | - |
+| § 5 Abs. 1 | 04.09.2012 | 01.01.2014 | geändert | GS 2012, 57 |
+| § 5 Abs. 2 | 04.09.2012 | 01.01.2014 | eingefügt | GS 2012, 57 |
+| § 5 Abs. 3 | 04.09.2012 | 01.01.2014 | eingefügt | GS 2012, 57 |
 | § 5<sup>bis</sup> | 24.04.2005 | 01.08.2006 | eingefügt | - |
 | § 5<sup>bis</sup> Abs. 1 | 24.01.2012 | 01.08.2012 | geändert | GS 2012, 5 |
+| § 5<sup>bis</sup> Abs. 2 | 04.09.2012 | 01.01.2014 | geändert | GS 2012, 57 |
+| § 5<sup>bis</sup> Abs. 2, a) | 04.09.2012 | 01.01.2014 | eingefügt | GS 2012, 57 |
+| § 5<sup>bis</sup> Abs. 2, b) | 04.09.2012 | 01.01.2014 | eingefügt | GS 2012, 57 |
 | § 5<sup>ter</sup> | 24.04.2005 | 01.08.2006 | eingefügt | - |
 | § 5<sup>ter</sup> Abs. 1 | 24.01.2012 | 01.08.2012 | geändert | GS 2012, 5 |
 | § 5<sup>quater</sup> | 03.11.2010 | 01.01.2011 | eingefügt | GS 105, 218 |
@@ -1537,6 +1603,7 @@ GS 84, 361
 | § 80 Abs. 3 | 24.01.2012 | 01.08.2012 | geändert | GS 2012, 5 |
 | § 80 Abs. 4 | 24.01.2012 | 01.08.2012 | aufgehoben | GS 2012, 5 |
 | § 80 Abs. 5 | 24.01.2012 | 01.08.2012 | geändert | GS 2012, 5 |
+| § 80<sup>bis</sup> | 04.09.2012 | 01.01.2014 | eingefügt | GS 2012, 57 |
 | § 81 | 08.11.2000 | 01.08.2001 | aufgehoben | - |
 | § 82 | 08.11.2000 | 01.08.2001 | aufgehoben | - |
 | § 83 | 04.07.2000 | 01.08.2001 | aufgehoben | - |
@@ -1547,6 +1614,8 @@ GS 84, 361
 | Titel 6.3. | 29.10.2008 | 01.01.2009 | eingefügt | - |
 | § 87<sup>bis</sup> | 29.10.2008 | 01.01.2009 | eingefügt | - |
 | § 87<sup>ter</sup> | 29.10.2008 | 01.01.2009 | eingefügt | - |
+| § 87<sup>ter</sup> Abs. 1<sup>bis</sup> | 04.09.2012 | 01.01.2014 | eingefügt | GS 2012, 57 |
+| § 87<sup>ter</sup> Abs. 2 | 04.09.2012 | 01.01.2014 | geändert | GS 2012, 57 |
 | § 87<sup>quater</sup> | 29.10.2008 | 01.01.2009 | eingefügt | - |
 | § 87<sup>quinquies</sup> | 29.10.2008 | 01.01.2009 | eingefügt | - |
 | § 89 | 01.12.1985 | 16.04.1986 | aufgehoben | - |
@@ -1562,13 +1631,16 @@ GS 84, 361
 | § 99 Abs. 4 | 16.05.2007 | 01.08.2011 | eingefügt | GS 102, 124 |
 | Titel 7.4. | 24.01.2012 | 01.08.2012 | eingefügt | GS 2012, 5 |
 | § 100 | 24.01.2012 | 01.08.2012 | eingefügt | GS 2012, 5 |
+| Titel 7.5. | 04.09.2012 | 01.01.2014 | eingefügt | GS 2012, 57 |
+| § 101 | 04.09.2012 | 01.01.2014 | eingefügt | GS 2012, 57 |
 
-[^1]: Im ganzen Erlass neue Departementsbezeichnung ab 1. August 2000.
-[^2]: GS 92, 325 (BGS 131.1).
-[^3]: BGS 124.11.
-[^4]: BGS 125.12.
-[^5]: BGS 126.1.
-[^6]: GS 97, 140.
-[^7]: BGS 411.256.
-[^8]: GS 82, 461 (BGS 126.515.851.1).
-[^9]: GS 85, 197 (BGS 837.11).
+[^1]: BGS 126.3.
+[^2]: Im ganzen Erlass neue Departementsbezeichnung ab 1. August 2000.
+[^3]: GS 92, 325 (BGS 131.1).
+[^4]: BGS 124.11.
+[^5]: BGS 125.12.
+[^6]: BGS 126.1.
+[^7]: GS 97, 140.
+[^8]: BGS 411.256.
+[^9]: GS 82, 461 (BGS 126.515.851.1).
+[^10]: GS 85, 197 (BGS 837.11).
