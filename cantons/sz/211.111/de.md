@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "211.111"
 title: "Kantonale Zivilstandsverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/83050/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83054/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16817"
 format: "pdf-layout"
 ---
@@ -105,9 +105,9 @@ Für die Eintragung von ausländischen Entscheidungen und Urkunden über den Ziv
 
 # IV. Verfahrens- und Strafbestimmungen
 
-###### § 13 Verfahren und Rechtsschutz
+###### § 13[^13] Verfahren und Rechtsschutz
 
-<sup>1</sup> Das Verfahren richtet sich, soweit das Bundesrecht nicht ausdrücklich etwas anderes regelt, nach der Verordnung über die Verwaltungsrechtspflege.[^13]
+<sup>1</sup> Das Verfahren richtet sich, soweit das Bundesrecht nicht ausdrücklich etwas anderes regelt, nach dem Verwaltungsrechtspflegegesetz.[^14]
 
 <sup>2</sup> Der Regierungsrat beurteilt Beschwerden gegen Amtshandlungen der Zivilstandsbeamtinnen und Zivilstandsbeamten sowie des Zivilstandsinspektorates.
 
@@ -117,29 +117,29 @@ Für die Eintragung von ausländischen Entscheidungen und Urkunden über den Ziv
 
 <sup>2</sup> Diese sind für die Zivilstandsämter verbindlich.
 
-###### § 15[^14] Strafverfahren
+###### § 15[^15] Strafverfahren
 
-Die Strafverfolgung von Widerhandlungen gegen Bestimmungen der eidgenössischen Zivilstandsverordnung[^15] richtet sich nach den Vorschriften über die Schweizerische Strafprozessordnung.
+Die Strafverfolgung von Widerhandlungen gegen Bestimmungen der eidgenössischen Zivilstandsverordnung[^16] richtet sich nach den Vorschriften über die Schweizerische Strafprozessordnung.
 
 # V. Übergangs- und Schlussbestimmungen
 
-###### § 16[^16] Rückerfassung Infostar
+###### § 16[^17] Rückerfassung Infostar
 
 Die Zivilstandsämter haben bis 31. Dezember 2010 alle lebenden Personen des Familienregisters im Infostar zu erfassen.
 
 ###### § 17 Aufhebung und Änderung von Erlassen
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung wird die kantonale Zivilstandsverordnung vom 15. Dezember 1987[^17] aufgehoben.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung wird die kantonale Zivilstandsverordnung vom 15. Dezember 1987[^18] aufgehoben.
 
 <sup>2</sup> Die nachstehenden Erlasse werden wie folgt geändert:
 
-- a) Verordnung über die Ausstellung von Ausweisschriften vom 2. November 1959:[^18]
+- a) Verordnung über die Ausstellung von Ausweisschriften vom 2. November 1959:[^19]
 
 § 1 Abs. 1
 
 <sup>1</sup> Der Heimatschein wird von dem für die Heimatgemeinde zuständigen Zivilstandsbeamten ausgestellt und unterzeichnet.
 
-- b) Verordnung über das Bestattungs- und Friedhofwesen vom 16. Januar 1990:[^19]
+- b) Verordnung über das Bestattungs- und Friedhofwesen vom 16. Januar 1990:[^20]
 
 § 21 Abs. 2
 
@@ -149,9 +149,9 @@ Die Zivilstandsämter haben bis 31. Dezember 2010 alle lebenden Personen des Fam
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und nach ihrem Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt unter Vorbehalt der Genehmigung durch den Bund[^20] am 1. Januar 2004[^21] in Kraft.
+<sup>2</sup> Sie tritt unter Vorbehalt der Genehmigung durch den Bund[^21] am 1. Januar 2004[^22] in Kraft.
 
-[^1]: GS 20-434 mit Änderungen vom 19. Dezember 2006 (Umsetzung Partnerschaftsgesetz, GS 21-111a), vom 23. März 2010 (GS 22-106), vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131j) und vom 18. Dezember 2012 (VVzKindes- und Erwachsenenschutzrecht, GS 23-63f).
+[^1]: GS 20-434 mit Änderungen vom 19. Dezember 2006 (Umsetzung Partnerschaftsgesetz, GS 21-111a), vom 23. März 2010 (GS 22-106), vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131j), vom 18. Dezember 2012 (VVzKindes- und Erwachsenenschutzrecht, GS 23-63f) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SR 210.
 [^3]: SR 210.
 [^4]: SR 211.112.1.
@@ -163,12 +163,13 @@ Die Zivilstandsämter haben bis 31. Dezember 2010 alle lebenden Personen des Fam
 [^10]: Fassung vom 23. März 2010.
 [^11]: Fassung vom 23. März 2010.
 [^12]: Fassung vom 23. März 2010.
-[^13]: SRSZ 234.110.
-[^14]: Fassung vom 7. Dezember 2010.
-[^15]: SR 211.112.2.
-[^16]: Fassung vom 23. März 2010.
-[^17]: GS 17-725.
-[^18]: SRSZ 113.111.
-[^19]: SRSZ 575.111.
-[^20]: Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 8. Dezember 2003 und Änderung vom 23. März 2010 am 17. Mai 2010.
-[^21]: Abl 2003 1838; Änderungen vom 19. Dezember 2006 sind am 1. Januar 2007 (Abl 2007 51), vom 23. März 2010 am 1. Januar 2010 (Abl 2010 1267), vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714) und vom 18. Dezember 2012 am 1. Januar 2013 (Abl 2012 2958) in Kraft getreten.
+[^13]: Fassung vom 17. Dezember 2013.
+[^14]: SRSZ 234.110.
+[^15]: Fassung vom 7. Dezember 2010.
+[^16]: SR 211.112.2.
+[^17]: Fassung vom 23. März 2010.
+[^18]: GS 17-725.
+[^19]: SRSZ 113.111.
+[^20]: SRSZ 575.111.
+[^21]: Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 8. Dezember 2003 und Änderung vom 23. März 2010 am 17. Mai 2010.
+[^22]: Abl 2003 1838; Änderungen vom 19. Dezember 2006 sind am 1. Januar 2007 (Abl 2007 51), vom 23. März 2010 am 1. Januar 2010 (Abl 2010 1267), vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714), vom 18. Dezember 2012 am 1. Januar 2013 (Abl 2012 2958) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
