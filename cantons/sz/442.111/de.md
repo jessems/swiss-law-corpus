@@ -1,24 +1,23 @@
 ---
 jurisdiction: "SZ"
 number: "442.111"
-title: "Vollzugsverordnung zur Strassenverordnung"
+title: "Strassenverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/82254/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82256/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16686"
 format: "pdf"
 ---
 
 442.111
-Vollzugsverordnung zur Strassenverordnung
+Strassenverordnung
 
 1
 
 (Vom 18. Januar 2000)
 
 Der Regierungsrat des Kantons Schwyz,
-gestützt auf §§ 6 Abs. 3, 62 Abs. 1 und 68 der Strassenverordnung vom 15.
-September 1999,2
+gestützt auf §§ 6 Abs. 3, 62 Abs. 1 und 68 des Strassengesetzes vom 15. September 1999, 2
 
 beschliesst:
 I. Allgemeine Bestimmungen
@@ -28,9 +27,9 @@ Geltungsbereich
 
 Diese Verordnung bezeichnet die zuständigen Stellen des Kantons, der Bezirke
 und Gemeinden, regelt die delegierten Kompetenzen und präzisiert den Vollzug
-der Strassenverordnung.
+des Strassengesetzes.
 2
-Für Strassen, die in einem Nutzungsplan als Groberschliessungsstrassen festgelegt sind, gilt das Planungs- und Baugesetz.3
+Für Strassen, die in einem Nutzungsplan als Groberschliessungsstrassen festgelegt sind, gilt das Planungs- und Baugesetz. 3
 1
 
 §24
@@ -40,6 +39,7 @@ Fachstelle
 Fachstelle im Sinne dieser Verordnung ist das Tiefbauamt.
 Es beaufsichtigt und verwaltet die Hauptstrassen und übt die Oberaufsicht
 über die Verbindungsstrassen aus.
+
 1
 2
 
@@ -48,7 +48,7 @@ II. Verbindungsstrassen
 
 Konkretisierung der Kriterien
 
-Strassen im Sinne von § 6 der Strassenverordnung können als Verbindungsstrassen bezeichnet werden, wenn sie
+Strassen im Sinne von § 6 des Strassengesetzes können als Verbindungsstrassen bezeichnet werden, wenn sie
 a) Ortschaften mit einander verbinden,
 b) eine Fahrbahnbreite von mindestens 5.0 Metern auf mindestens 50 Prozent
 der Länge ausweisen und
@@ -73,7 +73,7 @@ oder auf Gesuch hin Änderungen des Netzes beschliessen. Änderungen treten
 jeweils auf den ersten Januar des folgenden Jahres in Kraft.
 1
 
-SRSZ 1.2.2009
+SRSZ 1.1.2015
 
 1
 
@@ -82,14 +82,15 @@ SRSZ 1.2.2009
 
 Kontrolle der Verbindungsstrassen
 
-1
 Die Fachstelle ist zuständig für die Kontrolle der Funktionstüchtigkeit der
 Verbindungsstrassen. Sie erstellt einen Kontrollplan, der eine periodische Überprüfung des gesamten Netzes der Verbindungsstrassen ermöglicht.
 2
 Die Kontrollen sind im Beisein von Vertretern des Strassenträgers durchzuführen. Das Ergebnis wird in einem Protokoll festgehalten.
 3
-Werden bei der Kontrolle bedeutende Mängel festgestellt, fordert die Fachstelle den Strassenträger auf, diese innert einer gesetzten Frist zu beseitigen. Sie
+Werden bei der Kontrolle bedeutende Mängel festgestellt, fordert die Fachstelle
+den Strassenträger auf, diese innert einer gesetzten Frist zu beseitigen. Sie
 verbindet die Aufforderung mit der Androhung, dass die Pauschalbeiträge gekürzt werden.
+1
 
 III. Radrouten
 §6
@@ -102,15 +103,14 @@ Bezirke und Gemeinden.
 
 Kantonales Radroutenkonzept
 
-1
-Das kantonale Radroutenkonzept koordiniert die Radrouten zwischen den
-Gemeinden, Bezirken und dem Kanton.
+Das kantonale Radroutenkonzept koordiniert die Radrouten zwischen den Gemeinden, Bezirken und dem Kanton.
 2
 Es bestimmt die kantonalen Radrouten entlang von Hauptstrassen und setzt
 Prioritäten bei der Umsetzung.
 3
 Die Fachstelle erarbeitet das kantonale Radroutenkonzept und unterbreitet es
 nach Anhören der Gemeinden und Bezirke dem Regierungsrat zum Beschluss.
+1
 
 §8
 
@@ -142,13 +142,13 @@ IV. Planungshoheit
 
 Strassen des Kantons
 
-1
-Die Planungszuständigkeit bei Hauptstrassen richtet sich nach der Vollzugsverordnung zum Planungs- und Baugesetz.6
+Die Planungszuständigkeit bei Hauptstrassen richtet sich nach der Vollzugsverordnung zum Planungs- und Baugesetz. 6
 2
 Die Planung erfolgt unter der Federführung des Baudepartementes durch die
 Fachstelle.
 3
 Die Planungskosten werden der Strassenspezialfinanzierung belastet.
+1
 
 § 11
 
@@ -165,7 +165,7 @@ V. Projektgenehmigungsverfahren
 
 Auflage und Einsprache
 
-Projekte nach § 16 Abs. 1 der Strassenverordnung werden auf der Kanzlei der
+Projekte nach § 16 Abs. 1 des Strassengesetzes werden auf der Kanzlei der
 betroffenen Gemeinden während 20 Tagen öffentlich aufgelegt.
 2
 Innerhalb der Auflagefrist kann für Hauptstrassen beim Baudepartement, für
@@ -193,16 +193,16 @@ Unerledigte Einsprachen werden mit der Projektgenehmigung entschieden.
 
 Koordinationsverfahren
 
-1
 Die Projektunterlagen sind der kantonalen Baukontrolle für das kantonale
 Koordinationsverfahren einzureichen, sobald das definitive Projekt feststeht.
 2
-Das Amt für Raumentwicklung erteilt die Zustimmung nach § 14 der Strassenverordnung.
+Das Amt für Raumentwicklung erteilt die Zustimmung nach § 14 des Strassengesetzes.
 3
 Das Koordinationsverfahren richtet sich im Übrigen nach den Bestimmungen
 der Planungs- und Baugesetzgebung.
+1
 
-SRSZ 1.2.2009
+SRSZ 1.1.2015
 
 3
 
@@ -220,6 +220,7 @@ c) die Verfügungen und Stellungnahme der zuständigen Stellen;
 d) eine Zusammenstellung der Kosten und der Kostendeckung;
 e) die Ergebnisse allfälliger Zusammenarbeit mit Kanton, Gemeinden und
 Bezirken.
+
 1
 2
 
@@ -228,41 +229,41 @@ VI. Landerwerb
 
 Verhältnis zum Projektgenehmigungsverfahren
 
-1
 Verträge über dingliche Rechte an Grundstücken dürfen erst nach der rechtsgültigen Genehmigung des Projektes definitiv abgeschlossen werden.
 2
 Vorverträge zur Sicherung der Rechte sind zulässig.
+1
 
 § 17
 
 Grundsatz der Preisbestimmung
 
 Die Entschädigung für den Erwerb von dinglichen Rechten richtet sich nach den
-Grundsätzen des Expropriationsgesetzes.8
+Grundsätzen des Expropriationsgesetzes. 8
 
 VII. Verkehrsanordnungen
 § 18
 
 Verkehrsanordnungen im Allgemeinen
 
-1
 Verkehrsanordnungen werden von der Exekutive des Strassenträgers angeordnet.
 2
 Bei Hauptstrassen verfügt die Fachstelle nach Rücksprache mit der Kantonspolizei.
 3
 Verkehrsanordnungen der Gemeinden und Bezirke, die länger als 60 Tage
 dauern oder sich periodisch wiederholen, bedürfen der Genehmigung der Fachstelle.
+1
 
 § 19
 
 Verkehrsanordnungen bei Baustellen oder wegen Veranstaltungen
 
-1
 Verkehrsanordnungen wegen Baustellen ordnet bei Hauptstrassen die Fachstelle, bei anderen Strassen der Gemeinderat beziehungsweise der Bezirksrat an.
 2
 Umzüge, Veranstaltungen und dergleichen, die Verkehrsbeschränkungen oder
 Verkehrsumleitungen erfordern, bedürfen der Bewilligung der Kantonspolizei.
-Vorbehalten bleiben Anordnungen nach Art. 3 Abs. 6 des Strassenverkehrsgesetzes.9
+Vorbehalten bleiben Anordnungen nach Art. 3 Abs. 6 des Strassenverkehrsgesetzes. 9
+1
 
 4
 
@@ -271,7 +272,6 @@ Vorbehalten bleiben Anordnungen nach Art. 3 Abs. 6 des Strassenverkehrsgesetzes.
 
 Information, Veröffentlichung und Rechtskraft
 
-1
 Gemeinden und Bezirke sind über Verkehrsbeschränkungen der Fachstelle
 vorgängig zu informieren. Verkehrsbeschränkungen nach § 19 Abs. 1 und 2 sind
 der betroffenen Bevölkerung in geeigneter Weise bekannt zu geben.
@@ -285,6 +285,7 @@ ausgeschlossen, sofern sie nicht länger als 60 Tage dauern.
 4
 Verkehrsbeschränkungen werden verbindlich, sobald sie rechtsgültig sind und
 die Signalisation angebracht ist.
+1
 
 VIII. Strassennahbereich
 § 21
@@ -292,7 +293,7 @@ VIII. Strassennahbereich
 Duldungspflicht
 
 Anstössern und Eigentümern angrenzender Grundstücke wird im Bestreitungsfall
-die Duldungspflicht nach § 39 der Strassenverordnung durch anfechtbare Verfügung des Strassenträgers eröffnet.
+die Duldungspflicht nach § 39 des Strassengesetzes durch anfechtbare Verfügung des Strassenträgers eröffnet.
 § 22
 
 Überbau und Unterbau
@@ -315,15 +316,15 @@ b) keine überwiegenden Interessen der Verkehrssicherheit entgegenstehen.
 
 Reklamen
 
-1
 Reklamen und ähnliche Ankündigungen im Strassenbereich dürfen die Verkehrsteilnehmer nicht ablenken. Ausserorts sind freistehende Fremdreklamen
 untersagt.
 2
 Über das Aufstellen, Anbringen und die Änderung von Reklamen und ähnlichen Ankündigungen im Bereich von Hauptstrassen entscheidet die Kantonspolizei.
 3
 Bei anderen Strassen entscheidet der Gemeinderat nach Anhören der Kantonspolizei. Die Anhörung kann schriftlich oder mündlich erfolgen.
+1
 
-SRSZ 1.2.2009
+SRSZ 1.1.2015
 
 5
 
@@ -335,11 +336,10 @@ Das Aufstellen von Bauten und Anlagen zu Reklamezwecken bedarf einer Baubewillig
 
 Zufahrten und Zugänge
 
-1
-Zufahrten und Zugänge nach § 47 Strassenverordnung sind bewilligungspflichtig,
+Zufahrten und Zugänge nach § 47 Strassengesetz sind bewilligungspflichtig,
 a) wenn sie neu erstellt werden oder
-b) wenn Planungsmassnahmen oder Bauprojekte für bestehende Einfahrten
-und Zugänge eine zusätzliche oder andersartige Belastung erwarten lassen.
+b) wenn Planungsmassnahmen oder Bauprojekte für bestehende Einfahrten und
+Zugänge eine zusätzliche oder andersartige Belastung erwarten lassen.
 2
 Eine rechtsgültig erteilte Einfahrtsbewilligung ist zu überprüfen, wenn die
 erwartete Belastung nach Absatz 1 Buchstabe b erheblich ist.
@@ -347,8 +347,9 @@ erwartete Belastung nach Absatz 1 Buchstabe b erheblich ist.
 Private Zugänge sind befahrbare Flächen entlang von Strassen, die nicht der
 Öffentlichkeit dienen und nicht als Fahrbahn ausgestaltet sind.
 4
-Die Bewilligung wird im Projektgenehmigungsverfahren nach der Strassenverordnung oder im Baubewilligungsverfahren nach dem Planungs- und Baugesetz
+Die Bewilligung wird im Projektgenehmigungsverfahren nach dem Strassengesetz oder im Baubewilligungsverfahren nach dem Planungs- und Baugesetz
 erteilt.
+1
 
 IX. Kosten
 § 26
@@ -356,26 +357,27 @@ IX. Kosten
 Bauliche Massnahmen
 
 Die Verursacher und die Kostenverteilung für bauliche Massnahmen nach § 51
-der Strassenverordnung sind mit der Bewilligung für die Zufahrt oder den Zugang festzulegen.
+des Strassengesetzes sind mit der Bewilligung für die Zufahrt oder den Zugang
+festzulegen.
 § 27
 
 Beleuchtung
 
-Die Beleuchtungsdichte einer Strasse richtet sich in der Regel nach den Leitsätzen der Schweizer Licht Gesellschaft.10 Diese Vorgaben können unterschritten
+1
+Die Beleuchtungsdichte einer Strasse richtet sich in der Regel nach den Leitsätzen der Schweizer Licht Gesellschaft. 10 Diese Vorgaben können unterschritten
 werden, wenn die Fussgängersicherheit und eine gleichmässige Beleuchtungsintensität gewährleistet ist.
 2
 Als Errichtung gilt das erstmalige Erstellen der Beleuchtungsanlage, samt Zuleitungen.
 3
-Nach der Erstellung gehen die Beleuchtungsanlagen ohne Ausgleichszahlungen ins Eigentum der Standortgemeinde über. Der Zeitpunkt ist vertraglich zu
-regeln.
-1
+Nach der Erstellung gehen die Beleuchtungsanlagen ohne Ausgleichszahlungen
+ins Eigentum der Standortgemeinde über. Der Zeitpunkt ist vertraglich zu regeln.
 
 § 28
 
-Vorteilsabgabe nach § 58 der Strassenverordnung
+Vorteilsabgabe nach § 58 des Strassengesetzes
 
-Die Vorteilsabgabe beträgt beim Unterschreiten des Abstandes zu Hauptstrassen 5 Prozent.
 1
+Die Vorteilsabgabe beträgt beim Unterschreiten des Abstandes zu Hauptstrassen 5 Prozent.
 
 6
 
@@ -397,22 +399,22 @@ IXa. Programmvereinbarungen 11
 
 Lärmschutzmassnahmen der Bezirke und Gemeinden
 
-1
 Die Bezirke und Gemeinden reichen dem Tiefbauamt zusammen mit dem Beitragsgesuch die erforderlichen Angaben und Unterlagen für die an ihren Strassen geplanten Lärmschutzmassnahmen ein, die in die Programmvereinbarungen
 aufgenommen werden sollen.
 2
 Das Tiefbauamt leitet die Bundesbeiträge, die im Rahmen der Programmvereinbarungen für Lärmschutzmassnahmen von Bezirken und Gemeinden ausgerichtet werden, an diese weiter.
+1
 
 § 28b 13
 
 Aufgaben des Tiefbauamtes
 
+1
 Das Tiefbauamt führt die Verhandlungen mit dem Bundesamt über den Inhalt
 der Programmvereinbarungen.
 2
 Es ist verantwortlich für das Controlling beim Vollzug des Lärmschutzes an
 Bezirks- und Gemeindestrassen, soweit die auszuführenden Massnahmen Bestandteil der Programmvereinbarungen sind.
-1
 
 X. Übergangsbestimmungen
 § 29
@@ -426,7 +428,7 @@ Vollzug der Strassengesetzgebung vom 26. Mai 1965 14 aufgehoben.
 Änderung bisherigen Rechts
 
 Der Anhang zur Vollzugsverordnung zur Verordnung über die Umweltverträglichkeitsprüfung 15 wird wie folgt geändert:
-SRSZ 1.2.2009
+SRSZ 1.1.2015
 
 7
 
@@ -444,11 +446,11 @@ Verkehr:
 
 Strassenverkehr
 Hauptstrassen
-(§ 5 StrV):
+(§ 5 StraG):
 
 11.3
 
-Verbindungsstrassen (§ 6 StrV)
+Verbindungsstrassen (§ 6 StraG)
 
 § 31
 
@@ -459,21 +461,22 @@ Massgebliches Verfahren
 Zuständige Behörde
 
 Projektgenehmigungsverfahren
-(§§ 14, 15 ff. StrV)
+(§§ 14, 15 ff. StraG)
 Projektgenehmigungsverfahren
-(§§ 14, 15 ff. StrV)
+(§§ 14, 15 ff. StraG)
 
 Regierungsrat
-(§ 18 StrV)
+(§ 18 StraG)
 Gemeinde-/Bezirksrat
-(§ 21 StrV)
+(§ 21 StraG)
 
-Diese Verordnung tritt am 1. Januar 2000 in Kraft.16
+Diese Verordnung tritt am 1. Januar 2000 in Kraft. 16
 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+
 1
 2
 
-Anhang: Liste der Verbindungsstrassen (§ 6 Strassenverordnung)
+Anhang: Liste der Verbindungsstrassen (§ 6 Strassengesetz)
 Anfangspunkt:
 
 Endpunkt:
@@ -488,8 +491,8 @@ Hauptstrasse Nr. 387
 (Hinterthal)
 Axenstrasse (Wolfssprung)
 
-Hauptstrasse Nr. 371
-(Schutt, Goldau)
+Hauptstrasse Nr. 371 (Schutt,
+Goldau)
 Einmündung Bisisthalerstrasse (Stützli)
 Katastergrenze Gemeindestrasse Morschach
 
@@ -497,9 +500,7 @@ Länge
 in m1:
 
 Bezirk Schwyz 17
-Hauptplatz Schwyz
-(Verbindungsstück der
-Hauptstrasse Nr. 8)
+Hauptplatz Schwyz (Verbindungsstück der Hauptstrasse Nr. 8)
 Steinerstrasse
 Pragelstrasse
 Morschacherstrasse
@@ -614,13 +615,19 @@ Baer
 Eichlistrasse
 
 Hauptstrasse Nr. 2
+Verkehrskreisel Bahnhofstrasse
+Hauptstrasse Nr. 2 (Post)
+
 Kantonsgrenze SZ/LU
-Verkehrskreisel Bahnhof- Einmündung Gsteigstrasse
-strasse
-Hauptstrasse Nr. 2 (Post) Dorfplatz Immensee
+Einmündung Gsteigstrasse
 
 3044
 83
+
+Dorfplatz Immensee
+
+545
+3672
 
 Hauptstrasse Nr. 2
 (Seewen)
@@ -664,9 +671,6 @@ Post Morschach
 
 331
 
-545
-3672
-
 Gemeinde Schwyz
 Bienenheimstrasse
 
@@ -686,7 +690,7 @@ Waagtalstrasse
 Gemeinde Morschach
 Morschacherstrasse
 
-SRSZ 1.2.2009
+SRSZ 1.1.2015
 
 9
 
@@ -825,8 +829,10 @@ Total Länge
 90 646
 
 1
+
 GS 19-482 mit Änderungen vom 7. Januar 2002 (mit VV Aufgaben und Gliederung der Departemente, GS 20-196), vom 29. November 2005 (GS 21-43), vom 24. Oktober 2006 (GS 21-90),
-vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159a), vom 18. Juni 2008 (VVzPBG, GS 2219e) und vom 16. Dezember 2008 (GS 22-53).
+vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159a), vom 18. Juni 2008 (VVzPBG, GS 2219e), vom 16. Dezember 2008 (GS 22-53) und vom 17. Dezember 2013 (RRB Anpassung an
+neue Kantonsverfassung, GS 23-97).
 2
 SRSZ 442.110.
 3
@@ -838,46 +844,59 @@ Abs. 2 in der Fassung vom 18. Juni 2008.
 6
 SRSZ 400.111.
 7
+
 Abs. 2 und 3 in der Fassung vom 18. Juni 2008.
-8
 SRSZ 470.100.
 9
 SR 742.01.
 10
 Bezugsadresse: Schweizer Licht Gesellschaft, Postgasse 17, 3008 Bern.
+8
+
 11
-Neu eingefügt am 11. Dezember 2007.
 12
-Neu eingefügt am 11. Dezember 2007.
 13
-Neu eingefügt am 11. Dezember 2007.
 14
+
+Neu eingefügt am 11. Dezember 2007.
+Neu eingefügt am 11. Dezember 2007.
+Neu eingefügt am 11. Dezember 2007.
 GS 15-110.
+
 15
+
 SRSZ 711.114.
-16
-Änderungen vom 7. Januar 2002 sind am 1. Januar 2002 (Abl 2002 54); vom 29. November
-2005 am 29. November 2005 (Abl 2005 1971); vom 24. Oktober 2006 am 1. Januar 2007 (Abl
-2006 1902), vom 11. Dezember 2007 am 1. Januar 2008 (Abl 2007 2402), vom 18. Juni
-2008 am 1. Juli 2008 (Abl 2008 1323) und vom 16. Dezember 2008 am 1. Januar 2009 (Abl
-2009 3) in Kraft getreten.
+Änderungen vom 7. Januar 2002 am 1. Januar 2002 (Abl 2002 54); vom 29. November 2005
+am 29. November 2005 (Abl 2005 1971); vom 24. Oktober 2006 am 1. Januar 2007 (Abl 2006
+1902), vom 11. Dezember 2007 am 1. Januar 2008 (Abl 2007 2402), vom 18. Juni 2008 am 1.
+Juli 2008 (Abl 2008 1323), vom 16. Dezember 2008 am 1. Januar 2009 (Abl 2009 3) und vom
+17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
 17
 Fassung vom 16. Dezember 2008.
 18
 Fassung vom 16. Dezember 2008.
+16
+
 19
-Fassung vom 29. November 2005.
 20
+
+Fassung vom 29. November 2005.
 Fassung vom 24. Oktober 2006.
+
 21
+
 Aufgehoben am 29. November 2005.
+
 22
+
 Aufgehoben am 29. November 2005.
+Aufgehoben am 29. November 2005.
+
 23
-Aufgehoben am 29. November 2005.
 24
+
 Aufgehoben am 24. Oktober 2006.
 
-SRSZ 1.2.2009
+SRSZ 1.1.2015
 
 11
