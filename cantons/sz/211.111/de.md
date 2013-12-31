@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "211.111"
 title: "Kantonale Zivilstandsverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/83050/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83054/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16817"
 format: "pdf"
 ---
@@ -68,7 +68,7 @@ mit.
 
 1
 
-SRSZ 1.2.2013
+SRSZ 1.1.2015
 
 1
 
@@ -166,17 +166,17 @@ a) das Zivilstandsamt des schwyzerischen Heimatortes, wenn es sich um Personen m
 b) das Zivilstandsamt gemäss Bundesrecht, wenn es sich um Personen ohne
 Schweizer Bürgerrecht handelt.
 IV. Verfahrens- und Strafbestimmungen
-§ 13
+§ 13 13
 
 Verfahren und Rechtsschutz
 
 Das Verfahren richtet sich, soweit das Bundesrecht nicht ausdrücklich etwas
-anderes regelt, nach der Verordnung über die Verwaltungsrechtspflege. 13
+anderes regelt, nach dem Verwaltungsrechtspflegegesetz. 14
 2
 Der Regierungsrat beurteilt Beschwerden gegen Amtshandlungen der Zivilstandsbeamtinnen und Zivilstandsbeamten sowie des Zivilstandsinspektorates.
 1
 
-SRSZ 1.2.2013
+SRSZ 1.1.2015
 
 3
 
@@ -191,15 +191,15 @@ und das kantonale Recht keine abschliessende Regelung vorsehen.
 Diese sind für die Zivilstandsämter verbindlich.
 1
 
-§ 15 14
+§ 15 15
 
 Strafverfahren
 
-Die Strafverfolgung von Widerhandlungen gegen Bestimmungen der eidgenössischen Zivilstandsverordnung 15 richtet sich nach den Vorschriften über die
+Die Strafverfolgung von Widerhandlungen gegen Bestimmungen der eidgenössischen Zivilstandsverordnung 16 richtet sich nach den Vorschriften über die
 Schweizerische Strafprozessordnung.
 
 V. Übergangs- und Schlussbestimmungen
-§ 16 16
+§ 16 17
 
 Rückerfassung Infostar
 
@@ -209,19 +209,19 @@ Familienregisters im Infostar zu erfassen.
 
 Aufhebung und Änderung von Erlassen
 
-Mit dem Inkrafttreten dieser Verordnung wird die kantonale Zivilstandsverordnung vom 15. Dezember 1987 17 aufgehoben.
+Mit dem Inkrafttreten dieser Verordnung wird die kantonale Zivilstandsverordnung vom 15. Dezember 1987 18 aufgehoben.
 2
 Die nachstehenden Erlasse werden wie folgt geändert:
 1
 
 a) Verordnung über die Ausstellung von Ausweisschriften vom 2. November
-1959: 18
+1959: 19
 
 § 1 Abs. 1
 1
 Der Heimatschein wird von dem für die Heimatgemeinde zuständigen Zivilstandsbeamten ausgestellt und unterzeichnet.
 b) Verordnung über das Bestattungs- und Friedhofwesen vom 16. Januar
-1990: 19
+1990: 20
 
 § 21 Abs. 2
 2
@@ -234,8 +234,8 @@ Veröffentlichung und Inkrafttreten
 Diese Verordnung wird im Amtsblatt veröffentlicht und nach ihrem Inkrafttreten
 in die Gesetzsammlung aufgenommen.
 2
-Sie tritt unter Vorbehalt der Genehmigung durch den Bund 20 am 1. Januar
-2004 21 in Kraft.
+Sie tritt unter Vorbehalt der Genehmigung durch den Bund 21 am 1. Januar
+2004 22 in Kraft.
 1
 
 4
@@ -243,7 +243,8 @@ Sie tritt unter Vorbehalt der Genehmigung durch den Bund 20 am 1. Januar
 211.111
 1
 GS 20-434 mit Änderungen vom 19. Dezember 2006 (Umsetzung Partnerschaftsgesetz, GS 21111a), vom 23. März 2010 (GS 22-106), vom 7. Dezember 2010 (Anpassung StPO und JV, GS
-22-131j) und vom 18. Dezember 2012 (VVzKindes- und Erwachsenenschutzrecht, GS 23-63f).
+22-131j), vom 18. Dezember 2012 (VVzKindes- und Erwachsenenschutzrecht, GS 23-63f) und
+vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 2
 SR 210.
 3
@@ -267,28 +268,30 @@ Fassung vom 23. März 2010.
 12
 Fassung vom 23. März 2010.
 13
-SRSZ 234.110.
+Fassung vom 17. Dezember 2013.
 14
-Fassung vom 7. Dezember 2010.
+SRSZ 234.110.
 15
-SR 211.112.2.
+Fassung vom 7. Dezember 2010.
 16
-Fassung vom 23. März 2010.
+SR 211.112.2.
 17
-GS 17-725.
+Fassung vom 23. März 2010.
 18
-SRSZ 113.111.
+GS 17-725.
 19
-SRSZ 575.111.
+SRSZ 113.111.
 20
+SRSZ 575.111.
+21
 Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 8. Dezember 2003 und
 Änderung vom 23. März 2010 am 17. Mai 2010.
-21
+22
 Abl 2003 1838; Änderungen vom 19. Dezember 2006 sind am 1. Januar 2007 (Abl 2007
 51), vom 23. März 2010 am 1. Januar 2010 (Abl 2010 1267), vom 7. Dezember 2010 am 1.
-Januar 2011 (Abl 2010 2714) und vom 18. Dezember 2012 am 1. Januar 2013 (Abl 2012
-2958) in Kraft getreten.
+Januar 2011 (Abl 2010 2714), vom 18. Dezember 2012 am 1. Januar 2013 (Abl 2012 2958)
+und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
 
-SRSZ 1.2.2013
+SRSZ 1.1.2015
 
 5
