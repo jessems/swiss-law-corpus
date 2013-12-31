@@ -1,16 +1,16 @@
 ---
 jurisdiction: "SZ"
 number: "312.111"
-title: "Vollzugsverordnung zum Gesetz über die Landwirtschaft"
+title: "Landwirtschaftsverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/81762/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/81768/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16589"
 format: "pdf"
 ---
 
 312.111
-Vollzugsverordnung zum Gesetz über die Landwirtschaft (LG-VV)
+Landwirtschaftsverordnung (LV)
 
 1
 
@@ -18,16 +18,11 @@ Vollzugsverordnung zum Gesetz über die Landwirtschaft (LG-VV)
 
 Der Regierungsrat des Kantons Schwyz,
 gestützt auf § 2 Abs. 1 des Gesetzes über die Landwirtschaft vom 26. November
-2003 (LG),2
+2003 (LG), 2
 
 beschliesst:
-I. Qualitätsförderung
-§1
-
-Regierungsrat
-
-Der Regierungsrat gewährt im Rahmen des jährlichen Voranschlags Beiträge an
-Qualitätssicherungsdienste (§ 5 LG).
+I. 3
+§14
 II. Innovationsförderung
 §2
 
@@ -35,26 +30,25 @@ Regierungsrat
 
 Der Regierungsrat kann innovative Projekte im Sinne von § 6 LG mit Beiträgen
 unterstützen.
-§3
+§35
 
 Beitragsvoraussetzungen
 
-1
 Beiträge werden gewährt an:
-a) Bewirtschafterinnen und Bewirtschafter mit Wohnsitz im Kanton Schwyz, die
-mindestens 0.75 Standardarbeitskräfte benötigen;
+a) Bewirtschafter mit Wohnsitz im Kanton Schwyz, die mindestens 0.75 Standardarbeitskräfte benötigen;
 b) Selbsthilfeorganisationen, welche die Steigerung der Wettbewerbsfähigkeit
 in der Landwirtschaft bezwecken.
 2
-Gesuchstellerinnen und Gesuchsteller haben nachzuweisen, dass:
+Gesuchsteller haben nachzuweisen, dass:
 a) das Projekt die Marktstellung des Betriebes oder mehrerer Betriebe einer
 Region verbessert;
 b) das Projekt mit der Neuausrichtung der Agrarpolitik und den regionalwirtschaftlichen Interessen im Einklang steht;
 c) die personellen, organisatorischen und finanziellen Mittel zur Umsetzung
 des Projektes genügen und
 d) das Projekt auf eine langfristige Wirkung ausgelegt ist.
+1
 
-§43
+§46
 
 Gesuche
 
@@ -63,15 +57,16 @@ Sie haben Auskunft zu geben über:
 a) Trägerschaft;
 b) Art und Zielsetzung des Vorhabens (Projektbeschrieb);
 c) Budget und Finanzplan.
+
 1
 2
 
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 1
 
 312.111
-§54
+§57
 
 Beurteilungskriterien
 
@@ -81,13 +76,13 @@ und Ökologie beurteilt.
 
 Beiträge
 
-1
 Anrechenbar sind nur jene Kosten, die einen unmittelbaren Zusammenhang
 mit dem Projekt aufweisen. Nicht anrechenbar sind insbesondere eigene Verwaltungskosten.
 2
 Beiträge von mindestens Fr. 5 000.-- werden im Rahmen des jährlichen Voranschlags als einmalige oder zeitlich begrenzte Starthilfe ausgerichtet.
 3
 Sie können auch pauschal entrichtet werden.
+1
 
 III. Selbsthilfe
 §7
@@ -103,39 +98,44 @@ Der Kantonsbeitrag setzt eine Eigenfinanzierung von mindestens 75 % voraus.
 Das Beitragsgesuch ist jährlich einzureichen. Die Rechnung des Vorjahres
 sowie das Budget des Gesuchsjahres sind beizulegen.
 
-§85
-§96
+§88
+§99
 
 IV. Besonders ökologische Produktionsformen
-§ 10 7
+§ 10 10
 
 Amt für Landwirtschaft
 
 Das Amt für Landwirtschaft vollzieht § 7 LG sowie die Bestimmungen dieser Verordnung über besonders ökologische Produktionsformen.
-§ 11
+§ 11 11
 
 Beitragsvoraussetzungen
 
-Beiträge für die erstmalige Umstellung auf biologische Produktionsform erhalten Bewirtschafterinnen und Bewirtschafter, welche die Voraussetzungen nach
-Art. 11 der Verordnung über die Direktzahlungen an die Landwirtschaft (DZV)
-vom 7. Dezember 19988 erfüllen.
-
+Beiträge für die erstmalige Umstellung auf biologische Produktionsform erhalten Bewirtschafter, welche die Voraussetzungen nach Art. 13, 14 und 67 Abs. 1
+der Verordnung über die Direktzahlungen an die Landwirtschaft (DZV) vom
+23. Oktober 2013 12 erfüllen.
 1
 
 2
 
 312.111
 Beiträge für die Neu- oder Ersatzanpflanzung von Hochstamm-Feldobstbäumen
-erhalten Bewirtschafterinnen und Bewirtschafter, welche die Voraussetzungen
-von Art. 54 Abs. 1 bis 3 DZV und Art. 42 Bst. b DZV erfüllen, mindestens fünf
-Bäume anpflanzen und diesen Bestand mindestens fünf Jahre pflegen.
+erhalten Bewirtschafter, welche die Voraussetzungen nach Art. 55 Abs. 1 und
+58 DZV sowie Ziffer 12.1 zum Anhang 4 der DZV erfüllen, mindestens fünf
+Bäume anpflanzen und diesen Bestand mindestens acht Jahre pflegen.
+3
+Beiträge nach Abs. 2 werden nicht ausgerichtet, wenn für die Pflanzung des
+selben Hochstamm-Feldobstbaumes Landschaftsqualitätsbeiträge ausbezahlt
+werden.
 2
 
-§ 12
+§ 12 13
 
 Gesuche
 
-Gesuche sind anlässlich der alljährlichen Betriebszählung im Mai einzureichen.
+Gesuche sind anlässlich der alljährlichen Betriebsstrukturdatenerhebung gemäss
+Art. 99 DZV einzureichen.
+
 § 13
 
 Beiträge
@@ -149,23 +149,25 @@ Pauschalbeiträge für Neu- oder Ersatzanpflanzungen von Hochstamm-Feldobstbäum
 2
 
 V. Erschwerte Produktionsformen
-§ 14 9
+§ 14 14
 
 Amt für Landwirtschaft
 
 Das Amt für Landwirtschaft vollzieht § 8 LG und die Bestimmungen dieser Verordnung über erschwerte Produktionsformen.
-§ 15
+
+§ 15 15
 
 Beitragsvoraussetzungen
 
-1
 Bewirtschaftungsbeiträge werden für die standortgerechte Bewirtschaftung von
 Mäh- und Streuwiesen in Steillagen von mehr als 50 % Neigung ausgerichtet.
 2
-Bewirtschafterinnen oder Bewirtschafter müssen Wohnsitz im Kanton Schwyz
-haben.
+Bewirtschafter müssen Wohnsitz im Kanton Schwyz haben.
 3
-Die Beitragsvoraussetzungen nach Art. 35 DZV müssen erfüllt sein.
+Die Beitragsvoraussetzungen nach Art. 43 Abs. 1 Bst. c und Abs. 2 DZV müssen erfüllt sein.
+4
+Hanglagen in Talzonen sind nicht beitragsberechtigt.
+1
 
 § 16
 
@@ -176,18 +178,18 @@ Der jährliche Bewirtschaftungsbeitrag beträgt Fr. 280.-- je Hektare anrechenba
 Beiträge unter Fr. 470.-- werden nicht entrichtet.
 1
 
-VI. Tierzucht
-§ 17 10
-
-Regierungsrat
-
-Der Regierungsrat schliesst mit den kantonalen Zuchtorganisationen Leistungsvereinbarungen über die Durchführung von Ausstellungen und Wettbewerben ab.
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 3
 
 312.111
-§ 18 11
+VI. Tierzucht
+§ 17 16
+
+Regierungsrat
+
+Der Regierungsrat schliesst mit den kantonalen Zuchtorganisationen Leistungsvereinbarungen über die Durchführung von Ausstellungen und Wettbewerben ab.
+§ 18 17
 
 Amt für Landwirtschaft
 
@@ -197,7 +199,6 @@ Verordnung über die Tierzucht, soweit diese Erlasse nichts anderes vorsehen.
 
 Leistungsvereinbarung
 
-1
 Die kantonalen Zuchtorganisationen werden in der Leistungsvereinbarung
 insbesondere verpflichtet:
 a) die Bezirke bei der Durchführung der Herbstausstellungen personell zu
@@ -208,43 +209,70 @@ In der Leistungsvereinbarung werden im Rahmen des jährlichen Voranschlags
 der Kantonsbeitrag an die Massnahmen gemäss Absatz 1 (Grundbeitrag) sowie
 die Höhe und die Bemessungskriterien für die tierbezogenen Beiträge an die
 Tierhalter, die der Verbesserung der Zuchtqualität dienen, festgelegt.
+1
 
 VII. Pflanzenschutz
-§ 20 12
+§ 20 18
 
 Amt für Landwirtschaft
 
+1
 Der Pflanzenschutzdienst (Art. 11 LG) ist dem Amt für Landwirtschaft angegliedert.
 2
 Dieses entscheidet auch über Entschädigungsgesuche.
-1
 
-VIII. Ökologische Ausgleichsflächen
-§ 21
+VIII. Vernetzung von Biodiversitätsförderflächen 19
+§ 21 20
 
 Regierungsrat
 
-Der Regierungsrat umschreibt die Anforderungen an die biologische Qualität
-(Art. 3 der Verordnung über die regionale Förderung der Qualität und der Vernetzung von ökologischen Ausgleichsflächen in der Landwirtschaft [ÖQV] vom
-4. April 200113) und genehmigt regionale Vernetzungsprojekte (Art. 4 ÖQV).
-§ 22 14
+Der Regierungsrat umschreibt die Anforderungen an die Vernetzung, genehmigt
+regionale Vernetzungsprojekte (Art. 61 ff. DZV) und legt die Beitragssätze im
+Sinne von § 12 LG fest.
+§ 22 21
 
 Amt für Landwirtschaft
 
-Das Amt für Landwirtschaft vollzieht § 12 LG und die Bestimmungen dieser
-Verordnung über die ökologischen Ausgleichsflächen.
-§ 23
+Das Amt für Landwirtschaft genehmigt die von der Trägerschaft festgelegten
+Nutzungsvorschriften und beaufsichtigt deren Umsetzung.
+4
+
+312.111
+§ 23 22
 1
 2
 
-4
+Beiträge
+
+Die Beitragsvoraussetzungen richten sich nach der DZV.
+Die Beitragsgewährung erfolgt im Rahmen des jährlichen Voranschlags.
+
+VIIIa. Landschaftsqualitätsbeiträge 23
+§ 23a 24
+
+Regierungsrat
+
+Der Regierungsrat genehmigt die Landschaftsqualitätsprojekte und legt die
+Beitragssätze im Sinne von § 12b Abs. 1 LG fest.
+§ 23b 25
+
+Amt für Landwirtschaft
+
+Das Amt für Landwirtschaft schliesst mit den Bewirtschaftern Bewirtschaftungsvereinbarungen ab und beaufsichtigt deren Umsetzung.
+2
+Es reicht Projektbewilligungsgesuche gemäss Art. 64 DZV ein.
+1
+
+§ 23c 26
 
 Beiträge
 
-Die Beitragsvoraussetzungen richten sich nach der ÖQV.
+Die Beitragsvoraussetzungen richten sich nach der DZV. Sie werden zusammen
+mit den Beitragssätzen in den einzelnen Projekten festgelegt.
+2
 Die Beitragsgewährung erfolgt im Rahmen des jährlichen Voranschlags.
+1
 
-312.111
 IX. Förderung der Wasserqualität
 § 24
 
@@ -252,7 +280,6 @@ Regierungsrat
 
 Der Regierungsrat entscheidet im Rahmen des jährlichen Voranschlags über die
 Gewährung von Beiträgen zur Förderung der Wasserqualität (§ 13 LG).
-
 X. Marktentlastung
 § 25
 
@@ -261,9 +288,28 @@ Regierungsrat
 Der Regierungsrat entscheidet im Rahmen des jährlichen Voranschlags über die
 Gewährung von ergänzenden Beiträgen an Marktentlastungsmassnahmen (§ 14
 LG).
+Xa. Pflicht zur Duldung der Bewirtschaftung von Brachland 27
+§ 25a 28
+
+Regierungsrat
+
+Der Regierungsrat entscheidet über die Duldungspflicht der Grundeigentümer im
+Sinne von Art. 165b des Bundesgesetzes über die Landwirtschaft (LwG) vom
+29. April 1998. 29
+SRSZ 1.1.2015
+
+5
+
+312.111
+§ 25b 30
+
+Amt für Landwirtschaft
+
+Das Amt für Landwirtschaft schliesst Verträge mit den künftigen Bewirtschaftern
+des Brachlandes ab und überprüft deren Einhaltung.
 
 XI. Strukturverbesserungen und soziale Begleitmassnahmen
-§ 26 15
+§ 26 31
 
 Regierungsrat
 
@@ -274,8 +320,7 @@ b) gewährt Zusatzbeiträge nach § 18 Abs. 4 LG;
 c) gewährt Beiträge an die Wiederherstellung von Unwetterschäden (§ 18 Abs.
 5 LG).
 2
-Vorbehalten bleibt eine Kompetenzübertragung an das Volkswirtschaftsdepartement oder Amt für Landwirtschaft im Rahmen der wirkungsorientierten
-Verwaltungsführung.
+Vorbehalten bleibt eine Kompetenzübertragung an das Volkswirtschaftsdepartement oder Amt für Landwirtschaft im Rahmen der wirkungsorientierten Verwaltungsführung.
 1
 
 § 27
@@ -288,46 +333,46 @@ Fr. 80 000.-- zu;
 b) gewährt landwirtschaftliche Investitionskredite (§ 20 LG);
 c) leistet Betriebshilfe (§ 15 LG);
 d) ordnet die Rückerstattung von Beiträgen, Investitionskrediten und Betriebshilfen (§ 34 LG) an.
-§ 28 16
+§ 28 32
 
 Amt für Landwirtschaft
 
 Das Amt für Landwirtschaft vollzieht die §§ 15 bis 20 LG sowie die Bestimmungen dieser Verordnung und des Bundesrechtes über Strukturverbesserungen und
 soziale Begleitmassnahmen, soweit diese Erlasse nichts anderes vorsehen.
-SRSZ 1.2.2012
-
-5
-
-312.111
-§ 29
+§ 29 33
 
 Beitragsvoraussetzungen für einzelbetriebliche Massnahmen
 
-1
 Die Beitragsvoraussetzungen richten sich nach Art. 3 ff. der Verordnung über
 die Strukturverbesserungen in der Landwirtschaft (SVV) vom 7. Dezember
-1998.17
+1998. 34
 2
-Gesuchstellerinnen und Gesuchsteller haben die Finanzierbarkeit und langfristige Tragbarkeit der vorgesehenen Investition unter Berücksichtigung der Rahmenbedingungen der zukünftigen Agrarpolitik nachzuweisen durch:
+Gesuchsteller haben die Finanzierbarkeit und langfristige Tragbarkeit der vorgesehenen Investition unter Berücksichtigung der Rahmenbedingungen der
+zukünftigen Agrarpolitik nachzuweisen durch:
 a) Betriebskonzept (Businessplan inklusive Betriebsvoranschlag, Finanzierungsplan für die nächsten fünf Jahre);
 b) Betriebswirtschaftliche Buchhaltungsergebnisse der letzten drei Jahre.
-3
+1
+
+6
+
+312.111
 Mit Beiträgen oder Investitionskrediten unterstützte Bauten sind zum Neuwert
 gegen Feuer- und Elementarschäden zu versichern.
 
-§ 30
+3
+
+§ 30 35
 
 Beitragsvoraussetzungen für gemeinschaftliche Massnahmen
 
 Die Beitragsvoraussetzungen richten sich nach Art. 11 SVV.
 Der gemeinschaftliche Zusammenschluss von mehreren Grundeigentümern
-wird in der Verordnung über land- und forstwirtschaftliche Flurgenossenschaften
-sowie Einzelmassnahmen zur Bodenverbesserung vom 28. Juni 197918 geregelt.
-
+wird im Gesetz über land- und forstwirtschaftliche Flurgenossenschaften sowie
+Einzelmassnahmen zur Bodenverbesserung vom 28. Juni 1979 36 geregelt.
 1
 2
 
-§ 31 19
+§ 31 37
 
 Beitragsberechtigte Massnahmen und Beitragshöhe
 
@@ -349,23 +394,19 @@ Erhaltung und Verbesserung des Wasserhaushaltes und Wasserversorgungen:
 35 %.
 3
 Für Ökonomie- und Alpgebäude werden gemäss Verordnung des BLW über Investitionshilfen und soziale Begleitmassnahmen in der Landwirtschaft (IBLV)
-vom 26. November 200320 pauschale Beiträge auf Grund des anrechenbaren
+vom 26. November 2003 38 pauschale Beiträge auf Grund des anrechenbaren
 Raumprogrammes pro Element, Gebäudeteil oder Einheit gewährt. Der maximale
 Beitragssatz beträgt 25 %.
-1
-2
-
-6
-
-312.111
+4
 Für gemeinschaftliche Bauten und Einrichtungen zur Aufbereitung, Lagerung
 und Vermarktung regionaler Erzeugnisse beträgt der maximale Beitragssatz
 25 %.
 5
 Für Projekte zur regionalen Entwicklung und zur Förderung von einheimischen
 und regionalen Produkten, an denen die Landwirtschaft vorwiegend beteiligt ist
-(Art. 93 Abs. 1 Bst. c des Bundesgesetzes vom 29. April 1998 über die Landwirtschaft21 LwG) beträgt der maximale Beitragssatz 32 %.
-4
+(Art. 93 Abs. 1 Bst. c LwG) beträgt der maximale Beitragssatz 32 %.
+1
+2
 
 § 32
 
@@ -373,20 +414,36 @@ Mindestbeträge
 
 Beiträge (Bund, Kanton und Bezirk) unter Fr. 10 000.-- sowie Investitionskredite
 und Betriebshilfedarlehen unter Fr. 20 000.-- werden nicht gewährt.
+SRSZ 1.1.2015
+
+7
+
+312.111
+§ 32a 39
+
+Feststellung Wettbewerbsneutralität und Einspracheverfahren
+
+Das Amt für Landwirtschaft stellt die Wettbewerbsneutralität gemäss Art. 13
+SVV fest.
+2
+Einsprachen gegen die Feststellung der Wettbewerbsneutralität richten sich
+nach dem Verwaltungsrechtspflegegesetz (VRP) vom 6. Juni 1974 40.
+1
 
 XII. Bäuerliches Bodenrecht
+
 § 33
 
 Regierungsrat
 
-1
 Der Regierungsrat ist beschwerdeberechtigte Aufsichtsbehörde (Art. 83 Abs. 3
 des Bundesgesetzes über das bäuerliche Bodenrecht [BGBB] vom 4. Oktober
-199122).
+1991 41).
 2
 Er erlässt Weisungen über die Aufsicht.
+1
 
-§ 34 23
+§ 34 42
 
 Amt für Landwirtschaft
 
@@ -399,6 +456,7 @@ c) bewilligt die Überschreitung der Belastungsgrenze (Art. 76 BGBB);
 d) erlässt Feststellungsverfügungen nach Art. 84 BGBB;
 e) verlangt Grundbuchanmerkungen nach Art. 86 BGBB;
 f) schätzt den Nutzwert des Inventars (Art. 87 Abs. 1bis BGBB).
+
 § 35
 
 Steuerverwaltung
@@ -408,25 +466,26 @@ a) schätzt den Ertragswert (Art. 87 BGBB);
 b) setzt die Belastungsgrenze fest (Art. 73 BGBB);
 c) bestimmt den Durchschnittpreis pro m2 landwirtschaftlicher Nutzfläche
 sowie den Zeitwert der Gebäude (Art. 66 BGBB).
-§ 36 24
-SRSZ 1.2.2012
 
-7
+§ 36 43
+8
 
 312.111
-§ 37 25
+§ 37 44
 
 Zivilstandsamt
 
 Das Zivilstandsamt am Ort des Grundstückes, des Wohnsitzes oder des Heimatortes des bisherigen Eigentümers reicht dem Grundbuchamt und dem Amt für
 Landwirtschaft auf deren Verlangen ein Verzeichnis der nach BGBB kaufs- und
 vorkaufsberechtigten Verwandten ein.
+
 § 38
 
 Grundbuchamt
 
 Das zuständige Grundbuchamt macht Personen, deren Adressen durch die Zivilstandsämter nicht ausfindig gemacht werden können, durch Publikation im
 Amtsblatt unter Androhung des Rechtsverlusts auf die Kaufs- und Vorkaufsrechte nach BGBB aufmerksam.
+
 § 39
 
 Gemeinden
@@ -434,110 +493,159 @@ Gemeinden
 Die Gemeinden können Grundbuchanmerkungen nach Art. 86 BGBB verlangen.
 
 XIII. Landwirtschaftliches Pachtrecht
-§ 40 26
+§ 40 45
 
 Volkswirtschaftsdepartement
 
-Das Volkswirtschaftsdepartement ist zur Einsprache gegen die Zupacht (Art. 33
-des Bundesgesetzes über die landwirtschaftliche Pacht [LPG]27) sowie den
-Pachtzins für Grundstücke (Art. 43 LPG) berechtigt.
-§ 41 28
+Das Volkswirtschaftsdepartement ist zur Einsprache gegen den vereinbarten
+Pachtzins für einzelne Grundstücke (Art. 43 des Bundesgesetzes über die landwirtschaftliche Pacht [LPG] vom 4. Oktober 1985 46) berechtigt.
+
+§ 41 47
 
 Amt für Landwirtschaft
 
 Das Amt für Landwirtschaft
 a) bewilligt verkürzte Pachtdauern (Art. 7 LPG);
 b) bewilligt die parzellenweise Verpachtung (Art. 30 LPG);
-c) entscheidet über Einsprachen gegen die Zupacht (Art. 33 LPG);
+c) …
 d) bewilligt den Pachtzins für landwirtschaftliche Gewerbe (Art. 42 und 44
 LPG);
 e) entscheidet über Einsprachen gegen den Pachtzins für landwirtschaftliche
 Grundstücke (Art. 43 und 44 LPG).
 
+SRSZ 1.1.2015
+
+9
+
+312.111
 XIV. Schlussbestimmungen
 § 42
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung zur Öko-Qualitätsverordnung vom 17. April 2002 (§§ 5 – 7)29
+Die Verordnung zur Öko-Qualitätsverordnung vom 17. April 2002 (§§ 5 – 7) 48
 wird aufgehoben.
-8
-
-312.111
 § 43
 
 Inkrafttreten
 
-Die Verordnung tritt am 1. Januar 2005 in Kraft.30
+Die Verordnung tritt am 1. Januar 2005 in Kraft. 49
 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+
 1
 2
 
 1
 GS 20-593 mit Änderungen vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159), vom 17.
-Juni 2008 (GS 22-22j), vom 20. April 2010 (GS 22-100) und vom 6. Dezember 2011 (GS 2320).
+Juni 2008 (GS 22-22j), vom 20. April 2010 (GS 22-100), vom 6. Dezember 2011 (GS 23-20),
+vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 9.
+September 2014 (GS 24-15).
 2
 SRSZ 312.100.
 3
-Abs. 1 in der Fassung vom 17. Juni 2008.
+Aufgehoben am 9. September 2014.
 4
-Abs. 2 aufgehoben am 17. Juni 2008.
+Aufgehoben am 9. September 2014.
 5
-Aufgehoben am 6. Dezember 2011.
+Abs. 1 Bst. a und Abs. 2 Einleitungssatz in der Fassung vom 9. September 2014.
 6
-Aufgehoben am 6. Dezember 2011.
+Abs. 1 in der Fassung vom 17. Juni 2008.
 7
-Fassung vom 17. Juni 2008.
+Abs. 2 aufgehoben am 17. Juni 2008.
 8
-SR 910.13.
+Aufgehoben am 6. Dezember 2011.
 9
-Fassung vom 17. Juni 2008.
+Aufgehoben am 6. Dezember 2011.
 10
-Fassung vom 11. Dezember 2007.
-11
 Fassung vom 17. Juni 2008.
+11
+Abs. 1 und 2 in der Fassung vom und Abs. 3 neu eingefügt am 9. September 2014.
 12
-Überschrift und Abs. 1 in der Fassung vom 17. Juni 2008.
+SR 910.13.
 13
-SR 910.14.
+Fassung vom 9. September 2014.
 14
 Fassung vom 17. Juni 2008.
 15
-Abs. 2 in der Fassung vom 17. Juni 2008.
+Abs. 2, 3 in der Fassung vom und Abs. 4 neu eingefügt am 9. September 2014.
 16
-Fassung vom 17. Juni 2008.
+Fassung vom 11. Dezember 2007.
 17
-SR 913.1.
+Fassung vom 17. Juni 2008.
 18
-SRSZ 312.310.
+Überschrift und Abs. 1 in der Fassung vom 17. Juni 2008.
 19
-Abs. 5 neu eingefügt am 20. April 2010.
+Fassung vom 9. September 2014.
 20
-SR 913.211.
+Fassung vom 9. September 2014.
 21
-SR 910.1.
+Fassung vom 9. September 2014.
 22
-SR 211.412.11.
+Abs. 1 in der Fassung vom 9. September 2014.
 23
-Überschrift, Einleitung und Bst. f (neu) in der Fassung vom 17. Juni 2008.
+Neu eingefügt am 9. September 2014.
 24
-Aufgehoben am 17. Juni 2008.
+Neu eingefügt am 9. September 2014.
 25
-Fassung vom 17. Juni 2008.
+Neu eingefügt am 9. September 2014.
 26
-Fassung vom 17. Juni 2008.
+Neu eingefügt am 9. September 2014.
 27
-SR 221.213.2.
+Neu eingefügt am 9. September 2014.
 28
-Fassung vom 17. Juni 2008.
+Neu eingefügt am 9. September 2014.
 29
-SRSZ 312.220.
+SR 910.1.
 30
-Abl 2004 1842. Änderungen vom 11. Dezember 2007 sind am 1. Januar 2008 (Abl 2007
-2402), vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339), vom 20. April 2010 am 1. Mai
-2010 (Abl 2010 064) und vom 6. Dezember 2011 am 1. Januar 2012 (Abl 2011 2611) in Kraft
-getreten.
+Neu eingefügt am 9. September 2014.
 
-SRSZ 1.2.2012
+10
 
-9
+312.111
+31
+
+Abs. 2 in der Fassung vom 17. Juni 2008.
+Fassung vom 17. Juni 2008.
+33
+Abs. 2 Einleitungssatz in der Fassung vom 9. September 2014.
+34
+SR 913.1.
+35
+Abs. 2 in der Fassung vom 17. Dezember 2013.
+36
+SRSZ 312.310.
+37
+Abs. 5 neu eingefügt am 20. April 2010.
+38
+SR 913.211.
+39
+Neu eingefügt am 9. September 2014.
+40
+SRSZ 234.110.
+41
+SR 211.412.11.
+42
+Überschrift, Einleitung und Bst. f (neu) in der Fassung vom 17. Juni 2008.
+43
+Aufgehoben am 17. Juni 2008.
+44
+Fassung vom 17. Juni 2008.
+45
+Fassung vom 9. September 2014.
+46
+SR 221.213.2.
+47
+Fassung vom 17. Juni 2008; Bst. c aufgehoben am 9. September 2014.
+48
+SRSZ 312.220.
+49
+Abl 2004 1842; Änderungen vom 11. Dezember 2007 am 1. Januar 2008 (Abl 2007 2402),
+vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339), vom 20. April 2010 am 1. Mai 2010 (Abl
+2010 064), vom 6. Dezember 2011 am 1. Januar 2012 (Abl 2011 2611), vom 17. Dezember
+2013 am 1. Januar 2014 (Abl 2013 2974) und vom 9. September 2014 am 1. Januar 2014
+(Abl 2014 2069) in Kraft getreten.
+32
+
+SRSZ 1.1.2015
+
+11
