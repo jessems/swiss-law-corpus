@@ -4,15 +4,15 @@ sr: "172.220.113.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/535"
 title: "Ordinanza del 12 dicembre 2005 sul personale scientifico del Politecnico federale di Zurigo"
 lang: "it"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/535/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-535-20080801-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/535/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-535-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 172.220.113.11
 Ordinanza
 sul personale scientifico del Politecnico federale di Zurigo
-del 12 dicembre 2005 (Stato 1° agosto 2008)
+del 12 dicembre 2005 (Stato 1° gennaio 2014)
 
 La direzione del Politecnico federale di Zurigo,
 visto l’articolo 3 capoverso 1 dell’ordinanza del 15 marzo 20011 sul personale
@@ -61,7 +61,7 @@ RS 172.220.113
 
 172.220.113.11
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Sezione 2: Assistenti
 Art. 5
@@ -135,9 +135,9 @@ anni al massimo.
 
 2
 
-RS 414.133.1
+[RU 1991 2567. RU 2001 1665 art. 36]. Vedi ora l’O del 1° lug. 2008 (RS 414.133.1).
 
-Personale scientifico del PFZ
+Personale scientifico del PFZ. O
 
 172.220.113.11
 
@@ -191,7 +191,7 @@ server dei documenti interno (autoarchiviazione).3
 Art. 10
 
 Attività scientifica autonoma e perfezionamento
-(art. 15 cpv. 1 legge del 4 ott. 19914 sui PF)
+(art. 15 cpv. 1 L del 4 ott. 199114 sui PF)
 
 1 Gli assistenti di cui all’articolo 5 capoversi 2 a 4 possono svolgere lavori di dotto-
 
@@ -207,7 +207,7 @@ RS 414.110
 
 172.220.113.11
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 2 Concordano con il proprio superiore l’attività scientifica autonoma e il perfezio-
 
@@ -279,7 +279,7 @@ c.
 collaboratori scientifici I: stipendio iniziale individuale commisurato
 all’esperienza utile ai sensi dell’articolo 27 OPers PF e adeguato annualmente in base alla valutazione delle prestazioni.
 
-Personale scientifico del PFZ
+Personale scientifico del PFZ. O
 
 Art. 14
 
@@ -358,7 +358,7 @@ di ricerca.
 172.220.113.11
 Art. 18
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Stipendio
 
@@ -384,35 +384,19 @@ La presente ordinanza entra in vigore il 1o gennaio 2006.
 
 [RU 2002 564]
 
-Collaboratore scientifico e collaboratore Collaboratore scientifico
-scientifico superiore
-superiore
-Responsabile di gruppo scientifico
-Collaboratore scientifico
-superiore
+172.220.113.11
 
-Collaboratore scientifico
-superiore
+Personale scientifico del PFZ. O
 
-7
+Allegato A
+(art. 3 cpv. 1)
 
-6
-7
+Denominazioni delle funzioni
+Ordinanza PFZ-PFL6
 
-Assistente scientifico
-Collaboratore scientifico e collaboratore
-scientifico superiore
-Responsabile di gruppo scientifico
+Griglia delle funzioni del settore dei PF7
 
-Collaboratore scientifico
-
-O del Consiglio dei PF del 13 nov. 2003 sui Politecnici federali di Zurigo e Losanna (RS 414.110.37).
-All. 1 OPers PF
-
-Assistente scientifico I
-Assistente scientifico II
-Collaboratore scientifico I
-Collaboratore scientifico I
+Assistente
 
 Assistente scientifico
 Dottorando
@@ -421,162 +405,267 @@ scientifico superiore
 Assistente in capo I
 Assistente in capo II
 
-Assistente
+1011
+1022
+1023
+1024
+
+06
+08
+09
+10
+
+Collaboratore scientifico
+
+Assistente scientifico
+Collaboratore scientifico e collaboratore
+scientifico superiore
+Responsabile di gruppo scientifico
+
+Assistente scientifico I
+Assistente scientifico II
+Collaboratore scientifico I
+Collaboratore scientifico I
+
+1011
+1022
+1023
+
+06
+08
+09
+09
+
+Collaboratore scientifico e collaboratore Collaboratore scientifico
+scientifico superiore
+superiore
+Responsabile di gruppo scientifico
+Collaboratore scientifico
+superiore
+
+1024
+
+Collaboratore scientifico
+superiore
+
+6
+7
+
+7
 
 Denominazione della funzione PF
 di Zurigo
 
-Griglia delle funzioni del settore dei PF7
-
-Ordinanza PFZ-PFL6
-
-Denominazioni delle funzioni
-
-Personale scientifico del PFZ
-
-1024
-
-1011
-1022
-1023
-
-1011
-1022
-1023
-1024
+O del Consiglio dei PF del 13 nov. 2003 sui Politecnici federali di Zurigo e Losanna (RS 414.110.37).
+All. 1 OPers PF
 
 Codice
-
-1112
-
-1111
 
 Codice come
 superiore
 
-10
-
-10
-
-06
-08
-09
-09
-
-06
-08
-09
-10
+1111
 
 Livello di
 funzione
 
-Allegato A
-(art. 3 cpv. 1)
+10
+1112
+
+10
 
 172.220.113.11
 
-8
+Consiglio federale e Amministrazione federale
 
-Collaboratore scientifico con funzioni
-direttive
-Responsabile di unità scientifica
+Ordinanza PFZ-PFL
 
-Professore titolare
+Griglia delle funzioni del settore dei PF
 
-Senior scientist I
-Senior scientist II
-Senior scientist I
-Senior scientist II
+Denominazione della funzione PF
+di Zurigo
 
-Senior scientist I
-Senior scientist II
-Senior scientist I
-Senior scientist II
-1033
-1034
-
-1033
-1034
-
-1122
-1123
-
-1122
-1123
-
-12
-13
-12
-13
-
-12
-13
-12
-13
-
-Collaboratore scientifico con funzioni
-direttive
-Responsabile di unità scientifica
+Codice
 
 Collaboratore scientifico
 con funzioni direttive
 
+Collaboratore scientifico con funzioni
+direttive
+Responsabile di unità scientifica
+
+Senior scientist I
+Senior scientist II
+Senior scientist I
+Senior scientist II
+
+1033
+1034
+
+Collaboratore scientifico con funzioni
+direttive
+Responsabile di unità scientifica
+
+Senior scientist I
+Senior scientist II
+Senior scientist I
+Senior scientist II
+
+1033
+1034
+
+Professore titolare
+
+8
+
 Codice come
 superiore
 
 Livello di
 funzione
 
-Codice
+1122
+1123
 
-Griglia delle funzioni del settore dei PF
+12
+13
+12
+13
 
-Ordinanza PFZ-PFL
+1122
+1123
 
-Denominazione della funzione PF
-di Zurigo
+12
+13
+12
+13
 
 172.220.113.11
 
-Personale federale
+Personale scientifico del PFZ. O
 
-172.220.113.11
+Allegato B8
+(art. 6 cpv. 2 lett. a e b, 13 lett. a e b)
 
-Personale scientifico del PFZ
+Aliquote salariali 2014
+1. Dottorando e assistente scientifico I
+GO
 
-Allegato B
-(art. 13 lett. a e b)
+1° anno
 
-Aliquote salariali 2006
-Categoria
+2° anno
 
-1o anno
+3° anno
 
-2o anno
+5%
+10 %
+15 %
+20 %
+25 %
+30 %
+35 %
+40 %
+45 %
+50 %
+55 %
+60 %
+65 %
+70 %
+75 %
+80 %
+85 %
+90 %
+95 %
+100 %
 
-3o anno
+3 515
+7 030
+10 545
+14 060
+17 575
+21 090
+24 605
+28 120
+31 635
+35 150
+38 665
+47 040
+47 890
+49 210
+52 725
+56 240
+59 755
+63 270
+66 785
+70 300
 
-Dottorando/Assistente scientifico I
+3 765
+7 530
+11 295
+15 060
+18 825
+22 590
+26 355
+30 120
+33 885
+37 650
+41 415
+48 540
+50 360
+52 710
+56 475
+60 240
+64 005
+67 770
+71 535
+75 300
 
-62 000.–
+4 016
+8 032
+12 048
+16 064
+20 080
+24 096
+28 112
+32 128
+36 144
+40 160
+44 176
+50 040
+52 840
+56 224
+60 240
+64 256
+68 272
+72 288
+76 304
+80 320
 
-66 000.–
+GO = grado d’occupazione
 
-70 000.–
+2. Postdottorando e assistente scientifico II
+GO
 
-Postdottorando/Assistente scientifico II
+1° anno
 
-78 000.–
+2° anno
 
-82 000.–
+3° anno
 
-86 000.–
+100 %
 
-Altri
+85 750
 
-variabile in base alla valutazione delle
-prestazioni/al colloquio di valutazione
+90 050
+
+94 400
+
+GO = grado d’occupazione, occupazione parziale possibile
+
+8
+
+Nuovo testo giusta il n. I dell’O della direzione del PFZ, del 10 dic. 2013, in vigore dal
+1° gen. 2014 (RU 2014 161).
 
 9
 
@@ -584,4 +673,4 @@ prestazioni/al colloquio di valutazione
 
 10
 
-Personale federale
+Consiglio federale e Amministrazione federale
