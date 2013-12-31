@@ -1,19 +1,19 @@
 ---
 jurisdiction: "FR"
 number: "836.13"
-title: "Verordnung über den Beitragsansatz 2013 der Kantonalen Ausgleichskasse für Familienzulagen"
+title: "Verordnung über den Beitragsansatz 2014 der Kantonalen Ausgleichskasse für Familienzulagen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/19021/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/19023/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4420"
 format: "pdf"
 ---
 
 836.13
 Verordnung
-vom 3. Dezember 2012
+vom 9. Dezember 2013
 
-über den Beitragsansatz 2013 der Kantonalen
+über den Beitragsansatz 2014 der Kantonalen
 Ausgleichskasse für Familienzulagen
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 26. September 1990 über die Familienzulagen;
@@ -31,9 +31,9 @@ beschliesst:
 Art. 1
 Der Ansatz für den Beitrag der natürlichen oder juristischen Personen, die
 der Kantonalen Ausgleichskasse für Familienzulagen angeschlossen sind,
-beträgt für das Jahr 2013 0,60 % der Löhne in der Landwirtschaft und
+beträgt für das Jahr 2014 0,60 % der Löhne in der Landwirtschaft und
 2,35 % der Löhne in den übrigen Wirtschaftszweigen.
 Art. 2
-Diese Verordnung tritt am 1. Januar 2013 in Kraft.
+Diese Verordnung tritt am 1. Januar 2014 in Kraft.
 
 1
