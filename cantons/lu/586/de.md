@@ -3,220 +3,166 @@ jurisdiction: "LU"
 number: "586"
 title: "Verordnung zum Archivgesetz"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/52215/de"
+version: "2014-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/586/versions/2533/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9838"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 586
-Verordnung
-zum Archivgesetz (Archivverordnung)
-vom 9. Dezember 2003* (Stand 1. August 2008)
+586
+
+Verordnung<br>zum Archivgesetz
+
+(Archivverordnung)
+
+vom 09.12.2003 (Stand 01.01.2014)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf § 20 Absätze 1 und 2 des Archivgesetzes vom 16. Juni 20031,
+
+gestützt auf § 20 Absätze 1 und 2 des Archivgesetzes vom 16. Juni 2003[^1],
+
 auf Antrag des Justiz- und Sicherheitsdepartementes,
+
 beschliesst:
 
-I. Begriffe und Geltungsbereich
-§1
-1
-Öffentliche Organe im Sinn dieser Verordnung sind
-a. die Dienststellen, einschliesslich die Staatskanzlei (für die eigenen Unterlagen und
-die Unterlagen des Kantonsrates 2 und des Regierungsrates) und die Departementssekretariate (für die eigenen Unterlagen und die Unterlagen des Departementes),
-b. Personen und Organisationen, die gestützt auf die Rechtsordnung kantonale Aufgaben erfüllen.
-2
+# 1 Allgemeine Bestimmungen \*
 
-Teil II dieser Verordnung findet nur auf die öffentlichen Organe im Sinn dieser Verordnung Anwendung. Für die Gerichte und die von ihnen beaufsichtigten Behörden gilt
-er nicht.
+###### § 1 Begriffe und Geltungsbereich \*
 
-* G 2003 393
-1
-G 2003 275 (SRL Nr. 585)
-2
-Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
+<sup>1</sup> Öffentliche Organe im Sinn dieser Verordnung sind
 
-2
+- a. die Dienststellen, einschliesslich die Staatskanzlei (für die eigenen Unterlagen und die Unterlagen des Kantonsrates[^2] und des Regierungsrates) und die Departementssekretariate (für die eigenen Unterlagen und die Unterlagen des Departementes),
+- b. Personen und Organisationen, die gestützt auf die Rechtsordnung kantonale Aufgaben erfüllen.
 
-Nr. 586
+<sup>2</sup> Abschnitt 2 dieser Verordnung findet nur auf die öffentlichen Organe im Sinn dieser Verordnung Anwendung. Für die Gerichte und die von ihnen beaufsichtigten Behörden gilt er nicht.
 
-II. Sicherung der Unterlagen
-§2
+###### § 1a \* Zuständigkeiten
 
-Ordnungssystem
-Die öffentlichen Organe erstellen ein Ordnungssystem (Registraturplan, Aktenplan,
-Strukturplan usw.), welches ihre Aufgabenbereiche abbildet und nach welchem sie ihre
-Unterlagen ordnen.
-1
+<sup>1</sup> Das Staatsarchiv nimmt die ihm durch das Archivgesetz vom 16. Juni 2003[^3] und durch die vorliegende Archivverordnung übertragenen Aufgaben als Abteilung der Dienststelle Gemeinden, Handelsregister und Staatsarchiv wahr.
 
-2
+<sup>2</sup> Es erhebt die im Gebührentarif und in der Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^4] festgelegten Gebühren.
 
-Das Ordnungssystem bildet die Grundlage für die Archivierung der Unterlagen beim
-Staatsarchiv.
-3
+# 2 Sicherung der Unterlagen
 
-Das Staatsarchiv ist über das geltende Ordnungssystem und allfällige Änderungen zu
-informieren und bei der Planung elektronischer Datenverarbeitungssysteme und Geschäftskontrollen frühzeitig beizuziehen.
+###### § 2 Ordnungssystem
 
-4
+<sup>1</sup> Die öffentlichen Organe erstellen ein Ordnungssystem (Registraturplan, Aktenplan, Strukturplan usw.), welches ihre Aufgabenbereiche abbildet und nach welchem sie ihre Unterlagen ordnen.
 
-Jedes öffentliche Organ bezeichnet eine für das Ordnungssystem und die Ablage verantwortliche Person.
+<sup>2</sup> Das Ordnungssystem bildet die Grundlage für die Archivierung der Unterlagen beim Staatsarchiv.
 
-§3
+<sup>3</sup> Das Staatsarchiv ist über das geltende Ordnungssystem und allfällige Änderungen zu informieren und bei der Planung elektronischer Datenverarbeitungssysteme und Geschäftskontrollen frühzeitig beizuziehen.
 
-Aktenführung
-Die öffentlichen Organe sorgen für eine ordnungsgemässe Aktenführung und eine systematische Ablage.
+<sup>4</sup> Jedes öffentliche Organ bezeichnet eine für das Ordnungssystem und die Ablage verantwortliche Person.
 
-1
+###### § 3 Aktenführung
 
-2
+<sup>1</sup> Die öffentlichen Organe sorgen für eine ordnungsgemässe Aktenführung und eine systematische Ablage.
 
-Die Unterlagen sind regelmässig und vollständig in die Ablage überzuführen.
+<sup>2</sup> Die Unterlagen sind regelmässig und vollständig in die Ablage überzuführen.
 
-§4
+###### § 4 Aufbewahrung
 
-Aufbewahrung
-Die öffentlichen Organe bewahren ihre Unterlagen sachgerecht und sicher auf und bewahren sie vor Missbrauch, Beschädigung und Verlust.
+<sup>1</sup> Die öffentlichen Organe bewahren ihre Unterlagen sachgerecht und sicher auf und bewahren sie vor Missbrauch, Beschädigung und Verlust.
 
-1
+<sup>2</sup> Sie sind für die Unterlagen bis zur Ablieferung an das Staatsarchiv verantwortlich im Sinn des Datenschutzgesetzes vom 2. Juli 1990[^5].
 
-2
+###### § 5 Anbietepflicht
 
-Sie sind für die Unterlagen bis zur Ablieferung an das Staatsarchiv verantwortlich im
-Sinn des Datenschutzgesetzes vom 2. Juli 19903.
+<sup>1</sup> Die öffentlichen Organe bieten ihre Unterlagen nach Ablauf der Aufbewahrungsfrist dem Staatsarchiv zur Übernahme an.
 
-§5
+<sup>2</sup> Gelten keine Aufbewahrungsfristen und keine schriftlichen Abmachungen mit dem Staatsarchiv, bieten die öffentlichen Organe diesem ihre Unterlagen nach 10 Jahren Aufbewahrung an.
 
-Anbietepflicht
-Die öffentlichen Organe bieten ihre Unterlagen nach Ablauf der Aufbewahrungsfrist
-dem Staatsarchiv zur Übernahme an.
-1
+<sup>3</sup> Nach Ablauf von 50 Jahren kann das Staatsarchiv von den öffentlichen Organen die Ablieferung von unbeschränkt aufzubewahrenden Unterlagen verlangen.
 
-2
+<sup>4</sup> Bei Auflösung eines öffentlichen Organs sind dessen Unterlagen in Absprache mit dem Rechtsnachfolger dem Staatsarchiv anzubieten.
 
-Gelten keine Aufbewahrungsfristen und keine schriftlichen Abmachungen mit dem
-Staatsarchiv, bieten die öffentlichen Organe diesem ihre Unterlagen nach 10 Jahren
-Aufbewahrung an.
-3
+###### § 6 Ablieferung
 
-Nach Ablauf von 50 Jahren kann das Staatsarchiv von den öffentlichen Organen die
-Ablieferung von unbeschränkt aufzubewahrenden Unterlagen verlangen.
-4
+<sup>1</sup> Für die Ablieferung sind die Unterlagen so vorzubereiten, dass sie im Hinblick auf ihre Archivwürdigkeit bewertet und archiviert werden können.
 
-Bei Auflösung eines öffentlichen Organs sind dessen Unterlagen in Absprache mit dem
-Rechtsnachfolger dem Staatsarchiv anzubieten.
-3
+<sup>2</sup> Das Ablieferungsverzeichnis enthält mindestens Angaben über
 
-SRL Nr. 38
+- a. den Umfang einer Ablieferung (Anzahl Bände, Schachteln usw.),
+- b. den Inhalt der Lieferung,
+- c. den Zeitraum, den die Unterlagen abdecken (Datum der ältesten und der jüngsten Aufzeichnung).
 
-Nr. 586
+###### § 7 Vernichtung
 
-3
+<sup>1</sup> Lehnt das Staatsarchiv die Übernahme von Unterlagen ab, sind diese unter Einhaltung der Grundsätze des Datenschutzes zu vernichten.
 
-§6
+# 3 Benutzung des Archivgutes
 
-Ablieferung
-Für die Ablieferung sind die Unterlagen so vorzubereiten, dass sie im Hinblick auf ihre
-Archivwürdigkeit bewertet und archiviert werden können.
-1
+###### § 8 Grundsätze
 
-2
+<sup>1</sup> Das Archivgut ist grundsätzlich im Staatsarchiv zu benutzen.
 
-Das Ablieferungsverzeichnis enthält mindestens Angaben über
-a. den Umfang einer Ablieferung (Anzahl Bände, Schachteln usw.),
-b. den Inhalt der Lieferung,
-c. den Zeitraum, den die Unterlagen abdecken (Datum der ältesten und der jüngsten
-Aufzeichnung).
+<sup>2</sup> Das Staatsarchiv kann anstelle von Originalen Kopien zur Verfügung stellen, wenn es zum Schutz des Archivguts notwendig ist.
 
-§7
+<sup>3</sup> Es kann Archivgut an die abliefernden Organe oder zu Ausstellungszwecken ausleihen.
 
-Vernichtung
-Lehnt das Staatsarchiv die Übernahme von Unterlagen ab, sind diese unter Einhaltung
-der Grundsätze des Datenschutzes zu vernichten.
+###### § 9 Einsichtnahme allgemein
 
-III. Benutzung des Archivgutes
-§8
-1
+<sup>1</sup> Archivgut kann unter Angabe der Personalien eingesehen werden.
 
-Grundsätze
-Das Archivgut ist grundsätzlich im Staatsarchiv zu benutzen.
+<sup>2</sup> Soweit das Archivgut nach Personendaten erschlossen ist, wird einer Person oder einer Personengesellschaft auf Antrag Auskunft über sie betreffende Daten erteilt.
 
-2
+###### § 10 Einsichtnahme vor Ablauf der Schutzfristen
 
-Das Staatsarchiv kann anstelle von Originalen Kopien zur Verfügung stellen, wenn es
-zum Schutz des Archivguts notwendig ist.
-3
+<sup>1</sup> Gesuche um Einsichtnahme vor Ablauf der Schutzfristen sind beim Staatsarchiv schriftlich einzureichen. Sie müssen die Personalien der Gesuchstellenden und den Benutzungszweck einschliesslich der Veröffentlichungsabsichten enthalten.
 
-Es kann Archivgut an die abliefernden Organe oder zu Ausstellungszwecken ausleihen.
+<sup>2</sup> Das Staatsarchiv entscheidet über solche Gesuche schriftlich. Es kann die Einsichtnahme unter Auflagen und Bedingungen bewilligen, insbesondere kann es die Herstellung von Reproduktionen untersagen oder einschränken und die Anonymisierung von Daten verlangen.
 
-§9
-1
+###### § 11 Handbibliothek
 
-Einsichtnahme allgemein
-Archivgut kann unter Angabe der Personalien eingesehen werden.
+<sup>1</sup> Das Staatsarchiv führt eine Handbibliothek als Hilfsmittel für die Erschliessung und die Benutzung des Archivs.
 
-2
+###### § 12 Belegexemplar
 
-Soweit das Archivgut nach Personendaten erschlossen ist, wird einer Person oder einer
-Personengesellschaft auf Antrag Auskunft über sie betreffende Daten erteilt.
+<sup>1</sup> Wer ein Werk veröffentlicht, das in wesentlichen Teilen auf der Benutzung von Archivgut des Staatsarchivs beruht, hat diesem ein Belegexemplar abzuliefern.
 
-§ 10
+###### § 13 Benutzungsordnung
 
-Einsichtnahme vor Ablauf der Schutzfristen
-Gesuche um Einsichtnahme vor Ablauf der Schutzfristen sind beim Staatsarchiv
-schriftlich einzureichen. Sie müssen die Personalien der Gesuchstellenden und den Benutzungszweck einschliesslich der Veröffentlichungsabsichten enthalten.
-1
+<sup>1</sup> Das Staatsarchiv erlässt eine Ordnung über die Benutzung seiner Räume, Archivalien und Einrichtungen.
 
-2
+<sup>2</sup> Es kann Personen, die in schwerwiegender Weise gegen die Benutzungsvorschriften verstossen, wegweisen und ihnen den Zugang zum Staatsarchiv verweigern.
 
-Das Staatsarchiv entscheidet über solche Gesuche schriftlich. Es kann die Einsichtnahme unter Auflagen und Bedingungen bewilligen, insbesondere kann es die Herstellung von Reproduktionen untersagen oder einschränken und die Anonymisierung von
-Daten verlangen.
+# 4 Schlussbestimmungen
 
-4
+###### § 14 Aufhebung von Erlassen
 
-Nr. 586
+<sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-§ 11
+- a. Reglement für das Staatsarchiv des Kantons Luzern vom 24. Mai 1976[^6],
+- b. Verordnung über die Verwaltung des Schriftgutes und seine Ablieferung an das Staatsarchiv vom 18. Oktober 1988[^7].
 
-Handbibliothek
-Das Staatsarchiv führt eine Handbibliothek als Hilfsmittel für die Erschliessung und die
-Benutzung des Archivs.
+###### § 15 Inkrafttreten
 
-§ 12
-Belegexemplar
-Wer ein Werk veröffentlicht, das in wesentlichen Teilen auf der Benutzung von Archivgut des Staatsarchivs beruht, hat diesem ein Belegexemplar abzuliefern.
-§ 13
+<sup>1</sup> Die Verordnung tritt am 1. Januar 2004 in Kraft. Sie ist zu veröffentlichen.
 
-Benutzungsordnung
-Das Staatsarchiv erlässt eine Ordnung über die Benutzung seiner Räume, Archivalien
-und Einrichtungen.
-1
+G 2003 393
 
-2
+# Änderungstabelle - nach Paragraf
 
-Es kann Personen, die in schwerwiegender Weise gegen die Benutzungsvorschriften
-verstossen, wegweisen und ihnen den Zugang zum Staatsarchiv verweigern.
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 09.12.2003 | 01.01.2004 | Erstfassung | G 2003 393 |
+| Titel 1 | 25.06.2013 | 01.01.2014 | geändert | G 2013 286 |
+| § 1 | 25.06.2013 | 01.01.2014 | Titel geändert | G 2013 286 |
+| § 1a | 25.06.2013 | 01.01.2014 | eingefügt | G 2013 286 |
 
-IV. Schlussbestimmungen
-§ 14
-Aufhebung von Erlassen
-Folgende Erlasse werden aufgehoben:
-a. Reglement für das Staatsarchiv des Kantons Luzern vom 24. Mai 1976 4,
-b. Verordnung über die Verwaltung des Schriftgutes und seine Ablieferung an das
-Staatsarchiv vom 18. Oktober 19885.
-§ 15
+# Änderungstabelle - nach Beschlussdatum
 
-Inkrafttreten
-Die Verordnung tritt am 1. Januar 2004 in Kraft. Sie ist zu veröffentlichen.
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 09.12.2003 | 01.01.2004 | Erlass | Erstfassung | G 2003 393 |
+| 25.06.2013 | 01.01.2014 | Titel 1 | geändert | G 2013 286 |
+| 25.06.2013 | 01.01.2014 | § 1 | Titel geändert | G 2013 286 |
+| 25.06.2013 | 01.01.2014 | § 1a | eingefügt | G 2013 286 |
 
-Luzern, 9. Dezember 2003
-Im Namen des Regierungsrates
-Der Schultheiss: Markus Dürr
-Der Staatsschreiber: Viktor Baumeler
-
-4
-5
-
-G 1976 75 (SRL Nr. 585)
-G 1988 201 (SRL Nr. 586)
+[^1]: G 2003 275 (SRL Nr. 585)
+[^2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
+[^3]: SRL Nr. 585
+[^4]: SRL Nr. 681
+[^5]: SRL Nr. 38
+[^6]: G 1976 75 (SRL Nr. 585)
+[^7]: G 1988 201 (SRL Nr. 586)
