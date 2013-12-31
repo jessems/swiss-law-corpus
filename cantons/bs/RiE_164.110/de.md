@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 164.110"
 title: "Reglement über das Gehalt der Mitarbeiterinnen und Mitarbeiter der Gemeinde Riehen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/21539/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/21541/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4914"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ RiE 164.110
 
 Reglement über das Gehalt der Mitarbeiterinnen und
 Mitarbeiter der Gemeinde Riehen (Lohnreglement)
-Vom 9. Dezember 2008 (Stand 1. Januar 2009)
+Vom 9. Dezember 2008 (Stand 1. Januar 2014)
 Der Gemeinderat Riehen,
 gestützt auf die Lohnordnung vom 24. September 2008 1),
 erlässt folgendes Reglement:
@@ -34,7 +34,8 @@ Funktionen, Funktionsgruppen oder Stellen besondere Bestimmungen gelten.
 
 Privatrechtliche Arbeitsverhältnisse
 
-Die Gemeindeverwalterin oder der Gemeindeverwalter erlässt gemeinsam mit der Leitung Personelles für die Festlegung des Lohns
+Die Gemeindeverwalterin oder der Gemeindeverwalter erlässt
+gemeinsam mit der Leitung Personelles für die Festlegung des Lohns
 bei privatrechtlichen Arbeitsverhältnissen Richtlinien und regelt die
 Lohnansätze nach einheitlichen Gesichtspunkten.
 2
@@ -53,7 +54,8 @@ ihren Entscheid in Absprache mit der Anstellungsinstanz.
 2
 Zuständig für die Lohnfestsetzung bei internem Stellenwechsel und
 veränderten Anforderungen an eine Stelle gemäss den §§ 12 und 13
-Abs. 2 der Lohnordnung ist die Gemeindeverwalterin oder der Gemeindeverwalter in Absprache mit der Leitung Personelles.
+Abs. 2 der Lohnordnung ist die Gemeindeverwalterin oder der
+Gemeindeverwalter in Absprache mit der Leitung Personelles.
 1
 
 1)
@@ -72,8 +74,9 @@ Modellumschreibungen
 Die Modellumschreibungen beschreiben in abstrakter Formulierung
 pro Funktionskette die verschiedenen Anforderungsniveaus.
 2
-Zuständig für die Erstellung der Modellumschreibungen ist die Gemeindeverwalterin oder der Gemeindeverwalter gemeinsam mit der
-Leitung Personelles.
+Zuständig für die Erstellung der Modellumschreibungen ist die
+Gemeindeverwalterin oder der Gemeindeverwalter gemeinsam mit
+der Leitung Personelles.
 1
 
 § 5.
@@ -82,8 +85,8 @@ Nutzbare Erfahrung
 
 Bei Neueintritt oder internem Stellenwechsel werden folgende Faktoren für die Berechnung der nutzbaren Erfahrung berücksichtigt:
 a)
-die Anforderungen der betreffenden Stelle, einschliesslich
-der für die Funktion verlangten Ausbildung;
+die Anforderungen der betreffenden Stelle, einschliesslich der
+für die Funktion verlangten Ausbildung;
 b)
 die bisherigen beruflichen und ausserberuflichen Tätigkeiten,
 soweit die dadurch erworbenen Erfahrungen dazu beitragen,
@@ -95,7 +98,8 @@ In Teilzeitstellen erworbene nutzbare berufliche Erfahrungen werden entsprechend
 Ausserberuflich oder nebenberuflich erworbene nutzbare Erfahrungen werden mit in Betracht gezogen und gegebenenfalls angemessen
 angerechnet.
 4
-Die Gemeindeverwalterin oder der Gemeindeverwalter regelt gemeinsam mit der Leitung Personelles in einer Richtlinie die Modalitäten der Anrechnung von nutzbarer Erfahrung.
+Die Gemeindeverwalterin oder der Gemeindeverwalter regelt
+gemeinsam mit der Leitung Personelles in einer Richtlinie die Modalitäten der Anrechnung von nutzbarer Erfahrung.
 1
 
 § 6.
@@ -105,7 +109,8 @@ Leistungsbeurteilung
 Die individuelle Leistungsbeurteilung erfolgt jährlich im Rahmen
 des Mitarbeiterförderungssystems durch die direkten Vorgesetzten.
 2
-Bei der Leistungsbeurteilung werden die Ziel- und Aufgabenerfüllung, das Arbeitsverhalten und der persönliche Leistungsbeitrag sowie die nicht beeinflussbaren Rahmenbedingungen berücksichtigt.
+Bei der Leistungsbeurteilung werden die Ziel- und Aufgabenerfüllung, das Arbeitsverhalten und der persönliche Leistungsbeitrag sowie
+die nicht beeinflussbaren Rahmenbedingungen berücksichtigt.
 3
 Grundlagen für die Beurteilung bilden die Kompetenzkriterien aus
 der Funktionsbewertung gemäss § 4 Abs. 3 der Lohnordnung.
@@ -150,13 +155,16 @@ Bestätigung der bisherigen Leistung: Verbleib auf der aktuellen Lohnkurve und A
 b)
 Höhere durchschnittliche Beurteilung als aktuelle Lohnkurve: Anstieg um 1 Lohnkurve und 1 Erfahrungsstufe.
 c)
-Tiefere durchschnittliche Beurteilung als aktuelle Lohnkurve: Gewährung des frankenmässigen Besitzstands.
+Tiefere durchschnittliche Beurteilung als aktuelle Lohnkurve:
+Gewährung des frankenmässigen Besitzstands.
 3
 Der frankenmässige Besitzstand gemäss Abs. 2 Bst. c) dauert an, bis
-die Positionierung auf der nächst tieferen Lohnkurve auf Beginn eines nachfolgenden Kalenderjahres erreicht ist. Die weitere Lohnentwicklung richtet sich wiederum nach der Leistungsbeurteilung gemäss
-Abs. 2. Ist die Positionierung auf der nächst tieferen Lohnkurve nach
-zwei Jahren mit frankenmässigem Besitzstand noch nicht erreicht, ist
-die neuerliche Leistungsbeurteilung für die Bestätigung des Besitzstandes oder aber den Wiederanstieg auf die ursprüngliche Lohnkurve massgeblich.
+die Positionierung auf der nächst tieferen Lohnkurve auf Beginn eines
+nachfolgenden Kalenderjahres erreicht ist. Die weitere Lohnentwicklung richtet sich wiederum nach der Leistungsbeurteilung gemäss Abs.
+2. Ist die Positionierung auf der nächst tieferen Lohnkurve nach zwei
+Jahren mit frankenmässigem Besitzstand noch nicht erreicht, ist die
+neuerliche Leistungsbeurteilung für die Bestätigung des Besitzstandes
+oder aber den Wiederanstieg auf die ursprüngliche Lohnkurve massgeblich.
 4
 Unabhängig von dieser Lohnentwicklung wird der Teuerungsausgleich nach Massgabe von § 29 Lohnordnung ausgerichtet.
 5
@@ -170,8 +178,7 @@ zweijährige Beurteilungsphase erst mit dem folgenden Kalenderjahr.
 Festlegung des individuellen Gehalts
 
 Die Anstellungsinstanz prüft das Ergebnis der Leistungsbeurteilung
-gemäss § 8 Abs. 2 nach und legt das neue individuelle Gehalt per
-1. Januar des Folgejahres fest.
+gemäss § 8 Abs. 2 nach und legt das neue individuelle Gehalt per 1. Januar des Folgejahres fest.
 2
 Sind Mitarbeiterinnen oder Mitarbeiter mit dem neuen individuellen
 Gehalt nicht einverstanden, können sie von der Anstellungsinstanz
@@ -191,15 +198,24 @@ Findet ein Neueintritt oder ein Stellenwechsel bis spätestens am
 3
 
 RiE 164.110
-§ 11.
+§ 10a. 2)
 
 Riehen: Einwohnergemeinde
+
+Lange Abwesenheit
+
+Ist eine Mitarbeiterin oder ein Mitarbeiter während eines Kalenderjahres mehr als sechs Monate abwesend, so wird das laufende Kalenderjahr für die zweijährige Beurteilungsphase gemäss § 8 nicht berücksichtigt und es erfolgt kein Zuwachs der Erfahrungsstufe im folgenden Kalenderjahr.
+2
+Davon ausgenommen sind Mitarbeiterinnen oder Mitarbeiter, welche während mehr als sechs Monate nur teilweise arbeitsfähig sind.
+1
+
+§ 11.
 
 Überprüfung und Anpassung des tieferen Einstiegslohns
 
 Wurde der Einstiegslohn gemäss § 11 Abs. 3 Lohnordnung auf einer
-tieferen Lohnkurve festgelegt, weil die Qualifikationen den Anforderungen der Stelle nicht vollständig entsprachen, wird die Mitarbeiterin oder der Mitarbeiter in die mittlere Lohnkurve (C) des entsprechenden Anforderungsniveaus eingereiht, sobald die notwendigen
-Qualifikationen nachträglich erfüllt sind.
+tieferen Lohnkurve festgelegt, weil die Qualifikationen den Anforderungen der Stelle nicht vollständig entsprachen, wird die Mitarbeiterin
+oder der Mitarbeiter in die mittlere Lohnkurve (C) des entsprechenden Anforderungsniveaus eingereiht, sobald die notwendigen Qualifikationen nachträglich erfüllt sind.
 2
 Erfolgte eine tiefere Einstufung, weil die Leistungsfähigkeit der Mitarbeiterin oder des Mitarbeiters nicht klar eingeschätzt werden konnte, wird aufgrund der ersten jährlichen Leistungsbeurteilung seit dem
 Stellenantritt oder dem Funktionswechsel eine Neubeurteilung vorgenommen.
@@ -217,12 +233,21 @@ Massnahmen vereinbart.
 
 Überprüfung des Lohnsystems
 
-Der Gemeinderat überprüft periodisch das Lohnsystem. Dabei werden der interne Quervergleich der Funktionen, der Marktvergleich
-sowie vergleichbare Stellen in der kantonalen Verwaltung berücksichtigt.
+Der Gemeinderat überprüft periodisch das Lohnsystem. Dabei werden der interne Quervergleich der Funktionen, der Marktvergleich sowie vergleichbare Stellen in der kantonalen Verwaltung berücksichtigt.
 1
 
+2)
+
+4
+
+§ 10a eingefügt durch GB vom 17. 12. 2013 (wirksam seit 1. 1. 2014).
+
+Lohnreglement
+
+RiE 164.110
+
 III. Lohnnebenleistungen
-III. 1. Vergütungen 2)
+III. 1. Vergütungen 3)
 § 13.
 
 Vergütung für ausserordentliche Einsätze
@@ -237,24 +262,14 @@ Allfällige Zuschläge für die während des Einsatzes erbrachten
 Arbeitsleistungen richten sich nach § 15 der Lohnordnung.
 1
 
-2)
-
-4
-
-Redaktionelle, softwarebedingte Einfügung von Gliederungszahlen und
--buchstaben.
-
-Lohnreglement
-
-RiE 164.110
-
 III. 2. Prämien
 III. 2. 1. Spontane Anerkennungsprämie
 § 14.
 
 Form
 
-Die spontane Anerkennungsprämie wird in Form von Naturalleistungen, insbesondere Gutscheine, Gegenstände oder Dienstleistungen bis zum Wert von CHF 300, oder als freier Tag ausgerichtet.
+Die spontane Anerkennungsprämie wird in Form von Naturalleistungen, insbesondere Gutscheine, Gegenstände oder Dienstleistungen
+bis zum Wert von CHF 300, oder als freier Tag ausgerichtet.
 1
 
 § 15.
@@ -265,7 +280,8 @@ Die Anstellungsinstanz richtet spontane Anerkennungsprämien auf
 Antrag der Vorgesetzten oder bei Projektarbeiten auf Antrag der
 Projektleitung aus.
 2
-Sofern der Gemeinderat Anstellungsinstanz ist, entscheidet die Gemeindepräsidentin oder der Gemeindepräsident.
+Sofern der Gemeinderat Anstellungsinstanz ist, entscheidet die
+Gemeindepräsidentin oder der Gemeindepräsident.
 3
 Die Gemeindeverwalterin oder der Gemeindeverwalter ist zuständig
 für die Ausrichtung einer Anerkennungsprämie für betriebliche Verbesserungsvorschläge.
@@ -280,19 +296,30 @@ Für die Berechnung der geleisteten Dienstjahre wird die gesamte bei
 der Gemeinde Riehen absolvierte Dienstzeit, einschliesslich einer allfälligen Ausbildungszeit berücksichtigt.
 2
 Unbezahlter Urlaub von mehr als zwei Monaten wird bei der Berechnung der effektiven Dienstjahre in Abzug gebracht.
-3
+1
+
+3)
+
+Redaktionelle, softwarebedingte Einfügung von Gliederungszahlen und
+-buchstaben.
+
+5
+
+RiE 164.110
+
+Riehen: Einwohnergemeinde
+
 Die Regelungen zur anrechenbaren Dienstzeit gelten auch für Teilzeitbeschäftigte.
 4
 Der Gemeinderat kann in begründeten Fällen bei einem anderen
 Arbeitgeber geleistete Dienstzeit mit anrechnen.
-1
+3
 
 § 17.
 
 Höhe der Treueprämie
 
-Bei Arbeitsverhältnissen mit variierendem Beschäftigungsgrad bemisst sich die Höhe der Treueprämie nach dem durchschnittlichen
-Beschäftigungsgrad in den letzten fünf Jahren vor Fälligkeit des Anspruchs.
+Bei Arbeitsverhältnissen mit variierendem Beschäftigungsgrad bemisst sich die Höhe der Treueprämie nach dem durchschnittlichen Beschäftigungsgrad in den letzten fünf Jahren vor Fälligkeit des Anspruchs.
 1
 
 § 18.
@@ -306,16 +333,9 @@ b)
 einem halben Monatslohn: 2 Ferienwochen;
 c)
 einem Monatslohn: 4 Ferienwochen;
-1
-
-5
-
-RiE 164.110
-
-Riehen: Einwohnergemeinde
-
 d)
 zwei Monatslöhnen: 8 Ferienwochen.
+2
 Es kann auch nur ein Teil der Treueprämie in Form von bezahlten
 Ferientagen bezogen werden. Die Umwandlung in bezahlte Ferientage erfolgt nur in vollen Ferienwochen.
 3
@@ -325,7 +345,7 @@ entsprechend zu kürzen.
 Die Ferientage sollen innerhalb von maximal zwei Jahren bezogen
 werden. Aus betrieblichen Gründen kann ein späterer Bezug von der
 Anstellungsinstanz bewilligt werden.
-2
+1
 
 § 19.
 
@@ -349,6 +369,12 @@ Sozialversicherungsbeiträge
 
 Von der Treueprämie wird der Anteil der Sozialversicherungsbeiträge der Mitarbeiterinnen und Mitarbeiter abgezogen.
 1
+
+6
+
+Lohnreglement
+
+RiE 164.110
 
 III. 3. Zulagen
 III. 3. 1. Zulage für Stellvertretungen oder Übernahme
@@ -375,19 +401,13 @@ jeweilige Zulage fest.
 Der als Zulage festgelegte Betrag wird gegebenenfalls nach Massgabe von § 29 Lohnordnung der Teuerung angepasst.
 1
 
-6
-
-Lohnreglement
-
 § 23.
-
-RiE 164.110
 
 Kürzung der Stellvertretungszulage
 
-Wird eine Stellvertretung durch eine oder mehrere Personen nur
-teilweise ausgeübt, so wird die nach § 22 ermittelte Zulage der einzelnen Anspruchsberechtigten entsprechend dem fehlenden Anteil an
-der Stellvertretung gekürzt.
+Wird eine Stellvertretung durch eine oder mehrere Personen nur teilweise ausgeübt, so wird die nach § 22 ermittelte Zulage der einzelnen
+Anspruchsberechtigten entsprechend dem fehlenden Anteil an der
+Stellvertretung gekürzt.
 1
 
 III. 3. 2. Persönliche Zulage
@@ -403,6 +423,12 @@ nicht überschreiten.
 3
 Der als Zulage festgelegte Betrag wird gegebenenfalls nach Massgabe von § 29 Lohnordnung der Teuerung angepasst.
 1
+
+7
+
+RiE 164.110
+
+Riehen: Einwohnergemeinde
 
 IV. Familien- und Unterhaltszulagen
 IV. 1. Familienzulage
@@ -428,14 +454,7 @@ a)
 die Voraussetzungen für eine Verwandtenunterstützung gemäss Art. 328 ZGB erfüllt sind, und
 b)
 die unterstützte Person im gleichen Haushalt wie die Mitarbeiterin oder der Mitarbeiter lebt.
-1
-
-7
-
-RiE 164.110
-
-Riehen: Einwohnergemeinde
-
+3
 Zu den verwandten Personen zählen Eltern und Grosseltern sowie
 ein erwachsenes Kind, für welches kein Anspruch mehr auf eine Ausbildungszulage besteht.
 4
@@ -443,7 +462,7 @@ Der Anspruch auf eine Unterhaltszulage gemäss den Abs. 1 und 2
 entsteht in jedem Fall nur, wenn ein Lohnanspruch besteht und ein
 Jahreseinkommen von mehr als einer minimalen halben AHV-Rente
 erreicht wird.
-3
+1
 
 § 27.
 
@@ -457,12 +476,20 @@ aber mit der Ausrichtung der Invalidenrente.
 3
 In den Fällen gemäss § 26 Abs. 2 erlischt der Anspruch auf eine Unterhaltszulage mit dem Wegfall der Unterstützungspflicht.
 4
-Der Anspruch auf eine Unterhaltszulage fällt dahin, wenn und solange der Arbeitsverdienst oder der Einkommensersatz des Kindes
-bzw. der unterstützten verwandten Person den im Anhang aufgeführten Betrag übersteigt.
-5
+Der Anspruch auf eine Unterhaltszulage fällt dahin, wenn und solange der Arbeitsverdienst oder der Einkommensersatz des Kindes bzw.
+der unterstützten verwandten Person den im Anhang aufgeführten
+Betrag übersteigt.
+1
+
+8
+
+Lohnreglement
+
+RiE 164.110
+
 In jedem Fall erlischt der Anspruch auf eine Unterhaltszulage mit
 dem Wegfall des Lohnanspruchs.
-1
+5
 
 § 28.
 Die Unterhaltszulage wird jeweils noch für den ganzen Monat, in
@@ -494,19 +521,12 @@ Werden für den gleichen Sachverhalt bereits von Dritten Unterhaltszulagen oder 
 den Anspruch auf eine Unterhaltszulage angerechnet.
 1
 
-8
-
-Lohnreglement
-
 § 31.
-
-RiE 164.110
 
 Anspruchskonkurrenz
 
 Sind mehrere Personen nach diesem Reglement oder aufgrund einer
-anderweitigen Vorschrift für das gleiche Kind oder die gleiche verwandte Person anspruchsberechtigt, entsteht nur ein Anspruch auf
-gesamthaft höchstens eine volle Unterhaltszulage.
+anderweitigen Vorschrift für das gleiche Kind oder die gleiche verwandte Person anspruchsberechtigt, entsteht nur ein Anspruch auf gesamthaft höchstens eine volle Unterhaltszulage.
 2
 Die Anspruchskonkurrenz richtet sich, ausser in den Fällen von
 Abs. 3, nach den für die Familienzulagen geltenden Bestimmungen.
@@ -527,7 +547,12 @@ Der Mitarbeiterin oder dem Mitarbeiter wird die Differenz bis
 höchstens zu dem Betrag, den sie oder er im Falle einer Erstanspruchsberechtigung erhalten hätte, vergütet.
 1
 
+9
+
+RiE 164.110
 § 33.
+
+Riehen: Einwohnergemeinde
 
 Höhe der Unterhaltszulagen
 
@@ -539,7 +564,8 @@ Die Ansätze der Unterhaltszulage sind entsprechend der Anzahl
 Kinder oder unterstützten verwandten Personen abgestuft.
 3
 Ab einem 50%-Pensum der Anspruchsberechtigten wird eine ganze
-Unterhaltszulage ausgerichtet. Bei Alleinerziehenden liegt die Grenze für eine ganze Zulage bei einem Beschäftigungsgrad von 25%.
+Unterhaltszulage ausgerichtet. Bei Alleinerziehenden liegt die Grenze
+für eine ganze Zulage bei einem Beschäftigungsgrad von 25%.
 4
 Bei den übrigen Mitarbeiterinnen und Mitarbeitern mit einem kleineren Pensum als 50% entspricht die Höhe der Unterhaltszulage dem
 effektiven Beschäftigungsgrad. Vorbehalten bleibt § 26 Abs. 4 dieses
@@ -563,12 +589,7 @@ erhaltenen Betrag zurückzuerstatten.
 In Härtefällen kann auf die Rückforderung verzichtet werden.
 1
 
-9
-
-RiE 164.110
 § 36.
-
-Riehen: Einwohnergemeinde
 
 Verjährung
 
@@ -585,8 +606,7 @@ V. Weitere Bestimmungen
 
 Lohnauszahlungen
 
-Der Lohn des Personals wird monatlich, in der Regel auf den 25.
-ausgerichtet.
+Der Lohn des Personals wird monatlich, in der Regel auf den 25. ausgerichtet.
 2
 Der 13. Monatslohn wird mit dem Novemberlohn ausbezahlt.
 3
@@ -596,7 +616,13 @@ temporis ausgerichtet.
 Vorbehalten bleiben individuelle Auszahlungsmodalitäten bei Mitarbeiterinnen und Mitarbeitern, die im Stundenlohn angestellt sind.
 1
 
+10
+
+Lohnreglement
+
 § 38.
+
+RiE 164.110
 
 Ausführungsrichtlinien
 
@@ -631,19 +657,12 @@ Der Gemeinderat konstituiert gemäss § 33 Lohnordnung den Beirat
 in Lohnsachen.
 2
 Die Personalverbände delegieren je eine Delegierte oder einen Delegierten sowie eine Stellvertretung für den Beirat.
-1
-
-10
-
-Lohnreglement
-
-RiE 164.110
-
+3
 Der Gemeinderat ernennt seinerseits als Vertretung der Arbeitgeberin zwei Delegierte sowie zwei Stellvertretungen für den Beirat. Mitglieder des Gemeinderats können nicht Einsitz nehmen.
 4
 Der Gemeinderat ernennt in Absprache mit den Personalverbänden
 eine neutrale Leitung sowie deren Stellvertretung.
-3
+1
 
 § 41.
 
@@ -668,18 +687,25 @@ den Beirat in Lohnsachen zur Entscheidvorbereitung bei.
 Der Gemeinderat ist nicht an die Anträge des Beirats gebunden.
 3
 Bei einfachen Sachverhalten und offensichtlich aussichtslosen Rekursen kann der Gemeinderat Entscheidungen ohne Beizug des Beirats fällen. Er teilt dem Beirat seine Entscheidungen mit.
-4
+1
+
+11
+
+RiE 164.110
+
+Riehen: Einwohnergemeinde
+
 Der Gemeinderat stellt die an ihn gerichteten Rekurse oder Einsprachen mit Ausnahme der in Abs. 3 genannten Fälle unverzüglich dem
 Beirat zur Stellungnahme und Antragstellung zu.
-1
+4
 
 § 43.
 
 Fallbearbeitung durch den Beirat
 
 Für die Beratung eines Rekurses oder einer Einsprache ordnet die
-Präsidentin oder der Präsident jeweils eine paritätische Besetzung
-von je zwei Mitgliedern des Beirats an.
+Präsidentin oder der Präsident jeweils eine paritätische Besetzung von
+je zwei Mitgliedern des Beirats an.
 2
 Handelt es sich um einen Rekurs oder eine Einsprache, welche den
 Schulbereich betrifft, so wird die oder der Delegierte der Freiwilligen
@@ -701,12 +727,7 @@ Verfahren
 Die Präsidentin oder der Präsident trifft die für einen regulären Verfahrensablauf notwendigen Anordnungen und Entscheidungen.
 1
 
-11
-
-RiE 164.110
 § 45.
-
-Riehen: Einwohnergemeinde
 
 Mündliche Anhörung
 
@@ -735,25 +756,32 @@ Die Akteneinsicht der rekurrierenden oder einsprechenden Mitarbeiterinnen und Mi
 
 Entschädigung
 
-Die Mitglieder des Beirats in Lohnsachen werden wie Mitglieder
-von gemeinderätlichen Kommissionen entschädigt.
-2
+Die Mitglieder des Beirats in Lohnsachen werden wie Mitglieder von
+gemeinderätlichen Kommissionen entschädigt.
+1
+
+12
+
+Lohnreglement
+
+RiE 164.110
+
 Die Sekretärin oder der Sekretär wird nach Aufwand entschädigt.
 Die Entschädigung richtet sich nach den Ansätzen der Lohnordnung.
-1
+2
 
 § 48.
 
 Datenschutz
 
 Die Mitglieder des Beirats in Lohnsachen wahren den Datenschutz.
-2
 Sie übergeben im Zeitpunkt der Beendigung des Amts alle Dokumente und Akten, die sie im Zusammenhang mit ihrem Amt erhalten
 haben, dem Sekretariat.
 3
 Nach Beendigung des Amts sind sie weiterhin zur Verschwiegenheit
 verpflichtet.
 1
+2
 
 VII. Übergangs- und Schlussbestimmungen
 VII. 1. Übergangsregelung
@@ -766,18 +794,13 @@ ist die Leitung Personelles. Sie trifft ihren Entscheid in Absprache mit
 der Anstellungsinstanz.
 1
 
-12
-
-Lohnreglement
-
 § 50.
-
-RiE 164.110
 
 Anrechnung der nutzbaren Erfahrung
 
 Bei der Überführung der bestehenden Arbeitsverhältnisse wird für
-die Zuordnung zur passenden Erfahrungsstufe die nutzbare berufliche und ausserberufliche Erfahrung berücksichtigt.
+die Zuordnung zur passenden Erfahrungsstufe die nutzbare berufliche
+und ausserberufliche Erfahrung berücksichtigt.
 2
 Die bis zum 31. Dezember 2008 in der aktuellen Funktion erworbenen Erfahrungsjahre werden unabhängig vom Pensum als berufliche
 Erfahrungsjahre berücksichtigt.
@@ -785,15 +808,22 @@ Erfahrungsjahre berücksichtigt.
 Weitere berufliche Erfahrungen vor dem Eintritt in die aktuelle
 Funktion werden berücksichtigt, wenn sie für die jetzige Funktion
 nutzbar sind. Dabei kann berufliche Erfahrung frühestens ab Abschluss der für die betreffende Funktion verlangten Ausbildung in
-Betracht kommen. Teilzeitlich erbrachte Tätigkeiten als Gemeindeangestellte werden unabhängig vom Pensum berücksichtigt, teilzeitlich erbrachte Tätigkeiten bei anderen Arbeitgebern entsprechend ihrem zeitlichen Anteil.
+Betracht kommen. Teilzeitlich erbrachte Tätigkeiten als Gemeindeangestellte werden unabhängig vom Pensum berücksichtigt, teilzeitlich
+erbrachte Tätigkeiten bei anderen Arbeitgebern entsprechend ihrem
+zeitlichen Anteil.
 4
 Werden ausserberufliche oder nebenberufliche Tätigkeiten als nutzbare Erfahrungen geltend gemacht, so können diese analog zu § 5
 Abs. 3 hiervor angemessen angerechnet werden.
 5
-Das konkrete Vorgehen und die Berechnung der nutzbaren Erfahrung werden in der gemäss § 5 Abs. 4 zu erlassenden Richtlinie gere gelt.
+Das konkrete Vorgehen und die Berechnung der nutzbaren Erfahrung werden in der gemäss § 5 Abs. 4 zu erlassenden Richtlinie geregelt.
 1
 
+13
+
+RiE 164.110
 § 51.
+
+Riehen: Einwohnergemeinde
 
 Erste lohnwirksame Leistungsbeurteilung
 
@@ -818,26 +848,20 @@ Bei Mitarbeiterinnen und Mitarbeitern, deren Gehalt erst ab dem
 Treueprämie und Besitzstand Jubiläumsgeschenk
 
 Mitarbeiterinnen und Mitarbeiter, welche am 1. Januar 2009 zwischen 15 und 19 Dienstjahre bei der Gemeinde geleistet haben, erhalten beim Erreichen des 20. Dienstjahres neben der Treueprämie gemäss § 18 der Lohnordnung den ihnen noch zustehenden Anteil des
-altrechtlichen Jubiläumsgeschenks, welcher einem halben Monatslohn entspricht.
+altrechtlichen Jubiläumsgeschenks, welcher einem halben Monatslohn
+entspricht.
 2
 Mitarbeiterinnen und Mitarbeiter, welche am 1. Januar 2009 zwischen 10 und 14 Dienstjahre bei der Gemeinde geleistet haben, erhalten
 a)
 beim Erreichen des 15. Dienstjahres die Treueprämie gemäss
 § 18 der Lohnordnung und
-1
-
-13
-
-RiE 164.110
-
-Riehen: Einwohnergemeinde
-
 b)
-
 beim Erreichen des 20. Dienstjahres neben der Treueprämie
 den ihnen noch zustehenden Anteil des altrechtlichen Jubiläumsgeschenks, welcher einem Viertel des Monatslohns entspricht.
 3
 Mitarbeiterinnen und Mitarbeiter, welche am 1. Januar 2009 zwischen 26 und 34 Dienstjahre bei der Gemeinde geleistet haben, erhalten beim Erreichen des 30. und 35. Dienstjahres neben der Treueprämie gemäss § 18 der Lohnordnung den ihnen noch zustehenden Anteil des altrechtlichen Jubiläumsgeschenks, welcher je einem Monatslohn entspricht.
+1
+
 § 54.
 
 Reduktion der erhöhten Sollarbeitszeit
@@ -848,7 +872,13 @@ wöchentliche Sollarbeitszeit gilt, gilt ab 1. Juli 2009 die ordentliche
 wöchentliche Sollarbeitszeit gemäss § 16 des Personalreglements.
 1
 
+14
+
+Lohnreglement
+
 § 55.
+
+RiE 164.110
 
 Altrechtliche Haushaltzulagen
 
@@ -857,11 +887,11 @@ Abs. 2 Lohnordnung bei der Überführung der betreffenden Arbeitsverhältnisse i
 von CHF 194 pro Monat wird dem Überführungslohn als fester Betrag (nicht indexiert) zugeschlagen.
 1
 
-VII. 2. Änderungen anderer Erlasse 3)
+VII. 2. Änderungen anderer Erlasse 4)
 § 56.
-Das Personalreglement vom 16. Juli 2002 4) wird wie folgt geändert:
+Das Personalreglement vom 16. Juli 2002 5) wird wie folgt geändert:
 Das Reglement des Kindergartenwesens der Gemeinde Riehen
-(Kindergartenreglement) vom 25. Juni 2002 5) wird wie folgt geändert:
+(Kindergartenreglement) vom 25. Juni 2002 6) wird wie folgt geändert:
 1
 2
 
@@ -876,24 +906,8 @@ die Beamten und Angestellten der Gemeinde Riehen vom 9.
 August 1994.
 b)
 Reglement betreffend Zulagen für spezielle Erschwernisse
-und Belastungen für alle Mitarbeiter vom 12. Dezember
-1989.
-
-Die Änderungen anderer Erlasse werden hier nicht abgedruckt.
-RiE 162.110.
-5)
-RiE 412.210.
-3)
-4)
-
-14
-
-Lohnreglement
-
+und Belastungen für alle Mitarbeiter vom 12. Dezember 1989.
 c)
-
-RiE 164.110
-
 Reglement betreffend Entschädigung der Stellvertretung bei
 Abwesenheit von Beamten und Angestellten vom 9. August
 1994.
@@ -902,6 +916,13 @@ VII. 4. Publikation und Wirksamkeit
 § 58.
 Dieses Reglement wird publiziert; es wird am 1. Januar 2009 wirksam.
 1
+
+Die Änderungen anderer Erlasse werden hier nicht abgedruckt.
+RiE 162.110.
+6)
+RiE 412.210.
+4)
+5)
 
 15
 
