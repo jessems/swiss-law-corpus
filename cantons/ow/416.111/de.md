@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "416.111"
 title: "Ausführungsbestimmungen über die Berufsbildung und die Weiterbildung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/66296/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/66297/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12871"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 416.111
 Ausführungsbestimmungen
 über die Berufsbildung und die Weiterbildung
-vom 27. März 2007 (Stand 1. Januar 2013)
+vom 27. März 2007 (Stand 1. Januar 2014)
 Der Regierungsrat des Kantons Obwalden,
 in Ausführung des Bundesgesetzes über die
 (Berufsbildungsgesetz, BBG) vom 13. Dezember 20021),
@@ -218,22 +218,67 @@ Ausbildungsverhältnisse pro Lehrbetrieb in einem Lehrberuf;
 416.111
 h.
 
-i.
-k.
-
 entscheidet über die Befreiung von Lernenden und über die
 Gewährung von Erleichterungen beim Qualifikationsverfahren und
 dem entsprechenden Berufsfachschulunterricht;
+i.
 entscheidet über den Besuch von Freikursen und Stützkursen bei
 Uneinigkeit zwischen den Beteiligten;
-entscheidet über die fachkundige individuelle Begleitung in der
-zweijährigen Grundbildung mit Attest.
-
+k. * entscheidet über die fachkundige individuelle Begleitung in der
+zweijährigen Grundbildung mit Attest;
+l. * sorgt für ein angemessenes Case Management gemäss Art. 9a
+dieser Ausführungsbestimmungen.
 2
 
 Die Anbieter der Bildung in beruflicher Praxis haben dem Amt für
 Berufsbildung die erforderlichen Auskünfte zu erteilen und den Besuch
 der Lernorte zu gewähren.
+Art. 9a *
+
+Case Management Berufsbildung Obwalden (CMBB OW)
+
+1
+
+Das Amt für Berufsbildung kann im Rahmen von Case Management
+Berufsbildung Obwalden Jugendlichen mit einer Mehrfachproblematik
+eine Begleitung und Unterstützung anbieten (Hilfe zur Selbsthilfe), mit
+dem Ziel eine berufliche Grundbildung erfolgreich abzuschliessen.
+2
+
+Case Management Berufsbildung Obwalden beginnt frühestens mit der
+Standortbestimmung im 8. Schuljahr und endet spätestens mit Erreichen
+des 20. Altersjahres.
+3
+
+Das Amt für Berufsbildung erstellt ein Vorgehenskonzept, das vom
+Bildungsund
+Kulturdepartement
+zu
+genehmigen
+ist.
+Das
+Vorgehenskonzept enthält Aussagen insbesondere:
+a.
+zu den beteiligten Personen wie CM-Leiterin beziehungsweise CMLeiter, CM-Manager und CM-Begleitpersonen, ihren Aufgaben und
+Kompetenzen;
+b.
+zu den einzelnen Verfahrensschritten;
+c.
+zum Qualitätsmanagement;
+d.
+zur Öffentlichkeitsarbeit;
+e.
+zur allfälligen Zusammenarbeit mit andern Kantonen;
+f.
+zu den Kosten.
+4
+
+Case Management Berufsbildung Obwalden ist in der Regel für die
+Beteiligten kostenlos.
+
+4
+
+416.111
 Art. 10
 
 Bildungsbewilligung
@@ -276,10 +321,6 @@ Führungsfunktion in einem entsprechenden Betrieb nachweist.
 Das Amt für Berufsbildung kann zur Abklärung der gesetzlichen
 Anforderungen für die Bildungsbewilligung Fachberater beiziehen. Diese
 werden analog der Prüfungsexperten entschädigt.
-
-4
-
-416.111
 Art. 11
 
 Überschreitung der bewilligten Höchstzahl
@@ -303,6 +344,10 @@ Kursen für Berufsbildnerinnen und Berufsbildner.
 
 Die Berufsbildnerinnen und Berufsbildner haben die Kurse gemäss den
 Vorgaben des Bundes zu besuchen.
+
+5
+
+416.111
 3
 
 Das Amt für Berufsbildung kann vollständig oder teilweise vom Besuch
@@ -358,10 +403,6 @@ Durchführung
 überbetrieblicher Kurse durch die Organisationen der Arbeitswelt mittels
 Beratung, Beiträgen und Förderung der Zusammenarbeit beim
 Kursangebot.
-
-5
-
-416.111
 2
 
 Beiträge werden ausgerichtet, wenn die Angebote den Vorschriften und
@@ -376,15 +417,18 @@ ausserkantonaler Kurse. Es kann bei fehlenden Trägerschaften in
 Zusammenarbeit mit Anbietern der Bildung in beruflicher Praxis selbst
 Kurse anbieten.
 4
+5
 
 Im Übrigen gelten die Bestimmungen über die Aufsicht sinngemäss.
-
-5
 
 Bei Mängeln ergreift das Amt für Berufsbildung die notwendigen
 Massnahmen. Es kann im Bedarfsfall die Durchführung überbetrieblicher
 Kurse anderen Organisationen der Arbeitswelt, Berufsfachschulen oder
 Dritten übertragen.
+
+6
+
+416.111
 2.3. Schulische Bildungsangebote
 Art. 16
 
@@ -411,18 +455,15 @@ Interkantonale Fachkurse
 Das Amt für Berufsbildung nimmt die Aufsicht über die interkantonalen
 Fachkurse wahr, die im Kanton durchgeführt werden.
 Art. 18
-1
 
 Schulort
+
+1
 
 Das Amt für Berufsbildung bestimmt die Schulorte für die einzelnen
 Berufe; vorbehalten bleiben Schulorte interkantonaler Fachkurse und
 ausserkantonaler Schulorte, die durch interkantonale Absprachen
 festgelegt werden.
-
-6
-
-416.111
 Art. 19
 
 Schulbesuch
@@ -455,6 +496,9 @@ Berufsbildung bei. *
 
 In schwerwiegenden Fällen kann das Rektorat den Widerruf der
 Genehmigung des Lehrvertrags beim Amt für Berufsbildung beantragen.
+7
+
+416.111
 Art. 21
 
 Disziplin und Massnahmen
@@ -465,9 +509,10 @@ Das Rektorat und die Lehrpersonen benachrichtigen spätestens bei
 wiederholten disziplinarischen Verstössen den Lehrbetrieb sowie die
 Erziehungsberechtigten minderjähriger Lernender. *
 Art. 22
-1
 
 Dispensation
+
+1
 
 Die Bewilligung von Dispensationsgesuchen
 Einverständnis des Lehrbetriebs.
@@ -489,10 +534,6 @@ Weiterbildungszentrums richten sich sinngemäss nach Art. 127 BiG.
 
 Das Rektorat des Berufs- und Weiterbildungszentrums ist insbesondere
 zur Zusammenarbeit mit dem Rektorat der Kantonsschule verpflichtet. *
-
-7
-
-416.111
 2.4. Qualifikationsverfahren
 Art. 24
 
@@ -519,15 +560,18 @@ Das Amt für Berufsbildung kann Organisationen der Arbeitswelt mittels
 Leistungsauftrag die Durchführung der Qualifikationsverfahren in einem
 oder mehreren Berufen übertragen.
 Art. 26
+1
 
 Organisation und Durchführung
-
-1
 
 Das Amt für Berufsbildung überwacht den Vollzug der gesetzlichen
 Bestimmungen sowie die Einhaltung der Anordnungen und Weisungen.
 Es vertritt den Kanton im Zusammenhang mit Qualifikationsverfahren
 gegenüber dem Bund und anderen Kantonen.
+
+8
+
+416.111
 2
 
 Das Amt für Berufsbildung:
@@ -544,17 +588,14 @@ e.
 stellt das eidgenössische Berufsattest und das eidgenössische
 Fähigkeitszeugnis sowie allfällige kantonale Ausweise aus.
 Art. 27
-1
 
 Benutzung der Infrastruktur
+
+1
 
 Bei Bedarf sind die verfügbaren Räume und Einrichtungen von
 überbetrieblichen Kursen und Berufsfachschulen gegen entsprechende
 Abgeltung auch für Qualifikationsverfahren zur Verfügung zu stellen.
-
-8
-
-416.111
 Art. 28
 
 Verhinderung
@@ -592,6 +633,10 @@ b.
 diese Kompetenzen durch die zuständige Stelle (Betrieb, Schule,
 Organisation der Arbeitswelt) institutionell überprüft und anerkannt
 worden sind (Fremdevaluation).
+
+9
+
+416.111
 Art. 30
 
 Nachholbildung
@@ -618,9 +663,6 @@ Anerkennung und Controlling
 Bildungsgänge an einer höheren Fachschule bedürfen einer
 eidgenössischen Anerkennung. Entsprechende Gesuche sind gemäss
 den Vorgaben des Bundes dem Amt für Berufsbildung einzureichen.
-9
-
-416.111
 2
 
 Das Amt für Berufsbildung
@@ -662,6 +704,10 @@ Rahmen der verfügbaren Mittel.
 
 Die Fachstelle für Weiterbildung vertritt den Kanton in regionalen und
 eidgenössischen Gremien zu Themen der Weiterbildung.
+
+10
+
+416.111
 Art. 34
 
 Anbieter
@@ -671,11 +717,12 @@ Anbieter
 Weiterbildungsangebote können von Berufsfachschulen,
 Fachschulen oder von Dritten angeboten werden.
 Art. 35
-1
 
 höheren
 
 Förderungs- und Beitragskriterien
+
+1
 
 Von besonderem öffentlichen Interesse gemäss Art. 115 Abs. 2 BiG sind
 Angebote und Massnahmen, die zur Integration des Individuums in die
@@ -689,10 +736,6 @@ gesellschaftlichen Zusammenhalt und Wandel betreffen;
 c.
 zur Unterstützung von Personen, welche von tief greifenden
 wirtschaftlichen oder technologischen Veränderungen betroffen sind.
-
-10
-
-416.111
 2
 
 In der Regel werden Beiträge ausgerichtet, wenn folgende Kriterien
@@ -728,6 +771,10 @@ Angebot
 
 Zur Berufs- und Weiterbildungsberatung gehören der Beratungsdienst
 und das Bildungsinformationszentrum (BIZ) in Sarnen.
+
+11
+
+416.111
 Art. 38
 
 Aufgaben
@@ -757,10 +804,6 @@ Förderung des Berufswahlprozesses innerhalb der Sekundarstufe I.
 Die Berufs- und Weiterbildungsberatung erhebt Daten über die
 Anschlusslösungen der Schülerinnen und Schüler am Ende der
 obligatorischen Schulzeit.
-
-11
-
-416.111
 Art. 39
 
 Zusammenarbeit
@@ -800,13 +843,15 @@ Aufwendige Testverfahren werden zum Selbstkostenpreis in Rechnung
 gestellt.
 6. Private Bildungsanbieter
 Art. 41
+1
 
 Begriff
 
-1
-
 Private Bildungsanbieter sind Institutionen im Bereich der Berufsbildung
 und der Weiterbildung mit einer privaten Trägerschaft.
+12
+
+416.111
 Art. 42
 
 Übertragung an Dritte
@@ -816,7 +861,6 @@ Art. 42
 Der Regierungsrat kann Aufgaben
 Weiterbildung an Dritte übertragen.
 Art. 43
-1
 
 der
 
@@ -828,13 +872,11 @@ der
 
 Anerkennung
 
+1
+
 Abschlüsse privater Bildungsanbieter können anerkannt werden, wenn
 diese die gesetzlichen Vorgaben erfüllen und über ein anerkanntes
 Qualitätslabel verfügen.
-
-12
-
-416.111
 Art. 44
 
 Aufsicht
@@ -881,7 +923,11 @@ Der Kanton trägt, nach Abzug der Beiträge Dritter, die Kosten für:
 a.
 die Vorbereitung auf die berufliche Grundbildung, sofern die
 Brückenangebote vom Kanton geführt werden;
+13
+
+416.111
 b.
+
 den Berufsfachschul- und Berufsmaturitätsunterricht an kantonalen
 Schulen;
 c.
@@ -905,22 +951,24 @@ Vollzeitschulen oder kantonalen Lehrwerkstätten;
 e.
 die höhere Berufsbildung an kantonalen Berufsfachschulen sowie an
 kantonalen höheren Fachschulen;
-
-13
-
-416.111
-f.
+f. * die Bildung von Berufsbildungsverantwortlichen, namentlich
+Prüfungsexpertinnen und Prüfungsexperten (Art. 47 BBG);
+g. * das
+Case
+Management
+gemäss
+Art.
+9a
+dieser
+Ausführungsbestimmungen.
 2
 
-die Bildung von Berufsbildungsverantwortlichen, namentlich
-Prüfungsexpertinnen und Prüfungsexperten (Art. 47 BBG).
 Die Finanzierung kann in Form von Pauschalen erfolgen.
 
 Art. 47
+1
 
 Kantonsbeiträge
-
-1
 
 Der Kanton leistet Beiträge gemäss den Bundesvorgaben und den
 interkantonalen Vereinbarungen und Empfehlungen an:
@@ -954,29 +1002,32 @@ obligatorische Kurse für Berufsbildnerinnen und Berufsbildner bis zu
 g.
 Projekte gemäss Art. 3 dieser Ausführungsbestimmungen. Die
 Beiträge an Dritte decken höchstens 60 Prozent der Kosten;
+
+14
+
+416.111
 h.
+
 private Bildungsinstitutionen in der Grundbildung, für die der Bund
 eine Pauschale pro Studierende entrichtet, mit höchstens
 Fr. 4 000.– pro Studierenden. Die kantonalen Aufwendungen
 müssen abgegolten sein.
+
 2
 
 Die Kantonsbeiträge können in Form von Pauschalen ausgerichtet
 werden.
 Art. 48
-1
 
 Investitionsbeiträge
+
+1
 
 Für Investitionen in Gebäude und Mobiliar von Organisationen der
 Arbeitswelt und privaten Anbieterinnen und Anbietern, welche im Auftrag
 des Kantons Leistungen in der beruflichen Grundbildung und der höheren
 Berufsbildung erbringen, leistet der Kanton Investitionsbeiträge. Diese
 decken höchstens 50 Prozent der Kosten.
-
-14
-
-416.111
 2
 
 Gesuche um Investitionsbeiträge sind beim Amt für Berufsbildung nach
@@ -1011,6 +1062,10 @@ Beitragsverfügung und -verfahren
 Das Bildungs- und Kulturdepartement verfügt die Höhe der Beiträge und
 legt die Auflagen fest. Die Gesuchstellenden gewähren ihm Einblick in die
 Rechnungsführung.
+
+15
+
+416.111
 8. Übergangs- und Schlussbestimmungen
 Art. 51
 
@@ -1034,20 +1089,12 @@ a.
 die Vollziehungsverordnung zur Bundesgesetzgebung über die
 Berufsbildung (Berufsbildungsverordnung) vom 8. September
 19956);
-6
-
-OGS 1995, 92, OGS 1999, 90, OGS 1999, 119, OGS 2001, 83, OGS 2006, 55
-15
-
-416.111
 b.
-c.
-
 die Verordnung über die Berufsbildung des Landwirts und der
 Bäuerin vom 30. Juni 19787);
+c.
 die Verordnung über die hauswirtschaftliche Weiterbildung vom 13.
 November 19878).
-
 2
 
 Es werden aufgehoben:
@@ -1080,6 +1127,7 @@ Inkrafttreten
 
 Diese Ausführungsbestimmungen treten am 1. April 2007 in Kraft.
 
+6
 7
 8
 9
@@ -1089,6 +1137,7 @@ Diese Ausführungsbestimmungen treten am 1. April 2007 in Kraft.
 
 16
 
+OGS 1995, 92, OGS 1999, 90, OGS 1999, 119, OGS 2001, 83, OGS 2006, 55
 OGS 1978, 42, OGS 1993, 87, OGS 1999, 90, OGS 2001, 6
 OGS 1989, 40, OGS 1995, 92
 OGS 2006, 55
@@ -1113,7 +1162,9 @@ November 2008, in Kraft seit 1. Januar 2009 (OGS 2008, 100),
 (OGS 2011, 35),
 - die AB zur V betreffend die Einführung des Kindes- und
 Erwachsenenschutzrechts vom 26. Juni 2012, in Kraft seit 1. Januar 2013
-(OGS 2012, 48)
+(OGS 2012, 48),
+- Nachtrag vom 26. März 2013, in Kraft seit 1. Januar 2014 (OGS 2013,
+22)
 
 17
 
@@ -1138,6 +1189,10 @@ Fundstelle
 20.06.2011
 26.06.2012
 26.06.2012
+26.03.2013
+26.03.2013
+26.03.2013
+26.03.2013
 
 01.04.2007
 01.08.2008
@@ -1147,15 +1202,10 @@ Fundstelle
 01.08.2011
 01.01.2013
 01.01.2013
-
-Erlass
-Art. 49 Abs. 1
-Art. 23 Abs. 2
-Art. 49 Abs. 2
-Art. 30 Abs. 3
-Art. 23 Abs. 2
-Art. 20 Abs. 1
-Art. 21 Abs. 1
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
 
 Erstfassung
 geändert
@@ -1164,6 +1214,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
 geändert
 
 OGS 2007, 15
@@ -1174,6 +1228,34 @@ OGS 2009, 25
 OGS 2011, 35
 OGS 2012, 48
 OGS 2012, 48
+OGS 2013, 22
+OGS 2013, 22
+OGS 2013, 22
+OGS 2013, 22
+
+26.03.2013
+
+01.01.2014
+
+Erlass
+Art. 49 Abs. 1
+Art. 23 Abs. 2
+Art. 49 Abs. 2
+Art. 30 Abs. 3
+Art. 23 Abs. 2
+Art. 20 Abs. 1
+Art. 21 Abs. 1
+Art. 9 Abs. 1, k.
+Art. 9 Abs. 1, l.
+Art. 9a
+Art. 46 Abs. 1,
+f.
+Art. 46 Abs. 1,
+g.
+
+eingefügt
+
+OGS 2013, 22
 
 18
 
@@ -1191,34 +1273,47 @@ Inkrafttreten
 Fundstelle
 
 Erlass
+Art. 9 Abs. 1, k.
+Art. 9 Abs. 1, l.
+Art. 9a
 Art. 20 Abs. 1
 Art. 21 Abs. 1
 Art. 23 Abs. 2
 Art. 23 Abs. 2
 Art. 30 Abs. 3
+Art. 46 Abs. 1,
+f.
+Art. 46 Abs. 1,
+g.
 Art. 49 Abs. 1
 Art. 49 Abs. 2
 
 27.03.2007
+26.03.2013
+26.03.2013
+26.03.2013
 26.06.2012
 26.06.2012
 25.11.2008
 20.06.2011
 12.05.2009
-19.08.2008
-17.03.2009
+26.03.2013
 
 01.04.2007
+01.01.2014
+01.01.2014
+01.01.2014
 01.01.2013
 01.01.2013
 01.01.2009
 01.08.2011
 01.08.2009
-01.08.2008
-01.01.2010
+01.01.2014
 
 Erstfassung
 geändert
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -1227,11 +1322,33 @@ geändert
 geändert
 
 OGS 2007, 15
+OGS 2013, 22
+OGS 2013, 22
+OGS 2013, 22
 OGS 2012, 48
 OGS 2012, 48
 OGS 2008, 100
 OGS 2011, 35
 OGS 2009, 25
+OGS 2013, 22
+
+26.03.2013
+
+01.01.2014
+
+eingefügt
+
+OGS 2013, 22
+
+19.08.2008
+17.03.2009
+
+01.08.2008
+01.01.2010
+
+geändert
+geändert
+
 OGS 2008, 64
 OGS 2009, 16
 
