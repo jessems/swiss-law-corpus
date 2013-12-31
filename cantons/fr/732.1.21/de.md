@@ -1,20 +1,20 @@
 ---
 jurisdiction: "FR"
 number: "732.1.21"
-title: "Verordnung über den Ansatz der Prämien und der Zuschlagsprämien der Gebäudeversicherung für 2013"
+title: "Verordnung über den Ansatz der Prämien und der Zuschlagsprämien der Gebäudeversicherung für 2014"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/22612/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/22614/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5157"
 format: "pdf"
 ---
 
 732.1.21
 Verordnung
-vom 20. November 2012
+vom 3. Dezember 2013
 
 über den Ansatz der Prämien und der Zuschlagsprämien
-der Gebäudeversicherung für 2013
+der Gebäudeversicherung für 2014
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 45 ff. des Gesetzes vom 6. Mai 1965 über die
 Versicherung der Gebäude gegen Brand und andere Schäden;
@@ -35,12 +35,12 @@ Artikel 47 bestimmt, dass die Eigentümer von Gebäuden mit Spezialrisiken
 eine Zuschlagsprämie sowie einen Beitrag entrichten müssen. Das
 Verzeichnis dieser Risiken und die entsprechenden Zuschlagsprämien
 wurden 1971 mit Beschluss des Staatsrates festgelegt.
-Für 2013 ist keine Erhöhung der Prämienansätze vorgesehen. Die
-Prämienansätze und die Beiträge für 2013 bleiben gegenüber 2012
+Für 2014 ist keine Erhöhung der Prämienansätze vorgesehen. Die
+Prämienansätze und die Beiträge für 2014 bleiben gegenüber 2013
 unverändert:
-2012
-
 2013
+
+2014
 
 a) für die Gebäude der Klasse 1 (unbrennbar)
 
@@ -65,7 +65,7 @@ c) für die Gebäude der Klasse 3 (brennbar)
 732.1.21
 Der Verwaltungsrat der KGV beantragt zudem, die Ansätze der
 Zuschlagsprämien, die im Staatsratsbeschluss vom 19. Oktober 1971
-festgelegt sind, für 2013 beizubehalten und die Prämie und den Beitrag auf
+festgelegt sind, für 2014 beizubehalten und die Prämie und den Beitrag auf
 mindestens 10 Franken festzusetzen, mit denen die Prämie, der Beitrag für
 die Verhütung, die Verwaltungskosten der Police und der Eidgenössische
 Stempel gedeckt werden.
@@ -74,7 +74,7 @@ Auf Antrag der Sicherheits- und Justizdirektion,
 beschliesst:
 Art. 1
 Die Prämienansätze der Versicherung der Gebäude gegen Brand und andere
-Schäden und der Beitrag für die Verhütung werden für das Jahr 2013 wie
+Schäden und der Beitrag für die Verhütung werden für das Jahr 2014 wie
 folgt festgesetzt:
 a) für die Gebäude der Klasse 1 (unbrennbar)
 
@@ -98,8 +98,8 @@ sie decken ebenfalls die Verwaltungskosten der Police und den
 Eidgenössischen Stempel.
 Art. 4
 Die Prämien und Zuschlagsprämien sowie die Beiträge werden vom 1.
-Januar bis zum 31. März 2013 erhoben.
+Januar bis zum 31. März 2014 erhoben.
 Art. 5
-Diese Verordnung tritt am 1. Januar 2013 in Kraft.
+Diese Verordnung tritt am 1. Januar 2014 in Kraft.
 
 2
