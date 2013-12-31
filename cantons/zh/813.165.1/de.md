@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.165.1"
 title: "Vollzugsverordnung zur Taxordnung des Kantonsspitals Winterthur KSW"
 lang: "de"
-version: "2013-01-01"
-source: "https://zh.odat.ch/cc/813.165.1-080.html"
+version: "2014-01-01"
+source: "https://zh.odat.ch/cc/813.165.1-084.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23578"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -66,12 +66,13 @@ Weitere Leistungen gemäss § 17 der Taxordnung KSW werden wie folgt verrechnet:
 | a.<sup>[^2]</sup> Übernachtung mit Bettenbenützung im Patientenzimmer (ohne Mahlzeit) | Fr. 25 pro Nacht |
 | b. Übernachtung eines Begleitkindes (Säugling) mit Betreuung durch Mutter | Fr. 20 pro Nacht |
 | c. Übernachtung eines Begleitkindes mit Betreuung/Pflege | Fr. 85 pro Nacht oder Fr. 270 pro Tag |
-| d.<sup>[^2]</sup> Familienzimmer garni: – Erwachsene | Fr. 150 pro Person und Tag |
-| e.<sup>[^2]</sup> Familienzimmer Halbpension: – Erwachsene | Fr. 170 pro Person und Tag |
-| f.<sup>[^2]</sup> Familienzimmer Vollpension: – Erwachsene | Fr. 185 pro Person und Tag |
-| g. Frühstück für Begleitperson | Fr. 10 |
-| h. Mittagessen für Begleitperson | Fr. 20 |
-| i. Abendessen für Begleitperson | Fr. 15 |
+| d.<sup>[^5]</sup> Übernachtung einer dementen Begleitperson mit Betreuung | Fr. 288 pro Tag |
+| e.<sup>[^2]</sup> Familienzimmer garni: – Erwachsene | Fr. 150 pro Person und Tag |
+| f.<sup>[^2]</sup> Familienzimmer Halbpension: – Erwachsene | Fr. 170 pro Person und Tag |
+| g.<sup>[^2]</sup> Familienzimmer Vollpension: – Erwachsene | Fr. 185 pro Person und Tag |
+| h. Frühstück für Begleitperson | Fr. 10 |
+| i. Mittagessen für Begleitperson | Fr. 20 |
+| j. Abendessen für Begleitperson | Fr. 15 |
 
 ###### § 3 Schulunterricht
 
@@ -93,7 +94,7 @@ Im Rechnungsverkehr zwischen Zahlungspflichtigen und dem KSW können Saldobeträ
 
 <sup>2</sup> Wird eine Leistung in Kombination mit einer Pflichtleistung nach den Standards der obligatorischen Krankenpflegeversicherung erbracht, kann das KSW die Pauschalen angemessen ermässigen. Die Ermässigung ist so anzusetzen, dass mindestens die Vollkosten gedeckt sind.
 
-<sup>3</sup> Für diese Leistungen ist vorgängig eine Depotzahlung geschuldet.[^5]
+<sup>3</sup> Für diese Leistungen ist vorgängig eine Depotzahlung geschuldet.[^6]
 
 # B. Ambulante Behandlungen
 
@@ -103,7 +104,7 @@ Das KSW verrechnet Leistungen der Kategorie ambulant Basis nach § 10 der Taxord
 
 ###### § 8 Ambulant Privat
 
-<sup>1</sup> Für Leistungen der Kategorie ambulant Privat gemäss § 11 der Taxordnung KSW erhebt das KSW folgende prozentuale Zuschläge zu den Taxen gemäss § 10 der Taxordnung KSW:[^6]
+<sup>1</sup> Für Leistungen der Kategorie ambulant Privat gemäss § 11 der Taxordnung KSW erhebt das KSW folgende prozentuale Zuschläge zu den Taxen gemäss § 10 der Taxordnung KSW:[^7]
 
 - a. für zürcherische Patientinnen und Patienten 0%, kein Zuschlag
 - b. für schweizerische Patientinnen und Patienten 0%, kein Zuschlag
@@ -129,7 +130,7 @@ Das KSW erhebt für stationäre Patientinnen und Patienten in der Regel:
 
 <sup>2</sup> Gewisse Leistungen, insbesondere Palliative Care und Psychiatrie, können, entgegen der in Abs. 1 erwähnten Fallpreispauschale, nach tagesbezogenen Pauschalen verrechnet werden.
 
-###### § 11[^6] SwissDRG-Pauschale
+###### § 11[^7] SwissDRG-Pauschale
 
 <sup>1</sup> SwissDRG-Pauschale\* mit Basispreis für Kostengewicht 1.0 (Baserate) für Erwachsene/Kinder beträgt:
 
@@ -159,11 +160,11 @@ Die Tagespauschalen für Erwachsene/Kinder betragen (in Fr. pro Tag):
 
 ###### § 15[^2] Zusätzliche verrechenbare Grundleistungen
 
-Besondere diagnostische oder therapeutische Leistungen, die im Bereich der obligatorischen Krankenpflegeversicherung im Sinne von Art. 49 Abs. 2 des Bundesgesetzes über die Krankenversicherung[^7] nicht in den allgemeinen Pauschalen nach § 11 und § 12 enthalten sind (z. B. Transplantationen, Dialysen, teuere Medikamente usw.), werden gesondert in Rechnung gestellt.
+Besondere diagnostische oder therapeutische Leistungen, die im Bereich der obligatorischen Krankenpflegeversicherung im Sinne von Art. 49 Abs. 2 des Bundesgesetzes über die Krankenversicherung[^8] nicht in den allgemeinen Pauschalen nach § 11 und § 12 enthalten sind (z. B. Transplantationen, Dialysen, teuere Medikamente usw.), werden gesondert in Rechnung gestellt.
 
 ###### § 16[^2] Warte-/ Pflegepatienten
 
-<sup>1</sup> In Fällen, wo die Akutspitalbedürftigkeit im Sinne von Art. 49 Abs. 4 des Bundesgesetzes über die Krankenversicherung[^7] nicht mehr gegeben ist, gelangt Art. 50 des Bundesgesetzes über die Krankenversicherung[^7] in Anwendung.
+<sup>1</sup> In Fällen, wo die Akutspitalbedürftigkeit im Sinne von Art. 49 Abs. 4 des Bundesgesetzes über die Krankenversicherung[^8] nicht mehr gegeben ist, gelangt Art. 50 des Bundesgesetzes über die Krankenversicherung[^8] in Anwendung.
 
 <sup>2</sup> Zusätzlich werden für Nicht-KVG-pflichtige-Leistungen tagesbezogene Pauschalen verrechnet (in Fr. pro Tag):
 
@@ -200,6 +201,7 @@ Diese Verordnung tritt am 1. Januar 2011 in Kraft.
 [^2]: Fassung gemäss B vom 1. Dezember 2011 (OS 67, 118; ABl 2012, 174). In Kraft seit 1. Januar 2012.
 [^3]: LS 813.165.
 [^4]: Aufgehoben durch B vom 1. Dezember 2011 (OS 67, 118; ABl 2012, 174). In Kraft seit 1. Januar 2012.
-[^5]: Eingefügt durch B vom 1. Dezember 2011 (OS 67, 118; ABl 2012, 174). In Kraft seit 1. Januar 2012.
-[^6]: Fassung gemäss B vom 1. Dezember 2012 (OS 68, 94; ABl 2013-01-11). In Kraft seit 1. Januar 2013.
-[^7]: SR 832.10.
+[^5]: Eingefügt durch B vom 1. Dezember 2013 (OS 69, 92; ABl 2014-01-17). In Kraft seit 1. Januar 2014.
+[^6]: Eingefügt durch B vom 1. Dezember 2011 (OS 67, 118; ABl 2012, 174). In Kraft seit 1. Januar 2012.
+[^7]: Fassung gemäss B vom 1. Dezember 2012 (OS 68, 94; ABl 2013-01-11). In Kraft seit 1. Januar 2013.
+[^8]: SR 832.10.
