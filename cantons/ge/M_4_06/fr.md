@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 4 06"
 title: "Loi sur la pêche"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/174175/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/174176/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31307"
 format: "pdf"
 ---
@@ -144,7 +144,7 @@ Art. 26 Fonds piscicole
 faune aquatique.
 Art. 27 Ressources
 Le fonds est alimenté par :
-a) une attribution annuelle inscrite au budget de fonctionnement du département;
+a) une attribution budgétaire annuelle de l'Etat; (8)
 b) les indemnités et les compensations pour la dépréciation des milieux aquatiques;
 c) les dommages-intérêts;
 d) les dons et subventions.
@@ -367,9 +367,11 @@ Entrée en vigueur
 
 26.09.2010
 01.01.2011
+04.10.2013
 
 01.01.2011
 01.01.2011
+01.01.2014
 
 Modifications :
 1. n. : 59A; n.t. : 59
@@ -381,3 +383,4 @@ n.t. : 4/a, 7/3, 10/3, 18/1, 24/1, 25, 36/2, 36/4, chap. VII, 51-52
 a. : 51/2b (d. : 51/2c-f >> 51/2b-e)
 6. a. : 59A
 7. n.t. : rectification selon 7C/1, B 2 05 (59)
+8. n.t. : 27/a
