@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "910.03"
 title: "LOI sur l'agriculture vaudoise"
 lang: "fr"
-version: "2011-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/e47d28c7-c848-4bf0-a5b3-6d217766b4c9/html"
+version: "2014-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/b38313c4-e391-4026-a6f7-a82d5df41d7c/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24253"
 format: "portal-html"
 ---
@@ -455,7 +455,9 @@ décrète
 
 <sup>1</sup> L'Etat couvre l'entier des frais d'administration et de gestion du FIA par une subvention.
 
-<sup>2</sup> Les frais d'administration et de gestion du FIR sont couverts, dans l'ordre, par les intérêts produits par les liquidités disponibles du fonds et par une contribution annuelle pouvant être perçue auprès des bénéficiaires de prêts.
+<sup>2</sup> Les frais d'administration et de gestion du FIR sont couverts, dans l'ordre, par les intérêts produits par les liquidités disponibles du fonds, par une contribution annuelle pouvant être perçue auprès des bénéficiaires de prêts et, cas échéant, par la subvention prévue à l'alinéa suivant.
+
+<sup>2bis</sup> Une subvention forfaitaire peut être accordée au FIR pour couvrir une partie de ses frais d'administration et de gestion. Le département est compétent pour l'octroi et le suivi de la subvention. Les dispositions du titre VIII de la présente loi s'appliquent pour le surplus.
 
 <sup>3</sup> En cas de délégation, les frais d'administration et de gestion du FIR sont versés sous la forme d'une aide financière à l'organisation chargée de la gérance.
 
@@ -570,7 +572,7 @@ décrète
 
 <sup>1</sup> Le Grand Conseil octroie la garantie financière de l'Etat à l'OVCA.
 
-<sup>2</sup> Le Conseil d'Etat peut soutenir l'OVCA par une aide financière annuelle non limitée dans le temps, au titre de sa participation aux frais de gestion et de prévention des risques financiers.
+<sup>2</sup> Le département peut soutenir l'OVCA par une aide financière annuelle non limitée dans le temps, au titre de sa participation aux frais de gestion et de prévention des risques financiers.
 
 <sup>3</sup> Cette aide financière est octroyée sous la forme d'un forfait ne devant pas dépasser 50% des coûts annuels de fonctionnement de l'OVCA.
 
@@ -986,7 +988,7 @@ décrète
 [^7]: Voir la section BLV 726
 [^8]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
 [^9]: Historique: Modif. 1 du 10.12.2013 (Modification Al. 2; entrée en vigueur au 01.01.2014; Introduction Al. 2bis; entrée en vigueur au 01.01.2014)
-[^10]: Historique: Modif. 1 du 10.12.2013 (Introduction Art. 44, Al. 2bis; entrée en vigueur au 01.01.2014; Modification Al. 2; entrée en vigueur au 01.01.2014)
+[^10]: Historique: Modif. 1 du 10.12.2013 (Modification Al. 2; entrée en vigueur au 01.01.2014)
 [^11]: Loi fédérale du 24.01.1991 sur la protection des eaux (RS 814.20)
 [^12]: Loi fédérale du 07.10.1983 sur la protection de l’environnement (RS 814.01)
 [^13]: Loi fédérale du 16.12.2005 sur la protection des animaux (RS 455)
