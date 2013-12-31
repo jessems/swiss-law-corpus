@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "145.112"
 title: "Personal- und Besoldungsreglement für die Lehrpersonen an Mittel- und Berufsfachschulen"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/82159/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82162/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16669"
 format: "pdf"
 ---
@@ -15,26 +15,24 @@ Berufsfachschulen 1
 (Vom 25. September 2012)
 
 Der Regierungsrat des Kantons Schwyz,
-gestützt auf §§ 21h, 23 Abs. 3, 32 Abs. 2 Bst. d, 40, 44 und 67 Abs. 3 der
-Personal- und Besoldungsverordnung vom 26. Juni 1991 2 sowie auf § 46 Abs. 3
-der Verordnung über die Berufsbildung, Berufsberatung und Weiterbildung vom
-17. Mai 2006 3 und § 25 Abs. 2 der Verordnung über die Mittelschulen vom
-20. Mai 2009 4,
+gestützt auf §§ 21 Bst. h, 23 Abs. 3, 32 Abs. 2 Bst. d, 33, 44, 51 Abs. 2, 55,
+60 Bst. a und 67 Abs. 3 des Personalgesetzes vom 26. Juni 1991 2 sowie auf
+§ 8 Abs. 3 und 4 des Gesetzes über die Berufsbildung, Berufsberatung und
+Weiterbildung vom 17. Mai 2006 3 und § 25 Abs. 2 des Mittelschulgesetzes, 4
 
 beschliesst:
 I. Allgemeine Bestimmungen
-§1
+§15
 
 Geltungsbereich
 
-1
 Dieses Reglement gilt für alle Lehrpersonen, die an den kantonalen Mittel- und
 Berufsfachschulen Unterricht erteilen.
 2
-Das Arbeitsverhältnis und die Besoldung der Lehrpersonen richten sich grundsätzlich nach der Personal- und Besoldungsverordnung und den entsprechenden
-Ausführungserlassen.
+Das Arbeitsverhältnis und die Besoldung der Lehrpersonen richten sich grundsätzlich nach dem Personalgesetz 6 und den entsprechenden Ausführungserlassen.
 3
 In Abweichung davon enthält dieses Reglement Bestimmungen über die spezielle Beschaffenheit des Arbeitsverhältnisses der Lehrpersonen.
+1
 
 §2
 
@@ -43,26 +41,27 @@ Sprachliche Gleichbehandlung
 In dieser Verordnung enthaltene Personenbezeichnungen beziehen sich auf
 beide Geschlechter.
 II. Arbeitsverhältnisse
-§3
+§37
 
 Stellenplan
 
-Für den Stellenplan gelten die Bestimmungen der Personal- und Besoldungsverordnung und der entsprechenden Ausführungserlasse.
-§4
+Für den Stellenplan gelten die Bestimmungen des Personalgesetzes 8 und der
+entsprechenden Ausführungserlasse.
+§49
 
 Anstellungsbehörde
 
 Die Zuständigkeit der Anstellung richtet sich:
-a) in den Berufsfachschulen nach der Verordnung über die Berufsbildung,
-Berufsberatung und Weiterbildung;
-b) in den Mittelschulen nach der Verordnung über die Mittelschulen.
+a) in den Berufsfachschulen nach dem Gesetz über die Berufsbildung, Berufsberatung und Weiterbildung; 10
+b) in den Mittelschulen nach dem Mittelschulgesetz. 11
 
 1
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 1
 
+145.112
 §5
 
 Probeverhältnis
@@ -182,7 +181,6 @@ jeweilige Altersgrenze erreicht wird.
 
 Zusätzliche Unterrichtsverpflichtung
 
-1
 Ausnahmsweise kann der Rektor der Lehrperson, die ein Vollpensum unterrichtet, eine zusätzliche Unterrichtsverpflichtung übertragen.
 2
 Als zusätzliche Unterrichtsverpflichtung gelten Lektionen, die während mindestens einem Semester über die vertraglich abgemachte Unterrichtsverpflichtung
@@ -190,30 +188,33 @@ hinaus erteilt werden.
 3
 Eine zusätzliche Unterrichtsverpflichtung ist grundsätzlich in einem folgenden
 Semester oder Schuljahr zu kompensieren. Ist eine Kompensation ausgeschlossen, erfolgt eine Entschädigung im Verhältnis zum Vollpensum.
+1
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 3
 
+145.112
 § 15
 
 Einzellektionen
 
-1
 Lehrpersonen können vom Rektor verpflichtet werden, vorübergehend eine
 Stellvertretung zu übernehmen und Einzellektionen zu erteilen.
 2
 Über die ordentliche Unterrichtsverpflichtung hinausgehende, effektiv erteilte
 Einzellektionen werden zu je 1/40 der anteilmässigen Besoldung für eine Jahreslektion entschädigt.
+1
 
-§ 16
+§ 16 12
 
 Entschädigung für besondere Funktionen und Aufgaben
 
 Lehrpersonen, die ausserhalb ihres beruflichen Auftrages gemäss § 8 eine
 Kommissionstätigkeit im Auftrag der Schule oder des Kantons wahrnehmen,
-werden nach der Verordnung über die Entschädigung der nebenamtlichen Richtern, Erziehungsräte und ausserparlamentarischen Kommissionsmitgliedern vom
-29. Oktober 1997 5 entschädigt.
+werden nach dem Gesetz über die Entschädigung der nebenamtlichen Richter,
+Erziehungsräte und ausserparlamentarischen Kommissionsmitglieder vom 29.
+Oktober 1997 13 entschädigt.
 2
 Der Regierungsrat erlässt Richtlinien über die Entschädigung und die Festsetzung von Entlastungen für Lehrpersonen, die neben ihrem beruflichen Auftrag
 gemäss § 8 zusätzliche besondere Funktionen oder Aufgaben im Dienst der
@@ -296,7 +297,7 @@ können wählen, nach welcher Regelung die Altersentlastung gewährt wird.
 
 Aufhebung bisherigen Rechts
 
-Mit Inkrafttreten dieses Reglements wird das Personal- und Besoldungsreglement für die Lehrpersonen an Mittel- und Berufsschulen vom 4. Juli 2000 6
+Mit Inkrafttreten dieses Reglements wird das Personal- und Besoldungsreglement für die Lehrpersonen an Mittel- und Berufsschulen vom 4. Juli 2000 14
 aufgehoben.
 § 26
 1
@@ -304,13 +305,14 @@ aufgehoben.
 
 Inkrafttreten, Veröffentlichung
 
-Dieses Reglement tritt am 1. August 2013 in Kraft. 7
+Dieses Reglement tritt am 1. August 2013 in Kraft. 15
 Es wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 5
 
+145.112
 Anhang: Richtpositionen der Lehrpersonen an Mittel- und Berufsfachschulen
 Tiefere Einreihung in den Lohnklassen
 Für alle Richtpositionen gilt:
@@ -363,20 +365,37 @@ Die Richtpositionen sind eine Lohnklasse tiefer als die in Punkt A definierten
 Richtpositionen.
 1
 
-GS 23-54.
+GS 23-54 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+2
 SRSZ 145.110.
 3
 SRSZ 622.110.
 4
 SRSZ 623.110.
 5
-SRSZ 140.520.
+Abs. 2 in der Fassung vom 17. Dezember 2013.
 6
-GS 19-624.
+SRSZ 145.110.
 7
-Abl 2012 2534.
-2
+Fassung vom 17. Dezember 2013.
+8
+SRSZ 145.110.
+9
+Fassung vom 17. Dezember 2013.
+10
+SRSZ 622.110.
+11
+SRSZ 623.110.
+12
+Abs. 1 in der Fassung vom 17. Dezember 2013.
+13
+SRSZ 140.520.
+14
+GS 19-624.
+15
+Abl 2012 2534; Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974)
+in Kraft getreten.
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 7
