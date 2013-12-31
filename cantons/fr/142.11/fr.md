@@ -1,20 +1,20 @@
 ---
 jurisdiction: "FR"
 number: "142.11"
-title: "Verordnung über den interkommunalen Finanzausgleich im Jahr 2013"
+title: "Verordnung über den interkommunalen Finanzausgleich im Jahr 2014"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/29106/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/29107/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6138"
 format: "pdf"
 ---
 
 142.11
 Ordonnance
-du 2 octobre 2012
+du 7 octobre 2013
 
 sur la péréquation financière intercommunale pour l’année
-2013 (OPFI 2013)
+2014 (OPFI 2014)
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi du 16 novembre 2009 sur la péréquation financière
 intercommunale (LPFI) ;
@@ -25,26 +25,26 @@ Arrête :
 Art. 1
 Indices du potentiel fiscal (art. 4 et 5 LPFI)
 La liste des indices du potentiel fiscal (IPF) de chaque commune pour
-l’année 2013 fait l’objet d’une annexe à la présente ordonnance.
+l’année 2014 fait l’objet d’une annexe à la présente ordonnance.
 Art. 2
 Montant de la péréquation des ressources (art. 6 LPFI)
 La somme à répartir au titre de la péréquation des ressources pour l’année
-2013 se monte à 25 231 583 francs.
+2014 se monte à 25 635 584 francs.
 Art. 3
 
 Montants des communes contributrices et bénéficiaires de la
 péréquation des ressources (art. 7 et 8 LPFI)
 1 La liste des montants à payer par les communes contributrices et des
 montants à recevoir par les communes bénéficiaires au titre de la
-péréquation des ressources pour l’année 2013 fait l’objet d’une annexe à la
+péréquation des ressources pour l’année 2014 fait l’objet d’une annexe à la
 présente ordonnance.
 2 Les montants calculés sur la base des effectifs de la population dite légale
-au 31 décembre 2011 sont définitifs.
+au 31 décembre 2012 sont définitifs.
 
 Art. 4
 Indices synthétiques des besoins (art. 11 à 13 LPFI)
 La liste des indices synthétiques des besoins (ISB) de chaque commune
-pour l’année 2013 fait l’objet d’une annexe à la présente ordonnance.
+pour l’année 2014 fait l’objet d’une annexe à la présente ordonnance.
 
 1
 
@@ -55,25 +55,25 @@ Péréquation financière intercommunale – O
 Art. 5
 Montant de la péréquation des besoins (art. 14 LPFI)
 La somme à répartir au titre de la péréquation des besoins pour l’année
-2013 se monte à 12 615 792 francs.
+2014 se monte à 12 817 792 francs.
 Art. 6
 Montants de la péréquation des besoins (art. 16 LPFI)
 1 La liste des montants à recevoir par chaque commune au titre de la
-péréquation des besoins en 2013 fait l’objet d’une annexe à la présente
+péréquation des besoins en 2014 fait l’objet d’une annexe à la présente
 ordonnance.
 2 Les montants calculés sur la base des effectifs de la population dite légale
-au 31 décembre 2011 sont définitifs.
+au 31 décembre 2012 sont définitifs.
 Art. 7
 
 Echéance des paiements et des versements (art. 18 al. 2 let. h
 LPFI)
 1 Les montants dus par les communes contributrices au titre de la
 péréquation des ressources sont débités de leur compte courant ouvert
-auprès de l’Administration des finances, avec valeur au 30 juin 2013.
+auprès de l’Administration des finances, avec valeur au 30 juin 2014.
 2 Les montants versés aux communes bénéficiaires au titre de la
 péréquation des ressources et des besoins sont crédités sur leur compte
 courant ouvert auprès de l’Administration des finances, avec valeur au 30
-juin 2013.
+juin 2014.
 Art. 8
 
 Utilisation de la classification pour la répartition du solde des
@@ -88,38 +88,19 @@ l’article 46 al. 3 de la loi du 27 juin 2006 sur l’hôpital fribourgeois. 1)
 
 Art. 9
 
-Modification
-
-Le règlement du 21 février 2006 sur le tourisme (RSF 951.11) est modifié
-comme il suit :
-...
-Art. 10
-
 Entrée en vigueur
 
-1 La présente ordonnance entre en vigueur le 1 er janvier 2013 pour valoir
-
-jusqu’au 31 décembre 2013.
+La présente ordonnance entre en vigueur le 1er janvier 2014 pour valoir
+jusqu’au 31 décembre 2014.
 
 2
-
-Péréquation financière intercommunale – O
-
-142.11
-
-2 Cette limitation ne s’applique toutefois pas à la modification opérée par
-
-l’article 9.
-
-3
 
 142.11
 
 Péréquation financière intercommunale – O
 
 ANNEXE
-Péréquation des ressources
-et péréquation des besoins pour l’année 2013
+Péréquation des ressources et des besoins pour l’année 2014
 
 DISTRICT
 Communes
@@ -145,29 +126,29 @@ Autigny
 Avry
 Belfaux
 
-86,74
-59,49
-73,53
-133,02
-82,15
+88,16
+60,05
+71,52
+134,61
+80,78
 
-85 289
-26 056
-157 210
-− 481 940
-415 856
+74 941
+24 556
+167 961
+− 528 391
+456 913
 
-92,77
-96,03
-97,05
-106,40
-103,42
+94,08
+95,14
+96,17
+105,93
+101,71
 
-22 748
-2 612
-25 158
-90 484
-127 262
+23 673
+2 404
+24 084
+92 076
+121 460
 
 La Brillaz
 Chénens
@@ -175,29 +156,29 @@ Chésopelloz
 Corminbœuf
 Corpataux-Magnedens
 
-84,17
-70,62
-166,19
-127,47
-72,83
+83,18
+70,05
+152,76
+126,36
+73,41
 
-231 671
-162 222
-− 65 496
-− 485 200
-270 761
+248 270
+174 640
+− 55 039
+− 467 037
+273 211
 
-103,68
-101,94
-88,46
-104,32
-105,02
+104,71
+100,84
+89,13
+104,26
+105,60
 
-80 750
-28 472
-2 931
-101 186
-57 884
+84 713
+28 786
+3 153
+100 275
+61 001
 
 Corserey
 Cottens
@@ -205,29 +186,29 @@ Ependes
 Farvagny
 Ferpicloz
 
-72,91
-81,30
-89,22
-78,42
-348,37
+73,53
+80,77
+87,19
+77,99
+316,44
 
-78 523
-210 878
-96 442
-381 077
-− 540 687
+84 430
+221 228
+116 513
+389 413
+− 498 167
 
-103,19
-113,69
-100,87
-104,14
-99,46
+104,18
+113,09
+99,19
+103,53
+102,30
 
-15 693
-89 961
-44 225
-99 176
-10 305
+17 938
+89 837
+42 034
+97 041
+12 074
 
 Fribourg
 Givisiez
@@ -235,31 +216,31 @@ Le Glèbe
 Granges-Paccot
 Grolley
 
-117,39
-146,42
-71,73
-154,84
-82,75
+115,58
+148,37
+71,97
+153,68
+83,46
 
-− 5 116 431
-− 1 160 202
-274 875
-− 1 234 081
-255 911
+− 4 725 334
+− 1 218 626
+276 832
+− 1 300 407
+255 265
 
-106,99
-100,41
-99,57
-101,96
-102,82
+106,97
+100,96
+100,48
+102,87
+102,24
 
-1 864 783
-122 892
-45 635
-117 640
-79 174
+1 902 088
+125 375
+48 063
+129 939
+80 508
 
-4
+3
 
 142.11
 
@@ -289,29 +270,29 @@ Matran
 Le Mouret
 Neyruz
 
-84,90
-101,65
-111,81
-79,92
-94,81
+85,91
+100,56
+108,71
+79,32
+94,70
 
-280 775
-− 104 126
-− 150 557
-501 524
-95 724
+265 439
+− 35 835
+− 113 000
+519 106
+102 179
 
-105,68
-100,40
-109,07
-101,45
-101,15
+106,72
+100,73
+108,95
+101,27
+100,87
 
-110 746
-310 168
-87 269
-126 331
-92 192
+116 664
+315 550
+87 556
+126 046
+95 287
 
 Noréaz
 Pierrafortscha
@@ -319,29 +300,29 @@ Ponthaux
 Prez-vers-Noréaz
 Rossens
 
-72,52
-142,56
-69,60
-86,53
-101,66
+74,58
+145,55
+68,18
+85,61
+107,92
 
-132 449
-− 51 940
-167 346
-103 067
-− 17 083
+126 055
+− 56 191
+179 994
+111 998
+− 81 440
 
-102,82
-104,11
-102,11
-97,41
-108,68
+99,23
+105,86
+104,32
+96,82
+108,44
 
-25 723
-6 935
-28 575
-32 896
-69 445
+22 954
+7 420
+31 984
+32 652
+68 107
 
 Senèdes
 La Sonnaz
@@ -349,39 +330,39 @@ Treyvaux
 Villarsel-sur-Marly
 Villars-sur-Glâne
 
-78,52
-86,42
-69,23
-62,51
-163,81
+78,00
+84,50
+69,91
+62,93
+164,32
 
-22 967
-115 139
-372 951
-25 679
-− 6 188 888
+25 401
+129 006
+359 661
+25 865
+− 6 376 966
 
-95,90
-107,22
-107,12
-89,94
-110,95
+94,57
+106,02
+106,49
+84,74
+110,94
 
-4 318
-53 506
-76 204
-2 140
-710 921
+4 409
+50 203
+73 385
+1 718
+719 347
 
 Vuisternens-en-Ogoz
 
-69,93
+71,69
 
-215 766
+220 574
 
-102,31
+100,42
 
-37 540
+37 826
 
 DISTRICT DE LA SINGINE
 Alterswil
@@ -390,29 +371,29 @@ Brünisried
 Düdingen
 Giffers
 
-77,17
-91,12
-66,95
-105,12
-74,16
+78,08
+90,78
+66,92
+105,52
+74,45
 
-371 112
-245 378
-177 793
-− 311 706
-304 346
+363 058
+256 252
+178 603
+− 342 945
+303 698
 
-90,33
-88,48
-91,40
-94,24
-96,71
+91,23
+88,64
+90,74
+94,60
+96,66
 
-51 678
-80 868
-17 927
-232 276
-49 197
+54 775
+81 913
+17 475
+238 324
+49 538
 
 Heitenried
 Oberschrot
@@ -420,31 +401,31 @@ Plaffeien
 Plasselb
 Rechthalten
 
-67,89
-61,19
-76,74
-70,27
-78,04
+69,18
+62,00
+79,10
+68,64
+77,89
 
-355 933
-369 577
-369 942
-251 820
-198 847
+349 699
+366 144
+337 484
+265 697
+199 081
 
-92,17
-103,98
-85,05
-80,90
-90,44
+92,19
+102,74
+84,85
+80,42
+93,14
 
-38 200
-53 154
-39 737
-17 325
-28 927
+39 129
+51 254
+39 959
+16 919
+32 351
 
-5
+4
 
 142.11
 
@@ -474,147 +455,151 @@ St. Ursen
 Schmitten
 Tafers
 
-77,15
-63,36
-72,77
-113,11
-102,36
+77,96
+61,96
+73,50
+107,44
+100,33
 
-367 238
-286 170
-283 870
-− 421 717
-− 58 810
+352 414
+297 648
+275 588
+− 243 250
+− 8 462
 
-85,47
-86,10
-94,11
-99,10
-96,70
+87,01
+85,99
+93,12
+98,66
+96,54
 
-40 953
-20 495
-39 047
-150 073
-105 398
+43 754
+20 425
+37 332
+148 375
+106 679
 
 Tentlingen
 Ueberstorf
 Wünnewil-Flamatt
 Zumholz
 
-87,83
-86,95
-84,61
-55,66
+89,05
+86,79
+86,40
+57,33
 
-125 448
-259 662
-683 794
-151 117
+111 692
+262 796
+601 660
+142 127
 
-94,86
-92,04
-95,75
-87,59
+93,76
+94,06
+95,81
+88,37
 
-39 855
-68 183
-178 326
-9 579
+37 634
+74 342
+177 973
+9 698
 
 DISTRICT DE LA GRUYÈRE
 Bas-Intyamon
 Botterens
 Broc
 Bulle
-Cerniat
+Châtel-surMontsalvens
 
-72,46
-74,80
-78,73
-113,28
-64,23
+71,87
+73,30
+78,29
+111,80
 
-268 007
-103 567
-404 742
-− 2 145 456
-103 384
+278 053
+111 777
+440 369
+− 1 971 202
 
-88,39
-95,87
-104,23
-105,42
-83,55
+88,73
+97,74
+104,71
+104,91
 
-28 364
-16 578
-107 240
-965 165
-6 725
+29 251
+18 240
+116 415
+969 246
 
-Charmey
-Châtel-sur-Montsalvens
+94,71
+
+10 897
+
+87,04
+
+5 645
+
 Corbières
 Crésuz
 Echarlens
-
-101,82
-89,57
-86,32
-124,85
-88,73
-
-− 27 794
-21 346
-83 990
-− 61 269
-69 100
-
-92,38
-89,73
-96,17
-67,68
-107,09
-
-53 800
-6 335
-25 077
-2 502
-38 505
-
 Grandvillard
 Gruyères
-Hauteville
+
+84,84
+153,55
+87,15
+81,94
+85,71
+
+95 325
+− 133 450
+81 867
+116 710
+240 601
+
+96,00
+69,71
+104,55
+95,90
+104,12
+
+25 497
+2 819
+36 341
+26 095
+94 471
+
 Haut-Intyamon
+Hauteville
 Jaun
+Marsens
+Morlon
 
-83,19
-84,71
-75,00
-68,05
-54,90
+67,92
+75,75
+55,40
+86,40
+91,60
 
-103 629
-238 456
-117 363
-376 844
-257 685
+379 451
+113 002
+247 099
+191 591
+41 027
 
-96,42
-103,63
-96,99
-87,79
-96,52
+89,41
+99,23
+97,02
+115,46
+107,96
 
-25 442
-85 885
-19 837
-33 454
-23 679
+36 088
+21 570
+23 436
+119 526
+31 677
 
-6
+5
 
 142.11
 
@@ -622,89 +607,72 @@ Péréquation financière intercommunale – O
 
 Ressources
 
+Besoins
+
 DISTRICT
 Communes
 
 IPF
 
-Marsens
-Morlon
 Le Pâquier
 Pont-en-Ogoz
 Pont-la-Ville
-
-85,66
-91,52
-79,20
-83,49
-84,32
-
 Riaz
 La Roche
+
+80,99
+84,60
+82,64
+93,24
+96,11
+
+175 115
+212 983
+84 068
+123 588
+46 820
+
+107,35
+99,29
+103,61
+97,65
+95,64
+
+58 405
+64 172
+26 643
+79 363
+48 077
+
 Sâles
 Sorens
+Val-de-Charmey
 Vaulruz
 Vuadens
 
-Montant
-à payer (–)
-ou à recevoir (+)
+77,25
+102,96
+97,26
+74,70
+77,37
 
-Besoins
-ISB
+272 116
+− 24 654
+52 233
+208 890
+404 706
 
-Montant
-à recevoir
+104,33
+96,76
+91,68
+101,38
+109,21
 
-198 006
-41 793
-188 690
-224 935
-76 492
-
-115,55
-105,85
-105,59
-101,43
-103,25
-
-117 539
-29 542
-53 846
-68 857
-26 473
-
-93,91
-96,98
-75,84
-93,05
-76,90
-
-110 951
-36 024
-288 999
-55 094
-195 662
-
-97,74
-94,88
-104,59
-95,73
-103,77
-
-79 392
-46 159
-68 349
-31 790
-46 898
-
-77,18
-
-389 821
-
-110,59
-
-122 008
+67 656
+34 970
+64 297
+41 640
+121 452
 
 Barberêche
 Bas-Vully
@@ -712,29 +680,29 @@ Courgevaux
 Courlevon
 Courtepin
 
-84,43
-106,72
-103,81
-93,29
-79,23
+85,70
+103,84
+101,85
+92,60
+78,09
 
-68 022
-− 110 327
-− 42 193
-17 095
-586 248
+61 053
+− 63 935
+− 20 938
+18 747
+637 519
 
-96,64
-101,80
-103,05
-82,66
-112,50
+96,91
+102,02
+100,03
+79,12
+112,81
 
-18 195
-85 289
-60 409
-5 680
-215 888
+17 978
+86 390
+54 275
+4 740
+224 978
 
 Cressier
 Fräschels
@@ -742,29 +710,29 @@ Galmiz
 Gempenach
 Greng
 
-282,95
-98,53
-85,64
-77,13
-404,28
+287,25
+99,07
+84,46
+79,02
+421,11
 
-− 1 246 106
-6 054
-73 291
-55 401
-− 416 509
+− 1 296 047
+3 523
+81 321
+50 712
+− 417 394
 
-103,40
-94,00
-91,23
-89,44
-88,00
+103,69
+93,46
+93,32
+87,15
+87,45
 
-37 661
-15 353
-16 882
-7 402
-3 971
+38 323
+13 797
+18 947
+6 657
+3 641
 
 Gurmels
 Haut-Vully
@@ -772,33 +740,42 @@ Jeuss
 Kerzers
 Kleinbösingen
 
-80,06
-154,47
-78,85
-93,39
-105,62
+81,13
+154,29
+78,92
+93,22
+106,75
 
-640 273
-− 613 551
-75 792
-256 971
-− 27 666
+615 522
+− 614 891
+74 242
+268 295
+− 33 252
 
-98,31
-95,07
-103,52
-102,13
-85,74
+98,06
+95,36
+103,71
+101,48
+83,77
 
-143 220
-44 510
-19 651
-201 962
-12 869
+143 992
+44 860
+19 452
+200 357
+11 619
+
+Montant
+à payer (–)
+ou à recevoir (+)
+
+ISB
+
+Montant
+à recevoir
 
 DISTRICT DU LAC
 
-7
+6
 
 142.11
 
@@ -828,29 +805,29 @@ Misery-Courtion
 Morat
 Muntelier
 
-71,19
-148,82
-68,26
-114,02
-159,09
+71,32
+148,07
+68,46
+114,29
+159,31
 
-44 522
-− 241 944
-413 342
-− 737 699
-− 458 507
+43 357
+− 237 597
+428 342
+− 763 105
+− 466 983
 
-103,66
-111,52
-97,47
-107,28
-99,71
+101,58
+109,56
+99,55
+107,47
+100,77
 
-8 520
-37 078
-56 126
-337 128
-37 100
+7 684
+34 111
+63 679
+341 208
+38 888
 
 Ried bei Kerzers
 Salvenach
@@ -858,29 +835,29 @@ Ulmiz
 Villarepos
 Wallenried
 
-103,35
-84,98
-81,93
-80,49
-86,07
+104,19
+87,03
+81,98
+77,63
+83,59
 
-− 28 232
-60 977
-60 981
-92 079
-53 293
+− 35 696
+54 082
+60 321
+107 028
+61 475
 
-97,94
-86,84
-103,49
-102,50
-105,27
+97,52
+87,01
+102,13
+104,10
+106,61
 
-37 508
-11 024
-18 484
-24 876
-22 434
+36 906
+11 410
+17 387
+26 825
+23 104
 
 DISTRICT DE LA GLÂNE
 Auboranges
@@ -889,29 +866,29 @@ Chapelle
 Le Châtelard
 Châtonnaye
 
-81,57
-64,10
-93,18
-57,08
-70,69
+90,06
+62,99
+93,63
+56,12
+67,78
 
-40 027
-199 422
-14 812
-128 710
-184 115
+22 705
+202 589
+13 651
+135 588
+198 582
 
-107,74
-105,74
-97,84
-101,07
-111,24
+104,84
+104,67
+97,54
+100,42
+110,84
 
-13 974
-33 160
-9 503
-14 942
-45 930
+13 175
+31 368
+9 261
+15 001
+44 412
 
 Ecublens
 La Folliaz
@@ -919,29 +896,29 @@ Grangettes
 Massonnens
 Mézières
 
-71,68
-72,72
-71,88
-61,51
-61,20
+71,19
+72,83
+76,01
+61,56
+60,67
 
-68 367
-200 988
-43 925
-137 609
-329 941
+72 749
+202 890
+37 861
+144 641
+326 689
 
-87,51
-92,10
-90,47
-87,48
-99,48
+87,92
+93,08
+88,20
+90,97
+98,30
 
-6 760
-25 313
-4 997
-9 998
-39 767
+7 203
+26 761
+4 560
+12 303
+37 027
 
 Montet
 Romont
@@ -949,31 +926,31 @@ Rue
 Siviriez
 Torny
 
-75,07
-84,74
-71,67
-193,89
-71,39
+77,61
+84,26
+72,61
+247,14
+71,71
 
-73 928
-589 043
-299 360
-− 1 644 434
-194 774
+67 697
+632 923
+303 955
+− 2 622 813
+199 974
 
-101,63
-106,77
-96,37
-97,44
-97,24
+102,07
+106,24
+96,00
+97,10
+97,50
 
-15 106
-239 532
-43 520
-76 372
-29 065
+15 668
+244 567
+44 999
+75 898
+30 497
 
-8
+7
 
 142.11
 
@@ -999,29 +976,29 @@ ISB
 Montant
 à recevoir
 
-83,21
-89,82
-63,28
+81,28
+91,13
+63,48
 
-349 086
-87 502
-391 083
+398 689
+81 119
+397 386
 
-107,40
-100,24
-100,05
+108,09
+100,71
+100,42
 
-132 091
-41 439
-50 958
+138 794
+44 915
+52 828
 
-66,42
+67,80
 
-567 738
+566 491
 
-104,12
+103,55
 
-94 881
+96 569
 
 DISTRICT DE LA BROYE
 Bussy
@@ -1030,29 +1007,29 @@ Châtillon
 Cheiry
 Cheyres
 
-71,87
-95,40
-98,34
-59,50
-107,81
+72,19
+93,18
+96,86
+58,20
+109,82
 
-87 882
-26 705
-5 255
-120 776
-− 79 857
+88 935
+40 221
+10 563
+126 730
+− 100 978
 
-97,64
-99,54
-91,91
-92,26
-96,09
+98,62
+101,12
+93,20
+94,80
+96,89
 
-13 559
-27 215
-10 788
-10 317
-42 166
+14 442
+29 439
+12 118
+11 691
+43 406
 
 Cugy
 Delley-Portalban
@@ -1060,29 +1037,29 @@ Domdidier
 Dompierre
 Estavayer-le-Lac
 
-78,66
-98,24
-101,10
-63,41
-103,21
+79,61
+96,12
+101,15
+61,98
+102,61
 
-257 406
-13 511
-− 25 624
-246 656
-− 153 286
+253 373
+31 294
+− 27 459
+287 701
+− 129 891
 
-101,82
-82,62
-111,10
-99,06
-106,78
+102,20
+82,14
+110,53
+97,50
+105,31
 
-61 906
-17 080
-171 674
-30 995
-300 292
+64 721
+17 529
+170 697
+32 647
+293 181
 
 Fétigny
 Gletterens
@@ -1090,29 +1067,29 @@ Léchelles
 Lully
 Ménières
 
-65,87
-90,45
-89,14
-78,04
-72,49
+64,79
+87,80
+89,94
+74,27
+70,68
 
-245 754
-67 887
-54 702
-184 172
-80 200
+256 786
+92 319
+52 561
+221 417
+82 804
 
-107,42
-94,57
-92,58
-104,61
-108,97
+108,31
+95,86
+91,77
+106,31
+110,19
 
-45 780
-27 150
-17 669
-47 958
-19 628
+47 916
+30 506
+17 691
+52 477
+19 877
 
 Montagny
 Les Montets
@@ -1120,31 +1097,31 @@ Morens
 Murist
 Nuvilly
 
-68,25
-72,37
-63,42
-66,11
-67,96
+66,78
+72,55
+66,84
+64,87
+62,85
 
-552 446
-308 119
-43 390
-165 326
-100 632
+580 296
+303 937
+37 735
+173 622
+119 730
 
-101,74
-89,93
-109,25
-101,93
-110,28
+101,78
+92,97
+111,50
+101,98
+106,96
 
-89 020
-34 828
-8 069
-25 145
-22 182
+89 495
+39 492
+8 397
+25 520
+20 139
 
-9
+8
 
 142.11
 
@@ -1159,41 +1136,35 @@ Communes
 
 IPF
 
-Montant
-à payer (–)
-ou à recevoir (+)
-
-ISB
-
 Prévondavaux
 Rueyres-les-Prés
 Russy
 Saint-Aubin
 Sévaz
 
-68,17
-76,89
-75,24
-83,06
-105,79
+65,34
+78,19
+74,84
+84,94
+98,86
 
-17 017
-67 372
-43 847
-204 474
-− 11 888
+18 713
+65 581
+44 096
+190 893
+2 358
 
-121,49
-88,37
-87,16
-98,49
-122,21
+124,94
+90,06
+87,67
+98,80
+119,48
 
-5 561
-8 489
-4 880
-54 233
-22 154
+6 281
+9 444
+4 943
+57 662
+20 123
 
 Surpierre
 Vallon
@@ -1201,29 +1172,35 @@ Vernay
 Villeneuve
 Vuissens
 
-66,20
-65,43
-63,80
-66,05
-79,19
+65,80
+67,80
+63,98
+66,96
+77,21
 
-86 114
-95 872
-315 089
-91 317
-35 462
+88 348
+93 880
+319 540
+95 231
+43 161
 
-93,18
-104,28
-104,05
-96,63
-86,24
+93,33
+100,93
+102,58
+94,41
+84,65
 
-9 171
-15 659
-48 715
-11 198
-4 501
+9 357
+14 444
+46 896
+10 932
+4 643
+
+Montant
+à payer (–)
+ou à recevoir (+)
+
+ISB
 
 Montant
 à recevoir
@@ -1235,56 +1212,56 @@ Châtel-Saint-Denis
 Le Flon
 Granges
 
-90,96
-79,74
-115,72
-59,00
-88,82
+91,22
+79,83
+112,38
+59,30
+88,60
 
-226 994
-232 194
-− 770 373
-356 526
-76 393
+226 083
+232 880
+− 624 210
+368 833
+79 826
 
-109,60
-109,92
-101,82
-108,66
-111,32
+109,42
+109,76
+102,00
+110,32
+112,90
 
-173 006
-79 890
-254 782
-57 884
-50 105
+176 221
+80 002
+261 414
+64 084
+54 314
 
 Remaufens
 Saint-Martin
 Semsales
 La Verrerie
 
-81,15
-71,35
-75,50
-64,06
+81,16
+70,18
+75,45
+63,68
 
-147 382
-230 945
-266 870
-335 342
+152 267
+243 980
+274 070
+342 717
 
-107,83
-99,88
-97,19
-105,84
+108,96
+100,31
+97,18
+106,84
 
-50 474
-38 306
-46 408
-55 909
+54 387
+39 548
+47 535
+58 698
 
-10
+9
 
 142.11
 
@@ -1296,8 +1273,8 @@ ANNEXE 2
 intercommunale pour l’année 2012)
 Indice de capacité financière (ICF) et classification pour la période
 transitoire 2011/12 1)
-1) Applicable en 2013 à la répartition du solde des dépenses hospitalières sur les communes du district
-de la Sarine en vertu de l’art. 8 de l’ordonnance du 2.10.2012.
+1) Applicable en 2014 à la répartition du solde des dépenses hospitalières sur les communes du district
+de la Sarine en vertu de l’art. 8 de l’ordonnance du 7.10.2013.
 
 DISTRICT
 Communes
@@ -1404,7 +1381,7 @@ Fribourg
 
 DISTRICT DE LA SARINE
 
-11
+10
 
 142.11
 
@@ -1537,4 +1514,4 @@ Vuisternens-en-Ogoz
 
 5
 
-12
+11
