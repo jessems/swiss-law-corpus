@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "164.100"
 title: "Gesetz betreffend Einreihung und Entlöhnung der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/180613/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/180618/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32079"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Lohngesetz
 Gesetz betreffend Einreihung und Entlöhnung der
 Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt
 (Lohngesetz)
-Vom 18. Januar 1995 (Stand 1. Januar 2013)
+Vom 18. Januar 1995 (Stand 1. Januar 2014)
 Der Grosse Rat des Kantons Basel-Stadt,
 auf Antrag des Regierungsrates,
 beschliesst:
@@ -54,8 +54,8 @@ Der Regierungsrat passt den Einreihungsplan veränderten Verhältnissen an, insb
 § 1 Abs. 2 in der Fassung von § 44 lit. f des Personalgesetzes vom 17. 11. 1999
 (wirksam seit 1. 7. 2000, SG 162.100).
 3)
-§ 1 Abs. 3: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998
-in «Zentraler Personaldienst».
+§ 1 Abs. 3: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998 in
+«Zentraler Personaldienst».
 1)
 
 2)
@@ -96,10 +96,11 @@ Der Stufenverlauf ist im Anhang 2 festgelegt. Er bildet Gesetzesbestandteil.
 3. Abschnitt
 § 5.
 
-Einreihung der Stellen nach den Grundsätzen der Arbeitsbewertung
+Einreihung der Stellen nach den Grundsätzen der
+Arbeitsbewertung
 
-Die Einreihung der Stellen erfolgt nach den Grundsätzen der Arbeitsbewertung durch ihre Zuordnung auf die Richtpositionen, unter
-Berücksichtigung der Organisationsstruktur sowie aufgrund abteilungsübergreifender Quervergleiche.
+Die Einreihung der Stellen erfolgt nach den Grundsätzen der
+Arbeitsbewertung durch ihre Zuordnung auf die Richtpositionen, unter Berücksichtigung der Organisationsstruktur sowie aufgrund abteilungsübergreifender Quervergleiche.
 1
 
 § 6.
@@ -111,7 +112,9 @@ Lohnklassen zuständig.
 2
 Die Einreihung der Stellen erfolgt unter Mitwirkung der Departemente, der Direktionen bzw. der Gerichte sowie des Personalamtes 4).
 3
-Besteht zwischen dem Departement, der Direktion bzw. dem Gericht und dem Personalamt 5) über die Einreihung Uneinigkeit, so entscheidet der Regierungsrat nach Anhören der Begutachtungskommission der Paritätischen Kommission für Personalangelegenheiten.
+Besteht zwischen dem Departement, der Direktion bzw. dem Gericht
+und dem Personalamt 5) über die Einreihung Uneinigkeit, so entscheidet der Regierungsrat nach Anhören der Begutachtungskommission
+der Paritätischen Kommission für Personalangelegenheiten.
 4
 Das Verfahren regelt der Regierungsrat in einer Verordnung.
 1
@@ -122,10 +125,10 @@ Das Verfahren regelt der Regierungsrat in einer Verordnung.
 
 2
 
-§ 6 Abs. 2: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998
-in «Zentraler Personaldienst».
-§ 6 Abs. 3: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998
-in «Zentraler Personaldienst».
+§ 6 Abs. 2: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998 in
+«Zentraler Personaldienst».
+§ 6 Abs. 3: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998 in
+«Zentraler Personaldienst».
 
 164.100
 
@@ -135,8 +138,7 @@ Lohngesetz
 
 Neueinreihung
 
-Hat sich infolge einer Veränderung der bisherigen Struktur einer
-Organisationseinheit oder infolge einer Funktionsveränderung der
+Hat sich infolge einer Veränderung der bisherigen Struktur einer Organisationseinheit oder infolge einer Funktionsveränderung der
 Schwierigkeitsgrad einer Stelle erheblich geändert, so nimmt der Regierungsrat die Neueinreihung gemäss § 5 und § 6 Abs. 1 und 2 dieses
 Gesetzes vor.
 2
@@ -195,9 +197,9 @@ Staatspersonal: Lohn und Entschädigungen
 
 Abweichung beim Stufenaufstieg
 
-Nach Massgabe der persönlichen Leistung der Mitarbeiterin bzw.
-des Mitarbeiters kann vom regulären Stufenaufstieg gemäss § 4 (Verzögerung oder Beschleunigung) abgewichen werden. Die Beurteilung
-der Leistung ist von der zuständigen Behörde auf der Basis eines Beurteilungssystems vorzunehmen.
+Nach Massgabe der persönlichen Leistung der Mitarbeiterin bzw. des
+Mitarbeiters kann vom regulären Stufenaufstieg gemäss § 4 (Verzögerung oder Beschleunigung) abgewichen werden. Die Beurteilung der
+Leistung ist von der zuständigen Behörde auf der Basis eines Beurteilungssystems vorzunehmen.
 2
 Über Abweichungen vom Stufenaufstieg entscheiden die Departementsvorstehenden. 7)
 3
@@ -221,7 +223,7 @@ Bei der Übernahme neuer Aufgaben im Sinne von § 12 Abs. 3 des
 Personalgesetzes behält die Mitarbeiterin beziehungsweise der Mitarbeiter den frankenmässigen Lohnanspruch seiner bisherigen Einreihung und Einstufung. 10)
 2
 Zulagen, die ihren Grund in Besonderheiten der alten Stelle haben,
-bleiben nur dann bestehen, wenn die neue Stelle die gleichen Beson derheiten ebenfalls aufweist.
+bleiben nur dann bestehen, wenn die neue Stelle die gleichen Besonderheiten ebenfalls aufweist.
 1
 
 § 13.
@@ -242,16 +244,16 @@ werden Zulagen in Form von Geld bzw. Zeit ausgerichtet. Diese Zulagen werden unt
 Der Regierungsrat erlässt in einer Verordnung die notwendigen Bestimmungen.
 1
 
-§ 10 Abs. 2 in der Fassung des GRB vom 17. 12. 2008 (wirksam seit 1. 2.
-2009; Ratschlag Nr. 08.0299.01).
-§ 10 Abs. 3 in der Fassung des GRB vom 17. 12. 2008 (wirksam seit 1. 2.
-2009; Ratschlag Nr. 08.0299.01).
+§ 10 Abs. 2 in der Fassung des GRB vom 17. 12. 2008 (wirksam seit 1. 2. 2009;
+Ratschlag Nr. 08.0299.01).
+§ 10 Abs. 3 in der Fassung des GRB vom 17. 12. 2008 (wirksam seit 1. 2. 2009;
+Ratschlag Nr. 08.0299.01).
 9)
 § 12 Titel in der Fassung von § 44 lit. f des Personalgesetzes vom 17. 11. 1999
 (wirksam seit 1. 7. 2000, SG 162.100).
 10)
-§ 12 Abs. 1 in der Fassung von § 44 lit. f des Personalgesetzes vom 17. 11.
-1999 (wirksam seit 1. 7. 2000, SG 162.100).
+§ 12 Abs. 1 in der Fassung von § 44 lit. f des Personalgesetzes vom 17. 11. 1999
+(wirksam seit 1. 7. 2000, SG 162.100).
 7)
 
 8)
@@ -309,14 +311,14 @@ bzw. der Ehegattin und des eingetragenen Partners bzw. der eingetragenen Partner
 § 15 eingefügt durch GRB vom 10. 1. 2001 (wirksam seit 1. 1. 2001, publiziert
 am 13. 1. 2001). Dadurch wurde der bisherige § 15 zu § 15a.
 12)
-§ 15a: Durch einfügen von § 15 durch GRB vom 10. 1. 2001 (wirksam seit 1.
-1. 2001, publiziert am 13. 1. 2001) wurde der bisherige § 15 zu § 15a.
+§ 15a: Durch einfügen von § 15 durch GRB vom 10. 1. 2001 (wirksam seit 1. 1.
+2001, publiziert am 13. 1. 2001) wurde der bisherige § 15 zu § 15a.
 13)
 § 16 in der Fassung von § 36 Ziff. 1 des Familienzulagengesetzes vom 4. 6.
 2008 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.0324.1).
 14)
-§ 17 Abs. 1 in der Fassung von § 36 Ziff. 1 des Familienzulagengesetzes vom
-4. 6. 2008 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.0324.1).
+§ 17 Abs. 1 in der Fassung von § 36 Ziff. 1 des Familienzulagengesetzes vom 4.
+6. 2008 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.0324.1).
 15)
 § 17 Abs. 2 in der Fassung von Abschn. II., 6., des GRB vom 18. 10. 2006
 (wirksam seit 1. 1. 2007; Ratschlag Nr. 05.1156.01).
@@ -328,8 +330,8 @@ am 13. 1. 2001). Dadurch wurde der bisherige § 15 zu § 15a.
 
 Staatspersonal: Lohn und Entschädigungen
 
-In einer Verordnung erlässt der Regierungsrat die erforderlichen
-Bestimmungen. Insbesondere regelt er den Wegfall des Anspruchs sowie die Höhe der Unterhaltszulagen. Er kann weitere Anspruchsvoraussetzungen und Anspruchsgrundlagen festlegen. 16)
+In einer Verordnung erlässt der Regierungsrat die erforderlichen Bestimmungen. Insbesondere regelt er den Wegfall des Anspruchs sowie
+die Höhe der Unterhaltszulagen. Er kann weitere Anspruchsvoraussetzungen und Anspruchsgrundlagen festlegen. 16)
 3
 
 § 18.
@@ -338,8 +340,7 @@ Dienstwohnung
 
 Mitarbeiterinnen und Mitarbeiter, die eine Dienstwohnung bewohnen, haben hiefür eine angemessene Miete zu entrichten.
 2
-In einer Verordnung erlässt der Regierungsrat die erforderlichen
-Bestimmungen.
+In einer Verordnung erlässt der Regierungsrat die erforderlichen Bestimmungen.
 1
 
 § 19.
@@ -350,8 +351,7 @@ Mitarbeiterinnen und Mitarbeiter, die Unterkunft oder Verpflegung
 erhalten, haben hiefür eine angemessene Entschädigung für sich und
 allfällige Familienangehörige sowie Mitbewohnerinnen und Mitbewohner zu entrichten.
 2
-In einer Verordnung erlässt der Regierungsrat die erforderlichen
-Bestimmungen.
+In einer Verordnung erlässt der Regierungsrat die erforderlichen Bestimmungen.
 1
 
 § 20.
@@ -361,12 +361,11 @@ Nebeneinkünfte
 Wirken Mitarbeiterinnen oder Mitarbeiter in Behörden, Kommissionen oder anderen Institutionen, an denen der Kanton Basel-Stadt beteiligt oder interessiert ist, mit, so haben sie die ihnen zukommenden
 Vergütungen an den Staat abzuliefern, soweit diese den Betrag von
 CHF 20'000 pro Jahr übersteigen. Bei Nebeneinkünften von mehr als
-CHF 20'000 pro Jahr verbleibt dem Mitarbeiter bzw. der Mitarbeiterin ein Freibetrag im Umfang von 5% der den Betrag von CHF 20'000
-übersteigenden Einkünfte.
+CHF 20'000 pro Jahr verbleibt dem Mitarbeiter bzw. der Mitarbeiterin ein Freibetrag im Umfang von 5% der den Betrag von CHF
+20'000 übersteigenden Einkünfte.
 2
 Die Ablieferungspflicht besteht nicht für Entschädigungen, die für
-die Mitwirkung in einer vom Volk oder vom Parlament gewählten
-Behörde des Kantons Basel-Stadt seiner Gemeinden oder des Bundes
+die Mitwirkung in einer vom Volk oder vom Parlament gewählten Behörde des Kantons Basel-Stadt seiner Gemeinden oder des Bundes
 ausgerichtet werden.
 3
 Nach Anhören der Begutachtungskommission der Paritätischen
@@ -387,8 +386,8 @@ Beginnt oder endet das Dienstverhältnis während des Kalenderjahres, so wird de
 
 6
 
-§ 17 Abs. 3 in der Fassung von § 36 Ziff. 1 des Familienzulagengesetzes vom
-4. 6. 2008 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.0324.1).
+§ 17 Abs. 3 in der Fassung von § 36 Ziff. 1 des Familienzulagengesetzes vom 4.
+6. 2008 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.0324.1).
 
 164.100
 
@@ -408,7 +407,7 @@ Der Regierungsrat regelt die Einzelheiten in einer Verordnung.
 
 Anpassung an die Teuerung
 
-Die im Anhang 1 zum Lohngesetz bestimmten Ansätze werden jeweils auf den 1. Januar entsprechend dem Basler Index der Konsumentenpreise vom November des Vorjahres neu festgesetzt.
+Die im Anhang 1 zum Lohngesetz bestimmten Ansätze werden jeweils auf den 1. Januar entsprechend dem Basler Index der Konsu mentenpreise vom November des Vorjahres neu festgesetzt.
 2
 Die Anpassung der Ansätze gemäss Abs. 1 erfolgt degressiv ausgehend von 100% in Lohnklasse 1 bis 8, bis auf 65% in Lohnklasse 28.
 1
@@ -418,22 +417,23 @@ Die Anpassung der Ansätze gemäss Abs. 1 erfolgt degressiv ausgehend von 100% i
 Dienstaltersgeschenke
 
 Jeder Mitarbeiterin und jedem Mitarbeiter wird nach 10 und jeweils
-5 weiteren Dienstjahren ein Dienstaltersgeschenk ausgerichtet. Dieses entspricht beim 10. und 15. Dienstjahr einem Viertel des Monatslohnes, beim 20. Dienstjahr einem halben Monatslohn, beim 25., 30.
-und 35. Dienstjahr einem ganzen Monatslohn. Beim 40. Dienstjahr
-entspricht das Dienstaltersgeschenk zwei Monatslöhnen. Das
-Dienstaltersgeschenk kann, soweit der Betrieb es erlaubt, in bezahlten Urlaub umgewandelt werden. Der Urlaub kann auf 5 Jahre verteilt bezogen werden.
+5 weiteren Dienstjahren ein Dienstaltersgeschenk ausgerichtet. Dieses
+entspricht beim 10. und 15. Dienstjahr einem Viertel des Monatslohnes, beim 20. Dienstjahr einem halben Monatslohn, beim 25., 30. und
+35. Dienstjahr einem ganzen Monatslohn. Beim 40. Dienstjahr entspricht das Dienstaltersgeschenk zwei Monatslöhnen. Das Dienstaltersgeschenk kann, soweit der Betrieb es erlaubt, in bezahlten Urlaub
+umgewandelt werden. Der Urlaub kann auf 5 Jahre verteilt bezogen
+werden.
 1
 
 § 24.
 
 Weiterzahlung des Lohnes im Todesfall
 
-Den nächsten Angehörigen, an deren Lebensunterhalt die verstorbene Mitarbeiterin oder der verstorbene Mitarbeiter wesentlich beigetragen hat, wird bis Ende des dritten dem Todestag folgenden Monats der Lohn im Umfang der Differenz der Rentenleistung gemäss
-Pensionskassengesetz zum bisherigen Lohn weiter ausgerichtet. In besonderen Fällen kann das Personalamt 18) diese Frist um höchstens 3
-Monate verlängern.
+Den nächsten Angehörigen, an deren Lebensunterhalt die verstorbene Mitarbeiterin oder der verstorbene Mitarbeiter wesentlich beigetragen hat, wird bis Ende des dritten dem Todestag folgenden Monats
+der Lohn im Umfang der Differenz der Rentenleistung gemäss Pensionskassengesetz zum bisherigen Lohn weiter ausgerichtet. In besonderen Fällen kann das Personalamt 18) diese Frist um höchstens 3 Monate verlängern.
 2
 Um Härtefälle zu vermeiden, kann es für eine Frist im Rahmen der
-Zeitdauer gemäss Abs. 1 die weitere Auszahlung des Lohnes an Angehörige auch beschliessen, wenn die Verstorbene bzw. der Verstorbene an deren Lebensunterhalt nicht beigetragen hat.
+Zeitdauer gemäss Abs. 1 die weitere Auszahlung des Lohnes an Angehörige auch beschliessen, wenn die Verstorbene bzw. der Verstorbene
+an deren Lebensunterhalt nicht beigetragen hat.
 1
 
 17)
@@ -441,8 +441,8 @@ Zeitdauer gemäss Abs. 1 die weitere Auszahlung des Lohnes an Angehörige auch b
 18)
 
 § 21a eingefügt durch GRB vom 8. 12. 2010 (wirksam seit 1. 1. 2012; Geschäftsnr. 10.1162).
-§ 24 Abs. 1: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998
-in «Zentraler Personaldienst».
+§ 24 Abs. 1: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998 in
+«Zentraler Personaldienst».
 
 7
 
@@ -458,8 +458,10 @@ die Pensionskasse Basel-Stadt (Pensionskassengesetz) aus dem Amt,
 ohne dass Vorsorgeleistungen der Pensionskasse fällig werden, so besteht Anspruch auf ein Ruhegehalt.
 2
 Der Anspruch auf das Ruhegehalt beginnt ab dem Monat, der dem
-Ausscheiden aus dem Amt folgt, und besteht längstens bis zum Monat, in welchem das 63. Altersjahr erreicht wird. Bei vorzeitigem Tod
-oder mit Beginn des Anspruchs auf Vorsorgeleistungen der Pensionskasse erlischt das Ruhegehalt.
+Ausscheiden aus dem Amt folgt, und besteht längstens bis zum Monat,
+in welchem das 63. Altersjahr erreicht wird. Bei vorzeitigem Tod oder
+mit Beginn des Anspruchs auf Vorsorgeleistungen der Pensionskasse
+erlischt das Ruhegehalt.
 3
 Die Höhe des Ruhegehalts ist abhängig vom Alter zum Zeitpunkt
 des Ausscheidens aus dem Amt und den geleisteten Amtsjahren. Es
@@ -482,7 +484,8 @@ Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
 
 Ausführungsbestimmungen
 
-Nach Anhören der Paritätischen Kommission für Personalangelegenheiten erlässt der Regierungsrat die zur Handhabung dieses Gesetzes erforderlichen Ausführungsbestimmungen.
+Nach Anhören der Paritätischen Kommission für Personalangelegenheiten erlässt der Regierungsrat die zur Handhabung dieses Gesetzes
+erforderlichen Ausführungsbestimmungen.
 2
 Er ist befugt, das Personalamt 20) zum Erlass von Richtlinien für die
 Behandlung von Einzelfragen zu ermächtigen.
@@ -497,8 +500,8 @@ Beamtenstellung
 § 24a eingefügt durch § 61 Abs. 2 Ziff. 2 des Pensionskassengesetzes vom 28.
 6. 2007 (wirksam seit 1. 1. 2008; Ratschlag Nr. 05.1314.01, Kommissionsbericht Nr. 05.1314.02).
 20)
-§ 25 Abs. 2: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998
-in «Zentraler Personaldienst».
+§ 25 Abs. 2: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998 in
+«Zentraler Personaldienst».
 21)
 § 26 aufgehoben durch § 44 lit. f des Personalgesetzes vom 17. 11 1999 (wirk sam seit 1. 7. 2000, SG 162.100).
 19)
@@ -554,14 +557,14 @@ vom Regierungsrat, gestützt auf § 15 dieses Gesetzes, neu zu beschliessen.
 § 27 Titel in der Fassung des GRB vom 8. 12. 2004 (wirksam seit 1. 1. 2005;
 Ratschlag Nr. 9374A, Kommissionsbericht Nr. 9405).
 24)
-§ 27a aufgehoben durch GRB vom 8. 12. 2004 (wirksam seit 1. 1.2005; Rat schlag Nr. 9374A, Kommissionsbericht Nr. 9405).
+§ 27a aufgehoben durch GRB vom 8. 12. 2004 (wirksam seit 1. 1.2005; Ratschlag Nr. 9374A, Kommissionsbericht Nr. 9405).
 25)
 § 27b aufgehoben durch GRB vom 8. 12. 2004 (wirksam seit 1. 1.2005; Ratschlag Nr. 9374A, Kommissionsbericht Nr. 9405).
 26)
 § 27c aufgehoben durch GRB vom 8. 12. 2004 (wirksam seit 1. 1.2005; Ratschlag Nr. 9374A, Kommissionsbericht Nr. 9405).
 27)
-§ 28 aufgehoben durch § 61 Abs. 2 Ziff. 2 des Pensionskassengesetzes vom
-28. 6. 2007 (wirksam seit 1. 1. 2008; Ratschlag Nr. 05.1314.01, Kommissionsbericht Nr. 05.1314.02).
+§ 28 aufgehoben durch § 61 Abs. 2 Ziff. 2 des Pensionskassengesetzes vom 28.
+6. 2007 (wirksam seit 1. 1. 2008; Ratschlag Nr. 05.1314.01, Kommissionsbericht Nr. 05.1314.02).
 28)
 § 29 aufgehoben durch GRB vom 10. 12. 1997 (wirksam seit 1. 1. 1998).
 22)
@@ -622,7 +625,7 @@ Anhang 1
 164.100
 
 Anhang 1 1)
-Lohntabelle 2013
+Lohntabelle 2014
 (Jahreslohn, inklusive 13. Monatslohn, Werte gerundet auf CHF –.25)
 Lohnklasse
 
@@ -865,7 +868,7 @@ CHF
 327’255.50
 
 Anhang 1: Lohnansätze um real 0,5% erhöht gemäss GRB vom 12. 12. 2001
-(wirksam seit 1. 1. 2002). Tabelle in der Fassung des RRB vom 18. 12. 2012.
+(wirksam seit 1. 1. 2002). Tabelle in der Fassung des RRB vom 17. 12. 2013.
 1
 
 Lohngesetz
