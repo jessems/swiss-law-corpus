@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "451.100"
 title: "Wasserrechtsgesetz"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/82345/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82347/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16702"
 format: "pdf"
 ---
@@ -62,7 +62,7 @@ dem Kanton zu.
 Die Hoheitsträger sind Eigentümer der öffentlichen Gewässer, soweit diese
 vermessen und als selbständige Grundstücke ins Grundbuch aufgenommen sind.
 
-SRSZ 1.2.2009
+SRSZ 1.1.2015
 
 1
 
@@ -132,7 +132,6 @@ Ausmass an ein Departement abtreten.
 
 b) Konzessionsfreie Nutzung
 
-1
 Ohne Konzession sind gestattet:
 a) die Entnahme von Wasser aus einem öffentlichen Gewässer für den häuslichen und landwirtschaftlichen Eigenbedarf,
 b) die Entnahme von Wasser aus einem öffentlichen Gewässer für den industriellen und gewerblichen Eigenbedarf bis zu dreissig Litern in der Minute.
@@ -142,6 +141,7 @@ nutzen will, hat lediglich eine Bewilligung einzuholen. Die Bewilligung wird
 erteilt, wenn die Anlage einwandfrei eingerichtet ist und das Wasser, soweit es
 zu Trinkwasser verwendet wird, der eidgenössischen Lebensmittelgesetzgebung
 entspricht.
+1
 
 § 11
 
@@ -159,8 +159,8 @@ a) Name und Wohnort des Bewerbers;
 b) die Bezeichnung des Ortes der Wasserentnahme, der Wassermenge, der Art
 der Nutzung und des Nutzungszweckes;
 c) einen Grundbuchauszug, die Beschreibung, die Pläne, die Berechnungen
-und die Leistung der zur Wassernutzung geplanten Anlagen, Bauten und
-Einrichtungen.
+und die Leistung der zur Wassernutzung geplanten Anlagen, Bauten und Einrichtungen.
+
 1
 2
 
@@ -185,13 +185,13 @@ Zivilgerichte beurteilt. Der Regierungsrat setzt dem Einsprecher eine Frist von
 
 cc) Konzessionsurkunde, Veröffentlichung
 
-1
 Nach Erledigung der öffentlichrechtlichen Einsprachen entscheidet der Regierungsrat über das Konzessionsgesuch.
 2
 Dem Konzessionär wird eine Konzessionsurkunde ausgestellt, welche Art und
 Umfang der Nutzungsrechte, das zu nutzende Gewässer, den Ort der Wasserentnahme und -Rückgabe, die nutzbare Wassermenge, Bestimmungen über Dauer,
+1
 
-SRSZ 1.2.2009
+SRSZ 1.1.2015
 
 3
 
@@ -208,12 +208,12 @@ Die Konzessionserteilung ist im Amtsblatt zu veröffentlichen. Der Regierungsrat
 
 dd) Rechte und Pflichten des Konzessionärs
 
-1
 Durch die Konzession erwirbt der Konzessionär das Recht, das Wasser nach
 den Bedingungen der Konzessionsurkunde zu nutzen.
 2
 Müssen ausschliesslich wegen der Wassernutzung vom Grundeigentümer Gewässerschutzmassnahmen verlangt werden, so hat der Konzessionär für die
 Kosten aufzukommen.
+1
 
 § 16
 
@@ -231,11 +231,11 @@ oder den Gewässerschutz vorübergehend erschwert oder unterbrochen wird.
 
 ff) Haftung
 
-1
 Der Konzessionär haftet für allen Schaden, der nachweisbar durch den Bau
 und den Betrieb der Anlagen entstanden ist, nach den Bestimmungen des Zivilrechts.
 2
 Er ist auch zur Beseitigung der Ursachen des Schadens verpflichtet.
+1
 
 § 18
 
@@ -256,6 +256,7 @@ Die Verleihungsbehörde setzt den Beginn und die Dauer der Konzession fest.
 Die Konzession erlischt:
 a) nach Ablauf ihrer Dauer;
 b) durch Verzicht des Konzessionärs;
+
 1
 2
 
@@ -280,11 +281,11 @@ Rückerstattung von Beiträgen, die sie für Schutzbauten, Korrektions-, Unterha
 
 kk) Übertragung der Konzession
 
-1
 Die Konzession geht beim Tode des Inhabers auf seine Erben über. Bei juristischen Personen sind für die Rechtsnachfolge die einschlägigen gesetzlichen
 Vorschriften massgebend.
 2
 Rechtsgeschäftlich kann eine Konzession nur mit Bewilligung des Regierungsrates übertragen werden.
+1
 
 § 22
 
@@ -309,14 +310,17 @@ Abzug der Verwaltungskosten ausschliesslich zur Finanzierung von Gewässerschutz
 e) Besondere Nutzungsverhältnisse
 aa) Trinkwasserversorgungen
 
-Der Kanton fördert durch eine vorsorgende Planung und durch die Koordination der Bestrebungen aller interessierten öffentlichen und privaten Körperschaften die ausreichende Wasserversorgung der Bevölkerung. Der Regierungsrat ist
-befugt, die Leistung von Beiträgen an öffentliche und private Wasserversorgungen, unabhängig vom Rechtstitel, unter welchem sie erfolgen, von der Ausrichtung auf eine langfristige kantonale Planung abhängig zu machen.
+Der Kanton fördert durch eine vorsorgende Planung und durch die Koordination
+der Bestrebungen aller interessierten öffentlichen und privaten Körperschaften
+die ausreichende Wasserversorgung der Bevölkerung. Der Regierungsrat ist befugt, die Leistung von Beiträgen an öffentliche und private Wasserversorgungen,
+unabhängig vom Rechtstitel, unter welchem sie erfolgen, von der Ausrichtung
+auf eine langfristige kantonale Planung abhängig zu machen.
 2
 Der Regierungsrat kann Wasserversorgungen, die öffentliche Zwecke erfüllen,
 zur Errichtung oder Erweiterungen ihrer Anlagen das Enteignungsrecht gewähren.
 1
 
-SRSZ 1.2.2009
+SRSZ 1.1.2015
 
 5
 
@@ -329,7 +333,6 @@ Gewässer einen Fünftel der in § 22 dieses Gesetzes festgelegten Gebühren.
 
 bb) Wassernutzung für Pumpspeicherwerke
 
-1
 Wird Wasser aus einem öffentlichen Gewässer im Zusammenhang mit dem
 Betrieb eines Pumpspeicherwerkes genutzt, so bemessen sich die einmalige
 Konzessionsgebühr und der Wasserzins nach den §§ 38 und 39 dieses Gesetzes.
@@ -342,12 +345,12 @@ Abs. 4 an die Gemeinden.
 Ein Fünftel fällt an die Gemeinden, in denen sich die Wasserwerkanlagen
 befinden. Mehrere beteiligte Gemeinden verständigen sich über ihre Anteile. Im
 Streitfall entscheidet der Regierungsrat.
+1
 
 § 26
 
 cc) Kieswäschereien
 
-1
 Kieswäschereien, welche öffentliches Wasser zur Reinigung benützen, bedürfen einer Konzession. Für das Verfahren gelten die §§ 12 bis 21 dieses Gesetzes.
 2
 Nebst der einmaligen Konzessionsgebühr gemäss § 22 Abs. 1 dieses Gesetzes
@@ -357,6 +360,7 @@ des gewaschenen Materials zu entrichten.
 Der Regierungsrat ist befugt, für eine längere Periode die pauschale Erhebung
 der Abgabe auf Grund einer Durchschnittsmenge des gewaschenen Materials
 anzuordnen und für Kieswäschereien mit eigenem Absetzbecken eine angemessene Reduktion der jährlichen Abgaben vorzunehmen.
+1
 
 3. Nutzung der Wasserkraft
 § 27
@@ -369,19 +373,19 @@ Die Nutzung der Wasserkräfte zur Energieerzeugung richtet sich nach dem Bundesr
 2. Verleihungsbehörden
 a) Öffentliche Flüsse
 
-1
 Das Recht zur eigenen Nutzung oder zur Erteilung von Konzessionen für die
 Nutzung der Wasserkraft der in § 2 Buchstaben b und c dieses Gesetzes aufgeführten Flüsse und Bäche steht den Bezirken zu.
 2
 Dieses Recht wird von den Stimmberechtigten der Bezirke ausgeübt.
+1
 
 § 29
 
 b) Übrige öffentliche Gewässer
 
+1
 Für die Nutzung der Wasserkraft der übrigen öffentlichen Gewässer erteilt der
 Kantonsrat die Konzession.
-1
 
 6
 
@@ -399,14 +403,14 @@ Für das Verleihungsverfahren gelten, soweit nicht das Bundesrecht etwas anderes
 2
 Das in § 13 vorgeschriebene Auflage- und Einspracheverfahren wird, soweit es
 sich um von den Bezirken zu erteilende Konzessionen handelt, vom Bezirksrat,
-in den übrigen Fällen vom Regierungsrat durchgeführt. Entscheide des Bezirksrates sind nach den Vorschriften über die Verwaltungsrechtspflege durch Beschwerde an den Regierungsrat weiterziehbar.
+in den übrigen Fällen vom Regierungsrat durchgeführt. Entscheide des Bezirksrates sind nach den Vorschriften des Verwaltungsrechtspflegegesetzes durch
+Beschwerde an den Regierungsrat weiterziehbar.
 1
 
 § 31
 
 4. Projektierungsbewilligung
 
-1
 Vor der Bewerbung um ein verleihungsbedürftiges Nutzungsrecht an einem
 öffentlichen Gewässer ist beim zuständigen Departement die Bewilligung für die
 Projektierung der vorgesehenen Anlage nachzusuchen. Diese ist beförderlich zu
@@ -420,12 +424,12 @@ entstehender Schäden.
 3
 Die Ergebnisse der Sondierungen, Wassermessungen und allfälliger weiterer
 Untersuchungen sind dem zuständigen Departement abzuliefern.
+1
 
 § 32
 
 5. Vorzugs- oder Mitbeteiligungsrecht der öffentlichen Hand
 
-1
 Bei der Konzessionserteilung steht dem Kanton und den am auszunützenden
 Gewässer liegenden Bezirken und Gemeinden ein Vorzugsrecht oder ein Mitbeteiligungsrecht zu.
 2
@@ -436,15 +440,18 @@ sodann die berechtigten Gemeinwesen definitiv zu erklären, ob sie das Vorzugsod
 4
 Sofern mehrere der in Abs. 1 genannten Gemeinwesen das Vorzugs- oder das
 Mitbeteiligungsrecht ausüben, erfolgt die Beteiligung, wenn auf dem Verhandlungsweg keine andere Regelung getroffen wird, zu gleichen Teilen.
+1
 
 § 33
 
 6. Mitbenützung von Einrichtungen
 
 Die Eigentümer elektrischer Starkstromanlagen auf Kantonsgebiet haben dem
-Kanton und seinen Gemeinwesen sowie privaten Unternehmungen mit vorwie1
+Kanton und seinen Gemeinwesen sowie privaten Unternehmungen mit vorwie-
 
-SRSZ 1.2.2009
+1
+
+SRSZ 1.1.2015
 
 7
 
@@ -498,12 +505,12 @@ Findet kein Heimfall statt, so gilt § 20 Abs. 1 dieses Gesetzes.
 
 10. Enteignung
 
-1
 Wo das Bundesrecht eine Enteignung vorsieht, ist der Regierungsrat befugt,
 das Enteignungsrecht zu erteilen.
 2
 Soweit nicht das Bundesrecht etwas anderes vorschreibt, richtet sich das
 Enteignungsverfahren nach dem kantonalen Recht.
+1
 
 § 38
 
@@ -540,7 +547,6 @@ erleiden. Der Regierungsrat entscheidet endgültig über die Höhe der Gemeindea
 1. Zuständigkeit
 a) Bezirksrat
 
-1
 Die Aufsicht über die Wasserbaupolizei an Bächen und Flüssen ist nach Massgabe der nachfolgenden Bestimmungen Sache des Bezirksrates.
 2
 Der Bezirksrat ordnet die zum Vollzug dieses Gesetzes und der Bundesvorschriften über die Wasserbaupolizei notwendigen Massnahmen an. Im Übrigen
@@ -548,12 +554,12 @@ richtet sich bei baulichen Veränderungen oder technischen Eingriffen an Bächen
 und Flüssen das Verfahren nach den Bestimmungen des Planungs- und Baugesetzes.
 3
 Er bestellt zur Vorbereitung und zum Vollzug der Geschäfte eine Wasserbauoder Perimeterkommission.
+1
 
 § 42 8
 
 b) Regierungsrat
 
-1
 Der Regierungsrat übt die Oberaufsicht über das gesamte Wasserbauwesen
 aus.
 2
@@ -562,8 +568,9 @@ Regierungsrat die erforderlichen Massnahmen von sich aus an, gegebenenfalls
 unter Kostenfolge für die Säumigen.
 3
 Der Regierungsrat ist für den Abschluss von Programmvereinbarungen mit dem
-Bund im Sinne des Bundesgesetzes über den Wasserbau vom 21. Juni 19919
+Bund im Sinne des Bundesgesetzes über den Wasserbau vom 21. Juni 1991 9
 zuständig.
+1
 
 § 43 10
 
@@ -574,7 +581,7 @@ dafür, dass öffentliche und private Gewässer als Lebensräume für einheimisc
 
 1
 
-SRSZ 1.2.2009
+SRSZ 1.1.2015
 
 9
 
@@ -609,7 +616,6 @@ bisher pflichtigen Grundeigentümern oder Belasteten.
 
 b) Ausdehnung des Pflichtenkreises
 
-1
 Übersteigen die Aufwendungen für den Unterhalt und die Verbauung von
 Bächen und Flüssen die Kräfte der Pflichtigen oder stehen sie in keinem Verhältnis zum Wert oder Ertrag der belasteten Grundstücke, so kann der Pflichtenkreis auf weitere Grundeigentümer und die Träger von privaten oder öffentlichen
 Werken und Anlagen, für welche die Verbauung mittelbar oder unmittelbar von
@@ -617,20 +623,20 @@ Vorteil oder Interesse ist, ausgedehnt werden.
 2
 In den Pflichtenkreis sind insbesondere jene Liegenschaften einzubeziehen,
 von denen dem zu verbauenden Gewässer Wasser zufliesst.
+1
 
 § 47
 
 c) Verteilungsgrundsätze
 
-1
 Bei der Verteilung der Lasten innerhalb des Pflichtenkreises sind der Wert der
-belasteten Sache, die bestehenden Wuhrpflichten, die Gefahren sowie die
-Vorteile und Interessen zu berücksichtigen.
+belasteten Sache, die bestehenden Wuhrpflichten, die Gefahren sowie die Vorteile und Interessen zu berücksichtigen.
 2
 Für ein Grundstück, das in mehrere Bachperimeter einbezogen ist und deshalb
 im Verhältnis zu seinem Wert oder Ertrag unzumutbar belastet wird, ist die
 Schatzung in jedem Perimeter angemessen, jedoch höchstens auf die Hälfte,
 herabzusetzen.
+1
 
 10
 
@@ -662,7 +668,7 @@ Perimeterkapitals sowie die Veranlagung der Pflichtigen obliegen dem Bezirksrat.
 2
 Der als pflichtig Erklärte kann sowohl gegen den Einbezug in den Perimeter als
 auch gegen die Veranlagung bei der verfügenden Behörde Einsprache erheben.
-Der Einspracheentscheid kann nach den Vorschriften über die Verwaltungsrechtspflege durch Beschwerde an den Regierungsrat weitergezogen werden.
+Der Einspracheentscheid kann nach den Vorschriften des Verwaltungsrechtspflegegesetzes durch Beschwerde an den Regierungsrat weitergezogen werden.
 1
 
 § 51 12
@@ -673,7 +679,8 @@ a) Errichtung
 Die Perimeterpflichtigen eines Verbauungsprojektes bilden eine Wuhrkorporation.
 2
 Die Gründung der Wuhrkorporation wird vom Bezirksrat eingeleitet. Im übrigen
-gelten für die Errichtung, den Betrieb und den Unterhalt sinngemäss die Bestimmungen des Einführungsgesetzes zum Zivilgesetzbuch über die Flurgenossenschaften. Die Gründung kommt ohne Rücksicht auf das Ausmass des einbezogenen Bodens zustande, wenn ihr mehr als die Hälfte der an der Beschlussfassung mitwirkenden Perimeterpflichtigen zustimmt.
+gelten für die Errichtung, den Betrieb und den Unterhalt sinngemäss die Bestimmungen des Einführungsgesetzes zum Zivilgesetzbuch über die Flurgenossenschaften. Die Gründung kommt ohne Rücksicht auf das Ausmass des einbezogenen Bodens zustande, wenn ihr mehr als die Hälfte der an der Beschlussfassung
+mitwirkenden Perimeterpflichtigen zustimmt.
 1
 
 § 52
@@ -685,7 +692,7 @@ Sie führen unter Aufsicht der Bezirksräte die notwendigen Bau- und Unterhaltsa
 1
 2
 
-SRSZ 1.2.2009
+SRSZ 1.1.2015
 
 11
 
@@ -722,11 +729,11 @@ durch die Bildung eines Perimeters nicht aufgehoben oder eingeschränkt.
 
 8. Enteignung
 
-1
 Muss zur Ausführung von Verbauungs-, Renaturierungs- oder Unterhaltsarbeiten an Gewässern privater Grund und Boden vorübergehend oder dauernd in
 Anspruch genommen werden, so kann der Bezirksrat die Enteignung verfügen.
 2
 Das Verfahren richtet sich nach den kantonalen Vorschriften über die Enteignung.
+1
 
 § 57 15
 
@@ -748,6 +755,7 @@ Projektes, der Grösse des Pflichtenkreises und der Zumutbarkeit der Restbelastu
 
 451.100
 Der Kantonsrat kann an die Behebung von Schäden aus Unwettern oder sonstigen Naturereignissen einen Kantonsbeitrag bewilligen.
+
 4
 
 § 58 16
@@ -784,44 +792,41 @@ den Kanton; 23
 h) das Expropriationsgesetz vom 12. März 1908 für die Erstellung von grösseren Wasserwerkanlagen; 24
 i) die Vollziehungsverordnung vom 29. Juni 1926 zum Expropriationsgesetz für
 die Erstellung von grösseren Wasserwerken. 25
-SRSZ 1.2.2009
+SRSZ 1.1.2015
 
 13
 
 451.100
-§ 61
+§ 61 26
 
 3. Delegation
 
-Der Kantonsrat ist ermächtigt, dieses Gesetz abzuändern, soweit eine Änderung des Bundesrechts dies erfordert.
-2
 Der Regierungsrat ordnet, soweit erforderlich, die Einzelheiten der in diesem
 Gesetz vorgeschriebenen Verfahren. Er ist insbesondere ermächtigt, die Schatzung von Grundstücken im Perimeterverfahren zu regeln.
-1
+§ 62 27
 
-§ 62
+4. Referendum, Publikation, Inkrafttreten
 
-4. Inkrafttreten
-
-Dieses Gesetz wird der Volksabstimmung unterstellt.
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
+2
 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-Der Regierungsrat bezeichnet den Zeitpunkt des Inkrafttretens. 26
+Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
+des Inkrafttretens. 28
 1
-2
 
 1
+
 GS 16-313 mit Änderungen vom 14. September 1978 (EG zum ZGB, GS 17-97), vom 28. April
 1989 (GS 17-846), vom 19. April 2000 (V zum BG über den Schutz der Gewässer, GS 19-591),
-vom 28. März 2007 (Umsetzung NFA, GS 21-121c) und vom 19. September 2007 (PBG, GS
-21-146i).
+vom 28. März 2007 (Umsetzung NFA, GS 21-121c), vom 19. September 2007 (PBG, GS 21146i), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80al) und
+vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 2
-Angenommen in der Volksabstimmung vom 2. Dezember 1973 mit 11 285 Ja gegen 6997
-Nein (Abl 1973 1173); Änderungen vom 28. April 1989 in der Volksabstimmung vom 26.
-November 1989 mit 29 930 Ja gegen 11 745 Nein (Abl 1989 1140), vom 28. März 2007 in der
-Volksabstimmung vom 17. Juni 2007 mit 22 723 Ja gegen 7282 Nein (Abl 2007 1085) und
-vom 19. September 2007 in der Volksabstimmung vom 25. November 2007 mit 22 244 Ja
-gegen 4429 Nein (Abl 2007 2188).
+Angenommen in der Volksabstimmung vom 2. Dezember 1973 mit 11 285 Ja gegen 6997 Nein
+(Abl 1973 1173); Änderungen vom 28. April 1989 in der Volksabstimmung vom 26. November
+1989 mit 29 930 Ja gegen 11 745 Nein (Abl 1989 1140), vom 28. März 2007 in der Volksabstimmung vom 17. Juni 2007 mit 22 723 Ja gegen 7282 Nein (Abl 2007 1085) und vom 19.
+September 2007 in der Volksabstimmung vom 25. November 2007 mit 22 244 Ja gegen 4429
+Nein (Abl 2007 2188).
 3
 Abs. 3 aufgehoben am 19. April 2000.
 4
@@ -835,48 +840,65 @@ Abs. 2 in der Fassung vom 19. September 2007.
 8
 Abs. 3 neu eingefügt am 28. März 2007.
 9
+
 SR 721.100.
-10
 Fassung vom 19. April 2000.
+
+10
 11
-Abs. 1 und 2 in der Fassung vom 28. März 2007.
 12
-Abs. 2 in der Fassung vom 14. September 1978.
 13
-Abs. 3 neu eingefügt am 28. März 2007.
 14
+
+Abs. 1 und 2 in der Fassung vom 28. März 2007.
+Abs. 2 in der Fassung vom 14. September 1978.
+Abs. 3 neu eingefügt am 28. März 2007.
 Abs. 1 in der Fassung vom 19. April 2000.
+
 15
+
 Fassung vom 28. März 2007; Abs. 3 und 4 neu.
+
 16
+
 Fassung vom 28. März 2007.
-17
 GS 5-594, 9-131, 14-480.
+
+17
 18
-GS 13-116.
 19
-GS 9-272.
 20
-GS 14-351.
 21
-RGS II 323, GS 2-432.
 22
-GS 3-51, 11-272.
 23
-GS 6-335.
 24
+
+GS 13-116.
+GS 9-272.
+GS 14-351.
+RGS II 323, GS 2-432.
+GS 3-51, 11-272.
+GS 6-335.
 GS 5-603.
-25
-GS 10-251.
 
 14
 
 451.100
+25
 26
-In Kraft getreten am 1. Januar 1974 (GS 16-325); Änderungen vom 28. April 1989 am 1. Januar 1990 (Abl 1989 1233), vom 19. April 2000 am 1. Januar 2001 (Abl 2000 1900, vom 28.
-März 2007 am 1. Januar 2008 (Abl 2007 2398) und vom 19. September 2007 am 1. Juli 2008
-(Abl 2008 1314).
 
-SRSZ 1.2.2009
+GS 10-251.
+Abs. 1 aufgehoben am 25. September 2013.
+
+27
+
+Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
+In Kraft getreten am 1. Januar 1974 (GS 16-325); Änderungen vom 28. April 1989 am 1. Januar 1990 (Abl 1989 1233), vom 19. April 2000 am 1. Januar 2001 (Abl 2000 1900, vom 28.
+März 2007 am 1. Januar 2008 (Abl 2007 2398), vom 19. September 2007 am 1. Juli 2008 (Abl
+2008 1314), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) und vom 17.
+Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+28
+
+SRSZ 1.1.2015
 
 15
