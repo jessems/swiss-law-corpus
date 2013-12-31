@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997"
 title: "Verordnung vom 19. Juni 1995 über die Typengenehmigung von Strassenfahrzeugen (TGV)"
 short: "TGV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20130101-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Strassenfahrzeugen
 741.511
 
 (TGV)
-vom 19. Juni 1995 (Stand am 1. Januar 2013)
+vom 19. Juni 1995 (Stand am 1. Januar 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 12, 103, 104d Absatz 5 und 106 des
@@ -49,11 +49,6 @@ Typengenehmigung: die amtliche Bestätigung der Übereinstimmung eines
 Typs mit den einschlägigen technischen Anforderungen und seiner Eignung
 zum vorgesehenen Gebrauch;
 
-c.
-
-EG-Gesamtgenehmigung: die von einer Behörde eines EG-Mitgliedstaates
-nach EG-Recht erteilte Fahrzeug-Typengenehmigung;
-
 AS 1995 3997
 1
 SR 741.01
@@ -65,13 +60,19 @@ SR 930.11
 4
 Fassung gemäss Ziff. I 4 der V vom 11. Juni 2010 zur Bereinigung des sektoriellen Verordnungsrechts im Bereich Produktesicherheit, in Kraft seit 1. Juli 2010 (AS 2010 2749).
 5
-Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2501).
+Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998
+(AS 1998 2501).
 
 1
 
 741.511
 
 Strassenverkehr
+
+c.
+
+EG-Gesamtgenehmigung: die von einer Behörde eines EG-Mitgliedstaates
+nach EG-Recht erteilte Fahrzeug-Typengenehmigung;
 
 d.
 
@@ -114,31 +115,32 @@ mit EG-Gesamtgenehmigung;
 
 m.10 Konformitätsbewertung: schriftlicher Nachweis anhand eines Prüfberichtes
 einer in Anhang 2 aufgeführten Prüfstelle, dass ein Gegenstand den schweizerischen Vorschriften entspricht;
-n.11 Konformitätsbeglaubigung: schriftlicher Nachweis anhand eines Prüfberichtes einer ausländischen Prüfstelle, dass ein Gegenstand den schweizerischen
-Vorschriften entspricht.
 
 6
 7
 8
 9
 10
-11
 
 2
 
-Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2501).
-Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2501).
-Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2501).
-Eingefügt durch Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
-(AS 2007 95).
+Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998
+(AS 1998 2501).
+Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998
+(AS 1998 2501).
+Eingefügt durch Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998
+(AS 1998 2501).
 Eingefügt durch Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
 (AS 2007 95).
 Eingefügt durch Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
 (AS 2007 95).
 
-Typengenehmigung von Strassenfahrzeugen
+Typengenehmigung von Strassenfahrzeugen. V
 
 741.511
+
+n.11 Konformitätsbeglaubigung: schriftlicher Nachweis anhand eines Prüfberichtes einer ausländischen Prüfstelle, dass ein Gegenstand den schweizerischen
+Vorschriften entspricht.
 
 2. Kapitel: Typengenehmigung
 1. Abschnitt: Allgemeines
@@ -175,24 +177,19 @@ Befreiung von der Typengenehmigung
 genehmigung befreit und können bei der kantonalen Zulassungsstelle direkt angemeldet werden.15
 1bis …16
 2 …17
-3 Von der Typengenehmigung befreit sind für schweizerische Hersteller jährlich
 
-höchstens fünf von ihnen hergestellte Fahrzeuge oder Fahrgestelle des gleichen
-Typs, der gleichen Variante oder der gleichen Version.18
-4 Fahrzeuge und Fahrgestelle, die von der Typengenehmigung befreit sind, unterste-
-
-hen der Einzelprüfung19 bei der zuständigen kantonalen Zulassungsstelle.
-
+11
 12
 13
 14
 15
 16
 17
-18
-19
 
-Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2501).
+Eingefügt durch Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
+(AS 2007 95).
+Eingefügt durch Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998
+(AS 1998 2501).
 Eingefügt durch Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
 (AS 2007 95).
 Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
@@ -203,10 +200,6 @@ Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2501). Aufgehoben durc
 Ziff. I der V vom 10. Juni 2005, mit Wirkung seit 1. Okt. 2005 (AS 2005 4193).
 Aufgehoben durch Ziff. I der V vom 10. Juni 2005, mit Wirkung seit 1. Okt. 2005
 (AS 2005 4193).
-Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
-(AS 2005 4193).
-V vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge
-(VTS – SR 741.41).
 
 3
 
@@ -214,6 +207,13 @@ V vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge
 
 Strassenverkehr
 
+3 Von der Typengenehmigung befreit sind für schweizerische Hersteller jährlich
+
+höchstens fünf von ihnen hergestellte Fahrzeuge oder Fahrgestelle des gleichen
+Typs, der gleichen Variante oder der gleichen Version.18
+4 Fahrzeuge und Fahrgestelle, die von der Typengenehmigung befreit sind, unterste-
+
+hen der Einzelprüfung19 bei der zuständigen kantonalen Zulassungsstelle.
 5 Fahrzeugteile,
 
 Ausrüstungsgegenstände und Schutzvorrichtungen, die über ein
@@ -249,6 +249,33 @@ der Schweiz erteilt.
 
 Fahrgestelle wird ein Code zugeteilt. Dieser Code muss im Prüfbericht (Form.
 13.20 A) eingetragen werden.
+
+18
+19
+20
+21
+22
+23
+
+4
+
+Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
+(AS 2005 4193).
+V vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge
+(VTS – SR 741.41).
+Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
+(AS 2005 4193).
+Eingefügt durch Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
+(AS 2007 95).
+Fassung gemäss Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
+(AS 2007 95).
+Fassung gemäss Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
+(AS 2007 95).
+
+Typengenehmigung von Strassenfahrzeugen. V
+
+741.511
+
 4 Der Inhaber oder die Inhaberin der Typengenehmigung kann mit Zustimmung des
 
 Bundesamtes weitere Importeure ermächtigen, die Typengenehmigung zu verwenden oder diese an einen anderen Importeur abtreten.24
@@ -260,30 +287,6 @@ Fahrzeugsysteme, Ausrüstungsgegenstände und Schutzvorrichtungen
 1 Inhaber oder Inhaberin der Typengenehmigung ist, wer die Typengenehmigung
 
 erlangt.
-
-20
-21
-22
-23
-24
-
-4
-
-Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
-(AS 2005 4193).
-Eingefügt durch Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
-(AS 2007 95).
-Fassung gemäss Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
-(AS 2007 95).
-Fassung gemäss Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
-(AS 2007 95).
-Eingefügt durch Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
-(AS 2007 95).
-
-Typengenehmigung von Strassenfahrzeugen
-
-741.511
-
 2 Eine Typengenehmigung wird nur an Personen mit Wohn- oder Geschäftssitz in
 
 der Schweiz erteilt. Ausgenommen sind internationale Typengenehmigungen.
@@ -312,7 +315,24 @@ Verweigerung der Typengenehmigung
 
 Das Bundesamt verweigert die Typengenehmigung, wenn der Gegenstand nicht den
 schweizerischen Vorschriften entspricht oder die Verkehrssicherheit nicht gewährleistet ist.
+
+24
+25
+26
+
+Eingefügt durch Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
+(AS 2007 95).
+Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3310).
+Fassung gemäss Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
+(AS 2007 95).
+
+5
+
+741.511
 Art. 1127
+
+Strassenverkehr
 
 Bekanntgabe von Daten
 
@@ -328,27 +348,6 @@ ein Abrufsystem zugänglich machen.
 
 migungsverfahrens ermittelt wurden und nicht Inhalt der Typengenehmigung sind,
 an Behörden gestatten, sofern ausreichende Gründe vorliegen.
-
-25
-26
-27
-28
-
-Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3310).
-Fassung gemäss Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
-(AS 2007 95).
-Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3310).
-Fassung gemäss Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
-(AS 2007 95).
-
-5
-
-741.511
-
-Strassenverkehr
-
 4 Es gibt die Abgas-, Geräusch- und Treibstoffverbrauchswerte auf Anfrage hin
 
 bekannt.
@@ -384,6 +383,15 @@ Grundsatz
 1 Die Typengenehmigung wird erteilt, wenn der Fahrzeugtyp verkehrssicher ist und
 
 folgende Dokumente vorliegen:31
+
+27
+28
+29
+30
+31
+
+6
+
 a.
 
 eine EG-Gesamtgenehmigung;
@@ -391,6 +399,21 @@ eine EG-Gesamtgenehmigung;
 b.
 
 die EG-Teilgenehmigungen;
+
+Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3310).
+Fassung gemäss Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
+(AS 2007 95).
+Fassung gemäss Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
+(AS 2007 95).
+Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 1. Okt. 2000
+(AS 2000 2291).
+Fassung gemäss Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
+(AS 2007 95).
+
+Typengenehmigung von Strassenfahrzeugen. V
+
+741.511
 
 c.32 die Hersteller-Konformitätserklärungen mit Prüfbericht nach Artikel 14;
 oder
@@ -407,30 +430,7 @@ Art. 14
 Konformitätserklärung
 
 Die Konformitätserklärung wird anerkannt, wenn:
-a.34 der Hersteller oder die Herstellerin über die für die Durchführung der Prüfung notwendige Infrastruktur verfügt oder die Prüfung von einer akkredi29
-30
-31
-32
-33
-34
-
-6
-
-Fassung gemäss Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
-(AS 2007 95).
-Fassung gemäss Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
-Fassung gemäss Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
-(AS 2007 95).
-Fassung gemäss Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
-Eingefügt durch Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
-Fassung gemäss Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
-(AS 2007 95).
-
-Typengenehmigung von Strassenfahrzeugen
-
-741.511
-
-tierten oder von der Genehmigungsstelle des jeweiligen Landes benannten
+a.34 der Hersteller oder die Herstellerin über die für die Durchführung der Prüfung notwendige Infrastruktur verfügt oder die Prüfung von einer akkreditierten oder von der Genehmigungsstelle des jeweiligen Landes benannten
 Prüfstelle durchführen lässt;
 b.35 der Hersteller oder die Herstellerin eine systematische innerbetriebliche
 Qualitätskontrolle durchführt (z.B. belegt mit ISO 9001 bzw. EN 29001 Zertifizierung); und
@@ -453,6 +453,39 @@ Gesuch37
 
 zusammen mit dem entsprechenden Gesuchsformular und den darin verlangten
 Angaben beim Bundesamt einzureichen.38
+
+32
+33
+34
+35
+36
+
+37
+38
+
+Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 1. Okt. 2000
+(AS 2000 2291).
+Eingefügt durch Ziff. I der V vom 6. Sept. 2000, in Kraft seit 1. Okt. 2000
+(AS 2000 2291).
+Fassung gemäss Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
+(AS 2007 95).
+Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998
+(AS 1998 2501).
+VTS vom 19. Juni 1995 (SR 741.41; AS 1998 1188 1465 2352), TAFV 1 vom
+19. Juni 1995 (SR 741.412; AS 1998 2447), TAFV 2 vom 19. Juni 1995 (SR 741.413;
+AS 1998 2475), TAFV 3 vom 2. September 1998 (SR 741.414; AS 1998 2487)
+(siehe AS 1998 2501).
+Fassung gemäss Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
+(AS 2007 95).
+Fassung gemäss Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
+(AS 2007 95).
+
+7
+
+741.511
+
+Strassenverkehr
+
 2 Die Dokumente und Unterlagen müssen in deutscher, französischer, italienischer
 
 oder englischer Sprache vorliegen. Anderssprachige Dokumente und Unterlagen
@@ -468,38 +501,7 @@ einzureichen.40
 5 Das Bundesamt überprüft die Unterlagen und teilt Mängel oder Fehler dem Ge-
 
 suchsteller oder der Gesuchstellerin mit oder schickt die Unterlagen zurück.41
-
-35
-36
-
-37
-38
-39
-40
-41
-
-Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2501).
-VTS vom 19. Juni 1995 (SR 741.41; AS 1998 1188 1465 2352), TAFV 1 vom
-19. Juni 1995 (SR 741.412; AS 1998 2447), TAFV 2 vom 19. Juni 1995 (SR 741.413;
-AS 1998 2475), TAFV 3 vom 2. September 1998 (SR 741.414; AS 1998 2487)
-(siehe AS 1998 2501).
-Fassung gemäss Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
-(AS 2007 95).
-Fassung gemäss Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
-(AS 2007 95).
-Fassung gemäss Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
-(AS 2007 95).
-Eingefügt durch Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
-(AS 2007 95).
-Eingefügt durch Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
-(AS 2007 95).
-
-7
-
-741.511
 Art. 16a42
-
-Strassenverkehr
 
 Aufbewahrung der Unterlagen
 
@@ -520,7 +522,43 @@ fungen provisorisch zulassen.
 3 Prüfstellen müssen auf der Basis internationaler Normen ihre Kompetenz nach-
 
 weisen.47
+
+39
+40
+41
+42
+43
+44
+45
+46
+47
+
+8
+
+Fassung gemäss Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
+(AS 2007 95).
+Eingefügt durch Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
+(AS 2007 95).
+Eingefügt durch Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
+(AS 2007 95).
+Eingefügt durch Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291). Fassung gemäss Ziff. I
+der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007 (AS 2007 95).
+Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 1. Okt. 2000
+(AS 2000 2291).
+Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 1. Okt. 2000
+(AS 2000 2291).
+Fassung gemäss Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
+(AS 2007 95).
+Fassung gemäss Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
+(AS 2007 95).
+Eingefügt durch Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
+(AS 2007 95).
+
+Typengenehmigung von Strassenfahrzeugen. V
+
 Art. 1848
+
+741.511
 
 Prüfung
 
@@ -545,37 +583,6 @@ Vorführung
 1 Der Gesuchsteller oder die Gesuchstellerin führt den angemeldeten Gegenstand in
 
 Originalausführung oder unter Angabe der bereits vorgenommenen Änderungen vor.
-42
-43
-44
-45
-46
-47
-48
-49
-50
-
-8
-
-Eingefügt durch Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291). Fassung gemäss Ziff. I
-der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007 (AS 2007 95).
-Fassung gemäss Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
-Fassung gemäss Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
-Fassung gemäss Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
-(AS 2007 95).
-Fassung gemäss Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
-(AS 2007 95).
-Eingefügt durch Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
-(AS 2007 95).
-Fassung gemäss Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
-Aufgehoben durch Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291). Fassung gemäss
-Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007 (AS 2007 95).
-SR 741.41
-
-Typengenehmigung von Strassenfahrzeugen
-
-741.511
-
 2 Er oder Sie ist für den serienkonformen und betriebssicheren Zustand des Prüf-
 
 gegenstandes und, wenn auf dem Anmeldeformular verlangt, auch für das sichere
@@ -590,6 +597,29 @@ Ort der technischen Prüfung
 
 Die Prüfstelle bestimmt den Ort der Prüfung. Sofern geeignete Räume, Einrichtungen und Prüfstrecken vorhanden sind, kann sie beispielsweise auch beim Importeur
 oder beim Hersteller durchgeführt werden.
+
+48
+49
+50
+51
+52
+
+Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 1. Okt. 2000
+(AS 2000 2291).
+Aufgehoben durch Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291). Fassung gemäss
+Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007 (AS 2007 95).
+SR 741.41
+Satz aufgehoben durch Ziff. I der V vom 6. Sept. 2000, mit Wirkung seit 1. Okt. 2000
+(AS 2000 2291).
+Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 1. Okt. 2000
+(AS 2000 2291).
+
+9
+
+741.511
+
+Strassenverkehr
+
 Art. 2253
 Art. 23
 
@@ -620,22 +650,6 @@ Schutzvorrichtungen gleichzeitig mit der Typengenehmigung ein Konformitätszeich
 
 Importeure von Fahrzeugteilen, Ausrüstungsgegenständen oder Schutzvorrichtungen müssen, auch wenn für den betreffenden Gegenstand ein Konformitätszeichen vorliegt, gewährleisten, dass die Typengenehmigung erteilt ist.54
 
-51
-52
-53
-54
-
-Satz aufgehoben durch Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
-Fassung gemäss Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
-Aufgehoben durch Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
-Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2501).
-
-9
-
-741.511
-
-Strassenverkehr
-
 3. Kapitel: Konformitätsüberprüfung
 Art. 26
 
@@ -645,6 +659,27 @@ Grundsätze
 2 Die Konformitätsüberprüfung wird vom Bundesamt anhand von Dokumenten und
 
 Unterlagen oder in Zusammenarbeit mit der zuständigen Prüfstelle durchgeführt.56
+
+53
+54
+55
+56
+
+10
+
+Aufgehoben durch Ziff. I der V vom 6. Sept. 2000, mit Wirkung seit 1. Okt. 2000
+(AS 2000 2291).
+Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998
+(AS 1998 2501).
+Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
+(AS 2009 5805).
+Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
+(AS 2009 5805).
+
+Typengenehmigung von Strassenfahrzeugen. V
+
+741.511
+
 3 Die Kosten der Konformitätsüberprüfung sowie der sich daraus ergebenden Mass-
 
 nahmen trägt der Inhaber oder die Inhaberin der Typengenehmigung. Liegt eine ausländische Typengenehmigung vor, ist der Importeur kostenpflichtig.57
@@ -682,32 +717,6 @@ die Durchführung einer endgültigen Stichprobe nach Artikel 30 verlangt.60
 2 In gleicher Weise wird auch aufgrund des negativen Ergebnisses einer ausländi-
 
 schen Konformitätsüberprüfung vorgegangen.
-
-55
-56
-57
-58
-59
-60
-
-10
-
-Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
-(AS 2009 5805).
-Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
-(AS 2009 5805).
-Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2501).
-Eingefügt durch Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
-(AS 2007 95).
-Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
-(AS 2009 5805).
-Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
-(AS 2009 5805).
-
-Typengenehmigung von Strassenfahrzeugen
-
-741.511
-
 Art. 2961
 Art. 30
 
@@ -717,6 +726,30 @@ Endgültige Stichprobe
 
 Stichprobe, so legt das Bundesamt nach Absprache mit ihm oder ihr die benötigte
 Anzahl Prüfgegenstände fest.
+
+57
+58
+59
+60
+61
+
+Fassung gemäss Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998
+(AS 1998 2501).
+Eingefügt durch Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
+(AS 2007 95).
+Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
+(AS 2009 5805).
+Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
+(AS 2009 5805).
+Aufgehoben durch Ziff. I der V vom 14. Okt. 2009, mit Wirkung seit 1. April 2010
+(AS 2009 5805).
+
+11
+
+741.511
+
+Strassenverkehr
+
 2 Ist das Ergebnis der endgültigen Stichprobe negativ, so findet Artikel 31b Anwen-
 
 dung.62
@@ -745,30 +778,6 @@ migung entziehen.
 3 Wird einem Inhaber oder einer Inhaberin die Typengenehmigung entzogen, so
 
 dürfen sie Gegenstände des entsprechenden Typs nicht mehr neu in Verkehr bringen. Das Bundesamt teilt dies den Zulassungsbehörden schriftlich mit.65
-
-61
-62
-63
-64
-65
-
-Aufgehoben durch Ziff. I der V vom 14. Okt. 2009, mit Wirkung seit 1. April 2010
-(AS 2009 5805).
-Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
-(AS 2009 5805).
-Titel eingefügt durch Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
-(AS 2009 5805).
-Fassung gemäss Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
-(AS 2007 95).
-Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
-(AS 2009 5805).
-
-11
-
-741.511
-
-Strassenverkehr
-
 3bis In schwerwiegenden Fällen kann das Bundesamt veranlassen, dass betroffene
 Gegenstände ausser Verkehr gesetzt werden.66
 4 Eine aufgrund einer ausländischen Genehmigung (beispielsweise einer EG-Ge-
@@ -779,6 +788,29 @@ wurde.
 5 Das Bundesamt hebt die Entzugsverfügung auf, wenn der Entzugsgrund weggefal-
 
 len ist.
+62
+63
+64
+65
+66
+
+12
+
+Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
+(AS 2009 5805).
+Titel eingefügt durch Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
+(AS 2009 5805).
+Fassung gemäss Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
+(AS 2007 95).
+Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
+(AS 2009 5805).
+Eingefügt durch Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
+(AS 2009 5805).
+
+Typengenehmigung von Strassenfahrzeugen. V
+
+741.511
+
 6 Der Entzug der Typengenehmigung lässt die Rückruf-, Kontroll- und Instandstel-
 
 lungspflichten unberührt.
@@ -812,29 +844,6 @@ Typ, einen Rückruf anordnen.
 2 Der Inhaber oder die Inhaberin der Typengenehmigung hat die Rückrufaktion nach
 
 der Anordnung zu starten. Er oder sie muss alle von ihm oder ihr in Verkehr gebrachten oder zum Verkauf bereitgestellten Gegenstände des gleichen Typs zurückrufen, kontrollieren und instand stellen.
-
-66
-67
-68
-69
-70
-
-12
-
-Eingefügt durch Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
-(AS 2009 5805).
-Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2501).
-Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
-(AS 2009 5805).
-Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
-(AS 2009 5805).
-Eingefügt durch Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
-(AS 2009 5805).
-
-Typengenehmigung von Strassenfahrzeugen
-
-741.511
-
 3 Die Kontroll- und Instandstellungsaktion ist in höchstens zwölf Monaten seit der
 Anordnung durchzuführen. Das Bundesamt ist laufend über den Stand der Arbeiten
 zu informieren.
@@ -842,7 +851,27 @@ zu informieren.
 
 vom genehmigten Typ abweichende Gegenstand die schweizerischen Vorschriften
 erfüllt.
+
+67
+68
+69
+70
+
+Eingefügt durch Ziff. I der V vom 2. Sept. 1998, in Kraft seit 1. Okt. 1998
+(AS 1998 2501).
+Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
+(AS 2009 5805).
+Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
+(AS 2009 5805).
+Eingefügt durch Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
+(AS 2009 5805).
+
+13
+
+741.511
 Art. 31c71
+
+Strassenverkehr
 
 Mangelnde Verkehrssicherheit
 
@@ -883,27 +912,30 @@ Vorschuss
 
 Das Bundesamt kann in begründeten Fällen Gebührenvorschuss verlangen. Wird er
 nicht geleistet, so unterbleibt die Amtshandlung.
-71
-72
-73
-
-Eingefügt durch Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
-(AS 2009 5805).
-Fassung gemäss Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
-Fassung gemäss Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
-(AS 2007 95).
-
-13
-
-741.511
 Art. 37
-
-Strassenverkehr
 
 Gebührenzuschlag
 
 Das Bundesamt kann Zuschläge bis zu 50 Prozent auf der Gebühr nach Anhang 3
 erheben, namentlich wenn:
+
+71
+72
+73
+
+14
+
+Eingefügt durch Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
+(AS 2009 5805).
+Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 1. Okt. 2000
+(AS 2000 2291).
+Fassung gemäss Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
+(AS 2007 95).
+
+Typengenehmigung von Strassenfahrzeugen. V
+
+741.511
+
 a.74 Amtshandlungen auf begründetes Ersuchen des Antragstellers oder der Antragstellerin ausnahmsweise prioritär behandelt werden;
 b.
 
@@ -957,11 +989,8 @@ a.
 
 die Amtshandlung in seinem Interesse liegt;
 
-b.77
-
-eine Änderung der Typengenehmigung ohne Verschulden des Gesuchstellers
+b.77 eine Änderung der Typengenehmigung ohne Verschulden des Gesuchstellers
 oder der Gesuchstellerin vorgenommen werden muss.
-
 Art. 40
 
 Verfügung
@@ -973,28 +1002,33 @@ Fälligkeit
 
 1 Die Gebühr wird fällig:
 
-a.
 74
 75
 76
 77
 
-14
+a.
 
 mit der Mitteilung an die gebührenpflichtige Person;
-Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3310).
-Aufgehoben durch Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
-Aufgehoben durch Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
-Fassung gemäss Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
-
-Typengenehmigung von Strassenfahrzeugen
 
 b.
 
+im Falle der Anfechtung mit der Rechtskraft des Beschwerdeentscheides.
+
+Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3310).
+Aufgehoben durch Ziff. I der V vom 6. Sept. 2000, in Kraft seit 1. Okt. 2000
+(AS 2000 2291).
+Aufgehoben durch Ziff. I der V vom 6. Sept. 2000, in Kraft seit 1. Okt. 2000
+(AS 2000 2291).
+Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 1. Okt. 2000
+(AS 2000 2291).
+
+15
+
 741.511
 
-im Falle der Anfechtung mit der Rechtskraft des Beschwerdeentscheides.
+Strassenverkehr
 
 2 Die Zahlungsfrist beträgt 30 Tage ab Eintritt der Fälligkeit.
 
@@ -1044,6 +1078,8 @@ gen erlassen. In besonderen Fällen kann es Ausnahmen von einzelnen Bestimmungen
 82
 83
 
+16
+
 Fassung gemäss Ziff. II 65 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
 (AS 2006 4705).
 Aufgehoben durch Ziff. II 65 der V vom 8. Nov. 2006 über die Anpassung von
@@ -1056,13 +1092,12 @@ Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
 Fassung gemäss Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007
 (AS 2007 95).
-Fassung gemäss Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
+Fassung gemäss Ziff. I der V vom 6. Sept. 2000, in Kraft seit 1. Okt. 2000
+(AS 2000 2291).
 
-15
+Typengenehmigung von Strassenfahrzeugen. V
 
 741.511
-
-Strassenverkehr
 
 2 Es kann zusätzlich zur Konformitätsüberprüfung nach Artikel 26 ff. die Feldüber-
 
@@ -1088,13 +1123,14 @@ Diese Verordnung tritt am 1. Oktober 1995 in Kraft.
 
 84
 
-16
-
 SR 741.51
 
-Typengenehmigung von Strassenfahrzeugen
+17
 
 741.511
+
+Strassenverkehr
+
 Anhang 185
 (Art. 3)
 
@@ -1137,26 +1173,27 @@ Schweiz das entsprechende Reglement ratifiziert hat.
 86
 87
 
-Lichter
+18
+
+Lichter:
 – obligatorische und fakultative Beleuchtungs- und optische Warnvorrichtungen;
 – automatische Licht-Ein- und Umschaltgeräte;
-
 Bereinigt gemäss Ziff. II Abs. 1 der V vom 2. Sept. 1998 (AS 1998 2501), Ziff. II Abs. 2
 der V vom 6. Sept. 2000 (AS 2000 2291), Ziff. I der V vom 3. Juli 2002 (AS 2002 3309),
 Ziff. II der V vom 21. Aug. 2002 (AS 2002 3310), Art. 29 Abs. 2 Ziff. 5 der V vom 29.
-Nov. 2002 über die Beförderung gefährlicher Güter auf der Strasse (AS 2002 4212),
-Ziff. I der V vom 29. März 2006 (AS 2006 1681), Ziff. II Abs. 1 der V vom 29. Nov.
-2006 (AS 2007 95) und vom 14. Okt. 2009, in Kraft seit 1. April 2010 (AS 2009 5805).
+Nov. 2002 über die Beförderung gefährlicher Güter auf der Strasse (AS 2002 4212), Ziff.
+I der V vom 29. März 2006 (AS 2006 1681), Ziff. II Abs. 1 der V vom 29. Nov. 2006 (AS
+2007 95), vom 14. Okt. 2009 (AS 2009 5805) und Ziff. I der V vom 29. Nov. 2013, in
+Kraft seit 1. Jan. 2014 (AS 2013 4703).
 SR 510.710
 SR 741.41
 
-17
+Typengenehmigung von Strassenfahrzeugen. V
+
+–
+–
 
 741.511
-–
-–
-
-Strassenverkehr
 
 Vorrichtungen für Blendschutz und zur Änderung der Lichtwirkung;
 vorgeschriebene Rückstrahler.
@@ -1164,10 +1201,12 @@ vorgeschriebene Rückstrahler.
 Ausgenommen sind:
 – Lichter, Lichtmaschinen und Rückstrahler von Fahrrädern;
 – Arbeitslichter;
-– Suchlampen nach Artikel 110 Absatz 3 Buchstabe a VTS;
 – Taxikennlampen und Lichter zur Kontrolle der Taxuhr nach Artikel 110
 Absatz 2 Buchstabe b VTS;
-– beleuchtete Aufschriften der Polizei nach Artikel 110 Absatz 3 Buchstabe c VTS.
+– Suchlampen nach Artikel 110 Absatz 3 Buchstabe a VTS;
+– beleuchtete Aufschriften der Polizei nach Artikel 110 Absatz 3 Buchstabe c VTS;
+– Tagfahrlichter nach Artikel 179a Absatz 2 Buchstabe f VTS;
+– gelbe Lichter nach Artikel 193 Absatz 1 Buchstabe s VTS.
 2.2
 
 Signalvorrichtungen
@@ -1200,19 +1239,7 @@ für den Fahrzeugbetrieb;
 
 88
 
-18
-
 SR 741.11
-
-Typengenehmigung von Strassenfahrzeugen
-
-–
-–
-
-741.511
-
-Funkanlagen;
-Teile der Fahrzeugelektronik, die das Abgas-, Geräusch- oder Leistungsverhalten beeinflussen und nicht der für den Fahrzeugtyp genehmigten Ausführung entsprechen.
 
 19
 
@@ -1220,6 +1247,17 @@ Teile der Fahrzeugelektronik, die das Abgas-, Geräusch- oder Leistungsverhalten
 
 Strassenverkehr
 
+–
+–
+
+Funkanlagen;
+Teile der Fahrzeugelektronik, die das Abgas-, Geräusch- oder Leistungsverhalten beeinflussen und nicht der für den Fahrzeugtyp genehmigten Ausführung entsprechen.
+
+20
+
+Typengenehmigung von Strassenfahrzeugen. V
+
+741.511
 Anhang 289
 (Art. 17, 18 und 21)
 
@@ -1281,16 +1319,16 @@ gefährliche Flüssigkeiten transportieren
 
 90
 
-20
-
 Fassung gemäss Ziff. II Abs. 2 der V vom 14. Okt. 2009 (AS 2009 5805). Bereinigt
 gemäss Ziff. I 4 der V vom 7. Dez. 2012 (Neue gesetzliche Grundlagen im Messwesen),
 in Kraft seit 1. Jan. 2013 (AS 2012 7065).
 SR 741.41
 
-Typengenehmigung von Strassenfahrzeugen
+21
 
 741.511
+
+Strassenverkehr
 
 Prüfstellen
 
@@ -1354,12 +1392,11 @@ Grundstrasse 2
 Elektrotechnische Prüfung von Elektro-,
 Solar- und Hybridfahrzeugen usw.
 
-21
+22
+
+Typengenehmigung von Strassenfahrzeugen. V
 
 741.511
-
-Strassenverkehr
-
 Anhang 391
 (Art. 32)
 
@@ -1435,8 +1472,6 @@ Typengenehmigung aufgrund von Verzeichnissen erhoben
 
 92
 
-22
-
 Bereinigt gemäss Ziff. II Abs. 1 der V vom 2. Sept. 1998 (AS 1998 2501), Ziff. II
 Abs. 2 der V vom 6. Sept. 2000 (AS 2000 2291), Ziff. II der V vom 21. Aug. 2002
 (AS 2002 3310), Ziff. II der V vom 10. Juni 2005 (AS 2005 4193) und Ziff. II Abs. 1
@@ -1444,11 +1479,13 @@ vom 29. Nov. 2006 (AS 2007 95) und vom 14. Okt. 2009, in Kraft seit 1. April 201
 (AS 2009 5805).
 SR 741.51
 
+23
+
 741.511
 
-Typengenehmigung von Strassenfahrzeugen
-
 4
+
+Strassenverkehr
 
 Gebühren für die Genehmigungen von Fahrzeugteilen
 Fahrzeugsystemen, Ausrüstungsgegenständen und
@@ -1522,6 +1559,8 @@ Abgabe von Emissions- und Treibstoffverbrauchsdaten auf Liste oder EDV-Trägern
 
 8.3
 
+24
+
 500.–
 100.–
 
@@ -1536,14 +1575,12 @@ Grundgebühr für das Vorbereiten einer kundenspezifischen Datenbank
 
 Nach Zeitaufwand
 
-23
-
 741.511
+
+Typengenehmigung von Strassenfahrzeugen. V
 
 Grundgebühr pro CD (inbegriffen max. drei Datenbank-Module), je nach Datenumfang
 jedes weitere Datenbank-Modul, je nach Datenumfang
-
-Strassenverkehr
 
 120.– bis 180.–
 40.– bis 60.–
@@ -1561,30 +1598,37 @@ Spezielle Auswertungen auf Listen oder Datenträgern
 
 Nach Zeitaufwand
 
-24
-
-Typengenehmigung von Strassenfahrzeugen
-
-741.511
-Anhang 493
-
-93
-
-Bereinigt gemäss Ziff. II Abs. 1 der V vom 2. Sept. 1998 (AS 1998 2501), Ziff. II Abs. 2
-der V vom 6. Sept. 2000 (AS 2000 2291) und Ziff. II der V vom 21. Aug. 2002, in Kraft
-seit 1. Jan. 2003 (AS 2002 3310). Aufgehoben durch Ziff. II Abs. 3 der V vom
-29. Nov. 2006, mit Wirkung seit 1. Febr. 2007 (AS 2007 95).
-
 25
 
 741.511
 
 Strassenverkehr
 
+Anhang 493
+
+93
+
+26
+
+Bereinigt gemäss Ziff. II Abs. 1 der V vom 2. Sept. 1998 (AS 1998 2501), Ziff. II Abs. 2
+der V vom 6. Sept. 2000 (AS 2000 2291) und Ziff. II der V vom 21. Aug. 2002, in Kraft
+seit 1. Jan. 2003 (AS 2002 3310). Aufgehoben durch Ziff. II Abs. 3 der V vom
+29. Nov. 2006, mit Wirkung seit 1. Febr. 2007 (AS 2007 95).
+
+Typengenehmigung von Strassenfahrzeugen. V
+
+741.511
 Anhang 594
 
 94
 
-26
+Aufgehoben durch Ziff. II al. 3 der V vom 6. Sept. 2000, mit Wirkung seit 1. Okt. 2000
+(AS 2000 2291).
 
-Aufgehoben durch Ziff. II al. 3 der V vom 6. Sept. 2000 (AS 2000 2291).
+27
+
+741.511
+
+28
+
+Strassenverkehr
