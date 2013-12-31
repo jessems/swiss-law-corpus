@@ -4,8 +4,8 @@ sr: "642.141"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/158"
 title: "Verordnung vom 9. März 2001 über die Anwendung des Steuerharmonisierungsgesetzes im interkantonalen Verhältnis"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/158/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-158-20010101-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/158/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-158-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,21 +13,14 @@ format: "pdf"
 Verordnung
 über die Anwendung des Steuerharmonisierungsgesetzes
 im interkantonalen Verhältnis
-vom 9. März 2001 (Stand am 24. April 2001)
+vom 9. März 2001 (Stand am 1. Januar 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 74 des Bundesgesetzes vom 14. Dezember 19901
 über die direkten Steuern der Kantone und Gemeinden (StHG),
 verordnet:
 
-Art. 1
-
-Wohnsitzwechsel zwischen Kantonen mit unterschiedlichen
-Bemessungssystemen
-
-Bei einem Wechsel des steuerrechtlichen Wohnsitzes zwischen Kantonen mit unterschiedlichen Systemen der zeitlichen Bemessung sind die Regeln des kantonalen
-Rechts über den Wohnsitzwechsel im internationalen Verhältnis anwendbar, die die
-zeitliche Bemessung der Steuerpflicht betreffen.
+Art. 12
 Art. 2
 
 In mehreren Kantonen steuerpflichtige Personen
@@ -37,9 +30,10 @@ In mehreren Kantonen steuerpflichtige Personen
 auf Grund wirtschaftlicher Zugehörigkeit in anderen Kantonen als im
 Wohnsitz- oder im Sitzkanton eine Steuerpflicht, so wird auch in diesen Kantonen
 ein Veranlagungsverfahren durchgeführt.
+
 2 Wer in mehreren Kantonen steuerpflichtig ist, kann seine Steuererklärungspflicht
 
-durch Einreichung einer Kopie der Steuererklärung des Wohnsitz- oder des Sitzkantons erfüllen. Vorbehalten bleiben die Fälle, in denen in einem Kanton ein anderers System der zeitlichen Bemessung als im Wohnsitzkanton gilt.
+durch Einreichung einer Kopie der Steuererklärung des Wohnsitz- oder des Sitzkantons erfüllen.3
 3 Die Steuerbehörde des Wohnsitz- oder des Sitzkantons teilt den Steuerbehörden
 
 der anderen Kantone ihre Steuerveranlagung einschliesslich der interkantonalen
@@ -56,12 +50,16 @@ a.
 
 der Kanton, in dem sich der grösste Teil der steuerbaren Werte einer Person
 befindet, die keinen steuerrechtlichen Wohnsitz, Aufenthalt oder Sitz in der
-Schweiz hat und auf Grund wirtschaftlicher Zugehörigkeit in mehreren
-Kantonen steuerpflichtig ist;
+Schweiz hat und auf Grund wirtschaftlicher Zugehörigkeit in mehreren Kantonen steuerpflichtig ist;
 
 AS 2001 1058
 1
 SR 642.14
+2
+Aufgehoben durch Anhang Ziff. II 3 der V vom 14. Aug. 2013 über die zeitliche Bemessung der direkten Bundessteuer, mit Wirkung seit 1. Jan. 2014 (AS 2013 2773).
+3
+Fassung gemäss Anhang Ziff. II 3 der V vom 14. Aug. 2013 über die zeitliche Bemessung
+der direkten Bundessteuer, in Kraft seit 1. Jan. 2014 (AS 2013 2773).
 
 1
 
@@ -76,7 +74,7 @@ einer juristischen Person befindet, der während einer Steuerperiode von einem K
 
 c.
 
-der Wohnsitzkanton am Ende der Steuerperiode, bei Anwendung von Artikel 38 Absatz 4 StHG in Kantonen mit einjähriger Postnumerandobesteuerung.
+…4
 
 Art. 4
 
@@ -84,7 +82,8 @@ Quellensteuer
 
 Der Wechsel des steuerrechtlichen Wohnsitzes in einen anderen Kanton hat auf die
 Besteuerung des Einkommens aus unselbstständiger Erwerbstätigkeit von Personen,
-die nach den Artikeln 32, 33 und 34 Absatz 2 StHG steuerpflichtig sind, die gleichen Auswirkungen wie ein Wegzug des Steuerpflichtigen aus der Schweiz oder die
+die nach den Artikeln 32, 33 und 34 Absatz 2 StHG steuerpflichtig sind, die gleichen
+Auswirkungen wie ein Wegzug des Steuerpflichtigen aus der Schweiz oder die
 Begründung eines Wohnsitzes in der Schweiz.
 Art. 5
 
@@ -95,7 +94,8 @@ im interkantonalen Verhältnis
 
 3 Buchstaben d und e und 24 Absatz 4 StHG in einem anderen Kanton muss der
 Steuerpflichtige den Veranlagungsbehörden der beteiligten Kantone Auskunft über
-den gesamten Ablauf der Ersatzbeschaffung erteilen sowie die entsprechenden Belege vorlegen.
+den gesamten Ablauf der Ersatzbeschaffung erteilen sowie die entsprechenden
+Belege vorlegen.
 2 Der Kanton, der die Ersatzbeschaffung gewährt, teilt seinen Entscheid der Veran-
 
 lagungsbehörde des Kantons mit, wo sich das Ersatzgrundstück befindet.
@@ -105,4 +105,8 @@ Inkrafttreten
 
 Diese Verordnung tritt rückwirkend auf den 1. Januar 2001 in Kraft.
 
+4
+
 2
+
+Aufgehoben durch Anhang Ziff. II 3 der V vom 14. Aug. 2013 über die zeitliche Bemessung der direkten Bundessteuer, mit Wirkung seit 1. Jan. 2014 (AS 2013 2773).
