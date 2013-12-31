@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "131.2"
 title: "Verordnung des Regierungsrates über das Rechnungswesen der Gemeinden"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/131.2/versions/227/show_as_json"
+version: "2014-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/131.2/versions/863/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18391"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Regierungsrates über das Rechnungswesen der Gemeinden
 
-vom 16.05.2000 (Stand 01.01.2004)
+vom 16.05.2000 (Stand 01.01.2014)
 
 # 1. Allgemeine Bestimmungen
 
@@ -134,6 +134,7 @@ vom 16.05.2000 (Stand 01.01.2004)
 <sup>2</sup> Die Mindestabschreibungssätze betragen:
 
 - 1. bei Tief- und Hochbauten (inkl. Landkosten);
+- 1a. \* bei Schulbauten (inkl. Landkosten) linear
 - 2. bei Investitionsbeiträgen;
 - 3. bei Mobilien, Maschinen und Fahrzeugen;
 - 4. bei übrigen Sachgütern;
@@ -167,9 +168,7 @@ Der lineare Abschreibungssatz von 4 % darf ausserhalb fachtechnischer Empfehlung
 
 <sup>1</sup> Zweckverbände und Betriebe für Ver- und Entsorgung können die fachspezifischen Abschreibungsrichtlinien anwenden.
 
-###### § 17 \* Schulbauten
-
-<sup>1</sup> Bei Investitionen für Schulbauten können die Abschreibungen in Anlehnung an § 15 der Verordnung des Regierungsrates zum Gesetz über Beitragsleistungen an die Kosten der Volksschule und des Kindergartens um ein Jahr verzögert erfolgen.
+###### § 17 \* …
 
 # 3. Hauptrechnung und Sonderrechnungen
 
@@ -367,7 +366,9 @@ ABl. 20/2000
 | § 12 Abs. 6 | 09.12.2003 | 01.01.2004 | geändert | 49/2003 |
 | § 12 Abs. 7 | 09.12.2003 | 01.01.2004 | geändert | 49/2003 |
 | § 13 | 09.12.2003 | 01.01.2004 |  | 49/2003 |
+| § 13 Abs. 2, 1a. | 17.12.2013 | 01.01.2014 | eingefügt | 51/2013 |
 | § 17 | 09.12.2003 | 01.01.2004 |  | 49/2003 |
+| § 17 | 17.12.2013 | 01.01.2014 | aufgehoben | 51/2013 |
 | § 24a | 09.12.2003 | 01.01.2004 | eingefügt | 49/2003 |
 | § 24b | 09.12.2003 | 01.01.2004 | eingefügt | 49/2003 |
 | § 25a | 09.12.2003 | 01.01.2004 | eingefügt | 49/2003 |
