@@ -1,21 +1,21 @@
 ---
 jurisdiction: "SZ"
 number: "622.110"
-title: "Verordnung über Berufsbildung, Berufsberatung und Weiterbildung"
+title: "Gesetz über die Berufsbildung, Berufsberatung und Weiterbildung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/83588/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83592/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16923"
 format: "pdf-layout"
 ---
 
-# Verordnung über Berufsbildung, Berufsberatung und Weiterbildung[^1]
+# Gesetz über die Berufsbildung, Berufsberatung und Weiterbildung (BBWG)[^1]
 
 (Vom 17. Mai 2006)
 
 Der Kantonsrat des Kantons Schwyz,
 
-gestützt auf § 40 Buchstabe e der Kantonsverfassung[^2] und in Ausführung des Bundesgesetzes über die Berufsbildung vom 13. Dezember 2002,[^3] nach Einsicht in Bericht und Vorlage des Regierungsrates,
+in Ausführung des Bundesgesetzes über die Berufsbildung vom 13. Dezember 2002,[^2] nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
 
@@ -23,9 +23,9 @@ beschliesst:
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Diese Verordnung setzt das Bundesgesetz über die Berufsbildung um und regelt die berufliche Grundbildung, die höhere Berufsbildung, die berufsorientierte Weiterbildung für sämtliche Bereiche ausserhalb der Hochschulen sowie die Berufs-, Studien- und Laufbahnberatung.
+<sup>1</sup> Dieses Gesetz setzt das Bundesgesetz über die Berufsbildung um und regelt die berufliche Grundbildung, die höhere Berufsbildung, die berufsorientierte Weiterbildung für sämtliche Bereiche ausserhalb der Hochschulen sowie die Berufs-, Studien- und Laufbahnberatung.
 
-<sup>2</sup> Sie regelt im Weiteren die allgemeine Weiterbildung.
+<sup>2</sup> Es regelt im Weiteren die allgemeine Weiterbildung.
 
 ###### § 2 Zielsetzung
 
@@ -43,7 +43,7 @@ Die Berufsbildung ist eine gemeinsame Aufgabe von Bund, Kantonen, Anbietern der 
 
 <sup>2</sup> Er macht übergeordnete Vorgaben, sorgt für eine zweckmässige Organisation und erlässt die erforderlichen Vollzugsvorschriften. Dabei kann er Aufgaben und Kompetenzen Departementen, Ämtern und Anstalten sowie Dritten übertragen.
 
-<sup>3</sup> Er kann im Rahmen dieser Verordnung Vereinbarungen abschliessen und finanzielle Verpflichtungen eingehen. Vorbehalten bleibt die Zuständigkeit des Kantonsrates für Verträge, die Investitionsbeiträge oder die Beteiligung an interkantonalen Trägerschaften vorsehen.
+<sup>3</sup> Er kann im Rahmen dieses Gesetzes Vereinbarungen abschliessen und finanzielle Verpflichtungen eingehen. Vorbehalten bleibt die Zuständigkeit des Kantonsrates für Verträge, die Investitionsbeiträge oder die Beteiligung an interkantonalen Trägerschaften vorsehen.
 
 ###### § 5 Departement
 
@@ -151,7 +151,7 @@ Das Departement erhebt und analysiert regelmässig den Bedarf des Bildungsangebo
 
 <sup>3</sup> Der Regierungsrat regelt die Organisation und Durchführung.
 
-###### § 16 Berufsbildung Höhere
+###### § 16 Höhere Berufsbildung
 
 <sup>1</sup> Die höhere Berufsbildung dient auf der Tertiärstufe der Vermittlung und dem Erwerb von Qualifikationen, die für die Ausübung einer anspruchs- und verantwortungsvollen Berufstätigkeit erforderlich sind.
 
@@ -363,7 +363,7 @@ Für Leistungen, die der Kanton Dritten übertragen hat, übernimmt er die Koste
 
 <sup>1</sup> Die Schulleitung ist Beschwerdeinstanz gegen Verfügungen der Lehrpersonen.
 
-<sup>2</sup> Verfahren und Rechtsmittel richten sich im Weiteren nach der Verordnung über die Verwaltungsrechtspflege.[^4]
+<sup>2</sup> Verfahren und Rechtsmittel richten sich im Weiteren nach den Verwaltungsrechtspflegegesetz.[^3]
 
 <sup>3</sup> Abweichende Bestimmungen des Bundesrechts bleiben vorbehalten.
 
@@ -381,15 +381,15 @@ Die bisherige Regelung der Kantons- und Bundesbeiträge an die Institutionen der
 
 ###### § 43 c) Trägerschaft der Berufsvorbereitungsschulen
 
-<sup>1</sup> Der Kanton übernimmt innert fünf Jahren seit Inkrafttreten dieser Verordnung die Trägerschaft der von den Bezirken Schwyz und Höfe geführten Berufsvorbereitungsschulen (10. Schuljahr) und führt sie als Angebote zur Vorbereitung auf die berufliche Grundbildung (§ 12).
+<sup>1</sup> Der Kanton übernimmt innert fünf Jahren seit Inkrafttreten dieses Erlasses die Trägerschaft der von den Bezirken Schwyz und Höfe geführten Berufsvorbereitungsschulen (10. Schuljahr) und führt sie als Angebote zur Vorbereitung auf die berufliche Grundbildung (§ 12).
 
-<sup>2</sup> Der Kanton kann als neuer Träger, soweit Bedarf besteht, Lehrkräfte der Berufsvorbereitungsschulen übernehmen. Er reiht sie gemäss kantonaler Personal- und Besoldungsverordnung[^5] in die Lohnklassen und Lohnstufen ein.
+<sup>2</sup> Der Kanton kann als neuer Träger, soweit Bedarf besteht, Lehrkräfte der Berufsvorbereitungsschulen übernehmen. Er reiht sie gemäss kantonaler Personal- und Besoldungsverordnung[^4] in die Lohnklassen und Lohnstufen ein.
 
 <sup>3</sup> Der Regierungsrat kann für die Angebote zur Vorbereitung auf die berufliche Grundbildung Schulräume mieten.
 
 ###### § 44 d) Trägerschaft der kaufmännischen Berufsfachschulen
 
-<sup>1</sup> Der Kanton übernimmt innert fünf Jahren seit Inkrafttreten dieser Verordnung die Trägerschaft der beiden kaufmännischen Berufsschulen Schwyz und Lachen.
+<sup>1</sup> Der Kanton übernimmt innert fünf Jahren seit Inkrafttreten dieses Erlasses die Trägerschaft der beiden kaufmännischen Berufsschulen Schwyz und Lachen.
 
 <sup>2</sup> Der Regierungsrat kann für diese Schulen Schulräume mieten.
 
@@ -397,29 +397,29 @@ Die bisherige Regelung der Kantons- und Bundesbeiträge an die Institutionen der
 
 ###### § 45 2. Aufhebung und Änderung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung werden die folgenden Erlasse aufgehoben:
+<sup>1</sup> Mit dem Inkrafttreten dieses Erlasses werden die folgenden Erlasse aufgehoben:
 
-- a) Verordnung über die Berufsbildung und Berufsberatung vom 19. Mai 1983,[^6]
-- b) Verordnung über das landwirtschaftliche Bildungs- und Beratungswesen vom 18. Oktober 1978.[^7]
+- a) Verordnung über die Berufsbildung und Berufsberatung vom 19. Mai 1983,[^5]
+- b) Verordnung über das landwirtschaftliche Bildungs- und Beratungswesen vom 18. Oktober 1978.[^6]
 
-<sup>2</sup> Die Verordnung über die Mittelschulen vom 9. Mai 1973[^8] wird wie folgt geändert:
+<sup>2</sup> Die Verordnung über die Mittelschulen vom 9. Mai 1973[^7] wird wie folgt geändert:
 
 § 4 Abs. 1 Die Handelsmittelschule vermittelt berufliches Wissen und Können, verbunden mit einer guten Allgemeinbildung. Sie hat den Anforderungen der Berufsbildungsgesetzgebung zu entsprechen, sofern eine berufliche Grundbildung oder eine Berufsmaturität angeboten werden. In diesen Fällen beaufsichtigt das für die Berufsbildung zuständige Amt die Ausbildung.
 
-###### § 46 3. Referendum, Vollzug, Inkrafttreten
+###### § 46[^8] 3. Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung unterstellt.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
 <sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^9]
 
-[^1]: GS 21-66.
-[^2]: SRSZ 100.000.
-[^3]: SR 412.10.
-[^4]: SRSZ 234.110.
-[^5]: SRSZ 145.110.
-[^6]: GS 17-411 (SRSZ 622.110).
-[^7]: GS 17-99 (SRSZ 622.120).
-[^8]: GS 16-275 (SRSZ 623.110).
-[^9]: 1. Januar 2007 (Abl 2006 1942).
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 21-66 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^2]: SR 412.10.
+[^3]: SRSZ 234.110.
+[^4]: SRSZ 145.110.
+[^5]: GS 17-411 (SRSZ 622.110).
+[^6]: GS 17-99 (SRSZ 622.120).
+[^7]: GS 16-275 (SRSZ 623.110).
+[^8]: Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
+[^9]: 1. Januar 2007 (Abl 2006 1942); Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
