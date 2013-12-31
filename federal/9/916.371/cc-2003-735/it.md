@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/735"
 title: "Ordinanza del 26 novembre 2003 concernente il mercato delle uova (Ordinanza sulle uova, OU)"
 short: "OU"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/735/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-735-20120101-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/735/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-735-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente il mercato delle uova
 916.371
 
 (Ordinanza sulle uova, OU)
-del 26 novembre 2003 (Stato 1° gennaio 2012)
+del 26 novembre 2003 (Stato 1° gennaio 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 177 capoverso 1 della legge federale del 29 aprile 19981
@@ -65,7 +65,7 @@ Nuovo testo giusta il n. 58 dell’all. 4 all’O del 1° nov. 2006 sulle dogane
 916.371
 Art. 3
 
-Agricoltura
+Produzione agricola
 
 Importazione di prodotti di uova
 
@@ -121,11 +121,12 @@ Nuovo testo giusta il n. 58 dell’all. 4 all’O del 1° nov. 2006 sulle dogane
 1° mag. 2007 (RU 2007 1469).
 RS 631.0
 RS 631.01
-Nuovo testo giusta il n. I dell’O del 23 giu. 2004 (RU 2004 3061).
-
-Mercato delle uova
+Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° lug. 2004
+(RU 2004 3061).
 
 916.371
+
+O sulle uova
 
 dei Paesi stilato per la statistica del commercio estero inserito nella tariffa d’uso12
 nella versione del 1° gennaio 2004.
@@ -152,50 +153,7 @@ uova destinate al consumo spezzate o ridotte di prezzo e sulla procedura di asse
 4 I contributi non devono superare un terzo del valore di mercato del prodotto agri-
 
 colo all’inizio dell’azione.
-Art. 8
-
-Contributo d’investimento
-
-1 Su domanda, i produttori che hanno diritto ai pagamenti diretti in virtù dell’arti-
-
-colo 2 dell’ordinanza del 7 dicembre 199814 sui pagamenti diretti (OPD) e soddisfano le condizioni previste dal titolo 3a OPD, ricevono un contributo d’investimento
-per la ristrutturazione o la costruzione di una stalla. Esso viene versato esclusivamente per stalle con ovaiole, pollastrelle, pollastrelli, pulcini (esclusi i polli da
-ingrasso), galline e galli da allevamento (razze ovaiole e da ingrasso).15
-2 Non viene versato alcun contributo d’investimento per stalle con meno di una unità
-
-di bestiame grosso (UBG) e se per la ristrutturazione o la costruzione sono stati
-accordati crediti d’investimento giusta l’ordinanza del 7 dicembre 199816 sui miglioramenti strutturali.
-3 Il contributo d’investimento ammonta a 600 franchi per UBG, al massimo tuttavia
-alla metà dei costi di costruzione.
-
-12
-13
-14
-15
-16
-
-La tariffa d’uso può essere consultata e ordinata presso la Direzione generale delle
-dogane, Monbijoustrasse 40, 3003 Berna.
-Nuovo testo giusta il n. 58 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RU 2007 1469).
-RS 910.13
-Nuovo testo giusta il n. I dell’O del 23 giu. 2004 (RU 2004 3061).
-RS 913.1
-
-3
-
-916.371
-
-Agricoltura
-
-4 La domanda dev’essere presentata all’Ufficio federale prima dell’inizio dei lavori
-
-utilizzando il modulo previsto a tal fine e fornendo le informazioni utili. Dal
-1° ottobre 2006 non potranno più essere presentate domande.
-5 L’Ufficio federale versa il 50 per cento del contributo d’investimento dopo l’inizio
-
-dei lavori e il rimanente 50 per cento a progetto di costruzione ultimato. Il richiedente deve provare all’Ufficio federale l’inizio e la conclusione del progetto di
-costruzione mediante un’attestazione scritta della competente autorità comunale.
+Art. 814
 
 Sezione 5: Disposizioni finali
 Art. 9
@@ -203,33 +161,51 @@ Art. 9
 Esecuzione
 
 L’Ufficio federale esegue la presente ordinanza, in quanto essa non preveda altrimenti.
-Art. 1017
+
+12
+13
+14
+
+La tariffa d’uso può essere consultata e ordinata presso la Direzione generale delle
+dogane, Monbijoustrasse 40, 3003 Berna.
+Nuovo testo giusta il n. 58 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RU 2007 1469).
+Abrogato dal n. 13 dell’all. 9 dell’O del 23 ott. 2013 sui pagamenti diretti, con effetto dal
+1° gen. 2014 (RU 2013 4145).
+
+3
+
+916.371
+
+Produzione agricola
+
+Art. 1015
 Art. 11
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 7 dicembre 199818 concernente il mercato delle uova è abrogata.
+L’ordinanza del 7 dicembre 199816 concernente il mercato delle uova è abrogata.
 Art. 12
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-17
-18
+15
+16
 
 4
 
-Abrogato dal n. IV 73 dell'O del 22 ago. 2007 concernente l'aggiornamento formale del
+Abrogato dal n. IV 73 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 [RU 1999 126, 2001 2513, 2002 2841]
 
-Mercato delle uova
+O sulle uova
 
 916.371
-Allegato19
+Allegato17
 
-19
+17
 
 Abrogato dal n. 9 dell’all. 7 all’O del 26 ott. 2011 sulle importazioni agricole, con effetto
 dal 1° gen. 2012 (RU 2011 5325).
@@ -240,4 +216,4 @@ dal 1° gen. 2012 (RU 2011 5325).
 
 6
 
-Agricoltura
+Produzione agricola
