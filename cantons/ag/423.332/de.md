@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.332"
 title: "Verordnung über die Fachmittelschule"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/5681/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/5684/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1496"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Fachmittelschule (V FMS)
-Vom 19. Mai 2010 (Stand 1. August 2013)
+Vom 19. Mai 2010 (Stand 1. Januar 2014)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 12 und 17 des Dekrets über die Mittelschulen (Mittelschuldekret)
@@ -37,6 +37,12 @@ Note ausgedrückt. 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen 
 Die Fachlehrpersonen nehmen die Beurteilungen vor.
 1
 
+§ 2a * Nachteilsausgleich
+Schülerinnen und Schüler mit Behinderungen, bei denen die damit verbundenen
+Funktionsstörungen ärztlich beziehungsweise fachpsychologisch nachgewiesen sind,
+haben Anspruch auf einen angemessenen Nachteilsausgleich.
+1
+
 1)
 
 SAR 423.120
@@ -47,6 +53,13 @@ AGS 2010 S. 166
 1
 
 423.332
+2
+
+Die betreffenden Nachweise sind rechtzeitig vor Inanspruchnahme des Nachteilsausgleichs im Hinblick auf Promotionsentscheide und Prüfungen zu erbringen.
+3
+Über Art und Umfang der Massnahmen zum Nachteilsausgleich entscheidet im
+Rahmen von § 2 die Schulleitung.
+
 2. Promotionsentscheide und Zwischenbeurteilung
 § 3
 Promotionsentscheide
@@ -79,6 +92,7 @@ Ergibt das Mittel der Noten gemäss Absatz 3 und 4 einen Viertelswert, wird auf 
 nächsthöhere halbe oder ganze Note gerundet.
 § 5
 Definitive Aufnahme, Beförderung
+1
 Schülerinnen und Schüler werden nach der allfälligen Probezeit, welche bis zum
 Ende des 1. Semesters dauert, definitiv aufgenommen beziehungsweise am Ende des
 Schuljahrs in die nächsthöhere Klasse befördert, wenn in den Promotionsfächern
@@ -87,40 +101,39 @@ die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser
 ist als die Summe aller Notenabweichungen von 4 nach oben, und
 b)
 nicht mehr als vier Noten unter 4 erzielt wurden.
+
 2
+
+423.332
+2
+
 Liegen wichtige Gründe vor, können Schülerinnen und Schüler, welche die Voraussetzungen von Absatz 1 nicht erfüllen, definitiv aufgenommen beziehungsweise
 befördert werden, wenn ihnen für das Erreichen der Lernziele der entsprechenden
 Klasse eine günstige Prognose gestellt werden kann.
-1
-
 § 6
 Nichtbeförderung
 1
 Wer am Ende eines Schuljahrs die Voraussetzungen von § 5 erstmals nicht erfüllt,
 wird nicht befördert.
 2
-
-423.332
-2
-
 Eine freiwillige Repetition gilt als Nichtbeförderung.
-
 § 7
 Entlassung
+1
 Wer am Ende der Probezeit oder nach bereits einmal erfolgter Nichtbeförderung
 die Voraussetzungen von § 5 nicht beziehungsweise wiederum nicht erfüllt, wird aus
 der Schule entlassen.
-1
-
 § 8
 Zeugnis
-1
 Zeugnisse werden an den Promotionsterminen und am Ende des 3. Schuljahrs ausgestellt.
 2
 Das Zeugnis enthält die Noten sämtlicher Fächer, an den Promotionsterminen den
 Promotionsentscheid und in den Fällen von § 5 Abs. 2 eine zusätzliche Begründung.
+1
+
 § 9
 Zwischenbeurteilung
+1
 Die Zwischenbeurteilung ist eine Standortbestimmung. Sie wird jeweils am Ende
 des 1. Semesters vorgenommen.
 2
@@ -128,16 +141,16 @@ Die Promotionskonferenz nimmt die Zwischenbeurteilungen vor.
 3
 In den Promotions- beziehungsweise Abschlussfächern werden den Schülerinnen
 und Schülern die Noten der Beurteilung mitgeteilt.
-1
-
 § 10
 Gespräch
+1
 Ergibt die Zwischenbeurteilung eine für den weiteren Ausbildungsverlauf ungünstige Prognose, führt die zuständige Abteilungslehrperson mit der Schülerin oder dem
 Schüler ein Gespräch zur Klärung der Gründe und über die allenfalls zu treffenden
 Massnahmen.
 
-1
+3
 
+423.332
 3. Abschlussprüfung
 3.1. Prüfung
 § 11
@@ -153,17 +166,11 @@ Prüfungsziel, Inhalte und Anforderungen
 Die Schülerinnen und Schüler haben sich durch die Abschlussprüfung über die von
 der Schule vermittelten Kenntnisse und von Höheren Fachschulen beziehungsweise
 Fachhochschulen geforderte allgemeine Bildung auszuweisen.
-3
-
-423.332
 2
-
 Es sind die Fachkenntnisse und die Selbstständigkeit im Denken zu prüfen.
+3
 Inhalte und Anforderungen in den einzelnen Prüfungsfächern entsprechen den
 Lehrplanzielen.
-
-3
-
 § 13
 Prüfungsfächer
 Prüfungsfächer sind
@@ -193,6 +200,9 @@ Die Schülerinnen und Schüler teilen der Schulleitung bis spätestens sechs Mon
 vor Prüfungsbeginn die Prüfungsfächer ihrer Wahl gemäss Absatz 1 mit.
 1
 
+4
+
+423.332
 § 14
 Art und Dauer der Prüfungen
 Die Prüfungsfächer Deutsch, Französisch, Italienisch sowie Englisch werden
@@ -208,18 +218,14 @@ Prüfungsdauer, soweit erforderlich, von der Prüfungskommission Fachmittelschul
 
 § 15
 Prüfungsnoten
-1
 Die Ergebnisse in den einzelnen Prüfungen sind in ganzen und halben Noten auszudrücken. 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenügende Leistungen.
 2
 In denjenigen Fächern, die schriftlich und mündlich geprüft werden, entspricht die
 Prüfungsnote dem ungerundeten Mittel der schriftlichen und mündlichen Note.
+1
 
-4
-
-423.332
 § 16
 Verstösse gegen die Prüfungsordnung
-1
 Bei nachgewiesenen unredlichen Handlungen wird die ganze Abschlussprüfung
 auf Antrag der Prüfungskommission FMS durch das Departement Bildung, Kultur
 und Sport für ungültig erklärt. Die Kandidatinnen und Kandidaten sind vor Beginn
@@ -230,6 +236,7 @@ bei der ungültig erklärten Prüfung um den ersten Versuch gehandelt hat.
 3
 Auf Gesuch kann das letzte Schuljahr wiederholt werden. In diesem Fall zählen die
 Zeugnisnoten des Wiederholungsjahrs für den Abschluss.
+1
 
 3.2. Organisation
 § 17
@@ -243,7 +250,12 @@ sechs Vertreterinnen beziehungsweise Vertreter der Höheren Fachschulen und
 von Fachhochschulen,
 c) * je ein Mitglied der Schulleitungen der Neuen Kantonsschule Aarau und der
 Kantonsschulen Wettingen und Wohlen, welches für die administrative Geschäftsführung der Fachmittelschule zuständig ist, mit beratender Stimme.
+
+5
+
+423.332
 2
+
 Die Prüfungskommission ist insbesondere zuständig für
 a)
 die Leitung und Überwachung der Prüfungen,
@@ -269,10 +281,6 @@ einer Gruppe oder alleine eine grössere eigenständige schriftliche oder schrif
 kommentierte Arbeit erstellen und mündlich präsentieren.
 2
 Die selbstständige Arbeit wird mit einer Note entsprechend § 15 bewertet.
-
-5
-
-423.332
 § 19
 Abschlussfächer
 1
@@ -280,6 +288,7 @@ Abschlussfächer sind die Grundlagenfächer, die berufsfeldbezogenen Fächer der
 3. Klasse und die selbstständige Arbeit.
 § 20
 Abschlussnoten
+1
 In den geprüften Fächern wird die Abschlussnote aus dem Mittel von Vorschlagsund Prüfungsnote gebildet. Die Vorschlagsnote ist die Zeugnisnote des letzten Ausbildungsjahrs.
 2
 In den prüfungsfreien Fächern wird die Abschlussnote aus der Zeugnisnote des
@@ -289,16 +298,17 @@ Die Bewertung der selbstständigen Arbeit erfolgt aufgrund des Arbeitsprozesses,
 der schriftlichen oder schriftlich kommentierten Arbeit und ihrer Präsentation.
 4
 Die Abschlussnoten werden auf halbe oder ganze Noten gerundet. Bei einem Viertelswert wird auf die nächsthöhere halbe oder ganze Note gerundet.
-1
-
 § 21
 Notengebung und Antrag
+1
 Die Prüfungskommission FMS setzt die Abschlussnoten fest und stellt dem Departement Bildung, Kultur und Sport Antrag auf Bestehen beziehungsweise Nichtbestehen des Abschlusses.
 2
 Anträge auf Nichtbestehen werden den Betroffenen schriftlich eröffnet mit dem
 Hinweis, dass sie die Möglichkeit einer Stellungnahme an das Departement haben.
-1
 
+6
+
+423.332
 § 22
 Bestehensnormen
 Der Abschluss ist bestanden, wenn in den Abschlussfächern
@@ -307,25 +317,18 @@ die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser
 ist als die Summe aller Notenabweichungen von 4 nach oben, und
 b)
 nicht mehr als drei Noten unter 4 erzielt wurden.
-
 1
 
 § 23
 Entscheid
+1
 Das Departement Bildung, Kultur und Sport entscheidet über das Bestehen des
 Abschlusses und stellt den Fachmittelschulausweis aus.
-
-1
-
 § 24
 Übertritt ans Gymnasium
+1
 Schülerinnen und Schüler, welche in den Abschlussfächern einen Notendurchschnitt von mindestens 5 erreichen, können in die 3. Klasse des Gymnasiums
 übertreten. *
-1
-
-6
-
-423.332
 § 25
 Wiederholung bei Nichtbestehen, Dispensation
 1
@@ -354,19 +357,24 @@ Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der Absolventin
 oder des Absolventen,
 d)
 die Angabe der Zeit, während der die Absolventin beziehungsweise der Absolvent die aargauische Fachmittelschule besucht hat,
+1
+
+7
+
+423.332
 e)
-das Berufsfeld,
 f)
-die Abschlussnoten der Abschlussfächer gemäss § 19,
 g)
-das Thema der selbstständigen Arbeit gemäss § 18,
 h)
+
+das Berufsfeld,
+die Abschlussnoten der Abschlussfächer gemäss § 19,
+das Thema der selbstständigen Arbeit gemäss § 18,
 den Ort, das Datum und die Unterschrift der Vorsteherin beziehungsweise des
 Vorstehers des Departements und der Rektorin beziehungsweise des Rektors
 der Schule.
 3
 Zusätzlich werden im Fachmittelschulausweis die Noten der in der 3. Klasse besuchten Freifächer aufgeführt.
-1
 
 5. Fachmaturität
 5.1. Pädagogik
@@ -374,21 +382,16 @@ Zusätzlich werden im Fachmittelschulausweis die Noten der in der 3. Klasse besu
 Prüfungstermine, Zulassung
 1
 Die Fachmaturitätsprüfung findet am Ende des Lehrgangs statt. Die Prüfungskommission FMS legt jeweils die Prüfungstermine fest.
-
-7
-
-423.332
 2
-
 Zur Prüfung wird zugelassen, wer
 a)
 die Fachmaturitätsarbeit mit einer Note von mindestens 4,0 erfolgreich beendet hat und
 b)
 den Fachmaturitätslehrgang in der Regel an derjenigen Schule besucht hat, an
 der die Prüfung abgelegt wird.
-
 § 28
 Fachmaturitätsarbeit
+1
 Die Schülerinnen und Schüler müssen während des Lehrgangs alleine oder in einer
 Gruppe eine grössere eigenständige schriftliche oder schriftlich kommentierte Arbeit
 erstellen und mündlich präsentieren. *
@@ -396,10 +399,9 @@ erstellen und mündlich präsentieren. *
 Bezüglich Ziel und Bewertung gelten die jeweils aktuellen Richtlinien über die
 zusätzlichen Leistungen für die Fachmaturität im Berufsfeld Pädagogik des Vorstands der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren
 (EDK). *
-1
-
 § 29
 Prüfungsziel, Inhalte und Anforderungen
+1
 Die Schülerinnen und Schüler haben sich durch die Fachmaturitätsprüfung Pädagogik über die von der Schule vermittelten Kenntnisse und von den Pädagogischen
 Hochschulen geforderte allgemeine Bildung und Reife sowie geforderten Fähigkeiten für die Studiengänge Vorschul- und Unterstufe sowie Primarstufe auszuweisen.
 2
@@ -407,12 +409,13 @@ Hochschulen geforderte allgemeine Bildung und Reife sowie geforderten Fähigkeit
 3
 Inhalte und Anforderungen in den einzelnen Prüfungsfächern entsprechen den
 Lehrplanzielen.
-1
 
+8
+
+423.332
 § 30
 Fremdsprachen
-Wer im Fach Französisch oder Englisch ein international anerkanntes Sprachzertifikat auf mindestens Niveau B2 GER 1) erfolgreich abgeschlossen hat, wird auf
-Gesuch hin von der Schulleitung vom Unterricht und von der Fachmaturitätsprüfung
+Wer im Fach Französisch oder Englisch ein international anerkanntes Sprachzertifikat auf mindestens Niveau B2 GER 1) erfolgreich abgeschlossen hat, wird auf Gesuch hin von der Schulleitung vom Unterricht und von der Fachmaturitätsprüfung
 dispensiert. *
 2
 Anstelle der Prüfungsnoten werden in den Fremdsprachen die Ergebnisse der internationalen Prüfungen gemäss der jeweils aktuellen Evaluationstabelle der Aidemémoire IV der Eidgenössischen Berufsmaturitätskommission berücksichtigt.
@@ -420,7 +423,6 @@ Anstelle der Prüfungsnoten werden in den Fremdsprachen die Ergebnisse der inter
 
 § 31
 Prüfungsfächer
-1
 Prüfungsfächer sind:
 a)
 Deutsch,
@@ -429,14 +431,6 @@ Französisch oder Englisch,
 c)
 Mathematik,
 d) * Naturwissenschaften, bestehend aus Biologie, Chemie und Physik,
-
-1)
-
-8
-
-Gemeinsamer Europäischer Referenzrahmen
-
-423.332
 e) * Geistes- und Sozialwissenschaften, bestehend aus Geschichte und Geografie.
 f) * …
 g) * …
@@ -444,7 +438,10 @@ g) * …
 …*
 3
 …*
+1
+
 § 31a * Art und Dauer der Prüfungen
+1
 Die Fächer Deutsch, Französisch oder Englisch sowie Mathematik werden folgendermassen geprüft:
 a)
 Deutsch schriftlich 180 Minuten und mündlich 15 Minuten,
@@ -455,15 +452,20 @@ Mathematik schriftlich 120 Minuten und mündlich 15 Minuten.
 2
 Die Fächer Biologie, Chemie, Physik, Geschichte und Geografie werden je
 15 Minuten mündlich geprüft.
-1
-
 § 32
 Notengebung
+1
 Die Fachmaturitätsarbeit sowie die Ergebnisse in den einzelnen schriftlichen und
 mündlichen Prüfungen sind in ganzen und halben Noten auszudrücken. 6 ist die
 höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenügende Leistungen.
-1
 
+1)
+
+Gemeinsamer Europäischer Referenzrahmen
+
+9
+
+423.332
 § 33
 Verstösse gegen die Prüfungsordnung
 1
@@ -491,9 +493,6 @@ Die Fachmaturitätsnoten werden auf halbe oder ganze Noten gerundet. Bei einem
 exakten Viertelswert wird auf die nächsthöhere halbe oder ganze Note gerundet.
 1
 
-9
-
-423.332
 § 35
 Antrag
 1
@@ -505,6 +504,7 @@ Anträge auf Nichtbestehen werden den Betroffenen schriftlich eröffnet mit dem
 Hinweis, dass sie die Möglichkeit einer Stellungnahme an das Departement haben.
 § 36
 Bestehensnorm
+1
 Die Fachmaturität ist bestanden, wenn
 a)
 das arithmetische Mittel der fünf Fachmaturitätsnoten sowie der Fachmaturitätsarbeit mindestens 4 beträgt,
@@ -513,20 +513,23 @@ nicht mehr als zwei Fachmaturitätsnoten unter 4 erzielt wurden und
 c)
 die Summe der Notenabweichung von 4 nach unten nicht mehr als einen
 Punkt beträgt.
-
-1
-
 § 37
 Wiederholung bei Nichtbestehen, Dispensation
 Schülerinnen und Schüler, welche die Fachmaturität im ersten Versuch nicht bestehen, können die Prüfungen einmal am nächsten Prüfungstermin wiederholen. *
+
+1
+
+10
+
+423.332
 2
+
 Sie können sich vom Unterrichtsbesuch und der Prüfung in denjenigen Fächern
 dispensieren lassen, in welchen sie beim ersten Versuch mindestens die Note 5 erzielt haben. Diese Noten zählen auch beim zweiten Versuch.
 3
 Die Note der Fachmaturitätsarbeit des ersten Versuchs wird übernommen.
 4
 Eine dritte Fachmaturitätsprüfung ist nicht gestattet.
-1
 
 5.2. Gesundheit, Soziale Arbeit, Kommunikation und Gestaltung *
 5.2.1. Praktikum
@@ -539,9 +542,6 @@ Bewertung mit den Prädikaten «sehr gut», «gut», «genügend» oder «nicht 
 Schülerinnen und Schüler können ein mit dem Prädikat «ungenügend» bewertetes
 Praktikum einmal wiederholen.
 
-10
-
-423.332
 5.2.2. Fachmaturitätsarbeit
 § 39
 Fachmaturitätsarbeit
@@ -556,20 +556,25 @@ Angewandte Linguistik) muss die Fachmaturitätsarbeit in einer Zweitsprache verf
 Die mündliche Präsentation und das Fachgespräch dauern in der Regel 30 Minuten. *
 § 40
 Thema, unredliche Handlungen und Wiederholung
+1
 Die Fachmaturitätsarbeit umfasst ein Thema, das in konkretem Bezug zum absolvierten Praktikum oder Bildungsgang respektive gestalterischen Propädeutikum
 steht und zwischen der Fachmittelschule, dem Praktikumsbetrieb oder der Höheren
 Fachschule Gesundheit und Soziales Aarau respektive der Schule für Gestaltung
 Aargau und der Schülerin beziehungsweise dem Schüler vereinbart wurde. *
+
+11
+
+423.332
 2
+
 Die Fachmaturitätsarbeit ist persönlich zu verfassen. Ist dies nachgewiesenermassen nicht der Fall, wird die Fachmaturitätsarbeit auf Antrag der Prüfungskommission FMS durch das Departement Bildung, Kultur und Sport als ungültig
 und die Fachmaturität als nicht bestanden erklärt.
 3
 Die Fachmaturitätsarbeit kann im darauffolgenden Schuljahr einmal wiederholt
 werden.
-1
-
 § 41
 Notengebung, Nachbesserung und Wiederholung
+1
 Die Fachmaturitätsarbeit wird mit einer Note entsprechend § 15 bewertet.
 2
 Die Fachmaturitätsarbeit wird durch eine Lehrperson der Fachmittelschule und
@@ -581,11 +586,7 @@ nachgebessert werden und wird höchstens mit der Note 4 bewertet.
 4
 Wird die Fachmaturitätsarbeit nach der Nachbesserung erneut mit einer ungenügenden Note bewertet, kann im darauffolgenden Schuljahr eine neue Fachmaturitätsarbeit verfasst werden. Das Verfassen einer dritten Fachmaturitätsarbeit ist nicht
 gestattet.
-1
 
-11
-
-423.332
 5.2.3. Bestehen
 § 42
 Antrag
@@ -595,8 +596,14 @@ Antrag auf Bestehen beziehungsweise Nichtbestehen der Fachmaturität.
 2
 Anträge auf Nichtbestehen werden den Betroffenen schriftlich eröffnet mit dem
 Hinweis, dass sie die Möglichkeit einer Stellungnahme an das Departement haben.
+
+12
+
+423.332
+
 § 43
 Bestehensnorm
+1
 Die Fachmaturität ist bestanden, wenn
 a)
 die Note der Fachmaturitätsarbeit mindestens 4 beträgt,
@@ -609,8 +616,6 @@ c)
 die berufsspezifischen Zusatzleistungen (Sprachaufenthalt, Einführungs- und
 Vertiefungsmodul), sofern sie absolviert werden müssen, erbracht wurden.
 
-1
-
 5.3. Gemeinsame Bestimmungen
 § 44
 Fachmaturitätsentscheid
@@ -619,6 +624,7 @@ Das Departement Bildung, Kultur und Sport entscheidet über das Bestehen der
 Fachmaturität und stellt das Fachmaturitätszeugnis aus.
 § 45
 Fachmaturitätszeugnis
+1
 Das Fachmaturitätszeugnis wird vom Departement Bildung, Kultur und Sport ausgestellt, wenn die Fachmaturität bestanden ist.
 2
 Das Fachmaturitätszeugnis enthält
@@ -634,22 +640,21 @@ d) * die Angabe der Zeit, während der die Absolventin beziehungsweise der Absol
 Fachmaturitätslehrgang Pädagogik beziehungsweise das gestalterische Propädeutikum absolviert hat,
 e)
 die Bewertung des Praktikums, sofern es absolviert wurde,
-1
-
-12
-
-423.332
 f)
-g)
-
 das Thema und die Bewertung der Fachmaturitätsarbeit,
+g)
 die Abschlussnoten der Abschlussfächer gemäss § 19 sowie das Thema und
 die Bewertung der selbstständigen Arbeit gemäss § 18,
 h)
 den Ort, das Datum und die Unterschrift der Vorsteherin beziehungsweise des
 Vorstehers des Departements und der Rektorin beziehungsweise des Rektors
 der Schule.
+
+13
+
+423.332
 3
+
 Das Fachmaturitätszeugnis einer Absolventin beziehungsweise eines Absolventen
 des Fachmaturitätslehrgangs Pädagogik enthält zusätzlich zu den vorerwähnten Angaben die
 a)
@@ -670,9 +675,8 @@ Schülerinnen und Schüler, welche die Fachmaturität Pädagogik im Schuljahr
 2012/13 nicht bestehen, wiederholen den Fachmaturitätslehrgang und die Fachmaturitätsprüfung nach bisherigem Recht. *
 § 46
 Publikation und Inkrafttreten
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. August 2010 in Kraft.
-
 1
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. August 2010 in Kraft.
 
 Aarau, 19. Mai 2010
 
@@ -682,7 +686,7 @@ BEYELER
 Staatsschreiber
 DR. GRÜNENFELDER
 
-13
+14
 
 423.332
 
@@ -716,8 +720,7 @@ Beschluss
 27.03.2013
 27.03.2013
 27.03.2013
-
-14
+25.09.2013
 
 Inkrafttreten
 01.05.2011
@@ -748,6 +751,7 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
+01.01.2014
 
 Element
 Titel 5.2.
@@ -778,6 +782,7 @@ Titel 6.
 § 37 Abs. 1
 § 45a
 § 45a Abs. 2
+§ 2a
 
 Änderung
 geändert
@@ -807,6 +812,7 @@ geändert
 geändert
 geändert
 Titel geändert
+eingefügt
 eingefügt
 
 AGS Fundstelle
@@ -838,11 +844,15 @@ AGS 2013/3-15
 AGS 2013/3-15
 AGS 2013/3-15
 AGS 2013/3-15
+AGS 2013/7-16
+
+15
 
 423.332
 
 Änderungstabelle - Nach Paragraph
 Element
+§ 2a
 § 17 Abs. 1, lit. c)
 § 24 Abs. 1
 § 28 Abs. 1
@@ -872,7 +882,10 @@ Titel 6.
 § 45a
 § 45a Abs. 2
 
+16
+
 Beschluss
+25.09.2013
 27.03.2013
 11.05.2011
 27.03.2013
@@ -903,6 +916,7 @@ Beschluss
 27.03.2013
 
 Inkrafttreten
+01.01.2014
 01.08.2013
 01.08.2011
 01.08.2013
@@ -933,6 +947,7 @@ Inkrafttreten
 01.08.2013
 
 Änderung
+eingefügt
 geändert
 geändert
 geändert
@@ -963,6 +978,7 @@ Titel geändert
 eingefügt
 
 AGS Fundstelle
+AGS 2013/7-16
 AGS 2013/3-15
 AGS 2011/3-33
 AGS 2013/3-15
@@ -991,5 +1007,3 @@ AGS 2011/6-19
 AGS 2011/6-19
 AGS 2013/3-15
 AGS 2013/3-15
-
-15
