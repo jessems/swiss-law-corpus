@@ -3,15 +3,15 @@ jurisdiction: "GL"
 number: "VIII B/1/4"
 title: "Verordnung zum kantonalen Umweltschutzgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/32936/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/32937/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6739"
 format: "pdf"
 ---
 
 VIII B/1/4
 Verordnung zum kantonalen Umweltschutzgesetz
-Vom 26. Juni 1991 (Stand 1. Januar 2011)
+Vom 26. Juni 1991 (Stand 1. Januar 2014)
 
 Der Landrat,
 gestützt auf Artikel 2 Absatz 2 des Einführungsgesetzes vom 7. Mai 1989
@@ -117,10 +117,8 @@ die Anordnung der notwendigen Massnahmen bei Sanierungen im Zuständigkeitsberei
 g.
 der Entscheid über die Gewährung von Erleichterungen bei Sanierungen.
 2
-Die kantonale Fachstelle für Brandschutz und Feuerwehr kontrolliert im
-Rahmen der brandschutztechnischen Beurteilung von Feuerungsanlagen,
-dass nur typengeprüfte bzw. zugelassene Brenner und Kessel eingebaut
-werden.
+Die Glarnersach kontrolliert im Rahmen der brandschutztechnischen Beurteilung von Feuerungsanlagen, dass nur typengeprüfte bzw. zugelassene
+Brenner und Kessel eingebaut werden. *
 
 2
 
@@ -200,8 +198,9 @@ Die zuständige kantonale Verwaltungsbehörde erteilt die Fachbewilligungen nach
 Art. 10a * Weitere Zuständigkeiten kantonaler Vollzugsorgane
 1
 
-Der Regierungsrat regelt die weiteren Zuständigkeiten der kantonalen Vollzugsorgane im Bereich besonders gefährlicher Stoffe, Zubereitungen und
-Gegenstände.
+Der Regierungsrat regelt die weiteren Zuständigkeiten der kantonalen
+Vollzugsorgane im Bereich besonders gefährlicher Stoffe, Zubereitungen
+und Gegenstände.
 Art. 11 *
 
 ……
@@ -745,6 +744,16 @@ totalrevidiert
 
 SBE XI/7 491
 
+05.11.2013
+
+01.01.2014
+
+Art. 6 Abs. 2
+
+geändert
+
+SBE 2013 42
+
 8
 
 VIII B/1/4
@@ -829,6 +838,16 @@ Art. 6
 totalrevidiert
 
 SBE IX/6 311
+
+Art. 6 Abs. 2
+
+05.11.2013
+
+01.01.2014
+
+geändert
+
+SBE 2013 42
 
 Art. 7 Abs. 1, b.
 
@@ -1120,16 +1139,6 @@ totalrevidiert
 
 SBE VII/2 75
 
-Art. 18 Abs. 2
-
-15.02.2006
-
-07.05.2006
-
-geändert
-
-SBE IX/6 311
-
 9
 
 VIII B/1/4
@@ -1142,6 +1151,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 18 Abs. 2
+
+15.02.2006
+
+07.05.2006
+
+geändert
+
+SBE IX/6 311
 
 Art. 20
 
