@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.2"
 title: "Gesetz über die Pflegefinanzierung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.2/versions/821/show_as_json"
+version: "2014-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.2/versions/1558/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17000"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Pflegefinanzierung
 
 (PFG)
 
-vom 13.02.2011 (Stand 01.01.2013)
+vom 13.02.2011 (Stand 01.01.2014)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -56,15 +56,21 @@ als Gesetz:[^3]
 
 <sup>1</sup> Als zuständige politische Gemeinde nach diesem Erlass gilt die politische Gemeinde, in der die versicherte Person beim erstmaligen Heimeintritt wohnte oder beim Bezug von Leistungen einer Organisation der Hilfe und Pflege zu Hause wohnt. Der Eintritt in ein Pflegeheim begründet keine neue Zuständigkeit.
 
+<sup>2</sup> Die versicherte Person reicht dem Pflegeheim beim erstmaligen Heimeintritt eine Wohnsitzbescheinigung der politischen Gemeinde ein, in der sie beim Heimeintritt wohnte.\*
+
+###### Art. 4a\* Verfahren
+
+<sup>1</sup> Verfahren nach diesem Erlass richten sich nach dem Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000[^7]. Vorbehalten bleiben besondere Bestimmungen nach diesem Erlass.
+
 # (2.) II. Finanzierung
 
 ## (2.1.) 1. Stationäre Pflege
 
 ###### Art. 5 Kosten a) Arten
 
-<sup>1</sup> Das Pflegeheim stellt in Rechnung:[^7]
+<sup>1</sup> Das Pflegeheim stellt in Rechnung:[^8]
 
-- a) die Kosten der nach Bundesrecht zu erbringenden Pflegeleistungen (Pflegekosten);[^8]
+- a) die Kosten der nach Bundesrecht zu erbringenden Pflegeleistungen (Pflegekosten);[^9]
 - b) die Kosten der nicht-pflegerischen Leistungen:
   -  für die Betreuung;
   -  von Unterkunft und Verpflegung;
@@ -72,7 +78,7 @@ als Gesetz:[^3]
 
 ###### Art. 6 b) Festlegung von Pflegekosten
 
-<sup>1</sup> Die Regierung legt durch Verordnung die Höchstansätze der Pflegekosten in Franken je Pflegebedarf und Tag fest.
+<sup>1</sup> Die Regierung legt nach Anhörung der politischen Gemeinden durch Verordnung die Höchstansätze der Pflegekosten in Franken je Pflegebedarf und Tag fest.\*
 
 <sup>2</sup> Die Regierung kann durch Verordnung den für die Ermittlung der Pflegekosten anrechenbaren Aufwand der Leistungserbringer festlegen.
 
@@ -82,24 +88,51 @@ als Gesetz:[^3]
 
 ###### Art. 8 Finanzierung a) durch die versicherte Person
 
-<sup>1</sup> Die versicherte Person leistet einen Beitrag an die nicht durch die obligatorische Krankenpflegeversicherung gedeckten Pflegekosten. Der Beitrag übersteigt 20 Prozent des höchsten nach Massgabe des Bundesrechts von der Versicherung zu übernehmenden Pflegebeitrags[^9] nicht.
+<sup>1</sup> Die versicherte Person leistet einen Beitrag an die nicht durch die obligatorische Krankenpflegeversicherung gedeckten Pflegekosten. Der Beitrag übersteigt 20 Prozent des höchsten nach Massgabe des Bundesrechts von der Versicherung zu übernehmenden Pflegebeitrags[^10] nicht.
 
 <sup>2</sup> Die versicherte Person trägt die Kosten der nicht-pflegerischen Leistungen.
 
-###### Art. 9 b) durch Kanton und politische Gemeinde
+###### Art. 9 b) durch die zuständige politische Gemeinde\*
 
-<sup>1</sup> Es tragen die verbleibenden Pflegekosten:
+<sup>1</sup> …\*
 
-- a)\* der Kanton zu 40 Prozent;
-- b)\* die politischen Gemeinden zu 60 Prozent.
+<sup>1<sup>bis</sup></sup> Die zuständige politische Gemeinde trägt die Pflegekosten, soweit diese nicht von Sozialversicherungen und dem Beitrag der versicherten Person gedeckt sind.\*
 
-<sup>2</sup> Der Anteil der zuständigen politischen Gemeinde bemisst sich nach der Zahl der versicherten Personen, die sich am Ende des Vorjahres in einem Pflegeheim aufhielten.
+<sup>2</sup> …\*
 
 ###### Art. 10 c) Durchführung
 
 <sup>1</sup> Die Sozialversicherungsanstalt ist Durchführungsstelle für das Abrechnungsverfahren.
 
 <sup>2</sup> Sie erstattet der versicherten Person die Pflegekosten zurück, soweit sie nicht von dieser und der obligatorischen Krankenpflegeversicherung zu übernehmen sind.
+
+<sup>3</sup> Die politische Gemeinde trägt die Verwaltungskosten der Gemeindezweigstelle. Die übrigen Verwaltungskosten tragen Kanton und politische Gemeinden gemeinsam.\*
+
+<sup>4</sup> Die Regierung legt nach Anhörung der politischen Gemeinden durch Verordnung die Beteiligung der politischen Gemeinde an den übrigen Verwaltungskosten fest.\*
+
+###### Art. 10a\* Pflegekostenbeitrag a) Dauer
+
+<sup>1</sup> Der Pflegekostenbeitrag wird ab Beginn des Monats ausgerichtet, in dem die Voraussetzungen erfüllt sind.
+
+<sup>2</sup> Der Pflegekostenbeitrag wird rückwirkend für längstens sechs Monate seit Antragstellung ausgerichtet.
+
+<sup>3</sup> Die Leistung des Pflegekostenbeitrags wird am Ende des Monats eingestellt, in dem eine der Voraussetzungen nicht mehr erfüllt ist.
+
+###### Art. 10b\* b) zuständige politische Gemeinde 1. Feststellung
+
+<sup>1</sup> Die Sozialversicherungsanstalt stellt die zuständige politische Gemeinde fest.
+
+<sup>2</sup> Sie zeigt der politischen Gemeinde innert 60 Tagen seit Eingang des Antrags der versicherten Person auf Leistung des Pflegekostenbeitrags die Zuständigkeit an. Sie kann die Zuständigkeit in begründeten Ausnahmefällen nachträglich anzeigen.
+
+###### Art. 10c\* 2. Einsprache und Rekurs
+
+<sup>1</sup> Die politische Gemeinde kann innert 30 Tagen seit Zustellung der Anzeige bei der Sozialversicherungsanstalt Einsprache erheben und die Zuständigkeit bestreiten. Die Einsprache wird begründet.
+
+<sup>2</sup> Die politische Gemeinde kann gegen den Einspracheentscheid der Sozialversicherungsanstalt Rekurs beim Versicherungsgericht erheben.
+
+###### Art. 10d\* Rückerstattung bei bestrittener Zuständigkeit
+
+<sup>1</sup> Die Sozialversicherungsanstalt erstattet der versicherten Person die Pflegekosten nach Art. 10 Abs. 2 dieses Erlasses auch zurück, wenn die Zuständigkeit durch die politische Gemeinde bestritten wird.
 
 ###### Art. 11 Kostenrechnung
 
@@ -120,13 +153,13 @@ als Gesetz:[^3]
 
 ###### Art. 14 b) Festlegung
 
-<sup>1</sup> Die Regierung legt durch Verordnung die Höchstansätze der Pflegekosten in Franken je Pflegebedarf und Stunde fest.
+<sup>1</sup> Die Regierung legt nach Anhörung der politischen Gemeinden durch Verordnung die Höchstansätze der Pflegekosten in Franken je Pflegebedarf und Stunde fest.\*
 
 ###### Art. 15 Finanzierung a) durch die versicherte Person
 
-<sup>1</sup> Die versicherte Person leistet an die Pflegekosten einen Beitrag von 10 Prozent des der obligatorischen Krankenpflegeversicherung in Rechnung gestellten Betrags.
+<sup>1</sup> Die versicherte Person leistet an die Pflegekosten einen Beitrag von 20 Prozent des der obligatorischen Krankenpflegeversicherung in Rechnung gestellten Betrags.\*
 
-<sup>2</sup> Der Beitrag übersteigt je Tag 10 Prozent des höchsten nach Massgabe des Bundesrechts je Stunde festgelegten Pflegebeitrags nicht.
+<sup>2</sup> Der Beitrag übersteigt je Tag 20 Prozent des höchsten nach Massgabe des Bundesrechts je Stunde festgelegten Pflegebeitrags nicht.\*
 
 <sup>3</sup> Für Kinder und Jugendliche bis zum vollendeten 18. Altersjahr besteht keine Beitragspflicht.
 
@@ -155,13 +188,13 @@ als Gesetz:[^3]
 
 <sup>1</sup> Der Leistungserbringer stellt der zuständigen politischen Gemeinde und dem Krankenversicherer die Kosten anteilmässig in Rechnung.
 
-<sup>2</sup> Politische Gemeinde und Krankenversicherer können vereinbaren, dass die politische Gemeinde ihren Anteil dem Krankenversicherer vergütet und dieser dem Leistungserbringer die gesamten Kosten entschädigt.[^10]
+<sup>2</sup> Politische Gemeinde und Krankenversicherer können vereinbaren, dass die politische Gemeinde ihren Anteil dem Krankenversicherer vergütet und dieser dem Leistungserbringer die gesamten Kosten entschädigt.[^11]
 
 # (3.) III. Schlussbestimmungen
 
-###### Art. 20 [^11]
+###### Art. 20 [^12]
 
-###### Art. 21 [^12]
+###### Art. 21 [^13]
 
 ###### Art. 22 Übergangsbestimmungen a) Zulassung von Tages- und Nachtstrukturen
 
@@ -177,7 +210,7 @@ als Gesetz:[^3]
 
 ###### Art. 25 Referendum
 
-<sup>1</sup> Dieser Erlass untersteht dem obligatorischen Finanzreferendum.[^13]
+<sup>1</sup> Dieser Erlass untersteht dem obligatorischen Finanzreferendum.[^14]
 
 nGS 46–71
 
@@ -186,16 +219,44 @@ nGS 46–71
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 46–71 | 13.02.2011 | 01.01.2011 |
-| Art. 9, Abs. 1, a) | geändert | 2013-004 | 06.08.2013 | 01.01.2013 |
-| Art. 9, Abs. 1, b) | geändert | 2013-004 | 06.08.2013 | 01.01.2013 |
+| Art. 4, Abs. 2 | eingefügt | 2014-028 | 28.01.2014 | 01.01.2014 |
+| Art. 4a | eingefügt | 2014-028 | 28.01.2014 | 01.01.2014 |
+| Art. 6, Abs. 1 | geändert | 2014-028 | 28.01.2014 | 01.01.2014 |
+| Art. 9 | Artikeltitel geändert | 2014-037 | 28.01.2014 | 01.01.2014 |
+| Art. 9, Abs. 1 | aufgehoben | 2014-028 | 28.01.2014 | 01.01.2014 |
+| Art. 9, Abs. 1<sup>bis</sup> | eingefügt | 2014-037 | 28.01.2014 | 01.01.2014 |
+| Art. 9, Abs. 2 | aufgehoben | 2014-028 | 28.01.2014 | 01.01.2014 |
+| Art. 10, Abs. 3 | eingefügt | 2014-028 | 28.01.2014 | 01.01.2014 |
+| Art. 10, Abs. 4 | eingefügt | 2014-028 | 28.01.2014 | 01.01.2014 |
+| Art. 10a | eingefügt | 2014-028 | 28.01.2014 | 01.01.2014 |
+| Art. 10b | eingefügt | 2014-028 | 28.01.2014 | 01.01.2014 |
+| Art. 10c | eingefügt | 2014-028 | 28.01.2014 | 01.01.2014 |
+| Art. 10d | eingefügt | 2014-028 | 28.01.2014 | 01.01.2014 |
+| Art. 14, Abs. 1 | geändert | 2014-028 | 28.01.2014 | 01.01.2014 |
+| Art. 15, Abs. 1 | geändert | 2014-037 | 28.01.2014 | 01.01.2014 |
+| Art. 15, Abs. 2 | geändert | 2014-037 | 28.01.2014 | 01.01.2014 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 13.02.2011 | 01.01.2011 | Erlass | Grunderlass | 46–71 |
-| 06.08.2013 | 01.01.2013 | Art. 9, Abs. 1, a) | geändert | 2013-004 |
-| 06.08.2013 | 01.01.2013 | Art. 9, Abs. 1, b) | geändert | 2013-004 |
+| 28.01.2014 | 01.01.2014 | Art. 4, Abs. 2 | eingefügt | 2014-028 |
+| 28.01.2014 | 01.01.2014 | Art. 4a | eingefügt | 2014-028 |
+| 28.01.2014 | 01.01.2014 | Art. 6, Abs. 1 | geändert | 2014-028 |
+| 28.01.2014 | 01.01.2014 | Art. 9 | Artikeltitel geändert | 2014-037 |
+| 28.01.2014 | 01.01.2014 | Art. 9, Abs. 1 | aufgehoben | 2014-028 |
+| 28.01.2014 | 01.01.2014 | Art. 9, Abs. 1<sup>bis</sup> | eingefügt | 2014-037 |
+| 28.01.2014 | 01.01.2014 | Art. 9, Abs. 2 | aufgehoben | 2014-028 |
+| 28.01.2014 | 01.01.2014 | Art. 10, Abs. 3 | eingefügt | 2014-028 |
+| 28.01.2014 | 01.01.2014 | Art. 10, Abs. 4 | eingefügt | 2014-028 |
+| 28.01.2014 | 01.01.2014 | Art. 10a | eingefügt | 2014-028 |
+| 28.01.2014 | 01.01.2014 | Art. 10b | eingefügt | 2014-028 |
+| 28.01.2014 | 01.01.2014 | Art. 10c | eingefügt | 2014-028 |
+| 28.01.2014 | 01.01.2014 | Art. 10d | eingefügt | 2014-028 |
+| 28.01.2014 | 01.01.2014 | Art. 14, Abs. 1 | geändert | 2014-028 |
+| 28.01.2014 | 01.01.2014 | Art. 15, Abs. 1 | geändert | 2014-037 |
+| 28.01.2014 | 01.01.2014 | Art. 15, Abs. 2 | geändert | 2014-037 |
 
 [^1]: ABl 2010, 2213 ff.
 [^2]: SR 832.10; abgekürzt KVG.
@@ -203,10 +264,11 @@ nGS 46–71
 [^4]: SR 832.10; abgekürzt KVG.
 [^5]: SR 832.10; abgekürzt KVG.
 [^6]: SR 832.102; abgekürzt KVV.
-[^7]: Art. 25 a Abs. 3 und 4 KVG, SR 832.10,in Verbindung mit Art. 7 Abs. 2 der eidgenössischen Krankenpflege-Leistungsverordnung (SR 832.112.31; abgekürzt KLV).
-[^8]: Art. 25 a Abs. 3 und 4 KVG, SR 832.10,in Verbindung mit Art. 7 Abs. 2 der eidgenössischen Krankenpflege-Leistungsverordnung (SR 832.112.31; abgekürzt KLV).
-[^9]: Art. 7 a Abs. 3 KLV, SR 832.112.31.
-[^10]: Art. 7 b Abs. 2 KLV, SR 832.112.31.
-[^11]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^7]: SR 830.1; abgekürzt ATSG.
+[^8]: Art. 25 a Abs. 3 und 4 KVG, SR 832.10, in Verbindung mit Art. 7 Abs. 2 der eidgenössischen Krankenpflege-Leistungsverordnung (SR 832.112.31; abgekürzt KLV).
+[^9]: Art. 25 a Abs. 3 und 4 KVG, SR 832.10, in Verbindung mit Art. 7 Abs. 2 der eidgenössischen Krankenpflege-Leistungsverordnung (SR 832.112.31; abgekürzt KLV).
+[^10]: Art. 7 a Abs. 3 KLV, SR 832.112.31.
+[^11]: Art. 7 b Abs. 2 KLV, SR 832.112.31.
 [^12]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^13]: Art. 6 des Gesetzes über Referendum und Initiative, sGS 125.1.
+[^13]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^14]: Art. 6 des Gesetzes über Referendum und Initiative, sGS 125.1.
