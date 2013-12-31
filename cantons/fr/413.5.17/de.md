@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "413.5.17"
 title: "Verordnung über den Taxpunktwert des Tarifs der Leistungen des Schulzahnpflegedienstes"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/25513/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/25514/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5640"
 format: "pdf"
 ---
@@ -27,7 +27,7 @@ beschliesst:
 Art. 1
 1 Der Taxpunktwert des Tarifs der Leistungen des Schulzahnpflegedienstes
 
-wird für die Pädodontie auf 3.30 Franken festgesetzt.
+wird für die Pädodontie auf 3.50 Franken festgesetzt.
 
 2 Der Taxpunktwert des Tarifs der Leistungen des Schulzahnpflegedienstes
 
