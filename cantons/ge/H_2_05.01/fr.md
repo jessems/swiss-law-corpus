@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 2 05.01"
 title: "Règlement d’application de la loi sur la navigation dans les eaux genevoises"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/170410/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/170411/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30939"
 format: "pdf"
 ---
@@ -155,16 +155,19 @@ b) place d'amarrage sur les cours d'eau, par an
 
 127 F
 
-c) chaînes et corps-morts fournis et placés par l'Etat, par an
+c) place d'amarrage sur corps-morts, par m 2 (longueur x largeur du bateau) et par an
 
-378 F
+26 F
 
-d) chaînes et corps-morts, ainsi que tout autre point d'amarrage, fournis et placés par un particulier, par an
-
-190 F
-
+1° Lorsque les chaînes et les corps-morts sont fournis, placés et entretenus par un particulier ou un professionnel, la redevance est réduite de 50%.
+2° Lorsque le corps-mort est utilisé par plusieurs bateaux, le particulier a l'obligation d'annoncer au service les dimensions et l'immatriculation de tous
+les bateaux, la redevance étant alors calculée sur la base des dimensions du bateau le plus gros.
+3° Pour les professionnels utilisant ou mettant à disposition une place d'amarrage sur un corps-mort, le service définit les dimensions d'un bateau
+standard pour ce corps-mort, la redevance étant alors calculée sur la base des dimensions de ce bateau. (11)
+d) tout autre point d'amarrage, fourni et placé par un particulier, par an
 e) place à terre
 
+190 F (11)
 254 F
 
 f) râtelier planche à voile, par an
@@ -179,8 +182,7 @@ h) râtelier youyou, par an
 
 103 F
 
-i) place de travail (dépôt provisoire), durée limitée à 3 semaines,
-par semaine (du lundi au dimanche)
+i) place de travail (dépôt provisoire), durée limitée à 3 semaines, par semaine (du lundi au dimanche)
 
 70 F
 
@@ -188,16 +190,18 @@ j) place pour annexe à l'eau, par an
 
 127 F
 
-k) place d'amarrage sur le lac, à usage des professionnels, par m 2 (longueur x largeur de la place) et par an 43 F(10)
+k) place d'amarrage sur le lac, à usage des professionnels, par m 2 (longueur x largeur de la place) et par an
 3 Le montant fixé à l'alinéa 2, lettre e, est majoré de 50% pour les bateaux ayant plusieurs coques, dont la largeur excède 2,50 m. (9)
 
 Chapitre V Conducteurs et bateaux
 Art. 20 Navigateurs de passage
 1 Sont considérés de passage les navigateurs qui s’arrêtent sur une place visiteur, pour y séjourner une nuitée au moins à bord de leur bateau.
-
 2 Ils doivent s’annoncer immédiatement au service (1) ou à toute autre personne désignée par l’autorité.
 3 Un navigateur de passage ne peut séjourner plus de 3 nuitées par mois dans les ports disposant de places pour les visiteurs.
 Art. 21 Interdiction de monter sur les bateaux
+
+43 F(10)
+
 1 Il est interdit à toute personne non autorisée par le propriétaire ou le détenteur de monter à bord du bateau d’autrui, de le déplacer ou de le détacher, si ce n’est pour porter secours.
 2 Les services officiels peuvent cependant monter à bord ou déplacer une embarcation dans le cadre de leurs fonctions.
 Art. 22 Entretien des bateaux
@@ -270,11 +274,11 @@ amendes, ainsi que les bordereaux y relatifs sont assimilés à des jugements ex
 1889.
 
 Chapitre IX Dispositions finales et transitoires
-
 Art. 39 Clause abrogatoire
 Sont abrogés :
 a) le règlement d’application de la loi sur la navigation dans les eaux genevoises, du 14 juin 1993;
 b) le règlement instituant une commission des ports, du 3 mars 1964.
+
 Art. 40 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 
@@ -308,6 +312,7 @@ Entrée en vigueur
 03.09.2012
 05.09.2012
 10.04.2013
+04.12.2013
 
 29.01.2009
 01.06.2010
@@ -317,6 +322,7 @@ Entrée en vigueur
 03.09.2012
 01.01.2013
 01.01.2013
+01.01.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3/2, 11/2, 12/1b, 12/1e, 12/1f, 12/2, 13/2, 13/4, 14/2, 17/1, 20/2, 25/2, 29)
@@ -332,3 +338,4 @@ n.t. : 11/4, 12/1a, 12/1b, 12/1g, 12/1h, 16 (note), 16/2, 18, 19/a
 8. n.t. : rectification selon 7C/1, B 2 05 (2 (note), 2 phr. 1, 3 (note), 3/1 phr. 1, 31, 32/1, 34/1)
 9. n. : 19/2j, 19/2k, 19/3; n.t. : 6/2, 19/2a
 10. n.t. : 19/1, 19/2
+11. n.t. : 19/2c, 19/2d
