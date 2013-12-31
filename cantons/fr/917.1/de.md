@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "917.1"
 title: "Gesetz über die Bodenverbesserungen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/27314/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/27318/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5893"
 format: "pdf"
 ---
@@ -746,6 +746,7 @@ werden oder bei dem die Arbeiten nur eine beschränkte Anzahl der
 Eigentümer betrifft.
 2 Die durch die Generalversammlung beschlossenen Unterperimeter werden
 durch die Schätzungskommission abgegrenzt und öffentlich aufgelegt.
+
 Art. 54
 
 2. Ausführung der Operationen
@@ -1241,7 +1242,7 @@ Grundbuch vorgenommen wurden. Der Geometer hält die Dokumente der
 Güterzusammenlegung auf dem neuesten Stand.
 Art. 92
 Behandlung nicht eingetragener Rechte
-Ist die Geltendmachung eines nicht eingetragenen Rechtes nicht
+1 Ist die Geltendmachung eines nicht eingetragenen Rechtes nicht
 offensichtlich unbegründet, so lädt der Grundbuchverwalter, im
 Einvernehmen mit dem Geometer, den Eigentümer des angeblich belasteten
 Grundstückes und, wenn notwendig, die übrigen Betroffenen vor und
@@ -1254,8 +1255,6 @@ letzteren Fall hält die Mitteilung fest, dass das Recht aufgehoben wird,
 wenn nicht binnen zwei Monaten seit dem Abschluss der Auflage des alten
 Zustandes eine Eintragung oder eine vorübergehende Eintragung des
 Rechtes vom Richter erwirkt wird.
-1
-
 Art. 93
 Aufhebung nicht eingetragener dinglicher Rechte
 Dingliche Rechte, die nicht Gegenstand einer Eintragung oder einer
@@ -1406,7 +1405,7 @@ nicht auf andere Weise erworben werden, so ordnet der Staatsrat dessen
 2 Der Abzug wird durch die Schätzungskommission festgesetzt, die auch
 die vollumfängliche Entschädigung bestimmt, zu der er berechtigt.
 Art. 105 Vorübergehende Werte
-Die vorübergehenden Werte sind mit dem Grundstück verbundene
+1 Die vorübergehenden Werte sind mit dem Grundstück verbundene
 Bestandteile, die bei der Detailbonitierung nicht erfasst wurden.
 2 Sie bilden nur dann Gegenstand einer Schätzung, wenn der Eigentümer
 wechselt.
@@ -1414,8 +1413,6 @@ wechselt.
 diesen massgebend beeinflussen.
 4 In der Regel werden sie in Geld ausgeglichen. Es wird kein Zins
 berechnet.
-1
-
 Art. 106 Mehr- und Minderwerte
 1 Mehr- und Minderwerte sind Wertverbesserungen oder -minderungen des
 Landes, die durch Arbeiten bewirkt wurden, die nach der Detailbonitierung
@@ -1564,12 +1561,8 @@ Art. 117
 2 Der Grundbuchverwalter überträgt die Grundpfandrechte und legt sie
 gemäss der Gesetzgebung über das Grundbuch auf.
 
-Art. 118
-
-Genehmigung und Inkrafttreten
-
+Art. 118 Genehmigung und Inkrafttreten
 1 Sind die Entscheide über die Einsprachen, die aufgrund der Auflage des
-
 Übergangskatasters und der Grundpfandrechte erhoben wurden, ergangen,
 so kann der Staatsrat den Übergangskataster und damit auch den neuen
 Zustand genehmigen; er bestimmt den Zeitpunkt des Inkrafttretens.
@@ -1731,7 +1724,6 @@ Entschädigung für Nachteile
 Können Nachteile nicht durch Bodenverbesserungsoperationen
 wiedergutgemacht werden, so bestimmt die Schätzungskommission die
 Entschädigungen, die der Bauherr dem Geschädigten schuldet.
-
 1
 
 2 Im Streitfalle ist die Gesetzgebung über die Enteignung anwendbar.
@@ -2136,7 +2128,6 @@ Koordinationskommission
 
 …
 Art. 167 Projekt und Beiträge
-1
 Das Ausführungsprojekt hat technischen und wirtschaftlichen
 Bedingungen zu entsprechen, die der beabsichtigten Bewirtschaftung
 angepasst sind.
@@ -2144,6 +2135,7 @@ angepasst sind.
 Hochbauten erfolgt auf der Grundlage eines Raumprogrammes, eines
 Betriebsvoranschlages und eines Finanzierungsplanes, der darlegt, dass die
 dem Bauherrn verbleibenden Kosten für ihn tragbar sind.
+1
 
 39
 
@@ -2334,24 +2326,20 @@ Art. 181 b) Grundsatzentscheid
 Zusicherung des Bundesbeitrags Gegenstand eines Grundsatzentscheids des
 Bundes ist.
 2 Im Entscheid wird ein Beitrag unter Vorbehalt gewährt.
-
-Der Grundsatzentscheid stützt sich auf den Vorentwurf,
+3 Der
+Grundsatzentscheid stützt sich auf den Vorentwurf,
 Kostenschätzung und das Ausführungsprogramm, in dem
 voraussichtlich notwendigen jährlichen Kredite angegeben sind.
-
-3
 
 die
 die
 
 Art. 182 Entzug und Kürzung
-Die Beiträge können entzogen oder gekürzt werden, wenn die
+1 Die Beiträge können entzogen oder gekürzt werden, wenn die
 Gewährungsbedingungen nicht mehr erfüllt sind oder wenn das Projekt
 innerhalb einer angemessenen Frist nicht ausgeführt wurde.
 2 Unter den gleichen Bedingungen kann auch die Rückerstattung von schon
 entrichteten Anzahlungen gefordert werden.
-1
-
 Art. 183 Haftung
 Mit der Gewährung eines Beitrages übernehmen der Staat und
 gegebenenfalls die Gemeinden keinerlei Haftung.
@@ -2527,33 +2515,28 @@ Einspracheberechtigung
 an dessen Aufhebung oder Änderung hat, ist zur Einsprache berechtigt.
 2 Einspracheberechtigt sind zudem:
 
-a) die Kommission für Natur- und Landschaftsschutz und die
-Kulturgüterkommission;
-b) die Vereinigungen von nationaler Bedeutung und ihre kantonalen
-Sektionen, die sich statutengemäss aus rein ideellen Beweggründen
-dem Natur- und Landschaftsschutz oder ähnlichen Aufgaben widmen;
-sind nur die persönlichen Interessen ihrer Mitglieder berührt, so sind
-diese Vereinigungen jedoch nicht einspracheberechtigt.
-3 Als Vereinigungen von nationaler Bedeutung gelten diejenigen, die nach
-Artikel 12 des Bundesgesetzes über den Natur- und Heimatschutz
-beschwerdeberechtigt sind.
+a) die mit dem Natur- und Landschaftsschutz und die mit dem
+Kulturgüterschutz beauftragte Direktion in ihrem jeweiligen
+Zuständigkeitsbereich;
+b) die kantonalen Vereinigungen, die nach der Raumplanungs- und
+Baugesetzgebung einspracheberechtigt sind.
+3 Die Bestimmungen der Bundesgesetzgebung über den Natur- und
+Heimatschutz zum Verbandsbeschwerderecht bleiben vorbehalten.
 Art. 199
 
 Frist
 
 1 Die Einsprachen müssen vor Ablauf der Auflagefrist eingereicht werden.
+2 Wurde der angefochtene Entscheid nicht aufgelegt, so muss die
+Einsprache innert dreissig Tagen, seit der Einsprechende davon Kenntnis
+erhalten hat, jedoch spätestens innerhalb von zwölf Monaten nach dem
+Erlass des Entscheides eingereicht werden.
 
 46
 
 Bodenverbesserungen – G
 
 917.1
-
-Wurde der angefochtene Entscheid nicht aufgelegt, so muss die
-Einsprache innert dreissig Tagen, seit der Einsprechende davon Kenntnis
-erhalten hat, jedoch spätestens innerhalb von zwölf Monaten nach dem
-Erlass des Entscheides eingereicht werden.
-2
 
 Art. 200 Inhalt
 Die Einsprachen müssen eine kurze Begründung und die Begehren des
@@ -2562,19 +2545,27 @@ Art. 201 Aufschiebende Wirkung
 Die Einsprache schiebt die Vollstreckung des angefochtenen Entscheides
 nach Massgabe der vorgebrachten Begehren auf; Artikel 115 Abs. 1 bleibt
 vorbehalten.
-Art. 202 Einigungsversuch und Entscheid
-1 Die Behörde lädt den Einsprechenden und die von der Einsprache
+Art. 202
+
+Einigungsversuch und Entscheid
+
+Die Behörde lädt den Einsprechenden und die von der Einsprache
 betroffenen Dritten vor und versucht mit ihnen, die Grundlage für eine
 Einigung zu finden.
 2 Kommt keine Einigung zustande, so fällt die Behörde einen begründeten
 Entscheid, der die Beschwerdefrist und die Beschwerdebehörde nennt.
+1
+
 Art. 202a Einsprache gegen Bauprojekte
 Für Einsprachen gegen Bauprojekte (Art. 18a) gelten die Artikel 197–202
 sinngemäss.
 ZWEITES KAPITEL
 Beschwerde an die Rekurskommission für Bodenverbesserungen
-Art. 203 Mit Beschwerde anfechtbare Entscheide
-1 Mit Beschwerde an die Rekurskommission für Bodenverbesserungen
+Art. 203
+
+Mit Beschwerde anfechtbare Entscheide
+
+Mit Beschwerde an die Rekurskommission für Bodenverbesserungen
 können angefochten werden:
 a) die Einspracheentscheide (Art. 197), mit Ausnahme der Entscheide
 über die Bauprojekte (Art. 202a);
@@ -2583,7 +2574,17 @@ Entscheide.
 2 Die Kommission beurteilt zudem Beschwerden, für die sie aufgrund
 anderer Gesetze zuständig ist, insbesondere solche aus dem Gebiet der
 Baulandumlegungen.
+1
+
 3 Sie entscheidet als letzte kantonale Instanz.
+
+Art. 204
+
+Zusammensetzung der Kommission
+
+1 Die Kommission besteht aus einem Präsidenten, einem Vizepräsidenten
+
+und neun Beisitzern; ihre Wahl wird in einem Spezialgesetz geregelt.
 
 47
 
@@ -2591,10 +2592,8 @@ Bodenverbesserungen – G
 
 917.1
 
-Art. 204 Zusammensetzung der Kommission
-1 Die Kommission besteht aus einem Präsidenten, einem Vizepräsidenten
-und neun Beisitzern; ihre Wahl wird in einem Spezialgesetz geregelt.
 2 Der Sekretär und sein Stellvertreter werden vom Staatsrat für fünf Jahre
+
 ernannt.
 3 Der Präsident und der Vizepräsident müssen ein Lizentiat oder einen Master
 der Rechte haben.
@@ -2609,15 +2608,16 @@ Organisation der Kommission
 
 Organisation und die Tätigkeit ist gemäss der Spezialgesetzgebung jedoch
 der Justizrat zuständig.
-Art. 206
-
-Beschwerdebefugnis
-
+Art. 206 Beschwerdebefugnis
 Beschwerdeberechtigt sind dieselben Personen, Behörden und
 Organisationen wie diejenigen, die zur Einsprache berechtigt sind (Art.
 198).
-Art. 207 Verfahren
+Art. 207
+
+Verfahren
+
 1 Das Verfahren vor der Kommission richtet sich nach dem Gesetz über die
+
 Verwaltungsrechtspflege.
 2 In der Regel ordnet die Kommission eine Verhandlung an. Sie entscheidet
 auch, wenn die Parteien der Verhandlung fernbleiben. Eine
@@ -2627,6 +2627,12 @@ der Urteile
 Die Kommission sorgt für die Information der Öffentlichkeit und für die
 Öffentlichkeit ihrer Urteile. Die Bestimmungen des Justizgesetzes gelten
 sinngemäss.
+DRITTES KAPITEL
+Andere Rechtsmittel
+Art. 208 Grundsatz
+1 Entscheide, gegen die nicht Einsprache (Art. 197) oder Beschwerde an die
+Kommission (Art. 203) erhoben werden kann, sind mit Beschwerde gemäss
+dem Gesetz über die Verwaltungsrechtspflege anfechtbar.
 
 48
 
@@ -2634,17 +2640,8 @@ Bodenverbesserungen – G
 
 917.1
 
-DRITTES KAPITEL
-Andere Rechtsmittel
-Art. 208
-
-Grundsatz
-
-1 Entscheide, gegen die nicht Einsprache (Art. 197) oder Beschwerde an die
-
-Kommission (Art. 203) erhoben werden kann, sind mit Beschwerde gemäss
-dem Gesetz über die Verwaltungsrechtspflege anfechtbar.
 2 Insbesondere kann gegen Beschlüsse der Gründungsversammlung und der
+
 Generalversammlung einer Körperschaft innert dreissig Tagen seit der
 Versammlung beim Kantonsgericht Beschwerde geführt werden.
 Art. 209
@@ -2679,6 +2676,10 @@ Verwirklichung des Unternehmens hat.
 3 Wird die Klage nicht innerhalb der gesetzten Frist eingereicht, so verwirkt
 der Einsprechende das beanspruchte Recht, und der angefochtene Entscheid
 wird vollstreckbar.
+VIERTES KAPITEL
+Verfahren vor der Rekurskommission
+Art. 212–222
+...
 
 49
 
@@ -2686,10 +2687,6 @@ Bodenverbesserungen – G
 
 917.1
 
-VIERTES KAPITEL
-Verfahren vor der Rekurskommission
-Art. 212–222
-...
 SIEBTER TITEL
 Übergangs- und Schlussbestimmungen
 Art. 223
@@ -2704,11 +2701,17 @@ Art. 226
 Das Einführungsgesetz vom 22. November 1911 zum Schweizerischen
 Zivilgesetzbuch für den Kanton Freiburg wird wie folgt geändert:
 …
-Art. 227 2. Einregistrierungsgesetz
+Art. 227
+
+2. Einregistrierungsgesetz
+
 Das Gesetz vom 4. Mai 1934 betreffend die Einregistrierungsgebühren wird
 wie folgt geändert:
 …
-Art. 228 3. Forstgesetzbuch
+Art. 228
+
+3. Forstgesetzbuch
+
 Das Forstgesetzbuch des Kantons Freiburg vom 5. Mai 1954 wird wie folgt
 geändert:
 …
@@ -2725,6 +2728,13 @@ Art. 230
 
 Das Strassengesetz vom 15. Dezember 1967 wird wie folgt geändert:
 …
+Art. 231
+
+6. Gesetz über den Wasserbau
+
+Das Gesetz vom 26. November 1975 über den Wasserbau wird wie folgt
+geändert:
+…
 
 50
 
@@ -2732,10 +2742,6 @@ Bodenverbesserungen – G
 
 917.1
 
-Art. 231 6. Gesetz über den Wasserbau
-Das Gesetz vom 26. November 1975 über den Wasserbau wird wie folgt
-geändert:
-…
 Art. 232 7. Gesetz über das Grundbuch
 Das Gesetz vom 28. Februar 1986 über das Grundbuch wird wie folgt
 geändert:
