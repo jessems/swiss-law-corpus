@@ -1,19 +1,19 @@
 ---
 jurisdiction: "BS"
 number: "772.430"
-title: "Gebührentarif der Industriellen Werke Basel für die elektrische Energie"
+title: "Gebührentarif der IWB Industrielle Werke Basel für die elektrische Energie"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/772.430/versions/2638/show_as_json"
+version: "2014-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/772.430/versions/2879/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3495"
 format: "lexwork"
 ---
 
 772.430
 
-Gebührentarif der Industriellen Werke Basel für die elektrische Energie[^1]
+Gebührentarif der IWB Industrielle Werke Basel für die elektrische Energie[^1]
 
-Vom 4. Juli 2011 (Stand 1. Januar 2012)
+Vom 4. Juli 2011 (Stand 1. Januar 2014)
 
 Der Verwaltungsrat der IWB Industrielle Werke Basel,
 
@@ -55,48 +55,54 @@ beschliesst:
 
 <sup>1</sup> Die IWB bieten ihren Endverbraucherinnen und Endverbrauchern die elektrische Energie in unterschiedlicher ökologischer Qualität an. Diese haben die Möglichkeit, aus verschiedenen Produkten auszuwählen.
 
-<sup>2</sup> Machen die Endverbraucherinnen und Endverbraucher von der Wahlmöglichkeit keinen Gebrauch, erhalten sie das Produkt Vollversorgung IWB’Strom.
+<sup>2</sup> Machen die Endverbraucherinnen und Endverbraucher von der Wahlmöglichkeit keinen Gebrauch, erhalten sie das Produkt Vollversorgung IWB'Strom classic. \*
 
 <sup>3</sup> Mehrerlöse aus den ökologischen Produkten werden in einen eigens durch die IWB geführten, zweckgebundenen Fonds eingebracht. Über den Fonds und die Verwendung der darin befindlichen Gelder wird in einem jährlichen Rechenschaftsbericht als Ergänzung zum Jahresbericht informiert.
 
-<sup>4</sup> Segmentkriterien:
+<sup>4</sup> Segmentkriterien IWB'Strom classic: \*
 
-| Segmentname | Segmentkriterium |
+| Segmentname | Kriterium |
 |---|---|
-| IWB'Strom small | Jahresverbrauch <100'000 kWh pro Verbrauchsstätte |
-| IWB’Strom medium | Jahresverbrauch ≥100'000 kWh bis <1 GWh pro Verbrauchsstätte |
-| IWB’Strom big | Jahresverbrauch ≥1 GWh bis <10 GWh pro Verbrauchsstätte |
-| IWB'Strom plus | Jahresverbrauch ≥10 GWh pro Verbrauchsstätte |
+| small | Jahresverbrauch pro Verbrauchsstätte: 0 MWh bis <13 MWh |
+| small plus | Jahresverbrauch pro Verbrauchsstätte: ≥13 MWh bis <50 MWh |
+| medium | Jahresverbrauch pro Verbrauchsstätte: ≥50 MWh bis <100 MWh |
+| medium plus | Jahresverbrauch pro Verbrauchsstätte: ≥100 MWh bis <1 GWh |
+| big | Jahresverbrauch pro Verbrauchsstätte: ≥1 GWh bis <10 GWh |
+| big plus | Jahresverbrauch pro Verbrauchsstätte: ≥10 GWh |
 
 <sup>5</sup> Bei fehlenden Messwerten oder bei Unterjährigkeit wird für die Berechnung des massgeblichen Jahresverbrauchs der effektiv an der Verbrauchsstätte abgelesene Verbrauch linear auf 12 Monate hochgerechnet.
 
 <sup>6</sup> Wechselt die Verbrauchsstätte den Vertragspartner, so übernimmt der neue Vertragspartner den Segmenttarif des Vorgängers bis zur nächsten Jahresverbrauchsanalyse und der entsprechenden Segmentzuteilung. Bei Verbrauchsstätten mit einer stark von der Norm abweichenden Bezugscharakteristik und fehlender Übereinstimmung mit der Segmentzuteilung kann eine Zuteilung in das richtige Segment unabhängig der Jahresverbrauchsanalyse erfolgen.
 
-<sup>7</sup> Verbrauchsstätten von Baustellen und temporären Anlagen werden dem Segment IWB’Strom small zugewiesen.
+<sup>7</sup> Verbrauchsstätten von Baustellen und temporären Anlagen werden dem Segment small zugewiesen. \*
 
 <sup>8</sup> Die Definition der Verbrauchsstätte richtet sich nach dem Bundesrecht.
 
-###### § 7 Tarife
+###### § 7 \* Tarife
 
 <sup>1</sup> Der Einfachtarif beträgt:
 
 |  | Einfachtarif |
 |---|---|
-| IWB’Strom small | 9,20 Rp./kWh |
-| IWB’Strom medium | 8,40 Rp./kWh |
-| IWB’Strom big | 8,15 Rp./kWh |
-| IWB'Strom plus | - |
+| small | 8,15 Rp./kWh |
+| small plus | 6,95 Rp./kWh |
+| medium | 6,90 Rp./kWh |
+| medium plus | 6,60 Rp./kWh |
+| big | - |
+| big plus | - |
 
-###### § 8
+###### § 8 \*
 
 <sup>1</sup> Der Doppeltarif beträgt:
 
 |  | Normaltarif | Spartarif |
 |---|---|---|
-| IWB’Strom small | 10,00 Rp./kWh | 6,00 Rp./kWh |
-| IWB’Strom medium | 9,25 Rp./kWh | 5,50 Rp./kWh |
-| IWB’Strom big | 9,00 Rp./kWh | 5,50 Rp./kWh |
-| IWB'Strom plus | 8,70 Rp./kWh | 5,50 Rp./kWh |
+| small | 9,00 Rp./kWh | 7,35 Rp./kWh |
+| small plus | 7,80 Rp./kWh | 6,10 Rp./kWh |
+| medium | 7,75 Rp./kWh | 6,05 Rp./kWh |
+| medium plus | 7,45 Rp./kWh | 5,80 Rp./kWh |
+| big | 7,40 Rp./kWh | 5,75 Rp./kWh |
+| big plus | 7,30 Rp./kWh | 5,60 Rp./kWh |
 
 ###### § 9 Pauschale
 
@@ -140,17 +146,34 @@ Der Gebührentarif ist zu publizieren. Er wird per 1. Januar 2012 wirksam. Auf d
 
 KB 03.09.2011
 
+# Anhänge
+
+- [Anhang 772.430: Übergangsbestimmung](https://www.gesetzessammlung.bs.ch/api/annex_document_dictionaries/937)
+- [Anhang 772.430 Anhang: Übergangsbestimmung](#)
+
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 04.07.2011 | 01.01.2012 | Erlass | Erstfassung | KB 03.09.2011 |
+| 12.07.2013 | 01.01.2014 | § 6 Abs. 2 | geändert | - |
+| 12.07.2013 | 01.01.2014 | § 6 Abs. 4 | geändert | - |
+| 12.07.2013 | 01.01.2014 | § 6 Abs. 7 | geändert | - |
+| 12.07.2013 | 01.01.2014 | § 7 | totalrevidiert | - |
+| 12.07.2013 | 01.01.2014 | § 8 | totalrevidiert | - |
+| 12.07.2013 | 01.01.2014 | Anhang 772.430 Anhang | eingefügt | KB 24.08.2013 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.07.2011 | 01.01.2012 | Erstfassung | KB 03.09.2011 |
+| § 6 Abs. 2 | 12.07.2013 | 01.01.2014 | geändert | - |
+| § 6 Abs. 4 | 12.07.2013 | 01.01.2014 | geändert | - |
+| § 6 Abs. 7 | 12.07.2013 | 01.01.2014 | geändert | - |
+| § 7 | 12.07.2013 | 01.01.2014 | totalrevidiert | - |
+| § 8 | 12.07.2013 | 01.01.2014 | totalrevidiert | - |
+| Anhang 772.430 Anhang | 12.07.2013 | 01.01.2014 | eingefügt | KB 24.08.2013 |
 
 [^1]: Vom Regierungsrat genehmigt am 30. 8. 2011.
 [^2]: SG 772.300.
