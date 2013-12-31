@@ -4,8 +4,8 @@ sr: "221.215.329.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/724"
 title: "Ordonnance du 20 octobre 2010 sur le contrat-type de travail pour les travailleurs de l'économie domestique (CTT économie domestique)"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/724/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-724-20110101-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/724/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-724-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 sur le contrat-type de travail
 pour les travailleurs de l’économie domestique
 (CTT économie domestique)
-du 20 octobre 2010 (Etat le 1er janvier 2011)
+du 20 octobre 2010 (Etat le 1er janvier 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 360a du code des obligations (CO)1,
@@ -183,7 +183,7 @@ professionnelle lors de sa prise d’emploi.
 
 RS 192.12
 
-Contrat-type de travail pour les travailleurs de l’économie domestique
+CTT économie domestique. O
 
 221.215.329.4
 
@@ -211,27 +211,27 @@ a.
 
 employé non qualifié
 
-18.20
+18,55
 
 b.
 
-employé non qualifié avec au moins quatre ans
-d’expérience professionnelle dans l’économie
-domestique
+employé non qualifié avec au moins quatre ans d’expérience professionnelle dans l’économie domestique
 
-20.—
+20,35
 
 c.
 
 employé qualifié avec CFC
 
-22.—
+22,40
 
 d.
 
 employé qualifié avec AFP
 
-20.—
+20,35
+
+.3
 
 2 Le Secrétariat d’Etat à l’économie publie les salaires mensuels calculés sur la base
 
@@ -256,10 +256,13 @@ Salaire en nature
 
 Si un travailleur reçoit une partie de son salaire sous la forme d’un logement ou de
 nourriture, la valeur de ces prestations est déterminée par les montants fixés à
-l’art. 11 du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants3.
+l’art. 11 du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants4.
 
 3
+4
 
+Nouvelle teneur selon le ch. I de l’O du 13 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4109).
 RS 831.101
 
 3
@@ -277,7 +280,16 @@ Art. 9
 
 Entrée en vigueur et durée de validité
 
-La présente ordonnance entre en vigueur le 1er janvier 2011 et a effet jusqu’au
+1 La présente ordonnance entre en vigueur le 1er janvier 2011 et a effet jusqu’au
+
 31 décembre 2013.
+2 La durée de validité de la présente ordonnance est prolongée jusqu’au 31 décembre
+
+2016.5
+
+5
 
 4
+
+Introduit par le ch. I de l’O du 13 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4109).

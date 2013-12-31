@@ -4,8 +4,8 @@ sr: "221.215.329.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/724"
 title: "Ordinanza del 20 ottobre 2010 sul contratto normale di lavoro per il personale domestico (CNL personale domestico)"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/724/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-724-20110101-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/724/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-724-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 sul contratto normale di lavoro per il personale domestico
 (CNL personale domestico)
-del 20 ottobre 2010 (Stato 1° gennaio 2011)
+del 20 ottobre 2010 (Stato 1° gennaio 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 360a del Codice delle obbligazioni (CO)1,
@@ -179,9 +179,9 @@ grado di comprovare la sua esperienza professionale.
 
 RS 192.12
 
-221.215.329.4
+CNL personale domestico
 
-Contratto normale di lavoro per il personale domestico
+221.215.329.4
 
 3 Sono considerati qualificati i lavoratori in possesso di:
 
@@ -200,36 +200,36 @@ Art. 5
 
 Importo del salario minimo
 
-1 Il salario minimo lordo, senza indennità per vacanze e giorni festivi pagati, am-
+1 Il
 
-monta a:
+salario minimo lordo, senza indennità per vacanze e giorni festivi pagati,
+ammonta a:
 Franchi all’ora
 
 a.
 
 per lavoratori non qualificati
 
-18.20
+18.55
 
 b.
 
-per lavoratori non qualificati con almeno quattro
-anni di esperienza professionale nell’economia
-domestica
+per lavoratori non qualificati con almeno quattro anni
+di esperienza professionale nell’economia domestica
 
-20.–
+20.35
 
 c.
 
 per lavoratori qualificati con AFC
 
-22.–
+22.40
 
 d.
 
 per lavoratori qualificati con CFP
 
-20.–
+20.35.3
 
 2 La Segreteria di Stato dell’economia pubblica i salari mensili calcolati in base a
 
@@ -253,27 +253,41 @@ Art. 7
 Salario in natura
 
 Se un lavoratore percepisce una parte del salario sotto forma di vitto o alloggio, il
-valore di queste prestazioni si basa sugli importi indicati all’articolo 11 dell’ordinanza del 31 ottobre 19473 sull’assicurazione per la vecchiaia e per i superstiti.
-Art. 8
+valore di queste prestazioni si basa sugli importi indicati all’articolo 11 dell’ordinanza del 31 ottobre 19474 sull’assicurazione per la vecchiaia e per i superstiti.
 
-Applicabilità ai rapporti di lavoro esistenti
-
-La presente ordinanza è applicabile fin dalla sua entrata in vigore ai rapporti di
-lavoro esistenti.
 3
+4
 
+Nuovo testo giusta il n. I dell’O del 13 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4109).
 RS 831.101
 
 3
 
 221.215.329.4
-Art. 9
+Art. 8
 
 Disposizioni di complemento e d'applicazione del CO
 
+Applicabilità ai rapporti di lavoro esistenti
+
+La presente ordinanza è applicabile fin dalla sua entrata in vigore ai rapporti di
+lavoro esistenti.
+Art. 9
+
 Entrata in vigore e durata di validità
 
-La presente ordinanza entra in vigore il 1° gennaio 2011 con effetto sino al
+1 La
+
+presente ordinanza entra in vigore il 1° gennaio 2011 con effetto sino al
 31 dicembre 2013.
 
+2 La durata di validità della presente ordinanza è prorogata sino al 31 dicembre
+
+2016.5
+
+5
+
 4
+
+Introdotto dal n. I dell’O del 13 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4109).
