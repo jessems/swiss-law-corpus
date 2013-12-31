@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "780.1"
 title: "Verkehrsgesetz"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/28022/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/28024/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5988"
 format: "pdf"
 ---
@@ -525,7 +525,7 @@ Art. 41a
 
 Participation des communes
 a) Trafic régional
-1 Les communes participent pour 40 % aux indemnités d’exploitation
+1 Les communes participent pour 45 % aux indemnités d’exploitation
 octroyées par le canton au titre de trafic régional.
 2 La part communale est répartie entre les communes pour 20 % en fonction
 du chiffre de la population dite légale et pour 80 % en fonction de ce
@@ -533,7 +533,7 @@ chiffre pondéré par leur offre de transports. Le règlement d’exécution fix
 les modalités de détail.
 Art. 41b b) Communautés régionales
 1 Les contributions cantonales pour l’exploitation de lignes mandatée par
-une communauté régionale sont financées à raison de 40 % par les
+une communauté régionale sont financées à raison de 42,5 % par les
 communes concernées de la communauté régionale. Le solde est à la charge
 de l’Etat.
 2 La part communale est répartie entre les communes concernées selon une
@@ -571,6 +571,7 @@ Décisions sujettes à recours
 Les décisions prises en application de la présente loi sont sujettes à
 recours conformément au code de procédure et de juridiction
 administrative.
+
 1
 
 2 L’article 22 al. 2 est réservé.
