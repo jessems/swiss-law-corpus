@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.12"
 title: "Regierungs- und Verwaltungsorganisationsgesetz"
 lang: "de"
-version: "2005-06-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/142.12/versions/159/show_as_json"
+version: "2014-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/142.12/versions/839/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2435"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Regierungs- und Verwaltungsorganisationsgesetz
 
 (Organisationsgesetz; OrG)
 
-vom 29.11.2004 (Stand 01.06.2005)
+vom 29.11.2004 (Stand 01.01.2014)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 
@@ -334,21 +334,9 @@ und bestimmt die Hierarchiestufe der Organisationseinheiten.
 
 ###### Art. 38 Stabsstelle Controlling
 
-<sup>1</sup> Die Stabsstelle Controlling dient der Dienstaufsicht des Regierungsrates.
+<sup>1</sup> Die Stabsstelle Controlling dient der Dienstaufsicht des Regierungsrates. Sie nimmt in erster Linie Planungs- und Controllingfunktionen wahr. Daneben kann ihr der Regierungsrat dauernd oder befristet weitere Aufgaben übertragen. \*
 
-<sup>2</sup> Sie wird von einer Leiterin oder einem Leiter geführt. Der Regierungsrat bestimmt eine Stellvertreterin oder einen Stellvertreter. Sie oder er unterstützt und entlastet die Leiterin oder den Leiter in allen Funktionen und vertritt sie oder ihn im Verhinderungsfall.
-
-<sup>3</sup> Sie nimmt in erster Linie die Aufgaben gemäss Finanzhaushaltsgesetz[^6] sowie Planungs- und Controllerfunktionen wahr.
-
-<sup>4</sup> Daneben kann ihr der Regierungsrat dauernd oder befristet weitere Aufgaben übertragen, namentlich in folgenden Bereichen:
-
-- a) Finanzausgleich zwischen dem Kanton und den Gemeinden;
-- b) Finanzaufsicht des Kantons über die Gemeinden;
-- c) Stiftungsaufsicht BVG und ZGB;
-- d) Revisions- und Kontrollstellenmandate;
-- e) Beratung von Verwaltungsstellen und unselbständigen Anstalten des Kantons und von Gemeinden.
-
-<sup>5</sup> Die Stabsstelle Controlling arbeitet mit der Finanzkontrolle in zweckmässiger Form zusammen.
+<sup>2–5</sup> … \*
 
 ## (4.3.) III. Departemente
 
@@ -430,7 +418,7 @@ und bestimmt die Hierarchiestufe der Organisationseinheiten.
 
 ###### Art. 48 Ausstand
 
-<sup>1</sup> Der Ausstand richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^7].
+<sup>1</sup> Der Ausstand richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^6].
 
 <sup>2</sup> Wer im Ausstand ist, beteiligt sich weder an der Beratung noch an der Beschlussfassung. Wer an einem Vorentscheid mitgewirkt hat, darf zwar an der Beratung, nicht aber bei der Beschlussfassung mitwirken.
 
@@ -471,24 +459,24 @@ und bestimmt die Hierarchiestufe der Organisationseinheiten.
 - g) Departement Sicherheit und Justiz ersetzt Sicherheitsdirektion resp. Polizeidirektion resp. Militärdirektion resp. Justizdirektion;
 - h) Departement Inneres und Kultur ersetzt Direktion des Innern resp. Gemeindedirektion resp. Kulturdirektion.
 
-<sup>2</sup> Das Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches[^8] wird wie folgt geändert:
+<sup>2</sup> Das Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches[^7] wird wie folgt geändert:
 
 *Die Änderung wurde im betreffenden Erlass eingefügt.*
 
-<sup>3</sup> Das Finanzhaushaltsgesetz[^9] wird wie folgt geändert:
+<sup>3</sup> Das Finanzhaushaltsgesetz[^8] wird wie folgt geändert:
 
 - a) Die Begriffe «verwaltungsinterne Finanzaufsicht» und «interne Finanzaufsicht» werden durch den Begriff «Stabsstelle Controlling» ersetzt.
 - b) Die Begriffe «verwaltungsexterne Finanzaufsicht» und «externe Finanzaufsicht» werden durch den Begriff «Finanzkontrolle» ersetzt.
 
 ###### Art. 54 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Geschäftsordnung des Regierungsrates vom 14. November 1988[^10] wird aufgehoben.
+<sup>1</sup> Die Geschäftsordnung des Regierungsrates vom 14. November 1988[^9] wird aufgehoben.
 
 ###### Art. 55 Referendum und Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.[^11]
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.[^10]
 
-<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^12]
+<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^11]
 
 Lf. Nr. / Abl. 903
 
@@ -497,22 +485,31 @@ Lf. Nr. / Abl. 903
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 29.11.2004 | 01.06.2005 | Erlass | Erstfassung | 903 |
+| 04.06.2012 | 01.01.2014 | Art. 38 Abs. 1 | geändert | 1224 / 2012, S. 704 |
+| 04.06.2012 | 01.01.2014 | Art. 38 Abs. 2 | aufgehoben | 1224 / 2012, S. 704 |
+| 04.06.2012 | 01.01.2014 | Art. 38 Abs. 3 | aufgehoben | 1224 / 2012, S. 704 |
+| 04.06.2012 | 01.01.2014 | Art. 38 Abs. 4 | aufgehoben | 1224 / 2012, S. 704 |
+| 04.06.2012 | 01.01.2014 | Art. 38 Abs. 5 | aufgehoben | 1224 / 2012, S. 704 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 29.11.2004 | 01.06.2005 | Erstfassung | 903 |
+| Art. 38 Abs. 1 | 04.06.2012 | 01.01.2014 | geändert | 1224 / 2012, S. 704 |
+| Art. 38 Abs. 2 | 04.06.2012 | 01.01.2014 | aufgehoben | 1224 / 2012, S. 704 |
+| Art. 38 Abs. 3 | 04.06.2012 | 01.01.2014 | aufgehoben | 1224 / 2012, S. 704 |
+| Art. 38 Abs. 4 | 04.06.2012 | 01.01.2014 | aufgehoben | 1224 / 2012, S. 704 |
+| Art. 38 Abs. 5 | 04.06.2012 | 01.01.2014 | aufgehoben | 1224 / 2012, S. 704 |
 
 [^1]: KV (bGS 111.1)
 [^2]: Gesetz über Information und Akteneinsicht (bGS 133.1)
 [^3]: VRPG (bGS 143.1)
 [^4]: Das interne Kontrollsystem (IKS) ist die selbständige Sicherung durch organisatorische Massnahmen und Anwendung technischer Mittel einerseits und die Überwachung durch Vorgesetze und Beauftragte andererseits, um das Vermögen zu schützen, die Genauigkeit und Zuverlässigkeit der Ergebnisse zu gewährleisten und die Einhaltung der gesetzlichen Normen zu sichern.
 [^5]: Das Controlling ist der gesamte Prozess der Zielfestlegung, der Planung, der Überwachung und der Steuerung im erfolgs- und leistungswirtschaftlichen Bereich.
-[^6]: bGS 612.0
-[^7]: VRPG (bGS 143.1)
-[^8]: EG zum ZGB; bGS 211.1
-[^9]: bGS 612.0
-[^10]: bGS 142.12 (lf. Nr. 291)
-[^11]: Die Referendumsfrist ist am 1. Februar 2005 unbenutzt abgelaufen (RRB vom 15. Februar 2005)
-[^12]: 1. Juni 2005 (RRB vom 31. Mai 2005)
+[^6]: VRPG (bGS 143.1)
+[^7]: EG zum ZGB; bGS 211.1
+[^8]: bGS 612.0
+[^9]: bGS 142.12 (lf. Nr. 291)
+[^10]: Die Referendumsfrist ist am 1. Februar 2005 unbenutzt abgelaufen (RRB vom 15. Februar 2005)
+[^11]: 1. Juni 2005 (RRB vom 31. Mai 2005)
