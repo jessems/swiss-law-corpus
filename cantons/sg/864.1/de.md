@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "864.1"
 title: "Gesetz über die St.Galler Pensionskasse"
 lang: "de"
-version: "2013-09-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/864.1/versions/853/show_as_json"
+version: "2014-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/864.1/versions/1253/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17183"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die St.Galler Pensionskasse
 
 (PKG)
 
-vom 09.06.2013 (Stand 01.09.2013)
+vom 09.06.2013 (Stand 01.01.2014)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -33,13 +33,82 @@ als Gesetz:[^3]
 
 <sup>1</sup> Die St.Galler Pensionskasse ist eine öffentlich-rechtliche Stiftung mit Sitz in St.Gallen.
 
-# (2.) II. Leistungen[^4]
+<sup>2</sup> Sie erfüllt die Aufgaben einer Vorsorgeeinrichtung nach dem Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) vom 25. Juni 1982[^4].\*
+
+###### Art. 2\* Angeschlossene Arbeitgeberinnen und Arbeitgeber
+
+<sup>1</sup> Der St.Galler Pensionskasse sind angeschlossen:
+
+- a) der Kanton als Arbeitgeber des Staatspersonals[^5];
+- b) selbständige öffentlich-rechtliche Anstalten[^6] und öffentlich-rechtliche Stiftungen des Kantons als Arbeitgeberinnen ihres Personals, wenn sie die berufliche Vorsorge nicht anders regeln;
+- c) die Träger der öffentlichen Volksschule[^7] als Arbeitgeber ihres Personals, wenn sie die berufliche Vorsorge nicht anders regeln;
+- d) mit Anschlussvereinbarung:
+  -  Arbeitgeberinnen und Arbeitgeber mit Sitz im Kanton St.Gallen, wenn sie überwiegend Aufgaben von öffentlichem Interesse erfüllen, insbesondere die Gemeinden;
+  -  Arbeitgeberinnen und Arbeitgeber mit Sitz ausserhalb des Kantons St.Gallen, wenn sie ausschliesslich Aufgaben von öffentlichem Interesse erfüllen, wovon auch von öffentlichem Interesse für den Kanton
+
+###### Art. 3\* Versicherte Mitarbeiterinnen und Mitarbeiter
+
+<sup>1</sup> Versichert sind Mitarbeiterinnen und Mitarbeiter im Arbeitsverhältnis mit einer angeschlossenen Arbeitgeberin oder einem angeschlossenen Arbeitgeber, wenn sie nach dem Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) vom 25. Juni 1982[^8] der obligatorischen Versicherung unterstellt sind.
+
+<sup>2</sup> Die St.Galler Pensionskasse kann nicht der obligatorischen Versicherung unterstellte Mitarbeiterinnen und Mitarbeiter einer angeschlossenen Arbeitgeberin oder eines angeschlossenen Arbeitgebers versichern, wenn deren Arbeitsverhältnis unbefristet ist und die Arbeitgeberin oder der Arbeitgeber zustimmt.
+
+###### Art. 4\* Organe
+
+<sup>1</sup> Organe der St.Galler Pensionskasse sind:
+
+- a) Stiftungsrat;
+- b) Revisionsstelle;
+- c) Expertin oder Experte für berufliche Vorsorge.
+
+<sup>2</sup> Zusammensetzung, Zuständigkeit und Aufgabenerfüllung sowie Verantwortlichkeit richten sich nach dem Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) vom 25. Juni 1982[^9].
+
+###### Art. 5\* Wahl der Mitglieder des Stiftungsrates
+
+<sup>1</sup> Die Regierung wählt nach Massgabe der Bestimmungen der St.Galler Pensionskasse über die Zusammensetzung des Stiftungsrates die Vertreterinnen und Vertreter nach Art. 2 Bst. a und b dieses Erlasses. Sie sorgt für eine angemessene Vertretung der verschiedenen Arbeitgeberinnen und Arbeitgeber.
+
+<sup>2</sup> Die Wahl der Vertreterinnen und Vertreter der Arbeitgeberinnen und Arbeitgeber nach Art. 2 Bst. c und d dieses Erlasses richtet sich nach deren Organisation.
+
+<sup>3</sup> Die Wahl der Vertreterinnen und Vertreter der Mitarbeiterinnen und Mitarbeiter richtet sich nach den in Ausführung von Art. 51 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) vom 25. Juni 1982[^10] erlassenen Bestimmungen der St.Galler Pensionskasse.
+
+# (2.) II. Leistungen[^11]
+
+###### Art. 6\* Grundsätze
+
+<sup>1</sup> Die St.Galler Pensionskasse regelt die Versicherung für das Alter nach dem Beitragsprimat und die Versicherung für Invalidität oder Tod nach dem Leistungsprimat.
+
+<sup>2</sup> Verbesserungen des Leistungsziels, die zu neuen oder höheren Beiträgen führen, bedürfen der Genehmigung des Kantonsrates.
 
 # (3.) III. Schlussbestimmungen
 
+###### Art. 7\* [^12]
+
+###### Art. 8\* Errichtung der St.Galler Pensionskasse a) Grundsatz
+
+<sup>1</sup> Die Versicherungskasse für das Staatspersonal[^13] und die kantonale Lehrerversicherungskasse[^14] werden in die St.Galler Pensionskasse überführt.
+
+<sup>2</sup> Die St.Galler Pensionskasse tritt in die Rechte und Pflichten des Kantons ein, soweit diese die Versicherungskasse für das Staatspersonal und die kantonale Lehrerversicherungskasse betreffen.
+
+###### Art. 9\* b) Übergang von Aktiven und Passiven
+
+<sup>1</sup> Aktiven und Passiven des Kantons, welche die Versicherungskasse für das Staatspersonal und die kantonale Lehrerversicherungskasse betreffen, einschliesslich Grundstücke, beschränkte dingliche Rechte sowie vor- und angemerkte Rechtsverhältnisse, gehen auf die St.Galler Pensionskasse über.
+
+<sup>2</sup> Die Regierung bezeichnet die Grundstücke, die beschränkten dinglichen Rechte und die obligatorischen Rechte sowie die Passiven, die auf die St.Galler Pensionskasse übertragen werden.
+
+<sup>3</sup> Für die Übertragung von im Gebiet des Kantons St.Gallen gelegenen Grundstücken, beschränkten dinglichen Rechten sowie vor- und angemerkten Rechtsverhältnissen werden keine Abgaben, insbesondere keine Beurkundungs- und Grundbuchgebühren sowie Handänderungssteuern, erhoben.
+
+###### Art. 10\* c) Übernahme der Arbeitsverhältnisse
+
+<sup>1</sup> Die St.Galler Pensionskasse übernimmt die zwischen dem Kanton und den Mitarbeiterinnen und Mitarbeitern der Versicherungskasse für das Staatspersonal und der kantonalen Lehrerversicherungskasse bestehenden Arbeitsverhältnisse.
+
+<sup>2</sup> Sie wendet das Personalgesetz vom 25. Januar 2011[^15] sachgemäss an, solange sie keine eigenen Bestimmungen über die Arbeitsverhältnisse erlässt.
+
+###### Art. 11\* d) Vermögensverwaltung
+
+<sup>1</sup> Das für die Vermögensverwaltung des Kantons zuständige Amt erfüllt unter Aufsicht des Stiftungsrates die Aufgaben der Vermögensverwaltung nach Art. 71 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) vom 25. Juni 1982[^16], solange der Stiftungsrat keine andere Regelung trifft.
+
 ###### Art. 12 Erster Stiftungsrat a) Zusammensetzung
 
-<sup>1</sup> Der erste Stiftungsrat setzt sich wie folgt zusammen:
+<sup>1</sup> Der erste Stiftungsrat setzt sich wie folgt zusammen:[^17]
 
 - a) Kanton, Universität St.Gallen, Pädagogische Hochschule St.Gallen, Sozialversicherungsanstalt des Kantons St.Gallen, Gebäudeversicherungsanstalt des Kantons St.Gallen, Melioration der Rheinebene, Rheinunternehmen, mit Anschlussvereinbarung angeschlossene Arbeitgeberinnen und Arbeitgeber:
   -  Vertreterinnen und Vertreter der Arbeitgeberinnen und Arbeitgeber: 3
@@ -62,7 +131,7 @@ als Gesetz:[^3]
 
 <sup>2</sup> Der Verband St.Galler Volksschulträger wählt die Vertreterinnen und Vertreter der politischen Gemeinden als Trägerinnen der öffentlichen Volksschule und der Schulgemeinden nach Art. 12 Abs. 1 Bst. c dieses Erlasses.
 
-<sup>3</sup> Die Verbände des Staatspersonals[^5] wählen die Vertreterinnen und Vertreter der Mitarbeiterinnen und Mitarbeiter sowie eine Vertreterin oder einen Vertreter aus dem Kreis der rentenbeziehenden Personen nach Art. 12 Abs. 2 dieses Erlasses.
+<sup>3</sup> Die Verbände des Staatspersonals[^18] wählen die Vertreterinnen und Vertreter der Mitarbeiterinnen und Mitarbeiter sowie eine Vertreterin oder einen Vertreter aus dem Kreis der rentenbeziehenden Personen nach Art. 12 Abs. 2 dieses Erlasses.
 
 ###### Art. 14 2. Wahlvorbereitung
 
@@ -76,15 +145,15 @@ als Gesetz:[^3]
 
 ###### Art. 16\* d) Aufgaben
 
-<sup>1</sup> Der erste Stiftungsrat fasst die für den Vollzug von Art. 1 Abs. 2 dieses Erlasses erforderlichen Beschlüsse nach Art. 51a des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) vom 25. Juni 1982[^6] in der Fassung gemäss Änderung vom 17. Dezember 2010[^7].
+<sup>1</sup> Der erste Stiftungsrat fasst die für den Vollzug von Art. 1 Abs. 2 dieses Erlasses erforderlichen Beschlüsse nach Art. 51a des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) vom 25. Juni 1982[^19] in der Fassung gemäss Änderung vom 17. Dezember 2010[^20].
 
 <sup>2</sup> Die Regierung stellt dem ersten Stiftungsrat Grundlagen für dessen Beschlüsse zur Verfügung, insbesondere für die Aufgabenerfüllung der St.Galler Pensionskasse geeignete Fassungen eines:
 
-- a) Vorsorgereglementes[^8];
-- b) Reglementes über die Organisation der St.Galler Pensionskasse[^9];
-- c) Reglementes über die Ziele und Grundsätze sowie die Organisation und das Verfahren für die Vermögensanlage[^10];
-- d) Reglementes über Rückstellungen und Schwankungsreserven[^11];
-- e) Reglementes über Voraussetzungen und Verfahren zur Teilliquidation[^12].
+- a) Vorsorgereglementes[^21];
+- b) Reglementes über die Organisation der St.Galler Pensionskasse[^22];
+- c) Reglementes über die Ziele und Grundsätze sowie die Organisation und das Verfahren für die Vermögensanlage[^23];
+- d) Reglementes über Rückstellungen und Schwankungsreserven[^24];
+- e) Reglementes über Voraussetzungen und Verfahren zur Teilliquidation[^25].
 
 ###### Art. 17\* Übergangsordnung
 
@@ -94,6 +163,43 @@ als Gesetz:[^3]
   -  dass für Versicherte, die bis 31. Dezember 2013 das 58. Altersjahr vollendet haben, die bisherige Versicherung nach den Grundlagen der Versicherungskasse für das Staatspersonal oder der kantonalen Lehrerversicherungskasse zu Ende geführt wird;
   -  dass die Arbeitgeberin oder der Arbeitgeber den übrigen Versicherten zur Wahrung einer konstanten Leistung bei konstantem Lohn und einer Realverzinsung von 2 Prozent die Differenz zwischen der erforderlichen Eintrittsleistung in die neue Versicherung und der faktischen Austrittsleistung aus der bisherigen Versicherung nach den Grundlagen der Versicherungskasse für das Staatspersonal oder der kantonalen Lehrerversicherungskasse ausgleicht;
 - b) legt den Umwandlungssatz auf 6,4 Prozent und den technischen Zins auf 3,5 Prozent fest.
+
+###### Art. 18\* Jahresrechnungen 2013 der Versicherungskassen
+
+<sup>1</sup> Die Regierung beschliesst über die Jahresrechnungen 2013 der Versicherungskasse für das Staatspersonal und der kantonalen Lehrerversicherungskasse nach Anhörung der Verwaltungskommissionen in der Zusammensetzung des Rechnungsjahres 2013.
+
+###### Art. 19\* Ausfinanzierungsbeitrag a) Leistung des Kantons
+
+<sup>1</sup> Der Kanton leistet der St.Galler Pensionskasse mit Fälligkeit am 1. Januar 2014 einen Ausfinanzierungsbeitrag, wenn diese zu diesem Zeitpunkt eine Unterdeckung aufweist.
+
+<sup>2</sup> Der Ausfinanzierungsbeitrag enthält die Vorfinanzierung einer Versichertenbeteiligung nach Art. 20 und 21 dieses Erlasses.
+
+<sup>3</sup> Er entspricht:
+
+- a) der Summe der konsolidierten Unterdeckungen der Versicherungskasse für das Staatspersonal und der kantonalen Lehrerversicherungskasse am 31. Dezember 2013, berechnet unter Berücksichtigung eines Umwandlungssatzes von 6,4 Prozent und eines technischen Zinses von 3,5 Prozent;
+- b) den Kosten des Ausgleichs der Differenz zwischen der Eintrittsleistung in die St.Galler Pensionskasse und der Austrittsleistung aus der Versicherungskasse für das Staatspersonal oder der kantonalen Lehrerversicherungskasse, soweit der Ausgleich der Wahrung einer konstanten Leistung bei konstantem Lohn und einer Realverzinsung von 2 Prozent für jene Versicherten dient, die am 31. Dezember 2013 das 58. Altersjahr noch nicht vollendet haben.
+
+###### Art. 20\* b) Versichertenbeteiligung 1. Grundsatz
+
+<sup>1</sup> Leistet der Kanton der St.Galler Pensionskasse einen Ausfinanzierungsbeitrag:
+
+- a) beteiligt er das Staatspersonal, soweit es bei der St.Galler Pensionskasse versichert ist;
+- b) beteiligen die selbständigen öffentlich-rechtlichen Anstalten und öffentlich-rechtlichen Stiftungen des Kantons sowie die Träger der öffentlichen Volksschule ihre Mitarbeiterinnen und Mitarbeiter, für die sie der St.Galler Pensionskasse angeschlossen sind;
+- c) verhandelt die Regierung mit den weiteren Arbeitgeberinnen und Arbeitgebern über die Beteiligung der Mitarbeiterinnen und Mitarbeiter, für die sie sich mit Anschlussvereinbarung der St.Galler Pensionskasse angeschlossen haben.
+
+<sup>2</sup> Ausgenommen sind die rentenbeziehenden Personen.
+
+###### Art. 21\* 2. Umfang und Dauer
+
+<sup>1</sup> Die Versichertenbeteiligung an einem Ausfinanzierungsbeitrag des Kantons beträgt ein Viertel, höchstens jedoch 75 Mio. Franken.
+
+<sup>2</sup> Sie dauert längstens fünf Jahre.
+
+###### Art. 22\* 3. angeschlossene Arbeitgeberinnen und Arbeitgeber
+
+<sup>1</sup> Die angeschlossenen selbständigen öffentlich-rechtlichen Anstalten und öffentlich-rechtlichen Stiftungen des Kantons sowie die angeschlossenen Träger der öffentlichen Volksschule erstatten die Versichertenbeteiligung dem Kanton.
+
+<sup>2</sup> Die Regierung verhandelt mit den mit Anschlussvereinbarung angeschlossenen Arbeitgeberinnen und Arbeitgebern über die Erstattung der Versichertenbeteiligung an den Kanton.
 
 ###### Art. 23 4. Umsetzung
 
@@ -112,7 +218,7 @@ als Gesetz:[^3]
 
 ###### Art. 25 Finanzreferendum
 
-<sup>1</sup> Dieser Erlass untersteht dem obligatorischen Finanzreferendum.[^13]
+<sup>1</sup> Dieser Erlass untersteht dem obligatorischen Finanzreferendum.[^26]
 
 nGS 2013-009
 
@@ -121,27 +227,72 @@ nGS 2013-009
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2013-009 | 09.06.2013 | 01.07.2013 |
+| Art. 1, Abs. 2 | eingefügt | 2013-009 | 09.06.2013 | 01.01.2014 |
+| Art. 2 | eingefügt | 2013-009 | 09.06.2013 | 01.01.2014 |
+| Art. 3 | eingefügt | 2013-009 | 09.06.2013 | 01.01.2014 |
+| Art. 4 | eingefügt | 2013-009 | 09.06.2013 | 01.01.2014 |
+| Art. 5 | eingefügt | 2013-009 | 09.06.2013 | 01.01.2014 |
+| Art. 6 | eingefügt | 2013-009 | 09.06.2013 | 01.01.2014 |
+| Art. 7 | eingefügt | 2013-009 | 09.06.2013 | 01.01.2014 |
+| Art. 8 | eingefügt | 2013-009 | 09.06.2013 | 01.01.2014 |
+| Art. 9 | eingefügt | 2013-009 | 09.06.2013 | 01.01.2014 |
+| Art. 10 | eingefügt | 2013-009 | 09.06.2013 | 01.01.2014 |
+| Art. 11 | eingefügt | 2013-009 | 09.06.2013 | 01.01.2014 |
 | Art. 16 | eingefügt | 2013-009 | 09.06.2013 | 01.09.2013 |
 | Art. 17 | eingefügt | 2013-009 | 09.06.2013 | 01.09.2013 |
+| Art. 18 | eingefügt | 2013-009 | 09.06.2013 | 01.01.2014 |
+| Art. 19 | eingefügt | 2013-009 | 09.06.2013 | 01.01.2014 |
+| Art. 20 | eingefügt | 2013-009 | 09.06.2013 | 01.01.2014 |
+| Art. 21 | eingefügt | 2013-009 | 09.06.2013 | 01.01.2014 |
+| Art. 22 | eingefügt | 2013-009 | 09.06.2013 | 01.01.2014 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 09.06.2013 | 01.07.2013 | Erlass | Grunderlass | 2013-009 |
+| 09.06.2013 | 01.01.2014 | Art. 1, Abs. 2 | eingefügt | 2013-009 |
+| 09.06.2013 | 01.01.2014 | Art. 2 | eingefügt | 2013-009 |
+| 09.06.2013 | 01.01.2014 | Art. 3 | eingefügt | 2013-009 |
+| 09.06.2013 | 01.01.2014 | Art. 4 | eingefügt | 2013-009 |
+| 09.06.2013 | 01.01.2014 | Art. 5 | eingefügt | 2013-009 |
+| 09.06.2013 | 01.01.2014 | Art. 6 | eingefügt | 2013-009 |
+| 09.06.2013 | 01.01.2014 | Art. 7 | eingefügt | 2013-009 |
+| 09.06.2013 | 01.01.2014 | Art. 8 | eingefügt | 2013-009 |
+| 09.06.2013 | 01.01.2014 | Art. 9 | eingefügt | 2013-009 |
+| 09.06.2013 | 01.01.2014 | Art. 10 | eingefügt | 2013-009 |
+| 09.06.2013 | 01.01.2014 | Art. 11 | eingefügt | 2013-009 |
 | 09.06.2013 | 01.09.2013 | Art. 16 | eingefügt | 2013-009 |
 | 09.06.2013 | 01.09.2013 | Art. 17 | eingefügt | 2013-009 |
+| 09.06.2013 | 01.01.2014 | Art. 18 | eingefügt | 2013-009 |
+| 09.06.2013 | 01.01.2014 | Art. 19 | eingefügt | 2013-009 |
+| 09.06.2013 | 01.01.2014 | Art. 20 | eingefügt | 2013-009 |
+| 09.06.2013 | 01.01.2014 | Art. 21 | eingefügt | 2013-009 |
+| 09.06.2013 | 01.01.2014 | Art. 22 | eingefügt | 2013-009 |
 
 [^1]: ABl 2012, 3027 ff.
 [^2]: SR 831.40.
-[^3]: Abgekürzt: PKG. Vom Kantonsrat erlassen am 27. Februar 2013, in der Volksabstimmung angenommen und rechtsgültig geworden am 9. Juni 2013; Art. 1 Abs. 1, Art. 12 bis 15 und Art. 23 in Vollzug ab 1. Juli 2013, Art. 16 und 17 in Vollzug ab 1. September 2013, übrige Bestimmungen in Vollzug ab 1. Januar 2014.
-[^4]: Art. 50 Abs. 2 zweiter Satz des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) vom 25. Juni 1982, SR 831.40, in der Fassung gemäss Änderung vom 17. Dezember 2010, AS 2011, 3385.
-[^5]: Art. 5 ff. des Personalgesetzes, sGS 143.1; Art. 134 ff. der Personalverordnung, sGS 143.11.
-[^6]: SR 831.40.
-[^7]: AS 2011, 3385.
-[^8]: Art. 50 Abs. 1 BVG, SR 831.40.
-[^9]: Art. 50 Abs. 1 Bst. b BVG, SR 831.40.
-[^10]: Art. 49a Abs. 2 Bst. a der eidgV über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVV 2), SR 831.441.1.
-[^11]: Art. 48e der eidgV über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVV 2), SR 831.441.1.
-[^12]: Art. 53b BVG, SR 831.40.
-[^13]: Art. 6 des Gesetzes über Referendum und Initiative, sGS 125.1.
+[^3]: Abgekürzt PKG. Vom Kantonsrat erlassen am 27. Februar 2013, in der Volksabstimmung angenommen und rechtsgültig geworden am 9. Juni 2013; Art. 1 Abs. 1, Art. 12 bis 15 und Art. 23 in Vollzug ab 1. Juli 2013, Art. 16 und 17 in Vollzug ab 1. September 2013, übrige Bestimmungen in Vollzug ab 1. Januar 2014.
+[^4]: SR 831.40.
+[^5]: Art. 2 Abs. 1 und Abs. 2 Ziff. 2 des Personalgesetzes, sGS 143.1.
+[^6]: Art. 2 Abs. 2 Ziff. 1 des Personalgesetzes, sGS 143.1.
+[^7]: Art. 4 Abs. 1 des Volksschulgesetzes, sGS 213.1.
+[^8]: SR 831.40.
+[^9]: SR 831.40.
+[^10]: SR 831.40.
+[^11]: Art. 50 Abs. 2 zweiter Satz des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) vom 25. Juni 1982, SR 831.40, in der Fassung gemäss Änderung vom 17. Dezember 2010, AS 2011, 3385.
+[^12]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^13]: Art. 1 der Verordnung über die Versicherungskasse für das Staatspersonal, sGS 143.7.
+[^14]: Art. 1 der Verordnung über die kantonale Lehrerversicherungskasse, sGS 213.550.
+[^15]: sGS 143.1.
+[^16]: SR 831.40.
+[^17]: Im ursprünglichen Erlasstext war die tabellarische Auflistung nur teilweise mit Aufzählungszeichen versehen. Die Ziffern wurden im September 2013 aus technischen Gründen hinzugefügt.
+[^18]: Art. 5 ff. des Personalgesetzes, sGS 143.1; Art. 134 ff. der Personalverordnung, sGS 143.11.
+[^19]: SR 831.40.
+[^20]: AS 2011, 3385.
+[^21]: Art. 50 Abs. 1 BVG, SR 831.40.
+[^22]: Art. 50 Abs. 1 Bst. b BVG, SR 831.40.
+[^23]: Art. 49a Abs. 2 Bst. a der eidgV über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVV 2), SR 831.441.1.
+[^24]: Art. 48e der eidgV über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVV 2), SR 831.441.1.
+[^25]: Art. 53b BVG, SR 831.40.
+[^26]: Art. 6 des Gesetzes über Referendum und Initiative, sGS 125.1.
