@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "111.11"
 title: "Anmeldungs- und Registerverordnung"
 lang: "de"
-version: "2013-04-01"
-source: "https://www.lexfind.ch/tolv/13337/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/13339/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3244"
 format: "pdf"
 ---
@@ -19,6 +19,7 @@ Vom 17. März 2009
 GS 36.0976
 
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
+
 A.
 
 Allgemeine Bestimmungen
@@ -54,7 +55,7 @@ e. Pflegekindsverhältnis.
 GS 36.752, SGS 211
 SR 431.02
 
-91 - 1.9.2013
+92 - 1.1.2014
 
 2
 
@@ -170,7 +171,7 @@ SR 431.021
 Ergänzung vom 30. März 2010 (GS 37.54), rückwirkend in Kraft seit 1. Januar 2010.
 Fassung vom 26. März 2013 (GS 38.93), in Kraft seit 1. April 2013.
 
-91 - 1.9.2013
+92 - 1.1.2014
 
 4
 
@@ -276,7 +277,7 @@ Ergänzung vom 21. Dezember 2010 (GS 37.353), rückwirkend in Kraft seit 1. Deze
 Ergänzung vom 21. Dezember 2010 (GS 37.353), rückwirkend in Kraft seit 1. Dezember 2010.
 Ergänzung vom 21. Dezember 2010 (GS 37.353), rückwirkend in Kraft seit 1. Dezember 2010.
 
-91 - 1.9.2013
+92 - 1.1.2014
 
 6
 D.
@@ -360,7 +361,7 @@ Namen einer Person;
 SR 431.02
 SR 831.10
 
-91 - 1.9.2013
+92 - 1.1.2014
 
 8
 
@@ -433,45 +434,51 @@ A.1.6
 Statistisches Amt
 A.1.7
 Steuerverwaltung
-A.1.7.1 Team Adresszentrale
-Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemeinschaften, alle Gemeinden
+A.1.7.1
+Team Adresszentrale
+Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle
+Religionsgemeinschaften, alle Gemeinden
 Zugänglicher Datenstand: der aktuelle
-Zugängliche Daten: Merkmale gemäss Artikel 6 Buchstaben a, b, c, d, e, f, g, h,
-i, j, k, l, m, n, o, p, q, r, s und u RHG, Artikel 7 RHG (dabei nur die Merkmale
-"Datum der letzten Zivilstandsänderung" und "Datum der Trennung") sowie § 2
-Absatz 3 Buchstaben a und b ARG
+Zugängliche Daten: Merkmale gemäss Artikel 6 Buchstaben a, b, c,
+d, e, f, g, h, i, j, k, l, m, n, o, p, q, r, s und u RHG, Artikel 7 RHG (dabei
+nur die Merkmale "Datum der letzten Zivilstandsänderung" und "Datum der Trennung") sowie § 2 Absatz 3 Buchstaben a und b ARG
 A.1.7.2
 Bereich Quellensteuer
-Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle Religionsgemeinschaften, alle Gemeinden
+Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle
+Religionsgemeinschaften, alle Gemeinden
 Zugänglicher Datenstand: der aktuelle
-Zugängliche Daten: Merkmale gemäss Artikel 6 Buchstaben a, b, c, d, e, f, g, h,
-i, j, k, l, m, n, o, p, q, r, s und u RHG, Artikel 7 RHG (dabei nur die Merkmale
-"Datum der letzten Zivilstandsänderung" und "Datum der Trennung") sowie § 2
-Absatz 3 Buchstaben a und b ARG
+Zugängliche Daten: Merkmale gemäss Artikel 6 Buchstaben a, b, c,
+d, e, f, g, h, i, j, k, l, m, n, o, p, q, r, s und u RHG, Artikel 7 RHG (dabei
+nur die Merkmale "Datum der letzten Zivilstandsänderung" und "Datum der Trennung") sowie § 2 Absatz 3 Buchstaben a und b ARG
 A.2
+Volkswirtschaft- und Gesundheitsdirektion
 A.3
+Bau- und Umweltschutzdirektion
 A.4
+Sicherheitsdirektion
 A.5
+Bildungs-, Kultur- und Sportdirektion
+2
+A.5.10
+Sportamt Baselland
+A.5.10.1 Ressort Jugend- und Erwachsenensport
+Zugängliche Datenbestände: Niedergelassene, alle Religionsgemeinschaften, alle Gemeinden.
+Zugänglicher Datenstand: der aktuelle
+
+1
+2
+
+Ergänzung vom 26. März 2013 (GS 38.93), in Kraft seit 1. April 2013.
+Ergänzung vom 17. Dezember 2013 (GS 38.349), in Kraft seit 1. Januar 2014.
+
+92 - 1.1.2014
+
+10
+
 B.
 C.
 D.
 E.
-1
-
-Volkswirtschaft- und Gesundheitsdirektion
-Bau- und Umweltschutzdirektion
-Sicherheitsdirektion
-Bildungs-, Kultur- und Sportdirektion
-Landeskanzlei
-Gerichte
-Basellandschaftliche Gebäudeversicherung
-Sozialversicherungsanstalt Basel-Landschaft
-
-Ergänzung vom 26. März 2013 (GS 38.93), in Kraft seit 1. April 2013.
-
-91 - 1.9.2013
-
-10
 F.
 G.
 H.
@@ -482,10 +489,18 @@ Ibis .
 J.
 
 111.11
+Zugängliche Daten: Merkmale gemäss Artikel 6 RHG Buchstaben b,
+e (nur Amtlicher Name), f, g (nur W ohnadresse), h (nur Geburtsdatum), j, o, u sowie § 2 Absatz 3 Buchstabe a ARG.
+Landeskanzlei
+Gerichte
+Basellandschaftliche Gebäudeversicherung
+Sozialversicherungsanstalt Basel-Landschaft
 Basellandschaftliche Pensionskasse
 Geschäftsstelle des Tarifverbundes Nordwestschweiz
 Verwaltungen der Einwohnergemeinden
-Verwaltungen der gemeinsamen Behörden, der Kindes- und Erwachsenenschutzbehörden sowie der Zweckgemeinden der Einwohnergemeinden
+Verwaltungen der gemeinsamen Behörden, der Kindes- und
+Erwachsenenschutzbehörden sowie der Zweckgemeinden der
+Einwohnergemeinden
 Verwaltungen der Bürgergemeinden
 Verwaltungen der Zweckverbände der Bürgergemeinden
 Verwaltungen der Kirchgemeinden der Landeskirchen
@@ -518,8 +533,8 @@ In Kraft seit
 Inkrafttreten der
 letzten Änderung
 
-1. April 2013
+1. Januar 2014
 
 > Übersicht Systematische Gesetzessammlung BL: http://www.bl.ch/lex
 
-91 - 1.9.2013
+92 - 1.1.2014
