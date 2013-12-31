@@ -1,23 +1,21 @@
 ---
 jurisdiction: "SZ"
 number: "214.110"
-title: "Kantonale Verordnung über Geoinformation"
+title: "Kantonales Geoinformationsgesetz"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/85286/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85293/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17304"
 format: "pdf-layout"
 ---
 
-# Kantonale Verordnung über Geoinformation (KVGeoi)[^1]
+# Kantonales Geoinformationsgesetz (KGeoiG)[^1]
 
 (Vom 24. Juni 2010)
 
 Der Kantonsrat des Kantons Schwyz,
 
-in Ausführung der Bundesgesetzgebung über Geoinformation (GeoIG),[^2]
-
-nach Einsicht in Bericht und Vorlage des Regierungsrates,
+in Ausführung der Bundesgesetzgebung über Geoinformation (GeoIG),[^2] nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
 
@@ -31,11 +29,11 @@ Sämtliche Personenbezeichnungen beziehen sich gleichermassen auf Frauen und Mä
 
 ###### § 2 Geltungsbereich
 
-<sup>1</sup> Diese Verordnung gilt für Geobasisdaten des Bundesrechts, welche von einer Stelle des Kantons, der Bezirke oder der Gemeinden erhoben, nachgeführt und verwaltet werden, sowie für Geobasisdaten des kantonalen Rechts.
+<sup>1</sup> Dieses Gesetz gilt für Geobasisdaten des Bundesrechts, welche von einer Stelle des Kantons, der Bezirke oder der Gemeinden erhoben, nachgeführt und verwaltet werden, sowie für Geobasisdaten des kantonalen Rechts.
 
-<sup>2</sup> Sie gilt für andere Geodaten des Kantons, soweit das übrige Recht nichts anderes vorschreibt.
+<sup>2</sup> Es gilt für andere Geodaten des Kantons, soweit das übrige Recht nichts anderes vorschreibt.
 
-<sup>3</sup> Sie gilt für Geobasisdaten und andere Geodaten des kommunalen Rechts, sofern diese Daten mit dem Kanton ausgetauscht oder ausdrücklich dem Geltungsbereich dieser Verordnung unterstellt werden.
+<sup>3</sup> Es gilt für Geobasisdaten und andere Geodaten des kommunalen Rechts, sofern diese Daten mit dem Kanton ausgetauscht oder ausdrücklich dem Geltungsbereich dieses Gesetzes unterstellt werden.
 
 ###### § 3 Begriffe
 
@@ -52,7 +50,7 @@ Ergänzend zu den Begriffen des Bundesrechts bedeuten:
 
 <sup>2</sup> Er regelt die Einzelheiten des Datenaustausches und dessen Abgeltung zwischen dem Kanton und den Bezirken sowie den Gemeinden.
 
-<sup>3</sup> Geobasisdaten und andere Geodaten des kommunalen Rechts, die mit dem Kanton ausgetauscht werden, haben den Anforderungen dieser Verordnung sowie den regierungsrätlichen Vorgaben zu genügen.
+<sup>3</sup> Geobasisdaten und andere Geodaten des kommunalen Rechts, die mit dem Kanton ausgetauscht werden, haben den Anforderungen dieses Gesetzes sowie den regierungsrätlichen Vorgaben zu genügen.
 
 ## 2. Geobasisdaten des kantonalen Rechts
 
@@ -99,7 +97,7 @@ Der Regierungsrat erlässt Verfahrensvorschriften:
 
 ###### § 11 Datenschutz
 
-<sup>1</sup> Das Gesetz über die Öffentlichkeit der Verwaltung und den Datenschutz[^3] findet auf alle Geobasisdaten des kantonalen Rechts Anwendung. Vorbehalten bleiben abweichende Vorschriften nach den §§ 4 Abs. 2, 5 Abs. 1, 9, 10, 13 Abs. 3, 15, 17 Abs. 2 und 3, 37, 43, 44 und 45 dieser Verordnung.
+<sup>1</sup> Das Gesetz über die Öffentlichkeit der Verwaltung und den Datenschutz[^3] findet auf alle Geobasisdaten des kantonalen Rechts Anwendung. Vorbehalten bleiben abweichende Vorschriften nach den §§ 4 Abs. 2, 5 Abs. 1, 9, 10, 13 Abs. 3, 15, 17 Abs. 2 und 3, 37, 43, 44 und 45 dieses Gesetzes.
 
 <sup>2</sup> Die Fachstellen sind für den Schutz der Geobasisdaten ihres Fachbereiches zuständig.
 
@@ -333,7 +331,7 @@ Die Geometer haben die Auszüge der amtlichen Vermessung auf Wunsch zu beglaubig
 
 ###### § 39 Besondere Aufwendungen
 
-<sup>1</sup> Die Kosten für Vorkehrungen und Massnahmen nach § 20 Abs. 3 und § 21 Abs. 2 dieser Verordnung trägt der Verursacher.
+<sup>1</sup> Die Kosten für Vorkehrungen und Massnahmen nach § 20 Abs. 3 und § 21 Abs. 2 dieses Gesetzes trägt der Verursacher.
 
 <sup>2</sup> Kann kein Verursacher gefunden werden, trägt der Kanton diese Kosten.
 
@@ -355,13 +353,13 @@ Die Geometer haben die Auszüge der amtlichen Vermessung auf Wunsch zu beglaubig
 
 <sup>1</sup> Sämtliche Kosten der laufenden Nachführung trägt der Verursacher.
 
-<sup>2</sup> Der Regierungsrat legt einen Maximalansatz für die laufende Nachführung für diejenigen Fälle fest, in welchen mit der laufenden Nachführung derselbe Geometer beauftragt wird, der bereits mit Arbeiten gemäss § 24 Abs. 2 Bst. a dieser Verordnung beauftragt ist.
+<sup>2</sup> Der Regierungsrat legt einen Maximalansatz für die laufende Nachführung für diejenigen Fälle fest, in welchen mit der laufenden Nachführung derselbe Geometer beauftragt wird, der bereits mit Arbeiten gemäss § 24 Abs. 2 Bst. a dieses Gesetzes beauftragt ist.
 
-<sup>3</sup> Er regelt die Gebühren für den Koordinationsaufwand für diejenigen Fälle, in welchen mit der laufenden Nachführung nicht derselbe Geometer beauftragt wird, der bereits mit Arbeiten gemäss § 24 Abs. 2 Bst. a dieser Verordnung beauftragt ist.
+<sup>3</sup> Er regelt die Gebühren für den Koordinationsaufwand für diejenigen Fälle, in welchen mit der laufenden Nachführung nicht derselbe Geometer beauftragt wird, der bereits mit Arbeiten gemäss § 24 Abs. 2 Bst. a dieses Gesetzes beauftragt ist.
 
-<sup>4</sup> Die Kosten von Nachführungen, die von Amtes wegen vorzunehmen sind und keinem Verursacher zugerechnet werden können, trägt diejenige Stelle, welche die raumwirksame Tätigkeit nach § 35 Abs. 1 dieser Verordnung ursprünglich bewilligt oder verbindlich festgestellt hat.
+<sup>4</sup> Die Kosten von Nachführungen, die von Amtes wegen vorzunehmen sind und keinem Verursacher zugerechnet werden können, trägt diejenige Stelle, welche die raumwirksame Tätigkeit nach § 35 Abs. 1 dieses Gesetzes ursprünglich bewilligt oder verbindlich festgestellt hat.
 
-<sup>5</sup> Die Kosten von Rekonstruktionen von Grenzzeichen nach § 36 dieser Verordnung trägt der Grundeigentümer.
+<sup>5</sup> Die Kosten von Rekonstruktionen von Grenzzeichen nach § 36 dieses Gesetzes trägt der Grundeigentümer.
 
 # V. Gebühren
 
@@ -386,7 +384,7 @@ Der Regierungsrat regelt die Gebühren für Arbeiten des zuständigen Amtes.
 
 ###### § 46 Rechtspflege
 
-<sup>1</sup> Gegen Verfügungen gemäss dieser Verordnung kann Beschwerde nach Massgabe der Verordnung über die Verwaltungsrechtspflege[^7] erhoben werden. Beschwerden gegen Verfügungen nach § 24 Abs. 2 Bst. i dieser Verordnung kommt keine aufschiebende Wirkung zu.
+<sup>1</sup> Gegen Verfügungen gemäss diesem Gesetz kann Beschwerde nach Massgabe des Verwaltungsrechtspflegegesetzes[^7] erhoben werden. Beschwerden gegen Verfügungen nach § 24 Abs. 2 Bst. i dieses Gesetzes kommt keine aufschiebende Wirkung zu.
 
 <sup>2</sup> Über Streitigkeiten unter Stellen der Kantonsverwaltung oder zwischen diesen und den Bezirken und Gemeinden bei Verweigerung des Datenaustausches unter Behörden (Art. 38 der Verordnung über Geoinformation, GeoIV)[^8] entscheidet der Regierungsrat.
 
@@ -417,17 +415,17 @@ Der Regierungsrat regelt die Gebühren für Arbeiten des zuständigen Amtes.
 
 ###### § 49 Bisherige Nachführungsgeometer
 
-<sup>1</sup> Die Aufträge des Regierungsrates mit den Nachführungsgeometern werden auf den Zeitpunkt des Inkrafttretens dieser Verordnung beendet.
+<sup>1</sup> Die Aufträge des Regierungsrates mit den Nachführungsgeometern werden auf den Zeitpunkt des Inkrafttretens dieses Erlasses beendet.
 
-<sup>2</sup> Die bisherigen Nachführungsgeometer haben sämtliche Originalakten auf den Zeitpunkt des Inkrafttretens dieser Verordnung dem zuständigen Amt zu übergeben.
+<sup>2</sup> Die bisherigen Nachführungsgeometer haben sämtliche Originalakten auf den Zeitpunkt des Inkrafttretens dieses Erlasses dem zuständigen Amt zu übergeben.
 
-<sup>3</sup> Akten einer laufenden Nachführung, welche zur Zeit des Inkrafttretens dieser Verordnung hängig ist, sind nach Abschluss dieser Nachführung dem zuständigen Amt zu übergeben.
+<sup>3</sup> Akten einer laufenden Nachführung, welche zur Zeit des Inkrafttretens dieses Erlasses hängig ist, sind nach Abschluss dieser Nachführung dem zuständigen Amt zu übergeben.
 
 <sup>4</sup> Die bisherigen Nachführungsgeometer und ihre Mitarbeitenden sind dem zuständigen Amt gegen Entgelt zur Auskunft verpflichtet, bis das Vermessungswerk im betreffenden Nachführungskreis erneuert wird, längstens jedoch bis zum Jahre 2020.
 
 ###### § 50 Ersterhebung und Erneuerung
 
-<sup>1</sup> Die Ersterhebung und die Erneuerung, einschliesslich der Auflage- und Einspracheerledigung nach § 33 dieser Verordnung, obliegen für Vermessungswerke, welche noch nicht über die vollständigen Daten gemäss Datenmodell der amtlichen Vermessung nach AV93 verfügen:
+<sup>1</sup> Die Ersterhebung und die Erneuerung, einschliesslich der Auflage- und Einspracheerledigung nach § 33 dieses Gesetzes, obliegen für Vermessungswerke, welche noch nicht über die vollständigen Daten gemäss Datenmodell der amtlichen Vermessung nach AV93 verfügen:
 
 - a) den Gemeinden für die Informationsebene Liegenschaften sowie die Informationsebene Einzelobjekte;
 - b) dem Kanton für alle anderen Informationsebenen gemäss Datenmodell der amtlichen Vermessung.
@@ -436,7 +434,7 @@ Der Regierungsrat regelt die Gebühren für Arbeiten des zuständigen Amtes.
 
 ###### § 51 Kostentragung
 
-<sup>1</sup> Das nach § 50 dieser Verordnung zuständige Gemeinwesen trägt die nach Abzug der Abgeltung des Bundes verbleibenden Kosten der Ersterhebung und der Erneuerung.
+<sup>1</sup> Das nach § 50 dieses Gesetzes zuständige Gemeinwesen trägt die nach Abzug der Abgeltung des Bundes verbleibenden Kosten der Ersterhebung und der Erneuerung.
 
 <sup>2</sup> Interessierte Dritte können sich an den Kosten beteiligen. Die Einzelheiten der Beteiligung und die Rechte des Dritten werden vertraglich geregelt. Verträge, welche die Gemeinde abschliesst, bedürfen zu ihrer Gültigkeit der Genehmigung des zuständigen Amtes.
 
@@ -460,28 +458,28 @@ Der Regierungsrat regelt die Gebühren für Arbeiten des zuständigen Amtes.
 
 <sup>2</sup> Die Kosten der Nachführung trägt der Kanton.
 
-## 3. Schlussbestimmungen[^10]
+## 3. Schlussbestimmungen
 
 ###### § 55 Aufhebung und Änderung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die amtliche Vermessung im Kanton Schwyz vom 6. März 1996[^11] aufgehoben.
+<sup>1</sup> Mit dem Inkrafttreten dieses Erlasses wird die Verordnung über die amtliche Vermessung im Kanton Schwyz vom 6. März 1996[^10] aufgehoben.
 
-<sup>2</sup> Die Strassenverordnung vom 15. September 1999[^12] wird wie folgt geändert:
+<sup>2</sup> Die Strassenverordnung vom 15. September 1999[^11] wird wie folgt geändert:
 
 | § 3a (neu) | Benennung der Strassen |
 |---|---|
 
 Die Gemeinden sind zuständig für die Festlegung und regionale Harmonisierung der Strassennamen.
 
-###### § 56 Referendum, Vollzug, Inkrafttreten
+###### § 56[^12] Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung unterstellt.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^13]
 
-[^1]: GS 22-110.
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 22-110 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SR 510.62.
 [^3]: SRSZ 140.410.
 [^4]: Die Bestimmungen über die Amtliche Vermessung werden erst später rechtskräftig. Die entsprechenden Paragrafen werden deshalb hier nicht aufgeführt.
@@ -490,6 +488,7 @@ Die Gemeinden sind zuständig für die Festlegung und regionale Harmonisierung d
 [^7]: SRSZ 234.110.
 [^8]: SR 510.620.
 [^9]: BBl 2007 6977, später: SR 312.0.
-[^10]: Die §§ 1-18, 43-44, 46-48 und 55 Abs. 2 sind am 1. Juli 2011 (Abl 2011 1234) in Kraft getreten. Vollständige Inkraftsetzung am 1. Juli 2012 (Abl 2012 1539).
-[^11]: SRSZ 214.110; GS 19-109.
-[^12]: SRSZ 442.110; GS 19-422.
+[^10]: SRSZ 214.110; GS 19-109.
+[^11]: SRSZ 442.110; GS 19-422.
+[^12]: Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
+[^13]: Die §§ 1-18, 43-44, 46-48 und 55 Abs. 2 am 1. Juli 2011 (Abl 2011 1234) in Kraft getreten. Vollständige Inkraftsetzung am 1. Juli 2012 (Abl 2012 1539); Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
