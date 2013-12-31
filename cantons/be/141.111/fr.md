@@ -1,100 +1,145 @@
 ---
 jurisdiction: "BE"
 number: "141.111"
-title: "Verordnung über die Abstimmungskreise"
+title: "Verordnung über die Stimmkreise"
 lang: "fr"
-version: "2010-11-01"
-source: "https://www.lexfind.ch/tolv/129065/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/129071/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22985"
 format: "pdf"
 ---
 
+1
+
 141.111
-12 mars 2008
 
 Ordonnance
 sur les circonscriptions politiques (OCP)
-Le Conseil-exécutif du canton de Berne,
-vu l'article 74, alinéa 2 de la loi du 5 mai 1980 sur les droits politiques (LDP) [RSB 141.1],
-sur proposition de la Chancellerie d'Etat,
-arrête:
+du 04.09.2013 (état au 01.01.2014)
 
+Le Conseil-exécutif du canton de Berne,
+vu l’article 38, alinéa 2 de la loi du 5 juin 2012 sur les droits politiques (LDP) 1),
+sur proposition de la Chancellerie d’Etat,
+arrête:
 Art. 1
 Principe
-Sauf disposition contraire de la présente ordonnance, chaque commune municipale et chaque commune
-mixte forment une circonscription politique.
+1
+Sauf disposition contraire de la présente ordonnance, chaque commune
+municipale et chaque commune mixte forment une circonscription politique.
 Art. 2
 Circonscriptions politiques à plusieurs communes
-Sous réserve de l'article 4, les communes municipales désignées ci-après forment une seule et même
-circonscription, à savoir:
+1
+Sous réserve de l’article 4, les communes municipales désignées ci-après
+forment une seule et même circonscription, à savoir:
 a
-
-Uttigen et Kienersrüti (arrondissement administratif de Thoune), chef-lieu: Uttigen, [Teneur du 25.
-8. 2010]
-
 b
-
-Kirchdorf, Jaberg et Noflen (arrondissement administratif de Berne – Mittelland), chef-lieu:
-Kirchdorf, [Teneur du 25. 8. 2010]
-
 c
-
-Wald (BE) et Niedermuhlern (arrondissement administratif de Berne – Mittelland), chef-lieu: Wald,
-[Teneur du 25. 8. 2010]
-
 d
-
-Wiggiswil et Deisswil bei Münchenbuchsee (arrondissement administratif de Berne-Mittelland)
-[Teneur du 14. 10. 2009] , chef-lieu: Wiggiswil,
-
 e
-
-Mötschwil et Rüti bei Lyssach (arrondissement administratif de l'Emmental) [Teneur du 14. 10.
-2009], chef-lieu: Mötschwil,
-
 f
-
-Höchstetten et Hellsau (arrondissement administratif de l'Emmental) [Teneur du 14. 10. 2009] ,
-chef-lieu: Höchstetten,
-
 g
-
-Ersigen, Niederösch et Oberösch (arrondissement administratif de l'Emmental) [Teneur du 14. 10.
-2009], chef-lieu: Ersigen,
-
 h
 
-Büren an der Aare et Meienried (arrondissement administratif du Seeland) [Teneur du 14. 10.
-2009], chef-lieu: Büren,
+1)
 
-i
+Kirchdorf, Jaberg et Noflen (arrondissement administratif de BerneMittelland), chef-lieu: Kirchdorf,
+Wald (BE) et Niedermuhlern (arrondissement administratif de BerneMittelland), chef-lieu: Wald,
+Wiggiswil et Deisswil bei Münchenbuchsee (arrondissement administratif
+de Berne-Mittelland), chef-lieu: Wiggiswil,
+Mötschwil et Rüti bei Lyssach (arrondissement administratif de
+l’Emmental), chef-lieu: Mötschwil,
+Höchstetten et Hellsau (arrondissement administratif de l’Emmental), cheflieu: Höchstetten,
+Ersigen, Niederösch et Oberösch (arrondissement administratif de
+l’Emmental), chef-lieu: Ersigen,
+Büren an der Aare et Meienried (arrondissement administratif du Seeland),
+chef-lieu: Büren,
+Münchenwiler et Clavaleyres (arrondissement administratif de BerneMittelland), chef-lieu: Münchenwiler.
 
-Villars-les-Moines et Clavaleyres (arrondissement administratif de Berne-Mittelland) [Teneur du
-14. 10. 2009], chef-lieu: Villars-les-Moines.
+RSB 141.1
+* Tableaux des modifications à la fin du document
+13-70
+
+2
+
+141.111
 
 Art. 3
-Circonscription d'Eriz
-Le territoire d'Inner-Horrenbach, à l'est du Zulggraben [Teneur du 25. 8. 2010] , appartenant à la commune
-de Horrenbach–Buchen, est rattaché à la circonscription d'Eriz.
+Circonscription d’Eriz
+1
+Le territoire d’Inner-Horrenbach, à l’est du Zulggraben, appartenant à la
+commune de Horrenbach-Buchen, est rattaché à la circonscription d’Eriz.
 Art. 4
 Votations populaires régionales
-Pour les votations populaires régionales au sens de l’article 138, alinéa 4 et de l’article 149 de la loi du 16
-mars 1998 sur les communes (LCo) [RSB 170.11], chaque commune municipale et chaque commune
-mixte forment une circonscription politique.
-
+1
+Pour les votations populaires régionales au sens de l’article 138, alinéa 4 et
+de l’article 149 de la loi du 16 mars 1998 sur les communes (LCo) 1), chaque
+commune municipale et chaque commune mixte forment une circonscription
+politique.
 Art. 5
+Abrogation d’un acte législatif
+1
+L’ordonnance du 12 mars 2008 sur les circonscriptions politiques (OCP) (RSB
+141.111) est abrogée.
+Art. 6
 Entrée en vigueur
-La présente ordonnance entre en vigueur le 1er mai 2008.
-Berne, le 12 mars 2008
+1
+La présente ordonnance entre en vigueur le1er janvier 2014.
+
+Berne, le 4 septembre 2013
+
+1)
+
+RSB 170.11
+
 Au nom du Conseil-exécutif,
-le président: Gasche
-le chancelier: Nuspliger
-Appendice
-12.3.2008 O
-ROB 08–33; en vigueur dès le 1. 5. 2008
-Modifications
-14.10.2009 O
-ROB 09–119; O sur l'adaptation d'ordonnances à la réforme de l'administration cantonale décentralisée;
-en vigueur dès le 1. 1. 2010
-25.8.2010 O
-ROB 10–68 (II.); O sur les communes (OCo); en vigueur dès le 1. 11. 2010
+le président: Neuhaus
+le chancelier: Auer
+
+3
+
+141.111
+
+Tableau des modifications par date de décision
+Décision
+04.09.2013
+
+Entrée en
+vigueur
+01.01.2014
+
+Elément
+
+Modification
+
+Référence ROB
+
+Texte législatif
+
+première version
+
+13-70
+
+4
+
+141.111
+
+Tableau des modifications par disposition
+Elément
+
+Décision
+
+Texte législatif
+
+04.09.2013
+
+Entrée en
+vigueur
+01.01.2014
+
+Modification
+
+Référence ROB
+
+première version
+
+13-70
