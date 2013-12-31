@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "213.221.1"
 title: "Arrêté concernant le recouvrement et l'avance des contributions d'entretien"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/62508/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/62509/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11815"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ des contributions d'entretien (ARACE)
 
 Etat au
 er
-1 août 2013
+1 janvier 2014
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le recouvrement et l'avance des contributions d'entretien (LRACE),
@@ -60,34 +60,39 @@ Il accorde des avances aux conditions fixées par la loi et le présent arrêté
 entreprend toute démarche utile, civile, pénale ou administrative, pour
 recouvrer les créances de l'Etat qui en résultent.
 Demandes
+d'avances
 
-Art. 3
-hoc".
-
-1
-
-Les demandes d'avances sont établies par l'office sur formules "ad
-
+Art. 32) Dans l'examen des demandes d'avances, l'office se base sur l'unité
+économique de référence (UER), le revenu déterminant unifié (RDU) ainsi que
+la fortune, établis conformément à la loi sur l'harmonisation et la coordination
+des prestations sociales (LHaCoPS), du 23 février 20053).
 2
 
-En ce qui concerne les contributions dues aux enfants en vertu des articles
-276 et suivants du code civil suisse, elles doivent être présentées par leurs
-représentants légaux ou curateurs.
-Obligation de
-renseigner
-
-Art. 4 1Le requérant est tenu de fournir toutes pièces utiles, notamment son
-dernier bordereau d'impôt direct ou un certificat de salaire.
+Abrogé.
 
 o
 
 FO 1998 N 43
 1)
 RSN 213.221
+2)
+er
+Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
+3)
+RSN 831.4
 
 1
 
 213.221.1
+Obligation de
+renseigner
+
+Art. 44)
+
+1
+
+Le requérant est tenu de fournir toutes pièces utiles.
+
 2
 
 Il est également tenu de fournir toutes informations de nature à faciliter les
@@ -99,89 +104,86 @@ importants ou dissimule des pièces utiles.
 Début du droit aux
 avances
 
-Art. 52) Les avances sont en principe accordées pour les contributions
+Art. 55) Les avances sont en principe accordées pour les contributions
 d'entretien dues dès le mois au cours duquel la demande est déposée.
 
-Limites de revenus Art. 63) 1Le montant des avances correspond à la somme fixée par la décision
+Limites de revenus Art. 66) 1Le montant des avances correspond à la somme fixée par la décision
 et montant des
 judiciaire, mais au maximum à 450 francs par mois et par contribution, lorsque:
 avances
 
-a) le revenu annuel effectif du requérant, tel qu’il ressort du chiffre 6.13
-(colonne revenu) de la déclaration fiscale courante, ne dépasse pas, s’il est
-seul, 32.300 francs, ce montant étant augmenté de 8000 francs par enfant à
-charge;
-b) le revenu annuel effectif, tel qu’il ressort du chiffre 6.13 (colonne revenu) de
-la déclaration fiscale courante, cumulé à celui de la personne avec laquelle
-il fait ménage commun, ne dépasse pas 48.000 francs, ce montant étant
-augmenté de 8000 francs par enfant à charge.
+a) le revenu déterminant annuel ne dépasse pas 32.300 francs, si l'UER du
+requérant n'inclut qu'un seul adulte (enfants majeurs non compris), ce
+montant étant augmenté de 8.000 francs par enfant à charge;
+b) le revenu déterminant annuel ne dépasse pas 48.000 francs, si l'UER du
+requérant inclut deux adultes (enfants majeurs non compris), ce montant
+étant augmenté de 8.000 francs par enfant à charge.
 2
 
 Le montant des avances correspond à la somme fixée par la décision
 judiciaire, mais au maximum à 200 francs par mois et par contribution, lorsque:
-a) le revenu annuel effectif du requérant, tel qu’il ressort du chiffre 6.13
-(colonne revenu) de la déclaration fiscale courante, ne dépasse pas s’il est
-seul 37.300 francs, ce montant étant augmenté de 8.000 francs par enfant à
-charge;
-b) le revenu annuel effectif, tel qu’il ressort du chiffre 6.13 (colonne revenu) de
-la déclaration fiscale courante, cumulé à celui de la personne avec laquelle
-il fait ménage commun, ne dépasse pas 53.000 francs, ce montant étant
-augmenté de 8.000 francs par enfant à charge.
+a) le revenu déterminant annuel ne dépasse pas 37.300 francs, si l'UER du
+requérant n'inclut qu'un seul adulte (enfants majeurs non compris), ce
+montant étant augmenté de 8.000 francs par enfant à charge;
+b) le revenu déterminant annuel ne dépasse pas 53.000 francs, si l'UER du
+requérant inclut deux adultes (enfants majeurs non compris), ce montant
+étant augmenté de 8.000 francs par enfant à charge.
 3
 
-Le revenu effectif comprend, dans leur intégralité, toutes les rentes issues des
-assurances sociales que perçoit le requérant. Les cotisations à fin de
-prévoyance et les primes, au sens des chiffres 6.1 et 6.8 de la déclaration
-fiscale, ne sont pas déduites du revenu effectif du requérant.
+Du revenu déterminant, déduction est faite des pensions alimentaires payées
+ou reçues.
 4
-
-Du revenu effectif, déduction est faite des pensions alimentaires payées ou
-reçues, cas échéant, des avances versées.
-5
 
 Le requérant dont la situation financière s'est durablement détériorée par
 rapport à sa taxation de référence peut demander la reconsidération de son
 droit aux avances sur la base de sa situation réelle.
-6
+5
 
 Dans le cadre des mesures provisionnelles, le montant de l'avance représente
 l'équivalent d'une rente simple d'orphelin minimale complète.
+6
+
+Abrogé.
+
 Limites de fortune
 
-Art. 74) Des avances ne sont accordées que lorsque:
-a) la fortune effective du requérant, telle qu'elle ressort du chiffre 6.13 (colonne
-fortune) de la déclaration fiscale courante, ne dépasse pas 55.000 francs.
-2)
-3)
-
+Art. 77) Des avances ne sont accordées que lorsque:
+a) la fortune ne dépasse pas 55.000 francs, si l'UER du requérant n'inclut
+qu'un seul adulte (enfants majeurs non compris. Ce montant est doublé
+lorsque la fortune est représentée en tout ou partie par des biens
+immobiliers habités par le requérant ou des biens commerciaux exploités
+par lui et constituant une source de ses revenus;
+b) la fortune ne dépasse pas 88.000 francs, si l'UER du requérant inclut deux
+adultes (enfants majeurs non compris). Ce montant est doublé lorsque la
 4)
+5)
+6)
+
+7)
 
 2
 
-Teneur selon A du 28 novembre 2007 (FO 2007 N° 91)
-Teneur selon A du 28 novembre 2007 (FO 2007 N° 91), A du 19 décembre 2007 (FO 2007
-N° 97) et A du 8 décembre 2008 (FO 2008 N° 56)
-Teneur selon A du 28 novembre 2007 (FO 2007 N° 91), A du 19 décembre 2007 (FO 2007
-N° 97) et A du 8 décembre 2008 (FO 2008 N° 56)
+er
 
-152.510
-Ce montant est doublé lorsque la fortune est représentée en tout ou partie
-par des biens immobiliers habités par le requérant ou des biens
-commerciaux exploités par lui et constituant une source de ses revenus;
-b) la fortune effective du requérant, telle qu'elle ressort du chiffre 6.13 (colonne
-fortune) de la déclaration fiscale courante, cumulée à celle de la personne
-avec laquelle il fait ménage commun, ne dépasse pas 88.000 francs. Ce
-montant est doublé lorsque la fortune est représentée en tout ou partie par
-des biens immobiliers habités par le requérant et la personne avec laquelle
-il fait ménage commun ou des biens commerciaux exploités par lui ou la
-personne avec laquelle il fait ménage commun et constituant une source de
-revenus.
+Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
+Teneur selon A du 28 novembre 2007 (FO 2007 N° 91)
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97), A du 8 décembre 2008 (FO 2008 N°
+er
+56) et A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97), A du 8 décembre 2008 (FO 2008 N°
+er
+56) et A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
+
+213.221.1
+fortune est représentée en tout ou partie par des biens immobiliers habités
+par les deux adultes de l'UER ou des biens commerciaux exploités par l'un
+ou l'autre et constituant une source de revenus.
 Octroi,
 renouvellement et
 suppression des
 avances
 
-Art. 85) 1Les avances sont en principe accordées une première fois pour une
+Art. 88) 1Les avances sont en principe accordées une première fois pour une
 période de douze mois.
 2
 
@@ -203,7 +205,7 @@ les enfants bénéficiaires résident effectivement en Suisse.
 
 Restitution
 
-Art. 106)
+Art. 109)
 
 1
 
@@ -229,7 +231,7 @@ réciprocité, à l'encontre d'un débiteur domicilié dans le canton.
 Dispositions
 transitoires
 
-Art. 137) 1Les avances en cours lors de l'entrée en vigueur du présent arrêté
+Art. 1310) 1Les avances en cours lors de l'entrée en vigueur du présent arrêté
 sont soumises au nouveau droit.
 2
 
@@ -242,34 +244,30 @@ demande expresse.
 Abrogation
 
 Art. 14 L'arrêté concernant le recouvrement et l'avance des contributions
-d'entretien, du 11 décembre 19968), est abrogé.
-5)
-6)
-7)
-8)
+d'entretien, du 11 décembre 199611), est abrogé.
 
-Teneur selon A du 8 mars 1999 (FO 1999 N° 20)
-Teneur selon A du 28 novembre 2007 (FO 2007 N° 91)
-Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
-o
-FO 1996 N 95
-
-3
-
-213.221.1
 Exécution,
 publication, entrée
 en vigueur
 
-Art. 159) Le Département de l'économie et de l'action sociale est chargé de
+Art. 1512) Le Département de l'économie et de l'action sociale est chargé de
 l'exécution du présent arrêté, qui entre en vigueur le 1er juillet 1998, sera publié
 dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-9)
+8)
 
-4
-
+Teneur selon A du 8 mars 1999 (FO 1999 N° 20)
+Teneur selon A du 28 novembre 2007 (FO 2007 N° 91)
+10)
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
+11)
+o
+FO 1996 N 95
+12)
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
 er
 (FO 2013 N° 31), avec effet au 1 août 2013.
+9)
+
+3
