@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "622.211"
 title: "Reglement über die Berufsmaturität im Kanton Schwyz"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/84395/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/84397/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17082"
 format: "pdf"
 ---
@@ -17,7 +17,8 @@ Reglement über die Berufsmaturität im Kanton Schwyz
 (Vom 12. September 2000)
 
 Der Regierungsrat des Kantons Schwyz,
-in Ausführung der eidg. Verordnung vom 30. November 1998 über die Berufsmaturität (Berufsmaturitätsverordnung),2 gestützt auf § 51 Abs. 2 der Verordnung vom 19. Mai 1983 über die Berufsbildung und Berufsberatung,3
+in Ausführung der eidg. Verordnung vom 30. November 1998 über die Berufsmaturität (Berufsmaturitätsverordnung), 2 gestützt auf § 15 Abs. 3 des Gesetzes
+über Berufsbildung, Berufsberatung und Weiterbildung vom 17. Mai 2006, 3
 
 beschliesst:
 I. Allgemeine Bestimmungen
@@ -64,7 +65,7 @@ Das Bildungsdepartement:
 a) stellt die Verbindungen zu den eidgenössischen und regionalen Berufsmaturitätsgremien sicher;
 b) stellt den Antrag um eidgenössische Anerkennung der Berufsschulen an das
 Bundesamt für Berufsbildung und Technologie;
-SRSZ 1.2.2009
+SRSZ 1.1.2015
 
 1
 
@@ -77,7 +78,7 @@ g) erlässt Wegleitungen für Examinierende, Expertinnen und Experten zu den
 Abschlussprüfungen;
 h) stellt die Berufsmaturitätszeugnisse aus;
 i) ist für die Organisation und Durchführung von Ersatzprüfungen besorgt;
-j) ….;
+j) …
 k) entscheidet in allen Fragen, welche nicht einer anderen Instanz zugewiesen
 sind.
 III. Zulassung und Aufnahme
@@ -158,7 +159,7 @@ mindestens 4,7 nachweisen. Es darf höchstens eine Note unter 4 sein. Die
 Aufnahme des Berufsmaturitätslehrganges hat innerhalb eines halben Jahres
 nach Abschluss der Grundbildung zu erfolgen.
 2
-Die Aufnahme erfolgt provisorisch. Wer nach einem Semester die Promotionsbedingungen der eidgenössischen Verordnung über die Berufsmaturität13 nicht
+Die Aufnahme erfolgt provisorisch. Wer nach einem Semester die Promotionsbedingungen der eidgenössischen Verordnung über die Berufsmaturität 13 nicht
 erfüllt, wird von der Ausbildung ausgeschlossen.
 1
 
@@ -172,7 +173,7 @@ a) Deutsch
 b) Französisch
 c) Englisch
 d) Geschichte und Staatslehre
-SRSZ 1.2.2009
+SRSZ 1.1.2015
 
 3
 
@@ -210,7 +211,6 @@ VI. Prüfungen
 
 Berufsmaturitätsprüfung
 
-1
 Die Berufsmaturitätsprüfung findet am Ende der Berufsmaturitätsausbildung
 statt. Höchstens drei Prüfungsfächer können vorher abgeschlossen werden. Das
 Bildungsdepartement legt die vorgängig abzuschliessenden Prüfungsfächer fest.
@@ -219,6 +219,7 @@ Die Berufsmaturitätsprüfungen sind nicht öffentlich. Jederzeit Zutritt zu den
 Prüfungen haben die Schulleitungen sowie die zuständigen Vertreter des Bundes
 und des Kantons. Das Bildungsdepartement kann weiteren Personen den Besuch
 der Berufsmaturitätsprüfungen erlauben.
+1
 
 § 13 15
 
@@ -268,6 +269,7 @@ Expertinnen und Experten
 Die Expertinnen und Experten sind in der Regel externe Fachleute.
 Sie begutachten die schriftlichen Prüfungsaufgaben und überwachen den
 ordnungsgemässen Verlauf der mündlichen Berufsmaturitätsprüfungen.
+
 1
 2
 
@@ -275,18 +277,17 @@ ordnungsgemässen Verlauf der mündlichen Berufsmaturitätsprüfungen.
 
 Zensurkonferenz
 
+1
 Die Zensurkonferenz legt die Berufsmaturitätsnoten fest und entscheidet über
 das Bestehen der Berufsmaturitätsprüfung.
 2
 Die Zensurkonferenz setzt sich zusammen aus einem Mitglied der Schulleitung
 und den Fachlehrpersonen.
-1
 
 § 18 18
 
 Berufsmaturitätszeugnis
 
-1
 Wer die vorgeschriebene Ausbildung an einer Berufsmaturitätsschule erfolgreich besucht hat, über einen Berufsabschluss verfügt und die Berufsmaturitätsprüfung bestanden hat, erhält das Berufsmaturitätszeugnis.
 2
 Das Berufsmaturitätszeugnis bestätigt das Bestehen der Berufsmaturität. Es
@@ -294,7 +295,9 @@ wird vom Bildungsdepartement ausgestellt und von der Schulleitung mitunterzeichn
 3
 Das Berufsmaturitätszeugnis enthält die Maturitätsnoten der Berufsmaturitätsfächer und die Gesamtnote der Maturitätsprüfung.
 4
-Das Zeugnis wird erst abgegeben, wenn ein Fähigkeitszeugnis über einen Berufsabschluss vorliegt.
+Das Zeugnis wird erst abgegeben, wenn ein Fähigkeitszeugnis über einen
+Berufsabschluss vorliegt.
+1
 
 § 19
 
@@ -302,7 +305,7 @@ Wiederholung der Berufsmaturitätsprüfung
 
 Die Wiederholung findet in der Regel frühestens nach einem Jahr an derselben
 Schule wie die erste Prüfung statt.
-SRSZ 1.2.2009
+SRSZ 1.1.2015
 
 5
 
@@ -311,7 +314,6 @@ SRSZ 1.2.2009
 
 Unredlichkeit
 
-1
 Bei Unredlichkeit im Zusammenhang mit der Berufsmaturitätsprüfung, insbesondere bei Mitnahme oder Gebrauch unerlaubter Hilfsmittel, kann die Prüfung
 im entsprechenden Fach von der Prüfungsleitung als nicht bestanden erklärt
 werden.
@@ -323,6 +325,7 @@ gesamte Prüfung verfügen.
 4
 Bleibt jemand unentschuldigt einer Prüfung fern, gilt diese als abgelegt und
 wird mit der Note 1 bewertet.
+1
 
 VII. Besondere Bestimmungen
 § 21 19
@@ -336,9 +339,8 @@ Schulen eine vom Regierungsrat festgesetzte Gebühr.
 Rechtsmittel
 
 Entscheide, die auf Grund dieses Reglementes gefällt werden, können nach den
-Vorschriften der Verordnung über die Verwaltungsrechtspflege angefochten
-werden.
-IX. Schlussbestimmungen
+Vorschriften des Verwaltungsrechtspflegegesetzes angefochten werden.
+VIlI. Schlussbestimmungen
 § 23 20
 § 24
 
@@ -347,13 +349,14 @@ Veröffentlichung und Inkrafttreten
 Das Reglement wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
 2
-Das Reglement tritt am 1. Oktober 2000 in Kraft.21
-
+Das Reglement tritt am 1. Oktober 2000 in Kraft. 21
 1
 
 1
+
 GS 19-634 mit Änderungen vom 25. November 2003 (GS 20-460), vom 25. April 2006 (GS
-21-65) und vom 17. Juni 2008 (GS 22-22z).
+21-65), vom 17. Juni 2008 (GS 22-22z) und vom 17. Dezember 2013 (RRB Anpassung an neue
+Kantonsverfassung, GS 23-97).
 2
 SR 412.103.1.
 3
@@ -369,11 +372,11 @@ Aufgehoben am 25. April 2006.
 8
 Überschrift und Einleitung in der Fassung vom 17. Juni 2008; Bst. j aufgehoben am 25. April
 2006.
-
 6
 
 622.211
 9
+
 Abs. 1 und 2 Bst. a in der Fassung vom 25. November 2003; Abs. 2 Bst. b in der Fassung vom
 25. April 2006 und Abs. 3 in der Fassung vom 17. Juni 2008.
 10
@@ -399,10 +402,11 @@ Fassung vom 25. April 2006; bisheriger Abs. 2 aufgehoben.
 20
 Aufgehoben am 25. November 2003.
 21
-Abl 2000 1499; Änderungen vom 25. November 2003 sind am 1. Januar 2004 (Abl 2003
-1942), vom 25. April 2006 am 1. April 2006 (§ 7b) sowie am 1. Januar 2007 (restliche Bestimmungen, Abl 2006 756) und vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339) in Kraft
-getreten.
+Abl 2000 1499; Änderungen vom 25. November 2003 am 1. Januar 2004 (Abl 2003 1942),
+vom 25. April 2006 am 1. April 2006 (§ 7b) sowie am 1. Januar 2007 (restliche Bestimmungen,
+Abl 2006 756), vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339) und vom 17. Dezember
+2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
 
-SRSZ 1.2.2009
+SRSZ 1.1.2015
 
 7
