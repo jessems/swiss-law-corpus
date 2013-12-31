@@ -1,210 +1,242 @@
 ---
 jurisdiction: "TI"
 number: "5.3.2.5"
-title: "Accordo intercantonale sulle scuole professionali superiori"
+title: "Accordo intercantonale sui contributi per i cicli di formazione delle scuole specializzate superiori"
 lang: "it"
-version: "1999-12-03"
-source: "https://www.lexfind.ch/tolv/114583/it"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/114588/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21067"
 format: "pdf"
 ---
 
 5.3.2.5
-CDPE
-CDIP
-EDK
-
-Conferenza svizzera dei direttori cantonali della pubblica educazione
-Conférence suisse des directeurs cantonaux de l’instruction publique
-Schweizerische Konferenz der kantonalen Erziehungsdirektoren
-
-Accordo
-intercantonale sulle scuole professionali superiori (ASPS)
-(del 27 agosto 1998)
-I Disposizioni generali
-Obiettivi, campo d’applicazione
-1L’accordo regola in relazione alle scuole professionali superiori del settore terziario
+Accordo intercantonale
+sui contributi per i cicli di formazione delle scuole specializzate superiori
+(ASSS)
+(del 22 marzo 2012)
+I. Disposizioni generali
+Scopo
+1L’accordo regola l’accesso intercantonale ai cicli di formazione proposti dalle scuole
 Art. 1
-(escluse le università e le scuole universitarie professionali):
-l’accesso alle scuole sul piano intercantonale,
-lo statuto degli studenti e delle studentesse,
-i contributi che i cantoni di domicilio degli studenti e delle studentesse devono versare alle
-istituzioni responsabili delle scuole.
-2Gli accordi intercantonali che regolano la corresponsabilità o il cofinanziamento di una o più
-scuole professionali superiori o che prevedono la corresponsione di contributi più elevati,
-prevalgono sul presente accordo.
-Lista delle scuole e dei cantoni debitori
-1I cantoni concordatari tengono una lista:
+specializzate superiori e riconosciuti dalla Legge federale del 13 dicembre 2002 sulla formazione
+professionale (LFPr), nonché l’ammontare dei contributi che i cantoni di domicilio delle
+studentesse e degli studenti devono versare alle istanze responsabili dei cicli di formazione delle
+scuole specializzate superiori.
+2L’accordo promuove perciò la compensazione degli oneri tra i cantoni, la coordinazione delle
+offerte di formazione e la libera circolazione delle studentesse e degli studenti fornendo a
+quest’ultimi uno sgravio finanziario.
+Campo d’applicazione
+1L’accordo si applica ai cicli di formazione delle scuole specializzate superiori secondo
 Art. 2
-a) delle scuole site sul loro territorio e dei cicli di studio offerti nei quali sono ammessi studenti e
-studentesse provenienti da altri cantoni,
-b) degli importi dei contributi che il cantone di domicilio degli studenti e delle studentesse
-provenienti da altri cantoni è tenuto a versare,
-c) delle scuole e dei cicli di studio offerti da altri cantoni di cui beneficiano quale cantone di
-domicilio di studenti e studentesse.
-2La lista è allegata al presente accordo.
-Cantone di domicilio
+1
+l’art. 29 LFPr.
+2Gli studi postdiploma non sono regolati dal presente accordo.
+3Due o più cantoni possono adottare tra loro delle disposizioni finanziarie divergenti da quelle
+contemplate da questo accordo.
+II. Diritto ai contributi
+Cicli di formazione aventi diritto a dei contributi
+1Un ciclo di formazione ha diritto a dei contributi quando soddisfa le seguenti
 Art. 3
-È considerato cantone di domicilio:
-a) il cantone di origine per gli studenti e le studentesse di nazionalità svizzera i cui genitori
-risiedono all’estero o che, orfani di padre e di madre, vivono all’estero; nel caso vi fossero più
-origini cantonali, è presa in considerazione la più recente;
-b) il cantone di assegnazione per i rifugiati e gli apolidi che hanno raggiunto la maggiore età e
-che sono orfani di padre e di madre, o i cui genitori risiedono all’estero; è riservata la lettera
-d);
-c) il cantone in cui si trova il domicilio civile per gli stranieri che hanno raggiunto la maggiore età
-e che sono orfani di padre e di madre, o i cui genitori risiedono all’estero; è riservata la lettera
-d);
-d) il cantone in cui gli studenti e le studentesse maggiorenni hanno risieduto senza interruzione
-per almeno due anni e in cui hanno esercitato - senza essere contemporaneamente in
-formazione - un’attività lucrativa che abbia permesso loro di essere finanziariamente
-indipendenti; la gestione di un nucleo familiare e il compimento del servizio militare sono pure
-considerati attività lucrative;
-e) in tutti gli altri casi, il cantone in cui si trova il domicilio civile dei genitori o la sede dell’autorità
-tutoria competente in ultimo luogo al momento in cui lo studente o la studentessa incomincia
-gli studi.
-II Contributi
-Determinazione dei contributi
-1I contributi sono versati per studente o studentessa e per semestre. Essi sono validi
+condizioni:
+a. il ciclo di formazione è riconosciuto dal competente Ufficio federale,
+b. il cantone in cui ha sede la scuola ha concluso con l’operatore della formazione una
+convenzione di prestazione nella quale è chiaramente regolata la garanzia della trasparenza
+dei costi, e
+c. il ciclo di formazione è annunciato al segretariato dal cantone in cui ha sede la scuola,
+secondo l’art. 4.
+2I cicli di formazione menzionati all’art. 7 necessitano inoltre di una domanda motivata da parte
+della competente Conferenza dei direttori cantonali.
+3Gli eventuali profitti realizzati dagli operatori della formazione su un ciclo di formazione offerto,
+devono essere utilizzati per ridurre la tassa di studio oppure devono essere investiti nello sviluppo
+del ciclo di formazione.
+Lista dei cicli di formazione aventi diritto
+a dei contributi
+1I cantoni in cui ha sede la scuola annunciano al segretariato i cicli di formazione che
 Art. 4
-per le formazioni a tempo pieno (almeno 18 ore settimanali all’anno) e per le formazioni a tempo
-parziale.
-2I cantoni in cui ha sede la scuola fissano l’importo dei contributi per scuola o per ciclo di studio.
-3Si applicano i seguenti principi:
-
+intendono iscrivere nel campo di applicazione dell’accordo, fornendo la prova che rispettano le
+condizioni dell’art. 3 e precisando il tasso di copertura applicabile secondo gli art. 6 o 7.
+2Il segretariato tiene un elenco dei cicli di formazione aventi diritto al versamento dei contributi.
+Questo elenco è aggiornato all’inizio di ogni anno di studio.
+III. Contributi
+Cantone debitore del pagamento
+1Debitore del pagamento dei contributi secondo gli art. 3, 6 e 7 dell’accordo è il cantone
+Art. 5
+di domicilio al momento dell’inizio della formazione.
+2È considerato cantone di domicilio l’ultimo cantone nel quale le studentesse e gli studenti
+maggiorenni hanno risieduto almeno due anni senza interruzioni prima dell’inizio della formazione
+e dove erano finanziariamente indipendenti senza seguire contemporaneamente una formazione;
 1
 
-l’ammontare dei contributi è fissato in funzione della media dei costi di formazione; sono
-determinanti a tale scopo i costi di gestione, previa deduzione delle tasse di studio individuali,
-delle spese d’infrastruttura e delle sovvenzioni federali, se il ciclo di studio ne beneficia;
-b) i contributi sono fissati in modo da coprire al massimo i tre quarti dei costi di formazione;
-c) i contributi richiesti a studenti e studentesse provenienti da altri cantoni non devono essere più
-elevati di quelli versati da studenti e studentesse domiciliati nel cantone sede della scuola.
-4Un gruppo di lavoro di cinque membri, nominato dal Comitato della CDPE esamina, su domanda,
-l’ammontare dei contributi e rilascia una raccomandazione. Su richiesta del gruppo di lavoro, i
-cantoni in cui ha sede la scuola sono tenuti a giustificare l’importo dei contributi da loro richiesti. I
-costi di queste verifiche sono ripartiti tra le parti.
-a)
+Legge federale del 13 dicembre 2002 sulla formazione professionale (Legge sulla formazione
+professionale, LFPr); RS 412.10.
 
-Modalità
-1Gli importi dei contributi sono iscritti nella lista giusta l’articolo 2.
-Art. 5
-2Essi sono validi per un periodo di due anni rispettivamente fino alla fine del periodo per il quale
-sono stati fissati (art. 16 cvp. 2).
-III Studenti e studentesse
-Trattamento di studenti e studentesse provenienti da
-cantoni concordatari
+vale come attività lucrativa anche la gestione di un’economia domestica e la prestazione di
+servizio militare o civile.
+3Per le studentesse e gli studenti che non soddisfano le condizioni del cpv. 2, vale come cantone
+di domicilio:
+a. il cantone d’attinenza per le studentesse e gli studenti di nazionalità svizzera i cui genitori
+risiedono all’estero o che vivono all’estero senza padre o madre; se ci sono più cantoni
+d’attinenza vale il più recente;
+b. il cantone di assegnazione per le rifugiate e i rifugiati e gli apolidi maggiorenni, orfani di padre
+e di madre o i cui genitori risiedono all’estero;
+c. il cantone in cui si trova il domicilio civile per le studentesse e gli studenti di nazionalità estera,
+maggiorenni e orfani di padre e di madre o i cui genitori risiedono all’estero, e
+d. in tutti gli altri casi, il cantone in cui si trova, all’inizio della formazione, il domicilio civile dei
+genitori o la sede dell’ultima autorità tutoria competente.
+Determinazione dei contributi
+1I contributi sono fissati sotto forma di importo forfettario semestrale per studentessa e
 Art. 6
-I cantoni in cui le scuole hanno la sede rispettivamente le scuole medesime accordano
-agli studenti e alle studentesse che frequentano una scuola professionale superiore sottostante al
-presente accordo, gli stessi diritti di cui beneficiano i loro studenti e le loro studentesse.
-Trattamento di studenti e studentesse provenienti da
-cantoni non concordatari
-1Gli studenti e le studentesse come pure i candidati e le candidate agli studi provenienti
+studente, distinguendo per ogni ciclo tra formazione a tempo pieno e formazione a tempo parziale.
+2Per stabilire l’importo dei contributi forfettari secondo il cpv. 1 valgono i seguenti principi:
+a. calcolo del costo medio ponderato (costo lordo di formazione) per ciclo di formazione e per
+studentessa o studente secondo la durata della formazione (numero di semestri), del numero
+delle lezioni conteggiabili e della dimensione media della classe. La Conferenza dei cantoni
+concordatari determina il numero massimo delle lezioni conteggiabili e il numero minimo di
+riferimento riguardo agli studenti per classe;
+b. i contributi coprono 50% del costo medio calcolato secondo la lett. a.
+Determinazione dei contributi per cicli di formazione
+presentanti un interesse pubblico superiore
+1Nel settore della salute e del sociale nonché dell’agricoltura e dell’economia forestale,
 Art. 7
-da cantoni che non hanno aderito al presente accordo non possono prevalersi del diritto alla parità
-di trattamento. Essi possono avere accesso ad un ciclo di studio solo dopo che gli studenti e le
-studentesse provenienti dai cantoni concordatari vi siano stati ammessi.
-2Gli studenti e le studentesse provenienti da cantoni che non hanno aderito al presente accordo
-devono versare, oltre alle tasse di studio individuali, un importo almeno equivalente ai contributi
-definiti all’articolo 4.
-Tasse di studio individuali
-1Le scuole possono percepire delle tasse di studio individuali appropriate.
+la Conferenza dei direttori cantonali competente può chiedere alla Conferenza dei cantoni
+concordatari che i contributi per certi cicli corrispondano a un tasso di copertura di 90% al
+massimo dei costi standard medi rilevati per studente e per semestre. La Conferenza dei direttori
+cantonali competente deve fornire la prova che il ciclo di formazione in questione presenta un
+interesse pubblico superiore, in particolare in relazione all’adempimento di un mandato di legge.
+2L’interesse pubblico superiore per i contributi più elevati ai sensi del cpv. 1 è riesaminato
+periodicamente, al minimo ogni cinque anni, dalla Conferenza dei direttori cantonali competenti
+per conto della Conferenza dei cantoni concordatari. Se l’esistenza di un ciclo non presenta più un
+interesse pubblico superiore, si applicano i contributi previsti all’art. 6.
+Versamento dei contributi
+1I contributi per ciclo e per studente sono versati all’operatore della formazione ogni
 Art. 8
-2Le tasse di studio individuali per un ciclo di studio sottostante al presente accordo devono essere
-uguali sia per gli studenti e le studentesse provenienti da altri cantoni che per quelli appartenenti al
-cantone in cui ha sede la scuola.
-IV Esecuzione
-Procedura di pagamento
+semestre.
+2Il cantone in cui ha sede la scuola, rispettivamente il cantone responsabile e gli eventuali cantoni
+corresponsabili che partecipano al finanziamento devono fornire per i propri studenti delle
+prestazioni che siano almeno equivalenti a quelle previste dal presente accordo.
+Tassa di studio
+1Gli operatori della formazione possono applicare delle tasse di studio adeguate.
 Art. 9
-Il cantone in cui ha sede la scuola determina per ogni scuola il centro di pagamento.
-Segretariato e gruppo di lavoro
+2La Conferenza dei cantoni concordatari può fissare per ciclo di formazione l’importo minimo e
+massimo calcolabile per la tassa di studio. Se le tasse di studio superano l’importo massimo
+fissato, i contributi per il relativo ciclo di formazione saranno diminuiti in misura corrispondente.
+IV. Studentesse e studenti
+Studentesse e studenti provenienti da cantoni
+concordatari
 Art. 10
-Il Segretariato generale della Conferenza svizzera dei direttori cantonali della pubblica
-educazione (CDPE) assume le funzioni di segretariato dell’accordo. Gli competono i seguenti
-compiti:
-informazione dei cantoni concordatari,
-coordinazione,
-regolamentazione delle questioni relative alla procedura.
-Il comitato della CDPE nomina un gruppo di lavoro di cinque membri che avrà il compito di fornire
-consulenza al segretariato e di elaborare le raccomandazioni giusta l’articolo 4, capoverso 4.
-Questo gruppo è composto da un/una rappresentante di ognuna delle quattro regioni della CDPE
-nonché da un/una rappresentante della Conferenza dei direttori cantonali delle finanze (CDF).
-Determinazione del numero di studenti e studentesse
+I cantoni e le scuole situate sul loro territorio concedono alle studentesse e agli studenti
+che frequentano un ciclo di formazione che rientra nel campo d’applicazione del presente accordo,
+i medesimi diritti riconosciuti ai propri studenti per quanto riguarda l’accesso alla formazione.
+Studentesse e studenti provenienti da cantoni
+non concordatari
+
+1Le studentesse e gli studenti, nonché le candidate e i candidati agli studi provenienti
 Art. 11
-All’inizio del semestre, ogni scuola redige all’intenzione del cantone debitore una lista
-nominale degli studenti e delle studentesse per ogni ciclo di studio. Questa lista indica il cantone di
+da cantoni che non hanno aderito al presente accordo, non possono pretendere uguaglianza di
+trattamento. Possono essere ammessi ad un ciclo di formazione soltanto se tutte le studentesse e
+tutti gli studenti dei cantoni concordatari hanno ottenuto un posto di formazione.
+2Le studentesse e gli studenti provenienti da cantoni che non hanno aderito al presente accordo
+devono assumersi, oltre la tassa di studio, un importo per la formazione almeno equivalente ai
+contributi definiti negli art. 6 e 7.
+
+V. Esecuzione
+Conferenza dei cantoni concordatari
+1La Conferenza dei cantoni concordatari è composta dalle direttrici e dai direttori della
+Art. 12
+pubblica educazione dei cantoni che hanno aderito all’accordo.
+2Essa prende tutte le decisioni relative all’accordo in modo definitivo. In particolare ha la
+competenza di:
+a. fissare l’importo dei contributi secondo i principi definiti agli art. 6 e 7,
+b. fissare il numero massimo di lezioni conteggiabili e il numero minimo di riferimento riguardo
+agli studenti per classe secondo l’art. 6 cpv. 2 lett. a,
+c. fissare l’importo minimo e massimo della tassa di studio per ciclo di formazione secondo l’art.
+9, e
+d. approvare il rapporto del segretariato ASSS.
+3Le decisioni secondo il cpv. 2 lett. da a) a c) richiedono la maggioranza dei due terzi dei membri
+della Conferenza.
+Segretariato
+1Il Segretariato generale della Conferenza svizzera dei direttori cantonali della pubblica
+Art. 13
+educazione assume le funzioni di segretariato dell’accordo.
+2Gli competono in particolare i seguenti compiti:
+a. mantenere aggiornata la lista dei cicli di formazione aventi diritto a dei contributi,
+b. riscuotere le spese per i cicli di formazione delle scuole specializzate superiori secondo l’art.
+6,
+c. preparare i dossier che saranno sottoposti, per decisione, alla Conferenza dei cantoni
+concordatari,
+d. elaborare o verificare delle proposte per l’adeguamento dei contributi,
+e. assumere compiti di coordinamento,
+f.
+regolare questioni di procedura, tra cui in particolare stabilire le regole concernenti il
+rendiconto, il versamento dei contributi, i termini e i giorni di riferimento, e
+g. informare ogni anno la Conferenza dei cantoni concordatari.
+3Le spese in relazione all’esecuzione del presente accordo sono a carico dei cantoni concordatari,
+ripartite proporzionalmente al numero dei loro abitanti. La fatturazione avviene annualmente.
+Regolamento delle controversie
+1Per regolare le controversie derivanti dal presente accordo si applica la procedura
+Art. 14
+definita nella Convenzione quadro del 24 giugno 2005 per la collaborazione intercantonale con
+perequazione degli oneri (CQI).
+2Nel caso di controversie non risolte, la decisione spetta, previo reclamo di diritto pubblico, al
+2
+Tribunale federale secondo l’art. 120 cpv. 1 lett. b della Legge sul Tribunale federale.
+VI. Disposizioni finali
+Adesione
+Art. 15
+L’adesione al presente accordo deve essere dichiarata al Comitato della Conferenza
+svizzera dei direttori cantonali della pubblica educazione.
+Entrata in vigore
+1Il Comitato della Conferenza svizzera dei direttori cantonali della pubblica educazione
+Art. 16
+mette in vigore il presente accordo quando vi hanno aderito almeno dieci cantoni, tuttavia al più
+presto all’inizio dell’anno studio scolastico 2013/2014.
 
 2
 
-domicilio giusta l’articolo 3 e distingue tra gli studenti e le studentesse che frequentano una
-formazione a tempo pieno e quelli che frequentano una formazione a tempo parziale.
-Costi di esecuzione dell’accordo
-Art. 12
-I costi generati al segretariato in relazione all’esecuzione del presente accordo sono a
-carico dei cantoni concordatari proporzionalmente al numero di abitanti. La loro fatturazione
-avviene annualmente. Se è necessario procedere ad analisi straordinarie che riguardano solo
-alcuni cantoni o alcune scuole, i relativi costi possono essere imputati ai cantoni in questione.
-V Rimedi di diritto
-Istanza arbitrale
-1È istituita un’istanza arbitrale che giudica le controversie tra i cantoni concordatari in
-Art. 13
-merito all’applicazione e all’interpretazione del presente accordo.
-2L’istanza arbitrale è composta di tre membri designati dalle parti. In mancanza di un accordo tra le
-parti, i membri dell’istanza arbitrale sono designati dal Comitato della CDPE.
-3Sono applicabili le disposizioni del concordato intercantonale sull’arbitrato del 27 marzo 1969 (RS
-279).
-4Le decisioni dell’istanza arbitrale sono definitive.
-VI Disposizioni transitorie e finali
-Adesione
-Art. 14
-Le dichiarazioni d’adesione devono essere comunicate al Segretariato generale della
-CDPE. Con la loro adesione, i cantoni si impegnano a fornire, nella forma prescritta, i dati
-necessari all’esecuzione del presente accordo.
-Entrata in vigore
-1L’accordo entra in vigore allorquando almeno quindici cantoni vi abbiano aderito,
-Art. 15
-tuttavia non prima dell’inizio dell’anno di studi 1999/2000.
-2Con l’entrata in vigore del presente accordo, l’accordo interregionale sulla partecipazione al
-finanziamento degli istituti di formazione non universitari del settore terziario del 17 settembre 1992
-è abrogato per decisione dei cantoni che hanno aderito a tale accordo.
-Revisione
-1La revisione dell’accordo può essere decisa dalla maggioranza dei due terzi dei
-Art. 16
-cantoni concordatari.
-2Gli allegati possono essere modificati ogni due anni all’inizio dell’anno di studi, la prima volta a far
-tempo dal 1° agosto 2001. Le modifiche sono prese in considerazione se sono trasmesse al
-segretariato prima della fine dell’anno civile precedente l’anno di studi per cui sono previste. Tutte
-le modifiche entrano in vigore contemporaneamente.
-Denuncia
+Legge del 17 giugno 2005 sul Tribunale federale (LTF); RS 173.110.
+
+2Se un cantone è responsabile o corresponsabile di una scuola o di un istituto che propone un
+
+specifico ciclo di formazione, durante un periodo transitorio di cinque anni dall’entrata in vigore
+dell’accordo, può far dipendere da una sua preventiva autorizzazione il versamento del suo
+contributo per la frequenza dello stesso ciclo di formazione presso una scuola situata fuori
+cantone.
+3L’entrata in vigore dell’accordo deve essere comunicata alla Confederazione.
+Disdetta
 Art. 17
-L’accordo può essere denunciato con comunicazione scritta al segretariato per il 30
-settembre di ogni anno con un termine di preavviso di due anni, al più presto tuttavia cinque anni
-dopo l’adesione.
-Obblighi perduranti dopo la denuncia
+L’accordo può essere disdetto il 30 settembre di ogni anno con una comunicazione
+scritta indirizzata al segretariato e con un termine di preavviso di due anni. La disdetta tuttavia può
+essere data al più presto cinque anni dopo l’adesione.
+Durata degli obblighi
 Art. 18
-Se un cantone denuncia il presente accordo o stralcia un ciclo di studio menzionato
-nell’allegato, gli obblighi derivanti dall’accordo nei confronti degli studenti e delle studentesse che
-erano iscritti in una scuola professionale superiore al momento della denuncia rimangono invariati.
-Rimane parimenti garantito il diritto alla parità di trattamento (art. 6).
-Principato del Liechtenstein
+Quando un cantone disdice l’accordo, i suoi obblighi derivanti da questo accordo nei
+confronti delle studentesse e degli studenti in formazione al momento della disdetta rimangono
+invariati.
+Accordo intercantonale del 27 agosto 1998
+sulle scuole specializzate superiori
+1Quando un cantone aderisce all’ASSS, le scuole specializzate superiori situate in quel
 Art. 19
+cantone sono automaticamente stralciate dall’allegato all’accordo del 1998 sulle scuole
+specializzate superiori (ASSS).
+2Per i cantoni che non hanno ancora aderito all’ASSS, il versamento dei contributi avviene in base
+alle disposizioni dell’ASSS del 1998.
+Principato del Liechtenstein
+Art. 20
 Il Principato del Liechtenstein può aderire al presente accordo sulla base della propria
-legislazione. Esso gode degli stessi diritti e deve assolvere gli stessi obblighi dei cantoni
+legislazione. Esso gode degli stessi diritti e deve adempiere gli stessi obblighi dei cantoni
 concordatari.
-Berna, 24 agosto 1998
+Berna, 22 marzo 2012
 
-Conferenza svizzera dei direttori cantonali della
-pubblica educazione CDPE
-Il presidente:
-Il segretario:
+Conferenza svizzera dei direttori cantonali
+della pubblica educazione
+La presidente: Isabelle Chassot
+Il segretario generale: Hans Ambühl
 
-3
+Entrata in vigore
+Conformemente alla decisione del Comitato della CDPE del 24 ottobre 2013, l’Accordo
+intercantonale sui contributi per i cicli di formazione delle scuole specializzate superiori (ASSS)
+entra in vigore il 1° gennaio 2014.
+Il Segretario generale della CDPE pubblica sul sito Web della CDPE la lista dei Cantoni che hanno
+aderito all’accordo.
 
-H.U. Stöckling
-
-M. Arnet
-
-Pubblicato nel BU 1999, 291.
-
-4
+Pubblicato nel BU 2014, 5.
