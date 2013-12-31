@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.100"
 title: "Verordnung zum Gesetz über die Kantonspolizei"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/181968/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/181970/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32187"
 format: "pdf"
 ---
@@ -21,21 +21,21 @@ sur la proposition du Département de la sécurité et des institutions,
 ordonne:
 
 Chapitre 1: Attributions de la police cantonale
-Article premier
+Art. 1
 Missions générales
 1
 La police cantonale a les missions définies par la loi sur la police cantonale et
-le Code de procédure pénale.
+le Code de procédure pénale.10
 2
 En outre, elle a pour tâches:
-a) de prévenir ou d'empêcher autant que possible tout acte punissable;
-b) de rechercher les infractions et leurs auteurs, d'exécuter les tâches de
-police judiciaire et d'escorter les prévenus;
-c) d'organiser et de coordonner les forces et moyens engagés dans les actions
-de secours et lors de catastrophes.
+a) de prévenir ou d’empêcher autant que possible tout acte punissable;10
+b) de rechercher les infractions et leurs auteurs, d’exécuter les tâches de
+police judiciaire et d’escorter les prévenus;10
+c) d’organiser et de coordonner les forces et moyens d’intervention dans le
+cadre de ses missions primaires et des mesures d’urgence.10
 3
-Chaque membre de la police cantonale peut être appelé à remplir l'une ou
-l'autre de ces missions.
+Chaque membre de la police cantonale peut être appelé à remplir l’une ou
+l’autre de ces missions.10
 Art. 2
 Tâches spéciales
 1
@@ -63,25 +63,25 @@ Art. 4 2
 Organisation structurelle
 
 La police cantonale forme un seul corps comprenant la gendarmerie, la
-police de sûreté et les services généraux.
+police de sûreté et les services généraux.10
 2
-La gendarmerie assure le maintien de l'ordre, veille à la sécurité et à la
+La gendarmerie assure le maintien de l’ordre, veille à la sécurité et à la
 tranquillité publiques, prévient et empêche autant que possible tout acte
 
 550.100
 -2punissable, surveille les personnes et les véhicules empruntant la voie
-publique, aide les usagers de la route, établit les constats en cas d'accident et
-effectue les enquêtes judiciaires de sa compétence.
+publique, aide les usagers de la route, établit les constats en cas d’accident et
+effectue les enquêtes judiciaires de sa compétence.10
 3
 La police de sûreté recherche les infractions, recueille les indices et les
-preuves, établit l'identité des auteurs, les recherche et les met à la disposition
-de la justice.
+preuves, établit l’identité des auteurs, les recherche et les met à la disposition
+de la justice.10
 4
 Les services généraux assument notamment la gestion administrative et
-financière, l'informatique, les télécommunications, le recrutement, la
-formation, l'information ainsi que la planification des interventions de
-catastrophes et fournissent au commandant les dossiers de base nécessaires au
-commandement.
+financière, l’informatique, les télécommunications, le recrutement, la
+formation, l’information, ainsi que la planification des interventions et
+fournissent au commandant les dossiers de base nécessaires au
+commandement.10
 Art. 5 2
 
 Gendarmerie
@@ -141,12 +141,15 @@ matière de police judiciaire;
 public de la Confédération.
 Art. 7 2
 Services généraux
-Les services généraux comprennent des unités spécialisées, notamment:
-a) la centrale d'engagement et CECA;
-b) la section formation et prévention;
+Les services généraux comprennent des unités spécialisées, notamment: 10
+a) la centrale d’engagement et l’état-major
+de crise de la Police cantonale;
+10
+b) la section formation et prévention;10
 c) la section administration générale;
+10
 d) la section technique / intendance / matériel;
-e) la section informatique et documentation;
+e) la section informatique10et documentation;10
 f) la section information.
 Art. 8 2
 
@@ -608,72 +611,69 @@ Le chancelier d'Etat: Gaston Moulin
 
 550.100
 - 11 Intitulé et modifications
+
+Publication
+
 O de la loi sur la police cantonale du 1er
+RO/VS 1987, 211
 octobre 1986.
 1
-D sur la procédure d'autorisation de construire
+D sur la procédure d'autorisation de construire RO/VS 1992, 173
 du 31 janvier 1992: a.: art. 34, al 2, ch. 1
 2
 O modifiant le règlement d'exécution de la loi
+RO/VS 1996, 213
 sur la police cantonale: a.: art. 9, 32 al. 3; n.t.:
 art. 1, 3-8, 11 al. 1, 12, 14 al. 1, 16 al. 2, 17,
 18, 24 al. 1, 26 al. 1, 32 al. 1, 33 al. 3
 3
 O concernant le traitement des membres du
+RO/VS 1996, 217
 corps de la police cantonale du 20 décembre
 1995: n.t.: art. 26
 4
 modification du 6 juillet 2001: n.t.: art. 13, 16
+RO/VS 2001, 163
 5
 modification du 23 mars 2005: n.t.: art. 33
+RO/VS 2005, 143
 6
 modification du 16 février 2006: n.t.: art. 18
+RO/VS 2006, 101
 7
 modification du 14 mars 2007: n.: art. 25a,
+RO/VS 2007, 211
 25b, 25c
 8
 modification du 16 décembre 2008: n.t.: art.
+BO No 20/2008
 13
 9
 modification du 11 février 2009: n.t.: Art. 10,
+BO Nr. 13/2009
 24
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
+10
+Modification du 15 février 2013 (Loi sur la
+BO No 9/2013, BO
+protection de la population et la gestion des
+No 52/2013
+situations particulières et extraordinaires du 15
+février 2013, art. 45)
 
 Powered by TCPDF (www.tcpdf.org)
-
-Publication
-RO/VS 1987, 211
 
 Entrée en
 vigueur
 1.1.1987
-
-RO/VS 1992, 173
-
 1.7.1992
-
-RO/VS 1996, 213
-
 1.5.1996
 
-RO/VS 1996, 217
-
 1.1.1997
-
-RO/VS 2001, 163
-RO/VS 2005, 143
-RO/VS 2006, 101
-RO/VS 2007, 211
-
 1.1.2002
 1.1.2005
 1.1.2006
 1.7.2007
-
-BO No 20/2008
-
 1.6.2007
-
-BO Nr. 13/2009
-
 1.1.2011
+01.01.14
