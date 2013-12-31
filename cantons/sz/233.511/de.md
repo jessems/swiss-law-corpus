@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "233.511"
 title: "Vollzugsverordnung zum DNA-Profil-Gesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/85841/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85843/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17455"
 format: "pdf"
 ---
@@ -17,17 +17,18 @@ Vollzugsverordnung zum DNA-Profil-Gesetz
 (Vom 15. Mai 2007)
 
 Der Regierungsrat des Kantons Schwyz
-gestützt auf § 46 Abs. 1 der Kantonsverfassung,2 in Ausführung der Bundesgesetzgebung über die Verwendung von DNA-Profilen im Strafverfahren und zur
-Identifizierung von unbekannten oder vermissten Personen,3
+in Ausführung der Bundesgesetzgebung über die Verwendung von DNA-Profilen
+im Strafverfahren und zur Identifizierung von unbekannten oder vermissten
+Personen, 2
 
 beschliesst:
-§14
+§13
 
 Gegenstand
 
-Diese Verordnung regelt den Vollzug der DNA-Profil-Gesetzgebung und die Zuständigkeiten der kantonalen Behörden, soweit diese nicht durch die Bestimmungen der Schweizerischen Strafprozessordnung (StPO),5 der Jugendstrafprozessordnung (JStPO),6 der Justizverordnung (JV),7 und der Polizeiverordnung
-(PolV) 8 festgelegt werden.
-§29
+Diese Verordnung regelt den Vollzug der DNA-Profil-Gesetzgebung und die Zuständigkeiten der kantonalen Behörden, soweit diese nicht durch die Bestimmungen der Schweizerischen Strafprozessordnung (StPO), 4 der Jugendstrafprozessordnung (JStPO), 5 des Justizgesetzes (JG), 6 und des Polizeigesetzes (PolG) 7
+festgelegt werden.
+§28
 
 Anordnende und meldende Behörden
 
@@ -43,14 +44,14 @@ Meldende Behörden sind die im Anhang zu dieser Verordnung aufgeführten
 Behörden.
 1
 
-§ 3 10
+§39
 
 Anfechtung polizeilicher Probenahmen im Strafverfahren
 
 Die Anordnung einer Probenahme durch die Kantonspolizei kann mit Beschwerde angefochten werden:
 a) Anordnungen nach Art. 7 Abs. 1 Bst. a DNA-Profil-Gesetz bei der zuständigen Strafverfolgungsbehörde (Art. 7 Abs. 2 DNA-Profil-Gesetz);
 b) Anordnungen nach Art. 255 Abs. 2 Bst. a StPO beim Kantonsgericht (Art.
-393 Abs. 1 Bst. a StPO i.V.m. § 12 JV).
+393 Abs. 1 Bst. a StPO i.V.m. § 12 JG).
 §4
 
 Orientierung bei Verfahrensübergabe oder -abtretung
@@ -58,7 +59,7 @@ Orientierung bei Verfahrensübergabe oder -abtretung
 Hat eine Behörde in einem Strafverfahren die Erstellung eines DNA-Profils veranlasst oder hat sie Kenntnis von einem vorbestehenden DNA-Profil, teilt sie
 dies bei einer Verfahrensübergabe oder -abtretung der übernehmenden Behörde
 mit und gibt ihr das Löschungsformular weiter.
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 1
 
@@ -90,17 +91,21 @@ Vernichtung einer Probe erfüllt ist, meldet sie dies unverzüglich der anordnen
 
 Übergangsbestimmung
 
-Behörden, die gestützt auf die EDNA-Verordnung vom 31. Mai 200011 die Erstellung von DNA-Profilen angeordnet haben, melden der zentralen Meldestelle
+Behörden, die gestützt auf die EDNA-Verordnung vom 31. Mai 2000 10 die Erstellung von DNA-Profilen angeordnet haben, melden der zentralen Meldestelle
 bis am 31. Juli 2009 die entsprechenden Löschungsdaten.
 § 10
 
 Inkrafttreten
 
-Diese Verordnung tritt am 1. Juni 2007 in Kraft.12
+Diese Verordnung tritt am 1. Juni 2007 in Kraft. 11
 Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+
 1
 2
 
+2
+
+233.511
 Anhang
 Löschungsereignis
 nach DNA-Profil-Gesetz
@@ -111,18 +116,15 @@ Löschungsdatum
 
 1.
 
+Betroffene Person als Täter
+ausgeschlossen
+(Art. 16 Abs. 1 Bst. a)
+
 Verfahrensführende Behörde:
 Kantonspolizei, Strafverfolgungs- oder Gerichtsbehörde
 
 sofort
 
-2
-
-Betroffene Person als Täter
-ausgeschlossen
-(Art. 16 Abs. 1 Bst. a)
-
-233.511
 2.
 
 Tod der betroffenen Person
@@ -240,42 +242,40 @@ nach 50 Jahren
 
 * zustimmungsbedürftige Löschungen nach § 7 Vollzugsverordnung zum DNA-Profil-Gesetz
 
+SRSZ 1.1.2015
+
+3
+
+233.511
 1
 
-GS 21-127 mit Änderung vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131n).
-SRSZ 100.000.
-3
+GS 21-127 mit Änderungen vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131n)
+und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+2
 Bundesgesetz über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung
 von unbekannten oder vermissten Personen vom 20. Juni 2003 (DNA-Profil-Gesetz, SR 363);
 Verordnung über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von
 unbekannten und vermissten Personen vom 3. Dezember 2004 (DNA-Profil-Verordnung, SR
 363.1).
-4
-Fassung vom 7. Dezember 2010.
-5
-SR 312.
-2
-
-SRSZ 1.2.2011
-
 3
-
-233.511
+Fassung vom 17. Dezember 2013.
+4
+SR 312.
+5
+SR 312.1.
 6
-
-AS 2010 1573.
 SRSZ 231.110.
-8
-SRSZ 520.110.
-9
-Abs. 1 und 3 (neu) in der Fassung vom 7. Dezember 2010.
-10
-Fassung vom 7. Dezember 2010.
-11
-AS 2000, S. 1715.
-12
-Abl 2007 923. Änderung vom 7. Dezember 2010 ist am 1. Januar 2011 (Abl. 2010 2714) in
-Kraft getreten.
 7
+SRSZ 520.110.
+8
+Abs. 1 und 3 (neu) in der Fassung vom 7. Dezember 2010.
+9
+Einleitungssatz und Bst. a in der Fassung vom 7. Dezember 2010; Bst. b in der Fassung vom
+17. Dezember 2013.
+10
+AS 2000, S. 1715.
+11
+Abl 2007 923; Änderungen vom 7. Dezember 2010 am 1. Januar 2011 (Abl. 2010 2714)
+und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
 
 4
