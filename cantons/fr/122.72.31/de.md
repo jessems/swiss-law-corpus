@@ -1,45 +1,56 @@
 ---
 jurisdiction: "FR"
 number: "122.72.31"
-title: "Verordnung über die Festsetzung der Gehaltsskalen des Staatspersonals für das Jahr 2013"
+title: "Verordnung über die Festsetzung der Gehaltsskalen des Staatspersonals für das Jahr 2014 und die Sparmassnahmen 2014–2016 (jährliche Gehaltserhöhung, Solidaritätsbeitrag)"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/24575/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/24577/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5502"
 format: "pdf"
 ---
 
 122.72.31
 Verordnung
-vom 18. Dezember 2012
+vom 9. Dezember 2013
 
 über die Festsetzung der Gehaltsskalen des Staatspersonals
-für das Jahr 2013
+für das Jahr 2014 und die Sparmassnahmen 2014–2016
+(jährliche Gehaltserhöhung, Solidaritätsbeitrag)
 Der Staatsrat des Kantons Freiburg
-gestützt auf die Artikel 81 und 137 des Gesetzes vom 17. Oktober 2001
+gestützt auf die Artikel 138a und 138b des Gesetzes vom 17. Oktober 2001
 über das Staatspersonal (StPG);
-gestützt auf den Artikel 155 des Reglements vom 17. Dezember 2002 über
-das Staatspersonal (StPR);
 in Erwägung:
-Der Landesindex der Konsumentenpreise, der als Bezugsgrösse für die
-Berechnung des Teuerungsausgleichs für die Gehälter des Staatspersonals
-dient, lag Ende November 2012 bei 108,6 Punkten (Basis Mai 2000 = 100
-Punkte). Er ist gegenüber November 2011 (109,0 Punkte) um 0,4 Punkte
-zurückgegangen. Der Staatsrat hat trotzdem beschlossen, die Gehälter des
-Staatspersonals auf dem Stand nach dem Index von November 2010, also
-dem Index von 109,6 Punkten, zu belassen.
-In Anwendung von Artikel 81 Abs. 4 StPG hat der Staatsrat auch
-beschlossen, am Grundsatz des schrittweisen Einbezugs der Treueprämie in
-das Grundgehalt festzuhalten.
+Mit dem Gesetz vom 8. Oktober 2013 zur Umsetzung von Struktur- und
+Sparmassnahmen (Staatspersonal) sind die neuen Artikel 138a und 138b in
+das Gesetz über das Staatspersonal eingeführt worden.
+Gemäss Artikel 138a Abs. 2 muss der Staatsrat die Gehälter nicht an die
+Teuerung
+anpassen,
+solange
+der
+als
+Referenz
+dienende
+Konsumentenpreisindex 112,0 Punkte (Basis Mai 2000 = 100 Pkt.) nicht
+erreicht. Folglich bleiben die Gehälter des Staatspersonals auf dem Stand
+gemäss Index von November 2010, d. h. 109,6 Punkte.
+In Anwendung von Artikel 138a Abs. 3 StPG sieht der Staatsrat 2014 auch
+von der Gewährung der jährlichen Lohnerhöhung um eine Gehaltsstufe ab.
+2015 und 2016 wird die Lohnerhöhung jeweils erst ab 1. Juli ausbezahlt.
+Schliesslich wird gemäss Artikel 138b Abs. 2 StPG 2014 noch ein
+Solidaritätsbeitrag von 1,3 % und 2015 und 2016 ein Solidaritätsbeitrag
+von 1 % auf dem Teil des Grundgehalts erhoben, der 39 000 Franken im
+Jahr für eine Vollzeitstelle übersteigt.
 Auf Antrag der Finanzdirektion,
 
 beschliesst:
 Art. 1
-Anpassung der Gehaltsskalen
-Die allgemeine Gehaltsskala und die Sondergehaltsskala des
-Staatspersonals (Gehaltsskalen) bleiben auf dem Stand nach dem Index von
-November 2010 (109,6 Punkte, Mai 2000 = 100 Punkte).
 
+Anpassung der Gehaltsskalen für 2014
+
+Die allgemeine Gehaltsskala und die Sondergehaltsskala des
+Staatspersonals (Gehaltsskalen) bleiben auf dem Stand gemäss Index von
+November 2010, d. h. 109,6 Punkte (Mai 2000 = 100 Pkt.).
 1
 
 122.72.31
@@ -47,18 +58,9 @@ November 2010 (109,6 Punkte, Mai 2000 = 100 Punkte).
 Staatspersonal, Gehaltsskalen – V
 
 Art. 2
-
-Erhöhung des Höchstbetrags der Gehaltsklassen und Kürzung
-der Treueprämie
-1 Nach Anpassung der Gehaltsskalen gemäss Artikel 1 wird der
-Höchstbetrag der einzelnen Gehaltsklassen um 300 Franken erhöht (13.
-Monatsgehalt eingeschlossen).
-2 Gemäss Artikel 155 Abs. 3 StPR wird die Treueprämie um 150 Franken
-gekürzt.
-Art. 3
-Allgemeine Gehaltsskala per 1. Januar 2013
+Allgemeine Gehaltsskala per 1. Januar 2014
 1 Für die Festsetzung des Grundgehalts des Staatspersonals per 1. Januar
-2013 ist folgende allgemeine Gehaltsskala massgebend:
+2014 ist folgende allgemeine Gehaltsskala massgebend:
 Klasse
 
 Minimum
@@ -253,26 +255,6 @@ Monatsgehalt)
 
 114 858.25
 
-2
-
-122.72.31
-
-Staatspersonal, Gehaltsskalen – V
-
-Klasse
-
-Minimum
-
-Minimum
-(einschl. 13.
-Monatsgehalt)
-
-Maximum
-
-Maximum
-(einschl. 13.
-Monatsgehalt)
-
 19
 
 73 161.00
@@ -342,6 +324,26 @@ Monatsgehalt)
 136 305.60
 
 147 664.40
+
+2
+
+122.72.31
+
+Staatspersonal, Gehaltsskalen – V
+
+Klasse
+
+Minimum
+
+Minimum
+(einschl. 13.
+Monatsgehalt)
+
+Maximum
+
+Maximum
+(einschl. 13.
+Monatsgehalt)
 
 26
 
@@ -454,12 +456,14 @@ Monatsgehalt)
 215 732.40
 
 2 Die Gehaltsskala entspricht dem Landesindex der Konsumentenpreise von
-109,6 Punkten (Mai 2000 = 100 Punkte).
 
-Art. 4
-Sondergehaltsskala per 1. Januar 2013
+109,6 Punkten (Mai 2000 = 100 Pkt.). Der Solidaritätsbeitrag nach Artikel
+5 dieser Verordnung ist von diesen Beträgen noch nicht abgezogen.
+
+Art. 3
+Sondergehaltsskala per 1. Januar 2014
 1 Für die Festsetzung des Grundgehalts gewisser Personalkategorien des
-Staates per 1. Januar 2013 gilt folgende Sondergehaltsskala:
+Staates per 1. Januar 2014 gilt folgende Sondergehaltsskala:
 Klasse
 
 Minimum
@@ -483,12 +487,6 @@ H01
 205 808.40
 
 222 959.10
-
-3
-
-122.72.31
-
-Staatspersonal, Gehaltsskalen – V
 
 H02
 
@@ -521,24 +519,71 @@ H04
 245 818.30
 
 2 Die Gehaltsskala entspricht dem Landesindex der Konsumentenpreise von
-109,6 Punkten (Mai 2000 = 100 Punkte).
+109,6 Punkten (Mai 2000 = 100 Pkt.). Der Solidaritätsbeitrag nach Artikel
+5 dieser Verordnung ist von diesen Beträgen noch nicht abgezogen.
+
+Art. 4
+Jährliche Gehaltserhöhung 2014, 2015 und 2016
+1 Gemäss Artikel 138a Abs. 3 StPG hat der Staatsrat beschlossen, 2014
+keine jährliche Gehaltserhöhung zu gewähren.
+3
+
+Staatspersonal, Gehaltsskalen – V
+
+122.72.31
+
+2015 und 2016 wird die Gehaltserhöhung jeweils erst ab 1. Juli
+ausbezahlt.
+3
+Diese Massnahmen gelten für das gesamte Staatspersonal; ausgenommen
+bleiben die Lernenden sowie die Praktikantinnen und Praktikanten.
+4 Für Mitarbeitende, deren jährliche Gehaltserhöhung nach einer
+Sonderskala festgesetzt wird, gelten diese Massnahmen ebenfalls.
+2
 
 Art. 5
 
-Subventionierte Sektoren
+Solidaritätsbeitrag
 
+1 Der Solidaritätsbeitrag besteht in einer Gehaltskürzung um 1,3 % im Jahr
+
+2014 sowie um jeweils 1 % in den Jahren 2015 und 2016 auf dem Teil des
+Grundgehalts, der 39 000 Franken im Jahr für eine Vollzeitstelle übersteigt.
+2 Das gesamte Staatspersonal muss diesen Solidaritätsbeitrag leisten;
+ausgenommen bleiben die Lernenden sowie die Praktikantinnen und
+Praktikanten.
+3 Gemäss Artikel 28a des Gesetzes vom 15. Juni 2004 über die Gehälter
+und die berufliche Vorsorge der Staatsräte, der Oberamtmänner und der
+Kantonsrichter müssen auch die Oberamtmänner und die Mitglieder des
+Staatsrats und des Kantonsgerichts diesen Solidaritätsbeitrag leisten.
+Art. 6
+Umsetzungsrichtlinien
+Das
+Amt
+für
+Personal
+und
+Organisation
+(POA)
+erlässt
+Umsetzungsrichtlinien zur jährlichen Gehaltserhöhung und zum
+Solidaritätsbeitrag. Diese Richtlinien werden vom Staatsrat genehmigt.
+Art. 7
+Subventionierte Sektoren
 In den Sektoren, deren Personalkosten vom Staat subventioniert werden,
 werden die Subventionen im gleichen Verhältnis angepasst wie die
 Gehälter des Staatspersonals.
-Art. 6
+Art. 8
+
 Aufhebung bisherigen Rechts
-Die Verordnung vom 13. Dezember 2011 über die Festsetzung der
-Gehaltsskalen des Staatspersonals für das Jahr 2012 (SGF 122.72.31) wird
+
+Die Verordnung vom 18. Dezember 2012 über die Festsetzung der
+Gehaltsskalen des Staatspersonals für das Jahr 2013 (SGF 122.72.31) wird
 aufgehoben.
-Art. 7
+Art. 9
 
 Inkrafttreten
 
-Diese Verordnung tritt am 1. Januar 2013 in Kraft.
+Diese Verordnung tritt am 1. Januar 2014 in Kraft.
 
 4

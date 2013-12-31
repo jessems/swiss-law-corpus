@@ -1,67 +1,68 @@
 ---
 jurisdiction: "FR"
 number: "122.72.31"
-title: "Verordnung über die Festsetzung der Gehaltsskalen des Staatspersonals für das Jahr 2013"
+title: "Verordnung über die Festsetzung der Gehaltsskalen des Staatspersonals für das Jahr 2014 und die Sparmassnahmen 2014–2016 (jährliche Gehaltserhöhung, Solidaritätsbeitrag)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/24575/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/24577/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5502"
 format: "pdf"
 ---
 
 122.72.31
 Ordonnance
-du 18 décembre 2012
+du 9 décembre 2013
 
-concernant la fixation des échelles de traitement du
-personnel de l’Etat pour l’année 2013
+concernant la fixation des échelles de traitements du
+personnel de l’Etat pour l’année 2014 et les mesures
+d’économies 2014–2016 (augmentation annuelle,
+contribution de solidarité)
 Le Conseil d’Etat du canton de Fribourg
-Vu les articles 81 et 137 de la loi du 17 octobre 2001 sur le personnel de
+Vu les articles 138a et 138b de la loi du 17 octobre 2001 sur le personnel de
 l’Etat (LPers) ;
-Vu l’article 155 du règlement du 17 décembre 2002 du personnel de l’Etat
-(RPers) ;
 Considérant :
-L’indice suisse des prix à la consommation servant de référence au calcul
-du renchérissement des traitements du personnel de l’Etat s’élève, à la fin
-de novembre 2012, à 108,6 points (base mai 2000 = 100 pts). Par rapport au
-mois de novembre 2011 (109,0 pts), il a diminué de 0,4 point. Le Conseil
-d’Etat a cependant décidé de maintenir les traitements du personnel de
-l’Etat à l’indice de novembre 2010, soit 109,6 points.
-Par ailleurs, en application de l’article 81 al. 4 LPers, le Conseil d’Etat a
-décidé de maintenir le principe de l’intégration progressive de la prime de
-fidélité dans le traitement de base.
+La loi du 8 octobre 2013 instaurant des mesures structurelles et
+d’économies (personnel de l’Etat) a introduit, dans la loi sur le personnel de
+l’Etat, les nouveaux articles 138a et 138b.
+Selon l’article 138a al. 2 LPers, le Conseil d’Etat n’est pas tenu de procéder
+à l’indexation des salaires tant que l’indice de référence de 112,0 points
+(base mai 2000 = 100 pts) des prix à la consommation n’est pas atteint. Par
+conséquent, les traitements du personnel de l’Etat sont maintenus à l’indice
+de novembre 2010, soit 109,6 points.
+Par ailleurs, en application de l’article 138a al. 3 LPers, le Conseil d’Etat a
+renoncé pour 2014 à l’octroi de l’augmentation annuelle (paliers des
+échelles de traitements).
+Pour 2015 et 2016, cette augmentation est reportée au 1er juillet 2015 et au
+1er juillet 2016.
+Pour le reste, conformément à l’article 138b al. 2 LPers, une contribution
+de solidarité de 1,3 % pour 2014 et de 1% pour 2015 et 2016 est prélevée
+sur la part du traitement de base qui dépasse le montant annuel de 39 000
+francs pour une activité à plein temps.
 Sur la proposition de la Direction des finances,
 
 Arrête :
-Art. 1
-
-Adaptation des échelles de traitement
-
-L’échelle générale des traitements et l’échelle spéciale des traitements du
-personnel de l’Etat (échelles de traitement) sont maintenues au niveau de
-l’indice de novembre 2010, soit 109,6 points (mai 2000 = 100 pts).
-Art. 2
-
-Augmentation du maximum des classes
-et diminution de la prime de fidélité
-1 Pour l’adaptation des échelles selon l’article 1, le maximum de chaque
-classe de traitement est augmenté de 300 francs, treizième salaire compris.
 
 1
 
 122.72.31
 
-Personnel de l'Etat, échelles de traitement – O
+Personnel de l'Etat, échelles de traitements – O
 
-Conformément à l’article 155 al. 3 RPers, la prime de fidélité est
-diminuée de 150 francs.
-2
+Art. 1
 
-Art. 3
-Echelle générale au 1er janvier 2013
+Adaptation des échelles de traitements pour 2014
+
+L’échelle générale des traitements et l’échelle spéciale des traitements du
+personnel de l’Etat (échelles de traitements) sont maintenues au niveau de
+l’indice de novembre 2010, soit 109,6 points (mai 2000 = 100 pts).
+Art. 2
+
+Echelle générale au 1er janvier 2014
+
 1 L’échelle générale déterminante pour la fixation du traitement de base du
-personnel de l’Etat au 1er janvier 2013 est consignée dans le tableau
+personnel de l’Etat au 1er janvier 2014 est consignée dans le tableau
 suivant :
+
 Echelle
 
 Minimum
@@ -288,7 +289,7 @@ Maximum
 
 122.72.31
 
-Personnel de l'Etat, échelles de traitement – O
+Personnel de l'Etat, échelles de traitements – O
 
 Echelle
 
@@ -453,14 +454,16 @@ Maximum
 215 732.40
 
 L’échelle correspond à l’indice des prix à la consommation de 109,6
-points (mai 2000 = 100 pts).
+points (mai 2000 = 100 pts). Les montants ne tiennent pas compte de la
+contribution de solidarité encore à prélever selon l’article 5 de la présente
+ordonnance.
 
 2
 
-Art. 4
-Echelle spéciale au 1er janvier 2013
+Art. 3
+Echelle spéciale au 1er janvier 2014
 1 L’échelle spéciale déterminante pour la fixation du traitement de base de
-certaines catégories de personnel de l’Etat au 1er janvier 2013 est consignée
+certaines catégories de personnel de l’Etat au 1er janvier 2014 est consignée
 dans le tableau suivant :
 Echelle
 
@@ -516,31 +519,73 @@ H04
 
 3
 
-Personnel de l'Etat, échelles de traitement – O
+Personnel de l'Etat, échelles de traitements – O
 
 122.72.31
 
 L’échelle correspond à l’indice des prix à la consommation de 109,6
-points (mai 2000 = 100 pts).
+points (mai 2000 = 100 pts). Les montants ne tiennent pas compte de la
+contribution de solidarité encore à prélever selon l’article 5 de la présente
+ordonnance.
 
 2
 
+Art. 4
+
+Octroi de l’augmentation annuelle pour 2014, 2015 et 2016
+
+1 Conformément à l’article 138a al. 3 LPers, le Conseil d’Etat a décidé de
+
+renoncer à l’octroi de l’augmentation annuelle pour 2014.
+2 Pour 2015 et 2016, l’augmentation annuelle est reportée au 1er juillet 2015
+et au 1er juillet 2016.
+3 A l’exception des apprenti-e-s et des stagiaires, l’ensemble du personnel
+de l’Etat est soumis à ces mesures.
+4 Le collaborateur ou la collaboratrice dont l’augmentation annuelle du
+traitement est fixée dans un barème spécial est également soumis-e à ces
+mesures.
 Art. 5
+Contribution de solidarité
+contribution de solidarité consiste en une réduction de 1,3 % des
+traitements en 2014 et de 1 % en 2015 et 2016 sur la part du traitement de
+base qui dépasse le montant de 39 000 francs pour une activité à plein
+temps.
+2 A l’exception des apprenti-e-s et des stagiaires, l’ensemble du personnel
+de l’Etat est soumis à la contribution de solidarité.
+1 La
+
+4
+
+Personnel de l'Etat, échelles de traitements – O
+
+122.72.31
+
+3 Selon l’article 28a de la loi du 15 juin 2004 relative au traitement et à la
+
+prévoyance professionnelle des conseillers d’Etat, des préfets et des juges
+cantonaux, les préfets ainsi que les membres du Conseil d’Etat et du
+Tribunal cantonal sont soumis à la contribution de solidarité.
+Art. 6
+Directives d’application
+Le Service du personnel et d’organisation (SPO) édicte des directives
+d’application relatives à l’augmentation annuelle et à la contribution de
+solidarité. Celles-là sont approuvées par le Conseil d’Etat.
+Art. 7
 Secteurs subventionnés
 Lorsque l’Etat subventionne les charges salariales de certains secteurs, les
 subventions y relatives sont adaptées dans la même proportion que les
 traitements du personnel de l’Etat.
-Art. 6
+Art. 8
 
 Abrogation
 
-L’ordonnance du 13 décembre 2011 concernant la fixation des échelles de
-traitement du personnel de l’Etat pour l’année 2012 (RSF 122.72.31) est
+L’ordonnance du 18 décembre 2012 concernant la fixation des échelles de
+traitement du personnel de l’Etat pour l’année 2013 (RSF 122.72.31) est
 abrogée.
-Art. 7
+Art. 9
 
 Entrée en vigueur
 
-La présente ordonnance entre en vigueur le 1er janvier 2013.
+La présente ordonnance entre en vigueur le 1er janvier 2014.
 
-4
+5
