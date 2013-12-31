@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "620.1"
 title: "Gesetz über die Walliser Kantonalbank"
 lang: "fr"
-version: "2001-09-01"
-source: "https://www.lexfind.ch/tolv/94467/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/94470/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18741"
 format: "pdf"
 ---
@@ -166,7 +166,7 @@ quatre ans et sont rééligibles. La durée totale de leur mandat ne peut excéd
 douze ans.
 2
 Les administrateurs sont tenus de se démettre de leur fonction au terme de la
-période administrative durant laquelle ils atteignent l'âge de 65 ans révolus.
+période administrative durant laquelle ils atteignent l'âge de 70 ans révolus.3
 Art. 15 2
 
 Direction générale
@@ -212,10 +212,12 @@ conseil d'administration, et dont la mission est celle prévue par la loi fédé
 sur les banques et les caisses d'épargne.
 
 Chapitre 4: Surveillance et représentation
-Art. 20 1 Commission fédérale des banques
-La banque est soumise à la surveillance intégrale de la Commission fédérale
-des banques au sens des dispositions de la loi fédérale sur les banques et les
-caisses d'épargne.
+Art. 20 1, 3
+
+FINMA
+
+La banque est soumise à la surveillance intégrale de la FINMA au sens des
+dispositions de la loi fédérale sur les banques et les caisses d'épargne.3
 Art. 21 1,2 Grand Conseil
 1
 
@@ -238,7 +240,7 @@ appréciation quant à la stratégie de l'Etat en tant qu'actionnaire et garant,
 le rapport spécifique du réviseur bancaire.
 4
 Il veille à l'exécution par la banque des décisions entrées en force de la
-Commission fédérale des banques.
+FINMA.3
 2
 
 Art. 22bis 2
@@ -371,26 +373,30 @@ Les secrétaires: Jean-Dominique Cipolla, Hermann Fux
 
 620.1
 -7Intitulé et modifications
+
+Publication
+
 L sur la Banque cantonale du 1er octobre
+RO/VS 1992, 35
 1991
 1
 modification du 20 mai 1996: n.t.: art. 20-22
+RO/VS 1997, 40
 2
 modification du 5 février 2001: a.: art. 13; n.
+RO/VS 2001, 55
 t.: art. 2, 4, 6, 10 à 12, 14 à 19, 21 à 24, 26
 a.: abrogé; n.: nouveau; n.t: nouvelle teneur
+3
+Modification du 14 juin 2013
+BO No 27/2013, BO
+No 49/2013
 
 Powered by TCPDF (www.tcpdf.org)
-
-Publication
-RO/VS 1992, 35
 
 Entrée en
 vigueur
 1.1.1993
-
-RO/VS 1997, 40
-RO/VS 2001, 55
-
 1.1.1997
 1.9.2001
+01.01.14
