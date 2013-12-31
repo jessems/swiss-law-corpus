@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/816"
 title: "Ordinanza del DATEC del 24 novembre 2006 sulla prova del metodo di produzione e dell'origine dell'elettricità (Ordinanza sulla garanzia di origine, OGO)"
 short: "OGO"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/816/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-816-20130101-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/816/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-816-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e dell’origine dell’elettricità
 730.010.1
 
 (Ordinanza sulla garanzia di origine, OGO)1
-del 24 novembre 2006 (Stato 1° gennaio 2013)
+del 24 novembre 2006 (Stato 1° gennaio 2014)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia
 e delle comunicazioni (DATEC),
@@ -146,7 +146,7 @@ Nuovo testo giusta il n. I dell’O del DATEC del 18 ott. 2012, in vigore dal
 1° gen. 2013 (RU 2012 5825).
 RS 730.0
 
-Prova del metodo di produzione e dell’origine dell’elettricità
+O sulla garanzia di origine
 
 Art. 3a11
 
@@ -180,14 +180,24 @@ c.
 
 da parte dell’auditor.
 
-2 Nei casi di cui alle lettere b e c la comunicazione deve avvenire tramite il portale
+2 Nei casi di cui al capoverso 1 lettere b e c, la comunicazione deve avvenire tramite
 
-delle garanzie di origine dell’organismo di rilascio.
+il portale delle garanzie di origine dell’organismo di rilascio.13
+2bis Nel
+
+caso di impianti con una potenza di allacciamento pari al massimo a
+30 kVA, è possibile rilevare, invece della produzione netta, solamente l’elettricità
+immessa fisicamente in rete (energia eccedentaria).14
 3 Nel caso di impianti che, per la produzione di elettricità, utilizzano diversi vettori
 
 energetici (impianti ibridi), devono essere comunicate anche le quote dei diversi
 vettori energetici.
 4 I dati di produzione devono essere comunicati all’organismo di rilascio al più tardi:
+
+11
+12
+13
+14
 
 a.
 
@@ -201,7 +211,21 @@ c.
 
 entro la fine di marzo dell’anno successivo, in caso di rilevamento annuale.
 
-Art. 4a13
+Introdotto dal n. I dell’O del DATEC del 18 ott. 2012, in vigore dal 1° gen. 2013
+(RU 2012 5825).
+Nuovo testo giusta il n. I dell’O del DATEC del 17 ago. 2011, in vigore dal
+1° ott. 2011 (RU 2011 4103).
+Nuovo testo giusta il n. I dell’O del DATEC del 23 ott. 2013, in vigore dal
+1° gen. 2014 (RU 2013 3657).
+Introdotto dal n. I dell’O del DATEC del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3657).
+
+3
+
+730.010.1
+Art. 4a15
+
+Energia
 
 Determinazione della quantità di elettricità prodotta nel caso
 dell’impiego di pompe
@@ -211,23 +235,6 @@ dell’impiego di pompe
 futura produzione di elettricità, la quantità di elettricità prodotta dev’essere calcolata
 come segue: la quantità di elettricità impiegata per azionare le pompe, moltiplicata
 per un rendimento dell’83 per cento, va dedotta dalla quantità di elettricità immessa.
-11
-12
-13
-
-Intrototto dal n. I dell’O del DATEC del 18 ott. 2012, in vigore dal 1° gen. 2013
-(RU 2012 5825).
-Nuovo testo giusta il n. I dell’O del DATEC del 17 ago. 2011, in vigore dal
-1° ott. 2011 (RU 2011 4103).
-Introdotto dal n. I dell’O del DATEC del 18 mar. 2008, in vigore dal 1° apr. 2008
-(RU 2008 1221).
-
-3
-
-730.010.1
-
-Energia
-
 2 Devono inoltre essere dedotti eventuali saldi negativi risalenti al periodo prece-
 
 dente.
@@ -251,7 +258,7 @@ rilascio delle garanzie di origine.
 2 Amministra una banca dati con tutti i dati necessari per il rilevamento e la gestione
 
 dei dati, nonché per la registrazione, il rilascio, la sorveglianza del trasferimento e
-l’annullamento delle garanzie di origine.14
+l’annullamento delle garanzie di origine.16
 3 Per ogni kWh, registra nella banca dati una garanzia di origine.
 4 Su richiesta, rilascia garanzie di origine come documento scritto o elettronico con
 
@@ -262,40 +269,40 @@ firma elettronica.
 garanzia di origine non siano rilasciate altre garanzie di origine.
 7 Preleva i costi per il rilevamento soltanto se questi superano i 10 franchi per anno e
 
-impianto.15
-8 …16
+impianto.17
+8 …18
 9 Svolge tutte queste attività a costi ragionevoli e in modo trasparente. L’UFE sorve-
 
 glia e controlla queste attività nonché i costi che esse generano. L’organismo di
-rilascio mette a disposizione dell’UFE tutta la documentazione e le informazioni
-necessarie a tale scopo.
-Art. 617
-
-Disposizioni transitorie
-
-1 Fintanto che non è disponibile, come organismo di rilascio, un organismo di valu-
-
-tazione della conformità accreditato ai sensi dell’articolo 21a capoverso 1 lettera a
-14
 15
 16
 17
+18
 
 4
 
+Introdotto dal n. I dell’O del DATEC del 18 mar. 2008, in vigore dal 1° apr. 2008
+(RU 2008 1221).
 Nuovo testo giusta il n. I dell’O del DATEC del 17 ago. 2011, in vigore dal
 1° ott. 2011 (RU 2011 4103).
 Nuovo testo giusta il n. I dell’O del DATEC del 17 ago. 2011, in vigore dal
 1° ott. 2011 (RU 2011 4103).
 Abrogato dal n. I dell’O del DATEC del 18 mar. 2008, con effetto dal 1° apr. 2008
 (RU 2008 1221).
-Nuovo testo giusta il n. I dell’O del DATEC del 18 ott. 2012, in vigore dal
-1° gen. 2013 (RU 2012 5825).
 
-Prova del metodo di produzione e dell’origine dell’elettricità
+O sulla garanzia di origine
 
 730.010.1
 
+rilascio mette a disposizione dell’UFE tutta la documentazione e le informazioni
+necessarie a tale scopo.
+Art. 619
+
+Disposizioni transitorie
+
+1 Fintanto che non è disponibile, come organismo di rilascio, un organismo di valu-
+
+tazione della conformità accreditato ai sensi dell’articolo 21a capoverso 1 lettera a
 OEn e finché la regolare esecuzione della presente ordinanza non può essere assicurata altrimenti, l’UFE conferisce a un altro organismo competente un’abilitazione
 limitata nel tempo al rilascio delle garanzie di origine.
 2 Nel caso di impianti con una potenza di allacciamento pari al massimo a 300 kVA,
@@ -310,6 +317,11 @@ Art. 7
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 20 dicembre 2006.
+
+19
+
+Nuovo testo giusta il n. I dell’O del DATEC del 18 ott. 2012, in vigore dal
+1° gen. 2013 (RU 2012 5825).
 
 5
 
