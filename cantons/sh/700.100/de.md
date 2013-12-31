@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "700.100"
 title: "Gesetz über die Raumplanung und das öffentliche Baurecht im Kanton Schaffhausen"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/74302/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/74305/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14709"
 format: "pdf"
 ---
@@ -1130,9 +1130,10 @@ Baugesetz
 
 Art. 46
 1 Begehren auf Unterteilung von Grundstücken und Grenzverle- 3. Parzellierung
-und Grenzgungen in Baugebieten sind vom kantonalen Meliorations- und
-verlegung
-Vermessungsamt von Amtes wegen dem zuständigen Gemeinderat bekanntzugeben. Dieser hat darüber zu entscheiden.
+und Grenzgungen in Baugebieten sind vom kantonalen Amt für Geoinformaverlegung
+20)
+tion
+von Amtes wegen dem zuständigen Gemeinderat bekanntzugeben. Dieser hat darüber zu entscheiden.
 2 Der Gemeinderat hat allfällige sich aus der Grundstücksteilung
 oder Grenzverlegung ergebende Nutzungsbeschränkungen auf
 Kosten der Grundeigentümerin oder des Grundeigentümers im
@@ -2009,6 +2010,8 @@ einzuhalten. Art. 16 Abs. 3 und Art. 31 des Baugesetzes vom
 Die Regelung gemäss Abs. 1 gilt für das betreffende Gewässer bis
 zur Festlegung des erforderlichen Gewässerraumes im Sinne der
 eidgenössischen Gewässerschutzgesetzgebung.
+20) Fassung gemäss RRB vom 3. Dezember 2013, in Kraft getreten am
+1. Januar 2014 (Amtsblatt 2013, S. 1801).
 
 40
 
