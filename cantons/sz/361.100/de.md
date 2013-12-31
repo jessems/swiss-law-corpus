@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "361.100"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/85404/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85407/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17365"
 format: "pdf-layout"
 ---
@@ -223,7 +223,7 @@ Die Mitteilung über die Prämienverbilligung ist mit einem Hinweis zu versehen,
 
 ###### § 23 1. Rechtspflege
 
-<sup>1</sup> Gegen Verfügungen nach diesem Gesetz kann gemäss der Verordnung über die Verwaltungsrechtspflege[^26] innert 30 Tagen beim Verwaltungsgericht Beschwerde erhoben werden.
+<sup>1</sup> Gegen Verfügungen nach diesem Gesetz kann gemäss Verwaltungsrechtspflegegesetz[^26] innert 30 Tagen beim Verwaltungsgericht Beschwerde erhoben werden.
 
 <sup>2</sup> Gegen Verfügungen über die Zuweisung oder Befreiung von der Krankenpflege-Grundversicherung muss bei der verfügenden Stelle zuerst Einsprache gemäss dem Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts[^27] erhoben werden.
 
@@ -241,11 +241,9 @@ Die Mitteilung über die Prämienverbilligung ist mit einem Hinweis zu versehen,
 
 <sup>2</sup> Vorbehalten bleiben die Straftatbestände des Schweizerischen Strafgesetzbuches,[^30] des Bundesgesetzes über die Krankenversicherung und der Steuergesetzgebung.
 
-###### § 26[^31] 2. Abänderung dieses Gesetzes
+###### § 26[^31]
 
-Der Kantonsrat ist ermächtigt, dieses Gesetz unter Vorbehalt des fakultativen Referendums den jeweiligen Änderungen des Bundesrechts, insbesondere der Bundesgesetze über die Krankenversicherung (KVG) vom 18. März 1994 sowie über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG) vom 6. Oktober 2006[^32] anzupassen.
-
-###### § 26a[^33] 3. Übergangsbestimmungen
+###### § 26a[^32] 3. Übergangsbestimmungen
 
 <sup>1</sup> Der Regierungsrat legt das Verfahren für die Anmeldung und den Bezug der individuellen Prämienverbilligungen für das Jahr 2013 fest.
 
@@ -253,19 +251,19 @@ Der Kantonsrat ist ermächtigt, dieses Gesetz unter Vorbehalt des fakultativen R
 
 <sup>3</sup> Auszahlungen des Pauschalbetrages für die obligatorische Krankenpflegeversicherung nach Art. 10 Abs. 3 Bst. d ELG an die Krankenversicherer werden erstmals per 1. Januar 2014 vorgenommen.
 
-###### § 27[^34] 4. Aufhebung bisherigen Rechts
+###### § 27[^33] 4. Aufhebung bisherigen Rechts
 
 Mit Inkrafttreten dieses Gesetzes wird das Gesetz über die Prämienverbilligung in der Krankenpflegeversicherung vom 6. September 1995 aufgehoben.
 
-###### § 28[^35] 5. Volksabstimmung, Inkrafttreten
+###### § 28[^34] 5. Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz wird der Volksabstimmung unterbreitet.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Es wird im Amtsblatt veröffentlich und in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Es tritt am 1. Januar 2008 in Kraft.[^36]
+<sup>3</sup> Es tritt am 1. Januar 2008 in Kraft.[^35] Der Regierungsrat wird mit dem Vollzug beauftragt.
 
-[^1]: GS 21-145 mit Änderung vom 18. November 2009 (JV, GS 22-82ad) und mit Änderungen vom 28. März 2012 (GS 23-30).
+[^1]: GS 21-145 mit Änderungen vom 18. November 2009 (JV, GS 22-82ad), vom 28. März 2012 (GS 23-30), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80ae) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: Erlasstitel in der Fassung vom 28. März 2012.
 [^3]: Angenommen in der Volksabstimmung vom 25. November 2007 mit 23 507 Ja gegen 3987 Nein (Abl 2007 2187); Änderungen vom 28. März 2012 in der Volksabstimmung vom 17. Juni 2012 mit 30 626 Ja gegen 9545 Nein (Abl 2012 1461).
 [^4]: SR 832.10.
@@ -295,9 +293,8 @@ Mit Inkrafttreten dieses Gesetzes wird das Gesetz über die Prämienverbilligung
 [^28]: Abs. 2 in der Fassung vom 18. November 2009.
 [^29]: Überschrift neu eingefügt am 28. März 2012.
 [^30]: SR 311.0.
-[^31]: Fassung vom 28. März 2012.
-[^32]: SR 831.30.
-[^33]: Neu eingefügt am 28. März 2012.
-[^34]: Überschrift in der Fassung vom 28. März 2012.
-[^35]: Überschrift in der Fassung vom 28. März 2012.
-[^36]: Änderungen vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508) und vom 28. März 2012 am 1. Januar 2013 (Abl 2012 936) in Kraft getreten.
+[^31]: Aufgehoben am 25. September 2013.
+[^32]: Neu eingefügt am 28. März 2012.
+[^33]: Überschrift in der Fassung vom 28. März 2012.
+[^34]: Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
+[^35]: Änderungen vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), vom 28. März 2012 am 1. Januar 2013 (Abl 2012 936), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
