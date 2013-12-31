@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.131"
 title: "Vollzugsverordnung zur Finanzverordnung"
 lang: "de"
-version: "2013-11-01"
-source: "https://www.lexfind.ch/tolv/133443/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/133445/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23786"
 format: "pdf"
 ---
@@ -745,9 +745,9 @@ Vollzugsverordnung zur Finanzverordnung
 181.131
 
 H. Prüfung
-§ 59. Der Kirchenrat bezeichnet die Revisionsstelle der Landes- Revisionsstelle
+§ 59.9 Die Kirchensynode bezeichnet die Revisionsstelle der Lan- Revisionsstelle
 (§ 66 Abs. 1
-kirche.
+deskirche.
 FiVO)
 
 6. Abschnitt: Finanzausgleich
@@ -1056,6 +1056,7 @@ ABl 2010, 2204 und 2226.
 7 Eingefügt durch B des Kirchenrates vom 9. November 2011 (OS 66, 965; ABl
 2011, 3423). In Kraft seit 1. Januar 2012.
 8 Fassung gemäss B des Kirchenrates vom 10. Juli 2013 (OS 68, 340; ABl 201307-26). In Kraft seit 1. November 2013.
+9 Fassung gemäss B des Kirchenrates vom 30. Januar 2013 (OS 68, 339; ABl 201302-15). In Kraft seit 1. Januar 2014.
 2
 
 1. 1. 14 - 83
