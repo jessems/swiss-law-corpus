@@ -1,47 +1,41 @@
 ---
 jurisdiction: "SZ"
 number: "172.113"
-title: "Verordnung über die steueramtliche Schätzung nichtlandwirtschaftlicher Grundstücke"
+title: "Gesetz über die steueramtliche Schätzung nichtlandwirtschaftlicher Grundstücke --> 172.230"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/81431/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/81436/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16520"
 format: "pdf"
 ---
 
 172.113
-Verordnung über die steueramtliche Schätzung nichtlandwirtschaftlicher Grund1
-stücke
+Gesetz über die steueramtliche Schätzung nichtlandwirtschaftlicher Grundstücke 1
 (Vom 24. November 2004)
 
 Der Kantonsrat des Kantons Schwyz,
-2
-
-gestützt auf §§ 22 Abs. 3 und 42 Abs. 3 des Steuergesetzes (StG)
+gestützt auf §§ 22 Abs. 3 und 42 Abs. 3 des Steuergesetzes (StG)2 vom
 9. Februar 2000,
-
-vom
 
 beschliesst:
 
 I. Allgemeine Bestimmungen
-§1
+§13
 
 1. Gegenstand und Geltungsbereich
 
 1
 
-Nach dieser Verordnung werden Eigenmietwert und Vermögenssteuerwert von
+Nach diesem Gesetz werden Eigenmietwert und Vermögenssteuerwert von
 nichtlandwirtschaftlichen Grundstücken ermittelt.
 2
 Als nichtlandwirtschaftlich gilt ein Grundstück, wenn es nicht in den Geltungsbereich des Bundesgesetzes vom 4. Oktober 1991 über das bäuerliche
-3
-Bodenrecht (BGBB) fällt. Vorbehalten bleibt § 42 Abs. 2 Satz 2 StG.
-§2
+Bodenrecht (BGBB)4 fällt. Vorbehalten bleibt § 42 Abs. 2 Satz 2 StG.
+§25
 
 2. Verhältnis zum Steuergesetz und dessen übrigen Ausführungsbestimmungen
 
-Soweit diese Verordnung keine Regelung enthält, gelten die allgemeinen Vorschriften des Steuergesetzes und dessen übrige Ausführungsbestimmungen.
+Soweit dieses Gesetz keine Regelung enthält, gelten die allgemeinen Vorschriften des Steuergesetzes und dessen übrige Ausführungsbestimmungen.
 §3
 
 3. Sprachliche Gleichstellung
@@ -62,8 +56,7 @@ II. Grundlagen
 Gegenstand der Schätzung bilden Grundstücke im Sinne von § 42 Abs. 1 StG im
 Eigentum von natürlichen Personen und von nicht steuerbefreiten juristischen
 Personen im Sinne von § 81 StG.
-
-SRSZ 1.2.2006
+SRSZ 1.2.2014
 
 1
 
@@ -76,6 +69,7 @@ SRSZ 1.2.2006
 
 Eine generelle Neuschätzung aller Schätzungsobjekte wird mit Wertbasis
 31. Dezember 2004 vorgenommen.
+2
 Die Neuschätzungen finden erstmals auf die Steuerperiode 2007 Anwendung
 und behalten bis zur nächsten generellen Neuschätzung Gültigkeit, sofern in der
 Zwischenzeit nicht eine individuelle Schätzung gemäss § 8 f. erfolgt.
@@ -83,7 +77,6 @@ Zwischenzeit nicht eine individuelle Schätzung gemäss § 8 f. erfolgt.
 Auf die Bewertung eines Grundstückes im Rahmen der generellen Neuschätzung wird verzichtet, wenn in der Zeit vom 31. Dezember 2004 bis
 31. Dezember 2007 eine individuelle Schätzung des ganzen Grundstückes
 erfolgt ist.
-2
 
 §7
 
@@ -118,10 +111,9 @@ b) Schätzungszeitpunkt
 
 Für die Ermittlung der Schätzungswerte sind die Verhältnisse bei Eintritt des
 Schätzungsgrundes massgebend.
+2
 Bei baulichen Veränderungen gilt die Schätzung ab dem Zeitpunkt, in welchem
 die Arbeiten soweit fortgeschritten sind, dass eine Nutzung möglich ist, bei Neubauten spätestens ab Bezugstermin.
-
-2
 
 §9
 
@@ -175,7 +167,8 @@ Im Einzelfall ermittelt sich der massgebende Marktmietwert auf Grund des
 Das örtliche Mietpreisniveau wird von der Steuerverwaltung festgelegt und
 jährlich aktualisiert.
 5
-Im Rechtsmittelverfahren kann der Steuerpflichtige eine nachvollziehbare Begründung über die Ermittlung des aktuellen örtlichen Mietpreisniveaus verlangen.
+Im Rechtsmittelverfahren kann der Steuerpflichtige eine nachvollziehbare
+Begründung über die Ermittlung des aktuellen örtlichen Mietpreisniveaus verlangen.
 
 IV. Vermögenssteuerwert
 § 13
@@ -186,10 +179,9 @@ IV. Vermögenssteuerwert
 
 Als Vermögenssteuerwert gilt der Verkehrswert.
 Die Berechnung des Vermögenssteuerwertes erfolgt im Rahmen der nachfolgenden Bestimmungen sowie auf Grund der Schätzungsanleitung.
-
 2
 
-SRSZ 1.2.2006
+SRSZ 1.2.2014
 
 3
 
@@ -202,6 +194,7 @@ SRSZ 1.2.2006
 
 Der Verkehrswert entspricht dem unter normalen Verhältnissen erzielbaren
 Kaufpreis. Er wird in der Regel aus Real- und Ertragswert ermittelt.
+2
 Das Verhältnis von Real- und Ertragswert bestimmt sich durch den Gewichtungskoeffizienten. Der Realwert wird mit dem Koeffizient Eins gewichtet. Der
 Gewichtungsspielraum für den Ertragswert liegt zwischen 0.0 und 5.0 und richtet sich nach Art, Nutzung und Marktgängigkeit des Objektes. In der Regel ist
 der Gewichtungskoeffizient des Ertragswertes bei Einfamilienhäusern und Stockwerkeigentum tief, bei Mehrfamilien- und Geschäftshäusern hoch anzusetzen.
@@ -210,8 +203,6 @@ Der Ertragswert für unüberbaute Grundstücke wird mit dem Koeffizient 0.0,
 der Ertragswert für Einfamilienhäuser und Stockwerkeigentumseinheiten mit
 dem Koeffizient von mindestens 0.3 und der Ertragswert für Mehrfamilien- und
 Geschäftshäuser mit dem Koeffizient von mindestens 3.0 gewichtet.
-2
-
 § 15
 
 3. Realwert
@@ -219,12 +210,11 @@ Geschäftshäuser mit dem Koeffizient von mindestens 3.0 gewichtet.
 1
 
 Der Realwert setzt sich zusammen aus dem Zeitwert der Bauten, den Umgebungs- und Baunebenkosten und dem Landwert.
+2
 Der Zeitwert eines Gebäudes entspricht dem um die Wertminderung (technische und wirtschaftliche Alterung) reduzierten Neuwert.
 3
 Als Landwert gilt bei allen Grundstücken der Verkehrswert von unüberbautem
 Boden.
-2
-
 § 16
 
 4. Ertragswert
@@ -233,6 +223,7 @@ Boden.
 
 Der Ertragswert entspricht dem kapitalisierten jährlich erzielbaren Mietzins
 ohne Nebenkosten.
+2
 Für generelle Neuschätzungen mit Wertbasis 31. Dezember 2004 setzt sich
 der Kapitalisierungszinssatz zusammen aus dem gewichteten durchschnittlichen
 Zinssatz der Jahre 1999 bis 2004 für variable erste Hypotheken der Schwyzer
@@ -247,8 +238,6 @@ für Mehrfamilienhäuser mindestens 6.0 Prozent und für Geschäftshäuser, Gewe
 5
 Bewirtschaftungskosten sind insbesondere Betriebskosten, Unterhaltskosten,
 Verwaltungskosten, Risiko für Mietzinsausfälle und Rückstellungen.
-2
-
 V. Organisation und Verfahren
 § 17
 1
@@ -256,7 +245,6 @@ V. Organisation und Verfahren
 1. Augenschein
 
 Schätzungen werden auf Grund eines Augenscheins durch die kantonale Steuerverwaltung vorgenommen. Der Eigentümer wird in der Regel über den Zeitpunkt des Augenscheins mindestens zehn Tage im Voraus informiert.
-
 4
 
 172.113
@@ -293,24 +281,21 @@ VI. Schlussbestimmungen
 1. Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieser Verordnung werden alle ihr widersprechenden Vorschriften aufgehoben, insbesondere die Verordnung über die steueramtliche
-4
-Schätzung von Grundstücken vom 17. April 1984.
+Schätzung von Grundstücken vom 17. April 1984.6
 
-§ 22
+§ 22 7
 
-2. Inkrafttreten und Veröffentlichung
+2. Referendum, Publikation, Inkrafttreten
 
 1
 
-Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der
-Kantonsverfassung unterstellt.
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 2
-Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-5
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
-
-SRSZ 1.2.2006
+Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
+des Inkrafttretens.8
+SRSZ 1.2.2014
 
 5
 
@@ -384,14 +369,24 @@ Wollerau
 
 1
 
-GS 21-4.
-SRSZ 172.200.
-SR 211.412.11.
-4
-GS 17-493.
-5
-1. Januar 2005 (Abl 2005 1410).
+Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
+21-4 mit Änderungen, vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung,
+GS 23-80g) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 2397).
 2
+SRSZ 172.200.
 3
+Abs. 1 in der Fassung vom 25. September 2013.
+4
+SR 211.412.11.
+5
+Fassung vom 25. September 2013.
+6
+GS 17-493.
+7
+Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
+8
+1. Januar 2005 (Abl 2005 1410); Änderungen vom 25. September 2013 am 1. Januar 2014
+(Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft
+getreten.
 
 6
