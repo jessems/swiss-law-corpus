@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "451.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/451.1/versions/1061/show_as_json"
+version: "2014-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/451.1/versions/1566/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14416"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Polizeigesetz
 
 (PG)
 
-vom 10.04.1980 (Stand 24.04.2012)
+vom 10.04.1980 (Stand 01.01.2014)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -459,21 +459,25 @@ als Gesetz:[^3]
 
 ###### Art. 50<sup>bis</sup>\* Überwachung des Fernmeldeverkehrs
 
-<sup>1</sup> Der Kommandant der Kantonspolizei kann im Rahmen von Art. 3a des Bundesgesetzes betreffend die Überwachung des Post- und Fernmeldeverkehrs vom 6. Oktober 2000[^18] eine Überwachung des Fernmeldeverkehrs anordnen, um eine vermisste Person zu finden.[^19]
+<sup>1</sup> Der Kommandant der Kantonspolizei kann im Rahmen von Art. 3 des Bundesgesetzes betreffend die Überwachung des Post- und Fernmeldeverkehrs vom 6. Oktober 2000[^18] eine Überwachung des Fernmeldeverkehrs anordnen, um eine vermisste Person zu finden.[^19]\*
 
 <sup>2</sup> Für Personen, die ab der Stadt St.Gallen vermisst werden, steht diese Befugnis dem Kommandanten der Stadtpolizei St.Gallen zu.
+
+<sup>3</sup> Die Anordnung bedarf der Genehmigung durch das Zwangsmassnahmengericht.[^20]\*
+
+<sup>4</sup> Gegen die Überwachung kann Beschwerde bei der Anklagekammer erhoben werden.[^21]\*
 
 ###### Art. 50<sup>ter</sup>\* …
 
 ###### Art. 51 Privatdetektive
 
-<sup>1</sup> Wer sich gewerbsmässig als Privatdetektiv betätigt, bedarf einer Bewilligung des zuständigen Departementes.[^20]
+<sup>1</sup> Wer sich gewerbsmässig als Privatdetektiv betätigt, bedarf einer Bewilligung des zuständigen Departementes.[^22]
 
 <sup>2</sup> Die Bewilligung wird natürlichen Personen erteilt, die handlungsfähig sind und nach Vorleben und Ausbildung für eine einwandfreie Berufsausübung hinreichend Gewähr bieten.
 
 <sup>3</sup> Die Bewilligung wird entzogen, wenn die Voraussetzungen zur Erteilung nicht mehr bestehen.
 
-<sup>4</sup> Die Regierung regelt die Einzelheiten durch Verordnung.[^21]\*
+<sup>4</sup> Die Regierung regelt die Einzelheiten durch Verordnung.[^23]\*
 
 ###### Art. 51<sup>bis</sup>\* Bewachungsunternehmen
 
@@ -490,12 +494,12 @@ als Gesetz:[^3]
 
 ###### Art. 51<sup>quater</sup>\* Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen
 
-<sup>1</sup> Zuständige Behörden nach Art. 13 Abs. 1 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007[^22] sind:
+<sup>1</sup> Zuständige Behörden nach Art. 13 Abs. 1 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007[^24] sind:
 
 - a) für das Gebiet der Stadt St.Gallen die von der politischen Gemeinde St.Gallen bezeichnete Stelle;
 - b) für das übrige Kantonsgebiet das Polizeikommando der Kantonspolizei.
 
-<sup>2</sup> Über die Rechtmässigkeit des Polizeigewahrsams nach Art. 8 Abs. 5 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007[^23] entscheidet die Anklagekammer.
+<sup>2</sup> Über die Rechtmässigkeit des Polizeigewahrsams nach Art. 8 Abs. 5 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007[^25] entscheidet die Anklagekammer.
 
 ###### Art. 52 Kostenersatz
 
@@ -514,24 +518,82 @@ als Gesetz:[^3]
 
 <sup>2</sup> Hotelmeldeschein und Listen von Gästegruppen sind während fünf Jahren aufzubewahren und der Polizei auf Verlangen herauszugeben.
 
-# (V.) Schlussbestimmungen
+# (4<sup>bis</sup>.) IVbis. Observation, verdeckte Fahndung und verdeckte Ermittlung\*
 
-###### Art. 53 [^24]
+###### Art. 52<sup>ter</sup>\* Observation
 
-###### Art. 54 [^25]
+<sup>1</sup> Die Kantonspolizei kann Personen und Sachen an allgemein zugänglichen Orten verdeckt beobachten und dabei Bild- und Tonaufzeichnungen machen, wenn:
 
-###### Art. 55 [^26]
+- a) Anzeichen bestehen, dass es zu einem Verbrechen oder Vergehen.[^26] kommen könnte und
+- b) andere Massnahmen zur Informationsbeschaffung aussichtslos wären oder unverhältnismässig erschwert würden.
 
-###### Art. 56 [^27]
+<sup>2</sup> Hat eine Observation einen Monat gedauert, bedarf ihre Fortsetzung der Genehmigung durch den Kommandanten der Kantonspolizei.
 
-###### Art. 57 [^28]
+<sup>3</sup> Art. 283 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^27] über die Mitteilung an die von einer Observation betroffenen Personen wird sachgemäss angewendet.
+
+###### Art. 52<sup>quater</sup>\* Verdeckte Fahndung a) Begriff
+
+<sup>1</sup> Verdeckte Fahndung nach diesem Gesetz hat zum Zweck, mit Angehörigen der Kantonspolizei und der Stadtpolizei St.Gallen, deren wahre Identität und Funktion nicht erkennbar ist, im Rahmen kurzer Einsätze ohne Verwendung einer Legende nach Art. 52septies dieses Gesetzes die Vorbereitung von Verbrechen und Vergehen.[^28] zu erkennen oder solche Straftaten zu verhindern.
+
+###### Art. 52<sup>quinquies</sup>\* b) Voraussetzungen
+
+<sup>1</sup> Die Kantonspolizei kann eine verdeckte Fahndung anordnen, wenn:
+
+- a) hinreichende Anzeichen bestehen, dass es zu einem Verbrechen oder Vergehen.[^29] kommen könnte und
+- b andere Massnahmen zur Informationsbeschaffung aussichtslos wären oder unverhältnismässig erschwert würden.
+
+<sup>2</sup> Hat eine verdeckte Fahndung einen Monat gedauert, bedarf ihre Fortsetzung der Genehmigung durch den Kommandanten der Kantonspolizei.
+
+###### Art. 52<sup>sexies</sup>\* c) Durchführung
+
+<sup>1</sup> Es werden sachgemäss die folgenden Bestimmungender Schweizerischen Strafprozessordung vom 5. Oktober 2007[^30] angewendet:
+
+- a) für die Anforderungen an die eingesetzten Polizeibeamten Art. 287;
+- b) für die Aufgaben der verdeckten Fahnder und Führungspersonen Art.291 bis 294;
+- c) für Beendigung und Mitteilung des Einsatzes Art. 298 d.
+
+###### Art. 52<sup>septies</sup>\* Verdeckte Ermittlung a) Begriff
+
+<sup>1</sup> Verdeckte Ermittlung nach diesem Gesetz liegt vor, wenn Angehörige der Polizei oder Personen, die vorübergehend für polizeiliche Aufgaben angestellt sind, unter Verwendung einer durch Urkunden abgesicherten falschen Identität (Legende) durch täuschendes Verhalten zu Personen Kontakte knüpfen mit dem Ziel, ein Vertrauensverhältnis aufzubauen und in ein kriminelles Umfeld einzudringen, um die Vorbereitung von besonders schweren Straftaten zu erkennen oder besonders schwere Straftaten zu verhindern.
+
+###### Art. 52<sup>octies</sup>\* b) Voraussetzungen und Genehmigung
+
+<sup>1</sup> Die Kantonspolizei kann eine verdeckte Ermittlunganordnen, wenn:
+
+- a) hinreichende Anzeichen bestehen, dass es zu einer in Art. 286 Abs. 2 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^31] genannten Straftat kommen könnte;
+- b) die Schwere der Straftat die verdeckte Ermittlung rechtfertigt und
+- c) andere Massnahmen zur Informationsbeschaffung aussichtslos wären oder unverhältnismässig erschwert würden.
+
+<sup>2</sup> Der Einsatz einer verdeckten Ermittlerin oder eines verdeckten Ermittlers bedarf der vorgängigen Genehmigung durch das Zwangsmassnahmengericht.
+
+###### Art. 52<sup>novies</sup>\* Durchführung
+
+<sup>1</sup> Es werden sachgemäss die folgenden Bestimmungen der Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^32] angewendet:
+
+- a) für die Anforderungen an die eingesetzten Personen Art. 287;
+- b) für Legende und Zusicherung der Anonymität Art. 288 und 151;
+- c) für Stellung, Aufgaben und Pflichten der verdeckten Ermittler und Führungspersonen Art. 290 bis 294;
+- d) für Zufallsfunde Art. 296;
+- e) für Beendigung und Mitteilung des Einsatzes Art. 297 und 298.
+
+# (V.) V. Schlussbestimmungen
+
+###### Art. 53 [^33]
+
+###### Art. 54 [^34]
+
+###### Art. 55 [^35]
+
+###### Art. 56 [^36]
+
+###### Art. 57 [^37]
 
 ###### Art. 58 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Es werden aufgehoben:
 
-- a) das Gesetz über die Kantonspolizei vom 9. August 1954;[^29]
-- b) Art. 52, 53, 55 bis 57, 133 und 163 des Organisationsgesetzes vom 29. Dezember 1947;[^30]
+- a) das Gesetz über die Kantonspolizei vom 9. August 1954;[^38]
+- b)\* Art. 52, 53, 55 bis 57, 133 und 163 des Organisationsgesetzes vom 29. Dezember 1947;[^39]
 
 ###### Art. 59 Übergangsbestimmung
 
@@ -597,12 +659,24 @@ nGS 37–61
 | Art. 43<sup>quinquies</sup> | eingefügt | 37–43 | 04.04.2002 | *keine Angabe* |
 | Art. 48 | geändert | 47–149 | 24.04.2012 | 01.01.2013 |
 | Art. 50<sup>bis</sup> | geändert | 44–16 | 18.09.2008 | *keine Angabe* |
+| Art. 50<sup>bis</sup>, Abs. 1 | geändert | 2014-016 | 19.11.2013 | 01.01.2014 |
+| Art. 50<sup>bis</sup>, Abs. 3 | eingefügt | 2014-016 | 19.11.2013 | 01.01.2014 |
+| Art. 50<sup>bis</sup>, Abs. 4 | eingefügt | 2014-016 | 19.11.2013 | 01.01.2014 |
 | Art. 50<sup>ter</sup> | aufgehoben | 44–46 | 18.09.2008 | *keine Angabe* |
 | Art. 51, Abs. 4 | geändert | 33–106 | 18.09.1998 | *keine Angabe* |
 | Art. 51<sup>bis</sup> | eingefügt | 39–118 | 03.08.2004 | *keine Angabe* |
 | Art. 51<sup>quater</sup> | eingefügt | 47–96 | 07.08.2012 | *keine Angabe* |
 | Art. 52, Abs. 2 | geändert | 33–106 | 18.06.1998 | *keine Angabe* |
 | Art. 52<sup>bis</sup> | geändert | 43–65 | 22.01.2008 | *keine Angabe* |
+| Gliederungstitel 4<sup>bis</sup>. | eingefügt | 2014-016 | 19.11.2013 | 01.01.2014 |
+| Art. 52<sup>ter</sup> | eingefügt | 2014-016 | 19.11.2013 | 01.01.2014 |
+| Art. 52<sup>quater</sup> | eingefügt | 2014-016 | 19.11.2013 | 01.01.2014 |
+| Art. 52<sup>quinquies</sup> | eingefügt | 2014-016 | 19.11.2013 | 01.01.2014 |
+| Art. 52<sup>sexies</sup> | eingefügt | 2014-016 | 19.11.2013 | 01.01.2014 |
+| Art. 52<sup>septies</sup> | eingefügt | 2014-016 | 19.11.2013 | 01.01.2014 |
+| Art. 52<sup>octies</sup> | eingefügt | 2014-016 | 19.11.2013 | 01.01.2014 |
+| Art. 52<sup>novies</sup> | eingefügt | 2014-016 | 19.11.2013 | 01.01.2014 |
+| Art. 58, Abs. 1, b) | geändert | 2014-016 | 19.11.2013 | 01.01.2014 |
 | Art. 60, Abs. 1 | geändert | 33–106 | 18.06.1998 | *keine Angabe* |
 
 # \* Änderungstabelle - Nach Erlassdatum
@@ -666,6 +740,18 @@ nGS 37–61
 | 24.04.2012 | 01.01.2013 | Art. 43<sup>bis</sup> | geändert | 47–149 |
 | 24.04.2012 | 01.01.2013 | Art. 48 | geändert | 47–149 |
 | 07.08.2012 | *keine Angabe* | Art. 51<sup>quater</sup> | eingefügt | 47–96 |
+| 19.11.2013 | 01.01.2014 | Art. 50<sup>bis</sup>, Abs. 1 | geändert | 2014-016 |
+| 19.11.2013 | 01.01.2014 | Art. 50<sup>bis</sup>, Abs. 3 | eingefügt | 2014-016 |
+| 19.11.2013 | 01.01.2014 | Art. 50<sup>bis</sup>, Abs. 4 | eingefügt | 2014-016 |
+| 19.11.2013 | 01.01.2014 | Gliederungstitel 4<sup>bis</sup>. | eingefügt | 2014-016 |
+| 19.11.2013 | 01.01.2014 | Art. 52<sup>ter</sup> | eingefügt | 2014-016 |
+| 19.11.2013 | 01.01.2014 | Art. 52<sup>quater</sup> | eingefügt | 2014-016 |
+| 19.11.2013 | 01.01.2014 | Art. 52<sup>quinquies</sup> | eingefügt | 2014-016 |
+| 19.11.2013 | 01.01.2014 | Art. 52<sup>sexies</sup> | eingefügt | 2014-016 |
+| 19.11.2013 | 01.01.2014 | Art. 52<sup>septies</sup> | eingefügt | 2014-016 |
+| 19.11.2013 | 01.01.2014 | Art. 52<sup>octies</sup> | eingefügt | 2014-016 |
+| 19.11.2013 | 01.01.2014 | Art. 52<sup>novies</sup> | eingefügt | 2014-016 |
+| 19.11.2013 | 01.01.2014 | Art. 58, Abs. 1, b) | geändert | 2014-016 |
 
 [^1]: ABl 1979, 855.
 [^2]: Aufgehoben, nGS 25–61 (sGS 111.1).
@@ -686,14 +772,23 @@ nGS 37–61
 [^17]: sGS 161.1.
 [^18]: SR 780.1.
 [^19]: Art. 12 Bst. f dieses Erlasses.
-[^20]: Sicherheits- und Justizdepartement; Art. 26 Bst. d GeschR, sGS 141.3.
-[^21]: Privatdetektivverordnung, sGS 451.13.
-[^22]: sGS 451.51.
-[^23]: sGS 451.51.
-[^24]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^25]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^26]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^27]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^28]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^29]: nGS 12–39 (sGS 451.1).
-[^30]: nGS 16–52 (sGS 151.1).
+[^20]: Art. 3 Abs. 3 und 4 BÜPF, SR 780.1.
+[^21]: Art. 3 Abs. 3 und 4 BÜPF, SR 780.1.
+[^22]: Sicherheits- und Justizdepartement; Art. 26 Bst. d GeschR, sGS 141.3.
+[^23]: Privatdetektivverordnung, sGS 451.13.
+[^24]: sGS 451.51.
+[^25]: sGS 451.51.
+[^26]: Art. 10 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, (SR 311.0;abgekürzt StGB).
+[^27]: SR 312.0.
+[^28]: Art. 10 StGB, SR 311.0.
+[^29]: Art. 10 StGB, SR 311.0.
+[^30]: SR 312.0.
+[^31]: SR 312.0.
+[^32]: SR 312.0.
+[^33]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^34]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^35]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^36]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^37]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^38]: nGS 12–39 (sGS 451.1).
+[^39]: nGS 16–52 (sGS 151.1).
