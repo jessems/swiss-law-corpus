@@ -1,19 +1,21 @@
 ---
 jurisdiction: "SG"
 number: "311.12"
-title: "Verordnung über den Schutz vor dem Passivrauchen"
+title: "Verordnung über den Schutz vor Passivrauchen"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/311.12/versions/1221/show_as_json"
+version: "2014-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/311.12/versions/1349/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16939"
 format: "lexwork"
 ---
 
 311.12
 
-Verordnung<br>über den Schutz vor dem Passivrauchen
+Verordnung<br>über den Schutz vor Passivrauchen
 
-vom 16.02.2010 (Stand 01.07.2010)
+(VSP)
+
+vom 16.02.2010 (Stand 01.01.2014)
 
 Die Regierung des Kantons St.Gallen
 
@@ -44,23 +46,23 @@ als Verordnung:[^3]
 
 ###### Art. 3 Bauliche Anforderungen[^7]
 
-<sup>1</sup> Wer ein Rauchzimmer betreibt:[^8]
+<sup>1</sup> Wer ein Rauchzimmer betreibt:
 
 - a) sorgt dafür, dass der Rauch nicht in andere Räume gelangt;
 - b) stellt sicher, dass das Rauchzimmer:
-  -  durch feste Bestandteile von anderen Räumen dicht abgetrennt ist;[^9]
-  -  nicht als Durchgang zu anderen Räumen benutzt werden kann;[^10]
-  -  über eine selbsttätig schliessende Türe verfügt.[^11] Die Türe darf ausschliesslich zum Betreten oder Verlassen des Rauchzimmers kurzzeitig geöffnet werden;
-  -  deutlich und an gut sichtbarer Stelle bei jedem Eingang als solches gekennzeichnet ist;[^12]
-  -  keinem anderen Zweck dient.[^13]
+  -  durch feste Bestandteile von anderen Räumen dicht abgetrennt ist;[^8]
+  -  nicht als Durchgang zu anderen Räumen benutzt werden kann;[^9]
+  -  über eine selbsttätig schliessende Türe verfügt.[^10] Die Türe darf ausschliesslich zum Betreten oder Verlassen des Rauchzimmers kurzzeitig geöffnet werden;
+  -  deutlich und an gut sichtbarer Stelle bei jedem Eingang als solches gekennzeichnet ist;[^11] Die Kennzeichnung enthält den Hinweis, dass der Zutritt für Personen unter 16 Jahren verboten ist.[^12]
+  -  …
 
-<sup>2</sup> Die Fläche des Rauchzimmers eines gastgewerblichen Betriebs darf höchstens einen Drittel der Gesamtfläche der Ausschankräume betragen[^14]. Massgebend ist der dem Baugesuch zugrunde liegende Grundrissplan.
+<sup>2</sup> Die Fläche des Rauchzimmers eines gastgewerblichen Betriebs darf höchstens einen Drittel der Gesamtfläche der Ausschankräume betragen[^13]. Massgebend ist der dem Baugesuch zugrunde liegende Grundrissplan.
 
-<sup>3</sup> Bau- und Feuerschutzgesetzgebung[^15] bleiben vorbehalten.
+<sup>3</sup> Bau- und Feuerschutzgesetzgebung[^14] bleiben vorbehalten.
 
 ###### Art. 4 Lüftungstechnische Anforderungen
 
-<sup>1</sup> Das Rauchzimmer muss mit einer ausreichenden Belüftung ausgestattet sein.[^16]
+<sup>1</sup> Das Rauchzimmer muss mit einer ausreichenden Belüftung ausgestattet sein.[^15]
 
 <sup>2</sup> Wer ein Rauchzimmer betreibt, stellt mit der Lüftungsanlage sicher, dass:
 
@@ -69,22 +71,24 @@ als Verordnung:[^3]
 
 <sup>3</sup> Die Lüftungsanlage des Rauchzimmers kann an das bestehende Lüftungssystem angeschlossen werden, wenn gewährleistet ist, dass kein Rauch in andere Räume gelangt.
 
-<sup>4</sup> Energie-, Lärmschutz- und Luftreinhaltegesetzgebung[^17] bleiben vorbehalten.
+<sup>4</sup> Energie-, Lärmschutz- und Luftreinhaltegesetzgebung[^16] bleiben vorbehalten.
 
 ###### Art. 5 Betriebliche Anforderungen a) im Allgemeinen
 
 <sup>1</sup> Wer ein Rauchzimmer betreibt, stellt sicher, dass:
 
-- a) die Gäste nicht bedient werden;[^18]
-- b) keine Leistungen angeboten werden, die im übrigen Betrieb nicht oder zu höheren Preisen erhältlich sind;[^19]
-- c) die Öffnungszeiten nicht länger sind als im übrigen Betrieb.[^20]
+- a)\* …
+- b) keine Leistungen angeboten werden, die im übrigen Betrieb nicht oder zu höheren Preisen erhältlich sind;[^17]
+- c) die Öffnungszeiten nicht länger sind als im übrigen Betrieb;[^18]
+- d)\* sich keine Ausschankeinrichtung wie Buffet oder Bartheke im Rauchzimmer befindet;[^19]
+- e)\* sich keine Person unter 16 Jahren im Rauchzimmer aufhält.[^20]
 
-###### Art. 6 b) Reinigungs- und Unterhaltsarbeiten
+###### Art. 6 b) Arbeitsleistung in Rauchzimmern\*
 
-<sup>1</sup> Reinigungs- und Unterhaltsarbeiten während der Öffnungszeit des Rauchzimmers dürfen ausgeführt werden, wenn:
+<sup>1</sup> Arbeitnehmerinnen und Arbeitnehmer dürfen Arbeiten in einem Rauchzimmer nur verrichten, wenn sie schriftlich zugestimmt haben.[^21]\*
 
-- a) sie für die Sauberkeit des Rauchzimmers und das einwandfreie Funktionieren der Installationen unerlässlich sowie von kurzer Dauer sind;
-- b) die Arbeitnehmerin oder der Arbeitnehmer schriftlich der Arbeitsleistung zugestimmt hat.[^21]
+- a)\* …
+- b)\* …
 
 <sup>2</sup> Die Sonderschutzvorschriften für schwangere Frauen und stillende Mütter sowie für Jugendliche unter 18 Jahren nach dem Arbeitsgesetz vom 13. März 1964[^22] und dessen Ausführungsbestimmungen bleiben vorbehalten.
 
@@ -119,6 +123,8 @@ als Verordnung:[^3]
 
 # (4.) IV. Schlussbestimmungen
 
+###### Art. 12 [^24]
+
 ###### Art. 13 Übergangsbestimmungen a) bauliche und betriebliche Anforderungen an bestehende Rauchzimmer
 
 <sup>1</sup> Vor Vollzugsbeginn dieses Erlasses bestehende Rauchzimmer dürfen ab Vollzugsbeginn dieses Erlasses nur noch betrieben werden, wenn die baulichen und betrieblichen Anforderungen nach Art. 3, 5 und 6 dieses Erlasses eingehalten sind.
@@ -144,33 +150,52 @@ nGS 45–45
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 45–45 | 16.02.2010 | 01.07.2010 |
+| Art. 3, Abs. 1, b), 4. | geändert | 2014-012 | 19.11.2013 | 01.01.2014 |
+| Art. 3, Abs. 1, b), 5. | aufgehoben | 2014-012 | 19.11.2013 | 01.01.2014 |
+| Art. 5, Abs. 1, a) | aufgehoben | 2014-012 | 19.11.2013 | 01.01.2014 |
+| Art. 5, Abs. 1, d) | eingefügt | 2014-012 | 19.11.2013 | 01.01.2014 |
+| Art. 5, Abs. 1, e) | eingefügt | 2014-012 | 19.11.2013 | 01.01.2014 |
+| Art. 6 | Artikeltitel geändert | 2014-012 | 19.11.2013 | 01.01.2014 |
+| Art. 6, Abs. 1 | geändert | 2014-012 | 19.11.2013 | 01.01.2014 |
+| Art. 6, Abs. 1, a) | aufgehoben | 2014-012 | 19.11.2013 | 01.01.2014 |
+| Art. 6, Abs. 1, b) | aufgehoben | 2014-012 | 19.11.2013 | 01.01.2014 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 16.02.2010 | 01.07.2010 | Erlass | Grunderlass | 45–45 |
+| 19.11.2013 | 01.01.2014 | Art. 3, Abs. 1, b), 4. | geändert | 2014-012 |
+| 19.11.2013 | 01.01.2014 | Art. 3, Abs. 1, b), 5. | aufgehoben | 2014-012 |
+| 19.11.2013 | 01.01.2014 | Art. 5, Abs. 1, a) | aufgehoben | 2014-012 |
+| 19.11.2013 | 01.01.2014 | Art. 5, Abs. 1, d) | eingefügt | 2014-012 |
+| 19.11.2013 | 01.01.2014 | Art. 5, Abs. 1, e) | eingefügt | 2014-012 |
+| 19.11.2013 | 01.01.2014 | Art. 6 | Artikeltitel geändert | 2014-012 |
+| 19.11.2013 | 01.01.2014 | Art. 6, Abs. 1 | geändert | 2014-012 |
+| 19.11.2013 | 01.01.2014 | Art. 6, Abs. 1, a) | aufgehoben | 2014-012 |
+| 19.11.2013 | 01.01.2014 | Art. 6, Abs. 1, b) | aufgehoben | 2014-012 |
 
 [^1]: sGS 311.1.
-[^2]: Bundesgesetz zum Schutz vor Passivrauchen (PRSG) [SR 818.31, AS 2009, 6285]; eidg Verordnung zum Schutz vor Passivrauchen (PRSV) [SR 831.311, AS 2009, 6289].
-[^3]: Im Amtsblatt veröffentlicht am 1. März 2010, ABl 2010, 635; in Vollzug ab 1. Juli 2010.
-[^4]: Art. 1 Abs. 1 und 2 PRSG, SR 818.31; Art. 2 Abs. 1 PRSV, SR 818.311; Art. 52<sup>quater</sup> Abs. 1 und 2 GesG, sGS 311.1.
-[^5]: Art. 1 Abs. 1 PRSG, SR 818.31; Art. 2 Abs. 2 PRSV, [SR 818.311.
+[^2]: Bundesgesetz zum Schutz vor Passivrauchen (PaRG) [SR 818.31, AS 2009, 6285]; eidg Verordnung zum Schutz vor Passivrauchen (PaRV) [SR 831.311, AS 2009, 6289].
+[^3]: Abgekürzt VSP. Im Amtsblatt veröffentlicht am 1. März 2010, ABl 2010, 635; in Vollzug ab 1. Juli 2010.
+[^4]: Art. 1 Abs. 1 und 2 PaRG, SR 818.31; Art. 2 Abs. 1 PaRV, SR 818.311; Art. 52<sup>quater</sup> Abs. 1 und 2 GesG, sGS 311.1.
+[^5]: Art. 1 Abs. 1 PaRG, SR 818.31; Art. 2 Abs. 2 PaRV, SR 818.311.
 [^6]: Art. 52<sup>quater</sup> GesG, sGS 311.1.
-[^7]: Art. 4 Abs. 1, 2 und 4 Bst. a PRSV, SR 818.311; Art. 52<sup>quater</sup> Abs. 3 GesG, sGS 311.1.
-[^8]: Art. 4 Abs. 1 Bst. a und Abs. 2 PRSV, SR 818.311; Art. 52<sup>quater</sup> Abs. 3 GesG, sGS 311.1.
-[^9]: Art. 4 Abs. 1 Bst. a PRSV, SR 818.311.
-[^10]: Art. 4 Abs. 1 Bst. a PRSV, SR 818.311.
-[^11]: Art. 4 Abs. 1 Bst. a PRSV, SR 818.311.
-[^12]: Art. 4 Abs. 2 PRSV, SR 818.311.
-[^13]: Art. 52<sup>quater</sup> Abs. 3 GesG, sGS 311.1.
-[^14]: Art. 4 Abs. 4 Bst. a PRSV, SR 818.311.
-[^15]: Art. 52<sup>quater</sup> Abs. 3 GesG (sGS 311.1).
-[^16]: Art. 4 Abs. 1 Bst. b PRSV, SR 818.311.
-[^17]: Insbesondere: Energiegesetz (sGS 741.1) und Energieverordnung (sGS 741.11) sowie eidg Lärmschutz-Verordnung (SR 814.41) und eidg Luftreinhalte-Verordnung (SR 814.318.142.1).
-[^18]: Art. 52<sup>quater</sup> Abs. 3 GesG, sGS 311.1.
-[^19]: Art. 4 Abs. 3 PRSV, SR 818.311.
-[^20]: Art. 4 Abs. 4 Bst. b PRSV, SR 818.311.
-[^21]: Art. 6 Abs. 1 PRSV, SR 818.311.
+[^7]: Art. 4 Abs. 1, 2 und 4 Bst. a PaRV, SR 818.311.
+[^8]: Art. 4 Abs. 1 Bst. a PaRV, SR 818.311.
+[^9]: Art. 4 Abs. 1 Bst. a PaRV, SR 818.311.
+[^10]: Art. 4 Abs. 1 Bst. a PaRV, SR 818.311.
+[^11]: Art. 4 Abs. 2 PaRV, SR 818.311.
+[^12]: Art. 52<sup>quinquies</sup> GesG, sGS 311.1.
+[^13]: Art. 4 Abs. 4 Bst. a PaRV, SR 818.311.
+[^14]: Art. 52<sup>quater</sup> Abs. 3 GesG, sGS 311.1.
+[^15]: Art. 4 Abs. 1 Bst. b PaRV, SR 818.311.
+[^16]: Insbesondere: Energiegesetz (sGS 741.1) und Energieverordnung (sGS 741.11) sowie eidg Lärmschutz-Verordnung (SR 814.41) und eidg Luftreinhalte-Verordnung (SR 814.318.142.1).
+[^17]: Art. 4 Abs. 3 PaRV, SR 818.311.
+[^18]: Art. 4 Abs. 4 Bst. b PaRV, SR 818.311;
+[^19]: Art. 52<sup>quinquies</sup> Abs. 1 GesG, sGS 311.1.
+[^20]: Art. 52<sup>quinquies</sup> Abs. 2 GesG, sGS 311.1.
+[^21]: Art. 6 Abs. 1 PaRV, SR 818.311.
 [^22]: SR 822.11.
 [^23]: SR 935.52.
+[^24]: Änderungen bisherigen Rechts werden nicht aufgeführt.
