@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.100"
 title: "Verordnung zum Gesetz über die Kantonspolizei"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/181968/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/181970/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32187"
 format: "pdf"
 ---
@@ -33,19 +33,19 @@ Allgemeiner Auftrag
 1
 
 Die Aufgaben der Kantonspolizei sind im Gesetz über die Kantonspolizei
-und in der Strafprozessordnung definiert.
+und in der Strafprozessordnung definiert..10
 2
 Ausserdem hat sie die Aufgabe:
 a) im Rahmen des Möglichen allen strafbaren Handlungen vorzubeugen und
-sie zu verhindern;
+diese zu verhindern;10
 b) nach strafbaren Handlungen und deren Urhebern zu fahnden, die
 gerichtspolizeilichen Aufgaben zu erfüllen und die Gefangenen zu
-eskortieren;
-c) bei Rettungsaktionen und in Katastrophenfällen den Einsatz der
-Mannschaften und Mittel zu organisieren und zu koordinieren.
+eskortieren;10
+c) die Einsatzkräfte und –mittel im Rahmen ihres Grundauftrags und der
+Sofortmassnahmen zu organisieren und zu koordinieren.10
 3
 Jeder Angehörige der Kantonspolizei kann sowohl für die eine als auch für
-die andere dieser Aufgaben herangezogen werden.
+die andere dieser Aufgaben herangezogen werden.10
 Art. 2
 Besondere Aufgaben
 1
@@ -81,24 +81,23 @@ Organisatorische Gliederung
 1
 
 Die Kantonspolizei bildet ein einziges Korps, bestehend aus der
-Gendarmerie, der Kriminalpolizei und den Stabsdiensten.
+Gendarmerie, der Kriminalpolizei und den Stabsdiensten.10
 2
 Die Gendarmerie erhält die Ordnung aufrecht, sorgt für die öffentliche
 Sicherheit und Ruhe, verhütet und verhindert nach Möglichkeit strafbare
 Handlungen, überwacht Personen und Fahrzeuge auf öffentlichen Strassen,
 steht den Strassenbenützern bei und nimmt bei Unfällen den Tatbestand auf
 und führt die in ihrer Kompetenz liegenden gerichtspolizeilichen Ermittlungen
-durch.
+durch.10
 3
 Die Kriminalpolizei forscht nach strafbaren Handlungen, sammelt Indizien
-und Beweise, ermittelt die Identität der Täter, fahndet nach diesen und hält sie
-zur Verfügung der Justizbehörden.
+und Beweise, ermittelt die Identität der Täter, fahndet nach diesen und hält
+diese zur Verfügung der Justizbehörden.10
 4
-Die Stabsdienste gewährleisten namentlich den Verwaltungs-, Finanz-,
-Informatik- und Fernmeldebereich sowie die Rekrutierung und Ausbildung,
-die Information und die Planung von Interventionen bei Katastrophen und
-beschaffen dem Kommandanten die für die Führung erforderlichen
-Unterlagen.
+Die Stabsdienste gewährleisten namentlich die administrative und finanzielle
+Verwaltung, die Informatik, die Telekommunikation, die Rekrutierung, die
+Ausbildung, die Information und die Einsatzplanung und beschaffen dem
+Kommandanten die für die Führung erforderlichen Unterlagen.10
 Art. 5 2
 1
 
@@ -159,13 +158,15 @@ gerichtlichen Polizei beschafft;
 ausführt.
 Art. 7 2
 Stabsdienste
-Die Stabsdienste umfassen spezialisierte Einheiten, namentlich:
-a) die Einsatzzentrale und KAZE;
-b) die Abteilung Ausbildung und Prävention;
-c) die Abteilung Verwaltung;
-d) die Abteilung Technik / Intendanz / Material;
-e) die Abteilung Informatik und Dokumentation;
-f) die Abteilung Information.
+Die Stabsdienste umfassen spezialisierte Einheiten, namentlich:10
+a) die Einsatzzentrale und den Krisenstab der10Kantonspolizei;
+b) die Abteilung Ausbildung und
+Prävention;
+c) die Abteilung Verwaltung;10
+d) die Abteilung Technik/Intendanz/Material;10 10
+e) die Abteilung Informatik und
+Dokumentation;
+f) die Abteilung Information.10
 Art. 8 2
 
 Gerichtspolizeiliche Koordination
@@ -746,10 +747,20 @@ Abl. Nr. 20/2009
 
 550.100
 - 12 10, 24
-a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
-
-Powered by TCPDF (www.tcpdf.org)
 
 Abl. Nr. 13/2009
 
+a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
+10
+Änderung vom 15. Februar 2013 (Gesetz
+Abl. Nr. 9/2013, BO
+über den Bevölkerungsschutz und die
+No 52/2013
+Bewältigung von besonderen und
+ausserordentlichen Lagen vom 15. Februar
+2013, Art. 45)
+
+Powered by TCPDF (www.tcpdf.org)
+
 1.1.2011
+01.01.14
