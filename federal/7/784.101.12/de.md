@@ -4,8 +4,8 @@ sr: "784.101.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/483_483_483"
 title: "Verordnung des UVEK vom 15. Dezember 1997 über Fernmeldeanschlüsse ausserhalb des Siedlungsgebiets"
 lang: "de"
-version: "2009-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/483_483_483/20090215/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-483_483_483-20090215-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/483_483_483/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-483_483_483-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,11 @@ ausserhalb des Siedlungsgebiets
 
 784.101.12
 
-vom 15. Dezember 1997 (Stand am 15. Februar 2009)
+vom 15. Dezember 1997 (Stand am 1. Januar 2014)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation,
-gestützt auf Artikel 22 der Verordnung vom 31. Oktober 20011
+gestützt auf Artikel 18 Absatz 2 der Verordnung vom 9. März 20071
 über Fernmeldedienste (FDV),2
 verordnet:
 Art. 13
@@ -47,16 +47,16 @@ finanziell und technisch günstigsten Lösung. Verursacht das Erstellen des Ansc
 Auftraggeber verpflichtet werden, den Teil der Kosten, der 20 000 Franken übersteigt,
 zu übernehmen.
 
-AS 1998 483
 1
-SR 784.101.1
 2
-Fassung gemäss Ziff. I der V des UVEK vom 30. Okt. 2006, in Kraft seit 1. Jan. 2008
-(AS 2006 4393).
 3
+4
+
+SR 784.101.1
+Fassung gemäss Ziff. I der V des UVEK vom 28. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4077).
 Fassung gemäss Ziff. I der V des UVEK vom 23. Jan. 2009, in Kraft seit 15. Febr. 2009
 (AS 2009 477).
-4
 Fassung gemäss Ziff. I der V des UVEK vom 23. Jan. 2009, in Kraft seit 15. Febr. 2009
 (AS 2009 477).
 

@@ -4,8 +4,8 @@ sr: "784.101.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/483_483_483"
 title: "Ordonnance de DETEC du 15 décembre 1997 sur les raccordements de télécommunication situés hors des zones habitées"
 lang: "fr"
-version: "2009-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/483_483_483/20090215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-483_483_483-20090215-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/483_483_483/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-483_483_483-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,14 @@ situés hors des zones habitées
 
 784.101.12
 
-du 15 décembre 1997 (Etat le 15 février 2009)
+du 15 décembre 1997 (Etat le 1er janvier 2014)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et
 de la communication,
-vu l’art. 22 de l’ordonnance du 31 octobre 20011 sur les services de
-télécommunication (OST),2
+vu l’art. 18, al. 2, de l’ordonnance du 9 mars 2007 sur les services de
+télécommunication (OST)1,2
 arrête:
+
 Art. 13
 
 Raccordements situés hors des zones habitées dans des lieux
@@ -36,8 +37,8 @@ au choix de l’abonné selon l’art. 16, al. 2, OST.
 le concessionnaire du service universel, il prend en charge la partie des frais excédant l’établissement d’un raccordement au sens de l’al. 1.
 Art. 24
 
-Raccordements situés hors des zones habitées dans des lieux
-non desservis par une technique de télécommunication
+Raccordements situés hors des zones habitées dans des lieux non
+desservis par une technique de télécommunication
 
 Dans un lieu situé hors des zones habitées qui n’est pas desservi par une technique
 de télécommunication, le concessionnaire du service universel établit un raccordement selon l’art. 16, al. 2, OST en choisissant la solution la plus avantageuse pour
@@ -48,8 +49,8 @@ RO 1998 483
 1
 RS 784.101.1
 2
-Nouvelle teneur selon le ch. I de l’O du DETEC du 19 déc. 2001, en vigueur depuis le
-1er janv. 2003 (RO 2002 209).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 28 oct. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 4077).
 3
 Nouvelle teneur selon le ch. I de l’O du DETEC du 23 janv. 2009, en vigueur depuis le
 15 fév. 2009 (RO 2009 477).
