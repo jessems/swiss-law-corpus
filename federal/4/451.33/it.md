@@ -4,8 +4,8 @@ sr: "451.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2092_2092_2092"
 title: "Ordinanza del 7 settembre 1994 sulla protezione delle paludi d'importanza nazionale (Ordinanza sulle paludi)"
 lang: "it"
-version: "2010-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2092_2092_2092/20100201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2092_2092_2092-20100201-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2092_2092_2092/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2092_2092_2092-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sulla protezione delle paludi d’importanza nazionale
 451.33
 
 (Ordinanza sulle paludi)
-del 7 settembre 1994 (Stato 1° febbraio 2010)
+del 7 settembre 1994 (Stato 1° gennaio 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 18a capoversi 1 e 3 della legge federale del 1° luglio 19661
@@ -60,12 +60,12 @@ RS 451
 [CS 1 3; RU 1988 352]
 3
 La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
-modifica è stato tenuto conto in tutto il presente testo.
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
+Di detta mod. è tenuto conto in tutto il presente testo.
 4
 Nuovo testo giusta il n. I 3 dell’O del 15 gen. 2003 che modifica le disposizioni sulla
 consultazione delle pubblicazioni relative alle ordinanze sui biotopi conformemente
-all’art. 18a LPN (RU 2003 249).
+all’art. 18a LPN, in vigore il 1° feb. 2003 (RU 2003 249).
 
 1
 
@@ -244,11 +244,34 @@ previsti dalla presente ordinanza.
 della presente ordinanza sono rette dagli articoli 18 e 19 dell’ordinanza del 16 gennaio 199110 sulla protezione della natura e del paesaggio (OPN).11
 3 Se oggetti di cui alla presente ordinanza comprendono superfici che danno diritto a
 
-pagamenti diretti secondo l’articolo 4 dell’ordinanza del 7 dicembre 199812 sui
-pagamenti diretti, per tali superfici non sono versate indennità per la manutenzione
-secondo gli articoli 18 e 19 OPN ma contributi secondo l’articolo 3 capoverso 3
-dell’ordinanza del 4 aprile 200113 sulla qualità ecologica.14
-Art. 1215
+pagamenti diretti secondo gli articoli 55–62 dell’ordinanza del 23 ottobre 201312 sui
+pagamenti diretti, per tali superfici non sono versate indennità per la protezione e la
+manutenzione secondo gli articoli 18 e 19 OPN ma contributi secondo l’ordinanza
+sui pagamenti diretti.13
+Art. 1214
+
+10
+11
+12
+13
+
+14
+
+4
+
+RS 451.1
+Nuovo testo giusta l’art. 18 n. 1 dell’O del 13 gen. 2010 sui prati secchi, in vigore
+dal 1° feb. 2010 (RU 2010 283).
+RS 910.13
+Introdotto dall’art. 18 n. 1 dell’O del 13 gen. 2010 sui prati secchi (RU 2010 283). Nuovo
+testo giusta il n. 4 dell’all. 9 all’O del 23 ott. 2013 sui pagamenti diretti, in vigore dal
+1° gen. 2014 (RU 2013 4145).
+Abrogato dal n. I dell’O del 25 feb. 2004, con effetto dal 1° mag. 2004 (RU 2004 1799).
+
+451.33
+
+O sulle paludi
+
 Art. 13
 
 Entrata in vigore
@@ -256,33 +279,12 @@ Entrata in vigore
 1 La presente ordinanza entra in vigore il 1° ottobre 1994, eccettuato l’articolo 5
 
 capoverso 2 lettera f.
+2 L’articolo 5 capoverso 2 lettera f entra in vigore simultaneamente alla modifica-
 
-10
-11
-12
-13
-14
+zione della LPN15, proposta con messaggio del 26 giugno 199116.
+
 15
-
-4
-
-RS 451.1
-Nuovo testo giusta l'art. 18 n. 1 dell'O del 13 gen. 2010 sui prati secchi, in vigore
-dal 1° feb. 2010 (RS 451.37).
-RS 910.13
-RS 910.14
-Introdotto dall'art. 18 n. 1 dell'O del 13 gen. 2010 sui prati secchi, in vigore
-dal 1° feb. 2010 (RS 451.37).
-Abrogato dal n. I dell’O del 25 feb. 2004, con effetto dal 1° mag. 2004 (RU 2004 1799).
-
-O sulle paludi
-
-451.33
-
-2 L’articolo 5 capoverso 2 lettera f entra in vigore simultaneamente alla modificazione della LPN16, proposta con messaggio del 26 giugno 199117.
-
 16
-17
 
 In vigore dal 1° feb. 1996.
 FF 1991 III 897
@@ -293,7 +295,7 @@ FF 1991 III 897
 
 Protezione della natura e del paesaggio
 
-Allegato 118
+Allegato 117
 (art. 1)
 
 Elenco delle paludi di importanza nazionale
@@ -341,7 +343,7 @@ Cantone di Zurigo
 Riet/Schwändi/Hiwiler Riet
 65 Freecht
 68 Auen
-18
+17
 
 6
 
@@ -481,7 +483,7 @@ N. Località
 862 Langenmoos
 865 Schachen
 868 Moos Schönenhof
-19
+18
 
 Comune(i)
 
@@ -504,7 +506,7 @@ Hombrechtikon
 Fischenthal
 Rüti
 Rüti, Wald
-Turbenthal19
+Turbenthal18
 Gossau
 Bäretswil
 Bäretswil
@@ -632,8 +634,8 @@ N. Località
 2207 Hüttenriet
 2209 Näppenacher
 2210 Hofhalden
+19
 20
-21
 
 8
 
@@ -650,13 +652,13 @@ Schönenberg, Wädenswil
 Schönenberg
 Schönenberg
 Schönenberg
-Hütten20
+Hütten19
 Höri, Neerach, Niederglatt
 Kleinandelfingen
 Ossingen
 Ossingen
 Truttikon
-Waltalingen21
+Waltalingen20
 Hettlingen
 Hettlingen
 Dägerlen, Dinhard
@@ -758,11 +760,11 @@ Seegräben, Pfäffikon
 2212 Robenhauserriet/Pfäffikersee Seegräben, Wetzikon,
 Pfäffikon
 2334 Weberzopf
-Richterswil22
+Richterswil21
 2616 Gubelried
 Schönenberg
 2779 Rüss-Spitz/Wannhüseren
-Maschwanden23
+Maschwanden22
 3848 Hagenholz
 Kappel am Albis
 3849 Chrutzelen
@@ -849,8 +851,8 @@ Gsteig
 Gsteig
 1620 Tschärzis
 Gsteig
+21
 22
-23
 
 2004
 1996
@@ -955,14 +957,14 @@ Lenk
 1778 Lauenensee
 Lauenen
 2294 Le Fanel
-Gampelen, Ins24
+Gampelen, Ins23
 2376 Am See
 Mörigen, Täuffelen
 2377 Täuffeler Riet
 Täuffelen
 2383 Heidenweg
 Erlach, Twann
-2486 Wilermoos/Fräschelsweiher Kallnach25
+2486 Wilermoos/Fräschelsweiher Kallnach24
 2489 Wengi Moos
 Wengi
 2620 Chänelegg
@@ -991,8 +993,8 @@ Zweisimmen
 3040 Fäng/Hinder der Egg/Göüch Saanen
 3046 Lerchmatt/Schmittmoos
 Thierachern
+23
 24
-25
 
 10
 
@@ -1160,7 +1162,7 @@ Guggisberg
 3135 Stierenmoos/Im lätzen Hengst Rüschegg
 3360 Schönisei/Harzisboden
 Habkern, Oberried am
-Brienzersee26
+Brienzersee25
 3457 Schöriz
 Horrenbach-Buchen,
 Sigriswil
@@ -1182,7 +1184,7 @@ Habkern
 3476 Moor zwischen Lombachalp Habkern
 und Teufen
 
-26
+25
 
 1996
 1996
@@ -1564,13 +1566,13 @@ Sattelpass
 3328 Wasserfallenegg/Grön
 3352 Müseren
 3353 Südlich Ober Saffertberg
+26
 27
 28
 29
 30
 31
 32
-33
 
 14
 
@@ -1587,13 +1589,13 @@ Nottwil
 Menznau
 Aesch, Mosen
 Schwarzenberg
-Kriens, Schwarzenberg27
+Kriens, Schwarzenberg26
 Schwarzenberg
 Schwarzenberg
 Kriens
 Horw
-Entlebuch28
-Udligenswil29
+Entlebuch27
+Udligenswil28
 Escholzmatt, Flühli
 Flühli
 Flühli
@@ -1601,8 +1603,8 @@ Flühli
 Flühli
 Flühli
 Flühli
+Entlebuch29
 Entlebuch30
-Entlebuch31
 Flühli
 Flühli
 Flühli
@@ -1610,10 +1612,10 @@ Flühli
 Flühli
 Flühli
 Flühli
+Flühli
+Flühli31
 Flühli
 Flühli32
-Flühli
-Flühli33
 
 1994
 1994
@@ -1724,8 +1726,8 @@ Stächtenmösli
 3729 Oberer Fischerenboden
 3802 Hinter Rohren
 
+33
 34
-35
 
 Comune(i)
 
@@ -1734,7 +1736,7 @@ Iscrizione
 Flühli
 Flühli
 Flühli
-Flühli34
+Flühli33
 Marbach
 Entlebuch
 
@@ -1775,7 +1777,7 @@ Entlebuch
 Entlebuch
 Entlebuch
 Hasle
-Entlebuch35
+Entlebuch34
 Marbach
 Marbach
 Marbach
@@ -1851,7 +1853,7 @@ Cantone di Uri
 2744 Seedorfer Ried
 2760 Fulensee
 
-Andermatt36
+Andermatt35
 Spiringen
 Spiringen
 Göschenen
@@ -1891,13 +1893,13 @@ Einsiedeln
 Einsiedeln
 Einsiedeln
 Einsiedeln
-Wollerau37
+Wollerau36
 Arth
 Gersau
 Vorderthal
 Vorderthal
 Vorderthal
-Schübelbach, Reichenburg38
+Schübelbach, Reichenburg37
 Schübelbach
 Innerthal
 
@@ -1955,9 +1957,9 @@ Hinter Gwürz
 1720 Salzläcki
 1731 Pragel
 1832 Rüschenzopf
+35
 36
 37
-38
 
 16
 
@@ -2004,11 +2006,11 @@ N. Località
 
 Comune(i)
 
-Innerthal39
+Innerthal38
 Wangen
-Rothenthurm40
+Rothenthurm39
 Feusisberg
-Wollerau41
+Wollerau40
 Feusisberg, Wollerau
 Einsiedeln
 Einsiedeln
@@ -2046,7 +2048,7 @@ Ingenbohl
 3001 Schlittenried
 Küssnacht am Rigi
 3002 Weiherried
-Küssnacht am Rigi42
+Küssnacht am Rigi41
 3017 Langerli/Riedhütte/Rohrboden Lauerz
 3020 Schornen
 Schwyz
@@ -2060,10 +2062,10 @@ Arth, Lauerz, Steinen
 Sattel
 3153 Eigenrieter
 Einsiedeln
+38
 39
 40
 41
-42
 
 Iscrizione
 
@@ -2322,9 +2324,9 @@ Cantone di Obvaldo
 3274 Glaubenberg/Hinter Rotbach
 3275 Chli Trogen
 3276 Münchenboden/Ochsenalp
+42
 43
 44
-45
 
 Kerns
 Kerns
@@ -2339,7 +2341,7 @@ Sachseln
 Engelberg
 Alpnach
 Alpnach
-Alpnach43
+Alpnach42
 Alpnach
 Alpnach
 Alpnach
@@ -2362,8 +2364,8 @@ Giswil
 Sarnen
 Sarnen
 Sarnen
+Sarnen43
 Sarnen44
-Sarnen45
 Giswil, Sarnen
 Giswil, Sarnen
 
@@ -2448,10 +2450,10 @@ Comune(i)
 Iscrizione
 
 Giswil
+Giswil45
+Giswil
+Giswil
 Giswil46
-Giswil
-Giswil
-Giswil47
 
 1996
 1996
@@ -2472,7 +2474,7 @@ Sarnen
 Sarnen
 Sarnen
 Sarnen
-Alpnach48
+Alpnach47
 
 1996
 1996
@@ -2499,7 +2501,7 @@ Emmetten
 Emmetten
 Wolfenschiessen
 Wolfenschiessen
-Hergiswil49
+Hergiswil48
 Hergiswil
 Stansstad
 Dallenwil
@@ -2541,10 +2543,10 @@ Cantone di Nidvaldo
 2987 Eggwaldried
 2991 Vorderegg
 
+45
 46
 47
 48
-49
 
 20
 
@@ -2592,9 +2594,9 @@ Cantone di Glarona
 3697 Blossen
 
 Mollis
-Bilten50
+Bilten49
 Bilten
-Oberurnen51
+Oberurnen50
 Oberurnen
 Näfels, Oberurnen
 Näfels
@@ -2635,8 +2637,8 @@ Walchwil
 Unterägeri
 Unterägeri
 Oberägeri
-Oberägeri52
-Cham, Hünenberg53
+Oberägeri51
+Cham, Hünenberg52
 Baar
 Baar, Steinhausen
 Menzingen, Neuheim
@@ -2693,10 +2695,10 @@ Cantone di Zugo
 2820 Schindellegi
 2830 Zigermoos
 2839 Golperen/Girenmoos
+49
 50
 51
 52
-53
 
 La palude è situata nei Comuni di Bilten GL/Schübelbach, Reichenburg SZ.
 La palude è situata nei Comuni di Oberurnen GL/Innerthal SZ.
@@ -2792,7 +2794,7 @@ Oberägeri
 
 645 Grèves du lac
 
-Delley54
+Delley53
 
 1994
 
@@ -2810,9 +2812,9 @@ Delley54
 1114 Lac de Seedorf
 1118 Düdingermoos
 
-Gletterens, Portalban55
+Gletterens, Portalban54
 Autavaux
-Forel56
+Forel55
 Châbles, Cheyres, Font
 Estavayer-le-Lac
 Galmiz, Muntelier
@@ -2820,7 +2822,7 @@ Maules
 Villaraboud
 Le Crêt
 Fiaugères, Porsel
-Cheyres57
+Cheyres56
 Corjolens, Noréaz
 Düdingen
 
@@ -2842,10 +2844,10 @@ Revisioni
 
 Cantone di Friburgo
 
+53
 54
 55
 56
-57
 
 22
 
@@ -2909,15 +2911,15 @@ Jaun
 Charmey
 Echarlens
 Châtel-Saint-Denis
-Saint-Martin58
+Saint-Martin57
 Semsales
 Enney
 Charmey
-Charmey59
+Charmey58
 Gruyères
 Cerniat
 Plaffeien
-Fräschels60
+Fräschels59
 Galmiz
 Châtel-Saint-Denis
 Semsales
@@ -2949,7 +2951,7 @@ Ramsen
 1994
 1994
 
-Gais61
+Gais60
 Gais
 
 1994
@@ -2974,10 +2976,10 @@ Cantone di Sciaffusa
 Cantone di Appenzello Esterno
 108 Höch Hirschberg
 111 Gross Moos/Rietlerwald
+57
 58
 59
 60
-61
 
 1996
 
@@ -3021,7 +3023,7 @@ Revisioni
 Gais
 Gais
 Urnäsch
-Hundwil62
+Hundwil61
 Urnäsch
 Urnäsch
 
@@ -3049,14 +3051,14 @@ Urnäsch
 1996
 
 Urnäsch
-Hundwil, Urnäsch63
+Hundwil, Urnäsch62
 Hundwil, Urnäsch
 
 1994
 1994
 1994
 
-Appenzell, Rüte64
+Appenzell, Rüte63
 Gonten
 Gonten
 Gonten
@@ -3067,7 +3069,7 @@ Schwende
 Gonten
 Gonten
 Schwende
-Schwende65
+Schwende64
 Schwende
 
 1996
@@ -3132,10 +3134,10 @@ Cantone di San Gallo
 163 Moore auf dem Rickenpass
 164 Bodenwis
 166 südöstlich Niderlaad
+61
 62
 63
 64
-65
 
 24
 
@@ -3195,7 +3197,7 @@ N. Località
 546 Oberhag/Müselen/Langriet
 550 Schwendiseen
 551 Munzenriet
-66
+65
 
 Comune(i)
 
@@ -3241,7 +3243,7 @@ Benken, Kaltbrunn, Uznach
 1994
 
 Gommiswald
-Bronschhofen66
+Bronschhofen65
 Muolen
 Niederhelfenschwil
 Zuzwil
@@ -3354,7 +3356,7 @@ und Schartegg
 922 nordöstlich Chüeboden
 926 Feldmoos
 930 Schneit
-67
+66
 
 26
 
@@ -3437,7 +3439,7 @@ Krummenau
 1996
 1994
 
-Krummenau67
+Krummenau66
 Ebnat-Kappel
 Ebnat-Kappel
 Nesslau
@@ -3852,7 +3854,7 @@ Mesocco
 1640 Bosch de San Remo
 Mesocco
 1643 Oberalppass
-Tujetsch68
+Tujetsch67
 1644 Tgatlems
 Tujetsch
 1645 Plaun Pardatsch/Crest Darvun Tujetsch
@@ -3871,7 +3873,7 @@ Tujetsch
 Vals
 1694 Tgiern Grond
 Trun
-68
+67
 
 Iscrizione
 
@@ -3974,7 +3976,7 @@ la Palza
 2242 Muotta da Güvè/
 Chantunatsch
 2243 Chalcheras
-69
+68
 
 30
 
@@ -3987,7 +3989,7 @@ Iscrizione
 Trun
 Obersaxen
 Medel (Lucmagn)
-Vrin69
+Vrin68
 Innerferrera
 Avers
 Avers
@@ -4257,9 +4259,9 @@ Märwiler Riet
 Alterswilen
 Kreuzlingen
 Sulgen, Hessenreuti
-Wuppenau70
+Wuppenau69
 Aadorf
-Bichelsee71
+Bichelsee70
 Fischingen
 Fischingen, Wiezikon
 Wilen bei Wil, Busswil
@@ -4288,7 +4290,7 @@ Friltschen
 Eschenz
 Tägerwilen
 Ermatingen, Gottlieben
-Oberneunforn72
+Oberneunforn71
 Egnach, Salmsach
 
 1994
@@ -4305,7 +4307,7 @@ Quinto
 Dalpe
 Chironico
 Fusio
-Aquila73
+Aquila72
 Locarno
 Gudo
 Sementina
@@ -4349,10 +4351,10 @@ Cantone Ticino
 2301 Malcantone
 2302 Lanca Sant’Antonio
 2303 Isoletta
+69
 70
 71
 72
-73
 
 32
 
@@ -4548,15 +4550,15 @@ Le Chenit
 Le Chenit
 Ballens, Yens
 Chabrey, Champmartin,
-Cudrefin74
+Cudrefin73
+Chevroux74
 Chevroux75
-Chevroux76
 Cudrefin
 Chavornay
 Cheseaux-Noréaz,
 Yverdon-les-Bains
 Yvonand
-Yvonand77
+Yvonand76
 Bettens, Bournens
 Ormont-Dessous
 Ormont-Dessus
@@ -4610,18 +4612,18 @@ la Côte, sud-est
 1421 Les Tenasses
 1424 Les Chapelles
 
+73
 74
 75
 76
 77
-78
 
 34
 
 Noville
 Noville
 Noville
-La Rogivue78
+La Rogivue77
 Blonay, Saint-LégierLa Chiésaz
 Rougemont
 
@@ -4715,7 +4717,7 @@ Iscrizione
 
 Revisioni
 
-Rougemont79
+Rougemont78
 Rougemont
 Rougemont
 Château-d’Oex, Rougemont
@@ -4819,7 +4821,7 @@ Cantone del Vallese
 1363 Poutafontana
 1364 Marais d’Ardon
 et de Chamoson
-79
+78
 
 La palude è situata nei Comuni di Rougemont VD/Charmey FR.
 
@@ -4908,7 +4910,7 @@ La Chaux-de-Fonds
 La Brévine
 Les Verrières
 Les Ponts-de-Martel
-Marin-Epagnier80
+Marin-Epagnier79
 
 2007
 2007
@@ -4957,7 +4959,7 @@ Cantone del Giura
 1298 La Tourbière des Enfers
 1300 Plain de Saigne
 1302 Les Embreux
-80
+79
 
 36
 
@@ -5007,12 +5009,12 @@ Revisioni
 
 Protezione della natura e del paesaggio
 
-Allegato 281
+Allegato 280
 (art. 2)
 
 Elenco delle paludi d’importanza nazionale
 
-81
+80
 
 38
 
@@ -5025,9 +5027,9 @@ all’art. 2 cpv. 2, può essere consultato presso l’Ufficio federale dell’a
 
 O sulle paludi
 
-Allegato 382
+Allegato 381
 
-82
+81
 
 Abrogato dal n. II cpv. 3 dell’O del 25 feb. 2004, con effetto dal 1° mag. 2004
 (RU 2004 1799).
