@@ -1,21 +1,21 @@
 ---
 jurisdiction: "SZ"
 number: "400.210"
-title: "Verordnung über die Landumlegung und die Grenzbereinigung"
+title: "Gesetz über die Landumlegung und die Grenzbereinigung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/84901/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/84904/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17207"
 format: "pdf-layout"
 ---
 
-# Verordnung über die Landumlegung und die Grenzbereinigung[^1]
+# Gesetz über die Landumlegung und die Grenzbereinigung[^1]
 
 (Vom 30. November 1989)
 
 Der Kantonsrat des Kantons Schwyz,
 
-gestützt auf § 90 Buchstabe d des Planungs- und Baugesetzes vom 14. Mai 1987,[^2] nach Einsicht in eine Vorlage des Regierungsrates, auf Antrag einer Spezialkommission,
+in Ausführung von § 90 Bst. b des Planungs- und Baugesetzes vom 14. Mai 1987[^2], nach Einsicht in eine Vorlage des Regierungsrates, auf Antrag einer Spezialkommission,
 
 beschliesst:
 
@@ -34,9 +34,9 @@ A. Allgemeine Bestimmungen
 
 <sup>3</sup> Die Landumlegung muss auf einem Zonen-, Erschliessungs- oder Gestaltungsplan beruhen, der rechtskräftig ist oder gleichzeitig aufgelegt wird.
 
-###### § 2 Geltungsbereich
+###### § 2[^3] Geltungsbereich
 
-<sup>1</sup> Diese Verordnung regelt die Landumlegung innerhalb der Bauzonen (Baulandumlegung) und die Umlegung von Bau- und Nichtbauland (Gesamt-umlegung).
+<sup>1</sup> Dieses Gesetz regelt die Landumlegung innerhalb der Bauzonen (Baulandumlegung) und die Umlegung von Bau- und Nichtbauland (Gesamtumlegung).
 
 <sup>2</sup> Die Vorschriften über die landwirtschaftliche Güterzusammenlegung und über die Landumlegung für öffentliche Werke bleiben vorbehalten.
 
@@ -48,19 +48,19 @@ A. Allgemeine Bestimmungen
 
 ## B. Durchführung der Landumlegung
 
-###### § 4 Durchführung durch die Grundeigentümer
+###### § 4[^4] Durchführung durch die Grundeigentümer
 
 <sup>1</sup> Eine Landumlegung kann mittels privatrechtlicher Vereinbarung durchgeführt werden, wenn alle Grundeigentümer und dinglich Berechtigten des Umlegungsgebietes zustimmen.
 
 <sup>2</sup> Die Mehrheit der Grundeigentümer des Umlegungsgebietes, denen zugleich mehr als die Hälfte der einbezogenen Landfläche gehört, kann die Durchführung einer Landumlegung durch Gründung einer Genossenschaft im Sinne von § 68 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch beschliessen.
 
-<sup>3</sup> Auf das Gründungsverfahren und nachträgliche Änderungen finden die Bestimmungen der Verordnung über die Flurgenossenschaften Anwendung. Im Übrigen gelten für die Landumlegungsgenossenschaft die Vorschriften der vorliegenden Verordnung.
+<sup>3</sup> Auf das Gründungsverfahren und nachträgliche Änderungen finden die Bestimmungen des Gesetzes über die Flurgenossenschaften Anwendung. Im Übrigen gelten für die Landumlegungsgenossenschaft die Vorschriften des vorliegenden Gesetzes.
 
 ###### § 5 Amtliche Landumlegung – a) Einleitung
 
 <sup>1</sup> Der Gemeinderat kann das Verfahren der Landumlegung durch Einberufung einer Gründungsversammlung von sich aus einleiten. Er hat die Grundeigentümer vorgängig über die Grundzüge der geplanten Landumlegung zu orientieren.
 
-<sup>2</sup> Auf das Gründungsverfahren und nachträgliche Änderungen finden die Vorschriften der Verordnung über die Flurgenossenschaften Anwendung.
+<sup>2</sup> Auf das Gründungsverfahren und nachträgliche Änderungen finden die Vorschriften des Gesetzes über die Flurgenossenschaften Anwendung.
 
 ###### § 6 b) Gründung von Amtes wegen
 
@@ -68,7 +68,7 @@ A. Allgemeine Bestimmungen
 
 <sup>2</sup> Der Gründungsbeschluss, die Statuten, der Plan des Umlegungsgebietes und das Vorprojekt sind während 20 Tagen unter Bekanntgabe im Amtsblatt und in den örtlichen Publikationsorganen auf der Gemeindekanzlei öffentlich aufzulegen. Den Grundeigentümern ist die Auflage überdies schriftlich anzuzeigen.
 
-<sup>3</sup> Während der Auflagefrist kann gegen den Gründungsbeschluss, die Statuten und den Plan des Umlegungsgebietes nach Massgabe der Verordnung über die Verwaltungsrechtspflege Beschwerde erhoben werden. Auf die Beschwerdemöglichkeit ist in der Publikation und in der schriftlichen Anzeige hinzuweisen.
+<sup>3</sup> Während der Auflagefrist kann gegen den Gründungsbeschluss, die Statuten und den Plan des Umlegungsgebietes nach Massgabe des Verwaltungsrechtspflegegesetzes Beschwerde erhoben werden. Auf die Beschwerdemöglichkeit ist in der Publikation und in der schriftlichen Anzeige hinzuweisen.
 
 ###### § 7 Genehmigung des Regierungsrates
 
@@ -127,9 +127,9 @@ Organe der Landumlegungsgenossenschaft sind:
 
 <sup>2</sup> Präsident oder Vizepräsident führen kollektiv mit einem andern Mitglied des Vorstandes die rechtsverbindliche Unterschrift für die Genossenschaft.
 
-###### § 13 b) Aufgaben
+###### § 13[^5] b) Aufgaben
 
-<sup>1</sup> Der Vorstand ist für die Erfüllung aller Aufgaben der Genossenschaft zuständig, soweit dafür in dieser Verordnung oder in den Statuten kein anderes Organ bezeichnet ist.
+<sup>1</sup> Der Vorstand ist für die Erfüllung aller Aufgaben der Genossenschaft zuständig, soweit dafür in diesem Gesetz oder in den Statuten kein anderes Organ bezeichnet ist.
 
 <sup>2</sup> Insbesondere hat der Vorstand:
 
@@ -166,7 +166,7 @@ Organe der Landumlegungsgenossenschaft sind:
 
 <sup>2</sup> Der Vorstand legt diese Grundlagen unter Bekanntgabe an die Betroffenen während 20 Tagen auf der Gemeindekanzlei zur Einsicht auf.
 
-<sup>3</sup> Während der Auflagefrist kann gegen die Grundlagen nach Massgabe der Verordnung über die Verwaltungsrechtspflege Einsprache an den Vorstand erhoben werden.
+<sup>3</sup> Während der Auflagefrist kann gegen die Grundlagen nach Massgabe des Verwaltungsrechtspflegegesetzes Einsprache an den Vorstand erhoben werden.
 
 <sup>4</sup> Der Vorstand entscheidet über die Einsprachen; für die Behandlung von Einsprachen gegen die Schätzung des massgebenden Wertes der einbezogenen Grundstücke zieht er die Schätzungskommission bei.
 
@@ -246,11 +246,11 @@ Organe der Landumlegungsgenossenschaft sind:
 
 <sup>2</sup> Der Vorstand legt den Umlegungsplan unter Bekanntgabe an die Betroffenen während 20 Tagen auf der Gemeindekanzlei zur Einsicht auf.
 
-<sup>3</sup> Während der Auflagefrist kann gegen den Umlegungsplan nach Massgabe der Verordnung über die Verwaltungsrechtspflege Einsprache an den Vorstand erhoben werden.
+<sup>3</sup> Während der Auflagefrist kann gegen den Umlegungsplan nach Massgabe des Verwaltungsrechtspflegegesetzes Einsprache an den Vorstand erhoben werden.
 
 <sup>4</sup> Der Vorstand entscheidet über die Einsprachen; für die Behandlung von Einsprachen gegen Geldausgleiche und Entschädigungen sowie gegen den Kostenverteilschlüssel zieht er die Schätzungskommission bei.
 
-###### § 25[^3] Vorzeitige Besitzeseinweisung
+###### § 25[^6] Vorzeitige Besitzeseinweisung
 
 <sup>1</sup> Der Vorstand kann die Beteiligten ermächtigen, von einzelnen oder allen Grundstücken vorzeitig Besitz zu ergreifen oder andere Rechte auszuüben.
 
@@ -304,7 +304,7 @@ Hindert in einer Bauzone ein ungünstiger Grenzverlauf die zweckmässige Erschli
 
 <sup>2</sup> Kann über einen allfälligen Geldausgleich keine Einigung erzielt werden, wird sie von der nach dem Enteignungsrecht zuständigen Schätzungskommission des Bezirks festgelegt.
 
-<sup>3</sup> Die Verfügung des Gemeinderates unterliegt der Beschwerde nach Massgabe der Verordnung über die Verwaltungsrechtspflege. Der Schätzungsentscheid der Schätzungskommission kann innert 20 Tagen nach seiner Zustellung durch Klage beim Verwaltungsgericht angefochten werden.
+<sup>3</sup> Die Verfügung des Gemeinderates unterliegt der Beschwerde nach Massgabe des Verwaltungsrechtspflegegesetzes. Der Schätzungsentscheid der Schätzungskommission kann innert 20 Tagen nach seiner Zustellung durch Klage beim Verwaltungsgericht angefochten werden.
 
 ###### § 33 Vermessung und Grundbucheintragung
 
@@ -314,22 +314,26 @@ Der Gemeinderat veranlasst auf Kosten der Grundeigentümer die Vermessung der au
 
 ###### § 34 Änderung von Erlassen
 
-Die Verordnung über die Flurgenossenschaften vom 28. Juni 1979[^4] wird wie folgt geändert:
+Die Verordnung über die Flurgenossenschaften vom 28. Juni 1979[^7] wird wie folgt geändert:
 
 § 1 Abs. 2[^2] Vorbehalten bleiben die abweichenden Bestimmungen über die Landumlegungsgenossenschaften, die land- und forstwirtschaftlichen Flurgenossenschaften sowie über die Wuhrgenossenschaften.
 
 § 11 Abs. 4 (neu)[^4] Der Vorstand meldet die mit dem Werk verbundenen Rechtsänderungen zur Eintragung im Grundbuch an.
 
-###### § 35 Inkraftsetzung, Vollzug
+###### § 35[^8] Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung unterstellt.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^5] Er ist mit dem Vollzug beauftragt.
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^9]
 
-[^1]: GS 17-861 mit Änderung vom 24. Oktober 2007 (VRP, GS 21-148e).
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 17-861 mit Änderungen vom 24. Oktober 2007 (VRP, GS 21-148e), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80t) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SRSZ 400.100.
-[^3]: Abs. 2 in der Fassung vom 24. Oktober 2007.
-[^4]: SRSZ 213.110.
-[^5]: Am 1. März 1990 in Kraft getreten (Abl 1990 145); Änderung vom 24. Oktober 2007 am 1. Januar 2009 (Abl 2008 2697).
+[^3]: Abs. 1 in der Fassung vom 25. September 2013.
+[^4]: Abs. 3 in der Fassung vom 25. September 2013.
+[^5]: Abs. 1 in der Fassung vom 25. September 2013.
+[^6]: Abs. 2 in der Fassung vom 24. Oktober 2007.
+[^7]: SRSZ 213.110.
+[^8]: Abs. 1 und 2 in der Fassung vom 25. September 2013; Überschrift und Abs. 3 in der Fassung vom 17. Dezember 2013.
+[^9]: Am 1. März 1990 in Kraft getreten (Abl 1990 145); Änderung vom 24. Oktober 2007 am 1. Januar 2009 (Abl 2008 2697), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
