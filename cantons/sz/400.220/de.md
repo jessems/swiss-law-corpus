@@ -1,42 +1,41 @@
 ---
 jurisdiction: "SZ"
 number: "400.220"
-title: "Verordnung über Grundeigentümerbeiträge an Verkehrsanlagen"
+title: "Gesetz über die Grundeigentümerbeiträge an Verkehrsanlagen"
 lang: "de"
-version: "1990-06-01"
-source: "https://www.lexfind.ch/tolv/81961/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/81965/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16630"
 format: "pdf"
 ---
 
 400.220
-Verordnung über Grundeigentümerbeiträge an Verkehrsanlagen
+Gesetz über die Grundeigentümerbeiträge an Verkehrsanlagen
 
 1
 
 (Vom 7. Februar 1990)
 
 Der Kantonsrat des Kantons Schwyz,
-gestützt auf §§ 45 Abs. 1 und 90 Buchst. c des Planungs- und Baugesetzes
-2
-(PBG) vom 14. Mai 1987, nach Einsicht einer Vorlage des Regierungsrates, auf
-Antrag einer Spezialkommission,
+in Ausführung von §§ 45 Abs. 1 und 90 Bst. a des Planungs- und Baugesetzes
+vom 14. Mai 1987,2 nach Einsicht in Bericht und Vorlage des Regierungsrates,
+auf Antrag einer Spezialkommission,
 
 beschliesst:
 I. Allgemeine Bestimmungen
-§1
+§13
 
 Geltungsbereich
 
 1
 
-Diese Verordnung regelt die Berechnung der Grundeigentümerbeiträge an die
+Dieses Gesetz regelt die Berechnung der Grundeigentümerbeiträge an die
 Kosten der Erstellung und des Ausbaus von Groberschliessungsstrassen.
 2
-Sie findet sinngemäss auch Anwendung:
+Es findet sinngemäss auch Anwendung:
 a) auf die amtliche Verteilung der Baukosten von Feinerschliessungsstrassen,
-die von Flurgenossenschaften erstellt werden (§ 40 Abs. 3 PBG) oder die der
-Gemeinderat anstelle der pflichtigen Grundeigentümer ausführen lässt
+die von Flurgenossenschaften erstellt werden (§ 40 Abs. 3 PBG) oder die
+der Gemeinderat anstelle der pflichtigen Grundeigentümer ausführen lässt
 (§ 42 PBG);
 b) auf die Bemessung der Entschädigung für die Mitbenützung privater Erschliessungsanlagen durch Dritte (§ 41 PBG).
 §2
@@ -62,8 +61,9 @@ Beitragspflicht
 
 Beitragspflichtig sind alle Grundeigentümer oder alle Baurechtsnehmer, die
 durch die Erstellung oder den Ausbau einer Groberschliessungsstrasse einen
-wirtschaftlichen Sondervorteil erlangen, namentlich die Eigentümer von Grundstücken, die mit der Strasse erschlossen werden, deren noch erforderliche private Erschliessung damit ermöglicht oder erleichtert wird oder deren Nutzungsmöglichkeit oder Verkehrslage verbessert wird.
-SRSZ 31.1.2000
+wirtschaftlichen Sondervorteil erlangen, namentlich die Eigentümer von Grundstücken, die mit der Strasse erschlossen werden, deren noch erforderliche
+private Erschliessung damit ermöglicht oder erleichtert wird oder deren Nutzungsmöglichkeit oder Verkehrslage verbessert wird.
+SRSZ 1.1.2015
 
 1
 
@@ -84,10 +84,10 @@ Massgebende Kosten
 
 Die Beiträge der Grundeigentümer werden von den Restkosten berechnet, die
 nach Abzug von Beiträgen Dritter (Bund, Kanton, andere öffentlich-rechtliche
-Körperschaften) sowie des Kostenanteils der Gemeinde (§ 44 Abs. 2 PBG) verbleiben.
+Körperschaften) sowie des Kostenanteils der Gemeinde (§ 44 Abs. 2 PBG)
+verbleiben.
 2
-Der Kostenanteil der Gemeinde bemisst sich nach der Bedeutung der Verkehrsanlage für die Allgemeinheit und beträgt mindestens 10 Prozent, höchstens
-jedoch 70 Prozent der Kosten gemäss Abs. 3.
+Der Kostenanteil der Gemeinde bemisst sich nach der Bedeutung der Verkehrs-anlage für die Allgemeinheit und beträgt mindestens 10 Prozent, höchstens jedoch 70 Prozent der Kosten gemäss Abs. 3.
 3
 Zu den Kosten für die Erstellung und den Ausbau zählen namentlich:
 a) die Bau- und Einrichtungskosten
@@ -97,6 +97,7 @@ d) die Vermessungs- und Vermarkungskosten
 e) die Inkonvenienzen
 f) die Finanzierungskosten
 g) die Kosten der Strassenbeleuchtung
+
 II. Berechnung der Beiträge
 §5
 
@@ -123,10 +124,10 @@ Ausnützungsziffer.
 2
 Ist keine Ausnützungsziffer festgelegt, so wird diese aufgrund der baurechtlich
 zulässigen Geschosszahl errechnet, wobei
-a) für Vollgeschosse eine Ausnützungsziffer von 0.2,
 2
 
 400.220
+a) für Vollgeschosse eine Ausnützungsziffer von 0.2,
 b) für Unter- und Dachgeschosse eine Ausnützungsziffer von je 0.1
 einzusetzen ist.
 3
@@ -161,8 +162,8 @@ d) Grundstücke ausserhalb der Bauzone
 1
 
 Bei überbauten, land-, forstwirtschaftlich oder gartenbaulich genutzten Grundstücken ausserhalb der Bauzonen gilt:
-a) Für die Grundfläche (Erdgeschossgrundriss mit allseitigem Grenzabstand von
-3 m) von Wohnbauten ist eine der Geschosszahl entsprechende Ausnützungsziffer einzusetzen. Sie beträgt für Vollgeschosse 0.15, für Unter- und
+a) Für die Grundfläche (Erdgeschossgrundriss mit allseitigem Grenzabstand
+von 3 m) von Wohnbauten ist eine der Geschosszahl entsprechende Ausnützungsziffer einzusetzen. Sie beträgt für Vollgeschosse 0.15, für Unter- und
 Dachgeschosse je 0.05.
 b) Für die Grundfläche von Betriebsgebäuden ist eine Ausnützungsziffer von
 0.3 einzusetzen.
@@ -183,7 +184,7 @@ Anwendung der §§ 6 bis 8 sowie 10 festgelegt.
 
 Die einzelnen Grundstücke werden in Beitragsklassen eingeteilt, welche je
 nach Grösse der Vorteile abzustufen sind, die der Strassenbau für die betreffenden Grundstücke hat.
-SRSZ 31.1.2000
+SRSZ 1.1.2015
 
 3
 
@@ -207,11 +208,14 @@ einzelnen Grundstückes.
 1
 
 Führen die vorstehenden Bemessungsregeln im Einzelfall wegen besonderer
-Verhältnisse zu einem unbilligen, dem wirtschaftlichen Sondervorteil nicht entsprechenden Ergebnis, so ist die massgebende Nutzfläche angemessen herabzusetzen oder zu erhöhen.
+Verhältnisse zu einem unbilligen, dem wirtschaftlichen Sondervorteil nicht
+entsprechenden Ergebnis, so ist die massgebende Nutzfläche angemessen
+herabzusetzen oder zu erhöhen.
 2
 Besondere Verhältnisse können namentlich vorliegen, wenn:
 a) die zulässige Nutzung aus Gründen des Natur-, Landschafts- oder Ortsbildschutzes oder aus andern objektiven Gründen nicht erreicht werden kann;
-b) eine für die bestehende Überbauung genügende Erschliessungsstrasse wegen des Anschlusses von Neubaugebieten ausgebaut werden muss;
+b) eine für die bestehende Überbauung genügende Erschliessungsstrasse
+wegen des Anschlusses von Neubaugebieten ausgebaut werden muss;
 c) bereits eine über dem zulässigen Mass liegende Nutzung besteht;
 d) nach den Umständen anzunehmen ist, dass die zulässige Mehrnutzung
 bereits überbauter Grundstücke nicht realisiert werden wird. Vorbehalten
@@ -248,9 +252,7 @@ IV. Schluss- und Übergangsbestimmungen
 Änderung von Erlassen
 
 Die nachstehenden Erlasse werden wie folgt geändert:
-a) Verordnung vom 2. April 1964 über den Bau und Unterhalt der Strassen
-
-3
+a) Verordnung vom 2. April 1964 über den Bau und Unterhalt der Strassen 4
 
 § 48 Abs. 2
 wird aufgehoben.
@@ -261,62 +263,78 @@ Die Anlage neuer sowie der Ausbau bestehender Zugänge und Zufahrten zu
 2
 Die Bewilligung ist zu versagen, wenn die Anlage den Gemeingebrauch erheblich behindern oder die Verkehrssicherheit gefährden würde.
 b) Verordnung vom 17. September 1981 über Staatsbeiträge an öffentliche
-4
-Strassen und Wege
+Strassen und Wege 5
 
 § 5 Abs. 2 (neu)
 2
 Massgebend für die Höhe des Kantonsbeitrages nach §§ 6 und 8 sind die
 Kosten, die der Strasseneigentümer selbst zu tragen hat.
-c) Verordnung vom 28. Juni 1979 über die Flurgenossenschaften
-
-5
+c) Verordnung vom 28. Juni 1979 über die Flurgenossenschaften 6
 
 § 7 Abs. 2
 2
 Auf die Verteilung der Baukosten von Strassen und Wegen finden die Bestimmungen der Verordnung über Grundeigentümerbeiträge an Verkehrsanlagen
 sinngemäss Anwendung. Die Unterhaltskosten werden unter Berücksichtigung
 der Benützungsintensität und der Wegstrecke verlegt.
-§ 15
+§ 15 7
 
 Übergangsbestimmung
 
-Diese Verordnung findet auf Verkehrsanlagen Anwendung, die im Zeitpunkt des
+Dieser Erlass findet auf Verkehrsanlagen Anwendung, die im Zeitpunkt des
 Inkrafttretens noch nicht fertig erstellt sind und für die das Beitragsverfahren
 noch nicht eingeleitet ist.
-§ 16
+§ 16 8
 
-Referendum, Inkrafttreten
+Referendum, Publikation, Inkrafttreten
 
 1
 
-Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der
-Kantonsverfassung unterstellt.
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 2
-Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-6
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
+des Inkrafttretens.9
 
-1
-2
-
-GS 18-25.
-SRSZ 400.100.
-
-SRSZ 31.1.2000
+SRSZ 1.1.2015
 
 5
 
 400.220
+1
+
+Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
+18-25 mit Änderungen vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung,
+GS 23-80u) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 2397).
+2
+SRSZ 400.100.
 3
 
-SRSZ 442.110.
-SRSZ 442.220.
-5
-SRSZ 213.110.
-6
-In Kraft getreten am 1. Juni 1990 (Abl 1990 428).
+Fassung vom 25. September 2013.
+
 4
+
+SRSZ 442.110.
+
+5
+
+SRSZ 442.220.
+
+6
+
+SRSZ 213.110.
+
+7
+
+Fassung vom 25. September 2013.
+
+8
+
+Abs. 1 und 2 in der Fassung vom 25. September 2013; Überschrift und Abs. 3 in der Fassung
+vom 17. Dezember 2013.
+9
+In Kraft getreten am 1. Juni 1990 (Abl 1990 428); Änderungen vom 25. September 2013 am
+1. Januar 2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013
+2974) in Kraft getreten.
 
 6
