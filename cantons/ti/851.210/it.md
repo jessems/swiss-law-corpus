@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "851.210"
 title: "Regolamento della legge di applicazione della legge federale 6 ottobre 2006 concernente le prestazioni complementari all’assicurazione federale per la vecchiaia, i superstiti e l’invalidità"
 lang: "it"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/100640/it"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/100643/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19624"
 format: "pdf"
 ---
@@ -58,19 +58,24 @@ La quota per le spese di mantenimento corrisponde all’importo previsto per il 
 dell’articolo 11 cpv. 2 dell’Ordinanza sull’assicurazione per la vecchiaia e per i superstiti del 31
 ottobre 1947 (OAVS).
 Spese di trasporto (art. 22 cpv. 4 LaLPC)
+1
+1In caso di utilizzo dell’automobile privata, le spese sono rimborsate in ragione di:
 Art. 6
-Per l’utilizzo di altri mezzi di trasporto le spese sono rimborsate secondo i parametri
-seguenti:
-a) in caso di utilizzo dell’automobile privata (consegna o ammortizzazione da parte
-dell’assicurazione invalidità), in ragione di 25 centesimi al chilometro;
-b) in caso di utilizzo dell’automobile privata, in ragione di 65 centesimi al chilometro al massimo;
+a) 65 centesimi al chilometro al massimo;
 
 1
 
-c)
+Art. modificato dal R 11.2.2014; in vigore dal 1.1.2014 - BU 2014, 102.
 
-in caso di utilizzo di un taxi, in ragione delle spese effettive sostenute.
+b)
 
+25 centesimi al chilometro per automobili oggetto di consegna o di ammortizzazione, da parte
+dell’assicurazione invalidità.
+2In caso di utilizzo di altri mezzi di trasporto, le spese sono rimborsate al massimo fino a
+concorrenza delle tariffe applicabili per i trasporti da parte dei servizi d’appoggio, riconosciuti dalla
+legge sull’assistenza e cura a domicilio del 30 novembre 2010 (LACD).
+3L’impedimento ad utilizzare un mezzo di trasporto pubblico deve essere prescritto da
+certificazione medica.
 Mezzi ausiliari riconosciuti (art. 23 LaLPC)
 Art. 7
 I beneficiari di prestazioni complementari hanno diritto al rimborso delle spese
@@ -126,12 +131,14 @@ domicilio;
 5. letti azionati elettricamente, se è confermato dal medico che il letto azionato elettricamente è
 indispensabile per la cura a domicilio;
 6. seggette;
-7. sedie per persone affette da cossartrosi;
-8. potenze collegate al letto d’ospedale.
+
+7.
+8.
+
+sedie per persone affette da cossartrosi;
+potenze collegate al letto d’ospedale.
 TITOLO III
 Agenzia AVS
-
-2
 
 Collaborazione (art. 27 e 28 LaLPC)
 1L’agenzia AVS competente assiste nella compilazione del formulario le persone che,
@@ -165,12 +172,10 @@ Disposizione finale
 1Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
 Art. 14
 esecutivi del Cantone Ticino.
-2Previa approvazione federale1, il regolamento entra in vigore dal 1° gennaio 2008.
+2Previa approvazione federale2, il regolamento entra in vigore dal 1° gennaio 2008.
 
 Pubblicato nel BU 2008, 106.
 
-1
+2
 
 Approvazione federale: 4 febbraio 2008 - BU 2008, 108.
-
-3
