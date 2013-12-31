@@ -3,37 +3,26 @@ jurisdiction: "SZ"
 number: "143.310"
 title: "Gesetz über Ruhegehälter der Mitglieder des Regierungsrates"
 lang: "de"
-version: "1995-01-01"
-source: "https://www.lexfind.ch/tolv/83499/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83502/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16910"
 format: "pdf"
 ---
 
 143.310
-Verordnung über Ruhegehälter der Mitglieder des Regierungsrates
+Gesetz über Ruhegehälter der Mitglieder des Regierungsrates
 
 1
 
 (Vom 27. März 1958)
 
-Der Kantonsrat des Kantons Schwyz,
-2
-
-gestützt auf § 40 lit. d der Kantonsverfassung ,
-
-beschliesst:
-§1
-
-3
-
+Der Kantonsrat des Kantons Schwyz beschliesst:
+§12
 Mitglieder des Regierungsrates, die nach wenigstens vierjähriger Bekleidung des
 Amtes aus der Behörde ausscheiden, haben Anspruch auf ein Ruhegehalt, wenn
 in diesem Zeitpunkt die Summe der Lebensjahre und der doppeltgezählten
 Amtsjahre wenigstens 65 ausmacht.
-§2
-
-4
-
+§23
 1
 
 Das Ruhegehalt beträgt nach vollendeten vier Amtsjahren 20% der anrechenbaren Besoldung.
@@ -43,62 +32,55 @@ der anrechenbaren Besoldung.
 3
 Bruchteile von mehr als sechs Monaten in der Amtsdauer zählen als ganze
 Jahre.
-§3
-
-5
-
+§34
 Als anrechenbare Besoldung gilt ein Gehalt von Fr. 25’000.- jährlich.
 §4
-Übt ein ehemaliges Mitglied des Regierungsrates eine Tätigkeit aus, deren Ertrag zusammen mit seinem Ruhegehalt und seiner Rente aus der Alters- und
+Übt ein ehemaliges Mitglied des Regierungsrates eine Tätigkeit aus, deren
+Ertrag zusammen mit seinem Ruhegehalt und seiner Rente aus der Alters- und
 Hinterlassenenversicherung die Jahresbesoldung eines vollamtlich tätigen Regierungsratsmitgliedes übersteigt, so wird das Ruhegehalt um den Mehrbetrag
 gekürzt.
-§5
-
-6
-
+§55
 1
 
 Die Witwe eines im Amte oder nach Übertritt in den Ruhestand verstorbenen
 Regierungsratsmitgliedes hat für die Dauer des Witwenstandes Anspruch auf
 50% des Ruhegehaltes des Verstorbenen.
 2
-Waisen beziehen bis zum vollendeten 20. Altersjahr je 15%, gesamthaft höchstens 60%, Doppelwaisen je 20%, gesamthaft höchstens 80% des Ruhegehaltes ihres Vaters.
+Waisen beziehen bis zum vollendeten 20. Altersjahr je 15%, gesamthaft
+höchstens 60%, Doppelwaisen je 20%, gesamthaft höchstens 80% des Ruhegehaltes ihres Vaters.
 §6
 1
 
-Trifft beim Tode eines verheirateten oder verwitweten Regierungsratsmitgliedes
-die Voraussetzung von § 1 nicht zu, so kann der Regierungsrat alljährlich wie-
-
-SRSZ 31.1.2000
+Trifft beim Tode eines verheirateten oder verwitweten Regierungsratsmitgliedes die Voraussetzung von § 1 nicht zu, so kann der Regierungsrat alljährlich
+wiederkehrende Leistungen an die Witwe und an Waisen nach Massgabe von § 5
+und unter Zugrundelegung eines Ruhegehaltes des Verstorbenen von höchstens
+einem Drittel der anrechenbaren Besoldung bewilligen.
+SRSZ 1.1.2015
 
 1
 
 143.310
-derkehrende Leistungen an die Witwe und an Waisen nach Massgabe von § 5
-und unter Zugrundelegung eines Ruhegehaltes des Verstorbenen von höchstens
-einem Drittel der anrechenbaren Besoldung bewilligen.
 2
+
 Scheidet ein Mitglied des Regierungsrates wegen dauernder Krankheit oder
-Invalidität aus der Behörde aus und ist die Voraussetzung von § 1 dieser Verordnung nicht erfüllt, so kann ihm der Regierungsrat ein Ruhegehalt von höchstens
-einem Drittel der anrechenbaren Besoldung zuerkennen, falls sonst für das
-ehemalige Regierungsratsmitglied eine wirtschaftliche Notlage entsteht.
+Invalidität aus der Behörde aus und ist die Voraussetzung von § 1 nicht erfüllt,
+so kann ihm der Regierungsrat ein Ruhegehalt von höchstens einem Drittel der
+anrechenbaren Besoldung zuerkennen, falls sonst für das ehemalige Regierungsratsmitglied eine wirtschaftliche Notlage entsteht.
 3
 Der Regierungsrat kann in diesen Fällen statt wiederkehrender Leistungen eine
 einmalige Leistung zuerkennen. die deren Barwert nicht übersteigen darf.
-§7
-
-7
-
+§76
 1
 
 Die amtierenden Mitglieder des Regierungsrates zahlen eine jährliche Prämie
 von 6% der nach § 3 anrechenbaren Besoldung in einen Fonds, der vom Finanzdepartement verwaltet wird.
 2
-Der Kanton leistet an den Fonds zulasten der allgemeinen Staatsrechnung eine
-jährliche Prämie von 7½ % der nach § 3 anrechenbaren Besoldung.
+Der Kanton leistet an den Fonds zulasten der allgemeinen Staatsrechnung
+eine jährliche Prämie von 7½ % der nach § 3 anrechenbaren Besoldung.
 §8
 Prämienleistungen eines Regierungsratsmitgliedes, welches gemäss § 1 beim
-Ausscheiden aus dem Amt noch keinen Anspruch auf Ruhegehalt oder Hinterbliebenen-Renten erlangt, werden samt Zins (Sparkassazinsfuss) ihm oder seinen gesetzlichen Erben zurückbezahlt.
+Ausscheiden aus dem Amt noch keinen Anspruch auf Ruhegehalt oder Hinterbliebenen-Renten erlangt, werden samt Zins (Sparkassazinsfuss) ihm oder
+seinen gesetzlichen Erben zurückbezahlt.
 §9
 1
 
@@ -110,54 +92,76 @@ zulasten des Fonds.
 Soweit die Mittel des Fonds zur Ausrichtung der Ruhegehälter und Hinterbliebenen-Renten sowie zur Rückzahlung von Prämien nicht reichen, wird der Fehlbetrag während des Jahres aus der allgemeinen Staatsrechnung vorgeschossen
 und per Jahresabschluss zulasten der allgemeinen Staatsrechnung gedeckt.
 § 10
-Die Amtsjahre vor Inkrafttreten dieser Verordnung, für welche nicht bis längstens
+Die Amtsjahre vor Inkrafttreten dieses Erlasses, für welche nicht bis längstens
 am 1. August 1960 rückwirkend die Prämien gemäss § 7 entrichtet werden,
 fallen für die Ermittlung des Anspruches und für die Festsetzung des Ansatzes
 des Ruhegehaltes ausser Betracht.
-§ 11
-
-8
-
+§ 11 7
 In die Ruhegehälter nach § 2 und in die Hinterlassenenrenten nach § 5 wird auf
 den 30. September 1977 eine Teuerungszulage von 68,6 Prozent eingebaut. Im
+übrigen wird für die nach dem 1. Oktober 1977 eingetretene Teuerung ein Teuerungsausgleich gewährt, sobald sich der Landesindex der Konsumentenpreise
+(Basis: September 1977 = 100) um drei Punkte verändert hat. Der Teuerungsausgleich wird jeweils auf den folgenden 1. Januar wirksam und beträgt monatlich für drei Indexpunkte:
 2
 
 143.310
-übrigen wird für die nach dem 1. Oktober 1977 eingetretene Teuerung ein Teuerungsausgleich gewährt, sobald sich der Landesindex der Konsumentenpreise
-(Basis: September 1977 = 100) um drei Punkte verändert hat. Der Teuerungsausgleich wird jeweils auf den folgenden 1. Januar wirksam und beträgt monatlich für drei Indexpunkte:
-a) Fr. 45.- für den verheirateten oder verwitweten Ruhegehaltsbezüger;
-b) Fr. 36.- für den ledigen Ruhegehaltsbezüger;
-c) Fr. 28.- für die rentenberechtigte Witwe;
-d) Fr. 8.- für die rentenberechtigte Waise;
-e) Fr. 16.- für die rentenberechtigte Doppelwaise.
-§ 12
+a)
+b)
+c)
+d)
+e)
+
+Fr. 45.- für den verheirateten oder verwitweten Ruhegehaltsbezüger;
+Fr. 36.- für den ledigen Ruhegehaltsbezüger;
+Fr. 28.- für die rentenberechtigte Witwe;
+Fr. 8.- für die rentenberechtigte Waise;
+Fr. 16.- für die rentenberechtigte Doppelwaise.
+
+§ 12 8
 1
 
-Diese Verordnung wird nach § 31 Abs. 1 der Kantonsverfassung dem fakultativen Referendum unterstellt.
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 2
-Sie tritt nach Ablauf der Referendumsfrist mit Wirkung ab 1. Juli 1958 in
-Kraft.
+Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+3
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens. 9
 § 13
 Der Regierungsrat ist mit dem Vollzug beauftragt.
 1
 
-GS 14-109 mit Abänderungen vom 14. Dezember 1971 (GS 16-101), vom 24. Oktober 1973
-(GS 16-356), vom 4. Dezember 1980 (GS 17-274) und vom 15. Dezember 1994 (GS 18-534).
+Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
+14-109 mit Abänderungen vom 14. Dezember 1971 (GS 16-101), vom 24. Oktober 1973 (GS
+16-356), vom 4. Dezember 1980 (GS 17-274), vom 15. Dezember 1994 (GS 18-534) und vom
+17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 2
-SRSZ 100.000.
+Fassung vom 14. Dezember 1971.
 3
+
 Fassung vom 14. Dezember 1971.
+
 4
-Fassung vom 14. Dezember 1971.
-5
+
 Fassung vom 24. Oktober 1973.
+
+5
+
+Fassung vom 14. Dezember 1971.
+
 6
+
 Fassung vom 14. Dezember 1971.
+
 7
-Fassung vom 14. Dezember 1971.
-8
+
 Fassung vom 15. Dezember 1994; in Kraft getreten am 1. Januar 1995 (AbI 1995 138).
 
-SRSZ 31.1.2000
+8
+
+Fassung vom 17. Dezember 2013.
+
+9
+
+Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+
+SRSZ 1.1.2015
 
 3
