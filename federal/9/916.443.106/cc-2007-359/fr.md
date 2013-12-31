@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2013-12-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20131217/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20131217-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 17 décembre 2013)
+du 16 mai 2007 (Etat le 1er janvier 2014)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -84,10 +84,9 @@ Conditions d’importation et de transit
 1 Les actes de l’Union européenne (UE) relatifs aux conditions d’importation et de
 
 transit figurent à l’annexe 1.
-2 En l’absence de réglementations de l’UE, l’office vétérinaire fédéral fixe les condi-
+2 En l’absence de réglementations de l’UE, l’Office fédéral de la sécurité alimentaire
 
-tions d’importation et de transit. Il les fixe en accord avec l’office fédéral de la santé
-publique lorsqu’elles sont applicables aux denrées alimentaires d’origine animale.
+et des affaires vétérinaires fixe les conditions d’importation et de transit.9
 Art. 4
 
 Certificats additionnels
@@ -95,8 +94,8 @@ Certificats additionnels
 1 En vertu de l’annexe 11, appendice 2, de l’accord du 21 juin 1999 entre la Confé-
 
 dération suisse et la Communauté européenne relatif aux échanges de produits
-agricoles (Accord)9, un certificat additionnel est requis pour importer des animaux
-des espèces ci-desssous en provenance des Etats membres de l’UE:10
+agricoles (Accord)10, un certificat additionnel est requis pour importer des animaux
+des espèces ci-desssous en provenance des Etats membres de l’UE:11
 a.
 
 animaux de l’espèce bovine: un certificat attestant qu’ils sont indemnes
@@ -120,48 +119,55 @@ certificat Traces.
 3 Si les animaux sont importés en provenance de pays tiers, le vétérinaire officiel
 
 doit émettre un certificat additionnel donnant les garanties de police des épizooties
-figurant à l’al. 1. Le texte du certificat additionnel est publié sur Internet11.
-Art. 512
+figurant à l’al. 1. Le texte du certificat additionnel est publié sur Internet12.13
+Art. 514
 
 Contrôles du Service vétérinaire de frontière
 
 L’obligation de soumettre au contrôle vétérinaire de frontière les lots importés en
 Suisse par voie aérienne en provenance de pays tiers est régie par la décision
 2007/275/CE de la Commission du 17 avril 2007 relative aux listes des animaux et
-des produits devant faire l’objet de contrôles aux postes d’inspection frontaliers
-conformément aux directives du Conseil 91/496/CEE et 97/78/CE13.
 
 8
 9
+
 10
 11
 12
 13
 
+14
+
 2
 
 Nouvelle teneur selon le ch. I de l’O du DFI du 13 fév. 2012, en vigueur depuis le
 1er mars 2012 (RO 2012 807).
+Nouvelle teneur selon le ch. I 2 de l’O du DFI du 11 nov. 2013 (Réorganisation de la
+sécurité alimentaire et des affaires vétérinaires), en vigueur depuis le 1er janv. 2014
+(RO 2013 4139).
 RS 0.916. 026.81
 Nouvelle teneur selon le ch. I de l’O du DFI du 13 fév. 2012, en vigueur depuis le
 1er mars 2012 (RO 2012 807).
-www.bvet.admin.ch/ein_ausfuhr/?lang=fr
+www.blv.admin.ch > Thèmes > Affaires internationales > Importation
+Nouvelle teneur selon le ch. I 2 de l’O du DFI du 11 nov. 2013 (Réorganisation de la
+sécurité alimentaire et des affaires vétérinaires), en vigueur depuis le 1er janv. 2014
+(RO 2013 4139).
 Nouvelle teneur selon le ch. I de l’O du DFI du 13 fév. 2012, en vigueur depuis le
 1er mars 2012 (RO 2012 807).
-JO L 116 du 4.5.2007, p. 9; modifiée en dernier lieu par la D d’exécution 2012/31/UE,
-JO L 21 du 24.1.2012, p. 1.
 
 O sur les contrôles OITE
 
-Art. 5a14
-
 916.443.106
+
+des produits devant faire l’objet de contrôles aux postes d’inspection frontaliers
+conformément aux directives du Conseil 91/496/CEE et 97/78/CE15.
+Art. 5a16
 
 Importations et transit soumis à des charges spéciales
 
 Les produits animaux visés à l’art. 8, al. 1, let. a OITPA, assortis des charges spéciales fixées à l’art. 8, al. 2 à 4 OITPA, à respecter au moment de l’importation, sont
 mentionnés à l’annexe 3.
-Art. 5b15
+Art. 5b17
 
 Importation dans le trafic voyageurs
 
@@ -175,19 +181,22 @@ Art. 6
 Modification du droit en vigueur
 
 Les ordonnances ci-dessous sont modifiées comme suit:
-…16
-Art. 717
+…18
+Art. 719
 Art. 8
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 2007.
 
-14
 15
 16
 17
+18
+19
 
+JO L 116 du 4.5.2007, p. 9; modifiée en dernier lieu par la D d’exécution 2012/31/UE,
+JO L 21 du 24.1.2012, p. 1.
 Introduit par le ch. I de l’O du DFI du 27 août 2008, en vigueur depuis le 1er oct. 2008
 (RO 2008 4443).
 Introduit par le ch. I de l’O du DFI du 8 avril 2009, en vigueur depuis le 1er mai 2009
@@ -202,7 +211,7 @@ Abrogé par le ch. I de l’O du DFI du 31 oct. 2008, avec effet au 1er janv. 20
 
 Production agricole
 
-Annexe 118
+Annexe 120
 (art. 3, al. 1)
 
 Actes de l’UE relatifs aux conditions d’importation et de transit
@@ -254,7 +263,7 @@ décision 2005/432/CE, JO L 312 du 30.11.2007, p. 49;
 modifiée en dernier lieu par la décision d’exécution
 2013/436/UE, JO L 220 du 17.8.2013, p. 46.
 
-18
+20
 
 4
 
@@ -1375,9 +1384,9 @@ d’Australie, version du JO L 55 du 25.2.2006, p. 44.
 
 Production agricole
 
-Annexe 219
+Annexe 221
 
-19
+21
 
 20
 
@@ -1388,7 +1397,7 @@ Abrogée par le ch. II de l’O du DFI du 31 oct. 2008, avec effet au 1er janv. 
 
 O sur les contrôles OITE
 
-Annexe 320
+Annexe 322
 (art. 5a)
 
 Produits animaux dont l’importation est soumise
@@ -1402,7 +1411,7 @@ Source
 familiers destinés à la vente directe ou pour les sous-produits
 animaux devant servir à l’alimentation des animaux à fourrure,
 destinés à être expédiés ou à transiter selon l’annexe XV du
-règlement (UE) no 142/201121,
+règlement (UE) no 142/201123,
 2. Certificat sanitaire 3(F) pour les sous-produits animaux devant
 servir à la fabrication d’aliments pour animaux familiers et
 destinés à être expédiés ou à transiter selon l’annexe XV du
@@ -1424,9 +1433,9 @@ animaux ou en dehors de la chaîne alimentaire animale et
 destinés à être expédiés ou à transiter selon l’annexe XV du
 règlement (UE) no 142/2011,
 
-20
+22
 
-21
+23
 
 valable à
 partir du
@@ -1449,13 +1458,12 @@ jusqu’au
 Introduite par le ch. II de l’O du DFI du 27 août 2008 (RO 2008 4443). Nouvelle teneur
 selon le ch. I al. 2 de l’O de l’OVF du 22 avril 2013, en vigueur depuis le 26 avril 2013
 (RO 2013 1263).
-Règlement (UE) no 142/2011 de la Commission du 25 février 2011 portant application du
-Règlement (CE) no 1069/2009 du Parlement européen et du Conseil établissant des règles
-sanitaires applicables aux sous-produits animaux et produits dérivés non destinés à la
-consommation humaine et portant application de la directive 97/78/CE du Conseil en ce
-qui concerne certains échantillons et articles exemptés des contrôles vétérinaires effectués
-aux frontières en vertu de cette directive, JO L 54 du 26.2.2011, p. 1; modifié en dernier
-lieu par le règlement (UE) no 294/2013, JO L 98 du 6.4.2013, p. 1.
+R (UE) no 142/2011 de la Commission du 25 février 2011 portant application du R (CE)
+no 1069/2009 du Parlement européen et du Conseil établissant des règles sanitaires applicables aux sous-produits animaux et produits dérivés non destinés à la consommation
+humaine et portant application de la directive 97/78/CE du Conseil en ce qui concerne
+certains échantillons et articles exemptés des contrôles vétérinaires effectués aux
+frontières en vertu de cette directive, JO L 54 du 26.2.2011, p. 1; modifié en dernier lieu
+par le R (UE) no 294/2013, JO L 98 du 6.4.2013, p. 1.
 
 21
 
@@ -1495,7 +1503,7 @@ jusqu’au
 
 O sur les contrôles OITE
 
-Annexe 422
+Annexe 424
 (art. 5b)
 
 Importation de produits animaux dans le trafic voyageurs
@@ -1588,7 +1596,7 @@ Tous
 
 11.
 
-22
+24
 
 Extraits de malt et préparations
 alimentaires de farines, gruaux,

@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2013-12-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20131217/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20131217-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 17 dicembre 2013)
+del 16 maggio 2007 (Stato 1° gennaio 2014)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -83,11 +83,9 @@ Condizioni di importazione e transito
 1 I testi normativi dell’Unione europea (UE) concernenti le condizioni di importa-
 
 zione e transito sono elencati nell’allegato 1.
-2 In mancanza di disposizioni dell’UE, l’Ufficio federale di veterinaria stabilisce le
+2 In mancanza di disposizioni dellʼUE, lʼUfficio federale della sicurezza alimentare e
 
-condizioni di importazione e transito. Per quanto concerne le derrate alimentari di
-origine animale, esso stabilisce le condizioni di importazione e transito d’intesa con
-l’Ufficio federale della sanità pubblica.
+di veterinaria stabilisce le condizioni di importazione e transito.9
 Art. 4
 
 Certificati complementari
@@ -96,8 +94,8 @@ Certificati complementari
 
 l’importazione delle seguenti specie animali provenienti da Stati membri
 dell’UE è richiesto un certificato complementare conformemente all’allegato 11
-appendice 2 dell’Accordo del 21 giugno 19999 tra la Confederazione Svizzera e la
-Comunità europea sul commercio di prodotti agricoli (Accordo):10
+appendice 2 dell’Accordo del 21 giugno 199910 tra la Confederazione Svizzera e la
+Comunità europea sul commercio di prodotti agricoli (Accordo):11
 a.
 
 animali della specie bovina: un certificato attestante che gli animali sono indenni da IBR/IPV (cap. I B n. 6 dell’Accordo);
@@ -118,31 +116,36 @@ ciale nel certificato Traces.
 3 Se gli animali provengono da Paesi terzi, occorre che il veterinario ufficiale rilasci
 
 un certificato complementare contenente le garanzie di polizia sanitaria di cui al
-capoverso 1. Il testo del certificato complementare è pubblicato in Internet11.
-Art. 512
+capoverso 1. Il testo del certificato complementare è pubblicato in Internet12.13
+Art. 514
 
 Controllo da parte del servizio veterinario di confine
 
 L’obbligo di controllo da parte del servizio veterinario di confine per le partite
 provenienti da Paesi terzi e importate per via aerea è disciplinato dalla decisione
-2007/275/CE della Commissione, del 17 aprile 200713, relativa agli elenchi di animali e prodotti da sottoporre a controlli presso i posti d’ispezione frontalieri a norma
+2007/275/CE della Commissione, del 17 aprile 200715, relativa agli elenchi di animali e prodotti da sottoporre a controlli presso i posti d’ispezione frontalieri a norma
 delle direttive del Consiglio 91/496/CEE e 97/78/CE.
-
 8
 9
 10
 11
 12
 13
+14
+15
 
 2
 
 Nuovo testo giusta il n. I dell’O del DFI del 13 feb. 2012, in vigore dal 1° mar. 2012
 (RU 2012 807).
+Nuovo testo giusta il n. I 2 dell’O del DFI dell’11 nov. 2013 (Riorganizzazione del settore
+della sicurezza alimentare e della veterinaria), in vigore dal 1° gen. 2014 (RU 2013 4139).
 RS 0.916.026.81
 Nuovo testo giusta il n. I dell’O del DFI del 13 feb. 2012, in vigore dal 1° mar. 2012
 (RU 2012 807).
-www.bvet.admin.ch/ein_ausfuhr/?lang=it
+www.blv.admin.ch > Temi > Affari internazionali > Importazione
+Nuovo testo giusta il n. I 2 dell’O del DFI dell’11 nov. 2013 (Riorganizzazione del settore
+della sicurezza alimentare e della veterinaria), in vigore dal 1° gen. 2014 (RU 2013 4139).
 Nuovo testo giusta il n. I dell’O del DFI del 13 feb. 2012, in vigore dal 1° mar. 2012
 (RU 2012 807).
 GU L 116 del 4.5.2007, pag. 9; modificata in ultimo dalla decisione di esecuzione
@@ -150,7 +153,7 @@ GU L 116 del 4.5.2007, pag. 9; modificata in ultimo dalla decisione di esecuzion
 
 O sui controlli OITE
 
-Art. 5a14
+Art. 5a16
 
 916.443.106
 
@@ -158,7 +161,7 @@ Importazione e transito soggetti a oneri particolari
 
 I prodotti animali di cui all’articolo 8 capoverso 1 lettera a OITPA ai quali al momento dell’importazione si applicano oneri particolari secondo l’articolo 8 capoversi
 2–4 OITPA sono elencati nell’allegato 3.
-Art. 5b15
+Art. 5b17
 
 Importazione nel traffico turistico
 
@@ -173,18 +176,18 @@ Art. 6
 Modifica del diritto vigente
 
 Le seguenti ordinanze sono modificate come segue.
-…16
-Art. 717
+…18
+Art. 719
 Art. 8
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2007.
 
-14
-15
 16
 17
+18
+19
 
 Introdotto dal n. I dell’O del DFI del 27 ago. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4443).
@@ -200,7 +203,7 @@ Abrogato dal n. I dell’O del DFI del 31 ott. 2008, con effetto dal 1° gen. 20
 
 Produzione agricola
 
-Allegato 118
+Allegato 120
 (art. 3 cpv. 1)
 
 Testi normativi dell’UE concernenti le condizioni di
@@ -252,7 +255,7 @@ umano e abroga la decisione 2005/432/CE, GU L 312 del
 modificata in ultimo dalla decisione di esecuzione
 2013/436/UE, GU L 220 del 17.8.2013, pag. 46.
 
-18
+20
 
 4
 
@@ -1359,9 +1362,9 @@ della GU L 55 del 25.2.2006, pag. 44.
 
 Produzione agricola
 
-Allegato 219
+Allegato 221
 
-19
+21
 
 20
 
@@ -1372,7 +1375,7 @@ Abrogato dal n. II dell’O del DFI del 31 ott. 2008, con effetto dal 1° gen. 2
 
 O sui controlli OITE
 
-Allegato 320
+Allegato 322
 (art. 5a)
 
 Prodotti animali la cui importazione è soggetta a oneri
@@ -1385,7 +1388,7 @@ Fonte
 per animali da compagnia destinati alla vendita diretta o di
 sottoprodotti di origine animale per l’alimentazione di animali
 da pelliccia secondo l’allegato XV del regolamento (UE)
-n. 142/201121.
+n. 142/201123.
 2. Certificato 3(F) per la spedizione / il transito di sottoprodotti di
 origine animale destinati alla fabbricazione di alimenti per
 animali da compagnia secondo l’allegato XV del regolamento
@@ -1407,8 +1410,8 @@ non destinati al consumo umano, da utilizzare come mangimi o
 per usi esterni alla catena dei mangimi secondo l’allegato XV
 del regolamento (UE) n. 142/2011
 
-20
-21
+22
+23
 
 valido dal
 
@@ -1466,7 +1469,7 @@ valido fino al
 
 O sui controlli OITE
 
-Allegato 422
+Allegato 424
 (art. 5b)
 
 Importazione nel traffico turistico di prodotti animali
@@ -1560,7 +1563,7 @@ Tutti
 
 ex 1902
 
-22
+24
 
 Introdotto dal n. II dell’O del DFI dell’8 apr. 2009 (RU 2009 1619). Aggiornato dal n. I
 dell’O dell’UFV del 26 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 2129).
