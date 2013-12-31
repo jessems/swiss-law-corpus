@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997"
 title: "Ordonnance du 19 juin 1995 sur la réception par type des véhicules routiers (ORT)"
 short: "ORT"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20130101-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la réception par type des véhicules routiers
 741.511
 
 (ORT)
-du 19 juin 1995 (Etat le 1er janvier 2013)
+du 19 juin 1995 (Etat le 1er janvier 2014)
 
 Le Conseil fédéral suisse,
 vu les art. 12, 103, 104d, al. 5, et 106 de la loi fédérale du 19 décembre 1958
@@ -142,7 +142,7 @@ Introduite par le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév.
 Introduite par le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007
 (RO 2007 95).
 
-Réception par type des véhicules routiers
+Réception par type des véhicules routiers. O
 
 741.511
 
@@ -286,7 +286,7 @@ Nouvelle teneur selon le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1e
 Introduit par le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007
 (RO 2007 95).
 
-Réception par type des véhicules routiers
+Réception par type des véhicules routiers. O
 
 Art. 7
 
@@ -439,7 +439,7 @@ Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000, en vigueur depuis le 1e
 Introduit par le ch. I de l’O du 6 sept. 2000, en vigueur depuis le 1er oct. 2000
 (RO 2000 2291).
 
-Réception par type des véhicules routiers
+Réception par type des véhicules routiers. O
 
 Art. 14
 
@@ -589,7 +589,7 @@ Abrogé par le ch. I de l’O du 6 sept. 2000 (RO 2000 2291). Nouvelle teneur se
 de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007 (RO 2007 95).
 RS 741.41
 
-Réception par type des véhicules routiers
+Réception par type des véhicules routiers. O
 
 Art. 20
 
@@ -727,7 +727,7 @@ Introduit par le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 
 Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
 (RO 2009 5805).
 
-Réception par type des véhicules routiers
+Réception par type des véhicules routiers. O
 
 b.
 
@@ -867,7 +867,7 @@ Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er 
 Introduit par le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
 (RO 2009 5805).
 
-Réception par type des véhicules routiers
+Réception par type des véhicules routiers. O
 
 Art. 31c71
 
@@ -941,18 +941,12 @@ Nouvelle teneur selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1
 
 Circulation routière
 
-b.
-
-…75;
-
+b.75 …
 c.
 
 le temps consacré au traitement administratif des documents est particulièrement élevé;
 
-d.
-
-…76
-
+d.76 …
 Art. 38
 
 Débours
@@ -1035,7 +1029,7 @@ Abrogée par le ch. I de l’O du 6 sept. 2000, en vigueur depuis le 1er oct. 20
 Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000, en vigueur depuis le 1er oct. 2000
 (RO 2000 2291).
 
-Réception par type des véhicules routiers
+Réception par type des véhicules routiers. O
 
 741.511
 
@@ -1135,7 +1129,7 @@ La présente ordonnance entre en vigueur le 1er octobre 1995.
 
 RS 741.51
 
-Réception par type des véhicules routiers
+Réception par type des véhicules routiers. O
 
 741.511
 Annexe 185
@@ -1185,16 +1179,16 @@ base d’un règlement CEE ratifié par la Suisse.
 86
 87
 
-Feux
-– les dispositifs d’éclairage et avertisseurs optiques, tant les obligatoires
-que les facultatifs;
-
+Feux:
+– les dispositifs d’éclairage et avertisseurs optiques, tant obligatoires que
+facultatifs;
 Mise à jour selon le ch. II al. 1 de l’O du 2 sept. 1998 (RO 1998 2501), le ch. II al. 2 de
 l’O du 6 sept. 2000 (RO 2000 2291), le ch. I de l’O du 3 juil. 2002 (RO 2002 3309), le ch.
 II de l’O du 21 août 2002 (RO 2002 3310), l’art. 29 al. 2 ch. 5 de l’O du 29 nov. 2002
 relative au transport des marchandises dangereuses par route (RO 2002 4212), le ch. I de
 l’O du 29 mars 2006 (RO 2006 1681), le ch. II al. 1 des O du 29 nov. 2006 (RO 2007 95)
-et du 14 oct. 2009, en vigueur depuis le 1er avril 2010 (RO 2009 5805).
+et du 14 oct. 2009 (RO 2009 5805) et le ch. I de l’O du 29 nov. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 4703).
 RS 510.710
 RS 741.41
 
@@ -1218,11 +1212,13 @@ les catadioptres prescrits.
 Font exception:
 – les feux, les dynamos et les catadioptres des cycles;
 – les lampes de travail;
-– les feux orientables selon l’art. 110, al. 3, let. a, OETV.
 – les enseignes lumineuses des taxis et les lampes permettant de contrôler
 l’utilisation du taximètre, au sens de l’art. 110, al. 2, let. b, OETV;
+– les feux orientables visés à l’art. 110, al. 3, let. a, OETV;
 – les inscriptions éclairées des véhicules de la police, au sens de
-l’art. 110, al. 3, let. c, OETV.
+l’art. 110, al. 3, let. c, OETV;
+– les feux de circulation diurne visés à l’art. 179a, al. 2, let. f, OETV;
+– les feux jaunes visés à l’art. 193, al. 1, let. s, OETV.
 2.2
 
 Dispositifs de signalisation:
@@ -1251,9 +1247,6 @@ novembre 1962 sur la circulation routière88;
 – les limiteurs de vitesse obligatoires;
 – les casques pour motocyclistes et cyclomotoristes;
 – les ceintures de sécurité pour voitures automobiles;
-– les cabines de sécurité, les cadres de sécurité et les arceaux de sécurité
-(dispositifs anti-renversement) des véhicules automobiles agricoles;
-– les points d’ancrage des ceintures de sécurité;
 
 88
 
@@ -1261,14 +1254,19 @@ novembre 1962 sur la circulation routière88;
 
 RS 741.11
 
-Réception par type des véhicules routiers
+Réception par type des véhicules routiers. O
 
+–
+–
 –
 –
 –
 
 741.511
 
+les cabines de sécurité, les cadres de sécurité et les arceaux de sécurité
+(dispositifs anti-renversement) des véhicules automobiles agricoles;
+les points d’ancrage des ceintures de sécurité;
 les extincteurs prescrits;
 les installations de radiocommunication;
 les pièces de l’électronique du véhicule ayant une influence sur ses gaz
@@ -1357,9 +1355,9 @@ Nouvelle teneur selon le ch. II al. 2 de l'O du 14 oct. 2009, en vigueur depuis 
 1er avril 2010 (RO 2009 5805).
 RS 741.41
 
-741.511
+Réception par type des véhicules routiers. O
 
-Réception par type des véhicules routiers
+741.511
 
 Organes d’expertise:
 
@@ -1527,7 +1525,7 @@ RS 741.51
 
 741.511
 
-Réception par type des véhicules routiers
+Réception par type des véhicules routiers. O
 
 4
 
@@ -1658,7 +1656,7 @@ supports de données
 Selon le volume
 du travail
 
-Réception par type des véhicules routiers
+Réception par type des véhicules routiers. O
 
 741.511
 Annexe 493
