@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Convenzione del 16 novembre 1989 contro il doping (con all.)"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20130101-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 22 settembre 19922
 Ratificata con strumento depositato dalla Svizzera il 5 novembre 1992
 Entrata in vigore per la Svizzera il 1° gennaio 1993
 
-(Stato 1° gennaio 2013)
+(Stato 1° gennaio 2014)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa, gli altri Stati Parte della Convenzione
@@ -104,11 +104,11 @@ presente Convenzione è applicabile.
 
 2
 
-Conv. contro il doping
+0.812.122.1
+
+Doping. Conv.
 
 Art. 3
-
-0.812.122.1
 
 Coordinazione interna
 
@@ -224,7 +224,7 @@ loro diritti, obblighi e rispettivi doveri, in particolare mediante l’armonizz
 
 4
 
-Conv. contro il doping
+Doping. Conv.
 
 0.812.122.1
 
@@ -352,9 +352,9 @@ Convenzione. In seguito, si riunisce ogni qual volta ciò sia necessario, su ini
 del Segretario generale o di una Parte.
 6
 
-Conv. contro il doping
-
 0.812.122.1
+
+Doping. Conv.
 
 (6) La maggioranza delle Parti costituisce il quorum necessario per la tenuta di una
 seduta del gruppo.
@@ -459,7 +459,7 @@ mese che segue lo scadere del periodo di un mese dopo la data della firma o del 
 
 8
 
-Conv. contro il doping
+Doping. Conv.
 
 0.812.122.1
 
@@ -553,19 +553,20 @@ aderirvi.
 
 10
 
-Conv. contro il doping
+Doping. Conv.
 
 0.812.122.1
 Allegato5
 
-Elenco dei divieti 2013/Codice mondiale contro il doping: agenti
+Elenco dei divieti 2014/Codice mondiale contro il doping: agenti
 dopanti e metodi di doping vietati in permanenza (in e fuori
 competizione)
 
 5
 
-L’all. non è pubblicato nella RU; l’elenco è ottenibile presso l’Ufficio federale dello sport,
-2532 Macolin (vedi RU 2013 841).
+L’all. non è pubblicato nella RU; l’«elenco dei divieti 2014/Codice mondiale contro il
+doping: agenti dopanti e metodi di doping vietati in permanenza (in e fuori competizione)» è ottenibile pressol’Ufficio federale dello sport, 2532 Macolin (vedi RU 2013 841,
+2014 895).
 
 11
 
@@ -768,7 +769,7 @@ DFAE (www.dfae.admin.ch/trattati).
 
 0.812.122.1
 
-Conv. contro il doping
+Doping. Conv.
 
 Stati partecipanti
 
