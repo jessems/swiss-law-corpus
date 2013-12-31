@@ -1,160 +1,74 @@
 ---
 jurisdiction: "VD"
 number: "831.451"
-title: "DÉCRET reconnaissant comme personne morale la Caisse intercommunale de pensions"
+title: "DÉCRET reconnaissant comme institution de prévoyance de droit public la Caisse intercommunale de pensions (CIP)"
 lang: "fr"
-version: "1987-01-01"
-source: "https://www.lexfind.ch/tolv/105594/fr"
+version: "2014-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/831.451?id=7d319706-2d0b-4414-b772-5f52d850e8ae"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20155"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 05.09.1923, entrée en vigueur le 11.09.1923 - Etat au 01.04.2004 (en vigueur)
-
 DÉCRET
-reconnaissant comme personne morale la Caisse intercommunale de pensions
+
+reconnaissant comme institution de prévoyance de droit public la Caisse intercommunale de pensions (CIP)
+
 (DCIP)
 
-831.451
-
-du 5 septembre 1923
+du 2 juillet 2013
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
-vu le projet de décret présenté par le Conseil d'Etat
+vu le projet de loi présenté par le Conseil d'Etat
+
 décrète
 
-Art. 1 1, 2
-1
+###### Art. 1 Principes
 
-L'institution fondée par l'«Union des principales communes vaudoises» sous le titre de Caisse intercommunale de
-pensions est reconnue personne morale et a, en conséquence, la capacité civile, et, entre autres, le droit de posséder,
-d'aliéner, d'ester en droit, d'acquérir par donations entre vifs et par dispositions à cause de mort; le tout sous réserve de
-l'autorisation du Conseil d'Etat.
-2
+<sup>1</sup> La Caisse intercommunale de pensions (ci-après : CIP) est une institution de prévoyance de droit public, ayant la personnalité morale, inscrite au registre de la prévoyance professionnelle au sens de l'article 48 de la loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité (ci-après : LPP)[^1] .
 
-Elle est exemptée de tous les impôts cantonaux et communaux, y compris du droit de timbre, à l'exception:
-a. de l'impôt foncier communal sans défalcation des dettes;
-b. du droit de mutation sur les transferts immobiliers;
-c. de l'impôt sur les gains immobiliers.
+<sup>2</sup> Elle est exemptée de tous les impôts cantonaux et communaux, y compris du droit de timbre, à l'exception :
 
-Art. 2
-1
+- a. de l'impôt foncier communal sans défalcation des dettes ;
+- b. du droit de mutation sur les transferts immobiliers ;
+- c. de l'impôt sur les gains immobiliers.
 
-Les statuts et règlements généraux de cette institution seront soumis à la sanction du Conseil d'Etat, et aucune
-modification ne pourra y être apportée sans son autorisation. Ses comptes annuels seront rendus publics et soumis aussi à
-l'approbation du Conseil d'Etat.
-Art. 3
-1
+###### Art. 2 Organes de la CIP
 
-Le Conseil d'Etat est chargé de la publication et de l'exécution du présent décret, qui entrera en vigueur dès sa
-promulgation.
-Entrée en vigueur: 11.09.1923.
+<sup>1</sup> Les organes de la CIP sont :
 
-Tableau des modifications ( DCIP )
+- a. l'Assemblée des délégués, constituée paritairement ;
+- b. le Conseil d'administration en tant qu'organe suprême de la CIP au sens de la LPP[^1] .
 
-831.451
+<sup>2</sup> L'Assemblée des délégués désigne les membres du Conseil d'administration. Elle est compétente pour adopter les Statuts de la CIP, ainsi que toute modification ultérieure.
 
-en vigueur
-Etat au 01.04.2004
+<sup>3</sup> Les statuts règlent notamment les éléments essentiels de l'organisation de la CIP, le cercle des employeurs susceptibles d'être affiliés, ainsi que le financement ou les prestations de la CIP.
 
-Décret reconnaissant comme personne morale la Caisse
-intercommunale de pensions (DCIP)
-du 05.09.1923
+<sup>4</sup> Un exemplaire du rapport annuel est adressé au Conseil d'Etat.
 
-(RA/FAO 1923 133)
+###### Art. 3 Garanties
 
-EMPL :
-28.08.1923 am 427
+<sup>1</sup> Les prestations dues par la CIP sont garanties par les employeurs affiliés.
 
-1er débat :
-28.08.1923 am 433
+<sup>2</sup> La CIP bénéficie en outre de la garantie de l'ensemble des Communes qui lui sont affiliées. L'étendue de cette garantie est fixée par la LPP[^1] . Cette garantie est subsidiaire à la garantie des employeurs affiliés à la CIP.
 
-2ème débat :
-05.09.1923 pm 482
+<sup>3</sup> Les modalités relatives à la garantie des employeurs et celles relatives à la garantie de l'ensemble des Communes sont précisées dans les Statuts.
 
-831.451-01
+###### Art. 4 Responsabilité
 
-modif. en
+<sup>1</sup> La loi sur la responsabilité de l'Etat, des communes et de leurs agents[^2] n'est pas applicable à la responsabilité des organes de la CIP.
 
-(RA/FAO 1956 469)
+###### Art. 5 Abrogation
 
-EMPL :
-27.11.1956 am 577, 601
+<sup>1</sup> Le décret du 5 septembre 1923 reconnaissant comme personne morale la Caisse intercommunale de pensions est abrogé.
 
-1er débat :
-2ème débat :
-27.11.1956 am 620, pm 630, 03.12.1956 pm 788, 819
-28.11.1956 pm 739, 781
+###### Art. 6 Entrée en vigueur
 
-ev le 11.09.1923
+<sup>1</sup> Le présent décret entre en vigueur le 1er janvier 2014.
 
-(RA/FAO inconnu)
+###### Art. 7 Disposition finale
 
-ev le 01.01.1957
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution du présent décret. Il en publiera le texte conformément à l'article 84, alinéa 1, lettre a) de la Constitution cantonale et le mettra en vigueur, par voie d'arrêté, conformément à l'article 6 ci-dessus.
 
-(RA/FAO 1956 469)
-
-bloc le 05.12.1956
-
-Modifié par loi du 05.12.1956 sur les impôts communaux
-Art.
-Alinéa(s)
-En vigueur le
-2
-1
-
-Etat
-Modification
-
-831.451-02
-
-modif. en
-
-(RA/FAO 1986 163)
-
-EMPL :
-12.05.1986 pm 448
-
-1er débat :
-14.05.1986 pm 700
-
-2ème débat :
-20.05.1986 pm 822, 823
-
-Art.
-1
-
-En vigueur le
-
-Etat
-Modification
-
-3ème débat :
-05.12.1956 am 1017, 1024,
-1027
-
-historique
-
-ev le 01.01.1987
-
-(RA/FAO 1986 163)
-
-bloc le 20.05.1986
-
-Alinéa(s)
-2
-
-historique
-
-831.451
-
-Tableau des commentaires (DCIP)
-
-en vigueur
-
-lien vers acte en vigueur
-
-Décret reconnaissant comme personne morale la Caisse intercommunale de
-pensions (DCIP)
-du 05.09.1923
+[^1]: Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (RS 831.40)
+[^2]: Loi du 16.05.1961 sur la responsabilité de l’Etat, des communes et de leurs agents (BLV 170.11)
