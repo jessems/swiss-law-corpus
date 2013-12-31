@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/340"
 title: "Verordnung vom 25. Mai 2011 über die Verwendung der Bezeichnungen «Berg» und «Alp» für landwirtschaftliche Erzeugnisse und daraus hergestellte Lebensmittel (Berg- und Alp-Verordnung, BAlV)"
 short: "BAlV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/340/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-340-20130101-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/340/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-340-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 «Berg» und «Alp» für landwirtschaftliche Erzeugnisse
 und daraus hergestellte Lebensmittel
 (Berg- und Alp-Verordnung, BAlV)
-vom 25. Mai 2011 (Stand am 1. Januar 2013)
+vom 25. Mai 2011 (Stand am 1. Januar 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 14 Absatz 1 Buchstabe c und 177 Absatz 1
@@ -65,7 +65,7 @@ SR 817.02
 
 910.19
 
-Landwirtschaft
+Förderung der Landwirtschaft im Allgemeinen
 
 2. Abschnitt: Anforderungen an die Erzeugnisse
 Art. 4
@@ -91,7 +91,7 @@ Trockensubstanz, aus dem Sömmerungsgebiet oder aus dem Berggebiet stammen.
 2 Die
 
 Bezeichnung «Alp» darf für tierische Erzeugnisse nur verwendet werden,
-wenn die Anforderungen an die Fütterung nach Artikel 17 der Sömmerungsbeitragsverordnung vom 14. November 20074 erfüllt sind.
+wenn die Anforderungen an die Fütterung nach Artikel 31 der Direktzahlungsverordnung vom 23. Oktober 20134 erfüllt sind.5
 Art. 6
 
 Haltung von Schlachttieren
@@ -123,14 +123,16 @@ erfüllen.
 2 Die Bezeichnung «Alp» darf für Lebensmittel nur verwendet werden, wenn alle
 Zutaten landwirtschaftlichen Ursprungs die Anforderungen nach Artikel 4 Absatz 2
 erfüllen.
-
 3
 4
+5
 
 2
 
 SR 912.1
-SR 910.133
+SR 910.13
+Fassung gemäss Anhang 9 Ziff. 12 der Direktzahlungsverordnung vom 23. Okt. 2013, in
+Kraft seit 1. Jan. 2014 (AS 2013 4145).
 
 Berg- und Alp-Verordnung
 
@@ -195,9 +197,9 @@ zuständig ist, der die Vorverpackung oder die Etikettierung vornimmt, muss ange
 
 910.19
 
-Landwirtschaft
+Förderung der Landwirtschaft im Allgemeinen
 
-3 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung5 kann
+3 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung6 kann
 
 offizielle Zeichen nach Artikel 14 Absatz 4 des Landwirtschaftsgesetzes vom 29.
 April 1998 für die Kennzeichnung von Erzeugnissen, die den Bestimmungen dieser
@@ -231,7 +233,7 @@ Art. 11
 
 Zertifizierungsstellen
 
-Die Zertifizierungsstellen müssen nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 19966 für ihre Tätigkeit nach dieser Verordnung:
+Die Zertifizierungsstellen müssen nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 19967 für ihre Tätigkeit nach dieser Verordnung:
 a.
 
 in der Schweiz akkreditiert sein;
@@ -259,9 +261,9 @@ Inspektionsstelle zu kontrollieren.
 
 die Einhaltung der Anforderungen dieser Verordnung mindestens einmal alle vier
 Jahre durch eine vom Betrieb beauftragte Zertifizierungsstelle oder eine von dieser
-5
-
 6
+
+7
 
 4
 
@@ -331,25 +333,24 @@ Art. 15
 
 Aufhebung bisherigen Rechts
 
-Die Berg- und Alp-Verordnung vom 8. November 20067 wird aufgehoben.
+Die Berg- und Alp-Verordnung vom 8. November 20068 wird aufgehoben.
 
-7
+8
 
 [AS 2006 4833, 2008 5835]
 
 5
 
 910.19
-
 Art. 16
 
-Landwirtschaft
+Förderung der Landwirtschaft im Allgemeinen
 
 Übergangsbestimmungen
 
 1 Erzeugnisse, die die Bezeichnung «Berg» oder «Alp» enthalten, dürfen bis zum
 
-31. Dezember 2013 nach Artikel 6 der Berg- und Alp-Verordnung vom 8. November 20068 gekennzeichnet werden.
+31. Dezember 2013 nach Artikel 6 der Berg- und Alp-Verordnung vom 8. November 20069 gekennzeichnet werden.
 2 Am 1. Januar 2014 vorhandene Bestände, die nach Absatz 1 gekennzeichnet sind,
 
 dürfen noch bis zum 31. Dezember 2014 abgegeben werden.
@@ -380,7 +381,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 
-8
+9
 
 6
 
