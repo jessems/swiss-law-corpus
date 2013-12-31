@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "781.100"
 title: "Gesetz über die Förderung des öffentlichen Verkehrs"
 lang: "de"
-version: "2010-02-01"
-source: "https://www.lexfind.ch/tolv/85527/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85534/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17391"
 format: "pdf-layout"
 ---
@@ -80,9 +80,9 @@ Der Kanton richtet Beiträge aus an:
 
 Der Kantonsrat ist zuständig für:
 
-- a) die Genehmigung des Grundangebotes des regionalen öffentlichen Verkehrs nach § 2; das Grundangebot ist regelmässig auf seine Eigenwirtschaftlichkeit zu überprüfen.
+- a) die Genehmigung des Grundangebotes des regionalen öffentlichen Verkehrs nach § 2; das Grundangebot ist regelmässig auf seine Eigenwirtschaftlichkeit zu überprüfen;
 - b) die abschliessende Gewährung der Investitionshilfe nach § 5;
-- c) die abschliessende Gewährung von Investitionsbeiträgen oder -darlehen nach § 6 bis zwei Millionen Franken; Investitionsbeiträge von über zwei Millionen Franken unterstehen dem fakultativen Referendum;
+- c) die abschliessende Gewährung von Investitionsbeiträgen oder -darlehen nach § 6; für Investitionsbeiträge bleibt das Finanzreferendum nach §§ 34 oder 35 der Kantonsverfassung vorbehalten;
 - d) die Einräumung der Voranschlagskredite für die Betriebsbeiträge nach § 8.
 
 ###### § 11[^9] Regierungsrat
@@ -105,22 +105,23 @@ Das zuständige Departement bereitet die Vorlagen, Vereinbarungen und Beschlüss
 
 Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Förderung des öffentlichen Verkehrs vom 1. Juli 1976[^10] aufgehoben.
 
-###### § 14 Vollzug
+###### § 14[^11] Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz wird der Volksabstimmung unterbreitet.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bezeichnet den Zeitpunkt des Inkrafttretens.[^11]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bezeichnet den Zeitpunkt des Inkrafttretens.[^12]
 
-[^1]: GS 17-742 mit Änderung vom 24. Juni 2009 (GS 22-76)
+[^1]: GS 17-742 mit Änderungen vom 24. Juni 2009 (GS 22-76), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80w) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: Angenommen in der Volksabstimmung vom 24. April 1988 mit 17 939 Ja gegen 10 173 Nein (Abl 1988 429). Die Änderung vom 24. Juni 2009 wurde in der Volksabstimmung vom 29. November 2009 mit 33 607 Ja gegen 10 535 Nein angenommen (Abl 2009 2727).
 [^3]: Abs. 2 in der Fassung vom 24. Juni 2009.
 [^4]: Fassung vom 24. Juni 2009.
 [^5]: SR 742.101.
 [^6]: SR 151.3.
 [^7]: Überschrift und Abs. 1 in der Fassung vom 24. Juni 2009.
-[^8]: Bst. c in der Fassung vom 24. Juni 2009.
+[^8]: Bst. c in der Fassung vom 25. September 2013.
 [^9]: Bst. c neu eingefügt am 24. Juni 2009; bisherige Bst. c und d werden zu d und e.
 [^10]: GS 16-774.
-[^11]: Am 1. September 1988 in Kraft getreten (Abl 1988 746). Änderung vom 24. Juni 2009 ist am 1. Februar 2010 (Abl 2010 194) in Kraft getreten.
+[^11]: Überschrift und Abs. 1 in der Fassung vom 17. Dezember 2013.
+[^12]: Am 1. September 1988 in Kraft getreten (Abl 1988 746); Änderungen vom 24. Juni 2009 am 1. Februar 2010 (Abl 2010 194), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
