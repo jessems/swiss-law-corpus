@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "921.112"
 title: "Ausführungsbestimmungen über die Strukturverbesserungen mit Finanzhilfen"
 lang: "de"
-version: "2010-05-01"
-source: "https://www.lexfind.ch/tolv/65476/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/65478/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12678"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 921.112
 Ausführungsbestimmungen
 über die Strukturverbesserungen mit Finanzhilfen
-vom 4. März 2008 (Stand 1. Mai 2010)
+vom 4. März 2008 (Stand 1. Januar 2014)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 3 Absatz 1 Buchstabe k und l des kantonalen Landwirtschaftsgesetzes vom 25. Januar 20081),
 beschliesst:
@@ -29,13 +29,25 @@ und wirtschaftlichen Rahmenbedingungen ausgewiesen sind.
 2
 
 Es werden nur kostengünstige und zweckmässige Strukturverbesserungsmassnahmen mit Finanzhilfen unterstützt.
-Art. 2
+3
+
+Wo nachfolgend nichts anderes vermerkt, gelten die Bestimmungen der
+Bundesgesetzgebung. *
+Art. 1a *
+
+Prioritäten bei Strukturverbesserungsbeiträgen
+
 1
 
-Mindestbeträge
+Die Gewährung von Strukturverbesserungsbeiträgen erfolgt, vorbehältlich der nachfolgenden Voraussetzungen und Bestimmungen und im Rahmen der verfügbaren Mittel, grundsätzlich nach Prioritäten.
+2
 
-Für landwirtschaftliche Gebäude (miteingeschlossen Wohnbauten) sowie Bodenverbesserungen werden weder Beiträge (Bundes- und
-Kantonsleistung) noch Investitionskredite unter Fr. 20 000.– gewährt.
+Projekte mit grosser regionaler und landwirtschaftlicher Bedeutung werden in erster Priorität mit Strukturverbesserungsbeiträgen unterstützt.
+3
+
+Nachfolgend werden für gemeinschaftliche Projekte mindestens drei
+Fünftel der verfügbaren finanziellen Mittel und für einzelbetriebliche
+Projekte die restlichen verfügbaren finanziellen Mittel vorgesehen.
 
 1)
 
@@ -44,34 +56,59 @@ GDB 921.1
 OGS 2008, 23
 
 921.112
-2. Voraussetzungen für einzelbetriebliche Massnahmen
-Art. 3
+4
 
-Geltungsbereich
+Einzelbetriebliche Projekte können in Abhängigkeit der Finanzierbarkeit
+und Wirtschaftlichkeit oder aufgrund dringender bundesrechtlicher Vorschriften gegenüber anderen einzelbetrieblichen Projekten vorgezogen
+werden.
+5
+
+Zur Beurteilung der Finanzierbarkeit und Wirtschaftlichkeit erlässt das
+Amt für Landwirtschaft und Umwelt Richtlinien.
+Art. 2
+
+Mindestbeträge
 
 1
 
-Die einzelbetrieblichen Massnahmen in der Landwirtschaft umfassen Finanzhilfen des Bundes und des Kantons für landwirtschaftliche Gebäude,
-Bodenverbesserungen, Betriebsübernahmen sowie Betriebshilfen an natürliche Personen. Finanzhilfen werden nur ausgerichtet, wenn die nachfolgenden Voraussetzungen und Bestimmungen erfüllt sind.
+Für landwirtschaftliche Gebäude (miteingeschlossen Wohnbauten) sowie Bodenverbesserungen werden weder Beiträge (Bundes- und
+Kantonsleistung) noch Investitionskredite unter Fr. 20 000.– gewährt.
+2. Voraussetzungen für einzelbetriebliche Massnahmen
+Art. 3 *
+
+…
+
 Art. 4
 
 Betriebswirtschaftliche Voraussetzungen
 
 1
 
-Für die Beurteilung der Finanzierbarkeit und Tragbarkeit sind in der Regel eine betriebswirtschaftliche Buchhaltung oder Kennzahlen vorzulegen,
-die Auskunft über die finanzielle Entwicklung des Landwirtschaftsbetriebes in den letzten drei Jahren geben. Für den Nachweis der langfristigen
-Existenzfähigkeit muss ein genügendes landwirtschaftliches Einkommen
-auch unter Berücksichtigung der zukünftigen agrarpolitischen und wirtschaftlichen Rahmenbedingungen ausgewiesen sein.
+Für die Beurteilung der Finanzierbarkeit und Tragbarkeit sind in der Regel Buchhaltungen nach betriebswirtschaftlichen Grundsätzen vorzulegen, die Auskunft über die finanzielle Entwicklung des Landwirtschaftsbetriebes in den letzten drei Jahren geben. Für den Nachweis der langfristigen Existenzfähigkeit muss ein genügendes landwirtschaftliches Einkommen auch unter Berücksichtigung der zukünftigen agrarpolitischen und
+wirtschaftlichen Rahmenbedingungen ausgewiesen sein. Das landwirtschaftliche Einkommen muss zum Erhalt von Strukturverbesserungsbeiträgen im Jahr nach der Investition mindestens Fr. 13 000.– je Standardarbeitskraft (SAK) betragen. *
 2
 
-Ab dem Kalenderjahr, das nach der Festlegung der Investitionskredite
-oder Betriebshilfedarlehen durch das Volkswirtschaftsdepartement folgt,
-hat der Gesuchsteller oder die Gesuchstellerin eine Buchhaltung nach
-betriebswirtschaftlichen Grundsätzen zu führen, die Auskunft über den
-Betriebserfolg (Erfolgsrechnung und Bilanz), die Strukturkosten des
-Betriebes, den Privatverbrauch sowie den Geldfluss gibt. Ausgenommen
-sind Gesuchsteller und Gesuchstellerinnen gemäss Absatz 4.
+…*
+
+2a
+
+Einkünfte aus ausserlandwirtschaftlichen Erwerbstätigkeiten sowie von
+landwirtschaftlich nicht begründbarem Wohnraum werden nicht zum landwirtschaftlichen Einkommen gerechnet. Zur Beurteilung von landwirtschaftlich nicht begründbarem Wohnraum gelten sinngemäss die Bestimmungen von Art. 2 der Richtlinien über das Bauen ausserhalb der Bauzonen2). *
+2b
+
+Ist die gesuchstellende Person für den Nachweis der Finanzier- und
+Tragbarkeit eines Projekts auf ausserlandwirtschaftliche Einkünfte angewiesen, müssen diese angemessen belegt werden. *
+2)
+
+2
+
+GDB 710.212
+
+921.112
+2c
+
+Die Verschuldung der mit öffentlichen Mitteln unterstützten Betriebe
+muss langfristig gesenkt werden. Spätestens bei einer erneuten Unterstützung von Projekten mit öffentlichen Finanzhilfen hat die gesuchstellende Person den entsprechenden Beweis zu erbringen. *
 3
 
 Zur Überprüfung der wirtschaftlichen Lage des Betriebes kann das Amt
@@ -83,17 +120,9 @@ Fr. 50 000.– je Betrieb entfällt in der Regel die Pflicht zur Führung einer
 Buchhaltung nach betriebswirtschaftlichen Grundsätzen.
 5
 
-In Fällen, in welchen der Ertragswert der Liegenschaft entscheidend ist,
-muss eine aktuelle Ertragswertschätzung nach Art. 2 der Verordnung
-über das bäuerliche Bodenrecht2) vorliegen.
-
-2)
-
-2
-
-SR 211.412.110
-
-921.112
+In Fällen, in welchen der Ertragswert der Liegenschaft entscheidend ist
+(z.B. Starthilfe, Betriebshilfedarlehen), muss eine aktuelle Ertragswertschätzung nach Art. 2 der Verordnung über das bäuerliche Bodenrecht 3)
+vorliegen. Das Amt für Landwirtschaft und Umwelt kann für die Berechnung der Finanzier- und Tragbarkeit eine Projektschätzung verlangen. *
 Art. 5
 
 Sicherstellung des Pachtlandes
@@ -127,6 +156,12 @@ Ortsüblicher Bewirtschaftungsbereich
 Eigene und gepachtete landwirtschaftliche Nutzflächen ausserhalb des
 ortsüblichen Bewirtschaftungsbereiches werden bei der Beurteilung von
 Finanzhilfen nicht berücksichtigt.
+3)
+
+SR 211.412.110
+3
+
+921.112
 2
 
 Als ortsüblicher Bewirtschaftungsbereich für die Finanzhilfen gilt eine
@@ -149,36 +184,43 @@ Nicht eingerechnet werden Baulandkosten sowie Kosten für Erschliessungs- und Um
 
 Begründete Mehrkosten, insbesondere solche aufgrund von denkmalpflegerischen Auflagen, umweltfreundlichen Massnahmen, abgelegenen
 und schlecht erreichbaren Standorten, können durch Erhöhung der Baukostengrenze berücksichtigt werden.
-3
+4
 
-921.112
+Für die Beurteilung der Baukostengrenzen ist dem Amt für Landwirtschaft und Umwelt ein Kostenvoranschlag mit Offerten einzureichen. *
 Art. 8
 
 Erforderlicher Arbeitsbedarf
 
 1
 
-Für die Berechnung des erforderlichen Arbeitsbedarfs in Standardarbeitskräften (SAK) gelten die Faktoren gemäss Art. 3 der landwirtschaftlichen Begriffsverordnung (LBV) 3) sowie Art. 3 Abs. 2 und 3 der Strukturverbesserungsverordnung (SVV)4). Tiere, für welche Hofdüngerabnahmeverträge zur Erfüllung des ökologischen Leistungsnachweises notwendig
-sind, sowie kurzfristige Alpnutzungsrechte werden für die Berechnung des
-Arbeitsbedarfs nicht berücksichtigt.
+Für die Berechnung des erforderlichen Arbeitsbedarfs in Standardarbeitskräften (SAK) gelten die Faktoren gemäss Art. 3 der landwirtschaftlichen Begriffsverordnung (LBV) 4) sowie Art. 3 Abs. 2 der Strukturverbesserungsverordnung (SVV)5). Tiere, für welche Hofdüngerabnahmeverträge
+zur Erfüllung des ökologischen Leistungsnachweises notwendig sind, sowie kurzfristige Alpnutzungsrechte werden für die Berechnung des Arbeitsbedarfs nicht berücksichtigt. *
 2
 
-Investitionshilfen für Milchviehställe (Raufutterlagerräume, Liege-, Laufund Fressbereiche) werden nur ausgerichtet, wenn auf dem Betrieb mindestens 20 Rindergrossvieheinheiten gehalten werden und folgender Arbeitsbedarf ausgewiesen wird:
+Investitionshilfen für Milchviehställe (Raufutterlagerräume, Liege-, Laufund Fressbereiche) werden nur ausgerichtet, wenn auf dem Betrieb mindestens 20 Rindergrossvieheinheiten gehalten werden und folgender Arbeitsbedarf ausgewiesen wird: *
 a.
 Talzone:
 mindestens 1,75 SAK;
 b.
 Hügelzone, Bergzonen I bis IV:
 mindestens 1,50 SAK.
-Als Milchviehstall gilt ein Stall, in welchem jährlich mehr als 15 000 kg
-Verkehrsmilch produziert wird.
 3
 
-Für die übrigen Finanzhilfen gilt der erforderliche Arbeitsbedarf gemäss
-der Strukturverbesserungsverordnung5).
+…*
+
 4
 
-Für die Zonenzugehörigkeit gelten die Bestimmungen der Strukturverbesserungsverordnung6).
+…*
+
+4)
+5)
+
+4
+
+SR 910.91
+SR 913.1
+
+921.112
 3. Ergänzende Bestimmungen für kantonale Beiträge an
 Wohnbausanierungen
 Art. 9
@@ -190,26 +232,13 @@ Beitragsberechtigung
 Beiträge nach Art. 17 Abs. 2 des kantonalen Landwirtschaftsgesetzes an
 Wohnhäuser werden nur ausgerichtet, wenn auf dem Betrieb ein Arbeitsbedarf für mindestens 1,0 SAK besteht.
 Art. 10
-1
 
 Beitragsberechtigung Pächterin/Pächter
 
-Pächterinnen und Pächter können Beiträge erhalten, wenn ein
-selbstständiges und dauerndes Baurecht auf eine Dauer von mindestens
-20 Jahren errichtet wird und für die entsprechende Parzelle ein landwirtschaftlicher Pachtvertrag mit gleicher Dauer vorliegt.
-3)
-4)
-5)
-6)
+1
 
-4
-
-SR 910.91
-SR 913.1
-SR 913.1
-SR 913.1
-
-921.112
+Pächterinnen und Pächter können Beiträge erhalten, wenn ein selbstständiges und dauerndes Baurecht auf eine Dauer von mindestens 20
+Jahren errichtet wird und für die entsprechende Parzelle ein landwirtschaftlicher Pachtvertrag mit gleicher Dauer vorliegt.
 Art. 11 *
 
 Beiträge
@@ -243,15 +272,19 @@ Weitere Bestimmungen
 
 Bei Zweckentfremdung sind die geleisteten Beiträge ganz oder teilweise
 zurückzuerstatten. In begründeten Fällen kann das Volkswirtschaftsdepartement ausnahmsweise eine Zweckentfremdung bewilligen.
+
+5
+
+921.112
 2
 
 Folgende Bestimmungen des Bundesrechts gelten sinngemäss:
 a.
-persönliche Voraussetzungen (Art. 7 und 8 SVV 7));
+persönliche Voraussetzungen (Art. 7 und 8 SVV 6));
 b.
 Baubeginn (Art. 31 Abs. 1 und 2 SVV);
 c.
-Unterhalt (Art. 103 Abs. 2 LwG8));
+Unterhalt (Art. 103 Abs. 2 LwG7));
 d.
 Handänderung des unterstützten Objekts mit Gewinn (Art. 91 LwG);
 e.
@@ -260,15 +293,6 @@ f.
 nachträgliche Projektänderungen (Art. 32 Abs. 2 SVV);
 g.
 Rückerstattung aus andern Gründen (Art. 39 Abs. 1 SVV).
-
-7)
-8)
-
-SR 913.1
-SR 910.1
-5
-
-921.112
 4. Ergänzende Bestimmungen für Finanzhilfen auf Alpen
 Art. 14
 
@@ -284,6 +308,16 @@ Nutzungsplanung aufgezeigt werden.
 
 Strukturverbesserungsmassnahmen an Alpställen (ohne Wohnteil) mit
 einem Normalbesatz von weniger als 20 Normalstössen erhalten keine Finanzhilfen.
+
+6)
+7)
+
+6
+
+SR 913.1
+SR 910.1
+
+921.112
 5. Übergangs- und Schlussbestimmungen
 Art. 15
 
@@ -294,6 +328,10 @@ Art. 15
 Vor dem Inkrafttreten dieser Ausführungsbestimmungen eingereichte
 Gesuche werden, soweit mit dem Bundesrecht vereinbar, nach altem
 Recht beurteilt.
+2
+
+Dies gilt auch in Bezug auf den Nachtrag vom 3. Dezember 2013. *
+
 Art. 16
 
 Aufhebung bisherigen Rechts
@@ -301,7 +339,7 @@ Aufhebung bisherigen Rechts
 1
 
 Die Ausführungsbestimmungen über die Strukturverbesserungen vom
-20. Januar 20049) werden aufgehoben.
+20. Januar 20048) werden aufgehoben.
 Art. 17
 
 Inkrafttreten
@@ -313,14 +351,16 @@ Diese Ausführungsbestimmungen treten rückwirkend auf den 1. März
 
 Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 2008, 23
+Ursprüngliches Inkrafttreten: 1. März 2008
 geändert durch
 - Nachtrag vom 27. April 2010, in Kraft seit 1. Mai 2010 (OGS 2010, 25)
+- Nachtrag vom 3. Dezember 2013, in Kraft seit 1. Januar 2014 (OGS
+2013, 49 und 50)
 
-9)
-
-6
+8)
 
 OGS 2004, 10
+7
 
 921.112
 
@@ -337,20 +377,166 @@ Fundstelle
 
 04.03.2008
 27.04.2010
+03.12.2013
 
 01.03.2008
 01.05.2010
+01.01.2014
 
 Erlass
 Art. 11
+Art. 1 Abs. 3
 
 Erstfassung
 totalrevidiert
+eingefügt
+
+03.12.2013
+
+01.01.2014
+
+Art. 1a
+
+eingefügt
+
+03.12.2013
+
+01.01.2014
+
+Art. 3
+
+aufgehoben
+
+03.12.2013
+
+01.01.2014
+
+Art. 4 Abs. 1
+
+geändert
+
+03.12.2013
+
+01.01.2014
+
+Art. 4 Abs. 2
+
+aufgehoben
+
+03.12.2013
+
+01.01.2014
+
+Art. 4 Abs. 2a
+
+eingefügt
+
+03.12.2013
+
+01.01.2014
+
+Art. 4 Abs. 2b
+
+eingefügt
+
+03.12.2013
+
+01.01.2014
+
+Art. 4 Abs. 2c
+
+eingefügt
+
+03.12.2013
+
+01.01.2014
+
+Art. 4 Abs. 5
+
+geändert
+
+03.12.2013
+
+01.01.2014
+
+Art. 7 Abs. 4
+
+eingefügt
+
+03.12.2013
+
+01.01.2014
+
+Art. 8 Abs. 1
+
+geändert
+
+03.12.2013
+
+01.01.2014
+
+Art. 8 Abs. 2
+
+geändert
+
+03.12.2013
+
+01.01.2014
+
+Art. 8 Abs. 3
+
+aufgehoben
+
+03.12.2013
+
+01.01.2014
+
+Art. 8 Abs. 4
+
+aufgehoben
+
+03.12.2013
+
+01.01.2014
+
+Art. 15 Abs. 2
+
+eingefügt
 
 OGS 2008, 23
 OGS 2010, 25
+OGS 2013, 49
+und 50
+OGS 2013, 49
+und 50
+OGS 2013, 49
+und 50
+OGS 2013, 49
+und 50
+OGS 2013, 49
+und 50
+OGS 2013, 49
+und 50
+OGS 2013, 49
+und 50
+OGS 2013, 49
+und 50
+OGS 2013, 49
+und 50
+OGS 2013, 49
+und 50
+OGS 2013, 49
+und 50
+OGS 2013, 49
+und 50
+OGS 2013, 49
+und 50
+OGS 2013, 49
+und 50
+OGS 2013, 49
+und 50
 
-7
+8
 
 921.112
 
@@ -366,18 +552,164 @@ Inkrafttreten
 Fundstelle
 
 Erlass
-Art. 11
+Art. 1 Abs. 3
 
 04.03.2008
-27.04.2010
+03.12.2013
 
 01.03.2008
-01.05.2010
+01.01.2014
 
 Erstfassung
+eingefügt
+
+Art. 1a
+
+03.12.2013
+
+01.01.2014
+
+eingefügt
+
+Art. 3
+
+03.12.2013
+
+01.01.2014
+
+aufgehoben
+
+Art. 4 Abs. 1
+
+03.12.2013
+
+01.01.2014
+
+geändert
+
+Art. 4 Abs. 2
+
+03.12.2013
+
+01.01.2014
+
+aufgehoben
+
+Art. 4 Abs. 2a
+
+03.12.2013
+
+01.01.2014
+
+eingefügt
+
+Art. 4 Abs. 2b
+
+03.12.2013
+
+01.01.2014
+
+eingefügt
+
+Art. 4 Abs. 2c
+
+03.12.2013
+
+01.01.2014
+
+eingefügt
+
+Art. 4 Abs. 5
+
+03.12.2013
+
+01.01.2014
+
+geändert
+
+Art. 7 Abs. 4
+
+03.12.2013
+
+01.01.2014
+
+eingefügt
+
+Art. 8 Abs. 1
+
+03.12.2013
+
+01.01.2014
+
+geändert
+
+Art. 8 Abs. 2
+
+03.12.2013
+
+01.01.2014
+
+geändert
+
+Art. 8 Abs. 3
+
+03.12.2013
+
+01.01.2014
+
+aufgehoben
+
+Art. 8 Abs. 4
+
+03.12.2013
+
+01.01.2014
+
+aufgehoben
+
+Art. 11
+Art. 15 Abs. 2
+
+27.04.2010
+03.12.2013
+
+01.05.2010
+01.01.2014
+
 totalrevidiert
+eingefügt
 
 OGS 2008, 23
+OGS 2013, 49
+und 50
+OGS 2013, 49
+und 50
+OGS 2013, 49
+und 50
+OGS 2013, 49
+und 50
+OGS 2013, 49
+und 50
+OGS 2013, 49
+und 50
+OGS 2013, 49
+und 50
+OGS 2013, 49
+und 50
+OGS 2013, 49
+und 50
+OGS 2013, 49
+und 50
+OGS 2013, 49
+und 50
+OGS 2013, 49
+und 50
+OGS 2013, 49
+und 50
+OGS 2013, 49
+und 50
 OGS 2010, 25
+OGS 2013, 49
+und 50
 
-8
+9
