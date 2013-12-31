@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "400.1"
 title: "Loi sur l'accueil des enfants"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/53442/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/53444/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10055"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Loi
 sur l'accueil des enfants (LAE)
 
 Etat au
-1er janvier 2013
+er
+1 janvier 2014
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'initiative législative populaire cantonale "Pour un nombre approprié de
@@ -60,7 +61,9 @@ Art. 3 Dans la présente loi, on entend par:
 a) structures d'accueil préscolaire: les institutions qui accueillent les enfants de
 leur naissance jusqu'à leur scolarisation;
 
-FO 2010 No 41
+o
+
+FO 2010 N 41
 
 1
 
@@ -192,7 +195,7 @@ Participation des employeurs
 Contribution
 
 Art. 14 1Les employeurs versent une contribution qui s’élève au plus à 0,18
-pour cent des salaires déterminants selon la loi fédérale sur l’assurancevieillesse et survivants (LAVS), du 20 décembre 1946 2), correspondant au
+pour cent des salaires déterminants selon la loi fédérale sur l’assurancevieillesse et survivants (LAVS), du 20 décembre 19462), correspondant au
 maximum à 10 millions de francs indexés à l'IPC, base janvier 2011.
 2
 
@@ -216,7 +219,6 @@ RSN 822.10
 3
 
 400.1
-
 Perception
 
 Art. 16 1La contribution est perçue par les caisses de compensation pour
@@ -584,15 +586,18 @@ A cette fin, il s'appuie sur le CISA.
 Programme
 d'impulsion
 
-Art. 48 1Pour atteindre les taux de couverture fixés par la loi, le Conseil de
+Art. 487) 1Pour atteindre les taux de couverture fixés par la loi, le Conseil de
 gestion met sur pied un programme d’impulsion visant à encourager la création
 de nouvelles places d’accueil extrafamilial.
 
 6)
+7)
 
 8
 
 RSN 152.130
+er
+Teneur selon L du 2 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
 
 400.1
 2
@@ -604,10 +609,10 @@ extrafamilial.
 
 Les montants versés à ce titre par le fonds sont les suivants:
 
-a) dans le domaine préscolaire: 2500 francs pour chaque nouvelle place créée
-entre le 1er juillet 2010 et le 31 décembre 2013;
-b) dans le domaine parascolaire: 1500 francs pour chaque nouvelle place
-créée entre le 1er juillet 2010 et le 31 décembre 2013.
+a) dans le domaine préscolaire: 2.500 francs pour chaque nouvelle place
+créée entre le 1er juillet 2010 et le 31 décembre 2013;
+b) dans le domaine parascolaire: 1.500 francs pour chaque nouvelle place
+créée entre le 1er juillet 2010 et le 31 décembre 2014.
 4
 
 Le programme d'impulsion est financé par le fonds pour les structures
@@ -618,13 +623,17 @@ Art. 49 Les structures d'accueil extrafamilial subventionnées au moment de
 l'entrée en vigueur de la loi sont réputées remplir les conditions prévues par
 celle-ci pour bénéficier des subventions.
 
-Abrogation du droit Art. 50 La loi sur les structures d'accueil de la petite enfance, du 6 février
+Abrogation du droit Art. 50
+8)
 en vigueur
-20017), est abrogée.
+
+La loi sur les structures d'accueil de la petite enfance, du 6 février
+2001 , est abrogée.
+
 Promulgation et
 entrée en vigueur
 
-Art. 518)
+Art. 519)
 
 1
 
@@ -646,10 +655,10 @@ La loi, dans sa teneur modifiée par décret du 30 mars 2011 (FO 2011 N° 14), a
 été acceptée en votation populaire le 19 juin 2011, par 27.012 oui contre 9.043
 non.
 Loi promulguée par le Conseil d'Etat le 6 juillet 2011.
-L'entrée en vigueur est fixée avec effet au 1 er janvier 2012.
+L'entrée en vigueur est fixée avec effet au 1er janvier 2012.
 
-7)
 8)
+9)
 
 FO 2001 N° 35
 Teneur selon D du 30 mars 2011 (FO 2011 N° 14)
