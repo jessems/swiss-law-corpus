@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "742.1"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/64208/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/64209/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12283"
 format: "pdf"
 ---
@@ -35,6 +35,9 @@ Verhältnisse wahrheitsgetreu Auskunft zu geben.
 2 Die Versicherer, die Rechtspflegeorgane sowie die Verwaltungsorgane von Kanton und Gemeinden, insbesondere
 die Vollzugsorgane für direkte Steuern sind verpflichtet, den für den Vollzug zuständigen Instanzen die erforderlichen
 Auskünfte zu erteilen und Akteneinsicht zu gewähren.
+3 Im Bereich der Prämienverbilligung melden die Versicherer der Ausgleichskasse Nidwalden auf Anfrage den
+Versichertenbestand unter Angabe der Personendaten nach Art. 105g der Verordnung über die Krankenversicherung
+(KVV) 18 . 17
 
 Art. 3
 
@@ -68,13 +71,12 @@ Art. 5
 Regierungsrat
 
 Der Regierungsrat ist zuständig für:
-1.
-
-die Festsetzung der Richtprämien (Art. 18);
-
+1. 16
 2. 11
 
-die Festlegung der bedarfsgerechten Spital- und Pflegeheimversorgung (Art. 39 Abs. 1 lit. d KVG 2 );
+die Festsetzung der Richtprämien (Art. 18) sowie des Selbstbehalts und des Anteils des Reinvermögens (Art.
+12);
+die Festlegung der bedarfsgerechten Spital- und Pflegeheimversorgung (Art. 39 Abs. 1 lit. d KVG);
 
 3.
 
@@ -90,8 +92,13 @@ die Genehmigung der Tarifverträge zwischen den Leistungserbringern und den Vers
 
 6. 15
 
-die Bezeichnung der Revisionsstelle (Art. 64a Abs. 3 KVG).
+die Bezeichnung der Revisionsstelle (Art. 64a Abs. 3 KVG);
 
+7. 17
+
+die Festlegung der Meldetermine für den Datenaustausch mit den Versicherern in der Prämienverbilligung
+
+gemäss Art. 106b Abs. 3 KVV 18 .
 Art. 6
 
 Direktion
@@ -104,8 +111,8 @@ die Koordination der Erstellung der Statistiken (Art. 23 KVG 2 );
 2.
 
 die Entgegennahme der Meldung eines Leistungserbringers, dass er seine Leistungen nicht gemäss dem KVG
-
 erbringt (Art. 44 Abs. 2 KVG);
+
 3.
 
 die Regelung der Mitwirkung des Kantons an der Institution zur Förderung der Gesundheit und zur Verhütung von
@@ -140,9 +147,9 @@ an einen Versicherer (Art. 6 und 6a KVG 2 );
 
 die Bewilligung von Ausnahmen von der Versicherungspflicht (Art. 3 Abs. 2 KVG);
 
-3.
+3. 17
 
-die Geltendmachung des Rückgriffrechts auf Dritte (Art. 41 in Verbindung mit Art. 79 KVG);
+die Geltendmachung des Rückgriffsrechts auf Dritte (Art. 41 und 49a in Verbindung mit Art. 79a KVG 2 );
 
 3a. 15
 
@@ -183,15 +190,14 @@ zugewiesen.
 Versicherungspflicht einzuräumen.
 
 B. 15
-
-Nichtbezahlung von Prämien und Kostenbeteiligungen
-
 Art. 9a
 
+Nichtbezahlung von Prämien und Kostenbeteiligungen
 Meldung der Betreibungen 15
 
 1 Die Versicherer melden der Ausgleichskasse umgehend die Personen mit Ausständen, gegen die sie die Betreibung
 eingeleitet haben, nachdem sie vom Betreibungsamt das Doppel des Zahlungsbefehls erhalten haben.
+
 2 Die Ausgleichskasse informiert die Sozialbehörde der zuständigen politischen Gemeinde über die Meldung.
 1 Die Sozialbehörde nimmt mit den betroffenen Personen Kontakt auf, weist diese dem kantonalen Sozialamt zur
 Gewährung der indirekten wirtschaftlichen Sozialhilfe gemäss Art. 28 ff. des Gesetzes über die Sozialhilfe
@@ -223,10 +229,28 @@ Verhältnissen und der Belastung durch die Prämien der obligatorischen Krankenp
 
 Art. 12
 
-Allgemeine Prämienverbilligung
+Allgemeine Prämienverbilligung 16
 
-Die Prämien werden im Rahmen der Richtprämien verbilligt, soweit sie acht Prozent (Selbstbehalt) der Summe aus dem
-gesamten Reineinkommen und drei Prozent des gesamten Reinvermögens übersteigen.
+1 Die Prämien werden im Rahmen der Richtprämien verbilligt, soweit sie den Selbstbehalt übersteigen.
+2 Der Selbstbehalt entspricht dem jährlich festgelegten Prozentsatz der Summe aus:
+
+1.
+
+dem gesamten Reineinkommen; und
+
+2.
+
+dem jährlich festgelegten Prozentsatz des gesamten Reinvermögens.
+1 Der Regierungsrat bestimmt im Rahmen der bewilligten Budgetkredite:
+
+1.
+
+den Selbstbehalt zwischen 7 bis 12 Prozent; und
+
+2.
+
+den Anteil des Reinvermögens zwischen 10 bis 20 Prozent.
+
 Art. 13
 
 Besondere Prämienverbilligung
@@ -251,7 +275,7 @@ Art. 14
 2. Kinder
 
 1 Die Prämien werden im Rahmen der Richtprämien für Kinder zur Hälfte vergütet, sofern die Steuerwerte der Eltern
-Fr. 150'000.- nicht übersteigen.
+Fr. 120'000.– nicht übersteigen. 16
 2 Besteht nach Berücksichtigung der besonderen Prämienverbilligung weiterhin ein Anspruch auf allgemeine
 Prämienverbilligung für die Kinder, wird diese zusätzlich ausgerichtet.
 
@@ -263,6 +287,7 @@ Art. 15
 2 Besteht gestützt auf die allgemeinen Bestimmungen ein höherer Anspruch auf allgemeine Prämienverbilligung, wird
 dieser Betrag ausgerichtet.
 3 Die Anerkennung der Ausbildungen richtet sich nach den Bestimmungen des kantonalen Gesetzes über die
+
 Familienzulagen 5 . Übersteigt das Reineinkommen gemäss Art. 12 den Höchstbetrag der vollen AHV-Altersrente,
 entfällt die Berechtigung.
 
@@ -336,18 +361,18 @@ zuständige kantonale Amt anhalten, Informationsmaterial zur Prämienverbilligun
 
 Art. 22
 
-Gesuch, Frist, Wirkung
+Gesuch, Frist, Verwirkung
 
-1 Das Gesuch ist bis zum Ende des Kalenderjahres, für das Prämienverbilligung beansprucht wird, bei der
-Ausgleichskasse einzureichen.
+1 Personen, die Prämienverbilligung beanspruchen, haben bis zum 30. April des Kalenderjahres, für das sie
+
+Prämienverbilligung geltend machen, ein Gesuch einzureichen. 17
 2 Aus dem Ausland zuziehende Personen haben das Gesuch binnen dreier Monate seit der Einreise einzureichen.
 3 Der Anspruch auf Prämienverbilligung verwirkt, wenn das Gesuch nicht rechtzeitig eingereicht wird.
-4 Die Ausgleichskasse kann aus wichtigen Gründen die Einreichung eines Gesuchs bis zu 120 Tage über das Ende
-des Kalenderjahres beziehungsweise die Frist gemäss Absatz 2 hinaus bewilligen. In der schriftlichen Fristverlängerung
-ist darauf hinzuweisen, dass der Anspruch verwirkt, wenn das Gesuch nach Ablauf der Nachfrist eingereicht wird.
-5 Die Ausgleichskasse kann die Ausrichtung der Prämienverbilligung für die dem laufenden Kalenderjahr
-vorangegangenen drei Jahre gestützt auf ein begründetes Gesuch der Sozialbehörde bewilligen, wenn die Bedürftigkeit
-im Sinne der Sozialhilfegesetzgebung für die versicherte Person in den betreffenden Jahren ausgewiesen ist.
+4 Die Ausgleichskasse kann aus wichtigen Gründen die Frist zur Einreichung eines Gesuchs auf schriftlich
+begründeten Antrag hin bis zu 60 Tage erstrecken. In der schriftlichen Fristverlängerung ist darauf hinzuweisen, dass
+der Anspruch verwirkt, wenn das Gesuch nach Ablauf der Nachfrist eingereicht wird. 17
+
+5 … 16
 
 Art. 23
 
@@ -362,52 +387,33 @@ verwirkt.
 
 Art. 24
 
-Verfügung
+Verfügung und Meldung
 
 1 Die Ausgleichskasse eröffnet ihren Entscheid in Form einer Verfügung.
-2 Sie informiert Institutionen oder Personen, die eine Drittauszahlung beanspruchen.
+2 Der Anspruch ist dem Versicherer zu melden. 17
 
 Art. 25
 
 Auszahlung
 
-1 Die Auszahlung der rechtskräftig verfügten Prämienverbilligung erfolgt in der Regel im Verlaufe des
-Bestimmungsjahres bargeldlos und in einem Betrag an die Gesuchstellerin oder den Gesuchsteller.
+1 Die Auszahlung der rechtskräftig verfügten Prämienverbilligung erfolgt an den Versicherer. 17
 2 Auf die Leistung von Prämienverbilligung sind weder Vergütungs- noch Verzugszinsen geschuldet.
 3 Der Regierungsrat kann die Auszahlung geringfügiger Beträge ausschliessen.
 
 Art. 26
 
-Drittauszahlungen
-
-1 Zur Sicherstellung der zweckbestimmten Verwendung der Prämienverbilligungen kann im Einzelfall bei der
-Ausgleichskasse die Drittauszahlung beantragt werden durch:
-
-1.
-
-Behörden, Amtsstellen, Sozialdienste, Angehörige oder Dritte, welche die Prämien von Versicherten bevorschussen
-oder bevorschussen müssten, an sich oder an den Versicherer;
-
-2.
-
-Versicherer, bei denen fällige Prämien von Versicherten ausstehen.
-2 Die Drittauszahlung kann nur im Betrage der glaubhaft gemachten Vorschüsse oder ausstehenden Prämien erfolgen.
-
-3 Die Drittauszahlung auf Wunsch von Versicherten kann erfolgen, wenn dies ohne Mehraufwendungen möglich ist
-und der zweckmässigen Verwendung der Mittel dient.
+… 17
 
 Art. 27
 
-Verrechnung
+… 17
 
-Die Ausgleichskasse kann Leistungen nach diesem Gesetz mit ausstehenden Beiträgen an eidgenössische oder
-kantonale Sozialversicherungen verrechnen.
 Art. 28
 
 Rückerstattungspflicht
 
-1 Zu Unrecht ausgerichtete Leistungen sind von der Ausgleichskasse bei den Personen, Behörden oder Institutionen,
-welche sie bezogen haben, zurückzufordern.
+1 Zu Unrecht ausgerichtete Leistungen sind von der Ausgleichskasse bei den Personen, welche sie bezogen haben,
+zurückzufordern. 17
 2 Der Rückforderungsanspruch verjährt binnen eines Jahres nach dem Zeitpunkt, in dem die Ausgleichskasse vom
 Sachverhalt Kenntnis erhielt.
 3 Der Rückforderungsanspruch verwirkt fünf Jahre nach der Auszahlung.
@@ -512,7 +518,7 @@ Person;
 2.
 
 bei Pflegeleistungen der Pflegefachpersonen sowie der Organisationen der Krankenpflege und Hilfe zu Hause für
-jede Art der Leistung gemäss Art. 7 Abs. 2 lit. a-c KLV eine Taxe. Die gestützt auf die Taxe zu verrechnende
+jede Art der Leistung gemäss Art. 7 Abs. 2 lit. a–c KLV eine Taxe. Die gestützt auf die Taxe zu verrechnende
 Vergütung richtet sich nach dem Zeitaufwand.
 4 Die Leistungserbringer dürfen für Pflegeleistungen keine die Taxe übersteigenden Vergütungen in Rechnung stellen.
 
@@ -535,15 +541,14 @@ Direktion einen Antrag zur Höhe der Pflegetaxe einzureichen.
 Pflegetaxe mittels Verfügung fest.
 3 Die Leistungserbringer sind vor der Festlegung der Pflegetaxe anzuhören. 13
 4 Die Rechtsmittel gegen den Entscheid über die Höhe der Pflegetaxe haben keine aufschiebende Wirkung, sofern
-diese durch die Rechtsmittelinstanz oder dessen Präsidium nicht gewährt wird. 13
 
+diese durch die Rechtsmittelinstanz oder dessen Präsidium nicht gewährt wird. 13
 Art. 28i
 
 Beiträge an Pflegeleistungen
 1. Geltendmachung, Erlöschen des Anspruchs
 
 1 Will die versicherte Person Beiträge an die Kosten der Pflegeleistungen in Anspruch nehmen, hat sie beim Amt einen
-
 Antrag zu stellen.
 2 Die Verwirkung des Anspruchs auf Rückvergütung der Pflegeleistungen richtet sich nach den Bestimmungen des
 
@@ -653,8 +658,8 @@ Art. 32
 1 Das Verfahren richtet sich nach den Vorschriften der Verordnung über die Sozialversicherungsrechtspflege 7 .
 2 Es findet kein Vermittlungsverfahren statt.
 3 Die Entschädigung der Vertreterinnen und der Vertreter der Beteiligten richtet sich nach den Bestimmungen des
-Entschädigungsgesetzes 8 über die Entschädigung der Mitglieder eines Gerichtes.
 
+Entschädigungsgesetzes 8 über die Entschädigung der Mitglieder eines Gerichtes.
 FINANZIELLE BESTIMMUNGEN 11
 
 VII.
@@ -714,8 +719,7 @@ Krankenversicherung (Krankenversicherungsverordnung) 10 .
 
 Art. 38a
 
-Übergangsbestimmung zur Änderung
-vom 9. Juni 2010 13
+Übergangsbestimmung zur Änderung vom 9. Juni 2010 13
 
 Der Regierungsrat legt die Pflegetaxe für das Jahr 2011 spätestens bis zum 30. September 2010 oder im Monat des
 Inkrafttretens dieses Artikels mittels Verfügung fest.
@@ -769,7 +773,7 @@ A 1996, 903, 1516
 
 11
 
-Fassung gemäss Landratsbeschluss vom 9. Juni 2010; A 2010, 1093, 1575; in Kraft seit 1. Januar 2011
+Fassung gemäss Landratsbeschluss vom 9. Juni 2010; A 2010, 1093, 1575, in Kraft seit 1. Januar 2011
 
 12
 
@@ -777,7 +781,7 @@ SR 832.112.31
 
 13
 
-Fassung gemäss Landratsbeschluss vom 9. Juni 2010; A 2010, 1093, 1575; in Kraft seit 16. August 2010
+Fassung gemäss Landratsbeschluss vom 9. Juni 2010; A 2010, 1093, 1575, in Kraft seit 16. August 2010
 
 14
 
@@ -786,4 +790,17 @@ Fassung gemäss Landratsbeschluss vom 19. Oktober 2011, A 2011, 1357; A 2012, 10
 
 15
 
-Fassung gemäss Landratsbeschluss vom 27. Juni 2012, A 2012, 1047, 1602; in Kraft seit 1. Januar 2012
+Fassung gemäss Landratsbeschluss vom 27. Juni 2012, A 2012, 1047; 1602, in Kraft seit 1. Januar 2012
+
+16
+
+Fassung gemäss Landratsbeschluss vom 24. Oktober 2012, A 2012, 1644; A 2013, 981, 1221; A 2013, 1460, 1931; in
+Kraft seit 1. Januar 2014
+
+17
+
+Fassung gemäss Landratsbeschluss vom 4. September 2013, A 2013, 1462, 1931; in Kraft seit 1. Januar 2014
+
+18
+
+SR 832.102
