@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "416.111"
 title: "Ausführungsbestimmungen über die Berufsbildung und die Weiterbildung"
 lang: "de"
-version: "2013-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/416.111/versions/152/show_as_json"
+version: "2014-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/416.111/versions/632/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12871"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Berufsbildung und die Weiterbildung
 
-vom 27.03.2007 (Stand 01.01.2013)
+vom 27.03.2007 (Stand 01.01.2014)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -96,9 +96,27 @@ beschliesst:
 - g. entscheidet über die Überschreitung der bewilligten Höchstzahl der Ausbildungsverhältnisse pro Lehrbetrieb in einem Lehrberuf;
 - h. entscheidet über die Befreiung von Lernenden und über die Gewährung von Erleichterungen beim Qualifikationsverfahren und dem entsprechenden Berufsfachschulunterricht;
 - i. entscheidet über den Besuch von Freikursen und Stützkursen bei Uneinigkeit zwischen den Beteiligten;
-- k. entscheidet über die fachkundige individuelle Begleitung in der zweijährigen Grundbildung mit Attest.
+- k. \* entscheidet über die fachkundige individuelle Begleitung in der zweijährigen Grundbildung mit Attest;
+- l. \* sorgt für ein angemessenes Case Management gemäss Art. 9a dieser Ausführungsbestimmungen.
 
 <sup>2</sup> Die Anbieter der Bildung in beruflicher Praxis haben dem Amt für Berufsbildung die erforderlichen Auskünfte zu erteilen und den Besuch der Lernorte zu gewähren.
+
+###### Art. 9a \* Case Management Berufsbildung Obwalden (CMBB OW)
+
+<sup>1</sup> Das Amt für Berufsbildung kann im Rahmen von Case Management Berufsbildung Obwalden Jugendlichen mit einer Mehrfachproblematik eine Begleitung und Unterstützung anbieten (Hilfe zur Selbsthilfe), mit dem Ziel eine berufliche Grundbildung erfolgreich abzuschliessen.
+
+<sup>2</sup> Case Management Berufsbildung Obwalden beginnt frühestens mit der Standortbestimmung im 8. Schuljahr und endet spätestens mit Erreichen des 20. Altersjahres.
+
+<sup>3</sup> Das Amt für Berufsbildung erstellt ein Vorgehenskonzept, das vom Bildungs- und Kulturdepartement zu genehmigen ist. Das Vorgehenskonzept enthält Aussagen insbesondere:
+
+- a. zu den beteiligten Personen wie CM-Leiterin beziehungsweise CM-Leiter, CM-Manager und CM-Begleitpersonen, ihren Aufgaben und Kompetenzen;
+- b. zu den einzelnen Verfahrensschritten;
+- c. zum Qualitätsmanagement;
+- d. zur Öffentlichkeitsarbeit;
+- e. zur allfälligen Zusammenarbeit mit andern Kantonen;
+- f. zu den Kosten.
+
+<sup>4</sup> Case Management Berufsbildung Obwalden ist in der Regel für die Beteiligten kostenlos.
 
 ###### Art. 10 Bildungsbewilligung
 
@@ -358,7 +376,8 @@ beschliesst:
 - c. die Durchführung von Prüfungen und anderen Qualifikationsverfahren der beruflichen Grundbildung, soweit diese Ausführungsbestimmungen keine abweichenden Bestimmungen enthalten;
 - d. die schulisch organisierte Grundbildung in kantonalen Vollzeitschulen oder kantonalen Lehrwerkstätten;
 - e. die höhere Berufsbildung an kantonalen Berufsfachschulen sowie an kantonalen höheren Fachschulen;
-- f. die Bildung von Berufsbildungsverantwortlichen, namentlich Prüfungsexpertinnen und Prüfungsexperten (Art. 47 BBG).
+- f. \* die Bildung von Berufsbildungsverantwortlichen, namentlich Prüfungsexpertinnen und Prüfungsexperten (Art. 47 BBG);
+- g. \* das Case Management gemäss Art. 9a dieser Ausführungsbestimmungen.
 
 <sup>2</sup> Die Finanzierung kann in Form von Pauschalen erfolgen.
 
@@ -431,7 +450,8 @@ geändert durch
 - Nachtrag vom 12. Mai 2009, in Kraft seit 1. August 2009 (OGS 2009, 25),
 - Nachtrag vom 17. März 2009, in Kraft seit 1. Januar 2010 (OGS 2009, 16),
 - die Ausführungsbestimmungen über die Kantonsschule (Organisationsstatut) vom 20. Juni 2011, in Kraft seit 1. August 2011 (OGS 2011, 35),
-- die AB zur V betreffend die Einführung des Kindes- und Erwachsenenschutzrechts vom 26. Juni 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 48)
+- die AB zur V betreffend die Einführung des Kindes- und Erwachsenenschutzrechts vom 26. Juni 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 48),
+- Nachtrag vom 26. März 2013, in Kraft seit 1. Januar 2014 (OGS 2013, 22)
 
 OGS 2007, 15
 
@@ -447,17 +467,27 @@ OGS 2007, 15
 | 20.06.2011 | 01.08.2011 | Art. 23 Abs. 2 | geändert | OGS 2011, 35 |
 | 26.06.2012 | 01.01.2013 | Art. 20 Abs. 1 | geändert | OGS 2012, 48 |
 | 26.06.2012 | 01.01.2013 | Art. 21 Abs. 1 | geändert | OGS 2012, 48 |
+| 26.03.2013 | 01.01.2014 | Art. 9 Abs. 1, k. | geändert | OGS 2013, 22 |
+| 26.03.2013 | 01.01.2014 | Art. 9 Abs. 1, l. | eingefügt | OGS 2013, 22 |
+| 26.03.2013 | 01.01.2014 | Art. 9a | eingefügt | OGS 2013, 22 |
+| 26.03.2013 | 01.01.2014 | Art. 46 Abs. 1, f. | geändert | OGS 2013, 22 |
+| 26.03.2013 | 01.01.2014 | Art. 46 Abs. 1, g. | eingefügt | OGS 2013, 22 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 27.03.2007 | 01.04.2007 | Erstfassung | OGS 2007, 15 |
+| Art. 9 Abs. 1, k. | 26.03.2013 | 01.01.2014 | geändert | OGS 2013, 22 |
+| Art. 9 Abs. 1, l. | 26.03.2013 | 01.01.2014 | eingefügt | OGS 2013, 22 |
+| Art. 9a | 26.03.2013 | 01.01.2014 | eingefügt | OGS 2013, 22 |
 | Art. 20 Abs. 1 | 26.06.2012 | 01.01.2013 | geändert | OGS 2012, 48 |
 | Art. 21 Abs. 1 | 26.06.2012 | 01.01.2013 | geändert | OGS 2012, 48 |
 | Art. 23 Abs. 2 | 25.11.2008 | 01.01.2009 | geändert | OGS 2008, 100 |
 | Art. 23 Abs. 2 | 20.06.2011 | 01.08.2011 | geändert | OGS 2011, 35 |
 | Art. 30 Abs. 3 | 12.05.2009 | 01.08.2009 | geändert | OGS 2009, 25 |
+| Art. 46 Abs. 1, f. | 26.03.2013 | 01.01.2014 | geändert | OGS 2013, 22 |
+| Art. 46 Abs. 1, g. | 26.03.2013 | 01.01.2014 | eingefügt | OGS 2013, 22 |
 | Art. 49 Abs. 1 | 19.08.2008 | 01.08.2008 | geändert | OGS 2008, 64 |
 | Art. 49 Abs. 2 | 17.03.2009 | 01.01.2010 | geändert | OGS 2009, 16 |
 
