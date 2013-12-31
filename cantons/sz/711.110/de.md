@@ -1,16 +1,16 @@
 ---
 jurisdiction: "SZ"
 number: "711.110"
-title: "Kantonale Verordnung zum Bundesgesetz über den Umweltschutz"
+title: "Einführungsgesetz zum Umweltschutzgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/84940/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/84944/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17214"
 format: "pdf"
 ---
 
 711.110
-Kantonale Verordnung zum Bundesgesetz über den Umweltschutz
+Einführungsgesetz zum Umweltschutzgesetz (EGzUSG)
 
 1
 
@@ -18,9 +18,7 @@ Kantonale Verordnung zum Bundesgesetz über den Umweltschutz
 
 Der Kantonsrat des Kantons Schwyz,
 in Ausführung von Art. 36 des Bundesgesetzes über den Umweltschutz vom
-7. Oktober 1983 (USG),2
-gestützt auf § 40 Bst. h der Kantonsverfassung,3
-nach Einsicht in Bericht und Vorlage des Regierungsrates,
+7. Oktober 1983 (USG), 2 nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
 I. Allgemeine Bestimmungen
@@ -28,29 +26,31 @@ I. Allgemeine Bestimmungen
 
 1. Geltungsbereich
 
-Diese Verordnung stellt den Vollzug des Bundesrechts über den Schutz der
-Umwelt sicher.
+1
+Dieses Gesetz stellt den Vollzug des Bundesrechts über den Schutz der Umwelt
+sicher.
 2
-Sie regelt insbesondere die Aufgabenteilung und Finanzierung der Massnahmen zum Schutze der Umwelt durch Kanton, Bezirke und Gemeinden.
+Sie regelt insbesondere die Aufgabenteilung und Finanzierung der Massnahmen
+zum Schutze der Umwelt durch Kanton, Bezirke und Gemeinden.
 3
 Abweichende Vorschriften zu anderen Bundesgesetzen, die dem Schutze des
 Menschen und seiner natürlichen Umwelt dienen, sowie Regelungen anderer
 kantonaler Erlasse in verwandten Bereichen bleiben vorbehalten.
-1
 
 §2
 
 2. Sprachliche Gleichbehandlung
 
-Die in dieser Verordnung und den Ausführungserlassen verwendeten Begriffe wie
+Die in diesem Gesetz und den Ausführungserlassen verwendeten Begriffe wie
 Grundeigentümer, Inhaber, Verursacher usw. gelten für Personen beider Geschlechter.
 §3
 
 3. Zuständigkeiten
 a) Regierungsrat
 
-Der Regierungsrat übt die Oberaufsicht über den Vollzug der Umweltschutzgesetzgebung aus. Er regelt Zuständigkeit und Verfahren des Vollzugs, soweit diese
-Verordnung keine Bestimmungen enthält.
+1
+Der Regierungsrat übt die Oberaufsicht über den Vollzug der Umweltschutzgesetzgebung aus. Er regelt Zuständigkeit und Verfahren des Vollzugs, soweit
+dieses Gesetz keine Bestimmungen enthält.
 2
 Er fördert die Zusammenarbeit mit anderen Kantonen und ist zum Abschluss
 von Vereinbarungen mit andern Kantonen sowie öffentlichen und privaten Institutionen befugt, die dem Vollzug des Bundesrechtes und der Durchführung
@@ -58,25 +58,24 @@ anderer Massnahmen zum Schutze des Menschen und seiner natürlichen Umwelt diene
 an.
 3
 Er kann Normen und Richtlinien von Fachinstanzen als verbindlich erklären.
-1
 
 §4
 
 b) Departement
 
+1
 Das vom Regierungsrat bezeichnete Departement nimmt für den Regierungsrat
 die Aufsicht über den Schutz der Umwelt und die Tätigkeit der damit beauftragten Behörden, Amtsstellen und Privaten wahr.
 
-1
-
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 1
 
 711.110
-2
 Es erfüllt die ihm nach der Gesetzgebung zustehenden Aufgaben und fördert
 die Zusammenarbeit der Departemente, Amtsstellen, Gemeinwesen untereinander und mit Privaten.
+
+2
 
 §5
 
@@ -91,15 +90,16 @@ Sie arbeitet mit Behörden und Amtsstellen zusammen, die ebenfalls Umweltschutza
 Amtsstellen und Private bei der Erfüllung ihrer Umweltaufgaben. Im Einzelfall
 kann sie die erforderlichen Anweisungen treffen.
 3
-Soweit in dieser Verordnung oder in andern kantonalen Erlassen keine besonderen Zuständigkeiten festgelegt sind, vollzieht die kantonale Umweltschutzfachstelle die Vorschriften der Umweltschutzgesetzgebung.
+Soweit in diesem Gesetz oder in andern kantonalen Erlassen keine besonderen
+Zuständigkeiten festgelegt sind, vollzieht die kantonale Umweltschutzfachstelle
+die Vorschriften der Umweltschutzgesetzgebung.
 1
 
 §6
 
 d) Gemeinden
 
-Die Gemeinden erbringen die ihnen nach dieser Verordnung oder den Ausführungserlassen obliegenden Leistungen und arbeiten bei der Durchführung von
-Umweltschutzmassnahmen mit den übrigen zuständigen Stellen zusammen.
+Die Gemeinden erbringen die ihnen nach diesem Gesetz oder den Ausführungserlassen obliegenden Leistungen und arbeiten bei der Durchführung von Umweltschutzmassnahmen mit den übrigen zuständigen Stellen zusammen.
 2
 Sie können zur Erbringung ihrer Leistungen mit anderen Gemeinden Vereinbarungen abschliessen, Zweckverbände oder andere Organisationen gründen.
 1
@@ -182,27 +182,27 @@ Bestandteilen davon, ist ausserhalb der dafür vorgesehenen Anlagen verboten.
 
 d) Bewilligung
 
+1
 Abfallanlagen und Deponien dürfen der kantonalen Abfallplanung nicht widersprechen.
 2
 Errichtung und Betrieb bedürfen einer Bewilligung der kantonalen Umweltschutzfachstelle (Art. 30e, 30h USG).
-1
 
 § 14
 
 4. Deponien und andere durch Abfälle belastete Standorte
 a) Kataster
 
-1
 Die kantonale Umweltschutzfachstelle erstellt den öffentlich zugänglichen
 Kataster der belasteten Standorte (Art. 32c Abs. 2 USG) und führt diesen nach.
 
-SRSZ 1.2.2011
+1
+
+SRSZ 1.1.2015
 
 3
 
 711.110
 Sie teilt den Inhabern der Standorte die zur Eintragung in den Kataster vorgesehenen Angaben mit und gibt ihnen Gelegenheit dazu Stellung zu nehmen.
-
 2
 
 § 15
@@ -228,23 +228,24 @@ Der Regierungsrat erlässt den Massnahmenplan und stellt dem Bund die entspreche
 
 b) Bauten und Anlagen
 
-1
 Der Regierungsrat bezeichnet diejenigen Departemente und Amtsstellen, die
 die Vorschriften über die Luftreinhaltung bei Betrieben anwenden, die dem
-Arbeitsgesetz unterstehen, oder bei Anlagen, deren Kontrolle nicht der Gemeinde übertragen wird.
+Arbeitsgesetz unterstehen, oder bei Anlagen, deren Kontrolle nicht der Gemeinde
+übertragen wird.
 2
 Die mit der Aufsicht über staatliche Anlagen, insbesondere über Strassen,
 betrauten Behörden und Verwaltungsstellen sind für den Vollzug der Vorschriften
 über die Luftreinhaltung in ihrem Verantwortungsbereich zuständig.
 3
 Im Übrigen vollzieht die Gemeinde die Vorschriften über die Luftreinhaltung.
+1
 
 § 18
 
 c) Feuerungskontrolle
 
-Die Gemeinden sorgen für die Kontrolle der vom Regierungsrat bezeichneten
-und auf ihrem Gebiet gelegenen Feuerungsanlagen.
+Die Gemeinden sorgen für die Kontrolle der vom Regierungsrat bezeichneten und
+auf ihrem Gebiet gelegenen Feuerungsanlagen.
 § 19
 
 2. Lärmschutz
@@ -253,7 +254,9 @@ a) Bauzonen
 Die Gemeinden sorgen dafür,
 a) dass die Anforderungen betreffend Lärmschutz in neuen Bauzonen erfüllt
 werden (Art. 24 Abs. 1 USG);
-b) dass in rechtskräftig ausgeschiedenen, aber noch nicht erschlossenen Bauzonen die Einhaltung der Planungswerte geprüft und nötigenfalls das Geeignete angeordnet wird (Art. 24 Abs. 2 USG).
+b) dass in rechtskräftig ausgeschiedenen, aber noch nicht erschlossenen
+Bauzonen die Einhaltung der Planungswerte geprüft und nötigenfalls das
+Geeignete angeordnet wird (Art. 24 Abs. 2 USG).
 4
 
 711.110
@@ -261,7 +264,6 @@ b) dass in rechtskräftig ausgeschiedenen, aber noch nicht erschlossenen Bauzone
 
 b) Bauten und Anlagen
 
-1
 Der Regierungsrat bezeichnet diejenigen Departemente und Amtsstellen, die
 die Vorschriften über den Lärmschutz bei Betrieben anwenden, die dem Arbeitsgesetz unterstehen.
 2
@@ -278,12 +280,13 @@ b) sicherstellt, dass bei neuen Gebäuden ein angemessener baulicher Schallschut
 c) in lärmbelasteten Gebieten die zweckmässige Anordnung der Räume und
 die allenfalls notwendigen zusätzlichen Schallschutzmassnahmen verlangt,
 wenn die Immissionsgrenzwerte überschritten sind (Art. 22 USG).
+1
 
 § 21
 
 3. Schall- und Laserschutz
 
-Die Gemeinden vollziehen die Bestimmungen der Schall- und Laserverordnung.4
+Die Gemeinden vollziehen die Bestimmungen der Schall- und Laserverordnung. 3
 § 22
 
 4. Bodenschutz
@@ -300,7 +303,6 @@ IV. Finanzierung
 
 1. Grundsatz
 
-1
 Wer Massnahmen nach dem Umweltschutzgesetz oder den darauf gestützten
 Ausführungserlassen verursacht, trägt in der Regel die Kosten dafür (Art. 2 und
 32a USG).
@@ -313,8 +315,9 @@ Kann der Gemeinde die volle Kostentragung für die Entsorgung von Sonderabfälle
 so leistet der Kanton Beiträge von mindestens 50 Prozent an die Restkosten
 nach Abzug allfälliger Abgeltungen des Bundes. Der Regierungsrat legt die Höhe
 der Beiträge im Einzelfall abschliessend fest.
+1
 
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 5
 
@@ -324,6 +327,7 @@ SRSZ 1.2.2011
 2. Abfallgebühren
 a) Kostendeckung
 
+1
 Die Gemeinden decken die Aufwendungen für die Entsorgung der Siedlungsabfälle durch verursachergerechte Gebühren.
 2
 Sie erheben dazu:
@@ -336,7 +340,6 @@ Die Gebühren werden beim Grundeigentümer oder Verursacher erhoben. Die
 Grundeigentümer können die Gebühren von den Verursachern zurückfordern.
 5
 Für öffentliche Gebäude sind die entsprechenden Gebühren ebenfalls verursachergerecht und für öffentliche Strassen und Plätze pauschal zu erheben.
-1
 
 § 25
 
@@ -357,8 +360,7 @@ c) Mengengebühr
 Die Mengengebühr hat die übrigen Kosten für die Entsorgung des Kehrichts zu
 decken.
 2
-Sie wird von den Verursachern nach Gewicht oder Volumen des Kehrichts
-erhoben. Die Bemessungskriterien können kombiniert werden.
+Sie wird von den Verursachern nach Gewicht oder Volumen des Kehrichts erhoben. Die Bemessungskriterien können kombiniert werden.
 1
 
 § 27
@@ -378,8 +380,8 @@ Der Kanton leistet an Abfallanlagen Beiträge von 20 Prozent, sofern und solange
 b) Beitragsverfahren
 
 Die anrechenbaren Kosten bestimmen sich nach der Bundesgesetzgebung.
-Mit einem beitragsberechtigten Vorhaben darf erst begonnen werden, wenn
-vom Kanton eine Beitragszusicherung erteilt worden ist.
+Mit einem beitragsberechtigten Vorhaben darf erst begonnen werden, wenn vom
+Kanton eine Beitragszusicherung erteilt worden ist.
 3
 Der Regierungsrat regelt die Einzelheiten des Beitragsverfahrens.
 1
@@ -392,26 +394,27 @@ Der Regierungsrat regelt die Einzelheiten des Beitragsverfahrens.
 
 c) Rückforderung
 
-1
 Zu Unrecht bezogene Leistungen des Kantons werden zurückgefordert. Dies gilt
 auch, wenn eine Anlage oder Einrichtung zweckentfremdet wird.
 2
 Die Ansprüche des Kantons verjähren zehn Jahre nach ihrer Entstehung.
+1
 
 V. Verfahrensbestimmungen
-§ 30 5
+§ 30 4
 
 1. Allgemeines
 
-1
 Das Verfahren für den Erlass von Verfügungen und Entscheiden richtet sich
-nach der Verordnung über die Verwaltungsrechtspflege. Das Baubewilligungsverfahren richtet sich nach den Bestimmungen der Planungs- und Baugesetzgebung.
+nach dem Verwaltungsrechtspflegegesetz. Das Baubewilligungsverfahren richtet
+sich nach den Bestimmungen der Planungs- und Baugesetzgebung.
 2
 Die zuständigen Behörden koordinieren ihre Massnahmen zum Schutze der
 Umwelt mit den anderen Behörden und interessierten Stellen.
 3
 Verfügungen und Entscheide der Gemeinden und Bezirke, die sich auf das Umweltschutzgesetz und dessen Ausführungsrecht stützen, sind der kantonalen
 Umweltschutzfachstelle gemäss deren Anordnung gleichzeitig wie den Betroffenen mitzuteilen.
+1
 
 § 31
 
@@ -424,7 +427,6 @@ Ausführungsrecht stützen, die Rechtsmittel des kantonalen Rechts ergreifen.
 
 3. Sicherstellung
 
-1
 Zur Sicherstellung der Erfüllung der an eine Bewilligung geknüpften Bedingungen und Auflagen kann die zuständige Behörde eine angemessene Sicherheit
 (Abschluss einer Versicherung, Solidarbürgschaft, Kaution usw.) verlangen.
 2
@@ -433,19 +435,20 @@ Bedingungen und Auflagen können auf Kosten des Gesuchstellers im Grundbuch ange
 Zudem steht dem Gemeinwesen für alle Forderungen, die sich auf die Umweltschutzgesetzgebung des Bundes und des Kantons sowie das Abfallreglement der
 Gemeinde stützen und für die der Grundeigentümer haftet, ein gesetzliches
 Grundpfandrecht gemäss den Bestimmungen des Einführungsgesetzes zum
-schweizerischen Zivilgesetzbuch6 zu.
+schweizerischen Zivilgesetzbuch 5 zu.
+1
 
 § 33
 
 4. Enteignung
 
-1
 Für Enteignungen durch Kanton, Bezirke und Gemeinden gilt das kantonale
 Enteignungs- und Schätzungsverfahren.
 2
 Der Regierungsrat kann Zweckverbänden und anderen öffentlich- oder privatrechtlichen Körperschaften für Massnahmen des Umweltschutzes das Enteignungsrecht erteilen.
+1
 
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 7
 
@@ -454,15 +457,15 @@ SRSZ 1.2.2011
 
 5. Zutrittsrecht und Auskunftspflicht
 
+1
 Die Grundeigentümer und Inhaber von Anlagen haben den zuständigen Behörden und den mit Kontrollen beauftragten Stellen jederzeit Zutritt zu gewähren
 und ihnen die erforderlichen Auskünfte zu erteilen.
 2
 Sie haben Untersuchungen in und um die Anlagen zu dulden.
 3
 Das zuständige Departement gibt Kontrollausweise ab.
-1
 
-§ 35 7
+§ 35 6
 
 6. Ersatzvornahme
 
@@ -476,17 +479,16 @@ Androhung der Ersatzvornahme die notwendigen Massnahmen. Die Kosten trägt
 die säumige Gemeinde.
 3
 Gegen die Anordnung einer Ersatzvornahme durch das zuständige Departement
-kann die betroffene Gemeinde nach den Vorschriften der Verordnung über die
-Verwaltungsrechtspflege Beschwerde an den Regierungsrat erheben.
+kann die betroffene Gemeinde nach den Vorschriften des Verwaltungsrechtspflegegesetzes Beschwerde an den Regierungsrat erheben.
 1
 
 VI. Straf-, Übergangs- und Schlussbestimmungen
-§ 36
+§ 36 7
 
 1. Strafbestimmungen
 a) Strafbare Widerhandlungen
 
-Mit Haft oder Busse bis Fr. 20 000.-- wird bestraft,
+Mit Busse bis Fr. 20 000.-- wird bestraft,
 a) wer für die Beseitigung seiner Siedlungsabfälle nicht die öffentlichen Abfallund Sammeleinrichtungen seiner Wohn- bzw. Standortgemeinde benützt
 (§ 11 Abs. 1);
 b) wer Abfälle, insbesondere auch Altfahrzeuge und ausgediente Geräte sowie
@@ -502,6 +504,7 @@ Vorbehalten bleiben die Strafbestimmungen des Bundesrechts.
 
 b) Mitteilungspflicht
 
+1
 Alle Polizeirapporte sowie die Verfügungen und Urteile der Strafbehörden, die
 sich auf das Umweltschutzgesetz oder dessen Ausführungsrecht stützen, sind
 der kantonalen Umweltschutzfachstelle und dem betreffenden Gemeinwesen
@@ -509,7 +512,6 @@ mitzuteilen.
 2
 Die kantonale Umweltschutzfachstelle kann im Strafverfahren Parteirechte
 ausüben.
-1
 
 8
 
@@ -518,16 +520,13 @@ ausüben.
 
 2. Anpassung kommunaler Erlasse
 
-Abfallreglemente, die Bestimmungen dieser Verordnung, insbesondere dem
-Verursacherprinzip, widersprechen, sind innert drei Jahren seit Inkrafttreten
-anzupassen. Bis dahin gehen Gemeindevorschriften, welche dieser Verordnung
-widersprechen, vor.
+Abfallreglemente, die Bestimmungen dieses Erlasses, insbesondere dem Verursacherprinzip, widersprechen, sind innert drei Jahren seit Inkrafttreten anzupassen. Bis dahin gehen Gemeindevorschriften, welche diesem Erlass widersprechen, vor.
 § 39
 
 3. Aufhebung von Erlassen
 
-Mit dem Inkrafttreten dieser Verordnung wird die Kantonale Vollzugsverordnung
-zum Bundesgesetz über den Umweltschutz vom 18. September 19858 aufgehoben.
+Mit dem Inkrafttreten dieses Erlasses wird die Kantonale Vollzugsverordnung
+zum Bundesgesetz über den Umweltschutz vom 18. September 1985 8 aufgehoben.
 § 39a 9
 
 4. Übergangsbestimmung
@@ -542,50 +541,56 @@ geleistet, die nach dem 1. Januar 2001 saniert worden sind.
 
 § 40 10
 
-5. Inkrafttreten
+5. Referendum, Publikation, Inkrafttreten
 
-1
-Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der
-Kantonsverfassung unterstellt.
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 2
-Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-Der Regierungsrat bestimmt nach der Genehmigung durch den Bund11 den
-Zeitpunkt des Inkrafttretens.12
+Der Regierungsrat bestimmt nach der Genehmigung durch den Bund 11 den
+Zeitpunkt des Inkrafttretens. 12
+1
 
 1
-GS 19-603 mit Änderungen vom 19. September 2007 (PBG, GS 21-146b), vom 24. Oktober
-2007 (VRP, GS 21-148h) und vom 15. September 2010 (GS 22-114).
+Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
+19-603 mit Änderungen vom 19. September 2007 (PBG, GS 21-146b), vom 24. Oktober 2007
+(VRP, GS 21-148h), vom 15. September 2010 (GS 22-114) und vom 17. Dezember 2013 (RRB
+Anpassung an neue Kantonsverfassung, GS 23-97).
 2
 SR 814.01.
 3
-SRSZ 100.000.
 4
-SR 814.49.
 5
-Abs. 1 in der Fassung vom 19. September 2007.
 6
-SRSZ 210.100.
 7
-Abs. 3 Satz 2 aufgehoben am 24. Oktober 2007.
 8
-GS 17-707.
 9
-Neu eingefügt am 15. September 2010.
-10
-Überschrift in der Fassung vom 15. September 2010.
-11
-Vom Eidg. Departement für Umwelt, Verkehr, Energie und Kommunikation am 21. September
-2000 genehmigt
 
-SRSZ 1.2.2011
+SR 814.49.
+Abs. 1 in der Fassung vom 19. September 2007.
+SRSZ 210.100.
+Abs. 3 Satz 2 aufgehoben am 24. Oktober 2007.
+Abs. 1 Einleitungssatz in der Fassung vom 17. Dezember 2013.
+GS 17-707.
+Neu eingefügt am 15. September 2010.
+
+10
+
+Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
+
+SRSZ 1.1.2015
 
 9
 
 711.110
+11
+
+Vom Eidg. Departement für Umwelt, Verkehr, Energie und Kommunikation am 21. September
+2000 genehmigt
 12
-1. Januar 2001 (Abl 2000 1900). Änderungen vom 19. September 2007 sind am 1. Juli
-2008 (Abl 2008 1314), vom 24. Oktober 2007 am 1. Januar 2009 (Abl 2008 2697) und vom
-15. September 2010 am 1. Januar 2011 (Abl 2010 2705) in Kraft getreten.
+1. Januar 2001 (Abl 2000 1900). Änderungen vom 19. September 2007 am 1. Juli 2008 (Abl
+2008 1314), vom 24. Oktober 2007 am 1. Januar 2009 (Abl 2008 2697), vom 15. September
+2010 am 1. Januar 2011 (Abl 2010 2705) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl
+2013 2974) in Kraft getreten.
 
 10
