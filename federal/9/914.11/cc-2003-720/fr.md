@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/720"
 title: "Ordonnance du 26 novembre 2003 sur les mesures d'accompagnement social dans l'agriculture (OMAS)"
 short: "OMAS"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/720/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-720-20100101-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/720/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-720-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dans l’agriculture
 914.11
 
 (OMAS)
-du 26 novembre 2003 (Etat le 1er janvier 2010)
+du 26 novembre 2003 (Etat le 1er janvier 2014)
 
 Le Conseil fédéral suisse,
 vu les art. 79, al. 2, 80, al. 2 et 3, 81, al. 1, 86a, al. 2, et 177, al. 1,
@@ -51,7 +51,7 @@ de faciliter la cessation d’exploitation.2
 
 rairement, il ne parvient pas à s’acquitter de ses obligations financières même en
 exploitant les possibilités de crédits dans une mesure raisonnable.
-3 ...3
+3 …3
 
 Art. 2
 
@@ -61,20 +61,20 @@ Besoin en travail exigé
 
 versés que si l’exploitation exige le travail d’au moins 1,25 unité de main-d’œuvre
 standard (UMOS).4
-2 En dérogeant à l’art. 3 de l’ordonnance du 7 décembre 1998 sur la terminologie
+2 En complément à l’art. 3 de l’ordonnance du 7 décembre 1998 sur la terminologie
 
-agricole5, l’office peut fixer des facteurs supplémentaires pour le calcul des unités de
-main-d’œuvre standard dans des branches de production spéciales.
+agricole5, l’Office fédéral de l’agriculture (OFAG) peut fixer des facteurs supplé-
+
 RO 2003 4883
 1
 RS 910.1
 2
-Nouvelle teneur selon le ch. I de l'O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6211).
 3
-Abrogé par le ch. I de l'O du 14 nov. 2007, avec effet au 1er janv. 2008 (RO 2007 6211).
+Abrogé par le ch. I de l’O du 14 nov. 2007, avec effet au 1er janv. 2008 (RO 2007 6211).
 4
-Nouvelle teneur selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6353).
 5
 RS 910.91
@@ -83,27 +83,26 @@ RS 910.91
 
 914.11
 
-Agriculture
+Crédit agricole
 
+mentaires pour le calcul des unités de main-d’œuvre standard dans des branches de
+production spéciales.6
 3 Ne sont pas prises en compte pour le calcul du besoin en travail:
 
-a.
-
-les surfaces agricoles utiles situées en dehors du rayon d’exploitation usuel;
-
+a.7 les surfaces agricoles utiles situées à plus de 15 km de distance par la route
+du centre d’exploitation;
 b.
-
-les mesures destinées à une diversification des activités dans le secteur agricole et dans les branches connexes, visées à l’art. 106, al. 1, let. c, LAgr.
 
 Art. 3
 
+les mesures destinées à une diversification des activités dans le secteur agricole et dans les branches connexes, visées à l’art. 106, al. 1, let. c, LAgr.
 Besoin en travail exigé dans les régions menacées
 
 1 Dans les régions de la région de montagne et des collines où l’exploitation agricole
 
 du sol ou l’occupation suffisante du territoire sont menacées, le besoin en travail
-minimum est fixé à 0,75 UMOS.
-2 L’office fixe les critères permettant de décider si une exploitation est située dans
+minimum est fixé à 0,60 UMOS.8
+2 L’OFAG9 fixe les critères permettant de décider si une exploitation est située dans
 une région menacée.
 
 Art. 4
@@ -112,59 +111,68 @@ Conditions relatives à la personne
 
 1 Des prêts au titre de l’aide aux exploitations ne sont accordés que si l’exploitant
 
-respecte les dispositions générales du titre 1 de l’ordonnance du 7 décembre 1998
-sur les paiements directs versés dans l’agriculture6.
+respecte les dispositions mentionnées aux art. 3, 4, et 12 à 34 de l’ordonnance du
+23 octobre 2013 sur les paiements directs dans l’agriculture10.11
 2 L’octroi d’un prêt au titre de l’aide aux exploitations conformément à l’art. 1, al. 1,
 
 let. b présuppose en outre que le requérant dispose d’une des qualifications suivantes:
 a.
 
 une formation professionnelle initiale d’agriculteur sanctionnée par un certificat fédéral de capacité au sens de l’art. 38 de la loi du 13 décembre 2002
-sur la formation professionnelle (LFPr)7;
+sur la formation professionnelle (LFPr)12;
 
 b.
 
 une formation de paysanne sanctionnée par un brevet au sens de l’art. 42
-LFPr, ou
+LFPr; ou
 
 c.
 
-une formation équivalente dans une profession agricole spécialisée.8
+une formation équivalente dans une profession agricole spécialisée.13
 
 3 S’agissant des requérants mariés, il suffit qu’un des conjoints remplisse les condi-
 
 tions mentionnées à l’al. 2.
-4 La gestion d’une exploitation avec succès pendant au moins trois ans, preuve à
-
-l’appui, est assimilée aux qualifications visées à l’al. 2.9
-5 S’agissant des exploitants d’une exploitation située dans une région visée à l’art. 3,
-
-al. 1, une formation professionnelle initiale dans une autre profession sanctionnée
-par une attestation fédérale de formation professionnelle selon l’art. 37 LFPr ou par
-un certificat fédéral de capacité selon l’art. 38 LFPr est assimilée à la formation
-initiale mentionnée à l’al. 2, let. a.10
 6
 7
 8
 9
 10
+11
+12
+13
 
 2
 
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3927).
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3927).
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3927).
+Nouvelle expression selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 3927). Il a été tenu compte de cette mod. dans tout le texte.
 RS 910.13
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3927).
 RS 412.10
 Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
 (RO 2006 887).
-Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
-(RO 2006 887).
-Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
-(RO 2006 887).
 
-Mesures d’accompagnement social
-
-Art. 5
+Mesures d’accompagnement social. O
 
 914.11
+
+4 La gestion d’une exploitation avec succès pendant au moins trois ans, preuve à
+
+l’appui, est assimilée aux qualifications visées à l’al. 2.14
+5 S’agissant des exploitants d’une exploitation située dans une région visée à l’art. 3,
+
+al. 1, une formation professionnelle initiale dans une autre profession sanctionnée
+par une attestation fédérale de formation professionnelle selon l’art. 37 LFPr ou par
+un certificat fédéral de capacité selon l’art. 38 LFPr est assimilée à la formation
+initiale mentionnée à l’al. 2, let. a.15
+Art. 5
 
 Revenu et fortune
 
@@ -177,7 +185,7 @@ l’aide aux exploitations en vertu de l’art. 1, al. 1, let. b, est réduit de
 est inférieur à 20 % du prêt avant déduction, il n’est pas versé.
 3 Est considéré comme revenu déterminant le revenu imposable calculé selon la loi
 
-fédérale du 14 décembre 1990 sur l’impôt fédéral direct11, déduction faite de 40 000
+fédérale du 14 décembre 1990 sur l’impôt fédéral direct16, déduction faite de 40 000
 francs pour les requérants mariés.
 4 Si la fortune épurée du requérant dépasse 600 000 francs avant l’octroi du prêt, il
 
@@ -185,64 +193,56 @@ n’est pas accordé de prêt au titre de l’aide aux exploitations.
 5 La fortune épurée comprend le total des éléments de la fortune, déduction faite des
 
 biens meubles servant à l’exploitation, patrimoine financier exclu, des cultures
-pérennes et des capitaux empruntés.12
+pérennes et des capitaux empruntés.17
 6 Les terrains à bâtir doivent être pris en compte à la valeur vénale usuelle dans la
 
 localité, à l’exception des parcelles de dégagement affectées à l’exploitation agricole.
-Art. 613
+Art. 618
 
 Conditions liées à la conversion de dettes
 
 1 Après la réalisation d’un investissement assez important, un prêt selon l’art. 1,
 
 al. 1, let. b, ne peut être accordé qu’au terme d’un délai d’attente de trois ans.
-2 Le délai d’attente s’étend à au moins cinq ans:
-
-a.
-
-si dans le cadre de la famille, l’entreprise agricole ou des immeubles n’ont
-pas été repris aux conditions de la loi fédérale du 4 octobre 1991 sur le droit
-foncier rural14, ou
-
-b.
-
-si hors de la famille, l’entreprise agricole ou un immeuble ont été achetés à
-un prix supérieur respectivement à deux fois et demie et à huit fois la valeur
-de rendement.
-
+2 …19
 3 Les dettes coûtant intérêt ne doivent pas dépasser le double et demie de la valeur
 
 de rendement avant la conversion de dettes.
-4 La dernière conversion de dettes doit remonter à au moins dix ans.
-
-11
-12
-13
 14
+15
+16
+17
+18
+19
 
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 887).
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 887).
 RS 642.11
-Nouvelle teneur selon le ch. I de l'O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6211).
-Nouvelle teneur selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6353).
-RS 211.412.11
+Abrogé par le ch. I de l’O du 23 oct. 2013, avec effet au 1er janv. 2014 (RO 2013 3927).
 
 3
 
 914.11
 
-Agriculture
+Crédit agricole
 
-Art. 6a15
+4 La dernière conversion de dettes doit remonter à au moins dix ans.
+
+Art. 6a20
 
 Conditions régissant le prêt accordé en cas de cessation
 d’exploitation
 
 1 L’octroi d’un prêt selon l’art. 1, al. 1, let. c, est lié à la condition que les terres
 
-libérées soient vendues ou cédées en location, 12 ans au moins, à une ou plusieurs
-exploitations situées dans le rayon d’exploitation usuel, selon les art. 5 et 7 de la loi
-fédérale du 4 octobre 1991 sur le droit foncier rural16.
+libérées soient vendues ou cédées en location, douze ans au moins, à une ou plusieurs entreprises au sens des art. 5 et 7 de la loi fédérale du 4 octobre 1991 sur le
+droit foncier rural21, situées à une distance maximum de 15 km par la route.22
 2 Le requérant peut garder les bâtiments et une surface agricole utile de 100 ares au
 
 plus, dont au maximum 30 ares de surface viticole ou de cultures fruitières.
@@ -287,64 +287,67 @@ b.
 dans la zone de plaine
 dans la zone des collines et dans la région de montagne
 
-Art. 818
+Art. 824
 
 800 000
-700 000.17
+700 000.23
 
 Montant des prêts destinés à la conversion de dettes
 
 Les prêts accordés en vertu de l’art. 1, al. 1, let. b, peuvent servir à convertir des
 dettes coûtant intérêt jusqu’à concurrence de 50 % de la valeur de rendement.
+
+20
+21
+22
+23
+24
+
+4
+
+Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6211).
+RS 211.412.11
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3927).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6211).
+Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6353).
+
+Mesures d’accompagnement social. O
+
 Art. 9
+
+914.11
 
 Demandes, examen des demandes et décision
 
 1 Les demandes de prêts doivent être adressées au canton.
-
-15
-16
-17
-18
-
-4
-
-Introduit par le ch. I de l'O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6211).
-RS 211.412.11
-Nouvelle teneur selon le ch. I de l'O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6211).
-Nouvelle teneur selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 6353).
-
-Mesures d’accompagnement social
-
-914.11
-
 2 Le canton examine la demande, évalue si la mesure prévue est nécessaire, décide
 
 de l’octroi de l’aide et fixe les conditions et les charges au cas par cas. Il peut renoncer à l’octroi de prêts inférieurs à 20 000 francs.
 3 Lorsque la demande porte sur une somme ne dépassant pas le montant limite visé à
 
-l’art. 10, al. 2, le canton transmet à l’office la fiche de renseignements, au moment
-de notifier sa décision au requérant. Il notifie sa décision à l’office sur demande.19
+l’art. 10, al. 2, le canton transmet à l’OFAG la fiche de renseignements, au moment
+de notifier sa décision au requérant. Il notifie sa décision à l’OFAG sur demande.25
 4 Lorsque la demande porte sur une somme supérieure au montant limite, le canton
 
-transmet sa décision à l’office, en y joignant les pièces utiles. Il notifie sa décision
-au requérant après que l’office l’a approuvée.
+transmet sa décision à l’OFAG, en y joignant les pièces utiles. Il notifie sa décision
+au requérant après que l’OFAG l’a approuvée.
 Art. 10
 
 Procédure d’approbation
 
 1 Le délai d’approbation de 30 jours court à compter de la date de réception du dos-
 
-sier complet par l’office.
+sier complet par l’OFAG.
 2 Le
 
 montant limite est fixé à 350 000 francs, y compris le solde des crédits
-d’investissements et des prêts au titre de l’aide aux exploitations alloués antérieurement.20
+d’investissements et des prêts au titre de l’aide aux exploitations alloués antérieurement.26
 
-3 Si l’office statue lui-même sur l’affaire, il fixe les conditions et les charges au cas
+3 Si l’OFAG statue lui-même sur l’affaire, il fixe les conditions et les charges au cas
 
 par cas.
 Art. 11
@@ -368,17 +371,16 @@ dernier est habilité à ordonner l’établissement d’une hypothèque lors de
 relative à l’octroi d’un prêt. La décision cantonale sert d’attestation pour l’inscription de l’hypothèque au registre foncier.
 3 Le canton peut compenser les remboursements annuels avec les prestations de la
 
-Confédération versées à l’emprunteur.21
+Confédération versées à l’emprunteur.27
+25
+26
+27
 
-19
-20
-21
-
-Nouvelle teneur selon le ch. I de l'O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6211).
-Nouvelle teneur selon le ch. I de l'O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6211).
-Introduit par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6353).
 
 5
@@ -386,7 +388,7 @@ Introduit par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 20
 914.11
 Art. 13
 
-Agriculture
+Crédit agricole
 
 Révocation des prêts
 
@@ -404,7 +406,7 @@ la construction de bâtiments ou l’utilisation du sol à des fins non agricole
 c.
 
 la cessation de l’exploitation à titre personnel selon l’art. 9 de la loi fédérale
-du 4 octobre 1991 sur le droit foncier rural22, sauf s’il s’agit de l’affermage à
+du 4 octobre 1991 sur le droit foncier rural28, sauf s’il s’agit de l’affermage à
 un descendant;
 
 d.
@@ -435,20 +437,46 @@ l’octroi d’un prêt sur la base d’indications fausses ou fallacieuses.
 
 2 Lorsque le prêt a été accordé au titre de la cessation d’exploitation, seuls sont
 
-applicables les motifs importants énoncés à l’al. 1, let. e, h et i.23
+applicables les motifs importants énoncés à l’al. 1, let. e, h et i.29
+3 En lieu et place d’une révocation visée à l’al. 1, let. a ou c, en cas d’affermage hors
+
+de la famille ou de vente de l’exploitation, le canton peut reporter le prêt au titre
+d’aide aux exploitations aux mêmes conditions sur le successeur pour autant que
+celui-ci remplisse les critères d’entrée en matière mentionnés aux art. 2 à 7 et qu’il
+garantisse la sécurité requise. L’art. 15 est réservé.30
 Art. 14
 
 Remboursement
 
 1 L’autorité qui rend la décision fixe le délai pour le remboursement du prêt. Ce
 
-délai ne doit pas dépasser 20 ans; le délai applicable aux prêts accordés pour cessation d’exploitation, est de 10 ans au plus.24
+délai ne doit pas dépasser 20 ans; le délai applicable aux prêts accordés pour cessation d’exploitation, est de 10 ans au plus.31
 2 Le délai de remboursement des prêts doit être fixé en fonction des possibilités éco-
 
 nomiques de l’emprunteur.
 3 Dans les limites du délai fixé en vertu de l’al. 1, le canton peut différer de trois ans
 
 au plus le remboursement des prêts visés à l’art. 1, al. 1, let. a.
+
+28
+29
+30
+31
+
+6
+
+RS 211.412.11
+Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6211).
+Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3927).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6211).
+
+Mesures d’accompagnement social. O
+
+914.11
+
 4 Il peut accorder un sursis d’un an dans les limites du délai fixé à l’al. 1 si les condi-
 
 tions économiques de l’emprunteur se détériorent pour des raisons qui ne lui sont
@@ -457,33 +485,17 @@ pas imputables.
 
 augmenter de manière appropriée les tranches d’amortissement pendant la durée du
 contrat ou exiger le remboursement anticipé du solde du prêt.
-
-22
-23
-24
-
-6
-
-RS 211.412.11
-Introduit par le ch. I de l'O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6211).
-Nouvelle teneur selon le ch. I de l'O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6211).
-
-Mesures d’accompagnement social
-
 Art. 15
-
-914.11
 
 Aliénation avec profit
 
 1 L’aliénation avec profit avant l’échéance du délai de remboursement convenu
 
-entraîne l’obligation de restituer les prêts au titre de l’aide aux exploitations.25
+entraîne l’obligation de restituer les prêts au titre de l’aide aux exploitations.32
 2 Le profit est calculé selon les art. 31, al. 1, 32 et 33 de la loi fédérale du 4 octobre
-1991 sur le droit foncier rural26. L’office fixe les valeurs d’imputation.
-3 ...27
+
+1991 sur le droit foncier rural33. L’OFAG fixe les valeurs d’imputation.
+3 …34
 
 Art. 16
 
@@ -491,29 +503,84 @@ Financement
 
 1 La prestation du canton constitue 100 % du montant octroyé par la Confédéra-
 
-tion.28
-2 Le canton demande des fonds fédéraux à l’office selon ses besoins.
-3 L’office examine la proposition du canton et lui transfère les moyens financiers
-
+tion.35
+2 Le canton demande des fonds fédéraux à l’OFAG selon ses besoins.
+3 L’OFAG examine la proposition du canton et lui transfère les moyens financiers
 dans le cadre des crédits approuvés. Les fonds ne sont versés que lorsque la prestation cantonale a été autorisée.
+
 Art. 17
 
 Gestion des fonds fédéraux
 
 1 Le canton gère les fonds fournis par la Confédération sur un compte séparé et pré-
 
-sente à l’office les comptes annuels au plus tard à la fin avril.
-2 Il annonce l’état du compte, intérêts compris, à l’office jusqu’au 10 janvier de
+sente à l’OFAG les comptes annuels au plus tard à la fin avril.
+2 Il annonce à l’OFAG jusqu’au 10 janvier l’état au 31 décembre de l’année précé-
 
-l’année suivant l’exercice comptable.29
-Art. 18
+dente des comptes suivants:
 
-Demande de restitution des fonds fédéraux
+32
+33
+34
+35
 
-Le délai de résiliation pour les fonds fédéraux à restituer est fixé à six mois.
+a.
+
+l’état total des fonds fédéraux;
+
+b.
+
+l’état total des fonds cantonaux;
+
+c.
+
+les intérêts échus sur les fonds fédéraux et les fonds cantonaux;
+
+d.
+
+l’utilisation des intérêts, selon l’art. 85, al. 2, LAgr;
+
+e.
+
+les liquidités;
+
+f.
+
+la somme des prêts alloués au titre de l’aide aux exploitations, mais non
+encore versés.36
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6211).
+RS 211.412.11
+Abrogé par le ch. I de l’O du 14 nov. 2007, avec effet au 1er janv. 2008 (RO 2007 6211).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6211).
+
+7
+
+914.11
+
+Crédit agricole
+
+3 Il annonce à l’OFAG jusqu’au 15 juillet l’état au 30 juin des comptes suivants:
+
+a.
+
+les liquidités;
+
+b.
+
+la somme des prêts alloués au titre de l’aide aux exploitations, mais non
+encore versés.37
+
+Art. 1838
+
+Délai de résiliation pour la demande de restitution
+des fonds fédéraux
+
+Le délai de résiliation pour les fonds fédéraux à restituer est fixé à trois mois.
 
 Section 2
-Aides à la reconversion professionnelle pour les années 2004 à 201530
+Aides à la reconversion professionnelle pour les années 2004 à 201939
 Art. 19
 
 Aides à la reconversion professionnelle
@@ -521,32 +588,10 @@ Aides à la reconversion professionnelle
 1 Les aides à la reconversion professionnelle comprennent:
 
 a.
-25
-26
-27
-28
-29
-30
 
 des contributions aux frais de reconversion professionnelle;
-Nouvelle teneur selon le ch. I de l'O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6211).
-RS 211.412.11
-Abrogé par le ch. I de l'O du 14 nov. 2007, avec effet au 1er janv. 2008
-(RO 2007 6211).
-Nouvelle teneur selon le ch. I de l'O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6211).
-Introduit par le ch. I de l'O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6211).
-Nouvelle teneur selon le ch. I de l'O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6211).
 
-7
-
-914.11
 b.
-
-Agriculture
 
 des contributions aux coûts de la vie.
 
@@ -554,13 +599,23 @@ des contributions aux coûts de la vie.
 
 exploitation, une seule personne peut demander l’octroi d’une aide à la
 reconversion professionnelle.
-Art. 2031
+Art. 2040
 
 Conditions
 
 1 En plus des conditions visées à l’art. 86a LAgr, l’octroi de contributions à la
 
 reconversion professionnelle est subordonné aux conditions suivantes:
+
+36
+37
+38
+39
+40
+41
+
+8
+
 a.
 
 l’exploitation a été gérée pendant au moins cinq ans aux risques et périls et
@@ -575,9 +630,25 @@ c.
 
 les terres libérées sont vendues ou cédées en location, 12 ans au moins, à une
 ou plusieurs exploitations situées dans le rayon d’exploitation usuel, selon
-les art. 5 et 7 de la loi fédérale du 4 octobre 1991 sur le droit foncier rural32;
+les art. 5 et 7 de la loi fédérale du 4 octobre 1991 sur le droit foncier rural41;
+
+Introduit par le ch. I de l’O du 14 nov. 2007 (RO 2007 6211). Nouvelle teneur selon le
+ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3927).
+Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3927).
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3927).
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3927).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6211).
+RS 211.412.11
+
+Mesures d’accompagnement social. O
 
 d.
+
+914.11
 
 le requérant n’a pas encore 52 ans révolus avant le début de la reconversion
 professionnelle.
@@ -592,8 +663,8 @@ Reconversions professionnelles donnant droit au soutien
 1 La reconversion à une profession non agricole doit durer au moins six mois.
 2 Elle doit répondre aux critères de la procédure de qualification prévue par une
 
-ordonnance sur la formation visée à l’art. 19 LFPr33 ou comprendre une formation
-équivalente.34
+ordonnance sur la formation visée à l’art. 19 LFPr42 ou comprendre une formation
+équivalente.43
 Art. 22
 
 Contributions
@@ -606,36 +677,18 @@ mais au maximum à 6000 francs par an.
 mum.
 3 Les reconversions professionnelles sont soutenues pendant trois ans au plus.
 
-31
-32
-33
-34
-
-8
-
-Nouvelle teneur selon le ch. I de l'O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6211).
-RS 211.412.11
-RS 412.10
-Nouvelle teneur selon le ch. I de l'O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6211).
-
-914.11
-
-Mesures d’accompagnement social
-
 Art. 23
 
 Frais de reconversion professionnelle imputables
 
 Sont imputés aux frais de reconversion professionnelle les frais de scolarité ou de
 cours, ainsi que l’indemnité de déplacement, calculée selon la loi fédérale du
-14 décembre 1990 sur l’impôt fédéral direct35.
+14 décembre 1990 sur l’impôt fédéral direct44.
 Art. 24
 
 Echelonnement des contributions aux coûts de la vie
 
-1 L’office fixe des forfaits pour les contributions aux coûts de la vie. Ce faisant, il
+1 L’OFAG fixe des forfaits pour les contributions aux coûts de la vie. Ce faisant, il
 
 tient notamment compte:
 a.
@@ -658,6 +711,22 @@ sont versées intégralement.
 
 l’achèvement de la reconversion professionnelle, les contributions aux coûts de la
 vie sont versées à raison de 15 % au maximum.
+
+42
+43
+44
+
+RS 412.10
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6211).
+RS 642.11
+
+9
+
+914.11
+
+Crédit agricole
+
 4 Les contributions non réduites aux coûts de la vie versées mensuellement sont
 
 fixées comme suit:
@@ -698,21 +767,7 @@ Demandes, examen des demandes et décision
 
 1 Les demandes d’aides doivent être adressées au canton avant la cessation d’exploi-
 
-tation.36
-
-35
-36
-
-RS 642.11
-Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
-(RO 2006 887).
-
-9
-
-914.11
-
-Agriculture
-
+tation.45
 2 Le dossier de demande doit notamment comprendre les pièces suivantes:
 
 a.
@@ -746,7 +801,7 @@ situation en matière de revenu et de fortune.
 3 Si les indications requises à l’al. 2, let. a à c, n’indiquent pas clairement l’utilité de
 
 la formation, il peut être exigé du requérant qu’il présente le résultat d’une orientation professionnelle.
-4 Le canton examine la demande et la transmet à l’office pour décision, accompa-
+4 Le canton examine la demande et la transmet à l’OFAG pour décision, accompa-
 
 gnée de sa proposition.
 Art. 27
@@ -756,6 +811,17 @@ Versement
 1 Les aides sont versées par le canton. Le versement a lieu tous les six mois, la pre-
 
 mière fois six mois après le début de la reconversion professionnelle.
+45
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 887).
+
+Mesures d’accompagnement social. O
+
+914.11
+
 2 Le canton refuse le versement, réduit le montant de l’aide ou en demande le rem-
 
 boursement si les conditions liées à l’octroi de l’aide ne sont plus remplies.
@@ -767,49 +833,53 @@ Mention au registre foncier
 
 droit public est inscrite comme mention au registre foncier, interdisant que la surface
 restant au requérant et le bâtiment fassent partie d’une exploitation au sens de
-l’ordonnance du 7 décembre 1998 sur la terminologie agricole37.
+l’ordonnance du 7 décembre 1998 sur la terminologie agricole46.
 2 Cette mention est valable pour une durée de 20 ans à compter de la cessation
 
 d’exploitation. Les coûts sont à la charge du requérant. Pendant le délai précité, la
-restriction de la propriété ne peut être radiée qu’avec l’accord de l’office.
+restriction de la propriété ne peut être radiée qu’avec l’accord de l’OFAG.
 Art. 29
 
 Remboursement des aides
 
 1 Si le requérant ne cesse pas l’exploitation de son entreprise au plus tard deux ans
 
-après le versement des derniers montants, les aides doivent être remboursées intégralement dans un délai de deux ans. A ce remboursement s’ajoutent des frais administratifs de 1000 francs.38
-
-37
-38
-
-10
-
-RS 910.91
-Nouvelle teneur selon le ch. I de l'O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6211).
-
-Mesures d’accompagnement social
-
-914.11
-
+après le versement des derniers montants, les aides doivent être remboursées intégralement dans un délai de deux ans. A ce remboursement s’ajoutent des frais administratifs de 1000 francs.47
 2 Lorsqu’une reconversion professionnelle est interrompue, les aides allouées doi-
 
 vent être remboursées si le bénéficiaire continue à exploiter son entreprise. A ce
-remboursement s’ajoutent des frais administratifs de 1000 francs. L’office peut
+remboursement s’ajoutent des frais administratifs de 1000 francs. L’OFAG peut
 renoncer partiellement ou entièrement au remboursement en cas de difficultés financières dont le requérant n’est pas responsable.
 3 Quiconque reprend, après l’octroi d’aides à la reconversion professionnelle et après
 
 la cessation d’exploitation, une exploitation dans un délai de 20 ans à compter du
 dernier versement et touche des paiements directs conformément à l’ordonnance du
-7 décembre 1998 sur les paiements directs39, doit rembourser les aides à la reconversion professionnelle. Les délais impartis pour le remboursement et l’acquittement
+7 décembre 1998 sur les paiements directs48, doit rembourser les aides à la reconversion professionnelle. Les délais impartis pour le remboursement et l’acquittement
 des frais administratifs sont régis par l’al. 1. Le montant à verser est déduit des
-paiements directs.40
+paiements directs.49
 Art. 30
 
 Haute surveillance
 
-L’office exerce la haute surveillance. Il peut effectuer des contrôles sur place.
+L’OFAG exerce la haute surveillance. Il peut effectuer des contrôles sur place.
+
+46
+47
+48
+49
+
+RS 910.91
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6211).
+RS 910.13
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6211).
+
+11
+
+914.11
+
+Crédit agricole
 
 Section 3
 
@@ -820,36 +890,30 @@ Art. 31
 Abrogation du droit en vigueur
 
 L’ordonnance du 7 décembre 1998 sur l’aide aux exploitations accordée à titre de
-mesure d’accompagnement social41 est abrogée.
-Art. 3242
+mesure d’accompagnement social50 est abrogée.
+Art. 3251
 Art. 33
 
 Entrée en vigueur
 
 1 Sous réserve de l’al. 2, la présente ordonnance entre en vigueur le 1er janvier 2004.
 2 La section 2 (art. 19 à 30) entre en vigueur le 1er janvier 2004 et reste applicable
+jusqu’au 31 décembre 2015.52
+3 La durée de validité de la section 2 (art. 19 à 30) est prolongée jusqu’au 31 décem-
 
-jusqu’au 31 décembre 2015.43
+bre 2019.53
 
-39
-40
-41
-42
-43
-
-RS 910.13
-Nouvelle teneur selon le ch. I de l'O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6211).
-[RO 1998 3121, 2001 169]
-Abrogé par le ch. IV 60 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-Nouvelle teneur selon le ch. I de l'O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6211).
-
-11
-
-914.11
+50
+51
+52
+53
 
 12
 
-Agriculture
+[RO 1998 3121, 2001 169]
+Abrogé par le ch. IV 60 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6211).
+Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3927).
