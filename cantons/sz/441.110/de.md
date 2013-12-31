@@ -1,21 +1,21 @@
 ---
 jurisdiction: "SZ"
 number: "441.110"
-title: "Kantonale Vollzugsverordnung zum Bundesgesetz über die Nationalstrassen"
+title: "Einführungsgesetz zum Nationalstrassengesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/85081/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85083/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17250"
 format: "pdf-layout"
 ---
 
-# Kantonale Vollzugsverordnung zum Bundesgesetz über die Nationalstrassen[^1]
+# Einführungsgesetz zum Nationalstrassengesetz (EGzNSG)[^1]
 
 (Vom 28. März 2007)
 
 Der Kantonsrat des Kantons Schwyz,
 
-gestützt auf Art. 61 des Bundesgesetzes vom 8. März 1960 über die Nationalstrassen[^2] und auf § 40 Bst. e der Kantonsverfassung,[^3] nach Einsicht in Bericht und Vorlage des Regierungsrates,
+gestützt auf Art. 61 des Bundesgesetzes vom 8. März 1960 über die Nationalstrassen[^2], nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
 
@@ -23,11 +23,11 @@ beschliesst:
 
 ###### § 1 Zweck
 
-Diese Verordnung stellt den Bau, Ausbau, Unterhalt, Betrieb und das Verkehrsmanagement der Nationalstrassen sowie die Fertigstellung des beschlossenen Nationalstrassennetzes im Kanton Schwyz sicher.
+Dieses Gesetz stellt den Bau, Ausbau, Unterhalt, Betrieb und das Verkehrsmanagement der Nationalstrassen sowie die Fertigstellung des beschlossenen Nationalstrassennetzes im Kanton Schwyz sicher.
 
 ###### § 2 Geltungsbereich
 
-<sup>1</sup> Diese Verordnung gilt für die Planung, den Bau, die Benutzung, den Unterhalt und Betrieb sowie die Finanzierung der Nationalstrassen.
+<sup>1</sup> Dieses Gesetz gilt für die Planung, den Bau, die Benutzung, den Unterhalt und Betrieb sowie die Finanzierung der Nationalstrassen.
 
 <sup>2</sup> Die Gesetzgebung des Bundes bleibt vorbehalten.
 
@@ -151,7 +151,7 @@ Ausser den im Bundesgesetz vorgesehenen Fällen sind Reklamen im Bereich von Nat
 
 ###### § 22 Anwendbare Vorschriften
 
-<sup>1</sup> Bau und Unterhalt der Nationalstrassen richten sich, soweit nicht Bundesrecht oder diese Verordnung etwas anderes bestimmen, nach der kantonalen Strassenverordnung.
+<sup>1</sup> Bau und Unterhalt der Nationalstrassen richten sich, soweit nicht Bundesrecht oder dieses Gesetz etwas anderes bestimmen, nach der kantonalen Strassengesetzgebung.
 
 <sup>2</sup> Die Vergebung von Bau- und Unterhaltsarbeiten richtet sich, soweit nicht das Bundesrecht etwas anderes bestimmt, nach den kantonalen Submissionsvorschriften.
 
@@ -159,21 +159,18 @@ Ausser den im Bundesgesetz vorgesehenen Fällen sind Reklamen im Bereich von Nat
 
 ###### § 23 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieser Vollzugsverordnung wird die kantonale Vollzugsverordnung vom 26. Oktober 1961[^4] zum Bundesgesetz über die Nationalstrassen aufgehoben.
+Mit dem Inkrafttreten dieses Erlasses wird die kantonale Vollzugsverordnung vom 26. Oktober 1961[^3] zum Bundesgesetz über die Nationalstrassen aufgehoben.
 
-###### § 24 Genehmigung, Referendum, Publikation, Inkraftsetzung
+###### § 24[^4] Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Diese Vollzugsverordnung bedarf der Genehmigung durch den Bundesrat.[^5]
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Sie wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung unterstellt.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^5]
 
-<sup>4</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^6]
-
-[^1]: GS 21-118.
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 21-118 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SR 725.11.
-[^3]: SRSZ 100.100.
-[^4]: GS 14-547, mit Änderung vom 22. März 1968 (GS 15-483).
-[^5]: Gemäss BG über die Genehmigung kantonaler Erlasse durch den Bund vom 15. Dezember 1989 (AS 1991 364) entfällt die Genehmigung.
-[^6]: 1. Januar 2008 (Abl 2007 2398).
+[^3]: GS 14-547, 15-483.
+[^4]: Überschrift, Abs. 1, 2 und 3 in der Fassung vom und Abs. 4 aufgehoben am 17. Dezember 2013.
+[^5]: 1. Januar 2008 (Abl 2007 2398); Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
