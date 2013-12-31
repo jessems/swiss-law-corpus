@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 08.05"
 title: "Règlement relatif à la compensation des effets de la progression à froid"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/179636/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/179637/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31842"
 format: "pdf"
 ---
@@ -24,8 +24,8 @@ vu les articles 67 et 72, alinéas 4 et 5, de la loi sur l'imposition des person
 arrête :
 
 Chapitre I Adaptation au renchérissement
-Art. 1 Indice de renchérissement
-L'indice de renchérissement est, pour la période fiscale 2013 (année t), de 103,7.
+Art. 1 (1) Indice de renchérissement
+L'indice de renchérissement est, pour la période fiscale 2014 (année t), de 103,8.
 Art. 2 Adaptation des montants légaux et des barèmes
 1 Le coefficient d'indexation équivaut au quotient de l'indice pour l'année t par l'indice pour l'année de référence fixé à l'article 72, alinéa 4, LIPP.
 2 Les montants adaptés, de même que les tranches indexées des barèmes, sont arrondis au franc le plus proche.
@@ -138,12 +138,11 @@ Déduction selon l'article 40, alinéa 3, LIPP
 déterminant n'excède pas 80 622 F, et décroît comme suit :
 Revenu déterminant Déduction
 F
-
-F
-
-F
-
 0 à
+
+F
+
+F
 
 50 389
 
@@ -183,9 +182,9 @@ leur(s) enfant(s) mineur(s) considéré(s) comme charge(s) de famille;
 b) 41 420 F pour chaque charge de famille, la fortune personnelle de l’apprenti ou de l’étudiant majeur étant cependant soustraite de cette somme de 41 420 F.
 2 Le montant maximum de la déduction prévue à l'article 58, alinéa 2, LIPP s'élève à 503 887 F.
 
-Chapitre III Barèmes indexés pour l'année fiscale 2013
+Chapitre III(1) Barèmes indexés pour l'année fiscale 2014
 Art. 9 Taux de l'impôt sur le revenu (art. 41 LIPP)
-Le barème de l'article 41, alinéa 1 LIPP est adapté comme suit :
+Le barème de l'article 41, alinéa 1, LIPP est adapté comme suit :
 Revenu déterminant Taux de la tranche
 F
 
@@ -195,95 +194,95 @@ F
 
 0 à
 
-17 629
+17 646
 
 0,00
 
-17 630 à
+17 647 à
 
-21 240
+21 260
 
 8,00
 
-21 241 à
+21 261 à
 
-23 364
+23 387
 
 9,00
 
-23 365 à
+23 388 à
 
-25 488
+25 512
 
 10,00
 
-25 489 à
+25 513 à
 
-27 612
+27 639
 
 11,00
 
-27 613 à
+27 640 à
 
-32 922
+32 954
 
 12,00
 
-32 923 à
+32 955 à
 
-37 170
+37 206
 
 13,00
 
-37 171 à
+37 207 à
 
-41 419
+41 458
 
 14,00
 
-41 420 à
+41 459 à
 
-45 666
+45 710
 
 14,50
 
-45 667 à
+45 711 à
 
-73 278
+73 349
 
 15,00
 
-73 279 à 120 007
+73 350 à 120 123
 
 15,50
 
-120 008 à 161 424
+120 124 à 161 580
 
 16,00
 
-161 425 à 182 665
+161 581 à 182 841
 
 16,50
 
-182 666 à 261 253
+182 842 à 261 505
 
 17,00
 
-261 254 à 278 246
+261 506 à 278 514
 
 17,50
 
-278 247 à 391 880
+278 515 à 392 258
 
 18,00
 
-391 881 à 613 838
+392 259 à 614 430
 
 18,50
 
-Plus de 613 838
+Plus de 614 430
 
-19,00
+19,00(1)
 
 Art. 10 Taux de l'impôt sur la fortune (art. 59 LIPP)
 1 Le barème de l'article 59, alinéa 1, LIPP est adapté comme suit :
@@ -301,94 +300,93 @@ F
 
 1 à
 
-111 922
+112 030
 
 1,75
 
-195,85
+196,05
 
-195,85
+196,05
 
-111 923 à
+112 031 à
 
-223 844
+224 060
 
 2,25
 
-251,80
+252,05
 
-447,65
+448,10
 
-223 845 à
+224 061 à
 
-335 766
+336 090
 
 2,75
 
-307,80
+308,10
 
-755,45
+756,20
 
-335 767 à
+336 091 à
 
-447 688
+448 119
 
 3,00
 
-335,75
+336,10
 
-1 091,20
+1 092,30
 
-447 689 à
+448 120 à
 
-671 533
+672 180
 
 3,25
 
-727,50
+728,20
 
-1 818,70
+1 820,50
 
-671 534 à
+672 181 à
 
-895 376
+896 240
 
 3,50
 
-783,45
+784,20
 
-2 602,15
+2 604,70
 
-895 377 à 1 119 220
+896 241 à 1 120 300
 
 3,75
 
-839,40
+840,25
 
-3 441,55
+3 444,95
 
-1 119 221 à 1 343 064
+1 120 301 à 1 344 359
 
 4,00
 
-895,40
+896,25
 
-4 336,95
+4 341,20
 
-1 343 065 à 1 678 830
+1 344 360 à 1 680 449
 
 4,25
 
-1 427,00
+1 428,40
 
-5 763,95
+5 769,60
 
-plus de 1 678 830
+plus de 1 680 449
 
-4,50
+4,50(1)
 
 2 Le barème de l'article 59, alinéa 2, LIPP est adapté comme suit :
-
 Tranches
 F
 
@@ -405,7 +403,7 @@ F
 
 1 à
 
-111 922
+112 030
 
 0,00
 
@@ -415,9 +413,9 @@ F
 
 0,0000
 
-111 923 à
+112 031 à
 
-223 844
+224 060
 
 12,60
 
@@ -425,11 +423,11 @@ F
 
 0,1125
 
-0,0563
+0,0562
 
-223 845 à
+224 061 à
 
-335 766
+336 090
 
 15,40
 
@@ -437,11 +435,11 @@ F
 
 0,1375
 
-0,0834
+0,0833
 
-335 767 à
+336 091 à
 
-447 688
+448 119
 
 33,60
 
@@ -449,67 +447,67 @@ F
 
 0,3000
 
-0,1376
+0,1375
 
-447 689 à
+448 120 à
 
-671 533
+672 180
 
-72,75
+72,80
 
-134,35
+134,40
 
 0,3250
 
-0,2001
+0,1999
 
-671 534 à
+672 181 à
 
-895 376
+896 240
 
-117,50
+117,65
 
-251,85
+252,05
 
 0,5250
 
-0,2813
+0,2812
 
-895 377 à 1 119 220
+896 241 à 1 120 300
 
-125,90
+126,05
 
-377,75
+378,10
 
 0,5625
 
 0,3375
 
-1 119 221 à 1 343 064
+1 120 301 à 1 344 359
 
-179,10
+179,25
 
-556,85
+557,35
 
 0,8000
 
 0,4146
 
-1 343 065 à 1 678 830
+1 344 360 à 1 680 449
 
-285,40
+285,70
 
-842,25
+843,05
 
 0,8500
 
 0,5017
 
-1 678 831 à 3 357 661
+1 680 450 à 3 360 899
 
-1 888,70
+1 890,50
 
-2 730,95
+2 733,55
 
 1,1250
 
@@ -517,9 +515,9 @@ F
 
 1,3500
 
-tendant vers 1,3500
+tendant vers 1,3500 (1)
 
-plus de 3 357 661
+plus de 3 360 899
 
 Chapitre IV Dispositions finales et transitoires
 Art. 11 Clause abrogatoire
@@ -535,10 +533,17 @@ D 3 08.05
 
 R relatif à la compensation des effets de la progression à froid
 
-Modification : néant
-
 Date d'adoption
-28.11.2012
 
 Entrée en vigueur
+
+28.11.2012
+
 01.01.2013
+
+30.10.2013
+
+01.01.2014
+
+Modifications :
+1. n.t. : 1, chap. III, 9 (tableau), 10/1 (tableau), 10/2 (tableau)
