@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.111"
 title: "Verordnung über die Organisation und die Aufgaben der Volkswirtschaftsdirektion"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/127864/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/127867/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22801"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ causés par les éléments ainsi que des régales de la chasse et de la pêche,
 c
 
 de la politique économique et de la police économique dans les domaines du développement
-économique, du tourisme, du logement, de l'encouragement aux régions de montagne, du
+économique, du tourisme, du logement, de la politique régionale [Teneur du 18. 9. 2013] , du
 marché du travail, de l'assurance-chômage et des conditions de travail, [Teneur du 27. 10. 2004]
 
 d
@@ -51,8 +51,8 @@ des accidents majeurs dans les entreprises industrielles et artisanales. [Teneur
 
 a
 
-coordonne les activités des Directions dans les domaines de l'économie, de l'agriculture et de la
-forêt [Teneur du 8. 11. 2006] ;
+coordonne les activités des Directions dans les domaines de l'économie, de l'agriculture, de la
+nature [Teneur du 18. 9. 2013] et de la forêt [Teneur du 8. 11. 2006] ;
 
 b
 
@@ -107,7 +107,8 @@ la vulgarisation agricole, [Teneur du 8. 11. 2006]
 
 b
 
-les forêts, la chasse, la pêche et la protection de la nature,
+les forêts, la chasse, la pêche, la protection de la nature et les affaires vétérinaires, [Teneur du
+18. 9. 2013]
 
 c
 
@@ -152,7 +153,7 @@ Commission d'économie générale,
 
 b
 
-Collège du tourisme, [Teneur du 8. 11. 2006]
+... [Abrogée le 18. 9. 2013]
 
 c
 
@@ -193,7 +194,8 @@ l
 m ... [Abrogée le 8. 11. 2006]
 n
 
-... [Abrogée le 20. 9. 2000]
+Conseil d'école pour la formation en agriculture et en économie familiale rurale et la vulgarisation
+agricole, [Teneur du 18. 9. 2013]
 
 o
 
@@ -268,11 +270,11 @@ la communication d'informations à l'intérieur et à l'extérieur de la Directi
 directement subordonnés et approuve les règlements au sens de l'article 6, 2e alinéa.
 Art. 6
 Chefs d'office
-1 Le secrétaire général ou la secrétaire générale et les chefs d'office ou d'unité administrative assimilée
+1 Le secrétaire général ou la secrétaire générale et les chefs d'office veillent à l'accomplissement des
 
-veillent à l'accomplissement des tâches attribuées à leur unité administrative. Ils collaborent dans la
-mesure requise avec les autres unités administratives de la Direction et de l'administration ainsi qu'avec
-les services externes à celle-ci.
+tâches attribuées à leur unité administrative. Ils collaborent dans la mesure requise avec les autres unités
+administratives de la Direction et de l'administration ainsi qu'avec les services externes à celle-ci. [Teneur
+du 18. 9. 2013]
 2 Ils fixent les tâches, les compétences et les responsabilités de leurs collaborateurs et collaboratrices par
 
 écrit et définissent l'organisation et la marche des affaires de leur unité administrative dans un règlement
@@ -344,8 +346,8 @@ de l'exécution des mesures de politique agricole,
 
 b
 
-des améliorations foncières agricoles et de l'assainissement d'immeubles d'habitation, [Teneur du
-21. 2. 2001]
+des améliorations structurelles agricoles ainsi que de la promotion de l'innovation et des ventes,
+[Teneur du 18. 9. 2013]
 
 c
 
@@ -363,9 +365,9 @@ du contrôle et de la consultation en matière d'économie laitière,
 
 f
 
-de la production animale, de la santé et de la protection des animaux, des médicaments
-vétérinaires [Teneur du 21. 9. 2011] , de l'hygiène des viandes, de l'assurance et du commerce du
-bétail,
+de la production animale, de la santé et de la protection des animaux, de l'exercice de la
+profession vétérinaire, des médicaments vétérinaires, des affaires canines, de l'hygiène des
+viandes, de l'assurance et du commerce du bétail, [Teneur du 18. 9. 2013]
 
 g
 
@@ -598,3 +600,5 @@ de l'énergie (O d'organisation TTE, OO TTE); en vigueur dès le 1. 1. 2009
 21.9.2011 O
 ROB 11–111 (art. 17); O cantonale sur les médicaments vétérinaires (OCMédV); en vigueur dès le 1. 1.
 2012
+18.9.2013 O
+ROB 13–73; en vigueur dès le 1. 1. 2014
