@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.13"
 title: "Verordnung über die Alimentenhilfe und die Kleinkinderbetreuungsbeiträge"
 lang: "de"
-version: "2013-01-01"
-source: "https://zh.odat.ch/cc/852.13-079.html"
+version: "2014-01-01"
+source: "https://zh.odat.ch/cc/852.13-084.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23917"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -118,12 +118,12 @@ Gesuche um finanzielle Leistungen sind schriftlich zu stellen.
 
 <sup>2</sup> Kommt sie dieser Pflicht innert der von der Jugendhilfestelle angesetzten Frist nicht nach, wird auf ihr Gesuch nicht eingetreten, oder die finanziellen Leistungen werden eingestellt.
 
-###### § 13 Anspruch – a. Grundsatz
+###### § 13[^6] Anspruch – a. Grundsatz
 
 Ein Anspruch auf finanzielle Leistungen besteht, wenn
 
-- a. der Gesamtbetrag der anrechenbaren Vermögen der massgebenden Personen kleiner ist als die Vermögensgrenze gemäss § 19 und
-- b. die anerkannten Lebenskosten gemäss § 20 höher sind als der Gesamtbetrag der anrechenbaren Einnahmen der massgebenden Personen gemäss §§ 21–24.
+- a. der Gesamtbetrag der anrechenbaren Vermögen der massgebenden Personen kleiner ist als die Vermögensgrenzen gemäss §§ 19 und 19 a und
+- b. die anerkannten Lebenskosten gemäss §§ 20 und 20 a höher sind als der Gesamtbetrag der anrechenbaren Einnahmen der massgebenden Personen gemäss §§ 21–24.
 
 ###### § 14 b. Höhe
 
@@ -172,21 +172,28 @@ Von der Ermittlung des Anspruchs gemäss §§ 13–25 kann ausnahmsweise abgewic
 - c. Personen, die mit einer Person gemäss Abs. 1 lit. c oder Abs. 2 im selben Haushalt leben, ab der Geburt eines gemeinsamen Kindes,
 - d. Kinder und Enkelkinder der Personen gemäss lit. b und c.
 
-###### § 19 Vermögensgrenzen
+###### § 19 Vermögensgrenzen – a. Alimentenbevorschussung und Überbrückungshilfe
 
 <sup>1</sup> Die Vermögensgrenze beträgt:
 
-- a. Fr. 120 000, wenn zusätzlich zum Elternteil gemäss § 18 Abs. 1 lit. c oder Abs. 2 eine Person gemäss § 18 Abs. 3 lit. b oder c massgebend ist,
+- a. [^6] Fr. 120 000, wenn zusätzlich zum Elternteil gemäss § 18 Abs. 1 lit. c eine Person gemäss § 18 Abs. 3 lit. b oder c massgebend ist,
 - b. Fr. 40 000 in den Fällen gemäss § 18 Abs. 1 lit. a und b,
 - c. Fr. 75 000 in den übrigen Fällen.
 
 <sup>2</sup> Der Betrag gemäss Abs. 1 erhöht sich um Fr. 30 000 für jedes Kind und Enkelkind gemäss § 18 Abs. 3.
 
-###### § 20 Anerkannte Lebenskosten
+###### § 19a[^7] b. Kleinkinderbetreuungsbeiträge
+
+<sup>1</sup> Die Vermögensgrenze beträgt:
+
+- a. Fr. 102 000, wenn zusätzlich zum Elternteil gemäss § 18 Abs. 2 eine Person gemäss § 18 Abs. 3 lit. b oder c massgebend ist,
+- b. Fr. 63 750 in den übrigen Fällen.
+
+###### § 20 Anerkannte Lebenskosten – a. Alimentenbevorschussung und Überbrückungshilfe
 
 <sup>1</sup> Die anerkannten Lebenskosten betragen:
 
-- a. Fr. 57 300 pro Jahr, wenn zusätzlich zum Elternteil gemäss § 18 Abs. 1 lit. c oder Abs. 2 eine Person gemäss § 18 Abs. 3 lit. b oder c massgebend ist,
+- a. [^6] Fr. 57 300 pro Jahr, wenn zusätzlich zum Elternteil gemäss § 18 Abs. 1 lit. c eine Person gemäss § 18 Abs. 3 lit. b oder c massgebend ist,
 - b. Fr. 25 000 pro Jahr in den Fällen gemäss § 18 Abs. 1 lit. a und b,
 - c. Fr. 41 500 pro Jahr in den übrigen Fällen.
 
@@ -195,6 +202,19 @@ Von der Ermittlung des Anspruchs gemäss §§ 13–25 kann ausnahmsweise abgewic
 - a. Fr. 12 400 pro Jahr für das erste und zweite Kind oder Enkelkind gemäss § 18 Abs. 3,
 - b. Fr. 9100 pro Jahr für das dritte und vierte Kind oder Enkelkind gemäss § 18 Abs. 3,
 - c. Fr. 5800 pro Jahr für weitere Kinder oder Enkelkinder gemäss § 18 Abs. 3.
+
+###### § 20a[^7] b. Kleinkinderbetreuungsbeiträge
+
+<sup>1</sup> Die anerkannten Lebenskosten betragen:
+
+- a. Fr. 45 600 pro Jahr, wenn zusätzlich zum Elternteil gemäss § 18 Abs. 2 eine Person gemäss § 18 Abs. 3 lit. b oder c massgebend ist,
+- b. Fr. 33 200 pro Jahr in den übrigen Fällen.
+
+<sup>2</sup> Der Betrag gemäss Abs. 1 erhöht sich für jedes Kind um
+
+- a. Fr. 9500 pro Jahr für das erste und zweite Kind oder Enkelkind gemäss § 18 Abs. 3,
+- b. Fr. 6700 pro Jahr für das dritte und vierte Kind oder Enkelkind gemäss § 18 Abs. 3,
+- c. Fr. 3900 für weitere Kinder oder Enkelkinder gemäss § 18 Abs. 3.
 
 ###### § 21 Anrechenbare Einnahmen – a. Erwerbseinnahmen
 
@@ -219,27 +239,29 @@ Von der Ermittlung des Anspruchs gemäss §§ 13–25 kann ausnahmsweise abgewic
 - b. Einkünfte aus der AHV/IV, aus Einrichtungen der beruflichen Vorsorge und aus sämtlichen Formen der Selbstvorsorge,
 - c. Einkünfte, die an die Stelle der Einkünfte aus Erwerbstätigkeit treten, abzüglich der einkommensabhängigen Beiträge an die obligatorischen Sozialversicherungen,
 - d. gemäss kantonalem Recht steuerbare Erträge aus beweglichem Vermögen,
-- e. gemäss kantonalem Recht steuerbare Erträge aus unbeweglichem Vermögen, unter Berücksichtigung der Abzüge gemäss § 30 Abs. 2–5 des Steuergesetzes vom 8. Juni 1997 (StG)[^6] und der geleisteten Hypothekarzinsen,
+- e. gemäss kantonalem Recht steuerbare Erträge aus unbeweglichem Vermögen, unter Berücksichtigung der Abzüge gemäss § 30 Abs. 2–5 des Steuergesetzes vom 8. Juni 1997 (StG)[^8] und der geleisteten Hypothekarzinsen,
 - f. familienrechtliche Unterhaltsbeiträge, deren Bevorschussung weder beantragt noch zugesprochen wurde,
 - g. Zahlungen an Rückstände von familienrechtlichen Unterhaltsbeiträgen,
 - h. weitere nach kantonalem Recht steuerbare Einkünfte, mit Ausnahme von Kapitalabfindungen.
 
-<sup>2</sup> Kinder- und Waisenrenten sind anrechenbar, wenn sich der Unterhaltsbeitrag der anspruchsberechtigten Person nicht bereits nach Art. 285 Abs. 2<sup>bis</sup> ZGB[^7] vermindert.
+<sup>2</sup> Kinder- und Waisenrenten sind anrechenbar, wenn sich der Unterhaltsbeitrag der anspruchsberechtigten Person nicht bereits nach Art. 285 Abs. 2<sup>bis</sup> ZGB[^9] vermindert.
 
 <sup>3</sup> Für die Bemessung von Beiträgen für die Betreuung von Kleinkindern werden zusätzlich angerechnet:
 
 - a. familienrechtliche Unterhaltsbeiträge, auf deren Bevorschussung ein Anspruch besteht,
 - b. Überbrückungshilfe, auf die ein Anspruch besteht.
 
-###### § 23 c. Vermögensverzehr
+###### § 23[^6] c. Vermögensverzehr
 
 <sup>1</sup> Als Einnahme angerechnet wird <sup>1</sup>⁄<sub>15</sub> des anrechenbaren Vermögens, soweit das Vermögen die folgenden Beträge überschreitet:
 
-- a. Fr. 60 000, wenn zusätzlich zu einem Elternteil gemäss § 18 Abs. 1 lit. c oder Abs. 2 eine Person gemäss § 18 Abs. 3 lit. b oder c massgebend ist,
-- b. Fr. 20 000 in den Fällen gemäss § 18 Abs. 1 lit. a und b,
-- c. Fr. 37 500 in den übrigen Fällen.
+- a. Fr. 20 000 in den Fällen gemäss § 18 Abs. 1 lit. a und b,
+- b. Fr. 60 000, wenn zusätzlich zu einem Elternteil gemäss § 18 Abs. 1 lit. c eine Person gemäss § 18 Abs. 3 lit. b oder c massgebend ist,
+- c. Fr. 37 500 in den übrigen Fällen gemäss § 18 Abs. 1,
+- d. Fr. 31 875, wenn bei einem Elternteil gemäss § 18 Abs. 2 keine Person gemäss § 18 Abs. 3 lit. b oder c massgebend ist,
+- e. Fr. 51 000, wenn zusätzlich zu einem Elternteil gemäss § 18 Abs. 2 eine Person gemäss § 18 Abs. 3 lit. b oder c massgebend ist.
 
-<sup>2</sup> Der Betrag gemäss Abs. 1 erhöht sich um Fr. 15 000 für jedes Kind oder Enkelkind gemäss § 18 Abs. 3.
+<sup>2</sup> Der Betrag gemäss Abs. 1 lit. a–c erhöht sich um Fr. 15 000 für jedes Kind oder Enkelkind gemäss § 18 Abs. 3.
 
 ###### § 24 d. Abzüge
 
@@ -259,11 +281,11 @@ Von der Ermittlung des Anspruchs gemäss §§ 13–25 kann ausnahmsweise abgewic
 - b. Verwandtenunterstützungsbeiträge und Schenkungen, soweit sie den Betrag von Fr. 5000 übersteigen,
 - c. Erbvorbezüge und Erbschaften.
 
-<sup>2</sup> In Abweichung von § 46 StG[^6] werden nur Hypothekarschulden der massgebenden Person abgezogen. Sie werden höchstens bis zur Summe der Beträge gemäss Abs. 1 berücksichtigt.
+<sup>2</sup> In Abweichung von § 46 StG[^8] werden nur Hypothekarschulden der massgebenden Person abgezogen. Sie werden höchstens bis zur Summe der Beträge gemäss Abs. 1 berücksichtigt.
 
 ###### § 26 Teuerungsausgleich
 
-<sup>1</sup> Die Bildungsdirektion passt die Beträge gemäss §§ 19, 20 und 23 alle drei Jahre auf den 1. Oktober an die Teuerung an.
+<sup>1</sup> Die Bildungsdirektion passt die Beträge gemäss §§ 19–20 a und § 23 alle drei Jahre auf den 1. Oktober an die Teuerung an.[^6]
 
 <sup>2</sup> Die Anpassung an die Teuerung erfolgt nach dem Stand des Landesindexes der Konsumentenpreise. Massgebend ist der Indexstand Ende November des Vorjahres.
 
@@ -416,10 +438,18 @@ Die gesuchstellende Person reicht zusätzlich zu den Unterlagen gemäss § 11 di
 
 Asylsuchende mit Ausländerausweis N haben keinen Anspruch auf Beiträge für die Betreuung von Kleinkindern.
 
+## Übergangsbestimmung zur Änderung vom 7. Januar 2014
+
+(OS 69, 30)
+
+Bei Gesuchen um Kleinkinderbetreuungsbeiträge, die vor dem 1. Januar 2014 gestellt wurden, beurteilt sich der Anspruch für die Zeit bis 30. September 2014 nach der vor dem 1. Januar 2014 geltenden Fassung dieser Verordnung.
+
 [^1]: OS 67, 644; Begründung siehe ABl 2012-11-30.
 [^2]: Inkrafttreten: 1. Januar 2013.
 [^3]: LS 852.1.
 [^4]: SR 311.0.
 [^5]: LS 211.1.
-[^6]: LS 631.1.
-[^7]: SR 210.
+[^6]: Fassung gemäss RRB vom 7. Januar 2014 (OS 69, 30; ABl 2014-01-17). In Kraft seit 1. Januar 2014.
+[^7]: Eingefügt durch RRB vom 7. Januar 2014 (OS 69, 30; ABl 2014-01-17). In Kraft seit 1. Januar 2014.
+[^8]: LS 631.1.
+[^9]: SR 210.
