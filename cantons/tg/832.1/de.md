@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "832.1"
 title: "Gesetz über die Krankenversicherung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/90071/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/90085/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18155"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 832.1
 
 Gesetz über die Krankenversicherung
-vom 25. Oktober 1995 (Stand 1. Januar 2012)
+vom 25. Oktober 1995 (Stand 1. Januar 2014)
 
 1. Allgemeine Bestimmungen
 § 1*
@@ -52,13 +52,23 @@ SR 832.10
 
 Krankenversicherungsgesetz (TG KVG)
 
+§ 2a *
+Datenaustausch
+1 Die Amtsstellen von Kanton und Gemeinden sowie die Versicherer geben einander
+die für den Vollzug dieses Gesetzes erforderlichen Daten bekannt.
+2 Zur Überprüfung der Versicherungspflicht und zur Ermittlung der für die Prämienverbilligungsberechtigung notwendigen Grundlagen geben die kantonalen Vollzugsstellen und die Versicherer auf Verlangen kostenlos folgende Auskünfte:
+1.
+Die Versicherer melden den Vollzugsstellen die Angaben zu einzelnen Versicherungsverhältnissen und periodisch den gesamten Versichertenbestand.
+2.
+Die Vollzugsstellen melden den Versicherern periodisch alle zum Bezug einer
+Prämienverbilligung berechtigten Personen.
+
 2.1. Versicherungspflicht *
 § 3
 Versicherungspflicht
 1 Die Gemeinde sorgt für die Einhaltung der Versicherungspflicht.
 2 Die gesetzlichen Vertreter von Neugeborenen sowie jede Person, die neu in der
-Schweiz Wohnsitz nimmt, haben der Gemeinde innert drei Monaten einen Versicherungsnachweis einzureichen. Der Regierungsrat kann die Meldepflicht im Rahmen
-von Artikel 3 Absätze 2 und 3 des Bundesgesetzes1) einschränken oder ausdehnen.
+Schweiz Wohnsitz nimmt, haben der Gemeinde innert drei Monaten einen Versicherungsnachweis einzureichen. Der Regierungsrat kann die Meldepflicht im Rahmen von Artikel 3 Absätze 2 und 3 des Bundesgesetzes1) einschränken oder ausdehnen.
 3 Die Gemeinde kann von jeder versicherungspflichtigen Person den Versicherungsnachweis verlangen.
 4 Die Gemeinde weist Personen, die ihrer Versicherungspflicht nicht nachkommen,
 einem Versicherer zu.
@@ -72,8 +82,21 @@ des Jahres, in welchem die Prämienverbilligung ausgerichtet wird.
 3 Neugeborene sowie Personen, die sich neu im Kanton angemeldet haben, sind ab
 1. Januar des der Geburt oder der Anmeldung folgenden Jahres bezugsberechtigt.
 4 Bezugsberechtigt für Kinder ist die prämienzahlende Person.
-5 Der Regierungsrat regelt die Berechtigung von Ausländern mit besonderem Status,
+
+1)
+
+2
+
+SR 832.10
+
+Krankenversicherungsgesetz (TG KVG)
+
+832.1
+
+Der Regierungsrat regelt die Berechtigung von Ausländern mit besonderem Status,
 insbesondere von Saisonniers oder Asylbewerbern.
+5
+
 § 5
 Bemessung
 1 Die Prämienverbilligung wird für versicherte Personen in bescheidenen wirtschaftlichen Verhältnissen, die das 18. Altersjahr vollendet haben, nach Massgabe der einfachen Steuer zu 100 % zu folgenden Bruchteilen ausgerichtet: *
@@ -86,51 +109,27 @@ bis zum Steuerbetrag von 800.– Franken zwei Viertel.
 2 Bemessungsgrundlage ist in der Regel die letzte rechtskräftige Einschätzung.
 3 Für quellensteuerpflichtige Personen wird der Quellensteuerbetrag entsprechend
 umgerechnet.
-1)
-
-2
-
-SR 832.10
-
-Krankenversicherungsgesetz (TG KVG)
-
-832.1
-
-Versicherte Kinder bis zum vollendeten 18. Altersjahr erhalten eine pauschalierte
-Prämienverbilligung, die der Hälfte des Satzes von Absatz 1 Ziffer 2 entspricht. Der
-Regierungsrat kann die Prämienverbilligung für Kinder von Eltern in guten Vermögensverhältnissen ausschliessen.
-4
-
+4 Die Prämienverbilligung wird für versicherte Kinder bis zum vollendeten 18. Altersjahr entrichtet, die in bescheidenen und mittleren wirtschaftlichen Verhältnissen
+leben. Sie wird nach Massgabe der einfachen Steuer zu 100 % der Eltern zu folgenden Bruchteilen der jährlich vom Eidgenössischen Departement des Innern (EDI)
+festgelegten Durchschnittsprämie für Kinder ausgerichtet: *
+1. * bis zum Steuerbetrag von 800.– Franken 80 %;
+2. * bis zum Steuerbetrag von 1 600.– Franken 50 %.
+5 Für Kinder, deren Eltern ein steuerbares Vermögen ausweisen, wird keine Prämienverbilligung entrichtet. *
 § 6
 Sozialhilfe, Ergänzungsleistungen
-1 Personen, die Sozialhilfe oder Ergänzungsleistungen zur AHV/IV erhalten, werden
-die durchschnittlichen kantonalen Prämien ausgerichtet.
+1 Personen, die das 18. Altersjahr vollendet haben und Sozialhilfe erhalten, wird eine
+pauschalierte Prämienverbilligung entrichtet, die mindestens 180 % des Ansatzes
+von § 5 Absatz 1 Ziffer 1 entspricht. *
+2 Versicherten Kindern bis zum vollendeten 18. Altersjahr, die Sozialhilfe erhalten,
+werden 80 % der Thurgauer Durchschnittsprämie für Kinder gemäss Verordnung des
+EDI entrichtet. *
+3 Personen, die Ergänzungsleistungen zur AHV/IV erhalten, werden die tiefsten Ansätze gemäss Bundesgesetz über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung1) sowie deren Ausführungsbestimmungen ausgerichtet. *
 § 7
 Ansätze
-1 Der Regierungsrat legt jährlich die Ansätze der Prämienverbilligungen sowie die
-für dieses Gesetz massgebenden durchschnittlichen kantonalen Prämien der obligatorischen Krankenversicherung fest.
-§ 8
-Höchstbetrag
-1 Die Prämienverbilligung wird höchstens bis zum Betrag der durchschnittlichen
-kantonalen Prämien ausgerichtet.
-§ 9
-Verfahren
-1 Die Gemeinde ermittelt jährlich die bezugsberechtigten versicherten Personen und
-teilt ihnen die Prämienverbilligung mit.
-2 Der Anspruch verfällt am Ende des Jahres, für das die Prämienverbilligung zusteht. *
-3 Der Regierungsrat regelt das Verfahren zur Ausrichtung der Prämienverbilligung
-zugunsten der Berechtigten. *
-4 … *
-5 … *
-§ 10
-Datenaustausch
-1 Die Amtsstellen von Kanton und Gemeinden sowie die Versicherer geben einander
-die für den Vollzug dieses Gesetzes erforderlichen Daten bekannt.
-§ 11
-Kantons- und Gemeindebeiträge
-1 Die für die Prämienverbilligung zur Verfügung stehenden Beiträge von Kanton
-und Gemeinden entsprechen dem für die volle Auslösung der Bundesbeiträge notwendigen Betrag. Sie können unter Berücksichtigung der Finanzlage des Kantons
-mit dem Beschluss über den Voranschlag gekürzt werden.
+1 Der Regierungsrat legt jährlich die Ansätze der Prämienverbilligung fest. *
+1)
+
+SR 831.30
 
 3
 
@@ -138,10 +137,30 @@ mit dem Beschluss über den Voranschlag gekürzt werden.
 
 Krankenversicherungsgesetz (TG KVG)
 
-Die Beiträge für die Prämienverbilligung werden zu zwei Dritteln vom Kanton und
-zu einem Drittel von den Gemeinden aufgebracht.
-2
+§ 8
+Höchstbetrag
+1 Die Prämienverbilligung wird höchstens bis zum Betrag der jährlich vom EDI für
+die Berechnung der Ergänzungsleistungen festgelegten Durchschnittsprämien entrichtet. *
+§ 9
+Verfahren
+1 Die Gemeinde ermittelt jährlich die bezugsberechtigten versicherten Personen und
+teilt ihnen die Prämienverbilligung mit.
+2 Der Anspruch verfällt am Ende des Jahres, für das die Prämienverbilligung zu steht. *
+3 Der Regierungsrat regelt das Verfahren zur Ausrichtung der Prämienverbilligung
+zugunsten der Berechtigten. *
+4 … *
+5 … *
+§ 10 *
 
+…
+
+§ 11
+Kantons- und Gemeindebeiträge
+1 Die für die Prämienverbilligung zur Verfügung stehenden Beiträge von Kanton und
+Gemeinden entsprechen 75 % der Bundesbeiträge. Sie können unter Berücksichtigung der Finanzlage des Kantons mit dem Beschluss über den Voranschlag auf
+höchstens 65 % gekürzt werden. *
+2 Die Beiträge für die Prämienverbilligung werden je hälftig vom Kanton und den
+Gemeinden aufgebracht. *
 § 12
 Rückforderung *
 1 Zu Unrecht ausgerichtete Beiträge für die Prämienverbilligung können zurückgefordert werden.
@@ -149,16 +168,20 @@ Rückforderung *
 die zuständige Stelle vom Sachverhalt Kenntnis erhalten hat, spätestens nach fünf
 Jahren.
 
+4
+
+Krankenversicherungsgesetz (TG KVG)
+
+832.1
+
 2.3. Rechtspflege *
 § 13
 Einsprache
-1 Gegen die Mitteilung der Prämienverbilligung kann bei der Gemeinde innert 30
-Tagen Einsprache erhoben werden. Erfolgt keine Mitteilung, können Berechtigte
-einen Entscheid verlangen. Das Recht erlischt am Ende des Jahres, für welches die
-Prämienverbilligung geltend gemacht wird.
+1 Gegen die Mitteilung der Prämienverbilligung kann bei der Gemeinde innert 30 Tagen Einsprache erhoben werden. Erfolgt keine Mitteilung, können Berechtigte einen
+Entscheid verlangen. Das Recht erlischt am Ende des Jahres, für welches die Prämienverbilligung geltend gemacht wird.
 § 14
 Rekurs
-1 Entscheide der Gemeinde über die Versicherungspflicht und die Prämienverbilli gung können beim Departement mit Rekurs angefochten werden.
+1 Entscheide der Gemeinde über die Versicherungspflicht und die Prämienverbilligung können beim Departement mit Rekurs angefochten werden.
 
 3. Pflegeversorgung im Pflegeheim und im ambulanten Bereich
 sowie Hilfe und Betreuung *
@@ -171,16 +194,6 @@ Unterkunft, Verpflegung und Betreuung. Ausgeschlossen sind die Pflegeleistungen
 in den Spitälern.
 2 Die Aufsicht über die Einrichtungen sowie deren Bewilligung, Organisation und
 Qualitätssicherung richten sich nach der Verordnung über die Heimaufsicht 1).
-1)
-
-4
-
-850.71
-
-Krankenversicherungsgesetz (TG KVG)
-
-832.1
-
 § 16 *
 Kosten- und Leistungsausweis der Pflegeheime, Fakturierung
 1 Die Kosten für die von einem Pflegeheim erbrachten Leistungen gliedern sich in:
@@ -196,9 +209,22 @@ Kosten für Unterkunft und Verpflegung (Hotellerie);
 Kosten für Betreuung;
 6.
 Kosten für weitere Leistungen.
-2 Das zuständige Departement regelt die einheitliche, transparente Rechnungslegung
+
+1)
+
+850.71
+
+5
+
+832.1
+
+Krankenversicherungsgesetz (TG KVG)
+
+Das zuständige Departement regelt die einheitliche, transparente Rechnungslegung
 und Rechnungsstellung sowie die Datenerhebung und Datenveröffentlichung.
 Betriebsbezogene Daten dürfen in nicht anonymisierter Form veröffentlicht werden.
+2
+
 § 17 *
 Restfinanzierung der Kosten für Pflegeleistungen
 1 Die Restfinanzierung gemäss Artikel 25a Absatz 5 KVG erfolgt in Form pauschalierter Normkostenbeiträge. Der Regierungsrat legt die Normkostenbeiträge differenziert nach dem Pflegebedarf fest. Für spezialisierte Leistungsangebote mit erhöhten Anforderungen an die Pflege kann er Zuschläge vorsehen.
@@ -207,27 +233,25 @@ die in der notwendigen Qualität effizient und kostengünstig erbracht werden. G
 die einheitliche und transparente Rechnungslegung erfüllen.
 § 18 *
 Ausserkantonales Pflegeheim
-1 Für pflegebedürftige Personen, die ein auf einer kantonalen Pflegeliste geführtes
-ausserkantonales Pflegeheim wählen, werden die ungedeckten Kosten maximal bis
-zur Höhe der für innerkantonale Pflegeheime geltenden Normkostenbeiträge übernommen.
+1 Für pflegebedürftige Personen, die ein auf einer kantonalen Pflegeheimliste geführtes ausserkantonales Pflegeheim wählen, werden die ungedeckten Kosten maximal
+bis zur Höhe der für innerkantonale Pflegeheime geltenden Normkostenbeiträge
+übernommen.
 § 19 *
 
 Finanzierung und Abrechnung der Normkostenbeiträge und der Akutund Übergangspflege
 1 Die Kosten der Restfinanzierung für die stationäre Pflegeversorgung im Pflegeheim werden je hälftig von Kanton und Gemeinden übernommen. Die Aufteilung
 der Finanzierungsanteile unter den Gemeinden erfolgt aufgrund der Einwohnerzahl
 am 31. Dezember des Vorjahres.
-2 Der Kostenanteil der öffentlichen Hand an der stationären Akut- und Übergangspflege wird vom Kanton übernommen.
+2 Der Kostenanteil der öffentlichen Hand an der stationären Akut- und Übergangs pflege wird vom Kanton übernommen.
+3 Die Normkostenbeiträge können für Leistungserbringer, welche von den kantonalen Qualitätsvorgaben oder den Vorgaben zum Kosten- und Leistungsausweis abweichen, reduziert werden.
+4 Die Abrechnung der Leistungserbringung erfolgt über den Kanton. Das zuständige
+Departement regelt die Einzelheiten sowie die Abrechnung und Abwicklung gegenüber den Gemeinden.
 
-5
-
-832.1
+6
 
 Krankenversicherungsgesetz (TG KVG)
 
-Die Normkostenbeiträge können für Leistungserbringer, welche von den kantonalen Qualitätsvorgaben oder den Vorgaben zum Kosten- und Leistungsausweis abweichen, reduziert werden.
-4 Die Abrechnung der Leistungserbringung erfolgt über den Kanton. Das zuständige
-Departement regelt die Einzelheiten sowie die Abrechnung und Abwicklung gegenüber den Gemeinden.
-3
+832.1
 
 § 20 *
 Eigenanteil der Leistungsbezügerinnen und -bezüger
@@ -256,29 +280,31 @@ Kosten- und Leistungsausweis der ambulanten Leistungserbringer, Fakturierung
 1 Die Kosten für ambulante Leistungen gliedern sich in:
 1.
 Kosten für Leistungen der Akut- und Übergangspflege;
-1)
-
-6
-
-SR 832.10
-
-Krankenversicherungsgesetz (TG KVG)
-
-832.1
-
 2.
-3.
-
 Kosten für Pflegeleistungen;
+3.
 Kosten für weitere Pflichtleistungen der Sozialversicherer wie ärztliche Behandlung, Arznei, Therapien, Therapie- und Pflegematerial;
 4.
 Kosten für Hilfe und Betreuung;
 5.
 Kosten für weitere Leistungen.
-2 Das zuständige Departement regelt die einheitliche, transparente Rechnungslegung
+
+1)
+
+SR 832.10
+
+7
+
+832.1
+
+Krankenversicherungsgesetz (TG KVG)
+
+Das zuständige Departement regelt die einheitliche, transparente Rechnungslegung
 und Rechnungsstellung sowie die Datenerhebung und Datenveröffentlichung.
 Betriebsbezogene Daten dürfen in nicht anonymisierter Form veröffentlicht werden.
 Das Departement legt die anrechenbaren Kosten gemäss § 25 Absatz 3 und § 27 Absatz 2 fest.
+2
+
 § 24 *
 Finanzierung der ambulanten Akut- und Übergangspflege
 1 Der Kanton übernimmt den Kostenanteil der öffentlichen Hand an den Leistungen
@@ -291,27 +317,28 @@ Restfinanzierung der ambulanten Pflege
 separate Tarife für die Restfinanzierung gemäss Artikel 25a Absatz 5 KVG1) der ambulanten Pflege einschliesslich der ambulanten Pflege in Tagesheimen sowie in Ta ges- oder Nachtstrukturen von Pflegeheimen. Für gemeinwirtschaftliche Leistungen
 sind separate Leistungsvereinbarungen zu treffen. Die daraus folgenden Kosten sind
 zu übernehmen.
-2 Der Beitrag der Wohngemeinde an Leistungserbringer ohne kommunalen Leistungsauftrag entspricht den effektiven Restkosten der Pflegeleistungen gemäss Artikel 25a Absatz 5 KVG, höchstens jedoch den mit Leistungserbringern in ihrer Gemeinde vereinbarten Pflegetarifen.
+2 Der Beitrag der Wohngemeinde an Leistungserbringer ohne kommunalen Leistungsauftrag entspricht den effektiven Restkosten der Pflegeleistungen gemäss Artikel 25a Absatz 5 KVG, höchstens jedoch den mit Leistungserbringern in ihrer
+Gemeinde vereinbarten Pflegetarifen.
 3 Die Festlegung der Pflegetarife erfolgt nach betriebswirtschaftlichen Kriterien unter Berücksichtigung der von den Leistungserbringern ausgewiesenen anrechenbaren
 Kosten und der qualitativen Besonderheiten der erbrachten Leistungen.
-
-1)
-
-SR 832.10
-
-7
-
-832.1
-
-Krankenversicherungsgesetz (TG KVG)
-
 § 26 *
 Eigenanteil der Leistungsbezügerinnen und -bezüger
 1 Der Beitrag der Leistungsbezügerinnen und Leistungsbezüger an die Kosten der
 Pflegeleistungen gemäss § 22 Absatz 1 entspricht 10 % der verrechneten Kosten für
 Pflegeleistungen zu Lasten der Krankenversicherer gemäss Artikel 25a Absatz 1
-KVG1), höchstens aber den nach Abzug des Beitrags der Krankenversicherer verbleibenden Kosten. Für Kinder und Jugendliche bis zum vollendeten 18. Altersjahr
-wird kein Beitrag erhoben.
+KVG, höchstens aber den nach Abzug des Beitrags der Krankenversicherer verbleibenden Kosten. Für Kinder und Jugendliche bis zum vollendeten 18. Altersjahr wird
+kein Beitrag erhoben.
+
+1)
+
+8
+
+SR 832.10
+
+Krankenversicherungsgesetz (TG KVG)
+
+832.1
+
 § 27 *
 Finanzierung der Hilfe und Betreuung
 1 Die Kosten für Hilfe und Betreuung gehen grundsätzlich zu Lasten der Leistungsbezügerinnen und Leistungsbezüger, soweit sie nicht von der Gemeinde verbilligt
@@ -324,8 +351,8 @@ sowie für die Verbilligung von Mahlzeiten und den Entlastungsdienst legt der Re
 4.1. Spitalplanung *
 § 28 *
 Spitalplanung
-1 Der Regierungsrat erlässt eine Spitalplanung im Sinne von Artikel 39 Absatz 1 Buchstabe d KVG und den Ausführungsbestimmungen dazu als Grundlage
-für eine bedarfsgerechte Spitalversorgung.
+1 Der Regierungsrat erlässt eine Spitalplanung im Sinne von Artikel 39 Absatz 1 Buchstabe d KVG und den Ausführungsbestimmungen dazu als Grundlage für
+eine bedarfsgerechte Spitalversorgung.
 2 Er überprüft die Spitalplanung periodisch und passt sie bei Bedarf nach Anhörung
 der Betroffenen an.
 § 29 *
@@ -333,27 +360,25 @@ Spitalliste
 1 Der Regierungsrat erlässt gestützt auf die Spitalplanung eine nach Leistungsbereichen und Leistungsgruppen gegliederte Spitalliste im Sinne von Artikel 39 Absatz 1 Buchstabe e KVG und den Ausführungsbestimmungen dazu.
 2 Er überprüft die Spitalliste periodisch und passt sie bei Bedarf nach Anhörung der
 Betroffenen an.
-1)
+3 Die Aufnahme eines Spitals auf die Spitalliste wird von der Erfüllung von Aufla gen betreffend Qualität und Wirtschaftlichkeit im Sinne von Artikel 39 Absatz 2ter
+KVG1) abhängig gemacht.
+4 Ein Spital kann auch für einzelne Leistungsgruppen oder einzelne Leistungen seines stationären Angebotes auf die Spitalliste aufgenommen werden.
 
-8
+1)
 
 SR 832.10
 
-Krankenversicherungsgesetz (TG KVG)
+9
 
 832.1
 
-Die Aufnahme eines Spitals auf die Spitalliste wird von der Erfüllung von Auflagen betreffend Qualität und Wirtschaftlichkeit im Sinne von Artikel 39 Absatz 2ter
-KVG1) abhängig gemacht.
-4 Ein Spital kann auch für einzelne Leistungsgruppen oder einzelne Leistungen seines stationären Angebotes auf die Spitalliste aufgenommen werden.
-3
+Krankenversicherungsgesetz (TG KVG)
 
 § 30 *
 Leistungsauftrag
 1 Der Regierungsrat erteilt jedem Spital auf der Spitalliste einen Leistungsauftrag im
 Sinne von Artikel 39 Absatz 1 Buchstabe e KVG und den Ausführungsbestimmungen dazu für die Dauer von vier Jahren. Er überprüft die Erfüllung des Leistungsauftrags jährlich.
-2 Die Weiter- und Untervergabe von Leistungsaufträgen ist unzulässig. Die Untervergabe von medizinischen Supportleistungen an Dritte ist zulässig, sofern sie die
-Versorgungssicherheit nicht gefährdet.
+2 Die Weiter- und Untervergabe von Leistungsaufträgen ist unzulässig. Die Untervergabe von medizinischen Supportleistungen an Dritte ist zulässig, sofern sie die Ver sorgungssicherheit nicht gefährdet.
 3 Bei schweren oder wiederholten Verstössen gegen den Leistungsauftrag kann der
 Regierungsrat diesen ohne Kompensation ganz oder teilweise entziehen und einem
 anderen Spital erteilen sowie geleistete Abgeltungen zurückfordern.
@@ -361,7 +386,7 @@ anderen Spital erteilen sowie geleistete Abgeltungen zurückfordern.
 Aufnahmepflicht
 1 Das zuständige Departement prüft die Einhaltung der Aufnahmepflicht im Sinne
 von Artikel 41a KVG. Vorbehalten bleiben die Bestimmungen betreffend Notfallbehandlungen bei Leistungsaufschub des Versicherers gemäss der Verordnung zum
-Gesetz über die Krankenversicherung 2).
+Gesetz über die Krankenversicherung 1).
 2 Der Regierungsrat kann für Leistungen der Listenspitäler an ausschliesslich grundversicherten Thurgauer Patientinnen und Patienten einen durchschnittlichen Mindestanteil pro Jahr festlegen.
 § 32 *
 Mindestfallzahlen
@@ -373,28 +398,25 @@ Tarifverträge
 und den Ausführungsbestimmungen dazu.
 2 Er
 kann für die Vergütung von Behandlungen gemäss Artikel 41 Absatz 1bis und Absatz 1ter KVG Referenztarife festlegen.
+3 Die Verhandlungspartner informieren das Gesundheitsamt rechtzeitig über den
+Stand der Tarifverhandlungen.
+
 1)
-2)
 
-SR 832.10
+10
+
 832.10
-
-9
-
-832.1
 
 Krankenversicherungsgesetz (TG KVG)
 
-Die Verhandlungspartner informieren das Gesundheitsamt rechtzeitig über den
-Stand der Tarifverhandlungen.
-3
+832.1
 
 § 34 *
 Daten
 1 Die Spitäler und Versicherer sind verpflichtet, den zuständigen kantonalen Stellen
-die Daten gemäss Artikel 22a Absatz 1 KVG1) unentgeltlich zur Verfügung zu stellen.
+die Daten gemäss Artikel 22a Absatz 1 KVG1) 2)unentgeltlich zur Verfügung zu stellen.
 2 Der Regierungsrat kann die Listenspitäler im Leistungsauftrag sowie die Versicherer zur unentgeltlichen Lieferung weiterer Daten verpflichten.
-3 Die Daten dürfen zu statistischen Zwecken oder zum Vergleich mit anderen Spitä lern in nicht anonymisierter Form veröffentlicht werden.
+3 Die Daten dürfen zu statistischen Zwecken oder zum Vergleich mit anderen Spitälern in nicht anonymisierter Form veröffentlicht werden.
 
 4.2. Spitalfinanzierung *
 § 35 *
@@ -413,21 +435,22 @@ am Eigentum verlangen.
 Universitäre Lehre und Forschung
 1 Soweit nicht anderweitig finanziert, können Leistungen für universitäre Lehre und
 Forschung auf der Grundlage eines Leistungsauftrages separat abgegolten werden.
-
-1)
-
-10
-
-SR 832.10
-
-Krankenversicherungsgesetz (TG KVG)
-
-832.1
-
 § 38 *
 Nicht universitäre Aus- und Weiterbildung
 1 Ein Listenspital hat eine im Verhältnis zur Betriebsgrösse und zum kantonalen Bedarf angemessene Zahl von Fachleuten in den Berufen des Gesundheitswesens auszubilden.
 2 Der Regierungsrat regelt die Einzelheiten.
+1)
+2)
+
+SR 832.10
+aufgehoben; jetzt Artikel 59a KVG.
+
+11
+
+832.1
+
+Krankenversicherungsgesetz (TG KVG)
+
 § 39 *
 Weitere gemeinwirtschaftliche Leistungen
 1 Wo leistungsbezogene, die Kosten einer wirtschaftlichen Leistungserbringung deckende Vergütungssysteme fehlen oder eine Kostendeckung aus strukturellen Gründen nicht erreicht wird, kann der Regierungsrat den Listenspitälern zusätzliche leistungsbezogene Pauschalen gewähren.
@@ -454,33 +477,21 @@ Aufhebung bisherigen Rechtes
 1 § 30
 des Gesetzes über das Gesundheitswesen (Gesundheitsgesetz) 3) vom
 5. Juni 1985 wird mit der Festlegung des Anteils der öffentlichen Hand an den Leistungen der Spitäler durch den Regierungsrat gemäss § 1a aufgehoben.
-
+2 Das Gesetz über den Verbund der kantonalen Krankenanstalten vom 10. Februar 1999 wird aufgehoben.
+§ 44 *
+Inkrafttreten
+1 Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt
+in Kraft4).
 1)
 2)
 3)
+4)
+
+12
 
 SR 832.10
 Änderung bisherigen Rechtes, ABl. 2011, Seite 1557.
 810.1
-
-11
-
-832.1
-
-Krankenversicherungsgesetz (TG KVG)
-
-Das Gesetz über den Verbund der kantonalen Krankenanstalten vom 10. Februar 1999 wird aufgehoben.
-2
-
-§ 44 *
-Inkrafttreten
-1 Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt
-in Kraft1).
-
-1)
-
-12
-
 In Kraft gesetzt auf den 1. Januar 1996.
 
 832.1
@@ -489,17 +500,31 @@ Krankenversicherungsgesetz (TG KVG)
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 §1
 § 1 Abs. 2
 § 1a
 Titel 2.
+§ 2a
 Titel 2.1.
 Titel 2.2.
 § 5 Abs. 1
+§ 5 Abs. 4
+§ 5 Abs. 4, 1.
+§ 5 Abs. 4, 2.
+§ 5 Abs. 5
+§ 6 Abs. 1
+§ 6 Abs. 2
+§ 6 Abs. 3
+§ 7 Abs. 1
+§ 8 Abs. 1
 § 9 Abs. 2
 § 9 Abs. 3
 § 9 Abs. 4
 § 9 Abs. 5
+§ 10
+§ 11 Abs. 1
+§ 11 Abs. 2
 § 12
 Titel 2.3.
 Titel 3.
@@ -518,33 +543,33 @@ Titel 3.2.
 § 25
 § 26
 § 27
-Titel 4.
-Titel 4.
-Titel 4.1.
-§ 28
-§ 28
-§ 29
-§ 29
-§ 30
-§ 30
-§ 31
-§ 32
-§ 33
-§ 34
-Titel 4.2.
 
 Beschluss
+25.10.1995
 15.09.2010
 29.06.2011
 15.09.2010
 15.09.2010
+12.06.2013
 15.09.2010
 15.09.2010
 30.06.2004
+12.06.2013
+12.06.2013
+12.06.2013
+12.06.2013
+12.06.2013
+12.06.2013
+12.06.2013
+12.06.2013
+12.06.2013
 17.12.1997
 17.12.1997
 17.12.1997
 17.12.1997
+12.06.2013
+12.06.2013
+12.06.2013
 17.12.1997
 15.09.2010
 15.09.2010
@@ -563,33 +588,33 @@ Beschluss
 15.09.2010
 15.09.2010
 15.09.2010
-15.09.2010
-29.06.2011
-29.06.2011
-15.09.2010
-29.06.2011
-15.09.2010
-29.06.2011
-15.09.2010
-29.06.2011
-29.06.2011
-29.06.2011
-29.06.2011
-29.06.2011
-29.06.2011
 
 Inkrafttreten
+01.01.1996
 01.01.2011
 01.01.2012
 01.01.2011
 01.01.2011
+01.01.2014
 01.01.2011
 01.01.2011
 01.01.2005
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
 01.01.1998
 01.01.1998
 01.01.1998
 01.01.1998
+01.01.2014
+01.01.2014
+01.01.2014
 01.01.1998
 01.01.2011
 01.01.2011
@@ -608,33 +633,33 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
-01.01.2011
-01.01.2012
-01.01.2012
-01.01.2011
-01.01.2012
-01.01.2011
-01.01.2012
-01.01.2011
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
 
 Änderung
+Erstfassung
 geändert
 geändert
 eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
 geändert
 geändert
 geändert
 aufgehoben
 aufgehoben
+aufgehoben
+geändert
+geändert
 Titel geändert
 eingefügt
 eingefügt
@@ -653,33 +678,33 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 
 Amtsblatt
+44/1995 6/1996
 38/2010
 27/2011
 38/2010
 38/2010
+25/2013
 38/2010
 38/2010
 26/2004
+25/2013
+25/2013
+25/2013
+25/2013
+25/2013
+25/2013
+25/2013
+25/2013
+25/2013
 51/1997
 51/1997
 51/1997
 51/1997
+25/2013
+25/2013
+25/2013
 51/1997
 38/2010
 38/2010
@@ -698,25 +723,25 @@ Amtsblatt
 38/2010
 38/2010
 38/2010
-38/2010
-27/2011
-27/2011
-38/2010
-27/2011
-38/2010
-27/2011
-38/2010
-27/2011
-27/2011
-27/2011
-27/2011
-27/2011
-27/2011
 
 13
 
 832.1
 Element
+Titel 4.
+Titel 4.
+Titel 4.1.
+§ 28
+§ 28
+§ 29
+§ 29
+§ 30
+§ 30
+§ 31
+§ 32
+§ 33
+§ 34
+Titel 4.2.
 § 35
 § 36
 § 37
@@ -734,6 +759,20 @@ Titel 5.
 Krankenversicherungsgesetz (TG KVG)
 
 Beschluss
+15.09.2010
+29.06.2011
+29.06.2011
+15.09.2010
+29.06.2011
+15.09.2010
+29.06.2011
+15.09.2010
+29.06.2011
+29.06.2011
+29.06.2011
+29.06.2011
+29.06.2011
+29.06.2011
 29.06.2011
 29.06.2011
 29.06.2011
@@ -747,6 +786,20 @@ Beschluss
 29.06.2011
 
 Inkrafttreten
+01.01.2011
+01.01.2012
+01.01.2012
+01.01.2011
+01.01.2012
+01.01.2011
+01.01.2012
+01.01.2011
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
 01.01.2012
 01.01.2012
 01.01.2012
@@ -761,6 +814,20 @@ Inkrafttreten
 
 Änderung
 eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -773,6 +840,20 @@ eingefügt
 eingefügt
 
 Amtsblatt
+38/2010
+27/2011
+27/2011
+38/2010
+27/2011
+38/2010
+27/2011
+38/2010
+27/2011
+27/2011
+27/2011
+27/2011
+27/2011
+27/2011
 27/2011
 27/2011
 27/2011
