@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.1.3"
 title: "Gesetz über die Gehälter und die berufliche Vorsorge der Staatsräte, der Oberamtmänner und der Kantonsrichter"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/20534/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/20535/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4704"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ vom 15. Juni 2004
 
 über die Gehälter und die berufliche Vorsorge der
 Staatsräte, der Oberamtmänner und der Kantonsrichter
-
 Der Grosse Rat des Kantons Freiburg
 gestützt auf die Botschaft des Staatsrates vom 20. Januar 2004;
 auf Antrag dieser Behörde,
@@ -24,40 +23,46 @@ beschliesst:
 1. KAPITEL
 Allgemeine Bestimmungen
 Art. 1
+
 Begriffe
+
 Als Magistratspersonen des Staates (Magistratspersonen) im Sinne dieses
 Gesetzes gelten die Staatsrätinnen und Staatsräte (die Staatsräte), die
 Richterinnen und Richter am Kantonsgericht (die Kantonsrichter) sowie die
 Oberamtfrauen und die Oberamtmänner (die Oberamtmänner). *
-* Die in diesem Gesetz verwendeten Personenbezeichnungen gelten
+
+* Die
+
+in diesem Gesetz verwendeten
 gleichermassen für Männer und Frauen.
 
+Personenbezeichnungen
+
+gelten
+
 Art. 1a
-
 Eingetragene Partnerschaft
-
 Überlebende eingetragene Partner haben die gleiche Rechtsstellung wie der
 überlebende Ehegatte.
 2. KAPITEL
 Gehalt
 Art. 2
-
 Staatsräte
-
-1
-
-Das Funktionsgehalt (das Gehalt) der Staatsräte entspricht 118 % des
+1 Das Funktionsgehalt (das Gehalt) der Staatsräte entspricht 118 % des
 Höchstgehalts der allgemeinen Gehaltsskala, erhöht um das
 13. Monatsgehalt.
 2 Der Staatsratspräsident erhält eine Jahreszulage von 5000 Franken.
+
 1
 
 Staatsräte, Gehälter und berufliche Vorsorge – G
-3
 
 122.1.3
 
 Der Staatsrat legt die pauschalen RepräsentationsReiseentschädigungen seiner Mitglieder periodisch fest.
+
+3
+
 Art. 3
 
 und
@@ -80,7 +85,6 @@ Kantonsrichter
 Sondergehaltsskala festgesetzten Betrag, erhöht um das 13. Monatsgehalt.
 Der Präsident des Kantonsgerichts erhält eine Jahreszulage von 3000
 Franken.
-
 2
 
 Art. 5
@@ -98,9 +102,7 @@ entsprechenden Klassen und Stufen eingereiht.
 Die Magistratspersonen haben Anspruch auf die in der
 Staatspersonalgesetzgebung vorgesehenen Arbeitgeberzulagen für Kinder.
 Art. 6
-
 b) Feste Entschädigungen und Sitzungsgelder
-
 Die Magistratspersonen, die den Staat in Verwaltungsräten, Stiftungsräten
 oder anderen Exekutivorganen von juristischen Personen des Privatrechts
 oder des öffentlichen Rechts vertreten, sind verpflichtet, dem Staat den
@@ -123,6 +125,7 @@ Staatsräte, Gehälter und berufliche Vorsorge – G
 Gehaltsfortzahlung bei Krankheit oder Unfall
 Art. 7
 1 Bei Krankheit oder Unfall haben die Magistratspersonen Anspruch auf
+
 Lohngarantie während 730 Tagen nach den für das Staatspersonal
 vorgesehenen Modalitäten. Die Magistratspersonen beteiligen sich an der
 Finanzierung dieser Lohngarantie in gleichem Umfang wie das
@@ -179,11 +182,8 @@ Amtsjahr als volles Jahr.
 lebenslänglichen Pension für die in Artikel 8 vorgesehenen Leistungen
 entscheiden.
 Art. 10
-
 b) Koordination
-
 1 Die Pension wird mit dem Einkommen aus Erwerbstätigkeit, aus einer
-
 Alters-, Invaliden- oder Hinterbliebenenrente einer Vorsorgeeinrichtung
 oder einer öffentlichen Körperschaft, aus einer AHV-Rente, einer IV-Rente
 oder einer anderen Sozialversicherung koordiniert; die Renteneinkünfte aus
@@ -201,7 +201,7 @@ Invalidität
 1 Bei Invalidität, die die Aufgabe der Amtstätigkeit zur Folge hat, haben die
 
 Staatsräte Anspruch auf eine Pension von 60 % des letzten Gehalts.
-Die Invalidität wird von einer vom Staatsrat bezeichneten Behörde
+2 Die Invalidität wird von einer vom Staatsrat bezeichneten Behörde
 aufgrund eines ärztlichen Berichts, des der eidgenössischen IV
 unterbreiteten Dossiers und gegebenenfalls des Entscheids der IV
 festgestellt. Die Invaliditätsfälle, die nicht endgültig als solche eingestuft
@@ -210,8 +210,6 @@ zur Überprüfung vorgelegt.
 3 Die Invalidenpension wird mit der IV- oder AHV-Rente, einer Alters-,
 Invaliden- oder Hinterbliebenenrente einer Vorsorgeeinrichtung und mit
 dem Einkommen aus einer Erwerbstätigkeit koordiniert.
-2
-
 4
 
 Staatsräte, Gehälter und berufliche Vorsorge – G
@@ -312,14 +310,11 @@ Leistungen entscheiden.
 
 Staatsräte, Gehälter und berufliche Vorsorge – G
 
-Art. 16
-
 122.1.3
 
+Art. 16
 b) Koordination
-
 1 Die Pension wird mit dem Einkommen aus Erwerbstätigkeit, aus einer
-
 Alters-, Invaliden- oder Hinterbliebenenrente einer Vorsorgeeinrichtung
 oder einer öffentlichen Körperschaft, aus einer AHV-Rente, einer IV-Rente
 oder einer anderen Sozialversicherung koordiniert; die Renteneinkünfte aus
@@ -332,13 +327,10 @@ Ab dem AHV-Alter wird die Pension bis zu höchstens 50 % gekürzt.
 14 gewählt, so werden diese entsprechend den Absätzen 1 und 2
 koordiniert.
 Art. 17
-
 Invalidität
-
 1 Bei Invalidität, die die Aufgabe der Amtstätigkeit zur Folge hat, haben die
-
 Oberamtmänner Anspruch auf eine Pension von 60 % des letzten Gehalts.
-Die Invalidität wird von einer vom Staatsrat bezeichneten Behörde
+2 Die Invalidität wird von einer vom Staatsrat bezeichneten Behörde
 aufgrund eines ärztlichen Berichts, des der eidgenössischen IV
 unterbreiteten Dossiers und gegebenenfalls des Entscheids der IV
 festgestellt. Die Invaliditätsfälle, die nicht endgültig als solche eingestuft
@@ -351,8 +343,6 @@ dem Einkommen aus einer Erwerbstätigkeit koordiniert.
 wenn diese zusammen mit einer Einkommensquelle nach Absatz 3 mehr als
 100 % des zuletzt als Oberamtmann bezogenen indexierten Gehalts beträgt.
 Ab dem AHV-Alter wird die Pension bis zu höchstens 50 % gekürzt.
-2
-
 Art. 18
 
 Todesfall
@@ -393,15 +383,15 @@ Oberamtmanns betragen.
 Anspruchsberechtigten auszuzahlen ist, für deren Unterhalt der verstorbene
 Oberamtmann aufgekommen ist.
 Art. 19
-
 Beteiligung
-
 Vom Gehalt der Oberamtmänner werden 4 % als Beteiligung an der
 Finanzierung ihrer beruflichen Vorsorge abgezogen. Dieser Betrag fällt
 dem Staat zu.
 3. Gemeinsame Bestimmungen für Staatsräte und Oberamtmänner
 Art. 20
+
 Kumulierte Pensionsansprüche
+
 Kumulierte Pensionsansprüche als ehemaliger Staatsrat und ehemaliger
 Oberamtmann dürfen 60 % des letzten Gehalts nicht übersteigen.
 Art. 21
@@ -429,7 +419,9 @@ Pensions-Vorsorgeregelung versichert.
 5. KAPITEL
 Schlussbestimmungen
 Art. 24
+
 Änderung bisherigen Rechts
+
 Das Gesetz vom 16. Oktober 2001 über die Organisation des Staatsrates
 und der Verwaltung (SVOG; SGF 122.0.1) wird wie folgt geändert:
 …
@@ -453,9 +445,7 @@ Art. 27
 
 b) Staatsräte und Oberamtmänner
 
-1 Die Staatsräte
-
-und Oberamtmänner, die bei Inkrafttreten des Gesetzes
+Die Staatsräte und Oberamtmänner, die bei Inkrafttreten des Gesetzes
 bereits im Amt sind, unterstehen bis Ende der laufenden Legislaturperiode
 den vor dem Datum des Inkrafttretens geltenden Bestimmungen. Die
 Artikel 7, 12 und 18 dieses Gesetzes gelten für sie jedoch ab dem
@@ -466,6 +456,7 @@ Der Pensionsanspruch, den sie bis dahin nach dem alten Gesetz erworben
 haben, ist ihnen jedoch garantiert.
 3 Per 1. Januar 2007 wird der Anteil der Austrittsleistung, den die Staatsräte
 seit ihrem Amtsantritt mit ihren Pensionskassenbeiträgen gebildet haben,
+1
 
 9
 
@@ -481,8 +472,7 @@ Art. 28
 
 c) Kantonsrichter
 
-1 Die Kantonsrichter, die bei Inkrafttreten des Gesetzes bereits im Amt
-
+Die Kantonsrichter, die bei Inkrafttreten des Gesetzes bereits im Amt
 sind, unterstehen weiterhin den vor dem Inkrafttreten geltenden
 Bestimmungen; die folgenden Absätze bleiben vorbehalten.
 2 Ihr Gehalt per 1. Januar 2007 entspricht dem in Klasse 4 Stufe 9 der
@@ -495,6 +485,14 @@ gemäss BVG eingezahlt.
 4 Die Artikel 7 und 12 dieses Gesetzes gelten für sie jedoch ab dem
 Inkrafttreten. Ab dem 1. Januar 2007 gelten für sie auch die Artikel 10 Abs.
 1 und 2, 11 Abs. 3, 13 und 20.
+1
+
+Art. 28a Sparmassnahmen 2014–2016
+In den Jahren 2014, 2015 und 2016 müssen sich die Oberamtmänner und
+die Mitglieder des Staatsrats und des Kantonsgerichts an den
+Sanierungsbemühungen für die Kantonsfinanzen gemäss den Artikeln 138a
+und 138b des Gesetzes vom 17. Oktober 2001 über das Staatspersonal
+beteiligen.
 Art. 29
 
 Inkrafttreten

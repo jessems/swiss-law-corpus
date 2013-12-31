@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.1.3"
 title: "Gesetz über die Gehälter und die berufliche Vorsorge der Staatsräte, der Oberamtmänner und der Kantonsrichter"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/20534/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/20535/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4704"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ du 15 juin 2004
 
 relative au traitement et à la prévoyance professionnelle
 des conseillers d’Etat, des préfets et des juges cantonaux
-
 Le Grand Conseil du canton de Fribourg
 Vu le message du Conseil d’Etat du 20 janvier 2004 ;
 Sur la proposition de cette autorité,
@@ -24,29 +23,26 @@ Décrète :
 CHAPITRE PREMIER
 Dispositions générales
 Art. 1
+
 Définition
+
 Au sens de la présente loi, le terme de magistrat de l’Etat (ci-après :
 magistrat) désigne les conseillers et conseillères d’Etat (ci-après : les
 conseillers), les juges au Tribunal cantonal (ci-après : les juges) ainsi que
 les préfets. *
+
 * Les dénominations de fonctions utilisées dans cette loi sont applicables sans
 distinction aux personnes de sexe féminin et à celles de sexe masculin.
 
 Art. 1a
-
 Partenariat enregistré
-
 En cas de partenariat enregistré, le partenaire survivant a les mêmes droits
 que le conjoint survivant.
 CHAPITRE II
 Traitement
 Art. 2
-
 Conseillers
-
-1
-
-Le traitement de fonction (ci-après : traitement) des conseillers
+1 Le traitement de fonction (ci-après : traitement) des conseillers
 correspond à 118 % du traitement maximal de l’échelle générale des
 traitements, majoré du treizième salaire.
 
@@ -56,12 +52,12 @@ Conseillers d'Etat, traitement et prévoyance professionnelle – L
 
 122.1.3
 
-2
-
 Le président du Conseil d’Etat reçoit un supplément annuel de 5000
 francs.
 3 Le Conseil d’Etat fixe périodiquement les indemnités de représentation et
 de déplacement dues forfaitairement aux conseillers.
+2
+
 Art. 3
 
 Préfets
@@ -73,11 +69,8 @@ du treizième salaire.
 2 Le Conseil d’Etat fixe périodiquement les indemnités de représentation et
 de déplacement dues forfaitairement aux préfets.
 Art. 4
-
 Juges
-
 1 Le traitement des juges correspond au montant fixé dans la classe 4, palier
-
 12, de l’échelle spéciale des traitements du personnel de l’Etat, majoré du
 treizième salaire.
 2 Le président du Tribunal cantonal reçoit un supplément annuel de 3000
@@ -113,6 +106,7 @@ CHAPITRE III
 Droit au traitement en cas de maladie ou d’accident
 Art. 7
 1 En cas de maladie ou d’accident, les magistrats ont droit à la garantie de
+
 leur rémunération pendant une période de 730 jours, selon les modalités
 prévues pour le personnel de l’Etat. Les magistrats sont appelés à participer
 au financement de cette garantie dans la même mesure que le personnel de
@@ -196,7 +190,6 @@ Invalidité
 
 droit à une pension égale à 60 % du dernier traitement.
 2 L’invalidité est déterminée par une autorité désignée par le Conseil d’Etat,
-
 sur la base d’un rapport médical, du dossier soumis à l’AI fédérale et, le cas
 échéant, de la décision de celle-ci. L’invalidité qui n’est pas déclarée
 
@@ -249,7 +242,6 @@ Participation
 Il est prélevé 4 % du traitement des conseillers au titre de participation au
 financement de leur prévoyance professionnelle. Ce prélèvement reste
 acquis à l’Etat.
-
 5
 
 Conseillers d'Etat, traitement et prévoyance professionnelle – L
@@ -304,16 +296,13 @@ Conseillers d'Etat, traitement et prévoyance professionnelle – L
 
 122.1.3
 
-3
-
 En lieu et place de la pension viagère, les préfets visés par cette
 disposition peuvent opter pour les prestations prévues à l’article 14.
+3
+
 Art. 16
-
 b) Coordination
-
 1 La pension est coordonnée avec le revenu d’une activité lucrative, d’une
-
 rente de retraite, d’invalidité ou de conjoint survivant d’une institution de
 prévoyance ou d’une collectivité publique, d’une rente AVS, d’une rente AI
 ou d’une autre assurance sociale, à l’exclusion de toute rente provenant de
@@ -326,14 +315,10 @@ maximum.
 3 Lorsque la pension viagère a été remplacée par les prestations visées à
 l’article 14, celles-ci sont coordonnées conformément aux alinéas 1 et 2 cidessus.
 Art. 17
-
 Invalidité
-
 1 En cas d’invalidité entraînant une cessation d’activité, les préfets ont droit
-
 à une pension égale à 60 % du dernier traitement.
 2 L’invalidité est déterminée par une autorité désignée par le Conseil d’Etat,
-
 sur la base d’un rapport médical, du dossier soumis à l’AI fédérale et, le cas
 échéant, de la décision de celle-ci. L’invalidité qui n’est pas déclarée
 comme définitive est soumise périodiquement à révision auprès de
@@ -399,9 +384,7 @@ Les pensions sont indexées au coût de la vie conformément aux
 dispositions de la loi sur la Caisse de prévoyance du personnel de l’Etat,
 applicables par analogie.
 Art. 22
-
 Gestion
-
 La gestion et le versement des pensions sont confiés au Service du
 personnel et d’organisation.
 
@@ -418,7 +401,9 @@ l’Etat, dans le régime de pensions.
 CHAPITRE V
 Dispositions finales
 Art. 24
+
 Modification
+
 La loi du 16 octobre 2001 sur l’organisation du Conseil d’Etat et de
 l’administration (LOCEA ; RSF 122.0.1) est modifiée comme il suit :
 …
@@ -448,13 +433,12 @@ de la présente loi sont soumis, jusqu’au terme de la législature en cours,
 aux dispositions applicables avant la date de cette entrée en vigueur.
 Toutefois, les articles 7, 12 et 18 de la présente loi leur sont applicables dès
 l’entrée en vigueur de celle-ci.
-2 Dès le début de la prochaine législature, soit dès le 1er janvier 2007, les
+2 Dès le début de la prochaine législature, soit dès le 1 er janvier 2007, les
 conseillers et les préfets visés à l’alinéa 1 seront soumis à la présente loi.
 Toutefois, les taux de pension acquis selon l’ancienne loi à cette date leur
 sont garantis.
 3 Au 1er janvier 2007, la part de la prestation de sortie des conseillers,
 constituée par les cotisations versées à la Caisse de prévoyance depuis leur
-
 9
 
 Conseillers d'Etat, traitement et prévoyance professionnelle – L
@@ -485,8 +469,16 @@ prévoyance, conformément à la LPP.
 4 Les articles 7 et 12 de la présente loi leur sont applicables dès l’entrée en
 vigueur de celle-ci. Dès le 1er janvier 2007, les articles 10 al. 1 et 2, 11 al.
 3, 13 et 20 leur seront également applicables.
+
+Art. 28a Mesures d’économies 2014–2016
+Durant les années 2014, 2015 et 2016, les préfets et les membres du
+Conseil d’Etat et du Tribunal cantonal sont appelés à participer à l’effort de
+redressement des finances cantonales conformément aux articles 138a et
+138b de la loi du 17 octobre 2001 sur le personnel de l’Etat.
 Art. 29
+
 Entrée en vigueur
+
 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi. 1)
 1) Date d’entrée en vigueur : 1er septembre 2004 (ACE 17.8.2004).
 
