@@ -1,24 +1,21 @@
 ---
 jurisdiction: "SZ"
 number: "145.210"
-title: "Verordnung über die Pensionskasse des Kantons Schwyz"
+title: "Gesetz über die Pensionskasse des Kantons Schwyz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/85772/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85780/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17441"
 format: "pdf"
 ---
 
 145.210
-Verordnung über die Pensionskasse des Kantons Schwyz
-
-1
-
+Gesetz über die Pensionskasse des Kantons Schwyz (Pensionskassengesetz,
+PKG) 1
 (Vom 19. Mai 2004)
 
 Der Kantonsrat des Kantons Schwyz,
-gestützt auf § 40 Buchstabe d der Kantonsverfassung,2 nach Einsicht in Bericht
-und Vorlage des Regierungsrates,
+nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
 I. Allgemeine Bestimmungen
@@ -26,27 +23,27 @@ I. Allgemeine Bestimmungen
 
 Sitz und Zweck
 
+1
 Die Pensionskasse des Kantons Schwyz ist eine öffentlich-rechtliche Anstalt
 mit eigener Rechtspersönlichkeit. Sie hat ihren Sitz in Schwyz.
 2
 Die Pensionskasse versichert ihre Mitglieder und deren Hinterlassenen nach
-Massgabe dieser Verordnung gegen die wirtschaftlichen Folgen von Alter, Invalidität und Tod. Die Pensionskasse ist im Register für die berufliche Vorsorge
-eingetragen.
-1
+Massgabe diesem Gesetz gegen die wirtschaftlichen Folgen von Alter, Invalidität
+und Tod. Die Pensionskasse ist im Register für die berufliche Vorsorge eingetragen.
 
 §2
 
 Begriffe
 
-1
 Soweit in den folgenden Paragrafen für Personen die männliche Form verwendet wird, gilt diese auch für die weiblichen Personen.
 2
-Im Rahmen dieser Verordnung bedeuten die Begriffe:
+Im Rahmen dieses Gesetzes bedeuten die Begriffe:
 a) Pensionskasse: die Pensionskasse des Kantons Schwyz,
 b) Mitglieder: die aktiven Versicherten sowie die Alters- und Invalidenrentner,
 c) BVG-Alter: Differenz zwischen dem laufenden Kalender- und dem Geburtsjahr.
+1
 
-§33
+§32
 
 Versichertenkreis
 
@@ -68,7 +65,7 @@ Arbeitnehmerkategorien oder Arbeitnehmer aus besonderen Gründen von der
 Beitrittspflicht befreien, wenn diese nachweisbar bei anderen registrierten Vorsorgeeinrichtungen versichert werden.
 1
 
-SRSZ 1.2.2011
+SRSZ 1.2.2014
 
 1
 
@@ -77,7 +74,6 @@ SRSZ 1.2.2011
 
 Ordentliche Mitgliedschaft
 
-1
 In der Pensionskasse werden grundsätzlich nur die Arbeitnehmer der angeschlossenen Arbeitgeber versichert, die der Versicherungspflicht gemäss dem
 Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 (BVG) unterstehen. Ist im Meldezeitpunkt noch kein Risikofall eingetreten,
@@ -104,12 +100,12 @@ nicht vollendet haben, am Letzten jenes Monates, in dem das Arbeitsverhältnis
 aufgelöst wird, wenn kein Anspruch auf Rentenleistungen entsteht. Unterschreitet der versicherte Jahresverdienst den jeweiligen BVG-Mindestlohn bei bestehendem Arbeitsverhältnis vor Vollendung des 59. Altersjahres, so endet die
 Mitgliedschaft ebenfalls. Sie endet für die aktiven Versicherten ferner mit der
 Auflösung des Anschlussvertrages zwischen der Pensionskasse und dem Arbeitgeber.
+1
 
 §5
 
 Freiwillig weitergeführte Mitgliedschaft
 
-1
 Aktive Versicherte, die von den Stimmberechtigten des Kantons oder vom
 Kantonsrat in ein öffentliches Amt gewählt worden sind und nach mindestens
 vier vollen Beitragsjahren aus dem Amt ausscheiden, können die Mitgliedschaft
@@ -117,6 +113,8 @@ für den aus diesem Amt wegfallenden versicherten Jahresverdienst solange
 freiwillig beibehalten, als ihr AHV-pflichtiges Erwerbseinkommen den dreifachen
 Betrag der maximalen AHV-Altersrente nicht übersteigt. Die freiwilligen Mitglieder haben unter Vorbehalt von Abs. 2 die gleichen Rechte und Pflichten wie die
 übrigen aktiven Versicherten.
+
+1
 
 2
 
@@ -132,7 +130,6 @@ diese auch innert einer Mahnfrist von 30 Tagen nicht, so wird es aus der Pension
 
 Unbesoldeter Urlaub
 
-1
 Während eines befristeten und vom Arbeitgeber bewilligten unbesoldeten
 Urlaubes von weniger als vier Monaten wird die bisherige Risiko- und Altersversicherung in der Pensionskasse unverändert weitergeführt.
 2
@@ -142,6 +139,7 @@ Zeit des unbesoldeten Urlaubes freiwillig weitergeführt werden. Der betroffene
 aktive Versicherte muss der Geschäftsstelle einen entsprechenden Versicherungsantrag bis spätestens einen Monat nach Urlaubsbeginn schriftlich einreichen. Er leistet während der gesamten Dauer des unbesoldeten Urlaubes Risikobeiträge von 2.2 % des versicherten Jahresverdienstes. Der massgebende versicherte Jahresverdienst vor dem unbesoldeten Urlaub wird während des gesamten
 unbesoldeten Urlaubes und unter Vorbehalt von § 7 Abs. 3 auch während der bis
 Ende des Kalenderjahres verbleibenden Monate nach dem Urlaub weitergeführt.
+1
 
 §7
 
@@ -162,7 +160,7 @@ e) Vergütungen für nicht bezogene Ferien bei Beendigung des Arbeitsverhältnis
 f) Abfindungen bei Beendigung des Arbeitsverhältnisses,
 1
 
-SRSZ 1.2.2011
+SRSZ 1.2.2014
 
 3
 
@@ -241,6 +239,7 @@ des versicherten Jahresverdienstes
 20.5 %
 15.5 %
 
+3
 Werden Sparbeiträge gemäss § 27 bei einem Dienstein- oder -austritt während
 des laufenden Kalenderjahres, bei einem unbesoldeten Urlaub, bei wegfallender
 Versicherungspflicht wegen Unterschreitung des BVG-Mindestlohnes, beim Anspruch auf Altersleistungen zwischen Vollendung des 59. und 65. Altersjahres
@@ -249,13 +248,11 @@ auch die Spargutschriften nur während der entsprechenden ganzen Monate
 gutgeschrieben.
 4
 Der Zinssatz wird durch den Verwaltungsrat jeweils für das folgende Jahr festgelegt. Er entspricht mindestens dem vom Bundesrat festgelegten BVG-Mindestzinssatz.
-3
 
 § 10
 
 Altersrente
 
-1
 Der Anspruch auf eine lebenslängliche ganze Altersrente entsteht grundsätzlich
 auf Antrag des aktiven Versicherten, wenn das Arbeitsverhältnis nach Vollendung
 des 59. Altersjahres aufgelöst wird. Er entsteht spätestens aber mit Vollendung
@@ -278,8 +275,9 @@ multipliziert mit dem altersabhängigen Umwandlungssatz. Zwischen dem vollendete
 Für jeden Monat vor Vollendung des 63. Altersjahres wird der Umwandlungssatz
 um 0.015 Prozentpunkte reduziert. Für jeden Monat nach Vollendung des
 65. Altersjahres wird der Umwandlungssatz um 0.015 Prozentpunkte erhöht.
+1
 
-SRSZ 1.2.2011
+SRSZ 1.2.2014
 
 5
 
@@ -287,7 +285,6 @@ SRSZ 1.2.2011
 Bei Auflösung des Arbeitsverhältnisses oder Unterschreitung des BVG-Mindestlohnes zwischen Vollendung des 59. und 65. Altersjahres kann der aktive
 Versicherte eine Freizügigkeitsleistung gemäss § 18 verlangen, sofern er nachweist, dass er eine andere Erwerbstätigkeit ausübt oder als arbeitslos gemeldet
 ist.
-
 5
 
 § 11
@@ -319,7 +316,6 @@ Die jährliche Alterskinderrente beträgt für jedes anspruchsberechtigte Kind
 
 Invalidenrente
 
-1
 Anspruch auf eine Invalidenrente erlangen aktive Versicherte vor Vollendung
 des 63. Altersjahres, die im Sinne der Eidg. Invalidenversicherung (Eidg. IV)
 mindestens 40 % invalid sind und die bei Eintritt der Arbeitsunfähigkeit, deren
@@ -338,6 +334,7 @@ Wird ein aktiver Versicherter im Sinne der Eidg. IV mindestens zu 70 % invalid, 
 Jahresverdienstes. Danach wird sie abgelöst durch die Altersrente, berechnet auf
 dem während der Dauer der Invalidität, mit Zins, weitergeführten Sparguthaben.
 Die entsprechenden Spargutschriften basieren auf dem für die Invalidenrentenberechnung der Pensionskasse massgebenden versicherten Jahresverdienst.
+1
 
 6
 
@@ -360,18 +357,17 @@ dem insgesamt für die Berechnung der laufenden Invalidenrente der Pensionskasse
 
 Invalidenkinderrenten
 
-1
 Der Bezüger einer Invalidenrente hat für jedes Kind, das im Falle seines Todes
 eine Waisenrente beanspruchen könnte, Anspruch auf eine Invalidenkinderrente.
 2
 Die jährliche Invalidenkinderrente beträgt für jedes anspruchsberechtigte Kind
 20 % der ausgerichteten Invalidenrente.
+1
 
 § 15
 
 Ehegattenrente
 
-1
 Der überlebende Ehegatte eines verstorbenen Mitgliedes hat Anspruch auf eine
 Ehegattenrente, wenn er beim Tod des Mitgliedes:
 a) für den Unterhalt mindestens eines Kindes aufkommen muss oder
@@ -391,8 +387,9 @@ eine Abfindung in der Höhe von drei jährlichen Ehegattenrenten.
 Die Höhe der Ehegattenrente beträgt beim Tod eines aktiven Versicherten vor
 Vollendung des 63. Altersjahres oder beim Tod eines Invalidenrentners zwei
 Drittel der versicherten bzw. laufenden Invalidenrente, zahlbar bis der Verstorbene das 63. Altersjahr vollendet hätte. Danach beträgt sie zwei Drittel der
+1
 
-SRSZ 1.2.2011
+SRSZ 1.2.2014
 
 7
 
@@ -436,10 +433,11 @@ Altersrente. Ist ein Kind Vollwaise, so wird die Waisenrente um die Hälfte erh�
 
 Todesfallkapital
 
-1
 Entsteht beim Tod eines aktiven Versicherten oder Invalidenrentners kein
 Anspruch auf eine Hinterlassenenleistung gemäss §§ 15 oder 16, so haben die
 folgenden Personen in nachstehender Reihenfolge Anspruch auf ein Todesfallkapital:
+
+1
 
 8
 
@@ -482,25 +480,25 @@ anrechnen, soweit diese nicht zurückerstattet wird.
 
 Verwendung der Freizügigkeitsleistung
 
-1
 Die Freizügigkeitsleistung wird der Vorsorgeeinrichtung eines anderen Arbeitgebers überwiesen. Wenn dies nicht möglich ist, wird der Vorsorgeschutz im
 Sinne der bundesrechtlichen Bestimmungen aufrechterhalten.
 2
 Der austretende aktive Versicherte kann die Barauszahlung der Freizügigkeitsleistung verlangen, so weit es die bundesrechtlichen Bestimmungen zulassen.
 An verheiratete Anspruchsberechtigte ist die Barauszahlung nur zulässig, wenn
 der Ehegatte schriftlich zustimmt.
+1
 
 § 20
 
 Wohneigentumsförderung
 
-1
 Aktive Versicherte können bis zur Vollendung des 56. Altersjahres einen Teil
 ihres vorhandenen Sparguthabens nach Massgabe der bundesrechtlichen Bestimmungen für Wohneigentum zum eigenen Bedarf vorbeziehen oder verpfänden.
 2
 Der Verwaltungsrat erlässt die notwendigen Ausführungsbestimmungen.
+1
 
-SRSZ 1.2.2011
+SRSZ 1.2.2014
 
 9
 
@@ -509,7 +507,6 @@ SRSZ 1.2.2011
 
 Kürzung bei Überentschädigung und Rückgriffsrecht
 
-1
 Die Pensionskasse kürzt ihre Invaliden- und Hinterlassenenleistungen, soweit
 diese zusammen mit anderen anrechenbaren Einkünften 90 % des bei gleich
 bleibender Beschäftigung mutmasslich entgangenen versicherten Jahresverdienstes des Mitgliedes zuzüglich Kinderzulagen übersteigen.
@@ -532,12 +529,12 @@ und weiterer begünstigter Personen ein. Bezüglich weitergehender Leistungen
 haben diese anspruchsberechtigten Personen der Pensionskasse auf deren Verlangen ihre Forderungen gegenüber haftpflichtigen Dritten bis zur Höhe der
 Leistungspflicht der Pensionskasse abzutreten. Sie sind verpflichtet, Haftpflichtansprüche der Pensionskasse zu melden und bei der Durchsetzung der
 Rückgriffsrechte mitzuwirken. Verletzen sie diese Pflicht, so können die Leistungen der Pensionskasse entsprechend den mutmasslich entgangenen Entschädigungen herabgesetzt werden.
+1
 
 § 22
 
 Anpassung der Renten an die Teuerung
 
-1
 Die laufenden Renten werden jeweils per 1. Januar an die Teuerung angepasst,
 wenn der Landesindex der Konsumentenpreise seit dem September vor der
 letzten Anpassung bis im September vor der neuen Anpassung um mindestens
@@ -549,6 +546,7 @@ Rahmen der finanziellen Möglichkeiten der Pensionskasse kann der Verwaltungsrat
 verbessern.
 3
 Bei der erstmaligen Anpassung entspricht der Anpassungssatz 50 % der Zunahme des Landesindexes der Konsumentenpreise zwischen dem Stand im
+1
 
 10
 
@@ -561,7 +559,6 @@ Die Anpassung an die Preisentwicklung gemäss BVG ist gewährleistet.
 
 Auszahlung von Pensionskassenleistungen
 
-1
 Renten werden monatlich jeweils am Ende des Monates ausbezahlt. In besonderen Fällen kann von der monatlichen Auszahlung abgewichen werden. Für den
 Monat, in dem der Rentenanspruch erlischt, werden die Renten noch voll ausbezahlt. Die Auszahlung der Pensionskassenleistungen erfolgt durch Überweisung
 auf ein Bank- oder Postkonto in der Schweiz.
@@ -578,12 +575,12 @@ ausrichten, wenn diese Ansprüche mit grosser Wahrscheinlichkeit zu erwarten
 sind. Im Falle einer bundesrechtlichen Vorleistungspflicht bei Invalidität oder
 Tod erbringt die Pensionskasse lediglich die bundesrechtlichen Mindestleistungen. Die Vorleistungen werden dann mit den tatsächlichen Rentenansprüchen
 verrechnet.
+1
 
 § 24
 
 Auskunfts- und Meldepflicht
 
-1
 Die Mitglieder bzw. deren Hinterlassenen haben der Geschäftsstelle und dem
 Vertrauensarzt wahrheitsgetreu Auskunft über die für die Versicherung massgebenden Verhältnisse zu erteilen und die zur Begründung von Leistungsansprüchen erforderlichen Unterlagen einzureichen. Unverzüglich und unaufgefordert an die Geschäftsstelle zu melden sind zudem insbesondere:
 a) die anrechenbaren Einkünfte, inklusive Änderungen, gemäss § 21 Abs. 2,
@@ -597,12 +594,14 @@ d) der Tod eines Rentenbezügers.
 Die Arbeitgeber haben der Geschäftsstelle alle Arbeitnehmer und die Daten,
 inklusive Änderungen, zu melden, die zur Führung der Sparguthaben sowie zur
 Berechnung von Leistungen und Beiträgen erforderlich sind.
+1
 
-SRSZ 1.2.2011
+SRSZ 1.2.2014
 
 11
 
 145.210
+3
 Die Geschäftsstelle teilt jedem aktiven Versicherten jährlich seine versicherten
 Leistungen und das vorhandene Sparguthaben mit.
 4
@@ -611,26 +610,23 @@ Rentenberechtigungsnachweis und einen amtlichen Ausweis über die Zivilstandsver
 Anspruchsberechtigten ihrer Auskunftspflicht nicht nachkommen. Entstehen
 infolge unvollständiger oder falscher Angaben zusätzliche Umtriebe, so können
 die Kosten den Fehlbaren auferlegt werden.
-3
-
 § 25
 
 Sicherung der Leistungen und Verjährung
 
-1
 Betreffend Abtretung oder Verpfändung von Ansprüchen auf Pensionskassenleistungen vor Fälligkeit gelten die bundesrechtlichen Bestimmungen.
 2
 Ansprüche auf periodische Leistungen und Beiträge verjähren grundsätzlich
 nach fünf, Ansprüche auf einmalige Leistungen und Beiträge nach zehn Jahren.
 Die Leistungsansprüche verjähren nicht, sofern die Versicherten im Zeitpunkt
 des Versicherungsfalles die Pensionskasse nicht verlassen haben.
+1
 
 III. Finanzierung
 § 26
 
 Beitragspflicht
 
-1
 Die aktiven Versicherten und die Arbeitgeber leisten der Pensionskasse:
 a) Beiträge zur Deckung der Risikoleistungen bei Invalidität und Tod, frühestens ab 1. Januar nach Vollendung des 17. Altersjahres,
 b) Sparbeiträge zur Finanzierung der Altersleistungen, frühestens ab 1. Januar
@@ -649,6 +645,7 @@ Eidg. IV-Rente.
 Die Beiträge werden den aktiven Versicherten durch den Arbeitgeber vom
 Verdienst abgezogen und mit den Beiträgen des Arbeitgebers der Pensionskasse
 überwiesen. Die Beiträge sind jeweils am 1. Tag des Monates fällig. Der Verwaltungsrat regelt die Zahlungsmodalitäten.
+1
 
 12
 
@@ -657,8 +654,9 @@ Verdienst abgezogen und mit den Beiträgen des Arbeitgebers der Pensionskasse
 
 Höhe der Beiträge
 
-1
 Die Beiträge der aktiven Versicherten in Prozenten des versicherten Jahresverdienstes betragen:
+
+1
 
 im
 BVG-Alter
@@ -695,32 +693,35 @@ Beiträge
 8.0 %
 9.0 %
 
-2
 Die Beiträge der Arbeitgeber zur Deckung der Risiken Invalidität und Tod sowie
 der Teuerungsanpassungen und weiterer Aufwendungen betragen 1.5 % des
 versicherten Jahresverdienstes. Als Sparbeiträge leisten die Arbeitgeber für alle
 aktiven Versicherten zwischen 23 und 65 Jahren gesamthaft 8.5 %, so dass die
 Beitragsbelastung total 10 % des versicherten Jahresverdienstes beträgt.
 
+2
+
 § 28
 
 Einzubringende Freizügigkeitsleistungen
 
-1
 Freizügigkeitsleistungen aus früheren Vorsorgeverhältnissen müssen im Rahmen der bundesrechtlichen Bestimmungen in die Pensionskasse eingebracht
 werden.
 
-Die eingebrachten Freizügigkeitsleistungen werden vollumfänglich dem persönlichen Sparguthaben des eintretenden aktiven Versicherten gutgeschrieben.
+1
+
 2
+Die eingebrachten Freizügigkeitsleistungen werden vollumfänglich dem persönlichen Sparguthaben des eintretenden aktiven Versicherten gutgeschrieben.
 
 § 29
 
 Freiwillige Einlagen
 
-1
 Aktive Versicherte, die das 63. Altersjahr noch nicht vollendet haben, können
 sich höchstens einmal pro Jahr mit einer freiwilligen Einlage bis auf das modellmässige Sparguthaben einkaufen, wenn die folgenden Bedingungen erfüllt
 sind:
+
+1
 
 a) allfällige in der Vergangenheit getätigte Vorbezüge für die Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge wurden vollständig zurückbezahlt,
 b) Wiedereinkäufe von allfällig in der Vergangenheit übertragenen Austrittsleistungen wegen Ehescheidung wurden ausgeschöpft,
@@ -728,11 +729,13 @@ c) noch nicht in die Pensionskasse eingebrachte Austrittsleistungen früherer
 Vorsorgeeinrichtungen und Vorsorgekapital von noch vorhandenen Freizügigkeits-Konti und -Policen werden voll angerechnet, wie wenn sie in die Pensionskasse eingebracht würden.
 Nach Ablauf eines Jahres seit Mitgliedschaftsbeginn ist die Höhe der freiwilligen
 Einlage pro Jahr einerseits auf den Betrag der jährlichen maximalen AHVAltersrente begrenzt und muss andrerseits mindestens einen Viertel der maximalen AHV-Altersrente erreichen.
-SRSZ 1.2.2011
+
+SRSZ 1.2.2014
 
 13
 
 145.210
+2
 Das modellmässige Sparguthaben ergibt sich, indem der im Januar oder allfällig späteren Eintrittsmonat des aktuellen Jahres gültige versicherte Jahresverdienst mit dem entsprechenden Tabellenwert des Anhanges multipliziert wird.
 Das so berechnete maximale Sparguthaben ist jeweils für das ganze aktuelle
 Kalenderjahr massgebend.
@@ -741,8 +744,6 @@ Die aktiven Versicherten müssen der Geschäftsstelle vor Bezahlung von freiwill
 sind.
 4
 Wurden Einlagen getätigt, dürfen die daraus resultierenden Leistungen innerhalb der nächsten drei Jahre nicht in Kapitalform aus der Vorsorge zurückgezogen werden.
-2
-
 § 30
 
 Garantieverpflichtung
@@ -773,7 +774,6 @@ zusammen.
 
 Verwaltungsrat
 
-1
 Der Verwaltungsrat ist das oberste Organ der Pensionskasse. Er besteht aus
 zwölf Mitgliedern und setzt sich zusammen aus:
 a) sechs Arbeitgebervertretern:
@@ -786,6 +786,8 @@ b) sechs Arbeitnehmervertretern:
 - zwei Vertretern der Lehrpersonen an der Volksschule,
 - einem Vertreter des Personals der Schwyzer Kantonalbank,
 - einem Versicherten der nach § 3 Abs. 2 angeschlossenen Arbeitgeber.
+
+1
 
 14
 
@@ -806,7 +808,6 @@ und Arbeitnehmer anwesend sind. Der Vorsitzende stimmt mit. Bei Stimmengleichhei
 
 Aufgaben des Verwaltungsrates
 
-1
 Der Verwaltungsrat verwaltet die Pensionskasse nach einem von ihm zu erlassenden Geschäftsreglement. Insbesondere ist er zuständig für:
 a) den Erlass und die Änderung von Reglementen,
 b) den Geschäftsbericht und die Abnahme der Jahresrechnung,
@@ -819,12 +820,12 @@ h) die Behandlung von Einsprachen gegen Beschlüsse der Pensionskassenorgane.
 2
 Alle übrigen Aufgaben und Befugnisse, die dem Verwaltungsrat nicht namentlich zugewiesen sind, kann er an besondere Ausschüsse, die Geschäftsstelle
 oder aussenstehende Drittpersonen delegieren.
+1
 
 § 34
 
 Geschäftsstelle
 
-1
 Die Geschäftsstelle wird der Schwyzer Kantonalbank übertragen. Die damit
 verbundenen Aufgaben gehen aus dem Geschäftsreglement hervor.
 2
@@ -833,19 +834,20 @@ mit beratender Stimme bei und orientieren ihn über die von ihnen erledigten
 Geschäfte.
 3
 Die Verwaltungskosten werden von der Pensionskasse getragen.
+1
 
 § 35
 
 Rechtspflege
 
-1
 Gegen Beschlüsse der Pensionskassenorgane kann jeder Betroffene beim Verwaltungsrat Einsprache erheben.
 2
 Nicht beigelegte Streitigkeiten zwischen der Pensionskasse, Arbeitgebern und
 Anspruchsberechtigten werden durch das Verwaltungsgericht des Kantons
 Schwyz entschieden.
+1
 
-SRSZ 1.2.2011
+SRSZ 1.2.2014
 
 15
 
@@ -855,7 +857,7 @@ V. Übergangsbestimmungen
 
 Altersrenten
 
-Der gemäss § 10 Abs. 4 resultierende Umwandlungssatz wird beim Altersrentenbeginn ab Inkrafttreten dieser Verordnung wie folgt erhöht:
+Der gemäss § 10 Abs. 4 resultierende Umwandlungssatz wird beim Altersrentenbeginn ab Inkrafttreten dieses Erlasses wie folgt erhöht:
 Im Kalenderjahr
 2005
 2006
@@ -881,12 +883,13 @@ Erhöhung in Prozentpunkten
 
 Unbesoldete Urlaube
 
-Beginnt ein unbesoldeter Urlaub von mindestens vier und maximal zwölf Monaten vor Inkrafttreten dieser Verordnung und endet erst danach, läuft die Risikoversicherung ohne Antrag weiter.
+Beginnt ein unbesoldeter Urlaub von mindestens vier und maximal zwölf Monaten vor Inkrafttreten dieses Erlasses und endet erst danach, läuft die Risikoversicherung ohne Antrag weiter.
 2
-Beiträge und allfällige Ansprüche auf Risikoleistungen richten sich ab Inkrafttreten dieser Verordnung nach neuem Recht.
+Beiträge und allfällige Ansprüche auf Risikoleistungen richten sich ab Inkrafttreten dieses Erlasses nach neuem Recht.
 3
-Der versicherte Jahresverdienst ab Inkrafttreten dieser Verordnung entspricht
-dem gemäss bisheriger Verordnung massgebenden anrechenbaren Jahresverdienst vor Beginn des Urlaubes.
+Der versicherte Jahresverdienst ab Inkrafttreten dieses Erlasses entspricht dem
+gemäss bisheriger Verordnung massgebenden anrechenbaren Jahresverdienst vor
+Beginn des Urlaubes.
 1
 
 § 38
@@ -896,10 +899,8 @@ Bisherige Einzelmitglieder und freiwillige Mitglieder
 Die Rechte und Pflichten der bisherigen Einzelmitglieder und freiwilligen
 Mitglieder richten sich sinngemäss nach neuem Recht, insbesondere nach § 5.
 2
-Der unter bisherigem Recht eingefrorene versicherte Verdienst wird per Inkrafttreten dieser Verordnung um den seinerzeit beim Einfrieren des versicherten
-Verdienstes individuell massgebend gewesenen Koordinationsbetrag bzw. Koordinationsabzug erhöht. Der so erhöhte bisherige versicherte Verdienst gilt als
-neuer eingefrorener versicherter Jahresverdienst nach den Bestimmungen dieser
-Verordnung.
+Der unter bisherigem Recht eingefrorene versicherte Verdienst wird per Inkrafttreten dieses Erlasses um den seinerzeit beim Einfrieren des versicherten Verdienstes individuell massgebend gewesenen Koordinationsbetrag bzw. Koordinationsabzug erhöht. Der so erhöhte bisherige versicherte Verdienst gilt als neuer
+eingefrorener versicherter Jahresverdienst nach den Bestimmungen dieses Erlasses.
 1
 
 § 39
@@ -920,14 +921,12 @@ ihnen an Stelle der ganzen bzw. halben Altersrente das ganze bzw. halbe Sparguth
 
 Bisherige Renten
 
-1
-Renten, die vor Inkrafttreten dieser Verordnung zu laufen begonnen haben,
-werden weiterhin in der bisherigen Höhe ausgerichtet. Für die Anwartschaften
-der Rentenbezüger, die eine Rente nach bisherigem Recht beziehen, gelten ab
-Inkrafttreten ebenfalls die Bestimmungen der neuen Verordnung. Vorbehalten
+Renten, die vor Inkrafttreten dieses Erlasses zu laufen begonnen haben, werden weiterhin in der bisherigen Höhe ausgerichtet. Für die Anwartschaften der
+Rentenbezüger, die eine Rente nach bisherigem Recht beziehen, gelten ab
+Inkrafttreten ebenfalls die Bestimmungen des neuen Erlasses. Vorbehalten
 bleiben die nachfolgenden Absätze.
 2
-Die bei Inkrafttreten dieser Verordnung nach bisherigem Recht laufenden AHVErsatzrenten werden noch während längstens fünf Jahren, ohne Anpassung an
+Die bei Inkrafttreten dieses Erlasses nach bisherigem Recht laufenden AHVErsatzrenten werden noch während längstens fünf Jahren, ohne Anpassung an
 die Teuerung, weitergewährt. Der Anspruch auf eine AHV-Ersatzrente erlischt
 bereits vorher im Todesfall oder ab Anspruchsbeginn auf eine Rente der AHV
 bzw. Eidg. IV. Die bezogenen AHV-Ersatzrenten werden ab diesem Zeitpunkt
@@ -935,17 +934,17 @@ durch eine lebenslängliche Kürzung der bisher laufenden Altersrente kompensier
 bezogenen AHV-Ersatzrenten. Dadurch werden auch die mitversicherten Alterskinderrenten und die Hinterlassenenrenten entsprechend gekürzt.
 3
 Für die bisherigen temporären Invaliden- und Ehegattenrenten, die noch vor
-Inkrafttreten dieser Verordnung zu laufen begonnen haben, wird das Sparguthaben des invaliden bzw. verstorbenen Kassenmitgliedes weiterhin mit Zins und
-den bisher gültigen Spargutschriftensätzen weitergeführt. Konsequenterweise
-basieren die entsprechenden Spargutschriften auf den vor Inkrafttreten dieser
-Verordnung massgebenden koordinierten versicherten Verdiensten. Bei der Ablösung dieser temporär laufenden Invaliden- und Ehegattenrenten wird auch nach
-Inkrafttreten dieser Verordnung weiterhin der bisherige Umwandlungssatz von
-7.2 % angewendet.
+Inkrafttreten dieses Erlasses zu laufen begonnen haben, wird das Sparguthaben
+des invaliden bzw. verstorbenen Kassenmitgliedes weiterhin mit Zins und den
+bisher gültigen Spargutschriftensätzen weitergeführt. Konsequenterweise basieren die entsprechenden Spargutschriften auf den vor Inkrafttreten dieses Erlasses massgebenden koordinierten versicherten Verdiensten. Bei der Ablösung
+dieser temporär laufenden Invaliden- und Ehegattenrenten wird auch nach Inkrafttreten dieses Erlasses weiterhin der bisherige Umwandlungssatz von 7.2 %
+angewendet.
 4
 Beim Tod eines Invalidenrentners, dessen Anspruch auf eine lebenslängliche
-Invalidenrente bereits unter der Verordnung vom 24. Oktober 19794 oder unter
+Invalidenrente bereits unter der Verordnung vom 24. Oktober 1979 3 oder unter
 vorher gültigen Verordnungen entstanden ist, entsteht kein Anspruch auf ein
 Todesfallkapital nach § 17.
+1
 
 § 41
 
@@ -962,22 +961,24 @@ VI. Schlussbestimmungen
 
 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die Versicherungskasse des Kantons Schwyz vom 11. Mai 19945 aufgehoben.
+Mit dem Inkrafttreten dieses Erlasses wird die Verordnung über die Versicherungskasse des Kantons Schwyz vom 11. Mai 1994 4 aufgehoben.
 § 43
 
 Änderung bisherigen Rechts
 
 Die nachstehenden Erlasse werden wie folgt geändert:
-SRSZ 1.2.2011
+
+SRSZ 1.2.2014
 
 17
 
 145.210
-a) Personal- und Besoldungsverordnung vom 26. Juni 1991:6
+a) Personal- und Besoldungsverordnung vom 26. Juni 1991: 5
 
 § 21d Abs. 1
-1
 Die Mitarbeiter können sich nach Vollendung des 59. Altersjahres unter Einhaltung der Kündigungsfrist vorzeitig pensionieren lassen.
+
+1
 
 § 21e Abs. 1 und 2
 Mitarbeiter, die sich vorzeitig pensionieren lassen oder die vorzeitig in den
@@ -994,15 +995,14 @@ ganze Rente der Eidg. Invalidenversicherung, entfällt der Anspruch auf eine
 Überbrückungsrente.
 1
 
-b) Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule vom 27. Juni 2002:7
+b) Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule vom 27. Juni 2002: 6
 
 § 16 Abs. 1
-1
 Die Lehrpersonen können sich nach Vollendung des 59. Altersjahres unter
 Einhaltung der Kündigungsfrist jeweils auf Ende eines Semesters vorzeitig pensionieren lassen.
+1
 
 § 17 Abs. 1 und 2
-1
 Lehrpersonen, die sich vorzeitig pensionieren lassen oder die vorzeitig in den
 Ruhestand versetzt werden, haben frühestens ab Vollendung des 63. Altersjahres Anspruch auf eine monatliche Überbrückungsrente, wenn sie nach Massgabe
 der Verordnung über die Pensionskasse des Kantons Schwyz eine ganze Altersrente erhalten. Der Anspruch erlischt mit Erreichen des ordentlichen AHVRentenalters.
@@ -1015,21 +1015,24 @@ der Eidg. Invalidenversicherung, entspricht die Höhe der Überbrückungsrente
 drei Vierteln, der Hälfte bzw. einem Viertel davon. Besteht ein Anspruch auf eine
 ganze Rente der Eidg. Invalidenversicherung, entfällt der Anspruch auf eine
 Überbrückungsrente.
+1
 
 18
 
 145.210
 § 44
 
-Inkraftsetzung
+7
 
-1
-Diese Verordnung untersteht dem fakultativen Referendum gemäss § 31 Abs. 1
-der Kantonsverfassung.
+Referendum, Publikation, Inkrafttreten
+
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 2
-Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.8
+Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
+des Inkrafttretens. 8
+1
 
 Anhang
 Entwicklung des modellmässigen Sparguthabens in Prozenten des versicherten
@@ -1146,23 +1149,30 @@ Prozentsatz
 
 1
 
-GS 20-551 mit Änderung vom 18. November 2009 (Justizverordnung, GS 22-82o).
-SRSZ 100.000.
-3
-Abs. 1 Bst. f in der Fassung vom 18. November 2009.
-4
-GS 17-163.
-5
-GS 18-415.
-6
-SRSZ 145.110.
-7
-SRSZ 612.110.
-8
-1. Januar 2005 (Abl 2004 1418). Änderung vom 18. November 2009 ist am 1. Januar 2011
-(Abl 2010 1508) in Kraft getreten.
+Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
+20-551 mit Änderung vom 18. November 2009 (Justizverordnung, GS 22-82o) und vom 17.
+Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 2
-
-SRSZ 1.2.2011
+Abs. 1 Bst. f in der Fassung vom 18. November 2009.
+3
+GS 17-163.
+4
+GS 18-415.
+5
+SRSZ 145.110.
+6
+SRSZ 612.110.
+7
+Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
+SRSZ 1.2.2014
 
 19
+
+145.210
+8
+
+1. Januar 2005 (Abl 2004 1418). Änderungen vom 18. November 2009 am 1. Januar 2011
+(Abl 2010 1508) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft
+getreten.
+
+20
