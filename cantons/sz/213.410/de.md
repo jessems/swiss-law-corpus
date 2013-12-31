@@ -1,15 +1,15 @@
 ---
 jurisdiction: "SZ"
 number: "213.410"
-title: "Verordnung über die Bereinigung der dinglichen Rechte, die Anlage und Führung des eidgenössischen Grundbuches"
+title: "Gesetz über die Bereinigung der dinglichen Rechte, die Anlage und Führung des eidgenössischen Grundbuches"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/85640/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85645/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17411"
 format: "pdf-layout"
 ---
 
-# Verordnung über die Bereinigung der dinglichen Rechte, die Anlage und Führung des eidgenössischen Grundbuches[^1]
+# Gesetz über die Bereinigung der dinglichen Rechte, die Anlage und Führung des eidgenössischen Grundbuches[^1]
 
 (Vom 26. Februar 1958)[^2]
 
@@ -37,7 +37,7 @@ Das Bereinigungsverfahren bezweckt die Feststellung der Rechtsverhältnisse an d
 
 <sup>1</sup> Die Durchführung der Bereinigung und die Anlage des Grundbuches obliegen dem Grundbuchverwalter oder den vom Regierungsrat gewählten kantonalen Bereinigungsbeamten, die als Notare wahlfähig sein müssen.
 
-<sup>2</sup> Die kantonalen Bereinigungsbeamten erfüllen die nach Massgabe dieser Verordnung dem Grundbuchverwalter obliegenden Aufgaben. Sie sind berechtigt, im Rahmen des Bereinigungsverfahrens Rechtsgeschäfte öffentlich zu beurkunden.
+<sup>2</sup> Die kantonalen Bereinigungsbeamten erfüllen die nach Massgabe dieses Gesetzes dem Grundbuchverwalter obliegenden Aufgaben. Sie sind berechtigt, im Rahmen des Bereinigungsverfahrens Rechtsgeschäfte öffentlich zu beurkunden.
 
 <sup>3</sup> Der Regierungsrat ordnet im Einvernehmen mit dem zuständigen Grundbuchverwalter den Einsatz der kantonalen Bereinigungsbeamten.
 
@@ -54,7 +54,7 @@ Das Bereinigungsverfahren bezweckt die Feststellung der Rechtsverhältnisse an d
 Der Grundbuchinspektor hat:
 
 - a) das Bereinigungsverfahren und die Anlage des Grundbuches zu überwachen und den Grundbuchverwalter in grundbuchrechtlichen Fragen zu beraten;
-- b) die vom Kantonsgericht gemäss dieser Verordnung zu erlassenden Weisungen zu entwerfen und zu beantragen;
+- b) die vom Kantonsgericht gemäss diesem Gesetz zu erlassenden Weisungen zu entwerfen und zu beantragen;
 - c) das Grundbuch und die Hilfsregister vor der Inkraftsetzung zu überprüfen;
 - d) dem Kantonsgericht alljährlich über den Stand des Verfahrens in den einzelnen Grundbuchkreisen zu berichten.
 
@@ -130,7 +130,7 @@ Der Grundbuchverwalter unterzieht die bisherigen Buchungen einer Vorprüfung. Da
 
 ###### § 14 2. Nichteintragungsfähige Rechte des früheren Rechts
 
-<sup>1</sup> Soweit diese Verordnung für nicht eintragungsfähige altrechtliche Verhältnisse nicht eine zwangsweise Löschung, Ablösung oder Umwandlung in eine eintragungsfähige Form vorschreibt, hat der Grundbuchverwalter eine freiwillige Löschung, Ablösung oder Umwandlung unter den Beteiligten anzustreben.
+<sup>1</sup> Soweit dieses Gesetz für nicht eintragungsfähige altrechtliche Verhältnisse nicht eine zwangsweise Löschung, Ablösung oder Umwandlung in eine eintragungsfähige Form vorschreibt, hat der Grundbuchverwalter eine freiwillige Löschung, Ablösung oder Umwandlung unter den Beteiligten anzustreben.
 
 <sup>2</sup> Kommt eine Vereinbarung zwischen den Beteiligten nicht zustande, so ist das nicht eintragungsfähige Recht im Grundbuch anzumerken.
 
@@ -170,7 +170,7 @@ Grundbuchliche Verfügungen, welche im Zusammenhang mit der Bereinigung getroffe
 
 ###### § 20[^7] 7. Rechtsmittel – a) Beschwerde
 
-<sup>1</sup> Alle Verfügungen des Grundbuchverwalters können von den Beteiligten innert 30 Tagen seit der schriftlichen Mitteilung der Verfügung durch Beschwerde beim Kantonsgericht angefochten werden, soweit diese Verordnung nicht die gerichtliche Klage vorschreibt.
+<sup>1</sup> Alle Verfügungen des Grundbuchverwalters können von den Beteiligten innert 30 Tagen seit der schriftlichen Mitteilung der Verfügung durch Beschwerde beim Kantonsgericht angefochten werden, soweit dieses Gesetz nicht die gerichtliche Klage vorschreibt.
 
 <sup>2</sup> Diese Vorschrift findet auch Anwendung, wenn Streit darüber besteht, ob ein dingliches Recht als Dienstbarkeit oder als Grundlast oder als selbständiges, dauerndes Recht zu behandeln ist.
 
@@ -313,9 +313,7 @@ Gehören die primär und subsidiär haftenden Grundstücke dem gleichen Eigentü
 
 <sup>3</sup> Die Überlangungen sind in jedem Falle zu löschen.
 
-###### § 44 3. Aufhebung von Pfandrechten mit verschiedenem
-
-Pfandhaftumfang
+###### § 44 3. Aufhebung von Pfandrechten mit verschiedenem Pfandhaftumfang
 
 <sup>1</sup> Gesamtpfandrechte mit unterschiedlichem Pfandhaftumfang sind nach Möglichkeit auf alle mitverpfändeten Grundstücke auszudehnen oder es ist die Pfandsumme aufzuteilen und bei landwirtschaftlichen Grundstücken nach Massgabe des Schätzungswertes, bei andern Grundstücken nach Massgabe des Steuerwertes auf die einzelnen Grundstücke zu verlegen, unter tunlicher Wahrung des Ranges.
 
@@ -457,11 +455,15 @@ Anmerkungsfähig sind öffentlichrechtliche Sondernutzungsrechte und dgl. an öf
 
 Der Regierungsrat setzt die Gebühren fest, welche der Grundbuchverwalter für die Bereinigung und Anlage des Grundbuches erheben darf.
 
-###### § 72 4. Vollzug
+###### § 72[^18] 4. Referendum, Publikation, Inkrafttreten
 
-Der Regierungsrat ist mit dem Vollzug beauftragt.[^18]
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-[^1]: GS 14-82 mit Änderungen vom 13. April 1967 (GS 15-386), vom 4. Dezember 1970 (GS 15-822), vom 13. Januar 1972 (GS 16-112), vom 14. September 1978 (EG zum ZGB, GS 17-96), vom 18. November 2009 (Justizverordnung, GS 22-82s) und vom 23. November 2011 (Umsetzung Teilrevision ZGB, GS 23-18c).
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^19]
+
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 14-82 mit Änderungen vom 13. April 1967 (GS 15-386), vom 4. Dezember 1970 (GS 15-822), vom 13. Januar 1972 (GS 16-112), vom 14. September 1978 (EG zum ZGB, GS 17-96), vom 18. November 2009 (Justizverordnung, GS 22-82s), vom 23. November 2011 (Umsetzung Teilrevision ZGB, GS 23-18c) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: Vom Bundesrat genehmigt am 11. Juli 1958.
 [^3]: Ingress in der Fassung vom 23. November 2011.
 [^4]: Fassung vom 4. Dezember 1970.
@@ -478,4 +480,5 @@ Der Regierungsrat ist mit dem Vollzug beauftragt.[^18]
 [^15]: Aufgehoben am 14. September 1978.
 [^16]: Abs. 1 in der Fassung vom 23. November 2011.
 [^17]: Aufgehoben am 14. September 1978.
-[^18]: Änderungen vom 18. November 2009 sind am 1. Januar 2011 (Abl 2010 1508) und vom 23. November 2011 (Abl 2012 238) in Kraft getreten.
+[^18]: Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
+[^19]: Änderungen vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), vom 23. November 2011 (Abl 2012 238) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
