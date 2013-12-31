@@ -5,19 +5,17 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/748"
 title: "Ordonnance du 20 octobre 2010 sur la protection en cas d'urgence au voisinage des installations nucléaires (Ordonnance sur la protection d'urgence, OPU)"
 short: "OPU"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/748/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-748-20130101-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/748/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-748-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
+732.33
 Ordonnance
 sur la protection en cas d’urgence au voisinage
 des installations nucléaires
-
-732.33
-
 (Ordonnance sur la protection d’urgence, OPU)
-du 20 octobre 2010 (Etat le 1er janvier 2013)
+du 20 octobre 2010 (Etat le 1er janvier 2014)
 
 Le Conseil fédéral suisse,
 vu les art. 5, al. 4, et 101, al. 1, de la loi du 21 mars 2003 sur l’énergie nucléaire
@@ -122,6 +120,14 @@ conformément aux art. 3 et 4. Les parties de communes concernées restent attri
 nés, elle procède aux adaptations nécessaires du fait des fusions de communes et des
 changements de nom.
 
+3
+
+2
+
+RS 510.620
+
+O sur la protection d’urgence
+
 Section 3
 
 Tâches des exploitants d’installations nucléaires
@@ -130,19 +136,11 @@ Art. 6
 
 Conception et préparation
 
+732.33
+
 1 Les tâches des exploitants d’installations nucléaires dans le cadre de la conception
 
 et de la préparation des mesures d’urgence ressortent des dispositions correspondantes de la législation sur l’énergie nucléaire et sur la radioprotection.
-3
-
-2
-
-RS 510.620
-
-Ordonnance sur la protection d’urgence
-
-732.33
-
 2 Les exploitants d’installations nucléaires acquièrent et installent les systèmes de
 
 communication d’urgence appropriés pour communiquer avec:
@@ -198,13 +196,20 @@ Conception et préparation
 
 L’IFSN assume les tâches suivantes lors de la conception et la préparation des
 mesures d’urgence:
+a.
 
 4
 
-a.
-
 elle gère son propre service de piquet et met en place sa propre organisation
 interne d’urgence;
+
+RS 520.12
+
+3
+
+732.33
+
+Energie nucléaire
 
 b.
 
@@ -221,14 +226,6 @@ d.
 elle supervise les mesures à prendre par les exploitants d’installations
 nucléaires au sens de l’art. 6 et contrôle en particulier, à l’aide d’exercices
 d’urgence, la capacité d’intervention de leur organisation d’urgence;
-
-RS 520.12
-
-3
-
-732.33
-
-Energie nucléaire
 
 e.
 
@@ -288,24 +285,22 @@ ainsi que sur mandat de l’IFSN des données météorologiques et modèles de p
 2 Sur mandat de la CENAL, MétéoSuisse procède à des calculs de dispersion pour la
 
 zone 3.
+5
+
+4
+
+RS 520.17
+
+O sur la protection d’urgence
+
+732.33
+
 3 En cas d’événement, MétéoSuisse peut être soutenu, pour la fourniture de ses
 
 prestations, par les éléments d’intervention de l’armée prévus aux art. 67 ss de la loi
 fédérale du 3 février 1995 sur l’armée et l’administration militaire6.
 
-5
-6
-
-4
-
-RS 520.17
-RS 510.10
-
-Ordonnance sur la protection d’urgence
-
 Art. 11
-
-732.33
 
 OFPP
 
@@ -358,6 +353,7 @@ Lors de la conception et de la préparation des mesures d’urgence, les cantons
 des communes en zone 1 et 2 appliquent dans leur domaine les directives édictées
 par l’OFPP. Ils assument en particulier les tâches suivantes:
 
+6
 7
 8
 9
@@ -370,6 +366,17 @@ sur le comportement à adopter en cas d’événement;
 b.
 
 ils établissent un plan de gestion du trafic en cas d’événement;
+
+RS 510.10
+RS 520.17
+RS 520.18
+RS 520.12
+
+5
+
+732.33
+
+Energie nucléaire
 
 c.
 
@@ -390,16 +397,7 @@ f.
 ils instruisent périodiquement leurs organes de conduite, en collaboration
 avec l’OFPP et l’IFSN;
 
-RS 520.17
-RS 520.18
-RS 520.12
-
-5
-
-732.33
 g.
-
-Energie nucléaire
 
 ils coordonnent et supervisent les mesures prises par les régions et les communes.
 
@@ -455,10 +453,16 @@ Art. 16
 
 a.
 
+6
+
 planifient les mesures utiles afin qu’elles puissent être prises à temps lors du
 déclenchement de l’alerte ou de l’alarme;
 
+O sur la protection d’urgence
+
 b.
+
+732.33
 
 sont responsables de la formation et de la réalisation d’exercices dans leur
 domaine et participent aux exercices d’urgence généraux;
@@ -474,10 +478,6 @@ soient disponibles.
 
 2 Ils organisent eux-mêmes les tâches dans leur domaine d’activité.
 
-6
-
-Ordonnance sur la protection d’urgence
-
 Section 9
 
 Imputation des coûts
@@ -485,8 +485,6 @@ Imputation des coûts
 Art. 17
 
 Emoluments et dédommagements
-
-732.33
 
 1 Pour
 
@@ -552,7 +550,7 @@ Dépôt intermédiaire SCSI, Würenlingen
 
 8
 
-Ordonnance sur la protection d’urgence
+O sur la protection d’urgence
 
 732.33
 Annexe 2
@@ -584,58 +582,56 @@ Energie nucléaire
 Annexe 312
 (art. 3, al. 2)
 
-Communes situées dans les zones 1 et 2, avec
-leurs secteurs de danger
+Communes situées dans les zones 1 et 2,
+avec leurs secteurs de danger
 Désignation des centrales nucléaires:
-
-Aarau
-Aarberg
-Aarburg
+B/L – Beznau/Leibstadt
+G – Gösgen
+M – Mühleberg
 
 Aarau
 Seeland
 Zofingen /
 Zofingue
+Aegerten
 Biel/Bienne
+Alterswil
 Sense
+Altishofen
 Willisau
+Ammerswil
 Lenzburg
+Anwil
 Sissach
+Arboldswil
 Waldenburg
+Attelwil
 Zofingen /
 Zofingue
+Auenstein
 Brugg
+Auenstein
 Brugg
+Avenches
 La Broye-Vully
+Bachs
 Dielsdorf
+Bad Zurzach
 Zurzach
 Baden
-Zurzach
-Seeland
-See / du Lac
-Seeland
-See / du Lac
-La Sarine
-
-Aegerten
-Alterswil
-Altishofen
-Ammerswil
-Anwil
-Arboldswil
-Attelwil
-Auenstein
-Auenstein
-Avenches
-Bachs
-Bad Zurzach
 Baden
 Baldingen
+Zurzach
 Bangerten
+Seeland
 Barberêche
+See / du Lac
 Bargen (BE)
+Seeland
 Bas-Vully
-Belfaux
+See / du Lac
+Belfaux (seul Cutterwil) La Sarine
+
 12
 
 10
@@ -653,16 +649,17 @@ LU
 AG
 BL
 BL
-
-G
-M
-M
-G
-G
-G
-G
-
 AG
+
+G
+M
+M
+G
+G
+G
+G
+G
+
 AG
 AG
 VD
@@ -676,7 +673,6 @@ BE
 FR
 FR
 
-G
 B/L
 G
 M
@@ -692,16 +688,17 @@ M
 
 Zone 1
 
-District
 CN
+
+Aarau
+Aarberg
+Aarburg
+
+District
+Canton
 
 Commune
 
-Canton
-
-B/L – Beznau/Leibstadt
-G – Gösgen
-M – Mühleberg
 Zone 2
 Secteurs de danger
 1
@@ -789,28 +786,35 @@ X
 
 X
 
-Nouvelle teneur selon le ch. I de l’O de l’IFSN du 10 déc. 2012, en vigueur depuis le
-1er janv. 2013 (RO 2012 7069).
+Nouvelle teneur selon le ch. I de l’O de l’IFSN du 6 déc. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 4653).
 
 X
 
 732.33
 
-Ordonnance sur la protection d’urgence
-
-Böttstein
-Bözen
-Bözen
-Bremgarten bei Bern
-Brittnau
-Brugg
-Brügg
-Brunegg
-Brunegg
-Brüttelen
-Bubendorf
-
-13
+Bellmund
+Belp
+Bennwil
+Bern/Berne
+Biberstein
+Biel/Bienne
+Biezwil
+Birmenstorf (AG)
+Birr
+Birr
+Birrhard
+Birrwil
+Böbikon
+Böckten
+Bolligen
+Boningen
+Boniswil
+Boppelsen
+Bösingen
+Bözberg
+Bözberg
+Bottenwil
 
 Biel/Bienne
 Bern-Mittelland
@@ -847,6 +851,24 @@ Lenzburg
 Lenzburg
 Seeland
 Liestal
+Aarau
+Sissach
+Seeland
+
+Böttstein
+Bözen
+Bözen
+Bremgarten bei Bern
+Brittnau
+Brugg
+Brügg
+Brunegg
+Brunegg
+Brüttelen
+Bubendorf
+Buchs (AG)
+Buckten
+Büetigen
 
 BE
 BE
@@ -869,89 +891,73 @@ ZH
 FR
 AG
 AG
-
-M
-M
-G
-M
-G
-M
-M
-B/L
-B/L
-G
-B/L
-G
-B/L
-G
-M
-G
-G
-B/L
-M
-B/L
-G
-
 AG
+
+M
+M
+G
+M
+G
+M
+M
+B/L
+B/L
+G
+B/L
+G
+B/L
+G
+M
+G
+G
+B/L
+M
+B/L
+G
+G
+
 AG
 AG
 AG
 BE
+AG
 
-G
 B/L X
 B/L
 G
 M
+G
 
-AG
 AG
 BE
 AG
 AG
 BE
 BL
+AG
+BL
+BE
 
-G
 B/L
 M
 B/L
 G
 M
 G
+G
+G
+M
 
 Zone 1
 
+District
 CN
 
-(seul Cutterwil)
-Bellmund
-Belp
-Bennwil
-Bern/Berne
-Biberstein
-Biel/Bienne
-Biezwil
-Birmenstorf (AG)
-Birr
-Birr
-Birrhard
-Birrwil
-Böbikon
-Böckten
-Bolligen
-Boningen
-Boniswil
-Boppelsen
-Bösingen
-Bözberg13
-Bözberg13
-Bottenwil
+Commune
 
-District
 Canton
 
-Commune
+O sur la protection d’urgence
 
 Zone 2
 Secteurs de danger
@@ -1043,10 +1049,6 @@ X
 X
 
 X
-X
-
-X
-X
 
 X
 X
@@ -1060,16 +1062,13 @@ X
 X
 
 X
-X
-
-X
-X
 
 X
 
 X
 
 X
+
 X
 
 X
@@ -1078,9 +1077,30 @@ X
 X
 
 X
+
+X
 X
 
-Fusion des communes: Gallenkirch, Linn, Oberbözberg, Unterbözberg
+X
+
+X
+X
+
+X
+X
+
+X
+
+X
+X
+
+X
+
+X
+
+X
+X
+X
 
 11
 
@@ -1089,9 +1109,6 @@ Fusion des communes: Gallenkirch, Linn, Oberbözberg, Unterbözberg
 District
 CN
 
-Buchs (AG)
-Buckten
-Büetigen
 Bühl
 Büron
 Buus
@@ -1126,10 +1143,8 @@ Egliswil
 Ehrendingen
 Eiken
 Eiken
+Elfingen
 
-Aarau
-Sissach
-Seeland
 Seeland
 Sursee
 Sissach
@@ -1144,9 +1159,6 @@ La Broye-Vully
 Willisau
 Olten
 
-AG
-BL
-BE
 BE
 LU
 BL
@@ -1161,9 +1173,6 @@ VD
 LU
 SO
 
-G
-G
-M
 M
 G
 G
@@ -1198,6 +1207,7 @@ Lenzburg
 Baden
 Laufenburg
 Laufenburg
+Brugg
 
 BE
 AG
@@ -1215,6 +1225,7 @@ AG
 AG
 AG
 SO
+AG
 AG
 AG
 AG
@@ -1241,6 +1252,7 @@ G
 B/L
 B/L
 G
+B/L
 
 12
 
@@ -1260,25 +1272,14 @@ Secteurs de danger
 
 X
 
-X
-
 3
 
-4
-
-X
-
-X
+5
 
 6
 
 X
-X
-X
 
-X
-X
-X
 X
 
 X
@@ -1294,7 +1295,7 @@ X
 
 X
 
-5
+4
 
 X
 X
@@ -1358,7 +1359,6 @@ X
 X
 X
 X
-X
 
 X
 X
@@ -1373,6 +1373,12 @@ X
 X
 
 X
+
+X
+
+X
+X
+
 X
 
 732.33
@@ -1381,8 +1387,7 @@ District
 CN
 
 Elfingen
-Elfingen
-Endingen
+Endingen13
 Ennetbaden
 Eppenberg-Wöschnau
 Epsach
@@ -1421,7 +1426,6 @@ Gelterkinden
 Gempenach
 
 Brugg
-Brugg
 Zurzach
 Baden
 Olten
@@ -1433,14 +1437,12 @@ Aarau
 AG
 AG
 AG
-AG
 SO
 BE
 BL
 BE
 AG
 
-B/L
 G
 B/L
 B/L
@@ -1534,13 +1536,15 @@ B/L
 G
 M
 
+13
+
 Zone 1
 
 Commune
 
 Canton
 
-Ordonnance sur la protection d’urgence
+O sur la protection d’urgence
 
 Zone 2
 Secteurs de danger
@@ -1554,27 +1558,24 @@ X
 
 3
 
+X
+X
+X
+
+X
+X
+X
+
 4
-
-X
-
-X
 
 5
 
 6
 
 X
-X
-X
-X
 
 X
 X
-X
-X
-X
-
 X
 
 X
@@ -1671,6 +1672,8 @@ X
 X
 
 X
+
+Fusion avec Unterendingen
 
 13
 
@@ -1998,15 +2001,15 @@ Ins
 Ipsach
 Itingen
 Ittigen
-Jegenstorf
+Jegenstorf15
 (seule l’anc. comm. de
-Ballmoos)
+Ballmoos et Scheunen)
 Jens
 Jeuss
 Kaiserstuhl
 Kaisten
 Kaisten
-Kallnach15
+Kallnach
 Känerkinden
 Kappel (SO)
 Kappelen
@@ -2126,18 +2129,18 @@ FR
 AG
 LU
 AG
-
-G
-M
-M
-B/L X
-G
-B/L X
-
 AG
+
+G
+M
+M
+B/L X
+G
+B/L X
+G
+
 BE
 
-G
 M
 
 Kirchlindach
@@ -2155,7 +2158,7 @@ Commune
 
 Canton
 
-Ordonnance sur la protection d’urgence
+O sur la protection d’urgence
 
 Zone 2
 Secteurs de danger
@@ -2203,44 +2206,6 @@ X
 
 X
 
-X
-X
-X
-X
-
-X
-X
-
-X
-X
-
-X
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-X
-
-X
-
-X
-
-X
-X
-
 6
 
 X
@@ -2261,7 +2226,47 @@ X
 X
 X
 
-Fusion avec Niederried bei Kallnach
+X
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+X
+X
+X
+
+X
+X
+
+X
+X
+
+Fusion des communes de Jegenstorf, Münchringen et Scheunen
 
 15
 
@@ -2570,6 +2575,16 @@ District
 CN
 
 Messen
+Mettauertal
+(seule l’anc. comm. de
+Wil)
+Mettauertal
+(sans l’anc. comm. de
+Wil)
+Meyriez
+Misery-Courtion
+Mönthal
+Moosleerau
 
 Bucheggberg
 
@@ -2578,41 +2593,30 @@ SO
 M
 
 Laufenburg
+Laufenburg
 
 AG
 
 B/L X
 
-Laufenburg
-See / du Lac
-See / du Lac
-Brugg
-Zofingen /
-Zofingue
-Bern-Mittelland
-Biel/Bienne
-Lenzburg
-Lenzburg
-Aarau
-
 AG
 FR
 FR
+AG
 AG
 
 B/L
 M
 M
 B/L
-
-AG
-BE
-BE
-AG
-AG
-AG
-
 G
+
+BE
+BE
+AG
+AG
+AG
+
 M
 M
 B/L
@@ -2640,6 +2644,10 @@ See / du Lac
 Willisau
 Dielsdorf
 Gäu
+Bern-Mittelland
+Baden
+Biel/Bienne
+Gäu
 
 BE
 AG
@@ -2649,6 +2657,7 @@ AG
 AG
 FR
 BE
+AG
 
 M
 B/L
@@ -2658,31 +2667,39 @@ B/L
 G
 M
 M
+G
 
-AG
+X
+
 BE
 FR
 LU
 ZH
 SO
+BE
+AG
+BE
+SO
 
-G
 M
 M
 G
 B/L
 G
+M
+B/L
+M
+G
 
-Mettauertal
-(seule l’anc. comm. de
-Wil)
-Mettauertal
-(sans l’anc. comm. de
-Wil)
-Meyriez
-Misery-Courtion
-Mönthal
-Moosleerau
+X
+
+X
+
+X
+
+X
+X
+
 Moosseedorf
 Mörigen
 Möriken-Wildegg
@@ -2703,11 +2720,25 @@ Muntelier
 Müntschemier
 Murgenthal
 Muri bei Bern
-Murten16
+Murten
 Nebikon
 Neerach
 Neuendorf
-16
+Neuenegg
+Neuenhof
+Nidau
+Niederbuchsiten
+
+See / du Lac
+See / du Lac
+Brugg
+Zofingen /
+Zofingue
+Bern-Mittelland
+Biel/Bienne
+Lenzburg
+Lenzburg
+Aarau
 
 Zone 1
 
@@ -2715,7 +2746,7 @@ Commune
 
 Canton
 
-Ordonnance sur la protection d’urgence
+O sur la protection d’urgence
 
 Zone 2
 Secteurs de danger
@@ -2734,6 +2765,8 @@ X
 X
 
 X
+
+X
 X
 X
 X
@@ -2742,8 +2775,6 @@ X
 X
 X
 X
-X
-
 X
 
 X
@@ -2781,14 +2812,6 @@ X
 X
 
 X
-X
-X
-
-X
-
-X
-
-X
 
 X
 
@@ -2801,14 +2824,10 @@ X
 X
 
 X
-
 X
 
 X
 X
-
-X
-
 X
 
 X
@@ -2820,16 +2839,23 @@ X
 
 X
 
-Fusion avec Büchslen
+X
+
+X
+
+X
+
+X
+X
+
+X
+X
+X
 
 17
 
 732.33
 
-Neuenegg
-Neuenhof
-Nidau
-Niederbuchsiten
 Niederdorf
 Niedergösgen
 Niederlenz
@@ -2842,8 +2868,6 @@ Oberbalm
 Oberbuchsiten
 Oberdorf (BL)
 Oberentfelden
-Oberflachs
-Oberflachs
 Obergösgen
 Oberhof
 Oberkulm
@@ -2856,10 +2880,6 @@ Oeschgen
 Oeschgen
 Oftringen
 
-Bern-Mittelland
-Baden
-Biel/Bienne
-Gäu
 Waldenburg
 Gösgen
 Lenzburg
@@ -2872,8 +2892,6 @@ Bern-Mittelland
 Gäu
 Waldenburg
 Aarau
-Brugg
-Brugg
 Gösgen
 Laufenburg
 Kulm
@@ -2893,6 +2911,9 @@ Biel/Bienne
 Bern-Mittelland
 Dielsdorf
 Lenzburg
+Lenzburg
+Willisau
+Jura bernois
 
 Olten
 Oltingen
@@ -2901,13 +2922,18 @@ Orpund
 Ostermundigen
 Otelfingen
 Othmarsingen
+Othmarsingen
+Pfaffnau
+Plateau de Diesse16
+(seule l’anc. comm. de
+Prêles)
+Port
+16
 
 18
 
-BE
-AG
-BE
-SO
+Biel/Bienne
+
 BL
 SO
 AG
@@ -2920,8 +2946,6 @@ BE
 SO
 BL
 AG
-AG
-AG
 SO
 AG
 AG
@@ -2930,13 +2954,10 @@ AG
 AG
 AG
 ZH
+AG
 AG
 AG
 
-M
-B/L
-M
-G
 G
 G
 X
@@ -2950,8 +2971,6 @@ M
 G
 G
 G
-B/L
-G
 G
 X
 G
@@ -2963,8 +2982,8 @@ B/L
 B/L
 B/L
 G
+G
 
-AG
 SO
 BL
 BL
@@ -2972,15 +2991,26 @@ BE
 BE
 ZH
 AG
+AG
+LU
 
 G
 G
 G
+M
+M
+B/L
+B/L
 G
+G
+
+BE
+BE
+
 M
 M
-B/L
-B/L
+
+Fusion des communes de Diesse, Lamboing et Prêles
 
 Zone 1
 
@@ -3003,12 +3033,6 @@ Secteurs de danger
 
 X
 X
-
-X
-X
-
-X
-X
 X
 X
 
@@ -3025,15 +3049,74 @@ X
 
 5
 
+X
+
+X
+
+X
+
+X
+X
+X
+X
+
+X
+
+X
+
+X
+
+X
+X
+
+X
+
+X
+
+X
+X
+
+X
+
+X
+X
+X
+
+X
+X
+
+X
+
+X
+X
+
+X
+
+X
+
+X
+
+X
+X
+
+X
+
+X
+X
+
+X
+
+X
+
+X
+
+X
+
 6
 
 X
 X
 X
-
-X
-
-X
 X
 
 X
@@ -3042,41 +3125,6 @@ X
 
 X
 
-X
-
-X
-X
-X
-
-X
-
-X
-X
-
-X
-X
-X
-
-X
-
-X
-X
-X
-
-X
-X
-X
-
-X
-X
-
-X
-
-X
-X
-X
-
-X
 X
 
 X
@@ -3090,9 +3138,6 @@ X
 
 X
 X
-
-X
-
 X
 X
 
@@ -3103,31 +3148,43 @@ X
 X
 X
 
-X
-
-X
-X
-
-X
-
-X
-X
-X
-X
-
-X
-X
 X
 
 732.33
 
-District
+O sur la protection d’urgence
+
+Rüeggisberg
+Rüfenach
+Rümikon
+Rümlingen
+Rünenberg
+Rupperswil
+Rupperswil
+Safenwil
+Salvenach
+Schafisheim
+Scherz
+Scherz
+Scheuren
+
+Zone 1
+
+Rekingen (AG)
+Remigen
+Rickenbach (BL)
+Rickenbach (SO)
+Ried bei Kerzers
+Rietheim
+Riniken
+Roggliswil
+Roggwil (BE)
+Rohr (SO)
+Rothenfluh
+Rothrist
+
 CN
 
-Othmarsingen
-Pfaffnau
-Port
-Prêles
 Radelfingen
 (seul Matzwil, Oberruntigen, Oltigen, Talmatt)
 Radelfingen
@@ -3135,31 +3192,23 @@ Radelfingen
 Oberruntigen, Oltigen,
 Talmatt)
 Ramlinsburg
-Rapperswil (BE)17
+Rapperswil (BE)
 Regensberg
 Reiden
 Reitnau
 
-Lenzburg
-Willisau
-Biel/Bienne
-Jura bernois
+District
+Canton
 
-AG
-LU
-BE
-BE
-
-G
-G
-M
-M
+Commune
 
 Seeland
 
 BE
 
 M
+
+X
 
 Seeland
 Liestal
@@ -3189,20 +3238,27 @@ Sissach
 Lenzburg
 Lenzburg
 Zofingen /
+Zofingue
+See / du Lac
+Lenzburg
+Brugg
+Brugg
+Biel/Bienne
 
 BE
 BL
 BE
 ZH
 LU
+AG
 
 M
 G
 M
 B/L
 G
+G
 
-AG
 AG
 AG
 BL
@@ -3214,8 +3270,8 @@ LU
 BE
 SO
 BL
+AG
 
-G
 B/L
 B/L
 G
@@ -3228,8 +3284,8 @@ G
 G
 X
 G
+G
 
-AG
 BE
 AG
 AG
@@ -3239,7 +3295,6 @@ AG
 AG
 AG
 
-G
 M
 B/L
 B/L
@@ -3249,35 +3304,17 @@ B/L
 G
 G
 
-Rekingen (AG)
-Remigen
-Rickenbach (BL)
-Rickenbach (SO)
-Ried bei Kerzers
-Rietheim
-Riniken
-Roggliswil
-Roggwil (BE)
-Rohr (SO)
-Rothenfluh
-Rothrist
-Rüeggisberg
-Rüfenach
-Rümikon
-Rümlingen
-Rünenberg
-Rupperswil
-Rupperswil
-Safenwil
-17
+FR
+AG
+AG
+AG
+BE
 
-Zone 1
-
-Commune
-
-Canton
-
-Ordonnance sur la protection d’urgence
+M
+G
+B/L
+G
+M
 
 Zone 2
 Secteurs de danger
@@ -3285,11 +3322,23 @@ Secteurs de danger
 
 2
 
-X
-
-X
-
 3
+
+X
+X
+X
+
+X
+
+X
+
+X
+X
+
+X
+
+X
+X
 
 4
 
@@ -3298,13 +3347,6 @@ X
 6
 
 X
-
-X
-X
-X
-
-X
-
 X
 
 X
@@ -3314,27 +3356,15 @@ X
 X
 
 X
-
 X
-
-X
-X
-X
-
-X
-
 X
 
 X
 X
 
 X
+X
 
-X
-X
-X
-X
-X
 X
 
 X
@@ -3354,26 +3384,10 @@ X
 X
 X
 X
-X
-X
 
 X
 X
 X
-
-X
-X
-X
-
-X
-
-X
-
-X
-
-X
-X
-
 X
 X
 
@@ -3397,21 +3411,77 @@ X
 
 X
 
-Fusion avec Ruppoldsried
+X
+
+X
+
+X
+
+X
+
+X
+X
+X
+
+X
+
+X
+
+X
+
+X
+X
+
+X
+X
+
+X
+
+X
 
 19
 
 732.33
 
-20
+District
+CN
 
-Zofingue
-See / du Lac
-Lenzburg
-Brugg
-Brugg
-Bern-Mittelland
-Biel/Bienne
+Schinznach-Bad
+Schinznach-Bad
+Schinznach17
+Schinznach18
+Schleinikon
+Schlierbach
+Schlossrued
+Schmiedrued
+Schmitten (FR)
+Schneisingen
+Schnottwil
+Schöfflisdorf
+Schöftland
+Schönenwerd
+Schupfart
+Schupfart
+Schüpfen
+Schwaderloch
+Schwadernau
+Schwarzenburg
+Schwarzhäusern
+Seedorf (BE)
+(seul Trümlen)
+Seedorf (BE)
+(sans Trümlen)
+Seengen
+Seon
+Siglistorf
+Siselen
+Sissach
+Sisseln
+Sisseln
+St. Antoni
+Stadel
+Staffelbach
+
 Brugg
 Brugg
 Brugg
@@ -3434,12 +3504,6 @@ Biel/Bienne
 Bern-Mittelland
 Oberaargau
 
-FR
-AG
-AG
-AG
-BE
-BE
 AG
 AG
 AG
@@ -3462,12 +3526,6 @@ BE
 BE
 BE
 
-M
-G
-B/L
-G
-M
-M
 B/L
 G
 B/L
@@ -3504,6 +3562,11 @@ Zurzach
 Seeland
 Sissach
 Laufenburg
+Laufenburg
+Sense
+Dielsdorf
+Zofingen /
+Zofingue
 
 BE
 AG
@@ -3512,6 +3575,10 @@ AG
 BE
 BL
 AG
+AG
+FR
+ZH
+AG
 
 M
 G
@@ -3520,53 +3587,24 @@ B/L
 M
 G
 B/L
+G
+M
+B/L
+G
+
+17
+18
+
+20
+
+Fusion d’Oberflachs avec Schinznach-Dorf
+Fusion d’Oberflachs avec Schinznach-Dorf
 
 Zone 1
 
-CN
-
-Salvenach
-Schafisheim
-Scherz
-Scherz
-Scheunen
-Scheuren
-Schinznach-Bad
-Schinznach-Bad
-Schinznach-Dorf
-Schinznach-Dorf
-Schleinikon
-Schlierbach
-Schlossrued
-Schmiedrued
-Schmitten (FR)
-Schneisingen
-Schnottwil
-Schöfflisdorf
-Schöftland
-Schönenwerd
-Schupfart
-Schupfart
-Schüpfen
-Schwaderloch
-Schwadernau
-Schwarzenburg
-Schwarzhäusern
-Seedorf (BE)
-(seul Trümlen)
-Seedorf (BE)
-(sans Trümlen)
-Seengen
-Seon
-Siglistorf
-Siselen
-Sissach
-Sisseln
-
-District
-Canton
-
 Commune
+
+Canton
 
 Energie nucléaire
 
@@ -3575,15 +3613,6 @@ Secteurs de danger
 1
 
 2
-
-X
-
-X
-X
-X
-
-X
-X
 
 3
 
@@ -3597,32 +3626,19 @@ X
 
 X
 
-X
-
-X
-
-X
-
-X
-
 5
+
+X
+X
+X
+
+X
+X
+X
 
 6
 
 X
-
-X
-X
-
-X
-X
-X
-
-X
-X
-X
-
-X
 X
 X
 X
@@ -3682,21 +3698,30 @@ X
 X
 X
 X
+X
+X
+
+X
+X
+
+X
+X
+X
+X
+
 X
 X
 
 732.33
 
-Sisseln
-St. Antoni
-Stadel
-Staffelbach
+Starrkirch-Wil
+Staufen
+Stein (AG)
+Stein (AG)
+Steinmaur
+Stettlen
+Strengelbach
 
-Laufenburg
-Sense
-Dielsdorf
-Zofingen /
-Zofingue
 Olten
 Lenzburg
 Rheinfelden
@@ -3730,14 +3755,12 @@ Laufenburg
 Laufenburg
 Zofingen /
 Zofingue
+See / du Lac
+Aarau
+Kulm
+Baden
+Bern-Mittelland
 
-Starrkirch-Wil
-Staufen
-Stein (AG)
-Stein (AG)
-Steinmaur
-Stettlen
-Strengelbach
 Studen (BE)
 Stüsslingen
 Suhr
@@ -3762,32 +3785,28 @@ Ueberstorf
 Ueken
 Ueken
 Uerkheim
+Ulmiz
+Unterentfelden
+Unterkulm
+Untersiggenthal
+Urtenen-Schönbühl
 
-AG
-FR
-ZH
-
-G
-M
-B/L
-
-AG
 SO
 AG
 AG
 AG
 ZH
 BE
+AG
 
-G
 G
 G
 B/L
 G
 B/L
 M
+G
 
-AG
 BE
 SO
 AG
@@ -3811,8 +3830,8 @@ BE
 FR
 AG
 AG
+AG
 
-G
 M
 G
 X
@@ -3837,10 +3856,19 @@ M
 M
 B/L
 G
-
-AG
-
 G
+
+FR
+AG
+AG
+AG
+BE
+
+M
+G
+G
+B/L
+M
 
 Zone 1
 
@@ -3851,7 +3879,7 @@ Commune
 
 Canton
 
-Ordonnance sur la protection d’urgence
+O sur la protection d’urgence
 
 Zone 2
 Secteurs de danger
@@ -3861,22 +3889,6 @@ Secteurs de danger
 
 3
 
-X
-
-X
-
-X
-X
-
-X
-X
-
-X
-
-X
-X
-X
-
 4
 
 5
@@ -3884,11 +3896,6 @@ X
 X
 
 X
-X
-
-X
-
-X
 
 X
 
@@ -3900,6 +3907,24 @@ X
 X
 
 X
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+X
+
+X
+X
+
+X
+X
 
 X
 
@@ -3909,6 +3934,13 @@ X
 X
 
 X
+
+X
+X
+X
+
+X
+
 X
 
 X
@@ -3919,53 +3951,66 @@ X
 X
 
 X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
 X
 X
 
+X
+
+X
+
+X
+
+X
+X
+
+X
+X
+
+X
+X
+X
+
+X
+X
+
+X
+X
+X
+
+X
+
+X
+X
+
+X
+
+X
+
+X
+
+X
 X
 
 6
 
 X
-
 X
 
-X
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-X
-
-X
-
-X
-
-X
-
-X
-X
-
-X
 X
 
 X
@@ -3974,21 +4019,10 @@ X
 
 X
 X
-
-X
-X
-X
-
-X
-
 X
 X
 
 X
-
-X
-X
-
 X
 
 X
@@ -3997,12 +4031,9 @@ X
 
 732.33
 
-Ulmiz
-Unterendingen
-Unterentfelden
-Unterkulm
-Untersiggenthal
-Urtenen-Schönbühl
+District
+CN
+
 Veltheim (AG)
 Veltheim (AG)
 Villarepos
@@ -4012,12 +4043,6 @@ Villnachern
 Vinelz
 Vordemwald
 
-See / du Lac
-Zurzach
-Aarau
-Kulm
-Baden
-Bern-Mittelland
 Brugg
 Brugg
 See / du Lac
@@ -4050,6 +4075,86 @@ Gösgen
 Gösgen
 Zurzach
 Sissach
+Laufenburg
+Laufenburg
+
+AG
+AG
+FR
+AG
+AG
+AG
+BE
+AG
+
+B/L
+G
+M
+B/L X
+B/L
+G
+M
+G
+
+VD
+BE
+BL
+FR
+BE
+SO
+SO
+AG
+ZH
+BE
+BL
+AG
+BE
+LU
+BE
+AG
+
+M
+M
+G
+M
+M
+G
+G
+G
+B/L
+M
+G
+B/L
+M
+G
+M
+X
+G
+
+AG
+BL
+SO
+SO
+AG
+BL
+AG
+AG
+
+B/L
+G
+G
+X
+G
+B/L
+G
+B/L
+G
+
+Bern-Mittelland
+
+BE
+
+M
 
 Vully-les-Lacs
 Wald (BE)
@@ -4073,93 +4178,16 @@ Winznau
 Wisen (SO)
 Wislikofen
 Wittinsburg
+Wittnau
+Wittnau
+Wohlen bei Bern
+(en partie)19
+
+19
 
 22
 
-FR
-AG
-AG
-AG
-AG
-BE
-AG
-AG
-FR
-AG
-AG
-AG
-BE
-
-M
-B/L
-G
-G
-B/L
-M
-B/L
-G
-M
-B/L X
-B/L
-G
-M
-
-AG
-VD
-BE
-BL
-FR
-BE
-SO
-SO
-AG
-ZH
-BE
-BL
-AG
-BE
-LU
-BE
-
-G
-M
-M
-G
-M
-M
-G
-G
-G
-B/L
-M
-G
-B/L
-M
-G
-M
-X
-
-AG
-AG
-BL
-SO
-SO
-AG
-BL
-
-G
-B/L
-G
-G
-X
-G
-B/L
-G
-
 Zone 1
-
-District
-CN
 
 Commune
 
@@ -4172,8 +4200,6 @@ Secteurs de danger
 1
 
 X
-X
-X
 
 2
 
@@ -4184,15 +4210,7 @@ X
 X
 
 X
-X
-X
-X
 
-X
-X
-X
-X
-X
 X
 
 X
@@ -4203,6 +4221,16 @@ X
 
 X
 
+X
+X
+
+X
+
+X
+
+X
+
+X
 X
 
 5
@@ -4210,29 +4238,10 @@ X
 X
 
 X
-X
-
-X
-X
 
 X
 
 X
-X
-
-X
-
-X
-X
-
-X
-X
-
-X
-
-X
-X
-
 X
 
 X
@@ -4275,10 +4284,6 @@ X
 X
 
 X
-X
-
-X
-X
 
 X
 
@@ -4287,12 +4292,15 @@ X
 X
 
 X
+
 X
 
 6
 
 X
+X
 
+X
 X
 
 X
@@ -4304,29 +4312,29 @@ X
 X
 
 X
+X
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+seulement Eymatt, Hostetmatt, Salvisberg, Schulhaus Matzwil, Ussermülital, Wickacher
 
 732.33
 
-District
-CN
+O sur la protection d’urgence
 
-Wittnau
-Wittnau
-
-Laufenburg
-Laufenburg
-
-AG
-AG
-
-B/L
-G
-
-Bern-Mittelland
-
-BE
-
-M
+Zollikofen
+Zunzgen
+Zuzgen
+Zuzwil (BE)
 
 Bern-Mittelland
 Baden
@@ -4349,6 +4357,9 @@ Sissach
 Rheinfelden
 Bern-Mittelland
 
+Zone 2
+Secteurs de danger
+
 BE
 AG
 AG
@@ -4360,6 +4371,7 @@ AG
 AG
 BE
 BL
+AG
 AG
 AG
 AG
@@ -4378,23 +4390,28 @@ G
 B/L
 G
 G
+G
 
-AG
+X
+
 BE
 BL
 AG
 BE
 
-G
 M
 G
 G
 M
 
+X
+
+Zone 1
+
+CN
+
 Wohlen bei Bern
-(en partie)18
-Wohlen bei Bern
-(en partie)19
+(en partie)20
 Wohlenschwil
 Wölflinswil
 Wölflinswil
@@ -4409,24 +4426,18 @@ Zeihen
 Zeihen
 Zetzwil
 Zofingen/Zofingue
-Zollikofen
-Zunzgen
-Zuzgen
-Zuzwil (BE)
 
-Zone 1
+District
+Canton
 
 Commune
 
-Canton
-
-Ordonnance sur la protection d’urgence
-
-Zone 2
-Secteurs de danger
 1
 
 2
+
+X
+X
 
 3
 
@@ -4437,21 +4448,6 @@ Secteurs de danger
 6
 
 X
-
-X
-X
-
-X
-
-X
-
-X
-X
-
-X
-X
-
-X
 X
 X
 
@@ -4488,16 +4484,13 @@ X
 
 X
 X
+X
 
+X
 X
 
 X
 
-X
-
-X
-
-X
 X
 X
 X
@@ -4509,15 +4502,21 @@ X
 
 Note:
 L’assignation des communes aux zones et aux secteurs peut être consultée sur la
-page d’accueil de l’IFSN:
-www.ensi.ch > Protection en cas d’urgence > Protection d’urgence et plans des
-zones
+page d’accueil de l’IFSN: www.ensi.ch/fr/ > Protection en cas d’urgence > Protection d’urgence et plans des zones
 
-18
-19
+Zone spécifique de danger de l’IPS/SCSI (zone 1)
+1 La zone spécifique de danger de l’IPS/SCSI couvre les communes de Döttingen au
 
-Seulement Eymatt, Hostetmatt, Salvisberg, Schulhaus Matzwil, Ussermülital, Wickacher
-Sans Eymatt, Hostetmatt, Salvisberg, Schulhaus Matzwil, Ussermülital, Wickacher
+sud de la Surb, de Böttstein sans Kleindöttingen et Burlen, l’aire de SiggenthalStation d’Untersiggenthal, de Villigen et de Würenlingen.
+2 Ces territoires sont recensés, mis à jour et administrés par l’IFSN conformément à
+
+l’ordonnance du 21 mai 2008 sur la géoinformation21.
+
+20
+21
+
+sans Eymatt, Hostetmatt, Salvisberg, Schulhaus Matzwil, Ussermülital, Wickacher
+RS 510.620
 
 23
 
@@ -4525,21 +4524,9 @@ Sans Eymatt, Hostetmatt, Salvisberg, Schulhaus Matzwil, Ussermülital, Wickacher
 
 Energie nucléaire
 
-Zone spécifique de danger de l’IPS/SCSI (zone 1)
-1 La zone spécifique de danger de l’IPS/SCSI couvre les communes de Döttingen au
-
-Sud de la Surb, de Böttstein sans Kleindöttingen, l’aire de Siggenthal-Station
-d’Untersiggenthal, de Villigen et de Würenlingen.
-2 Ces territoires sont recensés, mis à jour et administrés par l’IFSN conformément à
-
-l’ordonnance du 21 mai 2008 sur la géoinformation20.
 Note:
 La zone spécifique de danger de l’IPS/SCSI peut être consultée sur la page d’accueil
-de l’IFSN: www.ensi.ch: > Protection en cas d’urgence > Protection d’urgence et
+de l’IFSN: www.ensi.ch/fr/ > Protection en cas d’urgence > Protection d’urgence et
 plans des zones
 
-20
-
 24
-
-RS 510.620
