@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "143.310"
 title: "Regolamento concernente le prestazioni assistenziali per i richiedenti l’asilo, le persone bisognose di protezione non titolari di un permesso di dimora, le persone provvisoriamente ammesse e le persone la cui domanda d’asilo è stata rigettata e che devono lasciare il territorio svizzero"
 lang: "it"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/125797/it"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/125803/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22525"
 format: "pdf"
 ---
 
-6.4.11.3
+143.310
+
 Regolamento
 concernente le prestazioni assistenziali per i richiedenti l’asilo,
 le persone bisognose di protezione non titolari di un permesso
@@ -69,6 +70,7 @@ situazione economica ed autorizzarlo a chiedere informazioni a terzi.
 
 1
 
+143.310
 Obbligo di segnalazione
 Art. 5
 Il beneficiario della prestazione assistenziale deve segnalare all’Ufficio ogni modifica
@@ -94,9 +96,8 @@ che seguono la data di scadenza delle prestazioni precedentemente erogate.
 4Il diritto alla prestazione assistenziale si estingue definitivamente nei casi previsti dall’art. 20 cpv.
 1 lett. a-c OAsi 2.
 Entità delle prestazioni assistenziali
-1
 1Le prestazioni assistenziali possono essere concesse in natura o in denaro e
-Art. 9
+Art. 91
 consistono nel sostentamento e nella presa a carico dell’alloggio e dei costi della salute.
 2Per il sostentamento (comprendente lo spillatico) vengono concessi i seguenti importi:
 a) persona sola
@@ -107,9 +108,20 @@ c) supplemento per 1° figlio minorenne
 CHF 317.–
 d) supplemento per ogni figlio minorenne, dal 2° in poi CHF 268.–
 3Per i figli maggiorenni è concessa la prestazione di CHF 500.–.
-4Le spese per l’alloggio sono concesse tenendo conto di quanto rimborsato dalla Confederazione.
+4Per le spese per l’alloggio sono concessi i seguenti importi massimi per appartamento,
+comprensivi della pigione e delle spese accessorie, incluso il conguaglio:
+a) persona sola
+CHF 800.–
+b) due persone, allorquando condividono
+un’unica camera (coniugi, conviventi, partner
+registrati o genitore con figlio in età prescolare) CHF 1100.–
+c) due persone singole
+CHF 1250.–
+d) tre o più persone
+CHF 1500.–2
 5Per le persone residenti in alloggi individuali sono inoltre prese a carico le fatture dell’elettricità,
-dell’assicurazione responsabilità civile e del conguaglio annuale relativo alle spese accessorie.
+dell’assicurazione responsabilità civile e, entro i massimali previsti al cpv. 4, del conguaglio
+annuale relativo alle spese accessorie.3
 6Per i costi della salute, è assicurato il pagamento del premio mensile dell’assicurazione
 obbligatoria contro le malattie previsto dalla Legge federale sull’assicurazione malattie del 18
 marzo 1994 (LAMal) nei limiti stabiliti dall’Ufficio.
@@ -122,9 +134,16 @@ parziale, l’importo viene ridotto proporzionalmente.
 di proporzionalità in funzione dell’errore commesso e del danno causato.
 Scelta e affiliazione all’assicurazione
 obbligatoria contro le malattie
+Art. modificato dal R 20.12.2011; in vigore dal 1.1.2012 - BU 2011, 613.
+Cpv. modificato dal R 14.1.2014; in vigore dal 1.1.2014 - BU 2014, 34.
+3 Cpv. modificato dal R 14.1.2014; in vigore dal 1.1.2014 - BU 2014, 34.
+1
 2
-1In applicazione delle disposizioni previste dall’art. 82a della LAsi, l’Ufficio decide
-Art. 9a
+
+2
+
+143.310
+Art. 9a4 1In applicazione delle disposizioni previste dall’art. 82a della LAsi, l’Ufficio decide
 annualmente:
 a) l’affiliazione all’assicurazione obbligatoria contro le malattie dei beneficiari di prestazione
 assistenziale;
@@ -133,14 +152,6 @@ c) l’assicuratore (uno o più assicuratori).
 2Il riconoscimento del pagamento del premio mensile dell’assicurazione obbligatoria contro le
 malattie, della franchigia e delle partecipazioni previste all’art. 9 è vincolato al rispetto delle
 disposizioni emanate dall’Ufficio.
-1
-2
-
-Art. modificato dal R 20.12.2011; in vigore dal 1.1.2012 - BU 2011, 613.
-Art. introdotto dal R 20.12.2011; in vigore dal 1.1.2012 - BU 2011, 613.
-
-2
-
 Rimedi di diritto
 1Contro le decisioni in materia di prestazioni assistenziali emanate dall’Ufficio o per sua
 Art. 10
@@ -172,7 +183,9 @@ Entrata in vigore
 Art. 13
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
 esecutivi ed entra in vigore il 1° marzo 2007.
-
 Pubblicato nel BU 2007, 35 e 44.
 
+4
+
+Art. introdotto dal R 20.12.2011; in vigore dal 1.1.2012 - BU 2011, 613.
 3
