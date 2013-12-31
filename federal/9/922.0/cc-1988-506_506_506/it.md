@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/506_506_506"
 title: "Legge federale del 20 giugno 1986 su la caccia e la protezione dei mammiferi e degli uccelli selvatici (Legge sulla caccia, LCP)"
 short: "LCP"
 lang: "it"
-version: "2013-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/506_506_506/20131001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-506_506_506-20131001-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/506_506_506/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-506_506_506-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e degli uccelli selvatici
 922.0
 
 (Legge sulla caccia, LCP)
-del 20 giugno 1986 (Stato 1° ottobre 2013)
+del 20 giugno 1986 (Stato 1° gennaio 2014)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 24sexies capoverso 4, 24septies, 25 e 25bis della Costituzione federale1;2
@@ -171,7 +171,9 @@ h.
 volpe
 dal 1° marzo al 15 giugno
 
-Legge sulla caccia
+922.0
+
+L sulla caccia
 
 i.
 
@@ -187,8 +189,6 @@ l.
 
 fagiano di monte maschio, pernice bianca e pernice grigia
 dal 1° dicembre al 15 ottobre
-
-922.0
 
 m. colombaccio, tortora dal collare orientale, corvo imperiale e cornacchia grigia
 dal 16 febbraio al 31 luglio
@@ -245,8 +245,8 @@ adeguato ed è garantita una protezione sufficiente.
 ciano la diversità delle specie indigene. Il Consiglio federale designa tali animali.
 4
 
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
 
 3
 
@@ -315,14 +315,14 @@ caccia.
 
 4
 
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
-
-Legge sulla caccia
-
-Art. 10
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
 
 922.0
+
+L sulla caccia
+
+Art. 10
 
 Animali protetti tenuti in cattività
 
@@ -395,6 +395,10 @@ autodifesa.
 4 Se una specie protetta presenta un effettivo eccessivo per cui causa danni ingenti
 
 o grave pericolo, i Cantoni possono prendere misure per diminuirne l’effettivo, previo consenso del Dipartimento.
+5 La Confederazione promuove e coordina le misure dei Cantoni volte a prevenire i
+
+danni causati dalla selvaggina, segnatamente quelli causati dai grandi predatori agli
+animali da reddito.9
 Art. 13
 
 Risarcimento dei danni causati dalla selvaggina
@@ -411,7 +415,7 @@ misure possono essere computate nel calcolo dell’indennità.
 3 La Confederazione accorda ai Cantoni sulla base di accordi di programma inden-
 
 nità globali per le spese di risarcimento dei danni causati dalla selvaggina di una
-bandita federale.9
+bandita federale.10
 4 Confederazione e Cantoni partecipano al risarcimento dei danni causati da certi
 
 animali protetti. Il Consiglio federale, sentiti i Cantoni, designa queste specie protette
@@ -422,27 +426,28 @@ Art. 14
 1 I Cantoni provvedono affinché la popolazione sia sufficientemente informata sul
 
 modo di vita degli animali selvatici, sui loro bisogni e sulla loro protezione.
-2 Essi disciplinano la formazione e il perfezionamento degli organi di protezione
-
-della selvaggina e dei cacciatori. La Confederazione tiene corsi per la formazione
-complementare degli organi di protezione della selvaggina delle zone federali protette.
-
 8
 
 9
+10
 
 6
 
 Introdotto dal n. II 11 dell’all. alla LF del 22 mar. 2002 concernente l’adeguamento di
 disposizioni organizzative del diritto federale, in vigore dal 1° feb. 2003 (RU 2003 187;
 FF 2001 3431).
+Introdotto dal n. 9 dell’all. alla LF del 22 mar. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3463 3863; FF 2012 1757).
 Nuovo testo giusta il n. II 31 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore
 dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 
-Legge sulla caccia
-
 922.0
 
+L sulla caccia
+
+2 Essi disciplinano la formazione e il perfezionamento degli organi di protezione
+della selvaggina e dei cacciatori. La Confederazione tiene corsi per la formazione
+complementare degli organi di protezione della selvaggina delle zone federali protette.
 3 La Confederazione promuove lo studio sugli animali selvatici, sulle loro malattie e
 
 sul loro biotopo. Per questo scopo, l’Ufficio federale può consentire deroghe alle
@@ -463,7 +468,7 @@ Art. 15
 Responsabilità civile
 
 1 Chi provoca danni nell’esercizio della caccia ne è responsabile.
-2 Per il rimanente valgono le disposizioni del Codice delle obbligazioni10 concernenti
+2 Per il rimanente valgono le disposizioni del Codice delle obbligazioni11 concernenti
 
 gli atti illeciti.
 Art. 16
@@ -479,12 +484,24 @@ montare della somma assicurata.
 3 Le
 
 eccezioni derivanti dal contratto d’assicurazione o dalla legge federale del
-2 aprile 190811 sul contratto d’assicurazione non sono opponibili al danneggiato.
+2 aprile 190812 sul contratto d’assicurazione non sono opponibili al danneggiato.
 
 4 L’assicuratore ha un diritto di regresso contro lo stipulante o l’assicurato nella
 
 misura in cui egli potrebbe negare o ridurre la sua prestazione secondo il contratto
 d’assicurazione o la legge federale sul contratto d’assicurazione.
+
+11
+12
+
+RS 220
+RS 221.229.1
+
+7
+
+922.0
+
+Caccia
 
 Capitolo 7: Disposizioni penali
 Art. 17
@@ -493,23 +510,7 @@ Delitti
 
 1 È punito con una pena detentiva sino a un anno o con una pena pecuniaria chiun-
 
-que, intenzionalmente e senza autorizzazione:12
-
-10
-11
-12
-
-RS 220
-RS 221.229.1
-Nuovo testo giusta il n. 2 dell’all. alla LF del 22 giu. 2007, in vigore dal 12 dic. 2008
-(RU 2008 5499 5405 art. 2 lett. d; FF 2006 2531).
-
-7
-
-922.0
-
-Caccia
-
+que, intenzionalmente e senza autorizzazione:13
 a.
 
 caccia o uccide animali delle specie cacciabili o protette, oppure cattura o
@@ -547,7 +548,7 @@ h.
 
 affumica, gasa, affoga o impala volpi, tassi o marmotte;
 
-i.13 usa mezzi ausiliari proibiti per l’esercizio della caccia.
+i.14 usa mezzi ausiliari proibiti per l’esercizio della caccia.
 2 Se l’autore ha agito per negligenza, la pena è della multa.
 
 Art. 18
@@ -556,7 +557,14 @@ Contravvenzioni
 
 1 È punito con una multa sino a 20 000 franchi chiunque, intenzionalmente e senza
 
-autorizzazione:14
+autorizzazione:15
+
+13
+14
+15
+
+8
+
 a.
 
 cattura selvaggina, la tiene in cattività, se ne appropria o la importa allo scopo di metterla in libertà;
@@ -582,6 +590,16 @@ non osserva i provvedimenti per proteggere gli animali dai disturbi;
 f.
 
 toglie dai nidi uova o piccoli di uccelli delle specie cacciabili;
+Nuovo testo giusta il n. 2 dell’all. alla LF del 22 giu. 2007, in vigore dal 12 dic. 2008
+(RU 2008 5499 5405 art. 2 lett. d; FF 2006 2531).
+Nuovo testo giusta il n. 2 dell’all. alla LF del 22 giu. 2007, in vigore dal 12 dic. 2008
+(RU 2008 5499 5405 art. 2 lett. d; FF 2006 2531).
+Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nel testo della LF del 13 dic.
+2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
+
+922.0
+
+L sulla caccia
 
 g.
 
@@ -594,21 +612,6 @@ ostacola l’esercizio della caccia.
 2 Il tentativo e la complicità sono punibili.
 3 Se, nei casi previsti nel capoverso 1 lettere a-g, l’autore ha agito per negligenza, la
 pena è della multa.
-
-13
-14
-
-8
-
-Nuovo testo giusta il n. 2 dell’all. alla LF del 22 giu. 2007, in vigore dal 12 dic. 2008
-(RU 2008 5499 5405 art. 2 lett. d; FF 2006 2531).
-Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nel testo della LF del 13 dic.
-2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
-
-Legge sulla caccia
-
-922.0
-
 4 Chiunque, durante la caccia, non reca seco i documenti prescritti o si rifiuta di esi-
 
 birli agli organi di sorveglianza competenti è punito con la multa.
@@ -619,7 +622,7 @@ Art. 19
 
 Applicazione alle persone giuridiche e alle società commerciali
 
-È applicabile l’articolo 6 della legge federale del 22 marzo 197415 sul diritto penale
+È applicabile l’articolo 6 della legge federale del 22 marzo 197416 sul diritto penale
 amministrativo.
 Art. 20
 
@@ -650,31 +653,21 @@ Art. 21
 Perseguimento
 
 1 Il perseguimento penale e il giudizio delle infrazioni spettano ai Cantoni.
-2 L’Ufficio federale di veterinaria persegue e giudica le infrazioni commesse all’atto
+2 L’Ufficio federale della sicurezza alimentare e di veterinaria17 persegue e giudica le
 
-dell’importazione, del transito e dell’esportazione. Se vi è simultaneamente un’infrazione alla legge del 18 marzo 200516 sulle dogane o alla legge del 12 giugno 200917
-sull’IVA, le infrazioni sono perseguite e giudicate dall’Amministrazione federale
-delle dogane.18
-3 Se un’infrazione costituisce simultaneamente un’infrazione secondo il capoverso 2
+infrazioni commesse all’atto dell’importazione, del transito e dell’esportazione. Se vi
+è simultaneamente un’infrazione alla legge del 18 marzo 200518 sulle dogane o alla
 
-e un’infrazione alla legge federale del 16 marzo 201219 sulla circolazione delle
-specie di fauna e di flora protette, alla legge federale del 16 dicembre 200520 sulla
-15
 16
 17
+
 18
 
-19
-20
-
 RS 313.0
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
+dal 1° gen. 2014.
 RS 631.0
-RS 641.20
-Nuovo testo giusta il n. 5 dell’all. 1 alla LF del 16 mar. 2012 sulla circolazione
-delle specie di fauna e di flora protette, in vigore dal 1° ott. 2013 (RU 2013 3095;
-FF 2011 6219).
-RS 453
-RS 455
 
 9
 
@@ -682,11 +675,17 @@ RS 455
 
 Caccia
 
+legge del 12 giugno 200919 sull’IVA, le infrazioni sono perseguite e giudicate
+dall’Amministrazione federale delle dogane.20
+3 Se un’infrazione costituisce simultaneamente un’infrazione secondo il capoverso 2
+
+e un’infrazione alla legge federale del 16 marzo 201221 sulla circolazione delle
+specie di fauna e di flora protette, alla legge federale del 16 dicembre 200522 sulla
 protezione degli animali, alla legge del 18 marzo 2005 sulle dogane, alla legge del 12
-giugno 2009 sull’IVA, alla legge del 9 ottobre 199221 sulle derrate alimentari o alla
-legge del 1° luglio 196622 sulle epizoozie, perseguibile dalla stessa autorità federale,
-è applicata la pena comminata per l’infrazione più grave; tale pena può essere adeguatamente aumentata.23
-Art. 2224
+giugno 2009 sull’IVA, alla legge del 9 ottobre 199223 sulle derrate alimentari o alla
+legge del 1° luglio 196624 sulle epizoozie, perseguibile dalla stessa autorità federale,
+è applicata la pena comminata per l’infrazione più grave; tale pena può essere adeguatamente aumentata.25
+Art. 2226
 
 Obbligo di comunicazione
 
@@ -707,27 +706,29 @@ Risarcimento di danni
 L’affittuario, in zone con regime di riserva, e il Cantone o il Comune, nelle altre
 zone, hanno diritto di esigere il risarcimento del danno causato da un delitto di caccia
 o da una contravvenzione. Per il resto sono applicabili le disposizioni del Codice
-delle obbligazioni25.
+delle obbligazioni27.
 
-Capitolo 9: Esecuzione e procedura26
-Art. 24
-
-Esecuzione da parte della Confederazione27
-
-Il Consiglio federale emana le disposizioni esecutive.
+19
+20
 
 21
 22
 23
-
 24
-
 25
+
 26
+
 27
 
 10
 
+RS 641.20
+Nuovo testo giusta il n. 5 dell’all. 1 alla LF del 16 mar. 2012 sulla circolazione
+delle specie di fauna e di flora protette, in vigore dal 1° ott. 2013 (RU 2013 3095;
+FF 2011 6219).
+RS 453
+RS 455
 RS 817.0
 RS 916.40
 Nuovo testo giusta il n. 5 dell’all. 1 alla LF del 16 mar. 2012 sulla circolazione
@@ -737,18 +738,20 @@ Nuovo testo giusta il n. VIII 1 della LF del 24 mar. 2000 concernente l’istitu
 l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000
 (RU 2000 1891; FF 1999 7979).
 RS 220
-Nuovo testo giusta in n. 10 dell’all. alla LF del 21 mar. 2003 sull’ingegneria genetica,
-in vigore dal 1° gen. 2004 (RU 2003 4803; FF 2000 2145).
-Nuovo testo giusta in n. 10 dell’all. alla LF del 21 mar. 2003 sull’ingegneria genetica,
-in vigore dal 1° gen. 2004 (RU 2003 4803; FF 2000 2145).
-
-Legge sulla caccia
-
-Art. 25
 
 922.0
 
-Esecuzione da parte dei Cantoni28
+L sulla caccia
+
+Capitolo 9: Esecuzione e procedura28
+Art. 24
+
+Esecuzione da parte della Confederazione29
+
+Il Consiglio federale emana le disposizioni esecutive.
+Art. 25
+
+Esecuzione da parte dei Cantoni30
 
 1 L’esecuzione della presente legge incombe ai Cantoni sotto la sorveglianza della
 
@@ -758,11 +761,11 @@ Confederazione: Essi rilasciano tutte le autorizzazioni che non competono a un�
 tezione, la restrizione della lista delle specie cacciabili (art. 5 cpv. 4), la protezione
 degli animali contro i disturbi (art. 7 cpv. 4), la protezione dei giovani animali, delle
 loro madri e degli uccelli adulti (art. 7 cpv. 5), come anche le misure di autodifesa
-(art. 12 cpv. 3) devono essere approvate dalla Confederazione29.
+(art. 12 cpv. 3) devono essere approvate dalla Confederazione31.
 3 Tutti gli atti normativi cantonali concernenti la caccia devono essere comunicati
 all’Ufficio federale prima della loro entrata in vigore.
 
-Art. 25a30
+Art. 25a32
 Art. 26
 
 Diritto di perquisizione e di sequestro
@@ -771,36 +774,26 @@ I Cantoni disciplinano il diritto di perquisire i locali e gli impianti e di seq
 oggetti al fine di garantire l’esecuzione della presente legge. Essi conferiscono alle
 persone incaricate dell’esecuzione la qualità di funzionari della polizia giudiziaria.
 
-Capitolo 10: Disposizioni finali
-Art. 27
-
-Abrogazione e modificazione di leggi federali
-
-1. La legge federale del 10 giugno 192531 sulla caccia e la protezione degli uccelli è
-abrogata.
-2. e 3.
-... 32
-
 28
 29
-
 30
-
 31
+
 32
 
 Nuovo testo giusta in n. 10 dell’all. alla LF del 21 mar. 2003 sull’ingegneria genetica,
 in vigore dal 1° gen. 2004 (RU 2003 4803; FF 2000 2145).
-Espressione modificata dal n. III della LF del 15 dic. 1989 conc. l’approvazione di atti
-legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991
-(RU 1991 362; FF 1988 II 1149).
+Nuovo testo giusta in n. 10 dell’all. alla LF del 21 mar. 2003 sull’ingegneria genetica,
+in vigore dal 1° gen. 2004 (RU 2003 4803; FF 2000 2145).
+Nuovo testo giusta in n. 10 dell’all. alla LF del 21 mar. 2003 sull’ingegneria genetica,
+in vigore dal 1° gen. 2004 (RU 2003 4803; FF 2000 2145).
+Espr. modificata dal n. III della LF del 15 dic. 1989 conc. l’approvazione di atti legislativi
+dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362;
+FF 1988 II 1149).
 Introdotto dal n. 10 dell’all. alla LF del 21 mar. 2003 sull’ingegneria genetica
 (RU 2003 4803; FF 2000 2145). Abrogato dal n. 128 dell’all. alla L del 17 giu. 2005
 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069;
 FF 2001 3764).
-[CS 9 552; RU 1954 455 n. I n. 7, 1959 953 art. 11 lett. c, 1962 852, 1971 855, 1977 1907
-art. 1, 2, 1981 497 art. 1]
-Le mod. possono essere consultate alla RU 1988 506
 
 11
 
@@ -808,7 +801,16 @@ Le mod. possono essere consultate alla RU 1988 506
 
 Caccia
 
-Art. 2833
+Capitolo 10: Disposizioni finali
+Art. 27
+
+Abrogazione e modificazione di leggi federali
+
+1. La legge federale del 10 giugno 192533 sulla caccia e la protezione degli uccelli è
+abrogata.
+2. e 3.
+...34
+Art. 2835
 Art. 29
 
 Referendum e entrata in vigore
@@ -816,13 +818,18 @@ Referendum e entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore 1° aprile 198834
+Data dell’entrata in vigore 1° aprile 198836
 
 33
 34
+35
+36
 
 12
 
+[CS 9 552; RU 1954 455 n. I n. 7, 1959 953 art. 11 lett. c, 1962 852, 1971 855, 1977 1907
+art. 1, 2, 1981 497 art. 1]
+Le mod. possono essere consultate alla RU 1988 506
 Abrogato dal n. II 50 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-DCF del 29 feb. 1988..
+DCF del 29 feb. 1988.
