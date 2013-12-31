@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "726"
 title: "Reglement über die Jagdprüfung"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/60387/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/60389/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11427"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 726
 Reglement
 über die Jagdprüfung
-vom 5. Juli 2011* (Stand 1. August 2011)
+vom 5. Juli 2011* (Stand 1. April 2014)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 16 Absatz 2 des Kantonalen Jagdgesetzes vom 5. Dezember 1989 1,
@@ -90,10 +90,8 @@ Die Dienststelle Landwirtschaft und Wald gibt jedem Kandidaten und jeder Kandida
 ein Lehrgangheft ab. Darin sind erbrachte Leistungen einzutragen und von einem Jagdpächter oder einer Jagdpächterin, einem Jagdaufseher oder einer Jagdaufseherin sowie
 von den für die besuchten Kurse verantwortlichen Personen unterschriftlich zu bestätigen.
 2
-
 Die im Lehrgangheft bestätigten Leistungen werden nach ihrer Erbringung während
 fünf Jahren anerkannt.
-
 3
 
 Für die Eintragungen ist der Inhaber oder die Inhaberin des Lehrganghefts verantwortlich. Bleistifteintragungen werden nicht anerkannt.
@@ -172,10 +170,15 @@ Wald schriftlich an.
 2
 Der Anmeldetermin wird von der Dienststelle Landwirtschaft und Wald im Luzerner
 Kantonsblatt bekannt gegeben.
+3
+
+Der Anmeldung ist ein Auszug aus dem schweizerischen Zentralstrafregister beizulegen. Dieser darf nicht älter als ein Jahr sein. 6
 
 5
+6
 
 SRL Nr. 725
+Eingefügt durch Änderung vom 26. November 2013, in Kraft seit dem 1. April 2014 (G 2013 615).
 
 4
 
@@ -189,10 +192,10 @@ Prüfungsgebühr
 
 Mit der Anmeldung für die Jagdprüfung ist eine Prüfungsgebühr von 600 Franken zu
 entrichten.
-
 2
 
 Die Gebühr wird bei Nichtbestehen der Jagdprüfung oder eines Teils davon nicht zurückerstattet.
+
 3
 
 Für die Wiederholung eines Teils der Jagdprüfung wird die Hälfte der Gebühr verlangt.
@@ -230,7 +233,9 @@ mit der Büchse, der Schrotflinte und der kombinierten Waffe nachzuweisen. Dabei
 die von der Prüfungskommission zur Verfügung gestellten Waffen zu verwenden.
 2
 Die Leistungen der Kandidatinnen und Kandidaten in der Handhabung der Jagdwaffen
-werden mit «bestanden» oder «nicht bestanden» bewertet. Die Handhabung der Jagdwaffen ist bestanden, wenn keine sicherheitsrelevanten Fehlmanipulationen und Fehleinschätzungen festgestellt werden.
+werden mit «bestanden» oder «nicht bestanden» bewertet. Die Handhabung der
+Jagdwaffen ist bestanden, wenn keine sicherheitsrelevanten Fehlmanipulationen und
+Fehleinschätzungen festgestellt werden.
 
 § 15
 
@@ -240,6 +245,7 @@ Zur Schiessprüfung wird zugelassen, wer den Prüfungsteil «Handhabung der Jagd
 1
 
 2
+
 Es ist folgendes Schiessprogramm zu erfüllen:
 a. Kugelschiessen auf Rehbockscheibe:
 – Distanz: 90–120 m, 6 Schüsse,
@@ -265,7 +271,7 @@ Tag einmal wiederholt werden.
 4
 
 Der Kandidat oder die Kandidatin muss die Waffe selber mitbringen. Zugelassen sind
-alle nach der eidgenössischen Jagdverordnung vom 29. Februar 1988 6 erlaubten Waffen.
+alle nach der eidgenössischen Jagdverordnung vom 29. Februar 1988 7 erlaubten Waffen.
 Diese dürfen keine im Jagdgebrauch unüblichen Schiesshilfen aufweisen. Waffen für
 Ordonnanzmunition sind zugelassen, wenn sie für den jagdlichen Gebrauch umgearbeitet sind. Im Zweifelsfall entscheidet die Jagdprüfungskommission über die Zulassung
 von Waffen und Schiesshilfen.
@@ -295,7 +301,7 @@ f. Waffenkunde, Ballistik und Jagdoptik.
 2
 Das Prüfungsmodul «Waffenkunde, Ballistik und Jagdoptik» gemäss Absatz 1f wird
 im Rahmen der praktischen Jagdprüfung geprüft.
-6
+7
 
 SR 922.01
 
@@ -315,7 +321,6 @@ Die Prüfungsmodule werden schriftlich und mündlich geprüft. Die Prüfungszeit
 schriftlichen Teilprüfung in den Prüfungsmodulen gemäss Absatz 1a–e beträgt insgesamt maximal 3 Stunden, diejenige der mündlichen Teilprüfung 20 Minuten je Prüfungsmodul. Die Prüfungszeit der schriftlichen Teilprüfung im Prüfungsmodul gemäss
 Absatz 1f beträgt maximal 1 Stunde, diejenige der mündlichen Teilprüfung 15 Minuten.
 5
-
 Die Prüfungsexpertinnen und -experten vereinbaren die Prüfungsfragen in den schriftlichen Teilprüfungen und bestimmen das Vorgehen und das Anschauungsmaterial. Der
 Präsident oder die Präsidentin der Jagdprüfungskommission ist für die Koordination
 verantwortlich.
@@ -341,12 +346,10 @@ Note erteilt.
 
 Die Prüfungsnote entspricht dem Durchschnitt der in den Teilprüfungen erreichten Noten.
 4
-
 Die theoretische Prüfung ist bestanden, wenn in allen Prüfungsmodulen mindestens die
 Note 4 erreicht wird. Hat ein Kandidat oder eine Kandidatin in einem oder mehreren
 Prüfungsmodulen eine Note unter 4 erzielt, ist in diesen Prüfungsmodulen eine Nachprüfung zu bestehen. Die theoretische Jagdprüfung ist erst bestanden, wenn auch in den
 nachgeprüften Prüfungsmodulen mindestens die Note 4 erreicht wird. Die Nachprüfungen werden im Rahmen der ordentlichen Jagdprüfung durchgeführt.
-
 5
 
 Jedes bestandene Prüfungsmodul behält seine Gültigkeit während fünf Jahren.
@@ -384,12 +387,12 @@ IV. Schlussbestimmungen
 § 20
 Rechtsmittel
 Verfügungen und Entscheide im Zusammenhang mit diesem Reglement können nach
-den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege 7 angefochten werden.
+den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege 8 angefochten werden.
 § 21
 
 Aufhebung eines Erlasses
 
-Das Reglement über die Jägerprüfung vom 15. Juni 1993 8 wird aufgehoben.
+Das Reglement über die Jägerprüfung vom 15. Juni 1993 9 wird aufgehoben.
 
 § 22
 
@@ -406,8 +409,8 @@ Kandidatinnen und Kandidaten, welche die theoretische Prüfung im Jahr 2011 nich
 bestanden haben, können die nicht bestandenen Prüfungsfächer in einer Nachprüfung im
 Sinn von § 17 Absatz 4 wiederholen.
 
-7
 8
+9
 
 SRL Nr. 40
 G 1993 257 (SRL Nr. 726)
