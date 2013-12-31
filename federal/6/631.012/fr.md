@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2013-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20131201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20131201-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er décembre 2013)
+du 4 avril 2007 (Etat le 1er janvier 2014)
 
 Le Département fédéral des finances (DFF),
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -732,7 +732,6 @@ Morceaux parés de la cuisse de boeuf,
 0202.
 Morceaux parés de la cuisse de bœuf,
 30 99 désossés, congelés
-
 14
 
 15
@@ -780,7 +779,8 @@ du 26 sept. 2012 (RO 2012 5419), du 28 nov. 2012 (RO 2012 6799), du DFF du
 (RO 2013 1251), du 24 mai 2013 (RO 2013 1539), du 24 juin 2013 (RO 2013 2063), du
 30 juil. 2013 (RO 2013 2471), du 27 août 2013 (RO 2013 3801), du DFF du 11 sept. 2013
 (RO 2013 3169), de la DGD du 27 sept. 2013 (RO 2013 3259), du 28 oct. 2013
-(RO 2013 3547) et du 21 nov. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 4127).
+(RO 2013 3547), du 21 nov. 2013 (RO 2013 4127) et du 24 déc. 2013, en vigueur depuis
+le 1er janv. 2014 (RO 2014 65).
 RS 632.10 annexe
 
 11
@@ -819,8 +819,8 @@ Abats comestibles des animaux des
 
 Couennes de porc, fraîches, réfrigé30 91 rées
 49 91 ou congelées
-0207.
 Viandes et abats comestibles des
+0207.
 14 99 volailles du no 0105, congelés
 27 99
 45 99
@@ -1426,13 +1426,13 @@ exempt
 
 1.50
 
-3. —
+2. —
+
+2. —
 
 3. —
 
-4.50
-
-3. —
+2. —
 
 20.—
 20.—
@@ -1667,7 +1667,7 @@ pour l’affouragement
 —.20
 
 10.—
-9.—
+7.20
 
 10.—
 
@@ -3590,27 +3590,25 @@ papiers et cartons,
 couches et similaires
 
 —.10
-
-pour la fabrication
-de cartons d’emballages
-ou de présentoirs
-
-––.10
-
-pour la fabrication
-de cartons d’emballages
-ou de présentoirs
-pour la fabrication
-de cartons d’emballages
-ou de présentoirs
-pour la fabrication
-de cartons d’emballages
-ou de présentoirs
-
-––.10
-
 —.10
 
+pour la fabrication
+de cartons d’emballages
+ou de présentoirs
+
+––.10
+
+pour la fabrication
+de cartons d’emballages
+ou de présentoirs
+pour la fabrication
+de cartons d’emballages
+ou de présentoirs
+pour la fabrication
+de cartons d’emballages
+ou de présentoirs
+
+––.10
 ––.10
 ––.10
 
