@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "851.11"
 title: "Verordnung zum Einführungsgesetz zum Krankenversicherungsgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/66027/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/66028/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12794"
 format: "pdf"
 ---
@@ -13,18 +13,9 @@ format: "pdf"
 Verordnung
 zum Einführungsgesetz zum
 Krankenversicherungsgesetz
-vom 28. Januar 1999 (Stand 1. Januar 2012)
+vom 28. Januar 1999 (Stand 1. Januar 2014)
 Der Kantonsrat des Kantons Obwalden,
-gestützt
-auf
-Artikel
-7
-des
-Einführungsgesetzes
-Krankenversicherungsgesetz vom 28. Januar 1999 1),
-
-zum
-
+gestützt auf Artikel 7 des Einführungsgesetzes zum Krankenversicherungsgesetz vom 28. Januar 19991),
 beschliesst:
 1. Zuständigkeiten
 Art. 1
@@ -34,40 +25,23 @@ a. Regierungsrat
 
 1
 
-Der Regierungsrat übt die Aufsicht über den Vollzug des KVG 2) aus,
-insbesondere indem er:
+Der Regierungsrat übt die Aufsicht über den Vollzug des KVG 2) aus, insbesondere indem er:
 a.
 die bedarfsgerechte Spitalversorgung festlegt (Art. 39 Abs. 1 Bst. d
 KVG);
 b.
 die Spitalliste des Kantons erlässt (Art. 39 Abs. 1 Bst. e KVG);
-c.
-über die Mitwirkung des Kantons an der Institution der Versicherer
+c. * über die Mitwirkung des Kantons an der Institution der Versicherer
 zur Förderung der Gesundheit und zur Verhütung von Krankheiten
-entscheidet (Art. 19 Abs. 2 KVG).
+entscheidet (Art. 19 Abs. 2 KVG),
+d. * bei Bedarf eine Liste säumiger Prämienzahlerinnen und Prämienzahler (Art. 64a Abs. 7 KVG) einführt.
 2
 
 Er bestimmt die für die Prämienverbilligung in der Krankenversicherung
 zuständige kantonale Amtsstelle. *
-Art. 2
-1
 
-b. Zuständiges Departement
-
-Das
-zuständige
-Departement
-vollzieht
-dieses
-Gesetz
-im
-Zuständigkeitsbereich des Kantons, soweit keine andere Vollzugsbehörde
-bestimmt ist. Ihm obliegen insbesondere folgende Aufgaben:
-a.
-die Bevölkerung über die Versicherungspflicht und die
-Prämienverbilligung allgemein zu informieren;
-1
-2
+1)
+2)
 
 GDB 851.1
 SR 832.10
@@ -75,20 +49,28 @@ SR 832.10
 OGS 1999, 65
 
 851.11
-b.
-c.
-d.
-e.
+Art. 2
 
+b. Zuständiges Departement
+
+1
+
+Das zuständige Departement vollzieht dieses Gesetz im Zuständigkeitsbereich des Kantons, soweit keine andere Vollzugsbehörde bestimmt ist.
+Ihm obliegen insbesondere folgende Aufgaben:
+a.
+die Bevölkerung über die Versicherungspflicht und die Prämienverbilligung allgemein zu informieren;
+b.
 Ausnahmen von der Versicherungspflicht zu bewilligen (Art. 3 Abs. 2
 KVG);
+c.
 die Erstellung der Gesundheitsstatistiken zu koordinieren (Art. 23
 KVG);
+d.
 die Betriebsvergleiche durchzuführen (Art. 49 Abs. 7 KVG);
+e.
 die Meldungen von Leistungserbringern, dass sie die Leistungen
 nach KVG nicht erbringen, entgegenzunehmen (Art. 44 Abs. 2
 KVG).
-
 Art. 3
 
 c. Zuständige kantonale Stelle für die Prämienverbilligung
@@ -97,32 +79,22 @@ c. Zuständige kantonale Stelle für die Prämienverbilligung
 
 Der zuständigen kantonalen Stelle obliegt insbesondere:
 a.
-die Information der Bevölkerung über die Möglichkeit der
-Prämienverbilligung in der Krankenversicherung;
+die Information der Bevölkerung über die Möglichkeit der Prämienverbilligung in der Krankenversicherung;
 b.
 die Festlegung der Ansprüche im Einzelfall;
 c.
-der Erlass der Verfügungen und die Mitwirkung im
-Rechtsmittelverfahren;
-d.
-die Rückforderung unrechtmässig ausbezahlter Prämienbeiträge
-mittels Verfügung.
+der Erlass der Verfügungen und die Mitwirkung im Rechtsmittelverfahren;
+d. * die Rückforderung unrechtmässig ausbezahlter Prämienbeiträge
+mittels Verfügung,
+e. * die Koordination zwischen Versicherern, Kanton, Gemeinden und
+Ausgleichskassen gemäss Art. 64a und 65 KVG.
 Art. 4
-1
 
 Aufgaben der Einwohnergemeinden
 
-Die
-Einwohnergemeinden
-kontrollieren
-die
-Einhaltung
-Versicherungspflicht; sie bezeichnen eine Gemeindestelle
-Krankenversicherung.
+1
 
-der
-für
-
+Die Einwohnergemeinden kontrollieren die Einhaltung der Versicherungspflicht; sie bezeichnen eine Gemeindestelle für Krankenversicherung.
 2
 
 Sie unterstützen den Kanton beim Vollzug der Prämienverbilligung in der
@@ -130,28 +102,53 @@ Krankenversicherung insbesondere durch:
 a.
 allgemeine Auskünfte im Einzelfall;
 b. * …
-c. * die Mitwirkung bei der Überprüfung der wirtschaftlichen
-Leistungsfähigkeit der Antragsteller im Einzelfall;
-d.
-die Mitwirkung bei der Information der Bevölkerung über die
-Möglichkeit der Prämienverbilligung in der Krankenversicherung
-zusammen mit der zuständigen kantonalen Stelle.
-3
-
-Die Einwohnergemeinden übernehmen uneinbringliche Prämien- und
-Kostenanteile der obligatorischen Krankenpflegeversicherung bei
-unterstützungsberechtigten Gemeindeeinwohnern. Zuständig ist jene
-Gemeinde, in der die versicherte Person ihren zivilrechtlichen Wohnsitz
-hat. *
+c. * die Mitwirkung bei der Überprüfung der wirtschaftlichen Leistungsfähigkeit der Antragsteller im Einzelfall;
 2
 
 851.11
+d.
+
+die Mitwirkung bei der Information der Bevölkerung über die Möglichkeit der Prämienverbilligung in der Krankenversicherung
+zusammen mit der zuständigen kantonalen Stelle.
+
+3
+
+Die Einwohnergemeinden übernehmen uneinbringliche Prämien- und
+Kostenanteile der obligatorischen Krankenpflegeversicherung. Zuständig
+ist jene Gemeinde, in der die versicherte Person ihren zivilrechtlichen
+Wohnsitz hat. *
+4
+
+Hat eine Gemeinde die uneinbringlichen Kosten gemäss Absatz 3 übernommen und erstattet der Versicherer dem Kanton nachträglich einen Teil
+zurück, so ist der Betrag der betroffenen Gemeinde weiterzuleiten. *
 2. Prämienverbilligung
-2.1. Prämienverbilligungsbeiträge
+2.1. Kantonale Richtprämien *
 Art. 5 *
 
-...
+Festlegung *
 
+1
+
+Die kantonalen Richtprämien für Erwachsene und junge Erwachsene
+entsprechen 90 Prozent der vom Eidgenössischen Departement des Innern
+festgelegten
+kantonalen
+Durchschnittsprämien
+(inkl.
+Unfalldeckung). *
+2
+
+Die kantonalen Richtprämien für Kinder, welche am 1. Januar des Anspruchsjahres 18 Jahre und jünger sind, entsprechen den vom Eidgenössischen Departement des Innern festgelegten kantonalen Durchschnittsprämien (inkl. Unfalldeckung). *
+3
+
+Bei Personen, welche Ergänzungsleistungen zur AHV/IV beziehen oder
+Empfänger von Unterstützungsleistungen der Gemeinden sind, gelten die
+vom Eidgenössischen Departement des Innern festgelegten kantonalen
+Durchschnittsprämien (inkl. Unfalldeckung) als kantonale Richtprämien. *
+
+3
+
+851.11
 2.2. Anspruchsberechtigung
 Art. 6
 
@@ -161,10 +158,8 @@ Anspruchsberechtigte Personen
 
 Anspruch auf Prämienverbilligung der Grundversicherung haben unter
 Vorbehalt abweichender Bestimmungen steuerpflichtige Personen, die
-am 1. Januar des Jahres, für welches die Prämienverbilligung geltend
-gemacht wird, ihren primären steuerrechtlichen Wohnsitz oder Aufenthalt
-im Kanton hatten, einem vom Bund anerkannten Krankenversicherer
-angeschlossen sind und die Voraussetzungen dieser Verordnung erfüllen.
+am 1. Januar des Jahres, für welches die Prämienverbilligung geltend ge macht wird, ihren primären steuerrechtlichen Wohnsitz oder Aufenthalt im
+Kanton hatten, einem vom Bund anerkannten Krankenversicherer angeschlossen sind und die Voraussetzungen dieser Verordnung erfüllen.
 2
 
 Massgebend für die Beurteilung des Anspruchs sind die persönlichen,
@@ -172,133 +167,147 @@ familiären und wirtschaftlichen Verhältnisse am 1. Januar des Jahres, für
 welches die Prämienverbilligung geltend gemacht wird. Im Laufe des
 Jahres eingetretene Änderungen werden im Folgejahr berücksichtigt. Im
 Todesfall erlischt der Anspruch auf Prämienverbilligung bereits mit Beginn
-des darauffolgenden Monats; auf eine Rückerstattung bereits
-ausbezahlter Prämienverbilligungen gemäss Art. 16 dieser Verordnung
-wird in diesem Fall verzichtet. *
+des darauffolgenden Monats; auf eine Rückerstattung bereits ausbezahlter Prämienverbilligungen gemäss Art. 16 dieser Verordnung wird in diesem Fall verzichtet. *
 3
 
-Personen, die gemeinsam besteuert
-Gesamtanspruch auf Prämienverbilligung.
+Personen, die gemeinsam besteuert werden, haben einen Gesamtanspruch auf Prämienverbilligung.
+4
+
+Bei nicht gemeinsam besteuerten Eltern hat jener Elternteil Anspruch
+auf Prämienverbilligung für Kinder, welchem der Abzug gemäss Art. 37
+Abs. 1 Bst. a des Steuergesetzes (StG)3) zusteht. Massgebend für die Beurteilung ist der 31. Dezember des Jahres, welches dem Anspruchsjahr
+vorausgeht. *
 Art. 7 *
 
-werden,
-
-haben
-
-einen
-
-Anspruchsvoraussetzungen
+Anspruchsvoraussetzungen und Mindestanspruch *
 
 1
 
-Anspruch auf Prämienverbilligung der Grundversicherung besteht,
-soweit die kantonalen Durchschnittsprämien für Erwachsene, junge
-Erwachsene und Kinder der Krankenpflegegrundversicherung samt
-Unfalldeckung den gesetzlichen Selbstbehalt des anrechenbaren
-Einkommens übersteigen. Bei Kindern und jungen Erwachsenen in
-Ausbildung mit einem anrechenbaren Einkommen bis Fr. 50 000.– darf
-die Prämienverbilligung 50 Prozent der kantonalen Durchschnittsprämie
-nicht unterschreiten (Mindestanspruch). Das anrechenbare Einkommen
-entspricht dem steuerbaren Einkommen: *
-a.
-unter Abzug eines Betrags von Fr. 1 000.– pro Person mit
-Kinderprämie;
-3
-
-851.11
-b. * unter Aufrechnung von: Sonderabzug und Sozialabzug für die
-Steuerberechnung, 10 Prozent des steuerbaren Vermögens,
-Zweitverdienerabzug, Abzug von Renten aus beruflicher Vorsorge
-und privater Versicherung, allfälliger Liegenschaftsverlust,
-Schuldzinsenabzug, Abzug für gemeinnützige Zuwendungen sowie
-für Beiträge und Einkaufssummen an die Säule 3a und
-Einkaufssummen an die 2. Säule. Bei Steuerpflichtigen ohne
-Einzahlungen in die 2. Säule ist die Aufrechnung für Einzahlungen in
-die Säule 3a angemessen herabzusetzen.
+Anspruch auf Prämienverbilligung besteht, soweit die kantonale Richtprämie den gesetzlichen Selbstbehalt des anrechenbaren Einkommens
+übersteigt und das anrechenbare Einkommen weniger als Fr. 50 000.–
+beträgt. *
+a. * …
+b. * …
 2
 
-Den Versicherten wird die Differenz zwischen dem gesetzlichen
-Selbstbehalt des anrechenbaren Einkommens und der kantonalen
-Durchschnittsprämie vergütet. Kindern und jungen Erwachsenen in
-Ausbildung mit einem anrechenbaren Einkommen bis Fr. 50 000.– wird
-mindestens 50 Prozent der kantonalen Durchschnittsprämie vergütet. *
+Für Personen, welche Anspruch auf eine Prämienverbilligung für Kinder
+haben, erhöht sich das anrechenbare Einkommen um Fr. 20 000.–. *
+
+3)
+
+4
+
+GDB 641.4
+
+851.11
 3
 
-Massgebend
-ist
-die
-letzte
-definitive
-und
-rechtskräftige
-Steuerveranlagung zum Zeitpunkt der Verfügung über die
-Prämienverbilligung. Für Neuzuzüger und neu in die Steuerpflicht
-Eintretende ist die Deklaration für die erste Steuerperiode massgebend. *
+Junge Erwachsene in Ausbildung, welche über ein anrechenbares Einkommen von weniger als Fr. 25 000.– verfügen, erhalten mindestens eine
+Prämienverbilligung von 50 Prozent der kantonalen Richtprämie (Mindestanspruch). *
+4
+
+Personen, welche Anspruch auf eine Prämienverbilligung für Kinder haben und über ein anrechenbares Einkommen von weniger als
+Fr. 50 000.– verfügen, erhalten mindestens eine Prämienverbilligung von
+50 Prozent der kantonalen Richtprämie (Mindestanspruch) pro Kind. *
+5
+
+Personen, welche Anspruch auf eine Prämienverbilligung für Kinder haben und über ein anrechenbares Einkommen von weniger als
+Fr. 50 000.– verfügen, erhalten ab dem vierten Kind die maximale Prämienverbilligung für diese Kinderprämien. *
+6
+
+Die Berechnung der Prämienverbilligung erfolgt aufgrund der letzten definitiven und rechtskräftigen Steuerveranlagung (Bemessungsperiode),
+die zum Zeitpunkt der Verfügung über die Prämienverbilligung im Kanton
+bekannt ist. Für Neuzuzüger, neu in die Steuerpflicht Eintretende und neu
+gemeinsam oder separat besteuerte Personen soll im ersten Anspruchsjahr auf die Deklaration für die erste Steuerperiode abgestellt werden. Nötigenfalls kann die Prämienverbilligung auch ermessensweise festgelegt
+werden, dabei sind insbesondere Einkommen, Vermögen und Lebensaufwand zu berücksichtigen. *
+7
+
+Das Anspruchsjahr entspricht dem Jahr, für welches die Krankenkassenprämien geschuldet sind. *
+Art. 7a *
+
+Anrechenbares Einkommen
+
+1
+
+Das anrechenbare Einkommen errechnet sich wie folgt:
+a.
+das Total der Einkünfte (Art. 18 bis 20, Art. 21, Art. 22 Abs. 1, Art.
+22a, Art. 23, Art. 24 (ohne Kapitalleistungen aus Vorsorge gemäss
+Art. 40 StG), Art. 25, Art. 29 bis 34 und Art. 35 Abs. 1 Bst. d (ohne
+Einkäufe) und f StG);
+b.
+unter Abzug der Berufsauslagen bei unselbstständiger Erwerbstätigkeit (Art. 28 StG);
+c.
+unter Abzug der Unterhaltsbeiträge und dauernden Lasten (Art. 35
+Abs. 1 Bst. b und c StG);
+d.
+unter Abzug der Versicherungsprämien und Zinsen von Sparkapitalien (Art. 35 Abs. 1 Bst. g StG);
+e.
+unter Abzug der Krankheits-, Unfall- und Invaliditätskosten (Art. 35
+Abs. 1 Bst. h und i StG);
+f.
+unter Abzug der Kinderbetreuungskosten durch Dritte (Art. 35 Abs. 1
+Bst. l StG);
+5
+
+851.11
+g.
+h.
+i.
+j.
+k.
+
+unter Abzug eines Betrags von Fr. 7 000.– für verheiratete Paare,
+die in ungetrennter Ehe leben;
+unter Abzug eines Betrags von Fr. 7 000.– pro Kind für Personen,
+welche Anspruch auf eine Prämienverbilligung für Kinder haben;
+unter Aufrechnung von 10 Prozent des steuerbaren Vermögens (Art.
+43 bis 54 StG);
+unter Aufrechnung eines allfälligen Liegenschaftsverlusts (Art. 23
+abzüglich Art. 34 Abs. 2 und 3 StG);
+bestehen Einkünfte aus Liegenschaften (Art. 23 und Art. 34 Abs. 2
+bis 4 StG), so können die Schuldzinsen (Art. 35 Abs. 1 Bst. a StG)
+bis zu dem Betrag in Abzug gebracht werden, welcher diesen Einkünften aus Liegenschaften entspricht.
+
 Art. 8
 
 Sonderfälle
 
 1
 
-Bei Personen, welche Ergänzungsleistungen zur AHV/IV beziehen oder
-Empfänger von Unterstützungsleistungen der Gemeinden sind, wird die
-vom Eidgenössischen Departement des Innern festgelegte kantonale
-Durchschnittsprämie ausgerichtet. Die Auszahlung erfolgt bei
-Empfängerinnen und Empfängern von Ergänzungsleistungen monatlich
-zusammen mit der Rente. Auf eine Rückerstattungspflicht gemäss Art. 16
-dieser Verordnung wird bei unterjährigem Beginn des EL-Anspruchs
-verzichtet.
-Bei
-Empfängerinnen
-und
-Empfängern
-von
-Unterstützungsleistungen der Gemeinde erfolgt die Auszahlung
-nachschüssig unmittelbar an die Gemeinde.
+Personen, welche Ergänzungsleistungen zur AHV/IV beziehen oder
+Empfänger von Unterstützungsleistungen der Gemeinden sind, haben Anspruch auf die kantonale Richtprämie für die Zeit, in welcher Ergänzungsoder Unterstützungsleistungen erbracht werden. *
 2
 
 Quellensteuerpflichtige, welche im Anspruchsjahr im Kanton Wohnsitz
-oder Aufenthalt haben, haben Anrecht auf den Pro-Rata-Anteil des
-Prämienverbilligungsbeitrages. Massgebend bei der Beitragsberechnung
-sind die Monate der Erwerbstätigkeit und 75 Prozent des auf ein Jahr
-umgerechneten,
-der
-Quellensteuer
-unterliegenden
-BruttoErwerbseinkommens.
+oder Aufenthalt haben, haben Anrecht auf den Pro-Rata-Anteil des Prämienverbilligungsbeitrages. Massgebend bei der Beitragsberechnung sind
+die Monate der Erwerbstätigkeit und 75 Prozent des auf ein Jahr umgerechneten, der Quellensteuer unterliegenden Brutto-Erwerbseinkommens. *
 3
 
-Asylsuchende, vorläufig Aufgenommene und Schutzbedürftige, bei
-denen der Bund die Krankenkassenprämie übernimmt, haben keinen
-Anspruch auf Prämienverbilligung. *
-
+Asylsuchende, vorläufig Aufgenommene und Schutzbedürftige, bei denen der Bund die Krankenkassenprämie übernimmt, haben keinen Anspruch auf Prämienverbilligung. *
 4
 
-851.11
-4
-
-Personen, die durch besondere Verhältnisse (Naturereignisse,
-Todesfall, Unglück, Krankheit, Arbeitslosigkeit usw.) in ihrer
-Zahlungsfähigkeit stark beeinträchtigt sind, können beantragen, dass
-ihnen
-eine
-Prämienverbilligung
-nach
-der
-wirtschaftlichen
-Leistungsfähigkeit im Anspruchsjahr ausbezahlt wird.
+Personen, die durch Naturereignisse, Todesfall, Unfall, Krankheit oder
+Arbeitslosigkeit in ihrer Zahlungsfähigkeit stark beeinträchtigt sind, können beantragen, dass ihnen eine Prämienverbilligung nach der wirtschaftlichen Leistungsfähigkeit im Anspruchsjahr ausbezahlt wird. *
 5
 
-Entsprechen das anrechenbare Einkommen und Vermögen
-offensichtlich nicht der wirtschaftlichen Leistungsfähigkeit des
-Antragsstellers bzw. der Antragsstellerin oder fehlen Steuerwerte, so
-kann die Prämienverbilligung auf Antrag der Gemeinde ermessensweise
-festgelegt
-werden,
-wobei
-insbesondere
-Erfahrungszahlen,
-Vermögensentwicklung und Lebensaufwand berücksichtigt werden.
+Entsprechen die Steuerfaktoren der Bemessungsperiode offensichtlich
+nicht den wirtschaftlichen Verhältnissen im Anspruchsjahr, kann die zuständige kantonale Stelle die Prämienverbilligung von Amtes wegen oder
+auf Antrag ermessensweise festlegen. Dabei sind insbesondere Erfahrungszahlen, Vermögensentwicklung und Lebensaufwand zu berücksichtigen. *
+
+6
+
+851.11
+6
+
+Zeigt sich, dass die definitiven und rechtskräftigen Steuerfaktoren des
+Anspruchsjahres offensichtlich höher sind als die Steuerfaktoren der Bemessungsperiode, kann die zu Unrecht ausgerichtete Prämienverbilligung
+von der zuständigen kantonalen Stelle nachträglich zurückgefordert werden. *
+7
+
+Offensichtlich ist eine Veränderung insbesondere, wenn die Diskrepanz
+zwischen den Einkommensverhältnissen des Anspruchsjahres verglichen
+mit den wirtschaftlichen Verhältnissen der Bemessungsperiode mindestens 25 Prozent beträgt. *
 2.3. Verfahren
 Art. 9 *
 
@@ -306,47 +315,50 @@ Prämienverbilligungsverfügung
 
 1
 
-Die zuständige kantonale Stelle stellt allen auf Grund der Steuerdaten
-anspruchsberechtigten Personen bis Ende März des Jahres eine
-Prämienverbilligungsverfügung zu. Die Verfügung enthält die Berechnung
-der Prämienverbilligung für das Anspruchsjahr, die Kontrollangaben zur
-Vermeidung von Doppelbezügen und zur Auszahlung der Beiträge sowie
-den Hinweis auf die Einsprachemöglichkeit. *
+Die Prämienverbilligungsverfügung enthält die Berechnung der Prämienverbilligung für das Anspruchsjahr, die Kontrollangaben zur Vermeidung
+von Doppelbezügen und zur Auszahlung der Beiträge an den Versicherer
+sowie eine Rechtsmittelbelehrung. *
 2
 
-Die zuständige kantonale Stelle veranlasst im Einzelfall notwendige
-Zusatzabklärungen. Sie hat dabei auf die Folge der Anspruchsverwirkung
-hinzuweisen, wenn verlangte Angaben nicht fristgerecht erstattet werden.
+Die zuständige kantonale Stelle veranlasst im Einzelfall notwendige Zusatzabklärungen. Sie hat dabei auf die Folge der Anspruchsverwirkung
+hinzuweisen, wenn verlangte Angaben nicht fristgerecht eingereicht werden. *
 3
 
-Versicherte, welche keine Prämienverbilligungsverfügung erhalten
-haben, können bei der zuständigen kantonalen Stelle ein Antragsformular
-verlangen.
+…*
+
 Art. 10 *
 
 Antragstellung und Fristen
 
 1
 
-Die ausgefüllten Antragsformulare sind zusammen mit den nötigen
-Unterlagen in der Regel bis 31. Mai des Jahres, für das die
-Prämienverbilligung geltend gemacht wird, bei der zuständigen
-kantonalen Stelle einzureichen.
+Die zuständige kantonale Stelle stellt allen voraussichtlich anspruchsberechtigten Personen bis Mitte Dezember des dem Anspruchsjahr vorangehenden Jahr ein vorgedrucktes Anmeldeformular zu. *
 2
 
-Die zuständigen Stellen der Einwohnergemeinden haben die
-Antragsformulare für sozialhilfeberechtigte Personen bis 31. Oktober bei
-der zuständigen kantonalen Stelle einzureichen.
-
-5
-
-851.11
+Versicherte, welche kein vorgedrucktes Anmeldeformular erhalten haben, können bei der zuständigen kantonalen Stelle ein Antragsformular
+verlangen. *
 3
 
-Werden Ansprüche nicht fristgerecht geltend gemacht oder die
-erforderlichen Angaben nicht fristgerecht erstattet und liegen dafür keine
-besonderen Gründe vor, so gelten die Ansprüche auf Prämienverbilligung
-als verwirkt.
+Die ausgefüllten Anmelde- oder Antragsformulare sind zusammen mit
+den nötigen Unterlagen bis 31. Mai des Jahres, für das die Prämienverbilligung geltend gemacht wird, bei der zuständigen kantonalen Stelle einzureichen. *
+4
+
+Ebenfalls bis 31. Mai sind Anträge auf Prämienverbilligung nach der wirtschaftlichen Leistungsfähigkeit im Sinne von Art. 8 Abs. 4 dieser Verordnung einzureichen. Treten die genannten Ereignisse später ein, so können sie erst im Folgejahr berücksichtigt werden. *
+7
+
+851.11
+5
+
+Personen, welche das vollständig ausgefüllte und unterschriebene Anmeldeformular gemäss Absatz 1 bis 15. Januar des Anspruchsjahres an
+die zuständige kantonale Stelle einreichen, erhalten bis Ende März desselben Jahres eine Prämienverbilligungsverfügung. *
+6
+
+Die zuständigen Stellen der Einwohnergemeinden haben die Antragsformulare für sozialhilfeberechtigte Personen und für Personen, welche Ereignisse im Sinne von Art. 8 Abs. 4 dieser Verordnung geltend machen,
+bis 31. Oktober bei der zuständigen kantonalen Stelle einzureichen. *
+7
+
+Werden Ansprüche nicht fristgerecht geltend gemacht oder die erforderlichen Angaben nicht fristgerecht eingereicht und liegen dafür keine besonderen Gründe vor, so gelten die Ansprüche auf Prämienverbilligung
+als verwirkt. *
 Art. 11 *
 
 …
@@ -362,8 +374,7 @@ Einsprache
 1
 
 Die anspruchsberechtigten Personen können innert 30 Tagen seit Erhalt
-der Verfügung bei der zuständigen kantonalen Stelle schriftlich und
-begründet Einsprache erheben. Die Einwendungen sind zu belegen. *
+der Verfügung bei der zuständigen kantonalen Stelle schriftlich und begründet Einsprache erheben. Die Einwendungen sind zu belegen. *
 2
 
 Die kantonale Stelle überprüft ihre Verfügung auf Grund der Einsprache.
@@ -376,80 +387,141 @@ Auszahlung
 
 1
 
-Ist die Verfügung nach Art. 9 oder der Einspracheentscheid nach Art. 13
-dieser Verordnung in Rechtskraft erwachsen, so veranlasst die
-zuständige kantonale Stelle die Verrechnung der Prämienverbilligung mit
-den
-im
-Kanton
-geschuldeten
-Steuern,
-sofern
-sich
-die
-Anspruchsberechtigten nicht innert 30 Tagen ab Zustellung der Verfügung
-dagegen aussprechen. Die Auszahlung eines allfälligen Überschusses
-erfolgt an die Versicherten oder allenfalls an Dritte. *
+Ist die Verfügung in Rechtskraft erwachsen, so veranlasst die zuständige kantonale Stelle die Auszahlung der Prämienverbilligung an den Versicherer oder allenfalls an Dritte. *
 2
 
-In besonderen Fällen kann die Auszahlung an den zuständigen
-Versicherer erfolgen, sofern dieser bei der zuständigen kantonalen Stelle
-Prämienzahlungsrückstände geltend gemacht hat.
+Ist die Prämienverbilligung gemäss Absatz 1 an verschiedene Versicherer auszuzahlen, wird die Prämienverbilligung im gleichen Verhältnis an
+die Versicherer ausbezahlt wie sich die kantonalen Richtprämien
+zusammensetzen, welche für die Berechnung der Prämienverbilligung
+massgebend waren. *
+
+8
+
+851.11
 3
 
-Die Auszahlung erfolgt an die Einwohnergemeinden, sofern diese die
-Prämien der Anspruchsberechtigten bevorschussen.
+Ungeachtet der Regelung in Absatz 2 ist der Mindestanspruch gemäss
+Art. 2 Abs. 3 EG KVG und Art. 7 Abs. 3 und 4 dieser Verordnung immer
+an den Versicherer zu zahlen, bei welchem die Kinder und jungen Erwachsenen versichert sind. Kommt auf diese Weise die Auszahlung des
+Mindestanspruches zum Tragen, so sind die übrigen Prämienverbilligungen gemäss Absatz 2 anteilsmässig zu kürzen. *
 4
 
-Für Leistungen nach dieser Verordnung sind weder Vergütungs- noch
-Verzugszinsen geschuldet.
+Die auszuzahlende Prämienverbilligung ist so auf den Betrag aufzurunden, dass er einer monatlichen Prämienverbilligung entspricht, welche auf
+fünf Rappen gerundet ist. *
 5
 
+Für Leistungen nach dieser Verordnung sind weder Vergütungs- noch
+Verzugszinsen geschuldet. *
 6
 
 Beiträge unter Fr. 100.– werden nicht ausbezahlt. *
 
-851.11
 Art. 15
 
-Auskunftspflicht und Rechtshilfe
+Auskunftspflicht *
 
 1
 
-Wer Anspruch auf Prämienverbilligung geltend macht, hat alle
-erforderlichen Auskünfte zu erteilen und Unterlagen vorzulegen sowie
-eingetretene Änderungen in der Anspruchsberechtigung sofort der
-zuständigen kantonalen Stelle zu melden. Soweit erforderlich, sind
-Krankenversicherer, Behörden und Amtsstellen sowie weitere Personen
-zur Auskunftserteilung zu ermächtigen.
+Wer Anspruch auf Prämienverbilligung geltend macht, hat alle erforderlichen Auskünfte zu erteilen und Unterlagen vorzulegen sowie eingetretene
+Änderungen in der Anspruchsberechtigung sofort der zuständigen kantonalen Stelle zu melden. *
 2
 
-Die Amtsstellen des Kantons und der Gemeinden, insbesondere die
-kantonale Ausgleichskasse und die Steuerverwaltungen, sowie die
-Versicherer sind gegenüber den mit der Durchführung dieser
-Verordnungsbestimmungen
-betrauten
-zuständigen
-Stelle
-zur
-unentgeltlichen Rechts- und Amtshilfe verpflichtet.
+Die Versicherer sind gegenüber der kantonalen Stelle für die Prämienverbilligung zu unentgeltlichen Auskunftserteilung verpflichtet. *
+Art. 15a *
+
+Amts- und Rechtshilfe
+
+1
+
+Die Behörden und Amtsstellen des Kantons und der Gemeinden sowie
+die Ausgleichskassen erteilen der zuständigen kantonalen Stelle für die
+Prämienverbilligung gemäss Art. 3 dieser Verordnung auf Ersuchen hin
+kostenlos alle erforderlichen Auskünfte. Sie können die kantonale Stelle
+von sich aus darauf aufmerksam machen, wenn sie vermuten, dass die
+Prämienverbilligung unrechtmässig ausbezahlt wird. Die gleiche Pflicht
+zur Amtshilfe haben Organe von Körperschaften und Anstalten, soweit sie
+die Aufgaben der öffentlichen Verwaltung wahrnehmen.
+2
+
+Die Steuerverwaltung hat der zuständigen kantonalen Stelle für die Prämienverbilligung die notwendigen Daten zugänglich zu machen. Sie kann
+dies durch ein Abrufeverfahren regeln.
+3
+
+Im Übrigen sind die Bestimmungen des kantonalen Datenschutzgesetzes4) sinngemäss anwendbar.
+
+4)
+
+GDB 137.1
+9
+
+851.11
+Art. 15b *
+
+Datenaustausch
+
+1
+
+Der Datenaustausch richtet sich nach den Vorgaben des Bundes über
+den Datenaustausch für die Prämienverbilligung, insbesondere nach der
+Verordnung des EDI über den Datenaustausch für die Prämienverbilligung (VDPV-EDI)5).
+2
+
+Die Versicherer melden der zuständigen kantonalen Stelle den gesamten Versichertenbestand per 1. Januar bis spätestens am 15. Februar
+jedes Jahres. Die Meldung hat die Personendaten gemäss Art. 105g der
+Verordnung über die Krankenversicherung (KVV) 6) zu enthalten.
+3
+
+Die zuständige kantonale Stelle meldet den Versicherern den gesamten
+Verfügungsbestand per 31. Dezember jedes Jahres.
+4
+
+Auf Anfrage der zuständigen kantonalen Stelle hat der Versicherer Auskunft zu erteilen, ob eine bestimmte Person bei ihm KVG-versichert ist
+oder war. Der Versicherer hat die Personendaten gemäss Art. 105g KVV
+der zuständigen kantonalen Stelle zu melden.
+5
+
+Der Versicherer erstellt die Jahresrechnung gemäss Art. 106c Abs. 3
+KVV jeweils bis zum 31. März des darauffolgenden Jahres.
+6
+
+Die Ausgleichskasse meldet der zuständigen kantonalen Stelle in der
+ersten Arbeitswoche des Kalenderjahres alle Personen, welche Ergänzungsleistungen zur AHV/IV beziehen (Bestandesliste). Am Anfang jeden
+Monats meldet die Ausgleichskasse alle Zu- und Abgänge sowie weitere
+Mutationen des vergangenen Monats. Die Meldung hat die Personendaten gemäss Art. 105g KVV zu enthalten.
 Art. 16
 
 Rückerstattungspflicht
 
 1
 
-Unrechtmässig ausbezahlte Prämienbeiträge sind von der Person,
-Behörde oder Stelle zurückzuerstatten, welche sie bezogen hat.
+Unrechtmässig ausbezahlte Prämienbeiträge sind von der Person, Behörde oder Stelle zurückzuerstatten, welche sie bezogen hat.
 2
 
-Die Rückforderung verjährt ein Jahr nach dem Tag, an dem die
-zuständige kantonale Stelle Kenntnis von der Unrechtmässigkeit hat,
-spätestens aber fünf Jahre nach Auszahlung der Prämienbeiträge.
+Eine zu Unrecht ausgerichtete Prämienverbilligung gemäss Art. 8 Abs. 6
+dieser Verordnung ist von der anspruchsberechtigten Person zurückzuerstatten. *
 3
 
+Die Rückforderung verjährt ein Jahr nach dem Tag, an dem die zuständige kantonale Stelle Kenntnis von der Unrechtmässigkeit hat, spätestens
+aber fünf Jahre nach Auszahlung der Prämienbeiträge. *
+4
+
 Wird die Rückforderung aus einer strafbaren Handlung hergeleitet, für
-welche das Strafrecht eine längere Verjährungsfrist vorsieht, so gilt diese.
+welche das Strafrecht eine längere Verjährungsfrist vorsieht, so gilt diese. *
+5)
+6)
+
+10
+
+SR 832.102.2
+SR 832.102
+
+851.11
+5
+
+Wird die Krankenpflegeversicherung infolge Militärdienstes sistiert, so
+besteht für diese Zeit kein Anspruch auf eine Prämienverbilligung. Allfällig
+bereits ausgerichtete Prämienverbilligungen müssen die Versicherer der
+zuständigen kantonalen Stelle zurückerstatten. *
 2.4. Rechtsschutz
 Art. 17
 
@@ -458,13 +530,7 @@ Rechtsschutz bei der Prämienverbilligung
 1
 
 Gegen Einspracheentscheide sowie Rückerstattungsentscheide gemäss
-Art. 13 und 16 dieser Verordnung kann innert 30 Tagen schriftlich und
-begründet beim kantonalen Verwaltungsgericht Beschwerde erhoben
-werden.
-
-7
-
-851.11
+Art. 13 und 16 dieser Verordnung kann innert 30 Tagen schriftlich und begründet beim kantonalen Verwaltungsgericht Beschwerde erhoben werden.
 3. Schluss- und Übergangsbestimmungen
 Art. 18
 
@@ -475,17 +541,27 @@ Aufhebung bisherigen Rechts
 Mit Inkrafttreten dieser Verordnung werden aufgehoben:
 a.
 die Vollziehungsverordnung zum Krankenversicherungsgesetz vom
-21. Dezember 19953);
+21. Dezember 19957);
 b.
 die Ausführungsbestimmungen über die Prämienverbilligung in der
-Krankenversicherung vom 27. Februar 19964).
+Krankenversicherung vom 27. Februar 19968).
 Art. 19
 1
 
+7)
+8)
+9)
+
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt. 5)
+Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt. 9)
 
+OGS 1995, 102, OGS 1997, 53, OGS 1999, 7
+OGS 1997, 4, OGS 1997, 62, OGS 1999, 14
+Vom Regierungsrat rückwirkend auf 1. Januar 1999 in Kraft gesetzt
+11
+
+851.11
 Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 1999, 65
 geändert durch
@@ -506,17 +582,11 @@ Abs. 2, Art. 9 bis 12 und Art. 14 Abs. 1 seit 1. Januar 2007 (OGS 2005,
 vom 27. Januar 2011, in Kraft rückwirkend seit 1. Januar 2011 (OGS
 2011, 10 und 17),
 - Nachtrag zum Steuergesetz vom 1. Juli 2011, in Kraft seit 1. Januar
-2012 (OGS 2011, 86 und 59)
+2012 (OGS 2011, 86 und 59),
+- Nachtrag zum Einführungsgesetz zum Krankenversicherungsgesetz
+vom 25. April 2013, in Kraft seit 1. Januar 2014 (OGS 2013, 27 und 32)
 
-3
-4
-5
-
-8
-
-OGS 1995, 102, OGS 1997, 53, OGS 1999, 7
-OGS 1997, 4, OGS 1997, 62, OGS 1999, 14
-Vom Regierungsrat rückwirkend auf 1. Januar 1999 in Kraft gesetzt
+12
 
 851.11
 
@@ -557,6 +627,18 @@ Fundstelle
 25.01.2008
 25.01.2008
 01.07.2011
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
 
 01.01.1999
 01.01.2000
@@ -584,6 +666,18 @@ Fundstelle
 01.01.2008
 01.01.2008
 01.01.2012
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
 
 Erlass
 Art. 1 Abs. 2
@@ -611,6 +705,18 @@ Art. 14 Abs. 1
 Art. 7 Abs. 1
 Art. 7 Abs. 2
 Art. 7 Abs. 1, b.
+Art. 1 Abs. 1, c.
+Art. 1 Abs. 1, d.
+Art. 3 Abs. 1, d.
+Art. 3 Abs. 1, e.
+Art. 4 Abs. 3
+Art. 4 Abs. 4
+Titel 2.1.
+Art. 5
+Art. 5 Abs. 1
+Art. 5 Abs. 2
+Art. 5 Abs. 3
+Art. 6 Abs. 4
 
 Erstfassung
 geändert
@@ -638,6 +744,18 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+Titel geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 OGS 1999, 65
 OGS 1999, 125
@@ -665,8 +783,267 @@ OGS 2007, 6
 OGS 2008, 13
 OGS 2008, 13
 OGS 2011, 86
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+13
 
-9
+851.11
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+
+Art. 7
+Art. 7 Abs. 1
+Art. 7 Abs. 1, a.
+Art. 7 Abs. 1, b.
+Art. 7 Abs. 2
+Art. 7 Abs. 3
+Art. 7 Abs. 4
+Art. 7 Abs. 5
+Art. 7 Abs. 6
+Art. 7 Abs. 7
+Art. 7a
+Art. 8 Abs. 1
+Art. 8 Abs. 2
+Art. 8 Abs. 4
+Art. 8 Abs. 5
+Art. 8 Abs. 6
+Art. 8 Abs. 7
+Art. 9 Abs. 1
+Art. 9 Abs. 2
+Art. 9 Abs. 3
+Art. 10 Abs. 1
+Art. 10 Abs. 2
+Art. 10 Abs. 3
+Art. 10 Abs. 4
+Art. 10 Abs. 5
+Art. 10 Abs. 6
+Art. 10 Abs. 7
+Art. 14 Abs. 1
+Art. 14 Abs. 2
+Art. 14 Abs. 3
+Art. 14 Abs. 4
+Art. 14 Abs. 5
+Art. 14 Abs. 6
+Art. 15
+Art. 15 Abs. 1
+Art. 15 Abs. 2
+Art. 15a
+Art. 15b
+Art. 16 Abs. 2
+Art. 16 Abs. 3
+Art. 16 Abs. 4
+
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+
+14
+
+851.11
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+25.04.2013
+
+01.01.2014
+
+Art. 16 Abs. 5
+
+eingefügt
+
+OGS 2013, 27
+
+15
 
 851.11
 
@@ -682,138 +1059,445 @@ Inkrafttreten
 Fundstelle
 
 Erlass
+Art. 1 Abs. 1, c.
+Art. 1 Abs. 1, d.
 Art. 1 Abs. 2
+Art. 3 Abs. 1, d.
+Art. 3 Abs. 1, e.
 Art. 4 Abs. 2, b.
 Art. 4 Abs. 2, c.
 Art. 4 Abs. 3
+Art. 4 Abs. 3
+Art. 4 Abs. 4
+Titel 2.1.
 Art. 5
+Art. 5
+Art. 5 Abs. 1
+Art. 5 Abs. 2
+Art. 5 Abs. 3
 Art. 6 Abs. 2
 Art. 6 Abs. 2
+Art. 6 Abs. 4
 Art. 7
 Art. 7
+Art. 7
 Art. 7 Abs. 1
 Art. 7 Abs. 1
 Art. 7 Abs. 1
+Art. 7 Abs. 1
+Art. 7 Abs. 1, a.
+Art. 7 Abs. 1, b.
 Art. 7 Abs. 1, b.
 Art. 7 Abs. 2
+Art. 7 Abs. 2
 Art. 7 Abs. 3
+Art. 7 Abs. 3
+Art. 7 Abs. 4
+Art. 7 Abs. 5
+Art. 7 Abs. 6
+Art. 7 Abs. 7
+
+28.01.1999
+25.04.2013
+25.04.2013
+16.12.1999
+25.04.2013
+25.04.2013
+02.12.2005
+02.12.2005
+02.12.2005
+25.04.2013
+25.04.2013
+25.04.2013
+16.12.1999
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+16.12.1999
+02.12.2005
+25.04.2013
+18.01.2005
+26.01.2007
+25.04.2013
+16.12.1999
+27.01.2000
+25.01.2008
+25.04.2013
+25.04.2013
+01.07.2011
+25.04.2013
+25.01.2008
+25.04.2013
+02.12.2005
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+
+01.01.1999
+01.01.2014
+01.01.2014
+01.01.2000
+01.01.2014
+01.01.2014
+01.01.2007
+01.01.2007
+01.01.2006
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2000
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2000
+01.01.2006
+01.01.2014
+01.01.2005
+01.01.2007
+01.01.2014
+01.01.2000
+01.01.2000
+01.01.2008
+01.01.2014
+01.01.2014
+01.01.2012
+01.01.2014
+01.01.2008
+01.01.2014
+01.01.2006
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+
+Erstfassung
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+aufgehoben
+Titel geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+totalrevidiert
+totalrevidiert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+OGS 1999, 65
+OGS 2013, 27
+OGS 2013, 27
+OGS 1999, 125
+OGS 2013, 27
+OGS 2013, 27
+OGS 2005, 85
+OGS 2005, 85
+OGS 2005, 85
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 1999, 125
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 1999, 125
+OGS 2005, 85
+OGS 2013, 27
+OGS 2005, 12
+OGS 2007, 6
+OGS 2013, 27
+OGS 1999, 125
+OGS 2000, 15
+OGS 2008, 13
+OGS 2013, 27
+OGS 2013, 27
+OGS 2011, 86
+OGS 2013, 27
+OGS 2008, 13
+OGS 2013, 27
+OGS 2005, 85
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+
+16
+
+851.11
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 7a
+Art. 8 Abs. 1
+Art. 8 Abs. 2
 Art. 8 Abs. 3
+Art. 8 Abs. 4
+Art. 8 Abs. 5
+Art. 8 Abs. 6
+Art. 8 Abs. 7
 Art. 9
 Art. 9 Abs. 1
+Art. 9 Abs. 1
+Art. 9 Abs. 2
+Art. 9 Abs. 3
 Art. 10
+Art. 10 Abs. 1
+Art. 10 Abs. 2
+Art. 10 Abs. 3
+Art. 10 Abs. 4
+Art. 10 Abs. 5
+Art. 10 Abs. 6
+Art. 10 Abs. 7
 Art. 11
 Art. 12
 Art. 13 Abs. 1
 Art. 14 Abs. 1
 Art. 14 Abs. 1
+Art. 14 Abs. 1
+Art. 14 Abs. 2
+Art. 14 Abs. 3
+Art. 14 Abs. 4
 Art. 14 Abs. 5
+Art. 14 Abs. 5
+Art. 14 Abs. 6
+Art. 15
+Art. 15 Abs. 1
+Art. 15 Abs. 2
+Art. 15a
+Art. 15b
+Art. 16 Abs. 2
+Art. 16 Abs. 3
+Art. 16 Abs. 4
 
-28.01.1999
-16.12.1999
+25.04.2013
+25.04.2013
+25.04.2013
 02.12.2005
-02.12.2005
-02.12.2005
-16.12.1999
-16.12.1999
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
 02.12.2005
 18.01.2005
+25.04.2013
+25.04.2013
+25.04.2013
+02.12.2005
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+02.12.2005
+02.12.2005
+02.12.2005
+02.12.2005
 26.01.2007
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
 16.12.1999
-27.01.2000
-25.01.2008
-01.07.2011
-25.01.2008
-02.12.2005
-02.12.2005
-02.12.2005
-18.01.2005
-02.12.2005
-02.12.2005
-02.12.2005
-02.12.2005
-02.12.2005
-26.01.2007
-16.12.1999
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
 
-01.01.1999
-01.01.2000
-01.01.2007
-01.01.2007
+01.01.2014
+01.01.2014
+01.01.2014
 01.01.2006
-01.01.2000
-01.01.2000
-01.01.2006
-01.01.2005
-01.01.2007
-01.01.2000
-01.01.2000
-01.01.2008
-01.01.2012
-01.01.2008
-01.01.2006
-01.01.2006
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
 01.01.2007
 01.01.2005
+01.01.2014
+01.01.2014
+01.01.2014
 01.01.2007
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
 01.01.2007
 01.01.2007
 01.01.2006
 01.01.2007
 01.01.2007
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
 01.01.2000
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
 
-Erstfassung
+eingefügt
 geändert
-aufgehoben
+geändert
+geändert
+geändert
 geändert
 eingefügt
+eingefügt
+totalrevidiert
+geändert
+geändert
+geändert
 aufgehoben
-geändert
-geändert
 totalrevidiert
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-totalrevidiert
-geändert
-totalrevidiert
-aufgehoben
-aufgehoben
 geändert
 geändert
 geändert
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
 
-OGS 1999, 65
-OGS 1999, 125
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
 OGS 2005, 85
-OGS 2005, 85
-OGS 2005, 85
-OGS 1999, 125
-OGS 1999, 125
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
 OGS 2005, 85
 OGS 2005, 12
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2005, 85
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2005, 85
+OGS 2005, 85
+OGS 2005, 85
+OGS 2005, 85
 OGS 2007, 6
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
 OGS 1999, 125
-OGS 2000, 15
-OGS 2008, 13
-OGS 2011, 86
-OGS 2008, 13
-OGS 2005, 85
-OGS 2005, 85
-OGS 2005, 85
-OGS 2005, 12
-OGS 2005, 85
-OGS 2005, 85
-OGS 2005, 85
-OGS 2005, 85
-OGS 2005, 85
-OGS 2007, 6
-OGS 1999, 125
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+17
 
-10
+851.11
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 16 Abs. 5
+
+25.04.2013
+
+01.01.2014
+
+eingefügt
+
+OGS 2013, 27
+
+18
