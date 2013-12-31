@@ -3,28 +3,23 @@ jurisdiction: "SZ"
 number: "784.100"
 title: "Gesetz über die Schiffsabgaben"
 lang: "de"
-version: "1996-01-01"
-source: "https://www.lexfind.ch/tolv/85186/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85189/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17279"
 format: "pdf"
 ---
 
 784.100
 Gesetz über die Schiffsabgaben
-(Vom 24. April 1991)
 
 1
 
-2
-
+(Vom 24. April 1991) 2
 Der Kantonsrat des Kantons Schwyz,
 gestützt auf Art. 61 und 62 des Bundesgesetzes über die Binnenschiffahrt vom
-3
-3. Oktober 1975, nach Einsicht in eine Vorlage des Regierungsrates, auf Antrag
+3. Oktober 1975,3 nach Einsicht in eine Vorlage des Regierungsrates, auf Antrag
 einer Spezialkommission,
-
 beschliesst:
-
 I. Allgemeine Bestimmungen
 §1
 
@@ -41,7 +36,6 @@ Gebühren.
 3
 Ausgenommen sind Schiffe des Bundes, des Kantons und der konzessionierten
 Schiffahrtsunternehmen.
-
 Il. Steuern
 §2
 
@@ -70,14 +64,12 @@ das laufende Jahr.
 Die Schiffssteuer wird um die Hälfte reduziert, wenn die Anmeldung zur Immatrikulation nach dem 31. August erfolgt.
 2
 
-SRSZ 31.1.2000
+SRSZ 1.1.2015
 
 1
 
 784.100
-§5
-
-4
+§54
 
 Steuertarif
 
@@ -87,61 +79,58 @@ Die jährliche Schiffssteuer beträgt:
 a) für Motor- und Fahrgastschiffe
 - Grundsteuer
 Fr.
-34.50
+38.90
 - Zuschlag je volle oder angebrochenen 1-kW-Leistung
 bis
 100 kW-Leistung
 Fr.
-3.45
+3.90
 - von 101 bis
 200 kW-Leistung
 Fr.
-4.60
+5.20
 - von 201 bis
 300 kW-Leistung
 Fr.
-5.75
+6.50
 - von 301 bis
 400 kW-Leistung
 Fr.
-6.90
+7.80
 - von 401 bis
 500 kW-Leistung
 Fr.
-8.05
+9.10
 über 500 kW-Leistung
 Fr.
-9.20
+10.35
 b) für Segelschiffe
-2
+- Grundsteuer bis und mit 15 m2 Segelfläche
 Fr.
-23.00
-- Grundsteuer bis und mit 15 m Segelfläche
-2
+26.00
+- Zuschlag je weiterer m2 Segelfläche
 Fr.
-2.30
-- Zuschlag je weiterer m Segelfläche
+2.60
 - Zuschlag für Hilfsmotoren je volle oder angebrochene
 1-kW-Leistung
 Fr.
-3.45
+3.90
 c) für Güterschiffe
 - ohne Motoren, je Tonne Nutzlast
 Fr.
-0.55
+0.60
 - mit Motoren, je Tonne Nutzlast
 Fr.
-2.30
+2.60
 d) für kennzeichnungspflichtige Ruderboote, Pedalos und
 Fr.
-23.00
+25.95
 dergleichen
-e) für Geräte wie Rammschiffe, Schwimmbagger und
-Fr.
-40.25
-dergleichen
+e) für Geräte wie Rammschiffe, Schwimmbagger und derFr.
+45.40
+gleichen
 f) für den Schiffs-Kollektivausweis
-Fr. 460.00
+Fr. 520.00
 2
 Der Kantonsrat ist ermächtigt, Steuervergünstigungen durch Verordnung zu
 beschliessen, um den Anliegen des Umweltschutzes Rechnung zu tragen.
@@ -167,16 +156,18 @@ in dem der Standortwechsel vorgenommen wurde.
 2
 Bei Rückgabe der Betriebsbewilligung vor Ablauf der Steuerperiode, bei Ausserbetriebsetzung des Schiffes oder bei Halterwechsel erfolgt keine Steuerrückerstattung. Bei Halterwechsel wird die bereits bezahlte Steuer dem neuen
 Schiffshalter angerechnet.
+
 2
 
 784.100
-§9
+§95
 
 Steuerindexierung
 
 1
 
-Die Steueransätze entsprechen dem Stand des Landesindexes der Konsumentenpreise von 123.6 Punkten am 31. Oktober 1990 (Basisindex Dezember
+Der Steuertarif nach § 5 Abs. 1 entspricht dem mittleren Jahresindex der
+Konsumentenpreise von 159.2 Punkten im Jahre 2012 (Basisindex Dezember
 1982 = 100 Punkte).
 2
 Verändert sich der Index um 10 Prozent, so ist der Kantonsrat ermächtigt, die
@@ -219,40 +210,45 @@ Vl. Schlussbestimmungen
 Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Erlasse, namentlich die §§ 14-18 der Verordnung über die Motorfahrzeugabgaben
-5
-vom 30. November 1972 aufgehoben.
-SRSZ 31.1.2000
+vom 30. November 1972 6 aufgehoben.
+
+SRSZ 1.1.2015
 
 3
 
 784.100
-§ 15
+§ 15 7
 
-Veröffentlichung, Inkrafttreten
+Referendum, Publikation, Inkrafttreten
 
 1
 
-Dieses Gesetz wird der Volksabstimmung unterbreitet.
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
+2
 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
 Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
-6
-des Inkrafttretens.
-2
-
+des Inkrafttretens.8
 1
 
-GS 18-141 mit Änderung vom 6. September 1995 (Abl 1995 1348).
+GS 18-141 mit Änderung vom 6. September 1995 (Abl 1995 1348), vom 29. Mai 2013 (GS
+23-81) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 Angenommen in der Volksabstimmung vom 20. Oktober 1991 mit 18 040 Ja gegen 10 545
 Nein (Abl 1991 1202).
 3
 SR 747.201.
 4
-Abs. 1 in der Fassung vom 6. September 1995; in Kraft getreten am 1. Januar 1996.
+Abs. 1 in der Fassung vom 29. Mai 2013.
 5
-SRSZ 782.310.
+Abs. 1 in der Fassung vom 29. Mai 2013.
 6
-Am 1. Januar 1992 in Kraft getreten (GS 18-144).
+SRSZ 782.310.
+7
+Überschrift und Abs. 1 in der Fassung vom 17. Dezember 2013.
+8
+Am 1. Januar 1992 in Kraft getreten (GS 18-144); Änderungen vom 29. Mai 2013 am 1.
+Januar 2014 (Abl 2013 2371) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013
+2974) in Kraft getreten.
 2
 
 4
