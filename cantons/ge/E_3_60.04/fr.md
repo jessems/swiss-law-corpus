@@ -1,31 +1,31 @@
 ---
 jurisdiction: "GE"
 number: "E 3 60.04"
-title: "Normes d’insaisissabilité pour l’année 2013"
+title: "Normes d’insaisissabilité pour l’année 2014"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/172458/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/172459/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31145"
 format: "pdf"
 ---
 
-Normes d’insaisissabilité pour l’année 2013
-(NI-2013)
+Normes d’insaisissabilité pour l’année 2014
+(NI-2014)
 
 E 3 60.04
 
 Tableau historique
-du 25 octobre 2012
-(Entrée en vigueur : 1 er janvier 2013)
+du 15 janvier 2014
+(Entrée en vigueur : 1 er janvier 2014)
 
 La Chambre de surveillance des Offices des poursuites et des faillites de la République et canton de Genève,
 vu les « Lignes directrices pour le calcul du minimum d’existence en matière de poursuite (minimum vital) selon l’article 93 LP » établies le 1 er juillet 2009 par la Conférence des
 préposés aux poursuites et faillites de Suisse, calculées sur l'indice fédéral (indice total) des prix à la consommation (base : décembre 2005 = 100 points) de fin décembre 2008 avec un
 indice de 103.4 points, compensant le renchérissement jusqu'à l'indice de 110 points et ne prévoyant une nouvelle adaptation des montants que si l'indice dépasse 115 points ou
-s'établit en dessous de 95 points (BlSchK 2009 p. 192 et ss);
+s'établit en-dessous de 95 points (BlSchK 2009 p. 192 et ss);
 vu l’article 93, alinéa 1, de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889,
 arrête :
-Les normes d’insaisissabilité en vigueur dans le canton de Genève dès le 1 er janvier 2013 sont les suivantes :
+Les normes d’insaisissabilité en vigueur dans le canton de Genève dès le 1 er janvier 2014 sont les suivantes :
 
 I. Montant de base mensuel
 Les frais pour l’alimentation, les vêtements et le linge y compris leur entretien, les soins corporels et de santé, l’entretien du logement, les assurances privées, les frais culturels ainsi
@@ -41,8 +41,8 @@ suivant qui doit être exclu de la saisie au sens de l’article 93 LP :
 
 3. pour un couplemarié, deux personnes
 vivant en partenariat enregistré ou
-un couple avec des enfants
 1 700 F
+un couple avec des enfants
 4. entretien des enfants
 par enfant
 jusqu’à l’âge de 10 ans
@@ -74,7 +74,7 @@ Les cotisations sociales (pour autant qu’elles n’aient pas été déjà déd
 – à l'AVS, AI, APG, assurance-maternité et aux AF;
 – à l’assurance-chômage;
 – à la caisse maladie;
-– à l’assurance-accidents;
+– à l’assurance-accident;
 – à la caisse de pension et de prévoyance;
 – aux associations professionnelles.
 Les primes à payer pour des assurances non obligatoires ne peuvent pas être prises en compte (ATF 134 III 323 et ss).
@@ -112,7 +112,7 @@ La même règle est aussi applicable aux objets de stricte nécessité pour lesq
 
 Les frais d'entretien à hauteur d'un montant maximal de 50 F par mois.
 9. Dépenses diverses
-Si, au moment de la saisie, le débiteur doit faire face de manière imminente à des dépenses supplémentaires telles que frais médicaux, médicaments, franchise, naissance et soins
+Si, au moment de la saisie, le débiteur doit faire face de manière imminente à des dépenses supplémentaires tels que frais médicaux, médicaments, franchise, naissance et soins
 apportés à des membres de sa famille, déménagement, etc., il convient de tenir compte de ces dépenses, pour autant qu'elles soient raisonnables, en augmentant temporairement le
 minimum vital du montant correspondant.
 De la même manière, si de telles dépenses apparaissent en cours de saisie, il faut aussi en tenir compte. La modification de la saisie de salaire n’interviendra que sur demande du
@@ -137,7 +137,7 @@ tenir compte d’une participation de l’enfant majeur aux frais de logement (l
 3. Prestations / indemnités payées par des tiers telles que primes, bourses, soutiens, etc. doivent être additionnées aux revenus.
 
 V. Réduction du minimum vital
-1. Les rémunérations en nature telles que le gîte, la nourriture, les vêtements de travail, etc., doivent être soustraites du minimum vital pour leur prix :
+1. Les rémunérations en nature tels que le gîte, la nourriture, les vêtements de travail, etc., doivent être soustraites du minimum vital pour leur prix :
 – la nourriture : à la moitié de sa valeur;
 – les vêtements de travail : 30 F par mois.
 2. Le remboursement des frais de voyage que le débiteur reçoit de son employeur dans la mesure où ces montants lui permettent de s’épargner les frais de repas de manière
@@ -149,10 +149,10 @@ examen de toutes les circonstances.
 
 VII. Saisie des gains
 La saisie de gains (revenu de l’activité indépendante, pourboires dans la restauration, etc.) : les présentes normes sont aussi applicables par analogie.
-Genève, le 25 octobre 2012
+Genève, le 15 janvier 2014
 Chambre de surveillance des
 Offices des poursuites et des faillites
-La présidente : Ariane Weyeneth
+La présidente : Valérie Laemmel-Juillard
 
 RSG
 
@@ -160,12 +160,12 @@ Intitulé
 
 E 3 60.04
 
-Normes d'insaisissabilité pour l'année 2013
+Normes d'insaisissabilité pour l'année 2014
 
 Modification : néant
 
 Date d'adoption
-25.10.2012
+15.01.2014
 
 Entrée en vigueur
-01.01.2013
+01.01.2014
