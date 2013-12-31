@@ -1,21 +1,23 @@
 ---
 jurisdiction: "SZ"
 number: "612.110"
-title: "Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule"
+title: "Personal- und Besoldungsgesetz für die Lehrpersonen an der Volksschule"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/84829/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/84837/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17196"
 format: "pdf-layout"
 ---
 
-# Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule[^1]
+# Personal- und Besoldungsgesetz für die Lehrpersonen an der Volksschule (PGL)
+
+1
 
 (Vom 27. Juni 2002)
 
 Der Kantonsrat des Kantons Schwyz,
 
-gestützt auf § 40 Buchstabe e der Kantonsverfassung,[^2] nach Einsicht in Bericht und Vorlage des Regierungsrates,
+nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
 
@@ -23,9 +25,9 @@ beschliesst:
 
 ###### § 1 Gegenstand
 
-<sup>1</sup> Diese Verordnung regelt das Arbeitsverhältnis und die Besoldung der an den öffentlichen Volksschulen tätigen Lehrpersonen.
+<sup>1</sup> Dieses Gesetz regelt das Arbeitsverhältnis und die Besoldung der an den öffentlichen Volksschulen tätigen Lehrpersonen.
 
-<sup>2</sup> Sie regelt ferner die Besoldung des Therapiepersonals an den öffentlichen Volksschulen. Der Regierungsrat kann das Arbeitsverhältnis des Therapiepersonals abweichend von dieser Verordnung regeln.
+<sup>2</sup> Es regelt ferner die Besoldung des Therapiepersonals an den öffentlichen Volksschulen. Der Regierungsrat kann das Arbeitsverhältnis des Therapiepersonals abweichend von dieser Verordnung regeln.
 
 ###### § 2 Ausschreibung
 
@@ -39,13 +41,13 @@ beschliesst:
 
 <sup>1</sup> Das Arbeitsverhältnis zwischen den Schulträgern und den Lehrpersonen ist öffentlich-rechtlich.
 
-<sup>2</sup> Kann dieser Verordnung oder ihren Vollzugserlassen keine Vorschrift entnommen werden, gilt ergänzend das Dienstrecht für das Kantonspersonal.
+<sup>2</sup> Kann diesem Gesetz oder seinen Vollzugserlassen keine Vorschrift entnommen werden, gilt ergänzend das Dienstrecht für das Kantonspersonal.
 
 ###### § 4 Begründung – a) Vertrag
 
 Das Arbeitsverhältnis wird durch schriftlichen Vertrag begründet.
 
-###### § 5[^3] b) Anstellungsbehörde
+###### § 5[^2] b) Anstellungsbehörde
 
 Anstellungsbehörde ist:
 
@@ -96,7 +98,7 @@ Es gilt keine Probezeit.
 
 <sup>2</sup> Beträgt die Dauer eines befristeten Arbeitsverhältnisses über zwei Jahre, kann es wie ein unbefristetes Arbeitsverhältnis gekündigt werden.
 
-###### § 12[^4] Kündigungsschutz – a) Verfahren
+###### § 12[^3] Kündigungsschutz – a) Verfahren
 
 <sup>1</sup> Die Anstellungsbehörde hat der Lehrperson vor der Kündigung das rechtliche Gehör zu gewähren.
 
@@ -133,15 +135,15 @@ Es gilt keine Probezeit.
 
 <sup>2</sup> Als wichtiger Grund gilt jeder Umstand, bei dessen Vorhandensein nach Treu und Glauben die Fortsetzung des Arbeitsverhältnisses nicht zumutbar ist.
 
-###### § 16[^5] Vorzeitige Pensionierung – a) Zeitpunkt
+###### § 16[^4] Vorzeitige Pensionierung – a) Zeitpunkt
 
 <sup>1</sup> Die Lehrpersonen können sich nach Vollendung des 59. Altersjahres unter Einhaltung der Kündigungsfrist jeweils auf Ende eines Semesters vorzeitig pensionieren lassen.
 
 <sup>2</sup> Die Anstellungsbehörde kann eine Lehrperson nach Vollendung des 63. Altersjahres und im gegenseitigen Einvernehmen in den vorzeitigen Ruhestand versetzen.
 
-###### § 17[^6] b) Überbrückungsrente
+###### § 17[^5] b) Überbrückungsrente
 
-<sup>1</sup> Lehrpersonen, die sich vorzeitig pensionieren lassen oder die vorzeitig in den Ruhestand versetzt werden, haben frühestens ab Vollendung des 63. Altersjahres Anspruch auf eine monatliche Überbrückungsrente, wenn sie nach Massgabe der Verordnung über die Pensionskasse des Kantons Schwyz eine ganze Altersrente erhalten. Der Anspruch erlischt mit Erreichen des ordentlichen AHV-Rentenalters.
+<sup>1</sup> Lehrpersonen, die sich vorzeitig pensionieren lassen oder die vorzeitig in den Ruhestand versetzt werden, haben frühestens ab Vollendung des 63. Altersjahres Anspruch auf eine monatliche Überbrückungsrente, wenn sie nach Massgabe des Gesetzes über die Pensionskasse des Kantons Schwyz[^6] eine ganze Altersrente erhalten. Der Anspruch erlischt mit Erreichen des ordentlichen AHV-Rentenalters.
 
 <sup>2</sup> Die Höhe der Überbrückungsrente entspricht grundsätzlich der maximalen AHV-Altersrente, multipliziert mit dem durchschnittlichen Beschäftigungsgrad beim Schulträger während der letzten zehn Jahre vor der Pensionierung. Besteht ein Anspruch auf eine Viertelrente, eine halbe Rente oder eine Dreiviertelrente der Eidg. Invalidenversicherung, entspricht die Höhe der Überbrückungsrente drei Vierteln, der Hälfte bzw. einem Viertel davon. Besteht ein Anspruch auf eine ganze Rente der Eidg. Invalidenversicherung, entfällt der Anspruch auf eine Überbrückungsrente.
 
@@ -378,7 +380,7 @@ Die Schulträger kommen für den Besoldungsaufwand ihrer Lehrpersonen und Stellv
 
 ###### § 47[^16] Kantonsbeiträge
 
-Die Beitragsleistung nach der Verordnung über die Volksschule setzt voraus, dass die Schulträger diese Verordnung einhalten und die Anstellungsverträge mit den Lehrpersonen und Stellvertretungen sofort nach Abschluss dem zuständigen Departement einreichen. Der Regierungsrat kürzt oder verweigert die Beitragsleistungen, wenn die Beitragsvoraussetzungen nicht eingehalten werden.
+Die Beitragsleistung nach dem Volksschulgesetz setzt voraus, dass die Schulträger dieses Gesetz einhalten und die Anstellungsverträge mit den Lehrpersonen und Stellvertretungen sofort nach Abschluss dem zuständigen Departement einreichen. Der Regierungsrat kürzt oder verweigert die Beitragsleistungen, wenn die Beitragsvoraussetzungen nicht eingehalten werden.
 
 ###### § 48[^17]
 
@@ -402,13 +404,13 @@ Forderungen aus dem Arbeitsverhältnis zwischen den Schulträgern und den Lehrpe
 
 ###### § 51 Besitzstandgarantie
 
-<sup>1</sup> Die Schulträger reihen ihre Lehrpersonen mit dem Inkrafttreten dieser Verordnung auf den 1. Januar 2003 nach den neuen Lohnansätzen ein. Bei der Einreihung sind die nach neuem Recht anrechenbaren Dienstjahre massgebend.
+<sup>1</sup> Die Schulträger reihen ihre Lehrpersonen mit dem Inkrafttreten dieses Erlasses auf den 1. Januar 2003 nach den neuen Lohnansätzen ein. Bei der Einreihung sind die nach neuem Recht anrechenbaren Dienstjahre massgebend.
 
 <sup>2</sup> Ist die Jahresbesoldung nach neuem Recht geringer als nach altem Recht, wird der Besitzstand des Jahres 2002 (Grundgehalt, Jahreszulage, Dienstalterszulagen, Teuerungszulage) garantiert. Der nach altem Recht berechnete Betrag wird so lange ausgerichtet, bis die Besoldung nach neuem Recht höher ist.
 
 ###### § 52 Aufhebung bisherigen Rechts
 
-Mit Inkrafttreten dieser Verordnung wird die Verordnung über die Besoldung der Lehrkräfte an den Volksschulen vom 20. November 1968[^18] aufgehoben.
+Mit Inkrafttreten dieses Erlasses wird die Verordnung über die Besoldung der Lehrkräfte an den Volksschulen vom 20. November 1968[^18] aufgehoben.
 
 ###### § 53 Änderung bisherigen Rechts
 
@@ -484,24 +486,24 @@ Abs. 4 - 5 werden aufgehoben.
 
 <sup>3</sup> Die Anstellungsvoraussetzungen, das Arbeitsverhältnis und die Besoldung der Lehrer richten sich nach den kantonalen Vorschriften.
 
-###### § 54 Referendum, Vollzug
+###### § 54[^21] Referendum, Publikation
 
-<sup>1</sup> Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung unterstellt.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
 <sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt.
 
 ###### § 55 Inkrafttreten
 
-Diese Verordnung tritt am 1. Januar 2003[^21] in Kraft.
+Diese Verordnung tritt am 1. Januar 2003[^22] in Kraft.
 
-[^1]: GS 20-306 mit Änderungen vom 19. Mai 2004 (PensionskassenV, GS 20-567), vom 24. Juni 2004 (GS 20-575), vom 19. Oktober 2005 (V über die Volksschule, GS 21-38b) und vom 28. März 2012 (GS 23-29).
-[^2]: SRSZ 100.000.
-[^3]: Bst. b in der Fassung vom 28. März 2012.
-[^4]: Abs. 3 in der Fassung vom 28. März 2012.
-[^5]: Abs. 1 in der Fassung vom 19. Mai 2004.
-[^6]: Fassung vom 19. Mai 2004.
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 20-306 mit Änderungen vom 19. Mai 2004 (PensionskassenV, GS 20-567), vom 24. Juni 2004 (GS 20-575), vom 19. Oktober 2005 (V über die Volksschule, GS 21-38b), vom 28. März 2012 (GS 23-29) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^2]: Bst. b in der Fassung vom 28. März 2012.
+[^3]: Abs. 3 in der Fassung vom 28. März 2012.
+[^4]: Abs. 1 in der Fassung vom 19. Mai 2004.
+[^5]: Fassung vom 19. Mai 2004.
+[^6]: SRSZ 145.210.
 [^7]: Abs. 2 und 3 in der Fassung vom 28. März 2012.
 [^8]: Überschrift in der Fassung vom 19. Oktober 2005.
 [^9]: Neu eingefügt am 19. Oktober 2005.
@@ -516,4 +518,5 @@ Diese Verordnung tritt am 1. Januar 2003[^21] in Kraft.
 [^18]: GS 15-559.
 [^19]: SRSZ 611.210.
 [^20]: SRSZ 152.100.
-[^21]: Abl 2002 2118; Änderungen vom 19. Mai 2004 und vom 24. Juni 2004 sind am 1. Januar 2005 (Abl 2004 1418, 1530), vom 19. Oktober 2005 am 1. August 2006 (Abl 2006 1058) und vom 28. März 2012 am 1. August 2013 (Abl 2012 1538) in Kraft getreten.
+[^21]: Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
+[^22]: Abl 2002 2118; Änderungen vom 19. Mai 2004 und vom 24. Juni 2004 am 1. Januar 2005 (Abl 2004 1418, 1530), vom 19. Oktober 2005 am 1. August 2006 (Abl 2006 1058), vom 28. März 2012 am 1. August 2013 (Abl 2012 1538) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
