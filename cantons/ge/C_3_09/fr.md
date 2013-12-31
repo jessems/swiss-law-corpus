@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 3 09"
 title: "Loi relative au Fonds cantonal d'art contemporain"
 lang: "fr"
-version: "2010-07-06"
-source: "https://www.lexfind.ch/tolv/179792/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/179793/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31858"
 format: "pdf"
 ---
@@ -28,10 +28,11 @@ b) de contribuer à la qualité artistique des édifices et espaces publics ains
 c) d’enrichir le patrimoine artistique de l'Etat dans les domaines précités;
 d) de sensibiliser les publics à ces buts.
 Art. 2 Financement
-1 Le montant de l'attribution budgétaire annuelle pour les activités décrites à l'article 3 est inscrit au budget du département; le montant de l'attribution est de 1 500 000 F; il n'est
-accordé qu'à la condition et dans la mesure de l'autorisation de dépense octroyée par le Grand Conseil au Conseil d'Etat dans le cadre des votes du budget annuel.
-2 Le service cantonal de la culture gère les crédits alloués pour les activités décrites à l'article 3 relevant du compte de fonctionnement et du compte d’investissement, conformément
-aux dispositions de la loi sur la gestion administrative et financière de l'Etat de Genève, du 7 octobre 1993.
+1 Le montant de l'attribution budgétaire annuelle pour les activités décrites à l'article 3 est inscrit au budget de la politique publique concernée. Le montant de l'attribution est dans la
+règle de 1 500 000 F; il n'est accordé qu'à la condition et dans la mesure de l'autorisation de dépense octroyée par le Grand Conseil au Conseil d'Etat dans le cadre du vote du budget
+annuel.(1)
+2 Le service cantonal de la culture gère les crédits alloués au Fonds pour les activités décrites à l'article 3 conformément aux dispositions de la loi sur la gestion administrative et
+financière de l'Etat, du 4 octobre 2013.(1)
 3 La répartition de l'attribution budgétaire entre les différentes rubriques relève de la compétence du service cantonal de la culture.
 Art. 3 Utilisation des crédits alloués
 1 Les crédits alloués au service cantonal de la culture pour le Fonds sont destinés à l'accomplissement des buts décrits à l'article 1.
@@ -92,10 +93,17 @@ C 3 09
 
 L relative au Fonds cantonal d'art contemporain
 
-Modification : néant
-
 Date d'adoption
-07.05.2010
 
 Entrée en vigueur
+
+07.05.2010
+
 06.07.2010
+
+04.10.2013
+
+01.01.2014
+
+Modifications :
+1. n.t. : 2/1, 2/2
