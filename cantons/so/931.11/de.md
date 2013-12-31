@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "931.11"
 title: "Waldgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/931.11/versions/3310/show_as_json"
+version: "2014-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/931.11/versions/4244/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16127"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Waldgesetz
 
-Vom 29.01.1995 (Stand 01.01.2008)
+Vom 29.01.1995 (Stand 01.01.2014)
 
 Der Kantonsrat von Solothurn
 
@@ -53,9 +53,9 @@ beschliesst:
 
 ###### § 5 Ersatz- und Ausgleichsabgabe (Art. 8, 9 WaG)
 
-<sup>1</sup> Das Departement erhebt die Ersatzabgabe gemäss Artikel 8 WaG zusammen mit der Rodungsbewilligung.
+<sup>1</sup> …\*
 
-<sup>2</sup> Für Vorteile, die durch Rodungsbewilligungen entstehen, ist vom Waldeigentümer eine Ausgleichsabgabe gemäss Artikel 9 WaG zu leisten. Sie beträgt bis zu 12 Franken pro m² Rodungsfläche.\*
+<sup>2</sup> Für Vorteile, die durch Rodungsbewilligungen entstehen, ist vom Bewilligungsempfänger eine Ausgleichsabgabe gemäss Artikel 9 WaG zu leisten. Sie beträgt bis zu 12 Franken pro m² Rodungsfläche.\*
 
 <sup>3</sup> Die Abgabe wird nach Massgabe der zu erwartenden Vorteile festgesetzt. Als Bemessungskriterien gelten:\*
 
@@ -69,7 +69,9 @@ beschliesst:
 
 <sup>5</sup> Der Kantonsrat kann bei veränderten Verhältnissen die Ausgleichsabgabe angemessen erhöhen.\*
 
-<sup>6</sup> Die Abgaben nach den Absätzen 1 und 2 fliessen zweckgebunden in den kantonalen Forstfonds für Massnahmen im Sinne von Artikel 1 WaG.\*
+<sup>6</sup> Die Ausgleichsabgaben fliessen zweckgebunden in den kantonalen Forstfonds für Massnahmen im Sinne von Artikel 1 WaG.\*
+
+<sup>7</sup> Für Rodungen zur Gewährleistung des Hochwasserschutzes und zur Revitalisierung von Gewässern sowie für den Erhalt und die Aufwertung von Biotopen ist keine Ausgleichsabgabe zu entrichten. Der Kantonsrat kann weitere Ausnahmen beschliessen.\*
 
 ## 2.2. Schutz vor anderen Beeinträchtigungen
 
@@ -417,17 +419,25 @@ GS 93, 467
 | 30.10.2007 | 01.01.2008 | § 26 | totalrevidiert | - |
 | 30.10.2007 | 01.01.2008 | § 27 Abs. 2 | geändert | - |
 | 30.10.2007 | 01.01.2008 | § 27 Abs. 4, a) | geändert | - |
+| 04.09.2013 | 01.01.2014 | § 5 Abs. 1 | aufgehoben | GS 2013, 39 |
+| 04.09.2013 | 01.01.2014 | § 5 Abs. 2 | geändert | GS 2013, 39 |
+| 04.09.2013 | 01.01.2014 | § 5 Abs. 6 | geändert | GS 2013, 39 |
+| 04.09.2013 | 01.01.2014 | § 5 Abs. 7 | eingefügt | GS 2013, 39 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 29.01.1995 | 01.01.1996 | Erstfassung | GS 93, 467 |
+| § 5 Abs. 1 | 04.09.2013 | 01.01.2014 | aufgehoben | GS 2013, 39 |
 | § 5 Abs. 2 | 27.09.1998 | 01.01.1999 | geändert | - |
+| § 5 Abs. 2 | 04.09.2013 | 01.01.2014 | geändert | GS 2013, 39 |
 | § 5 Abs. 3 | 27.09.1998 | 01.01.1999 | geändert | - |
 | § 5 Abs. 4 | 27.09.1998 | 01.01.1999 | geändert | - |
 | § 5 Abs. 5 | 27.09.1998 | 01.01.1999 | geändert | - |
 | § 5 Abs. 6 | 27.09.1998 | 01.01.1999 | geändert | - |
+| § 5 Abs. 6 | 04.09.2013 | 01.01.2014 | geändert | GS 2013, 39 |
+| § 5 Abs. 7 | 04.09.2013 | 01.01.2014 | eingefügt | GS 2013, 39 |
 | § 16 Abs. 2 | 09.11.2005 | 01.01.2006 | geändert | - |
 | § 25 | 30.10.2007 | 01.01.2008 | totalrevidiert | - |
 | § 26 | 30.10.2007 | 01.01.2008 | totalrevidiert | - |
