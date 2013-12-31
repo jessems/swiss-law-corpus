@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "622.112"
 title: "Reglement über die Brückenangebote an den Berufsfachschulen"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/85197/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85199/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17280"
 format: "pdf-layout"
 ---
@@ -15,9 +15,7 @@ format: "pdf-layout"
 
 Der Regierungsrat des Kantons Schwyz,[^2]
 
-in Ausführung von Art. 12 des Bundesgesetzes über die Berufsbildung vom 13. Dezember 2002[^3] und Art. 7 der Verordnung über die Berufsbildung vom 19. November 2003,[^4]
-
-gestützt auf § 8 Abs. 4 der Vollzugsverordnung zur Verordnung über die Berufsbildung, Berufsberatung und Weiterbildung vom 31. Oktober 2006,[^5]
+in Ausführung von Art. 12 des Bundesgesetzes über die Berufsbildung vom 13. Dezember 2002[^3] und Art. 7 der Verordnung über die Berufsbildung vom 19. November 2003,[^4] gestützt auf § 8 Abs. 4 der Vollzugsverordnung zum Gesetz über die Berufsbildung, Berufsberatung und Weiterbildung vom 31. Oktober 2006,[^5]
 
 beschliesst:
 
@@ -104,7 +102,7 @@ Für die Brückenangebote finden die Vorschriften über die Berufsbildung, insbe
 
 ###### § 9 Rechtspflege
 
-Verfahren und Rechtsmittel richten sich nach der Verordnung über die Verwaltungsrechtspflege.[^10]
+Verfahren und Rechtsmittel richten sich nach dem Verwaltungsrechtspflegegesetz.[^10]
 
 # IV. Schlussbestimmungen
 
@@ -126,7 +124,7 @@ Bisheriger Abs. 3 wird zu Abs. 4.
 
 <sup>2</sup> Dieser Beschluss wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 22-9 mit Änderung vom 6. Juli 2010 (GS 22-111).
+[^1]: GS 22-9 mit Änderungen vom 6. Juli 2010 (GS 22-111) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: Fassung vom 6. Juli 2010.
 [^3]: SR 412.10.
 [^4]: SR 412.101.
@@ -137,4 +135,4 @@ Bisheriger Abs. 3 wird zu Abs. 4.
 [^9]: Neu eingefügt am 6. Juli 2010.
 [^10]: SRSZ 234.110.
 [^11]: GS 21-93.
-[^12]: Abl 2008 1160. Änderung vom 6. Juli 2010 ist am 1. August 2010 (Abl 2010 1562) in Kraft getreten.
+[^12]: Abl 2008 1160. Änderung vom 6. Juli 2010 am 1. August 2010 (Abl 2010 1562) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
