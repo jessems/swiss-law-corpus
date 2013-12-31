@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 15"
 title: "Loi sur l’encouragement aux sports"
 lang: "fr"
-version: "2013-06-03"
-source: "https://www.lexfind.ch/tolv/178279/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/178280/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31688"
 format: "pdf"
 ---
@@ -54,12 +54,9 @@ c) les demandes de subventions prévues à l’article 5.
 3 Dans le cadre de ses compétences, la commission cantonale des sports doit consulter régulièrement l’école fédérale de gymnastique et de sport de Macolin, le mouvement Jeunesse
 et sport, les autorités communales et les associations sportives.
 4 Elle peut requérir l’avis de spécialistes.
-Art. 5 Subventions
-Pour les installations sportives
-
-1 Le Conseil d’Etat peut subventionner la construction d’installations sportives à caractère intercommunal ou d’importance équivalente. Dans ce cas, la subvention est subordonnée au
-versement d’une participation financière appropriée des communes. Il est tenu compte d’éventuelles subventions cantonales ou fédérales accordées.
-2 Le montant des subventions demandées est inscrit chaque année au budget des grands travaux.
+Art. 5 (6) Subventions d'investissement
+L'Etat peut allouer des subventions d'investissement pour la construction d'installations sportives à caractère intercommunal ou d'importance équivalente. Dans ce cas, la subvention est
+subordonnée au versement d'une participation financière appropriée des communes. Il est tenu compte d'éventuelles subventions cantonales ou fédérales accordées.
 Art. 6 Pour l’encadrement et l’entraînement des jeunes
 1 Le Conseil d’Etat peut accorder une subvention aux sociétés sportives du canton dans le but de parfaire l’encadrement et l’entraînement des jeunes sportifs de moins de 20 ans. Il
 peut également octroyer des prestations similaires aux associations sportives qui organisent des stages et des cours de perfectionnement.
@@ -91,12 +88,14 @@ Entrée en vigueur
 02.07.2010
 03.09.2012
 03.06.2013
+04.10.2013
 
 28.02.2006
 18.05.2010
 31.08.2010
 03.09.2012
 03.06.2013
+01.01.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3)
@@ -104,3 +103,4 @@ Modifications :
 3. n.t. : 3/2e
 4. n.t. : rectification selon 7C/1, B 2 05 (3/2f)
 5. n.t. : rectification selon 7C/1, B 2 05 (3/2b)
+6. n.t. : 5
