@@ -1,25 +1,24 @@
 ---
 jurisdiction: "SZ"
 number: "580.110"
-title: "Kantonale Lebensmittelverordnung"
+title: "Kantonales Lebensmittelgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/81726/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/81731/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16582"
 format: "pdf"
 ---
 
 580.110
-Kantonale Lebensmittelverordnung
+Kantonales Lebensmittelgesetz (KLMG)
 
 1
 
 (Vom 18. Mai 2011)
 
 Der Kantonsrat des Kantons Schwyz,
-in Ausführung des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände vom 9. Oktober 1992 (Lebensmittelgesetz, LMG)2 und des Konkordats betreffend das Laboratorium der Urkantone (Konkordat) vom 14. September 19993
-sowie gestützt auf § 40 Bst. e und h der Kantonsverfassung,4 nach Einsicht in
-Bericht und Vorlage des Regierungsrates,
+in Ausführung des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände vom 9. Oktober 1992 (Lebensmittelgesetz, LMG) 2 und des Konkordats betreffend das Laboratorium der Urkantone (Konkordat) vom 14. September 1999 3,
+nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
 I. Allgemeine Bestimmungen
@@ -27,11 +26,11 @@ I. Allgemeine Bestimmungen
 
 Geltungsbereich
 
-Diese Verordnung regelt den Vollzug der eidgenössischen Lebensmittelgesetzgebung.
+Dieses Gesetz regelt den Vollzug der eidgenössischen Lebensmittelgesetzgebung.
 2
 Besondere Vorschriften des eidgenössischen, interkantonalen und kantonalen
-Rechts bleiben vorbehalten, insbesondere das Konkordat und die kantonale
-Veterinärverordnung.5
+Rechts bleiben vorbehalten, insbesondere das Konkordat und das kantonale
+Veterinärgesetz. 4
 1
 
 §2
@@ -51,38 +50,42 @@ II. Organisation und Zuständigkeit
 
 Regierungsrat und Aufsichtskommission
 
-1
 Der Regierungsrat übt die Oberaufsicht über den Vollzug der Lebensmittelgesetzgebung aus.
 2
 Die Aufsichtskommission des Laboratoriums führt die direkte Aufsicht.
+1
 
 §5
 
 Laboratorium der Urkantone
 
-1
 Das Laboratorium vollzieht die Lebensmittelgesetzgebung, soweit der Kanton
-zuständig ist und das Konkordat und diese Verordnung nichts anderes bestimmen.
+zuständig ist und das Konkordat und dieses Gesetz nichts anderes bestimmen.
+2
+Vollzugs- und Kontrollorgane des Laboratoriums sind:
+a) Kantonschemiker,
+b) Lebensmittelinspektoren,
+1
 
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 1
 
 580.110
-Vollzugs- und Kontrollorgane des Laboratoriums sind:
-a) Kantonschemiker,
-b) Lebensmittelinspektoren,
-c) Lebensmittelkontrolleure,
-d) Kantonstierarzt,
-e) amtliche Tierärzte sowie amtliche Fachassistenten,
-f) weitere für den Vollzug erforderliche Fachpersonen.
-2
+c)
+d)
+e)
+f)
+
+Lebensmittelkontrolleure,
+Kantonstierarzt,
+amtliche Tierärzte sowie amtliche Fachassistenten,
+weitere für den Vollzug erforderliche Fachpersonen.
 
 §6
 
 Kantonschemiker und Kantonstierarzt
 
-1
 Der Kantonschemiker leitet den Vollzug der Lebensmittelgesetzgebung, soweit
 nicht der Kantonstierarzt zuständig ist, und erfüllt die anderen ihm durch die
 Gesetzgebung übertragenen Aufgaben.
@@ -90,6 +93,7 @@ Gesetzgebung übertragenen Aufgaben.
 Der Kantonschemiker und der Kantonstierarzt koordinieren den Vollzug.
 3
 Bei Kompetenzstreitigkeiten entscheidet die Aufsichtskommission des Laboratoriums der Urkantone.
+1
 
 §7
 
@@ -112,11 +116,11 @@ solcher zu erwarten ist.
 
 Pilzkontrolle
 
-1
 Die Gemeinden können für die Kontrolle nicht gewerbsmässig gesammelter
 und verwendeter, wildgewachsener Pilze einzeln oder gemeinsam eine Kontrollstelle führen.
 2
 Sie melden die eingesetzten Pilzkontrolleure dem Laboratorium.
+1
 
 III. Verfahren
 §9
@@ -126,21 +130,21 @@ Vergütung
 Vergütungsansprüche für nicht beanstandete Proben sind vom Eigentümer innert
 30 Tagen seit der Zustellung des Untersuchungsberichts beim Laboratorium der
 Urkantone geltend zu machen.
-2
-
-580.110
 § 10
 
 Melde- und Bewilligungspflichten
 
 1
 Die zuständigen Behörden melden dem Laboratorium:
-a) Bewilligungen nach dem Gastgewerbegesetz,6
+a) Bewilligungen nach dem Gastgewerbegesetz, 5
+
+2
+
+580.110
 b) Bewilligungen für Neu- und Umbauten von Betrieben, deren Tätigkeit dem
 Lebensmittelrecht unterstehen.
 2
 Zu Baugesuchen für Betriebe, deren Tätigkeit dem Lebensmittelrecht unterstehen, nimmt das Laboratorium im Rahmen des Baubewilligungsverfahrens Stellung.
-
 § 11
 
 Rechtsschutz
@@ -154,62 +158,67 @@ Regierungsrat Beschwerde erhoben werden (Art. 55 Abs. 2 LMG). Im Bereich
 der Schlachttier- und Fleischuntersuchung beträgt die Beschwerdefrist fünf Tage
 (Art. 55 Abs. 3 LMG).
 3
-Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege,7 soweit das Bundesrecht, Konkordat oder diese Verordnung nichts anderes bestimmen.
+Das Verfahren richtet sich nach dem Verwaltungsrechtspflegegesetz, 6 soweit
+das Bundesrecht, Konkordat oder dieses Gesetz nichts anderes bestimmen.
 1
 
 § 12
 
 Gebühren
 
-1
 Die Gebühren für die Lebensmittelkontrolle richten sich nach den Bestimmungen, welche die Aufsichtskommission im Rahmen des Konkordats erlässt.
 2
-Im Übrigen richten sich die Gebühren nach der kantonalen Gebührenordnung.8
+Im Übrigen richten sich die Gebühren nach der kantonalen Gebührenordnung. 7
+1
 
 IV. Schlussbestimmungen
 § 13
 
 Aufhebung eines Erlasses
 
-Die Kantonale Vollziehungsverordnung zur Bundesgesetzgebung über den Verkehr mit Lebensmitteln und Gebrauchsgegenständen vom 20. April 19439 wird
+Die Kantonale Vollziehungsverordnung zur Bundesgesetzgebung über den Verkehr mit Lebensmitteln und Gebrauchsgegenständen vom 20. April 1943 8 wird
 aufgehoben.
-§ 14
+§ 14 9
 
-Referendum und Inkrafttreten
+Referendum, Publikation, Inkrafttreten
 
-Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der
-Kantonsverfassung unterstellt.
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 2
-Sie wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten in die Gesetzsammlung aufgenommen.
+Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.10
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens. 10
 1
 
-SRSZ 1.2.2012
+1
+
+Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
+23-7 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS
+23-97).
+
+SRSZ 1.1.2015
 
 3
 
 580.110
-1
+2
 
-GS 23-7.
 SR 817.0.
-3
 SRSZ 581.220.1.
 4
-SRSZ 100.000.
-5
 SRSZ 312.420.
-6
+5
 SRSZ 333.100.
-7
+6
 SRSZ 234.110.
-8
+7
 SRSZ 173.111.
-9
+8
 GS 12-312.
+9
+Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
 10
-1. Januar 2012 (Abl 2011 2236).
-2
+1. Januar 2012 (Abl 2011 2236); Änderungen vom 17. Dezember 2013 am 1. Januar 2014
+(Abl 2013 2974) in Kraft getreten.
+3
 
 4
