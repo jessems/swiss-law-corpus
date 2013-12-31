@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "831.0.12"
 title: "Verordnung über die Richtsätze für die Bemessung der materiellen Hilfe nach dem Sozialhilfegesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/18893/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/18895/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4398"
 format: "pdf"
 ---
@@ -221,7 +221,7 @@ Personen, die mit ihr im gleichen Haushalt leben, werden in der
 Berechnung des Budgets für die materielle Hilfe berücksichtigt.
 Art. 14
 Nicht als Sozialhilfeleistungen gelten namentlich:
-a) Prämien der obligatorischen Krankenversicherung;
+a) …
 b) Mindestbeiträge an die AHV;
 c) Steuern;
 d) Schulden;
@@ -229,20 +229,23 @@ e) Begräbniskosten;
 f) Aufwendungen für den Vollzug von Freiheitsstrafen und weiteren
 strafrechtlichen Massnahmen.
 Art. 15
-Die von der obligatorischen Krankenversicherung nicht gedeckten Kosten,
-das heisst Kostenbeteiligungen (Selbstbehalt), Franchisen, Verzugszinse
-
+Die Prämien für die obligatorische Krankenversicherung nach Abzug der
+vom Kanton zugestandenen Prämienverbilligung und die von der
+obligatorischen Krankenversicherung nicht gedeckten Kosten, das heisst
 4
 
 Sozialhilfe, Bemessung der materiellen Hilfe – V
 
 831.0.12
 
-und Betreibungskosten, gelten als Sozialhilfeleistungen für bedürftige
-Personen nach SHG.
+Kostenbeteiligungen (Selbstbehalt), Franchisen, Verzugszinse und
+Betreibungskosten, gelten als Sozialhilfeleistungen für bedürftige Personen
+nach SHG.
 Art. 16
 1 Von den Bemessungsrichtsätzen nach dieser Verordnung nicht betroffen
+
 sind:
+
 a) Asylsuchende;
 b) vorläufig aufgenommene Personen;
 c) schutzbedürftige Personen ohne Aufenthaltsbewilligung;
