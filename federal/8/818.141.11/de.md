@@ -4,8 +4,8 @@ sr: "818.141.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/145"
 title: "Verordnung des EDI vom 13. Januar 1999 über Arzt- und Labormeldungen"
 lang: "de"
-version: "2012-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/145/20121101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-145-20121101-de-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/145/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-145-20140101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des EDI
 
 818.141.11
 
-vom 13. Januar 1999 (Stand am 1. November 2012)
+vom 13. Januar 1999 (Stand am 1. Januar 2014)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf Artikel 3 Absatz 3 der Melde-Verordnung vom 13. Januar 19992,
@@ -80,13 +80,12 @@ Diese Verordnung tritt am 1. März 1999 in Kraft.
 
 818.141.11
 
-Arzt- und Labormeldungen
+Arzt- und Labormeldungen. V des EDI
 
 Anhang 14
 (Art. 1)
 
 Personenidentifizierende Meldungen
-(Stand Januar 2011)
 Liste der Meldungen, bei denen Ärztinnen oder Ärzte und Laboratorien immer personenidentifizierende Angaben (mit Name und Vorname der betroffenen Person)
 machen müssen.
 Arzt-Erstmeldung
@@ -108,7 +107,9 @@ botulinum-Toxin
 
 – Diphtherie
 
-– Corynebacterium diphtheriae
+– Corynebacterium diphtheriae und
+andere toxinbildende Corynebakterien
+(C. ulcerans, C. pseudotuberculosis)
 
 – Invasive Meningokokken-Erkrankung – Neisseria meningitidis
 – Influenza A HxNy (neuer Subtyp)a
@@ -152,11 +153,15 @@ sches Syndrom)
 Fieber/Gelbfieber
 
 – Hämorrhagische Fieberviren/Gelbfiebervirus
+– Enterohämorrhagische Escherichia
+coli, EHEC, VTEC oder STEC
+– Hepatitis-A-Virus
+– Hepatitis-B-Virus
 
 4
 
-Fassung gemäss Ziff. I der V des EDI vom 16. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5515).
+Fassung gemäss Ziff. I der V des EDI vom 29. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3847).
 
 3
 
@@ -168,10 +173,9 @@ Krankheitsbekämpfung
 
 Labormeldung
 
-– Hepatitis-A-Virus
-– Hepatitis-B-Virus
 – Hepatitis-C-Virus
 – Legionella
+– Listeria monocytogenes
 – Rötelnvirus
 – Salmonella
 – Trichinella spiralis
@@ -182,17 +186,15 @@ a
 
 ohne die erstmals im April 2009 aufgetretene Influenza A (H1N1)
 
+Arzt- und Labormeldungen. V des EDI
+
 818.141.11
-
-Arzt- und Labormeldungen
-
 Anhang 25
 (Art. 2)
 
 Erstmeldungen durch Ärztinnen und Ärzte
-(Stand Januar 2011)
-Liste der Beobachtungen, welche die in Spitälern tätigen Ärztinnen oder Ärzte von
-sich aus den zuständigen Kantonsärztinnen oder Kantonsärzten melden müssen.
+Liste A der Beobachtungen, welche die in Spitälern tätigen Ärztinnen oder Ärzte
+von sich aus den zuständigen Kantonsärztinnen oder Kantonsärzten melden müssen.
 Was
 
 Meldekriterien und benötigte Zusatzangaben
@@ -250,8 +252,8 @@ mit einer Kollegin / einem Kollegen mit einem FMH-Facharzttitel in Infektiologie
 (oder Tropen- und Reisemedizin)
 ohne die erstmals im April 2009 aufgetretene Influenza A (H1N1)
 
-Fassung gemäss Ziff. I der V des EDI vom 16. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5515).
+Fassung gemäss Ziff. I der V des EDI vom 29. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3847).
 
 5
 
@@ -259,16 +261,16 @@ Fassung gemäss Ziff. I der V des EDI vom 16. Nov. 2010, in Kraft seit 1. Jan. 2
 
 Krankheitsbekämpfung
 
-Liste der Beobachtungen, die Ärztinnen oder Ärzte von sich aus den zuständigen
+Liste B der Beobachtungen, die Ärztinnen oder Ärzte von sich aus den zuständigen
 Kantonsärztinnen oder Kantonsärzten melden müssen.
 Was
 
 Meldekriterien und benötigte Zusatzangaben
 
-Innerhalb eines Tages melden
+1. Innerhalb eines Tages melden
 Diphtherie
 
-Antitoxingabe.
+Klinischer Verdacht auf respiratorische Diphtherie.
 
 Häufung von
 Beobachtungen oder
@@ -309,7 +311,7 @@ Fieber
 Klinischer Verdacht. Verdachtsdiagnose und besuchte
 Länder angeben.
 
-Innerhalb einer Woche melden
+2. Innerhalb einer Woche melden
 Creutzfeldt-JakobKrankheit
 
 Stationär-neurologisch abgeklärt und nach Eurokriterien
@@ -336,19 +338,18 @@ von Mykobakterien des M. tuberculosis-Komplexes
 
 818.141.11
 
-Arzt- und Labormeldungen
+Arzt- und Labormeldungen. V des EDI
 
 Anhang 36
 (Art. 3)
 
 Labormeldungen
-(Stand Januar 2011)
 Liste der Beobachtungen, die Laboratorien von sich aus den zuständigen Kantonsärztinnen oder Kantonsärzten und dem BAG melden müssen.
 Methodea
 
 Kommentar und benötigte Zusatzangaben
 
-Innert zwei Stunden melden; telefonisch
+1. Innert zwei Stunden melden; telefonisch
 B. anthracis
 
 C GA
@@ -424,9 +425,8 @@ Entnahmedatum, Material, Typ; Proben
 sind an das vom BAG bezeichnete
 Referenzzentrum zu senden.
 
-Fassung gemäss Ziff. I der V des EDI vom 16. Nov. 2010 (AS 2010 5515). Bereinigt
-gemäss Ziff. I der V des EDI vom 22. Okt. 2012, in Kraft seit 1. Nov. 2012
-(AS 2012 5827).
+Fassung gemäss Ziff. I der V des EDI vom 29. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3847).
 
 7
 
@@ -438,13 +438,22 @@ Methodea
 
 Kommentar und benötigte Zusatzangaben
 
-Innerhalb eines Tages melden
-C. diphtheriae
-
-C
+2. Innerhalb eines Tages melden
+C. diphtheriae und andere C G
+toxinbildende Corynebakterien (C. ulcerans,
+C. pseudotuberculosis)
 
 Entnahmedatum, Material, Methode,
-Typ, Toxinnachweis.
+Spezies, Typ, Toxinnachweis.
+
+Enterohämorrhagische
+Escherichia coli, EHEC,
+VTEC oder STEC
+
+C GA
+
+Entnahmedatum, Methode, Serotyp,
+Toxintyp.
 
 F. tularensis
 
@@ -503,10 +512,6 @@ V. cholerae
 
 C
 
-Verotoxin-pos. EHEC
-
-C G
-
 8
 
 Entnahmedatum, Material.
@@ -532,18 +537,16 @@ Serologische Methode (IgM,
 signifikanter Titeranstieg, Serokonversion, IgG-Avidität, IgG-Persistenz
 bei Neugeborenen), Entnahmedatum,
 Material.
-Entnahmedatum, Methode, Serotyp,
-Toxintyp.
 
 818.141.11
 
-Arzt- und Labormeldungen
+Arzt- und Labormeldungen. V des EDI
 
 Methodea
 
 Kommentar und benötigte Zusatzangaben
 
-Innerhalb einer Woche melden
+3. Innerhalb einer Woche melden
 Brucella
 
 C
@@ -737,7 +740,7 @@ Entnahmedatum, Material.
 
 818.141.11
 
-Arzt- und Labormeldungen
+Arzt- und Labormeldungen. V des EDI
 
 Methodea
 
@@ -777,13 +780,12 @@ Anhang 47
 (Art. 4)
 
 Ergänzungsmeldungen durch Ärztinnen und Ärzte
-(Stand Januar 2011)
 Liste der Ergänzungsmeldungen, die Kantonsärztinnen oder Kantonsärzte bei Ärztinnen oder Ärzten einholen.a
 Nach Arzt-Erstmeldung
 
 Nach Labormeldung
 
-Innerhalb eines Tages melden
+1. Innerhalb eines Tages melden
 – Anthrax
 
 – Bacillus anthracis
@@ -795,7 +797,9 @@ botulinum-Toxin
 
 – Diphtherie
 
-– Corynebacterium diphtheriae
+– Corynebacterium diphtheriae und
+andere toxinbildende Corynebakterien
+(C. ulcerans, C. pseudotuberculosis)
 
 – Häufung von Beobachtungen oder
 besonderes Ereignis (wenn Abklärungsbedarf)
@@ -843,34 +847,32 @@ Respiratorisches Syndrom)
 Fieber/Gelbfieber
 
 – Hämorrhagische Fieberviren/Gelbfiebervirus
-– Verotoxin-pos. EHEC
+– Enterohämorrhagische Escherichia
+coli, EHEC, VTEC oder STEC
 – Vibrio cholerae
 
 7
 
 12
 
-Fassung gemäss Ziff. I der V des EDI vom 16. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5515).
+Fassung gemäss Ziff. I der V des EDI vom 29. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3847).
 
 818.141.11
 
-Arzt- und Labormeldungen
+Arzt- und Labormeldungen. V des EDI
 
 Nach Arzt-Erstmeldung
 
 Nach Labormeldung
 
-Innerhalb einer Woche melden
+2. Innerhalb einer Woche melden
 – HI-Virus/Aids (nach positivem HIVTest und/oder erster Aids-definierender
 Krankheit nach Eurokriterien)
 – Todesfall bei Personen mit HIVInfektion oder Aids
 – Creutzfeldt-Jakob-Krankheit
 
 – Prionen
-
-– Epiglottitis
-
 – Haemophilus influenzae
 
 – Malaria
@@ -883,7 +885,6 @@ auf Tetanus
 
 – Mycobacterium-tuberculosis-Komplex
 – Chikungunya-Virus
-– enterohämorrhagische Escherichia coli
 – Hepatitis-A-Virus
 – Hepatitis-B-Virus
 – Hepatitis-C-Virus
