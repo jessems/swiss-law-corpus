@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Ordinanza dell'Ufficio federale delle comunicazioni del 14 giugno 2002 sugli impianti di telecomunicazione"
 lang: "it"
-version: "2013-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20130901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20130901-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,9 +15,9 @@ sugli impianti di telecomunicazione
 
 784.101.21
 
-del 14 giugno 2002 (Stato 1° settembre 2013)
+del 14 giugno 2002 (Stato 1° gennaio 2014)
 
-L’Ufficio federale delle comunicazioni,
+L’Ufficio federale delle comunicazioni (UFCOM),
 visto l’articolo 31 capoversi 2 e 5 della legge del 30 aprile 19971
 sulle telecomunicazioni (LTC);
 visti gli articoli 3, 7 capoverso 4, 9 capoverso 4, 11 capoverso 3, 16a capoverso 3,
@@ -572,13 +572,13 @@ Sorveglianza aeronautica
 1
 Sistemi d’emergenza aeronautica
 Emittenti di radiodiffusione terrestre
-9
+10
 Impianti ausiliari di radiodiffusione (SAP/SAB e ENG/OB)
 13
 7
 Ponti radio punto a multipunto
 Ponti radio punto a punto
-18
+19
 Telefonia digitale cellulare
 11
 Telefoni senza filo
@@ -603,15 +603,15 @@ Radar meteorologici
 Wind-Profiler
 3
 Stazioni terrestri fisse di comunicazioni via satellite (FSS)
-8
-10
+9
+11
 Stazioni terrestri mobili di comunicazioni via satellite (MSS)
 Sistemi di navigazione satellitare (RNSS)
 1
 Sistemi d’allarme
-8
+9
 Applicazioni ferroviarie
-7
+8
 
 28
 
@@ -626,8 +626,8 @@ O dell’UFCOM del 30 nov. 2009 (RU 2009 6543), del 15 mar. 2010 (RU 2010 959), 
 UFCOM del 7 apr. 2011 (RU 2011 1391), del 5 set. 2011 (RU 2011 4339), dai n. I delle
 O dell’UFCOM del 14 nov. 2011 (RU 2011 5265), del 12 apr. 2012 (RU 2012 1921), del
 13 ago. 2012 (RU 2012 4337), dal n. II dell’O dell’UFCOM del 26 nov. 2012
-(RU 2012 6565) e dal n. I dell’O dell’UFCOM del 12 ago. 2013, in vigore dal
-1° set. 2013 (RU 2013 2649).
+(RU 2012 6565), dai n. I delle O dell’UFCOM del 12 ago. 2013 (RU 2013 2649) e del 25
+nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4129).
 Le prescrizioni relative alle interfacce sono ottenibili presso l’Ufficio federale delle
 comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne oppure sul sito Internet
 www.ufcom.ch > L’UFCOM > Basi legali > Prassi d’esecuzione > Apparecchi e
@@ -679,19 +679,19 @@ Impianti per radioamatori
 Impianti di radiocomunicazione CB
 Radiolocalizzazione (civile)
 
-7
+8
 11
 9
 10
-5
-11
-16
+6
+12
+17
 11
 7
 6
 11
-8
-6
+9
+7
 8
 5
 3
