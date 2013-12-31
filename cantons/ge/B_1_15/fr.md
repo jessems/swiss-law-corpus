@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 15"
 title: "Loi sur l’exercice des compétences du Conseil d’Etat et l’organisation de l’administration"
 lang: "fr"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/174859/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/174860/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31365"
 format: "pdf"
 ---
@@ -53,6 +53,27 @@ Le procès-verbal des séances du Conseil d’Etat n’est pas public.
 Art. 6 (3) Pouvoir provisionnel
 1 Le président ou, en son absence, le vice-président, a le pouvoir provisionnel. Il doit en référer dans le plus bref délai au Conseil d’Etat.
 2 Le Conseil d’Etat fixe par voie réglementaire les modalités et les limites du pouvoir provisionnel.
+Art. 7 (4) Programme de législature
+1 Dans les délais prévus par la loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985, le Conseil d'Etat porte à la connaissance du
+Grand Conseil son programme de législature. Le programme de législature est accompagné du plan financier quadriennal.
+2 Le programme de législature expose notamment les orientations stratégiques de la politique du Conseil d'Etat et les objectifs de la législature.
+3 Les objectifs de la législature sont déclinés en objectifs annuels.
+4 En fin de législature, le Conseil d'Etat présente un rapport sur la réalisation du programme de législature.
+5 Le cas échéant, le programme de législature peut également présenter un aperçu des projets d'actes législatifs que le Conseil d'Etat prévoit de soumettre au Grand Conseil durant la
+législature.
+Art. 8 (4) Rapport de gestion
+1 Chaque année, simultanément au projet de loi approuvant les états financiers, le Conseil d'Etat soumet au Grand Conseil un projet de loi approuvant sa gestion de l'année écoulée.
+2 Le rapport de gestion est présenté par politiques publiques. Il contient notamment :
+a) un bilan des actions menées par le Conseil d'Etat, par les départements ainsi que par la chancellerie d'Etat durant l'année écoulée, au regard des orientations contenues dans
+le programme de législature;
+b) un résumé des points forts de l'activité gouvernementale pour l'année écoulée;
+c) un rapport sur le degré d'atteinte des objectifs et indicateurs des programmes figurant au budget de fonctionnement.
+Art. 9 (4) Communication interne des documents
+1 Pour l’examen des requêtes dont ils sont saisis, les départements, offices et services se procurent eux-mêmes les documents nécessaires à cette fin directement auprès des
+départements, offices ou services de l’Etat qui ont la responsabilité de leur établissement, dans la mesure où lesdits documents ne contiennent pas de données personnelles.
+2 La communication de données personnelles est régie par l’article 39 de la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5
+octobre 2001.
+3 La fourniture de ces documents ou données intervient sans frais pour l’administration. Elle peut avoir lieu par l’octroi d’un accès à un système d’information.
 
 RSG
 
@@ -76,12 +97,15 @@ Entrée en vigueur
 
 02.07.2010
 26.04.2013
+04.10.2013
 
 31.08.2010
 01.06.2013
+01.01.2014
 
 Modifications :
 1. Restructuration de la loi en plusieurs articles : article unique/1 >> 1, article unique/2-3 >> 2, article unique/4 >> 3;
 n. : 4, 5
 2. n. : 2/3, 2/4, 2/5; n.t. : 3
 3. n. : 6; n.t. : cons.
+4. n. : 7, 8, 9
