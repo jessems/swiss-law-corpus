@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "311.200"
 title: "Gesetz über die steuerbegünstigten Arbeitsbeschaffungsreserven"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/82787/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/82789/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16774"
 format: "pdf-layout"
 ---
@@ -83,19 +83,22 @@ Das Gesetz über Krisenbekämpfung und Arbeitsbeschaffung vom 12. März 1952 wir
 
 § 5 Abs. 3 (neu) Reserven nach diesem Gesetz können nach Inkrafttreten des Gesetzes über die steuerbegünstigten Arbeitsbeschaffungsreserven vom 28. Januar 1988 nicht mehr gebildet werden.
 
-###### § 11 3. Inkrafttreten und erstmalige Anwendung
+###### § 11[^8] 3. Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz wird der Volksabstimmung unterbreitet. Es tritt nach Annahme durch das Volk am 1. Januar 1989 in Kraft.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Reserven nach diesem Gesetze können erstmals für die in das Jahr 1988 fallenden Geschäftsabschlüsse gebildet werden.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Dieses Gesetz wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten[^8] in die Gesetzsammlung aufgenommen.
+<sup>3</sup> Es tritt nach Annahme durch das Volk am 1. Januar 1989 in Kraft.[^9] Der Regierungsrat wird mit dem Vollzug beauftragt.
 
-[^1]: GS 17-794 mit Änderung vom 9. Februar 2000 (Steuergesetz, Abl 2000 1123).
+<sup>4</sup> Reserven nach diesem Gesetze können erstmals für die in das Jahr 1988 fallenden Geschäftsabschlüsse gebildet werden.
+
+[^1]: GS 17-794 mit Änderungen vom 9. Februar 2000 (Steuergesetz, Abl 2000 1123) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: Angenommen in der Volksabstimmung vom 25. September 1988 mit 8896 Ja gegen 4975 Nein (Abl 1988 1001).
 [^3]: SR 823.31.
 [^4]: AS 1988 1420.
 [^5]: Abs. 2 in der Fassung vom 9. Februar 2000.
 [^6]: Abs. 2 in der Fassung vom 9. Februar 2000.
 [^7]: SRSZ 311.300.
-[^8]: In Kraft getreten am 1. Januar 1989 (Abl 1988 1001); Änderung vom 9. Februar 2000 am 1. Januar 2001 (Abl 2000 1529).
+[^8]: Überschrift, Abs. 1, 2 und 3 in der Fassung vom, Abs. 4 neu eingefügt am 17. Dezember 2013.
+[^9]: In Kraft getreten am 1. Januar 1989 (Abl 1988 1001); Änderung vom 9. Februar 2000 am 1. Januar 2001 (Abl 2000 1529) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974).
