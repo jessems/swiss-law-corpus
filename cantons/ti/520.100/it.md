@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "520.100"
 title: "Legge sulla protezione civile"
 lang: "it"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/105597/it"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/105599/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20154"
 format: "pdf"
 ---
@@ -37,7 +37,9 @@ Autorità competente per l’applicazione della legge
 1Il Consiglio di Stato emana le norme di esecuzione e designa il Dipartimento
 Art. 2
 competente per l’applicazione della legge e per lo svolgimento dei compiti conferiti al Cantone
-dalle norme federali e cantonali non delegati ad altre autorità dalla presente legge.
+dalle norme federali e cantonali non delegati ad altre autorità dalla presente legge. Le Autorità di
+1
+protezione civile agiscono in conformità alle direttive federali e cantonali.
 2Esso approva ogni quattro anni la pianificazione della protezione civile secondo le modalità
 stabilite nel regolamento.
 Comuni
@@ -52,36 +54,43 @@ Regioni di protezione civile
 1Il territorio cantonale è suddiviso in comprensori regionali, in ognuno dei quali viene
 Art. 4
 costituita una regione di protezione civile (Regione).
-2La costituzione delle Regioni avviene in accordo con il Cantone:
-a) mediante la creazione di Consorzi di Comuni secondo le norme sul consorziamento dei
-Comuni;
-b) mediante la creazione di enti regionali istituiti con l’approvazione dello statuto da parte del
-Consiglio di Stato; l’ente regionale acquisisce la personalità giuridica con l’approvazione dello
-statuto.
+2La costituzione delle Regioni avviene in accordo con il Cantone, mediante la creazione di
+2
+Consorzi di Comuni secondo le norme sul consorziamento dei Comuni.
 3Il Consiglio di Stato disciplina il contenuto minimo dello statuto.
 Competenze
 a) Regioni
+3
 Art. 5
-Le Regioni sono competenti per l’adozione di tutti i provvedimenti atti a garantire
-l’intervento in caso di bisogno, segnatamente:
+Le Regioni sono competenti per l’assolvimento di tutti i compiti di protezione civile al
+fine di garantire l’intervento in caso di bisogno, segnatamente:
 a) realizzare e gestire secondo la pianificazione cantonale le costruzioni protette, le attrezzature
 speciali e quelle dell’allarme della popolazione;
 b) mettere a disposizione delle autorità competenti i dati, le informazioni e le loro pianificazioni;
-
 1
+
+Cpv. modificato dalla L 14.10.2013; in vigore dal 1.1.2014 - BU 2013, 507.
+Cpv. modificato dalla L 14.10.2013; in vigore dal 1.1.2014 - BU 2013, 507.
+3
+Art. modificato dalla L 14.10.2013; in vigore dal 1.1.2014 - BU 2013, 507.
+2
 
 c)
 d)
 e)
 f)
+g)
 
-gestire i militi a loro attribuiti dopo il reclutamento, salvo i casi disciplinari che sono di
-competenza cantonale;
-organizzare, coordinare ed eseguire, sulla base del programma avallato dal Dipartimento,
-l’istruzione e l’esercitazione dei militi, quadri e specialisti compresi;
+chiamare in servizio e gestire i militi a loro attribuiti dopo il reclutamento, salvo i casi
+disciplinari che sono di competenza cantonale;
+collaborare nel campo dell’istruzione e garantire l’esercitazione dei militi, quadri e specialisti
+compresi, sulla base del programma avallato dal Dipartimento;
 assicurare l’attivazione e la gestione dello Stato maggiore di condotta di protezione civile;
 collaborare con le organizzazioni partner del soccorso per l’adempimento dei compiti di
-protezione della popolazione.
+protezione della popolazione;
+promuovere, tramite lo Stato maggiore di condotta di protezione civile e con il coinvolgimento
+dei partner del soccorso, la dovuta assistenza e consulenza ai Comuni nel campo della
+pianificazione e della preparazione alla gestione di eventi di portata comunale e regionale.
 
 b) Comuni
 Art. 6
@@ -135,11 +144,9 @@ Art. 13
 Le Regioni provvedono alla copertura assicurativa di responsabilità civile e di
 protezione giuridica in favore dei militi e del proprio personale professionale per eventi verificatisi
 nell’esercizio delle loro funzioni.
+
 Capitolo IV
 Istruzione
-
-2
-
 Durata
 1L’istruzione dei militi avviene conformemente alla legislazione federale.
 Art. 14
@@ -200,28 +207,52 @@ Formazioni d’intervento
 Art. 24
 2Esso disciplina le esigenze minime per ogni formazione.
 Reperibilità
+
 Art. 25
 
 Le Regioni garantiscono la costante reperibilità di un responsabile professionale.
+4
 
-Picchetto
-
-3
-
+Picchetto e indennità
+1Nel caso in cui l’evoluzione della situazione lasci presagire la necessità d’intervento da
 Art. 26
-Nel caso in cui l’evoluzione della situazione lasci presagire la necessità d’intervento da
 parte della protezione civile, il Dipartimento e le Regioni istituiscono un servizio di picchetto.
-Indennità
+2Il Consiglio di Stato fissa le indennità per il servizio di picchetto. 5
 Art. 27
 
-Il Consiglio di Stato fissa le indennità di servizio.
-Capitolo VI
-Materiale di protezione civile
+6
 
-Materiale unificato
+…
+
+Capitolo VI
+7
+Materiale di protezione civile e sistemi d’allarme
+8
+
+Materiale d’intervento ed equipaggiamento
+9
 Art. 28
-Il Dipartimento definisce il materiale unificato destinato all’equipaggiamento delle
-organizzazioni di protezione civile e dei loro militi.
+Il Dipartimento, sentite le Regioni, stabilisce il materiale minimo d’intervento di base
+destinato all’equipaggiamento delle organizzazioni di protezione civile e dei rispettivi militi,
+definendone il relativo standard.
+Sistemi d’allarme
+10
+Art. 28a 1I sistemi per allarmare la popolazione forniti dalla Confederazione sono di proprietà
+del Cantone.
+2Le Regioni si occupano della gestione dei sistemi d’allarme, curandone la prontezza d’impiego e
+assumendosi i costi d’esercizio e di manutenzione non coperti dal Cantone o dalla
+Confederazione.
+3Il Cantone stipula un’assicurazione responsabilità civile per eventuali danni causati dalle
+infrastrutture d’allarme.
+4Nel caso in cui i dispositivi d’allarme fossero combinati, i costi indicati al capoverso 2 verranno
+sopportati dalla Regione di protezione civile e dal gestore dell’impianto d’accumulazione
+interessato.
+5I Comuni in tempo di pace garantiscono:
+a) l’attivazione delle sirene fisse nel caso in cui non possa essere eseguita tramite telecomando;
+b) l’allarme alla popolazione residente in luoghi non raggiunti dal suono delle sirene fisse. Le
+Regioni pianificano le procedure d’allarme.
+6I gestori di impianti d’accumulazione garantiscono in tempo di pace l’attivazione delle sirene in
+caso d’allarme acqua.
 Capitolo VII
 Edilizia di protezione civile
 I. Rifugi
@@ -239,10 +270,33 @@ c) Rifugi obbligatori
 1I proprietari di immobili versano i contributi sostitutivi in luogo dell’edificazione:
 Art. 31
 a) nelle zone di valutazione in cui vi sono posti protetti a sufficienza;
-b) per gli edifici ubicati in zone particolarmente minacciate, segnatamente in regioni densamente
+
+4
+
+Nota marginale modificata dalla L 14.10.2013; in vigore dal 1.1.2014 - BU 2013, 507.
+Cpv. introdotto dalla L 14.10.2013; in vigore dal 1.1.2014 - BU 2013, 507.
+6
+Art. abrogato dalla L 14.10.2013; in vigore dal 1.1.2014 - BU 2013, 507.
+7
+Titolo modificato dalla L 14.10.2013; in vigore dal 1.1.2014 - BU 2013, 507.
+8
+Nota marginale modificata dalla L 14.10.2013; in vigore dal 1.1.2014 - BU 2013, 507.
+9
+Art. modificato dalla L 14.10.2013; in vigore dal 1.1.2014 - BU 2013, 507.
+10
+Art. introdotto dalla L 14.10.2013; in vigore dal 1.1.2014 - BU 2013, 507.
+5
+
+b)
+
+per gli edifici ubicati in zone particolarmente minacciate, segnatamente in regioni densamente
 edificate o ad elevato rischio d’incendio;
-c) per gli edifici il cui numero di posti protetti è inferiore a cinque;
-d) per gli edifici realizzati secondo gli standard “Minergie” nel rispetto delle norme SIA;
+c) per gli edifici il cui numero di posti protetti è inferiore a venticinque (equivalenti a 38 locali
+11
+abitabili);
+d) per gli ospedali, case per anziani e di cura, in caso di impedimenti tecnici alla realizzazione
+12
+del rifugio secondo le istruzioni federali;
 e) per gli edifici privi di interrato.
 2I proprietari di edifici isolati, abitati solo saltuariamente, sono esentati dalla realizzazione dei rifugi
 e dal versamento dei contributi sostitutivi.
@@ -264,34 +318,56 @@ g) Contributi sostitutivi
 Art. 35
 2Il Dipartimento fissa l’ammontare dei contributi.
 h) Fondo contributi sostitutivi
-1I contributi sostitutivi sono incassati dai Comuni; il loro impiego deve essere
+13 14 1
 Art. 36
-autorizzato dal Dipartimento.
-2I contributi sostitutivi dei Comuni che non dispongono di posti protetti a sufficienza sono destinati
-alla realizzazione di rifugi pubblici sul loro territorio.
-3Nei Comuni con posti protetti garantiti a sufficienza:
-
-4
-
-i contributi sostitutivi incassati prima dell’entrata in vigore della presente legge possono
-essere impiegati per altri scopi di protezione civile dal Comune interessato;
-b) i contributi sostitutivi incassati dopo l’entrata in vigore della presente legge:
-- possono essere impiegati, sentiti i preavvisi della Regione e della Commissione cantonale
-consultiva, prioritariamente per la realizzazione di rifugi pubblici in zone particolarmente
-carenti in posti protetti o per altri scopi di protezione civile nel comprensorio della Regione;
-- possono essere impiegati, sentito il preavviso della Commissione consultiva cantonale e
-interpellate le Regioni interessate, per la realizzazione di rifugi pubblici in zone
-particolarmente carenti in posti protetti o per altri scopi di protezione civile a livello
-regionale o interregionale.
+I contributi sostitutivi sono incassati dal Cantone. Essi sono registrati per singolo
+Comune e vengono gestiti dal Dipartimento mediante lo specifico «Fondo contributi sostitutivi
+PCi».
+2I contributi sostitutivi possono essere utilizzati come segue:
+a) prioritariamente (al minimo 50%) per la realizzazione, l’equipaggiamento, l’esercizio, la
+manutenzione e il rinnovamento dei rifugi pubblici, come pure per il rinnovamento dei rifugi
+privati a livello cantonale;
+b) secondariamente (al massimo 50%) per altri scopi di protezione civile.
+3…
 4Sono altri scopi di protezione civile, in particolare:
+–
 la realizzazione, il rimodernamento e la sistemazione delle costruzioni protette, compreso il
 loro equipaggiamento;
+–
 l’istruzione;
+–
 le pianificazioni e i preparativi;
+–
 l’impiego in caso di catastrofe o di eventi straordinari;
+11
+
+Lett. modificata dalla L 14.10.2013; in vigore dal 1.1.2014 - BU 2013, 507.
+Lett. modificata dalla L 14.10.2013; in vigore dal 1.1.2014 - BU 2013, 507.
+13
+Art. modificato dalla L 14.10.2013; in vigore dal 1.1.2014 - BU 2013, 507.
+14
+Norma transitoria introdotta dalla L 14.10.2013; in vigore dal 1.1.2014 - BU 2013, 507.
+1I contributi sostitutivi incassati dai Comuni fino al 31 dicembre 2011 vengono riversati alle Regioni. Il
+Dipartimento ne stabilisce la modalità ed i termini.
+2Essi vengono gestiti come segue:
+a) sono registrati per singolo Comune. Gli interessi spettano alle Regioni e il loro impiego deve essere
+autorizzato dal Dipartimento;
+b) nei Comuni che non dispongono di posti protetti a sufficienza, i contributi sostitutivi sono destinati alla
+realizzazione, nonché all’equipaggiamento, all’esercizio, alla manutenzione e al rinnovamento dei rifugi
+pubblici, come pure per il rinnovamento dei rifugi privati presenti sul territorio comunale;
+c) nei Comuni con posti protetti a sufficienza, i contributi sostitutivi possono essere utilizzati come segue:
+– prioritariamente (al minimo 50%) per la realizzazione di rifugi in altri Comuni della Regione, nonché
+all’equipaggiamento, all’esercizio, alla manutenzione e al rinnovamento dei rifugi pubblici, come pure per
+il rinnovamento dei rifugi privati;
+– secondariamente (al massimo 50%) per altri scopi di protezione civile ai sensi dell’articolo 36
+capoverso 4.
+12
+
+–
+–
+
 la messa a disposizione di materiale, infrastrutture ed equipaggiamento di protezione civile;
 le opere di prevenzione nell’ambito della protezione civile.
-a)
 
 i) Soppressione di rifugi
 e cambiamento di destinazione
@@ -334,12 +410,9 @@ Inadempienza
 Art. 42
 Se i provvedimenti prescritti non sono eseguiti, il Dipartimento provvede a spese del
 proprietario.
-
-5
-
 Art. 43
 
-1
+15
 
 …
 
@@ -354,22 +427,28 @@ Principio
 1Gli oneri derivanti da ogni attività o opera di protezione civile sono assunti, di principio,
 Art. 45
 in ragione della relativa competenza.
+15
+
+Art. abrogato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 472.
+
 2Dati gli estremi dello stato di necessità, si applicano i disposti dell’art. 26 della legge sulla
+
 gestione finanziaria dello Stato rispettivamente dell’art. 165 cpv. 3 della legge organica comunale.
 Spese d’intervento
 1Il finanziamento delle spese d’intervento è di principio a carico della Regione sulla
 Art. 46
 quale esso si svolge.
-2In casi eccezionali e in quelli indicati nell’art. 20 lettere b e c, il Cantone finanzia le spese di
-intervento.
+2In casi eccezionali e in quelli indicati all’art. 20, il Cantone finanzia le spese di intervento.16
 Oneri particolari assunti dal Cantone
 Art. 47
 Il Cantone si assume i costi:
 a) della gestione del Centro cantonale d’istruzione;
 b) dell’acquisto del materiale e dell’equipaggiamento speciali di valenza cantonale.
 Contributi cantonali
-1Il Cantone contribuisce all’organizzazione dell’istruzione.
+1Il Cantone contribuisce al finanziamento dell’istruzione, nonché del materiale
 Art. 48
+17
+d’intervento e dell’equipaggiamento definiti all’art. 28.
 2Il contributo annuale è fissato dal Gran Consiglio ogni quattro anni mediante decreto legislativo.
 Finanziamento delle Regioni
 Art. 49
@@ -391,7 +470,7 @@ controversie impugnabili davanti alle autorità federali ai sensi della legge fe
 4Dichiarato lo stato di necessità, tutte le decisioni sono immediatamente esecutive; i ricorsi non
 hanno effetto sospensivo.
 Responsabilità per danni
-2
+18
 Art. 51
 Il Dipartimento è competente a trattare le pretese per titolo di risarcimento danni a
 norma della legislazione federale; è applicabile la legge del 19 aprile 1966 di procedura per le
@@ -400,14 +479,6 @@ Diritto di regresso
 Art. 52
 Sulle spese per interventi di soccorso sostenute dalle Regioni e dal Cantone, è
 riservato il diritto di regresso verso chi ha cagionato la situazione d’emergenza.
-1
-2
-
-Art. abrogato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 472.
-Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 21.
-
-6
-
 Capitolo XI
 Disposizioni penali
 Procedura
@@ -415,9 +486,19 @@ Art. 53
 Le infrazioni alla legislazione federale e cantonale in materia di protezione civile sono
 perseguite:
 a) dal Dipartimento nei casi di multa o ammonimento secondo la legge del 20 aprile 2010 di
-3
+19
 procedura per le contravvenzioni;
 b) dall’autorità giudiziaria nei casi di pena detentiva o pena pecuniaria.
+16
+
+Cpv. modificato dalla L 14.10.2013; in vigore dal 1.1.2014 - BU 2013, 507.
+Cpv. modificato dalla L 14.10.2013; in vigore dal 1.1.2014 - BU 2013, 507.
+18
+Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 21.
+19
+Lett. modificata dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 260.
+17
+
 Capitolo XII
 Disposizioni finali
 Abrogazioni
@@ -431,14 +512,10 @@ Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è
 Art. 55
 pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne determina la data di entrata in vigore. 4
+2Il Consiglio di Stato ne determina la data di entrata in vigore.20
 
 Pubblicata nel BU 2008, 312.
 
-3
-4
+20
 
-Lett. modificata dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 260.
 Entrata in vigore: 1° luglio 2008 - BU 2008, 312.
-
-7
