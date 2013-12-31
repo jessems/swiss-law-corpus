@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "615.110"
 title: "Dekret über den Finanz- und Lastenausgleich"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/178/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/179/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Dekret
 über den Finanz- und Lastenausgleich *
 (Finanzausgleichsdekret, FLAD)
-Vom 29. Mai 1984 (Stand 1. Januar 2013)
+Vom 29. Mai 1984 (Stand 1. Januar 2014)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 7 Abs. 2 lit. a, § 10 Abs. 3 und 7, § 11, § 13 Abs. 2 und § 13a Abs. 2
@@ -35,18 +35,19 @@ Gemeindebeteiligung an den ungedeckten Kosten der Einrichtungen für Menschen mi
 c) * Gemeindebeiträge an Berufsschulen;
 d) * Gemeindebeiträge gemäss § 14c Abs. 2 des Pflegegesetzes (PflG) vom
 26. Juni 2007 2).
+2
+Von den Aufwendungen gemäss Absatz 1 lit. a wird ab Basisjahr 2014 der Bruttozuschlag gemäss § 2 des Gesetzes über den finanziellen Ausgleich der wegfallenden
+Gemeindebeiträge an die Spitalfinanzierung (Ausgleichsgesetz Spitalfinanzierung)
+vom 12. November 2013 3) in Abzug gebracht. *
 1
-
-§ 2a * Ausgleichsabgaben
-1
-Der für die Berechnung der Ausgleichsabgaben in den Finanzausgleichsfonds
-massgebende Prozentsatz beträgt 8 %.
 
 1)
 2)
+3)
 
 SAR 615.100
 SAR 301.200
+SAR 615.500
 
 * Änderungstabellen am Schluss des Erlasses
 AGS Bd. 11 S. 218
@@ -54,8 +55,12 @@ AGS Bd. 11 S. 218
 1
 
 615.110
-§ 2b * Ertragskraft
+§ 2a * Ausgleichsabgaben
+Der für die Berechnung der Ausgleichsabgaben in den Finanzausgleichsfonds massgebende Prozentsatz beträgt 8 %.
+
 1
+
+§ 2b * Ertragskraft
 Der für die Berechnung der Ertragskraft massgebende Sollsteuerbetrag wird auf
 einen Steuerfuss umgerechnet, der 10 Prozentpunkte über dem Kantonsmittel liegt.
 2
@@ -64,8 +69,11 @@ das nächste Prozent aufgerundet.
 3
 Das gewogene Mittel errechnet sich wie folgt: Die Einwohnerzahl jeder Gemeinde
 wird mit ihrem Steuerfuss multipliziert, und die Summe der Ergebnisse aller Gemeinden wird durch die Einwohnerzahl des Kantons geteilt.
+1
+
 § 3
 Finanzbedarfsgrössen; Gewichtung
+1
 Die Finanzbedarfsgrössen werden wie folgt gewichtet:
 a)
 Bevölkerungsstand 41 %
@@ -76,11 +84,9 @@ Zahl der in der Gemeinde wohnhaften Volksschülerinnen und Volksschüler
 30 %
 d)
 Fläche des Gemeindegebietes 7 %
-
-1
-
 § 4*
 Zusätzliche Beiträge; Voraussetzungen
+1
 Zusätzliche Beiträge werden Gemeinden gewährt, deren Steuerfuss im Zahlungsjahr und im vorausgehenden Jahr mindestens 5 Prozentpunkte über dem Kantonsmittel des Basisjahres liegt.
 2
 Für die Gewährung von Beiträgen wird im Weiteren vorausgesetzt, dass die zu
@@ -94,12 +100,10 @@ Der Regierungsrat legt die Kriterien zur Ermittlung der massgebenden Verschuldun
 Der Regierungsrat kann die Ausrichtung von zusätzlichen Beiträgen im Einzelfall
 an Bedingungen und Auflagen knüpfen. Diese betreffen vor allem die Anforderung
 an die Mindestfinanzierung, die Festlegung des Steuerfusses und die Rückzahlungspflicht bei kurzfristigen Finanzierungsproblemen.
-1
-
 § 4a * Beiträge bei Gemeindezusammenschlüssen *
+1
 Die Zusammenschlusspauschale gemäss § 13a Abs. 2 FLAG beträgt pro Gemeinde
 Fr. 400'000.–. *
-1
 
 2
 
@@ -113,8 +117,7 @@ a) * Differenz zwischen der durchschnittlichen relativen Steuerkraft aller Gemei
 b) * nach Grösse gewichtete Bevölkerungszahl der betreffenden Gemeinde.
 3
 Für die Bevölkerungszahl und die relative Steuerkraft gemäss Absatz 2 sind die
-Durchschnittswerte der letzten drei Jahre vor dem Gemeindezusammenschluss
-massgebend. Die resultierende Bevölkerungszahl wird wie folgt berücksichtigt: *
+Durchschnittswerte der letzten drei Jahre vor dem Gemeindezusammenschluss massgebend. Die resultierende Bevölkerungszahl wird wie folgt berücksichtigt: *
 a) * erste 500 Einwohnerinnen und Einwohner zu 100 %,
 b) * nächste 1'000 Einwohnerinnen und Einwohner zu 80 %,
 c) * nächste 1'500 Einwohnerinnen und Einwohner zu 50 %,
@@ -156,13 +159,13 @@ oder später in Kraft treten.
 
 § 9
 Inkrafttreten und befristete Regelung *
-1
 Dieses Dekret ist in der Gesetzessammlung zu publizieren. Es tritt am 1. Januar
 1984 in Kraft.
 2
 Der für die Berechnung der Ertragskraft massgebende Sollsteuerbetrag gemäss
 § 2b wird für die Zahlungsjahre 2011 und 2012 auf einen Steuerfuss umgerechnet,
 der 5 Prozentpunkte über dem Kantonsmittel liegt. *
+1
 
 Aarau, den 29. Mai 1984
 
@@ -209,6 +212,7 @@ Beschluss
 08.11.2011
 08.11.2011
 08.11.2011
+12.11.2013
 
 Inkrafttreten
 01.01.2006
@@ -243,6 +247,7 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2014
 
 Element
 Erlasstitel
@@ -277,6 +282,7 @@ Ingress
 § 4a Abs. 3, lit. e)
 § 8 Abs. 1, lit. b)
 § 8a
+§ 2 Abs. 2
 
 Änderung
 geändert
@@ -310,6 +316,7 @@ geändert
 eingefügt
 eingefügt
 geändert
+eingefügt
 eingefügt
 
 AGS Fundstelle
@@ -345,6 +352,7 @@ AGS 2012/3-4
 AGS 2012/3-4
 AGS 2012/3-4
 AGS 2012/3-4
+AGS 2013/7-31
 
 5
 
@@ -358,6 +366,7 @@ Ingress
 §2
 § 2 Abs. 1, lit. c)
 § 2 Abs. 1, lit. d)
+§ 2 Abs. 2
 § 2a
 § 2b
 §4
@@ -394,6 +403,7 @@ Beschluss
 22.02.2005
 28.06.2011
 28.06.2011
+12.11.2013
 20.11.2007
 22.02.2005
 22.02.2005
@@ -428,6 +438,7 @@ Inkrafttreten
 01.01.2006
 01.01.2013
 01.01.2013
+01.01.2014
 01.01.2008
 01.01.2006
 01.01.2006
@@ -461,6 +472,7 @@ geändert
 geändert
 totalrevidiert
 geändert
+eingefügt
 eingefügt
 totalrevidiert
 eingefügt
@@ -496,6 +508,7 @@ AGS 2012/3-4
 AGS 2005 S. 586
 AGS 2012/7-41
 AGS 2012/7-41
+AGS 2013/7-31
 AGS 2007 S. 542
 AGS 2005 S. 587
 AGS 2005 S. 587
