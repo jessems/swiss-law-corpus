@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.111.1"
 title: "Direktionsverordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/114952/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/114978/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21090"
 format: "pdf"
 ---
@@ -1371,8 +1371,10 @@ Art. 70c [Fassung vom 27. 5. 2011]
 4. Schlussprüfung
 1 Die Schlussprüfung ist als schriftliche Einzelprüfung von 120 bis 180 Minuten Dauer abzulegen.
 
-2.8.2 Qualifikationsverfahren bei nicht formal erworbener Bildung
+Art. 70d bis Art. 70i
 
+... [Aufgehoben am 27. 5. 2011]
+2.8.2 Qualifikationsverfahren bei nicht formal erworbener Bildung
 Art. 71
 Anrechnung der Berufspraxis bei einem Lehrabschluss ohne Lehrvertrag
 1 Liegt bereits ein Lehrabschluss vor, so wird dies bei der Berechnung der geforderten Berufspraxis
@@ -1399,7 +1401,7 @@ Berufsfachschulen sowie die Französischsprachige Abteilung sind zuzuziehen.
 
 3. Weiterbildung
 Art. 74
-Formale Kriterien
+Allgemeine Bestimmungen [Fassung vom 18. 6. 2013]
 1 Geförderte Angebote
 
 a
@@ -1424,14 +1426,18 @@ e
 dauern pro Tag höchstens 8 Stunden.
 
 2 Die Mindestzahl der Teilnehmenden wird von der Abteilung Weiterbildung festgelegt.
+3 Ein allfälliger Nettoertragsüberschuss der Institution darf fünf Prozent der Gesamtkosten des geförderten
 
+Angebots nicht übersteigen. Er ist zweckgebunden für die Belange des geförderten Angebots einzusetzen.
+Die Anbieterorganisation legt über dessen Verwendung Rechenschaft ab. [Eingefügt am 18. 6. 2013]
 Art. 75... [Aufgehoben am 15. 1. 2008]
 
 Art. 76
 Zielgruppenspezifische Angebote gemäss Artikel 104 Absatz 1 Buchstaben a, b und c BerV
-1 Mit einem Beitrag von höchstens 80 Prozent an die Gesamtkosten, jedoch mit höchstens 250 Franken je
+1 Mit einem Beitrag von höchstens 80 Prozent an die Gesamtkosten, jedoch mit höchstens 200 Franken
 
-Kursstunde à 60 Minuten, werden folgende Zielgruppen unterstützt:
+[Fassung vom 18. 6. 2013] je Kursstunde à 60 Minuten, werden folgende Zielgruppen unterstützt:
+
 a
 
 Bildungsbenachteiligte, wie Personen mit erschwertem Zugang zur Bildung oder mit Lücken in
@@ -1449,9 +1455,10 @@ d
 
 wirtschaftlich benachteiligte Personen.
 
-2 Mit einem Beitrag von höchstens 60 Prozent an die Gesamtkosten, jedoch mit höchstens 200 Franken je
+2 Mit einem Beitrag von höchstens 60 Prozent an die Gesamtkosten, jedoch mit höchstens 190 Franken
 
-Kursstunde à 60 Minuten, werden folgende Zielgruppen unterstützt:
+[Fassung vom 18. 6. 2013] je Kursstunde à 60 Minuten, werden folgende Zielgruppen unterstützt:
+
 a
 
 Personen mit einer Beeinträchtigung durch Behinderung, Krankheit oder Abhängigkeiten,
@@ -1477,10 +1484,8 @@ Personen, welche in der Weiterbildung tätig sind.
 
 bewilligen. Der Beitrag je Kursstunde kann um 40 Franken pro Person, welche die Kinder betreut, erhöht
 werden. Die Kursgebühr muss auch einen Beitrag an die Kinderbetreuung beinhalten.
-4 Der Nettoertragsüberschuss darf fünf Prozent der Gesamtkosten des geförderten Angebots nicht
+4 ... [Aufgehoben am 18. 6. 2013]
 
-übersteigen. Er ist zweckgebunden für die Belange des geförderten Angebots einzusetzen. Die
-Anbieterorganisation legt über dessen Verwendung Rechenschaft ab.
 Art. 77
 Themenspezifische Angebote gemäss Artikel 104 Absatz 1 Buchstabe d BerV
 1 Veranstaltungen, die sich auf die nachfolgenden Sachgebiete und Inhalte beziehen, sind
@@ -1531,21 +1536,18 @@ Informatik und Sprachen, inkl. Mundartkurse für Französischsprachige.
 
 2 Es werden höchstens 40 Prozent an die Kosten oder folgende Pauschalbeiträge je Kursstunde zu 60
 
-Minuten geleistet:
+Minuten geleistet: [Fassung vom 18. 6. 2013]
 a
+
+60 Franken bei einem Kursleitenden und mindestens acht Teilnehmenden,
+
 b
+
+105 Franken bei zwei Kursleitenden und mindestens 16 Teilnehmenden,
+
 c
 
-bei einem Kursleitenden und mindestens acht
-Teilnehmenden
-bei zwei Kursleitenden und mindestens 16
-Teilnehmenden
-bei drei Kursleitenden und mindestens 24
-Teilnehmenden
-
-Fr. 70
-Fr. 122.50
-Fr. 175
+150 Franken bei drei Kursleitenden und mindestens 24 Teilnehmenden.
 
 3 Die Abteilung Weiterbildung des Mittelschul- und Berufsbildungsamts kann begleitende Kinderbetreuung
 
@@ -1676,12 +1678,35 @@ Mindestmass pro Seite beträgt 10,5×21 cm (entspricht Format A 6/5 [Fassung vom
 
 Art. 81
 
-3. Beiträge an weitere Umsetzungshilfen und begleitende Massnahmen
-1 Die weiteren Umsetzungshilfen und begleitenden Massnahmen umfassen insbesondere Leistungen wie
+3. Beiträge an weitere begleitende Massnahmen [Fassung vom 18. 6. 2013]
+1 Die weiteren begleitenden Massnahmen umfassen insbesondere Leistungen wie Bildungsberatung,
 
-Grundlagen- und Entwicklungsarbeiten, Evaluationen, Erhebungen, Triage (Beratung bei der Wahl des
-spezifischen Kursangebotes), Koordination, Dokumentation sowie Erprobung neuer Lernformen.
+Entwicklungsarbeiten sowie Sensibilisierungskampagnen. [Fassung vom 18. 6. 2013]
 2 Die Beiträge werden situationsbezogen gemäss Artikel 131 Absatz 1 Buchstabe d BerV bewilligt.
+
+Art. 81a [Eingefügt am 18. 6. 2013]
+Priorisierung
+Reichen die vorhandenen Kredite nicht für alle Beitragsgesuche aus, so erfolgt eine Priorisierung nach
+den Kriterien
+a
+
+inhaltliche Dringlichkeit,
+
+b
+
+regionale Dringlichkeit,
+
+c
+
+Leistungsausweis der Trägerorganisation,
+
+d
+
+Innovationscharakter und
+
+e
+
+Kosten des Angebots für den Kanton.
 
 4. Berufs-, Studien- und Laufbahnberatung
 Art. 82
@@ -1728,6 +1753,7 @@ Beschaffungswesen (ÖBG [BSG 731.2]).
 
 angefochten werden.
 6. Übrige Finanzierungsbestimmungen
+
 6.1 Budget und Jahresrechnung von subventionierten Angeboten
 Art. 85
 Kontenplan, Bruttoprinzip
@@ -1739,7 +1765,6 @@ Kontenplan, Bruttoprinzip
 Ertragskonto zu verbuchen. Aufwand- und Ertragsminderungen sind möglich, wenn die Korrekturen im
 selben Jahr erfolgen und denselben Gegenstand betreffen.
 Art. 86
-
 Mietverträge
 Die Mietkosten werden als Betriebskosten anerkannt. Für die Anerkennung der Kosten sind folgende
 Unterlagen einzureichen: [Einleitungssatz Fassung vom 27. 5. 2011]
@@ -1907,21 +1932,25 @@ Franken. Es wird mindestens der Betrag für acht Prüfungen ausgerichtet.
 
 Kandidatin oder Kandidat 15 Franken. Es wird mindestens der Betrag für acht Prüfungen pro Halbtag oder
 zwölf Prüfungen pro Tag ausgerichtet.
+
 3 Die Entschädigung der BM-Expertinnen und -Experten für die Teilnahme an der Schlusssitzung oder an
 
 Besprechungen beträgt 15 Franken, sofern sie gleichentags an den Prüfungen beteiligt waren und dafür
 entschädigt werden. In den übrigen Fällen richtet sich die Entschädigung der Expertinnen und Experten
 nach der Verordnung über die Taggelder und die Reiseentschädigung der Mitglieder staatlicher
 Kommissionen. [Fassung vom 18. 6. 2013]
-4 Für den Ersatz der Spesen gelten die Bestimmungen für das Kantonspersonal.
+4 Für den Ersatz der Spesen gelten die Bestimmungen für das Kantonspersonal. [Absätze 4 - 6
+
+entsprechen den bisherigen Absätzen 3 - 5]
 5 Sofern Hauptexpertinnen und Hauptexperten Dozierende der Berner Fachhochschule sind, werden sie
 
 von dieser entschädigt. Andere Hauptexpertinnen und -experten erhalten eine Pauschale, welche sich
-nach der Entschädigung der Berner Fachhochschule richtet.
+nach der Entschädigung der Berner Fachhochschule richtet. [Absätze 4 - 6 entsprechen den bisherigen
+Absätzen 3 - 5]
 6 Bei Prüfungsbesuchen gelten für die Mitglieder der KBMK und für die BM-Hauptexpertinnen und -
 
 Hauptexperten die kantonalen Bestimmungen über die Taggelder und Reiseentschädigungen der
-Mitglieder staatlicher Kommissionen.
+Mitglieder staatlicher Kommissionen. [Absätze 4 - 6 entsprechen den bisherigen Absätzen 3 - 5]
 Art. 94
 4. Lehrkräfte
 1 Die Mitarbeit der Lehrkräfte als Examinatorinnen und Examinatoren oder als Expertinnen und Experten
@@ -1964,13 +1993,13 @@ August 2006.
 
 Bern, 6. April 2006
 Der Erziehungsdirektor: Annoni
+
 Anhang 1 [Aufgehoben am 27. 5. 2011]
 Anhang 2 [Entspricht dem bisherigen Anhang 1]
 Zu Artikel 53
 Prüfungsfächer und -dauer der BM-Prüfungen
 
 Anhang 3
-
 6.4.2006 DV
 BAG 06–45, in Kraft am 1. 1. 2006 bzw. 1. 6. 2006 und 1. 8. 2006
 Änderungen
@@ -1994,7 +2023,7 @@ neurechtliche Ausbildung ein. Fehlende Ausbildungsteile müssen nachgeholt werde
 3. Lernende des letzten Ausbildungsgangs nach bisherigem Recht, die die Diplomprüfung nicht
 bestehen, wiederholen die Diplomprüfung nach bisherigem Recht.
 18.6.2013 DV
-BAG 13–57, in Kraft am 1. 8. 2013
+BAG 13–57, in Kraft am 1. 8. 2013 bzw. 1. 1. 2014
 Übergangsbestimmungen
 1. Auf den 1. August 2013 wird in eine kaufmännische BMS 2 prüfungsfrei aufgenommen, wer
 a
@@ -2013,6 +2042,7 @@ Durchschnitt von mindestens 4,8 erzielt, wobei keine dieser Noten ungenügend is
 2. Gehaltene Kursstunden im Jahr 2014 werden wie folgt unterstützt:
 2.1 Angebote gemäss Artikel 76 Absatz 1 mit bis zu 225 Franken,
 2.2 Angebote gemäss Artikel 76 Absatz 2 mit bis zu 195 Franken,
+
 2.3 Angebote gemäss Artikel 77 Absatz 2
 a
 
