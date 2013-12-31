@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "111.200"
 title: "Kantonales Gesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/86026/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/86029/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17501"
 format: "pdf-layout"
 ---
@@ -191,7 +191,7 @@ Personen, auf deren Asylgesuch nicht eingetreten oder deren Wegweisung verfügt 
 
 ###### § 25 1. Verfahren
 
-<sup>1</sup> Das Verfahren für den Erlass von Verfügungen und Entscheiden richtet sich unter Vorbehalt des Bundesrechts nach der Verordnung über die Verwaltungsrechtspflege.
+<sup>1</sup> Das Verfahren für den Erlass von Verfügungen und Entscheiden richtet sich unter Vorbehalt des Bundesrechts nach dem Verwaltungsrechtspflegegesetz.
 
 <sup>2</sup> Der Regierungsrat kann weitere Verfahrensvorschriften erlassen, die insbesondere die Verfahrensabläufe und Verfahrensgarantien sowie die Haftbedingungen bei Zwangsmassnahmen regeln.
 
@@ -203,11 +203,11 @@ Personen, auf deren Asylgesuch nicht eingetreten oder deren Wegweisung verfügt 
 
 <sup>3</sup> Verfügungen und Entscheide des Zwangsmassnahmengerichts über Zwangsmassnahmen sind kostenlos.
 
-<sup>4</sup> Gegen den Entscheid des Zwangsmassnahmengerichts kann gemäss der Verordnung über die Verwaltungsrechtspflege innert 20 Tagen beim Verwaltungsgericht Beschwerde erhoben werden.
+<sup>4</sup> Gegen den Entscheid des Zwangsmassnahmengerichts kann gemäss Verwaltungsrechtspflegegesetz innert 20 Tagen beim Verwaltungsgericht Beschwerde erhoben werden.
 
 ###### § 27 3. Beschwerdeverfahren
 
-Verfügungen und Entscheide kantonaler Ämter und des Departementes können gemäss Verordnung über die Verwaltungsrechtspflege innert 20 Tagen mit Beschwerde beim Regierungsrat angefochten werden, sofern nicht ausdrücklich eine richterliche Behörde zuständig ist.
+Verfügungen und Entscheide kantonaler Ämter und des Departementes können gemäss Verwaltungsrechtspflegegesetz innert 20 Tagen mit Beschwerde beim Regierungsrat angefochten werden, sofern nicht ausdrücklich eine richterliche Behörde zuständig ist.
 
 ###### § 28 4. Gebühren
 
@@ -232,19 +232,17 @@ Verfügungen und Entscheide kantonaler Ämter und des Departementes können gem�
 
 # VII. Schlussbestimmungen
 
-###### § 30 Abänderungen dieses Gesetzes
+###### § 30[^9]
 
-Der Kantonsrat ist ermächtigt, dieses Gesetz unter Vorbehalt des fakultativen Referendums den jeweiligen Änderungen des Bundesrechts anzupassen.
+###### § 31[^10] Referendum, Publikation, Inkrafttreten
 
-###### § 31 Volksabstimmung, Inkrafttreten
-
-<sup>1</sup> Dieses Gesetz wird der Volksabstimmung unterbreitet.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Es tritt auf den 1. Januar 2009 in Kraft.[^9]
+<sup>3</sup> Es tritt auf den 1. Januar 2009 in Kraft.[^11]
 
-[^1]: GS 22-8 mit Änderungen vom 17. Dezember 2008 (Einwohnermeldewesen, GS 22-54c) und vom 18. November 2009 (Justizverordnung, GS 22-82k).
+[^1]: GS 22-8 mit Änderungen vom 17. Dezember 2008 (Einwohnermeldewesen, GS 22-54c), vom 18. November 2009 (Justizverordnung, GS 22-82k) vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80y) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: Angenommen in der Volksabstimmung vom 28. September 2008 mit 20 412 Ja gegen 9798 Nein (Abl 2008 2035).
 [^3]: SR 142.20.
 [^4]: SR 142.31.
@@ -252,4 +250,6 @@ Der Kantonsrat ist ermächtigt, dieses Gesetz unter Vorbehalt des fakultativen R
 [^6]: Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2008.
 [^7]: Gesetz über die Sozialhilfe vom 18. Mai 1983, SRSZ 380.100; Vollziehungsverordnung zum Gesetz über die Sozialhilfe vom 30. Oktober 1984, SRSZ 380.111.
 [^8]: Abs. 1, 3 und 4 (neu) in der Fassung vom 18. November 2009.
-[^9]: Abl 2008 1096. Inkrafttreten der Änderungen vom 17. Dezember 2008 am 1. Januar 2009 (Abl 2009 307) und vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508).
+[^9]: Aufgehoben am 25. September 2013.
+[^10]: Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
+[^11]: Abl 2008 1096; Änderungen vom 17. Dezember 2008 am 1. Januar 2009 (Abl 2009 307), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
