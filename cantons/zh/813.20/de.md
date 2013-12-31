@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.20"
 title: "Spitalplanungs- und -finanzierungsgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/133764/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/133766/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23869"
 format: "pdf"
 ---
@@ -49,7 +49,7 @@ Leistungseinheit:
 von Diagnosen und Behandlungen,
 Leistungsgruppen: Zusammenzug von medizinischen Leistungseinheiten nach medizinischen und ökonomischen
 Kriterien zur Vergabe von Leistungsaufträgen,
-1. 1. 12 - 75
+1. 1. 14 - 83
 
 1
 
@@ -134,7 +134,7 @@ Nähere zu den Leistungsaufträgen vereinbaren. Kommt keine Einigung zustande, e
 Verteilung der Leistungsgruppen auf die Spitäler und Geburtshäuser
 beschränken.
 
-1. 1. 12 - 75
+1. 1. 14 - 83
 
 3
 
@@ -222,7 +222,7 @@ die entsprechende Auszahlung.
 § 15. Die Direktion kann einen angemessenen Beitrag bis zu 100% Hospitalisaan die ungedeckten Kosten von Behandlungen von Zürcher Patientin- tionen in Nichtnen und Patienten ausrichten, wenn diese aus medizinischen Gründen listenspitälern
 in Vertragsspitälern oder Spitälern ohne KVG-Bezug hospitalisiert
 werden müssen.
-1. 1. 12 - 75
+1. 1. 14 - 83
 
 5
 
@@ -259,26 +259,30 @@ b. die Überprüfung der Preis- und Kostenentwicklung sowie der Wirtschaftlichke
 3 Patientenbezogene Daten sind insbesondere Name, Alter, Geschlecht, Wohnort, AHV-Nummer sowie Art und Umfang der bezogenen medizinischen Leistung. Diese Daten sind nach der Erhebung zu
 anonymisieren, soweit sie nicht für die Rechnungskontrolle, die Kodierrevision oder die Leistungsstatistik verwendet werden.
 
-b. Bearbeiten
-und Veröffentlichen
+b. Ausserkantonale
+Hospitalisation
 
-§ 18. 1 Als Bearbeiten gilt das Einsehen, Erheben, Aufbewahren,
-Verwenden, Auswerten, Umarbeiten, Veröffentlichen und Vernichten
-von Daten.
-2 Die Direktion kann Dritte mit der Bearbeitung beauftragen.
-3 Die Spitäler und Geburtshäuser stellen die Daten kostenlos zur
-Verfügung.
+§ 17 a.10 Die Direktion kann für die Bewilligung einer Hospitalisation nach §§ 14 und 15 vom Spital und von der antragstellenden Ärztin oder dem antragstellenden Arzt Auskunft über die Personalien der
+Patientin oder des Patienten, die gestellte Diagnose, die vorgesehene
+oder durchgeführte Behandlung und die Dauer des Spitalaufenthaltes
+und von der Gemeinde Auskunft über die Meldeverhältnisse verlangen.
+
 6
 
 Spitalplanungs- und -finanzierungsgesetz (SPFG)
 
 813.20
 
+§ 18. 1 Als Bearbeiten gilt das Einsehen, Erheben, Aufbewahren, c. Bearbeiten
+Verwenden, Auswerten, Umarbeiten, Veröffentlichen und Vernichten und Veröffentlichen11
+von Daten.
+2 Die Direktion kann Dritte mit der Bearbeitung beauftragen.
+3 Die Spitäler und Geburtshäuser stellen die Daten kostenlos zur
+Verfügung.
 4 Die Direktion kann Vorschriften zu Inhalt, Form und Zeitpunkt
 der Datenerhebung erlassen oder Verbandsrichtlinien verbindlich erklären.
 5 Die Direktion kann anonymisierte Daten veröffentlichen. Veröffentlichte Daten dürfen keine Rückschlüsse auf natürliche Personen
 zulassen.
-
 § 19. 1 Der Regierungsrat legt jährlich den nach KVG für alle KVG-FinanzieKantonseinwohnerinnen und -einwohner geltenden Anteil des Kan- rungsanteil
 öffentlichen
 tons an den Vergütungen der Leistungen von Listenspitälern gemäss der
@@ -300,19 +304,21 @@ c. Vorgaben für die Betriebsführung.
 3 Die Gemeinden können bei von ihnen betriebenen Listenspitälern gleichartige Massnahmen ergreifen.
 § 21. 1 Die Direktion überprüft regelmässig die Einhaltung der Kontrolle
 Auflagen, Bedingungen und Anforderungen nach diesem Gesetz.
+
+1. 1. 14 - 83
+
+7
+
+813.20
+
+Spitalplanungs- und -finanzierungsgesetz (SPFG)
+
 2 Sie bezeichnet eine Stelle, bei der Beschwerden eingereicht werden
 können, wenn Patientinnen und Patienten die Aufnahme in ein Listenspital in Verletzung von § 5 Abs. 1 lit. d verwehrt wurde. Sie kann die
 Stelle selbst betreiben oder Dritte damit beauftragen.
 3 Sie kann Rechnungs- und Kodierrevisionen durchführen. Die Leistungserbringer erteilen die dazu erforderlichen Auskünfte und gewähren Einsicht in die Bücher und Belege.
 
-1. 1. 12 - 75
-
-7
-
-813.20
 Sanktionen
-
-Spitalplanungs- und -finanzierungsgesetz (SPFG)
 
 § 22. 1 Sanktioniert wird
 a. die Verletzung kantonaler Leistungsaufträge und der damit verbundenen Anforderungen und Verpflichtungen nach §§ 5 und 7 sowie
@@ -344,17 +350,14 @@ Betriebsvergleiche
 § 24. Solange die Ergebnisse der vom Bundesrat anzuordnenden
 schweizweiten Betriebsvergleiche zu Kosten und medizinischer Ergebnisqualität nicht vorliegen, führt die Direktion jährlich solche Vergleiche für Zürcher Listenspitäler und bei Bedarf für weitere Spitäler durch.
 
-Qualitätsvorgaben
-
-§ 25. Bis zur Schaffung bundesrechtlicher Vorgaben gemäss § 5
-Abs. 1 lit. c kann die Direktion Vorgaben zur Qualitätssicherung erlassen oder entsprechende Verbandsrichtlinien verbindlich erklären.
-
 8
 
 Spitalplanungs- und -finanzierungsgesetz (SPFG)
 
 813.20
 
+§ 25. Bis zur Schaffung bundesrechtlicher Vorgaben gemäss § 5 QualitätsAbs. 1 lit. c kann die Direktion Vorgaben zur Qualitätssicherung erlas- vorgaben
+sen oder entsprechende Verbandsrichtlinien verbindlich erklären.
 § 26. Der Kanton errechnet zuhanden der Gemeinden ihre finan- Auswirkungen
 auf die
 zielle Entlastung durch dieses Gesetz.
@@ -385,20 +388,23 @@ festgelegt.
 3 Darlehensverträge gemäss § 28 Abs. 1 lit. b werden von der Direktion mit den Eigentümern abgeschlossen. Kommt keine Einigung zustande, entscheidet der Regierungsrat.
 4 Darlehen und Guthaben sind nach den Vorschriften von § 13 zu
 verzinsen und zu amortisieren.
-§ 30. 1 Gemeindebeiträge, die vor Inkrafttreten dieses Gesetzes Frühere Investian Investitionen der Listenspitäler geleistet worden sind, werden auf tionsleistungen
-das Datum der Umstellung der Spitalfinanzierung auf Pauschalen mit der Gemeinden
-Investitionskostenanteilen nach KVG wie folgt behandelt:
-a. Bei Gemeinde- und Zweckverbandsspitälern werden sie zu ihrem
-Restbuchwert separat als Guthaben der Gemeinden in den Gemeinde- bzw. Zweckverbandsrechnungen ausgewiesen.
 
-1. 1. 12 - 75
+1. 1. 14 - 83
 
 9
 
 813.20
+Frühere Investitionsleistungen
+der Gemeinden
 
 Spitalplanungs- und -finanzierungsgesetz (SPFG)
 
+§ 30. 1 Gemeindebeiträge, die vor Inkrafttreten dieses Gesetzes
+an Investitionen der Listenspitäler geleistet worden sind, werden auf
+das Datum der Umstellung der Spitalfinanzierung auf Pauschalen mit
+Investitionskostenanteilen nach KVG wie folgt behandelt:
+a. Bei Gemeinde- und Zweckverbandsspitälern werden sie zu ihrem
+Restbuchwert separat als Guthaben der Gemeinden in den Gemeinde- bzw. Zweckverbandsrechnungen ausgewiesen.
 b. Bei den übrigen Spitälern werden sie zu ihrem Restbuchwert in ein
 Darlehen zugunsten der Gemeinden und zulasten der Eigentümer
 der Anlagen umgewandelt.
@@ -426,6 +432,10 @@ Inkrafttreten: 1. Januar 2012.
 7 LS 781.
 8 SR 832.10.
 9 Text siehe OS 66, 513.
+10 Eingefügt durch Einführungsgesetz zum Krankenversicherungsgesetz vom
+14. Januar 2013 (OS 68, 470; ABl 2011, 3771). In Kraft seit 1. Januar 2014.
+11 Fassung gemäss Einführungsgesetz zum Krankenversicherungsgesetz vom
+14. Januar 2013 (OS 68, 470; ABl 2011, 3771). In Kraft seit 1. Januar 2014.
 2
 
 10
@@ -448,6 +458,6 @@ f. Einführungsgesetz zum Krankenversicherungsgesetz vom 13. Juni
 1999 (LS 832.01): . . .9
 g. Pflegegesetz vom 27. September 2010 (LS 855.1): . . .9
 
-1. 1. 12 - 75
+1. 1. 14 - 83
 
 11
