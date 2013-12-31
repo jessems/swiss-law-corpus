@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.261.1"
 title: "Verordnung für die Wahl der Delegierten der Bernischen Lehrerversicherungskasse"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/116313/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/116322/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21230"
 format: "pdf"
 ---
@@ -17,7 +17,8 @@ pour l'élection des délégués de la Caisse d'assurance du corps
 enseignant bernois (OE CACEB)
 Le Conseil-exécutif du canton de Berne,
 vu l'article 29, alinéa 4 et l'article 46, alinéa 1 de la loi du 14 décembre 2004 sur la Caisse d'assurance du
-corps enseignant bernois (LCACEB) [RSB 430.261],
+corps enseignant bernois (LCACEB) [Abrogée par L du 18. 5. 2014 sur les caisses de pension cantonales
+(LCPC); RSB 153.41],
 sur proposition de la Direction de l'instruction publique,
 arrête:
 1. Dispositions générales
@@ -133,8 +134,10 @@ complémentaire doit avoir lieu. L'alinéa 5 est réservé. [Teneur du 2. 5. 201
 terminer son mandat dans le cercle électoral pour lequel elle a été élue. [Introduit le 2. 5. 2012]
 Art. 8
 Période de fonction
-1 La période de fonction des délégués (art. 29, alinéa 2 LCACEB [RSB 430.261]) commence le 1er août.
-2 Le mandat des délégués élus en cours de période court jusqu’à la fin de la période de fonction.
+1 La période de fonction des délégués (art. 29, alinéa 2 LCACEB [Abrogée par L du 18. 5. 2014 sur les
+
+caisses de pension cantonales (LCPC); RSB 153.41]) commence le 1er août.
+2 Le mandat des délégués élus en cours de période court jusqu'à la fin de la période de fonction.
 
 1.4 Comité directeur
 Art. 9
@@ -420,7 +423,7 @@ Berne, le 24 août 2005
 Au nom du Conseil-exécutif,
 le président: Annoni
 le chancelier: Nuspliger
-Annexe [Teneur du 7. 11. 2012]
+Annexe [Teneur du 13. 11. 2013]
 à l'article 1, alinéa 2
 Commune
 
@@ -470,10 +473,6 @@ Crémines
 
 Jura bernois
 
-Diesse
-
-Jura bernois
-
 Eschert
 
 Jura bernois
@@ -491,10 +490,6 @@ La Heutte
 Jura bernois
 
 La Neuveville
-
-Jura bernois
-
-Lamboing
 
 Jura bernois
 
@@ -534,15 +529,11 @@ Péry
 
 Jura bernois
 
-Plagne
+Plateau de Diesse
 
 Jura bernois
 
 Pontenet
-
-Jura bernois
-
-Prêles
 
 Jura bernois
 
@@ -571,6 +562,10 @@ Saicourt
 Jura bernois
 
 Saint-Imier
+
+Jura bernois
+
+Sauge
 
 Jura bernois
 
@@ -614,10 +609,6 @@ Tramelan
 
 Jura bernois
 
-Vauffelin
-
-Jura bernois
-
 Villeret
 
 Jura bernois
@@ -634,10 +625,6 @@ Bremgarten bei Bern
 
 Berne-Nord
 
-Büren zum Hof
-
-Berne-Nord
-
 Clavaleyres
 
 Berne-Nord
@@ -647,10 +634,6 @@ Deisswil bei Münchenbuchsee
 Berne-Nord
 
 Diemerswil
-
-Berne-Nord
-
-Etzelkofen
 
 Berne-Nord
 
@@ -667,10 +650,6 @@ Frauenkappelen
 Berne-Nord
 
 Golaten
-
-Berne-Nord
-
-Grafenried
 
 Berne-Nord
 
@@ -702,10 +681,6 @@ Laupen
 
 Berne-Nord
 
-Limpach
-
-Berne-Nord
-
 Mattstetten
 
 Berne-Nord
@@ -722,10 +697,6 @@ Mühleberg
 
 Berne-Nord
 
-Mülchi
-
-Berne-Nord
-
 Münchenbuchsee
 
 Berne-Nord
@@ -734,23 +705,11 @@ Münchenwiler
 
 Berne-Nord
 
-Münchringen
-
-Berne-Nord
-
 Neuenegg
 
 Berne-Nord
 
 Ostermundigen
-
-Berne-Nord
-
-Schalunen
-
-Berne-Nord
-
-Scheunen
 
 Berne-Nord
 
@@ -783,10 +742,6 @@ Wileroltigen
 Berne-Nord
 
 Wohlen bei Bern
-
-Berne-Nord
-
-Zauggenried
 
 Berne-Nord
 
@@ -955,10 +910,6 @@ Bäriswil
 Emmental
 
 Biglen
-
-Emmental
-
-Bleiken bei Oberdiessbach
 
 Emmental
 
@@ -1402,19 +1353,11 @@ Hilterfingen
 
 Oberland–Nord
 
-Höfen
-
-Oberland–Nord
-
 Homberg
 
 Oberland–Nord
 
 Horrenbach-Buchen
-
-Oberland–Nord
-
-Kienersrüti
 
 Oberland–Nord
 
@@ -1443,6 +1386,10 @@ Sigriswil
 Oberland–Nord
 
 Steffisburg
+
+Oberland–Nord
+
+Stocken-Höfen
 
 Oberland–Nord
 
@@ -1534,10 +1481,6 @@ Frutigen
 
 Oberland-Sud
 
-Gadmen
-
-Oberland-Sud
-
 Grindelwald
 
 Oberland-Sud
@@ -1626,15 +1569,7 @@ Niederried bei Interlaken
 
 Oberland-Sud
 
-Niederstocken
-
-Oberland-Sud
-
 Oberried am Brienzersee
-
-Oberland-Sud
-
-Oberstocken
 
 Oberland-Sud
 
@@ -1957,7 +1892,6 @@ ROB 08–115 (II.); O concernant la subdivision des régions de poursuite et d'a
 cercles pour la nomination des agents et des agentes de poursuites; en vigueur dès le 1. 1. 2009 et le 1. 1.
 2010
 11.11.2009 O
-
 ROB 09–142 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2010
 1.12.2010 O
 ROB 10–105 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2011
@@ -1969,3 +1903,7 @@ ROB 12–8 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1
 ROB 12–41; en vigueur dès le 1. 7. 2012
 7.11.2012 O
 ROB 12–104 (II.) O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2013
+6.11.2013 O
+ROB 13–98 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2014
+13.11.2013 O
+ROB 13–101 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2014
