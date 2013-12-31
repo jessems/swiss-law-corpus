@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "634.41"
 title: "Verordnung über die Rückerstattung des zusätzlichen Steuerrückbehaltes auf Dividenden und Zinsen von amerikanischen Gesellschaften und Obligationenschuldnern"
 lang: "de"
-version: "2010-08-01"
-source: "https://zh.odat.ch/cc/634.41-070.html"
+version: "2014-01-01"
+source: "https://zh.odat.ch/cc/634.41-083.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23006"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -60,9 +60,9 @@ Das kantonale Steueramt führt das Register über den zusätzlichen Steuerrückb
 
 Gegen den Entscheid des kantonalen Steueramtes kann der Antragsteller innert 30 Tagen nach Zustellung beim kantonalen Steueramt schriftlich Einsprache erheben.
 
-###### § 8[^7] Beschwerde
+###### § 8[^8] Beschwerde
 
-Gegen den Einspracheentscheid des kantonalen Steueramtes kann der Antragsteller innert 30 Tagen nach Zustellung bei den kantonalen Steuerrekurskommissionen schriftlich Beschwerde erheben.
+Gegen den Einspracheentscheid des kantonalen Steueramtes kann der Antragsteller innert 30 Tagen nach Zustellung beim Steuerrekursgericht schriftlich Beschwerde erheben.
 
 ###### § 9 Auszahlung
 
@@ -84,7 +84,7 @@ Die Akten über den zusätzlichen Steuerrückbehalt werden vom kantonalen Steuer
 
 ###### § 13[^2] Inkrafttreten
 
-Diese Verordnung tritt nach Genehmigung[^8] durch das Eidgenössische Finanzdepartement in Kraft.
+Diese Verordnung tritt nach Genehmigung[^9] durch das Eidgenössische Finanzdepartement in Kraft.
 
 [^1]: OS 39, 30 und GS IV, 479.
 [^2]: Fassung gemäss RRB vom 11. Juni 2003 (OS 58, 135). In Kraft seit 15. Januar 2004.
@@ -93,5 +93,6 @@ Diese Verordnung tritt nach Genehmigung[^8] durch das Eidgenössische Finanzdepa
 [^5]: LS 631.1.
 [^6]: LS 631.11.
 [^7]: Fassung gemäss RRB vom 30. Juni 2010 (OS 65, 475; ABl 2010, 1481). In Kraft seit 1. August 2010.
-[^8]: Vom Eidgenössischen Finanzdepartement genehmigt am 14. Januar 2004.
-[^9]: Aufgehoben durch RRB vom 11. Juni 2003 (OS 58, 135). In Kraft seit 15. Januar 2004.
+[^8]: Fassung gemäss RRB vom 28. August 2013 (OS 68, 387; ABl 2013-09-13). In Kraft seit 1. Januar 2014.
+[^9]: Vom Eidgenössischen Finanzdepartement genehmigt am 14. Januar 2004.
+[^10]: Aufgehoben durch RRB vom 11. Juni 2003 (OS 58, 135). In Kraft seit 15. Januar 2004.
