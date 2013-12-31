@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "380.312"
 title: "Verordnung über Behinderteneinrichtungen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/85881/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85885/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17466"
 format: "pdf-layout"
 ---
@@ -200,13 +200,13 @@ Sofern der Aufenthalt von Personen mit Wohnsitz im Kanton Schwyz in einer nicht 
 
 <sup>4</sup> Nicht abgeltungsberechtigt sind Leistungen zugunsten von Personen mit Wohnsitz ausserhalb des Kantons Schwyz.
 
-###### § 21 c) Leistungen der betreuten Personen
+###### § 21[^8] c) Leistungen der betreuten Personen
 
-<sup>1</sup> Abgeltungsberechtigte Leistungen setzen einen Beitrag der betreuten Person oder ihrer gesetzlichen Vertretung voraus. Der Beitrag in einem Wohnheim entspricht der anrechenbaren Tagestaxe gemäss § 4 Abs. 1 des kantonalen Gesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung.[^8] Der Beitrag in Tagesstrukturen entspricht maximal den anrechenbaren Kosten gemäss § 16 Abs. 2 der Vollzugsverordnung zum kantonalen Gesetz über die Alters-, Hinterlassenen- und Invalidenversicherung.[^9]
+<sup>1</sup> Abgeltungsberechtigte Leistungen setzen einen Beitrag der betreuten Person oder ihrer gesetzlichen Vertretung voraus. Der Beitrag in einem Wohnheim entspricht der anrechenbaren Tagestaxe gemäss § 4 Abs. 1 des Gesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung.[^9] Der Beitrag in Tagesstrukturen entspricht maximal den anrechenbaren Kosten gemäss § 16 Abs. 2 der Vollzugsverordnung zum Gesetz über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung.[^10]
 
-<sup>2</sup> Für Personen, die einer intensiven Betreuung bedürfen, erheben die Einrichtungen einen Betreuungszuschlag. Der Betreuungszuschlag entspricht der verfügten Hilflosenentschädigung gemäss Bundesgesetz über die Invalidenversicherung.[^10]
+<sup>2</sup> Für Personen, die einer intensiven Betreuung bedürfen, erheben die Einrichtungen einen Betreuungszuschlag. Der Betreuungszuschlag entspricht der verfügten Hilflosenentschädigung gemäss Bundesgesetz über die Invalidenversicherung.[^11]
 
-<sup>3</sup> Für die Nutzung von Tagesangeboten durch Personen, die sich nicht in einem stationären Angebot aufhalten (externe Personen), erheben die Einrichtungen einen Verpflegungszuschlag. Der Verpflegungszuschlag richtet sich nach dem Naturallohnansatz gemäss Bundesgesetz über die Alters- und Hinterlassenenversicherung.[^11]
+<sup>3</sup> Für die Nutzung von Tagesangeboten durch Personen, die sich nicht in einem stationären Angebot aufhalten (externe Personen), erheben die Einrichtungen einen Verpflegungszuschlag. Der Verpflegungszuschlag richtet sich nach dem Naturallohnansatz gemäss Bundesgesetz über die Alters- und Hinterlassenenversicherung.[^12]
 
 ###### § 22 d) Nachkalkulation und Schwankungsreserve
 
@@ -226,13 +226,13 @@ Sofern der Aufenthalt von Personen mit Wohnsitz im Kanton Schwyz in einer nicht 
 
 <sup>1</sup> Die innerkantonalen Einrichtungen verrechnen den betreuten Personen mit ausserkantonalem Wohnsitz einen Investitionszuschlag.
 
-<sup>2</sup> Das Department des Innern legt die Kriterien für die Berechnung des Investitionszuschlags nach den Richtlinien der Interkantonalen Vereinbarung für soziale Einrichtungen[^12] fest.
+<sup>2</sup> Das Department des Innern legt die Kriterien für die Berechnung des Investitionszuschlags nach den Richtlinien der Interkantonalen Vereinbarung für soziale Einrichtungen[^13] fest.
 
 ## B. Betriebsbeiträge an ausserkantonale Einrichtungen
 
 ###### § 25 Leistungsabgeltung an ausserkantonale Einrichtungen
 
-<sup>1</sup> Die Leistungsabgeltung für anerkannte Einrichtungen erfolgt mittels Kostenübernahmegarantie gemäss den Bestimmungen der Interkantonalen Vereinbarung für soziale Einrichtungen.[^13]
+<sup>1</sup> Die Leistungsabgeltung für anerkannte Einrichtungen erfolgt mittels Kostenübernahmegarantie gemäss den Bestimmungen der Interkantonalen Vereinbarung für soziale Einrichtungen.[^14]
 
 <sup>2</sup> Für nicht anerkannte Einrichtungen gelten die Bestimmungen der vertraglichen Vereinbarung.
 
@@ -259,21 +259,22 @@ Sofern der Aufenthalt von Personen mit Wohnsitz im Kanton Schwyz in einer nicht 
 
 ###### § 28 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 2008 in Kraft.[^14]
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2008 in Kraft.[^15]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 21-150.
+[^1]: GS 21-150 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SRSZ 380.300.
 [^3]: Bundesgesetz über die Invalidenversicherung vom 19. Juni 1959 (SR 831.20)
 [^4]: Bundesgesetz über die Institutionen zur Förderung der Eingliederung von invaliden Personen vom 6. Oktober 2006 (BBl 2006 8385).
 [^5]: Interkantonale Vereinbarung für soziale Einrichtungen vom 13. Dezember 2002, SRSZ 380.311.1.
 [^6]: SR 831.20.
 [^7]: SR 830.1.
-[^8]: SRSZ 362.200.
-[^9]: SRSZ 362.211.
-[^10]: SR 831.20.
-[^11]: SR 831.10.
-[^12]: IVSE, SRSZ 380.311.1.
-[^13]: SRSZ 380.311.1.
-[^14]: Abl 2007 2096.
+[^8]: Abs. 1 in der Fassung vom 17. Dezember 2013.
+[^9]: SRSZ 362.200.
+[^10]: SRSZ 362.211.
+[^11]: SR 831.20.
+[^12]: SR 831.10.
+[^13]: IVSE, SRSZ 380.311.1.
+[^14]: SRSZ 380.311.1.
+[^15]: Abl 2007 2096; Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
