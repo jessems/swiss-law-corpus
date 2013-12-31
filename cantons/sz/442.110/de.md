@@ -1,42 +1,41 @@
 ---
 jurisdiction: "SZ"
 number: "442.110"
-title: "Strassenverordnung"
+title: "Strassengesetz"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/83865/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83869/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16983"
 format: "pdf"
 ---
 
 442.110
-Strassenverordnung
+Strassengesetz
 
 1
 
 (Vom 15. September 1999)
 
 Der Kantonsrat des Kantons Schwyz,
-gestützt auf § 40 Bst. e der Kantonsverfassung,2 nach Einsicht in Bericht und
-Vorlage des Regierungsrates,
+nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
 I. Allgemeine Bestimmungen
-§1
+§12
 
 Zweck
 
-Diese Verordnung stellt ein Netz verkehrs- und umweltgerechter Strassen im
-Kanton Schwyz sicher.
-§2
+Dieses Gesetz stellt ein Netz verkehrs- und umweltgerechter Strassen im Kanton
+Schwyz sicher.
+§23
 
 Geltungsbereich
 
-Diese Verordnung gilt für die Planung, den Bau, die Benutzung, den Unterhalt
-und die Finanzierung der öffentlichen Strassen.
+Dieses Gesetz gilt für die Planung, den Bau, die Benutzung, den Unterhalt und
+die Finanzierung der öffentlichen Strassen.
 2
 Die Gesetzgebung des Bundes sowie kantonale Spezialregelungen und das
-Planungs- und Baugesetz (PBG) 3 bleiben vorbehalten.
+Planungs- und Baugesetz (PBG) 4 bleiben vorbehalten.
 1
 
 §3
@@ -47,7 +46,7 @@ Der Strassenraum umfasst die Fahrbahnen samt Rad- und Gehwegen mit den
 technisch notwendigen Anlagen, wie Kunstbauten, Anlagen zur Entwässerung
 und für den Immissionsschutz, ferner die Haltestellen für den öffentlichen Verkehr, trennende Grünstreifen und bauliche Verkehrsberuhigungsmassnahmen
 sowie öffentliche Parkplätze entlang der Fahrbahn.
-§ 3a 4
+§ 3a 5
 
 Benennung der Strassen
 
@@ -61,16 +60,18 @@ II. Einteilung, Trägerschaft und Hoheit
 Grundsatz
 
 Das Strassennetz besteht aus Nationalstrassen, Hauptstrassen, Verbindungsstrassen und Nebenstrassen.
-SRSZ 1.2.2012
+
+SRSZ 1.1.2015
 
 1
 
 442.110
-§5
+§56
 
 Hauptstrassen
 
-Hauptstrassen im Sinne dieser Verordnung sind Strassen mit Durchgangsfunktion von kantonaler oder interkantonaler Bedeutung.
+Hauptstrassen im Sinne dieses Gesetzes sind Strassen mit Durchgangsfunktion
+von kantonaler oder interkantonaler Bedeutung.
 2
 Träger der Hauptstrassen ist der Kanton.
 3
@@ -86,8 +87,7 @@ Verbindungsstrassen sind Strassen mit wichtigen Verbindungsfunktionen zwischen O
 Träger der Verbindungsstrassen ist in der Regel der Bezirk oder die Gemeinde.
 3
 Der Regierungsrat bestimmt die Verbindungsstrassen aufgrund der Funktion,
-der Verkehrsbelastung und des Ausbaustandards. Er kann Strecken nur als
-Verbindungsstrassen anerkennen, wenn keine wiederkehrenden befristeten oder
+der Verkehrsbelastung und des Ausbaustandards. Er kann Strecken nur als Verbindungsstrassen anerkennen, wenn keine wiederkehrenden befristeten oder
 unbefristeten Fahrverbote für Motorfahrzeuge bestehen. Ist die direkte Verbindung zwischen zwei Ortschaften durch eine Hauptstrasse gewährleistet, kann
 keine weitere Strecke als Verbindungsstrasse bezeichnet werden. Die Verbindung
 zu Talstationen überregional bedeutender Tourismusgebiete kann als Verbindungsstrasse bestimmt werden.
@@ -100,6 +100,7 @@ Nebenstrassen
 Nebenstrassen sind alle übrigen öffentlichen Strassen.
 Träger der Nebenstrassen sind in der Regel Gemeinden, Genossenschaften des
 öffentlichen Rechts und Private.
+
 1
 2
 
@@ -107,8 +108,8 @@ Träger der Nebenstrassen sind in der Regel Gemeinden, Genossenschaften des
 
 Radrouten
 
-Radrouten sind Verkehrsflächen und Verkehrsverbindungen für Radfahrer als
-Teil der Strassenfläche oder als abgetrennte oder kombinierte Rad-/Gehwege.
+Radrouten sind Verkehrsflächen und Verkehrsverbindungen für Radfahrer als Teil
+der Strassenfläche oder als abgetrennte oder kombinierte Rad-/Gehwege.
 §9
 
 Änderung der Trägerschaft
@@ -193,7 +194,7 @@ dem PBG und ist das für die Umweltverträglichkeitsprüfung massgebliche Verfah
 Alle für das Bauprojekt erforderlichen Bewilligungen sind in diesem Verfahren
 einzuholen.
 
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 3
 
@@ -202,10 +203,10 @@ SRSZ 1.2.2012
 
 Auflage
 
-1
 Auflagepflichtig sind Projekte für den Neubau, den Ausbau oder den Wiederaufbau einer Strassenanlage oder Teilen davon.
 2
 Das Verfahren nach den §§ 78 und 79 PBG gilt sinngemäss.
+1
 
 § 17
 
@@ -231,17 +232,16 @@ Er integriert den Entscheid über unerledigte Einsprachen und die weiteren erfor
 
 Beschwerde
 
-Gegen den Projektbeschluss, die integrierten weiteren Bewilligungen und Entscheide über die Einsprachen kann nach der Verordnung über die Verwaltungsrechtspflege5 Beschwerde erhoben werden.
-§ 20
+Gegen den Projektbeschluss, die integrierten weiteren Bewilligungen und Entscheide über die Einsprachen kann nach dem Verwaltungsrechtspflegegesetz7
+Beschwerde erhoben werden.
+§ 20 8
 
 Kantonsrat
 
-1
 Die Finanzierung von Massnahmen an Hauptstrassen beschliesst der Kantonsrat nach Massgabe der Gesetzgebung über den Finanzhaushalt.
 2
-Kreditbeschlüsse des Kantonsrates für den Neubau sowie für Ausbauten, die
-Teil eines Gesamtprojektes mit Nettoausgaben von über zwei Millionen Franken
-sind, unterstehen dem fakultativen Referendum.
+Vorbehalten bleibt das Finanzreferendum nach §§ 34 oder 35 der Kantonsverfassung.
+1
 
 § 21
 
@@ -262,6 +262,7 @@ Begriffe
 
 Der Strassenbau umfasst den Neubau sowie die baulichen Massnahmen an
 einer bestehenden Strassenanlage.
+
 1
 
 4
@@ -273,8 +274,8 @@ zur:
 a) Anpassung an ein gesteigertes Verkehrsaufkommen,
 b) Verbesserung der Verkehrssicherheit,
 c) Trennung der Verkehrsteilnehmer,
-d) Schutz der Bevölkerung und der Umwelt vor übermässigen Auswirkungen
-des Strassenverkehrs.
+d) Schutz der Bevölkerung und der Umwelt vor übermässigen Auswirkungen des
+Strassenverkehrs.
 2
 3
 
@@ -282,6 +283,7 @@ des Strassenverkehrs.
 
 Vorbereitende Handlungen
 
+1
 Zur Projektierung von Strassen, zur Vornahme vorbereitender Handlungen und
 für Bauinstallationen dürfen öffentliche und private Grundstücke betreten oder
 vorübergehend beansprucht werden.
@@ -289,7 +291,6 @@ vorübergehend beansprucht werden.
 Das Grundeigentum ist zu schonen; die Grundeigentümer sind vorher zu benachrichtigen.
 3
 Entstandener Schaden ist zu ersetzen.
-1
 
 § 24
 
@@ -308,7 +309,7 @@ Die erforderlichen dinglichen Rechte werden freihändig oder im Enteignungsverfa
 
 Enteignung
 
-Es gilt das Expropriationsgesetz des Kantons Schwyz.6
+Es gilt das Expropriationsgesetz des Kantons Schwyz. 9
 V. Strassenbenutzung
 
 1. Gemeingebrauch
@@ -323,7 +324,7 @@ steht.
 Der Gemeingebrauch der Strassen ist im Rahmen der Widmung und der geltenden Rechtsordnung unbeschränkt zulässig.
 1
 
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 5
 
@@ -353,12 +354,12 @@ oder -umleitung erfordern, übermittelt der Strassenträger dem zuständigen Dep
 
 Bewilligungserteilung
 
-1
 Der Strassenträger erteilt die Bewilligung, wenn der Gemeingebrauch möglich
 bleibt oder nur kurz verunmöglicht wird, und die Verkehrssicherheit gewährleistet bleibt.
 2
 Die Zustimmung des Strasseneigentümers ist erforderlich, wenn bauliche oder
 sonstige Eingriffe in den Strassenkörper beabsichtigt sind.
+1
 
 3. Sondernutzung
 § 31
@@ -386,6 +387,7 @@ Pflichten des Berechtigten
 
 Berechtigte unterhalten die konzessionierten Bauten oder Anlagen auf eigene
 Kosten.
+
 1
 
 6
@@ -394,6 +396,7 @@ Kosten.
 Konzessionierte Bauten und Anlagen müssen auf Kosten der Berechtigten
 verlegt oder angepasst werden, wenn dies wegen eines unvorhergesehenen Baus
 oder Unterhalts der Strasse erforderlich ist.
+
 2
 
 4. Nebenbestimmungen
@@ -437,13 +440,14 @@ können auch im Rahmen eines Projektbeschlusses erfolgen.
 
 Genehmigung
 
-1
-Verkehrsanordnungen von Gemeinden und Bezirken bedürfen der Genehmigung des vom Regierungsrat bezeichneten Amtes.
+Verkehrsanordnungen von Gemeinden und Bezirken bedürfen der Genehmigung
+des vom Regierungsrat bezeichneten Amtes.
 2
 Der Genehmigungsbeschluss wird vom Amt während 20 Tagen öffentlich aufgelegt. Während der Auflagefrist kann beim Regierungsrat Beschwerde erhoben
 werden.
+1
 
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 7
 
@@ -455,13 +459,13 @@ VI. Strassennahbereich
 
 Grundsatz
 
-1
 Der Bestand der Strassen und die Sicherheit ihrer Benützer dürfen nicht durch
 Bauten, Anlagen, Einrichtungen, Bepflanzungen oder Einfriedungen sowie durch
 weitere Einwirkungen aus einem angrenzenden Grundstück beeinträchtigt werden.
 2
 Beeinträchtigungen werden auf Kosten des Verursachers behoben, wenn dieser
 nicht oder nicht rechtzeitig selber für Abhilfe sorgt.
+1
 
 § 39
 
@@ -471,9 +475,9 @@ Anstösser haben Signale, Strassenbeleuchtungen, andere Verkehrseinrichtungen un
 Verkehrssicherheit zwingend oder eine andere Lösung für den Strassenträger
 wirtschaftlich nicht tragbar ist.
 2
-Angrenzende Grundstücke haben das nicht gesammelte Oberflächenwasser
-und den bei Räumung anfallenden Schnee entschädigungslos abzunehmen,
-soweit dadurch kein dauernder Schaden oder grosser Minderertrag entsteht.
+Angrenzende Grundstücke haben das nicht gesammelte Oberflächenwasser und
+den bei Räumung anfallenden Schnee entschädigungslos abzunehmen, soweit
+dadurch kein dauernder Schaden oder grosser Minderertrag entsteht.
 3
 Über Entschädigungen ist eine Vereinbarung zu treffen oder im Enteignungsverfahren zu befinden.
 1
@@ -509,6 +513,7 @@ a) vom Fahrbahnrand bis zur Gebäudefassade oder bis zum der Strasse nächstgele
 b) vom äusseren Rand des Strassenraumes bis zur Stockgrenze der Bäume und
 Sträucher (Abs. 1 Bst. b und c) oder bis zum der Strasse nächstgelegenen
 Rand der Einfriedung, Abschlussmauer und Böschung (Abs. 1 Bst. d).
+
 2
 
 § 42
@@ -525,13 +530,13 @@ Die Ausnahme zur Unterschreitung des Strassenabstandes ist Teil der Baubewilligu
 
 Überbau
 
-1
 Bauten und Anlagen über der Strasse bedürfen einer Bewilligung des Strassenträgers.
 2
 Es ist ein Lichtraum von mindestens 4.50 m über der Fahrbahn und 3.00 m
 über der Fussgängerverkehrsfläche frei zu halten.
 3
 Sonnenstoren über Gehwege müssen mindestens 2.20 Meter frei halten.
+1
 
 § 44
 
@@ -547,23 +552,24 @@ seine Kosten dauernd zu gewährleisten.
 
 Bestandesgarantie
 
-1
 Bestehende Bauten und Anlagen innerhalb der Strassenabstände oder besonderer Baulinien dürfen unterhalten und zeitgemäss erneuert werden. Anbauten
 und Erhöhungen bedürfen der Bewilligung nach § 42 Abs. 1.
 2
 Die zwangsweise Entfernung einer rechtmässigen, aber verkehrsstörenden
 Baute oder Anlage hat gegen volle Entschädigung zu erfolgen.
+1
 
 3. Reklamen
-§ 46 7
+§ 46 10
 
 Bewilligungspflicht
 
-1
 Das Anbringen von Reklamen, Ankündigungen und Wegweisern im Bereich von
 Strassen bedarf einer Bewilligung.
 
-SRSZ 1.2.2012
+1
+
+SRSZ 1.1.2015
 
 9
 
@@ -595,8 +601,8 @@ Bewilligungserteilung und -verweigerung
 Die Bewilligung wird verweigert, wenn der Gemeingebrauch erheblich behindert, die Umweltschutzvorschriften nicht eingehalten oder die Verkehrssicherheit
 gefährdet würden.
 2
-Die Bewilligung kann mit Nebenbestimmungen verbunden werden. Insbesondere kann die Ausnützung der Bewilligung davon abgängig gemacht werden,
-dass die Kostenverteilung nach §§ 51 und 55/56 geregelt ist.
+Die Bewilligung kann mit Nebenbestimmungen verbunden werden. Insbesondere kann die Ausnützung der Bewilligung davon abgängig gemacht werden, dass
+die Kostenverteilung nach §§ 51 und 55/56 geregelt ist.
 1
 
 VII. Kosten und Finanzierung
@@ -633,6 +639,7 @@ Der Strassenträger trägt die Kosten für die Trottoirs innerorts.
 Der Strassenträger übernimmt die Kosten für den Bau eines Trottoirs auch
 ausserorts, wenn eine verkehrsintensive Strasse regelmässig von Fussgängern
 benutzt werden muss.
+
 1
 2
 
@@ -640,8 +647,8 @@ benutzt werden muss.
 
 Lärmsanierung
 
-Die Kosten für die Lärmsanierung der Strassen sind nach Massgabe der eidgenössischen Lärmschutz-Verordnung 8 vom Strassenträger zu tragen.
-§ 53a 9
+Die Kosten für die Lärmsanierung der Strassen sind nach Massgabe der eidgenössischen Lärmschutz-Verordnung 11 vom Strassenträger zu tragen.
+§ 53a 12
 
 Programmvereinbarungen mit dem Bund
 
@@ -681,11 +688,12 @@ Die Kostentragung für den Bau von Entlastungsstrassen ist zwischen dem
 Träger der neuen Strasse und den interessierten Gemeinden und Bezirken zu
 vereinbaren.
 2
-Die Kostenaufteilung trägt den bestehenden Verkehrsarten des zu umfahrenden Gebietes Rechnung. Dem übergeordneten Strassenträger wird der Durchgangsverkehr zu 100 Prozent, der Ziel- und Quellverkehr zu 33 Prozent angerechnet. Dem untergeordneten Strassenträger wird der Ziel- und Quellverkehr zu
-67 Prozent und der Binnenverkehr zu 100 Prozent angerechnet.
+Die Kostenaufteilung trägt den bestehenden Verkehrsarten des zu umfahrenden
+Gebietes Rechnung. Dem übergeordneten Strassenträger wird der Durchgangsverkehr zu 100 Prozent, der Ziel- und Quellverkehr zu 33 Prozent angerechnet.
+Dem untergeordneten Strassenträger wird der Ziel- und Quellverkehr zu 67 Prozent und der Binnenverkehr zu 100 Prozent angerechnet.
 1
 
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 11
 
@@ -702,8 +710,7 @@ Vorbehalt der Beschwerde ans Verwaltungsgericht.
 
 Gebühren
 
-Die Erteilung oder Ablehnung einer Bewilligung nach dieser Verordnung ist
-gebührenpflichtig.
+Die Erteilung oder Ablehnung einer Bewilligung nach diesem Gesetz ist gebührenpflichtig.
 2
 Die Gebühren bemessen sich nach der Gebührenordnung des zuständigen
 Strassenträgers.
@@ -760,11 +767,11 @@ ausbezahlt.
 
 Verfahren und Kontrolle
 
+1
 Der Regierungsrat regelt das Beitragsverfahren und die Kontrolle der beitragsberechtigten Verbindungsstrassen.
 2
 Werden die beitragsberechtigten Verbindungsstrassen trotz Beanstandung nicht
 funktionsgerecht erstellt oder nicht einwandfrei unterhalten, ist der Regierungsrat befugt, die Beitragsleistungen bis zur Mängelbeseitigung zu kürzen.
-1
 
 VIII. Straf-, Übergangs- und Schlussbestimmungen
 
@@ -779,9 +786,7 @@ b) ohne Bewilligung oder Konzession Strassen über den Gemeingebrauch hinaus ben
 c) gegen eine Bewilligung oder Konzession verstösst;
 d) Strassen beschädigt oder beeinträchtigt;
 e) die Abstandsvorschriften verletzt;
-f)
-
-ohne Bewilligung Reklamen anbringt oder Zufahrten zu Strassen erstellt oder
+f) ohne Bewilligung Reklamen anbringt oder Zufahrten zu Strassen erstellt oder
 ändert.
 
 2. Übergangsbestimmungen
@@ -789,20 +794,20 @@ ohne Bewilligung Reklamen anbringt oder Zufahrten zu Strassen erstellt oder
 
 Projektauflage
 
-Diese Verordnung gilt für alle baulichen Massnahmen, für die im Zeitpunkt des
-Inkrafttretens noch keine Projektauflage erfolgt ist.
+Dieser Erlass gilt für alle baulichen Massnahmen, für die im Zeitpunkt des Inkrafttretens noch keine Projektauflage erfolgt ist.
 § 65
 
 Kantonsbeiträge
 
-Kantonsbeiträge an öffentliche Strassen werden nach früherem Recht ausgerichtet, sofern sie vor Inkrafttreten dieser Verordnung rechtskräftig zugesichert
+Kantonsbeiträge an öffentliche Strassen werden nach früherem Recht ausgerichtet, sofern sie vor Inkrafttreten dieses Erlasses rechtskräftig zugesichert
 worden sind und das beitragsberechtigte Objekt innert einer kurzen Frist nach
-Inkrafttreten dieser Verordnung vollendet und dem Kanton gestützt auf die Abrechnung ein Auszahlungsgesuch gestellt wird. Die Frist beträgt ein Jahr für
-Beiträge an Belagskosten und die Erstellungskosten für Strassenbeleuchtungen
-sowie zwei Jahre für Beiträge an Ausbaukosten.
+Inkrafttreten dieses Erlasses vollendet und dem Kanton gestützt auf die Abrechnung ein Auszahlungsgesuch gestellt wird. Die Frist beträgt ein Jahr für Beiträge
+an Belagskosten und die Erstellungskosten für Strassenbeleuchtungen sowie
+zwei Jahre für Beiträge an Ausbaukosten.
+
 1
 
-SRSZ 1.2.2012
+SRSZ 1.1.2015
 
 13
 
@@ -827,16 +832,16 @@ der Kosten geleistet.
 
 Aufhebung und Änderung bisherigen Rechts
 
-1
 Mit Inkrafttreten dieser Verordnung werden aufgehoben:
 a) die Verordnung über den Bau und Unterhalt der Strassen vom 2. April
-1964;10
+1964; 13
 b) die Verordnung über Staatsbeiträge an öffentliche Strassen und Wege vom
-17. September 1981;11
+17. September 1981; 14
 c) der Kantonsratsbeschluss über die Ermächtigung des Regierungsrates zur
-Aufnahme einer Strassenbauanleihe, vom 30. Oktober 1957.12
+Aufnahme einer Strassenbauanleihe, vom 30. Oktober 1957. 15
 2
-Das Planungs- und Baugesetz 13 wird wie folgt geändert:
+Das Planungs- und Baugesetz 16 wird wie folgt geändert:
+1
 
 § 68 Abs. 3, 2. Satz
 wird aufgehoben
@@ -846,16 +851,16 @@ Vollzug
 
 Der Regierungsrat ist mit dem Vollzug beauftragt. Er erlässt die erforderlichen
 Vollzugsvorschriften.
-§ 69
+§ 69 17
 
-Inkrafttreten
+Referendum, Publikation, Inkrafttreten
 
-Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der
-Kantonsverfassung unterstellt.
+Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 2
-Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.14
+Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
+des Inkrafttretens. 18
 1
 
 14
@@ -863,7 +868,7 @@ Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.14
 442.110
 Anhang
 Als Hauptstrassen im Sinne von § 5 gelten:
-- Luzern-Küssnacht-Arth-Seewen-Ibach-Brunnen-Göschenen (Nr. 2)15
+- Luzern-Küssnacht-Arth-Seewen-Ibach-Brunnen-Göschenen (Nr. 2) 19
 - Küssnacht-Weggis-Vitznau-Gersau-Brunnen (Nr. 2b)
 - Zürich-Wädenswil-Pfäffikon-Näfels (Nr. 3)
 - Rapperswil-Pfäffikon-Sattel-Schwyz-Ibach-Ingenbohl (Nr. 8)
@@ -884,39 +889,59 @@ Als Hauptstrassen im Sinne von § 5 gelten:
 - Biberbrugg-Raten (Zugergrenze)
 
 1
-GS 19-422 mit Änderungen vom 28. März 2007 (Umsetzung NFA, GS 21-115f), vom 19.
-September 2007 (PBG; GS 21-146g) und vom 24. Juni 2010 (KVGeoi, GS 22-110b).
+Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
+19-422 mit Änderungen vom 28. März 2007 (Umsetzung NFA, GS 21-115f), vom 19. September
+2007 (PBG; GS 21-146g), vom 24. Juni 2010 (KVGeoi, GS 22-110b), vom 25. September 2013
+(KRB Anpassung an neue Kantonsverfassung, GS 23-80v) und vom 17. Dezember 2013 (RRB
+Anpassung an neue Kantonsverfassung, GS 23-97).
 2
-SRSZ 100.000.
+Fassung vom 25. September 2013.
 3
-SRSZ 400.100.
+Abs. 1 in der Fassung vom 25. September 2013.
 4
-Neu eingefügt am 24. Juni 2010.
-5
-SRSZ 234.110
-6
-SRSZ 470.100.
-7
-Abs. 2 in der Fassung vom 19. September 2007.
-8
-SR 814.41.
-9
-Neu eingefügt am 28. März 2007.
-10
-GS 14-851.
-11
-GS 17-321.
-12
-GS 14-48.
-13
+
 SRSZ 400.100.
+Neu eingefügt am 24. Juni 2010.
+6
+Abs. 1 in der Fassung vom 25. September 2013.
+7
+SRSZ 234.110
+8
+Fassung vom 25. September 2013.
+5
+
+9
+
+SRSZ 470.100.
+Abs. 2 in der Fassung vom 19. September 2007.
+11
+SR 814.41.
+12
+Neu eingefügt am 28. März 2007.
+13
+GS 14-851.
 14
-1. Januar 2000 (Abl 2000 76). Änderungen vom 28. März 2007 sind am 1. Januar 2008 (Abl
-2007 2398), vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314) und vom 24. Juni
-2010 am 1. Juli 2011 (Abl 2011 1234) in Kraft getreten.
+GS 17-321.
 15
+GS 14-48.
+16
+SRSZ 400.100.
+17
+Abs. 1 und 2 in der Fassung vom 25. September 2013; Überschrift und Abs. 3 in der Fassung
+vom 17. Dezember 2013.
+10
+
+SRSZ 1.1.2015
+
+15
+
+442.110
+18
+1. Januar 2000 (Abl 2000 76); Änderungen vom 28. März 2007 am 1. Januar 2008 (Abl 2007
+2398), vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314), vom 24. Juni 2010 am 1.
+Juli 2011 (Abl 2011 1234), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) und
+vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+19
 Nummerierung gemäss Eidgenössischer Durchgangsstrassenverordnung, SR 741.272.
 
-SRSZ 1.2.2012
-
-15
+16
