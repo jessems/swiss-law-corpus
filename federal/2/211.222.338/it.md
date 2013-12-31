@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1977/1931_1931_1931"
 title: "Ordinanza del 19 ottobre 1977 sull'accoglimento di minori a scopo di affiliazione (Ordinanza sull'affiliazione, OAMin)"
 short: "OAMin"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1931_1931_1931/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1931_1931_1931-20130101-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1931_1931_1931/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1931_1931_1931-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sull’accoglimento di minori a scopo di affiliazione
 (Ordinanza sull’affiliazione, OAMin)1
-del 19 ottobre 1977 (Stato 1° gennaio 2013)
+del 19 ottobre 1977 (Stato 1° gennaio 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 316 capoverso 2 del Codice civile (CC)2;
@@ -253,7 +253,7 @@ Premesse generali dell’autorizzazione
 viventi, per la loro personalità, salute e idoneità a educare l’affiliato, come pure per
 le condizioni d’abitazione, offrono garanzia per la cura, l’educazione e la formazione dell’affiliato e se non è messo in pericolo il bene degli altri figli che vivono nella
 famiglia affiliante.
-2 e 3 ...17
+2 e 3 …17
 
 Art. 618
 
@@ -317,7 +317,7 @@ Indagine
 deve indagare sulle circostanze in maniera adeguata, soprattutto con
 visite in casa e, se necessario, facendo ricorso a periti.
 
-2 ...22
+2 …22
 
 Art. 8
 
@@ -465,7 +465,8 @@ ospitare minori, di giorno e di notte, per l’educazione, l’assistenza, la fo
 
 b.
 
-accogliere e assistere regolarmente durante la giornata minori di meno di dodici anni (asili nido, ricreatori e simili).
+accogliere e assistere regolarmente durante la giornata minori di meno di
+dodici anni (asili nido, ricreatori e simili).
 
 2 Non soggiacciono ad autorizzazione:
 
@@ -476,7 +477,7 @@ a vigilanza particolare in virtù della legislazione sociale, scolastica o sanit
 
 b.
 
-...31
+…31
 
 c.
 
@@ -485,10 +486,13 @@ divergenti;
 
 d.
 
-... 32
+… 32
 
 3 I minori possono essere accolti soltanto dopo il rilascio dell’autorizzazione.
 
+4 Agli istituti che offrono servizi nell’ambito dell’accoglimento in famiglia si appli-
+
+cano inoltre gli articoli 20a–20f.33
 Art. 14
 
 Istanza d’autorizzazione
@@ -519,9 +523,11 @@ resi noti gli organi.
 
 31
 32
+33
 
 Abrogata dal n. I dell’O del 10 ott. 2012, con effetto dal 1° gen. 2013 (RU 2012 5801).
 Abrogata dal n. I dell’O del 10 ott. 2012, con effetto dal 1° gen. 2013 (RU 2012 5801).
+Introdotto dal n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2014 (RU 2012 5801).
 
 7
 
@@ -579,7 +585,7 @@ all’organismo da cui dipende l’istituto.
 essere rilasciata in prova o limitata nel tempo e gravata di oneri e condizioni.
 3 Se cambia il direttore responsabile, dev’essere richiesta una nuova autorizzazione.
 
-Art. 16a33
+Art. 16a34
 
 Nuovo collocamento
 
@@ -604,7 +610,7 @@ il minore è stato reso partecipe della decisione in modo adeguato alla sua età
 
 mana e le vacanze.
 
-33
+34
 
 8
 
@@ -622,7 +628,7 @@ Lista dei minori
 
 a.
 
-generalità del minore34 e dei genitori;
+generalità del minore35 e dei genitori;
 
 b.
 
@@ -687,7 +693,7 @@ prescrizioni particolari.
 3 Ove tali provvedimenti risultino vani, oppure appaiano insufficienti sin dall’inizio,
 l’autorità revoca l’autorizzazione. Prende tempestivamente le disposizioni necessarie
 
-34
+35
 
 Nuovo termine giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013
 (RU 2012 5801). Di detta mod. é tenuto conto in tutto il presente testo.
@@ -699,14 +705,205 @@ Nuovo termine giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2
 Disposizioni di complemento e d'applicazione del CC
 
 alla chiusura dell’istituto e aiuta, se necessario, a collocare altrove i minori; se vi è
-pericolo nel ritardo decide immediatamente le misure necessarie.35
+pericolo nel ritardo decide immediatamente le misure necessarie.36
+
+Sezione 4a:37
+Offerta di servizi nell’ambito dell’accoglimento in famiglia
+Art. 20a
+
+Obbligo di comunicazione
+
+Soggiace all’obbligo di comunicazione nei confronti dell’autorità centrale cantonale
+e alla sua vigilanza chiunque, dietro compenso o a titolo gratuito, offre servizi
+nell’ambito dell’accoglimento in famiglia (fornitore) e in particolare:
+a.
+
+svolge attività di mediazione per collocare minori presso famiglie affilianti;
+
+b.
+
+segue il rapporto di affiliazione sotto l’aspetto sociopedagogico;
+
+c.
+
+offre possibilità di formazione e perfezionamento ai genitori affilianti;
+oppure
+
+d.
+
+fornisce consulenze e terapie a favore degli affiliati.
+
+Art. 20b
+
+Comunicazione
+
+1 La comunicazione dei fornitori deve contenere almeno i seguenti dati e documenti
+
+giustificativi:
+a.
+
+scopo, forma giuridica e, nel caso di persone giuridiche, statuti e organi;
+
+b.
+
+generalità e qualifiche professionali delle persone incaricate di offrire servizi;
+
+c.
+
+estratto del casellario giudiziale delle persone preposte alla gestione e una
+loro dichiarazione secondo la quale le persone incaricate di offrire servizi
+sono sottoposte a pertinente verifica al momento dell’entrata in servizio e
+una volta all’anno per tutta la durata del rapporto d’impiego;
+
+d.
+
+progetto relativo ai servizi offerti; nel progetto occorre illustrare in particolare se l’organico e i mezzi finanziari sono sufficienti per offrire detti servizi;
+
+e.
+
+indicazioni dettagliate sulle tariffe dei servizi offerti.
+
+2 La comunicazione deve avvenire entro tre mesi dall’avvio dell’attività.
+
+Art. 20c
+
+Modificazione delle circostanze
+
+1 I fornitori devono comunicare senza indugio e spontaneamente alle autorità cam-
+
+biamenti rilevanti nell’attività, in particolare in quelle soggette all’obbligo di comunicazione.
+36
+37
+
+10
+
+Nuovo testo giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013
+(RU 2012 5801).
+Introdotta dal n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2014 (RU 2012 5801).
+
+Accoglimento di minori a scopo di affiliazione e di adozione
+
+211.222.338
+
+2 Devono essere comunicati in particolare:
+
+a.
+
+importanti cambiamenti concernenti gli statuti, l’organizzazione, l’attività e
+il progetto;
+
+b.
+
+sostituzioni delle persone preposte alla gestione;
+
+c.
+
+l’ampliamento, il trasferimento o la cessazione dell’attività.
+
+Art. 20d
+
+Tenuta delle liste
+
+1 I fornitori tengono liste:
+
+a.
+
+delle famiglie affilianti con le quali collaborano e per le quali svolgono attività di mediazione;
+
+b.
+
+dei minori a cui hanno procurato un posto a scopo di affiliazione.
+
+2 Nelle liste figurano almeno i seguenti dati:
+
+a.
+
+generalità dei genitori affilianti;
+
+b.
+
+generalità del minore;
+
+c.
+
+generalità dei genitori del minore;
+
+d.
+
+data del collocamento, di un eventuale nuovo collocamento o ricollocamento
+nella famiglia precedente nonché della fine del collocamento presso terzi.
+
+3 Se l’attività comprende anche i servizi di cui all’articolo 20a lettere b–d, le liste
+
+devono contenere anche le seguenti indicazioni:
+a.
+
+rilievi e disposizioni mediche inerenti al posto o alla situazione di affiliazione;
+
+b.
+
+eventi particolari;
+
+c.
+
+decisioni determinanti per la vita degli affiliati e la loro opinione al riguardo.
+
+4 Le liste vanno consegnate annualmente alle autorità.
+5 L’autorità può richiedere ulteriori documenti e informazioni.
+
+Art. 20e
+
+Vigilanza
+
+1 L’autorità verifica annualmente le liste dei fornitori ed eventuali ulteriori documen-
+
+ti richiesti. Redige un verbale dell’attività di vigilanza.
+2 L’autorità valuta in modo adeguato, in particolare con sopralluoghi, colloqui e
+
+richieste di informazioni, l’attività svolta.
+Art. 20f
+
+Misure di vigilanza
+
+1 Se nell’ambito della vigilanza rileva lacune nello svolgimento dell’attività che
+
+possono nuocere al bene dell’affiliato, l’autorità ordina misure atte a rimediare a tali
+lacune.
+2 Se il fornitore non tiene conto delle prescrizioni dell’autorità nuocendo in tal modo
+
+al bene dell’affiliato, l’autorità può temporaneamente vietare l’esercizio dell’attività.
+11
+
+211.222.338
+
+Disposizioni di complemento e d'applicazione del CC
+
+3 Questa
+
+misura si applica solo fintanto che il fornitore non possa dimostrare
+all’autorità che le lacune rilevate sono state colmate.
+
+4 Se decide di vietare l’esercizio dell’attività, l’autorità informa:
+
+a.
+
+le famiglie affilianti che hanno collaborato con il fornitore;
+
+b.
+
+l’autorità di protezione del minore interessato o, se il minore non è stato collocato su decisione di un’autorità, il detentore dell’autorità parentale o della
+custodia parentale; e
+
+c.
+
+le altre autorità cantonali di vigilanza.
 
 Sezione 5. Procedura
 Art. 21
 
 Inserti
 
-1 L’autorità tiene inserti:36
+1 L’autorità tiene inserti:38
 
 a.
 
@@ -723,14 +920,14 @@ c.
 sugli istituti, con i dati seguenti: generalità del direttore e, se del caso, l’organismo da cui dipendono, numero dei minori, esito delle visite ed eventuali
 provvedimenti;
 
-d.37 sui fornitori di servizi nell’ambito dell’accoglimento in famiglia, con le
+d.39 sui fornitori di servizi nell’ambito dell’accoglimento in famiglia, con le
 seguenti indicazioni: generalità delle persone preposte alla gestione; generalità dei genitori affilianti con cui sussiste una collaborazione; generalità dei
 minori a cui è stato procurato un posto o che sono stati collocati; risultati
 dell’attività di sorveglianza ed eventuali misure.
-2 Il diritto cantonale può prevedere il rilevamento di altri dati.38
+2 Il diritto cantonale può prevedere il rilevamento di altri dati.40
 3 Il Dipartimento federale di giustizia e polizia può ordinare l’esecuzione di indagini
 statistiche sugli affiliati ed emanare le disposizioni necessarie; l’Ufficio federale di
-statistica esegue le indagini.39
+statistica esegue le indagini.41
 
 Art. 22
 
@@ -738,17 +935,13 @@ Segreto
 
 Tutte le persone attive nella vigilanza sugli affiliati sono obbligate a serbare il
 segreto nei confronti di terzi.
-
-35
-36
-37
 38
 39
+40
+41
 
-10
+12
 
-Nuovo testo giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013
-(RU 2012 5801).
 Nuovo testo giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013
 (RU 2012 5801).
 Introdotta dal n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 5801).
@@ -766,7 +959,7 @@ Comunicazione
 
 1 Il controllo degli abitanti del Comune comunica all’autorità l’arrivo di minori che
 
-non vivono presso i loro genitori.40
+non vivono presso i loro genitori.42
 2 Se l’autorità viene a conoscenza del fatto che un minore è collocato presso una
 famiglia affiliante, ne informa l’autorità competente di tale luogo; ciò vale analogicamente se una famiglia affiliante ha trasferito il proprio domicilio.
 
@@ -785,30 +978,30 @@ Gratuità
 zione in una famiglia o a giornata soltanto se vi sono stati ripetuti o gravi reclami.
 2 Gli esborsi supplementari dell’autorità, quali spese per lavori affidati a terzi, pos-
 
-sono essere messi a carico dei richiedenti.41
+sono essere messi a carico dei richiedenti.43
 Art. 26
 
-Sanzioni42
+Sanzioni44
 
 1 L’autorità infligge una multa disciplinare fino a 1000 franchi a chi intenzionalmen-
 
 te o per negligenza viola gli obblighi risultanti dalla presente ordinanza o da una
-decisione presa in base alla stessa.43
+decisione presa in base alla stessa.45
 2 Se è inflitta una multa disciplinare, l’autorità può, in caso di recidiva, comminare la
 
 pena della multa per disobbedienza a decisioni delle autorità, ai sensi dell’articolo
-292 del Codice penale44.45
+292 del Codice penale46.47
 3 Autorità o funzionari che nell’esercizio della loro attività accertano o apprendono
 
 che un’infrazione è stata commessa contro le disposizioni della presente ordinanza
 sono obbligati a denunziarla subito all’autorità.
 
-40
-41
 42
 43
 44
 45
+46
+47
 
 Nuovo testo giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013
 (RU 2012 5801).
@@ -821,7 +1014,7 @@ RS 311.0
 Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del 13
 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
 
-11
+13
 
 211.222.338
 Art. 27
@@ -832,7 +1025,7 @@ Procedura di ricorso
 
 1 Contro le decisioni emanate dall’autorità di protezione dei minori in applicazione
 
-della presente ordinanza è dato ricorso al giudice competente (art. 450 CC).46
+della presente ordinanza è dato ricorso al giudice competente (art. 450 CC).48
 2 Se le competenze dell’autorità sono state affidate ad altri uffici, il ricorso contro le
 
 decisioni è retto dal diritto cantonale.
@@ -857,18 +1050,16 @@ Art. 29
 
 Abolizione di disposizioni cantonali
 
-1 Con
+1 Con l’entrata in vigore della presente ordinanza sono abrogate le disposizioni can-
 
-l’entrata in vigore della presente ordinanza sono abrogate le disposizioni
-cantonali sulla protezione dei minori che vivono fuori della casa dei genitori, salvo
+tonali sulla protezione dei minori che vivono fuori della casa dei genitori, salvo
 diversa disposizione del diritto federale (art. 51 tit. fin. CC).
-
 2 Le
 
 disposizioni cantonali sull’organizzazione della protezione dei minori che
 vivono fuori della casa dei genitori restano in vigore fintanto che i Cantoni non
 dispongono altrimenti.
-Art. 29a47
+Art. 29a49
 
 Disposizione transitoria della modifica del 10 ottobre 2012
 
@@ -882,10 +1073,10 @@ dell’autorità in merito alla domanda.
 
 devono comunicare la propria attività all’autorità istituita nel Cantone in cui hanno
 sede o domicilio.
-46
-47
+48
+49
 
-12
+14
 
 Nuovo testo giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013
 (RU 2012 5801).
@@ -901,10 +1092,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1978.
 
-13
+15
 
 211.222.338
 
-14
+16
 
 Disposizioni di complemento e d'applicazione del CC

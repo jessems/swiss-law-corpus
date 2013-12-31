@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1977/1931_1931_1931"
 title: "Ordonnance du 19 octobre 1977 sur le placement d'enfants (OPE)"
 short: "OPE"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1931_1931_1931/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1931_1931_1931-20130101-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1931_1931_1931/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1931_1931_1931-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le placement d’enfants
 211.222.338
 
 (OPE)1
-du 19 octobre 1977 (Etat le 1er janvier 2013)
+du 19 octobre 1977 (Etat le 1er janvier 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 316, al. 2, du code civil (CC)2,
@@ -490,27 +490,32 @@ plusieurs enfants de moins de 12 ans, placés régulièrement à la journée (cr
 
 2 Sont dispensés de requérir l’autorisation officielle:
 
-a.
-
 30
 31
 
+32
+
+a.
+
 les institutions cantonales, communales ou privées d’utilité publique soumises à une surveillance spéciale par la législation scolaire, sanitaire ou sociale;
+
+b.
+
+…32
+
 Nouvelle teneur selon le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 5801).
 Introduits par le ch. I de l’O du 29 nov. 2002 (RO 2002 4167). Abrogés par le ch. II de
 l’annexe à l’O du 29 juin 2011 (O sur l’adoption), avec effet au 1er janv. 2012
 (RO 2011 3637).
+Abrogée par le ch. I de l’O du 10 oct. 2012, avec effet au 1er janv. 2013
+(RO 2012 5801).
 
 7
 
 211.222.338
 
 Dispositions complémentaires et d'exécution du CC
-
-b.
-
-…32
 
 c.
 
@@ -522,6 +527,8 @@ d.
 …33
 
 3 Les mineurs ne doivent être accueillis qu’une fois l’autorisation délivrée.
+4 Les institutions qui fournissent des prestations dans le cadre du placement chez des
+parents nourriciers sont soumises en sus aux art. 20a à 20f.34
 
 Art. 14
 
@@ -560,8 +567,8 @@ Conditions dont dépend l’autorisation
 
 1 L’autorisation ne peut être délivrée que:
 
-32
 33
+34
 
 8
 
@@ -588,10 +595,9 @@ contre l’incendie;
 e.
 
 si l’établissement a une base économique sûre;
-
 Abrogée par le ch. I de l’O du 10 oct. 2012, avec effet au 1er janv. 2013
 (RO 2012 5801).
-Abrogée par le ch. I de l’O du 10 oct. 2012, avec effet au 1er janv. 2013
+Introduit par le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er janv. 2014
 (RO 2012 5801).
 
 Placement d’enfants à des fins d'entretien et en vue d'adoption
@@ -600,7 +606,8 @@ f.
 
 211.222.338
 
-si les pensionnaires sont assurés convenablement contre la maladie et les accidents ainsi qu’en matière de responsabilité civile.
+si les pensionnaires sont assurés convenablement contre la maladie et les
+accidents ainsi qu’en matière de responsabilité civile.
 
 2 Avant de délivrer l’autorisation l’autorité détermine de manière appropriée si les
 
@@ -618,7 +625,7 @@ Autorisation
 droit d’accueillir; elle peut être délivrée à titre d’essai, limitée dans le temps ou assortie de charges et conditions.
 3 Tout changement de directeur exige le renouvellement de l’autorisation.
 
-Art. 16a34
+Art. 16a35
 
 Replacement
 
@@ -643,7 +650,6 @@ l’enfant a été associé à la décision en fonction de son âge.
 3 Les al. 1 et 2 s’appliquent aussi aux placements réguliers en fin de semaine et
 
 pendant les vacances.
-
 Art. 17
 
 Liste des mineurs
@@ -652,7 +658,7 @@ Liste des mineurs
 
 vantes:
 
-34
+35
 
 a.
 
@@ -671,6 +677,13 @@ d.
 
 date d’entrée et de sortie;
 
+e.
+
+rapports et prescriptions médicaux;
+
+f.
+
+faits particuliers.
 Introduit par le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 5801).
 
@@ -679,14 +692,6 @@ Introduit par le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er janv. 
 211.222.338
 
 Dispositions complémentaires et d'exécution du CC
-
-e.
-
-rapports et prescriptions médicaux;
-
-f.
-
-faits particuliers.
 
 2 Les institutions qui n’accueillent des enfants que pour la journée se borneront à
 
@@ -725,9 +730,9 @@ Retrait de l’autorisation
 
 1 Lorsqu’il est impossible de corriger certains défauts, même après avoir chargé des
 
-personnes expérimentées de donner des conseils ou d’intervenir, l’autorité met le directeur de l’établissement en demeure de prendre sans retard les mesures nécessaires
-pour remédier aux manques constatés; elle en informe l’organisme ayant la charge
-de l’institution.
+personnes expérimentées de donner des conseils ou d’intervenir, l’autorité met le
+directeur de l’établissement en demeure de prendre sans retard les mesures nécessaires pour remédier aux manques constatés; elle en informe l’organisme ayant la
+charge de l’institution.
 2 L’autorité peut soumettre l’établissement à une surveillance spéciale et arrêter à cet
 
 effet des prescriptions particulières.
@@ -735,9 +740,9 @@ effet des prescriptions particulières.
 
 retire l’autorisation. Elle prend en temps utile les dispositions nécessaires pour la
 fermeture de l’établissement et, s’il le faut, aide au relogement des enfants; lorsqu’il
-y a péril en la demeure, elle prend immédiatement les mesures nécessaires.35
+y a péril en la demeure, elle prend immédiatement les mesures nécessaires.36
 
-35
+36
 
 10
 
@@ -746,6 +751,195 @@ Nouvelle teneur selon le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1e
 
 Placement d’enfants à des fins d'entretien et en vue d'adoption
 
+211.222.338
+
+Section 4a37
+Prestations fournies dans le cadre du placement chez des parents
+nourriciers
+Art. 20a
+
+Obligation d’annoncer
+
+Est tenue de s’annoncer auprès de l’autorité et de se soumettre à la surveillance de
+celle-ci toute personne qui fournit des prestations dans le cadre du placement chez
+des parents nourriciers (prestataire), contre rémunération ou non, et notamment:
+a.
+
+place des enfants dans des familles nourricières;
+
+b.
+
+assure un suivi sociopédagogique du lien nourricier;
+
+c.
+
+donne une formation de base et une formation complémentaire aux parents
+nourriciers; ou
+
+d.
+
+dispense conseils et thérapies aux enfants placés.
+
+Art. 20b
+
+Contenu et délai de l’annonce
+
+1 L’annonce faite par le prestataire doit être accompagnée au minimum des indica-
+
+tions et des justificatifs suivants:
+a.
+
+objet et forme juridique et, s’il s’agit d’une personne morale, statuts et organes;
+
+b.
+
+identité et qualifications professionnelles du prestataire;
+
+c.
+
+extrait du casier judiciaire du gérant et sa déclaration que les personnes auxquelles les tâches sont confiées sont contrôlées lors de leur entrée en fonction et une fois par an pendant toute la durée de leur engagement;
+
+d.
+
+description des prestations offertes; le document doit notamment indiquer si
+les ressources humaines et les moyens financiers sont suffisants pour assurer
+les prestations;
+
+e.
+
+indications détaillées sur les tarifs des prestations offertes.
+
+2 L’annonce doit être faite dans les trois mois qui suivent le début de l’activité.
+
+Art. 20c
+
+Modification des activités de placement
+
+1 Le prestataire communique en temps utile et de son propre chef à l’autorité toute
+
+modification importante de son activité, et notamment des éléments relevant de son
+obligation de s’annoncer.
+2 Il communique en particulier:
+
+37
+
+a.
+
+toute modification importante des statuts, de l’organisation, de l’activité et
+de la description;
+
+b.
+
+tout changement de gérant;
+
+Introduite par le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er janv. 2014
+(RO 2012 5801).
+
+11
+
+211.222.338
+c.
+
+Dispositions complémentaires et d'exécution du CC
+
+toute extension, tout transfert ou toute cessation de l’activité.
+
+Art. 20d
+
+Listes
+
+1 Le prestataire tient à jour une liste:
+
+a.
+
+des familles nourricières avec lesquelles il collabore et auprès desquelles il
+place des enfants;
+
+b.
+
+des enfants auxquels il fournit une place dans une famille nourricière.
+
+2 Les listes contiennent au minimum les informations suivantes:
+
+a.
+
+identité des parents nourriciers;
+
+b.
+
+identité de l’enfant;
+
+c.
+
+identité des parents de l’enfant;
+
+d.
+
+date du placement, de l’éventuel replacement et de la fin du placement.
+
+3 Lorsque l’activité englobe des prestations au sens de l’art. 20a, let. b à d, les listes
+
+doivent également contenir les informations suivantes:
+a.
+
+rapports et prescriptions médicaux concernant la place d’accueil ou les
+conditions de placement;
+
+b.
+
+faits particuliers;
+
+c.
+
+décisions déterminantes pour l’existence des enfants et opinion desdits enfants à leur sujet.
+
+4 Les listes sont adressées chaque année à l’autorité.
+5 L’autorité peut exiger d’autres documents et renseignements.
+
+Art. 20e
+
+Surveillance
+
+1 L’autorité contrôle chaque année les listes du prestataire et tout autre document
+
+exigé. Elle rend compte de son activité de surveillance dans un procès-verbal.
+2 Elle se renseigne de manière appropriée, notamment à l’occasion de visites des
+
+lieux, d’entretiens et de questions, sur l’activité exercée.
+Art. 20f
+
+Mesures de surveillance
+
+1 Lorsque l’autorité constate, dans l’exercice de sa surveillance, des défauts pouvant
+
+nuire au bien des enfants placés, elle ordonne les mesures appropriées pour y remédier.
+2 Si le prestataire ne tient pas compte des mesures ordonnées et que le bien des
+
+enfants est menacé, l’autorité peut interdire temporairement l’exercice de l’activité.
+3 La mesure reste valable aussi longtemps que le prestataire ne peut prouver à
+
+l’autorité que les défauts constatés ont été corrigés.
+4 Lorsque l’autorité interdit temporairement l’exercice de l’activité, elle en informe:
+
+a.
+12
+
+les familles nourricières ayant collaboré avec le prestataire;
+
+Placement d’enfants à des fins d'entretien et en vue d'adoption
+
+211.222.338
+
+b.
+
+l’autorité de protection de l’enfant concernée ou, si le placement de l’enfant
+n’a pas été ordonné par l’autorité, le détenteur de l’autorité parentale ou du
+droit de garde, et
+
+c.
+
+les autres autorités cantonales de surveillance.
+
 Section 5
 
 Procédure
@@ -753,8 +947,6 @@ Procédure
 Art. 21
 
 Dossiers
-
-211.222.338
 
 1 L’autorité constitue les dossiers:
 
@@ -773,14 +965,14 @@ c.
 des institutions, en indiquant l’identité du directeur et, le cas échéant, l’organisme qui a la charge de l’institution, le nombre des mineurs, les résultats
 des visites et, le cas échéant, les mesures prises;
 
-d.36 des prestataires, en indiquant l’identité du gérant, l’identité des parents nourriciers avec lesquels il collabore, l’identité des enfants placés ou auxquels
+d.38 des prestataires, en indiquant l’identité du gérant, l’identité des parents nourriciers avec lesquels il collabore, l’identité des enfants placés ou auxquels
 une place a été fournie, les résultats de l’activité de surveillance et, le cas
 échéant, les mesures prises.
-2 Le droit cantonal peut prévoir que d’autres données seront recueillies.37
+2 Le droit cantonal peut prévoir que d’autres données seront recueillies.39
 3 Le Département fédéral de justice et police peut ordonner l’établissement de statis-
 
 tiques concernant les mineurs placés et édicter les dispositions nécessaires; l’Office
-fédéral de la statistique se charge de recueillir les données.38
+fédéral de la statistique se charge de recueillir les données.40
 Art. 22
 
 Obligation de garder le secret
@@ -793,17 +985,11 @@ Communications
 
 1 Le contrôle des habitants de la commune annonce à l’autorité les enfants nouvel-
 
-lement arrivés qui n’habitent pas chez leurs parents.39
-2 Lorsque l’autorité apprend qu’un enfant sera placé chez des parents nourriciers
+lement arrivés qui n’habitent pas chez leurs parents.41
 
-domiciliés en dehors de son arrondissement, elle en informe l’autorité compétente;
-cette disposition est applicable par analogie en cas de changement de domicile des
-parents nourriciers.
-
-36
-37
 38
 39
+40
 
 Introduite par le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 5801).
@@ -811,15 +997,19 @@ Nouvelle teneur selon le ch. I de l’O du 21 déc. 1988, en vigueur depuis le 1
 (RO 1989 54).
 Introduit par le ch. I de l’O du 21 déc. 1988, en vigueur depuis le 1er janv. 1989
 (RO 1989 54).
-Nouvelle teneur selon le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 5801).
 
-11
+13
 
 211.222.338
-Art. 24
 
 Dispositions complémentaires et d'exécution du CC
+
+2 Lorsque l’autorité apprend qu’un enfant sera placé chez des parents nourriciers
+
+domiciliés en dehors de son arrondissement, elle en informe l’autorité compétente;
+cette disposition est applicable par analogie en cas de changement de domicile des
+parents nourriciers.
+Art. 24
 
 Entraide juridique et administrative
 
@@ -834,18 +1024,18 @@ chez des parents nourriciers ou à la journée que si les conditions de placemen
 l’objet de réclamations réitérées ou graves.
 2 Les débours, tels que les frais supplémentaires occasionnés par des travaux confiés
 
-à des tiers, peuvent être mis à la charge des requérants.40
+à des tiers, peuvent être mis à la charge des requérants.42
 Art. 26
 
-Sanctions41
+Sanctions43
 
 1 L’autorité inflige une amende de 1000 francs au plus à toute personne qui, inten-
 
 tionnellement ou par négligence, ne remplit pas les obligations qui résultent de la
-présente ordonnance ou d’une décision prise en vertu de celle-ci.42
+présente ordonnance ou d’une décision prise en vertu de celle-ci.44
 2 Lorsqu’une amende d’ordre a été prononcée, l’autorité peut, en cas de récidive in-
 
-tentionnelle, menacer le contrevenant d’une amende pour insoumission à une décision de l’autorité, selon l’art. 292 du code pénal43.44
+tentionnelle, menacer le contrevenant d’une amende pour insoumission à une décision de l’autorité, selon l’art. 292 du code pénal45.46
 3 Les autorités ou les fonctionnaires qui, dans l’exercice de leurs fonctions, consta-
 
 tent ou apprennent que les dispositions de la présente ordonnance ont été enfreintes
@@ -857,20 +1047,19 @@ Procédure de recours
 1 Les décisions prises par l’autorité de protection de l’enfant en vertu de la présente
 
 ordonnance peuvent faire l’objet d’un recours auprès du tribunal compétent (art. 450
-CC).45
-2 Lorsque l’autorité a délégué ses attributions à d’autres offices, le recours est régi
-
-par le droit cantonal.
-
-40
+CC).47
 41
 42
 43
 44
 45
+46
+47
 
-12
+14
 
+Nouvelle teneur selon le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 5801).
 Introduit par le ch. I de l’O du 21 déc. 1988, en vigueur depuis le 1er janv. 1989
 (RO 1989 54).
 Nouvelle teneur selon le ch. I de l’O du 21 déc. 1988, en vigueur depuis le 1er janv. 1989
@@ -885,6 +1074,12 @@ Nouvelle teneur selon le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1e
 
 Placement d’enfants à des fins d'entretien et en vue d'adoption
 
+211.222.338
+
+2 Lorsque l’autorité a délégué ses attributions à d’autres offices, le recours est régi
+
+par le droit cantonal.
+
 Section 6
 
 Dispositions finales
@@ -892,8 +1087,6 @@ Dispositions finales
 Art. 28
 
 Placements en cours
-
-211.222.338
 
 1 Les autorisations délivrées jusqu’au 31 décembre 1977 en vertu du droit cantonal
 
@@ -918,7 +1111,7 @@ abrogées dès l’entrée en vigueur de la présente ordonnance.
 
 en dehors de leur foyer restent en vigueur aussi longtemps que les cantons n’en ont
 pas édicté d’autres.
-Art. 29a46
+Art. 29a48
 
 Dispositions transitoires relatives à la modification du
 10 octobre 2012
@@ -938,15 +1131,15 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1978.
 
-46
+48
 
 Introduit par le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 5801).
 
-13
+15
 
 211.222.338
 
-14
+16
 
 Dispositions complémentaires et d'exécution du CC
