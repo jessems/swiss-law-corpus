@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "562.300"
 title: "Gesetz über die Basler Herbstmesse"
 lang: "de"
-version: "2012-05-30"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/562.300/versions/2168/show_as_json"
+version: "2014-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/562.300/versions/2773/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4797"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über die Basler Herbstmesse
 
-Vom 14. März 2012 (Stand 30. Mai 2012)
+Vom 14. März 2012 (Stand 1. Januar 2014)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -54,7 +54,7 @@ beschliesst:
 
 <sup>1</sup> Wer auf der Basler Herbstmesse einen Stand betreiben will, braucht dazu eine Bewilligung.
 
-<sup>2</sup> Der Regierungsrat regelt unter Berücksichtigung der Bestimmungen des Allmendgesetzes in einer Verordnung das Verfahren, in dem Bewilligungen erteilt und entzogen werden.
+<sup>2</sup> Der Regierungsrat regelt unter Berücksichtigung der Bestimmungen des Gesetzes über die Nutzung des öffentlichen Raumes in einer Verordnung das Verfahren, in dem Bewilligungen erteilt und entzogen werden. \*
 
 ###### § 6 Gebühren
 
@@ -85,11 +85,13 @@ KB 14.04.2012
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 14.03.2012 | 30.05.2012 | Erlass | Erstfassung | KB 14.04.2012 |
+| 16.10.2013 | 01.01.2014 | § 5 Abs. 2 | geändert | - |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 14.03.2012 | 30.05.2012 | Erstfassung | KB 14.04.2012 |
+| § 5 Abs. 2 | 16.10.2013 | 01.01.2014 | geändert | - |
 
 [^1]: Wirksam seit 30. 5. 2012.
