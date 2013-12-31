@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/573"
 title: "Ordinanza del DFI del 15 agosto 2012 concernente la sicurezza dei giocattoli (Ordinanza sui giocattoli, OSG)"
 short: "OSG"
 lang: "it"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/573/20121001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-573-20121001-it-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/573/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-573-20140101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente la sicurezza dei giocattoli
 817.023.11
 
 (Ordinanza sui giocattoli, OSG)
-del 15 agosto 2012 (Stato 1° ottobre 2012)
+del 15 agosto 2012 (Stato 1° gennaio 2014)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 31 capoverso 5, 43 capoverso 5 e 76 capoverso 1 dell’ordinanza del
@@ -576,11 +576,11 @@ per eliminare i pericoli che i giocattoli da essi immessi in commercio presentan
 
 Sezione 10: Adeguamento degli allegati
 Art. 23
-L’Ufficio federale della sanità pubblica (UFSP) adegua gli allegati alla presente
-ordinanza come segue:
+L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV) adegua gli
+allegati alla presente ordinanza come segue:10
 a.
 
-gli allegati 1−3, 5 e 6: alla direttiva 2009/48/CE10 nella versione vigente
+gli allegati 1−3, 5 e 6: alla direttiva 2009/48/CE11 nella versione vigente
 nell’UE;
 
 b.
@@ -592,7 +592,7 @@ Art. 24
 
 Abrogazione del diritto vigente
 
-L’ordinanza del 27 marzo 200211 sui giocattoli è abrogata.
+L’ordinanza del 27 marzo 200212 sui giocattoli è abrogata.
 Art. 25
 
 Disposizioni transitorie
@@ -604,7 +604,10 @@ consumatore secondo il diritto anteriore fino ad esaurimento delle scorte.
 
 10
 11
+12
 
+Nuovo testo giusta il n. I dell’UFSP del 25 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 5297).
 Direttiva 2009/48/CE del Parlamento europeo e del Consiglio del 18 giu. 2009 sulla
 sicurezza dei giocattoli, GU L 170 del 30.6.2009, pag. 1.
 [RU 2002 1082, 2003 3733, 2005 3389 n. II 4 6585, 2006 5157, 2008 4647, 2009 3575,
@@ -620,13 +623,29 @@ Derrate alimentari e gli oggetti d’uso
 
 cui all’allegato 2 numero 3 possono essere fabbricati, etichettati e importati secondo
 il diritto anteriore fino al 20 luglio 2013. Essi possono essere consegnati ai consumatori secondo il diritto anteriore fino ad esaurimento delle scorte.
+Art. 25a13
+
+Disposizioni transitorie della modifica del 25 novembre 2013
+
+1 I giocattoli che non corrispondono alla modifica del 25 novembre 2013 della
+
+presente ordinanza possono essere importati, fabbricati e caratterizzati secondo il
+diritto anteriore fino al 31 dicembre 2015.
+2 Essi possono essere consegnati ai consumatori secondo il diritto anteriore fino ad
+
+esaurimento delle scorte.
 Art. 26
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2012.
 
+13
+
 10
+
+Introdotto dal n. I dell’UFSP del 25 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 5297).
 
 817.023.11
 
@@ -774,7 +793,7 @@ fionde e catapulte.
 
 O sui giocattoli
 
-Allegato 2
+Allegato 214
 (art. 3 cpv. 1 lett. b)
 
 Requisiti particolari di sicurezza relativi ai giocattoli
@@ -820,17 +839,23 @@ f. I giocattoli contenuti in prodotti alimentari o offerti assieme ad essi
 devono essere imballati separatamente. L’imballaggio deve essere di
 dimensioni tali da impedirne l’ingestione o l’inalazione.
 g. Gli imballaggi dei giocattoli di cui alle lettere e ed f aventi forma sferica, ovoidale o ellissoidale e ogni parte staccabile di tali imballaggi o
-di imballaggi cilindrici con estremità arrotondate devono essere di
-dimensioni tali da impedirne l’ingestione o l’inalazione ed escludere il
-rischio di asfissia per ostruzione interna delle vie aeree causata da corpi
+
+14
+
+Aggiornato dal n. II cpv. 1 dell’UFSP del 25 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 5297).
+
 13
 
 817.023.11
 
-Derrate alimentari e gli oggetti d’uso
-
 h.
 
+Derrate alimentari e gli oggetti d’uso
+
+di imballaggi cilindrici con estremità arrotondate devono essere di
+dimensioni tali da impedirne l’ingestione o l’inalazione ed escludere il
+rischio di asfissia per ostruzione interna delle vie aeree causata da corpi
 incastrati nella bocca o nella faringe o all’ingresso delle vie respiratorie
 inferiori.
 Giocattoli e prodotti alimentari non devono essere imballati assieme in
@@ -885,7 +910,6 @@ quanto possibile, i seguenti rischi:
 1. parti del corpo schiacciate o intrappolate,
 2. indumenti intrappolati,
 3. cadute e urti,
-4. annegamento.
 
 14
 
@@ -897,6 +921,7 @@ b.
 
 2.
 
+4. annegamento.
 Ogni superficie dei giochi di attività accessibile a uno o più bambini
 che vi giochino sopra deve essere progettata in modo da sopportarne il
 peso.
@@ -917,7 +942,7 @@ progettati in modo da ritardare meccanicamente il processo di combustione.
 
 2.
 
-I giocattoli che, per ragioni indispensabili al loro funzionamento, contengono sostanze o miscele rispondenti ai criteri di classificazione di cui al numero 1 dell’appendice B della direttiva 2009/48/CE12 non possono contenere
+I giocattoli che, per ragioni indispensabili al loro funzionamento, contengono sostanze o miscele rispondenti ai criteri di classificazione di cui al numero 1 dell’appendice B della direttiva 2009/48/CE15 non possono contenere
 sostanze o miscele che possono divenire infiammabili in seguito alla perdita
 di componenti volatili non infiammabili. Tali sostanze o miscele indispensabili al loro funzionamento possono essere contenute in particolare in materiali e attrezzature per esperimenti chimici, modellistica, modellamento di
 plastilina o argilla, smaltatura, fotografia o per altre attività analoghe.
@@ -937,7 +962,7 @@ b. possano esplodere se miscelate con sostanze ossidanti; oppure
 c. contengano componenti volatili infiammabili a contatto con l’aria e tali
 da formare miscele di aria infiammabili o esplosive.
 
-12
+15
 
 Cfr. nota all’art. 13 cpv. 1 lett. a.
 
@@ -959,30 +984,30 @@ alle sostanze o alle miscele chimiche di cui sono costituiti.
 2.
 
 I giocattoli che sono essi stessi sostanze o miscele devono inoltre essere
-conformi alle disposizioni dell’ordinanza del 18 maggio 200513 sui prodotti
+conformi alle disposizioni dell’ordinanza del 18 maggio 200516 sui prodotti
 chimici (OPChim) relative alla classificazione, all’imballaggio e all’etichettatura, sempre che siano applicabili.
 
 3.
 
 Le sostanze classificate come cancerogene, mutagene e tossiche per la
-riproduzione (CMR) delle categorie 1A, 1B o 2 conformemente al regolamento (CE) n. 1272/200814 non possono essere utilizzate in nessuna parte
+riproduzione (CMR) delle categorie 1A, 1B o 2 conformemente al regolamento (CE) n. 1272/200817 non possono essere utilizzate in nessuna parte
 dei giocattoli.
 
 4.
 
 Si può derogare al numero 3 nel quadro delle disposizioni dell’allegato II
-numeri III.4 e III.5 della direttiva 2009/48/CE15.
+numeri III.4 e III.5 della direttiva 2009/48/CE18.
 
 5.
 
 I numeri 3 e 4 non si applicano al nichel nell’acciaio inossidabile. Ai giocattoli con parti nichelate che vengono direttamente a contatto con la pelle per
-periodi prolungati, si applicano i capoversi 1 e 2 dell’articolo 2 dell’ordinanza del 23 novembre 200516 sugli oggetti che vengono a contatto con il
+periodi prolungati, si applicano i capoversi 1 e 2 dell’articolo 2 dell’ordinanza del 23 novembre 200519 sugli oggetti che vengono a contatto con il
 corpo umano.
 
 6.
 
 I numeri 3 e 4 non si applicano ai materiali che rientrano nel campo di
-applicazione delle disposizioni del regolamento (CE) n. 1935/200417 e sono
+applicazione delle disposizioni del regolamento (CE) n. 1935/200420 e sono
 conformi ai requisiti corrispondenti.
 
 7.
@@ -996,11 +1021,11 @@ b. sostanze nitrosabili: 1 mg/kg
 8.
 
 I giocattoli cosmetici, come i trucchi per le bambole, devono rispettare anche
-le prescrizioni dell’ordinanza del DFI del 23 novembre 200518 sui cosmetici
+le prescrizioni dell’ordinanza del DFI del 23 novembre 200521 sui cosmetici
 (OCos).
 
-13
-14
+16
+17
 
 RS 813.11
 Regolamento (CE) 1272/2008 del Parlamento europeo e del Consiglio, del 16 dic. 2008,
@@ -1016,11 +1041,11 @@ che abroga le direttive 80/590/CEE e 89/109/CEE. Versione GU L 338 del 13.11.200
 pag. 4.
 RS 817.023.31
 
-15
-16
-17
-
 18
+19
+20
+
+21
 
 16
 
@@ -1034,11 +1059,11 @@ presenza di tracce di queste fragranze è consentita purché tecnicamente
 inevitabile in base alle norme di «buona fabbricazione» e non superi i
 100 mg/kg:
 
-19
+22
 
 Numero Fragranze allergizzanti
 
-Numero CAS19
+Numero CAS22
 
 (1)
 (2)
@@ -1286,7 +1311,7 @@ tavolo, nei kit cosmetici e nei giochi gustativi, a condizione che:
 1. tali fragranze siano chiaramente indicate sull’imballaggio e l’imballaggio sia munito dell’avvertenza di cui all’allegato 3 parte B
 numero 10;
 2. i prodotti che il bambino può realizzare in base alle istruzioni per
-l’uso siano conformi ai requisiti dell’OCos20; e
+l’uso siano conformi ai requisiti dell’OCos23; e
 3. tali fragranze siano conformi alle disposizioni concernenti gli aromi nei prodotti alimentari.
 b. I giochi olfattivi da tavolo, i kit cosmetici e i giochi gustativi non
 devono essere usati da bambini di età inferiore ai 36 mesi. Questi giocattoli devono essere muniti dell’avvertenza di cui all’allegato 3 parte B
@@ -1298,15 +1323,19 @@ Valori limite per la prova di migrazione
 a. In deroga ai numeri 3 e 4 non possono essere superati i seguenti valori
 limite nella prova di migrazione dei giocattoli e dei loro componenti:
 
-20
+23
 
 Elemento o composto
 
 mg/kg
 mg/kg
-di materiale per gio- di materiale per
-cattoli secco, fragile, giocattoli liquido o
-in polvere o flessibile colloso
+di materiale per
+di materiale per
+giocattoli
+giocattoli liquido o
+secco, fragile,
+colloso
+in polvere o flessibile
 
 mg/kg
 di materiale rimovibile dal giocattolo
@@ -1318,7 +1347,7 @@ Arsenico
 Bario
 Boro
 Cadmio
-Cromo (3+)
+Cromo(3+)
 Cromo(6+)
 Cobalto
 Rame
@@ -1335,7 +1364,7 @@ Zinco
 5625
 45
 3,8
-4500
+1500
 1200
 1,3
 37,5
@@ -1355,7 +1384,7 @@ Zinco
 70000
 560
 47
-56000
+18750
 15000
 17
 460
@@ -1375,7 +1404,7 @@ Zinco
 1406
 11,3
 0,9
-1125
+375
 300
 0,3
 9,4
@@ -1411,9 +1440,9 @@ o prevedibile in considerazione del comportamento abituale dei bambini.
 
 In deroga ai numeri 1−3, i giocattoli non devono contenere più dello 0,1 per
 cento in massa (valore limite addizionato) dei seguenti esteri dell’acido
-ftalico: ftalato di bis(2-etilesile) (DEHP21), ftalato di dibutile (DBP22) e ftalato di butilbenzile (BBP23). I giocattoli che possono essere messi in bocca
+ftalico: ftalato di bis(2-etilesile) (DEHP24), ftalato di dibutile (DBP25) e ftalato di butilbenzile (BBP26). I giocattoli che possono essere messi in bocca
 dai bambini non devono contenere più dello 0,1 per cento in massa (valore
-limite addizionato) dei seguenti esteri dell’acido ftalico: ftalato di diisononile (DINP24), ftalato di diisodecile (DIDP25) e ftalato di diottile (DNOP26).
+limite addizionato) dei seguenti esteri dell’acido ftalico: ftalato di diisononile (DINP27), ftalato di diisodecile (DIDP28) e ftalato di diottile (DNOP29).
 
 13.
 
@@ -1422,7 +1451,7 @@ benzolo biodisponibile.
 
 14.
 
-L’UFSP può fornire istruzioni provvisorie alle autorità esecutive cantonali
+L’USAV può fornire istruzioni provvisorie alle autorità esecutive cantonali
 relativamente alle restrizioni dell’uso di altre sostanze chimiche nei giocattoli, se sono necessarie misure immediate per la protezione della salute. Tali
 istruzioni sono pubblicate sul Foglio ufficiale svizzero di commercio.
 
@@ -1446,12 +1475,12 @@ Le parti dei giocattoli che sono collegate a una sorgente elettrica in grado di
 provocare uno shock elettrico o che possono venire a contatto con una sorgente elettrica, nonché i cavi o gli altri conduttori che trasmettono l’elettricità al giocattolo devono essere adeguatamente isolati e meccanicamente
 protetti per prevenire il rischio di shock elettrici.
 
-21
-22
-23
 24
 25
 26
+27
+28
+29
 
 20
 
@@ -1543,9 +1572,9 @@ proporzioni che possono nuocere alla salute del bambino.
 
 2.
 
-Per il resto sono applicabili le disposizioni dell’ordinanza del 22 giugno 199427 sulla radioprotezione.
+Per il resto sono applicabili le disposizioni dell’ordinanza del 22 giugno 199430 sulla radioprotezione.
 
-27
+30
 
 22
 
@@ -1656,12 +1685,12 @@ Giocattoli chimici
 4.1
 
 L’imballaggio dei giocattoli chimici deve recare la seguente avvertenza:
-«Avvertenza. Non adatto a bambini di età inferiore a … anni28. Da usare
+«Avvertenza. Non adatto a bambini di età inferiore a … anni31. Da usare
 sotto la sorveglianza di un adulto.»
 
 4.2
 
-28
+31
 
 24
 
@@ -1683,7 +1712,7 @@ dalla portata dei bambini al di sotto di una certa età. Tale età è stabilita 
 fabbricante.
 4.3
 
-Sono fatte salve le disposizioni dell’OPChim29 concernenti la classificazione, l’imballaggio e l’etichettatura delle sostanze e delle miscele.
+Sono fatte salve le disposizioni dell’OPChim32 concernenti la classificazione, l’imballaggio e l’etichettatura delle sostanze e delle miscele.
 
 4.4
 
@@ -1731,7 +1760,7 @@ Le imitazioni di maschere e caschi di protezione devono recare la seguente
 avvertenza:
 «Avvertenza. Questo giocattolo non fornisce protezione.»
 
-29
+32
 
 RS 813.11
 
@@ -1772,10 +1801,10 @@ numero 3.9 lettera a numeri 41−55 e lettera b deve recare la seguente avverten
 
 O sui giocattoli
 
-Allegato 4
+Allegato 433
 (art. 8)
 
-Norme tecniche per la sicurezza dei giocattoli30
+Norme tecniche per la sicurezza dei giocattoli34
 Numero
 
 Titolo
@@ -1803,7 +1832,8 @@ con emendamento
 A1:2004 e A2:2011
 e corrigendum AC:2011
 
-30
+33
+34
 
 Sicurezza dei giocattoli – Parte 4: Set sperimentali per chimica e
 attività connesse
@@ -1816,6 +1846,8 @@ attività similari ad uso familiare per interno ed esterno
 Sicurezza dei giocattoli elettrici
 (IEC 62115 + A1:2004 [modificato])
 
+Nuovo testo giusta il n. II cpv. 2 dell’O del DFI del 25 nov. 2013, in vigore dal
+1° gen. 2014 (RU 2013 5297).
 Le norme menzionate possono essere ottenute presso l’Associazione svizzera di normalizzazione (SNV), Bürglistrasse 29,8400 Winterthur; www.snv.ch.
 
 27
@@ -1880,7 +1912,7 @@ Allegato 6
 
 Dichiarazione di conformità
 La dichiarazione di conformità deve contenere almeno gli elementi indicati nei
-moduli applicabili di cui all’allegato II della decisione n. 768/2008/CE31 nonché i
+moduli applicabili di cui all’allegato II della decisione n. 768/2008/CE35 nonché i
 seguenti elementi:
 1.
 
@@ -1922,7 +1954,7 @@ Firmato per conto e a nome di:
 (luogo e data di emissione)
 (nome e cognome, funzione) (firma)
 
-31
+35
 
 Cfr. nota all’art. 11 cpv. 1 lett. a.
 
