@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "631.413"
 title: "Studien- und Prüfungsreglement der Pädagogischen Hochschule Schwyz"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/86203/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/86206/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17532"
 format: "pdf"
 ---
@@ -14,8 +14,7 @@ Studien- und Prüfungsreglement der Pädagogischen Hochschule Schwyz 1
 (Vom 22. Februar 2013)
 
 Der Hochschulrat der Pädagogischen Hochschule Schwyz,
-gestützt auf § 16 Abs. 2 Bst. k der Verordnung über die Hochschulen vom
-23. Mai 2012, 2
+gestützt auf § 16 Abs. 2 Bst. k des Hochschulgesetzes vom 23. Mai 2012, 2
 
 beschliesst:
 I. Allgemeine Bestimmungen
@@ -52,6 +51,7 @@ c) Studienabschluss einer Fachhochschule;
 d) EDK-anerkanntes Lehrdiplom;
 e) Berufsmaturität mit bestandener Ergänzungsprüfung gemäss Passerellenreglement;
 f) bestandene Zulassungsprüfung gemäss § 6.
+
 SRSZ 1.2.2014
 
 1
@@ -109,7 +109,6 @@ Zulassungsentscheid
 Der Rektor setzt eine Zulassungskommission ein. Sie setzt sich aus dem Prorektor Ausbildung, dem Leiter Vorbereitungskurs und einem Vertreter der Dozierenden zusammen. Für ausgewählte Themen kann die Kommission Vertretungen
 der Abgeberschulen einladen. Die Zulassungskommission steht dem Rektor
 beratend zur Verfügung und stellt ihm bezüglich konkreter Aufnahmen Anträge.
-
 1
 2
 
@@ -203,7 +202,6 @@ Alle Praktika sowie die Bachelorarbeit gelten als Pflichtmodule.
 
 Berufseignung
 
-1
 Im ersten Studienjahr findet nach transparenten Kriterien eine Berufseignungsabklärung statt. Durch diese wird festgestellt, ob und inwieweit Studierende über definierte grundlegende berufsrelevante Fähigkeiten verfügen. Die Bewertung erfolgt mit „Berufseignung vorhanden" oder „Berufseignung nicht vorhanden".
 2
 Die Berufseignungsabklärung kann für eine Zweitbeurteilung einmal wiederholt
@@ -215,11 +213,13 @@ Der Entscheid wird vom Rektor verfügt.
 Der Rektor kann Studierende, bei denen sich während der weiteren Ausbildung
 herausstellt, dass die persönliche Eignung für die Berufsausübung fehlt, von der
 Ausbildung ausschliessen.
+1
 
 § 14
 
 Pädagogischer Orientierungsrahmen und Studienplan
 
+1
 Der Pädagogische Orientierungsrahmen beschreibt die inhaltliche Ausrichtung
 und die Lehr- und Lernkonzeption an der Hochschule und definiert die Grundsätze guter Lehre.
 2
@@ -233,7 +233,6 @@ d) die Anzahl und Dauer der berufspraktischen Module.
 4
 Der Hochschulrat erlässt den Pädagogischen Orientierungsrahmen und den
 Studienplan.
-1
 
 4
 
@@ -242,7 +241,6 @@ Studienplan.
 
 Berufspraktische Studien
 
-1
 Die berufspraktischen Studien erfolgen an staatlichen oder staatlich anerkannten Kindergärten und Primarschulen.
 2
 Die Studierenden werden in den berufspraktischen Studien sowohl von der
@@ -250,6 +248,7 @@ Hochschule als auch von der Praxisinstitution angemessen begleitet und betreut.
 3
 Die Schulleitungen der Volksschulen empfehlen der Hochschule Lehrpersonen
 für den Einsatz als Praxislehrperson. Diese werden von der Hochschule entsprechend ausgebildet und auf ihre Aufgabe vorbereitet.
+1
 
 IV.
 
@@ -259,7 +258,6 @@ Prüfungs- und Promotionswesen
 
 Allgemeine Bestimmungen
 
-1
 Die Module und Grossmodule innerhalb des Pflicht- und Wahlpflichtbereichs
 werden mit einer Modulprüfung abgeschlossen. Ausnahmen sind Pro- und Begleitseminare sowie die fachdidaktischen Ateliers, die präsenzabhängig mit
 "erfüllt/ nicht erfüllt" bewertet werden.
@@ -284,12 +282,12 @@ Studierenden eine schriftliche Redlichkeitserklärung abzugeben, mit der sie
 bestätigen, dass sie die Arbeit selbständig, nur mit den angegebenen Quellen,
 den erlaubten Hilfsmitteln und Hilfen verfasst und dass sie alle Zitate kenntlich
 gemacht haben.
+1
 
 § 17
 
 Leistungsbewertung
 
-1
 Die Leistungen der Studierenden werden mit Noten bewertet und erfolgen auf
 einer Skala von 6 bis 1 mit ganzen und halben Noten. 6 ist die beste, 1 ist die
 geringste Note; 6, 5, 4 sind Noten für genügende Leistungen (sehr gut, gut,
@@ -299,15 +297,16 @@ schwach).
 In ausgewählten Modulen, die nicht zum Bachelordiplom gerechnet werden,
 können die Leistungen der Studierenden auch mit „erfüllt/nicht erfüllt“ beurteilt
 werden.
+1
 
 SRSZ 1.2.2014
 
 5
 
 631.413
+3
 Die Dozierenden unterstützen den Lernprozess der Studierenden durch formative Rückmeldungen. Diese können in verschiedenen Formen erfolgen.
 4 Formative Rückmeldungen sind interne Daten. Sie dienen Ausbildungszwecken und haben keine Referenzfunktion nach aussen.
-3
 
 § 18
 
@@ -372,7 +371,6 @@ Thema gewählt werden.
 
 Studienabschluss und Diplomierung
 
-1
 Für den Studienabschluss sind die gemäss Ausbildungsplan erforderlichen
 Pflicht-, Wahlpflicht- und Wahlmodule sowie alle Praktika im Umfang von mindestens 180 CP erfolgreich abzuschliessen und die im Studiengang Primarstufe
 erforderlichen Sprachkompetenzen und Sprachaufenthalte nachzuweisen. Die
@@ -392,17 +390,18 @@ Kommission, dem Europarat und der UNESCO/CEPES entwickelten Modell,
 welches über das Profil des Studiengangs, das Bewertungsschema (Noten
 und/oder ECTS-Grades) und die Hochschule informiert und
 b) ein „Transcript of records“ mit den bestandenen Modulen sowie den erzielten Leistungsbewertungen und dem Thema der Bachelorarbeit.
+1
 
 § 21
 
 Unredlichkeit
 
+1
 Wer in einer Modulprüfung oder bei der Bachelorarbeit unerlaubte Mittel einsetzt (z.B. Plagiarismus), hat die entsprechende Leistungsüberprüfung nicht
 bestanden.
 2
 Ein allenfalls bereits ausgestellter Nachweis von Studienleistungen wird als
 ungültig erklärt. Es gelten die Verjährungsfristen des Strafgesetzbuches.
-1
 
 § 22
 
@@ -453,7 +452,6 @@ Fr. 200.--
 
 Weitere Gebühren
 
-1
 Es gelten folgende weitere Gebühren an der PHSZ:
 a) Einschreibegebühr Vorbereitungskurs
 Fr. 200.-b) Vorbereitungskurs für Teilnehmer mit Wohnsitz
@@ -476,11 +474,13 @@ keine Semestergebühren erhoben.
 Geleistete Gebühren werden auch bei Abbruch des Studiums oder des Kurses
 in der Regel nicht zurückerstattet. Eine Beurlaubung berechtigt nicht zur Reduktion von Gebühren. Bei einem Studienunterbruch sind keine Gebühren geschuldet. Bei Wiederaufnahme des Studiums nach mehr als einjährigem Unterbruch
 wird die Einschreibegebühr erneut erhoben.
+1
 
 § 25
 Erlass von Gebühren
 In Härtefällen kann der Rektor die Gebühren ganz oder teilweise erlassen oder
 Teilzahlungen bewilligen. Davon ausgenommen sind die Einschreibegebühren.
+
 8
 
 631.413
@@ -516,39 +516,35 @@ e) definitiver Ausschluss aus der PHSZ.
 
 Verfahren
 
+1
 Dozierende und Praxislehrpersonen sind befugt, Disziplinarmassnahmen gemäss § 27 Bst. a anzuordnen.
 2
 Der Prorektor Ausbildung kann Disziplinarmassnahmen gemäss § 27 Bst. a bis
 b verfügen.
 3
 Der Rektor kann Disziplinarmassnahmen gemäss § 27 Bst. a bis e verfügen.
-1
 
 VII. Verfahrens- und Schlussbestimmungen
 
-§ 29
+§ 29 3
 
 Rechtspflege
 
 Gegen Entscheide des Prorektors Ausbildung kann innert zehn Tagen schriftlich und begründet Beschwerde beim Rektor erhoben werden.
 2
-Im Weiteren richtet sich das Verfahren nach § 28 der Verordnung über die
-Hochschulen.
+Im Weiteren richtet sich das Verfahren nach § 28 des Hochschulgesetzes.
 1
 
+§ 30 4
 SRSZ 1.2.2014
 
+Übergangsbestimmung
 9
 
 631.413
-§ 30
-
-Übergangsbestimmung
-
 1
-Die im Zeitpunkt des Inkrafttretens der Verordnung über die Hochschulen
-laufenden Studiengänge werden nach den Bestimmungen durchgeführt und
-abgeschlossen, die zu Beginn des jeweiligen Studienganges gültig waren.
+Die im Zeitpunkt des Inkrafttretens des Hochschulgesetzes 5 laufenden Studiengänge werden nach den Bestimmungen durchgeführt und abgeschlossen, die
+zu Beginn des jeweiligen Studienganges gültig waren.
 2
 Studierende, die ihr Studium an der PHZ nach EDK-anerkanntem Studienplan
 bis am 31.7.2013 abschliessen, aber im Laufe von 2013 noch Nachprüfungen
@@ -556,7 +552,6 @@ absolvieren müssen, erhalten ein PHZ-Diplom, welches vom Präsidenten des
 Hochschulrats und dem Rektor der PHSZ unterzeichnet wird.
 3
 Alle anderen Studierenden erhalten ein PHSZ-Diplom, welches vom Präsidenten des Hochschulrats und dem Rektor der PHSZ unterzeichnet wird.
-
 § 31
 
 Vollzug
@@ -569,15 +564,21 @@ Inkrafttreten
 Dieses Reglement wird im Amtsblatt veröffentlicht und nach Inkrafttreten in
 die Gesetzsammlung aufgenommen.
 2
-Es tritt per 1. August 2013 in Kraft. 3
+Es tritt per 1. August 2013 in Kraft. 6
 1
 
 1
-
-GS 23-73.
+GS 23-73 mit Änderungen vom 29. November 2013 (HRB Anpassung an neue Kantonsverfassung, GS 23-99).
+2
 SRSZ 631.410.
 3
-Abl 2013 714.
-2
+Abs. 2 in der Fassung vom 29. November 2013.
+4
+Abs. 1 in der Fassung vom 29. November 2013.
+5
+Inkraftgetreten am 1. August 2013 als Verordnung über die Hochschulen.
+6
+Abl 2013 714; Änderungen vom 29. November 2013 am 1. Januar 2014 (Abl 2014 3) in Kraft
+getreten.
 
 10
