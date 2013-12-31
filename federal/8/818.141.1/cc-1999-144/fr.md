@@ -4,8 +4,8 @@ sr: "818.141.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/144"
 title: "Ordonnance du 13 janvier 1999 sur la déclaration des maladies transmissibles de l'homme (Ordonnance sur la déclaration)"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/144/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-144-20040101-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/144/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-144-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 sur la déclaration des maladies transmissibles de l’homme
 (Ordonnance sur la déclaration)
-du 13 janvier 1999 (Etat le 22 décembre 2003)
+du 13 janvier 1999 (Etat le 1er janvier 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 27 de la loi du 18 décembre 1970 sur les épidémies1 (loi),
@@ -41,9 +41,6 @@ Art. 2
 Définitions
 
 Au sens de la présente ordonnance, on entend par:
-
-1
-
 a.
 
 observations: tous les symptômes, états cliniques, syndromes, diagnostics de
@@ -65,6 +62,7 @@ plan international et l’information des personnes exposées,
 des produits sanguins ou des organes,
 
 RO 1999 1092
+1
 RS 818.101
 
 1
@@ -109,7 +107,7 @@ dont l’évolution est grave mais susceptible d’être influencée;
 
 d.
 
-dont la surveillance est régie par une convention internationale, ou
+dont la surveillance est régie par une convention internationale; ou
 
 e.
 
@@ -134,21 +132,23 @@ Voies de déclaration
 
 quel la personne examinée est domiciliée ou séjourne. A défaut d’indication sur le
 domicile ou le lieu de séjour, le médecin cantonal du canton dans lequel l’observation est faite est compétent.
-2 Les responsables de laboratoires déclarent les observations à l’Office fédéral de la
 
-santé publique (office) et au médecin cantonal du canton dans lequel la personne
-examinée est domiciliée ou séjourne.
 2
 
 2
 
-Nouvelle teneur selon le ch. I de l'O du 15 déc. 2003 (RO 2003 4841).
+Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er janv. 2014
+(RO 2003 4841).
 
 Maladies transmissibles de l’homme. Déclaration
 
 818.141.1
 
-3 Les déclarations par courrier électronique sont envoyées uniquement à l’office, qui
+2 Les responsables de laboratoires déclarent les observations à l’Office fédéral de la
+
+santé publique (OFSP) et au médecin cantonal du canton dans lequel la personne
+examinée est domiciliée ou séjourne.3
+3 Les déclarations par courrier électronique sont envoyées uniquement à l’OFSP, qui
 
 les transmet aux médecins cantonaux dans le délai imparti pour la déclaration.
 Art. 5
@@ -158,7 +158,7 @@ Instruments de déclaration
 1 Les médecins et les laboratoires font les déclarations à l’aide d’un formulaire et, en
 
 cas de risque d’épidémie, également par téléphone. Les laboratoires peuvent transmettre leurs déclarations à l’aide d’un listing d’ordinateur ou par courrier électronique.
-2 L’office
+2 L’OFSP
 
 peut, après entente avec les médecins cantonaux intéressés, convenir
 d’utiliser le courrier électronique pour le recensement local des données et leur
@@ -177,6 +177,11 @@ Art. 6
 Déclaration initiale de médecin
 
 La déclaration initiale doit contenir les indications suivantes:
+
+3
+
+4
+
 a.
 
 l’observation à déclarer;
@@ -191,7 +196,7 @@ concernant la personne en cause:
 1. le sexe,
 2. la date de naissance,
 3. le domicile,
-4. le nom, l’adresse et le numéro de téléphone si l’ordonnance du 13 janvier 1999 sur les déclarations de médecin et de laboratoire3 l’exige en
+4. le nom, l’adresse et le numéro de téléphone si l’ordonnance du 13 janvier 1999 sur les déclarations de médecin et de laboratoire4 l’exige en
 raison de mesures touchant les personnes, sinon seulement les initiales;
 
 d.
@@ -201,26 +206,24 @@ concernant le médecin:
 2. les numéros de téléphone et de télécopie,
 3. l’adresse.
 
+Nouvelle teneur selon le ch. I 10 de l’O du 4 sept. 2013 (Réorganisation de la sécurité
+alimentaire et des affaires vétérinaires), en vigueur depuis le 1er sept. 2013
+(RO 2013 3041).
+RS 818.141.11
+
+3
+
+818.141.1
 Art. 7
+
+Lutte contre les maladies
 
 Déclaration complémentaire de médecin
 
 1 En vue d’estimer le besoin d’agir et de compléter les données épidémiologiques
 
 concernant notamment le diagnostic, la protection vaccinale, les facteurs de risques
-et les voies de transmission, les médecins déclarants ou les médecins traitants doi-
-
-3
-
-RS 818.141.11
-
-3
-
-818.141.1
-
-Lutte contre les maladies
-
-vent fournir, dans le délai imparti, une déclaration complémentaire au médecin cantonal qui en fait la demande.
+et les voies de transmission, les médecins déclarants ou les médecins traitants doivent fournir, dans le délai imparti, une déclaration complémentaire au médecin cantonal qui en fait la demande.
 2 La déclaration complémentaire doit contenir les indications suivantes:
 
 a.
@@ -246,7 +249,7 @@ les mesures prises;
 d.
 
 concernant la personne en cause:
-1. le nom, l’adresse et le numéro de téléphone si l’ordonnance du 13 janvier 1999 sur les déclarations de médecin et de laboratoire4 l’exige en
+1. le nom, l’adresse et le numéro de téléphone si l’ordonnance du 13 janvier 1999 sur les déclarations de médecin et de laboratoire5 l’exige en
 raison de mesures touchant les personnes, sinon seulement les initiales;
 2. le sexe,
 3. la date de naissance,
@@ -266,7 +269,7 @@ Déclaration de laboratoire
 
 La déclaration de laboratoire doit contenir les indications suivantes:
 
-4
+5
 
 4
 
@@ -278,22 +281,19 @@ b.
 
 le matériel analysé, la méthode de mise en évidence et la date de cette dernière;
 
+RS 818.141.11
+
+Maladies transmissibles de l’homme. Déclaration
+
+818.141.1
+
 c.
 
 concernant la personne en cause:
 1. le sexe,
 2. la date de naissance,
-RS 818.141.11
-
-Maladies transmissibles de l’homme. Déclaration
-
-3.
-4.
-
-818.141.1
-
-le domicile,
-le nom, l’adresse et le numéro de téléphone si l’ordonnance du 13 janvier 1999 sur les déclarations de médecin et de laboratoire5 l’exige en
+3. le domicile,
+4. le nom, l’adresse et le numéro de téléphone si l’ordonnance du 13 janvier 1999 sur les déclarations de médecin et de laboratoire6 l’exige en
 raison de mesures touchant les personnes, sinon seulement les initiales;
 
 d.
@@ -316,12 +316,12 @@ Autres renseignements et déclarations
 
 1 Tout médecin et tout laboratoire est tenu de fournir au médecin cantonal ou à
 
-l’office, à leur demande, les renseignements nécessaires aux investigations épidémiologiques.
+l’OFSP, à leur demande, les renseignements nécessaires aux investigations épidémiologiques.
 2 Si, dans l’exercice de leurs activités, ils constatent la poussée d’une maladie ou un
 
 nombre inattendu d’observations, ils les annoncent au médecin cantonal dans le délai
-imparti pour la déclaration, même si l’ordonnance du 13 janvier 1999 sur les déclarations de médecin et de laboratoire6 n’en exige pas la déclaration.
-3 Aux fins d’enquête plus approfondie sur certaines observations, l’office peut de-
+imparti pour la déclaration, même si l’ordonnance du 13 janvier 1999 sur les déclarations de médecin et de laboratoire7 n’en exige pas la déclaration.
+3 Aux fins d’enquête plus approfondie sur certaines observations, l’OFSP peut de-
 
 mander aux laboratoires de remettre aux médecins traitants un questionnaire spécial
 joint au résultat de l’examen.
@@ -337,16 +337,13 @@ Coordination et transmission des déclarations
 1 Les médecins cantonaux sont compétents pour la réception et le premier traitement
 
 des déclarations visées aux art. 6, 7 et 8.
-2 Ils transmettent les déclarations dans le délai de déclaration à l’office et ils infor-
+2 Ils transmettent les déclarations dans le délai de déclaration à l’OFSP et ils infor-
 
 ment le médecin cantonal d’un autre canton ou l’autorité sanitaire régionale d’un
 pays voisin lorsque cela est nécessaire pour lutter contre la propagation d’une maladie.
-3 Ils veillent, au sein de leur canton, à l’échange réciproque des informations avec le
 
-chimiste cantonal, le vétérinaire cantonal et le pharmacien cantonal.
-
-5
 6
+7
 
 RS 818.141.11
 RS 818.141.11
@@ -354,33 +351,37 @@ RS 818.141.11
 5
 
 818.141.1
-Art. 11
 
 Lutte contre les maladies
+
+3 Ils veillent, au sein de leur canton, à l’échange réciproque des informations avec le
+
+chimiste cantonal, le vétérinaire cantonal et le pharmacien cantonal.
+Art. 11
 
 Demande de renseignements et investigations en cas de poussées
 de maladies
 
 1 Les médecins cantonaux sont compétents pour demander des renseignements aux
 
-médecins et aux laboratoires (art. 9, al. 1). Ils informent l’office des renseignements
+médecins et aux laboratoires (art. 9, al. 1). Ils informent l’OFSP des renseignements
 obtenus.
 2 Ils sont compétents pour élucider les poussées de maladies. Ils peuvent faire appel
 
-à l’office.
+à l’OFSP.
 
 Section 4
 
-Tâches incombant à l’office
+Tâches incombant à l’OFSP
 
 Art. 12
 
 Instruments de déclaration
 
-1 L’office fournit aux médecins cantonaux, aux médecins et aux laboratoires des
+1 L’OFSP fournit aux médecins cantonaux, aux médecins et aux laboratoires des
 
 formulaires de déclaration.
-2 L’office
+2 L’OFSP
 
 détermine le système de transmission électronique, le programme et
 l’équipement.
@@ -388,10 +389,10 @@ Art. 13
 
 Contenu des déclarations, coordination et information
 
-1 Une fois par an, l’office vérifie, au besoin avec les médecins cantonaux et les so-
+1 Une fois par an, l’OFSP vérifie, au besoin avec les médecins cantonaux et les so-
 
 ciétés spécialisées, les déclarations quant à leur nécessité et à leur opportunité. Il publie dans son Bulletin les annexes mises à jour de l’ordonnance du 13 janvier 1999
-sur les déclarations de médecin et de laboratoire7.
+sur les déclarations de médecin et de laboratoire8.
 2 Il coordonne avec l’Office vétérinaire fédéral la surveillance des infections prove-
 
 nant d’animaux ou de denrées alimentaires d’origine animale.
@@ -403,24 +404,19 @@ Art. 14
 
 Transmission de déclarations à des autorités
 
-L’office transmet des déclarations à d’autres offices fédéraux et à des institutions de
+L’OFSP transmet des déclarations à d’autres offices fédéraux et à des institutions de
 la santé publique en Suisse et à l’étranger lorsque cela est nécessaire pour lutter
 contre une maladie ou qu’une prescription légale ou de droit international le prévoit.
 Art. 15
 
 Recherche de données statistiques
 
-L’office peut, de sa propre initiative ou à la demande d’un médecin cantonal, exiger
+L’OFSP peut, de sa propre initiative ou à la demande d’un médecin cantonal, exiger
 des renseignements sur des maladies transmissibles ne permettant pas d’identifier les
 personnes en cause, notamment de la part:
-a.
-
-7
+8
 
 6
-
-de l’Office fédéral de la statistique: données démographiques, sur les causes
-de décès (statistique des décès et des causes de décès selon l’ordonnance du
 
 RS 818.141.11
 
@@ -428,9 +424,14 @@ Maladies transmissibles de l’homme. Déclaration
 
 818.141.1
 
-30 juin 1993 concernant l’exécution des relevés statistiques fédéraux8) et sur
+a.
+
+de l’Office fédéral de la statistique: données démographiques, sur les causes
+de décès (statistique des décès et des causes de décès selon l’ordonnance du
+30 juin 1993 concernant l’exécution des relevés statistiques fédéraux9) et sur
 les hospitalisations (statistique des hôpitaux) imputables aux maladies
 transmissibles;
+
 b.
 
 de l’Office fédéral des assurances sociales: données démographiques et données cliniques sur les maladies transmissibles congénitales et invalidantes;
@@ -450,31 +451,26 @@ e.
 de la Croix-Rouge suisse: données sur les maladies transmissibles liées au
 sang, aux produits sanguins et aux organes;
 
-f.9
-
-de l’Institut suisse des produits thérapeutiques: données sur les effets secondaires des vaccins et des immunoglobulines.
-
+f.10 de l’Institut suisse des produits thérapeutiques: données sur les effets secondaires des vaccins et des immunoglobulines.
 Art. 16
 
 Demandes de renseignements et investigations en cas de poussées
 de maladies
 
-1 L’office
+1 L’OFSP
 
 peut demander des renseignements aux médecins et aux laboratoires
-(art. 9, al. 1) de même qu’aux hôpitaux qui ont fourni des données aux offices et institutions (art. 15). Il informe les médecins cantonaux des renseignements obtenus.
+(art. 9, al. 1) de même qu’aux hôpitaux qui ont fourni des données aux offices et
+institutions (art. 15). Il informe les médecins cantonaux des renseignements obtenus.
 
-2 L’office peut charger un canton d’enquêter sur la poussée d’une maladie.
+2 L’OFSP peut charger un canton d’enquêter sur la poussée d’une maladie.
 
 Art. 17
 
-Décisions de l’office
+Décisions de l’OFSP
 
-L’office peut décider:
-a.
-
-...10
-
+L’OFSP peut décider:
+a.11 …
 b.
 
 que les déclarations ne permettant pas d’établir l’identité de la personne en
@@ -489,28 +485,29 @@ Art. 18
 
 Archivage de documents et de données
 
-1 L’office est tenu de rendre anonyme ou de détruire les données permettant d’établir
+1 L’OFSP est tenu de rendre anonyme ou de détruire les données permettant d’établir
 
 l’identité d’une personne si elles ne sont plus utiles pour des mesures touchant les
 personnes.
-2 Les formulaires de déclaration doivent être détruits après leur saisie par voie élec-
-
-tronique.
-8
 9
 10
+11
 
 RS 431.012.1
-Nouvelle teneur selon le ch. II 12 de l’O du 17 oct. 2001, en vigueur depuis le 1er janv.
-2002 (RO 2001 3294).
-Abrogée par le ch. I de l'O du 15 déc. 2003 (RO 2003 4841).
+Nouvelle teneur selon le ch. II 12 de l’O du 17 oct. 2001, en vigueur depuis le
+1er janv. 2002 (RO 2001 3294).
+Abrogée par le ch. I de l’O du 15 déc. 2003, avec effet au 1er janv. 2004 (RO 2003 4841).
 
 7
 
 818.141.1
-Art. 19
 
 Lutte contre les maladies
+
+2 Les formulaires de déclaration doivent être détruits après leur saisie par voie élec-
+
+tronique.
+Art. 19
 
 Coordination avec l’armée
 
@@ -524,7 +521,7 @@ Art. 20
 
 Recherche épidémiologique
 
-1 L’office peut planifier et réaliser des enquêtes épidémiologiques.
+1 L’OFSP peut planifier et réaliser des enquêtes épidémiologiques.
 2 Il peut collaborer à cet effet avec des médecins cantonaux.
 3 Il peut charger des tiers de l’exécution.
 
@@ -536,7 +533,7 @@ Art. 21
 
 Principes
 
-1 L’office peut convenir avec des médecins, des laboratoires, des hôpitaux, des clini-
+1 L’OFSP peut convenir avec des médecins, des laboratoires, des hôpitaux, des clini-
 
 ques universitaires ou d’autres institutions qu’ils feront des déclarations de leur propre gré.
 2 Il traite les déclarations reçues. Il peut charger des tiers de l’évaluation. Il publie les
@@ -571,14 +568,14 @@ Abrogation du droit en vigueur
 
 818.141.1
 
-L’ordonnance du 21 septembre 1987 concernant la déclaration11 est abrogée.
+L’ordonnance du 21 septembre 1987 concernant la déclaration12 est abrogée.
 Art. 24
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mars 1999.
 
-11
+12
 
 [RO 1987 1297 1421, 1993 967 art. 20 ch. 2, 1994 2265]
 
