@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 17"
 title: "Loi de procédure fiscale"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/175754/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/175755/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31450"
 format: "pdf"
 ---
@@ -295,7 +295,9 @@ bénéficiaires;
 b) les institutions de prévoyance professionnelle et de la prévoyance individuelle liée, sur les prestations en capital fournies à leurs preneurs de prévoyance ou bénéficiaires, au
 plus tard trente jours avant le paiement;
 c) les sociétés simples et les sociétés de personnes, sur tous les éléments qui revêtent de l’importance pour la taxation de leurs associés, notamment sur les parts de ces
-derniers au revenu et à la fortune de la société.
+derniers au revenu et à la fortune de la société;
+d) les employeurs qui accordent des participations de collaborateur à leurs employés, sur toutes les données nécessaires à la taxation. Les dispositions arrêtées par le Conseil
+fédéral sur la base de l’article 129, alinéa 1, lettre d, de la loi fédérale sur l’impôt fédéral direct, du 14 décembre 1990, s’appliquent par analogie.(28)
 2 Un double de l’attestation doit être adressé au contribuable.
 3 Les fonds de placement doivent remettre au département, pour chaque période fiscale, une attestation portant sur les éléments déterminants pour l’imposition des immeubles en
 propriété directe et leur rendement.
@@ -344,9 +346,9 @@ représentation diplomatique ou consulaire suisse à l’étranger le dernier jo
 férié officiel, le délai expire le premier jour ouvrable qui suit.
 2 La réclamation adressée à une autorité incompétente doit être transmise sans retard au département. Le délai de réclamation est considéré comme respecté lorsque la réclamation a
 été remise à une autorité incompétente ou à un office de poste suisse le dernier jour ouvrable du délai au plus tard.
+
 3 Passé le délai de 30 jours, une réclamation tardive n’est recevable que si le contribuable établit que, par suite de service militaire, de service civil, de maladie, d’absence du pays ou
 pour d’autres motifs sérieux, il a été empêché de présenter sa réclamation en temps utile et qu’il l’a déposée dans les 30 jours après la fin de l’empêchement.
-
 Art. 42 Compétence du département
 1 Le département jouit des mêmes compétences dans la procédure de réclamation que dans celle de taxation.
 2 Aucune suite n’est donnée au retrait de la réclamation s’il apparaît, au vu des circonstances, que la taxation était inexacte.
@@ -419,6 +421,7 @@ Art. 57 Procédure et décision
 
 Chapitre II Correction d’erreurs de calcul et de transcription
 Art. 58 Principe et délai
+
 1 Les erreurs de calcul et de transcription figurant dans une décision ou un prononcé entré en force peuvent, sur demande ou d’office, être corrigées dans les cinq ans qui suivent la
 notification par l’autorité qui les a commises.
 2 La correction de l’erreur ou le refus d’y procéder peuvent être attaqués par les mêmes voies de droit que la décision ou le prononcé.
@@ -500,10 +503,10 @@ préalable à une nouvelle convocation. (27)
 a) les obligations de collaboration qui leur sont imposées;
 b) les suites pénales qu’entraînent leur violation;
 c) l’obligation des tiers de leur fournir des renseignements.
+
 Art. 66 Obligation de renseigner et de délivrer des attestations
 1 Les tiers qui avaient la garde ou l’administration de biens du défunt ou contre lesquels le défunt avait des droits ou des prétentions appréciables en argent sont tenus de donner à
 l’héritier qui en fait la demande, à l’intention de l’autorité compétente, tous les renseignements écrits s’y rapportant.
-
 2 Si des motifs sérieux s’opposent à ce que le tiers remplisse l’obligation de renseigner celui-ci, le tiers peut fournir directement à l’autorité compétente les renseignements demandés.
 3 Au surplus, les articles 32 et 33 sont applicables par analogie.
 Art. 67 Autorités
@@ -584,10 +587,10 @@ a) après une modification de la raison sociale ou un déplacement du siège à 
 b) après une transformation au sens des articles 53 à 68 de la loi fédérale sur la fusion, la scission, la transformation et le transfert de patrimoine, du 3 octobre 2003 (ci-après : loi
 sur la fusion), par la nouvelle personne morale, en ce qui concerne les soustractions d’impôt commises avant la transformation;
 c) après une absorption (art. 3, al. 1, lettre a, loi sur la fusion) ou une scission (art. 29, lettre b, loi sur la fusion), par la personne morale qui subsiste, en ce qui concerne les
+
 soustractions d’impôt commises avant l’absorption ou la scission.
 3 La dénonciation spontanée non punissable doit être déposée par les organes ou les représentants de la personne morale. La responsabilité solidaire de ces organes ou de ces
 représentants est supprimée et il est renoncé à la poursuite pénale.
-
 4 Lorsque d’anciens membres des organes ou d’anciens représentants de la personne morale dénoncent pour la première fois une soustraction d’impôt dont aucune autorité fiscale n’a
 connaissance, il est renoncé à la poursuite pénale de la personne morale, ainsi que de tous les membres et représentants anciens ou actuels. Leur responsabilité solidaire est
 supprimée.
@@ -734,6 +737,7 @@ de la 2e partie, 53 (note), 53, 54 (note), 54)
 25. n.t. : 80/2
 26. n.t. : rectification selon 7C/1, B 2 05 (12/1 phr. 1)
 27. n.t. : 12/1 phr. 1, 62/6, 65/4, 65/5, 67/2
+28. n.: 34/1d
 
 01.01.2007
 30.05.2006
@@ -754,6 +758,7 @@ de la 2e partie, 53 (note), 53, 54 (note), 54)
 27.05.2011
 21.02.2012
 11.10.2012
+20.09.2013
 
 01.06.2012
 18.05.2010
@@ -768,3 +773,4 @@ de la 2e partie, 53 (note), 53, 54 (note), 54)
 27.09.2011
 21.02.2012
 01.01.2013
+01.01.2014
