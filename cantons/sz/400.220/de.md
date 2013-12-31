@@ -1,31 +1,31 @@
 ---
 jurisdiction: "SZ"
 number: "400.220"
-title: "Verordnung über Grundeigentümerbeiträge an Verkehrsanlagen"
+title: "Gesetz über die Grundeigentümerbeiträge an Verkehrsanlagen"
 lang: "de"
-version: "1990-06-01"
-source: "https://www.lexfind.ch/tolv/81961/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/81965/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16630"
 format: "pdf-layout"
 ---
 
-# Verordnung über Grundeigentümerbeiträge an Verkehrsanlagen[^1]
+# Gesetz über die Grundeigentümerbeiträge an Verkehrsanlagen[^1]
 
 (Vom 7. Februar 1990)
 
 Der Kantonsrat des Kantons Schwyz,
 
-gestützt auf §§ 45 Abs. 1 und 90 Buchst. c des Planungs- und Baugesetzes (PBG) vom 14. Mai 1987,[^2] nach Einsicht einer Vorlage des Regierungsrates, auf Antrag einer Spezialkommission,
+in Ausführung von §§ 45 Abs. 1 und 90 Bst. a des Planungs- und Baugesetzes vom 14. Mai 1987,[^2] nach Einsicht in Bericht und Vorlage des Regierungsrates, auf Antrag einer Spezialkommission,
 
 beschliesst:
 
 # I. Allgemeine Bestimmungen
 
-###### § 1 Geltungsbereich
+###### § 1[^3] Geltungsbereich
 
-<sup>1</sup> Diese Verordnung regelt die Berechnung der Grundeigentümerbeiträge an die Kosten der Erstellung und des Ausbaus von Groberschliessungsstrassen.
+<sup>1</sup> Dieses Gesetz regelt die Berechnung der Grundeigentümerbeiträge an die Kosten der Erstellung und des Ausbaus von Groberschliessungsstrassen.
 
-<sup>2</sup> Sie findet sinngemäss auch Anwendung:
+<sup>2</sup> Es findet sinngemäss auch Anwendung:
 
 - a) auf die amtliche Verteilung der Baukosten von Feinerschliessungsstrassen, die von Flurgenossenschaften erstellt werden (§ 40 Abs. 3 PBG) oder die der Gemeinderat anstelle der pflichtigen Grundeigentümer ausführen lässt (§ 42 PBG);
 - b) auf die Bemessung der Entschädigung für die Mitbenützung privater Erschliessungsanlagen durch Dritte (§ 41 PBG).
@@ -51,7 +51,7 @@ beschliesst:
 
 <sup>1</sup> Die Beiträge der Grundeigentümer werden von den Restkosten berechnet, die nach Abzug von Beiträgen Dritter (Bund, Kanton, andere öffentlich-rechtliche Körperschaften) sowie des Kostenanteils der Gemeinde (§ 44 Abs. 2 PBG) verbleiben.
 
-<sup>2</sup> Der Kostenanteil der Gemeinde bemisst sich nach der Bedeutung der Verkehrsanlage für die Allgemeinheit und beträgt mindestens 10 Prozent, höchstens jedoch 70 Prozent der Kosten gemäss Abs. 3.
+<sup>2</sup> Der Kostenanteil der Gemeinde bemisst sich nach der Bedeutung der Verkehrs-anlage für die Allgemeinheit und beträgt mindestens 10 Prozent, höchstens jedoch 70 Prozent der Kosten gemäss Abs. 3.
 
 <sup>3</sup> Zu den Kosten für die Erstellung und den Ausbau zählen namentlich:
 
@@ -158,7 +158,7 @@ Die Abstufung wird in Prozenten ausgedrückt.
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-- a) Verordnung vom 2. April 1964 über den Bau und Unterhalt der Strassen[^3]
+- a) Verordnung vom 2. April 1964 über den Bau und Unterhalt der Strassen[^4]
 
 § 48 Abs. 2 wird aufgehoben.
 
@@ -168,33 +168,36 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 
 <sup>2</sup> Die Bewilligung ist zu versagen, wenn die Anlage den Gemeingebrauch erheblich behindern oder die Verkehrssicherheit gefährden würde.
 
-- b) Verordnung vom 17. September 1981 über Staatsbeiträge an öffentliche Strassen und Wege[^4]
+- b) Verordnung vom 17. September 1981 über Staatsbeiträge an öffentliche Strassen und Wege[^5]
 
 § 5 Abs. 2 (neu)
 
 <sup>2</sup> Massgebend für die Höhe des Kantonsbeitrages nach §§ 6 und 8 sind die Kosten, die der Strasseneigentümer selbst zu tragen hat.
 
-- c) Verordnung vom 28. Juni 1979 über die Flurgenossenschaften[^5]
+- c) Verordnung vom 28. Juni 1979 über die Flurgenossenschaften[^6]
 
 § 7 Abs. 2
 
 <sup>2</sup> Auf die Verteilung der Baukosten von Strassen und Wegen finden die Bestimmungen der Verordnung über Grundeigentümerbeiträge an Verkehrsanlagen sinngemäss Anwendung. Die Unterhaltskosten werden unter Berücksichtigung der Benützungsintensität und der Wegstrecke verlegt.
 
-###### § 15 Übergangsbestimmung
+###### § 15[^7] Übergangsbestimmung
 
-Diese Verordnung findet auf Verkehrsanlagen Anwendung, die im Zeitpunkt des Inkrafttretens noch nicht fertig erstellt sind und für die das Beitragsverfahren noch nicht eingeleitet ist.
+Dieser Erlass findet auf Verkehrsanlagen Anwendung, die im Zeitpunkt des Inkrafttretens noch nicht fertig erstellt sind und für die das Beitragsverfahren noch nicht eingeleitet ist.
 
-###### § 16 Referendum, Inkrafttreten
+###### § 16[^8] Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung unterstellt.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^6]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^9]
 
-[^1]: GS 18-25.
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 18-25 mit Änderungen vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80u) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SRSZ 400.100.
-[^3]: SRSZ 442.110.
-[^4]: SRSZ 442.220.
-[^5]: SRSZ 213.110.
-[^6]: In Kraft getreten am 1. Juni 1990 (Abl 1990 428).
+[^3]: Fassung vom 25. September 2013.
+[^4]: SRSZ 442.110.
+[^5]: SRSZ 442.220.
+[^6]: SRSZ 213.110.
+[^7]: Fassung vom 25. September 2013.
+[^8]: Abs. 1 und 2 in der Fassung vom 25. September 2013; Überschrift und Abs. 3 in der Fassung vom 17. Dezember 2013.
+[^9]: In Kraft getreten am 1. Juni 1990 (Abl 1990 428); Änderungen vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
