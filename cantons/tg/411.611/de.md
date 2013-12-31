@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.611"
 title: "Verordnung des Regierungsrates zum Gesetz über Beitragsleistungen an die Schulgemeinden"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.611/versions/578/show_as_json"
+version: "2014-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.611/versions/872/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17853"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung des Regierungsrates zum Gesetz über Beitragsleistungen an die Schulg
 
 (Beitragsverordnung)
 
-vom 28.09.2010 (Stand 01.01.2013)
+vom 28.09.2010 (Stand 01.01.2014)
 
 # 1. Beiträge an den Besoldungsaufwand
 
@@ -27,7 +27,7 @@ vom 28.09.2010 (Stand 01.01.2013)
 
 <sup>2</sup> Der Regierungsrat legt die durchschnittliche Lehrerbesoldung pro Lektion jährlich fest.
 
-<sup>3</sup> Die durchschnittliche Lehrerbesoldung pro Lektion erhöht sich um 19 % zur Deckung der Besoldungsnebenkosten und um weitere 2 % zur Finanzierung der Stellvertretung. \*
+<sup>3</sup> Die durchschnittliche Lehrerbesoldung pro Lektion erhöht sich um 20 % zur Deckung der Besoldungsnebenkosten und um weitere 2 % zur Finanzierung der Stellvertretung. \*
 
 ###### § 2 Lektionenfaktor
 
@@ -57,9 +57,9 @@ vom 28.09.2010 (Stand 01.01.2013)
 
 ## 1.2. Zusätzliche Beiträge
 
-###### § 5 Beitrag für Mehrklassen auf der Primarstufe
+###### § 5 Beitrag für Mehrklassen auf der Primarstufe und für die Basisstufe \*
 
-<sup>1</sup> Als zusätzlicher Beitrag für Primarschülerinnen und -schüler in Mehrklassen mit drei oder mehr Klassen wird 10 % der durchschnittlichen Lehrerbesoldung pro Lektion gemäss § 1 Absatz 1 angerechnet.
+<sup>1</sup> Als zusätzlicher Beitrag für Schülerinnen und Schüler der Basisstufe oder auf der Primarstufe in Mehrklassen mit drei oder mehr Klassen wird 10 % der durchschnittlichen Lehrerbesoldung pro Lektion gemäss § 1 Absatz 1 angerechnet. \*
 
 ###### § 6 Beitrag aufgrund der Grösse einer Sekundarschule
 
@@ -86,7 +86,7 @@ vom 28.09.2010 (Stand 01.01.2013)
 
 <sup>2</sup> Das Departement legt zur Berechnung der Abschreibung und Verzinsung den Investitionswert pro Schülerin oder Schüler für eine durchschnittliche Schulgemeinde fest, welcher sich aus dem Sollraumprogramm ergibt.
 
-<sup>3</sup> Die Abschreibungsdauer beträgt linear 25 Jahre. Der Zinssatz liegt bei 3 %. Der Gebäudeunterhalt wird mit 2 % des Investitionswertes in der Betriebspauschale berücksichtigt.
+<sup>3</sup> Die Abschreibungsdauer beträgt linear 33 Jahre. Der Zinssatz liegt bei 2 %. Der Gebäudeunterhalt wird mit 2 % des Investitionswertes in der Betriebspauschale berücksichtigt. \*
 
 <sup>4</sup> Das Departement erlässt eine Richtlinie über die Schulbauten.
 
@@ -94,9 +94,9 @@ vom 28.09.2010 (Stand 01.01.2013)
 
 <sup>1</sup> Die Betriebspauschale beträgt pro Schülerin oder Schüler:
 
-- 1. Kindergarten:
-- 2. Primarschule:
-- 3. Sekundarschule:
+- 1. \* Kindergarten:
+- 2. \* Primarschule:
+- 3. \* Sekundarschule:
 
 # 3. Weitere Leistungen
 
@@ -141,9 +141,9 @@ vom 28.09.2010 (Stand 01.01.2013)
 
 ###### § 18 Bekanntgabe der Daten und Säumnisfolgen
 
-<sup>1</sup> Das Amt legt die zu erhebenden Daten und die Form der Bekanntgabe fest, welche zur Festlegung der Berechnungselemente notwendig sind.
+<sup>1</sup> Das Amt legt die zu erhebenden Daten, die Fristen und die Form der Bekanntgabe fest, welche zur Festlegung der Berechnungselemente notwendig sind. \*
 
-<sup>2</sup> Die Daten sind bis Ende Februar einzureichen. Säumigen Schulgemeinden ist eine Nachfrist zur Einreichung der Daten zu gewähren mit dem Hinweis auf die Säumnisfolgen.
+<sup>2</sup> Säumigen Schulgemeinden ist eine Nachfrist zur Einreichung der Daten zu gewähren mit dem Hinweis auf die Säumnisfolgen. \*
 
 <sup>3</sup> Nach unbenütztem Ablauf der Nachfrist verfällt bei beitragsberechtigten Schulgemeinden der Beitragsanspruch. Bei ausgleichszahlungspflichtigen Schulgemeinden legt das Amt die Ausgleichszahlung nach Ermessen fest.
 
@@ -161,31 +161,7 @@ vom 28.09.2010 (Stand 01.01.2013)
 
 # 5. Übergangs- und Schlussbestimmungen
 
-###### § 21 Lektionenfaktoren für Schulen ohne Blockzeiten
-
-<sup>1</sup> Für ein Kind im Kindergarten vor Einführung der Blockzeiten wird der Lektionenfaktor um 0,17 Wochenlektionen und im Jahr der Einführung der Blockzeiten um 0,09 reduziert.
-
-<sup>2</sup> Für ein Kind an der Primarschule vor Einführung der Blockzeiten wird der Lektionenfaktor um 0,02 Wochenlektionen und im Jahr der Einführung der Blockzeiten um 0,01 reduziert.
-
-<sup>3</sup> Voraussetzung für den Wegfall der Reduktion ist, dass die Blockzeiten für alle Schulstandorte und Schulstufen gleichzeitig eingeführt werden.
-
-###### § 21a \* Lektionenfaktor Primarschule im Rechnungsjahr 2012
-
-<sup>1</sup> Im Rechnungsjahr 2012 beträgt der Lektionenfaktor für die Primarschule 1.69.
-
-###### § 22 Anwendung Beitragsverordnung
-
-<sup>1</sup> Mit Ausnahme der §§ 11 bis 14 gelten die Bestimmungen dieser Verordnung erstmals für das Beitragsjahr 2012.
-
-###### § 23 Übergangsregelung Besoldung unter besonderen Umständen
-
-<sup>1</sup> Bei einer Arbeitsunfähigkeit infolge Krankheit oder Unfall einer Lehrperson kann der Kanton den gesetzlichen Leistungsanspruch unter folgenden Umständen übernehmen:
-
-- 1. die Arbeitsunfähigkeit ist vor dem 1. Januar 2011 eingetreten;
-- 2. die Arbeitsunfähigkeit konnte nicht versichert werden;
-- 3. die Arbeitsunfähigkeit dauert mindestens sechs Monate.
-
-<sup>2</sup> Das Gesuch ist nach Ablauf der Arbeitsunfähigkeit dem Departement einzureichen, welches über das Gesuch entscheidet.
+###### § 21–23 \* …
 
 ###### § 24 Aufhebung bisherigen Rechtes
 
@@ -203,9 +179,22 @@ ABl. 39/2010
 |---|---|---|---|---|
 | Erlass | 28.09.2010 | 01.01.2011 | Erstfassung | ABl. 39/2010 |
 | § 1 Abs. 3 | 20.12.2011 | 01.01.2012 | geändert | 51/2011 |
+| § 1 Abs. 3 | 17.12.2013 | 01.01.2014 | geändert | 51/2013 |
 | § 2 Abs. 2 | 20.12.2011 | 01.01.2012 | geändert | 51/2011 |
 | § 3 Abs. 3 | 18.12.2012 | 01.01.2013 | geändert | 51/2012 |
+| § 5 | 28.05.2013 | 01.01.2014 | Titel geändert | 22/2013 |
+| § 5 Abs. 1 | 28.05.2013 | 01.01.2014 | geändert | 22/2013 |
+| § 9 Abs. 3 | 17.12.2013 | 01.01.2014 | geändert | 51/2013 |
+| § 10 Abs. 1, 1. | 17.12.2013 | 01.01.2014 | geändert | 51/2013 |
+| § 10 Abs. 1, 2. | 17.12.2013 | 01.01.2014 | geändert | 51/2013 |
+| § 10 Abs. 1, 3. | 17.12.2013 | 01.01.2014 | geändert | 51/2013 |
+| § 18 Abs. 1 | 17.12.2013 | 01.01.2014 | geändert | 51/2013 |
+| § 18 Abs. 2 | 17.12.2013 | 01.01.2014 | geändert | 51/2013 |
+| § 21 | 17.12.2013 | 01.01.2014 | aufgehoben | 51/2013 |
 | § 21a | 20.12.2011 | 01.01.2012 | eingefügt | 51/2011 |
+| § 21a | 17.12.2013 | 01.01.2014 | aufgehoben | 51/2013 |
+| § 22 | 17.12.2013 | 01.01.2014 | aufgehoben | 51/2013 |
+| § 23 | 17.12.2013 | 01.01.2014 | aufgehoben | 51/2013 |
 
 [^1]: 411.111
 [^2]: 411.114
