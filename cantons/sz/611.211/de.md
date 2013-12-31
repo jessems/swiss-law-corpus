@@ -1,21 +1,21 @@
 ---
 jurisdiction: "SZ"
 number: "611.211"
-title: "Vollzugsverordnung zur Verordnung über die Volksschule"
+title: "Volksschulverordnung"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/84983/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/84985/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17223"
 format: "pdf-layout"
 ---
 
-# Vollzugsverordnung zur Verordnung über die Volksschule (VVzVSV)[^1]
+# Volksschulverordnung (VSV)[^1]
 
 (Vom 14. Juni 2006)
 
 Der Regierungsrat des Kantons Schwyz,
 
-gestützt auf §§ 21, 25, 29, 32, 59, 68 der Verordnung über die Volksschule vom 19. Oktober 2005,[^2]
+gestützt auf §§ 21, 25, 29, 32, 59 und 68 des Volksschulgesetzes vom 19. Oktober 2005,[^2]
 
 beschliesst:
 
@@ -55,7 +55,7 @@ beschliesst:
 - e) im Bezirk Küssnacht: Küssnacht;
 - f) im Bezirk Höfe: Wollerau, Freienbach und Pfäffikon.
 
-<sup>2</sup> Bei ausgewiesenem Bedürfnis kann, unter Berücksichtigung des Verfahrens nach § 21 Abs. 3 der Verordnung über die Volksschule, der Regierungsrat weitere Schulorte festlegen.
+<sup>2</sup> Bei ausgewiesenem Bedürfnis kann, unter Berücksichtigung des Verfahrens nach § 21 Abs. 3 des Volksschulgesetzes, der Regierungsrat weitere Schulorte festlegen.
 
 ###### § 3 Schülerpauschale
 
@@ -239,10 +239,10 @@ Der Erziehungsrat nimmt für die kantonalen Sonderschulen die Aufgaben des Schul
 
 <sup>2</sup> Er wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 21-69 mit Änderungen vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159c) vom 17. Juni 2008 (GS 22-17 und Departementsreform, GS 22-22w), vom 25. November 2008 (GS 22-46) und vom 26. Juni 2013 (GS 23-42).
+[^1]: GS 21-69 mit Änderungen vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159c) vom 17. Juni 2008 (GS 22-17 und Departementsreform, GS 22-22w), vom 25. November 2008 (GS 22-46), vom 26. Juni 2013 (GS 23-42) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: SRSZ 611.210.
 [^3]: Abs. 1 Bst. a, b, e und f in der Fassung vom 26. Juni 2012; Abs. 3 in der Fassung vom 17. Juni 2008.
-[^4]: Abs. 1 Bst. a in der Fassung vom 17. Juni 2008.
+[^4]: Abs. 1 Bst. a in der Fassung vom 17. Juni 2008; Abs. 2 in der Fassung vom 17. Dezember 2013.
 [^5]: Abs. 5 in der Fassung vom 17. Juni 2008.
 [^6]: Abs. 2 in der Fassung vom 17. Juni 2008.
 [^7]: Abs. 2 in der Fassung vom 17. Juni 2008.
@@ -258,4 +258,4 @@ Der Erziehungsrat nimmt für die kantonalen Sonderschulen die Aufgaben des Schul
 [^17]: GS 16-375.
 [^18]: GS 19-304.
 [^19]: GS 20-319.
-[^20]: Abl 2006 1064; Änderungen vom 11. Dezember 2007 sind am 1. Januar 2008 (Abl 2007 2402), vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1326, 1339), vom 25. November 2008 am 1. Januar 2008 (Abl 2008 2503) und vom 26. Juni 2012 am 1. August 2013 (Abl 2012 1626) in Kraft getreten.
+[^20]: Abl 2006 1064; Änderungen vom 11. Dezember 2007 sind am 1. Januar 2008 (Abl 2007 2402), vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1326, 1339), vom 25. November 2008 am 1. Januar 2008 (Abl 2008 2503), vom 26. Juni 2012 am 1. August 2013 (Abl 2012 1626) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
