@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "810.010"
 title: "Verordnung über das Spital und Pflegeheim Appenzell"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/1724/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/1727/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/674"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2014
 1
 
 810.010
@@ -60,13 +60,13 @@ Grundsätzen der Wirtschaftlichkeit, der Transparenz und der Qualitätssicherung
 Es wird als Dienstleistungsunternehmen ausgerichtet, welches den Patienten sowie
 den Beleg- und Konsiliarärzten ein optimales Umfeld bietet.
 
-1 Mit Revision vom 18. Juni 2012.
+1 Mit Revisionen vom 18. Juni 2012 und 24. Juni 2013.
 * Die Verwendung männlicher Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
 Grundsatz der
 Betriebsführung
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2014
 
 810.010
 
@@ -133,7 +133,7 @@ b) Aufgaben
 
 Der Spitalrat ist das oberste Führungsorgan des Spitals. Er fasst in allen Angelegenheiten, welche nicht ausdrücklich einem anderen Organ zugeordnet sind, Be-
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2014
 3
 
 810.010
@@ -182,7 +182,7 @@ integrierender Bestandteil dieser Verordnung.
 
 Leistungsauftrag
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2014
 
 810.010
 
@@ -219,11 +219,10 @@ Das Spital führt eine separate Rechnung für die betriebliche Infrastruktur res
 betrieblich notwendigen mehrjährigen Anschaffungen.
 VI. Weitere Bestimmungen
 
-Art. 13
+Art. 131
 Personalvorsorge
 
-Das vom Spital besoldete Personal untersteht der Verordnung über die kantonale
-Versicherungskasse Appenzell I.Rh.
+Das vom Spital besoldete Personal ist bei der kantonalen Versicherungskasse Appenzell I.Rh. angeschlossen.
 VII. Inkrafttreten
 
 Art. 14
@@ -231,7 +230,9 @@ Inkrafttreten
 
 Diese Verordnung tritt nach Annahme durch den Grossen Rat in Kraft.
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2012
+1 Abgeändert durch Verordnung über die Kantonale Versicherungskasse vom 24. Juni 2013 (Inkrafttreten: 1. Januar 2014).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2014
 5
 
 810.010
@@ -277,7 +278,7 @@ Der Leistungsauftrag erstreckt sich über die gesamte ärztlich-pflegerische Aku
 1 Abgeändert durch GrRB vom 18. Juni 2012 (Inkrafttreten: 1. Juli 2012).
 2 Abgeändert (Abs. 3) durch GrRB vom 18. Juni 2012 (Inkrafttreten: 1. Juli 2012).
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2014
 
 810.010
 
@@ -317,7 +318,7 @@ Führung und Management
 Die erforderlichen Führungsinstrumente (wie z.B. Organisationsverordnung und
 Reglemente) werden vom Spitalrat erlassen.
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2014
 7
 
 2.3
@@ -364,7 +365,7 @@ Das Spital Appenzell ist im Rahmen des Leistungsauftrags und der Notfalldienstze
 
 1 Abgeändert (Abs. 2) durch GrRB vom 18. Juni 2012 (Inkrafttreten: 1. Juli 2012).
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2014
 
 810.010
 
@@ -412,7 +413,7 @@ zur Verfügung.
 
 1 Abgeändert (Abs. 2 lit. a) durch GrRB vom 18. Juni 2012 (Inkrafttreten: 1. Juli 2012).
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2014
 9
 
 810.010
@@ -461,7 +462,7 @@ Chirurgische Diagnostik und Therapie.
 Die organisatorische Unterteilung in chirurgische Subspezialitäten ist nicht vorgesehen.
 Grundsätzlich ausgeschlossen sind alle Eingriffe bei Patienten, die nach der Operation eine Intensivpflege benötigen.
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2014
 
 810.010
 
@@ -515,7 +516,7 @@ e)
 Operative Ophthalmologie gemäss Anordnung des Belegarztes bzw. des
 Konsiliararztes.
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2014
 11
 
 810.010
@@ -548,7 +549,7 @@ Anästhesie zur Verfügung.
 
 1 Abgeändert durch GrRB vom 18. Juni 2012 (Inkrafttreten: 1. Juli 2012).
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2014
 
 810.010
 
@@ -604,7 +605,7 @@ Das Labor ist ein Spitallabor Typ A gemäss Art. 54 KVV und Fachkommission für
 die Gesamtrevision der Analysenliste (FK GRAL). Fachtechnisch untersteht es einem Bereichsleiter. Es ist ein Dienstleistungsbereich des Spitals unter ärztlicher
 Verantwortung (Bereichsleiter).
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2014
 13
 
 810.010
@@ -659,7 +660,7 @@ Der Pflegedienst achtet auf eine hohe pflegerische Qualität, eine konsequente P
 Ressourcen sowie auf eine offene Kommunikation und enge Zusammenarbeit mit
 den Ärzten.
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2014
 
 810.010
 
