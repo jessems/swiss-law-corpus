@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624"
 title: "Ordonnance du 19 décembre 1966 sur l'impôt anticipé (OIA)"
 short: "OIA"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1585_1641_1624-20130101-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1585_1641_1624-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ format: "pdf"
 Ordonnance
 sur l’impôt anticipé
 (OIA)1
-du 19 décembre 1966 (Etat le 1er janvier 2013)
+du 19 décembre 1966 (Etat le 1er janvier 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 73, al. 1, de la loi fédérale du 13 octobre 1965 sur l’impôt anticipé2
@@ -241,7 +241,7 @@ sur la constitution de sûretés en faveur de la Confédération4.
 2 Les sûretés fournies sont libérées dès que les impôts, intérêts et frais
 
 qu’elles garantissent ont été payés ou que le motif de la garantie a disparu.
-3 ...5
+3 …5
 
 Art. 11
 3. Radiation dans 1 Une société anonyme, société à responsabilité limitée ou société
@@ -334,7 +334,7 @@ et lettres de rente émises en série, d’avoirs figurant au livre de la dette,
 ainsi que d’avoirs de clients, toute prestation appréciable en argent
 faite au créancier, fondée sur le rapport de dette et ne se caractérisant
 pas comme un remboursement de la dette en capital.
-2 ...8
+2 …8
 
 Art. 14a9
 1a. Avoirs dans
@@ -385,7 +385,7 @@ cédules hypothécaires et lettres de rente émises en plusieurs exemplaires, à
 
 Abrogé par le ch. I de l’O du 22 nov. 2000, avec effet au 1er janv. 2001 (RO 2000 2994).
 Voir aussi les disp. fin. de cette mod. à la fin du texte.
-Introduit par le ch. I 2 de l'O du 18 juin 2010, en vigueur depuis le 1er août 2010
+Introduit par le ch. I 2 de l’O du 18 juin 2010, en vigueur depuis le 1er août 2010
 (RO 2010 2963).
 
 Impôt anticipé. O
@@ -639,9 +639,9 @@ une copie signée du compte de liquidation, avec un relevé concernant
 
 RS 642.11
 RS 642.14
-Nouvelle teneur selon le ch. I 2 de l'O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
+Nouvelle teneur selon le ch. I 2 de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5073).
-Introduit par le ch. I 2 de l'O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
+Introduit par le ch. I 2 de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5073).
 RS 220
 
@@ -679,7 +679,7 @@ joint à la déclaration.
 2 Les art. 21 et 22 sont applicables par analogie au relevé de l’impôt,
 
 au dépôt des comptes annuels et à la dissolution de la société coopérative.22
-3 à 5 ...23
+3 à 5 …23
 
 Art. 24
 III. Déclaration
@@ -861,9 +861,9 @@ Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1e
 (RO 2000 2994).
 Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2994).
-Nouvelle teneur selon le ch. I 2 de l'O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
+Nouvelle teneur selon le ch. I 2 de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5073).
-Nouvelle teneur selon le ch. I 2 de l'O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
+Nouvelle teneur selon le ch. I 2 de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5073).
 
 13
@@ -918,14 +918,12 @@ détenus en propriété directe distribués sont exonérés de l’impôt, s’i
 sont indiqués séparément dans le relevé destiné au porteur de la part.
 
 30
-
 31
 
 14
 
 Nouvelle expression selon le ch. I 2 de l’O du 15 oct. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 5073). Il a été tenu compte de cette modification dans tout le
-présent texte.
+1er janv. 2009 (RO 2008 5073). Il a été tenu compte de cette mod. dans tout le texte.
 Nouvelle teneur selon le ch. I 2 de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5073).
 
@@ -948,7 +946,7 @@ Art. 30
 fonds et banque
 dépositaire32
 
-1 ...33
+1 …33
 2 Toute disposition traitant de «direction du fonds» ou de «banque
 
 dépositaire» s’applique par analogie aux personnes qui exercent ces
@@ -1657,7 +1655,7 @@ nom des déposants, elle doit être accompagnée d’une liste indiquant
 les nom et adresse de ces déposants, ainsi que le montant de leurs placements et le rendement brut de ceux-ci.
 59
 
-Actuellement «impôt fédéral direct».
+Actuellement: impôt fédéral direct.
 
 25
 
@@ -1945,7 +1943,7 @@ procédure65
 sement calculé pour l’année entière porte sur 4000 francs au moins,
 l’Administration fédérale des contributions lui accorde, à sa demande,
 des remboursements par acomptes.
-2 ...66
+2 …66
 3 Celui qui a obtenu des remboursements par acomptes est tenu, dans
 
 les trois mois suivant l’expiration de l’année en cause, de présenter
@@ -2081,44 +2079,8 @@ du rendement des placements d’une association d’épargne ou
 d’une caisse d’épargne d’entreprise, si le remboursement doit
 être demandé par le déposant (art. 54, al. 2).
 
-Art. 69
-2. Remboursement sans demande préalable
-
-1 Les cantons dont la période de taxation est de plus d’une année peu-
-
-vent prescrire dans leurs dispositions d’exécution que, pour les années
-dans lesquelles il n’y a pas de déclaration d’impôt cantonal à présenter, l’impôt anticipé sera remboursé d’office aux personnes physiques
-qui n’en demandent pas le remboursement conformément à l’art. 31,
-al. 3, de la loi.
-2 Le montant remboursé sans demande préalable peut s’élever au plus
-
-à 80 pour cent de l’impôt remboursé pour l’année précédente, sur la
-base de la dernière demande, à l’exclusion de l’impôt grevant des
-revenus casuels (bonis, actions gratuites, excédents de liquidation,
-gains de loterie, etc.); les montants inférieurs à 50 francs ne sont pas
-remboursés sans demande préalable.
-3 Celui
-
-qui a obtenu le remboursement de l’impôt anticipé sans
-demande préalable est tenu de présenter une demande, soit à la requête
-spéciale de l’autorité, soit avant de quitter le canton, et en tout cas au
-moment où il doit faire une déclaration d’impôt selon le droit cantonal; la demande doit contenir tous les éléments nécessaires afin de
-fixer exactement le droit au remboursement pour l’année où le remboursement a été accordé sans demande préalable et pour déterminer
-les différences en plus ou en moins.
-
-32
-
-642.211
-
-Impôt anticipé. O
-
-4 Celui qui ne satisfait pas aux obligations prescrites à l’al. 3 est tenu
-
-de restituer le montant qui lui a été remboursé sans demande préalable.
-La poursuite pénale est réservée.
-5 Les héritiers répondent solidairement des obligations prescrites aux
-
-al. 3 et 4.
+Art. 6969
+2. …
 
 Titre 3
 
@@ -2132,12 +2094,33 @@ en vigueur
 2 Sont abrogées dès cette date les ordonnances du Département fédéral
 
 des finances et des douanes concernant l’impôt anticipé, no 1a du
-20 novembre 194469, no 2 du 30 juin 194470, no 3 du 21 janvier 194671
-et no 4b du 19 décembre 195172, ainsi que l’ordonnance du 31 août
-1945 tendant à garantir les droits du fisc en matière d’assurance73.
+20 novembre 194470, no 2 du 30 juin 194471, no 3 du 21 janvier 194672
+et no 4b du 19 décembre 195173, ainsi que l’ordonnance du 31 août
+1945 tendant à garantir les droits du fisc en matière d’assurance74.
+
+69
+70
+71
+72
+73
+74
+
+32
+
+Abrogé par le ch. II 4 de l’annexe à l’O du 14 août 2013 sur le calcul dans le temps de
+l’impôt fédéral direct, avec effet au 1er janv. 2014 (RO 2013 2773).
+[RS 6 341]
+[RS 6 343]
+[RS 6 345]
+[RO 1951 1282]
+[RS 6 350]
+
+Impôt anticipé. O
+
+642.211
 
 Dispositions finales de la modification du
-22 novembre 200074
+22 novembre 200075
 1 Les nouvelles dispositions s’appliquent aux prestations imposables
 
 échéant après le 31 décembre 2000. L’art. 24a s’applique lorsque le
@@ -2147,38 +2130,26 @@ délai de l’art. 4a, al. 2, de la loi échoit après le 31 décembre 2000.
 hypothécaires et les lettres de rentes émises en série après le 31 décembre 2000.
 
 Dispositions transitoires de la modification du
-15 octobre 200875
+15 octobre 200876
 La présente modification s’applique aux prestations imposables
 échues après le 31 décembre 2008.
 
-69
-70
-71
-72
-73
-74
-75
+Disposition transitoire de la modification du 18 juin 201077
+Les dispositions modifiées s’appliquent aux prestations imposables
+échéant après le 31 juillet 2010.
 
-[RS 6 341]
-[RS 6 343]
-[RS 6 345]
-[RO 1951 1282]
-[RS 6 350]
+75
+76
+77
+
 RO 2000 2994
 RO 2008 5073
+RO 2010 2963
 
 33
 
 642.211
 
-Impôts
-
-Disposition transitoire de la modification du 18 juin 201076
-Les dispositions modifiées s’appliquent aux prestations imposables
-échéant après le 31 juillet 2010.
-
-76
-
 34
 
-RO 2010 2963
+Impôts
