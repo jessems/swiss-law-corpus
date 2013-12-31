@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII D/13/2"
 title: "Vollziehungsverordnung zum kantonalen Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/37109/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/37111/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7365"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ VIII D/13/2
 Vollziehungsverordnung zum kantonalen Gesetz über
 Ergänzungsleistungen zur Alters-, Hinterlassenen- und
 Invalidenversicherung
-Vom 27. November 2007 (Stand 1. Januar 2013)
+Vom 27. November 2007 (Stand 1. Januar 2014)
 
 Der Regierungsrat,
 gestützt auf die Artikel 2, 4, 6 und 7 des Gesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung 1),
@@ -37,6 +37,9 @@ Persönliche Auslagen für Heimbewohner
 Bei Aufenthalt in einem Alters-, Pflege- oder Invalidenheim werden als Bei träge pro Jahr für persönliche Auslagen 5448 Franken anerkannt. *
 a. * ……
 b. * ……
+2
+Für Kinder und Jugendliche werden die persönlichen Auslagen bis maximal
+5448 Franken pro Jahr bedarfsgerecht festgesetzt (Nebenkostenbudget). *
 
 2. Krankheits- und Behinderungskosten
 2.1. Allgemeine Bestimmungen
@@ -63,9 +66,10 @@ SBE X/6 414
 VIII D/13/2
 3
 
-Fällt die jährliche Ergänzungsleistung für den Berechtigten oder für einzelne Familienangehörige dahin, so hat die Ermittlung der zu vergütenden Kosten nach Absatz 1 zu erfolgen. Das Gleiche gilt bei Wohnsitzverlegung des
-Berechtigten, wenn der alte und der neue Wohnsitzkanton für die zeitlich
-massgebenden Kosten voneinander abweichende Kriterien nach den Absätzen 1 und 2 anwenden.
+Fällt die jährliche Ergänzungsleistung für den Berechtigten oder für einzelne Familienangehörige dahin, so hat die Ermittlung der zu vergütenden
+Kosten nach Absatz 1 zu erfolgen. Das Gleiche gilt bei Wohnsitzverlegung
+des Berechtigten, wenn der alte und der neue Wohnsitzkanton für die zeitlich massgebenden Kosten voneinander abweichende Kriterien nach den
+Absätzen 1 und 2 anwenden.
 Art. 4
 
 Einreichung der Originalbelege
@@ -232,7 +236,8 @@ ebenfalls vergütet.
 VIII D/13/2
 3
 
-Kosten für Leistungen privater Träger werden vergütet, soweit sie den Kosten öffentlicher oder gemeinnütziger Träger entsprechen.
+Kosten für Leistungen privater Träger werden vergütet, soweit sie den
+Kosten öffentlicher oder gemeinnütziger Träger entsprechen.
 4
 Ausgewiesene Kosten für die notwendige Hilfe und Betreuung im Haushalt
 werden bis höchstens 4800 Franken pro Kalenderjahr vergütet, wenn die Hilfe von einer Person erbracht wird, welche:
@@ -247,37 +252,31 @@ Stunde berücksichtigt.
 Ein Anspruch auf einen Assistenzbeitrag der IV geht den Ansprüchen gemäss den Absätzen 1–5 vor. *
 Art. 14
 
-Kosten für direkt angestelltes Pflegepersonal
+Kosten für direkt angestelltes Pflegepersonal und von Leistungen Familienangehöriger *
 
 1
 
 Zu Hause wohnenden Bezügern mit einer Hilflosenentschädigung für
-schwere oder mittelschwere Hilflosigkeit werden die Kosten für direkt angestelltes Pflegepersonal nur für den Teil der Pflege und Betreuung vergütet,
-der nicht durch eine anerkannte Spitexorganisation im Sinne von Artikel 51
-KVV erbracht werden kann.
-2
-Der Spitex-Kantonalverband Glarus legt die Pflege und Betreuung, die im
-konkreten Fall nicht von einer anerkannten Spitexorganisation erbracht werden kann, und das Anforderungsprofil der anzustellenden Person fest. Wird
-der Spitex-Kantonalverband Glarus nicht beigezogen oder werden dessen
-Vorgaben nicht eingehalten, so werden die Kosten nicht vergütet.
-3
-Ein Anspruch auf einen Assistenzbeitrag der IV geht den Ansprüchen gemäss den Absätzen 1 und 2 vor. *
-Art. 15
-
-Kosten für Pflege und Betreuung durch Familienangehörige
-
-1
-
-Kosten für Pflege und Betreuung, die durch Familienangehörige erbracht
-wird, werden nur vergütet, wenn die betreffenden Familienangehörigen:
+schwere oder mittelschwere Hilflosigkeit werden die Kosten nur für den Teil
+der Pflege und Betreuung vergütet, der nicht durch eine anerkannte Spitex organisation im Sinne von Artikel 51 KVV erbracht werden kann. *
+1a
+Erbringen Familienangehörige derartige Pflege- und Betreuungsleistungen, werden diese nur vergütet, wenn die betreffenden Familienangehörigen: *
 a.
-nicht in der EL-Berechnung eingeschlossen sind und
+nicht in der EL-Berechnung eingeschlossen sind; und
 b.
 durch die Pflege und Betreuung eine länger dauernde, wesentliche Erwerbseinbusse erleiden.
 2
-Die Kosten werden höchstens im Umfang des Erwerbsausfalls vergütet.
+Der Spitex-Kantonalverband Glarus legt den Umfang der Pflege und
+Betreuung sowie das Anforderungsprofil der Betreuungsperson im konkreten Fall fest. Wird dieser Verband nicht beigezogen oder werden dessen
+Vorgaben nicht eingehalten, werden die Kosten nicht vergütet. *
+2a
+Die Kosten werden höchstens im Umfang des Erwerbsausfalls vergütet. *
 3
-Ein Anspruch auf einen Assistenzbeitrag der IV geht den Ansprüchen gemäss den Absätzen 1 und 2 vor. *
+Ein Anspruch auf einen Assistenzbeitrag der IV geht den Ansprüchen gemäss diesem Artikel vor. *
+Art. 15 *
+
+……
+
 Art. 16
 
 Kosten für Hilfe, Pflege und Betreuung von behinderten Personen in Tagesstrukturen
@@ -289,11 +288,13 @@ vergütet, wenn:
 a.
 sich die behinderte Person mehr als fünf Stunden pro Tag dort aufhält;
 und
+b.
+die Tagesstruktur von einem öffentlichen oder gemeinnützigen privaten Träger betrieben wird.
 5
 
 VIII D/13/2
-die Tagesstruktur von einem öffentlichen oder gemeinnützigen privaten Träger betrieben wird.
 2
+
 Angerechnet werden Kosten bis höchstens 45 Franken pro Tag, an dem
 sich die behinderte Person in der Tagesstruktur aufgehalten hat.
 3
@@ -304,9 +305,7 @@ pro Monat;
 b.
 bei Heimaufenthalt mit EL-Berechnung nach Artikel 10 Absatz 2 ELG.
 4
-Ein Anspruch auf einen Assistenzbeitrag der IV geht den Ansprüchen gemäss den Absätzen 1-3 vor. *
-b.
-
+Ein Anspruch auf einen Assistenzbeitrag oder auf eine Hilflosenentschädigung der IV geht den Ansprüchen gemäss den Absätzen 1–3 vor. *
 Art. 17
 
 Transportkosten
@@ -339,12 +338,7 @@ Bezügerinnen und Bezüger von Ergänzungsleistungen haben im Rahmen
 von Artikel 14 Absatz 1 Buchstabe f ELG Anspruch auf die Vergütung der
 Anschaffungskosten oder auf die leihweise Abgabe der im Anhang 2 aufgeführten Hilfsmittel oder Hilfsgeräte (Pflegehilfsgeräte und Behandlungsgeräte). Die im Anhang 2 mit * bezeichneten Hilfsmittel und Hilfsgeräte werden
 nur leihweise abgegeben. Die Liste über die Hilfsmittel im Anhang 2 ist abschliessend.
-
-6
-
-VIII D/13/2
 2
-
 Bezügerinnen und Bezüger von Ergänzungsleistungen haben zudem Anspruch auf eine Vergütung in Höhe eines Drittels des Kostenbeitrages der
 AHV bei Hilfsmitteln:
 a.
@@ -353,7 +347,11 @@ von Hilfsmitteln durch die Altersversicherung (HVA) aufgeführt sind;
 und
 b.
 an welche die AHV einen Kostenbeitrag geleistet hat.
+6
+
+VIII D/13/2
 3
+
 Ein Anspruch auf Vergütung der Kosten besteht nur, soweit die Hilfsmittel
 nicht aufgrund der Bestimmungen der AHV, der IV oder der Krankenversicherung abgegeben werden. Die Pflegehilfs- und Behandlungsgeräte nach
 Abschnitt II des Anhanges 2 werden nur für die Hauspflege leihweise abgegeben.
@@ -381,7 +379,8 @@ Abgabe aus IV-Depots und Rücknahme
 
 1
 
-Ist das leihweise abzugebende Hilfsmittel oder Hilfsgerät in einem IV-Depot vorhanden, so besteht kein Anspruch auf die Abgabe eines neuen Gerätes.
+Ist das leihweise abzugebende Hilfsmittel oder Hilfsgerät in einem IV-Depot
+vorhanden, so besteht kein Anspruch auf die Abgabe eines neuen Gerätes.
 2
 Für die Rücknahme, Einlagerung und Weiterverwendung leihweise abgegebener Hilfsmittel oder Hilfsgeräte sind die Vorschriften der Invalidenversicherung massgebend.
 
@@ -390,6 +389,7 @@ Art. 21
 1
 
 Die Ausgleichskasse Glarus erlässt die erforderlichen administrativen Weisungen. *
+
 7
 
 VIII D/13/2
@@ -447,7 +447,8 @@ anhand des Landesindexes der Konsumentenpreise indexiert (Stand
 einer Veränderung um mehr als 5 Punkte des Standes per Ende Oktober jeweils auf den 1. Januar des Folgejahres.
 3.
 Beiträge an die berechtigten Pflegekosten werden nur ausgerichtet,
-soweit die Krankenversichererbeiträge diese nicht decken und höchstens bis zur Höhe der maximalen Pflegekostenbeteiligung der Versicherten (Art. 25a Abs. 5 KVG). Als berechtigt gelten die effektiven Pflegekosten bis zum Maximalwert von 0.84 Franken je Pflegeminute.
+soweit die Krankenversichererbeiträge diese nicht decken und höchstens bis zur Höhe der maximalen Pflegekostenbeteiligung der Versicherten (Art. 25a Abs. 5 KVG). Als berechtigt gelten die effektiven
+Pflegekosten bis zum Maximalwert von 0.84 Franken je Pflegeminute.
 
 8
 
@@ -939,6 +940,96 @@ totalrevidiert
 
 SBE XII/5
 
+29.10.2013
+
+01.01.2014
+
+Art. 2 Abs. 2
+
+eingefügt
+
+SBE 2013 39
+
+29.10.2013
+
+01.01.2014
+
+Art. 14
+
+Sachüberschrift geänd.
+
+SBE 2013 39
+
+29.10.2013
+
+01.01.2014
+
+Art. 14 Abs. 1
+
+geändert
+
+SBE 2013 39
+
+29.10.2013
+
+01.01.2014
+
+Art. 14 Abs. 1a
+
+eingefügt
+
+SBE 2013 39
+
+29.10.2013
+
+01.01.2014
+
+Art. 14 Abs. 2
+
+geändert
+
+SBE 2013 39
+
+29.10.2013
+
+01.01.2014
+
+Art. 14 Abs. 2a
+
+eingefügt
+
+SBE 2013 39
+
+29.10.2013
+
+01.01.2014
+
+Art. 14 Abs. 3
+
+geändert
+
+SBE 2013 39
+
+29.10.2013
+
+01.01.2014
+
+Art. 15
+
+aufgehoben
+
+SBE 2013 39
+
+03.07.2014
+
+01.01.2014
+
+Art. 16 Abs. 4
+
+geändert
+
+SBE 2014 32
+
 12
 
 VIII D/13/2
@@ -1053,6 +1144,16 @@ Art. 2 Abs. 1, b.
 aufgehoben
 
 SBE XII/5
+
+Art. 2 Abs. 2
+
+29.10.2013
+
+01.01.2014
+
+eingefügt
+
+SBE 2013 39
 
 Art. 4 Abs. 1
 
@@ -1214,6 +1315,56 @@ eingefügt
 
 SBE XII/3 207
 
+Art. 14
+
+29.10.2013
+
+01.01.2014
+
+Sachüberschrift geänd.
+
+SBE 2013 39
+
+Art. 14 Abs. 1
+
+29.10.2013
+
+01.01.2014
+
+geändert
+
+SBE 2013 39
+
+Art. 14 Abs. 1a
+
+29.10.2013
+
+01.01.2014
+
+eingefügt
+
+SBE 2013 39
+
+Art. 14 Abs. 2
+
+29.10.2013
+
+01.01.2014
+
+geändert
+
+SBE 2013 39
+
+Art. 14 Abs. 2a
+
+29.10.2013
+
+01.01.2014
+
+eingefügt
+
+SBE 2013 39
+
 Art. 14 Abs. 3
 
 15.11.2011
@@ -1223,6 +1374,26 @@ Art. 14 Abs. 3
 eingefügt
 
 SBE XII/3 207
+
+Art. 14 Abs. 3
+
+29.10.2013
+
+01.01.2014
+
+geändert
+
+SBE 2013 39
+
+Art. 15
+
+29.10.2013
+
+01.01.2014
+
+aufgehoben
+
+SBE 2013 39
 
 Art. 15 Abs. 3
 
@@ -1243,6 +1414,29 @@ Art. 16 Abs. 4
 eingefügt
 
 SBE XII/3 207
+
+13
+
+VIII D/13/2
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 16 Abs. 4
+
+03.07.2014
+
+01.01.2014
+
+geändert
+
+SBE 2014 32
 
 Art. 17 Abs. 2
 
@@ -1323,19 +1517,6 @@ Art. A1-1
 totalrevidiert
 
 SBE XI/4 286
-
-13
-
-VIII D/13/2
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. A1-1
 
