@@ -1,27 +1,23 @@
 ---
 jurisdiction: "SZ"
 number: "217.110"
-title: "Kantonale Vollzugsverordnung zum Schweizerischen Obligationenrecht und zu den dazugehörenden Ergänzungs- und Ausführungserlassen"
+title: "Einführungsgesetz zum Schweizerischen Obligationenrecht"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/83699/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83709/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16949"
 format: "pdf-layout"
 ---
 
-# Kantonale Vollzugsverordnung zum Schweizerischen Obligationenrecht und zu den dazugehörenden Ergänzungs- und Ausführungserlassen[^1]
+# Einführungsgesetz zum Schweizerischen Obligationenrecht (EGzOR)[^1]
 
 (Vom 25. Oktober 1974)
 
-Der Kantonsrat des Kantons Schwyz,
-
-gestützt auf § 40 Buchstabe h der Kantonsverfassung,[^2]
-
-beschliesst:
+Der Kantonsrat des Kantons Schwyz beschliesst:
 
 # I. Zuständige Behörden
 
-###### § 1[^3] 1. Verwaltungsbehörden – a) Regierungsrat
+###### § 1[^2] 1. Verwaltungsbehörden – a) Regierungsrat
 
 Der Regierungsrat ist die zuständige Behörde für:
 
@@ -35,20 +31,20 @@ Der Regierungsrat ist die zuständige Behörde für:
 - 8. die Wahl des Handelsregisterführers und seines Stellvertreters (Art. 927 Abs. 3 OR);
 - 9. die Aufsicht über das kantonale Handelsregister (Art. 927 Abs. 3 OR);
 - 10. die Ausfällung der in Art. 1155 Abs. 2 OR vorgesehenen Ordnungsbusse;
-- 11. die Allgemeinverbindlicherklärung von Rahmenmietverträgen sowie deren Ausserkraftsetzung (Art. 7 Abs. 2 und 14 Abs.1 GRA).[^4]
+- 11. die Allgemeinverbindlicherklärung von Rahmenmietverträgen sowie deren Ausserkraftsetzung (Art. 7 Abs. 2 und 14 Abs.1 GRA).[^3]
 
-###### § 1a[^5] b) Departement
+###### § 1a[^4] b) Departement
 
 Das vom Regierungsrat bezeichnete Departement ist zuständig für:
 
 - 1. die Bewilligung und Beaufsichtigung der berufsmässigen Ehe- und Partnerschaftsvermittlung von Personen oder an Personen aus dem Ausland (Art. 406c OR).
 - 2. die Bewilligung zur Gewährung und Vermittlung von Konsumkrediten (Art. 39 KKG).
 
-###### § 2[^6] 2. Richterliche Behörden
+###### § 2[^5] 2. Richterliche Behörden
 
-Zuständigkeit und Verfahren für gerichtliche Entscheidungen beurteilen sich nach der Justizverordnung und der Schweizerischen Zivilprozessordnung, soweit nichts anderes bestimmt ist.
+Zuständigkeit und Verfahren für gerichtliche Entscheidungen beurteilen sich nach dem Justizgesetz und der Schweizerischen Zivilprozessordnung, soweit nichts anderes bestimmt ist.
 
-###### § 3[^7] Summarisches Verfahren
+###### § 3[^6] Summarisches Verfahren
 
 Das Bezirksgericht beurteilt einzelrichterlich im summarischen Verfahren aufgrund des Obligationenrechts nebst den in Art. 250 ZPO erwähnten Angelegenheiten:
 
@@ -61,13 +57,13 @@ Das Bezirksgericht beurteilt einzelrichterlich im summarischen Verfahren aufgrun
 - g) Kraftloserklärung von Wertpapieren (namentlich Art. 971, 977 Abs. 1, 1072 OR; Art. 13 des Bundesgesetzes über den Versicherungsvertrag);
 - h) Widerruf der Vollmachten des Vertreters der Anleihensgläubiger (Art. 1162 Abs. 3 OR).
 
-###### § 4[^8]
+###### § 4[^7]
 
-###### § 5[^9]
+###### § 5[^8]
 
-###### § 5<sup>bis</sup>[^10]
+###### § 5<sup>bis</sup>[^9]
 
-###### § 6[^11] 3. Andere Instanzen
+###### § 6[^10] 3. Andere Instanzen
 
 Der Wechsel- und Checkprotest wird durch den Betreibungsbeamten erhoben (Art. 1035, 1098 Abs. 1, 1143 Abs. 1 Ziff. 9 OR).
 
@@ -99,7 +95,7 @@ Der Wechsel- und Checkprotest wird durch den Betreibungsbeamten erhoben (Art. 10
 
 <sup>5</sup> Nach dem erfolgten dritten und letzten Ausruf schlägt der Ausrufer dem Bieter, der das höchste Angebot gemacht hat, den Steigerungsgegenstand zu.
 
-# Ill. Miete und Pacht[^12]
+# Ill. Miete und Pacht[^11]
 
 ###### § 10 1. Schlichtungsbehörden – a) Organisation
 
@@ -119,7 +115,7 @@ Der Wechsel- und Checkprotest wird durch den Betreibungsbeamten erhoben (Art. 10
 
 <sup>2</sup> Der Sekretär kann mit beratender Stimme an den Verhandlungen teilnehmen.
 
-###### § 13[^13] d) Zuständigkeit
+###### § 13[^12] d) Zuständigkeit
 
 <sup>1</sup> Die Schlichtungsstelle ist in den vom Bundesrecht bezeichneten Fällen zuständig.
 
@@ -137,9 +133,9 @@ Die Kosten der Schlichtungsbehörde trägt der Bezirk.
 
 Das Volkswirtschaftsdepartement
 
-- a) vollzieht das Bundesgesetz über Rahmenmietverträge und deren Allgemeinverbindlicherklärung, soweit diese Vollzugsverordnung und das Bundesgesetz nichts anderes vorsehen;
+- a) vollzieht das Bundesgesetz über Rahmenmietverträge und deren Allgemeinverbindlicherklärung, soweit dieses Gesetz und das Bundesgesetz nichts anderes vorsehen;
 - b) genehmigt Formulare zur Mitteilung von Kündigungen sowie Mietzinserhöhungen und anderen einseitigen Vertragsänderungen (Art. 266l und 269d OR);
-- c) erstellt nach Anhörung des Vermieter- und des Mieterverbandes Formulare zur Mitteilung von Kündigungen sowie Mietzinserhöhungen und anderen einseitigen Vertragsänderungen (Art. 9 und 19 VMWG[^14]);
+- c) erstellt nach Anhörung des Vermieter- und des Mieterverbandes Formulare zur Mitteilung von Kündigungen sowie Mietzinserhöhungen und anderen einseitigen Vertragsänderungen (Art. 9 und 19 VMWG[^13]);
 - d) veröffentlicht periodisch die Zusammensetzung der Schlichtungsbehörden (Art. 22 Abs. 2 VMWG );
 - e) sorgt für die Weiterbildung der Mitglieder der Schlichtungsbehörden;
 - f) erstattet dem Eidgenössischen Volkswirtschaftsdepartement Bericht über die Tätigkeit der Schlichtungsbehörden (Art. 23 Abs. 1 VMWG).
@@ -148,48 +144,50 @@ Das Volkswirtschaftsdepartement
 
 Die richterlichen Behörden lassen dem eidgenössischen und dem kantonalen Volkswirtschaftsdepartement je ein Doppel ihrer Urteile über angefochtene Mietzinse und andere Forderungen aus Mietvertrag zukommen (Art. 23 Abs. 2 VMWG).
 
-###### § 18[^15]
+###### § 18[^14]
 
-###### § 18a[^16]
+###### § 18a[^15]
 
-###### § 18b[^17]
+###### § 18b[^16]
 
-###### § 18c[^18]
+###### § 18c[^17]
 
-###### § 18d[^19]
+###### § 18d[^18]
 
-###### § 18e[^20]
+###### § 18e[^19]
 
-# IV. Bestimmungen zu den Ergänzungs- und Ausführungserlassen 21
+# IV. Bestimmungen zu den Ergänzungs- und Ausführungserlassen 20
 
-###### § 19[^22] 1. Zuständigkeit – a) Kantonsgericht als einzige Instanz
+###### § 19[^21] 1. Zuständigkeit – a) Kantonsgericht als einzige Instanz
 
 Das Kantonsgericht ist einzige kantonale Instanz gemäss Art. 5 der Schweizerischen Zivilprozessordnung.
 
-###### § 20[^23]
+###### § 20[^22]
 
-###### § 20a[^24]
+###### § 20a[^23] c) Verwaltungsgericht
 
-###### § 21[^25]
+Das Verwaltungsgericht beurteilt als einzige Instanz Beschwerden gegen Verfügungen des kantonalen Handelsregisters.
 
-###### § 22[^26]
+###### § 21[^24]
 
-# V. Reisenden- und Marktgewerbe[^27]
+###### § 22[^25]
 
-###### § 22a[^28] Zuständige Behörde
+# V. Reisenden- und Marktgewerbe[^26]
+
+###### § 22a[^27] Zuständige Behörde
 
 Die vom Regierungsrat bezeichnete Amtsstelle
 
-- a) ist die zuständige kantonale Behörde nach dem Bundesgesetz über das Gewerbe der Reisenden vom 23. März 2001;[^29]
+- a) ist die zuständige kantonale Behörde nach dem Bundesgesetz über das Gewerbe der Reisenden vom 23. März 2001;[^28]
 - b) vollzieht die für das Reisenden- und Schaustellergewerbe sowie für Zirkusse geltenden Vorschriften der Bundesgesetzgebung, soweit diese nicht den Bund als zuständig erklärt.
 
-###### § 22b[^30] Marktaufsicht
+###### § 22b[^29] Marktaufsicht
 
 <sup>1</sup> Der Gemeinderat beaufsichtigt das Marktgewerbe. Die Polizeiorgane vollziehen die Aufsicht.
 
 <sup>2</sup> Er bewilligt die Ansetzung von Jahr-, Monats- und Wochenmärkten und legt unter Vorbehalt der Zustimmung der Strassenträger und Grundeigentümer das Marktgelände fest.
 
-<sup>3</sup> Er erlässt nach Massgabe des Bundesgesetzes über den Binnenmarkt vom 6. Oktober 1995[^31] ein Marktreglement, das der Genehmigung des Regierungsrates bedarf. Darin regelt er namentlich:
+<sup>3</sup> Er erlässt nach Massgabe des Bundesgesetzes über den Binnenmarkt vom 6. Oktober 1995[^30] ein Marktreglement, das der Genehmigung des Regierungsrates bedarf. Darin regelt er namentlich:
 
 - a) die Marktorganisation;
 - b) die Standplatzbenutzung;
@@ -197,30 +195,28 @@ Die vom Regierungsrat bezeichnete Amtsstelle
 - d) die Benutzungsgebühren;
 - e) die Verwaltungsmassnahmen.
 
-# VI. Schlussbestimmungen[^32]
+# VI. Schlussbestimmungen[^31]
 
-###### § 23[^33] 1. Kompetenzdelegation
+###### § 23[^32]
 
-Der Regierungsrat ist ermächtigt, diese Verordnung jeweiligen Änderungen des Schweizerischen Obligationenrechts und der dazugehörenden Ergänzungs- und Ausführungserlasse anzupassen.
+###### § 24[^33] 2. Referendum, Genehmigung
 
-###### § 24[^34] 2. Referendum, Genehmigung
-
-<sup>1</sup> Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung unterstellt.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Der Regierungsrat holt die Genehmigung des Bundesrates ein.
 
-###### § 25[^35][^36] 3. Veröffentlichung, Aufhebung bisherigen Rechts
+###### § 25[^34][^35] 3. Veröffentlichung, Aufhebung bisherigen Rechts
 
-<sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und nach Inkraftsetzung durch den Regierungsrat[^37] in die Gesetzsammlung aufgenommen.
+<sup>1</sup> Dieses Gesetz wird im Amtsblatt veröffentlicht und nach Inkraftsetzung durch den Regierungsrat in die Gesetzsammlung aufgenommen.[^36]
 
-<sup>2</sup> Auf den Zeitpunkt des Inkrafttretens wird die Vollzugsverordnung vom 29. Juni 1971 zum Schweizerischen Obligationenrecht und den dazugehörenden Ergänzungs- und Ausführungserlassen[^38] aufgehoben.
+<sup>2</sup> Auf den Zeitpunkt des Inkrafttretens wird die Vollzugsverordnung vom 29. Juni 1971 zum Schweizerischen Obligationenrecht und den dazugehörenden Ergänzungs- und Ausführungserlassen[^37] aufgehoben.
 
 <sup>3</sup> Auf den Zeitpunkt des Inkrafttretens der Änderung vom 4. September 1996 werden aufgehoben:
 
-- a) Kantonale Vollzugsverordnung zu den Bundesgesetzen über das Urheberrecht, den gewerblichen Rechtsschutz, den unlauteren Wettbewerb und die Kartelle vom 10. September 1970;[^39]
-- b) Regierungsratsbeschluss über den Vollzug des Bundesgesetzes über die Anlagefonds vom 24. April 1967.[^40]
+- a) Kantonale Vollzugsverordnung zu den Bundesgesetzen über das Urheberrecht, den gewerblichen Rechtsschutz, den unlauteren Wettbewerb und die Kartelle vom 10. September 1970;[^38]
+- b) Regierungsratsbeschluss über den Vollzug des Bundesgesetzes über die Anlagefonds vom 24. April 1967.[^39]
 
-###### § 26[^41] 4. Übergangsbestimmungen zur Änderung vom 10. Juli 1990
+###### § 26[^40] 4. Übergangsbestimmungen zur Änderung vom 10. Juli 1990
 
 <sup>1</sup> Vor dem 10. Juli 1990 eingeleitete Verfahren werden nach den bisherigen Bestimmungen beendet.
 
@@ -228,49 +224,48 @@ Der Regierungsrat ist ermächtigt, diese Verordnung jeweiligen Änderungen des S
 
 ## Übergangsbestimmung zur Änderung vom 4. September 1996
 
-<sup>1</sup> Die vierjährige Amtsdauer nach § 11 gilt ab der nächsten Gesamtneuwahl der Schlichtungsbehörden. Vizepräsidenten und Sekretäre sind auf den Zeitpunkt des Inkrafttretens[^42] dieser Änderung einzusetzen.
+<sup>1</sup> Die vierjährige Amtsdauer nach § 11 gilt ab der nächsten Gesamtneuwahl der Schlichtungsbehörden. Vizepräsidenten und Sekretäre sind auf den Zeitpunkt des Inkrafttretens[^41] dieser Änderung einzusetzen.
 
 <sup>2</sup> Die im Zeitpunkt des Inkrafttretens dieser Änderung hängigen Verfahren werden von den nach bisherigem Recht zuständigen Behörden in Anwendung des neuen Rechts erledigt.
 
-[^1]: GS 16-549 mit Änderungen vom 14. September 1978 (EG zum ZGB, GS 17-97), vom 28. April 1983 (GS 17-426), vom 16. März 1988 (GS 17-765), vom 10. Juli 1990 (GS 18-63), vom 9. Dezember 1992 (GS 18-324), vom 4. September 1996 (GS 19-146, GS 19-149), vom 27. Oktober 1999 (GS 19-447), vom 18. September 2001 (GS 20-179), vom 12. März 2008 (GS 22-4), vom 22. Dezember 2009 (GS 22-88) und vom 18. November 2009 (Justizverordnung, GS 22-82u).
-[^2]: SRSZ 100.000.
-[^3]: Überschrift in der Fassung vom 27. Oktober 1999; Ziffer 1 aufgehoben am 10. Juli 1990; Ziffer 10 in der Fassung vom 22. Dezember 2009 und Zifffer 11 neu eingefügt am 4. September 1996.
-[^4]: SR 211.213.15.
-[^5]: Fassung vom 18. September 2001.
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 16-549 mit Änderungen vom 14. September 1978 (EG zum ZGB, GS 17-97), vom 28. April 1983 (GS 17-426), vom 16. März 1988 (GS 17-765), vom 10. Juli 1990 (GS 18-63), vom 9. Dezember 1992 (GS 18-324), vom 4. September 1996 (GS 19-146, GS 19-149), vom 27. Oktober 1999 (GS 19-447), vom 18. September 2001 (GS 20-179), vom 12. März 2008 (GS 22-4), vom 22. Dezember 2009 (GS 22-88), vom 18. November 2009 (Justizverordnung, GS 22-82u) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^2]: Überschrift in der Fassung vom 27. Oktober 1999; Ziffer 1 aufgehoben am 10. Juli 1990; Ziffer 10 in der Fassung vom 22. Dezember 2009 und Ziffer 11 neu eingefügt am 4. September 1996.
+[^3]: SR 211.213.15.
+[^4]: Fassung vom 18. September 2001.
+[^5]: Fassung vom 18. November 2009.
 [^6]: Fassung vom 18. November 2009.
-[^7]: Fassung vom 18. November 2009.
+[^7]: Aufgehoben am 18. November 2009.
 [^8]: Aufgehoben am 18. November 2009.
-[^9]: Aufgehoben am 18. November 2009.
-[^10]: Aufgehoben am 27. Oktober 1999.
-[^11]: Abs. 1 am 9. Dezember 1992 aufgehoben.
-[^12]: Abschnitt III. in der Fassung vom 4. September 1996.
-[^13]: Abs. 1 in der Fassung vom 18. November 2009.
-[^14]: SR 221.213.11.
+[^9]: Aufgehoben am 27. Oktober 1999.
+[^10]: Abs. 1 am 9. Dezember 1992 aufgehoben.
+[^11]: Abschnitt III. in der Fassung vom 4. September 1996.
+[^12]: Abs. 1 in der Fassung vom 18. November 2009.
+[^13]: SR 221.213.11.
+[^14]: Aufgehoben am 18. November 2009.
 [^15]: Aufgehoben am 18. November 2009.
 [^16]: Aufgehoben am 18. November 2009.
 [^17]: Aufgehoben am 18. November 2009.
 [^18]: Aufgehoben am 18. November 2009.
 [^19]: Aufgehoben am 18. November 2009.
-[^20]: Aufgehoben am 18. November 2009.
-[^21]: Abschnitt IV. neu eingefügt am 4. September 1996.
-[^22]: Fassung vom 18. November 2009.
-[^23]: Aufgehoben am 18. November 2009.
+[^20]: Abschnitt IV. neu eingefügt am 4. September 1996.
+[^21]: Fassung vom 18. November 2009.
+[^22]: Aufgehoben am 18. November 2009.
+[^23]: Neu eingefügt am 22. Dezember 2009.
 [^24]: Aufgehoben am 18. November 2009.
 [^25]: Aufgehoben am 18. November 2009.
-[^26]: Aufgehoben am 18. November 2009.
+[^26]: Neu eingefügt am 12. März 2008.
 [^27]: Neu eingefügt am 12. März 2008.
-[^28]: Neu eingefügt am 12. März 2008.
-[^29]: SR 943.1.
-[^30]: Neu eingefügt am 12. März 2008.
-[^31]: SR 943.02.
-[^32]: Fassung vom 12. März 2008.
-[^33]: IV. und §§ 19, 20, 21 Abs. 1 u. 2 und 22 wurden zu V. und §§ 23, 24, 25 Abs. 1 u. 2 und 26 (Änderung vom 4. September 1996).
+[^28]: SR 943.1.
+[^29]: Neu eingefügt am 12. März 2008.
+[^30]: SR 943.02.
+[^31]: Fassung vom 12. März 2008.
+[^32]: Aufgehoben am 17. Dezember 2013.
+[^33]: IV. und §§ 19, 20, 21 Abs. 1 u. 2 und 22 wurden zu V. und §§ 23, 24, 25 Abs. 1 u. 2 und 26 (Änderung vom 4. September 1996); Abs. 1 in der Fassung vom 17. Dezember 2013.
 [^34]: IV. und §§ 19, 20, 21 Abs. 1 u. 2 und 22 wurden zu V. und §§ 23, 24, 25 Abs. 1 u. 2 und 26 (Änderung vom 4. September 1996).
-[^35]: IV. und §§ 19, 20, 21 Abs. 1 u. 2 und 22 wurden zu V. und §§ 23, 24, 25 Abs. 1 u. 2 und 26 (Änderung vom 4. September 1996).
-[^36]: Abs. 3 neu eingefügt am 4. September 1996.
-[^37]: Am 1. Januar 1975 in Kraft getreten (GS 16-614); Änderungen vom 16. März 1988 am 1. Feb-ruar 1989 (GS 17-765), vom 4. September 1996 am 1. Januar 1997 (Abl 1996 1571), vom 27. Oktober 1999 am 1. Januar 2000 (Abl 1999 1846), vom 18. September 2001 am 1. Januar 2004 (Abl 2003 1666), vom 12. März 2008 am 22. April 2008 (Abl 2008 1058), vom 22. Dezember 2009 am 1. Januar 2010 (Abl 2010 4) und vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508).
-[^38]: GS 16-63, 108.
-[^39]: GS 15-781.
-[^40]: GS 15-398.
-[^41]: IV. und §§ 19, 20, 21 Abs. 1 u. 2 und 22 wurden zu V. und §§ 23, 24, 25 Abs. 1 u. 2 und 26 (Änderung vom 4. September 1996).
-[^42]: Am 1. Januar 1997 in Kraft getreten (Abl 1996 1571).
+[^35]: Abs. 3 neu eingefügt am 4. September 1996; Abs. 1 in der Fassung vom 17. Dezember 2013.
+[^36]: Am 1. Januar 1975 in Kraft getreten (GS 16-614); Änderungen vom 16. März 1988 am 1. Februar 1989 (GS 17-765), vom 4. September 1996 am 1. Januar 1997 (Abl 1996 1571), vom 27. Oktober 1999 am 1. Januar 2000 (Abl 1999 1846), vom 18. September 2001 am 1. Januar 2004 (Abl 2003 1666), vom 12. März 2008 am 22. April 2008 (Abl 2008 1058), vom 22. Dezember 2009 am 1. Januar 2010 (Abl 2010 4), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^37]: GS 16-63, 108.
+[^38]: GS 15-781.
+[^39]: GS 15-398.
+[^40]: IV. und §§ 19, 20, 21 Abs. 1 u. 2 und 22 wurden zu V. und §§ 23, 24, 25 Abs. 1 u. 2 und 26 (Änderung vom 4. September 1996).
+[^41]: Am 1. Januar 1997 in Kraft getreten (Abl 1996 1571).
