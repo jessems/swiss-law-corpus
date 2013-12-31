@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "213.401"
 title: "Verordnung über die Ersterfassung und Führung des Grundbuchs mittels Informatik"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/85034/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/85039/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17236"
 format: "pdf-layout"
 ---
@@ -134,19 +134,19 @@ Im Rahmen der Möglichkeiten, welche das informatisierte Grundbuch im Kanton Sch
 
 # IV. Übergangs- und Schlussbestimmungen
 
-###### § 16 Bestand bisherigen Rechts
+###### § 16[^14] Bestand bisherigen Rechts
 
 <sup>1</sup> Das Papiergrundbuch wird bis zu seiner Ablösung nach bisherigem Recht weitergeführt.
 
-<sup>2</sup> Die Bestimmungen der Verordnung über die Bereinigung der dinglichen Rechte, die Anlage und Führung des eidgenössischen Grundbuchs,[^14] insbesondere §§ 49 ff., finden sinngemäss auf das informatisierte Grundbuch Anwendung.
+<sup>2</sup> Die Bestimmungen des Gesetzes über die Bereinigung der dinglichen Rechte, die Anlage und Führung des eidgenössischen Grundbuchs,[^15] insbesondere §§ 49 ff., finden sinngemäss auf das informatisierte Grundbuch Anwendung.
 
 ###### § 17 Veröffentlichung und Inkrafttreten
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt rückwirkend auf den 14. Dezember 2005 in Kraft.[^15]
+<sup>2</sup> Sie tritt rückwirkend auf den 14. Dezember 2005 in Kraft.[^16]
 
-[^1]: GS 21-62 mit Änderungen vom 17. Juni 2008 (GS 22-22e) und vom 13. Dezember 2011 (Umsetzung Teilrevison ZGB, GS23-23a).
+[^1]: GS 21-62 mit Änderungen vom 17. Juni 2008 (GS 22-22e), vom 13. Dezember 2011 (Umsetzung Teilrevison ZGB, GS23-23a) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: Fassung vom 13. Dezember 2011.
 [^3]: SR 211.432.1.
 [^4]: SRSZ 210.100.
@@ -159,5 +159,6 @@ Im Rahmen der Möglichkeiten, welche das informatisierte Grundbuch im Kanton Sch
 [^11]: SRSZ 213.512.
 [^12]: Abs. 1 und 2 in der Fassung vom und bisheriger Abs. 3 aufgehoben am 13. Dezember 2011.
 [^13]: Abs. 3 in der Fassung vom 17. Juni 2008.
-[^14]: SRSZ 213.410.
-[^15]: Abl 2006 517. Änderungen vom 17. Juni 2008 sind am 1. Juli 2008 (Abl 2008 1339) und vom 13. Dezember 2011 am 1. Januar 2012 (Abl 2011 2676) in Kraft getreten.
+[^14]: Abs. 2 in der Fassung vom 17. Dezember 2013.
+[^15]: SRSZ 213.410.
+[^16]: Abl 2006 517; Änderungen vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339), vom 13. Dezember 2011 am 1. Januar 2012 (Abl 2011 2676) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
