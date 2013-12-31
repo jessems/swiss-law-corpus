@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII D/21/2"
 title: "Verordnung über die Prämienverbilligung"
 lang: "de"
-version: "2012-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/21/2/versions/941/show_as_json"
+version: "2014-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/21/2/versions/1311/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7114"
 format: "lexwork"
 ---
@@ -13,13 +13,13 @@ VIII D/21/2
 
 Verordnung über die Prämienverbilligung
 
-(Verordnung IPV)
+(V IPV)
 
-Vom 06.09.2011 (Stand 01.01.2012)
+Vom 23.12.2013 (Stand 01.01.2014)
 
-Der Regierungsrat,
+Der Regierungsrat
 
-gestützt auf die Artikel 2 Absatz 3, 4 Buchstaben d und g sowie 10–33 des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung (EG KVG),
+gestützt auf die Artikel 2 Absatz 3, 4 Buchstaben d und g, 10–33 sowie 34 des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung (EG KVG)[^1],
 
 erlässt folgende Verordnung:
 
@@ -27,261 +27,215 @@ erlässt folgende Verordnung:
 
 ###### Art. 1 Zweck
 
-<sup>1</sup> Die Verordnung regelt die Prämienverbilligungen für Versicherte in bescheidenen wirtschaftlichen Verhältnissen gemäss Artikel 65 des Bundesgesetzes über die Krankenversicherung (KVG) und den Vollzug zur Übernahme von Verlustscheinen bei uneinbringlichen Prämienforderungen gemäss Artikel 64a KVG.
+<sup>1</sup> Die Verordnung regelt die Prämienverbilligung für Versicherte in bescheidenen wirtschaftlichen Verhältnissen gemäss Artikel 65 und 65a des Bundesgesetzes über die Krankenversicherung (KVG) und die Übernahme der Verlustscheine aus Forderungen der obligatorischen Krankenpflegeversicherung gemäss Artikel 64a Absatz 4 KVG.
 
 ###### Art. 2 Departement Finanzen und Gesundheit
 
-<sup>1</sup> Das Departement Finanzen und Gesundheit (Departement) beaufsichtigt die Abwicklung der Prämienverbilligungen. Es koordiniert die Tätigkeiten der mit der Prämienverbilligung betrauten Stellen.
+<sup>1</sup> Das Departement Finanzen und Gesundheit (Departement) beaufsichtigt den Vollzug der Prämienverbilligung und die Übernahme der Verlustscheine aus Forderungen der obligatorischen Krankenpflegeversicherung. Weiter genehmigt es den Revisionsbericht.
 
-<sup>2</sup> Es hat insbesondere folgende Aufgaben:
+###### Art. 3 Hauptabteilung Steuern
 
-- a. Budgetierung der für die Prämienverbilligung benötigten Mittel und deren Abrechnung;
-- b. Genehmigung des Revisionsberichts;
-- c. Festlegung der Richtprämien bis spätestens Ende November des dem Bezugsjahr vorangehenden Jahres;
-- d. Vertragsabschluss über Direktzahlung der Prämienverbilligung an Krankenversicherer;
-- e. Unterstützung der Steuerverwaltung und der Krankenversicherer beim Vollzug der Prämienverbilligung;
-- f. Geltendmachung und Abrechnung des Bundesbeitrages sowie Berichterstattung über die Prämienverbilligung an den Bund bis 30. Juni des dem Abrechnungsjahr folgenden Jahres.
+<sup>1</sup> Die Hauptabteilung Steuern (Durchführungsstelle) nimmt alle Vollzugsaufgaben wahr, die der Kanton zur Durchführung der Prämienverbilligung und zur Abgeltung der Verlustscheine für uneinbringliche Prämien zu übernehmen hat.
 
-###### Art. 3 Kantonale Steuerverwaltung
+###### Art. 4 Hauptabteilung Gesundheit
 
-<sup>1</sup> Die Steuerverwaltung nimmt alle Vollzugsaufgaben wahr, die der Kanton bei der Durchführung der individuellen Prämienverbilligung (IPV) zu übernehmen hat.
+<sup>1</sup> Die Hauptabteilung Gesundheit ist zuständig für die
 
-<sup>2</sup> Sie ist insbesondere zuständig für:
-
-- a. Versand Antragsformular an die versicherten Personen;
-- b. Bearbeitung und Prüfung eingereichter Anträge, Festlegung des Anspruches im Einzelfall und Vornahme der Abklärungen;
-- c. Festlegung der Prämienverbilligung für jede anspruchsberechtigte versicherte Person aufgrund des vom Landrat beschlossenen Selbstbehaltes;
-- d. Erlass der Verfügungen, Durchführung des Einspracheverfahrens und Mitwirkung beim Rechtsmittelverfahren;
-- e. bargeldlose Auszahlung der Prämienverbilligung an den Krankenversicherer bzw. Auszahlung der Prämienverbilligungsbeiträge an die Anspruchsberechtigten (Art. 5, 14 und 15);
-- f. Abrechnung der Prämienverbilligung mit dem Departement;
-- g. Verkehr mit den Krankenversicherern sowie den Behörden anderer Kantone und des Bundes;
-- h. Information der Bevölkerung;
-- i. Entgegennahme von Verlustscheinen für uneinbringliche Prämien und Kostenbeteiligungen.
-
-###### Art. 4 Soziale Dienste / Durchgangszentrum des Schweizerischen Roten Kreuzes
-
-<sup>1</sup> Den Prämienverbilligungsanspruch für die Sozialhilfebeziehenden machen die Sozialen Dienste, jenen für die erwerbstätigen, nicht unterstützten Asylsuchenden das für sie zuständige Durchgangszentrum des Schweizerischen Roten Kreuzes (Durchgangszentrum) geltend. Die Artikel 15 und 24 regeln die Details.
+- a. Überwachung der zweckmässigen Verwendung der Prämienverbilligungsbeiträge durch die Krankenversicherer;
+- b. Überprüfung der Abrechnungen der Krankenversicherer über die Forderungen uneinbringlicher Prämien;
+- c. statistische Berichterstattung an das Bundesamt für Gesundheit.
 
 # 2. Verfahren
 
-###### Art. 5 Antragsprinzip
+###### Art. 5 Antrag
 
-<sup>1</sup> Die Prämienverbilligung wird Personen, die aufgrund ihres anrechenbaren Einkommens Anspruch auf sie haben, auf Antrag ausgerichtet (Art. 16 EG KVG).
+<sup>1</sup> Der Anspruch auf Prämienverbilligung muss mit dem dafür vorgesehenen Formular geltend gemacht werden.
 
-<sup>2</sup> Bei erheblicher Veränderung der wirtschaftlichen Leistungsfähigkeit zulasten des Versicherten im Vergleich zum ordentlicherweise anrechenbaren Einkommen (Art. 25) kann auf Antrag nach spätestens 30 Tagen seit Zustellung der dem Auszahlungsjahr vorangehenden definitiven Steuerveranlagung auf deren Steuerdaten abgestellt werden. Die Nachzahlung erfolgt mit dem nächsten Rechnungslauf.
+<sup>2</sup> Dem Antrag sind folgende Unterlagen beizubringen:
 
-<sup>3</sup> Bei erheblicher Veränderung der wirtschaftlichen Leistungsfähigkeit zugunsten des Versicherten kann die Steuerverwaltung den IPV-Anspruch aufgrund der aktuellsten Einkommensverhältnisse berechnen.
+- a. Bescheinigung der aktuellen obligatorischen Krankenpflegeversicherung inklusive der AHV-Versichertennummer aller im Antrag aufgeführten Personen (Police über die obligatorische Krankenpflegeversicherung);
+- b. Bescheinigung der Ausbildungsstätte, sofern ein Anspruch gemäss Artikel 18 geltend gemacht wird.
 
-<sup>4</sup> Eine erhebliche Veränderung liegt vor, wenn sich die wirtschaftlichen Verhältnisse um mehr als 30 Prozent ändern.
+###### Art. 6 Fristen
 
-<sup>5</sup> Bei Zuzug in den Kanton Glarus aus dem Ausland während des Auszahlungsjahres, Heirat, gerichtlicher Trennung, Scheidung oder Tod eines Ehegatten kann bis spätestens 30 Tage nach Erhalt der definitiven Steuerveranlagung des Ereignisjahres ein Antrag gemäss Artikel 3 Absatz 2 Buchstabe e gestellt werden.
+<sup>1</sup> Der Antrag ist bis zum 31. Januar des Anspruchsjahres bei der Durchführungsstelle einzureichen.
 
-###### Art. 6 Verfahren für Empfänger und Empfängerinnen von Ergänzungsleistungen
+<sup>2</sup> Die Durchführungsstelle setzt zur Mängelbehebung oder zur Nachreichung fehlender Unterlagen eine angemessene Nachfrist.
 
-<sup>1</sup> Die Sozialversicherungen Glarus orientieren die betroffenen Personen.
+<sup>3</sup> Die für die Ausrichtung der wirtschaftlichen Sozialhilfe für Personen aus dem Asylwesen beauftragte Organisation meldet der Durchführungsstelle die erwerbstätigen, nicht unterstützten Asylsuchenden und vorläufig aufgenommenen Personen ohne Flüchtlingseigenschaften bis zum 31. Dezember des dem Anspruchsjahr vorangehenden Jahres zur Berechnung der Prämienverbilligung.
 
-<sup>2</sup> Personen, denen rückwirkend ein Anspruch auf Ergänzungsleistungen zukommt, werden bereits geltend gemachte Prämienverbilligungsbeiträge angerechnet.
+###### Art. 7 Veränderung der wirtschaftlichen Verhältnisse
 
-<sup>3</sup> Personen, die während des Auszahlungsjahres den Anspruch auf Ergänzungsleistungen verlieren, können einen Anspruch auf Prämienverbilligung bis zum 31. Dezember des gleichen Jahres geltend machen. Die bereits geleisteten Beiträge werden bei der Berechnung der Prämienverbilligungsbeiträge angerechnet.
+<sup>1</sup> Hat sich die wirtschaftliche Leistungsfähigkeit der Antrag stellenden Person im Vergleich zum ordentlicherweise anrechenbaren Einkommen erheblich verschlechtert, kann auf deren Antrag auf die definitive Steuerveranlagung des dem Auszahlungsjahr vorangehenden Jahres abgestellt werden. Der Antrag muss innert 30 Tagen seit Zustellung dieser Steuerveranlagung gestellt werden und ist zu begründen. Das Meldeverfahren richtet sich nach Artikel 12.
 
-###### Art. 7 Antrag
+<sup>2</sup> Wird eine erhebliche Veränderung der wirtschaftlichen Leistungsfähigkeit zugunsten der versicherten Person festgestellt, kann die Durchführungsstelle den Anspruch auf Prämienverbilligung aufgrund der aktuellen Einkommensverhältnisse berechnen.
 
-<sup>1</sup> Der Antrag hat folgende Unterlagen zu enthalten:
+<sup>3</sup> Eine erhebliche Veränderung der wirtschaftlichen Leistungsfähigkeit liegt vor, wenn sich die wirtschaftlichen Verhältnisse um mehr als 30 Prozent ändern.
 
-- a. Anmeldeformular mit den Angaben über die im gleichen Haushalt lebenden Personen;
-- b. Bescheinigung der Ausbildungsstätte, sofern Eltern für sich und Jugendliche in Erstausbildung einen gemeinsamen Anspruch geltend machen;
-- c. Bescheinigung der aktuellen obligatorischen Krankenpflegeversicherung inklusive Versichertennummern aller anspruchsberechtigten versicherten Personen;
-- d. vollständige und aktuelle Angaben zu den Einkommensverhältnissen.
+###### Art. 8 Änderung der persönlichen Verhältnisse
 
-<sup>2</sup> Anmeldungen können Berechtigte, die sie Vertretenden oder Dritte, welche Berechtigte unterstützen, einreichen.
+<sup>1</sup> Bei Änderung der persönlichen Verhältnisse während des Auszahlungsjahres, namentlich bei Zuzug in den Kanton aus dem Ausland, Heirat, freiwilliger oder gerichtlicher Trennung, Scheidung oder Tod des Ehepartners kann bis spätestens 30 Tage nach Erhalt der definitiven Steuerveranlagung des Ereignisjahres ein Antrag auf Prämienverbilligung gestellt werden. Der Antrag ist zu begründen. Das Meldeverfahren richtet sich nach Artikel 12.
 
-<sup>3</sup> Der Antrag zur Geltendmachung erheblicher Veränderung persönlicher, familiärer oder wirtschaftlicher Verhältnisse ist zu begründen (Art. 5 Abs. 2 und 4).
-
-###### Art. 8 Frist zur Antragstellung
-
-<sup>1</sup> Das Antragsformular ist grundsätzlich bis zum 31. Januar des Anspruchsjahres bei der Steuerverwaltung einzureichen.
-
-<sup>2</sup> Die Steuerverwaltung setzt zur Mängelbehebung, Nachreichung fehlender Unterlagen oder Angaben eine angemessene Nachfrist.
-
-<sup>3</sup> Werden die Fristen und Nachfristen nicht eingehalten, verwirkt der Anspruch auf Prämienverbilligung.
-
-###### Art. 9 Gesamtanspruch und Zahlungsmodalitäten
+###### Art. 9 Gesamtanspruch, Aufteilung auf die versicherten Personen, Mindestbetrag
 
 <sup>1</sup> Die massgebende Prämie ist die Summe der einzelnen Richtprämien. Der Gesamtanspruch wird im Verhältnis der Richtprämien aufgeteilt.
 
-<sup>2</sup> Der Anteil der Prämienverbilligung jeder anspruchsberechtigten Person am ermittelten Gesamtanspruch gemäss Absatz 1 wird an die schweizerische Zahladresse ihres Krankenversicherers bezahlt.
+<sup>2</sup> Der Anteil der Prämienverbilligung jeder anspruchsberechtigten Person am ermittelten Gesamtanspruch gemäss Absatz 1 wird an deren Krankenversicherer bezahlt. Das Meldeverfahren richtet sich nach Artikel 12.
 
-<sup>3</sup> Dieser weist ihn gegenüber der anspruchsberechtigten Person aus und legt gegenüber der Steuerverwaltung Rechenschaft ab.
+<sup>3</sup> Eine Prämienverbilligung von weniger als 12 Franken je Person und Jahr wird nicht ausgerichtet.
 
 ###### Art. 10 Richtprämie
 
-<sup>1</sup> Die Richtprämien entsprechen in der Regel den vom Bund pro Personenkategorie festgelegten jährlichen Durchschnittsprämien für die obligatorische Krankenpflegeversicherung.
+<sup>1</sup> Die Richtprämien der Personenkategorien junge Erwachsene (18–25 Jahre) und Erwachsene (über 25 Jahre) entsprechen 85 Prozent der jährlichen Durchschnittsprämien der obligatorischen Krankenpflegeversicherung.
 
-<sup>2</sup> Stehen sie bis Ende November des dem Bezugsjahr vorangehenden Jahres nicht zur Verfügung, legt das Departement die Richtprämien fest.
+###### Art. 11 Entscheid
 
-<sup>3</sup> Für die Beziehenden von Ergänzungsleistungen sind die vom Bund festgelegten Richtprämien massgebend.
+<sup>1</sup> Über den Anspruch auf Prämienverbilligung entscheidet die Durchführungsstelle mittels anfechtbarer Verfügung.
 
-###### Art. 11 Verfügung
+###### Art. 12 Datenaustausch mit den Krankenversicherern
 
-<sup>1</sup> Die Steuerverwaltung erlässt bis spätestens Ende April des Bezugsjahres eine Verfügung bezüglich der Anspruchsberechtigung.
+<sup>1</sup> Der Datenaustausch zwischen der Durchführungsstelle und den Krankenversicherern richtet sich sowohl für Meldungen nach Artikel 64a als auch für solche nach Artikel 65 KVG nach den technischen und organisatorischen Vorgaben des Bundes über den Datenaustausch für die Prämienverbilligung. Liegen keine solchen vor, erfolgen die Meldungen nach den Vorgaben der Durchführungsstelle.
 
-###### Art. 12 Abtretung
+<sup>2</sup> Die Krankenversicherer haben der Durchführungsstelle auf Anfrage hin mitzuteilen, ob die betreffende Person bei ihnen versichert ist.
 
-<sup>1</sup> Der Anspruch auf Abtretung der Prämienverbilligung an Dritte muss vor der Auszahlung bzw. Verrechnung an die versicherte Person mit Zessionsvertrag geltend gemacht werden. Vorbehalten bleiben die Artikel 15 und 24.
+<sup>3</sup> Sie melden der Durchführungsstelle bis zum 15. Dezember jeden Jahres den Bestand der per 1. Januar des Folgejahres bei ihnen versicherten, im Kanton wohnhaften Personen.
 
-###### Art. 13 Direktzahlung an den Krankenversicherer
+<sup>4</sup> Sie reichen der Durchführungsstelle die Jahresrechnung gemäss Artikel 106c Absatz 3 der Verordnung über die Krankenversicherung (KVV) bis spätestens am 15. Januar des Folgejahres ein.
 
-<sup>1</sup> Die Prämienverbilligung wird grundsätzlich direkt an den Krankenversicherer der versicherten, anspruchsberechtigten Person bezahlt.
+<sup>5</sup> Nicht den Vorgaben des Bundes oder der Durchführungsstelle entsprechende Meldungen der Krankenversicherer werden von der Durchführungsstelle zurückgewiesen und nicht bearbeitet. Die Bearbeitung wird wieder aufgenommen, wenn die Meldung entsprechend den Weisungen der Durchführungsstelle ergänzt worden ist.
 
-###### Art. 14 Auszahlung in Sonderfällen
+###### Art. 13 Auszahlung der Prämienverbilligung
 
-<sup>1</sup> Übersteigt die für das laufende Jahr anrechenbare Prämienverbilligung die Prämienforderung für die verbleibenden Monate, bleibt dieser Betrag für die nächstfolgenden Prämienforderungen beim Krankenversicherer gutgeschrieben. Eine Auszahlung an die versicherte Person ist nicht vorgesehen.
+<sup>1</sup> Die Beiträge der Prämienverbilligungen werden den Krankenversicherern als einmalige Zahlung bis spätestens Ende Juni des Anspruchsjahres überwiesen.
 
-<sup>2</sup> Die Krankenversicherer bezahlen Personen, die auf Jahresmitte oder -ende den Krankenversicherer wechseln, den bis zu diesem Zeitpunkt nicht anrechenbaren Prämienverbilligungsbetrag direkt aus.
+<sup>2</sup> Die Beiträge der Prämienverbilligungen, die nicht in der Zahlung gemäss Absatz 1 berücksichtigt sind, werden periodisch überwiesen.
 
-<sup>3</sup> Ist der Entscheid über den Anspruch und die Vornahme der notwendigen Abklärungen erst im letzten Trimester des laufenden Jahres respektive im ersten Quartal des Folgejahres möglich, kann die Prämienverbilligung an die Anspruchsberechtigten ausbezahlt werden.
+<sup>3</sup> Die Auszahlung der Prämienverbilligung für erwerbstätige, nicht unterstützte Asylsuchende und vorläufig aufgenommene Personen ohne Flüchtlingseigenschaften erfolgt in der Regel an die für die Ausrichtung der wirtschaftlichen Sozialhilfe für Personen aus dem Asylwesen zuständige Organisation.
 
-<sup>4</sup> Die Auszahlung an die versicherte Person erfolgt auch, wenn sich der Krankenversicherer nicht am Vertrag gemäss Artikel 2 Absatz 2 Buchstabe d beteiligt oder bei besonderem Klärungsbedarf.
+###### Art. 14 Rückforderung
 
-###### Art. 15 Auszahlung an die Sozialen Dienste für Sozialhilfebeziehende
+<sup>1</sup> Zu Unrecht ausbezahlte Beiträge sind dem Kanton vom Krankenversicherer, bei dem die versicherte Person zum Auszahlungszeitpunkt versichert war, zurückzuerstatten. Die Bestimmungen des Bundesgesetzes über die Alters- und Hinterlassenenversicherung und des Allgemeinen Teils des Sozialversicherungsrechts über die Rückerstattung unrechtmässig bezogener Leistungen sind sinngemäss anwendbar.
 
-<sup>1</sup> Die Prämie von Sozialhilfebeziehenden wird ab Eintritt der Unterstützungsbedürftigkeit durch die Sozialen Dienste vollumfänglich vergütet. Damit geht das Recht auf Prämienverbilligung auf die Sozialen Diensten über. Diese melden der Steuerverwaltung Sozialhilfebeziehende, für welche sie Prämienverbilligung beantragen.
+<sup>2</sup> Als zu Unrecht bezogen gelten Beiträge, wenn zum Zeitpunkt der Berechnung die ihr zu Grunde liegenden wirtschaftlichen und persönlichen Verhältnisse nicht oder nur teilweise vorgelegen haben.
 
-<sup>2</sup> Die Prämien von Sozialhilfebeziehenden werden durch die Steuerverwaltung mit Prämienverbilligungsmitteln den Sozialen Diensten verbilligt. Die Vergütung bemisst sich nach den nach Alterskategorien differenzierten Jahresrichtprämien sowie nach der Anzahl Monate, in denen eine Person unterstützungsbedürftig war.
+<sup>3</sup> Die zurückzuerstattenden Beiträge sind in der Jahresrechnung (Art. 12 Abs. 4) separat auszuweisen.
 
-<sup>3</sup> Bestehende Bezüger oder Bezügerinnen von Sozialhilfe sind bis 31. Dezember des dem Anspruchsjahr vorangehenden Jahres unter Angabe des Krankenversicherers der Steuerverwaltung zu melden. Spätere Anmeldungen werden nicht mehr berücksichtigt.
+###### Art. 15 Information
 
-<sup>4</sup> Als «bestehende Bezüger oder Bezügerinnen von Sozialhilfe» werden Personen bezeichnet, für welche die Sozialen Dienste bereits im Vorjahr des Bezugsjahres einen Anspruch geltend machten.
-
-<sup>5</sup> Neue Sozialhilfebeziehende müssen innerhalb eines Monats seit Feststellung der Unterstützungsbedürftigkeit der Steuerverwaltung gemeldet werden. Der Beginn der Unterstützungsbedürftigkeit ist anzugeben. Die Auszahlung erfolgt mit der nächstmöglichen Auszahlung an die Sozialen Dienste.
-
-<sup>6</sup> Endet die Unterstützungsbedürftigkeit vor Ablauf des Bezugsjahres, so teilen dies die Sozialen Dienste spätestens per Ende Kalenderjahr mit. Die Steuerverwaltung verzichtet auf die Rückforderung der ausgerichteten Prämienverbilligung.
-
-###### Art. 16 Rückforderung
-
-<sup>1</sup> Die Rückforderung bei veränderten persönlichen, familiären oder wirtschaftlichen Verhältnissen gemäss Artikel 5 Absätze 2 und 4 ist für die Zeit ab dem Folgemonat der Veränderung möglich. Auf Rückforderungen von weniger als 200 Franken wird verzichtet.
-
-###### Art. 17 Information
-
-<sup>1</sup> Die Steuerverwaltung informiert die Bevölkerung im letzten Jahresquartal im Amtsblatt, in den Medien, via Internet und mit einer allen Haushaltungen zugestellten Informationsbroschüre über die Prämienverbilligung des Folgejahres.
+<sup>1</sup> Die Durchführungsstelle sorgt für eine angemessene Information der Bevölkerung über die Prämienverbilligung und das Verfahren.
 
 <sup>2</sup> Die Fachstelle Migration informiert die in einem Mitgliedstaat der Europäischen Union (EU) wohnenden Personen.
 
 <sup>3</sup> Das Arbeitsamt informiert Beziehende einer Leistung der schweizerischen Arbeitslosenversicherung sowie deren Familienangehörige mit Wohnsitz in einem Mitgliedstaat der EU oder der Europäischen Freihandelsassoziation (EFTA).
 
-###### Art. 18 Meldewesen und Akteneinsicht
+<sup>4</sup> Die Krankenversicherer haben ihren Versicherten die für die Prämienverbilligung erforderlichen Ausweise über die Prämien der obligatorischen Krankenpflegeversicherung rechtzeitig und kostenlos zuzustellen.
 
-<sup>1</sup> Die Sozialversicherungen Glarus melden der Steuerverwaltung die Ergänzungsleistungsbeziehenden sowie Zugänge und Abgänge. Die Steuerverwaltung nennt ihr auf Verlangen die ausbezahlten Prämienverbilligungsbeträge.
+###### Art. 16 Revision
 
-<sup>2</sup> Die Steuerverwaltung und das Departement sind berechtigt, Einsicht in Akten und Rechnungen der Krankenversicherer über die Prämienverbilligung zu nehmen.
-
-###### Art. 19 Revision / Bericht
-
-<sup>1</sup> Die Revision obliegt der Revisionsstelle, welche die Staatsrechnung des Kantons Glarus revidiert.
-
-<sup>2</sup> Der Bericht der Revisionsstelle ist bis spätestens Ende Juni des Folgejahres dem Bundesamt für Gesundheit und beim Departement einzureichen.
+<sup>1</sup> Die Revision über die Prämienverbilligung gemäss Artikel 6 der Verordnung über den Bundesbeitrag zur Prämienverbilligung in der Krankenversicherung obliegt der Finanzkontrolle des Kantons Glarus.
 
 # 3. Anspruchsberechtigung
 
-###### Art. 20 Anspruchsberechtigte Personen
+###### Art. 17 Anspruchsberechtigung bei Volljährigkeit
 
-<sup>1</sup> Versicherungspflichtige Personen haben Anspruch auf Prämienverbilligung, sofern der Bund dem Kanton für diese Personen nicht die Prämie für die obligatorische Krankenpflegeversicherung vergütet (Art. 1–6 eidg. Verordnung über die Krankenversicherung).
+<sup>1</sup> Ab dem 1. Januar des Jahres, in dem das 18. Lebensjahr vollendet wird, besteht ein selbstständiger Anspruch auf Prämienverbilligung, soweit das Gesetz und diese Verordnung keine Ausnahmen vorsehen.
 
-<sup>2</sup> Für Personen, die am 1. Januar des Auszahlungsjahres ihren Wohnsitz im Kanton haben, besteht Anspruch auf Prämienverbilligung für die ganze Dauer des Kalenderjahres (Art. 8 Abs. 1 Verordnung über die Beiträge des Bundes zur Prämienverbilligung in der Krankenversicherung).
+###### Art. 18 Volljährige Kinder in Ausbildung
 
-###### Art. 21 Kinder und Jugendliche
+<sup>1</sup> Junge Erwachsene in Ausbildung haben zusammen mit ihren Eltern einen Gesamtanspruch auf Prämienverbilligung, sofern für sie in der massgebenden Steuerveranlagung ein Kinderabzug gewährt wird.
 
-<sup>1</sup> Für Neugeborene von Eltern in bescheidenen wirtschaftlichen Verhältnissen beginnt die Berechtigung am 1. Januar des auf die Geburt folgenden Jahres. Für die Antragstellung im ersten Bezugsjahr nach der Geburt eines Kindes gelten die Bestimmungen in Artikel 5 sinngemäss.
+<sup>2</sup> Junge Erwachsene bestreiten den Unterhalt dann zur Hauptsache, wenn sie mehr als die Hälfte der Kosten des Lebensunterhaltes selber finanzieren. Es sind sämtliche Einkünfte auszuweisen, welche im Vorjahr des Auszahlungsjahres erzielt worden sind.
 
-<sup>2</sup> Personen, die im Auszahlungsjahr das 18. Lebensjahr noch nicht vollendeten, haben keinen selbstständigen Anspruch auf Prämienverbilligung. Dieser Anspruch steht jenen zu, welche für deren Prämien aufkommen. Die Bestimmungen in Artikel 9 gelten sinngemäss.
+###### Art. 19 Garantierter Anspruch für Kinder und junge Erwachsene in Ausbildung
 
-<sup>3</sup> Ab dem 1. Januar des Jahres, in dem das 18. Lebensjahr vollendet wird, besteht ein selbstständiger Anspruch auf Prämienverbilligung, soweit das Gesetz keine Ausnahmen vorsieht.
+<sup>1</sup> Die Grenzbeiträge im Sinne von Artikel 20 EG KVG betragen:
 
-###### Art. 22 Volljährige Kinder in Ausbildung
+- a. für Alleinstehende
+- b. für Ehepaare
 
-<sup>1</sup> Keinen selbstständigen Anspruch auf Prämienverbilligung haben Jugendliche in einer Erstausbildung, sofern deren Unterhalt zur Hauptsache durch die Eltern bestritten wird. Die Bestimmungen in Artikel 9 gelten sinngemäss. Bei Wegfall dieser Voraussetzung innerhalb des Bezugsjahres kann ein eigener Anspruch erst für das Folgejahr geltend gemacht werden.
+###### Art. 20 Personen mit einem Anspruch auf Ergänzungsleistungen oder auf wirtschaftliche Sozialhilfe
 
-<sup>2</sup> Der Unterhalt wird in Anlehnung an die Richtlinien der Schweizerischen Konferenz für öffentliche Sozialhilfe berechnet. Schul- und Schulmaterialkosten gelten nicht als Unterhalt.
+<sup>1</sup> Personen mit einem Anspruch auf Ergänzungsleistungen oder auf wirtschaftliche Sozialhilfe wird die Prämienverbilligung von der Durchführungsstelle von Amtes wegen ausgerichtet. Das Meldeverfahren richtet sich nach Artikel 12.
 
-<sup>3</sup> Eltern bestreiten den Unterhalt dann zur Hauptsache, wenn sie mehr als die Hälfte der Kosten des Lebensunterhaltes finanzieren.
+<sup>2</sup> Personen, denen rückwirkend ein Anspruch auf Ergänzungsleistungen zusteht, werden bereits geltend gemachte Prämienverbilligungsbeiträge angerechnet.
 
-<sup>4</sup> Jugendliche in Erstausbildung, die einen selbstständigen Anspruch geltend machen, haben sämtliche Unterlagen über die in dem dem Anspruchsjahr vorangehenden Jahr erzielten Einkünfte einzureichen.
+<sup>3</sup> Bei Wegfall des Anspruchs auf Ergänzungsleistungen oder auf wirtschaftliche Sozialhilfe während des Anspruchsjahres der Prämienverbilligung prüft die Durchführungsstelle von Amtes wegen den Leistungsanspruch für den Rest des Jahres. Die bereits geleisteten Beiträge werden bei der Berechnung der Prämienverbilligung angerechnet.
 
-###### Art. 23 Garantierter Anspruch für Kinder und junge Erwachsene in Ausbildung
+<sup>4</sup> Die Durchführungsstelle orientiert die betroffenen Personen.
 
-<sup>1</sup> Die Grenzbeträge im Sinne von Artikel 20 EG KVG sind:
+<sup>5</sup> Die Sozialversicherungen Glarus respektive die Sozialen Dienste stellen der Durchführungsstelle ohne Anfrage die für den Vollzug erforderlichen Daten zur Verfügung.
 
-- a. 50 000 Franken für Alleinstehende,
-- b. 60 000 Franken für Ehepaare.
+###### Art. 21 Anrechenbares Einkommen
 
-<sup>2</sup> Der Prämienverbilligungsanteil von Kindern und Jugendlichen in Ausbildung wird auf die halbe Richtprämie erhöht, falls der errechnete Betrag tiefer ist und sofern das anrechenbare Einkommen den Grenzbetrag nicht überschreitet.
+<sup>1</sup> Das anrechenbare Einkommen berechnet sich aus dem Bruttoeinkommen (Total der Einkünfte zuzüglich Liegenschaftsunterhalt) gemäss definitiver Steuerveranlagung des Vorvorjahres, zuzüglich eines vom Landrat festgelegten Anteils des steuerbaren Vermögens, abzüglich Eigenmietwert des selbstbewohnten Wohneigentums, Freibeträge für die im gleichen Haushalt lebenden, minderjährigen Kinder (einschliesslich für junge Erwachsene gemäss Art. 18 Abs. 1), Alimente für den geschiedenen oder getrennt lebenden Ehepartner und Alimente für minderjährige Kinder.
 
-###### Art. 24 Asylsuchende
+<sup>2</sup> Der Freibetrag beträgt je minderjähriges Kind 5000 Franken.
 
-<sup>1</sup> Das Durchgangszentrum stellt Gesuche für erwerbstätige, nicht unterstützte Asylsuchende bis spätestens 31. Dezember des dem Anspruchsjahr vorangehenden Jahres der Steuerverwaltung zu.
+###### Art. 22 Massgebende Einkommensverhältnisse bei Personen ohne Wohnsitz in der Schweiz
 
-<sup>2</sup> Die Auszahlung erfolgt an das Durchgangszentrum.
-
-# 4. Massgebende Daten
-
-###### Art. 25 Anrechenbares Einkommen
-
-<sup>1</sup> Das anrechenbare Einkommen berechnet sich aus dem Bruttoeinkommen (Total der Einkünfte zuzüglich Liegenschaftsunterhalt) gemäss definitiver Steuerveranlagung des Vorvorjahres, zuzüglich einen vom Landrat festgelegten Anteil des steuerbaren Vermögens, abzüglich Eigenmietwert des selbstbewohnten Wohneigentums, Freibeträge für die im gleichen Haushalt lebenden, minderjährigen Kinder (für Kinder, die im Bezugsjahr das 18. Altersjahr vollenden, kann der Freibetrag noch in Abzug gebracht werden), Alimente für den geschiedenen oder getrennt lebenden Ehegatten und Alimente für minderjährige Kinder.
-
-<sup>2</sup> Der Freibetrag beträgt je minderjähriges Kind 5'000 Franken.
-
-###### Art. 26 Wirtschaftliche Verhältnisse bei Personen ohne Wohnsitz in der Schweiz
-
-<sup>1</sup> Für Personen, die der Quellensteuerpflicht unterliegen sowie für Personen mit Wohnsitz in einem EU-/EFTA-Staat gilt als anrechenbares Einkommen das in der Schweiz erzielte quellensteuerpflichtige Bruttoeinkommen aller in der Schweiz obligatorisch versicherten Familienangehörigen. Der Kinderabzug gemäss Artikel 25 Absatz 2 wird gewährt, sofern das Kind in der Schweiz obligatorisch krankenversichert ist.
+<sup>1</sup> Für Personen, die der Quellensteuerpflicht unterliegen sowie für Personen mit Wohnsitz in einem EU-/EFTA-Staat gilt als anrechenbares Einkommen das in der Schweiz erzielte quellensteuerpflichtige Bruttoeinkommen aller in der Schweiz obligatorisch versicherten Familienangehörigen. Der Freibetrag wird gewährt, sofern das Kind in der Schweiz obligatorisch krankenversichert ist.
 
 <sup>2</sup> Diese Personen haben unter Androhung von Haft oder Busse für falsche Auskunft schriftlich zu bestätigen, dass ihr ausländisches Einkommen 40'000 Franken oder ihr Vermögen im Ausland den Wert von 300'000 Franken nicht übersteigt. Werden diese Grenzen überschritten, erlischt der Anspruch auf Prämienverbilligung.
 
-<sup>3</sup> Hält sich jemand kein ganzes Jahr in der Schweiz auf, werden für die Berechnung der Anspruchsberechtigung die wirtschaftlichen Faktoren auf ein Jahr umgerechnet und die so berechnete Prämienverbilligung anteilmässig reduziert.
+<sup>3</sup> Hält sich jemand kein ganzes Jahr in der Schweiz auf, werden für die Berechnung des Anspruchs die wirtschaftlichen Faktoren auf ein Jahr umgerechnet und die so berechnete Prämienverbilligung anteilmässig reduziert.
 
-# 5. Übernahme von Verlustscheinen für uneinbringliche Prämienforderungen
+# 4. Übernahme von Verlustscheinen für Forderungen der obligatorischen Krankenpflegeversicherung
 
-###### Art. 27 Meldepflichten des Krankenversicherers
+###### Art. 23 Revisionsstelle
 
-<sup>1</sup> Der Krankenversicherer gibt dem Departement die Schuldnerin oder den Schuldner bei Anhebung der Betreibung ausstehender Krankenkassenprämien unter Angabe des berücksichtigten Zeitraumes schriftlich bekannt (Art. 64a Abs. 2 KVG).
+<sup>1</sup> Als Revisionsstellen im Sinne von Artikel 64a Absatz 3 KVG gelten die gemäss Artikel 86 KVV von den Krankenversicherern bezeichneten.
 
-<sup>2</sup> Er gibt der Steuerverwaltung diese Versicherten sowie, pro Schuldnerin und Schuldner, den Gesamtbetrag der Forderungen aus der obligatorischen Krankenpflegeversicherung gemäss Artikel 64a Absatz 3 KVG schriftlich bekannt, die zur Ausstellung eines Verlustscheins oder eines gleichwertigen Rechtstitels führten.
+###### Art. 24 Gleichwertige Verfügungen und Rechtstitel
 
-<sup>3</sup> Die Revisionsstelle des Krankenversicherers bestätigt vor Bekanntgabe gemäss Absatz 2 der Steuerverwaltung schriftlich die Richtigkeit der übermittelten Daten.
+<sup>1</sup> Ergänzend zu Artikel 105i KVV sind Verfügungen über die Ausrichtung von wirtschaftlicher Sozialhilfe einem Verlustschein im Sinne von Artikel 64a Absatz 3 KVG gleichgesetzt.
 
-###### Art. 28 Auszahlung an Krankenversicherer für Verlustscheine
+<sup>2</sup> Weiter gelten als Rechtstitel:
 
-<sup>1</sup> Die Steuerverwaltung deckt nur Verlustscheine mit Wohnsitz in der Schweiz und aus der Zeit, während der sie im Kanton Wohnsitz hatten.
+- a. definitiver Verlustschein nach den Artikeln 127, 149 und 265 des Bundesgesetzes über Schuldbetreibung und Konkurs (SchKG);
+- b. Pfändungsurkunde nach Artikel 115 Absatz 1 SchKG, wenn kein pfändbares Vermögen vorhanden ist;
+- c. Auszug aus dem Handelsregister nach einer konkursamtlichen Liquidation (Art. 193 SchKG);
+- d. Pfändungsurkunde gemäss Artikel 115 Absatz 2 SchKG (provisorischer Verlustschein);
+- e. SchKG-Urkunde oder Auszug aus dem Schweizerischen Handelsamtsblatt nach der Durchführung einer konkursamtlichen Liquidation einer Erbschaft gemäss Artikel 193 SchKG;
+- f. behördliche Insolvenzbestätigung aus Ländern der EU/EFTA;
+- g. behördliche Bestätigung, dass Erben die Erbschaft ausgeschlagen haben;
+- h. Verfügung betreffend Einstellung des Konkursverfahrens mangels Aktiven gemäss Artikel 230 SchKG.
 
-<sup>2</sup> Die Steuerverwaltung stellt sicher, dass die Krankenversicherer ihrem Antrag die relevanten Prämienrechnungen und Rechnungen für Kostenbeiträge beilegen.
+<sup>3</sup> Es werden nur Verfügungen und Rechtstitel anerkannt, welche Leistungen beziehungsweise Forderungen von ausstehenden Prämien und Kostenbeteiligungen für die Zeit nach dem 31. Dezember 2011 betreffen.
 
-<sup>3</sup> Der Kanton übernimmt 85 Prozent der Forderungen nach Artikel 64a Absatz 4 KVG, wenn diese nach Inkrafttreten dieser Verordnung ausgestellt worden sind.
+###### Art. 25 Meldungen über Verlustscheine
 
-<sup>4</sup> Verlustscheine für ausstehende Prämien, Kostenbeteiligungen, Verzugszinsen und Betreibungskosten im Umfang des Leistungsobligatoriums werden zu 100 Prozent übernommen, sofern sie vor dem Inkrafttreten der Verordnung ausgestellt worden sind.
+<sup>1</sup> Zusätzlich zu den Angaben in Artikel 105g KVV muss die Meldung zur Übernahme der Verlustscheine gemäss Artikel 64a Absatz 4 KVG für jede Schuldnerin beziehungsweise jeden Schuldner und für jede von ihr beziehungsweise von ihm versicherte Person folgende Angaben enthalten:
 
-<sup>5</sup> Die Kosten gemäss den Absätzen 3 und 4 für die Deckung von Verlustscheinen werden aus den Mitteln der Prämienverbilligung bezahlt.
+- a. ausstehende Prämien;
+- b. ausstehende Kostenbeteiligungen;
+- c. Verzugszinsen;
+- d. Betreibungskosten;
+- e. betreffender Zeitraum.
 
-<sup>6</sup> Beträge aus Zusatzversicherungen werden nicht vergütet.
+###### Art. 26 Auszahlung an Krankenversicherer für Verlustscheine
 
-<sup>7</sup> Die Steuerverwaltung kann ausstehende Beträge aus Verlustscheinen mit Prämienverbilligungsguthaben verrechnen.
+<sup>1</sup> Die Durchführungsstelle deckt nur Verlustscheine von Personen mit Wohnsitz in der Schweiz und aus der Zeit, während der sie im Kanton Wohnsitz hatten.
 
-# 6. Schlussbestimmung
+<sup>2</sup> Verlustscheine für ausstehende Prämien, Kostenbeteiligungen, Verzugszinsen und Betreibungskosten im Umfang des Leistungsobligatoriums werden zu 100 Prozent übernommen, sofern sie vor dem 1. Januar 2012 ausgestellt und die von der Durchführungsstelle geforderten Unterlagen (Verlustschein und Detailabrechnung) vom Krankenversicherer beigebracht worden sind.
 
-###### Art. 29
+# 5. Schlussbestimmungen
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 2012 in Kraft.
+###### Art. 27 Übergangsbestimmung
 
-<sup>2</sup> Mit ihrem Inkrafttreten werden die Verordnung vom 17. September 2002 sowie der Beschluss vom 19. Dezember 2006 über den Grenzbetrag für die individuelle Prämienverbilligung für Kinder sowie junge Erwachsene aufgehoben.
+<sup>1</sup> Der Vollzug der Prämienverbilligung für Personen mit wirtschaftlicher Sozialhilfe richtet sich bis zum 31. Dezember 2014 nach dem bisherigen Recht.
 
-SBE XII/3 176
+SBE 2014 01
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
-| 06.09.2011 | 01.01.2012 | Erlass | Erstfassung | SBE XII/3 176 |
+| 23.12.2013 | 01.01.2014 | Erlass | Erstfassung | SBE 2014 01 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
-| Erlass | 06.09.2011 | 01.01.2012 | Erstfassung | SBE XII/3 176 |
+| Erlass | 23.12.2013 | 01.01.2014 | Erstfassung | SBE 2014 01 |
+
+[^1]: VIII D/21/1
