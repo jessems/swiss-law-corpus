@@ -1,15 +1,15 @@
 ---
 jurisdiction: "SZ"
 number: "213.110"
-title: "Verordnung über die Flurgenossenschaften"
+title: "Gesetz über die Flurgenossenschaften"
 lang: "de"
-version: "1990-02-07"
-source: "https://www.lexfind.ch/tolv/84363/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/84371/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17077"
 format: "pdf-layout"
 ---
 
-# Verordnung über die Flurgenossenschaften[^1]
+# Gesetz über die Flurgenossenschaften[^1]
 
 (Vom 28. Juni 1979)
 
@@ -21,7 +21,7 @@ beschliesst:
 
 ###### § 1[^3] I. Geltungsbereich
 
-<sup>1</sup> Diese Verordnung regelt alle gemeinschaftlichen Zusammenschlüsse gemäss § 68 des Einführungsgesetzes zum Zivilgesetzbuch zur Verbesserung und Erschliessung des Bodens innerhalb und ausserhalb des Baugebietes sowie zum Unterhalt solcher Werke.
+<sup>1</sup> Dieses Gesetz regelt alle gemeinschaftlichen Zusammenschlüsse gemäss § 68 des Einführungsgesetzes zum Zivilgesetzbuch zur Verbesserung und Erschliessung des Bodens innerhalb und ausserhalb des Baugebietes sowie zum Unterhalt solcher Werke.
 
 <sup>2</sup> Vorbehalten bleiben die abweichenden Bestimmungen über die Landumlegungsgenossenschaften, die land- und forstwirtschaftlichen Flurgenossenschaften sowie über die Wuhrgenossenschaften.
 
@@ -138,29 +138,32 @@ Mit dem Erwerb der Rechtspersönlichkeit der Genossenschaft dürfen auf den bete
 
 <sup>2</sup> Der Vorstand beschliesst über dringende Unterhaltsarbeiten.
 
-###### § 15 VI. Verweis auf anwendbares Recht
+###### § 15[^6] VI. Verweis auf anwendbares Recht
 
-<sup>1</sup> Für das Einsprache- und Beschwerdeverfahren gilt die Verordnung über die Verwaltungsrechtspflege.
+<sup>1</sup> Für das Einsprache- und Beschwerdeverfahren gilt das Verwaltungsrechtspflegegesetz.
 
-<sup>2</sup> Enthalten im übrigen diese Verordnung oder die gestützt darauf erlassenen Statuten keine Regelung, so finden die Bestimmungen des Gemeindeorganisationsgesetzes sinngemäss Anwendung.
+<sup>2</sup> Enthalten im Übrigen dieses Gesetz oder die gestützt darauf erlassenen Statuten keine Regelung, so finden die Bestimmungen des Gemeindeorganisationsgesetzes sinngemäss Anwendung.
 
-###### § 16 VII. Bestehende Flurgenossenschaften
+###### § 16[^7] VII. Bestehende Flurgenossenschaften
 
-<sup>1</sup> Vor Inkrafttreten dieser Verordnung bestehende Flurgenossenschaften unterstehen dieser Verordnung.
+<sup>1</sup> Vor Inkrafttreten dieses Erlasses bestehende Flurgenossenschaften unterstehen diesem Gesetz.
 
 <sup>2</sup> Soweit erforderlich kann die Aufsichtsbehörde Anpassungen der Statuten verlangen.
 
-###### § 17 VIII. Inkrafttreten
+###### § 17[^8] VIII. Referendum, Publikation, Inkrafttreten
 
-<sup>1</sup> Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung unterstellt.
+<sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
-<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^6]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^9]
 
-[^1]: GS 17-151, mit Änderungen vom 30. November 1989 (GS 17-869) und vom 7. Februar 1990 (GS 18-29).
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 17-151 mit Änderungen vom 30. November 1989 (GS 17-869), vom 7. Februar 1990 (GS 18-29), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, G 23-80m) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 [^2]: GS 17-79.
-[^3]: Abs. 2 in der Fassung vom 30. November 1989.
+[^3]: Abs. 1 in der Fassung vom 25. September 2013; Abs. 2 in der Fassung vom 30. November 1989.
 [^4]: Abs. 2 in der Fassung vom 7. Februar 1990.
 [^5]: Abs. 4 (neu) in der Fassung vom 30. November 1989.
-[^6]: Am 1. September 1979 in Kraft getreten (GS 17-156).
+[^6]: Abs. 2 in der Fassung vom 25. September 2013.
+[^7]: Abs. 1 in der Fassung vom 25. September 2013.
+[^8]: Abs. 1 und 2 in der Fassung vom 25. September 2013; Überschrift und Abs. 3 in der Fassung vom 17. Dezember 2013.
+[^9]: Am 1. September 1979 in Kraft getreten (GS 17-156); Änderungen vom 25. September 2013 sind am 1. Januar 2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
