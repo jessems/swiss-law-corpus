@@ -1,23 +1,23 @@
 ---
 jurisdiction: "SZ"
 number: "661.111"
-title: "Vollzugsverordnung zur Verordnung über Ausbildungsbeiträge"
+title: "Vollzugsverordnung zum Gesetz über Ausbildungsbeiträge"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/83192/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/83195/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16844"
 format: "pdf"
 ---
 
 661.111
-Vollzugsverordnung zur Verordnung über Ausbildungsbeiträge
+Vollzugsverordnung zum Gesetz über Ausbildungsbeiträge
 
 1
 
 (Vom 30. April 2003)
 
 Der Regierungsrat des Kantons Schwyz,
-gestützt auf § 22 der Verordnung über Ausbildungsbeiträge vom 29. Mai 2002, 2
+gestützt auf § 22 des Gesetzes über Ausbildungsbeiträge vom 29. Mai 2002, 2
 
 beschliesst:
 I. Voraussetzungen für Ausbildungsbeiträge
@@ -39,7 +39,7 @@ Das Amt für Berufsbildung führt ein Verzeichnis der stipendienrechtlich anerka
 Beitragsberechtigte Vorbildungen
 
 Vorbildungen, die nach Erfüllung der Schulpflicht absolviert werden, sind stipendienberechtigt, wenn sie als Vorbereitung auf eine Erstausbildung nach § 2
-Absatz 1 und 2 der Verordnung gelten. Dazu zählen insbesondere:
+Absatz 1 und 2 des Gesetzes gelten. Dazu zählen insbesondere:
 a) Berufsvorbereitungsschulen wie 10. Schuljahr, Berufseinführungsjahr, Werkjahr;
 b) Ausbildungen, die Voraussetzung für den Besuch von Berufsausbildungen
 sind wie Handels- und Diplommittelschulen, Vorschulen für medizinische,
@@ -50,8 +50,8 @@ Fachschule oder Hochschule vorausgesetzt werden.
 
 Beitragsberechtigte Weiterbildungen
 
-Zu den Weiterbildungen gemäss § 2 Abs. 4 der Verordnung, die Anspruch auf
-den Bezug von Studiendarlehen begründen, zählen insbesondere:
+Zu den Weiterbildungen gemäss § 2 Abs. 4 des Gesetzes, die Anspruch auf den
+Bezug von Studiendarlehen begründen, zählen insbesondere:
 a) von Berufsverbänden oder vom Bund anerkannte Ausbildungsgänge für
 Verbandsprüfungen, Berufsprüfungen und Höhere Fachprüfungen;
 b) Ausbildungsgänge an Fachschulen und Höhere Fachschulen, die zu einem
@@ -59,7 +59,7 @@ anerkannten Abschluss führen;
 c) Nachdiplomstudiengänge;
 d) Berufsergänzende Ausbildungen;
 e) Kaderausbildungen.
-SRSZ 1.2.2013
+SRSZ 1.1.2015
 
 1
 
@@ -83,7 +83,9 @@ Beginn der Beitragsperiode. Grundlage bildet die letzte rechtskräftige Steuerve
 2
 Der zumutbare Elternbeitrag wird auf der Grundlage des anrechenbaren Einkommens nach Massgabe von Anhang 1 ermittelt.
 3
-Stehen mehrere Kinder gleichzeitig in einer Ausbildung nach § 2 der Verordnung, wird der ermittelte zumutbare Elternbeitrag gleichmässig auf die einzelnen Ausbildungen verteilt.
+Stehen mehrere Kinder gleichzeitig in einer Ausbildung nach § 2 des Gesetzes,
+wird der ermittelte zumutbare Elternbeitrag gleichmässig auf die einzelnen
+Ausbildungen verteilt.
 4
 Werden die Eltern steuerlich getrennt erfasst, wird ihr anrechenbares Einkommen zusammengerechnet und das Vermögen beider Elternteile berücksichtigt.
 1
@@ -102,7 +104,7 @@ b) freiwillige Einkäufe bei Vorsorgeeinrichtungen der 2. Säule.
 3
 Vom Reineinkommen abgerechnet werden:
 a) Fr. 4 000.-- für jedes Kind, zu dessen Unterhalt die Eltern verpflichtet sind;
-b) Fr. 50 000.-- bei Zweitausbildungen und Weiterbildungen, sofern die Voraussetzungen von § 9 Absatz 2 Bst. a der Verordnung erfüllt sind;
+b) Fr. 50 000.-- bei Zweitausbildungen und Weiterbildungen, sofern die Voraussetzungen von § 9 Absatz 2 Bst. a des Gesetzes erfüllt sind;
 c) Fr. 30 000.-- bei Eltern, die steuerlich getrennt erfasst werden.
 1
 
@@ -181,7 +183,7 @@ Das anrechenbare Einkommen von quellenbesteuerten Personen beträgt 80 %
 des der Quellensteuer zugrundeliegenden, auf ein Jahr aufgerechneten aktuellen
 Bruttolohnes.
 
-SRSZ 1.2.2013
+SRSZ 1.1.2015
 
 3
 
@@ -301,10 +303,10 @@ Prozent zu entrichten.
 4
 Das Amt für Berufsbildung entscheidet über Erleichterungen der Rückzahlung,
 der Regierungsrat über den Verzicht auf die Verzinsung oder Rückzahlung von
-Darlehen gemäss § 14 Abs. 3 der Verordnung.
+Darlehen gemäss § 14 Abs. 3 des Gesetzes.
 1
 
-SRSZ 1.2.2013
+SRSZ 1.1.2015
 
 5
 
@@ -373,10 +375,10 @@ Die Vollzugsverordnung zur Verordnung über die Stipendien und Studiendarlehen 1
 
 Inkrafttreten
 
+1
 Diese Vollzugsverordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 2
 Sie tritt am 1. Juli 2003 in Kraft. 11
-1
 
 Anhang 1
 Elternbeitrag pro Jahr
@@ -480,16 +482,17 @@ Elternbeitrag
 
 Je weitere Fr. 1 000.-- anrechenbares Einkommen erhöht sich der zumutbare
 Elternbeitrag um Fr. 800.--.
+1
 
-SRSZ 1.2.2013
+GS 20-397 mit Änderungen vom 29. Juni 2004 (GS 20-576) vom 11. September 2007 (GS
+21-143), vom 11. März 2008 (GS 22-2), vom 18. Dezember 2012 (VVzKindes- und Erwachse-
+
+SRSZ 1.1.2015
 
 7
 
 661.111
-1
-
-GS 20-397 mit Änderungen vom 29. Juni 2004 (GS 20-576) vom 11. September 2007 (GS
-21-143), vom 11. März 2008 (GS 22-2) und vom 18. Dezember 2012 (VVzKindes- und Erwachsenenschutzrecht, GS 23-63i).
+nenschutzrecht, GS 23-63i) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
 2
 SRSZ 661.110.
 3
@@ -509,9 +512,9 @@ Fassung vom 11. März 2008.
 10
 GS 17-607.
 11
-Abl 2003 737; Änderungen vom 29. Juni 2004 sind am 1. Juli 2004 (Abl 2004 1117), vom
-11. September 2007 am 21. September 2007 (Abl 2007 1706), vom 11. März 2008 am 20.
-März 2008 (Abl 2008 657) und vom 18. Dezember 2012 am 1. Januar 2013 (Abl 2012 2958)
-in Kraft getreten.
+Abl 2003 737; Änderungen vom 29. Juni 2004 am 1. Juli 2004 (Abl 2004 1117), vom 11.
+September 2007 am 21. September 2007 (Abl 2007 1706), vom 11. März 2008 am 20. März
+2008 (Abl 2008 657), vom 18. Dezember 2012 am 1. Januar 2013 (Abl 2012 2958) und vom
+17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
 
 8
