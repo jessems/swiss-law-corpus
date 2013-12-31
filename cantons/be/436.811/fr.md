@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.811"
 title: "Verordnung über die Berner Fachhochschule"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/113768/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/113779/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20975"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ l'organisation,
 
 d
 
-le plan de développement, le financement et les rapports,
+le plan de développement, le pilotage et le financement, [Teneur du 30. 10. 2013]
 
 e
 
@@ -107,27 +107,23 @@ reconnaissance des diplômes); RSB 439.18].
 
 Art. 4
 Recherche et développement et contrats de prestation de service
-1 Le recteur ou la rectrice et les responsables de département peuvent conclure avec des tiers du secteur
+1 Les contrats de recherche, de développement et de prestations de service avec des tiers portant sur un
 
-public ou de l’économie privée des contrats de recherche, de développement et de prestations de service.
-2 Les contrats portant sur une somme supérieure à 250 000 francs [Teneur du 28. 6. 2006] par an sont
+montant total supérieur à 250 000 francs par an (frais d'investissement et d'exploitation inclus) sont soumis
+à l'approbation du recteur ou de la rectrice. L'approbation tient compte de la liberté académique. [Teneur
+du 30. 10. 2013]
+2 Les autres contrats conclus avec des tiers doivent être portés à la connaissance du recteur ou de la
 
-approuvés par le recteur ou la rectrice.
-3 Si un contrat prévoit des investissements ou des frais d’exploitation supplémentaires à la charge du
-
-canton, il doit être approuvé par le recteur ou la rectrice, sous réserve des compétences en matière
-d’autorisation de dépenses visées à l’article 10 de l’ordonnance du 15 octobre 2003 sur le compte spécial
-de la Haute école spécialisée bernoise [RSB 621.13].
+rectrice. [Teneur du 30. 10. 2013]
+3 ... [Abrogé le 30. 10. 2013]
 4 Sauf convention contraire, les biens matériels et immatériels financés dans le cadre des mandats
 
 deviennent propriété de la Haute école spécialisée bernoise.
-5 Le recteur ou la rectrice détermine pour quels mandats une taxe doit être perçue pour couvrir les frais
+5 Le règlement sur les finances régit les modalités de détail, notamment les compétences et les taxes
 
-administratifs et en fixe le montant.
-6 Les risques découlant des mandats doivent être inclus dans l’assurance responsabilité civile de la Haute
+destinées à couvrir les frais administratifs. [Teneur du 30. 10. 2013]
+6 ... [Abrogé le 30. 10. 2013]
 
-école spécialisée bernoise ou de ses départements. Les risques particuliers doivent être assurés à part et
-imputés aux contributions de tiers.
 Art. 5
 Droits d’auteur ou de brevet
 1 Les contrats avec des tiers relatifs à l'exploitation d'un droit de brevet acquis dans le cadre du mandat
@@ -152,10 +148,10 @@ prépondérant ne s’y oppose.
 Art. 7
 Evaluation et développement de la qualité
 La Haute école spécialisée bernoise applique un système de développement de la qualité pour surveiller
-
 et améliorer constamment ses performances en matière d’enseignement, de recherche et de
 développement, de prestations de services et de processus de direction stratégiques et opérationnels.
 3. Membres de la Haute école spécialisée bernoise
+
 3.1 Dispositions générales
 Art. 8
 Définition
@@ -211,18 +207,13 @@ de cours ainsi que les enseignants et enseignantes invitées.
 3 Les collaborateurs et les collaboratrices dont le traitement est financé par des contributions de tiers font
 
 partie selon leur qualification et leur statut de l’une des catégories visées à l’alinéa 1.
-Art. 12 [Teneur du 28. 6. 2006]
+Art. 12 [Teneur du 30. 10. 2013]
 Gestion des postes
-1 Le recteur ou la rectrice est responsable de la gestion des postes et du controlling du personnel du
-
-rectorat et des départements cantonaux.
-2 Il ou elle fixe l’état des postes pour les départements dans le cadre des mandats de prestations, ainsi
-
-que pour le rectorat. [Teneur du 12. 3. 2008]
+Le recteur ou la rectrice est responsable de la gestion des postes et du controlling du personnel au sein
+du rectorat et des départements.
 Art. 13
 Compétences
 1. Engagement
-
 Les autorités d'engagement [Teneur du 15. 10. 2008] sont
 a
 
@@ -246,11 +237,12 @@ département conformément à la législation sur le personnel. [Teneur du 28. 6
 2 Le recteur ou la rectrice fixe le traitement initial des autres collaborateurs et collaboratrices sur
 
 proposition du département compétent et conformément à la législation sur le personnel.
-Art. 14a [Introduit le 25. 5. 2011]
+Art. 14a [Teneur du 30. 10. 2013]
 Engagement à durée déterminée
-Dans la mesure où des chargés et des chargées de cours ainsi que des assistants et des assistantes sont
-engagés pour une durée déterminée, l'article 16, alinéa 2 de la loi du 16 septembre 2004 sur le personnel
-(LPers) [RSB 153.01] ne s'applique pas.
+L'article 16a, alinéa 2 de la loi du 16 septembre 2004 sur le personnel (LPers) [RSB 153.01] ne s'applique
+pas aux chargés et chargées de cours, aux assistants et assistantes ni aux collaborateurs et
+collaboratrices scientifiques rétribués par des contributions de tiers, dans la mesure où ils sont engagés
+pour une durée déterminée.
 Art. 15 [Teneur du 25. 5. 2011]
 Activités annexes [Teneur du 25. 5. 2011]
 1 Les activités annexes relevant du domaine de spécialité des enseignants et des enseignantes sont
@@ -276,26 +268,26 @@ c
 les enseignants et les enseignantes engagés à durée indéterminée et dont le degré d'occupation
 est de 50 pour cent au moins.
 
-2 Ce droit s'éteint à la cessation de l'activité dans la Haute école spécialisée bernoise.
+2 Si un enseignant ou une enseignante ne remplit pas les critères définis à l'alinéa 1, lettre c, le recteur ou
 
+la rectrice peut, à titre exceptionnel et pour de justes motifs, octroyer le droit de porter le titre de professeur
+ou de professeure. [Teneur du 30. 10. 2013]
+3 Ce droit s'éteint à la cessation de l'activité dans la Haute école spécialisée bernoise. [Ancien alinéa 2]
+
+Art. 15b [Introduit le 30. 10. 2013]
+Lieu d'affectation
+Les collaborateurs et collaboratrices peuvent être tenus de travailler dans plusieurs lieux de la Haute
+école spécialisée bernoise.
 3.2.2 Enseignants et enseignantes
 Art. 16
-Lieu d’affectation
-1 Le lieu d’affectation des enseignants et des enseignantes est fixé lors de l’engagement.
-2 Les enseignants et les enseignantes peuvent être tenus de travailler dans d’autres lieux de la Haute
-
-école spécialisée bernoise que celui auquel ils sont affectés. Les frais de déplacement en résultant font
-l’objet d’une indemnisation conforme aux dispositions de la législation sur le personnel.
-3 Si un enseignant ou une enseignante doit se déplacer d’un lieu d’affectation à un autre au cours de la
-
-même journée, ses déplacements sont comptabilisés comme temps de travail.
+... [Abrogé le 30. 10. 2013]
 Art. 17
 Résiliation de l’engagement
 L’autorité d'engagement [Teneur du 15. 10. 2008] ainsi que les enseignants et les enseignantes peuvent
 résilier l’engagement pour la fin d’un semestre, moyennant un préavis de trois mois. Les parties peuvent
 s’entendre sur un autre terme ou délai de préavis.
-
 Art. 18
+
 Vacances
 Les enseignants et les enseignantes prennent en règle générale leurs vacances en dehors des périodes
 de cours.
@@ -325,13 +317,13 @@ Mandat
 
 a
 
-exercent une activité d’enseignement;
+exercent une activité d'enseignement et de recherche et développement et fournissent des
+prestations de service; [Teneur du 30. 10. 2013]
 
 b
 
-assurent le lien avec les milieux scientifiques, professionnels, économiques et sociaux par
-l’activité qu’ils exercent dans les projets de recherche appliquée et de développement et par les
-prestations de services qu’ils fournissent dans le cadre de leur mandat;
+assurent, dans le cadre de leur mandat, le lien avec les milieux scientifiques, professionnels,
+économiques et sociaux et [Teneur du 30. 10. 2013]
 
 c
 
@@ -340,19 +332,11 @@ participent à la gestion de la Haute école spécialisée bernoise.
 2 Les projets de recherche appliquée et de développement sont axés sur les pôles de recherche et de
 
 formation de la Haute école spécialisée bernoise.
-3 Le mandat est adapté périodiquement. Le conseil de l’école règle les modalités de détail par voie de
+3 Le mandat est adapté périodiquement. Le conseil de l'école règle les modalités de détail par voie de
 
 règlement. [Teneur du 17. 12. 2008]
 Art. 22
-Temps de travail
-1 Le temps de travail annuel des enseignants et des enseignantes correspond en principe à celui du
-
-personnel de l’administration cantonale bernoise.
-2 Les enseignants et les enseignantes consacrent en règle générale 80 pour cent de leur temps à
-
-l’enseignement et 20 pour cent à la recherche. [Teneur du 28. 6. 2006]
-3 à 5 ... [Abrogés le 28. 6. 2006]
-
+... [Abrogé le 30. 10. 2013]
 Art. 22a [Introduit le 28. 6. 2006]
 Taux d’occupation d’enseignants et d’enseignantes dispensant un enseignement individuel
 1 Les enseignants et les enseignantes dispensant un enseignement individuel peuvent être engagés à un
@@ -364,7 +348,6 @@ un préavis de 30 jours.
 3 Dans la législation sur le personnel et sur la Haute école spécialisée bernoise, le taux d’occupation
 
 effectif moyen des cinq dernières années est en principe déterminant pour les dispositions relatives au
-
 taux d’occupation.
 4 Pour le calcul du droit aux vacances, aux jours de congé et à la formation continue et pour la saisie du
 
@@ -372,6 +355,7 @@ temps de travail annuel, c’est le taux d’occupation effectif actuel à l’i
 déterminant.
 Art. 22b [Teneur du 12. 3. 2008]
 Indemnisation financière du solde de vacances ou du solde horaire [Teneur du 12. 3. 2008]
+
 Le recteur ou la rectrice peut, sur proposition du ou de la responsable de département compétent,
 autoriser au cas par cas l’indemnisation financière d’un solde de vacances ou d’un solde horaire si
 a
@@ -449,6 +433,7 @@ c
 3 Le dernier congé de recherche ou de formation doit normalement être commencé au plus tard trois ans
 
 avant que la limite d’âge soit atteinte.
+
 4 A titre exceptionnel et pour de justes motifs, il peut être dérogé aux conditions énoncées à l’alinéa 1.
 5 Le département réglemente le remplacement pendant le congé.
 
@@ -592,23 +577,18 @@ des locaux sont occupés.
 
 longue durée, l’indemnité doit être fixée par contrat entre le ou la responsable du département et la
 personne exerçant l’activité annexe.
-
 4 L’indemnité peut être calculée sur une base forfaitaire en fonction de valeurs de référence. Le ou la
 
 responsable de département fixe les valeurs de référence.
 3.2.3 Chargés et chargées de cours
-Art. 37 [Teneur du 28. 6. 2006]
-1 Les chargés et les chargées de cours sont des enseignants et des enseignantes assumant un mandat
+Art. 37 [Teneur du 30. 10. 2013]
+1 Les chargés et chargées de cours ont un mandat d'enseignement à la Haute école spécialisée bernoise.
 
-d'enseignement déterminé qui leur est donné en règle générale pour un semestre ou une année d'études.
-2 Dans des cas motivés, un mandat d'enseignement de durée indéterminée peut être donné.
-3 Les chargés et les chargées de cours sont affectés à une classe de traitement ou rémunérés par un
+2 Un mandat d'enseignement est attribué pour un semestre ou une année d'études.
+3 Dans des cas motivés, un mandat d'enseignement de durée indéterminée peut être donné.
+4 Un mandat d'enseignement peut être attribué par mandat de droit privé.
+5 Le conseil de l'école fixe les modalités de détail dans un règlement.
 
-montant forfaitaire ou à la leçon. Ils ne perçoivent ni allocations d'entretien ni 13e mois de traitement. Le
-versement d'allocations familiales est régi par le droit fédéral. [Teneur du 25. 5. 2011]
-4 Le tarif par leçon est de 85 à 260 francs selon la satisfaction des exigences techniques, didactiques et
-
-méthodologiques. [Introduit le 25. 5. 2011]
 3.2.4 Enseignants et enseignantes invités
 Art. 38
 1 Les enseignants et les enseignantes invités sont des personnes qui exercent provisoirement une activité
@@ -658,7 +638,6 @@ Art. 41
 1 Les collaborateurs et les collaboratrices scientifiques participent à des projets s’intéressant à la
 
 recherche, au développement et aux prestations de service ainsi qu’à d’autres champs d’activité.
-
 2 La durée de l’engagement n’est en règle générale pas limitée.
 
 3.2.7 Assistants et assistantes auxiliaires
@@ -685,23 +664,23 @@ cours.
 
 d’un mois.
 3.2.8 Collaborateurs et collaboratrices financés par des contributions de tiers
-Art. 43 [Teneur du 15. 10. 2008]
-Engagement
-Le contrat de travail des collaborateurs et collaboratrices dont le traitement est financé en totalité ou en
-partie par des contributions de tiers porte généralement sur une durée déterminée. Il doit mentionner que
-le traitement est financé par des fonds de tiers.
-Art. 44
-Traitement
-1 Le traitement des collaborateurs et des collaboratrices financés par des contributions de tiers est régi en
+Art. 43 [Teneur du 30. 10. 2013]
+Engagement, traitement et résiliation
+1 L'engagement des collaborateurs et des collaboratrices financés par des contributions de tiers est régi
 
-règle générale par les dispositions applicables aux collaborateurs et collaboratrices dont le traitement est
-financé par les ressources ordinaires.
-2 Dans des cas motivés, le recteur ou la rectrice peut fixer un traitement particulier ou un traitement
+par les dispositions applicables aux collaborateurs et collaboratrices dont le traitement est financé par les
+ressources ordinaires. Les alinéas ci-après sont réservés.
+2 Le contrat de travail porte en règle générale sur une durée déterminée et doit mentionner que le
+
+traitement est financé par des fonds de tiers.
+3 Dans des cas motivés, le recteur ou la rectrice peut fixer un traitement particulier ou un traitement
 
 forfaitaire unique.
-3 Le versement du traitement en cas de maladie, d’accident ou de maternité ainsi que pendant le service
+4 L'épuisement des contributions de tiers constitue en particulier un motif pertinent de résiliation des
 
-militaire, le service civil ou le service de protection civile est régi par la législation sur le personnel.
+rapports de travail au sens de la législation sur le personnel.
+Art. 44
+... [Abrogé le 30. 10. 2013]
 Art. 45
 Prévoyance professionnelle
 1 Dans des cas motivés, le recteur ou la rectrice peut dispenser un collaborateur ou une collaboratrice
@@ -711,47 +690,12 @@ dont le traitement est financé par des contributions de tiers d’adhérer à l
 
 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP) [RS 831.40]. Elle est
 confiée à une institution de prévoyance reconnue par la LPP.
-Art. 45a [Introduit le 17. 12. 2008]
-Assurance collective pour indemnités journalières en cas de maladie pour les collaborateurs et
-collaboratrices rétribués par des contributions de tiers
-1 La Haute école spécialisée bernoise peut conclure une assurance collective pour indemnités
-
-journalières en cas de maladie pour les collaborateurs et collaboratrices dont le traitement est financé par
-des contributions de tiers.
-2 Si une assurance collective pour indemnités journalières en cas de maladie est conclue, les coûts
-
-doivent être financés au moyen du compte de contributions de tiers correspondant.
-3 La participation à la prime est la même pour les collaborateurs et les collaboratrices dont le traitement
-
-est financé par des contributions de tiers que pour les collaborateurs et collaboratrices dont le traitement
-est financé par des fonds publics.
-
+Art. 45a
+... [Abrogé le 30. 10. 2013]
 Art. 46
-Résiliation de l’engagement
-1 Les deux parties peuvent résilier l’engagement pour la fin d’un mois. Les délais de préavis suivants
-
-doivent être respectés, étant entendu que tout engagement financé par les ressources ordinaires de la
-Haute école spécialisée bernoise ayant immédiatement précédé un engagement financé par des
-contributions de tiers est pris en compte dans le calcul de la durée de l’engagement:
-a
-
-lorsque l’engagement a duré un an au maximum: un mois;
-
-b
-
-lorsque l’engagement a duré entre un et trois ans: deux mois;
-
-c
-
-lorsque l’engagement a duré plus de trois ans: trois mois.
-
-2 Des motifs pertinents doivent être invoqués à l’appui de la résiliation d’un engagement. L’épuisement
-
-des contributions de tiers, en particulier, est considéré comme un motif pertinent.
-3 Pour de justes motifs, l’engagement peut être résilié avec effet immédiat par chacune des deux parties.
-
+... [Abrogé le 30. 10. 2013]
 3.3 Etudiants et étudiantes
-3.3.1 Dispositiions générales
+3.3.1 Dispositions générales
 Art. 47
 Quiconque désire étudier et passer des examens à la Haute école spécialisée bernoise doit satisfaire aux
 conditions d’admission et être immatriculé.
@@ -760,6 +704,7 @@ Art. 48
 ... [Abrogé le 25. 5. 2011]
 Art. 49 [Teneur du 12. 3. 2008]
 Admission aux études de bachelor [Teneur du 12. 3. 2008]
+
 1 L’admission aux études de bachelor est régie par la législation fédérale. L’alinéa 2 et l’article 58 sont
 
 réservés.
@@ -786,16 +731,16 @@ Examen d’aptitude [Teneur du 12. 3. 2008]
 Le conseil de l’école fixe, dans un règlement soumis à l’approbation de la Direction de l’instruction
 publique, le contenu et les modalités des examens d’aptitude prévus par la législation fédérale pour
 l’admission aux études de bachelor.
-
 Art. 56 [Teneur du 12. 3. 2008]
 Reconnaissance d’études [Teneur du 12. 3. 2008]
 La reconnaissance d’études suivies dans d’autres institutions de formation est fixée dans les règlements
 d’études et d’examens.
 Art. 56a [Teneur du 12. 3. 2008]
 Admission aux études de master [Teneur du 12. 3. 2008]
-1 L’admission aux études de master est régie par la législation fédérale.
-2 Les règlements d’études et d’examens peuvent fixer des conditions d’admission supplémentaires.
+1 L'admission aux études de master est régie par la législation fédérale.
+2 Le conseil de l'école peut fixer des conditions d'admission supplémentaires dans les règlements soumis
 
+à l'approbation de la Direction de l'instruction publique. [Teneur du 30. 10. 2013]
 Art. 57
 Immatriculation
 L’immatriculation s’effectue par l’intermédiaire du recteur ou de la rectrice.
@@ -822,7 +767,8 @@ la formation ne puisse plus être assurée autrement dans des conditions satisfa
 
 3 Le Conseil-exécutif fixe le nombre de places pour le département, le domaine de spécialité ou la filière
 
-d'études concernés, sur proposition de la Direction de l'instruction publique. [Teneur du 25. 5. 2011]
+d'études concernés pour la première année d'études, sur proposition de la Direction de l'instruction
+publique. [Teneur du 30. 10. 2013]
 4 La Direction de l'instruction publique entend au préalable le recteur ou la rectrice et le département.
 5 La restriction d'admission est fixée pour une année d'études.
 
@@ -846,12 +792,11 @@ considérée avant ou après l'admission.
 école spécialisée. Sur proposition de cette dernière, le conseil de l'école édicte un règlement approuvé par
 la Direction de l'instruction publique.
 3.3.3 ... [Abrogé le 28. 6. 2006]
-Art. 61 [Teneur du 25. 5. 2011]
+Art. 61 [Teneur du 30. 10. 2013]
 Admission après exclusion définitive
 Peut être admis dans la même filière d'études après une exclusion définitive dans une autre haute école
 spécialisée, à l'expiration d'un délai de deux ans, quiconque peut attester d'une activité professionnelle de
-
-deux ans dans le domaine de spécialité de la filière de formation. Les autres conditions d'admission sont
+deux ans dans le domaine de spécialité de la filière de formation. Les conditions d'admission sont
 réservées.
 3.3.4 Règlement-cadre pour les attestations de compétence [Teneur du 28. 6. 2006]
 Art. 62
@@ -871,8 +816,9 @@ Secrétariat et règlement interne
 2 Le conseil de l’école se dote d’un règlement interne.
 
 Art. 65
+
 Indemnité
-1 L’indemnité des membres du conseil de l’école ayant droit de vote mais ne faisant pas partie du
+1 L'indemnité des membres du conseil de l'école ayant droit de vote mais ne faisant pas partie du
 
 personnel de la Haute école spécialisée bernoise se monte à 250 francs par séance. [Teneur du 28. 6.
 2006]
@@ -888,13 +834,17 @@ b
 
 c
 
-2 400 francs pour les autres membres disposant du droit de vote et ne faisant pas partie du
-personnel de la Haute école spécialisée bernoise.
+4 000 francs pour les autres membres du comité du conseil de l'école disposant du droit de vote
+et ne faisant pas partie du personnel de la Haute école spécialisée bernoise, [Teneur du 30. 10.
+2013]
 
-3 Les indemnités sont imputées aux ressources financières ordinaires de la Haute école spécialisée
+d
 
-bernoise.
-4 Au surplus, l’ordonnance du 2 juillet 1980 concernant les indemnités journalières et de déplacement des
+2 400 francs pour les autres membres du conseil de l'école disposant du droit de vote et ne
+faisant pas partie du personnel de la Haute école spécialisée. [Introduite le 30. 10. 2013]
+
+3 ... [Abrogé le 30. 10. 2013]
+4 Au surplus, l'ordonnance du 2 juillet 1980 concernant les indemnités journalières et de déplacement des
 
 membres des commissions cantonales est applicable [RSB 152.256]. [Teneur du 28. 6. 2006]
 4.3 Année d'études
@@ -909,43 +859,208 @@ juillet.
 
 et tient compte des efforts de coordination interrégionale. Les besoins particuliers de chaque département
 peuvent être pris en considération. Le recteur ou la rectrice fixe la structure de l’année d’études.
-5. Plan de développement et financement
-5.1 Dispositions générales
-
-Art. 67
-Principe
+5. Plan de développement, pilotage et financement [Teneur du 30. 10. 2013]
+5.1 Plan de développement [Teneur du 30. 10. 2013]
+Art. 67 [Teneur du 30. 10. 2013]
 1 Le plan de développement de la haute école spécialisée tient compte du programme de législature et du
 
-plan financier du canton, des besoins des institutions de formation rattachées, des objectifs fixés par la
-Confédération et, autant que possible, des plans de développement des hautes écoles spécialisées des
-autres cantons.
-2 Il contribue à coordonner la politique cantonale de l’enseignement supérieur et constitue la base de la
+plan financier du canton ainsi que des objectifs et évolutions de la politique scientifique et financière dans
+le domaine des hautes écoles à l'échelle suisse.
+2 Il contribue à coordonner la politique cantonale de l'enseignement supérieur et constitue la base de la
 
 participation du canton de Berne au plan de développement fédéral des hautes écoles.
-Art. 68
-Convention de prestations
-1 La convention de prestations définit en particulier les mandats attribués en matière d’enseignement et
+3 La Direction de l'instruction publique assure la participation des Directions concernées, la Haute école
 
-de recherche, les indicateurs à fournir annuellement au sujet des prestations ainsi que les ressources
-octroyées à cet effet. Elle présente des modalités d’action et des calendriers pour les domaines qu’il faut
-développer ou supprimer. Elle tient compte de l’avancement au niveau stratégique de la Haute école
-spécialisée bernoise. [Teneur du 28. 6. 2006]
-2 Les modifications du plan intégré «mission – financement» touchant à la Haute école spécialisée
+spécialisée bernoise celle des unités administratives concernées.
+5.1a Mandat de prestations [Introduit le 30. 10. 2013]
+Art. 68 [Teneur du 30. 10. 2013]
+1 Le mandat de prestations du Conseil-exécutif est en général conclu pour une période de quatre ans.
+2 La Direction de l'instruction publique élabore le mandat de prestations en collaboration avec la Haute
 
-bernoise donnent lieu à un contrôle et éventuellement à une adaptation de la convention de prestations.
-[Teneur du 28. 6. 2006]
-3 ... [Abrogé le 28. 6. 2006]
+école spécialisée bernoise.
+3 Les valeurs financières de référence liées à la fourniture des prestations sont définies conformément à
 
-Art. 69 [Teneur du 28. 6. 2006]
-Plan pluriannuel et plan financier
-La direction de la haute école spécialisée élabore le plan pluriannuel et le plan financier interne qu’adopte
-le conseil de l’école.
+l'article 69e, alinéa 2.
+4 Des indicateurs et des valeurs cibles permettant d'évaluer la réalisation des objectifs sont fixés dans le
+
+mandat de prestations.
+5 Si des coupes sont pratiquées dans le cadre de mesures visant à maintenir l'équilibre des finances, le
+
+Conseil-exécutif adapte le mandat de prestations en conséquence.
+5.1b Rapports [Introduit le 30. 10. 2013]
+
+5.1b.1 Rapport de gestion [Introduit le 30. 10. 2013]
+Art. 69 [Teneur du 30. 10. 2013]
+Remise
+1 La Haute école spécialisée bernoise présente chaque année à l'Office de l'enseignement supérieur son
+
+rapport de gestion comportant les priorités de l'exercice et l'état des comptes annuels.
+2 La Direction de l'instruction publique détermine la date de la remise du rapport de gestion en tenant
+
+compte des processus cantonaux.
+3 Le rapport de gestion est porté à la connaissance du Grand Conseil en même temps que le rapport de
+
+révision des comptes annuels élaboré par le Contrôle des finances et l'arrêté d'approbation du Conseilexécutif.
+Art. 69a [Introduit le 30. 10. 2013]
+Priorités de l'exercice
+Les priorités de l'exercice présentées dans le rapport de gestion de la Haute école spécialisée bernoise
+comprennent un tour d'horizon des évolutions générales et des événements qui ont marqué l'année sous
+revue.
+Art. 69b [Introduit le 30. 10. 2013]
+Comptes annuels
+1 Les comptes annuels de la Haute école spécialisée bernoise se composent du bilan, du compte de
+
+résultat, du tableau des flux de trésorerie et d'une annexe.
+2 L'annexe contient des informations complémentaires et explicatives conformes aux normes de
+
+présentation des comptes de la comptabilité financière visées à l'article 69g, alinéa 2.
+3 Les comptes annuels sont révisés par le Contrôle des finances du canton dans le délai fixé par la
+
+Direction de l'instruction publique sur la base des processus cantonaux.
+4 La Direction de l'instruction publique présente les comptes annuels au Conseil-exécutif pour approbation
+
+accompagnés du rapport du Contrôle des finances.
+5.1b.2 Rapport sur l'exécution des prestations et rapports intermédiaires [Introduit le 30. 10. 2013]
+Art. 69c [Introduit le 30. 10. 2013]
+1 La Haute école spécialisée bernoise présente chaque année à la Direction de l'instruction publique un
+
+rapport intermédiaire rendant compte du niveau d'exécution du mandat de prestations.
+2 En règle générale, il n'est pas nécessaire de réaliser un rapport intermédiaire durant l'année de parution
+
+du rapport sur l'exécution des prestations.
+5.1c Procédure de controlling [Introduit le 30. 10. 2013]
+Art. 69d [Introduit le 30. 10. 2013]
+1 Au moins un entretien de controlling est organisé chaque année entre la Direction de l'instruction
+
+publique et la Haute école spécialisée bernoise.
+2 L'entretien de controlling permet d'évaluer le niveau de réalisation des objectifs contenus dans le
+
+mandat de prestations.
+3 Les rapports présentés par la Haute école spécialisée bernoise constituent la base de l'entretien.
+4 Chaque année, dans le cadre de l'approbation des comptes annuels et de la lecture du rapport de
+
+gestion, la Direction de l'instruction publique établit un rapport à l'intention du Conseil-exécutif, dans lequel
+elle évalue le niveau de réalisation des objectifs.
+5 Le Conseil-exécutif mène en règle générale un entretien annuel avec la direction de la Haute école
+
+spécialisée bernoise à propos des enjeux et des priorités de la politique de la formation.
+6 La Direction de l'instruction publique assure la collaboration des Directions concernées.
+
+5.1d Financement [Introduit le 30. 10. 2013]
+Art. 69e [Introduit le 30. 10. 2013]
+
+Subvention cantonale annuelle
+1 Le Conseil-exécutif arrête la subvention cantonale annuelle accordée à la Haute école spécialisée
+
+bernoise.
+2 Le montant de la subvention cantonale annuelle est fixé sur la base du mandat de prestations et des
+
+critères suivants:
+a
+
+nombre d'étudiants et d'étudiantes,
+
+b
+
+coûts moyens des différents domaines à l'échelle suisse,
+
+c
+
+réalisation des objectifs prescrits dans le mandat des prestations,
+
+d
+
+prescriptions du canton en matière de droit du personnel et de politique des traitements,
+
+e
+
+comptes annuels de la Haute école spécialisée bernoise.
+
+3 Le remboursement d'une subvention cantonale arrêtée ou son augmentation sont exclus en cas
+
+d'excédents ou de découverts.
+Art. 69f [Introduit le 30. 10. 2013]
+Autres moyens financiers
+1 La Haute école spécialisée bernoise se finance au travers de la subvention cantonale annuelle ainsi que
+
+d'autres sources telles que les subventions fédérales, les contributions qui lui sont versées par étudiant ou
+étudiante en vertu de conventions intercantonales et les fonds de tiers.
+2 L'ensemble des moyens financiers font partie la fortune de la Haute école spécialisée bernoise.
+3 La Haute école spécialisée bernoise réglemente la gestion de ses moyens.
+
+Art. 69g [Introduit le 30. 10. 2013]
+Principes de présentation des comptes
+1 La Haute école spécialisée bernoise établit sa propre comptabilité. Celle-ci comprend une comptabilité
+
+financière et une comptabilité analytique d'exploitation.
+2 La comptabilité financière est établie selon les normes de présentation des comptes SWISS GAAP RPC
+
+[Swiss Generally Accepted Accounting Principles – Recommandations relatives à la présentation des comptes
+SWISS GAAP RPC, à commander sous www.verlagskv.ch > Webshop].
+3 La comptabilité analytique d'exploitation se fonde sur le manuel de calcul des coûts dans les hautes
+
+écoles spécialisées du Secrétariat d'Etat à la formation, à la recherche et à l'innovation (SEFRI).
+4 Les comptes sont clos au 31 décembre.
+5 La Haute école spécialisée bernoise élabore un manuel relatif à la présentation des comptes, qui doit
+
+être vérifié par le Contrôle des finances et approuvé par la Direction de l'instruction publique.
+Art. 69h [Introduit le 30. 10. 2013]
+Gestion des liquidités
+1 Le canton garantit des liquidités suffisantes à la Haute école spécialisée bernoise.
+2 Les liquidités de la Haute école spécialisée bernoise sont gérées par la Trésorerie centrale du canton.
+3 Le canton et la Haute école spécialisée bernoise concluent un contrat stipulant les prestations à fournir
+
+ainsi que leurs droits et obligations.
+Art. 69i [Introduit le 30. 10. 2013]
+Gestion des assurances
+1 Le canton assure la gestion des assurances de la Haute école spécialisée bernoise.
+2 La gestion des assurances de la Haute école spécialisée bernoise s'effectue via la Gestion centrale des
+
+assurances du canton de Berne rattachée à la Direction des finances.
+3 Le canton et la Haute école spécialisée bernoise concluent un contrat stipulant les prestations à fournir
+
+ainsi que leurs droits et obligations.
+Art. 69k [Introduit le 30. 10. 2013]
+
+Administration des traitements
+1 L'Office du personnel du canton assure le versement des traitements et l'affiliation de la Haute école
+
+spécialisée bernoise aux assurances sociales.
+2 L'administration des traitements s'effectue au moyen du système d'information sur le personnel du
+
+canton de Berne via la Haute école spécialisée bernoise.
+3 Le canton et la Haute école spécialisée bernoise concluent un contrat stipulant les prestations à fournir
+
+ainsi que leurs droits et obligations.
+5.1e Immeubles [Introduit le 30. 10. 2013]
+Art. 69l [Introduit le 30. 10. 2013]
+1 La Haute école spécialisée bernoise coordonne ses besoins en locaux et établit un plan de
+
+développement immobilier périodique à l'intention de la Direction de l'instruction publique en tenant compte
+du plan de développement des hautes écoles et du mandat de prestations.
+2 Dans le cadre de la procédure de controlling, elle rend compte de sa consommation de surface durant la
+
+période sous revue.
+3 L'Office de l'enseignement supérieur contrôle le plan de développement immobilier et demande à l'Office
+
+des immeubles et des constructions qu'il mette à disposition les locaux nécessaires.
+4 La Haute école spécialisée bernoise indique à l'Office de l'enseignement supérieur ainsi qu'à l'Office des
+
+immeubles et des constructions les immeubles dont la propriété lui a été transférée par legs ou donation.
+5 Si, dans le cadre de l'exécution de mandats de tiers, la Haute école spécialisée bernoise loue des
+
+immeubles pour une durée limitée à la charge des moyens correspondants, le contrat de location
+applicable doit être porté à la connaissance de la Direction de l'instruction publique et de la Direction des
+travaux publics, des transports et de l'énergie.
 5.2 Taxes
 Art. 70
-Taxe d’inscription et taxe d’immatriculation
-1 La taxe d’inscription aux études s’élève à 100 francs.
-2 La taxe d’immatriculation s’élève à 100 francs.
-3 Si l’inscription aboutit à l’immatriculation, la taxe d’inscription tient lieu de taxe d’immatriculation.
+Taxe d'inscription et taxe d'immatriculation
+1 La taxe d'inscription à une filière d'études s'élève à 100 francs. [Teneur du 30. 10. 2013]
+2 La taxe d'immatriculation s'élève à 100 francs.
+3 Si l'inscription aboutit à l'immatriculation, la taxe d'inscription tient lieu de taxe d'immatriculation. En cas
+
+d'inscriptions multiples, les taxes d'inscriptions supplémentaires ne peuvent être remboursées. [Teneur du
+30. 10. 2013]
 
 Art. 71
 Examen d’admission
@@ -954,8 +1069,8 @@ Examen d’admission
 3 Si le candidat ou la candidate réussit l’examen, la taxe d’inscription est déduite de la taxe d’examen.
 
 Art. 71a [Introduit le 28. 6. 2006]
-Taxe pour l’examen d’aptitude
-La taxe prélevée pour l’examen d’aptitude des candidats et candidates organisé avant l’admission s’élève
+Taxe pour l'examen d'aptitude
+La taxe prélevée pour l'examen d'aptitude des candidats et candidates organisé avant l'admission s'élève
 à
 a
 
@@ -963,7 +1078,7 @@ a
 
 b
 
-200 francs au Département Economie et administration, santé, travail social.
+200 francs au Département Gestion [Teneur du 30. 10. 2013] , santé, travail social.
 
 Art. 72
 Taxe pour les études de bachelor et de master [Teneur du 28. 6. 2006]
@@ -992,19 +1107,17 @@ université, mais étudient provisoirement à la Haute école spécialisée bern
 sont dispensés de la taxe d’études et de la redevance en faveur des institutions sociales, culturelles et
 sportives.
 Art. 74
-Taxes d’examen
-1. Prélèvement
-1 Le conseil de l’école fixe les taxes d’examen par voie de règlement. [Teneur du 28. 6. 2006]
-2 Les taxes d’examen perçues pour une filière d’études achevée sans répétition d’examen ne doivent pas
+Taxes d'examen [Teneur du 30. 10. 2013]
+1 Le conseil de l'école fixe les taxes d'examen par voie de règlement. [Teneur du 28. 6. 2006]
+2 Les taxes d'examen perçues pour une filière d'études achevée sans répétition d'examen ne doivent pas
 
 excéder un total de 500 francs [Teneur du 13. 4. 2005] .
-3 Si un candidat ou une candidate ne se présente pas à l’examen, la taxe d’examen ne lui est
+3 Si un candidat ou une candidate ne se présente pas à l'examen, la taxe d'examen ne lui est
 
 généralement pas remboursée. Le ou la responsable de département statue sur les exceptions pour de
 justes motifs. [Teneur du 12. 3. 2008]
 Art. 75
-2. Utilisation
-Les taxes d’examen prélevées ne sont pas considérées comme des contributions de tiers.
+... [Abrogé le 30. 10. 2013]
 Art. 76
 Taxes de cours
 1 Les personnes désirant suivre des cours de formation continue à la Haute école spécialisée bernoise
@@ -1026,7 +1139,6 @@ Taxes pour les prestations de service de droit public [Teneur du 25. 5. 2011]
 Le conseil de l'école fixe les taxes pour les prestations de service de droit public.
 5.3 Pour mille du salaire
 Art. 79 [Teneur du 13. 4. 2005]
-
 1 A l'exception des assistants et des assistantes auxiliaires immatriculés comme étudiants et étudiantes,
 
 les collaborateurs et les collaboratrices de la Haute école spécialisée bernoise versent une redevance
@@ -1089,13 +1201,31 @@ Droit disciplinaire
 
 règlements internes ou aux règlements d'études ou enfreignent, pendant leurs études, les interdictions ou
 prescriptions légales.
-2 En cas d'infraction mineure au règlement disciplinaire ou au principe d'intégrité de la science, le ou la
+2 Il y a infraction au principe d'intégrité de la science lorsque des étudiants ou des étudiantes [Alinéa 2
 
-responsable de département compétents peut donner un avertissement à la personne fautive.
+selon teneur du 30. 10. 2013]
 
-3 En cas d'infractions graves ou répétées au règlement disciplinaire ou au principe d'intégrité de la
+a
 
-science, le recteur ou la rectrice peut décider
+utilisent les résultats de recherche de tiers sans en citer la source et les font passer ainsi pour les
+leurs;
+
+b
+
+falsifient des résultats de recherche en présentant intentionnellement de manière erronée le
+processus de recherche ou
+
+c
+
+contreviennent d'une autre manière aux règles de bonne pratique scientifique.
+
+3 En cas d'infraction mineure au règlement disciplinaire ou au principe d'intégrité de la science, le ou la
+
+responsable de département compétents peut donner un avertissement à la personne fautive. [Anciens
+alinéas 2 et 3]
+4 En cas d'infractions graves ou répétées au règlement disciplinaire ou au principe d'intégrité de la
+
+science, le recteur ou la rectrice peut décider [Anciens alinéas 2 et 3]
 a
 
 d'exclure de certains cours la personne fautive et lui interdire d'utiliser certaines installations de la
@@ -1107,13 +1237,13 @@ b
 d'exclure temporairement ou définitivement la personne fautive de la Haute école spécialisée
 bernoise.
 
-4 Si les circonstances l'exigent, le recteur ou la rectrice peut décider, en complément ou en remplacement
+5 Si les circonstances l'exigent, le recteur ou la rectrice peut décider, en complément ou en remplacement
 
-des sanctions prévues à l'alinéa 3, de prendre d'autres mesures propres à maintenir la bonne marche de
-la haute école.
-5 D'autres mesures juridiques comme l'engagement d'une poursuite pénale ou le retrait de titres sont
+des sanctions prévues à l'alinéa 4, de prendre d'autres mesures administratives ou organisationnelles
+propres à maintenir la bonne marche de la haute école. [Teneur du 30. 10. 2013]
+6 D'autres mesures juridiques comme l'engagement d'une poursuite pénale ou le retrait de titres sont
 
-réservées.
+réservées. [Ancien alinéa 5]
 7. Dispositions transitoires et dispositions finales
 Art. 83
 1 Le transfert de l’ancien au nouveau système de rémunération conformément à l’article 18 en corrélation
@@ -1143,6 +1273,7 @@ Abrogation d’arrêtés
 
 1. ACE no 0244 du 28 janvier 1998 intitulé « Berner Fachhochschule; Entschädigung des
 Präsidenten des Schulrates » (n’existe qu’en allemand)
+
 2. ACE no 3018 du 20 septembre 2000 et ACE no 1944 du 2 juillet 2003 intitulés « Einstufung der
 Nebenfachdozentinnen und Nebenfachdozenten an der Hochschule für Musik und Theater »
 (n’existent qu’en allemand)
@@ -1152,7 +1283,6 @@ abrogées.
 Art. 87
 Entrée en vigueur
 1 La présente ordonnance entre en vigueur le 1er juillet 2004.
-
 2 Les articles 22 (temps de travail) et 72, alinéa 1 (taxe d’études, études sanctionnées par un diplôme)
 
 entrent en vigueur le 1er septembre 2004. Les articles 67 et 110, alinéa 1 de l’ordonnance du 13 janvier
@@ -1194,5 +1324,13 @@ ROB 09–12 (II.); O sur l'Université (OUni); en vigueur dès le 1. 1. 2009
 25.5.2011 O
 ROB 11–49; en vigueur dès le 1. 8. 2011
 9.11.2011 O
+
 ROB 11–134 (II.); O fixant les émoluments de l'administration cantonale (O sur les émoluments; OEmo);
 en vigueur dès le 1. 1. 2012
+30.10.2013 O
+ROB 13–94; en vigueur dès le 1. 1. 2014
+Dispositions transitoires
+1. Les mandats d'enseignement à durée déterminée ayant été conclus avant le 1er janvier 2014
+prennent fin selon l'ancien droit.
+2. La modification de l'article 70 OHESB ne s'applique qu'à partir du semestre d'automne 2014–
+2015.

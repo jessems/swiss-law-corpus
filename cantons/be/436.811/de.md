@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.811"
 title: "Verordnung über die Berner Fachhochschule"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/113768/de"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/113779/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20975"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ die Organisation,
 
 d
 
-die Planung, Finanzierung und Berichterstattung,
+die Planung, Steuerung und Finanzierung, [Fassung vom 30. 10. 2013]
 
 e
 
@@ -105,27 +105,22 @@ Ausbildungsabschlüssen [Aufgehoben durch GRB vom 31. 1. 2007 betreffend den Bei
 interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen, BSG 439.18].
 Art. 4
 Forschungs-, Entwicklungs- und Dienstleistungsverträge
-1 Die Rektorin oder der Rektor sowie die Departementsleiterinnen und Departementsleiter können mit
+1 Verträge mit Dritten über Forschung, Entwicklung und Dienstleistung mit einer Gesamtsumme über 250
 
-Dritten der öffentlichen Hand oder der Privatwirtschaft Forschungs-, Entwicklungs- und
-Dienstleistungsverträge abschliessen.
-2 Verträge mit einer Auftragssumme über 250 000 Franken [Fassung vom 28. 6. 2006] pro Jahr sind von
+000 Franken pro Jahr (inkl. Investitionen und Betriebskosten) sind von der Rektorin oder dem Rektor zu
+genehmigen. Die Genehmigung trägt der Wissenschaftsfreiheit Rechnung. [Fassung vom 30. 10. 2013]
+2 Die übrigen Verträge mit Dritten sind der Rektorin oder dem Rektor zur Kenntnis zu bringen. [Fassung
 
-der Rektorin oder dem Rektor zu genehmigen.
-3 Sieht ein Vertrag Investitionen oder Betriebskosten zu Lasten des Kantons vor, ist dieser unter Vorbehalt
-
-der Ausgabenbefugnisse gemäss Artikel 10 der Verordnung vom 15. Oktober 2003 über die Besondere
-Rechnung der Berner Fachhochschule [BSG 621.13] von der Rektorin oder dem Rektor zu genehmigen.
+vom 30. 10. 2013]
+3 … [Aufgehoben am 30. 10. 2013]
 4 Sofern nichts anderes vereinbart ist, gehen die durch die Aufträge finanzierten materiellen und ideellen
 
 Güter in das Eigentum der Berner Fachhochschule über.
-5 Die Rektorin oder der Rektor legt fest, bei welchen Aufträgen eine Abgabe zur Deckung der
+5 Das Finanzreglement regelt die Einzelheiten, namentlich die Zuständigkeiten und die Abgaben zur
 
-Verwaltungskosten entrichtet werden muss, und bestimmt deren Höhe.
-6 Die sich aus den Aufträgen ergebenden Risiken sind in der Betriebshaftpflichtversicherung der Berner
+Deckung der Verwaltungskosten. [Fassung vom 30. 10. 2013]
+6 … [Aufgehoben am 30. 10. 2013]
 
-Fachhochschule oder der Departemente eingeschlossen. Spezielle Risiken sind zu Lasten der Drittmittel
-separat zu versichern.
 Art. 5
 Urheber- und Patentrechte
 1 Verträge mit Dritten über die Verwertung eines Patentrechts, das im Rahmen des Grundauftrages einer
@@ -151,10 +146,10 @@ private Interessen entgegenstehen.
 Art. 7
 Evaluation und Qualitätsentwicklung
 Die Berner Fachhochschule wendet ein Qualitätsentwicklungssystem zur laufenden Überprüfung und
-
 Verbesserung ihrer Leistungen in Lehre, Forschung und Entwicklung, den Dienstleistungen sowie den
 strategischen und operativen Führungsprozessen an.
 3. Die Angehörigen der Berner Fachhochschule
+
 3.1 Gemeinsame Bestimmungen
 Art. 8
 Begriff
@@ -210,18 +205,13 @@ Gastdozentinnen und Gastdozenten.
 3 Mitarbeiterinnen und Mitarbeiter, deren Gehalt durch Drittmittel finanziert wird, gehören ihrer
 
 Qualifikation und Stellung entsprechend einer der Kategorien gemäss Absatz 1 an.
-Art. 12 [Fassung vom 28. 6. 2006]
+Art. 12 [Fassung vom 30. 10. 2013]
 Stellenbewirtschaftung
-1 Die Rektorin oder der Rektor ist für die Stellenbewirtschaftung sowie das Personalcontrolling im Rektorat
-
-und in den kantonalen Departementen verantwortlich.
-2 Sie oder er legt den Stellenetat für die Departemente im Rahmen der Leistungsaufträge und für das
-
-Rektorat fest. [Fassung vom 12. 3. 2008]
+Die Rektorin oder der Rektor ist für die Stellenbewirtschaftung sowie das Personalcontrolling im Rektorat
+und in den Departementen zuständig.
 Art. 13
 Zuständigkeiten
 1. Anstellung
-
 Anstellungsbehörde [Fassung vom 15. 10. 2008] sind
 a
 
@@ -246,10 +236,11 @@ und Departementsleiter im Rahmen der Personalgesetzgebung fest. [Fassung vom 28.
 2 Die Rektorin oder der Rektor legt das Anfangsgehalt der übrigen Mitarbeiterinnen und Mitarbeiter auf
 
 Antrag des zuständigen Departements im Rahmen der Personalgesetzgebung fest.
-Art. 14a [Eingefügt am 25. 5. 2011]
+Art. 14a [Fassung vom 30. 10. 2013]
 Befristung
-Soweit Lehrbeauftragte sowie Assistentinnen und Assistenten befristet angestellt werden, gilt Artikel 16a
-Absatz 2 des Personalgesetzes vom 16. September 2004 (Personalgesetz, PG) [BSG 153.01] nicht.
+Soweit Lehrbeauftragte, Assistentinnen und Assistenten sowie durch Drittmittel finanzierte
+wissenschaftliche Mitarbeiterinnen und Mitarbeiter befristet angestellt werden, gilt Artikel 16a Absatz 2 des
+Personalgesetzes vom 16. September 2004 (Personalgesetz, PG) [BSG 153.01] nicht.
 Art. 15 [Fassung vom 25. 5. 2011]
 Nebenbeschäftigungen
 1 Die Nebenbeschäftigungen innerhalb des Fachgebiets von Dozentinnen und Dozenten richten sich nach
@@ -276,26 +267,28 @@ c
 die Dozentinnen und Dozenten mit einer unbefristeten Anstellung und einem Beschäftigungsgrad
 von mindestens 50 Prozent.
 
-2 Dieses Recht erlischt bei Aufgabe der Tätigkeit an der Berner Fachhochschule.
+2 Erfüllt eine Dozentin oder ein Dozent die Voraussetzungen gemäss Absatz 1 Buchstabe c nicht, kann
 
+die Rektorin oder der Rektor ausnahmsweise und aus wichtigen Gründen das Führen der
+Funktionsbezeichnung Professorin oder Professor bewilligen. [Fassung vom 30. 10. 2013]
+3 Dieses Recht erlischt bei Aufgabe der Tätigkeit an der Berner Fachhochschule. [Entspricht dem
+
+bisherigen Absatz 2]
+
+Art. 15b [Eingefügt am 30. 10. 2013]
+Dienstort
+Die Mitarbeiterinnen und Mitarbeiter können verpflichtet werden, an mehreren Dienstorten der Berner
+Fachhochschule Arbeitsleistungen zu erbringen.
 3.2.2 Dozentinnen und Dozenten
 Art. 16
-Dienstort
-1 Bei der Anstellung wird der Dienstort der Dozentinnen und Dozenten festgelegt.
-2 Dozentinnen und Dozenten können verpflichtet werden, an anderen Dienstorten der Berner
-
-Fachhochschule Arbeitsleistungen zu erbringen. Die dadurch entstehenden Fahrkosten werden nach den
-Bestimmungen der Personalgesetzgebung abgegolten.
-3 Ist am gleichen Arbeitstag ein Wechsel von einem Dienstort zum andern nötig, ist die Reisezeit als
-
-Arbeitszeit anrechenbar.
+… [Aufgehoben am 30. 10. 2013]
 Art. 17
 Auflösung des Anstellungsverhältnisses
 Die Anstellungsbehörde [Fassung vom 15. 10. 2008] sowie die Dozentinnen und Dozenten können das
 Anstellungsverhältnis unter Einhaltung einer Kündigungsfrist von drei Monaten auf das Ende eines
-
 Semesters auflösen. Im gegenseitigen Einvernehmen kann von Termin und Frist abgewichen werden.
 Art. 18
+
 Ferien
 Dozentinnen und Dozenten beziehen ihre Ferien in der Regel während der unterrichtsfreien Zeit.
 Art. 19
@@ -324,13 +317,13 @@ Auftrag
 
 a
 
-sind in der Lehre tätig,
+sind in der Lehre, Forschung und Entwicklung sowie Dienstleistung tätig, [Fassung vom 30. 10.
+2013]
 
 b
 
-gewährleisten im Rahmen ihres Auftrages durch die Tätigkeit in anwendungsorientierten
-Forschungs- und Entwicklungsprojekten sowie durch Dienstleistungen die Verbindung zu
-Wissenschaft, Praxis, Wirtschaft und Gesellschaft und
+gewährleisten im Rahmen ihres Auftrags die Verbindung zu Wissenschaft, Praxis, Wirtschaft und
+Gesellschaft und [Fassung vom 30. 10. 2013]
 
 c
 
@@ -344,15 +337,7 @@ und Ausbildungsschwerpunkten der Berner Fachhochschule.
 17. 12. 2008]
 
 Art. 22
-Arbeitszeit
-1 Die Jahresarbeitszeit der Dozentinnen und Dozenten entspricht grundsätzlich derjenigen des Personals
-
-der bernischen Kantonsverwaltung.
-2 Dozentinnen und Dozenten sind in der Regel zu 80 Prozent in der Lehre und zu 20 Prozent in der
-
-Forschung tätig. [Fassung vom 28. 6. 2006]
-3–5 ... [Aufgehoben am 28. 6. 2006]
-
+… [Aufgehoben am 30. 10. 2013]
 Art. 22a [Eingefügt am 28. 6. 2006]
 Beschäftigungsgrad von Dozentinnen und Dozenten mit Tätigkeit im Einzelunterricht
 1 Dozentinnen und Dozenten, die im Einzelunterricht tätig sind, können mit einem Beschäftigungsgrad
@@ -364,7 +349,6 @@ jeweils auf Beginn eines Semesters angepasst werden.
 3 Massgebend für die Bestimmungen über den Beschäftigungsgrad in der Personalgesetzgebung und in
 
 der Gesetzgebung über die Berner Fachhochschule ist grundsätzlich der durchschnittliche tatsächliche
-
 Beschäftigungsgrad der letzten fünf Jahre.
 4 Für die Berechnung des Ferienanspruchs, des Anspruchs auf arbeitsfreie Tage und auf Weiterbildung
 
@@ -373,6 +357,7 @@ Bandbreite.
 Art. 22b [Fassung vom 12. 3. 2008]
 Finanzielle Abgeltung von Ferien- und Zeitguthaben
 Die Rektorin oder der Rektor kann auf Antrag der zuständigen Departementsleitein oder des zuständigen
+
 Departementsleiters die finanzielle Abgeltung von Ferien- und Zeitguthaben im Einzelfall bewilligen, wenn
 a
 
@@ -450,6 +435,7 @@ Altersgrenze anzutreten.
 4 Ausnahmsweise und aus wichtigen Gründen kann von den Voraussetzungen gemäss Absatz 1
 
 abgewichen werden.
+
 5 Das Departement regelt die Stellvertretung während des Urlaubs.
 
 Art. 28
@@ -532,6 +518,7 @@ Art. 32
 1 Die nicht in Artikel 31 aufgeführten Nebenbeschäftigungen bedürfen einer Bewilligung der Rektorin oder
 
 des Rektors, sofern der Beschäftigungsgrad mindestens 80 Prozent beträgt. Entsprechende Gesuche sind
+
 auf dem Dienstweg einzureichen. [Fassung vom 25. 5. 2011]
 2 Bei dauernder, erheblicher Belastung durch die Nebenbeschäftigungstätigkeit wird die Bewilligung an
 
@@ -588,21 +575,16 @@ oder dem Nebenbeschäftigten zu regeln.
 
 Departementsleiterin oder der Departementsleiter legt die Richtwerte fest.
 3.2.3 Lehrbeauftragte
-Art. 37 [Fassung vom 28. 6. 2006]
+Art. 37 [Fassung vom 30. 10. 2013]
+1 Lehrbeauftragte haben einen Lehrauftrag an der Berner Fachhochschule.
+2 Ein Lehrauftrag wird befristet für ein Semester oder ein Studienjahr erteilt.
+3 In begründeten Fällen kann ein unbefristeter Lehrauftrag erteilt werden.
+4 Ein Lehrauftrag kann durch privatrechtlichen Auftrag erteilt werden.
+5 Der Schulrat regelt die Einzelheiten in einem Reglement.
 
-1 Lehrbeauftragte sind Dozentinnen und Dozenten mit einem bestimmten Lehrauftrag, der in der Regel
-
-befristet für ein Semester oder ein Studienjahr erteilt wird.
-2 In begründeten Fällen kann ein unbefristeter Lehrauftrag erteilt werden.
-3 Lehrbeauftragte werden durch Einreihung in eine Gehaltsklasse, durch einen Pauschalbetrag oder pro
-
-Einzellektion entschädigt. Betreuungszulagen und 13. Monatsgehalt werden nicht ausgerichtet. Die
-Ausrichtung von Familienzulagen richtet sich nach dem Bundesrecht. [Fassung vom 25. 5. 2011]
-4 Der Ansatz pro Einzellektion beträgt je nach Erfüllung der fachlichen und methodisch-didaktischen
-
-Anforderungen zwischen 85 und 260 Franken pro Lektion. [Eingefügt am 25. 5. 2011]
 3.2.4 Gastdozentinnen und Gastdozenten
 Art. 38
+
 1 Gastdozentinnen und Gastdozenten sind Dozentinnen und Dozenten, die vorübergehend mit einem
 
 Lehrauftrag an der Berner Fachhochschule tätig sind.
@@ -670,23 +652,24 @@ Zeit.
 
 jeweils auf Ende des Monats aufgelöst werden.
 3.2.8 Durch Drittmittel finanzierte Mitarbeiterinnen und Mitarbeiter
-Art. 43 [Fassung vom 15. 10. 2008]
-Anstellung
-Der Arbeitsvertrag der Mitarbeiterinnen und Mitarbeiter, deren Gehalt ganz oder teilweise aus Drittmitteln
-finanziert wird, ist in der Regel befristet. Er muss den Hinweis enthalten, dass das Gehalt aus Drittmitteln
-finanziert wird.
-Art. 44
-Gehalt
-1 Das Gehalt der durch Drittmittel finanzierten Mitarbeiterinnen und Mitarbeiter richtet sich in der Regel
+Art. 43 [Fassung vom 30. 10. 2013]
 
-nach den Bestimmungen, wie sie für die Mitarbeiterinnen und Mitarbeiter gelten, deren Gehalt aus
-ordentlichen Mitteln finanziert wird.
-2 Die Rektorin oder der Rektor kann in begründeten Fällen einen besonderen Gehaltsansatz oder eine
+Anstellung, Gehalt und Auflösung
+1 Die Anstellung der durch Drittmittel finanzierten Mitarbeiterinnen und Mitarbeiter richtet sich nach den
+
+Bestimmungen, wie sie für die Mitarbeiterinnen und Mitarbeiter gelten, deren Gehalt aus ordentlichen
+Mitteln finanziert wird. Vorbehalten bleiben die nachfolgenden Absätze.
+2 Der Arbeitsvertrag ist in der Regel befristet und muss den Hinweis enthalten, dass das Gehalt aus
+
+Drittmitteln finanziert wird.
+3 Die Rektorin oder der Rektor kann in begründeten Fällen einen besonderen Gehaltsansatz oder eine
 
 einmalige Gehaltspauschale festlegen.
-3 Die Gehaltsausrichtung bei Krankheit, Unfall und Geburt sowie während des Militär-, Zivilschutz- und
+4 Für eine Auflösung des Anstellungsverhältnisses gilt insbesondere das Auslaufen der Drittmittel als
 
-Zivildienstes richtet sich nach der Personalgesetzgebung.
+triftiger Grund im Sinne der Personalgesetzgebung.
+Art. 44
+… [Aufgehoben am 30. 10. 2013]
 Art. 45
 Berufliche Vorsorge
 1 Die Rektorin oder der Rektor kann in begründeten Fällen die durch Drittmittel finanzierten
@@ -696,42 +679,10 @@ Mitarbeiterinnen und Mitarbeiter von einem Beitritt in die Bernische Pensionskas
 
 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG [SR 831.40]) geforderten
 Minimum. Sie erfolgt in einer durch das BVG anerkannten Vorsorgeeinrichtung.
-Art. 45a [Eingefügt am 17. 12. 2008]
-Krankentaggeldversicherung für durch Drittmittel finanzierte Mitarbeitende
-1 Die Berner Fachhochschule kann für durch Drittmittel finanzierte Mitarbeiterinnen und Mitarbeiter eine
-
-Krankentaggeldversicherung abschliessen.
-2 Wird eine Krankentaggeldversicherung abgeschlossen, sind die Kosten über das jeweilige
-
-Drittmittelkonto zu finanzieren.
-3 Durch Drittmittel finanzierte Mitarbeiterinnen und Mitarbeiter beteiligen sich an der Prämie zu gleichen
-
-Teilen wie durch Staatsmittel finanzierte Angestellte.
+Art. 45a
+… [Aufgehoben am 30. 10. 2013]
 Art. 46
-Auflösung des Dienstverhältnisses
-1 Beide Parteien können das Anstellungsverhältnis jeweils auf Ende eines Monats auflösen. Folgende
-
-Fristen müssen gewahrt werden, wobei eine der Anstellung aus Drittmitteln unmittelbar vorangehende
-Anstellung aus ordentlichen Mitteln der Berner Fachhochschule für die Berechnung der Anstellungsdauer
-mitgerechnet wird:
-a
-
-bei einer Anstellungsdauer bis zu einem Jahr: ein Monat,
-
-b
-
-bei einer Anstellungsdauer von ein bis drei Jahren: zwei Monate,
-
-c
-
-bei einer Anstellungsdauer von mehr als drei Jahren: drei Monate.
-
-2 Für die Auflösung eines Anstellungsverhältnisses sind triftige Gründe anzugeben. Ein triftiger Grund liegt
-
-insbesondere im Auslaufen der Drittmittel.
-3 Das Anstellungsverhältnis kann von beiden Parteien fristlos aufgelöst werden, wenn wichtige Gründe
-
-vorliegen.
+… [Aufgehoben am 30. 10. 2013]
 3.3 Studierende
 3.3.1 Allgemeines
 Art. 47
@@ -754,6 +705,7 @@ Art. 50 bis 52
 Art. 53
 Aufnahmeprüfung [Fassung vom 12. 3. 2008]
 1 ... [Aufgehoben am 12. 3. 2008]
+
 2 ... [Aufgehoben am 12. 3. 2008]
 3 Die gemäss Bundesrecht für die Zulassung zum Studium auf der Bachelorstufe vorgesehenen
 
@@ -774,13 +726,14 @@ Art. 56 [Fassung vom 12. 3. 2008]
 Anerkennung von Studienleistungen
 Die Anerkennung von Studienleistungen, die an anderen Bildungsinstitutionen erbracht worden sind, wird
 in den Studien- und Prüfungsreglementen geregelt.
-Art. 56a [Fassung vom 12. 3. 2008]
+Art. 56a
 Zulassung zur Masterstufe
+1 Die Zulassung zum Studium auf der Masterstufe richtet sich nach Bundesrecht. [Fassung vom 12. 3.
 
-1 Die Zulassung zum Studium auf der Masterstufe richtet sich nach Bundesrecht.
-2 Die Studien- und Prüfungsreglemente können weitere zusätzliche Zulassungsvoraussetzungen
+2008]
+2 Der Schulrat kann weitere zusätzliche Zulassungsvoraussetzungen in Reglementen regeln, die von der
 
-festlegen.
+Erziehungsdirektion zu genehmigen sind. [Fassung vom 30. 10. 2013]
 Art. 57
 Immatrikulation
 Die Immatrikulation erfolgt durch die Rektorin oder den Rektor.
@@ -808,14 +761,15 @@ ein ordnungsgemässes Studium nicht mehr sichergestellt werden kann.
 
 3 Der Regierungsrat legt auf Antrag der Erziehungsdirektion die Anzahl Studienplätze für das betreffende
 
-Departement, den betreffenden Fachbereich oder den betreffenden Studiengang fest. [Fassung vom 25. 5.
-2011]
+Departement, den betreffenden Fachbereich oder den betreffenden Studiengang für das erste Studienjahr
+fest. [Fassung vom 30. 10. 2013]
 4 Die Erziehungsdirektion hört die Rektorin oder den Rektor und das Departement vorgängig an.
 5 Die Zulassungsbeschränkung ist für jedes Studienjahr neu anzuordnen.
 
 Art. 59
 2. Massnahmen
 In Departementen, Fachbereichen und Studiengängen [Fassung vom 25. 5. 2011] , die von
+
 Zulassungsbeschränkungen bedroht sind, sind alle Möglichkeiten auszuschöpfen, die finanziell tragbar
 und für die Gewährleistung der Ausbildungsqualität verantwortbar sind, um den Bewerberinnen und
 Bewerbern den Zugang zum Studium zu ermöglichen.
@@ -835,12 +789,12 @@ von der Erziehungsdirektion genehmigt wird.
 3.3.3 ... [Aufgehoben am 28. 6. 2006]
 Art. 61 [Fassung vom 25. 5. 2011]
 Zulassung nach endgültigem Ausschluss
-Nach einem endgültigen Ausschluss an einer anderen Fachhochschule wird nach Ablauf von zwei Jahren
-zum gleichen Studiengang zugelassen, wer eine Berufstätigkeit von zwei Jahren auf dem Fachgebiet des
-Studiengangs nachweisen kann. Die Erfüllung der übrigen Zulassungsvoraussetzungen bleibt vorbehalten.
+Nach einem endgültigen Ausschluss an einer Fachhochschule [Fassung vom 30. 10. 2013] wird nach
+Ablauf von zwei Jahren zum gleichen Studiengang zugelassen, wer eine Berufstätigkeit von zwei Jahren
+auf dem Fachgebiet des Studiengangs nachweisen kann. Die Erfüllung der übrigen
+Zulassungsvoraussetzungen bleibt vorbehalten.
 3.3.4 Rahmenreglement für Kompetenznachweise [Fassung vom 28. 6. 2006]
 Art. 62
-
 Der Schulrat erlässt ein Rahmenreglement für Kompetenznachweise [Fassung vom 28. 6. 2006] sowie die
 Studienreglemente der Berner Fachhochschule, die von der Erziehungsdirektion zu genehmigen sind.
 4. Organisation
@@ -873,10 +827,15 @@ b
 
 c
 
-2400 Franken für die übrigen stimmberechtigten Mitglieder, die nicht Mitarbeiterinnen oder
-Mitarbeiter der Berner Fachhochschule sind.
+4000 Franken für die übrigen stimmberechtigten Mitglieder des Schulratsausschusses, die nicht
+Mitarbeiterinnen oder Mitarbeiter der Berner Fachhochschule sind, [Fassung vom 30. 10. 2013]
 
-3 Die Entschädigungen werden aus den ordentlichen Mitteln der Berner Fachhochschule bestritten.
+d
+
+2400 Franken für die übrigen stimmberechtigten Mitglieder des Schulrats, die nicht
+Mitarbeiterinnen oder Mitarbeiter der Berner Fachhochschule sind. [Fassung vom 30. 10. 2013]
+
+3 … [Aufgehoben am 30. 10. 2013]
 4 Im Übrigen gilt die Verordnung vom 2. Juli 1980 über die Taggelder und Reiseentschädigungen der
 
 Mitglieder staatlicher Kommissionen [BSG 152.256]. [Fassung vom 28. 6. 2006]
@@ -893,43 +852,203 @@ Juli.
 Berücksichtigung überregionaler Koordinationsbestrebungen grundsätzlich einheitlich. Den speziellen
 Bedürfnissen der einzelnen Departemente kann Rechnung getragen werden. Die Rektorin oder der Rektor
 legt die weitere Gliederung des Studienjahrs fest.
-5. Planung und Finanzierung
-5.1 Allgemeine Bestimmungen
-Art. 67
-Grundsatz
-1 Die Fachhochschulplanung berücksichtigt die Legislatur- und Finanzplanung des Kantons, die
+5. Planung, Steuerung und Finanzierung [Fassung vom 30. 10. 2013]
+5.1 Hochschulplanung [Fassung vom 30. 10. 2013]
+Art. 67 [Fassung vom 30. 10. 2013]
+1 Die Hochschulplanung berücksichtigt die Legislatur- und Finanzplanung des Kantons sowie die
 
-Bedürfnisse der angegliederten Bildungsinstitutionen, die Zielvorgaben des Bundes und soweit möglich die
-Fachhochschulplanungen der übrigen Kantone.
-2 Sie trägt zu einer koordinierten Hochschulpolitik des Kantons bei und bildet die Grundlage für den
+wissenschafts- und finanzpolitischen Zielsetzungen und Entwicklungen im Hochschulbereich auf
+gesamtschweizerischer Ebene.
+2 Sie trägt zu einer koordinierten Hochschulpolitik des Kantons bei und bildet die Grundlage für die
 
-Beitrag des Kantons Bern zur Hochschulplanung des Bundes.
+Mitwirkung des Kantons bei der Hochschulplanung des Bundes.
+3 Die Erziehungsdirektion stellt die Mitwirkung der betroffenen Direktionen, die Berner Fachhochschule
 
-Art. 68
-Leistungsvereinbarung
-1 Die Leistungsvereinbarung enthält insbesondere die Auftragserteilung in Lehre und Forschung, die
+diejenige der betroffenen Organisationseinheiten sicher.
+5.1a Leistungsauftrag [Eingefügt am 30. 10. 2013]
+Art. 68 [Fassung vom 30. 10. 2013]
+1 Der Leistungsauftrag des Regierungsrates wird in der Regel für einen Zeitraum von vier Jahren
 
-jährlich zu liefernden Leistungskennzahlen sowie die dafür gesprochenen Mittel. Sie bezeichnet für die
-Aufbau- und Abbaugebiete Handlungsoptionen und Zeitpläne. Der Stand der Strategieerarbeitung der
-Berner Fachhochschule wird darin berücksichtigt. [Fassung vom 28. 6. 2006]
-2 Änderungen des Aufgaben- und Finanzplans, welche die Berner Fachhochschule betreffen, führen zu
+beschlossen.
+2 Die Erziehungsdirektion erarbeitet den Leistungsauftrag in Zusammenarbeit mit der Berner
 
-einer Überprüfung und gegebenenfalls zu einer Anpassung der Leistungsvereinbarung. [Fassung vom 28.
-6. 2006]
-3 ... [Aufgehoben am 28. 6. 2006]
+Fachhochschule.
+3 Die finanziellen Eckwerte der Leistungserbringung werden gemäss Artikel 69e Absatz 2 bestimmt.
+4 Zur Beurteilung der Zielerreichung werden im Leistungsauftrag Indikatoren und Sollwerte festgelegt.
+5 Werden im Rahmen von Massnahmen zur Erhaltung eines ausgeglichenen Finanzhaushalts Kürzungen
 
-Art. 69 [Fassung vom 28. 6. 2006]
-Mehrjahres- und Finanzplan
-Die Fachhochschulleitung erarbeitet den Mehrjahres- und den schulinternen Finanzplan, der vom Schulrat
-beschlossen wird.
+vorgenommen, passt der Regierungsrat den Leistungsauftrag entsprechend an.
+5.1b Berichterstattung [Eingefügt am 30. 10. 2013]
+5.1b.1 Geschäftsbericht [Eingefügt am 30. 10. 2013]
+Art. 69 [Fassung vom 30. 10. 2013]
+Abgabe
+1 Die Berner Fachhochschule legt dem Amt für Hochschulen jährlich ihren Geschäftsbericht mit den
+
+Tätigkeitsschwerpunkten und der Jahresrechnung vor.
+2 Die Erziehungsdirektion bestimmt den Zeitpunkt der Abgabe unter Berücksichtigung der
+
+gesamtstaatlichen Prozesse.
+3 Der Geschäftsbericht wird dem Grossen Rat zur Kenntnis gebracht, zusammen mit dem Bericht der
+
+Finanzkontrolle zur Jahresrechnung und dem Genehmigungsbeschluss des Regierungsrates.
+
+Art. 69a [Eingefügt am 30. 10. 2013]
+Tätigkeitsschwerpunkte
+Die Tätigkeitsschwerpunkte im Geschäftsbericht der Berner Fachhochschule umfassen eine Übersicht
+über generelle Entwicklungen sowie über prägende Ereignisse im Berichtsjahr.
+Art. 69b [Eingefügt am 30. 10. 2013]
+Jahresrechnung
+1 Die Jahresrechnung der Berner Fachhochschule besteht aus Bilanz, Erfolgsrechnung,
+
+Geldflussrechnung und einem Anhang.
+2 Der Anhang enthält ergänzende und erläuternde Informationen nach den Vorgaben des
+
+Rechnungslegungsstandards der Finanzbuchhaltung gemäss Artikel 69g Absatz 2.
+3 Die Jahresrechnung ist durch die Finanzkontrolle des Kantons bis zu dem von der Erziehungsdirektion
+
+nach Massgabe der gesamtstaatlichen Prozesse vorgegebenen Termin zu prüfen.
+4 Die Erziehungsdirektion legt die Jahresrechnung dem Regierungsrat mit dem Bericht der Finanzkontrolle
+
+zur Genehmigung vor.
+5.1b.2 Leistungsbericht und Zwischenberichte [Eingefügt am 30. 10. 2013]
+Art. 69c [Eingefügt am 30. 10. 2013]
+1 Die Berner Fachhochschule legt der Erziehungsdirektion jährlich einen Zwischenbericht über den
+
+jeweiligen Stand der Erfüllung des Leistungsauftrags vor.
+2 Im Jahr des Leistungsberichts ist in der Regel kein Zwischenbericht zu erstellen.
+
+5.1c Controllingverfahren [Eingefügt am 30. 10. 2013]
+Art. 69d [Eingefügt am 30. 10. 2013]
+1 Zwischen der Erziehungsdirektion und der Berner Fachhochschule findet jährlich mindestens ein
+
+Controlling-Gespräch statt.
+2 Das Controlling-Gespräch dient der Beurteilung des Standes der Zielerreichung des Leistungsauftrags.
+3 Grundlage des Gesprächs bildet die Berichterstattung der Berner Fachhochschule.
+4 Die Erziehungsdirektion erstattet dem Regierungsrat im Rahmen der Genehmigung der Jahresrechnung
+
+und Kenntnisnahme des Geschäftsberichts jährlich Bericht über ihre Beurteilung des Standes der
+Zielerreichung.
+5 Der Regierungsrat führt mit der Berner Fachhochschule in der Regel jährlich ein Gespräch über
+
+bildungspolitische Herausforderungen und Schwerpunkte.
+6 Die Erziehungsdirektion stellt die Mitwirkung der betroffenen Direktionen sicher.
+
+5.1d Finanzierung [Eingefügt am 30. 10. 2013]
+Art. 69e [Eingefügt am 30. 10. 2013]
+Jährlicher Kantonsbeitrag
+1 Der Regierungsrat beschliesst den jährlichen Kantonsbeitrag an die Berner Fachhochschule.
+2 Ausgehend vom Leistungsauftrag wird der jährliche Kantonsbeitrag unter Berücksichtigung folgender
+
+Faktoren festgelegt:
+a
+
+Anzahl der Studierenden,
+
+b
+
+gesamtschweizerische Durchschnittskosten der Fachbereiche,
+
+c
+
+Zielerreichung des Leistungsauftrags,
+
+d
+
+personalrechtliche und gehaltsmässige Vorgaben des Kantons,
+
+e
+
+Jahresrechnung der Berner Fachhochschule.
+
+3 Die Rückzahlung oder Erhöhung eines beschlossenen Kantonsbeitrags bei der Erzielung von
+
+Überschüssen oder Unterdeckungen ist ausgeschlossen.
+
+Art. 69f [Eingefügt am 30. 10. 2013]
+Weitere finanzielle Mittel
+1 Die Berner Fachhochschule finanziert sich über den jährlichen Kantonsbeitrag hinaus durch weitere
+
+Finanzierungsquellen, insbesondere durch Bundesbeiträge, Beiträge für Studierende aus interkantonalen
+Vereinbarungen sowie durch Drittmittel.
+2 Sämtliche Mittel sind Vermögen der Berner Fachhochschule.
+3 Die Berner Fachhochschule regelt die Bewirtschaftung ihrer Mittel.
+
+Art. 69g [Eingefügt am 30. 10. 2013]
+Grundsätze der Rechnungslegung
+1 Die Berner Fachhochschule führt eine eigene Rechnung. Diese beinhaltet eine Finanzbuchhaltung und
+
+eine Betriebsbuchhaltung.
+2 Die Finanzbuchhaltung entspricht dem Rechnungslegungsstandard SWISS GAAP FER. [Swiss
+
+Generally Accepted Accounting Principles Fachempfehlungen zur Rechnungslegung SWISS GAAP FER zu
+beziehen bei: http://www. verlagskv.ch (Webshop)]
+3 Die Betriebsbuchhaltung entspricht dem Kostenrechnungsmodell für Fachhochschulen des
+
+Staatssekretariats für Bildung, Forschung und Innovation SBFI.
+4 Stichtag des Abschlusses ist der 31. Dezember.
+5 Die Berner Fachhochschule erarbeitet ein Handbuch zur Rechnungslegung, das von der Finanzkontrolle
+
+zu prüfen und von der Erziehungsdirektion zu genehmigen ist.
+Art. 69h [Eingefügt am 30. 10. 2013]
+Liquiditätsmanagement
+1 Der Kanton stellt die Liquidität der Berner Fachhochschule sicher.
+2 Das Liquiditätsmanagement der Berner Fachhochschule erfolgt durch die zentrale Tresorerie des
+
+Kantons.
+3 Der Kanton und die Berner Fachhochschule schliessen einen Vertrag über die zu erbringenden
+
+Leistungen sowie über ihre Rechte und Pflichten ab.
+Art. 69i [Eingefügt am 30. 10. 2013]
+Versicherungsmanagement
+1 Der Kanton stellt die Versicherungen der Berner Fachhochschule sicher.
+2 Das Versicherungsmanagement der Berner Fachhochschule erfolgt durch die Fachstelle Risiko- und
+
+Versicherungsmanagement der Finanzdirektion.
+3 Der Kanton und die Berner Fachhochschule schliessen einen Vertrag über die zu erbringenden
+
+Leistungen sowie über ihre Rechte und Pflichten ab.
+Art. 69k [Eingefügt am 30. 10. 2013]
+Gehaltsadministration
+1 Das Personalamt des Kantons stellt die Gehaltsauszahlung und den Anschluss an die
+
+Sozialversicherungen der Berner Fachhochschule sicher.
+2 Die Gehaltsadministration der Berner Fachhochschule erfolgt mittels Personal- und Informationssystem
+
+des Kantons durch die Berner Fachhochschule.
+3 Der Kanton und die Berner Fachhochschule schliessen einen Vertrag über die zu erbringenden
+
+Leistungen sowie über ihre Rechte und Pflichten ab.
+5.1e Liegenschaften [Eingefügt am 30. 10. 2013]
+Art. 69l [Eingefügt am 30. 10. 2013]
+1 Die Berner Fachhochschule koordiniert ihren Raumbedarf und erstellt hierzu eine periodische, mit der
+
+Hochschulplanung und dem Leistungsauftrag abgestimmte Entwicklungsplanung zuhanden der
+Erziehungsdirektion.
+
+2 Sie legt im Rahmen des Controllingverfahrens Rechenschaft über den Flächenkonsum für die
+
+vergangene Periode ab.
+3 Das Amt für Hochschulen prüft die Entwicklungsplanung und beantragt dem Amt für Grundstücke und
+
+Gebäude die Bereitstellung der notwendigen räumlichen Infrastruktur.
+4 Die Berner Fachhochschule teilt dem Amt für Hochschulen sowie dem Amt für Grundstücke und
+
+Gebäude mit, welche Liegenschaften ihr durch Legate oder Schenkungen zu Eigentum übertragen worden
+sind.
+5 Begründet die Berner Fachhochschule für die Erfüllung von Aufträgen Dritter und zu Lasten der
+
+entsprechenden Mittel ein befristetes Mietverhältnis, so ist der entsprechende Mietvertrag der
+Erziehungsdirektion sowie der Bau-, Verkehrs- und Energiedirektion zur Kenntnis zu bringen.
 5.2 Gebühren
 Art. 70
 Anmelde- und Immatrikulationsgebühr
-1 Die Gebühr für die Anmeldung zum Studium beträgt 100 Franken.
+1 Die Gebühr für die Anmeldung zu einem Studiengang beträgt 100 Franken. [Fassung vom 30. 10. 2013]
 2 Die Immatrikulationsgebühr beträgt 100 Franken.
 3 Führt die Anmeldung zur Immatrikulation, wird die Anmeldegebühr als Immatrikulationsgebühr
 
-angerechnet.
+angerechnet. Bei mehreren Anmeldungen werden die übrigen Anmeldegebühren nicht zurückerstattet.
+[Fassung vom 30. 10. 2013]
+
 Art. 71
 Aufnahmeprüfung
 1 Die Einschreibegebühr für Aufnahmeprüfungen beträgt 50 Franken.
@@ -947,7 +1066,8 @@ am Departement der Künste 150 Franken,
 
 b
 
-am Departement für Wirtschaft und Verwaltung, Gesundheit, Soziale Arbeit 200 Franken.
+am Departement für Wirtschaft, Gesundheit, Soziale Arbeit 200 Franken. [Fassung vom 30. 10.
+2013]
 
 Art. 72
 Studiengebühren für das Bachelor- und Masterstudium [Fassung vom 28. 6. 2006]
@@ -964,18 +1084,17 @@ entscheidet die Departementsleiterin oder der Departementsleiter. [Eingefügt am
 Art. 72a [Eingefügt am 12. 3. 2008]
 Beurlaubungsgebühr
 1 Die Beurlaubungsgebühr beträgt 100 Franken pro Semester.
-
 2 Beurlaubte Studierende, die der Vereinigung der Studierenden der Berner Fachhochschule angehören,
 
 bezahlen zudem die Gebühr gemäss Artikel 28 Absatz 3 FaG.
 Art. 73 [Fassung vom 28. 6. 2006]
+
 Gebührenbefreiung
 Studierende, die an einer anderen Fachhochschule oder universitären Hochschule immatrikuliert sind und
 aufgrund einer Vereinbarung vorübergehend an der Berner Fachhochschule studieren, sind von der
 Studiengebühr sowie der Abgabe für soziale, kulturelle und Sporteinrichtungen befreit.
 Art. 74
-Prüfungsgebühren
-1. Erhebung
+Prüfungsgebühren [Fassung vom 30. 10. 2013]
 1 Der Schulrat legt die Prüfungsgebühren in einem Reglement fest. [Fassung vom 28. 6. 2006]
 2 Die Prüfungsgebühren für einen Studiengang, der ohne Prüfungswiederholungen absolviert wird, dürfen
 
@@ -986,8 +1105,7 @@ Ausnahmen aus wichtigen Gründen entscheidet die Departementsleiterin oder der D
 [Fassung vom 12. 3. 2008]
 
 Art. 75
-2. Verwendung
-Die erhobenen Prüfungsgebühren gelten nicht als Drittmittel.
+… [Aufgehoben am 30. 10. 2013]
 Art. 76
 Kursgebühren
 1 Für den Besuch von Weiterbildungsveranstaltungen der Berner Fachhochschule sind Kursgebühren zu
@@ -1019,7 +1137,6 @@ bezeichneten sozialen, kulturellen sowie Sporteinrichtungen.
 5.3a Legate und unselbstständige Stiftungen [Eingefügt am 12. 3. 2008]
 Art. 79a [Eingefügt am 12. 3. 2008]
 Der Schulrat erlässt für jedes Legat und jede unselbstständige Stiftung gemäss Artikel 55 FaG [BSG
-
 435.411] ein Reglement, welches der Erziehungsdirektion jeweils zur Kenntnis zu bringen ist.
 
 6. Verfahren, Rechtspflege und Disziplinarbestimmungen [Fassung vom 25. 5. 2011]
@@ -1065,17 +1182,33 @@ Reglement
 Der Schulrat erlässt ein Reglement über die Rekurskommission, das durch die Erziehungsdirektion zu
 genehmigen ist. Dieses regelt insbesondere die Arbeitsweise der Rekurskommission und die
 Entschädigung der Präsidentin oder des Präsidenten sowie der weiteren Mitglieder.
-Art. 82a [Eingefügt am 25. 5. 2011]
+Art. 82a [Fassung vom 30. 10. 2013]
 Disziplinarrecht
 1 Ein Verstoss gegen die Disziplinarordnung liegt vor, wenn Studierende gegen die Hausordnungen, die
 
 Studienreglemente oder während ihres Studiums gegen Verbote oder Gebote der Rechtsordnung
 verstossen.
-2 Bei einem leichten Verstoss gegen die Disziplinarordnung oder gegen den Grundsatz der Lauterkeit der
+2 Ein Verstoss gegen den Grundsatz der Lauterkeit der Wissenschaft liegt vor, wenn Studierende
+
+a
+
+Forschungsergebnisse Dritter ohne Angabe der Quellen verwenden und damit als eigene
+ausgeben,
+
+b
+
+Forschungsergebnisse durch bewusst tatsachenwidrige Darstellung der Forschungsabläufe
+fälschen oder
+
+c
+
+in anderer Weise gegen die Regeln guter wissenschaftlicher Praxis verstossen.
+
+3 Bei einem leichten Verstoss gegen die Disziplinarordnung oder gegen den Grundsatz der Lauterkeit der
 
 Wissenschaft kann die Leiterin oder der Leiter des zuständigen Departements der fehlbaren Person einen
 Verweis erteilen.
-3 Bei einem schweren oder wiederholten Verstoss gegen die Disziplinarordnung oder gegen den
+4 Bei einem schweren oder wiederholten Verstoss gegen die Disziplinarordnung oder gegen den
 
 Grundsatz der Lauterkeit der Wissenschaft kann die Rektorin oder der Rektor
 a
@@ -1089,12 +1222,12 @@ b
 den vorübergehenden oder dauerhaften Ausschluss vom Studium an der Berner Fachhochschule
 verfügen.
 
-4 Wenn die Umstände es erfordern, kann die Rektorin oder der Rektor zusätzlich oder anstelle der in
+5 Wenn die Umstände es erfordern, kann die Rektorin oder der Rektor zusätzlich oder anstelle der in
 
-Absatz 3 vorgesehenen Sanktionen weitere, im Interesse der Aufrechterhaltung des regulären
-Hochschulbetriebes liegende Massnahmen treffen.
+Absatz 4 vorgesehenen Sanktionen weitere, im Interesse der Aufrechterhaltung des regulären
+Hochschulbetriebes liegende administrative oder organisatorische Massnahmen treffen.
 
-5 Weitere rechtliche Massnahmen, namentlich die Einleitung einer Strafverfolgung oder der Entzug von
+6 Weitere rechtliche Massnahmen, namentlich die Einleitung einer Strafverfolgung oder der Entzug von
 
 Titeln, bleiben vorbehalten.
 7. Übergangs- und Schlussbestimmungen
@@ -1182,3 +1315,10 @@ BAG 11–49, in Kraft am 1. 8. 2011
 Übergangsbestimmungen
 2. Die Gebühren gemäss Ziffer II 5. werden erstmals für das Frühjahressemester 2012 nach dem neuen
 Tarif erhoben.
+30.10.2013 V
+BAG 13–94, in Kraft am 1. 1. 2014
+Übergangsbestimmungen
+1. Befristete Lehraufträge, die vor dem 1. Januar 2014 erteilt worden sind, laufen nach bisherigem
+Recht aus.
+2. Die Änderung von Artikel 70 Absatz 1 und 3 FaV findet erstmals für Anmeldungen für das
+Herbstsemester 2014/15 Anwendung.
