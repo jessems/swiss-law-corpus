@@ -4,8 +4,8 @@ sr: "172.220.113.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/747"
 title: "Ordonnance du Conseil des EPF du 18 septembre 2003 concernant les professeurs des écoles polytechniques fédérales (Ordonnance concernant les professeurs des EPF)"
 lang: "fr"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/747/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-747-20130701-fr-pdf-a.pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/747/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-747-20140101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ des écoles polytechniques fédérales
 172.220.113.40
 
 (Ordonnance sur le corps professoral des EPF)
-du 18 septembre 2003 (Etat le 1er juillet 2013)
+du 18 septembre 2003 (Etat le 1er janvier 2014)
 Approuvée par le Conseil fédéral le 26 novembre 2003
 
 Le Conseil des EPF,
@@ -76,7 +76,7 @@ par le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
 172.220.113.40
 Art. 2
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
 
 Compétences
 
@@ -136,7 +136,7 @@ de l’art. 5.
 Introduit par le ch. I de l’O du Conseil des EPF du 29 juin 2005, approuvée par le CF le
 23 sept. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4811).
 
-Corps professoral des EPF
+O sur le corps professoral des EPF
 
 172.220.113.40
 
@@ -193,7 +193,7 @@ laboratoire ou le secrétariat, pour une activité rémunérée extérieure à l
 
 172.220.113.40
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
 
 Section 3
 Naissance, modification et résiliation des rapports de travail
@@ -255,7 +255,7 @@ seurs assistants, au moment de leur nomination, un engagement à durée indéter
 Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 2 oct. 2007, approuvée par le
 CF le 14 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2291).
 
-Corps professoral des EPF
+O sur le corps professoral des EPF
 
 172.220.113.40
 
@@ -325,7 +325,7 @@ RS 172.220.142.2
 
 172.220.113.40
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
 
 partie de la rente non financée au moment de la résiliation des rapports de travail. La
 rente transitoire n’est pas financée par l’employeur.11
@@ -407,7 +407,7 @@ Ce R n’est pas publié au RO (voir FF 2008 5458).
 Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 2 oct. 2007, approuvée par le
 CF le 14 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2291).
 
-Corps professoral des EPF
+O sur le corps professoral des EPF
 
 172.220.113.40
 
@@ -438,19 +438,19 @@ Salaire
 1 Le salaire initial convenu à l’entrée en fonctions est compris entre le salaire mini-
 
 mum et le salaire maximum de la catégorie dont relève le professeur concerné.
-2 Les salaires minimums et maximums sont (état 2013):
+2 Les salaires minimums et maximums sont (état 2014):
 
 a.
 
-de 208 233 francs et 273 989 francs pour les professeurs ordinaires;
+de 209 274 francs et 275 359 francs pour les professeurs ordinaires;
 
 b.
 
-de 178 105 francs et 243 861 francs pour les professeurs associés;
+de 178 996 francs et 245 080 francs pour les professeurs associés;
 
 c.
 
-de 147 942 francs et 213 699 francs pour les professeurs assistants.17
+de 148 682 francs et 214 767 francs pour les professeurs assistants.17
 
 3 Le salaire initial convenu tient dûment compte de l’expérience professionnelle de
 
@@ -477,8 +477,8 @@ des salaires minimums et maximums visés à l’art. 16, al. 2, let. a et b.
 
 Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 29 juin 2005, approuvée par
 le CF le 23 sept. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4811).
-Nouvelle teneur selon le ch. III de l’O du Conseil des EPF du 6 déc. 2012, approuvée par
-le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 931).
+Nouvelle teneur selon le ch. III de l’O du Conseil des EPF du 26 sept. 2013, approuvée
+par le CF le 29 janv. 2014, en vigueur depuis le 1er janv. 2014 (RO 2014 409).
 Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 29 juin 2005, approuvée par
 le CF le 23 sept. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4811).
 
@@ -486,7 +486,7 @@ le CF le 23 sept. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4811).
 
 172.220.113.40
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
 
 a.
 
@@ -555,7 +555,7 @@ Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 29 juin 2005, appr
 le CF le 23 sept. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4811).
 RS 172.220.113.43
 
-Corps professoral des EPF
+O sur le corps professoral des EPF
 
 Art. 22
 
@@ -632,7 +632,7 @@ jurisprudence sur l’assurance-maladie et l’assurance-accidents.
 
 172.220.113.40
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
 
 3 Un examen par le médecin-conseil peut être ordonné afin d’évaluer l’incapacité de
 
@@ -701,7 +701,7 @@ RS 832.20
 Nouvelle teneur selon le ch. III de l’O du Conseil des EPF du 11 déc. 2008, approuvée
 par le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
 
-Corps professoral des EPF
+O sur le corps professoral des EPF
 
 Art. 3125
 
@@ -730,15 +730,15 @@ Allocations complétant l’allocation familiale
 est inférieure aux montants annuels suivants:
 a.
 
-4409 francs pour le premier enfant donnant droit aux allocations;
+4431 francs pour le premier enfant donnant droit aux allocations;
 
 b.
 
-2847 francs pour tout enfant supplémentaire donnant droit aux allocations;
+2861 francs pour tout enfant supplémentaire donnant droit aux allocations;
 
 c.
 
-3218 francs pour tout enfant supplémentaire donnant droit aux allocations
+3234 francs pour tout enfant supplémentaire donnant droit aux allocations
 qui a atteint l’âge de 16 ans et qui suit une formation ou présente une incapacité de gain.28
 
 2 Le montant des allocations complétant l’allocation familiale correspond à la diffé-
@@ -773,8 +773,8 @@ par le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
 RS 830.1
 Introduit par le ch. III de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le
 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
-Nouvelle teneur selon le ch. III de l’O du Conseil des EPF du 6 déc. 2012, approuvée par
-le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 931).
+Nouvelle teneur selon le ch. III de l’O du Conseil des EPF du 26 sept. 2013, approuvée
+par le CF le 29 janv. 2014, en vigueur depuis le 1er janv. 2014 (RO 2014 409).
 RS 836.2
 
 11
@@ -782,7 +782,7 @@ RS 836.2
 172.220.113.40
 Art. 31b30
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
 
 Allocation pour assistance aux proches parents
 
@@ -861,7 +861,7 @@ RS 172.220.113
 Introduit par le ch. I de l’O du Conseil des EPF du 2 oct. 2007, approuvée par le CF le
 14 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2291).
 
-Corps professoral des EPF
+O sur le corps professoral des EPF
 
 172.220.113.40
 
@@ -931,7 +931,7 @@ RS 172.220.113
 
 172.220.113.40
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
 
 Section 10
 
@@ -994,7 +994,7 @@ compte dans le calcul de la durée maximale autorisée de leur emploi.
 
 RO 2004 725
 
-Corps professoral des EPF
+O sur le corps professoral des EPF
 
 Art. 40a49
 
@@ -1029,4 +1029,4 @@ Introduit par le ch. I de l’O du Conseil des EPF du 29 juin 2005, approuvée p
 
 16
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
