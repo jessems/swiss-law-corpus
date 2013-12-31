@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "551.61"
 title: "Verordnung über die Gebühren der Kantonspolizei"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/21086/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/21087/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4813"
 format: "pdf"
 ---
@@ -38,13 +38,13 @@ Art. 2
 
 Déplacements et frais de tiers
 
-1 Pour l’usage des véhicules, il est perçu un émolument forfaitaire de 50
+1 Pour l’usage des véhicules, il est perçu un émolument forfaitaire de 60
 
 francs par déplacement et par véhicule.
 
 2 Pour les déplacements hors du canton, l’émolument est de 1 fr. 50 par
 
-kilomètre et par véhicule, mais au minimum de 50 francs par déplacement.
+kilomètre et par véhicule, mais au minimum de 60 francs par déplacement.
 En cas d’utilisation de moyens de transports publics, l’émolument
 correspond aux frais de transport.
 
@@ -54,7 +54,7 @@ Fr.
 
 a) embarcation légère, par heure
 
-60.–
+70.–
 1
 
 551.61
@@ -62,7 +62,7 @@ a) embarcation légère, par heure
 Police cantonale, émoluments – O
 
 b) bateau de police, par heure
-175.–
+210.–
 4 Les prestations fournies par les tiers sont calculées et facturées au prix
 coûtant.
 Art. 3
@@ -87,21 +87,21 @@ Pour les frais administratifs liés à l’établissement et à la communication
 rapports, il est perçu :
 Fr.
 
-a) émolument forfaitaire
+a) émolument selon le temps d’exécution
 
-50.–
+60.– à 240.–
 
 b) établissement d’un plan, selon le temps d’exécution
 
-200.– à 1000.–
+240.– à 1200.–
 
 c) établissement d’un croquis, selon le temps d’exécution
 
-50.– à 200.–
+60.– à 240.–
 
 d) photographie
 
-10.–
+12.–
 
 Art. 6
 b) Copies
@@ -115,13 +115,13 @@ a) photocopie en noir et blanc
 
 b) photocopie en couleurs
 
-5.–
+6.–
 
 c) plan de grand format
-70.–
+80.–
 2 Les émoluments prévus à l’alinéa 1 sont également applicables aux
 photocopies de rapports et d’autres documents destinés à des assurances.
-Un émolument forfaitaire de 20 francs est toutefois perçu en sus.
+Un émolument forfaitaire de 25 francs est toutefois perçu en sus.
 3 Les copies destinées à des organes officiels sont franches d’émolument.
 
 2
@@ -133,15 +133,12 @@ Police cantonale, émoluments – O
 Art. 7
 Attestations et autres renseignements
 1 Pour les attestations et autres renseignements délivrés par la Police
-cantonale, il est perçu un émolument forfaitaire de 30 francs.
-2 Les attestations et autres documents destinés à des organes officiels sont
-francs d’émolument.
+cantonale, il est perçu un émolument forfaitaire de 35 francs.
+2…
+
 Art. 8
-
 Matériel
-
 1 Le matériel utilisé par la police judiciaire est facturé au prix coûtant, sous
-
 réserve des forfaits prévus aux alinéas 2 à 5 ci-après.
 2 Pour le matériel utilisé par les services spécialisés, notamment le service
 d’identification judiciaire (SIJ) et le groupe technique accident (GTA), il
@@ -150,22 +147,22 @@ Fr.
 
 a) constat technique
 
-50.–
+60.–
 
 b) frottis de la muqueuse jugale
 
-300.–
+360.–
 
 c) analyse de traces ADN
 
-700.–
+840.–
 
 d) test de viol
 e) enregistrement vidéo (audition filmée,
 reconstitution, etc.)
 
-160.–
-50.–
+190.–
+60.–
 
 3 Pour le matériel utilisé lors d’un accident de la circulation, il est perçu :
 
@@ -173,10 +170,10 @@ Fr.
 
 a) intervention sur une route cantonale ou communale
 
-30.–
+35.–
 
 b) intervention sur une autoroute ou une semi-autoroute
-50.–
+60.–
 4 Les frais éventuels de remplissage des extincteurs et de remplacement du
 matériel de lutte contre la pollution par les hydrocarbures sont dus en sus.
 5 Lorsque les constatations de la Police cantonale engendrent une
@@ -185,15 +182,15 @@ Fr.
 
 a) pour un alcootest
 
-40.–
+50.–
 
 b) pour le contrôle du poids d’un véhicule
 
-50.–
+60.–
 
 c) pour un test de drogue
 
-40.–
+50.–
 
 Art. 9
 
@@ -213,9 +210,9 @@ poursuite :
 1. avec déplacement
 
 551.61
-50.–
+60.–
 
-50.–
+60.–
 
 2. sans déplacement
 c) actes matériels d’exécution d’une décision judiciaire ou
@@ -224,15 +221,15 @@ personnes placées à des fins d’assistance, etc.) ou tout
 autre acte de police judiciaire requis par une autorité,
 par heure et par agent
 
-30.–
+35.–
 
 d) retraits de plaques d’immatriculation
 e) entreposage de véhicules, de bateaux et de matériaux
 dans les locaux de l’Etat, par jour :
 
-70.–
+85.–
 
-50.–
+60.–
 
 1. cycle
 –
@@ -345,7 +342,7 @@ heure et par agent
 j) engagement d’un chien de police avec conducteur, par
 heure et par agent
 
-50.–
+60.–
 
 k) plongée subaquatique, par heure et par agent
 l) engagement d’agents dans des situations particulières,
@@ -355,26 +352,26 @@ m) travaux de retranscription, notamment lors de contrôles
 téléphoniques, d’auditions filmées, par heure et par
 personne
 
+120.–
+120.–
+120.–
+120.–
+120.–
 100.–
-100.–
-100.–
-100.–
-100.–
-80.–
-50.–
+60.–
 
 n) travaux informatiques :
 1. récupération des données, par heure et par agent
 
-100.–
+120.–
 
 2. analyse des données, par heure et par agent
 
-100.–
+120.–
 
 3. stockage des données, par unité de 10 Go
 
-200.–
+240.–
 
 Art. 10
 Procédure
@@ -403,14 +400,14 @@ Pour les actes suivants, il est perçu :
 Fr.
 
 a) délivrance d’un livret de travail OTR
-15.–
+17.–
 b) dispense de la tenue d’un livret de travail OTR ou du
 registre patronal
-30.–
+35.–
 c) autorisation d’une restriction temporaire de la
 circulation ou de la navigation délivrée à un organe
 privé, selon l’importance et la durée de la restriction
-100.– à 800.–
+120.– à 960.–
 Par visite des lieux, il est perçu un émolument de
 d) délivrance d’urgence d’un permis, en dehors des heures
 d’ouverture de l’Office de la circulation et de la
@@ -424,11 +421,11 @@ cantonale dans l’intérêt de particuliers, selon
 l’importance du travail
 Art. 12
 
-100.–
-100.–
+120.–
+120.–
 
 30.–
-30.– à 500.–
+35.– à 600.–
 
 Services spéciaux
 
@@ -449,7 +446,7 @@ hors service reconnues par le Département fédéral de la
 défense, de la protection de la population et des sports
 sont franches d’émolument.
 
-80.–
+100.–
 
 6
 
@@ -463,8 +460,8 @@ par agent
 
 551.61
 
-80.–
 100.–
+120.–
 
 d) plongée subaquatique, par heure et par agent
 e) engagement d’un chien de police avec conducteur, dès
@@ -476,37 +473,36 @@ g) engagement d’agents dans la recherche et le sauvetage
 de personnes dès le quatrième jour – mais dès le premier
 jour en cas de faute grave –, par heure et par agent
 
-100.–
+120.–
 
 h) hébergement d’un chien, forfaitairement
 
 20.–
 
+120.–
+120.–
 100.–
-100.–
-80.–
 
 i) dépannage d’un véhicule :
 1. de jour
+
+240.–
+
 2. de nuit
+300.–
 j) contrôle de passagers d’un avion utilisant un aérodrome
 sis sur le territoire du canton de Fribourg pour des vols à
 vide transnationaux :
 1. pour le contrôle des documents de légitimation,
 forfaitairement
+85.–
 2. pour le contrôle des documents de légitimation avec
 contrôle douanier, forfaitairement
+120.–
 k) autres prestations spéciales fournies principalement
 dans l’intérêt de particuliers, par heure et par agent,
 spécialiste ou collaborateur
-
-200.–
-250.–
-
-70.–
-100.–
-80.– à 100.–
-
+100.– à 120.–
 En cas de risque spécial ou de travail particulièrement difficile, les
 montants prévus à l’alinéa 1 peuvent être augmentés jusqu’à leur double.
 2
@@ -521,7 +517,7 @@ Fr.
 
 a) droit unique de raccordement
 
-620.–
+700.–
 
 b) abonnement mensuel
 
@@ -544,11 +540,11 @@ Fr.
 
 a) première fausse alarme durant une année
 
-100.–
+120.–
 
 b) chaque fausse alarme suivante dans la même année
 
-300.–
+360.–
 
 Art. 14
 Procédure
