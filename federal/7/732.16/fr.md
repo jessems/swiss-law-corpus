@@ -5,344 +5,199 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/793"
 title: "Ordonnance du 12 novembre 2008 sur la Commission fédérale de sécurité nucléaire (OCSN)"
 short: "OCSN"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/793/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-793-20090101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2014-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/793/20140101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-793-20140101-fr-xml-7.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur la Commission fédérale de sécurité nucléaire
-
 732.16
+
+Ordonnance <br>sur la Commission fédérale de sécurité nucléaire
 
 (OCSN)
-du 12 novembre 2008 (Etat le 1er janvier 2009)
+
+du 12 novembre 2008 (État le 1<sup>er</sup> janvier 2014)
 
 Le Conseil fédéral suisse,
-vu les art. 71, al. 1, et 101, al. 1, de la loi du 21 mars 2003 l’énergie nucléaire1,
+
+vu les art. 71, al. 1, et 101, al. 1, de la loi du 21 mars 2003 l’énergie nucléaire[^1],
+
 arrête:
 
-Section 1
+# Section 1 Statut
 
-Statut
+###### Art. 1
 
-Art. 1
-La Commission de sécurité nucléaire (commission) est une commission extraparlementaire au sens de l’art. 57a, al. 1, de la loi du 21 mars 1997 sur l’organisation du
-gouvernement et de l’administration2.
+La Commission de sécurité nucléaire (commission) est une commission extraparlementaire au sens de l’art. 57*a*, al. 1, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^2].
 
-Section 2
+# Section 2 Activités
 
-Activités
+###### Art. 2 Suivi de l’avancement de la science et de la technique ainsi que de la recherche
 
-Art. 2
+<sup>1</sup> La commission suit l’avancement de la science et de la technique en particulier dans le domaine de la sécurité nucléaire.
 
-Suivi de l’avancement de la science et de la technique ainsi
-que de la recherche
+<sup>2</sup> Elle peut recommander des travaux de recherche en Suisse ou la participation d’organes suisses à des projets étrangers ou internationaux.
 
-1 La commission suit l’avancement de la science et de la technique en particulier
+###### Art. 3 Etude des questions fondamentales de sécurité nucléaire
 
-dans le domaine de la sécurité nucléaire.
-2 Elle peut recommander des travaux de recherche en Suisse ou la participation
+<sup>1</sup>
 
-d’organes suisses à des projets étrangers ou internationaux.
-Art. 3
+La commission étudie des questions fondamentales de sécurité nucléaire, en particulier dans les domaines ci-après:
 
-Etude des questions fondamentales de sécurité nucléaire
+- a. la sécurité technique des installations;
+- b. l’influence du mode d’organisation et des comportements sur la sécurité nucléaire;
+- c. la gestion des déchets radioactifs;
+- d. l’appréciation de la sécurité nucléaire;
+- e. la surveillance des installations nucléaires.
 
-1 La commission étudie des questions fondamentales de sécurité nucléaire, en parti-
+<sup>2</sup> Elle peut formuler des recommandations en vue d’améliorer la sécurité nucléaire.
 
-culier dans les domaines ci-après:
-a.
+<sup>3</sup> Elle peut se prononcer sur des questions spécifiques à la demande de l’Inspection fédérale de la sécurité nucléaire (IFSN).
 
-la sécurité technique des installations;
+###### Art. 4 Participation à l’adoption de prescriptions
 
-b.
+<sup>1</sup> La commission participe à l’élaboration des lois et ordonnances dans le domaine de la sécurité nucléaire.
 
-l’influence du mode d’organisation et des comportements sur la sécurité
-nucléaire;
+<sup>2</sup> Elle peut prendre position sur les directives des autorités de surveillance conformément à l’art. 70 de la loi du 21 mars 2003 sur l’énergie nucléaire.
 
-c.
+<sup>3</sup> Elle peut recommander l’adoption ou la modification de prescriptions destinées aux installations nucléaires suisses.
 
-la gestion des déchets radioactifs;
+###### Art. 5 Prises de position
 
-RO 2008 5741
-1
-RS 732.1
-2
-RS 172.010
+<sup>1</sup>
 
-1
+La commission peut prendre position sur les avis d’expertise concernant:
 
-732.16
+- a. l’autorisation générale;
+- b. l’autorisation de construire;
+- c. l’autorisation d’exploiter.
 
-Energie nucléaire
+<sup>2</sup> Elle peut prendre position sur d’autres avis d’expertise des autorités de surveillance.
 
-d.
+<sup>3</sup> Elle se prononce en particulier sur l’adéquation des mesures prévues pour la protection de l’homme et de l’environnement.
 
-l’appréciation de la sécurité nucléaire;
+<sup>4</sup> Dans ses prises de position, elle peut se limiter à certains points déterminés.
 
-e.
+###### Art. 6 Informations
 
-la surveillance des installations nucléaires.
+<sup>1</sup> Les autorités de surveillance fournissent à la commission les informations nécessaires à l’accomplissement de ses tâches, notamment les rapports au sens des annexes 5 et 6 de l’ordonnance du 10 décembre 2004 sur l’énergie nucléaire[^3].
 
-2 Elle peut formuler des recommandations en vue d’améliorer la sécurité nucléaire.
-3 Elle peut se prononcer sur des questions spécifiques à la demande de l’Inspection
+<sup>2</sup> La commission peut se procurer des informations directement auprès du titulaire de l’autorisation de construire ou de l’autorisation d’exploiter si les autorités de surveillance n’en disposent pas.
 
-fédérale de la sécurité nucléaire (IFSN).
-Art. 4
+# Section 3 Organisation
 
-Participation à l’adoption de prescriptions
+###### Art. 7[^4] Composition
 
-1 La commission participe à l’élaboration des lois et ordonnances dans le domaine
+La commission se compose de spécialistes des domaines scientifiques et techniques concernés.
 
-de la sécurité nucléaire.
-2 Elle peut prendre position sur les directives des autorités de surveillance confor-
+###### Art. 7a[^5] Indépendance
 
-mément à l’art. 70 de la loi du 21 mars 2003 sur l’énergie nucléaire.
-3 Elle peut recommander l’adoption ou la modification de prescriptions destinées
+<sup>1</sup> La commission et ses membres ne sont pas liés par des instructions.
 
-aux installations nucléaires suisses.
-Art. 5
+<sup>2</sup> Les membres de la commission exercent leur fonction à titre personnel et non en tant que représentants d’une organisation ou d’une entreprise. Ils ne peuvent pas se faire remplacer.
 
-Prises de position
+<sup>3</sup>
 
-1 La commission peut prendre position sur les avis d’expertise concernant:
+Les membres de la commission doivent être des experts indépendants. Ils ne sont en particulier pas autorisés à entretenir des relations contractuelles ou des rapports de service avec:
 
-a.
+- a. une autorité chargée de l’application de la loi du 21 mars 2003 sur l’énergie nucléaire;
+- b. une unité d’une entreprise exploitant une installation nucléaire suisse, à moins qu’il ne s’agisse d’une institution chargée de l’enseignement et de la recherche scientifiques;
+- c. une organisation ou une autorité chargée de la planification de dépôts en couches géologiques profondes.
 
-l’autorisation générale;
+###### Art. 8 Nomination
 
-b.
+<sup>1</sup> Le Conseil fédéral nomme le président et les autres membres de la commission sur proposition du Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC).
 
-l’autorisation de construire;
+<sup>2</sup> La commission peut soumettre au DETEC des propositions de nomination.
 
-c.
+###### Art. 9 Groupes techniques temporaires
 
-l’autorisation d’exploiter.
+<sup>1</sup> La commission peut instituer des groupes techniques temporaires pour traiter de problèmes spécifiques.
 
-2 Elle peut prendre position sur d’autres avis d’expertise des autorités de surveil-
+<sup>2</sup> Les groupes techniques temporaires préparent des éléments de décision pour la commission.
 
-lance.
-3 Elle se prononce en particulier sur l’adéquation des mesures prévues pour la pro-
+###### Art. 10 Experts
 
-tection de l’homme et de l’environnement.
-4 Dans ses prises de position, elle peut se limiter à certains points déterminés.
+La commission peut faire appel au besoin à des experts, après en avoir référé à l’office fédéral de l’énergie (OFEN).
 
-Art. 6
+###### Art. 11 Secrétariat
 
-Informations
+<sup>1</sup> La commission dispose d’un secrétariat spécialisé. Ce dernier est administrativement rattaché à l’OFEN.
 
-1 Les autorités de surveillance fournissent à la commission les informations néces-
+<sup>2</sup> Les membres du secrétariat participent selon les besoins aux séances de la commission et des groupes techniques temporaires.
 
-saires à l’accomplissement de ses tâches, notamment les rapports au sens des
-annexes 5 et 6 de l’ordonnance du 10 décembre 2004 sur l’énergie nucléaire3.
-2 La commission peut se procurer des informations directement auprès du titulaire de
+# Section 4 Conduite des affaires
 
-l’autorisation de construire ou de l’autorisation d’exploiter si les autorités de surveillance n’en disposent pas.
+###### Art. 12 Séances
 
-3
+<sup>1</sup> La commission se réunit selon les besoins, mais au moins six fois par année, sur convocation du président.
 
-2
+<sup>2</sup> La commission peut inviter à ses séances et à celles des groupes techniques temporaires des collaborateurs de l’IFSN.
 
-RS 732.11
+###### Art. 13 Scrutins
 
-Commission fédérale de sécurité nucléaire
+<sup>1</sup> La commission peut délibérer valablement si deux tiers au moins de ses membres sont présents.
 
-Section 3
+<sup>2</sup> La commission prend ses décisions à la majorité simple des votants. Le président vote; en cas d’égalité des voix, la sienne est prépondérante.
 
-Organisation
+<sup>3</sup> La commission peut délibérer par voie de correspondance. Une décision doit être approuvée par deux tiers des membres pour entrer en force. Elle est alors communiquée lors de la séance suivante.
 
-Art. 7
+###### Art. 14 Procès-verbal
 
-Composition et indépendance
+Les délibérations de la commission et des groupes techniques temporaires sont consignées dans un procès-verbal.
 
-732.16
+###### Art. 15 Rapports
 
-1 La commission se compose de spécialistes des domaines scientifiques et techni-
+<sup>1</sup> La commission adresse au DETEC, avant le 15 décembre de chaque année, son plan de travail pour l’année qui suit.
 
-ques concernés.
-2
+<sup>2</sup> Elle présente au DETEC un rapport d’activité annuel. Celui-ci est publié.
 
-Les milieux favorables et les milieux hostiles à l’énergie nucléaire doivent être
-représentés au sein de la commission.
-3 Les
+<sup>3</sup> D’autres rapports et préavis sont publiés de concert avec l’OFEN.
 
-personnes qui ne sont pas indépendantes des exploitants d’installations
-nucléaires ne doivent pas être majoritaires au sein de la commission.
+###### Art. 16 Récusation
 
-4 Les membres de la commission exercent leur fonction à titre personnel et non en
+<sup>1</sup> Le devoir de récusation des membres de la commission et des experts est régi par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^6].
 
-tant que représentants d’une organisation ou d’une entreprise. Ils ne sont liés à
-aucune instruction. Ils ne peuvent pas se faire remplacer.
-Art. 8
+<sup>2</sup> …[^7]
 
-Nomination
+###### Art. 17 Confidentialité
 
-1 Le Conseil fédéral nomme le président et les autres membres de la commission sur
+<sup>1</sup> Les délibérations de la commission, de ses comités et des groupes techniques ne sont pas publiques. Les débats et documents ont un caractère confidentiel dans la mesure où il existe un intérêt public prépondérant à les garder secrets.
 
-proposition du Département fédéral de l’environnement, des transports, de l’énergie
-et de la communication (DETEC).
-2 La commission peut soumettre au DETEC des propositions de nomination.
+<sup>2</sup> Les membres et les autres personnes présentes aux séances doivent s’en tenir aux prescriptions applicables aux collaborateurs de la Confédération, concernant la discrétion professionnelle et l’obligation de témoigner.
 
-Art. 9
+<sup>3</sup> L’autorité supérieure au sens de l’art. 320, ch. 2, du code pénal[^8] est le DETEC.
 
-Groupes techniques temporaires
+<sup>4</sup> Le devoir de réserve s’applique également aux membres démissionnaires de la commission.
 
-1 La commission peut instituer des groupes techniques temporaires pour traiter de
+###### Art. 18 Rétribution
 
-problèmes spécifiques.
-2 Les groupes techniques temporaires préparent des éléments de décision pour la
+La rétribution des membres de la commission est régie par les dispositions de l’ordonnance du 12 décembre 1996 sur les indemnités journalières et sur les autres indemnités versées aux membres des commissions extraparlementaires[^9].
 
-commission.
-Art. 10
+# Section 5 Dispositions finales
 
-Experts
+###### Art. 19 Abrogation
 
-La commission peut faire appel au besoin à des experts, après en avoir référé à
-l’office fédéral de l’énergie (OFEN).
-Art. 11
+L’ordonnance du 14 mars 1983 concernant la Commission fédérale de la sécurité des installations nucléaires[^10] est abrogée.
 
-Secrétariat
+###### Art. 19a[^11] Disposition transitoire
 
-1 La commission dispose d’un secrétariat spécialisé. Ce dernier est administrative-
+<sup>1</sup> Les relations contractuelles ou les rapports de service visés à l’art. 7*a*, al. 3, que des membres de la commission entretiennent au moment de l’entrée en vigueur de la présente modification peuvent être maintenus jusqu’au terme de la période administrative 2012–2015.
 
-ment rattaché à l’OFEN.
-2 Les membres du secrétariat participent selon les besoins aux séances de la com-
+<sup>2</sup> Les motifs de récusation visés à l’ancien art. 16, al. 2, continuent de s’appliquer aux membres qui entretiennent les relations contractuelles ou les rapports de service visés à l’al. 1.
 
-mission et des groupes techniques temporaires.
+###### Art. 20 Entrée en vigueur
 
-3
+La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2009.
 
-732.16
-
-Energie nucléaire
-
-Section 4
-
-Conduite des affaires
-
-Art. 12
-
-Séances
-
-1 La commission se réunit selon les besoins, mais au moins six fois par année, sur
-
-convocation du président.
-2 La commission peut inviter à ses séances et à celles des groupes techniques tempo-
-
-raires des collaborateurs de l’IFSN.
-Art. 13
-
-Scrutins
-
-1 La commission peut délibérer valablement si deux tiers au moins de ses membres
-
-sont présents.
-2 La commission prend ses décisions à la majorité simple des votants. Le président
-
-vote; en cas d’égalité des voix, la sienne est prépondérante.
-3 La commission peut délibérer par voie de correspondance. Une décision doit être
-
-approuvée par deux tiers des membres pour entrer en force. Elle est alors communiquée lors de la séance suivante.
-Art. 14
-
-Procès-verbal
-
-Les délibérations de la commission et des groupes techniques temporaires sont
-consignées dans un procès-verbal.
-Art. 15
-
-Rapports
-
-1 La commission adresse au DETEC, avant le 15 décembre de chaque année, son
-
-plan de travail pour l’année qui suit.
-2 Elle présente au DETEC un rapport d’activité annuel. Celui-ci est publié.
-3 D’autres rapports et préavis sont publiés de concert avec l’OFEN.
-
-Art. 16
-
-Récusation
-
-1 Le devoir de récusation des membres de la commission et des experts est régi par
-
-la loi fédérale du 20 décembre 1968 sur la procédure administrative4.
-2 Un motif de récusation au sens de l’art. 10 de la loi fédérale du 20 décembre 1968
-
-sur la procédure administrative existe en particulier lorsque le membre de la commission ou l’expert:
-
-4
-
-4
-
-a.
-
-est aussi membre, partenaire ou représentant d’une organisation ou d’une
-entreprise qui est partie à l’affaire;
-
-b.
-
-a participé à la conception, à l’exécution ou à l’exploitation de l’installation
-qui fait l’objet de l’enquête.
-
-RS 172.021
-
-Commission fédérale de sécurité nucléaire
-
-Art. 17
-
-732.16
-
-Confidentialité
-
-1 Les délibérations de la commission, de ses comités et des groupes techniques ne
-
-sont pas publiques. Les débats et documents ont un caractère confidentiel dans la
-mesure où il existe un intérêt public prépondérant à les garder secrets.
-2 Les membres et les autres personnes présentes aux séances doivent s’en tenir aux
-
-prescriptions applicables aux collaborateurs de la Confédération, concernant la
-discrétion professionnelle et l’obligation de témoigner.
-3 L’autorité supérieure au sens de l’art. 320, ch. 2, du code pénal5 est le DETEC.
-4 Le devoir de réserve s’applique également aux membres démissionnaires de la
-
-commission.
-Art. 18
-
-Rétribution
-
-La rétribution des membres de la commission est régie par les dispositions de
-l’ordonnance du 12 décembre 1996 sur les indemnités journalières et sur les autres
-indemnités versées aux membres des commissions extraparlementaires6.
-
-Section 5
-
-Dispositions finales
-
-Art. 19
-
-Abrogation
-
-L’ordonnance du 14 mars 1983 concernant la Commission fédérale de la sécurité
-des installations nucléaires7 est abrogée.
-Art. 20
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 2009.
-
-5
-6
-7
-
-RS 311.0
-RS 172.311
-[RO 1983 278, 2005 601 annexe 7 ch. 1]
-
-5
-
-732.16
-
-6
-
-Energie nucléaire
+[^1]: RS 732.1
+[^2]: RS 172.010
+[^3]: RS 732.11
+[^4]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2013 (Exigences plus sévères concernant l’indépendance des membres), en vigueur depuis le 1er janv. 2014 (RO 2013 4511).
+[^5]: Introduit par le ch. I de l’O du 20 nov. 2013 (Exigences plus sévères concernant l’indépendance des membres), en vigueur depuis le 1er janv. 2014 (RO 2013 4511).
+[^6]: RS 172.021
+[^7]: Abrogé par le ch. I de l’O du 20 nov. 2013 (Exigences plus sévères concernant l’indépendance des membres), avec effet au 1er janv. 2014 (RO 2013 4511).
+[^8]: RS 311.0
+[^9]: RS 172.311
+[^10]: [RO 1983 278, 2005 601 annexe 7 ch. 1]
+[^11]: Introduit par le ch. I de l’O du 20 nov. 2013 (Exigences plus sévères concernant l’indépendance des membres), en vigueur depuis le 1er janv. 2014 (RO 2013 4511).
