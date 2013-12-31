@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 05"
 title: "Loi sur la promotion de l'agriculture"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/170354/fr"
+version: "2014-01-01"
+source: "https://www.lexfind.ch/tolv/170355/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30933"
 format: "pdf"
 ---
@@ -141,7 +141,7 @@ Afin de financer les mesures prévues au chapitre III de la présente loi, il es
 Art. 30 Alimentation du fonds
 1 Le fonds de promotion agricole est alimenté par :
 a) les contributions annuelles des exploitants;
-b) les contributions de l’Etat inscrites aux budgets;
+b) les attributions budgétaires annuelles de l'Etat; (3)
 c) les subventions éventuelles de la Confédération;
 d) les contributions éventuelles issues d’action de partenariat avec des communes et autres collectivités publiques;
 e) les contributions éventuelles issues d’action de partenariat avec le secteur privé;
@@ -232,10 +232,13 @@ Entrée en vigueur
 
 25.01.2008
 01.07.2010
+04.10.2013
 
 08.04.2008
 01.01.2011
+01.01.2014
 
 Modifications :
 1. n. : 34/3
 2. n.t. : 33/1
+3. n.t. : 30/1b
