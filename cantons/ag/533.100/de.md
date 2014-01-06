@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "533.100"
 title: "Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen"
 lang: "de"
-version: "2013-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/533.100/versions/1952/show_as_json"
+version: "2014-01-07"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/533.100/versions/3750/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1435"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen
 
-Vom 15.11.2007 (Stand 01.07.2013)
+Vom 15.11.2007 (Stand 07.01.2014)
 
 Die Konferenz der Kantonalen Justiz- und Polizeidirektorinnen und -direktoren verabschiedet folgenden Konkordatstext:
 
@@ -77,7 +77,7 @@ Die Konferenz der Kantonalen Justiz- und Polizeidirektorinnen und -direktoren ve
 
 <sup>1</sup> Einer Person, die sich anlässlich von Sportveranstaltungen nachweislich an Gewalttätigkeiten gegen Personen oder Sachen beteiligt hat, kann der Aufenthalt in einem genau umschriebenen Gebiet im Umfeld von Sportveranstaltungen (Rayon) zu bestimmten Zeiten verboten werden. Die zuständige Behörde bestimmt, für welche Rayons das Verbot gilt. \*
 
-<sup>2</sup> Das Rayonverbot wird für eine Dauer von einem bis zu drei Jahren verfügt. Es kann Rayons in der ganzen Schweiz umfassen. \*
+<sup>2</sup> Das Rayonverbot wird für eine Dauer bis zu drei Jahren verfügt.[^2] Es kann Rayons in der ganzen Schweiz umfassen. \*
 
 <sup>3</sup> Das Verbot kann von den folgenden Behörden verfügt werden: \*
 
@@ -101,10 +101,10 @@ Der Vorrang bei sich konkurrenzierenden Zuständigkeiten folgt der Reihenfolge d
 
 <sup>1</sup> Eine Person kann verpflichtet werden, sich für eine Dauer von bis zu drei Jahren zu bestimmten Zeiten bei einer von der zuständigen Behörde bezeichneten Amtsstelle zu melden, wenn: \*
 
-- a) \* sie sich anlässlich von Sportveranstaltungen nachweislich an Gewalttätigkeiten gegen Personen im Sinne von Artikel 2 Absatz 1 Buchstaben a und c–j beteiligt hat. Ausgenommen sind Tätlichkeiten nach Art. 126 Abs. 1 StGB[^2];
-- b) \* sie Sachbeschädigungen im Sinne von Art 144 Abs. 2 und 3 StGB[^3] begangen hat;
+- a) \* sie sich anlässlich von Sportveranstaltungen nachweislich an Gewalttätigkeiten gegen Personen im Sinne von Artikel 2 Absatz 1 Buchstaben a und c–j beteiligt hat. Ausgenommen sind Tätlichkeiten nach Art. 126 Abs. 1 StGB[^3];
+- b) \* sie Sachbeschädigungen im Sinne von Art 144 Abs. 2 und 3 StGB[^4] begangen hat;
 - c) \* sie Waffen, Sprengstoff, Schiesspulver oder pyrotechnische Gegenstände in der Absicht verwendet hat, Dritte zu gefährden oder zu schädigen oder wenn sie dies in Kauf genommen hat;
-- d) \* gegen sie in den letzten zwei Jahren bereits eine Massnahme nach diesem Konkordat oder eine Ausreisebeschränkung nach Artikel 24c BWIS[^4] verfügt wurde und sie erneut gegen Artikel 2 dieses Konkordats verstossen hat;
+- d) \* gegen sie in den letzten zwei Jahren bereits eine Massnahme nach diesem Konkordat oder eine Ausreisebeschränkung nach Artikel 24c BWIS[^5] verfügt wurde und sie erneut gegen Artikel 2 dieses Konkordats verstossen hat;
 - e) \* aufgrund konkreter und aktueller Tatsachen anzunehmen ist, dass sie sich durch andere Massnahmen nicht von Gewalttätigkeiten anlässlich von Sportveranstaltungen abhalten lässt; oder
 - f) \* die Meldeauflage im Verhältnis zu anderen Massnahmen im Einzelfall als milder erscheint.
 
@@ -123,7 +123,7 @@ Der Vorrang bei sich konkurrenzierenden Zuständigkeiten folgt der Reihenfolge d
 
 <sup>3</sup> Die Meldestelle informiert die Behörde, die die Meldeauflage verfügt hat, unverzüglich über erfolgte oder ausgebliebene Meldungen.
 
-<sup>4</sup> Wird eine Meldeauflage ohne entschuldbare Gründe nach Abs. 2 verletzt, wird ihre Dauer verdoppelt. \*
+<sup>4</sup> … \*
 
 ###### Art. 8 Polizeigewahrsam
 
@@ -146,7 +146,7 @@ Der Vorrang bei sich konkurrenzierenden Zuständigkeiten folgt der Reihenfolge d
 
 <sup>1</sup> Nationale Sportveranstaltungen nach Artikel 8 Absatz 1 Buchstabe a sind Veranstaltungen, die von den nationalen Sportverbänden oder den nationalen Ligen organisiert werden, oder an denen Vereine dieser Organisationen beteiligt sind.
 
-<sup>2</sup> Schwerwiegende Gewalttätigkeiten im Sinne von Artikel 8 Absatz 1 Buchstabe a sind namentlich strafbare Handlungen nach den Artikeln 111–113, 122, 123 Ziffer 2, 129, 144 Absatz 3, 221, 223 oder nach Artikel 224 StGB[^5].
+<sup>2</sup> Schwerwiegende Gewalttätigkeiten im Sinne von Artikel 8 Absatz 1 Buchstabe a sind namentlich strafbare Handlungen nach den Artikeln 111–113, 122, 123 Ziffer 2, 129, 144 Absatz 3, 221, 223 oder nach Artikel 224 StGB[^6].
 
 <sup>3</sup> Die zuständige Behörde am Wohnort der betreffenden Person bezeichnet die Polizeistelle, bei der sich die betreffende Person einzufinden hat und bestimmt den Beginn und die Dauer des Gewahrsams.
 
@@ -176,9 +176,9 @@ Der Vorrang bei sich konkurrenzierenden Zuständigkeiten folgt der Reihenfolge d
 
 <sup>1</sup> Die Kantone bezeichnen die zuständigen Behörden für die Bewilligungen nach Artikel 3a Abs. 1 und die Massnahmen nach den Artikeln 3a Abs. 2–4, 3b und 4–9. \*
 
-<sup>2</sup> Die zuständige Behörde weist zum Zwecke der Vollstreckung der Massnahmen nach Kapitel 3 auf die Strafdrohung von Artikel 292 StGB[^6] hin. \*
+<sup>2</sup> Die zuständige Behörde weist zum Zwecke der Vollstreckung der Massnahmen nach Kapitel 3 auf die Strafdrohung von Artikel 292 StGB[^7] hin. \*
 
-<sup>3</sup> Die Kantone melden dem Bundesamt für Polizei (fedpol) gestützt auf Art. 24a Abs. 4 BWIS[^7] :
+<sup>3</sup> Die Kantone melden dem Bundesamt für Polizei (fedpol) gestützt auf Art. 24a Abs. 4 BWIS[^8] :
 
 - a) Verfügungen und Aufhebungen von Massnahmen nach den Artikeln 4–9 und 12;
 - b) Verstösse gegen Massnahmen nach den Artikeln 4–9 sowie die entsprechenden Strafentscheide;
@@ -188,7 +188,7 @@ Der Vorrang bei sich konkurrenzierenden Zuständigkeiten folgt der Reihenfolge d
 
 ###### Art. 14 Information des Bundes
 
-<sup>1</sup> Das Generalsekretariat der Konferenz der Kantonalen Justiz- und Polizeidirektorinnen und -direktoren (KKJPD) informiert die Bundeskanzlei über das vorliegende Konkordat. Das Verfahren richtet sich nach Artikel 27o RVOV[^8] .
+<sup>1</sup> Das Generalsekretariat der Konferenz der Kantonalen Justiz- und Polizeidirektorinnen und -direktoren (KKJPD) informiert die Bundeskanzlei über das vorliegende Konkordat. Das Verfahren richtet sich nach Artikel 27o RVOV[^9] .
 
 ###### Art. 15 Inkrafttreten
 
@@ -257,6 +257,8 @@ Der Vorrang bei sich konkurrenzierenden Zuständigkeiten folgt der Reihenfolge d
 | 02.02.2012 | 01.07.2013 | Art. 13 Abs. 3, lit. c) | geändert | 2013/3-01 |
 | 02.02.2012 | 01.07.2013 | Titel 5. | eingefügt | 2013/3-01 |
 | 02.02.2013 | 01.07.2013 | Art. 15 Abs. 2 | eingefügt | 2013/3-01 |
+| 07.01.2014 | 07.01.2014 | Art. 4 Abs. 2 | geändert | 2014/3-08 |
+| 07.01.2014 | 07.01.2014 | Art. 7 Abs. 4 | aufgehoben | 2014/3-08 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -276,6 +278,7 @@ Der Vorrang bei sich konkurrenzierenden Zuständigkeiten folgt der Reihenfolge d
 | Art. 3b | 02.02.2012 | 01.07.2013 | eingefügt | 2013/3-01 |
 | Art. 4 Abs. 1 | 02.02.2012 | 01.07.2013 | geändert | 2013/3-01 |
 | Art. 4 Abs. 2 | 02.02.2012 | 01.07.2013 | geändert | 2013/3-01 |
+| Art. 4 Abs. 2 | 07.01.2014 | 07.01.2014 | geändert | 2014/3-08 |
 | Art. 4 Abs. 3 | 02.02.2012 | 01.07.2013 | geändert | 2013/3-01 |
 | Art. 4 Abs. 3, lit. a) | 02.02.2012 | 01.07.2013 | eingefügt | 2013/3-01 |
 | Art. 4 Abs. 3, lit. b) | 02.02.2012 | 01.07.2013 | eingefügt | 2013/3-01 |
@@ -294,6 +297,7 @@ Der Vorrang bei sich konkurrenzierenden Zuständigkeiten folgt der Reihenfolge d
 | Art. 6 Abs. 3 | 02.02.2012 | 01.07.2013 | geändert | 2013/3-01 |
 | Art. 7 Abs. 1 | 02.02.2012 | 01.07.2013 | geändert | 2013/3-01 |
 | Art. 7 Abs. 4 | 02.02.2012 | 01.07.2013 | eingefügt | 2013/3-01 |
+| Art. 7 Abs. 4 | 07.01.2014 | 07.01.2014 | aufgehoben | 2014/3-08 |
 | Art. 10 Abs. 1 | 02.02.2012 | 01.07.2013 | geändert | 2013/3-01 |
 | Titel 4. | 02.02.2012 | 01.07.2013 | geändert | 2013/3-01 |
 | Art. 12 Abs. 1 | 02.02.2012 | 01.07.2013 | geändert | 2013/3-01 |
@@ -305,10 +309,11 @@ Der Vorrang bei sich konkurrenzierenden Zuständigkeiten folgt der Reihenfolge d
 | Art. 15 Abs. 2 | 02.02.2013 | 01.07.2013 | eingefügt | 2013/3-01 |
 
 [^1]: SR 311.0
-[^2]: SR 311.0
+[^2]: Fassung gemäss Urteil des Bundesgerichts vom 7. Januar 2014 (1C_176/2013; 1C_684/2013)
 [^3]: SR 311.0
-[^4]: SR 120
-[^5]: SR 311.0
+[^4]: SR 311.0
+[^5]: SR 120
 [^6]: SR 311.0
-[^7]: SR 120
-[^8]: SR 172.010.1
+[^7]: SR 311.0
+[^8]: SR 120
+[^9]: SR 172.010.1
