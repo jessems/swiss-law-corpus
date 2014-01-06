@@ -4,8 +4,8 @@ sr: "0.107.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/824"
 title: "Protocollo facoltativo del 25 maggio 2000 alla Convenzione sui diritti del fanciullo concernente la vendita di fanciulli, la prostituzione infantile e la pedopornografia"
 lang: "it"
-version: "2012-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20121101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20121101-it-pdf-a.pdf"
+version: "2014-01-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20140107/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20140107-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 24 marzo 20062
 Ratificato con strumenti depositati dalla Svizzera il 19 settembre 2006
 Entrato in vigore per la Svizzera il 19 ottobre 2006
 
-(Stato 1° novembre 2012)
+(Stato 7 gennaio 2014)
 
 Gli Stati parti al presente Protocollo,
 considerato che per proseguire nella realizzazione degli obiettivi della Convenzione
@@ -111,7 +111,7 @@ Non pubblicato nella RU.
 RS 0.822.728.2
 
 Diritti del fanciullo. Vendita di fanciulli, prostituzione infantile
-e pedopornografia. Prot. fac.
+e pedopornografia. Prot. facoltativo
 
 0.107.2
 
@@ -214,7 +214,7 @@ condizioni previste dalla normativa dello Stato richiesto.
 fossero stati commessi non solo nel luogo della perpetrazione, ma anche sul territo4
 
 Diritti del fanciullo. Vendita di fanciulli, prostituzione infantile
-e pedopornografia. Prot. fac.
+e pedopornografia. Prot. facoltativo
 
 0.107.2
 
@@ -321,7 +321,7 @@ effetti nefasti che derivano da tali pratiche. Per adempiere gli obblighi che sc
 6
 
 Diritti del fanciullo. Vendita di fanciulli, prostituzione infantile
-e pedopornografia. Prot. fac.
+e pedopornografia. Prot. facoltativo
 
 0.107.2
 
@@ -403,7 +403,7 @@ tale Conferenza, il Segretario Generale convoca la Conferenza sotto gli auspici
 dell’Organizzazione delle Nazioni Unite. Ogni emendamento adottato da una mag8
 
 Diritti del fanciullo. Vendita di fanciulli, prostituzione infantile
-e pedopornografia. Prot. fac.
+e pedopornografia. Prot. facoltativo
 
 0.107.2
 
@@ -427,7 +427,7 @@ Stati che l’hanno firmata.
 
 Diritto dell'uomo e libertà fondamentali
 
-Campo d'applicazione il 1° novembre 20128
+Campo d’applicazione il 7 gennaio 20148
 Stati partecipanti
 
 Ratifica
@@ -465,6 +465,7 @@ Burundi
 Cambogia
 Canada
 Capo Verde
+Ceca, Repubblica**
 Centrafricana, Repubblica
 Ciad
 Cile
@@ -502,6 +503,7 @@ Cipro**
 30 maggio
 14 settembre
 10 maggio
+26 agosto
 24 ottobre
 28 agosto
 6 febbraio
@@ -545,6 +547,7 @@ Entrata in vigore
 2002
 2005
 2002 A
+2013
 2012
 2002
 2003
@@ -582,6 +585,7 @@ Entrata in vigore
 30 giugno
 14 ottobre
 10 giugno
+26 settembre
 24 novembre
 28 settembre
 6 marzo
@@ -589,7 +593,8 @@ Entrata in vigore
 3 gennaio
 6 maggio
 
-RU 2006 5441, 2007 1325, 2008 615, 2009 57 7099, 2011 511, 2012 1487 e 6033.
+RU 2006 5441, 2007 1325, 2008 615, 2009 57 7099, 2011 511, 2012 1487 6033 e
+2014 289.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -623,6 +628,7 @@ DFAE (www.dfae.admin.ch/trattati).
 2002
 2005
 2002
+2013
 2012
 2002
 2003
@@ -633,7 +639,7 @@ DFAE (www.dfae.admin.ch/trattati).
 0.107.2
 
 Diritti del fanciullo. Vendita di fanciulli, prostituzione infantile
-e pedopornografia. Prot. fac.
+e pedopornografia. Prot. facoltativo
 
 Stati partecipanti
 
@@ -685,6 +691,8 @@ Indonesia
 Iran
 Iraq
 Islanda
+Israele
+Italia
 
 11 novembre 2003
 23 febbraio
@@ -756,6 +764,10 @@ Islanda
 2008 A
 9 luglio
 2001
+23 luglio
+2008
+9 maggio
+2002
 
 11 dicembre 2003
 23 marzo
@@ -831,7 +843,10 @@ Islanda
 2008
 18 gennaio
 2002
-
+23 agosto
+2008
+9 giugno
+2002
 11
 
 0.107.2
@@ -845,8 +860,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Israele
-Italia
 Kazakstan
 Kirghizistan
 Kuwait*
@@ -855,6 +868,7 @@ Lesotho
 Lettonia
 Libano
 Libia
+Liechtenstein
 Lituania
 Lussemburgo
 Macedonia
@@ -887,9 +901,9 @@ Paesi Bassie
 Aruba
 Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
+Pakistan
+Panama
 
-23 luglio
-9 maggio
 24 agosto
 12 febbraio
 26 agosto
@@ -898,6 +912,7 @@ Sant’Eustachio e Saba)
 22 febbraio
 8 novembre
 18 giugno
+30 gennaio
 5 agosto
 2 settembre
 17 ottobre
@@ -929,8 +944,6 @@ Sant’Eustachio e Saba)
 23 agosto
 17 ottobre
 
-2008
-2002
 2001
 2003 A
 2004 A
@@ -939,6 +952,7 @@ Sant’Eustachio e Saba)
 2006
 2004
 2004 A
+2013
 2004 A
 2011
 2003
@@ -970,8 +984,6 @@ Sant’Eustachio e Saba)
 2005
 2006
 
-23 agosto
-9 giugno
 18 gennaio
 12 marzo
 26 settembre
@@ -980,6 +992,7 @@ Sant’Eustachio e Saba)
 22 marzo
 8 dicembre
 18 luglio
+28 febbraio
 5 settembre
 2 ottobre
 17 novembre
@@ -1011,8 +1024,6 @@ Sant’Eustachio e Saba)
 23 settembre
 17 ottobre
 
-2008
-2002
 2002
 2003
 2004
@@ -1021,6 +1032,7 @@ Sant’Eustachio e Saba)
 2006
 2004
 2004
+2013
 2004
 2011
 2003
@@ -1053,12 +1065,20 @@ Sant’Eustachio e Saba)
 2006
 
 10 ottobre
+5 luglio
+9 febbraio
 
 2010
+2011
+2001
 
 10 ottobre
+5 agosto
+18 gennaio
 
 2010
+2011
+2002
 
 12
 
@@ -1067,7 +1087,7 @@ Entrata in vigore
 0.107.2
 
 Diritti del fanciullo. Vendita di fanciulli, prostituzione infantile
-e pedopornografia. Prot. fac.
+e pedopornografia. Prot. facoltativo
 
 Stati partecipanti
 
@@ -1076,8 +1096,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Pakistan
-Panama
 Paraguay
 Perù
 Polonia
@@ -1086,9 +1104,12 @@ Qatar
 Regno Unito
 Romania
 Ruanda
+Russia
 Saint Vincent e Grenadine
 San Marino
+Santa Lucia
 Santa Sede
+Seicelle
 Senegal
 Serbia
 Sierra Leone
@@ -1117,9 +1138,8 @@ Uganda
 Ungheria**
 Uruguay
 Uzbekistan
+Vanuatu
 
-5 luglio
-9 febbraio
 18 agosto
 8 maggio
 4 febbraio
@@ -1128,9 +1148,12 @@ Uzbekistan
 20 febbraio
 18 ottobre
 14 marzo
+24 settembre
 15 settembre
 26 settembre
+8 ottobre
 24 ottobre
+11 dicembre
 5 novembre
 10 ottobre
 17 settembre
@@ -1159,11 +1182,10 @@ Uzbekistan
 24 febbraio
 3 luglio
 23 dicembre
+17 maggio
 
 Entrata in vigore
 
-2011
-2001
 2003
 2002
 2005
@@ -1172,9 +1194,12 @@ Entrata in vigore
 2009
 2001
 2002 A
+2013
 2005 A
 2011
+2013
 2001
+2012
 2003
 2002
 2001
@@ -1203,9 +1228,8 @@ Entrata in vigore
 2010
 2003
 2008 A
+2007
 
-5 agosto
-18 gennaio
 18 settembre
 8 giugno
 4 marzo
@@ -1214,9 +1238,12 @@ Entrata in vigore
 20 marzo
 18 gennaio
 14 aprile
+24 ottobre
 15 ottobre
 26 ottobre
+8 novembre
 18 gennaio
+11 gennaio
 5 dicembre
 10 novembre
 18 gennaio
@@ -1245,9 +1272,8 @@ Entrata in vigore
 24 marzo
 3 agosto
 23 gennaio
+17 giugno
 
-2011
-2002
 2003
 2002
 2005
@@ -1256,9 +1282,12 @@ Entrata in vigore
 2009
 2002
 2002
+2013
 2005
 2011
+2013
 2002
+2013
 2003
 2002
 2002
@@ -1287,7 +1316,7 @@ Entrata in vigore
 2010
 2003
 2009
-
+2007
 13
 
 0.107.2
@@ -1301,13 +1330,11 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Vanuatu
 Venezuela
 Vietnam
 Yemen
 Zimbabwe
 
-17 maggio
 8 maggio
 20 dicembre
 15 dicembre
@@ -1326,19 +1353,16 @@ e
 
 Entrata in vigore
 
-2007
 2002
 2001
 2004 A
 2012 A
 
-17 giugno
 8 giugno
 18 gennaio
 15 gennaio
 14 marzo
 
-2007
 2002
 2002
 2005
@@ -1346,25 +1370,12 @@ Entrata in vigore
 
 Riserve e dichiarazioni.
 Obiezioni.
-Le riserve e le dichiarazioni ed obiezioni, non sono pubblicate nella RU.
-Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
-delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le obiezioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere
+consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/
+oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
+Trattati internazionali, 3003 Berna.
 Per il Regno del Belgio.
 Il Prot. non si applica alla Regione amministrativa speciale (RAS) di Hong Kong.
 Il Prot. non si applica né alle Isole Faroer né alla Groenlandia.
 Il Prot. non si applica a Tokelau.
 Per il Regno in Europa.
-
-Diritti del fanciullo. Vendita di fanciulli, prostituzione infantile
-e pedopornografia. Prot. fac.
-
-0.107.2
-
-15
-
-0.107.2
-
-16
-
-Diritto dell'uomo e libertà fondamentali

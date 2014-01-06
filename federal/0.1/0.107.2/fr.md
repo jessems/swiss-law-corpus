@@ -4,8 +4,8 @@ sr: "0.107.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/824"
 title: "Protocole facultatif du 25 mai 2000 à la Convention relative aux droits de l'enfant, concernant la vente d'enfants, la prostitution des enfants et la pornographie mettant en scène des enfants"
 lang: "fr"
-version: "2012-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20121101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20121101-fr-pdf-a.pdf"
+version: "2014-01-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20140107/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20140107-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 24 mars 20061
 Instrument de ratification déposé par la Suisse le 19 septembre 2006
 Entré en vigueur pour la Suisse le 19 octobre 2006
 
-(Etat le 1er novembre 2012)
+(Etat le 7 janvier 2014)
 
 Les Etats Parties au présent Protocole,
 considérant que, pour aller de l’avant dans la réalisation des buts de la Convention
@@ -441,7 +441,7 @@ tous les Etats qui l’ont signée.
 
 Droits de l’homme et libertés fondamentales
 
-Champ d’application le 1er novembre 20127
+Champ d’application le 7 janvier 20147
 Etats parties
 
 Ratification
@@ -485,7 +485,6 @@ Macao
 Chypre**
 Colombie*
 Comores
-Congo (Brazzaville)
 
 19 septembre
 30 juin
@@ -525,7 +524,6 @@ Congo (Brazzaville)
 6 avril
 11 novembre
 23 février
-27 octobre
 
 7
 
@@ -571,7 +569,6 @@ Entrée en vigueur
 2006
 2003
 2007 A
-2009 A
 
 19 octobre
 30 juillet
@@ -611,7 +608,6 @@ Entrée en vigueur
 6 mai
 11 décembre
 23 mars
-27 novembre
 
 2002
 2003
@@ -651,9 +647,9 @@ Entrée en vigueur
 2006
 2003
 2007
-2009
 
-RO 2006 5450, 2007 1325, 2008 615, 2009 57 7099, 2011 511 et 2012 1487 6033.
+RO 2006 5450, 2007 1325, 2008 615, 2009 57 7099, 2011 511, 2012 1487 6033,
+2014 289.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -667,6 +663,7 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Sud)*
 Costa Rica
@@ -710,8 +707,8 @@ Jordanie
 Kazakhstan
 Kirghizistan
 Koweït*
-Laos*
 
+27 octobre
 11 novembre
 24 septembre
 9 avril
@@ -755,10 +752,10 @@ Laos*
 24 août
 12 février
 26 août
-20 septembre
 
 Entrée en vigueur
 
+2009 A
 2001 A
 2004
 2002
@@ -802,8 +799,8 @@ Entrée en vigueur
 2001
 2003 A
 2004 A
-2006 A
 
+27 novembre
 18 janvier
 24 octobre
 9 mai
@@ -847,8 +844,8 @@ Entrée en vigueur
 18 janvier
 12 mars
 26 septembre
-20 octobre
 
+2009
 2002
 2004
 2002
@@ -892,7 +889,6 @@ Entrée en vigueur
 2002
 2003
 2004
-2006
 11
 
 0.107.2
@@ -904,10 +900,12 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Laos*
 Lesotho
 Lettonie
 Liban
 Libye
+Liechtenstein
 Lituanie
 Luxembourg
 Macédoine
@@ -945,11 +943,15 @@ Pays-Bas e
 Aruba
 Partie caraïbe (Bonaire, Sint
 Eustatius et Saba)
+Pérou
+Philippines
 
+20 septembre
 24 septembre
 22 février
 8 novembre
 18 juin
+30 janvier
 5 août
 2 septembre
 17 octobre
@@ -986,10 +988,12 @@ Eustatius et Saba)
 23 août
 17 octobre
 
+2006 A
 2003
 2006
 2004
 2004 A
+2013
 2004 A
 2011
 2003
@@ -1026,10 +1030,12 @@ Eustatius et Saba)
 2005
 2006
 
+20 octobre
 24 octobre
 22 mars
 8 décembre
 18 juillet
+28 février
 5 septembre
 2 octobre
 17 novembre
@@ -1066,10 +1072,12 @@ Eustatius et Saba)
 23 septembre
 17 octobre
 
+2006
 2003
 2006
 2004
 2004
+2013
 2004
 2011
 2003
@@ -1107,12 +1115,20 @@ Eustatius et Saba)
 2006
 
 10 octobre
+8 mai
+28 mai
 
 2010
+2002
+2002
 
 10 octobre
+8 juin
+28 juin
 
 2010
+2002
+2002
 
 12
 
@@ -1128,21 +1144,23 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Pérou
-Philippines
 Pologne
 Portugal
 Qatar
 République centrafricaine
 République dominicaine
+République tchèque**
 Roumanie
 Royaume-Uni
+Russie
 Rwanda
+Sainte-Lucie
 Saint-Marin
 Saint-Siège
 Saint-Vincent-et-les Grenadines
 Sénégal
 Serbie
+Seychelles
 Sierra Leone
 Slovaquie
 Slovénie
@@ -1166,22 +1184,27 @@ Ukraine
 Uruguay
 Vanuatu
 Venezuela
+Vietnam
+Yémen
+Zimbabwe
 
-8 mai
-28 mai
 4 février
 16 mai
 14 décembre
 24 octobre
 6 décembre
+26 août
 18 octobre
 20 février
+24 septembre
 14 mars
+8 octobre
 26 septembre
 24 octobre
 15 septembre
 5 novembre
 10 octobre
+11 décembre
 17 septembre
 25 juin
 23 septembre
@@ -1205,24 +1228,29 @@ Venezuela
 3 juillet
 17 mai
 8 mai
+20 décembre
+15 décembre
+14 février
 
 Entrée en vigueur
 
-2002
-2002
 2005
 2003
 2001 A
 2012
 2006 A
+2013
 2001
 2009
+2013
 2002 A
+2013
 2011
 2001
 2005 A
 2003
 2002
+2012
 2001
 2004
 2004
@@ -1246,22 +1274,27 @@ Entrée en vigueur
 2003
 2007
 2002
+2001
+2004 A
+2012 A
 
-8 juin
-28 juin
 4 mars
 16 juin
 18 janvier
 24 novembre
 6 janvier
+26 septembre
 18 janvier
 20 mars
+24 octobre
 14 avril
+8 novembre
 26 octobre
 18 janvier
 15 octobre
 5 décembre
 10 novembre
+11 janvier
 18 janvier
 25 juillet
 23 octobre
@@ -1285,22 +1318,27 @@ Entrée en vigueur
 3 août
 17 juin
 8 juin
+18 janvier
+15 janvier
+14 mars
 
-2002
-2002
 2005
 2003
 2002
 2012
 2007
+2013
 2002
 2009
+2013
 2002
+2013
 2011
 2002
 2005
 2003
 2002
+2013
 2002
 2004
 2004
@@ -1324,25 +1362,15 @@ Entrée en vigueur
 2003
 2007
 2002
+2002
+2005
+2012
 
 13
 
 0.107.2
 
-Droits de l’homme et libertés fondamentales
-
 Etats parties
-
-Ratification
-Adhésion (A)
-
-Vietnam
-Yémen
-Zimbabwe
-
-20 décembre
-15 décembre
-14 février
 
 *
 **
@@ -1355,19 +1383,12 @@ e
 
 14
 
+Droits de l’homme et libertés fondamentales
+
+Ratification
+Adhésion (A)
+
 Entrée en vigueur
-
-2001
-2004 A
-2012 A
-
-18 janvier
-15 janvier
-14 mars
-
-2002
-2005
-2012
 
 Réserves et déclarations.
 Objections.
