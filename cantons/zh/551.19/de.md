@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "551.19"
 title: "Gesetz über den Beitritt zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen"
 lang: "de"
-version: "2013-08-01"
-source: "https://zh.odat.ch/cc/551.19-082.html"
+version: "2014-01-07"
+source: "https://zh.odat.ch/cc/551.19-084.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23434"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -100,7 +100,7 @@ Die Kantone treffen in Zusammenarbeit mit dem Bund zur Verhinderung gewalttätig
 
 <sup>1</sup> Einer Person, die sich anlässlich von Sportveranstaltungen nachweislich an Gewalttätigkeiten gegen Personen oder Sachen beteiligt hat, kann der Aufenthalt in einem genau umschriebenen Gebiet im Umfeld von Sportveranstaltungen (Rayon) zu bestimmten Zeiten verboten werden. Die zuständige Behörde bestimmt, für welche Rayons das Verbot gilt.
 
-<sup>2</sup> Das Rayonverbot wird für eine Dauer von einem bis zu drei Jahren verfügt. Es kann Rayons in der ganzen Schweiz umfassen.
+<sup>2</sup> Das Rayonverbot wird für eine Dauer bis zu drei Jahren verfügt.[^9] Es kann Rayons in der ganzen Schweiz umfassen.
 
 <sup>3</sup> Das Verbot kann von den folgenden Behörden verfügt werden:
 
@@ -125,7 +125,7 @@ Die Kantone treffen in Zusammenarbeit mit dem Bund zur Verhinderung gewalttätig
 - a. sie sich anlässlich von Sportveranstaltungen nachweislich an Gewalttätigkeiten gegen Personen im Sinne von Art. 2 Abs. 1 Bst. a und c–j beteiligt hat. Ausgenommen sind Tätlichkeiten nach Art. 126 Abs. 1 StGB,
 - b. sie Sachbeschädigungen im Sinne von Art. 144 Abs. 2 und 3 StGB begangen hat,
 - c. sie Waffen, Sprengstoff, Schiesspulver oder pyrotechnische Gegenstände in der Absicht verwendet hat, Dritte zu gefährden oder zu schädigen, oder wenn sie dies in Kauf genommen hat,
-- d. gegen sie in den letzten zwei Jahren bereits eine Massnahme nach diesem Konkordat oder eine Ausreisebeschränkung nach Art. 24 c BWIS[^9] verfügt wurde und sie erneut gegen Art. 2 dieses Konkordats verstossen hat,
+- d. gegen sie in den letzten zwei Jahren bereits eine Massnahme nach diesem Konkordat oder eine Ausreisebeschränkung nach Art. 24 c BWIS[^10] verfügt wurde und sie erneut gegen Art. 2 dieses Konkordats verstossen hat,
 - e. aufgrund konkreter und aktueller Tatsachen anzunehmen ist, dass sie sich durch andere Massnahmen nicht von Gewalttätigkeiten anlässlich von Sportveranstaltungen abhalten lässt, oder
 - f. die Meldeauflage im Verhältnis zu anderen Massnahmen im Einzelfall als milder erscheint.
 
@@ -144,7 +144,7 @@ Die Kantone treffen in Zusammenarbeit mit dem Bund zur Verhinderung gewalttätig
 
 <sup>3</sup> Die Meldestelle informiert die Behörde, die die Meldeauflage verfügt hat, unverzüglich über erfolgte oder ausgebliebene Meldungen.
 
-<sup>4</sup> Wird eine Meldeauflage ohne entschuldbare Gründe nach Abs. 2 verletzt, wird ihre Dauer verdoppelt.
+<sup>4</sup> ...[^11]
 
 ###### Art. 8 Polizeigewahrsam
 
@@ -179,7 +179,7 @@ Die Kantone treffen in Zusammenarbeit mit dem Bund zur Verhinderung gewalttätig
 
 ###### Art. 10[^6] Empfehlung Stadionverbot
 
-Die zuständige Behörde für die Massnahmen nach den Art. 4–9, die Zentralstelle und fedpol können den Organisatoren von Sportveranstaltungen empfehlen, gegen Personen Stadionverbote auszusprechen, welche in Zusammenhang mit einer Sportveranstaltung innerhalb oder ausserhalb des Stadions gewalttätig wurden. Die Empfehlung erfolgt unter den Angaben der notwendigen Daten gemäss Art. 24 a Abs. 3 BWIS[^9].
+Die zuständige Behörde für die Massnahmen nach den Art. 4–9, die Zentralstelle und fedpol können den Organisatoren von Sportveranstaltungen empfehlen, gegen Personen Stadionverbote auszusprechen, welche in Zusammenhang mit einer Sportveranstaltung innerhalb oder ausserhalb des Stadions gewalttätig wurden. Die Empfehlung erfolgt unter den Angaben der notwendigen Daten gemäss Art. 24 a Abs. 3 BWIS[^10].
 
 ###### Art. 11 Untere Altersgrenze
 
@@ -199,7 +199,7 @@ Massnahmen nach den Art. 4–7 können nur gegen Personen verfügt werden, die d
 
 <sup>2</sup> Die zuständige Behörde weist zum Zwecke der Vollstreckung der Massnahmen nach Kapitel 3 auf die Strafdrohung von Art. 292 StGB hin.
 
-<sup>3</sup> Die zuständigen Behörden melden dem Bundesamt für Polizei (fedpol) gestützt auf Art. 24 a Abs. 4 BWIS[^9]:
+<sup>3</sup> Die zuständigen Behörden melden dem Bundesamt für Polizei (fedpol) gestützt auf Art. 24 a Abs. 4 BWIS[^10]:
 
 - a. Verfügungen und Aufhebungen von Massnahmen nach den Art. 4– 9 und 12,
 - b. Verstösse gegen Massnahmen nach den Art. 4–9 sowie die entsprechenden Strafentscheide,
@@ -209,7 +209,7 @@ Massnahmen nach den Art. 4–7 können nur gegen Personen verfügt werden, die d
 
 ###### Art. 14 Information des Bundes
 
-Das Generalsekretariat der Konferenz der Kantonalen Justiz- und Polizeidirektorinnen und -direktoren (KKJPD) informiert die Bundeskanzlei über das vorliegende Konkordat. Das Verfahren richtet sich nach Art. 27o RVOV[^10].
+Das Generalsekretariat der Konferenz der Kantonalen Justiz- und Polizeidirektorinnen und -direktoren (KKJPD) informiert die Bundeskanzlei über das vorliegende Konkordat. Das Verfahren richtet sich nach Art. 27o RVOV[^12].
 
 ###### Art. 15 Inkrafttreten
 
@@ -233,5 +233,7 @@ Die Kantone informieren das Generalsekretariat KKJPD über ihren Beitritt, die z
 [^6]: Fassung gemäss G vom 5. November 2012 (OS 68, 258; ABl 2012, 991). In Kraft seit 1. August 2013.
 [^7]: Aufgehoben durch G vom 5. November 2012 (OS 68, 258; ABl 2012, 991). In Kraft seit 1. August 2013.
 [^8]: SR 311.0.
-[^9]: SR 120.
-[^10]: SR 172.010.1.
+[^9]: Fassung gemäss Urteil des Bundesgerichts vom 7. Januar 2014 (1C_176/2013 und 1C_684/2013) (OS 69, 93).
+[^10]: SR 120.
+[^11]: Aufgehoben durch Urteil des Bundesgerichts vom 7. Januar 2014 (1C_176/ 2013 und 1C_684/2013) (OS 69, 93).
+[^12]: SR 172.010.1.
