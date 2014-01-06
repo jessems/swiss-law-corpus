@@ -4,8 +4,8 @@ sr: "0.107.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/824"
 title: "Fakultativprotokoll vom 25. Mai 2000 zum Übereinkommen über die Rechte des Kindes betreffend den Verkauf von Kindern, die Kinderprostitution und die Kinderpornografie"
 lang: "de"
-version: "2012-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20121101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20121101-de-pdf-a.pdf"
+version: "2014-01-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20140107/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20140107-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 24. März 20062
 Ratifikationsurkunde von der Schweiz hinterlegt am 19. September 2006
 In Kraft getreten für die Schweiz am 19. Oktober 2006
 
-(Stand am 1. November 2012)
+(Stand am 7. Januar 2014)
 
 Die Vertragsstaaten dieses Protokolls,
 in der Erwägung, dass es zur weiteren Verwirklichung der Ziele des Übereinkommens
@@ -101,7 +101,8 @@ SR 0.211.230.02
 In der AS nicht publiziert.
 SR 0.822.728.2
 
-Verkauf von Kindern, Kinderprostitution und Kinderpornografie. Prot.
+Verkauf von Kindern, Kinderprostitution und Kinderpornografie.
+Fakultativprotokoll
 
 0.107.2
 
@@ -158,7 +159,6 @@ den genannten Zwecken.
 auch für den Versuch, eine dieser Handlungen zu begehen, sowie für die Mittäterschaft oder Teilnahme an einer dieser Handlungen.
 3. Jeder Vertragsstaat bedroht diese Straftaten mit angemessenen Strafen, die der
 Schwere der Taten Rechnung tragen.
-
 3
 
 0.107.2
@@ -205,7 +205,8 @@ an, vorbehaltlich der im Recht des ersuchten Staates vorgesehenen Bedingungen.
 
 4
 
-Verkauf von Kindern, Kinderprostitution und Kinderpornografie. Prot.
+Verkauf von Kindern, Kinderprostitution und Kinderpornografie.
+Fakultativprotokoll
 
 0.107.2
 
@@ -314,7 +315,8 @@ Recht unvereinbar.
 
 6
 
-Verkauf von Kindern, Kinderprostitution und Kinderpornografie. Prot.
+Verkauf von Kindern, Kinderprostitution und Kinderpornografie.
+Fakultativprotokoll
 
 0.107.2
 
@@ -352,7 +354,6 @@ sozialen Wiedereingliederung und Rückführung in die Heimat.
 die tieferen Ursachen, wie Armut und Unterentwicklung, zu beseitigen, die zu der
 Gefährdung von Kindern durch den Verkauf von Kindern, die Kinderprostitution und
 den Kindersextourismus beitragen.
-
 7
 
 0.107.2
@@ -396,7 +397,8 @@ Beitrittsurkunde in Kraft.
 
 8
 
-Verkauf von Kindern, Kinderprostitution und Kinderpornografie. Prot.
+Verkauf von Kindern, Kinderprostitution und Kinderpornografie.
+Fakultativprotokoll
 
 0.107.2
 
@@ -438,7 +440,7 @@ beglaubigte Abschriften dieses Protokolls.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich am 1. November 20129
+Geltungsbereich am 7. Januar 20149
 Vertragsstaaten
 
 Ratifikation
@@ -461,7 +463,7 @@ Australien
 Bahrain
 Bangladesch
 Belarus
-Belgiena *
+Belgien* a
 Belize
 Benin
 Bhutan
@@ -620,13 +622,14 @@ Dschibuti
 
 10
 
-AS 2006 5441, 2007 1325, 2008 615, 2009 57 7099, 2011 511, 2012 1487 6033.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
-(www.eda.admin.ch/vertraege).
+AS 2006 5441, 2007 1325, 2008 615, 2009 57 7099, 2011 511, 2012 1487 6033 und
+2014 289. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (www.eda.admin.ch/vertraege).
 
 0.107.2
 
-Verkauf von Kindern, Kinderprostitution und Kinderpornografie. Prot.
+Verkauf von Kindern, Kinderprostitution und Kinderpornografie.
+Fakultativprotokoll
 
 Vertragsstaaten
 
@@ -677,6 +680,7 @@ Korea (Süd-)*
 Kroatien
 Kuba
 Kuwait*
+Laos*
 
 30. Januar
 2004
@@ -750,6 +754,7 @@ Kuwait*
 25. September 2001
 26. August
 2004 B
+20. September 2006
 
 29. Februar
 2004
@@ -826,6 +831,8 @@ Kuwait*
 18. Januar
 2002
 26. September 2004
+20. Oktober
+2006
 
 11
 
@@ -840,11 +847,11 @@ Beitritt (B)
 
 Inkrafttreten
 
-Laos*
 Lesotho
 Lettland
 Libanon
 Libyen
+Liechtenstein
 Litauen
 Luxemburg
 Madagaskar
@@ -884,13 +891,14 @@ Paraguay
 Peru
 Philippinen
 
-20. September 2006
 24. September 2003
 22. Februar
 2006
 8. November 2004
 18. Juni
 2004 B
+30. Januar
+2013
 5. August
 2004 B
 2. September 2011
@@ -938,8 +946,6 @@ Philippinen
 17. Oktober
 2006
 
-20. Oktober
-2006
 24. Oktober
 2003
 22. März
@@ -947,6 +953,8 @@ Philippinen
 8. Dezember 2004
 18. Juli
 2004
+28. Februar
+2013
 5. September 2004
 2. Oktober
 2011
@@ -1042,7 +1050,8 @@ Philippinen
 
 0.107.2
 
-Verkauf von Kindern, Kinderprostitution und Kinderpornografie. Prot.
+Verkauf von Kindern, Kinderprostitution und Kinderpornografie.
+Fakultativprotokoll
 
 Vertragsstaaten
 
@@ -1055,18 +1064,21 @@ Polen
 Portugal
 Ruanda
 Rumänien
+Russland
 San Marino
 Saudi-Arabien
 Schweden* **
 Schweiz
 Senegal
 Serbien
+Seychellen
 Sierra Leone
 Simbabwe
 Slowakei
 Slowenien
 Spanien**
 Sri Lanka
+St. Lucia
 St. Vincent und die Grenadinen
 Südafrika
 Sudan
@@ -1079,6 +1091,7 @@ Thailand
 Timor-Leste
 Togo
 Tschad
+Tschechische Republik**
 Tunesien
 Türkei*
 Turkmenistan
@@ -1090,8 +1103,6 @@ Usbekistan
 Vanuatu
 Venezuela
 Vereinigte Staaten*
-Vereinigtes Königreich
-Vietnam
 
 4. Februar
 2005
@@ -1101,6 +1112,7 @@ Vietnam
 2002 B
 18. Oktober
 2001
+24. September 2013
 26. September 2011
 18. August
 2010 B
@@ -1110,6 +1122,7 @@ Vietnam
 5. November 2003
 10. Oktober
 2002
+11. Dezember 2012
 17. September 2001
 14. Februar
 2012 B
@@ -1118,6 +1131,8 @@ Vietnam
 23. September 2004
 18. Dezember 2001
 22. September 2006
+8. Oktober
+2013
 15. September 2005 B
 30. Juni
 2003 B
@@ -1139,6 +1154,8 @@ Vietnam
 2004
 28. August
 2002
+26. August
+2013
 13. September 2002
 19. August
 2002
@@ -1157,9 +1174,6 @@ Vietnam
 8. Mai
 2002
 23. Dezember 2002
-20. Februar
-2009
-20. Dezember 2001
 
 4. März
 2005
@@ -1169,6 +1183,8 @@ Vietnam
 2002
 18. Januar
 2002
+24. Oktober
+2013
 26. Oktober
 2011
 18. September 2010
@@ -1178,6 +1194,8 @@ Vietnam
 2006
 5. Dezember 2003
 10. November 2002
+11. Januar
+2013
 18. Januar
 2002
 14. März
@@ -1190,6 +1208,7 @@ Vietnam
 2002
 22. Oktober
 2006
+8. November 2013
 15. Oktober
 2005
 30. Juli
@@ -1211,6 +1230,7 @@ Vietnam
 2. August
 2004
 28. September 2002
+26. September 2013
 13. Oktober
 2002
 19. September 2002
@@ -1232,11 +1252,6 @@ Vietnam
 2002
 23. Januar
 2003
-20. März
-2009
-18. Januar
-2002
-
 13
 
 0.107.2
@@ -1248,11 +1263,28 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Inkrafttreten
+
+Vereinigtes Königreich
+Vietnam
 Zentralafrikanische Republik
 Zypern**
 
+20. Februar
+2009
+20. Dezember 2001
 24. Oktober
+2012
 6. April
+2006
+
+20. März
+2009
+18. Januar
+2002
+24. November 2012
+6. Mai
+2006
 
 *
 **
@@ -1265,21 +1297,12 @@ e
 
 14
 
-Inkrafttreten
-
-2012
-2006
-
-24. November 2012
-6. Mai
-2006
-
 Vorbehalte und Erklärungen.
 Einwendungen.
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
 Die französischen und englischen Texte können auf der Internetseite der Vereinten
 Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Sektion Staatsverträge, 3003 Bern bezogen werden.
 Für das Königreich Belgien.
 Das Protokoll gilt nicht für die Besondere Verwaltungsregion (SAR) Hongkong.
 Das Protokoll gilt nicht für die Färöer und Grönland.
