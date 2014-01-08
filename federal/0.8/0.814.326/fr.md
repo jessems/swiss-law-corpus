@@ -4,8 +4,8 @@ sr: "0.814.326"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/141"
 title: "Protocole du 24 juin 1998 à la Convention sur la pollution atmosphérique transfrontière à longue distance, de 1979, relatif aux métaux lourds (avec annexes)"
 lang: "fr"
-version: "2013-02-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/141/20130212/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-141-20130212-fr-pdf-a.pdf"
+version: "2014-01-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/141/20140109/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-141-20140109-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 19 septembre 20001
 Instrument de ratification déposé par la Suisse le 14 novembre 2000
 Entré en vigueur pour la Suisse le 29 décembre 2003
 
-(Etat le 12 février 2013)
+(Etat le 9 janvier 2014)
 
 Les Parties,
 déterminées à appliquer la Convention sur la pollution atmosphérique transfrontière
@@ -76,6 +76,7 @@ réduire les émissions de métaux lourds,
 tenant compte des activités consacrées à la lutte contre les métaux lourds au niveau
 national et dans les instances internationales,
 sont convenues de ce qui suit:
+
 Art. 1
 
 Définitions
@@ -657,14 +658,21 @@ Protection de l’équilibre écologique
 Annexe II
 
 Catégorie des sources fixes
-I. Introduction
+I.
+
+Introduction
+
 1. La présente annexe ne vise pas les installations ou parties d’installations utilisées
 pour la recherche-développement ou la mise à l’essai de produits ou procédés nouveaux.
 2. Les valeurs limites indiquées ci-après se rapportent généralement aux capacités
 de production ou à la production effective. Lorsqu’un exploitant se livre à plusieurs
 activités relevant de la même sous-rubrique dans la même installation ou sur le
 même site, les capacités correspondant à ces activités sont additionnées.
-II. Liste des catégories
+
+II.
+
+Liste des catégories
+
 Catégorie
 
 Description de la catégorie
@@ -753,1267 +761,118 @@ spécifiés conformément à la législation nationale.
 
 Protection de l’équilibre écologique
 
-Annexe III
+Annexe III6
 
 Meilleures techniques disponibles pour lutter contre
 les émissions de métaux lourds et de leurs composés provenant
 des catégories de sources énumérées à l’annexe II
-I. Introduction
 1. La présente annexe vise à donner aux Parties des indications pour déterminer les
-meilleures techniques disponibles applicables aux sources fixes afin de leur permettre de s’acquitter des obligations découlant du Protocole.
+meilleures techniques disponibles applicables aux sources fixes afin de leur permettre de s’acquitter des obligations découlant du Protocole. Une description plus
+complète de ces meilleures techniques disponibles ainsi que des conseils les concernant sont fournis dans un document d’orientation adopté par les Parties à une session
+de l’Organe exécutif et peuvent être actualisés selon que de besoin par consensus par
+les Parties réunies au sein de l’Organe exécutif.
 2. On entend par «meilleures techniques disponibles» (MTD) le stade de développement le plus efficace et avancé des activités et de leurs modes d’exploitation,
-démontrant l’aptitude pratique de techniques particulières à constituer, en principe,
-la base des valeurs limites d’émission visant à éviter et, lorsque cela s’avère impossible, à réduire de manière générale les émissions et leur impact sur l’environnement
-dans son ensemble:
-–
+démontrant l’aptitude pratique de techniques particulières à constituer la base des
+valeurs limites d’émission (et autres conditions fixées) visant à éviter et, lorsque cela
+s’avère impossible, à réduire les émissions et leur impact sur l’environnement dans
+son ensemble:
+a)
 
-Par «techniques», on entend aussi bien la technologie utilisée que la façon
+par «techniques», on entend aussi bien la technologie utilisée que la façon
 dont l’installation est conçue, construite, entretenue, exploitée et mise hors
 service;
 
-–
+b)
 
-Par techniques «disponibles», on entend les techniques mises au point sur
+par techniques «disponibles», on entend les techniques mises au point sur
 une échelle permettant de les appliquer dans le secteur industriel pertinent,
 dans des conditions économiquement et techniquement viables, compte tenu
 des coûts et des avantages, que ces techniques soient ou non utilisées ou
 produites sur le territoire de la Partie concernée, pour autant que l’exploitant
 puisse y avoir accès dans des conditions raisonnables;
 
-–
+c)
 
-Par «meilleures» techniques, on entend les techniques les plus efficaces pour
+par «meilleures» techniques, on entend les techniques les plus efficaces pour
 atteindre un niveau général élevé de protection de l’environnement dans son
 ensemble.
 
-Pour déterminer les meilleures techniques disponibles, il convient d’accorder une
-attention particulière, en général ou dans des cas particuliers, aux facteurs énumérés
-ci-après, en tenant compte des coûts et avantages probables de la mesure considérée
-et des principes de précaution et de prévention:
-–
+3. Les critères utilisés pour déterminer les MTD sont les suivants:
+
+6
 
 16
 
-L’utilisation d’une technologie peu polluante;
+a)
 
-–
+l’utilisation d’une technologie peu polluante;
 
-L’utilisation de substances moins dangereuses;
+b)
 
-–
+l’utilisation de substances moins dangereuses;
 
-La récupération et le recyclage d’une plus grande partie des substances produites et utilisées au cours des opérations ainsi que des déchets;
+c)
 
-–
+la récupération et le recyclage d’une plus grande partie des substances produites et utilisées au cours des opérations ainsi que des déchets le cas
+échéant;
 
-Les procédés, moyens ou méthodes d’exploitation comparables qui ont été
+d)
+
+les procédés, moyens ou méthodes d’exploitation comparables qui ont été
 expérimentés avec succès à l’échelle industrielle;
 
-–
+e)
 
-Les progrès technologiques et l’évolution des connaissances scientifiques;
+les progrès technologiques et l’évolution des connaissances scientifiques;
 
-–
-
-La nature, les effets et le volume des émissions concernées;
-
-–
-
-Les dates de mise en service des installations nouvelles ou existantes;
+Nouvelle teneur selon la D n° 2012/6 du 13 déc. 2012, en vigueur depuis le 9 janvier 2014
+(RO 2014 4711).
 
 Pollution atmosphérique transfrontière à longue distance relatif
 aux métaux lourds. Prot.
 
 0.814.326
 
-–
+f)
 
-Les délais nécessaires pour mettre en place la meilleure technique disponible;
+la nature, les effets et le volume des émissions concernées;
 
-–
+g)
 
-La consommation de matières premières (y compris l’eau) et la nature des
-matières premières utilisées dans le procédé ainsi que son efficacité énergétique;
+les dates de mise en service des installations nouvelles ou existantes;
 
-–
+h)
 
-La nécessité de prévenir ou de réduire au minimum l’impact global des
-émissions sur l’environnement et les risques de pollution de l’environnement;
+les délais nécessaires pour mettre en place la meilleure technique disponible;
 
-–
+i)
 
-La nécessité de prévenir les accidents et de réduire au minimum leurs conséquences sur l’environnement.
+la consommation de matières premières (y compris l’eau) et la nature des
+matières premières utilisées dans le procédé ainsi que l’efficacité énergétique;
 
-La notion de meilleure technique disponible ne vise pas à prescrire une technique ou
-une technologie particulière mais à tenir compte des caractéristiques techniques de
-l’installation concernée, de sa situation géographique et de l’état de l’environnement
-au niveau local.
-3. Les informations concernant l’efficacité et le coût des mesures de lutte contre les
-émissions sont fondées sur la documentation officielle de l’Organe exécutif et de ses
-organes subsidiaires, notamment sur les documents reçus et examinés par l’Equipe
-spéciale sur les métaux lourds et le Groupe de travail préparatoire spécial sur les
-métaux lourds. Il a été tenu compte, en outre, d’autres informations internationales
-sur les meilleures techniques disponibles pour lutter contre les émissions (p. ex., les
-notes techniques de la Communauté européenne sur les MTD, les recommandations
-de PARCOM concernant les MTD et les informations communiquées directement
-par des experts).
+j)
+
+la nécessité de prévenir ou de réduire au minimum l’impact global des émissions sur l’environnement et les risques de pollution de l’environnement;
+
+k)
+
+la nécessité de prévenir les accidents et de réduire au minimum leurs conséquences sur l’environnement;
+
+l)
+
+les informations publiées par des organisations nationales et internationales.
+
+La notion de MTD ne vise pas à prescrire une technique ou une technologie particulière, mais à tenir compte des caractéristiques techniques de l’installation concernée,
+de sa situation géographique et de l’état de l’environnement au niveau local.
 4. L’expérience que l’on a des installations et des produits nouveaux qui font appel
-à des techniques peu polluantes, ainsi que de la mise à niveau des installations existantes, s’accroît sans cesse, de sorte que la présente annexe devra peut-être être
-modifiée et actualisée.
-5. On trouvera ci-après la description d’un certain nombre de mesures dont le coût
-et l’efficience sont très variables. Le choix des mesures applicables dans chaque cas
-dépend de plusieurs facteurs, qui peuvent être limitatifs, dont la situation économique, l’infrastructure technologique, les dispositifs antiémissions déjà en place, la sécurité, la consommation d’énergie et le fait que la source est nouvelle ou existe déjà.
-6. Il est tenu compte, dans la présente annexe, des émissions de cadmium, de plomb
-et de mercure et de leurs composés se présentant sous forme solide (par liaison avec
-des particules) et/ou gazeuse. Les formes chimiques de ces composés ne sont généralement pas envisagées ici. Cependant, l’efficacité des dispositifs antiémissions
-suivant les propriétés physiques du métal lourd concerné a été prise en considération, notamment dans le cas du mercure.
-7. Les valeurs d’émission, exprimées en mg/m3, se rapportent aux conditions normales (volume à 273,15 K, 101,3 kPa, gaz secs) non corrigées de la concentration
-d’oxygène, sauf indication contraire, et sont calculées suivant les techniques projetées par le CEN (Comité européen de normalisation) et, dans certains cas, suivant les
-techniques nationales d’échantillonnage et de surveillance.
+à des techniques peu polluantes, ainsi que de la mise à niveau des installations
+existantes, s’accroît sans cesse; il se peut donc que le document d’orientation mentionné au par. 1 doive être actualisé.
+
 17
 
 0.814.326
 
 Protection de l’équilibre écologique
-
-II. Options générales envisageables pour réduire les émissions de métaux lourds
-et de leurs composés
-8. Il existe plusieurs façons de combattre ou de prévenir les émissions de métaux
-lourds. Parmi les mesures de réduction des émissions l’application de technologies
-additionnelles et la modification des procédés (y compris du contrôle des opérations
-et de l’entretien) tiennent une large place. On peut recourir aux mesures ci-après,
-dont l’application peut être modulée en fonction des conditions techniques ou de la
-situation économique générales:
-a)
-
-Application de technologies de production peu polluantes, notamment dans
-les installations nouvelles;
-
-b)
-
-Epuration des effluents gazeux (mesures de réduction secondaires) à l’aide
-notamment de filtres, d’épurateurs-laveurs ou d’absorbeurs;
-
-c)
-
-Modification ou préparation des matières premières, des combustibles et/ou
-des autres produits de départ (utilisation de matières premières à faible
-teneur en métaux lourds, p. ex.);
-
-d)
-
-Adoption de méthodes de gestion optimales – bonne organisation interne,
-programmes d’entretien préventif, etc. – ou de mesures primaires, dont le
-confinement des unités productrices de poussières;
-
-e)
-
-Application de techniques de gestion écologiquement appropriées pour
-l’utilisation et l’élimination de certains produits contenant du cadmium, du
-plomb et/ou du mercure.
-
-9. Il est nécessaire de contrôler la mise en œuvre des procédures antiémissions afin
-de veiller à ce que les mesures et les méthodes appropriées soient correctement
-appliquées et permettent une réduction effective des émissions. Ce contrôle consistera à:
-a)
-
-Dresser un inventaire des mesures de réduction définies plus haut qui ont
-déjà été appliquées;
-
-b)
-
-Comparer les réductions effectives de Cd, Pb et Hg aux objectifs fixés dans
-le Protocole;
-
-c)
-
-Déterminer les caractéristiques des émissions quantifiées de Cd, Pb et Hg
-provenant des sources pertinentes par des techniques appropriées;
-
-d)
-
-Faire en sorte que les organismes de réglementation effectuent un audit
-périodique des mesures de réduction appliquées afin de veiller à leur bon
-fonctionnement dans la durée.
-
-10. Les mesures de réduction des émissions devraient être d’un bon rapport coûtefficacité. Le rapport coût-efficacité devrait être déterminé en fonction du montant
-total annuel des coûts unitaires de réduction (dépenses d’équipement et coûts
-d’exploitation compris). Les coûts de réduction des émissions devraient être également envisagés dans le contexte du procédé considéré dans son ensemble.
-
-18
-
-Pollution atmosphérique transfrontière à longue distance relatif
-aux métaux lourds. Prot.
-
-0.814.326
-
-III. Techniques antiémissions
-11. Les principales catégories de techniques antiémissions de Cd, Pb et Hg disponibles sont les suivantes: mesures primaires telles que remplacement des matières
-premières ou des combustibles, technologies de production peu polluantes, et mesures secondaires telles que réduction des émissions fugaces et épuration des effluents
-gazeux. Les techniques propres aux différents secteurs sont indiquées au chapitre IV.
-12. Les données relatives à l’efficacité, qui sont le fruit de l’expérience pratique,
-sont censées traduire les capacités des installations actuellement en service.
-L’efficacité globale des réductions de gaz de combustion et d’émissions fugaces
-dépend, dans une large mesure, de la performance des séparateurs de gaz et des
-dépoussiéreurs (des hottes aspirantes, par exemple). On a démontré des efficacités
-de captage et de collecte supérieures à 99 % et l’expérience a prouvé que, dans
-certains cas, des mesures de lutte pouvaient réduire d’au moins 90 % les émissions
-globales.
-13. Dans le cas des émissions de cadmium, de plomb et de mercure fixés sur des
-particules, les métaux peuvent être captés par des dépoussiéreurs. Le tableau 1 indique les concentrations caractéristiques de poussières après épuration des gaz au
-moyen de certaines techniques. La plupart de ces mesures ont été généralement
-appliquées dans différents secteurs. Le tableau 2 donne des informations concernant
-l’efficacité minimale théorique de certaines techniques de captage du mercure
-gaeux. L’application de ces mesures dépend de chaque procédé particulier; leur
-utilité est optimale lorsque les concentrations de mercure dans les gaz de combustion
-sont élevées.
-Performance des dispositifs de dépoussiérage exprimée
-en concentrations moyennes horaires de poussières
-Tableau 1
-Concentrations moyennes de poussières
-après épuration (mg/m3)
-
-Filtres en tissu
-Filtres en tissu (membranaires)
-Dépoussiéreurs électriques par voie sèche
-Dépoussiéreurs électriques par voie humide
-Epurateurs-laveurs très performants
-
-< 10
-<1
-< 50
-< 50
-< 50
-
-Note: A pression moyenne ou faible, les épurateurs-laveurs et les cyclones ont généralement
-un pouvoir dépoussiérant inférieur.
-
-19
-
-0.814.326
-
-Protection de l’équilibre écologique
-
-Performances minimales théoriques des séparateurs de mercure exprimées en
-concentrations moyennes horaires de mercure
-Tableau 2
-Teneur en mercure après épuration
-(mg/m3)
-
-Filtres au sélénium
-Epurateurs-laveurs au sélénium
-Filtres à charbon actif
-Injection de carbone + dépoussiéreur
-Procédé Odda Norzinc au chlorure de sodium
-Procédé au sulfure de plomb
-Procédé Bolkem (thiosulfate)
-
-< 0,01
-< 0,2
-< 0,01
-< 0,05
-< 0,1
-< 0,05
-< 0,1
-
-14. Il faudrait veiller à ce que l’application de ces mesures de lutte contre les émissions ne crée pas d’autres problèmes environnementaux. Un procédé à faible taux
-d’émission dans l’atmosphère ne doit pas être utilisé s’il accentue l’impact total sur
-l’environnement du rejet de métaux lourds en raison, notamment, d’une pollution
-accrue de l’eau causée par des effluents liquides. On prendra aussi en considération
-la destination finale des poussières captées grâce au procédé d’épuration amélioré
-des gaz. La manipulation de ces résidus peut avoir un effet négatif sur l’environnement qui réduira le bénéfice d’une baisse du rejet dans l’atmosphère de poussières et
-de fumées industrielles.
-15. Les mesures de réduction des émissions peuvent être axées aussi bien sur les
-techniques de production que sur l’épuration des effluents gazeux. Ces deux applications ne sont pas indépendantes l’une de l’autre, le choix d’un procédé donné pouvant exclure certaines méthodes d’épuration des gaz.
-16. Le choix d’une technique donnée dépendra de paramètres tels que: la concentration des polluants et/ou les formes chimiques sous lesquelles ils sont présents
-dans le gaz brut, le débit volumique du gaz, la température du gaz ou d’autres facteurs, si bien que les domaines d’application peuvent très bien se chevaucher; en
-pareil cas, les conditions spécifiques dicteront le choix de la technique la plus appropriée.
-17. On trouvera ci-après une description des mesures propres à réduire les émissions de gaz de cheminée dans différents secteurs. Les émissions fugaces doivent
-être prises en compte. Les moyens utilisés pour réduire les émissions de poussières
-occasionnées par le déchargement, la manipulation et le stockage des matières premières ou des sous-produits, qui certes ne relèvent pas du transport à longue distance, peuvent néanmoins avoir des retombées sur l’environnement local. On peut
-les réduire en transférant les activités concernées dans des bâtiments clos de toutes
-parts, éventuellement équipés de systèmes de ventilation et de dépoussiérage, de circuits d’aspersion ou d’autres dispositifs appropriés. En cas de stockage à ciel ouvert,
-la surface des matières doit être protégée de l’effet d’entraînement par le vent. On
-veillera à ce que les sites de stockage et les voies d’accès restent constamment propres.
-20
-
-Pollution atmosphérique transfrontière à longue distance relatif
-aux métaux lourds. Prot.
-
-0.814.326
-
-18. Les chiffres relatifs aux investissements et aux coûts qui sont donnés dans les
-tableaux ont été puisés dans diverses sources et correspondent à des cas très particuliers. Ils sont exprimés en dollars E.U. de 1990 (1 dollar E.U. [1990] = 0,8 écu
-[1990]) et dépendent de facteurs tels que la capacité des installations, le pouvoir
-épurateur et la concentration de gaz bruts, le type de technologie et le choix
-d’installations nouvelles par opposition à la mise à niveau des installations existantes.
-IV. Secteurs
-19. Le présent chapitre donne, sous la forme d’un tableau par secteur, les principales sources d’émission, les mesures antiémissions basées sur les meilleures techniques disponibles, le taux de réduction qu’elles autorisent et les coûts correspondants,
-lorsqu’ils sont connus. Sauf indication contraire, les taux de réduction donnés dans
-les tableaux se rapportent aux émissions directes de gaz de cheminée.
-Combustion de combustibles fossiles dans les chaudières de centrales électriques et
-de chauffage et les chaudières industrielles (annexe II, catégorie 1)
-20. La combustion de charbon dans les chaudières de centrales et de chauffage et
-dans les chaudières industrielles est l’une des principales sources d’émissions
-anthropiques de mercure. La teneur du charbon en métaux lourds est en général très
-largement supérieure à celle du pétrole ou du gaz naturel.
-21. L’amélioration du rendement de conversion et les mesures d’économie
-d’énergie se traduiront par une diminution des émissions de métaux lourds du fait
-qu’il faudra moins de combustible. La combustion de gaz naturel ou de combustibles
-de remplacement ayant une faible teneur en métaux lourds à la place du charbon se
-traduirait aussi par une réduction sensible des émissions de métaux lourds comme le
-mercure. La technologie des centrales électriques à gazéification intégrée en cycle
-combiné (GICC) est un nouveau procédé qui n’engendre que de faibles émissions.
-22. Les métaux lourds, à l’exception du mercure, sont émis sous forme solide en
-association avec des particules de cendres volantes. La quantité de cendres volantes
-produite dépend des différentes techniques de combustion du charbon: 20 à 40 %
-des cendres sont des cendres volantes lorsque la combustion est réalisée dans des
-chaudières à grille; cette proportion est de 15 % dans les chaudières à lit fluidisé et
-de 70 à 100 % dans les chaudières à cendres pulvérulentes (combustion de charbon
-pulvérisé). L’on a constaté que la teneur en métaux lourds était plus importante dans
-la fraction des cendres volantes composée de particules fines.
-23. La préparation du charbon, par exemple le «lavage», le «traitement biologique»,
-réduit la concentration de métaux lourds imputable à la présence de matière inorganique dans le charbon. Toutefois, le degré d’élimination des métaux lourds par cette
-technologie est extrêmement variable.
-24. Un dépoussiérage de plus de 99,5 % peut être obtenu au moyen de dépoussiéreurs électriques (DPE) ou de filtres en tissu (FT), abaissant la concentration des
-poussières à environ 20 mg/m3 dans beaucoup de cas. Les émissions de métaux
-lourds, à l’exception du mercure, peuvent être réduites d’au moins 90 à 99 %, le
-chiffre le plus bas correspondant aux éléments les plus volatils. La réduction de la
-21
-
-0.814.326
-
-Protection de l’équilibre écologique
-
-teneur des fumées en mercure gazeux est favorisée par des températures de filtrage
-peu élevées.
-25. L’utilisation de techniques visant à réduire les émissions d’oxydes d’azote, de
-dioxyde de soufre et de particules provenant des gaz de combustion peut également
-permettre d’éliminer les métaux lourds. Un traitement approprié des eaux usées
-devrait permettre d’éviter tout impact intermilieux.
-26. Avec les techniques mentionnées ci-dessus, le taux d’élimination du mercure
-varie considérablement d’une installation à l’autre, comme le montre le tableau 3.
-Des recherches sont en cours pour mettre au point des techniques d’élimination du
-mercure, mais en attendant qu’elles soient disponibles à l’échelle industrielle il
-n’existe pas de meilleure technique disponible expressément conçue pour éliminer le
-mercure.
-Mesures antiémissions, taux de réduction et coûts pour le secteur
-de la combustion de combustibles fossiles
-Tableau 3
-Source des
-émissions
-
-Mesure(s) antiémissions
-
-Taux de réduction
-(en pourcentage)
-
-Coût de l’opération
-
-Combustion
-du fioul
-
-Passage du fioul au gaz
-
-Cd, Pb: 100;
-Hg: 70–80
-
-Dépend étroitement de
-chaque cas particulier
-
-Combustion
-du charbon
-
-Passage du charbon aux
-combustibles avec de
-plus faibles émissions
-de métaux lourds
-DPE (froid)
-
-Poussières:
-70–100
-
-Dépend étroitement de
-chaque cas particulier
-
-Cd, Pb: > 90;
-Hg: 10–40
-
-Désulfuration des gaz
-de combustion (DGC)
-par voie humidea
-Filtres en tissu (FT)
-
-Cd, Pb : > 90;
-Hg: 10–90b
-
-Investissement
-spécifique:
-5–10 dollars E.U./m3
-de gaz résiduaire par
-heure
-(> 200 000 m3/h)
-…
-
-a
-
-b
-
-22
-
-Cd: > 95;
-Pb: > 99;
-Hg: 10–60
-
-Investissement spécifique: –15 dollars
-E.U./m3 de gaz résiduaire par heure
-(> 200 000 m3/h)
-
-Les taux d’élimination du mercure augmentent en fonction de la proportion de mercure
-ionique. Les dispositifs d’épuration par réduction catalytique sélective, lorsque
-la quantité de poussières est importante, favorisent la formation de Hg (II).
-Il s’agit essentiellement de la réduction de SO2. La réduction des émissions de métaux
-lourds est un avantage supplémentaire. (Investissement spécifique: 60–250 dollars
-E.U./kWel.)
-
-0.814.326
-
-Pollution atmosphérique transfrontière à longue distance relatif
-aux métaux lourds. Prot.
-
-Sidérurgie primaire (annexe II, catégorie 2)
-27. La présente section traite des émissions provenant des installations d’agglomération, des ateliers de boulettage, des hauts fourneaux et des aciéries utilisant des
-convertisseurs basiques à oxygène (CBO). Les émissions de Cd, Pb et Hg se produisent en association avec des particules. La concentration des métaux en question
-dans les poussières rejetées dépend de la composition des matières premières et des
-types de métaux d’alliage utilisés en sidérurgie. Les mesures de réduction des émissions les plus importantes sont présentées dans le tableau 4. Des filtres en tissu doivent être utilisés autant que possible. A défaut, on peut utiliser des dépoussiéreurs
-électriques et/ou des épurateurs-laveurs très performants.
-Sources des émissions, mesures antiémissions, taux de dépoussiérage et coûts
-pour le secteur de la sidérurgie primaire
-Tableau 4
-Source des
-émissions
-
-Mesure(s) antiémissions
-
-Taux de
-dépoussiérage
-(en pourcentage)
-
-Coût total de l’opération
-(en dollars E.U.)
-
-Installations
-d’agglomération
-
-Agglomération à faible taux
-d’émission
-Epurateurs-laveurs et DPE
-Filtres en tissu
-
-env. 50
-
-…
-
-> 90
-> 99
-
-…
-…
-
-DPE + réacteur à chaux + fil- > 99
-tres en tissu
-Epurateurs_laveurs
-> 95
-
-…
-
-Ateliers de
-boulettage
-Hauts fourneaux
-
-FT/DPE
-
-> 99
-
-Epuration des
-gaz des hauts
-fourneaux
-
-Epurateurs-laveurs par voie
-humide
-
-> 99
-
-DPE par voie humide
-Dépoussiérage primaire:
-séparateur par voie
-humide/DPE/FT
-Dépoussiérage secondaire:
-DPE par voie sèche/FT
-
-> 99
-> 99
-
-Convertisseur
-à oxygène
-
-Emissions
-fugaces
-
-> 97
-
-Courroies transporteuses fer- 80–99
-mées, confinement, humidification des matières premières
-et nettoyage des routes
-
-…
-DPE: 0,24–1/Mg
-fonte
-…
-…
-DPE par voie sèche:
-2,25/Mg acier
-FT: 0,26 /Mg
-acier
-…
-
-23
-
-0.814.326
-
-Protection de l’équilibre écologique
-
-28. L’utilisation de la meilleure technique disponible dans la sidérurgie primaire
-permet de ramener le total des émissions de poussières directement liées au procédé
-aux valeurs suivantes:
-Installations d’agglomération
-Ateliers de boulettage
-Hauts fourneaux
-Convertisseurs à oxygène
-
-40–120 g/Mg
-40 g/Mg
-35–50 g/Mg
-35–70 g/Mg
-
-29. L’épuration des gaz au moyen de filtres en tissu ramène la quantité de poussières à moins de 20 mg/m3, contre 50 mg/m3 pour les dépoussiéreurs électriques ou les
-épurateurs-laveurs (en moyenne horaire). Toutefois, de nombreuses utilisations des
-filtres en tissu dans la sidérurgie primaire permettent d’obtenir des valeurs très inférieures.
-30. La réduction et la fusion directes sont en cours de développement et pourraient
-réduire dans l’avenir l’utilisation des installations d’agglomération et des hauts fourneaux. L’application de ces technologies dépend des propriétés du minerai et exige
-que le produit qui en résulte soit élaboré dans un four à arc muni de dispositifs de
-commande appropriés.
-Sidérurgie secondaire (annexe II, catégorie 3)
-31. Il est très important de capter toutes les émissions aussi efficacement que possible. L’on y parvient en installant des niches ou des hottes amovibles ou en assurant
-l’évacuation complète du bâtiment. Les émissions captées doivent être épurées. Pour
-l’ensemble des procédés générateurs de poussières utilisés dans la sidérurgie secondaire, le dépoussiérage au moyen de filtres en tissu, qui permet de ramener la
-teneur en poussières à moins de 20 mg/m3, sera considéré comme la MTD. Lorsque
-la MTD est aussi utilisée pour réduire au minimum les émissions fugaces, les quantités spécifiques de poussières émises (y compris les émissions fugaces directement
-liées au procédé) seront comprises dans un intervalle de 0,1 à 0,35 kg/Mg acier.
-Dans bien des cas, l’utilisation de filtres en tissu permet de ramener la teneur des gaz
-épurés en poussières à moins de 10 mg/m3. Les quantités spécifiques de poussières
-émises sont alors normalement inférieures à 0,1 kg/Mg.
-32. Deux types de four sont utilisés pour la fusion de la ferraille: les fours Martin –
-qui vont être progressivement éliminés – et les fours à arc (FA).
-33. La concentration des métaux lourds considérés dans les poussières rejetées
-dépend de la composition des ferrailles et des types de métaux d’alliage entrant dans
-la fabrication de l’acier. D’après des mesures effectuées dans des fours à arc, les
-émissions de métaux lourds se présentent sous forme de vapeur à raison de 95 %
-pour le mercure et de 25 % pour le cadmium. Les mesures antiémissions les plus
-importantes sont présentées dans le tableau 5.
-
-24
-
-0.814.326
-
-Pollution atmosphérique transfrontière à longue distance relatif
-aux métaux lourds. Prot.
-
-Sources des émissions, mesures antiémissions, taux de dépoussiérage et coûts
-pour le secteur de la sidérurgie secondaire
-Tableau 5
-Source des
-émissions
-
-Mesure(s) antiémissions
-
-Taux de
-dépoussiérage
-(en pourcentage)
-
-Coût total de l’opération
-(en dollars E.U.)
-
-FA
-
-DPE
-FT
-
-> 99
-> 99,5
-
-…
-FT: 24 /Mg acier
-
-Fonderies (annexe II, catégorie 4)
-34. Il est très important de capter toutes les émissions aussi efficacement que possible. L’on y parvient en installant des niches ou des hottes amovibles ou en assurant
-l’évacuation complète du bâtiment. Les émissions captées doivent être épurées. Des
-cubilots, des fours à arc et des fours à induction sont exploités dans les fonderies.
-Les émissions directes de métaux lourds sous forme de particules et de gaz sont particulièrement associées à la fusion, mais aussi, quoique dans une faible mesure, à la
-coulée. Les émissions fugaces sont engendrées par la manipulation, la fusion, la
-coulée et l’ébarbage des matières premières. Les mesures de réduction des émissions
-les plus importantes sont présentées dans le tableau 6, avec indication des taux de
-réduction possibles et des coûts, lorsqu’ils sont connus. Ces mesures peuvent permettre de ramener les concentrations de poussières à 20 mg/m3 ou moins.
-Sources des émissions, mesures antiémissions, taux de dépoussiérage et coûts
-pour le secteur de la fonderie
-Tableau 6
-Source des
-émissions
-
-Mesure(s) antiémissions
-
-Taux de
-dépoussiérage
-(en pourcentage)
-
-Coût total de l’opération
-(en dollars E.U.)
-
-FA
-
-DPE
-FT
-
-> 99
-> 99,5
-
-…
-FT: 24/Mg fonte
-
-Fours à induction FT + absorption par voie sè- > 99
-che + FT
-
-…
-
-Cubilots à air
-froid
-
-> 98
-
-…
-
-…
-
-…
-
-> 97
-
-8–12/Mg fonte
-
-Cubilots à air
-chaud
-
-Enlèvement “au-dessous
-de la porte“: FT
-Enlèvement “au-dessus
-de la porte“:
-FT + dépoussiérage
-préalable
-FT + chimisorption
-
-> 99
-
-45/Mg fonte
-
-FT + dépoussiérage préalable > 99
-Désintégrateur/laveur
-> 97
-à Venturi
-
-23/Mg fonte
-
-25
-
-0.814.326
-
-Protection de l’équilibre écologique
-
-35. L’industrie de la fonderie comprend une vaste gamme d’installations de production. Pour les petites installations existantes, les mesures indiquées ne correspondent pas toujours aux meilleures techniques disponibles si elles ne sont pas viables
-au plan économique.
-Industrie des métaux non ferreux de première et deuxième fusion
-(annexe II, catégories 5 et 6)
-36. La présente section traite des émissions de Cd, de Pb et de Hg et de la réduction
-de ces émissions dans la production primaire et secondaire de métaux non ferreux
-tels que le plomb, le cuivre, le zinc, l’étain et le nickel. Etant donné la diversité des
-matières premières utilisées et des procédés appliqués, pratiquement tous les types
-de métaux lourds et de composés de métaux lourds peuvent être rejetés par ce secteur. Vu les métaux lourds considérés dans la présente annexe, la production de cuivre, de plomb et de zinc présente un intérêt tout particulier.
-37. Les minerais et les concentrés de mercure sont, dans un premier temps, traités
-par concassage et parfois par criblage. Les techniques d’enrichissement du minerai
-ne sont pas très répandues, même si le procédé de la flottation a été utilisé dans certaines installations traitant du minerai de faible teneur. Le minerai concassé est
-ensuite chauffé soit dans des cornues, s’il s’agit de petites opérations, soit dans des
-fours, dans le cas d’opérations importantes, et porté aux températures auxquelles
-s’opère la sublimation du sulfure de mercure. La vapeur de mercure qui en résulte
-est condensée dans un système de refroidissement et recueillie sous forme de mercure métallique. La suie qui se forme dans les condensateurs et les bassins de décantation devrait être enlevée, traitée avec de la chaux et remise dans la cornue ou le
-four.
-38. Plusieurs techniques peuvent être utilisées pour une récupération optimale du
-mercure. On peut:
-–
-
-prendre des mesures visant à réduire la formation de poussières durant les
-opérations d’extraction et de stockage, notamment en réduisant au minimum
-l’importance des stocks;
-
-–
-
-procéder à un chauffage indirect du four;
-
-–
-
-maintenir le minerai aussi sec que possible;
-
-–
-
-porter la température du gaz à l’entrée du condensateur à un niveau supérieur de 10 à 20°C seulement au point de rosée;
-
-–
-
-maintenir la température de sortie aussi basse que possible;
-
-–
-
-faire passer les gaz de réaction dans un dispositif d’épuration après condensation et/ou dans un filtre au sélénium.
-
-Le chauffage indirect, le traitement séparé des catégories de minerai à grain fin et le
-contrôle de la teneur en eau du minerai peuvent permettre de limiter la formation de
-poussières. Les poussières devraient être éliminées des gaz de réaction chauds avant
-leur entrée dans le dispositif de condensation du mercure au moyen de cyclones
-et/ou de dépoussiéreurs électriques.
-
-26
-
-Pollution atmosphérique transfrontière à longue distance relatif
-aux métaux lourds. Prot.
-
-0.814.326
-
-39. Pour produire de l’or par fusion, il est possible de recourir à des stratégies analogues à celles qui sont utilisées pour le mercure. L’or est également produit au
-moyen de techniques autres que la fusion et ce sont ces techniques qui sont jugées
-préférables pour les installations nouvelles.
-40. Les métaux non ferreux sont essentiellement produits à partir de minerais sulfurés. Pour des raisons techniques et de qualité du produit, les effluents gazeux doivent subir un dépoussiérage poussé (<3 mg/m3) et devront peut-être aussi être débarrassés de leur mercure avant d’être dirigés vers une installation de fabrication de
-SO3 par le procédé de contact, ce qui aura également pour effet de réduire au minimum les émissions de métaux lourds.
-41. Il faudrait, lorsqu’il y a lieu, utiliser des filtres en tissu qui permettent de ramener à moins de 10 mg/m3 la teneur en poussières. Les poussières provenant de
-l’ensemble des opérations de production par pyrométallurgie devraient être recyclées
-sur place ou ailleurs et des mesures devraient être prises pour protéger la santé des
-travailleurs.
-42. Les premières expériences concernant la production de plomb primaire montrent qu’il existe des techniques nouvelles, et intéressantes, de réduction par fusion
-directe sans agglomération de concentrés. Ces procédés sont caractéristiques d’une
-nouvelle génération de techniques autogènes de fusion directe du plomb qui polluent
-moins et consomment moins d’énergie.
-43. Le plomb de deuxième fusion provient surtout des batteries usagées de voitures
-et de camions, lesquelles sont démontées avant d’être acheminées directement vers
-le four. La MTD doit comporter une opération de fusion dans un four rotatif bas ou
-dans un four vertical. Des brûleurs oxycombustibles permettent de réduire de 60 %
-le volume de déchets gazeux et la production de poussières de cheminée.
-L’épuration des gaz de combustion au moyen de filtres en tissu permet d’atteindre
-des niveaux de concentration de poussières de 5 mg/m3.
-44. La production de zinc primaire est assurée par électrolyse (grillage-lixiviation).
-On peut remplacer le grillage par la lixiviation sous pression qui peut être considérée
-comme la MTD pour les installations nouvelles, selon les propriétés du concentré.
-Les émissions provenant de la production de zinc par pyrométallurgie dans les fours
-à procédé «Imperial Smelting» (hauts fourneaux à zinc) peuvent être réduites grâce à
-l’utilisation de gueulards à double cloche et d’épurateurs-laveurs très performants ou
-de systèmes efficaces d’évacuation et d’épuration des gaz provenant du laitier et des
-coulées de plomb, et à l’épuration poussée (<10 mg/m3) des effluents gazeux riches
-en monoxyde de carbone qui émanent des fours.
-45. Pour récupérer le zinc des résidus oxydés, ceux-ci sont traités dans un four
-«Imperial Smelting». Les résidus très pauvres et les poussières de cheminée (de la
-sidérurgie, par exemple) sont préalablement traités dans des fours rotatifs (fours
-Waelz) où est produit un oxyde à forte teneur en zinc. Les matériaux métalliques
-sont recyclés par fusion soit dans des fours à induction soit dans des fours à chaleur
-directe ou indirecte obtenue à partir de gaz naturel ou de combustibles liquides, ou
-encore dans des cornues verticales «New Jersey», dans lesquelles divers matériaux
-de récupération à base d’oxydes ou de métaux peuvent être recyclés. On peut égale27
-
-0.814.326
-
-Protection de l’équilibre écologique
-
-ment obtenir du zinc à partir des scories des fours à plomb par un procédé de réduction des scories.
-46. En règle générale, les procédés doivent comporter un dispositif efficace de
-récupération des poussières à la fois pour les gaz primaires et pour les émissions
-fugaces. Les mesures de réduction des émissions les plus importantes sont présentées dans les tableaux 7a) et 7b). L’utilisation de filtres en tissu a permis, dans certains cas, de ramener la concentration de poussières à moins de 5 mg/m3.
-Sources des émissions, mesures antiémissions, taux de dépoussiérage et coûts
-pour le secteur de l’industrie primaire des métaux non ferreux
-Tableau 7a
-Source des
-émissions
-
-Mesure(s) antiémissions
-
-Taux de
-dépoussiérage
-(en pourcentage)
-
-Coût total de l’opération
-(en dollars E.U.)
-
-Emissions
-fugaces
-
-Hottes aspirantes, confinement, etc., épuration des effluents gazeux par FT
-
-> 99
-
-–
-
-Grillage/
-agglomération
-
-–
-Agglomération dans des
-fours à flamme verticale:
-DPE + épurateurs-laveurs
-(avant passage dans une
-installation à acide sulfurique
-à double contact) + FT pour
-gaz résiduaires
-
-7–10/Mg
-H2SO4
-
-Fusion classique Four vertical: fermeture supé- –
-(réduction en haut rieure/évacuation efficace
-fourneau)
-dans des trous de coulée + FT,
-chenaux de coulée fermés,
-gueulards à double cloche
-
-–
-
-“Imperial
-smelting“
-
-Lavage très performant
-
-> 95
-
-–
-
-Laveurs à Venturi
-Gueulards à double cloche
-
-–
-–
-
-–
-4/Mg
-de métal produit
-
-Lixiviation par
-pression
-
-L’application du procédé dé- > 99
-pend des propriétés de lixiviation des concentrés
-
-Dépend du site
-
-Procédés directs
-de réduction par
-fusion
-
-–
-Fusion éclair, par exemple
-procédés Kivcet, Outokumpu
-et Mitsubishi
-
-–
-
-28
-
-Pollution atmosphérique transfrontière à longue distance relatif
-aux métaux lourds. Prot.
-
-Source des
-émissions
-
-0.814.326
-
-Mesure(s) antiémissions
-
-Taux de
-dépoussiérage
-(en pourcentage)
-
-Coût total de l’opération
-(en dollars E.U.)
-
-Fusion au bain, par exemple
-convertisseur rotatif à soufflage par le haut, procédés
-Ausmelt, Isasmelt, QSL et
-Noranda
-
-Ausmelt:
-Pb 77, Cd 97;
-QSL:
-Pb 92, Cd 93
-
-QSL:
-coûts
-d’exploitation:
-60/Mg Pb
-
-Sources des émissions, mesures antiémissions, taux de dépoussiérage et coûts
-pour le secteur de l’industrie des métaux non ferreux de deuxième fusion
-Tableau 7b
-Source des
-émissions
-
-Mesure(s) antiémissions
-
-Taux de
-dépoussiérage
-(en pourcentage)
-
-Production
-de plomb
-
-Four rotatif bas: hottes
-99,9
-d’aspiration pour les trous de
-coulée + FT; condenseur à
-tube, brûleur oxycombustible
-
-45/Mg Pb
-
-Production
-de zinc
-
-«Imperial Smelting»
-
-14/Mg Zn
-
-> 95
-
-Coût total de l’opération
-(en dollars E.U.)
-
-Industrie du ciment (annexe II, catégorie 7)
-47. Les fours à ciment peuvent utiliser des huiles usées ou des pneumatiques usagés
-comme combustibles d’appoint. Lorsqu’il y a combustion de résidus, les prescriptions relatives aux émissions des procédés d’incinération des déchets peuvent
-s’appliquer et, dans le cas de déchets dangereux, selon la quantité traitée dans
-l’installation, les prescriptions relatives aux émissions des procédés d’incinération
-des déchets dangereux pourraient être applicables. Mais il ne sera question, dans la
-présente section, que des fours à combustibles fossiles.
-48. Des particules sont émises à tous les stades de la production du ciment, depuis
-la manipulation des matériaux jusqu’à la préparation du ciment, en passant par le
-traitement des matières premières (dans des concasseurs et des dessiccateurs) et la
-production de clinker. Les métaux lourds sont associés aux matières premières, aux
-combustibles fossiles et aux déchets servant de combustible chargés dans le four à
-ciment.
-49. La production de clinker se fait à l’aide des types de fours suivants: four rotatif
-haut par voie humide, four rotatif haut par voie sèche, four rotatif avec dispositif de
-préchauffage à cyclone, four rotatif avec dispositif de préchauffage à grille et four
-vertical. Les fours rotatifs avec dispositif de préchauffage à cyclone consomment
-moins d’énergie et offrent davantage de possibilités de réduction des émissions.
-
-29
-
-0.814.326
-
-Protection de l’équilibre écologique
-
-50. Pour récupérer la chaleur, on fait passer les gaz résiduels des fours rotatifs par le
-système de préchauffage et les sécheurs broyeurs (lorsqu’un tel matériel est installé)
-avant de les dépoussiérer. Les poussières ainsi recueillies sont renvoyées vers le circuit d’alimentation.
-51. Moins de 0,5 % du plomb et du cadmium entrant dans le four est rejeté avec les
-gaz de combustion. La forte teneur en substances alcalines et l’épuration qui a lieu
-dans le four favorisent la rétention des métaux dans le clinker ou dans la poussière
-du four.
-52. Il est possible de réduire les émissions de métaux lourds dans l’atmosphère, par
-exemple, en prélevant le flux d’échappement et en stockant les poussières recueillies
-au lieu de les renvoyer vers le circuit d’alimentation. Toutefois il convient, dans
-chaque cas, de mettre en balance les avantages que présente cette solution et les
-conséquences d’un rejet des métaux lourds dans le stock de déchets. La dérivation
-du métal chaud calciné, lequel est en partie déchargé face à l’entrée du four et acheminé vers l’installation de préparation du ciment, constitue une autre solution. On
-peut aussi amalgamer les poussières au clinker. Il importe également de veiller au
-fonctionnement régulier du four afin d’éviter les arrêts d’urgence des dépoussiéreurs
-électriques pouvant résulter de concentrations excessives de CO. Ces arrêts d’urgence risquent en effet d’entraîner de fortes pointes d’émission de métaux lourds.
-53. Les mesures de réduction des émissions les plus importantes sont présentées
-dans le tableau 8. Pour réduire les émissions directes de poussières au niveau des
-concasseurs, broyeurs et sécheurs, on emploie surtout des filtres en tissu, tandis que
-les gaz résiduaires du dispositif de refroidissement du clinker et du four sont traités
-au moyen de dépoussiéreurs électriques. Avec des DPE, les poussières peuvent être
-ramenées à des concentrations inférieures à 50 mg/m3. Avec des FT, la teneur en
-poussières du gaz épuré peut tomber à 10 mg/m3.
-Sources des émissions, mesures antiémissions, taux de réduction et coûts pour
-le secteur de l’industrie du ciment
-Tableau 8
-Source des émissions
-
-Mesure(s) antiémissions
-
-Taux de réduction
-(en pourcentage)
-
-Coût de
-l’opération
-
-Emissions directes des
-concasseurs, broyeurs et
-sécheurs
-
-FT
-
-Cd, Pb: > 95
-
-–
-
-Emissions directes des fours
-rotatifs et des refroidisseurs
-du clinker
-
-DPE
-
-Cd, Pb: > 95
-
-–
-
-Emissions directes des fours
-rotatifs
-
-Adsorption sur charbon
-actif
-
-Hg: > 95
-
-–
-
-30
-
-0.814.326
-
-Pollution atmosphérique transfrontière à longue distance relatif
-aux métaux lourds. Prot.
-
-Industrie du verre (annexe II, catégorie 8)
-54. Dans l’industrie du verre, les émissions de plomb sont loin d’être négligeables,
-étant donné les différentes sortes de verre qui contiennent du plomb (p. ex. le cristal
-ou les tubes cathodiques). Dans le cas du verre creux sodo-calcique, les émissions de
-plomb dépendent de la qualité du verre recyclé utilisé. La teneur en plomb des poussières provenant de la fusion du cristal se situe généralement entre 20 et 60 %.
-55. Les émissions de poussières se produisent essentiellement lors du malaxage du
-mélange vitrifiable, dans les fours, du fait des fuites diffuses à l’ouverture des fours
-et au moment de la finition et du soufflage des produits. Elles dépendent dans une
-large mesure du type de combustible brûlé, du type de four et du type de verre produit. Des brûleurs oxycombustibles peuvent réduire de 60 % le volume de déchets
-gazeux et l’émission de poussières de cheminée. Les émissions de plomb provenant
-du chauffage électrique sont très inférieures à celles du chauffage au fioul ou au gaz.
-56. Le mélange est fondu dans des cuves à alimentation continue, des fours à pots
-ou des creusets. Avec les fours à alimentation discontinue, les émissions de poussières fluctuent énormément pendant le cycle de fusion. Les cuves à cristal émettent
-davantage de poussières (<5 kg/Mg de verre fondu) que les autres cuves (<1 kg/Mg
-de verre obtenu par fusion de carbonate de sodium ou de potassium).
-57. Parmi les mesures permettant de réduire les émissions directes de poussières
-métalliques, on peut citer la granulation du mélange vitrifiable, le remplacement des
-systèmes de chauffe au fioul ou au gaz par des systèmes électriques, l’incorporation
-d’une quantité plus importante de retours de verre dans le mélange et l’utilisation
-d’une meilleure gamme de matières premières (répartition granulométrique) et de
-verres recyclés (en évitant les fractions contenant du plomb). Les gaz d’échappement peuvent être épurés dans des filtres en tissu, ce qui ramène les émissions à
-moins de 10 mg/m3. Avec des dépoussiéreurs électriques, on peut les réduire à
-30 mg/m3. Les taux de réduction des émissions correspondants sont donnés dans le
-tableau 9.
-Sources des émissions, mesures antiémissions, taux de dépoussiérage et coûts
-pour le secteur de l’industrie du verre
-Tableau 9
-Source des
-émissions
-
-Mesure(s) antiémissions
-
-Taux de
-dépoussiérage
-(en pourcentage)
-
-Coût total de l’opération
-
-Emissions
-directes
-
-FT
-
-> 98
-
-–
-
-DPE
-
-> 90
-
-–
-
-58. Des procédés de fabrication du cristal sans composés de plomb sont en développement.
-
-31
-
-0.814.326
-
-Protection de l’équilibre écologique
-
-Industrie du chlore et de la soude caustique (annexe II, catégorie 9)
-59. Dans l’industrie du chlore et de la soude caustique, Cl2, les hydroxydes alcalins
-et l’hydrogène sont obtenus par électrolyse d’une solution saline. Les installations
-existantes utilisent couramment le procédé à cathode de mercure et le procédé à diaphragme, qui exigent tous deux le recours à de bonnes pratiques afin d’éviter des
-problèmes écologiques. Le procédé à membrane n’entraîne aucune émission directe
-de mercure. En outre, il consomme moins d’énergie électrolytique et davantage de
-chaleur pour la concentration d’hydroxydes alcalins (le bilan énergétique global
-donnant un léger avantage, de l’ordre de 10 à 15 %, à la technologie membranaire);
-il fait appel à des cuves plus compactes. Il est donc considéré comme la meilleure
-option pour les installations nouvelles. Dans sa décision 90/3 du 14 juin 1990, la
-Commission de Paris pour la prévention de la pollution marine d’origine tellurique
-(PARCOM) a recommandé d’éliminer progressivement, dès que possible, les installations à cathode de mercure pour la fabrication du chlore et de la soude, afin
-qu’elles aient totalement disparu en 2010.
-60. Selon les informations disponibles, l’investissement spécifique nécessaire pour
-remplacer le procédé à cathode de mercure par le procédé à membrane serait de
-l’ordre de 700 à 1000 dollars E.U./Mg de capacité de Cl2. En dépit d’une possible
-augmentation des dépenses d’eau, électricité, etc., et du coût de l’épuration de la
-solution saline notamment, les coûts d’exploitation diminueront dans la plupart des
-cas, en raison d’économies dues principalement à une plus faible consommation
-d’énergie et à la diminution du coût du traitement des eaux usées et de l’élimination
-des déchets.
-61. Les sources des émissions de mercure dans l’environnement provenant du procédé à cathode de mercure sont: la ventilation de la salle des cuves, les effluents gazeux, les produits fabriqués, notamment l’hydrogène, et les eaux usées. Parmi les
-rejets dans l’atmosphère, le mercure émis sous forme diffuse depuis les cuves dans
-l’ensemble du local occupe une place importante. Les mesures de prévention et de
-surveillance sont essentielles et devraient se voir accorder un rang de priorité lié à
-l’importance relative de chaque source au sein d’une installation particulière. Dans
-tous les cas, des mesures de surveillance spéciales sont nécessaires lorsque le mercure est récupéré dans les boues résultant des opérations de fabrication.
-62. On peut appliquer les mesures ci-après pour réduire les émissions de mercure
-provenant des installations existantes:
-
-32
-
-–
-
-Mesures de contrôle du procédé et mesures techniques destinées à optimiser
-l’opération en cuves, entretien et méthodes de travail plus efficaces;
-
-–
-
-Installation de dispositifs de couverture et d’étanchéité et ressuyage externe
-contrôlé par succion;
-
-–
-
-Nettoyage des salles de cuves et mesures facilitant leur maintien dans un état
-de propreté; et
-
-–
-
-Epuration d’une quantité limitée de flux gazeux (certains flux d’air contaminés et gaz hydrogène).
-
-Pollution atmosphérique transfrontière à longue distance relatif
-aux métaux lourds. Prot.
-
-0.814.326
-
-63. Ces mesures permettent de ramener la concentration des émissions de mercure à
-des valeurs bien inférieures à 2,0 g/Mg de capacité de production de Cl2, exprimées
-en moyenne annuelle. Certaines installations parviennent à des niveaux d’émission
-très inférieurs à 1,0 g/Mg de capacité de production de Cl2. A la suite de la décision
-90/3 de PARCOM, les installations existantes utilisant le procédé à cathode de mercure pour la production de chlore et de la soude ont dû avant le 31 décembre 1996
-ramener à un niveau de 2 g de Hg/Mg de Cl2 leurs émissions des substances visées
-par la Convention pour la prévention de la pollution marine d’origine tellurique.
-Comme les émissions dépendent dans une large mesure de l’introduction de bonnes
-pratiques d’exploitation, le calcul des moyennes devrait être fondé sur des périodes
-d’entretien d’un an ou moins.
-Incinération des déchets urbains, des déchets médicaux et des déchets dangereux
-(annexe II, catégories 10 et 11)
-64. L’incinération des déchets urbains, des déchets médicaux et des déchets dangereux donne lieu à des émissions de cadmium, de plomb et de mercure. Le mercure,
-une bonne partie du cadmium et une faible proportion du plomb sont volatilisés. Des
-mesures particulières devraient être prises, tant avant qu’après l’incinération, pour
-réduire ces émissions.
-65. On considère qu’en matière de dépoussiérage, la meilleure technique disponible
-est le filtre en tissu, associé à des méthodes de réduction des substances volatiles par
-voie sèche ou humide. On peut également concevoir des dépoussiéreurs électriques,
-utilisés avec des dispositifs par voie humide, pour réduire au minimum les émissions
-de poussières, mais ce matériel offre moins de possibilités que les filtres en tissu,
-notamment dans le cas d’un revêtement préalable en vue de l’adsorption des polluants volatils.
-66. Lorsque la MTD est utilisée pour épurer les gaz de combustion, la concentration
-de poussières est ramenée à des valeurs comprises entre 10 et 20 mg/m3; mais on
-obtient en pratique des concentrations inférieures et dans certains cas des concentrations de moins de 1 mg/m3 ont été signalées. La concentration de mercure peut être
-abaissée à des valeurs comprises entre 0,05 et 0,10 mg/m3 (normalisation à 11 %
-de O2).
-67. Les mesures secondaires de réduction des émissions les plus importantes sont
-présentées dans le tableau 10. Il est difficile de fournir des données d’une validité
-générale car les coûts relatifs en dollars E.U./tonne dépendent d’une gamme très
-étendue de variables propres à chaque site, telles que la composition des déchets.
-68. L’on trouve des métaux lourds dans toutes les fractions des déchets urbains
-(p. ex., produits, papier, matières organiques). En réduisant le volume de ces déchets
-qui sont incinérés, il est donc possible de réduire les émissions de métaux lourds.
-L’on y parvient en appliquant diverses stratégies de gestion des déchets, notamment
-les programmes de recyclage et la transformation des matières organiques en compost. Certains pays de la CEE/ONU autorisent aussi la mise en décharge des déchets
-urbains. Dans les décharges correctement gérées, les émissions de cadmium et de
-plomb sont éliminées et les émissions de mercure peuvent être inférieures à celles
-
-33
-
-0.814.326
-
-Protection de l’équilibre écologique
-
-qui résultent de l’incinération. Des recherches sur les émissions de mercure provenant des décharges sont en cours dans plusieurs pays de la CEE.
-Sources des émissions, mesures antiémissions, taux d’efficacité et coûts pour
-le secteur de l’incinération des déchets urbains, des déchets médicaux et
-des déchets dangereux
-Tableau 10
-Source des
-émissions
-
-Mesure(s) antiémissions
-
-Taux de
-dépoussiérage
-(en pourcentage)
-
-Coût total de l’opération
-(en dollars E.U.)
-
-Gaz de
-cheminée
-
-Epurateurs-laveurs très
-performants
-DPE (trois champs)
-DPE par voie humide
-(un champ)
-Filtres en tissu
-Injection de carbone + FT
-
-Pb, Cd: > 98;
-Hg: env. 50
-Pb, Cd: 80–90
-Pb, Cd: 95–99
-
-–
-
-Pb, Cd: 95–99
-Hg: > 85
-
-Filtrage sur lit de carbone
-
-Hg: > 99
-
-15–30/Mg de déchets
-coûts d’exploitation:
-env. 2–3/Mg de déchets
-coûts d’exploitation:
-env. 50/Mg de déchets
-
-34
-
-10–20/Mg de déchets
-–
-
-Pollution atmosphérique transfrontière à longue distance relatif
-aux métaux lourds. Prot.
-
-0.814.326
 
 Annexe IV
 
@@ -2022,6 +881,9 @@ techniques disponibles pour les sources fixes nouvelles et
 les sources fixés existantes
 Les délais d’application des valeurs limites et des meilleures techniques disponibles
 sont les suivants:
+
+18
+
 a)
 
 Pour les sources fixes nouvelles: deux ans après la date d’entrée en vigueur
@@ -2033,17 +895,19 @@ Pour les sources fixes existantes: huit ans après la date d’entrée en vigueu
 du présent Protocole. Au besoin, ce délai pourra être prolongé pour des
 sources fixes particulières existantes conformément au délai d’amortissement prévu à cet égard par la législation nationale.
 
-35
+Pollution atmosphérique transfrontière à longue distance relatif
+aux métaux lourds. Prot.
 
 0.814.326
-
-Protection de l’équilibre écologique
 
 Annexe V
 
 Valeurs limites aux fins de la lutte contre les émissions
 provenant de grandes sources fixes
-I. Introduction
+I.
+
+Introduction
+
 1. Deux types de valeur limite sont importants aux fins de la lutte contre les émissions de métaux lourds:
 –
 
@@ -2083,14 +947,13 @@ des particules émises est supérieur à 10 kg/h. En cas de surveillance des ém
 les concentrations de polluants atmosphériques dans les effluents canalisés doivent
 être mesurées de façon représentative. Si les matières particulaires sont surveillées
 de manière discontinue, les concentrations devraient être mesurées à intervalles
-réguliers, avec au moins trois relevés indépendants par vérification. Les méthodes de
-36
-
-Pollution atmosphérique transfrontière à longue distance relatif
-aux métaux lourds. Prot.
+19
 
 0.814.326
 
+Protection de l’équilibre écologique
+
+réguliers, avec au moins trois relevés indépendants par vérification. Les méthodes de
 prélèvement et d’analyse d’échantillons de tous les polluants, ainsi que les méthodes
 de mesure de référence servant à étalonner les systèmes de mesure automatisés,
 devront être conformes aux normes fixées par le Comité européen de normalisation
@@ -2104,7 +967,11 @@ essai de fonctionnement au cours duquel le dispositif antipollution était corre
 utilisé et entretenu. En cas de surveillance discontinue des émissions, les valeurs limites sont respectées si la moyenne des relevés par vérification ne dépasse pas la
 valeur limite. Chacune des valeurs limites exprimées par le total des émissions par
 unité de production ou le total des émissions annuelles est respectée si la valeur surveillée n’est pas dépassée, comme indiqué plus haut.
-II. Valeurs limites particulières pour certaines grandes sources fixes
+
+II.
+
+Valeurs limites particulières pour certaines grandes sources fixes
+
 Combustion de combustibles fossiles (annexe II, catégorie 1):
 6. Les valeurs limites correspondent à une concentration de 6 % de O2 dans les gaz
 de combustion pour les combustibles solides et de 3 % de O2 pour les combustibles
@@ -2130,11 +997,12 @@ Hauts fourneaux (annexe II, catégorie 3):
 Fours à arc (annexe II, catégorie 3):
 12. Valeur limite pour les émissions de particules: 20 mg/m3.
 
-37
+20
+
+Pollution atmosphérique transfrontière à longue distance relatif
+aux métaux lourds. Prot.
 
 0.814.326
-
-Protection de l’équilibre écologique
 
 Production de cuivre et de zinc, y compris dans les fours “Imperial Smelting“ (annexe II, catégories 5 et 6):
 13. Valeur limite pour les émissions de particules: 20 mg/m3.
@@ -2170,9 +1038,6 @@ b)
 25 mg/m3 pour l’incinération des déchets urbains;
 
 23. Valeur limite pour les émissions de mercure:
-
-38
-
 a)
 
 0,05 mg/m3 pour l’incinération des déchets dangereux;
@@ -2187,10 +1052,11 @@ Les valeurs limites pour les émissions de mercure provenant de l’incinératio
 de l’Organe exécutif deux ans au plus tard après la date d’entrée en vigueur
 du présent Protocole.
 
-Pollution atmosphérique transfrontière à longue distance relatif
-aux métaux lourds. Prot.
+21
 
 0.814.326
+
+Protection de l’équilibre écologique
 
 Annexe VI
 
@@ -2215,6 +1081,9 @@ auront fait part de leur intention d’opter pour un délai de 10 ans dans une d
 déposée en même temps que leur instrument de ratification, d’acceptation,
 d’approbation ou d’adhésion, doit parvenir à des concentrations qui ne dépassent
 pas:
+
+22
+
 a)
 
 0,05 % en poids de mercure dans les piles et accumulateurs alcalins au manganèse destinés à un usage prolongé dans des conditions extrêmes (p. ex.
@@ -2225,11 +1094,10 @@ b)
 0,025 % en poids de mercure dans toutes les autres piles et accumulateurs au
 manganèse.
 
-39
+Pollution atmosphérique transfrontière à longue distance relatif
+aux métaux lourds. Prot.
 
 0.814.326
-
-Protection de l’équilibre écologique
 
 Les limites ci-dessus peuvent être dépassées pour une application technologique
 nouvelle ou en cas d’utilisation d’une pile ou d’un accumulateur dans un produit
@@ -2237,12 +1105,11 @@ nouveau, si des mesures de garantie raisonnables sont prises pour faire en sorte
 la pile ou l’accumulateur mis au point ou le produit obtenu et doté d’une pile ou
 d’un accumulateur difficile à extraire soit éliminé de façon écologiquement rationnelle. Les piles boutons alcalines au manganèse et autres piles boutons sont également exemptées de cette obligation.
 
-40
-
-Pollution atmosphérique transfrontière à longue distance relatif
-aux métaux lourds. Prot.
+23
 
 0.814.326
+
+Protection de l’équilibre écologique
 
 Annexe VII
 
@@ -2295,13 +1162,12 @@ Chaque Partie est encouragée à examiner les informations disponibles et, si ce
 des mesures de gestion des produits telles que celles visées au par. 2 ci-dessus à
 l’égard d’un ou de plusieurs des produits énumérés ci-après:
 
-41
+24
+
+Pollution atmosphérique transfrontière à longue distance relatif
+aux métaux lourds. Prot.
 
 0.814.326
-
-42
-
-Protection de l’équilibre écologique
 
 a)
 
@@ -2353,12 +1219,13 @@ l’annexe VI (les mesures prises comprennent la diminution de la teneur en
 mercure grâce à des programmes tant volontaires que réglementaires, la perception de taxes et redevances environnementales et des programmes
 volontaires de recyclage).
 
-Pollution atmosphérique transfrontière à longue distance relatif
-aux métaux lourds. Prot.
+25
 
 0.814.326
 
-Champ d’application le 12 février 20136
+Protection de l’équilibre écologique
+
+Champ d’application le 12 février 20137
 Etats parties
 
 Adhésion (A)
@@ -2423,12 +1290,6 @@ Union européenne (UE)
 19 janvier
 14 novembre
 3 mai
-
-*
-
-a
-
-6
 
 Entrée en vigueur
 
@@ -2522,21 +1383,17 @@ Entrée en vigueur
 2003
 2003
 
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
-http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
-Pour le Royaume en Europe.
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org
+ou obtenus à la Direction du droit international public (DDIP), Section des traités
+internationaux, 3003 Berne.
+a Pour le Royaume en Europe.
 
-RO 2004 1233, 2005 4791, 2010 3501 et 2013 717.
+7
+
+26
+
+RO 2004 1233, 2005 4791, 2010 3501, 2013 717.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
-
-43
-
-0.814.326
-
-44
-
-Protection de l’équilibre écologique
