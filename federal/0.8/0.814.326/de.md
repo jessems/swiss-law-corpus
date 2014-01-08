@@ -4,8 +4,8 @@ sr: "0.814.326"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/141"
 title: "Protokoll vom 24. Juni 1998 zu dem Übereinkommen von 1979 über weiträumige grenzüberschreitende Luftverunreinigung betreffend Schwermetalle"
 lang: "de"
-version: "2013-02-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/141/20130212/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-141-20130212-de-pdf-a.pdf"
+version: "2014-01-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/141/20140109/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-141-20140109-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 19. September 20002
 Schweizerische Ratifikationsurkunde hinterlegt am 14. November 2000
 In Kraft getreten für die Schweiz am 29. Dezember 2003
 
-(Stand am 12. Februar 2013)
+(Stand am 9. Januar 2014)
 
 Die Vertragsparteien,
 entschlossen, das Übereinkommen über weiträumige grenzüberschreitende Luftverunreinigung3 durchzuführen;
@@ -78,6 +78,7 @@ gebrachten Auswirkungen, vorhandene Alternativen und Minderungsverfahren und
 ihre Rolle bei der Reduzierung der Emissionen von Schwermetallen;
 im Bewusstsein der Massnahmen zur Begrenzung von Schwermetallen auf nationaler Ebene und in internationalen Foren;
 sind wie folgt übereingekommen:
+
 Art. 1
 
 Begriffsbestimmungen
@@ -365,8 +366,8 @@ Berichterstattung
 1. In Übereinstimmung mit ihren Rechtsvorschriften über die Vertraulichkeit gewerblicher Informationen
 a)
 
-übermittelt jede Vertragspartei dem Exekutivorgan über den Exekutivsekretär der Kommission in regelmässigen Abständen, die von den im Exekutivorgan zusammentretenden Vertragsparteien festgelegt werden, Informationen
-über Massnahmen, die sie zur Durchführung dieses Protokolls getroffen hat;
+übermittelt jede Vertragspartei dem Exekutivorgan über den Exekutivsekretär der Kommission in regelmässigen Abständen, die von den im Exekutivorgan zusammentretenden Vertragsparteien festgelegt werden, Informationen über Massnahmen, die sie zur Durchführung dieses Protokolls getroffen
+hat;
 
 b)
 
@@ -396,14 +397,17 @@ Art. 9
 Einhaltung des Protokolls
 
 Die Einhaltung der Verpflichtungen der Vertragsparteien im Rahmen dieses Protokolls wird regelmässig überprüft. Der durch den Beschluss 1997/2 des Exekutivorgans auf seiner fünfzehnten Tagung eingesetzte Durchführungsausschuss führt diese
-Überprüfungen durch und erstattet den im Exekutivorgan zusammentretenden Vertragsparteien gemäss dem Anhang zu diesem Beschluss, einschliesslich seiner
-Änderungen, Bericht.
+Überprüfungen durch und erstattet den im Exekutivorgan zusammentretenden Ver-
+
 7
 
 0.814.326
-Art. 10
 
 Schutz des ökologischen Gleichgewichts
+
+tragsparteien gemäss dem Anhang zu diesem Beschluss, einschliesslich seiner
+Änderungen, Bericht.
+Art. 10
 
 Überprüfung durch die Vertragsparteien auf Tagungen
 des Exekutivorgans
@@ -447,15 +451,15 @@ Beilegung von Streitigkeiten
 Auslegung oder Anwendung dieses Protokolls bemühen sich die betroffenen Vertragsparteien um eine Beilegung der Streitigkeit durch Verhandlungen oder andere
 friedliche Mittel ihrer Wahl. Die Streitparteien unterrichten das Exekutivorgan über
 ihre Streitigkeit.
-2. Bei der Ratifikation, der Annahme oder der Genehmigung dieses Protokolls oder
-beim Beitritt zu diesem Protokoll oder jederzeit danach kann eine Vertragspartei, die
-keine Organisation der regionalen Wirtschaftsintegration ist, in einer dem Verwahrer
 8
 
 Weiträumige grenzüberschreitende Luftverunreinigung. Schwermetalle
 
 0.814.326
 
+2. Bei der Ratifikation, der Annahme oder der Genehmigung dieses Protokolls oder
+beim Beitritt zu diesem Protokoll oder jederzeit danach kann eine Vertragspartei, die
+keine Organisation der regionalen Wirtschaftsintegration ist, in einer dem Verwahrer
 vorgelegten schriftlichen Urkunde erklären, dass sie in Bezug auf jede Streitigkeit
 über die Auslegung oder Anwendung des Protokolls eines oder beide der folgenden
 Mittel der Streitbeilegung gegenüber jeder Vertragspartei, welche dieselbe Verpflichtung übernimmt, von Rechts wegen und ohne besondere Übereinkunft als
@@ -502,15 +506,14 @@ Art. 13
 
 1. Jede Vertragspartei kann Änderungen dieses Protokolls vorschlagen.
 2. Vorgeschlagene Änderungen werden schriftlich beim Exekutivsekretär der
-Kommission eingereicht, der sie allen Vertragsparteien übermittelt. Die im Exekutivorgan zusammenkommenden Vertragsparteien erörtern die vorgeschlagenen
-Änderungen auf ihrer folgenden Tagung, vorausgesetzt, die Vorschläge wurden vom
-
-9
+Kommission eingereicht, der sie allen Vertragsparteien übermittelt. Die im Exeku9
 
 0.814.326
 
 Schutz des ökologischen Gleichgewichts
 
+tivorgan zusammenkommenden Vertragsparteien erörtern die vorgeschlagenen
+Änderungen auf ihrer folgenden Tagung, vorausgesetzt, die Vorschläge wurden vom
 Exekutivsekretär mindestens neunzig Tage vorher an die Vertragsparteien weitergeleitet.
 3. Änderungen des Protokolls und der Anhänge I, II bis IV, V und VI bedürfen der
 einvernehmlichen Annahme durch die auf einer Tagung des Exekutivorgans anwesenden Vertragsparteien und treten für die Vertragsparteien, die sie angenommen
@@ -553,13 +556,13 @@ Unterzeichnung
 danach bis zum 21. Dezember 1998 am Sitz der Vereinten Nationen in New York
 für die Mitgliedstaaten der Kommission, für Staaten, die in der Kommission nach
 Absatz 8 der Entschliessung 36 (IV) des Wirtschafts- und Sozialrats vom 28. März
-1947 beratenden Status haben, sowie für Organisationen der regionalen Wirtschaftsintegration, die von souveränen Staaten, die Mitglieder der Kommission sind, gebil10
+10
 
 Weiträumige grenzüberschreitende Luftverunreinigung. Schwermetalle
 
 0.814.326
 
-det werden und für die Aushandlung, den Abschluss und die Anwendung internationaler Übereinkünfte in Angelegenheiten zuständig sind, die in den Geltungsbereich
+1947 beratenden Status haben, sowie für Organisationen der regionalen Wirtschaftsintegration, die von souveränen Staaten, die Mitglieder der Kommission sind, gebildet werden und für die Aushandlung, den Abschluss und die Anwendung internationaler Übereinkünfte in Angelegenheiten zuständig sind, die in den Geltungsbereich
 dieses Protokolls fallen, zur Unterzeichnung auf, vorausgesetzt, dass die betreffenden Staaten und Organisationen Vertragsparteien des Übereinkommens sind.
 2. Solche Organisationen der regionalen Wirtschaftsintegration üben in Angelegenheiten, die in ihren Zuständigkeitsbereich fallen, in ihrem eigenen Namen die Rechte
 aus und nehmen die Pflichten wahr, die dieses Protokoll ihren Mitgliedstaaten
@@ -746,1121 +749,85 @@ Anlagen zur Verbrennung von Siedlungsabfällen mit einer Kapazität über
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang III
+Anhang III7
 
 Beste verfügbare Techniken zur Begrenzung der Emissionen
-von Schwermetallen und ihren Verbindungen aus den
-in Anhang II aufgeführten Kategorien von Quellen
-I. Einleitung
-1. Mit diesem Anhang sollen den Vertragsparteien Leitlinien zur Ermittlung bester
-verfügbarer Techniken für ortsfeste Quellen gegeben werden, die es ihnen ermöglichen, die Verpflichtungen des Protokolls zu erfüllen.
-2. Der Begriff «Beste verfügbare Techniken» (Best available techniques – BAT)
-steht für die effektivste und am weitesten fortgeschrittene Stufe der Entwicklung von
-Tätigkeiten und entsprechenden Verfahren und verweist darauf, dass bestimmte
-Techniken praktisch dazu geeignet sind, die Grundlage für Emissionsgrenzwerte zu
-liefern, die so beschaffen sind, dass Emissionen und ihre Auswirkungen auf die
-Umwelt als Ganzes verhindert und, wo dies nicht praktikabel ist, generell reduziert
-werden:
-–
-
-Der Begriff «Techniken» betrifft sowohl die eingesetzte Technologie als
+von Schwermetallen und ihren Verbindungen
+aus den in Anhang II aufgeführten Kategorien von Quellen
+1. Mit diesem Anhang soll den Vertragsparteien eine Anleitung zur Ermittlung der
+besten verfügbaren Techniken für ortsfeste Quellen gegeben werden, die es ihnen
+ermöglicht, die Verpflichtungen des Protokolls zu erfüllen. Weitere Beschreibungen
+und Anleitungen zu solchen besten verfügbaren Techniken sind im Leitfaden enthalten, der von den Vertragsparteien an einer Tagung des Exekutivorgans angenommen
+wurde; sie können bei Bedarf durch eine einvernehmliche Annahme der Vertragsparteien an einer Tagung des Exekutivorgans aktualisiert werden.
+2. Der Begriff «beste verfügbare Techniken» (BVT) steht für die effektivste und am
+weitesten fortgeschrittene Stufe der Entwicklung von Tätigkeiten und entsprechenden Verfahren und verweist darauf, dass bestimmte Techniken praktisch dazu geeignet sind, die Grundlage für Emissionsgrenzwerte (und anderer Genehmigungsauflagen) zu liefern, die so beschaffen sind, dass Emissionen und ihre Auswirkungen auf
+die Umwelt als Ganzes verhindert und, wo dies nicht praktikabel ist, reduziert werden:
+(a) Der Begriff «Techniken» betrifft sowohl die eingesetzte Technologie als
 auch die Art und Weise, in der die Anlage geplant, gebaut, in Stand gehalten, betrieben und ausser Betrieb gesetzt wird;
-
-–
-
-«verfügbare» Techniken bedeutet, dass sie in einem Massstab entwickelt
+(b) «verfügbare» Techniken bedeutet, dass sie in einem Massstab entwickelt
 wurden, der ihre Realisierung in dem relevanten Sektor der Industrie unter
 wirtschaftlich und technisch tragfähigen Bedingungen bei Berücksichtigung
 der Kosten und Vorteile erlaubt, unabhängig davon, ob die Techniken innerhalb des Territoriums der fraglichen Vertragspartei angewendet werden oder
 von dort stammen, solange sie für den Betreiber auf vernünftigem Wege zugänglich sind;
-
-–
-
-«beste» heisst am effektivsten im Hinblick auf die Erreichung eines hohen
+(c) «beste» heisst am effektivsten im Hinblick auf die Erreichung eines hohen
 allgemeinen Schutzniveaus der Umwelt als Ganzes.
-
-Bei der Ermittlung der besten verfügbaren Techniken sollte generell bzw. in spezifischen Fällen den nachstehenden Faktoren besondere Beachtung geschenkt werden
-unter Berücksichtigung der voraussichtlichen Kosten und des Nutzens einer Massnahme sowie das Vorsorge- und Vermeidungsprinzip:
+3. Die Kriterien für die Festlegung der BVT sind wie folgt:
+(a) Einsatz abfallarmer Technologien;
+(b) Verwendung mindergefährlicher Stoffe;
+(c) Förderung der Rückgewinnung und Verwertung von Stoffen, die im Prozess
+gebildet und verwendet worden sind, sowie von Abfällen, wo dies zweckmässig ist;
+(d) vergleichbare Betriebsprozesse, -einrichtungen oder -methoden, die im
+industriellen Massstab erfolgreich erprobt worden sind;
+7
 
 16
 
-–
-
-Einsatz abfallarmer Technologien;
-
-–
-
-Verwendung mindergefährlicher Stoffe;
-
-–
-
-Förderung der Rückgewinnung und Verwertung von Stoffen, die im Prozess
-gebildet und verwendet worden sind, sowie von Abfällen;
-
-–
-
-Vergleichbare Betriebsprozesse, -einrichtungen oder -methoden, die im industriellen Massstab erfolgreich erprobt worden sind;
-
-–
-
-Technologische Fortschritte und Veränderungen bei den wissenschaftlichen
-Kenntnissen und Erkenntnissen;
+Fassung gemäss Beschluss 2012/6 vom 13. Dez. 2012, in Kraft getreten am 9. Jan. 2014
+(AS 2014 4711).
 
 Weiträumige grenzüberschreitende Luftverunreinigung. Schwermetalle
 
-–
-
-Art, Auswirkungen und Umfang der betreffenden Emissionen;
-
-–
-
-Inbetriebnahmetermine für neue oder bestehende Anlagen;
-
 0.814.326
 
-–
-
-Zur Einführung der besten verfügbaren Technik benötigte Zeit;
-
-–
+(e) technologische Fortschritte und Veränderungen bei den wissenschaftlichen
+Kenntnissen und Erkenntnissen;
+(f) Art, Auswirkungen und Umfang der betreffenden Emissionen;
+(g) Inbetriebnahmetermine für neue oder bestehende Anlagen;
+(h) zur Einführung der besten verfügbaren Technik benötigte Zeitspanne;
+(i)
 
 Verbrauch und Beschaffenheit der in dem Prozess verwendeten Rohstoffe
 (einschliesslich Wasser) und ihre Energieeffizienz;
 
-–
+(j)
 
 Notwendigkeit der Verhinderung bzw. Minimierung der Gesamtauswirkungen der Emissionen auf die Umwelt und der Risiken für sie;
 
-–
+(k) Notwendigkeit der Verhütung von Unfällen und der Minimierung ihrer Folgen für die Umwelt;
+(l)
 
-Notwendigkeit der Verhütung von Unfällen und der Minimierung ihrer Folgen für die Umwelt.
+von nationalen und internationalen Organisationen veröffentlichte Informationen.
 
-Das Konzept der besten verfügbaren Techniken zielt nicht darauf ab, eine bestimmte
-Technik oder Technologie vorzuschreiben; es müssen auch die technischen Merkmale der betreffenden Anlage, ihr geografischer Standort und die örtlichen Umweltbedingungen berücksichtigt werden.
-3. Die Informationen zur Leistungsfähigkeit und zu den Kosten der Emissionsbegrenzung stützen sich auf amtliche Unterlagen des Exekutivorgans und seiner
-Nebenorgane, insbesondere auf Dokumente, die bei der Task Force für Schwermetallemissionen und der für Schwermetalle zuständigen Ad-hoc-Arbeitsgruppe
-eingingen und von ihnen geprüft wurden. Darüber hinaus wurden andere internationale Informationen über beste verfügbare Techniken zur Emissionsbegrenzung
-berücksichtigt (z.B. die technischen Hinweise der Europäischen Gemeinschaft zu
-BAT, die PARCOM-Empfehlungen zu BAT und die direkt von Experten zur Verfügung gestellten Informationen).
-4. Die Erfahrungen mit neuen Produkten und neuen Anlagen, die mit emissionsarmen Techniken arbeiten, sowie aus der Nachrüstung vorhandener Anlagen wachsen
-ständig. Dies kann eine Änderung und Aktualisierung dieses Anhangs erforderlich
-machen.
-5. In diesem Anhang ist eine Reihe von Massnahmen mit verschiedenen Kostenund Effizienzmerkmalen aufgeführt. Welche Massnahmen für einen bestimmten Fall
-ausgewählt werden, ist von einer Reihe von Faktoren abhängig und kann von diesen
-Faktoren eingeschränkt werden, zu denen wirtschaftliche Gegebenheiten, die technologische Infrastruktur, vorhandene Einrichtungen zur Emissionsbegrenzung, die
-Sicherheit, der Energieverbrauch und die Frage zählen, ob es sich um eine neue oder
-bestehende Quelle handelt.
-6. In diesem Anhang werden die Emissionen von Cadmium, Blei und Quecksilber
-sowie ihrer Verbindungen in fester (partikelgebundener) und/oder gasförmiger
-Gestalt berücksichtigt. Auf die Speziation dieser Verbindungen wird hier im Allgemeinen nicht eingegangen. Dennoch wurde die Effizienz von Einrichtungen zur
-Emissionsbegrenzung im Hinblick auf die physikalischen Eigenschaften des
-Schwermetalls insbesondere im Falle von Quecksilber berücksichtigt.
-7. Die in mg/m3 ausgedrückten Emissionswerte beziehen sich auf Standardbedingungen (Volumen bei 273,15 K, 101,3 kPa, Trockengas) ohne Korrektur für den
-Sauerstoffgehalt – sofern nicht anders angegeben – und werden gemäss Entwurf des
-Europäischen Komitees für Normung (Comité européen de normalisation, CEN) und
+Das Konzept der BVT zielt nicht darauf ab, eine bestimmte Technik oder Technologie vorzuschreiben; es müssen auch die technischen Merkmale der betreffenden
+Anlage, ihr geografischer Standort und die örtlichen Umweltbedingungen berücksichtigt werden.
+4. Die Erfahrungen mit neuen Produkten und neuen Anlagen, die mit emissionsarmen Techniken arbeiten, sowie mit der Nachrüstung vorhandener Anlagen wachsen
+ständig; dies kann eine Aktualisierung des in Absatz 1 genannten Leitfadens erforderlich machen.
+
 17
 
 0.814.326
 
 Schutz des ökologischen Gleichgewichts
 
-in einigen Fällen nach einzelstaatlichen Probenahme- und Überwachungsverfahren
-berechnet.
-II. Allgemeine Möglichkeiten für die Verringerung der Emissionen
-von Schwermetallen und ihrer Verbindungen
-8. Es gibt verschiedene Möglichkeiten für die Begrenzung oder Vermeidung von
-Schwermetallemissionen. Die Massnahmen zur Verringerung von Emissionen
-konzentrieren sich auf nachgeschaltete Technologien und Prozessmodifikationen
-(einschliesslich Wartung und Betriebskontrolle). Folgende Massnahmen, die je nach
-den technischen und/oder wirtschaftlichen Bedingungen durchgeführt werden können, stehen zur Verfügung:
-a)
-
-Anwendung emissionsarmer Prozesstechnologien, insbesondere in Neuanlagen;
-
-b)
-
-Abgasreinigung (sekundäre Minderungsmassnahmen) mit Filtern, Wäschern,
-Absorbern usw.;
-
-c)
-
-Wechsel oder Aufbereitung von Rohstoffen, Brennstoffen und/oder anderen
-Einsatzmaterialien (z. B. Verwendung von Rohstoffen mit niedrigem
-Schwermetallgehalt);
-
-d)
-
-beste Betriebsführungspraktiken wie gute Haushaltsführung, Programme zur
-vorbeugenden Instandhaltung oder Primärmassnahmen wie die Kapselung
-von stauberzeugenden Anlagen;
-
-e)
-
-geeignete Umweltmanagementtechniken zur Verwendung und Entsorgung
-bestimmter Produkte, die Cd, Pb und/oder Hg enthalten.
-
-9. Es ist notwendig, Minderungsverfahren zu überwachen, damit geeignete Begrenzungsmassnahmen und -praktiken ordnungsgemäss durchgeführt werden und eine
-wirksame Emissionsminderung erreicht wird. Die Überwachung der Minderungsverfahren umfasst:
-a)
-
-die Erarbeitung eines Verzeichnisses der oben genannten Minderungsmassnahmen, die bereits verwirklicht wurden;
-
-b)
-
-den Vergleich der tatsächlichen Verringerung der Cd-, Pb- und Hg-Emissionen mit den Zielen des Protokolls;
-
-c)
-
-die Bestimmung der Cd-, Pb- und Hg-Emissionsmengen aus relevanten
-Quellen mit geeigneten Techniken;
-
-d)
-
-die regelmässige Überprüfung durch Aufsichtsbehörden, um einen weiterhin
-effizienten Betrieb zu gewährleisten.
-
-10. Massnahmen zur Emissionsminderung sollten kosteneffizient sein, wobei bei
-den Überlegungen zur Kostenwirksamkeit von den jährlichen Gesamtkosten pro
-eingesparter Schadstoffeinheit (einschliesslich Kapital- und Betriebskosten) ausgegangen werden sollte. Die Kosten für die Emissionsminderung sollten auch im
-Verhältnis zum Gesamtprozess gesehen werden.
-
-18
-
-Weiträumige grenzüberschreitende Luftverunreinigung. Schwermetalle
-
-0.814.326
-
-III. Techniken zur Emissionsbegrenzung
-11. Die wichtigsten Kategorien verfügbarer Techniken für die Minderung von Cd-,
-Pb- und Hg-Emissionen sind Primärmassnahmen wie die Roh- und/oder Brennstoffsubstitution und emissionsarme Prozesstechnologien sowie Sekundärmassnahmen
-wie die Begrenzung diffuser Emissionen und die Abgasreinigung. Sektorspezifische
-Techniken sind in Kapitel IV aufgeführt.
-12. Die Angaben zur Effizienz gründen sich auf Betriebserfahrungen und gelten als
-aussagekräftig hinsichtlich der Leistungsfähigkeit bestehender Anlagen. Die Gesamteffizienz zur Minderung der Emissionen aus Punktquellen und diffusen Quellen
-ist in starkem Masse von der Effizienz der Gasreinigungs- und Staubabscheidungssysteme (z. B. Absaughauben) abhängig. Es sind Auffang-/Abscheidegrade von über
-99 % nachgewiesen worden. In bestimmten Fällen hat es sich gezeigt, dass die
-Gesamtemissionen durch Massnahmen zur Emissionsbegrenzung um 90 % und
-mehr verringert werden können.
-13. Bei partikelgebundenen Emissionen von Cd, Pb und Hg können die Metalle
-mittels Entstaubungsanlagen aufgefangen werden. Typische Staubkonzentrationen
-nach der Abgasreinigung mit ausgewählten Verfahren sind in Tabelle 1 aufgeführt.
-Die meisten dieser Massnahmen werden im Allgemeinen sektorübergreifend angewendet. In Tabelle 2 ist die voraussichtliche Mindestleistung ausgewählter Verfahren zur Abscheidung von gasförmigem Quecksilber angegeben. Die Anwendung
-dieser Massnahmen ist an bestimmte Prozesse gebunden und besonders dann von
-Bedeutung, wenn die Quecksilberkonzentrationen im Abgas hoch sind.
-Leistung von Entstaubungsanlagen, ausgedrückt als Stundenmittel der
-Staubkonzentration im Reingas
-Tabelle 1
-Staubkonzentrationen nach der Reinigung (mg/m3)
-
-Gewebefilter
-Gewebefilter, Membrantyp
-elektrostatische Trockenabscheider
-elektrostatische Nassabscheider
-Hochleistungswäscher
-
-< 10
-<1
-< 50
-< 50
-< 50
-
-Anmerkung:
-Bei mittlerem und niederem Druck arbeitende Wäscher und Zyklone weisen im Allgemeinen
-eine niedrigere Staubabscheideleistung auf.
-
-19
-
-0.814.326
-
-Schutz des ökologischen Gleichgewichts
-
-Voraussichtliche Mindestleistung von Quecksilberabscheidern, ausgedrückt als
-Stundenmittel der Quecksilberkonzentration im Reingas
-Tabelle 2
-Quecksilbergehalt nach der Reinigung (mg/m3)
-
-Selenfilter
-Selenwäscher
-Aktivkohlefilter
-Aktivkohleeindüsung + Staubabscheider
-Odda-Norzink-Chloridprozess
-Bleisulfidprozess
-Bolkem-(Thiosulfat)-Prozess
-
-< 0,01
-< 0,2
-< 0,01
-< 0,05
-< 0,1
-< 0,05
-< 0,1
-
-14. Es ist dafür Sorge zu tragen, dass diese Techniken zur Emissionsbegrenzung
-keine anderen Umweltprobleme hervorrufen. Ein Verfahren sollte nicht allein auf
-Grund seiner geringen Emissionen in die Luft ausgewählt werden, wenn dessen
-Einsatz die Umweltauswirkungen im Hinblick auf die Schwermetallemissionen –
-beispielsweise auf Grund einer stärkeren Abwasserbelastung – insgesamt verschlechtert. Zu berücksichtigen ist ferner der Verbleib des aus der verbesserten
-Abgasreinigung stammenden abgeschiedenen Staubs. Hat der Umgang mit solchen
-Abfällen negative Auswirkungen auf die Umwelt zur Folge, dann verringert sich
-dadurch der Nutzen der geringeren Staub- und Abgasemissionen in die Luft.
-15. Massnahmen zur Emissionsminderung können vorrangig auf Prozesstechniken
-wie auch auf die Abgasreinigung gerichtet sein. Beide Varianten bestehen nicht
-unabhängig voneinander; die Wahl eines speziellen Prozesses könnte die Anwendung einiger Abgasreinigungsmethoden ausschliessen.
-16. Die Auswahl einer Technik zur Emissionsminderung erfolgt unter Beachtung
-von Parametern wie der Schadstoffkonzentration und/oder der -speziation im Rohgas, dem Gasvolumenstrom, der Gastemperatur usw. Daher können sich die Anwendungsgebiete überschneiden; in einem solchen Fall ist die am besten geeignete
-Technik nach fallspezifischen Gegebenheiten auszuwählen.
-17. Nachstehend werden geeignete Massnahmen zur Verringerung von Abgasemissionen in verschiedenen Sektoren beschrieben. Dabei sind diffuse Emissionen zu
-berücksichtigen. Die Staubemissionsbegrenzung im Zusammenhang mit dem Umschlag, dem innerbetrieblichen Transport und der Lagerung von Rohstoffen oder
-Nebenprodukten ist für die weiträumige Verbreitung zwar nicht von Belang, kann
-aber für die örtliche Umwelt eine Rolle spielen. Die Emissionen lassen sich verringern, indem diese Tätigkeiten in vollkommen eingehauste Gebäude verlagert werden, die mit Lüftungs- und Entstaubungseinrichtungen, Sprühanlagen oder anderen
-geeigneten Mitteln zur Emissionsbegrenzung ausgestattet sein können. Bei Lagerung
-auf nicht überdachten Flächen sollte die Oberfläche des Materials auf andere Weise
-geschützt werden, damit sie nicht vom Wind mitgerissen werden. Haldenflächen und
-Strassen sollten sauber gehalten werden.
-
-20
-
-Weiträumige grenzüberschreitende Luftverunreinigung. Schwermetalle
-
-0.814.326
-
-18. Die in den Tabellen aufgeführten Zahlen zu Investitionen und Kosten wurden
-von verschiedenen Quellen zusammengestellt und sind äusserst fallspezifisch. Sie
-sind in USD von 1990 (1 USD 1990 = 0,8 ECU 1990) angegeben und werden
-von Faktoren beeinflusst wie Anlagenkapazität, Abscheideeffizienz und Rohgaskonzentration, Technologieart und der Frage, ob eine Neuanlage oder eine Nachrüstung
-gewählt wird.
-IV. Sektoren
-19. Dieses Kapitel enthält für jeden relevanten Sektor eine Tabelle mit den wichtigsten Emissionsquellen, den Emissionsbegrenzungsmassnahmen auf der Grundlage
-der besten verfügbaren Techniken, dem spezifischen Abscheidegrad der Massnahmen und gegebenenfalls die damit verbundenen Kosten. Sofern nicht anders angegeben bezieht sich der Abscheidegrad in den Tabellen auf Abgasemissionen aus
-Kaminen.
-Verbrennung fossiler Brennstoffe in Kesseln von Versorgungs- und
-Industrieunternehmen (Anlage II, Kategorie 1)
-20. Die Verbrennung von Kohle in Kesseln von Versorgungs- und Industrieunternehmen stellt eine bedeutende Quelle anthropogener Quecksilberemissionen dar. In
-Kohle ist der Schwermetallgehalt normalerweise um einige Grössenordnungen
-höher als in Erdöl oder -gas.
-21. Durch Massnahmen für einen verbesserten Wirkungsgrad der Energieumwandlung und zur Energieeinsparung wird der Brennstoffbedarf gesenkt, wodurch
-zugleich die Schwermetallemissionen zurückgehen. Ebenso führt die die Verbrennung von Erdgas oder alternativen Brennstoffen mit einem geringen Schwermetallgehalt an Stelle von Kohle zu einer bedeutenden Verringerung der Emissionen von
-Schwermetallen wie Quecksilber. Die Kombiprozesstechnologie mit integrierter
-Kohlevergasung (integrated gasification combined-cycle IGCC) ist eine neue Anlagentechnologie im Kraftwerkssektor, die sich durch ein geringes Emissionspotenzial
-auszeichnet.
-22. Mit Ausnahme von Quecksilber werden Schwermetalle in fester Form gebunden
-mit Flugaschepartikeln emittiert. Unterschiedliche Technologien zur Kohleverbrennung sind mit unterschiedlich starker Flugaschebildung verbunden: Kessel mit
-Rostfeuerung 20–40 %, Wirbelschichtfeuerung 15 %, Kesselfeuerung mit trockenem
-Schlackeabzug (Kohlenstaubfeuerung) 70–100 % Gesamtascheanfall. Es wurde
-festgestellt, dass der Schwermetallgehalt im Flugascheanteil mit geringer Partikelgrösse höher ist.
-23. Durch Aufbereitung, z. B. «Wäsche» oder «biologische Behandlung», von
-Kohle verringert sich der Schwermetallgehalt, der auf die anorganischen Bestandteile der Kohle zurückzuführen ist. Der Umfang, in dem die Schwermetalle bei
-dieser Technologie entfernt werden, variiert jedoch sehr stark.
-24. Mit elektrostatischen Abscheidern (ESA) oder Gewebefiltern (GF) kann ein
-Staubabscheidegrad von insgesamt mehr als 99,5 % erzielt werden, in vielen Fällen
-mit Staubkonzentrationen im Reingas von etwa 20 mg/m3. Mit Ausnahme von
-Quecksilber lassen sich Schwermetallemissionen um mindestens 90–99 % verrin21
-
-0.814.326
-
-Schutz des ökologischen Gleichgewichts
-
-gern, wobei der niedrigere Wert für die leichter flüchtigen Elemente zutrifft. Eine
-niedrige Filtertemperatur trägt dazu bei, den Gehalt des Abgases an gasförmigem
-Quecksilber zu reduzieren.
-25. Durch den Einsatz von Techniken zur Verringerung der Emissionen von Stickstoffoxiden, Schwefeldioxid und Partikeln aus dem Abgas können auch Schwermetalle beseitigt werden. Mittels geeigneter Abwasserbehandlung sollten eventuelle
-«medienübergreifende» Auswirkungen vermieden werden.
-26. Wie aus Tabelle 3 ersichtlich ist, variiert der Grad der Quecksilberabscheidung
-bei Anwendung der oben genannten Techniken je nach Anlage sehr stark. Es wird
-weiter an der Entwicklung von Verfahren für die Quecksilberabscheidung geforscht,
-aber solange derartige Verfahren im industriellen Massstab nicht zur Verfügung
-stehen, ist die Nennung einer besten verfügbaren Technik für den spezifischen
-Zweck der Quecksilberabscheidung nicht möglich.
-Emissionsbegrenzungsmassnahmen, Abscheidegrad und Kosten der
-Emissionsminderung bei der Verbrennung fossiler Brennstoffe
-Tabelle 3
-Emissionsquelle
-
-Emissionsbegrenzungsmassnahme(n)
-
-Abscheidegrad (%) Minderungskosten
-
-Verbrennung
-von Heizöl
-
-Umstellung von Heizöl auf
-Gas
-
-Cd, Pb: 100;
-Hg: 70–80
-
-Verbrennung
-von Kohle
-
-Umstellung von Kohle auf
-Brennstoffe mit geringeren
-Schwermetallemissionen
-ESA (kaltseitig)
-
-Staub: 70–100 äussert fallspezifisch
-
-äusserst fallspezifisch
-
-Cd, Pb: > 90; Spezifische InvestiHg: 10–40
-tionen
-5–10 USD/m3 Abgas je
-Stunde
-(> 200,000 m3/h)
-Abgas-Nassentschwefelunga Cd, Pb: > 90; –
-Hg: 10–90b
-Gewebefilter (GF)
-Cd: > 95;
-Spezifische InvestiPb: > 99;
-tionen
-Hg: 10–60
-8–15 USD/m3 Abgas je
-Stunde
-(> 200,000 m3/h)
-a
-
-b
-
-22
-
-Der Grad der Hg-Abscheidung wächst mit dem Anteil an ionischem Quecksilber.
-Anlagen zur selektiven katalytischen Reduktion (SCR – Selective Catalytic Reduction)
-bei rohgasseitigem Betrieb erleichtern die Hg(II)-Bildung.
-Diese Anlagen dienen in erster Linie der SO2-Reduktion. Die Verringerung des
-Schwermetallgehalts ist ein Nebeneffekt. (Spezifische Investitionen 60–250 USD/kWel.)
-
-0.814.326
-
-Weiträumige grenzüberschreitende Luftverunreinigung. Schwermetalle
-
-Primärbereich der Eisen- und Stahlindustrie (Anhang II, Kategorie 2)
-27. In diesem Abschnitt werden die Emissionen von Sinteranlagen, Pelletanlagen,
-Hochöfen und Stahlwerken mit Sauerstoffblaskonverter behandelt. Emissionen von
-Cd, Pb und Hg treten in Verbindung mit Partikeln auf. Der Schwermetallgehalt im
-emittierten Staub ist von der Zusammensetzung der Rohstoffe und den bei der
-Stahlerzeugung zugesetzten Legierungsmetallen abhängig. Die wichtigsten Massnahmen zur Emissionsminderung sind in Tabelle 4 aufgeführt. Es sollten möglichst
-Gewebefilter verwendet werden; ist dies auf Grund der Bedingungen nicht machbar,
-können elektrostatische Abscheider und/oder Hochleistungswäscher eingesetzt
-werden.
-Emissionsquellen, Emissionsbegrenzungsmassnahmen,
-Abscheidegrad und Kosten der Staubabscheidung im
-Primärbereich der Eisen- und Stahlindustrie
-Tabelle 4
-Emissionsquelle
-
-Emissionsbegrenzungsmassnahme(n)
-
-Sinteranlagen
-
-Emissionsoptimiertes Sintern ca. 50
-Wäscher und ESA
-> 90
-Gewebefilter
-> 99
-
-–
-–
-–
-
-Pelletanlagen
-
-ESA + Kalkreaktor
-+ Gewebefilter
-Wäscher
-
-> 99
-
-–
-
-> 95
-
-–
-
-GF / ESA
-
-> 99
-
-ESA: 0,24 –1/Mg
-Roheisen
-
-> 99
-> 99
-
-–
-–
-
-Primärentstaubung:
-Nassabscheider/ESA/GF
-
-> 99
-
-Sekundärentstaubung:
-elektrostatischer Trockenabscheider/GF
-
-> 97
-
-elektrostatischer
-Trockenabscheider: 2,25/Mg
-Stahl
-GF: 0,26/Mg
-Stahl
-
-Hochöfen
-
-Gichtgasreinigung Nasswäscher
-elektrostatische Nassabscheider
-Sauerstoffblaskonverter
-
-Diffuse
-Emissionen
-
-Staubabscheidegrad (%)
-
-Förderbänder in geschlossener 80–99
-Ausführung, gekapselte
-Bauweise, Befeuchten von
-gelagertem Einsatzmaterial,
-Strassenreinigung
-
-Minderungskosten
-(Gesamtkosten USD)
-
-–
-
-23
-
-0.814.326
-
-Schutz des ökologischen Gleichgewichts
-
-28. Bei der Anwendung bester verfügbarer Technologien im Primärbereich der
-Eisen- und Stahlindustrie können die prozessbezogenen spezifischen Gesamtstaubemissionen auf die folgenden Werte reduziert werden:
-Sinteranlagen
-Pelletanlagen
-Hochofen
-Sauerstoffblaskonverter
-
-40–120 g/Mg
-40 g/Mg
-35–50 g/Mg
-35–70 g/Mg
-
-29. Durch die Reinigung der Abgase mit Gewebefiltern wird der Staubgehalt im
-Reingas auf weniger als 20 mg/m3 gesenkt, während bei elektrostatischen Abscheidern und Wäschern 50 mg/m3 erreicht werden (im Stundenmittel). Jedoch gibt es im
-Primärbereich der Eisen- und Stahlindustrie viele Gewebefilteranwendungen, die
-weit niedrigere Werte ermöglichen.
-30. Direktreduktions- und -schmelzprozesse befinden sich in der Entwicklung und
-könnten in der Zukunft Sinteranlagen und Hochöfen ablösen. Die Anwendung dieser
-Technologien erfolgt in Abhängigkeit der Eigenschaften der Erze und erfordert die
-Verarbeitung des entstehenden Produkts in einem Elektrolichtbogenofen, der mit
-geeigneten Minderungseinrichtungen ausgestattet sein sollte.
-Sekundärbereich der Eisen- und Stahlindustrie (Anhang II, Kategorie 3)
-31. Es ist sehr wichtig, alle Emissionen wirksam aufzufangen. Dies kann durch die
-Installation von Einhausungen oder beweglichen Abzugshauben bzw. mit Hilfe von
-Absaugsystemen für das gesamte Gebäude geschehen. Die gefassten Abgase müssen
-gereinigt werden. Für alle staubemittierenden Prozesse im Sekundärbereich der
-Eisen- und Stahlindustrie ist die Entstaubung mit Gewebefiltern, bei denen der
-Staubgehalt im Reingas auf weniger als 20 mg/m3 gesenkt wird, als beste verfügbare
-Technik anzusehen. Kommt diese Technik auch für die Minimierung diffuser Emissionen zum Einsatz, so wird die spezifische Staubemission (einschliesslich der
-unmittelbar mit dem Prozess im Zusammenhang stehenden diffusen Emissionen)
-nicht über den Bereich von 0,1 bis 0,35 kg/Mg Stahl hinausgehen. Es gibt viele
-Beispiele für einen Reingas-Staubgehalt unter 10 mg/m3 im Falle einer Verwendung
-von Gewebefiltern. Dabei liegt die spezifische Staubemission normalerweise unter
-0,1 kg/Mg.
-32. Zum Schmelzen von Schrott kommen zwei unterschiedliche Ofenarten zum
-Einsatz: Siemens-Martin-Öfen und Elektrolichtbogenöfen, wobei der Einsatz von
-SM-Öfen gegenwärtig ausläuft.
-33. Der Gehalt an den hier untersuchten Schwermetallen im emittierten Staub hängt
-von der Zusammensetzung des Eisen- und Stahlschrotts und den bei der Stahlerzeugung zugesetzten Legierungsmetallen ab. Messungen am Elektrolichtbogenofen
-haben gezeigt, dass emittiertes Quecksilber zu 95 % und Cadmiumemissionen zu
-25 % als Dämpfe auftreten. Die wichtigsten Massnahmen zur Emissionsminderung
-sind in Tabelle 5 aufgeführt.
-
-24
-
-0.814.326
-
-Weiträumige grenzüberschreitende Luftverunreinigung. Schwermetalle
-
-Emissionsquellen, Emissionsbegrenzungsmassnahmen, Abscheidegrad und
-Kosten der Staubabscheidung im Sekundärbereich der Eisen- und
-Stahlindustrie
-Tabelle 5
-Emissionsquelle
-
-Emissionsbegrenzungsmassnahme(n)
-
-Staubabscheidegrad (%)
-
-Minderungskosten
-(Gesamtkosten USD)
-
-Lichtbogenofen
-
-ESA
-GF
-
-> 99
-> 99,5
-
-–
-GF: 24/Mg Stahl
-
-Eisengiessereien (Anhang II, Kategorie 4)
-34. Es kommt vor allem darauf an, alle Emissionen wirksam zu erfassen. Dies lässt
-sich durch die Installation von Einhausungen oder beweglichen Abzughauben bzw.
-mittels Absaugsystemen für das gesamte Gebäude erreichen. Die gefassten Emissionen müssen gereinigt werden. In Eisengiessereien wird mit Kupolöfen, Elektrolichtbogenöfen und Induktionsöfen gearbeitet. Vor allem beim Schmelzen und, in geringem Masse, auch beim Giessen treten direkte Partikelemissionen und gasförmige
-Schwermetallemissionen auf. Diffuse Emissionen entstehen bei der Rohstoffaufbereitung, beim Schmelzen, Giessen und Gussputzen. Die wichtigsten Massnahmen
-zur Emissionsminderung sind in Tabelle 6 zusammen mit den erreichbaren Abscheidegraden und, sofern verfügbar, den Kosten angegeben. Mit diesen Massnahmen
-lassen sich die Staubkonzentrationen auf mindestens 20 mg/m3 verringern.
-Emissionsquellen, Emissionsbegrenzungsmassnahmen, Abscheidegrad und
-Kosten der Staubabscheidung in Eisengiessereien
-Tabelle 6
-Emissionsquelle
-
-Emissionsbegrenzungsmassnahme(n)
-
-Staubabscheide- Minderungskosten
-grad (%)
-(Gesamtkosten USD)
-
-Lichtbogenofen
-
-ESA
-GF
-
-> 99
-> 99,5
-
-–
-GF: 24/Mg Eisen
-
-Induktionsofen
-
-GF/Trockenabsorption + GF
-
-> 99
-
-–
-
-Kaltwindkupolofen
-
-Abzug unter Gicht: GF
-Abzug über Gicht:
-GF + Vorentstaubung
-GF + Chemisorption
-
-> 98
-
-–
-
-> 97
-> 99
-
-8–12/Mg Eisen
-45/Mg Eisen
-
-Heisswindkupolofen GF + Vorentstaubung
-Desintegrator/VenturiWäscher
-
-> 99
-> 97
-
-23/Mg Eisen
-–
-
-25
-
-0.814.326
-
-Schutz des ökologischen Gleichgewichts
-
-35. Die Eisengiessereiindustrie umfasst eine Vielzahl äusserst verschiedenartiger
-Produktionsstätten. Bei bestehenden kleineren Anlagen stellen die aufgeführten
-Massnahmen unter Umständen nicht die beste verfügbare Technik dar, wenn sie
-wirtschaftlich nicht tragbar sind.
-Primär- und Sekundärbereich der Nichteisenmetallindustrie
-(Anhang II, Kategorien 5 und 6)
-36. In diesem Abschnitt geht es um die Emissionen von Cd, Pb und Hg und ihrer
-Begrenzung im Primär- und Sekundärbereich der Erzeugung von Nichteisenmetallen
-wie Blei, Kupfer, Zink, Zinn und Nickel. Auf Grund der Vielzahl der im Einzelnen
-eingesetzten Rohstoffe und angewendeten Prozesse ist es möglich, dass in diesem
-Sektor beinahe alle Arten von Schwermetallen und Schwermetallverbindungen
-emittiert werden. Für die in diesem Anhang untersuchten Schwermetalle ist besonders die Produktion von Kupfer, Blei und Zink relevant.
-37. Am Beginn der Verarbeitung der Quecksilbererze und -konzentrate steht das
-Zerkleinern und mitunter das Klassieren. Anreicherungsverfahren spielen keine
-grosse Rolle, obwohl in einigen Anlagen bei der Verarbeitung geringhaltiger Erze
-Flotationsverfahren genutzt werden. Dazu wird das zerkleinerte Erz in kleinen
-Betrieben in Retorten oder bei Grossbetrieben in Öfen auf jene Temperatur erwärmt,
-bei der Quecksilber(II)-sulfid sublimiert. Der entstehende Quecksilberdampf wird in
-einem Kühlsystem kondensiert und als Quecksilbermetall aufgefangen. Die sich in
-Kondensatoren und Becken absetzende Masse sollte entfernt, mit Kalk behandelt
-und in die Retorte bzw. den Ofen zurückgeführt werden.
-38. Zur effizienten Rückgewinnung von Quecksilber können die folgenden Verfahren angewendet werden:
-–
-
-Massnahmen zur Verringerung der Staubbildung im Bergbau und bei der
-Lagerung einschliesslich der Minimierung der Haldengrösse;
-
-–
-
-indirekte Beheizung des Ofens;
-
-–
-
-möglichst trockene Lagerung des Erzes;
-
-–
-
-Senkung der Temperatur des Gases beim Eintritt in den Kondensator auf nur
-10 bis 20°C über dem Taupunkt;
-
-–
-
-möglichst niedrige Austrittstemperatur; und
-
-–
-
-Leiten der Reaktionsgase durch einen der Kondensationsstufe nachgeschalteten Wäscher und/oder einen Selenfilter.
-
-Die Staubbildung kann durch indirekte Beheizung, separate Verarbeitung von Feinkornklassen des Erzes und die Kontrolle des Erzwassergehaltes niedrig gehalten
-werden. Staub sollte mit Zyklonen und/oder elektrostatischen Abscheidern aus dem
-heissen Reaktionsgas entfernt werden, bevor es in die Quecksilberkondensationsstufe gelangt.
-39. Bei der Goldgewinnung durch Amalgamierung können ähnliche Massnahmen
-wie bei Quecksilber angewendet werden. Die Gewinnung von Gold erfolgt auch auf
-anderem Wege als durch Amalgamieren; diese Verfahren sind für Neuanlagen zu
-bevorzugen.
-26
-
-Weiträumige grenzüberschreitende Luftverunreinigung. Schwermetalle
-
-0.814.326
-
-40. Nichteisenmetalle werden vornehmlich aus schwefelhaltigen Erzen gewonnen.
-Aus technischen und Produktqualitätsgründen müssen die Abgase gründlich entstaubt (< 3 mg/m3) und möglicherweise auch einer zusätzlichen Quecksilberabscheidung unterzogen werden, bevor sie einer SO3-Kontaktanlage zugeführt
-werden, wodurch auch die Schwermetallemissionen abnehmen.
-41. Gegebenenfalls sollten Gewebefilter verwendet werden. Es kann ein Staubgehalt im Reingas von weniger als 10 mg/m3 erzielt werden. Der bei pyrometallurgischen Produktionsprozessen anfallende Staub sollte innerhalb oder ausserhalb des
-Betriebes unter Beachtung des Arbeits- und Gesundheitsschutzes aufgearbeitet
-werden.
-42. Was die Primärbleigewinnung anbelangt, so liegen erste Erkenntnisse vor, die
-darauf schliessen lassen, dass es interessante neue Technologien zur Direktschmelzreduktion gibt, bei denen kein Sintern der Konzentrate erfolgt. Diese Verfahren
-stehen für eine neue Generation autogener Direktschmelztechnologien für Blei, bei
-denen die Umwelt nicht so stark belastet und weniger Energie verbraucht wird.
-43. Sekundärblei wird hauptsächlich aus gebrauchten Pkw- und Lkw-Batterien
-gewonnen, die vor dem Eintrag in den Schmelzofen demontiert werden. Bei dieser
-besten verfügbaren Technik sollte ein Schmelzvorgang in einem Kurztrommelofen
-oder Schachtofen durchgeführt werden. Mit Sauerstoff-Brennstoff-Brennern können
-Abgasvolumen und Flugstaubanfall um 60% gesenkt werden. Durch Reinigung des
-Abgases mit Gewebefiltern lassen sich Staubkonzentrationen im Reingas von
-5 mg/m3 erzielen.
-44. Die Primärzinkproduktion erfolgt durch ein Verfahren mit Röstung, Laugung
-und Elektrolyse. Drucklaugung kann als Alternative zur Röstung angewendet und je
-nach den Konzentratmerkmalen für Neuanlagen als BAT betrachtet werden. Emissionen aus der pyrometallurgischen Zinkgewinnung im Imperial-Smelting-Schachtofen (IS-Schachtofen) können durch Verwendung einer doppelglockigen Gichtöffnung und Reinigung mit leistungsstarken Wäschern, effiziente Absaugung sowie
-Reinigung der bei der Schlacke- und Bleiabtrennung anfallenden Gase und gründliche Reinigung (< 10 mg/m3) der CO-reichen Ofenabgase auf ein Mindestmass
-abgesenkt werden.
-45. Zur Gewinnung von Zink aus oxidierten Rückständen kommt ein IS-Ofen zum
-Einsatz. Sehr geringwertige Rückstände und Flugstaub (z.B. aus der Stahlindustrie)
-werden zunächst in Drehrohröfen (Wälz-Öfen) behandelt, in denen hochzinkhaltiges
-Oxid entsteht. Die Verwertung von metallischen Werkstoffen erfolgt durch Einschmelzen entweder in Induktionsöfen, in Öfen mit direkter oder indirekter Beheizung mit Erdgas oder flüssigen Brennstoffen oder in vertikalen New-JerseyRetorten, die sich zur Wiederaufbereitung einer grossen Vielzahl oxidischer und
-metallischer Sekundärmaterialien eignen. Zudem kann Zink durch ein Schlackenverblaseverfahren auch aus Bleiofenschlacken rückgewonnen werden.
-
-27
-
-0.814.326
-
-Schutz des ökologischen Gleichgewichts
-
-Emissionsquellen, Emissionsbegrenzungsmassnahmen, Abscheidegrad und
-Kosten der Staubabscheidung im Primärbereich der Nichteisenmetallindustrie
-Tabelle 7 a
-Emissionsquelle
-
-Emissionsbegrenzungsmassnahme(n)
-
-Staubabscheidegrad (%)
-
-Minderungskosten
-(Gesamtkosten USD)
-
-Diffuse
-Emissionen
-
-Absaughauben, Einhausung
-usw.
-Abgasreinigung durch GF
-
-> 99
-
-–
-
-Rösten/Sintern
-
-–
-Presswind-Sintern:
-ESA + Wäscher (vor der
-Doppelkontakt-Schwefelsäureanlage) + GF für Abgase
-
-7–10/Mg H2SO4
-
-Herkömmliches
-Schmelzen
-(Reduktion im
-Schachtofen)
-
-Schachtofen: Gichtverschluss/ –
-wirksame Absaugung von
-Abstichöffnungen + GF,
-Giessrinnenabdeckung,
-doppelglockige Gichtöffnung
-
-–
-
-Imperial-Smelting- Hochleistungswäsche
-> 95
-Verfahren
-Venturi-Wäscher
-–
-doppelglockige Gichtöffnung –
-
-–
-–
-4/Mg gewonnenes Metall
-
-Drucklaugen
-
-Anwendung in Abhängigkeit > 99
-von den Laugungsmerkmalen
-der Konzentrate
-
-standort-spezifisch
-
-DirektschmelzReduktionsverfahren
-
-Schwebeschmelzen, z. B.
-Kivcet-, Outokumpu- und
-Mitsubishi-Verfahren
-Badschmelzen, z.B. rotierender Sauerstoffblaskonverter,
-Ausmelt-, Isasmelt-, QSLund Noranda-Verfahren
-
-–
-
-28
-
-–
-
-Ausmelt:
-QSL: BetriebsPb 77, Cd 97; kosten 60/Mg Pb
-QSL: Pb 92,
-Cd 93
-
-Weiträumige grenzüberschreitende Luftverunreinigung. Schwermetalle
-
-0.814.326
-
-Emissionsquellen, Emissionsbegrenzungsmassnahmen, Abscheidegrad und
-Kosten der Staubabscheidung im Sekundärbereich der
-Nichteisenmetallindustrie
-Tabelle 7 b
-Emissionsquelle
-
-Emissionsbegrenzungsmassnahme(n)
-
-Staubabscheidegrad (%)
-
-Bleigewinnung
-
-99,9
-Kurztrommelofen: Absaughauben für Abstichöffnungen
-+ GF; Rohrkondensator,
-Sauerstoff-Brennstoff-Brenner
-
-45/Mg Pb
-
-Zinkgewinnung
-
-Imperial-Smelting-Verfahren
-
-14/Mg Zn
-
-> 95
-
-Minderungskosten
-(Gesamtkosten, USD)
-
-46. Im Allgemeinen sollten die Verfahren mit einer wirksamen Staubabscheidevorrichtung sowohl für Primärgase als auch für diffuse Emissionen kombiniert werden.
-Die wichtigsten Massnahmen zur Emissionsminderung sind in den Tabellen 7 a) und
-b) aufgeführt. Durch die Verwendung von Gewebefiltern wurden in einigen Fällen
-Staubkonzentrationen im Reingas von unter 5 mg/m3 erreicht.
-Zementindustrie (Anhang II, Kategorie 7)
-47. In Zementöfen können Sekundärbrennstoffe wie Altöl oder Altreifen zum
-Einsatz kommen. Beim Einsatz von Abfällen gelten unter Umständen die Emissionsbestimmungen für Abfallverbrennungsprozesse und beim Einsatz von gefährlichen Abfällen – je nach der in der Anlage verbrannten Menge – die Emissionsbestimmungen für das Verbrennen gefährlicher Abfälle. In diesem Abschnitt geht es
-jedoch um Öfen, die mit fossilen Brennstoffen befeuert werden.
-48. In allen Stufen der Zementherstellung, die aus dem Materialtransport, der Rohstoffaufbereitung (Brecher, Trockner), dem Klinkerbrennprozess und der Zementherstellung besteht, werden Partikel emittiert. Mit den Rohstoffen, fossilen Brennstoffen und den als Brennstoff eingesetzten Abfällen gelangen Schwermetalle in den
-Zementofen.
-49. Für den Klinkerbrennprozess stehen folgende Öfen zur Verfügung: langer
-Nassdrehrohrofen, langer Trockendrehrohrofen, Drehrohrofen mit Zyklonvorwärmer, Drehrohrofen mit Rostvorwärmer, Schachtofen. Im Hinblick auf den Energiebedarf und die Möglichkeiten der Emissionsbegrenzung sind Drehrohröfen mit
-Zyklonvorwärmern zu bevorzugen.
-50. Zur Wärmerückgewinnung werden die Abgase von Drehrohröfen durch das
-Vorwärmsystem und die Mahltrockner (sofern vorhanden) geführt, bevor sie entstaubt werden. Der abgeschiedene Staub wird wieder zum Einsatzmaterial zurückgeführt.
-51. Mit den Abgasen werden weniger als 0,5% des in den Ofen gelangenden Bleis
-und Cadmiums freigesetzt. Der hohe Alkaligehalt und die Waschwirkung im Ofen
-begünstigen die Einbindung von Metallen im Klinker- bzw. Ofenstaub.
-
-29
-
-0.814.326
-
-Schutz des ökologischen Gleichgewichts
-
-52. Die Schwermetallemissionen in die Luft können beispielsweise dadurch verringert werden, dass ein Teil des abgeschiedenen Staubes nicht zum Rohmaterial
-zurückgeführt, sondern deponiert wird. Dabei müssen jedoch im Einzelfall einer
-solchen Massnahme die Folgen einer Abgabe von Schwermetallen über die Deponie
-in die Umwelt berücksichtigt werden. Eine weitere Möglichkeit ist eine Umleitung
-von heissem Mehl, wobei ein Teil des kalzinierten heissen Mehls unmittelbar vor
-den Ofeneingang abgezogen und der Zementaufbereitung zugeführt wird. Als Alternative zur Rückführung von Einsatzmaterial kann der Staub dem Klinker zugesetzt
-werden. Eine weitere wichtige Massnahme ist ein sehr gut geregelter gleichmässiger
-Ofenbetrieb, um Notabschaltungen der elektrostatischen Abscheider zu vermeiden.
-Diese können durch zu hohe CO-Konzentrationen verursacht werden. Vor allem
-kommt es darauf an, im Falle einer Notabschaltung das Auftreten sehr hoher
-Schwermetallemissionen zu vermeiden.
-53. Die wichtigsten Massnahmen zur Emissionsminderung sind in Tabelle 8 aufgeführt. Zur Verringerung direkter Staubemissionen von Brechern, Mühlen und
-Trocknern werden in erster Linie Gewebefilter verwendet, während für die Ofenund Klinkerkühlerabgase elektrostatische Abscheider (ESA) eingesetzt werden. Mit
-ESA können die Staubkonzentrationen auf 50 mg/m3 verringert werden. Beim
-Einsatz von Gewebefiltern lässt sich der Staubgehalt im Reingas auf 10 mg/m3
-reduzieren.
-Emissionsquellen, Emissionsbegrenzungsmassnahmen, Abscheidegrad und
-Kosten der Abscheidung in der Zementindustrie
-Tabelle 8
-Emissionsquelle
-
-Emissionsbegrenzungsmassnahme(n)
-
-Abscheidegrad (%)
-
-Minderungskosten
-
-Direkte Emissionen von
-Brechern, Mühlen, Trocknern
-
-GF
-
-Cd, Pb: > 95
-
-–
-
-Direkte Emissionen von
-Drehrohröfen, Klinkerkühlern
-
-ESA
-
-Cd, Pb: > 95
-
-–
-
-Direkte Emissionen von
-Drehrohröfen
-
-Aktivkohleadsorption
-
-Hg: > 95
-
-–
-
-Glasindustrie (Anhang II, Kategorie 8)
-54. In Anbetracht der verschiedenen Glasarten, bei denen Blei als Rohstoff eingesetzt wird (z. B. Kristallglas, Kathodenstrahlröhren), sind in der Glasindustrie
-Bleiemissionen von besonderer Relevanz. Bei Kalknatronbehälterglas hängen die
-Bleiemissionen von der Qualität des in dem Verfahren verwendeten, wieder aufbereiteten Glases ab. Der Bleigehalt in Stäuben aus der Kristallglasschmelze liegt
-gewöhnlich bei etwa 20–60 %.
-55. Staubemissionen stammen vor allem von der Gemengemischung, den Öfen,
-diffusen Undichtigkeiten an den Ofenöffnungen sowie dem Endbearbeiten und
-Blasen der Glaserzeugnisse. Sie sind hauptsächlich von der Art des verwendeten
-30
-
-0.814.326
-
-Weiträumige grenzüberschreitende Luftverunreinigung. Schwermetalle
-
-Brennstoffs, dem Ofentyp und der Art des hergestellten Glases abhängig. Mit Sauerstoff-Brennstoff-Brennern können Abgasvolumen und Flugstaub um 60 % reduziert
-werden. Bei elektrischer Beheizung sind die Bleiemissionen deutlich niedriger als
-bei Öl- oder Gasfeuerung.
-56. Das Gemenge wird in Dauerwannen, Tageswannen oder Hafenöfen geschmolzen. Während des Schmelzvorgangs im periodischen Ofenbetrieb variieren die
-Staubemissionen sehr stark. Bei Kristallglaswannen sind die Staubemissionen höher
-(< 5 kg/Mg Glasschmelze) als bei anderen Wannen (< 1 kg/Mg Natron- und Kaliglasschmelze).
-57. Zu den Massnahmen zur Reduzierung direkter metallhaltiger Staubemissionen
-zählen: die Pelletierung des Glasgemenges, die Umstellung der Beheizung von
-Öl/Gas-Feuerung auf Elektrisch, die Verwendung eines grösseren Anteils Scherben
-im Gemenge und die bessere Auswahl von Rohstoffen (Grössenverteilung) und
-wieder aufgearbeitetem Glas (Vermeidung bleihaltiger Anteile). Abgase können mit
-Gewebefiltern gereinigt werden, wodurch die Emissionskonzentrationen unter
-10 mg/m3 sinken. Mit elektrostatischen Abscheidern werden Reingaskonzentrationen von 30 mg/m3 erreicht. Die entsprechenden Emissionsabscheidegrade sind in
-Tabelle 9 angegeben.
-Emissionsquellen, Emissionsbegrenzungsmassnahmen, Abscheidegrad und
-Kosten der Staubabscheidung in der Glasindustrie
-Tabelle 9
-Emissionsquelle
-
-Emissionsbegrenzungsmassnahme(n)
-
-Direkte Emissionen GF
-ESA
-
-Staubabscheidegrad (%)
-
-Minderungskosten
-(Gesamtkosten)
-
-> 98
-> 90
-
-–
-–
-
-58. Ein Kristallglas ohne Bleiverbindungen befindet sich derzeit in der Entwicklung.
-Chloralkaliindustrie (Anhang II, Kategorie 9)
-59. In der Chloralkaliindustrie werden durch Elektrolyse einer Salzlösung Cl2,
-Alkalihydroxide und Wasserstoff gewonnen. Bei bestehenden Anlagen kommen
-üblicherweise das Amalgamverfahren und das Diaphragmaverfahren zur Anwendung. In beiden Fällen ist zur Vermeidung von Umweltproblemen die Einführung
-guter Praktiken notwendig. Beim Membranverfahren entstehen keine direkten
-Quecksilberemissionen. Ausserdem zeichnet es sich durch eine niedrigere elektrolytische Energie und einen höheren Wärmebedarf für die Aufkonzentrierung der
-Alkalilauge (die Gesamtenergiebilanz zeigt einen kleinen Vorteil der Membranzellentechnologie in der Grössenordnung von 10 bis 15%) und einen kompakteren
-Zellenbetrieb aus. Für Neuanlagen gilt sie daher als die bevorzugte Variante. Im
-Beschluss 90/3 der Kommission zur Verhütung der Meeresverschmutzung vom
-Lande aus (PARCOM) vom 14. Juni 1990 wird empfohlen, die bestehenden, mit
-
-31
-
-0.814.326
-
-Schutz des ökologischen Gleichgewichts
-
-Amalgamzellen arbeitenden Chloralkalianlagen so bald wie möglich abzulösen und
-bis 2010 vollständig abzuschaffen.
-60. Die konkreten Investitionen zum Austausch der Amalgamzellen durch den
-Membranprozess werden mit 700 bis 1000 USD/Mg Cl2 Leistung beziffert. Obwohl
-sich unter anderem durch höhere Gebühren der Versorgungsunternehmen wie auch
-durch höhere Kosten für die Reinigung der Salzlösung zusätzliche Kosten ergeben
-könnten, werden die Betriebskosten in den meisten Fällen sinken. Dies ist vor allem
-auf Einsparungen auf Grund eines geringeren Energieverbrauchs sowie niedrigere
-Kosten für die Abwasserbehandlung und Abfallentsorgung zurückzuführen.
-61. Beim Amalgamverfahren sind folgende Quellen für Quecksilberemissionen in
-die Umwelt anzuführen: Entlüftung des Zellraums, Prozessentlüftungsanlagen,
-Produkte – insbesondere Wasserstoff – und Abwasser. Bezüglich der Emissionen in
-die Luft ist besonders das diffus aus den Zellen in den Zellenraum emittierte Hg zu
-berücksichtigen. Vorbeugende Massnahmen und Kontrollen besitzen einen hohen
-Stellenwert und sollten entsprechend der Bedeutung der jeweiligen Quelle bei einer
-bestimmten Anlage Priorität geniessen. In jedem Falle sind spezielle Begrenzungsmassnahmen bei der Rückgewinnung von Quecksilber aus den in den Verfahren anfallenden Schlämmen erforderlich.
-62. Zur Verringerung der Emissionen aus bestehenden Anlagen für das Amalgamverfahren können folgende Massnahmen ergriffen werden:
-–
-
-Prozesskontrollmassnahmen und technische Massnahmen zur Optimierung
-des Zellenbetriebs, Wartung und effizientere Arbeitsmethoden;
-
-–
-
-Abdeckungen, Abdichtungen und geregelte Absaugung;
-
-–
-
-Reinigung der Zellenräume und Massnahmen, die seine Reinhaltung erleichtern; sowie
-
-–
-
-Reinigung gefasster Gasströme (bestimmte belastete Luftströme und Wasserstoffgas).
-
-63. Durch diese Massnahmen können die Quecksilberemissionen auf Werte weit
-unter 2,0 g/Mg Cl2-Produktionskapazität (ausgedrückt als Jahresdurchschnitt) gesenkt werden. Es gibt Beispiele für Anlagen, die Emissionen weit unter
-1,0 g/Mg Cl2-Produktionskapazität erreichen. Im Ergebnis des PARCOM-Beschlusses 90/3 wurde die Forderung erhoben, dass nach dem Amalgamverfahren arbeitende bestehende Chloralkalianlagen bei Emissionen, die unter das Übereinkommen zur
-Verhütung der Meeresverschmutzung vom Lande aus fallen, bis zum 31. Dezember
-1996 einen Stand von 2g Hg/Mg Cl2 erreichen müssen. Da Emissionen zu einem
-Grossteil von guten Betriebspraktiken abhängig sind, dürften sich für den Durchschnitt Wartungszeiträume von höchstens einem Jahr als notwendig erweisen.
-Verbrennung von Siedlungsabfällen, Abfällen aus dem medizinischen Bereich und
-gefährlichen Abfällen (Anhang II, Kategorien 10 und 11)
-64. Bei der Verbrennung von Siedlungsabfällen sowie von medizinischen und
-gefährlichen Abfällen entstehen Emissionen von Cadmium, Blei und Quecksilber.
-Quecksilber, ein beträchtlicher Teil des Cadmiums und kleinere Anteile Blei ver-
-
-32
-
-Weiträumige grenzüberschreitende Luftverunreinigung. Schwermetalle
-
-0.814.326
-
-dampfen bei diesem Prozess. Zur Senkung der Emissionen sollten sowohl vor als
-auch nach der Verbrennung besondere Massnahmen ergriffen werden.
-65. Als beste verfügbare Technologie zur Entstaubung gelten Gewebefilter kombiniert mit Trocken- oder Nassverfahren zur Verminderung flüchtiger Stoffe. Mit
-Nassabscheidern kombinierte elektrostatische Abscheider können ebenfalls für das
-Erreichen niedriger Staubemissionen ausgelegt werden, doch bieten sie vor allem im
-Vergleich mit vorbeschichteten Gewebefiltern weniger Einsatzmöglichkeiten zur
-Adsorption flüchtiger Schadstoffe.
-66. Bei der Anwendung von BAT zur Abgasreinigung wird die Staubkonzentration
-im Reingas auf einen Bereich von 10 bis 20 mg/m3 vermindert. In der Praxis werden
-noch niedrigere Konzentrationen erreicht, und in einigen Fällen sind Werte von
-unter 1 mg/m3 genannt worden. Die Quecksilberkonzentration kann auf einen Bereich von 0,05 bis 0,10 mg/m3 (bezogen auf 11 % O2) reduziert werden.
-67. Die wichtigsten Sekundärmassnahmen zur Emissionsminderung sind in Tabelle 10 aufgeführt. Es ist schwierig, allgemein gültige Daten bereitzustellen, da die
-relativen Kosten in USD/Tonne von einer besonders breiten Palette standortspezifischer Variablen, wie beispielsweise der Abfallzusammensetzung, abhängig sind.
-68. Schwermetalle sind in allen Teilen des Siedlungsabfallstroms (z. B. Produkte,
-Papier, organisches Material) enthalten. Folglich können die Schwermetallemissionen verringert werden, wenn weniger Siedlungsabfällen verbrannt werden. Dies lässt
-sich durch verschiedene abfallwirtschaftliche Vorgehensweisen, darunter Programme zur Verwertung und die Kompostierung organischen Materials, erreichen. Darüber hinaus ist es in einigen UN-ECE-Ländern gestattet, Siedlungsabfällen auf
-geordneten Deponien abzulagern. Auf einer ordnungsgemäss bewirtschaften Deponie sind Cadmium- und Bleiemissionen ausgeschlossen und können Quecksilberemissionen niedriger sein als bei der Verbrennung. In verschiedenen UN-ECELändern laufen Massnahmen zur Erforschung der Emission von Quecksilber aus
-Deponien.
-
-33
-
-0.814.326
-
-Schutz des ökologischen Gleichgewichts
-
-Emissionsquellen, Emissionsbegrenzungsmassnahmen, Abscheidegrad und
-Kosten der Abscheidung bei der Verbrennung von Siedlungsabfällen, Abfällen
-aus dem medizinischen Bereich und gefährlichen Abfällen
-Tabelle 10
-Emissionsquelle
-
-Emissionsbegrenzungsmassnahme(n)
-
-Abscheidegrad (%)
-
-Minderungskosten
-(Gesamtkosten USD)
-
-Kamin
-
-Hochleistungswäscher
-
-Pb, Cd: > 98;
-Hg: ca. 50
-Pb, Cd; 80–90
-Pb, Cd: 95–99
-Pb, Cd: 95–99
-Hg: > 85
-
-–
-
-ESA (3 Felder)
-Nass-ESA (1 Feld)
-Gewebefilter
-Aktivkohleeindüsung + GF
-
-Filtration mittels Aktivkohlebett Hg: > 99
-
-34
-
-10–20/Mg Abfall
-–
-15–30/Mg Abfall
-Betriebskosten:
-ca. 2–3/Mg Abfall
-Betriebskosten:
-ca. 50/Mg Abfall
-
-Weiträumige grenzüberschreitende Luftverunreinigung. Schwermetalle
-
-0.814.326
 Anhang IV
 
 Fristen bis zur Anwendung von Grenzwerten und besten
 verfügbaren Techniken für neue und bestehende
 ortsfeste Quellen
 Nach Ablauf folgender Fristen sind die Grenzwerte und besten verfügbaren Techniken anzwenden:
+
+18
+
 a)
 
 Neue ortsfeste Quellen: zwei Jahre nach dem Zeitpunkt des Inkrafttretens
@@ -1870,12 +837,9 @@ b)
 
 bestehende ortsfeste Quellen: acht Jahre nach dem Zeitpunkt des Inkrafttretens dieses Protokolls. Im Bedarfsfall kann diese Frist für bestimmte ortsfeste Quellen entsprechend der im innerstaatlichen Recht vorgesehenen Abschreibungsfristen verlängert werden.
 
-35
+Weiträumige grenzüberschreitende Luftverunreinigung. Schwermetalle
 
 0.814.326
-
-Schutz des ökologischen Gleichgewichts
-
 Anhang V
 
 Grenzwerte für die Begrenzung der Emissionen aus grösseren
@@ -1911,11 +875,11 @@ Die Überwachung von Emissionen bzw. Betriebsindikatoren sollte kontinuierlich
 erfolgen, wenn der ausgestossene Massenfluss der Partikel grösser als 10 kg/h ist.
 Werden die Emissionen zur Überwachung herangezogen, müssen die Luftschadstoffkonzentrationen in Abgas führenden Kanälen auf repräsentative Weise gemessen werden. Bei diskontinuierlicher Überwachung der Partikelemissionen sollten die
 Konzentrationen in regelmässigen Abständen gemessen werden, mit mindestens drei
-36
-
-Weiträumige grenzüberschreitende Luftverunreinigung. Schwermetalle
+19
 
 0.814.326
+
+Schutz des ökologischen Gleichgewichts
 
 unabhängigen Messungen je Überprüfung. Die Probenahme und Analyse aller
 Schadstoffe sowie Referenzmessungen zur Kalibrierung automatischer Messsysteme
@@ -1956,11 +920,11 @@ Elektrolichtbogenöfen (Anhang II, Kategorie 3):
 Gewinnung von Kupfer und Zink, einschliesslich Imperial-Smelting-Öfen
 (Anhang II, Gruppen 5 und 6):
 13. Grenzwert für Partikelemissionen: 20 mg/m3.
-37
+20
+
+Weiträumige grenzüberschreitende Luftverunreinigung. Schwermetalle
 
 0.814.326
-
-Schutz des ökologischen Gleichgewichts
 
 Gewinnung von Blei (Anhang II, Kategorien 5 und 6):
 14. Grenzwert für Partikelemissionen: 10 mg/m3.
@@ -1992,9 +956,6 @@ b)
 25 mg/m3 bei der Verbrennung von Siedlungsabfällen.
 
 23. Grenzwert für Quecksilberemissionen:
-
-38
-
 a)
 
 0,05 mg/m3 bei der Verbrennung gefährlicher Abfälle;
@@ -2009,9 +970,12 @@ Grenzwerte für quecksilberhaltige Emissionen, die bei der Verbrennung von
 medizinischen Abfällen entstehen, werden von den im Exekutivorgan zusammentretenden Vertragsparteien spätestens zwei Jahre nach dem Datum
 des Inkrafttretens dieses Protokolls neu bewertet.
 
-Weiträumige grenzüberschreitende Luftverunreinigung. Schwermetalle
+21
 
 0.814.326
+
+Schutz des ökologischen Gleichgewichts
+
 Anhang VI
 
 Produktkontrollmassnahmen
@@ -2049,12 +1013,11 @@ bei Verwendung einer Batterie in einem neuen Produkt überschritten werden, wenn
 mittels angemessener Sicherheitsvorkehrungen gewährleistet ist, dass die entstehende Batterie oder das Produkt, aus dem eine Batterie nicht ohne weiteres entnommen
 werden kann, auf umweltgerechte Weise entsorgt wird. Ebenfalls von dieser Verpflichtung ausgenommen sind Alkali-Mangan-Knopfzellen und aus Knopfzellen
 zusammengesetzte Batterien.
-39
+22
+
+Weiträumige grenzüberschreitende Luftverunreinigung. Schwermetalle
 
 0.814.326
-
-Schutz des ökologischen Gleichgewichts
-
 Anhang VII
 
 Produktmanagementmassnahmen
@@ -2105,11 +1068,13 @@ Vertragspartei ist aufgerufen, die verfügbaren Informationen zu prüfen, und, w
 überzeugt ist, dass Vorsichtsmassnahmen geboten sind, Produktmanagementmassnahmen wie die in Absatz 2 angegebenen für eines oder mehrere der im Folgenden
 genannten Produkte zu ergreifen:
 
-40
-
-Weiträumige grenzüberschreitende Luftverunreinigung. Schwermetalle
+23
 
 0.814.326
+
+24
+
+Schutz des ökologischen Gleichgewichts
 
 a)
 
@@ -2150,13 +1115,11 @@ quecksilberhaltige ausser den in Anhang VI aufgeführten Batterien (Massnahmen s
 freiwillige und ordnungspolitische Programme sowie Umweltabgaben und
 freiwillige Recyclingprogramme).
 
-41
-
 0.814.326
 
-Schutz des ökologischen Gleichgewichts
+Weiträumige grenzüberschreitende Luftverunreinigung. Schwermetalle
 
-Geltungsbereich am 12. Februar 20137
+Geltungsbereich am 12. Februar 20138
 Vertragsstaaten
 
 Ratifikation
@@ -2301,9 +1264,7 @@ Zypern
 
 a
 
-7
-
-42
+8
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
@@ -2314,3 +1275,11 @@ Für das Königreich in Europa.
 AS 2004 1191, 2005 4791, 2010 3501 und 2013 717.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
+
+25
+
+0.814.326
+
+26
+
+Schutz des ökologischen Gleichgewichts
