@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140101-it-pdf-a.pdf"
+version: "2014-01-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140110/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140110-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 1° gennaio 2014)
+del 16 maggio 2007 (Stato 10 gennaio 2014)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -259,17 +259,17 @@ modificata in ultimo dalla decisione di esecuzione
 
 4
 
-Nuovo testo giusta il n. I cpv. 1 dell’O dell’UFV del 9 nov. 2010 (RU 2010 5097).
-Aggiornato dai n. I delle O dell’UFV del 29 dic. 2011 (RU 2012 375), del 16 gen. 2012
+Nuovo testo giusta il n. I cpv. 1 dell’O dell’USAV del 9 nov. 2010 (RU 2010 5097).
+Aggiornato dai n. I delle O dell’USAV del 29 dic. 2011 (RU 2012 375), del 16 gen. 2012
 (RU 2012 461), dal n. II dell’O del DFI del 13 feb. 2012 (RU 2012 807), dai n. I delle O
-dell’UFV del 29 mar. 2012 (RU 2012 1607), del 16 mag. 2012 (RU 2012 2857), dell’11
+dell’USAV del 29 mar. 2012 (RU 2012 1607), del 16 mag. 2012 (RU 2012 2857), dell’11
 giu. 2012 (RU 2012 3469), del 16 nov. 2012 (RU 2012 6439), del 28 feb. 2013 (RU 2013
 801), del 26 mar. 2013 (RU 2013 1061), del 5 giu. 2013 (RU 2013 1755), del 26 giu.
 2013 (RU 2013 2129), del 6 ago. 2013 (RU 2013 2487), del 14 ago. 2013 (RU 2013
 2697), del 21 ago. 2013 (RU 2013 2783), del 30 set. 2013 (RU 2013 3265), del 6 nov.
 2013 (RU 2013 4005), dell’11 nov. 2013 (RU 2013 4089), del 13 nov. 2013 (RU 2013
-4093), dell’11 dic. 2013 (RU 2013 5345) e del 12 dic. 2013, in vigore dal 17 dic. 2013
-(RU 2013 5491).
+4093), dell’11 dic. 2013 (RU 2013 5345), del 12 dic. 2013 (RU 2013 5491) e del
+7 gen. 2014, in vigore dal 10 gen. 2014 (RU 2014 203).
 
 916.443.106
 
@@ -452,8 +452,8 @@ Consiglio, del 21 ottobre 2009, recante norme sanitarie relative
 ai sottoprodotti di origine animale e ai prodotti derivati non
 destinati al consumo umano e che abroga il regolamento (CE)
 n. 1774/2002 (regolamento sui sottoprodotti di origine animale), GU L 300 del 14.11.2009, pag. 1;
-modificato in ultimo dalla direttiva 2010/63/UE, GU L 276
-del 20.10.2010, pag. 33.
+modificato in ultimo dal regolamento (UE) n. 1385/2013,
+GU L 354 del 28.12.2013, pag. 86.
 Regolamento (UE) n. 142/2011 della Commissione, del
 25 febbraio 2011, recante disposizioni di applicazione del
 regolamento (CE) n. 1069/2009 del Parlamento europeo e del
@@ -1008,8 +1008,8 @@ Consiglio, del 21 ottobre 2009, recante norme sanitarie relative
 ai sottoprodotti di origine animale e ai prodotti derivati non
 destinati al consumo umano e che abroga il regolamento (CE)
 n. 1774/2002 (regolamento sui sottoprodotti di origine animale), GU L 300 del 14.11.2009, pag. 1;
-modificato in ultimo dalla direttiva 2010/63/UE, GU L 276 del
-20.10.2010, pag. 33.
+modificato in ultimo dal regolamento (UE) n. 1385/2013,
+GU L 354 del 28.12.2013, pag. 86.
 
 14
 
@@ -1023,12 +1023,13 @@ Testo normativo dell’UE
 
 Regolamento (UE) n. 142/2011 della Commissione, del
 25 febbraio 2011, recante disposizioni di applicazione del
-regolamento (CE) n. 1069/2009 del Parlamento europeo e del
-Consiglio recante norme sanitarie relative ai sottoprodotti di
-origine animale e ai prodotti derivati non destinati al consumo
-umano, e della direttiva 97/78/CE del Consiglio per quanto
-riguarda taluni campioni e articoli non sottoposti a controlli
-veterinari alla frontiera, GU L 54 del 26.2.2011, pag. 1;
+regolamento (CE) n. 1069/2009 del Parlamento europeo e
+del Consiglio recante norme sanitarie relative ai sottoprodotti
+di origine animale e ai prodotti derivati non destinati al
+consumo umano, e della direttiva 97/78/CE del Consiglio per
+quanto riguarda taluni campioni e articoli non sottoposti a
+controlli veterinari alla frontiera, GU L 54 del 26.2.2011,
+pag. 1;
 modificato in ultimo dal regolamento (UE) n. 717/2013,
 GU L 201 del 26.7.2013, pag. 31.
 22. pesci, molluschi, crostacei d’acquacoltura e prodotti
@@ -1084,7 +1085,6 @@ europeo e del Consiglio (CE) n. 854/2004 e (CE) n. 882/2004,
 deroga al regolamento (CE) n. 852/2004 del Parlamento
 europeo e del Consiglio e modifica dei regolamenti (CE)
 n. 853/2004 e (CE) n. 854/2004, GU L 338 del 22.12.2005,
-pag. 27;
 
 15
 
@@ -1096,6 +1096,7 @@ Produzione agricola
 
 Testo normativo dell’UE
 
+pag. 27;
 modificato in ultimo dal regolamento di esecuzione (UE)
 n. 1012/2012, GU L 306 del 6.11.2012, pag. 1.
 25. sperma, ovuli ed
@@ -1411,6 +1412,7 @@ per usi esterni alla catena dei mangimi secondo l’allegato XV
 del regolamento (UE) n. 142/2011
 
 22
+
 23
 
 valido dal
@@ -1430,7 +1432,8 @@ valido fino al
 4.3.2011
 
 Introdotto dal n. II dell’O del DFI del 27 ago. 2008 (RU 2008 4443). Nuovo testo giusta il
-n. I cpv. 2 dell’O dell’UFV del 22 apr. 2013, in vigore dal 26 apr. 2013 (RU 2013 1263).
+n. I cpv. 2 dell’O dell’USAV del 22 apr. 2013, in vigore dal 26 apr. 2013 (RU 2013
+1263).
 Regolamento (UE) n. 142/2011 della Commissione, del 25 feb. 2011, recante disposizioni
 di applicazione del regolamento (CE) n. 1069/2009 del Parlamento europeo e del
 Consiglio recante norme sanitarie relative ai sottoprodotti di origine animale e ai prodotti
@@ -1566,7 +1569,7 @@ ex 1902
 24
 
 Introdotto dal n. II dell’O del DFI dell’8 apr. 2009 (RU 2009 1619). Aggiornato dal n. I
-dell’O dell’UFV del 26 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 2129).
+dell’O dell’USAV del 26 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 2129).
 
 Estratti di malto e preparazioni
 alimentari di farine, semole, semolini,
