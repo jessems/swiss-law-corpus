@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140101-fr-pdf-a.pdf"
+version: "2014-01-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140110/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140110-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 1er janvier 2014)
+du 16 mai 2007 (Etat le 10 janvier 2014)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -267,17 +267,18 @@ modifiée en dernier lieu par la décision d’exécution
 
 4
 
-Nouvelle teneur selon le ch. I al. 1 de l’O de l’OVF du 9 nov. 2010 (RO 2010 5097).
-Mise à jour selon le ch. I des O de l’OVF du 29 déc. 2011 (RO 2012 375), du
+Nouvelle teneur selon le ch. I al. 1 de l’O de l’OSAV du 9 nov. 2010 (RO 2010 5097).
+Mise à jour selon le ch. I des O de l’OSAV du 29 déc. 2011 (RO 2012 375), du
 16 janv. 2012 (RO 2012 461), le ch. II de l’O du DFI du 13 fév. 2012 (RO 2012 807), le
-ch. I des O de l’OVF du 29 mars 2012 (RO 2012 1607), du 16 mai 2012 (RO 2012 2857),
-du 11 juin 2012 (RO 2012 3469), des 16 et 29 nov. 2012 (RO 2012 6439 6883), du
-28 fév. 2013 (RO 2013 801), du 26 mars 2013 (RO 2013 1061), du 5 juin 2013
-(RO 2013 1755), du 26 juin 2013 (RO 2013 2129), du 15 juil. 2013 (RO 2013 2343),
-du 6 août 2013 (RO 2013 2487), du 14 août 2013 (RO 2013 2697), du 21 août 2013
-(RO 2013 2783), du 30 sept. 2013 (RO 2013 3265), du 6 nov. 2013 (RO 2013 4005), du
-11 nov. 2013 (RO 2013 4089), du 13 nov. 2013 (RO 2013 4093), du 11 déc. 2013
-(RO 2013 5345) et du 12 déc. 2013, en vigueur depuis le 17 déc. 2013 (RO 2013 5491).
+ch. I des O de l’OSAV du 29 mars 2012 (RO 2012 1607), du 16 mai 2012
+(RO 2012 2857), du 11 juin 2012 (RO 2012 3469), des 16 et 29 nov. 2012
+(RO 2012 6439 6883), du 28 fév. 2013 (RO 2013 801), du 26 mars 2013 (RO 2013 1061),
+du 5 juin 2013 (RO 2013 1755), du 26 juin 2013 (RO 2013 2129), du 15 juil. 2013
+(RO 2013 2343), du 6 août 2013 (RO 2013 2487), du 14 août 2013 (RO 2013 2697), du
+21 août 2013 (RO 2013 2783), du 30 sept. 2013 (RO 2013 3265), du 6 nov. 2013
+(RO 2013 4005), du 11 nov. 2013 (RO 2013 4089), du 13 nov. 2013 (RO 2013 4093), du
+11 déc. 2013 (RO 2013 5345), du 12 déc. 2013 (RO 2013 5491) et du 7 janv. 2014, en
+vigueur depuis le 10 janv. 2014 (RO 2014 203).
 
 916.443.106
 
@@ -465,16 +466,17 @@ Conseil du 21 octobre 2009 établissant des règles sanitaires
 applicables aux sous-produits animaux et produits dérivés non
 destinés à la consommation humaine et abrogeant le règlement
 (CE) no 1774/2002 (règlement relatif aux sous-produits animaux), JO L 300 du 14.11.2009, p. 1;
-modifié en dernier lieu par la directive 2010/63/UE,
-JO L 276 du 20.10.2010, p. 33.
-Règlement (UE) no 142/2011 de la Commission du 25 février
-2011 portant application du règlement (CE) no 1069/2009 du
-Parlement européen et du Conseil établissant des règles sanitaires applicables aux sous-produits animaux et produits dérivés
-non destinés à la consommation humaine et portant application
-de la directive 97/78/CE du Conseil en ce qui concerne certains
-échantillons et articles exemptés des contrôles vétérinaires
-effectués aux frontières en vertu de cette directive, JO L 54 du
-26.2.2011, p. 1;
+modifié en dernier lieu par le règlement (UE) no 1385/2013,
+JO L 354 du 28.12.2013, p. 86.
+Règlement (UE) no 142/2011 de la Commission du
+25 février 2011 portant application du règlement (CE)
+no 1069/2009 du Parlement européen et du Conseil établissant
+des règles sanitaires applicables aux sous-produits animaux et
+produits dérivés non destinés à la consommation humaine et
+portant application de la directive 97/78/CE du Conseil en ce
+qui concerne certains échantillons et articles exemptés des
+contrôles vétérinaires effectués aux frontières en vertu de cette
+directive, JO L 54 du 26.2.2011, p. 1;
 modifié en dernier lieu par le règlement (UE) no 717/2013,
 JO L 201 du 26.7.2013, p. 31.
 Décision 2007/453/CE de la Commission du 29 juin 2007
@@ -1040,8 +1042,8 @@ du Conseil du 21 octobre 2009 établissant des règles sanitaires
 applicables aux sous-produits animaux et produits dérivés non
 destinés à la consommation humaine et abrogeant le règlement
 (CE) no 1774/2002 (règlement relatif aux sous-produits animaux), JO L 300 du 14.11.2009, p. 1;
-modifié en dernier lieu par la directive 2010/63/UE, JO L 276
-du 20.10.2010, p. 33.
+modifié en dernier lieu par le règlement (UE) no 1385/2013,
+JO L 354 du 28.12.2013, p. 86.
 Règlement (UE) no 142/2011 de la Commission du
 25 février 2011 portant application du règlement (CE)
 no 1069/2009 du Parlement européen et du Conseil établissant
