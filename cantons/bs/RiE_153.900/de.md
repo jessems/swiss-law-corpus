@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 153.900"
 title: "Reglement betreffend die Benützung der Dokumentationsstelle Riehen"
 lang: "de"
-version: "2007-01-18"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20153.900/versions/2720/show_as_json"
+version: "2014-01-12"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20153.900/versions/2819/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4823"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ RiE 153.900
 
 Reglement betreffend die Benützung der Dokumentationsstelle Riehen (Benützungsreglement Dokumentationsstelle)
 
-Vom 12. Dezember 2006 (Stand 18. Januar 2007)
+Vom 12. Dezember 2006 (Stand 12. Januar 2014)
 
 Der Gemeinderat Riehen,
 
@@ -25,7 +25,7 @@ erlässt
 
 ###### § 1 Aufgaben der Dokumentationsstelle
 
-<sup>1</sup> Die Dokumentationsstelle besteht aus dem Gemeindearchiv und dem Historischen Grundbuch und bildet ein öffentlich zugängliches Informationszentrum.
+<sup>1</sup> Die Dokumentationsstelle besteht aus dem Gemeindearchiv, dem Historischen Grundbuch sowie dem Historischen Spitalarchiv Riehen und bildet ein öffentlich zugängliches Informationszentrum. \*
 
 <sup>2</sup> Sie hat folgende Aufgaben:
 
@@ -50,7 +50,7 @@ erlässt
 
 ###### § 3 Höherrangiges Recht
 
-<sup>1</sup> Das kantonale Archivgesetz und das kantonale Datenschutzgesetz bleiben vorbehalten.
+<sup>1</sup> Das kantonale Archivgesetz und das kantonale Informations- und Datenschutzgesetz bleiben vorbehalten. \*
 
 # II. Benützung der Dokumentationsstelle
 
@@ -60,7 +60,7 @@ erlässt
 
 <sup>2</sup> Die zur Einsicht gewünschten Unterlagen sind in der Regel im Voraus zu bestellen. 3 Für die Ausleihe von Unterlagen gilt § 6.
 
-<sup>3</sup> Für die Ausleihe von Unterlagen gilt § 6.
+<sup>3</sup> Archivgut kann von öffentlichen Organen ausgeliehen werden. \*
 
 <sup>4</sup> Die ordentliche Benützung der Dokumentationsstelle ist in der Regel unentgeltlich. Vorbehalten bleiben die Gebührenregelungen in den §§ 11 bis 13.
 
@@ -74,7 +74,25 @@ erlässt
 
 <sup>3</sup> Beziehen sich Unterlagen nach ihrer Zweckbestimmung oder ihrem wesentlichen Inhalt nach auf eine natürliche Person, dürfen sie erst 10 Jahre nach deren Tod benützt werden. Ist das Todesdatum nicht bekannt oder nur mit unverhältnismässigem Aufwand zu eruieren, endet die Schutzfrist 100 Jahre nach der Geburt. Sind weder Todesnoch Geburtsdatum festzustellen, endet die Schutzfrist 80 Jahre nach Abschluss der Unterlagen.
 
-<sup>4</sup> Im Weiteren gelten die Bestimmungen gemäss § 10 Abs. 3 bis 6 des Archivgesetzes sinngemäss.
+<sup>4</sup> Im Weiteren gelten die Bestimmungen gemäss § 10 Abs. 3 bis 7 des Archivgesetzes sinngemäss. \*
+
+###### § 5a \* Einsicht in Akten des historischen Spitalarchivs
+
+<sup>1</sup> Für die Einsicht in Akten des historischen Spitalarchivs ist ein schriftliches Gesuch einzureichen.
+
+<sup>2</sup> Die Einsicht in medizinische Patientenakten kann nur gewährt werden, wenn entweder eine Einwilligung der betroffenen Person vorliegt oder bei Verstorbenen keine Ausschlussgründe gemäss den §§ 9 und 10 des Archivgesetzes dagegen sprechen. Dies gilt auch für Einsichtsgesuche von Angehörigen.
+
+<sup>3</sup> Die Einsicht kann in begründeten Fällen auch eingeschränkt werden.
+
+###### § 5b \* Forschungsprojekte
+
+<sup>1</sup> Für die Einsichtnahme in Archivgut für Forschungsprojekte ist ein schriftliches Gesuch einzureichen. Dem Gesuch ist eine schriftliche Umschreibung des Forschungsprojektes beizulegen.
+
+<sup>2</sup> Falls Personendaten bearbeitet werden sollen, richtet sich die Einsicht nach den §§ 9 und 10 des Archivgesetzes bzw. § 8 dieses Reglements.
+
+<sup>3</sup> Die verwendeten Personendaten sind zu anonymisieren oder zu pseudonymisieren, sobald es der Forschungszweck zulässt. Die Personendaten sind gegen den Zugriff von Dritten zu schützen.
+
+<sup>4</sup> Die Auswertung darf nur so bekannt gegeben werden, dass keine Rückschlüsse auf betroffene Personen möglich sind.
 
 ###### § 6 Benützung durch öffentliche Organe
 
@@ -98,9 +116,9 @@ erlässt
 
 ###### § 8 Einschränkungen der Benützung und der Ausleihe
 
-<sup>1</sup> Die Benützung oder Ausleihe von Unterlagen kann eingeschränkt oder verweigert werden, wenn durch deren Herausgabe
+<sup>1</sup> Die Benützung oder Ausleihe von Unterlagen kann eingeschränkt oder verweigert werden, wenn durch deren Herausgabe oder Einsicht \*
 
-- a) schutzwürdige öffentliche und private Interessen beeinträchtigt werden;
+- a) \* überwiegende schutzwürdige Interessen einer betroffenen Person oder Dritter beeinträchtigt werden;
 - b) ein unverhältnismässiger Verwaltungsaufwand entsteht;
 - c) Schäden an den Unterlagen entstehen können;
 - d) einschränkende Vereinbarungen mit den derzeitigen oder früheren Eigentümerinnen oder Eigentümern von Unterlagen privater Herkunft verletzt würden.
@@ -112,6 +130,8 @@ erlässt
 - a) vorsätzlich oder fahrlässig Unterlagen beschädigen;
 - b) wiederholt die Unterlagen in Unordnung bringen;
 - c) Auflagen der Dokumentationsstelle missachten.
+
+<sup>2</sup> Archivgut, für dessen Benützung die Schutzfrist nach § 10 Archivgesetz verkürzt wurde, darf ausschliesslich zu dem Zweck und zu den Bedingungen benützt werden, welche in der Bewilligungsverfügung der Dokumentationsstelle angegeben werden. Zuwiderhandlungen werden nach Strafgesetzbuch Art. 292 bestraft. \*
 
 ###### § 10 Rückgabe ausgeliehener Unterlagen
 
@@ -145,7 +165,7 @@ Format A3, farbig CHF 3
 
 <sup>1</sup> Für besondere Leistungen und Recherchieraufträge ab 1 Stunde stellt die Dokumentationsstelle CHF 60 pro Stunde in Rechnung.
 
-# IV. Rechtsmittel und Beizug der datenschutzberatenden Person
+# IV. Weitere Bestimmungen \*
 
 ###### § 14 Rechtsmittel
 
@@ -154,6 +174,16 @@ Format A3, farbig CHF 3
 ###### § 15 Differenzen zwischen der Dokumentationsstelle und der abliefernden Stelle
 
 <sup>1</sup> Treten in Fällen, in denen die Dokumentationsstelle eine Stellungnahme oder Zustimmung bei der abliefernden Stelle einholen muss, Differenzen auf, holt die Dokumentationsstelle bei der datenschutzberatenden Person eine Stellungnahme ein.
+
+###### § 15a \* Beizug von externen Fachpersonen
+
+<sup>1</sup> Die Dokumentationsstelle kann im Rahmen der Prüfung von Einsichtsgesuchen externe Fachpersonen zur Beurteilung beiziehen, insbesondere
+
+- a) bei Einsichtsgesuchen von Angehörigen in die Patientenakten Verstorbener,
+- b) bei Einsichtsgesuchen von Betroffenen in die eigenen Patientenakten,
+- c) bei Forschungsprojekten mit Patientenakten des Historischen Spitalarchiv Riehen.
+
+<sup>2</sup> Die Fachpersonen unterstehen den gleichen Geheimhaltungsbestimmungen wie die Mitarbeitenden der Dokumentationsstelle.
 
 # V. Schlussbestimmungen
 
@@ -172,12 +202,34 @@ KB 17.01.2007
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 12.12.2006 | 18.01.2007 | Erlass | Erstfassung | KB 17.01.2007 |
+| 07.01.2014 | 12.01.2014 | § 1 Abs. 1 | geändert | - |
+| 07.01.2014 | 12.01.2014 | § 3 Abs. 1 | geändert | - |
+| 07.01.2014 | 12.01.2014 | § 4 Abs. 3 | geändert | - |
+| 07.01.2014 | 12.01.2014 | § 5 Abs. 4 | geändert | - |
+| 07.01.2014 | 12.01.2014 | § 5a | eingefügt | - |
+| 07.01.2014 | 12.01.2014 | § 5b | eingefügt | - |
+| 07.01.2014 | 12.01.2014 | § 8 Abs. 1 | geändert | - |
+| 07.01.2014 | 12.01.2014 | § 8 Abs. 1, lit. a) | geändert | - |
+| 07.01.2014 | 12.01.2014 | § 9 Abs. 2 | eingefügt | - |
+| 07.01.2014 | 12.01.2014 | Titel IV. | geändert | - |
+| 07.01.2014 | 12.01.2014 | § 15a | eingefügt | - |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 12.12.2006 | 18.01.2007 | Erstfassung | KB 17.01.2007 |
+| § 1 Abs. 1 | 07.01.2014 | 12.01.2014 | geändert | - |
+| § 3 Abs. 1 | 07.01.2014 | 12.01.2014 | geändert | - |
+| § 4 Abs. 3 | 07.01.2014 | 12.01.2014 | geändert | - |
+| § 5 Abs. 4 | 07.01.2014 | 12.01.2014 | geändert | - |
+| § 5a | 07.01.2014 | 12.01.2014 | eingefügt | - |
+| § 5b | 07.01.2014 | 12.01.2014 | eingefügt | - |
+| § 8 Abs. 1 | 07.01.2014 | 12.01.2014 | geändert | - |
+| § 8 Abs. 1, lit. a) | 07.01.2014 | 12.01.2014 | geändert | - |
+| § 9 Abs. 2 | 07.01.2014 | 12.01.2014 | eingefügt | - |
+| Titel IV. | 07.01.2014 | 12.01.2014 | geändert | - |
+| § 15a | 07.01.2014 | 12.01.2014 | eingefügt | - |
 
 [^1]: SG 153.800.
 [^2]: SG 153.600.
