@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "424.500"
 title: "Verordnung betreffend den Passerelle-Lehrgang und die Ergänzungsprüfungen für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/13998/de"
+version: "2014-01-12"
+source: "https://www.lexfind.ch/tolv/14002/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3381"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Ergänzungsprüfungen für die Zulassung von Inhaberinnen
 und Inhabern eines eidgenössischen
 Berufsmaturitätszeugnisses zu den universitären Hochschulen
 (Passerelleverordnung)
-Vom 21. Juni 2011 (Stand 1. August 2011)
+Vom 21. Juni 2011 (Stand 12. Januar 2014)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Reglement über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen der
 Schweizerischen Konferenz der kantonalen Erziehungsdirektoren
@@ -38,7 +38,8 @@ Hochschulen angeboten.
 Der Passerelle-Lehrgang bereitet Inhaberinnen und Inhaber eines
 Berufsmaturitätszeugnisses auf die Ergänzungsprüfungen für die Zulassung zu den universitären Hochschulen vor.
 3
-Die erfolgreich abgelegten Ergänzungsprüfungen berechtigen zusammen mit einem Berufsmaturitätszeugnis zur Zulassung zu den universitären Hochschulen.
+Die erfolgreich abgelegten Ergänzungsprüfungen berechtigen zusammen mit einem Berufsmaturitätszeugnis zur Zulassung zu den
+universitären Hochschulen.
 1
 
 § 2.
@@ -152,8 +153,7 @@ Prüfungen finden im darauf folgenden August/September statt.
 
 Lernkontrollen
 
-Während des Passerelle-Lehrgangs werden Lernkontrollen zur
-Überprüfung des Leistungsstandes der Studierenden durchgeführt.
+Während des Passerelle-Lehrgangs werden Lernkontrollen zur Überprüfung des Leistungsstandes der Studierenden durchgeführt.
 2
 Nicht absolvierte Lernkontrollen können nicht nachgeholt werden.
 1
@@ -183,13 +183,17 @@ Zu den Ergänzungsprüfungen am GKG werden Studierende zugelassen, welche den ga
 und den Unterricht regelmässig besucht haben.
 1
 
-§ 14.
+§ 14. 3)
 
-Wiederholung
+Wiederholung der Ergänzungsprüfungen
 
-Wer die Ergänzungsprüfungen nicht besteht, kann den PasserelleLehrgang einmal in allen oder nur in den nicht bestandenen Fächern
-wiederholen.
+Ergänzungsprüfungen können einmal wiederholt werden. Prüfungen
+in Fächern, in denen beim ersten Versuch mindestens die Note 5 erreicht wurde, müssen nicht wiederholt werden.
 1
+
+3)
+
+§ 14 in der Fassung des RRB vom 7. 1. 2014 (wirksam seit 12. 1. 2014).
 
 3
 
@@ -200,9 +204,8 @@ Berufsmaturitäten
 
 Kosten
 
-Die Studien- und Prüfungsgebühren richten sich nach der Kursgeldverordnung für den Passerelle-Lehrgang des Kantons Basel-Stadt.
-Die Studierenden haben ausserdem für Lehrmittel und Schulmaterial
-aufzukommen.
+Die Studien- und Prüfungsgebühren richten sich nach der Kursgeldverordnung für den Passerelle-Lehrgang des Kantons Basel-Stadt. Die
+Studierenden haben ausserdem für Lehrmittel und Schulmaterial aufzukommen.
 1
 
 § 16.
