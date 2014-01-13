@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/31"
 title: "Loi fédérale du 28 septembre 2012 sur l'assistance administrative internationale en matière fiscale (Loi sur l'assistance administrative fiscale, LAAF)"
 short: "LAAF"
 lang: "fr"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/31/20130201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-31-20130201-fr-pdf-a.pdf"
+version: "2014-01-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/31/20140114/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-31-20140114-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ en matière fiscale
 672.5
 
 (Loi sur l’assistance administrative fiscale, LAAF)
-du 28 septembre 2012 (Etat le 1er février 2013)
+du 28 septembre 2012 (Etat le 14 janvier 2014)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 173, al. 2, de la Constitution1,
@@ -40,10 +40,9 @@ a.
 
 conventions contre les doubles impositions;
 
-b.
+b.3
 
-en vertu d’autres conventions internationales qui prévoient un échange de
-renseignements en matière fiscale.
+autres conventions internationales qui prévoient un échange de renseignements en matière fiscale.
 
 2 Les dispositions dérogatoires de la convention applicable dans les cas d’espèces
 
@@ -72,6 +71,8 @@ RO 2013 231
 RS 101
 2
 FF 2011 5771
+3
+Erratum de la CdR de l’Ass. féd. du 13 nov. 2013, publié le 14 janv. 2014 (RO 2014 155).
 
 1
 
@@ -96,7 +97,7 @@ Droit de procédure applicable
 1 Pour
 
 autant que la présente loi n’en dispose autrement, la loi fédérale du
-20 décembre 1968 sur la procédure administrative (PA)3 est applicable.
+20 décembre 1968 sur la procédure administrative (PA)4 est applicable.
 
 2 L’art. 22a, al. 1, PA sur les féries n’est pas applicable.
 
@@ -117,7 +118,7 @@ applicable.
 demande et qu’aucune réglementation ne peut être déduite de la convention, la
 demande devra comprendre les informations suivantes:
 
-3
+4
 
 2
 
@@ -152,15 +153,15 @@ requérant, de sorte que, si les renseignements demandés relevaient de la
 compétence de l’Etat requérant, l’autorité requérante pourrait les obtenir en
 vertu de son droit ou dans le cadre normal de ses pratiques administratives;
 
-g.
-
-la déclaration précisant que l’Etat requérant a utilisé tous les moyens disponibles en vertu de sa procédure fiscale nationale.
-
 RS 172.021
 
 Loi sur l’assistance administrative fiscale
 
+g.
+
 672.5
+
+la déclaration précisant que l’Etat requérant a utilisé tous les moyens disponibles en vertu de sa procédure fiscale nationale.
 
 3 Lorsque ces conditions ne sont pas remplies, l’AFC en informe l’autorité requé-
 
@@ -211,7 +212,7 @@ d’assister aux actes de procédure exécutés en Suisse.
 5 Les frais engendrés par la recherche de renseignements ne sont pas remboursés.
 6 Les avocats qui sont autorisés à pratiquer la représentation en justice aux termes de
 
-la loi du 23 juin 2000 sur les avocats (LLCA)4 peuvent refuser de remettre des
+la loi du 23 juin 2000 sur les avocats (LLCA)5 peuvent refuser de remettre des
 documents et des informations qui sont couverts par le secret professionnel.
 Art. 9
 
@@ -221,10 +222,7 @@ Obtention de renseignements auprès de la personne concernée
 
 limitée ou illimitée qu’elle lui remette les renseignements vraisemblablement pertinents pour pouvoir répondre à la demande d’assistance administrative. Elle lui fixe
 un délai pour ce faire.
-2 Elle informe la personne concernée du contenu de la demande dans la mesure où
-
-cela est nécessaire à l’obtention de renseignements.
-4
+5
 
 RS 935.61
 
@@ -234,6 +232,9 @@ RS 935.61
 
 Double imposition
 
+2 Elle informe la personne concernée du contenu de la demande dans la mesure où
+
+cela est nécessaire à l’obtention de renseignements.
 3 La
 
 personne concernée doit remettre tous les renseignements pertinents en sa
@@ -346,7 +347,7 @@ assistent l’AFC dans l’exécution des mesures de contrainte.
 des mesures de contrainte.
 7 Au surplus, les art. 42 et 45 à 50, al. 1 et 2, de la loi fédérale du 22 mars 1974 sur
 
-le droit pénal administratif5 sont applicables.
+le droit pénal administratif6 sont applicables.
 Art. 14
 
 Information des personnes habilitées à recourir
@@ -363,8 +364,7 @@ autres personnes dont elle peut supposer, sur la base du dossier, qu’elles son
 liée à l’étranger, l’AFC invite le détenteur des renseignements à faire désigner par
 cette personne un représentant en Suisse autorisé à recevoir des notifications. Elle lui
 fixe un délai pour ce faire.
-
-5
+6
 
 RS 313.0
 
@@ -396,7 +396,7 @@ les pièces.
 
 secret sur la procédure ou sur certaines pièces du dossier, l’AFC peut, à sa demande,
 refuser à une personne habilitée à recourir la consultation des pièces en application
-de l’art. 27 PA6 ainsi que le droit d’être entendu en application de l’art. 30, al. 2, PA.
+de l’art. 27 PA7 ainsi que le droit d’être entendu en application de l’art. 30, al. 2, PA.
 
 Section 4
 
@@ -431,10 +431,8 @@ pertinents. Elle les extrait ou les rend anonymes.
 l’étranger par l’intermédiaire du représentant autorisé à recevoir des notifications.
 Lorsqu’aucun représentant n’a été désigné, elle notifie la décision par publication
 dans la Feuille fédérale.
-4 Elle informe simultanément les administrations fiscales cantonales concernées de
 
-la décision finale et de son contenu.
-6
+7
 
 6
 
@@ -442,9 +440,12 @@ RS 172.021
 
 Loi sur l’assistance administrative fiscale
 
-Art. 18
-
 672.5
+
+4 Elle informe simultanément les administrations fiscales cantonales concernées de
+
+la décision finale et de son contenu.
+Art. 18
 
 Frais
 
@@ -476,7 +477,7 @@ mesures de contrainte, est immédiatement exécutoire et ne peut faire l’objet
 recours qu’avec la décision finale.
 2 Ont qualité pour recourir la personne concernée ainsi que les autres personnes qui
 
-remplissent les conditions prévues à l’art. 48 PA7.
+remplissent les conditions prévues à l’art. 48 PA8.
 3 Le recours a un effet suspensif. L’art. 55, al. 2 à 4, PA est applicable.
 4 En principe, il n’y a qu’un seul échange d’écritures.
 5 Au surplus, les dispositions de la procédure fédérale sont applicables.
@@ -499,7 +500,16 @@ donne son consentement après examen. Lorsque les renseignements obtenus sont
 destinés à être transmis à des autorités pénales, l’AFC les donne en accord avec
 l’Office fédéral de la justice.
 
+8
+
+RS 172.021
+
+7
+
+672.5
 Art. 21
+
+Double imposition
 
 Utilisation des renseignements pour la mise en œuvre
 du droit fiscal suisse
@@ -507,16 +517,6 @@ du droit fiscal suisse
 1 Seuls les renseignements transmis à l’autorité requérante peuvent être utilisés pour
 
 mettre en œuvre le droit fiscal suisse.
-7
-
-RS 172.021
-
-7
-
-672.5
-
-Double imposition
-
 2 Les renseignements bancaires ne peuvent être utilisés que s’ils eussent pu être
 
 obtenus sur la base de la législation suisse.
@@ -562,35 +562,34 @@ Art. 23
 Modification du droit en vigueur
 
 La modification du droit en vigueur est réglée en annexe.
+
+8
+
+Loi sur l’assistance administrative fiscale
+
 Art. 24
+
+672.5
 
 Disposition transitoire
 
 Les dispositions d’exécution fondées sur l’arrêté fédéral du 22 juin 1951 concernant
 l’exécution des conventions internationales conclues par la Confédération en vue
-d’éviter les doubles impositions8 demeurent applicables aux demandes d’assistance
+d’éviter les doubles impositions9 demeurent applicables aux demandes d’assistance
 administrative déposées avant l’entrée en vigueur de la présente loi.
-8
-
-8
-
-RS 672.2
-
-Loi sur l’assistance administrative fiscale
-
 Art. 25
-
-672.5
 
 Entrée en vigueur
 
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er février 20139
+Date de l’entrée en vigueur: 1er février 201310
 
 9
+10
 
+RS 672.2
 ACF du 16 janv. 2013
 
 9
@@ -603,9 +602,9 @@ Annexe
 (art. 23)
 
 Modification du droit en vigueur
-…10
+…11
 
-10
+11
 
 10
 
