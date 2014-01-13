@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1958/335_341_347"
 title: "Legge federale del 20 dicembre 1957 sulle ferrovie (Lferr)"
 short: "Lferr"
 lang: "it"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/335_341_347/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1958-335_341_347-20130701-it-pdf-a.pdf"
+version: "2014-01-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/335_341_347/20140114/it/pdf-a/fedlex-data-admin-ch-eli-cc-1958-335_341_347-20140114-it-pdf-a.pdf"
 format: "pdf"
 ---
 
