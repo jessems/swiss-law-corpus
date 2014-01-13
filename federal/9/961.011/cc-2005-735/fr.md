@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/735"
 title: "Ordonnance du 9 novembre 2005 sur la surveillance des entreprises d'assurance privées (Ordonnance sur la surveillance, OS)"
 short: "OS"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/735/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-735-20130101-fr-pdf-a.pdf"
+version: "2014-01-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/735/20140114/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-735-20140114-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -87,7 +87,7 @@ n’exercent leur activité de réassurance que pour les risques de ces entrepri
 2 L’Autorité fédérale de surveillance des marchés financiers (FINMA) peut déclarer
 
 les art. 41 à 53 applicables lorsqu’une captive de réassurance comporte une structure
-de risques complexe ou des risques financiers considérables. 5
+de risques complexe ou des risques financiers considérables.5
 
 Titre 2
 Chapitre 1
@@ -152,7 +152,7 @@ Nouvelle expression selon le ch. 11 de l’annexe à l’O du 15 oct. 2008 sur l
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.161). Il a été tenu compte
 de cette mod. dans tout le texte.
 
-Ordonnance sur la surveillance
+O sur la surveillance
 
 961.011
 
@@ -188,7 +188,7 @@ Principe
 
 plusieurs risques, la branche ou le risque exigeant le montant le plus élevé est pris en
 considération pour la fixation du capital minimum.
-2 ...7
+2 …7
 
 Art. 7
 
@@ -298,7 +298,7 @@ d’assurance.
 
 4
 
-Ordonnance sur la surveillance
+O sur la surveillance
 
 Art. 13
 
@@ -368,7 +368,7 @@ f.
 40 000 francs pour les branches d’assurance B9 et B17.
 
 Nouvelle teneur selon le ch. II 11 de l’annexe à l’O du 22 août 2007 sur la surveillance de
-la révision (RS 221.302.3).
+la révision (RO 2007 3989).
 
 5
 
@@ -449,7 +449,7 @@ e.
 
 le transfert volontaire du portefeuille d’assurance suisse.
 
-Ordonnance sur la surveillance
+O sur la surveillance
 
 Art. 18
 
@@ -482,7 +482,7 @@ Activités à l’étranger
 
 uniquement à l’étranger, doit prouver qu’elle possède l’autorisation d’exercer une
 activité d’assurance dans l’Etat où elle a son siège et que la FINMA de cet Etat a
-approuvé son établissement en Suisse. 9
+approuvé son établissement en Suisse.9
 2 Les dispositions concernant le mandataire général s’appliquent par analogie.
 
 Titre 3
@@ -519,7 +519,7 @@ compte (capital porteur de risques).
 9
 
 Nouvelle teneur selon le ch. 11 de l’annexe à l’O du 15 oct. 2008 sur les audits des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.161).
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
 
 7
 
@@ -590,7 +590,7 @@ a.
 on multiplie 4 % des provisions mathématiques des assurances pour lesquelles l’entreprise d’assurance assume un risque de placement par le facteur de
 réassurance applicable à ces assurances;
 
-Ordonnance sur la surveillance
+O sur la surveillance
 
 b.
 
@@ -721,7 +721,7 @@ cours au début du dernier exercice, ce rapport ne pouvant pas être supérieur 
 
 10
 
-Ordonnance sur la surveillance
+O sur la surveillance
 
 Art. 31
 
@@ -870,7 +870,7 @@ provision mathématique zillmérisée au taux de zillmérisation égal au charge
 la zillmérisation est possible; cette différence ne pourra toutefois excéder
 3,5 % de la différence entre la somme d’assurance et la provision mathé-
 
-Ordonnance sur la surveillance
+O sur la surveillance
 
 961.011
 
@@ -1016,7 +1016,7 @@ possible des engagements actuariels.
 
 14
 
-Ordonnance sur la surveillance
+O sur la surveillance
 
 961.011
 
@@ -1148,7 +1148,7 @@ al. 2, qui ne peut être pris en compte qu’à concurrence de 50 % du capital d
 
 16
 
-Ordonnance sur la surveillance
+O sur la surveillance
 
 961.011
 
@@ -1302,7 +1302,7 @@ situation de risques de l’entreprise d’assurance.
 
 18
 
-Ordonnance sur la surveillance
+O sur la surveillance
 
 Titre 4
 Chapitre 1
@@ -1465,7 +1465,7 @@ Pour calculer les provisions techniques, l’entreprise d’assurance recourt au
 biométriques utilisées pour la tarification ou des bases plus prudentes.
 20
 
-Ordonnance sur la surveillance
+O sur la surveillance
 
 Art. 62
 
@@ -1627,7 +1627,7 @@ g.
 les autres provisions techniques, qui doivent être désignées avec exactitude
 et dont le but doit être décrit.
 
-Ordonnance sur la surveillance
+O sur la surveillance
 
 Chapitre 2
 Section 1
@@ -1777,7 +1777,7 @@ l’étranger.
 
 24
 
-Ordonnance sur la surveillance
+O sur la surveillance
 
 Art. 78
 
@@ -1816,9 +1816,11 @@ Biens admis
 
 1 Les biens suivants peuvent être affectés à la fortune liée:
 
+10
+
 a.
 
-le numéraire, notamment les avoirs sur compte de chèques postaux et en
+le numéraire, notamment les avoirs sur compte de chèques postaux10 et en
 banque, les dépôts à terme et autres placements sur le marché monétaire;
 
 b.
@@ -1859,24 +1861,29 @@ i.
 
 les instruments financiers dérivés utilisés à des fins de garantie et n’exerçant
 aucun effet de levier sur la fortune liée, si les sous-jacents sont affectés à la
-fortune liée à une valeur d’affectation tenant compte des variations du marché;
 
-j.
+Suite à l’ACF du 7 juin 2013 transformant l’établissement de la Poste en une société
+anonyme de droit public et PostFinance en une société anonyme de droit privé dès le
+26 juin 2013, le renvoi au compte de chèques postaux est sans objet (FF 2013 4153).
 
-les participations à des placements collectifs et à des fonds à investisseur
-unique.
 25
 
 961.011
 
 Assurance privée
 
+fortune liée à une valeur d’affectation tenant compte des variations du marché;
+j.
+
+les participations à des placements collectifs et à des fonds à investisseur
+unique.
+
 2 Dans certaines limites et à certaines conditions, les instruments financiers dérivés
 
 destinés à préparer des acquisitions, à augmenter le revenu ou à garantir des flux de
 paiement découlant des réserves techniques peuvent être affectés à la fortune liée. La
 FINMA définit les limites et les conditions.
-Art. 8010
+Art. 8011
 Art. 81
 
 Biens admis pour les assurances vie liées à des participations
@@ -1885,7 +1892,7 @@ Biens admis pour les assurances vie liées à des participations
 
 d’assurance A2.1, A2.2 et A2.3 ne peut être constituée que de parts de placements
 collectifs ouverts soumis à la loi du 23 juin 2006 sur les placement collectifs de
-capitaux11.12
+capitaux12.13
 2 La fortune liée pour la partie épargne des contrats d’assurance dans les branches
 
 A2.4, A2.5 et A2.6 peut être constituée de valeurs mentionnées à l’art. 79, aux
@@ -1922,16 +1929,22 @@ en tout temps négociables.
 2 Elle peut prendre en compte pour la fortune liée des participations à des fonds à
 
 investisseur unique dans la mesure où ceux-ci:
-
-10
+a.
 11
 12
+13
 
 26
 
-a.
-
 sont soumis à une surveillance effective;
+Abrogé par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4425).
+RS 951.31
+Nouvelle teneur selon le ch. 11 de l’annexe à l’O du 15 oct. 2008 sur les audits des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
+
+O sur la surveillance
+
+961.011
 
 b.
 
@@ -1942,13 +1955,6 @@ c.
 garantissent en tout temps la mainmise sur les placements individuels du
 fonds;
 
-Abrogé par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4425).
-RS 951.31
-Nouvelle teneur selon le ch. 11 de l’annexe à l’O du 15 oct. 2008 sur les audits des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.161).
-
-Ordonnance sur la surveillance
-
 d.
 
 effectuent des placements selon l’art. 79; et
@@ -1956,8 +1962,6 @@ effectuent des placements selon l’art. 79; et
 e.
 
 remplissent les conditions de l’art. 87.
-
-961.011
 
 3 L’organisation des placements collectifs et des fonds à investisseur unique est
 
@@ -2011,16 +2015,18 @@ si les biens affectés à la fortune liée:
 3 Elle peut tenir compte des résultats d’un contrôle opéré par les organes internes de
 
 l’entreprise d’assurance ou par des tiers qu’elle a mandatés. Pour contrôler les biens
-qui ne sont pas conservés par l’entreprise d’assurance elle-même, elle peut se fonder
-sur un inventaire établi par le dépositaire.
-4 Elle peut charger des tiers de tout ou partie du contrôle.
 
 27
 
 961.011
-Art. 86
 
 Assurance privée
+
+qui ne sont pas conservés par l’entreprise d’assurance elle-même, elle peut se fonder
+sur un inventaire établi par le dépositaire.
+4 Elle peut charger des tiers de tout ou partie du contrôle.
+
+Art. 86
 
 Conservation des biens
 
@@ -2073,7 +2079,14 @@ actions sont évaluées au maximum à leur valeur de marché.
 des papiers-valeurs à intérêt fixe peuvent être pris en compte, dans certaines limites
 et à certaines conditions, au maximum à la valeur obtenue selon la méthode scientifique ou linéaire d’amortissement des coûts. La FINMA définit les limites et les
 conditions.
+
+28
+
+O sur la surveillance
+
 Art. 89
+
+961.011
 
 Méthode d’amortissement des coûts
 
@@ -2083,12 +2096,6 @@ d’acquisition et la valeur de remboursement est comptabilisée à chaque boucl
 du bilan, sous forme d’amortissement ou de réévaluation, de manière que le titre
 conserve jusqu’à son échéance le rendement de la valeur d’acquisition (rendement à
 l’échéance).
-28
-
-Ordonnance sur la surveillance
-
-961.011
-
 2 Pour la méthode linéaire d’amortissement des coûts, la différence entre le prix
 d’acquisition et la valeur de remboursement est répartie sur la période qui reste à
 courir en sommes égales, à comptabiliser comme amortissement ou réévaluation à
@@ -2133,7 +2140,13 @@ nette d’inventaire.
 
 rent individuellement dans la fortune liée et sont évalués comme les placements
 directs selon la présente section.
+
+29
+
+961.011
 Art. 93
+
+Assurance privée
 
 Autres biens
 
@@ -2143,13 +2156,6 @@ comptables et les papiers-valeurs à taux d’intérêt variable et sans échéa
 peuvent être affectés au maximum à des valeurs du marché. S’ils ne sont pas cotés
 en bourse, ils sont affectés à une valeur obtenue selon une méthode d’évaluation
 usuelle sur le marché.
-
-29
-
-961.011
-
-Assurance privée
-
 2 Les autres biens, y compris les créances garanties par un gage immobilier et les
 
 dépôts à terme, sont évalués compte tenu de leur sûreté et de leur rendement, à une
@@ -2210,6 +2216,10 @@ b.
 
 une politique de couverture tenant compte des effets de la stratégie d’entreprise et comprenant une dotation en capital adéquate;
 
+O sur la surveillance
+
+961.011
+
 c.
 
 des procédures adéquates garantissant que la surveillance des risques est
@@ -2224,11 +2234,7 @@ e.
 un système de rapports internes pour déterminer, évaluer et contrôler les risques et les concentrations de risques, ainsi que les processus qui leur sont
 liés.
 
-Ordonnance sur la surveillance
-
 Art. 97
-
-961.011
 
 Documentation
 
@@ -2296,7 +2302,13 @@ ordonner la constitution d’un supplément au capital cible.
 
 survenus suite à la réalisation des risques opérationnels.
 
+31
+
+961.011
+
 Chapitre 2
+
+Assurance privée
 
 Actuaire responsable
 
@@ -2305,12 +2317,6 @@ Art. 99
 2 Sur demande, la FINMA peut aussi admettre comme preuve des qualifications
 
 professionnelles une formation spécialisée analogue liée à une expérience professionnelle de cinq ans au moins en tant qu’actuaire.
-31
-
-961.011
-
-Assurance privée
-
 3 L’actuaire responsable doit être familiarisé avec les spécificités suisses (législation,
 
 directives de surveillance, marché de l’assurance).
@@ -2357,7 +2363,14 @@ Limites d’engagement
 
 Les limites d’engagement sont fixées en fonction des capacités financières de
 l’entreprise d’assurance et de son organisation.
+
+32
+
+O sur la surveillance
+
 Art. 104
+
+961.011
 
 Analyse des risques
 
@@ -2373,13 +2386,6 @@ crédit.
 3 L’analyse des risques de marché et de crédit consiste entre autres à évaluer les
 
 positions ouvertes et à les comparer avec les limites d’engagement fixées.
-
-32
-
-Ordonnance sur la surveillance
-
-961.011
-
 4 Le résultat de l’analyse des risques est remis à la direction aussi souvent que la
 
 situation l’exige, mais au moins une fois par mois pour les risques de marché et au
@@ -2423,6 +2429,12 @@ Surveillance
 L’entreprise d’assurance adresse une fois par an à la FINMA un rapport sur les
 opérations en instruments financiers dérivés.
 
+33
+
+961.011
+
+Assurance privée
+
 Chapitre 4
 
 Présentation des comptes
@@ -2438,13 +2450,6 @@ déterminée ou d’après un plan d’amortissement au maximum à la valeur obt
 selon la méthode scientifique ou linéaire d’amortissement des coûts présentée à
 l’art. 89. Les produits structurés et les combinaisons d’instruments financiers comparables à des papiers-valeurs à intérêt fixe apparaissent au bilan au maximum à la
 valeur obtenue selon la méthode scientifique ou linéaire d’amortissement des coûts.
-
-33
-
-961.011
-
-Assurance privée
-
 2 Concernant les participations à des fonds à investisseur unique selon l’art. 82, al. 2,
 
 les dispositions du présent article s’appliquent aux placements directs de la fortune
@@ -2453,7 +2458,7 @@ du fonds.
 
 l’exception de ceux qui servent à garantir la partie épargne des contrats d’assurances
 conclus dans les branches d’assurance A2.1, A2.2 et A2.3, figurent dans le bilan
-conformément à l’art. 667, al. 1 et 2, du code des obligations13.
+conformément à l’art. 667, al. 1 et 2, du code des obligations14.
 4 Avec l’autorisation de la FINMA, l’entreprise d’assurance peut estimer les papiers-
 
 valeurs concernant les domaines d’activité à l’étranger selon les prescriptions du
@@ -2490,23 +2495,23 @@ compte dans l’évaluation.
 2 Pour évaluer les papiers-valeurs émis par des débiteurs domiciliés à l’étranger, les
 
 difficultés de transfert du capital ou des intérêts sont prises en considération.
+14
+
+34
+
+RS 220
+
+O sur la surveillance
+
+961.011
+
 3 Les valeurs calculées selon l’art. 110, al. 6 sont corrigées de façon appropriée en
 
 fonction du risque, en particulier en ce qui concerne la négociabilité, les frais
 d’annulation et d’exécution, le risque de crédit ou l’importance des positions propres
 par rapport au volume du marché.
 
-13
-
-34
-
-RS 220
-
-Ordonnance sur la surveillance
-
-961.011
-
-Chapitre 514 …
+Chapitre 515 …
 Art. 112 à 116
 
 Chapitre 6
@@ -2537,7 +2542,7 @@ droits et des obligations s’écartant fortement de la nature du contrat.
 
 2 Constitue également un abus le préjudice porté à une personne assurée ou à un
 
-ayant droit par une inégalité de traitement importante et juridiquement ou actuariellement injustifiable.15
+ayant droit par une inégalité de traitement importante et juridiquement ou actuariellement injustifiable.16
 Art. 118
 
 Prestations d’assurance avec délai d’attente
@@ -2549,26 +2554,26 @@ prestations.
 2 Cette disposition ne s’applique pas à la libération des primes ni aux prestations
 
 découlant de contrats d’assurance collective.
-Art. 119
 
-Versements dans des dépôts de primes
-
-La montant total des dépôts de primes que l’entreprise d’assurance gère pour un
-preneur d’assurance ne doit pas être supérieur au montant total des primes futures.
-
-14
 15
+16
 
 Abrogé par le ch. 11 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
-financiers, avec effet au 1er janv. 2009 (RS 956.161).
+financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
 Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4425).
 
 35
 
 961.011
+Art. 119
 
 Assurance privée
+
+Versements dans des dépôts de primes
+
+La montant total des dépôts de primes que l’entreprise d’assurance gère pour un
+preneur d’assurance ne doit pas être supérieur au montant total des primes futures.
 
 Titre 6
 Dispositions particulières à certaines branches d’assurance
@@ -2616,20 +2621,20 @@ d’assurés selon une procédure appropriée, reconnue par la FINMA.
 
 sées pour la tarification et les adapte au moins tous les dix ans, sur la base des
 connaissances les plus récentes.
+
+36
+
+O sur la surveillance
+
 Art. 123
+
+961.011
 
 Classes tarifaires et tarification empirique
 
 1 L’entreprise d’assurance ne peut répartir les risques assurés en classes tarifaires et
 
 appliquer la tarification selon le cours individuel des sinistres (tarification empirique) que si cela a été convenu dans le contrat avec le preneur d’assurance.
-
-36
-
-Ordonnance sur la surveillance
-
-961.011
-
 2 Les modifications de primes résultant d’un changement de classe tarifaire ou de
 
 l’application du tarif empirique ne sont autorisées que si les conditions régissant ce
@@ -2694,15 +2699,15 @@ d.
 l’intervalle de temps pendant lequel une augmentation peut être réclamée ou
 les événements qui ouvrent le droit à une augmentation.
 
-3 Les conditions de la garantie d’assurabilité sont mentionnées dans le plan d’exploi-
-
-tation.
-
 37
 
 961.011
 
 Assurance privée
+
+3 Les conditions de la garantie d’assurabilité sont mentionnées dans le plan d’exploi-
+
+tation.
 
 Section 2
 
@@ -2773,10 +2778,9 @@ d’assurance susceptibles d’être rachetés (prêts sur police).
 2 La somme des prêts sur police que l’entreprise d’assurance accorde à un preneur
 
 d’assurance ne peut excéder la valeur de rachat du contrat d’assurance.
-
 38
 
-Ordonnance sur la surveillance
+O sur la surveillance
 
 961.011
 
@@ -2913,7 +2917,7 @@ obligée dans le contrat collectif.
 
 40
 
-Ordonnance sur la surveillance
+O sur la surveillance
 
 961.011
 
@@ -3039,7 +3043,7 @@ fois à l’échéance de la première année d’assurance.
 
 42
 
-Ordonnance sur la surveillance
+O sur la surveillance
 
 Art. 142
 
@@ -3162,10 +3166,10 @@ des preneurs d’assurance (quote-part de distribution). La quote-part de distri
 comprend au moins 90 % des composantes (quote-part minimum).
 2 Si la composante épargne atteint 6 % ou plus de la réserve mathématique et que le
 taux minimum prévu à l’art. 15 de la loi fédérale du 25 juin 1982 sur la prévoyance
-professionnelle vieillesse, survivants et invalidité (LPP)16 correspond à deux tiers ou
+professionnelle vieillesse, survivants et invalidité (LPP)17 correspond à deux tiers ou
 moins de ce taux en pour-cent, les excédents sont répartis de la manière suivante:
 
-16
+17
 
 44
 
@@ -3183,7 +3187,7 @@ d’exploitation pour la constitution de provisions, selon l’art. 149, al. 1, 
 
 RS 831.40
 
-Ordonnance sur la surveillance
+O sur la surveillance
 
 961.011
 
@@ -3308,18 +3312,18 @@ du fonds d’excédents par année.
 2 Les parts d’excédents sont distribuées aux institutions de prévoyance en fonction
 
 de la part à la réserve mathématique, du cours des sinistres pour les risques assurés
-et des dépenses de gestion causées, tout en tenant compte de l’art. 68a LPP17.
+et des dépenses de gestion causées, tout en tenant compte de l’art. 68a LPP18.
 3 Pour des motifs particuliers, la FINMA peut prononcer des dérogations à la règle
 
 des deux tiers selon l’al. 1.
 
-17
+18
 
 46
 
 RS 831.40
 
-Ordonnance sur la surveillance
+O sur la surveillance
 
 Art. 154
 
@@ -3448,7 +3452,7 @@ b.
 
 aux litiges ou aux prétentions en rapport avec l’utilisation de navires de mer.
 
-Ordonnance sur la surveillance
+O sur la surveillance
 
 Art. 163
 
@@ -3577,7 +3581,7 @@ d’assurance de l’information demandée peut être préjudiciable à la perso
 
 50
 
-Ordonnance sur la surveillance
+O sur la surveillance
 
 Art. 169
 
@@ -3677,7 +3681,7 @@ aux serres, ainsi qu’aux vitrages et plantes de couche;
 g.
 
 aux installations nucléaires selon l’art. 3, let. d, de la loi fédérale du 21 mars
-2003 sur l’énergie nucléaire18.
+2003 sur l’énergie nucléaire19.
 
 2 Est réputé chantier de construction l’ensemble du terrain sur lequel se trouvent des
 
@@ -3696,7 +3700,7 @@ neige, les éboulements de rochers, les chutes de pierres et les glissements de 
 découvre les maisons dans le voisinage des choses assurées.
 3 Ne sont pas des dommages dus aux événements naturels:
 
-18
+19
 
 52
 
@@ -3726,7 +3730,7 @@ de vides créés artificiellement;
 
 RS 732.1
 
-Ordonnance sur la surveillance
+O sur la surveillance
 
 e.
 
@@ -3749,7 +3753,7 @@ b.
 
 les dommages dus aux tempêtes et à l’eau que subissent les bateaux lorsqu’ils se trouvent sur l’eau.
 
-Art. 17519
+Art. 17520
 
 Franchise
 
@@ -3792,7 +3796,7 @@ Suisse ont à verser en raison d’un événement assuré à un seul preneur d�
 dépassent 25 millions de francs, ces indemnités seront alors réduites à ce montant.
 Une réduction plus importante selon l’al. 2 demeure réservée.
 
-19
+20
 
 Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4425).
@@ -3807,7 +3811,7 @@ Assurance privée
 
 Suisse ont à verser en raison d’un événement assuré dépassent 1 milliard de francs,
 les indemnités revenant aux différents ayants droit seront réduites de sorte qu’elles
-ne dépassent pas ensemble ce montant.20
+ne dépassent pas ensemble ce montant.21
 3 Les indemnités pour meubles et immeubles ne sont pas additionnées.
 4 Des dommages qui surviennent en des moments et en des lieux distincts consti-
 
@@ -3854,14 +3858,14 @@ sinistres à régler par année de statistique) et la somme d’assurance, ainsi
 sinistres qui ont entraîné l’application d’une limitation des prestations selon l’art.
 176.
 
-20
+21
 
 54
 
 Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4425).
 
-Ordonnance sur la surveillance
+O sur la surveillance
 
 961.011
 
@@ -4012,7 +4016,7 @@ fournir une sûreté financière équivalente. La FINMA décide dans chaque cas 
 sûreté financière peut être considérée comme équivalente.
 56
 
-Ordonnance sur la surveillance
+O sur la surveillance
 
 961.011
 
@@ -4177,7 +4181,7 @@ contrat, la création, l’acquisition ou la vente d’une participation importa
 des entreprises du groupe.
 58
 
-Ordonnance sur la surveillance
+O sur la surveillance
 
 961.011
 
@@ -4328,7 +4332,7 @@ b.
 exclure certaines entreprises du calcul de la solvabilité du groupe, lorsque
 leur prise en compte serait inadéquate ou pourrait induire en erreur.
 
-Ordonnance sur la surveillance
+O sur la surveillance
 
 Art. 200
 
@@ -4385,7 +4389,7 @@ Art. 203
 
 Vérification externe
 
-1 Le groupe d’assurance mandate une société d’audit21. Celui-ci vérifie annuelle-
+1 Le groupe d’assurance mandate une société d’audit22. Celui-ci vérifie annuelle-
 
 ment que le groupe d’assurance respecte les obligations contenues dans la présente
 ordonnance et qu’il applique les processus de contrôle de risques décrits dans la
@@ -4395,10 +4399,10 @@ FINMA.
 
 personne, qualifiée et indépendante, effectue la vérification.
 
-21
+22
 
 Nouvelle expression selon le ch. 11 de l’annexe à l’O du 15 oct. 2008 sur les audits des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.161).
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
 
 61
 
@@ -4461,19 +4465,19 @@ b.
 exclure certaines entreprises du calcul de la solvabilité exigée, lorsqu’il
 serait inadéquat d’en tenir compte ou que cela pourrait induire en erreur.
 
-Ordonnance sur la surveillance
+O sur la surveillance
 
 961.011
 
 Titre 9
 ...
-Chapitre 122 …
+Chapitre 123 …
 Art. 207 et 208
 
-Chapitre 223 …
+Chapitre 224 …
 Art. 209 à 214
 
-Titre 1024
+Titre 1025
 
 …
 
@@ -4487,7 +4491,7 @@ Art. 216
 
 Dispositions transitoires
 
-1 et 2 …25
+1 et 2 …26
 3 D’éventuelles réserves d’évaluation selon l’art. 37, al. 2, let. c, constituées sur des
 
 papiers-valeurs à taux d’intérêt fixe peuvent être prises en compte pendant cinq dans
@@ -4498,19 +4502,19 @@ suivante à la fin de l’exercice.
 
 à 50), les dispositions suivantes s’appliquent:
 
-22
 23
 24
 25
+26
 
 Abrogé par le ch. 11 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
-financiers, avec effet au 1er janv. 2009 (RS 956.161).
+financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
 Abrogé par l’art. 38 al. 2 de l’O du 15 oct. 2008 sur les émoluments et les taxes de la
-FINMA, avec effet au 1er janv. 2009 (RS 956.122).
+FINMA, avec effet au 1er janv. 2009 (RO 2008 5343).
 Abrogé par le ch. 11 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
-financiers, avec effet au 1er janv. 2009 (RS 956.161).
+financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
 Abrogés par le ch. 11 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
-financiers, avec effet au 1er janv. 2009 (RS 956.161).
+financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
 
 63
 
@@ -4518,34 +4522,33 @@ financiers, avec effet au 1er janv. 2009 (RS 956.161).
 
 Assurance privée
 
-a. à c …26
+a. à c …27
 d.
 
 elles constituent le capital porteur de risques en couverture du capital cible
 dans le délai de cinq ans à compter de l’entrée en vigueur de la présente
 ordonnance;
 
-e. à h …27
-5 …28
+e. à h …28
+5 …29
 6 Au plus tard lors de la première information annuelle qui aura lieu après l’entrée en
 
 vigueur de la présente ordonnance en application de l’art. 130, let. e, l’entreprise
 d’assurance fournit aux preneurs d’assurance un avenant au contrat, contenant les
 détails de la participation aux excédents selon l’art. 130. Cet avenant doit correspondre aux données contenues dans le plan d’exploitation.
-7 à 9 …29
+7 à 9 …30
 10 Les entreprises d’assurance qui ne sont pas autorisées à exploiter des affaires
 d’assurance sur la vie et qui, à la date de l’entrée en vigueur de la présente ordonnance, avaient inclus le paiement d’une indemnité de décès dans des couvertures
 d’assurance avec des prestations limitées en cas d’accident, de maladie ou d’invalidité, comme par exemple l’assurance par abonnement à un périodique, peuvent
 maintenir cet arrangement concernant l’indemnité de décès jusqu’à l’échéance du
-contrat ou jusqu’à la survenance du cas d’assurance. Pour les caisses-maladie reconnues, l’art. 14 de l’ordonnance du 27 juin 1995 sur l’assurance-maladie30 est réservé.
-11 à 15 …31
+contrat ou jusqu’à la survenance du cas d’assurance. Pour les caisses-maladie reconnues, l’art. 14 de l’ordonnance du 27 juin 1995 sur l’assurance-maladie31 est réservé.
+11 à 15 …32
 16 Les art. 175 et 176, al. 2, s’appliquent aux contrats d’assurance en cours au
 moment de l’entrée en vigueur de la modification du 18 octobre 2006 et à ceux qui
-sont conclus après cette date.32
+sont conclus après cette date.33
 
-Art. 216a33
+Art. 216a34
 
-26
 27
 28
 29
@@ -4553,27 +4556,28 @@ Art. 216a33
 31
 32
 33
+34
 
 64
 
 Abrogées par le ch. 11 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
-financiers, avec effet au 1er janv. 2009 (RS 956.161).
+financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
 Abrogées par le ch. 11 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
-financiers, avec effet au 1er janv. 2009 (RS 956.161).
+financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
 Abrogé par le ch. 11 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
-financiers, avec effet au 1er janv. 2009 (RS 956.161).
+financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
 Abrogés par le ch. 11 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
-financiers, avec effet au 1er janv. 2009 (RS 956.161).
+financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
 RS 832.102
 Abrogés par le ch. 11 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
-financiers, avec effet au 1er janv. 2009 (RS 956.161).
+financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
 Introduit par le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4425).
 Introduit par le ch. II 11 de l’annexe à l’O du 22 août 2007 sur la surveillance de la
 révision (RS 221.302.3). Abrogé par le ch. 11 de l’annexe à l’O du 15 oct. 2008 sur les
-audits des marchés financiers, avec effet au 1er janv. 2009 (RS 956.161).
+audits des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
 
-Ordonnance sur la surveillance
+O sur la surveillance
 
 Art. 217
 
@@ -4586,57 +4590,56 @@ Les actes suivants sont abrogés:
 
 Arrêté du Conseil fédéral du 22 novembre 1978 concernant l’entrée en
 vigueur de la loi sur la surveillance des assurances et le maintien en vigueur
-de certains actes législatifs34;
+de certains actes législatifs35;
 
 2.
 
-Ordonnance du 19 novembre 1997 sur l’utilisation des instruments financiers dérivés par les institutions d’assurance35;
+Ordonnance du 19 novembre 1997 sur l’utilisation des instruments financiers dérivés par les institutions d’assurance36;
 
 3.
 
 Ordonnance du 11 septembre 1931 sur la surveillance des institutions
-d’assurance privées36;
+d’assurance privées37;
 
 4.
 
-Ordonnance du 11 février 1976 délimitant le champ d’application des dispositions sur la surveillance des assurances37;
+Ordonnance du 11 février 1976 délimitant le champ d’application des dispositions sur la surveillance des assurances38;
 
 5.
 
 Ordonnance du 3 décembre 1979 sur l’exercice d’activités étrangères à
-l’assurance par les institutions d’assurance privées38;
+l’assurance par les institutions d’assurance privées39;
 
 6.
 
-Arrêté du Conseil fédéral du 22 novembre 1955 sur l’assurance par abonnement à un périodique et l’assurance des acheteurs et de la clientèle39;
+Arrêté du Conseil fédéral du 22 novembre 1955 sur l’assurance par abonnement à un périodique et l’assurance des acheteurs et de la clientèle40;
 
 7.
 
-Ordonnance du 18 novembre 1992 sur l’assurance de la protection juridique40;
+Ordonnance du 18 novembre 1992 sur l’assurance de la protection juridique41;
 
 8.
 
 Ordonnance du 18 novembre 1992 sur l’assurance des dommages dus à des
-événements naturels41;
+événements naturels42;
 
 9.
 
-Ordonnance du 29 novembre 1993 sur l’assurance directe sur la vie42;
+Ordonnance du 29 novembre 1993 sur l’assurance directe sur la vie43;
 
 10. Ordonnance 8 septembre 1993 sur l’assurance directe autre que l’assurance
-sur la vie43;
-11. Ordonnance du 18 novembre 1992 sur la réserve d’équilibrage dans l’assurance-crédit44.
+sur la vie44;
+11. Ordonnance du 18 novembre 1992 sur la réserve d’équilibrage dans l’assurance-crédit45.
 Art. 218
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-34
 35
 36
-
 37
+
 38
 39
 40
@@ -4644,6 +4647,7 @@ La présente ordonnance entre en vigueur le 1er janvier 2006.
 42
 43
 44
+45
 
 [RO 1978 1856, 1985 885 art. 4, 1986 689 art. 6, 1988 116 ch. II al. 1 let. c]
 [RO 1998 84]
@@ -4670,6 +4674,7 @@ Assurance privée
 Annexe 1
 
 Branches d’assurance
+
 A.
 
 Assurance sur la vie
@@ -4720,18 +4725,20 @@ A7
 Opérations tontinières
 
 B.
-B1
-
-66
 
 Assurance dommages
+
+B1
+
 Accidents (y compris les accidents de travail et les maladies professionnelles)
 – prestations forfaitaires
 – prestations indemnitaires
 – combinaisons de prestations
 – personnes transportées
 
-Ordonnance sur la surveillance
+66
+
+O sur la surveillance
 
 B2
 
@@ -4859,7 +4866,7 @@ Protection juridique
 
 68
 
-Ordonnance sur la surveillance
+O sur la surveillance
 
 B18
 
@@ -4964,9 +4971,9 @@ avec répartition continue, les formules (2) et (4) sont confondues.
 
 961.011
 
-Ordonnance sur la surveillance
+O sur la surveillance
 
-Annexe 345
+Annexe 346
 
 Evaluation proche du marché
 1.
@@ -5019,7 +5026,7 @@ des flux de paiements futurs garantis contractuellement, escomptés avec une cou
 de l’intérêt sans risque en tenant compte des principes suivants:
 a.
 
-45
+46
 
 exhaustivité: tous les engagements sont évalués, en particulier les options et
 les garanties implicites et explicites, les points suivants devant être observés:
@@ -5027,7 +5034,6 @@ les garanties implicites et explicites, les points suivants devant être observ�
 options comme la durée ou du comportement des assurés,
 2. pour l’évaluation d’options intégrées dans les produits, comme les
 annulations, les options de rachat, les augmentations de couverture
-garanties et les transformations de contrats avec tarif garanti, il ne faut
 Mise à jour selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 7263).
 
@@ -5042,6 +5048,7 @@ Mise à jour selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er j
 
 Assurance privée
 
+garanties et les transformations de contrats avec tarif garanti, il ne faut
 pas se fonder exclusivement sur des preneurs d’assurance rationnels,
 mais il est possible de recourir à des données empiriques (par ex. probabilités d’exercice estimées) pour réaliser les modèles d’exercice des
 options. Dans tous les cas, il faut cependant prendre en considération la

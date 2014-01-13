@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/735"
 title: "Ordinanza del 9 novembre 2005 sulla sorveglianza delle imprese di assicurazione private (Ordinanza sulla sorveglianza, OS)"
 short: "OS"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/735/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-735-20130101-it-pdf-a.pdf"
+version: "2014-01-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/735/20140114/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-735-20140114-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sulla sorveglianza delle imprese di assicurazione private
 (Ordinanza sulla sorveglianza, OS)
-del 9 novembre 2005 (Stato 1° gennaio 2013)
+del 9 novembre 2005 (Stato 1° gennaio 2014)
 
 Il Consiglio federale svizzero,
 vista la legge del 17 dicembre 20041 sulla sorveglianza degli assicuratori (LSA);
@@ -142,10 +142,10 @@ dell’impresa di assicurazione assuntrice e dagli abusi.
 2
 
 Nuovo testo giusta il n. 11 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5363).
-Nuova espr. giusta il n. 11 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5363). Di detta modifica è tenuto conto in tutto il
+Nuova espr. giusta il n. 11 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5363). Di detta mod. è tenuto conto in tutto il
 presente testo.
 
-Ordinanza sulla sorveglianza
+O sulla sorveglianza
 
 961.011
 
@@ -281,7 +281,7 @@ assicurazione; in particolare bisogna garantire il possesso delle necessarie con
 
 4
 
-Ordinanza sulla sorveglianza
+O sulla sorveglianza
 
 961.011
 
@@ -430,7 +430,7 @@ e.
 
 il trasferimento volontario del portafoglio svizzero delle assicurazioni.
 
-Ordinanza sulla sorveglianza
+O sulla sorveglianza
 
 Art. 18
 
@@ -567,7 +567,7 @@ per le assicurazioni con una durata superiore a cinque anni, per le quali
 l’impresa di assicurazione non assume alcun rischio d’investimento, l’1 per
 cento delle riserve matematiche è moltiplicato per il fattore di riassicurazione applicabile a queste assicurazioni. A questo prodotto viene aggiunto il
 
-Ordinanza sulla sorveglianza
+O sulla sorveglianza
 
 961.011
 
@@ -689,7 +689,7 @@ dell’ultimo esercizio, ma almeno per 1.
 
 10
 
-Ordinanza sulla sorveglianza
+O sulla sorveglianza
 
 Art. 31
 
@@ -834,7 +834,7 @@ tra la riserva matematica non zillmerata o parzialmente zillmerata e la riserva 
 d’acquisizione del premio; per tutti i contratti in cui la zillmerizzazione è
 possibile, tale importo non può tuttavia superare il 3,5 per cento della differenza tra la somma d’assicurazione e la riserva matematica non zillmerata e
 
-Ordinanza sulla sorveglianza
+O sulla sorveglianza
 
 961.011
 
@@ -988,7 +988,7 @@ degli investimenti e la stima migliore di sconto degli obblighi attuariali.
 
 14
 
-Ordinanza sulla sorveglianza
+O sulla sorveglianza
 
 961.011
 
@@ -1119,7 +1119,7 @@ capitale di base. È eccettuato il capitale complementare inferiore di cui all�
 
 16
 
-Ordinanza sulla sorveglianza
+O sulla sorveglianza
 
 961.011
 
@@ -1268,7 +1268,7 @@ rapporto SST.
 
 18
 
-Ordinanza sulla sorveglianza
+O sulla sorveglianza
 
 961.011
 
@@ -1422,7 +1422,7 @@ Per il calcolo delle riserve tecniche l’impresa di assicurazione utilizza basi
 
 20
 
-Ordinanza sulla sorveglianza
+O sulla sorveglianza
 
 Art. 62
 
@@ -1581,7 +1581,7 @@ f.
 
 le riserve matematiche per rendite;
 
-Ordinanza sulla sorveglianza
+O sulla sorveglianza
 
 g.
 
@@ -1724,7 +1724,7 @@ deve essere fornita nessuna sicurezza equivalente, può essere costituito un pat
 
 24
 
-Ordinanza sulla sorveglianza
+O sulla sorveglianza
 
 Art. 78
 
@@ -1765,16 +1765,18 @@ Elementi ammessi
 
 a.
 
-depositi in contanti, segnatamente averi su conti correnti postali e bancari,
+depositi in contanti, segnatamente averi su conti correnti postali10 e bancari,
 nonché depositi a termine e altri investimenti sul mercato monetario;
 
 b.
 
 crediti espressi in importi fissi, segnatamente prestiti obbligazionari e obbligazioni a opzione nonché obbligazioni convertibili con carattere obbligazionario;
 
-c.
+c.11 prodotti d’investimento strutturati, crediti cartolarizzati e derivati creditizi;
 
-prodotti d’investimento strutturati, crediti garantiti e derivati creditizi;
+10
+
+11
 
 d.
 
@@ -1802,6 +1804,18 @@ h.
 
 investimenti finanziari alternativi come hedge funds e private equity;
 
+Con la trasformazione dell’ente della Posta nella società anonima di diritto speciale con
+ragione sociale "Posta Svizzera SA" e della Postfinance in una società anonima di diritto
+privato (DCF del 7 giugno 2013; FF 2013 3973), dal 26 giugno 2013 il riferimento ai
+conti postali è divenuto privo d’oggetto.
+Correzione del 14 gennaio 2014 (RU 2014 159).
+
+25
+
+961.011
+
+Assicurazione privata
+
 i.
 
 strumenti finanziari derivati che servono a garanzia e non hanno nessun
@@ -1815,16 +1829,9 @@ certificati di quote in investimenti collettivi e in fondi a investitore unico;
 2 A determinate condizioni ed entro certi limiti possono essere attribuiti al patrimo-
 
 nio vincolato anche strumenti finanziari derivati destinati a preparare acquisizioni,
-
-25
-
-961.011
-
-Assicurazione privata
-
 aumentare il reddito e ad assicurare i flussi di pagamento derivanti da impegni
 attuariali. La FINMA stabilisce le condizioni e i limiti.
-Art. 8010
+Art. 8012
 Art. 81
 
 Elementi ammessi e assicurazioni sulla vita vincolate
@@ -1833,8 +1840,8 @@ a partecipazioni
 1 Il patrimonio vincolato per la quota di risparmio dei contratti assicurativi dei rami
 
 assicurativi A2.1, A2.2 e A2.3 può essere costituito solo con quote di investimenti
-collettivi di capitale aperti che rientrano nella legge federale del 23 giugno 200611
-sugli investimenti collettivi di capitale.12
+collettivi di capitale aperti che rientrano nella legge federale del 23 giugno 200613
+sugli investimenti collettivi di capitale.14
 2 Il patrimonio vincolato per la quota di risparmio dei contratti assicurativi dei rami
 
 assicurativi A2.4, A2.5 e A2.6 può essere costituito con elementi di cui all’articolo 79 alle seguenti condizioni:
@@ -1868,16 +1875,21 @@ oppure sono in qualsiasi momento alienabili.
 2 Certificati di fondi a investitore unico possono essere computati nel patrimonio
 
 vincolato se tali fondi a investitore unico:
-
-10
-11
+a.
 12
+13
+14
 
 26
 
-a.
-
 sottostanno a un’efficace sorveglianza;
+Abrogato dal n. I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4425).
+RS 951.31
+Nuovo testo giusta il n. 11 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5363).
+
+O sulla sorveglianza
+
+961.011
 
 b.
 
@@ -1895,14 +1907,6 @@ effettuano investimenti di cui all’articolo 79; e
 e.
 
 adempiono le condizioni di cui all’articolo 87.
-
-Abrogato dal n. I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4425).
-RS 951.31
-Nuovo testo giusta il n. 11 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5363).
-
-Ordinanza sulla sorveglianza
-
-961.011
 
 3 L’organizzazione degli investimenti collettivi e dei fondi a investitore unico deve
 
@@ -1953,6 +1957,13 @@ gli elementi attribuiti al patrimonio vincolato:
 sorveglianza.
 
 2 Essa può effettuare il controllo per campionatura.
+
+27
+
+961.011
+
+Assicurazione privata
+
 3 La FINMA può tenere conto dei risultati di un controllo effettuato dagli organismi
 
 interni dell’impresa di assicurazione o da terzi mandatari. Per il controllo di elementi
@@ -1960,12 +1971,7 @@ non custoditi dall’impresa di assicurazione essa può basarsi sul registro all
 depositario.
 4 Essa può incaricare terzi di effettuare parzialmente o totalmente il controllo.
 
-27
-
-961.011
 Art. 86
-
-Assicurazione privata
 
 Custodia degli elementi
 
@@ -2015,7 +2021,13 @@ possono essere computate al massimo al valore di mercato.
 interesse fisso possono essere computati, entro limiti definiti e condizioni quadro
 prescritti dalla FINMA, al massimo al valore secondo il metodo scientifico o lineare
 dell’ammortamento dei costi.
+28
+
+O sulla sorveglianza
+
 Art. 89
+
+961.011
 
 Metodo di ammortamento dei costi
 
@@ -2023,12 +2035,6 @@ Metodo di ammortamento dei costi
 
 differenza tra il valore di acquisizione e quello di rimborso durante il periodo residuo di validità del titolo nel giorno di chiusura del bilancio in modo che il tasso
 d’interesse interno iniziale (rendimento alla scadenza) possa essere mantenuto.
-28
-
-Ordinanza sulla sorveglianza
-
-961.011
-
 2 Con il metodo lineare di ammortamento dei costi, la differenza tra il valore di
 
 acquisizione e quello di rimborso nel giorno di chiusura del bilancio deve essere
@@ -2079,7 +2085,13 @@ in borsa, al valore netto d’inventario.
 titoli del patrimonio del fondo devono figurare nel patrimonio vincolato ed essere
 valutati analogamente agli investimenti diretti secondo le disposizioni della presente
 sezione.
+
+29
+
+961.011
 Art. 93
+
+Assicurazione privata
 
 Altri elementi
 
@@ -2088,13 +2100,6 @@ Altri elementi
 contabili e i titoli di credito con tasso d’interesse variabile e senza scadenza fissa
 sono computati al massimo al valore di mercato. Se essi non sono quotati in borsa, è
 utilizzato un metodo di valutazione usuale sul mercato.
-
-29
-
-961.011
-
-Assicurazione privata
-
 2 Tutti gli altri elementi, compresi i crediti garantiti da pegno immobiliare e i deposi-
 
 ti a termine, sono valutati al massimo al valore nominale, tenuto conto della loro
@@ -2156,16 +2161,16 @@ d.
 
 identificazione, sorveglianza e quantificazione di tutti i rischi più importanti;
 
+O sulla sorveglianza
+
 e.
+
+961.011
 
 un sistema di rapporti interni per determinare, valutare e controllare i rischi e
 le concentrazioni di rischi come pure i relativi processi aziendali.
 
-Ordinanza sulla sorveglianza
-
 Art. 97
-
-961.011
 
 Documentazione
 
@@ -2238,16 +2243,16 @@ Requisiti professionali
 1 L’attuario responsabile deve disporre del titolo di attuario conferito dall’Associa-
 
 zione degli attuari svizzeri o un titolo equivalente.
-2 Su mandato, la FINMA può riconoscere quale attestazione dei requisiti professio-
-
-nali anche la relativa formazione specialistica legata a un’esperienza professionale di
-almeno cinque anni quale attuario.
 31
 
 961.011
 
 Assicurazione privata
 
+2 Su mandato, la FINMA può riconoscere quale attestazione dei requisiti professio-
+
+nali anche la relativa formazione specialistica legata a un’esperienza professionale di
+almeno cinque anni quale attuario.
 3 L’attuario responsabile deve conoscere la realtà nazionale (legislazione, direttive in
 
 materia di sorveglianza, mercato assicurativo).
@@ -2301,16 +2306,16 @@ finanziari derivati.
 
 volta alla settimana per i rischi di mercato e una volta al mese per i rischi legati ai
 crediti.
-3 La valutazione dei rischi di mercato e dei rischi legati ai crediti consiste, tra l’altro,
-
-nell’analizzare le posizioni aperte e nel confrontarle con i limiti stabiliti d’esposizione ai rischi.
 
 32
 
-Ordinanza sulla sorveglianza
+O sulla sorveglianza
 
 961.011
 
+3 La valutazione dei rischi di mercato e dei rischi legati ai crediti consiste, tra l’altro,
+
+nell’analizzare le posizioni aperte e nel confrontarle con i limiti stabiliti d’esposizione ai rischi.
 4 Il risultato della valutazione dei rischi deve essere presentato alla direzione ogni-
 
 qualvolta la situazione lo esiga, ma almeno una volta al mese per i rischi di mercato
@@ -2363,8 +2368,6 @@ fisso, espressi in una valuta determinata e rimborsabili a una data prestabilita
 possono essere ammortizzati, al massimo al valore ottenuto secondo il metodo
 scientifico o lineare di ammortamento dei costi secondo l’articolo 89. I prodotti
 strutturati analogamente a titoli a interesse fisso o a combinazioni di strumenti
-finanziari devono essere messi a bilancio al massimo al valore ottenuto secondo il
-metodo scientifico o lineare di ammortamento.
 
 33
 
@@ -2372,6 +2375,8 @@ metodo scientifico o lineare di ammortamento.
 
 Assicurazione privata
 
+finanziari devono essere messi a bilancio al massimo al valore ottenuto secondo il
+metodo scientifico o lineare di ammortamento.
 2 Nel caso di certificati di fondi a investitore unico secondo l’articolo 82 capover-
 
 so 2, gli investimenti diretti del patrimonio del fondo vengono messi a bilancio
@@ -2380,7 +2385,7 @@ secondo le disposizioni del presente articolo.
 
 che servono alla garanzia della quota di risparmio dei contratti d’assicurazione nei
 rami assicurativi A2.1, A2.2 e A2.3, devono figurare nel bilancio conformemente
-all’articolo 667 capoversi 1 e 2 del Codice delle obbligazioni13.
+all’articolo 667 capoversi 1 e 2 del Codice delle obbligazioni15.
 4 Con l’approvazione della FINMA, le imprese di assicurazione possono stimare
 
 secondo le prescrizioni vigenti nei singoli Paesi i titoli riguardanti i campi di attività
@@ -2422,18 +2427,18 @@ tamente, in funzione del rischio, segnatamente per quanto concerne la negoziabil
 i costi d’esecuzione e di annullamento, i rischi legati ai crediti o il volume delle
 proprie posizioni rispetto al volume del mercato.
 
-13
+15
 
 34
 
 RS 220
 
-Ordinanza sulla sorveglianza
+O sulla sorveglianza
 
 961.011
 
 Capitolo 5: ...
-Art. 112 a 11614
+Art. 112 a 11616
 
 Capitolo 6: Ulteriori principi per l’esercizio dell’attività assicurativa
 Art. 117
@@ -2479,7 +2484,7 @@ Versamenti in depositi di premi
 L’importo totale del deposito premi gestito dall’impresa di assicurazioni per ogni
 stipulante non può superare la somma dei futuri premi.
 
-14
+16
 
 Abrogati dal n. 11 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, con
 effetto dal 1° gen. 2009 (RU 2008 5363).
@@ -2545,7 +2550,7 @@ convenute le condizioni che reggono la modifica verso l’alto o il basso.
 
 36
 
-Ordinanza sulla sorveglianza
+O sulla sorveglianza
 
 961.011
 
@@ -2691,7 +2696,7 @@ assicurato non può superare il valore di riscatto attuale del contratto di assi
 
 38
 
-Ordinanza sulla sorveglianza
+O sulla sorveglianza
 
 961.011
 
@@ -2830,7 +2835,7 @@ disposizione delle quote di eccedenze spettanti agli stipulanti.
 
 40
 
-Ordinanza sulla sorveglianza
+O sulla sorveglianza
 
 961.011
 
@@ -2942,7 +2947,7 @@ conto devono essere suddivise in processo di risparmio, di rischio e dei costi.
 
 42
 
-Ordinanza sulla sorveglianza
+O sulla sorveglianza
 
 Art. 143
 
@@ -3054,7 +3059,7 @@ comprendere almeno il 90 per cento delle componenti (quota minima).
 2 Se le componenti di risparmio corrispondono al 6 per cento o più della riserva
 
 matematica e l’interesse minimo LPP fissato nell’articolo 15 della legge federale del
-25 giugno 198215 sulla previdenza professionale per la vecchiaia, i superstiti e
+25 giugno 198217 sulla previdenza professionale per la vecchiaia, i superstiti e
 l’invalidità (LPP) corrisponde a due terzi o meno di questo tasso in percentuale, le
 eccedenze devono essere ripartite come segue:
 a.
@@ -3079,13 +3084,13 @@ alla FINMA. Quest’ultima può, su domanda o d’ufficio, prevedere un discipli
 
 approvazione.
 
-15
+17
 
 44
 
 RS 831.40
 
-Ordinanza sulla sorveglianza
+O sulla sorveglianza
 
 Art. 148
 
@@ -3205,7 +3210,7 @@ pari al massimo ai due terzi del fondo delle eccedenze.
 delle quote di eccedenze tra gli istituti di previdenza avviene
 conformemente alla proporzione della riserva matematica, all’andamento dei sinistri
 dei rischi assicurati e agli oneri amministrativi causati nonché tenendo conto
-dell’articolo 68a della LPP16.
+dell’articolo 68a della LPP18.
 
 3 La FINMA può, per motivi particolari, ordinare deroghe alla regola dei due terzi di
 
@@ -3217,7 +3222,7 @@ Copertura per istituti di assicurazione in favore del personale
 Le imprese di assicurazione svizzere o estere non autorizzate a praticare l’assicurazione sulla vita possono riassicurare i rischi assunti dagli istituti di assicurazione a
 favore del personale o di associazioni non sottoposti a sorveglianza, se:
 
-16
+18
 
 46
 
@@ -3237,7 +3242,7 @@ principi attuariali riconosciuti.
 
 RS 831.40
 
-Ordinanza sulla sorveglianza
+O sulla sorveglianza
 
 961.011
 
@@ -3358,7 +3363,7 @@ cooperative che non forniscono prestazioni in relazione con la liquidazione dei
 sinistri in altri rami assicurativi che non siano la protezione giuridica.
 48
 
-Ordinanza sulla sorveglianza
+O sulla sorveglianza
 
 961.011
 
@@ -3488,7 +3493,7 @@ considerato riconosciuto nella fattispecie.
 
 50
 
-Ordinanza sulla sorveglianza
+O sulla sorveglianza
 
 961.011
 
@@ -3556,12 +3561,12 @@ serre, la copertura in vetro dei letti di semina e le piantine;
 g.
 
 impianti atomici ai sensi dell’articolo 3 lettera d della legge federale del
-21 marzo 200317 sull’energia nucleare (LENu).
+21 marzo 200319 sull’energia nucleare (LENu).
 
 2 Per cantiere si intende l’intera area sulla quale si trovano beni mobili che sono in
 
 relazione con un’opera, anche prima dell’inizio e dopo la fine dei lavori.
-17
+19
 
 RS 732.1
 
@@ -3624,13 +3629,13 @@ b.
 i danni provocati da tempeste e dall’acqua a natanti che si trovano
 sull’acqua.
 
-Art. 17518
+Art. 17520
 
 Franchigia
 
 1 L’avente diritto assume la seguente franchigia:
 
-18
+20
 
 52
 
@@ -3651,7 +3656,7 @@ ogni sinistro, al minimo però 2500 franchi e al massimo 50 000 franchi;
 Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4425).
 
-Ordinanza sulla sorveglianza
+O sulla sorveglianza
 
 d.
 
@@ -3680,7 +3685,7 @@ importo. È riservata una riduzione maggiore secondo il capoverso 2.
 
 esercitare un’attività assicurativa in Svizzera superano per un evento assicurato
 1 miliardo di franchi, i risarcimenti spettanti ai singoli aventi diritto vengono ridotti
-in modo tale da non superare complessivamente detto importo.19
+in modo tale da non superare complessivamente detto importo.21
 3 I risarcimenti per i danni ai beni mobili e ai fabbricati non vengono addizionati.
 4 I danni verificatisi in epoche e luoghi diversi costituiscono un unico evento se sono
 
@@ -3706,7 +3711,7 @@ Approvazione dei premi unici e comunicazione nella polizza
 
 premi comprensiva dello schema di calcolo.
 
-19
+21
 
 Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4425).
@@ -3771,7 +3776,7 @@ approvazione alla FINMA.
 
 54
 
-Ordinanza sulla sorveglianza
+O sulla sorveglianza
 
 961.011
 
@@ -3934,7 +3939,7 @@ verso 1 o secondo l’articolo 43 capoverso 2 LSA, ma non per lo stesso ramo ass
 secondo l’articolo 43 capoverso 1 LSA sono iscritte a registro nella loro funzione di
 56
 
-Ordinanza sulla sorveglianza
+O sulla sorveglianza
 
 961.011
 
@@ -4085,7 +4090,7 @@ g.
 
 altre attività di trasferimento dei rischi.
 
-Ordinanza sulla sorveglianza
+O sulla sorveglianza
 
 961.011
 
@@ -4223,7 +4228,7 @@ materia di rendiconto, la FINMA stabilisce i fondi propri computabili.
 
 60
 
-Ordinanza sulla sorveglianza
+O sulla sorveglianza
 
 Art. 201
 
@@ -4249,7 +4254,7 @@ Art. 203
 
 Controllo esterno
 
-1 Il gruppo assicurativo incarica una società di audit20. Questa società controlla
+1 Il gruppo assicurativo incarica una società di audit22. Questa società controlla
 
 annualmente se il gruppo assicurativo rispetta gli obblighi contenuti nella presente
 ordinanza e se attua i processi di controllo del rischio descritti nella documentazione
@@ -4279,7 +4284,7 @@ chiaro vengono assegnate al settore assicurativo.
 
 deve essere sottoposta per approvazione alla FINMA.
 
-20
+22
 
 Nuova espr. giusta il n. 11 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5363).
 
@@ -4318,15 +4323,15 @@ b.
 escludere determinate imprese dal calcolo del margine di solvibilità richiesto, per quanto la loro inclusione sia inopportuna o fuorviante.
 
 Titolo nono: ...
-Art. 207 e 20821
-Art. 209 a 21422
+Art. 207 e 20823
+Art. 209 a 21424
 
 Titolo decimo: ...
-Art. 21523
+Art. 21525
 
-21
-22
 23
+24
+25
 
 62
 
@@ -4337,7 +4342,7 @@ FINMA, con effetto dal 1° gen 2009 (RU 2008 5343).
 Abrogato dal n. 11 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, con
 effetto dal 1° gen. 2009 (RU 2008 5363).
 
-Ordinanza sulla sorveglianza
+O sulla sorveglianza
 
 961.011
 
@@ -4346,7 +4351,7 @@ Art. 216
 
 Disposizioni transitorie
 
-1 e 2 ...24
+1 e 2 ...26
 3 Eventuali riserve di valutazione secondo l’articolo 37 capoverso 2 lettera c su titoli
 
 a tasso di interesse fisso possono essere computate al massimo durante cinque anni
@@ -4357,34 +4362,34 @@ successive alla fine dell’anno.
 4 Con riferimento al capitale previsto (art. 41–46) e al capitale sopportante i rischi
 
 (art. 47–50) valgono le seguenti disposizioni:
-a. a c. ... 25
+a. a c.27 ...
 d.
 
 esse costituiscono il capitale necessario sopportante i rischi a copertura del
 capitale previsto entro cinque anni dall’entrata in vigore;
 
-e. a h. ... 26
-5 ...27
+e. a h.28 ...
+5 ...29
 6 Al più tardi in occasione della prima informazione annua che avrà luogo dopo
 
 l’entrata in vigore, l’impresa di assicurazione fornisce allo stipulante, in applicazione dell’articolo 130 lettera e, un’aggiunta al contratto contenente i dettagli della
 distribuzione delle eccedenze secondo l’articolo 130. L’aggiunta deve essere conforme con le indicazioni contenute nel piano d’esercizio.
-7 a 9 ...28
+7 a 9 ...30
 10 Le imprese di assicurazione non autorizzate a esercitare l’assicurazione sulla vita
 che, all’entrata in vigore, includono un’indennità di decesso nelle assicurazioni a
 prestazioni limitate in caso d’infortunio, malattia e invalidità, come l’assicurazione
 connessa con l’abbonamento a un periodico, possono continuare a offrire questa
 indennità di decesso solo fino alla scadenza del contratto o fino alla sopravvenienza
 dell’evento assicurato. Per le casse malati riconosciute è fatto salvo l’articolo 14
-dell’ordinanza del 27 giugno 199529 sull’assicurazione malattie.
-11 a 15 ...30
-24
-25
+dell’ordinanza del 27 giugno 199531 sull’assicurazione malattie.
+11 a 15 ...32
 26
 27
 28
 29
 30
+31
+32
 
 Abrogati dal n. 11 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, con
 effetto dal 1° gen. 2009 (RU 2008 5363).
@@ -4408,20 +4413,18 @@ Assicurazione privata
 
 16 Gli articoli 175 e 176 si applicano a tutti i contratti d’assicurazione in corso dal
 momento dell’entrata in vigore della presente modifica del 18 ottobre 2006 e a tutti
-quelli conclusi dopo questa data.31
+quelli conclusi dopo questa data.33
 
-Art. 216a32
+Art. 216a34
 Art. 217
 
 Diritto previgente: abrogazione
 
 I seguenti atti sono abrogati:
 
-31
-32
-
 33
 34
+
 35
 36
 37
@@ -4429,51 +4432,53 @@ I seguenti atti sono abrogati:
 39
 40
 41
+42
+43
 
 64
 
 1.
 
-Decreto del Consiglio federale del 22 novembre 197833 concernente l’entrata
+Decreto del Consiglio federale del 22 novembre 197835 concernente l’entrata
 in vigore della legge sulla sorveglianza degli assicuratori e il mantenimento
 in vigore di taluni atti legislativi;
 
 2.
 
-Ordinanza del 19 novembre 199734 sull’impiego di strumenti finanziari derivati da parte degli istituti d’assicurazione;
+Ordinanza del 19 novembre 199736 sull’impiego di strumenti finanziari derivati da parte degli istituti d’assicurazione;
 
 3.
 
-Ordinanza dell’11 settembre 193135 sulla sorveglianza degli istituti d’assicurazione privati (Ordinanza sulla sorveglianza, OS);
+Ordinanza dell’11 settembre 193137 sulla sorveglianza degli istituti d’assicurazione privati (Ordinanza sulla sorveglianza, OS);
 
 4.
 
-Ordinanza dell’11 febbraio 197636 che delimita l’obbligo di sorveglianza
+Ordinanza dell’11 febbraio 197638 che delimita l’obbligo di sorveglianza
 delle assicurazioni;
 
 5.
 
-Ordinanza del 3 dicembre 197937 sull’esercizio di attività estranee all’assicurazione da parte d’istituti d’assicurazione privati;
+Ordinanza del 3 dicembre 197939 sull’esercizio di attività estranee all’assicurazione da parte d’istituti d’assicurazione privati;
 
 6.
 
-Decreto del Consiglio federale del 22 novembre 195538 concernente
+Decreto del Consiglio federale del 22 novembre 195540 concernente
 l’assicurazione connessa con l’abbonamento a un periodico e l’assicurazione
 dei compratori e della clientela;
 
 7.
 
-Ordinanza del 18 novembre 199239 concernente l’assicurazione della tutela
+Ordinanza del 18 novembre 199241 concernente l’assicurazione della tutela
 giudiziaria (Protezione giuridica);
 
 8.
 
-Ordinanza del 18 novembre 199240 concernente l’assicurazione contro i
+Ordinanza del 18 novembre 199242 concernente l’assicurazione contro i
 danni causati dagli elementi naturali;
 
 9.
 
-Ordinanza del 29 novembre 199341 sull’assicurazione diretta sulla vita
+Ordinanza del 29 novembre 199343 sull’assicurazione diretta sulla vita
 (Ordinanza sull’assicurazione vita, OAssV);
 
 Introdotto dal n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4425).
@@ -4491,14 +4496,14 @@ con effetto dal 1° gen. 2009 (RU 2008 5363).
 [RU 1992 2359, 1995 1063, 2000 24]
 [RU 1993 3230, 1996 2243 n. I 39, 1998 84 all. n. 2, 2003 4991, 2004 1615, 2005 2387]
 
-Ordinanza sulla sorveglianza
+O sulla sorveglianza
 
 961.011
 
-10. Ordinanza dell’8 settembre 199342 sull’assicurazione diretta diversa
+10. Ordinanza dell’8 settembre 199344 sull’assicurazione diretta diversa
 dall’assicurazione sulla vita (Ordinanza sull’assicurazione contro i danni,
 OADa);
-11. Ordinanza del 18 novembre 199243 concernente la riserva di compensazione
+11. Ordinanza del 18 novembre 199245 concernente la riserva di compensazione
 nell’assicurazione crediti.
 Art. 218
 
@@ -4506,8 +4511,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2006.
 
-42
-43
+44
+45
 
 [RU 1993 2620, 1995 5690, 1998 84 all. n. 3, 2001 1286 n. II, 2003 4999, 2005 2389]
 [RU 1992 2380]
@@ -4583,7 +4588,7 @@ Infortuni (compresi gli infortuni sul lavoro e le malattie professionali)
 – forme miste
 – persone trasportate
 
-Ordinanza sulla sorveglianza
+O sulla sorveglianza
 
 B2
 
@@ -4708,7 +4713,7 @@ Protezione giuridica
 
 68
 
-Ordinanza sulla sorveglianza
+O sulla sorveglianza
 
 B18
 
@@ -4808,10 +4813,10 @@ distribuzione costante le formule (2) e (4) coincidono.
 
 70
 
-Ordinanza sulla sorveglianza
+O sulla sorveglianza
 
 961.011
-Allegato 344
+Allegato 346
 
 Valutazione conforme al mercato
 1.
@@ -4865,7 +4870,7 @@ assicurati per contratto scontati con una curva di rendimento senza rischio, ten
 conto dei seguenti principi:
 a.
 
-44
+46
 
 Completezza: vengono valutati tutti gli impegni, in particolare opzioni e
 garanzie implicite ed esplicite; al riguardo va osservato:
