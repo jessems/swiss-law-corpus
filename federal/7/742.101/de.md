@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1958/335_341_347"
 title: "Eisenbahngesetz vom 20. Dezember 1957 (EBG)"
 short: "EBG"
 lang: "de"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/335_341_347/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1958-335_341_347-20130701-de-pdf-a.pdf"
+version: "2014-01-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/335_341_347/20140114/de/pdf-a/fedlex-data-admin-ch-eli-cc-1958-335_341_347-20140114-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -621,7 +621,7 @@ Verfahren der Untersuchungsstelle
 1 Die Untersuchungsstelle erstellt über jede Untersuchung einen Bericht. Dieser ist
 
 keine Verfügung und kann nicht angefochten werden.
-2 Die Untersuchungsstelle kann zur Aufklärung des Sachverhalts anordnen.
+2 Die Untersuchungsstelle kann zur Aufklärung des Sachverhalts anordnen:
 
 47
 48
