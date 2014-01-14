@@ -4,8 +4,8 @@ sr: "431.012.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100"
 title: "Verordnung vom 30. Juni 1993 über die Durchführung von statistischen Erhebungen des Bundes (Statistikerhebungsverordnung)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20130101-de-pdf-a.pdf"
+version: "2014-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20140115/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20140115-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,12 @@ Erhebungen des Bundes
 431.012.1
 
 (Statistikerhebungsverordnung)1
-vom 30. Juni 1993 (Stand am 1. Januar 2013)
+vom 30. Juni 1993 (Stand am 15. Januar 2014)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 5 Absatz 1, 6 Absatz 4 und 10 Absatz 3quinquies
-des Bundesstatistikgesetzes vom 9. Oktober 19922 (BStatG),
+gestützt auf die Artikel 5 Absatz 1, 6 Absatz 4, 10 Absatz 3quinquies, 14a Absatz 1,
+16 Absatz 2 und 25 Absatz 1 des Bundesstatistikgesetzes vom 9. Oktober 19922
+(BStatG),
 und die Artikel 14 Absatz 1 und 15 Absatz 2 des Registerharmonisierungsgesetzes
 vom 23. Juni 20063 (RHG),4
 verordnet:
@@ -30,14 +31,13 @@ Art. 1
 
 Zweck und Geltungsbereich
 
-1 Diese Verordnung regelt die Grundsätze, die bei der Durchführung von statisti-
+1 Diese Verordnung regelt die Durchführung von statistischen Erhebungen sowie die
 
-schen Erhebungen zu beachten sind, und legt in einem Anhang fest, von wem und
-wie welche Erhebung durchgeführt wird.
+Bearbeitung erhobener Daten zur Erstellung von Statistiken. Sie legt in einem Anhang fest, von wem und wie welche Erhebung durchgeführt wird.6
 2 Sie gilt für die Voll-, Teil- und Stichprobeerhebungen des Bundes mit und ohne
 
 Befragungen sowie für die Auswertungen von administrativen Daten.
-Art. 26
+Art. 27
 
 Erhebungsorgane
 
@@ -53,12 +53,15 @@ SR 431.01
 3
 SR 431.02
 4
-Fassung gemäss Ziff. I der V vom 23. Mai 2012, in Kraft seit 15. Juli 2012
-(AS 2012 3133).
+Fassung gemäss Ziff. I der V vom 18. Dez. 2013, in Kraft seit 15. Jan. 2014
+(AS 2013 5399).
 5
 Eingefügt durch Ziff. I der V vom 16. Jan. 2008, in Kraft seit 10. Febr. 2008
 (AS 2008 315).
 6
+Fassung gemäss Ziff. I der V vom 18. Dez. 2013, in Kraft seit 15. Jan. 2014
+(AS 2013 5399).
+7
 Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 1. Okt. 2010
 (AS 2010 3875).
 
@@ -79,6 +82,31 @@ Erhebungen; sie erarbeiten nach Anhörung der betroffenen Kreise die Erhebungsun
 Daten in technischen Weisungen.
 3 Die Ausnahmen zu Absatz 1 sind im Anhang aufgeführt.
 
+Art. 3a8
+
+Statistische Grundsätze und Standards
+
+1 Die Erhebungsorgane beachten bei ihrer statistischen Tätigkeit die anerkannten
+
+Grundsätze der Statistik, namentlich der fachlichen Unabhängigkeit, der Objektivität
+und der Geheimhaltung.
+2 Sie
+
+berücksichtigen zudem die Standards vorbildlicher Verfahren, namentlich
+bezüglich der Datenbearbeitung, der Datensicherheit und des Datenschutzes.
+Art. 3b9
+
+Zusammenarbeit mit der Europäischen Union
+
+1 Das BFS koordiniert die Zusammenarbeit mit der Statistikstelle der Europäischen
+
+Kommission (Eurostat).
+2 Es entscheidet im Einvernehmen mit der Direktion für europäische Angelegenhei-
+
+ten, dem Bundesamt für Justiz und der Direktion für Völkerrecht über das statistische
+Jahresprogramm Europäische Union/Schweiz im Hinblick auf die Beschlussfassung
+durch den Gemischten Ausschuss nach Artikel 5 Absatz 2 des Abkommens vom
+26. Oktober 200410 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Zusammenarbeit im Bereich der Statistik.
 Art. 4
 
 Zusatzerhebungen für Kantone und Gemeinden
@@ -92,6 +120,23 @@ Beizug von privaten Befragungsinstitutionen und Organisationen
 1 Die Erhebungsorgane können private Befragungsinstitute und Organisationen für
 
 die Durchführung der Erhebungen beiziehen.
+
+8
+9
+10
+
+2
+
+Eingefügt durch Ziff. I der V vom 18. Dez. 2013, in Kraft seit 15. Jan. 2014
+(AS 2013 5399).
+Eingefügt durch Ziff. I der V vom 18. Dez. 2013, in Kraft seit 15. Jan. 2014
+(AS 2013 5399).
+SR 0.431.026.81
+
+Statistikerhebungsverordnung
+
+431.012.1
+
 2 Rechte und Pflichten dieser Institute und Organisationen werden in besonderen
 
 Verträgen geregelt. Bezüglich der Verwendung von personenbezogenen Daten verpflichten die Erhebungsorgane die Institute und Organisationen insbesondere:
@@ -111,7 +156,7 @@ den Erhebungsorganen nach Beendigung des Auftrages alle Daten zurückzugeben und
 
 Organisationen die erforderlichen technischen und organisatorischen Massnahmen
 zur Bearbeitung dieser Daten gemäss der Datenschutzverordnung vom 14. Juni
-19937 über die Datenbearbeitung im Auftrag getroffen haben.
+199311 über die Datenbearbeitung im Auftrag getroffen haben.
 Art. 6
 
 Mitwirkung der Befragten
@@ -125,17 +170,6 @@ richtet sich nach dem Anhang.
 ter, die Ziele und den Ablauf der Erhebung, die Rechtsgrundlage, die Verwendung
 der Daten, gegebenenfalls den Auftraggeber der Erhebung sowie die vorgesehenen
 Datenschutzmassnahmen orientiert.
-
-7
-
-2
-
-SR 235.11
-
-Durchführung von statistischen Erhebungen des Bundes
-
-431.012.1
-
 3 Zur Beantwortung von Fragen an eine ausgewählte Person, die aus gesundheit-
 
 lichen Gründen nicht antworten kann, können geeignete Vertreter hinzugezogen werden, welche die Interessen der vertretenen Person zu wahren haben. Bei Personen,
@@ -159,17 +193,46 @@ den.
 
 Geheimhaltungs- und Sorgfaltspflicht der privaten Befragungsinstitute und
 Organisationen wird vertraglich geregelt.
+
+11
+
+SR 235.11
+
+3
+
+431.012.1
 Art. 8
+
+Statistik
 
 Verwendung der Angaben
 
 1 Die Angaben aus den Erhebungen dürfen nur für statistische Zwecke verwendet
 
 werden. Die Ausnahmen sind im Anhang aufgeführt.
-2 Angaben, die nach der Verordnung vom 30. Juni 19938 über das Betriebs- und
+2 Angaben, die nach der Verordnung vom 30. Juni 199312 über das Betriebs- und
 
 Unternehmensregister zur Nachführung dieses Registers notwendig sind, können
 Erhebungen bei Betrieben und Unternehmen entnommen werden, sofern diese vorgängig orientiert werden.
+Art. 8a13
+
+Bearbeitung von Einzeldaten
+
+1 Das BFS kann für die Vervollständigung, Kontrolle und Aufbereitung erhobener
+
+Einzeldaten die erforderlichen personenidentifizierenden Merkmale verwenden.
+2 Es bearbeitet die aufbereiteten Einzeldaten in pseudonymisierter Form. Es pseudo-
+
+nymisiert sie, indem es die personenidentifizierenden Angaben durch einen nichtsprechenden statistischen Identifikator ersetzt.
+3 Es anonymisiert die Einzeldaten, sobald deren Bearbeitungszweck dies zulässt,
+
+spätestens jedoch 30 Jahre nach ihrer Erhebung. Es anonymisiert sie, indem es den
+Identifikator und die personenidentifizierenden Angaben löscht.
+4 Sind mit einer Statistik Entwicklungen über einen Zeitraum von mehr als 30 Jahren
+
+zu untersuchen, so nimmt das BFS die Anonymisierung der Einzeldaten vor, sobald
+der Zweck der Statistik erreicht ist. Diese Statistiken werden im Anhang als solche
+gekennzeichnet.
 Art. 9
 
 Weitergabe von Einzeldaten
@@ -192,33 +255,35 @@ die nötigen Sicherheitsmassnahmen ergriffen werden.
 1bis Für
 
 die Bekanntgabe von Einzeldaten im Rahmen des Abkommens vom
-26. Oktober 20049 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Zusammenarbeit im Bereich der Statistik anwendbar
+26. Oktober 200414 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Zusammenarbeit im Bereich der Statistik anwendbar
 sind:
 
-8
-9
+12
+13
+14
+
+4
 
 SR 431.903
+Eingefügt durch Ziff. I der V vom 18. Dez. 2013, in Kraft seit 15. Jan. 2014
+(AS 2013 5399).
 SR 0.431.026.81
 
-3
-
-431.012.1
-
-Statistik
+Statistikerhebungsverordnung
 
 a.
 
-die Bestimmungen der Verordnung (EG) Nr. 322/97 des Rates vom
-17. Februar 199710 über die Gemeinschaftsstatistiken in der Fassung vom
-31. Oktober 2003; und
+die Bestimmungen der Verordnung (EG) Nr. 223/200915;
 
 b.
 
-die Bestimmungen der Verordnung (EG) Nr. 831/2002 der Kommission vom
-17. Mai 200211 zur Durchführung der Verordnung (EG) Nr. 322/97 des Rates
-über die Gemeinschaftsstatistiken – Regelung des Zugangs zu vertraulichen
-Daten für wissenschaftliche Zwecke in der Fassung vom 19. Juli 2006.12
+die Bestimmungen der Verordnung (EG) Nr. 831/200216; und
+
+c.
+
+die Entscheidung 2004/452/EG17.18
+
+431.012.1
 
 2 Die Erhebungsorgane dürfen Erhebungsmerkmale als Einzeldaten an Statistikstel-
 
@@ -235,15 +300,54 @@ lich gemacht, die jede Identifizierung der befragten Personen, Haushalte, Untern
 
 Art. 11
 
-Vernichtung der Daten
+Vernichtung der Personenbezeichnungen und der Erhebungspapiere19
 
 1 Die Erhebungsorgane vernichten die Personenbezeichnungen und die Erhebungs-
 
-papiere, sobald sie für die Erfassung, Vervollständigung und Kontrolle der Daten
-sowie zur Erstellung von langen Zeitreihen nicht mehr benötigt werden.
+papiere, sobald sie für die Erfassung, Vervollständigung, Kontrolle und Aufbereitung
+der Daten sowie zur Erstellung von langen Zeitreihen nicht mehr benötigt werden.20
 2 Die Ausnahmen sind im Anhang aufgeführt.
 
+15
+
+16
+
+17
+
+18
+19
+20
+
+Verordnung (EG) Nr. 223/2009 des Europäischen Parlaments und des Rates vom 11. März
+2009 über europäische Statistiken und zur Aufhebung der Verordnung
+(EG, Euratom) Nr. 1101/2008 des Europäischen Parlaments und des Rates über die Übermittlung von unter die Geheimhaltungspflicht fallenden Informationen an das Statistische
+Amt der Europäischen Gemeinschaften, der Verordnung (EG) Nr. 322/97 des Rates über
+die Gemeinschaftsstatistiken und des Beschlusses 89/382/EWG, Euratom des Rates zur
+Einsetzung eines Ausschusses für das Statistische Programm der Europäischen Gemeinschaften, Fassung gemäss ABl. L 87 vom 31.3.2009, S. 164.
+Verordnung (EG) Nr. 831/2002 der Kommission vom 17. Mai 2002 zur Durchführung der
+Verordnung (EG) Nr. 322/97 des Rates über die Gemeinschaftsstatistiken – Regelung des
+Zugangs zu vertraulichen Daten für wissenschaftliche Zwecke, ABl. L 133 vom
+18.5.2002, S. 7; geändert durch:
+–
+Verordnung (EG) Nr. 1104/2006, ABl. L 197 vom 19.7.2006, S. 3;
+–
+Verordnung (EG) Nr. 606/2008, ABl. L 166 vom 27.6.2008, S. 16.
+Entscheidung 2004/452/EG der Kommission vom 29. April 2004 zur Aufstellung einer
+Liste von Einrichtungen, deren Mitarbeiter für wissenschaftliche Zwecke Zugang zu vertraulichen Daten erhalten können, ABl. L 156 vom 30.4.2004, S. 1; geändert durch Entscheidung 2008/876/EG der Kommission vom 6. Nov. 2008, ABl. L 310 vom 21.11.2008,
+S. 28.
+Eingefügt durch Ziff. I der V vom 27. Juni 2007 (AS 2007 3371). Fassung gemäss Ziff. I
+der V vom 18. Dez. 2013, in Kraft seit 15. Jan. 2014 (AS 2013 5399).
+Fassung gemäss Ziff. I der V vom 18. Dez. 2013, in Kraft seit 15. Jan. 2014
+(AS 2013 5399).
+Fassung gemäss Ziff. I der V vom 18. Dez. 2013, in Kraft seit 15. Jan. 2014
+(AS 2013 5399).
+
+5
+
+431.012.1
 Art. 12
+
+Statistik
 
 Kostenteilung
 
@@ -254,31 +358,7 @@ Mitwirkung entstehenden Kosten.
 2 Die Kantone und Gemeinden tragen die Mehrkosten, die durch Zusatzerhebungen
 
 nach Artikel 4 entstehen. Davon abweichende Regelungen sind im Anhang aufgeführt.
-
-10
-
-11
-
-12
-
-4
-
-ABl. L 52 vom 22.2.1997, S. 1, geändert durch die Verordnung (EG) Nr. 1882/2003
-(ABl. L 284 vom 31.10.2003, S. 1).
-Der Text dieser Verordnungen kann beim Bundesamt für Statistik, 2010 Neuchâtel
-bezogen oder im Internet unter www.eur-lex.europa.eu abgerufen werden.
-ABl. L 133 vom 18.5.2002, S. 7, geändert durch die Verordnung (EG) Nr. 1104/2006
-(ABl. L 197 vom 19.7.2006, S. 3).
-Der Text dieser Verordnungen kann beim Bundesamt für Statistik, 2010 Neuchâtel
-bezogen oder im Internet unter www.eur-lex.europa.eu abgerufen werden.
-Eingefügt durch Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007
-(AS 2007 3371).
-
-Durchführung von statistischen Erhebungen des Bundes
-
-Art. 1313
-
-431.012.1
+Art. 1321
 
 Posttaxen für eidgenössische Zählungen
 
@@ -299,8 +379,8 @@ Gemeinden und den von ihnen ernannten Zählkommissionen und Zählern.
 
 gen dem BFS in Rechnung stellen.
 
-2. Abschnitt:14 Stichprobenregister
-Art. 13a15
+2. Abschnitt:22 Stichprobenregister
+Art. 13a23
 
 Stichprobenregister
 
@@ -322,27 +402,17 @@ c.
 
 die Kundendaten der Festnetztelefonie in der Schweiz.
 
-Art. 13b16
+Art. 13b24
 
 Bearbeitungsreglement
 
 Das BFS erlässt ein Reglement über die interne Bearbeitung von Daten des Stichprobenregisters.
-Art. 13c17
+21
+22
+23
+24
 
-Weitergabe von Stichproben
-
-1 Der Inhalt des Stichprobenregisters darf nicht gesamthaft Dritten weitergegeben
-
-werden.
-2 Aus dem Stichprobenregister dürfen die für die Befragung notwendigen Daten von
-
-Personen oder Haushalten nur weitergegeben werden für:
-
-13
-14
-15
-16
-17
+6
 
 Fassung gemäss Ziff. I der V vom 14. Juni 2002, in Kraft seit 1. Aug. 2002
 (AS 2002 2067).
@@ -352,15 +422,21 @@ Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 1. Okt. 2010
 (AS 2010 3875).
 Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 1. Okt. 2010
 (AS 2010 3875).
-Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 1. Okt. 2010
-(AS 2010 3875).
 
-5
+Statistikerhebungsverordnung
+
+Art. 13c25
 
 431.012.1
 
-Statistik
+Weitergabe von Stichproben
 
+1 Der Inhalt des Stichprobenregisters darf nicht gesamthaft Dritten weitergegeben
+
+werden.
+2 Aus dem Stichprobenregister dürfen die für die Befragung notwendigen Daten von
+
+Personen oder Haushalten nur weitergegeben werden für:
 a.
 
 Erhebungen, die Teil des statistischen Mehrjahresprogramms des Bundes
@@ -372,7 +448,7 @@ Erhebungen, die der Bundesrat im Einzelfall anordnet;
 
 c.
 
-Forschungsvorhaben, die von Verwaltungseinheiten der zentralen Bundesverwaltung nach dem Anhang der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 199818 sowie von eidgenössischen Forschungsstellen durchgeführt werden und die von nationaler Bedeutung nach
+Forschungsvorhaben, die von Verwaltungseinheiten der zentralen Bundesverwaltung nach dem Anhang der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 199826 sowie von eidgenössischen Forschungsstellen durchgeführt werden und die von nationaler Bedeutung nach
 Artikel 3 Absatz 2 Buchstabe c BStatG sind;
 
 d.
@@ -397,11 +473,16 @@ b.
 
 im Einzelfall vom Bundesrat angeordnet werden.
 
-Art. 13d19
+Art. 13d27
 
 Kundendaten der Festnetztelefonie
 
 Kundendaten der Festnetztelefonie in der Schweiz (Kundendaten) sind:
+
+25
+26
+27
+
 a.
 
 Name und Vorname oder Firma;
@@ -418,7 +499,18 @@ d.
 
 gegebenenfalls Korrespondenzsprache.
 
-Art. 13e20
+Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 1. Okt. 2010
+(AS 2010 3875).
+SR 172.010.1
+Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 1. Okt. 2010
+(AS 2010 3875).
+
+7
+
+431.012.1
+Art. 13e28
+
+Statistik
 
 Lieferung der Kundendaten
 
@@ -432,23 +524,7 @@ rinnen) vereinbaren, dass sie ihm die Korrespondenzsprache direkt liefern.
 4 Es meldet festgestellte Mängel der betreffenden Anbieterin. Diese liefert ihm direkt
 
 die korrekten Daten innert fünf Werktagen.
-18
-19
-20
-
-6
-
-SR 172.010.1
-Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 1. Okt. 2010
-(AS 2010 3875).
-Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 1. Okt. 2010
-(AS 2010 3875).
-
-Durchführung von statistischen Erhebungen des Bundes
-
-Art. 13f21
-
-431.012.1
+Art. 13f29
 
 Termine und Form der Lieferungen
 
@@ -461,7 +537,7 @@ zu übermitteln.
 3 Ändern die Datenformate der Lieferungen an die Grundversorgungskonzessionärin,
 
 so informieren die Anbieterinnen unverzüglich das BFS.
-Art. 13g22
+Art. 13g30
 
 Entschädigung für Datenlieferungen
 
@@ -472,152 +548,103 @@ Kosten der Datenlieferungen, höchstens jedoch mit 8000 Franken pro Jahr.
 
 Korrespondenzsprache, höchstens jedoch mit 2000 Franken pro Jahr.
 
-3. Abschnitt: Schlussbestimmungen23
-Art. 14
+2a. Abschnitt:31 Datenverknüpfungen
+Art. 13h
 
-Aufhebung von anderen Erlassen
+Begriff
 
-Es werden aufgehoben:
+Als Datenverknüpfung gilt die Verbindung von Daten aus verschiedenen Datenquellen wie Erhebungen, Registern, Verwaltungsdaten und Messdaten.
 
-21
-22
-23
-24
-25
-26
-27
 28
+29
+30
+31
 
-1.
+8
 
-Verordnung vom 25. Juni 198624 über die Statistik der natürlichen Bevölkerungsbewegung;
-
-2.
-
-Verordnung vom 5. November 198025 über die eidgenössische Statistik des
-jährlichen Bevölkerungsstandes;
-
-3.
-
-Verordnung vom 27. November 198526 über Stichprobenerhebungen bei der
-Bevölkerung;
-
-4.
-
-Verordnung vom 12. März 199027 über die Schweizerische Arbeitskräfteerhebung;
-
-5.
-
-Verordnung vom 18. April 198428 über die eidgenössische Betriebszählung
-1985;
-
+Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 1. Okt. 2010
+(AS 2010 3875).
 Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 1. Okt. 2010
 (AS 2010 3875).
 Eingefügt durch Ziff. I der V vom 18. Aug. 2010, in Kraft seit 1. Okt. 2010
 (AS 2010 3875).
-Eingefügt durch Ziff. I der V vom 16. Jan. 2008, in Kraft seit 10. Febr. 2008
-(AS 2008 315).
-[AS 1986 1362]
-[AS 1980 1699]
-[AS 1985 1866]
-[AS 1990 470]
-[AS 1984 502]
+Eingefügt durch Ziff. I der V vom 18. Dez. 2013, in Kraft seit 15. Jan. 2014
+(AS 2013 5399).
 
-7
+Statistikerhebungsverordnung
+
+Art. 13i
 
 431.012.1
 
-Statistik
+Grundsätze
 
-6.
+1 Datenverknüpfungen
 
-Verordnung Nr. 3 vom 21. November 189329 zum Bundesgesetz über
-Schuldbetreibung und Konkurs (BRB betreffend die Betreibungs- und Konkursstatistik);
+dienen der Beschaffung statistischer Informationen unter
+Vermeidung von Erhebungen.
 
-7.
+2 Sie werden nur durchgeführt, soweit sie für statistische Arbeiten geeignet und
 
-die Artikel 5–12 und der Anhang der Verordnung vom 25. August 198230
-über Konjunkturbeobachtung und Konjunkturerhebungen;
+notwendig sind.
+Art. 13j
 
-8.
+Voraussetzungen
 
-Verordnung vom 28. Juni 198931 über die Verbrauchserhebung 1990;
+1 Daten werden nur verknüpft, wenn sie die für statistische Arbeiten erforderliche
 
-9.
+Eignung und Qualität aufweisen.
+2 Zur Erfüllung seiner statistischen Aufgaben kann das BFS sowohl eigene Daten als
 
-Verordnung vom 5. Oktober 199232 über die eidgenössische Viehzählung
-1993;
+auch Daten, über die es keine Datenherrschaft hat (Drittdaten), verknüpfen.
+3 Wer dem BFS Drittdaten zur Verknüpfung im Auftrag liefert (Art. 13k), muss
 
-10. Verordnung vom 7. September 198833 über die eidgenössische Schweinezählung;
-11. Verordnung vom 11. März 199134 über die eidgenössische Obstbaumzählung;
-12. Verordnung vom 17. Oktober 193335 über die Durchführung einer schweizerischen Fremdenverkehrsstatistik;
-13. Verordnung vom 16. November 197836 über die Fremdenverkehrsstatistik in
-der Parahotellerie;
-14. Verordnung vom 17. Februar 198837 über die statistischen Erhebungen in der
-beruflichen Vorsorge;
-15. Verordnung vom 16. Oktober 199138 über die Schweizerische Gesundheitsbefragung;
-16. Verordnung vom 9. Juni 197539 über die Durchführung schulstatistischer Erhebungen;
-17. Verordnung vom 5. Oktober 199240 über die statistischen Erhebungen im
-Hochschul- und Forschungsbereich;
-18. Verordnung vom 25. Mai 198841 über die Strafvollzugsstatistik;
-19. Verordnung vom 16. Oktober 199042 betreffend den Katalog über die Anstalten zum Vollzug von Strafen, Massnahmen und Untersuchungshaft;
+nachweisen, dass:
+a.
 
-29
-30
-31
-32
-33
-34
-35
-36
-37
-38
-39
-40
-41
-42
+ihre Erhebung und Übermittlung an das BFS sowie ihre Verknüpfung rechtmässig sind; und
 
-8
+b.
 
-[BS 3 103]
-[AS 1982 1595, 1993 2100, 1994 1344, 1998 1822, 2000 187]
-[AS 1989 1493]
-[AS 1992 1854]
-[AS 1988 1510]
-[AS 1991 631]
-[BS 4 287; AS 1951 968 Bst. A Ziff. 1 Art. 1, 1974 1947]
-[AS 1978 1828]
-[AS 1988 498]
-[AS 1991 2285]
-[AS 1975 1032]
-[AS 1992 1849]
-[AS 1988 1108]
-[AS 1990 1663]
+sie die statistisch erforderliche Qualität aufweisen.
 
-Durchführung von statistischen Erhebungen des Bundes
+4 Die Statistikstellen der Kantone und Gemeinden dürfen zur Erfüllung ihrer statisti-
 
-431.012.1
+schen Aufgaben Daten des BFS untereinander sowie mit ihren eigenen Daten verknüpfen, wenn sie sich in einem Datenschutzvertrag dazu verpflichten:
+a.
 
-20. Verfügung des Eidgenössischen Departements des Innern über die Durchführung einer Rückfälligkeitsanalyse43;
-21. Verordnung vom 26. Juni 199144 über die Erhebung der Holzverarbeitung
-1991;
-22. Verordnung des EDI vom 1. März 198445 über die Statistiken der Unfallversicherung;
-23. Verordnung vom 19. Dezember 197946 über die Untersuchung der Auswirkungen des Gotthard-Strassentunnels auf den Güterverkehr.
-Art. 15
+den Datenschutz in gleichem Masse zu gewährleisten wie das BFS;
 
-Inkrafttreten
+b.
 
-Diese Verordnung tritt am 1. August 1993 in Kraft.
+die Daten des BFS nicht ohne dessen schriftliche Zustimmung weiterzugeben;
 
-43
-44
-45
-46
+c.
 
-In der AS nicht veröffentlicht.
-[AS 1991 1472]
-[AS 1984 496, 1989 2418, 1992 211]
-[AS 1980 14]
+ihre fachliche Unabhängigkeit von Vollzugsorganen zu gewährleisten;
+
+d.
+
+ein Datenbearbeitungsreglement zu erlassen und umzusetzen;
+
+e.
+
+hinreichende Massnahmen für die Datensicherheit und den Datenschutz zu
+treffen;
+
+f.
+
+die Standards vorbildlicher Verfahren der Statistik einzuhalten.
+
+Art. 13k
+
+Verknüpfungen im Auftrag Dritter
+
+1 Verknüpfungen im Auftrag Dritter für nicht personenbezogene Zwecke wie For-
+
+schung, Planung und Statistik führt das BFS im Rahmen eines Datenschutzvertrags
+nach Massgabe seiner technischen, organisatorischen und personellen Möglichkeiten
+durch. Es unterstützt insbesondere Verknüpfungsprojekte von Bund und Kantonen.
 
 9
 
@@ -625,69 +652,75 @@ In der AS nicht veröffentlicht.
 
 Statistik
 
-Anhang47
-(Art. 1 Abs. 1, Art. 2 und 3 Abs. 3)
+2 Die Entschädigung richtet sich nach der Verordnung vom 25. Juni 200332 über die
 
-Liste der statistischen Erhebungen
-1. Statistik des jährlichen Bevölkerungsstandes (ESPOP)
-Erhebungsorgan:
+Gebühren und Entschädigungen für statistische Dienstleistungen von Verwaltungseinheiten des Bundes.
+3 Im Interesse der Kosten- und Arbeitseffizienz kann das BFS den Auftraggeber für
 
-Bundesamt für Statistik
+bestimmte Aufgaben in den Verknüpfungsprozess einbeziehen. Diese Aufgaben
+werden im Datenschutzvertrag klar umschrieben.
+Art. 13l
 
-Erhebungsgegenstand:
+Weitergabe verknüpfter Daten
 
-Ausgewählte Angaben aus Personenregistern über Bestand und Bewegungen (Geburten, Todesfälle,
-Zivilstandswechsel, Wanderungen,
-Erwerb des Schweizer Bürgerrechts,
-Umwandlung des Aufenthaltsstatus
-usw.) der ständigen schweizerischen
-und ausländischen Bevölkerung
-sowie der nichtständigen ausländischen Bevölkerung
+Soweit das Gesetz für nicht personenbezogene Zwecke wie Forschung, Planung und
+Statistik die Weitergabe von Daten an Forschungs- und Statistikstellen des Bundes
+sowie an Dritte vorsieht, kann das BFS verknüpfte Daten unter den Voraussetzungen
+nach Artikel 9 weitergeben.
+Art. 13m
 
-Art der Erhebung und Erhebungsmethode:
+Vernichtung verknüpfter Daten
 
-Vollerhebung
+1 Verknüpfte Daten sind nach Abschluss der statistischen Auswertungsarbeiten zu
 
-Befragte:
+vernichten, wenn sie besonders schützenswerte Daten oder Persönlichkeitsprofile
+enthalten.
+2 Die übrigen verknüpften Daten dürfen für statistische Arbeiten weiterverwendet
 
-Bundesamt für Migration,
-Eidgenössisches Departement für
-auswärtige Angelegenheiten
+werden.
+Art. 13n
 
-Auskunftspflicht:
+Kennzeichnung von Datenverknüpfungen
 
-Obligatorisch
+Statistiken, für die systematisch Datenverknüpfungen durchgeführt werden, sind im
+Anhang als solche gekennzeichnet.
 
-Zeitpunkt der Durchführung:
+3. Abschnitt: Schlussbestimmungen33
+Art. 1434
 
-–
+Vollzug
 
-Periodizität:
+Das Eidgenössische Departement des Innern regelt die Einzelheiten der Datenverknüpfungen, insbesondere die Datensicherheit, den Datenschutz, die Anforderungen
+an die Statistikstellen der Kantone und Gemeinden, die Organisation und den Ablauf
+der Verknüpfungen sowie die Voraussetzungen und die Organisation des Einbezugs
+Dritter in den Verknüpfungsprozess.
+Art. 15
 
-Laufend
+Inkrafttreten
 
-Mitwirkende bei der Durchführung:
+Diese Verordnung tritt am 1. August 1993 in Kraft.
 
-Kantone, Gemeinden
-
-Besondere Bestimmungen:
-
-–
-
-47
+32
+33
+34
 
 10
 
-Fassung gemäss Ziff. I der V vom 19. Aug. 2009 (AS 2009 3967). Bereinigt gemäss
-Ziff. II der V vom 18. Aug. 2010 (AS 2010 3875), Ziff. I der V vom 14. April 2010
-(AS 2010 1647), vom 24. Aug. 2011 (AS 2011 4035), vom 12. Okt. 2011
-(AS 2011 4921), Ziff. II der V vom 23. Mai 2012 (AS 2012 3133) und Ziff. I der V
-vom 29. Aug. 2012, in Kraft seit 1. Okt. 2012 (AS 2012 4651).
-
-Durchführung von statistischen Erhebungen des Bundes
+SR 431.09
+Eingefügt durch Ziff. I der V vom 16. Jan. 2008, in Kraft seit 10. Febr. 2008
+(AS 2008 315).
+Fassung gemäss Ziff. I der V vom 18. Dez. 2013, in Kraft seit 15. Jan. 2014
+(AS 2013 5399).
 
 431.012.1
 
+Statistikerhebungsverordnung
+
+Anhang35
+(Art. 1 Abs. 1, Art. 2 und 3 Abs. 3)
+
+Liste der statistischen Erhebungen
+1. Aufgehoben
 2. Statistik der Geburten
 Erhebungsorgan:
 
@@ -699,7 +732,8 @@ Angaben in elektronischer Form via
 die zentrale Datenbank «Infostar»
 gemäss Dokument des BFS: Schweizerische Statistik der natürlichen
 Bevölkerungsbewegung (Liste der
-Merkmale der Statistikmeldungen)
+Merkmale der Statistikmeldungen);
+AHV-Versichertennummer
 
 Art der Erhebung und Erhebungsmethode:
 
@@ -733,6 +767,22 @@ Totgeburt erfolgt elektronisch
 oder auf dem Papierweg vom Arzt
 oder der Ärztin bzw. von der
 Hebamme direkt an das Bundesamt für Statistik.
+
+35
+
+Fassung gemäss Ziff. I der V vom 19. Aug. 2009 (AS 2009 3967). Bereinigt gemäss
+Ziff. II der V vom 18. Aug. 2010 (AS 2010 3875), Ziff. I der V vom 14. April 2010
+(AS 2010 1647), vom 24. Aug. 2011 (AS 2011 4035), vom 12. Okt. 2011
+(AS 2011 4921), Ziff. II der V vom 23. Mai 2012 (AS 2012 3133), Ziff. I der V
+vom 29. Aug. 2012 (AS 2012 4651) und Ziff. II der V vom 18. Dez. 2013, in Kraft seit
+15. Jan. 2014 (AS 2013 5399).
+
+11
+
+431.012.1
+
+Statistik
+
 2. Rückfragen von Statistikstellen,
 Forschenden oder Forschungsstellen kann das Bundesamt auf deren
 Begehren an den zuständigen Arzt
@@ -741,11 +791,11 @@ Abweichung zu Artikel 11 auch
 nach Abschluss der Verarbeitung
 aufbewahrt werden.
 
-11
+12
 
 431.012.1
 
-Statistik
+Statistikerhebungsverordnung
 
 3. Statistik des Gesundheitszustands der Lebendgeborenen
 Erhebungsorgan:
@@ -758,15 +808,14 @@ Schwangerschaftsdauer, Anzahl
 vorausgegangener Schwangerschaften, Verlegung der Mutter oder
 des Kindes vor oder nach der
 Geburt, kongenitale Missbildungen,
-Ort der Geburt sowie Angaben, die
-eine Verbindung mit der Statistik der
-Geburten und der Medizinischen
-Statistik der Krankenhäuser
-ermöglichen.
+Ort der Geburt
 
 Art der Erhebung und Erhebungsmethode:
 
-Vollerhebung
+Vollerhebung; gemeinsame Erhebung mit der Statistik der Geburten;
+Verknüpfung von Daten aus folgenden Quellen: Statistik der Todesfälle
+und Todesursachen, Medizinische
+Statistik der Krankenhäuser
 
 Befragte:
 
@@ -794,11 +843,11 @@ Rückfragen von Statistik- oder
 Forschungsstellen kann das BFS an
 den zuständigen Arzt weiterleiten
 
-12
-
-Durchführung von statistischen Erhebungen des Bundes
+13
 
 431.012.1
+
+Statistik
 
 4. Statistik der Anerkennungen, Anerkennungen vor Gericht und
 gerichtlichen Feststellungen der Vaterschaft
@@ -812,7 +861,8 @@ Angaben in elektronischer Form via
 die zentrale Datenbank «Infostar»
 gemäss Dokument des BFS: Schweizerische Statistik der natürlichen
 Bevölkerungsbewegung (Liste der
-Merkmale der Statistikmeldungen)
+Merkmale der Statistikmeldungen);
+AHV-Versichertennummer
 
 Art der Erhebung und Erhebungsmethode:
 
@@ -843,11 +893,11 @@ Besondere Bestimmungen:
 
 –
 
-13
+14
 
 431.012.1
 
-Statistik
+Statistikerhebungsverordnung
 
 5. Statistik der Adoptionen
 Erhebungsorgan:
@@ -860,7 +910,8 @@ Angaben in elektronischer Form via
 die zentrale Datenbank «Infostar»
 gemäss Dokument des BFS: Schweizerische Statistik der natürlichen
 Bevölkerungsbewegung (Liste der
-Merkmale der Statistikmeldungen)
+Merkmale der Statistikmeldungen);
+AHV-Versichertennummer
 
 Art der Erhebung und Erhebungsmethode:
 
@@ -892,11 +943,11 @@ Besondere Bestimmungen:
 
 –
 
-14
-
-Durchführung von statistischen Erhebungen des Bundes
+15
 
 431.012.1
+
+Statistik
 
 6. Statistik der Heiraten
 Erhebungsorgan:
@@ -909,7 +960,8 @@ Angaben in elektronischer Form via
 die zentrale Datenbank «Infostar»
 gemäss Dokument des BFS: Schweizerische Statistik der natürlichen
 Bevölkerungsbewegung (Liste der
-Merkmale der Statistikmeldungen)
+Merkmale der Statistikmeldungen);
+AHV-Versichertennummer
 
 Art der Erhebung und Erhebungsmethode:
 
@@ -939,12 +991,6 @@ Besondere Bestimmungen:
 
 –
 
-15
-
-431.012.1
-
-Statistik
-
 7. Statistik der eingetragenen Partnerschaften
 Erhebungsorgan:
 
@@ -956,7 +1002,8 @@ Angaben in elektronischer Form via
 die zentrale Datenbank «Infostar»
 gemäss Dokument des BFS: Schweizerische Statistik der natürlichen
 Bevölkerungsbewegung (Liste der
-Merkmale der Statistikmeldungen)
+Merkmale der Statistikmeldungen);
+AHV-Versichertennummer
 
 Art der Erhebung und Erhebungsmethode:
 
@@ -988,9 +1035,9 @@ Besondere Bestimmungen:
 
 16
 
-Durchführung von statistischen Erhebungen des Bundes
-
 431.012.1
+
+Statistikerhebungsverordnung
 
 8. Statistik der gerichtlichen Eheauflösungen
 Erhebungsorgan:
@@ -1003,7 +1050,8 @@ Angaben in elektronischer Form via
 die zentrale Datenbank «Infostar»
 gemäss Dokument des BFS: Schweizerische Statistik der natürlichen
 Bevölkerungsbewegung (Liste der
-Merkmale der Statistikmeldungen)
+Merkmale der Statistikmeldungen);
+AHV-Versichertennummer
 
 Art der Erhebung und Erhebungsmethode:
 
@@ -1052,7 +1100,8 @@ Angaben in elektronischer Form via
 die zentrale Datenbank «Infostar»
 gemäss Dokument des BFS: Schweizerische Statistik der natürlichen
 Bevölkerungsbewegung (Liste der
-Merkmale der Statistikmeldungen)
+Merkmale der Statistikmeldungen);
+AHV-Versichertennummer
 
 Art der Erhebung und Erhebungsmethode:
 
@@ -1085,9 +1134,9 @@ Besondere Bestimmungen:
 
 18
 
-Durchführung von statistischen Erhebungen des Bundes
-
 431.012.1
+
+Statistikerhebungsverordnung
 
 10. Statistik der Todesfälle und Todesursachen
 Erhebungsorgan:
@@ -1100,11 +1149,15 @@ Angaben in elektronischer Form via
 die zentrale Datenbank «Infostar»
 gemäss Dokument des BFS: Schweizerische Statistik der natürlichen
 Bevölkerungsbewegung (Liste der
-Merkmale der Statistikmeldungen)
+Merkmale der Statistikmeldungen);
+AHV-Versichertennummer
 
 Art der Erhebung und Erhebungsmethode:
 
-Vollerhebung
+Vollerhebung; Verknüpfung von
+Daten aus folgenden Quellen: Statistik des Gesundheitszustands der
+Lebendgeborenen, Medizinische
+Statistik der Krankenhäuser
 
 Befragte:
 
@@ -1144,7 +1197,6 @@ Gesundheit (BAG) die zur Erfüllung seiner Aufgaben notwendigen
 Angaben weiter. Das BAG darf
 die Personendaten nicht weitergeben. Es vernichtet sie nach
 Abschluss der Abklärungen.
-
 19
 
 431.012.1
@@ -1163,62 +1215,11 @@ bzw. die zuständige Ärztin weiterleiten.
 
 20
 
-Durchführung von statistischen Erhebungen des Bundes
-
 431.012.1
 
-11. Statistik der Wanderungen der schweizerischen Wohnbevölkerung
-Erhebungsorgan:
+Statistikerhebungsverordnung
 
-Bundesamt für Statistik
-
-Erhebungsgegenstand:
-
-Weg- und zugewanderte Personen
-nach Herkunftsort oder -land, Zielort
-oder -land sowie demografischen
-und sozioökonomischen Merkmalen
-der Personen und ihrer Angehörigen
-
-Art der Erhebung und Erhebungsmethode:
-
-Vollerhebung
-
-Befragte:
-
-Gemeinden
-
-Auskunftspflicht:
-
-Obligatorisch
-
-Zeitpunkt der Durchführung:
-
-–
-
-Periodizität:
-
-Laufend
-
-Mitwirkende bei der Durchführung:
-
-Kantone
-
-Besondere Bestimmungen:
-
-Das Bundesamt kann mit Kantonen,
-bei denen die Anforderungen für die
-Mitteilung von Einzelangaben noch
-nicht erfüllbar sind, während einer
-Übergangszeit Sonderregelungen
-treffen.
-
-21
-
-431.012.1
-
-Statistik
-
+11. Aufgehoben
 12. Statistik der soziodemografischen Biografien
 Erhebungsorgan:
 
@@ -1226,14 +1227,20 @@ Bundesamt für Statistik
 
 Erhebungsgegenstand:
 
-Zusammenführen der anonymisierten
-Personendaten der eidgenössischen
-Volkszählungen und der Zivilstandsereignisse gemäss den Erhebungen
-der natürlichen Bevölkerungsbewegung
+Zusammenführen pseudonymisierter
+Personen- und Haushaltsdaten der
+registerbasierten Volkszählung und
+der Zivilstandsereignisse gemäss den
+Erhebungen der natürlichen Bevölkerungsbewegung
 
 Art der Erhebung und Erhebungsmethode:
 
-Sekundärauswertung
+Sekundärauswertung; Verknüpfung
+von Daten aus folgenden Quellen:
+Statistik der Bevölkerung und der
+Haushalte (STATPOP), Statistik der
+Zivilstandsereignisse gemäss der
+Statistik der natürlichen Bevölkerungsbewegung
 
 Befragte:
 
@@ -1259,11 +1266,11 @@ Besondere Bestimmungen:
 
 –
 
-22
-
-Durchführung von statistischen Erhebungen des Bundes
+21
 
 431.012.1
+
+Statistik
 
 13. Amtliches Gemeindeverzeichnis der Schweiz
 Erhebungsorgan:
@@ -1306,12 +1313,6 @@ Mitwirkende bei der Durchführung:
 Besondere Bestimmungen:
 
 –
-
-23
-
-431.012.1
-
-Statistik
 
 14. Staaten- und Gebietsschlüssel für Statistiken des Bundes
 Erhebungsorgan:
@@ -1356,11 +1357,11 @@ Besondere Bestimmungen:
 
 –
 
-24
-
-Durchführung von statistischen Erhebungen des Bundes
+22
 
 431.012.1
+
+Statistikerhebungsverordnung
 
 15. Schweizerische Arbeitskräfteerhebung (SAKE)
 Erhebungsorgan:
@@ -1372,13 +1373,17 @@ Erhebungsgegenstand:
 Arbeitsmarktstatus, Indikatoren zur
 Erwerbssituation, Arbeitssuche,
 Weiterbildung, unbezahlte Arbeit,
-Migration und weitere soziodemografische und ökonomische Merkmale zur Bestimmung der Lebenslage der Zielperson und Haushaltsmitglieder
+Migration und weitere soziodemografische und ökonomische Merkmale zur Bestimmung der Lebenslage der Zielperson und Haushaltsmitglieder; AHVVersichertennummer
 
 Art der Erhebung und Erhebungsmethode:
 
 Repräsentative Stichprobe bestehend
 aus natürlichen Personen, einschliesslich einer Zusatzstichprobe
-aus Personen ausländischer Nationalität, telefonische Befragung
+aus Personen ausländischer Nationalität, telefonische Befragung; Verknüpfung von Daten aus folgenden
+Quellen: Statistik der Bevölkerung
+und der Haushalte (STATPOP),
+Betriebs- und Unternehmensregister
+(BUR)
 
 Befragte:
 
@@ -1407,13 +1412,14 @@ die Wiederverwendung von Personenbezeichnungen und Antworten
 aus den vorausgehenden Interviews
 ist erlaubt.
 
-25
+16. Aufgehoben
+
+23
 
 431.012.1
 
 Statistik
 
-16. Aufgehoben
 17. Synthesestatistik soziale Sicherheit und Arbeitsmarkt (SESAM)
 Erhebungsorgan:
 
@@ -1429,18 +1435,17 @@ Lebenslage der Zielperson und
 Haushaltsmitglieder, AHV/
 IV-pflichtige Einkommen, AHV/
 IV-Renten und andere Leistungen
-der Sozialversicherungen
+der Sozialversicherungen; AHVVersichertennummer
 
 Art der Erhebung und Erhebungsmethode:
 
-Verknüpfung von Informationen aus
-folgenden Datenquellen: Schweizerische Arbeitskräfteerhebung,
+Verknüpfung von Daten aus folgenden Quellen: Schweizerische Arbeitskräfteerhebung (SAKE),
 Register der Sozialversicherungen
 
 Befragte:
 
 Personen in Privathaushalten (Befragung), Zentrale Ausgleichstelle
-(ZAS), Staatssekretariat für Wirtschaft (Registererhebung)
+(ZAS), Staatssekretariat für Wirtschaft (Registererhebungen)
 
 Auskunftspflicht:
 
@@ -1462,11 +1467,11 @@ Besondere Bestimmungen:
 
 –
 
-26
-
-Durchführung von statistischen Erhebungen des Bundes
+24
 
 431.012.1
+
+Statistikerhebungsverordnung
 
 18. Beschäftigungsstatistik
 Erhebungsorgan:
@@ -1475,19 +1480,23 @@ Bundesamt für Statistik
 
 Erhebungsgegenstand:
 
-Anzahl Beschäftigte nach Arbeitsort,
-Arbeitszeit, Vollzeitäquivalente
-(VZÄ), Geschlecht, Anzahl Grenzgänger/innen, Beschäftigungslage
-und Beschäftigungsaussichten,
-Anzahl offene Stellen
+Anzahl Beschäftigte nach Geschlecht
+und Beschäftigungsgrad, Vollzeitäquivalente (VZÄ) nach Geschlecht,
+Anzahl Grenzgänger/innen nach
+Geschlecht,
+Anzahl offene Stellen, Rekrutierungsschwierigkeiten in Abhängigkeit vom geforderten Ausbildungsniveau, voraussichtliche
+Beschäftigungsentwicklung
 
 Art der Erhebung und Erhebungsmethode:
 
-Repräsentative Stichprobe
+Repräsentative Stichprobe; Verknüpfung von Daten aus folgenden Quellen: Betriebs- und Unternehmensregister (BUR), Statistik der Struktur
+und Demografie von Unternehmen
+(STATENT), Schweizerische Arbeitskräfteerhebung (SAKE), Aktualisierungserhebungen des Betriebsund Unternehmensregisters (BUR),
+Zentrale Ausgleichsstelle ZAS
 
 Befragte:
 
-Arbeitsstätten und Unternehmen des
+Unternehmen und Arbeitsstätten des
 privaten und öffentlichen Sektors
 
 Auskunftspflicht:
@@ -1514,7 +1523,7 @@ der Kantone wird die Stichprobe für
 die Ermittlung von kantonalen
 Ergebnissen aufgestockt.
 
-27
+25
 
 431.012.1
 
@@ -1561,11 +1570,11 @@ Normalarbeitsverträge (NAV),
 Empfehlungen und weitere GAVähnliche Dokumente sowie Hausverträge bilden ebenfalls Bestandteil der
 Erhebung.
 
-28
-
-Durchführung von statistischen Erhebungen des Bundes
+26
 
 431.012.1
+
+Statistikerhebungsverordnung
 
 20. Statistik der Lohnentwicklung aufgrund von Unfallmeldungen
 Erhebungsorgan:
@@ -1620,7 +1629,7 @@ Besondere Bestimmungen:
 
 –
 
-29
+27
 
 431.012.1
 
@@ -1634,12 +1643,19 @@ Bundesamt für Statistik
 Erhebungsgegenstand:
 
 Löhne, Arbeitszeit, personen- und
-arbeitsplatzbezogene Merkmale
+arbeitsplatzbezogene Merkmale,
+AHV-Versichertennummer
 
 Art der Erhebung und
 Erhebungsmethode:
 
-Repräsentative Stichprobe, Individualdaten mit AHV-Versichertennummer
+Repräsentative Stichprobe; Verknüpfung von Daten aus folgenden Quellen: Betriebs- und Unternehmensregister (BUR), Statistik der
+Bevölkerung und der Haushalte
+(STATPOP) und Zentrales Migrationsinformationssystem (ZEMIS)
+
+Aufstockungsmöglichkeit:
+
+Kantonal möglich
 
 Befragte:
 
@@ -1666,11 +1682,11 @@ Besondere Bestimmungen:
 
 –
 
-30
-
-Durchführung von statistischen Erhebungen des Bundes
+28
 
 431.012.1
+
+Statistikerhebungsverordnung
 
 22. Aktualisierungserhebungen des Betriebs- und
 Unternehmensregisters (BUR)
@@ -1689,11 +1705,12 @@ Merkmale zur Beschreibung der
 Struktur, des Status, der Art der
 Unternehmensgründung sowie
 weiterer demografischer Ereignisse
-im Zusammenhang mit den Unternehmen oder Arbeitsstätten
+im Zusammenhang mit den Unternehmen oder Arbeitsstätten; auf
+Anfrage Individualdaten mit AHVVersichertennummer
 
 Art der Erhebung und Erhebungsmethode:
 
-Teilerhebung, auf Anfrage Individualdaten mit AHV-Versichertennummer
+Teilerhebung
 
 Befragte:
 
@@ -1723,13 +1740,13 @@ Mitwirkende bei der Durchführung:
 
 Bundesstellen, kantonale Amtsstellen, Gemeinden, Verbände
 
-31
+29
 
 431.012.1
 
 Besondere Bestimmungen:
 
-32
+30
 
 Statistik
 
@@ -1753,11 +1770,11 @@ Vollzeitäquivalenten dürfen gemäss
 Artikel 10 Absatz 2 der genannten
 Verordnung veröffentlicht werden.
 
-Durchführung von statistischen Erhebungen des Bundes
-
 431.012.1
 
-23. Statistik der Struktur und Demographie von Unternehmen
+Statistikerhebungsverordnung
+
+23. Statistik der Struktur und Demografie von Unternehmen
 (STATENT)
 Erhebungsorgan:
 
@@ -1776,20 +1793,25 @@ Indikatoren für das Wirtschaftswachstum)
 
 Art der Erhebung und Erhebungsmethode:
 
-Vollerhebung und Indikatoren basierend auf:
-– Registern (Betriebs- und Unternehmensregister, Eidgenössisches
-Gebäude- und Wohnungsregister);
-– administrativen Daten (AHVAusgleichskassen, Eidgenössische
-Zollverwaltung);
-– Unternehmenserhebungen (Aktualisierungserhebungen des BUR,
-landwirtschaftliche Strukturerhebung, Beschäftigungsstatistik).
+Vollerhebung, Registererhebung;
+Verknüpfung von Daten aus folgenden Quellen:
+Betriebs- und Unternehmensregister,
+Eidgenössisches Gebäude- und
+Wohnungsregister, administrativen
+Daten (AHV-Ausgleichskassen,
+Eidgenössische Steuerverwaltung,
+Eidgenössische Zollverwaltung),
+Aktualisierungserhebungen des
+BUR, landwirtschaftliche Strukturerhebung, Beschäftigungsstatistik,
+Schweizerische Forststatistik (Vollerhebung, FSv).
 
 Befragte:
 
 Betriebs- und Unternehmensregister,
 Eidgenössisches Gebäude- und
 Wohnungsregister, AHVAusgleichskassen, Eidgenössische
-Zollverwaltung
+Steuerverwaltung, Eidgenössische
+Zollverwaltung.
 
 Auskunftspflicht:
 
@@ -1803,23 +1825,24 @@ Periodizität:
 
 Jährlich
 
+31
+
+431.012.1
+
+Statistik
+
 Mitwirkende bei der Durchführung:
 
 AHV-Ausgleichskassen, Zentrale
 Ausgleichstelle (ZAS), Bundesamt
 für Sozialversicherungen, regionale
-Statistikämter, Eidgenössische Zollverwaltung, Bundesamt für Landwirtschaft, Bundesamt für Umwelt,
-kantonale Ämter für Landwirtschaft
-
-33
-
-431.012.1
+Statistikämter, Eidgenössische
+Steuerverwaltung, Eidgenössische
+Zollverwaltung, Bundesamt für
+Landwirtschaft, Bundesamt für
+Umwelt, kantonale Ämter für Landwirtschaft
 
 Besondere Bestimmungen:
-
-34
-
-Statistik
 
 Veröffentlicht werden können die
 Daten gemäss Artikel 10 Absatz 2
@@ -1827,13 +1850,14 @@ der Verordnung vom 30. Juni 1993
 über das Betriebs- und Unternehmensregister (SR 431.903) gegliedert nach Gemeinden, geografischen
 Regionen, Wirtschaftsbranchen,
 Grössenklassen und Rechtsformen,
-die die Unternehmen und Institutionen betreffen, sowie nach der
-Gesamtzahl der Beschäftigten und
-der Beschäftigung in Vollzeitäquivalenten.
+die die Unternehmen und Institutionen betreffen, sowie nach der Gesamtzahl der Beschäftigten und der
+Beschäftigung in Vollzeitäquivalenten.
 
-Durchführung von statistischen Erhebungen des Bundes
+32
 
 431.012.1
+
+Statistikerhebungsverordnung
 
 24. Betreibungs- und Konkursstatistik
 Erhebungsorgan:
@@ -1887,7 +1911,7 @@ gemäss Artikel 731b OR (SR 220)
 sind in der Anzahl der Konkurse
 nicht inbegriffen.
 
-35
+33
 
 431.012.1
 
@@ -1933,12 +1957,6 @@ Besondere Bestimmungen:
 
 –
 
-36
-
-Durchführung von statistischen Erhebungen des Bundes
-
-431.012.1
-
 26. Landesindex der Konsumentenpreise und harmonisierter
 Verbraucherpreisindex
 Erhebungsorgan:
@@ -1982,11 +2000,11 @@ Besondere Bestimmungen:
 Liegen Verkaufsdaten in elektronischer Form vor, so sind die Befragten verpflichtet, diese in der benötigten Form und im benötigten Umfang
 zur Verfügung zu stellen.
 
-37
+34
 
 431.012.1
 
-Statistik
+Statistikerhebungsverordnung
 
 27. Statistik der Mietpreise, laufende Erhebung
 Erhebungsorgan:
@@ -2000,15 +2018,17 @@ Wohnungen
 
 Art der Erhebung und Erhebungsmethode:
 
-Repräsentative Stichprobe
+Repräsentative Stichprobe; Verknüpfung mit Daten des eidgenössischen
+Gebäude- und Wohnungsregisters
+(GWR)
 
 Befragte:
 
-Hauseigentümer, Vermieter, Mieter
+Hauseigentümer/innen, Vermieter/innen, Mieter/innen
 
 Auskunftspflicht:
 
-Obligatorisch
+Obligatorisch für Vermieter/innen
 
 Zeitpunkt der Durchführung:
 
@@ -2026,54 +2046,9 @@ Besondere Bestimmungen:
 
 Erhebung im Rahmen des Landesindexes
 
-38
+28. Aufgehoben
 
-Durchführung von statistischen Erhebungen des Bundes
-
-431.012.1
-
-28. Statistik der Mietpreise, Strukturerhebung
-Erhebungsorgan:
-
-Bundesamt für Statistik
-
-Erhebungsgegenstand:
-
-Mietpreise und Strukturdaten von
-Wohnungen
-
-Art der Erhebung und Erhebungsmethode:
-
-Repräsentative Stichprobe zur
-Ermittlung gesamtschweizerischer
-und regionaler Resultate
-
-Befragte:
-
-Hauseigentümer/innen,
-Vermieter/innen, Mieter/innen
-
-Auskunftspflicht:
-
-Obligatorisch
-
-Zeitpunkt der Durchführung:
-
-–
-
-Periodizität:
-
-Alle vier Jahre
-
-Mitwirkende bei der Durchführung:
-
-–
-
-Besondere Bestimmungen:
-
-–
-
-39
+35
 
 431.012.1
 
@@ -2123,11 +2098,11 @@ Die Erhebung erfolgt in Zusammenarbeit mit der Organisation für wirtschaftliche
 Entwicklung (OECD), der EU und
 den beteiligten Ländern
 
-40
-
-Durchführung von statistischen Erhebungen des Bundes
+36
 
 431.012.1
+
+Statistikerhebungsverordnung
 
 30. Schweizerischer Baupreisindex
 Erhebungsorgan:
@@ -2169,57 +2144,7 @@ Besondere Bestimmungen:
 
 –
 
-41
-
-431.012.1
-
-Statistik
-
-31. Produktions-, Auftrags-, Umsatz- und Lagerstatistik
-Erhebungsorgan:
-
-Bundesamt für Statistik
-
-Erhebungsgegenstand:
-
-Angaben über Produktion, Aufträge,
-Umsätze und Fertigwarenlager
-
-Art der Erhebung und Erhebungsmethode:
-
-Repräsentative Stichprobe
-
-Befragte:
-
-Unternehmen, Organisationen der
-Wirtschaft
-
-Auskunftspflicht:
-
-Obligatorisch
-
-Zeitpunkt der Durchführung:
-
-–
-
-Periodizität:
-
-Vierteljährlich
-
-Mitwirkende bei der Durchführung:
-
-Organisationen der Wirtschaft
-
-Besondere Bestimmungen:
-
-–
-
-42
-
-Durchführung von statistischen Erhebungen des Bundes
-
-431.012.1
-
+31. Aufgehoben
 32. Produktions- und Wertschöpfungsstatistik
 Erhebungsorgan:
 
@@ -2233,7 +2158,9 @@ Art der Erhebung und Erhebungsmethode:
 
 Vollerhebung ab 50 Beschäftigten
 und repräsentative Stichprobe für
-mittlere und kleine Unternehmen
+mittlere und kleine Unternehmen;
+Verknüpfung mit Daten des Betriebs- und Unternehmensregisters
+(BUR)
 
 Befragte:
 
@@ -2259,7 +2186,7 @@ Besondere Bestimmungen:
 
 –
 
-43
+37
 
 431.012.1
 
@@ -2305,12 +2232,6 @@ Besondere Bestimmungen:
 
 –
 
-44
-
-Durchführung von statistischen Erhebungen des Bundes
-
-431.012.1
-
 34. Haushaltsbudgeterhebung
 Erhebungsorgan:
 
@@ -2321,13 +2242,15 @@ Erhebungsgegenstand:
 Einkommen und Ausgaben von
 Privathaushalten, Mengenverbrauch
 von ausgewählten Gütern, Strukturdaten von Haushalten und Personen,
-Konsum- und Sparverhalten, Sonderthemen
+Konsum- und Sparverhalten, Sonderthemen; AHV-Versichertennummer
 
 Art der Erhebung und Erhebungsmethode:
 
 Repräsentative Stichprobe von
 Privathaushalten, schriftliche und
-telefonische Befragung
+telefonische Befragung; Verknüpfung mit Daten der Statistik der
+Bevölkerung und der Haushalte
+(STATPOP)
 
 Befragte:
 
@@ -2353,11 +2276,11 @@ Besondere Bestimmungen:
 
 –
 
-45
+38
 
 431.012.1
 
-Statistik
+Statistikerhebungsverordnung
 
 35. Statistik der Einkommen und Lebensbedingungen
 (Statistics on Income and Living Conditions, SILC)
@@ -2371,22 +2294,25 @@ Einkommen und Vermögen von
 Privathaushalten und ihren Mitgliedern, Indikatoren zu den Lebensbedingungen, zur Armut und zur
 sozialen Ausgrenzung, andere soziodemografische und sozioökonomische Merkmale zur Bewertung
 der Situation der Haushalte und
-ihrer Mitglieder, Sonderthemen
+ihrer Mitglieder, Sonderthemen;
+AHV-Versichertennummer
 
 Art der Erhebung und Erhebungsmethode:
 
 Repräsentative Stichprobe von
 Privathaushalten, telefonische
-Befragung, persönliche Befragung,
-schriftliche Ergänzungsbefragung,
-Datenerhebung aus Steuer- und
-Sozialversicherungsregistern
+Befragung, persönliche Befragung
+und schriftliche Ergänzungsbefragung; Verknüpfung von Daten aus
+folgenden Quellen: Statistik der
+Bevölkerung und der Haushalte
+(STATPOP), Betriebs- und Unternehmensregister (BUR), Register der
+Sozialversicherungen (ZAS), kantonale Steuerregister und Statistik der
+Sozialhilfeempfänger/innen
 
 Befragte:
 
 Personen in Privathaushalten (Befragung), kantonale und kommunale
-Steuerbehörden (Registererhebung)
-und ZAS (Registererhebung)
+Steuerbehörden und ZAS (Registererhebungen)
 
 Auskunftspflicht:
 
@@ -2415,11 +2341,11 @@ Personenbezeichnungen und
 Antworten aus früheren Befragungen
 wiederverwendet werden.
 
-46
-
-Durchführung von statistischen Erhebungen des Bundes
+39
 
 431.012.1
+
+Statistik
 
 36. Versicherungsprämienindex
 Erhebungsorgan:
@@ -2459,11 +2385,11 @@ Besondere Bestimmungen:
 
 –
 
-47
+40
 
 431.012.1
 
-Statistik
+Statistikerhebungsverordnung
 
 37. Landwirtschaftliche Betriebszählung
 Erhebungsorgan:
@@ -2474,18 +2400,29 @@ Erhebungsgegenstand:
 
 Betriebsfläche, Tierbestand,
 Beschäftigte und weitere Daten
-gemäss Erhebung zu den Betriebsstrukturdaten; Zusatzerhebung über
-die Ausbildung, ausserbetriebliche
-Tätigkeiten, Betriebsverhältnisse,
+über die Ausbildung, ausserbetriebliche Tätigkeiten, Betriebsverhältnisse,
 innerbetriebliche Diversifikation,
-Mechanisierung, Ausrüstung.
+Mechanisierung, Ausrüstung, Bewässerung und Bodenbearbeitung.
 
 Art der Erhebung und Erhebungsmethode:
 
-Vollerhebung, koordiniert mit der
-Erhebung zur Umsetzung agrarpolitischer Massnahmen, gestützt
-auf die Landwirtschaftliche Datenverordnung vom 7. Dezember 1998
-(SR 919.117.71)
+Die Landwirtschaftliche Betriebszählung setzt sich zusammen aus:
+a. Strukturerhebung:
+Vollerhebung bei den Landwirtschaftsbetrieben, die von der Umsetzung agrarpolitischer und Tierseuchen-Massnahmen betroffen
+sind, gestützt auf die Landwirtschaftliche Datenverordnung
+vom 7. Dezember 1998
+(SR 919.117.71);
+b. Ergänzungserhebung:
+bei allen Landwirtschaftsbetrieben,
+die nicht von der Umsetzung von
+agrarpolitischen und TierseuchenMassnahmen betroffen sind;
+c. Zusatzerhebung:
+Stichprobe zur Erhebung der aus
+a) und b) nicht verfügbaren
+Merkmale.
+Verknüpfung von Daten aus folgenden Quellen: Betriebs- und Unternehmensregister (BUR), Tierverkehrsdatenbank (TVD), Zentrale
+Auswertungen für landwirtschaftliche Buchhaltungsergebnisse,
+Landwirtschaftliche Betriebsparameter zur Berechnung der AmmoniakEmissionen.
 
 Befragte:
 
@@ -2496,15 +2433,23 @@ Auskunftspflicht:
 
 Obligatorisch
 
+41
+
+431.012.1
+
+Statistik
+
 Zeitpunkt der Durchführung:
 
-Grunderhebung im Frühjahr,
+Struktur- und Ergänzungserhebung
+im Frühjahr,
 Zusatzerhebung im Herbst
 
 Periodizität:
 
-Bei den Betrieben mit Direktzahlungen jährlich, für die anderen Betriebe
-alle drei Jahre; ergänzende Erhebungen in den Jahren 2013 und 2016
+Strukturerhebung: jährlich
+Ergänzungs- und Zusatzerhebung:
+alle 3 Jahre (2013, 2016)
 
 Mitwirkende bei der Durchführung:
 
@@ -2513,14 +2458,25 @@ für Landwirtschaft
 
 Besondere Bestimmungen:
 
-Die Kantone liefern die administrativen Daten zur Statistik bis spätestens
+Strukturerhebung:
+Die Daten werden im Rahmen der
+Umsetzung der agrarpolitischen und
+Tierseuchen-Massnahmen durch die
+Kantone erhoben. Die Kantone
+liefern diese Daten bis spätestens
 30. September jedes Kalenderjahres.
+Ergänzungs- und Zusatzerhebung:
+Die Daten werden direkt durch das
+BFS erhoben.
+Rindvieh-Bestände:
+Die Daten werden direkt aus der
+Tierverkehrsdatenbank übernommen.
 
-48
-
-Durchführung von statistischen Erhebungen des Bundes
+42
 
 431.012.1
+
+Statistikerhebungsverordnung
 
 38. Bilanz des Fleisch- und Geflügelmarktes
 Erhebungsorgan:
@@ -2563,14 +2519,19 @@ Jährlich (Bilanz des Fleischmarktes)
 Mitwirkende bei der Durchführung:
 
 Bundesamt für Landwirtschaft,
-Bundesamt für Veterinärwesen,
-kantonale Veterinärdienste
+Bundesamt für Lebensmittelsicherheit und Veterinärwesen36, kantonale
+Veterinärdienste
 
 Besondere Bestimmungen:
 
 –
 
-49
+36
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+
+43
 
 431.012.1
 
@@ -2584,16 +2545,17 @@ Bundesamt für Statistik
 Erhebungsgegenstand:
 
 Waldflächen, Holznutzung,
-Pflanzungen und Anzahl Beschäftigte (wenn vorhanden) der Betriebe;
-ab einer Waldfläche von 50 ha
-zusätzlich Informationen zu Einnahmen, Ausgaben und Investitionen
+Pflanzungen und Anzahl Beschäftigte der Betriebe; ab einer Waldfläche von 50 ha zusätzlich Informationen zu Einnahmen, Ausgaben und
+Investitionen
 
 Art der Erhebung und Erhebungsmethode:
 
 Vollerhebung; bei den Betrieben mit
 Betriebsabrechnung werden die
 notwendigen Informationen
-elektronisch den Buchhaltungsgrundlagen entnommen.
+elektronisch den Buchhaltungsgrundlagen entnommen. Verknüpfung mit Daten der Schweizerischen
+Forststatistik (Testbetriebsnetz,
+TBN)
 
 Befragte:
 
@@ -2621,11 +2583,11 @@ Besondere Bestimmungen:
 
 –
 
-50
-
-Durchführung von statistischen Erhebungen des Bundes
+44
 
 431.012.1
+
+Statistikerhebungsverordnung
 
 40. Eidgenössische Holzverarbeitungserhebung
 Erhebungsorgan:
@@ -2666,7 +2628,7 @@ Besondere Bestimmungen:
 
 –
 
-51
+45
 
 431.012.1
 
@@ -2687,11 +2649,14 @@ ausserhalb der Bauzonen
 
 Art der Erhebung und Erhebungsmethode:
 
-Vollerhebung
+Vollerhebung; Verknüpfung von
+Daten aus folgenden Quellen: kantonale und kommunale Bauverwaltungen; eidgenössisches Gebäude- und
+Wohnungsregister (GWR)
 
 Befragte:
 
-Bauherren, Architekten, Unternehmen
+Bauherren, Architekten, Amtsstellen
+und Unternehmen
 
 Auskunftspflicht:
 
@@ -2703,42 +2668,29 @@ Zeitpunkt der Durchführung:
 
 Periodizität:
 
-Jährlich
-Ab Erhebungsjahr 2010 vierteljährlich in Übereinstimmung mit Art. 7
-Abs. 1 der Verordnung vom 31. Mai
-2000 über das eidgenössische Gebäude- und Wohnungsregister,
-(SR 431.841) in der Fassung der
-Änderung vom 21. November 2007
-[AS 2007 6719 6733]; gültig ab
-1. Januar 2010.
+Vierteljährlich in Übereinstimmung
+mit Artikel 7 Absatz 1 der Verordnung vom 31. Mai 2000 über das
+eidgenössische Gebäude- und
+Wohnungsregister.
+Jährlich für ausgewählte Erhebungsstellen.
 
 Mitwirkende bei der Durchführung:
 
-Kantone, Gemeinden
+Kantonale und kommunale Bauverwaltungen und registerführende
+Stellen von Bund, Kantonen und
+Gemeinden (im Rahmen der Nachführung des GWR)
 
 Besondere Bestimmungen:
 
-Die Kantone und Gemeinden sind
-verpflichtet, dem Bundesamt für
-Statistik im Rahmen der Bau- und
-Wohnbaustatistik auch die zur Nachführung des eidgenössischen
-Gebäude- und Wohnungsregisters
-notwendigen Angaben zu liefern,
-soweit diese dem BFS nicht aus
-anderen Quellen bekannt sind
-(Art. 7 Abs. 2 und 3 der Verordnung
-vom 31. Mai 2000 über das
-eidgenössische Gebäude- und
-Wohnungsregister; SR 431.841).
 Enthält auch Auskünfte gemäss
 Artikel 45 Absatz 2 der Raumplanungsverordnung vom
 28. Juni 2000 (SR 700.1).
 
-52
-
-Durchführung von statistischen Erhebungen des Bundes
+46
 
 431.012.1
+
+Statistikerhebungsverordnung
 
 42. Wohnbaustatistik
 Erhebungsorgan:
@@ -2747,16 +2699,18 @@ Bundesamt für Statistik
 
 Erhebungsgegenstand:
 
-Anzahl und Merkmale der baubewilligten, sich im Bau befindlichen und fertig erstellten
-Wohnungen
+Anzahl, Kosten und Merkmale der
+baubewilligten, sich im Bau befindlichen und fertig erstellten Wohngebäude und Wohnungen in Wohngebäuden
 
 Art der Erhebung und Erhebungsmethode:
 
-Teilerhebung
+Teilerhebung; Verknüpfung von
+Daten aus folgenden Quellen: kantonale und kommunale Bauverwaltungen; eidgenössisches Gebäude und
+Wohnungsregister (GWR)
 
 Befragte:
 
-Bauherren
+Bauherren, Architekten
 
 Auskunftspflicht:
 
@@ -2768,17 +2722,21 @@ Zeitpunkt der Durchführung:
 
 Periodizität:
 
-Vierteljährlich
+Vierteljährlich in Übereinstimmung
+mit Artikel 7 Absatz 1 der Verordnung vom 31. Mai 2000 über das
+eidgenössische Gebäude- und Wohnungsregister
 
 Mitwirkende bei der Durchführung:
 
-Kantone, Gemeinden
+Kantonale und kommunale Bauverwaltungen und registerführende
+Stellen von Bund, Kantonen und
+Gemeinden (im Rahmen der Nachführung des GWR)
 
 Besondere Bestimmungen:
 
 –
 
-53
+47
 
 431.012.1
 
@@ -2822,12 +2780,6 @@ Besondere Bestimmungen:
 
 –
 
-54
-
-Durchführung von statistischen Erhebungen des Bundes
-
-431.012.1
-
 44. Beherbergungsstatistik
 Erhebungsorgan:
 
@@ -2869,11 +2821,11 @@ Besondere Bestimmungen:
 
 –
 
-55
+48
 
 431.012.1
 
-Statistik
+Statistikerhebungsverordnung
 
 45. Fremdenverkehrsbilanz
 Erhebungsorgan:
@@ -2916,12 +2868,6 @@ Besondere Bestimmungen:
 
 –
 
-56
-
-Durchführung von statistischen Erhebungen des Bundes
-
-431.012.1
-
 46. Inverkehrsetzung neuer Fahrzeuge
 Erhebungsorgan:
 
@@ -2960,7 +2906,7 @@ Besondere Bestimmungen:
 
 –
 
-57
+49
 
 431.012.1
 
@@ -3005,11 +2951,11 @@ Besondere Bestimmungen:
 
 –
 
-58
-
-Durchführung von statistischen Erhebungen des Bundes
+50
 
 431.012.1
+
+Statistikerhebungsverordnung
 
 48. Gütertransporte auf der Strasse
 Erhebungsorgan:
@@ -3057,7 +3003,7 @@ Besondere Bestimmungen:
 
 –
 
-59
+51
 
 431.012.1
 
@@ -3098,18 +3044,18 @@ Mitwirkende bei der Durchführung:
 
 Eidgenössische Zollverwaltung,
 Bundesamt für Strassen, Bundesamt
-für Raumplanung, Bundesamt für
-Verkehr, private Auftragnehmer
+für Raumentwicklung, Bundesamt
+für Verkehr, private Auftragnehmer
 
 Besondere Bestimmungen:
 
 –
 
-60
-
-Durchführung von statistischen Erhebungen des Bundes
+52
 
 431.012.1
+
+Statistikerhebungsverordnung
 
 50. Statistik der Strassenverkehrsunfälle
 Erhebungsorgan:
@@ -3124,7 +3070,9 @@ Personen
 
 Art der Erhebung und Erhebungsmethode:
 
-Vollerhebung
+Vollerhebung; Verknüpfung mit
+Daten der Medizinischen Statistik der
+Krankenhäuser durch BFS
 
 Befragte:
 
@@ -3145,14 +3093,16 @@ Laufend
 
 Mitwirkende bei der Durchführung:
 
-Kantone, Gemeinden, Militärpolizei
+Kantone, Gemeinden, Militärpolizei,
+BFS
 
 Besondere Bestimmungen:
 
 Gemäss Verordnung vom 14. April
-2010 über das Strassenverkehrsunfall-Register (SURV; SR 741.57)
+2010 über das Strassenverkehrsunfall-Register (SURV; SR 741.57),
+insbesondere Artikel 17 und 18
 
-61
+53
 
 431.012.1
 
@@ -3209,11 +3159,11 @@ Verwendung der zweckgebundenen
 Mineralölsteuer
 (MinVV; SR 725.116.21)
 
-62
-
-Durchführung von statistischen Erhebungen des Bundes
+54
 
 431.012.1
+
+Statistikerhebungsverordnung
 
 52. Einreise von Motorfahrzeugen in die Schweiz
 Erhebungsorgan:
@@ -3253,7 +3203,7 @@ Besondere Bestimmungen:
 
 –
 
-63
+55
 
 431.012.1
 
@@ -3281,8 +3231,7 @@ und Netzzugangsbewilligungen
 für:
 – die Personenbeförderung,
 – den Gütertransport,
-– den Bau und Betrieb von
-Eisenbahninfrastrukturen
+– den Bau und Betrieb von Eisenbahninfrastrukturen
 2. aufgrund eines Staatsvertrages
 oder im Grenzverkehr in der
 Schweiz operierende Eisenbahn-,
@@ -3311,11 +3260,11 @@ Besondere Bestimmungen:
 
 –
 
-64
-
-Durchführung von statistischen Erhebungen des Bundes
+56
 
 431.012.1
+
+Statistikerhebungsverordnung
 
 54. Eisenbahnrechnung
 Erhebungsorgan:
@@ -3356,12 +3305,6 @@ Bundesamt für Verkehr
 Besondere Bestimmungen:
 
 –
-
-65
-
-431.012.1
-
-Statistik
 
 55. Alpen- und grenzquerender Personenverkehr
 Erhebungsorgan:
@@ -3406,11 +3349,11 @@ Besondere Bestimmungen:
 
 –
 
-66
-
-Durchführung von statistischen Erhebungen des Bundes
+57
 
 431.012.1
+
+Statistik
 
 56. Pensionskassenstatistik
 Erhebungsorgan:
@@ -3458,11 +3401,11 @@ Besondere Bestimmungen:
 
 –
 
-67
+58
 
 431.012.1
 
-Statistik
+Statistikerhebungsverordnung
 
 57. Neurentenstatistik
 Erhebungsorgan:
@@ -3473,11 +3416,16 @@ Erhebungsgegenstand:
 
 Meldungen über Renten- und
 Kapitalbezüge der 2. und 3. Säule
-sowie Meldungen über Rentenbezüge der 1. Säule
+sowie Meldungen über Rentenbezüge der 1. Säule; AHVVersichertennummer
 
 Art der Erhebung und Erhebungsmethode:
 
-Vollerhebung
+Vollerhebung; Verknüpfung von
+Daten aus folgenden Quellen: Register der Sozialversicherungen (ZAS),
+Meldungen von neuen Leistungen
+der 2. und 3. Säule (ESTV), Statistik
+der Bevölkerung und der Haushalte
+(STATPOP)
 
 Befragte:
 
@@ -3498,17 +3446,17 @@ Laufend
 
 Mitwirkende bei der Durchführung:
 
-ESTV, ZAS
+ESTV, ZAS, Bundesamt für Sozialversicherungen (BSV)
 
 Besondere Bestimmungen:
 
 –
 
-68
-
-Durchführung von statistischen Erhebungen des Bundes
+59
 
 431.012.1
+
+Statistik
 
 58. Statistik der sozial-medizinischen Institutionen
 Erhebungsorgan:
@@ -3561,13 +3509,13 @@ Mitwirkende bei der Durchführung:
 
 Kantone
 
-69
+60
 
-431.012.1
+Statistikerhebungsverordnung
 
 Besondere Bestimmungen:
 
-Statistik
+431.012.1
 
 Die Kantone sorgen für die Durchführung der Erhebung in ihrem
 Gebiet. Sie melden dem BFS Neugründungen und Aufhebungen von
@@ -3583,11 +3531,11 @@ SR 832.102). Sie werden gemäss den
 Vorgaben des Gesetzes den Adressaten nach Artikel 22a Absatz 3 KVG
 zur Verfügung gestellt.
 
-70
-
-Durchführung von statistischen Erhebungen des Bundes
+61
 
 431.012.1
+
+Statistik
 
 59. Krankenhausstatistik
 Erhebungsorgan:
@@ -3601,12 +3549,11 @@ Standorte, Leistungsangebot und
 Leistungsfinanzierung, Ausbildungsmöglichkeiten, Betten, Pflegetage
 und Austritte; Anzahl und Struktur
 der Angestellten als Gesamtheit,
-Angaben zu den einzelnen Angestellten, zu Struktur und Honoraren des
-externen Personals für medizinische
-Leistungen, zur Infrastruktur und zur
-Ausrüstung; Finanzbuchhaltung
-(Aufwand und Ertrag), Lohnbuchhaltung, Betriebsergebnis, Defizitdeckung und Anlagebuchhaltung,
-Kostenträgerrechnung und Erlösträgerrechnung
+Angaben zu den einzelnen Angestellten und externen Medizinalberufepersonen, zu Struktur und Honoraren
+des externen Personals für medizinische Leistungen, zur Infrastruktur
+und zur Ausrüstung; Finanzbuchhaltung (Aufwand und Ertrag), Lohnbuchhaltung, Betriebsergebnis,
+Defizitdeckung und Anlagebuchhaltung, Kostenträgerrechnung und
+Erlösträgerrechnung
 
 Art der Erhebung und Erhebungsmethode:
 
@@ -3614,7 +3561,8 @@ Vollerhebung
 
 Befragte:
 
-Krankenhäuser, Geburtshäuser
+Krankenhäuser, Geburtshäuser,
+Einrichtungen der ambulanten Krankenpflege
 
 Auskunftspflicht:
 
@@ -3632,7 +3580,13 @@ Mitwirkende bei der Durchführung:
 
 Kantone
 
+62
+
+Statistikerhebungsverordnung
+
 Besondere Bestimmungen:
+
+431.012.1
 
 Die Kantone sorgen für die Durchführung der Erhebung in ihrem
 Gebiet. Sie melden dem BFS Neugründungen und Aufhebungen von
@@ -3647,7 +3601,7 @@ gemäss den Vorgaben des Gesetzes
 den Adressaten nach Artikel 22a
 Absatz 3 KVG zur Verfügung gestellt.
 
-71
+63
 
 431.012.1
 
@@ -3704,11 +3658,11 @@ Sie werden gemäss den Vorgaben
 des Gesetzes den Adressaten nach
 Artikel 22a Absatz 3 KVG zur Verfügung gestellt.
 
-72
-
-Durchführung von statistischen Erhebungen des Bundes
+64
 
 431.012.1
+
+Statistikerhebungsverordnung
 
 61. Statistiken der ambulanten Gesundheitsversorgung
 Erhebungsorgan:
@@ -3761,7 +3715,7 @@ die Überwachung des Kostendeckungsgrades, der Wirtschaftlichkeit und der Qualit
 (Art. 22a Abs. 1 des BG vom
 18. März 1994 über die Krankenversicherung, KVG; SR 832.10).
 
-73
+65
 
 431.012.1
 
@@ -3823,14 +3777,13 @@ Artikel 22a Absatz 1 KVG
 KVV, SR 832.102). Sie werden
 gemäss den Vorgaben des Gesetzes
 den Adressaten nach Artikel 22a
-Absatz 3 KVG zur Verfügung
-gestellt.
+Absatz 3 KVG zur Verfügung gestellt.
 
-74
-
-Durchführung von statistischen Erhebungen des Bundes
+66
 
 431.012.1
+
+Statistikerhebungsverordnung
 
 63. Thematische Erhebung zum Bereich Gesundheit: Schweizerische
 Gesundheitsbefragung (SGB)
@@ -3846,7 +3799,7 @@ Behinderungen und gesundheitliche
 Belastungen, Angebot und Inanspruchnahme von Dienstleistungen
 des Gesundheits- und Sozialwesens,
 Versicherungsverhältnisse und
-soziale Sicherheit
+soziale Sicherheit; AHVVersichertennummer
 
 Art der Erhebung und Erhebungsmethode:
 
@@ -3854,7 +3807,10 @@ Repräsentative Stichprobe von
 ca. 10 000 Personen; telefonische
 computergestützte Befragung, kann
 ergänzt werden durch computergestützte persönliche Befragung und
-schriftliche Befragung
+schriftliche Befragung; Verknüpfung
+der Erhebungsdaten mit der Statistik
+der Bevölkerung und der Haushalte
+(STATPOP),
 
 Aufstockungsmöglichkeit:
 
@@ -3885,7 +3841,7 @@ Besondere Bestimmungen:
 
 –
 
-75
+67
 
 431.012.1
 
@@ -3940,11 +3896,11 @@ Mitwirkende bei der Durchführung:
 
 Besondere Bestimmungen:
 
-76
-
-Durchführung von statistischen Erhebungen des Bundes
+68
 
 431.012.1
+
+Statistikerhebungsverordnung
 
 65. Statistik des Schwangerschaftsabbruchs
 Erhebungsorgan:
@@ -3991,7 +3947,7 @@ Besondere Bestimmungen:
 Artikel 119 des Strafgesetzbuches
 (SR 311.0)
 
-77
+69
 
 431.012.1
 
@@ -4043,11 +3999,11 @@ Besondere Bestimmungen:
 
 –
 
-78
-
-Durchführung von statistischen Erhebungen des Bundes
+70
 
 431.012.1
+
+Statistikerhebungsverordnung
 
 67. Statistik der Sozialhilfeempfängerinnen und Sozialhilfeempfänger
 Erhebungsorgan:
@@ -4092,12 +4048,6 @@ Besondere Bestimmungen:
 
 –
 
-79
-
-431.012.1
-
-Statistik
-
 68. Sozialhilfestatistik im Flüchtlings- und Asylbereich
 Erhebungsorgan:
 
@@ -4138,11 +4088,11 @@ Besondere Bestimmungen:
 
 –
 
-80
-
-Durchführung von statistischen Erhebungen des Bundes
+71
 
 431.012.1
+
+Statistik
 
 69. Personen in Ausbildung
 Erhebungsorgan:
@@ -4154,12 +4104,18 @@ Erhebungsgegenstand:
 Schüler/innen, Studierende, Klassen,
 Lehrverträge (nur Berufe nach dem
 Berufsbildungsgesetz vom 13. Dez.
-2002, SR 412.10), schulische, soziodemografische Merkmale
+2002, SR 412.10), schulische, soziodemografische Merkmale; AHVVersichertennummer
 
 Art der Erhebung und Erhebungsmethode:
 
-Vollerhebung, Individualdaten mit
-AHV-Versichertennummer
+Vollerhebung, Erhebung von Administrativdaten der Kantone und
+Bildungsinstitutionen; Verknüpfung
+von Daten aus folgenden Quellen:
+Statistik der Bevölkerung und der
+Haushalte (STATPOP), Betriebsund Unternehmensregister (BUR)
+und Erhebungen im Bildungsbereich
+(Personen in Ausbildung, Bildungsabschlüsse, Schweizerische Studierendendatei SHIS, Stipendien und
+Darlehen)
 
 Befragte:
 
@@ -4186,12 +4142,14 @@ Besondere Bestimmungen:
 
 Die Kantone sorgen für die Durchführung der Erhebung in ihrem
 Gebiet.
+Die Daten dürfen länger als 30 Jahre
+in pseudonymisierter Form aufbewahrt werden.
 
-81
+72
 
 431.012.1
 
-Statistik
+Statistikerhebungsverordnung
 
 70. Bildungsabschlüsse
 Erhebungsorgan:
@@ -4208,19 +4166,25 @@ der höheren Berufsbildung
 (Abschlüsse an höheren Fachschulen,
 höhere Fach- und Berufsprüfungen),
 soziodemografische Merkmale der
-Diplomierten
+Diplomierten; AHVVersichertennummer
 
 Art der Erhebung und Erhebungsmethode:
 
-Vollerhebung, Individualdaten mit
-AHV-Versichertennummer
+Vollerhebung, Erhebung von Adminstrativdaten der Kantone und
+Bildungsinstitutionen sowie des
+Bundes: Verknüpfung von Daten aus
+folgenden Quellen: Statistik der
+Bevölkerung und der Haushalte
+(STATPOP), Betriebs- und Unternehmensregister (BUR) und Erhebungen im Bildungsbereich (Personen in Ausbildung,
+Bildungsabschlüsse, Schweizerische
+Studierendendatei SHIS)
 
 Befragte:
 
 Kantone, Bildungsinstitutionen,
 Verbände,
-Staatssekretariat für Bildung, Forschung und Innovation (SBFI)48 für
-die Schweizerische Maturitätskommission (SMK), Eidgenössische
+Staatssekretariat für Bildung, Forschung und Innovation (SBFI) für die
+Schweizerische Maturitätskommission (SMK) und die Eidgenössische
 Berufsmaturitätskommission
 (EBMK)
 
@@ -4239,22 +4203,19 @@ Jährlich
 Mitwirkende bei der Durchführung:
 
 Kantone, Bildungsinstitutionen,
-Verbände, SBFI
+Verbände, Staatssekretariat für
+Bildung, Forschung und Innovation
+(SBFI)
 
 Besondere Bestimmungen:
 
 –
 
-48
-
-82
-
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-
-Durchführung von statistischen Erhebungen des Bundes
+73
 
 431.012.1
+
+Statistik
 
 71. Schulpersonal
 Erhebungsorgan:
@@ -4264,12 +4225,19 @@ Bundesamt für Statistik
 Erhebungsgegenstand:
 
 Lehrkräfte, einschliesslich Schulleitung (demografische Merkmale,
-Status, Ausbildung), und ihre Unterrichtsleistung (ohne Hochschulen)
+Status, Ausbildung), und ihre Unterrichtsleistung (ohne Hochschulen);
+AHV-Versichertennummer
 
 Art der Erhebung und Erhebungsmethode:
 
-Vollerhebung, Individualdaten mit
-AHV-Versichertennummer
+Vollerhebung, Erhebung von Administrativdaten der Kantone und
+Bildungsinstitutionen: Verknüpfung
+von Daten aus folgenden Quellen:
+Statistik der Bevölkerung und der
+Haushalte (STATPOP), Betriebsund Unternehmensregister (BUR)
+und Erhebungen im Bildungsbereich
+(Schulpersonal, Schweizerische
+Studierendendatei SHIS und schweizerische Hochschulpersonaldatei)
 
 Befragte:
 
@@ -4296,11 +4264,11 @@ Besondere Bestimmungen:
 Die Kantone sorgen für die Durchführung der Erhebung in ihrem
 Gebiet.
 
-83
+74
 
 431.012.1
 
-Statistik
+Statistikerhebungsverordnung
 
 72. Schweizerische Studierendendatei SHIS
 (Schweizerisches Hochschulinformationssystem)
@@ -4314,18 +4282,23 @@ Studienverlauf und -richtung sowie
 Prüfungen (ca. 20 Variablen) aller an
 schweizerischen Hochschulen
 immatrikulierten Personen und
-Prüfungen im Anschluss an Hochschulstudien vor einer extrauniversitären Instanz
+Prüfungen im Anschluss an Hochschulstudien vor einer extrauniversitären Instanz; AHVVersichertennummer
 
 Art der Erhebung und Erhebungsmethode:
 
-Vollerhebung, Individualdaten mit
-AHV-Versichertennummer
+Vollerhebung, Erhebung von Administrativdaten der Hochschulen sowie
+der Prüfungsinstanzen; Verknüpfung
+von Daten aus folgenden Quellen:
+Statistik der Bevölkerung und der
+Haushalte (STATPOP) und Erhebungen im Bildungsbereich (Personen in Ausbildung, Bildungsabschlüsse, Schweizerische
+Studierendendatei SHIS)
 
 Befragte:
 
 Schweizerische Hochschulen,
 universitäre und extrauniversitäre
-Prüfungsorgane, BAG, Rektorenkonferenz der Schweizer Universitäten
+Prüfungsorgane, Bundesamt für
+Gesundheit (BAG), Rektorenkonferenz der Schweizer Universitäten
 
 Auskunftspflicht:
 
@@ -4343,15 +4316,16 @@ laufend für die Prüfungen
 Mitwirkende bei der Durchführung:
 
 Konferenz der schweizerischen
-Hochschulsekretäre, Erziehungsdirektorenkonferenz, SBFI
+Hochschulsekretäre, Erziehungsdirektorenkonferenz, Staatssekretariat für Bildung, Forschung und
+Innovation (SBFI)
 
-84
+75
 
-Durchführung von statistischen Erhebungen des Bundes
+431.012.1
 
 Besondere Bestimmungen:
 
-431.012.1
+Statistik
 
 Mit Zustimmung der Betroffenen
 können gewisse Informationen zu
@@ -4373,12 +4347,14 @@ des Studienberechtigungsausweises;
 Art, Ausstellungsort und Jahr des
 Erwerbs des Studienberechtigungsausweises; Geburtsjahr und
 Geschlecht der studierenden Person.
+Die Daten dürfen länger als 30 Jahre
+in pseudonymisierter Form aufbewahrt werden.
 
-85
+76
 
 431.012.1
 
-Statistik
+Statistikerhebungsverordnung
 
 73. Erhebung bei den Hochschulabsolventinnen und
 Hochschulabsolventen
@@ -4390,13 +4366,13 @@ Erhebungsgegenstand:
 
 Studium, Erwerbssuche nach Studienabschluss, weiterer Erwerbsverlauf unter besonderer Berücksichtigung der Erwerbssituation ein Jahr
 und fünf Jahre nach Abschluss,
-Weiterbildung und berufsbiografischer Werdegang
+Weiterbildung und berufsbiografischer Werdegang; AHVVersichertennummer
 
 Art der Erhebung und Erhebungsmethode:
 
 Vollerhebung, Panel, Verknüpfung
-mit Informationen aus dem schweizerischen Register der Studierenden
-SHIS, Individualdaten inkl. AHVVersichertennummer
+mit Daten der Schweizerischen
+Studierendendatei SHIS
 
 Befragte:
 
@@ -4427,11 +4403,11 @@ Besondere Bestimmungen:
 
 –
 
-86
-
-Durchführung von statistischen Erhebungen des Bundes
+77
 
 431.012.1
+
+Statistik
 
 74. Soziale und wirtschaftliche Lage der Studierenden
 Erhebungsorgan:
@@ -4443,14 +4419,14 @@ Erhebungsgegenstand:
 Studium, Angaben zum Werdegang,
 Erwerbstätigkeit, finanzielle
 Situation, Wohnsituation, Mobilität,
-soziodemografische Merkmale
+soziodemografische Merkmale;
+AHV-Versichertennummer
 
 Art der Erhebung und Erhebungsmethode:
 
 Repräsentative Stichprobe von
 Studierenden, Verknüpfung mit
-Informationen aus dem schweizerischen Register der Studierenden
-SHIS, Individualdaten mit AHVVersichertennummer
+Daten der Schweizerischen Studierendendatei SHIS
 
 Befragte:
 
@@ -4476,11 +4452,11 @@ Besondere Bestimmungen:
 
 –
 
-87
+78
 
 431.012.1
 
-Statistik
+Statistikerhebungsverordnung
 
 75. Stipendien und Darlehen
 Erhebungsorgan:
@@ -4495,16 +4471,18 @@ Bezüger der Stipendien und Darlehen
 (soziodemografische Merkmale
 sowie Merkmale der Ausbildung,
 die zum Bezug von Stipendien oder
-Darlehen berechtigt)
+Darlehen berechtigt); AHVVersichertennummer
 
 Art der Erhebung und Erhebungsmethode:
 
-Vollerhebung, Individualdaten inkl.
-AHV-Versichertennummer
+Vollerhebung, Erhebung von Administrativdaten der Kantone: Verknüpfung von Daten aus folgenden Quellen: Statistik der Bevölkerung und
+der Haushalte (STATPOP), Personen
+in Ausbildung und Stipendien und
+Darlehen
 
 Befragte:
 
-Kantonale Stipendiendienststellen
+Kantonale Stipendienstellen
 
 Auskunftspflicht:
 
@@ -4520,18 +4498,19 @@ Jährlich
 
 Mitwirkende bei der Durchführung:
 
-Kantone, Interkantonale Stipendienkonferenz (IKSK ), SBFI
+Kantone, Interkantonale Stipendienkonferenz (IKSK ), Staatssekretariat
+für Bildung, Forschung und Innovation (SBFI)
 
 Besondere Bestimmungen:
 
 Die Kantone sorgen für die Durchführung der Erhebung in ihrem
 Gebiet.
 
-88
-
-Durchführung von statistischen Erhebungen des Bundes
+79
 
 431.012.1
+
+Statistik
 
 76. Schweizerische Hochschulpersonaldatei
 Erhebungsorgan:
@@ -4543,12 +4522,16 @@ Erhebungsgegenstand:
 Hochschulpersonal (demografische
 Merkmale, Status, Ausbildung) und
 seine Leistungen (Lehre, Forschung
-etc.)
+etc.); AHV-Versichertennummer
 
 Art der Erhebung und Erhebungsmethode:
 
-Vollerhebung, Individualdaten inkl.
-AHV-Versichertennummer
+Vollerhebung, Erhebung von Administrativdaten der Hochschulen;
+Verknüpfung von Daten aus folgenden Quellen: Statistik der Bevölkerung und der Haushalte (STATPOP)
+und Erhebungen im Bildungsbereich
+(Schulpersonal, Schweizerische
+Studierendendatei SHIS und
+Schweizerische Hochschulpersonaldatei)
 
 Befragte:
 
@@ -4569,7 +4552,7 @@ Jährlich
 Mitwirkende bei der Durchführung:
 
 Konferenz der schweizerischen
-Hochschulsekretäre, Erziehungsdirektorenkonferenz, SBFI,
+Hochschulsekretäre, Erziehungsdirektorenkonferenz, Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 Schweizerische Konferenz der
 Rektorinnen und Rektoren der
 pädagogischen Hochschulen
@@ -4578,11 +4561,11 @@ Besondere Bestimmungen:
 
 –
 
-89
+80
 
 431.012.1
 
-Statistik
+Statistikerhebungsverordnung
 
 77. Statistik der Hochschulfinanzen
 Erhebungsorgan:
@@ -4618,17 +4601,11 @@ Jährlich
 Mitwirkende bei der Durchführung:
 
 Konferenz der schweizerischen
-Hochschulsekretäre, Erziehungsdirektorenkonferenz, SBFI
+Hochschulsekretäre, Erziehungsdirektorenkonferenz, Staatssekretariat für Bildung, Forschung und Innovation (SBFI)
 
 Besondere Bestimmungen:
 
 –
-
-90
-
-Durchführung von statistischen Erhebungen des Bundes
-
-431.012.1
 
 78. Forschung und Entwicklung in der Bundesverwaltung
 Erhebungsorgan:
@@ -4669,7 +4646,7 @@ Besondere Bestimmungen:
 
 –
 
-91
+81
 
 431.012.1
 
@@ -4688,7 +4665,8 @@ Mittel
 
 Art der Erhebung und Erhebungsmethode:
 
-Teilerhebung
+Teilerhebung; Verknüpfung mit
+Daten des Betriebs- und Unternehmensregisters (BUR)
 
 Befragte:
 
@@ -4714,12 +4692,6 @@ Schweizer Unternehmen
 Besondere Bestimmungen:
 
 –
-
-92
-
-Durchführung von statistischen Erhebungen des Bundes
-
-431.012.1
 
 80. Indikatoren zur Informations- und Mediengesellschaft
 Erhebungsorgan:
@@ -4764,11 +4736,11 @@ Besondere Bestimmungen:
 
 –
 
-93
+82
 
 431.012.1
 
-Statistik
+Statistikerhebungsverordnung
 
 81. Statistik des Kulturverhaltens
 Erhebungsorgan:
@@ -4812,12 +4784,6 @@ Besondere Bestimmungen
 
 –
 
-94
-
-Durchführung von statistischen Erhebungen des Bundes
-
-431.012.1
-
 82. Schweizerische Bibliothekenstatistik
 Erhebungsorgan:
 
@@ -4860,7 +4826,7 @@ Besondere Bestimmungen:
 
 –
 
-95
+83
 
 431.012.1
 
@@ -4910,12 +4876,6 @@ Besondere Bestimmungen:
 
 –
 
-96
-
-Durchführung von statistischen Erhebungen des Bundes
-
-431.012.1
-
 84. Nationalratswahlen
 Erhebungsorgan:
 
@@ -4955,11 +4915,11 @@ Besondere Bestimmungen:
 
 –
 
-97
+84
 
 431.012.1
 
-Statistik
+Statistikerhebungsverordnung
 
 85. Kantonale Wahlen
 Erhebungsorgan:
@@ -5000,12 +4960,6 @@ Besondere Bestimmungen:
 
 –
 
-98
-
-Durchführung von statistischen Erhebungen des Bundes
-
-431.012.1
-
 86. Eidgenössische Volksabstimmungen
 Erhebungsorgan:
 
@@ -5044,7 +4998,7 @@ Besondere Bestimmungen:
 
 –
 
-99
+85
 
 431.012.1
 
@@ -5092,12 +5046,6 @@ Besondere Bestimmungen:
 
 –
 
-100
-
-Durchführung von statistischen Erhebungen des Bundes
-
-431.012.1
-
 88. Strafurteilsstatistik
 Erhebungsorgan:
 
@@ -5139,11 +5087,11 @@ Besondere Bestimmungen:
 
 –
 
-101
+86
 
 431.012.1
 
-Statistik
+Statistikerhebungsverordnung
 
 89. Jugendstrafurteilsstatistik
 Erhebungsorgan:
@@ -5186,12 +5134,6 @@ Besondere Bestimmungen:
 
 –
 
-102
-
-Durchführung von statistischen Erhebungen des Bundes
-
-431.012.1
-
 90. Erhebung über den Freiheitsentzug und die Untersuchungshaft
 Erhebungsorgan:
 
@@ -5232,13 +5174,13 @@ Besondere Bestimmungen:
 
 –
 
-103
+87
 
 431.012.1
 
 Statistik
 
-91. Strafvollzugsstatistik
+91. Statistik des Vollzugs von Sanktionen
 Erhebungsorgan:
 
 Bundesamt für Statistik
@@ -5278,12 +5220,6 @@ Institutionen des Straf- und Massnahmenvollzugs
 Besondere Bestimmungen:
 
 –
-
-104
-
-Durchführung von statistischen Erhebungen des Bundes
-
-431.012.1
 
 92. Anstaltenkatalog (Strafvollzug)
 Erhebungsorgan:
@@ -5326,11 +5262,11 @@ Besondere Bestimmungen:
 
 –
 
-105
+88
 
 431.012.1
 
-Statistik
+Statistikerhebungsverordnung
 
 93. Statistik der gemeinnützigen Arbeit
 Erhebungsorgan:
@@ -5377,11 +5313,11 @@ Besondere Bestimmungen:
 
 –
 
-106
-
-Durchführung von statistischen Erhebungen des Bundes
+89
 
 431.012.1
+
+Statistik
 
 94. Statistik des elektronisch überwachten Strafvollzugs (EM)
 Erhebungsorgan:
@@ -5430,11 +5366,11 @@ Bewilligung des Bundesrates an die
 Kantone zur Durchführung des
 elektronisch überwachten Strafvollzugs
 
-107
+90
 
 431.012.1
 
-Statistik
+Statistikerhebungsverordnung
 
 95. Opferhilfestatistik
 Erhebungsorgan:
@@ -5478,12 +5414,6 @@ Besondere Bestimmungen:
 
 –
 
-108
-
-Durchführung von statistischen Erhebungen des Bundes
-
-431.012.1
-
 96. Bewährungshilfestatistik
 Erhebungsorgan:
 
@@ -5526,7 +5456,7 @@ Besondere Bestimmungen:
 
 –
 
-109
+91
 
 431.012.1
 
@@ -5544,16 +5474,19 @@ Merkmale nach Artikel 6 Absatz 2
 Buchstabe a des Volkszählungsgesetzes vom 22. Juni 2007
 (SR 431.112) und des Erhebungsprogramms nach Artikel 9 der
 Volkszählungsverordnung vom
-19. Dezember 2008 (SR 431.112.1)
+19. Dezember 2008 (SR 431.112.1);
+AHV-Versichertennummer
 
 Art der Erhebung und Erhebungsmethode:
 
 Repräsentative Stichprobe
 von 200 000 Personen; schriftliche
 Befragung in Papier- und
-elektronischer Form
-Registererhebungen bei Bund,
-Kantonen und Gemeinden
+elektronischer Form; Verknüpfung
+von Daten aus folgenden Quellen:
+Statistik der Bevölkerung und der
+Haushalte (STATPOP), eidgenössisches Gebäude- und Wohnungsregister (GWR), Betriebs- und
+Unternehmensregister (BUR).
 
 Aufstockungsmöglichkeit:
 
@@ -5586,13 +5519,13 @@ Besondere Bestimmungen:
 
 –
 
-110
-
-Durchführung von statistischen Erhebungen des Bundes
+92
 
 431.012.1
 
-99. Statistik der Personen und der Haushalte (STATPOP)
+Statistikerhebungsverordnung
+
+99. Statistik der Bevölkerung und der Haushalte (STATPOP)
 Erhebungsorgan:
 
 Bundesamt für Statistik
@@ -5612,11 +5545,14 @@ ständigen schweizerischen und
 ausländischen Wohnbevölkerung,
 der nichtständigen ausländischen
 Wohnbevölkerung und der Wohnbevölkerung am Nebenwohnsitz,
-Gebäudekoordinaten
+Gebäudekoordinaten; AHVVersichertennummer
 
 Art der Erhebung und Erhebungsmethode:
 
-Vollerhebung, Registererhebung
+Vollerhebung, Registererhebung;
+Verknüpfung von Daten aus folgenden Quellen: kantonale und kommunale Einwohnerregister, Infomatisiertes Standesregister (Infostar),
+zentrales Migrationsinformationssystem (ZEMIS), Informationssystem
+Ordipro, Unique Person Identification (UPI), eidgenössisches Gebäudeund Wohnungsregister (GWR).
 
 Aufstockungsmöglichkeit:
 
@@ -5646,9 +5582,9 @@ Kantonen und Gemeinden
 
 Besondere Bestimmungen:
 
-–
-
-111
+Die Daten dürfen länger als 30 Jahre
+in pseudonymisierter Form aufbewahrt werden.
+93
 
 431.012.1
 
@@ -5670,7 +5606,10 @@ Gebäudekoordinaten
 
 Art der Erhebung und Erhebungsmethode:
 
-Vollerhebung; Registererhebung
+Vollerhebung; Registererhebung;
+Verknüpfung von Daten aus folgenden Quellen: eidgenössisches Gebäude- und Wohnungsregister
+(GWR), Statistik der Bevölkerung
+und der Haushalte (STATPOP)
 
 Aufstockungsmöglichkeit:
 
@@ -5706,11 +5645,11 @@ Besondere Bestimmungen:
 
 –
 
-112
-
-Durchführung von statistischen Erhebungen des Bundes
+94
 
 431.012.1
+
+Statistikerhebungsverordnung
 
 101. Thematische Erhebung zum Bereich Aus- und Weiterbildung
 Erhebungsorgan:
@@ -5723,7 +5662,7 @@ Soziodemografische und ökonomische Merkmale, Bildungslaufbahnen,
 höchste abgeschlossene Ausbildung,
 Bildungsaktivitäten, Determinanten
 der Bildung, Wirkung von Aus- und
-Weiterbildung
+Weiterbildung; AHV-Versichertennummer
 
 Art der Erhebung und Erhebungsmethode:
 
@@ -5731,7 +5670,10 @@ Repräsentative Stichprobe von
 ca. 10 000 Personen; telefonische
 computergestützte Befragung, kann
 ergänzt werden durch computergestützte persönliche Befragung und
-schriftliche Befragung; Individualdaten inkl. AHV-Versichertennummer
+schriftliche Befragung; Verknüpfung
+von Daten aus folgenden Quellen:
+Statistik der Bevölkerung und der
+Haushalte (STATPOP), Betriebsund Unternehmensregister (BUR)
 
 Aufstockungsmöglichkeit:
 
@@ -5739,8 +5681,7 @@ Kantonal möglich
 
 Befragte:
 
-Personen ab 15 Jahren; Gemeinden,
-Kantone und Bundesstellen
+Personen ab 15 Jahren
 
 Auskunftspflicht:
 
@@ -5762,7 +5703,7 @@ Besondere Bestimmungen:
 
 –
 
-113
+95
 
 431.012.1
 
@@ -5778,7 +5719,7 @@ Erhebungsgegenstand:
 Soziodemografische und ökonomische Merkmale, Elternschaft,
 Erwerbs- und Familienleben,
 familiäres Netz und Leistungen
-der Familien
+der Familien; AHVVersichertennummer
 
 Art der Erhebung und Erhebungsmethode:
 
@@ -5786,7 +5727,10 @@ Repräsentative Stichprobe von
 ca. 10 000 Personen; telefonische
 computergestützte Befragung, kann
 ergänzt werden durch computergestützte persönliche Befragung und
-schriftliche Befragung
+schriftliche Befragung; Verknüpfung
+von Daten aus folgenden Quellen:
+Statistik der Bevölkerung und der
+Haushalte (STATPOP), Betriebsund Unternehmensregister (BUR)
 
 Aufstockungsmöglichkeit:
 
@@ -5817,11 +5761,11 @@ Besondere Bestimmungen:
 
 –
 
-114
-
-Durchführung von statistischen Erhebungen des Bundes
+96
 
 431.012.1
+
+Statistikerhebungsverordnung
 
 103. Erhebung zu Sprache, Religion und Kultur (ESRK)
 Erhebungsorgan:
@@ -5832,7 +5776,8 @@ Erhebungsgegenstand:
 
 Soziodemografische und ökonomische Merkmale, Sprachen und
 Sprachkompetenzen, religiöse Zugehörigkeit, Kulturverhalten, politische
-und gesellschaftliche Partizipation
+und gesellschaftliche Partizipation;
+AHV-Versichertennummer
 
 Art der Erhebung und Erhebungsmethode:
 
@@ -5840,7 +5785,10 @@ Repräsentative Stichprobe von
 ca. 10 000 Personen; telefonische
 computergestützte Befragung, kann
 ergänzt werden durch computergestützte persönliche Befragung und
-schriftliche Befragung
+schriftliche Befragung, Verknüpfung
+von Daten aus folgenden Quellen:
+Statistik der Bevölkerung und der
+Haushalte (STATPOP), Betriebsund Unternehmensregister (BUR)
 
 Aufstockungsmöglichkeit:
 
@@ -5871,7 +5819,7 @@ Besondere Bestimmungen:
 
 –
 
-115
+97
 
 431.012.1
 
@@ -5890,14 +5838,19 @@ sowie Nutzung von Fahrzeugen und
 Abonnementen des öffentlichen
 Verkehrs, zurückgelegte Distanzen
 und Zeitaufwand, Fahrtzwecke,
-benötigte Verkehrsmittel
+benötigte Verkehrsmittel; AHVVersichertennummer
 
 Art der Erhebung und Erhebungsmethode:
 
 Repräsentative Stichprobe von
 ca. 40 000 Personen; telefonische
 computergestützte Befragung; ergänzende schriftliche Befragung
-möglich
+möglich; Verknüpfung von Daten
+aus folgenden Quellen: Statistik der
+Bevölkerung und der Haushalte
+(STATPOP), automatisiertes Fahrzeug- und Fahrzeughalterregister
+(MOFIS-Register), räumlichen
+Daten (z.B. Distanzen).
 
 Aufstockungsmöglichkeit:
 
@@ -5933,11 +5886,11 @@ Besondere Bestimmungen:
 
 –
 
-116
-
-Durchführung von statistischen Erhebungen des Bundes
+98
 
 431.012.1
+
+Statistikerhebungsverordnung
 
 105. Omnibus-Erhebung
 Erhebungsorgan:
@@ -5947,7 +5900,7 @@ Bundesamt für Statistik
 Erhebungsgegenstand:
 
 Soziodemografische und ökonomische Merkmale, jährlich wechselnde
-Themenbereiche
+Themenbereiche; AHVVersichertennummer
 
 Art der Erhebung und Erhebungsmethode:
 
@@ -5956,7 +5909,10 @@ ca. 3000 Personen; telefonische
 computergestützte Befragung, kann
 ergänzt werden durch schriftliche
 Befragung in Papier- oder
-elektronischer Form
+elektronischer Form; Verknüpfung
+von Daten aus folgenden Quellen:
+Statistik der Bevölkerung und der
+Haushalte (STATPOP), Betriebsund Unternehmensregister (BUR)
 
 Befragte:
 
@@ -5983,7 +5939,7 @@ Besondere Bestimmungen:
 
 –
 
-117
+99
 
 431.012.1
 
@@ -6029,12 +5985,6 @@ Besondere Bestimmungen:
 
 –
 
-118
-
-Durchführung von statistischen Erhebungen des Bundes
-
-431.012.1
-
 107. Erhebung der Umweltschutzausgaben
 Erhebungsorgan:
 
@@ -6048,7 +5998,8 @@ Beschäftigte
 Art der Erhebung und Erhebungsmethode:
 
 Vollerhebung für grosse und repräsentative Stichprobe für mittlere und
-kleine Unternehmen
+kleine Unternehmen; Verknüpfung
+mit Daten des Betriebs- und Unternehmensregisters (BUR)
 
 Befragte:
 
@@ -6063,6 +6014,9 @@ Zeitpunkt der Durchführung:
 –
 
 Periodizität:
+
+–
+
 Mitwirkende bei der Durchführung:
 
 –
@@ -6071,16 +6025,16 @@ Besondere Bestimmungen:
 
 –
 
-119
+100
 
 431.012.1
 
-Statistik
+Statistikerhebungsverordnung
 
 108. Statistik der Auslandschweizer
 Erhebungsorgan:
 
-Politische Direktion des
+Konsularische Direktion des
 Eidgenössischen Departements
 für auswärtige
 Angelegenheiten
@@ -6101,8 +6055,9 @@ Vollerhebung
 
 Befragte:
 
-Konsularische und diplomatische
-Vertretungen
+Zentrale VERA-Datenbank des EDA
+in Bern bzw. diplomatische und
+konsularische Vertretungen
 
 Auskunftspflicht:
 
@@ -6124,11 +6079,11 @@ Besondere Bestimmungen:
 
 –
 
-120
-
-Durchführung von statistischen Erhebungen des Bundes
+101
 
 431.012.1
+
+Statistik
 
 109. Kantonale und kommunale Hilfe an Entwicklungsländer und
 an andere Länder des Südens und des Ostens
@@ -6178,11 +6133,11 @@ Besondere Bestimmungen:
 
 –
 
-121
+102
 
 431.012.1
 
-Statistik
+Statistikerhebungsverordnung
 
 110. Statistik der Leistungen von privaten Institutionen an
 Entwicklungsländer und andere Länder des Südens und Ostens
@@ -6233,11 +6188,11 @@ Erhebung werden mit der
 Zustimmung der Befragten
 publiziert.
 
-122
-
-Durchführung von statistischen Erhebungen des Bundes
+103
 
 431.012.1
+
+Statistik
 
 111. Industrieholzerhebung
 Erhebungsorgan:
@@ -6278,12 +6233,6 @@ Besondere Bestimmungen:
 
 –
 
-123
-
-431.012.1
-
-Statistik
-
 112. Eidgenössische Jagdstatistik
 Erhebungsorgan:
 
@@ -6321,11 +6270,11 @@ Besondere Bestimmungen:
 
 –
 
-124
-
-Durchführung von statistischen Erhebungen des Bundes
+104
 
 431.012.1
+
+Statistikerhebungsverordnung
 
 113. Fischereistatistik
 Erhebungsorgan:
@@ -6365,12 +6314,6 @@ Mitwirkende bei der Durchführung:
 Besondere Bestimmungen:
 
 –
-
-125
-
-431.012.1
-
-Statistik
 
 114. Schweizerische Forststatistik (Testbetriebsnetz, TBN)
 Erhebungsorgan:
@@ -6417,11 +6360,11 @@ Verband «Waldwirtschaft Schweiz»
 die Daten und stellt diese dem BFS
 zu.
 
-126
-
-Durchführung von statistischen Erhebungen des Bundes
+105
 
 431.012.1
+
+Statistik
 
 115. Abfallstatistik
 Erhebungsorgan:
@@ -6461,12 +6404,6 @@ Kantonale Umweltschutzfachstellen
 Besondere Bestimmungen:
 
 –
-
-127
-
-431.012.1
-
-Statistik
 
 116. Sonderabfallstatistik
 Erhebungsorgan:
@@ -6511,11 +6448,11 @@ Besondere Bestimmungen:
 
 –
 
-128
-
-Durchführung von statistischen Erhebungen des Bundes
+106
 
 431.012.1
+
+Statistikerhebungsverordnung
 
 117. Treibhausgasinventar
 Erhebungsorgan:
@@ -6576,7 +6513,7 @@ der United Nations Framework
 Convention on Climate Change
 (UNFCCC)
 
-129
+107
 
 431.012.1
 
@@ -6626,12 +6563,6 @@ Epidemiengesetz vom 18. Dezember
 EDI vom 13. Januar 1999 über Arztund Labormeldungen
 (SR 818.141.11)
 
-130
-
-Durchführung von statistischen Erhebungen des Bundes
-
-431.012.1
-
 119. Statistik über die Dosimetrie der beruflich strahlenexponierten
 Personen
 Erhebungsorgan:
@@ -6672,11 +6603,11 @@ Besondere Bestimmungen:
 
 –
 
-131
+108
 
 431.012.1
 
-Statistik
+Statistikerhebungsverordnung
 
 120. Bericht der Kantone über die Ausführung des
 Betäubungsmittelgesetzes
@@ -6717,11 +6648,11 @@ Besondere Bestimmungen:
 Artikel 29e des Betäubungsmittelgesetzes vom 3. Oktober 1951
 (SR 812.121)
 
-132
-
-Durchführung von statistischen Erhebungen des Bundes
+109
 
 431.012.1
+
+Statistik
 
 121. Sentinella
 Erhebungsorgan:
@@ -6771,11 +6702,11 @@ vom 13. Januar 1999
 (SR 818.141.1), jährliches, teilweise
 wechselndes Erfassungsprogramm
 
-133
+110
 
 431.012.1
 
-Statistik
+Statistikerhebungsverordnung
 
 122. Swiss Paediatric Surveillance Unit (SPSU)
 Erhebungsorgan:
@@ -6820,12 +6751,6 @@ Epidemiengesetz vom 18. Dezember
 21 und 22 der Melde-Verordnung
 vom 13. Januar 1999 (SR 818.141.1)
 
-134
-
-Durchführung von statistischen Erhebungen des Bundes
-
-431.012.1
-
 123. Statistik der Prämienverbilligung
 Erhebungsorgan:
 
@@ -6868,60 +6793,13 @@ vom 7. November 2007 über den
 Bundesbeitrag zur Prämienverbilligung in der Krankenversicherung
 (SR 832.112.4)
 
-135
+111
 
 431.012.1
 
 Statistik
 
-124. Nationale Methadonstatistik
-Erhebungsorgan:
-
-Bundesamt für Gesundheit
-
-Erhebungsgegenstand:
-
-Angaben zur Person (soziodemografische Grundmerkmale), zu
-den betäubungsmittelgestützten
-Behandlungen und zum aktuellen
-Drogenkonsum
-
-Art der Erhebung und Erhebungsmethode:
-
-Vollerhebung
-
-Befragte:
-
-Kantonsärzte und -ärztinnen sowie
-Zentren für heroingestützte Behandlungen
-
-Auskunftspflicht:
-
-Obligatorisch
-
-Zeitpunkt der Durchführung:
-
-Laufend
-
-Periodizität:
-
-Laufend
-
-Mitwirkende bei der Durchführung:
-
-Private Forschungsinstitute
-
-Besondere Bestimmungen:
-
-Artikel 3f und 29c des Betäubungsmittelgesetzes vom 3. Oktober 1951
-(SR 812.121)
-
-136
-
-Durchführung von statistischen Erhebungen des Bundes
-
-431.012.1
-
+124. Aufgehoben
 125. Suchtmonitoring Schweiz
 Erhebungsorgan:
 
@@ -6962,11 +6840,11 @@ Besondere Bestimmungen:
 Artikel 29c des Betäubungsmittelgesetzes vom 3. Oktober 1951
 (SR 812.121)
 
-137
+112
 
 431.012.1
 
-Statistik
+Statistikerhebungsverordnung
 
 126. Krankenversicherungsstatistik
 Erhebungsorgan:
@@ -7008,12 +6886,6 @@ Artikel 21 Absatz 4 KVG
 (SR 832.10) sowie die Artikel 28,
 28a und 28b KVV (SR 832.102)
 
-138
-
-Durchführung von statistischen Erhebungen des Bundes
-
-431.012.1
-
 127. Statistik über den Finanzhaushalt der obligatorischen
 Unfallversicherung (Unfallversicherungs-Betriebsrechnungen)
 Erhebungsorgan:
@@ -7053,7 +6925,7 @@ Besondere Bestimmungen:
 
 –
 
-139
+113
 
 431.012.1
 
@@ -7100,12 +6972,6 @@ Besondere Bestimmungen:
 Artikel 29c des Betäubungsmittelgesetzes vom 3. Oktober 1951
 (SR 812.121)
 
-140
-
-Durchführung von statistischen Erhebungen des Bundes
-
-431.012.1
-
 129. Statistik der beruflichen Vorsorge
 Erhebungsorgan:
 
@@ -7149,11 +7015,11 @@ Besondere Bestimmungen:
 
 –
 
-141
+114
 
 431.012.1
 
-Statistik
+Statistikerhebungsverordnung
 
 130. Sportliche Leistungsprüfung für die Rekrutierung
 Erhebungsorgan:
@@ -7193,12 +7059,6 @@ Aushebungsorgane
 Besondere Bestimmungen:
 
 –
-
-142
-
-Durchführung von statistischen Erhebungen des Bundes
-
-431.012.1
 
 131. Observatorium Sport und Bewegung Schweiz
 Erhebungsorgan:
@@ -7240,7 +7100,7 @@ Besondere Bestimmungen:
 
 –
 
-143
+115
 
 431.012.1
 
@@ -7291,12 +7151,6 @@ Besondere Bestimmungen:
 
 –
 
-144
-
-Durchführung von statistischen Erhebungen des Bundes
-
-431.012.1
-
 133. Erwerb von Grundstücken durch Personen im Ausland
 Erhebungsorgan:
 
@@ -7334,11 +7188,11 @@ Besondere Bestimmungen:
 
 –
 
-145
+116
 
 431.012.1
 
-Statistik
+Statistikerhebungsverordnung
 
 134. Amtliches Verzeichnis der Zivilstandskreise der Schweiz
 Erhebungsorgan:
@@ -7382,61 +7236,7 @@ Besondere Bestimmungen:
 
 –
 
-146
-
-Durchführung von statistischen Erhebungen des Bundes
-
-431.012.1
-
-135. Statistik der Drogentoten
-Erhebungsorgan:
-
-Bundesamt für Polizei
-
-Erhebungsgegenstand:
-
-Den Zentralstellendiensten von den
-kantonalen Polizeistellen gemeldete
-Drogentote, epidemiologische
-Analyse
-
-Art der Erhebung und Erhebungsmethode:
-
-Vollerhebung
-
-Befragte:
-
-Kantone
-
-Auskunftspflicht:
-
-Obligatorisch
-
-Zeitpunkt der Durchführung:
-
-–
-
-Periodizität:
-
-Jährlich
-
-Mitwirkende bei der Durchführung:
-
-Bundesamt für Gesundheit,
-BFS
-
-Besondere Bestimmungen:
-
-Die Daten werden dem BFS im
-Rahmen der Todesursachenstatistik
-zur Verfügung gestellt
-
-147
-
-431.012.1
-
-Statistik
-
+135. Aufgehoben
 136. Berichterstattung der in der Schweiz tätigen
 Versicherungsunternehmen
 Erhebungsorgan:
@@ -7477,11 +7277,11 @@ Besondere Bestimmungen:
 
 –
 
-148
-
-Durchführung von statistischen Erhebungen des Bundes
+117
 
 431.012.1
+
+Statistik
 
 137. Finanzstatistik der öffentlichen Verwaltungen
 Erhebungsorgan:
@@ -7528,12 +7328,6 @@ Besondere Bestimmungen:
 
 –
 
-149
-
-431.012.1
-
-Statistik
-
 138. Statistik der direkten Bundessteuer
 Erhebungsorgan:
 
@@ -7575,11 +7369,11 @@ Besondere Bestimmungen:
 Lieferung der Daten durch die
 Kantone auf EDV-Datenträgern
 
-150
-
-Durchführung von statistischen Erhebungen des Bundes
+118
 
 431.012.1
+
+Statistikerhebungsverordnung
 
 139. Direkte Bundessteuer: Steuererträge und Kopfquoten
 nach Gemeinden
@@ -7623,12 +7417,6 @@ Besondere Bestimmungen:
 Lieferung der Daten durch die
 Kantone auf EDV-Datenträgern
 
-151
-
-431.012.1
-
-Statistik
-
 140. Steuerbelastung in der Schweiz
 Erhebungsorgan:
 
@@ -7668,11 +7456,11 @@ Besondere Bestimmungen:
 
 –
 
-152
-
-Durchführung von statistischen Erhebungen des Bundes
+119
 
 431.012.1
+
+Statistik
 
 141. Gesamtschweizerische Vermögensstatistik
 Erhebungsorgan:
@@ -7713,12 +7501,6 @@ Kantonale Steuerverwaltungen
 Besondere Bestimmungen:
 
 –
-
-153
-
-431.012.1
-
-Statistik
 
 142. Aussenhandelsstatistik
 Erhebungsorgan:
@@ -7763,11 +7545,11 @@ Gebrauchszolltarifs (SR 632.10
 Anhang) veröffentlicht. Im Einzelfall
 können gewisse Zahlen zusammengefasst werden.
 
-154
-
-Durchführung von statistischen Erhebungen des Bundes
+120
 
 431.012.1
+
+Statistikerhebungsverordnung
 
 143. Transitstatistik
 Erhebungsorgan:
@@ -7810,12 +7592,6 @@ Besondere Bestimmungen:
 
 –
 
-155
-
-431.012.1
-
-Statistik
-
 144. Mineralölsteuerstatistik
 Erhebungsorgan:
 
@@ -7856,11 +7632,11 @@ Besondere Bestimmungen:
 
 –
 
-156
-
-Durchführung von statistischen Erhebungen des Bundes
+121
 
 431.012.1
+
+Statistik
 
 145. Kollektive Arbeitsstreitigkeiten
 Erhebungsorgan:
@@ -7873,11 +7649,12 @@ Streiks und Aussperrungen
 
 Art der Erhebung und Erhebungsmethode:
 
-Teilerhebung
+Vollerhebung
 
 Befragte:
 
-Unternehmen, Arbeitnehmerorganisationen
+Sozialpartner, Unternehmungen und
+öffentliche Verwaltungen
 
 Auskunftspflicht:
 
@@ -7898,12 +7675,6 @@ Mitwirkende bei der Durchführung:
 Besondere Bestimmungen:
 
 –
-
-157
-
-431.012.1
-
-Statistik
 
 146. Private und öffentliche Arbeitsvermittlungen und Personalverleih
 Erhebungsorgan:
@@ -7947,11 +7718,11 @@ Besondere Bestimmungen:
 
 –
 
-158
-
-Durchführung von statistischen Erhebungen des Bundes
+122
 
 431.012.1
+
+Statistikerhebungsverordnung
 
 147. Statistik über die Arbeitslosenversicherung und
 Insolvenzentschädigung
@@ -7998,7 +7769,7 @@ Gemäss Artikel 6 der Verordnung
 vom 28. November 1983 über die
 Informations- und Auszahlungssysteme der Arbeitslosenversicherung (SR 837.063.1)
 
-159
+123
 
 431.012.1
 
@@ -8046,12 +7817,6 @@ Verordnung vom 1. November 2006
 über das Informationssystem für die
 Arbeitsvermittlung und Arbeitsmarktstatistik (SR 823.114)
 
-160
-
-Durchführung von statistischen Erhebungen des Bundes
-
-431.012.1
-
 149. Registrierte arbeitslose und nicht arbeitslose Stellensuchende
 Erhebungsorgan:
 
@@ -8094,11 +7859,11 @@ Verordnung vom 1. November 2006
 über das Informationssystem für die
 Arbeitsvermittlung und Arbeitsmarktstatistik (SR 823.114)
 
-161
+124
 
 431.012.1
 
-Statistik
+Statistikerhebungsverordnung
 
 150. Arbeitsmarktliche Massnahmen (AM)
 Erhebungsorgan:
@@ -8145,12 +7910,6 @@ Verordnung vom 1. November 2006
 über das Informationssystem für die
 Arbeitsvermittlung und Arbeitsmarktstatistik (SR 823.114)
 
-162
-
-Durchführung von statistischen Erhebungen des Bundes
-
-431.012.1
-
 151. Konsumentenstimmungsindex
 Erhebungsorgan:
 
@@ -8191,7 +7950,7 @@ Besondere Bestimmungen:
 
 –
 
-163
+125
 
 431.012.1
 
@@ -8236,12 +7995,6 @@ Besondere Bestimmungen:
 
 –
 
-164
-
-Durchführung von statistischen Erhebungen des Bundes
-
-431.012.1
-
 153. Standardisierte Vollkostenrechnung im Berufsbildungsbereich
 Erhebungsorgan:
 
@@ -8279,13 +8032,13 @@ Jährlich
 Mitwirkende bei der Durchführung:
 Besondere Bestimmungen:
 
-–
+126
 
-165
+–
 
 431.012.1
 
-Statistik
+Statistikerhebungsverordnung
 
 154. Zentrale Auswertung von Buchhaltungsdaten
 Erhebungsorgan:
@@ -8331,11 +8084,11 @@ Vertrag über die Zusammenarbeit im
 Rahmen der zentralen Auswertung
 von landwirtschaftlichen Buchhaltungsdaten (Zusammenarbeitsvertrag)
 
-166
-
-Durchführung von statistischen Erhebungen des Bundes
+127
 
 431.012.1
+
+Statistik
 
 155. Obstkulturen der Schweiz
 Erhebungsorgan:
@@ -8379,11 +8132,11 @@ Besondere Bestimmungen:
 Die KZO werden für ihre Arbeit
 entschädigt.
 
-167
+128
 
 431.012.1
 
-Statistik
+Statistikerhebungsverordnung
 
 156. Rebbau-Statistik
 Erhebungsorgan:
@@ -8430,11 +8183,11 @@ Weinverordnung vom
 14. November 2007 (SR 916.140)
 erhobenen Daten der Kantone.
 
-168
-
-Durchführung von statistischen Erhebungen des Bundes
+129
 
 431.012.1
+
+Statistik
 
 157. Schätzung des Ertrages der Apfel- und Birnenkulturen
 der Schweiz (Bavendorfer Methode)
@@ -8477,16 +8230,10 @@ Besondere Bestimmungen:
 Die KZO werden für ihre Arbeit
 entschädigt.
 
-169
-
-431.012.1
-
-Statistik
-
 158. Tierseuchenstatistik
 Erhebungsorgan:
 
-Bundesamt für Veterinärwesen
+Bundesamt für Lebensmittelsicherheit und Veterinärwesen
 
 Erhebungsgegenstand:
 
@@ -8520,16 +8267,16 @@ Besondere Bestimmungen:
 
 –
 
-170
-
-Durchführung von statistischen Erhebungen des Bundes
+130
 
 431.012.1
+
+Statistikerhebungsverordnung
 
 159. Fleischkontrollstatistik
 Erhebungsorgan:
 
-Bundesamt für Veterinärwesen
+Bundesamt für Lebensmittelsicherheit und Veterinärwesen
 
 Erhebungsgegenstand:
 
@@ -8565,16 +8312,10 @@ Besondere Bestimmungen:
 
 –
 
-171
-
-431.012.1
-
-Statistik
-
 160. Tierversuchsstatistik
 Erhebungsorgan:
 
-Bundesamt für Veterinärwesen
+Bundesamt für Lebensmittelsicherheit und Veterinärwesen
 
 Erhebungsgegenstand:
 
@@ -8610,11 +8351,11 @@ Besondere Bestimmungen:
 
 –
 
-172
-
-Durchführung von statistischen Erhebungen des Bundes
+131
 
 431.012.1
+
+Statistik
 
 161. Tätigkeit der paritätischen Schlichtungsbehörden
 Erhebungsorgan:
@@ -8658,11 +8399,11 @@ Besondere Bestimmungen:
 
 –
 
-173
+132
 
 431.012.1
 
-Statistik
+Statistikerhebungsverordnung
 
 162. Alpenquerender Güterverkehr auf Strasse und Schiene
 Erhebungsorgan:
@@ -8713,11 +8454,11 @@ Zeitpunkt der Durchführung:
 
 Erstmals 1979
 
-174
-
-Durchführung von statistischen Erhebungen des Bundes
+133
 
 431.012.1
+
+Statistik
 
 Periodizität:
 
@@ -8736,11 +8477,11 @@ Besondere Bestimmungen:
 
 –
 
-175
+134
 
 431.012.1
 
-Statistik
+Statistikerhebungsverordnung
 
 163. Bauzonenstatistik Schweiz
 Erhebungsorgan:
@@ -8783,12 +8524,6 @@ Mitwirkende bei der Durchführung:
 Besondere Bestimmungen:
 
 –
-
-176
-
-Durchführung von statistischen Erhebungen des Bundes
-
-431.012.1
 
 164. Luftverkehrsstatistik
 Erhebungsorgan:
@@ -8834,7 +8569,7 @@ Besondere Bestimmungen:
 
 –
 
-177
+135
 
 431.012.1
 
@@ -8883,12 +8618,6 @@ Sinn und werden dementsprechend
 aufbewahrt. Die Namen der Unternehmen werden in Abweichung zu
 Artikel 10 veröffentlicht
 
-178
-
-Durchführung von statistischen Erhebungen des Bundes
-
-431.012.1
-
 166. Elektrizitätsstatistik
 Erhebungsorgan:
 
@@ -8928,11 +8657,11 @@ Besondere Bestimmungen:
 
 –
 
-179
+136
 
 431.012.1
 
-Statistik
+Statistikerhebungsverordnung
 
 167. Gesamtenergiestatistik
 Erhebungsorgan:
@@ -8987,13 +8716,13 @@ Besondere Bestimmungen:
 
 –
 
-180
+168. und 169. Aufgehoben
 
-Durchführung von statistischen Erhebungen des Bundes
+137
 
 431.012.1
 
-168. und 169 Aufgehoben
+Statistik
 
 170. Konjunktur-, Investitions- und Innovationsumfragen
 Erhebungsorgan:
@@ -9036,12 +8765,6 @@ Besondere Bestimmungen:
 
 –
 
-181
-
-431.012.1
-
-Statistik
-
 171. Detailhandelsumsätze, Konjunkturerhebung
 Erhebungsorgan:
 
@@ -9081,14 +8804,14 @@ BFS
 
 Besondere Bestimmungen:
 
-Ab dem 1. Oktober 2013 wird das
+Ab dem 1. Oktober 2014 wird das
 BFS Erhebungsorgan.
 
-182
-
-Durchführung von statistischen Erhebungen des Bundes
+138
 
 431.012.1
+
+Statistikerhebungsverordnung
 
 172. Erhebung zum Verhältnis Mensch – Raum, Landschaft, Natur
 Erhebungsorgan:
@@ -9133,12 +8856,6 @@ Besondere Bestimmungen:
 
 –
 
-183
-
-431.012.1
-
-Statistik
-
 173. Statistiken zur Kulturfinanzierung
 Erhebungsorgan:
 
@@ -9180,11 +8897,11 @@ Besondere Bestimmungen:
 
 –
 
-184
-
-Durchführung von statistischen Erhebungen des Bundes
+139
 
 431.012.1
+
+Statistik
 
 174. Gemeindewahlen
 Erhebungsorgan:
@@ -9225,12 +8942,6 @@ Besondere Bestimmungen:
 
 –
 
-185
-
-431.012.1
-
-Statistik
-
 175. Produktions-, Auftrags- und Umsatzstatistik des Baugewerbes
 Erhebungsorgan:
 
@@ -9243,7 +8954,9 @@ im Baugewerbe
 
 Art der Erhebung und Erhebungsmethode:
 
-Repräsentative Umfrage, Vollerhebung bei den Grossunternehmen
+Repräsentative Stichprobe, Vollerhebung bei den Grossunternehmen;
+Verknüpfung von Daten aus folgenden Quellen: Betriebs- und Unternehmensregister (BUR), Schweizerischer Baumeisterverband, Eidgenössische Steuerverwaltung (MWST),
+Eidgenössische Zollverwaltung
 
 Befragte:
 
@@ -9269,11 +8982,11 @@ Besondere Bestimmungen:
 
 –
 
-186
-
-Durchführung von statistischen Erhebungen des Bundes
+140
 
 431.012.1
+
+Statistikerhebungsverordnung
 
 176. Produktions-, Auftrags- und Umsatzstatistik der Industrie
 Erhebungsorgan:
@@ -9287,7 +9000,12 @@ der Industrie
 
 Art der Erhebung und Erhebungsmethode:
 
-Repräsentative Umfrage, Vollerhebung bei den Grossunternehmen
+Repräsentative Stichprobe, Vollerhebung bei den Grossunternehmen;
+Verknüpfung von Daten aus folgenden Quellen:
+Betriebs- und Unternehmensregister
+(BUR), Bundesamt für Energie,
+Schweizerische Pflichtlagerorganisation für flüssige Treib- und Brennstoffe, Verband der Schweizerischen
+Gasindustrie, Eidgenössische Steuerverwaltung (MWST), Eidgenössische Zollverwaltung
 
 Befragte:
 
@@ -9313,7 +9031,7 @@ Besondere Bestimmungen:
 
 –
 
-187
+141
 
 431.012.1
 
@@ -9339,7 +9057,9 @@ wissenschaftlichen und technischen Dienstleistungen
 
 Art der Erhebung und Erhebungsmethode:
 
-Repräsentative Umfrage, Vollerhebung bei den Grossunternehmen
+Repräsentative Stichprobe, Vollerhebung bei den Grossunternehmen;
+Verknüpfung von Daten aus folgenden Quellen: Betriebs- und Unternehmensregister (BUR), Eidgenössische Steuerverwaltung (MWST),
+Eidgenössische Zollverwaltung
 
 Befragte:
 
@@ -9365,11 +9085,11 @@ Besondere Bestimmungen:
 
 –
 
-188
-
-Durchführung von statistischen Erhebungen des Bundes
+142
 
 431.012.1
+
+Statistikerhebungsverordnung
 
 178. Schweizerische automatische Strassenverkehrszählung (SASVZ)
 Erhebungsorgan:
@@ -9414,7 +9134,7 @@ Die Verkehrszählungen erfolgen
 namentlich auf National- und auf
 wichtigen Hauptstrassen.
 
-189
+143
 
 431.012.1
 
@@ -9427,11 +9147,13 @@ Bundesamt für Statistik
 
 Erhebungsgegenstand:
 
-Betrieblich unterstützte unternehmensinterne und -externe Weiterbildung, Weiterbildungskosten und finanzierung, Stellenwert der Weiterbildung im Unternehmen
+Betrieblich unterstützte unternehmensinterne und -externe Weiterbildung, Weiterbildungskosten und
+-finanzierung, Stellenwert der Weiterbildung im Unternehmen
 
 Art der Erhebung und Erhebungsmethode:
 
-Repräsentative Stichprobe
+Repräsentative Stichprobe; Verknüpfung mit Daten des Betriebs- und
+Unternehmensregisters (BUR)
 
 Befragte:
 
@@ -9460,11 +9182,11 @@ Besondere Bestimmungen:
 
 –
 
-190
-
-Durchführung von statistischen Erhebungen des Bundes
+144
 
 431.012.1
+
+Statistikerhebungsverordnung
 
 180. Güterverkehr mit Lieferwagen
 Erhebungsorgan:
@@ -9489,8 +9211,7 @@ Halter/innen von inländischen leichten Sachentransportfahrzeugen
 
 Auskunftspflicht:
 
-Obligatorisch für geschäftlich
-genutzte Fahrzeuge
+Obligatorisch für geschäftlich genutzte Fahrzeuge
 
 Zeitpunkt der Durchführung:
 
@@ -9511,7 +9232,7 @@ Erhebung freiwillig für Fahrzeuge,
 die ausschliesslich privat genutzt
 werden
 
-191
+145
 
 431.012.1
 
@@ -9564,11 +9285,11 @@ Besondere Bestimmungen:
 
 –
 
-192
-
-Durchführung von statistischen Erhebungen des Bundes
+146
 
 431.012.1
+
+Statistikerhebungsverordnung
 
 182. Abdeckungserhebung zur eidgenössischen Volkszählung
 Erhebungsorgan:
@@ -9609,8 +9330,7 @@ Zeitpunkt der Durchführung:
 
 Periodizität:
 
-2013, weitere Erhebungen bei
-Bedarf
+2013, weitere Erhebungen bei Bedarf
 
 Mitwirkende bei der Durchführung:
 
@@ -9620,7 +9340,7 @@ Besondere Bestimmungen:
 
 –
 
-193
+147
 
 431.012.1
 
@@ -9682,11 +9402,285 @@ Besondere Bestimmungen:
 
 –
 
-194
-
-Durchführung von statistischen Erhebungen des Bundes
+148
 
 431.012.1
+
+Statistikerhebungsverordnung
+
+184. Verlaufsstatistische Analysen im Bildungsbereich
+Erhebungsorgan
+
+Bundesamt für Statistik
+
+Erhebungsgegenstand:
+
+Zusammenführen der pseudonymisierten Personendaten im Bildungsbereich mit Personen- und Haushaltsdaten aus der registerbasierten
+Volkszählung und der Zivilstandsereignisse gemäss den Erhebungen der
+natürlichen Bevölkerungsbewegung
+
+Art der Erhebung und Erhebungsmethode:
+
+Sekundärauswertung; Verknüpfung
+von Daten aus folgenden Quellen:
+Personen in Ausbildung, Bildungsabschlüsse, Schweizerische Studierendendatei SHIS, Stipendien und
+Darlehen, Schulpersonal, Schweizerische Hochschulpersonaldatei,
+Statistik der Bevölkerung und der
+Haushalte (STATPOP), Statistik der
+natürlichen Bevölkerungsbewegung
+
+Befragte:
+
+–
+
+Auskunftspflicht:
+
+–
+
+Zeitpunkt der Durchführung:
+
+–
+
+Periodizität:
+
+Jährlich
+
+Mitwirkende bei der Durchführung:
+
+–
+
+Besondere Bestimmungen:
+
+Die Daten dürfen länger als 30 Jahre
+in pseudonymisierter Form aufbewahrt werden
+
+149
+
+431.012.1
+
+Statistik
+
+185. Landwirtschaftliche Betriebsparameter zur Berechnung
+der Ammoniak-Emissionen
+Erhebungsorgan:
+
+Bundesamt für Umwelt
+
+Erhebungsgegenstand:
+
+Ausgestaltung und Nutzung von
+Stall-Systemen für verschiedene
+Tierkategorien; Fütterung der Nutztiere; Weidedauer; Art der Lagerung,
+Aufbereitung und Ausbringung der
+flüssigen und festen Hofdünger;
+eingesetzte Mineraldüngermengen.
+
+Art der Erhebung und Erhebungsmethode:
+
+Erhebung bei einer repräsentativen
+Stichprobe von Landwirtschaftsbetrieben, die vom BFS auf der Grundlage der Strukturerhebung gezogen
+wird. Verknüpfung der Daten durch
+das BFS mit der Landwirtschaftlichen Betriebszählung
+
+Befragte:
+
+Landwirtschaftsbetriebe
+
+Auskunftspflicht:
+
+Obligatorisch
+
+Zeitpunkt der Durchführung:
+
+2015
+
+Periodizität:
+
+Alle 5 Jahre, erstmals 2015. Für die
+Zwischenjahre wird interpoliert und
+auf die Landwirtschaftliche Betriebszählung (Grund- und Zusatzerhebung) des BFS abgestellt.
+
+Mitwirkende bei der Durchführung:
+
+BFS, Berner Fachhochschule: Hochschule für Agrar-, Forst- und Lebensmittelwissenschaften (HAFL).
+
+Besondere Bestimmungen:
+
+Der Bund ist nach Artikel 44 des
+Umweltschutzgesetzes vom
+7. Oktober 1983 (SR 814.01) verpflichtet, Erhebungen über die Umweltbelastung durchzuführen. Nach
+Artikel 12 der LuftreinhalteVerordnung vom 16. Dezember 1985
+(SR 814.318.142.1) besteht eine
+Auskunftspflicht von Anlagebetreibern, die Luftverunreinigungen
+verursachen. Die Schweiz ist nach
+Artikel 7 des Göteborg-Protokolls
+(UNECE; SR 0.814.327) verpflichtet,
+über die Emissionen Bericht zu
+erstatten.
+
+150
+
+431.012.1
+
+Statistikerhebungsverordnung
+
+186. Thematische Erhebung zum Lebensmittelverzehr und
+Ernährungsverhalten: Nationale Ernährungserhebung
+Erhebungsorgan:
+
+Bundesamt für Gesundheit
+
+Erhebungsgegenstand:
+
+Repräsentative Daten der erwachsenen Bevölkerung in der Schweiz
+zum Lebensmittelverzehr, Ernährungs- und Bewegungsverhalten
+sowie erfragte und gemessene
+anthropometrische Daten (Körpergrösse, Körpergewicht, Taillen- und
+Hüftumfang).
+
+Art der Erhebung und Erhebungsmethode:
+
+Repräsentative Stichprobe von ca.
+2000 Personen; persönliche und
+telefonische Befragung; Messung
+der anthropometrischen Daten.
+Schriftlicher Fragebogen zum Ernährungs- und Bewegungsverhalten.
+
+Befragte:
+
+Personen im Alter von 18–75 Jahren
+
+Auskunftspflicht:
+
+Freiwillig
+
+Zeitpunkt der Durchführung:
+
+2. Quartal 2013 bis Ende 2014
+
+Periodizität:
+
+Laufend
+
+Mitwirkende bei der Durchführung:
+
+Institut Universitaire de Médecine
+Sociale et Préventive (IUMSP) du
+Centre Hospitalier Universitaire
+Vaudois (CHUV); Berner Fachhochschule (BFH), Fachbereich Gesundheit; Institut für Sozial- und Präventivmedizin der Universität Bern,
+Abteilung Gesundheitsforschung.
+
+Besondere Bestimmungen:
+
+–
+
+151
+
+431.012.1
+
+Statistik
+
+187. Nationale Krebsstatistik
+Erhebungsorgan:
+
+Bundesamt für Gesundheit
+
+Erhebungsgegenstand:
+
+Daten zur Inzidenz und Prävalenz
+der Krebserkrankungen
+
+Art der Erhebung und Erhebungsmethode:
+
+Vollerhebung der Krebserkrankungen in den Kantonen mit Krebsregister
+
+Befragte:
+
+Kantonale Krebsregister und
+Schweizerisches Kinderkrebsregister
+
+Auskunftspflicht:
+
+Freiwillig
+
+Zeitpunkt der Durchführung:
+
+Seit 2008
+
+Periodizität:
+
+Laufend
+
+Mitwirkende bei der Durchführung:
+
+Nationales Institut für Krebsepidemiologie und -registrierung (Nicer),
+BFS
+
+Besondere Bestimmungen:
+
+–
+
+152
+
+431.012.1
+
+Statistikerhebungsverordnung
+
+188. Statistik der Suchtberatung und Suchtbehandlung
+in der Schweiz (act-info)
+Erhebungsorgan:
+
+Bundesamt für Gesundheit
+
+Erhebungsgegenstand:
+
+Eintritte und Austritte; soziodemografische Angaben der Patienten;
+Risikoverhalten; konsumierte Substanzen und damit verbundene
+Probleme; soziale Integration
+
+Art der Erhebung und Erhebungsmethode:
+
+Vollerhebung
+
+Befragte:
+
+Zuständige kantonale Behörden;
+Suchthilfeinstitutionen für Personen
+mit problematischem Konsum und
+anderen Abhängigkeiten
+
+Auskunftspflicht:
+
+Obligatorisch für den Bereich der
+illegalen Betäubungsmittel und der
+psychotropen Stoffe
+Freiwillig im Rahmen der Suchtprävention und Suchtformen ausserhalb
+illegaler Betäubungsmittel und
+psychotroper Stoffe
+
+Zeitpunkt der Durchführung:
+
+–
+
+Periodizität:
+
+Laufend
+
+Mitwirkende bei der Durchführung:
+
+Kantone; Sucht Schweiz; Schweizer
+Institut für Sucht- und Gesundheitsforschung (ISGF)
+Artikel 3f und Artikel 29–29e des
+Betäubungsmittelgesetzes vom
+3. Oktober 1951 (SR 812.121)
+
+Besondere Bestimmungen:
+
+153
+
+431.012.1
+
+Statistik
 
 Inhaltsverzeichnis
 1. Abschnitt: Allgemeine Bestimmungen
@@ -9701,6 +9695,14 @@ Art. 2
 Durchführung
 
 Art. 3
+
+Statistische Grundsätze und Standards
+
+Art. 3a
+
+Zusammenarbeit mit der Europäischen Union
+
+Art. 3b
 
 Zusatzerhebungen für Kantone und Gemeinden
 
@@ -9722,6 +9724,10 @@ Verwendung der Angaben
 
 Art. 8
 
+Bearbeitung von Einzeldaten
+
+Art. 8a
+
 Weitergabe von Einzeldaten
 
 Art. 9
@@ -9730,7 +9736,7 @@ Veröffentlichung der Ergebnisse
 
 Art. 10
 
-Vernichtung der Daten
+Vernichtung der Personenbezeichnungen und der Erhebungspapiere
 
 Art. 11
 
@@ -9771,8 +9777,43 @@ Entschädigung für Datenlieferungen
 
 Art. 13g
 
+2a. Abschnitt: Datenverknüpfungen
+Begriff
+
+Art. 13h
+
+Grundsätze
+
+Art. 13i
+
+154
+
+Statistikerhebungsverordnung
+
+431.012.1
+
+Voraussetzungen
+
+Art. 13j
+
+Verknüpfungen im Auftrag Dritter
+
+Art. 13k
+
+Weitergabe verknüpfter Daten
+
+Art. 13l
+
+Vernichtung verknüpfter Daten
+
+Art. 13m
+
+Kennzeichnung von Datenverknüpfungen
+
+Art. 13n
+
 3. Abschnitt: Schlussbestimmungen
-Aufhebung von anderen Erlassen
+Vollzug
 
 Art. 14
 
@@ -9780,14 +9821,8 @@ Inkrafttreten
 
 Art. 15
 
-195
-
-431.012.1
-
-Statistik
-
 Anhang – Liste der statistischen Erhebungen
-1. Statistik des jährlichen Bevölkerungsstandes (ESPOP)
+1. Aufgehoben
 2. Statistik der Geburten
 3. Statistik des Gesundheitszustands der Lebendgeborenen
 4. Statistik der Anerkennungen, Anerkennungen vor Gericht und gerichtlichen
@@ -9798,7 +9833,7 @@ Feststellungen der Vaterschaft
 8. Statistik der gerichtlichen Eheauflösungen
 9. Statistik der gerichtlichen Auflösungen eingetragener Partnerschaften
 10. Statistik der Todesfälle und Todesursachen
-11. Statistik der Wanderungen der schweizerischen Wohnbevölkerung
+11. Aufgehoben
 12. Statistik der soziodemografischen Biografien
 13. Amtliches Gemeindeverzeichnis der Schweiz
 14. Staaten- und Gebietsschlüssel für Statistiken des Bundes
@@ -9809,6 +9844,12 @@ Feststellungen der Vaterschaft
 19. Statistik der Gesamtarbeitsverträge (GAV)
 20. Statistik der Lohnentwicklung aufgrund von Unfallmeldungen
 21. Lohnstrukturerhebung
+155
+
+431.012.1
+
+Statistik
+
 22. Aktualisierungserhebungen des Betriebs- und Unternehmensregisters (BUR)
 23. Statistik der Struktur und Demographie von Unternehmen (STATENT)
 24. Betreibungs- und Konkursstatistik
@@ -9816,21 +9857,15 @@ Feststellungen der Vaterschaft
 26. Landesindex der Konsumentenpreise und harmonisierter
 Verbraucherpreisindex
 27. Statistik der Mietpreise, laufende Erhebung
-28. Statistik der Mietpreise, Strukturerhebung
+28. Aufgehoben
 29. Preiserhebungen für internationale Preis- und Kaufkraftvergleiche
 30. Schweizerischer Baupreisindex
-31. Produktions-, Auftrags-, Umsatz- und Lagerstatistik
-196
-
-Durchführung von statistischen Erhebungen des Bundes
-
-431.012.1
-
+31. Aufgehoben
 32. Produktions- und Wertschöpfungsstatistik
 33. Statistik der Detailhandelsumsätze, Strukturerhebung
 34. Haushaltsbudgeterhebung
-35. Statistik der Einkommen und Lebensbedingungen (Statistics on Income and
-Living Conditions, SILC)
+35. Statistik der Einkommen und Lebensbedingungen
+(Statistics on Income and Living Conditions, SILC)
 36. Versicherungsprämienindex
 37. Landwirtschaftliche Betriebszählung
 38. Bilanz des Fleisch- und Geflügelmarktes
@@ -9849,6 +9884,13 @@ Living Conditions, SILC)
 51. Strassenrechnung
 52. Einreise von Motorfahrzeugen in die Schweiz
 53. Statistik des öffentlichen Verkehrs
+
+156
+
+Statistikerhebungsverordnung
+
+431.012.1
+
 54. Eisenbahnrechnung
 55. Alpen- und grenzquerender Personenverkehr
 56. Pensionskassenstatistik
@@ -9859,11 +9901,6 @@ Living Conditions, SILC)
 61. Statistiken der ambulanten Gesundheitsversorgung
 62. Medizinische Statistik der Krankenhäuser
 63. Thematische Erhebung zum Bereich Gesundheit: Schweizerische Gesundheitsbefragung (SGB)
-
-197
-
-431.012.1
-
 64. Statistik der diagnosebezogenen Fallkosten
 65. Statistik des Schwangerschaftsabbruchs
 66. Statistik der medizinisch unterstützten Fortpflanzung
@@ -9886,34 +9923,33 @@ Living Conditions, SILC)
 83. Film- und Kinostatistik
 84. Nationalratswahlen
 85. Kantonale Wahlen
+
+157
+
+431.012.1
+
+Statistik
+
 86. Eidgenössische Volksabstimmungen
 87. Polizeiliche Kriminalstatistik
 88. Strafurteilsstatistik
 89. Jugendstrafurteilsstatistik
 90. Erhebung über den Freiheitsentzug und die Untersuchungshaft
-91. Strafvollzugsstatistik
+91. Statistik des Vollzugs von Sanktionen
 92. Anstaltenkatalog (Strafvollzug)
 93. Statistik der gemeinnützigen Arbeit
 94. Statistik des elektronisch überwachten Strafvollzugs (EM)
 95. Opferhilfestatistik
 96. Bewährungshilfestatistik
-198
-
-Statistik
-
-Durchführung von statistischen Erhebungen des Bundes
-
-431.012.1
-
 97. Aufgehoben
 98. Strukturerhebung
-99. Statistik der Personen und der Haushalte (STATPOP)
+99. Statistik der Bevölkerung und der Haushalte (STATPOP)
 100. Basiserhebung der Gebäude und Wohnungen
 101. Thematische Erhebung zum Bereich Aus- und Weiterbildung
 102. Erhebung zu Familien und Generationen (EFG)
 103. Erhebung zu Sprache, Religion und Kultur (ESRK)
-104. Thematische Erhebung zum Bereich Mobilität und Verkehr: Mikrozensus
-Mobilität und Verkehr
+104. Thematische Erhebung zum Bereich Mobilität und Verkehr:
+Mikrozensus Mobilität und Verkehr
 105. Omnibus-Erhebung
 106. Finanzstatistik der bedarfsabhängigen Sozialleistungen
 107. Erhebung der Umweltschutzausgaben
@@ -9929,21 +9965,23 @@ und andere Länder des Südens und Ostens
 115. Abfallstatistik
 116. Sonderabfallstatistik
 117. Treibhausgasinventar
+158
+
+Statistikerhebungsverordnung
+
+431.012.1
+
 118. Infektionskrankheiten
 119. Statistik über die Dosimetrie der beruflich strahlenexponierten Personen
 120. Bericht der Kantone über die Ausführung des Betäubungsmittelgesetzes
 121. Sentinella
 122. Swiss Paediatric Surveillance Unit (SPSU)
 123. Statistik der Prämienverbilligung
-124. Nationale Methadonstatistik
+124. Aufgehoben
 125. Suchtmonitoring Schweiz
 126. Krankenversicherungsstatistik
 127. Statistik über den Finanzhaushalt der obligatorischen Unfallversicherung
 (Unfallversicherungs-Betriebsrechnungen)
-199
-
-431.012.1
-
 128. Health Behaviour in School-Aged Children (HBSC)
 129. Statistik der beruflichen Vorsorge
 130. Sportliche Leistungsprüfung für die Rekrutierung
@@ -9951,7 +9989,7 @@ und andere Länder des Südens und Ostens
 132. Eidgenössische Jugend- und Rekrutenbefragungen «ch-x»
 133. Erwerb von Grundstücken durch Personen im Ausland
 134. Amtliches Verzeichnis der Zivilstandskreise der Schweiz
-135. Statistik der Drogentoten
+135. Aufgehoben
 136. Berichterstattung der in der Schweiz tätigen Versicherungsunternehmen
 137. Finanzstatistik der öffentlichen Verwaltungen
 138. Statistik der direkten Bundessteuer
@@ -9967,6 +10005,10 @@ und andere Länder des Südens und Ostens
 148. Offenen Stellen
 149. Registrierte arbeitslose und nicht arbeitslose Stellensuchende
 150. Arbeitsmarktliche Massnahmen (AM)
+159
+
+431.012.1
+
 151. Konsumentenstimmungsindex
 152. Berufsprüfungen und höhere Fachprüfungen
 153. Standardisierte Vollkostenrechnung im Berufsbildungsbereich
@@ -9978,14 +10020,6 @@ und andere Länder des Südens und Ostens
 158. Tierseuchenstatistik
 159. Fleischkontrollstatistik
 160. Tierversuchsstatistik
-200
-
-Statistik
-
-Durchführung von statistischen Erhebungen des Bundes
-
-431.012.1
-
 161. Tätigkeit der paritätischen Schlichtungsbehörden
 162. Alpenquerender Güterverkehr auf Strasse und Schiene
 163. Bauzonenstatistik Schweiz
@@ -10009,11 +10043,27 @@ Durchführung von statistischen Erhebungen des Bundes
 181. Arealstatistik
 182. Abdeckungserhebung zur eidgenössischen Volkszählung
 183. Befragung Sport Schweiz
+160
 
-201
+Statistik
+
+Statistikerhebungsverordnung
 
 431.012.1
 
-202
+184. Verlaufsstatistische Analysen im Bildungsbereich
+185. Landwirtschaftliche Betriebsparameter zur Berechnung
+der Ammoniak-Emissionen
+186. Thematische Erhebung zum Lebensmittelverzehr und Ernährungsverhalten:
+Nationale Ernährungserhebung
+187. Nationale Krebsstatistik
+188. Statistik der Suchtberatung und Suchtbehandlung
+in der Schweiz (act-info)
+
+161
+
+431.012.1
+
+162
 
 Statistik
