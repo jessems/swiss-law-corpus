@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.13"
 title: "Patientinnen- und Patientengesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://zh.odat.ch/cc/813.13-079.html"
+version: "2014-01-15"
+source: "https://zh.odat.ch/cc/813.13-083.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23053"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -179,13 +179,30 @@ Vor- und nachbehandelnde Ärztinnen und Ärzte sowie in geeigneter Weise auch an
 
 <sup>4</sup> Patientinnen und Patienten können eine Ergänzung verlangen, wenn sie ein schützenswertes Interesse haben.
 
-###### § 18 Aufbewahrung und Herausgabe
+###### § 18[^10] Aufbewahrung
 
-<sup>1</sup> Die Patientendokumentation bleibt Eigentum der Institution und wird während zehn Jahren nach Abschluss der letzten Behandlung aufbewahrt.
+<sup>1</sup> Patientendokumentationen sind Eigentum der Institution.
 
-<sup>2</sup> Nach Ablauf der Mindestaufbewahrungsfrist können Patientinnen und Patienten die Vernichtung oder Herausgabe der Patientendokumentation verlangen, sofern für deren weitere Aufbewahrung kein öffentliches Interesse besteht. Die Herausgabe kann mit Rücksicht auf schutzwürdige Interessen Dritter eingeschränkt werden.
+<sup>2</sup> Die Institution bewahrt Patientendokumentationen während zehn Jahren nach Abschluss der letzten Behandlung auf.
 
-<sup>3</sup> Diese Aufbewahrungsvorschriften gelten auch im Falle einer Betriebsaufgabe.
+<sup>3</sup> Sie kann die Aufbewahrungsfrist im Interesse der Patientin oder des Patienten oder zu Forschungszwecken auf 30 Jahre oder, in Absprache mit dem zuständigen Archiv, auf 50 Jahre verlängern.
+
+<sup>4</sup> Diese Aufbewahrungsvorschriften gelten auch im Falle einer Betriebsaufgabe.
+
+###### § 18a[^11] Archivierung und Herausgabe
+
+<sup>1</sup> Institutionen mit öffentlichen Aufgaben bieten Patientendokumentationen nach Ablauf der Aufbewahrungsfrist ungeachtet der beruflichen Schweigepflicht dem zuständigen Archiv zur Übernahme an.
+
+<sup>2</sup> Patientinnen und Patienten können verlangen, dass
+
+- a. ihre Patientendokumentation herausgegeben oder vernichtet wird, wenn sie vom zuständigen Archiv nicht übernommen wird oder wenn keine Anbietepflicht gemäss Abs. 1 besteht,
+- b. ihre von einem Archiv übernommene Patientendokumentation nicht öffentlich zugänglich ist, sondern Dritten nur zu nicht personenbezogenen Forschungszwecken zugänglich gemacht wird.
+
+<sup>3</sup> Die Herausgabe gemäss Abs. 2 lit. a kann mit Rücksicht auf schutzwürdige Interessen Dritter eingeschränkt werden.
+
+###### § 18b[^11] Vernichtung
+
+Die Institutionen vernichten oder anonymisieren Patientendokumentationen, die weder archiviert noch herausgegeben werden.
 
 ###### § 19 Akteneinsicht
 
@@ -193,7 +210,7 @@ Vor- und nachbehandelnde Ärztinnen und Ärzte sowie in geeigneter Weise auch an
 
 <sup>2</sup> Bezugspersonen und Dritten darf Einsicht in die Patientendokumentation nur mit dem Einverständnis der Patientinnen und Patienten oder aufgrund besonderer gesetzlicher Meldepflichten und -rechte oder einer Entbindung vom Amts- und Berufsgeheimnis gemäss Art. 320 und 321 StGB[^9] gewährt werden.
 
-<sup>3</sup> Das Verfahren richtet sich nach der Datenschutzgesetzgebung[^10].
+<sup>3</sup> Das Verfahren richtet sich nach der Datenschutzgesetzgebung[^12].
 
 <sup>4</sup> Für die Abgabe von Kopien aus Patientendokumentationen wird eine kostendeckende Gebühr verlangt.
 
@@ -203,13 +220,13 @@ Vor- und nachbehandelnde Ärztinnen und Ärzte sowie in geeigneter Weise auch an
 
 <sup>1</sup> Urteilsfähige Patientinnen und Patienten dürfen nur mit deren Einwilligung behandelt werden.
 
-<sup>2</sup> ...[^11]
+<sup>2</sup> ...[^13]
 
-###### § 21[^11]
+###### § 21[^13]
 
 ###### § 21a[^4] Unabhängige Instanz für Transplantationen
 
-Unabhängige Instanz gemäss Art. 13 Abs. 2 Bst. i des Transplantationsgesetzes vom 8. Oktober 2004[^12] für die Zustimmung zur Entnahme regenerierbarer Gewebe oder Zellen urteilsunfähiger oder minderjähriger Personen ist die Kantonale Ethikkommission.
+Unabhängige Instanz gemäss Art. 13 Abs. 2 Bst. i des Transplantationsgesetzes vom 8. Oktober 2004[^14] für die Zustimmung zur Entnahme regenerierbarer Gewebe oder Zellen urteilsunfähiger oder minderjähriger Personen ist die Kantonale Ethikkommission.
 
 ###### § 22 Ausdehnung von operativen Eingriffen
 
@@ -256,7 +273,7 @@ Zeigt sich im Verlaufe einer Operation, dass sie unvorhergesehen über das verei
 
 <sup>1</sup> Zuständig für die Anordnung von Zwangsmassnahmen nach diesem Gesetz sind die verantwortlichen Ärztinnen und Ärzte sowie in Notsituationen bis zu deren Eintreffen das zuständige Fachpersonal.
 
-<sup>2</sup> Für das Verfahren und den Rechtsschutz sind die Bestimmungen des ZGB[^5] sowie des Einführungsgesetzes zum Kindes- und Erwachsenenschutz vom 25. Juni 2012[^13] zu den freiheitseinschränkenden Massnahmen und den Zwangsbehandlungen im Rahmen fürsorgerischer Unterbringungen sinngemäss anwendbar.
+<sup>2</sup> Für das Verfahren und den Rechtsschutz sind die Bestimmungen des ZGB[^5] sowie des Einführungsgesetzes zum Kindes- und Erwachsenenschutz vom 25. Juni 2012[^15] zu den freiheitseinschränkenden Massnahmen und den Zwangsbehandlungen im Rahmen fürsorgerischer Unterbringungen sinngemäss anwendbar.
 
 ## B. Lehrveranstaltungen und Forschung
 
@@ -276,7 +293,7 @@ Zeigt sich im Verlaufe einer Operation, dass sie unvorhergesehen über das verei
 
 <sup>3</sup> Bei urteilsfähigen, minderjährigen Patientinnen oder Patienten und urteilsfähigen, unter umfassender Beistandschaft stehenden Patientinnen oder Patienten ist zusätzlich die Einwilligung der gesetzlichen Vertretung notwendig.[^4]
 
-<sup>4</sup> Bei urteilsunfähigen Patientinnen und Patienten ist die schriftliche Einwilligung der gesetzlichen Vertretung notwendig. Bei medizinischen Notfallsituationen ist Art. 56 des Bundesgesetzes vom 15. Dezember 2000 über Arzneimittel und Medizinprodukte[^14] sinngemäss anzuwenden.[^4]
+<sup>4</sup> Bei urteilsunfähigen Patientinnen und Patienten ist die schriftliche Einwilligung der gesetzlichen Vertretung notwendig. Bei medizinischen Notfallsituationen ist Art. 56 des Bundesgesetzes vom 15. Dezember 2000 über Arzneimittel und Medizinprodukte[^16] sinngemäss anzuwenden.[^4]
 
 <sup>5</sup> Für die Forschung an Toten gelten die Bestimmungen über die Obduktion.
 
@@ -288,7 +305,7 @@ Zeigt sich im Verlaufe einer Operation, dass sie unvorhergesehen über das verei
 
 <sup>2</sup> Den Angehörigen und Bezugspersonen wird eine würdevolle Sterbebegleitung und ein würdevolles Abschiednehmen von der verstorbenen Person ermöglicht.
 
-###### § 31[^11]
+###### § 31[^13]
 
 ## D. Obduktion und Transplantation
 
@@ -302,7 +319,7 @@ Zeigt sich im Verlaufe einer Operation, dass sie unvorhergesehen über das verei
 
 <sup>4</sup> Die gesetzliche Vertretung und die Bezugspersonen können Einsicht in den Obduktionsbefund verlangen.
 
-###### § 33[^15]
+###### § 33[^17]
 
 # 4. Abschnitt: Schlussbestimmungen
 
@@ -321,9 +338,11 @@ Dieses Gesetz tritt spätestens auf den 1. Januar 2005 in Kraft[^2].
 [^7]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
 [^8]: LS 810.1.
 [^9]: SR 311.0.
-[^10]: LS 170.4, LS 170.41.
-[^11]: Aufgehoben durch Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
-[^12]: SR 810.21.
-[^13]: LS 232.3.
-[^14]: SR 812.21.
-[^15]: Aufgehoben durch G vom 14. Januar 2008 (OS 63, 197; ABl 2007, 31). In Kraft seit 1. Juli 2008.
+[^10]: Fassung gemäss G vom 8. Juli 2013 (OS 68, 452; ABl 2012-09-28). In Kraft seit 15. Januar 2014.
+[^11]: Eingefügt durch G vom 8. Juli 2013 (OS 68, 452; ABl 2012-09-28). In Kraft seit 15. Januar 2014.
+[^12]: LS 170.4, LS 170.41.
+[^13]: Aufgehoben durch Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
+[^14]: SR 810.21.
+[^15]: LS 232.3.
+[^16]: SR 812.21.
+[^17]: Aufgehoben durch G vom 14. Januar 2008 (OS 63, 197; ABl 2007, 31). In Kraft seit 1. Juli 2008.
