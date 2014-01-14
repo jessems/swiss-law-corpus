@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/153"
 title: "Accordo europeo del 26 maggio 2000 sul trasporto internazionale di merci pericolose per via navigabile interna (ADN) (con R)"
 short: "ADN"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/153/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-153-20130101-it-pdf-a.pdf"
+version: "2014-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/153/20140115/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-153-20140115-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 1° ottobre 20102
 Ratificato dalla Svizzera con strumento depositato l’8 febbraio 2011
 Entrato in vigore per la Svizzera l’8 marzo 2011
 
-(Stato 1° gennaio 2013)
+(Stato 15 gennaio 2014)
 
 Le Parti Contraenti,
 desiderando stabilire di comune accordo dei principi e delle regole uniformi allo
@@ -136,7 +136,8 @@ dell’Ufficio federale dei trasporti:
 www.bav.admin.ch/dokumentation/grundlagen/index.html?lang=it > Disposizioni
 d’esecuzione.
 
-Trasporto internazionale di merci pericolose per via navigabile interna
+Trasporto internazionale di merci pericolose per via navigabile interna.
+Acc. europeo
 
 0.747.208
 
@@ -255,7 +256,8 @@ periodo di un anno dalla data di attuazione del Regolamento allegato, nel caso i
 termini la loro validità durante questo periodo. In tutti i casi, il periodo di validità
 4
 
-Trasporto internazionale di merci pericolose per via navigabile interna
+Trasporto internazionale di merci pericolose per via navigabile interna.
+Acc. europeo
 
 0.747.208
 
@@ -359,7 +361,8 @@ dovranno, a partire dalla data di entrata in vigore di quest’ultimo, automatic
 cessare di applicarsi nei rapporti tra Parti del presente Accordo che siano divenute
 6
 
-Trasporto internazionale di merci pericolose per via navigabile interna
+Trasporto internazionale di merci pericolose per via navigabile interna.
+Acc. europeo
 
 0.747.208
 
@@ -402,7 +405,6 @@ presente articolo può successivamente dichiarare tramite una comunicazione scri
 al Segretario Generale delle Nazioni Unite che il presente Accordo si applica a tutte
 o a parte delle sue vie navigabili interne contemplate dalla dichiarazione resa secondo i paragrafi 3a o 3b. L’Accordo si applica alle vie navigabili elencate nella dichiarazione un mese dopo il ricevimento della comunicazione da parte del Segretario
 Generale.
-
 7
 
 0.747.208
@@ -454,7 +456,8 @@ il Comitato d’Amministrazione.
 
 8
 
-Trasporto internazionale di merci pericolose per via navigabile interna
+Trasporto internazionale di merci pericolose per via navigabile interna.
+Acc. europeo
 
 0.747.208
 
@@ -554,7 +557,8 @@ Contraenti per l’accettazione.
 
 10
 
-Trasporto internazionale di merci pericolose per via navigabile interna
+Trasporto internazionale di merci pericolose per via navigabile interna.
+Acc. europeo
 
 0.747.208
 
@@ -590,7 +594,7 @@ Richieste, comunicazioni e opposizioni
 Il Segretario Generale delle Nazioni Unite informa tutte le Parti Contraenti e tutti gli
 Stati citati nell’Articolo 10, paragrafo 1, del presente Accordo di ogni richiesta,
 comunicazione od opposizione fatta ai sensi degli Articoli 19 e 20 precedenti e della
-data in cui ogni emendamento entra in vigore.5
+data in cui ogni emendamento entra in vigore.
 Art. 22
 
 Conferenza di revisione
@@ -606,19 +610,14 @@ Contraenti gli comunica la propria adesione alla richiesta.
 della Commissione Economica per l’Europa convoca inoltre una conferenza di
 revisione alla quale sono invitate tutte le Parti Contraenti e tutti gli Stati citati
 nell’Articolo 10, paragrafo 1, in seguito alla comunicazione per iscritto del Comitato
-
-5
-
-Fussnotentext
-
+di Amministrazione. Il Comitato di Amministrazione presenta una richiesta in
+seguito all’approvazione della maggioranza dei presenti e votanti del Comitato.
 11
 
 0.747.208
 
 Navigazione
 
-di Amministrazione. Il Comitato di Amministrazione presenta una richiesta in
-seguito all’approvazione della maggioranza dei presenti e votanti del Comitato.
 (3) Se viene indetta una conferenza ai sensi dei paragrafi 1 e 2 del presente articolo,
 il Segretario Esecutivo della Commissione Economica per l’Europa invita le Parti
 Contraenti a sottoporre, entro un periodo di tre mesi, le proposte che essi vogliano
@@ -645,11 +644,12 @@ invitato a predisporre una traduzione del Regolamento allegato in lingua tedesca
 
 12
 
-Trasporto internazionale di merci pericolose per via navigabile interna
+Trasporto internazionale di merci pericolose per via navigabile interna.
+Acc. europeo
 
 0.747.208
 
-Campo d’applicazione il 14 febbraio 2011
+Campo d’applicazione il 15 gennaio 20145
 Stati partecipanti
 
 Ratifica
@@ -657,6 +657,7 @@ Adesione (A)
 
 Austria*
 Bulgaria
+Ceca, Repubblica
 Croazia
 Francia*
 Germania*
@@ -674,6 +675,7 @@ Ungheria
 
 9 novembre
 7 marzo
+21 settembre
 4 marzo
 3 aprile
 31 gennaio
@@ -695,6 +697,7 @@ Entrata in vigore
 
 2004 A
 2006
+2011
 2009
 2008
 2008
@@ -712,6 +715,7 @@ Entrata in vigore
 
 29 febbraio
 29 febbraio
+21 ottobre
 4 aprile
 3 maggio
 29 febbraio
@@ -729,6 +733,7 @@ Entrata in vigore
 
 2008
 2008
+2011
 2009
 2008
 2008
@@ -753,9 +758,6 @@ Dichiarazioni
 Svizzera6
 Art. 14 cpv. 3 lett. a
 La Svizzera dichiara che il presente Accordo non si applica:
-
-6
-
 a.
 
 al Reno a monte del ponte stradale di Rheinfelden;
@@ -764,6 +766,16 @@ b.
 
 ai laghi di Costanza, Lemano, Maggiore e di Lugano.
 
+Art. 14 cpv. 3 lett. b
+La Svizzera dichiara che l’applicazione del presente Accordo al Reno a valle del
+ponte «Mittlere Rheinbrücke» di Basilea è subordinata alla conformità con le procedure previste dallo statuto della Commissione centrale per la navigazione sul Reno.
+5
+
+6
+
+RU 2011 1015 e 2014 315.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 RU 2011 2015
 
 13
@@ -772,9 +784,6 @@ RU 2011 2015
 
 Navigazione
 
-Art. 14 cpv. 3 lett. b
-La Svizzera dichiara che l’applicazione del presente Accordo al Reno a valle del
-ponte «Mittlere Rheinbrücke» di Basilea è subordinata alla conformità con le procedure previste dallo statuto della Commissione centrale per la navigazione sul Reno.
 Di conseguenza le disposizioni dell’Accordo e dei suoi allegati nonché le relative
 modifiche devono essere attuate conformemente alla Convenzione riveduta per la
 navigazione sul Reno, firmata a Mannheim il 17 ottobre 18687, tra il Granducato di
