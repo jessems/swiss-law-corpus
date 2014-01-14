@@ -4,8 +4,8 @@ sr: "0.191.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/1964/451_447_447"
 title: "Protocole de signature facultative du 18 avril 1961 à la Convention de Vienne sur les relations diplomatiques, concernant le règlement obligatoire des différends"
 lang: "fr"
-version: "2009-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/451_447_447/20090526/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1964-451_447_447-20090526-fr-pdf-a.pdf"
+version: "2014-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/451_447_447/20140115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1964-451_447_447-20140115-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
