@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/153"
 title: "Accord européen du 26 mai 2000 relatif au transport international des marchandises dangereuses par voies de navigation intérieures (ADN) (avec R)"
 short: "ADN"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/153/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-153-20130101-fr-pdf-a.pdf"
+version: "2014-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/153/20140115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-153-20140115-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,14 @@ Texte original
 
 Accord européen
 relatif au transport international des marchandises
-dangereuses par voies de navigation intérieures (ADN)
+dangereuses par voies de navigation intérieures
+(ADN)
 Conclu à Genève le 26 mai 2000
 Approuvé par l’Assemblée fédérale le 1er octobre 20101
 Instrument d’adhésion déposé par la Suisse le 8 février 2011
 Entré en vigueur pour la Suisse le 8 mars 2011
 
-(Etat le 1er janvier 2013)
+(Etat le 15 janvier 2014)
 
 Les Parties Contractantes,
 désireuses d’établir d’un commun accord des principes et des règles uniformes aux
@@ -60,13 +61,13 @@ navigation intérieures.
 
 RO 2011 1015; FF 2010 857
 1
-Art. 1 al. 1 de l'AF du 1er oct. 2010 (RO 2011 1013)
+Art. 1 al. 1 de l’AF du 1er oct. 2010 (RO 2011 1013)
 
 1
 
 0.747.208
 
-Navigation intérieure
+Navigation
 
 (3) Le présent Accord ne s’applique pas au transport de marchandises dangereuses
 effectué par des bateaux de guerre ou bateaux de guerre auxiliaires ni aux autres
@@ -130,8 +131,6 @@ de marchandises dangereuses effectué par un bateau sur des voies de navigation 
 d)
 
 par «voies de navigation intérieures», l’ensemble des voies navigables intérieures y compris les voies de navigation maritime sur le territoire d’une
-Partie contractante qui sont ouvertes à la navigation des bateaux en vertu du
-droit national;
 
 Ce R n’est pas publié au RO. Il peut être consulté gratuitement à l’Office fédéral des
 transports, Mühlestrasse 6, 3063 Ittigen, ou téléchargé sur le site
@@ -139,11 +138,13 @@ www.bav.admin.ch/grundlagen.
 R modifié par la D du 2 oct. 2012 du Secrétaire général de l’ONU en application de
 l’art. 20 de l’ADN, en vigueur depuis le 1er janv. 2013 (RO 2012 7483).
 
-Accord européen relatif au transport international des marchandises
-dangereuses par voies de navigation intérieures (ADN)
+Transport international des marchandisesdangereuses
+par voies de navigation intérieures. Ac. européen
 
 0.747.208
 
+Partie contractante qui sont ouvertes à la navigation des bateaux en vertu du
+droit national;
 e)
 
 par «voies de navigation maritime», les voies de navigation intérieures
@@ -202,7 +203,7 @@ sur son territoire de marchandises dangereuses pour des raisons autres que la s�
 0.747.208
 Art. 7
 
-Navigation intérieure
+Navigation
 
 Règles spéciales, dérogations
 
@@ -250,8 +251,8 @@ jusqu’à leur expiration, dans les mêmes conditions, notamment en ce qui conc
 leur reconnaissance par d’autres Etats, que celles qui prévalaient jusqu’à cette date
 4
 
-Accord européen relatif au transport international des marchandises
-dangereuses par voies de navigation intérieures (ADN)
+Transport international des marchandisesdangereuses
+par voies de navigation intérieures. Ac. européen
 
 0.747.208
 
@@ -311,7 +312,7 @@ RS 0.747.207
 0.747.208
 c)
 
-Navigation intérieure
+Navigation
 
 en déposant un instrument d’adhésion.
 
@@ -355,8 +356,8 @@ bateaux-citernes, qui serait en contradiction avec l’une quelconque des dispos
 de cet accord mondial serait, dans les rapports entre les Parties au présent Accord
 6
 
-Accord européen relatif au transport international des marchandises
-dangereuses par voies de navigation intérieures (ADN)
+Transport international des marchandisesdangereuses
+par voies de navigation intérieures. Ac. européen
 
 0.747.208
 
@@ -403,7 +404,7 @@ notification par le Secrétaire général.
 0.747.208
 Art. 15
 
-Navigation intérieure
+Navigation
 
 Différends
 
@@ -451,8 +452,8 @@ pour les questions qui les intéressent, assister à ses sessions en qualité d�
 
 8
 
-Accord européen relatif au transport international des marchandises
-dangereuses par voies de navigation intérieures (ADN)
+Transport international des marchandisesdangereuses
+par voies de navigation intérieures. Ac. européen
 
 0.747.208
 
@@ -505,7 +506,7 @@ de la Commission du Danube qui sont compétents en matière de transport de marc
 0.747.208
 Art. 19
 
-Navigation intérieure
+Navigation
 
 Procédure d’amendement de l’Accord à l’exclusion
 du Règlement annexé
@@ -551,8 +552,8 @@ acceptation aux Parties contractantes par le Secrétaire général de l’Organi
 Nations Unies.
 10
 
-Accord européen relatif au transport international des marchandises
-dangereuses par voies de navigation intérieures (ADN)
+Transport international des marchandisesdangereuses
+par voies de navigation intérieures. Ac. européen
 
 0.747.208
 
@@ -607,7 +608,7 @@ Commission économique pour l’Europe dès notification écrite d’une requêt
 
 0.747.208
 
-Navigation intérieure
+Navigation
 
 effet du Comité d’administration. Le Comité d’administration décidera s’il y a lieu
 de formuler une telle requête à la majorité de ses membres présents et votants dans
@@ -638,12 +639,12 @@ invité à établir une traduction du Règlement annexé en langue allemande.
 
 12
 
-Accord européen relatif au transport international des marchandises
-dangereuses par voies de navigation intérieures (ADN)
-
 0.747.208
 
-Champ d’application le 14 février 2011
+Transport international des marchandisesdangereuses
+par voies de navigation intérieures. Ac. européen
+
+Champ d’application le 15 janvier 20144
 Etats parties
 
 Ratification
@@ -659,6 +660,7 @@ Luxembourg*
 Moldova
 Pays-Bas*
 Pologne
+République tchèque
 Roumanie
 Russie
 Serbie
@@ -676,14 +678,13 @@ Ukraine*
 19 février
 30 avril
 25 juin
+21 septembre
 3 décembre
 10 octobre
 6 janvier
 20 octobre
 8 février
 28 janvier
-
-*
 
 Entrée en vigueur
 
@@ -697,6 +698,7 @@ Entrée en vigueur
 2008
 2003
 2010 A
+2011
 2008 A
 2002 A
 2011 A
@@ -714,6 +716,7 @@ Entrée en vigueur
 19 mars
 29 février
 25 juillet
+21 octobre
 3 janvier
 29 février
 6 février
@@ -731,6 +734,7 @@ Entrée en vigueur
 2008
 2008
 2010
+2011
 2009
 2008
 2011
@@ -738,20 +742,28 @@ Entrée en vigueur
 2011
 2010
 
+*
+
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la
 Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site
 Internet des Nations Unies : http://treaties.un.org/ ou obtenus à la Direction du droit
 international public (DDIP), Section des traités internationaux, 3003 Berne.
 
+4
+
+RO 2011 1015 et 2014 315.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
+
 13
 
 0.747.208
 
-Navigation intérieure
+Navigation
 
 Déclarations
-Suisse4
+Suisse5
 Art. 14, par. 3, let. a
 La Suisse déclare que ledit accord n’est pas applicable:
 a.
@@ -768,12 +780,12 @@ La Suisse déclare que l’application dudit accord sur le Rhin en aval du pont
 prévues par le statut de la Commission Centrale pour la Navigation du Rhin. Par
 conséquent, les dispositions de l’Accord et de ses annexes ainsi que les modifications ad hoc doivent être mises en oeuvre conformément à la Convention révisée
 pour la navigation du Rhin, signée à Mannheim le 17 octobre 1868, entre le GrandDuché de Bade, la Bavière, la France, le Grand-Duché de Hesse, les Pays-Bas et la
-Prusse5.
+Prusse6.
 
-4
 5
+6
 
 14
 
-Art. 1 al. 3 de l'AF du 1er oct. 2010 (RO 2011 1013)
+Art. 1 al. 3 de l’AF du 1er oct. 2010 (RO 2011 1013)
 RS 0.747.224.101
