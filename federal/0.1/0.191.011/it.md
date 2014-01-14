@@ -4,8 +4,8 @@ sr: "0.191.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/1964/451_447_447"
 title: "Protocollo di firma facoltativa del 18 aprile 1961 alla Convenzione di Vienna sulle relazioni diplomatiche, concernente il regolamento obbligatorio delle controversie"
 lang: "it"
-version: "2009-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/451_447_447/20090526/it/pdf-a/fedlex-data-admin-ch-eli-cc-1964-451_447_447-20090526-it-pdf-a.pdf"
+version: "2014-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/451_447_447/20140115/it/pdf-a/fedlex-data-admin-ch-eli-cc-1964-451_447_447-20140115-it-pdf-a.pdf"
 format: "pdf"
 ---
 
