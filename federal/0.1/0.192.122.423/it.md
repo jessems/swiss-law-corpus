@@ -4,8 +4,8 @@ sr: "0.192.122.423"
 eli: "https://fedlex.data.admin.ch/eli/cc/1969/513_522_521"
 title: "Convenzione del 13 settembre 1965 tra il Consiglio federale svizzero e il Governo della Repubblica francese concernente l'estensione su territorio francese degli impianti dell'Organizzazione per le ricerche nucleari (con all. e scambio di lettere)"
 lang: "it"
-version: "1968-03-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/513_522_521/19680305/it/pdf-a/fedlex-data-admin-ch-eli-cc-1969-513_522_521-19680305-it-pdf-a.pdf"
+version: "2014-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/513_522_521/20140115/it/pdf-a/fedlex-data-admin-ch-eli-cc-1969-513_522_521-20140115-it-pdf-a.pdf"
 format: "pdf"
 ---
 

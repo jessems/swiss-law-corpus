@@ -4,8 +4,8 @@ sr: "0.192.122.423"
 eli: "https://fedlex.data.admin.ch/eli/cc/1969/513_522_521"
 title: "Abkommen vom 13. September 1965 zwischen dem Bundesrat der Schweizerischen Eidgenossenschaft und der Regierung der Französischen Republik betreffend die Ausdehnung des Geländes der Europäischen Organisation für kernphysikalische Forschung auf französisches Hoheitsgebiet (mit Anhängen und Briefwechsel)"
 lang: "de"
-version: "1968-03-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/513_522_521/19680305/de/pdf-a/fedlex-data-admin-ch-eli-cc-1969-513_522_521-19680305-de-pdf-a.pdf"
+version: "2014-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/513_522_521/20140115/de/pdf-a/fedlex-data-admin-ch-eli-cc-1969-513_522_521-20140115-de-pdf-a.pdf"
 format: "pdf"
 ---
 
