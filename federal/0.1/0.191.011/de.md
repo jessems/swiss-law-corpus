@@ -4,8 +4,8 @@ sr: "0.191.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/1964/451_447_447"
 title: "Fakultativprotokoll vom 18. April 1961 zum Wiener Übereinkommen über diplomatische Beziehungen betreffend die obligatorische Beilegung von Streitigkeiten"
 lang: "de"
-version: "2009-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/451_447_447/20090526/de/pdf-a/fedlex-data-admin-ch-eli-cc-1964-451_447_447-20090526-de-pdf-a.pdf"
+version: "2014-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/451_447_447/20140115/de/pdf-a/fedlex-data-admin-ch-eli-cc-1964-451_447_447-20140115-de-pdf-a.pdf"
 format: "pdf"
 ---
 
