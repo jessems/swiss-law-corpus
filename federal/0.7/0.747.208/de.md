@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/153"
 title: "Europäisches Übereinkommen vom 26. Mai 2000 über die internationale Beförderung von gefährlichen Gütern auf Binnenwasserstrassen (ADN) (mit V)"
 short: "ADN"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/153/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-153-20130101-de-pdf-a.pdf"
+version: "2014-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/153/20140115/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-153-20140115-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,14 @@ Originaltext
 
 Europäisches Übereinkommen
 über die internationale Beförderung von gefährlichen
-Gütern auf Binnenwasserstrassen (ADN)
+Gütern auf Binnenwasserstrassen
+(ADN)
 Abgeschlossen in Genf am 26. Mai 2000
 Von der Bundesversammlung genehmigt am 1. Oktober 20101
 Schweizerische Beitrittsurkunde hinterlegt am 8. Februar 2011
 In Kraft getreten für die Schweiz am 8. März 2011
 
-(Stand am 1. Januar 2013)
+(Stand am 15. Januar 2014)
 
 Die Vertragsparteien,
 in dem Wunsche, gemeinsam einheitliche Prinzipien und Regeln aufzustellen mit
@@ -133,8 +134,8 @@ den 1. Jan. 2013 in Kraft gesetzt (AS 2012 7483). Sie kann beim Bundesamt für V
 Mühlestrasse 6, 3063 Ittigen, gratis eingesehen oder im Internet unter
 www.bav.admin.ch/grundlagen abgerufen werden.
 
-Europäisches Übereinkommen über die internationale Beförderung
-von gefährlichen Gütern auf Binnenwasserstrassen (ADN)
+Internationale Beförderung von gefährlichen Gütern
+auf Binnenwasserstrassen. Europäisches Übereink.
 
 0.747.208
 
@@ -245,8 +246,8 @@ Vorschriften für die Beförderung von gefährlichen Gütern auf Binnenwasserstr
 in der Fassung der Anlage der Resolution Nr. 223 des Binnenverkehrsausschusses
 der Wirtschaftskommission für Europa oder in ihrer geänderten Fassung überneh4
 
-Europäisches Übereinkommen über die internationale Beförderung
-von gefährlichen Gütern auf Binnenwasserstrassen (ADN)
+Internationale Beförderung von gefährlichen Gütern
+auf Binnenwasserstrassen. Europäisches Übereink.
 
 0.747.208
 
@@ -347,8 +348,8 @@ während eines Zeitraums von zwölf Monaten in Folge auf unter fünf, wird diese
 dieses Übereinkommens mit Ausnahme derjenigen, die ausschliesslich die Binnenschifffahrt, den Bau und die Ausrüstung der Schiffe, die Massengutbeförderungen
 6
 
-Europäisches Übereinkommen über die internationale Beförderung
-von gefährlichen Gütern auf Binnenwasserstrassen (ADN)
+Internationale Beförderung von gefährlichen Gütern
+auf Binnenwasserstrassen. Europäisches Übereink.
 
 0.747.208
 
@@ -432,8 +433,8 @@ Verwaltungsausschuss
 (1) Es wird ein Verwaltungsausschuss eingesetzt, der die Umsetzung dieses Übereinkommens prüft, alle dazu vorgeschlagenen Änderungen untersucht und Massnahmen für eine einheitliche Auslegung und Anwendung des genannten Übereinkommens erörtert.
 (2) Die Vertragsparteien sind Mitglieder des Verwaltungsausschusses. Der Verwaltungsausschuss kann beschliessen, dass die in Artikel 10 Absatz 1 genannten Staaten, die keine Vertragsparteien sind, andere Mitgliedstaaten der Wirtschaftskommis8
 
-Europäisches Übereinkommen über die internationale Beförderung
-von gefährlichen Gütern auf Binnenwasserstrassen (ADN)
+Internationale Beförderung von gefährlichen Gütern
+auf Binnenwasserstrassen. Europäisches Übereink.
 
 0.747.208
 
@@ -530,8 +531,8 @@ Vereinten Nationen zur Annahme vorgelegt.
 
 10
 
-Europäisches Übereinkommen über die internationale Beförderung
-von gefährlichen Gütern auf Binnenwasserstrassen (ADN)
+Internationale Beförderung von gefährlichen Gütern
+auf Binnenwasserstrassen. Europäisches Übereink.
 
 0.747.208
 
@@ -608,10 +609,10 @@ veranlassen.
 
 0.747.208
 
-Europäisches Übereinkommen über die internationale Beförderung
-von gefährlichen Gütern auf Binnenwasserstrassen (ADN)
+Internationale Beförderung von gefährlichen Gütern
+auf Binnenwasserstrassen. Europäisches Übereink.
 
-Geltungsbereich am 14. Februar 20114
+Geltungsbereich am 15. Januar 20144
 Vertragsstaaten
 
 Ratifikation
@@ -626,15 +627,16 @@ Kroatien
 Luxemburg*
 Moldau
 Niederlande*
+Österreich*
 Polen
 Rumänien
 Russland
 Schweiz*
 Serbien
 Slowakei
+Tschechische Republik
 Ukraine*
 Ungarn
-Österreich*
 
 7. März
 2006
@@ -650,6 +652,7 @@ Ungarn
 2008
 30. April
 2003
+9. November 2004 B
 25. Juni
 2010 B
 3. Dezember 2008 B
@@ -661,11 +664,11 @@ Ungarn
 2011 B
 20. Oktober
 2009
+21. September 2011
 28. Januar
 2010 B
 4. Mai
 2004 B
-9. November 2004 B
 
 29. Februar
 2008
@@ -681,6 +684,8 @@ Ungarn
 2008
 29. Februar
 2008
+29. Februar
+2008
 25. Juli
 2010
 3. Januar
@@ -692,10 +697,10 @@ Ungarn
 6. Februar
 2011
 20. November 2009
+21. Oktober
+2011
 28. Februar
 2010
-29. Februar
-2008
 29. Februar
 2008
 
@@ -705,12 +710,12 @@ Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
 der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 
 4
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+AS 2011 1015 und 2014 315. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 13
 
