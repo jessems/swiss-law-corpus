@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/712_712_712"
 title: "Verordnung vom 24. Mai 1978 über die politischen Rechte (VPR)"
 short: "VPR"
 lang: "de"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/712_712_712/20120601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-712_712_712-20120601-de-pdf-a.pdf"
+version: "2014-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/712_712_712/20140115/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-712_712_712-20140115-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,12 @@ Verordnung
 
 161.11
 
-vom 24. Mai 1978 (Stand am 1. Juni 2012)
+(VPR)1
+vom 24. Mai 1978 (Stand am 15. Januar 2014)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 91 Absatz 1 des Bundesgesetzes über die politischen Rechte
-(Gesetz, BPR)1,
+gestützt auf Artikel 91 Absatz 1 des Bundesgesetzes vom 17. Dezember 19762
+über die politischen Rechte (BPR),3
 verordnet:
 
 1. Abschnitt: Stimmrecht und Stimmabgabe
@@ -36,36 +37,32 @@ b.
 
 Wochenaufenthalter, namentlich Studenten;
 
-c.2 Ehegatten, die sich mit dem Einverständnis des Ehepartners, auf richterliche
+c.4 Ehegatten, die sich mit dem Einverständnis des Ehepartners, auf richterliche
 Anordnung hin oder aufgrund unmittelbarer gesetzlicher Befugnis mit der
 Absicht dauernden Verbleibens ausserhalb des gemeinsamen Haushaltes aufhalten.
-Art. 23
+Art. 25
 
 Wechsel des politischen Wohnsitzes
 
 Wer während der letzten vier Wochen vor einem eidgenössischen Urnengang den
 politischen Wohnsitz wechselt, erhält am neuen Wohnsitz das Stimmmaterial für diesen Urnengang nur gegen den Nachweis, dass er das Stimmrecht nicht bereits am
 bisherigen politischen Wohnsitz ausgeübt hat.
-Art. 2a4
-
-Abstimmungstermine
-
-1 Für eidgenössische Volksabstimmungen bleiben folgende Sonntage im Jahr reser-
-
-viert:
 
 AS 1978 712
 1
-SR 161.1
+Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 15. Jan. 2014
+(AS 2013 5365).
 2
+SR 161.1
+3
+Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 15. Jan. 2014
+(AS 2013 5365).
+4
 Fassung gemäss Ziff. I der V vom 31. Aug. 1992, in Kraft seit 1. Okt. 1992
 (AS 1992 1658).
-3
+5
 Fassung gemäss Ziff. I der V vom 26. Febr. 1997, in Kraft seit 1. April 1997
 (AS 1997 761).
-4
-Eingefügt durch Ziff. I der V vom 14. Juni 2002, in Kraft seit 1. Aug. 2002
-(AS 2002 1755).
 
 1
 
@@ -73,6 +70,13 @@ Eingefügt durch Ziff. I der V vom 14. Juni 2002, in Kraft seit 1. Aug. 2002
 
 Politische Rechte
 
+Art. 2a6
+
+Abstimmungstermine
+
+1 Für eidgenössische Volksabstimmungen bleiben folgende Sonntage im Jahr reser-
+
+viert:
 a.
 
 in jenen Jahren, in denen der Ostersonntag auf ein Datum nach dem 10. April
@@ -102,7 +106,7 @@ Volksabstimmung statt.
 4 Die Bundeskanzlei gibt die reservierten Abstimmungsdaten spätestens im Juni des
 
 Vorjahres bekannt.
-Art. 2b5
+Art. 2b7
 
 Vorwegzustellung von Abstimmungsmaterial
 
@@ -122,7 +126,22 @@ der Abstimmung nötigen Massnahmen.
 2 Sie arbeitet zusammen mit dem zuständigen Departement die Erläuterungen aus
 
 und unterbreitet sie dem Bundesrat zur Beschlussfassung.
+
+6
+7
+
+2
+
+Eingefügt durch Ziff. I der V vom 14. Juni 2002, in Kraft seit 1. Aug. 2002
+(AS 2002 1755).
+Eingefügt durch Ziff. I der V vom 14. Juni 2002 (AS 2002 1755). Fassung gemäss Ziff. I
+der V vom 21. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 4639).
+
+Politische Rechte. V
+
 Art. 4
+
+161.11
 
 Abstimmungsprotokoll
 
@@ -134,17 +153,6 @@ Abstimmungsprotokoll
 beziehen.
 3 Die Bundeskanzlei bestimmt, wann die Protokolle zu vernichten sind.
 
-5
-
-2
-
-Eingefügt durch Ziff. I der V vom 14. Juni 2002 (AS 2002 1755). Fassung gemäss Ziff. I
-der V vom 21. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 4639).
-
-161.11
-
-Verordnung
-
 Art. 5
 
 Meldung des vorläufigen kantonalen Ergebnisses
@@ -152,10 +160,10 @@ Meldung des vorläufigen kantonalen Ergebnisses
 1 Die Kantonsregierung beauftragt die nach kantonalem Recht zuständigen Amtsstel-
 
 len (Gemeinde-, Kreis- oder Bezirksbehörden), das Abstimmungsergebnis umgehend
-telefonisch, per Telefax oder in anderer geeigneter elektronischer Form der kantonalen Zentralstelle zu melden.6
+telefonisch, per Telefax oder in anderer geeigneter elektronischer Form der kantonalen Zentralstelle zu melden.8
 2 Die kantonale Zentralstelle meldet das vorläufige kantonale Abstimmungsergebnis
-spätestens bis um 18.00 Uhr über Telefax, Fernschreiber oder nötigenfalls telefonisch der Bundeskanzlei.7
-3 …8
+spätestens bis um 18.00 Uhr über Telefax, Fernschreiber oder nötigenfalls telefonisch der Bundeskanzlei.9
+3 …10
 4 Die Meldung des Abstimmungsergebnisses umfasst:
 
 a.
@@ -166,7 +174,7 @@ b.
 
 die kantonale Stimmbeteiligung in Prozenten;
 
-c.9 bei Volksinitiativen mit Gegenentwurf ausserdem für alle drei Fragen die
+c.11 bei Volksinitiativen mit Gegenentwurf ausserdem für alle drei Fragen die
 Zahl der Stimmen, die im Abstimmungsprotokoll in der Rubrik «ohne Antwort» eingetragen sind, sowie die Zahl der Stimmen, die in der Stichfrage
 auf die Volksinitiative und auf den Gegenentwurf entfallen.
 Art. 6
@@ -175,46 +183,45 @@ Veröffentlichung des kantonalen Ergebnisses
 
 Die Kantonsregierung veröffentlicht den Inhalt des Abstimmungsprotokolls ohne
 ihre Bemerkungen und Entscheide sofort im kantonalen Amtsblatt. Sie weist auf die
-Beschwerdemöglichkeit nach Artikel 77 des Gesetzes hin.
+Beschwerdemöglichkeit nach Artikel 77 BPR12 hin.
+
+8
+9
+10
+11
+12
+
+Fassung gemäss Ziff. I der V vom 26. Febr. 1997, in Kraft seit 1. April 1997
+(AS 1997 761).
+Fassung gemäss Ziff. I der V vom 9. Juni 1986, in Kraft seit 1. Juli 1986 (AS 1986 1059).
+Aufgehoben durch Ziff. I der V vom 9. Juni 1986, mit Wirkung seit 1. Juli 1986
+(AS 1986 1059).
+Fassung gemäss Ziff. I der V vom 20. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3200).
+Ausdruck gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 15. Jan. 2014
+(AS 2013 5365). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+
+3
+
+161.11
+
+Politische Rechte
 
 3. Abschnitt: Wahl des Nationalrats
-Art. 6a10
+Art. 6a13
 
 Verteilung der Nationalratssitze
 
 Die Verteilung der Nationalratssitze auf die Kantone richtet sich nach deren Anteil
 an der ständigen Wohnbevölkerung der Schweiz nach Artikel 19 Buchstabe a der
-Volkszählungsverordnung vom 19. Dezember 200811.
-
-6
-7
-8
-9
-10
-11
-
-Fassung gemäss Ziff. I der V vom 26. Febr. 1997, in Kraft seit 1. April 1997
-(AS 1997 761).
-Fassung gemäss Ziff. I der V vom 9. Juni 1986 (AS 1986 1059).
-Aufgehoben durch Ziff. I der V vom 9. Juni 1986 (AS 1986 1059).
-Fassung gemäss Ziff. I der V vom 20. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3200).
-Eingefügt durch Anhang Ziff. 1 der Volkszählungsverordnung vom 19. Dez. 2008,
-in Kraft seit 1. Febr. 2009 (AS 2009 241).
-SR 431.112.1
-
-3
-
-161.11
-Art. 712
-
-Politische Rechte
+Volkszählungsverordnung vom 19. Dezember 200814.
+Art. 715
 
 Gestaltung der Wahlzettel mit Vordruck
 
 Wahlzettel mit Vordruck müssen genügend Platz frei lassen, um der Wählerschaft
 das Panaschieren und das Kumulieren gut leserlich zu ermöglichen.
-Art. 7a13
+Art. 7a16
 
 Kantonales Wahlbüro
 
@@ -236,8 +243,8 @@ kostenpreis beziehen.
 
 Formulare gestatten. Das Begehren ist bis zum 1. Januar des Wahljahres zu stellen.
 Vom Bundesrat früher bewilligte Formularänderungen bedürfen keiner erneuten
-Genehmigung.14
-Art. 8a15
+Genehmigung.17
+Art. 8a18
 
 Wahlanmeldeschluss
 
@@ -246,48 +253,47 @@ Wahlanmeldeschluss
 Montag zwischen dem 1. August und dem 30. September er als Termin für den
 Wahlanmeldeschluss bestimmt hat und ob er die Bereinigungsfrist auf sieben oder
 auf 14 Tage festgelegt hat.
+13
+14
+15
+16
+17
+18
+
+4
+
+Eingefügt durch Anhang Ziff. 1 der Volkszählungsverordnung vom 19. Dez. 2008,
+in Kraft seit 1. Febr. 2009 (AS 2009 241).
+SR 431.112.1
+Ursprünglich Art. 6a. Eingefügt durch Ziff. I der V vom 14. Juni 2002, in Kraft seit
+1. Aug. 2002 (AS 2002 1755).
+Ursprünglich Art. 7.
+Fassung gemäss Ziff. IV 3 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, in Kraft seit 1. Jan. 2008 (AS 2007 4477).
+Eingefügt durch Ziff. I der V vom 19. Okt. 1994, in Kraft seit 15. Nov. 1994
+(AS 1994 2423).
+
+Politische Rechte. V
+
+161.11
+
 2 Keine Meldung zu machen haben Kantone mit nur einem Nationalratssitz, die
 
-keine stillen Wahlen kennen.16
-Art. 8b17
+keine stillen Wahlen kennen.19
+Art. 8b20
 
 Inhalt und Unterzeichnung des Wahlvorschlags
 
 1 Die Wahlvorschläge müssen mindestens die Angaben nach dem Musterformular
 
 (Anhang 3a) enthalten.
+2 Mit der Unterzeichnung des Wahlvorschlags (Art. 24 Abs. 1 BPR) erklären die
 
-12
-13
-14
-15
-16
-17
-
-4
-
-Ursprünglich Art. 6a. Eingefügt durch Ziff. I der V vom 14. Juni 2002, in Kraft seit
-1. Aug. 2002 (AS 2002 1755).
-Ursprünglich Art. 7.
-Fassung gemäss Ziff. IV 3 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, in Kraft seit 1. Jan. 2008 (AS 2007 4477).
-Eingefügt durch Ziff. I der V vom 19. Okt. 1994 (AS 1994 2423).
-Eingefügt durch Ziff. I der V vom 26. Febr. 1997, in Kraft seit 1. April 1997
-(AS 1997 761).
-Eingefügt durch Ziff. I der V vom 19. Okt. 1994 (AS 1994 2423).
-
-161.11
-
-Verordnung
-
-2 Mit der Unterzeichnung des Wahlvorschlags (Art. 24 Abs. 1 des Gesetzes) erklären
-
-die Kandidaten, die ihren politischen Wohnsitz im Wahlkreis haben, zugleich die
-Zustimmung zur eigenen Kandidatur (Art. 22 Abs. 3 des Gesetzes).
+Kandidaten, die ihren politischen Wohnsitz im Wahlkreis haben, zugleich die Zustimmung zur eigenen Kandidatur (Art. 22 Abs. 3 BPR).
 3 Der Name eines Stimmberechtigten, der mehrere Wahlvorschläge unterzeichnet
 
-hat, wird vom Kanton unverzüglich auf allen Wahlvorschlägen gestrichen.18
-Art. 8c19
+hat, wird vom Kanton unverzüglich auf allen Wahlvorschlägen gestrichen.21
+Art. 8c22
 
 Mehrere Listen gleichen Namens
 
@@ -301,35 +307,19 @@ auf die Flügel der Gruppierung oder auf die Region bezieht.
 3 Soweit sich das unterscheidende Merkmal nicht auf die regionale Abgrenzung der
 
 Listen bezieht, bezeichnet die Gruppierung einen Wahlvorschlag als Stammliste.
-…20
-Art. 8d21
+…23
+Art. 8d24
 
 Bereinigungsverfahren für Wahlvorschläge
 
 1 Die zuständigen Amtsstellen der meldepflichtigen Kantone stellen der Bundes-
 
 kanzlei spätestens am Tag nach dem Wahlanmeldeschluss je ein Exemplar aller
-Wahlvorschläge zu.22
+Wahlvorschläge zu.25
 2 Die Bundeskanzlei belässt mehrfach Vorgeschlagene auf dem Wahlvorschlag, der
 
-als erster bei ihr eintrifft. …23
-3 Die Bundeskanzlei meldet dem Kanton innerhalb von 72 Stunden ab Eintreffen
+als erster bei ihr eintrifft. …26
 
-seines Wahlvorschlages Streichungen elektronisch oder per Telefax.24
-4 Der Kanton übermittelt der Bundeskanzlei spätestens innerhalb von 24 Stunden
-
-nach Ablauf der Bereinigungsfrist eine Kopie jeder Liste. Er bezeichnet dabei die
-Liste als bereinigt.
-Art. 8e25
-
-Erklärungen über Listen- und Unterlistenverbindungen
-
-1 Erklärungen
-
-über Listen- und Unterlistenverbindungen müssen mindestens die
-Angaben nach dem Musterformular (Anhang 3b) enthalten.
-
-18
 19
 20
 21
@@ -337,26 +327,46 @@ Angaben nach dem Musterformular (Anhang 3b) enthalten.
 23
 24
 25
+26
 
+Eingefügt durch Ziff. I der V vom 26. Febr. 1997, in Kraft seit 1. April 1997
+(AS 1997 761).
+Eingefügt durch Ziff. I der V vom 19. Okt. 1994, in Kraft seit 15. Nov. 1994
+(AS 1994 2423).
 Fassung gemäss Ziff. I der V vom 20. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3200).
-Eingefügt durch Ziff. I der V vom 19. Okt. 1994 (AS 1994 2423).
+Eingefügt durch Ziff. I der V vom 19. Okt. 1994, in Kraft seit 15. Nov. 1994
+(AS 1994 2423).
 Zweiter Satz aufgehoben durch Ziff. IV 3 der V vom 22. Aug. 2007 zur formellen
 Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-Eingefügt durch Ziff. I der V vom 19. Okt. 1994 (AS 1994 2423).
+Eingefügt durch Ziff. I der V vom 19. Okt. 1994, in Kraft seit 15. Nov. 1994
+(AS 1994 2423).
 Fassung gemäss Ziff. I der V vom 26. Febr. 1997, in Kraft seit 1. April 1997
 (AS 1997 761).
 Zweiter Satz aufgehoben durch Ziff. IV 3 der V vom 22. Aug. 2007 zur formellen
 Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-Fassung gemäss Ziff. I der V vom 20. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3200).
-Eingefügt durch Ziff. I der V vom 19. Okt. 1994 (AS 1994 2423).
 
 5
 
 161.11
 
 Politische Rechte
+
+3 Die Bundeskanzlei meldet dem Kanton innerhalb von 72 Stunden ab Eintreffen
+
+seines Wahlvorschlages Streichungen elektronisch oder per Telefax.27
+4 Der Kanton übermittelt der Bundeskanzlei spätestens innerhalb von 24 Stunden
+
+nach Ablauf der Bereinigungsfrist eine Kopie jeder Liste. Er bezeichnet dabei die
+Liste als bereinigt.
+Art. 8e28
+
+Erklärungen über Listen- und Unterlistenverbindungen
+
+1 Erklärungen
+
+über Listen- und Unterlistenverbindungen müssen mindestens die
+Angaben nach dem Musterformular (Anhang 3b) enthalten.
 
 2 Massgebend für die Gültigkeit von Listen- und Unterlistenverbindungen ist der
 
@@ -397,7 +407,21 @@ Formular 5 im Anhang 2 entsprechen.
 Parteiliste nach den erhaltenen Stimmen aufzuführen. Die Kandidaten müssen mit
 Vor- und Familiennamen, Geburtsjahr, Heimatort, Wohnort und Beruf bezeichnet
 sein.
+27
+28
+
+6
+
+Fassung gemäss Ziff. I der V vom 20. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3200).
+Eingefügt durch Ziff. I der V vom 19. Okt. 1994, in Kraft seit 15. Nov. 1994
+(AS 1994 2423).
+
+Politische Rechte. V
+
 Art. 13
+
+161.11
 
 Veröffentlichung der Ergebnisse
 
@@ -405,25 +429,14 @@ Veröffentlichung der Ergebnisse
 
 Kantonsregierung veröffentlicht den Inhalt des Wahlprotokolls ohne ihre
 Bemerkungen und Entscheide sofort im kantonalen Amtsblatt. Sie weist auf die
-Beschwerdemöglichkeit nach Artikel 77 des Gesetzes hin.
+Beschwerdemöglichkeit nach Artikel 77 BPR hin.
 
 2 Sie benachrichtigt die Gewählten und den Bundesrat schriftlich über die vorläufi-
 
 gen Wahlergebnisse.
 3 Sie stellt der Bundeskanzlei umgehend eine nicht unterschriebene Kopie des Wahl-
 
-protokolls zu.26
-
-26
-
-6
-
-Eingefügt durch Ziff. I der V vom 19. Okt. 1994 (AS 1994 2423).
-
-161.11
-
-Verordnung
-
+protokolls zu.29
 Art. 14
 
 Übermittlung des Wahlprotokolls an den Bundesrat
@@ -434,9 +447,9 @@ des kantonalen Wahlbüros samt Amtsblatt und allfälligen Beschwerden sowie ihre
 Stellungnahme dem Bundesrat.
 2 Sie stellt innerhalb von zehn Tagen nach Ablauf der Beschwerdefrist die Formu-
 
-lare 1–4 nach Anhang 2 sowie alle Wahlzettel dem Bundesamt für Statistik zu.27 Die
+lare 1–4 nach Anhang 2 sowie alle Wahlzettel dem Bundesamt für Statistik zu.30 Die
 Wahlzettel sind nach Gemeinden getrennt zu verpacken.
-Art. 1528
+Art. 1531
 
 Rücktritt und Nachrücken
 
@@ -448,15 +461,35 @@ rung über Rücktrittserklärungen.
 Verzug der Bundeskanzlei sowie dem Generalsekretariat der Bundesversammlung
 zuhanden des Präsidenten des Nationalrates mit und veröffentlicht sie im kantonalen
 Amtsblatt.
-Art. 1629
+Art. 1632
 
 Ergänzungswahl
 
-Bei Ergänzungswahlen (Art. 56 Abs. 1 des Gesetzes) lädt die Kantonsregierung den
-Vertreter der vorschlagsberechtigten Liste unter Ansetzung einer 30tägigen Frist zur
-Einreichung eines Wahlvorschlages ein. Zu diesem Zweck händigt sie ihm eine
-Kopie des ursprünglichen Wahlvorschlages samt Namen und Adressen aller Unterzeichner aus.
-Art. 1730
+Bei Ergänzungswahlen (Art. 56 Abs. 1 BPR) lädt die Kantonsregierung den Vertreter
+der vorschlagsberechtigten Liste unter Ansetzung einer 30tägigen Frist zur Einreichung eines Wahlvorschlages ein. Zu diesem Zweck händigt sie ihm eine Kopie des
+ursprünglichen Wahlvorschlages samt Namen und Adressen aller Unterzeichner aus.
+
+29
+30
+31
+32
+
+Eingefügt durch Ziff. I der V vom 19. Okt. 1994, in Kraft seit 15. Nov. 1994
+(AS 1994 2423).
+Fassung gemäss Ziff. I der V vom 19. Okt. 1994, in Kraft seit 15. Nov. 1994
+(AS 1994 2423).
+Fassung gemäss Ziff. I der V vom 26. Febr. 1997, in Kraft seit 1. April 1997
+(AS 1997 761).
+Fassung gemäss Ziff. I der V vom 26. Febr. 1997, in Kraft seit 1. April 1997
+(AS 1997 761).
+
+7
+
+161.11
+
+Politische Rechte
+
+Art. 1733
 
 Ergänzende Weisungen
 
@@ -472,27 +505,7 @@ Muster
 
 Bei der Bundeskanzlei können Muster einer Unterschriftenliste in jeder Amtssprache
 unentgeltlich bezogen werden.
-
-27
-28
-29
-30
-
-Fassung gemäss Ziff. I der V vom 19. Okt. 1994 (AS 1994 2423).
-Fassung gemäss Ziff. I der V vom 26. Febr. 1997, in Kraft seit 1. April 1997
-(AS 1997 761).
-Fassung gemäss Ziff. I der V vom 26. Febr. 1997, in Kraft seit 1. April 1997
-(AS 1997 761).
-Fassung gemäss Ziff. I der V vom 26. Febr. 1997, in Kraft seit 1. April 1997
-(AS 1997 761).
-
-7
-
-161.11
-
-Politische Rechte
-
-Art. 18a31
+Art. 18a34
 
 Unterzeichnung für schreibunfähige Stimmberechtigte
 
@@ -535,16 +548,36 @@ f.
 
 nicht im Stimmregister;
 
-g.32 eigenhändige Unterschrift fehlt;
-h.33 falsches Geburtsdatum.
+g.35 eigenhändige Unterschrift fehlt;
+h.36 falsches Geburtsdatum.
+33
+34
+35
+36
+
+8
+
+Fassung gemäss Ziff. I der V vom 26. Febr. 1997, in Kraft seit 1. April 1997
+(AS 1997 761).
+Eingefügt durch Ziff. I der V vom 26. Febr. 1997, in Kraft seit 1. April 1997
+(AS 1997 761).
+Eingefügt durch Ziff. I der V vom 26. Febr. 1997, in Kraft seit 1. April 1997
+(AS 1997 761).
+Eingefügt durch Ziff. I der V vom 26. Febr. 1997, in Kraft seit 1. April 1997
+(AS 1997 761).
+
+Politische Rechte. V
+
+161.11
+
 3 Die Amtsstelle gibt auf jeder Liste oder in der Gesamtbescheinigung die Anzahl
 
 der gültigen und der ungültigen Unterschriften an.
-4 …34
+4 …37
 5 Die Bundeskanzlei erlässt Weisungen über die Gesamtbescheinigung nach Arti-
 
-kel 62 Absatz 4 des Gesetzes.
-6 Die Amtsstelle wahrt das Stimmgeheimnis.35
+kel 62 Absatz 4 BPR.
+6 Die Amtsstelle wahrt das Stimmgeheimnis.38
 
 Art. 20
 
@@ -553,28 +586,6 @@ Einreichung
 1 Die Unterschriftenlisten sind nach Kantonen getrennt der Bundeskanzlei einzurei-
 
 chen.
-
-31
-32
-33
-34
-35
-
-8
-
-Eingefügt durch Ziff. I der V vom 26. Febr. 1997, in Kraft seit 1. April 1997
-(AS 1997 761).
-Eingefügt durch Ziff. I der V vom 26. Febr. 1997, in Kraft seit 1. April 1997
-(AS 1997 761).
-Eingefügt durch Ziff. I der V vom 26. Febr. 1997, in Kraft seit 1. April 1997
-(AS 1997 761).
-Aufgehoben durch Ziff. I der V vom 26. Febr. 1997 (AS 1997 761).
-Eingefügt durch Ziff. I der V vom 2. Sept. 1987 (AS 1987 1126).
-
-161.11
-
-Verordnung
-
 2 Läuft die Sammelfrist an einem Samstag, Sonntag oder anerkannten Feiertag ab, so
 
 kann das Referendum noch während der Bürozeit des nächstfolgenden Werktags
@@ -586,7 +597,7 @@ Prüfung des Zustandekommens
 Für die Feststellung des Zustandekommens prüft die Bundeskanzlei namentlich, ob
 die eingereichten Unterschriftenlisten den gesetzlichen Anforderungen entsprechen
 und ob die Stimmrechtsbescheinigung ordnungsgemäss vorliegt.
-Art. 2236
+Art. 2239
 
 5. Abschnitt: Volksinitiative
 Art. 23
@@ -602,30 +613,21 @@ Bundeskanzlei, sobald die Initianten den Text als endgültig bezeichnet haben.
 3 Sämtliche Urheber der Initiative bestätigen gegenüber der Bundeskanzlei durch
 
 eigenhändige Unterschrift ihre Mitgliedschaft im Initiativkomitee. Entsprechende
-Formulare können bei der Bundeskanzlei unentgeltlich bezogen werden.37
-3bis Enthält der Entwurf der Unterschriftenliste mehr Namen, als das Initiativkomitee
-umfassen darf, so streicht die Bundeskanzlei die letzten Namen.38
-4 Die Bundeskanzlei veröffentlicht in der Vorprüfungsverfügung auch die Namen
+Formulare können bei der Bundeskanzlei unentgeltlich bezogen werden.40
 
-und Adressen aller Urheber der Initiative im Bundesblatt. Wünschen die Urheber
-eine Übersetzung der Initiative ins Romanische, so wird diese Fassung im deutschsprachigen Bundesblatt veröffentlicht.39 40
-Art. 2441
-
-36
 37
 38
 39
 40
-41
 
-Aufgehoben durch Ziff. I der V vom 26. Febr. 1997 (AS 1997 761).
-Eingefügt durch Ziff. I der V vom 27. Sept. 1982 (AS 1982 1787).
-Eingefügt durch Ziff. I der V vom 26. Febr. 1997, in Kraft seit 1. April 1997
+Aufgehoben durch Ziff. I der V vom 26. Febr. 1997, mit Wirkung seit 1. April 1997
 (AS 1997 761).
-Zweiter Satz eingefügt durch Ziff. I der V vom 26. Febr. 1997, in Kraft seit 1. April 1997
+Eingefügt durch Ziff. I der V vom 2. Sept. 1987, in Kraft seit 15. Sept. 1987
+(AS 1987 1126).
+Aufgehoben durch Ziff. I der V vom 26. Febr. 1997, mit Wirkung seit 1. April 1997
 (AS 1997 761).
-Eingefügt durch Ziff. I der V vom 27. Sept. 1982 (AS 1982 1787).
-Aufgehoben durch Ziff. I der V vom 26. Febr. 1997 (AS 1997 761).
+Eingefügt durch Ziff. I der V vom 27. Sept. 1982, in Kraft seit 15. Okt. 1982
+(AS 1982 1787).
 
 9
 
@@ -633,13 +635,20 @@ Aufgehoben durch Ziff. I der V vom 26. Febr. 1997 (AS 1997 761).
 
 Politische Rechte
 
-Art. 2542
+3bis Enthält der Entwurf der Unterschriftenliste mehr Namen, als das Initiativkomitee
+umfassen darf, so streicht die Bundeskanzlei die letzten Namen.41
+4 Die Bundeskanzlei veröffentlicht in der Vorprüfungsverfügung auch die Namen
+
+und Adressen aller Urheber der Initiative im Bundesblatt. Wünschen die Urheber
+eine Übersetzung der Initiative ins Romanische, so wird diese Fassung im deutschsprachigen Bundesblatt veröffentlicht.42 43
+Art. 2444
+Art. 2545
 
 Rückzug
 
 1 Bevor der Bundesrat die Volksabstimmung festsetzt, stellt die Bundeskanzlei dem
 
-Initiativkomitee ein Formular mit dem Entwurf einer Rückzugserklärung samt Unterschriftentalon zu.43
+Initiativkomitee ein Formular mit dem Entwurf einer Rückzugserklärung samt Unterschriftentalon zu.46
 1bis Das Formular entspricht:
 
 a.
@@ -649,37 +658,39 @@ Anhang 4a für den unbedingten Rückzug, wenn zur Volksinitiative kein indirekte
 b.
 
 Anhang 4b für den bedingten oder den unbedingten Rückzug, wenn zur
-Volksinitiative ein indirekter Gegenvorschlag verabschiedet wurde.44
+Volksinitiative ein indirekter Gegenvorschlag verabschiedet wurde.47
 
 1ter Die Bundeskanzlei räumt dem Initiativkomitee mit der Einladung zum Entscheid
 
-über einen Rückzug eine Frist von zehn Tagen zur Einreichung aller nötigen Unterschriften seiner Mitglieder ein.45
+über einen Rückzug eine Frist von zehn Tagen zur Einreichung aller nötigen Unterschriften seiner Mitglieder ein.48
 1quater Werden in einer einzelnen Rückzugserklärung andere Bedingungen als der
 Rückzug zugunsten des indirekten Gegenvorschlags geltend gemacht, so ist die
-betreffende Rückzugserklärung ungültig.46
+betreffende Rückzugserklärung ungültig.49
 2 Die Rückzugserklärung und die Unterschriften sind fristgerecht der Bundeskanzlei
 
 zuzustellen.
 3 Der Rückzug wird im Bundesblatt publiziert.
 
-Art. 26
-
-Ergänzende Bestimmungen
-
-Der 4. Abschnitt dieser Verordnung gilt für die Volksinitiative sinngemäss.
-
-6. Abschnitt:47 …
-Art. 27
-
+41
 42
 43
 44
 45
 46
 47
+48
+49
 
 10
 
+Eingefügt durch Ziff. I der V vom 26. Febr. 1997, in Kraft seit 1. April 1997
+(AS 1997 761).
+Zweiter Satz eingefügt durch Ziff. I der V vom 26. Febr. 1997, in Kraft seit 1. April 1997
+(AS 1997 761).
+Eingefügt durch Ziff. I der V vom 27. Sept. 1982, in Kraft seit 15. Okt. 1982
+(AS 1982 1787).
+Aufgehoben durch Ziff. I der V vom 26. Febr. 1997, mit Wirkung seit 1. April 1997
+(AS 1997 761).
 Fassung gemäss Ziff. I der V vom 26. Febr. 1997, in Kraft seit 1. April 1997
 (AS 1997 761).
 Fassung gemäss Ziff. I der V vom 13. Jan. 2010, in Kraft seit 1. Febr. 2010
@@ -690,71 +701,151 @@ Eingefügt durch Ziff. I der V vom 13. Jan. 2010, in Kraft seit 1. Febr. 2010
 (AS 2010 275).
 Eingefügt durch Ziff. I der V vom 13. Jan. 2010, in Kraft seit 1. Febr. 2010
 (AS 2010 275).
-Aufgehoben durch Ziff. IV 3 der V vom 22. Aug. 2007 zur formellen Bereinigung
-des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+
+Politische Rechte. V
+
+Art. 26
 
 161.11
 
-Verordnung
+Ergänzende Bestimmungen
 
-Abschnitt 6a:48 Versuche49 mit elektronischer Stimmabgabe
-Art. 27a
+Der 4. Abschnitt dieser Verordnung gilt für die Volksinitiative sinngemäss.
 
-Versuche mit elektronischer Stimmabgabe
-bei Volksabstimmungen und Wahlen
+6. Abschnitt: …
+Art. 2750
 
-1 Versuche zur elektronischen Stimmabgabe bei Volksabstimmungen und Wahlen
+6a. Abschnitt:51 Versuche52 mit elektronischer Stimmabgabe
+Art. 27a53
 
-bedürfen einer Genehmigung des Bundesrates.
-2 Die elektronische Stimmabgabe bei Volksabstimmungen und Wahlen ist nur zuläs-
+Grundbewilligung des Bundesrates
 
-sig, soweit sie in den dafür bestimmten Gemeinden für alle Urnengänge desselben
-Abstimmungsdatums ermöglicht wird.
-3 Kantone, die solche Versuche durchführen, können soweit dafür nötig von den
+1 Versuche zur elektronischen Stimmabgabe bei eidgenössischen Volksabstimmun-
 
-Bestimmungen abweichen, die das Gesetz für die briefliche Stimmabgabe oder den
-Urnengang vorsieht.50
-4 Stimmabgabe durch Stellvertretung ist untersagt.
+gen bedürfen einer Grundbewilligung des Bundesrates.
+2 Der Bundesrat erteilt Kantonen, die erstmals um eine Grundbewilligung nach-
 
-Art. 27b51
+suchen, die Bewilligung für höchstens fünf Urnengänge.
+3 Nach mindestens fünf aufeinanderfolgenden pannenfreien Einzelversuchen eines
 
-Gesuch
+Kantons bei eidgenössischen Urnengängen kann der Bundesrat diesem Kanton
+gestatten, die elektronische Stimmabgabe zeitlich, sachlich und örtlich begrenzt für
+eine bestimmte Höchstdauer bei eidgenössischen Volksabstimmungen einzusetzen.
+4 Versuche
 
-1 Das Gesuch um Genehmigung eines einzelnen Versuchs muss enthalten:
+zur elektronischen Stimmabgabe bei Nationalratswahlen bedürfen in
+jedem Fall einer besonderen Grundbewilligung des Bundesrates.
 
+5 Hat der Bundesrat eine Grundbewilligung erteilt, so darf so weit dafür nötig von
+
+den Vorschriften des Gesetzes über die Stimmabgabe an der Urne und die briefliche
+Stimmabgabe abgewichen werden.
+Art. 27b54
+
+Voraussetzungen
+
+Die Grundbewilligung wird erteilt, wenn:
 a.
-
-den Nachweis, dass der Versuch nach den Vorschriften des Bundesrechts
-durchgeführt werden kann;
-
-b.
-
-die kantonalen Bestimmungen, die hierfür erlassen werden.
-
-2 Das
-
-Gesuch um Genehmigung mehrerer aufeinanderfolgender Versuche muss
-zusätzlich die Bestätigung enthalten, dass mindestens fünf aufeinanderfolgende
-pannenfreie Einzelversuche des Kantons bei eidgenössischen Volksabstimmungen
-durchgeführt wurden.
-Art. 27c
-
-Inhalt der Genehmigung
-
-1 Mit der Genehmigung bewilligt der Bundesrat die Abweichungen von den Vor-
-
-schriften des Gesetzes und legt fest:
-
-48
-49
 
 50
 51
+52
+
+53
+54
+
+der Kanton sicherstellt, dass er die Versuche nach den bundesrechtlichen
+Vorschriften durchführt; insbesondere muss er alle wirksamen und angemessenen Massnahmen treffen, damit:
+
+Aufgehoben durch Ziff. IV 3 der V vom 22. Aug. 2007 zur formellen Bereinigung
+des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+Eingefügt durch Ziff. I der V vom 20. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3200).
+Ausdruck gemäss Ziff. IV 3 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, in Kraft seit 1. Jan. 2008 (AS 2007 4477). Die Anpassung wurde im
+ganzen Text vorgenommen.
+Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 15. Jan. 2014
+(AS 2013 5365).
+Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 15. Jan. 2014
+(AS 2013 5365).
+
+11
+
+161.11
+
+Politische Rechte
+
+1.
+2.
+3.
+4.
+5.
+b.
+
+nur stimmberechtigte Personen am Urnengang teilnehmen können
+(Kontrolle der Stimmberechtigung),
+jede stimmberechtigte Person über eine einzige Stimme verfügt und lediglich einmal stimmen kann (Einmaligkeit der Stimmabgabe),
+Dritte elektronisch abgegebene Stimmen nicht systematisch und wirkungsvoll abfangen, verändern oder umleiten können (zuverlässige
+Wiedergabe unverfälschter Willenskundgabe),
+Dritte vom Inhalt elektronisch abgegebener Stimmen keine Kenntnis erhalten können (Stimmgeheimnis),
+jeglicher systematische Missbrauch ausgeschlossen werden kann (Regelkonformität des Urnengangs);
+
+die Bundeskanzlei gestützt auf die eingereichten Belege oder Zertifikate
+festgestellt hat, dass sich das vom Kanton gewählte System der elektronischen Stimmabgabe dazu eignet, die Versuche bundesrechtskonform durchzuführen.
+
+Art. 27c55
+
+Gesuch
+
+1 Das Gesuch um Erteilung der Grundbewilligung muss enthalten:
 
 a.
 
-für welche Wahlen oder für welche Abstimmungsvorlagen des Bundes die
-elektronische Stimmabgabe zugelassen wird;
+die Zusicherung, dass der Versuch nach den Vorschriften des Bundesrechts
+durchgeführt wird und dass ein umsetzbares Konzept finanzieller und organisatorischer Massnahmen zur Durchführung der Versuche vorliegt;
+
+b.
+
+die kantonalen Bestimmungen, die hierfür erlassen werden;
+
+c.
+
+die Angabe des Systems, das eingesetzt werden soll, sowie der Betriebsmodalitäten;
+
+d.
+
+den maximalen Anteil des kantonalen Elektorats, der in die Versuche einbezogen werden soll;
+
+e.
+
+bei mehreren Versuchen die Anzahl der Urnengänge oder die Höchstdauer,
+für welche die Grundbewilligung erteilt werden soll.
+
+2 Die Bundeskanzlei legt fest, welche Belege oder Zertifikate dem Gesuch beizu-
+
+legen sind.
+Art. 27d56
+
+Inhalt der Grundbewilligung
+
+Der Bundesrat legt in der Grundbewilligung fest:
+a.
+
+55
+56
+
+12
+
+für welche Urnengänge des Bundes oder für welche Höchstdauer die elektronische Stimmabgabe bewilligt wird;
+
+Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 15. Jan. 2014
+(AS 2013 5365).
+Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 15. Jan. 2014
+(AS 2013 5365).
+
+Politische Rechte. V
+
+161.11
 
 b.
 
@@ -763,286 +854,208 @@ darf;
 
 c.
 
-für welche Gemeinden die aus dem Versuch hervorgehenden Wahl- oder
-Abstimmungsergebnisse rechtlich bindende Wirkungen zeitigen.
-Eingefügt durch Ziff. I der V vom 20. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3200).
-Ausdruck gemäss Ziff. IV 3 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, in Kraft seit 1. Jan. 2008 (AS 2007 4477). Die Anpassung wurde im
-ganzen Text vorgenommen.
-Fassung gemäss Ziff. I der V vom 21. Sept. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 4639).
-Fassung gemäss Ziff. I der V vom 21. Sept. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 4639).
+für welches Gebiet die aus den Versuchen hervorgehenden Ergebnisse der
+Urnengänge rechtlich verbindliche Wirkungen zeitigen.
 
-11
+Art. 27e57
 
-161.11
+Zulassung durch die Bundeskanzlei
 
-Politische Rechte
+1 Der Kanton, der eine Grundbewilligung erhalten hat, muss für die elektronische
 
-2 Der Bundesrat achtet darauf, dass kein Versuch mehr als 10 Prozent der eidgenös-
+Stimmabgabe pro Urnengang bei der Bundeskanzlei um eine Zulassung ersuchen.
+Die Bundeskanzlei legt die Voraussetzungen für die Erteilung der Zulassung und den
+Inhalt der Gesuche fest.
+2 Die Zulassung wird erteilt, wenn das vom Kanton gewählte System und die Be-
 
-sischen Stimmberechtigten betrifft. Bei obligatorischen Referenden, bei denen auch
-das Ständemehr entscheidend ist, werden überdies nicht mehr als 30 Prozent der
-jeweils betroffenen kantonalen Elektorate zur elektronischen Stimmabgabe zugelassen; bei der Berechnung des Anteils werden die stimmberechtigten Auslandschweizer nicht mitgezählt.52 53
-3 Nach mindestens fünf aufeinanderfolgenden pannenfreien Einzelversuchen eines
+triebsmodalitäten die von der Bundeskanzlei festgelegten Voraussetzungen erfüllen.
+3 Gelangt die Bundeskanzlei nach der Prüfung eines Gesuchs um Zulassung zum
 
-Kantons bei eidgenössischen Volksabstimmungen kann der Bundesrat diesem Kanton gestatten, die elektronische Stimmabgabe zeitlich, sachlich und örtlich begrenzt
-für eine gewisse Höchstdauer bei eidgenössischen Volksabstimmungen einzusetzen,
-falls das System in technischer oder organisatorischer Hinsicht nicht massgeblich
-verändert wird.54
-Art. 27d
+Schluss, dass die Voraussetzungen nicht erfüllt sind, so teilt sie dies dem betreffenden Kanton mit und begründet ihre Beurteilung.
+4 Ist der betreffende Kanton mit der Beurteilung der Bundeskanzlei nicht einverstan-
 
-Voraussetzungen der Genehmigung
+den, so unterbreitet die Bundeskanzlei das Gesuch dem Bundesrat zum Entscheid.
+5 Die elektronische Stimmabgabe bei eidgenössischen Urnengängen ist nur zulässig,
 
-1 Der Bundesrat erteilt die Genehmigung nur, soweit die Anforderungen nach den
+soweit sie in den dafür bestimmten Gebieten für alle Abstimmungsvorlagen und
+Wahlen des betreffenden Urnengangs ermöglicht wird.
+Art. 27ebis 58
+Art. 27f59
 
-Artikeln 27d–27p erfüllt sind. Insbesondere muss sichergestellt sein, dass:
+Limiten
+
+1 Die Bundeskanzlei legt fest, welche Anforderungen ein System der elektronischen
+
+Stimmabgabe sowie der Betrieb erfüllen müssen, damit:
 a.
 
-nur stimmberechtigte Personen am Urnengang teilnehmen können (Kontrolle
-der Stimmberechtigung);
+höchstens 30 Prozent des kantonalen Elektorats zur elektronischen Stimmabgabe zugelassen werden kann; dabei darf die Limite von 10 Prozent des gesamtschweizerischen Elektorats nicht überschritten werden;
 
 b.
 
-jede stimmberechtigte Person über eine einzige Stimme verfügt und lediglich
-einmal stimmen kann (Einmaligkeit der Stimmabgabe);
+höchstens 50 Prozent des kantonalen Elektorats zur elektronischen Stimmabgabe zugelassen werden kann; dabei darf die Limite von 30 Prozent des gesamtschweizerischen Elektorats nicht überschritten werden;
 
 c.
 
-Dritte elektronisch abgegebene Stimmen nicht systematisch und wirkungsvoll abfangen, verändern oder umleiten können (zuverlässige Wiedergabe
-unverfälschter Willenskundgabe);
+das gesamte kantonale Elektorat zur elektronischen Stimmabgabe zugelassen
+werden kann.
 
-d.
+2 Die stimmberechtigten Auslandschweizer werden bei der Berechnung der Limiten
 
-Dritte vom Inhalt elektronisch abgegebener Stimmen keine Kenntnis erhalten
-können (Stimmgeheimnis);
-
-e.
-
-sämtliche Stimmen bei der Ermittlung des Ergebnisses berücksichtigt werden
-(Vertrauenswürdigkeit der Ergebnisermittlung);
-
-f.
-
-jeglicher systematische Missbrauch ausgeschlossen werden kann (Regelkonformität des Urnengangs).
-
-2 Für Versuche mit Zutrittscode, Zugriffsberechtigung oder elektronischer Unter-
-
-schrift erteilt der Bundesrat die Genehmigung nur, soweit sichergestellt ist, dass:
-
-52
-53
-54
-
-12
-
-a.
-
-Dritte Zutrittscode, Zugriffsberechtigung oder elektronische Unterschrift
-nicht systematisch abfangen, verändern oder umleiten können;
-
-b.
-
-Dritte Zutrittscode, Zugriffsberechtigung oder elektronische Unterschrift
-nicht systematisch missbrauchen können;
-
-Fassung des zweiten Satzes gemäss Ziff. I der V vom 4. April 2012, in Kraft seit
-1. Juni 2012 (AS 2012 1699).
-Eingefügt durch Ziff. I der V vom 21. Sept. 2007 (AS 2007 4639). Fassung gemäss Ziff. I
-der V vom 17. Juni 2009, in Kraft seit 1. Sept. 2009 (AS 2009 3169).
-Eingefügt durch Ziff. I der V vom 21. Sept. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 4639).
-
-161.11
-
-Verordnung
-
-c.
-
-das Konzept der Sicherheitsmassnahmen jede Gefahr gezielten und systematischen Missbrauchs ausschliesst.
-
-3 Ausserdem erteilt der Bundesrat die Genehmigung nur, wenn der Kanton nach-
-
-weist, dass er über ein umsetzbares Konzept technischer, finanzieller und organisatorischer Massnahmen zur Durchführung der Versuche verfügt und dass er die Stimmberechtigten allgemein verständlich über Organisation, Technik und Verfahren der
-elektronischen Stimmabgabe informiert.
-Art. 27e
-
-Schutz der Meinungsbildung und der Stimmabgabe
-vor Manipulation55
-
-1 Die
-
-Benutzerführung darf nicht zu übereilter oder unüberlegter Stimmabgabe
-verleiten.
-
-2 Die
-
-Stimmberechtigten müssen vor Abgabe ihrer Stimme ausdrücklich darauf
-aufmerksam gemacht werden, dass sie durch das Übermitteln der elektronischen
-Stimmen gültig an einem Volksentscheid teilnehmen.
-
-3 Vor der Stimmabgabe muss die stimmberechtigte Person bestätigen, dass sie von
-
-dieser Meldung Kenntnis nehmen konnte.
-4 Manipulative Einblendungen systematischer Art auf dem zur Stimmabgabe ver-
-
-wendeten Gerät während des Stimmvorgangs müssen ausgeschlossen werden können.
-5 Die Stimmberechtigten müssen bis zum Absenden ihrer Stimme die Möglichkeit
-
-haben, ihre Eingabe zu korrigieren oder die Stimmabgabe abzubrechen.
-6 Die Übermittlung muss für die stimmende Person auf dem zur Stimmabgabe ver-
-
-wendeten Gerät erkennbar sein.
-7 Die Daten müssen so verschlüsselt übermittelt werden, dass veränderte Stimmdaten
-
-gar nicht zum Abstimmungsvorgang zugelassen werden.
-8 Die Stimmberechtigten erhalten die nötigen Angaben, um die Authentizität der zur
-
-Stimmabgabe benutzten Internetseite und des Servers zu kontrollieren.56
-Art. 27ebis 57
-
-Behinderte
-
-Die technische Umsetzung berücksichtigt die Bedürfnisse von Stimmberechtigten
-mit Behinderungen, namentlich mit Sehbehinderungen, soweit die Sicherheit und das
-Stimmgeheimnis dadurch nicht eingeschränkt werden.
-
-55
-56
+nicht mitgezählt.
 57
+58
+59
 
-Fassung gemäss Ziff. I der V vom 21. Sept. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 4639).
-Eingefügt durch Ziff. I der V vom 21. Sept. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 4639).
-Eingefügt durch Ziff. I der V vom 21. Sept. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 4639).
+Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 15. Jan. 2014
+(AS 2013 5365).
+Eingefügt durch Ziff. I der V vom 21. Sept. 2007 (AS 2007 4639). Aufgehoben durch
+Ziff. I der V vom 13. Dez. 2013, mit Wirkung seit 15. Jan. 2014 (AS 2013 5365).
+Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 15. Jan. 2014
+(AS 2013 5365).
 
 13
 
 161.11
-Art. 27f
+Art. 27g60
 
 Politische Rechte
 
-Verschlüsselung
+Stimmberechtigte mit einer Behinderung
 
-1 Die Massnahmen zur Wahrung des Stimmgeheimnisses müssen sicherstellen, dass
+1 Der Prozess der elektronischen Stimmabgabe ist so auszugestalten, dass die Be-
 
-elektronische Stimmen bei den zuständigen Behörden anonymisiert zur Auszählung
-eintreffen und nicht zurückverfolgt werden können.
-2 Die Übertragungswege, die Überprüfung der Stimmberechtigung, die Registrierung
+dürfnisse von Stimmberechtigten, die aufgrund einer Behinderung ihre Stimme nicht
+autonom abgeben können, berücksichtigt werden.
+2 Die Bundeskanzlei kann bei der Umsetzung der Anforderungen an die elektroni-
 
-der Stimmabgabe im Stimmregister und die Stimmabgabe in die elektronische Urne
-müssen so organisiert sein, dass zu keinem Zeitpunkt ein Abstimmungsverhalten
-einer stimmberechtigten Person zugeordnet werden kann.
-3 Die Stimmen müssen zu Beginn der Übermittlung bei dem zur Stimmabgabe ver-
+sche Stimmabgabe Erleichterungen für diese Stimmberechtigten zulassen, sofern die
+Sicherheit dadurch nicht wesentlich eingeschränkt wird.
+Art. 27h61
 
-wendeten Gerät der stimmberechtigten Person verschlüsselt werden. Sie dürfen nur
-verschlüsselt übermittelt werden. Das Übertragungsverfahren muss verunmöglichen,
-dass Stimmdaten gezielt oder systematisch ausgespäht oder entschlüsselt werden
-können.
-4 Die Angaben zur Kontrolle der Stimmberechtigung dürfen keinen direkten Schluss
+Schutz vor Manipulationen
 
-auf die stimmende oder wählende Person zulassen. Sie müssen so beschaffen sein,
-dass die zuständige Behörde die Kontrolle darüber gewährleisten kann, dass eine
-Person nur eine einzige Stimme abgibt.58
-5 Abgegebene Stimmen dürfen erst bei der Auszählung entschlüsselt werden; bis
+1 Die Systeme der elektronischen Stimmabgabe sind so auszugestalten und zu betrei-
 
-dahin werden sie in der elektronischen Urne verschlüsselt aufbewahrt.
-Art. 27g
+ben, dass eine Manipulation der Meinungsbildung bei der Stimmabgabe ausgeschlossen ist. Insbesondere müssen manipulative Einblendungen systematischer Art
+auf dem zur Stimmabgabe verwendeten Gerät während des Stimmvorgangs ausgeschlossen werden können.
+2 Stimmabgabe durch Stellvertretung ist untersagt.
 
-Stimmgeheimnis
+Art. 27i62
 
-1 Es sind sämtliche geeigneten Massnahmen zu treffen, damit ausgeschlossen werden
+Plausibilisierung und Verifizierbarkeit der elektronischen
+Stimmabgabe
 
-kann, dass zwischen einer Stimme in der elektronischen Urne und der Person, die sie
-abgegeben hat, eine Verbindung hergestellt werden kann.
-2 Bearbeitungen im Zusammenhang mit der elektronischen Stimmabgabe müssen
+1 Kantone, die lediglich einen Teil ihres Elektorats in einen Versuch einbeziehen,
+müssen die Ergebnisse plausibilisieren können.
+2 Kantone, die das ganze Elektorat in einen Versuch einbeziehen, müssen sicherstel-
 
-von sämtlichen anderen Anwendungen klar getrennt sein.
-3 Während der Öffnung der elektronischen Urne muss jeder Zugriff auf das System
+len, dass der korrekte Ablauf der elektronischen Stimmabgabe und die Korrektheit
+des Ergebnisses dieses Stimmkanals verifiziert werden können.
+3 Die Bundeskanzlei regelt die Verifizierbarkeit und die Plausibilisierung.
+4 Werden bei der Verifizierung oder der Plausibilisierung Unregelmässigkeiten fest-
 
-oder auf eine seiner Komponenten durch mindestens zwei Personen erfolgen; er
-muss protokolliert werden, und er muss von einer Vertretung der zuständigen Behörde kontrolliert werden können.
-4 Es müssen alle erforderlichen Massnahmen getroffen werden, damit keine Informa-
+gestellt, so muss die Anzahl fehlerhafter Stimmen erhoben oder zumindest das
+Ausmass der Auswirkungen auf das Auszählungsergebnis abgeschätzt werden können.
+Art. 27j63
 
-tionen, die während der elektronischen Bearbeitung nötig sind, zur Verletzung des
-Stimmgeheimnisses benützt werden können.
-Art. 27h
+Zuverlässigkeit der elektronischen Stimmabgabe
 
-Weitere Massnahmen zur Sicherung des Stimmgeheimnisses
+1 Die Kantone müssen alle wirksamen und angemessenen Massnahmen ergreifen,
 
-1 Während des Stimmvorgangs müssen sachfremde Zugriffe auf die als Wahl- und
+um zu gewährleisten, dass der Urnengang korrekt durchgeführt und abgeschlossen
+werden kann.
+2 Sie müssen insbesondere sicherstellen, dass bis zum Zeitpunkt der Erwahrung des
 
-Abstimmungsserver und als elektronische Urne benützten Medien ausgeschlossen
-sein.
-
-58
+Resultats keine Stimmen unwiederbringlich verloren gehen.
+60
+61
+62
+63
 
 14
 
-Fassung gemäss Ziff. I der V vom 21. Sept. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 4639).
+Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 15. Jan. 2014
+(AS 2013 5365).
+Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 15. Jan. 2014
+(AS 2013 5365).
+Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 15. Jan. 2014
+(AS 2013 5365).
+Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 15. Jan. 2014
+(AS 2013 5365).
+
+Politische Rechte. V
 
 161.11
 
-Verordnung
+Art. 27k64
+Art. 27kbis 65
 
-2 Abgegebene Stimmen müssen in der elektronischen Urne anonymisiert gespeichert
+Verwendung eines extern betriebenen Systems
 
-werden. Die Anordnung der gespeicherten Stimmen darf keinen Rückschluss auf die
-Reihenfolge des Stimmeneingangs ermöglichen.
-3 Die Bedienungsanleitung muss darüber informieren, wie die Stimme in dem zur
+1 Ein Kanton ohne eigenes System kann:
 
-Stimmeingabe verwendeten Gerät auf allen Speichern gelöscht werden kann.
-4 Auf dem zur Stimmabgabe verwendeten Gerät muss die Stimme nach der Über-
+a.
 
-mittlung durch den Stimmberechtigten unverzüglich ausgeblendet werden. Die
-verwendete Wahl- oder Abstimmungssoftware darf keinen Ausdruck der tatsächlich
-abgegebenen Stimme zulassen.
-Art. 27i
+seinen Stimmberechtigten ermöglichen, über ein durch einen andern Kanton
+betriebenes System elektronisch abzustimmen und zu wählen;
 
-Kontrolle der Stimmberechtigung
+b.
 
-Vor der elektronischen Stimmabgabe muss die stimmende Person gegenüber der
-zuständigen Behörde nachweisen, dass sie stimmberechtigt ist.
-Art. 27j
+für die Durchführung der elektronischen Stimmabgabe ein privates Unternehmen beiziehen.
 
-Einmaligkeit der Stimmabgabe
+2 In diesen Fällen werden die Einzelheiten zwischen den beteiligten Kantonen, der
 
-Die stimmende Person darf zur Stimmabgabe erst zugelassen werden, wenn ausgeschlossen werden kann, dass sie bereits gestimmt hat.
-Art. 27k
+Bundeskanzlei und gegebenenfalls dem privaten Unternehmen vertraglich geregelt.
+Art. 27l66
 
-Sicherung abgegebener Stimmen
+Evaluation der Systeme und der Betriebsmodalitäten
 
-Technische Massnahmen müssen gewährleisten, dass bei Systemstörung oder
--ausfall keine Stimme unwiederbringlich verloren gehen kann. Die Abläufe müssen
-überprüfbar und die Zählung der Stimmrechtsausweise und der abgegebenen Stimmen möglich bleiben.
-Art. 27kbis 59
+1 Eine unabhängige, von der Bundeskanzlei anerkannte externe Stelle muss:
 
-Besonderheiten für stimmberechtigte Auslandschweizer
+a.
 
-1 Ein Versuchskanton kann stimmberechtigten Auslandschweizern, deren Stimmge-
+bestätigen, dass die Sicherheitsanforderungen der Bundeskanzlei erfüllt sind;
 
-meinde in einem andern Kanton liegt, der nicht an den Versuchen zur elektronischen
-Stimmabgabe teilnimmt (Drittkanton), ermöglichen, auf seinem System zur elektronischen Stimmabgabe abzustimmen oder zu wählen.
-2 Die zuständige Stelle des Drittkantons übermittelt der zuständigen Stelle des Ver-
+b.
 
-suchskantons die Angaben zu den Stimmberechtigten mit einer elektronischen Signatur versehen und verschlüsselt.
-3 Die elektronische Signatur muss die Anforderungen einer fortgeschrittenen elekt-
+überprüfen, ob die Sicherheitsvorkehrungen und das System der elektronischen Stimmabgabe auf dem neuesten Stand sind.
 
-ronischen Signatur nach dem Bundesgesetz vom 19. Dezember 200360 über Zertifizierungsdienste im Bereich der elektronischen Signatur (ZertES) erfüllen. Die Verifikation der Signatur erfolgt mittels eines Zertifikats, das von einem nach ZertES
-anerkannten Anbieter von Zertifizierungsdiensten ausgestellt worden ist.
+2 Auf dieselbe Weise ist bei jeder wesentlichen Änderung des Systems oder der
 
-59
-60
+Betriebsmodalitäten zu verfahren.
+3 Die Bundeskanzlei legt die Voraussetzungen für die Anerkennung fest und regelt
 
-Eingefügt durch Ziff. I der V vom 13. Jan. 2010, in Kraft seit 1. Febr. 2010
-(AS 2010 275).
-SR 943.03
+die Einzelheiten der Evaluation.
+Art. 27m67
+
+Information der Stimmberechtigten
+
+1 Die Kantone, die Versuche durchführen, informieren die Stimmberechtigten allge-
+
+mein verständlich über Organisation, Technik und Verfahren der elektronischen
+Stimmabgabe. Sie zeigen, wie beim Auftreten von Problemen vorzugehen ist, und
+erklären, wie die Verifizierbarkeit funktioniert.
+2 Alle wichtigen behördlichen Vorgänge rund um die elektronische Stimmabgabe
+
+und die entsprechende Dokumentation müssen einer Vertretung der Stimmberechtigten zugänglich sein. Artikel 7 des Öffentlichkeitsgesetzes vom 17. Dezember
+200468 bleibt vorbehalten.
+
+64
+65
+66
+67
+68
+
+Aufgehoben durch Ziff. I der V vom 13. Dez. 2013, mit Wirkung seit 15. Jan. 2014
+(AS 2013 5365).
+Eingefügt durch Ziff. I der V vom 13. Jan. 2010 (AS 2010 275). Fassung gemäss Ziff. I
+der V vom 13. Dez. 2013, in Kraft seit 15. Jan. 2014 (AS 2013 5365).
+Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 15. Jan. 2014
+(AS 2013 5365).
+Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 15. Jan. 2014
+(AS 2013 5365).
+SR 152.3
 
 15
 
@@ -1050,154 +1063,60 @@ SR 943.03
 
 Politische Rechte
 
-4 Die zuständige Stelle des Versuchskantons übermittelt die Stimmergebnisse dem
-Drittkanton in verschlüsselter Form, bevor dieser die Urnen schliesst. Die empfangende Stelle hat sich zu vergewissern, wer die Ergebnisse gesandt hat und ob sie
-unverändert eingetroffen sind.
-5 Die Einzelheiten, namentlich Verantwortlichkeiten, Zeitpläne und Kostenauftei-
-
-lung, werden zwischen den beteiligten Kantonen unter Mitwirkung der Bundeskanzlei vertraglich geregelt.
-6 Die beteiligten Kantone legen der Bundeskanzlei die Massnahmen dar, mit denen
-
-sie vermeiden, dass Fehler ausserhalb des Systems zur elektronischen Stimmabgabe,
-namentlich der Verlust oder die Offenlegung der Daten für die Stimmrechtsausweise
-oder Mängel bei der Herstellung der Stimmrechtsausweise, die Abstimmungsoperationen der anderen Körperschaften behindern.
-Art. 27l
-
-Technischer Stand
-
-1 Die bei den zuständigen Behörden eingesetzten technischen Komponenten, die
-
-Software, die Aufbau- und die Ablauforganisation werden vor jedem Urnengang
-nach neustem Stand der Technik beurteilt.
-2 Die Erfüllung der Sicherheitsanforderungen und die Funktionalität des elektroni-
-
-schen Wahl- oder Abstimmungssystems müssen von einer unabhängigen, von der
-Bundeskanzlei anerkannten externen Stelle bestätigt sein. Diese Anforderung gilt
-auch für jegliche Änderung des Systems.
-3 Urne und Wahl- oder Abstimmungsserver müssen vor jeglichen Angriffen ge-
-
-schützt sein. Der Zugriff auf Stimmdaten und der Zutritt zu den Geräten dürfen nur
-autorisierten Personen möglich sein:
-a.
-
-zur Überprüfung der Stimmberechtigung;
-
-b.
-
-zur Überprüfung auf mehrfache Ausübung des Stimmrechts;
-
-c.
-
-zur Registrierung der Stimmabgabe;
-
-d.
-
-zur Speicherung der Stimmabgabe zugelassener Stimmberechtigter.
-
-Art. 27m
-
-Ermittlung des Ergebnisses
-
-1 Vor der Schliessung der elektronischen Urne dürfen keine Zwischenergebnisse des
-
-Urnengangs erhoben werden.
-2 Die verschlüsselten Voten sind nach Abschluss des elektronischen Urnengangs
-
-entsprechend den kantonalen Bestimmungen unverzüglich zu entschlüsseln. Anschliessend sind sie auszuzählen. Die elektronische Auszählung muss einer Vertretung der Stimmberechtigten zugänglich sein.
-3 Nach der Auszählung sind sie zu den auf anderem Wege abgegebenen Stimmen
-
-hinzuzählen.
-4 Über die Auszählung der elektronischen Stimmen ist ein Journal zu führen.
-
-16
-
-161.11
-
-Verordnung
-
-5 Die Resultate dürfen nicht in einem solchen Detaillierungsgrad wiedergegeben
-
-werden, dass auf den Inhalt der Stimme geschlossen werden kann.61
-Art. 27n
-
-Behebung von Pannen
-
-Treten Unregelmässigkeiten auf, so muss die Anzahl fehlerhafter elektronischer
-Stimmabgaben erhoben werden können, und eine Nachzählung zur Behebung fehlerhafter Auszählungsergebnisse muss möglich sein.
-Art. 27nbis 62
-
-Plausibilisierung elektronischer Ergebnisse
-
-Wird ein Abstimmungs- oder Wahlergebnis in Frage gestellt, muss das elektronische
-Ergebnis plausibilisiert werden können. Dazu sind unter steter Wahrung des Stimmgeheimnisses folgende Massnahmen zu ermöglichen:
-a.
-
-Überprüfung der von Kontrolleuren protokolliert abgegebenen Teststimmen;
-
-b.
-
-Vergleich der Anteile an Ja- und Nein-Stimmen beziehungsweise der verschiedenen Wähleranteile zwischen der brieflichen Stimmabgabe, der elektronischen Stimmabgabe und der Stimmabgabe an der Urne;
-
-c.
-
-Abgleich der ausgezählten elektronischen Stimmen mit den ProtokollDateien (Log-Dateien) des Abstimmungs- oder Wahlservers.
-
-Art. 27o63
+Art. 27n69
+Art. 27nbis 70
+Art. 27o71
 
 Wissenschaftliche Begleitung
 
-1 Der Bundesrat kann Daten zur Benützung der elektronischen Stimmabgabe erheben
+1 Die Bundeskanzlei kann Daten zur Benützung der elektronischen Stimmabgabe
 
-und Versuche wissenschaftlich begleiten lassen.
-2 Hat der Bundesrat die wissenschaftliche Begleitung eines Versuchs beschlossen, so
+erheben oder durch die Kantone erheben lassen und Versuche wissenschaftlich
+begleiten lassen.
+2 Sie sorgt insbesondere dafür, dass Versuche mit elektronischer Stimmabgabe auf
 
-legt die Bundeskanzlei die Rahmenbedingungen, namentlich die Kosten und die
-Untersuchungsziele, wissenschaftlicher Begleiterhebungen über die soziografische
-Zusammensetzung der Teilnehmer an Versuchen mit elektronischer Stimmabgabe
-fest.
-3 Sie sorgt insbesondere dafür, dass Versuche mit elektronischer Stimmabgabe auf
+ihre Wirksamkeit, namentlich die Entwicklung der Stimmbeteiligung und die Auswirkungen auf die Stimmgewohnheiten, untersucht werden, und gewährleistet die
+Kohärenz der Untersuchungen.
+3 Die Kantone übermitteln der Bundeskanzlei nach jedem Versuch anonyme statisti-
 
-ihre Wirksamkeit, namentlich die Entwicklung der Stimmbeteiligung und die Auswirkungen auf die Stimmgewohnheiten, überprüft werden, und gewährleistet die
-Kohärenz der Überprüfungen.
-4 Der
-
-Kanton übermittelt der Bundeskanzlei nach jeder Abstimmung statistische
-Angaben darüber, an welchen Tagen wie viele Stimmen elektronisch abgegeben
-worden sind.
-
-61
-62
-63
-
-Eingefügt durch Ziff. I der V vom 21. Sept. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 4639).
-Eingefügt durch Ziff. I der V vom 21. Sept. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 4639).
-Fassung gemäss Ziff. I der V vom 21. Sept. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 4639).
-
-17
-
-161.11
-
-Politische Rechte
-
-Art. 27p64
-Art. 27q
+sche Angaben zur Verwendung der elektronischen Stimmabgabe. Führen sie weitergehende Begleiterhebungen durch, so informieren sie die Bundeskanzlei über diese
+Ergebnisse.
+Art. 27p72
+Art. 27q73
 
 Versuche zur Unterzeichnung eidgenössischer Volksbegehren auf
 elektronischem Wege
 
-1 Der Bundesrat erteilt die Genehmigung für Versuche zur Unterzeichnung eidgenös-
-
-sischer Volksbegehren auf elektronischem Wege unter der Voraussetzung, dass die
+Der Bundesrat kann die Genehmigung für Versuche zur Unterzeichnung eidgenössischer Volksbegehren auf elektronischem Wege unter der Voraussetzung erteilen,
+dass alle wirksamen und angemessenen Massnahmen ergriffen werden, um die
 Kontrolle der Stimmberechtigung, das Stimmgeheimnis und die korrekte Zuordnung
-aller Unterschriften gewährleistet und jede Gefahr gezielten oder systematischen
-Missbrauchs ausgeschlossen werden können.
-2 Die Artikel 27a–27p gelten sinngemäss.
+aller Unterschriften zu gewährleisten und um die Gefahr gezielten oder systematischen Missbrauchs ausschliessen zu können.
+
+69
+70
+71
+72
+73
+
+16
+
+Aufgehoben durch Ziff. I der V vom 13. Dez. 2013, mit Wirkung seit 15. Jan. 2014
+(AS 2013 5365).
+Eingefügt durch Ziff. I der V vom 21. Sept. 2007 (AS 2007 4639). Aufgehoben durch
+Ziff. I der V vom 13. Dez. 2013, mit Wirkung seit 15. Jan. 2014 (AS 2013 5365).
+Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 15. Jan. 2014
+(AS 2013 5365).
+Aufgehoben durch Ziff. I der V vom 21. Sept. 2007, mit Wirkung seit 1. Jan. 2008
+(AS 2007 4639).
+Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 15. Jan. 2014
+(AS 2013 5365).
+
+Politische Rechte. V
+
+161.11
 
 7. Abschnitt: Schlussbestimmungen
-Art. 2865
+Art. 2874
 
 Genehmigung kantonaler Ausführungsbestimmungen
 
@@ -1209,11 +1128,11 @@ Behörde.
 
 2 In nichtstreitigen Fällen werden sie von der Bundeskanzlei genehmigt.
 
-Art. 28a66
+Art. 28a75
 
 Änderung bisherigen Rechts
 
-…67
+…76
 Art. 29
 
 Aufhebung bisherigen Rechts
@@ -1221,35 +1140,15 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 1.
 
-64
-65
-66
-67
-68
-
-18
-
-die Verordnung vom 2. Mai 187968 betreffend Begehren um Volksabstimmung über Bundesgesetze und Bundesbeschlüsse und um Revision der Bundesverfassung;
-
-Aufgehoben durch Ziff. I der V vom 21. Sept. 2007, mit Wirkung seit 1. Jan. 2008
-(AS 2007 4639).
-Eingefügt durch Ziff. I der V vom 26. Febr. 1997 (AS 1997 761). Fassung gemäss Ziff. III
-der V vom 5. April 2006, in Kraft seit 1. Juni 2006 (AS 2006 1269).
-Ursprünglich Art. 28.
-Die Änderung kann unter AS 1978 712 konsultiert werden.
-[BS 1 177]
-
-161.11
-
-Verordnung
+die Verordnung vom 2. Mai 187977 betreffend Begehren um Volksabstimmung über Bundesgesetze und Bundesbeschlüsse und um Revision der Bundesverfassung;
 
 2.
 
-die Vollziehungsverordnung vom 8. Juli 191969 betreffend die Wahl des Nationalrates;
+die Vollziehungsverordnung vom 8. Juli 191978 betreffend die Wahl des Nationalrates;
 
 3.
 
-der Bundesratsbeschluss vom 10. Dezember 194570 betreffend die Beteiligung der Wehrmänner an eidgenössischen, kantonalen und kommunalen
+der Bundesratsbeschluss vom 10. Dezember 194579 betreffend die Beteiligung der Wehrmänner an eidgenössischen, kantonalen und kommunalen
 Wahlen und Abstimmungen.
 
 Art. 30
@@ -1258,18 +1157,27 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1978 in Kraft
 
-Schlussbestimmungen der Änderung vom 26. Februar 199771
+Schlussbestimmungen der Änderung vom 26. Februar 199780
 
-69
-70
-71
+74
+75
+76
+77
+78
+79
+80
 
+Eingefügt durch Ziff. I der V vom 26. Febr. 1997 (AS 1997 761). Fassung gemäss Ziff. III
+der V vom 5. April 2006, in Kraft seit 1. Juni 2006 (AS 2006 1269).
+Ursprünglich Art. 28.
+Die Änderung kann unter AS 1978 712 konsultiert werden.
+[BS 1 177]
 [BS 1 188; AS 1971 912, 1975 901]
 [BS 1 165; AS 1976 1809 Art. 16]
 AS 1997 761. Aufgehoben durch Ziff. IV 3 der V vom 22. Aug. 2007 zur formellen
 Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
-19
+17
 
 Verordnung
 
@@ -1358,7 +1266,7 @@ Summe
 Total
 Totale ________________________
 
-20
+18
 
 In Betracht fallende Stimmzettel
 Bulletins entrant en ligne de compte
@@ -1380,7 +1288,7 @@ Schede computabili
 
 Verordnung
 
-Anhang 1b72
+Anhang 1b81
 (Art. 4 Abs. 1)
 
 Gemeinde
@@ -1589,9 +1497,9 @@ H
 
 =
 
-72
+81
 
-21
+19
 
 Stichfrage
 Question subsidiaire
@@ -1610,7 +1518,7 @@ Fassung gemäss Ziff. II der V vom 26. Febr. 1997, in Kraft seit 1. April 1997 (
 Politische Rechte
 
 161.11
-Anhang 273
+Anhang 282
 
 Formular
 Formule
@@ -1667,9 +1575,9 @@ Unveränderte Wahlzettel/Bulletins non modifiés/Schede invariate
 10
 
 Total – Totale
-73
+82
 
-22
+20
 
 Bereinigt gemäss Ziff. I der V vom 27. Sept. 1982 (AS 1982 1787), 9. Juni 1986 (AS 1986 1059) und Ziff. II der V vom 14. Juni 2002, in Kraft seit
 1. Aug. 2002 (AS 2002 1755).
@@ -1701,7 +1609,7 @@ Pour inscription conforme Au nom du bureau de vote communal:
 Per iscrizione conforme
 In nome dell’Ufficio elettorale comunale:
 
-23
+21
 
 161.11
 
@@ -1843,7 +1751,7 @@ Die Zahl der leeren Stimmen ist nur einmal, und zwar auf dem Formular der letzte
 Le nombre des suffrages blancs ne doit être indiqué qu’une seule fois sur la formule de la dernière liste.
 Il numero dei suffragi in bianco deve essere indicato una sola volta sul modulo dell’ultima lista.
 
-24
+22
 
 161.11
 
@@ -1959,7 +1867,7 @@ Die Zahl der leeren Stimmen ist nur einmal, und zwar auf dem Formular der letzte
 Le nombre des suffrages blancs ne doit être indiqué qu’une seule fois sur la formule de la dernière liste.
 Il numero dei suffragi in bianco deve essere indicato una sola volta sul modulo dell’ultima lista.
 
-25
+23
 
 Politische Rechte
 
@@ -1999,7 +1907,7 @@ Hanno ottenuto voti
 
 Übertrag/à reporter/da riportare
 
-26
+24
 
 Liste Nr./No
 Lista N.
@@ -2096,7 +2004,7 @@ Die Richtigkeit der Auszählung bezeugen die Stimmenzähler:
 Les scrutateurs certifient l’exactitude du dépouillement:
 Certificano l’esattezza del conteggio gli scrutatori:
 
-27
+25
 
 7
 
@@ -2708,7 +2616,7 @@ Totale
 
 …
 
-28
+26
 
 161.11
 
@@ -3341,7 +3249,7 @@ Die Richtigkeit der Auszählung bezeugen die Stimmenzähler:
 Les scrutateurs certifient l’exactitude du dépouillement:
 Certificano l’esattezza del conteggio gli scrutatori:
 
-29
+27
 
 Politische Rechte
 
@@ -3760,7 +3668,7 @@ Totale
 
 …
 
-30
+28
 
 161.11
 
@@ -4231,7 +4139,7 @@ Die Richtigkeit der Auszählung bezeugen die Stimmenzähler:
 Les scrutateurs certifient l’exactitude du dépouillement:
 Certificano l’esattezza del conteggio gli scrutatori:
 
-31
+29
 
 161.11
 Formular
@@ -4314,7 +4222,7 @@ Nombre des bulletins de vote sans dénomination de parti
 Numero delle schede senza intestazione
 _____________ (88)
 
-32
+30
 
 161.11
 
@@ -4437,7 +4345,7 @@ Avvertenza: Il totale dei suffragi personali, dei suffragi di complemento e dei 
 in bianco diviso per il numero dei deputati da eleggere nel circondario, dev’essere uguale al
 numero delle schede valide.
 
-33
+31
 
 161.11
 
@@ -4456,7 +4364,7 @@ Der Vorstand des Gemeindewahlbüros:
 Pour le bureau électoral communal:
 Per l’ufficio elettorale comunale:
 
-34
+32
 
 161.11
 
@@ -4519,7 +4427,7 @@ Total/Totale .........................................
 ...............................................................................................
 ...............................................................................................
 
-35
+33
 
 Politische Rechte
 
@@ -4649,7 +4557,7 @@ Numero dei voti non emessi
 Remarque: Indiquer dans ces colonnes le nombre des suffrages de parti des listes conjointes et les additionner, chaque groupe de listes formant une colonne.
 Avvertenza: In queste colonne devono essere indicati e sommati i numeri dei voti di partito delle liste congiunte; ciascun gruppo di liste forma una colonna.
 
-36
+34
 
 161.11
 
@@ -4688,7 +4596,7 @@ Pour le bureau électoral cantonal:
 Per l’Ufficio elettorale cantonale:
 .........................................................................................................................
 
-37
+35
 
 Politische Rechte
 
@@ -4803,7 +4711,7 @@ Totale
 
 .........................
 
-38
+36
 
 I
 
@@ -4945,7 +4853,7 @@ Den höchsten Quotienten zeigt die Liste ……, Listengruppe ……, die infolg
 La liste ……, le groupe de listes ……, accuse le quotient le plus élevé; en conséquence, elle/il obtient un nouveau siège, soit …… députés en tout.
 La lista no ……, il gruppo di liste ……, ha il quoziente maggiore; essa/o ottiene quindi un nuovo seggio, cioè …… seggi in tutto.
 
-39
+37
 
 Politische Rechte
 
@@ -5112,7 +5020,7 @@ Den höchsten Quotienten zeigt die Liste ……, Listengruppe ……, die infolg
 La liste ……, le groupe de listes ……, accuse le quotient le plus élevé; en conséquence, elle/il obtient un nouveau siège, soit …… députés en tout.
 La lista no ……, il gruppo di liste ……, ha il quoziente maggiore; essa/o ottiene quindi un nuovo seggio, cioè …… seggi in tutto.
 
-40
+38
 
 161.11
 
@@ -5279,7 +5187,7 @@ Den höchsten Quotienten zeigt die Liste ……, Listengruppe ……, die infolg
 La liste ……, le groupe de listes ……, accuse le quotient le plus élevé; en conséquence, elle/il obtient un nouveau siège, soit …… députés en tout.
 La lista no ……, il gruppo di liste ……, ha il quoziente maggiore; essa/o ottiene quindi un nuovo seggio, cioè …… seggi in tutto.
 
-41
+39
 
 Politische Rechte
 
@@ -5315,7 +5223,7 @@ supérieur au quotient ainsi obtenu constitue le quotient provisoire pour le gro
 Avvertenza: Il numero totale dei suffragi del gruppo di liste viene diviso per il numero dei seggi ottenuti dal gruppo di liste aumentato di uno. Il numero intero
 immediatamente superiore al quoziente cosí ottenuto costituisce il quoziente provvisorio per il gruppo di liste.
 
-42
+40
 
 161.11
 
@@ -5432,7 +5340,7 @@ Den höchsten Quotienten zeigt die Liste ……, die infolgedessen einen weitern
 La liste …… accuse le quotient le plus élevé; en conséquence, elle obtient un nouveau siège, soit …… députés en tout.
 La lista no …… ha il quoziente maggiore; essa ottiene quindi un nuovo seggio, cioè …… seggi in tutto.
 
-43
+41
 
 +1
 +1
@@ -5540,7 +5448,7 @@ Zusammen gleich der Parteistimmenzahl
 Total égal au nombre des suffrages de parti
 Totale uguale al numero dei voti di partito ......................
 
-44
+42
 
 II
 
@@ -5724,7 +5632,7 @@ suffragi
 ...........................
 ...........................
 
-45
+43
 
 161.11
 
@@ -5798,7 +5706,7 @@ Zusammen gleich der Parteistimmenzahl
 Total égal au nombre des suffrages de parti
 Totale uguale al numero dei voti di partito ......................
 
-46
+44
 
 mit ............................
 avec ............................
@@ -5983,12 +5891,12 @@ Der Vorstand des kantonalen Wahlbüros:
 Pour le bureau électoral cantonal:
 Per l’Ufficio elettorale cantonale: ..................................
 
-47
+45
 
 Politische Rechte
 
 161.11
-Anhang 3a74
+Anhang 3a83
 
 Kanton/Canton/Cantone
 
@@ -6090,9 +5998,9 @@ pourraient se produire (art. 25, 2e al., LDP). Si ces mentions font défaut, cet
 * In questa rubrica devono essere designati il rappresentante e il suo sostituto che davanti agli uffici cantonali e federali competenti hanno il diritto e il dovere di fare validamente,
 in nome dei firmatari, le dichiarazioni necessarie a togliere le difficoltà che potessero sorgere (art. 25 cpv. 2 LDP). In caso di non chiara indicazione, per legge si riterrà rappresentante il
 primo firmatario e sostituto il secondo.
-74
+83
 
-48
+46
 
 Eingefügt durch Ziff. I der V vom 19. Okt. 1994 (AS 1994 2423). Bereinigt durch Ziff. II der V vom 20. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3200, 2003 234).
@@ -6180,7 +6088,7 @@ Controllo (lasciare in bianco)
 *
 *
 
-49
+47
 
 Falls sich die Partei im Parteiregister der Bundeskanzlei hat eintragen lassen, ist unter der Rubrik «Bemerkungen» zur Überprüfung die präzise Fundstelle im
 Internet anzugeben. Falls die Partei im Kanton einen einzigen Wahlvorschlag einreicht, genügen in diesem Falle die Unterschriften jener Personen,
@@ -6204,7 +6112,7 @@ Anzahl Nationalratssitze
 Nombre de sièges au Conseil national
 Numero dei seggi
 
-Anhang 3b75
+Anhang 3b84
 
 Gesamterneuerungswahl des Nationalrates vom
 Renouvellement intégral du Conseil national du
@@ -6263,17 +6171,18 @@ lista. La sotto-congiunzione è permessa soltanto fra liste di uguale denominazi
 differenziate unicamente da aggiunte intese a specificare il sesso, l’appartenenza ad un
 gruppo, la regione o l’età dei candidati.
 
-75
+84
 
-Eingefügt durch Ziff. I der V vom 19. Okt. 1994 (AS 1994 2423).
+Eingefügt durch Ziff. I der V vom 19. Okt. 1994, in Kraft seit 15. Nov. 1994
+(AS 1994 2423).
 
-50
+48
 
 161.11
 
 Verordnung
 
-Anhang 4a76
+Anhang 4a85
 (Art. 25 Abs. 1bis Bst. a)
 Formular/Formule/Modulo
 Eidgenössische Volksinitiative «…»/Initiative populaire fédérale «…»/Iniziativa popolare federale «…»
@@ -6326,9 +6235,9 @@ Data
 …
 27
 
-76
+85
 
-51
+49
 
 Ursprünglich Anhang 4. Eingefügt durch Ziff. II der V vom 26. Febr. 1997 (AS 1997 761). Fassung gemäss Ziff. I der V vom 13. Jan. 2010, in Kraft seit
 1. Febr. 2010 (AS 2010 275).
@@ -6339,14 +6248,14 @@ Mit den Originalunterschriften versehen bis spätestens am ………… zurücks
 A renvoyer, muni des signatures, d’ici au ………… à: Chancellerie fédérale, Section des droits politiques, 3003 Berne.
 Da rispedire con le firme originali, al più tardi entro il ………… a: Cancelleria federale svizzera, Sezione dei diritti politici, 3003 Berna.
 
-52
+50
 
 161.11
 
 Verordnung
 
 161.11
-Anhang 4b77
+Anhang 4b86
 (Art. 25 Abs. 1bis Bst. b)
 
 Formular/Formule/Modulo
@@ -6368,9 +6277,9 @@ che le Camere federali hanno adottato, quale controprogetto indiretto all’iniz
 lettera c ed e nonché 73 e 73a della legge federale sui diritti politici (RS 161.1), dichiarano di ritirare validamente, definitivamente e senza ulteriori riserve
 l’iniziativa popolare federale «…», come indicato qui di seguito:
 
-77
+86
 
-53
+51
 
 Ursprünglich Anhang 4. Eingefügt durch Ziff. II der V vom 26. Febr. 1997 (AS 1997 761). Fassung gemäss Ziff. I der V vom 13. Jan. 2010, in Kraft seit
 1. Febr. 2010 (AS 2010 275).
@@ -6465,4 +6374,4 @@ Da rispedire con le firme originali, al più tardi entro il ………… a: Canc
 * Es ist zulässig, an dieser Stelle sowohl für den unbedingten Rückzug als auch für den bedingten Rückzug zu optieren./Il est possible d’opter à la fois pour l’une et
 pour l’autre de ces colonnes./Qui è possibile optare per entrambe le forme di ritiro.
 
-54
+52
