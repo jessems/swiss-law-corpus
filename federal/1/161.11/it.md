@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/712_712_712"
 title: "Ordinanza del 24 maggio 1978 sui diritti politici (ODP)"
 short: "ODP"
 lang: "it"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/712_712_712/20120601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-712_712_712-20120601-it-pdf-a.pdf"
+version: "2014-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/712_712_712/20140115/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-712_712_712-20140115-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,12 @@ sui diritti politici
 
 161.11
 
-del 24 maggio 1978 (Stato 1° giugno 2012)
+(ODP)1
+del 24 maggio 1978 (Stato 15 gennaio 2014)
 
 Il Consiglio federale svizzero,
-visto l’articolo 91 capoverso 1 della legge federale del 17 dicembre 19761 sui diritti
-politici (detta qui di seguito «legge»),
+visto l’articolo 91 capoverso 1 della legge federale del 17 dicembre 19762
+sui diritti politici (LDP),3
 ordina:
 
 Sezione 1: Diritto di voto e espressione del voto
@@ -37,19 +38,43 @@ b.
 
 i dimoranti infrasettimanali, segnatamente gli studenti;
 
-c.2 il coniuge che d’intesa con l’altro, su disposizione giudiziale o per esplicita autorizzazione legale, vive e intende permanere fuori della comunione domestica.
-Art. 23
+c.4 il coniuge che d’intesa con l’altro, su disposizione giudiziale o per esplicita autorizzazione legale, vive e intende permanere fuori della comunione domestica.
+Art. 25
 
 Cambiamento del domicilio politico
 
 Chi cambia il domicilio politico nelle quattro settimane precedenti una votazione o
 un’elezione federale riceve al nuovo domicilio il materiale di voto per tale scrutinio
 solo se prova di non avere già esercitato il diritto di voto nel domicilio politico precedente.
-Art. 2a4
+Art. 2a6
 
 Date delle votazioni
 
 1 Per le votazioni popolari federali sono riservate le domeniche seguenti:
+
+RU 1978 712
+1
+Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 15 gen. 2014
+(RU 2013 5365).
+2
+RS 161.1
+3
+Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 15 gen. 2014
+(RU 2013 5365).
+4
+Nuovo testo giusta il n. I dell’O del 31 ago. 1992, in vigore dal 1° ott. 1992
+(RU 1992 1658).
+5
+Nuovo testo giusta il n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997
+(RU 1997 761).
+6
+Introdotto dal n. I dell’O del 14 giu. 2002, in vigore dal 1° ago. 2002 (RU 2002 1755).
+
+1
+
+161.11
+
+Diritti politici
 
 a.
 
@@ -62,24 +87,6 @@ b.
 negli anni in cui la domenica di Pentecoste cade in una data successiva al
 28 maggio, la terza domenica di maggio; negli altri anni, la terza domenica
 dopo Pentecoste;
-
-RU 1978 712
-1
-RS 161.1
-2
-Nuovo testo giusta il n. I dell’O del 31 ago. 1992, in vigore dal 1° ott. 1992
-(RU 1992 1658).
-3
-Nuovo testo giusta il n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997
-(RU 1997 761).
-4
-Introdotto dal n. I dell’O del 14 giu. 2002, in vigore dal 1° ago. 2002 (RU 2002 1755).
-
-1
-
-161.11
-
-Diritti politici
 
 c.
 
@@ -99,7 +106,7 @@ integrale del Consiglio nazionale non è indetta alcuna votazione popolare.
 4 La Cancelleria federale rende note le date riservate per le votazioni al più tardi nel
 
 mese di giugno dell’anno precedente le stesse.
-Art. 2b5
+Art. 2b7
 
 Consegna anticipata del materiale di voto
 
@@ -129,31 +136,27 @@ normale) o 1b (iniziativa con controprogetto).
 2 I Cantoni possono ottenere i moduli al prezzo di costo dalla Cancelleria federale.
 3 La Cancelleria federale determina quando i processi verbali devono essere distrutti.
 
+7
+
+2
+
+Introdotto dal n. I dell’O del 14 giu. 2002, in vigore dal 1° ago. 2002 (RU 2002 1755).
+
+161.11
+
+Diritti politici. O
+
 Art. 5
 
 Comunicazione del risultato cantonale provvisorio
 
 1 Il Governo cantonale incarica i servizi ufficiali competenti secondo il diritto canto-
 
-nale (autorità del Comune, del circondario o del distretto) di comunicare immediatamente, per telefono, telefax o con un altro supporto elettronico adeguato, il risultato della votazione al servizio centrale del Cantone.6
-
-5
-6
-
-2
-
-Introdotto dal n. I dell’O del 14 giu. 2002, in vigore dal 1° ago. 2002 (RU 2002 1755).
-Nuovo testo giusta il n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997
-(RU 1997 761).
-
-161.11
-
-Ordinanza
-
+nale (autorità del Comune, del circondario o del distretto) di comunicare immediatamente, per telefono, telefax o con un altro supporto elettronico adeguato, il risultato della votazione al servizio centrale del Cantone.8
 2 Il servizio centrale del Cantone comunica, entro le 18.00, il risultato cantonale
 provvisorio della votazione alla Cancelleria federale, per telefax, telescrivente o, se
-necessario, per telefono.7
-3 …8
+necessario, per telefono.9
+3 …10
 4 La comunicazione del risultato della votazione comprende:
 
 a.
@@ -164,7 +167,7 @@ b.
 
 la partecipazione cantonale alla votazione in per cento;
 
-c.9 nel caso d’iniziativa popolare con controprogetto, anche il numero dei voti
+c.11 nel caso d’iniziativa popolare con controprogetto, anche il numero dei voti
 iscritti per le tre domande nella finca «senza risposta» del processo verbale e
 quello dei voti ottenuti nella domanda risolutiva dall’iniziativa popolare e
 dal controprogetto.
@@ -172,51 +175,53 @@ Art. 6
 
 Pubblicazione del risultato cantonale
 
-Il Governo cantonale pubblica immediatamente nel foglio ufficiale cantonale il contenuto del processo verbale della votazione, senza qualsiasi osservazione o decisione. Indica le possibilità di ricorso secondo l’articolo 77 della legge.
+Il Governo cantonale pubblica immediatamente nel foglio ufficiale cantonale il contenuto del processo verbale della votazione, senza qualsiasi osservazione o decisione. Indica le possibilità di ricorso secondo l’articolo 77 della LDP12.
 
 Sezione 3: Elezione del Consiglio nazionale
-Art. 6a10
+Art. 6a13
 
 Ripartizione dei seggi del Consiglio nazionale
 
 La ripartizione tra i Cantoni dei seggi del Consiglio nazionale è stabilita in base alla
-loro quota sulla popolazione residente permanente in Svizzera ai sensi dell’articolo 19 lettera a dell’ordinanza del 19 dicembre 200811 sul censimento.
-Art. 712
+loro quota sulla popolazione residente permanente in Svizzera ai sensi dell’articolo 19 lettera a dell’ordinanza del 19 dicembre 200814 sul censimento.
 
-Schede prestampate
-
-Sulle schede prestampate gli elettori devono poter disporre dello spazio sufficiente
-per procedere al panachage e al cumulo in modo ben leggibile.
-Art. 7a13
-
-Ufficio elettorale del Cantone
-
-Il Governo cantonale emana le disposizioni necessarie per l’organizzazione e l’esecuzione delle elezioni del Consiglio nazionale. Designa il servizio incaricato di dirigere e sorvegliare le operazioni elettorali, di ricevere e stabilire definitivamente le
-7
 8
 9
 10
 11
 12
 13
+14
 
-Nuovo testo giusta il n. I dell’O del 9 giu. 1986 (RU 1986 1059).
-Abrogato dal n. I dell’O del 9 giu. 1986 (RU 1986 1059).
+Nuovo testo giusta il n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997
+(RU 1997 761).
+Nuovo testo giusta il n. I dell’O del 9 giu. 1986, in vigore dal 1° lug. 1986
+(RU 1986 1059).
+Abrogato dal n. I dell’O del 9 giu. 1986, con effetto dal 1° lug. 1986 (RU 1986 1059).
 Nuovo testo giusta il n. I dell’O del 20 set. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3200).
+Nuovo termine giusta il n. I dell’O del 13 dic. 2013, in vigore dal 15 gen. 2014
+(RU 2013 5365). Di detta mod. é tenuto conto in tutto il presente testo.
 Introdotto dal n. 1 dell’all. all’O del 19 dic. 2008 sul censimento federale della
 popolazione, in vigore dal 1° feb. 2009 (RU 2009 241).
 RS 431.112.1
-Originario art. 6a. Introdotto dal n. I dell’O del 14 giu. 2002, in vigore dal 1° ago. 2002
-(RU 2002 1755).
-Originario art. 7.
 
 3
 
 161.11
+Art. 715
 
 Diritti politici
 
+Schede prestampate
+
+Sulle schede prestampate gli elettori devono poter disporre dello spazio sufficiente
+per procedere al panachage e al cumulo in modo ben leggibile.
+Art. 7a16
+
+Ufficio elettorale del Cantone
+
+Il Governo cantonale emana le disposizioni necessarie per l’organizzazione e l’esecuzione delle elezioni del Consiglio nazionale. Designa il servizio incaricato di dirigere e sorvegliare le operazioni elettorali, di ricevere e stabilire definitivamente le
 proposte di candidatura e di compilare i risultati dell’elezione (Ufficio elettorale del
 Cantone).
 Art. 8
@@ -232,8 +237,8 @@ celleria federale.
 3 Il Consiglio federale può autorizzare un Cantone, su domanda giustificata, a modi-
 
 ficare i moduli. La domanda dev’essere presentata entro il 1° gennaio dell’anno
-dell’elezione. Le modificazioni autorizzate non devono più essere approvate.14
-Art. 8a15
+dell’elezione. Le modificazioni autorizzate non devono più essere approvate.17
+Art. 8a18
 
 Termine per la presentazione delle proposte
 
@@ -244,22 +249,45 @@ per la presentazione delle proposte di candidatura e se ha limitato a sette oppu
 14 giorni il termine per le modifiche.
 2 I Cantoni che hanno diritto a un solo seggio al Consiglio nazionale e i cui ordina-
 
-menti non contemplano elezioni tacite non sono tenuti a effettuare alcuna comunicazione.16
-Art. 8b17
+menti non contemplano elezioni tacite non sono tenuti a effettuare alcuna comunicazione.19
+Art. 8b20
 
 Contenuto e firma della proposta di candidatura
 
 1 Le proposte di candidatura devono almeno contenere le indicazioni corrispondenti
 
 a quelle del modulo modello (allegato 3a).
+
+15
+16
+17
+18
+19
+20
+
+4
+
+Originario art. 6a. Introdotto dal n. I dell’O del 14 giu. 2002, in vigore dal 1° ago. 2002
+(RU 2002 1755).
+Originario art. 7.
+Nuovo testo giusta il n. IV 3 dell’O del 22 ago. 2007 concernente l’aggiornamento
+formale del diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477).
+Introdotto dal n. I dell’O del 19 ott. 1994, in vigore dal 15 nov. 1994 (RU 1994 2423).
+Introdotto dal n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997 (RU 1997 761).
+Introdotto dal n. I dell’O del 19 ott. 1994, in vigore dal 15 nov. 1994 (RU 1994 2423).
+
+161.11
+
+Diritti politici. O
+
 2 Firmando la proposta di candidatura (art. 24 cpv. 1 LDP), i candidati aventi domi-
 
 cilio politico nel circondario elettorale dichiarano di accettare la proposta (art. 22
 cpv. 3 LDP).
 3 Il Cantone stralcia senza indugio da tutte le proposte il nome dell’elettore che ha
 
-firmato più di una proposta.18
-Art. 8c19
+firmato più di una proposta.21
+Art. 8c22
 
 Liste omonime
 
@@ -268,59 +296,67 @@ Liste omonime
 gruppo può inoltrare, sotto denominazione uguale, parecchie proposte che
 devono unicamente differenziarsi mediante un’aggiunta.
 
-14
-15
-16
-17
-18
-19
-
-4
-
-Nuovo testo giusta il n. IV 3 dell’O del 22 ago. 2007 concernente l’aggiornamento
-formale del diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477).
-Introdotto dal n. I dell’O del 19 ott. 1994 (RU 1994 2423).
-Introdotto dal n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997 (RU 1997 761).
-Introdotto dal n. I dell’O del 19 ott. 1994 (RU 1994 2423).
-Nuovo testo giusta il n. I dell’O del 20 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3200).
-Introdotto dal n. I dell’O del 19 ott. 1994 (RU 1994 2423).
-
-161.11
-
-Ordinanza
-
 2 Le
 
 liste di un medesimo gruppo possono formare sotto-congiunzioni soltanto
 quando l’aggiunta differenziatrice è intesa a specificare il sesso, l’età, l’appartenenza
 di un gruppo o la regione dei candidati.
 
-3 Per quanto l’aggiunta differenziatrice non fa riferimento a una delimitazione regionale delle liste, il gruppo designa una delle proposte come lista privilegiata. …20
+3 Per quanto l’aggiunta differenziatrice non fa riferimento a una delimitazione regionale delle liste, il gruppo designa una delle proposte come lista privilegiata. …23
 
-Art. 8d21
+Art. 8d24
 
 Appuramento delle proposte
 
 1 Gli uffici competenti dei Cantoni soggetti all’obbligo di comunicazione inviano
 
-alla Cancelleria federale un esemplare di ogni proposta, al più tardi il giorno successivo al termine per la loro presentazione.22
+alla Cancelleria federale un esemplare di ogni proposta, al più tardi il giorno successivo al termine per la loro presentazione.25
 2 Nel caso di candidature plurime, la Cancelleria federale considera quella della
 
-prima proposta ricevuta. …23
+prima proposta ricevuta. …26
 3 La Cancelleria federale notifica gli stralci al Cantone, per via elettronica o median-
 
-te telefax, entro 72 ore dal recapito delle proposte.24
+te telefax, entro 72 ore dal recapito delle proposte.27
 4 Il Cantone trasmette alla Cancelleria federale una copia di ciascuna lista, entro
 
 24 ore dalla scadenza del termine di appuramento. Specifica che la lista è appurata.
-Art. 8e25
+Art. 8e28
 
 Dichiarazioni concernenti congiunzioni e sotto-congiunzioni di liste
 
 1 Le dichiarazioni concernenti congiunzioni e sotto-congiunzioni di liste devono
 
 contenere almeno le indicazioni di cui nel modulo modello (allegato 3b).
+
+21
+22
+23
+24
+25
+26
+27
+28
+
+Nuovo testo giusta il n. I dell’O del 20 set. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3200).
+Introdotto dal n. I dell’O del 19 ott. 1994, in vigore dal 15 nov. 1994 (RU 1994 2423).
+Per. abrogato dal n. IV 3 dell’O del 22 ago. 2007 concernente l’aggiornamento formale
+del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+Introdotto dal n. I dell’O del 19 ott. 1994, in vigore dal 15 nov. 1994 (RU 1994 2423).
+Nuovo testo giusta il n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997
+(RU 1997 761).
+Per. abrogato dal n. IV 3 dell’O del 22 ago. 2007 concernente l’aggiornamento formale
+del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+Nuovo testo giusta il n. I dell’O del 20 set. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3200).
+Introdotto dal n. I dell’O del 19 ott. 1994, in vigore dal 15 nov. 1994 (RU 1994 2423).
+
+5
+
+161.11
+
+Diritti politici
+
 2 Per
 
 la validità di congiunzioni e sotto-congiunzioni di liste è determinante il
@@ -338,31 +374,7 @@ con i moduli complementari e le schede.
 2 Le schede devono essere imballate e sigillate tenuto conto dell’ordine secondo il
 
 quale è avvenuto lo spoglio.
-
-20
-21
-22
-23
-24
-25
-
-Per. abrogato dal n. IV 3 dell’O del 22 ago. 2007 concernente l’aggiornamento formale
-del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-Introdotto dal n. I dell’O del 19 ott. 1994 (RU 1994 2423).
-Nuovo testo giusta il n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997
-(RU 1997 761).
-Per. abrogato dal n. IV 3 dell’O del 22 ago. 2007 concernente l’aggiornamento formale
-del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-Nuovo testo giusta il n. I dell’O del 20 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3200).
-Introdotto dal n. I dell’O del 19 ott. 1994 (RU 1994 2423).
-
-5
-
-161.11
 Art. 10
-
-Diritti politici
 
 Ripartizione dei seggi
 
@@ -393,13 +405,24 @@ Pubblicazione dei risultati
 
 1 Il Governo cantonale pubblica immediatamente nel Foglio ufficiale del cantone il
 
-contenuto del processo verbale dell’elezione, senza qualsiasi osservazione e decisione. Indica le possibilità di ricorso secondo l’articolo 77 della legge.
+contenuto del processo verbale dell’elezione, senza qualsiasi osservazione e decisione. Indica le possibilità di ricorso secondo l’articolo 77 della LDP.
 2 Esso informa per scritto gli eletti e il Consiglio federale sui risultati provvisori
 
 dell’elezione.
 3 Esso invia senza indugio alla Cancelleria federale una copia non firmata del pro-
 
-cesso verbale dell’elezione.26
+cesso verbale dell’elezione.29
+
+29
+
+6
+
+Introdotto dal n. I dell’O del 19 ott. 1994, in vigore dal 15 nov. 1994 (RU 1994 2423).
+
+161.11
+
+Diritti politici. O
+
 Art. 14
 
 Trasmissione del processo verbale al Consiglio federale
@@ -410,22 +433,9 @@ il processo verbale dell’ufficio elettorale del Cantone, unitamente al Foglio 
 e a eventuali ricorsi corredati del suo parere.
 2 Entro dieci giorni dalla scadenza del termine di ricorso, esso trasmette all’Ufficio
 
-federale di statistica, i moduli 1 a 4 dell’allegato 2 e tutte le schede.27 Queste vanno
+federale di statistica, i moduli 1 a 4 dell’allegato 2 e tutte le schede.30 Queste vanno
 imballate separatamente per Comune.
-
-26
-27
-
-6
-
-Introdotto dal n. I dell’O del 19 ott. 1994 (RU 1994 2423).
-Nuovo testo giusta il n. I dell’O del 19 ott. 1994 (RU 1994 2423).
-
-161.11
-
-Ordinanza
-
-Art. 1528
+Art. 1531
 
 Dimissioni e subentro
 
@@ -435,14 +445,14 @@ dichiarazioni di dimissioni.
 2 Il Governo cantonale comunica senza indugio alla Cancelleria federale nonché alla
 
 Segreteria generale dell’Assemblea federale, all’attenzione del presidente del Consiglio nazionale, i nomi dei subentranti dichiarati eletti e li pubblica nel Foglio ufficiale del Cantone.
-Art. 1629
+Art. 1632
 
 Elezione complementare
 
-Nel caso di elezioni complementari (art. 56 cpv. 1 della legge), il Governo cantonale
+Nel caso di elezioni complementari (art. 56 cpv. 1 della LDP), il Governo cantonale
 invita il rappresentante dei firmatari della lista a presentare entro trenta giorni una
 proposta di candidatura. A tal fine, gli consegna una copia della proposta di candidatura iniziale con il nome e l’indirizzo di tutti i firmatari.
-Art. 1730
+Art. 1733
 
 Istruzioni completive
 
@@ -457,7 +467,28 @@ Modello
 
 I modelli per le liste delle firme possono essere ottenuti gratuitamente, in ogni lingua
 ufficiale, dalla Cancelleria federale.
-Art. 18a31
+
+30
+31
+32
+33
+
+Nuovo testo giusta il n. I dell’O del 19 ott. 1994, in vigore dal 15 nov. 1994
+(RU 1994 2423).
+Nuovo testo giusta il n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997
+(RU 1997 761).
+Nuovo testo giusta il n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997
+(RU 1997 761).
+Nuovo testo giusta il n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997
+(RU 1997 761).
+
+7
+
+161.11
+
+Diritti politici
+
+Art. 18a34
 
 Firma per gli aventi diritto di voto incapaci di scrivere
 
@@ -472,28 +503,9 @@ Attestazione del diritto di voto
 1 L’attestazione del diritto di voto è rilasciata se il firmatario è iscritto nel catalogo
 
 elettorale nel giorno in cui la lista delle firme è presentata per l’attestazione.
-28
-29
-30
-31
-
-Nuovo testo giusta il n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997
-(RU 1997 761).
-Nuovo testo giusta il n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997
-(RU 1997 761).
-Nuovo testo giusta il n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997
-(RU 1997 761).
-Introdotto dal n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997 (RU 1997 761).
-
-7
-
-161.11
-
-Diritti politici
-
 2 Il servizio, se nega l’attestazione, deve indicarne il motivo con una delle formule
-seguenti:
 
+seguenti:
 a.
 
 illeggibile;
@@ -518,14 +530,13 @@ f.
 
 non figura nel catalogo;
 
-g.32 manca la firma autografa;
-h.33 data di nascita errata.
+g.35 manca la firma autografa;
+h.36 data di nascita errata.
 3 Il servizio indica su ogni lista o nell’attestazione collettiva il numero delle firme
-
 valide e di quelle non valide.
-4 …34
-5 La Cancelleria federale emana istruzioni sull’attestazione collettiva, giusta l’articolo 62 capoverso 4 della legge.
-6 Il servizio tutela la segretezza del voto.35
+4 …37
+5 La Cancelleria federale emana istruzioni sull’attestazione collettiva, giusta l’articolo 62 capoverso 4 della LDP.
+6 Il servizio tutela la segretezza del voto.38
 
 Art. 20
 
@@ -537,31 +548,32 @@ Cantone.
 2 Se il termine per la raccolta delle firme scade di sabato, domenica o in un giorno
 
 festivo riconosciuto, il referendum può essere ancora depositato durante le ore d’ufficio del giorno feriale seguente.
+
+34
+35
+36
+37
+38
+
+8
+
+Introdotto dal n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997 (RU 1997 761).
+Introdotta dal n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997 (RU 1997 761).
+Introdotta dal n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997 (RU 1997 761).
+Abrogato dal n. I dell’O del 26 feb. 1997, con effetto dal 1° apr. 1997 (RU 1997 761).
+Introdotto dal n. I dell’O del 2 set. 1987, in vigore dal 15 set. 1987 (RU 1987 1126).
+
+161.11
+
+Diritti politici. O
+
 Art. 21
 
 Esame della riuscita
 
 Per accertare la riuscita, la Cancelleria federale esamina segnatamente se le liste
 delle firme depositate soddisfano le esigenze legali e se il diritto di voto è stato attestato in buona e debita forma.
-Art. 2236
-
-32
-33
-34
-35
-36
-
-8
-
-Introdotta dal n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997 (RU 1997 761).
-Introdotta dal n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997 (RU 1997 761).
-Abrogato dal n. I dell’O del 26 feb. 1997 (RU 1997 761).
-Introdotto dal n. I dell’O del 2 set. 1987 (RU 1987 1126).
-Abrogato dal n. I dell’O del 26 feb. 1997 (RU 1997 761).
-
-161.11
-
-Ordinanza
+Art. 2239
 
 Sezione 5: Iniziativa popolare
 Art. 23
@@ -577,32 +589,47 @@ federale provvede alla traduzione non appena i promotori l’hanno dichiarato de
 3 Tutti i promotori dell’iniziativa certificano con firma autografa alla Cancelleria
 
 federale la loro appartenenza al comitato d’iniziativa. I relativi moduli possono
-essere ottenuti gratuitamente presso la Cancelleria federale.37
+essere ottenuti gratuitamente presso la Cancelleria federale.40
 3bis Se il progetto di lista delle firme contiene un numero di nomi superiore a quello
 dei membri che può comprendere il comitato, la Cancelleria federale stralcia gli
-ultimi nominativi.38
+ultimi nominativi.41
 4 La Cancelleria federale pubblica nel Foglio federale la decisione inerente all’esame
 preliminare, indicando anche il nome e l’indirizzo di tutti i promotori dell’iniziativa.
-Se i promotori desiderano che l’iniziativa sia tradotta in lingua romancia, tale versione è pubblicata nell’edizione tedesca del Foglio federale.39 40
+Se i promotori desiderano che l’iniziativa sia tradotta in lingua romancia, tale versione è pubblicata nell’edizione tedesca del Foglio federale.42 43
 
-Art. 2441
-Art. 2542
+Art. 2444
+Art. 2545
 
 Ritiro
 
 1 Prima che il Consiglio federale stabilisca la votazione popolare, la Cancelleria
 
-federale invia al comitato d’iniziativa un modulo contenente un progetto di dichiarazione di ritiro e una colonna per le firme.43
-1bis Il modulo corrisponde:
-
-37
-38
+federale invia al comitato d’iniziativa un modulo contenente un progetto di dichiarazione di ritiro e una colonna per le firme.46
 39
 40
 41
 42
 43
 44
+45
+
+Abrogato dal n. I dell’O del 26 feb. 1997, con effetto dal 1° apr. 1997 (RU 1997 761).
+Introdotto dal n. I dell’O del 27 set. 1982, in vigore dal 15 ott. 1982 (RU 1982 1787).
+Introdotto dal n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997 (RU 1997 761).
+Per. introdotto dal n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997
+(RU 1997 761).
+Introdotto dal n. I dell’O del 27 set. 1982, in vigore dal 15 ott. 1982 (RU 1982 1787).
+Abrogato dal n. I dell’O del 26 feb. 1997, con effetto dal 1° apr. 1997 (RU 1997 761).
+Nuovo testo giusta il n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997
+(RU 1997 761).
+
+9
+
+161.11
+
+Diritti politici
+
+1bis Il modulo corrisponde:
 
 a.
 
@@ -611,33 +638,15 @@ all’allegato 4a, per il ritiro incondizionato nel caso in cui non sia stato ad
 b.
 
 all’allegato 4b, per il ritiro condizionato o incondizionato nel caso in cui sia
-stato adottato un controprogetto indiretto.44
-
-Introdotto dal n. I dell’O del 27 set. 1982 (RU 1982 1787).
-Introdotto dal n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997 (RU 1997 761).
-Per. introdotto dal n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997
-(RU 1997 761).
-Introdotto dal n. I dell’O del 27 set. 1982 (RU 1982 1787).
-Abrogato dal n. I dell’O del 26 feb. 1997 (RU 1997 761).
-Nuovo testo giusta il n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997
-(RU 1997 761).
-Nuovo testo giusta il n. I dell'O del 13 gen. 2010, in vigore dal 1° feb. 2010
-(RU 2010 275).
-Introdotto dal n. I dell'O del 13 gen. 2010, in vigore dal 1° feb. 2010 (RU 2010 275).
-
-9
-
-161.11
-
-Diritti politici
+stato adottato un controprogetto indiretto.47
 
 1ter La Cancelleria federale invita il comitato d’iniziativa a decidere su un eventuale
 
 ritiro, impartendogli un termine di dieci giorni per raccogliere le firme necessarie dei
-suoi membri.45
+suoi membri.48
 1quater È nulla la dichiarazione di ritiro che pone altre condizioni oltre al ritiro a
 
-favore del controprogetto indiretto.46
+favore del controprogetto indiretto.49
 2 La dichiarazione di ritiro e le firme vanno trasmesse alla Cancelleria federale nel
 
 termine prescritto.
@@ -649,123 +658,113 @@ Disposizioni completive
 
 La sezione 4 della presente ordinanza si applica per analogia all’iniziativa popolare.
 
-Sezione 6:47 …
-Art. 27
+Sezione 6:
 
-Sezione 6a:48 Prove49 del voto elettronico
-Art. 27a
+…
 
-Prove del voto elettronico nell’ambito di elezioni e votazioni
-popolari
+Art. 2750
 
-1 Le prove del voto elettronico nell’ambito di elezioni e votazioni popolari necessitano dell’autorizzazione del Consiglio federale.
-2 Il voto elettronico nell’ambito di elezioni e votazioni popolari è ammesso soltanto
+Sezione 6a:51 Prove52 del voto elettronico
+Art. 27a53
 
-in quanto nei Comuni designati a tal fine sia reso possibile per tutti gli scrutini che si
-svolgono alla stessa data.
-3 Per quanto necessario allo svolgimento delle prove, i Cantoni possono derogare
+Autorizzazione di principio del Consiglio federale
 
-alle disposizioni della legge concernenti il voto per corrispondenza e il voto alle
-urne.
-4 Il voto per rappresentanza è vietato.
+1 Le prove del voto elettronico nell’ambito di votazioni popolari federali necessitano
 
-45
+dell’autorizzazione di principio del Consiglio federale.
+2 Se un Cantone chiede per la prima volta un’autorizzazione di principio, questa può
+
+essere accordata al massimo per cinque scrutini.
 46
 47
 48
 49
+50
+51
+52
+
+53
 
 10
 
-Introdotto dal n. I dell'O del 13 gen. 2010, in vigore dal 1° feb. 2010 (RU 2010 275).
-Introdotto dal n. I dell'O del 13 gen. 2010, in vigore dal 1° feb. 2010 (RU 2010 275).
-Abrogata dal n. IV 3 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+Nuovo testo giusta il n. I dell’O del 13 gen. 2010, in vigore dal 1° feb. 2010
+(RU 2010 275).
+Introdotto dal n. I dell’O del 13 gen. 2010, in vigore dal 1° feb. 2010 (RU 2010 275).
+Introdotto dal n. I dell’O del 13 gen. 2010, in vigore dal 1° feb. 2010 (RU 2010 275).
+Introdotto dal n. I dell’O del 13 gen. 2010, in vigore dal 1° feb. 2010 (RU 2010 275).
+Abrogato dal n. IV 3 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 Introdotta dal n. I dell’O del 20 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3200).
 Nuova espr. giusta il n. IV 3 dell’O del 22 ago. 2007 concernente l’aggiornamento
 formale del diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477). Di detta mod. é
 tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 15 gen. 2014
+(RU 2013 5365).
 
 161.11
 
-Ordinanza
+Diritti politici. O
 
-Art. 27b
+3 Per una determinata durata massima, il Consiglio federale può autorizzare il Can-
 
-Domanda di autorizzazione
+tone nel quale si sono svolte senza irregolarità almeno cinque singole prove consecutive in scrutini federali a impiegare il voto elettronico nell’ambito di votazioni
+popolari federali limitandolo sotto il profilo territoriale, temporale e materiale.
+4 Le prove del voto elettronico nell’ambito delle elezioni del Consiglio nazionale
 
-1 La domanda di autorizzazione di una prova deve:
+necessitano in ogni caso di una speciale autorizzazione di principio del Consiglio
+federale.
+5 Se il Consiglio federale ha accordato l’autorizzazione di principio, può essere
 
+derogato per quanto necessario alle disposizioni della legge concernenti il voto alle
+urne e il voto per corrispondenza.
+Art. 27b54
+
+Condizioni
+
+L’autorizzazione di principio è accordata se:
 a.
 
-documentare che la prova può essere svolta conformemente alle prescrizioni
-del diritto federale;
+il Cantone garantisce che le prove si svolgeranno conformemente alle disposizioni del diritto federale; in particolare deve prendere tutte le misure efficaci ed adeguate volte a garantire che:
+1. possano partecipare allo scrutinio soltanto gli aventi diritto di voto
+(controllo della legittimazione al voto),
+2. ciascun avente diritto di voto disponga di un solo voto e possa votare
+soltanto una volta (unicità del voto),
+3. terzi non possano intercettare, modificare o deviare in modo sistematico
+ed efficace voti espressi per via elettronica (garanzia dell’espressione
+fedele e sicura della volontà popolare),
+4. terzi non possano venire a conoscenza del contenuto di voti espressi per
+via elettronica (segreto del voto),
+5. possa essere escluso qualsiasi abuso sistematico (scrutinio conforme
+alle norme);
 
 b.
 
-contenere le disposizioni cantonali emanate a tal fine.
+la Cancelleria federale ha appurato, sulla base dei documenti o dei certificati
+prodotti, che il sistema di voto elettronico prescelto dal Cantone permette di
+svolgere le prove conformemente al diritto federale.
 
-2 La domanda di autorizzazione di più prove consecutive deve inoltre contenere la
+Art. 27c55
 
-conferma che nel Cantone si sono svolte senza irregolarità almeno cinque singole
-prove consecutive in votazioni popolari federali.50
-Art. 27c
+Domanda
 
-Contenuto dell’autorizzazione
+1 La domanda di rilascio dell’autorizzazione di principio deve contenere:
 
-1 Nell’autorizzazione, il Consiglio federale approva le deroghe alle prescrizioni della
+54
+55
 
-legge e stabilisce:
 a.
 
-per quali elezioni o testi federali è ammesso il voto elettronico;
+l’assicurazione che la prova si svolgerà conformemente alle disposizioni del
+diritto federale e che sono state predisposte le misure finanziarie e organizzative necessarie per lo svolgimento delle prove;
 
 b.
 
-in quale periodo è consentito il voto elettronico;
+le disposizioni cantonali emanate a tal fine;
 
-c.
-
-per quali Comuni i risultati dell’elezione o della votazione ottenuti nell’ambito della prova hanno effetto giuridicamente vincolante.
-
-2 Il Consiglio federale provvede affinché nessuna prova concerna più del 10 per
-
-cento degli aventi diritto di voto a livello federale. Nei referendum obbligatori in cui
-è richiesta anche la maggioranza dei Cantoni, bada inoltre affinché sia ammesso a
-votare per via elettronica non più del 30 per cento degli aventi diritto di voto di
-ciascun Cantone interessato; per il calcolo di questa quota non si tiene conto degli
-Svizzeri all’estero aventi diritto di voto.51 52
-3 Il Consiglio federale può autorizzare il Cantone nel quale si sono svolte senza
-
-irregolarità almeno cinque singole prove consecutive in votazioni popolari federali a
-impiegare il voto elettronico nell’ambito di votazioni popolari federali limitatamente
-a una parte del territorio, a talune date e a taluni testi e per una determinata durata
-massima, purché il sistema non subisca modifiche sostanziali sotto il profilo tecnico
-od organizzativo.53
-Art. 27d
-
-Condizioni di autorizzazione
-
-1 Il Consiglio federale accorda l’autorizzazione soltanto in quanto siano soddisfatte
-
-le esigenze di cui al presente articolo e agli articoli 27e–27p. Deve segnatamente
-essere garantito che:
-a.
-
-50
-51
-52
-53
-
-possano partecipare allo scrutinio soltanto gli aventi diritto di voto (controllo
-della legittimazione al voto);
-
-Introdotto dal n. I dell’O del 21 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4639).
-Nuovo testo del per. giusta il n. I dell'O del 4 apr. 2012, in vigore dal 1° giu. 2012
-(RU 2012 1699).
-Introdotto dal n. I dell’O del 21 set. 2007 (RU 2007 4639). Nuovo testo giusta il n. I
-dell'O del 17 giu. 2009, in vigore dal 1° set. 2009 (RU 2009 3169).
-Introdotto dal n. I dell’O del 21 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4639).
+Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 15 gen. 2014
+(RU 2013 5365).
+Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 15 gen. 2014
+(RU 2013 5365).
 
 11
 
@@ -773,147 +772,142 @@ Introdotto dal n. I dell’O del 21 set. 2007, in vigore dal 1° gen. 2008 (RU 2
 
 Diritti politici
 
-b.
-
-ciascun avente diritto di voto disponga di un solo voto e possa votare soltanto una volta (unicità del voto);
-
 c.
 
-terzi non possano intercettare, modificare o deviare in modo sistematico ed
-efficace voti espressi per via elettronica (garanzia dell’espressione fedele e
-sicura della volontà popolare);
+l’indicazione del sistema di cui è previsto l’impiego e delle modalità d’esercizio;
 
 d.
 
-terzi non possano venire a conoscenza del contenuto di voti espressi per via
-elettronica (segreto del voto);
+la percentuale massima dell’elettorato che sarà coinvolto nelle prove;
 
 e.
 
-all’atto della determinazione dei risultati sia tenuto conto di tutti i voti
-(determinazione fededegna dei risultati);
+se sono previste più prove, il numero di scrutini o la durata massima per cui
+è richiesta l’autorizzazione di principio.
 
-f.
+2 La
 
-possa essere escluso qualsiasi abuso sistematico (scrutinio conforme alle
-norme).
+Cancelleria federale stabilisce quali documenti o certificati devono essere
+allegati alla domanda.
+Art. 27d56
 
-2 Il Consiglio federale autorizza le prove comprendenti codici di accesso, diritti di
+Contenuto dell’autorizzazione di principio
 
-accesso o firme elettroniche soltanto in quanto sia garantito che:
+Il Consiglio federale stabilisce nell’autorizzazione di principio:
 a.
 
-terzi non possano intercettare, modificare o deviare in modo sistematico
-codici di accesso, diritti di accesso o firme elettroniche;
+per quali scrutini federali o per quale durata massima è ammesso il voto
+elettronico;
 
 b.
 
-terzi non possano abusare in modo sistematico di codici di accesso, diritti di
-accesso o firme elettroniche;
+in quale periodo è consentito il voto elettronico;
 
 c.
 
-le misure di sicurezza previste escludano qualsiasi pericolo di abusi mirati e
-sistematici.
+il territorio in cui i risultati degli scrutini svolti nell’ambito della prova
+hanno effetto giuridicamente vincolante.
 
-3 Il Cantone deve inoltre dimostrare di aver predisposto le misure tecniche, finanzia-
+Art. 27e57
 
-rie e organizzative necessarie per lo svolgimento delle prove e di informare in modo
-comprensibile gli aventi diritto di voto sull’organizzazione, la tecnica e la procedura
-del voto elettronico.
-Art. 27e
+Nulla osta della Cancelleria federale
 
-Protezione della formazione dell’opinione e dell’espressione del
-voto contro le manipolazioni 54
+1 Il Cantone cui è stata accordata l’autorizzazione di principio deve ottenere il nulla
 
-1 Le istruzioni fornite al votante non devono indurlo a votare in modo precipitoso o
+osta della Cancelleria federale per ogni scrutinio svolto con il voto elettronico. La
+Cancelleria federale stabilisce le condizioni cui è subordinata la concessione del
+nulla osta e il contenuto delle relative domande.
+2 Il nulla osta è concesso se il sistema scelto dal Cantone e le modalità d’esercizio
 
-sconsiderato.
-2 L’avente diritto di voto deve essere espressamente reso attento al fatto che trasmet-
+soddisfano le condizioni stabilite dalla Cancelleria federale.
+3 Se, esaminata una domanda, la Cancelleria federale giunge alla conclusione che le
 
-tendo il suo voto per via elettronica partecipa validamente a una consultazione
-popolare.
-3 Prima di votare, l’avente diritto di voto deve confermare che ha avuto la possibilità
+condizioni non sono soddisfatte, lo comunica al Cantone interessato motivando le
+proprie valutazioni.
+4 Se il Cantone interessato non condivide le valutazioni della Cancelleria federale,
 
-di prendere conoscenza della comunicazione di cui al capoverso 2.
-4 Durante l’operazione di voto devono poter essere escluse sovrimpressioni manipo-
+questa sottopone la domanda al Consiglio federale affinché decida.
+5 Il voto elettronico nell’ambito di scrutini federali è ammesso soltanto in quanto nel
 
-latrici di tipo sistematico nell’apparecchio utilizzato per votare.
-5 L’avente diritto di voto deve poter correggere le sue scelte o interrompere la pro-
+territorio stabilito sia reso possibile per tutti gli oggetti e le elezioni previsti dallo
+scrutinio in questione.
 
-cedura sino all’invio del proprio voto.
-
-54
-
-12
-
-Nuovo testo giusta il n. I dell’O del 21 set. 2007, in vigore dal 1° gen. 2008
-(RU 2007 4639).
-
-161.11
-
-Ordinanza
-
-6 L’apparecchio utilizzato per votare deve segnalare al votante che il suo voto è
-giunto a destinazione.
-7 I dati devono essere trasmessi crittati in modo da escludere che nella procedura di
-
-voto siano ammessi documenti di voto elettronici modificati.
-8 L’avente diritto di voto deve ricevere le indicazioni necessarie per controllare
-
-l’autenticità del sito Internet e del server utilizzati per votare.55
-Art. 27ebis 56
-
-Disabili
-
-L’attuazione tecnica deve tener conto delle esigenze degli aventi diritto di voto
-disabili, segnatamente degli ipovedenti, in quanto la sicurezza e il segreto del voto
-non ne siano limitati.
-Art. 27f
-
-Crittaggio
-
-1 Le misure volte a tutelare il segreto del voto devono garantire che i voti espressi
-
-per via elettronica pervengano in forma anonima alle autorità competenti per lo
-spoglio e che non sia possibile rintracciarne la provenienza.
-2 La trasmissione dei documenti di voto elettronici, il controllo della legittimazione
-
-al voto, la registrazione dell’avvenuto esercizio del diritto di voto nel catalogo
-elettorale e il deposito del voto nell’urna elettronica devono essere organizzati in
-modo da garantire che non sia mai possibile associare un voto a un determinato
-avente diritto di voto.
-3 I voti devono essere crittati nell’apparecchio utilizzato per votare sin dall’inizio
-
-della procedura di trasmissione. Possono essere trasmessi soltanto voti crittati. La
-procedura di trasmissione deve escludere qualsiasi possibilità di spiare o decrittare in
-modo mirato o sistematico documenti di voto elettronici.
-4 I dati per il controllo della legittimazione al voto non devono consentire di risalire
-
-all’identità del votante. Devono consentire all’autorità competente di controllare che
-questi abbia votato una sola volta.57
-5 I voti espressi possono essere decrittati soltanto all’atto dello spoglio; sino ad
-
-allora sono conservati crittati nell’urna elettronica.
-Art. 27g
-
-Segreto del voto
-
-1 Devono essere prese tutte le misure atte a escludere che possa essere stabilito un
-
-nesso tra un voto conservato nell’urna elettronica e la persona che lo ha espresso.
-2 Le applicazioni inerenti al voto elettronico devono essere chiaramente separate da
-
-tutte le altre.
-
-55
 56
 57
 
-Introdotto dal n. I dell’O del 21 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4639).
-Introdotto dal n. I dell’O del 21 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4639).
-Nuovo testo giusta il n. I dell’O del 21 set. 2007, in vigore dal 1° gen. 2008
-(RU 2007 4639).
+12
+
+Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 15 gen. 2014
+(RU 2013 5365).
+Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 15 gen. 2014
+(RU 2013 5365).
+
+161.11
+
+Diritti politici. O
+
+Art. 27ebis 58
+Art. 27f59
+
+Limiti
+
+1 La Cancelleria federale stabilisce i requisiti che il sistema di voto elettronico e il
+
+suo esercizio devono soddisfare affinché:
+a.
+
+il 30 per cento al massimo dell’elettorato cantonale possa essere ammesso a
+votare per via elettronica; non può tuttavia essere superato il limite del
+10 per cento dell’elettorato svizzero;
+
+b.
+
+il 50 per cento al massimo dell’elettorato cantonale possa essere ammesso a
+votare per via elettronica; non può tuttavia essere superato il limite del
+30 per cento dell’elettorato svizzero;
+
+c.
+
+l’intero elettorato cantonale possa essere ammesso a votare per via elettronica.
+
+2 Nel verificare il rispetto dei limiti non si tiene conto degli Svizzeri all’estero aventi
+
+diritto di voto.
+Art. 27g60
+
+Aventi diritto di voto con disabilità
+
+1 La procedura di voto elettronico dev’essere concepita in modo tale da tenere conto
+
+delle esigenze degli aventi diritto di voto che a causa della loro disabilità non possono esprimere il proprio voto autonomamente.
+2 Nel definire i requisiti del voto elettronico la Cancelleria federale può autorizzare
+
+agevolazioni per questi aventi diritto di voto, sempreché la sicurezza non ne risulti
+sostanzialmente penalizzata.
+Art. 27h61
+
+Protezione dalle manipolazioni
+
+1 I sistemi di voto elettronico devono essere concepiti e gestiti in modo tale da impe-
+
+dire qualsivoglia manipolazione della volontà dei votanti. Durante l’operazione di
+voto devono in particolare poter essere escluse sovrimpressioni manipolatrici di tipo
+sistematico nell’apparecchio utilizzato per votare.
+2 Il voto per rappresentanza è vietato.
+
+58
+59
+60
+61
+
+Introdotto dal n. I dell’O del 21 set. 2007 (RU 2007 4639). Abrogato dal n. I dell’O del
+13 dic. 2013, con effetto dal 15 gen. 2014 (RU 2013 5365).
+Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 15 gen. 2014
+(RU 2013 5365).
+Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 15 gen. 2014
+(RU 2013 5365).
+Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 15 gen. 2014
+(RU 2013 5365).
 
 13
 
@@ -921,138 +915,140 @@ Nuovo testo giusta il n. I dell’O del 21 set. 2007, in vigore dal 1° gen. 200
 
 Diritti politici
 
-3 Durante l’apertura dell’urna elettronica, qualsiasi intervento sul sistema o su uno
+Art. 27i62
 
-dei suoi componenti deve essere effettuato da almeno due persone; dev’essere verbalizzato e poter essere controllato da rappresentanti dell’autorità competente.
-4 Devono essere prese tutte le misure necessarie per escludere che informazioni
+Controllo della plausibilità e verificabilità del voto elettronico
 
-occorrenti durante l’elaborazione elettronica possano essere utilizzate per violare il
-segreto del voto.
-Art. 27h
+1 I Cantoni che coinvolgono soltanto una parte dell’elettorato in una prova devono
 
-Altre misure volte ad assicurare il segreto del voto
+poter controllare la plausibilità dei risultati.
+2 I Cantoni che coinvolgono l’intero elettorato in una prova devono garantire che il
 
-1 Durante lo svolgimento del voto nessun intervento estraneo deve poter essere
+regolare svolgimento del voto per via elettronica e la correttezza del suo risultato
+possano essere verificati.
+3 La Cancelleria federale disciplina la verificabilità e il controllo della plausibilità
 
-effettuato sul server dell’elezione o votazione e sull’urna elettronica.
-2 I voti espressi devono essere memorizzati in forma anonima nell’urna elettronica.
+del voto.
+4 Se in sede di verifica o di controllo della plausibilità si rilevano irregolarità, deve
 
-Il modo in cui sono ordinati i voti memorizzati non deve consentire di ricostruirne
-l’ordine di arrivo.
-3 Le istruzioni fornite al votante devono indicare in che modo il voto può essere
+essere possibile determinare il numero dei voti viziati o quantomeno stimare l’incidenza di tali irregolarità sul risultato del voto.
+Art. 27j63
 
-cancellato da tutte le memorie dell’apparecchio utilizzato per votare.
-4 Il voto deve scomparire dallo schermo dell’apparecchio utilizzato per votare subito
+Affidabilità del voto elettronico
 
-dopo essere stato trasmesso dall’avente diritto di voto. Il software utilizzato per
-l’elezione o la votazione non deve consentire di stampare il voto trasmesso.
-Art. 27i
+1 I Cantoni devono prendere tutte le misure efficaci e adeguate volte a garantire che
 
-Controllo della legittimazione al voto
+lo scrutinio possa svolgersi e concludersi correttamente.
+2 Devono garantire in particolare che nessun voto vada irrimediabilmente perso sino
 
-Prima di votare per via elettronica il votante deve provare all’autorità competente di
-avere diritto di voto.
-Art. 27j
+al momento dell’omologazione del risultato dello scrutinio.
+Art. 27k 64
+Art. 27kbis 65
 
-Unicità del voto
+Impiego di un sistema gestito da terzi
 
-Il votante può essere ammesso a votare soltanto se è possibile escludere che abbia
-già votato.
-Art. 27k
+1 Un Cantone privo di un proprio sistema di voto elettronico può:
 
-Protezione dei voti espressi
-
-Con misure tecniche occorre garantire che in caso di guasto o di disturbo del sistema
-nessun voto sia irrimediabilmente perso. La verifica delle operazioni e il computo
-delle legittimazioni e dei voti espressi non devono essere pregiudicati.
-Art. 27kbis58
-
-Particolarità concernenti gli Svizzeri all’estero aventi diritto di voto
-
-1 Un Cantone partecipante alla sperimentazione del voto elettronico può consentire
-
-l’accesso al proprio sistema di voto elettronico a uno Svizzero all’estero il cui
-Comune di voto si trova in un Cantone che non prende parte alla sperimentazione
-(Cantone terzo).
-
-58
-
-14
-
-Introdotto dal n. I dell'O del 13 gen. 2010, in vigore dal 1° feb. 2010 (RU 2010 275).
-
-161.11
-
-Ordinanza
-
-2 Il
-
-servizio competente del Cantone terzo trasmette al servizio competente del
-Cantone partecipante alla sperimentazione i dati relativi all’avente diritto di voto,
-muniti di una firma elettronica e crittati.
-
-3 La firma elettronica deve soddisfare i requisiti di una firma elettronica avanzata
-
-secondo la legge del 19 dicembre 200359 sulla firma elettronica (FiEle). La firma è
-verificata mediante un certificato rilasciato da un prestatore di servizi di certificazione riconosciuto secondo la FiEle.
-4 Prima che il Cantone terzo chiuda le urne, il servizio competente del Cantone
-
-partecipante alla sperimentazione gli comunica i risultati del voto in forma crittata. Il
-servizio destinatario deve verificare l’identità del mittente dei risultati e che questi
-ultimi siano pervenuti inalterati.
-5 In collaborazione con la Cancelleria federale, i Cantoni interessati regolano con-
-
-trattualmente i dettagli, segnatamente le responsabilità, le scadenze e la ripartizione
-delle spese.
-6 I Cantoni interessati presentano alla Cancelleria federale le misure da loro previste
-
-per evitare che le operazioni di voto di altri enti siano ostacolate da errori indipendenti dal sistema di voto elettronico, segnatamente dalla perdita o dalla divulgazione
-dei dati relativi alle legittimazioni o da difetti nell’allestimento di queste ultime.
-Art. 27l
-
-Stato della tecnica
-
-1 Prima di ogni votazione o elezione, i componenti tecnici utilizzati dalle autorità
-
-competenti, i software, l’organizzazione e lo svolgimento della procedura devono
-essere valutati secondo lo stato più recente della tecnica.
-2 Un ente esterno indipendente riconosciuto dalla Cancelleria federale deve confer-
-
-mare che i requisiti in materia di sicurezza sono soddisfatti e che il sistema di voto
-elettronico impiegato funziona. Questa esigenza si applica anche a ogni modifica del
-sistema.
-3 L’urna e il server dell’elezione o votazione devono essere protetti da qualsiasi
-
-attacco. Ai dati concernenti il voto e agli apparecchi devono poter accedere soltanto
-le persone autorizzate incaricate di:
 a.
 
-controllare la legittimazione al voto;
+consentire al proprio elettorato di partecipare per via elettronica alle votazioni e alle elezioni tramite un sistema gestito da un altro Cantone;
 
 b.
 
-verificare che nessuno eserciti più volte il diritto di voto;
+far capo a un’impresa privata per lo svolgimento del voto elettronico.
 
-c.
+2 In tali casi i Cantoni interessati, la Cancelleria federale ed eventualmente l’impresa
 
-registrare l’avvenuto esercizio del diritto di voto;
+in questione disciplinano i dettagli in un contratto.
+Art. 27l66
 
-d.
+Valutazione dei sistemi e delle modalità d’esercizio
 
-memorizzare i voti espressi dalle persone ammesse a votare.
+1 Un ente esterno indipendente, riconosciuto dalla Cancelleria federale, deve:
 
-Art. 27m
+a.
 
-Determinazione dei risultati
+62
+63
+64
+65
+66
 
-1 Prima
+14
 
-della chiusura dell’urna elettronica non possono essere rilevati risultati
-intermedi dello scrutinio.
+confermare che i requisiti in materia di sicurezza della Cancelleria federale
+sono soddisfatti;
 
-59
+Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 15 gen. 2014
+(RU 2013 5365).
+Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 15 gen. 2014
+(RU 2013 5365).
+Abrogato dal n. I dell’O del 13 dic. 2013, con effetto dal 15 gen. 2014 (RU 2013 5365).
+Introdotto dal n. I dell’O del 13 gen. 2010 (RU 2010 275). Nuovo testo giusta il n. I
+dell’O del 13 dic. 2013, in vigore dal 15 gen. 2014 (RU 2013 5365).
+Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 15 gen. 2014
+(RU 2013 5365).
 
-RS 943.03
+161.11
+
+Diritti politici. O
+
+b.
+
+verificare che le misure di sicurezza e il sistema di voto elettronico siano
+conformi allo stato della tecnica.
+
+2 Ogni modifica sostanziale del sistema o delle modalità d’esercizio va sottoposta
+
+alla medesima procedura.
+3 La Cancelleria federale stabilisce le condizioni per il riconoscimento e disciplina i
+
+dettagli della valutazione.
+Art. 27m67
+
+Informazione degli aventi diritto di voto
+
+1 I Cantoni che svolgono prove informano in modo comprensibile gli aventi diritto
+
+di voto sull’organizzazione, la tecnica e la procedura del voto elettronico. Spiegano
+come affrontare eventuali problemi e come è assicurata la verificabilità.
+2 Tutti gli atti importanti compiuti dalle autorità in relazione al voto elettronico e la
+
+relativa documentazione devono essere accessibili a rappresentanti degli aventi
+diritto di voto. È fatto salvo l’articolo 7 della legge del 17 dicembre 200468 sulla
+trasparenza.
+Art. 27n69
+Art. 27nbis 70
+Art. 27o71
+
+Consulenza scientifica
+
+1 La Cancelleria federale può rilevare dati concernenti l’utilizzazione del voto elet-
+
+tronico o farli rilevare dai Cantoni e disporre che talune prove siano sorrette da una
+consulenza scientifica.
+2 La Cancelleria federale provvede in particolare a verificare l’efficacia delle prove
+
+del voto elettronico, segnatamente l’evoluzione della partecipazione al voto e l’incidenza sulle abitudini di voto, e assicura la coerenza delle verifiche.
+3 Dopo ogni prova, il Cantone trasmette alla Cancelleria federale dati statistici ano-
+
+nimi concernenti l’utilizzazione del voto elettronico. Se rileva ulteriori dati, informa
+la Cancelleria federale sulle risultanze di tali dati.
+
+67
+68
+69
+70
+71
+
+Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 15 gen. 2014
+(RU 2013 5365).
+RS 152.3
+Abrogato dal n. I dell’O del 13 dic. 2013, con effetto dal 15 gen. 2014 (RU 2013 5365).
+Introdotto dal n. I dell’O del 21 set. 2007 (RU 2007 4639). Abrogato dal n. I dell’O del
+13 dic. 2013, con effetto dal 15 gen. 2014 (RU 2013 5365).
+Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 15 gen. 2014
+(RU 2013 5365).
 
 15
 
@@ -1060,92 +1056,19 @@ RS 943.03
 
 Diritti politici
 
-2 Subito dopo la conclusione del voto elettronico, i voti devono essere decrittati
-conformemente alle disposizioni cantonali. Tale operazione è seguita dallo spoglio
-dei voti elettronici. Allo spoglio devono poter assistere rappresentanti degli aventi
-diritto di voto.
-3 Dopo lo spoglio, i voti elettronici devono essere sommati ai voti espressi in altro
-
-modo.
-4 Deve essere tenuto un registro concernente lo spoglio dei voti elettronici.
-5 I risultati non devono essere indicati con un grado di dettaglio tale da consentire di
-
-risalire al contenuto del voto.60
-Art. 27n
-
-Riconteggio in caso di irregolarità
-
-In caso di irregolarità, deve essere possibile determinare il numero dei voti elettronici viziati ed effettuare un nuovo conteggio volto a stabilire il risultato corretto.
-Art. 27nbis61
-
-Controllo della plausibilità dei risultati elettronici
-
-Se il risultato di una votazione o di un’elezione è contestato, deve poter essere
-controllata la plausibilità del risultato elettronico. A tal fine vanno rese possibili le
-misure seguenti, garantendo la costante tutela del segreto del voto:
-a.
-
-verifica dei voti di prova espressi da controllori e verbalizzati;
-
-b.
-
-confronto delle percentuali di sì e di no, rispettivamente di elettori votanti,
-ripartite tra il voto per corrispondenza, il voto elettronico e il voto alle urne;
-
-c.
-
-confronto tra i voti elettronici scrutinati e i file di registro (file di log) del
-server della votazione o elezione.
-
-Art. 27o62
-
-Consulenza scientifica
-
-1 Il
-
-Consiglio federale può far rilevare dati concernenti l’utilizzazione del voto
-elettronico e disporre che talune prove siano sorrette da una consulenza scientifica.
-
-2 Se il Consiglio federale dispone che una prova sia sorretta da una consulenza
-
-scientifica, la Cancelleria federale stabilisce le condizioni quadro, segnatamente i
-costi e gli obiettivi, dei rilevamenti scientifici collaterali concernenti il profilo sociografico delle persone che partecipano a prove del voto elettronico.
-3 La Cancelleria federale provvede in particolare a verificare l’efficacia delle prove
-
-del voto elettronico, segnatamente l’evoluzione della partecipazione al voto e l’incidenza sulle abitudini di voto, e assicura la coerenza delle verifiche.
-4 Dopo ogni votazione, il Cantone trasmette alla Cancelleria federale dati statistici
-
-concernenti il numero di voti espressi per via elettronica in ciascun giorno dello
-scrutinio.
-60
-61
-62
-
-16
-
-Introdotto dal n. I dell’O del 21 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4639).
-Introdotto dal n. I dell’O del 21 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4639).
-Nuovo testo giusta il n. I dell’O del 21 set. 2007, in vigore dal 1° gen. 2008
-(RU 2007 4639).
-
-161.11
-
-Ordinanza
-
-Art. 27p63
-Art. 27q
+Art. 27p72
+Art. 27q73
 
 Firma per via elettronica di domande di referendum e iniziative
 popolari federali
 
-1 Il Consiglio federale autorizza prove di firma per via elettronica di domande di
-
-referendum e iniziative popolari federali se sono garantiti il controllo della legittimazione al voto, il segreto del voto e la corretta attribuzione di tutte le firme e se
-può essere escluso qualsiasi pericolo di abusi mirati o sistematici.
-2 Gli articoli 27a–27p si applicano per analogia.
+Il Consiglio federale può autorizzare prove di firma per via elettronica di domande
+di referendum e iniziative popolari federali se sono state prese tutte le misure efficaci e adeguate volte a garantire il controllo della legittimazione al voto, il segreto
+del voto e la corretta attribuzione di tutte le firme nonché a escludere il pericolo di
+abusi mirati o sistematici.
 
 Sezione 7: Disposizioni finali
-Art. 2864
+Art. 2874
 
 Approvazione delle disposizioni esecutive cantonali
 
@@ -1156,40 +1079,45 @@ la scadenza del termine di referendum; quelle che non sono soggette a referendum
 dopo la loro accettazione da parte dell’autorità cantonale competente.
 2 Nei casi non contenziosi esse sono approvate dalla Cancelleria federale.
 
-Art. 28a65
+Art. 28a75
 
 Modificazione
 
-…66
+…76
 Art. 29
 
 Abrogazione
 
 Sono abrogati:
 
-63
-64
-65
-66
-67
-68
-69
+72
+73
+74
+75
+76
+77
+78
+79
+
+16
 
 1.
 
-Il regolamento del 2 maggio 187967 per le domande di votazione popolare su
+Il regolamento del 2 maggio 187977 per le domande di votazione popolare su
 le leggi e le risoluzioni federali e di revisione della Costituzione federale;
 
 2.
 
-L’ordinanza d’esecuzione dell’8 luglio 191968 della legge federale circa
+L’ordinanza d’esecuzione dell’8 luglio 191978 della legge federale circa
 l’elezione del Consiglio nazionale;
 
 3.
 
-Il decreto del Consiglio federale del 10 dicembre 194569 concernente la partecipazione dei militari alle votazioni ed elezioni federali, cantonali e comunali.
+Il decreto del Consiglio federale del 10 dicembre 194579 concernente la partecipazione dei militari alle votazioni ed elezioni federali, cantonali e comunali.
 
 Abrogato dal n. I dell’O del 21 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 4639).
+Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 15 gen. 2014
+(RU 2013 5365).
 Introdotto dal n. I dell’O del 26 feb. 1997 (RU 1997 761). Nuovo testo giusta il
 n. III dell’O del 5 apr. 2006, in vigore dal 1° giu. 2006 (RU 2006 1269).
 Originario art. 28.
@@ -1198,29 +1126,28 @@ La mod. può essere consultata alla RU 1978 712.
 [CS 1 181; RU 1971 912, 1975 901 1297]
 [CS 1 160; RU 1976 1809 art. 16]
 
-17
-
 161.11
-Art. 30
 
-Diritti politici
+Diritti politici. O
+
+Art. 30
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1978.
 
-Disposizioni finali della modifica del 27 febbraio 199770
+Disposizioni finali della modifica del 27 febbraio 199780
 
-70
-
-18
+80
 
 RU 1997 761. Abrogate dal n. IV 3 dell’O del 22 ago. 2007 concernente l’aggiornamento
 formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
+17
+
 161.11
 
-Ordinanza
+Diritti politici
 
 Allegato 1a
 (art. 4 cpv. 1)
@@ -1306,7 +1233,7 @@ Summe
 Total
 Totale ________________________
 
-19
+18
 
 In Betracht fallende Stimmzettel
 Bulletins entrant en ligne de compte
@@ -1326,9 +1253,9 @@ Schede computabili
 
 161.11
 
-Diritti politici
+Diritti politici. O
 
-Allegato 1b71
+Allegato 1b81
 (art. 4 cpv. 1)
 
 Gemeinde
@@ -1537,9 +1464,9 @@ H
 
 =
 
-71
+81
 
-20
+19
 
 Stichfrage
 Question subsidiaire
@@ -1557,9 +1484,9 @@ Nuovo testo giusta il n. II dell’O del 26 feb. 2003, in vigore dal 1° apr. 19
 
 161.11
 
-Ordinanza
+Diritti politici
 
-Allegato 272
+Allegato 282
 Formular
 Formule
 Modulo
@@ -1615,16 +1542,16 @@ Unveränderte Wahlzettel/Bulletins non modifiés/Schede invariate
 10
 
 Total – Totale
-72
+82
 
-21
+20
 
 Aggiornato dal n. I delle O del 27 set. 1982 (RU 1982 1787), del 9 giu. 1986 (RU 1986 1059) e dal n. II dell’O del 14 giu. 2002, in vigore dal
 1° ago. 2002 (RU 2002 1755).
 
 161.11
 
-Diritti politici
+Diritti politici. O
 
 Formular 1 rechter Teil / Formule 1 moitié droite / Modulo 1 parte destra
 Bulletins valables/Schede valide
@@ -1649,11 +1576,11 @@ Pour inscription conforme Au nom du bureau de vote communal:
 Per iscrizione conforme
 In nome dell’Ufficio elettorale comunale:
 
-22
-
-Ordinanza
+21
 
 161.11
+
+Diritti politici
 
 Formular
 Formule
@@ -1665,13 +1592,13 @@ Einlagebogen
 Commune
 Canton
 Feuille intercalaire
-Comune ____________ Cantone ___________ Foglio intercalare
+Comune _____________ Cantone ___________ Foglio intercalare
 
 2
 
 Wahltag
 Jour du scrutin
-Giorno dell’elezione __________________________
+Giorno dell’elezione _________________________
 Liste Nr./No/Lista N.
 Bezeichnung
 Dénomination
@@ -1696,8 +1623,6 @@ Schede variate
 2
 
 5 6
-
-7
 
 Total
 Totale
@@ -1763,9 +1688,6 @@ Pour les listes portant plus de
 16 candidats: (à reporter)
 Per le liste con più di
 16 candidati: (da riportare)
-
-*
-
 Kandidatenstimmen, total
 Suffrages nominatifs, total
 Suffragi personali, totale
@@ -1790,15 +1712,19 @@ Suffragi in bianco*
 
 94
 
+*
+
+22
+
 Die Zahl der leeren Stimmen ist nur einmal, und zwar auf dem Formular der letzten Liste anzugeben.
 Le nombre des suffrages blancs ne doit être indiqué qu’une seule fois sur la formule de la dernière liste.
 Il numero dei suffragi in bianco deve essere indicato una sola volta sul modulo dell’ultima lista.
 
-23
+7
 
 161.11
 
-Diritti politici
+Diritti politici. O
 
 Formular 2 Rückseite / Formule 2 verso / Modulo 2 retro
 Kandidaten – Candidats – Candidati
@@ -1841,6 +1767,9 @@ Totale
 30 31-32
 
 Übertrag – Report – Riporto
+
+*
+
 18
 19
 20
@@ -1903,21 +1832,21 @@ Suffragi in bianco*
 
 94
 
-*
-
-24
-
 Die Zahl der leeren Stimmen ist nur einmal, und zwar auf dem Formular der letzten Liste anzugeben.
 Le nombre des suffrages blancs ne doit être indiqué qu’une seule fois sur la formule de la dernière liste.
 Il numero dei suffragi in bianco deve essere indicato una sola volta sul modulo dell’ultima lista.
 
-Ordinanza
+23
 
 161.11
+
+Diritti politici
 
 Formular
 Formule
 Modulo
+
+3
 
 Gemeinde
 Wahlkreis, Kanton
@@ -1926,8 +1855,6 @@ Commune
 Arrondissement électoral, canton
 Jour du scrutin
 Comune _________________ Circondario elettorale, cantone ____________________ Giorno dell’elezione ____________
-
-3
 
 Zählbogen Nr.
 Feuille de dépouillement No
@@ -1950,7 +1877,7 @@ Hanno ottenuto voti
 
 Übertrag/à reporter/da riportare
 
-25
+24
 
 Liste Nr./No
 Lista N.
@@ -2015,7 +1942,7 @@ Totale
 
 161.11
 
-Diritti politici
+Diritti politici. O
 
 Formular 3 Rückseite / Formule 3 verso / Modulo 3 retro
 Stimmen haben erhalten
@@ -2034,7 +1961,7 @@ Suffrages blancs/
 Suffragi in bianco
 Total/Totale
 
-26
+25
 
 2
 
@@ -2093,7 +2020,7 @@ Totale
 
 161.11
 
-Ordinanza
+Diritti politici
 
 Die Richtigkeit der Auszählung bezeugen die Stimmenzähler:
 Les scrutateurs certifient l’exactitude du dépouillement:
@@ -2596,11 +2523,11 @@ Totale
 
 …
 
-27
+26
 
 161.11
 
-Diritti politici
+Diritti politici. O
 
 Formular 3a Rückseite / Formule 3a verso / Modulo 3a retro
 Stimmen haben erhalten
@@ -3225,11 +3152,11 @@ Total/Totale   
 
 …
 
-28
+27
 
 161.11
 
-Ordinanza
+Diritti politici
 
 Die Richtigkeit der Auszählung bezeugen die Stimmenzähler:
 Les scrutateurs certifient l’exactitude du dépouillement:
@@ -3596,11 +3523,11 @@ Totale
 
 …
 
-29
+28
 
 161.11
 
-Diritti politici
+Diritti politici. O
 
 Formular 3b Rückseite / Formule 3b verso / Modulo 3b retro
 Stimmen haben erhalten
@@ -4050,15 +3977,14 @@ Die Richtigkeit der Auszählung bezeugen die Stimmenzähler:
 Les scrutateurs certifient l’exactitude du dépouillement:
 Certificano l’esattezza del conteggio gli scrutatori:
 
-30
+29
 
 161.11
-
-Ordinanza
-
 Formular
 Formule
 Modulo
+
+Diritti politici
 
 4
 
@@ -4087,11 +4013,11 @@ Processo verbale
 Mitgliedern des Nationalrates
 de l’élection pour le renouvellement de
 membres du Conseil national
-___________ membri del Consiglio nazionale
+____________ membri del Consiglio nazionale
 dell’elezione per il rinnovo dei
 Wahltag
 Jour du scrutin
-Giorno dell’elezione _________________________________________________________
+Giorno dell’elezione __________________________________________________________
 Zahl der Stimmberechtigten:
 Nombre des électeurs:
 Numero degli elettori:
@@ -4100,7 +4026,7 @@ Total
 Männer
 Hommes
 Femmes
-Uomini _____________ Donne ______________ Totale _____________ (81)
+Uomini ____________ Donne _______________ Totale _____________ (81)
 davon Auslandschweizer
 dont Suisses de l’étranger
 di cui residenti all’estero
@@ -4134,11 +4060,11 @@ Nombre des bulletins de vote sans dénomination de parti
 Numero delle schede senza intestazione
 _____________ (88)
 
-31
+30
 
 161.11
 
-Diritti politici
+Diritti politici. O
 
 Formular 4 Seite 2 / Formule 4 page 2 / Modulo 4 pagina 2
 
@@ -4255,11 +4181,11 @@ Avvertenza: Il totale dei suffragi personali, dei suffragi di complemento e dei 
 in bianco diviso per il numero dei deputati da eleggere nel circondario, dev’essere uguale al
 numero delle schede valide.
 
-32
+31
 
 161.11
 
-Ordinanza
+Diritti politici
 
 Formular 4 Seite 3 / Formule 4 page 3 / Modulo 4 pagina 3
 
@@ -4274,11 +4200,11 @@ Der Vorstand des Gemeindewahlbüros:
 Pour le bureau électoral communal:
 Per l’ufficio elettorale comunale:
 
-33
+32
 
 161.11
 
-Diritti politici
+Diritti politici. O
 
 Formular
 Formule
@@ -4292,7 +4218,7 @@ Foglio principale
 
 Wahlkreis, Kanton
 Arrondissement électoral, canton
-Circondario elettorale, cantone ...................................................................................................
+Circondario elettorale, cantone ..................................................................................................
 
 Protokoll
 Procès-verbal
@@ -4301,7 +4227,7 @@ Mitgliedern des Nationalrates
 über die Erneuerungswahl von
 membres du Conseil national
 de l’élection pour le renouvellement de
-......................... membri del Consiglio nazionale
+........................ membri del Consiglio nazionale
 dell’elezione per il rinnovo dei
 Wahltag
 Jour du scrutin
@@ -4312,11 +4238,11 @@ Numero degli elettori:
 Männer
 Hommes
 Uomini
-.........................................
+..........................................
 Frauen
 Femmes
 Donne
-.........................................
+..........................................
 Zahl der Stimmenden
 Nombre des votants
 Numero dei votanti
@@ -4330,8 +4256,6 @@ Zahl der gültigen Wahlzettel
 Nombre des bulletins valables
 Numero delle schede valide
 
-34
-
 Total/Totale .........................................
 
 ...............................................................................................
@@ -4339,9 +4263,11 @@ Total/Totale .........................................
 ...............................................................................................
 ...............................................................................................
 
+33
+
 161.11
 
-Ordinanza
+Diritti politici
 
 A. Gesamtstimmenzahlen/Totaux des suffrages/Totali dei suffragi
 
@@ -4467,11 +4393,11 @@ Numero dei voti non emessi
 Remarque: Indiquer dans ces colonnes le nombre des suffrages de parti des listes conjointes et les additionner, chaque groupe de listes formant une colonne.
 Avvertenza: In queste colonne devono essere indicati e sommati i numeri dei voti di partito delle liste congiunte; ciascun gruppo di liste forma una colonna.
 
-35
+34
 
 161.11
 
-Diritti politici
+Diritti politici. O
 
 Formular 5 Seite 3 / Formule 5 page 3 / Modulo 5 pagina 3
 Bestimmung der Verteilungszahl/Détermination de quotient provisoire/Determinazione del quoziente provvisorio
@@ -4506,11 +4432,11 @@ Pour le bureau électoral cantonal:
 Per l’Ufficio elettorale cantonale:
 .........................................................................................................................
 
-36
+35
 
 161.11
 
-Ordinanza
+Diritti politici
 
 Formular
 Formule
@@ -4622,13 +4548,13 @@ Totale
 
 .........................
 
-37
+36
 
 I
 
 161.11
 
-Diritti politici
+Diritti politici. O
 
 Formular 5a Seite 1 unten / Formule 5a page 1 en bas / Modulo 5a pagina 1 in basso
 Zweite Verteilung/Deuxième répartition/Seconda ripartizione
@@ -4764,11 +4690,11 @@ Den höchsten Quotienten zeigt die Liste ......, Listengruppe ......, die infolg
 La liste ......, le groupe de listes ......, accuse le quotient le plus élevé; en conséquence, elle/il obtient un nouveau siège, soit ...... députés en tout.
 La lista no ......, il gruppo di liste ......, ha il quoziente maggiore; essa/o ottiene quindi un nuovo seggio, cioè ...... seggi in tutto.
 
-38
+37
 
 161.11
 
-Ordinanza
+Diritti politici
 
 Formular 5a Seite 2 oben / Formule 5a page 2 en haut / Modulo 5a pagina 2 in alto
 
@@ -4931,11 +4857,11 @@ Den höchsten Quotienten zeigt die Liste ......, Listengruppe ......, die infolg
 La liste ......, le groupe de listes ......, accuse le quotient le plus élevé; en conséquence, elle/il obtient un nouveau siège, soit ...... députés en tout.
 La lista no ......, il gruppo di liste ......, ha il quoziente maggiore; essa/o ottiene quindi un nuovo seggio, cioè ...... seggi in tutto.
 
-39
+38
 
 161.11
 
-Diritti politici
+Diritti politici. O
 
 Formular 5a Seite 2 unten / Formule 5a page 2 en bas / Modulo 5a pagina 2 in basso
 
@@ -5098,11 +5024,11 @@ Den höchsten Quotienten zeigt die Liste ......, Listengruppe ......, die infolg
 La liste ......, le groupe de listes ......, accuse le quotient le plus élevé; en conséquence, elle/il obtient un nouveau siège, soit ...... députés en tout.
 La lista no ......, il gruppo di liste ......, ha il quoziente maggiore; essa/o ottiene quindi un nuovo seggio, cioè ...... seggi in tutto.
 
-40
+39
 
 161.11
 
-Ordinanza
+Diritti politici
 
 Formular 5a Seite 3 oben / Formule 5a page 3 en haut / Modulo 5a pagina 3 in alto
 
@@ -5134,11 +5060,11 @@ supérieur au quotient ainsi obtenu constitue le quotient provisoire pour le gro
 Avvertenza: Il numero totale dei suffragi del gruppo di liste viene diviso per il numero dei seggi ottenuti dal gruppo di liste aumentato di uno. Il numero intero
 immediatamente superiore al quoziente cosí ottenuto costituisce il quoziente provvisorio per il gruppo di liste.
 
-41
+40
 
 161.11
 
-Diritti politici
+Diritti politici. O
 
 Formular 5a Seite 3 unten / Formule 5a page 3 en bas / Modulo 5a pagina 3 in basso
 Erste Verteilung/Première répartition/Prima ripartizione
@@ -5251,7 +5177,7 @@ Den höchsten Quotienten zeigt die Liste ......, die infolgedessen einen weitern
 La liste ...... accuse le quotient le plus élevé; en conséquence, elle obtient un nouveau siège, soit ...... députés en tout.
 La lista no ...... ha il quoziente maggiore; essa ottiene quindi un nuovo seggio, cioè ...... seggi in tutto.
 
-42
+41
 
 +1
 +1
@@ -5278,12 +5204,11 @@ Quoziente
 ........................
 
 161.11
-
-Ordinanza
-
 Formular
 Formule
 Modulo
+
+Diritti politici
 
 5b
 
@@ -5297,7 +5222,135 @@ Einlagebogen
 Feuille intercalaire
 Foglio intercalare
 
+Bezeichnung
+Dénomination
+Denominazione .............................................................
+
+Parteistimmenzahl
+Nombre des suffrages de parti
+Numero dei voti di partito
+............................
+
+Sitze
+Sièges
+Seggi .................................
+
+Gewählt sind die Kandidaten mit der höchsten Stimmenzahl:
+Sont élus les candidats ayant obtenu le plus grand nombre de suffrages:
+Sono eletti i candidati che hanno ottenuto il maggior numero di suffragi:
+1. .................................................................................... mit ............................
+2. .................................................................................... avec ............................
+3. .................................................................................... con ............................
+4. .................................................................................... »
+............................
+5. .................................................................................... »
+............................
+6. .................................................................................... »
+............................
+7. .................................................................................... »
+............................
+8. .................................................................................... »
+............................
+9. .................................................................................... »
+............................
+10. .................................................................................... »
+............................
+…
+16. .................................................................................... »
+............................
+Nicht gewählt sind die Kandidaten:
+Ne sont pas élus les candidats suivants:
+Non sono eletti i seguenti candidati:
+1. ....................................................................................
+2. ....................................................................................
+3. ....................................................................................
+4. ....................................................................................
+5. ....................................................................................
+6. ....................................................................................
+7. ....................................................................................
+8. ....................................................................................
+9. ....................................................................................
+10. ....................................................................................
+11. ....................................................................................
+12. ....................................................................................
+…
+19. ....................................................................................
+Summe der Kandidatenstimmen
+Total des suffrages nominatifs
+Totale dei suffragi personali .............................................
+Zahl der Zusatzstimmen
+Nombre des suffrages complémentaires
+Numero dei suffragi di complemento ...............................
+Zusammen gleich der Parteistimmenzahl
+Total égal au nombre des suffrages de parti
+Totale uguale al numero dei voti di partito ......................
+
+42
+
 II
+
+mit ............................
+avec ............................
+con ............................
+»
+............................
+»
+............................
+»
+............................
+»
+............................
+»
+............................
+»
+............................
+»
+............................
+»
+............................
+»
+............................
+»
+
+Stimmen
+suffrages
+suffragi
+»
+»
+»
+»
+»
+»
+»
+»
+
+Stimmen
+suffrages
+suffragi
+»
+»
+»
+»
+»
+»
+»
+»
+»
+
+............................ »
+
+............................
+............................
+............................
+
+161.11
+
+Diritti politici. O
+
+Formular 5b Seite 2 / Formule 5b page 2 / Modulo 5b pagina 2
+Liste Nr./No
+Lista N.
+...........................
 
 Bezeichnung
 Dénomination
@@ -5422,7 +5475,7 @@ suffragi
 
 Diritti politici
 
-Formular 5b Seite 2 / Formule 5b page 2 / Modulo 5b pagina 2
+Formular 5b Seite 3 / Formule 5b page 3 / Modulo 5b pagina 3
 Liste Nr./No
 Lista N.
 ...........................
@@ -5548,17 +5601,15 @@ suffragi
 
 161.11
 
-Ordinanza
+Diritti politici. O
 
-Formular 5b Seite 3 / Formule 5b page 3 / Modulo 5b pagina 3
+Formular 5b Seite 4 / Formule 5b page 4 / Modulo 5b pagina 4
+Bezeichnung
 Liste Nr./No
+Dénomination
 Lista N.
 ...........................
-
-Bezeichnung
-Dénomination
 Denominazione .............................................................
-
 Parteistimmenzahl
 Nombre des suffrages de parti
 Numero dei voti di partito
@@ -5589,7 +5640,7 @@ Sono eletti i candidati che hanno ottenuto il maggior numero di suffragi:
 10. .................................................................................... »
 ...........................
 …
-16. .................................................................................... »
+16. .................................................................................. »
 ...........................
 Nicht gewählt sind die Kandidaten:
 Ne sont pas élus les candidats suivants:
@@ -5605,7 +5656,6 @@ Non sono eletti i seguenti candidati:
 9. ....................................................................................
 10. ....................................................................................
 11. ....................................................................................
-12. ....................................................................................
 …
 19. ....................................................................................
 Summe der Kandidatenstimmen
@@ -5638,8 +5688,6 @@ con ...........................
 »
 ...........................
 »
-...........................
-»
 
 Stimmen
 suffrages
@@ -5656,7 +5704,6 @@ suffragi
 Stimmen
 suffrages
 suffragi
-»
 »
 »
 »
@@ -5672,145 +5719,23 @@ suffragi
 ...........................
 ...........................
 
+Bemerkungen/Remarques/Osservazioni: ......................................................................................
+Die Richtigkeit des vorstehenden Protokolls bezeugt
+Certifient l’exactitude du procès-verbal ci-dessus
+Certificano l’esattezza del presente processo verbale
+
+Der Vorstand des kantonalesn Wahlbüros:
+Pour le bureau électoral cantonal:
+Per l’Ufficio elettorale cantonale: ..................................
+
 45
 
 161.11
 
 Diritti politici
 
-Formular 5b Seite 4 / Formule 5b page 4 / Modulo 5b pagina 4
-Bezeichnung
-Liste Nr./No
-Dénomination
-Lista N.
-...........................
-Denominazione .............................................................
-Parteistimmenzahl
-Nombre des suffrages de parti
-Numero dei voti di partito
-............................
-
-Sitze
-Sièges
-Seggi .................................
-
-Gewählt sind die Kandidaten mit der höchsten Stimmenzahl:
-Sont élus les candidats ayant obtenu le plus grand nombre de suffrages:
-Sono eletti i candidati che hanno ottenuto il maggior numero di suffragi:
-1. .................................................................................... mit ............................
-2. .................................................................................... avec ............................
-3. .................................................................................... con ............................
-4. .................................................................................... »
-............................
-5. .................................................................................... »
-............................
-6. .................................................................................... »
-............................
-7. .................................................................................... »
-............................
-8. .................................................................................... »
-............................
-9. .................................................................................... »
-............................
-10. .................................................................................... »
-............................
-…
-16. .................................................................................. »
-............................
-Nicht gewählt sind die Kandidaten:
-Ne sont pas élus les candidats suivants:
-Non sono eletti i seguenti candidati:
-1. ....................................................................................
-2. ....................................................................................
-3. ....................................................................................
-4. ....................................................................................
-5. ....................................................................................
-6. ....................................................................................
-7. ....................................................................................
-8. ....................................................................................
-9. ....................................................................................
-10. ....................................................................................
-11. ....................................................................................
-…
-19. ....................................................................................
-Summe der Kandidatenstimmen
-Total des suffrages nominatifs
-Totale dei suffragi personali .............................................
-Zahl der Zusatzstimmen
-Nombre des suffrages complémentaires
-Numero dei suffragi di complemento ...............................
-Zusammen gleich der Parteistimmenzahl
-Total égal au nombre des suffrages de parti
-Totale uguale al numero dei voti di partito ......................
-
-mit ............................
-avec ............................
-con ............................
-»
-............................
-»
-............................
-»
-............................
-»
-............................
-»
-............................
-»
-............................
-»
-............................
-»
-............................
-»
-
-Stimmen
-suffrages
-suffragi
-»
-»
-»
-»
-»
-»
-»
-»
-
-Stimmen
-suffrages
-suffragi
-»
-»
-»
-»
-»
-»
-»
-»
-
-............................ »
-
-............................
-............................
-............................
-
-Bemerkungen/Remarques/Osservazioni: ......................................................................................
-Die Richtigkeit des vorstehenden Protokolls bezeugt
-Certifient l’exactitude du procès-verbal ci-dessus
-Certificano l’esattezza del presente processo verbale
-
-46
-
-Der Vorstand des kantonalesn Wahlbüros:
-Pour le bureau électoral cantonal:
-Per l’Ufficio elettorale cantonale: ..................................
-
-161.11
-
-Ordinanza
-
 Anhang 3a Rückseite / Annexe 3a verso / Allegato 3a retro
-C73 (Weitere) Unterzeichnerinnen und Unterzeichner des Wahlvorschlags
+C83 (Weitere) Unterzeichnerinnen und Unterzeichner des Wahlvorschlags
 (Autres) signataires de la liste
 (Altri) firmatari della proposta
 Nr.
@@ -5894,17 +5819,17 @@ cantonale; l’obbligo di far firmare la proposta da un numero minimo di elettor
 *
 *
 
-73
+83
 
-47
+46
 
 RU 2003 234
 
 161.11
 
-Diritti politici
+Diritti politici. O
 
-Allegato 3b74
+Allegato 3b84
 
 Kanton
 Canton
@@ -5971,17 +5896,17 @@ lista. La sotto-congiunzione è permessa soltanto fra liste di uguale denominazi
 differenziate unicamente da aggiunte intese a specificare il sesso, l’appartenenza ad un
 gruppo, la regione o l’età dei candidati.
 
-74
+84
 
-48
+Introdotto dal n. I dell’O del 19 ott. 1994, in vigore dal 15 nov. 1994 (RU 1994 2423).
 
-Introdotto dal n. I dell’O del 19 ott. 1994 (RU 1994 2423).
+47
 
 161.11
 
-Ordinanza
+Diritti politici
 
-Allegato 4a75
+Allegato 4a85
 (art. 25 cpv. 1bis lett. a)
 Formular/Formule/Modulo
 Eidgenössische Volksinitiative «…»/Initiative populaire fédérale «…»/Iniziativa popolare federale «…»
@@ -6036,29 +5961,29 @@ Data
 …
 27
 
-75
+85
 
-49
+48
 
-Originario all. 4. Introdotto dal n. II dell’O de 26 feb. 1997 (RU 1997 761). Nuovo testo giusta il n. II dell'O del 13 gen. 2010, in vigore dal 1° feb. 2010
+Originario all. 4. Introdotto dal n. II dell’O de 26 feb. 1997 (RU 1997 761). Nuovo testo giusta il n. II dell’O del 13 gen. 2010, in vigore dal 1° feb. 2010
 (RU 2010 275).
 
-Diritti politici
+Diritti politici. O
 
 Mit den Originalunterschriften versehen bis spätestens am ………… zurücksenden an: Schweizerische Bundeskanzlei, Sektion Politische Rechte, 3003 Bern.
 A renvoyer, muni des signatures, d’ici au ………… à: Chancellerie fédérale, Section des droits politiques, 3003 Berne.
 Da rispedire con le firme originali, al più tardi entro il ………… a: Cancelleria federale svizzera, Sezione dei diritti politici, 3003 Berna.
 
-50
+49
 
 161.11
 
+Diritti politici
+
 161.11
-
-Ordinanza
-
-Allegato 4b76
+Allegato 4b86
 (art. 25 cpv. 1bis lett. b)
+
 Formular/Formule/Modulo
 Eidgenössische Volksinitiative «…»/Initiative populaire fédérale «…»/Iniziativa popolare federale «…».
 Erklärung/Déclaration/Dichiarazione
@@ -6078,16 +6003,16 @@ che le Camere federali hanno adottato, quale controprogetto indiretto all’iniz
 lettera c ed e nonché 73 e 73a della legge federale sui diritti politici (RS 161.1), dichiarano di ritirare validamente, definitivamente e senza ulteriori riserve
 l’iniziativa popolare federale «…», come indicato qui di seguito:
 
-76
+86
 
-51
+50
 
-Originario all. 4. Introdotto dal n. II dell’O de 26 feb. 1997 (RU 1997 761). Nuovo testo giusta il n. II dell'O del 13 gen. 2010, in vigore dal 1° feb. 2010
+Originario all. 4. Introdotto dal n. II dell’O de 26 feb. 1997 (RU 1997 761). Nuovo testo giusta il n. II dell’O del 13 gen. 2010, in vigore dal 1° feb. 2010
 (RU 2010 275).
 
 161.11
 
-Diritti politici
+Diritti politici. O
 
 Nr./ Name/
 No/ Nom/
@@ -6175,4 +6100,10 @@ Da rispedire con le firme originali, al più tardi entro il ………… a: Canc
 * Es ist zulässig, an dieser Stelle sowohl für den unbedingten Rückzug als auch für den bedingten Rückzug zu optieren./Il est possible d’opter à la fois pour l’une et
 pour l’autre de ces colonnes./Qui è possibile optare per entrambe le forme di ritiro.
 
+51
+
+Diritti politici
+
 52
+
+161.11
