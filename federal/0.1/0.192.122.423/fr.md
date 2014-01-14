@@ -4,8 +4,8 @@ sr: "0.192.122.423"
 eli: "https://fedlex.data.admin.ch/eli/cc/1969/513_522_521"
 title: "Convention du 13 septembre 1965 entre le Conseil fédéral de la Confédération suisse et le Gouvernement de la République française relative à l'extension en territoire français du domaine de l'Organisation européenne pour la recherche nucléaire (avec annexes et échange de lettres)"
 lang: "fr"
-version: "1968-03-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/513_522_521/19680305/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1969-513_522_521-19680305-fr-pdf-a.pdf"
+version: "2014-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/513_522_521/20140115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1969-513_522_521-20140115-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
