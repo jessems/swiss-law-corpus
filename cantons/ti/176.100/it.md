@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "176.100"
 title: "Decreto legislativo concernente il finanziamento tramite il budget globale e il mandato di prestazione delle Unità Amministrative Autonome"
 lang: "it"
-version: "2013-03-22"
-source: "https://www.lexfind.ch/tolv/101831/it"
+version: "2014-01-17"
+source: "https://www.lexfind.ch/tolv/101833/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19803"
 format: "pdf"
 ---
@@ -70,8 +70,6 @@ Conto prestazioni
 1Il conto prestazioni è presentato congiuntamente al preventivo e al consuntivo
 Art. 7
 dell’UAA stilati conformemente all’art. 31 della Legge sulla gestione finanziaria dello Stato.
-
-1
 
 2Il conto prestazioni indica le entrate e le uscite per gruppo di prestazione, il fabbisogno da coprire
 
@@ -139,8 +137,6 @@ j)
 di garantire la qualità del lavoro effettuato;
 k) di rispettare gli obiettivi qualitativi e quantitativi fissati nel mandato di prestazione.
 
-2
-
 Disposizioni esecutive
 1Il Consiglio di Stato emana le disposizioni necessarie all’esecuzione di questa legge.
 Art. 11
@@ -177,7 +173,7 @@ Durata
 Art. 14
 Il presente decreto legislativo resta in vigore sino all’entrata in vigore della legge sul
 finanziamento tramite il budget globale e il mandato di prestazione delle Unità amministrative
-autonome, ma non oltre il 31 dicembre 2013.
+autonome, ma non oltre il 31 dicembre 2014.
 Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum, il presente decreto
 Art. 15
@@ -188,9 +184,7 @@ Pubblicato nel BU 2006, 134.
 
 1
 
-Art. modificato dal DL 28.1.2013; in vigore dal 22.3.2013 - BU 2013, 137; precedente modifica: BU
-2012, 57.
+Art. modificato dal DL 26.11.2013; in vigore dal 17.1.2014 - BU 2014, 18; precedenti modifiche: BU
+2012, 57; BU 2013, 137.
 2
 Entrata in vigore: 1° aprile 2006 - BU 2006, 137.
-
-3
