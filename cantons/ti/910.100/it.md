@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "910.100"
 title: "Legge sull’agricoltura"
 lang: "it"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/181287/it"
+version: "2014-01-17"
+source: "https://www.lexfind.ch/tolv/181289/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32135"
 format: "pdf"
 ---
@@ -69,8 +69,6 @@ altri interessati, favorendo le possibili sinergie, per il tramite di mandati di
 3Il Cantone può sostenere centri che assistano i servizi di consulenza o servizi di consulenza
 intercantonali.
 
-1
-
 Capitolo III
 Miglioramenti strutturali
 Aiuti agli investimenti
@@ -99,12 +97,16 @@ centro aziendale;
 o) le misure atte a favorire il trasporto dei prodotti delle aziende alpestri prive di collegamenti
 appropriati;
 p) il ripristino di manufatti rurali ad alto valore naturalistico e o paesaggistico;
-q) la costruzione di serre in sostituzione dei tunnel.
+q) la costruzione di serre in sostituzione dei tunnel;
 r) la trasformazione o l’ampliamento moderato - se gli edifici e gli impianti esistenti non offrono
 lo spazio sufficiente per l’insediamento di un’azienda accessoria non agricola - di edifici di
 economia rurale per installare un’azienda accessoria agrituristica e la costruzione di nuovi
 1
-edifici in zona edificabile per l’agriturismo.
+edifici in zona edificabile per l’agriturismo;
+2
+s) la fase di acquisizione dei dati di base concernente i progetti di sviluppo regionale;
+3
+t) la realizzazione dei progetti di sviluppo regionale.
 Beneficiari
 1Possono beneficiare degli aiuti agli investimenti le aziende agricole:
 Art. 7
@@ -129,18 +131,25 @@ potenzialmente vitale affittata o da affittare.
 4Possono parimenti beneficiare degli aiuti agli investimenti gruppi di persone costituitesi in società
 semplice o sotto altra forma giuridica che eseguono opere aventi anche interessi agricoli. Per
 questi casi gli aiuti saranno commisurati all’interesse agricolo dell’opera.
-5Per le aziende accessorie agrituristiche l’operatore deve essere gestore di un’azienda ai sensi
-2
-dell’articolo 5 o 7 della legge federale del 4 ottobre 1991 sul diritto fondiario rurale.
 1
 
 Lett. introdotta dalla L 20.3.2007; in vigore dal 15.5.2007 - BU 2007, 271.
-Cpv. modificato dalla L 17.2.2009; in vigore dal 10.4.2009 - BU 2009, 177; precedente modifica: BU
-2007, 271.
+Lett. introdotta dalla L 26.11.2013; in vigore dal 17.1.2014 - BU 2014, 10.
+3
+Lett. introdotta dalla L 26.11.2013; in vigore dal 17.1.2014 - BU 2014, 10.
 2
 
-2
+5Per le aziende accessorie agrituristiche l’operatore deve essere gestore di un’azienda ai sensi
+4
 
+dell’articolo 5 o 7 della legge federale del 4 ottobre 1991 sul diritto fondiario rurale.
+6Possono beneficiare degli aiuti agli investimenti le organizzazioni promotrici di progetti di sviluppo
+regionale che adempiono le seguenti condizioni:
+a) almeno la metà dell’offerta proviene dalla regione ed è di origine agricola, o
+b) almeno la metà delle prestazioni lavorative necessarie all’offerta è fornita da famiglie
+contadine, o
+5
+c) almeno la metà dei voti nell’organizzazione promotrice è detenuta dai contadini.
 Modalità
 1Gli aiuti agli investimenti possono essere concessi sotto forma di:
 Art. 8
@@ -188,7 +197,16 @@ Contributo cantonale
 1Il credito per il sostegno delle misure promozionali viene definito con il preventivo.
 Art. 12
 2Per ogni azione il contributo finanziario di regola non può superare il 50% dei costi computabili.
+
+4
+
+Cpv. modificato dalla L 17.2.2009; in vigore dal 10.4.2009 - BU 2009, 177; precedente modifica: BU
+2007, 271.
+5
+Cpv. introdotto dalla L 26.11.2013; in vigore dal 17.1.2014 - BU 2014, 10.
+
 3Eccezionalmente per il sostegno delle misure promozionali di prodotti di montagna o di settori
+
 agricoli particolarmente deboli il contributo finanziario può raggiungere l’80% dei costi computabili.
 4Il Consiglio di Stato determina i criteri per la ripartizione dei mezzi finanziari e fissa le aliquote
 percentuali per le diverse misure di sostegno.
@@ -199,20 +217,21 @@ bestiame da macello.
 2Il contributo è assegnato alle associazioni di produttori ed è tale da coprire integralmente i costi
 organizzativi.
 Misure di solidarietà
-
-3
-
+6
 1Qualora un’organizzazione riscuota contributi dai suoi membri per finanziare la
 Art. 14
 promozione dello smercio e della qualità, il Consiglio di Stato può estendere l’obbligo del
 pagamento dei contributi all’insieme dei produttori, dei trasformatori e dei commercianti interessati
-da singoli prodotti o da gruppi di prodotti.
-2I contributi sono prelevati dalle organizzazioni sia dei produttori sia di categoria.
-3Contro l’imposizione della tassa è dato ricorso al Dipartimento delle finanze e dell’economia
+da singoli prodotti o da gruppi di prodotti, fissandone contemporaneamente l’importo.
+2I contributi dei non membri non possono superare l’importo dei contributi dei membri delle
+organizzazioni dei produttori e delle organizzazioni di categoria e non possono essere destinati al
+finanziamento dell’amministrazione delle organizzazioni dei produttori e delle organizzazioni di
+categoria né al finanziamento di misure i cui benefici sono riservati ai membri di tali organizzazioni.
+3I contributi sono prelevati dalle organizzazioni sia dei produttori sia di categoria.
+4Contro l’imposizione della tassa è dato ricorso al Dipartimento delle finanze e dell’economia
 secondo le norme della legge di procedura per le cause amministrative.
-4Le decisioni di tassazione cresciute in giudicato sono parificate alle sentenze esecutive ai sensi
+5Le decisioni di tassazione cresciute in giudicato sono parificate alle sentenze esecutive ai sensi
 dell’art. 80 LEF.
-
 Capitolo V
 Provvedimenti complementari
 Avvicendamento generazionale generale
@@ -246,7 +265,12 @@ a) beneficiari
 Art. 18
 agricolo e affittano a lunga scadenza o comperano un’azienda agricola, secondo i criteri dell’art.
 16 cpv. 2 lett. a) e b), senza successione può essere concesso un aiuto iniziale unico.
+6
+
+Art. modificato dalla L 26.11.2013; in vigore dal 1.9.2013 - BU 2014, 10.
+
 2Possono pure beneficiare di questo aiuto persone che, con una formazione adeguata, intendono
+
 comperare o affittare un’azienda agricola.
 3Il gestore deve lavorare a titolo principale nell’agricoltura.
 4L’aiuto iniziale può essere concesso, di regola, fino al compimento del 40° anno di età.
@@ -264,11 +288,8 @@ aggiunta alle prestazioni federali, contributi di declività.
 ticinese per i quali vengono versati i contributi di declività generali federali.
 3Il Consiglio di Stato fissa il contributo di superficie per ettaro. Esso non può essere superiore a
 quello federale.
-
-4
-
 Contributi per la qualità ecologica
-3
+7
 Art. 20a 1Al fine di conservare e favorire la varietà naturale delle specie, il Cantone, con la
 Confederazione, promuove, mediante aiuti finanziari, superfici di compensazione ecologica di
 qualità biologica superiore e l’interconnessione di superfici di compensazione ecologica sulla
@@ -306,6 +327,11 @@ tale servizio.
 l’approvazione dei riproduttori maschi o le esposizioni consortili.
 Capitolo VI
 Condotte veterinarie e assicurazione bestiame
+
+7
+
+Art. introdotto dalla L 20.10.2009; in vigore dal 15.12.2009 - BU 2009, 542.
+
 Condotte veterinarie
 1Il territorio cantonale è suddiviso in condotte veterinarie.
 Art. 24
@@ -325,20 +351,13 @@ Casse di assicurazione del bestiame
 1L’assicurazione del bestiame è obbligatoria quando la sua istituzione è decisa dalla
 Art. 26
 maggioranza assoluta dei possessori di bestiame di un Distretto o di uno o più Comuni.
-3
-
-Art. introdotto dalla L 20.10.2009; in vigore dal 15.12.2009 - BU 2009, 542.
-
-5
-
 2Quando le condizioni economiche o sanitarie lo giustificano il Consiglio di Stato può decretare la
-
 costituzione o la fusione di una o più casse o modificarne il comprensorio.
 Contributo alle casse di assicurazione
 del bestiame
 1Il Cantone sostiene le casse di assicurazione del bestiame bovino, ovino e caprino
 Art. 27
-4
+8
 con un contributo annuo forfetario, determinato annualmente dal Consiglio di Stato.
 2Per beneficiare del contributo le casse devono avere almeno 10 proprietari di bestiame affiliati o
 100 unità di bestiame grosso (UBG).
@@ -372,7 +391,12 @@ dell’agricoltura ticinese, coordinando l’attività delle associazioni agrico
 assicurare un’unità d’azione nel contesto organizzativo e socio-economico dell’agricoltura.
 3L’ammontare del contributo è stabilito in sede di preventivo. Il Consiglio di Stato può subordinarlo
 ad un mandato di prestazione.
+8
+
+Cpv. modificato dalla L 17.12.2008; in vigore dal 1.4.2009 - BU 2009, 173.
+
 4Il Consiglio di Stato collabora nell’incasso delle quote volontarie versate dalle aziende agricole.
+
 Organizzazioni agricole nazionali
 Art. 32
 Il Cantone può aderire a enti o ad associazioni intercantonali o nazionali di interesse
@@ -389,12 +413,6 @@ collaborazione con i Comuni
 Art. 34
 presente Legge.
 2I Comuni collaborano all’applicazione della presente Legge.
-4
-
-Cpv. modificato dalla L 17.12.2008; in vigore dal 1.4.2009 - BU 2009, 173.
-
-6
-
 Organizzazioni accreditate e
 controllo della produzione
 1Le organizzazioni dei produttori o di categoria che si occupano della certificazione o
@@ -410,7 +428,7 @@ in materia di agricoltura, con facoltà di delega delle proprie competenze alle 
 subordinate.
 2L’esecuzione può essere delegata alle organizzazioni dei produttori o di categoria.
 Prestazioni finanziarie
-5
+9
 1Lo Stato garantisce le prestazioni finanziarie, quando la Confederazione subordina
 Art. 37
 alla partecipazione del Cantone la concessione di contributi e crediti federali.
@@ -435,6 +453,11 @@ dell’uso razionale delle opere e attrezzature realizzate con l’aiuto dello S
 2I beneficiari di contributi sono tenuti al rispetto delle norme particolari relative all’ottenimento dei
 contributi federali o cantonali specifici.
 Tasse e spese
+
+9
+
+Art. modificato dalla L 17.12.2008; in vigore dal 1.4.2009 - BU 2009, 173.
+
 Art. 40
 Il Consiglio di Stato fissa tasse e spese prelevate per gli accertamenti e per le decisioni
 prese in applicazione della presente legge, secondo il principio di copertura delle spese.
@@ -450,22 +473,14 @@ d) quando per motivi ingiustificati, si verifica un cambiamento di destinazione 
 sussidiate.
 2L’obbligo di restituzione si estingue dopo un periodo di venti anni per le costruzioni rurali e dopo
 dieci anni per le attrezzature.
-3…6
+3…10
 Ipoteca legale
-7
+11
 Art. 42
 A garanzia della restituzione di cui all’art. 41 è riconosciuta allo Stato un’ipoteca legale,
 che richiede per la sua validità l’iscrizione nel registro fondiario.
-5
-6
-
-Art. modificato dalla L 17.12.2008; in vigore dal 1.4.2009 - BU 2009, 173.
-Cpv. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 37.
-
-7
-
 Rimedi di diritto
-8
+12
 Art. 42a Contro le decisioni del Dipartimento in materia di miglioramenti strutturali sussidiati è
 dato ricorso al Consiglio di Stato, le cui decisioni sono impugnabili davanti al Tribunale cantonale
 amministrativo.
@@ -473,7 +488,7 @@ Disposizioni penali
 1Le contravvenzioni alla presente Legge e alle disposizioni esecutive sono punibili con
 Art. 43
 una multa fino a fr. 5'000.-- in base alla legge del 20 aprile 2010 di procedura per le
-9
+13
 contravvenzioni.
 2La multa è inflitta dal Dipartimento competente.
 3Sono riservate le decisioni circa la revoca e la restituzione delle prestazioni.
@@ -501,21 +516,23 @@ l’art. 18 della Legge sulla conservazione del territorio agricolo del 19 dicem
 il Decreto legislativo del 6 febbraio 1995 concernente lo stanziamento di un contributo allo
 smercio del bestiame e un sussidio all’Unione contadini ticinesi.
 Entrata in vigore
+10
+
+Cpv. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 37.
+Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 474.
+12
+Art. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 37.
+13
+Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 260.
+11
+
 1La presente Legge, trascorsi i termini per l’esercizio del diritto di referendum, è
 Art. 48
 pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino.
-2Il Consiglio di Stato ne fissa la data dell’entrata in vigore. 10
+2Il Consiglio di Stato ne fissa la data dell’entrata in vigore.14
 
 Pubblicato nel BU 2003, 129.
 
-7
+14
 
-Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 474.
-Art. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 37.
-9
-Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 260.
-10
 Entrata in vigore: 1° gennaio 2003 - BU 2003, 137.
-8
-
-8
