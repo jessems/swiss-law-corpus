@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 50"
 title: "Loi sur le réseau des transports publics"
 lang: "fr"
-version: "2011-03-29"
-source: "https://www.lexfind.ch/tolv/175790/fr"
+version: "2014-01-18"
+source: "https://www.lexfind.ch/tolv/175791/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31452"
 format: "pdf"
 ---
@@ -63,16 +63,18 @@ Communauté tarifaire intégrale.
 
 Chapitre II(1) Infrastructures du réseau
 Art. 4(7) Réseau
-1 Le réseau des transports publics est renforcé d’ici à 2010 dans le but d’améliorer la desserte urbaine, régionale et
-transfrontalière de l’agglomération et de façon à augmenter significativement la capacité d’accueil aux heures de pointe, ceci
-par les mesures suivantes :
+1 Le réseau des transports publics est renforcé à l’horizon 2030, en conformité avec le projet d’agglomération 2012 et le
+plan directeur cantonal, dans le but d’améliorer la desserte urbaine, régionale et transfrontalière de l’agglomération et de
+façon à augmenter significativement la capacité d’accueil aux heures de pointe, ceci par les mesures suivantes :(10)
+
 a) Transports régionaux
 La desserte régionale et transfrontalière de l’agglomération par chemin de fer est développée, notamment par la
 réalisation du raccordement Cornavin – Annemasse via La Praille – les Eaux-Vives et des aménagements
-d’infrastructure nécessaires pour une exploitation optimale d'un réseau ferroviaire pour y développer un réseau
-express régional (RER),avec l’étude d’une extension ultérieure en direction du Pays de Gex. Les transports publics
-régionaux sont développés en étroite concertation avec les autorités compétentes suisses et françaises, en particulier
-sous l’égide du Comité stratégique franco-valdo-genevois pour le développement des transports régionaux (DTPR).
+d’infrastructure nécessaires pour une exploitation optimale d’un réseau ferroviaire express régional (RER), avec l’étude
+d’une boucle Aéroport – Nations – Cornavin et d’une liaison entre la ligne de Bellegarde et celle de l’Aéroport. Les
+transports publics régionaux sont développés en étroite concertation avec les autorités compétentes suisses et
+françaises, notamment dans le cadre du projet d’agglomération.(10)
+
 b) Tramways
 1° Des lignes de tramways sont développées par étapes; elles sont réalisées en principe partout où cela est
 possible en site protégé, tout en réservant des possibilités d’extension aux extrémités et d’interconnexion de lignes
@@ -81,21 +83,52 @@ fédérales et des possibilités d’ouverture des chantiers.
 2° La première étape de cette construction de lignes porte sur le prolongement Cornavin – rond-point de
 Plainpalais – Acacias, jusqu'au Grand-Lancy, puis jusqu'aux Palettes ainsi que la ligne entre Cornavin et Meyrin.
 3° La deuxième étape porte sur :
-a) le prolongement de la ligne de tramway Cornavin – Place des Nations jusqu'au Grand-Saconnex, dès que la
-route des Nations sera construite;
-b) la réalisation d’une ligne de tramways desservant les communes de Lancy, d’Onex et de Bernex.
-4° D’autres extensions du réseau de tramways et ferroviaire sont à l’étude en vue d’une réalisation ultérieure en
-direction :
-– de Genève-Plage – Vésenaz,
-– de Saint-Julien,
-– d’Annemasse,
+a) le prolongement de la ligne de tramway Cornavin – Place des Nations jusqu’au Grand-Saconnex, avec
+desserte de Palexpo, puis Ferney-Voltaire et l’Aéroport, dès que la route des Nations sera construite;
+b) l’achèvement d’une ligne de tramway desservant les communes de Lancy, d’Onex et de Bernex, jusqu’à
+Bernex-Vailly, sans retarder la réalisation du barreau routier nord de Bernex;
+c) le prolongement en deux étapes, si nécessaire, de la ligne de tramway desservant les Palettes en passant
+par les Cherpines jusqu’à la frontière franco-suisse à Perly, et sous maîtrise d’ouvrage française jusqu’à SaintJulien; la traversée de Lancy devra se faire sans diminution de la capacité routière, celle de Perly ne pourra se
 
-– de Ferney,
-– de Saint-Genis.
+faire en partage avec le trafic général. Les standards de réalisation dès la sortie de Lancy jusqu’à l’entrée de
+Saint-Julien doivent se rapprocher de ceux d’un chemin de fer régional;
+d) le prolongement de la ligne de tramway Cornavin – Meyrin – CERN jusqu’à la frontière franco-suisse, et sous
+maîtrise d’ouvrage française, jusqu’à Saint-Genis;
+e) le raccordement de la ligne de tramway de Moillesulaz à son prolongement de Gaillard jusqu’au centre
+d’Annemasse, réalisé sous maîtrise d’ouvrage française.(10)
+
+4° D’autres extensions possibles du réseau de tramway sont à l’étude en vue d’une réalisation ultérieure des axes
+en direction :
+– de Genève-Plage – Vésenaz,
+– de Thônex, avec un axe tangentiel en direction des Communaux d’Ambilly,
+– du Lignon,
+– de Rive – pont du Mont-Blanc – Vernier,
+ainsi qu’en vue de la réalisation d’une ligne de moyenne ceinture Aéroport – Châtelaine – Praille-Acacias-Vernets
+(PAV) – Eaux-Vives.
+Sur ces axes, des aménagements intermédiaires pour mettre en place un site propre autobus, voire
+éventuellement un trolleybus, pourront être envisagés, afin d’accompagner la montée en charge de ces axes de
+transports publics avant la mise en service d’un futur tramway.
+Toutes les extensions du réseau de tramway doivent être réalisées en favorisant partout où cela est possible des
+sites propres intégraux; l’ensemble du réseau à réaliser doit au moins être en voies réservées partout où cela est
+possible afin de permettre d’atteindre des vitesses commerciales attractives; enfin, les aménagements des lignes
+doivent prévoir des terminus ou des terminus intermédiaires avec des possibilités de garage.
+Avant la réalisation d’une traversée lacustre, la mise en place de ces aménagements n’aura pas d’impact sur la
+capacité routière globale utile des voies traversant le Rhône.(10)
+
 c) Bus et trolleybus
 Les lignes de transports publics sur pneus sont adaptées et améliorées; les lignes du réseau urbain principal sont
-réalisées, partout où cela est possible, en site réservé; les lignes secondaires et suburbaines sont conçues de façon à
-faciliter l’accès aux gares ferroviaires et aux nœuds du réseau urbain principal.
+réalisées, partout où cela est possible, en site réservé; les lignes secondaires et suburbaines sont conçues de façon
+à faciliter l’accès aux gares ferroviaires et aux nœuds du réseau urbain principal.
+Deux nouvelles lignes de trolleybus sont en particulier réalisées dans un premier temps : la première entre Rive et
+les Communaux d’Ambilly, et la seconde entre Onex et Cressy.Concernant la ligne entre Rive et les Communaux
+d’Ambilly, elle sera réalisée sans réduire la capacité routière des chaussées destinées aux véhicules privés et
+professionnels dans l’attente d’une traversée lacustre.
+Des aménagements routiers importants pour favoriser le déploiement de l’offre du réseau bus et trolleybus sont
+entrepris dans un second temps à partir de 2016 : moyenne ceinture, interface Aéroport, Avenue Louis-Casaï,
+Cherpines – Bernex, Cressy – Bernex, axe PAV – Grands Esserts – Veyrier, Champel-Hôpital – Grands Esserts,
+Jonction – stade de la Praille, Genève – Vernier, Rive – Cornavin, MICA – Gare d’Annemasse et Eaux-Vives –
+Pallanterie.(10)
+
 d) Transports semi-collectifs
 Des transports semi-collectifs peuvent être mis en place dans les secteurs ou aux heures où l’exploitation de lignes
 régulières n’est pas adéquate.
@@ -103,17 +136,19 @@ e) Mesures d’accompagnement
 Les développements mentionnés dans le présent alinéa doivent s’accompagner de mesures de promotion propres à
 rendre attractif l’usage des transports publics tant aux heures de pointe qu’aux heures creuses.
 
-2 Le tracé des lignes visées à l’alinéa 1, lettres a, b et c, du présent article est défini par le plan du réseau sur rail annexé à la
-présente loi.
-3 Tout projet de modification du plan du réseau sur rail doit faire l’objet, avant d’être approuvé par le Grand Conseil, d’une
+2 Le tracé des lignes visées à l’alinéa 1, lettres a et b, du présent article est défini par le schéma directeur du réseau sur rail,
 
-enquête publique de 30 jours annoncée par le département, par voie de publication dans la Feuille d’avis officielle et
-d’affichage dans les communes concernées. Pendant la durée de l’enquête publique, chacun peut prendre connaissance du
-dossier à la mairie ou auprès du département compétent et adresser à ce dernier ses observations.
-4 Les projets de modification du plan du réseau sur rail sont également soumis pour avis au Conseil municipal des
+annexé à la présente loi.(10)
+3 Tout projet de modification du schéma directeur du réseau sur rail doit faire l’objet, avant d’être approuvé par le Grand
 
-communes concernées. Le Conseil municipal se prononce sous forme de résolution dans un délai de 45 jours à compter de
-la communication du projet à la commune. Son silence vaut approbation sans réserve.
+Conseil, d’une enquête publique de 30 jours annoncée par le département, par voie de publication dans la Feuille d’avis
+officielle et d’affichage dans les communes concernées. Pendant la durée de l’enquête publique, chacun peut prendre
+connaissance du dossier à la mairie ou auprès du département compétent et adresser à ce dernier ses observations.(10)
+
+4 Les projets de modification du schéma directeur du réseau sur rail sont également soumis pour avis au Conseil municipal
+
+des communes concernées. Le Conseil municipal se prononce sous forme de résolution dans un délai de 45 jours à compter
+de la communication du projet à la commune. Son silence vaut approbation sans réserve.(10)
 5 Les modalités d’exploitation des lignes sont définies d’entente entre l’autorité compétenteet les opérateurs de transport
 concernés.
 
@@ -147,6 +182,7 @@ des subventions d’investissement accordées éventuellement par la Confédéra
 des entreprises de transport et de tout autre entité publique ou privée concernée. Le Conseil d’Etat présente simultanément
 un récapitulatif financier de l’ensemble des projets d’infrastructures de transports publics détaillant les montants dépensés,
 les montants engagés par rapport à des travaux adjugés, ainsi que les montants prévus pour la ligne projetée.(8)
+
 Art. 7(1) Concession
 1 Les lignes du réseau sur rail à écartement métrique à créer font l’objet d’une demande de concession auprès de l’autorité
 fédérale, conformément à l’article 5 de la loi fédérale sur les chemins de fer, du 20 décembre 1957.(3)
@@ -177,25 +213,39 @@ installations diverses, du 14 avril 1988.
 
 Chapitre III(1) Financement
 Art. 9(1) Ressources
-
-1 Le financement des infrastructures nouvelles du réseau sur rail à écartement métrique prévues à l’article 4 est assuré
-
-par :(3)
+1 Le financement des infrastructures nouvelles du réseau sur rail à écartement métrique et des projets de trolleybus prévus
+à l’article 4 est assuré par :(10)
 a) de 2009 à 2013, un investissement moyen annuel net (contributions et subventions déduites) à hauteur de 80
 millions de francs; le montant annuel inscrit au budget d’investissement ne peut pas dépasser 100 millions de
 francs;(8)
 
-b) un investissement complémentaire estimé à 100 millions de francs pour l'extension du tramway tronçon Nations –
-
-Grand-Saconnex du projet d'agglomération franco-valdo-genevois, qui est inscrit au budget en complément;(9)
-c) des subventions fédérales et toutes les autres contributions de corporations publiques ou privées.(9)
+b) de 2014 à 2030, un investissement moyen annuel net (contributions et subventions déduites) à hauteur de
+23 625 000 F; le montant annuel net inscrit au budget d’investissement ne peut pas dépasser 70 000 000 F. Les
+projets listés dans le tableau des investissements prévisionnels annexé à la présente loi et leurs montants bruts
+correspondant de 2014 à 2030 sont :
+1° Prolongement tram Meyrin – Cornavin – Bernex à Vailly : 65 000 000 F,
+2° Tram Saint-Julien en deux étapes si nécessaire : 190 000 000 F,
+3° Tram prolongé depuis Grand-Saconnex jusqu’à l’Aéroport et la douane de Ferney-Voltaire : 78 000 000 F,
+4° Compléments au réseau tram et interfaces (prolongement tram de Meyrin, réaménagements plateforme
+Moillesulaz, abords interfaces de la liaison ferroviaire Cornavin – Eaux-Vives – Annemasse (CEVA), interfaces
+principales) : 65 800 000 F,
+5° Principaux projets trolleybus (Axe Frontenex, Onex – Cressy, Cressy – Bernex, Genève – Vernier,
+Rive – Cornavin, MICA – Gare d’Annemasse) : 202 400 000 F,
+6° Autres projets d’aménagements pour les bus et trolleybus (moyenne ceinture, interface Aéroport, Avenue
+Louis-Casaï, axe PAV – Grands Esserts – Veyrier, Champel-Hôpital – Grands Esserts, Jonction – Stade de la Praille,
+Cherpines – Bernex, Eaux-Vives – Pallanterie) : 102 500 000 F;(10)
+c) un investissement complémentaire estimé à 100 millions de francs pour l’extension du tramway tronçon Nations –
+Grand-Saconnex dans le cadre du projet d’agglomération franco-valdo-genevois, qui est inscrit au budget en
+complément;(10)
+d) des subventions fédérales issues du trafic d’agglomération, conformément à la loi sur les infrastructures de
+transport issues du projet d’agglomération franco-valdo-genevois, du 27 janvier 2011, et toutes les autres
+contributions publiques ou privées.(10)
 
 2 Lors de la présentation de toute nouvelle infrastructure du réseau sur rail à écartement métrique, le Conseil d’Etat
 
 présente à la commission des travaux et des transports les incidences de l’investissement sur le budget de fonctionnement
 des Transports publics genevois pour approbation. Après validation, ces dépenses seront intégrées dans le contrat de
 prestations quadriennal des Transports publics genevois.(8)
-
 3 Un an au moins avant l’échéance de la loi, le Conseil d’Etat soumet au Grand Conseil une proposition de révision de la loi
 comprenant le cadre financier prévu pour les 10 années suivantes.(8)
 
@@ -212,6 +262,7 @@ sein, dont elle désigne le président et le vice-président, pour suivre l’é
 la présente loi et l’avancement de sa réalisation.
 2 La délégation convoque régulièrement les responsables des projets et des travaux pour remplir la mission qui lui est
 confiée. Elle présente tous les 6 mois un rapport à la commission des transports. Celle-ci le transmet ensuite au Grand
+
 Conseil accompagné, le cas échéant, de ses recommandations.
 3 Le présent article est adopté à titre expérimental pour une durée de 2 ans. Il est soumis à la loi concernant la législation
 
@@ -226,6 +277,8 @@ Intitulé
 Date d'adoption
 
 Entrée en vigueur
+
+L sur le réseau des transports publics
 
 17.03.1988
 
@@ -287,8 +340,13 @@ n.t. : 2 phr. 1, 4-7
 
 29.03.2011
 
-H 1 50
+10. n. : 9/1d;
+n.t. : 4/1 phr. 1, 4/1a, 4/1b 3°, 4/1b 4°, 4/1c, 4/2, 4/3, 4/4, 9/1 phr. 1, 9/1b, 9/1c
 
-L sur le réseau des transports publics
+08.11.2013
+
+18.01.2014
+
+H 1 50
 
 Modifications :
