@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 60"
 title: "Loi sur le développement des infrastructures ferroviaires"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/179930/fr"
+version: "2014-01-18"
+source: "https://www.lexfind.ch/tolv/179931/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31881"
 format: "pdf"
 ---
@@ -35,8 +35,10 @@ Le département de l'intérieur, de la mobilité et de l’environnement (1) et 
 
 Chapitre II Mesures
 Art. 3 En général
-Les mesures concernées par la présente loi sont fixées par la convention-cadre relative au développement de l'offre et des infrastructures sur la ligne Lausanne – Genève-Aéroport
+1 Les mesures concernées par la présente loi sont fixées par la convention-cadre relative au développement de l'offre et des infrastructures sur la ligne Lausanne – Genève-Aéroport
 entre la Confédération Suisse, l'Etat de Vaud, la République et canton de Genève et les Chemins de fer fédéraux (CFF), du 21 décembre 2009.
+2 Par ailleurs, les ouvertures vers une liaison à haute vitesse suisse est-ouest de Saint-Gall à Genève doivent d’ores et déjà être réservées, ce qui permettrait à terme de ménager une
+utilisation encore plus intensive de la ligne Genève – Lausanne existante pour le trafic régional.(2)
 Art. 4 Projets ferroviaires
 1 Les infrastructures suivantes sont projetées d'être étudiées et réalisées en vue de développer les offres grandes-lignes et régionales à destination de Genève – Genève-Aéroport :
 a) études et réalisation de la 4 e voie Lausanne-Renens à hauteur de 210 millions de francs, dont un tiers pris en charge par le canton de Genève et deux tiers par le canton de
@@ -76,8 +78,8 @@ Art. 8 Financement part cantonale
 Le financement de la part cantonale des points de croisement de Mies et de Chambésy relevant du trafic d'agglomération est assuré par une contribution d'investissement en faveur des
 CFF, à hauteur de 48,54 millions de francs.
 Art. 9 Etudes
-1 Les études sommaires et préliminaires nécessaires pour les travaux d'infrastructure envisagés à l'article 4 sont effectuées de façon globale afin de pouvoir procéder à une
-planification cohérente et coordonnée des projets à réaliser.
+1 Les études sommaires et préliminaires nécessaires pour les travaux d’infrastructure envisagés aux articles 3 et 4 sont effectuées de façon globale afin de pouvoir procéder à une
+planification cohérente et coordonnée des projets à réaliser. (2)
 2 Le Conseil d'Etat est autorisé à engager les dépenses nécessaires à ces études.
 
 Chapitre IV Rapport
@@ -109,8 +111,11 @@ Entrée en vigueur
 29.03.2011
 
 03.09.2012
+08.11.2013
 
 03.09.2012
+18.01.2014
 
-Modification :
+Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2)
+2. n. : 3/2; n.t. : 9/1
