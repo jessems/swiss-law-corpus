@@ -4,8 +4,8 @@ sr: "946.231.175.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/62"
 title: "Ordonnance du 19 janvier 2011 instituant des mesures à l'encontre de certaines personnes originaires de la Tunisie"
 lang: "fr"
-version: "2011-02-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/62/20110204/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-62-20110204-fr-pdf-a.pdf"
+version: "2014-01-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/62/20140119/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-62-20140119-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 instituant des mesures à l’encontre de certaines personnes
 originaires de la Tunisie
-du 19 janvier 2011 (Etat le 4 février 2011)
+du 19 janvier 2011 (Etat le 19 janvier 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 184, al. 3, de la Constitution1,
@@ -119,7 +119,7 @@ d’infraction.
 
 RS 313.0
 
-Mesures à l’encontre de certaines personnes originaires de Tunisie
+Mesures à l’encontre de certaines personnes originaires de Tunisie. O
 
 Section 4
 
@@ -136,8 +136,17 @@ Art. 7
 
 Entrée en vigueur
 
-La présente ordonnance entre en vigueur le 19 janvier 2011 et a effet jusqu’au
+1 La présente ordonnance entre en vigueur le 19 janvier 2011 et a effet jusqu’au
+
 18 janvier 2014.
+2 La durée de validité de la présente ordonnance est prolongée jusqu’au 18 janvier
+
+2017.3
+
+3
+
+Introduit par le ch. 1 de l’O du 18 déc. 2013, en vigueur depuis le 19 janv. 2014
+(RO 2013 5503).
 
 3
 
@@ -145,7 +154,7 @@ La présente ordonnance entre en vigueur le 19 janvier 2011 et a effet jusqu’a
 
 Commerce extérieur
 
-Annexe3
+Annexe4
 (art. 1, al. 1)
 
 Personnes physiques, entreprises et entités soumises
@@ -236,14 +245,14 @@ demeurant Rue Hédi KARRAY n° 32 El-Menzah,
 Tunis, titulaire de la Carte d’Identité Nationale
 n° 00777029.
 
-3
+4
 
 4
 
 Nouvelle teneur selon le ch. I de l'O du DFAE du 4 fév. 2011, en vigueur depuis le
 4 fév. 2011 (RO 2011 567).
 
-Mesures à l’encontre de certaines personnes originaires de Tunisie
+Mesures à l’encontre de certaines personnes originaires de Tunisie. O
 
 946.231.175.8
 
@@ -445,7 +454,7 @@ demeurant au Palais Présidentiel de Carthage,
 titulaire de la Carte d’Identité Nationale
 n° 05409131.
 
-Mesures à l’encontre de certaines personnes originaires de Tunisie
+Mesures à l’encontre de certaines personnes originaires de Tunisie. O
 
 Nom (et alias éventuels)
 
@@ -619,7 +628,7 @@ JEGHAM, gérant de société, demeurant au Lotissement Ennakhil n° 13, Kantaoui
 Sousse, titulaire de la Carte d’Identité Nationale
 n° 05539378.
 
-Mesures à l’encontre de certaines personnes originaires de Tunisie
+Mesures à l’encontre de certaines personnes originaires de Tunisie. O
 
 946.231.175.8
 

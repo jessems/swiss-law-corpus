@@ -4,8 +4,8 @@ sr: "946.231.175.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/62"
 title: "Ordinanza del 19 gennaio 2011 che istituisce provvedimenti nei confronti di talune persone originarie della Tunisia"
 lang: "it"
-version: "2011-02-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/62/20110204/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-62-20110204-it-pdf-a.pdf"
+version: "2014-01-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/62/20140119/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-62-20140119-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 che istituisce provvedimenti nei confronti di talune
 persone originarie della Tunisia
-del 19 gennaio 2011 (Stato 4 febbraio 2011)
+del 19 gennaio 2011 (Stato 19 gennaio 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 184 capoverso 3 della Costituzione federale1,
@@ -59,7 +59,7 @@ RS 101
 
 946.231.175.8
 
-Commercio con l'estero
+Commercio con l’estero
 
 c.
 
@@ -113,7 +113,7 @@ giudizio delle infrazioni.
 
 RS 313.0
 
-Provvedimenti nei confronti di talune persone originarie della Tunisia
+Provvedimenti nei confronti di talune persone originarie della Tunisia. O
 
 946.231.175.8
 
@@ -127,16 +127,22 @@ Art. 7
 
 Entrata in vigore
 
-La presente ordinanza entra in vigore il 19 gennaio 2011 con effetto sino al
+1 La presente ordinanza entra in vigore il 19 gennaio 2011 con effetto sino al
+
 18 gennaio 2014.
+2 La validità della presente ordinanza è prorogata fino al 18 gennaio 2017.3
+
+3
+
+Introdotto dal n. I dell’O del 18 dic. 2013, in vigore dal 19 gen. 2014 (RU 2013 5503).
 
 3
 
 946.231.175.8
 
-Commercio con l'estero
+Commercio con l’estero
 
-Allegato3
+Allegato4
 (art. 1 cpv. 1)
 
 Persone fisiche, imprese e organizzazioni alle quali
@@ -228,14 +234,14 @@ residente in Rue Hédi KARRAY n° 32 El-Menzah,
 Tunisi, titolare della Carta d’Identità Nazionale
 n° 00777029.
 
-3
+4
 
 4
 
-Nuovo testo giusta il n. I dell'O del DFAE del 4 feb. 2011, in vigore dal 4 feb. 2011
+Nuovo testo giusta il n. I dell’O del DFAE del 4 feb. 2011, in vigore dal 4 feb. 2011
 (RU 2011 567).
 
-Provvedimenti nei confronti di talune persone originarie della Tunisia
+Provvedimenti nei confronti di talune persone originarie della Tunisia. O
 
 946.231.175.8
 
@@ -345,7 +351,7 @@ della Carta d’Identità Nazionale n° 00547946.
 
 946.231.175.8
 
-Commercio con l'estero
+Commercio con l’estero
 
 Nome
 
@@ -443,7 +449,7 @@ n° 00589759.
 
 6
 
-Provvedimenti nei confronti di talune persone originarie della Tunisia
+Provvedimenti nei confronti di talune persone originarie della Tunisia. O
 
 946.231.175.8
 
@@ -549,7 +555,7 @@ d’Identità Nazionale n° 02810614.
 
 946.231.175.8
 
-Commercio con l'estero
+Commercio con l’estero
 
 Nome
 
@@ -651,7 +657,7 @@ n° 05504161.
 
 8
 
-Provvedimenti nei confronti di talune persone originarie della Tunisia
+Provvedimenti nei confronti di talune persone originarie della Tunisia. O
 
 946.231.175.8
 
@@ -708,4 +714,4 @@ Carta d’Identità Nazionale n° 04622472.
 
 10
 
-Commercio con l'estero
+Commercio con l’estero

@@ -4,15 +4,15 @@ sr: "946.231.175.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/62"
 title: "Verordnung vom 19. Januar 2011 über Massnahmen gegen gewisse Personen aus Tunesien"
 lang: "de"
-version: "2011-02-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/62/20110204/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-62-20110204-de-pdf-a.pdf"
+version: "2014-01-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/62/20140119/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-62-20140119-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.175.8
 Verordnung
 über Massnahmen gegen gewisse Personen aus Tunesien
-vom 19. Januar 2011 (Stand am 4. Februar 2011)
+vom 19. Januar 2011 (Stand am 19. Januar 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 184 Absatz 3 der Bundesverfassung1,
@@ -113,7 +113,7 @@ wendbar. Das Eidgenössische Finanzdepartement ist mit der Verfolgung und Beurte
 
 SR 313.0
 
-Massnahmen gegen gewisse Personen aus Tunesien
+Massnahmen gegen gewisse Personen aus Tunesien. V
 
 946.231.175.8
 
@@ -127,8 +127,15 @@ Art. 7
 
 Inkrafttreten
 
-Diese Verordnung tritt am 19. Januar 2011 in Kraft und gilt bis zum 18. Januar
+1 Diese Verordnung tritt am 19. Januar 2011 in Kraft und gilt bis zum 18. Januar
+
 2014.
+2 Die Geltungsdauer dieser Verordnung wird bis zum 18. Januar 2017 verlängert.3
+
+3
+
+Eingefügt durch Ziff. I der V vom 18. Dez. 2013, in Kraft seit 19. Jan. 2014
+(AS 2013 5503).
 
 3
 
@@ -136,7 +143,7 @@ Diese Verordnung tritt am 19. Januar 2011 in Kraft und gilt bis zum 18. Januar
 
 Aussenhandel
 
-Anhang3
+Anhang4
 (Art. 1 Abs. 1)
 
 Natürliche Personen, Unternehmen und Organisationen,
@@ -220,14 +227,14 @@ tunesischer Nationalität, geboren am 17. Juli 1992,
 Tochter von Leïla TRABELSI, Schülerin, wohnhaft in Palais Présidentiel, Inhaberin der nationalen
 Identitätskarte Nr. 09006300.
 
-3
+4
 
 4
 
 Fassung gemäss Ziff. I der V des EDA vom 4. Febr. 2011, in Kraft seit 4. Febr. 2011
 (AS 2011 567).
 
-Massnahmen gegen gewisse Personen aus Tunesien
+Massnahmen gegen gewisse Personen aus Tunesien. V
 
 946.231.175.8
 
@@ -431,7 +438,7 @@ Nr. 00400688.
 
 6
 
-Massnahmen gegen gewisse Personen aus Tunesien
+Massnahmen gegen gewisse Personen aus Tunesien. V
 
 Name
 
@@ -619,7 +626,7 @@ BEN ALl, Dienstchef der Fluggesellschaft Tunisair, wohnhaft in la Résidence les
 Inhaber der nationalen Identitätskarte
 Nr. 05514395.
 
-Massnahmen gegen gewisse Personen aus Tunesien
+Massnahmen gegen gewisse Personen aus Tunesien. V
 
 946.231.175.8
 
