@@ -3,18 +3,18 @@ jurisdiction: "BS"
 number: "441.800"
 title: "Studierenden-Ordnung der Universität Basel"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/10010/de"
+version: "2014-01-19"
+source: "https://www.lexfind.ch/tolv/10011/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2761"
 format: "pdf"
 ---
 
-StudierendenO
+Studierenden-Ordnung
 
 441.800
 
 Studierenden-Ordnung der Universität Basel 1)
-Vom 28. September 2011 (Stand 1. August 2012)
+Vom 28. September 2011 (Stand 19. Januar 2014)
 Die Regenz der Universität Basel,
 gestützt auf § 12 lit. m und n des Statuts der Universität Basel vom
 12. Dezember 2007 2),
@@ -134,7 +134,7 @@ wird die Anerkennung von Studienleistungen mittels Verfügung mitgeteilt.
 
 2
 
-StudierendenO
+Studierenden-Ordnung
 
 441.800
 
@@ -259,12 +259,12 @@ zu stellen.
 
 4
 
-StudierendenO
+Studierenden-Ordnung
 
 441.800
 
-ISie wirken im Rahmen der im Vertrag zwischen den Kantonen Basel- Landschaft und Basel-Stadt über die gemeinsame Trägerschaft
-der Universität Basel und im Rahmen des Universitätsstatuts massgebenden Bestimmungen an der Gestaltung der Universität Basel mit.
+Sie wirken im Rahmen der im Vertrag zwischen den Kantonen Basel-Landschaft und Basel-Stadt über die gemeinsame Trägerschaft der
+Universität Basel und im Rahmen des Universitätsstatuts massgebenden Bestimmungen an der Gestaltung der Universität Basel mit.
 2
 
 II. Zulassung
@@ -339,7 +339,7 @@ Abschlüsse von ausländischen Hochschulen
 Ein Bachelorabschluss oder gleichwertiger Abschluss einer von der
 Universität Basel anerkannten ausländischen Hochschule erlaubt nur
 dann den Zugang zum Masterstudium, wenn dieser im Hochschulsystem seines Erwerbs die Zulassung zum gewünschten Masterstudium
-an einer Universität erlaubt. Es kann der Nachweis eines Studienplatzes verlangt werden. § 17 gilt gleichermassen.
+an einer Universität erlaubt. Es kann der Nachweis eines Studienplatzes verlangt werden. § 17 3) gilt gleichermassen.
 1
 
 § 19.
@@ -370,9 +370,13 @@ Die gleichzeitige Immatrikulation an mehreren schweizerischen
 Hochschulen bedarf der Bewilligung des Rektorats.
 1
 
+3)
+
 6
 
-StudierendenO
+§ 18: der korrekte Verweis lautet "§ 16".
+
+Studierenden-Ordnung
 
 441.800
 
@@ -406,7 +410,7 @@ Studierende und Doktorierende haben für das kommende Semester
 fristgerecht eine Rückmeldung über die Online-Services vorzunehmen.
 2
 Mit der Rückmeldung wird wahlweise einer der folgenden Vorgänge
-eingeleitet: 3)
+eingeleitet: 4)
 a)
 Semestereinschreibung
 b)
@@ -437,7 +441,7 @@ Anmeldung zum Studium behandelt. Ein Antrag auf Studiengangoder Studienfachwechs
 Zulassungsvoraussetzungen zu beachten.
 1
 
-3)
+4)
 
 Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder
 -ziffern.
@@ -502,7 +506,7 @@ Die Fakultäten können die Teilnahme an Lehrveranstaltungen Studierenden eines 
 
 8
 
-StudierendenO
+Studierenden-Ordnung
 
 § 28.
 
@@ -511,7 +515,8 @@ StudierendenO
 Exmatrikulation
 
 Die durch die Immatrikulation erworbenen Rechte und Pflichten der
-Studierenden erlöschen durch Exmatrikulation. Diese erfolgt auf eigenes Begehren oder von Amtes wegen.
+Studierenden erlöschen durch Exmatrikulation. Diese erfolgt auf
+eigenes Begehren oder von Amtes wegen.
 2
 Von Amtes wegen wird exmatrikuliert, wer
 a)
@@ -627,7 +632,7 @@ Zustimmung der betreffenden Dozierenden.
 
 10
 
-StudierendenO
+Studierenden-Ordnung
 
 441.800
 
@@ -732,14 +737,29 @@ Nutzung der Räumlichkeiten der Universität Basel unentgeltlich.
 1
 
 IX. Rechtsverfahren
-§ 41.
+§ 41. 5)
 
 Rechtsschutz
 
+Verfügungen der Universität Basel können bei der Rekurskommission der Universität Basel angefochten werden.
+2
+Studierende können innert 30 Tagen nach Bekanntgabe einer Leistungsbewertung über diese bei der zuständigen Fakultät eine Verfügung verlangen. Unbestrittene Leistungsbewertungen gelten als anerkannt.
+3
 Der Rechtsschutz richtet sich nach dem Vertrag zwischen den
 Kantonen Basel-Landschaft und Basel-Stadt über die gemeinsame
 Trägerschaft der Universität Basel vom 27. Juni 2006.
 1
+
+5)
+
+§ 41 in der Fassung des Beschlusses der Regenz vom 11. 12. 2013 (wirksam
+seit 19. 1. 2014).
+
+12
+
+Studierenden-Ordnung
+
+441.800
 
 X. Schlussbestimmung
 § 42.
@@ -753,4 +773,4 @@ Sie ersetzt die Studierenden-Ordnung der Universität Basel vom 18.
 Mai 2005.
 1
 
-12
+13
