@@ -4,8 +4,8 @@ sr: "0.946.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/19"
 title: "Convenzione regionale del 15 giugno 2011 sulle norme di origine preferenziali paneuromediterranee (con all.)"
 lang: "it"
-version: "2013-04-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/19/20130423/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-19-20130423-it-pdf-a.pdf"
+version: "2014-01-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/19/20140120/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-19-20140120-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Conclusa a Bruxelles il 15 giugno 2011
 Strumento di accettazione depositato dalla Svizzera il 28 novembre 2011
 Entrata in vigore per la Svizzera il 1° gennaio 2012
 
-(Stato 29 giugno 2012)
+(Stato 20 gennaio 2014)
 
 L’Unione europea,
 l’Islanda,
@@ -277,63 +277,88 @@ Il Segretariato generale del Consiglio dell’Unione europea è depositario dell
 
 Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
-Campo d’applicazione il 29 giugno 20122
+Campo d’applicazione il 20 gennaio 20142
 Stati partecipanti
 
 Ratifica
 
 Albania
 Croazia
+Danimarca-Isole Faeröer
+Giordania
 Islanda
 Liechtenstein
 Macedonia
+Montenegro
 Norvegia
+Serbia
 Svizzera
+Turchia*
 Unione europea
 
 5 marzo
 20 gennaio
+9 settembre
+16 agosto
 12 marzo
 28 novembre
 14 giugno
+2 luglio
 9 novembre
+1° luglio
 28 novembre
+4 dicembre
 26 marzo
-
-2
 
 Entrata in vigore
 
 2012
 2012
+2013
+2013
 2012
 2011
 2012
+2012
 2011
+2013
 2011
+2013
 2012
 
 1° maggio
+2012
 1° marzo
+2012
+1° novembre 2013
+1° ottobre
+2013
 1° maggio
-1° gennaio
+2012
+1° gennaio 2012
 1° agosto
-1° gennaio
-1° gennaio
+2012
+1° settembre 2012
+1° gennaio 2012
+1° settembre 2013
+1° gennaio 2012
+1° febbraio 2014
 1° maggio
-
-2012
-2012
-2012
-2012
-2012
-2012
-2012
 2012
 
-RU 2012 117 3927.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (www.dfae.admin.ch/trattati).
+*
+
+Riserve e dichiarazioni.
+Le riserve e dichiarazione non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultato sul sito Internet del Consiglio dell’Unione europea :
+www.consilium.europa.eu/App/accords/Default.aspx?command=details&id=297&lang=E
+N&aid=2010035&doclang=EN oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+
+2
+
+RU 2012 117 3927 e 2014 401.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 7
 
@@ -2368,6 +2393,15 @@ utilizzati sono interamente ottenuti
 
 ex Capitolo 11 Prodotti della macinazione; malto; amidi e
 fecole; inulina; glutine di frumento; esclusi:
+
+o
+
+Fabbricazione in cui tutti i cereali, ortaggi, legumi,
+radici e tuberi della voce 0714 o la frutta utilizzati
+sono interamente ottenuti
+Essiccazione e macinazione di legumi della voce
+0708
+
 ex 1106
 
 Farine, semolini e polveri dei legumi da granella
@@ -2377,15 +2411,20 @@ Capitolo 12
 
 Semi e frutti oleosi; semi, sementi e frutti diversi; piante industriali o medicinali; paglie e
 foraggi
+
+Fabbricazione in cui tutti i materiali del capitolo 12
+utilizzati sono interamente ottenuti
+
+1301
+
 Gomma lacca; gomme, resine, gommo-resine e
 oleoresine (per esempio: balsami), naturali
 
-1301
+Fabbricazione in cui il valore di tutti i materiali della
+voce 1301 utilizzati non ecceda il 50 % del prezzo
+franco fabbrica del prodotto
+
 1302
-
-Capitolo 14
-
-43
 
 Succhi ed estratti vegetali; sostanze pectiche,
 pectinati e pectati; agar-agar ed altre mucillagini
@@ -2394,21 +2433,12 @@ ed ispessenti derivati da vegetali, anche modificati:
 modificati
 – Altri
 
+Capitolo 14
+
+43
+
 Materie da intreccio ed altri prodotti di origine
 vegetale, non nominati né compresi altrove
-
-o
-
-Fabbricazione in cui tutti i cereali, ortaggi, legumi,
-radici e tuberi della voce 0714 o la frutta utilizzati
-sono interamente ottenuti
-Essiccazione e macinazione di legumi della voce
-0708
-Fabbricazione in cui tutti i materiali del capitolo 12
-utilizzati sono interamente ottenuti
-Fabbricazione in cui il valore di tutti i materiali della
-voce 1301 utilizzati non ecceda il 50 % del prezzo
-franco fabbrica del prodotto
 
 Fabbricazione a partire da mucillagini ed ispessenti
 non modificati
@@ -2669,13 +2699,7 @@ sgrassata, non nominate né comprese altrove:
 – Estratti di malto
 – Altri
 
-1902
-
 47
-
-Paste alimentari, anche cotte o farcite (di carne o
-di altre sostanze) oppure altrimenti preparate,
-quali spaghetti, maccheroni, tagliatelle, lasagne,
 
 Fabbricazione:
 – a partire da materiali di qualsiasi voce, esclusi
@@ -2711,15 +2735,11 @@ di prodotti originari
 
 (3)
 
-1903
-1904
+1902
 
-1905
-
-48
-
-o
-
+Paste alimentari, anche cotte o farcite (di carne o
+di altre sostanze) oppure altrimenti preparate,
+quali spaghetti, maccheroni, tagliatelle, lasagne,
 gnocchi, ravioli, cannelloni; cuscus, anche
 preparato:
 – contenenti, in peso, 20 % o meno di carni, di Fabbricazione in cui tutti i cereali e i loro derivati
@@ -2751,12 +2771,13 @@ altrove
 – in cui il valore di tutti i materiali del capitolo 17
 utilizzati non ecceda il 30 % del prezzo franco
 fabbrica del prodotto
-Prodotti della panetteria, della pasticceria o della Fabbricazione a partire da materiali di qualsiasi voce,
-esclusi quelli del capitolo 11
-biscotteria, anche con aggiunta di cacao; ostie,
-capsule vuote dei tipi utilizzati per medicamenti,
-ostie per sigilli, paste in sfoglie essiccate di
-farina, di amido o di fecola e prodotti simili
+
+1903
+1904
+
+48
+
+o
 
 (4)
 
@@ -2776,6 +2797,17 @@ di prodotti originari
 (2)
 
 (3)
+
+1905
+
+Prodotti della panetteria, della pasticceria o della
+biscotteria, anche con aggiunta di cacao; ostie,
+capsule vuote dei tipi utilizzati per medicamenti,
+ostie per sigilli, paste in sfoglie essiccate di
+farina, di amido o di fecola e prodotti simili
+
+Fabbricazione a partire da materiali di qualsiasi voce,
+esclusi quelli del capitolo 11
 
 ex capitolo 20
 
@@ -2813,9 +2845,6 @@ ex 2008
 di alcole
 – Burro di arachidi; miscugli a base di cereali;
 cuori di palma; granturco
-– Altre, escluse le frutta (comprese le frutta a
-guscio) cotte ma non in acqua o al vapore,
-senza aggiunta di zuccheri, congelate
 
 49
 
@@ -2838,12 +2867,6 @@ guscio e semi oleosi originari delle voci 0801, 0802 e
 fabbrica del prodotto
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli della stessa voce del prodotto
-Fabbricazione:
-– a partire da materiali di qualsiasi voce, esclusi
-quelli della stessa voce del prodotto, e
-– in cui il valore di tutti i materiali del capitolo 17
-utilizzati non ecceda il 30 % del prezzo franco
-fabbrica del prodotto
 
 (4)
 
@@ -2864,12 +2887,9 @@ di prodotti originari
 
 (3)
 
-2009
-
-Succhi di frutta (compresi i mosti di uva) o di
-ortaggi e legumi, non fermentati, senza aggiunta
-di alcole, anche addizionati di zuccheri o di altri
-dolcificanti
+– Altre, escluse le frutta (comprese le frutta a
+guscio) cotte ma non in acqua o al vapore,
+senza aggiunta di zuccheri, congelate
 
 Fabbricazione:
 – a partire da materiali di qualsiasi voce, esclusi
@@ -2877,6 +2897,19 @@ quelli della stessa voce del prodotto, e
 – in cui il valore di tutti i materiali del capitolo 17
 utilizzati non ecceda il 30 % del prezzo franco
 fabbrica del prodotto
+Fabbricazione:
+– a partire da materiali di qualsiasi voce, esclusi
+quelli della stessa voce del prodotto, e
+– in cui il valore di tutti i materiali del capitolo 17
+utilizzati non ecceda il 30 % del prezzo franco
+fabbrica del prodotto
+
+2009
+
+Succhi di frutta (compresi i mosti di uva) o di
+ortaggi e legumi, non fermentati, senza aggiunta
+di alcole, anche addizionati di zuccheri o di altri
+dolcificanti
 
 ex Capitolo 21 Preparazioni alimentari diverse, esclusi:
 2101
@@ -2892,15 +2925,6 @@ Preparazioni per salse e salse preparate; condimenti composti; farina di senapa 
 – Preparazioni per salse e salse preparate;
 condimenti composti
 – Farina di senapa e senapa preparata:
-
-ex 2104
-
-Preparazioni per zuppe, minestre o brodi; zuppe,
-minestre o brodi, preparati
-
-2106
-
-Preparazioni alimentari non nominate né comprese altrove
 
 50
 
@@ -2919,12 +2943,6 @@ esclusi quelli della stessa voce del prodotto. Si
 possono tuttavia utilizzare farina di senapa o senapa
 preparata
 Produzione a partire da materiali di qualsiasi voce
-Fabbricazione a partire da materiali di qualsiasi voce,
-esclusi gli ortaggi o legumi preparati o conservati
-delle voci 2002–2005
-Fabbricazione:
-– a partire da materiali di qualsiasi voce, esclusi
-quelli della stessa voce del prodotto, e
 
 (4)
 
@@ -2945,20 +2963,34 @@ di prodotti originari
 
 (3)
 
-o
+ex 2104
 
+Preparazioni per zuppe, minestre o brodi; zuppe,
+minestre o brodi, preparati
+
+2106
+
+Preparazioni alimentari non nominate né comprese altrove
+
+Fabbricazione a partire da materiali di qualsiasi voce,
+esclusi gli ortaggi o legumi preparati o conservati
+delle voci 2002–2005
+Fabbricazione:
+– a partire da materiali di qualsiasi voce, esclusi
+quelli della stessa voce del prodotto, e
 – in cui il valore di tutti i materiali del capitolo 17
 utilizzati non ecceda il 30 % del prezzo franco
 fabbrica del prodotto
+
 ex Capitolo 22 Bevande, liquidi alcolici ed aceti, esclusi:
 
 2202
 
 2207
 
-2208
-
 51
+
+o
 
 Fabbricazione:
 – a partire da materiali di qualsiasi voce, esclusi
@@ -2986,13 +3018,6 @@ titolo
 – in cui tutta l’uva o i materiali derivati dall’uva
 utilizzati sono interamente ottenuti o in cui, se tutti
 gli altri materiali utilizzati sono già originari,
-l’arak può essere utilizzato in proporzione non
-superiore al 5 % in volume
-Alcole etilico non denaturato con titolo alcoloFabbricazione:
-metrico volumico inferiore a 80 % vol; acquaviti, – a partire da materiali di qualsiasi voce, esclusi
-liquori ed altre bevande contenenti alcole di
-quelli delle voci 2207 o 2208, e
-distillazione
 
 (4)
 
@@ -3013,13 +3038,21 @@ di prodotti originari
 
 (3)
 
-o
+2208
 
+l’arak può essere utilizzato in proporzione non
+superiore al 5 % in volume
+Alcole etilico non denaturato con titolo alcoloFabbricazione:
+metrico volumico inferiore a 80 % vol; acquaviti, – a partire da materiali di qualsiasi voce, esclusi
+liquori ed altre bevande contenenti alcole di
+quelli delle voci 2207 o 2208, e
+distillazione
 – in cui tutta l’uva o i materiali derivati dall’uva
 utilizzati sono interamente ottenuti o in cui, se tutti
 gli altri materiali utilizzati sono già originari,
 l’arak può essere utilizzato in proporzione non
 superiore al 5 % in volume
+
 ex Capitolo 23 Residui e cascami delle industrie alimentari;
 alimenti preparati per gli animali; esclusi:
 ex 2301
@@ -3035,17 +3068,10 @@ ex 2306
 Panelli e altri residui solidi dell’estrazione
 dell’olio di oliva, con tenore di olio d’oliva
 superiore a 3 %
-2309
-Preparazioni dei tipi utilizzati per
-l’alimentazione degli animali
-
-ex Capitolo 24 Tabacchi e succedanei del tabacco lavorati;
-esclusi:
-2402
-Sigari (compresi i sigari spuntati), sigaretti e
-sigarette, di tabacco o di succedanei del tabacco
 
 52
+
+o
 
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli della stessa voce del prodotto
@@ -3055,16 +3081,6 @@ Fabbricazione in cui tutto il granturco utilizzato è
 interamente ottenuto
 Fabbricazione in cui tutti le olive utilizzate sono
 interamente ottenute
-Fabbricazione in cui:
-– tutti i cereali, lo zucchero, i melassi, le carni e il
-latte utilizzati sono originari, e
-– tutti i materiali del capitolo 3 utilizzati sono
-interamente ottenuti
-Fabbricazione in cui tutti i materiali del capitolo 24
-utilizzati sono interamente ottenuti
-Fabbricazione in cui almeno il 70 % in peso dei
-tabacchi greggi o non lavorati o dei cascami di
-tabacco della voce 2401 utilizzati sono originari
 
 (4)
 
@@ -3085,13 +3101,35 @@ di prodotti originari
 
 (3)
 
-ex 2403
+2309
 
-Tabacco da fumo
+Preparazioni dei tipi utilizzati per
+l’alimentazione degli animali
 
+Fabbricazione in cui:
+– tutti i cereali, lo zucchero, i melassi, le carni e il
+latte utilizzati sono originari, e
+– tutti i materiali del capitolo 3 utilizzati sono
+interamente ottenuti
+
+ex Capitolo 24 Tabacchi e succedanei del tabacco lavorati;
+esclusi:
+2402
+Sigari (compresi i sigari spuntati), sigaretti e
+sigarette, di tabacco o di succedanei del tabacco
+
+Fabbricazione in cui tutti i materiali del capitolo 24
+utilizzati sono interamente ottenuti
 Fabbricazione in cui almeno il 70 % in peso dei
 tabacchi greggi o non lavorati o dei cascami di
 tabacco della voce 2401 utilizzati sono originari
+Fabbricazione in cui almeno il 70 % in peso dei
+tabacchi greggi o non lavorati o dei cascami di
+tabacco della voce 2401 utilizzati sono originari
+
+ex 2403
+
+Tabacco da fumo
 
 ex Capitolo 25 Sale; zolfo; terre e pietre; gessi, calce e cementi;
 esclusi
@@ -3110,19 +3148,8 @@ forma quadrata o rettangolare, di spessore uguale
 o inferiore a 25 cm
 ex 2518
 Dolomite calcinata
-ex 2519
-Carbonato di magnesio naturale (magnesite),
-frantumato, riposto in recipienti ermetici, e
-ossido di magnesio, anche puro, diverso dalla
-magnesia fusa elettricamente o dalla magnesia
-calcinata a morte (sinterizzata)
-ex 2520
-Gessi specialmente preparati per l’odontoiatria
-ex 2524
 
 53
-
-Fibre di amianto naturali
 
 o
 
@@ -3136,15 +3163,6 @@ Segamento, o altra operazione di taglio, della pietra
 (anche precedentemente segata) di spessore superiore
 a 25 cm
 Calcinazione della dolomite non calcinata
-Fabbricazione a partire da materiali di qualsiasi voce,
-esclusi quelli della stessa voce del prodotto. Tuttavia,
-il carbonato di magnesio naturale (magnesite) può
-essere utilizzato.
-Fabbricazione in cui il valore di tutti i materiali
-utilizzati non ecceda il 50 % del prezzo franco
-fabbrica del prodotto
-Fabbricazione a partire dal minerale di amianto
-(concentrato di asbesto)
 
 (4)
 
@@ -3165,21 +3183,44 @@ di prodotti originari
 
 (3)
 
+ex 2519
+
+Carbonato di magnesio naturale (magnesite),
+frantumato, riposto in recipienti ermetici, e
+ossido di magnesio, anche puro, diverso dalla
+magnesia fusa elettricamente o dalla magnesia
+calcinata a morte (sinterizzata)
+
+Fabbricazione a partire da materiali di qualsiasi voce,
+esclusi quelli della stessa voce del prodotto. Tuttavia,
+il carbonato di magnesio naturale (magnesite) può
+essere utilizzato.
+
+ex 2520
+
+Gessi specialmente preparati per l’odontoiatria
+
+ex 2524
+
+Fibre di amianto naturali
+
 ex 2525
 ex 2530
 
 Mica in polvere
 Terre coloranti, calcinate o polverizzate
 
+Fabbricazione in cui il valore di tutti i materiali
+utilizzati non ecceda il 50 % del prezzo franco
+fabbrica del prodotto
+Fabbricazione a partire dal minerale di amianto
+(concentrato di asbesto)
 Triturazione della mica o dei cascami di mica
 Calcinazione o triturazione di terre coloranti
 
 Capitolo 26
 
 Minerali, scorie e ceneri
-
-Fabbricazione a partire da materiali di qualsiasi voce,
-esclusi quelli della stessa voce del prodotto
 
 ex Capitolo 27 Combustibili minerali, oli minerali e prodotti
 della loro distillazione; sostanze bituminose; cere
@@ -3192,8 +3233,6 @@ catrami di carbon fossile ottenuti ad alta temperatura, distillanti più del 65 
 fino a 250 °C (comprese le miscele di benzine e
 di benzolo), destinati ad essere utilizzati come
 carburanti o come combustibili
-ex 2709
-2710
 
 54
 
@@ -3201,24 +3240,12 @@ o
 
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli della stessa voce del prodotto
-
+Fabbricazione a partire da materiali di qualsiasi voce,
+esclusi quelli della stessa voce del prodotto
 Operazioni di raffinazione e/o uno o diversi trattamenti specifici(1)
 o
 Altre operazioni in cui tutti i materiali utilizzati
 devono essere classificati in una voce diversa da
-quella del prodotto. Tuttavia, materiali della stessa
-voce del prodotto possono essere utilizzati a condizione che il loro valore totale non ecceda il 50 % del
-prezzo franco fabbrica del prodotto
-Oli greggi di minerali bituminosi
-Distillazione pirogenica dei minerali bituminosi
-Oli di petrolio o di minerali bituminosi, diversi
-Operazioni di raffinazione e/o uno o diversi trattadagli oli greggi; preparazioni non nominate né
-menti specifici(2)
-comprese altrove, contenenti, in peso, 70 % o più o
-di oli di petrolio o di minerali bituminosi e delle Altre operazioni in cui tutti i materiali utilizzati
-quali tali oli costituiscono il componente base;
-devono essere classificati in una voce diversa da
-residui di oli
 quella del prodotto. Tuttavia, materiali della stessa
 voce del prodotto possono essere utilizzati a condizione che il loro valore totale non ecceda il 50 % del
 prezzo franco fabbrica del prodotto
@@ -3242,6 +3269,17 @@ di prodotti originari
 
 (3)
 
+ex 2709
+2710
+
+Oli greggi di minerali bituminosi
+Oli di petrolio o di minerali bituminosi, diversi
+dagli oli greggi; preparazioni non nominate né
+comprese altrove, contenenti, in peso, 70 % o più
+di oli di petrolio o di minerali bituminosi e delle
+quali tali oli costituiscono il componente base;
+residui di oli
+
 2711
 
 Gas di petrolio ed altri idrocarburi gassosi
@@ -3253,15 +3291,7 @@ di torba, altre cere minerali e prodotti simili
 ottenuti per sintesi o con altri procedimenti,
 anche colorati
 
-2713
-
-Coke di petrolio, bitume di petrolio ed altri
-residui degli oli di petrolio o di minerali bituminosi
-
-2714
-
-Bitumi ed asfalti, naturali; scisti e sabbie bituminosi; asfaltiti e rocce asfaltiche
-
+Distillazione pirogenica dei minerali bituminosi
 Operazioni di raffinazione e/o uno o diversi trattamenti specifici(2)
 o
 Altre operazioni in cui tutti i materiali utilizzati
@@ -3276,15 +3306,13 @@ devono essere classificati in una voce diversa da
 quella del prodotto. Tuttavia, materiali della stessa
 voce del prodotto possono essere utilizzati a condizione che il loro valore totale non ecceda il 50 % del
 prezzo franco fabbrica del prodotto
-Operazioni di raffinazione e/o uno o diversi trattamenti specifici(1)
+Operazioni di raffinazione e/o uno o diversi trattamenti specifici(2)
 o
 Altre operazioni in cui tutti i materiali utilizzati
 devono essere classificati in una voce diversa da
 quella del prodotto. Tuttavia, materiali della stessa
 voce del prodotto possono essere utilizzati a condizione che il loro valore totale non ecceda il 50 % del
 prezzo franco fabbrica del prodotto
-Operazioni di raffinazione e/o uno o diversi trattamenti specifici(1)
-o
 
 55
 
@@ -3309,10 +3337,28 @@ di prodotti originari
 
 (3)
 
+2713
+
+Coke di petrolio, bitume di petrolio ed altri residui degli oli di petrolio o di minerali bituminosi
+
+2714
+
 2715
 
-(4)
+56
 
+o
+
+Operazioni di raffinazione e/o uno o diversi trattamenti specifici(1)
+o
+Altre operazioni in cui tutti i materiali utilizzati
+devono essere classificati in una voce diversa da
+quella del prodotto. Tuttavia, materiali della stessa
+voce del prodotto possono essere utilizzati a condizione che il loro valore totale non ecceda il 50 % del
+prezzo franco fabbrica del prodotto
+Bitumi ed asfalti, naturali; scisti e sabbie bitumi- Operazioni di raffinazione e/o uno o diversi trattanosi; asfaltiti e rocce asfaltiche
+menti specifici(1)
+o
 Altre operazioni in cui tutti i materiali utilizzati
 devono essere classificati in una voce diversa da
 quella del prodotto. Tuttavia, materiali della stessa
@@ -3328,40 +3374,7 @@ quella del prodotto. Tuttavia, materiali della stessa
 voce del prodotto possono essere utilizzati a condizione che il loro valore totale non ecceda il 50 % del
 prezzo franco fabbrica del prodotto
 
-ex Capitolo 28 Prodotti chimici inorganici; composti inorganici
-od organici di metalli preziosi, di elementi
-radioattivi, di metalli delle terre rare o di isotopi,
-esclusi:
-ex 2805
-
-«Mischmetall»
-
-ex 2811
-
-Triossido di zolfo
-
-56
-
-o
-
-Fabbricazione a partire da materiali di qualsiasi voce,
-esclusi quelli della stessa voce del prodotto. Tuttavia,
-materiali della stessa voce del prodotto possono
-essere utilizzati a condizione che il loro valore totale
-non ecceda il 20 % del prezzo franco fabbrica del
-prodotto
-Fabbricazione per trattamento termico o elettrolitico
-in cui il valore di tutti i materiali utilizzati non ecceda
-il 50 % del prezzo franco fabbrica del prodotto
-Fabbricazione a partire da diossido di zolfo
-
-Fabbricazione in cui il valore di tutti i
-materiali utilizzati non ecceda il 40 %
-del prezzo franco fabbrica del prodotto
-
-Fabbricazione in cui il valore di tutti i
-materiali utilizzati non ecceda il 40 %
-del prezzo franco fabbrica del prodotto
+(4)
 
 0.946.31
 
@@ -3380,6 +3393,18 @@ di prodotti originari
 
 (3)
 
+ex Capitolo 28 Prodotti chimici inorganici; composti inorganici
+od organici di metalli preziosi, di elementi
+radioattivi, di metalli delle terre rare o di isotopi,
+esclusi:
+ex 2805
+
+«Mischmetall»
+
+ex 2811
+
+Triossido di zolfo
+
 ex 2833
 
 Solfato di alluminio
@@ -3388,17 +3413,37 @@ ex 2840
 
 Perborato di sodio
 
+ex 2852
+
+57
+
+o
+
+Fabbricazione a partire da materiali di qualsiasi voce,
+esclusi quelli della stessa voce del prodotto. Tuttavia,
+materiali della stessa voce del prodotto possono
+essere utilizzati a condizione che il loro valore totale
+non ecceda il 20 % del prezzo franco fabbrica del
+prodotto
+Fabbricazione per trattamento termico o elettrolitico
+in cui il valore di tutti i materiali utilizzati non ecceda
+il 50 % del prezzo franco fabbrica del prodotto
+Fabbricazione a partire da diossido di zolfo
 Fabbricazione in cui il valore di tutti i materiali
 utilizzati non ecceda il 50 % del prezzo franco
 fabbrica del prodotto
 Fabbricazione a partire da tetraborato di disodio
 pentaidrato
 
-ex 2852
-
-57
-
 (4)
+
+Fabbricazione in cui il valore di tutti i
+materiali utilizzati non ecceda il 40 %
+del prezzo franco fabbrica del prodotto
+
+Fabbricazione in cui il valore di tutti i
+materiali utilizzati non ecceda il 40 %
+del prezzo franco fabbrica del prodotto
 
 Fabbricazione in cui il valore di tutti i
 materiali utilizzati non ecceda il 40 %
@@ -3416,30 +3461,6 @@ composti eterociclici
 del prezzo franco fabbrica del prodotto
 20 % del prezzo franco fabbrica del prodotto
 
-ex Capitolo 29 Prodotti chimici organici, esclusi:
-
-ex 2901
-
-o
-
-Idrocarburi aciclici utilizzati come carburanti o
-come combustibili
-
-Fabbricazione a partire da materiali di qualsiasi voce, Fabbricazione in cui il valore di tutti i
-esclusi quelli della stessa voce del prodotto. Tuttavia, materiali utilizzati non ecceda il 40 %
-del prezzo franco fabbrica del prodotto
-materiali della stessa voce del prodotto possono
-essere utilizzati a condizione che il loro valore totale
-non ecceda il 20 % del prezzo franco fabbrica del
-prodotto
-Operazioni di raffinazione e/o uno o diversi trattamenti specifici(1)
-o
-Altre operazioni in cui tutti i materiali utilizzati
-devono essere classificati in una voce diversa da
-quella del prodotto. Tuttavia, materiali della stessa
-voce del prodotto possono essere utilizzati a condizione che il loro valore totale non ecceda il 50 % del
-prezzo franco fabbrica del prodotto
-
 0.946.31
 
 Commercio con l’estero
@@ -3457,6 +3478,13 @@ di prodotti originari
 
 (3)
 
+ex Capitolo 29 Prodotti chimici organici, esclusi:
+
+ex 2901
+
+Idrocarburi aciclici utilizzati come carburanti o
+come combustibili
+
 ex 2902
 
 Cicloparaffinici e cicloolefinici (diversi dagli
@@ -3468,16 +3496,23 @@ ex 2905
 Alcolati metallici di alcoli di questa voce e di
 etanolo
 
-2915
+58
 
-Acidi monocarbossilici aciclici saturi e loro
-anidridi, alogenuri, perossidi e perossiacidi; loro
-derivati alogenati, solfonati, nitrati o nitrosi
+o
 
-ex 2932
-
-– Eteri interni e loro derivati alogenati, solfonati, nitrati o nitrosi
-
+Fabbricazione a partire da materiali di qualsiasi voce,
+esclusi quelli della stessa voce del prodotto. Tuttavia,
+materiali della stessa voce del prodotto possono
+essere utilizzati a condizione che il loro valore totale
+non ecceda il 20 % del prezzo franco fabbrica del
+prodotto
+Operazioni di raffinazione e/o uno o diversi trattamenti specifici(1)
+o
+Altre operazioni in cui tutti i materiali utilizzati
+devono essere classificati in una voce diversa da
+quella del prodotto. Tuttavia, materiali della stessa
+voce del prodotto possono essere utilizzati a condizione che il loro valore totale non ecceda il 50 % del
+prezzo franco fabbrica del prodotto
 Operazioni di raffinazione e/o uno o diversi trattamenti specifici(1)
 o
 Altre operazioni in cui tutti i materiali utilizzati
@@ -3490,47 +3525,16 @@ inclusi altri materiali della voce 2905. Si possono
 tuttavia utilizzare gli alcolati metallici di questa voce
 purché il loro valore non ecceda il 20 % del prezzo
 franco fabbrica del prodotto.
-Fabbricazione a partire da materiali di qualsiasi voce.
-Tuttavia, il valore di tutti i materiali delle voci 2915
-e 2916 utilizzati non deve eccedere il 20 % del prezzo
-franco fabbrica del prodotto
-Fabbricazione a partire da materiali di qualsiasi voce.
-Tuttavia, il valore di tutti i materiali della voce 2909
-utilizzati non deve eccedere il 20 % del prezzo franco
-fabbrica del prodotto
-Produzione a partire da materiali di qualsiasi voce
-
-– Acetali ciclici ed emiacetali interni; loro
-derivati alogenati, solfonati, nitrati o nitrosi
-2933
-
-58
-
-Composti eterociclici con uno o più eteroatomi
-di solo azoto
-
-o
 
 (4)
 
 Fabbricazione in cui il valore di tutti i
 materiali utilizzati non ecceda il 40 %
 del prezzo franco fabbrica del prodotto
-Fabbricazione in cui il valore di tutti i
-materiali utilizzati non ecceda il 40 %
-del prezzo franco fabbrica del prodotto
-Fabbricazione in cui il valore di tutti i
-materiali utilizzati non ecceda il 40 %
-del prezzo franco fabbrica del prodotto
 
 Fabbricazione in cui il valore di tutti i
 materiali utilizzati non ecceda il 40 %
 del prezzo franco fabbrica del prodotto
-Fabbricazione a partire da materiali di qualsiasi voce. Fabbricazione in cui il valore di tutti i
-materiali utilizzati non ecceda il 40 %
-Tuttavia, il valore di tutti i materiali delle voci 2932
-e 2933 utilizzati non deve eccedere il 20 % del prezzo del prezzo franco fabbrica del prodotto
-franco fabbrica del prodotto
 
 0.946.31
 
@@ -3549,8 +3553,54 @@ di prodotti originari
 
 (3)
 
+2915
+
+Acidi monocarbossilici aciclici saturi e loro
+anidridi, alogenuri, perossidi e perossiacidi; loro
+derivati alogenati, solfonati, nitrati o nitrosi
+
+ex 2932
+
+– Eteri interni e loro derivati alogenati, solfonati, nitrati o nitrosi
+
+Fabbricazione a partire da materiali di qualsiasi voce.
+Tuttavia, il valore di tutti i materiali delle voci 2915
+e 2916 utilizzati non deve eccedere il 20 % del prezzo
+franco fabbrica del prodotto
+Fabbricazione a partire da materiali di qualsiasi voce.
+Tuttavia, il valore di tutti i materiali della voce 2909
+utilizzati non deve eccedere il 20 % del prezzo franco
+fabbrica del prodotto
+Produzione a partire da materiali di qualsiasi voce
+
+– Acetali ciclici ed emiacetali interni; loro
+derivati alogenati, solfonati, nitrati o nitrosi
+
+2933
+
 2934
 
+ex 2939
+
+(4)
+
+Fabbricazione in cui il valore di tutti i
+materiali utilizzati non ecceda il 40 %
+del prezzo franco fabbrica del prodotto
+Fabbricazione in cui il valore di tutti i
+materiali utilizzati non ecceda il 40 %
+del prezzo franco fabbrica del prodotto
+
+Fabbricazione in cui il valore di tutti i
+materiali utilizzati non ecceda il 40 %
+del prezzo franco fabbrica del prodotto
+Composti eterociclici con uno o più eteroatomi
+Fabbricazione a partire da materiali di qualsiasi voce. Fabbricazione in cui il valore di tutti i
+materiali utilizzati non ecceda il 40 %
+di solo azoto
+Tuttavia, il valore di tutti i materiali delle voci 2932
+e 2933 utilizzati non deve eccedere il 20 % del prezzo del prezzo franco fabbrica del prodotto
+franco fabbrica del prodotto
 Acidi nucleici e loro sali, di costituzione chimica Fabbricazione a partire da materiali di qualsiasi voce. Fabbricazione in cui il valore di tutti i
 definita o no; altri composti eterociclici
 Tuttavia, il valore di tutti i materiali delle voci 2932, materiali utilizzati non ecceda il 40 %
@@ -3562,9 +3612,35 @@ peso, 50 % o più di alcaloidi
 utilizzati non ecceda il 50 % del prezzo franco
 fabbrica del prodotto
 
-ex 2939
-
 ex Capitolo 30 Prodotti farmaceutici, esclusi:
+
+59
+
+o
+
+Fabbricazione a partire da materiali di qualsiasi voce,
+esclusi quelli della stessa voce del prodotto. Tuttavia,
+materiali della stessa voce del prodotto possono
+essere utilizzati a condizione che il loro valore totale
+non ecceda il 20 % del prezzo franco fabbrica del
+prodotto
+
+0.946.31
+
+Commercio con l’estero
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
+di prodotti originari
+
+(1)
+
+(2)
+
+(3)
 
 3002
 
@@ -3580,68 +3656,14 @@ condizionati per la vendita al minuto
 – Altri
 – Sangue umano
 
-59
-
-o
-
-Fabbricazione a partire da materiali di qualsiasi voce,
-esclusi quelli della stessa voce del prodotto. Tuttavia,
-materiali della stessa voce del prodotto possono
-essere utilizzati a condizione che il loro valore totale
-non ecceda il 20 % del prezzo franco fabbrica del
-prodotto
-
-Fabbricazione a partire da materiali di qualsiasi voce,
-inclusi altri materiali della voce 3002. Possono
-tuttavia essere utilizzati materiali corrispondenti alla
-stessa designazione del prodotto purché il loro valore
-totale non ecceda il 20 % del prezzo franco fabbrica
-del prodotto.
-Fabbricazione a partire da materiali di qualsiasi voce,
-inclusi altri materiali della voce 3002. Possono
-tuttavia essere utilizzati materiali corrispondenti alla
-
-(4)
-
-0.946.31
-
-Commercio con l’estero
-
-Voce SA
-
-Designazione delle merci
-
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
-
-(1)
-
-(2)
-
-(3)
-
 – Sangue animale preparato per usi terapeutici o profilattici
 
 – Frazioni di sangue diverse da sieri specifici, emoglobina, globuline del sangue e siero-globuline
 
-– Emoglobina, globuline del sangue e sieroglobuline
-
-– Altri
-
-3003 e 3004
-
 60
-
-Medicamenti (esclusi i prodotti delle voci 3002,
-3005 o 3006):
-– ottenuti a partire da amicacina della voce
-2941
 
 o
 
-stessa designazione del prodotto purché il loro valore
-totale non ecceda il 20 % del prezzo franco fabbrica
-del prodotto.
 Fabbricazione a partire da materiali di qualsiasi voce,
 inclusi altri materiali della voce 3002. Possono
 tuttavia essere utilizzati materiali corrispondenti alla
@@ -3666,9 +3688,6 @@ tuttavia essere utilizzati materiali corrispondenti alla
 stessa designazione del prodotto purché il loro valore
 totale non ecceda il 20 % del prezzo franco fabbrica
 del prodotto.
-Fabbricazione a partire da materiali di qualsiasi voce,
-esclusi quelli della stessa voce del prodotto. Tuttavia,
-materiali delle voci 3003 e 3004 possono essere
 
 (4)
 
@@ -3689,25 +3708,40 @@ di prodotti originari
 
 (3)
 
+3003 e 3004
+
+– Emoglobina, globuline del sangue e sieroglobuline
+
+Fabbricazione a partire da materiali di qualsiasi voce,
+inclusi altri materiali della voce 3002. Possono
+tuttavia essere utilizzati materiali corrispondenti alla
+stessa designazione del prodotto purché il loro valore
+totale non ecceda il 20 % del prezzo franco fabbrica
+del prodotto.
+
 – Altri
 
-ex 3006
+Fabbricazione a partire da materiali di qualsiasi voce,
+inclusi altri materiali della voce 3002. Possono
+tuttavia essere utilizzati materiali corrispondenti alla
+stessa designazione del prodotto purché il loro valore
+totale non ecceda il 20 % del prezzo franco fabbrica
+del prodotto.
 
-– Rifiuti farmaceutici di cui alla nota 4 k) di
-questo capitolo
-– Barriere antiaderenziali sterili per la chirurgia
-o l’odontoiatria, riassorbibili o non riassorbibili
-– di plastica
-– in tessuto
+Medicamenti (esclusi i prodotti delle voci 3002,
+3005 o 3006):
+– ottenuti a partire da amicacina della voce
+2941
 
-– Dispositivi per stomia
+– Altri
 
 61
 
 o
 
-(4)
-
+Fabbricazione a partire da materiali di qualsiasi voce,
+esclusi quelli della stessa voce del prodotto. Tuttavia,
+materiali delle voci 3003 e 3004 possono essere
 utilizzati a condizione che il loro valore totale non
 ecceda il 20 % del prezzo franco fabbrica del prodotto
 Fabbricazione:
@@ -3716,8 +3750,50 @@ quelli della stessa voce del prodotto. Tuttavia, materiali delle voci 3003 o 300
 ecceda il 20 % del prezzo franco fabbrica del prodotto, e
 - in cui il valore di tutti i materiali utilizzati non
 ecceda il 50 % del prezzo franco fabbrica del prodotto
+
+(4)
+
+0.946.31
+
+Commercio con l’estero
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
+di prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
+ex 3006
+
+– Rifiuti farmaceutici di cui alla nota 4 k) di
+questo capitolo
+– Barriere antiaderenziali sterili per la chirurgia
+o l’odontoiatria, riassorbibili o non riassorbibili
+– di plastica
+
 L’origine del prodotto nella sua classificazione
 originaria deve essere conservata
+
+– in tessuto
+
+– Dispositivi per stomia
+
+ex capitolo 31
+
+ex 3105
+
+62
+
+Concimi, esclusi:
+
+o
 
 Fabbricazione in cui il valore di tutti i materiali del
 capitolo 39 utilizzati non ecceda il 20 % del prezzo
@@ -3733,8 +3809,125 @@ Fabbricazione in cui il valore di tutti i materiali
 utilizzati non ecceda il 50 % del prezzo franco
 fabbrica del prodotto
 
+Fabbricazione a partire da materiali di qualsiasi voce,
+esclusi quelli della stessa voce del prodotto. Tuttavia,
+materiali della stessa voce del prodotto possono essere
+utilizzati a condizione che il loro valore totale non
+ecceda il 20 % del prezzo franco fabbrica del prodotto
+Concimi minerali o chimici contenenti due o tre Fabbricazione:
+degli elementi fertilizzanti: azoto, fosforo e
+– a partire da materiali di qualsiasi voce, esclusi
+potassio; altri concimi; prodotti di questo capitoquelli della stessa voce del prodotto. Tuttavia, malo presentati sia in tavolette o forme simili, sia in
+teriali della stessa voce del prodotto possono esseimballaggi di un peso lordo inferiore o uguale a
+re utilizzati a condizione che il loro valore totale
+10 kg, esclusi i seguenti prodotti:
+non ecceda il 20 % del prezzo franco fabbrica del
+– nitrato di sodio
+prodotto, e
+
+(4)
+
 Fabbricazione in cui il valore di tutti i
 materiali utilizzati non ecceda il 25 %
+del prezzo franco fabbrica del prodotto
+
+Fabbricazione in cui il valore di tutti i
+materiali utilizzati non ecceda il 40 %
+del prezzo franco fabbrica del prodotto
+Fabbricazione in cui il valore di tutti i
+materiali utilizzati non ecceda il 40 %
+del prezzo franco fabbrica del prodotto
+
+0.946.31
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
+di prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
+– calciocianamide
+– solfato di potassio
+– solfato di potassio e di magnesio
+
+– in cui il valore di tutti i materiali utilizzati non
+ecceda il 50 % del prezzo franco fabbrica del prodotto
+
+ex Capitolo 32 Estratti per concia o per tinta; tannini e loro
+derivati; pigmenti e altre sostanze coloranti;
+pitture e vernici; mastici; inchiostri; esclusi:
+
+o
+
+(4)
+
+Fabbricazione a partire da materiali di qualsiasi voce,
+esclusi quelli della stessa voce del prodotto. Tuttavia,
+materiali della stessa voce del prodotto possono
+essere utilizzati a condizione che il loro valore totale
+non ecceda il 20 % del prezzo franco fabbrica del
+prodotto
+Fabbricazione a partire da estratti per concia di
+origine vegetale
+
+Fabbricazione in cui il valore di tutti i
+materiali utilizzati non ecceda il 40 %
+del prezzo franco fabbrica del prodotto
+
+ex Capitolo 33 Oli essenziali e resinoidi; prodotti per profumeria Fabbricazione a partire da materiali di qualsiasi voce,
+o per toletta preparati e preparazioni cosmetiche, esclusi quelli della stessa voce del prodotto. Tuttavia,
+esclusi:
+materiali della stessa voce del prodotto possono
+essere utilizzati a condizione che il loro valore totale
+non ecceda il 20 % del prezzo franco fabbrica del
+prodotto
+3301
+Oli essenziali (deterpenati o no) compresi quelli Fabbricazione a partire da materiali di qualsiasi voce,
+detti «concreti» o «assoluti»; resinoidi; oloresine compresi i materiali di un «gruppo»(4) diverso di
+d’estrazione; soluzioni concentrate di oli essenquesta stessa voce. Tuttavia, materiali dello stesso
+ziali nei grassi, negli oli fissi, nelle cere o nei
+gruppo del prodotto possono essere utilizzati a
+prodotti analoghi, ottenute per «enfleurage» o
+condizione che il loro valore totale non ecceda il
+macerazione; sottoprodotti terpenici residuali
+20 % del prezzo franco fabbrica del prodotto
+
+Fabbricazione in cui il valore di tutti i
+materiali utilizzati non ecceda il 40 %
+del prezzo franco fabbrica del prodotto
+
+ex 3201
+
+Tannini e loro sali, eteri, esteri e altri derivati
+
+3205
+
+Lacche coloranti; preparazioni a base di lacche
+coloranti, previste nella nota 3 di questo capitolo(3)
+
+63
+
+Fabbricazione in cui il valore di tutti i
+materiali utilizzati non ecceda il 40 %
+del prezzo franco fabbrica del prodotto
+Fabbricazione a partire da materiali di qualsiasi voce, Fabbricazione in cui il valore di tutti i
+esclusi quelli delle voci 3203, 3204 e 3205. Tuttavia, materiali utilizzati non ecceda il 40 %
+materiali della voce 3205 possono essere utilizzati a
+del prezzo franco fabbrica del prodotto
+condizione che il loro valore totale non ecceda il
+20 % del prezzo franco fabbrica del prodotto.
+
+Fabbricazione in cui il valore di tutti i
+materiali utilizzati non ecceda il 40 %
 del prezzo franco fabbrica del prodotto
 
 0.946.31
@@ -3754,118 +3947,10 @@ di prodotti originari
 
 (3)
 
-ex capitolo 31
-
-Concimi, esclusi:
-
-ex 3105
-
-Fabbricazione a partire da materiali di qualsiasi voce,
-esclusi quelli della stessa voce del prodotto. Tuttavia,
-materiali della stessa voce del prodotto possono essere
-utilizzati a condizione che il loro valore totale non
-ecceda il 20 % del prezzo franco fabbrica del prodotto
-Concimi minerali o chimici contenenti due o tre Fabbricazione:
-– a partire da materiali di qualsiasi voce, esclusi
-degli elementi fertilizzanti: azoto, fosforo e
-quelli della stessa voce del prodotto. Tuttavia, mapotassio; altri concimi; prodotti di questo capitoteriali della stessa voce del prodotto possono esselo presentati sia in tavolette o forme simili, sia in
-re utilizzati a condizione che il loro valore totale
-imballaggi di un peso lordo inferiore o uguale a
-non ecceda il 20 % del prezzo franco fabbrica del
-10 kg, esclusi i seguenti prodotti:
-prodotto, e
-– nitrato di sodio
-– in cui il valore di tutti i materiali utilizzati non
-– calciocianamide
-ecceda il 50 % del prezzo franco fabbrica del pro– solfato di potassio
-– solfato di potassio e di magnesio
-dotto
-
-ex Capitolo 32 Estratti per concia o per tinta; tannini e loro
-derivati; pigmenti e altre sostanze coloranti;
-pitture e vernici; mastici; inchiostri; esclusi:
-
-ex 3201
-
-Tannini e loro sali, eteri, esteri e altri derivati
-
-3205
-
-Lacche coloranti; preparazioni a base di lacche
-coloranti, previste nella nota 3 di questo capitolo(3)
-
-62
-
 o
-
-Fabbricazione a partire da materiali di qualsiasi voce,
-esclusi quelli della stessa voce del prodotto. Tuttavia,
-materiali della stessa voce del prodotto possono
-essere utilizzati a condizione che il loro valore totale
-non ecceda il 20 % del prezzo franco fabbrica del
-prodotto
-Fabbricazione a partire da estratti per concia di
-origine vegetale
 
 (4)
 
-Fabbricazione in cui il valore di tutti i
-materiali utilizzati non ecceda il 40 %
-del prezzo franco fabbrica del prodotto
-Fabbricazione in cui il valore di tutti i
-materiali utilizzati non ecceda il 40 %
-del prezzo franco fabbrica del prodotto
-
-Fabbricazione in cui il valore di tutti i
-materiali utilizzati non ecceda il 40 %
-del prezzo franco fabbrica del prodotto
-
-Fabbricazione in cui il valore di tutti i
-materiali utilizzati non ecceda il 40 %
-del prezzo franco fabbrica del prodotto
-Fabbricazione a partire da materiali di qualsiasi voce, Fabbricazione in cui il valore di tutti i
-esclusi quelli delle voci 3203, 3204 e 3205. Tuttavia, materiali utilizzati non ecceda il 40 %
-del prezzo franco fabbrica del prodotto
-materiali della voce 3205 possono essere utilizzati a
-condizione che il loro valore totale non ecceda il
-20 % del prezzo franco fabbrica del prodotto.
-
-0.946.31
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
-
-Voce SA
-
-Designazione delle merci
-
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
-
-(1)
-
-(2)
-
-(3)
-
-o
-
-ex Capitolo 33 Oli essenziali e resinoidi; prodotti per profumeria Fabbricazione a partire da materiali di qualsiasi voce,
-o per toletta preparati e preparazioni cosmetiche, esclusi quelli della stessa voce del prodotto. Tuttavia,
-esclusi:
-materiali della stessa voce del prodotto possono
-essere utilizzati a condizione che il loro valore totale
-non ecceda il 20 % del prezzo franco fabbrica del
-prodotto
-3301
-Oli essenziali (deterpenati o no) compresi quelli Fabbricazione a partire da materiali di qualsiasi voce,
-detti «concreti» o «assoluti»; resinoidi; oloresine compresi i materiali di un «gruppo»(4) diverso di
-questa stessa voce. Tuttavia, materiali dello stesso
-d’estrazione; soluzioni concentrate di oli essenziali nei grassi, negli oli fissi, nelle cere o nei
-gruppo del prodotto possono essere utilizzati a
-condizione che il loro valore totale non ecceda il
-prodotti analoghi, ottenute per «enfleurage» o
-macerazione; sottoprodotti terpenici residuali
-20 % del prezzo franco fabbrica del prodotto
 della deterpenazione degli oli essenziali; acque
 distillate aromatiche e soluzioni acquose di oli
 essenziali
@@ -3879,17 +3964,15 @@ Preparazioni lubrificanti contenenti meno di
 70 % in peso di oli di petrolio o di minerali
 bituminosi
 
-63
+3404
 
-(4)
+Cere artificiali e cere preparate:
+– a base di paraffina, di cere di petrolio o di
+minerali bituminosi, di residui paraffinici
 
-Fabbricazione in cui il valore di tutti i
-materiali utilizzati non ecceda il 40 %
-del prezzo franco fabbrica del prodotto
+– altre
 
-Fabbricazione in cui il valore di tutti i
-materiali utilizzati non ecceda il 40 %
-del prezzo franco fabbrica del prodotto
+64
 
 Fabbricazione a partire da materiali di qualsiasi voce, Fabbricazione in cui il valore di tutti i
 esclusi quelli della stessa voce del prodotto. Tuttavia, materiali utilizzati non ecceda il 40 %
@@ -3905,49 +3988,6 @@ devono essere classificati in una voce diversa da
 quella del prodotto. Tuttavia, materiali della stessa
 voce del prodotto possono essere utilizzati a condizione che il loro valore totale non ecceda il 50 % del
 prezzo franco fabbrica del prodotto
-
-0.946.31
-
-Commercio con l’estero
-
-Voce SA
-
-Designazione delle merci
-
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
-
-(1)
-
-(2)
-
-(3)
-
-3404
-
-Cere artificiali e cere preparate:
-– a base di paraffina, di cere di petrolio o di
-minerali bituminosi, di residui paraffinici
-
-– altre
-
-ex Capitolo 35 Sostanze albuminoidi; prodotti a base di amidi o
-di fecole modificati; colle; enzimi; esclusi:
-
-3505
-
-64
-
-Destrina ed altri amidi e fecole modificati (per
-esempio: amidi e fecole pregelatinizzati od
-esterificati); colle a base di amidi o di fecole, di
-destrina o di altri amidi o fecole modificati:
-– Eteri ed esteri di amidi o di fecole
-
-o
-
-(4)
-
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli della stessa voce del prodotto. Tuttavia,
 materiali della stessa voce del prodotto possono
@@ -3959,24 +3999,6 @@ esclusi:
 materiali utilizzati non ecceda il 40 %
 – gli oli idrogenati aventi il carattere delle cere della del prezzo franco fabbrica del prodotto
 voce 1516,
-– gli acidi grassi non definiti chimicamente o gli
-alcoli grassi industriali della voce 3823, e
-– i materiali della voce 3404
-Tuttavia, questi materiali possono essere utilizzati a
-condizione che il loro valore totale non ecceda il
-20 % del prezzo franco fabbrica del prodotto
-Fabbricazione a partire da materiali di qualsiasi voce, Fabbricazione in cui il valore di tutti i
-esclusi quelli della stessa voce del prodotto. Tuttavia, materiali utilizzati non ecceda il 40 %
-materiali della stessa voce del prodotto possono
-del prezzo franco fabbrica del prodotto
-essere utilizzati a condizione che il loro valore totale
-non ecceda il 20 % del prezzo franco fabbrica del
-prodotto
-
-Fabbricazione a partire da materiali di qualsiasi voce, Fabbricazione in cui il valore di tutti i
-compresi gli altri materiali della voce 3505
-materiali utilizzati non ecceda il 40 %
-del prezzo franco fabbrica del prodotto
 
 0.946.31
 
@@ -3995,17 +4017,27 @@ di prodotti originari
 
 (3)
 
-– altri
-
-Fabbricazione a partire da materiali di qualsiasi voce, Fabbricazione in cui il valore di tutti i
-esclusi quelli della voce 1108
-materiali utilizzati non ecceda il 40 %
-del prezzo franco fabbrica del prodotto
-Fabbricazione in cui il valore di tutti i materiali
-utilizzati non ecceda il 50 % del prezzo franco
-fabbrica del prodotto
-
 o
+
+(4)
+
+– gli acidi grassi non definiti chimicamente o gli
+alcoli grassi industriali della voce 3823, e
+– i materiali della voce 3404
+Tuttavia, questi materiali possono essere utilizzati a
+condizione che il loro valore totale non ecceda il
+20 % del prezzo franco fabbrica del prodotto
+ex Capitolo 35 Sostanze albuminoidi; prodotti a base di amidi o
+di fecole modificati; colle; enzimi; esclusi:
+
+3505
+
+Destrina ed altri amidi e fecole modificati (per
+esempio: amidi e fecole pregelatinizzati od
+esterificati); colle a base di amidi o di fecole, di
+destrina o di altri amidi o fecole modificati:
+– Eteri ed esteri di amidi o di fecole
+– altri
 
 ex 3507
 
@@ -4016,7 +4048,63 @@ Capitolo 36
 
 Polveri ed esplosivi; articoli pirotecnici; fiammiferi; leghe piroforiche; sostanze infiammabili
 
+65
+
+Fabbricazione a partire da materiali di qualsiasi voce, Fabbricazione in cui il valore di tutti i
+esclusi quelli della stessa voce del prodotto. Tuttavia, materiali utilizzati non ecceda il 40 %
+materiali della stessa voce del prodotto possono
+del prezzo franco fabbrica del prodotto
+essere utilizzati a condizione che il loro valore totale
+non ecceda il 20 % del prezzo franco fabbrica del
+prodotto
+
+Fabbricazione a partire da materiali di qualsiasi voce, Fabbricazione in cui il valore di tutti i
+compresi gli altri materiali della voce 3505
+materiali utilizzati non ecceda il 40 %
+del prezzo franco fabbrica del prodotto
+Fabbricazione a partire da materiali di qualsiasi voce, Fabbricazione in cui il valore di tutti i
+esclusi quelli della voce 1108
+materiali utilizzati non ecceda il 40 %
+del prezzo franco fabbrica del prodotto
+Fabbricazione in cui il valore di tutti i materiali
+utilizzati non ecceda il 50 % del prezzo franco
+fabbrica del prodotto
+Fabbricazione a partire da materiali di qualsiasi voce, Fabbricazione in cui il valore di tutti i
+esclusi quelli della stessa voce del prodotto. Tuttavia, materiali utilizzati non ecceda il 40 %
+materiali della stessa voce del prodotto possono
+del prezzo franco fabbrica del prodotto
+essere utilizzati a condizione che il loro valore totale
+
+0.946.31
+
+Commercio con l’estero
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
+di prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
+o
+
+(4)
+
+non ecceda il 20 % del prezzo franco fabbrica del
+prodotto
 ex capitolo 37
+
+3701
+
+3702
+
+66
 
 Prodotti per la fotografia o per la cinematografia, Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi:
@@ -4033,98 +4121,17 @@ esclusi quelli delle voci 3701 e 3702. Tuttavia,
 materiali della voce 3702 possono essere utilizzati a
 condizione che il loro valore totale non ecceda il
 30 % del prezzo franco fabbrica del prodotto.
-
-3701
-
-65
-
-(4)
-
-Fabbricazione a partire da materiali di qualsiasi voce, Fabbricazione in cui il valore di tutti i
-esclusi quelli della stessa voce del prodotto. Tuttavia, materiali utilizzati non ecceda il 40 %
-materiali della stessa voce del prodotto possono
-del prezzo franco fabbrica del prodotto
-essere utilizzati a condizione che il loro valore totale
-non ecceda il 20 % del prezzo franco fabbrica del
-prodotto
-Fabbricazione in cui il valore di tutti i
-materiali utilizzati non ecceda il 40 %
-del prezzo franco fabbrica del prodotto
-
-Fabbricazione in cui il valore di tutti i
-materiali utilizzati non ecceda il 40 %
-del prezzo franco fabbrica del prodotto
-
-0.946.31
-
-Commercio con l’estero
-
-Voce SA
-
-Designazione delle merci
-
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
-
-(1)
-
-(2)
-
-(3)
-
-o
-
 – altre
-
-3702
-
-3704
-
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli delle voci 3701 e 3702. Tuttavia,
 materiali delle voci 3701 e 3702 possono essere
 utilizzati a condizione che il loro valore totale non
 ecceda il 20 % del prezzo franco fabbrica del prodotto.
 Pellicole fotografiche sensibilizzate, non impres- Fabbricazione a partire da materiali di qualsiasi voce,
-sionate, in rotoli, di materie diverse dalla carta,
 esclusi quelli delle voci 3701 e 3702
+sionate, in rotoli, di materie diverse dalla carta,
 dal cartone o dai tessili; pellicole fotografiche a
 sviluppo e a stampa istantanei, in rotoli, sensibilizzate, non impressionate
-Lastre, pellicole, carte, cartoni e tessili, fotogra- Fabbricazione a partire da materiali di qualsiasi voce,
-fici, impressionati ma non sviluppati
-esclusi quelli delle voci 3701–3704
-
-ex Capitolo 38 Prodotti vari delle industrie chimiche, esclusi:
-
-ex 3801
-
-ex 3803
-
-66
-
-– Grafite colloidale in sospensione in olio e
-grafite semicolloidale; paste di carbonio per
-elettrodi
-– Grafite in forma di pasta, costituita da una
-miscela di più del 30 %, in peso, di grafite, e
-di oli minerali
-Tallol raffinato
-
-Fabbricazione a partire da materiali di qualsiasi voce,
-esclusi quelli della stessa voce del prodotto. Tuttavia,
-materiali della stessa voce del prodotto possono
-essere utilizzati a condizione che il loro valore totale
-non ecceda il 20 % del prezzo franco fabbrica del
-prodotto
-Fabbricazione in cui il valore di tutti i materiali
-utilizzati non ecceda il 50 % del prezzo franco
-fabbrica del prodotto
-Fabbricazione in cui il valore di tutti i materiali della
-voce 3403 utilizzati non ecceda il 20 % del prezzo
-franco fabbrica del prodotto
-Raffinazione di tallol greggio
-
-(4)
 
 Fabbricazione in cui il valore di tutti i
 materiali utilizzati non ecceda il 40 %
@@ -4136,13 +4143,7 @@ del prezzo franco fabbrica del prodotto
 Fabbricazione in cui il valore di tutti i
 materiali utilizzati non ecceda il 40 %
 del prezzo franco fabbrica del prodotto
-Fabbricazione in cui il valore di tutti i
-materiali utilizzati non ecceda il 40 %
-del prezzo franco fabbrica del prodotto
 
-Fabbricazione in cui il valore di tutti i
-materiali utilizzati non ecceda il 40 %
-del prezzo franco fabbrica del prodotto
 Fabbricazione in cui il valore di tutti i
 materiali utilizzati non ecceda il 40 %
 del prezzo franco fabbrica del prodotto
@@ -4163,6 +4164,45 @@ di prodotti originari
 (2)
 
 (3)
+
+3704
+
+Lastre, pellicole, carte, cartoni e tessili, fotografici, impressionati ma non sviluppati
+
+Fabbricazione a partire da materiali di qualsiasi voce, Fabbricazione in cui il valore di tutti i
+esclusi quelli delle voci 3701–3704
+materiali utilizzati non ecceda il 40 %
+del prezzo franco fabbrica del prodotto
+
+ex Capitolo 38 Prodotti vari delle industrie chimiche, esclusi:
+
+ex 3801
+
+o
+
+Fabbricazione a partire da materiali di qualsiasi voce,
+esclusi quelli della stessa voce del prodotto. Tuttavia,
+materiali della stessa voce del prodotto possono
+essere utilizzati a condizione che il loro valore totale
+non ecceda il 20 % del prezzo franco fabbrica del
+prodotto
+Fabbricazione in cui il valore di tutti i materiali
+utilizzati non ecceda il 50 % del prezzo franco
+fabbrica del prodotto
+Fabbricazione in cui il valore di tutti i materiali della
+voce 3403 utilizzati non ecceda il 20 % del prezzo
+franco fabbrica del prodotto
+Raffinazione di tallol greggio
+
+ex 3803
+
+– Grafite colloidale in sospensione in olio e
+grafite semicolloidale; paste di carbonio per
+elettrodi
+– Grafite in forma di pasta, costituita da una
+miscela di più del 30 %, in peso, di grafite, e
+di oli minerali
+Tallol raffinato
 
 ex 3805
 
@@ -4183,6 +4223,47 @@ Pece nera (pece di catrame di legno)
 
 Distillazione del catrame di legno
 
+67
+
+(4)
+
+Fabbricazione in cui il valore di tutti i
+materiali utilizzati non ecceda il 40 %
+del prezzo franco fabbrica del prodotto
+
+Fabbricazione in cui il valore di tutti i
+materiali utilizzati non ecceda il 40 %
+del prezzo franco fabbrica del prodotto
+Fabbricazione in cui il valore di tutti i
+materiali utilizzati non ecceda il 40 %
+del prezzo franco fabbrica del prodotto
+Fabbricazione in cui il valore di tutti i
+materiali utilizzati non ecceda il 40 %
+del prezzo franco fabbrica del prodotto
+Fabbricazione in cui il valore di tutti i
+materiali utilizzati non ecceda il 40 %
+del prezzo franco fabbrica del prodotto
+Fabbricazione in cui il valore di tutti i
+materiali utilizzati non ecceda il 40 %
+del prezzo franco fabbrica del prodotto
+
+0.946.31
+
+Commercio con l’estero
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
+di prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
 3808
 
 Insetticidi, rodenticidi, fungicidi, erbicidi,
@@ -4200,6 +4281,11 @@ carta, del cuoio o in industrie simili, non nominati né compresi altrove
 Preparazioni per il decapaggio dei metalli; preparazioni disossidanti per saldare o brasare ed altre
 preparazioni ausiliarie per la saldatura o la brasatura dei metalli; paste e polveri per saldare o brasare,
 composte di metallo e di altri prodotti; preparazioni dei tipi utilizzati per il rivestimento o il riempimento di elettrodi o di bacchette per saldatura
+Preparazioni antidetonanti, inibitori di ossidazione, additivi peptizzanti, preparazioni per migliorare la viscosità, additivi contro la corrosione ed
+altri additivi preparati, per oli minerali (compresa
+la benzina) o per altri liquidi adoperati per gli
+stessi scopi degli oli minerali:
+– Additivi preparati per oli lubrificanti, contenenti oli di petrolio o di minerali bituminosi
 
 Fabbricazione in cui il valore di tutti i materiali
 utilizzati non ecceda il 50 % del prezzo franco
@@ -4209,94 +4295,23 @@ fabbrica del prodotto
 
 3810
 
-67
-
-o
-
-Fabbricazione in cui il valore di tutti i materiali
-utilizzati non ecceda il 50 % del prezzo franco
-fabbrica del prodotto
-
-Fabbricazione in cui il valore di tutti i materiali
-utilizzati non ecceda il 50 % del prezzo franco
-fabbrica del prodotto
-
-(4)
-
-Fabbricazione in cui il valore di tutti i
-materiali utilizzati non ecceda il 40 %
-del prezzo franco fabbrica del prodotto
-Fabbricazione in cui il valore di tutti i
-materiali utilizzati non ecceda il 40 %
-del prezzo franco fabbrica del prodotto
-Fabbricazione in cui il valore di tutti i
-materiali utilizzati non ecceda il 40 %
-del prezzo franco fabbrica del prodotto
-
-0.946.31
-
-Commercio con l’estero
-
-Voce SA
-
-Designazione delle merci
-
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
-
-(1)
-
-(2)
-
-(3)
-
 3811
-
-Preparazioni antidetonanti, inibitori di ossidazione, additivi peptizzanti, preparazioni per migliorare la viscosità, additivi contro la corrosione ed
-altri additivi preparati, per oli minerali (compresa
-la benzina) o per altri liquidi adoperati per gli
-stessi scopi degli oli minerali:
-– Additivi preparati per oli lubrificanti, conteFabbricazione in cui il valore di tutti i materiali della
-nenti oli di petrolio o di minerali bituminosi
-voce 3811 utilizzati non ecceda il 50 % del prezzo
-franco fabbrica del prodotto
-– altri
-Fabbricazione in cui il valore di tutti i materiali
-utilizzati non ecceda il 50 % del prezzo franco
-fabbrica del prodotto
-Preparazioni dette «acceleranti di vulcanizzazio- Fabbricazione in cui il valore di tutti i materiali
-ne»; plastificanti composti per gomma o materie utilizzati non ecceda il 50 % del prezzo franco
-plastiche, non nominati né compresi altrove;
-fabbrica del prodotto
-preparazioni antiossidanti ed altri stabilizzanti
-composti per gomma o materie plastiche
-Preparazioni e cariche per apparecchi estintori;
-Fabbricazione in cui il valore di tutti i materiali
-granate e bombe estintrici
-utilizzati non ecceda il 50 % del prezzo franco
-fabbrica del prodotto
-Fabbricazione in cui il valore di tutti i materiali
-Solventi e diluenti organici composti, non
-utilizzati non ecceda il 50 % del prezzo franco
-nominati né compresi altrove; preparazioni per
-fabbrica del prodotto
-togliere pitture o vernici
-Elementi chimici drogati per essere utilizzati in
-Fabbricazione in cui il valore di tutti i materiali
-elettronica, in forma di dischi, piastrine o forme utilizzati non ecceda il 50 % del prezzo franco
-analoghe; composti chimici drogati per essere
-fabbrica del prodotto
-utilizzati in elettronica
-
-3812
-
-3813
-3814
-3818
 
 68
 
 o
+
+Fabbricazione in cui il valore di tutti i materiali
+utilizzati non ecceda il 50 % del prezzo franco
+fabbrica del prodotto
+
+Fabbricazione in cui il valore di tutti i materiali
+utilizzati non ecceda il 50 % del prezzo franco
+fabbrica del prodotto
+
+Fabbricazione in cui il valore di tutti i materiali della
+voce 3811 utilizzati non ecceda il 50 % del prezzo
+franco fabbrica del prodotto
 
 (4)
 
@@ -4317,47 +4332,50 @@ di prodotti originari
 
 (3)
 
+– altri
+
+Fabbricazione in cui il valore di tutti i materiali
+utilizzati non ecceda il 50 % del prezzo franco
+fabbrica del prodotto
+Fabbricazione in cui il valore di tutti i materiali
+utilizzati non ecceda il 50 % del prezzo franco
+fabbrica del prodotto
+
+3812
+
+3813
+3814
+3818
+
 3819
 
+3820
+ex 3821
+
+69
+
+Preparazioni dette «acceleranti di vulcanizzazione»; plastificanti composti per gomma o materie
+plastiche, non nominati né compresi altrove;
+preparazioni antiossidanti ed altri stabilizzanti
+composti per gomma o materie plastiche
+Preparazioni e cariche per apparecchi estintori;
+granate e bombe estintrici
+Solventi e diluenti organici composti, non
+nominati né compresi altrove; preparazioni per
+togliere pitture o vernici
+Elementi chimici drogati per essere utilizzati in
+elettronica, in forma di dischi, piastrine o forme
+analoghe; composti chimici drogati per essere
+utilizzati in elettronica
 Liquidi per freni idraulici ed altri liquidi preparati per trasmissioni idrauliche, non contenenti o
 contenenti meno di 70 %, in peso, di oli di
 petrolio o di minerali bituminosi
 Preparazioni antigelo e liquidi preparati per lo
 sbrinamento
-
-Fabbricazione in cui il valore di tutti i materiali
-utilizzati non ecceda il 50 % del prezzo franco
-fabbrica del prodotto
-
-3820
-ex 3821
-
-3822
-
-3823
-
-3824
-
-69
-
 Mezzi di coltura preparati per lo sviluppo e la
 conservazione dei microrganismi (compresi i
 virus e gli organismi simili) o delle cellule
 vegetali, umane o animali
-Reattivi per diagnostica o da laboratorio su
-qualsiasi supporto e reattivi per diagnostica o da
-laboratorio preparati, anche presentati su supporto, diversi da quelli delle voci 3002 o 3006;
-materiali di riferimento certificati
-Acidi grassi monocarbossilici industriali; oli
-acidi di raffinazione; alcoli grassi industriali
-– Acidi grassi monocarbossilici industriali; oli
-acidi di raffinazione
-– Alcoli grassi industriali
-Leganti preparati per forme o per anime da
-fonderia; prodotti chimici e preparazioni delle
-industrie chimiche o delle industrie connesse
-(comprese quelle costituite da miscele di prodotti
-naturali), non nominati né compresi altrove:
 
 o
 
@@ -4370,11 +4388,15 @@ fabbrica del prodotto
 Fabbricazione in cui il valore di tutti i materiali
 utilizzati non ecceda il 50 % del prezzo franco
 fabbrica del prodotto
-
-Fabbricazione a partire da materiali di qualsiasi voce,
-esclusi quelli della stessa voce del prodotto
-Fabbricazione a partire da materiali di qualsiasi voce,
-compresi gli altri materiali della voce 3823
+Fabbricazione in cui il valore di tutti i materiali
+utilizzati non ecceda il 50 % del prezzo franco
+fabbrica del prodotto
+Fabbricazione in cui il valore di tutti i materiali
+utilizzati non ecceda il 50 % del prezzo franco
+fabbrica del prodotto
+Fabbricazione in cui il valore di tutti i materiali
+utilizzati non ecceda il 50 % del prezzo franco
+fabbrica del prodotto
 
 (4)
 
@@ -4395,6 +4417,33 @@ di prodotti originari
 
 (3)
 
+3822
+
+Reattivi per diagnostica o da laboratorio su
+qualsiasi supporto e reattivi per diagnostica o da
+laboratorio preparati, anche presentati su supporto, diversi da quelli delle voci 3002 o 3006;
+materiali di riferimento certificati
+Acidi grassi monocarbossilici industriali; oli
+acidi di raffinazione; alcoli grassi industriali
+– Acidi grassi monocarbossilici industriali; oli
+acidi di raffinazione
+– Alcoli grassi industriali
+
+Fabbricazione in cui il valore di tutti i materiali
+utilizzati non ecceda il 50 % del prezzo franco
+fabbrica del prodotto
+
+3823
+
+3824
+
+70
+
+Leganti preparati per forme o per anime da
+fonderia; prodotti chimici e preparazioni delle
+industrie chimiche o delle industrie connesse
+(comprese quelle costituite da miscele di prodotti
+naturali), non nominati né compresi altrove:
 – I seguenti prodotti di questa voce:
 – Leganti preparati per forme o per anime da
 fonderia, a partire da prodotti resinosi naturali
@@ -4407,16 +4456,15 @@ d’etanolammine; acidi solfonici di oli minerali bituminosi, tiofenici, e loro 
 – Scambiatori di ioni
 – Composizioni assorbenti per completare il
 vuoto nei tubi o nelle valvole elettriche
-– Ossidi di ferro alcalinizzati per la depurazione dei gas
-– Acque ammoniacali e masse depuranti esaurite provenienti dalla depurazione del
-gas illuminante
-– Acidi solfonaftenici, loro sali insolubili in
-acqua e loro esteri
-– Olio di flemma e olio di Dippel
-– Miscele di sali aventi differenti anioni
-– Paste da copiatura a base gelatinosa, anche
-su supporto di carta o di tessuto
-– altri
+
+o
+
+(4)
+
+Fabbricazione a partire da materiali di qualsiasi voce,
+esclusi quelli della stessa voce del prodotto
+Fabbricazione a partire da materiali di qualsiasi voce,
+compresi gli altri materiali della voce 3823
 
 Fabbricazione a partire da materiali di qualsiasi voce, Fabbricazione in cui il valore di tutti i
 esclusi quelli della stessa voce del prodotto. Tuttavia, materiali utilizzati non ecceda il 40 %
@@ -4425,24 +4473,6 @@ del prezzo franco fabbrica del prodotto
 essere utilizzati a condizione che il loro valore totale
 non ecceda il 20 % del prezzo franco fabbrica del
 prodotto
-
-da 3901 a
-3915
-
-70
-
-Materie plastiche in forme primarie, cascami,
-ritagli e avanzi di materie plastiche; esclusi i
-prodotti delle voci ex 3907 e 3912, per i quali le
-relative regole sono specificate in appresso:
-
-o
-
-Fabbricazione in cui il valore di tutti i materiali
-utilizzati non ecceda il 50 % del prezzo franco
-fabbrica del prodotto
-
-(4)
 
 0.946.31
 
@@ -4461,20 +4491,40 @@ di prodotti originari
 
 (3)
 
+– Ossidi di ferro alcalinizzati per la depurazione dei gas
+– Acque ammoniacali e masse depuranti esaurite provenienti dalla depurazione del
+gas illuminante
+– Acidi solfonaftenici, loro sali insolubili in
+acqua e loro esteri
+– Olio di flemma e olio di Dippel
+– Miscele di sali aventi differenti anioni
+– Paste da copiatura a base gelatinosa, anche
+su supporto di carta o di tessuto
+– altri
+
+da 3901 a
+3915
+
+ex 3907
+
+71
+
+Materie plastiche in forme primarie, cascami,
+ritagli e avanzi di materie plastiche; esclusi i
+prodotti delle voci ex 3907 e 3912, per i quali le
+relative regole sono specificate in appresso:
 – Prodotti addizionali omopolimerizzati nei
 quali la parte di un monomero rappresenta
 oltre il 99 %, in peso, del tenore totale del
 polimero
 
-ex 3907
-
-3912
-da 3916 a
-3921
-
-71
-
 o
+
+(4)
+
+Fabbricazione in cui il valore di tutti i materiali
+utilizzati non ecceda il 50 % del prezzo franco
+fabbrica del prodotto
 
 Fabbricazione in cui:
 – il valore di tutti i materiali utilizzati non ecceda il
@@ -4489,34 +4539,6 @@ franco fabbrica del prodotto(5)
 – Copolimeri ottenuti da policarbonati e copoFabbricazione a partire da materiali di qualsiasi voce,
 limeri di acrilonitrile-butadiene-stirene (ABS) esclusi quelli della stessa voce del prodotto. Tuttavia,
 materiali della stessa voce del prodotto possono
-essere utilizzati a condizione che il loro valore totale
-non ecceda il 50 % del prezzo franco fabbrica del
-prodotto(5)
-– Poliestere
-Fabbricazione in cui il valore di tutti i materiali del
-capitolo 39 utilizzati non ecceda il 20 % del prezzo
-franco fabbrica del prodotto e/o fabbricazione a
-partire da policarbonato di tetrabromo (bisfenolo A)
-Cellulosa e suoi derivati chimici, non nominati
-Fabbricazione in cui il valore di tutti i materiali della
-né compresi altrove, in forme primarie
-stessa voce del prodotto utilizzati non ecceda il 20 %
-del prezzo franco fabbrica del prodotto
-Semilavorati e lavori di plastica; escluse le voci
-ex 3916, ex 3917, ex 3920 ed ex 3921, per le
-quali valgono le regole seguenti:
-Fabbricazione in cui il valore di tutti i materiali del
-– Prodotti piatti, non solamente lavorati in
-superficie o tagliati in forma diversa da quella capitolo 39 utilizzati non ecceda il 50 % del prezzo
-franco fabbrica del prodotto
-quadrata o rettangolare; altri prodotti, non
-semplicemente lavorati in superficie
-
-(4)
-
-Fabbricazione in cui il valore di tutti i
-materiali utilizzati non ecceda il 25 %
-del prezzo franco fabbrica del prodotto
 
 Fabbricazione in cui il valore di tutti i
 materiali utilizzati non ecceda il 25 %
@@ -4543,16 +4565,101 @@ di prodotti originari
 
 (3)
 
+– Poliestere
+
+3912
+
+Cellulosa e suoi derivati chimici, non nominati
+né compresi altrove, in forme primarie
+
+da 3916 a
+3921
+
+Semilavorati e lavori di plastica; escluse le voci
+ex 3916, ex 3917, ex 3920 ed ex 3921, per le
+quali valgono le regole seguenti:
+– Prodotti piatti, non solamente lavorati in
+superficie o tagliati in forma diversa da quella
+quadrata o rettangolare; altri prodotti, non
+semplicemente lavorati in superficie
 – altri:
 – Prodotti addizionali omopolimerizzati nei
 quali la parte di un monomero rappresenta
 oltre il 99 %, in peso, del tenore totale del
 polimero
 – altri
+
 ex 3916 ed
 ex 3917
 
+72
+
 Profilati e tubi
+
+o
+
+(4)
+
+essere utilizzati a condizione che il loro valore totale
+non ecceda il 50 % del prezzo franco fabbrica del
+prodotto(5)
+Fabbricazione in cui il valore di tutti i materiali del
+capitolo 39 utilizzati non ecceda il 20 % del prezzo
+franco fabbrica del prodotto e/o fabbricazione a
+partire da policarbonato di tetrabromo (bisfenolo A)
+Fabbricazione in cui il valore di tutti i materiali della
+stessa voce del prodotto utilizzati non ecceda il 20 %
+del prezzo franco fabbrica del prodotto
+
+Fabbricazione in cui il valore di tutti i materiali del
+capitolo 39 utilizzati non ecceda il 50 % del prezzo
+franco fabbrica del prodotto
+
+Fabbricazione in cui il valore di tutti i
+materiali utilizzati non ecceda il 25 %
+del prezzo franco fabbrica del prodotto
+
+Fabbricazione in cui:
+– il valore di tutti i materiali utilizzati non ecceda il
+50 % del prezzo franco fabbrica del prodotto, e
+– entro il predetto limite, il valore di tutti i materiali
+del capitolo 39 utilizzati non ecceda il 20 % del
+prezzo franco fabbrica del prodotto(5)
+Fabbricazione in cui il valore di tutti i materiali del
+capitolo 39 utilizzati non ecceda il 20 % del prezzo
+franco fabbrica del prodotto(5)
+Fabbricazione in cui:
+– il valore di tutti i materiali utilizzati non ecceda il
+50 % del prezzo franco fabbrica del prodotto, e
+– entro il predetto limite, il valore di tutti i materiali
+
+Fabbricazione in cui il valore di tutti i
+materiali utilizzati non ecceda il 25 %
+del prezzo franco fabbrica del prodotto
+
+Fabbricazione in cui il valore di tutti i
+materiali utilizzati non ecceda il 25 %
+del prezzo franco fabbrica del prodotto
+Fabbricazione in cui il valore di tutti i
+materiali utilizzati non ecceda il 25 %
+del prezzo franco fabbrica del prodotto
+
+0.946.31
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
+di prodotti originari
+
+(1)
+
+(2)
+
+(3)
 
 ex 3920
 
@@ -4569,74 +4676,6 @@ da 3922 a
 
 Articoli di plastica
 
-72
-
-o
-
-Fabbricazione in cui:
-– il valore di tutti i materiali utilizzati non ecceda il
-50 % del prezzo franco fabbrica del prodotto, e
-– entro il predetto limite, il valore di tutti i materiali
-del capitolo 39 utilizzati non ecceda il 20 % del
-prezzo franco fabbrica del prodotto(5)
-Fabbricazione in cui il valore di tutti i materiali del
-capitolo 39 utilizzati non ecceda il 20 % del prezzo
-franco fabbrica del prodotto(5)
-Fabbricazione in cui:
-– il valore di tutti i materiali utilizzati non ecceda il
-50 % del prezzo franco fabbrica del prodotto, e
-– entro il predetto limite, il valore di tutti i materiali
-della stessa voce del prodotto utilizzati non ecceda
-il 20 % del prezzo franco fabbrica del prodotto
-Fabbricazione a partire da un sale parziale di termoplastica, che è un copolimero d’etilene e dell’acido
-metacrilico parzialmente neutralizzato con ioni
-metallici, principalmente di zinco e sodio
-Fabbricazione in cui il valore di tutti i materiali della
-stessa voce del prodotto utilizzati non ecceda il 20 %
-del prezzo franco fabbrica del prodotto
-Fabbricazione a partire da fogli di poliestere altamente trasparenti di spessore inferiore a 23 micron(6)
-Fabbricazione in cui il valore di tutti i materiali
-utilizzati non ecceda il 50 % del prezzo franco
-fabbrica del prodotto
-
-(4)
-
-Fabbricazione in cui il valore di tutti i
-materiali utilizzati non ecceda il 25 %
-del prezzo franco fabbrica del prodotto
-
-Fabbricazione in cui il valore di tutti i
-materiali utilizzati non ecceda il 25 %
-del prezzo franco fabbrica del prodotto
-Fabbricazione in cui il valore di tutti i
-materiali utilizzati non ecceda il 25 %
-del prezzo franco fabbrica del prodotto
-
-Fabbricazione in cui il valore di tutti i
-materiali utilizzati non ecceda il 25 %
-del prezzo franco fabbrica del prodotto
-
-Fabbricazione in cui il valore di tutti i
-materiali utilizzati non ecceda il 25 %
-del prezzo franco fabbrica del prodotto
-
-0.946.31
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
-
-Voce SA
-
-Designazione delle merci
-
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
-
-(1)
-
-(2)
-
-(3)
-
 ex Capitolo 40 Gomma e lavori di gomma, esclusi:
 ex 4001
 4005
@@ -4650,34 +4689,25 @@ primarie o in lastre, fogli o nastri
 Pneumatici rigenerati o usati, di gomma; gomme
 piene o semipiene, battistrada per pneumatici e
 protettori («flaps»), di gomma:
-Pneumatici rigenerati, gomme piene o
-semipiene, di gomma
-altri
-
-ex 4017
-
-Lavori di gomma indurita
-
-ex Capitolo 41 Pelli (diverse da quelle per pellicceria) e cuoio,
-esclusi:
-ex 4102
-Pelli gregge di ovini, depilate o senza vello
-da 4104 a
-Cuoi e pelli depilati e pelli di animali senza peli,
-4106
-conciati o in crosta, anche spaccati, ma non
-altrimenti preparati
-4107, 4112 e
-4113
+– Pneumatici rigenerati, gomme piene o semipiene, di gomma
+– altri
 
 73
 
-Cuoi preparati dopo la concia o dopo
-l’essiccazione e cuoi e pelli pergamenati, depilati, anche spaccati, diversi da quelli della voce
-4114
-
 o
 
+della stessa voce del prodotto utilizzati non ecceda
+il 20 % del prezzo franco fabbrica del prodotto
+Fabbricazione a partire da un sale parziale di termoplastica, che è un copolimero d’etilene e dell’acido
+metacrilico parzialmente neutralizzato con ioni
+metallici, principalmente di zinco e sodio
+Fabbricazione in cui il valore di tutti i materiali della
+stessa voce del prodotto utilizzati non ecceda il 20 %
+del prezzo franco fabbrica del prodotto
+Fabbricazione a partire da fogli di poliestere altamente trasparenti di spessore inferiore a 23 micron(6)
+Fabbricazione in cui il valore di tutti i materiali
+utilizzati non ecceda il 50 % del prezzo franco
+fabbrica del prodotto
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli della stessa voce del prodotto
 Laminazione di fogli «crêpe» di gomma naturale
@@ -4688,18 +4718,16 @@ utilizzati, esclusa la gomma naturale, non ecceda il
 Rigenerazione di pneumatici usati
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli delle voci 4011 e 4012
-Fabbricazione a partire da gomma indurita
-Fabbricazione a partire da materiali di qualsiasi voce,
-esclusi quelli della stessa voce del prodotto
-Slanatura di pelli di pecora o di agnello
-Riconciatura di cuoio e pelli preconciati
-o
-Fabbricazione a partire da materiali di qualsiasi voce,
-esclusi quelli della stessa voce del prodotto
-Fabbricazione a partire da materiali di qualsiasi voce,
-esclusi quelli delle voci 4104–4113
 
 (4)
+
+Fabbricazione in cui il valore di tutti i
+materiali utilizzati non ecceda il 25 %
+del prezzo franco fabbrica del prodotto
+
+Fabbricazione in cui il valore di tutti i
+materiali utilizzati non ecceda il 25 %
+del prezzo franco fabbrica del prodotto
 
 0.946.31
 
@@ -4718,17 +4746,48 @@ di prodotti originari
 
 (3)
 
+ex 4017
+
+Lavori di gomma indurita
+
+Fabbricazione a partire da gomma indurita
+
+ex Capitolo 41 Pelli (diverse da quelle per pellicceria) e cuoio,
+esclusi:
+ex 4102
+Pelli gregge di ovini, depilate o senza vello
+da 4104 a
+Cuoi e pelli depilati e pelli di animali senza peli,
+4106
+conciati o in crosta, anche spaccati, ma non
+altrimenti preparati
+4107, 4112 e
+4113
 ex 4114
 
+Capitolo 42
+
+Cuoi preparati dopo la concia o dopo
+l’essiccazione e cuoi e pelli pergamenati, depilati, anche spaccati, diversi da quelli della voce
+4114
 Cuoio e pelli, verniciati o laccati; cuoi e pelli
 metallizzati
 
+o
+
+Fabbricazione a partire da materiali di qualsiasi voce,
+esclusi quelli della stessa voce del prodotto
+Slanatura di pelli di pecora o di agnello
+Riconciatura di cuoio e pelli preconciati
+o
+Fabbricazione a partire da materiali di qualsiasi voce,
+esclusi quelli della stessa voce del prodotto
+Fabbricazione a partire da materiali di qualsiasi voce,
+esclusi quelli delle voci 4104–4113
 Fabbricazione a partire da materiali delle voci 4104–
 4106, 4107, 4112 o 4113 a condizione che il loro
 valore totale non ecceda il 50 % del prezzo franco
 fabbrica del prodotto
-
-Capitolo 42
 
 Lavori di cuoio o di pelli; oggetti di selleria e
 finimenti; oggetti da viaggio; borse, borsette e
@@ -4745,36 +4804,10 @@ Pelli da pellicceria conciate o preparate, riunite:
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli della stessa voce del prodotto
 
-– altri
-4303
-
-Indumenti, accessori di abbigliamento ed altri
-oggetti di pelli da pellicceria
-
-ex Capitolo 44 Legno, carbone di legna e lavori di legno,
-esclusi:
-ex 4403
-Legno semplicemente squadrato
-ex 4407
-
 74
-
-Legno segato o tagliato per il lungo, tranciato o
-sfogliato, piallato, levigato o incollato con
-giunture di testa, di spessore superiore a 6 mm
-
-o
 
 Imbianchimento o tintura, oltre al taglio e alla confezione di pelli da pellicceria conciate o preparate, non
 riunite
-Fabbricazione a partire da pelli da pellicceria conciate o preparate, non riunite
-Fabbricazione a partire da pelli da pellicceria conciate o preparate, non riunite, della voce 4302
-Fabbricazione a partire da materiali di qualsiasi voce,
-esclusi quelli della stessa voce del prodotto
-Fabbricazione a partire da legno grezzo, anche
-scortecciato o semplicemente sgrossato
-Piallatura, levigatura o incollatura con giunture di
-testa
 
 (4)
 
@@ -4795,8 +4828,34 @@ di prodotti originari
 
 (3)
 
+– altri
+
+Fabbricazione a partire da pelli da pellicceria conciate o preparate, non riunite
+Fabbricazione a partire da pelli da pellicceria conciate o preparate, non riunite, della voce 4302
+
+4303
+
+Indumenti, accessori di abbigliamento ed altri
+oggetti di pelli da pellicceria
+
+ex Capitolo 44 Legno, carbone di legna e lavori di legno,
+esclusi:
+ex 4403
+Legno semplicemente squadrato
+ex 4407
 ex 4408
 
+ex 4409
+
+da ex 4410 a
+ex 4413
+ex 4415
+
+75
+
+Legno segato o tagliato per il lungo, tranciato o
+sfogliato, piallato, levigato o incollato con
+giunture di testa, di spessore superiore a 6 mm
 Fogli da impiallacciatura (compresi quelli
 ottenuti mediante tranciatura di legno stratificato) e fogli per compensati, di spessore inferiore
 o uguale a 6 mm, assemblati in parallelo, ed altro
@@ -4812,46 +4871,23 @@ Liste e modanature, per cornici, per la decorazione interna di costruzioni, per 
 e simili
 Casse, cassette, gabbie, cilindri ed imballaggi
 simili, di legno
-Fusti, botti, tini, mastelli e altri lavori da bottaio,
-e loro parti, di legno
-– Lavori di falegnameria e lavori di carpenteria
-per costruzioni, di legno
-
-Assemblatura in parallelo, piallatura, levigatura o
-incollatura con giunture di testa
-
-ex 4409
-
-da ex 4410 a
-ex 4413
-ex 4415
-ex 4416
-ex 4418
-
-ex 4421
-
-75
-
-– Liste e modanature
-Legno preparato per fiammiferi; zeppe di legno
-per calzature
 
 o
+
+Fabbricazione a partire da materiali di qualsiasi voce,
+esclusi quelli della stessa voce del prodotto
+Fabbricazione a partire da legno grezzo, anche
+scortecciato o semplicemente sgrossato
+Piallatura, levigatura o incollatura con giunture di
+testa
+Assemblatura in parallelo, piallatura, levigatura o
+incollatura con giunture di testa
 
 Levigatura o incollatura con giunture di testa
 Fabbricazione di liste e modanature
 Fabbricazione di liste e modanature
 Fabbricazione a partire da tavole non tagliate per un
 uso determinato
-Fabbricazione a partire da legname da bottaio, segato
-sulle due facce principali, ma non altrimenti lavorato
-Fabbricazione a partire da materiali di qualsiasi voce,
-esclusi quelli della stessa voce del prodotto. Tuttavia,
-possono essere utilizzati pannelli cellulari o tavole di
-copertura («shingles» e «shakes») di legno
-Fabbricazione di liste e modanature
-Fabbricazione a partire da legno di qualsiasi voce,
-escluso il legno in fuscelli della voce 4409
 
 (4)
 
@@ -4871,6 +4907,31 @@ di prodotti originari
 (2)
 
 (3)
+
+ex 4416
+
+Fusti, botti, tini, mastelli e altri lavori da bottaio,
+e loro parti, di legno
+– Lavori di falegnameria e lavori di carpenteria
+per costruzioni, di legno
+
+Fabbricazione a partire da legname da bottaio, segato
+sulle due facce principali, ma non altrimenti lavorato
+Fabbricazione a partire da materiali di qualsiasi voce,
+esclusi quelli della stessa voce del prodotto. Tuttavia,
+possono essere utilizzati pannelli cellulari o tavole di
+copertura («shingles» e «shakes») di legno
+Fabbricazione di liste e modanature
+Fabbricazione a partire da legno di qualsiasi voce,
+escluso il legno in fuscelli della voce 4409
+
+ex 4418
+
+ex 4421
+
+– Liste e modanature
+Legno preparato per fiammiferi; zeppe di legno
+per calzature
 
 ex Capitolo 45 Sughero e lavori di sughero, esclusi:
 
@@ -4899,36 +4960,14 @@ carta o di cartone, esclusi:
 ex 4811
 Carta e cartoni semplicemente rigati, lineati o
 quadrettati
-4816
-Carta carbone, carta detta «autocopiante» e altra
-carta per riproduzione di copie (diverse da quelle
-della voce 4809), matrici complete per duplicatori e lastre offset, di carta, anche condizionate in
-scatole
-4817
-Buste, biglietti postali, cartoline postali non
-illustrate e cartoncini per corrispondenza, di carta
-o di cartone; scatole, involucri a busta e simili, di
-carta o di cartone, contenenti un assortimento di
-prodotti cartotecnici per corrispondenza
-ex 4818
 
 76
 
-Carta igienica
-
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli della stessa voce del prodotto
 
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli della stessa voce del prodotto
-Fabbricazione a partire da materiali per la fabbricazione della carta del capitolo 47
-Fabbricazione a partire da materiali per la fabbricazione della carta del capitolo 47
-
-Fabbricazione:
-– a partire da materiali di qualsiasi voce, esclusi
-quelli della stessa voce del prodotto, e
-– in cui il valore di tutti i materiali utilizzati non
-ecceda il 50 % del prezzo franco fabbrica del prodotto
 Fabbricazione a partire da materiali per la fabbricazione della carta del capitolo 47
 
 (4)
@@ -4950,16 +4989,40 @@ di prodotti originari
 
 (3)
 
-ex 4819
+4816
 
-Scatole, sacchi, sacchetti, cartocci ed altri imballaggi di carta, di cartone, di ovatta di cellulosa o
-di strati di fibre di cellulosa
+Carta carbone, carta detta «autocopiante» e altra
+carta per riproduzione di copie (diverse da quelle
+della voce 4809), matrici complete per duplicatori e lastre offset, di carta, anche condizionate in
+scatole
+Buste, biglietti postali, cartoline postali non
+illustrate e cartoncini per corrispondenza, di carta
+o di cartone; scatole, involucri a busta e simili, di
+carta o di cartone, contenenti un assortimento di
+prodotti cartotecnici per corrispondenza
+
+Fabbricazione a partire da materiali per la fabbricazione della carta del capitolo 47
+
+4817
+
+ex 4818
+ex 4819
 
 ex 4820
 ex 4823
 
+o
+
 Fabbricazione:
 – a partire da materiali di qualsiasi voce, esclusi
+quelli della stessa voce del prodotto, e
+– in cui il valore di tutti i materiali utilizzati non
+ecceda il 50 % del prezzo franco fabbrica del prodotto
+Carta igienica
+Fabbricazione a partire da materiali per la fabbricazione della carta del capitolo 47
+Scatole, sacchi, sacchetti, cartocci ed altri imbal- Fabbricazione:
+laggi di carta, di cartone, di ovatta di cellulosa o – a partire da materiali di qualsiasi voce, esclusi
+di strati di fibre di cellulosa
 quelli della stessa voce del prodotto, e
 – in cui il valore di tutti i materiali utilizzati non
 ecceda il 50 % del prezzo franco fabbrica del prodotto
@@ -4969,38 +5032,12 @@ utilizzati non ecceda il 50 % del prezzo franco
 fabbrica del prodotto
 Altra carta, altro cartone, altra ovatta di cellulosa Fabbricazione a partire da materiali per la fabbricae altri strati di fibre di cellulosa, tagliati a misura zione della carta del capitolo 47
 
+Fabbricazione a partire da materiali di qualsiasi voce,
 ex Capitolo 49 Prodotti dell’editoria, della stampa o delle altre
-industrie grafiche; testi manoscritti o dattiloscritti
+industrie grafiche; testi manoscritti o dattiloscritti esclusi quelli della stessa voce del prodotto
 e piani, esclusi:
-4909
-Cartoline postali stampate o illustrate; cartoline
-stampate con auguri o comunicazioni personali,
-anche illustrate, con o senza busta, guarnizioni
-od applicazioni
-4910
-Calendari di ogni genere, stampati, compresi i
-blocchi di calendari da sfogliare:
-– Calendari del genere «perpetuo», o muniti di
-blocchi di fogli sostituibili, montati su supporti di materia diversa dalla carta o dal cartone
-
-– altri
 
 77
-
-o
-
-Fabbricazione a partire da materiali di qualsiasi voce,
-esclusi quelli della stessa voce del prodotto
-Fabbricazione a partire da materiali di qualsiasi voce,
-esclusi quelli delle voci 4909 e 4911
-
-Fabbricazione:
-– a partire da materiali di qualsiasi voce, esclusi
-quelli della stessa voce del prodotto, e
-– in cui il valore di tutti i materiali utilizzati non
-ecceda il 50 % del prezzo franco fabbrica del prodotto
-Fabbricazione a partire da materiali di qualsiasi voce,
-esclusi quelli delle voci 4909 e 4911
 
 (4)
 
@@ -5021,6 +5058,23 @@ di prodotti originari
 
 (3)
 
+4909
+
+Cartoline postali stampate o illustrate; cartoline
+stampate con auguri o comunicazioni personali,
+anche illustrate, con o senza busta, guarnizioni
+od applicazioni
+Calendari di ogni genere, stampati, compresi i
+blocchi di calendari da sfogliare:
+– Calendari del genere «perpetuo», o muniti di
+blocchi di fogli sostituibili, montati su supporti di materia diversa dalla carta o dal cartone
+
+Fabbricazione a partire da materiali di qualsiasi voce,
+esclusi quelli delle voci 4909 e 4911
+
+4910
+
+– altri
 ex Capitolo 50 Seta, esclusi:
 ex 5003
 da 5004 a ex
@@ -5041,6 +5095,13 @@ Tessuti di seta o di cascami di seta:
 
 o
 
+Fabbricazione:
+– a partire da materiali di qualsiasi voce, esclusi
+quelli della stessa voce del prodotto, e
+– in cui il valore di tutti i materiali utilizzati non
+ecceda il 50 % del prezzo franco fabbrica del prodotto
+Fabbricazione a partire da materiali di qualsiasi voce,
+esclusi quelli delle voci 4909 e 4911
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli della stessa voce del prodotto
 Cardatura o pettinatura dei cascami di seta
@@ -5053,19 +5114,6 @@ altrimenti preparate per la filatura,
 – materiali per la produzione della carta
 Fabbricazione a partire da filati semplici(7)
 Fabbricazione a partire da(7):
-– filati di cocco,
-– fibre naturali,
-– fibre sintetiche o artificiali in fiocco, non cardate
-né pettinate, né altrimenti preparate per la filatura,
-– materiali chimici o paste tessili, oppure
-– carta o
-Stampa accompagnata da almeno due delle operazioni preparatorie di finissaggio (quali purga, sbianca,
-mercerizzo, termofissaggio, sollevamento del pelo,
-calandratura, trattamento per impartire stabilità
-dimensionale, finissaggio antipiega, decatissaggio,
-impregnazione superficiale, rammendo e slappolatura), a condizione che il valore dei tessuti non stampati
-utilizzati non ecceda il 47,5 % del prezzo franco
-fabbrica del prodotto
 
 (4)
 
@@ -5086,6 +5134,21 @@ di prodotti originari
 
 (3)
 
+o
+
+– filati di cocco,
+– fibre naturali,
+– fibre sintetiche o artificiali in fiocco, non cardate
+né pettinate, né altrimenti preparate per la filatura,
+– materiali chimici o paste tessili, oppure
+– carta o
+Stampa accompagnata da almeno due delle operazioni preparatorie di finissaggio (quali purga, sbianca,
+mercerizzo, termofissaggio, sollevamento del pelo,
+calandratura, trattamento per impartire stabilità
+dimensionale, finissaggio antipiega, decatissaggio,
+impregnazione superficiale, rammendo e slappolatura), a condizione che il valore dei tessuti non stampati
+utilizzati non ecceda il 47,5 % del prezzo franco
+fabbrica del prodotto
 ex Capitolo 51 Lana, peli fini o grossolani, filati e tessuti di
 crine, esclusi:
 da 5106 a
@@ -5102,8 +5165,6 @@ di crine:
 – contenenti fili di gomma
 – altri
 
-o
-
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli della stessa voce del prodotto
 Fabbricazione a partire da(7):
@@ -5116,18 +5177,6 @@ Fabbricazione a partire da filati semplici(7)
 Fabbricazione a partire da(7):
 – filati di cocco,
 – fibre naturali,
-– fibre sintetiche o artificiali in fiocco, non cardate
-né pettinate, né altrimenti preparate per la filatura,
-– materiali chimici o paste tessili, oppure
-– carta
-o
-Stampa accompagnata da almeno due delle operazioni preparatorie di finissaggio (quali purga, sbianca,
-mercerizzo, termofissaggio, sollevamento del pelo,
-calandratura, trattamento per impartire stabilità
-dimensionale, finissaggio antipiega, decatissaggio,
-impregnazione superficiale, rammendo e slappolatura), a condizione che il valore dei tessuti non stampati
-utilizzati non ecceda il 47,5 % del prezzo franco
-fabbrica del prodotto
 
 (4)
 
@@ -5148,6 +5197,20 @@ di prodotti originari
 
 (3)
 
+o
+
+– fibre sintetiche o artificiali in fiocco, non cardate
+né pettinate, né altrimenti preparate per la filatura,
+– materiali chimici o paste tessili, oppure
+– carta
+o
+Stampa accompagnata da almeno due delle operazioni preparatorie di finissaggio (quali purga, sbianca,
+mercerizzo, termofissaggio, sollevamento del pelo,
+calandratura, trattamento per impartire stabilità
+dimensionale, finissaggio antipiega, decatissaggio,
+impregnazione superficiale, rammendo e slappolatura), a condizione che il valore dei tessuti non stampati
+utilizzati non ecceda il 47,5 % del prezzo franco
+fabbrica del prodotto
 ex Capitolo 52 Cotone, esclusi:
 da 5204 a
 5207
@@ -5163,8 +5226,6 @@ Tessuti di cotone:
 
 80
 
-o
-
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli della stessa voce del prodotto
 Fabbricazione a partire da(7):
@@ -5179,16 +5240,6 @@ Fabbricazione a partire da(7):
 – fibre naturali,
 – fibre sintetiche o artificiali in fiocco, non cardate
 né pettinate, né altrimenti preparate per la filatura,
-– materiali chimici o paste tessili, oppure
-– carta
-o
-Stampa accompagnata da almeno due delle operazioni preparatorie di finissaggio (quali purga, sbianca,
-mercerizzo, termofissaggio, sollevamento del pelo,
-calandratura, trattamento per impartire stabilità
-dimensionale, finissaggio antipiega, decatissaggio,
-impregnazione superficiale, rammendo e slappolatura), a condizione che il valore dei tessuti non stampati
-utilizzati non ecceda il 47,5 % del prezzo franco
-fabbrica del prodotto
 
 (4)
 
@@ -5209,6 +5260,18 @@ di prodotti originari
 
 (3)
 
+o
+
+– materiali chimici o paste tessili, oppure
+– carta
+o
+Stampa accompagnata da almeno due delle operazioni preparatorie di finissaggio (quali purga, sbianca,
+mercerizzo, termofissaggio, sollevamento del pelo,
+calandratura, trattamento per impartire stabilità
+dimensionale, finissaggio antipiega, decatissaggio,
+impregnazione superficiale, rammendo e slappolatura), a condizione che il valore dei tessuti non stampati
+utilizzati non ecceda il 47,5 % del prezzo franco
+fabbrica del prodotto
 ex Capitolo 53 Altre fibre tessili vegetali; filati di carta e tessuti
 di filati di carta; esclusi:
 da 5306 a
@@ -5225,8 +5288,6 @@ filati di carta:
 – contenenti fili di gomma
 – altri
 
-o
-
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli della stessa voce del prodotto
 Fabbricazione a partire da(7):
@@ -5242,16 +5303,6 @@ Fabbricazione a partire da(7):
 – fibre naturali,
 – fibre sintetiche o artificiali in fiocco, non cardate
 né pettinate, né altrimenti preparate per la filatura,
-– materiali chimici o paste tessili, oppure
-– carta
-o
-Stampa accompagnata da almeno due delle operazioni preparatorie di finissaggio (quali purga, sbianca,
-mercerizzo, termofissaggio, sollevamento del pelo,
-calandratura, trattamento per impartire stabilità
-dimensionale, finissaggio antipiega, decatissaggio,
-impregnazione superficiale, rammendo e slappolatura), a condizione che il valore dei tessuti non
-stampati utilizzati non ecceda il 47,5 % del prezzo
-franco fabbrica del prodotto
 
 (4)
 
@@ -5275,6 +5326,22 @@ di prodotti originari
 da 5401 a
 5406
 
+5407 e 5408
+
+82
+
+o
+
+– materiali chimici o paste tessili, oppure
+– carta
+o
+Stampa accompagnata da almeno due delle operazioni preparatorie di finissaggio (quali purga, sbianca,
+mercerizzo, termofissaggio, sollevamento del pelo,
+calandratura, trattamento per impartire stabilità
+dimensionale, finissaggio antipiega, decatissaggio,
+impregnazione superficiale, rammendo e slappolatura), a condizione che il valore dei tessuti non
+stampati utilizzati non ecceda il 47,5 % del prezzo
+franco fabbrica del prodotto
 Filati, monofilamenti e fili di filamenti sintetici o Fabbricazione a partire da(7):
 artificiali
 – seta greggia o cascami di seta, cardati o pettinati o
@@ -5295,24 +5362,6 @@ né pettinate, né altrimenti preparate per la filatura,
 – carta
 o
 Stampa accompagnata da almeno due delle operazioni preparatorie di finissaggio (quali purga, sbianca,
-mercerizzo, termofissaggio, sollevamento del pelo,
-calandratura, trattamento per impartire stabilità
-dimensionale, finissaggio antipiega, decatissaggio,
-impregnazione superficiale, rammendo e slappolatura), a condizione che il valore dei tessuti non stampati
-utilizzati non ecceda il 47,5 % del prezzo franco
-fabbrica del prodotto
-Fibre sintetiche o artificiali in fiocco
-Fabbricazione a partire da sostanze chimiche o da
-paste tessili
-
-5407 e 5408
-
-da 5501 a
-5507
-
-82
-
-o
 
 (4)
 
@@ -5333,34 +5382,40 @@ di prodotti originari
 
 (3)
 
+da 5501 a
+5507
 da 5508 a
 5511
 
+da 5512 a
+5516
+
+83
+
+Fibre sintetiche o artificiali in fiocco
 Filati e filati per cucire di fibre sintetiche o
 artificiali in fiocco
 
+Tessuti di fibre sintetiche o artificiali in fiocco:
+– contenenti fili di gomma
+– altri
+
+o
+
+mercerizzo, termofissaggio, sollevamento del pelo,
+calandratura, trattamento per impartire stabilità
+dimensionale, finissaggio antipiega, decatissaggio,
+impregnazione superficiale, rammendo e slappolatura), a condizione che il valore dei tessuti non stampati
+utilizzati non ecceda il 47,5 % del prezzo franco
+fabbrica del prodotto
+Fabbricazione a partire da sostanze chimiche o da
+paste tessili
 Fabbricazione a partire da(7):
 – seta greggia o cascami di seta, cardati o pettinati o
 altrimenti preparati per la filatura,
 – fibre naturali, non cardate né pettinate né altrimenti preparate per la filatura,
 – materiali chimici o paste tessili, oppure
 – materiali per la produzione della carta
-
-da 5512 a
-5516
-
-Tessuti di fibre sintetiche o artificiali in fiocco:
-– contenenti fili di gomma
-– altri
-
-ex Capitolo 56 Ovatte, feltri e stoffe non tessute; filati speciali;
-spago, corde e funi; manufatti di corderia;
-esclusi:
-
-83
-
-o
-
 Fabbricazione a partire da filati semplici(7)
 Fabbricazione a partire da(7):
 – filati di cocco,
@@ -5374,12 +5429,6 @@ Stampa accompagnata da almeno due delle operazioni preparatorie di finissaggio (
 mercerizzo, termofissaggio, sollevamento del pelo,
 calandratura, trattamento per impartire stabilità
 dimensionale, finissaggio antipiega, decatissaggio,
-impregnazione superficiale, rammendo e slappolatura), a condizione che il valore dei tessuti non stampati
-utilizzati non ecceda il 47,5 % del prezzo franco
-fabbrica del prodotto
-Fabbricazione a partire da(7):
-– filati di cocco,
-– fibre naturali,
 
 (4)
 
@@ -5402,8 +5451,12 @@ di prodotti originari
 
 o
 
-– materiali chimici o paste tessili, oppure
-– materiali per la produzione della carta
+impregnazione superficiale, rammendo e slappolatura), a condizione che il valore dei tessuti non stampati
+utilizzati non ecceda il 47,5 % del prezzo franco
+fabbrica del prodotto
+ex Capitolo 56 Ovatte, feltri e stoffe non tessute; filati speciali;
+spago, corde e funi; manufatti di corderia;
+esclusi:
 5602
 
 Feltri, anche impregnati, spalmati, ricoperti o
@@ -5416,6 +5469,15 @@ stratificati:
 
 84
 
+Fili e corde di gomma, ricoperti di materie
+tessili; filati tessili, lamelle o forme simili delle
+voci 5404 o 5405, impregnati, spalmati, ricoperti
+
+Fabbricazione a partire da(7):
+– filati di cocco,
+– fibre naturali,
+– materiali chimici o paste tessili, oppure
+– materiali per la produzione della carta
 Fabbricazione a partire da(7):
 – fibre naturali, o
 – materiali chimici o paste tessili
@@ -5432,20 +5494,6 @@ Fabbricazione a partire da(7):
 – fibre naturali,
 – fiocco artificiale ottenuto a partire dalla caseina, o
 – materiali chimici o paste tessili
-
-Fili e corde di gomma, ricoperti di materie
-tessili; filati tessili, lamelle o forme simili delle
-voci 5404 o 5405, impregnati, spalmati, ricoperti
-o rivestiti di gomma o di materia plastica:
-– Fili e corde di gomma, ricoperti di materie
-Fabbricazione a partire da filati o corde di gomma,
-tessili
-non ricoperti di materie tessili
-– altri
-Fabbricazione a partire da(7):
-– fibre naturali, non cardate, né pettinate, né altrimenti preparate per la filatura,
-– materiali chimici o paste tessili, oppure
-– materiali per la produzione della carta
 
 (4)
 
@@ -5466,12 +5514,14 @@ di prodotti originari
 
 (3)
 
-5605
+o
 
-Filati metallici e filati metallizzati, anche spiralati (vergolinati), costituiti da filati tessili, lamelle
-o forme simili delle voci 5404 o 5405, combinati
-con metallo in forma di fili, di lamelle o di
-polveri, oppure ricoperti di metallo
+o rivestiti di gomma o di materia plastica:
+– Fili e corde di gomma, ricoperti di materie
+tessili
+– altri
+
+5605
 
 5606
 
@@ -5479,12 +5529,18 @@ Capitolo 57
 
 85
 
-o
-
+Fabbricazione a partire da filati o corde di gomma,
+non ricoperti di materie tessili
 Fabbricazione a partire da(7):
-– fibre naturali,
-– fibre sintetiche o artificiali in fiocco, non cardate,
+– fibre naturali, non cardate, né pettinate, né altrimenti preparate per la filatura,
+– materiali chimici o paste tessili, oppure
+– materiali per la produzione della carta
+Filati metallici e filati metallizzati, anche spirala- Fabbricazione a partire da(7):
+ti (vergolinati), costituiti da filati tessili, lamelle – fibre naturali,
+o forme simili delle voci 5404 o 5405, combinati – fibre sintetiche o artificiali in fiocco, non cardate,
+con metallo in forma di fili, di lamelle o di
 né pettinate, né altrimenti preparate per la filatura,
+polveri, oppure ricoperti di metallo
 – materiali chimici o paste tessili, oppure
 – materiali per la produzione della carta
 Filati spiralati (vergolinati), lamelle o forme
@@ -5509,11 +5565,6 @@ Tuttavia:
 – le fibre di polipropilene delle voci 5503 e 5506, o
 – i fasci di fibre di polipropilene della voce 5501,
 nei quali la denominazione di un singolo filamento o
-di una singola fibra è comunque inferiore a 9 decitex,
-possono essere utilizzati a condizione che il loro
-valore totale non ecceda il 40 % del prezzo franco
-fabbrica del prodotto
-Il tessuto di iuta può essere utilizzato come supporto
 
 (4)
 
@@ -5536,8 +5587,6 @@ di prodotti originari
 
 – di altri feltri
 
-Fabbricazione a partire da(7):
-
 – altri
 
 ex capitolo 58
@@ -5552,6 +5601,12 @@ di gomma
 
 o
 
+di una singola fibra è comunque inferiore a 9 decitex,
+possono essere utilizzati a condizione che il loro
+valore totale non ecceda il 40 % del prezzo franco
+fabbrica del prodotto
+Il tessuto di iuta può essere utilizzato come supporto
+Fabbricazione a partire da(7):
 – fibre naturali, non cardate, né pettinate, né altrimenti preparate per la filatura, o
 – materiali chimici o paste tessili
 Fabbricazione a partire da(7):
@@ -5561,6 +5616,7 @@ Fabbricazione a partire da(7):
 – fibre sintetiche o artificiali in fiocco non cardate,
 né pettinate, né altrimenti preparate per la filatura
 Il tessuto di iuta può essere utilizzato come supporto
+
 Fabbricazione a partire da filati semplici(7)
 Fabbricazione a partire da(7):
 – fibre naturali,
@@ -5572,10 +5628,6 @@ o
 Stampa accompagnata da almeno due delle operazioni preparatorie di finissaggio (quali purga, sbianca,
 mercerizzo, termofissaggio, sollevamento del pelo,
 calandratura, trattamento per impartire stabilità
-dimensionale, finissaggio antipiega, decatissaggio,
-impregnazione superficiale, rammendo e slappolatura), a condizione che il valore dei tessuti non stampati
-utilizzati non ecceda il 47,5 % del prezzo franco
-fabbrica del prodotto
 
 (4)
 
@@ -5598,14 +5650,19 @@ di prodotti originari
 
 5805
 
+5810
+
+5901
+
+5902
+
+87
+
 Arazzi tessuti a mano (tipo Gobelins, Fiandra,
 Aubusson, Beauvais e simili) ed arazzi fatti
 all’ago (per esempio a piccolo punto, a punto a
 croce), anche confezionati
 Ricami in pezza, in strisce o in motivi
-
-Fabbricazione a partire da materiali di qualsiasi voce,
-esclusi quelli della stessa voce del prodotto
 
 Tessuti spalmati di colla o di sostanze amidacee,
 dei tipi utilizzati in legatoria, per cartonaggi,
@@ -5620,37 +5677,24 @@ poliesteri o di rayon viscosa:
 materie tessili
 – altri
 
-Fabbricazione a partire da filati
-
-5810
-
-5901
-
-5902
-
-5903
-
-87
-
-Tessuti impregnati, spalmati o ricoperti di
-materia plastica o stratificati con materia plastica, diversi da quelli della voce 5902
-
 o
 
+dimensionale, finissaggio antipiega, decatissaggio,
+impregnazione superficiale, rammendo e slappolatura), a condizione che il valore dei tessuti non stampati
+utilizzati non ecceda il 47,5 % del prezzo franco
+fabbrica del prodotto
+Fabbricazione a partire da materiali di qualsiasi voce,
+esclusi quelli della stessa voce del prodotto
 Fabbricazione:
 – a partire da materiali di qualsiasi voce, esclusi
 quelli della stessa voce del prodotto, e
 – in cui il valore di tutti i materiali utilizzati non
 ecceda il 50 % del prezzo franco fabbrica del prodotto
+Fabbricazione a partire da filati
 
 Fabbricazione a partire da filati
 Fabbricazione a partire da sostanze chimiche o da
 paste tessili
-Fabbricazione a partire da filati
-o
-Stampa accompagnata da almeno due delle operazioni preparatorie o di finissaggio (quali purga, sbianca,
-mercerizzo, termofissaggio, sollevamento del pelo,
-calandratura, trattamento per impartire stabilità
 
 (4)
 
@@ -5671,10 +5715,12 @@ di prodotti originari
 
 (3)
 
-5904
-5905
+5903
 
-88
+Tessuti impregnati, spalmati o ricoperti di
+materia plastica o stratificati con materia plastica, diversi da quelli della voce 5902
+
+5904
 
 Linoleum, anche tagliati; rivestimenti del suolo
 costituiti da una spalmatura o da una ricopertura
@@ -5684,13 +5730,22 @@ Rivestimenti murali di materie tessili:
 con gomma, materie plastiche o altre materie
 – altri
 
+Fabbricazione a partire da filati
 o
-
+Stampa accompagnata da almeno due delle operazioni preparatorie o di finissaggio (quali purga, sbianca,
+mercerizzo, termofissaggio, sollevamento del pelo,
+calandratura, trattamento per impartire stabilità
 dimensionale, finissaggio antipiega, decatissaggio,
 impregnazione superficiale, rammendo e slappolatura), a condizione che il valore dei tessuti non stampati
 utilizzati non ecceda il 47,5 % del prezzo franco
 fabbrica del prodotto
 Fabbricazione a partire da(7):
+
+5905
+
+88
+
+o
 
 Fabbricazione a partire da filati
 Fabbricazione a partire da(7):
@@ -5705,9 +5760,7 @@ Stampa accompagnata da almeno due delle operazioni preparatorie di finissaggio (
 mercerizzo, termofissaggio, sollevamento del pelo,
 calandratura, trattamento per impartire stabilità
 dimensionale, finissaggio antipiega, decatissaggio,
-impregnazione superficiale, rammendo e slappolatura), a condizione che il valore dei tessuti non stampati
-utilizzati non ecceda il 47,5 % del prezzo franco
-fabbrica del prodotto
+impregnazione superficiale, rammendo e slappolatu-
 
 (4)
 
@@ -5728,17 +5781,22 @@ di prodotti originari
 
 (3)
 
-5906
+o
 
-Tessuti gommati, diversi da quelli della voce
-5902:
-– Stoffe a maglia
+ra), a condizione che il valore dei tessuti non stampati
+utilizzati non ecceda il 47,5 % del prezzo franco
+fabbrica del prodotto
+5906
 
 5907
 
 5908
 
 89
+
+Tessuti gommati, diversi da quelli della voce
+5902:
+– Stoffe a maglia
 
 – Altri tessuti di filati sintetici contenenti, in
 peso, più del 90 % di materie tessili
@@ -5753,9 +5811,6 @@ candele o simili; reticelle ad incandescenza e
 stoffe tubolari a maglia occorrenti per la loro
 fabbricazione, anche impregnate:
 – Reticelle ad incandescenza, impregnate
-– altri
-
-o
 
 Fabbricazione a partire da(7):
 – fibre naturali,
@@ -5776,8 +5831,6 @@ utilizzati non ecceda il 47,5 % del prezzo franco
 fabbrica del prodotto
 
 Fabbricazione a partire da stoffe tubolari a maglia
-Fabbricazione a partire da materiali di qualsiasi voce,
-esclusi quelli della stessa voce del prodotto
 
 (4)
 
@@ -5798,8 +5851,15 @@ di prodotti originari
 
 (3)
 
+– altri
+
+Fabbricazione a partire da materiali di qualsiasi voce,
+esclusi quelli della stessa voce del prodotto
+
 da 5909 a
 5911
+
+90
 
 Manufatti tessili per usi industriali:
 – Dischi e corone per lucidare, diversi da quelli
@@ -5809,10 +5869,6 @@ utilizzati nelle macchine per cartiere o per
 altri usi tecnici, anche impregnati o spalmati,
 tubolari o senza fine, a catene e/o a trame
 semplici o multiple, o a tessitura piana, a catene e/o a trame multiple della voce 5911
-
-– altri
-
-90
 
 o
 
@@ -5837,12 +5893,6 @@ di una resina di acido tereftalico, di 1,4 cicloesandictanolo e di acido isoftal
 cardate, né pettinate, né altrimenti preparate per
 la filatura, o
 – materiali chimici o paste tessili
-Fabbricazione a partire da(7):
-– filati di cocco,
-– fibre naturali,
-– fibre sintetiche o artificiali in fiocco, non cardate, né
-pettinate, né altrimenti preparate per la filatura, o
-– materiali chimici o paste tessili
 
 (4)
 
@@ -5863,11 +5913,27 @@ di prodotti originari
 
 (3)
 
+– altri
+
+Fabbricazione a partire da(7):
+
+o
+
+– filati di cocco,
+– fibre naturali,
+– fibre sintetiche o artificiali in fiocco, non cardate, né
+pettinate, né altrimenti preparate per la filatura, o
+– materiali chimici o paste tessili
+Fabbricazione a partire da(7):
+– fibre naturali,
+– fibre sintetiche o artificiali in fiocco, non cardate,
+né pettinate, né altrimenti preparate per la filatura,
+o
+– materiali chimici o paste tessili
+
 Capitolo 60
 
 Stoffe a maglia
-
-Fabbricazione a partire da(7):
 
 Capitolo 61
 
@@ -5887,33 +5953,15 @@ o
 
 ex capitolo 62
 
-Indumenti ed accessori di abbigliamento, diversi
+Indumenti ed accessori di abbigliamento, diversi Fabbricazione a partire da filati(7) (9)
 da quelli a maglia, esclusi:
-Indumenti per donna, ragazza e bambini piccoli
-(bebè) ed accessori di abbigliamento confezionati per bambini piccoli, ricamati
+Indumenti per donna, ragazza e bambini piccoli Fabbricazione a partire da filati(9)
+(bebè) ed accessori di abbigliamento confeziona- o
 
 ex 6202,
 ex 6204,
-ex 6206,
-ex 6209 ed
-ex 6211
 
 91
-
-o
-
-– fibre naturali,
-– fibre sintetiche o artificiali in fiocco, non cardate,
-né pettinate, né altrimenti preparate per la filatura,
-o
-– materiali chimici o paste tessili
-
-Fabbricazione a partire da filati(7) (9)
-Fabbricazione a partire da filati(9)
-o
-Fabbricazione a partire da tessuti non ricamati, a
-condizione che il loro valore non ecceda il 40 % del
-prezzo franco fabbrica del prodotto(9)
 
 (4)
 
@@ -5934,12 +5982,17 @@ di prodotti originari
 
 (3)
 
+ex 6206,
+ex 6209 ed
+ex 6211
 ex 6210 ed
 ex 6216
 
-Equipaggiamenti ignifughi in tessuto ricoperto
-di un foglio di poliestere alluminizzato
+ti per bambini piccoli, ricamati
 
+Fabbricazione a partire da tessuti non ricamati, a
+condizione che il loro valore non ecceda il 40 % del
+prezzo franco fabbrica del prodotto(9)
 Fabbricazione a partire da filati(9)
 o
 Fabbricazione a partire da tessuti non spalmati, a
@@ -5952,6 +6005,9 @@ Fazzoletti da naso o da taschino; scialli, sciarpe,
 foulard, fazzoletti da collo, sciarpette, mantiglie,
 veli e velette e manufatti simili:
 – ricamati
+
+Equipaggiamenti ignifughi in tessuto ricoperto
+di un foglio di poliestere alluminizzato
 
 – altri
 
@@ -8762,12 +8818,12 @@ Macchine e apparecchi per prove di durezza, di
 trazione, di compressione, di elasticità o di altre utilizzati non ecceda il 40 % del prezzo franco
 proprietà meccaniche dei materiali (per esempio: fabbrica del prodotto
 metalli, legno, tessili, carta, materie plastiche)
-Fabbricazione in cui il valore di tutti i materiali
 Densimetri, aerometri, pesaliquidi e strumenti
-utilizzati non ecceda il 40 % del prezzo franco
+Fabbricazione in cui il valore di tutti i materiali
 simili a galleggiamento, termometri, pirometri,
-fabbrica del prodotto
+utilizzati non ecceda il 40 % del prezzo franco
 barometri, igrometri e psicometri, registratori o
+fabbrica del prodotto
 no, anche combinati fra loro
 Strumenti ed apparecchi di misura o di controllo Fabbricazione in cui il valore di tutti i materiali
 della portata, del livello, della pressione o di altre utilizzati non ecceda il 40 % del prezzo franco
@@ -9024,8 +9080,8 @@ utilizzati non ecceda il 50 % del prezzo franco
 fabbrica del prodotto
 
 Fabbricazione a partire da materiali di qualsiasi voce, Fabbricazione in cui il valore di tutti i
-materiali utilizzati non ecceda il 40 %
 esclusi quelli della stessa voce del prodotto
+materiali utilizzati non ecceda il 40 %
 del prezzo franco fabbrica del prodotto
 
 Fabbricazione a partire da materiali di qualsiasi voce, Fabbricazione in cui il valore di tutti i
