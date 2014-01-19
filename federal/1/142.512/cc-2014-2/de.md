@@ -1,0 +1,4935 @@
+---
+jurisdiction: "CH"
+sr: "142.512"
+eli: "https://fedlex.data.admin.ch/eli/cc/2014/2"
+title: "Verordnung vom 18. Dezember 2013 über das zentrale Visa-Informationssystem und das nationale Visumsystem (Visa-Informationssystem-Verordnung, VISV)"
+short: "VISV"
+lang: "de"
+version: "2014-01-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20140120/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-2-20140120-de-pdf-a.pdf"
+format: "pdf"
+---
+
+Verordnung
+über das zentrale Visa-Informationssystem und
+das nationale Visumsystem
+
+142.512
+
+(Visa-Informationssystem-Verordnung, VISV)
+vom 18. Dezember 2013 (Stand am 20. Januar 2014)
+
+Der Schweizerische Bundesrat,
+gestützt auf Artikel 109e des Ausländergesetzes vom 16. Dezember 20051
+(AuG),
+verordnet:
+
+1. Kapitel: Allgemeine Bestimmungen
+Art. 1
+
+Gegenstand
+
+Diese Verordnung regelt:
+a.
+
+die Verantwortung für das nationale Visumsystem (ORBIS) und dessen Inhalt;
+
+b.
+
+die Zugangsberechtigungen der Behörden zum ORBIS;
+
+c.
+
+die Zugangsberechtigungen der Behörden zum zentralen Visa-Informationssystem (C-VIS);
+
+d.
+
+das Verfahren zur Übermittlung von Daten des C-VIS durch die zentrale
+Zugangsstelle an die Behörden nach den Artikeln 17 und 18;
+
+e.
+
+die Bearbeitung und die Aufbewahrungsdauer der Daten;
+
+f.
+
+die Rechte der betroffenen Personen;
+
+g.
+
+die Datensicherheit, die Datenschutzberatung sowie die Aufsicht über die
+Datenbearbeitung.
+
+Art. 2
+
+Begriffe
+
+Im Sinne dieser Verordnung bedeuten:
+
+AS 2014 3
+1
+SR 142.20
+
+1
+
+142.512
+
+Migration
+
+a.
+
+VIS-Mail: Kommunikationssystem, das die Datenübermittlung zwischen
+Staaten, für welche die Verordnung (EG) Nr. 767/20082 (EU-VIS-Verordnung) in Kraft getreten ist, über die Infrastruktur des C-VIS ermöglicht;
+
+b.
+
+Drittstaat: Staat, der weder Mitgliedstaat der Europäischen Union (EU)
+noch der Europäischen Freihandelsassoziation (EFTA) ist;
+
+c.
+
+Schengen-Staat: Staat, der durch eines der Schengen-Assoziierungsabkommen gebunden ist; diese Abkommen sind in Anhang 1 Ziffer 1 aufgeführt;
+
+d.
+
+Dublin-Staat: Staat, der durch eines der Dublin-Assoziierungsabkommen
+gebunden ist; diese Abkommen sind in Anhang 1 Ziffer 2 aufgeführt.
+
+2. Kapitel: Nationales Visumsystem
+1. Abschnitt: Verantwortung, Zweck und Struktur des Systems
+Art. 3
+
+Verantwortung
+
+1 Das Bundesamt für Migration (BFM) trägt die Verantwortung für das ORBIS.
+2 Es erlässt ein Bearbeitungsreglement, das namentlich die Massnahmen festlegt, die
+
+zur Gewährleistung des Datenschutzes und der Datensicherheit notwendig sind.
+Art. 4
+
+Zweck
+
+ORBIS dient folgenden Zwecken:
+a.
+
+Erfassung und Speicherung der Daten zu Visumgesuchen;
+
+b.
+
+Übermittlung der in Anwendung der EU-VIS-Verordnung3 erfassten Daten
+an das C-VIS;
+
+c.
+
+Zugang zu den Daten des C-VIS.
+
+Art. 5
+
+Inhalt und Struktur
+
+1 Das ORBIS enthält zu jedem zulässigen Visumgesuch die Daten, die in Anhang 2
+
+festgelegt sind.
+2 Die in Anwendung der EU-VIS-Verordnung4 im ORBIS erfassten Daten werden
+
+automatisch an das C-VIS übermittelt.
+3 Sämtliche Änderungen und Löschungen von Daten, die in Anwendung der EU-
+
+VIS-Verordnung im ORBIS erfasst wurden, werden über das ORBIS automatisch an
+das C-VIS übermittelt.
+2
+
+3
+4
+
+2
+
+Verordnung (EG) Nr. 767/2008 des Europäischen Parlaments und des Rates vom
+9. Juli 2008 über das Visa-Informationssystem (VIS) und den Datenaustausch zwischen
+den Mitgliedstaaten über Visa für einen kurzfristigen Aufenthalt (VIS-Verordnung),
+ABl. L 218 vom 13.8.2008, S. 60; zuletzt geändert durch Verordnung (EU) Nr. 610/2013,
+ABl. L 182 vom 29.6.2013, S. 1.
+Siehe Fussnote zu Art. 2 Bst. a.
+Siehe Fussnote zu Art. 2 Bst. a.
+
+Visa-Informationssystem-Verordnung
+
+142.512
+
+2. Abschnitt: Erfassung der Daten und Übermittlung an das C-VIS
+Art. 6
+
+Erfassung der Daten
+
+1 Ist ein Visumgesuch nach Artikel 19 der Verordnung (EG) Nr. 810/20095 (EU-
+
+Visakodex) zulässig, so erfassen die Visumbehörden nach den Artikeln 8–14 der
+EU-VIS-Verordnung6 die Daten nach Anhang 2 im ORBIS; zunächst sind die Daten
+der Kategorie I zu erfassen und anschliessend, je nach Verlauf des Verfahrens, die
+Daten der Kategorien II–VI.
+2
+
+Betrifft das Gesuch ein Schengen-Visum der Kategorie A oder C nach Artikel 11a
+Buchstaben a–d der Verordnung vom 22. Oktober 20087 über die Einreise und die
+Visumerteilung, so werden die Daten der Kategorien I–VI nach Artikel 5 Absatz 2
+an das C-VIS übermittelt.
+3 Die
+
+Visumbehörden erfassen zudem die in Anhang 2 aufgeführten Daten der
+Kategorie VII. Diese Daten werden nicht an das C-VIS übermittelt.
+Art. 7
+
+Erfassung in Vertretung eines anderen Schengen-Staates
+
+1 Erfasst eine schweizerische Behörde die Daten zu einem Visumgesuch in Vertre-
+
+tung eines anderen Schengen-Staates, so gibt sie im ORBIS den Namen des vertretenen Staates an.
+2 Wenn die Behörde nach Absatz 1 ein Visum erteilt, ablehnt, aufhebt, annulliert
+
+oder verlängert oder wenn sie die Prüfung des Gesuchs nicht fortführt, wird der
+Name des vertretenen Staates automatisch an das C-VIS übermittelt.
+Art. 8
+
+Besitzer der Daten, die an das C-VIS übermittelt werden
+
+1 Die Schweiz ist Besitzerin der von den schweizerischen Visumbehörden bei der
+
+Erfassung eines Visumgesuchs und bei einem entsprechenden Entscheid eingegebenen Daten, die an das C-VIS übermittelt werden.
+2 Die Visumbehörden dürfen die in einem Gesuchsdatensatz des C-VIS enthaltenen
+
+Fingerabdrücke kopieren und sie in einen neuen Gesuchsdatensatz einfügen. Sie
+werden zur Besitzerin des so erstellten neuen Datensatzes.
+Art. 9
+
+Verknüpfungen zwischen den Gesuchsdatensätzen
+
+1 Die Visumbehörden dürfen aufgrund der Zugehörigkeit der Gesuchstellerin oder
+
+des Gesuchstellers zu einer Gruppe von Reisenden oder zu einer gemeinsam reisen-
+
+5
+
+6
+7
+
+Verordnung (EG) Nr. 810/2009 des Europäischen Parlaments und des Rates vom
+13. Juli 2009 über einen Visakodex der Gemeinschaft (Visakodex), ABl. L 243 vom
+15.9.2009, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 610/2013, ABl. L 182
+vom 29.6.2013, S. 1.
+Siehe Fussnote zu Art. 2 Bst. a.
+SR 142.204
+
+3
+
+142.512
+
+Migration
+
+den Familie nach Artikel 8 Absatz 4 der EU-VIS-Verordnung8 Verknüpfungen
+zwischen Gesuchsdatensätzen erstellen oder löschen.
+2 Die schweizerische Behörde, welche die Daten eines Gesuchsdatensatzes erfasst
+hat, darf diesen nach Artikel 8 Absatz 3 der EU-VIS-Verordnung mit anderen Datensätzen der gleichen gesuchstellenden Person verknüpfen oder die entsprechenden
+Verknüpfungen löschen.
+
+3. Abschnitt: Online-Zugang zum ORBIS
+(Art. 109c AuG)
+
+Art. 10
+1 Die folgenden Behörden haben zur Erfüllung der ihnen übertragenen Aufgaben
+
+online Zugang zu den Daten des ORBIS:
+
+8
+
+4
+
+a.
+
+beim BFM:
+1. die Abteilung Zulassung Aufenthalt und die Abteilung Einreise: zur Erfüllung ihrer Aufgaben in den Bereichen Visa, Reisedokumente und
+Identifikation,
+2. der Direktionsbereich Asyl: zur Prüfung der Asylgesuche,
+3. die Registratur: zur Archivierung,
+4. die Sektion Informatik und der Statistikdienst: zur Erstellung von Visastatistiken,
+5. die Abteilung Zulassung Arbeitsmarkt: zur Prüfung von Gesuchen im
+Bereich des Ausländerrechts;
+
+b.
+
+die Grenzposten der kantonalen Polizeibehörden und das Grenzwachtkorps:
+zur Durchführung von Personenkontrollen und zur Erteilung von Ausnahmevisa;
+
+c.
+
+die schweizerischen Vertretungen im Ausland und die Mission der Schweiz
+bei der UNO in Genf: zur Prüfung von Visumgesuchen;
+
+d.
+
+das Staatssekretariat, die Politische Direktion und die Konsularische Direktion des Eidgenössischen Departements für auswärtige Angelegenheiten
+(EDA): zur Prüfung von Visumgesuchen und von Beschwerden im Zuständigkeitsbereich des EDA;
+
+e.
+
+die Zentrale Ausgleichsstelle: zur Abklärung von Leistungsgesuchen und zur
+Zuteilung und Überprüfung von AHV-Versichertennummern;
+
+f.
+
+beim Bundesamt für Polizei (fedpol):
+
+Siehe Fussnote zu Art. 2 Bst. a.
+
+Visa-Informationssystem-Verordnung
+
+1.
+2.
+
+3.
+
+4.
+
+5.
+6.
+7.
+
+9
+10
+
+142.512
+
+der Rechtsdienst: zum Erlass von Verfügungen von Fernhaltemassnahmen zur Wahrung der inneren und äusseren Sicherheit der Schweiz
+nach den Artikeln 67 Absatz 4 und 68 Absatz 3 AuG,
+die für das automatisierte Polizeifahndungssystem (RIPOL) zuständigen Dienststellen: zur Personenidentifikation im Zusammenhang mit
+der Kontrolle der RIPOL-Erfassung nach der RIPOL-Verordnung vom
+15. Oktober 20089,
+die Dienststellen, die für den internationalen Schriftverkehr zuständig
+sind, und die Einsatzzentrale: zur Personenidentifikation in den Bereichen des interkantonalen und internationalen polizeilichen Nachrichtenaustausches sowie zur Prüfung von Fernhaltemassnahmen zur Wahrung der inneren und äusseren Sicherheit der Schweiz,
+die zuständigen Dienststellen der Bundeskriminalpolizei:
+– zur Personenidentifikation im Zusammenhang mit der Amts- und
+Rechtshilfe, bei sicherheits- und gerichtspolizeilichen Aufgaben
+und im Bereich des interkantonalen und internationalen polizeilichen Nachrichtenaustausches
+– zur Prüfung der Eignung einer Person für ein Zeugenschutzprogramm und zur Durchführung von Gefährdungsanalysen,
+der Dienst Ausweisschriften und Nachforschungen nach vermissten
+Personen: zu Nachforschungen im Zusammenhang mit dem Aufenthalt
+dieser Personen,
+die für die Führung des automatisierten Fingerabdruck-Identifikationssystems (AFIS) zuständige Dienststelle: zur Personenidentifikation
+nach Artikel 102 Absatz 1 AuG,
+der zuständige Dienst bei der Meldestelle Geldwäscherei: zur Identifikation von Personen und zur Feststellung ihres Aufenthaltsstatus im
+Zusammenhang mit der gesetzlichen Aufgabe der Meldestelle im
+Kampf gegen Geldwäscherei und deren Vortaten, organisiertes Verbrechen und Terrorismusfinanzierung nach Artikel 23 des Geldwäschereigesetzes vom 10. Oktober 199710;
+
+g.
+
+die kantonalen und kommunalen Migrationsbehörden und die kantonalen
+Polizeibehörden: zur Erfüllung ihrer Aufgaben im Ausländerbereich;
+
+h.
+
+die Zivilstandsämter und ihre Aufsichtsbehörden sowie das Eidgenössische
+Amt für Zivilstandswesen: zur Prüfung der Rechtmässigkeit des Aufenthalts
+in der Schweiz von Verlobten ohne schweizerische Staatsbürgerschaft sowie
+zur Mitteilung der Identität von Verlobten, die keinen Nachweis für die
+Rechtmässigkeit ihres Aufenthalts erbracht haben, an die zuständige Behörde;
+
+SR 361.0
+SR 955.0
+
+5
+
+142.512
+
+Migration
+
+i.
+
+beim Bundesamt für Justiz:
+1. der Direktionsbereich Internationale Rechtshilfe: zur Erfüllung seiner
+Aufgaben im Zusammenhang mit Verfahren der internationalen
+Rechtshilfe nach dem Rechtshilfegesetz vom 20. März 198111,
+2. der Direktionsbereich Privatrecht: zur Erfüllung seiner Aufgaben im
+Zusammenhang mit Verfahren nach dem Bundesgesetz vom
+21. Dezember 200712 über internationale Kindesentführung und die
+Haager Übereinkommen zum Schutz von Kindern und Erwachsenen;
+
+j.
+
+der Nachrichtendienst des Bundes: zur Prüfung von Fernhaltemassnahmen
+zur Wahrung der inneren und äusseren Sicherheit der Schweiz nach dem
+Bundesgesetz vom 21. März 199713 über Massnahmen zur Wahrung der inneren Sicherheit;
+
+k.
+
+das Bundesverwaltungsgericht: für die Instruktion von Beschwerden nach
+dem AuG;
+
+l.
+
+die Eidgenössische Steuerverwaltung: zur Erfüllung ihrer Aufgaben im Zusammenhang mit:
+1. der Erhebung der Mehrwertsteuer auf den im Inland von steuerpflichtigen Personen gegen Entgelt erbrachten Leistungen (Inlandsteuer) und
+auf dem Bezug von Leistungen von Unternehmen mit Sitz im Ausland
+durch Empfängerinnen und Empfänger im Inland (Bezugsteuer) sowie
+bei der Erhebung der Verrechnungssteuer,
+2. der Durchführung von Strafverfahren und von Amts- oder Rechtshilfeverfahren;
+
+m. die Eidgenössische Zollverwaltung: zur Erfüllung ihrer Aufgaben bei der
+Erhebung der Mehrwertsteuer auf der Einfuhr von Gegenständen (Einfuhrsteuer);
+n.
+
+die Zollfahndung: zur Personenidentifikation.
+
+2 Die Zugangsberechtigungen sind in Anhang 2 geregelt.
+
+3. Kapitel: Zentrales Visa-Informationssystem
+1. Abschnitt: Online-Abfrage des C-VIS
+(Art. 109a AuG)
+
+Art. 11
+1 Die folgenden Behörden können zur Erfüllung der ihnen übertragenen Aufgaben
+
+online Daten des C-VIS abfragen:
+
+11
+12
+13
+
+6
+
+SR 351.1
+SR 211.222.32
+SR 120
+
+Visa-Informationssystem-Verordnung
+
+142.512
+
+a.
+
+beim BFM:
+1. die Abteilung Einreise und die Abteilung Zulassung Aufenthalt: zur Erfüllung ihrer Aufgaben im Visumbereich,
+2. die Dublin-Sektionen sowie die mit der Prüfung der Asylgesuche beauftragten Mitarbeiterinnen und Mitarbeiter der Empfangs- und Verfahrenszentren: zur Bestimmung des für die Prüfung eines Asylgesuchs
+zuständigen Dublin-Staates,
+3. der Direktionsbereich Asyl: zur Prüfung von Asylgesuchen, über die
+die Schweiz entscheiden muss,
+4. der Statistikdienst: zur Erstellung von Visastatistiken nach Artikel 17
+der EU-VIS-Verordnung14;
+
+b.
+
+die Grenzposten der kantonalen Polizeibehörden und das Grenzwachtkorps:
+zur Ausstellung von Ausnahmevisa;
+
+c.
+
+die schweizerischen Vertretungen im Ausland und die Mission der Schweiz
+bei der UNO in Genf: zur Prüfung von Visumgesuchen;
+
+d.
+
+das Staatssekretariat, die Konsularische Direktion und die Politische Direktion des EDA: zur Prüfung der Visumgesuche im Zuständigkeitsbereich des
+EDA;
+
+e.
+
+das Grenzwachtkorps und die zuständigen kantonalen Polizeibehörden:
+1. zur Durchführung von Kontrollen an den Aussengrenzen des SchengenRaums und im Hoheitsgebiet der Schweiz,
+2. zur Überprüfung der Identität von Visuminhaberinnen oder Visuminhabern, zur Prüfung der Echtheit von Visa oder zur Prüfung, ob die Voraussetzungen für eine Einreise in das Hoheitsgebiet der Schweiz oder
+für den dortigen Aufenthalt erfüllt sind,
+3. zur Identifikation von Personen ohne Visum, welche die Voraussetzungen für die Einreise in das Hoheitsgebiet der Schweiz oder für den dortigen Aufenthalt nicht oder nicht mehr erfüllen;
+
+f.
+
+die kantonalen Migrationsbehörden und die Gemeinden, auf welche die entsprechenden Kompetenzen durch die Kantone übertragen wurden: zur Erfüllung der Aufgaben im Visumbereich.
+
+2 Die
+
+Einsatzzentrale fedpol (EZ fedpol) kann als zentrale Zugangsstelle online
+Daten des C-VIS abfragen (Art. 20).
+
+3 Die Abfrageberechtigungen sind in Anhang 3 geregelt.
+
+14
+
+Siehe Fussnote zu Art. 2 Bst. a.
+
+7
+
+142.512
+
+Migration
+
+2. Abschnitt:
+Datenkategorien für die Abfrage des C-VIS und Umfang
+der Abfragerechte
+Art. 12
+
+Abfrage zur Prüfung von Visumgesuchen und für Visumentscheide
+
+1 Die Abfrage des C-VIS zur Prüfung von Visumgesuchen und für Visumentscheide
+
+erfolgt nach Artikel 15 Absatz 2 der EU-VIS-Verordnung15 anhand eines oder
+mehrerer der folgenden Daten:
+a.
+
+Gesuchsnummer;
+
+b.
+
+Vorname, Nachname, Geburtsname (früherer Nachname), Geschlecht sowie
+Datum, Ort und Land der Geburt;
+
+c.
+
+Art und Nummer des Reisedokuments, ausstellende Behörde, Ausstellungsdatum und Ablauf der Gültigkeit;
+
+d.
+
+Vorname, Nachname und Adresse der natürlichen Person oder Name und
+Adresse der juristischen Person, die die Einladung ausgesprochen hat oder
+die verpflichtet ist, die Kosten für den Lebensunterhalt der Visumgesuchstellerin oder des Visumgesuchstellers während des Aufenthalts zu tragen, sowie Vorname, Nachname und Adresse der Kontaktperson der juristischen
+Person;
+
+e.
+
+Fingerabdrücke;
+
+f.
+
+Nummer der Visumvignette und Ausstellungsdatum früher erteilter Visa.
+
+2 Ergibt die Suche einen Treffer, so kann die Behörde nach Artikel 15 Absatz 3 der
+
+EU-VIS-Verordnung die früheren Gesuchsdatensätze der Gesuchstellerin oder des
+Gesuchstellers und die verknüpften Gesuchsdatensätze nach Artikel 8 Absatz 4 der
+EU-VIS-Verordnung abfragen.
+Art. 13
+
+Abfrage bei Kontrollen an den Schengen-Aussengrenzen
+oder auf dem Hoheitsgebiet der Schweiz
+
+1 Die Abfrage des C-VIS bei Kontrollen an den Übergangsstellen der Aussengren-
+
+zen des Schengen-Raums zur Überprüfung der Identität der Visuminhaberin oder
+des Visuminhabers oder der Echtheit des Visums oder zur Prüfung, ob die Voraussetzungen für eine Einreise in den Schengen-Raum erfüllt sind, erfolgt nach Artikel
+18 Absatz 1 der EU-VIS-Verordnung16 anhand der Nummer der Visumvignette und
+der Fingerabdrücke der Visuminhaberin oder des Visuminhabers.
+2 Ergibt die Suche einen Treffer, so kann die Behörde nach Artikel 18 Absatz 4 der
+
+EU-VIS-Verordnung die Daten der Kategorien I, II und V–VII nach Anhang 3
+abfragen.
+
+15
+16
+
+8
+
+Siehe Fussnote zu Art. 2 Bst. a.
+Siehe Fussnote zu Art. 2 Bst. a.
+
+Visa-Informationssystem-Verordnung
+
+142.512
+
+3 Die Abfrage des C-VIS zur Überprüfung der Identität der Visuminhaberin oder des
+
+Visuminhabers oder der Echtheit des Visums oder zur Prüfung, ob die Voraussetzungen für eine Einreise in das Hoheitsgebiet der Schweiz oder für den dortigen
+Aufenthalt erfüllt sind, erfolgt nach Artikel 19 Absatz 1 der EU-VIS-Verordnung
+anhand der Nummer der Visumvignette und der Fingerabdrücke der Visuminhaberin
+oder des Visuminhabers oder ausschliesslich anhand der Nummer der Visumvignette.
+4 Ergibt die Suche einen Treffer, so kann die Behörde nach Artikel 19 Absatz 2 der
+
+EU-VIS-Verordnung die Daten der Kategorien nach Absatz 2 abfragen.
+Art. 14
+
+Abfrage zur Identifikation
+
+1 Eine Abfrage im C-VIS ausschliesslich anhand der Fingerabdrücke kann nach
+
+Artikel 20 Absatz 1 der EU-VIS-Verordnung17 durchgeführt werden, wenn:
+a.
+
+die Überprüfung einer Visuminhaberin oder eines Visuminhabers nach Artikel 13 nicht erfolgreich war;
+
+b.
+
+Zweifel an der Identität der Visuminhaberin oder des Visuminhabers oder an
+der Echtheit des Visums oder des Reisedokuments bestehen;
+
+c.
+
+die Identität einer Person ohne Visum überprüft werden muss.
+
+2 Ist die Abfrage anhand der Fingerabdrücke nicht erfolgreich oder können diese
+
+nicht genutzt werden, so kann eine Abfrage anhand folgender Daten durchgeführt
+werden:
+a.
+
+Vorname, Nachname, Geburtsname (früherer Nachname), Geschlecht sowie
+Datum, Ort und Land der Geburt; oder
+
+b.
+
+Art und Nummer des Reisedokuments, ausstellende Behörde, Ausstellungsdatum und Ablauf der Gültigkeit.
+
+3 Die Abfrage nach Absatz 2 kann in Kombination mit der derzeitigen Staatsangehö-
+
+rigkeit oder der Staatsangehörigkeit bei der Geburt durchgeführt werden.
+4 Ergibt die Suche einen Treffer, so kann die Behörde nach Artikel 20 Absatz 2 der
+
+EU-VIS-Verordnung die Daten der Kategorien I–VII nach Anhang 3 abfragen.
+Art. 15
+
+Abfrage zur Bestimmung des zuständigen Dublin-Staates
+
+1 Die Abfrage des C-VIS zur Bestimmung des nach den Artikeln 12 und 34 der
+
+Verordnung (EU) Nr. 604/201318 (EU-Dublin-Verordnung) zuständigen DublinStaates erfolgt anhand der Fingerabdrücke der asylsuchenden Person.
+
+17
+18
+
+Siehe Fussnote zu Art. 2 Bst. a.
+Verordnung (EU) Nr. 604/2013 des Europäischen Parlaments und des Rates vom 26. Juni
+2013 zur Festlegung der Kriterien und Verfahren zur Bestimmung des Mitgliedstaats, der
+für die Prüfung eines von einem Drittstaatsangehörigen oder Staatenlosen in einem
+Mitgliedstaat gestellten Antrags auf internationalen Schutz zuständig ist (Neufassung),
+Fassung gemäss ABl. L 180 vom 29.6.2013, S. 31.
+
+9
+
+142.512
+
+Migration
+
+2 Ist die Abfrage anhand der Fingerabdrücke nicht erfolgreich oder können diese
+
+nicht genutzt werden, so kann die Abfrage gemäss dem Verfahren nach Artikel 14
+Absätze 2 und 3 durchgeführt werden.
+3 Ergibt die Suche einen Treffer und wurde ein Visum erteilt oder verlängert, das
+
+nicht mehr als sechs Monate vor dem Datum der Einreichung des Asylgesuchs
+abgelaufen ist, so können nach Artikel 21 Absatz 2 der EU-VIS-Verordnung19 die
+Daten der Kategorien I, II, VI und VII nach Anhang 3 abgefragt werden.
+4 Es können ausschliesslich Gesuche abgefragt werden, die aufgrund der Zugehörig-
+
+keit der Gesuchstellerinnen und Gesuchsteller zur gleichen Familie verknüpft wurden.
+Art. 16
+
+Abfrage zur Prüfung von Asylgesuchen
+
+1 Die Abfrage des C-VIS zur Prüfung eines Asylgesuchs erfolgt anhand der Finge-
+
+rabdrücke der asylsuchenden Person.
+2 Ist die Abfrage anhand der Fingerabdrücke nicht erfolgreich oder können diese
+
+nicht genutzt werden, so kann eine Abfrage gemäss dem Verfahren nach Artikel 14
+Absätze 2 und 3 durchgeführt werden.
+3 Ergibt die Abfrage einen Treffer und wurde ein Visum erteilt, so können nach
+
+Artikel 22 Absatz 2 der EU-VIS-Verordnung20 die Daten der Kategorien I, II und
+V–VII nach Anhang 3 abgefragt werden.
+4 Es können ausschliesslich Gesuche abgefragt werden, die aufgrund der Zugehörig-
+
+keit der Gesuchstellerinnen und Gesuchsteller zur gleichen Familie verknüpft wurden, sowie die verschiedenen verknüpften Gesuchsdatensätze der gleichen Gesuchstellerin oder des gleichen Gesuchstellers.
+
+3. Abschnitt: Zugang zum C-VIS über die zentrale Zugangsstelle
+Art. 17
+
+Bundesbehörden, die Daten beantragen können
+
+Die folgenden Bundesbehörden können im Sinne von Artikel 109a Absatz 3 Buchstaben a–c AuG Daten des C-VIS beantragen:
+
+19
+20
+
+10
+
+a.
+
+bei fedpol:
+1. die Einsatzzentrale,
+2. die Bundeskriminalpolizei,
+3. der Dienst Internationale Identifizierungen;
+
+b.
+
+beim Nachrichtendienst des Bundes:
+1. die Abteilung Beschaffung,
+2. die Abteilung Auswertung,
+3. die Steuerung Terrorismusabwehr,
+
+Siehe Fussnote zu Art. 2 Bst. a.
+Siehe Fussnote zu Art. 2 Bst. a.
+
+Visa-Informationssystem-Verordnung
+
+4.
+5.
+6.
+7.
+c.
+
+142.512
+
+die Steuerung Nachrichtendienst,
+die Steuerung Extremismusabwehr,
+die Steuerung Nonproliferation,
+der Bereich Ausländerdienst;
+
+bei der Bundesanwaltschaft:
+1. der Rechtsdienst: zum Vollzug der Entscheide der Strafkammer des
+Bundesstrafgerichts, namentlich in Anwendung von Artikel 82 Absatz 1 der Verordnung vom 24. Oktober 200721 über Zulassung, Aufenthalt und Erwerbstätigkeit,
+2. die Bereiche Internationale Rechtshilfe, Staatsschutz, Terrorismus und
+Wirtschaftskriminalität in Bern sowie die Bereiche Wirtschaftskriminalität, Organisiertes Verbrechen und Geldwäscherei der Zweigstellen in
+Lausanne, Lugano und Zürich: zur Bekämpfung internationaler Verbrechen und Vergehen sowie zur Verfolgung von Delikten, die nach den
+Artikeln 336 und 337 des Strafgesetzbuches22 der Bundesgerichtsbarkeit unterstehen.
+
+Art. 18
+
+Kantonale und kommunale Behörden, die Daten beantragen können
+
+Die folgenden kantonalen und kommunalen Behörden können im Sinne von Artikel 109a Absatz 3 Buchstabe d AuG Daten des C-VIS beantragen:
+a.
+
+die kantonalen Polizeibehörden;
+
+b.
+
+die kommunalen Polizeibehörden der Städte Zürich, Winterthur, Lausanne,
+Chiasso und Lugano;
+
+c.
+
+die Strafverfolgungsbehörden über die kantonalen Polizeibehörden.
+
+Art. 19
+
+Verfahren für den Erhalt der Daten
+
+1 Die Behörden nach den Artikeln 17 und 18 reichen bei der EZ fedpol in Papier-
+
+form oder elektronisch ein begründetes Gesuch um Zugang zu den Daten des C-VIS
+ein.
+2 In
+
+dringenden Ausnahmefällen kann eine Behörde ein Gesuch auch mündlich
+stellen. Die EZ fedpol bearbeitet das Gesuch unverzüglich und überprüft nachträglich, ob die Voraussetzungen nach Artikel 20 erfüllt waren und ob es sich tatsächlich
+um einen dringenden Ausnahmefall handelte. Die nachträgliche Überprüfung ist
+unverzüglich nach der Bearbeitung des Gesuchs durchzuführen.
+
+3 Fedpol legt in einem Bearbeitungsreglement die Modalitäten des Verfahrens fest.
+
+21
+22
+
+SR 142.201
+SR 311.0
+
+11
+
+142.512
+Art. 20
+
+Migration
+
+Voraussetzungen für den Erhalt der Daten
+
+Die EZ fedpol überprüft, ob:
+a.
+
+die Daten zur Verhütung, Aufdeckung oder Ermittlung von Straftaten nach
+Artikel 286 Absatz 2 Buchstabe a der Strafprozessordnung23 (StPO) erforderlich sind;
+
+b.
+
+ihre Übermittlung im Einzelfall gerechtfertigt ist;
+
+c.
+
+berechtigte Gründe zur Annahme bestehen, dass ihre Übermittlung zur Verhütung, Aufdeckung oder Ermittlung von Straftaten nach Artikel 286 Absatz 2 Buchstabe a StPO erheblich beitragen wird.
+
+Art. 21
+
+Abfrage und Übermittlung der Daten
+
+1 Sind die Voraussetzungen nach Artikel 20 erfüllt, so fragt die EZ fedpol die Daten
+
+des C-VIS ab. Die Abfrage darf ausschliesslich anhand der in Artikel 5 Absatz 2 des
+Beschlusses 2008/633/JI24 (EU-VIS-Beschluss) festgelegten Daten und gemäss den
+in Anhang 3 festgelegten Abfrageberechtigungen durchgeführt werden.
+2 Ergibt die Abfrage einen Treffer, so übermittelt die EZ fedpol die in Artikel 5
+
+Absatz 3 des EU-VIS-Beschlusses genannten Daten der Behörde auf gesichertem
+Weg.
+Art. 22
+
+Informationsaustausch mit den EU-Mitgliedstaaten, für welche
+die EU-VIS-Verordnung nicht in Kraft ist
+
+1 Die EU-Mitgliedstaaten, für welche die EU-VIS-Verordnung25 nicht in Kraft ist,
+können Gesuche um Erhalt von Daten des C-VIS entweder direkt über die sicheren,
+für den kriminalpolizeilichen Schriftverkehr bestimmten Verbindungen an die EZ
+fedpol oder an die anderen Behörden nach den Artikeln 17 und 18 richten.
+2 Die EZ fedpol überprüft die Gesuche und beantwortet sie direkt.
+3 Das Verfahren richtet sich nach Artikel 19.
+4 Die EZ fedpol kann im Hinblick auf den Erhalt von Informationen im Visum-
+
+bereich Gesuche an die zuständigen Behörden der EU-Mitgliedstaaten richten, für
+welche die EU-VIS-Verordnung nicht in Kraft ist.
+
+23
+24
+
+25
+
+12
+
+SR 312.0
+Beschluss 2008/633/JI des Rates vom 23. Juni 2008 über den Zugang der benannten
+Behörden der Mitgliedstaaten und von Europol zum Visa-Informationssystem (VIS) für
+Datenabfragen zum Zwecke der Verhütung, Aufdeckung und Ermittlung terroristischer
+und sonstiger schwerwiegender Straftaten, Fassung gemäss ABl. L 218 vom 13.8.2008,
+S. 129.
+Siehe Fussnote zu Art. 2 Bst. a.
+
+Visa-Informationssystem-Verordnung
+
+142.512
+
+4. Kapitel: Abfrage anderer Datenbanken und VIS-Mail
+Art. 23
+
+Abfrage anderer Datenbanken
+
+Bei der Einreichung eines Visumgesuchs nehmen die Visumbehörden systematisch
+über ORBIS eine Abfrage in den folgenden Datenbanken vor, sofern sie dazu berechtigt sind:
+a.
+
+im Zentralen Migrationsinformationssystem (ZEMIS) nach der ZEMIS-Verordnung vom 12. April 200626;
+
+b.
+
+im RIPOL nach der RIPOL-Verordnung vom 15. Oktober 200827;
+
+c.
+
+im Schengener Informationssystem (SIS) nach der N-SIS-Verordnung vom
+8. März 201328;
+
+d.
+
+in der Interpol-Datenbank für gestohlene und verlorene Dokumente (ASFSTD) nach der Interpol-Verordnung vom 21. Juni 201329.
+
+Art. 24
+
+VIS-Mail
+
+Die Visumbehörden des Bundes und der Kantone sowie die Gemeindebehörden, auf
+welche die entsprechenden Kompetenzen übertragen wurden, verwenden VIS-Mail
+zur Übermittlung folgender Arten von Informationen:
+a.
+
+Mitteilungen im Rahmen der konsularischen Zusammenarbeit im Zusammenhang mit einem Visumgesuch oder Mitteilungen betreffend Ersuchen
+zur Übermittlung von Unterlagen im Zusammenhang mit dem Visumgesuch
+oder von Kopien dieser Unterlagen in elektronischer Form nach Artikel 16
+Absatz 3 der EU-VIS-Verordnung30;
+
+b.
+
+Mitteilungen zu unrichtigen Daten im C-VIS nach Artikel 24 Absatz 2 der
+EU-VIS-Verordnung;
+
+c.
+
+Mitteilung nach Artikel 25 Absatz 2 der EU-VIS-Verordnung, dass eine Gesuchstellerin oder ein Gesuchsteller das Bürgerrecht eines Schengen-Staates
+erworben hat.
+
+5. Kapitel: Datenschutz, Datensicherheit und Aufsicht
+1. Abschnitt: Datenbearbeitung
+Art. 25
+
+Bearbeitungsgrundsatz
+
+Nur Schweizer Behörden dürfen die von ihnen ans C-VIS übermittelten Daten
+ändern.
+26
+27
+28
+29
+30
+
+SR 142.513
+SR 361.0
+SR 362.0
+SR 366.1
+Siehe Fussnote zu Art. 2 Bst. a.
+
+13
+
+142.512
+Art. 26
+
+Migration
+
+Speicherung der Daten im ORBIS
+
+1 Die Daten des ORBIS werden höchstens fünf Jahre gespeichert.
+2 Diese Frist beginnt:
+
+a.
+
+im Fall der Ausstellung eines Visums: mit dem Tag, an dem seine Gültigkeitsdauer abläuft;
+
+b.
+
+im Fall der Verlängerung eines Visums: mit dem Tag, an dem seine neue
+Gültigkeitsdauer abläuft;
+
+c.
+
+im Fall des Rückzugs des Gesuchs oder der Einstellung oder Nichtfortführung der Prüfung eines Gesuchs: mit der Erstellung des Gesuchsdatensatzes
+im ORBIS;
+
+d.
+
+im Fall der Ablehnung, Annullierung oder der Aufhebung eines Visums: mit
+dem entsprechenden Entscheid der Visumbehörde.
+
+Art. 27
+
+Löschung von Daten
+
+1 Erwirbt eine Person das Schweizer Bürgerrecht, so:
+
+a.
+
+löschen die Visumbehörden im ORBIS unverzüglich die Gesuchsdatensätze
+der betreffenden Person und gegebenenfalls die Verknüpfungen mit Datensätzen ihrer Ehepartnerin oder ihres Ehepartners, ihrer Kinder oder der
+Gruppe, mit der sie gereist ist, sofern die Gesuchsdaten von den schweizerischen Behörden erfasst wurden;
+
+b.
+
+teilt das BFM dies unverzüglich den Schengen-Staaten, welche die Visumdaten erfasst haben, mit.
+
+2 Die Bürgerrechtsbehörden müssen das BFM (Sektion Grundlagen Visa) über die
+
+Einbürgerungen unterrichten.
+3 Wird der Entscheid über die Ablehnung eines Visums durch die zuständige Be-
+
+schwerdeinstanz aufgehoben, so werden die Daten über die Ablehnung des Visums
+im ORBIS durch die Behörde gelöscht, die das Visum abgelehnt hat, sobald der
+Aufhebungsentscheid endgültig ist.
+Art. 28
+
+Datenqualität
+
+1 Bestehen Anhaltspunkte dafür, dass von den schweizerischen Behörden erfasste
+
+Daten des C-VIS oder Daten des ORBIS unrichtig oder unvollständig sind oder
+unrechtmässig bearbeitet wurden, so ist dies dem BFM unverzüglich schriftlich
+mitzuteilen.
+2 Das BFM unternimmt unverzüglich die erforderlichen Schritte.
+
+Art. 29
+
+Speicherung der Daten aus dem C-VIS
+
+1 Daten des C-VIS dürfen nach Artikel 30 der EU-VIS-Verordnung31 im ZEMIS, im
+
+ORBIS, im Informationssystem RUMACA des Grenzwachtkorps oder in entspre31
+
+14
+
+Siehe Fussnote zu Art. 2 Bst. a.
+
+Visa-Informationssystem-Verordnung
+
+142.512
+
+chenden Informationssystemen der kantonalen Polizeibehörden gespeichert werden,
+wenn die Speicherung im Einzelfall erforderlich ist und solange der betreffende Fall
+bearbeitet wird.
+2 Die Behörden nach den Artikeln 17 und 18 müssen die von der EZ fedpol erhalte-
+
+nen Daten unverzüglich vernichten, ausser wenn sich diese für die Zwecke des EUVIS-Beschlusses32 als erforderlich erweisen. Sie müssen die Daten vernichten,
+sobald diese nicht mehr erforderlich sind.
+3 Jede Verwendung von Daten, die den Absätzen 1 und 2 widerspricht, gilt als
+
+Missbrauch im Sinne von Artikel 120d AuG.
+Art. 30
+
+Bekanntgabe von Daten an Drittstaaten
+oder internationale Organisationen
+
+1 Die Daten des C-VIS dürfen weder Drittstaaten noch internationalen Organisatio-
+
+nen bekanntgegeben werden.
+2 Folgende Daten des C-VIS über eine Person dürfen Drittstaaten oder internationa-
+
+len Organisationen nach dem Anhang der EU-VIS-Verordnung33 im Einzelfall zum
+Nachweis der Identität einer oder eines Drittstaatsangehörigen, auch zum Zweck der
+Rückführung, bekanntgegeben werden, wenn die Bedingungen nach Artikel 31 der
+EU-VIS-Verordnung erfüllt sind:
+a.
+
+Vorname, Nachname, Geburtsname, Geschlecht sowie Datum, Ort und Land
+der Geburt;
+
+b.
+
+derzeitige Staatsangehörigkeit und Staatsangehörigkeit bei der Geburt;
+
+c.
+
+Art und Nummer des Reisedokuments, ausstellende Behörde, Ausstellungsdatum und Ablauf der Gültigkeit;
+
+d.
+
+Heimatadresse der Gesuchstellerin oder des Gesuchstellers;
+
+e.
+
+für Minderjährige: Vorname und Nachname der Inhaberin oder des Inhabers
+der elterlichen Sorge oder des Vormunds.
+
+3 Die Daten des ORBIS, die nicht ans C-VIS übermittelt werden, können im Einzel-
+
+fall gemäss den Bedingungen von Artikel 105 AuG bekanntgegeben werden.
+
+2. Abschnitt: Rechte der betroffenen Personen
+Art. 31
+
+Recht auf Auskunft oder auf Berichtigung oder Löschung der Daten
+
+1 Macht eine Person ihr Recht auf Auskunft oder auf Berichtigung oder Löschung
+
+von Daten im ORBIS oder im C-VIS geltend, so muss sie sich über ihre Identität
+ausweisen und ein schriftliches Gesuch beim BFM einreichen.
+
+32
+33
+
+Siehe Fussnote zu Art. 21 Abs. 1.
+Siehe Fussnote zu Art. 2 Bst. a.
+
+15
+
+142.512
+
+Migration
+
+2 Das BFM bearbeitet Auskunftsgesuche im Einvernehmen mit der Behörde, die die
+
+Daten im ORBIS erfasst hat, oder mit dem Staat, der die Daten ans C-VIS übermittelt hat.
+3 Es registriert die Auskunftsgesuche.
+4 Macht
+
+eine Person ihr Recht auf Berichtigung oder Löschung von Daten des
+C-VIS geltend, die nicht von schweizerischen Behörden erfasst wurden, so muss das
+BFM mit dem Staat, der die Daten erfasst hat, innerhalb von 14 Tagen Kontakt
+aufnehmen und muss ihm das Gesuch übermitteln. Das BFM unterrichtet die betroffene Person über die Übermittlung des Gesuchs.
+
+5 Es bearbeitet Auskunfts-, Berichtigungs- und Löschungsgesuche unverzüglich.
+6 Es bestätigt der betroffenen Person unverzüglich schriftlich, dass es die Daten
+
+berichtigt oder gelöscht hat. Wenn es nicht bereit ist, die Daten zu berichtigen oder
+zu löschen, so gibt es die Gründe dafür an.
+Art. 32
+
+Informationspflicht
+
+1 Bei der Beschaffung von biometrischen Daten und von Personendaten der gesuch-
+
+stellenden Person wird diese schriftlich informiert:
+a.
+
+über die Identität des Inhabers der Datensammlung;
+
+b.
+
+über den Zweck der Bearbeitung der Daten im ORBIS und im C-VIS;
+
+c.
+
+über die Kategorien der Datenempfänger;
+
+d.
+
+über die Dauer der Speicherung der Daten im ORBIS und im C-VIS;
+
+e.
+
+darüber, dass die Erfassung der Daten für die Prüfung des Gesuchs vorgeschrieben ist;
+
+f.
+
+über das Bestehen des Auskunfts-, des Berichtigungs- und des Löschungsrechts, die Verfahren zur Geltendmachung dieser Rechte und die Kontaktinformationen des Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB).
+
+2 Die natürliche oder juristische Person, die eine Einladung für die gesuchstellende
+
+Person ausgesprochen hat oder verpflichtet ist, die Kosten für deren Lebensunterhalt
+während des Aufenthalts zu tragen, erhält die Informationen nach Absatz 1 ebenfalls.
+Art. 33
+
+Haftung
+
+Die Haftung für Schäden im Zusammenhang mit dem Betrieb des ORBIS richtet
+sich nach dem Verantwortlichkeitsgesetz vom 14. März 195834, insbesondere nach
+dessen Artikeln 19a–19c, die sinngemäss anwendbar sind.
+
+34
+
+16
+
+SR 170.32
+
+Visa-Informationssystem-Verordnung
+
+142.512
+
+3. Abschnitt:
+Datensicherheit, Datenschutzberatung und Aufsicht
+über die Datenbearbeitung
+Art. 34
+
+Datensicherheit
+
+Die Datensicherheit richtet sich nach:
+a.
+
+der Verordnung vom 14. Juni 199335 zum Bundesgesetz über den Datenschutz;
+
+b.
+
+dem Kapitel über die Informatiksicherheit in der Bundesinformatikverordnung vom 9. Dezember 201136;
+
+c.
+
+den Weisungen des Informatikrates Bund vom 27. September 200437 über
+die Informatiksicherheit in der Bundesverwaltung.
+
+Art. 35
+
+Statistiken
+
+1 Zur Erfüllung seiner gesetzlichen Aufgaben erstellt das BFM periodisch Statistiken
+
+auf der Grundlage der im ORBIS erfassten Daten.
+2 Es veröffentlicht die wichtigsten Statistiken.
+3 Es kann Behörden sowie privaten Personen oder Organisationen auf Anfrage für
+
+ihre Bedürfnisse ergänzende Statistiken zur Verfügung stellen.
+4 Es kann in Zusammenarbeit mit dem Bundesamt für Statistik auch Statistiken zum
+
+C-VIS erstellen. Die Zugangsberechtigungen zu diesem Zweck sind in Anhang 3
+festgelegt.
+5 Die Statistiken dürfen keine Rückschlüsse auf die betroffenen Personen zulassen.
+
+Art. 36
+
+Datenschutzberatung
+
+1 Die Datenschutzberaterin oder der Datenschutzberater des Eidgenössischen Justiz-
+
+und Polizeidepartements (EJPD) unterstützt die Einhaltung der Datenschutzvorschriften. Sie oder er koordiniert mit den beteiligten Bundesämtern die Erfüllung der
+Aufgaben nach Absatz 2.
+2 Die Datenschutzberaterinnen und Datenschutzberater der beteiligten Bundesämter
+
+sorgen in ihrem jeweiligen Bereich für:
+
+35
+36
+37
+
+a.
+
+die Information der Personen, die Daten bearbeiten;
+
+b.
+
+die Ausbildung dieser Personen;
+
+SR 235.11
+SR 172.010.58
+Abrufbar unter: www.isb.admin.ch > Themen > Sicherheit > Sicherheitsgrundlagen >
+Weisungen Informatiksicherheit.
+
+17
+
+142.512
+
+Migration
+
+c.
+
+die erforderlichen Kontrollen;
+
+d.
+
+die rasche Behebung von Mängeln;
+
+e.
+
+die Meldung des Koordinationsbedarfs an die Datenschutzberaterin oder den
+Datenschutzberater des EJPD.
+
+Art. 37
+
+Aufsicht über die Datenbearbeitung
+
+1 Die kantonalen Datenschutzbehörden und der EDÖB arbeiten im Rahmen ihrer
+
+jeweiligen Zuständigkeiten zusammen und koordinieren die Aufsicht über die Bearbeitung von Personendaten.
+2 Der EDÖB arbeitet bei der Wahrnehmung seiner Aufgaben mit dem Europäischen
+
+Datenschutzbeauftragten zusammen; für diesen ist er nationale Ansprechstelle.
+3 Er ist die nationale Behörde nach Artikel 41 Absatz 1 der EU-VIS-Verordnung38
+
+und den Artikeln 8 Absatz 5 und 11 des EU-VIS-Beschlusses39. Er ist für die Wahrnehmung der in diesen Artikeln festgelegten Aufgaben verantwortlich.
+
+6. Kapitel: Schlussbestimmungen
+Art. 38
+
+Aufhebung eines anderen Erlasses
+
+Die Visa-Informationssystem-Verordnung vom 6. Juli 201140 wird aufgehoben.
+Art. 39
+
+Änderung eines anderen Erlasses
+
+Die Änderung eines anderen Erlasses wird in Anhang 4 geregelt.
+Art. 40
+
+Inkrafttreten
+
+Diese Verordnung tritt am 20. Januar 2014 in Kraft.
+
+38
+39
+40
+
+18
+
+Siehe Fussnote zu Art. 2 Bst. a.
+Siehe Fussnote zu Art. 21 Abs. 1.
+[AS 2011 3861 4379 4451]
+
+Visa-Informationssystem-Verordnung
+
+142.512
+Anhang 1
+(Art. 2 Bst. c und d)
+
+1. Schengen-Assoziierungsabkommen
+Die Schengen-Assoziierungsabkommen umfassen:
+
+41
+42
+43
+44
+45
+46
+
+a.
+
+Abkommen vom 26. Oktober 200441 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft
+über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und
+Entwicklung des Schengen-Besitzstands (SAA);
+
+b.
+
+Abkommen vom 26. Oktober 200442 in Form eines Briefwechsels zwischen
+dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
+
+c.
+
+Vereinbarung vom 22. September 201143 zwischen der Europäischen Union
+sowie der Republik Island, dem Fürstentum Liechtenstein, dem Königreich
+Norwegen und der Schweizerischen Eidgenossenschaft über die Beteiligung
+dieser Staaten an der Arbeit der Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse in Bezug auf die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands unterstützen;
+
+d.
+
+Übereinkommen vom 17. Dezember 200444 zwischen der Schweizerischen
+Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über
+die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
+und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
+
+e.
+
+Abkommen vom 28. April 200545 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung
+und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen
+Gemeinschaft basieren;
+
+f.
+
+Protokoll vom 28. Februar 200846 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und
+dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft,
+der Europäischen Union und der Europäischen Gemeinschaft über die Asso-
+
+SR 0.362.31
+SR 0.362.1
+SR 0.362.11
+SR 0.362.32
+SR 0.362.33
+SR 0.362.311
+
+19
+
+142.512
+
+Migration
+
+ziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
+
+2. Dublin-Assoziierungsabkommen
+Die Dublin-Assoziierungsabkommen umfassen:
+
+47
+48
+49
+50
+
+20
+
+a.
+
+Abkommen vom 26. Oktober 200447 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und
+Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in
+einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags (DAA);
+
+b.
+
+Übereinkommen vom 17. Dezember 200448 zwischen der Schweizerischen
+Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über
+die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
+und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
+
+c.
+
+Protokoll vom 28. Februar 200849 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft
+und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur
+Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
+
+d.
+
+Protokoll vom 28. Februar 200850 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen
+zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
+Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der
+Schweiz gestellten Asylantrags.
+
+SR 0.142.392.68
+SR 0.362.32
+SR 0.142.393.141
+SR 0.142.395.141
+
+142.512
+
+Visa-Informationssystem-Verordnung
+
+Anhang 2
+(Art. 5 Abs. 1, 6 Abs. 1 und 10 Abs. 2)
+
+Zugangsberechtigungen beim ORBIS
+Zeichenerklärung
+Zugangsstufen
+A:
+B:
+Leer:
+
+Online-Abfragen
+Bearbeiten der Daten und Übermittlung an das C-VIS nach der EUVIS-Verordnung51
+Kein Zugang
+
+Organisationseinheiten
+AV:
+
+schweizerische Vertretungen im Ausland und die Mission der Schweiz
+bei der UNO in Genf:
+– Versetzbare versetzbare Mitarbeiterinnen und Mitarbeiter oder Mitarbeiterinnen
+MA:
+und Mitarbeiter mit Entscheidungskompetenzen in Bezug auf Visumgesuche
+– Lokale MA:lokale Mitarbeiterinnen und Mitarbeiter ohne Entscheidungskompetenzen
+BFM:
+Bundesamt für Migration:
+– I:
+Sektion Informatik und Statistikdienst, Abteilung Zulassung Aufenthalt und Abteilung Einreise
+– II:
+Registratur, Direktionsbereich Asyl, Abteilung Zulassung Arbeitsmarkt
+BJ:
+Bundesamt für Justiz: Abteilung Internationale Rechtshilfe,
+Direktionsbereich Privatrecht
+BVGer:
+Bundesverwaltungsgericht: dritte, vierte und fünfte Abteilung
+EDA:
+Eidgenössisches Departement für auswärtige Angelegenheiten:
+Staatssekretariat, Konsularische Direktion und Politische Direktion
+ESTV:
+Eidgenössische Steuerverwaltung
+EZV:
+Eidgenössische Zollverwaltung, einschliesslich Zentralstelle Zollfahndung, Internationale Amts- und Rechtshilfe
+Fedpol:
+Bundesamt für Polizei: Rechtsdienst, Bundeskriminalpolizei (BKP),
+Nationales Zentralbüro Interpol, Einsatzzentrale, Sektion Ausweisschriften und Nachforschungen nach vermissten Personen, AFIS DNA
+Services, Sektion MROS, Sektion Fahndungen RIPOL
+MIGRA:
+kantonale, regionale und kommunale Migrationsbehörden
+GREPO:
+Organe des Bundes und der Kantone, die an der Schengen-Aussengrenze und auf dem Hoheitsgebiet der Schweiz Kontrollen durchführen und Visa ausstellen
+KAPO:
+kantonale Polizeibehörden, die im Rahmen von ausländerrechtlichen
+Aufgaben im Hoheitsgebiet der Schweiz tätig sind
+
+51
+
+Siehe Fussnote zu Art. 2 Bst. a.
+
+21
+
+142.512
+VBS:
+ZA:
+ZAS:
+
+22
+
+Migration
+
+Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz
+und Sport: Nachrichtendienst des Bundes (NDB)
+Zivilstandsämter, deren Aufsichtsbehörden und Eidgenössisches Amt
+für Zivilstandswesen
+Zentrale Ausgleichsstelle
+
+142.512
+
+Visa-Informationssystem-Verordnung
+
+Bezeichnung
+der Datenfelder
+
+I. Daten bei der Gesuchstellung
+Gesuchsnummer
+Statusinformation: Gesuch gestellt
+Zuständige Behörde, Standort
+Im Namen eines anderen
+Schengen-Staats
+Nachnamen
+Vornamen
+Geburtsdatum
+Geburtsort
+Derzeitige Staatsangehörigkeit und
+Staatsangehörigkeit bei der Geburt
+Geburtsland
+Geschlecht
+Art des Reisedokuments
+Ausstellende Behörde
+Nummer des Dokuments
+Ausstellungsdatum und Ablauf der
+Gültigkeit
+Ort und Datum der Gesuchstellung
+
+23
+
+BFM
+I
+
+BFM
+II
+
+MIGRA
+
+GREPO
+
+KAPO
+
+ZA
+
+Fedpol
+
+NDB
+
+BVGer
+
+AV
+Versetzbare MA
+
+AV
+Lokale
+MA
+
+EDA
+
+ZAS
+
+BJ
+
+ESTV
+
+EZV
+
+A
+B
+B
+B
+
+A
+A
+A
+A
+
+A
+B
+B
+B
+
+A
+B
+B
+B
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+B
+B
+B
+
+A
+B
+B
+B
+
+A
+B
+B
+B
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+B
+
+A
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+142.512
+
+Migration
+
+Bezeichnung
+der Datenfelder
+
+Gastgeber/in oder Garant/in (Nachnamen, Vornamen, Anschrift);
+wenn Unternehmen oder Organisation: Name und Anschrift des
+Unternehmens oder der Organisation, Nachname und Vorname der
+Kontaktperson im Unternehmen/in
+der Organisation
+Zielstaaten im Schengen-Raum
+Geplante Dauer des Aufenthalts
+oder der Durchreise
+Hauptzwecke der Reise
+Geplanter Tag der Einreise
+und der Ausreise aus
+dem Schengen-Raum
+Schengen-Staat der ersten Einreise
+Heimatadresse des Gesuchstellers /
+der Gesuchstellerin
+Derzeitige Beschäftigung und
+Arbeitgeber; bei Studierenden:
+Name der Bildungseinrichtung
+Für Minderjährige: Nachname und
+Vorname des Inhabers / der Inhaberin der elterlichen Sorge oder des
+Vormunds
+Foto Gesuchsteller/in
+Fingerabdrücke Gesuchsteller/in
+
+24
+
+BFM
+I
+
+BFM
+II
+
+MIGRA
+
+GREPO
+
+KAPO
+
+ZA
+
+Fedpol
+
+NDB
+
+BVGer
+
+AV
+Versetzbare MA
+
+AV
+Lokale
+MA
+
+EDA
+
+ZAS
+
+BJ
+
+ESTV
+
+EZV
+
+B
+
+A
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+B
+B
+
+A
+A
+
+B
+B
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+B
+B
+
+B
+B
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+B
+B
+
+A
+A
+
+B
+B
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+B
+B
+
+B
+B
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+B
+B
+
+A
+A
+
+B
+B
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+B
+B
+
+B
+B
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+B
+
+A
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+B
+
+A
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+B
+
+B
+
+A
+
+A
+
+A
+
+B
+B
+
+A
+
+B
+B
+
+B
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+B
+
+B
+B
+
+B
+B
+
+A
+
+A
+
+A
+
+A
+
+142.512
+
+Visa-Informationssystem-Verordnung
+
+Bezeichnung
+der Datenfelder
+
+II. Daten bei der Visumerteilung
+Statusinformation: erteilt
+Ort und Datum des Entscheids
+Zuständige Behörde und Standort
+Im Namen eines anderen
+Schengen-Staats (ja/nein)
+Gebiet, in das der Visuminhaber /
+die Visuminhaberin nach dem EUVisakodex52 reisen darf
+Zahl der erlaubten Einreisen
+während der Gültigkeitsdauer
+Gültigkeitsdauer des Visums:
+Datum des Gültigkeitsbeginns und
+Ablaufdatum
+Visumkategorie
+Nummer der Visumvignette
+Visum auf einem separaten Formblatt erteilt (ja/nein)
+Visumvignette handschriftlich
+ausgefüllt
+
+52
+
+25
+
+Siehe Fussnote zu Art. 6 Abs. 1.
+
+BFM
+I
+
+BFM
+II
+
+MIGRA
+
+GREPO
+
+KAPO
+
+ZA
+
+Fedpol
+
+NDB
+
+BVGer
+
+AV
+Versetzbare MA
+
+AV
+Lokale
+MA
+
+EDA
+
+ZAS
+
+BJ
+
+ESTV
+
+EZV
+
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+B
+
+A
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+A
+
+B
+
+A
+
+A
+
+A
+
+A
+
+B
+
+A
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+A
+
+B
+
+A
+
+A
+
+A
+
+A
+
+B
+
+A
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+A
+
+B
+
+A
+
+A
+
+A
+
+A
+
+B
+B
+B
+
+A
+A
+A
+
+B
+B
+B
+
+B
+B
+B
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+B
+B
+B
+
+A
+A
+A
+
+A
+B
+B
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+B
+
+A
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+A
+
+B
+
+A
+
+A
+
+A
+
+A
+
+142.512
+
+Migration
+
+Bezeichnung
+der Datenfelder
+
+BFM
+I
+
+BFM
+II
+
+MIGRA
+
+III. Daten bei Nichtfortführung der Prüfung des Gesuchs
+Statusinformation: unterbrochen
+B
+A
+B
+Ort und Datum des Entscheids
+B
+A
+B
+Zuständige Behörde und Standort
+B
+A
+B
+B
+A
+B
+Schengen-Staat, der für die Prüfung
+des Gesuchs zuständig ist
+IV. Daten bei Ablehnung des Visums
+Statusinformation: abgelehnt
+B
+Im Namen eines anderen
+B
+Schengen-Staats
+Ort und Datum des Entscheids
+B
+Zuständige Behörde und Standort
+B
+Gründe für die Ablehnung
+B
+
+KAPO
+
+ZA
+
+Fedpol
+
+NDB
+
+BVGer
+
+AV
+Versetzbare MA
+
+AV
+Lokale
+MA
+
+EDA
+
+ZAS
+
+BJ
+
+ESTV
+
+EZV
+
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+
+B
+B
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+B
+B
+
+A
+A
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+A
+
+B
+B
+B
+
+B
+B
+B
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+B
+B
+B
+
+A
+A
+A
+
+B
+B
+B
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+A
+
+B
+
+A
+
+A
+
+A
+
+A
+
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+V. Daten bei Annullierung oder Aufhebung eines Visums
+B
+A
+B
+Statusinformation: annulliert,
+aufgehoben
+Ort und Datum des Entscheids
+B
+A
+B
+Zuständige Behörde und Standort
+B
+A
+B
+Neues Ablaufdatum
+B
+A
+B
+Gründe für die Annullierung oder
+B
+A
+B
+die Aufhebung
+
+26
+
+GREPO
+
+142.512
+
+Visa-Informationssystem-Verordnung
+
+Bezeichnung
+der Datenfelder
+
+BFM
+I
+
+BFM
+II
+
+MIGRA
+
+GREPO
+
+KAPO
+
+ZA
+
+Fedpol
+
+NDB
+
+BVGer
+
+AV
+Versetzbare MA
+
+AV
+Lokale
+MA
+
+EDA
+
+ZAS
+
+BJ
+
+ESTV
+
+EZV
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+A
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+A
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+A
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+B
+B
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+B
+B
+
+A
+A
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+B
+
+A
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+B
+
+A
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+VI. Daten bei Verlängerung eines Visums
+Statusinformation: verlängert
+B
+Ort und Datum des Entscheids
+B
+Zuständige Behörde und Standort
+B
+Datum des Verlängerungsbeginns
+B
+und Ablaufdatum
+der Verlängerung
+Nummer der Visumvignette
+B
+des verlängerten Visums
+Verlängerte Dauer des erlaubten
+B
+Aufenthalts
+B
+Gebiet, in das der Visuminhaber /
+die Visuminhaberin reisen darf,
+falls das verlängerte Visum eine
+andere räumliche Gültigkeit als das
+ursprüngliche Visum hat
+Kategorie des verlängerten Visums
+B
+Gründe für die Verlängerung
+B
+Übrige
+Verknüpfte Gesuchsdatensätze
+(Verwandtschaft: Ehepartner/in,
+Kinder)
+Verknüpfte Gesuchsdatensätze
+(Gruppe)
+
+27
+
+142.512
+
+Migration
+
+Bezeichnung
+der Datenfelder
+
+Aufeinanderfolgende Gesuchsdatensätze des Gesuchstellers / der
+Gesuchstellerin
+
+BFM
+I
+
+BFM
+II
+
+MIGRA
+
+GREPO
+
+KAPO
+
+ZA
+
+Fedpol
+
+NDB
+
+BVGer
+
+AV
+Versetzbare MA
+
+AV
+Lokale
+MA
+
+EDA
+
+ZAS
+
+BJ
+
+ESTV
+
+EZV
+
+B
+
+A
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+B
+B
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+B
+B
+
+B
+B
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+B
+B
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+B
+B
+
+B
+B
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+B
+B
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+B
+B
+
+B
+B
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+B
+B
+
+B
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+B
+
+A
+A
+
+B
+B
+
+A
+
+A
+
+A
+
+A
+
+VII Nützliche Daten für die Schweizer Behörden
+B
+A
+Ausstelldatum Garantieerklärung
+(Verpflichtungserklärung)
+Personalien und Beruf von FamiliB
+A
+enangehörigen
+Verwandtschaft mit Bürger/in der
+B
+A
+EU/EFTA
+Zivilstand
+B
+A
+Art der Deckung der AufenthaltsB
+A
+kosten
+Garantieerklärung (ja/nein)
+B
+A
+Temporäre ÜbersteuerungsmitteiB
+A
+lung
+Personen-ID ZEMIS
+B
+A
+Dauer des durch das Visum erlaubB
+A
+ten Aufenthalts (> 90 Tage)
+Visummeldung
+B
+A
+Dossier VIS-Mail (Meldungen)
+B
+
+28
+
+142.512
+
+Visa-Informationssystem-Verordnung
+
+Bezeichnung
+der Datenfelder
+
+Anhänge betreffend den Gesuchsteller / die Gesuchstellerin53
+Visagebühren und Spesen
+
+53
+
+29
+
+BFM
+I
+
+BFM
+II
+
+MIGRA
+
+GREPO
+
+B
+
+B
+
+B
+
+B
+
+KAPO
+
+ZA
+
+Fedpol
+
+NDB
+
+BVGer
+
+AV
+Versetzbare MA
+
+AV
+Lokale
+MA
+
+EDA
+
+B
+
+B
+
+A
+
+B
+
+B
+
+B
+
+B
+
+B
+
+ZAS
+
+BJ
+
+ESTV
+
+EZV
+
+Diese Anhänge (Dokumente der gesuchstellenden Person, Bemerkungen) sind im PDF-Format verfügbar und werden durch ein E-Dossier ersetzt, sobald alle
+Dokumente gescannt sind.
+
+142.512
+
+Migration
+
+Anhang 3
+(Art. 11 Abs. 3 und 35 Abs. 4)
+
+Zugangsberechtigungen beim C-VIS
+Zeichenerklärung
+Zugangsstufen
+A:
+Leer:
+1
+2
+
+Online-Abfragen
+Kein Zugang
+Daten, die nur im Rahmen von Artikel 14 der Verordnung abgefragt
+werden können
+Hinweis darauf, dass in einem verknüpften Gesuchsdatensatz nur die
+mit einem * gekennzeichneten Daten abgefragt werden können
+
+Dienststellen
+AV:
+BFM:
+– I:
+– II:
+– III:
+– IV:
+EDA:
+EZ fedpol:
+GREPO:
+KAPO:
+MIGRA:
+
+30
+
+schweizerische Vertretungen im Ausland und Mission der Schweiz bei
+der UNO in Genf
+Bundesamt für Migration:
+Planung und Ressourcen (PR) zu statistischen Zwecken
+Sachbearbeiter/in im Visumbereich
+(Abteilung Einreise, Abteilung Zulassung Aufenthalt)
+Sachbearbeiter/in im Bereich Dublin-Verfahren
+(Mitarbeitende des Asylverfahrens, Dublin-Sektionen)
+Sachbearbeiter/in im Asylbereich
+(Mitarbeitende des Asylverfahrens)
+Eidgenössisches Departement für auswärtige Angelegenheiten:
+(Staatssekretariat, Konsularische Direktion und Politische Direktion)
+Zentrale Zugangsstelle
+Organe des Bundes und der Kantone, die an den Schengen-Aussengrenzen und im Hoheitsgebiet der Schweiz Kontrollen durchführen
+kantonale Polizeibehörden, die im Rahmen von ausländerrechtlichen
+Aufgaben im Hoheitsgebiet der Schweiz tätig sind
+für Visa zuständige kantonale Migrationsbehörden und die Visumbehörden der Gemeinden, auf welche entsprechende Kompetenzen
+übertragen wurden
+
+142.512
+
+Visa-Informationssystem-Verordnung
+
+C-VIS
+Bezeichnung der Datenfelder
+
+I. Daten bei der Gesuchstellung
+Gesuchsnummer
+Statusinformation: Gesuch gestellt
+Zuständige Behörde, Standort
+Im Namen eines anderen Schengen-Staats (welcher)
+Nachname, Geburtsnamen (oder frühere
+Nachnamen)
+Vornamen
+Geburtsdatum
+Geburtsort
+Derzeitige Staatsangehörigkeit
+Staatsangehörigkeit bei der Geburt
+Geburtsland
+Geschlecht
+Art des Reisedokuments
+
+54
+
+31
+
+Siehe Fussnote zu Art. 15 Abs. 1.
+
+BFM I
+Statistik
+
+A
+A
+
+A
+
+A
+
+BFM II
+Visa
+
+BFM III
+Asyl
+
+BFM IV
+Asyl
+
+Anwendung
+EU-DublinVerordnung54
+
+Asylverfahren
+
+A
+A
+A
+A
+
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+MIGRA und
+GREPO
+als Visa
+ausstellende
+Behörden
+
+GREPO
+Grenzkontrolle
+
+AV
+
+EDA
+
+KAPO
+im
+Hoheitsgebiet der
+Schweiz
+
+EZ fedpol
+
+A
+
+A
+A
+A
+A
+
+A1
+A
+A1
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A1
+A
+A1
+
+A
+A
+A
+A
+
+A*
+
+A*
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+142.512
+
+Migration
+
+Bezeichnung der Datenfelder
+
+Ausstellende Behörde
+Nummer des Dokuments
+Ausstellungsdatum und Ablauf der Gültigkeit
+Ort und Datum der Gesuchstellung
+Gastgeber/in und/oder Garant/in (Nachnamen,
+Vornamen, Anschrift); wenn Unternehmen oder
+Organisation: Name und Anschrift des Unternehmens oder der Organisation, Nachname und Vorname der Kontaktperson im Unternehmen/in der
+Organisation
+Zielstaaten im Schengen-Raum
+Geplante Dauer des Aufenthalts oder der Durchreise
+Hauptzwecke der Reise
+Geplanter Tag der Einreise und der Ausreise aus
+dem Schengen-Raum
+Schengen-Staat der ersten Einreise
+Heimatadresse des Gesuchstellers/der Gesuchstellerin
+Derzeitige Beschäftigung und Arbeitgeber; bei
+Studierenden: Name der Bildungseinrichtung
+Für Minderjährige: Nachname und Vorname des
+Inhabers/der Inhaberin der elterlichen Sorge oder
+des Vormunds
+
+32
+
+BFM I
+Statistik
+
+A
+
+BFM II
+Visa
+
+BFM III
+Asyl
+
+BFM IV
+Asyl
+
+Anwendung
+EU-DublinVerordnung
+
+Asylverfahren
+
+A
+A
+A
+A
+A
+
+A
+A
+
+A
+A
+A
+
+A
+
+MIGRA und
+GREPO
+als Visa
+ausstellende
+Behörden
+
+GREPO
+Grenzkontrolle
+
+AV
+
+EDA
+
+KAPO
+im
+Hoheitsgebiet der
+Schweiz
+
+EZ fedpol
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+142.512
+
+Visa-Informationssystem-Verordnung
+
+Bezeichnung der Datenfelder
+
+Foto(s) Gesuchsteller/in
+Fingerabdrücke Gesuchsteller/in
+Eintrag «entfällt», da Bereitstellung der Fingerabdrücke faktisch nicht möglich ist
+Eintrag «entfällt», da Bereitstellung der Fingerabdrücke nicht erforderlich ist
+Fingerabdrücke erfasst ja/nein
+II. Daten bei der Visumerteilung
+Statusinformation: entweder Visum erteilt oder
+Verfahren aufgrund von Rückzug des Gesuchs
+durch Gesuchsteller/in abgeschlossen
+Ort und Datum des Entscheids
+Zuständige Behörde und Standort
+Im Namen eines anderen Schengen-Staats
+(welcher)
+Gebiet, in das der Visuminhaber/die Visuminhaberin nach dem EU-Visakodex55 reisen darf
+Zahl der erlaubten Einreisen während der Gültigkeitsdauer
+Gültigkeitsdauer des Visums: Datum des Gültigkeitsbeginns und Ablaufdatum
+
+55
+
+33
+
+Siehe Fussnote zu Art. 6 Abs. 1.
+
+BFM I
+Statistik
+
+BFM II
+Visa
+
+A
+
+A
+A
+A
+
+A
+
+A
+
+BFM III
+Asyl
+
+BFM IV
+Asyl
+
+Anwendung
+EU-DublinVerordnung
+
+Asylverfahren
+
+A
+
+A
+
+MIGRA und
+GREPO
+als Visa
+ausstellende
+Behörden
+
+GREPO
+Grenzkontrolle
+
+A
+A
+A
+
+A
+
+A
+
+AV
+
+EDA
+
+A
+A
+A
+
+A
+A
+A
+
+A
+
+A
+
+A
+
+KAPO
+im
+Hoheitsgebiet der
+Schweiz
+
+EZ fedpol
+
+A
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+A
+A
+
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+142.512
+
+Migration
+
+Bezeichnung der Datenfelder
+
+Visumkategorie
+Nummer der Visumvignette
+Visum auf einem separaten Formblatt erteilt
+(ja/nein)
+Visumvignette handschriftlich ausgefüllt
+Dauer des durch das Visum erlaubten Aufenthalts
+
+BFM I
+Statistik
+
+34
+
+BFM III
+Asyl
+
+BFM IV
+Asyl
+
+Anwendung
+EU-DublinVerordnung
+
+A
+
+Asylverfahren
+
+MIGRA und
+GREPO
+als Visa
+ausstellende
+Behörden
+
+GREPO
+Grenzkontrolle
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+A
+
+A
+
+A
+A
+A
+
+A
+
+KAPO
+im
+Hoheitsgebiet der
+Schweiz
+
+EZ fedpol
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A1
+A1
+
+A
+A
+
+A
+A
+
+A1
+A1
+
+A
+A
+A
+
+A1
+A1
+A1
+
+A
+A
+A
+
+A
+A
+A
+
+A1
+A1
+A1
+
+A
+A
+
+A
+A
+
+A1
+A1
+
+A
+A
+
+A
+A
+
+A1
+A1
+
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A1
+A1
+A1
+
+A
+A
+A
+
+A
+A
+A
+
+A1
+A1
+A1
+
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+III. Daten bei Nichtfortführung der Prüfung des Gesuchs
+Statusinformation: nicht fortgeführt
+A
+Im Namen eines anderen Schengen-Staats
+(welcher)
+Behörde und Standort
+A
+Ort und Datum des Entscheids
+A
+Schengen-Staat, der für die Prüfung des Gesuchs
+zuständig ist
+IV. Daten bei Ablehnung des Visums
+Statusinformation: abgelehnt
+Im Namen eines anderen Schengen-Staats
+(welcher)
+Behörde und Standort
+Ort und Datum des Entscheids
+Gründe für die Ablehnung
+
+BFM II
+Visa
+
+A
+
+AV
+
+EDA
+
+142.512
+
+Visa-Informationssystem-Verordnung
+
+Bezeichnung der Datenfelder
+
+BFM I
+Statistik
+
+V. Daten bei Annullierung oder Aufhebung eines Visums
+Statusinformation: annulliert, aufgehoben
+A
+Im Namen eines anderen Schengen-Staats
+(welcher)
+Behörde und Standort
+A
+Ort und Datum des Entscheids
+A
+Gründe für die Annullierung oder die Aufhebung
+A
+(von Hand einzutragen)
+VI. Daten bei Verlängerung eines Visums
+Statusinformation: verlängert
+Im Namen eines anderen Schengen-Staats
+(welcher)
+Behörde und Standort
+Ort und Datum des Entscheids
+Datum des Verlängerungsbeginns und Ablaufdatum der Verlängerung
+Nummer der Visumvignette des verlängerten
+Visums
+Verlängerte Dauer des erlaubten Aufenthalts
+Gebiet, in das der Visuminhaber/die Visuminhaberin reisen darf, falls das verlängerte Visum eine
+andere räumliche Gültigkeit als das ursprüngliche
+Visum hat
+
+35
+
+BFM II
+Visa
+
+BFM III
+Asyl
+
+BFM IV
+Asyl
+
+Anwendung
+EU-DublinVerordnung
+
+Asylverfahren
+
+MIGRA und
+GREPO
+als Visa
+ausstellende
+Behörden
+
+GREPO
+Grenzkontrolle
+
+AV
+
+EDA
+
+KAPO
+im
+Hoheitsgebiet der
+Schweiz
+
+EZ fedpol
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+A
+
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+142.512
+
+Migration
+
+Bezeichnung der Datenfelder
+
+BFM I
+Statistik
+
+Kategorie des verlängerten Visums
+Gründe für die Verlängerung
+VII. Verknüpfungen zwischen Gesuchen
+Verknüpfte Gesuchsdatensätze (Verwandtschaft:
+Ehepartner/in, Kinder)
+Verknüpfte Gesuchsdatensätze (Gruppe)
+Aufeinanderfolgende Gesuchsdatensätze des
+Gesuchstellers/der Gesuchstellerin
+
+36
+
+BFM II
+Visa
+
+A
+A
+
+BFM IV
+Asyl
+
+Anwendung
+EU-DublinVerordnung
+
+A
+
+A
+A
+A
+
+A
+
+BFM III
+Asyl
+
+A
+A
+
+A2
+
+Asylverfahren
+
+MIGRA und
+GREPO
+als Visa
+ausstellende
+Behörden
+
+GREPO
+Grenzkontrolle
+
+A
+A
+
+A
+A
+
+A
+A
+
+AV
+
+EDA
+
+A
+A
+
+KAPO
+im
+Hoheitsgebiet der
+Schweiz
+
+EZ fedpol
+
+A
+A
+
+A
+A
+
+A
+A
+
+A2
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+A1
+
+A
+A
+
+A
+A
+
+A
+A1
+
+A
+
+Visa-Informationssystem-Verordnung
+
+142.512
+Anhang 4
+(Art. 39)
+
+Änderung eines anderen Erlasses
+…56
+
+56
+
+Die Änderung kann unter AS 2014 3 konsultiert werden.
+
+37
+
+142.512
+
+38
+
+Migration
