@@ -4,8 +4,8 @@ sr: "0.822.723.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1749_1749_1749"
 title: "Übereinkommen Nr. 132 vom 24. Juni 1970 über den bezahlten Jahresurlaub (Neufassung vom Jahre 1970)"
 lang: "de"
-version: "2010-08-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1749_1749_1749/20100819/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1749_1749_1749-20100819-de-pdf-a.pdf"
+version: "2014-01-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1749_1749_1749/20140120/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1749_1749_1749-20140120-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 28. Januar 19922
 Schweizerische Ratifikationsurkunde hinterlegt am 9. Juli 1992
 In Kraft getreten für die Schweiz am 9. Juli 1993
 
-(Stand am 19. August 2010)
+(Stand am 20. Januar 2014)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -91,7 +91,7 @@ Monate nicht überschreiten.
 
 SR 0.820.1
 
-Bezahlter Jahresurlaub
+Bezahlter Jahresurlaub. Übereink. Nr. 132
 
 0.822.723.2
 
@@ -168,7 +168,7 @@ unvereinbar ist.
 
 4
 
-Bezahlter Jahresurlaub
+Bezahlter Jahresurlaub. Übereink. Nr. 132
 
 0.822.723.2
 
@@ -263,7 +263,7 @@ Der Verwaltungsrat des Internationalen Arbeitsamtes hat, sooft er es für nötig
 
 SR 0.120
 
-Bezahlter Jahresurlaub
+Bezahlter Jahresurlaub. Übereink. Nr. 132
 
 0.822.723.2
 
@@ -294,7 +294,7 @@ Der französische und der englische Wortlaut dieses Übereinkommens sind in glei
 
 Arbeitnehmerschutz
 
-Geltungsbereich am 19. August 20105
+Geltungsbereich am 20. Januar 20145
 Vertragsstaaten
 
 Ratifikation
@@ -327,6 +327,7 @@ Montenegroc
 Norwegenf
 Portugalm
 Ruandan
+Russlanda
 Schwedeno
 Schweizp
 Serbienc
@@ -385,6 +386,7 @@ Uruguayq
 1981
 13. Mai
 1991
+6. September 2010
 7. Juni
 1978
 9. Juli
@@ -451,6 +453,7 @@ Uruguayq
 1982
 13. Mai
 1992
+6. September 2011
 7. Juni
 1979
 9. Juli
@@ -475,9 +478,11 @@ Uruguayq
 
 8
 
-AS 1993 1756, 2005 2199 und 2010 3993. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+AS 1993 1756, 2005 2199, 2010 3993 und 2014 399.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
 
-Bezahlter Jahresurlaub
+Bezahlter Jahresurlaub. Übereink. Nr. 132
 
 a
 b
