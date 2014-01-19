@@ -4,8 +4,8 @@ sr: "0.946.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/19"
 title: "Regionales Übereinkommen vom 15. Juni 2011 über Pan-Europa-Mittelmeer-Präferenzursprungsregeln (mit Anlagen)"
 lang: "de"
-version: "2013-04-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/19/20130423/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-19-20130423-de-pdf-a.pdf"
+version: "2014-01-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/19/20140120/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-19-20140120-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Abgeschlossen in Brüssel am 15. Juni 2011
 Schweizerische Annahmeurkunde hinterlegt am 28. November 2011
 In Kraft getreten für die Schweiz am 1. Januar 2012
 
-(Stand am 29. Juni 2012)
+(Stand am 20. Januar 2014)
 
 Die Europäische Union,
 Island,
@@ -89,8 +89,7 @@ Teil I
 Allgemeine Bestimmungen
 Art. 1
 1. Dieses Übereinkommen legt Bestimmungen für den Ursprung von Erzeugnissen
-fest, die im Rahmen der jeweils zwischen den Vertragsparteien geschlossenen
-Abkommen gehandelt werden.
+fest, die im Rahmen der jeweils zwischen den Vertragsparteien geschlossenen Abkommen gehandelt werden.
 
 2
 
@@ -100,8 +99,7 @@ Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 
 2. Die dabei relevanten Begriffe «Erzeugnisse mit Ursprung in» oder «Ursprungserzeugnisse» und die damit zusammenhängenden Methoden der Zusammenarbeit
 der Verwaltungen sind in den Anlagen dieses Übereinkommens niedergelegt.
-Anlage I enthält die allgemeinen Regeln für die Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder «Ursprungserzeugnisse» und die Methoden der
-Zusammenarbeit der Verwaltungen.
+Anlage I enthält die allgemeinen Regeln für die Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder «Ursprungserzeugnisse» und die Methoden der Zusammenarbeit der Verwaltungen.
 Anlage II enthält besondere Bestimmungen, die zwischen einzelnen Vertragsparteien anwendbar sind und Ausnahmen zu den in Anlage I festgelegten Bestimmungen enthalten.
 3. Vertragsparteien dieses Übereinkommens sind:
 –
@@ -148,8 +146,7 @@ Der Gemischte Ausschuss
 Art. 3
 1. Es wird ein Gemischter Ausschuss eingesetzt, in dem jede Vertragspartei vertreten ist.
 2. Der Gemischte Ausschuss handelt unbeschadet des Artikels 5 Absatz 4 einvernehmlich.
-3. Der Gemischte Ausschuss tritt bei Bedarf, mindestens aber einmal jährlich
-zusammen. Jede Vertragspartei kann die Einberufung einer Tagung beantragen.
+3. Der Gemischte Ausschuss tritt bei Bedarf, mindestens aber einmal jährlich zusammen. Jede Vertragspartei kann die Einberufung einer Tagung beantragen.
 
 3
 
@@ -176,8 +173,7 @@ Erläuterungen und Leitlinien für die einheitliche Anwendung dieses Übereinkom
 
 b)
 
-alle anderen Massnahmen, die zur Durchführung des Übereinkommens
-erforderlich sind.
+alle anderen Massnahmen, die zur Durchführung des Übereinkommens erforderlich sind.
 
 3. Der Gemischte Ausschuss beschliesst:
 a)
@@ -278,7 +274,7 @@ dieses Übereinkommens.
 
 Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 
-Geltungsbereich am 29. Juni 20122
+Geltungsbereich am 20. Januar 20142
 Vertragsstaaten
 
 Ratifikation
@@ -286,50 +282,78 @@ Ratifikation
 Inkrafttreten
 
 Albanien
+Dänemark-Färöer
 Europäische Union
 Island
+Jordanien
 Kroatien
 Liechtenstein
 Mazedonien
+Montenegro
 Norwegen
 Schweiz
+Serbien
+Türkei*
 
 5. März
 2012
+9. September 2013
 26. März
 2012
 12. März
 2012
+16. August
+2013
 20. Januar
 2012
 28. November 2011
 14. Juni
 2012
+2. Juli
+2012
 9. November 2011
 28. November 2011
+1. Juli
+2013
+4. Dezember 2013
 
 1. Mai
+2012
+1. November 2013
 1. Mai
+2012
 1. Mai
+2012
+1. Oktober
+2013
 1. März
+2012
 1. Januar
+2012
 1. August
+2012
+1. September 2012
 1. Januar
+2012
 1. Januar
+2012
+1. September 2013
+1. Februar
+2014
+
+*
+
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
+und französischen Texte können auf der Internet-Seite des Rates der Europäischen Union:
+www.consilium.europa.eu/App/accords/Default.aspx?command=details&id=297&lang=E
+N&aid=2010035&doclang=EN eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 2
 
-2012
-2012
-2012
-2012
-2012
-2012
-2012
-2012
-
-AS 2012 117 3927. Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der
-Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2012 117 3927 und 2014 401. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 7
 
@@ -517,8 +541,7 @@ f)
 
 «Ab-Werk-Preis» den Preis der Ware ab Werk, der dem Hersteller in der
 Vertragspartei gezahlt wird, in deren Unternehmen die letzte Be- oder Verarbeitung durchgeführt worden ist, sofern dieser Preis den Wert aller verwendeten Vormaterialien umfasst, abzüglich aller inländischen Abgaben, die
-erstattet werden oder erstattet werden können, wenn das hergestellte
-Erzeugnis ausgeführt wird;
+erstattet werden oder erstattet werden können, wenn das hergestellte Erzeugnis ausgeführt wird;
 
 g)
 
@@ -550,14 +573,12 @@ Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 
 k)
 
-«Einreihen» das Einreihen von Erzeugnissen oder Vormaterialien in eine
-bestimmte Position;
+«Einreihen» das Einreihen von Erzeugnissen oder Vormaterialien in eine bestimmte Position;
 
 l)
 
 «Sendung» Erzeugnisse, die entweder gleichzeitig von einem Ausführer an
-einen Empfänger oder mit einem einzigen Frachtpapier oder – bei Fehlen
-eines solchen Papiers – mit einer einzigen Rechnung vom Ausführer an den
+einen Empfänger oder mit einem einzigen Frachtpapier oder – bei Fehlen eines solchen Papiers – mit einer einzigen Rechnung vom Ausführer an den
 Empfänger versandt werden;
 
 m) «Gebiete» die Gebiete einschliesslich der Küstenmeere;
@@ -620,15 +641,13 @@ Schweiz (einschliesslich Liechtensteins)7, Island, Norwegen, der Türkei oder in
 Europäischen Union gewonnen oder hergestellt worden sind, sofern die in der ausführenden Vertragspartei vorgenommene Be- oder Verarbeitung über die in Artikel 6 genannte Behandlung hinausgeht. Diese Vormaterialien brauchen nicht in
 ausreichendem Masse be- oder verarbeitet worden zu sein.
 2. Unbeschadet des Artikels 2 Absatz 1 gelten als Ursprungserzeugnisse der ausführenden Vertragspartei Erzeugnisse, die in eine andere Vertragspartei ausgeführt
-werden und dort unter Verwendung von Vormaterialien mit Ursprung auf den
-Färöer-Inseln, in einem der Teilnehmer des Barcelona-Prozesses ausgenommen die
+werden und dort unter Verwendung von Vormaterialien mit Ursprung auf den Färöer-Inseln, in einem der Teilnehmer des Barcelona-Prozesses ausgenommen die
 Türkei und allen anderen als den in Absatz 1 dieses Artikels genannten Vertragsparteien gewonnen oder hergestellt worden sind, sofern die in der ausführenden Vertragspartei vorgenommene Be- oder Verarbeitung über die in Artikel 6 genannte
 Behandlung hinausgeht. Diese Vormaterialien brauchen nicht in ausreichendem
 Masse be- oder verarbeitet worden zu sein.
 3. Geht die in der ausführenden Vertragspartei vorgenommene Be- oder Verarbeitung nicht über die in Artikel 6 genannte Behandlung hinaus, so gilt das hergestellte
 Erzeugnis nur dann als Ursprungserzeugnis der ausführenden Vertragspartei, wenn
-der dort erzielte Wertzuwachs den Wert der verwendeten Vormaterialien mit
-Ursprung in einer der in den Absätzen 1 und 2 genannten anderen Vertragsparteien
+der dort erzielte Wertzuwachs den Wert der verwendeten Vormaterialien mit Ursprung in einer der in den Absätzen 1 und 2 genannten anderen Vertragsparteien
 übersteigt. Anderenfalls gilt das hergestellte Erzeugnis als Ursprungserzeugnis der
 Vertragspartei, auf die der höchste Wert der bei der Herstellung in der ausführenden
 Vertragspartei verwendeten Vormaterialien entfällt.
@@ -681,8 +700,7 @@ Vollständig gewonnene oder hergestellte Erzeugnisse
 vollständig gewonnen oder hergestellt:
 a)
 
-dort aus dem Boden oder dem Meeresgrund gewonnene mineralische
-Erzeugnisse;
+dort aus dem Boden oder dem Meeresgrund gewonnene mineralische Erzeugnisse;
 
 b)
 
@@ -717,13 +735,11 @@ dort gesammelte Altwaren, die nur zur Gewinnung von Rohstoffen verwendet werden 
 
 i)
 
-bei einer dort ausgeübten Produktionstätigkeit anfallende Abfälle und
-Altstoffe;
+bei einer dort ausgeübten Produktionstätigkeit anfallende Abfälle und Altstoffe;
 
 j)
 
-aus dem Meeresboden oder Meeresuntergrund ausserhalb der eigenen
-Hoheitsgewässer gewonnene Erzeugnisse, sofern diese Vertragspartei zum
+aus dem Meeresboden oder Meeresuntergrund ausserhalb der eigenen Hoheitsgewässer gewonnene Erzeugnisse, sofern diese Vertragspartei zum
 Zweck der Nutzbarmachung Ausschliesslichkeitsrechte über diesen Teil des
 Meeresbodens oder Meeresuntergrund ausübt;
 
@@ -774,17 +790,10 @@ In ausreichendem Masse be- oder verarbeitete Erzeugnisse
 1. Für die Zwecke des Artikels 2 gelten Erzeugnisse, die nicht vollständig gewonnen oder hergestellt worden sind, als in ausreichendem Masse be- oder verarbeitet,
 wenn die Bedingungen der Liste in Anhang II erfüllt sind.
 In den genannten Bedingungen sind die Be- oder Verarbeitungen festgelegt, die an
-den bei der Herstellung der Erzeugnisse verwendeten Vormaterialien ohne
-Ursprungseigenschaft vorgenommen werden müssen; sie gelten nur für solche
-Vormaterialien. Wird demnach ein Erzeugnis, das durch Erfüllung der in der Liste
-genannten Bedingungen die Ursprungseigenschaft erworben hat, bei der Herstellung
-eines anderen Erzeugnisses verwendet, sind die für das andere Erzeugnis geltenden
-Bedingungen, in dem es verwendet wird, nicht anwendbar; die gegebenenfalls bei
-der Herstellung des ersten Erzeugnisses verwendeten Vormaterialien ohne
-Ursprungseigenschaft bleiben demnach unberücksichtigt.
-2. Vormaterialien ohne Ursprungseigenschaft, die nach den in der Liste in
-Anhang II genannten Bedingungen nicht bei der Herstellung eines Erzeugnisses
-verwendet werden sollten, können ungeachtet des Absatzes 1 dennoch verwendet
+den bei der Herstellung der Erzeugnisse verwendeten Vormaterialien ohne Ursprungseigenschaft vorgenommen werden müssen; sie gelten nur für solche Vormaterialien. Wird demnach ein Erzeugnis, das durch Erfüllung der in der Liste genannten Bedingungen die Ursprungseigenschaft erworben hat, bei der Herstellung eines
+anderen Erzeugnisses verwendet, sind die für das andere Erzeugnis geltenden Bedingungen, in dem es verwendet wird, nicht anwendbar; die gegebenenfalls bei der
+Herstellung des ersten Erzeugnisses verwendeten Vormaterialien ohne Ursprungseigenschaft bleiben demnach unberücksichtigt.
+2. Vormaterialien ohne Ursprungseigenschaft, die nach den in der Liste in Anhang II genannten Bedingungen nicht bei der Herstellung eines Erzeugnisses verwendet werden sollten, können ungeachtet des Absatzes 1 dennoch verwendet
 werden, wenn:
 a)
 
@@ -822,8 +831,7 @@ Teilen oder Zusammenstellen von Packstücken;
 
 c)
 
-Waschen, Reinigen, Entfernen von Staub, Oxid, Öl, Farbe oder anderen
-Beschichtungen;
+Waschen, Reinigen, Entfernen von Staub, Oxid, Öl, Farbe oder anderen Beschichtungen;
 
 d)
 
@@ -876,8 +884,7 @@ einfaches Zusammenfügen von Teilen eines Erzeugnisses zu einem vollständigen E
 
 p)
 
-Zusammentreffen von zwei oder mehr der unter den Buchstaben a–n
-genannten Behandlungen;
+Zusammentreffen von zwei oder mehr der unter den Buchstaben a–n genannten Behandlungen;
 
 q)
 
@@ -900,15 +907,13 @@ Harmonisierten Systems als massgebende Einheit zugrunde gelegt wird.
 Daraus ergibt sich, dass:
 a)
 
-ein Erzeugnis, das aus einer Gruppe oder Zusammenstellung von Waren
-besteht und nach dem Harmonisierten System in eine einzige Position eingereiht wird, als Ganzes die massgebende Einheit darstellt;
+ein Erzeugnis, das aus einer Gruppe oder Zusammenstellung von Waren besteht und nach dem Harmonisierten System in eine einzige Position eingereiht wird, als Ganzes die massgebende Einheit darstellt;
 
 b)
 
 bei einer Sendung, die aus mehreren gleichen Erzeugnissen, die in dieselbe
-Position des Harmonisierten Systems eingereiht werden, besteht, jedes
-Erzeugnis bei der Anwendung der Bestimmungen dieses Übereinkommens
-für sich betrachtet werden muss.
+Position des Harmonisierten Systems eingereiht werden, besteht, jedes Erzeugnis bei der Anwendung der Bestimmungen dieses Übereinkommens für
+sich betrachtet werden muss.
 
 2. Werden Verpackungen nach der Allgemeinen Vorschrift 5 des Harmonisierten
 Systems gemeinsam mit dem darin enthaltenen Erzeugnis eingereiht, so werden sie
@@ -934,8 +939,7 @@ Art. 10
 
 Neutrale Elemente
 
-Bei der Feststellung, ob ein Erzeugnis ein Ursprungserzeugnis ist, braucht der
-Ursprung folgender gegebenenfalls bei seiner Herstellung verwendeter Erzeugnisse
+Bei der Feststellung, ob ein Erzeugnis ein Ursprungserzeugnis ist, braucht der Ursprung folgender gegebenenfalls bei seiner Herstellung verwendeter Erzeugnisse
 nicht berücksichtigt zu werden:
 
 16
@@ -996,16 +1000,14 @@ ausgeführten Vormaterialien gewonnen oder hergestellt worden sind,
 und
 ii) dass der bei Anwendung der Bestimmungen dieses Artikels ausserhalb
 der ausführenden Vertragspartei insgesamt erzielte Wertzuwachs
-10 Prozent des Ab-Werk-Preises des Enderzeugnisses, für das die
-Ursprungseigenschaft beansprucht wird, nicht überschreitet.
+10 Prozent des Ab-Werk-Preises des Enderzeugnisses, für das die Ursprungseigenschaft beansprucht wird, nicht überschreitet.
 
 4. Für die Zwecke des Absatzes 3 finden die in Titel II genannten Bedingungen für
 den Erwerb der Ursprungseigenschaft auf die Be- oder Verarbeitung ausserhalb der
 ausführenden Vertragspartei keine Anwendung. Findet jedoch nach der Liste in
 Anhang II für die Bestimmung der Ursprungseigenschaft des Enderzeugnisses eine
 Regel Anwendung, die einen höchsten zulässigen Wert für alle verwendeten Vormaterialien ohne Ursprungseigenschaft vorsieht, so dürfen der Gesamtwert der im
-Gebiet der ausführenden Vertragspartei verwendeten Vormaterialien ohne
-Ursprungseigenschaft und der nach diesem Artikel ausserhalb dieser Vertragspartei
+Gebiet der ausführenden Vertragspartei verwendeten Vormaterialien ohne Ursprungseigenschaft und der nach diesem Artikel ausserhalb dieser Vertragspartei
 insgesamt erzielte Wertzuwachs zusammengenommen den angegebenen Vomhundertsatz nicht überschreiten.
 17
 
@@ -1030,8 +1032,7 @@ Art. 12
 Unmittelbare Beförderung
 
 1. Die im Rahmen des jeweiligen Abkommens vorgesehene Präferenzbehandlung
-gilt nur für die den Voraussetzungen dieses Übereinkommens entsprechenden
-Erzeugnisse, die unmittelbar zwischen den Vertragsparteien oder im Durchgangsverkehr durch die Gebiete der in Artikel 3 genannten Vertragsparteien, mit denen die
+gilt nur für die den Voraussetzungen dieses Übereinkommens entsprechenden Erzeugnisse, die unmittelbar zwischen den Vertragsparteien oder im Durchgangsverkehr durch die Gebiete der in Artikel 3 genannten Vertragsparteien, mit denen die
 Kumulierung zulässig ist, befördert werden. Jedoch können Erzeugnisse, die eine
 einzige Sendung bilden, durch andere Gebiete befördert werden, gegebenenfalls
 auch mit einer Umladung oder vorübergehenden Einlagerung in diesen Gebieten,
@@ -1086,8 +1087,8 @@ dieser Ausführer die Erzeugnisse einem Empfänger in einer anderen Vertragspart
 
 c)
 
-die Erzeugnisse während oder unmittelbar nach der Ausstellung in dem
-Zustand, in dem sie zur Ausstellung versandt worden waren, versandt worden sind, und
+die Erzeugnisse während oder unmittelbar nach der Ausstellung in dem Zustand, in dem sie zur Ausstellung versandt worden waren, versandt worden
+sind, und
 
 d)
 
@@ -1145,11 +1146,9 @@ b)
 
 Das Verbot nach Absatz 1 dieses Artikels gilt nicht im bilateralen Handel
 zwischen Ägypten, Jordanien, Marokko und Tunesien, wenn die Erzeugnisse
-ohne Anwendung der Kumulierung mit Vormaterialien mit Ursprung in
-einer der in Artikel 3 genannten anderen Vertragsparteien als Ursprungserzeugnisse eines dieser Länder gelten.
+ohne Anwendung der Kumulierung mit Vormaterialien mit Ursprung in einer der in Artikel 3 genannten anderen Vertragsparteien als Ursprungserzeugnisse eines dieser Länder gelten.
 
-7. Ungeachtet des Absatzes 1 kann die ausführende Vertragspartei, ausser für
-Erzeugnisse, die unter Kapitel 1–24 des Harmonisierten Systems fallen, Regelungen
+7. Ungeachtet des Absatzes 1 kann die ausführende Vertragspartei, ausser für Erzeugnisse, die unter Kapitel 1–24 des Harmonisierten Systems fallen, Regelungen
 über eine Rückvergütung oder Befreiung von Zöllen oder Abgaben gleicher Wirkung auf bei der Herstellung von Ursprungserzeugnissen verwendete Vormaterialien
 ohne Ursprungseigenschaft unter folgenden Voraussetzungen anwenden:
 a)
@@ -1187,8 +1186,7 @@ eine Warenverkehrsbescheinigung EUR.1 nach dem Muster in Anhang IIIa;
 
 b)
 
-eine Warenverkehrsbescheinigung EUR-MED nach dem Muster in
-Anhang IIIb;
+eine Warenverkehrsbescheinigung EUR-MED nach dem Muster in Anhang IIIb;
 
 c)
 
@@ -1196,12 +1194,10 @@ in den in Artikel 21 Absatz 1 genannten Fällen eine vom Ausführer auf einer
 Rechnung, einem Lieferschein oder einem anderen Handelspapier, in dem
 die Erzeugnisse hinreichend genau bezeichnet sind, dass ihre Identifizierung
 möglich ist, abgegebene Erklärung (nachstehend «Ursprungserklärung»
-bzw. «Ursprungserklärung EUR-MED» genannt). Der Wortlaut der
-Ursprungserklärungen ist in den Anhängen IVa und IVb angegeben.
+bzw. «Ursprungserklärung EUR-MED» genannt). Der Wortlaut der Ursprungserklärungen ist in den Anhängen IVa und IVb angegeben.
 
 2. Ungeachtet des Absatzes 1 können Ursprungserzeugnisse im Sinne dieses Übereinkommens in den in Artikel 26 genannten Fällen die Bestimmungen der jeweiligen
-Abkommen nutzen, ohne dass einer der in Absatz 1 dieses Artikels genannten
-Ursprungsnachweise vorgelegt werden muss.
+Abkommen nutzen, ohne dass einer der in Absatz 1 dieses Artikels genannten Ursprungsnachweise vorgelegt werden muss.
 Art. 16
 
 Verfahren für die Ausstellung der Warenverkehrsbescheinigung
@@ -1238,17 +1234,15 @@ a)
 
 wenn die Erzeugnisse aus einer der in Artikel 3 Absatz 1 genannten Vertragsparteien in eine der in Artikel 3 Absatz 1 genannten anderen Vertragsparteien ausgeführt werden, und:
 i) wenn die betreffenden Erzeugnisse ohne Anwendung der Kumulierung
-mit Vormaterialien mit Ursprung in einer der in Artikel 3 Absatz 2
-genannten Vertragsparteien als Ursprungserzeugnisse der ausführenden
+mit Vormaterialien mit Ursprung in einer der in Artikel 3 Absatz 2 genannten Vertragsparteien als Ursprungserzeugnisse der ausführenden
 oder der einführenden Vertragspartei oder einer der anderen in Artikel 3
-Absatz 1 genannten Vertragsparteien, mit denen die Kumulierung
-zulässig ist, angesehen werden können und die übrigen Voraussetzungen dieses Übereinkommens erfüllen, oder
+Absatz 1 genannten Vertragsparteien, mit denen die Kumulierung zulässig ist, angesehen werden können und die übrigen Voraussetzungen
+dieses Übereinkommens erfüllen, oder
 ii) wenn die betreffenden Erzeugnisse ohne Anwendung der Kumulierung
 mit Vormaterialien mit Ursprung in einer der in Artikel 3 genannten
-Vertragsparteien als Ursprungserzeugnisse einer der in Artikel 3
-Absatz 2 genannten Vertragsparteien, mit denen die Kumulierung
-zulässig ist, angesehen werden können und die übrigen Voraussetzungen dieses Übereinkommens erfüllen, sofern im Ursprungsland eine
-Warenverkehrsbescheinigung EUR-MED oder eine Ursprungserklärung
+Vertragsparteien als Ursprungserzeugnisse einer der in Artikel 3 Absatz 2 genannten Vertragsparteien, mit denen die Kumulierung zulässig
+ist, angesehen werden können und die übrigen Voraussetzungen dieses
+Übereinkommens erfüllen, sofern im Ursprungsland eine Warenverkehrsbescheinigung EUR-MED oder eine Ursprungserklärung
 EUR-MED ausgestellt worden ist;
 
 b)
@@ -1315,8 +1309,7 @@ wenn die Erzeugnisse aus einer der in Artikel 3 Absatz 1 genannten Vertragsparte
 oder aus einer der in Artikel 3 Absatz 2 genannten Vertragsparteien in eine
 der in Artikel 3 Absatz 1 genannten Vertragsparteien ausgeführt werden
 und:
-i) die Kumulierung mit Vormaterialien mit Ursprung in einer oder mehreren der in Artikel 3 genannten Vertragsparteien angewandt wurde,
-sofern im Ursprungsland eine Warenverkehrsbescheinigung EUR-MED
+i) die Kumulierung mit Vormaterialien mit Ursprung in einer oder mehreren der in Artikel 3 genannten Vertragsparteien angewandt wurde, sofern im Ursprungsland eine Warenverkehrsbescheinigung EUR-MED
 oder eine Ursprungserklärung EUR-MED ausgestellt worden ist, oder
 ii) die Erzeugnisse in der einführenden Vertragspartei als Vormaterialien
 im Rahmen der Kumulierung bei der Herstellung von Erzeugnissen für
@@ -1348,15 +1341,13 @@ Vermerke in englischer Sprache einzutragen:
 a)
 
 wenn die Ursprungseigenschaft durch Anwendung der Kumulierung mit
-Vormaterialien mit Ursprung in einer oder mehreren Vertragsparteien
-erworben wurde:
+Vormaterialien mit Ursprung in einer oder mehreren Vertragsparteien erworben wurde:
 «CUMULATION APPLIED WITH …» (Name des Landes/der Länder);
 
 b)
 
 wenn die Ursprungseigenschaft ohne Anwendung der Kumulierung mit
-Vormaterialien mit Ursprung in einer oder mehreren Vertragsparteien
-erworben wurde:
+Vormaterialien mit Ursprung in einer oder mehreren Vertragsparteien erworben wurde:
 «NO CUMULATION APPLIED».
 
 7. Die Zollbehörden, die die Warenverkehrsbescheinigung EUR.1 oder EUR-MED
@@ -1464,8 +1455,7 @@ zweckdienlich erscheinenden Voraussetzungen abhängig machen.
 4. Die Anwendung der Methode und die Aufzeichnung ihrer Anwendung richten
 sich nach den allgemein anerkannten Buchführungsgrundsätzen, die in dem Land
 gelten, in dem das Erzeugnis hergestellt wird.
-5. Der Begünstigte der Methode kann für die Menge der Erzeugnisse, die als
-Ursprungserzeugnisse angesehen werden können, Ursprungsnachweise ausfertigen
+5. Der Begünstigte der Methode kann für die Menge der Erzeugnisse, die als Ursprungserzeugnisse angesehen werden können, Ursprungsnachweise ausfertigen
 bzw. beantragen. Auf Verlangen der Zollbehörden hat der Begünstigte eine Erklärung über die Verwaltung dieser Mengen vorzulegen.
 6. Die Zollbehörden überwachen die Verwendung der Bewilligung und können
 diese jederzeit widerrufen, wenn der Begünstigte von der Bewilligung in unzulässiger Weise Gebrauch macht oder die übrigen Voraussetzungen dieses Übereinkommens nicht erfüllt.
@@ -1500,9 +1490,9 @@ a)
 wenn die Erzeugnisse aus einer der in Artikel 3 Absatz 1 genannten Vertragsparteien in eine der anderen in Artikel 3 Absatz 1 genannten Vertragsparteien ausgeführt werden und:
 i) die betreffenden Erzeugnisse ohne Anwendung der Kumulierung mit
 Vormaterialien mit Ursprung in einer der in Artikel 3 Absatz 2 genannten Vertragsparteien als Ursprungserzeugnisse der ausführenden oder
-der einführenden Vertragspartei oder einer der anderen in Artikel 3
-Absatz 1 genannten Vertragsparteien, mit denen die Kumulierung zulässig ist, angesehen werden können und die übrigen Voraussetzungen
-dieses Übereinkommens erfüllen, oder
+der einführenden Vertragspartei oder einer der anderen in Artikel 3 Absatz 1 genannten Vertragsparteien, mit denen die Kumulierung zulässig
+ist, angesehen werden können und die übrigen Voraussetzungen dieses
+Übereinkommens erfüllen, oder
 ii) die betreffenden Erzeugnisse ohne Anwendung der Kumulierung mit
 Vormaterialien mit Ursprung in einer der in Artikel 3 genannten Vertragsparteien als Ursprungserzeugnisse einer der in Artikel 3 Absatz 2
 genannten Vertragsparteien, mit denen die Kumulierung zulässig ist,
@@ -1610,8 +1600,7 @@ englischer Sprache zu versehen:
 a)
 
 wenn die Ursprungseigenschaft durch Anwendung der Kumulierung mit
-Vormaterialien mit Ursprung in einer oder mehreren Vertragsparteien
-erworben wurde:
+Vormaterialien mit Ursprung in einer oder mehreren Vertragsparteien erworben wurde:
 «CUMULATION APPLIED WITH … (Name des Landes/der Länder)»;
 
 b)
@@ -1622,19 +1611,17 @@ Vormaterialien mit Ursprung in einer oder mehreren Vertragsparteien erworben wur
 
 5. Der Ausführer, der eine Ursprungserklärung oder eine Ursprungserklärung
 EUR-MED ausfertigt, hat auf Verlangen der Zollbehörden der ausführenden Vertragspartei jederzeit alle zweckdienlichen Unterlagen zum Nachweis der Ursprungseigenschaft der betreffenden Erzeugnisse sowie der Erfüllung der übrigen Voraussetzungen dieses Übereinkommens vorzulegen.
-6. Die Ursprungserklärung oder die Ursprungserklärung EUR-MED ist vom
-Ausführer maschinenschriftlich, durch Stempelung oder Aufdrucken der Erklärung
-auf der Rechnung, dem Lieferschein oder einem anderen Handelspapier mit dem
-Wortlaut und in einer der Sprachfassungen des Anhangs IVa bzw. IVb sowie nach
-Massgabe der nationalen Rechtsvorschriften des Ausfuhrlandes auszufertigen. Wird
+6. Die Ursprungserklärung oder die Ursprungserklärung EUR-MED ist vom Ausführer maschinenschriftlich, durch Stempelung oder Aufdrucken der Erklärung auf
+der Rechnung, dem Lieferschein oder einem anderen Handelspapier mit dem Wortlaut und in einer der Sprachfassungen des Anhangs IVa bzw. IVb sowie nach Mass-
+
 29
 
 0.946.31
 
 Aussenhandel
 
-die Erklärung handschriftlich erstellt, so muss dies mit Tinte in Druckschrift
-erfolgen.
+gabe der nationalen Rechtsvorschriften des Ausfuhrlandes auszufertigen. Wird die
+Erklärung handschriftlich erstellt, so muss dies mit Tinte in Druckschrift erfolgen.
 7. Die Ursprungserklärungen und die Ursprungserklärungen EUR-MED sind vom
 Ausführer eigenhändig zu unterzeichnen. Ein ermächtigter Ausführer im Sinne des
 Artikels 22 braucht jedoch solche Erklärungen nicht zu unterzeichnen, wenn er sich
@@ -1753,8 +1740,7 @@ sie nach Massgabe der nationalen Rechtsvorschriften verwendet werden;
 
 4)
 
-Warenverkehrsbescheinigungen EUR.1 oder EUR-MED oder Ursprungserklärungen oder Ursprungserklärungen EUR-MED zum Nachweis der
-Ursprungseigenschaft der verwendeten Vormaterialien, sofern diese Belege
+Warenverkehrsbescheinigungen EUR.1 oder EUR-MED oder Ursprungserklärungen oder Ursprungserklärungen EUR-MED zum Nachweis der Ursprungseigenschaft der verwendeten Vormaterialien, sofern diese Belege
 nach Massgabe dieses Übereinkommens in den Vertragsparteien ausgestellt
 oder ausgefertigt worden sind;
 
@@ -1771,8 +1757,7 @@ Aufbewahrung der Ursprungsnachweise und Belege
 oder EUR-MED beantragt, hat die in Artikel 16 Absatz 3 genannten Unterlagen
 mindestens drei Jahre lang aufzubewahren.
 2. Ein Ausführer, der eine Ursprungserklärung oder eine Ursprungserklärung
-EUR-MED ausfertigt, hat eine Kopie dieser Erklärung sowie die in Artikel 21
-Absatz 5 genannten Unterlagen mindestens drei Jahre lang aufzubewahren.
+EUR-MED ausfertigt, hat eine Kopie dieser Erklärung sowie die in Artikel 21 Absatz 5 genannten Unterlagen mindestens drei Jahre lang aufzubewahren.
 3. Die Zollbehörden der ausführenden Vertragspartei, die eine Warenverkehrsbescheinigung EUR.1 oder EUR-MED ausstellen, haben das in Artikel 16 Absatz 2
 genannte Antragsformblatt mindestens drei Jahre lang aufzubewahren.
 4. Die Zollbehörden der einführenden Vertragspartei haben die ihnen vorgelegten
@@ -1792,8 +1777,7 @@ Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 
 0.946.31
 
-gewiesen wird, dass sich das Papier tatsächlich auf die gestellten Erzeugnisse
-bezieht.
+gewiesen wird, dass sich das Papier tatsächlich auf die gestellten Erzeugnisse bezieht.
 2. Eindeutige Formfehler wie Tippfehler in einem Ursprungsnachweis führen nicht
 zur Ablehnung dieses Nachweises, wenn diese Fehler keinen Zweifel an der Richtigkeit der Angaben in dem Papier entstehen lassen.
 Art. 30
@@ -1801,8 +1785,7 @@ Art. 30
 In Euro ausgedrückte Beträge
 
 1. Für die Zwecke der Anwendung der Bestimmungen des Artikels 21 Absatz 1
-Buchstabe b und des Artikels 26 Absatz 3 werden in den Fällen, in denen die
-Erzeugnisse in einer anderen Währung als Euro in Rechnung gestellt werden, die
+Buchstabe b und des Artikels 26 Absatz 3 werden in den Fällen, in denen die Erzeugnisse in einer anderen Währung als Euro in Rechnung gestellt werden, die
 Beträge in den Landeswährungen der Vertragsparteien, die den in Euro ausgedrückten Beträgen entsprechen, von den betreffenden Ländern jährlich festgelegt.
 2. Eine Sendung kann die Bestimmungen des Artikels 21 Absatz 1 Buchstabe b und
 des Artikels 26 Absatz 3 in Bezug auf die Währung nutzen, in der die Rechnung
@@ -1812,8 +1795,7 @@ dieser Landeswährung den in Euro ausgedrückten Beträgen am ersten Arbeitstag 
 Monats Oktober. Die Beträge werden der Europäischen Kommission bis zum
 15. Oktober mitgeteilt; sie gelten ab 1. Januar des folgenden Jahres. Die Europäische
 Kommission teilt die einschlägigen Beträge allen betreffenden Ländern mit.
-4. Ein Land kann den Betrag, der sich aus der Umrechnung eines in Euro ausgedrückten Betrages in seine Landeswährung ergibt, nach oben oder nach unten
-abrunden. Der abgerundete Betrag darf um höchstens 5 Prozent vom Ergebnis der
+4. Ein Land kann den Betrag, der sich aus der Umrechnung eines in Euro ausgedrückten Betrages in seine Landeswährung ergibt, nach oben oder nach unten abrunden. Der abgerundete Betrag darf um höchstens 5 Prozent vom Ergebnis der
 Umrechnung abweichen. Ein Land kann den Betrag in seiner Landeswährung, der
 dem in Euro ausgedrückten Betrag entspricht, unverändert beibehalten, sofern sich
 durch die Umrechnung dieses Betrags zum Zeitpunkt der in Absatz 3 vorgesehenen
@@ -1954,27 +1936,23 @@ einzureihen sind, die in Spalte 1 zusammengefasst sind.
 
 Wenn in der Liste verschiedene Regeln angeführt sind, die auf verschiedene
 Erzeugnisse einer Position anzuwenden sind, enthält jede Eintragung die
-Bezeichnung jenes Teils der Position, auf die sich die daneben stehende
-Regel in Spalte 3 oder 4 bezieht.
+Bezeichnung jenes Teils der Position, auf die sich die daneben stehende Regel in Spalte 3 oder 4 bezieht.
 
 2.4
 
 Sind zu einer Eintragung in den ersten beiden Spalten Regeln sowohl in
 Spalte 3 als auch in Spalte 4 angeführt, so kann der Ausführer zwischen der
-Regel in Spalte 3 und der Regel in Spalte 4 wählen. Ist in Spalte 4 keine
-Ursprungsregel angeführt, so ist die Regel in Spalte 3 anzuwenden.
+Regel in Spalte 3 und der Regel in Spalte 4 wählen. Ist in Spalte 4 keine Ursprungsregel angeführt, so ist die Regel in Spalte 3 anzuwenden.
 
 Bemerkung 3
 3.1
 
-Die Vorschriften des Artikels 5 dieser Anlage für Erzeugnisse, die die
-Ursprungseigenschaft erworben haben und zur Herstellung anderer Erzeugnisse verwendet werden, gelten ohne Rücksicht darauf, ob die Ursprungseigenschaft in dem Unternehmen erworben wurde, in dem diese Erzeugnisse
-verwendet werden, oder in einem anderen Unternehmen in einer der Vertragsparteien.
+Die Vorschriften des Artikels 5 dieser Anlage für Erzeugnisse, die die Ursprungseigenschaft erworben haben und zur Herstellung anderer Erzeugnisse
+verwendet werden, gelten ohne Rücksicht darauf, ob die Ursprungseigenschaft in dem Unternehmen erworben wurde, in dem diese Erzeugnisse verwendet werden, oder in einem anderen Unternehmen in einer der Vertragsparteien.
 Beispiel:
 Ein Motor der Position 8407, für den die Regel vorsieht, dass der Wert der
 verwendbaren Vormaterialien ohne Ursprungseigenschaft 40 Prozent des
-Ab-Werk-Preises nicht übersteigen darf, wird aus «vorgeschmiedetem,
-legiertem Stahl» der Position ex 7224 hergestellt.
+Ab-Werk-Preises nicht übersteigen darf, wird aus «vorgeschmiedetem, legiertem Stahl» der Position ex 7224 hergestellt.
 
 36
 
@@ -1983,10 +1961,7 @@ Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 0.946.31
 
 Wenn dieser vorgeschmiedete Stahl in der Europäischen Union aus einem
-Ingot ohne Ursprungseigenschaft geschmiedet wurde, hat er bereits die
-Ursprungseigenschaft durch die Regel der Position ex 7224 dieser Liste
-erworben. Bei der Berechnung der Wertanteile für den Motor kann der
-geschmiedete Stahl daher als Ursprungserzeugnis angerechnet werden, ohne
+Ingot ohne Ursprungseigenschaft geschmiedet wurde, hat er bereits die Ursprungseigenschaft durch die Regel der Position ex 7224 dieser Liste erworben. Bei der Berechnung der Wertanteile für den Motor kann der geschmiedete Stahl daher als Ursprungserzeugnis angerechnet werden, ohne
 Rücksicht darauf, ob er in demselben Unternehmen oder in einem anderen
 Unternehmen in der Europäischen Union hergestellt wurde. Der Wert des
 Ingots ohne Ursprungseigenschaft wird daher nicht zu den bei der Herstellung des Motors verwendeten Vormaterialien gerechnet.
@@ -2032,17 +2007,16 @@ diese Regel fallen können (bezüglich Textilien siehe auch Bemerkung 6.2).
 Aussenhandel
 
 Beispiel:
-Die Regel für zubereitete Lebensmittel der Position 1904 schliesst die Verwendung von Getreide und seinen Folgeprodukten ausdrücklich aus, verhindert aber nicht die Verwendung von Salzen, Chemikalien und anderen
-Zusätzen, die nicht aus Getreide hergestellt werden.
+Die Regel für zubereitete Lebensmittel der Position 1904 schliesst die Verwendung von Getreide und seinen Folgeprodukten ausdrücklich aus, verhindert aber nicht die Verwendung von Salzen, Chemikalien und anderen Zusätzen, die nicht aus Getreide hergestellt werden.
 Dies gilt jedoch nicht für Erzeugnisse, die zwar nicht aus einem bestimmten
 in der Liste aufgeführten Vormaterial hergestellt werden können, wohl aber
 aus einem gleichartigen Vormaterial auf einer niedrigeren Verarbeitungsstufe.
 Beispiel:
 Bei einem aus Vliesstoff hergestellten Kleidungsstück des ex-Kapitels 62 ist
-nur die Verwendung von Garnen ohne Ursprungseigenschaft zulässig;
-obwohl Vliesstoffe normalerweise nicht aus Garnen hergestellt werden können, darf man jedoch nicht von Vliesstoffen ausgehen. In solchen Fällen
-müsste das zulässige Vormaterial normalerweise eine Stufe vor dem Garn
-liegen, d.h. auf der Stufe der Fasern.
+nur die Verwendung von Garnen ohne Ursprungseigenschaft zulässig; obwohl Vliesstoffe normalerweise nicht aus Garnen hergestellt werden können,
+darf man jedoch nicht von Vliesstoffen ausgehen. In solchen Fällen müsste
+das zulässige Vormaterial normalerweise eine Stufe vor dem Garn liegen,
+d.h. auf der Stufe der Fasern.
 3.6
 
 Sind in einer Regel in der Liste als Höchstwert für die zulässigen Vormaterialien ohne Ursprungseigenschaft zwei Vomhundertsätze vorgesehen, so dürfen diese nicht zusammengezählt werden. Der Gesamtwert aller Vormaterialien ohne Ursprungseigenschaft darf den höchsten der vorgesehenen
@@ -2087,9 +2061,8 @@ Bemerkung 5
 Wird bei einem Erzeugnis in der Liste auf diese Bemerkung verwiesen, so
 werden die in Spalte 3 der Liste vorgesehenen Bedingungen auf alle bei der
 Herstellung dieses Erzeugnisses verwendeten textilen Grundmaterialien
-nicht angewandt, die zusammengenommen 10 Prozent oder weniger des
-Gesamtgewichts aller verwendeten textilen Grundmaterialien ausmachen
-(siehe auch die Bemerkungen 5.3 und 5.4).
+nicht angewandt, die zusammengenommen 10 Prozent oder weniger des Gesamtgewichts aller verwendeten textilen Grundmaterialien ausmachen (siehe
+auch die Bemerkungen 5.3 und 5.4).
 
 5.2
 
@@ -2133,8 +2106,7 @@ Aussenhandel
 
 Erzeugnisse der Position 5605 (Metallgarne), bestehend aus einer Seele
 aus Aluminiumfolie oder aus Kunststofffolie, auch mit Aluminiumpulver überzogen, mit einer Dicke von nicht mehr als 5 mm, die durch
-Kleben mit durchsichtigem oder farbigem Klebstoff zwischen zwei
-Lagen Kunststofffolie eingefügt ist;
+Kleben mit durchsichtigem oder farbigem Klebstoff zwischen zwei Lagen Kunststofffolie eingefügt ist;
 andere Erzeugnisse der Position 5605.
 
 –
@@ -2146,11 +2118,11 @@ Mischgarn. Daher können synthetische Spinnfasern ohne Ursprungseigenschaft, die
 Gewichts des Garns verwendet werden.
 Beispiel:
 Ein Kammgarngewebe aus Wolle der Position 5112, das aus Kammgarn aus
-Wolle der Position 5107 und aus Garn aus synthetischen Spinnfasern der
-Position 5509 hergestellt ist, ist ein Mischgewebe. Daher kann synthetisches
+Wolle der Position 5107 und aus Garn aus synthetischen Spinnfasern der Position 5509 hergestellt ist, ist ein Mischgewebe. Daher kann synthetisches
 Garn, das die Ursprungsregeln nicht erfüllt (die das Herstellen aus chemischen Vormaterialien oder Spinnmasse voraussetzen), oder Kammgarn aus
-Wolle, das den Ursprungsregeln nicht entspricht (die das Herstellen aus
-Naturfasern, weder gekrempelt noch gekämmt oder anderweit für das Spinnen vorbereitet, voraussetzen), oder eine Mischung aus diesen beiden Garnarten bis zu 10 Prozent des Gewichts des Gewebes verwendet werden.
+Wolle, das den Ursprungsregeln nicht entspricht (die das Herstellen aus Naturfasern, weder gekrempelt noch gekämmt oder anderweit für das Spinnen
+vorbereitet, voraussetzen), oder eine Mischung aus diesen beiden Garnarten
+bis zu 10 Prozent des Gewichts des Gewebes verwendet werden.
 Beispiel:
 Ein getuftetes Spinnstofferzeugnis der Position 5802, das aus Baumwollgarn
 der Position 5205 und aus Baumwollgewebe der Position 5210 hergestellt
@@ -2247,9 +2219,10 @@ j) nur für Schweröle der Position ex 2710: das Entschwefeln unter Verwendung v
 D 1266-59 T);
 k) nur für Erzeugnisse der Position 2710: das Entparaffinieren, ausgenommen einfaches Filtern;
 l) nur für Schweröle der Position ex 2710: die Behandlung mit Wasserstoff bei einem Druck von über 20 bar und einer Temperatur von über
-250 °C mit Hilfe eines Katalysators zu anderen Zwecken als zum Entschwefeln, wenn dabei der Wasserstoff aktiv an einer chemischen
-Reaktion beteiligt ist. Die Nachbehandlung von Schmierölen der Position ex 2710 mit Wasserstoff (zum Beispiel Hydrofinishing oder Entfärben) zur Verbesserung insbesondere der Farbe oder der Stabilität gilt
-jedoch nicht als begünstigtes Verfahren;
+250 °C mit Hilfe eines Katalysators zu anderen Zwecken als zum Entschwefeln, wenn dabei der Wasserstoff aktiv an einer chemischen Reaktion beteiligt ist. Die Nachbehandlung von Schmierölen der Position
+ex 2710 mit Wasserstoff (zum Beispiel Hydrofinishing oder Entfärben)
+zur Verbesserung insbesondere der Farbe oder der Stabilität gilt jedoch
+nicht als begünstigtes Verfahren;
 m) nur für Heizöl der Position ex 2710: die atmosphärische Destillation,
 wenn bei der Destillation der Erzeugnisse nach der Methode ASTM
 D 86 bis 300 °C einschliesslich der Destillationsverluste weniger als
@@ -2263,8 +2236,7 @@ an Öl von weniger als 0,75 GHT): das Entölen durch fraktionierte Kristallisati
 
 Im Sinne der Positionen ex 2707, 2713 bis 2715, ex 2901, ex 2902 und
 ex 3403 verleihen einfache Behandlungen wie Reinigen, Klären, Entsalzen,
-Abscheiden des Wassers, Filtern, Färben, Markieren, Erzielen eines
-bestimmten Schwefelgehaltes durch Mischen von Erzeugnissen mit unter-
+Abscheiden des Wassers, Filtern, Färben, Markieren, Erzielen eines bestimmten Schwefelgehaltes durch Mischen von Erzeugnissen mit unter-
 
 42
 
@@ -10485,8 +10457,7 @@ Diese besonderen Bestimmungen sind in den Anhängen dieser Anlage festgelegt.
 Art. 2
 Waren mit Ursprung in Ceuta und Melilla, Andorra und San Marino gelten als
 Ursprungserzeugnisse im diagonalen Handel gemäss Artikel 3 der Anlage I, sofern
-im Ursprungsland eine Warenverkehrsbescheinigung EUR-MED oder eine
-Ursprungserklärung EUR-MED ausgestellt worden ist.
+im Ursprungsland eine Warenverkehrsbescheinigung EUR-MED oder eine Ursprungserklärung EUR-MED ausgestellt worden ist.
 
 170
 
@@ -10644,8 +10615,7 @@ Art. 4
 Nachweis der Ursprungseigenschaft
 
 1. Unbeschadet des Artikels 16 Absätze 4 und 5 der Anlage I wird eine Warenverkehrsbescheinigung EUR.1 von den Zollbehörden eines Mitgliedstaats der Europäischen Union oder Algeriens ausgestellt, wenn die betreffenden Erzeugnisse mit
-Anwendung der Kumulierung gemäss Artikel 2 und 3 dieses Anhangs als
-Ursprungserzeugnisse der Europäischen Union oder Algeriens angesehen werden
+Anwendung der Kumulierung gemäss Artikel 2 und 3 dieses Anhangs als Ursprungserzeugnisse der Europäischen Union oder Algeriens angesehen werden
 können und die übrigen Voraussetzungen gemäss Anlage I dieses Übereinkommens
 erfüllen.
 2. Unbeschadet des Artikels 21 Absätze 2 und 3 der Anlage I kann eine Ursprungserklärung ausgefertigt werden, wenn die betreffenden Erzeugnisse mit Anwendung
@@ -10729,8 +10699,7 @@ Art. 8
 Zusammenarbeit der Verwaltungen
 
 Um die ordnungsgemässe Anwendung dieses Anhangs zu gewährleisten, unterstützen die Europäische Union und Algerien einander über ihre Zollverwaltungen bei
-der Prüfung der Echtheit der Warenverkehrsbescheinigungen EUR.1, der
-Ursprungserklärungen sowie der Richtigkeit der in diesen Nachweisen gemachten
+der Prüfung der Echtheit der Warenverkehrsbescheinigungen EUR.1, der Ursprungserklärungen sowie der Richtigkeit der in diesen Nachweisen gemachten
 Angaben.
 Art. 9
 
@@ -10765,8 +10734,7 @@ zweckdienlich erachtete Kontrolle durchzuführen.
 haben, so bald wie möglich mitzuteilen. Anhand dieses Ergebnisses muss sich
 eindeutig feststellen lassen, ob die Angaben in der Lieferantenerklärung oder der
 Langzeit-Lieferantenerklärung richtig sind; ferner muss es den Zollbehörden möglich sein festzustellen, ob und inwieweit eine solche Erklärung bei der Ausstellung
-einer Warenverkehrsbescheinigung EUR.1 oder bei der Ausfertigung einer
-Ursprungserklärung berücksichtigt werden konnte.
+einer Warenverkehrsbescheinigung EUR.1 oder bei der Ausfertigung einer Ursprungserklärung berücksichtigt werden konnte.
 Art. 10
 
 Sanktionen
@@ -10818,15 +10786,14 @@ Für die Zwecke der Durchführung des Artikels 2 Absatz 1 Buchstabe b der Anlage
 gilt die in der Europäischen Union, in Algerien oder Tunesien vorgenommene Beoder Verarbeitung als in Marokko vorgenommen, sofern die gewonnenen oder
 hergestellten Erzeugnisse anschliessend in Marokko be- oder verarbeitet werden.
 Werden die Ursprungserzeugnisse nach dieser Bestimmung in zwei oder mehr der
-betreffenden Länder gewonnen oder hergestellt, so gelten sie nur dann als
-Ursprungserzeugnisse Marokkos, wenn die Be- oder Verarbeitung über die in Artikel 6 der Anlage I genannte Behandlung hinausgeht.
+betreffenden Länder gewonnen oder hergestellt, so gelten sie nur dann als Ursprungserzeugnisse Marokkos, wenn die Be- oder Verarbeitung über die in Artikel 6
+der Anlage I genannte Behandlung hinausgeht.
 Art. 4
 
 Nachweis der Ursprungseigenschaft
 
 1. Unbeschadet des Artikels 16 Absätze 4 und 5 der Anlage I wird eine Warenverkehrsbescheinigung EUR.1 von den Zollbehörden eines Mitgliedstaats der Europäischen Union oder Marokkos ausgestellt, wenn die betreffenden Erzeugnisse mit
-Anwendung der Kumulierung gemäss Artikel 2 und 3 dieses Anhangs als
-Ursprungserzeugnisse der Europäischen Union oder Marokkos angesehen werden
+Anwendung der Kumulierung gemäss Artikel 2 und 3 dieses Anhangs als Ursprungserzeugnisse der Europäischen Union oder Marokkos angesehen werden
 können und die übrigen Voraussetzungen der Anlage I erfüllen.
 2. Unbeschadet des Artikels 21 Absätze 2 und 3 der Anlage I kann eine Ursprungserklärung ausgefertigt werden, wenn die betreffenden Erzeugnisse mit Anwendung
 der Kumulierung gemäss Artikel 2 und 3 dieses Anhangs als Ursprungserzeugnisse
@@ -10910,17 +10877,15 @@ Art. 8
 Zusammenarbeit der Verwaltungen
 
 Um die ordnungsgemässe Anwendung dieses Anhangs zu gewährleisten, unterstützen die Europäische Union und Marokko einander über ihre Zollverwaltungen bei
-der Prüfung der Echtheit der Warenverkehrsbescheinigungen EUR.1, der
-Ursprungserklärungen sowie der Richtigkeit der in diesen Nachweisen gemachten
+der Prüfung der Echtheit der Warenverkehrsbescheinigungen EUR.1, der Ursprungserklärungen sowie der Richtigkeit der in diesen Nachweisen gemachten
 Angaben.
 Art. 9
 
 Prüfung der Lieferantenerklärungen
 
 1. Eine nachträgliche Prüfung der Lieferantenerklärung bzw. der LangzeitLieferantenerklärung kann stichprobenweise oder immer dann erfolgen, wenn die
-Zollbehörden des Landes, in dem diese Erklärungen bei der Ausstellung einer
-Warenverkehrsbescheinigung EUR.1 oder bei der Ausfertigung einer Ursprungserklärung berücksichtigt worden ist, begründete Zweifel an der Echtheit des Papiers
-oder der Richtigkeit der in dem Papier gemachten Angaben haben.
+Zollbehörden des Landes, in dem diese Erklärungen bei der Ausstellung einer Warenverkehrsbescheinigung EUR.1 oder bei der Ausfertigung einer Ursprungserklärung berücksichtigt worden ist, begründete Zweifel an der Echtheit des Papiers oder
+der Richtigkeit der in dem Papier gemachten Angaben haben.
 2. Für die Zwecke der Durchführung der Bestimmungen des Absatzes 1 senden die
 Zollbehörden des in Absatz 1 genannten Landes die Lieferantenerklärung oder die
 Langzeit-Lieferantenerklärung und die Rechnungen, die Lieferscheine oder die
@@ -10999,15 +10964,13 @@ Europäischen Union, in Algerien oder Marokko vorgenommene Be- oder Verarbeitung
 Erzeugnisse anschliessend in Tunesien be- oder verarbeitet werden. Werden die
 Ursprungserzeugnisse nach dieser Bestimmung in zwei oder mehr der betreffenden
 Länder gewonnen oder hergestellt, so gelten sie nur dann als Ursprungserzeugnisse
-Tunesiens, wenn die Be- oder Verarbeitung über die in Artikel 6 der Anlage I
-genannte Behandlung hinausgeht.
+Tunesiens, wenn die Be- oder Verarbeitung über die in Artikel 6 der Anlage I genannte Behandlung hinausgeht.
 Art. 4
 
 Nachweis der Ursprungseigenschaft
 
 1. Unbeschadet des Artikels 16 Absätze 4 und 5 der von Anlage I wird eine Warenverkehrsbescheinigung EUR.1 von den Zollbehörden eines Mitgliedstaats der Europäischen Union oder Tunesiens ausgestellt, wenn die betreffenden Erzeugnisse mit
-Anwendung der Kumulierung gemäss Artikel 2 und 3 dieses Anhangs als
-Ursprungserzeugnisse der Europäischen Union oder Tunesiens angesehen werden
+Anwendung der Kumulierung gemäss Artikel 2 und 3 dieses Anhangs als Ursprungserzeugnisse der Europäischen Union oder Tunesiens angesehen werden
 können und die übrigen Voraussetzungen gemäss Anlage I erfüllen.
 2. Unbeschadet des Artikels 21 Absätze 2 und 3 der Anlage I kann eine Ursprungserklärung ausgefertigt werden, wenn die betreffenden Erzeugnisse mit Anwendung
 der Kumulierung gemäss Artikel 2 und 3 dieses Anhangs als Ursprungserzeugnisse
@@ -11091,8 +11054,7 @@ Art. 8
 Zusammenarbeit der Verwaltungen
 
 Um die ordnungsgemässe Anwendung dieses Anhangs zu gewährleisten, unterstützen die Europäische Union und Tunesien einander über ihre Zollverwaltungen bei
-der Prüfung der Echtheit der Warenverkehrsbescheinigungen EUR.1, der
-Ursprungserklärungen und der Lieferantenerklärungen sowie der Richtigkeit der in
+der Prüfung der Echtheit der Warenverkehrsbescheinigungen EUR.1, der Ursprungserklärungen und der Lieferantenerklärungen sowie der Richtigkeit der in
 diesen Nachweisen gemachten Angaben.
 Art. 9
 
@@ -11187,8 +11149,7 @@ als den unter Buchstabe a genannten Erzeugnissen gewonnen oder hergestellt worde
 i) diese Erzeugnisse im Sinne des Artikels 5 der Anlage I in ausreichendem Masse be- oder verarbeitet worden sind, oder
 ii) diese Erzeugnisse Ursprungserzeugnisse Ceutas und Melillas oder
 der Europäischen Union sind, sofern sie Be- oder Verarbeitungen
-unterzogen worden sind, die über die in Artikel 6 der Anlage I
-genannte Behandlung hinausgehen.
+unterzogen worden sind, die über die in Artikel 6 der Anlage I genannte Behandlung hinausgehen.
 
 2)
 
@@ -11210,8 +11171,7 @@ ii)
 diese Erzeugnisse im Sinne des Artikels 5 der Anlage I in ausreichendem Masse be- oder verarbeitet worden sind, oder
 diese Erzeugnisse Ursprungserzeugnisse Ceutas und Melillas oder
 der Europäischen Union sind, sofern sie Be- oder Verarbeitungen
-unterzogen worden sind, die über die in Artikel 6 der Anlage I
-genannte Behandlung hinausgehen.
+unterzogen worden sind, die über die in Artikel 6 der Anlage I genannte Behandlung hinausgehen.
 
 2. Ceuta und Melilla gelten als ein Gebiet.
 3. Der Ausführer oder sein bevollmächtigter Vertreter setzt zu diesem Zweck den
@@ -11395,11 +11355,9 @@ Kumulierung in der Türkei
 
 Für die Zwecke der Durchführung des Artikels 2 Absatz 1 Buchstabe b der Anlage I
 gilt die in Algerien, Marokko oder Tunesien vorgenommene Be- oder Verarbeitung
-als in der Türkei vorgenommen, sofern die gewonnenen oder hergestellten Erzeugnisse anschliessend in der Türkei be- oder verarbeitet werden. Werden die
-Ursprungserzeugnisse nach dieser Bestimmung in zwei oder mehr der betreffenden
+als in der Türkei vorgenommen, sofern die gewonnenen oder hergestellten Erzeugnisse anschliessend in der Türkei be- oder verarbeitet werden. Werden die Ursprungserzeugnisse nach dieser Bestimmung in zwei oder mehr der betreffenden
 Länder gewonnen oder hergestellt, so gelten sie nur dann als Ursprungserzeugnisse
-der Türkei, wenn die Be- oder Verarbeitung über die in Artikel 6 der Anlage I
-genannte Behandlung hinausgeht.
+der Türkei, wenn die Be- oder Verarbeitung über die in Artikel 6 der Anlage I genannte Behandlung hinausgeht.
 Art. 3
 
 Kumulierung in Marokko
@@ -11409,8 +11367,7 @@ gilt die in Algerien, Tunesien oder in der Türkei, vorgenommene Be- oder Verarb
 Erzeugnisse anschliessend in Marokko be- oder verarbeitet werden. Werden die
 Ursprungserzeugnisse nach dieser Bestimmung in zwei oder mehr der betreffenden
 Länder gewonnen oder hergestellt, so gelten sie nur dann als Ursprungserzeugnisse
-Marokkos, wenn die Be- oder Verarbeitung über die in Artikel 6 der Anlage I
-genannte Behandlung hinausgeht.
+Marokkos, wenn die Be- oder Verarbeitung über die in Artikel 6 der Anlage I genannte Behandlung hinausgeht.
 Art. 4
 
 Nachweis der Ursprungseigenschaft
@@ -11478,10 +11435,8 @@ Belege
 
 Die Lieferantenerklärungen zum Nachweis der in Algerien, Marokko, Tunesien oder
 in der Türkei an den verwendeten Vormaterialien vorgenommenen Be- oder Verarbeitungen, wird, sofern sie in einem dieser Länder ausgefertigt wurde, einer der in
-Artikel 16 Absatz 3 und in Artikel 21 Absatz 5 von Anlage I und in Artikel 5
-Absatz 6 dieses Anhangs genannten Unterlagen zum Nachweis dafür gleichgestellt,
-dass Erzeugnisse, für die eine Warenverkehrsbescheinigung EUR.1 oder eine
-Ursprungserklärung vorliegt, tatsächlich als Ursprungserzeugnisse der Türkei oder
+Artikel 16 Absatz 3 und in Artikel 21 Absatz 5 von Anlage I und in Artikel 5 Absatz 6 dieses Anhangs genannten Unterlagen zum Nachweis dafür gleichgestellt,
+dass Erzeugnisse, für die eine Warenverkehrsbescheinigung EUR.1 oder eine Ursprungserklärung vorliegt, tatsächlich als Ursprungserzeugnisse der Türkei oder
 Marokkos angesehen werden können und sie die übrigen Voraussetzungen gemäss
 Anlage I dieses Übereinkommens erfüllen.
 Art. 7
@@ -11550,8 +11505,7 @@ Freizonen
 
 1. Die Türkei und Marokko treffen alle erforderlichen Massnahmen, um sicherzustellen, dass Erzeugnisse mit Ursprungsnachweis, die während ihrer Beförderung
 zeitweilig in einer Freizone in ihrem Gebiet verbleiben, dort nicht ausgetauscht oder
-anderen als den üblichen auf die Erhaltung eines guten Zustands gerichteten
-Behandlungen unterzogen werden.
+anderen als den üblichen auf die Erhaltung eines guten Zustands gerichteten Behandlungen unterzogen werden.
 2. Abweichend von Absatz 1 stellen die zuständigen Behörden in Fällen, in denen
 Ursprungserzeugnisse der Türkei oder Marokkos mit Ursprungsnachweis in eine
 Freizone eingeführt und dort einer Behandlung oder Bearbeitung unterzogen werden, auf Antrag des Ausführers eine neue Warenverkehrsbescheinigung EUR.1 aus,
@@ -11577,11 +11531,9 @@ Kumulierung in der Türkei
 
 Für die Zwecke der Durchführung des Artikels 2 Absatz 1 Buchstabe b der Anlage I
 gilt die in Algerien, Marokko oder Tunesien vorgenommene Be- oder Verarbeitung
-als in der Türkei vorgenommen, sofern die gewonnenen oder hergestellten Erzeugnisse anschliessend in der Türkei be- oder verarbeitet werden. Werden die
-Ursprungserzeugnisse nach dieser Bestimmung in zwei oder mehr der betreffenden
+als in der Türkei vorgenommen, sofern die gewonnenen oder hergestellten Erzeugnisse anschliessend in der Türkei be- oder verarbeitet werden. Werden die Ursprungserzeugnisse nach dieser Bestimmung in zwei oder mehr der betreffenden
 Länder gewonnen oder hergestellt, so gelten sie nur dann als Ursprungserzeugnisse
-der Türkei, wenn die Be- oder Verarbeitung über die in Artikel 6 der Anlage I
-genannte Behandlung hinausgeht.
+der Türkei, wenn die Be- oder Verarbeitung über die in Artikel 6 der Anlage I genannte Behandlung hinausgeht.
 Art. 3
 
 Kumulierung in Tunesien
@@ -11658,10 +11610,8 @@ Belege
 
 Die Lieferantenerklärungen zum Nachweis der in Algerien, Marokko, Tunesien oder
 in der Türkei an den verwendeten Vormaterialien vorgenommenen Be- oder Verarbeitungen, wird, sofern sie in einem dieser Länder ausgefertigt wurde, einer der in
-Artikel 16 Absatz 3 und in Artikel 21 Absatz 5 von Anlage I und in Artikel 5
-Absatz 6 dieses Anhangs genannten Unterlagen zum Nachweis dafür gleichgestellt,
-dass Erzeugnisse, für die eine Warenverkehrsbescheinigung EUR.1 oder eine
-Ursprungserklärung vorliegt, tatsächlich als Ursprungserzeugnisse der Türkei oder
+Artikel 16 Absatz 3 und in Artikel 21 Absatz 5 von Anlage I und in Artikel 5 Absatz 6 dieses Anhangs genannten Unterlagen zum Nachweis dafür gleichgestellt,
+dass Erzeugnisse, für die eine Warenverkehrsbescheinigung EUR.1 oder eine Ursprungserklärung vorliegt, tatsächlich als Ursprungserzeugnisse der Türkei oder
 Tunesiens angesehen werden können und sie die übrigen Voraussetzungen gemäss
 Anlage I dieses Übereinkommens erfüllen.
 Art. 7
@@ -11731,8 +11681,7 @@ Freizonen
 
 1. Die Türkei und Tunesien treffen alle erforderlichen Massnahmen, um sicherzustellen, dass Erzeugnisse mit Ursprungsnachweis, die während ihrer Beförderung
 zeitweilig in einer Freizone in ihrem Gebiet verbleiben, dort nicht ausgetauscht oder
-anderen als den üblichen auf die Erhaltung eines guten Zustands gerichteten
-Behandlungen unterzogen werden.
+anderen als den üblichen auf die Erhaltung eines guten Zustands gerichteten Behandlungen unterzogen werden.
 2. Abweichend von Absatz 1 stellen die zuständigen Behörden in Fällen, in denen
 Ursprungserzeugnisse der Türkei oder Tunesiens mit Ursprungsnachweis in eine
 Freizone eingeführt und dort einer Behandlung oder Bearbeitung unterzogen werden, auf Antrag des Ausführers eine neue Warenverkehrsbescheinigung EUR.1 aus,
@@ -11927,8 +11876,8 @@ unter den Arabischen Mittelmeerländern
 (Agadir-Abkommen)
 Erzeugnisse, die in den Partnerstaaten des Freihandelsabkommens unter den Arabischen Mittelmeerländern (Agadir-Abkommen) unter Verwendung von Vormaterialien der Kapitel 1 bis 24 des Harmonisierten Systems gewonnen oder hergestellt
 worden sind, werden aus der diagonalen Kumulierung mit den anderen Vertragsparteien ausgenommen, wenn der Handel mit diesen Vormaterialien nicht im Rahmen
-der Freihandelsabkommen zwischen dem Land der Endbestimmung und dem
-Ursprungsland der für die Herstellung dieser Erzeugnisse verwendeten Vormaterialien erleichtert wurde.
+der Freihandelsabkommen zwischen dem Land der Endbestimmung und dem Ursprungsland der für die Herstellung dieser Erzeugnisse verwendeten Vormaterialien
+erleichtert wurde.
 
 203
 
@@ -11981,9 +11930,9 @@ sind;
 
 3.
 
-die folgenden Waren ausserhalb der Europäischen Union, Algeriens,
-Marokkos oder Tunesiens in Übereinstimmung mit Artikel 11 der Anlage I
-zu dem Regionalen Übereinkommen über Pan-Europa-MittelmeerPräferenzursprungsregeln be- oder verarbeitet worden sind und dort insgesamt den folgenden Wertzuwachs erzielt haben:
+die folgenden Waren ausserhalb der Europäischen Union, Algeriens, Marokkos oder Tunesiens in Übereinstimmung mit Artikel 11 der Anlage I zu
+dem Regionalen Übereinkommen über Pan-Europa-Mittelmeer-Präferenzursprungsregeln be- oder verarbeitet worden sind und dort insgesamt den
+folgenden Wertzuwachs erzielt haben:
 
 204
 
@@ -12056,8 +12005,7 @@ die in der Europäischen Union, in Algerien, Marokko oder
 Tunesien be- oder verarbeitet worden sind,
 ohne die Präferenzursprungseigenschaft erlangt zu haben
 Die Langzeit-Lieferantenerklärung, deren Wortlaut nachstehend wiedergegeben ist,
-ist gemäss den Fussnoten auszufertigen. Die Fussnoten brauchen jedoch nicht
-wiedergegeben zu werden.
+ist gemäss den Fussnoten auszufertigen. Die Fussnoten brauchen jedoch nicht wiedergegeben zu werden.
 
 Langzeit-Lieferantenerklärung
 für Waren, die in der Europäischen Union, in Algerien, Marokko oder Tunesien
@@ -12095,9 +12043,9 @@ sind;
 
 3.
 
-die folgenden Waren ausserhalb der Europäischen Union, Algeriens,
-Marokkos oder Tunesiens in Übereinstimmung mit Artikel 11 der Anlage I
-zu dem Regionalen Übereinkommen über Pan-Europa-MittelmeerPräferenzursprungsregeln be- oder verarbeitet worden sind und dort insgesamt den folgenden Wertzuwachs erzielt haben:
+die folgenden Waren ausserhalb der Europäischen Union, Algeriens, Marokkos oder Tunesiens in Übereinstimmung mit Artikel 11 der Anlage I zu
+dem Regionalen Übereinkommen über Pan-Europa-Mittelmeer-Präferenzursprungsregeln be- oder verarbeitet worden sind und dort insgesamt den
+folgenden Wertzuwachs erzielt haben:
 
 206
 
@@ -12286,8 +12234,7 @@ ersten Spalte aufgeführten Ware anzugeben.
 «Wertzuwachs insgesamt» bedeutet alle ausserhalb Algeriens, Marokkos, Tunesiens oder
 der Türkei angefallenen Kosten einschliesslich aller dort hinzugefügten Vormaterialien.
 Der genaue ausserhalb Algeriens, Marokkos, Tunesiens oder der Türkei insgesamt
-erzielte Wertzuwachs ist je Einheit der in der ersten Spalte aufgeführten Waren
-anzugeben.
+erzielte Wertzuwachs ist je Einheit der in der ersten Spalte aufgeführten Waren anzugeben.
 
 Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 
@@ -12299,8 +12246,7 @@ Marokko, Tunesien oder in der Türkei be- oder verarbeitet
 worden sind, ohne die Präferenzursprungseigenschaft erlangt
 zu haben
 Die Langzeit-Lieferantenerklärung, deren Wortlaut nachstehend wiedergegeben ist,
-ist gemäss den Fussnoten auszufertigen. Die Fussnoten brauchen jedoch nicht
-wiedergegeben zu werden.
+ist gemäss den Fussnoten auszufertigen. Die Fussnoten brauchen jedoch nicht wiedergegeben zu werden.
 
 Langzeit-Lieferantenerklärung
 für Waren, die in Algerien, Marokko, Tunesien oder in der Türkei be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben
@@ -12308,9 +12254,7 @@ Ich, der Unterzeichner, Lieferant der in dem beigefügten Papier erfassten Waren
 regelmässig an ……(1) geliefert werden, erkläre, dass:
 1.
 
-die nachstehenden Vormaterialen, die ihren Ursprung nicht in Algerien,
-Marokko, Tunesien oder in der Türkei haben, zur Herstellung der nachstehenden Waren in der Türkei, Algerien, Marokko oder Tunesien verwendet
-worden sind:
+die nachstehenden Vormaterialen, die ihren Ursprung nicht in Algerien, Marokko, Tunesien oder in der Türkei haben, zur Herstellung der nachstehenden Waren in der Türkei, Algerien, Marokko oder Tunesien verwendet worden sind:
 
 Bezeichnung der
 gelieferten Waren(2)
@@ -12439,8 +12383,7 @@ Ich, der Unterzeichner, Lieferant der in dem beigefügten Papier erfassten Waren
 erkläre, dass:
 1.
 
-die nachstehenden Vormaterialen, die ihren Ursprung nicht in einem EFTAStaat oder Tunesien haben, zur Herstellung der nachstehenden Waren in
-einem EFTA-Staat oder Tunesien verwendet worden sind:
+die nachstehenden Vormaterialen, die ihren Ursprung nicht in einem EFTAStaat oder Tunesien haben, zur Herstellung der nachstehenden Waren in einem EFTA-Staat oder Tunesien verwendet worden sind:
 
 Bezeichnung der
 gelieferten Waren(1)
@@ -12460,8 +12403,8 @@ Gesamt
 
 2.
 
-alle anderen in einem EFTA-Staat oder Tunesien zur Herstellung dieser
-Waren verwendeten Vormaterialien Ursprungserzeugnisse eines EFTAStaats oder Tunesiens sind;
+alle anderen in einem EFTA-Staat oder Tunesien zur Herstellung dieser Waren verwendeten Vormaterialien Ursprungserzeugnisse eines EFTA-Staats
+oder Tunesiens sind;
 
 3.
 
@@ -12539,8 +12482,7 @@ die in einem EFTA-Staat oder Tunesien be- oder verarbeitet
 worden sind, ohne die Präferenzursprungseigenschaft
 erlangt zu haben
 Die Langzeit-Lieferantenerklärung, deren Wortlaut nachstehend wiedergegeben ist,
-ist gemäss den Fussnoten auszufertigen. Die Fussnoten brauchen jedoch nicht
-wiedergegeben zu werden.
+ist gemäss den Fussnoten auszufertigen. Die Fussnoten brauchen jedoch nicht wiedergegeben zu werden.
 
 Langzeit-Lieferantenerklärung
 für Waren, die in einem EFTA-Staat oder Tunesien be- oder verarbeitet worden
@@ -12549,8 +12491,7 @@ Ich, der Unterzeichner, Lieferant der in dem beigefügten Papier erfassten Waren
 regelmässig an ……(1) geliefert werden, erkläre, dass:
 1.
 
-die nachstehenden Vormaterialen, die ihren Ursprung nicht in einem EFTAStaat oder Tunesien haben, zur Herstellung der nachstehenden Waren in
-einem EFTA-Staat oder Tunesien verwendet worden sind:
+die nachstehenden Vormaterialen, die ihren Ursprung nicht in einem EFTAStaat oder Tunesien haben, zur Herstellung der nachstehenden Waren in einem EFTA-Staat oder Tunesien verwendet worden sind:
 
 Bezeichnung der
 gelieferten Waren(2)
@@ -12568,8 +12509,8 @@ Gesamt
 
 2.
 
-alle anderen in einem EFTA-Staat oder Tunesien zur Herstellung dieser
-Waren verwendeten Vormaterialien Ursprungserzeugnisse eines EFTAStaats oder Tunesiens sind;
+alle anderen in einem EFTA-Staat oder Tunesien zur Herstellung dieser Waren verwendeten Vormaterialien Ursprungserzeugnisse eines EFTA-Staats
+oder Tunesiens sind;
 
 3.
 

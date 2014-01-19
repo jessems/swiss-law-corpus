@@ -4,8 +4,8 @@ sr: "0.946.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/19"
 title: "Convention régionale du 15 juin 2011 sur les règles d'origine préférentielles paneuroméditerranéennes (avec annexes)"
 lang: "fr"
-version: "2013-04-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/19/20130423/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-19-20130423-fr-pdf-a.pdf"
+version: "2014-01-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/19/20140120/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-19-20140120-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Conclue à Bruxelles le 15 juin 2011
 Instrument d’acceptation déposé par la Suisse le 28 novembre 2011
 Entrée en vigueur pour la Suisse le 1er janvier 2012
 
-(Etat le 23 avril 2013)
+(Etat le 20 janvier 2014)
 
 L’Union européenne,
 l’Islande,
@@ -290,62 +290,97 @@ Règles d’origine préférentielles paneuroméditerranéennes. Conv. régional
 
 0.946.31
 
-Champ d’application le 29 juin 20122
+Champ d’application le 20 janvier 20142
 Etats parties
 
 Ratification
 
 Albanie
 Croatie
+Danemark-Iles Féroé
 Islande
+Jordanie
 Liechtenstein
 Macédoine
+Monténégro
 Norvège
+Serbie
 Suisse
+Turquie*
 Union européenne
 
 5 mars
 20 janvier
+9 septembre
 12 mars
+16 août
 28 novembre
 14 juin
+2 juillet
 9 novembre
+1er juillet
 28 novembre
+4 décembre
 26 mars
-
-2
 
 Entrée en vigueur
 
 2012
 2012
+2013
+2012
+2013
+2011
+2012
 2012
 2011
-2012
+2013
 2011
-2011
+2013
 2012
 
 1er mai
 1er mars
+1er novembre
 1er mai
+1er octobre
 1er janvier
 1er août
+1er septembre
 1er janvier
+1er septembre
 1er janvier
+1er février
 1er mai
 
 2012
 2012
+2013
+2012
+2013
 2012
 2012
 2012
 2012
+2013
 2012
+2014
 2012
 
-RO 2012 117 3927. Une version du champ d’application mise à jour est publiée sur le site
-web du DFAE (www.dfae.admin.ch/traites).
+*
+
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Union européen:
+www.consilium.europa.eu/App/accords/Default.aspx?command=details&id=297&lang=E
+N&aid=2010035&doclang=EN ou obtenus à la Direction du droit international public
+(DDIP), Section des traités internationaux, 3003 Berne.
+
+2
+
+RO 2012 117 3927, 2014 401.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 7
 
@@ -5132,8 +5167,8 @@ Tranchage, rabotage, ponçage ou collage par assemblage en bout
 Ponçage ou collage par assemblage en bout
 Transformation sous forme de baguettes ou de
 moulures
-Transformation sous forme de baguettes ou de
 Baguettes et moulures en bois pour meubles,
+Transformation sous forme de baguettes ou de
 cadres, décors intérieurs, conduites électriques et moulures
 similaires
 Caisses, caissettes, cageots, cylindres et emballa- Fabrication à partir de planches non coupées à
