@@ -4,8 +4,8 @@ sr: "0.822.723.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1749_1749_1749"
 title: "Convenzione n. 132 del 24 giugno 1970 concernente i congedi annui pagati (riveduta nel 1970)"
 lang: "it"
-version: "2010-08-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1749_1749_1749/20100819/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1749_1749_1749-20100819-it-pdf-a.pdf"
+version: "2014-01-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1749_1749_1749/20140120/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1749_1749_1749-20140120-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 28 gennaio 19922
 Ratificata dalla Svizzera con strumento depositato il 9 luglio 1992
 Entrata in vigore per la Svizzera il 9 luglio 1993
 
-(Stato 19 agosto 2010)
+(Stato 20 gennaio 2014)
 
 La Conferenza generale dell’Organizzazione internazionale del Lavoro,
 convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale del
@@ -48,7 +48,7 @@ RU 1993 II 1749; FF 1991 III 689
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
 2
-Art. 1 cpv. 1 lett. b dal DF dal 28 genn. 1992 (RU 1993 1737)
+Art. 1 cpv. 1 lett. b dal DF dal 28 gen. 1992 (RU 1993 1737).
 
 1
 
@@ -93,7 +93,7 @@ Paese.
 
 RS 0.820.1
 
-Congedi annuali pagati. Conv.
+Congedi annuali pagati. Conv. n. 132
 
 0.822.723.2
 
@@ -175,7 +175,7 @@ relative ai congedi pagati.
 
 4
 
-Congedi annuali pagati. Conv.
+Congedi annuali pagati. Conv. n. 132
 
 0.822.723.2
 
@@ -266,7 +266,7 @@ parziale.
 
 RS 0.120
 
-Congedi annuali pagati. Conv.
+Congedi annuali pagati. Conv. n. 132
 
 0.822.723.2
 
@@ -297,7 +297,7 @@ fede.
 
 Tutela dei lavoratori
 
-Campo d'applicazione il 19 agosto 20105
+Campo d’applicazione il 20 gennaio 20145
 Stati partecipanti
 
 Ratifica
@@ -330,6 +330,7 @@ Montenegroc
 Norvegiag
 Portogallol
 Ruandam
+Russiaa
 Serbiac
 Sloveniac
 Spagnah
@@ -364,6 +365,7 @@ Ungheriap
 22 giugno
 17 marzo
 13 maggio
+6 settembre
 24 novembre
 29 maggio
 30 giugno
@@ -404,6 +406,7 @@ Entrata in vigore
 1973
 1981
 1991
+2010
 2000 S
 1992 S
 1972
@@ -438,6 +441,7 @@ Entrata in vigore
 22 giugno
 17 marzo
 13 maggio
+6 settembre
 12 maggio
 29 maggio
 30 giugno
@@ -446,9 +450,9 @@ Entrata in vigore
 25 ottobre
 19 agosto
 
-RU 1993 1756, 2005 2199 e 2010 3993.
+RU 1993 1749, 2005 2199, 2010 3993 e 2014 399.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 2007
 2004
@@ -476,6 +480,7 @@ DFAE (http://www.dfae.admin.ch/trattati).
 1974
 1982
 1992
+2011
 1976
 1992
 1973
@@ -486,12 +491,27 @@ DFAE (http://www.dfae.admin.ch/trattati).
 
 0.822.723.2
 
-Congedi annuali pagati. Conv.
+Congedi annuali pagati. Conv. n. 132
 
 Stati partecipanti
 
+Ratifica
+Dichiarazione di
+successione (S)
+
+Entrata in vigore
+
 Uruguayp
 Yemenq
+
+2 giugno
+1977
+1° novembre 1976
+
+2 giugno
+1978
+1° novembre 1977
+
 *
 a
 
@@ -514,55 +534,41 @@ o
 p
 q
 
-Ratifica
-Dichiarazione di
-successione (S)
-
-2 giugno
-1977
-1° novembre 1976
-
-Entrata in vigore
-
-2 giugno
-1978
-1° novembre 1977
-
 Riserve e dichiarazioni vedi qui appresso
-Durata di congedo specificata: 28 giorni. Ha accettato le disposizioni dell'art. 15 par. 1
+Durata di congedo specificata: 28 giorni. Ha accettato le disposizioni dell’art. 15 par. 1
 cap. a) e b).
-Durata di congedo specificata: 24 giorni. Ha accettato le disposizioni dell'art. 15 par. 1
+Durata di congedo specificata: 24 giorni. Ha accettato le disposizioni dell’art. 15 par. 1
 cap. a) e b).
-Durata di congedo specificata: 18 giorni feriali. Ha accettato le disposizioni dell'art. 15
+Durata di congedo specificata: 18 giorni feriali. Ha accettato le disposizioni dell’art. 15
 par. 1 cap. a) e b).
-Durata di congedo specificata: 30 giorni civili. Ha accettato le disposizioni dell'art. 15
+Durata di congedo specificata: 30 giorni civili. Ha accettato le disposizioni dell’art. 15
 par. 1 cap. a) e b).
-Durata di congedo specificata: 1 mese civile. Ha accettato le disposizioni dell'art. 15 par.
+Durata di congedo specificata: 1 mese civile. Ha accettato le disposizioni dell’art. 15 par.
 1 cap. a) e b).
-Durata di congedo specificata: 3 settimane. Ha accettato le disposizioni dell'art. 15 par. 1
+Durata di congedo specificata: 3 settimane. Ha accettato le disposizioni dell’art. 15 par. 1
 cap. a) e b).
-Durata di congedo specificata: 24 giorni feriali. Ha accettato le disposizioni dell'art. 15
+Durata di congedo specificata: 24 giorni feriali. Ha accettato le disposizioni dell’art. 15
 par. 1 cap. a) e b).
-Durata di congedo specificata: 3 settimane. Ha accettato le disposizioni dell'art. 15 par. 1
+Durata di congedo specificata: 3 settimane. Ha accettato le disposizioni dell’art. 15 par. 1
 cap. a).
-Durata di congedo specificata: 21 giorni feriali. Ha accettato le disposizioni dell'art. 15
+Durata di congedo specificata: 21 giorni feriali. Ha accettato le disposizioni dell’art. 15
 par. 1 cap. a) e b).
-Durata di congedo specificata: 4 settimane. Ha accettato le disposizioni dell'art. 15 par. 1
+Durata di congedo specificata: 4 settimane. Ha accettato le disposizioni dell’art. 15 par. 1
 cap. a) e b).
-Durata di congedo specificata: 25 giorni feriali. Ha accettato le disposizioni dell'art. 15
+Durata di congedo specificata: 25 giorni feriali. Ha accettato le disposizioni dell’art. 15
 par. 1 cap. a) e b).
-Durata di congedo specificata: 21 giorni. Ha accettato le disposizioni dell'art. 15 par. 1
+Durata di congedo specificata: 21 giorni. Ha accettato le disposizioni dell’art. 15 par. 1
 cap. a) e b).
-Durata di congedo specificata: 18 giorni feriali. Ha accettato le disposizioni dell'art. 15
+Durata di congedo specificata: 18 giorni feriali. Ha accettato le disposizioni dell’art. 15
 par. 1 cap. a).
-Durata di congedo specificata: 5 settimane. Ha accettato le disposizioni dell'art. 15 par. 1
+Durata di congedo specificata: 5 settimane. Ha accettato le disposizioni dell’art. 15 par. 1
 cap. a) e b).
 Durata di congedo specificata: 4 settimane per i lavoratori e 5 settimane peri minori di
-venti anni. Ha accettato le disposizioni dell'art. 15 par. 1 cap. a) e b).
-Durata di congedo specificata: 20 giorni feriali. Ha accettato le disposizioni dell'art. 15
+venti anni. Ha accettato le disposizioni dell’art. 15 par. 1 cap. a) e b).
+Durata di congedo specificata: 20 giorni feriali. Ha accettato le disposizioni dell’art. 15
 par. 1 cap. a) e b).
 Durata di congedo specificata: 21 giorni per gli operai e 30 giorni per gli impiegati. Ha
-accettato le disposizioni dell'art. 15 par. 1 cap. a).
+accettato le disposizioni dell’art. 15 par. 1 cap. a).
 
 9
 
