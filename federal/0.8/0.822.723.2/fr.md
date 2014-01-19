@@ -4,8 +4,8 @@ sr: "0.822.723.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1749_1749_1749"
 title: "Convention n<sup>o</sup> 132 du 24 juin 1970 concernant les congés annuels payés (révisée en 1970)"
 lang: "fr"
-version: "2010-08-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1749_1749_1749/20100819/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1749_1749_1749-20100819-fr-pdf-a.pdf"
+version: "2014-01-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1749_1749_1749/20140120/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1749_1749_1749-20140120-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,14 +21,13 @@ Approuvée par l’Assemblée fédérale le 28 janvier 19921
 Instrument de ratification déposé par la Suisse le 9 juillet 1992
 Entrée en vigueur pour la Suisse le 9 juillet 1993
 
-(Etat le 19 août 2010)
+(Etat le 20 janvier 2014)
 
 La Conférence générale de l’Organisation internationale du Travail,
-Convoquée à Genève par le Conseil d’administration du Bureau international du
+convoquée à Genève par le Conseil d’administration du Bureau international du
 Travail, et s’y étant réunie le 3 juin 1970, en sa cinquante-quatrième session;
-Après avoir décidé d’adopter diverses propositions relatives aux congés payés,
-question qui constitue le quatrième point à l’ordre du jour de la session;
-Après avoir décidé que ces propositions prendraient la forme d’une convention internationale,
+après avoir décidé d’adopter diverses propositions relatives aux congés payés, question qui constitue le quatrième point à l’ordre du jour de la session;
+après avoir décidé que ces propositions prendraient la forme d’une convention internationale,
 adopte, ce vingt-quatrième jour de juin mil neuf cent soixante-dix, la convention ciaprès, qui sera dénommée Convention sur les congés payés (révisée), 1970:
 Art. 1
 Pour autant qu’elles ne seront pas mises en application, soit par voie de conventions
@@ -93,7 +92,7 @@ pays.
 
 RS 0.820.1
 
-Congés annuels payés
+Congés annuels payés. Conv. n° 132
 
 0.822.723.2
 
@@ -171,7 +170,7 @@ des règles ou dispositions relatives aux congés payés.
 
 4
 
-Congés annuels payés
+Congés annuels payés. Conv. n° 132
 
 0.822.723.2
 
@@ -265,7 +264,7 @@ Conférence la question de sa révision totale ou partielle.
 
 RS 0.120
 
-Congés annuels payés
+Congés annuels payés. Conv. n° 132
 
 0.822.723.2
 
@@ -297,48 +296,49 @@ foi.
 
 Protection des travailleurs
 
-Champ d’application le 19 août 20104
+Champ d’application le 20 janvier 20144
 Etats parties
 
 Ratification
 Déclaration de
 succession (S)
 
-Allemagnea
-Arménieb
-Belgiquec
-Bosnie et Herzégovinea
-Brésild
-Burkina Fasoe
-Camerounf
-Croatiea
-Espagneg
-Finlandeh
-Guinéee
-Hongriei
-Iraqf
-Irlandeg
-Italief
-Kenyaj
-Lettoniek
-Luxembourgl
-Macédoinea
-Madagascarf
-Maltej
-Moldovah
-Monténégroa
-Norvègeh
-Portugalm
-République tchèquef
-Rwandan
-Serbiea
-Slovéniea
-Suèdeo
-Suissep
-Tchadh
-Ukraineh
-Uruguayi
-Yémenq
+Allemagne a
+Arménie b
+Belgique c
+Bosnie et Herzégovine a
+Brésil d
+Burkina Faso e
+Cameroun f
+Croatie a
+Espagne g
+Finlande h
+Guinée e
+Hongrie i
+Iraq f
+Irlande g
+Italie f
+Kenya j
+Lettonie k
+Luxembourg l
+Macédoine a
+Madagascar f
+Malte j
+Moldova h
+Monténégro a
+Norvège h
+Portugal m
+République tchèque f
+Russie b
+Rwanda n
+Serbie a
+Slovénie a
+Suède o
+Suisse p
+Tchad h
+Ukraine h
+Uruguay i
+Yémen q
 
 1er octobre
 27 janvier
@@ -366,6 +366,7 @@ Yémenq
 22 juin
 17 mars
 23 août
+6 septembre
 13 mai
 24 novembre
 29 mai
@@ -375,10 +376,6 @@ Yémenq
 25 octobre
 2 juin
 1er novembre
-
-4
-
-8
 
 Entrée en vigueur
 
@@ -408,6 +405,7 @@ Entrée en vigueur
 1973
 1981
 1996
+2010
 1991
 2000 S
 1992 S
@@ -444,6 +442,7 @@ Entrée en vigueur
 22 juin
 17 mars
 23 août
+6 septembre
 13 mai
 12 mai
 29 mai
@@ -480,6 +479,7 @@ Entrée en vigueur
 1974
 1982
 1997
+2011
 1992
 1976
 1992
@@ -490,13 +490,25 @@ Entrée en vigueur
 1978
 1977
 
-RO 1993 1756, 2005 2199 et 2010 3993.
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
-
-Congés annuels payés
-
 a
+
+Durée du congé spécifiée: 18 jours ouvrables. A accepté les dispositions de l’art. 15,
+par. 1, al. a) et b).
+
+4
+
+RO 1993 1756, 2005 2199, 2010 3993, 2014 399.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
+
+8
+
+0.822.723.2
+
+Congés annuels payés. Conv. n° 132
+
+Etats parties
+
 b
 c
 d
@@ -514,10 +526,12 @@ o
 p
 q
 
-0.822.723.2
+Ratification
+Déclaration de
+succession (S)
 
-Durée du congé spécifiée: 18 jours ouvrables. A accepté les dispositions de l’art. 15,
-par. 1, al. a) et b).
+Entrée en vigueur
+
 Durée du congé spécifiée: 28 jours. A accepté les dispositions de l’art. 15, par. 1 a) et b).
 Durée minimum du congé spécifique: 24 jours civils. A accepté les dispositions de l’art. 15
 par. 1 al. a) et b).
