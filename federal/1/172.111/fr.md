@@ -5,16 +5,14 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/812"
 title: "Ordonnance sur l'organisation du Conseil fédéral du 29 novembre 2013 (Org CF)"
 short: "Org CF"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/812/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-812-20140101-fr-pdf-a.pdf"
+version: "2014-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/812/20140121/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-812-20140121-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
+172.111
 Ordonnance
 sur l’organisation du Conseil fédéral
-
-172.111
-
 (Org CF)
 du 29 novembre 2013 (Etat le 1er janvier 2014)
 
@@ -64,7 +62,6 @@ tion s’ils ne peuvent participer aux délibérations du Conseil fédéral.
 2 Le chancelier de la Confédération est remplacé par un vice-chancelier en cas
 
 d’empêchement.
-
 RO 2013 4561
 1
 RS 172.010
@@ -169,7 +166,7 @@ la liste des décisions présidentielles prises depuis la dernière séance ordi
 
 172.111
 
-Organisation du Conseil fédéral. O
+Organisation du CF. O
 
 e.
 
@@ -223,9 +220,11 @@ dans l’intérêt général de la Confédération, refuser un don pour des rais
 4 Le Conseil fédéral statue sur l’utilisation des dons visés à l’al. 3.
 
 Section 2
-Art. 9
 
 Présidence
+
+Art. 9
+
 Tâches de direction
 (art. 25 LOGA)
 
@@ -246,8 +245,7 @@ c.
 
 Conseil fédéral et administration fédérale
 
-l’établissement du rapport de gestion annuel pour ce qui est des thèmes
-concernant le Conseil fédéral en tant que collège.
+l’établissement du rapport de gestion annuel pour ce qui est des thèmes concernant le Conseil fédéral en tant que collège.
 
 Art. 10
 
@@ -255,7 +253,8 @@ Délégation d’affaires importantes
 
 1 Le Conseil fédéral peut charger le président de la Confédération de traiter en tout
 
-ou en partie des affaires importantes qui relèvent de la compétence d’un autre membre du Conseil fédéral ou du chancelier de la Confédération.
+ou en partie des affaires importantes qui relèvent de la compétence d’un autre
+membre du Conseil fédéral ou du chancelier de la Confédération.
 2 Le cas échéant, il règle en particulier:
 
 a.
@@ -308,14 +307,13 @@ La présente ordonnance entre en vigueur le 1er janvier 2014.
 
 4
 
-Organisation du Conseil fédéral. O
+Organisation du CF. O
 
 172.111
 Annexe
 (art. 12)
 
 Modification d’autres actes
-Les ordonnances mentionnées ci-après sont modifiées comme suit:
 …2
 
 2

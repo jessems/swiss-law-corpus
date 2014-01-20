@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/812"
 title: "Organisationsverordnung für den Bundesrat vom 29. November 2013 (OV-BR)"
 short: "OV-BR"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/812/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-812-20140101-de-pdf-a.pdf"
+version: "2014-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/812/20140121/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-812-20140121-de-pdf-a.pdf"
 format: "pdf"
 ---
 
