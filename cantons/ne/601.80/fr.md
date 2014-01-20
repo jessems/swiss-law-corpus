@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601.80"
 title: "Règlement d'exécution de la loi sur les subventions"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/54842/fr"
+version: "2014-01-21"
+source: "https://www.lexfind.ch/tolv/54843/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10316"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Règlement d'exécution
 de la loi sur les subventions (RELSub)
 
 Etat au
-er
-1 aout 2013
+21 janvier 2014
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les subventions, du 1er février 19991);
@@ -301,8 +300,9 @@ Il procède en principe à un contrôle ordinaire.
 
 3
 
-Le département compétent peut décider, pour les subventions de moindre
-importance, de soumettre les institutions concernées à un contrôle restreint.
+Les institutions bénéficiant d'une subvention inférieure à 300.000 francs par
+année sont soumises à un contrôle restreint, sous réserve d'une obligation de
+contrôle ordinaire imposée par le droit fédéral ou cantonal.
 Intérêt moratoire
 
 Art. 19 Les montants à restituer portent intérêt au taux de 5% l'an.
@@ -331,10 +331,12 @@ neuchâteloise.
 
 4)
 5)
+
 6)
 
 4
 
 RSN 150.30
-Teneur selon A du 13 août 2008 (FO 2008 N° 39)
+Teneur selon A du 13 août 2008 (FO 2008 N° 39) et A du 21 janvier 2014 (FO 2014 N° 4)
+avec effet immédiat
 RS 221.302
