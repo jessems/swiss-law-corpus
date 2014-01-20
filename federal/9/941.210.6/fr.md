@@ -4,8 +4,8 @@ sr: "941.210.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/769"
 title: "Ordonnance du DFJP du 5 novembre 2013 sur les taximètres"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/769/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-769-20140101-fr-pdf-a.pdf"
+version: "2014-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/769/20140121/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-769-20140121-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur les taximètres
 
 941.210.6
 
-du 5 novembre 2013 (Etat le 1er janvier 2014)
+du 5 novembre 2013 (Etat le 21 janvier 2014)
 
 Le Département fédéral de justice et police (DFJP),
 vu les art. 5, al. 2, 8, al. 2, 11, al. 2, 24, al. 3, et 33 de l’ordonnance
@@ -247,11 +247,11 @@ Exigences métrologiques
 
 2.1
 
-Le prix de la course doit être affiché comme suit: par tranche de CHF 10
+Le prix de la course doit être affiché comme suit: par tranche de CHF 0,10
 dans la position de fonctionnement «occupé». Dans la position «à payer»,
 c’est le prix final de la course qui doit être indiqué.
 
-2.2
+2.22
 
 Le taximètre doit être capable d’appliquer les modes de calcul normaux S et
 D. Il doit être possible de choisir entre ces modes de calcul et de protéger le
@@ -262,7 +262,11 @@ réglage.
 Le taximètre doit être capable de fournir les données suivantes par le biais
 d’interfaces sécurisées appropriées:
 
+2
+
 4
+
+Erratum du 21 janv. 2014 (RO 2014 247).
 
 Taximètres. O du DFJP
 
@@ -353,17 +357,17 @@ selon l’annexe 1, ch. 1.3.3, let. a, OIMes.
 Les EMT définies au ch. 4.1 doivent aussi être respectées en présence d’une
 perturbation électromagnétique.
 
-6
-
-Panne d’alimentation électrique
-
 5
 
 941.210.6
 
-6.1
-
 Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+
+6
+
+Panne d’alimentation électrique
+
+6.1
 
 En cas de baisse de la tension d’alimentation jusqu’à une valeur inférieure à
 la limite de fonctionnement inférieure spécifiée par le fabricant, le taximètre
@@ -426,6 +430,8 @@ Le taximètre doit être équipé de totalisateurs ne pouvant être réinitialis
 pour toutes les valeurs suivantes:
 –
 
+6
+
 la distance totale parcourue par le taxi;
 
 –
@@ -444,15 +450,12 @@ le montant total des suppléments appliqués;
 
 le montant total des prix des courses.
 
-Les valeurs totalisées doivent comprendre les valeurs sauvegardées en cas de
-rupture de l’alimentation électrique, conformément au ch. 6.1.
-
-6
-
 Taximètres. O du DFJP
 
 941.210.6
 
+Les valeurs totalisées doivent comprendre les valeurs sauvegardées en cas de
+rupture de l’alimentation électrique, conformément au ch. 6.1.
 7.9
 
 Lorsque le taximètre est déconnecté de la source d’énergie électrique, les
@@ -538,6 +541,15 @@ course doit être impossible.
 
 Les valeurs de distance parcourue et de temps écoulé doivent être exprimées
 et imprimées dans les unités suivantes:
+
+7
+
+941.210.6
+
+8
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+
 –
 
 distance parcourue: kilomètres;
@@ -547,12 +559,9 @@ distance parcourue: kilomètres;
 temps écoulé: secondes, minutes ou heures, selon ce qui convient le
 mieux.
 
-7
+Taximètres. O du DFJP
 
 941.210.6
-
-Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
-
 Annexe 2
 (art. 6)
 
@@ -573,8 +582,6 @@ Le procès-verbal doit contenir au moins les données suivantes:
 –
 
 4
-
-8
 
 nom de l’utilisateur;
 
@@ -603,3 +610,11 @@ distance affichée par le taximètre;
 nom de la personne qui a exécuté le contrôle.
 
 Le procès-verbal doit se trouver dans le véhicule en tout temps.
+
+9
+
+941.210.6
+
+10
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles

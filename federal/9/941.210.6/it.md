@@ -4,8 +4,8 @@ sr: "941.210.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/769"
 title: "Ordinanza del DFGP del 5 novembre 2013 sui tassametri"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/769/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-769-20140101-it-pdf-a.pdf"
+version: "2014-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/769/20140121/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-769-20140121-it-pdf-a.pdf"
 format: "pdf"
 ---
 
