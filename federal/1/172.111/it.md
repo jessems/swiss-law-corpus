@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/812"
 title: "Ordinanza sull'organizzazione del Consiglio federale del 29 novembre 2013 (OOrg-CF)"
 short: "OOrg-CF"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/812/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-812-20140101-it-pdf-a.pdf"
+version: "2014-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/812/20140121/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-812-20140121-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’organizzazione del Consiglio federale
 172.111
 
 (OOrg-CF)
-del 29 novembre 2013 (Stato 1° gennaio 2014)
+del 29 novembre 2013 (Stato 21 gennaio 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 24 della legge del 21 marzo 19971 sull’organizzazione del Governo e
@@ -33,8 +33,8 @@ Ordine di precedenza dei membri del Consiglio federale
 mento della loro prima elezione.
 2 Esso vale in particolare per la direzione del Collegio in caso di assenza del presi-
 
-dente e del vicepresidente della Confederazione e per il turno di parola in Consiglio
-federale.
+dente della Confederazione e del vicepresidente e per il turno di parola in Consiglio
+federale.2
 Art. 2
 
 Ripartizione e preparazione dell’assunzione dei dipartimenti
@@ -64,6 +64,8 @@ rappresentato da un vicecancelliere.
 RU 2013 4561
 1
 RS 172.010
+2
+Correzione del 21 gen. 2014 (RU 2014 241).
 
 1
 
@@ -310,9 +312,9 @@ Allegato
 
 Modifica di altri atti normativi
 Le ordinanze qui appresso sono modificate come segue:
-…2
+…3
 
-2
+3
 
 Le mod. possono essere consultate alla RU 2013 4561.
 
