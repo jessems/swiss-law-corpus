@@ -4,8 +4,8 @@ sr: "946.231.16"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/43"
 title: "Ordonnance du 19 janvier 2005 instituant des mesures à l'encontre du Libéria"
 lang: "fr"
-version: "2013-12-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20131220/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20131220-fr-pdf-a.pdf"
+version: "2014-01-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20140122/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20140122-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre du Libéria
 
 946.231.16
 
-du 19 janvier 2005 (Etat le 20 décembre 2013)
+du 19 janvier 2005 (Etat le 22 janvier 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -266,16 +266,16 @@ relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
 Mesures à l’encontre du Libéria. O
 
 946.231.16
-Annexe 1
+Annexe 115
 (art. 2, al. 1)
 
 Personnes physiques, entreprises et entités visées
-par les sanctions financières15
+par les sanctions financières
 
 15
 
-Non publiée au RO (voir RO 2013 255 1223). Le texte de l’annexe peut être commandé
-au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
+Non publiée au RO (voir RO 2013 255 1223, 2014 395). Le texte de l’annexe peut être
+commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
 www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
 
 5
@@ -294,6 +294,7 @@ de transit
 
 6
 
-Non publiée au RO (voir RO 2013 255 1223 2709 3287 4099 5501). Le texte de l’annexe
-peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou
-consulté sur www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
+Non publiée au RO (voir RO 2013 255 1223 2709 3287 4099 5501, 2014 395). Le texte
+de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003
+Berne ou consulté sur www.seco.admin.ch > Thèmes > Politique économique
+extérieure > Sanctions/Embargos.
