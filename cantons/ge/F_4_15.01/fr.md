@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 4 15.01"
 title: "Règlement sur les caisses de secours et primes d’ancienneté des sapeurs-pompiers des trois arrondissements ruraux du canton de Genève : lac et Arve, Arve et Rhône, Rhône et lac"
 lang: "fr"
-version: "2013-03-04"
-source: "https://www.lexfind.ch/tolv/170167/fr"
+version: "2014-01-22"
+source: "https://www.lexfind.ch/tolv/170168/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30916"
 format: "pdf"
 ---
@@ -76,7 +76,7 @@ canton.(8)
 6 Les comités désignent les membres des bureaux. (6)
 Art. 10A(6) Comptes
 1 Les comptes des caisses de secours sont arrêtés au 31 décembre de chaque année.
-2 Ils sont contrôlés par une fiduciaire agréée par le département. (7)
+2 Ils sont contrôlés par un réviseur agréé au sens de la loi fédérale sur l'agrément et la surveillance des réviseurs, du 16 décembre 2005. (15)
 3 Une fois approuvés, les comptes ainsi que les rapports de révision sont transmis au département qui peut demander des précisions complémentaires.
 Art. 11 Assemblée générale
 1 Les délégués, formant les comités sont convoqués en assemblée générale dans le courant du premier trimestre de chaque année.
@@ -157,6 +157,7 @@ vigueur
 29.06.2011
 03.09.2012
 04.03.2013
+15.01.2014
 
 30.05.2002
 02.09.2004
@@ -166,6 +167,7 @@ vigueur
 07.07.2011
 03.09.2012
 04.03.2013
+22.01.2014
 
 Modifications :
 1. n.t. : 5/2; a. : 5/3
@@ -183,3 +185,4 @@ n.t. : 3, 10/1
 12. n.t. : 10/1
 13. n.t. : rectification selon 7C/1, B 2 05 (10/1)
 14. n.t. : rectification selon 7C/1, B 2 05 (17)
+15. n.t. : 10A/2
