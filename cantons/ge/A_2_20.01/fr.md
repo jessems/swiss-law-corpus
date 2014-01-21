@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/179760/fr"
+version: "2014-01-22"
+source: "https://www.lexfind.ch/tolv/179761/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -66,7 +66,8 @@ x) la commission consultative du Fonds cantonal d'art contemporain;
 y) la commission consultative de soutien scolaire aux élèves en difficultés; (4)
 z) le groupe pour l'encouragement à la qualification et à l'insertion professionnelle (EQIP); (10)
 aa) le conseil de la politique de cohésion sociale en milieu urbain; (17)
-bb) le comité de coordination de la politique de cohésion sociale en milieu urbain. (17)
+bb) le comité de coordination de la politique de cohésion sociale en milieu urbain; (17)
+cc) la commission consultative en matière de bourses et prêts d'études. (22)
 Art. 4 Département de la sécurité(11)
 Dépendent du département de la sécurité : (11)
 a) la commission consultative de l'intégration;
@@ -104,8 +105,8 @@ ff) la commission technique et financière concernant le service du feu; (12)
 gg) la commission consultative sur la prévention des sinistres, l'organisation et l'intervention des sapeurs-pompiers; (12)
 hh) la commission de l'équipement et du matériel des sapeurs-pompiers; (12)
 ii) la commission pour la protection des biens culturels en cas de conflit armé; (12)
-jj) la commission consultative sur le ramonage et les contrôles spécifiques; (12)
 
+jj) la commission consultative sur le ramonage et les contrôles spécifiques; (12)
 kk) la commission de gouvernance des systèmes d’information et de communication. (18)
 Art. 5 Département de l’urbanisme (11)
 Dépendent du département de l’urbanisme : (11)
@@ -194,8 +195,8 @@ Chapitre II Nomination des membres des commissions
 Art. 9 Procédure en général
 1 L’autorité à laquelle la commission est rattachée (ci-après : l’autorité compétente) veille au respect des articles 5 à 8 de la loi.
 2 Afin qu’une candidature puisse être prise en considération, la personne candidate transmet toutes les informations requises par la loi. Un curriculum vitae doit permettre à l’autorité
-d’apprécier les compétences du candidat. Un extrait de casier judiciaire est adressé directement par le candidat à l’autorité compétente.
 
+d’apprécier les compétences du candidat. Un extrait de casier judiciaire est adressé directement par le candidat à l’autorité compétente.
 3 Lorsque des informations manquent, l’autorité compétente impartit un délai de 10 jours pour les remettre. A défaut, la candidature est radiée.
 4 Lorsque les dispositions légales ou réglementaires prévoient que la commission est composée de personnes issues des milieux professionnels ou associatifs, l’entité concernée
 propose son ou ses représentants au sein de la commission.
@@ -384,6 +385,7 @@ Entrée en vigueur
 24.07.2013
 27.11.2013
 04.12.2013
+15.01.2014
 
 29.08.2012
 01.01.2013
@@ -394,6 +396,7 @@ Entrée en vigueur
 01.01.2013
 04.12.2013
 01.01.2014
+22.01.2014
 
 Modifications :
 1. n. : 7/k
@@ -421,3 +424,4 @@ a. : 6/a, 6/b, 6/c, 6/d, 6/j
 19. n. : 8/w
 20. n. : 6/za
 21. n. : 8/x, (d. : 24/8 >> 24/9) 24/8
+22. n. : 3/cc
