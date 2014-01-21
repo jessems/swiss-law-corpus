@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 20.01"
 title: "Règlement d'application de la loi sur les bourses et prêts d'études"
 lang: "fr"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/176337/fr"
+version: "2014-01-22"
+source: "https://www.lexfind.ch/tolv/176338/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31502"
 format: "pdf"
 ---
@@ -129,10 +129,40 @@ les délais et qu'un remboursement durant la formation compromettrait la poursui
 5 Si les conditions de restitution et les modalités de paiement prévues aux alinéas 1 à 4 ne sont pas respectées par la personne débitrice, il est tenu compte, dans le cadre d'une
 poursuite au sens de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889, d'un intérêt de 5% l'an sur le montant total à restituer.
 
-Chapitre V Dispositions finales et transitoires
-Art. 20 Clause abrogatoire
+Chapitre V(1) Commission consultative
+Art. 20(1) Commission consultative en matière de bourses et prêts d'études
+En application de l'article 9 de la loi, il est institué une commission consultative en matière de bourses et prêts d'études (ci-après : la commission).
+Art. 21(1) Attributions
+La commission a pour attributions :
+a) d'analyser la mise en œuvre de la loi à travers les statistiques et les informations fournies par le service ou par les membres de la commission;
+b) d'émettre toute proposition pouvant améliorer l'efficacité des prestations d'octroi des bourses et des prêts;
+c) de proposer et conduire des études sur les impacts de la loi;
+d) de proposer des adaptations du dispositif cantonal prévu dans la loi et le présent règlement dans le respect des contraintes budgétaires, des législations fédérales et des
+accords intercantonaux.
+Art. 22(1) Nominations et composition
+1 La commission comprend 11 membres nommés pour 4 ans par le Conseil d'Etat.
+2 Elle est composée des personnes suivantes :
+a) le secrétaire général ou la secrétaire générale du département de l'instruction publique, de la culture et du sport qui la préside (ci-après : la présidence);
+b) la personne représentant la direction générale de l'office pour l'orientation, la formation professionnelle et continue;
+c) la personne représentant la direction générale de l'enseignement postobligatoire;
+d) la personne représentant la direction générale des Hautes écoles spécialisées;
+e) la personne représentant le rectorat de l'Université de Genève;
+f) la personne représentant la Conférence universitaire des associations d'étudiantEs;
+g) la personne représentant l'Union des associations patronales genevoises;
+h) la personne représentant la Communauté genevoise d'action syndicale;
+i) la personne représentant l'Association genevoise des écoles privées;
+j) la personne représentant la direction de l'Hospice général;
+k) la personne représentant la direction générale de l'action sociale.
+3 Le directeur ou la directrice du service participe, avec voix consultative, aux travaux de la commission.
+Art. 23(1) Organisation et rémunération
+1 Sur convocation de la présidence, la commission se réunit au moins 2 fois par année.
+2 Le service assure le secrétariat de la commission.
+3 Les membres sont rémunérés conformément au règlement sur les commissions officielles, du 10 mars 2010.
+
+Chapitre VI(1) Dispositions finales et transitoires
+Art. 24(1) Clause abrogatoire
 Le règlement d'application de la loi sur l'encouragement aux études, du 3 juin 1991, est abrogé.
-Art. 21 Entrée en vigueur
+Art. 25(1) Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er juin 2012.
 
 RSG
@@ -143,10 +173,17 @@ C 1 20.01
 
 R d'application de la loi sur les bourses et prêts d'études
 
-Modification : néant
-
 Date d'adoption
-02.05.2012
 
 Entrée en vigueur
+
+02.05.2012
+
 01.06.2012
+
+15.01.2014
+
+22.01.2014
+
+Modifications :
+1. n. : (d. : chap. V >> chap. VI) chap. V, ( d. : 20 >> 24) 20, ( d. : 21 >> 25) 21, 22, 23
