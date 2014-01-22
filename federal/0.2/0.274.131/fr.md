@@ -4,8 +4,8 @@ sr: "0.274.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2809_2809_2809"
 title: "Convention du 15 novembre 1965 relative à la signification et la notification à l'étranger des actes judiciaires et extrajudiciaires en matière civile ou commerciale (avec annexe)"
 lang: "fr"
-version: "2011-04-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2809_2809_2809/20110427/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2809_2809_2809-20110427-fr-pdf-a.pdf"
+version: "2014-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2809_2809_2809/20140123/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2809_2809_2809-20140123-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 9 juin 19941
 Instrument de ratification déposé par la Suisse le 2 novembre 1994
 Entrée en vigueur pour la Suisse le 1er janvier 1995
 
-(Etat le 27 avril 2011)
+(Etat le 23 janvier 2014)
 
 Les Etats signataires de la présente Convention,
 désirant créer les moyens appropriés pour que les actes judiciaires et extrajudiciaires
@@ -557,7 +557,7 @@ Actes judiciaires et extrajudiciaires en matière civile ou commerciale. Conv.
 
 0.274.131
 
-Champ d’application le 27 avril 20118
+Champ d’application le 23 janvier 20148
 Etats parties
 
 Ratification
@@ -572,6 +572,8 @@ Antigua-et-Barbuda*
 17 mai
 Argentine*
 2 février
+Arménie
+27 juin
 Australie*
 15 mars
 Ile Christmas
@@ -587,8 +589,8 @@ Territoire antarctique australien
 Territoire de l’Ile de Heard et
 des Iles Mc Donald
 12 août
-Territoire des Iles de la mer
-de Corail
+Territoire des Iles de la mer de
+Corail
 12 août
 Bahamas*
 17 juin
@@ -616,6 +618,8 @@ Macao* b
 10 décembre
 Chypre*
 15 mai
+Colombie*
+10 avril
 Corée (Sud)*
 13 janvier
 Croatie*
@@ -633,10 +637,6 @@ Etats-Unis*
 Commonwealth des Iles
 Mariannes du Nord
 31 mars
-Finlande*
-11 septembre
-France*
-3 juillet
 8
 
 Entrée en vigueur
@@ -645,6 +645,7 @@ Entrée en vigueur
 1979
 1985 S
 2001 A
+2012 A
 2010 A
 2010
 2010
@@ -655,6 +656,7 @@ Entrée en vigueur
 26 juin
 1er novembre
 1er décembre
+1er février
 1er novembre
 1er novembre
 1er novembre
@@ -665,6 +667,7 @@ Entrée en vigueur
 1979
 1981
 2001
+2013
 2010
 2010
 2010
@@ -697,6 +700,7 @@ Entrée en vigueur
 1997
 1999
 1983 A
+2013 A
 2000 A
 2006 A
 1969
@@ -719,6 +723,7 @@ Entrée en vigueur
 1er juillet
 20 décembre
 1er juin
+1er novembre
 1er août
 1er novembre
 1er octobre
@@ -741,6 +746,7 @@ Entrée en vigueur
 1997
 1999
 1983
+2013
 2000
 2006
 1969
@@ -750,17 +756,14 @@ Entrée en vigueur
 1969
 
 1994
-1969
-1972
 
 30 mai
-1994
-10 novembre 1969
-1er septembre 1972
 
-RO 1995 934, 2003 733, 2006 2117, 2009 3639 et 2011 2291
+1994
+
+RO 1995 934, 2003 733, 2006 2117, 2009 3639, 2011 2291, 2014 397.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 13
 
@@ -774,6 +777,10 @@ Ratification
 Adhésion (A)
 Succession (S)
 
+Finlande*
+11 septembre
+France*
+3 juillet
 Grèce*
 20 juillet
 Hongrie*
@@ -802,10 +809,18 @@ Macédoine*
 23 décembre
 Malawi
 25 novembre
+Malte*
+24 février
+Maroc*
+24 mars
 Mexique*
 30 mai
+Moldova*
+4 juillet
 Monaco*
 1er mars
+Monténégro*
+16 janvier
 Norvège*
 2 août
 Pakistan*
@@ -843,22 +858,12 @@ Serbie*
 2 juillet
 Seychelles*
 18 juin
-Slovaquie*
-26 avril
-Slovénie*
-18 septembre
-Sri Lanka*
-30 août
-Suède*
-2 août
-Suisse*
-2 novembre
-Turquie*
-28 février
 14
 
 Entrée en vigueur
 
+1969
+1972
 1983
 2004 A
 2006 A
@@ -873,8 +878,12 @@ Entrée en vigueur
 1975
 2008 A
 1972 A
+2011 A
+2011 A
 2000 A
+2012 A
 2007 A
+2012 A
 1969
 1989 A
 1975
@@ -885,6 +894,8 @@ Entrée en vigueur
 2003 A
 1967
 
+10 novembre
+1er septembre
 18 septembre
 1er avril
 1er août
@@ -899,8 +910,12 @@ Entrée en vigueur
 7 septembre
 1er septembre
 1er décembre
-1er juin
+1er octobre
 1er novembre
+1er juin
+1er février
+1er novembre
+1er septembre
 1er octobre
 1er août
 2 janvier
@@ -911,6 +926,8 @@ Entrée en vigueur
 1er avril
 10 février
 
+1969
+1972
 1983
 2005
 2007
@@ -925,8 +942,12 @@ Entrée en vigueur
 1975
 2009
 1972
+2011
+2011
 2000
+2013
 2007
+2012
 1969
 1989
 1976
@@ -944,36 +965,22 @@ Entrée en vigueur
 2005 S
 2010 A
 1981 A
-1993 S
-2000 A
-2000 A
-1969
-1994
-1972
 
 19 juillet
-1970
-28 septembre 1982
-1er décembre 2001
-1er novembre 2002
+28 septembre
+1er décembre
+1er novembre
 27 octobre
-1979
 1er février
-2011
 1er juillet
+
+1970
+1982
+2001
+2002
+1979
+2011
 1981
-1er janvier
-1993
-1er juin
-2001
-1er juin
-2001
-1er octobre
-1969
-1er janvier
-1995
-28 avril
-1972
 
 Actes judiciaires et extrajudiciaires en matière civile ou commerciale. Conv.
 
@@ -983,9 +990,21 @@ Ratification
 Adhésion (A)
 Succession (S)
 
+Slovaquie*
+Slovénie*
+Sri Lanka*
+Suède*
+Suisse*
+Turquie*
 Ukraine*
 Venezuela*
 
+26 avril
+18 septembre
+30 août
+2 août
+2 novembre
+28 février
 1er février
 29 octobre
 
@@ -1000,19 +1019,37 @@ b
 
 Entrée en vigueur
 
+1993 S
+2000 A
+2000 A
+1969
+1994
+1972
 2001 A
 1993 A
 
+1er janvier
+1er juin
+1er juin
+1er octobre
+1er janvier
+28 avril
 1er décembre
 1er juillet
 
+1993
+2001
+2001
+1969
+1995
+1972
 2001
 1994
 
 Réserves et déclarations.
 Objection.
 Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
-publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du
+publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du
 site Internet de la Conférence de la Haye: http://hcch.e-vision.nl/index_fr.php ou obtenus
 à la Direction du droit international public (DDIP), Section des traités internationaux,
 3003 Berne.
@@ -1040,8 +1077,6 @@ sans déroger notamment aux art. 1 et 15, al. 1, let. b, de la convention.
 Conformément à l’art. 21, al. 1, let. a, la Suisse désigne les autorités cantonales
 énumérées ci-après en tant qu’autorités centrales au sens des art. 2 et 18 de la
 convention. Les demandes en vue de signification ou de notification d’actes pourront
-également être adressées au Département fédéral de justice et police à Berne, qui se
-chargera de les transmettre aux autorités centrales compétentes.
 
 9
 
@@ -1053,6 +1088,8 @@ Art. 1 al. 3 de l’AF du 9 juin 1994 (RO 1994 2807)
 
 Procédure civile
 
+également être adressées au Département fédéral de justice et police à Berne, qui se
+chargera de les transmettre aux autorités centrales compétentes.
 3. Ad art. 5, al. 3
 La Suisse déclare que lorsque le destinataire n’accepte pas volontairement la remise
 de l’acte, celui-ci ne pourra lui être signifié ou notifié formellement, conformément à
