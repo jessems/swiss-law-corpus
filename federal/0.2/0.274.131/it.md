@@ -4,8 +4,8 @@ sr: "0.274.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2809_2809_2809"
 title: "Convenzione del 15 novembre 1965 relativa alla notificazione e alla comunicazione all'estero degli atti giudiziari e extragiudiziari in materia civile o commerciale"
 lang: "it"
-version: "2011-04-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2809_2809_2809/20110427/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2809_2809_2809-20110427-it-pdf-a.pdf"
+version: "2014-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2809_2809_2809/20140123/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2809_2809_2809-20140123-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 9 giugno 19942
 Istrumento di ratificazione depositato dalla Svizzera il 2 novembre 1994
 Entrata in vigore per la Svizzera il 1° gennaio 1995
 
-(Stato 27 aprile 2011)
+(Stato 23 gennaio 2014)
 
 Gli Stati firmatari della presente Convenzione,
 desiderando creare i mezzi idonei affinché gli atti giudiziari e extragiudiziari che
@@ -681,7 +681,7 @@ Rayer les mentions inutiles.
 
 Procedura civile
 
-Campo d’applicazione il 27 aprile 201111
+Campo d’applicazione il 23 gennaio 201411
 Stati partecipanti
 
 Ratifica
@@ -694,6 +694,7 @@ Entrata in vigore
 Albania*
 Antigua e Barbuda*
 Argentina*
+Armenia
 Australia*
 Ashmore e Cartier, Isole
 Christmas, Isola
@@ -719,6 +720,7 @@ Cina*
 Hong Kong* a
 Macao* b
 Cipro*
+Colombia*
 Corea (Sud)*
 Croazia*
 Danimarca*
@@ -727,14 +729,14 @@ Estonia*
 Finlandia*
 Francia*
 Germania*
-Giappone*
-Grecia*
 
 1° novembre 2006 A
 17 maggio
 1985 S
 2 febbraio
 2001 A
+27 giugno
+2012 A
 15 marzo
 2010 A
 12 agosto
@@ -750,6 +752,7 @@ Grecia*
 2007
 1° novembre 1981
 1° dicembre 2001
+1° febbraio 2013
 1° novembre 2010
 1° novembre 2010
 1° novembre 2010
@@ -783,6 +786,7 @@ Grecia*
 16 giugno
 10 dicembre
 15 maggio
+10 aprile
 13 gennaio
 28 febbraio
 2 agosto
@@ -791,8 +795,6 @@ Grecia*
 11 settembre
 3 luglio
 27 aprile
-28 maggio
-20 luglio
 
 2010
 1997 A
@@ -809,6 +811,7 @@ Grecia*
 1997
 1999
 1983 A
+2013 A
 2000 A
 2006 A
 1969
@@ -817,8 +820,6 @@ Grecia*
 1969
 1972
 1979
-1970
-1983
 
 1° novembre 2010
 1° febbraio 1998
@@ -842,6 +843,7 @@ Grecia*
 20 dicembre 1999
 1° giugno
 1983
+1° novembre 2013
 1° agosto
 2000
 1° novembre 2006
@@ -855,17 +857,14 @@ Grecia*
 1° settembre 1972
 26 giugno
 1979
-27 luglio
-1970
-18 settembre 1983
 
 11
 
 16
 
-RU 1995 934, 2003 733, 2006 2117, 2009 3639 e 2011 2291.
+RU 1995 934, 2003 733, 2006 2117, 2009 3639, 2011 2291 e 2014 397.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 Notificazione e comunicazione all'estero degli atti giudiziari
 e extragiudiziari in materia civile o commerciale. Conv.
@@ -881,6 +880,8 @@ successione (S)
 
 Entrata in vigore
 
+Giappone*
+Grecia*
 India*
 Irlanda*
 Islanda*
@@ -892,8 +893,12 @@ Lituania*
 Lussemburgo*
 Macedonia*
 Malawi
+Malta*
+Marocco*
 Messico*
+Moldova*
 Monaco*
+Montenegro*
 Norvegia*
 Paesi Bassi*
 Aruba*
@@ -918,13 +923,9 @@ San Vincenzo
 Sant'Elena
 Romania*
 Russia*
-Saint Vincent e Grenadine*
-San Marino*
-Seicelle*
-Serbia*
-Slovacchia*
-Slovenia*
 
+28 maggio
+20 luglio
 23 novembre
 5 aprile
 10 novembre
@@ -936,8 +937,12 @@ Slovenia*
 9 luglio
 23 dicembre
 25 novembre
+24 febbraio
+24 marzo
 30 maggio
+4 luglio
 1° marzo
+16 gennaio
 2 agosto
 3 novembre
 28 maggio
@@ -949,6 +954,8 @@ Slovenia*
 20 maggio
 20 maggio
 
+1970
+1983
 2006 A
 1994
 2008 A
@@ -960,8 +967,12 @@ Slovenia*
 1975
 2008 A
 1972 A
+2011 A
+2011 A
 2000 A
+2012 A
 2007 A
+2012 A
 1969
 1975
 1986
@@ -973,6 +984,9 @@ Slovenia*
 1970
 1970
 
+27 luglio
+1970
+18 settembre 1983
 1° agosto
 2007
 4 giugno
@@ -990,9 +1004,14 @@ Slovenia*
 7 settembre 1975
 1° settembre 2009
 1° dicembre 1972
+1° ottobre
+2011
+1° novembre 2011
 1° giugno
 2000
+1° febbraio 2013
 1° novembre 2007
+1° settembre 2012
 1° ottobre
 1969
 2 gennaio
@@ -1025,12 +1044,6 @@ Slovenia*
 20 maggio
 21 agosto
 1° maggio
-6 gennaio
-15 aprile
-18 giugno
-2 luglio
-26 aprile
-18 settembre
 
 1970
 1970
@@ -1045,46 +1058,33 @@ Slovenia*
 1970
 2003 A
 2001 A
-2005 S
-2002 A
-1981 A
-2010 A
-1993 S
-2000 A
 
 19 luglio
-1970
 19 luglio
-1970
 19 luglio
-1970
 19 luglio
-1970
 19 luglio
-1970
 19 luglio
-1970
 19 luglio
-1970
 19 luglio
-1970
 19 luglio
-1970
 19 luglio
-1970
 19 luglio
-1970
 1° aprile
+1° dicembre
+
+1970
+1970
+1970
+1970
+1970
+1970
+1970
+1970
+1970
+1970
+1970
 2004
-1° dicembre 2001
-27 ottobre
-1979
-1° novembre 2002
-1° luglio
-1981
-1° febbraio 2011
-1° gennaio 1993
-1° giugno
 2001
 17
 
@@ -1099,6 +1099,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Saint Vincent e Grenadine*
+San Marino*
+Seicelle*
+Serbia*
+Slovacchia*
+Slovenia*
 Spagna* **
 Sri Lanka*
 Stati Uniti*
@@ -1111,20 +1117,40 @@ Ucraina*
 Ungheria*
 Venezuela*
 
+6 gennaio
+15 aprile
+18 giugno
+2 luglio
+26 aprile
+18 settembre
 4 giugno
 30 agosto
 24 agosto
 
+2005 S
+2002 A
+1981 A
+2010 A
+1993 S
+2000 A
 1987
 2000 A
 1967
 
-3 agosto
+27 ottobre
+1979
+1° novembre 2002
+1° luglio
+1981
+1° febbraio 2011
+1° gennaio 1993
 1° giugno
-10 febbraio
-
-1987
 2001
+3 agosto
+1987
+1° giugno
+2001
+10 febbraio
 1969
 
 31 marzo
@@ -1151,14 +1177,6 @@ Venezuela*
 1° aprile
 1° luglio
 
-1994
-1969
-1995
-1972
-2001
-2005
-1994
-
 *
 **
 
@@ -1168,12 +1186,19 @@ b
 
 Entrata in vigore
 
+1994
+1969
+1995
+1972
+2001
+2005
+1994
+
 Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della
-Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet della
-Conferenza dell’Aja: http://hcch.e-vision.nl/index_fr.php oppure ottenuto presso
-la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
-3003 Berna.
+Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
+Il testo, in francese e inglese, può essere consultato sul sito Internet della Conferenza
+dell’Aja: http://hcch.e-vision.nl/index_fr.php oppure ottenuto presso la Direzione del
+diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Fino al 30 giu. 1997 la Conv. era applicabile a Hong Kong sulla base di una
 dichiarazione d’estensione territoriale del Regno Unito. A partire dal 1° lug. 1997,
 Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica
@@ -1191,9 +1216,6 @@ Svizzera12
 1. Ad Articolo 1
 1. Riferendosi all’articolo 1, la Svizzera ritiene che la Convenzione si applichi in
 maniera esclusiva tra Stati contraenti. In particolare ritiene che gli atti il cui destinatario effettivo è domiciliato all’estero non possano essere notificati o comunicati a
-un’entità giuridica non autorizzata a riceverli nel Paese in cui sono stati redatti senza
-derogare in particolare agli articoli 1 e 15 comma 1 lettera b) della Convenzione.
-
 12
 
 18
@@ -1205,6 +1227,8 @@ e extragiudiziari in materia civile o commerciale. Conv.
 
 0.274.131
 
+un’entità giuridica non autorizzata a riceverli nel Paese in cui sono stati redatti senza
+derogare in particolare agli articoli 1 e 15 comma 1 lettera b) della Convenzione.
 2. Ad Articoli 2 e 18
 2. Conformemente all’articolo 21 comma 1 lettera a), la Svizzera designa le autorità
 cantonali elencate qui appresso in quanto autorità centrali ai sensi degli articoli 2 e

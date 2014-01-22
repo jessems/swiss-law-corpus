@@ -4,8 +4,8 @@ sr: "0.274.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2809_2809_2809"
 title: "Übereinkommen vom 15. November 1965 über die Zustellung gerichtlicher und aussergerichtlicher Schriftstücke im Ausland in Zivil- oder Handelssachen (mit Anhang)"
 lang: "de"
-version: "2011-04-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2809_2809_2809/20110427/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2809_2809_2809-20110427-de-pdf-a.pdf"
+version: "2014-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2809_2809_2809/20140123/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2809_2809_2809-20140123-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 9. Juni 19942
 Schweizerische Ratifikationsurkunde hinterlegt am 2. November 1994
 Inkrafttreten für die Schweiz am 1. Januar 1995
 
-(Stand am 27. April 2011)
+(Stand am 23. Januar 2014)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 in dem Wunsch, durch geeignete Massnahmen sicherzustellen, dass gerichtliche und
@@ -683,7 +683,7 @@ Rayer les mentions inutiles
 
 Zivilrechtspflege
 
-Geltungsbereich am 27. April 201111
+Geltungsbereich am 23. Januar 201411
 Vertragsstaaten
 
 Ratifikation
@@ -698,9 +698,12 @@ Antigua und Barbuda*
 17. Mai
 Argentinien*
 2. Februar
+Armenien
+27. Juni
 Australien*
 15. März
-Ashmore- und Cartier-Inseln 12. August
+Ashmore- und Cartier-Inseln
+12. August
 Australisches AntarktisTerritorium
 12. August
 Kokos-Inseln
@@ -771,6 +774,7 @@ Inkrafttreten
 2006 B
 1985 N
 2001 B
+2012 B
 2010 B
 2010
 
@@ -778,6 +782,7 @@ Inkrafttreten
 1. Juli
 1. November
 1. Dezember
+1. Februar
 1. November
 1. November
 
@@ -785,6 +790,7 @@ Inkrafttreten
 2007
 1981
 2001
+2013
 2010
 2010
 
@@ -881,9 +887,8 @@ Inkrafttreten
 1982
 1970
 
-AS 1995 934, 2003 733, 2006 2117, 2009 3639 und 2011 2291.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 1995 934, 2003 733, 2006 2117, 2009 3639, 2011 2291 und 2014 397. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
+(www.eda.admin.ch/vertraege).
 
 0.274.131
 
@@ -899,6 +904,7 @@ Nachfolgeerklärung (N)
 Inkrafttreten
 
 Kanada*
+Kolumbien*
 Korea (Süd-)*
 Kroatien*
 Kuwait*
@@ -906,9 +912,13 @@ Lettland*
 Litauen*
 Luxemburg*
 Malawi*
+Malta*
+Marokko*
 Mazedonien*
 Mexiko*
 Monaco*
+Moldau*
+Montenegro*
 Niederlande*
 Aruba*
 Norwegen*
@@ -926,8 +936,7 @@ Slowakei*
 Slowenien*
 Spanien**
 Sri Lanka*
-St. Vincent und die
-Grenadinen*
+St. Vincent und die Grenadinen*
 Tschechische Republik*
 Türkei*
 Ukraine*
@@ -936,12 +945,8 @@ Venezuela*
 Vereinigte Staaten*
 Commonwealth der
 Nördlichen Marianen
-Vereinigtes Königreich*
-Anguilla
-Bermudas
-Britische Jungferninseln
-Britische Salomon-Inseln
 
+10. April
 10. April
 13. Januar
 28. Februar
@@ -950,9 +955,13 @@ Britische Salomon-Inseln
 2. August
 9. Juli
 25. November
+24. Februar
+24. März
 23. Dezember
 30. Mai
 1. März
+4. Juli
+16. Januar
 3. November
 28. Mai
 2. August
@@ -970,8 +979,16 @@ Britische Salomon-Inseln
 18. September
 4. Juni
 30. August
+6. Januar
+28. Januar
+28. Februar
+1. Februar
+13. Juli
+29. Oktober
+24. August
 
 1989 B
+2013 B
 2000 B
 2006 B
 2002 B
@@ -979,9 +996,13 @@ Britische Salomon-Inseln
 2000 B
 1975
 1972 B
+2011 B
+2011 B
 2008 B
 2000 B
 2007 B
+2012 B
+2012 B
 1975
 1986
 1969
@@ -999,8 +1020,16 @@ Britische Salomon-Inseln
 2000 B
 1987
 2000 B
+2005 N
+1993 N
+1972
+2001 B
+2004 B
+1993 B
+1967
 
 1. Mai
+1. November
 1. August
 1. November
 1. Dezember
@@ -1008,9 +1037,13 @@ Britische Salomon-Inseln
 1. Juni
 7. September
 1. Dezember
+1. Oktober
+1. November
 1. September
 1. Juni
 1. November
+1. Februar
+1. September
 2. Januar
 27. Juli
 1. Oktober
@@ -1028,8 +1061,16 @@ Britische Salomon-Inseln
 1. Juni
 3. August
 1. Juni
+27. Oktober
+1. Januar
+28. April
+1. Dezember
+1. April
+1. Juli
+10. Februar
 
 1989
+2013
 2000
 2006
 2002
@@ -1037,9 +1078,13 @@ Britische Salomon-Inseln
 2001
 1975
 1972
+2011
+2011
 2009
 2000
 2007
+2013
+2012
 1976
 1986
 1969
@@ -1057,31 +1102,6 @@ Britische Salomon-Inseln
 2001
 1987
 2001
-
-6. Januar
-28. Januar
-28. Februar
-1. Februar
-13. Juli
-29. Oktober
-24. August
-
-2005 N
-1993 N
-1972
-2001 B
-2004 B
-1993 B
-1967
-
-27. Oktober
-1. Januar
-28. April
-1. Dezember
-1. April
-1. Juli
-10. Februar
-
 1979
 1993
 1972
@@ -1091,32 +1111,13 @@ Britische Salomon-Inseln
 1969
 
 31. März
-17. November
-30. Juli
-20. Mai
-20. Mai
-20. Mai
 
 1994
-1967
-1982
-1970
-1970
-1970
 
 30. Mai
-10. Februar
-28. September
-19. Juli
-19. Juli
-19. Juli
 
 1994
-1969
-1982
-1970
-1970
-1970
+
 17
 
 0.274.131
@@ -1129,6 +1130,11 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Vereinigtes Königreich*
+Anguilla
+Bermudas
+Britische Jungferninseln
+Britische Salomon-Inseln
 Falklandinseln
 Gibraltar
 Guernsey
@@ -1144,6 +1150,11 @@ St. Vincent
 Turks- und Caicosinseln
 Zypern*
 
+17. November
+30. Juli
+20. Mai
+20. Mai
+20. Mai
 20. Mai
 20. Mai
 20. Mai
@@ -1152,6 +1163,11 @@ Zypern*
 20. Mai
 20. Mai
 
+1967
+1982
+1970
+1970
+1970
 1970
 1970
 1970
@@ -1160,6 +1176,11 @@ Zypern*
 1970
 1970
 
+10. Februar
+28. September
+19. Juli
+19. Juli
+19. Juli
 19. Juli
 19. Juli
 19. Juli
@@ -1168,6 +1189,11 @@ Zypern*
 19. Juli
 19. Juli
 
+1969
+1982
+1970
+1970
+1970
 1970
 1970
 1970
@@ -1207,6 +1233,8 @@ a
 
 b
 
+18
+
 Inkrafttreten
 
 Vorbehalte und Erklärungen
@@ -1225,6 +1253,11 @@ Vom 11. Februar 1999 bis zum 19. Dezember 1999 war das Übereinkommen auf Grund
 einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem
 20. Dezember 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 13. April 1987 ist das Übereinkommen seit dem 20. Dezember 1999 auch in der SAR Macau anwendbar.
 
+Zustellung gerichtlicher und aussergerichtlicher Schriftstücke
+im Ausland in Zivil- oder Handelssachen. Übereink.
+
+0.274.131
+
 Vorbehalte und Erklärungen
 Schweiz12
 1. Zu Artikel 1
@@ -1232,17 +1265,6 @@ Bezugnehmend auf Artikel 1 erachtet die Schweiz das Übereinkommen unter den
 Vertragsstaaten als ausschliesslich anwendbar. Sie betrachtet insbesondere die
 durchgriffsweise Zustellung an eine inländische nicht bevollmächtigte Rechtspersönlichkeit, welche als Ersatz für die Zustellung an eine ausländische Rechtspersönlichkeit dienen soll, als Umgehung des Übereinkommens, die namentlich mit den
 Artikeln 1 und 15 Absatz 1 Buchstabe b unvereinbar wäre.
-12
-
-18
-
-Art. 1 Abs. 3 des BB vom 9. Juni 1994 (AS 1994 2807)
-
-Zustellung gerichtlicher und aussergerichtlicher Schriftstücke
-im Ausland in Zivil- oder Handelssachen. Übereink.
-
-0.274.131
-
 2. Zu den Artikeln 2 und 18
 Gemäss Artikel 21 Absatz 1 Buchstabe a bezeichnet die Schweiz als Zentralbehörden im Sinne der Artikel 2 und 18 des Übereinkommens nachstehend genannten
 kantonalen Behörden. Ersuchen um Zustellung von Schriftstücken werden nebst den
@@ -1263,6 +1285,17 @@ den Artikeln 8 und 10 vorgesehenen Übermittlungsverfahren widersetzt.
 Gemäss Artikel 21 Absatz 1 Buchstabe c bezeichnet die Schweiz als Behörden, die
 Schriftstücke entgegennehmen, welche nach Artikel 9 des Übereinkommens auf
 konsularischem Weg übermittelt werden, die kantonalen Zentralbehörden.
+
+12
+
+Art. 1 Abs. 3 des BB vom 9. Juni 1994 (AS 1994 2807)
+
+19
+
+0.274.131
+
+Zivilrechtspflege
+
 Liste der schweizerischen Behörden13
 a) kantonale Zentralbehörden
 Eine aktualisierte Liste der kantonalen Zentralbehörden mit den vollständigen Adressen ist im Internet an folgender Adresse abrufbar:
@@ -1273,13 +1306,7 @@ Eidgenössisches Justiz- und Polizeidepartement, EJPD, Bundesamt für Justiz,
 
 13
 
-Die Liste wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom
-17. Nov. 2004 (SR 170.512.1) angepasst.
-
-19
-
-0.274.131
-
 20
 
-Zivilrechtspflege
+Die Liste wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom
+17. Nov. 2004 (SR 170.512.1) angepasst.
