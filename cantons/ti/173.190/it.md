@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "173.190"
 title: "Regolamento sul rapporto d’impiego dei dipendenti del Ristorante Castelgrande"
 lang: "it"
-version: "2011-03-01"
-source: "https://www.lexfind.ch/tolv/130133/it"
+version: "2014-01-24"
+source: "https://www.lexfind.ch/tolv/130138/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23137"
 format: "pdf"
 ---
 
-2.5.4.1.5
+173.190
+
 Regolamento
 sul rapporto d’impiego dei dipendenti del Ristorante Castelgrande
 (del 22 febbraio 2011)
@@ -29,9 +30,9 @@ c) della hall/reception (impiegati di commercio, ecc.)
 2Il rapporto d’impiego dei dipendenti del Ristorante Castelgrande di cui al cpv. 1 (in seguito
 dipendenti) è retto dal diritto privato.
 Assunzione
-1Il Consiglio di Stato assume i dipendenti, su proposta del direttore del Dipartimento
+1L’assunzione dei dipendenti compete al Dipartimento dell’educazione, della cultura e
 Art. 2
-dell’educazione, della cultura e dello sport.
+dello sport.1
 2L’assunzione avviene mediante contratto individuale di lavoro, di regola sulla base di un pubblico
 concorso.
 Durata del rapporto d’impiego
@@ -63,17 +64,20 @@ b) per disdetta
 Art. 8
 Per la disdetta valgono le disposizioni del CCLN (art. 6 e 7).
 Altre disposizioni
-Art. 9
-Ai dipendenti si applicano inoltre, per quanto non disciplinato dal presente regolamento,
-le disposizioni del CCLN.
 
 1
 
+Cpv. modificato dal R 22.1.2014; in vigore dal 24.1.2014 - BU 2014, 53.
+1
+
+173.190
+Art. 9
+Ai dipendenti si applicano inoltre, per quanto non disciplinato dal presente regolamento,
+le disposizioni del CCLN.
 Entrata in vigore
 Art. 10
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
 esecutivi del Cantone Ticino ed entra in vigore il 1° marzo 2011.
-
 Pubblicato nel BU 2011, 111.
 
 2
