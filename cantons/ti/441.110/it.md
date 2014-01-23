@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "441.110"
 title: "Regolamento della Legge delle biblioteche"
 lang: "it"
-version: "2013-11-08"
-source: "https://www.lexfind.ch/tolv/115672/it"
+version: "2014-01-24"
+source: "https://www.lexfind.ch/tolv/115676/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21170"
 format: "pdf"
 ---
@@ -309,12 +309,12 @@ g) proporre eventuali modifiche di regolamento.
 Gruppi di lavoro
 29
 Art. 22
-Il Consiglio di Stato istituisce i seguenti gruppi di lavoro, presieduti dal Direttore Sbt:
+Il Dipartimento istituisce i seguenti gruppi di lavoro, presieduti dal Direttore Sbt:
 a) L’Equipe centrale (Equipe SBT), composta da un bibliotecario del sistema e da un informatico,
 avente il compito di gestire il sistema automatizzato delle biblioteche del Cantone, di assicurarne
 la manutenzione e lo sviluppo e di implementare nuovi programmi informatici e statistici. Per la
-gestione delle attrezzature informatiche presenti nei vari istituti, essa si avvale dei servizi del
-Centro Sistemi Informatici (CSI) dello Stato.
+gestione delle attrezzature informatiche presenti nei vari istituti essa si avvale dei servizi del
+Centro sistemi informativi;
 b) Il Gruppo della formazione e dell’aggiornamento (GFA), composto da 5 bibliotecari, avente il
 compito di sottoporre alla Direzione del Sbt le proposte di formazione e di aggiornamento
 professionale del personale di biblioteca.
@@ -338,8 +338,8 @@ Art. modificato dal R 24.9.2008; in vigore dal 30.9.2008 - BU 2008, 569.
 28
 Art. introdotto dal R 24.9.2008; in vigore dal 30.9.2008 - BU 2008, 569.
 29
-Art. modificato dal R 24.9.2008; in vigore dal 30.9.2008 - BU 2008, 569 - precedente modifica: BU 2003,
-368.
+Art. modificato dal R 22.1.2014; in vigore dal 24.1.2014 - BU 2014, 54; precedenti modifiche: BU 2003,
+368; BU 2008, 569.
 25
 
 Art. 24
