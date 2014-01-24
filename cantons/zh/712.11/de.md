@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "712.11"
 title: "Abfallverordnung"
 lang: "de"
-version: "2011-11-01"
-source: "https://zh.odat.ch/cc/712.11-075.html"
+version: "2014-01-25"
+source: "https://zh.odat.ch/cc/712.11-084.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22034"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -49,21 +49,30 @@ Kantonale und kommunale Amtsstellen, Betriebe sowie unselbstständige Anstalten 
 
 Anordnungen über den Vollzug der Bestimmungen über Altlasten können im Grundbuch angemerkt werden.
 
-###### § 4a[^4] Zuständigkeiten
+###### § 4a[^4] Zuständigkeiten – a. Im Allgemeinen
 
 <sup>1</sup> Die Baudirektion ist zuständig für
 
-- a. das Erteilen der Errichtungs- und der Betriebsbewilligung nach § 2,
-- b. die Verpflichtung zur Einrichtung eines Bahntransports nach § 22 des Abfallgesetzes[^5],
+- a. [^5] das Erteilen der Errichtungsbewilligung nach § 2,
+- b. die Verpflichtung zur Einrichtung eines Bahntransports nach § 22 des Abfallgesetzes[^6],
 - c. den Erlass von technischen und organisatorischen Richtlinien und Weisungen.
 
-<sup>2</sup> Das Amt für Abfall, Wasser, Energie und Luft (AWEL) ist die kantonale Fachstelle für Abfallwirtschaft. Es ist zuständig für die übrigen Aufgaben, die gemäss Abfallgesetz[^5] der zuständigen Direktion des Regierungsrates übertragen sind. Insbesondere
+<sup>2</sup> Das Amt für Abfall, Wasser, Energie und Luft (AWEL) ist die kantonale Fachstelle für Abfallwirtschaft. Es ist zuständig für die übrigen Aufgaben, die gemäss Abfallgesetz vom 25. September 1994 (AbfG)[^6] der zuständigen Direktion des Regierungsrates übertragen sind. Insbesondere[^5]
 
 - a. überwacht es die Erfüllung der den Gemeinden und den Privaten gemäss den eidgenössischen und kantonalen Vorschriften über die Abfallwirtschaft auferlegten Verpflichtungen,
 - b. berät und informiert es die Gemeinden und Privaten in Fragen der Abfallwirtschaft,
-- c. beschafft es zusammen mit den Gemeinden die zum Vollzug des Abfallgesetzes[^5] notwendigen Daten,
+- c. beschafft es zusammen mit den Gemeinden die zum Vollzug des Abfallgesetzes[^6] notwendigen Daten,
 - d. vollzieht es die Bestimmungen über Altlasten und belastete Bauabfälle,
-- e. stellt es die zuständige kantonale Behörde gemäss der Verordnung über den Verkehr mit Abfällen vom 22. Juni 2005[^6] dar.
+- e. stellt es die zuständige kantonale Behörde gemäss der Verordnung über den Verkehr mit Abfällen vom 22. Juni 2005[^7] dar.
+
+###### § 4b[^8] b. Mit Bezug auf Abfälle aus Unternehmungen
+
+<sup>1</sup> Zuständig für den Vollzug von § 17 AbfG[^6] sind
+
+- a. das AWEL bei den Betrieben mit sehr umweltrelevanten Prozessen,
+- b. die Gemeinden in den übrigen Fällen.
+
+<sup>2</sup> Die Stadt Zürich ist auf ihrem Gebiet auch bei Betrieben mit sehr umweltrelevanten Prozessen zuständig, ausgenommen stadteigene Betriebe, störfallrelevante Betriebe, Abfallanlagen und Empfängerbetriebe nach der Verordnung vom 22. Juni 2005 über den Verkehr mit Abfällen[^7].
 
 # II. Rücknahme- und Ablieferungspflicht von Waren und Verpackungen
 
@@ -117,5 +126,7 @@ Rücknahmepflichtige Hersteller und Händler sind Produzenten sowie Grosshandels
 [^2]: OS 56, 341. In Kraft seit 1. Januar 2001 (OS 56, 350).
 [^3]: Vom Kantonsrat am 5. Juni 2000, vom Bund am 9. August 2000 genehmigt.
 [^4]: Eingefügt durch RRB vom 24. August 2011 (OS 66, 612; ABl 2011, 2320). In Kraft seit 1. November 2011.
-[^5]: LS 712.1.
-[^6]: SR 814.610.
+[^5]: Fassung gemäss RRB vom 29. Mai 2013 (OS 69, 3; ABl 2013-06-07). In Kraft seit 25. Januar 2014.
+[^6]: LS 712.1.
+[^7]: SR 814.610.
+[^8]: Eingefügt durch RRB vom 29. Mai 2013 (OS 69, 3; ABl 2013-06-07). In Kraft seit 25. Januar 2014.
