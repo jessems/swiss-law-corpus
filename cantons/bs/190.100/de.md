@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "190.100"
 title: "Gesetz betreffend die Staatsoberaufsicht über die öffentlich-rechtlichen Kirchen und die Israelitische Gemeinde sowie über die Verwendung von Staats- und Gemeindemitteln zu Kirchenzwecken"
 lang: "de"
-version: "1998-06-26"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/190.100/versions/2791/show_as_json"
+version: "2014-01-26"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/190.100/versions/2834/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2937"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz betreffend die Staatsoberaufsicht über die öffentlich-rechtlichen Kirch
 
 (Kirchengesetz)
 
-Vom 8. November 1973 (Stand 26. Juni 1998)
+Vom 8. November 1973 (Stand 26. Januar 2014)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -87,7 +87,7 @@ erlässt folgendes Gesetz:
 
 ###### § 9
 
-<sup>1</sup> Die Kosten des baulichen Unterhalts des Münsters trägt der Staat zu drei Vierteln, soweit die Aussenseite der Kirche, deren Dächer und Türme sowie der Kreuzgang in Betracht kommen. Das übrige Viertel sowie die gesamten Kosten des Unterhalts der anderen Bauteile, speziell des inneren Kirchenraumes, trägt die Evangelisch-reformierte Kirche. Über den Umfang und die Vergebung der vom Staat subventionierten Arbeiten haben sich die Staats- und die Kirchenbehörden jeweilen zu verständigen. Bauarbeiten, die vom Staat nicht subventioniert werden, bedürfen, sofern sie eine Änderung der bisherigen Anlage bezwecken, der Genehmigung des Regierungsrates.
+<sup>1</sup> Die Kosten des baulichen Unterhalts des Münsters trägt der Staat zu drei Vierteln, soweit die Aussenseite der Kirche, deren Dächer und Türme sowie der Kreuzgang in Betracht kommen. Das übrige Viertel sowie die gesamten Kosten des Unterhalts der anderen Bauteile, speziell des inneren Kirchenraumes, trägt die Evangelisch-reformierte Kirche. Über den Umfang und die Vergebung der vom Staat finanziell unterstützten Arbeiten haben sich die Staats- und die Kirchenbehörden jeweilen zu verständigen. Bauarbeiten, die vom Staat nicht finanziell unterstützt werden, bedürfen, sofern sie eine Änderung der bisherigen Anlage bezwecken, der Genehmigung des Regierungsrates. \*
 
 <sup>2</sup> Der Kreuzgang ist im bisherigen Umfang offen zu halten. Der Unterhalt der darin befindlichen gärtnerischen Anlagen verbleibt zu Lasten des Staates.
 
@@ -120,12 +120,14 @@ KB 10.11.1973
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 08.11.1973 | 08.11.1973 | Erlass | Erstfassung | KB 10.11.1973 |
+| 11.12.2013 | 26.01.2014 | § 9 Abs. 1 | geändert | - |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 08.11.1973 | 08.11.1973 | Erstfassung | KB 10.11.1973 |
+| § 9 Abs. 1 | 11.12.2013 | 26.01.2014 | geändert | - |
 
 [^1]: Diese Verfassung wurde aufgehoben. Massgebend ist jetzt die Verfassung des Kantons Basel-Stadt vom 23. 3. 2005, § 127 (SG 111.100).
 [^2]: § 3: Begriff «elterliche Gewalt» ersetzt durch «elterliche Sorge» anlässlich der Änderung des ZGB vom 26. 6. 1998 (neues Scheidungsrecht).
