@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "497.100"
 title: "Gesetz über den Denkmalschutz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/497.100/versions/2493/show_as_json"
+version: "2014-01-26"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/497.100/versions/4658/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3187"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über den Denkmalschutz
 
-Vom 20. März 1980 (Stand 1. Januar 2013)
+Vom 20. März 1980 (Stand 26. Januar 2014)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -50,7 +50,7 @@ erlässt folgendes Gesetz:
 <sup>1</sup> Dem Denkmalrat obliegen insbesondere folgende Aufgaben:
 
 - 1. fachliche Aufsicht über das für die Denkmalpflege zuständige Amt;
-- 2. ntragstellung an das zuständige Departement auf Eintragung von Denkmälern, bzw. auf Abänderung oder Aufhebung einer Eintragung im Verzeichnis durch Verfügung des Regierungsrates;
+- 2. Antragstellung an das zuständige Departement auf Eintragung von Denkmälern, bzw. auf Abänderung oder Aufhebung einer Eintragung im Verzeichnis durch Verfügung des Regierungsrates;
 - 3. Stellungnahme an das zuständige Departement bei Aufhebungen von Eintragungen im Denkmalverzeichnis;
 - 4. Mitwirkung bei wichtigen Vertragsverhandlungen und bei der Stellungnahme zu wichtigen Baugesuchen und Änderungen, welche Denkmäler betreffen.
 
@@ -123,7 +123,7 @@ erlässt folgendes Gesetz:
 
 <sup>2</sup> Der Grosse Rat wählt eine neungliedrige Kommission, welche über die Beitragsgesuche entscheidet.
 
-<sup>3</sup> Die Beiträge richten sich nach den subventionswürdigen Kosten. Sie betragen unter Vorbehalt begründeter Ausnahmen höchstens 50%.
+<sup>3</sup> Die Beiträge richten sich nach den finanziell unterstützungswürdigen Kosten. Sie betragen unter Vorbehalt begründeter Ausnahmen höchstens 50%. \*
 
 <sup>3<sup>bis</sup></sup> Die Ausrichtung von Beiträgen kann mit Bedingungen und Auflagen zur Wahrung von Ziel und Zweck dieses Gesetzes verbunden werden. \*
 
@@ -359,6 +359,7 @@ KB 22.03.1980
 | 14.11.2012 | 01.01.2013 | § 24a | eingefügt | - |
 | 14.11.2012 | 01.01.2013 | § 24b | eingefügt | - |
 | 14.11.2012 | 01.01.2013 | § 30 | totalrevidiert | - |
+| 11.12.2013 | 26.01.2014 | § 11 Abs. 3 | geändert | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -370,6 +371,7 @@ KB 22.03.1980
 | § 3 | 14.11.2012 | 01.01.2013 | totalrevidiert | - |
 | § 3a | 14.11.2012 | 01.01.2013 | totalrevidiert | - |
 | § 4 Abs. 2 | 14.11.2012 | 01.01.2013 | eingefügt | - |
+| § 11 Abs. 3 | 11.12.2013 | 26.01.2014 | geändert | - |
 | § 11 Abs. 3<sup>bis</sup> | 14.11.2012 | 01.01.2013 | eingefügt | - |
 | § 13 Abs. 3 | 20.01.2005 | 06.03.2005 | geändert | - |
 | § 14 | 14.11.2012 | 01.01.2013 | totalrevidiert | - |
