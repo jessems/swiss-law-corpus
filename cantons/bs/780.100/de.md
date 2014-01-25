@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "780.100"
 title: "Umweltschutzgesetz Basel-Stadt"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/780.100/versions/2650/show_as_json"
+version: "2014-01-26"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/780.100/versions/3103/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4538"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Umweltschutzgesetz Basel-Stadt
 
 (USG BS)
 
-Vom 13. März 1991 (Stand 1. Januar 2012)
+Vom 13. März 1991 (Stand 26. Januar 2014)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -192,6 +192,8 @@ beschliesst:
 
 <sup>3</sup> Der Kanton und die Gemeinden Bettingen und Riehen sorgen durch bauliche, betriebliche, verkehrslenkende oder -beschränkende Massnahmen dafür, dass Fussgängerinnen und Fussgänger sowie der nicht motorisierte und der öffentliche Verkehr gegenüber dem privaten Motorfahrzeugverkehr bevorzugt und vor vermeidbaren Behinderungen und Gefährdungen geschützt werden.
 
+<sup>4</sup> Die vom Bund dem Kanton Basel-Stadt jährlich überwiesenen kantonalen LSVA-Anteile sind vollumfänglich für Massnahmen gemäss den Abs. 1 und 3 zu verwenden. \*
+
 ### 4. Rollender privater Motorfahrzeugverkehr \*
 
 ###### § 14 \* Schutz der Wohngebiete
@@ -225,9 +227,9 @@ beschliesst:
 
 <sup>4</sup> Die zuständigen Behörden sorgen dafür, dass die betroffene Bevölkerung bei der Planung solcher Massnahmen in geeigneter Weise mitwirken kann.
 
-###### § 17 Subventionierung von Autoparkgaragen
+###### § 17 Finanzielle Unterstützung von Autoparkgaragen \*
 
-<sup>1</sup> Jede Subventionierung des Baus und Betriebs von Autoparkgaragen durch den Kanton oder die Landgemeinden ist verboten.
+<sup>1</sup> Jede finanzielle Unterstützung des Baus und Betriebs von Autoparkgaragen durch den Kanton oder die Gemeinden Bettingen oder Riehen ist verboten. \*
 
 <sup>2</sup> Dieses Verbot gilt nicht für:
 
@@ -285,7 +287,7 @@ beschliesst:
 
 # D. Abfälle
 
-## D.I. Allgemeine Bestimmungen
+## D.I. Allgemeine Bestimmungen[^2]
 
 ###### § 20 Grundsätze
 
@@ -359,7 +361,7 @@ beschliesst:
 
 ###### § 29 Bewilligungspflicht
 
-<sup>1</sup> Die Baubewilligung für eine Abfallanlage wird nur erteilt, wenn in der Region ein Bedürfnis für die Anlage besteht.[^2]
+<sup>1</sup> Die Baubewilligung für eine Abfallanlage wird nur erteilt, wenn in der Region ein Bedürfnis für die Anlage besteht.[^3]
 
 <sup>2</sup> Für die folgenden Anlagen ist eine Betriebsbewilligung der zuständigen Behörde nötig:
 
@@ -561,11 +563,11 @@ beschliesst:
 
 ###### § 52 Strafbestimmungen
 
-<sup>1</sup> Das kantonale Übertretungsstrafgesetz vom 15. Juni 1978[^3] wird wie folgt geändert:
+<sup>1</sup> Das kantonale Übertretungsstrafgesetz vom 15. Juni 1978[^4] wird wie folgt geändert:
 
 ###### § 53 Hochbautengesetz
 
-<sup>1</sup> Das Hochbautengesetz (HBG) vom 11. Mai 1939[^4] wird wie folgt geändert:
+<sup>1</sup> Das Hochbautengesetz (HBG) vom 11. Mai 1939[^5] wird wie folgt geändert:
 
 # H. Schlussbestimmung
 
@@ -573,7 +575,7 @@ beschliesst:
 
 <sup>1</sup> Dieses Gesetz ist zu publizieren und der Gesamtheit der Stimmberechtigten zum Entscheid vorzulegen, falls das «Initiativbegehren zum Schutze der Luft, des Wassers und des Bodens gegen chemische und biologische Verseuchung» nicht zurückgezogen wird. Wird das Initiativbegehren zurückgezogen, so ist das Gesetz erneut zu publizieren und unterliegt danach dem fakultativen Referendum.
 
-<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes, nachdem der Bundesrat die Bestimmungen genehmigt hat, welche nach Art. 37 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983 der Genehmigung unterliegen.[^5]
+<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes, nachdem der Bundesrat die Bestimmungen genehmigt hat, welche nach Art. 37 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983 der Genehmigung unterliegen.[^6]
 
 KB 23.03.1991
 
@@ -601,8 +603,11 @@ KB 23.03.1991
 | 28.11.2010 | 29.11.2010 | § 13 b | totalrevidiert | - |
 | 28.11.2010 | 29.11.2010 | Titel 4. | geändert | - |
 | 28.11.2010 | 29.11.2010 | Titel 5. | geändert | - |
+| 06.04.2011 | 01.01.2014 | § 13 b Abs. 4 | eingefügt | - |
 | 13.06.2011 | 01.07.2011 | § 19c | eingefügt | - |
 | 21.09.2011 | 01.01.2012 | § 19 | totalrevidiert | - |
+| 11.12.2013 | 26.01.2014 | § 17 | Titel geändert | - |
+| 11.12.2013 | 26.01.2014 | § 17 Abs. 1 | geändert | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -616,9 +621,12 @@ KB 23.03.1991
 | § 13 a | 28.11.2010 | 29.11.2010 | totalrevidiert | - |
 | Titel 3. | 28.11.2010 | 29.11.2010 | geändert | - |
 | § 13 b | 28.11.2010 | 29.11.2010 | totalrevidiert | - |
+| § 13 b Abs. 4 | 06.04.2011 | 01.01.2014 | eingefügt | - |
 | Titel 4. | 28.11.2010 | 29.11.2010 | geändert | - |
 | § 14 | 21.10.1998 | 06.12.1998 | eingefügt | - |
 | Titel 5. | 28.11.2010 | 29.11.2010 | geändert | - |
+| § 17 | 11.12.2013 | 26.01.2014 | Titel geändert | - |
+| § 17 Abs. 1 | 11.12.2013 | 26.01.2014 | geändert | - |
 | § 18 Abs. 3 | 07.06.1995 | 23.07.1995 | eingefügt | - |
 | § 19 | 21.09.2011 | 01.01.2012 | totalrevidiert | - |
 | Titel IV. | 09.12.2009 | 24.01.2010 | eingefügt | - |
@@ -632,7 +640,8 @@ KB 23.03.1991
 | § 49 | 07.06.2000 | 01.07.2001 | aufgehoben | - |
 
 [^1]: SR 814.01.
-[^2]: § 29 Abs. 1: Der BR hat diese Bestimmung am 12. 9. 1991 unter dem Vorbehalt genehmigt, dass der Passus «Bedürfnis in der Region» so ausgelegt wird, dass ein solches Bedürfnis auch dann besteht, wenn die zu bewilligende Abfallanlage einem überregionalen oder gesamtschweizerischen Bedürfnis entspricht und der vorgesehene Standort geeignet ist (KtBl 1991 II 366).
-[^3]: SG 253.100. Diese Änderung wird hier nicht abgedruckt.
-[^4]: SG 730.100. Diese Änderungen werden hier nicht abgedruckt.
-[^5]: § 54 Abs. 2: Vom BR genehmigt am 12. 9. 1991; siehe auch Fussnote 19 zu § 29 Abs. 1. Wirksam seit 1. 1. 1992.
+[^2]: Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder -buchstaben.
+[^3]: § 29 Abs. 1: Der BR hat diese Bestimmung am 12. 9. 1991 unter dem Vorbehalt genehmigt, dass der Passus «Bedürfnis in der Region» so ausgelegt wird, dass ein solches Bedürfnis auch dann besteht, wenn die zu bewilligende Abfallanlage einem überregionalen oder gesamtschweizerischen Bedürfnis entspricht und der vorgesehene Standort geeignet ist (KtBl 1991 II 366).
+[^4]: SG 253.100. Diese Änderung wird hier nicht abgedruckt.
+[^5]: SG 730.100. Diese Änderungen werden hier nicht abgedruckt.
+[^6]: § 54 Abs. 2: Vom BR genehmigt am 12. 9. 1991; siehe auch Fussnote 19 zu § 29 Abs. 1. Wirksam seit 1. 1. 1992.
