@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "420.200"
 title: "Kantonales Gesetz über die Berufsbildung"
 lang: "de"
-version: "2009-12-29"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/420.200/versions/2760/show_as_json"
+version: "2014-01-26"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/420.200/versions/3009/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3626"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kantonales Gesetz über die Berufsbildung
 
-Vom 12. September 2007 (Stand 29. Dezember 2009)
+Vom 12. September 2007 (Stand 26. Januar 2014)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -69,7 +69,7 @@ beschliesst:
 
 <sup>2</sup> Der Kanton kann die Schaffung von Berufsbildungsfonds unterstützen.
 
-###### § 5 Berufsbildung- und Fachkommissionen
+###### § 5 Berufsbildungs- und Fachkommissionen
 
 <sup>1</sup> Dem zuständigen Departement stehen in Fragen der Bildung in beruflicher Praxis und an der Berufsfachschule, des Schutzes von Lernenden und der Berufsberatung zwei Kommissionen zur Seite:
 
@@ -373,13 +373,13 @@ Es kann für andere Ausbildungen spezielle Kommissionen bestellen.
 
 <sup>2</sup> Das zuständige Departement entscheidet über Beitragsgesuche. Es kann von sich aus Projekte anregen oder in Auftrag geben.
 
-# IX. Beiträge und Subventionen
+# IX. Ausbildungs- und Staatsbeiträge \*
 
 ###### § 44 Ausbildungsbeiträge
 
 <sup>1</sup> Der Kanton gewährt für die berufliche Grundbildung, die Nachholbildung, die berufsorientierte Weiterbildung und die höhere Berufsbildung Stipendien oder Darlehen im Rahmen des geltenden Gesetzes betreffend Ausbildungsbeiträge.
 
-###### § 45 Kantonssubventionen
+###### § 45 Staatsbeiträge \*
 
 <sup>1</sup> Der Kanton gewährt im Rahmen der zur Verfügung stehenden Kredite und unter Wahrung der in Art. 11 des Bundesgesetzes verankerten Grundsätze Beiträge gemäss den in Art. 53 des Bundesgesetzes festgehaltenen Beitragsleistungen des Bundes. Er kann auch Beiträge für Leistungen gemäss Art. 54 und Art. 55 des Bundesgesetzes gewähren.
 
@@ -391,7 +391,7 @@ Es kann für andere Ausbildungen spezielle Kommissionen bestellen.
 
 <sup>3</sup> Das zuständige Departement kann Beiträge in besonderen Fällen gewähren, Beiträge erhöhen oder die anrechenbaren Kosten speziell festlegen.
 
-<sup>4</sup> Das zuständige Departement kann Kantonsvertreterinnen und -vertreter in die Aufsichtsorgane der vom Kanton subventionierten Bildungs- und Schulinstitutionen delegieren.
+<sup>4</sup> Das zuständige Departement kann Kantonsvertreterinnen und -vertreter in die Aufsichtsorgane der mit Staatsbeiträgen unterstützten Bildungs- und Schulinstitutionen delegieren. \*
 
 <sup>5</sup> Für interkantonale Einrichtungen und Veranstaltungen sowie Massnahmen der interkantonalen Zusammenarbeit wird der Beitrag im Rahmen der Vereinbarungen vom Regierungsrat festgelegt.
 
@@ -470,6 +470,9 @@ KB 15.09.2007
 | 11.11.2009 | 29.12.2009 | § 40e | eingefügt | - |
 | 11.11.2009 | 29.12.2009 | § 45 Abs. 1<sup>bis</sup> | eingefügt | - |
 | 11.11.2009 | 29.12.2009 | § 45 Abs. 1<sup>ter</sup> | eingefügt | - |
+| 11.12.2013 | 26.01.2014 | Titel IX. | geändert | - |
+| 11.12.2013 | 26.01.2014 | § 45 | Titel geändert | - |
+| 11.12.2013 | 26.01.2014 | § 45 Abs. 4 | geändert | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -483,8 +486,11 @@ KB 15.09.2007
 | § 40c | 11.11.2009 | 29.12.2009 | eingefügt | - |
 | § 40d | 11.11.2009 | 29.12.2009 | eingefügt | - |
 | § 40e | 11.11.2009 | 29.12.2009 | eingefügt | - |
+| Titel IX. | 11.12.2013 | 26.01.2014 | geändert | - |
+| § 45 | 11.12.2013 | 26.01.2014 | Titel geändert | - |
 | § 45 Abs. 1<sup>bis</sup> | 11.11.2009 | 29.12.2009 | eingefügt | - |
 | § 45 Abs. 1<sup>ter</sup> | 11.11.2009 | 29.12.2009 | eingefügt | - |
+| § 45 Abs. 4 | 11.12.2013 | 26.01.2014 | geändert | - |
 | § 50 | 14.10.2009 | 29.11.2009 | totalrevidiert | - |
 
 [^1]: SR 412.10.
