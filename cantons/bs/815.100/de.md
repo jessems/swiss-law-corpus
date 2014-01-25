@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "815.100"
 title: "Gesetz betreffend die Tagesbetreuung von Kindern"
 lang: "de"
-version: "2013-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/815.100/versions/2615/show_as_json"
+version: "2014-01-26"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/815.100/versions/3209/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2915"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz betreffend die Tagesbetreuung von Kindern
 
 (Tagesbetreuungsgesetz)
 
-Vom 17. September 2003 (Stand 1. Juli 2013)
+Vom 17. September 2003 (Stand 26. Januar 2014)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -79,57 +79,47 @@ beschliesst folgendes Gesetz:
 
 <sup>2</sup> Weiter können Eltern unterstützt werden, die im Kanton Basel-Stadt Wohnsitz haben.
 
-###### § 6
+###### § 6 \*
 
-<sup>1</sup> Beiträge an subventionierte Trägerschaften und nicht subventionierte Institutionen werden für Kinder bis 14 Jahre gewährt.
+<sup>1</sup> Staatsbeiträge an Trägerschaften mit Leistungsvereinbarungen und Institutionen ohne Leistungsvereinbarungen werden für Kinder bis 14 Jahre gewährt.
 
-<sup>2</sup> Beiträge können ausnahmsweise bis maximal zum Ende der obligatorischen Schulzeit gewährt werden.
+<sup>2</sup> Staatsbeiträge können ausnahmsweise bis maximal zum Ende der obligatorischen Schulzeit gewährt werden.
 
-### b) Subventionen an Trägerschaften
+### b) Staatsbeiträge an Trägerschaften mit Leistungsvereinbarungen \*
 
 ###### § 7
 
-<sup>1</sup> Beiträge können Trägerschaften in der Form von Subventionen zugesprochen werden, wenn:
+<sup>1</sup> Trägerschaften mit Leistungsvereinbarungen können Abgeltungen gewährt werden, wenn: \*
 
-– eine Nachfrage nach ihren Tagesbetreuungsplätzen besteht,
-
-– die Trägerschaft nicht gewinnorientiert arbeitet,
-
-– die Qualität der Betreuung gewährleistet ist,
-
-– die Mindestöffnungszeiten eingehalten werden.
+- a) eine Nachfrage nach ihren Tagesbetreuungsplätzen besteht,
+- b) die Trägerschaft nicht gewinnorientiert arbeitet,
+- c) die Qualität der Betreuung gewährleistet ist,
+- d) die Mindestöffnungszeiten eingehalten werden.
 
 <sup>2</sup> Tages- und Halbtagesheime haben darüber hinaus den Anforderungen insbesondere im Bereich der Integration, Sprachförderung und der Chancengleichheit zwischen den Geschlechtern angemessen Rechnung zu tragen. \*
 
-<sup>3</sup> Zur Förderung des Berufsnachwuchses bilden insbesondere grössere subventionierte Betriebe entsprechende Berufsleute aus.
+<sup>3</sup> Zur Förderung des Berufsnachwuchses bilden insbesondere grössere mit Staatsbeiträgen unterstützte Betriebe entsprechende Berufsleute aus. \*
 
 ###### § 8
 
-<sup>1</sup> Mit den Subventionen vergütet der Kanton den Trägerschaften die anrechenbaren Tageskosten abzüglich der Elternbeiträge. Die Tageskosten berechnen sich auf Grund einer Mindestbelegung und setzen sich aus den vereinbarten Personal-, Sach- und Liegenschaftskosten zusammen.
+<sup>1</sup> Mit den Staatsbeiträgen vergütet der Kanton den Trägerschaften die anrechenbaren Tageskosten abzüglich der Elternbeiträge. Die Tageskosten berechnen sich auf Grund einer Mindestbelegung und setzen sich aus den vereinbarten Personal-, Sach- und Liegenschaftskosten zusammen. \*
 
 <sup>2</sup> Für die Betreuung von behinderten Kindern und Kindern, welche auf Grund des Gesetzes betreffend kantonale Jugendhilfe vom 17. Oktober 1984 aufgenommen werden, können die Beiträge gemäss Abs. 1 angemessen erhöht werden.
 
-###### § 9 Ergänzende Beiträge für Kinder in nicht subventionierten Institutionen
+###### § 9 Ergänzende Staatsbeiträge für Kinder in Institutionen ohne Leistungsvereinbarungen \*
 
-<sup>1</sup> Eltern kann für die Betreuung ihrer Kinder in einer nicht subventionierten Institution eine finanzielle Unterstützung in der Form von ergänzenden Beiträgen zugesprochen werden, wenn:
+<sup>1</sup> Eltern kann für die Betreuung ihrer Kinder in einer Institution ohne Leistungsvereinbarung eine finanzielle Unterstützung in der Form von ergänzenden Staatsbeiträgen zugesprochen werden, wenn: \*
 
-– die Institution über eine Bewilligung verfügt,
+- a) die Institution über eine Bewilligung verfügt,
+- b) sie nicht gewinnorientiert arbeitet,
+- c) sie über eine transparente Rechnungslegung verfügt,
+- d) die Lohnansätze nicht höher sind als die kantonalen Ansätze,
+- e) die Eltern nicht in der Lage sind, den Elternbeitrag zu entrichten,
+- f) eine Platzierungsindikation gegeben ist (z.B. Erwerbstätigkeit der Eltern, Indikation gemäss dem Gesetz betreffend kantonale Jugendhilfe vom 17. Oktober 1984),
+- g) die Qualität der Betreuung gewährleistet ist,
+- h) die Mindestöffnungszeiten eingehalten werden.
 
-– sie nicht gewinnorientiert arbeitet,
-
-– sie über eine transparente Rechnungslegung verfügt,
-
-– die Lohnansätze nicht höher sind als die kantonalen Ansätze,
-
-– die Eltern nicht in der Lage sind, den Elternbeitrag zu entrichten,
-
-– eine Platzierungsindikation gegeben ist (z. B. Erwerbstätigkeit der Eltern, Indikation gemäss dem Gesetz betreffend kantonale Jugendhilfe vom 17. Oktober 1984),
-
-– die Qualität der Betreuung gewährleistet ist,
-
-– die Mindestöffnungszeiten eingehalten werden.
-
-<sup>2</sup> Die Höhe der ergänzenden Beiträge richtet sich nach den Einkommens- und Vermögensverhältnissen der Eltern und sie betragen maximal 80% der durchschnittlichen Tageskosten subventionierter Tagesbetreuungsplätze. \*
+<sup>2</sup> Die Höhe der ergänzenden Beiträge richtet sich nach den Einkommens- und Vermögensverhältnissen der Eltern und sie beträgt maximal 80% der durchschnittlichen Tageskosten von Tagesbetreuungsplätzen in Institutionen mit Leistungsvereinbarungen. \*
 
 <sup>3</sup> Die ergänzenden Beiträge werden direkt der betreffenden Institution ausgerichtet.
 
@@ -145,13 +135,13 @@ beschliesst folgendes Gesetz:
 
 <sup>1</sup> Betreuen Eltern, die aus finanziellen Gründen auf eine ausserhäusliche Erwerbstätigkeit angewiesen wären, ihre noch nicht schulpflichtigen Kinder selber, können ihnen auf Antrag hin Beiträge gewährt werden.
 
-<sup>2</sup> Die Höhe der Direktunterstützung richtet sich nach den Einkommens- und Vermögensverhältnissen. Sie entspricht höchstens dem Betrag, der für die Betreuung an einem nicht subventionierten Tagesbetreuungsplatz aufgewendet werden müsste.
+<sup>2</sup> Die Höhe der Direktunterstützung richtet sich nach den Einkommens- und Vermögensverhältnissen. Sie entspricht höchstens dem Betrag, der für die Betreuung an einem Tagesbetreuungsplatz in Institutionen ohne Leistungsvereinbarungen aufgewendet werden müsste. \*
 
 ## 2. Finanzierung durch die Eltern
 
 ###### § 11
 
-<sup>1</sup> Für öffentliche und subventionierte Tagesbetreuungsplätze richten sich die Beiträge der Eltern nach den Einkommens- und Vermögensverhältnissen. In Härtefällen kann der Elternbeitrag angemessen reduziert werden.
+<sup>1</sup> Für Tagesbetreuungsplätze in Institutionen mit und ohne Leistungsvereinbarungen richten sich die Beiträge der Eltern nach den Einkommens- und Vermögensverhältnissen. In Härtefällen kann der Elternbeitrag angemessen reduziert werden. \*
 
 <sup>2</sup> Das zuständige Departement bezeichnet die für die Berechnungen und das Inkasso der Elternbeiträge zuständigen Stellen.
 
@@ -225,7 +215,16 @@ KB 20.09.2001
 | 19.05.2010 | 01.08.2011 | § 4 Abs. 5 | geändert | - |
 | 19.05.2010 | 01.08.2011 | § 7 Abs. 2 | geändert | - |
 | 19.05.2010 | 04.07.2010 | § 9a | eingefügt | - |
-| 15.05.2013 | 01.07.2013 | § 9 Abs. 2 | geändert | - |
+| 11.12.2013 | 26.01.2014 | § 6 | totalrevidiert | - |
+| 11.12.2013 | 26.01.2014 | Titel b) | geändert | - |
+| 11.12.2013 | 26.01.2014 | § 7 Abs. 1 | geändert | - |
+| 11.12.2013 | 26.01.2014 | § 7 Abs. 3 | geändert | - |
+| 11.12.2013 | 26.01.2014 | § 8 Abs. 1 | geändert | - |
+| 11.12.2013 | 26.01.2014 | § 9 | Titel geändert | - |
+| 11.12.2013 | 26.01.2014 | § 9 Abs. 1 | geändert | - |
+| 11.12.2013 | 26.01.2014 | § 10 Abs. 2 | geändert | - |
+| 11.12.2013 | 26.01.2014 | § 11 Abs. 1 | geändert | - |
+| 12.02.2014 | 26.01.2014 | § 9 Abs. 2 | geändert | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -237,9 +236,18 @@ KB 20.09.2001
 | § 4 Abs. 2 | 15.11.2006 | 31.12.2006 | eingefügt | - |
 | § 4 Abs. 3 | 19.05.2010 | 01.08.2011 | geändert | - |
 | § 4 Abs. 5 | 19.05.2010 | 01.08.2011 | geändert | - |
+| § 6 | 11.12.2013 | 26.01.2014 | totalrevidiert | - |
+| Titel b) | 11.12.2013 | 26.01.2014 | geändert | - |
+| § 7 Abs. 1 | 11.12.2013 | 26.01.2014 | geändert | - |
 | § 7 Abs. 2 | 19.05.2010 | 01.08.2011 | geändert | - |
-| § 9 Abs. 2 | 15.05.2013 | 01.07.2013 | geändert | - |
+| § 7 Abs. 3 | 11.12.2013 | 26.01.2014 | geändert | - |
+| § 8 Abs. 1 | 11.12.2013 | 26.01.2014 | geändert | - |
+| § 9 | 11.12.2013 | 26.01.2014 | Titel geändert | - |
+| § 9 Abs. 1 | 11.12.2013 | 26.01.2014 | geändert | - |
+| § 9 Abs. 2 | 12.02.2014 | 26.01.2014 | geändert | - |
 | § 9a | 19.05.2010 | 04.07.2010 | eingefügt | - |
+| § 10 Abs. 2 | 11.12.2013 | 26.01.2014 | geändert | - |
+| § 11 Abs. 1 | 11.12.2013 | 26.01.2014 | geändert | - |
 | § 11 Abs. 3 | 25.06.2008 | 01.01.2009 | eingefügt | - |
 | § 15 | 25.06.2008 | 01.01.2009 | totalrevidiert | - |
 
