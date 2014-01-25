@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.100"
 title: "Energiegesetz"
 lang: "de"
-version: "2012-04-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/772.100/versions/2202/show_as_json"
+version: "2014-01-26"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/772.100/versions/2845/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3685"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Energiegesetz
 
 (EnG)
 
-Vom 9. September 1998 (Stand 1. April 2012)
+Vom 9. September 1998 (Stand 26. Januar 2014)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -159,7 +159,7 @@ beschliesst:
 
 <sup>1</sup> Der Beitrag wird reduziert oder ganz verweigert, wenn der Wirkungsgrad der Energienutzung bei dem vom Vorhaben betroffenen Objekt unzureichend ist.
 
-<sup>2</sup> Kumulierungen von Subventionen nach § 6 Abs. 3 und § 14 Abs. 1 dürfen nur bis zur Grenze der Wirtschaftlichkeit erfolgen.
+<sup>2</sup> Kumulierungen von Staatsbeiträgen nach § 6 Abs. 3 und § 14 Abs. 1 dürfen nur bis zur Grenze der Wirtschaftlichkeit erfolgen. \*
 
 <sup>3</sup> Ohnehin wirtschaftliche Massnahmen sind nicht beitragsberechtigt. Vorbehalten bleiben Markthindernisse, wie etwa die Miet-/Vermietproblematik gemäss § 10 Abs. 2, Sparaktionen oder ungenügende Information.
 
@@ -354,6 +354,7 @@ KB 26.09.1998
 | 14.01.2009 | 01.03.2009 | § 16 Abs. 1 | eingefügt | - |
 | 11.02.2009 | 01.01.2010 | § 7 Abs. 4 | geändert | - |
 | 14.03.2012 | 29.04.2012 | § 16 Abs. 3 | geändert | - |
+| 11.12.2013 | 26.01.2014 | § 15 Abs. 2 | geändert | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -373,6 +374,7 @@ KB 26.09.1998
 | § 13 Abs. 1 | 14.01.2009 | 01.03.2009 | eingefügt | - |
 | § 13 Abs. 3 | 14.01.2009 | 01.03.2009 | geändert | - |
 | § 14 Abs. 1 | 14.01.2009 | 01.03.2009 | eingefügt | - |
+| § 15 Abs. 2 | 11.12.2013 | 26.01.2014 | geändert | - |
 | § 15 Abs. 4 | 07.01.2004 | 22.02.2004 | eingefügt | - |
 | § 16 Abs. 1 | 14.01.2009 | 01.03.2009 | eingefügt | - |
 | § 16 Abs. 3 | 14.03.2012 | 29.04.2012 | geändert | - |
