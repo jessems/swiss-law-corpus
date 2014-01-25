@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "491.100"
 title: "Gesetz betreffend Ausbildungsbeiträge"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/491.100/versions/2374/show_as_json"
+version: "2014-01-26"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/491.100/versions/2838/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3505"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz betreffend Ausbildungsbeiträge[^1]
 
-Vom 12. Oktober 1967 (Stand 1. Januar 2013)
+Vom 12. Oktober 1967 (Stand 26. Januar 2014)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -140,11 +140,11 @@ auf den Antrag seiner Kommission, beschliesst in Ausführung der §§ 11 und 12 
 
 <sup>5</sup> Die Kommission bemüht sich um die Koordination der verschiedenen Stipendienquellen. \*
 
-###### § 18 \* Beiträge zum Stipendienfonds
+###### § 18 Beiträge zum Stipendienfonds
 
-<sup>1</sup> Die Kommission für Ausbildungsbeiträge kann jährlich Beiträge festsetzen an Stipendienfonds staatlicher oder staatlich subventionierter Lehranstalten, die der beruflichen Ausbildung dienen, für die Gewährung von Stipendien in Härtefällen.
+<sup>1</sup> Die Kommission für Ausbildungsbeiträge kann jährlich Beiträge festsetzen an Stipendienfonds staatlicher oder mit Staatsbeiträgen unterstützter Lehranstalten, die der beruflichen Ausbildung dienen, für die Gewährung von Stipendien in Härtefällen. \*
 
-<sup>2</sup> Die betreffenden Fondsinstanzen haben jährlich dem Amt für Ausbildungsbeiträge nach dessen Weisungen eine Zusammenstellung über die aus diesen Zuschüssen ausgerichteten Stipendien vorzulegen.
+<sup>2</sup> Die betreffenden Fondsinstanzen haben jährlich dem Amt für Ausbildungsbeiträge nach dessen Weisungen eine Zusammenstellung über die aus diesen Zuschüssen ausgerichteten Stipendien vorzulegen. \*
 
 ###### § 19 \* Aufgaben des Amtes für Ausbildungsbeiträge
 
@@ -212,7 +212,7 @@ KB 14.10.1967
 | 08.01.1981 | *keine Angabe* | § 8 Abs. 4 | geändert | - |
 | 08.01.1981 | *keine Angabe* | § 8 Abs. 5 | eingefügt | - |
 | 08.01.1981 | *keine Angabe* | § 17 Abs. 5 | eingefügt | - |
-| 08.01.1981 | *keine Angabe* | § 18 | totalrevidiert | - |
+| 08.01.1981 | *keine Angabe* | § 18 Abs. 2 | geändert | - |
 | 08.01.1981 | *keine Angabe* | § 22 | totalrevidiert | - |
 | 08.01.1981 | *keine Angabe* | § 24a | eingefügt | - |
 | 15.09.1983 | 30.10.1983 | § 17 Abs. 3 | geändert | - |
@@ -221,6 +221,7 @@ KB 14.10.1967
 | 26.08.2003 | 01.01.2004 | § 19 | totalrevidiert | - |
 | 23.06.2004 | 08.08.2004 | § 4 Abs. 1, lit. 3. | geändert | - |
 | 12.09.2012 | 01.01.2013 | § 4 Abs. 1, lit. 1.1. | geändert | - |
+| 11.12.2013 | 26.01.2014 | § 18 Abs. 1 | geändert | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -243,7 +244,8 @@ KB 14.10.1967
 | § 14 Abs. 1 | 26.08.2003 | 01.01.2004 | geändert | - |
 | § 17 Abs. 3 | 15.09.1983 | 30.10.1983 | geändert | - |
 | § 17 Abs. 5 | 08.01.1981 | *keine Angabe* | eingefügt | - |
-| § 18 | 08.01.1981 | *keine Angabe* | totalrevidiert | - |
+| § 18 Abs. 1 | 11.12.2013 | 26.01.2014 | geändert | - |
+| § 18 Abs. 2 | 08.01.1981 | *keine Angabe* | geändert | - |
 | § 19 | 26.08.2003 | 01.01.2004 | totalrevidiert | - |
 | § 21 | 22.04.1976 | *keine Angabe* | totalrevidiert | - |
 | § 22 | 08.01.1981 | *keine Angabe* | totalrevidiert | - |
