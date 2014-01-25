@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "780.100"
 title: "Umweltschutzgesetz Basel-Stadt"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/19610/de"
+version: "2014-01-26"
+source: "https://www.lexfind.ch/tolv/19617/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4538"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Umweltschutzgesetz
 780.100
 
 Umweltschutzgesetz Basel-Stadt (USG BS)
-Vom 13. März 1991 (Stand 1. Januar 2012)
+Vom 13. März 1991 (Stand 26. Januar 2014)
 Der Grosse Rat des Kantons Basel-Stadt,
 gestützt auf das Bundesgesetz über den Umweltschutz vom 7. Oktober 1983 1), auf Antrag seiner Kommission,
 beschliesst:
@@ -46,9 +46,8 @@ Spezialgesetzen.
 1
 
 § 3.
-Der Kanton arbeitet im Umweltbereich mit den Landgemeinden sowie den Nachbarkantonen und dem angrenzenden Ausland
-zusammen. Er informiert die Landgemeinden und die Nachbarn über
-sie betreffende Angelegenheiten und sorgt wenn nötig für die Koordination.
+Der Kanton arbeitet im Umweltbereich mit den Landgemeinden sowie den Nachbarkantonen und dem angrenzenden Ausland zusammen. Er informiert die Landgemeinden und die Nachbarn über sie
+betreffende Angelegenheiten und sorgt wenn nötig für die Koordination.
 2
 Der Kanton kann auch private und gemischtwirtschaftliche Projekte,
 Anlagen und Aktionen, die dem Umweltschutz dienen und im kantonalen Interesse stehen, fördern, unterstützen oder sich daran beteiligen.
@@ -87,15 +86,14 @@ Der Kanton führt ein Verzeichnis aller Anlagen und Lager, die bei
 Störfällen den Menschen oder seine natürliche Umwelt schwer schädigen können. Die Eintragungspflicht wird von der zuständigen Behörde verfügt.
 2
 Die Inhaberinnen und Inhaber der Anlagen und der Lager müssen
-der zuständigen Behörde sämtliche Angaben liefern, die für die Erstellung des Verzeichnisses nötig sind. Sie müssen Veränderungen,
-die zu einer Anpassung des Verzeichnisses führen, umgehend melden.
+der zuständigen Behörde sämtliche Angaben liefern, die für die Erstellung des Verzeichnisses nötig sind. Sie müssen Veränderungen, die
+zu einer Anpassung des Verzeichnisses führen, umgehend melden.
 3
 Der Kanton informiert die benachbarten Gebietskörperschaften
 über Aspekte, die im Störfall eine Rolle spielen.
 4
 Wer ein schützenswertes persönliches Interesse an der Einsichtnahme nachweisen kann, erhält Einblick in denjenigen Auszug der Liste
-der im Verzeichnis enthaltenen Anlagen und Lager, für den das
-schützenswerte persönliche Interesse gegeben ist.
+der im Verzeichnis enthaltenen Anlagen und Lager, für den das schützenswerte persönliche Interesse gegeben ist.
 1
 
 C. Immissionsschutz
@@ -108,8 +106,7 @@ Gewerbliche und industrielle Anlagen, die Luftverunreinigungen
 grösseren Ausmasses verursachen, sowie Feuerungsanlagen mit bedeutender Leistung müssen, sofern sie nicht in einem anderen Bewilligungsverfahren gemeldet sind, der zuständigen Behörde gemeldet
 werden, wenn:
 a)
-sie neu oder nach einer wesentlichen Änderung in Betrieb
-genommen werden;
+sie neu oder nach einer wesentlichen Änderung in Betrieb genommen werden;
 b)
 ein neues oder geändertes Verfahren eingeführt wird, das wesentliche Änderungen der Luftverunreinigungen zur Folge
 hat.
@@ -286,7 +283,8 @@ Der Kanton kann Beiträge an Schallschutzmassnahmen an Gebäuden gewähren, wenn
 1
 
 § 11: Beschlüsse der Kantons- und Gemeindebehörden betreffend Zuordnung von Lärmempfindlichkeitsstufen werden in der SG nicht abgedruckt.
-Sie können beim Hochbau- und Planungsamt bzw. bei den zuständigen Ge meindeverwaltungen eingesehen werden.
+Sie können beim Hochbau- und Planungsamt bzw. bei den zuständigen
+Gemeindeverwaltungen eingesehen werden.
 3)
 § 12 Abs. 4 beigefügt durch GRB vom 15. 12. 2004 (wirksam seit 30. 1. 2005;
 Ratschlag Nr. 9380).
@@ -329,7 +327,7 @@ Er unterscheidet dabei nach Strassenkategorien.
 2. Titel in der Fassung des GRB vom 23. 6. 2010, angenommen in der Volksabstimmung vom 28. 11. 2010 (wirksam seit 29. 11. 2010; Geschäftsnr.
 08.2004).
 7)
-§ 13a in der Fassung des GRB vom 23. 6. 2010, angenommen in der Volksabstimmung vom 28. 11. 2010 (wirksam seit 29. 11. 2010; Geschäftsnr. 08.2004).
+§ 13a in der Fassung des GRB vom 23. 6. 2010, angenommen in der Volksab stimmung vom 28. 11. 2010 (wirksam seit 29. 11. 2010; Geschäftsnr. 08.2004).
 4)
 
 6
@@ -340,23 +338,24 @@ Umweltschutzgesetz
 
 3. Massnahmen 8)
 § 13 b. 9)
-Der Kanton und die Gemeinden Bettingen und Riehen treffen
-Massnahmen, um den Anteil der umweltfreundlichen Verkehrsmittel
-am gesamten Verkehrsvolumen zu erhöhen.
+Der Kanton und die Gemeinden Bettingen und Riehen treffen Massnahmen, um den Anteil der umweltfreundlichen Verkehrsmittel am
+gesamten Verkehrsvolumen zu erhöhen.
 2
-Sie treffen Massnahmen zur Kanalisierung, Verminderung und Beruhigung des privaten Motorfahrzeugverkehrs. Wird die Kapazität
-des Hochleistungsstrassennetzes auf Kantonsgebiet erhöht, ergreift
-der Kanton Massnahmen, um das übrige Strassennetz im Gegenzug
-dauerhaft von Verkehr zu entlasten.
+Sie treffen Massnahmen zur Kanalisierung, Verminderung und Beruhigung des privaten Motorfahrzeugverkehrs. Wird die Kapazität des
+Hochleistungsstrassennetzes auf Kantonsgebiet erhöht, ergreift der
+Kanton Massnahmen, um das übrige Strassennetz im Gegenzug dauerhaft von Verkehr zu entlasten.
 3
 Der Kanton und die Gemeinden Bettingen und Riehen sorgen durch
 bauliche, betriebliche, verkehrslenkende oder -beschränkende Massnahmen dafür, dass Fussgängerinnen und Fussgänger sowie der nicht
 motorisierte und der öffentliche Verkehr gegenüber dem privaten
 Motorfahrzeugverkehr bevorzugt und vor vermeidbaren Behinderungen und Gefährdungen geschützt werden.
+4
+Die vom Bund dem Kanton Basel-Stadt jährlich überwiesenen
+kantonalen LSVA-Anteile sind vollumfänglich für Massnahmen gemäss den Abs. 1 und 3 zu verwenden. 10)
 1
 
-4. Rollender privater Motorfahrzeugverkehr 10)
-§ 14. 11)
+4. Rollender privater Motorfahrzeugverkehr 11)
+§ 14. 12)
 
 Schutz der Wohngebiete
 
@@ -375,11 +374,13 @@ Bundesrechts abweichende Zonenhöchstgeschwindigkeiten vorsehen.
 3. Titel in der Fassung des GRB vom 23. 6. 2010, angenommen in der Volksabstimmung vom 28. 11. 2010 (wirksam seit 29. 11. 2010; Geschäftsnr.
 08.2004).
 9)
-§ 13b in der Fassung des GRB vom 23. 6. 2010, angenommen in der Volksab stimmung vom 28. 11. 2010 (wirksam seit 29. 11. 2010; Geschäftsnr. 08.2004).
+§ 13b in der Fassung des GRB vom 23. 6. 2010, angenommen in der Volksabstimmung vom 28. 11. 2010 (wirksam seit 29. 11. 2010; Geschäftsnr. 08.2004).
 10)
+§ 13b Abs. 4 beigefügt durch RRB vom 6. 4. 2011 (wirksam seit 1. 1. 2014, pu bliziert am 9. 4. 2011; Geschaftsnr. 10.1906).
+11)
 4. Titel in der Fassung des GRB vom 23. 6. 2010, angenommen in der Volksabstimmung vom 28. 11. 2010 (wirksam seit 29. 11. 2010; Geschäftsnr.
 08.2004).
-11)
+12)
 § 14: Abs. 2 in der Fassung des GRB vom 21. 10. 1998 (wirksam seit 6. 12.
 1998); Abs. 3 beigefügt durch denselben GRB.
 8)
@@ -399,7 +400,7 @@ eingehalten werden.
 Die zuständigen Behörden sorgen dafür, dass die betroffene Bevölkerung bei der Planung solcher Massnahmen in geeigneter Weise mitwirken kann.
 1
 
-5. Ruhender privater Motorfahrzeugverkehr 12)
+5. Ruhender privater Motorfahrzeugverkehr 13)
 § 16.
 
 Parkplätze auf öffentlichem Grund
@@ -413,7 +414,8 @@ Das zeitlich unbeschränkte Parkieren privater Motorfahrzeuge auf
 Die Beachtung von Parkverboten ist durch bauliche Massnahmen zu
 unterstützen, soweit dadurch:
 a)
-Fussgängerinnen, Fussgänger, Radfahrerinnen und Radfahrer nicht behindert werden;
+Fussgängerinnen, Fussgänger, Radfahrerinnen und Radfahrer
+nicht behindert werden;
 b)
 der Güterumschlag nicht übermässig erschwert wird;
 c)
@@ -426,34 +428,41 @@ Die zuständigen Behörden sorgen dafür, dass die betroffene Bevölkerung bei d
 
 § 17.
 
-Subventionierung von Autoparkgaragen
+Finanzielle Unterstützung von Autoparkgaragen 14)
 
-Jede Subventionierung des Baus und Betriebs von Autoparkgaragen
-durch den Kanton oder die Landgemeinden ist verboten.
+Jede finanzielle Unterstützung des Baus und Betriebs von Autoparkgaragen durch den Kanton oder die Gemeinden Bettingen oder Riehen ist verboten. 15)
 2
 Dieses Verbot gilt nicht für:
 a)
 Park-and-Ride-Anlagen nach § 19;
 b)
-Quartierparkgaragen, welche ausschliesslich Anwohnerinnen, Anwohnern und gleichermassen Betroffenen zur Verfügung stehen, sofern nach deren Erstellung an anderen Orten
-gleich viele Parkplätze aufgehoben werden.
-3
-Der Regierungsrat kann Ausnahmen von der Kompensationspflicht
-gemäss Abs. 2 lit. b in jenen Quartieren bewilligen, in denen der Mangel an Privatparkplätzen ausgewiesen ist.
+Quartierparkgaragen, welche ausschliesslich Anwohnerinnen,
+Anwohnern und gleichermassen Betroffenen zur Verfügung
+stehen, sofern nach deren Erstellung an anderen Orten gleich
+viele Parkplätze aufgehoben werden.
 1
-
-12)
-
-8
 
 5. Titel in der Fassung des GRB vom 23. 6. 2010, angenommen in der Volksabstimmung vom 28. 11. 2010 (wirksam seit 29. 11. 2010; Geschäftsnr.
 08.2004).
+14)
+§ 17 Titel in der Fassung von § 23 Ziff. 10 des Staatsbeitragsgesetzes vom 11.
+12. 2013 (wirksam seit 26. 1. 2014; Geschäftsnr. 11.1792).
+15)
+§ 17 Abs. 1 in der Fassung von § 23 Ziff. 10 des Staatsbeitragsgesetzes vom 11.
+12. 2013 (wirksam seit 26. 1. 2014; Geschäftsnr. 11.1792).
+13)
+
+8
 
 Umweltschutzgesetz
 
-§ 18.
-
 780.100
+
+Der Regierungsrat kann Ausnahmen von der Kompensationspflicht
+gemäss Abs. 2 lit. b in jenen Quartieren bewilligen, in denen der Mangel an Privatparkplätzen ausgewiesen ist.
+3
+
+§ 18.
 
 Parkieren von Motorfahrzeugen auf Staatsarealen
 
@@ -464,8 +473,7 @@ b)
 Fahrzeuge, deren Benützerinnen und Benützer über eine entsprechende Bewilligung der Vorsteherin oder des Vorstehers
 des zuständigen Departements verfügen;
 c)
-Besucherfahrzeuge auf entsprechend gekennzeichneten
-Parkplätzen.
+Besucherfahrzeuge auf entsprechend gekennzeichneten Parkplätzen.
 2
 Eine Bewilligung nach Abs. 1 lit. b kann nur erteilt werden:
 a)
@@ -477,8 +485,10 @@ c)
 für Solarfahrzeuge;
 d)
 für Privatfahrzeuge von Schichtarbeiterinnen und -arbeitern,
-die zum Zeitpunkt ihres Arbeitsantritts oder -endes den Arbeitsweg nachweislich nur mit einem privaten Motorfahrzeug
-auf zumutbare Art und Weise zurücklegen können;
+die zum Zeitpunkt ihres Arbeitsantritts oder -endes den
+Arbeitsweg nachweislich nur mit einem privaten
+Motorfahrzeug auf zumutbare Art und Weise zurücklegen
+können;
 e)
 für Privatfahrzeuge von Mitarbeiterinnen und Mitarbeitern,
 die sich mit anderen zu einem Car-Pool von mindestens zwei
@@ -488,31 +498,26 @@ für Privatfahrzeuge von Mitarbeiterinnen und Mitarbeitern,
 deren Wohnung sich auf dem fraglichen Areal befindet.
 3
 Die zuständige Behörde erhebt von den Benützerinnen und Benützern mit Bewilligung gemäss Abs. 2 lit. e ein Entgelt. Entgelte können
-ebenfalls erhoben werden von Benützerinnen und Benützern mit Bewilligung gemäss Abs. 2 lit. c, d und f. 13)
+ebenfalls erhoben werden von Benützerinnen und Benützern mit Bewilligung gemäss Abs. 2 lit. c, d und f. 16)
 1
 
-§ 19. 14)
+§ 19. 17)
 
 Park-and-Ride-Anlagen
 
 Park-and-Ride-Anlagen im Sinne dieses Gesetzes sind Parkgaragen
 oder Parkplatzanlagen für motorisierte Privatfahrzeuge oder für Velos, welche aufgrund ihres Standortes in der Nähe von geeigneten
-Haltestellen öffentlicher Verkehrsmittel vor allem den Fahrgästen
-dieser Verkehrsmittel dienen.
-2
-Der Kanton fördert aktiv die Erstellung von Park-and-Ride-Anlagen
-in Verbindung mit dem nationalen oder internationalen Eisenbahnnetz oder mit peripheren Stationen öffentlicher Nahverkehrsmittel.
-Er fördert ferner die Bereitstellung zusätzlicher Abstellflächen, die
-während Messen und anderer ausserordentlicher Anlässe als Parkand-Ride-Anlagen benützt werden können.
+Haltestellen öffentlicher Verkehrsmittel vor allem den Fahrgästen dieser Verkehrsmittel dienen.
 1
 
-13)
+16)
 
-14)
+17)
 
 § 18 Abs. 3: Zweiter Satz beigefügt durch GRB vom 7. 6. 1995 (wirksam seit
 23. 7. 1995).
-§ 19 in der Fassung des GRB vom 21. 9. 2011 (wirksam seit 1. 1. 2012; Geschäftsnr. 10.0492).
+§ 19 in der Fassung des GRB vom 21. 9. 2011 (wirksam seit 1. 1. 2012; Ge schäftsnr. 10.0492. Gegenvorschlag zur Volksinitiative "Ja zu regionalen
+Park-and-Ride-Anlagen").
 
 9
 
@@ -520,33 +525,39 @@ während Messen und anderer ausserordentlicher Anlässe als Parkand-Ride-Anlagen
 
 Umweltschutz
 
+Der Kanton fördert aktiv die Erstellung von Park-and-Ride-Anlagen
+in Verbindung mit dem nationalen oder internationalen Eisenbahnnetz oder mit peripheren Stationen öffentlicher Nahverkehrsmittel. Er
+fördert ferner die Bereitstellung zusätzlicher Abstellflächen, die während Messen und anderer ausserordentlicher Anlässe als Park-andRide-Anlagen benützt werden können.
+3
 In Zusammenarbeit mit den Nachbarkantonen sowie den elsässischen und badischen Behörden fördert der Kanton mit geeigneten
 Mitteln auch ausserhalb des Kantonsgebietes die Erstellung von Parkand-Ride-Anlagen, die geeignet sind, für Fahrten von auswärts ins
-Kantonsgebiet den Modalsplit zugunsten des öffentlichen Verkehrs
-zu verbessern.
+Kantonsgebiet den Modalsplit zugunsten des öffentlichen Verkehrs zu
+verbessern.
 4
 Der Kanton setzt sich ein für eine Gestaltung der Parkgebühren,
 welche die Attraktivität der Park-and-Ride-Anlagen insbesondere für
 die Pendlerinnen und Pendler mit Arbeitsplatz in Basel sicherstellt.
 Einzelheiten werden auf dem Verordnungswege geregelt.
 5
-Mit 80% der Bruttoeinnahmen der Pendlerparkkarten und der Besucherparkkarten wird ein Fonds gespiesen, aus dessen Mitteln Parkierungsanlagen und Massnahmen zugunsten eines umweltverträglichen Pendlerverkehrs mitfinanziert werden können. Einzelheiten
-werden auf dem Verordnungswege geregelt. Der Grosse Rat kann zusätzliche Mittel für diesen Fonds bewilligen.
-3
+Mit 80% der Bruttoeinnahmen der Pendlerparkkarten und der Besucherparkkarten wird ein Fonds gespiesen, aus dessen Mitteln Parkierungsanlagen und Massnahmen zugunsten eines umweltverträglichen
+Pendlerverkehrs mitfinanziert werden können. Einzelheiten werden
+auf dem Verordnungswege geregelt. Der Grosse Rat kann zusätzliche
+Mittel für diesen Fonds bewilligen.
+2
 
-IV. Nichtionisierende Strahlung 15)
-§ 19 a. 16)
+IV. Nichtionisierende Strahlung 18)
+§ 19 a. 19)
 
 Kontrolle von Sendeanlagen
 
 Die Behörde überwacht die Einhaltung der Emissionsbegrenzungen
-durch Stichprobenkontrollen. Sie führt dazu Messungen oder Inspektionen durch oder lässt solche durchführen. Sie berücksichtigt dabei
-in erster Linie Anlagen, die bei der Abnahmemessung den Anlagegrenzwert zu 80% oder mehr ausgeschöpft haben.
+durch Stichprobenkontrollen. Sie führt dazu Messungen oder Inspektionen durch oder lässt solche durchführen. Sie berücksichtigt dabei in
+erster Linie Anlagen, die bei der Abnahmemessung den Anlagegrenzwert zu 80% oder mehr ausgeschöpft haben.
 2
 Die Kosten für die Kontrollen sind vom Inhaber oder von der Inhaberin einer Anlage zu tragen.
 1
 
-§ 19 b. 17)
+§ 19 b. 20)
 
 Immissionsüberwachung durch den Kanton
 
@@ -555,7 +566,21 @@ der Immissionen nichtionisierender Strahlung. Sie führt dazu Messungen und Ausb
 Rat jährlich darüber.
 1
 
-§ 19c. 18)
+Titel IV. eingefügt durch GRB vom 9. 12. 2009 (wirksam seit 24. 1. 2010; Rat schlag Nr. 08.1550.01, Kommissionsbericht Nr. 08.1550.02).
+§ 19a eingefügt durch GRB vom 9. 12. 2009 (wirksam seit 24. 1. 2010; Ratschlag Nr. 08.1550.01, Kommissionsbericht Nr. 08.1550.02).
+20)
+§ 19b eingefügt durch GRB vom 9. 12. 2009 (wirksam seit 24. 1. 2010; Rat schlag Nr. 08.1550.01, Kommissionsbericht Nr. 08.1550.02).
+18)
+
+19)
+
+10
+
+Umweltschutzgesetz
+
+§ 19c. 21)
+
+780.100
 
 Gesundheitsschutz
 
@@ -563,31 +588,14 @@ Der Kanton wirkt im Rahmen seiner Möglichkeiten auf eine optimale Koordination 
 Gesundheitsschutzes möglichst gering zu halten.
 1
 
-Titel IV. eingefügt durch GRB vom 9. 12. 2009 (wirksam seit 24. 1. 2010;
-Ratschlag Nr. 08.1550.01, Kommissionsbericht Nr. 08.1550.02).
-16)
-§ 19a eingefügt durch GRB vom 9. 12. 2009 (wirksam seit 24. 1. 2010; Ratschlag Nr. 08.1550.01, Kommissionsbericht Nr. 08.1550.02).
-17)
-§ 19b eingefügt durch GRB vom 9. 12. 2009 (wirksam seit 24. 1. 2010; Ratschlag Nr. 08.1550.01, Kommissionsbericht Nr. 08.1550.02).
-18)
-§ 19c samt Titel eingefügt durch GRB vom 9. 12. 2009, angenommen in der
-Volksabstimmung vom 13. 6. 2011 (wirksam seit 1. 7. 2011; Geschäftsnr.
-07.1138).
-15)
-
-10
-
-Umweltschutzgesetz
-
-780.100
-
 D. Abfälle
-D.I. Allgemeine Bestimmungen
+D.I. Allgemeine Bestimmungen 22)
 § 20.
 
 Grundsätze
 
 Abfälle sollen möglichst vermieden werden.
+2
 Verschiedene Abfallarten sollen nicht miteinander vermischt werden.
 3
 Wiederverwertbare Abfälle sollen umweltverträglich verwertet werden.
@@ -595,7 +603,6 @@ Wiederverwertbare Abfälle sollen umweltverträglich verwertet werden.
 Nicht wiederverwertbare Abfälle müssen umweltverträglich beseitigt
 werden.
 1
-2
 
 § 21.
 
@@ -611,9 +618,9 @@ D.II. Beseitigung der Abfälle
 
 Wiederverwertung der Siedlungsabfälle
 
-Wer Abfälle produziert, deren Wiederverwertung sinnvoll ist, darf
-sie nicht mit dem übrigen Siedlungsabfall vermischen, sondern muss
-sie einer Wiederverwertung zuführen.
+Wer Abfälle produziert, deren Wiederverwertung sinnvoll ist, darf sie
+nicht mit dem übrigen Siedlungsabfall vermischen, sondern muss sie
+einer Wiederverwertung zuführen.
 2
 Kompostierbare Abfälle sollen möglichst dezentral kompostiert und
 verwertet werden.
@@ -624,14 +631,28 @@ verwertet werden.
 Sammlung der Siedlungsabfälle
 
 Im Stadtgebiet werden Siedlungsabfälle vom Kanton, im Gebiet der
-Landgemeinden von den Gemeinden gesammelt und zu den Abfallanlagen oder zu den vom Kanton bezeichneten Sammelstellen
-transportiert.
-2
+Landgemeinden von den Gemeinden gesammelt und zu den Abfallanlagen oder zu den vom Kanton bezeichneten Sammelstellen transportiert.
+1
+
+§ 19c samt Titel eingefügt durch GRB vom 9. 12. 2009, angenommen in der
+Volksabstimmung vom 13. 6. 2011 (wirksam seit 1. 7. 2011; Geschäftsnr.
+07.1138).
+22)
+Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder
+-buchstaben.
+21)
+
+11
+
+780.100
+
+Umweltschutz
+
 Kanton und Landgemeinden sorgen dafür, dass wiederverwertbare
 Abfälle separat gesammelt werden.
 3
-… 19)
-1
+… 23)
+2
 
 § 24.
 
@@ -641,24 +662,12 @@ Der Kanton sorgt für die Beseitigung der nicht wiederverwertbaren
 Siedlungsabfälle.
 2
 Der Kanton und die Landgemeinden sorgen für die Wiederverwertung der von ihnen gesammelten wiederverwertbaren Abfälle.
-1
-
-19)
-
-§ 23 Abs. 3 aufgehoben durch GRB vom 11. 11. 1998 (wirksam seit 27. 12.
-1998).
-
-11
-
-780.100
-
-Umweltschutz
-
+3
 Kanton und Landgemeinden betreiben für kompostierbare Abfälle,
 die nicht dezentral kompostiert und verwertet werden können, Kompostierungsanlagen. Sie können solche Anlagen auch unterstützen
 oder sich daran beteiligen. Sie geben dabei kleineren Anlagen in unmittelbarer Nähe der Abfallproduzentinnen und -produzenten den
 Vorzug.
-3
+1
 
 § 25.
 
@@ -690,7 +699,18 @@ Die zuständige Behörde kann von einem Betrieb den Nachweis verlangen, dass er 
 Wiederverwertung von Abfällen getroffen hat.
 1
 
+23)
+
+§ 23 Abs. 3 aufgehoben durch GRB vom 11. 11. 1998 (wirksam seit 27. 12.
+1998).
+
+12
+
+Umweltschutzgesetz
+
 § 27.
+
+780.100
 
 Baustellenabfälle
 
@@ -706,17 +726,11 @@ zu lagern, die dafür nicht zugelassen sind.
 2
 An Abfallanlagen dürfen keine Abfälle abgegeben werden, die den
 Bestand, den Betrieb, die Leistungsfähigkeit oder die Umweltverträglichkeit dieser Anlagen beeinträchtigen.
-1
-
-12
-
-Umweltschutzgesetz
-
-780.100
-
-Abfälle dürfen ohne Bewilligung nicht verbrannt werden. Der Regierungsrat kann für organische Abfälle aus Feld, Wald und Garten,
-die unter den gegebenen Umständen nicht kompostiert werden können, Ausnahmen zulassen.
 3
+Abfälle dürfen ohne Bewilligung nicht verbrannt werden. Der Regierungsrat kann für organische Abfälle aus Feld, Wald und Garten, die
+unter den gegebenen Umständen nicht kompostiert werden können,
+Ausnahmen zulassen.
+1
 
 D.III. Abfallanlagen
 § 29.
@@ -724,7 +738,7 @@ D.III. Abfallanlagen
 Bewilligungspflicht
 
 Die Baubewilligung für eine Abfallanlage wird nur erteilt, wenn in
-der Region ein Bedürfnis für die Anlage besteht. 20)
+der Region ein Bedürfnis für die Anlage besteht. 24)
 2
 Für die folgenden Anlagen ist eine Betriebsbewilligung der zuständigen Behörde nötig:
 a)
@@ -745,14 +759,25 @@ Verlagerungen der Schadstoffbelastung in die Luft, in das
 Wasser oder in den Boden nach dem Stand der Technik vermieden werden;
 b)
 die Kontrolle der Anlage und ihrer Schadstoffemissionen jederzeit gewährleistet ist.
-4
+1
+
+24)
+
+§ 29 Abs. 1: Der BR hat diese Bestimmung am 12. 9. 1991 unter dem Vorbehalt genehmigt, dass der Passus «Bedürfnis in der Region» so ausgelegt wird,
+dass ein solches Bedürfnis auch dann besteht, wenn die zu bewilligende Abfallanlage einem überregionalen oder gesamtschweizerischen Bedürfnis entspricht und der vorgesehene Standort geeignet ist (KtBl 1991 II 366).
+
+13
+
+780.100
+
+Umweltschutz
+
 Die Betreiberin oder der Betreiber einer Anlage zur Behandlung
 von Sonderabfällen ist verpflichtet, der zuständigen Behörde jährlich
 über Herkunft, Menge, Art und Zusammensetzung der behandelten
 Abfälle und über die Auswirkungen der Behandlung auf die Umwelt
-zu berichten. Die zuständige Behörde legt den Bericht zur Einsicht
-öffentlich auf.
-1
+zu berichten. Die zuständige Behörde legt den Bericht zur Einsicht öffentlich auf.
+4
 
 § 30.
 
@@ -767,17 +792,7 @@ Sonderabfällen aus Industrie, Gewerbe und Haushaltungen errichtet
 und betrieben werden kann.
 1
 
-20)
-
-§ 29 Abs. 1: Der BR hat diese Bestimmung am 12. 9. 1991 unter dem Vorbe halt genehmigt, dass der Passus «Bedürfnis in der Region» so ausgelegt wird,
-dass ein solches Bedürfnis auch dann besteht, wenn die zu bewilligende Abfallanlage einem überregionalen oder gesamtschweizerischen Bedürfnis entspricht und der vorgesehene Standort geeignet ist (KtBl 1991 II 366).
-
-13
-
-780.100
 § 31.
-
-Umweltschutz
 
 Zuweisung der Abfälle zu den Abfallanlagen
 
@@ -798,7 +813,7 @@ In begründeten Fällen kann die zuständige Behörde anordnen, dass
 einzelne Abfallarten, inbesondere Sonderabfälle, bestimmten Abfallanlagen zugeführt werden müssen.
 1
 
-§ 32. 21)
+§ 32. 25)
 
 Kosten
 
@@ -811,8 +826,18 @@ in einem Bericht nachweist, dass die Entsorgung keine schädlichen
 oder lästigen Auswirkungen auf die Umwelt hat.
 1
 
-D.V. Finanzierung 22)
-§ 33 a. 23)
+25)
+
+§ 32 aufgehoben durch GRB vom 11. 11. 1998 (wirksam seit 27. 12. 1998).
+
+14
+
+Umweltschutzgesetz
+
+780.100
+
+D.V. Finanzierung 26)
+§ 33 a. 27)
 Kanton und Gemeinden decken ihre Kosten für die Entsorgung von
 Abfällen durch Gebühren der Verursacherinnen und Verursacher.
 2
@@ -825,19 +850,6 @@ Massstäben verteilt werden.
 Soweit kostendeckende und verursachergerechte Abgaben die umweltverträgliche Entsorgung der Siedlungsabfälle gefährden würden,
 sind andere Arten der Finanzierung zulässig.
 1
-
-§ 32 aufgehoben durch GRB vom 11. 11. 1998 (wirksam seit 27. 12. 1998).
-Titel V eingefügt durch GRB vom 11. 11. 1998 (wirksam seit 27. 12. 1998).
-23)
-§ 33a eingefügt durch GRB vom 11. 11. 1998 (wirksam seit 27. 12. 1998):
-21)
-22)
-
-14
-
-Umweltschutzgesetz
-
-780.100
 
 D.E. Belastungen des Bodens
 § 34.
@@ -874,16 +886,30 @@ Der Kanton und die Landgemeinden sorgen dafür, dass der bewirtschaftete Boden i
 3
 Der Kanton sorgt wenn nötig dafür, dass die Bodenproben in Laboratorien analysiert und ausgewertet werden. Er kann dabei finanzielle
 Unterstützungen gewähren.
-4
-Der Kanton sorgt dafür, dass landwirtschaftliche Betriebe, Gärtnereien und andere Betroffene entsprechend den Untersuchungsresultaten über eine umweltverträgliche Bodenbewirtschaftung und Düngung beraten werden. Die Beratung ist kostenlos.
 1
+
+26)
+27)
+
+Titel V eingefügt durch GRB vom 11. 11. 1998 (wirksam seit 27. 12. 1998).
+§ 33a eingefügt durch GRB vom 11. 11. 1998 (wirksam seit 27. 12. 1998):
+
+15
+
+780.100
+
+Umweltschutz
+
+Der Kanton sorgt dafür, dass landwirtschaftliche Betriebe, Gärtnereien und andere Betroffene entsprechend den Untersuchungsresultaten über eine umweltverträgliche Bodenbewirtschaftung und Düngung beraten werden. Die Beratung ist kostenlos.
+4
 
 § 36.
 
 Erhaltung der Bodenfruchtbarkeit
 
 Der Kanton kann Massnahmen der landwirtschaftlichen Betriebe
-und der gewerbsmässigen Gärtnereien, die der langfristigen Erhaltung der Bodenfruchtbarkeit dienen, aber eine Verschlechterung der
+und der gewerbsmässigen Gärtnereien, die der langfristigen Erhaltung
+der Bodenfruchtbarkeit dienen, aber eine Verschlechterung der
 Betriebsrechnung zur Folge haben, finanziell abgelten. Dazu gehören
 insbesondere Beiträge an die Einführung des biologischen Landbaus.
 1
@@ -893,20 +919,13 @@ insbesondere Beiträge an die Einführung des biologischen Landbaus.
 Verunreinigter Aushub
 
 Wer auf einer Parzelle, die gewerblich oder industriell genutzt wurde
-oder bei der andere Anzeichen auf Bodenverunreinigungen vorliegen, erhebliche Mengen von Boden ausheben und an einem andern
-Ort lagern will, muss das Aushubmaterial auf Schadstoffe untersuchen.
-1
-
-15
-
-780.100
-
-Umweltschutz
-
+oder bei der andere Anzeichen auf Bodenverunreinigungen vorliegen,
+erhebliche Mengen von Boden ausheben und an einem andern Ort lagern will, muss das Aushubmaterial auf Schadstoffe untersuchen.
+2
 Ist der Boden verunreinigt, so muss die verantwortliche Person die
 zuständige Behörde informieren und ihr Vorschläge zur Behandlung
 oder Ablagerung des Aushubmaterials unterbreiten.
-2
+1
 
 § 38.
 
@@ -938,7 +957,14 @@ Kontrollstelle für Chemiesicherheit, Gift und Umwelt
 
 Der Kanton führt eine Kontrollstelle für Chemiesicherheit, Gift und
 Umwelt.
-2
+1
+
+16
+
+Umweltschutzgesetz
+
+780.100
+
 Diese Fachstelle
 a)
 überwacht die Eigenverantwortlichkeit der Betriebe, welche
@@ -956,19 +982,12 @@ Probennahme und Analyse von Stoffen, die als umweltgefährdend vermutet werden;
 c)
 Erlass von Auflagen, Nutzungsbeschränkungen und Verfügungen zur Risikominderung;
 d)
-sofortige vorsorgliche Schliessung oder Stillegung von Anlagen oder Betrieben, welche als unhaltbare Risiken für die
-Bevölkerung oder für die Umwelt erkannt werden.
+sofortige vorsorgliche Schliessung oder Stillegung von Anlagen oder Betrieben, welche als unhaltbare Risiken für die Bevölkerung oder für die Umwelt erkannt werden.
 4
 Ihre übrigen Aufgaben werden durch den Regierungsrat festgelegt.
-1
-
-16
-
-Umweltschutzgesetz
+2
 
 § 41.
-
-780.100
 
 Überwachung umweltgefährdender Stoffe
 
@@ -989,9 +1008,10 @@ den Erlass entsprechender Richtlinien beantragen.
 
 Zuständigkeit im Vollzug
 
-Der Regierungsrat regelt die Zuständigkeiten und die Verfahren
-und stellt die Koordination zwischen den Departementen und zwischen den Verwaltungseinheiten sowie die durchgehende Beachtung
-der Umweltschutzerlasse in allen öffentlichen Betrieben sicher.
+Der Regierungsrat regelt die Zuständigkeiten und die Verfahren und
+stellt die Koordination zwischen den Departementen und zwischen
+den Verwaltungseinheiten sowie die durchgehende Beachtung der
+Umweltschutzerlasse in allen öffentlichen Betrieben sicher.
 1
 
 § 43.
@@ -1000,13 +1020,21 @@ Information und Beratung
 
 Die zuständigen Behörden informieren regelmässig über Fragen des
 Umweltschutzes, den Stand der Umweltbelastung und die Möglichkeiten zur Verminderung dieser Belastung.
-2
-Die zuständigen Behörden führen Beratungen über Massnahmen
-zur Verhütung, Verminderung und Beseitigung von Umweltbelastungen durch. Sie können diese Aufgabe privaten Organisationen übertragen.
+1
+
+17
+
+780.100
+
+Umweltschutz
+
+Die zuständigen Behörden führen Beratungen über Massnahmen zur
+Verhütung, Verminderung und Beseitigung von Umweltbelastungen
+durch. Sie können diese Aufgabe privaten Organisationen übertragen.
 3
 Der Kanton und die Landgemeinden informieren die Bevölkerung
 und das Gewerbe insbesondere über die Abfallvermeidung, die Problematik der Abfallbeseitigung und die getrennten Abfallsammlungen.
-1
+2
 
 § 44.
 
@@ -1021,12 +1049,7 @@ Sie sorgen dafür, dass Fragen des Umweltschutzes in die Lehrpläne
 der Schulen und in die Bildungsangebote der Erwachsenenbildungsinstitutionen aufgenommen werden.
 1
 
-17
-
-780.100
 § 45.
-
-Umweltschutz
 
 Forschung und Entwicklung
 
@@ -1042,8 +1065,9 @@ Der Kanton kann die Entwicklung und Einführung neuer Technologien, die zur Entl
 
 Gebühren
 
-Die zuständigen kantonalen und kommunalen Behörden erheben
-für Bewilligungen, Kontrollen und Dienstleistungen nach diesem Gesetz und seinen Ausführungsbestimmungen Gebühren.
+Die zuständigen kantonalen und kommunalen Behörden erheben für
+Bewilligungen, Kontrollen und Dienstleistungen nach diesem Gesetz
+und seinen Ausführungsbestimmungen Gebühren.
 1
 
 § 47.
@@ -1065,7 +1089,13 @@ Behörden über die Planung, Errichtung oder Änderung von Anlagen,
 für die eine Umweltverträglichkeitsprüfung nötig ist, beschwerdeberechtigt.
 1
 
-§ 49. 24)
+18
+
+Umweltschutzgesetz
+
+780.100
+
+§ 49. 28)
 
 Sachverständigenkommission
 
@@ -1090,23 +1120,11 @@ e)
 ziehen Produkte aus wiederverwertbaren und wiederverwerteten Stoffen vor;
 f)
 vermeiden unnötige Abfälle.
-1
-
-24)
-
-§ 49 aufgehoben durch § 7 Ziff. 4 des G betr. die Baurekurskommission vom
-7. 6. 2000 (wirksam seit 1. 7. 2001, SG 790.100).
-
-18
-
-Umweltschutzgesetz
-
-780.100
-
+2
 Behörden, die Privaten Aufträge erteilen oder Beiträge gewähren,
 verpflichten diese soweit möglich auf die gleichen Grundsätze. Diese
 Verpflichtung gilt auch für ausserkantonale und ausländische Beauftragte.
-2
+1
 
 § 51.
 
@@ -1134,16 +1152,26 @@ G. Änderung bisherigen Rechts
 
 Strafbestimmungen
 
-Das kantonale Übertretungsstrafgesetz vom 15. Juni 1978 25) wird wie
+Das kantonale Übertretungsstrafgesetz vom 15. Juni 1978 29) wird wie
 folgt geändert:
 1
 
+§ 49 aufgehoben durch § 7 Ziff. 4 des G betr. die Baurekurskommission vom
+7. 6. 2000 (wirksam seit 1. 7. 2001, SG 790.100).
+29)
+SG 253.100. Diese Änderung wird hier nicht abgedruckt.
+28)
+
+19
+
+780.100
 § 53.
+
+Umweltschutz
 
 Hochbautengesetz
 
-Das Hochbautengesetz (HBG) vom 11. Mai 1939 26) wird wie folgt
-geändert:
+Das Hochbautengesetz (HBG) vom 11. Mai 1939 30) wird wie folgt geändert:
 1
 
 H. Schlussbestimmung
@@ -1158,16 +1186,14 @@ und unterliegt danach dem fakultativen Referendum.
 2
 Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes, nachdem der Bundesrat die Bestimmungen genehmigt hat, welche nach
 Art. 37 des Bundesgesetzes über den Umweltschutz vom 7. Oktober
-1983 der Genehmigung unterliegen. 27)
+1983 der Genehmigung unterliegen. 31)
 1
 
-25)
-26)
-27)
+30)
+31)
 
-SG 253.100. Diese Änderung wird hier nicht abgedruckt.
 SG 730.100. Diese Änderungen werden hier nicht abgedruckt.
-§ 54 Abs. 2: Vom BR genehmigt am 12. 9. 1991; siehe auch Fussnote 19 zu §
-29 Abs. 1. Wirksam seit 1. 1. 1992.
+§ 54 Abs. 2: Vom BR genehmigt am 12. 9. 1991; siehe auch Fussnote 19 zu § 29
+Abs. 1. Wirksam seit 1. 1. 1992.
 
-19
+20
