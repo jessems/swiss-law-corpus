@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.100"
 title: "Energiegesetz"
 lang: "de"
-version: "2012-04-01"
-source: "https://www.lexfind.ch/tolv/15751/de"
+version: "2014-01-26"
+source: "https://www.lexfind.ch/tolv/15755/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3685"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Energiegesetz
 772.100
 
 Energiegesetz (EnG)
-Vom 9. September 1998 (Stand 1. April 2012)
+Vom 9. September 1998 (Stand 26. Januar 2014)
 Der Grosse Rat des Kantons Basel-Stadt,
 auf Antrag seiner Kommission,
 beschliesst:
@@ -107,10 +107,8 @@ Der Tarif für die Vergütung ist tageszeitlich und jahreszeitlich entsprechend 
 
 2
 
-§ 3 Abs. 2 beigefügt durch GRB vom 14. 1. 2009 (wirksam seit 1. 3. 2009;
-Ratschlag Nr. 08.0899.01, Kommissionsbericht Nr. 08.0899.02).
-§ 4 Abs. 2 beigefügt durch GRB vom 14. 1. 2009 (wirksam seit 1. 3. 2009;
-Ratschlag Nr. 08.0899.01, Kommissionsbericht Nr. 08.0899.02).
+§ 3 Abs. 2 beigefügt durch GRB vom 14. 1. 2009 (wirksam seit 1. 3. 2009; Rat schlag Nr. 08.0899.01, Kommissionsbericht Nr. 08.0899.02).
+§ 4 Abs. 2 beigefügt durch GRB vom 14. 1. 2009 (wirksam seit 1. 3. 2009; Rat schlag Nr. 08.0899.01, Kommissionsbericht Nr. 08.0899.02).
 
 772.100
 
@@ -142,9 +140,9 @@ Von den vorgeschriebenen Energiesparmassnahmen wird befreit,
 wer den Verbrauch an Primärenergie mit anderen Mitteln mindestens
 ebenso wirkungsvoll einschränkt.
 2
-Die zuständige Departementsvorsteherin bzw. der zuständige Departementsvorsteher oder die von ihr bzw. ihm bezeichnete Verwaltungseinheit kann weitere Ausnahmen zulassen, wenn die Einhaltung
-der Energiesparvorschriften unzweckmässig oder unzumutbar wäre
-oder schwerwiegende Nachteile zur Folge hätte.
+Die zuständige Departementsvorsteherin bzw. der zuständige Departementsvorsteher oder die von ihr bzw. ihm bezeichnete Verwaltungseinheit kann weitere Ausnahmen zulassen, wenn die Einhaltung der
+Energiesparvorschriften unzweckmässig oder unzumutbar wäre oder
+schwerwiegende Nachteile zur Folge hätte.
 1
 
 § 9. 9)
@@ -154,8 +152,7 @@ zuständige kantonale Behörde verpflichtet werden, ihren Energieverbrauch zu an
 1
 
 SR 734.71.
-§ 6 Abs. 5 beigefügt durch GRB vom 14. 1. 2009 (wirksam seit 1. 3. 2009;
-Ratschlag Nr. 08.0899.01, Kommissionsbericht Nr. 08.0899.02).
+§ 6 Abs. 5 beigefügt durch GRB vom 14. 1. 2009 (wirksam seit 1. 3. 2009; Rat schlag Nr. 08.0899.01, Kommissionsbericht Nr. 08.0899.02).
 5)
 § 7 Abs. 1 in der Fassung des GRB vom 14. 1. 2009 (wirksam seit 1. 3. 2009,
 Ratschlag Nr. 08.0899.01, Kommissionsbericht Nr. 08.0899.02).
@@ -188,8 +185,7 @@ der Einhaltung näher zu bezeichnender energietechnischer Vorschriften entbinden
 IV. Förderungsmassnahmen
 (IV.)1. Grundsatz 10)
 § 10.
-Massnahmen, die dem Zweck dieses Gesetzes dienen, sind zu fördern. Dazu gehören insbesondere Anlagen zur Gewinnung von erneuerbarer Energie, Anlagen zur Verbesserung der Energieeffizienz,
-Isolation von Altbauten sowie Energieanalysen.
+Massnahmen, die dem Zweck dieses Gesetzes dienen, sind zu fördern. Dazu gehören insbesondere Anlagen zur Gewinnung von erneuerbarer Energie, Anlagen zur Verbesserung der Energieeffizienz, Isolation von Altbauten sowie Energieanalysen.
 2
 Massnahmen, die zu Investitionen der Verbraucherin bzw. des Verbrauchers in das Vermögen einer Drittperson führen, wie etwa Investitionen einer Mietpartei in die Mietsache, sind besonders zu fördern.
 1
@@ -197,8 +193,8 @@ Massnahmen, die zu Investitionen der Verbraucherin bzw. des Verbrauchers in das 
 § 11.
 Der Kanton fördert Finanzierungs- und Planungsinstrumente, wie
 insbesondere Planungswettbewerbe, Programme, Konzepte, Studien
-sowie Aktionen zur Motivation der Bevölkerung, und führt diese
-auch selber durch. 11)
+sowie Aktionen zur Motivation der Bevölkerung, und führt diese auch
+selber durch. 11)
 2
 Der Kanton bietet die von ihm eingesetzten Finanzierungsinstrumente nach markt- und betriebswirtschaftlichen Grundsätzen an, so
 dass ein ausreichender Wettbewerb unter den verschiedenen Anbietenden möglich ist.
@@ -219,7 +215,8 @@ Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder
 Ratschlag Nr. 08.0899.01, Kommissionsbericht Nr. 08.0899.02).
 12)
 § 12 Abs. 2 eingefügt durch GRB vom 14. 1. 2009 (wirksam seit 1. 3. 2009;
-Ratschlag Nr. 08.0899.01, Kommissionsbericht Nr. 08.0899.02); die bisherigen Abs. 2 und 3 werden dadurch zu Abs. 3 und 4.
+Ratschlag Nr. 08.0899.01, Kommissionsbericht Nr. 08.0899.02); die bisherigen
+Abs. 2 und 3 werden dadurch zu Abs. 3 und 4.
 10)
 
 11)
@@ -285,57 +282,59 @@ c) Einschränkungen
 Der Beitrag wird reduziert oder ganz verweigert, wenn der Wirkungsgrad der Energienutzung bei dem vom Vorhaben betroffenen
 Objekt unzureichend ist.
 2
-Kumulierungen von Subventionen nach § 6 Abs. 3 und § 14 Abs. 1
-dürfen nur bis zur Grenze der Wirtschaftlichkeit erfolgen.
+Kumulierungen von Staatsbeiträgen nach § 6 Abs. 3 und § 14 Abs. 1
+dürfen nur bis zur Grenze der Wirtschaftlichkeit erfolgen. 16)
 3
 Ohnehin wirtschaftliche Massnahmen sind nicht beitragsberechtigt.
 Vorbehalten bleiben Markthindernisse, wie etwa die Miet-/Vermietproblematik gemäss § 10 Abs. 2, Sparaktionen oder ungenügende Information.
 4
 Der maximale Anspruch auf einen Förderbeitrag ist begrenzt. Der
-Regierungsrat legt den maximalen Beitrag fest. Die zuständige Behörde kann den vollen Beitrag ausrichten, wenn feststeht, dass die aus
-der Förderabgabe zur Verfügung stehenden Gelder ausreichen. 16)
+Regierungsrat legt den maximalen Beitrag fest. Die zuständige Behörde kann den vollen Beitrag ausrichten, wenn feststeht, dass die aus der
+Förderabgabe zur Verfügung stehenden Gelder ausreichen. 17)
 5
-Bagatellbeiträge werden nicht ausbezahlt. Der Regierungsrat legt
-die untere Limite fest.
+Bagatellbeiträge werden nicht ausbezahlt. Der Regierungsrat legt die
+untere Limite fest.
 6
 Die zuständige Verwaltungseinheit kann die Beiträge in Teilraten
 über mehrere Jahre entrichten, wenn feststeht, dass die gemäss § 16
 erhaltenen Mittel für die Ausrichtung sämtlicher Beiträge nicht ausreichen.
 7
-Achtzig Prozent des Beitrages an Anlagen und Energiesparprogramme werden jeweils im Rahmen des verfügbaren Jahreskredits nach
-Erlass der Auszahlungsverfügung ausbezahlt. Der Rest wird nach einem vollen Betriebsjahr und nach Erstellung einer Wirkungskontrolle
-ausbezahlt. Die Verordnung regelt die Ausnahmen.
+Achtzig Prozent des Beitrages an Anlagen und Energiesparprogramme werden jeweils im Rahmen des verfügbaren Jahreskredits nach Erlass der Auszahlungsverfügung ausbezahlt. Der Rest wird nach einem
+vollen Betriebsjahr und nach Erstellung einer Wirkungskontrolle ausbezahlt. Die Verordnung regelt die Ausnahmen.
 1
 
 V. Finanzierung
 § 16.
 Zur Finanzierung der dem Kanton aus diesem Gesetz erwachsenden
-Verpflichtungen zur Prüfung förderungswürdiger Massnahmen, Entrichtung von Beiträgen, Überwachung von Bauten und Anlagen sowie zur Beratung wird auf den Netzkosten (Netzgebühren plus Lenkungsabgabe) eine Förderabgabe von höchstens zwölf Prozent erhoben. Der Regierungsrat setzt die Förderabgabe herab, wenn das im
-Fonds angesparte Kapital einen Jahresertrag übersteigt und keine
-grossen Projekte absehbar sind. Die Förderabgabe wird für Rechnung
-der vollziehenden Behörde von den Stromlieferantinnen und Stromlieferanten bei den Verbraucherinnen und Verbrauchern erhoben. Sie
-ist gesondert in Rechnung zu stellen. 17)
-2
-Der Regierungsrat bezeichnet eine Verwaltungseinheit, die mit diesen Mitteln einen besonderen Fonds äufnet und führt.
+Verpflichtungen zur Prüfung förderungswürdiger Massnahmen, Entrichtung von Beiträgen, Überwachung von Bauten und Anlagen sowie
+zur Beratung wird auf den Netzkosten (Netzgebühren plus Lenkungsabgabe) eine Förderabgabe von höchstens zwölf Prozent erhoben.
+Der Regierungsrat setzt die Förderabgabe herab, wenn das im Fonds
+angesparte Kapital einen Jahresertrag übersteigt und keine grossen
+Projekte absehbar sind. Die Förderabgabe wird für Rechnung der
+vollziehenden Behörde von den Stromlieferantinnen und Stromlieferanten bei den Verbraucherinnen und Verbrauchern erhoben. Sie ist
+gesondert in Rechnung zu stellen. 18)
 1
 
+§ 15 Abs. 2 in der Fassung von § 23 Ziff. 9 des Staatsbeitragsgesetzes vom 11.
+12. 2013 (wirksam seit 26. 1. 2014; Geschäftsnr. 11.1792).
+§ 15 Abs. 4 in der Fassung des GRB vom 7. 1. 2004 (wirksam seit 22. 2. 2004).
+18)
+§ 16 Abs. 1 in der Fassung des GRB vom 14. 1. 2009 (wirksam seit 1. 3. 2009;
+Ratschlag Nr. 08.0899.01, Kommissionsbericht Nr. 08.0899.02).
 16)
 
 17)
 
 6
 
-§ 15 Abs. 4 in der Fassung des GRB vom 7. 1. 2004 (wirksam seit 22. 2.
-2004).
-§ 16 Abs. 1 in der Fassung des GRB vom 14. 1. 2009 (wirksam seit 1. 3. 2009;
-Ratschlag Nr. 08.0899.01, Kommissionsbericht Nr. 08.0899.02).
-
 Energiegesetz
 
 772.100
 
-Der Regierungsrat berichtet dem Grossen Rat jährlich im Jahresbericht über die Verwendung dieser Mittel. 18)
+Der Regierungsrat bezeichnet eine Verwaltungseinheit, die mit diesen Mitteln einen besonderen Fonds äufnet und führt.
 3
+Der Regierungsrat berichtet dem Grossen Rat jährlich im Jahresbericht über die Verwendung dieser Mittel. 19)
+2
 
 VI. Lenkungsabgabe und Strompreis-Bonus
 (VI.)1. Zweck
@@ -346,8 +345,7 @@ die Ausrichtung eines verbrauchsunabhängigen Strompreis-Bonus.
 
 (VI.)2. Lenkungsabgabe
 § 18.
-Die Verbraucherinnen und Verbraucher der Bezugskategorien
-Haushalte und Betriebe, ohne Grossbezügerinnen bzw. Grossbezüger, unterliegen einer Lenkungsabgabe auf ihrem Stromverbrauch.
+Die Verbraucherinnen und Verbraucher der Bezugskategorien Haushalte und Betriebe, ohne Grossbezügerinnen bzw. Grossbezüger, unterliegen einer Lenkungsabgabe auf ihrem Stromverbrauch.
 2
 Für die Bezugskategorie Grossbezügerinnen bzw. Grossbezüger
 kann die Lenkungsabgabe durch Branchenvereinbarungen ebenfalls
@@ -372,10 +370,10 @@ der Lenkungsabgabe befreit werden, sofern sie erkennbar dem Wettbewerb ausgesetz
 anderen Standorten erheblich ist.
 1
 
-18)
+19)
 
-§ 16 Abs. 3 in der Fassung von Abschn. VI Ziff. 4 des Finanzhaushaltsgeset zes vom 14. 3. 2012 (wirksam seit 29. 4. 2012, SG 610.100; Geschäftsnr.
-11.1273).
+§ 16 Abs. 3 in der Fassung von Abschn. VI Ziff. 4 des Finanzhaushaltsgesetzes
+vom 14. 3. 2012 (wirksam seit 29. 4. 2012, SG 610.100; Geschäftsnr. 11.1273).
 
 7
 
@@ -385,8 +383,7 @@ Energie- undWasserversorgung
 
 (VI.)3. Strompreis-Bonus
 § 21.
-Der Strompreis-Bonus wird an sämtliche Verbraucherinnen und
-Verbraucher ausgerichtet, die der Lenkungsabgabe unterstehen.
+Der Strompreis-Bonus wird an sämtliche Verbraucherinnen und Verbraucher ausgerichtet, die der Lenkungsabgabe unterstehen.
 2
 Bei teilweise von der Lenkungsabgabe Befreiten kann der Strompreis-Bonus reduziert werden.
 1
@@ -399,36 +396,36 @@ Massgeblich für die Höhe des Strompreis-Bonus einer Bezugskategorie ist die ku
 Der Strompreis-Bonus wird für die Bezugskategorie Haushalte nach
 der Anzahl der im selben Haushalt lebenden Personen ausgerichtet.
 2
-... 19)
+... 20)
 1
 
 § 24.
 Der Strompreis-Bonus wird für die Bezugskategorie Betriebe nach
 der vom Betrieb im Kanton bezahlten Lohnsumme ausgerichtet. Bei
 selbständig Erwerbenden wird auf das Einkommen abgestellt, das die
-Steuerverwaltung nach Art. 9 Abs. 3 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung ermittelt. 20)
+Steuerverwaltung nach Art. 9 Abs. 3 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung ermittelt. 21)
 1bis
 Sowohl die Lohnsumme, wie auch das Einkommen aus selbständiger Erwerbstätigkeit wird nur bis zu der Beitragsgrenze gemäss dem
 Bundesgesetz über die obligatorische Arbeitslosenversicherung und
-die Insolvenzentschädigung angerechnet. 21)
+die Insolvenzentschädigung angerechnet. 22)
 2
 Für die Bemessung des Strompreis-Bonus wird die massgebliche
 Lohnsumme des Vorjahres mit dem Prozentsatz des im Kanton steuerpflichtigen Ertrages (Steuerquote) gemäss dem Gesetz über die direkten Steuern multipliziert.
 3
 Zur Vermeidung eines übermässigen Verwaltungsaufwandes kann
-der Regierungsrat auf dem Verordnungswege eine Lohnsummengrenze festsetzen, unterhalb derer auf die Auszahlung des StrompreisBonus verzichtet werden kann.
+der Regierungsrat auf dem Verordnungswege eine Lohnsummengrenze festsetzen, unterhalb derer auf die Auszahlung des Strompreis-Bonus verzichtet werden kann.
 1
 
 § 23 Abs. 2 aufgehoben durch GRB vom 14. 11. 2001 (wirksam seit 30. 12.
 2001).
 § 24 Abs. 1 in der Fassung des GRB vom 14. 11. 2001 (wirksam seit 30. 12.
 2001).
-21)
+22)
 § 24 Abs. 1bis eingefügt durch GRB vom 14. 11. 2001 (wirksam seit 30. 12.
 2001).
-19)
-
 20)
+
+21)
 
 8
 
@@ -460,7 +457,7 @@ zu stellen.
 2
 Der Strompreis-Bonus an die Bezugskategorie Haushalte ist unabhängig von der Stromrechnung auszurichten.
 3
-Bei der Auszahlung ist über Höhe, Sinn und Zweck des StrompreisBonus zu informieren.
+Bei der Auszahlung ist über Höhe, Sinn und Zweck des Strompreis-Bonus zu informieren.
 1
 
 § 27.
@@ -499,8 +496,8 @@ die Ziele und deren Erreichung in der Energieversorgung, und der rationellen Ene
 (VII.)3. Fachkommission
 § 30.
 Der Regierungsrat wählt eine beratende Fachkommission. Diese
-setzt sich zusammen aus Vertreterinnen und Vertretern der Wirtschaft, der Umweltverbände, der kantonalen Verwaltung sowie der
-Hochschulen bzw. Fachhochschulen.
+setzt sich zusammen aus Vertreterinnen und Vertretern der Wirtschaft,
+der Umweltverbände, der kantonalen Verwaltung sowie der Hochschulen bzw. Fachhochschulen.
 2
 Die Kommission erlässt Empfehlungen, insbesondere über die Höhe
 der Beitragssätze und Schwerpunkte bei den Förderungsmassnahmen.
@@ -520,8 +517,8 @@ Der Strompreis-Bonus wird erstmals im Jahre 1999 ausgerichtet.
 Massgeblich für deren Höhe ist der Betrag von CHF 10 Mio. für
 Haushalte, von CHF 30 Mio. für Betriebe, ausgenommen Grossbezügerinnen bzw. Grossbezüger.
 3
-Die Finanzierung des im Jahre 1999 auszurichtenden Strompreis-Bonus erfolgt zu Lasten der Stromrechnung der Industriellen Werke Basel des Jahres 1998. Die bis Ende 1999 anfallenden Einführungskosten gehen gleichfalls zu Lasten der Stromrechnung der Industriellen
-Werke Basel.
+Die Finanzierung des im Jahre 1999 auszurichtenden Strompreis-Bonus erfolgt zu Lasten der Stromrechnung der Industriellen
+Werke Basel des Jahres 1998. Die bis Ende 1999 anfallenden Einführungskosten gehen gleichfalls zu Lasten der Stromrechnung der Industriellen Werke Basel.
 1
 
 10
@@ -531,10 +528,10 @@ Energiegesetz
 772.100
 
 Der im Jahre 2000 auszurichtende Strompreis-Bonus wird aus den
-Lenkungsabgaben des Jahres 1999 finanziert. Treten die Lenkungsabgaben und die damit verbundene Tarifsenkung erst nach dem 1. 1.
-1999 in Kraft, werden die zwischen dem 1. 1. 1999 und dem Zeitpunkt
-des Inkrafttretens entgehenden Erträge zu Lasten der Stromrechnung
-der Industriellen Werke Basel finanziert.
+Lenkungsabgaben des Jahres 1999 finanziert. Treten die Lenkungsabgaben und die damit verbundene Tarifsenkung erst nach dem 1. 1. 1999
+in Kraft, werden die zwischen dem 1. 1. 1999 und dem Zeitpunkt des
+Inkrafttretens entgehenden Erträge zu Lasten der Stromrechnung der
+Industriellen Werke Basel finanziert.
 5
 Bei Inkrafttreten dieses Gesetzes sind Grossbezügerinnen Betriebe
 mit einem Jahresverbrauch von mindestens 40 GWh.
@@ -552,7 +549,7 @@ Für Betriebe: Beim Hochtarif: 6,0 Rp./kWh; beim Niedertarif:
 
 IX. Änderung anderer Erlasse
 § 34.
-Das Gesetz über die Versorgung des Kantons Basel-Stadt mit Energie und Trinkwasser durch die Industriellen Werke Basel (IWB-Gesetz) vom 21. April 1988 22) wird wie folgt geändert: 23)
+Das Gesetz über die Versorgung des Kantons Basel-Stadt mit Energie und Trinkwasser durch die Industriellen Werke Basel (IWBGesetz) vom 21. April 1988 23) wird wie folgt geändert: 24)
 1
 
 X. Schlussbestimmungen
@@ -560,17 +557,17 @@ X. Schlussbestimmungen
 Das Energiespargesetz vom 30. Juni 1983 wird aufgehoben.
 Dieses Gesetz ist zu publizieren und der Gesamtheit der Stimmberechtigten als ausformulierter Gegenvorschlag zum Initiativbegehren
 Energiekanton 2000 vorzulegen, sofern dieses nicht zurückgezogen
-wird. Für den Fall des Rückzuges des Initiativbegehrens unterliegt
-das Gesetz dem fakultativen Referendum. Nach Eintritt der
-Rechtskraft bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit. 24)
+wird. Für den Fall des Rückzuges des Initiativbegehrens unterliegt das
+Gesetz dem fakultativen Referendum. Nach Eintritt der Rechtskraft
+bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit. 25)
 1
 2
 
 SG 772.300
 § 34: Diese Änderung wird hier nicht gedruckt.
-24)
+25)
 Wirksam seit 1. 4. 1999.
-22)
 23)
+24)
 
 11
