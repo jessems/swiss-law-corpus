@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "610.200"
 title: "Finanz- und Verwaltungskontrollgesetz"
 lang: "de"
-version: "2013-04-28"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/610.200/versions/2552/show_as_json"
+version: "2014-01-26"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/610.200/versions/3384/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32089"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Finanz- und Verwaltungskontrollgesetz \*
 
 (FVKG)
 
-Vom 17. September 2003 (Stand 28. April 2013)
+Vom 17. September 2003 (Stand 26. Januar 2014)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -53,7 +53,7 @@ beschliesst folgendes Gesetz:
 - c) die Verwaltung der Rechtspflege,
 - d) die selbständigen und unselbständigen öffentlich-rechtlichen Anstalten des Kantons und die interkantonalen Anstalten,
 - e) Organisationen und Personen ausserhalb der kantonalen Verwaltung, denen der Kanton öffentliche Aufgaben überträgt,
-- f) Organisationen und Personen, die kantonale Leistungen gestützt auf das Subventionsgesetz empfangen,
+- f) \* Organisationen und Personen, die Finanzhilfen gestützt auf das Staatsbeitragsgesetz empfangen,
 - g) Unternehmungen, an deren Stamm-, Grund- oder Aktienkapital der Kanton mit mehr als 50% beteiligt ist, respektive über die Stimmenmehrheit verfügt.
 
 <sup>2</sup> Die Finanzaufsicht über die Gemeinden richtet sich nach dem Gemeindegesetz.
@@ -62,7 +62,7 @@ beschliesst folgendes Gesetz:
 
 <sup>4</sup> Die Finanzkontrolle koordiniert ihre Tätigkeit mit andern Organen, die Prüfungsaufgaben wahrnehmen.
 
-<sup>5</sup> Die Prüftätigkeit bei Organisationen und Personen, die kantonale Leistungen gestützt auf das Subventionsgesetz empfangen, erfolgt in Koordination mit dem für die Überwachung dieser Leistungen zuständigen Departement.
+<sup>5</sup> Die Prüftätigkeit bei Organisationen und Personen, die Finanzhilfen gestützt auf das Staatsbeitragsgesetz empfangen, erfolgt in Koordination mit dem für die Überwachung dieser Finanzhilfen zuständigen Departement. \*
 
 ###### § 4 Leitung
 
@@ -146,7 +146,7 @@ beschliesst folgendes Gesetz:
 
 <sup>1</sup> Parlamentarische Untersuchungskommissionen, die Finanzkommission und die Geschäftsprüfungskommission des Grossen Rats können der Finanzkontrolle besondere Prüfungsaufträge erteilen und sie als beratendes Organ in Fragen der Finanzaufsicht beiziehen. Die Präsidentinnen bzw. Präsidenten der Finanzkommission und der Geschäftsprüfungskommission sprechen sich bezüglich der Priorität der Aufträge an die Finanzkontrolle ab. \*
 
-<sup>1<sup>bis</sup></sup> Der Regierungsrat orientiert die Finanzkontrolle über die Planung der periodischen Überprüfung der kantonalen Aufgaben gemäss FHG § 2 Abs. 2. Die Finanzkontrolle prüft deren Ergebnisse und erstattet der Finanzkommission und der Geschäftsprüfungskommission zuhanden des Grossen Rates separat Bericht. \*
+<sup>1<sup>bis</sup></sup> Der Regierungsrat orientiert die Finanzkontrolle über die Planung der periodischen Überprüfung der kantonalen Aufgaben gemäss FHG[^1] § 2 Abs. 2. Die Finanzkontrolle prüft deren Ergebnisse und erstattet der Finanzkommission und der Geschäftsprüfungskommission zuhanden des Grossen Rates separat Bericht. \*
 
 <sup>2</sup> Der Regierungsrat, die Departemente, das Appellationsgericht und die selbständigen öffentlich-rechtlichen Anstalten können der Finanzkontrolle besondere Prüfungsaufträge erteilen und sie als beratendes Organ in Fragen der Finanzaufsicht beiziehen.
 
@@ -164,7 +164,7 @@ beschliesst folgendes Gesetz:
 
 <sup>4</sup> Bei der Prüfung von Organisationen und Personen ausserhalb der kantonalen Verwaltung werden die Ergebnisse der Prüfung sowohl diesen als auch den für den Verkehr mit den geprüften Organisationen und Personen zuständigen Stellen der kantonalen Verwaltung, dem Finanzdepartement und der Finanzkommission des Grossen Rates mitgeteilt.
 
-<sup>5</sup> Die Berichte der Finanzkontrolle und die ihnen zugrunde liegenden Materialien sind nicht öffentlich zugänglich im Sinne von § 25 Abs. 1 des Informations- und Datenschutzgesetzes[^1] \*
+<sup>5</sup> Die Berichte der Finanzkontrolle und die ihnen zugrunde liegenden Materialien sind nicht öffentlich zugänglich im Sinne von § 25 Abs. 1 des Informations- und Datenschutzgesetzes[^2] \*
 
 ###### § 17 Beanstandungen
 
@@ -208,7 +208,7 @@ beschliesst folgendes Gesetz:
 
 ###### § 25 Änderung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz über den kantonalen Finanzhaushalt (Finanzhaushaltgesetz) vom 16. April 1997[^2] wird wie folgt geändert:[^3]
+<sup>1</sup> Das Gesetz über den kantonalen Finanzhaushalt (Finanzhaushaltgesetz) vom 16. April 1997[^3] wird wie folgt geändert:[^4]
 
 ###### § 26 Übergangsbestimmung
 
@@ -216,7 +216,7 @@ beschliesst folgendes Gesetz:
 
 ###### § 27 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und wird mit Eintritt der Rechtskraft wirksam.[^4]
+<sup>1</sup> Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und wird mit Eintritt der Rechtskraft wirksam.[^5]
 
 KB 20.09.2003
 
@@ -247,6 +247,8 @@ KB 20.09.2003
 | 13.03.2013 | 28.04.2013 | § 7 | aufgehoben | - |
 | 13.03.2013 | 28.04.2013 | § 8 Abs. 1 | geändert | - |
 | 13.03.2013 | 28.04.2013 | § 16 Abs. 5 | eingefügt | - |
+| 11.12.2013 | 26.01.2014 | § 3 Abs. 1, lit. f) | geändert | - |
+| 11.12.2013 | 26.01.2014 | § 3 Abs. 5 | geändert | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -256,6 +258,8 @@ KB 20.09.2003
 | Erlasstitel | 16.04.2008 | 01.06.2008 | geändert | - |
 | § 1 | 16.04.2008 | 01.06.2008 | totalrevidiert | - |
 | § 2 Abs. 4 | 16.04.2008 | 01.06.2008 | geändert | - |
+| § 3 Abs. 1, lit. f) | 11.12.2013 | 26.01.2014 | geändert | - |
+| § 3 Abs. 5 | 11.12.2013 | 26.01.2014 | geändert | - |
 | § 4 Abs. 2 | 13.03.2013 | 28.04.2013 | geändert | - |
 | § 4 Abs. 2<sup>bis</sup> | 13.03.2013 | 28.04.2013 | eingefügt | - |
 | § 5 Abs. 2 | 13.03.2013 | 28.04.2013 | geändert | - |
@@ -276,7 +280,8 @@ KB 20.09.2003
 | § 16 Abs. 5 | 13.03.2013 | 28.04.2013 | eingefügt | - |
 | § 19 | 16.04.2008 | 01.06.2008 | totalrevidiert | - |
 
-[^1]: SG 153.260.
-[^2]: SG 610.100.
-[^3]: § 25: Die Änderungen werden hier nicht abgedruckt.
-[^4]: Wirksam seit 2. 11. 2003.
+[^1]: § 15 Abs. 1<sup>bis</sup>: Dieses Gesetz ist aufgehoben. Massgebend ist jetzt das Finanzhaushaltgesetz vom 14. 3. 2012, insbesondere § 7 (SG 610.100).
+[^2]: SG 153.260.
+[^3]: SG 610.100.
+[^4]: § 25: Die Änderungen werden hier nicht abgedruckt.
+[^5]: Wirksam seit 2. 11. 2003.
