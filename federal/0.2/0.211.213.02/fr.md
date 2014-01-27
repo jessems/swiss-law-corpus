@@ -4,8 +4,8 @@ sr: "0.211.213.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/1559_1559_1559"
 title: "Convention du 2 octobre 1973 concernant la reconnaissance et l'exécution de décisions relatives aux obligations alimentaires"
 lang: "fr"
-version: "2008-06-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1559_1559_1559/20080611/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1559_1559_1559-20080611-fr-pdf-a.pdf"
+version: "2014-01-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1559_1559_1559/20140128/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1559_1559_1559-20140128-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,14 +21,14 @@ Approuvée par l’Assemblée fédérale le 4 mars 19761
 Instrument de ratification déposé par la Suisse le 18 mai 1976
 Entrée en vigueur pour la Suisse le 1er août 1976
 
-(Etat le 1er août 2008)
+(Etat le 28 janvier 2014)
 
 Les Etats signataires de la présente Convention,
-Désirant établir des dispositions communes pour régler la reconnaissance et l’exécution réciproques de décisions relatives aux obligations alimentaires envers les adultes,
-Désirant coordonner ces dispositions et celles de la Convention du 15 avril 1958
+désirant établir des dispositions communes pour régler la reconnaissance et l’exécution réciproques de décisions relatives aux obligations alimentaires envers les adultes,
+désirant coordonner ces dispositions et celles de la Convention du 15 avril 1958
 concernant la reconnaissance et l’exécution des décisions en matière d’obligations
 alimentaires envers les enfants2,
-Ont résolu de conclure une convention à cet effet et sont convenus des dispositions
+ont résolu de conclure une convention à cet effet et sont convenus des dispositions
 suivantes:
 
 Chapitre I
@@ -48,7 +48,7 @@ un débiteur d’aliments et une institution publique qui poursuit le remboursem
 Elle s’applique également aux transactions passées dans cette matière devant ces
 autorités et entre ces personnes,
 
-RO 1976 1559 ; FF 1975 II 1405
+RO 1976 1559; FF 1975 II 405
 1
 Art. 2 al. 1 de l’AF du 4 mars 1976 (RO 1976 1557)
 2
@@ -89,9 +89,10 @@ susceptibles de recours ordinaire, reconnues ou déclarées exécutoires dans l�
 requis si pareilles décisions peuvent y être rendues et exécutées.
 Art. 5
 La reconnaissance ou l’exécution de la décision peut néanmoins être refusée:
-1.
 
 2
+
+1.
 
 si la reconnaissance ou l’exécution de la décision est manifestement incompatible avec l’ordre public de l’Etat requis; ou
 
@@ -110,10 +111,7 @@ si la décision est incompatible avec une décision rendue entre les mêmes
 parties et sur le même objet, soit dans l’Etat requis, soit dans un autre Etat
 lorsque, dans ce dernier cas, elle réunit les conditions nécessaires à sa reconnaissance et à son exécution dans l’Etat requis.
 
-Reconnaissance et exécution de décisions relatives
-aux obligations alimentaires
-
-0.211.213.02
+Reconnaissance et exécution de D relatives aux obligations alimentaires. Conv. 0.211.213.02
 
 Art. 6
 Sans préjudice des dispositions de l’art. 5, une décision par défaut n’est reconnue ou
@@ -201,7 +199,8 @@ exécutoire;
 
 3.
 
-s’il s’agit d’une décision par défaut, l’original ou une copie certifiée conforme du document de nature à prouver que l’acte introductif d’instance
+s’il s’agit d’une décision par défaut, l’original ou une copie certifiée
+conforme du document de nature à prouver que l’acte introductif d’instance
 contenant les éléments essentiels de la demande a été régulièrement notifié
 ou signifié à la partie défaillante selon le droit de l’Etat d’origine;
 
@@ -210,12 +209,9 @@ ou signifié à la partie défaillante selon le droit de l’Etat d’origine;
 le cas échéant, toute pièce de nature à prouver qu’elle a obtenu l’assistance
 judiciaire ou une exemption de frais et dépens dans l’Etat d’origine;
 
-Reconnaissance et exécution de décisions relatives
-aux obligations alimentaires
+Reconnaissance et exécution de D relatives aux obligations alimentaires. Conv. 0.211.213.02
 
 5.
-
-0.211.213.02
 
 sauf dispense de l’autorité de l’Etat requis, la traduction certifiée conforme
 des documents mentionnés ci-dessus.
@@ -289,10 +285,7 @@ reconnaître ni déclarer exécutoires:
 
 6
 
-Reconnaissance et exécution de décisions relatives
-aux obligations alimentaires
-
-0.211.213.02
+Reconnaissance et exécution de D relatives aux obligations alimentaires. Conv. 0.211.213.02
 
 1.
 
@@ -303,7 +296,7 @@ un débiteur autre que l’époux ou l’ex-époux du créancier;
 2.
 
 les décisions et les transactions en matière d’obligations alimentaires
-a. entre collatéraux;
+a. entre collatéraux,
 b. entre alliés;
 
 3.
@@ -389,10 +382,7 @@ Etrangères des Pays-Bas.
 
 RS 0.193.501
 
-Reconnaissance et exécution de décisions relatives
-aux obligations alimentaires
-
-0.211.213.02
+Reconnaissance et exécution de D relatives aux obligations alimentaires. Conv. 0.211.213.02
 
 L’extension aura effet dans les rapports entre les Etats contractants qui, dans les
 douze mois après la réception de la notification prévue à l’art. 37, ch. 4, n’auront pas
@@ -424,14 +414,13 @@ notification mentionnée à l’alinéa précèdent.
 Art. 35
 La convention entrera en vigueur le premier jour du troisième mois du calendrier
 suivant le dépôt du troisième instrument de ratification d’acceptation ou d’approbation prévu par l’art. 30.
-
+Ensuite, la convention entrera en vigueur:
 9
 
 0.211.213.02
 
 Droit des personnes, de la famille et des successions. Droits réels
 
-Ensuite, la convention entrera en vigueur:
 –
 
 pour chaque Etat signataire ratifiant, acceptant ou approuvant postérieurement, le premier jour du troisième mois du calendrier après le dépôt de son
@@ -497,10 +486,7 @@ les dénonciations visées à l’art. 36;
 les réserves prévues aux art. 26 et 34, et le retrait des réserves prévu à
 l’art. 34.
 
-Reconnaissance et exécution de décisions relatives
-aux obligations alimentaires
-
-0.211.213.02
+Reconnaissance et exécution de D relatives aux obligations alimentaires. Conv. 0.211.213.02
 
 En foi de quoi, les soussignés, dûment autorisés, ont signé la présente convention.
 Fait à La Haye, le 2 octobre 1973, en français et en anglais, les deux textes faisant
@@ -515,7 +501,7 @@ international privé lors de sa Douzième session.
 
 Droit des personnes, de la famille et des successions. Droits réels
 
-Champ d'application le 1er août 20085
+Champ d’application le 28 janvier 20145
 Etats parties
 
 Ratification
@@ -523,6 +509,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Entrée en vigueur
+
+Albanie
 Allemagne*
 Australie*
 Danemark*
@@ -536,9 +525,12 @@ Italie*
 Lituanie*
 Luxembourg*
 Norvège*
-Pays-Bas* a
-Antilles néerlandaises
-Aruba
+Pays-Bas*
+Aruba*
+Curaçao*
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)*
+Sint Maarten*
 Pologne*
 Portugal*
 République tchèque*
@@ -551,6 +543,7 @@ Suisse
 Turquie*
 Ukraine*
 
+29 août
 28 janvier
 20 octobre
 7 octobre
@@ -567,28 +560,8 @@ Ukraine*
 12 décembre
 12 décembre
 12 décembre
-14 février
-4 décembre
-28 janvier
-21 décembre
-5 janvier
-15 août
-26 avril
-17 février
-18 mai
-23 août
-3 avril
 
-*
-
-a
-
-5
-
-12
-
-Entrée en vigueur
-
+2011 A
 1987
 2000 A
 1987
@@ -603,20 +576,10 @@ Entrée en vigueur
 1981
 1978
 1980
-1980
-1980
-1995 A
-1975
-1993 S
-1979
-1984
-2003
-1993 S
-1977
-1976
-1983
-2007 A
+1981
+1981
 
+1er décembre 2012
 1er avril
 1987
 1er février
@@ -646,6 +609,39 @@ Entrée en vigueur
 1981
 1er mars
 1981
+
+12 décembre
+12 décembre
+14 février
+4 décembre
+28 janvier
+21 décembre
+5 janvier
+15 août
+26 avril
+17 février
+18 mai
+23 août
+3 avril
+
+1980
+1980
+1995 A
+1975
+1993 S
+1979
+1984
+2003
+1993 S
+1977
+1976
+1983
+2007 A
+
+1er mars
+1981
+1er mars
+1981
 1er juillet
 1996
 1er août
@@ -667,12 +663,19 @@ Entrée en vigueur
 1er août
 2008
 
+*
+
 Réserves et déclarations
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet de la Conférence de la Haye:
+anglais peuvent être consultés à l’adresse du site Internet de la Conférence de La Haye:
 http://hcch.e-vision.nl/index_fr.php ou obtenus à la Direction du droit international public
 (DDIP), Section des traités internationaux, 3003 Berne.
-Pour le Royaume en Europe.
 
+5
+
+RO 1976 1559, 1977 1656, 1979 1561, 1980 639, 1981 510, 1982 668, 1983 1436, 1985
+488, 1987 837, 1988 2018, 1994 1160, 2005 1001, 2008 3743, 2014 449.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
+
+12
