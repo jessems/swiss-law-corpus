@@ -4,8 +4,8 @@ sr: "0.211.213.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/1559_1559_1559"
 title: "Convenzione del 2 ottobre 1973 concernente il riconoscimento e l'esecuzione delle decisioni in materia di obbligazioni alimentari"
 lang: "it"
-version: "2008-06-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1559_1559_1559/20080611/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1559_1559_1559-20080611-it-pdf-a.pdf"
+version: "2014-01-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1559_1559_1559/20140128/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1559_1559_1559-20140128-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 4 marzo 19762
 Istrumento di ratificazione depositato dalla Svizzera il 18 maggio 1976
 Entrata in vigore per la Svizzera il 1° agosto 1976
 
-(Stato 1° agosto 2008)
+(Stato 28 gennaio 2014)
 
 Gli Stati firmatari della presente Convenzione,
 Desiderosi di stabilire disposizioni comuni per disciplinare il riconoscimento e l’esecuzione reciproci di decisioni inerenti alle obbligazioni alimentari verso gli adulti,
@@ -116,7 +116,7 @@ qualora, in quest’ultimo caso, essa adempia le condizioni necessarie per il
 riconoscimento e l’esecuzione nello Stato richiesto.
 
 Riconoscimento ed esecuzione delle decisioni
-in materia d'obbligazioni alimentari
+in materia d’obbligazioni alimentari. Conv.
 
 0.211.213.02
 
@@ -150,8 +150,9 @@ L’autorità dello Stato richiesto è vincolata dagli accertamenti di fatto su 
 l’autorità dello Stato d’origine ha fondato la propria competenza.
 Art. 10
 Qualora la decisione verta su parecchie conclusioni della domanda d’alimenti e il
-riconoscimento o l’esecuzione non possa essere accordato per il tutto, l’autorità dello
-Stato richiesto applica la convenzione alla parte di decisione che può essere riconosciuta o dichiarata esecutoria.
+riconoscimento o l’esecuzione non possa essere accordato per il tutto, l’autorità
+dello Stato richiesto applica la convenzione alla parte di decisione che può essere
+riconosciuta o dichiarata esecutoria.
 Art. 114
 Qualora la decisione abbia ordinato la prestazione di alimenti con pagamenti periodici, l’esecuzione è accordata sia per i pagamenti scaduti sia per quelli maturandi.
 
@@ -207,7 +208,7 @@ conforme del documento atto a provare che l’atto introduttivo dell’istanza,
 contenente gli elementi essenziali della domanda, è stato regolarmente notificato o significato alla parte contumace secondo il diritto dello Stato d’origine;
 
 Riconoscimento ed esecuzione delle decisioni
-in materia d'obbligazioni alimentari
+in materia d’obbligazioni alimentari. Conv.
 
 0.211.213.02
 
@@ -247,8 +248,8 @@ invocare il riconoscimento o a domandare l’esecuzione della decisione in vece 
 creditore.
 Art. 20
 Impregiudicate le disposizioni dell’articolo 17, l’istituzione pubblica che invoca il
-riconoscimento o domanda l’esecuzione deve produrre ogni documento atto a provare ch’essa adempie le condizioni previste nell’articolo 18 numero 1 o nell’articolo 19
-e che le prestazioni sono state fornite al creditore d’alimenti.
+riconoscimento o domanda l’esecuzione deve produrre ogni documento atto a provare ch’essa adempie le condizioni previste nell’articolo 18 numero 1 o nell’articolo
+19 e che le prestazioni sono state fornite al creditore d’alimenti.
 
 5
 
@@ -282,8 +283,8 @@ Art. 25
 Qualsiasi Stato contraente può, in qualsiasi momento, dichiarare che le disposizioni
 della convenzione si estenderanno, nelle sue relazioni con gli Stati che avranno fatto
 la medesima dichiarazione, a qualsiasi atto autentico steso dinanzi a un’autorità o a
-un pubblico ufficiale, ricevuto ed esecutorio nello Stato d’origine, nella misura in cui
-queste disposizioni possono essere applicate a questi atti.
+un pubblico ufficiale, ricevuto ed esecutorio nello Stato d’origine, nella misura in
+cui queste disposizioni possono essere applicate a questi atti.
 Art. 26
 Qualsiasi Stato contraente può, conformemente all’articolo 34, riservarsi il diritto di
 non riconoscere né dichiarare esecutorie:
@@ -291,15 +292,14 @@ non riconoscere né dichiarare esecutorie:
 6
 
 Riconoscimento ed esecuzione delle decisioni
-in materia d'obbligazioni alimentari
+in materia d’obbligazioni alimentari. Conv.
 
 0.211.213.02
 
 1.
 
 le decisioni e le transazioni vertenti sugli alimenti dovuti per il periodo
-posteriore al matrimonio o al ventunesimo anniversario del creditore da parte
-di un debitore che non sia il coniuge o l’ex coniuge del creditore;
+posteriore al matrimonio o al ventunesimo anniversario del creditore da parte di un debitore che non sia il coniuge o l’ex coniuge del creditore;
 
 2.
 
@@ -394,7 +394,7 @@ Affari Esteri dei Paesi Bassi.
 RS 0.193.501
 
 Riconoscimento ed esecuzione delle decisioni
-in materia d'obbligazioni alimentari
+in materia d’obbligazioni alimentari. Conv.
 
 0.211.213.02
 
@@ -497,7 +497,7 @@ le disdette di cui all’articolo 36;
 le riserve previste negli articoli 26 e 34 e il ritiro delle riserve previsto nell’articolo 34.
 
 Riconoscimento ed esecuzione delle decisioni
-in materia d'obbligazioni alimentari
+in materia d’obbligazioni alimentari. Conv.
 
 0.211.213.02
 
@@ -514,7 +514,7 @@ occasione della sua Dodicesima sessione.
 
 Diritto delle persone, di famiglia e successorio. Diritti reali
 
-Campo d'applicazione il 1° agosto 20086
+Campo d’applicazione il 28 gennaio 20146
 Stati partecipanti
 
 Ratifica
@@ -522,6 +522,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Entrata in vigore
+
+Albania
 Australia*
 Ceca, Repubblica*
 Danimarca*
@@ -536,8 +539,11 @@ Lituania*
 Lussemburgo*
 Norvegia*
 Paesi Bassi*
-Antille olandesi
-Aruba
+Aruba*
+Curaçao*
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)*
+Sint Maarten*
 Polonia*
 Portogallo*
 Regno Unito*
@@ -550,6 +556,7 @@ Svizzera
 Turchia*
 Ucraina*
 
+29 agosto
 20 ottobre
 28 gennaio
 7 ottobre
@@ -566,20 +573,8 @@ Ucraina*
 12 dicembre
 12 dicembre
 12 dicembre
-14 febbraio
-4 dicembre
-21 dicembre
-5 gennaio
-15 agosto
-26 aprile
-16 giugno
-17 febbraio
-18 maggio
-23 agosto
-3 aprile
 
-Entrata in vigore
-
+2011 A
 2000 A
 1993 S
 1987
@@ -594,6 +589,41 @@ Entrata in vigore
 1981
 1978
 1980
+1981
+1981
+
+1° dicembre
+1° febbraio
+1° gennaio
+1° gennaio
+1° gennaio
+1° aprile
+1° luglio
+1° ottobre
+1° aprile
+1° febbraio
+1° gennaio
+1° ottobre
+1° giugno
+1° luglio
+1° marzo
+1° marzo
+1° marzo
+
+12 dicembre
+12 dicembre
+14 febbraio
+4 dicembre
+21 dicembre
+5 gennaio
+15 agosto
+26 aprile
+16 giugno
+17 febbraio
+18 maggio
+23 agosto
+3 aprile
+
 1980
 1980
 1995 A
@@ -608,28 +638,6 @@ Entrata in vigore
 1983
 2007 A
 
-1° febbraio 2002
-1° gennaio 1993
-1° gennaio 1988
-1° gennaio 1988
-1° aprile
-1998
-1° luglio
-1983
-1° ottobre
-1977
-1° aprile
-1987
-1° febbraio 2004
-1° gennaio 1982
-1° ottobre
-2003
-1° giugno
-1981
-1° luglio
-1978
-1° marzo
-1981
 1° marzo
 1981
 1° marzo
@@ -653,16 +661,36 @@ Entrata in vigore
 1° agosto
 2008
 
+2012
+2002
+1993
+1988
+1988
+1998
+1983
+1977
+1987
+2004
+1982
+2003
+1981
+1978
+1981
+1981
+1981
+
 *
 
 Riserve e dichiarazioni.
-Le riserve e le dichiarazione non sono pubblicate nella RU. Il testo, in francese e inglese,
-può essere consultare sul sito Internet della Conferenza dell’Aja: http://hcch.evision.nl/index_fr.php oppure ottenuto presso la Direzione del diritto internazionale
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultato sul sito Internet della Conferenza dell’Aja: http://hcch.evision.nl/index_fr.php oppure ottenuto presso la Direzione del diritto internazionale
 pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 6
 
+RU 1976 1559, 1977 1656, 1979 1561, 1980 639, 1981 510, 1982 668, 1983 1436, 1985
+488, 1987 837, 1988 2018, 1994 1160, 2005 1001, 2008 3743 e 2014 449.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 12

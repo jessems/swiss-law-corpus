@@ -4,8 +4,8 @@ sr: "0.211.213.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/1559_1559_1559"
 title: "Übereinkommen vom 2. Oktober 1973 über die Anerkennung und Vollstreckung von Unterhaltsentscheidungen"
 lang: "de"
-version: "2008-06-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1559_1559_1559/20080611/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1559_1559_1559-20080611-de-pdf-a.pdf"
+version: "2014-01-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1559_1559_1559/20140128/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1559_1559_1559-20140128-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 4. März 19762
 Schweizerische Ratifikationsurkunde hinterlegt am 18. Mai 1976
 In Kraft getreten für die Schweiz am 1. August 1976
 
-(Stand am 1. August 2008)
+(Stand am 28. Januar 2014)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 in dem Wunsch, gemeinsame Bestimmungen zur Regelung der gegenseitigen Anerkennung und Vollstreckung von Entscheidungen über die Unterhaltspflicht gegenüber Erwachsenen aufzustellen,
@@ -114,7 +114,7 @@ wenn ein denselben Gegenstand betreffendes Verfahren zwischen denselben
 Parteien vor einer Behörde des Vollstreckungsstaates anhängig und als erstes
 eingeleitet worden ist; oder
 
-Anerkennung und Vollstreckung von Unterhaltsentscheidungen
+Anerkennung und Vollstreckung von Unterhaltsentscheidungen. Übereink.
 
 4.
 
@@ -202,7 +202,7 @@ auch immer, geleistet zu werden.
 
 Siehe AS 1976 1557 Art. 2 Abs. 3.
 
-Anerkennung und Vollstreckung von Unterhaltsentscheidungen
+Anerkennung und Vollstreckung von Unterhaltsentscheidungen. Übereink.
 
 0.211.213.02
 
@@ -292,7 +292,7 @@ oder Vollstreckung einer Entscheidung oder eines Vergleiches zu erwirken.
 
 6
 
-Anerkennung und Vollstreckung von Unterhaltsentscheidungen
+Anerkennung und Vollstreckung von Unterhaltsentscheidungen. Übereink.
 
 0.211.213.02
 
@@ -383,7 +383,7 @@ Angelegenheiten der Niederlande zu hinterlegen.
 
 8
 
-Anerkennung und Vollstreckung von Unterhaltsentscheidungen
+Anerkennung und Vollstreckung von Unterhaltsentscheidungen. Übereink.
 
 0.211.213.02
 
@@ -467,7 +467,7 @@ Dieses Übereinkommen gilt für die Dauer von fünf Jahren, vom Tag seines Inkra
 
 10
 
-Anerkennung und Vollstreckung von Unterhaltsentscheidungen
+Anerkennung und Vollstreckung von Unterhaltsentscheidungen. Übereink.
 
 0.211.213.02
 
@@ -528,7 +528,7 @@ Zwölften Tagung war, auf diplomatischem Weg eine beglaubigte Abschrift.
 
 Personen-, Familien-, Erb- und Sachenrecht
 
-Geltungsbereich des Übereinkommens am 11. Juni 20086
+Geltungsbereich des Übereinkommens am 28. Januar 20146
 Vertragsstaaten
 
 Ratifikation
@@ -538,6 +538,7 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Albanien
 Australien*
 Dänemark*
 Färöer*
@@ -550,8 +551,11 @@ Italien*
 Litauen*
 Luxemburg*
 Niederlande*
-Aruba
-Niederländische Antillen
+Aruba*
+Curaçao*
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)*
+Sint Maarten*
 Norwegen*
 Polen*
 Portugal*
@@ -566,6 +570,8 @@ Vereinigtes Königreich*
 Insel Man*
 Jersey
 
+29. August
+2011 B
 20. Oktober
 2000 B
 7. Oktober
@@ -586,7 +592,40 @@ Jersey
 2002 B
 19. März
 1981
-12. Dezember 1980
+12. Dezember 1981
+12. Dezember 1981
+12. Dezember 1981
+
+1. Dezember 2012
+1. Februar
+2002
+1. Januar
+1988
+1. Januar
+1988
+1. April
+1987
+1. April
+1998
+1. Juli
+1983
+1. Oktober
+1977
+1. Februar
+2004
+1. Januar
+1982
+1. Oktober
+2003
+1. Juni
+1981
+1. Màrz
+1981
+1. März
+1981
+1. März
+1981
+
 12. Dezember 1980
 12. Dezember 1980
 12. April
@@ -614,30 +653,6 @@ Jersey
 15. August
 2003
 
-1. Februar
-2002
-1. Januar
-1988
-1. Januar
-1988
-1. April
-1987
-1. April
-1998
-1. Juli
-1983
-1. Oktober
-1977
-1. Februar
-2004
-1. Januar
-1982
-1. Oktober
-2003
-1. Juni
-1981
-1. März
-1981
 1. März
 1981
 1. März
@@ -668,14 +683,15 @@ Jersey
 
 *
 
-Vorbehalte und Erklärungen siehe hiernach.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internet-Seite der Haager Konferenz:
-http://hcch.e-vision.nl/index_fr.php?act=conventions.listing eingesehen oder
-bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Haager Konferenz:
+http://hcch.e-vision.nl/index_fr.php eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern bezogen werden.
 
 6
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 1976 1559, 1977 1656, 1979 1561, 1980 639, 1981 510, 1982 668, 1983 1436, 1985
+488, 1987 837, 1988 2018, 1994 1160, 2005 1001, 2008 3743 und 2014 449. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
+(www.eda.admin.ch/vertraege).
 
 12
