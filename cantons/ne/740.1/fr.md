@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "740.1"
 title: "Loi sur l'énergie"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/60282/fr"
+version: "2014-01-28"
+source: "https://www.lexfind.ch/tolv/60283/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11405"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Loi
 sur l'énergie (LCEn)
 
 Etat au
-er
-1 janvier 2013
+28 janvier 2014
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'énergie (LEne), du 26 juin 19981);
@@ -154,6 +153,7 @@ Département
 Art. 8 1Le département désigné par le Conseil d'Etat (ci-après: le
 département) exerce les attributions qui lui sont conférées par la présente loi et
 ses dispositions d'exécution.
+
 5)
 6)
 
@@ -222,7 +222,7 @@ Art. 11 Les communes participent à l'application de la présente loi.
 Commissions
 consultatives
 
-Art. 128) 1 Les communes se dotent d'une commission consultative de
+Art. 128) 1Les communes se dotent d'une commission consultative de
 l'énergie; les compétences de cet organe peuvent être confiées à une
 commission existante.
 2
@@ -241,8 +241,8 @@ Collaboration
 Art. 14 1Lorsqu'ils ordonnent l'exécution des mesures prévues dans la
 présente loi, le département et le service s'assurent de la collaboration des
 
-7
-8
+7)
+8)
 
 er
 
@@ -701,9 +701,6 @@ Compostage
 Art. 36 Les déchets verts qui s'y prêtent sont, dans la mesure du possible,
 valorisés par méthanisation.
 
-CHAPITRE 6
-Utilisation économe et rationnelle de l'énergie
-
 17)
 
 er
@@ -723,6 +720,8 @@ Introduit par L du 1 novembre 2011 (FO 2011 N° 45) avec effet au 1 janvier 2013
 8
 
 740.1
+CHAPITRE 6
+Utilisation économe et rationnelle de l'énergie
 Mesures
 
 Art. 37 1Dans le but d'utiliser l'énergie de manière économe et rationnelle et
@@ -793,11 +792,6 @@ Art. 3922) 1Le certificat énergétique cantonal des bâtiments (CECB®) reconnu
 au plan national est déclaré certificat officiel cantonal permettant l'octroi de
 subvention. Celui-ci, ainsi que le certificat Display® sont établis par un expert
 agréé et répartissent les bâtiments en classes d'efficacité.
-2
-
-Les propriétaires doivent déterminer les performances énergétiques des
-bâtiments suivants pour lesquels un permis de construire a été délivré avant le
-1er janvier 1990:
 
 20)
 
@@ -818,6 +812,11 @@ Teneur selon L du 1 novembre 2011 (FO 2011 N°45) avec effet au 1 janvier 2013
 9
 
 740.1
+2
+
+Les propriétaires doivent déterminer les performances énergétiques des
+bâtiments suivants pour lesquels un permis de construire a été délivré avant le
+1er janvier 1990:
 a) les bâtiments dont la surface de référence énergétique totale dépasse les
 1000m2;
 b) les bâtiments d'habitation où il existe au moins cinq utilisateurs d'une
@@ -878,14 +877,6 @@ Art. 4127) 1Les installations de chauffage et de préparation d'eau chaude
 seront conçues, montées et exploitées conformément à l'état de la technique,
 de manière à assurer une consommation d'énergie aussi limitée que possible
 et à éviter les nuisances.
-2
-
-Le Conseil d’Etat édicte des dispositions sur le décompte individuel des frais
-de chauffage et d'eau chaude sanitaire dans les bâtiments neufs et lors de
-rénovations d'envergure.
-3
-
-Il peut en édicter sur le chauffage de plein air.
 
 23)
 
@@ -914,6 +905,15 @@ Teneur selon L du 1 novembre 2011 (FO 2011 N° 45) avec effet au 1 janvier 2013
 10
 
 740.1
+2
+
+Le Conseil d’Etat édicte des dispositions sur le décompte individuel des frais
+de chauffage et d'eau chaude sanitaire dans les bâtiments neufs et lors de
+rénovations d'envergure.
+3
+
+Il peut en édicter sur le chauffage de plein air.
+
 Aération des
 locaux
 
@@ -979,16 +979,6 @@ d'enseignes et de réclames lumineuses, ainsi que pour tout autre éclairage
 extérieur privé visible au loin et, en particulier, fixer les conditions en matière
 d'efficacité énergétique.
 
-Chauffage
-électrique
-
-Art. 4731) 1Les chauffages électriques fixes à résistance pour le chauffage des
-bâtiments sont interdits dès le 1er janvier 2030.
-2
-
-Le montage de nouveaux chauffages électriques fixes à résistance pour le
-chauffage principal ou d'appoint des bâtiments est interdit.
-
 28)
 
 er
@@ -1003,15 +993,20 @@ Introduit par L du 1 novembre 2011 (FO 2011 N° 45) avec effet au 1 janvier 2013
 er
 er
 Introduit par L du 1 novembre 2011 (FO 2011 N° 45) avec effet au 1 janvier 2013
-31)
-er
-er
-Teneur selon L du 1 novembre 2011 (FO 2011 N° 45) avec effet au 1 janvier 2013
 29)
 
 11
 
 740.1
+Chauffage
+électrique
+
+Art. 4731) 1Les chauffages électriques fixes à résistance pour le chauffage des
+bâtiments sont interdits dès le 1er janvier 2030.
+2
+
+Le montage de nouveaux chauffages électriques fixes à résistance pour le
+chauffage principal ou d'appoint des bâtiments est interdit.
 3
 
 Il est interdit de remplacer un chauffage électrique fixe à résistance alimentant
@@ -1074,6 +1069,17 @@ l'énergie
 
 Art. 52 1Il est créé un fonds cantonal de l'énergie, destiné à financer les
 subventions cantonales.
+31)
+
+12
+
+er
+
+er
+
+Teneur selon L du 1 novembre 2011 (FO 2011 N° 45) avec effet au 1 janvier 2013
+
+740.1
 2
 
 Ce fonds est alimenté par les contributions globales annuelles de la
@@ -1084,10 +1090,6 @@ Utilisation du fonds Art. 53
 
 Le Conseil d'Etat décide de l'utilisation du fonds, conformément à sa
 destination.
-
-12
-
-740.1
 2
 
 Le résumé des comptes est publié chaque année avec le compte général de
@@ -1158,13 +1160,6 @@ département.
 
 Si le service en fait la demande, le dossier doit lui être communiqué.
 
-Dispositions
-transitoires
-
-Art. 60 Les dispositions de la présente loi sont applicables aux projets de
-construction dont la procédure d'autorisation n'est pas engagée au moment de
-l'entrée en vigueur de la loi.
-
 32)
 
 er
@@ -1180,6 +1175,14 @@ er
 13
 
 740.1
+
+Dispositions
+transitoires
+
+Art. 60 Les dispositions de la présente loi sont applicables aux projets de
+construction dont la procédure d'autorisation n'est pas engagée au moment de
+l'entrée en vigueur de la loi.
+
 Abrogation du
 droit antérieur
 
@@ -1202,14 +1205,22 @@ présente loi.
 
 Il fixe la date de son entrée en vigueur.
 
+Disposition transitoire à la modification du 1er novembre 201136)
+L'article 32a est applicable à toutes les procédures qui portent sur la
+construction de centrales thermoélectriques à énergie fossile et qui sont en
+suspens au moment de l'entrée en vigueur de la présente disposition
+transitoire.
+
 Loi promulguée par le Conseil d'Etat le 22 août 2001.
 L'entrée en vigueur est fixée avec effet au 1er janvier 2002.
 
 35)
+36)
 
 14
 
 RLN VII 904
+FO 2014 N° 7
 
 740.1
 TABLE DES MATIERES
