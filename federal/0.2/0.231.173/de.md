@@ -4,8 +4,8 @@ sr: "0.231.173"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2725_2725_2725"
 title: "Übereinkommen vom 21. Mai 1974 über die Verbreitung der durch Satelliten übertragenen programmtragenden Signale"
 lang: "de"
-version: "2011-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2725_2725_2725/20110125/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2725_2725_2725-20110125-de-pdf-a.pdf"
+version: "2014-01-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2725_2725_2725/20140130/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2725_2725_2725-20140130-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 4. Juni 19921
 Schweizerische Ratifikationsurkunde hinterlegt am 24. Juni 1993
 In Kraft getreten für die Schweiz am 24. September 1993
 
-(Stand am 25. Januar 2011)
+(Stand am 30. Januar 2014)
 
 Die Vertragsstaaten,
 im Bewusstsein, dass die Verwendung von Satelliten für die Verbreitung programmtragender Signale sowohl im Umfang als auch in der geographischen Reichweite
@@ -96,7 +96,8 @@ Dieses Übereinkommen ist nicht anzuwenden, wenn die von dem Ursprungsunternehme
 
 2
 
-Verbreitung der durch Satelliten übertragenen programmtragenden Signale
+Verbreitung der durch Satelliten übertragenen programmtragenden Signale.
+Übereink.
 
 0.231.173
 
@@ -132,13 +133,13 @@ Art. 8
 (2) Jeder Vertragsstaat, dessen innerstaatliche Rechtsvorschriften dies am 21. Mai
 1974 vorsehen, kann durch eine beim Generalsekretär der Vereinten Nationen zu
 hinterlegende schriftliche Notifikation erklären, dass für seine Zwecke die in Artikel
-2 Absatz 1 enthaltenen Worte «für den Fall, dass das Ursprungsunternehmen Staatsangehöriger eines anderen Vertragsstaats ist» als durch die Worte «für den Fall, dass
-3
+2 Absatz 1 enthaltenen Worte «für den Fall, dass das Ursprungsunternehmen Staats3
 
 0.231.173
 
 Urheberrecht
 
+angehöriger eines anderen Vertragsstaats ist» als durch die Worte «für den Fall, dass
 die Signale vom Hoheitsgebiet eines anderen Vertragsstaats aus ausgestrahlt werden» ersetzt angesehen werden.
 (3) a) Jeder Vertragsstaat, der am 21. Mal 1974 den Schutz hinsichtlich der
 Verbreitung von programmtragenden Signalen durch Draht, Kabel oder andere ähnliche Verbindungsmittel an einen öffentlichen Abonnentenkreis beschränkt oder ausschliesst, kann durch eine beim Generalsekretär der Vereinten Nationen zu hinterlegende schriftliche Notifikation erklären, dass er,
@@ -171,7 +172,8 @@ tritt das Übereinkommen drei Monate nach Hinterlegung seiner Urkunde in Kraft.
 
 SR 0.193.501
 
-Verbreitung der durch Satelliten übertragenen programmtragenden Signale
+Verbreitung der durch Satelliten übertragenen programmtragenden Signale.
+Übereink.
 
 0.231.173
 
@@ -215,7 +217,7 @@ Geschehen zu Brüssel am 21. Mai 1974.
 
 Urheberrecht
 
-Geltungsbereich am 25. Januar 20114
+Geltungsbereich am 30. Januar 20144
 Vertragsstaaten
 
 Ratifikation
@@ -228,6 +230,7 @@ Armenien
 Australien
 Bahrain
 Bosnien und Herzegowina
+Chile
 Costa Rica
 Deutschland*
 El Salvador
@@ -236,6 +239,8 @@ Honduras
 Italien*
 Jamaika
 Kenia
+Kolumbien
+Korea (Süd-)
 Kroatien
 Marokko
 Mazedonien
@@ -264,6 +269,8 @@ Trinidad und Tobago*
 2007 B
 12. Januar
 1994 N
+8. März
+2011 B
 25. März
 1999 B
 25. Mai
@@ -280,6 +287,8 @@ Trinidad und Tobago*
 1999 B
 6. Januar
 1976
+20. Dezember 2013 B
+19. Dezember 2011 B
 26. Juli
 1993 N
 31. März
@@ -323,6 +332,8 @@ Trinidad und Tobago*
 2007
 6. März
 1992
+8. Juni
+2011
 25. Juni
 1999
 25. August
@@ -339,6 +350,10 @@ Trinidad und Tobago*
 2000
 25. August
 1979
+20. März
+2014
+19. März
+2012
 8. Oktober
 1991
 30. Juni
@@ -380,11 +395,12 @@ Trinidad und Tobago*
 
 6
 
-AS 1993 2730, 2004 1129, 2008 3701 und 2011 523. Eine aktualisierte Fassung des
-Geltungsbereiches findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 1993 2725, 2004 1129, 2008 3701, 2011 523 und 2014 451.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
-Verbreitung der durch Satelliten übertragenen programmtragenden Signale
+Verbreitung der durch Satelliten übertragenen programmtragenden Signale.
+Übereink.
 
 Vertragsstaaten
 

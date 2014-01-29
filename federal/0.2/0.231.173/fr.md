@@ -4,8 +4,8 @@ sr: "0.231.173"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2725_2725_2725"
 title: "Convention du 21 mai 1974 concernant la distribution de signaux porteurs de programmes transmis par satellite"
 lang: "fr"
-version: "2011-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2725_2725_2725/20110125/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2725_2725_2725-20110125-fr-pdf-a.pdf"
+version: "2014-01-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2725_2725_2725/20140130/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2725_2725_2725-20140130-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,9 @@ Approuvée par l’Assemblée fédérale le 4 juin 19921
 Instrument de ratification déposé par la Suisse le 24 juin 1993
 Entrée en vigueur pour la Suisse le 24 septembre 1993
 
-(Etat le 25
+(Etat le 30
 
-janvier 2011)
+janvier 2014)
 
 Les Etats contractants,
 constatant que l’utilisation de satellites pour la distribution de signaux porteurs de
@@ -102,7 +102,7 @@ public en général à partir du satellite.
 
 2
 
-Distribution de signaux porteurs de programmes transmis par satellites
+Distribution de signaux porteurs de programmes transmis par satellites. Conv.
 
 0.231.173
 
@@ -193,7 +193,7 @@ son instrument.
 
 RS 0.193.501
 
-Distribution de signaux porteurs de programmes transmis par satellites
+Distribution de signaux porteurs de programmes transmis par satellites. Conv.
 
 0.231.173
 
@@ -243,7 +243,7 @@ Fait à Bruxelles ce vingt-et-un mai 1974.
 
 Droit d’auteur
 
-Champ d'application le 25 janvier 20114
+Champ d’application le 30 janvier 20144
 Etats parties
 
 Ratification
@@ -259,6 +259,9 @@ Australie
 Autriche
 Bahreïn
 Bosnie et Herzégovine
+Chili
+Colombie
+Corée (Sud)
 Costa Rica
 Croatie
 El Salvador
@@ -285,6 +288,8 @@ Singapour
 Slovénie
 Suisse
 Togo
+Trinité-et-Tobago*
+Vietnam
 
 25 mai
 1979
@@ -297,6 +302,10 @@ Togo
 2007 A
 12 janvier
 1994 S
+8 mars
+2011 A
+20 décembre 2013 A
+19 décembre 2011 A
 25 mars
 1999 A
 26 juillet
@@ -343,114 +352,109 @@ Togo
 1993
 10 mars
 2003 A
+1er août
+1996 A
+12 octobre
+2005 A
 
 25 août
-13 décembre
+1979
+13 décembre 1993
 26 octobre
+1990
 6 août
+1982
 1er mai
+2007
 6 mars
+1992
+8 juin
+2011
+20 mars
+2014
+19 mars
+2012
 25 juin
+1999
 8 octobre
+1991
 22 juillet
+2008
 7 mars
+1985
 22 octobre
+1991
 7 avril
+2008
 7 juillet
+1981
 12 janvier
+2000
 25 août
-17 novembre
+1979
+17 novembre 1991
 30 juin
+1983
 25 août
+1979
 28 octobre
+2008
 3 juin
+2006
 25 août
+1979
 18 mars
-25 septembre
+2008
+25 septembre 1985
 7 août
+1985
 11 mars
+1996
 20 janvier
+1989
 25 juillet
+2001
 27 avril
+1992
 27 avril
+2005
 25 juin
-24 septembre
+1991
+24 septembre 1993
 10 juin
+2003
+1er novembre 1996
+12 janvier
+2006
 
 4
 
 6
 
-1979
-1993
-1990
-1982
-2007
-1992
-1999
-1991
-2008
-1985
-1991
-2008
-1981
-2000
-1979
-1991
-1983
-1979
-2008
-2006
-1979
-2008
-1985
-1985
-1996
-1989
-2001
-1992
-2005
-1991
-1993
-2003
-
-RO 1993 2730, 2004 1129, 2008 3701 et 2011 523.
+RO 1993 2730, 2004 1129, 2008 3701, 2011 523, 2014 451.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
-Distribution de signaux porteurs de programmes transmis par satellites
+Distribution de signaux porteurs de programmes transmis par satellites. Conv.
 
 Etats parties
+
+*
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
 
-Trinité-et-Tobago*
-Vietnam
-
-1er août
-12 octobre
-
-*
-
 0.231.173
 
 Entrée en vigueur
 
-1996 A
-2005 A
-
-1er novembre 1996
-12 janvier
-2006
-
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet de l’Organisation mondiale de
-la propriété intellectuelle : www.ompi.org/treaties/index-fr.html ou obtenus à la Direction
-du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la
+propriété intellectuelle : www.ompi.org/treaties/index-fr.html ou obtenus à la Direction du
+droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 
 7
 
