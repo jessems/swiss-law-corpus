@@ -4,8 +4,8 @@ sr: "0.515.091.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/23"
 title: "Protocole sur l'interdiction ou la limitation de l'emploi des mines, pièges et autres dispositifs, tel qu'il a été modifié le 3 mai 1996 (Protocole II, tel qu'il a été modifié le 3 mai 1996), annexé à la Convention sur l'interdiction ou la limitation de l'emploi de certaines armes classiques qui peuvent être considérées comme produisant des effets traumatiques excessifs ou comme frappant sans discrimination"
 lang: "fr"
-version: "2011-01-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/23/20110112/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-23-20110112-fr-pdf-a.pdf"
+version: "2014-01-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/23/20140130/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-23-20140130-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -25,11 +25,11 @@ Approuvé par l’Assemblée fédérale le 8 décembre 19971
 Instrument de ratification déposé par la Suisse le 24 mars 1998
 Entré en vigueur pour la Suisse le 3 décembre 1998
 
-(Etat le 12
+(Etat le 30
 
 Art. 1
 
-janvier 2011)
+janvier 2014)
 
 Protocole modifié
 
@@ -125,7 +125,7 @@ Par «objectif militaire», dans la mesure où des biens sont visés, tout bien 
 par sa nature, son emplacement, sa destination ou son utilisation apporte une
 contribution effective à l’action militaire et dont la destruction totale ou par-
 
-Interdiction ou limitation de l'emploi de certaines armes classiques. Prot.
+Interdiction ou limitation de l’emploi de certaines armes classiques. Prot.
 
 0.515.091.2
 
@@ -230,7 +230,7 @@ des armes auxquelles s’applique le présent article. Par précautions possible
 
 4
 
-Interdiction ou limitation de l'emploi de certaines armes classiques. Prot.
+Interdiction ou limitation de l’emploi de certaines armes classiques. Prot.
 
 0.515.091.2
 
@@ -357,7 +357,7 @@ d)
 
 à des installations, du matériel, des fournitures ou des transports sanitaires;
 
-Interdiction ou limitation de l'emploi de certaines armes classiques. Prot.
+Interdiction ou limitation de l’emploi de certaines armes classiques. Prot.
 
 0.515.091.2
 
@@ -483,7 +483,7 @@ ou entretenus conformément à l’art. 3 et au par. 2 de l’art. 5 du présent
 
 8
 
-Interdiction ou limitation de l'emploi de certaines armes classiques. Prot.
+Interdiction ou limitation de l’emploi de certaines armes classiques. Prot.
 
 0.515.091.2
 
@@ -588,7 +588,7 @@ connus dans la zone où la force ou la mission s’acquitte de ses tâches
 
 RS 0.120
 
-Interdiction ou limitation de l'emploi de certaines armes classiques. Prot.
+Interdiction ou limitation de l’emploi de certaines armes classiques. Prot.
 
 0.515.091.2
 
@@ -717,7 +717,7 @@ d)
 examine l’évolution des technologies afin de protéger la population civile
 des effets des mines qui frappent sans discrimination.
 
-Interdiction ou limitation de l'emploi de certaines armes classiques. Prot.
+Interdiction ou limitation de l’emploi de certaines armes classiques. Prot.
 
 0.515.091.2
 
@@ -822,7 +822,7 @@ l’environnement, autant que faire se peut.
 
 14
 
-Interdiction ou limitation de l'emploi de certaines armes classiques. Prot.
+Interdiction ou limitation de l’emploi de certaines armes classiques. Prot.
 
 0.515.091.2
 
@@ -919,7 +919,7 @@ espacement: les signaux devraient être placés autour du champ de mines ou
 d’une zone minée à une distance suffisante pour pouvoir être vus en tout
 point par un civil qui approche de la zone.»
 
-Interdiction ou limitation de l'emploi de certaines armes classiques. Prot.
+Interdiction ou limitation de l’emploi de certaines armes classiques. Prot.
 
 0.515.091.2
 Appendice
@@ -941,11 +941,11 @@ l’art. 8 de la Convention.
 
 18
 
-Interdiction ou limitation de l'emploi de certaines armes classiques. Prot.
+Interdiction ou limitation de l’emploi de certaines armes classiques. Prot.
 
 0.515.091.2
 
-Champ d’application le 12 janvier 20117
+Champ d’application le 30 janvier 20147
 Etats parties
 
 Ratification
@@ -1155,9 +1155,9 @@ Entrée en vigueur
 2009
 2004
 
-RO 2004 359, 2006 813, 2008 4123 et 2011 527.
+RO 2004 341, 2006 813, 2008 4123, 2011 527, 2014 453.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 19
 
@@ -1179,6 +1179,7 @@ Italie*
 Jamaïque
 Japon
 Jordanie
+Koweït
 Lettonie
 Libéria
 Liechtenstein*
@@ -1192,6 +1193,7 @@ Malte
 Maroc
 Moldova
 Monaco
+Monténégro
 Nauru
 Nicaragua
 Niger
@@ -1213,8 +1215,6 @@ Russie*
 Saint-Siège
 Saint-Vincent-et-les Grenadines
 Sénégal
-Seychelles
-Sierra Leone
 
 30 janvier
 2 septembre
@@ -1225,6 +1225,7 @@ Sierra Leone
 25 septembre
 10 juin
 6 septembre
+24 mai
 22 août
 16 septembre
 19 novembre
@@ -1238,6 +1239,7 @@ Sierra Leone
 19 mars
 16 juillet
 12 août
+30 décembre
 12 novembre
 5 décembre
 18 septembre
@@ -1259,8 +1261,6 @@ Sierra Leone
 22 juillet
 6 décembre
 29 novembre
-8 juin
-30 septembre
 
 20
 
@@ -1275,6 +1275,7 @@ Entrée en vigueur
 2008
 1997
 2000
+2013
 2002
 2005
 1997
@@ -1288,6 +1289,7 @@ Entrée en vigueur
 2002
 2001
 1997
+2011
 2001
 2000
 2007
@@ -1309,8 +1311,6 @@ Entrée en vigueur
 1997
 2010
 1999
-2000
-2004
 
 3 décembre
 2 mars
@@ -1321,6 +1321,7 @@ Entrée en vigueur
 25 mars
 3 décembre
 6 mars
+24 novembre
 22 février
 16 mars
 3 décembre
@@ -1334,6 +1335,7 @@ Entrée en vigueur
 19 septembre
 16 janvier
 3 décembre
+30 juin
 12 mai
 5 juin
 18 mars
@@ -1355,8 +1357,6 @@ Entrée en vigueur
 22 janvier
 6 juin
 29 mai
-8 décembre
-30 mars
 
 1998
 2000
@@ -1367,6 +1367,7 @@ Entrée en vigueur
 2009
 1998
 2001
+2013
 2003
 2006
 1998
@@ -1380,6 +1381,7 @@ Entrée en vigueur
 2002
 2002
 1998
+2012
 2002
 2001
 2008
@@ -1401,16 +1403,17 @@ Entrée en vigueur
 1998
 2011
 2000
-2000
-2005
 
-Interdiction ou limitation de l'emploi de certaines armes classiques. Prot.
+Interdiction ou limitation de l’emploi de certaines armes classiques. Prot.
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Serbie
+Seychelles
+Sierra Leone
 Slovaquie
 Slovénie
 Sri Lanka
@@ -1423,7 +1426,11 @@ Turquie
 Ukraine*
 Uruguay
 Venezuela
+Zambie
 
+14 février
+8 juin
+30 septembre
 30 novembre
 3 décembre
 24 septembre
@@ -1436,6 +1443,7 @@ Venezuela
 15 décembre
 18 août
 19 avril
+25 septembre
 
 *
 
@@ -1443,6 +1451,9 @@ Venezuela
 
 Entrée en vigueur
 
+2011
+2000
+2004
 1999
 2002
 2004
@@ -1455,7 +1466,11 @@ Entrée en vigueur
 1999
 1998
 2005
+2013
 
+14 août
+8 décembre
+30 mars
 30 mai
 3 juin
 24 mars
@@ -1468,7 +1483,11 @@ Entrée en vigueur
 15 juin
 18 février
 19 octobre
+25 mars
 
+2011
+2000
+2005
 2000
 2003
 2005
@@ -1481,10 +1500,11 @@ Entrée en vigueur
 2000
 1999
 2005
+2014
 
 Réserves et déclarations
 Les réserves et déclarations, à l’exception de celle de la Suisse, ne sont pas publiées au
-RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
+RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
 des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit international
 public (DDIP), Section des traités internationaux, 3003 Berne.
 
