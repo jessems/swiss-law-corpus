@@ -4,8 +4,8 @@ sr: "0.515.091.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/23"
 title: "Protokoll über das Verbot oder die Beschränkung des Einsatzes von Minen, Sprengfallen und anderen Vorrichtungen in der am 3. Mai 1996 geänderten Fassung (Protokoll II in der am 3. Mai 1996 geänderten Fassung) zu dem Übereinkommen vom 10. Oktober 1980 über das Verbot oder die Beschränkung des Einsatzes bestimmter konventioneller Waffen, die übermässige Leiden verursachen oder unterschiedslos wirken können"
 lang: "de"
-version: "2011-01-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/23/20110112/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-23-20110112-de-pdf-a.pdf"
+version: "2014-01-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/23/20140130/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-23-20140130-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -26,7 +26,7 @@ Von der Bundesversammlung genehmigt am 8. Dezember 19972
 Ratifikationsurkunde von der Schweiz hinterlegt am 24. März 1998
 In Kraft getreten für die Schweiz am 3. Dezember 1998
 
-(Stand am 12. Januar 2011)
+(Stand am 30. Januar 2014)
 
 Art. 1
 
@@ -116,7 +116,7 @@ macht, verletzt oder tötet;
 SR 0.518.12, 0.518.23, 0.518.42 und 0.518.51
 
 Verbot oder Beschränkung des Einsatzes
-von Minen, Sprengfallen und anderen Vorrichtungen - Prot.
+von Minen, Sprengfallen und anderen Vorrichtungen. Prot.
 
 0.515.091.2
 
@@ -217,7 +217,7 @@ zu richten.
 4
 
 Verbot oder Beschränkung des Einsatzes
-von Minen, Sprengfallen und anderen Vorrichtungen - Prot.
+von Minen, Sprengfallen und anderen Vorrichtungen. Prot.
 
 0.515.091.2
 
@@ -325,7 +325,7 @@ b)
 das betreffende Gebiet von Militärpersonal überwacht wird, um Zivilpersonen wirksam fernzuhalten.
 
 Verbot oder Beschränkung des Einsatzes
-von Minen, Sprengfallen und anderen Vorrichtungen - Prot.
+von Minen, Sprengfallen und anderen Vorrichtungen. Prot.
 
 Art. 6
 
@@ -453,7 +453,7 @@ aufzuzeichnen.
 8
 
 Verbot oder Beschränkung des Einsatzes
-von Minen, Sprengfallen und anderen Vorrichtungen - Prot.
+von Minen, Sprengfallen und anderen Vorrichtungen. Prot.
 
 0.515.091.2
 
@@ -531,7 +531,7 @@ und zu erhalten.
 10
 
 Verbot oder Beschränkung des Einsatzes
-von Minen, Sprengfallen und anderen Vorrichtungen - Prot.
+von Minen, Sprengfallen und anderen Vorrichtungen. Prot.
 
 Art. 12
 
@@ -642,7 +642,7 @@ SR 0.518.12, 0.518.23, 0.518.42 und 0.518.51
 SR 0.518.521, 0.518.522
 
 Verbot oder Beschränkung des Einsatzes
-von Minen, Sprengfallen und anderen Vorrichtungen - Prot.
+von Minen, Sprengfallen und anderen Vorrichtungen. Prot.
 
 0.515.091.2
 
@@ -762,7 +762,7 @@ Einhaltung dieses Protokolls entsprechende Ausbildung erhält.
 14
 
 Verbot oder Beschränkung des Einsatzes
-von Minen, Sprengfallen und anderen Vorrichtungen - Prot.
+von Minen, Sprengfallen und anderen Vorrichtungen. Prot.
 
 0.515.091.2
 
@@ -859,7 +859,7 @@ b)
 Alle nicht fernverlegten Anti-Personenminen, die ausserhalb gekennzeichneter Gebiete im Sinne des Artikels 5 eingesetzt werden, müssen den Erfordernissen über Selbstzerstörung und Selbstdeaktivierung nach Buchstabe a entsprechen.
 
 Verbot oder Beschränkung des Einsatzes
-von Minen, Sprengfallen und anderen Vorrichtungen - Prot.
+von Minen, Sprengfallen und anderen Vorrichtungen. Prot.
 
 c)
 
@@ -916,7 +916,7 @@ Zeichen für Minenfelder und verminte Gebiete
 18
 
 Verbot oder Beschränkung des Einsatzes
-von Minen, Sprengfallen und anderen Vorrichtungen - Prot.
+von Minen, Sprengfallen und anderen Vorrichtungen. Prot.
 
 Art. 2
 
@@ -933,7 +933,7 @@ Dieses geänderte Protokoll tritt nach Artikel 8 Absatz 1 Buchstabe b des Übere
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
-Geltungsbereich am 12. Januar 20118
+Geltungsbereich am 30. Januar 20148
 Vertragsstaaten
 
 Ratifikation
@@ -1120,14 +1120,14 @@ Kamerun
 
 20
 
-AS 2004 360, 2006 813, 2008 4123 und 2011 527. Eine aktualisierte Fassung des
-Geltungsbereiches findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 2004 341, 2006 813, 2008 4123, 2011 527 und 2014 453.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 0.515.091.2
 
 Verbot oder Beschränkung des Einsatzes
-von Minen, Sprengfallen und anderen Vorrichtungen - Prot.
+von Minen, Sprengfallen und anderen Vorrichtungen. Prot.
 
 Vertragsstaaten
 
@@ -1141,6 +1141,7 @@ Kap Verde
 Kolumbien
 Korea (Süd-)*
 Kroatien
+Kuwait
 Lettland
 Liberia
 Liechtenstein*
@@ -1154,6 +1155,7 @@ Marokko
 Mazedonien
 Moldau
 Monaco
+Montenegro
 Nauru
 Neuseeland
 Nicaragua
@@ -1170,16 +1172,14 @@ Polen
 Portugal
 Rumänien
 Russland*
+Sambia
 Schweden*
 Schweiz*
 Senegal
+Serbien
 Seychellen
 Sierra Leone
 Slowakei
-Slowenien
-Spanien
-Sri Lanka
-St. Vincent und die Grenadinen
 
 5. Januar
 1998
@@ -1190,6 +1190,8 @@ St. Vincent und die Grenadinen
 2001
 25. April
 2002
+24. Mai
+2013
 22. August
 2002
 16. September 2005
@@ -1212,6 +1214,7 @@ St. Vincent und die Grenadinen
 2001
 12. August
 1997
+30. Dezember 2011
 12. November 2001
 8. Januar
 1998
@@ -1239,20 +1242,18 @@ St. Vincent und die Grenadinen
 2003
 2. März
 2005
+25. September 2013
 16. Juli
 1997
 24. März
 1998
 29. November 1999
+14. Februar
+2011
 8. Juni
 2000
 30. September 2004
 30. November 1999
-3. Dezember 2002
-27. Januar
-1998
-24. September 2004
-6. Dezember 2010
 
 3. Dezember 1998
 3. Dezember 1998
@@ -1260,6 +1261,7 @@ St. Vincent und die Grenadinen
 9. November 2001
 25. Oktober
 2002
+24. November 2013
 22. Februar
 2003
 16. März
@@ -1280,6 +1282,8 @@ St. Vincent und die Grenadinen
 16. Januar
 2002
 3. Dezember 1998
+30. Juni
+2012
 12. Mai
 2002
 3. Dezember 1998
@@ -1304,22 +1308,19 @@ St. Vincent und die Grenadinen
 25. Februar
 2004
 2. September 2005
+25. März
+2014
 3. Dezember 1998
 3. Dezember 1998
 29. Mai
 2000
+14. August
+2011
 8. Dezember 2000
 30. März
 2005
 30. Mai
 2000
-3. Juni
-2003
-3. Dezember 1998
-24. März
-2005
-6. Juni
-2011
 21
 
 0.515.091.2
@@ -1333,6 +1334,10 @@ Beitritt (B)
 
 Inkrafttreten
 
+Slowenien
+Spanien
+Sri Lanka
+St. Vincent und die Grenadinen
 Südafrika*
 Tadschikistan
 Tschechische Republik
@@ -1347,6 +1352,11 @@ Vereinigte Staaten*
 Vereinigtes Königreich*
 Zypern
 
+3. Dezember 2002
+27. Januar
+1998
+24. September 2004
+6. Dezember 2010
 26. Juni
 1998
 12. Oktober
@@ -1373,6 +1383,13 @@ Zypern
 22. Juli
 2003
 
+3. Juni
+2003
+3. Dezember 1998
+24. März
+2005
+6. Juni
+2011
 26. Dezember 1998
 12. April
 2000
