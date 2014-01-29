@@ -4,8 +4,8 @@ sr: "0.515.091.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/23"
 title: "Protocollo sul divieto o la limitazione dell'impiego di mine, trappole e altri dispositivi nella versione modificata il 3 maggio 1996 (Protocollo II, nella versione modificata il 3 maggio 1996), allegato alla Convenzione del 10 ottobre 1980 sul divieto o la limitazione dell'impiego di talune armi classiche che possono essere ritenute capaci di causare effetti traumatici eccessivi o di colpire in modo indiscriminato"
 lang: "it"
-version: "2011-01-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/23/20110112/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-23-20110112-it-pdf-a.pdf"
+version: "2014-01-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/23/20140130/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-23-20140130-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -26,7 +26,7 @@ Approvato dall’Assemblea federale il 8 dicembre 19972
 Ratificato con strumenti depositati dalla Svizzera il 24 marzo 1998
 Entrato in vigore per la Svizzera il 3 dicembre 1998
 
-(Stato 12 gennaio 2011)
+(Stato 30 gennaio 2014)
 
 Art. 1
 
@@ -128,8 +128,7 @@ automaticamente dopo un certo tempo.
 Per «obiettivo militare», qualora dei beni siano presi di mira, qualsiasi bene
 che per sua natura, ubicazione, destinazione o impiego contribuisce definitivamente all’azione militare, e la cui distruzione totale o parziale, la cui
 
-Divieto o la limitazione dell’impiego di
-mine, trappole e altri dispositivi
+Divieto o limitazione dell’impiego di mine, trappole e altri dispositivi. Prot.
 
 0.515.091.2
 
@@ -182,16 +181,15 @@ agli altri dispositivi.
 
 2. Ogni Alta Parte contraente o ogni parte di un conflitto è responsabile, conformemente alle disposizioni del presente Protocollo, di tutte le mine e di tutte le trappole
 e altri dispositivi che ha impiegato e si impegna a rimuoverli, sgomberarli, distruggerli o mantenerli come precisato nell’articolo 10 del Protocollo.
-
+3. È vietato in qualsiasi circostanza impiegare mine, trappole o altri dispositivi che
+siano concepiti allo scopo o siano in grado di provocare mali superflui o sofferenze
+inutili.
 3
 
 0.515.091.2
 
 Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
-3. È vietato in qualsiasi circostanza impiegare mine, trappole o altri dispositivi che
-siano concepiti allo scopo o siano in grado di provocare mali superflui o sofferenze
-inutili.
 4. Le armi alle quali si applica il presente articolo devono essere strettamente
 conformi alle norme e limitazioni enunciate nell’Allegato tecnico per quanto riguarda ogni singola categoria.
 5. È vietato impiegare mine, trappole o altri dispositivi dotati di un meccanismo o di
@@ -237,19 +235,15 @@ precauzioni che sono praticabili o che è praticamente possibile prendere, tenut
 conto di tutte le condizioni del momento, in particolare delle considerazioni di
 ordine umanitario e di ordine militare. Queste condizioni sono segnatamente, ma
 non esclusivamente, le seguenti:
-a)
 
 4
+
+a)
 
 l’effetto a breve e a lungo termine delle mine sulla popolazione civile locale
 finché il campo minato è presente;
 
-Divieto o la limitazione dell’impiego di
-mine, trappole e altri dispositivi
-
 b)
-
-0.515.091.2
 
 le misure che è possibile prendere per proteggere i civili (ad es. recinzioni,
 segnalazione, avvertimento e sorveglianza);
@@ -258,7 +252,11 @@ c)
 
 l’esistenza di altri sistemi e la possibilità effettiva di utilizzarli;
 
+Divieto o limitazione dell’impiego di mine, trappole e altri dispositivi. Prot.
+
 d)
+
+0.515.091.2
 
 le esigenze militari cui deve soddisfare un campo minato a breve e a lungo
 termine.
@@ -306,13 +304,6 @@ dal presente articolo finché tali armi siano state rimosse.
 5. Devono essere prese tutte le misure possibili per impedire la rimozione non
 autorizzata, l’alterazione, la distruzione o la dissimulazione di ogni dispositivo,
 sistema o materiale utilizzato per segnare il perimetro di una zona.
-
-5
-
-0.515.091.2
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
-
 6. Le armi cui si applica il presente articolo e che emettono frammenti secondo un
 arco orizzontale inferiore a 90 gradi e sono poste sul suolo o al di sopra del suolo
 possono essere impiegate senza che siano prese le misure previste nel paragrafo 2
@@ -320,14 +311,17 @@ comma a) del presente articolo per 72 ore al massimo, se:
 a)
 
 si trovano nell’immediata prossimità dell’unità militare che le ha posate; e se
+5
 
+0.515.091.2
 b)
-
-la zona è sorvegliata da personale militare alfine di impedire efficacemente
-ai civili di penetrarvi.
 
 Art. 6
 
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
+
+la zona è sorvegliata da personale militare alfine di impedire efficacemente
+ai civili di penetrarvi.
 Restrizioni all’impiego di mine posate a distanza
 
 1. È vietato impiegare mine posate a distanza salvo se esse sono registrate conformemente alle disposizioni del paragrafo 1 comma b) dell’Allegato tecnico.
@@ -345,9 +339,6 @@ Divieto d’impiego di trappole e altri dispositivi
 1. Senza pregiudicare le regole del diritto internazionale relative al tradimento e alla
 perfidia, è vietato, in qualsiasi circostanza, impiegare trappole e altri dispositivi che
 siano fissati o associati in un modo qualsiasi a:
-
-6
-
 a)
 
 emblemi, segni o segnali protettori internazionalmente riconosciuti;
@@ -390,16 +381,17 @@ j)
 
 animali o loro carcasse.
 
-Divieto o la limitazione dell’impiego di
-mine, trappole e altri dispositivi
-
-0.515.091.2
-
 2. È vietato impiegare trappole o altri dispositivi aventi l’apparenza di oggetti
 portatili inoffensivi, ma che sono di fatto espressamente concepiti e fabbricati per
 contenere materie esplosive.
 3. Senza pregiudicare le disposizioni dell’articolo 3, è vietato impiegare armi alle
 quali si applica il presente articolo in città, località, villaggi o in qualsiasi altra zona
+6
+
+Divieto o limitazione dell’impiego di mine, trappole e altri dispositivi. Prot.
+
+0.515.091.2
+
 in cui si trova una concentrazione analoga di popolazione civile, in cui non è in
 corso né sembra imminente alcun combattimento fra forze terrestri, a meno che:
 a)
@@ -450,17 +442,17 @@ zone minate, mine, trappole e altri dispositivi
 dell’Allegato tecnico.
 2. Tutte queste registrazioni devono essere conservate dalle parti di un conflitto le
 quali, dopo la cessazione delle ostilità attive, prendono senza indugio tutte le misure
+necessarie e appropriate, inclusa l’utilizzazione di dette informazioni, per proteggere
+i civili contro gli effetti di campi minati, zone minate, mine, trappole e altri dispositivi nelle zone sotto il loro controllo.
+Contemporaneamente, forniscono, ognuna all’altra o alle altri parti del conflitto
+come pure al Segretario generale dell’Organizzazione delle Nazioni Unite, tutte le
+informazioni in loro possesso riguardanti i campi minati, le zone minate, mine,
 7
 
 0.515.091.2
 
 Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
-necessarie e appropriate, inclusa l’utilizzazione di dette informazioni, per proteggere
-i civili contro gli effetti di campi minati, zone minate, mine, trappole e altri dispositivi nelle zone sotto il loro controllo.
-Contemporaneamente, forniscono, ognuna all’altra o alle altri parti del conflitto
-come pure al Segretario generale dell’Organizzazione delle Nazioni Unite, tutte le
-informazioni in loro possesso riguardanti i campi minati, le zone minate, mine,
 trappole e altri dispositivi che hanno posato in zone che non sono più sotto il loro
 controllo; nel caso in cui le forze di una parte del conflitto si trovino in un territorio
 di una parte avversa è tuttavia inteso che, secondo il principio di reciprocità, ognuna
@@ -498,18 +490,17 @@ Cooperazione e assistenza tecnica
 possibile di attrezzature e materiale nonché di informazioni scientifiche e tecniche
 riguardanti l’applicazione del presente Protocollo e i mezzi di sminamento e ha il
 diritto di partecipare a un simile scambio. In particolare, le Alte Parti contraenti non
-
-8
-
-Divieto o la limitazione dell’impiego di
-mine, trappole e altri dispositivi
-
-0.515.091.2
-
 impongono indebite restrizioni alla fornitura, per scopi umani-tari, di attrezzature di
 sminamento e delle corrispondenti informazioni tecniche.
 2. Ogni Alta Parte contraente si impegna a fornire alla banca dati sullo sminamento,
 istituita nell’ambito degli organismi delle Nazioni Unite, informazioni sullo sminamento riguardanti segnatamente vari mezzi e tecniche, nonché liste di esperti, organismi specializzati o centri nazionali che possono essere contattati.
+
+8
+
+Divieto o limitazione dell’impiego di mine, trappole e altri dispositivi. Prot.
+
+0.515.091.2
+
 3. Ogni Alta Parte contraente in grado di farlo fornisce un’assistenza allo sminamento tramite gli organismi delle Nazioni Unite o altri organismi internazionali o
 ancora mediante accordi bilaterali, oppure versa contributi al Fondo speciale per
 l’assistenza allo sminamento.
@@ -550,12 +541,8 @@ b)
 
 L’applicazione delle disposizioni del presente articolo a parti di un conflitto
 che non siano Alte Parti contraenti non modifica né esplicitamente né implicitamente il loro statuto giuridico né quello di un territorio contestato.
-9
 
-0.515.091.2
 c)
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 Le disposizioni del presente articolo si applicano senza pregiudicare quelle
 del diritto internazionale umanitario in vigore o di altri strumenti internazionali applicabili o di decisioni del Consiglio di sicurezza dell’Organizzazione
@@ -565,12 +552,19 @@ delle Nazioni Unite intese ad assicurare una più ampia protezione al personale 
 a)
 
 Il presente paragrafo si applica a:
-i) ogni forza o missione delle Nazioni Uniteche svolge in una zona qualsiasi compiti di mantenimento della pace o di osservazione o compiti
-analoghi, conformemente alla Carta delle Nazioni Unite5;
-ii) ogni missione istituita conformemente al Capitolo VIII della Carta delle
-Nazioni Unite che svolge compiti in una zona di conflitto.
+9
 
+0.515.091.2
+i)
+ii)
 b)
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
+
+ogni forza o missione delle Nazioni Uniteche svolge in una zona qualsiasi compiti di mantenimento della pace o di osservazione o compiti
+analoghi, conformemente alla Carta delle Nazioni Unite5;
+ogni missione istituita conformemente al Capitolo VIII della Carta delle
+Nazioni Unite che svolge compiti in una zona di conflitto.
 
 Ogni Alta Parte contraente o ogni parte di un conflitto, se sollecitata dal
 capo di una forza o di una missione cui si applica il presente paragrafo:
@@ -586,11 +580,6 @@ quanto possibile, mette a disposizione di quest’ultimo tutte le informazioni i
 
 3. Missioni di accertamento dei fatti o a carattere umanitario di organismi delle
 Nazioni Unite
-
-5
-
-10
-
 a)
 
 Il presente paragrafo si applica a ogni missione di accertamento dei fatti o a
@@ -606,25 +595,28 @@ luogo, e alfine di assicurare al personale della missione un accesso sicuro a qu
 aa) a meno che le ostilità in corso l’impediscano, segnala al capo della
 missione una via sicura verso questo luogo, a condizione che la
 parte disponga delle informazioni richieste; o
-
-RS 0.120
-
-Divieto o la limitazione dell’impiego di
-mine, trappole e altri dispositivi
-
-0.515.091.2
-
 bb) se le informazioni che permettono di determinare una via sicura
 non sono fornite conformemente al comma aa), libera una via attraverso i campi minati, a condizione che ciò sia necessario e sia
 possibile farlo.
+
 4. Missioni del Comitato internazionale della Croce Rossa
 a)
 
+5
+
+10
+
 Il presente paragrafo si applica a ogni missione del Comitato internazionale
 della Croce Rossa che svolge compiti con il consenso dello Stato o degli
+
+RS 0.120
+
+Divieto o limitazione dell’impiego di mine, trappole e altri dispositivi. Prot.
+
+0.515.091.2
+
 Stati ospiti come prevedono le Convenzioni di Ginevra del 12 agosto 1949 e,
 se del caso, i Protocolli aggiuntivi a queste Convenzioni.
-
 b)
 
 Ogni Alta Parte contraente o ogni parte di un conflitto, se sollecitata dal
@@ -657,23 +649,15 @@ ii) prende le misure di cui al paragrafo 3 comma b) ii) del presente articolo.
 Tutte le informazioni fornite a titolo confidenziale in applicazione delle disposizioni
 del presente articolo devono essere trattate in modo strettamente confidenziale da chi
 le riceve e non devono essere divulgate a chiunque non partecipi o non sia associato
-6
-7
-
-RS 0.518.12, 0.518.23, 0.518.42 e 0.518.51
-RS 0.518.521, 0.518.522
-
-11
-
-0.515.091.2
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
-
 alla forza o alla missione considerata senza l’autorizzazione espressa di chi le ha
 fornite.
 7. Rispetto delle leggi e prescrizioni
 Senza pregiudicare i privilegi e immunità di cui possono godere o le esigenze delle
 loro funzioni, i membri delle forze e missioni oggetto del presente articolo:
+
+6
+7
+
 a)
 
 rispettano le leggi e prescrizioni dello Stato ospite;
@@ -683,7 +667,15 @@ b)
 si astengono da qualsiasi azione o attività incompatibile con il carattere
 imparziale e internazionale delle loro funzioni.
 
+RS 0.518.12, 0.518.23, 0.518.42 e 0.518.51
+RS 0.518.521, 0.518.522
+
+11
+
+0.515.091.2
 Art. 13
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 Consultazioni delle Alte Parti contraenti
 
@@ -741,15 +733,7 @@ altri punti pertinenti.
 
 5. I costi della conferenza sono coperti dalle Alte Parti contraenti e dagli Stati che
 partecipano ai lavori della conferenza senza essere parti, secondo il criterio di contribuzione all’Organizzazione delle Nazioni Unite, debitamente adeguato.
-
-12
-
-Divieto o la limitazione dell’impiego di
-mine, trappole e altri dispositivi
-
 Art. 14
-
-0.515.091.2
 
 Rispetto delle disposizioni
 
@@ -761,6 +745,12 @@ richieste per far sì che chiunque, intenzionalmente, uccida o ferisca gravement
 civili nell’ambito di un conflitto armato e contrariamente alle disposizioni del presente Protocollo sia passibile di sanzioni penali e sia tradotto in giustizia.
 3. Ogni Alta Parte contraente esige inoltre che le sue forze armate stabiliscano e
 facciano conoscere le istruzioni militari e le modalità operative corrispondenti e che
+12
+
+Divieto o limitazione dell’impiego di mine, trappole e altri dispositivi. Prot.
+
+0.515.091.2
+
 i membri delle forze armate ricevano, ognuno secondo i suoi doveri e le sue responsabilità, una formazione al rispetto delle disposizioni del presente Protocollo.
 4. Le Alte Parti contraenti si impegnano a consultarsi e a cooperare reciprocamente
 a livello bilaterale, tramite il Segretario generale dell’Organizzazione delle Nazioni
@@ -787,11 +777,6 @@ del detonatore, la data e l’ora della posa, i dispositivi antimanipolazione
 collocate; per quanto possibile, il documento relativo a un campo minato deve indicare l’ubicazione esatta di ogni mina, salvo per i campi in
 cui le mine sono disposte in file, per cui è sufficiente l’ubicazione delle
 file; l’ubicazione esatta e il meccanismo di funzionamento di ogni trappola sono registrati separatamente.
-13
-
-0.515.091.2
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 b)
 
@@ -809,10 +794,15 @@ d)
 
 L’impiego di mine fabbricate dopo l’entrata in vigore del presente Protocollo è vietato in quanto non portino le seguenti indicazioni, in inglese oppure
 nella o nelle lingue nazionali:
+13
+
+0.515.091.2
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
+
 i) nome del Paese d’origine;
 ii) mese e anno di fabbricazione;
 iii) numero di serie o numero del lotto.
-
 Queste indicazioni dovrebbero essere visibili, leggibili, durevoli e resistenti agli
 effetti ambientali, per quanto possibile.
 2. Specificazioni riguardanti la rilevabilìtà
@@ -839,18 +829,11 @@ l’impiego delle mine antiuomo non conformi a questa disposizione.
 3. Specificazioni riguardanti l’autodistruzione e l’autodisattivazione
 a)
 
-14
-
 Tutte le mine antiuomo posate a distanza devono essere concepite e fabbricate in modo che non vi sia più del 10 per cento delle mine attivate che non
 si autodistruggono entro 30 giorni dalla posa. Ogni mina deve pure essere
 dotata di un dispositivo complementare di autodisattivazione concepito e
 fabbricato in modo che, combinando il suo funzionamento con quello del
 meccanismo di autodistruzione, al massimo una mina attivata su 1000 funzioni ancora come mina 120 giorni dopo la posa.
-
-Divieto o la limitazione dell’impiego di
-mine, trappole e altri dispositivi
-
-0.515.091.2
 
 b)
 
@@ -866,9 +849,19 @@ in cui notifica il suo consenso a essere vincolata dal presente Protocollo che,
 per quanto riguarda le mine fabbricate prima dell’entrata in vigore del Protocollo, essa differisce il rispetto di queste disposizioni per un periodo non
 superiore a nove anni dall’entrata in vigore del Protocollo.
 Durante questo periodo, la Alta Parte contraente:
-i) si impegna a limitare, per quanto possibile, l’impiego delle mine
+
+14
+
+Divieto o limitazione dell’impiego di mine, trappole e altri dispositivi. Prot.
+
+i)
+ii)
+
+0.515.091.2
+
+si impegna a limitare, per quanto possibile, l’impiego delle mine
 antiuomo non conformi a queste disposizioni;
-ii) soddisfa le esigenze relative all’autodistruzione o quelle concernenti
+soddisfa le esigenze relative all’autodistruzione o quelle concernenti
 l’autodisattivazione nel caso delle mine antiuomo posate a distanza e
 soddisfa, almeno, le esigenze concernenti l’autodisattivazione nel caso
 delle altre mine antiuomo.
@@ -916,8 +909,7 @@ Segnale di pericolo per le zone in cui sono state posate mine
 
 16
 
-Divieto o la limitazione dell’impiego di
-mine, trappole e altri dispositivi
+Divieto o limitazione dell’impiego di mine, trappole e altri dispositivi. Prot.
 
 Art. 2
 
@@ -929,13 +921,19 @@ Il Protocollo modificato entra in vigore come è previsto nel paragrafo 1 comma 
 dell’articolo 8 della Convenzione.
 (Seguono le firme)
 
+Campo d’applicazione il 30 gennaio 20148
+8
+
+RU 2004 341, 2006 813, 2008 4123, 2011 527 e 2014 453.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
+
 17
 
 0.515.091.2
 
 Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
-Campo d'applicazione il 12 gennaio 20118
 Stati partecipanti
 
 Ratifica
@@ -980,6 +978,11 @@ Giamaica
 Giappone
 Giordania
 Grecia*
+Guatemala
+Guinea-Bissau
+Honduras
+India
+Irlanda*
 
 28 agosto
 21 ottobre
@@ -1020,8 +1023,11 @@ Grecia*
 10 giugno
 6 settembre
 20 gennaio
-
-8
+29 ottobre
+6 agosto
+30 ottobre
+2 settembre
+27 marzo
 
 18
 
@@ -1066,6 +1072,11 @@ Entrata in vigore
 1997
 2000
 1999
+2001
+2008
+2003
+1999
+1997
 
 28 febbraio
 21 aprile
@@ -1106,10 +1117,11 @@ Entrata in vigore
 3 dicembre
 6 marzo
 20 luglio
-
-RU 2004 358, 2006 813, 2008 4123 e 2011 527.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+29 aprile
+6 febbraio
+30 aprile
+2 marzo
+3 dicembre
 
 2003
 1999
@@ -1150,25 +1162,23 @@ DFAE (http://www.dfae.admin.ch/trattati).
 1998
 2001
 1999
+2002
+2009
+2004
+2000
+1998
 
-0.515.091.2
-
-Divieto o la limitazione dell’impiego di
-mine, trappole e altri dispositivi
+Divieto o limitazione dell’impiego di mine, trappole e altri dispositivi. Prot.
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
-Guatemala
-Guinea-Bissau
-Honduras
-India
-Irlanda*
 Islanda
 Israele*
 Italia*
+Kuwait
 Lettonia
 Liberia
 Liechtenstein*
@@ -1182,6 +1192,7 @@ Malta
 Marocco
 Moldova
 Monaco
+Montenegro
 Nauru
 Nicaragua
 Niger
@@ -1201,19 +1212,19 @@ Saint Vincent e Grenadine
 Santa Sede
 Seicelle
 Senegal
+Serbia
 Sierra Leone
 Slovacchia
 Slovenia
 Spagna
+Sri Lanka
+Stati Uniti*
+Sudafrica*
 
-29 ottobre
-6 agosto
-30 ottobre
-2 settembre
-27 marzo
 22 agosto
 30 ottobre
 13 gennaio
+24 maggio
 22 agosto
 16 settembre
 19 novembre
@@ -1227,6 +1238,7 @@ Spagna
 19 marzo
 16 luglio
 12 agosto
+30 dicembre
 12 novembre
 5 dicembre
 18 settembre
@@ -1246,21 +1258,23 @@ Spagna
 22 luglio
 8 giugno
 29 novembre
+14 febbraio
 30 settembre
 30 novembre
 3 dicembre
 27 gennaio
+24 settembre
+24 maggio
+26 giugno
+
+0.515.091.2
 
 Entrata in vigore
 
-2001
-2008
-2003
-1999
-1997
 2008
 2000
 1999
+2013
 2002
 2005
 1997
@@ -1274,6 +1288,7 @@ Entrata in vigore
 2002
 2001
 1997
+2011
 2001
 2000
 2007
@@ -1293,19 +1308,19 @@ Entrata in vigore
 1997
 2000
 1999
+2011
 2004
 1999
 2002
 1998
+2004
+1999
+1998
 
-29 aprile
-6 febbraio
-30 aprile
-2 marzo
-3 dicembre
 22 febbraio
 30 aprile
 13 luglio
+24 novembre
 22 febbraio
 16 marzo
 3 dicembre
@@ -1319,6 +1334,7 @@ Entrata in vigore
 19 settembre
 16 gennaio
 3 dicembre
+30 giugno
 12 maggio
 5 giugno
 18 marzo
@@ -1338,19 +1354,19 @@ Entrata in vigore
 22 gennaio
 8 dicembre
 29 maggio
+14 agosto
 30 marzo
 30 maggio
 3 giugno
 3 dicembre
+24 marzo
+24 novembre
+26 dicembre
 
-2002
-2009
-2004
-2000
-1998
 2009
 2001
 1999
+2013
 2003
 2006
 1998
@@ -1364,6 +1380,7 @@ Entrata in vigore
 2002
 2002
 1998
+2012
 2002
 2001
 2008
@@ -1383,9 +1400,13 @@ Entrata in vigore
 1998
 2000
 2000
+2011
 2005
 2000
 2003
+1998
+2005
+1999
 1998
 19
 
@@ -1398,9 +1419,6 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
-Sri Lanka
-Stati Uniti*
-Sudafrica*
 Svezia*
 Svizzera*
 Tagikistan
@@ -1411,10 +1429,8 @@ Ucraina*
 Ungheria*
 Uruguay
 Venezuela
+Zambia
 
-24 settembre
-24 maggio
-26 giugno
 16 luglio
 24 marzo
 12 ottobre
@@ -1425,14 +1441,12 @@ Venezuela
 30 gennaio
 18 agosto
 19 aprile
+25 settembre
 
 *
 
 Entrata in vigore
 
-2004
-1999
-1998
 1997
 1998
 1999
@@ -1443,10 +1457,8 @@ Entrata in vigore
 1998
 1998
 2005
+2013
 
-24 marzo
-24 novembre
-26 dicembre
 3 dicembre
 3 dicembre
 12 aprile
@@ -1457,10 +1469,8 @@ Entrata in vigore
 3 dicembre
 18 febbraio
 19 ottobre
+25 marzo
 
-2005
-1999
-1998
 1998
 1998
 2000
@@ -1471,6 +1481,7 @@ Entrata in vigore
 1998
 1999
 2005
+2014
 
 Riserve e dichiarazioni.
 Le riserve e dichiarazioni, ad eccezione di quella della Svizzera, non sono pubblicate nella
