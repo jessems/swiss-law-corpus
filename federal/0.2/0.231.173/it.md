@@ -4,8 +4,8 @@ sr: "0.231.173"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2725_2725_2725"
 title: "Convenzione del 21 maggio 1974 relativa alla distribuzione dei segnali portatori di programmi trasmessi via satellite"
 lang: "it"
-version: "2011-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2725_2725_2725/20110125/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2725_2725_2725-20110125-it-pdf-a.pdf"
+version: "2014-01-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2725_2725_2725/20140130/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2725_2725_2725-20140130-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 4 giugno 19922
 Ratificata dalla Svizzera con strumento depositato il 24 giugno 1993
 Entrata in vigore per la Svizzera il 24 settembre 1993
 
-(Stato 25 gennaio 2011)
+(Stato 30 gennaio 2014)
 
 Gli Stati contraenti,
 constatando che l’utilizzazione di satelliti per la distribuzione di segnali portatori di
@@ -102,7 +102,7 @@ segnali emessi erano destinati.
 
 2
 
-Distribuzione dei segnali portatori di programmi trasmessi via satellite
+Distribuzione dei segnali portatori di programmi trasmessi via satellite. Conv.
 
 0.231.173
 
@@ -183,7 +183,7 @@ effetto alle disposizioni della convenzione.
 
 RS 0.193.501
 
-Distribuzione dei segnali portatori di programmi trasmessi via satellite
+Distribuzione dei segnali portatori di programmi trasmessi via satellite. Conv.
 
 0.231.173
 
@@ -243,11 +243,11 @@ Fatto a Bruxelles il 21 maggio 1974.
 
 6
 
-Distribuzione dei segnali portatori di programmi trasmessi via satellite
+Distribuzione dei segnali portatori di programmi trasmessi via satellite. Conv.
 
 0.231.173
 
-Campo d'applicazione il 25 gennaio 20115
+Campo d’applicazione il 30 gennaio 20145
 Stati partecipanti
 
 Ratifica
@@ -260,6 +260,9 @@ Australia
 Austria
 Bahrein
 Bosnia e Erzegovina
+Cile
+Colombia
+Corea del Sud
 Costa Rica
 Croazia
 El Salvador
@@ -293,6 +296,9 @@ Togo
 6 maggio
 1° febbraio
 12 gennaio
+8 marzo
+20 dicembre
+19 dicembre
 25 marzo
 26 luglio
 22 aprile
@@ -330,6 +336,9 @@ Entrata in vigore
 1982
 2007 A
 1994 S
+2011 A
+2013 A
+2011 A
 1999 A
 1993 S
 2008 A
@@ -363,6 +372,9 @@ Entrata in vigore
 6 agosto
 1° maggio
 6 marzo
+8 giugno
+20 marzo
+19 marzo
 25 giugno
 8 ottobre
 22 luglio
@@ -396,6 +408,9 @@ Entrata in vigore
 1982
 2007
 1992
+2011
+2014
+2012
 1999
 1991
 2008
@@ -424,9 +439,9 @@ Entrata in vigore
 1993
 2003
 
-RU 1993 2730, 2004 1129, 2008 3701 e 2011 523.
+RU 1993 2725, 2004 1129, 2008 3701, 2011 523 e 2014 451.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 7
 
