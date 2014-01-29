@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/61"
 title: "Ordonnance du 19 janvier 2011 instituant des mesures à l'encontre de la République islamique d'Iran"
 lang: "fr"
-version: "2013-12-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/61/20131220/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-61-20131220-fr-pdf-a.pdf"
+version: "2014-01-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/61/20140130/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-61-20140130-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de la République islamique d’Iran
 
 946.231.143.6
 
-du 19 janvier 2011 (Etat le 20 décembre 2013)
+du 19 janvier 2011 (Etat le 30 janvier 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -42,31 +42,30 @@ gel des avoirs: le fait d’empêcher toute action permettant la gestion ou
 l’utilisation des fonds, à l’exception des actions administratives normales
 effectuées par des instituts financiers;
 
-c.2 transfert de fonds: toute opération effectuée par des moyens non électroniques, tels que le numéraire ou les chèques, ou par voie électronique, pour
-le compte d’un donneur d’ordre par l’intermédiaire d’un prestataire de services de paiement, en vue de mettre des fonds à la disposition d’un bénéficiaire auprès d’un prestataire de services de paiement, le donneur d’ordre et le
-bénéficiaire pouvant être ou non la même personne;
+c.2 transfert de fonds: toute opération effectuée par des moyens non électroniques, tels que le numéraire ou les chèques, ou par voie électronique, pour le
+compte d’un donneur d’ordre par l’intermédiaire d’un prestataire de services
+de paiement, en vue de mettre des fonds à la disposition d’un bénéficiaire, le
+donneur d’ordre et le bénéficiaire pouvant être ou non la même personne;
 d.
 
 banque iranienne:
 1. une banque ayant son siège en République islamique d’Iran (Iran), y
 compris la Banque centrale d’Iran,
+2. les succursales et filiales d’une banque ayant son siège en Iran,
 
 RO 2011 383
 1
 RS 946.231
 2
-Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
-(RO 2012 3869).
+Nouvelle teneur selon le ch. I de l’O du 29 janv. 2014, en vigueur du 30 janv. 2014 au
+14 août 2014 (RO 2014 433).
 
 1
 
 946.231.143.6
-2.
 3.
 
 Commerce extérieur
-
-les succursales et filiales d’une banque ayant son siège en Iran,
 
 une banque n’ayant pas son siège en Iran, mais qui est contrôlée par
 des personnes ou des entités ayant leur siège en Iran;
@@ -76,7 +75,9 @@ e.
 personne ou entité iranienne:
 1. l’Etat iranien ou toute autorité publique de cet Etat,
 2. toute personne physique résidant ou domiciliée en Iran,
-3. toute personne morale ou toute entité ayant son siège en Iran,
+3.3 toute personne physique résidant ou domiciliée en Iran, à l’exception
+des membres du personnel diplomatique de la Suisse et d’Etats tiers qui
+exercent une fonction officielle en Iran,
 4. toute personne morale ou toute entité à l’intérieur ou à l’extérieur de
 l’Iran, détenue ou contrôlée directement ou indirectement par une ou
 plusieurs des personnes ou des entités susmentionnées;
@@ -115,30 +116,35 @@ destinés ou pourraient l’être, en totalité ou partie, aux activités de l�
 domaines de l’enrichissement de l’uranium, du retraitement de combustible nucléaire, de l’eau lourde ou du développement de vecteurs d’armes nucléaires.
 4 Les interdictions prévues aux al. 1 à 3 ne sont pas applicables:
 
-2
-
 a.
+
+3
+
+2
 
 au transit de biens répondant au numéro de liste 0A001 et de l’uranium peu
 enrichi contenu dans des éléments combustibles destinés exclusivement à
 des réacteurs à eau légère dont la construction a débuté avant décembre
 2006;
 
+Nouvelle teneur selon le ch. I de l’O du 29 janv. 2014, en vigueur du 30 janv. 2014 au
+14 août 2014 (RO 2014 433).
+
+Mesures à l’encontre de la République islamique d’Iran. O
+
+946.231.143.6
+
 b.
 
 aux opérations prévues dans le cadre du programme de coopération technique de l’Agence internationale de l’énergie atomique (AIEA);
 
-Mesures à l’encontre de la République islamique d’Iran. O
-
 c.
 
-946.231.143.6
-
 aux biens destinés à être utilisés en Iran en raison d’obligations incombant à
-la Suisse au titre de la Convention du 13 janvier 1993 sur les armes chimiques (CAC)3.
+la Suisse au titre de la Convention du 13 janvier 1993 sur les armes chimiques (CAC)4.
 
 5 Dans le cadre de la procédure prévue à l’art. 16 de l’ordonnance du 25 juin 1997
-sur le contrôle des biens (OCB)4 et en conformité avec les décisions du Conseil de
+sur le contrôle des biens (OCB)5 et en conformité avec les décisions du Conseil de
 sécurité de l’ONU, ou du comité compétent en matière de sanctions, le Secrétariat
 d’Etat à l’économie (SECO) peut autoriser des dérogations aux interdictions prévues
 aux al. 1 à 3.
@@ -193,10 +199,8 @@ biens utilisés à des fins de répression interne
 
 sorte, y compris d’armes et de munitions, de véhicules et d’équipements militaires,
 de matériels paramilitaires, de même que de leurs accessoires et pièces de rechange,
-à des personnes ou des entités iraniennes ou à des fins d’utilisation en Iran sont
-interdits.
-3
 4
+5
 
 RS 0.515.08
 RS 946.202.1
@@ -207,6 +211,8 @@ RS 946.202.1
 
 Commerce extérieur
 
+à des personnes ou des entités iraniennes ou à des fins d’utilisation en Iran sont
+interdits.
 2 La vente, la livraison, l’exportation et le transit de biens cités à l’annexe 3 et susceptibles d’être utilisés à des fins de répression interne en Iran sont interdits.
 3 Les services de toute sorte, y compris les services financiers, les services de cour-
 
@@ -236,7 +242,7 @@ b.
 
 des armes de chasse et de sport, ainsi que leurs munitions, accessoires et pièces de rechange.
 
-Art. 5a5
+Art. 5a6
 
 Interdictions concernant les équipements, technologies et logiciels
 destinés à être utilisés pour la surveillance
@@ -255,8 +261,7 @@ disposition, la fabrication, l’entretien ou l’utilisation des biens visés �
 nications téléphoniques ou Internet au gouvernement iranien, à des organismes,
 entreprises et agences publics d’Iran, ou à des personnes ou entités agissant pour
 leur compte ou selon leurs instructions.
-
-5
+6
 
 4
 
@@ -274,7 +279,7 @@ et services concernés ne servent pas à la surveillance ou à l’interception 
 Art. 6
 
 Interdiction de livrer des biens utilisés dans l’industrie du pétrole et
-du gaz et l’industrie pétrochimique6
+du gaz et l’industrie pétrochimique7
 
 1 La vente, la livraison, l’exportation et le transit des biens, technologies et logiciels
 
@@ -295,36 +300,36 @@ visés à l’annexe 4, parties A et B, pour les contrats conclus avant le
 
 b.
 
-visés à l’annexe 4, partie C, pour les contrats conclus avant le 6 juillet 2012.7
+visés à l’annexe 4, partie C, pour les contrats conclus avant le 6 juillet 2012.8
 
-Art. 6a8
+Art. 6a9
 
-Déclaration obligatoire concernant le pétrole, les produits pétroliers
-et les produits pétrochimiques
+Déclaration obligatoire concernant le pétrole et les produits
+pétroliers10
 
 1 Doivent être déclarés sans délai au SECO:
 
 a.
 
-l’achat, la vente, l’importation ou le transport de pétrole ou de produits
-pétroliers cités à l’annexe 4a et de produits pétrochimiques cités à
-l’annexe 4b si ceux-ci se trouvent en Iran, en sont originaires ou en ont été
+l’achat, la vente ou l’importation de pétrole ou de produits pétroliers cités à
+l’annexe 4a, si ceux-ci se trouvent en Iran, en sont originaires ou en ont été
 exportés;
 
 b.
 
 la fourniture, directe ou indirecte, d’un financement, de services financiers
-ou d’un autre type d’aide financière, y compris de produits financiers dérivés, ainsi que de produits d’assurance et de réassurance, en relation avec les
-activités visées à la let. a.
+ou d’un autre type d’aide financière, y compris de produits financiers dérivés, en relation avec les activités visées à la let. a.11
 
 2 Les
 
 déclarations doivent contenir des indications détaillées sur les parties à
 l’opération, son objet et sa valeur.
 
-6
 7
 8
+9
+10
+11
 
 Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
@@ -332,36 +337,39 @@ Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 
 (RO 2012 3869).
 Introduit par le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
+Nouvelle teneur selon le ch. I de l’O du 29 janv. 2014, en vigueur du 30 janv. 2014 au
+14 août 2014 (RO 2014 433).
+Nouvelle teneur selon le ch. I de l’O du 29 janv. 2014, en vigueur du 30 janv. 2014 au
+14 août 2014 (RO 2014 433).
 
 5
 
 946.231.143.6
-Art. 6b9
+Art. 6b12
 
 Commerce extérieur
 
-Interdictions concernant les métaux précieux et les diamants
+Interdictions concernant les diamants
 
-1 Il est interdit:
-
+Il est interdit:
 a.
 
-de vendre, de fournir, de transférer ou d’exporter, directement ou indirectement, des métaux précieux et des diamants cités à l’annexe 4c au gouvernement iranien, à des organismes, entreprises et agences publics d’Iran et à
-toute personne ou entité agissant pour leur compte, selon leurs instructions,
-ou contrôlée par eux;
+de vendre, de fournir, de transférer ou d’exporter, directement ou indirectement, des diamants cités à l’annexe 4c au gouvernement iranien, à des organismes, entreprises et agences publics d’Iran et à toute personne ou entité
+agissant pour leur compte, selon leurs instructions, ou contrôlée par eux;
 
 b.
 
 d’acheter, d’importer ou de transporter, directement ou indirectement, des
-métaux précieux et des diamants cités à l’annexe 4c au gouvernement iranien, à des organismes, entreprises et agences publics d’Iran et à toute personne ou entité agissant pour leur compte, selon leurs instructions, ou
-contrôlée par eux;
+diamants cités à l’annexe 4c au gouvernement iranien, à des organismes,
+entreprises et agences publics d’Iran et à toute personne ou entité agissant
+pour leur compte, selon leurs instructions, ou contrôlée par eux;
 
 c.
 
 de fournir des services de courtage ou un financement pour les activités
 visées aux let. a et b.
 
-Art. 6c10
+Art. 6c13
 
 Déclaration obligatoire concernant les pièces et les billets
 
@@ -384,20 +392,6 @@ terme pour couvrir des opérations avec l’Iran.
 ges commerciaux à des fins humanitaires ne sont pas concernés par les restrictions
 au soutien financier des échanges commerciaux citées aux al. 1 et 2.
 
-9
-10
-
-6
-
-Introduit par le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
-(RO 2012 3869).
-Introduit par le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
-(RO 2012 3869).
-
-Mesures à l’encontre de la République islamique d’Iran. O
-
-946.231.143.6
-
 Section 3
 
 Restrictions au financement et à la prise de participation
@@ -405,13 +399,31 @@ Restrictions au financement et à la prise de participation
 Art. 8
 
 Restrictions au financement dans le domaine du pétrole, du gaz et
-de la pétrochimie11
+de la pétrochimie14
 
 1 Il est interdit d’octroyer un prêt ou un crédit à des personnes ou entités iraniennes
 
 se livrant à l’exploration ou à la production de pétrole brut et de gaz naturel, au
+
+12
+13
+14
+
+6
+
+Introduit par le ch. I de l’O du 4 juil. 2012 (RO 2012 3869). Nouvelle teneur selon le ch. I
+de l’O du 29 janv. 2014, en vigueur du 30 janv. 2014 au 14 août 2014 (RO 2014 433).
+Introduit par le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
+(RO 2012 3869).
+Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
+(RO 2012 3869).
+
+Mesures à l’encontre de la République islamique d’Iran. O
+
+946.231.143.6
+
 raffinage de combustibles, à la liquéfaction du gaz naturel, ou à des activités dans le
-secteur pétrochimique.12
+secteur pétrochimique.15
 2 Il est interdit d’acquérir ou d’augmenter une participation dans toute personne ou
 
 toute entité iranienne exerçant des activités mentionnées à l’al. 1 et de créer une
@@ -439,7 +451,7 @@ aux contrats relatifs au pétrole et au gaz naturel conclus avant le 20 janvier
 b.
 
 aux contrats relatifs à l’industrie pétrochimique conclus avant le 6 juillet
-2012.13
+2012.16
 
 Art. 9
 
@@ -449,10 +461,12 @@ Interdiction de participation
 
 dans toute entreprise ou de créer une coentreprise avec une entreprise qui:
 
-11
-12
-13
-14
+15
+16
+17
+18
+
+19
 
 a.
 
@@ -466,30 +480,30 @@ c.
 
 développe ou fabrique les biens, technologies ou logiciels suivants:
 1. matières nucléaires citées à l’art. 1 de l’ordonnance du 10 décembre
-2004 sur l’énergie nucléaire14,
-2. biens, technologies ou logiciels cités à l’annexe 2, partie 1, OCB15,
+2004 sur l’énergie nucléaire17,
+2. biens, technologies ou logiciels cités à l’annexe 2, partie 1, OCB18,
+3. systèmes complets de fusées et de véhicules aériens sans pilote, y compris les sous-systèmes complets, ainsi que les biens, technologies ou
+logiciels susceptibles d’être utilisés avec les biens cités, et qui sont cités
+à l’annexe 2, partie 2, OCB, à l’annexe 3 OCB ou à l’annexe 1 de
+l’ordonnance du 25 février 1998 sur le matériel de guerre (OMG)19,
 
-Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
-(RO 2012 3869).
 Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
 Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
 RS 732.11
+RS 946.202.1. L’annexe 2 peut être consultée sur le site du SECO à l’adresse:
+www.seco.admin.ch > Thèmes > Politique économique extérieure > Contrôles à
+l’exportation > Produits industriels > Bases légales/Liste des biens.
+RS 514.511
 
 7
 
 946.231.143.6
-3.
-
 4.
 
 Commerce extérieur
 
-systèmes complets de fusées et de véhicules aériens sans pilote, y compris les sous-systèmes complets, ainsi que les biens, technologies ou
-logiciels susceptibles d’être utilisés avec les biens cités, et qui sont cités
-à l’annexe 2, partie 2, OCB, à l’annexe 3 OCB ou à l’annexe 1 de
-l’ordonnance du 25 février 1998 sur le matériel de guerre (OMG)16,
 biens cités à l’annexe 2, partie 2, OCB avec numéros de liste portant les
 codes du régime de contrôle 101 à 299.
 
@@ -508,7 +522,7 @@ Gel des avoirs et des ressources économiques
 
 1 Les avoirs et les ressources économiques appartenant à ou sous contrôle des per-
 
-sonnes physiques, entreprises et entités citées aux annexes 5, 6 et 7 sont gelés.17
+sonnes physiques, entreprises et entités citées aux annexes 5, 6 et 7 sont gelés.20
 2 Il est interdit:
 
 a.
@@ -520,20 +534,11 @@ avoirs ou des ressources économiques;
 b.
 
 de fournir aux personnes physiques, entreprises et entités visées à l’al. 1 des
-services spécialisés de paiement utilisés pour échanger des données financières.18
+services spécialisés de paiement utilisés pour échanger des données financières.21
 
 3 Le SECO peut, exceptionnellement, autoriser des versements prélevés sur des
 
 comptes bloqués, des transferts de biens en capital gelés et le déblocage de ressources économiques gelées, afin:
-
-15
-
-16
-17
-18
-
-8
-
 a.
 
 d’éviter des cas de rigueur;
@@ -550,10 +555,23 @@ d.
 
 de permettre l’exercice des activités officielles de représentations diplomatiques ou consulaires iraniennes; ou
 
-RS 946.202.1. L’annexe 2 peut être consultée sur le site du SECO à l’adresse:
-www.seco.admin.ch > Thèmes > Politique économique extérieure > Contrôles à
-l’exportation > Produits industriels > Bases légales/Liste des biens.
-RS 514.511
+e.
+
+de sauvegarder des intérêts suisses.22
+
+4 Le SECO autorise les dérogations visées à l’al. 3 après avoir consulté les services
+
+compétents du DFAE et du Département fédéral des finances (DFF) et, le cas
+échéant, en accord avec les résolutions pertinentes du Conseil de sécurité de l’ONU.
+
+20
+21
+22
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
+(RO 2012 3869).
 Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
 Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
@@ -561,17 +579,9 @@ Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 
 
 Mesures à l’encontre de la République islamique d’Iran. O
 
-e.
+Art. 11
 
 946.231.143.6
-
-de sauvegarder des intérêts suisses.19
-
-4 Le SECO autorise les dérogations visées à l’al. 3 après avoir consulté les services
-
-compétents du DFAE et du Département fédéral des finances (DFF) et, le cas
-échéant, en accord avec les résolutions pertinentes du Conseil de sécurité de l’ONU.
-Art. 11
 
 Obligation de déclarer les valeurs patrimoniales gelées
 
@@ -594,17 +604,17 @@ Art. 12
 Obligation de déclarer et régime de l’autorisation pour les transferts
 de fonds
 
-1 Les transferts de fonds supérieurs à 10 000 francs dont une personne ou une entité
+1 Les transferts de fonds supérieurs à 100 000 francs dont une personne ou une entité
 
 iranienne est le bénéficiaire ou le donneur d’ordre doivent être déclarés par écrit au
-SECO dans les cinq jours ouvrables suivant l’exécution ou la réception.
-2 Avant d’exécuter ou de recevoir un transfert de fonds supérieur à 50 000 francs
+SECO dans les cinq jours ouvrables suivant l’exécution ou la réception.23
+2 Avant d’exécuter ou de recevoir un transfert de fonds supérieur à 500 000 francs
 
 dont une personne ou une entité iranienne est le bénéficiaire ou le donneur d’ordre, il
 faut obtenir du SECO une autorisation en réponse à une demande écrite. Le SECO
 octroie l’autorisation si le transfert de fonds n’enfreint pas la présente ordonnance, la
-loi du 13 décembre 1996 sur le contrôle des biens (LCB)20 ou la loi fédérale du
-13 décembre 1996 sur le matériel de guerre (LFMG)21.
+loi du 13 décembre 1996 sur le contrôle des biens (LCB)24 ou la loi fédérale du
+13 décembre 1996 sur le matériel de guerre (LFMG)25.26
 3 Les al. 1 et 2 sont applicables même si le transfert de fonds est exécuté en plusieurs
 
 opérations connexes.
@@ -617,26 +627,16 @@ humanitaires sont exemptés du régime de l’autorisation selon l’al. 2.
 
 transferts si l’autorisation d’un transfert a été accordée au titre des art. 2, al. 5, 4, 5,
 al. 6, ou 10, al. 3.
-
-19
-20
-21
-
-Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
-(RO 2012 3869).
-RS 946.202
-RS 514.51
-
-9
-
-946.231.143.6
 Art. 13
-
-Commerce extérieur
 
 Relations bancaires interdites avec l’Iran
 
 1 Il est interdit aux banques:
+
+23
+24
+25
+26
 
 a.
 
@@ -645,6 +645,19 @@ d’ouvrir un compte auprès d’une banque iranienne;
 b.
 
 de nouer une nouvelle relation bancaire avec une banque iranienne;
+
+Nouvelle teneur selon le ch. I de l’O du 29 janv. 2014, en vigueur du 30 janv. 2014 au
+14 août 2014 (RO 2014 433).
+RS 946.202
+RS 514.51
+Nouvelle teneur selon le ch. I de l’O du 29 janv. 2014, en vigueur du 30 janv. 2014 au
+14 août 2014 (RO 2014 433).
+
+9
+
+946.231.143.6
+
+Commerce extérieur
 
 c.
 
@@ -676,7 +689,7 @@ des banques iraniennes
 Dans le cadre de leurs activités avec des banques et des bureaux de change iraniens,
 les banques se conforment aux obligations de diligence suivantes, afin d’éviter que
 leurs activités concourent à des activités nucléaires posant un risque de prolifération
-ou à la mise au point de vecteurs d’armes nucléaires:22
+ou à la mise au point de vecteurs d’armes nucléaires:27
 a.
 
 elles font constamment preuve de vigilance à l’égard de l’activité des comptes, notamment au moyen de leurs programmes de mesures de vigilance à
@@ -702,20 +715,15 @@ par l’Etat
 
 l’Etat émises après l’entrée en vigueur de la présente ordonnance, directement ou
 indirectement à:
-a.
 
-22
+27
 
 10
 
+a.
+
 l’Iran ou son gouvernement, et ses organismes, entreprises et agences
 publics;
-Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
-(RO 2012 3869).
-
-Mesures à l’encontre de la République islamique d’Iran. O
-
-946.231.143.6
 
 b.
 
@@ -727,7 +735,14 @@ une personne physique ou morale, ou à une entité agissant pour le compte ou
 selon les instructions d’une personne morale ou d’une entité visée à la let. a
 ou b;
 
+Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
+(RO 2012 3869).
+
+Mesures à l’encontre de la République islamique d’Iran. O
+
 d.
+
+946.231.143.6
 
 une personne morale ou à une entité détenue par une personne ou une entité
 visée à la let. a, b, ou c.
@@ -747,7 +762,7 @@ Interdictions relatives aux produits d’assurance ou de réassurance
 1 Il est interdit de proposer des services de courtage relatifs à des contrats d’assu-
 
 rance ou de réassurance et de conclure, de prolonger ou de reconduire des contrats
-d’assurance ou de réassurance avec:23
+d’assurance ou de réassurance avec:28
 a.
 
 l’Iran ou son gouvernement, et ses organismes, entreprises et agences
@@ -766,7 +781,7 @@ ou b.
 2 L’al. 1, let. a et b, ne s’applique pas à la livraison de services d’assurance obliga-
 
 toire ou de responsabilité civile aux personnes et entités iraniennes établies en Suisse
-ou aux représentations diplomatiques ou consulaires iraniennes en Suisse.24
+ou aux représentations diplomatiques ou consulaires iraniennes en Suisse.29
 3 L’al. 1, let. c Interdiction de livrer des biens utilisés dans l’industrie du pétrole et
 
 du gaz et l’industrie pétrochimique, ne s’applique pas à la livraison de services
@@ -777,11 +792,11 @@ rance au propriétaire d’un navire, d’un aéronef ou d’un véhicule affré
 personne ou une entité visée à l’al. 1, let. a ou b.
 5 Les contrats d’assurance et de réassurance conclus avant le 20 janvier 2011 peu-
 
-vent être honorés.25
+vent être honorés.30
 
-23
-24
-25
+28
+29
+30
 
 Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
@@ -852,10 +867,10 @@ Interdiction d’honorer certaines créances
 Il est interdit d’honorer les créances des personnes physiques, entreprises et entités
 suivantes lorsque ces créances se fondent sur un contrat ou une affaire dont
 l’exécution a été empêchée ou affectée directement ou indirectement par des mesures imposées par la présente ordonnance ou par l’ordonnance du 14 février 2007
-instituant des mesures à l’encontre de la République islamique d’Iran26:
+instituant des mesures à l’encontre de la République islamique d’Iran31:
 
-26
-27
+31
+32
 
 12
 
@@ -863,7 +878,7 @@ a.
 
 les personnes ou entités iraniennes;
 
-b.27
+b.32
 
 les personnes physiques, entreprises et entités citées aux annexes 5, 6 et 7;
 
@@ -904,11 +919,11 @@ Dispositions pénales
 
 1 Quiconque enfreint les dispositions des art. 2 à 6, 6b, 7 à 10, 12, al. 2, ou 13 à 19
 
-est puni conformément à l’art. 9 LEmb.28
+est puni conformément à l’art. 9 LEmb.33
 2 Quiconque
 
 enfreint les dispositions des art. 6a, 6c, 11 ou 12, al. 1, est puni
-conformément à l’art. 10 LEmb.29
+conformément à l’art. 10 LEmb.34
 
 3 Le SECO poursuit et juge les infractions aux art. 9 et 10 LEmb; il peut ordonner
 
@@ -916,9 +931,9 @@ des saisies ou des confiscations.
 
 Section 8
 
-Publication et entrée en vigueur30
+Publication et entrée en vigueur35
 
-Art. 21a31
+Art. 21a36
 
 Publication
 
@@ -928,11 +943,11 @@ Art. 22
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 14 février 2007 instituant des mesures à l’encontre de la République islamique d’Iran32 est abrogée.
-28
-29
-30
-31
+L’ordonnance du 14 février 2007 instituant des mesures à l’encontre de la République islamique d’Iran37 est abrogée.
+33
+34
+35
+36
 
 Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
@@ -954,7 +969,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 20 janvier 2011.
 
-32
+37
 
 14
 
@@ -964,7 +979,7 @@ La présente ordonnance entre en vigueur le 20 janvier 2011.
 
 Mesures à l’encontre de la République islamique d’Iran. O
 
-Annexe 133
+Annexe 138
 (art. 2, al. 1 et 2, et art. 3)
 
 Biens, technologies et logiciels visés par les interdictions prévues
@@ -972,14 +987,14 @@ aux art. 2 et 3
 A. Biens, technologies et logiciels
 1.
 
-Biens, technologies et logiciels cités à l’annexe 2 OCB34. Sont exclus les
+Biens, technologies et logiciels cités à l’annexe 2 OCB39. Sont exclus les
 biens, technologies et logiciels de la catégorie 5 portant les numéros de liste
 5A002, 5D002, 5E002.
 
 2.
 
 Matières nucléaires citées à l’art. 1 de l’ordonnance du 10 décembre 2004
-sur l’énergie nucléaire35.
+sur l’énergie nucléaire40.
 
 B. Autres biens
 N° de l’UE
@@ -1005,10 +1020,10 @@ dans la gamme de longueurs d’onde 500 nm–650 nm et
 ayant une âme d’un diamètre supérieur à 0,4 mm mais
 n’excédant pas 2 mm.
 
-33
-34
+38
+39
 
-35
+40
 
 Nouvelle teneur selon le ch. II al. 1 de l’O du 4 juil. 2012, en vigueur depuis le
 6 juil. 2012 (RO 2012 3869).
@@ -1995,7 +2010,7 @@ OCB
 Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
-Annexe 236
+Annexe 241
 (art. 4, al. 1)
 
 Biens, technologies et logiciels soumis au régime de l’autorisation
@@ -2035,7 +2050,7 @@ de fluor combiné;
 c. élastomères en phosphazène fluoré, contenant au moins
 30 % en poids de fluor combiné;
 
-36
+41
 
 Nouvelle teneur selon le ch. II al. 1 de l’O du 4 juil. 2012, en vigueur depuis le
 6 juil. 2012 (RO 2012 3869).
@@ -2447,8 +2462,8 @@ Annexe 3
 Biens susceptibles d’être utilisés à des fins de répression interne
 1
 
-Bombes et grenades autres que celles citées dans l’annexe 1 OMG37 et dans
-l’annexe 3 OCB38.
+Bombes et grenades autres que celles citées dans l’annexe 1 OMG42 et dans
+l’annexe 3 OCB43.
 
 2
 
@@ -2493,8 +2508,8 @@ d. pentaérythritol tétranitrate (PETN);
 e. chlorure de picryle;
 f. 2,4,6-trinitrotoluène (TNT).
 
-37
-38
+42
+43
 
 RS 514.511
 RS 946.202.1. L’annexe 3 peut être consultée sur le site du SECO: www.seco.admin.ch >
@@ -2621,7 +2636,7 @@ l’utilisation des biens cités dans la présente liste.
 
 Commerce extérieur
 
-Annexe 3a39
+Annexe 3a44
 (art. 5a, al. 1)
 
 Equipements, technologies et logiciels destinés à être utilisés
@@ -2646,7 +2661,7 @@ Les «équipements, technologies et logiciels» visés à l’art. 5a sont les s
 
 A. Liste des équipements
 
-39
+44
 
 44
 
@@ -2679,41 +2694,41 @@ Introduite par le ch. II al. 3 de l’O du 4 juil. 2012, en vigueur depuis le 6 
 
 Mesures à l’encontre de la République islamique d’Iran. O
 
-40
-
-41
-
-42
-
-43
-
-44
 45
+
 46
+
 47
+
 48
+
 49
 50
 51
 52
 53
+54
+55
+56
+57
+58
 
 946.231.143.6
 
 –
 
-Equipements d’interception et de surveillance IMSI40, MSISDN41, IMEI42 et
-TMSI43.
+Equipements d’interception et de surveillance IMSI45, MSISDN46, IMEI47 et
+TMSI48.
 
 –
 
 Equipements tactiques d’interception et de surveillance
-SMS44/GSM45/GPS46/GPRS47/UMTS48/CDMA49/PSTN50.
+SMS49/GSM50/GPS51/GPRS52/UMTS53/CDMA54/PSTN55.
 
 –
 
-Equipements d’interception et de surveillance de données DHCP51/SMTP52
-et GTP53.
+Equipements d’interception et de surveillance de données DHCP56/SMTP57
+et GTP58.
 
 –
 
@@ -2788,7 +2803,7 @@ description générale des «systèmes d’interception et de surveillance des c
 Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
-Annexe 454
+Annexe 459
 (art. 6, al. 1 et 2)
 
 Biens, technologies et logiciels utilisés dans l’industrie du pétrole
@@ -2837,7 +2852,7 @@ concernées sont les spécifications 6A, 16A, 17D et 11IW de
 l’American Petroleum Institute et/ou les spécifications 10423 et 13533
 de l’Organisation internationale de normalisation concernant les blocs
 
-54
+59
 
 Mise à jour par le ch. II al. 2 de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
@@ -3299,7 +3314,7 @@ technique» ou de l’«assistance technique».
 Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
-Annexe 4a55
+Annexe 4a60
 (art. 6a, al. 1)
 
 Pétrole et produits pétroliers
@@ -3341,7 +3356,7 @@ Mélanges bitumineux à base d’asphalte ou de bitume naturels,
 de bitume de pétrole, de goudron minéral ou de brai de goudron
 minéral (mastics bitumineux, cut-backs, p. ex.)
 
-55
+60
 
 Introduite par le ch. II al. 3 de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012 (RO
 2012 3869).
@@ -3352,251 +3367,24 @@ Introduite par le ch. II al. 3 de l’O du 4 juil. 2012, en vigueur depuis le 6 
 
 Commerce extérieur
 
-Annexe 4b56
-(art. 6a, al. 1)
+Annexe 4b61
 
-Produits prétrochimiques
-N° du tarif
-
-Désignation
-
-2812.1094
-
-Phosgène (chlorure de carbonyle)
-
-2814
-
-Ammoniac anhydre ou en solution aqueuse (ammoniaque)
-
-3102.30
-
-Nitrate d’ammonium, même en solution aqueuse
-
-2901.2100
-
-Ethylène
-
-2901.2200
-
-Propène (propylène)
-
-2902.2000
-
-Benzène
-
-2902.3000
-
-Toluène
-
-2902.4100
-
-o-xylène
-
-2902.4200
-
-m-xylène
-
-2902.4300
-
-p-xylène
-
-2902.4400
-
-Mélange d’isomères de xylène
-
-2902.5000
-
-Styrène
-
-2902.6000
-
-Ethylbenzène
-
-2902.7000
-
-Cumène
-
-2903.1100
-
-Chlorométhane (chlorure de méthyle) et chloroéthane (chlorure
-d’éthyle)
-
-2903.2900
-
-Autres dérivés chlorés non saturés des hydrocarbures acycliques
-
-2903.8100
-
-1,2,3,4,5,6-hexachlorocyclohexane (HCH [ISO]), y compris lindane
-(ISO, DCI)
-
-2903.8200
-
-Aldrine (ISO), chlordane (ISO) et heptachlore (ISO)
-
-2903.8990
-
-Autres dérivés halogénés des hydrocarbures
-
-2903.9100
-
-Chlorobenzène, o-dichlorobenzène et p-dichlorobenzène
-
-2903.9200
-
-Hexachlorobenzène (ISO) et DDT (ISO) (clofénotane [DCI],
-1,1,1-trichloro-2,2- bis[p-chlorophényl]éthane)
-
-2903.9990
-
-Autres dérivés halogénés des hydrocarbures aromatiques
+61
 
 56
 
-56
-
-Introduite par le ch. II al. 3 de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
-(RO 2012 3869).
+Introduite par le ch. II al. 3 de l’O du 4 juil. 2012 (RO 2012 3869). Abrogée par le ch. II
+al. 1 de l’O du 29 janvier 2014, avec effet du 30 janv. 2014 au 14 août 2014
+(RO 2014 433).
 
 Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
-
-N° du tarif
-
-Désignation
-
-2909
-
-Ethers, éthers-alcools, éthers-phénols, éthers-alcools-phénols, peroxydes d’alcools, peroxydes d’éthers, peroxydes de cétones (de constitution chimique définie ou non), et leurs dérivés halogénés, sulfonés,
-nitrés ou nitrosés
-
-2909.41
-
-2,2’-oxydiéthanol (diéthylène-glycol)
-
-2909.43
-
-Ethers monobutyliques de l’éthylène-glycol ou du diéthylène-glycol
-
-2909.44
-
-Autres éthers monoalkyliques de l’éthylène-glycol ou du diéthylèneglycol
-
-2909.49
-
-Autres éthers, éthers-alcools, éthers-phénols, éthers-alcools-phénols,
-peroxydes d’alcools, peroxydes d’éthers, peroxydes de cétones (de
-constitution chimique définie ou non), et leurs dérivés halogénés,
-sulfonés, nitrés ou nitrosés
-
-2905.1100
-
-Méthanol (alcool méthylique)
-
-2905.1200
-
-Propane-1-ol (alcool propylique) et propan-2-ol (alcool isopropylique)
-
-2905.1300
-
-Butane-1-ol (alcool n-butylique)
-
-2905.3100
-
-Ethylène-glycol (éthanediol)
-
-2907.11 à
-2907.19
-
-Phénols
-
-2910.1000
-
-Oxiranne (oxyde d’éthylène)
-
-2910.2000
-
-Méthyloxirane (oxyde de propylène)
-
-2914.1100
-
-Acétone
-
-2917.1400
-
-Anhydride maléique (MA)
-
-2917.3500
-
-Anydride phtalique (PA)
-
-2917.3600
-
-Acide téréphtalique et ses sels
-
-2917.3700
-
-Téréphtalate de diméthyle (DMT)
-
-2926.1000
-
-Acrylonitrile
-
-ex 2929.10 Diisocyanate de méthylènediphényle (MDI)
-ex 2929.10 Diisocyanate d’hexaméthylène (HDI)
-ex 2929.10 Diisocyanate de toluène (TDI)
-3901
-
-Polymères de l’éthylène, sous formes primaires
-
-2707.10
-
-Benzols (benzènes)
-Tous les codes
-
-2707.20
-
-Toluols (toluènes)
-Tous les codes
-
-2707.30
-
-Xylols (xylènes)
-Tous les codes
-57
-
-946.231.143.6
-
-N° du tarif
-
-Désignation
-
-2707.40
-
-Naphtalène
-Tous les codes
-
-2707.9980
-
-Phénols
-
-2711.1400
-
-Ethylène, propylène, butylène et butadiène
-
-58
-
-Commerce extérieur
-
-Mesures à l’encontre de la République islamique d’Iran. O
-
-946.231.143.6
-Annexe 4c57
-(art. 6b, al. 1)
+Annexe 4c62
+(art. 6b)
 
 Métaux précieux et diamants
-N° du tarif
+No du tarif
 
 Désignation
 
@@ -3604,58 +3392,28 @@ Désignation
 
 Diamants, même travaillés, mais non montés ni sertis
 
-7106
+62
 
-Argent (y compris l’argent doré ou vermeil et l’argent platiné),
-sous formes brutes ou mi-ouvrées, ou en poudre
-
-7108
-
-Or (y compris l’or platiné), sous formes brutes ou mi-ouvrées,
-ou en poudre
-
-7109
-
-Plaqué ou doublé d’or sur métaux communs ou sur argent,
-sous formes brutes ou mi-ouvrées
-
-7110
-
-Platine, sous formes brutes ou mi-ouvrées, ou en poudre
-
-7111
-
-Plaqué ou doublé de platine sur métaux communs, sur argent
-ou sur or, sous formes brutes ou mi-ouvrées
-
-7112
-
-Déchets et débris de métaux précieux ou de plaqué ou doublé de
-métaux précieux; autres déchets et débris contenant des métaux
-précieux ou des composés de métaux précieux du type de ceux
-utilisés principalement pour la récupération des métaux précieux
+Introduite par le ch. II al. 3 de l’O du 4 juil. 2012 (RO 2012 3869). Nouvelle teneur selon
+le ch. II al. 2 de l’O du 29 janv. 2014, en vigueur du 30 janv. 2014 au 14 août 2014
+(RO 2014 433).
 
 57
-
-Introduite par le ch. II al. 3 de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
-(RO 2012 3869).
-
-59
 
 946.231.143.6
 
 Commerce extérieur
 
-Annexe 558
+Annexe 563
 (art. 10, al. 1, 18, al. 1 et 2, et 19, let. b)
 
 Personnes physiques visées par les sanctions financières et par
 l’interdiction d’entrée et de transit, et entreprises et entités visées
 par les sanctions financières
 
-58
+63
 
-60
+58
 
 Non publiée au RO (voir RO 2013 255 955). Le texte de l’annexe peut être commandé au
 SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
@@ -3665,33 +3423,33 @@ Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
 
-Annexe 659
+Annexe 664
 (art. 10, al. 1, 18, al. 1 et 3, et 19, let. b)
 
 Personnes physiques visées par les sanctions financières et par
 l’interdiction d’entrée et de transit, et entreprises et entités visées
 par les sanctions financières
 
-59
+64
 
 Non publiée au RO (voir RO 2013 255 955 2155 3285 5499). Le texte de l’annexe peut
 être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté
 sur www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
 
-61
+59
 
 946.231.143.6
 
 Commerce extérieur
 
-Annexe 760
+Annexe 765
 (art. 10, al. 1, et art. 19, let. b)
 
 Personnes physiques visées par les sanctions financières
 
-60
+65
 
-62
+60
 
 Non publiée au RO (voir RO 2013 255). Le texte de l’annexe peut être commandé au
 SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
