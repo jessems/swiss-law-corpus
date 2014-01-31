@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "900.100"
 title: "Legge per l'innovazione economica"
 lang: "it"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/116716/it"
+version: "2014-02-01"
+source: "https://www.lexfind.ch/tolv/116720/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21274"
 format: "pdf"
 ---
@@ -70,8 +70,6 @@ al 10% e massimo fino al 25% del costo del progetto, esclusi i terreni e gli imm
 
 Cpv. modificato dalla L 28.2.2000; in vigore dal 28.4.2000 - BU 2000, 147.
 
-1
-
 2Il contributo viene concesso in non più di cinque annualità.
 3Le annualità vengono bonificate sotto forma di esonero dal pagamento delle imposte cantonali,
 
@@ -136,8 +134,6 @@ come socio.
 
 Cpv. introdotto dalla L 22.6.2004; in vigore dal 20.8.2004 - BU 2004, 306.
 
-2
-
 Formazione professionale
 1Lo Stato può incentivare la riqualifica professionale dei dipendenti per i quali occorre
 Art. 11
@@ -198,8 +194,6 @@ fino al 50% delle eventuali perdite subite.
 massimo di 10 mio. Il Consiglio di Stato può adeguare tale importo a eventuali futuri aumenti del
 capitale sociale della Società.
 
-3
-
 Esenzione fiscale
 Art. 19
 La società è esente da imposte cantonali e comunali.
@@ -222,11 +216,11 @@ l’impiego del credito quadro, procedendo anche ad una verifica qualitativa deg
 4
 un ordine di priorità.
 Autorità competenti
+5
 Art. 22
-Il Consiglio di Stato delibera l'importo del contributo alle singole aziende nei limiti del
+Il Consiglio di Stato delibera l’importo del contributo alle singole aziende nei limiti del
 credito quadro ripartito sui singoli anni e concede gli sgravi fiscali. Decide inoltre gli altri aiuti
-previsti dalla presente legge per importi fino a fr. 500'000.-- se unici e fino a fr. 100'000.-- se
-ricorrenti; per importi superiori la competenza appartiene al Gran Consiglio.
+previsti dalla presente legge nei limiti previsti dall’art. 27a LGF.
 CAPITOLO V
 Norme procedurali
 Dipartimento competente e
@@ -259,11 +253,11 @@ concede gli aiuti;
 c) siano state accertate infrazioni perseguibili dal diritto penale o fiscale;
 
 3
-4
 
 Cpv. introdotto dalla L 17.12.2008; in vigore dal 1.4.2009 - BU 2009, 175.
 Cpv. introdotto dalla L 17.12.2008; in vigore dal 1.4.2009 - BU 2009, 175.
-
+5
+Art. modificato dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 16.
 4
 
 d)
@@ -284,7 +278,7 @@ essere estesa a tutti gli attivi materiali ed immateriali, fino a concorrenza de
 dei danni accertati.
 Art. 29
 
-5
+6
 
 ...
 
@@ -306,14 +300,12 @@ Entrata in vigore
 1Trascorsi i termini per l'esercizio del diritto di referendum, la presente legge è
 Art. 32
 pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa la data dell'entrata in vigore.6
+2Il Consiglio di Stato ne fissa la data dell'entrata in vigore.7
 
-Pubblicato nel BU 1997, 438.
+Pubblicata nel BU 1997, 438.
 
-5
 6
+7
 
 Art. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 42.
 Entrata in vigore: 1.1.1998 - BU 1997, 438.
-
-5
