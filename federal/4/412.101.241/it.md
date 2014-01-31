@@ -4,8 +4,8 @@ sr: "412.101.241"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/510"
 title: "Ordinanza della SEFRI del 27 aprile 2006 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/510/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-510-20130101-it-pdf-a.pdf"
+version: "2014-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/510/20140201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-510-20140201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,12 +13,11 @@ format: "pdf"
 Ordinanza della SEFRI
 sulle prescrizioni minime in materia di cultura generale
 nella formazione professionale di base
-del 27 aprile 2006 (Stato 1° gennaio 2013)
+del 13 dicembre 2013 (Stato 1° febbraio 2014)
 
-La Segreteria di Stato per la formazione, la ricerca e l’innovazione
-(SEFRI),1
-visto l’articolo 19 dell’ordinanza del 19 novembre 20032 sulla formazione
-professionale (OFPr);
+La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
+visto l’articolo 19 dell’ordinanza del 19 novembre 20031 sulla formazione
+professionale (OFPr),
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -67,24 +66,20 @@ la realizzazione delle pari opportunità per le persone in formazione di
 entrambi i sessi e per le persone in formazione con biografie formative o
 esperienze culturali diverse.
 
-RU 2006 3301
+3 Il compito di approfondire e applicare le competenze di base spetta a tutti i luoghi
+
+di formazione.
+
+RU 2014 255
 1
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
-con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
-2
 RS 412.101
 
 1
 
 412.101.241
-
-Istruzione speciale
-
-3 Il compito di approfondire e applicare le competenze di base spetta a tutti i luoghi
-di formazione.
-
 Art. 3
+
+Istruzione professionale
 
 Durata e dotazione oraria
 
@@ -131,7 +126,7 @@ conto delle esigenze dei diversi campi professionali e della regione.
 2 In esso sono stabilite le tematiche e la distribuzione oraria per la formazione pro-
 
 fessionale di base biennale, triennale e quadriennale.
-3 Il programma d'istituto contiene le disposizioni d’esecuzione per la scuola profes-
+3 Il programma d’istituto contiene le disposizioni d’esecuzione per la scuola profes-
 
 sionale concernenti la pianificazione, l’esecuzione, la valutazione e la garanzia della
 qualità della procedura di qualificazione.
@@ -142,13 +137,6 @@ luoghi di formazione nel campo della cultura generale.
 
 qualità.
 
-2
-
-Prescrizioni minime in materia di cultura generale
-nella formazione professionale di base
-
-412.101.241
-
 Sezione 3: Procedura di qualificazione
 Art. 6
 
@@ -156,7 +144,15 @@ Oggetto
 
 In sede di procedura di qualificazione le persone in formazione dimostrano di aver
 raggiunto gli obiettivi della formazione concretati nel programma d’istituto.
+
+2
+
+Prescrizioni minime in materia di cultura generale
+nella formazione professionale di base. O della SEFRI
+
 Art. 7
+
+412.101.241
 
 Voci
 
@@ -211,13 +207,6 @@ esigenze della formazione professionale di base biennale.
 
 zione del lavoro d’approfondimento.
 5 Il programma d’istituto regola la procedura e i criteri della valutazione.
-
-3
-
-412.101.241
-
-Istruzione speciale
-
 6 La persona in formazione che non consegna il lavoro d’approfondimento non è
 
 ammessa all’esame finale.
@@ -228,6 +217,12 @@ Esame finale
 1 L’esame finale si svolge durante l’ultimo semestre della formazione professionale
 
 di base.
+3
+
+412.101.241
+
+Istruzione professionale
+
 2 Accerta il raggiungimento degli obiettivi della formazione concretati nel program-
 
 ma d’istituto.
@@ -276,24 +271,24 @@ Dispense
 zione professionale di base oppure chi dispone di una qualifica equivalente per la
 cultura generale con relativo certificato rilasciato da una scuola di cultura generale.
 La dispensa è iscritta nella pagella scolastica.
-4
-
-Prescrizioni minime in materia di cultura generale
-nella formazione professionale di base
-
-412.101.241
-
 2 Le
 
 persone ammesse alla procedura di qualificazione senza avere assolto una
 formazione professionale di base regolare e che non possono provare di avere raggiunto gli obiettivi della formazione in materia di cultura generale, eseguono la
 procedura di qualificazione per le voci lavoro d’approfondimento ed esame finale.
 
+4
+
+Prescrizioni minime in materia di cultura generale
+nella formazione professionale di base. O della SEFRI
+
+412.101.241
+
 3 Le persone che hanno assolto una formazione professionale di base biennale con
 
-certificato federale di formazione pratica hanno diritto alla convalida di almeno 120
-lezioni di cultura generale in caso di passaggio a una formazione professionale di
-base triennale o quadriennale.
+certificato federale di formazione pratica hanno diritto alla convalida di almeno
+120 lezioni di cultura generale in caso di passaggio a una formazione professionale
+di base triennale o quadriennale.
 
 Sezione 4:
 Commissione svizzera per lo sviluppo e la qualità dell’insegnamento
@@ -317,7 +312,7 @@ due rappresentanti dei Cantoni;
 
 c.
 
-due rappresentanti delle organizzazioni del mondo del lavoro;
+tre rappresentanti delle organizzazioni del mondo del lavoro;
 
 d.
 
@@ -329,15 +324,15 @@ due rappresentanti della Conferenza svizzera dei direttori delle scuole professi
 
 f.
 
-due rappresentanti di istituti di formazione per insegnanti di cultura generale.
+tre rappresentanti di istituti di formazione per insegnanti di cultura generale.
 
 3 Per la composizione della Commissione sono adeguatamente presi in considera-
 
 zione le regioni linguistiche e i sessi.
 4 La Commissione si autocostituisce e regola la propria organizzazione.
-5 La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno
+5 La Commissione non rientra nel campo d’applicazione degli articoli 8a-8i dell’O
+del 25 novembre 19982 sull’organizzazione del Governo e dell’Amministrazione.
 
-19963 sulle commissioni.
 Art. 16
 
 Compiti
@@ -347,40 +342,37 @@ Compiti
 quadro d’insegnamento di cultura generale.
 2 Sottopone alla SEFRI proposte di aggiornamento.
 
-3
+2
 
-[RU 1996 1651, 2000 1157, 2008 5949 n. II. RU 2009 6137 n. II 1]. Vedi ora gli art 8a e
-segg. dell’O del 25 nov. 1998 sull’organizzazione del Governo e dell’Amministrazione
-(RS 172.010.1).
+RS 172.010.1
 
 5
 
 412.101.241
 
-Istruzione speciale
+Istruzione professionale
 
 Sezione 5: Disposizioni finali
 Art. 17
 
 Diritto previgente: abrogazione
 
-Il regolamento del 1° gennaio 1997 concernente la cultura generale agli esami finali
-di tirocinio nelle professioni dell’industria e delle arti e mestieri è abrogato.
+L’ordinanza della SEFRI del 27 aprile 20063 sulle prescrizioni minime in materia di
+cultura generale nella formazione professionale di base, è abrogata.
 Art. 18
-
-Adeguamento dei programmi d’istituto esistenti
-
-I programmi d’istituto esistenti sono adeguati alla presente ordinanza e al programma quadro d’insegnamento entro il 31 dicembre 2008.
-Art. 19
 
 Disposizione transitoria
 
 Le disposizioni relative alla procedura di qualificazione sono applicabili soltanto con
 l’entrata in vigore dei programmi d’istituto.
-Art. 20
+Art. 19
 
 Entrata in vigore
 
-La presente ordinanza entra in vigore il 1° maggio 2006.
+La presente ordinanza entra in vigore il 1° febbraio 2014.
+
+3
 
 6
+
+[RU 2006 3301
