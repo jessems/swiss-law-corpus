@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/58"
 title: "Ordinanza del DFF del 9 gennaio 2012 sulle aliquote dei contributi all'esportazione dei prodotti agricoli di base"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20140101-it-pdf-a.pdf"
+version: "2014-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20140201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20140201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dei prodotti agricoli di base
 
 632.111.723.1
 
-del 9 gennaio 2012 (Stato 1° gennaio 2014)
+del 9 gennaio 2012 (Stato 1° febbraio 2014)
 
 Il Dipartimento federale delle finanze (DFF),
 visti gli articoli 6 capoversi 2–4 e 7 capoverso 1 dell’ordinanza del
@@ -66,7 +66,7 @@ con effetto dal 1° gen. 2013.
 
 632.111.723.1
 
-Tariffa doganale
+Tariffe doganali
 
 Allegato4
 (art. 1)
@@ -149,13 +149,13 @@ MMP
 VMP
 BUT
 
-52.45
-181.25
-564.90
+43.90
+183.55
+572.95
 
-44.60
-179.55
-654.85
+36.05
+183.00
+657.35
 
 d 
 
@@ -176,13 +176,13 @@ tra la Svizzera e gli altri
 Paesi + aiuto interno
 (fr./100 kg)
 
-52.45
-181.25
-564.90
+43.90
+183.55
+572.95
 
-44.60
-179.55
-654.85
+36.05
+183.00
+657.35
 
 0.00
 0.00
@@ -195,9 +195,9 @@ Paesi + aiuto interno
 
 2
 
-Aggiornato dai n. I delle O del DFF del 9 dic. 2013 (RU 2013 4649) e del 7 gen. 2014, in
-vigore dal 1° gen. 2014 (RU 2014 177).
-RS 632.10 all.
+Aggiornato dal n. I dell’O del DFF del 10 feb. 2014, in vigore dal 1° feb. 2014
+(RU 2014 499).
+RS 632.10 all.14
 
 Aliquote dei contributi all’esportazione dei prodotti agricoli di base.
 O del DFF
@@ -232,11 +232,11 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-555.10
+588.30
 
 =
 
-147.70
+122.30
 
 Altre esportazioni6
 
@@ -267,11 +267,11 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-570.80
+608.50
 
 =
 
-124.60
+99.20
 
 4. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è pari o superiore a 1,04 si applicano le aliquote qui appresso:
 Esportazioni verso gli Stati membri dell’UE
@@ -300,11 +300,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-688.80
+698.60
 
 =
 
-8.70
+7.60
 Aliquota
 (fr./100 kg)
 
@@ -335,11 +335,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-800.00
+802.90
 
 =
 
-–113.80
+–103.00
 
 Fatto salvo l’art. 2 cpv. 2.
 Fatto salvo l’art. 2 cpv. 2.
@@ -348,10 +348,10 @@ Fatto salvo l’art. 2 cpv. 2.
 
 632.111.723.1
 
-Tariffa doganale
+Tariffe doganali
 
 5. Dalle aliquote dei contributi all’esportazione calcolate vengono dedotti gli aiuti
-interni.
+interni e il risultato viene ridotto del 5 per cento.
 6. In deroga ai numeri 3–5 di cui sopra, per le seguenti materie prime del latte sono
 valide le aliquote qui appresso, sempreché il prodotto agricolo trasformato abbia un
 tenore, in peso, di acqua eccedente il 60 per cento e venga esportato in uno Stato
@@ -369,7 +369,7 @@ fabbricazione di gelati commestibili
 crema fresca, esclusa quella per la
 fabbricazione di gelati commestibili
 
-21.00 fr. per 100 kg di prodotti
+20.00 fr. per 100 kg di prodotti
 di base
 riduzione delle aliquote del
 15 % giusta i numeri 3–5
@@ -412,33 +412,33 @@ gli Stati membri dell’UE
 Per le esportazioni
 verso altri Paesi
 
-38.35a
-38.35a
-38.35a
-38.35a
-38.35a
-38.35a
-38.35a
-38.35a
-28.80c
+36.65a
+36.65a
+36.65a
+36.65a
+36.65a
+36.65a
+36.65a
+36.65a
+23.05c
 
-45.40b
-45.40b
-45.40b
-45.40b
-45.40b
-45.40b
-45.40b
-45.40b
-28.80c
+37.60b
+37.60b
+37.60b
+37.60b
+37.60b
+37.60b
+37.60b
+37.60b
+23.05c
 
 L’aliquota dei contributi all’esportazione è calcolata in base alla
 differenza di prezzi Svizzera – UE per farina di grano tenero giusta il
-Prot. n. 2 del 22 luglio 1972 riguardante taluni prodotti agricoli
-trasformati (RS 0.632.401.2).
+Prot. n. 2 del 22 lug. 1972 riguardante taluni prodotti agricoli
+trasformati (RS 0.632.401.2). Essa è ridotta del 20 %.
 L’aliquota dei contributi all’esportazione è calcolata in base alla
 differenza di prezzi Svizzera – Mercato mondiale per farina di grano
-tenero.
+tenero. Essa è ridotta del 20 %.
 L’aliquota dei contributi all’esportazione corrisponde al dazio per
 germi di frumento per la sgrossatura parziale per l’alimentazione
-umana.
+umana. Essa è ridotta del 20 %.
