@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "720.100"
 title: "Legge sul demanio pubblico"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/111450/it"
+version: "2014-02-01"
+source: "https://www.lexfind.ch/tolv/111456/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20735"
 format: "pdf"
 ---
@@ -340,9 +340,7 @@ c) delle possibilità di finanziamento mediante tasse d’uso; non vengono conce
 che possono interamente autofinanziarsi.
 3La partecipazione finanziaria è subordinata all’iscrizione a registro fondiario di una servitù prediale a
 favore dello Stato.
-4Il Consiglio di Stato, nel limite del credito di bilancio, accorda contributi fino a un importo massimo di
-35
-fr. 500’000.-- per oggetto; negli altri casi decide il Gran Consiglio.
+4…35
 Strade cantonali nelle zone edificabili
 36 37
 1Le autorizzazioni e la riscossione di tasse per pannelli pubblicitari e simili sulle strade
@@ -350,10 +348,11 @@ Art. 25b
 cantonali nelle zone edificabili competono ai Comuni, salva la facoltà del Cantone di opporsi per
 fondate ragioni, segnatamente di sicurezza stradale.
 2I Comuni riversano al Cantone la metà delle tasse così riscosse.
-Capitolo VI
-29
-
 38
+
+Capitolo VI
+Occupazioni abusive e procedura
+29
 
 Cpv. modificato dalla L 21.6.1994; in vigore dal 5.8.1994 - BU 1994, 287.
 Art. introdotto dalla L 21.6.1994; in vigore dal 5.8.1994 - BU 1994, 287.
@@ -366,7 +365,7 @@ Cpv. modificato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 525.
 34
 Art. introdotto dalla L 10.12.1991; in vigore dal 24.1.1992 - BU 1992, 19.
 35
-Cpv. modificato dalla L 4.10.1999; in vigore dal 1.1.2000 - BU 2000, 1.
+Cpv. abrogato dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 15; precedente modifica: BU 2000, 1.
 36
 Art. introdotto dalla L 4.10.1999; in vigore dal 1.1.2000 - BU 2000, 1.
 37
@@ -375,7 +374,6 @@ Norma transitoria: v. BU 2000, 3; testo completo nota a fine legge.
 Capitolo modificato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 525.
 30
 
-Occupazioni abusive e procedura
 39
 
 Occupazioni abusive
@@ -433,7 +431,11 @@ Art. 32
 …
 
 Entrata in vigore
-
+1Decorsi i termini per l’esercizio del diritto di referendum e ottenuta l’approvazione del
+Art. 33
+51
+Consiglio federale , la presente legge è pubblicata nel Bollettino ufficiale delle leggi e degli atti
+esecutivi.
 39
 
 Nota marginale modificata dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 525.
@@ -463,11 +465,6 @@ Art. abrogati dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 525.
 Art. abrogati dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 525.
 40
 
-1Decorsi i termini per l’esercizio del diritto di referendum e ottenuta l’approvazione del
-Art. 33
-51
-Consiglio federale , la presente legge è pubblicata nel Bollettino ufficiale delle leggi e degli atti
-esecutivi.
 2Il Consiglio di Stato fissa la data dell’entrata in vigore.52
 
 Pubblicata nel BU 1987, 221.
