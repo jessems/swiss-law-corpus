@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.661"
 title: "Verordnung des Regierungsrates über Beiträge an Musikschulen für Jugendliche"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/91528/de"
+version: "2014-02-01"
+source: "https://www.lexfind.ch/tolv/91533/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18383"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates über Beiträge an
 Musikschulen für Jugendliche (Musikschulverordnung)
-vom 2. April 1991 (Stand 1. Januar 2013)
+vom 2. April 1991 (Stand 1. Februar 2014)
 
 1. Voraussetzungen der Anerkennung
 § 1
@@ -34,8 +34,8 @@ Gesang,
 Tanz beziehungsweise Ballett.
 § 4*
 Anforderungen an den Unterricht
-1 Der Unterricht muss auf die Dauer von mindestens 38 Wochen pro Schuljahr angelegt und lehrplanmässig aufgebaut sein sowie in der Regel einmal pro Woche mit einer Dauer von mindestens 30 Minuten erteilt werden. Das Amt für Volksschule
-kann Ausnahmen bewilligen. *
+1 Der Unterricht muss auf die Dauer von mindestens 38 Wochen pro Schuljahr angelegt und lehrplanmässig aufgebaut sein sowie in der Regel einmal pro Woche mit ei ner Dauer von mindestens 30 Minuten erteilt werden. Das Amt für Volksschule kann
+Ausnahmen bewilligen. *
 
 * Änderungstabelle am Schluss des Erlasses
 
@@ -52,10 +52,10 @@ Beitragsempfänger
 dem vollendeten vierten und 20. Altersjahr und mit Wohnsitz im Kanton Thurgau
 einen Beitrag an die Kosten des Unterrichts. *
 2 Der gleiche Beitrag kann auch einer ausserkantonalen Musikschule ausgerichtet
-werden, wenn sie die Anforderungen gemäss Abschnitt I erfüllt. *
+werden, wenn sie die Anforderungen gemäss Abschnitt 1 erfüllt. *
 3 … *
 4 Unterricht, welcher im Rahmen des öffentlichen Schulunterrichts erteilt wird, ist
-nicht beitragsberechtigt. 1) *
+nicht beitragsberechtigt. *
 § 6*
 Beiträge
 1 Für eine Jahreslektion zu 40 Minuten bezahlt der Kanton einen Beitrag von
@@ -66,18 +66,14 @@ verhältnismässig gekürzt beziehungsweise erhöht.
 3 Pro Jugendlichen wird höchstens eine Jahreslektion Einzelunterricht subventioniert. Zur besonderen Förderung werden in jeder Musikschule Mehrfachlektionen im
 Umfang von maximal 5 % der abgerechneten Lektionen anerkannt. Vorbehalten
 bleibt § 6a.
-4 Für Gruppenunterricht oder die Leitung eines Chors, Orchesters, Instrumentalen sembles und dergleichen wird maximal eine Jahreslektion zu 60 Minuten subventioniert.
+4 Für Gruppenunterricht oder die Leitung eines Chors, Orchesters, Instrumentalen sembles und dergleichen wird maximal eine Jahreslektion zu 60 Minuten subventio niert.
 § 6a *
 Förderung besonders Begabter
 1 Für Kinder, die ein kantonal bewilligtes Förderprogramm für musisch besonders
 Begabte besuchen, umfasst die Unterstützung maximal 120 Minuten Einzelunterricht pro Woche beziehungsweise maximal das Dreifache für Formen nach § 6 Absatz 4. Die Lektionszeiten dürfen in diesem Rahmen frei festgelegt werden. *
 2 Zur Finanzierung können Mittel aus dem Lotteriefonds eingesetzt werden.
 
-1)
-
 2
-
-Inkraftgesetzt auf den 1. Februar 2014 (ABl. 51/52 2012)
 
 Beiträge an Musikschulen (Musikschulverordnung)
 
@@ -96,7 +92,7 @@ Liste der Musiklehrer mit Angabe ihrer Ausweise,
 Liste des Unterrichtsangebots.
 § 8*
 Festsetzung der Beiträge; Unterlagen
-1 Die Beiträge an die einzelnen Schulen werden vom Amt für Volksschule festgelegt. *
+1 Die Beiträge an die einzelnen Schulen werden vom Amt für Volksschule festge legt. *
 2 Massgebend ist die Anzahl der erteilten Jahreslektionen, die sich aus dem Durchschnitt der Kalenderwochen 10 und 38 des jeweiligen Beitragsjahres ergibt.
 3 Dem Amt sind die für die Beitragsberechnung erforderlichen Unterlagen einzureichen.
 4 Das Amt kann aufgrund der Lektionenzahl der Woche 10 nach Einreichung des
@@ -114,7 +110,7 @@ Gesuchseinreichung; Verwirkung
 § 10
 Inkrafttreten
 1 § 25a des Gesetzes über das Unterrichtswesen 1) und diese Verordnung treten mit
-der Veröffentlichung im Amtsblatt in Kraft.2)
+der Veröffentlichung im Amtsblatt in Kraft. 2)
 
 1)
 2)
@@ -130,6 +126,7 @@ Beiträge an Musikschulen (Musikschulverordnung)
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 § 2 Abs. 1
 § 3 Abs. 2, 1.
 §4
@@ -154,6 +151,7 @@ Element
 4
 
 Beschluss
+02.04.1991
 25.11.2008
 28.09.2010
 16.04.2002
@@ -176,6 +174,7 @@ Beschluss
 18.12.2012
 
 Inkrafttreten
+06.04.1991
 01.01.2009
 01.01.2011
 01.01.2002
@@ -184,7 +183,7 @@ Inkrafttreten
 01.01.2011
 01.01.2002
 01.01.2002
-01.01.2013
+01.02.2014
 01.01.2007
 01.01.2011
 01.01.2013
@@ -198,6 +197,7 @@ Inkrafttreten
 01.01.2013
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
@@ -214,6 +214,7 @@ eingefügt
 aufgehoben
 
 Amtsblatt
+ABl. 14/1991
 ABl. 48/2008
 ABl. 39/2010
 ABl. 16/2002
