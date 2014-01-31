@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.111"
 title: "Verordnung über die kantonalen Naturschutzgebiete"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/14909/de"
+version: "2014-02-01"
+source: "https://www.lexfind.ch/tolv/14911/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3541"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ GS 27.165 vom 18. September 1979
 Regierungsratsverordnung über den Naturschutzweiher Brunnmatt in Bubendorf
 GS 27.166 vom 18. September 1979
 Regierungsratsverordnung über 9 Naturschutzgebiete in Bretzwil
-92 - 1.1.2014
+93 - 1.9.2014
 
 2
 
@@ -111,7 +111,7 @@ Verordnung über das Naturschutzgebiet "Rutenrain", Diegten
 Fassung vom 12. Juni 2012 (GS 37.962), in Kraft seit 1. Juli 2012.
 Fassung vom 12. Juni 2012 (GS 37.962), in Kraft seit 1. Juli 2012.
 
-92 - 1.1.2014
+93 - 1.9.2014
 
 4
 
@@ -176,7 +176,7 @@ Verordnung über das Naturschutzgebiet "Widenhölzli", Gemeinde Reigoldswil
 GS 34.905 vom 9. Dezember 2002
 Verordnung über das Naturschutzgebiet "Rifenstein-Horniflue", Gemeinden
 Reigoldswil und Titterten
-92 - 1.1.2014
+93 - 1.9.2014
 
 6
 
@@ -193,8 +193,6 @@ Verordnung über das Naturschutzgebiet "Bürtenflue-Ängiberg", Lauwil und
 Reigoldswil
 GS 34.892 vom 25. März 2003
 Verordnung über das Naturschutzgebiet "Sonnenberg", Maisprach
-GS 34.897 vom 25. März 2003
-Verordnung über das Naturschutzgebiet "Allschwiler W ald", Allschwil
 GS 35.495 vom 15. März 2005
 Verordnung über das Naturschutzgebiet "Schleipfet", Gemeinde Oltingen
 GS 35.588 vom 5. Juli 2005
@@ -208,14 +206,14 @@ GS 35.1036 vom 28. November 2006
 Verordnung über das Naturschutzgebiet "Farnsberg", Rickenbach und Ormalingen
 GS 36.52 vom 20. März 2007
 Verordnung über das Naturschutzgebiet “Rumpel-Chlapfen”, Oltingen
+GS 36.436 vom 11. Dezember 2007
+Verordnung über das Naturschutzgebiet "Chrindel ", Rünenberg, Rümlingen und
+Häfelfingen
 
 7
 
 790.111
 
-GS 36.436 vom 11. Dezember 2007
-Verordnung über das Naturschutzgebiet "Chrindel ", Rünenberg, Rümlingen und
-Häfelfingen
 GS 36.440 vom 11. Dezember 2007
 Verordnung über das Naturschutzgebiet "Scheidegg", Rünenberg
 GS 36.444 vom 11. Dezember 2007
@@ -239,18 +237,17 @@ GS 36.1133 vom 16. Juni 2009
 Verordnung über das Naturschutzgebiet "Neuligen", Anwil
 GS 36.1254 vom 24. November 2009
 Verordnung über das Naturschutzgebiet "Kleinfegg", Pfeffingen
-
-92 - 1.1.2014
-
-8
-
-790.111
-
 GS 36.1260 vom 1. Dezember 2009
 Verordnung über das Naturschutzgebiet "Eital-Summerholden", Tecknau und
 W enslingen
 GS 36.1277 vom 8. Dezember 2009
 Verordnung über das Naturschutzgebiet "Martiswald", Roggenburg
+93 - 1.9.2014
+
+8
+
+790.111
+
 GS 36.1284 vom 15. Dezember 2009
 Verordnung über das Naturschutzgebiet “Studenweid”, Liedertswil
 GS 37.123 vom 15. Juni 2010
@@ -271,17 +268,17 @@ GS 37.428 vom 1. März 2011
 Verordnung über das Naturschutzgebiet "Falkeflue", Duggingen
 GS 37.433 vom 1. März 2011
 Verordnung über das Naturschutzgebiet "Breiten", Läufelfingen
-
-9
-
-790.111
-
 GS 37.441 vom 1. März 2011
 Verordnung über das Naturschutzgebiet "W asserfallen", Reigoldswil und W aldenburg
 GS 37.581 vom 28. Juni 2011
 Verordnung über das Naturschutzgebiet "Gebstelli", Roggenburg
 GS 37.585 vom 28. Juni 2011
 Verordnung über das Naturschutzgebiet "Berg", Roggenburg
+
+9
+
+790.111
+
 GS 37.589 vom 28. Juni 2011
 Verordnung über das Naturschutzgebiet "Chlini Asp", Roggenburg
 GS 37.593 vom 28. Juni 2011
@@ -302,19 +299,19 @@ GS 37.792 vom 20. Dezember 2011
 Verordnung über das Naturschutzgebiet "Brunnhollen", Röschenz
 GS 37.796 vom 20. Dezember 2011
 Verordnung über das Naturschutzgebiet "Forstweid", Röschenz
-
-92 - 1.1.2014
-
-10
-
-790.111
-
 GS 37.942 vom 12. Juni 2012
 Verordnung über das Naturschutzgebiet "Zwischenflüe", Niederdorf und Lampenberg
 GS 37.946 vom 12. Juni 2012
 Verordnung über das Naturschutzgebiet "Gugger", Niederdorf
 GS 37.950 vom 12. Juni 2012
 Verordnung über das Naturschutzgebiet "Leisenberg", Oberdorf
+
+93 - 1.9.2014
+
+10
+
+790.111
+
 GS 37.954 vom 12. Juni 2012
 Verordnung über das Naturschutzgebiet "Thommeten", Oberdorf
 GS 37.958 vom 12. Juni 2012
@@ -335,21 +332,16 @@ Verordnung über das Naturschutzgebiet "Bilsteinflue-Nünbrunnen", Langenbruck
 und W aldenburg
 GS 37.1232 vom 18. Dezember 2012
 Verordnung über das Naturschutzgebiet "Bärelöcher", Laufen und Röschenz
-
-11
-
-790.111
-
 GS 37.1236 vom 18. Dezember 2012
 Verordnung über das Naturschutzgebiet "Strickhübel", Röschenz
 GS 38.0026 vom 22. Januar 2013
 Verordnung über das Naturschutzgebiet "Roti Flue - Dübach", Rothenfluh
 GS 38.0333 vom 3. Dezember 2013
 Verordnung über das Naturschutzgebiet "Zigflue", Oltingen.
+GS 2014.009 vom 21. Januar 2014
+Verordnung über das Naturschutzgebiet "Allschwiler W ald", Allschwil
 
-92 - 1.1.2014
-
-12
+11
 
 790.111
 
@@ -366,7 +358,6 @@ SGS-Nr.
 GS-Nr.
 
 –
-Di
 
 Erlass-Datum
 
@@ -374,11 +365,13 @@ Erlass-Datum
 
 In Kraft seit
 
-19.02.2001
+12. März 2001
 
 Inkrafttreten der
 letzten Änderung
 
-1. Januar 2014
+1. Februar 2014
 
 > Übersicht Systematische Gesetzessammlung BL: http://www.bl.ch/lex
+
+93 - 1.9.2014
