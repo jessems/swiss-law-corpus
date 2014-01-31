@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "726.01.1"
 title: "RÈGLEMENT d'application de la loi du 24 juin 1996 sur les marchés publics"
 lang: "fr"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/92790/fr"
+version: "2014-02-01"
+source: "https://www.lexfind.ch/tolv/92797/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18506"
 format: "pdf"
 ---
 
-Adopté le 07.07.2004, entrée en vigueur le 01.09.2004 - Etat au 01.07.2012 (en vigueur)
+Adopté le 07.07.2004, entrée en vigueur le 01.09.2004 - Etat au 01.02.2014 (en vigueur)
 
 RÈGLEMENT
 d'application de la loi du 24 juin 1996 sur les marchés publics
@@ -68,10 +68,9 @@ a. soit selon la valeur totale effective des marchés répétitifs passés au co
 b. soit selon la valeur estimée des marchés répétitifs au cours de l'exercice ou dans les douze mois qui suivent le
 premier marché.
 2
+3
 
 Si un marché contient des options sur des marchés ultérieurs, la valeur globale est déterminante.
-
-3
 
 Pour les marchés de fournitures et de prestations de services sous la forme de crédit-bail ou de leasing, location ou
 location-vente, de même que pour les marchés qui ne prévoient pas expressément un prix total, la valeur du marché est
@@ -80,6 +79,10 @@ a. dans le cas de contrats de durée déterminée, la valeur totale pour toute l
 inférieure ou égale à douze mois, ou la valeur totale, y compris la valeur résiduelle estimée, si leur durée
 dépasse douze mois;
 b. dans le cas de contrats de durée indéterminée, l'acompte mensuel multiplié par 48.
+
+726.01.1
+
+R. d'applic. LMP-VD
 
 Chapitre II
 
@@ -94,33 +97,48 @@ soumissionnaires associés peuvent adresser une offre commune.
 
 Chaque associé du consortium doit satisfaire à l'ensemble des dispositions du présent règlement.
 
-726.01.1
-
-R. d'applic. LMP-VD
-
 Art. 6
-Participants à l'exécution du marché
+Obligations du soumissionnaire3
 1
 Le soumissionnaire doit notamment indiquer :
-a. la nature et l'importance des travaux ou services qui seront sous-traités;
-b. le nom et le siège des participants à l'exécution du marché;
-c. la preuve de l'aptitude des participants à l'exécution du marché.
+a.
+b.
+c.
 2
 
-L'adjudicateur s'assure que les soumissionnaires :
-a. respectent les dispositions relatives à la protection des travailleurs et aux conditions de travail, ainsi que
-l'égalité de traitement entre hommes et femmes;
-b. garantissent par contrat que les sous-traitants respectent ces prescriptions.
+le type, l'objet et l'importance des travaux ou services qui seront sous-traités ;
+le nom et le siège de tous les participants à l'exécution du marché ;
+la preuve de l'aptitude de tous les participants à l'exécution du marché.
+
+Le soumissionnaire doit :
+a.
+b.
+
+respecter les dispositions relatives à la protection des travailleurs et aux conditions de travail et de salaire, ainsi
+que l'égalité de traitement entre hommes et femmes ;
+garantir par contrat que ses sous-traitants respectent ces prescriptions, de même que l'ensemble des dispositions
+du présent règlement.
 
 3
 
-Les conditions de travail sont celles fixées par les conventions collectives et les contrats-types de travail; en leur absence,
-ce sont les prescriptions usuelles de la branche professionnelle qui s'appliquent.
+Les conditions de travail et de salaire sont celles fixées par les conventions collectives et les contrats-types de travail ; en
+leur absence, ce sont les prescriptions usuelles de la branche professionnelle qui s'appliquent. Pour les prestations du
+marché exécutées à l'étranger, les conventions fondamentales de l'Organisation internationale du travail (OIT) mentionnées
+dans l'annexe 2 doivent au moins être respectées.
 4
 
 Sur demande, le soumissionnaire doit prouver qu'il respecte les dispositions relatives à la protection des travailleurs et aux
-conditions de travail, qu'il a payé ses cotisations aux institutions sociales et ses impôts ou qu'il donne plein pouvoir à
-l'adjudicateur pour effectuer les contrôles.
+conditions de travail et de salaire, et qu'il a payé ses cotisations aux institutions sociales et ses impôts.
+5
+
+Le soumissionnaire s'assure du respect par ses sous-traitants des conditions et exigences prévues aux alinéas précédents
+lors de l'exécution du marché. Sur demande, il doit prouver que ces conditions et exigences ont été respectées par ses
+sous-traitants. A cet effet, il prend toutes mesures adéquates et nécessaires pour les contrôler. A défaut, le soumissionnaire
+est susceptible d'encourir une sanction conformément à l'article 14a LMP-VD.
+6
+
+Pour assurer le respect des obligations du soumissionnaire et de ses sous-traitants, l'adjudicateur inclut des peines
+conventionnelles dans le contrat qu'il conclut avec l'adjudicataire.
 Art. 7
 Incompatibilité
 1
@@ -147,18 +165,9 @@ ouvertes et sélectives, si l'une des conditions suivantes est remplie :
 a.
 b.
 c.
+
 d.
 e.
-f.
-
-g.
-h.
-i.
-j.
-k.
-l.
-
-2
 
 aucune offre n'est présentée dans le cadre de la procédure ouverte, sélective ou sur invitation ou aucun
 soumissionnaire ne répond aux critères de qualification ;
@@ -171,6 +180,24 @@ les principes fondamentaux tels que la confidentialité, le secret professionnel
 ne peuvent être garantis que de cette façon ;
 en raison d'événements imprévisibles, l'urgence du marché est telle qu'il est impossible de suivre une procédure
 ouverte, sélective ou sur invitation ;
+
+726.01.1
+
+Marchés publics
+
+f.
+
+g.
+
+h.
+
+i.
+
+j.
+
+k.
+l.
+
 des événements imprévisibles font que des prestations supplémentaires sont nécessaires pour exécuter ou
 compléter un marché de construction adjugé sous le régime de la libre concurrence et le fait de séparer ces
 prestations du marché initial pour des motifs techniques ou économiques entraîne pour l'adjudicateur des
@@ -192,11 +219,10 @@ l'adjudicateur achète des biens sur un marché organisé (bourse notamment) ;
 l'adjudicateur peut acheter des biens à un prix nettement inférieur aux prix usuels à la faveur d'une offre
 avantageuse limitée dans le temps (notamment dans le cas de liquidations).
 
+2
+
 L'adjudicateur rédige un rapport sur chaque marché adjugé de gré à gré aux conditions de cet article.
 
-726.01.1
-
-Marchés publics
 3
 
 Le rapport mentionnera :
@@ -250,6 +276,10 @@ Dans le cas des procédures sur invitation et de gré à gré, l'invitation à s
 
 La procédure de gré à gré n'est soumise à aucune prescription de forme.
 
+726.01.1
+
+R. d'applic. LMP-VD
+
 Art. 12
 Marchés groupés 2
 1
@@ -296,28 +326,26 @@ Langue (LMP-VD art. 8, lettre a - art. 13, litt. a A-IMP)
 Les appels d'offres ou en vue d'une préqualification, les documents de soumission, cahiers des charges, spécifications
 techniques, ainsi que les offres sont rédigés en français.
 
-726.01.1
-
-R. d'applic. LMP-VD
-
 Chapitre V
 
 Documents d'appel d'offres
 
 Art. 15
-Documents d'appel d'offres (LMP-VD art. 8, lettre a)
+Documents d'appel d'offres (LMP-VD art. 8, lettre a)3
 1
 Les documents d'appel d'offres contiennent en plus des indications énoncés à l'article 13 :
-a. la durée de validité de l'offre;
-b. les conditions particulières relatives aux variantes, aux offres partielles et à la formation de lots;
-c. les conditions de paiement;
-d. l'auteur du cahier des charges et s'il est autorisé à participer à la procédure;
+a. la durée de validité de l'offre ;
+abis. le rappel de l'obligation des soumissionnaires d'annoncer le nom et le siège de tous les participants suisses ou
+étrangers à l'exécution du marché, de même que le type, l'objet et l'importance des travaux ou services sous-traités ;
+b. les conditions particulières relatives aux variantes, aux offres partielles et à la formation de lots ;
+c. les conditions de paiement ;
+d. l'auteur du cahier des charges et s'il est autorisé à participer à la procédure ;
 e. les questions et précisions sur les moyens de preuve à fournir permettant l'évaluation de critères d'aptitude et
-d'adjudication retenus;
-f. le cas échéant, une réserve aux termes de laquelle l'adjudicateur peut mettre fin à la procédure en cas de
-non-obtention des crédits nécessaires à la réalisation de l'objet du marché;
-g. la possibilité de recourir à la procédure de gré à gré pour un nouveau marché lié à un marché de base similaire
-adjugé selon la procédure ouverte ou sélective.
+d'adjudication retenus ;
+f. le cas échéant, une réserve aux termes de laquelle l'adjudicateur peut mettre fin à la procédure en cas de non-obtention
+des crédits nécessaires à la réalisation de l'objet du marché ;
+g. la possibilité de recourir à la procédure de gré à gré pour un nouveau marché lié à un marché de base similaire adjugé
+selon la procédure ouverte ou sélective.
 2
 
 Le pouvoir adjudicateur communique les documents d'appel d'offres à toute personne intéressée qui en fait la demande.
@@ -331,6 +359,10 @@ L'adjudicateur précise les spécifications techniques exigées dans les documen
 Celles-ci sont :
 a. fondées sur les propriétés d'emploi du produit plutôt que sur sa conception ou ses caractéristiques descriptives;
 b. définies sur la base de normes internationales et, en leur absence, des normes techniques appliquées en Suisse.
+
+726.01.1
+
+Marchés publics
 
 3
 
@@ -392,17 +424,15 @@ Délais et exceptions (LMP-VD art. 8, lettre c - art. 13, litt. c A-IMP) 2
 Les délais pour les marchés soumis et non soumis aux traités internationaux ne peuvent être inférieurs à :
 a.
 b.
-2
 
 40 jours pour la présentation d'une offre depuis la publication de l'appel d'offres en procédure ouverte ou à
 compter de la date d'envoi des documents de soumissions en procédure sélective ;
 25 jours depuis la publication pour une demande de participation à une procédure sélective.
 
+2
+
 Les délais ci-dessus, ainsi que tous les délais mentionnés dans le présent règlement, portent sur des jours calendaires.
 
-726.01.1
-
-Marchés publics
 3
 
 Ces délais peuvent être réduits dans les cas suivants :
@@ -429,10 +459,16 @@ l’angle conceptuel, structurel, écologique, économique ou technique.
 On distingue les différentes formes de concours et de mandats d’études parallèles suivantes :
 a.
 
+les concours ou les mandats d’idées permettent d’obtenir des propositions qui contribuent à prendre des
+
+726.01.1
+
 b.
+
 c.
 
-les concours ou les mandats d’idées permettent d’obtenir des propositions qui contribuent à prendre des
+R. d'applic. LMP-VD
+
 décisions d’ordre conceptuel ou qui résolvent des problèmes définis de manière générale et dont la réalisation
 ne peut pas être envisagée immédiatement sur la base d’un concours ou d’un mandat de projets ou portant sur
 les études et la réalisation ;
@@ -487,7 +523,9 @@ Art. 25
 
 Listes permanentes
 a) principes
+
 1
+
 Le département en charge des infrastructures décide de la création des listes permanentes de soumissionnaires qualifiés
 ayant pour but de faciliter le contrôle de preuves.
 2
@@ -502,16 +540,18 @@ adjudicateurs et soumissionnaires.
 
 Le fait de figurer sur une liste permanente ne donne pas le droit au soumissionnaire de présenter une offre ou d'obtenir un
 marché.
+Art. 26
+1
+
+b) inscription et exclusion (LMP-VD art. 8, lettre e)
+
+Un soumissionnaire peut demander à tout moment à être inscrit sur une liste. Sa demande doit être examinée dans un délai
+raisonnable.
 
 726.01.1
 
-R. d'applic. LMP-VD
+Marchés publics
 
-b) inscription et exclusion (LMP-VD art. 8, lettre e)
-Art. 26
-1
-Un soumissionnaire peut demander à tout moment à être inscrit sur une liste. Sa demande doit être examinée dans un délai
-raisonnable.
 2
 
 Pour pouvoir être inscrit, le soumissionnaire doit au minimum :
@@ -542,9 +582,12 @@ Le refus d'inscription sur les listes fait l'objet d'une décision.
 
 Un soumissionnaire peut être exclu d'une liste permanente s'il ne remplit plus les critères d'inscription ou pour l'un des
 motifs mentionnés à l'article 32 du présent règlement. L'exclusion fait l'objet d'une décision.
-c) gestion
 Art. 27
+
+c) gestion
+
 1
+
 Le département en charge des infrastructures peut déléguer la tenue des listes permanentes aux associations
 professionnelles intéressées, avec la compétence de rendre les décisions au sens de l'article 26.
 2
@@ -606,7 +649,7 @@ indemnité.
 
 726.01.1
 
-Marchés publics
+R. d'applic. LMP-VD
 
 Art. 31
 Ouverture des offres (LMP-VD art. 8, lettre c)
@@ -661,9 +704,10 @@ Les erreurs évidentes de calcul et d'écriture sont corrigées.
 Un tableau comparatif objectif des offres est ensuite établi.
 
 Art. 34
-Explications
+Explications3
 1
-L'adjudicateur peut demander aux soumissionnaires des explications relatives à leur aptitude et à leur offre.
+L'adjudicateur peut demander aux soumissionnaires des explications relatives à leur offre de même qu'à leur aptitude et à
+celle de leurs sous-traitants.
 2
 
 Les explications orales sont transcrites par l'adjudicateur et communiquées au soumissionnaire concerné.
@@ -685,6 +729,10 @@ pouvoir exclure ces offres, demande par écrit les précisions qu'il juge opport
 précisions peuvent concerner notamment le respect des dispositions concernant la protection et les conditions de travail
 définis à l'article 6.
 
+726.01.1
+
+Marchés publics
+
 Chapitre IX
 
 Attribution du marché
@@ -696,11 +744,6 @@ Le marché est adjugé au soumissionnaire ayant présenté l'offre économiqueme
 peuvent notamment être pris en considération : le prix, les caractéristiques environnementales, la qualité, la convenance de
 la prestation, les délais, la valeur technique et culturelle, l'esthétique, les coûts d'exploitation, la créativité, le service
 après-vente, l'infrastructure nécessaire à la réalisation du marché.
-
-726.01.1
-
-R. d'applic. LMP-VD
-
 2
 
 L'engagement du soumissionnaire en faveur de la formation professionnelle et du perfectionnement professionnel, ainsi
@@ -777,7 +820,10 @@ Sur demande d'un soumissionnaire non retenu pour l'adjudication, l'adjudicateur 
 a. les motifs essentiels pour lesquels son offre n'a pas été retenue;
 b. les caractéristiques et avantages de l'offre retenue.
 
+726.01.1
 4
+
+R. d'applic. LMP-VD
 
 La règle qui précède est applicable par analogie au choix des participants à la procédure sélective.
 
@@ -792,15 +838,13 @@ Sur demande de l'autorité intercantonale, les adjudicateurs tiennent une statis
 traités internationaux et la communiquent au canton. Celui-ci la transmet à l'autorité intercantonale à l'intention de la
 Confédération.
 Art. 44
-Surveillance des soumissionnaires
+Surveillance des soumissionnaires3
 1
-Les adjudicateurs peuvent contrôler ou faire contrôler le respect des dispositions de la protection du travail, des conditions
-de travail et d'égalité de traitement des hommes et femmes. Sur demande, les soumissionnaires doivent en démontrer le
-respect.
-
-726.01.1
-
-Marchés publics
+Les adjudicateurs peuvent contrôler ou faire contrôler le respect par les soumissionnaires et leurs sous-traitants des
+dispositions relatives à la protection des travailleurs et aux conditions de travail et de salaire, ainsi que l'égalité de
+traitement entre hommes et femmes. Sur demande, les soumissionnaires doivent en démontrer le respect tant par
+eux-mêmes que par leurs propres sous-traitants. A défaut, des sanctions peuvent être prononcées sur la base de l'article 14a
+LMP-VD.
 2
 
 Certains contrôles peuvent être délégués par le Conseil d'Etat aux associations professionnelles intéressées.
@@ -808,7 +852,7 @@ Certains contrôles peuvent être délégués par le Conseil d'Etat aux associat
 3
 
 Les organes paritaires institués par les conventions collectives pour veiller au respect de leur application peuvent être
-chargés, par les adjudicateurs, de contrôler l'application des dispositions relatives aux conditions de travail.
+chargés, par les adjudicateurs, de contrôler l'application des dispositions relatives aux conditions de travail et de salaire.
 Art. 45
 Archivage (art 13, al.1, litt. j A-IMP)
 1
@@ -912,12 +956,59 @@ marchés devant être adjugés conformément au programme du concours.
 
 2
 
+Annexe 2
+Conventions fondamentales de l'OIT
+Par conventions fondamentales de l'Organisation internationale du travail (OIT)
+au sens de l'article 6, alinéa 3 du présent règlement, on entend les conventions
+suivantes :
+1.
+
+Convention n° 29 du 28 juin 1930 concernant le travail forcé ou obligatoire
+(RS 0.822.713.9)
+
+2.
+
+Convention n° 87 du 9 juillet 1948 concernant la liberté syndicale et la
+protection du droit syndical (RS 0.822.719.7)
+
+3.
+
+Convention n° 98 du 1er juillet 1949 concernant l'application des principes
+du droit d'organisation et de négociation collective (RS 0.822.719.9)
+
+4.
+
+Convention n° 100 du 29 juin 1951 concernant l'égalité de rémunération
+entre la main-d'oeuvre masculine et la main-d'oeuvre féminine pour un
+travail de valeur égale (RS 0.822.720.0)
+
+5.
+
+Convention n° 105 du 25 juin 1957 concernant l'abolition du travail forcé
+(RS 0.822.720.5)
+
+6.
+
+Convention n° 111 du 25 juin 1958 concernant la discrimination en matière
+d'emploi et de profession (RS 0.822.721.1)
+
+7.
+
+Convention n° 138 du 26 juin 1973 concernant l'âge minimum d'admission
+à l'emploi (RS 0.822.723.8)
+
+8.
+
+Convention n° 182 du 17 juin 1999 concernant l'interdiction des pires
+formes de travail des enfants et l'action immédiate en vue de leur
+élimination (RS 0.822.728.2)
+
+en vigueur
+Etat au 01.02.2014
+
 Tableau des modifications ( RLMP-VD )
 
 726.01.1
-
-en vigueur
-Etat au 01.07.2012
 
 Règlement d'application de la loi du 24 juin 1996 sur les marchés
 publics (RLMP-VD)
@@ -968,64 +1059,176 @@ bloc le 27.06.2012
 Actes liés
 Art.
 C6
-8
-11
-11
-12
-13
-19
-20
-21
-22
-22
-23
-39
-42
 
 Alinéa(s)
-1j
-1
-1bis
-2
-1
-3
-1
-1
-2
-1
-1
+
+8
 
 En vigueur le
 
 Etat
 Modification
-Modification
-Modification
-Introduction
-Introduction
-Modification
-Modification
-Modification
-Modification
-Modification
-Introduction
-Modification
-Modification
+
+historique
+
+1j
+
 Modification
 
 historique
+
+11
+
+1
+
+Modification
+
 historique
+
+11
+
+1bis
+
+Introduction
+
 historique
+
+12
+
+2
+
+Introduction
+
 historique
+
+13
+
+1
+
+Modification
+
 historique
+
+19
+
+3
+
+Modification
+
 historique
+
+20
+
+1
+
+Modification
+
 historique
+
+Modification
+
 historique
+
+21
+22
+
+1
+
+Modification
+
 historique
+
+22
+
+2
+
+Introduction
+
 historique
+
+Modification
+
 historique
+
+23
+39
+
+1
+
+Modification
+
 historique
+
+42
+
+1
+
+Modification
+
 historique
+
+726.01.1-03
+
+modif. en
+
+(RA/FAO 17.01.2014)
+
+ev le 01.02.2014
+
+(RA/FAO 17.01.2014)
+
+bloc le 18.12.2013
+Actes liés
+Art.
+Annexe
+
+Alinéa(s)
+
+6
+
+En vigueur le
+
+Etat
+Introduction
+
+historique
+
+t,1-4
+
+Modification
+
+historique
+
+6
+
+5-6
+
+Introduction
+
+historique
+
+15
+
+1 abis
+
+Introduction
+
+historique
+
+34
+
+1
+
+Modification
+
+historique
+
+44
+
+1,3
+
+Modification
+
 historique
 
 726.01.1
@@ -1039,6 +1242,7 @@ lien vers acte en vigueur
 Règlement d'application de la loi du 24 juin 1996 sur les marchés
 publics (RLMP-VD)
 du 07.07.2004
+
 Préambule
 Comm. A : Accord du 15.04.1994 sur les marchés publics (RS 0.632.231.422)
 Comm. B : Accord du 21.06.1999 entre la Confédération suisse et la Communauté européenne sur
@@ -1052,7 +1256,6 @@ Art. 10
 lien vers article
 
 Comm. A : Loi du 24.06.1996 sur les marchés publics (RSV 726.01)
-
 Art. 32
 
 lien vers article
@@ -1129,3 +1332,50 @@ marchés devant être adjugés conformément au programme du concours.
 14. L’usage du français pour tous les textes relatifs au concours.
 
 2
+
+Annexe 2
+Conventions fondamentales de l'OIT
+Par conventions fondamentales de l'Organisation internationale du travail (OIT)
+au sens de l'article 6, alinéa 3 du présent règlement, on entend les conventions
+suivantes :
+1.
+
+Convention n° 29 du 28 juin 1930 concernant le travail forcé ou obligatoire
+(RS 0.822.713.9)
+
+2.
+
+Convention n° 87 du 9 juillet 1948 concernant la liberté syndicale et la
+protection du droit syndical (RS 0.822.719.7)
+
+3.
+
+Convention n° 98 du 1er juillet 1949 concernant l'application des principes
+du droit d'organisation et de négociation collective (RS 0.822.719.9)
+
+4.
+
+Convention n° 100 du 29 juin 1951 concernant l'égalité de rémunération
+entre la main-d'oeuvre masculine et la main-d'oeuvre féminine pour un
+travail de valeur égale (RS 0.822.720.0)
+
+5.
+
+Convention n° 105 du 25 juin 1957 concernant l'abolition du travail forcé
+(RS 0.822.720.5)
+
+6.
+
+Convention n° 111 du 25 juin 1958 concernant la discrimination en matière
+d'emploi et de profession (RS 0.822.721.1)
+
+7.
+
+Convention n° 138 du 26 juin 1973 concernant l'âge minimum d'admission
+à l'emploi (RS 0.822.723.8)
+
+8.
+
+Convention n° 182 du 17 juin 1999 concernant l'interdiction des pires
+formes de travail des enfants et l'action immédiate en vue de leur
+élimination (RS 0.822.728.2)
