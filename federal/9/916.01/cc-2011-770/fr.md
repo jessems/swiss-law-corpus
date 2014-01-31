@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20140101-fr-pdf-a.pdf"
+version: "2014-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20140201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20140201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 26 octobre 2011 (Etat le 1er janvier 2014)
+du 26 octobre 2011 (Etat le 1er février 2014)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la loi
@@ -7921,26 +7921,26 @@ douane par tarifaire
 0.70
 3.70
 0.00
-0.40 *
-0.40 *
-0.50 *
-0.90 *
+0.40
+0.40
+0.50
+0.45 *
 42.00
 0.00
-7.00 *
-7.00 *
-7.00 *
-0.20
-7.00 *
-3.00
-0.10 *
-57.00
-7.00 *
 6.00 *
-10.00 *
-9.00 *
-11.00 *
-11.00 *
+7.00
+7.00
+0.20
+7.00
+3.00
+0.10
+57.00
+7.00
+6.00
+10.00
+9.00
+11.00
+11.00
 14.70
 
 0508.0091
@@ -8008,23 +8008,23 @@ douane par tarifaire
 40.00
 55.00
 51.50
-7.00 *
+7.00
 0.00
 43.00
-0.70 *
+0.60 *
 0.00
 0.00
-7.00 *
+7.00
 0.00
 0.10
-7.00 *
-7.00 *
-4.00 *
-22.50 *
-8.00 *
-9.00 *
+7.00
+7.00
+4.00
+22.15 *
+8.00
+9.00
 11.70
-9.00 *
+9.00
 20.00
 
 0511.9110
@@ -8073,7 +8073,7 @@ douane par tarifaire
 [1]
 
 0.00
-7.00 *
+6.00 *
 0.00
 0.00
 0.00
@@ -8088,28 +8088,28 @@ douane par tarifaire
 0.00
 0.00
 0.00
-7.00 *
-7.00 *
-7.00 *
+7.00
+7.00
+7.00
+1.00 *
 2.00 *
-4.00 *
-7.00 *
-1.75 *
-7.00 *
-7.00 *
-7.00 *
+7.00
+1.50 *
+7.00
+7.00
+7.00
 3.00
 0.00
-7.00 *
-4.00 *
-6.00 *
-0.10 *
-9.00 *
+7.00
+4.00
+6.00
+0.10
+8.00 *
 1.70
-12.00 *
-20.00
 11.00 *
-9.00 *
+20.00
+11.00
+9.00
 
 0511.9911
 0712.9070
@@ -8157,7 +8157,7 @@ douane par
 [1]
 
 3.70
-7.00 *
+6.00 *
 0.00
 0.00
 0.00
@@ -8172,31 +8172,31 @@ douane par
 0.00
 0.00
 3.70
-4.00 *
-4.00 *
-5.00 *
-0.10 *
-0.60 *
+4.00
+4.00
+5.00
+0.05 *
+0.30 *
 0.00
-7.00 *
+7.00
 0.00
 0.00
 7.00
 0.10
-7.00 *
-4.00 *
-0.10 *
-0.60 *
-9.00 *
-9.00 *
-9.00 *
-23.50 *
+7.00
+4.00
+0.10
+0.60
+9.00
+9.00
+9.00
+23.00 *
 0.00
-11.00 *
-12.00 *
+11.00
+10.00 *
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 16 déc. 2013, en vigueur depuis le
-1er janv. 2014 (RO 2013 5487).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 21 janv. 2014, en vigueur depuis le
+1er fév. 2014 (RO 2014 285).
 
 916.01
 
@@ -8266,11 +8266,11 @@ douane par tarifaire
 (CHF)
 [1]
 
-21.30 *
+20.65 *
 0.00
-21.30 *
+20.65 *
 2.70
-0.70 *
+0.00 *
 2.70
 0.00
 3.70
@@ -8382,9 +8382,9 @@ douane par tarifaire
 (CHF)
 [1]
 
-15.00 *
-24.85 *
-12.00 *
+15.00
+24.15 *
+10.00 *
 0.00
 0.00
 3.70
@@ -8499,8 +8499,8 @@ douane par tarifaire
 [1]
 
 20.00
-8.00 *
-14.00 *
+8.00
+14.00
 8.70
 9.70
 4.70
@@ -8768,12 +8768,12 @@ douane par tarifaire
 8.70
 0.00
 0.00
-0.00 *
 0.00
 0.00
 0.00
 0.00
-160.70 *
+0.00
+160.65 *
 11.70
 0.00
 
@@ -8820,7 +8820,7 @@ douane par tarifaire
 0.00
 2.70
 0.00
-2.35 *
+1.65 *
 17.70
 
 Droit de
@@ -8868,8 +8868,8 @@ modifiés sont signalés par un astérisque («*»).
 0.00
 0.00
 0.00
-2.35 *
-2.35 *
+1.65 *
+1.65 *
 0.00
 
 916.01
@@ -8951,11 +8951,9 @@ Contingent tarifaire
 
 30
 
-Mise à jour selon le ch. I de l’O du 23 mai 2012 (RO 2012 3437), le ch. I des O de
-l’OFAG du 12 avril 2013 (RO 2013 1099), du 10 juin 2013 (RO 2013 1735), du
-15 juil. 2013 (RO 2013 2341), du 17 sept. 2013 (RO 2013 3193), du 14 oct. 2013
-(RO 2013 3491) et le ch. II al. 3 de l’O du 23 oct. 2013, en vigueur depuis le
-1er déc. 2013 (RO 2013 3931).
+Mise à jour selon le ch. I de l’O du 23 mai 2012 (RO 2012 3437), le ch. II al. 3 de l’O du
+23 oct. 2013 (RO 2013 3931) et le ch. I de l’O de l’OFAG du 9 janv. 2014, en vigueur
+depuis le 1er fév. 2014 (RO 2014 199).
 Applicable à partir du 1er juil. 2012.
 
 63
@@ -9281,23 +9279,11 @@ Pommes de terre, y compris pommes de terre de
 semence et produits à base de pommes de terre, dont:
 Pommes de terre, plants inclus
 Augmentation temporaire du contingent tarifaire
-pour 2013
-Augmentation temporaire du contingent tarifaire
-pour 2013
-Augmentation temporaire du contingent tarifaire
-pour 2013
-Augmentation temporaire du contingent tarifaire pour
-2013
-Augmentation temporaire du contingent tarifaire pour
-2013
+pour 2014: au 1er février
 Produits à base de pommes de terre
 
 14.1
 14.1.1
-14.1.2
-14.1.3
-14.1.4
-14.1.5
 14.2
 
 [1]
@@ -9308,11 +9294,7 @@ Contingent tarifaire
 
 22 250
 18 250
-6 000
-3 000
-9 500
-25 000
-1 500
+15 000
 4 000
 
 [1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.

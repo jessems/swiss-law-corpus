@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20140101-it-pdf-a.pdf"
+version: "2014-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20140201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20140201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 26 ottobre 2011 (Stato 1° gennaio 2014)
+del 26 ottobre 2011 (Stato 1° febbraio 2014)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 4, 24 capoverso 1, 177 e 185
@@ -8239,26 +8239,26 @@ lordi
 0.70
 3.70
 0.00
-0.40 *
-0.40 *
-0.50 *
-0.90 *
+0.40
+0.40
+0.50
+0.45 *
 42.00
 0.00
-7.00 *
-7.00 *
-7.00 *
-0.20
-7.00 *
-3.00
-0.10 *
-57.00
-7.00 *
 6.00 *
-10.00 *
-9.00 *
-11.00 *
-11.00 *
+7.00
+7.00
+0.20
+7.00
+3.00
+0.10
+57.00
+7.00
+6.00
+10.00
+9.00
+11.00
+11.00
 14.70
 
 4.70
@@ -8281,27 +8281,27 @@ lordi
 40.00
 55.00
 51.50
-7.00 *
+7.00
 0.00
 43.00
-0.70 *
+0.60 *
 0.00
 0.00
-7.00 *
+7.00
 0.00
 0.10
-7.00 *
-7.00 *
-4.00 *
-22.50 *
-8.00 *
-9.00 *
+7.00
+7.00
+4.00
+22.15 *
+8.00
+9.00
 11.70
-9.00 *
+9.00
 20.00
 
 0.00
-7.00 *
+6.00 *
 0.00
 0.00
 0.00
@@ -8316,28 +8316,28 @@ lordi
 0.00
 0.00
 0.00
-7.00 *
-7.00 *
-7.00 *
+7.00
+7.00
+7.00
+1.00 *
 2.00 *
-4.00 *
-7.00 *
-1.75 *
-7.00 *
-7.00 *
-7.00 *
+7.00
+1.50 *
+7.00
+7.00
+7.00
 3.00
 0.00
-7.00 *
-4.00 *
-6.00 *
-0.10 *
-9.00 *
+7.00
+4.00
+6.00
+0.10
+8.00 *
 1.70
-12.00 *
-20.00
 11.00 *
-9.00 *
+20.00
+11.00
+9.00
 
 0508.0091
 0708.9010
@@ -8417,13 +8417,6 @@ lordi
 1103.2022
 1104.1912
 
-Aliquota di
-dazio per
-100 kg
-lordi
-(CHF)
-[1]
-
 0511.9911
 0712.9070
 0713.2011
@@ -8463,8 +8456,15 @@ lordi
 1103.2092
 1104.1922
 
+Aliquota di
+dazio per
+100 kg
+lordi
+(CHF)
+[1]
+
 3.70
-7.00 *
+6.00 *
 0.00
 0.00
 0.00
@@ -8479,31 +8479,31 @@ lordi
 0.00
 0.00
 3.70
-4.00 *
-4.00 *
-5.00 *
-0.10 *
-0.60 *
+4.00
+4.00
+5.00
+0.05 *
+0.30 *
 0.00
-7.00 *
+7.00
 0.00
 0.00
 7.00
 0.10
-7.00 *
-4.00 *
-0.10 *
-0.60 *
-9.00 *
-9.00 *
-9.00 *
-23.50 *
+7.00
+4.00
+0.10
+0.60
+9.00
+9.00
+9.00
+23.00 *
 0.00
-11.00 *
-12.00 *
+11.00
+10.00 *
 
-Nuovo testo giusta il n. I dell’UFAG del 16 dic. 2013, in vigore dal 1° gen. 2014
-(RU 2013 5487).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 21 gen. 2014, in vigore dal 1° feb. 2014
+(RU 2014 285).
 
 59
 
@@ -8584,18 +8584,11 @@ lordi
 (CHF)
 [1]
 
-Aliquota di Voce di
-dazio per tariffa
-100 kg
-lordi
-(CHF)
-[1]
-
-21.30 *
+20.65 *
 0.00
-21.30 *
+20.65 *
 2.70
-0.70 *
+0.00 *
 2.70
 0.00
 3.70
@@ -8645,9 +8638,9 @@ lordi
 0.00
 0.00
 
-15.00 *
-24.85 *
-12.00 *
+15.00
+24.15 *
+10.00 *
 0.00
 0.00
 3.70
@@ -8689,60 +8682,6 @@ lordi
 2.70
 9.70
 0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-
-20.00
-8.00 *
-14.00 *
-8.70
-9.70
-4.70
-1.70
-0.00
-0.10
-0.10
-0.10
-56.80
-0.10
-0.10
-42.90
-0.10
-0.10
-52.90
-0.10
-0.10
-52.90
-0.10
-0.10
-58.30
-0.10
-0.10
-21.50
-0.10
-0.10
-64.30
-0.10
-0.10
-28.65
-0.10
-0.10
-50.05
-0.10
-0.10
-64.65
-0.00
-13.70
-5.70
-0.00
-2.00
 0.00
 0.00
 0.00
@@ -8860,6 +8799,67 @@ lordi
 1508.9091
 1511.1010
 1512.1911
+
+Aliquota di Voce di
+dazio per tariffa
+100 kg
+lordi
+(CHF)
+[1]
+
+20.00
+8.00
+14.00
+8.70
+9.70
+4.70
+1.70
+0.00
+0.10
+0.10
+0.10
+56.80
+0.10
+0.10
+42.90
+0.10
+0.10
+52.90
+0.10
+0.10
+52.90
+0.10
+0.10
+58.30
+0.10
+0.10
+21.50
+0.10
+0.10
+64.30
+0.10
+0.10
+28.65
+0.10
+0.10
+50.05
+0.10
+0.10
+64.65
+0.00
+13.70
+5.70
+0.00
+2.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
 
 1104.2230
 1104.2923
@@ -9076,12 +9076,12 @@ lordi
 8.70
 0.00
 0.00
-0.00 *
 0.00
 0.00
 0.00
 0.00
-160.70 *
+0.00
+160.65 *
 11.70
 0.00
 
@@ -9131,7 +9131,7 @@ lordi
 0.00
 2.70
 0.00
-2.35 *
+1.65 *
 17.70
 
 1513.1911
@@ -9179,8 +9179,8 @@ lordi
 0.00
 0.00
 0.00
-2.35 *
-2.35 *
+1.65 *
+1.65 *
 0.00
 
 [1] Le aliquote di dazio possono divergere dalla tariffa generale. Le nuove aliquote di dazio
@@ -9268,10 +9268,9 @@ Sperma di toro (dosi/unità di applicazione)
 
 62
 
-Aggiornato dal n. I dell’O del 23 mag. 2012 (RU 2012 3437), dal n. I delle O dell’UFAG
-del 12 apr. 2013 (RU 2013 1099), del 10 giu. 2013 (RU 2013 1735), del 15 lug. 2013
-(RU 2013 2341), del 17 set. 2013 (RU 2013 3193), del 14 ott. 2013 (RU 2013 3491) e dal
-n. II cpv. 3 dell’O del 23 ott. 2013, in vigore dal 1° dic. 2013 (RU 2013 3931).
+Aggiornato dal n. I dell’O del 23 mag. 2012 (RU 2012 3437), dal n. II cpv. 3 dell’O del
+23 ott. 2013 (RU 2013 3931). e dal n. I dell’O dell’UFAG del 9 gen. 2014, in vigore dal
+1° feb. 2014 (RU 2014 199).
 con effetto dal 1° lug. 2012
 
 O sulle importazioni agricole
@@ -9611,25 +9610,13 @@ Prodotto
 
 Patate, patate da semina comprese e prodotti a base
 di patate, di cui:
-Patate, comprese patate da semina
+Patate, patate da semina comprese
 Aumento temporaneo del contingente doganale
-per il 2013
-Aumento temporaneo del contingente doganale
-per il 2013
-Aumento temporaneo del contingente doganale
-per il 2013
-Aumento temporaneo del contingente doganale
-per il 2013
-Aumento temporaneo del contingente doganale
-per il 2013
+per il 2014: 1° febbraio
 Prodotti a base di patate
 
 14.1
 14.1.1
-14.1.2
-14.1.3
-14.1.4
-14.1.5
 14.2
 
 Volume del contingente doganale
@@ -9638,15 +9625,11 @@ Volume del contingente doganale
 
 22 250
 18 250
-6 000
-3 000
-9 500
-25 000
-1 500
+15 000
 4 000
 
-[1] In grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni
-dalle zone franche secondo il regolamento del 22 dic. 1933 concernente le importazioni in Svizzera dei prodotti delle zone franche (RS 0.631.256.934.953) non vengono
+[1] In grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni dalle
+zone franche secondo il regolamento del 22 dicembre 1933 concernente le importazioni in Svizzera dei prodotti delle zone franche (RS 0.631.256.934.953) non vengono
 computate sul contingente da ripartire.
 
 8. Disciplinamento del mercato: ortaggi o legumi freschi
@@ -9671,12 +9654,6 @@ zone franche secondo il regolamento del 22 dicembre 1933 concernente le importaz
 computate sul contingente da ripartire.
 [2] È possibile superare la quantità prevista dal contingente doganale
 
-66
-
-O sulle importazioni agricole
-
-916.01
-
 9. Disciplinamento del mercato: ortaggi o legumi congelati
 Contingente
 doganale n.
@@ -9687,10 +9664,16 @@ Prodotto
 
 Ortaggi o legumi congelati
 
+66
+
 Volume del contingente doganale
 (tonnellate)
 
 4500
+
+916.01
+
+O sulle importazioni agricole
 
 10. Disciplinamento del mercato: frutta fresca
 Contingente
@@ -9765,14 +9748,30 @@ contingente doganale autonomo
 
 [1] In grassetto le indicazioni che divergono dalla tariffa generale
 
+12. Disciplinamenti del mercato: grano duro, cereali panificabili e
+cereali grezzi
+Contingente
+doganale n.
+
+Prodotto
+
+26
+
+Grano duro, per l’alimentazione umana
+
+Volume del contingente doganale
+(tonnellate)
+[1]
+
+110 000
+[2]
+
 67
 
 916.01
 
 Produzione agricola
 
-12. Disciplinamenti del mercato: grano duro, cereali panificabili e
-cereali grezzi
 Contingente
 doganale n.
 
@@ -9781,13 +9780,6 @@ Prodotto
 Volume del contingente doganale
 (tonnellate)
 [1]
-
-26
-
-Grano duro, per l’alimentazione umana
-
-110 000
-[2]
 
 27
 
