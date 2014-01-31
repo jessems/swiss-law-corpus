@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "701.500"
 title: "Legge sui territori soggetti a pericoli naturali"
 lang: "it"
-version: "2009-01-27"
-source: "https://www.lexfind.ch/tolv/115841/it"
+version: "2014-02-01"
+source: "https://www.lexfind.ch/tolv/115843/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21185"
 format: "pdf"
 ---
@@ -82,8 +82,6 @@ Art. modificato dalla L 4.12.2000; in vigore dal 2.2.2001 - BU 2001, 7; preceden
 7
 Cpv. modificato dalla L 16.10.2006, in vigore dal 15.12.2006 - BU 2006, 529; precedenti modifiche: BU
 1999, 74; BU 2001, 7.
-
-1
 
 2Il Consiglio di Stato stabilisce in via esecutiva le direttive sul contenuto formale e sull’allestimento
 
@@ -170,8 +168,6 @@ BU 1999, 74.
 Cpv. modificato dalla L 4.12.2000; in vigore dal 2.2.2001 - BU 2001, 7.
 9
 
-2
-
 3. i tempi di attuazione;
 4. i compiti delle Regioni;
 5. gli enti pubblici incaricati degli studi esecutivi e dell’attuazione, come pure i Consorzi, istituiti o
@@ -239,8 +235,6 @@ Per gli interventi
 Cpv. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 33.
 Cpv. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 33.
 
-3
-
 19
 
 1Salvo contrarie disposizioni legislative cantonali speciali, nei limiti determinati dalla
@@ -260,13 +254,12 @@ c) i terzi, in particolare gli usufruttuari e i responsabili di danni, devono pa
 finanziamento.
 5Per quanto la presente legge non dispone diversamente, è applicabile la Legge sui sussidi
 cantonali del 22 giugno 1994.
-
-Fissazione dei sussidi
-a) autorità competente
 20
-1I sussidi sono concessi fino a fr. 200’000.-- dal Consiglio di Stato; per importi superiori
+
+a) Autorità di ricorso
+21
+1... 22
 Art. 22
-la competenza è del Gran Consiglio.
 2Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.
 b) computo
 1I sussidi sono stabiliti in base al preventivo di spesa.
@@ -275,7 +268,7 @@ Art. 23
 base delle pezze giustificative.
 Art. 24
 
-21
+23
 
 …
 
@@ -288,20 +281,22 @@ secondo il diritto anteriore.
 2I progetti e le domande di sussidiamento pendenti al momento dell’entrata in vigore del PCPR
 saranno decisi conformemente alla presente legge.
 Modifica di leggi esistenti
-22
+24
 1La legge circa il sussidio delle opere di arginatura del 18 ottobre 1938 è abrogata.
 Art. 26
 2La legge sui consorzi del 21 luglio 1913 è così modificata:
 Art. 3. cpv. 2 (nuovo)
 2Il sussidiamento delle stesse da parte del Cantone è regolato dalla legge sui territori soggetti a
 pericoli naturali del 29 gennaio 1990.
-3…23
+3…25
 Entrata in vigore
 1Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata
 Art. 27
-24
+26
 nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in vigore.
-2L’entrata in vigore dell’art. 2625 è differita fino alla data di adozione del PCPR da parte del
+27
+2L’entrata in vigore dell’art. 26
+è differita fino alla data di adozione del PCPR da parte del
 Consiglio di Stato ai sensi dell’art. 17 della presente legge.
 
 Pubblicata nel BU 1990, 93.
@@ -311,17 +306,19 @@ Pubblicata nel BU 1990, 93.
 Art. modificato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 714; precedente modifica: BU
 2006, 529.
 20
+Nota marginale modificata dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 14.
+21
 Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 33; precedente modifica: BU
 2007, 714.
-21
-Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 529.
 22
-Entrata in vigore dell’art. 26: 4 settembre 1995 - BU 1995, 401.
+Cpv. abrogato dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 14.
 23
-Cpv. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 529.
+Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 529.
 24
-Entrata in vigore: 27 marzo 1990 - BU 1990, 93.
-25
 Entrata in vigore dell’art. 26: 4 settembre 1995 - BU 1995, 401.
-
-4
+25
+Cpv. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 529.
+26
+Entrata in vigore: 27 marzo 1990 - BU 1990, 93.
+27
+Entrata in vigore dell’art. 26: 4 settembre 1995 - BU 1995, 401.
