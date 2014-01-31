@@ -3,596 +3,1273 @@ jurisdiction: "BE"
 number: "324.111"
 title: "Verordnung über die Ordnungsbussen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/119566/de"
+version: "2014-02-01"
+source: "https://www.lexfind.ch/tolv/119576/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21670"
 format: "pdf"
 ---
 
+1
+
 324.111
-18. September 2002
 
 Verordnung
 über die Ordnungsbussen (Kantonale Ordnungsbussenverordnung,
 KOBV)
+vom 18.09.2002 (Stand 01.02.2014)
+
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 4 des eidgenössischen Ordnungsbussengesetzes vom 24. Juni 1970 (OBG [SR
-741.03]), Artikel 2 Absatz 2 des Gesetzes vom 12. September 1971 betreffend die Einführung des
-eidgenössischen Ordnungsbussengesetzes und die Erhebung von anderen Ordnungsbussen [BSG 324.1],
+gestützt auf Artikel 4 des eidgenössischen Ordnungsbussengesetzes vom 24.
+Juni 1970 (OBG1)), Artikel 2 Absatz 2 des Gesetzes vom 12. September 1971
+betreffend die Einführung des eidgenössischen Ordnungsbussengesetzes und
+die Erhebung von anderen Ordnungsbussen2),
 auf Antrag der Polizei- und Militärdirektion,
 beschliesst:
 Art. 1
 Zuständige Polizeiorgane
-1 Die uniformierten Polizeiorgane des Kantons sind berechtigt, Ordnungsbussen für die im Anhang zu
+1
+Die uniformierten Polizeiorgane des Kantons sind berechtigt, Ordnungsbussen für die im Anhang zu dieser Verordnung aufgeführten Übertretungen (Bussenliste), Ordnungsbussen im Strassenverkehr gemäss OBG sowie die Ordnungsbusse gemäss Artikel 28b des Bundesgesetzes vom 3. Oktober 1951
+über die Betäubungsmittel und die psychotropen Stoffe (Betäubungsmittelgesetz, BetmG)3) zu erheben. *
+2
 
-dieser Verordnung aufgeführten Übertretungen (Bussenliste) sowie Ordnungsbussen im Strassenverkehr
-gemäss OBG [SR 741.03] zu erheben.
-2 Den Polizeiorganen der Gemeinden steht die Befugnis zur Erhebung von Ordnungsbussen gemäss
+Den Polizeiorganen der Gemeinden steht die Befugnis zur Erhebung von
+Ordnungsbussen gemäss Anhang zu dieser Verordnung nur insoweit zu, als
+sie mit der Polizei- und Militärdirektion einen Vertrag gemäss Artikel 8 des Polizeigesetzes vom 8. Juni 1997 (PolG4)) abgeschlossen haben. *
+3
 
-Anhang zu dieser Verordnung nur insoweit zu, als sie mit der Polizei- und Militärdirektion einen Vertrag
-gemäss Artikel 8 des Polizeigesetzes vom 8. Juni 1997 (PolG [BSG 551.1]) abgeschlossen haben.
-[Fassung vom 17. 10. 2007]
-3 Bei der Erhebung von Ordnungsbussen im Strassenverkehr durch die Gemeinden kommen auch die
+Bei der Erhebung von Ordnungsbussen im Strassenverkehr durch die
+Gemeinden kommen auch die Bestimmungen der Polizeiverordnung vom 17.
+Oktober 2007 (PolV5)) zur Anwendung. *
 
-Bestimmungen der Polizeiverordnung vom 17. Oktober 2007 (PolV [BSG 551.111]) zur Anwendung.
-[Fassung vom 17. 10. 2007]
-4 Soweit in den Bereichen Jagd und Wildtierschutz, Fischerei und Naturschutz gemäss Gesetz vom 25.
+1)
 
-März 2002 über Jagd und Wildtierschutz (JWG [BSG 922.11]), Fischereigesetz vom 21. Juni 1995 (FiG
-[BSG 923.11]) und Naturschutzgesetz vom 15. September 1992 [BSG 426.11]Ordnungsbussen erhoben
-werden, sind dazu auch die mit den Aufgaben der Jagd- und Wildtieraufsicht, der Fischereiaufsicht sowie
-der Naturschutzaufsicht betrauten Personen ermächtigt. Dies gilt jedoch nicht für die freiwilligen
-Jagdaufseherinnen und Jagdaufseher. Die ermächtigten Personen handeln dabei als Polizeiorgane.
+SR 741.03
+BSG 324.1
+3)
+SR 812.121
+4)
+BSG 551.1
+5)
+BSG 551.111
+* Änderungstabellen am Schluss des Erlasses
+02-63
+2)
+
+324.111
+
+2
+
+4
+
+Soweit in den Bereichen Jagd und Wildtierschutz, Fischerei und Naturschutz
+gemäss Gesetz vom 25. März 2002 über Jagd und Wildtierschutz (JWG 1)), Fischereigesetz vom 21. Juni 1995 (FiG 2)) und Naturschutzgesetz vom 15. September 19923)Ordnungsbussen erhoben werden, sind dazu auch die mit den
+Aufgaben der Jagd- und Wildtieraufsicht, der Fischereiaufsicht sowie der Naturschutzaufsicht betrauten Personen ermächtigt. Dies gilt jedoch nicht für die
+freiwilligen Jagdaufseherinnen und Jagdaufseher. Die ermächtigten Personen
+handeln dabei als Polizeiorgane.
 Art. 2
 Ausschluss des Ordnungsbussenverfahrens
-1 Das Ordnungsbussenverfahren ist ausgeschlossen
-
+1
+Das Ordnungsbussenverfahren ist ausgeschlossen
 a
 
-bei Widerhandlungen, durch die die Täterin oder der Täter Personen gefährdet oder verletzt oder
-Sachschaden verursacht hat,
-
+bei Widerhandlungen, durch die die Täterin oder der Täter Personen gefährdet oder verletzt oder Sachschaden verursacht hat,
 b
-
-bei Widerhandlungen, die nicht von einem ermächtigten Polizeiorgan selber beobachtet worden
-sind, unter Vorbehalt von Artikel 2 Buchstabe b OBG [SR 741.03],
-
+bei Widerhandlungen, die nicht von einem ermächtigten Polizeiorgan selber beobachtet worden sind, unter Vorbehalt von Artikel 2 Buchstabe b
+OBG4),
 c
-
 bei Widerhandlungen von Kindern.
-
-2 Das Ordnungsbussenverfahren ist ebenfalls ausgeschlossen,
-
+2
+Das Ordnungsbussenverfahren ist ebenfalls ausgeschlossen,
 a
-
-wenn der fehlbaren Person zusätzlich eine nicht in der Bussenliste aufgeführte Widerhandlung
-vorgeworfen wird,
-
 b
 
+wenn der fehlbaren Person zusätzlich eine nicht in der Bussenliste aufgeführte Widerhandlung vorgeworfen wird,
 wenn die Summe mehrerer Bussenbeträge 600 Franken übersteigen würde.
 
 Art. 3
 Zusammentreffen mehrerer Übertretungen
-1 Erfüllt die fehlbare Person durch eine oder mehrere Widerhandlungen mehrere
+1
+Erfüllt die fehlbare Person durch eine oder mehrere Widerhandlungen mehrere Ordnungsbussentatbestände, so werden die Bussen zusammengezählt, und
+es wird eine Gesamtbusse auferlegt. Vorbehalten bleibt Artikel 2 der eidgenössischen Ordnungsbussenverordnung vom 4. März 1996 (OBV)5).
+2
 
-Ordnungsbussentatbestände, so werden die Bussen zusammengezählt, und es wird eine Gesamtbusse
-auferlegt. Vorbehalten bleibt Artikel 2 der eidgenössischen Ordnungsbussenverordnung vom 4. März 1996
-(OBV) [SR 741.031].
+Lehnt die fehlbare Person das Ordnungsbussenverfahren für eine von mehreren ihr vorgeworfenen Übertretungen ab, so findet auf alle Übertretungen das
+ordentliche Verfahren gemäss Schweizerischer Strafprozessordnung vom 5.
+Oktober 2007 (StPO6)) Anwendung. *
+1)
+2)
+3)
+4)
+5)
+6)
 
-2 Lehnt die fehlbare Person das Ordnungsbussenverfahren für eine von mehreren ihr vorgeworfenen
+BSG 922.11
+BSG 923.11
+BSG 426.11
+SR 741.03
+SR 741.031
+SR 312.0; BBl 2007 6977
 
-Übertretungen ab, so findet auf alle Übertretungen das ordentliche Verfahren gemäss Schweizerischer
-Strafprozessordnung vom 5. Oktober 2007 (StPO [SR 312.0; BBl 2007 6977] ) [Fassung vom 27. 10. 2010]
-Anwendung.
+3
+
+324.111
+
 Art. 4
 Ablehnung, Verzeigung
-Die zur Erhebung von Ordnungsbussen ermächtigten Polizeiorgane sind verpflichtet, der fehlbaren
-Person mitzuteilen, dass sie das Ordnungsbussenverfahren ablehnen kann. In diesem Fall ist Anzeige zu
-erstatten, und es findet das ordentliche Verfahren statt.
+1
+Die zur Erhebung von Ordnungsbussen ermächtigten Polizeiorgane sind verpflichtet, der fehlbaren Person mitzuteilen, dass sie das Ordnungsbussenverfahren ablehnen kann. In diesem Fall ist Anzeige zu erstatten, und es findet
+das ordentliche Verfahren statt.
 Art. 5
 Bezahlung, Quittung, Bedenkfrist
-1 Die fehlbare Person kann die Busse sofort oder innerhalb von 30 Tagen bezahlen.
-2 Bei sofortiger Bezahlung wird eine Quittung ohne den Namen der fehlbaren Person ausgestellt.
-3 Wird die Ordnungsbusse nicht sofort bezahlt, erhält die fehlbare Person ein Bedenkfristformular. Zahlt
+1
+Die fehlbare Person kann die Busse sofort oder innerhalb von 30 Tagen bezahlen.
+2
 
-sie innert Frist, wird das Formular vernichtet. Andernfalls leiten die Polizeiorgane das ordentliche
-Verfahren ein.
+Bei sofortiger Bezahlung wird eine Quittung ohne den Namen der fehlbaren
+Person ausgestellt.
+3
+
+Wird die Ordnungsbusse nicht sofort bezahlt, erhält die fehlbare Person ein
+Bedenkfristformular. Zahlt sie innert Frist, wird das Formular vernichtet.
+Andernfalls leiten die Polizeiorgane das ordentliche Verfahren ein.
 Art. 6
 Personen ohne Wohnsitz in der Schweiz
-Bezahlt eine fehlbare Person ohne Wohnsitz in der Schweiz die Busse nicht sofort, hat sie den Betrag zu
-hinterlegen oder anderweitige angemessene Sicherheit zu leisten.
+1
+Bezahlt eine fehlbare Person ohne Wohnsitz in der Schweiz die Busse nicht
+sofort, hat sie den Betrag zu hinterlegen oder anderweitige angemessene Sicherheit zu leisten.
 Art. 7
 Formulare, Kosten
-1 Im Ordnungsbussenverfahren werden die offiziellen Formulare verwendet.
-2 Das Ordnungsbussenverfahren ist kostenlos.
+1
+Im Ordnungsbussenverfahren werden die offiziellen Formulare verwendet.
+2
+
+Das Ordnungsbussenverfahren ist kostenlos.
 
 Art. 8
 Administration
-1 Die im Zusammenhang mit der Erhebung und dem Inkasso von Ordnungsbussen stehenden
+1
+Die im Zusammenhang mit der Erhebung und dem Inkasso von Ordnungsbussen stehenden administrativen Arbeiten werden von der Ordnungsbussenzentrale der Kantonspolizei oder von den Gemeinden besorgt.
+2
 
-administrativen Arbeiten werden von der Ordnungsbussenzentrale der Kantonspolizei oder von den
-Gemeinden besorgt.
-2 Werden sie von den Gemeinden besorgt, so tragen diese die dabei anfallenden Kosten.
-3 Nimmt eine Gemeinde in den Fällen von Absatz 2 die mit der Bearbeitung und Verwaltung der
+Werden sie von den Gemeinden besorgt, so tragen diese die dabei anfallenden Kosten.
+3
 
-Ordnungsbussen erforderlichen Administrativarbeiten nicht selber wahr, kann sie diese Aufgaben der
-Ordnungsbussenzentrale der Kantonspolizei zu kostendeckenden Ansätzen übertragen.
+Nimmt eine Gemeinde in den Fällen von Absatz 2 die mit der Bearbeitung und
+Verwaltung der Ordnungsbussen erforderlichen Administrativarbeiten nicht selber wahr, kann sie diese Aufgaben der Ordnungsbussenzentrale der Kantonspolizei zu kostendeckenden Ansätzen übertragen.
+
+324.111
+
+4
+
 Art. 9
 Verfügungsrecht über die Ordnungsbussen
-1 Werden die administrativen Arbeiten durch die Gemeinden besorgt, fallen die Beträge der
+1
+Werden die administrativen Arbeiten durch die Gemeinden besorgt, fallen die
+Beträge der Ordnungsbussen, welche von Polizeiorganen gemäss Artikel 1 Absätze 2 und 3 verhängt worden sind, den Gemeinden zu.
+2
 
-Ordnungsbussen, welche von Polizeiorganen gemäss Artikel 1 Absätze 2 und 3 verhängt worden sind, den
-Gemeinden zu.
-2 Die Beträge der auf Grund des ordentlichen Strafverfahrens ausgefällten Bussen und die Beträge der
-
-durch die Kantonspolizei oder die Organe der Jagd- und Wildtieraufsicht, der Naturschutzaufsicht sowie
-der Fischereiaufsicht verhängten Ordnungsbussen fallen dem Kanton zu.
+Die Beträge der auf Grund des ordentlichen Strafverfahrens ausgefällten Bussen und die Beträge der durch die Kantonspolizei oder die Organe der Jagdund Wildtieraufsicht, der Naturschutzaufsicht sowie der Fischereiaufsicht verhängten Ordnungsbussen fallen dem Kanton zu.
 Art. 10
 Übergangsbestimmungen
-Gemeinden, welche nach bisherigem Recht von der Polizei- und Militärdirektion zur Erhebung von
-bestimmten Ordnungsbussen ermächtigt waren, bleiben dazu bis zum Abschluss eines Vertrages gemäss
-Artikel 8 PolG [BSG 551.1] berechtigt.
+1
+Gemeinden, welche nach bisherigem Recht von der Polizei- und Militärdirektion zur Erhebung von bestimmten Ordnungsbussen ermächtigt waren, bleiben
+dazu bis zum Abschluss eines Vertrages gemäss Artikel 8 PolG 1) berechtigt.
 Art. 11
-
 Aufhebung eines Erlasses
+1
 Die Verordnung vom 6. Dezember 1972 über die Ordnungsbussen wird aufgehoben.
 Art. 12
 Inkrafttreten
+1
 Diese Verordnung tritt am 1. Januar 2003 in Kraft.
-Bern, 18. September 2002
-Im Namen des Regierungsrates
-Die Präsidentin: Zölch-Balmer
-Der Staatsschreiber: Nuspliger
-Anhang zu Artikel 1
-Bussenliste [Fassung vom 19. 5. 2004]
+
+A1 Anhang 1 zu Artikel 1: Bussenliste
+Art. A1-1 *
+1
+
 A
 
 Gewerbepolizei
 
 CHF
 
-1.
+1
 
-Nichtmitführen der
-150.Handelsreisendenkarte (Art. 14
-Abs. 1 Bst. f des Bundesgesetzes
+Nichtmitführen der Handelsreisendenkarte (Art. 14 Abs. 1
+Bst. f des Bundesgesetzes
 vom 23. März 2001 über das
-Gewerbe der Reisenden [SR
-943.1])
+Gewerbe der Reisenden2))
 
-2.
+150
 
-Nichtverlassen eines
-40.Gastwirtschaftsbetriebes als Gast
-zur Schliessungsstunde (Art. 49
-Abs. 1 Bst. f des
-Gastgewerbegesetzes vom 11.
-November 1993 [BSG 935.11])
-[Fassung vom 1. 4. 2009]
+1)
+2)
 
-2a.
+BSG 551.1
+SR 943.1
 
-Widerhandlung als Gast gegen
-40.das Rauchverbot (Art. 49 Abs. 1
-Bst. f des Gastgewerbegesetzes
-vom 11. November 1993 [GGG
-[BSG 935.11]]) und Art. 5 des
+5
+
+324.111
+
+A
+
+Gewerbepolizei
+
+CHF
+
+2
+
+Nichtverlassen eines Gastwirt- 40
+schaftsbetriebes als Gast zur
+Schliessungsstunde (Art. 49
+Abs. 1 Bst. f des Gastgewerbegesetzes vom 11. November
+19931)) *
+
+2a *
+
+Widerhandlung als Gast gegen 40
+das Rauchverbot (Art. 49 Abs.
+1 Bst. f des Gastgewerbegesetzes vom 11. November
+1993 [GGG]2)) und Art. 5 des
 Gesetzes vom 10. September
-2008 zum Schutz vor
-Passivrauchen [SchPG [BSG
-811.51]]) [Eingefügt am 1. 4. 2009]
+2008 zum Schutz vor Passivrauchen [SchPG]3))
 
-3.
+3
 
-Gewähren von Zutritt zu einem
-100.Spielsalon an eine jugendliche
-Person vor Erreichen des
-zutrittsberechtigten Alters (Art. 20
-der Spielapparateverordnung vom
-20. Dezember 1995 [SpV [BSG
-935.551]])
+Gewähren von Zutritt zu einem 100
+Spielsalon an eine jugendliche
+Person vor Erreichen des zutrittsberechtigten Alters (Art. 20
+der Spielapparateverordnung
+vom 20. Dezember 1995
+[SpV]4))
+
+2
 
 B
 
 Gesetz über das kantonale
-Strafrecht [Fassung vom 27. 10.
-2010]
+Strafrecht
 
-4.
+4
 
-Leichte Fälle von
-Nachtruhestörung und des
-unanständigen Benehmens (Art.
-12 des Gesetzes vom 9. April
-2009 über das kantonale
-Strafrecht [KStrG [BSG 311.1]] ),
-[Fassung vom 27. 10. 2010] ],
-a
+Leichte Fälle von Nachtruhestörung und des unanständigen Benehmens (Art. 12 des
+Gesetzes vom 9. April 2009
+über das kantonale Strafrecht
+[KStrG]5)), *
 
-Nachtruhestörung
-[Fassung vom 5. 11. 2008]
+1)
+2)
+3)
+4)
+5)
 
-90.-
+BSG 935.11
+BSG 935.11
+BSG 811.51
+BSG 935.551
+BSG 311.1
 
-b
+CHF
 
-unanständiges Benehmen
-ohne Nachtruhestörung
+a Nachtruhestörung *
 
-90.-
+90
 
-[Fassung vom 5. 11. 2008]
+b unanständiges Benehmen
+ohne Nachtruhestörung *
 
-c
+90
 
-unanständiges Benehmen
-mit Nachtruhestörung
+324.111
+B
 
-180.-
+6
+Gesetz über das kantonale
+Strafrecht
 
-[Fassung vom 5. 11. 2008]
+CHF
+
+c unanständiges Benehmen
+mit Nachtruhestörung *
+
+180
 
 C
 
-Veterinär- und Hundewesen [Titel
-Fassung vom 19. 9. 2012]
+Veterinär- und Hundewesen
 
-5.
+CHF
 
-Nichtmitführen des
-Viehhändlerpatentes (Art. 20 und
-26 Abs. 2 des
-Viehhandelskonkordates vom 13.
-September 1943 [BSG 916.71])
+5
 
-6.
+Nichtmitführen des Viehhänd- 40
+lerpatentes (Art. 20 und 26
+Abs. 2 des Viehhandelskonkordates vom 13. September
+19431))
+
+6
 
 Missachtung der Leinenpflicht
-(Art. 7 des Hundegesetzes vom
-27. März 2012 [BSG 916.31])
+(Art. 7 des Hundegesetzes
+vom 27. März 20122))
 
-100.-
+100 *
 
-[Fassung vom 19. 9. 2012]
+7
 
-7.
+Unbeaufsichtigtes Laufenlassen eines Hundes im öffentlichen Raum (Art. 5 Abs. 2 Hundegesetz)
 
-Unbeaufsichtigtes Laufenlassen 100.eines Hundes im öffentlichen
-Raum (Art. 5 Abs. 2
-Hundegesetz) [Fassung vom 19. 9.
-2012]
+100 *
 
-8.
+8
 
 Unwirksame Kontrolle eines
-Hundes (Art. 5 Abs. 2
-Hundegesetz)
+Hundes (Art. 5 Abs. 2 Hundegesetz)
 
-100.-
+100 *
 
-9.
+9
 
 Unberechtigtes gleichzeitiges
-100.Ausführen von mehr als drei mehr
-als vier Monate alten Hunden
-(Art. 9 Hundegesetz) [Fassung
-vom 19. 9. 2012]
+Ausführen von mehr als drei
+mehr als vier Monate alten
+Hunden (Art. 9 Hundegesetz)
 
-10.
+100 *
 
-Nichtführen der
-150.Viehhandelskontrolle (Art. 37 Bst.
-a TSV) [Fassung vom 17. 5. 2006]
+10
 
-11.
+Nichtführen der Viehhandelskontrolle (Art. 37 Bst. a TSV)
 
-... [Aufgehoben am 17. 5. 2006]
+150 *
+
+*
+
+…
+
+…
+
+4
+
+1)
+2)
+
+BSG 916.71
+BSG 916.31
+
+7
+
+324.111
 
 D
 
 Waldstrassen
 
-12.
+CHF
 
-Missachtung des Fahrverbotes für 100.Waldstrassen (Art. 43 Abs. 1 des
-Bundesgesetzes vom 4. Oktober
-1991 über den Wald [Waldgesetz,
-WaG [SR 921.0]])
+12
+
+Missachtung des Fahrverbotes 100
+für Waldstrassen (Art. 43 Abs.
+1 des Bundesgesetzes vom 4.
+Oktober 1991 über den Wald
+[Waldgesetz, WaG]1))
+
+5
 
 E
 
 Abfallbewirtschaftung
 
-13.
+13
 
-Hinauswerfen von Gegenständen 100.aus dem Fahrzeug (Art. 60 Abs. 6
-der Verkehrsregelverordnung
-vom 13. November 1962 [VRV
-[SR 741.11]] )
+Hinauswerfen von Gegenstän- 100 *
+den aus dem Fahrzeug (Art. 60
+Abs. 6 der Verkehrsregelverordnung vom 13. November
+1962 [VRV]2))
 
-40.-
-
-14.
+14
 
 Zurücklassen, Wegwerfen oder
 Ablagern folgender Kleinabfälle
 ausserhalb von Abfallanlagen
-oder Sammelstellen (Art. 37 Abs.
-1 Bst. a des Gesetzes vom 18.
-Juni 2003 über die Abfälle,
-Abfallgesetz [AbfG] [BSG 822.1],
-Art. 10 und 15 Hundegesetz):
-[Fassung vom 19. 9. 2012]
+oder Sammelstellen (Art. 37
+Abs. 1 Bst. a des Gesetzes
+vom 18. Juni 2003 über die Abfälle, Abfallgesetz [AbfG]3), Art.
+10 und 15 Hundegesetz):
+
+*
 
 14.1
 
 Hundekot
 
-80.-
+80
 
 14.2
 
 Inhalt eines Aschenbechers
 
-80.-
+80
 
 14.3
 
-Einzelne Kleinabfälle wie Dosen, 40.Flaschen, Papier, Verpackungen,
-Zigarettenstummel, Kaugummi,
-Essensreste
+Einzelne Kleinabfälle wie Dosen, Flaschen, Papier, Verpackungen, Zigarettenstummel,
+Kaugummi, Essensreste
+
+40
 
 14.4
 
-Kleinabfälle wie Dosen, Flaschen, 80.Papier, Verpackungen,
+Kleinabfälle wie Dosen, Fla80
+schen, Papier, Verpackungen,
 Zigarettenstummel, Kaugummi,
-Essensreste bis zu einer Menge
-von fünf Litern
+Essensreste bis zu einer Menge von fünf Litern
 
 14.5
 
-Siedlungsabfälle aller Art in
-folgenden Mengen:
-a
+Siedlungsabfälle aller Art in folgenden Mengen:
 
-ab fünf bis 17 Liter
+1)
+2)
+3)
 
-b
+SR 921.0
+SR 741.11
+BSG 822.1
 
-ab 17 bis 35 Liter
+CHF
 
-c
+324.111
+E
 
-ab 35 bis 60 Liter
+8
+Abfallbewirtschaftung
 
-d
+CHF
 
-ab 60 bis 110 Liter
+a ab fünf bis 17 Liter
 
-100.150.220.300.-
+100
+
+b ab 17 bis 35 Liter
+
+150
+
+c ab 35 bis 60 Liter
+
+220
+
+d ab 60 bis 110 Liter
+
+300
 
 F
 
 Jagd und Wildtierschutz
 
-15.
+CHF
 
-Unterlassen der Meldepflicht bei 50.der Selbsthilfe (Art. 8 Abs. 5 der
-Jagdverordnung vom 26. Februar
-2003 [JaV [BSG 922.111]] i.V.m.
-Art. 31 Abs. 1 Bst. a des
-Gesetzes vom 25. März 2002
-über Jagd und Wildtierschutz
-[JWG [BSG 922.11]])
+15
 
-16.
+Unterlassen der Meldepflicht
+bei der Selbsthilfe (Art. 8 Abs.
+5 der Jagdverordnung vom 26.
+Februar 2003 [JaV]1) i.V.m. Art.
+31 Abs. 1 Bst. a des Gesetzes
+vom 25. März 2002 über Jagd
+und Wildtierschutz [JWG]2))
 
-Nicht unverzügliches Melden von 50.Nachsuchen, die innerhalb der
-zeitlichen oder örtlichen
-Beschränkung der Jagd
-stattfinden (Art. 16 JaV i.V.m. Art.
+50
+
+16
+
+Nicht unverzügliches Melden
+50
+von Nachsuchen, die innerhalb
+der zeitlichen oder örtlichen
+Beschränkung der Jagd stattfinden (Art. 16 JaV i.V.m. Art.
 31 Abs. 1 Bst. a JWG)
 
-16a.
+16a *
 
-Nichterfüllung der
-Einschiesspflicht oder
-Nichteintragung im
+Nichterfüllung der Einschiesspflicht oder Nichteintragung im
 Abschusskontrollheft (Art. 17a
-JaV) [Eingefügt am 13. 4. 2011]
+JaV)
 
-17.
+100
+
+17
 
 Überschreitung der maximal
-100.zulässigen Schussdistanz (Art. 18
-JaV i.V.m. Art. 31 Abs. 1 Bst. a
-JWG) um 11 bis 30%
+zulässigen Schussdistanz (Art.
+18 JaV i.V.m. Art. 31 Abs. 1
+Bst. a JWG) um 11 bis 30%
 
-100.-
+100
 
-18.
+18
 
-Aufnahme der Jagd nach
-100.Gebrauch eines Motorfahrzeugs
+Aufnahme der Jagd nach Ge100
+brauch eines Motorfahrzeugs
 in der gleichen Zeitperiode (Art.
-21 Abs. 1 und 2 JaV i.V.m. Art. 31
-Abs. 1 Bst. a JWG)
+21 Abs. 1 und 2 JaV i.V.m. Art.
+31 Abs. 1 Bst. a JWG)
 
-19.
+6
 
-Nichtanbringen der
-Fahrzeugvignette (Art. 21 Abs. 4
-JaV i.V.m. Art. 31 Abs. 1 Bst. a
+1)
+2)
+
+BSG 922.111
+BSG 922.11
+
+9
+
+324.111
+
+F
+
+Jagd und Wildtierschutz
+
+CHF
+
+19
+
+Nichtanbringen der Fahrzeugvignette (Art. 21 Abs. 4 JaV
+i.V.m. Art. 31 Abs. 1 Bst. a
 JWG)
 
-20.
+20
+
+20
 
 Nichtmitführen der für Gäste
-20.vorgeschriebenen Ausweise und
-Papiere, insbesondere der
-Bestätigung über die anerkannte
-Jagdprüfung (Art. 4 Abs. 1 und 2
-der Direktionsverordnung vom 27.
-März 2003 über die Jagd [JaDV
-[BSG 922.111.1]] i.V.m. Art. 18
-Abs. 4 des Bundesgesetzes vom
-20. Juni 1986 über die Jagd und
-den Schutz wildlebender
-Säugetiere und Vögel [JSG [SR
-922.0]])
+20
+vorgeschriebenen Ausweise
+und Papiere, insbesondere der
+Bestätigung über die anerkannte Jagdprüfung (Art. 4 Abs. 1
+und 2 der Direktionsverordnung vom 27. März 2003 über
+die Jagd [JaDV]1) i.V.m. Art. 18
+Abs. 4 des Bundesgesetzes
+vom 20. Juni 1986 über die
+Jagd und den Schutz wildlebender Säugetiere und Vögel
+[JSG]2))
 
-21.
+21
 
-Nichtmitführen der für Jägerinnen 20.und Jäger vorgeschriebenen
-Ausweise und Papiere,
-insbesondere der gültigen
-persönlichen Jagdbewilligung
-(Art. 18 Abs. 4 JSG)
+Nichtmitführen der für Jägerin- 20
+nen und Jäger vorgeschriebenen Ausweise und Papiere,
+insbesondere der gültigen persönlichen Jagdbewilligung (Art.
+18 Abs. 4 JSG)
 
-22.
+22
 
 Überschreitung der zulässigen
-50.Anzahl eingesetzter Jagdhunde
-um höchstens zwei Hunde (Art. 7
-JaDV Abs. 1 und 2 i.V.m. Art. 18
-Abs. 1 Bst. d JSG) pro Jägerin
-oder Jäger für jeden überzähligen
-Hund
+Anzahl eingesetzter Jagdhunde um höchstens zwei Hunde
+(Art. 7 JaDV Abs. 1 und 2
+i.V.m. Art. 18 Abs. 1 Bst. d
+JSG) pro Jägerin oder Jäger
+für jeden überzähligen Hund
 
-23.
+23
 
-Anlernen von Jagdhunden (Art. 9
-JaDV i.V.m. Art. 18 Abs. 1 Bst. d
-JSG),
-a
+Anlernen von Jagdhunden (Art.
+9 JaDV i.V.m. Art. 18 Abs. 1
+Bst. d JSG),
+a ohne Bewilligung
 
-ohne Bewilligung
+50
 
-b
+100
 
-unter Missachtung von
-Bewilligungsauflagen
+b unter Missachtung von Bewil- 50
+ligungsauflagen
 
-20.-
+1)
+2)
 
-100.50.-
+BSG 922.111.1
+SR 922.0
 
-24.
+324.111
+
+10
+
+F
+
+Jagd und Wildtierschutz
+
+CHF
+
+24
 
 Auslegen von Schweinefleisch
-100.am Luderplatz (Art. 13 JaDV
-i.V.m. Art. 47 des
-eidgenössischen
-Tierseuchengesetzes vom 1. Juli
-1966 [TSG [SR 916.40]])
+am Luderplatz (Art. 13 JaDV
+i.V.m. Art. 47 des eidgenössischen Tierseuchengesetzes
+vom 1. Juli 1966 [TSG]1))
 
-25.
+100
 
-Unvollständiges, unkorrektes oder 30.unterlassenes Eintragen eines
-erlegten Wildtiers, das mit dem
-Basispatent alleine oder mit dem
-Patent E jagdbar ist, vor der
-Besitzergreifung (Art. 17 Abs. 1
-JaDV i.V.m. Art. 31 Abs. 1 Bst. a
-JWG) [Fassung vom 17. 5. 2006]
+25
 
-26.
+Unvollständiges, unkorrektes
+oder unterlassenes Eintragen
+eines erlegten Wildtiers, das
+mit dem Basispatent alleine
+oder mit dem Patent E jagdbar
+ist, vor der Besitzergreifung
+(Art. 17 Abs. 1 JaDV i.V.m. Art.
+31 Abs. 1 Bst. a JWG)
 
-Unvollständiges oder unkorrektes 30.Eintragen eines erlegten
-Wildtiers, das mit dem Patent A,
-B, C oder D jagdbar ist, soweit
-der fehlbare Eintrag nicht Tierart,
-Geschlecht, Alter beim Gämswild
-oder Wildraum betrifft (Art. 17
-JaDV i.V.m. Art. 31 Abs. 1 Bst. a
-JWG) [Fassung vom 17. 5. 2006]
+30 *
 
-27.
+26
 
-Nichtangeben des Abschusstages 30.und/oder -monats durch
-Nichtheraustrennung der
-entsprechenden Laschen an der
-Wildmarke (Art. 17 Abs. 2 JaDV
-i.V.m. Art. 31 Abs. 1 Bst. a JWG)
-[Fassung vom 17. 5. 2006]
+Unvollständiges oder unkorrek- 30 *
+tes Eintragen eines erlegten
+Wildtiers, das mit dem Patent
+A, B, C oder D jagdbar ist, soweit der fehlbare Eintrag nicht
+Tierart, Geschlecht, Alter beim
+Gämswild oder Wildraum
+betrifft (Art. 17 JaDV i.V.m. Art.
+31 Abs. 1 Bst. a JWG)
 
-28.
+27
 
-Missachtung des Leinenzwangs
-(Art. 3 Abs. 1 Bst. e der
-Verordnung vom 26. Februar
-2003 über den Wildtierschutz
-[WTSchV [BSG 922.63]] i.V.m.
-Art. 31 Abs. 1 Bst. c JWG) [Die
+Nichtangeben des Abschussta- 30 *
+ges und/oder -monats durch
+Nichtheraustrennung der entsprechenden Laschen an der
+Wildmarke (Art. 17 Abs. 2
+JaDV i.V.m. Art. 31 Abs. 1 Bst.
+a JWG)
 
-100.-
+28
 
-Ziffern 28 bis 30 entsprechen den
-bisherigen Ziffern 26 bis 28]
+Missachtung des Leinen100
+zwangs (Art. 3 Abs. 1 Bst. e
+der Verordnung vom 26. Februar 2003 über den Wildtierschutz [WTSchV]2) i.V.m. Art.
+31 Abs. 1 Bst. c JWG)
 
-29.
+1)
+2)
+
+SR 916.40
+BSG 922.63
+
+11
+
+324.111
+
+F
+
+Jagd und Wildtierschutz
+
+29
 
 Missachten von Verboten in
-100.Wildschutzgebieten (Art. 3 Abs. 1
-Bst. f WTSchV i.V.m. Art. 31 Abs.
-1 Bst. c JWG) [Die Ziffern 28 bis
-30 entsprechen den bisherigen
-Ziffern 26 bis 28]
+100
+Wildschutzgebieten (Art. 3 Abs.
+1 Bst. f WTSchV i.V.m. Art. 31
+Abs. 1 Bst. c JWG)
 
-30.
+30
 
-Unbeaufsichtigtes Laufenlassen 100.von Hunden (Art. 7 Abs. 1
-WTSchV i.V.m. Art. 18 Abs. 1 Bst.
-d JSG sowie Art. 31 Abs. 1 Bst. c
-JWG) [Die Ziffern 28 bis 30
-entsprechen den bisherigen Ziffern
-26 bis 28]
+Unbeaufsichtigtes Laufenlas100
+sen von Hunden (Art. 7 Abs. 1
+WTSchV i.V.m. Art. 18 Abs. 1
+Bst. d JSG sowie Art. 31 Abs. 1
+Bst. c JWG)
 
 G
 
-Verkehr ausserhalb öffentlicher
-Strassen [Eingefügt am 17. 5.
-2006]
+Verkehr ausserhalb öffentlicher Strassen
 
-31.
+CHF
 
-Befahren von Grünstreifen oder 120.anderen Flächen, welche nicht für
-den Verkehr mit Motorfahrzeugen
-vorgesehen sind (Art. 58a der
-Strassenverkehrsverordnung vom
-20. Oktober 2004 [StrVV [BSG
-761.11]]) [Eingefügt am 17. 5. 2006]
+31 *
 
-32.
+Befahren von Grünstreifen
+oder anderen Flächen, welche
+nicht für den Verkehr mit
+Motorfahrzeugen vorgesehen
+sind (Art. 58a der Strassenverkehrsverordnung vom 20. Oktober 2004 [StrVV]1))
 
-Parkieren auf Grünstreifen oder 120.anderen Flächen, welche nicht für
-den Verkehr mit Motorfahrzeugen
-vorgesehen sind (Art. 58a StrVV)
-[Eingefügt am 17. 5. 2006]
+120
 
-Anhang
-18.9.2002 V
-BAG 02–63, in Kraft am 1. 1. 2003
-Änderungen
+32 *
 
-11.2.2004 V
-Abfallverordnung, BAG 04–21 (Art. 40), in Kraft am 1. 6. 2004
-19.5.2004 V
-BAG 04–42, in Kraft am 1. 8. 2004
-17.5.2006 V
-BAG 06–64, in Kraft am 1. 8. 2006
-17.5.2006 V
-Strassenverkehrsverordnung, BAG 06–66 (II.), in Kraft am 1. 8. 2006
-17.10.2007 V
-Polizeiverordnung, BAG 07–107 (Art. 17), in Kraft am 1. 1. 2008
-5.11.2008 V
-BAG 08–126, in Kraft am 1. 1. 2009
-1.4.2009 V
-zum Schutz vor Passivrauchen, BAG 09–44 (Art. 6), in Kraft am 1. 7. 2009
-27.10.2010 V
-BAG 10–108, in Kraft am 1. 1. 2011
-13.4.2011 V
-Jagdverordnung , BAG 11–46 (II.), in Kraft am 1. 4. 2012
-19.9.2012 V
-über den Tierschutz und die Hunde, BAG 12–92 (II.), in Kraft am 1. 1. 2013
+Parkieren auf Grünstreifen
+oder anderen Flächen, welche
+nicht für den Verkehr mit
+Motorfahrzeugen vorgesehen
+sind (Art. 58a StrVV)
+
+120
+
+Bern, 18. September 2002
+
+1)
+
+BSG 761.11
+
+CHF
+
+Im Namen des Regierungsrates
+Die Präsidentin: Zölch-Balmer
+Der Staatsschreiber: Nuspliger
+
+324.111
+
+12
+
+Änderungstabelle - nach Beschluss
+Beschluss
+18.09.2002
+11.02.2004
+
+Inkrafttreten
+01.01.2003
+01.06.2004
+
+19.05.2004
+17.05.2006
+
+01.08.2004
+01.08.2006
+
+17.05.2006
+
+01.08.2006
+
+17.05.2006
+
+01.08.2006
+
+17.05.2006
+
+01.08.2006
+
+17.05.2006
+
+01.08.2006
+
+17.05.2006
+17.05.2006
+
+01.08.2006
+01.08.2006
+
+17.05.2006
+
+01.08.2006
+
+17.10.2007
+17.10.2007
+01.04.2009
+
+01.01.2008
+01.01.2008
+01.07.2009
+
+01.04.2009
+
+01.07.2009
+
+01.04.2009
+
+01.07.2009
+
+01.04.2009
+
+01.07.2009
+
+Element
+Erlass
+Art. A1-1 Abs. 5,
+Tabelle, "13" /
+"CHF"
+Art. A1-1
+Art. A1-1 Abs. 3,
+Tabelle, "10" /
+"CHF"
+Art. A1-1 Abs. 3,
+Tabelle, ""
+Art. A1-1 Abs. 6,
+Tabelle, "25" /
+"CHF"
+Art. A1-1 Abs. 6,
+Tabelle, "26" /
+"CHF"
+Art. A1-1 Abs. 6,
+Tabelle, "27" /
+"CHF"
+Art. A1-1 Abs. 7
+Art. A1-1 Abs. 7,
+Tabelle, "31"
+Art. A1-1 Abs. 7,
+Tabelle, "32"
+Art. 1 Abs. 2
+Art. 1 Abs. 3
+Art. A1-1 Abs. 1,
+Tabelle, "2" /
+"Gewerbepolizei"
+Art. A1-1 Abs. 1,
+Tabelle, "2a"
+Art. A1-1 Abs. 2,
+Tabelle, "" / "Gesetz über das
+kantonale Strafrecht"
+Art. A1-1 Abs. 2,
+Tabelle, "" / "Gesetz über das
+kantonale Strafrecht"
+
+Änderung
+Erstfassung
+geändert
+
+BAG-Fundstelle
+02-63
+04-21
+
+geändert
+geändert
+
+04-42
+06-64
+
+aufgehoben
+
+06-64
+
+geändert
+
+06-64
+
+geändert
+
+06-64
+
+geändert
+
+06-64
+
+eingefügt
+eingefügt
+
+06-66
+06-66
+
+eingefügt
+
+06-66
+
+geändert
+geändert
+geändert
+
+07-107
+07-107
+09-44
+
+eingefügt
+
+09-44
+
+geändert
+
+09-44
+
+geändert
+
+09-44
+
+13
+
+324.111
+
+Beschluss
+01.04.2009
+
+Inkrafttreten
+01.07.2009
+
+27.10.2010
+27.10.2010
+
+01.01.2011
+01.01.2011
+
+13.04.2011
+
+01.04.2012
+
+19.09.2012
+19.09.2012
+
+01.01.2013
+01.01.2013
+
+19.09.2012
+
+01.01.2013
+
+19.09.2012
+
+01.01.2013
+
+19.09.2012
+
+01.01.2013
+
+19.09.2012
+
+01.01.2013
+
+20.11.2013
+
+01.02.2014
+
+Element
+Art. A1-1 Abs. 2,
+Tabelle, "" / "Gesetz über das
+kantonale Strafrecht"
+Art. 3 Abs. 2
+Art. A1-1 Abs. 2,
+Tabelle, "4" / "Gesetz über das
+kantonale Strafrecht"
+Art. A1-1 Abs. 6,
+Tabelle, "16a"
+Art. A1-1 Abs. 3
+Art. A1-1 Abs. 3,
+Tabelle, "6" /
+"CHF"
+Art. A1-1 Abs. 3,
+Tabelle, "7" /
+"CHF"
+Art. A1-1 Abs. 3,
+Tabelle, "8" /
+"CHF"
+Art. A1-1 Abs. 3,
+Tabelle, "9" /
+"CHF"
+Art. A1-1 Abs. 5,
+Tabelle, "14" /
+"CHF"
+Art. 1 Abs. 1
+
+Änderung
+geändert
+
+BAG-Fundstelle
+09-44
+
+geändert
+geändert
+
+10-108
+10-108
+
+eingefügt
+
+11-46
+
+geändert
+geändert
+
+12-92
+12-92
+
+geändert
+
+12-92
+
+geändert
+
+12-92
+
+geändert
+
+12-92
+
+geändert
+
+12-92
+
+geändert
+
+13-105
+
+324.111
+
+14
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Art. 1 Abs. 1
+Art. 1 Abs. 2
+Art. 1 Abs. 3
+Art. 3 Abs. 2
+Art. A1-1
+Art. A1-1 Abs. 1,
+Tabelle, "2" /
+"Gewerbepolizei"
+Art. A1-1 Abs. 1,
+Tabelle, "2a"
+Art. A1-1 Abs. 2,
+Tabelle, "4" / "Gesetz über das
+kantonale Strafrecht"
+Art. A1-1 Abs. 2,
+Tabelle, "" / "Gesetz über das
+kantonale Strafrecht"
+Art. A1-1 Abs. 2,
+Tabelle, "" / "Gesetz über das
+kantonale Strafrecht"
+Art. A1-1 Abs. 2,
+Tabelle, "" / "Gesetz über das
+kantonale Strafrecht"
+Art. A1-1 Abs. 3
+Art. A1-1 Abs. 3,
+Tabelle, "6" /
+"CHF"
+Art. A1-1 Abs. 3,
+Tabelle, "7" /
+"CHF"
+Art. A1-1 Abs. 3,
+Tabelle, "8" /
+"CHF"
+
+Beschluss
+18.09.2002
+20.11.2013
+17.10.2007
+17.10.2007
+27.10.2010
+19.05.2004
+01.04.2009
+
+Inkrafttreten
+01.01.2003
+01.02.2014
+01.01.2008
+01.01.2008
+01.01.2011
+01.08.2004
+01.07.2009
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+02-63
+13-105
+07-107
+07-107
+10-108
+04-42
+09-44
+
+01.04.2009
+
+01.07.2009
+
+eingefügt
+
+09-44
+
+27.10.2010
+
+01.01.2011
+
+geändert
+
+10-108
+
+01.04.2009
+
+01.07.2009
+
+geändert
+
+09-44
+
+01.04.2009
+
+01.07.2009
+
+geändert
+
+09-44
+
+01.04.2009
+
+01.07.2009
+
+geändert
+
+09-44
+
+19.09.2012
+19.09.2012
+
+01.01.2013
+01.01.2013
+
+geändert
+geändert
+
+12-92
+12-92
+
+19.09.2012
+
+01.01.2013
+
+geändert
+
+12-92
+
+19.09.2012
+
+01.01.2013
+
+geändert
+
+12-92
+
+15
+Element
+Art. A1-1 Abs. 3,
+Tabelle, "9" /
+"CHF"
+Art. A1-1 Abs. 3,
+Tabelle, "10" /
+"CHF"
+Art. A1-1 Abs. 3,
+Tabelle, ""
+Art. A1-1 Abs. 5,
+Tabelle, "13" /
+"CHF"
+Art. A1-1 Abs. 5,
+Tabelle, "14" /
+"CHF"
+Art. A1-1 Abs. 6,
+Tabelle, "16a"
+Art. A1-1 Abs. 6,
+Tabelle, "25" /
+"CHF"
+Art. A1-1 Abs. 6,
+Tabelle, "26" /
+"CHF"
+Art. A1-1 Abs. 6,
+Tabelle, "27" /
+"CHF"
+Art. A1-1 Abs. 7
+Art. A1-1 Abs. 7,
+Tabelle, "31"
+Art. A1-1 Abs. 7,
+Tabelle, "32"
+
+324.111
+Beschluss
+19.09.2012
+
+Inkrafttreten
+01.01.2013
+
+Änderung
+geändert
+
+BAG-Fundstelle
+12-92
+
+17.05.2006
+
+01.08.2006
+
+geändert
+
+06-64
+
+17.05.2006
+
+01.08.2006
+
+aufgehoben
+
+06-64
+
+11.02.2004
+
+01.06.2004
+
+geändert
+
+04-21
+
+19.09.2012
+
+01.01.2013
+
+geändert
+
+12-92
+
+13.04.2011
+
+01.04.2012
+
+eingefügt
+
+11-46
+
+17.05.2006
+
+01.08.2006
+
+geändert
+
+06-64
+
+17.05.2006
+
+01.08.2006
+
+geändert
+
+06-64
+
+17.05.2006
+
+01.08.2006
+
+geändert
+
+06-64
+
+17.05.2006
+17.05.2006
+
+01.08.2006
+01.08.2006
+
+eingefügt
+eingefügt
+
+06-66
+06-66
+
+17.05.2006
+
+01.08.2006
+
+eingefügt
+
+06-66
