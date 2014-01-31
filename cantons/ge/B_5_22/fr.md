@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 22"
 title: "Loi instituant la Caisse de prévoyance de l'Etat de Genève"
 lang: "fr"
-version: "2013-03-23"
-source: "https://www.lexfind.ch/tolv/180148/fr"
+version: "2014-02-01"
+source: "https://www.lexfind.ch/tolv/180149/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31923"
 format: "pdf"
 ---
@@ -132,11 +132,13 @@ Art. 22 Règlement de prestations
 La Caisse fixe les dispositions générales, communes et particulières s'appliquant aux prestations, dans le cadre du financement fixé par l'Etat.
 Art. 23 Activités à pénibilité physique
 1 Pour les membres salariés exerçant une activité à pénibilité physique, l’âge pivot est inférieur de 3 ans à l’âge pivot ordinaire pour la retraite.
-2 La pénibilité physique s'apprécie en fonction des critères de sollicitation physique, d'influences environnementales et de temps de travail irrégulier. Ces critères sont mesurés selon
-une méthodologie reconnue d'évaluation des fonctions mise en œuvre par l'office du personnel de l'Etat.
-3 Le Conseil d'Etat, après consultation de la commission des finances, fixe par règlement les principes et critères d’évaluation de la pénibilité. La pénibilité des activités est réévaluée
-périodiquement, notamment selon l’évolution des techniques et des conditions d’exécution du métier.
-4 Lorsqu’un membre salarié cesse l’activité à pénibilité physique, la durée d’assurance acquise dans ces conditions lui est reconnue par un calcul actuariel.
+2 La pénibilité physique concerne exclusivement les membres salariés de la classe 4 à la classe 17 y comprise de l'échelle des traitements selon la loi concernant le traitement et les
+diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21 décembre 1973. (1)
+3 La pénibilité physique s'apprécie en fonction des critères de sollicitation physique, d'influences environnementales et de temps de travail irrégulier. Ces critères sont mesurés selon
+une méthodologie reconnue d'évaluation des fonctions mise en œuvre par l'office du personnel de l'Etat.(1)
+4 Le Conseil d'Etat, après consultation de la commission des finances, fixe par règlement les principes et critères d’évaluation de la pénibilité. La pénibilité des activités est réévaluée
+périodiquement, notamment selon l’évolution des techniques et des conditions d’exécution du métier.(1)
+5 Lorsqu’un membre salarié cesse l’activité à pénibilité physique, la durée d’assurance acquise dans ces conditions lui est reconnue par un calcul actuariel. (1)
 
 Chapitre VI Ressources et système financier de la Caisse
 Section 1 Dispositions générales
@@ -172,9 +174,9 @@ des engagements de prévoyance envers les membres salariés multiplié par le ta
 4 Les provisions actuarielles devant être financées par capitalisation sont en tous les cas au moins égales à l'ensemble des engagements de prévoyance multiplié par le taux de
 couverture global à sa valeur initiale.
 5 Le degré d'équilibre sur une base annuelle est mesuré par le rapport entre la fortune de prévoyance et les provisions actuarielles devant être financées par capitalisation.
+
 6 La Caisse fournit à l’autorité de surveillance les informations nécessaires au contrôle et à l’approbation de son plan de financement ainsi qu’à la poursuite de sa gestion selon le
 système de la capitalisation partielle.
-
 Art. 27 Taux
 1 Le taux d'intérêt technique est fixé par le comité de la Caisse.
 2 Celui-ci prend en considération les recommandations de la Chambre suisse des actuaires-conseils.
@@ -260,9 +262,9 @@ cas échéant, à émettre des réserves de santé dont elle fixe les modalités
 Art. 35 Rachat supplémentaire pour retraite anticipée
 1 Un rachat supplémentaire pour retraite anticipée est possible lorsque toutes les autres possibilités de rachat et de remboursement sont épuisées.
 2 Le membre salarié doit informer par écrit la Caisse de son intention de prendre une retraite avant l’âge pivot de la retraite.
+
 3 Afin de compenser la réduction de prestations en cas de retraite anticipée, le membre salarié peut effectuer des versements complémentaires, au plus une fois par an.
 4 Les prestations de préretraite effectives totales ne doivent pas excéder les prestations réglementaires à l’âge pivot de la retraite.
-
 5 Le montant maximum à racheter est calculé et communiqué par la Caisse en fonction de l’âge de la retraite anticipée annoncé par le membre salarié. Le montant du rachat est affecté
 à un compte d’épargne et n’est pas inclus dans la prestation projetée à l’âge terme.
 6 En cas de départ à la retraite à un âge ultérieur à celui prévu, les prestations de retraite effectivement versées ne doivent pas dépasser de plus de 5% les prestations réglementaires
@@ -348,9 +350,9 @@ s) procéder à l’inscription de la Caisse au registre du commerce;
 t) publier les rémunérations de ses organes dans son rapport annuel;
 u) intervenir dans les cas de détresse;
 v) trancher dans l’esprit de la loi et des règlements les cas non explicitement prévus.
+
 3 Le comité peut attribuer à des commissions et/ou à certains de ses membres la charge de préparer et d’exécuter ses décisions et de surveiller certaines affaires dans les domaines qui
 lui sont réservés. Il veille à ce que ses membres soient informés de manière appropriée.
-
 4 Le comité est consulté par le Conseil d’Etat sur les projets de révision de la présente loi.
 Art. 47 Représentation
 1 La Caisse est valablement représentée par la signature collective à deux du président ou du vice-président du comité ou, en leur absence, d'un membre désigné du comité et d'un
@@ -431,8 +433,8 @@ Art. 57 Création de la Caisse
 La Caisse est créée avec effet au 1 er mars 2013.
 Art. 58 Election de la première assemblée des délégués et des représentants des membres salariés au premier comité
 1 Il est procédé à l'élection de l'assemblée des délégués à compter du 1 er octobre de l'année 2013, au plus tard. L'assemblée des délégués élit les représentants des membres salariés
-et pensionnés au comité avec effet, au plus tard, le 1er janvier 2014.
 
+et pensionnés au comité avec effet, au plus tard, le 1er janvier 2014.
 2 Le Conseil d’Etat édicte le règlement électoral de l’assemblée des délégués et des représentants des membres au comité. Dès le 1 er janvier 2014, le comité de la Caisse est seul
 compétent pour l’édicter et le modifier.
 Art. 59 Expédition des affaires courantes jusqu’à la fusion
@@ -509,21 +511,25 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 Annexe (voir article 66A) : tableau de l'apport des institutions externes affiliées à la CIA
 Statut
-1) Institutions de droit public subventionnées
 
-Institutions externes
-affiliées à la CIA
+Institutions externes affiliées à la CIA
 
-Apport à charge
-de l'institution externe
+Apport à charge de l'institution externe
 
 Université de Genève
+
+1) Institutions de droit public subventionnées
+
+0
+0
+
 Hospice général
+
+5 149 097
+
 Groupement intercommunal pour l’animation parascolaire
 
 0
-0
-5 149 097
 
 Fondation genevoise pour l’animation socioculturelle
 
@@ -534,11 +540,10 @@ Fondation officielle de la jeunesse
 0
 
 Maison de Vessy
-Fondation des parkings
 
-0
 1 500 622
 
+Fondation des parkings
 EPI – Etablissements publics pour l'intégration
 (96 assurés CIA sur 660 collaborateurs)
 
@@ -550,145 +555,124 @@ Fondation des services d’aide et soins à domicile
 0
 
 TOTAL 1 : institutions de droit public subventionnées
-
-6 649 719
-
 2) Institutions
 de droit public non subventionnées
-Aéroport international de Genève
-Office cantonal des assurances sociales
-CIA – Caisse de prévoyance
 
+6 649 719
 20 789 616
+
+Aéroport international de Genève
 0
+
+Office cantonal des assurances sociales
+
 2 913 532
 
-Secrétariat des fondations immobilières de droit public 2
+CIA – Caisse de prévoyance
 
 692 953
 
-Fondation pour les terrains industriels de Genève
+Secrétariat des fondations immobilières de droit public 2
 
 551 914
 
+Fondation pour les terrains industriels de Genève
 Fondation pour la promotion du logement coopératif
 et de l’habitat bon marché 2
 
 192 607
-
-Caisse publique de prêts sur gages
-
 238 512
 
+Caisse publique de prêts sur gages
 Caisse de prévoyance des fonctionnaires de police
 et de la prison
 
 159 679
-
-TOTAL 2 : institutions de droit public non subventionnées
-
 25 538 813
 
-TOTAL 1 + 2 = institutions de droit public
-
+TOTAL 2 : institutions de droit public non subventionnées
 32 188 532
-
+TOTAL 1 + 2 = institutions de droit public
 3) Associations, entreprises
 et autres institutions de droit privé subventionnées
+
 Fondation pour l’étude des relations internationales
 et du développement
-Fondation de la cité universitaire
-Centre général de consultation pour les victimes d’infractions
 
 0
 400 476
-0
 
+Fondation de la cité universitaire
+Centre général de consultation pour les victimes d’infractions
 Fondation romande de détention LMC
 (Etablissement concordataire)
 
+0
 299 650
-
-Fédération genevoise de coopération
-
 249 645
 
+Fédération genevoise de coopération
 Fondation genevoise de dépistage du cancer du sein
 
 88 470
+2 114
 
 Association viol-secours
 
-2 114
+8 002
 
 Atelier X
 
-8 002
-
-Fondation de l’université du 3 e âge
-
 72 217
 
+Fondation de l’université du 3 e âge
 Office de promotion des produits agricoles de Genève
 
 17 146
+0
 
 Fondation Neptune
 
-0
-
-TOTAL 3 : institutions de droit privé subventionnées
-
 1 137 720
 
+TOTAL 3 : institutions de droit privé subventionnées
 4) Associations, entreprises
-et autres institutions de droit privé non subventionnées
 Fondation des immeubles pour les organisations internationales
+et autres institutions de droit privé non subventionnées
 
 1 973 878
 
-Ports francs et entrepôts de Genève
-
 1 484 192
 
-Fondation de la crèche La Cigogne
+Ports francs et entrepôts de Genève
 
 259 053
 
+Fondation de la crèche La Cigogne
 Laboratoire d’horlogerie et de microtechnique de Genève
 
 50 391
+263 817
 
 Fondation Louis-Jeantet de médecine
 
-263 817
+11 900
 
 SPG – Société pédagogique genevoise
 
-11 900
+13 594
 
 Union du corps enseignant secondaire genevois
 
-13 594
-
-TOTAL 4 : Institutions de droit privé non subventionnées
-
 4 056 825
-
-TOTAL 3 + 4 = Institutions de droit privé
-
+TOTAL 4 : Institutions de droit privé non subventionnées
 5 194 545
-
-TOTAL 1 + 3 = Institutions subventionnées
-
+TOTAL 3 + 4 = Institutions de droit privé
 7 787 439
-
-TOTAL 2 + 4 = Institutions non subventionnées
-
+TOTAL 1 + 3 = Institutions subventionnées
 29 595 638
-
+TOTAL 2 + 4 = Institutions non subventionnées
 TOTAL GÉNÉRAL 1 + 2 + 3 + 4
-
 37 383 077
 
 RSG
@@ -699,10 +683,17 @@ B 5 22
 
 L instituant la Caisse de prévoyance de l'Etat de Genève
 
-Modification : néant
-
 Date d'adoption
-14.09.2012
 
 Entrée en vigueur
+
+14.09.2012
+
 23.03.2013
+
+29.11.2013
+
+01.02.2014
+
+Modifications :
+1. n. : (d. : 23/2-4 >> 23/3-5) 23/2
