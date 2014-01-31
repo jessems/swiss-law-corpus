@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 08"
 title: "Loi sur l’information du public, l’accès aux documents et la protection des données personnelles"
 lang: "fr"
-version: "2013-12-11"
-source: "https://www.lexfind.ch/tolv/175051/fr"
+version: "2014-02-01"
+source: "https://www.lexfind.ch/tolv/175052/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31380"
 format: "pdf"
 ---
@@ -465,6 +465,7 @@ Art. 48(2) Accès et autres droits
 justifient d’un intérêt digne de protection l’emportant sur les éventuels intérêts opposés d’autres proches de la personne décédée et sur la volonté connue ou présumable que cette
 dernière avait à ce propos de son vivant.
 2 L’article 44, alinéas 2 et 3, ainsi que les articles 45 et 46, s’appliquent par analogie.
+3 L’article 55A de la loi sur la santé, du 7 avril 2006, est réservé. (9)
 
 Section 4(2) Mise en œuvre
 Art. 49(2) Phases non contentieuses
@@ -523,8 +524,8 @@ Chapitre II(2) Préposé cantonal à la protection des données et à la transpa
 Art. 52(2) Coordination
 Afin de garantir une application coordonnée des principes applicables en matière d’information relative aux activités des institutions et de ceux régissant la protection des données
 personnelles, il est institué la fonction de préposé cantonal à la protection des données et à la transparence.
-Art. 53(7) Désignation
 
+Art. 53(7) Désignation
 1 Le Grand Conseil élit pour 5 ans, sur proposition du Conseil d’Etat, un préposé cantonal à la protection des données et à la transparence ainsi qu’un préposé adjoint. Ils sont
 immédiatement rééligibles.
 2 L’article 115A de la loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985, est applicable.
@@ -622,8 +623,8 @@ b) les autres membres sont nommés par le Conseil d’Etat pour leurs compétenc
 5 Le préposé cantonal et l'archiviste d’Etat assistent de droit aux séances de la commission consultative, au sein de laquelle ils disposent tous deux d’une voix consultative.
 6 Le secrétariat de la commission consultative est assuré par celui du préposé cantonal.
 Art. 59(2) Attributions
-La commission consultative a pour attributions :
 
+La commission consultative a pour attributions :
 a) sur requête des instances visées à l’article 50, alinéa 2, d’étudier et donner son avis sur tout objet touchant aux domaines de la protection des données, de la transparence et
 de l’archivage;
 b) d’encourager une politique dynamique et coordonnée en matière de protection des données, de transparence et d’archives;
@@ -709,8 +710,8 @@ c) le caractère « absolument indispensable » du traitement pour l’accomplis
 d) l’exigence d’un « lien matériel étroit » entre différentes tâches prévues par des législations différentes en vue de permettre l’utilisation du numéro AVS, au sens de l’article 35,
 alinéa 4, 2e phrase;
 e) le caractère « reconnaissable » de la collecte prévue par l’article 38, alinéa 1;
-f) la démonstration par l’institution requérante d’un traitement conforme aux articles 35 à 38 entre institutions publiques soumises à la loi, en application de l’article 39, alinéa 1,
 
+f) la démonstration par l’institution requérante d’un traitement conforme aux articles 35 à 38 entre institutions publiques soumises à la loi, en application de l’article 39, alinéa 1,
 lettre a, et sa vérification par l’autorité requise, en application de l’article 39, alinéa 2 ab initio;
 g) la communication subséquente au responsable, au sens de l’article 39, alinéa 2;
 h) l’obligation de consultation préalable des personnes concernées, au sens de l’article 39, alinéa 10.
@@ -794,3 +795,5 @@ n.t. : 54/1, 55/3
 11.12.2013
 8. n. : 4/i
 20.09.2013 01.12.2013
+9. n. : 48/3
+29.11.2013 01.02.2014
