@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/58"
 title: "Verordnung des EFD vom 9. Januar 2012 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20140101-de-pdf-a.pdf"
+version: "2014-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20140201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20140201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ für landwirtschaftliche Grundstoffe
 
 632.111.723.1
 
-vom 9. Januar 2012 (Stand am 1. Januar 2014)
+vom 9. Januar 2012 (Stand am 1. Februar 2014)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 6 Absätze 2–4 und 7 Absatz 1 der
@@ -164,21 +164,21 @@ MMP
 VMP
 BUT
 
-52.45
-181.25
-564.90
+43.90
+183.55
+572.95
 
-44.60
-179.55
-654.85
+36.05
+183.00
+657.35
 
-52.45
-181.25
-564.90
+43.90
+183.55
+572.95
 
-44.60
-179.55
-654.85
+36.05
+183.00
+657.35
 
 EU
 
@@ -191,8 +191,8 @@ EU
 0.00
 0.00
 
-Bereinigt gemäss Ziff. I der V des EFD vom 9. Dez. 2013 (AS 2013 4649) und vom
-7. Jan. 2014, in Kraft seit 1. Jan. 2014 (AS 2014 177).
+Bereinigt gemäss Ziff. I der V des EFD vom 10. Febr. 2014, in Kraft seit 1. Febr. 2014
+(AS 2014 499).
 SR 632.10 Anhang
 
 Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe. V des EFD
@@ -230,11 +230,11 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-555.10
+588.30
 
 =
 
-147.70
+122.30
 
 Andere Ausfuhren6
 
@@ -264,11 +264,11 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-570.80
+608.50
 
 =
 
-124.60
+99.20
 
 4. Für Grundstoffe, deren Verhältnis von Milchfett zu Milchprotein 1,04 oder
 grösser ist, gelten folgende Ansätze:
@@ -301,11 +301,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-688.80
+698.60
 
 =
 
-8.70
+7.60
 
 Andere Ausfuhren7
 
@@ -336,11 +336,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-800.00
+802.90
 
 =
 
-–113.80
+–103.00
 
 Unter Vorbehalt von Art. 2 Abs. 2.
 Unter Vorbehalt von Art. 2 Abs. 2.
@@ -351,7 +351,8 @@ Unter Vorbehalt von Art. 2 Abs. 2.
 
 Zolltarife
 
-5. Die berechneten Ausfuhrbeitragsansätze werden um die Inlandbeihilfen reduziert.
+5. Die berechneten Ausfuhrbeitragsansätze werden um die Inlandbeihilfen reduziert,
+und das Resultat wird um 5 Prozent gekürzt.
 6. Abweichend von den Ziffern 3–5 gelten für die nachstehend genannten Milchgrundstoffe folgende Ansätze, sofern das verarbeitete Landwirtschaftsprodukt einen
 Wassergehalt von mehr als 60 Gewichtsprozent aufweist und nach EU-Mitgliedstaaten ausgeführt wird:
 Zolltarifnummer
@@ -367,7 +368,7 @@ Herstellung von Speiseeis
 Frischrahm, ausgenommen zur
 Herstellung von Speiseeis
 
-21.00 Fr. je 100 kg Grundstoff
+20.00 Fr. je 100 kg Grundstoff
 
 ex 0401.5020
 
@@ -407,30 +408,31 @@ nach EU-Mitgliedstaaten
 Für Ausfuhren
 nach anderen Ländern
 
-38.35a
-38.35a
-38.35a
-38.35a
-38.35a
-38.35a
-38.35a
-38.35a
-28.80c
+36.65a
+36.65a
+36.65a
+36.65a
+36.65a
+36.65a
+36.65a
+36.65a
+23.05c
 
-45.40b
-45.40b
-45.40b
-45.40b
-45.40b
-45.40b
-45.40b
-45.40b
-28.80c
+37.60b
+37.60b
+37.60b
+37.60b
+37.60b
+37.60b
+37.60b
+37.60b
+23.05c
 
 Der Ausfuhrbeitragsansatz berechnet sich aufgrund der Preisdifferenz
 Schweiz – EU für Weichweizenmehl gemäss Prot. Nr. 2 vom 22. Juli
 1972 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse
-(SR 0.632.401.2).
+(SR 0.632.401.2). Er ist um 20 % gekürzt.
 Der Ausfuhrbeitragsansatz berechnet sich aufgrund der Preisdifferenz
-Schweiz – Weltmarkt für Weichweizenmehl.
-Der Ausfuhrbeitragsansatz entspricht dem Zollansatz für Weizenkeime zur Teilentfettung für die menschliche Ernährung.
+Schweiz – Weltmarkt für Weichweizenmehl. Er ist um 20 % gekürzt.
+Der Ausfuhrbeitragsansatz entspricht dem Zollansatz für Weizenkeime zur Teilentfettung für die menschliche Ernährung. Er ist um
+20 % gekürzt.
