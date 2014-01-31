@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "752.100"
 title: "Legge sui trasporti pubblici"
 lang: "it"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/104018/it"
+version: "2014-02-01"
+source: "https://www.lexfind.ch/tolv/104022/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19994"
 format: "pdf"
 ---
@@ -82,8 +82,6 @@ Titolo introdotto dalla L 10.3.1998; in vigore dal 1.5.1998 - BU 1998, 155.
 Art. introdotto dalla L 10.3.1998; in vigore dal 1.5.1998 - BU 1998, 155.
 2
 
-1
-
 2A tal fine riscuote delle tasse comprese tra fr. 250.-- e fr. 1’000.--, che possono essere adeguate
 
 all’evoluzione dell’indice nazionale dei prezzi al consumo.
@@ -158,8 +156,6 @@ Art. modificato dalla L 12.3.1997; in vigore dal 25.4.1997 - BU 1997, 185.
 Art. abrogati dalla L 12.3.1997; in vigore dal 25.4.1997 - BU 1997, 185.
 7
 
-2
-
 Art. 14
 L’offerta di trasporto per le linee ed i servizi d’importanza locale, i cui contenuti sono
 analoghi a quelli indicati dall’art. 9, è coordinata con la rete dei servizi d’importanza cantonale.
@@ -229,8 +225,6 @@ TITOLO IV
 Art. introdotto dalla L 11.5.2004; in vigore dal 2.7.2004 - BU 2004, 271.
 Cpv. introdotto dalla L 25.2.2003; in vigore dal 25.4.2003 - BU 2003, 154.
 
-3
-
 Finanziamento
 CAPITOLO I
 Generalità
@@ -272,15 +266,13 @@ conferisce il diritto ad una proporzionale rappresentanza nei loro Consigli di a
 2Il Consiglio di Stato nomina i rappresentanti dello Stato nei Consigli di amministrazione delle
 imprese di trasporto.
 Competenza
-1Il contributo cantonale è accordato dal Consiglio di Stato, quando si tratta di una spesa
+1...13
 Art. 26
-unica fino a fr. 500’000.-- o di una spesa ricorrente fino a fr. 100’000.- annui e, negli altri casi, dal
-Gran Consiglio.
 2Il contributo comunale è accordato secondo le competenze stabilite dalla Legge organica
 comunale.
 Imprese di trasporto:
 a) obblighi
-13
+14
 1Le imprese di trasporto beneficiarie dei contributi devono adottare tutte le disposizioni
 Art. 27
 necessarie per assicurare un servizio attrattivo per l’utenza ed una sua gestione economica.
@@ -296,15 +288,16 @@ prodotti e le prestazioni finanziarie del Cantone e dei Comuni superino i costi 
 dispone di un eccedente di prodotti. Nella misura in cui essi provengono da linee d’importanza
 cantonale, li mette in riserva per la copertura di futuri disavanzi.
 b) condizioni
+
 11
 
 Art. modificato dalla L 25.2.2003; in vigore dal 25.4.2003 - BU 2003, 154.
 Art. modificato dalla L 25.2.2003; in vigore dal 25.4.2003 - BU 2003, 154.
 13
+Cpv. abrogato dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 16.
+14
 Art. modificato dalla L 25.2.2003; in vigore dal 25.4.2003 - BU 2003, 154.
 12
-
-4
 
 1Le imprese beneficiarie del contributo, in sintonia con l’offerta stabilita, possono essere
 Art. 28
@@ -318,7 +311,7 @@ stabilita.
 CAPITOLO II
 Linee d’importanza cantonale
 Modalità di finanziamento
-14
+15
 1Il Cantone contribuisce al finanziamento dell’offerta di trasporto pubblico per le linee
 Art. 29
 d’importanza cantonale e richiede la partecipazione dei Comuni.
@@ -336,12 +329,12 @@ all’inizio della legislatura.
 sensi del cpv. 5, il contributo versato per il finanziamento dell’offerta di trasporto pubblico.
 Tassi di partecipazione dei Comuni
 a) regola generale
-15
+16
 1Per le prestazioni richieste di cui all’art. 23, cpv. 2, lett. a:
 Art. 30
 a) Tutti i Comuni del Cantone partecipano fino ad un massimo del 25% alla quota netta a carico
 del Cantone, dopo deduzione della partecipazione federale. Il riparto tra i Comuni è calcolato
-16
+17
 sulla base della chiave di riparto fissata per la Comunità tariffale.
 b) I Comuni serviti dalle linee di cui all’art. 29 cpv. 3 partecipano nella misura del 50% al
 finanziamento del costo non coperto lordo.
@@ -358,7 +351,7 @@ immissioni, la migliore sistemazione urbanistica. Nello stabilire il contributo 
 capacità economica dei Comuni stessi.
 Art. 31
 
-17
+18
 
 …
 
@@ -374,19 +367,17 @@ Art. 33
 reciproco interesse, vengono regolati con apposite Convenzioni, che devono in particolare
 specificare le rispettive partecipazioni finanziarie.
 
-14
+15
 
 Art. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 80; precedenti modifiche: BU
 2003, 154; BU 2005, 53.
-15
+16
 Art. modificato dalla L 14.12.2004; in vigore dal 1.1.2005 - BU 2005, 53; precedente modifica: BU
 2003, 154.
-16
-Lett. modificata dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 80.
 17
+Lett. modificata dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 80.
+18
 Art. abrogato dalla L 25.2.2003; in vigore dal 25.4.2003 - BU 2003, 154.
-
-5
 
 2Le Convenzioni sono stipulate dalle Autorità competenti a decidere sul finanziamento secondo
 
@@ -411,15 +402,15 @@ Consiglio di Stato.
 vantaggi particolari ottenuti.
 4Il Regolamento stabilisce le ulteriori condizioni.
 5I privati interessati possono ricorrere contro il suo ammontare al Tribunale cantonale
-18
-amministrativo, nel termine di 30 giorni dall’approvazione dell’offerta da parte del Gran Consiglio.
 19
+amministrativo, nel termine di 30 giorni dall’approvazione dell’offerta da parte del Gran Consiglio.
+20
 
 CAPITOLO V
 Traffico regionale
 Art. 35a
 
-20
+21
 
 …
 
@@ -456,15 +447,13 @@ Convenzione
 Art. 40
 particolare la loro durata, il servizio prestato, le modalità d’esecuzione ed il contributo concesso.
 2La Convenzione è stipulata dal Consiglio di Stato.
-18
+19
 
 Cpv. modificato dalla L 10.5.2006; in vigore dal 14.7.2006 - BU 2006, 233.
 Capitolo introdotto dalla L 10.3.1998; in vigore dal 1.5.1998 - BU 1998, 155.
-20
+21
 Art. abrogato dalla L 14.12.2004; in vigore dal 1.1.2005 - BU 2005, 53; introdotto dalla L 10.3.1998 BU 1998, 155.
-19
-
-6
+20
 
 3A livello comunale la Convenzione è stipulata dal Municipio con la ratifica del suo legislativo.
 
@@ -502,12 +491,10 @@ Entrata in vigore
 1Decorsi i termini per l’esercizio del diritto di referendum la presente legge è pubblicata
 Art. 46
 nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa la data di entrata in vigore.21
+2Il Consiglio di Stato ne fissa la data di entrata in vigore.22
 
 Pubblicata nel BU 1995, 39.
 
-21
+22
 
 Entrata in vigore: 1° marzo 1995 - BU 1995, 39.
-
-7
