@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "921.100"
 title: "Legge cantonale sulle foreste"
 lang: "it"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/103203/it"
+version: "2014-02-01"
+source: "https://www.lexfind.ch/tolv/103205/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19922"
 format: "pdf"
 ---
@@ -66,8 +66,6 @@ limite del bosco a contatto con la zona edificabile e lo riporta nel piano regol
 4Salvo diverse disposizioni dell’autorità di pianificazione, la zona edificabile a contatto con il bosco
 si estende o si riduce in conformità dell’accertamento.
 Dissodamento (art. 4 LFo)
-
-1
 
 1Il Consiglio di Stato decide sulla domanda di dissodamento e ne definisce la
 Art. 5
@@ -138,8 +136,6 @@ entrato in vigore per mancanza dell’approvazione federale - BU 1999, 75.
 Cpv. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 474.
 2
 
-2
-
 Circolazione con veicoli a motore (art. 15 LFo)
 1Sulle strade forestali è ammesso il traffico di veicoli a motore unicamente per scopi
 Art. 13
@@ -200,8 +196,6 @@ senza restrizioni.
 4
 
 Cpv. modificato dalla L 10.10.2005; in vigore dal 1.1.2007 - BU 2006, 435.
-
-3
 
 Nell’allestimento delle necessarie prescrizioni di pianificazione e di gestione, il Cantone terrà conto
 delle esigenze dell’approvvigionamento di legname, di una selvicoltura naturalistica e della
@@ -267,8 +261,6 @@ Art. 28
 
 Titolo modificato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 715.
 
-4
-
 2In
 
 particolare essa è favorita nel settore dell’edilizia pubblica e dell’approvvigionamento
@@ -277,17 +269,16 @@ energetico.
 
 Competenze
 7
-1I sussidi sono concessi sino a fr. 1'000’000.-- dal Consiglio di Stato; per importi
+1…8
 Art. 29
-superiori la competenza è del Gran Consiglio.
 2Il Consiglio di Stato designa nel Regolamento le autorità competenti in materia di prestazioni
 finanziarie e di controllo di qualità.
 3I provvedimenti sussidiabili sono da addebitare al conto degli investimenti, riservati quelli previsti
 dall’art. 27 da addebitare al conto di gestione corrente.
-8
+9
 
 Provvedimenti sussidiabili
-9
+10
 1Nei limiti determinati dalla pianificazione finanziaria e dai crediti stanziati, il Cantone,
 Art. 30
 conformemente al diritto federale, accorda sussidi per i seguenti provvedimenti:
@@ -301,10 +292,10 @@ a) l’accessibilità in bosco;
 b) la gestione dei boschi di svago;
 c) i provvedimenti previsti dal Piano forestale cantonale (misure operative) approvato dal
 Consiglio di Stato.
-10
+11
 
 Fornitori di prestazioni
-11
+12
 Art. 31
 I fornitori di prestazioni beneficiari dei sussidi di cui all’art. 30 sono segnatamente:
 a) i proprietari di bosco;
@@ -313,16 +304,16 @@ c) i Comuni;
 d) i consorzi di costruzione e/o manutenzione;
 e) le aziende, le imprese forestali e le associazioni della filiera bosco-legno.
 Costi riconosciuti
-12
+13
 Art. 31a Il Consiglio di Stato definisce nel Regolamento i costi riconosciuti per il calcolo del
 sussidio.
 Commisurazione del sussidio
-13
+14
 Art. 31b Dal punto di vista finanziario, il sussidio è stabilito tenuto conto segnatamente:
 a) dell’importanza del provvedimento dal profilo dell’interesse pubblico;
 b) della capacità finanziaria del fornitore di prestazioni.
 Ammontare del sussidio
-14
+15
 Art. 31c 1Per i provvedimenti riguardanti la protezione dai pericoli naturali e il bosco di
 protezione, il sussidio complessivo massimo è dell’80% dei costi riconosciuti.
 2Per i provvedimenti riguardanti la costruzione, la gestione e la manutenzione di stazioni
@@ -336,28 +327,28 @@ Nota marginale modificata dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 7
 Art. modificato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 715; precedente modifica: BU
 2006, 528.
 8
-Nota marginale modificata dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 715.
+Cpv. abrogato dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 15.
 9
-Art. modificato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 715.
-10
 Nota marginale modificata dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 715.
-11
+10
 Art. modificato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 715.
+11
+Nota marginale modificata dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 715.
 12
-Art. introdotto dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 715.
+Art. modificato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 715.
 13
 Art. introdotto dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 715.
 14
 Art. introdotto dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 715.
+15
+Art. introdotto dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 715.
 7
-
-5
 
 4In ogni caso il sussidio cantonale (senza partecipazione federale) o la partecipazione cantonale al
 
 sussidio complessivo ammonta al massimo al 60% dei costi riconosciuti.
 Diritto suppletorio
-15
+16
 Art. 31d Per quanto la presente legge non dispone diversamente, è applicabile la Legge sui
 sussidi cantonali del 22 giugno 1994.
 Mutuo di investimento (art. 40 LFo)
@@ -410,13 +401,11 @@ Procedura e competenze
 Art. 39
 2Gli altri reati previsti dalla legge federale sulle foreste e le contravvenzioni al diritto cantonale sono
 perseguiti e giudicati dall’autorità competente in applicazione della legge del 20 aprile 2010 di
-16
+17
 procedura per le contravvenzioni.
-15
+16
 
 Art. introdotto dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 715.
-
-6
 
 3Se
 
@@ -435,16 +424,13 @@ anteriore e al risarcimento del danno cagionato.
 TITOLO VIII
 Rimedi giuridici
 Ricorsi
+18
 1Contro le decisioni rese in applicazione della presente legge è dato ricorso al Consiglio
 Art. 42
-di Stato entro il termine di 15 giorni.
-2Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo
-entro il termine di 15 giorni.
-3La procedura è retta dalla legge di procedura per le cause amministrative del 19 aprile 1966. Se è
-17
+di Stato.
+2Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.
+3La procedura è retta dalla legge sulla procedura amministrativa del 24 settembre 2013. Se è
 prevista una procedura di opposizione, chi non ha fatto opposizione non può interporre ricorso.
-18
-4…
 TITOLO IX
 Disposizioni finali e transitorie
 Applicazione diretta (art. 50 cpv. 1 LFo)
@@ -464,17 +450,14 @@ pubblicata, unitamente al suo allegato, nel Bollettino ufficiale delle leggi e d
 Cantone Ticino.
 2Il Consiglio di Stato ne fissa la data dell’entrata in vigore.19
 
-Pubblicato nel BU 1999, 67.
+Pubblicata nel BU 1999, 67.
 
-16
+17
 
 Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 261.
-Cpv. modificato dalla L 10.10.2005; in vigore dal 1.1.2007 - BU 2006, 435.
-18
-Cpv. abrogato dalla L 10.10.2005; in vigore dal 1.1.2007 - BU 2006, 435.
+Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 478 e 482; precedente modifica:
+BU 2006, 435.
 19
 Entrata in vigore: 1° marzo 1999 - BU 1999, 75.
 Approvazione federale: 23 marzo 1999 - BU 2003, 2.
-17
-
-7
+18
