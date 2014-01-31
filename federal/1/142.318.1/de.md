@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/597"
 title: "Verordnung vom 4. September 2013 über die Durchführung von Testphasen zu den Beschleunigungsmassnahmen im Asylbereich (Testphasenverordnung, TestV)"
 short: "TestV"
 lang: "de"
-version: "2013-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/597/20131001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-597-20131001-de-pdf-a.pdf"
+version: "2014-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/597/20140201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-597-20140201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die Durchführung von Testphasen
 zu den Beschleunigungsmassnahmen im Asylbereich
 (Testphasenverordnung, TestV)
-vom 4. September 2013 (Stand am 1. Oktober 2013)
+vom 4. September 2013 (Stand am 1. Februar 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 112b Absatz 2 des Asylgesetzes vom 26. Juni 19981 (AsylG),
@@ -111,8 +111,7 @@ die Wirksamkeit und die Wirtschaftlichkeit der finanziellen und personellen
 Aufwendungen.
 
 3 Die Evaluation erfolgt laufend und deren Ergebnisse können in Zwischenberichten
-festgehalten werden. Ein Schlussbericht muss spätestens fünf Monate nach
-Abschluss der Testphasen vorliegen.
+festgehalten werden. Ein Schlussbericht muss spätestens fünf Monate nach Abschluss der Testphasen vorliegen.
 4 Das EJPD informiert die Bundesversammlung über die Ergebnisse der Testphasen.
 
 2. Kapitel: Zentren des Bundes
@@ -205,8 +204,7 @@ d.
 
 Migration
 
-trifft die notwendigen Sicherheitsvorkehrungen, um einen geordneten
-Betrieb sicher zu stellen.
+trifft die notwendigen Sicherheitsvorkehrungen, um einen geordneten Betrieb sicher zu stellen.
 
 3 Der Standortkanton oder die Standortgemeinde kann die Aufgaben nach Absatz 2
 
@@ -251,14 +249,7 @@ keine zugewiesene Rechtsvertretung, so erfolgt die Zustellung an die
 asylsuchende Person. Einer von der asylsuchenden Person bevollmächtigten Person
 wird die Zustellung unverzüglich bekannt gegeben. Ist die asylsuchende Person
 untergetaucht, erfolgt die Zustellung nach Artikel 12 AsylG.
-Art. 14
 
-Verfahrenssprache
-(abweichend von Art. 16 Abs. 2 AsylG)
-
-1 Eingaben von Asylsuchenden im Zentrum des Bundes sind in der Amtssprache des
-
-Standortkantons einzureichen.
 3
 
 4
@@ -267,8 +258,16 @@ SR 142.311
 
 Testphasenverordnung
 
+Art. 14
+
 142.318.1
 
+Verfahrenssprache
+(abweichend von Art. 16 Abs. 2 und 3 AsylG)4
+
+1 Eingaben von Asylsuchenden im Zentrum des Bundes sind in der Amtssprache des
+
+Standortkantons einzureichen.
 2 Das BFM eröffnet Verfügungen im Zentrum des Bundes in der Amtssprache des
 
 Standortkantons.
@@ -282,27 +281,15 @@ einer anderen Amtssprache mächtig ist;
 b.
 
 dies unter Berücksichtigung der Gesuchseingänge oder der Personalsituation
-vorübergehend für eine effiziente und fristgerechte Gesuchserledigung
-erforderlich ist.
+vorübergehend für eine effiziente und fristgerechte Gesuchserledigung erforderlich ist.
 
-Art. 15
-
-Besondere Verfahrensbestimmungen
-(abweichend von Art. 26 Abs. 2bis AsylG)
-
-1 Bestehen Hinweise, dass eine angeblich minderjährige asylsuchende Person das
-
-Mündigkeitsalter bereits erreicht hat, so kann das BFM ein Altersgutachten veranlassen.
-2 Bei der Eröffnung eines Entscheides nach den Artikeln 32–35a und 38–41 AsylG
-
-stellt das BFM der asylsuchenden Person oder der bevollmächtigten Person gleichzeitig die Verfahrensakten zu, wenn der Vollzug der Wegweisung angeordnet
-wurde.
+Art. 155
 
 2. Abschnitt: Erstinstanzliches Verfahren
 Art. 16
 
 Vorbereitungsphase
-(abweichend von Art. 26 AsylG)
+(abweichend von Art. 25a und 26 AsylG)6
 
 1 Nach der Zuweisung in das Zentrum des Bundes beginnt die Vorbereitungsphase.
 
@@ -311,9 +298,8 @@ höchstens 21 Tage.
 2 In der Vorbereitungsphase erhebt das BFM die Personalien und erstellt in der
 
 Regel Fingerabdruckbogen und Fotografien. Es kann weitere biometrische Daten
-erheben, Altersgutachten nach Artikel 15 Absatz 1 erstellen, Beweismittel sowie
-Reise- und Identitätspapiere überprüfen und herkunfts- sowie identitätsspezifische
-Abklärungen treffen.
+erheben, Altersgutachten nach Artikel 17 Absatz 3bis AsylG erstellen, Beweismittel
+sowie Reise- und Identitätspapiere überprüfen und herkunfts- sowie identitätsspezifische Abklärungen treffen.7
 3 Das BFM kann die Asylsuchenden zu ihrer Identität, zum Reiseweg und summa-
 
 risch zu den Gründen befragen, warum sie ihr Land verlassen haben. Es klärt mit der
@@ -321,10 +307,20 @@ asylsuchenden Person ab, ob ein Asylgesuch nach dem AsylG vorliegt und dieses
 hinreichend begründbar ist. Sollte dies nicht der Fall sein und zieht die asylsuchende
 Person ihr Gesuch zurück, so wird dieses formlos abgeschrieben und die Rückreise
 eingeleitet.
-4 Der Abgleich der Daten nach Artikel 102abis Absätze 2 und 3 AsylG sowie die
-Anfrage zur Aufnahme oder Wiederaufnahme an den zuständigen durch eines der
-Dublin-Assoziierungsabkommen gebundenen Staat (Dublin-Staat) werden während
-der Vorbereitungsphase vorgenommen.
+
+4
+5
+6
+7
+
+Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 1. Febr. 2014
+(AS 2013 5363).
+Aufgehoben durch Ziff. I der V vom 13. Dez. 2013, mit Wirkung seit 1. Febr. 2014
+(AS 2013 5363).
+Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 1. Febr. 2014
+(AS 2013 5363).
+Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 1. Febr. 2014
+(AS 2013 5363).
 
 5
 
@@ -332,6 +328,11 @@ der Vorbereitungsphase vorgenommen.
 
 Migration
 
+4 Der Abgleich der Daten nach Artikel 102abis Absätze 2 und 3 AsylG sowie die
+
+Anfrage zur Aufnahme oder Wiederaufnahme an den zuständigen durch eines der
+Dublin-Assoziierungsabkommen gebundenen Staat (Dublin-Staat) werden während
+der Vorbereitungsphase vorgenommen.
 5 Das BFM kann Dritte mit Aufgaben nach Absatz 2 beauftragen. Die beauftragten
 
 Dritten unterstehen der gleichen Schweigepflicht wie das Bundespersonal.
@@ -394,17 +395,14 @@ Artikel 17 Absatz 2 Buchstaben d–h.
 3 Nichteintretensentscheide im Dublin-Verfahren sind innerhalb von höchstens drei
 
 Arbeitstagen zu eröffnen, nachdem der angefragte Dublin-Staat dem Ersuchen um
-Überstellung nach den Artikeln 19 und 20 der Verordnung (EG) Nr. 343/20034
+Überstellung nach den Artikeln 19 und 20 der Verordnung (EG) Nr. 343/20038
 zugestimmt hat.
-
-4
+8
 
 6
 
-Verordnung (EG) Nr. 343/2003 des Rates vom 18. Febr. 2003 zur Festlegung der
-Kriterien und Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines
-von einem Drittstaatsangehörigen in einem Mitgliedstaat gestellten Asylantrags zuständig
-ist; ABl. L 50 vom 25.2.2003, S. 1.
+Verordnung (EG) Nr. 343/2003 des Rates vom 18. Febr. 2003 zur Festlegung der Kriterien und Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines von einem Drittstaatsangehörigen in einem Mitgliedstaat gestellten Asylantrags zuständig ist;
+ABl. L 50 vom 25.2.2003, S. 1.
 
 Testphasenverordnung
 
@@ -418,10 +416,9 @@ Verfahren ausserhalb der Testphasen
 
 lichen Gehörs fest, dass ein erstinstanzlicher Asylentscheid nicht im beschleunigten
 Verfahren getroffen werden kann, so erfolgt der Wechsel in das Verfahren ausserhalb der Testphasen und die Verteilung auf die Kantone.
-2 Der Wechsel in das Verfahren ausserhalb der Testphasen erfolgt namentlich dann,
+2 Der Wechsel in das Verfahren ausserhalb der Testphasen erfolgt insbesondere
 
-wenn weitere Abklärungen nach Artikel 41 AsylG erforderlich sind oder wenn das
-BFM eine Priorisierung der Gesuchsbehandlung beschlossen hat.
+dann, wenn weitere Abklärungen erforderlich sind oder wenn das BFM eine Gesuchsbehandlung nach Artikel 37b AsylG beschlossen hat.9
 Art. 20
 
 Vertretung der Hilfswerke während den Testphasen
@@ -437,7 +434,7 @@ gemäss Verteilschlüssel
 
 1 Dem Standortkanton des Zentrums des Bundes werden die Unterbringungsplätze
 
-an seinen Anteil gemäss dem Verteilschlüssel nach Artikel 21 Absatz 1 AsylV 15
+an seinen Anteil gemäss dem Verteilschlüssel nach Artikel 21 Absatz 1 AsylV 110
 angerechnet. Im Übrigen gelten die zwischen den Kantonen getroffenen Vereinbarungen über die Anrechnung der Unterbringungsplätze der Zentren des Bundes.
 2 Personen, bei denen nach einer Ablehnung des Asylgesuchs in der Testphase der
 
@@ -462,9 +459,11 @@ wird, haben Anspruch auf unentgeltliche Beratung und Rechtsvertretung.
 2 Das BFM beauftragt einen oder mehrere Leistungserbringer mit der Erfüllung der
 
 Aufgaben nach Absatz 1.
+9
+10
 
-5
-
+Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 1. Febr. 2014
+(AS 2013 5363).
 SR 142.311
 
 7
@@ -652,7 +651,7 @@ Testphasenverordnung
 142.318.1
 
 sen ergangen ist. Das Verfahren richtet sich sinngemäss nach Artikel 30 Absätze 3–5
-der Asylverordnung 2 vom 11. August 19996 über Finanzierungsfragen (AsylV 2).
+der Asylverordnung 2 vom 11. August 199911 über Finanzierungsfragen (AsylV 2).
 2 Das EJPD passt die Höhe der Nothilfepauschale für den Standortkanton aufgrund
 
 der Ergebnisse nach Absatz 1 an.
@@ -690,19 +689,18 @@ Art. 36
 
 Zusätzliche finanzielle Hilfe
 
-1 Im Rahmen der individuellen Rückkehrhilfe gemäss Artikel 74 AsylV 27 kann das
+1 Im Rahmen der individuellen Rückkehrhilfe gemäss Artikel 74 AsylV 212 kann das
 
 BFM Personen in den Testphasen eine zusätzliche finanzielle Hilfe gewähren.
 2 Die zusätzliche finanzielle Hilfe beträgt:
 
-6
-7
+11
+12
 
 a.
 
 höchstens 2000 Franken pro Person, wenn diese das Asylgesuch vor der
-Erstbefragung in der Vorbereitungsphase gemäss Artikel 16 Absatz 3
-zurückzieht und während der Vorbereitungsphase ausreist;
+Erstbefragung in der Vorbereitungsphase gemäss Artikel 16 Absatz 3 zurückzieht und während der Vorbereitungsphase ausreist;
 
 b.
 
@@ -754,7 +752,7 @@ Haftanordnung
 
 1 Für Personen, welche sich in Zentren des Bundes aufhalten, ist für die Anordnung
 
-der Vorbereitungshaft (Art. 75 AuG8) der Standortkanton zuständig.
+der Vorbereitungshaft (Art. 75 AuG13) der Standortkanton zuständig.
 2 Wurde der Wegweisungsentscheid in einem Zentrum des Bundes eröffnet und ist
 
 der Vollzug der Wegweisung absehbar, so kann der Standortkanton die betroffene
@@ -765,12 +763,12 @@ Beteiligung an den Haftkosten
 
 Das BFM schliesst mit den Justiz- und Sicherheitsbehörden des Standortkantons
 eine Verwaltungsvereinbarung ab über den Vollzug der Festhaltung nach Artikel 73
-und der Haft nach den Artikeln 75–78 AuG9 für Personen, welche sich in einem
+und der Haft nach den Artikeln 75–78 AuG14 für Personen, welche sich in einem
 Zentrum des Bundes aufhalten. Die Höhe der Pauschale richtet sich nach Artikel 15
-der Verordnung vom 11. August 199910 über den Vollzug der Weg- und Ausweisung von ausländischen Personen.
-8
-9
-10
+der Verordnung vom 11. August 199915 über den Vollzug der Weg- und Ausweisung von ausländischen Personen.
+13
+14
+15
 
 12
 
@@ -784,8 +782,17 @@ Testphasenverordnung
 
 8. Kapitel: Schlussbestimmung
 Art. 41
-Diese Verordnung tritt am 1. Oktober 2013 in Kraft und gilt bis zum 28. September
-2015.
+1 Diese Verordnung tritt am 1. Oktober 2013 in Kraft und gilt bis zum 28. Septem-
+
+ber 2015.
+2 Die Änderung vom 13. Dezember 2013 tritt am 1. Februar 2014 in Kraft und gilt
+
+bis zum 28. September 2015.16
+
+16
+
+Eingefügt durch Ziff. I der V vom 13. Dez. 2013, in Kraft seit 1. Febr. 2014
+(AS 2013 5363).
 
 13
 
