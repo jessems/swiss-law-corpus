@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/357"
 title: "Ordonnance du 11 août 1999 sur l'exécution du renvoi et de l'expulsion d'étrangers (OERE)"
 short: "OERE"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-357-20130101-fr-pdf-a.pdf"
+version: "2014-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20140201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-357-20140201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’exécution du renvoi et de l’expulsion d’étrangers
 (OERE)
-du 11 août 1999 (Etat le 1er janvier 2013)
+du 11 août 1999 (Etat le 1er février 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 124 de la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)1,
@@ -76,7 +76,7 @@ Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1e
 
 142.281
 
-Droit de cité. Etablissement. Séjour
+Migration
 
 gers frappés d’une décision de renvoi ou d’expulsion, pour autant que d’autres
 dispositions n’aient pas été prises dans le cadre d’un accord de réadmission ou après
@@ -111,16 +111,18 @@ Conventions avec des autorités étrangères
 
 Jusqu’à la conclusion d’une convention sur la réadmission et le transit des personnes
 qui se trouvent en situation irrégulière en Suisse au sens de l’art. 100, al. 2, let. b,
-LEtr, le Département fédéral de justice et police peut, en accord avec le Département
-fédéral des affaires étrangères (DFAE), conclure avec des autorités étrangères des
-conventions réglant, d’une part, les questions organisationnelles relatives au retour
-des étrangers dans leur pays d’origine, d’autre part, l’aide au retour et à la réintégration.
+LEtr, le Département fédéral de justice et police (DFJP)15 peut, en accord avec le
+Département fédéral des affaires étrangères (DFAE), conclure avec des autorités
+étrangères des conventions réglant, d’une part, les questions organisationnelles
+relatives au retour des étrangers dans leur pays d’origine, d’autre part, l’aide au
+retour et à la réintégration.
 
 11
 12
 13
 
 14
+15
 
 2
 
@@ -128,21 +130,22 @@ Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1
 (RO 2006 927).
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5567).
-Nouvelle teneur selon le ch. I 2 de l’O du 8 nov. 2006 sur la modification d’ordonnances
-liée à l’entrée en vigueur partielle des modifications du 16 déc. 2005 de la loi sur l’asile,
-de la LF sur l’assurance-maladie et de la LF sur l’assurance-vieillesse et survivants,
-en vigueur depuis le 1er janv. 2007 (RO 2006 4739).
+Nouvelle teneur selon le ch. I 2 de l’O du 8 nov. 2006 sur la mod. d’O liée à l’entrée en
+vigueur partielle des mod. du 16 déc. 2005 de la LF sur l’asile, de la LF sur l’assurancemaladie et de la LF sur l’assurance-vieillesse et survivants, en vigueur depuis le
+1er janv. 2007 (RO 2006 4739).
 Introduit par le ch. I de l’O du 1er mars 2006 (RO 2006 927). Nouvelle teneur selon le
 ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5567).
+Nouvelle expression selon le ch. I de l’O du 26 mars 2014, en vigueur depuis le
+1er fév. 2014 (RO 2014 865). Il a été tenu compte de cette mod. dans tout le texte.
 
-Exécution du renvoi et de l’expulsion des étrangers
+Exécution du renvoi et expulsion d’étrangers. O
 
-Art. 515
+Art. 516
 
 142.281
 
 Organisation des départs
-(art. 71, let. b, LEtr)16
+(art. 71, let. b, LEtr)17
 
 1 Pour organiser les départs, l’ODM peut collaborer avec le Service Voyages et
 
@@ -155,10 +158,10 @@ billets et de fixer les itinéraires.
 
 internationaux à destination des Etats d’origine ou de provenance des étrangers
 frappés d’une décision de renvoi ou d’expulsion. Il assure, en même temps, la coordination entre les cantons concernés.
-Art. 617
+Art. 618
 
 Collaboration avec le DFAE
-(art. 71, let. c, LEtr)18
+(art. 71, let. c, LEtr)19
 
 1 L’ODM entretient avec le DFAE et les organisations internationales un échange
 
@@ -180,7 +183,7 @@ la sécurité des escortes officielles.
 peut demander au DFAE d’intervenir directement auprès des Etats
 d’origine ou de provenance des étrangers frappés d’une décision de renvoi ou
 d’expulsion, ou encore auprès des représentations diplomatiques ou consulaires.
-Art. 719
+Art. 720
 
 Documentation sur l’exécution des renvois et perfectionnement
 
@@ -195,11 +198,11 @@ d’informations permanent sur les questions relevant de l’exécution des renv
 expulsions et organise notamment des cours de perfectionnement et des séances
 d’information.
 
-15
 16
 17
 18
 19
+20
 
 Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
 (RO 2006 927).
@@ -215,9 +218,9 @@ Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1
 3
 
 142.281
-Art. 820
+Art. 821
 
-Droit de cité. Etablissement. Séjour
+Migration
 
 Entraide administrative des cantons
 
@@ -253,7 +256,7 @@ les cantons ne fournissent pas l’entraide administrative requise;
 
 c.
 
-les autorités n’ont pas connaissance du séjour de l’étranger.21
+les autorités n’ont pas connaissance du séjour de l’étranger.22
 
 2 Un renvoi ou une expulsion ne peuvent techniquement pas être exécutés, en parti-
 
@@ -261,18 +264,18 @@ culier lorsqu’il n’est pas possible d’obtenir les documents de voyage ou d
 le départ, alors que la personne tenue de partir a collaboré conformément à ses obligations.
 Art. 11
 
-Service aéroportuaire et prestations dans les aéroports22
+Service aéroportuaire et prestations dans les aéroports23
 
 1 L’ODM gère un service aéroportuaire auquel sont attribuées notamment les tâches
 
-suivantes:23
-a.24 la coordination de l’escorte de sécurité en cas d’exécution forcée d’une décision de renvoi ou d’expulsion par voie aérienne;
+suivantes:24
+a.25 la coordination de l’escorte de sécurité en cas d’exécution forcée d’une décision de renvoi ou d’expulsion par voie aérienne;
 
-20
 21
 22
 23
 24
+25
 
 4
 
@@ -287,7 +290,7 @@ Nouvelle teneur selon le ch. I de l’O du 3 juil. 2001, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 3 juil. 2001, en vigueur depuis le 1er août 2001
 (RO 2001 1748).
 
-Exécution du renvoi et de l’expulsion des étrangers
+Exécution du renvoi et expulsion d’étrangers. O
 
 142.281
 
@@ -306,7 +309,7 @@ les autorités compétentes des cantons sur le territoire desquels se trouve un 
 international ou avec des tiers. Ce service comprend notamment l’accueil de personnes à l’aéroport et le transport sous escorte policière de personnes à embarquer. Les
 prestations de service dispensées par les autorités compétentes à l’aéroport ou par
 des tiers sur mandat de l’ODM font l’objet d’un décompte remis directement aux
-autorités ou aux tiers concernés.25
+autorités ou aux tiers concernés.26
 3 La Confédération verse les forfaits par personne suivants pour l’accueil de person-
 
 nes à l’aéroport et le transport sous escorte policière de personnes à embarquer:
@@ -317,7 +320,7 @@ a.
 b.
 
 1700 francs pour les vols spéciaux à destination d’Etats tiers ou d’Etats de
-provenance.26
+provenance.27
 
 4 L’ODM assure l’accompagnement médical:
 
@@ -330,9 +333,9 @@ liés au rapatriement des personnes relevant de la législation sur les étrange
 b.
 
 sur les vols de ligne pour les catégories de personnes énumérées à l’art. 92,
-al. 2, LAsi, pour autant qu’il soit nécessaire.27
+al. 2, LAsi, pour autant qu’il soit nécessaire.28
 
-Art. 1228
+Art. 1229
 
 Traitement des données
 
@@ -341,10 +344,10 @@ Traitement des données
 et des expulsions et d’établir des statistiques, l’ODM exploite un système informatique (AURORA).
 2 Sont traitées à cette fin, les données relatives:
 
-25
 26
 27
 28
+29
 
 a.
 
@@ -378,7 +381,7 @@ Nouvelle teneur selon le ch. I de l’O du 3 juil. 2001, en vigueur depuis le 1e
 
 142.281
 
-Droit de cité. Etablissement. Séjour
+Migration
 
 f.
 
@@ -429,36 +432,45 @@ tents pour traiter des demandes de réadmission en vertu d’accords bilatéraux
 2 La contribution fédérale est forfaitaire. L’ODM fixe, dans le cadre d’un mandat de
 
 prestations, le montant de l’indemnité forfaitaire sur la base des dépenses administratives occasionnées par le traitement des demandes de réadmission; il fixe également les modalités de versement et la procédure de décompte.
-Art. 1529
+Art. 1530
 
-Participation aux frais de détention
-(art. 82 LEtr)
+Participation aux frais d’exploitation
+(art. 82, al. 2, LEtr)
 
-1 En cas de détention ordonnée conformément aux art. 75 à 78 LEtr, un montant
+1 En cas de rétention au sens de l’art. 73 LEtr ou de détention ordonnée conformé-
 
-forfaitaire de 140 francs par jour, calculé sur la base de l’indice suisse des prix à la
-consommation au 31 octobre 2007, est versé à partir d’une durée de détention de
-douze heures. L’ODM adapte le forfait à cet indice à la fin de l’année civile.
-2 L’ODM peut conclure avec les autorités cantonales compétentes en matière de
+ment aux art. 75 à 78 LEtr, un montant forfaitaire de 200 francs par jour est versé au
+canton concerné à partir d’une durée de rétention ou de détention de douze heures.
+2 Pour les établissements de détention financés totalement ou partiellement par la
 
-justice et de sécurité des accords administratifs sur l’exécution de la détention aux
-termes de l’art. 76, al. 1, let. b, ch. 5, LEtr. Les modalités d’indemnisation sont
-réglementées à l’al. 1.
+Confédération, ce montant est réduit proportionnellement à la part d’amortissement.
+Le DFJP règle les modalités de la procédure en accord avec le Département fédéral
+des finances.
+3 L’ODM observe l’évolution des coûts d’exploitation au niveau suisse. A cette fin,
 
-29
+les cantons lui transmettent les bases nécessaires concernant la composition des
+coûts d’exploitation.
+
+30
 
 6
 
-Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5567).
+Nouvelle teneur selon le ch. I de l’O du 26 mars 2014, en vigueur depuis le 1er fév. 2014
+(RO 2014 865).
 
-Exécution du renvoi et de l’expulsion des étrangers
+Exécution du renvoi et expulsion d’étrangers. O
 
 142.281
 
-Section 1a30
-Saisie des données dans le domaine des mesures de contrainte31
-Art. 15a32
+4 L’ODM peut conclure avec les autorités cantonales compétentes en matière de
+
+justice et de sécurité des accords administratifs sur la mise à disposition de places de
+détention en faveur de la Confédération pour l’exécution de la détention selon
+l’art. 76, al. 1, let. b, ch. 5, LEtr.
+
+Section 1a31
+Saisie des données dans le domaine des mesures de contrainte32
+Art. 15a33
 1 Les autorités cantonales compétentes en matière d’étrangers transmettent à l’ODM
 
 les données suivantes concernant les détentions ordonnées conformément aux art. 73
@@ -489,30 +501,17 @@ la nature des détentions.
 
 2 Pour les mineurs, elles indiquent en outre si une représentation légale a été insti-
 
-tuée et si des mesures de protection de l’enfant ont été prises.33
-Art. 15b à 15d34
-Art. 15e35
+tuée et si des mesures de protection de l’enfant ont été prises.34
+Art. 15b à 15d35
+Art. 15e36
 
-Section 1b36 Contrôle du renvoi ou de l’expulsion par voie aérienne
-Art. 15f
-
-Etendue des contrôles
-(art. 71a, al. 1, LEtr)
-
-1 Le contrôle du renvoi ou de l’expulsion par voie aérienne porte sur les phases
-suivantes:
-
-a.
-30
 31
 32
 33
 34
 35
-
 36
 
-la conduite de la personne concernée à l’aéroport;
 Introduite par le ch. I de l’O du 24 mars 2004, en vigueur depuis le 1er avril 2004
 (RO 2004 1649). Voir aussi les disp. fin. de cette mod., à la fin du texte.
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
@@ -522,19 +521,29 @@ Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1e
 Introduit par le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 6949).
 Abrogés par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5567).
-Introduit par le ch. I 2 de l’O du 8 nov. 2006 sur la modification d’ordonnances liée à
-l’entrée en vigueur des modifications du 16 déc. 2005 de la loi sur l’asile, de la LF sur
-l’assurance-maladie et de la LF sur l’assurance-vieillesse et survivants, en vigueur depuis
-le 1er janv. 2007 (RO 2006 4739). Abrogé par le ch. I de l’O du 24 oct. 2007, avec effet
-au 1er janv. 2008 (RO 2007 5567, 2008 421).
-Introduite par le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5769).
+Introduit par le ch. I 2 de l’O du 8 nov. 2006 sur la mod. d’O liée à l’entrée en vigueur des
+mod. du 16 déc. 2005 de la LF sur l’asile, de la LF sur l’assurance-maladie et de la LF sur
+l’assurance-vieillesse et survivants (RO 2006 4739). Abrogé par le ch. I de l’O du
+24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5567, 2008 421).
 
 7
 
 142.281
 
-Droit de cité. Etablissement. Séjour
+Migration
+
+Section 1b37 Contrôle du renvoi ou de l’expulsion par voie aérienne
+Art. 15f
+
+Etendue des contrôles
+(art. 71a, al. 1, LEtr)
+
+1 Le contrôle du renvoi ou de l’expulsion par voie aérienne porte sur les phases
+
+suivantes:
+a.
+
+la conduite de la personne concernée à l’aéroport;
 
 b.
 
@@ -580,9 +589,15 @@ b.
 
 c.
 
-rédigent un rapport d’activité et de gestion annuel à l’attention du Département fédéral de justice et police et de la Conférence des directrices et directeurs des départements cantonaux de justice et police.
+rédigent un rapport d’activité et de gestion annuel à l’attention du DFJP et de
+la Conférence des directrices et directeurs des départements cantonaux de
+justice et police.
 
 2 Ils peuvent:
+
+37
+
+8
 
 a.
 
@@ -594,7 +609,14 @@ b.
 adresser, pendant le renvoi ou l’expulsion, leurs réclamations et observations
 au chef d’équipe responsable;
 
+Introduite par le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5769).
+
+Exécution du renvoi et expulsion d’étrangers. O
+
 Art. 15i
+
+142.281
 
 Indemnisation des frais
 (art. 71a LEtr)
@@ -604,23 +626,161 @@ Indemnisation des frais
 ou de l’expulsion.
 2 L’indemnisation est forfaitaire.
 
-8
+Section 1c38
+Participation de la Confédération aux coûts de construction et
+d’aménagement d’établissements de détention cantonaux
+Art. 15j
 
-Exécution du renvoi et de l’expulsion des étrangers
+Conditions de la participation financière de la Confédération
+(art. 82, al. 1, LEtr)
+
+La Confédération subventionne, dans les limites des crédits ouverts, la construction,
+l’agrandissement, la transformation et l’aménagement d’établissements de détention
+cantonaux lorsque les conditions suivantes sont remplies:
+
+38
+39
+
+a.
+
+l’établissement de détention est exclusivement destiné à l’exécution de la
+détention en phase préparatoire, de la détention en vue du renvoi ou de
+l’expulsion, de la détention pour insoumission et de la rétention;
+
+b.
+
+l’établissement est mis à la disposition de plusieurs cantons et de la Confédération en vue de garantir l’exécution du renvoi; cette condition peut
+notamment être abandonnée lorsque la situation géographique de l’établissement en rend l’accès plus difficile;
+
+c.
+
+l’établissement de détention dispose de suffisamment de locaux pour permettre des activités de loisirs, offrir des possibilités de travail, assurer un
+encadrement médical et favoriser les contacts sociaux;
+
+d.
+
+les personnes particulièrement vulnérables, notamment les mineurs non
+accompagnés et les familles avec enfants, sont hébergés dans des locaux
+séparés de ceux des autres détenus;
+
+e.
+
+les détenus disposent de suffisamment de possibilités de se mouvoir à
+l’intérieur de l’établissement de détention, sans que l’exécution du renvoi, le
+bon fonctionnement de l’établissement et le respect des prescriptions de
+sécurité ne soient compromis;
+
+f.
+
+les conditions visées à l’art. 3, al. 1, let. a à e, de la loi fédérale du 5 octobre
+1984 sur les prestations de la Confédération dans le domaine de l’exécution
+des peines et des mesures (LPPM)39 sont remplies par analogie.
+
+Introduite par le ch. I de l’O du 26 mars 2014, en vigueur depuis le 1er fév. 2014
+(RO 2014 865).
+RS 341
+
+9
+
+142.281
+Art. 15k
+
+Migration
+
+Montant des subventions
+(art. 82, al. 1, LEtr)
+
+1 La
+
+subvention fédérale s’élève, au plus, à 35 % des frais de construction et
+d’aménagement reconnus si l’établissement de détention construit, agrandi ou transformé dispose de 20 places de détention au moins.
+
+2 Elle s’élève, au plus, à 60 % des frais de construction et d’aménagement reconnus
+
+si l’établissement de détention construit, agrandi ou transformé dispose de 50 places
+de détention au moins.
+3 La Confédération prend en charge jusqu’à 100 % des frais de construction et
+
+d’aménagement reconnus si l’établissement de détention construit, agrandi ou transformé dispose de 50 places de détention au moins et qu’il est essentiellement destiné
+à garantir l’exécution des renvois dans le domaine de l’asile directement à partir des
+logements de la Confédération.
+Art. 15l
+
+Méthode de calcul
+
+1 La Confédération calcule ses contributions aux frais reconnus de construction,
+
+d’agrandissement ou de transformation selon la méthode du forfait par place (art. 4,
+al. 2, LPPM40).
+2 Le DFJP fixe les bases de calcul et un forfait par place de détention administrative.
+
+Art. 15m
+
+Subventions de construction
+
+S’appliquent par analogie aux subventions de construction les art. 12, al. 2 (Méthode
+de calcul), 13 (Frais de construction reconnus), 15 (Fixation des forfaits et des
+suppléments; adaptation à l’évolution des prix et au renchérissement), 19, al. 2 à 4,
+(Forfait par place), 20 (Suppléments pour la sécurité) et 20b (Suppléments pour les
+aménagements extérieurs et l’équipement mobile en cas de nouvelles constructions
+et de transformations) de l’ordonnance du 21 novembre 2007 sur les prestations de
+la Confédération dans le domaine de l’exécution des peines et des mesures
+(OPPM)41.
+Art. 15n
+
+Annonce de changements d’affectation et restitution de subventions
+(art. 82, al. 1, LEtr)
+
+1 Tout changement d’affectation de l’établissement soutenu doit être annoncé sans
+
+délai à l’Office fédéral de la justice (OFJ).
+2 L’art. 12, al. 1 et 2, LPPM42 s’applique par analogie à la restitution de subventions.
+3 L’OFJ peut réduire le montant de la restitution ou renoncer à une restitution:
+
+a.
+
+40
+41
+42
+
+10
+
+lorsque le changement d’affectation est de courte durée;
+
+RS 341
+RS 341.1
+RS 341
+
+Exécution du renvoi et expulsion d’étrangers. O
+
+b.
+
+142.281
+
+lorsque l’établissement sert à exécuter d’autres types de détention ou à accomplir des tâches d’exécution relevant du droit fédéral.
+
+Art. 15o
+
+Organisation et procédure
+(art. 82, al. 1, LEtr)
+
+1 Avant de rendre sa décision en matière de subventions, l’OFJ consulte l’ODM sur
+
+les besoins de nouvelles places de détention et sur l’emplacement de la construction
+prévue.
+2 Au surplus, la procédure est régie, par analogie, par les art. 25 à 33 OPPM43.
 
 Section 2
 
 Admission provisoire
 
-Art. 1637
+Art. 1644
 
 Compétence
 
-142.281
-
 L’ODM décide de l’admission provisoire; il exécute lui-même sa décision, pour
 autant que la LEtr n’en attribue pas la compétence aux cantons.
-Art. 1738
+Art. 1745
 
 Demande d’admission provisoire
 
@@ -632,15 +792,35 @@ renvoi est impossible.
 
 toutes les démarches nécessaires à l’exécution du renvoi. Si, par son comportement,
 l’intéressé entrave cette exécution, il n’est pas admis à titre provisoire.
-Art. 1839
+Art. 1846
 
 Réfugiés admis à titre provisoire
 
 Le statut juridique de réfugié admis à titre provisoire et l’aide sociale généralement
 octroyée à cette catégorie de personnes sont régis par les mêmes dispositions que
 celles applicables aux réfugiés auxquels la Suisse a accordé l’asile.
-Art. 1940
-Art. 2041
+
+43
+44
+45
+46
+
+RS 341.1
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5567).
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5567).
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5567).
+
+11
+
+142.281
+
+Migration
+
+Art. 1947
+Art. 2048
 
 Pièces d’identité
 
@@ -648,38 +828,11 @@ Pièces d’identité
 
 documents de voyage auprès de l’ODM, de même que les pièces d’identité étrangères qu’ils possèdent éventuellement.
 1bis Si une personne admise à titre provisoire ne dépose pas ses documents de voyage, l’ODM peut les confisquer. Les documents de voyage qui n’ont pas été déposés
-sont considérés comme étant perdus et inscrits au RIPOL.42
+sont considérés comme étant perdus et inscrits au RIPOL.49
 2 Les autorités cantonales délivrent à l’intéressé, conformément à la décision prise
 
 par l’ODM, un livret pour étrangers F, d’une validité limitée à un an au maximum et
 pouvant être prorogé d’autant. Ce document tient lieu de pièce d’identité à l’égard de
-
-37
-38
-39
-40
-41
-42
-
-Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5567).
-Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5567).
-Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5567).
-Abrogé par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5567).
-Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5567).
-Nouvelle teneur selon le ch. I 4 de l’O du 15 oct. 2008 sur les adaptations découlant de
-la loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur
-depuis le 5 déc. 2008 (RO 2008 4943).
-
-9
-
-142.281
-
-Droit de cité. Etablissement. Séjour
-
 toutes les autorités fédérales et cantonales. Toutefois, il ne fait qu’entériner le statut
 juridique du titulaire et n’habilite pas ce dernier à franchir la frontière.
 3 Dans le livret F sont mentionnés le lieu de séjour et éventuellement l’autorisation
@@ -702,47 +855,45 @@ Répartition entre les cantons
 Sont applicables, pour la répartition entre les cantons des personnes admises à titre
 provisoire et pour les changements de canton de cette catégorie de personnes, les
 dispositions prévues aux art. 21 et 22 de l’ordonnance 1 du 11 août 1999 sur
-l’asile43.
-Art. 22 et 2344
-Art. 2445
+l’asile50.
+
+47
+48
+49
+
+50
+
+12
+
+Abrogé par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5567).
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5567).
+Nouvelle teneur selon le ch. I 4 de l’O du 15 oct. 2008 sur les adaptations découlant de
+la LF sur les systèmes d’information de police de la Confédération, en vigueur depuis le
+5 déc. 2008 (RO 2008 4943).
+RS 142.311
+
+Exécution du renvoi et expulsion d’étrangers. O
+
+142.281
+
+Art. 22 et 2351
+Art. 2452
 
 Regroupement familial
 (art. 85, al. 7, LEtr)
 
 La procédure à suivre pour regrouper les membres d’une famille de personnes admises à titre provisoire en Suisse est régie par l’art. 74 de l’ordonnance du 24 octobre
 2007 relative à l’admission, au séjour et à l’exercice d’une activité lucrative
-(OASA)46.
-Art. 2547
-Art. 2648
+(OASA)53.
+Art. 2554
+Art. 2655
 
 Levée de l’admission provisoire
 
 1 L’autorité compétente du canton de séjour signale, en tout temps, à l’ODM les
 
 éléments susceptibles d’entraîner la levée de l’admission provisoire.
-
-43
-44
-45
-46
-47
-48
-
-10
-
-RS 142.311
-Abrogés par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5567).
-Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5567).
-RS 142.201
-Abrogé par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5567).
-Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5567).
-
-Exécution du renvoi et de l’expulsion des étrangers
-
-142.281
-
 2 L’ODM peut, en tout temps, décider de lever l’admission provisoire lorsque les
 
 conditions d’octroi de cette mesure, mentionnées à l’art. 83, al. 2 à 4, LEtr, ne sont
@@ -751,7 +902,7 @@ demandé l’admission provisoire, il consulte préalablement cette autorité.
 3 L’ODM fixe un délai de départ approprié, pour autant que l’exécution immédiate
 
 du renvoi ou de l’expulsion ne soit pas ordonnée.
-Art. 26a49
+Art. 26a56
 
 Fin de l’admission provisoire
 
@@ -766,18 +917,39 @@ b.
 
 voit son séjour réglé dans un autre Etat;
 
-c.
-
-séjourne plus de 30 jours à l’étranger sans visa de retour au sens de l’art. 7
-de l’ordonnance du 14 novembre 2012 sur l’établissement de documents de
-voyage pour étrangers (ODV)50 ni passeport pour étrangers au sens de
-l’art. 4, al. 4, ODV;
-
+c.57 …
 d.
+
+51
+52
+53
+54
+55
+56
+
+57
 
 est retournée dans son Etat d’origine ou dans son Etat de provenance sans
 visa de retour au sens de l’art. 7 ODV ni passeport pour étrangers au sens de
 l’art. 4, al. 4, ODV;
+
+Abrogés par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5567).
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5567).
+RS 142.201
+Abrogé par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5567).
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5567).
+Introduit par le ch. I de l’O du 24 oct. 2007 (RO 2007 5567). Nouvelle teneur selon le
+ch. 2 de l’annexe 4 à l’O du 14 nov. 2012 sur l’établissement de documents de voyage
+pour étrangers, en vigueur depuis le 1er déc. 2012 (RO 2012 6049).
+Abrogée par le ch. I de l’O du 26 mars 2014, avec effet au 1er fév. 2014 (RO 2014 865).
+
+13
+
+142.281
+
+Migration
 
 e.
 
@@ -789,7 +961,7 @@ f.
 
 s’est annoncée auprès des autorités et a quitté la Suisse.
 
-Section 2a51 Décision de renvoi
+Section 2a58 Décision de renvoi
 Art. 26b
 
 Teneur de la décision de renvoi
@@ -811,24 +983,7 @@ les moyens de contrainte applicables si l’étranger n’obtempère pas.
 
 2 La décision de renvoi est motivée et indique les voies de recours.
 
-49
-
-50
-51
-
-Introduit par le ch. I de l’O du 24 oct. 2007 (RO 2007 5567). Nouvelle teneur selon le
-ch. 2 de l’annexe 4 à l’O du 14 nov. 2012 sur l’établissement de documents de voyage
-pour étrangers, en vigueur depuis le 1er déc. 2012 (RO 2012 6049).
-RS 143.5
-Introduite par le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5769).
-
-11
-
-142.281
 Art. 26c
-
-Droit de cité. Etablissement. Séjour
 
 Invitation au départ sans décision formelle
 (art. 64, al. 2, LEtr)
@@ -860,6 +1015,14 @@ au moins dans les cinq langues les plus fréquemment utilisées ou comprises par
 sion, sur la possibilité de déposer un recours et les conséquences du non-respect du
 délai de départ.
 3 L’ODM met les feuilles d’information à la disposition des autorités compétentes.
+58
+
+14
+
+Introduite par le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5769).
+
+Exécution du renvoi et expulsion d’étrangers. O
 
 Section 3
 
@@ -869,7 +1032,9 @@ Art. 27
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 25 novembre 1987 sur l’admission provisoire des étrangers52 est
+142.281
+
+L’ordonnance du 25 novembre 1987 sur l’admission provisoire des étrangers59 est
 abrogée.
 Art. 28
 
@@ -880,18 +1045,7 @@ des ressortissants yougoslaves domiciliés en dernier lieu au Kosovo, dont
 l’admission collective provisoire est déjà levée au moment de l’entrée en vigueur de
 la présente ordonnance et auxquels les autorités cantonales compétentes n’ont pas
 encore imparti de délai de départ.
-
-52
-
-12
-
-[RO 1987 1669, 1990 1579, 1991 1165, 1995 5041]
-
-Exécution du renvoi et de l’expulsion des étrangers
-
-Art. 28a53
-
-142.281
+Art. 28a60
 
 Disposition transitoire liée à la modification du 16 décembre 2005
 
@@ -905,7 +1059,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 1999.
 
-Dispositions finales de la modification du 24 mars 200454
+Dispositions finales de la modification du 24 mars 200461
 1 L’indemnité au titre de l’aide d’urgence (art. 15b) et l’indemnité au titre de l’exé-
 
 cution du renvoi (art. 15c) feront l’objet d’une première adaptation en 2005.
@@ -916,33 +1070,48 @@ verse aux cantons l’indemnité forfaitaire visée à l’art. 15c de la prése
 Celle-ci n’est allouée que si le renvoi a été exécuté dans les neuf mois suivant
 l’entrée en vigueur de la présente ordonnance. Aucune indemnité n’est versée pour
 l’exécution du renvoi de personnes pour lesquelles la Confédération s’est engagée,
-dans le cadre du soutien à l’exécution du renvoi au sens de l’art. 22a de la loi fédérale du 26 mars 1931 sur le séjour et l’établissement des étrangers55, à rembourser aux
+dans le cadre du soutien à l’exécution du renvoi au sens de l’art. 22a de la loi fédéra-
+
+59
+60
+
+61
+
+[RO 1987 1669, 1990 1579, 1991 1165, 1995 5041]
+Introduit par le ch. I 2 de l’O du 8 nov. 2006 sur la mod. d’O liée à l’entrée en vigueur
+partielle des mod. du 16 déc. 2005 de la LF sur l’asile, de la LF sur l’assurance-maladie et
+de la LF sur l’assurance-vieillesse et survivants, en vigueur depuis le 1er janv. 2007
+(RO 2006 4739).
+RO 2004 1649
+
+15
+
+142.281
+
+Migration
+
+le du 26 mars 1931 sur le séjour et l’établissement des étrangers62, à rembourser aux
 cantons les frais d’assistance conformément à l’art. 88, al. 1, let. a, LAsi.
 
-Dispositions finales de la modification du 1er mars 200656
+Dispositions finales de la modification du 1er mars 200663
 1 L’ODM
 
 verse aux cantons, rétroactivement pour 2005, la différence entre
 l’indemnité au titre de l’aide d’urgence au sens de l’art. 15b, al. 5, et l’indemnité au
-sens de l’art. 15b, al. 5, dans sa version du 24 mars 200457. Le versement aura lieu
+sens de l’art. 15b, al. 5, dans sa version du 24 mars 200464. Le versement aura lieu
 au cours du 2e trimestre 2006.
 
 2 L’indemnité au titre de l’aide d’urgence au sens de l’art. 15b, al. 5, sera adaptée au
 
 renchérissement pour la première fois en 2007.
-53
 
-54
-55
+62
 
-56
-57
+63
+64
 
-Introduit par le ch. I 2 de l’O du 8 nov. 2006 sur la modification d’ordonnances liée à
-l’entrée en vigueur partielle des modifications du 16 déc. 2005 de la loi sur l’asile, de la
-LF sur l’assurance-maladie et de la LF sur l’assurance-vieillesse et survivants,
-en vigueur depuis le 1er janv. 2007 (RO 2006 4739).
-RO 2004 1649
+16
+
 [RS 1 113; RO 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 al. 2, 1991 362 ch. II 11
 1034 ch. III, 1995 146, 1999 1111 2253 2262 annexe ch. 1, 2000 1891 ch. IV 2, 2002 685
 ch. I 1 701 ch. I 1 3988 annexe ch. 3, 2003 4557 annexe ch. II 2, 2004 1633 ch. I 1 4655
@@ -952,38 +1121,34 @@ ch. I]. Voir actuellement la LF du 16 déc. 2005 sur les étrangers (RS 142.20).
 RO 2006 927
 RO 2004 1649
 
-13
-
 142.281
 
-Droit de cité. Etablissement. Séjour
+Exécution du renvoi et expulsion d’étrangers. O
 
-Annexe 158
+Annexe 165
 (art. 26c, al. 2)
 
 Accords d’association à Schengen
 Les accords d’association à Schengen comprennent les accords suivants:
 
-58
-59
-60
-61
-62
-63
-
-14
+65
+66
+67
+68
+69
+70
 
 a.
 
 Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération
 suisse à la mise en œuvre, à l’application et au développement de l’acquis de
-Schengen59;
+Schengen66;
 
 b.
 
 Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil
 de l’Union européenne et la Confédération suisse concernant les Comités qui
-assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs60;
+assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs67;
 
 c.
 
@@ -991,18 +1156,18 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’Etat responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège61;
+d’asile introduite en Suisse, en Islande ou en Norvège68;
 
 d.
 
 Accord du 28 avril 2005 entre la Confédération suisse et le Royaume du Danemark sur la mise en œuvre, l’application et le développement des parties
-de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne62;
+de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne69;
 
 e.
 
 Protocole du 28 février 2008 entre la Confédération suisse, l’Union européenne, la Communauté européenne et la Principauté de Liechtenstein sur
 l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au
-développement de l’acquis de Schengen63.
+développement de l’acquis de Schengen70.
 
 Introduite par le ch. II de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5769).
@@ -1011,3 +1176,11 @@ RS 0.362.1
 RS 0.362.32
 RS 0.362.33
 RS 0.362.311
+
+17
+
+142.281
+
+18
+
+Migration
