@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/208"
 title: "Ordonnance du DEFR du 11 mars 2005 concernant les conditions minimales de reconnaissance des filières de formation et des études postdiplômes des écoles supérieures (OCM ES)"
 short: "OCM ES"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/208/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-208-20130101-fr-pdf-a.pdf"
+version: "2014-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/208/20140201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-208-20140201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernant les conditions minimales de reconnaissance
 des filières de formation et des études postdiplômes
 des écoles supérieures
 (OCM ES1)
-du 11 mars 2005 (Etat le 1er janvier 2013)
+du 11 mars 2005 (Etat le 1er février 2014)
 
 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)2,
 vu l’art. 29, al. 3, de la loi fédérale du 13 décembre 2002 sur la formation
@@ -39,9 +39,9 @@ a.
 
 technique;
 
-b.
+b.5
 
-restauration, tourisme et économie familiale;
+hôtellerie/restauration et tourisme;
 
 c.
 
@@ -59,8 +59,7 @@ f.
 
 social et formation des adultes;
 
-g.5 arts visuels, arts appliqués et design;
-h.6 trafic et transports.
+g.6 arts visuels, arts appliqués et design;
 RO 2005 1389
 1
 Sigle introduit par le ch. I de l’O du DEFR du 20 sept. 2010, en vigueur depuis le
@@ -74,6 +73,9 @@ RS 412.10
 4
 RS 412.101
 5
+Nouvelle teneur selon le ch. I de l’O du DEFR du 12 déc. 2013, en vigueur depuis le
+1er fév. 2014 (RO 2014 59).
+6
 Nouvelle teneur selon le ch. I de l’O du DEFR du 20 sept. 2010, en vigueur depuis le
 1er nov. 2010 (RO 2010 4555).
 
@@ -83,6 +85,7 @@ Nouvelle teneur selon le ch. I de l’O du DEFR du 20 sept. 2010, en vigueur dep
 
 Formation professionnelle
 
+h.7 trafic et transports.
 3 Les
 
 conditions particulières régissant certains domaines définis à l’al. 2 sont
@@ -135,11 +138,8 @@ temps ou en cours d’emploi.
 2 Pour les filières de formation en cours d’emploi, une activité professionnelle d’au
 
 moins 50 % dans le domaine correspondant aux études est exigée. Les réglementations particulières dans les annexes de la présente ordonnance sont réservées.
-3 L’activité professionnelle en marge des filières de formation en cours d’emploi est
 
-prise en compte de la manière suivante:
-
-6
+7
 
 2
 
@@ -147,10 +147,13 @@ Introduite par le ch. I de l’O du DEFR du 20 sept. 2010, en vigueur depuis le
 1er nov. 2010 (RO 2010 4555).
 
 Conditions minimales de reconnaissance des filières de formation et
-des études postdiplômes des écoles supérieures
+des études postdiplômes des écoles supérieures. O du DEFR
 
 412.101.61
 
+3 L’activité professionnelle en marge des filières de formation en cours d’emploi est
+
+prise en compte de la manière suivante:
 a.
 
 elle équivaut à 720 heures de formation au maximum pour les filières de
@@ -182,7 +185,7 @@ Ediction de plans d’études cadres
 2 Les plans d’études cadres sont conçus et édictés par les prestataires de la forma-
 
 tion, en collaboration avec les organisations du monde du travail; le Secrétariat
-d’Etat à la formation, à la recherche et à l’innovation (SEFRI)7 les approuve sur
+d’Etat à la formation, à la recherche et à l’innovation (SEFRI)8 les approuve sur
 proposition de la Commission fédérale des écoles supérieures (commission).
 3 Des plans d’études cadres peuvent être édictés pour les études postdiplômes, pour
 
@@ -193,9 +196,9 @@ Contenu des plans d’études cadres
 
 1 Les plans d’études cadres fixent:
 
-7
-
 8
+
+9
 
 a.
 
@@ -203,7 +206,7 @@ le profil de la profession et les compétences à acquérir;
 
 b.
 
-...8
+...9
 
 c.
 
@@ -217,11 +220,6 @@ e.
 
 les contenus de la procédure de qualification;
 
-f.
-
-des contenus thématiques généraux tels que les questions relative à l’égalité
-entre hommes et femmes, la gestion durable des ressources, la compétence
-
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
 l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
 été tenu compte de cette mod. dans tout le texte.
@@ -231,11 +229,15 @@ Abrogée par le ch. I de l’O du DEFR du 20 sept. 2010, avec effet au 1er nov. 
 3
 
 412.101.61
+f.
 
 Formation professionnelle
 
+des contenus thématiques généraux tels que les questions relative à l’égalité
+entre hommes et femmes, la gestion durable des ressources, la compétence
 interculturelle, la sécurité sur le lieu de travail, ainsi que la protection de
 l’environnement et celle de la santé.
+
 2 Ils peuvent fixer également quels certificats fédéraux de capacité ou diplômes
 
 équivalents du degré secondaire II sont requis pour l’admission aux filières de
@@ -294,11 +296,10 @@ formation.
 fessionnels ainsi que sous la surveillance des prestataires de la formation. Le
 domaine d’affectation de l’étudiant et les activités qu’il exerce correspondent à son
 niveau de formation.
-
 4
 
 Conditions minimales de reconnaissance des filières de formation et
-des études postdiplômes des écoles supérieures
+des études postdiplômes des écoles supérieures. O du DEFR
 
 Section 4
 
@@ -362,15 +363,14 @@ l’exigent:
 a.
 
 une expérience professionnelle; et
-
-b.
-
-un test d’aptitude.
 5
 
 412.101.61
+b.
 
 Formation professionnelle
+
+un test d’aptitude.
 
 2 L’étendue et le contenu du test d’aptitude sont réglés par les prestataires de la for-
 
@@ -388,7 +388,7 @@ Section 6
 
 Diplômes et titres
 
-Art. 159
+Art. 1510
 1 Le diplôme mentionne la filière de formation ou les études postdiplômes, ainsi que
 
 le titre correspondant assorti du terme «diplômée» ou «diplômé» et des compléments
@@ -417,7 +417,7 @@ prononce et transmet sa prise de position au SEFRI, accompagnée de la demande.
 tent leur demande directement au SEFRI.
 4 La demande renseigne sur:
 
-9
+10
 
 6
 
@@ -441,17 +441,17 @@ e.
 
 les qualifications des enseignants;
 
-f.
-
-le plan d’études;
-
 Nouvelle teneur selon le ch. I de l’O du DEFR du 20 sept. 2010, en vigueur depuis le
 1er nov. 2010 (RO 2010 4555).
 
 Conditions minimales de reconnaissance des filières de formation et
-des études postdiplômes des écoles supérieures
+des études postdiplômes des écoles supérieures. O du DEFR
 
 412.101.61
+
+f.
+
+le plan d’études;
 
 g.
 
@@ -546,7 +546,6 @@ Abrogation du droit en vigueur
 
 Les ordonnances suivantes sont abrogées:
 
-10
 11
 12
 13
@@ -556,53 +555,54 @@ Les ordonnances suivantes sont abrogées:
 17
 18
 19
+20
 
 8
 
 a.
 
-ordonnance du 15 mars 2001 concernant les conditions minimales de reconnaissance des écoles supérieures techniques10;
+ordonnance du 15 mars 2001 concernant les conditions minimales de reconnaissance des écoles supérieures techniques11;
 
 b.
 
 ordonnance du 14 décembre 1983 concernant les conditions minimales de
-reconnaissance des écoles supérieures d’arts appliqués11;
+reconnaissance des écoles supérieures d’arts appliqués12;
 
 c.
 
 ordonnance du 10 juillet 1998 concernant les conditions minimales de
-reconnaissance des écoles supérieures d’économie familiale12;
+reconnaissance des écoles supérieures d’économie familiale13;
 
 d.
 
 ordonnance du 18 décembre 1986 concernant les conditions minimales de
-reconnaissance des écoles supérieures de tourisme13;
+reconnaissance des écoles supérieures de tourisme14;
 
 e.
 
-ordonnance du 15 mars 2001 concernant les conditions minimales de reconnaissance des écoles supérieures de restauration14;
+ordonnance du 15 mars 2001 concernant les conditions minimales de reconnaissance des écoles supérieures de restauration15;
 
 f.
 
-ordonnance du 15 mars 2001 concernant les conditions minimales de reconnaissance des écoles supérieures d’économie15;
+ordonnance du 15 mars 2001 concernant les conditions minimales de reconnaissance des écoles supérieures d’économie16;
 
 g.
 
-ordonnance du 17 août 1992 concernant les conditions minimales de reconnaissance des écoles supérieures d’informatique de gestion16;
+ordonnance du 17 août 1992 concernant les conditions minimales de reconnaissance des écoles supérieures d’informatique de gestion17;
 
 h.
 
 ordonnance du 15 juillet 1993 concernant les conditions minimales de
-reconnaissance des écoles supérieures forestières17;
+reconnaissance des écoles supérieures forestières18;
 
 i.
 
-ordonnance du 15 août 1996 concernant les conditions minimales de reconnaissance des écoles supérieures de droguerie18;
+ordonnance du 15 août 1996 concernant les conditions minimales de reconnaissance des écoles supérieures de droguerie19;
 
 j.
 
 ordonnance du 15 juin 1994 concernant les conditions minimales auxquelles
-doit satisfaire la formation de conseiller d’orientation professionnelle19;
+doit satisfaire la formation de conseiller d’orientation professionnelle20;
 [RO 2001 1167]
 [RO 1984 95, 1998 1833 art. 2 let. g]
 [RO 1998 2283]
@@ -615,7 +615,7 @@ doit satisfaire la formation de conseiller d’orientation professionnelle19;
 [RO 1994 1746]
 
 Conditions minimales de reconnaissance des filières de formation et
-des études postdiplômes des écoles supérieures
+des études postdiplômes des écoles supérieures. O du DEFR
 
 k.
 
@@ -624,7 +624,7 @@ Art. 23
 412.101.61
 
 ordonnance du 3 mars 1994 relative à l’octroi du titre d’«œnologue» aux
-diplômés des écoles d’ingénieurs ETS, orientation œnologie20.
+diplômés des écoles d’ingénieurs ETS, orientation œnologie21.
 Dispositions transitoires
 
 1 Les filières de formation et les études postdiplômes des écoles supérieures recon-
@@ -651,7 +651,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er avril 2005.
 
-20
+21
 
 [RO 1994 1156]
 
@@ -661,7 +661,7 @@ La présente ordonnance entre en vigueur le 1er avril 2005.
 
 Formation professionnelle
 
-Annexe 121
+Annexe 122
 (art. 1, al. 3)
 
 Ecoles supérieures techniques
@@ -727,7 +727,11 @@ textile;
 
 o.
 
-processus d’entreprise.
+processus d’entreprise;
+
+p.
+
+exploitation d’une grande installation.
 
 2
 
@@ -744,15 +748,15 @@ qu’ils possèdent les connaissances de base requises et justifier d’une exp�
 professionnelle d’une année au moins accomplie dans un champ professionnel
 correspondant avant l’admission dans la filière de formation.
 
-21
+22
 
 10
 
-Mise à jour selon le ch. II al. 1 de l’O du DEFR du 20 sept. 2010, en vigueur depuis le
-1er nov. 2010 (RO 2010 4555).
+Mise à jour selon le ch. II al. 1 de l’O du DEFR du 20 sept. 2010 (RO 2010 4555) et le
+ch. II de l’O du DEFR du 12 déc. 2013, en vigueur depuis le 1er fév. 2014 (RO 2014 59).
 
 Conditions minimales de reconnaissance des filières de formation et
-des études postdiplômes des écoles supérieures
+des études postdiplômes des écoles supérieures. O du DEFR
 
 412.101.61
 
@@ -782,12 +786,11 @@ Les ES techniques délivrent les titres protégés «technicienne diplômée ES�
 
 Formation professionnelle
 
-Annexe 222
+Annexe 223
 (art. 1, al. 3)
 
-Ecoles supérieures de restauration, de tourisme et
-d’économie familiale
-(ES restauration, tourisme et économie familiale)
+Ecoles supérieures d’hôtellerie/restauration et de tourisme
+(ES hôtellerie/restauration et tourisme)
 
 1
 
@@ -804,7 +807,7 @@ tourisme;
 
 c.
 
-intendance du secteur hôtelier d’établissement.
+gestion en facility management.
 
 2
 
@@ -835,15 +838,15 @@ Procédure de qualification
 Seules les personnes qui ont suivi la filière de formation dans son intégralité sont
 admises à la procédure de qualification.
 
-22
+23
 
 12
 
-Mise à jour selon le ch. II al. 1 de l’O du DEFR du 20 sept. 2010, en vigueur depuis le
-1er nov. 2010 (RO 2010 4555).
+Mise à jour selon le ch. II al. 1 de l’O du DEFR du 20 sept. 2010 (RO 2010 4555) et le
+ch. II de l’O du DEFR du 12 déc. 2013, en vigueur depuis le 1er fév. 2014 (RO 2014 59).
 
 Conditions minimales de reconnaissance des filières de formation et
-des études postdiplômes des écoles supérieures
+des études postdiplômes des écoles supérieures. O du DEFR
 
 4
 
@@ -866,13 +869,8 @@ b. tourisme
 «gestionnaire en tourisme diplômée ES»/
 «gestionnaire en tourisme diplômé ES»
 
-c. intendance du secteur hôtelier
-d’établissement
-
-«intendante du secteur hôtelier d’établissement
-diplômée ES»/
-«intendant du secteur hôtelier d’établissement
-diplômé ES»
+c. gestion en facility management «responsable d’exploitation en facility management diplômée ES»/
+«responsable d’exploitation en facility management diplômé ES»
 
 13
 
@@ -880,7 +878,7 @@ diplômé ES»
 
 Formation professionnelle
 
-Annexe 323
+Annexe 324
 (art. 1, al. 3)
 
 Ecoles supérieures d’économie
@@ -947,28 +945,29 @@ professionnelle appropriée.
 Procédure de qualification
 
 La procédure de qualification pour les filières de formation et les études postdiplômes comprend au minimum:
-a.
 
-23
+24
 
 14
 
+a.
+
 un travail de diplôme axé sur la pratique;
+
+b.
+
+un examen oral sous la forme d’un entretien professionnel ou d’épreuves
+écrites se rapportant au travail de diplôme.
 
 Mise à jour selon le ch. II al. 1 de l’O du DEFR du 20 sept. 2010, en vigueur depuis le
 1er nov. 2010 (RO 2010 4555).
 
 Conditions minimales de reconnaissance des filières de formation et
-des études postdiplômes des écoles supérieures
-
-b.
-
-412.101.61
-
-un examen oral sous la forme d’un entretien professionnel ou d’épreuves
-écrites se rapportant au travail de diplôme.
+des études postdiplômes des écoles supérieures. O du DEFR
 
 4
+
+412.101.61
 
 Titres
 
@@ -1033,7 +1032,7 @@ j. administration des douanes
 
 Formation professionnelle
 
-Annexe 424
+Annexe 425
 (art. 1, al. 3)
 
 Ecoles supérieures agricoles et d'économie forestière
@@ -1050,7 +1049,11 @@ agrotechnique;
 
 b.
 
-économie forestière.
+économie forestière;
+
+c.
+
+technique vitivinicole.
 
 2
 
@@ -1061,8 +1064,8 @@ Admission
 dans une filière de formation.
 2 En plus d’un diplôme du degré secondaire II, l’admission aux filières de formation
 
-de la sylviculture présuppose une année d’expérience professionnelle appropriée et
-la réussite du test d’aptitude.
+de sylviculture et de technique vitivinicole présuppose une année d’expérience
+professionelle appropriée et la réussite du test d’aptitude.
 
 3
 
@@ -1090,19 +1093,24 @@ b. économie forestière
 «forestière diplômée ES»/
 «forestier diplômé ES»
 
-24
+c. technique vitivinicole
+
+«technicienne vitivinicole diplômée ES»/
+«technicien vitivinicole diplômé ES»
+
+25
 
 16
 
-Mise à jour selon le ch. II al. 1 de l’O du DEFR du 20 sept. 2010, en vigueur depuis le
-1er nov. 2010 (RO 2010 4555).
+Mise à jour selon le ch. II al. 1 de l’O du DEFR du 20 sept. 2010 (RO 2010 4555) et le
+ch. II de l’O du DEFR du 12 déc. 2013, en vigueur depuis le 1er fév. 2014 (RO 2014 59).
 
 Conditions minimales de reconnaissance des filières de formation et
-des études postdiplômes des écoles supérieures
+des études postdiplômes des écoles supérieures. O du DEFR
 
 412.101.61
 
-Annexe 525
+Annexe 526
 (art. 1, al. 3)
 
 Ecoles supérieures de la santé
@@ -1178,7 +1186,7 @@ un entretien.
 
 nent un entretien et au minimum un travail de diplôme ou de projet.
 
-25
+26
 
 Mise à jour selon le ch. II al. 1 de l’O du DEFR du 20 sept. 2010, en vigueur depuis le
 1er nov. 2010 (RO 2010 4555).
@@ -1256,11 +1264,11 @@ prestataires des formations. La procédure est limitée au 31 décembre 2011.
 18
 
 Conditions minimales de reconnaissance des filières de formation et
-des études postdiplômes des écoles supérieures
+des études postdiplômes des écoles supérieures. O du DEFR
 
 412.101.61
 
-Annexe 626
+Annexe 627
 (art. 1, al. 3)
 
 Ecoles supérieures du social et de la formation des adultes
@@ -1285,7 +1293,11 @@ c.
 
 d.
 
-formation socioprofessionnelle.
+formation socioprofessionnelle;
+
+e.
+
+animation communautaire.
 
 2
 
@@ -1327,10 +1339,10 @@ un entretien.
 nent un entretien et au minimum un travail de diplôme ou un travail final axé sur la
 pratique ou sur un projet.
 
-26
+27
 
-Mise à jour selon le ch. II al. 1 de l’O du DEFR du 20 sept. 2010, en vigueur depuis le
-1er nov. 2010 (RO 2010 4555).
+Mise à jour selon le ch. II al. 1 de l’O du DEFR du 20 sept. 2010 (RO 2010 4555) et le
+ch. II de l’O du DEFR du 12 déc. 2013, en vigueur depuis le 1er fév. 2014 (RO 2014 59).
 
 19
 
@@ -1367,14 +1379,19 @@ d. formation socioprofessionnelle
 «maîtresse socioprofessionnelle diplômée ES»/
 «maître socioprofessionnel diplômé ES»
 
+e. animation communautaire
+
+«animatrice communautaire diplômée ES»/
+«animateur communautaire diplômé ES»
+
 20
 
 Conditions minimales de reconnaissance des filières de formation et
-des études postdiplômes des écoles supérieures
+des études postdiplômes des écoles supérieures. O du DEFR
 
 412.101.61
 
-Annexe 727
+Annexe 728
 (art. 1, al. 3)
 
 Ecoles supérieures d’arts visuels, d’arts appliqués et de design
@@ -1444,7 +1461,8 @@ un entretien ou une présentation.
 2 Les procédures de qualification qui sanctionnent les études postdiplômes compren-
 
 nent un entretien et au minimum un travail de diplôme ou de projet axé sur la pratique.
-27
+
+28
 
 Mise à jour selon le ch. II al. 1 de l’O du DEFR du 20 sept. 2010, en vigueur depuis le
 1er nov. 2010 (RO 2010 4555).
@@ -1499,11 +1517,11 @@ f. arts de la scène
 22
 
 Conditions minimales de reconnaissance des filières de formation et
-des études postdiplômes des écoles supérieures
+des études postdiplômes des écoles supérieures. O du DEFR
 
 412.101.61
 
-Annexe 828
+Annexe 829
 (art. 1, al. 3)
 
 Ecoles supérieures du trafic et des transports
@@ -1560,7 +1578,7 @@ Procédure de qualification
 Seules les personnes qui ont suivi la filière de formation dans son intégralité sont
 admises à la procédure de qualification.
 
-28
+29
 
 Introduite par le ch. II al. 2 de l’O du DEFR du 20 sept. 2010, en vigueur depuis le
 1er nov. 2010 (RO 2010 4555).
