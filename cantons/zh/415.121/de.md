@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.121"
 title: "Reglement über die Beurteilung von Lehrveranstaltungen durch die Studierenden an der Universität Zürich"
 lang: "de"
-version: "2009-09-14"
-source: "https://zh.odat.ch/cc/415.121-067.html"
+version: "2014-02-01"
+source: "https://zh.odat.ch/cc/415.121-089.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23689"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -29,7 +29,7 @@ Die Erweiterte Universitätsleitung beschliesst:
 
 ###### § 2 Geltungsbereich und Zuständigkeiten
 
-<sup>1</sup> Die Beurteilung von Lehrveranstaltungen durch die Studierenden an der Universität Zürich kann grundsätzlich in allen Bachelor- und Masterveranstaltungen durchgeführt werden, die im Vorlesungsverzeichnis aufgeführt sind und von mindestens[^3] zehn Studierenden gebucht werden.
+<sup>1</sup> Die Beurteilung von Lehrveranstaltungen durch die Studierenden an der Universität Zürich kann grundsätzlich in allen Bachelor- und Masterveranstaltungen durchgeführt werden, die im Vorlesungsverzeichnis aufgeführt sind und von mindestens fünf Studierenden gebucht werden. Fakultäten und Studienprogramme mit akkreditiertem Qualitätssicherungssystem in der Lehre, das in Sachen Lehrveranstaltungsbeurteilung den Standards des vorliegenden Reglements entspricht, können bei der Universitätsleitung für die Dauer der Akkreditierung eine Substitution der zentralen Lehrveranstaltungsbeurteilung beantragen. Die Berichterstattung aus den fakultätseigenen Qualitätssicherungsinstrumenten zuhanden der Universitätsleitung ist in diesen Fällen analog zu der für die zentrale Lehrveranstaltungsbeurteilung vorgesehenen Berichterstattung sicherzustellen.[^3]
 
 <sup>2</sup> Auf Antrag an das zuständige Mitglied der Universitätsleitung kann die studentische Lehrveranstaltungsbeurteilung auch in Lehrveranstaltungen, die nicht im Vorlesungsverzeichnis aufgeführt sind, durchgeführt werden.
 
@@ -39,13 +39,13 @@ Die Erweiterte Universitätsleitung beschliesst:
 
 <sup>1</sup> Die Lehrveranstaltungsbeurteilungen erfolgen in regelmässigen Abständen. Die Universitätsleitung bestimmt die Häufigkeit und die Modalitäten der Erhebungen, soweit diese im vorliegenden Reglement nicht geregelt sind.
 
-<sup>2</sup> Für die Lehrveranstaltungsbeurteilung werden auf spezifische Lehrveranstaltungstypen ausgerichtete Fragebogen verwendet, die von der Universitätsleitung vorgegeben werden. Die Fakultäten haben die Möglichkeit, den Fragebogen durch zusätzliche Fragen, beispielsweise fachdidaktischer Natur, zu ergänzen. Die Dekanin oder der Dekan gibt diese Fragen an die für die operative Durchführung der Lehrveranstaltungsbeurteilungen zuständige Stelle zur Verwendung weiter.
+<sup>2</sup> Für die Lehrveranstaltungsbeurteilung werden auf spezifische Lehrveranstaltungstypen ausgerichtete Fragebogen verwendet, die von der Universitätsleitung vorgegeben werden. Die Dozierenden der einzelnen Lehrveranstaltungen haben die Möglichkeit, den Fragebogen durch maximal drei zusätzliche Fragen zu ergänzen.[^3]
 
 <sup>3</sup> Die für die Studienprogramme verantwortlichen Personen übermitteln der mit der operativen Durchführung der Lehrveranstaltungsbeurteilungen betrauten Stelle die Angaben zu den in ihren Studienprogrammen angebotenen Lehrveranstaltungen, welche für die Durchführung der Befragungen erforderlich sind.
 
 <sup>4</sup> Bei Lehrveranstaltungen, die gemeinsam von mehr als einem Studienprogramm oder mehreren Instituten oder Fakultäten angeboten werden, gilt die hauptanbietende Organisationseinheit als Ansprechpartnerin für die operative Durchführung der Lehrveranstaltungsbeurteilungen.
 
-<sup>5</sup> Die für die Studienprogramme verantwortlichen Personen informieren vor Beginn der Vorlesungszeit alle Dozierenden ihrer Studienprogramme über die Durchführung der Lehrveranstaltungsbeurteilungen und die damit verbundenen Aufgaben der Dozierenden.
+<sup>5</sup> Die von der Universitätsleitung mit der Durchführung der Lehrveranstaltungsbeurteilung betraute Stelle informiert vor Beginn der Vorlesungszeit alle Dozierenden ihrer Studienprogramme über die Durchführung der Lehrveranstaltungsbeurteilungen und die damit verbundenen Aufgaben der Dozierenden.[^3]
 
 <sup>6</sup> Die Dozierenden weisen die Studierenden rechtzeitig und in angemessener Weise auf die Lehrveranstaltungsbeurteilung hin. Der Befragungszeitraum wird so festgelegt, dass der Befragung eine hinreichende Anzahl von Lektionen oder von Lehrveranstaltungsangeboten vorausgeht und den Dozierenden bis zum Ende der Lehrveranstaltung genügend Zeit zur Besprechung der Ergebnisse mit den Studierenden bleibt.
 
@@ -73,7 +73,7 @@ Die Erweiterte Universitätsleitung beschliesst:
 
 <sup>4</sup> Die Dekaninnen oder Dekane berichten dem für ihre Fakultät zuständigen Mitglied der Universitätsleitung über die Ergebnisse der Lehrveranstaltungsbeurteilung ihrer Fakultät und über die Besprechung mit den für die Studienprogramme verantwortlichen Personen.
 
-<sup>5</sup> Die Evaluationsstelle der Universität Zürich erhält vom zuständigen Mitglied der Universitätsleitung die Ergebnisse für jede beurteilte Lehrveranstaltung zu den beiden Fragen, die eine allgemeine Bewertung der Lehrveranstaltung wiedergeben, zur Verwendung der Daten gemäss Evaluationsreglement der Universität Zürich vom 5. Mai 2000[^4]. Dies sind die Masse «Gesamtzufriedenheit mit der Veranstaltung» sowie «Gesamtzufriedenheit mit der oder dem Dozierenden». Zusätzlich erhält die Evaluationsstelle die Anzahl der Studierenden, die die beurteilten Lehrveranstaltungen gebucht haben, sowie die Anzahl der von den Studierenden ausgefüllten Fragebogen für die jeweiligen Lehrveranstaltungen. Alle Daten werden in anonymisierter Form übergeben, sodass keine Rückschlüsse auf einzelne Lehrpersonen oder Lehrveranstaltungen möglich sind.
+<sup>5</sup> Die Evaluationsstelle der Universität Zürich erhält von der mit der Durchführung der Lehrveranstaltungsbeurteilung betrauten Stelle die Ergebnisse für jede beurteilte Lehrveranstaltung zu den beiden Fragen, die eine allgemeine Bewertung der Lehrveranstaltung wiedergeben, zur Verwendung der Daten gemäss Evaluationsreglement der Universität Zürich vom 5. Mai 2000[^4]. Dies sind die Masse «Gesamtzufriedenheit mit der Veranstaltung» sowie «Gesamtzufriedenheit mit der oder dem Dozierenden». Zusätzlich erhält die Evaluationsstelle die Anzahl der Studierenden, die die beurteilten Lehrveranstaltungen gebucht haben, sowie die Anzahl der von den Studierenden ausgefüllten Fragebogen für die jeweiligen Lehrveranstaltungen. Alle Daten werden in anonymisierter Form übergeben, sodass keine Rückschlüsse auf einzelne Lehrpersonen oder Lehrveranstaltungen möglich sind.[^3]
 
 ###### § 6 Umgang mit den erhobenen Daten und Datensicherheit
 
@@ -82,7 +82,7 @@ Die Erweiterte Universitätsleitung beschliesst:
 <sup>2</sup> Die Anonymität der an den Befragungen teilnehmenden Studierenden ist mittels der nachstehenden Vorkehrungen während des gesamten Prozesses der Erhebung, Auswertung und Weitergabe von Daten gewährleistet:
 
 - a. Die Verknüpfung der E-Mail-Adresse einer oder eines Studierenden mit ihren oder seinen Antworten erfolgt über die technische Plattform. Diese ist für keine mit der Plattform arbeitende Person zugänglich, unabhängig davon, welche Zugriffsrechte auf die Plattform diese Person ansonsten innehat.
-- b. Um die Anonymität von Studierenden in Bezug auf die detaillierten Einzelberichte zu den jeweiligen Lehrveranstaltungen zu gewährleisten, werden für Veranstaltungen mit weniger als zehn Teilnehmenden keine Lehrveranstaltungsbeurteilungen durchgeführt.
+- b. [^3] Um die Anonymität von Studierenden in Bezug auf die detaillierten Einzelberichte zu den jeweiligen Lehrveranstaltungen zu gewährleisten, werden für Veranstaltungen mit weniger als fünf Teilnehmenden keine Lehrveranstaltungsbeurteilungen durchgeführt.
 - c. Auf der Ebene von einzelnen Lehrveranstaltungen werden keine Auswertungen nach Persönlichkeitsmerkmalen vorgenommen, welche auf die Identität einer oder eines Befragten hinweisen könnten.
 
 <sup>3</sup> § 6 Abs. 2 findet keine Anwendung auf Studierende, die ihre Identität trotz eines warnenden Hinweises im Fragebogen bewusst preisgeben, indem sie Angaben zur eigenen Person in die offenen Kommentare einfliessen lassen.
@@ -101,7 +101,7 @@ Dieses Reglement tritt am 14. September 2009 in Kraft.
 
 [^1]: OS 64, 535.
 [^2]: LS 415.11.
-[^3]: Redaktionelle Anpassung.
+[^3]: Fassung gemäss B vom 3. Dezember 2013 (OS 70, 123; ABl 2015-03-13). In Kraft seit 1. Februar 2014.
 [^4]: LS 415.115.
 [^5]: LS 170.4.
 [^6]: LS 170.41.
