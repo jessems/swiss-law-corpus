@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/357"
 title: "Ordinanza dell' 11 agosto 1999 concernente l'esecuzione dell'allontanamento e dell'espulsione di stranieri (OEAE)"
 short: "OEAE"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-357-20130101-it-pdf-a.pdf"
+version: "2014-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20140201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-357-20140201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e dell’espulsione di stranieri
 142.281
 
 (OEAE)
-dell’11 agosto 1999 (Stato 1° gennaio 2013)
+dell’11 agosto 1999 (Stato 1° febbraio 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 124 della legge federale del 16 dicembre 20051 sugli stranieri (LStr);
@@ -75,7 +75,7 @@ Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 200
 
 142.281
 
-Cittadinanza. Domicilio. Dimora
+Migrazione
 
 2 È l’interlocutore delle autorità del Paese di origine, in particolare delle rappresen-
 
@@ -113,16 +113,18 @@ Convenzioni con autorità estere
 
 Fino alla conclusione di una convenzione sulla riammissione e il transito delle
 persone in situazione irregolare in Svizzera ai sensi dell’articolo 100 capoverso 2
-lettera b LStr, il Dipartimento federale di giustizia e polizia può, d’intesa con il
-Dipartimento federale degli affari esteri (DFAE), concludere con autorità estere
-convenzioni che disciplinano questioni organizzative connesse con il ritorno degli
-stranieri nel loro Paese d’origine nonché con l’aiuto al ritorno e la reintegrazione.
+lettera b LStr, il Dipartimento federale di giustizia e polizia (DFGP)15 e polizia può,
+d’intesa con il Dipartimento federale degli affari esteri (DFAE), concludere con
+autorità estere convenzioni che disciplinano questioni organizzative connesse con il
+ritorno degli stranieri nel loro Paese d’origine nonché con l’aiuto al ritorno e la
+reintegrazione.
 
 11
 12
 13
 
 14
+15
 
 2
 
@@ -136,15 +138,17 @@ sull’asilo, della L sull’assicurazione malattie e della L sull’assicurazio
 e per i superstiti, in vigore dal 1° gen. 2007 (RU 2006 4739).
 Introdotto dal n. I dell’O del 1° mar. 2006 (RU 2006 927). Nuovo testo giusta il n. I
 dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5567).
+Nuova espr. giusta il n. I dell’O del 26 mar. 2014, in vigore dal 1° feb. 2014
+(RU 2014 865). Di detta mod. é tenuto conto in tutto il presente testo.
 
-Esecuzione dell’allontanamento e dell’espulsione di stranieri
+Esecuzione dell’allontanamento e dell’espulsione di stranieri. O
 
-Art. 515
+Art. 516
 
 142.281
 
 Organizzazione della partenza
-(art. 71 lett. b LStr)16
+(art. 71 lett. b LStr)17
 
 1 Per l’organizzazione della partenza, l’UFM può collaborare con il Servizio viaggi
 
@@ -156,10 +160,10 @@ zione dei biglietti d’aereo e la rotta.
 
 Paesi di origine o di provenienza degli stranieri allontanati o espulsi. Coordina
 inoltre la collaborazione fra i Cantoni coinvolti.
-Art. 617
+Art. 618
 
 Collaborazione con il DFAE
-(art. 71 lett. c LStr)18
+(art. 71 lett. c LStr)19
 
 1 L’UFM intrattiene con il DFAE e le organizzazioni internazionali uno scambio
 
@@ -180,7 +184,7 @@ la sicurezza del personale ufficiale d’accompagnamento.
 
 provenienza degli stranieri allontanati o espulsi oppure presso le rappresentanze
 diplomatiche o consolari.
-Art. 719
+Art. 720
 
 Documentazione d’esecuzione e perfezionamento professionale
 
@@ -193,11 +197,11 @@ sicurezza.
 mazioni sulle questioni relative all’esecuzione dell’allontanamento e dell’espulsione
 e organizza segnatamente corsi di perfezionamento professionale e incontri informativi.
 
-15
 16
 17
 18
 19
+20
 
 Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006
 (RU 2006 927).
@@ -213,9 +217,9 @@ Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 20
 3
 
 142.281
-Art. 820
+Art. 821
 
-Cittadinanza. Domicilio. Dimora
+Migrazione
 
 Assistenza amministrativa cantonale
 
@@ -245,7 +249,7 @@ non è prestata la necessaria assistenza amministrativa cantonale;
 
 c.
 
-non è nota la dimora dello straniero.21
+non è nota la dimora dello straniero.22
 
 2 L’esecuzione non è effettuabile dal profilo tecnico, se nonostante l’adempimento
 
@@ -253,19 +257,19 @@ dell’obbligo di collaborare della persona tenuta a partire, il documento di vi
 non è ottenibile o non vi è alcuna possibilità di partenza.
 Art. 11
 
-Servizio e prestazioni all’aeroporto22
+Servizio e prestazioni all’aeroporto23
 
 1 L’UFM gestisce un servizio aeroportuale, a cui possono essere attribuiti segnata-
 
-mente i seguenti compiti:23
-a.24 coordinamento della scorta di sicurezza nell’ambito dell’esecuzione forzata
+mente i seguenti compiti:24
+a.25 coordinamento della scorta di sicurezza nell’ambito dell’esecuzione forzata
 di espulsioni e allontanamenti per via aerea;
 
-20
 21
 22
 23
 24
+25
 
 4
 
@@ -290,7 +294,7 @@ Nuovo testo giusta il n. I dell’O del 3 lug. 2001, in vigore dal 1° ago 2001
 Nuovo testo giusta il n. I dell’O del 3 lug. 2001, in vigore dal 1° ago 2001
 (RU 2001 1748).
 
-Esecuzione dell’allontanamento e dell’espulsione di stranieri
+Esecuzione dell’allontanamento e dell’espulsione di stranieri. O
 
 142.281
 
@@ -299,7 +303,7 @@ Esecuzione dell’allontanamento e dell’espulsione di stranieri
 gli aeroporti internazionali o con terzi convenzioni riguardanti la gestione
 dell’esercizio presso l’aeroporto. Si tratta in particolare dell’accoglienza di persone
 all’aeroporto e della scorta di polizia fino all’imbarco. Le prestazioni fornite dalla
-competente autorità all’aeroporto e da terzi su mandato dell’UFM sono contabilizzate direttamente con questi ultimi.25
+competente autorità all’aeroporto e da terzi su mandato dell’UFM sono contabilizzate direttamente con questi ultimi.26
 3 Per l’accoglienza all’aeroporto e la scorta di polizia fino all’imbarco, la Confederazione versa i seguenti importi forfettari per persona:
 
 a.
@@ -309,7 +313,7 @@ a.
 b.
 
 1700 franchi per i voli speciali a destinazione di Stati terzi e di Stati
-d’origine.26
+d’origine.27
 
 4 L’UFM assicura la scorta medica:
 
@@ -321,9 +325,9 @@ rientranti nel settore degli stranieri, i Cantoni si fanno carico di queste spes
 b.
 
 se necessario, a bordo dei voli di linea per le categorie di persone di cui
-all’articolo 92 capoverso 2 LAsi.27
+all’articolo 92 capoverso 2 LAsi.28
 
-Art. 1228
+Art. 1229
 
 Trattamento di dati
 
@@ -333,10 +337,10 @@ delle pratiche nell’ambito dell’esecuzione dell’allontanamento e dell’es
 nonché per l’allestimento di statistiche.
 2 A tale scopo sono trattati i dati relativi a:
 
-25
 26
 27
 28
+29
 
 a.
 
@@ -394,7 +398,7 @@ Nuovo testo giusta il n. I dell’O del 3 lug. 2001, in vigore dal 1° ago. 2001
 142.281
 l.
 
-Cittadinanza. Domicilio. Dimora
+Migrazione
 
 viatico e aiuto al ritorno.
 
@@ -419,35 +423,42 @@ sono responsabili del trattamento di domande di riammissione.
 
 prestazioni l’UFM fissa l’ammontare della somma forfettaria sulla base delle spese
 amministrative per il trattamento delle domande di riammissione e definisce i particolari in merito a versamento e procedura del conteggio.
-Art. 1529
+Art. 1530
 
-Partecipazione alle spese della carcerazione
-(art. 82 LStr)
+Partecipazione alle spese d’esercizio
+(art. 82 cpv. 2 LStr)
 
-1 Se è ordinata la carcerazione secondo gli articoli 75–78 LStr, a partire da una
+1 In caso di fermo secondo l’articolo 73 LStr o se è ordinata la carcerazione secondo
 
-durata di carcerazione di dodici ore è versato un importo forfettario di 140 franchi
-per giorno, in base allo stato dell’indice nazionale dei prezzi al consumo al 31 ottobre 2007. Alla fine dell’anno l’UFM adegua l’importo forfettario a tale indice per
-l’anno civile seguente.
-2 L’UFM può concludere con le autorità giudiziarie e le autorità preposte alla sicu-
+gli articoli 75–78 LStr, a partire da una durata del fermo o della carcerazione di
+dodici ore è versato al Cantone interessato un importo forfettario di 200 franchi per
+giorno.
+2 Per gli stabilimenti carcerari che la Confederazione ha integralmente o parzial-
 
-rezza dei Cantoni convenzioni amministrative concernenti l’esecuzione della carcerazione secondo l’articolo 76 capoverso 1 lettera b numero 5 LStr. L’indennizzo è
-retto dal capoverso 1.
+mente finanziato, l’importo forfettario è ridotto in ragione della pertinente quota
+parte di ammortamento. Il DFGP disciplina la procedura d’intesa con il Dipartimento federale delle finanze.
+3 L’UFM segue l’evoluzione dei costi d’esercizio a livello svizzero. A tal fine, i
+Cantoni forniscono all’UFM gli elementi necessari inerenti al dettaglio delle spese
+d’esercizio.
+4 L’UFM può concludere con le autorità giudiziarie e le autorità preposte alla sicu-
 
-29
+rezza dei Cantoni convenzioni amministrative concernenti la messa a disposizione di
+posti di carcerazione a favore della Confederazione per l’esecuzione della carcerazione secondo l’articolo 76 capoverso 1 lettera b numero 5 LStr.
+
+30
 
 6
 
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5567).
+Nuovo testo giusta il n. I dell’O del 26 mar. 2014, in vigore dal 1° feb. 2014
+(RU 2014 865).
 
-Esecuzione dell’allontanamento e dell’espulsione di stranieri
+Esecuzione dell’allontanamento e dell’espulsione di stranieri. O
 
 142.281
 
-Sezione 1a:30
-Rilevamento di dati nell’ambito delle misure coercitive31
-Art. 15a32
+Sezione 1a:31
+Rilevamento di dati nell’ambito delle misure coercitive32
+Art. 15a33
 1 Le autorità cantonali competenti in materia di stranieri comunicano all’UFM i
 
 seguenti dati in merito all’ordine di carcerazione secondo gli articoli 73, 75–78 LStr
@@ -479,11 +490,11 @@ il tipo di carcerazione
 2 Per i minori, le autorità cantonali competenti in materia di stranieri comunicano
 
 anche se è stata istituita una rappresentazione legale e se sono state adottate misure a
-protezione del minore.33
-Art. 15b a 15d34
-Art. 15e35
+protezione del minore.34
+Art. 15b a 15d35
+Art. 15e36
 
-Sezione 1b:36 Monitoraggio dei rinvii coatti per via aerea
+Sezione 1b:37 Monitoraggio dei rinvii coatti per via aerea
 Art. 15f
 
 Estensione del monitoraggio
@@ -491,14 +502,14 @@ Estensione del monitoraggio
 
 1 Il monitoraggio dei rinvii coatti per via aerea comprende le seguenti fasi:
 
-30
 31
 32
 33
 34
 35
-
 36
+
+37
 
 a.
 
@@ -527,7 +538,7 @@ Introdotta dal n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2
 
 142.281
 
-Cittadinanza. Domicilio. Dimora
+Migrazione
 
 c.
 
@@ -571,8 +582,7 @@ presentano all’UFM rapporto su ogni rinvio coatto accompagnato;
 c.
 
 allestiscono un rapporto d’attività e di gestione annuale all’attenzione del
-Dipartimento federale di giustizia e polizia e della Conferenza dei direttori
-cantonali di giustizia e polizia.
+DFGP e della Conferenza dei direttori cantonali di giustizia e polizia.
 
 2 I terzi incaricati possono:
 
@@ -596,18 +606,159 @@ rinvii coatti.
 
 8
 
-Esecuzione dell’allontanamento e dell’espulsione di stranieri
+Esecuzione dell’allontanamento e dell’espulsione di stranieri. O
 
 142.281
 
+Sezione 1c:38
+Partecipazione della Confederazione ai costi di costruzione
+e sistemazione di stabilimenti carcerari cantonali
+Art. 15j
+
+Condizioni per la partecipazione finanziaria della Confederazione
+(art. 82 cpv. 1 LStr)
+
+Nei limiti dei crediti stanziati, la Confederazione concede sussidi per la costruzione,
+l’ampliamento, la trasformazione e l’equipaggiamento di stabilimenti carcerari cantonali se sono soddisfatte le condizioni seguenti:
+a.
+
+lo stabilimento carcerario è destinato esclusivamente all’esecuzione della
+carcerazione preliminare, della carcerazione in vista del rinvio coatto, della
+carcerazione cautelativa e del fermo di breve durata;
+
+b.
+
+lo stabilimento carcerario è a disposizione di più Cantoni e della Confederazione per l’esecuzione degli allontanamenti; qualora la situazione geografica
+dello stabilimento carcerario lo renda difficilmente raggiungibile, è possibile
+prescindere dall’esigenza della fruizione da parte di più Cantoni e della Confederazione;
+
+c.
+
+lo stabilimento carcerario offre congrui spazi per le attività ricreative, le attività lavorative, l’assistenza medica e i contatti sociali;
+
+d.
+
+lo stabilimento carcerario consente di alloggiare separatamente le persone
+particolarmente vulnerabili, in particolare i minorenni non accompagnati e le
+famiglie con bambini;
+
+e.
+
+i detenuti fruiscono di congrue possibilità di movimento all’interno dello
+stabilimento carcerario, senza che ciò ostacoli l’esecuzione dell’allontanamento, il buon funzionamento dello stabilimento o l’osservanza delle prescrizioni di sicurezza;
+
+f.
+
+sono soddisfatte per analogia le condizioni di cui all’articolo 3 capoverso 1
+lettere a–e della legge federale del 5 ottobre 198439 sulle prestazioni della
+Confederazione nel campo dell’esecuzione delle pene e delle misure
+(LPPM).
+
+Art. 15k
+
+Entità dei sussidi
+(art. 82 cpv. 1 LStr)
+
+1 Il sussidio della Confederazione ammonta al massimo al 35 per cento dei costi di
+
+costruzione ed equipaggiamento riconosciuti, se lo stabilimento carcerario costruito,
+ampliato o trasformato offre almeno 20 posti di carcerazione.
+2 Il sussidio della Confederazione ammonta al massimo al 60 per cento dei costi di
+
+costruzione ed equipaggiamento riconosciuti, se lo stabilimento carcerario costruito,
+ampliato o trasformato offre almeno 50 posti di carcerazione.
+
+38
+39
+
+Introdotta dal n. I dell’O del 26 mar. 2014, in vigore dal 1° feb. 2014 (RU 2014 865).
+RS 341
+
+9
+
+142.281
+
+Migrazione
+
+3 La Confederazione si assume fino al 100 per cento dei costi di costruzione ed equi-
+
+paggiamento riconosciuti, se lo stabilimento carcerario costruito, ampliato o trasformato offre almeno 50 posti di carcerazione ed è prioritariamente destinato a garantire l’esecuzione degli allontanamenti nel settore dell’asilo direttamente dagli alloggi
+della Confederazione.
+Art. 15l
+
+Metodo di calcolo
+
+1 La Confederazione calcola i suoi sussidi ai costi riconosciuti di costruzione, di
+
+ampliamento e di trasformazione secondo il metodo dei sussidi forfettari per singolo
+posto (art. 4 cpv. 2 LPPM40).
+2 Il DFGP definisce i principi di calcolo e un sussidio forfettario per singolo posto di
+
+«carcerazione amministrativa».
+Art. 15m
+
+Sussidi di costruzione
+
+Ai sussidi di costruzione si applicano per analogia gli articoli 12 capoverso 2
+(metodo di calcolo), 13 (costi di costruzione riconosciuti), 15 (determinazione dei
+sussidi forfetari e dei supplementi; adeguamento all’evoluzione dei costi e al rincaro), 19 capoversi 2–4 (sussidi forfetari per singolo posto), 20 (supplementi relativi
+alla sicurezza) e 20b (supplementi per lavori di sistemazione esterna e le attrezzature
+mobili in caso di nuova costruzione e di trasformazione) dell’ordinanza del
+21 novembre 200741 sulle prestazioni della Confederazione nel campo dell’esecuzione delle pene e delle misure (OPPM).
+Art. 15n
+
+Notifica di cambiamenti di destinazione e restituzione di sussidi
+(art. 82 cpv. 1 LStr)
+
+1 Occorre notificare senza indugio all’Ufficio federale di giustizia (UFG) ogni cam-
+
+biamento di destinazione di uno stabilimento sussidiato.
+2 Alla restituzione dei sussidi si applica per analogia l’articolo 12 capoversi 1 e 2
+
+LPPM42.
+3 L’UFG può ridurre l’importo da restituire o rinunciare alla restituzione se:
+
+40
+41
+42
+
+10
+
+a.
+
+il cambiamento di destinazione è di breve durata;
+
+b.
+
+lo stabilimento viene utilizzato per l’esecuzione di altre tipologie di carcerazione o per l’adempimento di compiti di esecuzione dettati dal diritto federale.
+
+RS 341
+RS 341.1
+RS 341
+
+Esecuzione dell’allontanamento e dell’espulsione di stranieri. O
+
+Art. 15o
+
+142.281
+
+Organizzazione e procedura
+(art. 82 cpv. 1 LStr)
+
+1 Prima di emanare la decisione di concessione del sussidio, l’UFG sente l’UFM in
+
+merito al fabbisogno di nuovi posti di carcerazione e all’ubicazione della costruzione
+prevista.
+2 Per il rimanente, la procedura è retta per analogia dagli articoli 25–33 OPPM43.
+
 Sezione 2: Ammissione provvisoria
-Art. 1637
+Art. 1644
 
 Competenza
 
 L’UFM dispone l’ammissione provvisoria e la esegue nella misura in cui la LStr non
 ne attribuisca la competenza ai Cantoni.
-Art. 1738
+Art. 1745
 
 Proposta di ammissione provvisoria
 
@@ -618,54 +769,47 @@ competenti possono proporre l’ammissione provvisoria solo se l’esecuzione de
 
 vamente tutte le misure necessarie per l’esecuzione dell’allontanamento. Se con il
 proprio comportamento lo straniero rende impossibile l’esecuzione dell’allontanamento, non si dispone un’ammissione provvisoria.
-Art. 1839
+Art. 1846
 
 Rifugiati ammessi provvisoriamente
 
 Lo statuto dei rifugiati ammessi provvisoriamente e gli standard dell’aiuto sociale
 sono retti dalle medesime disposizioni applicabili ai rifugiati cui la Svizzera ha
 concesso asilo.
-Art. 1940
-Art. 2041
+
+43
+44
+45
+46
+
+RS 341.1
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5567).
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5567).
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5567).
+
+11
+
+142.281
+
+Migrazione
+
+Art. 1947
+Art. 2048
 
 Documenti di legittimazione
 
 1 Gli stranieri ai quali è stata concessa l’ammissione provvisoria devono depositare
 
 presso l’UFM i documenti di viaggio, come pure eventuali documenti di legittimazione stranieri in loro possesso.
-1bis Se le persone ammesse provvisoriamente non li depositano, l’UFM può confiscare i loro documenti di viaggio. I documenti di viaggio non depositati sono considerati persi e sono iscritti nel sistema di ricerca informatizzato di polizia (RIPOL).42
+1bis Se le persone ammesse provvisoriamente non li depositano, l’UFM può confiscare i loro documenti di viaggio. I documenti di viaggio non depositati sono considerati persi e sono iscritti nel sistema di ricerca informatizzato di polizia (RIPOL).49
 2 Conformemente
 
 alla decisione dell’UFM, le autorità cantonali rilasciano allo
-straniero una carta di soggiorno F, di validità limitata al massimo a un anno e prorogabile. La carta di soggiorno F vale nei confronti di tutte le autorità federali e canto-
+straniero una carta di soggiorno F, di validità limitata al massimo a un anno e prorogabile. La carta di soggiorno F vale nei confronti di tutte le autorità federali e cantonali come documento d’identità. Attesta unicamente lo statuto giuridico e non autorizza a varcare la frontiera.
 
-37
-38
-39
-40
-41
-42
-
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5567).
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5567).
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5567).
-Abrogato dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5567).
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5567).
-Nuovo testo giusta il n. I 4 dell’O del 15 ott. 2008 sugli adeguamenti alla legge federale
-sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008
-(RU 2008 4943).
-
-9
-
-142.281
-
-Cittadinanza. Domicilio. Dimora
-
-nali come documento d’identità. Attesta unicamente lo statuto giuridico e non autorizza a varcare la frontiera.
 3 Il luogo di soggiorno e, se del caso, il permesso per l’esercizio di un’attività lucra-
 
 tiva sono iscritti nella carta di soggiorno F. Eventuali modifiche a tali iscrizioni sono
@@ -684,18 +828,39 @@ Art. 21
 Ripartizione sui Cantoni
 
 La ripartizione sui Cantoni e il cambiamento di Cantone di persone ammesse provvisoriamente sono retti dagli articoli 21 e 22 dell’ordinanza 1 sull’asilo dell’11 agosto
-199943.
-Art. 22 e 2344
-Art. 2445
+199950.
+
+47
+48
+49
+
+50
+
+12
+
+Abrogato dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5567).
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5567).
+Nuovo testo giusta il n. I 4 dell’O del 15 ott. 2008 sugli adeguamenti alla legge federale
+sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008
+(RU 2008 4943).
+RS 142.311
+
+Esecuzione dell’allontanamento e dell’espulsione di stranieri. O
+
+142.281
+
+Art. 22 e 2351
+Art. 2452
 
 Ricongiungimento familiare
 (art. 85 cpv. 7 LStr)
 
 La procedura concernente il ricongiungimento familiare delle persone ammesse
 provvisoriamente in Svizzera è retta dall’articolo 74 dell’ordinanza del 24 ottobre
-200746 sull’ammissione, il soggiorno e l’attività lucrativa (OASA).
-Art. 2547
-Art. 2648
+200753 sull’ammissione, il soggiorno e l’attività lucrativa (OASA).
+Art. 2554
+Art. 2655
 
 Revoca dell’ammissione provvisoria
 
@@ -708,34 +873,12 @@ all’UFM le circostanze che possono comportare la revoca dell’ammissione prov
 
 non sono più adempiute le condizioni necessarie per disporla secondo l’articolo 83
 capoversi 2–4 LStr., Essa deve prima consultare l’autorità che aveva proposto
-43
-44
-45
-46
-47
-48
-
-10
-
-RS 142.311
-Abrogati dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5567).
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5567).
-RS 142.201
-Abrogato dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5567).
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5567).
-
-Esecuzione dell’allontanamento e dell’espulsione di stranieri
-
-142.281
-
 l’ammissione provvisoria, se la sua decisione non si fonda su una richiesta di
 quest’ultima.
 3 L’UFM impartisce un termine di partenza adeguato sempreché non si disponga
 
 l’esecuzione immediata dell’allontanamento o dell’espulsione.
-Art. 26a49
+Art. 26a56
 
 Estinzione dell’ammissione provvisoria
 
@@ -749,18 +892,39 @@ b.
 
 ottenga uno statuto che gli permette di soggiornare in un altro Stato;
 
-c.
-
-soggiorni durante oltre 30 giorni all’estero senza essere in possesso di un
-visto di ritorno giusta l’articolo 7 dell’ordinanza del 14 novembre 201250
-concernente il rilascio di documenti di viaggio per stranieri (ODV) o di un
-passaporto per stranieri giusta l’articolo 4 capoverso 4 ODV;
-
+c.57 ...
 d.
+
+51
+52
+53
+54
+55
+56
+
+57
 
 sia tornato al Paese d’origine o di provenienza senza essere in possesso di un
 visto di ritorno ai sensi dell’articolo 7 ODV o di un passaporto per stranieri
 ai sensi dell’articolo 4 capoverso 4 ODV;
+
+Abrogati dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5567).
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5567).
+RS 142.201
+Abrogato dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5567).
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5567).
+Introdotto dal n. I dell’O del 24 ott. 2007 (RU 2007 5567). Nuovo testo giusta l’all. 4 n. 2
+dell’O del 14 nov. 2012 concernente il rilascio di documenti di viaggio per stranieri, in
+vigore dal 1° dic. 2012 (RU 2012 6049).
+Abrogata dal n. I dell’O del 26 mar. 2014, con effetto dal 1° feb. 2014 (RU 2014 865).
+
+13
+
+142.281
+
+Migrazione
 
 e.
 
@@ -771,7 +935,7 @@ f.
 
 notifichi la propria partenza e lasci il Paese.
 
-Sezione 2a:51 Decisione di allontanamento
+Sezione 2a:58 Decisione di allontanamento
 Art. 26b
 
 Contenuto della decisione di allontanamento
@@ -794,24 +958,7 @@ i mezzi coercitivi in caso d’inadempienza.
 2 La decisione di allontanamento deve essere motivata e prevedere un rimedio giuri-
 
 dico.
-
-49
-
-50
-51
-
-Introdotto dal n. I dell’O del 24 ott. 2007 (RU 2007 5567). Nuovo testo giusta l’all. 4 n. 2
-dell’O del 14 nov. 2012 concernente il rilascio di documenti di viaggio per stranieri, in
-vigore dal 1° dic. 2012 (RU 2012 6049).
-RS 143.5
-Introdotta dal n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5769).
-
-11
-
-142.281
 Art. 26c
-
-Cittadinanza. Domicilio. Dimora
 
 Invito senza formalità
 (art. 64 cpv. 2 LStr )
@@ -843,6 +990,17 @@ stranieri che entrano illegalmente.
 
 cui si fonda la decisione, sulla possibilità di avvalersi di rimedi giuridici e sulle
 conseguenze in caso di inosservanza del termine di partenza.
+
+58
+
+14
+
+Introdotta dal n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5769).
+
+Esecuzione dell’allontanamento e dell’espulsione di stranieri. O
+
+142.281
+
 3 L’UFM mette i fogli informativi a disposizione delle autorità competenti.
 
 Sezione 3: Disposizioni finali
@@ -850,7 +1008,7 @@ Art. 27
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 25 novembre 198752 concernente l’ammissione provvisoria degli
+L’ordinanza del 25 novembre 198759 concernente l’ammissione provvisoria degli
 stranieri è abrogata.
 Art. 28
 
@@ -858,18 +1016,7 @@ Disposizione transitoria
 
 L’UFM stabilisce secondo l’articolo 26 della presente ordinanza il termine di partenza per i cittadini jugoslavi con ultimo domicilio nel Kosovo la cui ammissione
 provvisoria per gruppi è stata revocata con l’entrata in vigore della presente ordinanza e cui le autorità cantonali non hanno sinora impartito alcun termine di partenza.
-
-52
-
-12
-
-[RU 1987 1669, 1990 1579, 1991 1165, 1995 5041]
-
-Esecuzione dell’allontanamento e dell’espulsione di stranieri
-
-Art. 28a53
-
-142.281
+Art. 28a60
 
 Disposizioni transitorie della modifica del 16 dicembre 2005
 
@@ -881,7 +1028,22 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 1999.
 
-Disposizioni finali della modifica del 24 marzo 200454
+59
+60
+
+[RU 1987 1669, 1990 1579, 1991 1165, 1995 5041]
+Introdotto dal n. I 2 dell’O dell’8 nov. 2006 concernente la modifica di ordinanze nel
+contesto della messa in vigore parziale delle modifiche del 16 dic. 2005 della L sull’asilo,
+della L sull’assicurazione malattie e della L sull’assicurazione per la vecchiaia e per i
+superstiti, in vigore dal 1° gen. 2007 (RU 2006 4739).
+
+15
+
+142.281
+
+Migrazione
+
+Disposizioni finali della modifica del 24 marzo 200461
 1 L’indennità
 
 per l’aiuto immediato (art. 15b) e l’indennità per l’esecuzione
@@ -897,90 +1059,78 @@ dall’entrata in vigore della presente ordinanza. Non è versata l’indennità
 l’esecuzione dell’allontanamento alle persone per le quali la Confederazione ha
 garantito ai Cantoni il rimborso delle spese d’aiuto sociale secondo l’articolo 88
 capoverso 1 lettera a LAsi nell’ambito del sostegno all’esecuzione conformemente
-all’articolo 22a LDDS55.
+all’articolo 22a LDDS62.
 
-Disposizioni finali della modifica del 1° marzo 200656
+Disposizioni finali della modifica del 1° marzo 200663
 1 L’UFM versa ai Cantoni, con effetto retroattivo per il 2005, la differenza tra
 
 l’indennità per l’aiuto immediato di cui all’articolo 15b capoverso 5 e l’indennità per
 l’aiuto immediato di cui all’articolo 15b capoverso 5 nella versione del 24 marzo
-200457. Il versamento ha luogo nel secondo trimestre del 2006.
-53
+200464. Il versamento ha luogo nel secondo trimestre del 2006.
+2 L’indennità per l’aiuto immediato di cui all’articolo 15b capoverso 5 è adeguata
 
-54
-55
+per la prima volta al rincaro per il 2007.
 
-56
-57
+61
+62
 
-Introdotto dal n. I 2 dell’O dell’8 nov. 2006 concernente la modifica di ordinanze nel
-contesto della messa in vigore parziale delle modifiche del 16 dic. 2005 della L sull’asilo,
-della L sull’assicurazione malattie e della L sull’assicurazione per la vecchiaia e per i
-superstiti, in vigore dal 1° gen. 2007 (RU 2006 4739).
+63
+64
+
+16
+
 RU 2004 1549
 [CS 1 117; RU 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 cpv. 2, 1991 362 n. II 11
 1034 n. III, 1995 146, 1999 1111 2253 2262 all. n. 1, 2000 1891 n. IV 2, 2002 685 n. I 1
 701 n. I 1 3988 all. n. 3, 2003 4557 all. n. II 2, 2004 1633 n. I 1 4655 n. I 1, 2005 5685 all.
 n. 2, 2006 979 art. 2 n. 1 1931 art. 18 n. 1 2197 all. n. 3 3459 all. n. 1 4745 all. n. 1, 2007
-359 all. n. 1. RU 2007 5437 all. n. I]. Vedi ora: la LF del 16 dic. 2005 sugli stranieri (RS
-142.20).
+359 all. n. 1. RU 2007 5437 all. n. I]. Vedi ora: la LF del 16 dic. 2005 sugli stranieri
+(RS 142.20).
 RU 2006 927
 RU 2004 1649
 
-13
-
 142.281
 
-Cittadinanza. Domicilio. Dimora
+Esecuzione dell’allontanamento e dell’espulsione di stranieri. O
 
-2 L’indennità per l’aiuto immediato di cui all’articolo 15b capoverso 5 è adeguata
-
-per la prima volta al rincaro per il 2007.
-
-14
-
-142.281
-
-Esecuzione dell’allontanamento e dell’espulsione di stranieri
-
-Allegato 158
+Allegato 165
 (art. 26c cpv. 2)
 
 Accordi di associazione alla normativa di Schengen
 Gli accordi di associazione alla normativa di Schengen comprendono:
 
-58
-59
-60
-61
-62
-63
+65
+66
+67
+68
+69
+70
 
 a.
 
-Accordo del 26 ottobre 200459 tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Svizzera
+Accordo del 26 ottobre 200466 tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Svizzera
 all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen
 (AAS);
 
 b.
 
-Accordo del 26 ottobre 200460 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+Accordo del 26 ottobre 200467 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
 
 c.
 
-Accordo del 17 dicembre 200461 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+Accordo del 17 dicembre 200468 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
 sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
 
 d.
 
-Accordo del 28 aprile 200562 tra la Confederazione Svizzera e il Regno di
+Accordo del 28 aprile 200569 tra la Confederazione Svizzera e il Regno di
 Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti
 dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato
 che istituisce la Comunità europea;
 
 e.
 
-Protocollo del 28 febbraio 200863 tra la Confederazione Svizzera, l’Unione
+Protocollo del 28 febbraio 200870 tra la Confederazione Svizzera, l’Unione
 europea, la Comunità europea e il Principato del Liechtenstein sull’adesione
 del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera,
 l’Unione europea e la Comunità europea riguardante l’associazione della
@@ -994,10 +1144,10 @@ RS 0.362.32
 RS 0.362.33
 RS 0.362.311
 
-15
+17
 
 142.281
 
-16
+18
 
-Cittadinanza. Domicilio. Dimora
+Migrazione
