@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20140101-de-pdf-a.pdf"
+version: "2014-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20140201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20140201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. Januar 2014)
+vom 4. April 2007 (Stand am 1. Februar 2014)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -722,8 +722,8 @@ V des EFD vom 21. Sept. 2012 (AS 2012 5273), der V der OZD vom 26. Sept. 2012 (A
 vom 24. Mai 2013 (AS 2013 1539), vom 24. Juni 2013 (AS 2013 2063), vom 30. Juli
 2013 (AS 2013 2471), vom 27. Aug. 2013 (AS 2013 2801), der V des EFD vom 11. Sept.
 2013 (AS 2013 3169), der V der OZD vom 27. Sept. 2013 (AS 2013 3259), vom 28. Okt.
-2013 (AS 2013 3547), vom 21. Nov. 2013 (AS 2013 4127) und vom 24. Dez. 2013, in
-Kraft seit 1. Jan. 2014 (AS 2014 65).
+2013 (AS 2013 3547), vom 21. Nov. 2013 (AS 2013 4127), vom 24. Dez. 2013 (AS 2014
+65) und vom 28. Jan. 2014, in Kraft seit 1. Febr. 2014 (AS 2014 367).
 SR 632.10 Anhang
 
 631.012
@@ -1498,11 +1498,11 @@ Zwecken
 
 40.—
 
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
 zur Herstellung von
 Nahrungsmitteln mit
+Futtermittelanfall
+zur menschlichen
+Ernährung ohne
 Futtermittelanfall
 zur Herstellung von
 Nahrungsmitteln mit
@@ -1528,9 +1528,9 @@ Zwecken
 ––.20
 
 40.—
-10.—
 ––.35
-7.20
+10.—
+6.––
 10.—
 10.—
 10.—
