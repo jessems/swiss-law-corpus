@@ -4,8 +4,8 @@ sr: "412.101.241"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/510"
 title: "Ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/510/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-510-20130101-fr-pdf-a.pdf"
+version: "2014-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/510/20140201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-510-20140201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,11 +13,11 @@ format: "pdf"
 Ordonnance du SEFRI
 concernant les conditions minimales relatives à la culture
 générale dans la formation professionnelle initiale
-du 27 avril 2006 (Etat le 1er janvier 2013)
+du 13 décembre 2013 (Etat le 1er février 2014)
 
-Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI)1,
-vu l’art. 19 de l’ordonnance du 19 novembre 20032 sur la formation professionnelle
-(OFPr),
+Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI),
+vu l’art. 19 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle
+(OFPr)1,
 arrête:
 
 Section 1
@@ -69,24 +69,19 @@ e.
 la concrétisation de l’égalité des chances pour les personnes en formation
 des deux sexes dont le parcours scolaire et le vécu culturel sont différents.
 
-RO 2006 3301
+3 Tous les lieux de formation ont pour tâche l’approfondissement et l’application des
+compétences de bases.
+
+RO 2014 255
 1
-La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
-été tenu compte de cette mod. dans tout le texte.
-2
 RS 412.101
 
 1
 
 412.101.241
+Art. 3
 
 Formation professionnelle
-
-3 Tous les lieux de formation ont pour tâche l’approfondissement et l’application des
-compétences de bases.
-
-Art. 3
 
 Durée et dotation horaire
 
@@ -156,10 +151,11 @@ Objet
 
 La procédure de qualification sert à attester que les personnes en formation ont
 atteint les objectifs de la formation concrétisés dans le plan d’étude école.
+
 2
 
 Conditions minimales relatives à la culture générale dans la formation
-professionnelle initiale
+professionnelle initiale. O du SEFRI
 
 Art. 7
 
@@ -167,7 +163,7 @@ Art. 7
 
 Domaines partiels
 
-Le domaine de qualification « culture générale » comprend les domaines partiels
+Le domaine de qualification «culture générale» comprend les domaines partiels
 suivants:
 a.
 
@@ -289,7 +285,7 @@ fait l’objet d’une mention dans le bulletin de notes.
 4
 
 Conditions minimales relatives à la culture générale dans la formation
-professionnelle initiale
+professionnelle initiale. O du SEFRI
 
 412.101.241
 
@@ -326,7 +322,7 @@ deux représentants des cantons;
 
 c.
 
-deux représentants des organisations du monde du travail;
+trois représentants des organisations du monde du travail;
 
 d.
 
@@ -338,16 +334,15 @@ deux représentants de la Conférence des directeurs des écoles professionnelle
 
 f.
 
-deux représentants des institutions de formation du corps enseignant en
-charge de la culture générale.
+trois représentants des institutions de formation du corps enseignant en charge de la culture générale.
 
 3 Les régions linguistiques et les sexes sont représentés équitablement au sein de la
 
 commission.
 4 La commission s’auto-constitue et règle son organisation.
-5 Elle ne tombe pas dans le champ d’application de l’ordonnance du 3 juin 19963 sur
-les commissions.
+5 Elle ne tombe pas dans le champ d’application des art. 8a à 8i de l’ordonnance du
 
+25 novembre 1998 sur l’organisation du gouvernement et de l’administration2.
 Art. 16
 
 Tâches
@@ -357,10 +352,9 @@ Tâches
 cadre de l’enseignement de la culture générale.
 2 Elle dépose des demandes de mise à jour au SEFRI.
 
-3
+2
 
-[RO 1996 1651, 2000 1157, 2008 5949 ch. II. RO 2009 6137 ch. II 1]. Voir actuellement:
-l’art. 8a ss. OLOGA (RS 172.010.1).
+RS 172.010.1
 
 5
 
@@ -376,25 +370,22 @@ Art. 17
 
 Abrogation du droit en vigueur
 
-Le règlement du 1er janvier 1997 concernant la branche de culture générale à
-l’examen de fin d’apprentissage des professions de l’industrie et de l’artisanat est
-abrogé.
+L’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales
+relatives à la culture générale dans la formation professionnelle initiale3 est abrogée.
 Art. 18
-
-Adaptation des plans d’étude école existants
-
-Les plans d’étude école existants doivent être adaptés à la présente ordonnance et au
-plan d’études cadre d’ici au 31 décembre 2008.
-Art. 19
 
 Dispositions transitoires
 
 Les dispositions relatives aux procédures de qualification ne sont applicables
 qu’avec l’entrée en vigueur des plans d’étude école.
-Art. 20
+Art. 19
 
 Entrée en vigueur
 
-La présente ordonnance entre en vigueur le 1er mai 2006.
+La présente ordonnance entre en vigueur le 1er février 2014.
+
+3
 
 6
+
+[RO 2006 3301]
