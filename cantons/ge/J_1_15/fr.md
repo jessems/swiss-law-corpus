@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 15"
 title: "Loi concernant la Chambre des relations collectives de travail"
 lang: "fr"
-version: "2011-09-27"
-source: "https://www.lexfind.ch/tolv/173222/fr"
+version: "2014-02-01"
+source: "https://www.lexfind.ch/tolv/173223/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31218"
 format: "pdf"
 ---
@@ -41,12 +41,14 @@ Art. 2 Entreprises concernées
 Les compétences de la chambre s’étendent à toutes les entreprises soumises ou non à la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce, du 13 mars 1964.
 Art. 3 (7) Composition
 1 La chambre est composée :
-a) d’un président et son suppléant, titulaires du brevet d’avocat ou professeurs de droit à l’université, élus par le Grand Conseil après consultation des partenaires sociaux;
+a) d'un président et son suppléant, titulaires d'une licence en droit ou d'une maîtrise en droit ou du brevet de président du Tribunal des prud'hommes, ou professeurs de droit à
+l'université, ou disposant de compétences jugées équivalentes, élus par le Grand Conseil après consultation des partenaires sociaux;(8)
 b) de 4 assesseurs (2 employeurs et 2 salariés) et de leurs suppléants (8 employeurs et 8 salariés), nommés par les juges prud’hommes.
 2 Le président et le suppléant sont soumis par analogie aux articles 5, alinéa 1, lettres a à c, f et g, et 6, alinéa 1, lettres a à c, de la loi sur l’organisation judiciaire, du 26 septembre
 2010.
 Art. 4 Désignation du président et des membres
-1 Tous les 6 ans, au début de chaque législature prud’homale, le Grand Conseil élit le président de la chambre et son suppléant. (7)
+1 Tous les 6 ans, au début de chaque législature prud'homale, le Grand Conseil élit le président de la chambre et son suppléant. Les juges de la Cour de justice peuvent suppléer ces
+derniers en cas de besoin.(8)
 2 Les juges assesseurs et leurs suppléants sont désignés de la manière suivante :
 a) aussitôt après la prestation de serment qui suit leur élection, les juges prud’hommes employeurs et salariés sont réunis en assemblées générales distinctes par les soins du
 greffe de la juridiction des prud’hommes;
@@ -90,9 +92,9 @@ Art. 11 Huis clos
 Les débats devant la chambre, en tant qu’instance de conciliation, ont lieu à huis clos.
 Art. 12 Interdiction de médiatisation et de mesures de combat
 1 Jusqu’à la fin de la procédure de conciliation, les parties doivent s’abstenir de toute médiatisation et de toutes mesures de combat telles que suspension générale ou partielle du
+
 travail, grève, lock-out, boycottage.
 2 Celui qui enfreint l’interdiction statuée à l’alinéa premier sera puni d’une amende de 5 000 F au plus. (2)
-
 3 La chambre prononce l'amende. (2)
 4 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (4)
 Art. 13 Information du public
@@ -156,6 +158,10 @@ Entrée en vigueur
 01.01.2011
 27.09.2011
 
+29.11.2013
+
+01.02.2014
+
 Modifications :
 1. n. : 1/1f; n.t. : 1/1c, 7
 2. n. : 12/3-4; n.t. : 12/2, 18
@@ -165,3 +171,4 @@ Modifications :
 6. n.t. : rectification selon 7C/1, B 2 05 (3/1a, 4/2b, 17)
 7. n.t. : 1/1f, 3, 4/2d, 4/3, 5, 6/1 phr. 1, 6/2, 6/4, 6/5, 7, chap. II, 15;
 a. : 1/1d, 4/1 phr. 2, 6/6, 9, 17
+8. n.t. : 3/1a, 4/1
