@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/597"
 title: "Ordinanza del 4 settembre 2013 sullo svolgimento di fasi di test relative alle misure di accelerazione nel settore dell'asilo (Ordinanza sulle fasi di test, OTest)"
 short: "OTest"
 lang: "it"
-version: "2013-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/597/20131001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-597-20131001-it-pdf-a.pdf"
+version: "2014-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/597/20140201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-597-20140201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di accelerazione nel settore dell’asilo
 142.318.1
 
 (Ordinanza sulle fasi di test, OTest)
-del 4 settembre 2013 (Stato 1° ottobre 2013)
+del 4 settembre 2013 (Stato 1° febbraio 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 112b capoverso 2 della legge del 26 giugno 19981 sull’asilo (LAsi),
@@ -48,10 +48,10 @@ Nei centri della Confederazione non possono essere presentate domande d’asilo.
 presentazione delle domande d’asilo è retta dall’articolo 19 LAsi.
 Art. 4
 
-Assegnazione a un centro della Confederazione
+Lingua della procedura
+(in deroga all’art. 16 cpv. 2 e 3 LAsi)2
 
 1 I richiedenti l’asilo la cui domanda deve essere trattata nel quadro di fasi di test
-
 sono scelti a caso e assegnati a un centro della Confederazione. L’assegnazione
 rispetta il principio dell’unità della famiglia. È debitamente considerato il bene del
 minore.
@@ -59,19 +59,23 @@ minore.
 
 oggetto di una procedura d’asilo in Svizzera non sono assegnati a un centro della
 Confederazione.
-3 I richiedenti l’asilo non possono rivendicare alcun diritto al trattamento della loro
-
-domanda d’asilo in una fase di test o al di fuori di essa.
 RU 2013 3075
 1
 RS 142.31
+2
+Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014
+(RU 2013 5363).
 
 1
 
 142.318.1
-Art. 5
 
-Cittadinanza. Domicilio. Dimora
+Migrazione
+
+3 I richiedenti l’asilo non possono rivendicare alcun diritto al trattamento della loro
+
+domanda d’asilo in una fase di test o al di fuori di essa.
+Art. 5
 
 Persona di fiducia per richiedenti l’asilo minorenni
 non accompagnati
@@ -90,7 +94,7 @@ Art. 7
 
 Validità della LAsi e della LStr
 
-La LAsi e la legge federale del 16 dicembre 20052 sugli stranieri (LStr) si applicano
+La LAsi e la legge federale del 16 dicembre 20053 sugli stranieri (LStr) si applicano
 alle procedure d’asilo condotte nel quadro di fasi di test, a meno che la presente
 ordinanza non disponga altrimenti in merito alla procedura d’asilo di prima istanza,
 alla procedura di allontanamento, come pure alle questioni finanziarie connesse.
@@ -129,20 +133,22 @@ Centri di procedura, di attesa e di partenza
 1 Le fasi di test si svolgono in centri della Confederazione gestiti dall’UFM. Questi
 
 possono essere adibiti a centri di procedura, di attesa o di partenza.
-2 I richiedenti l’asilo sono alloggiati in un centro di procedura in particolare:
 
-a.
-
-2
+3
 
 2
 
-nel quadro di una procedura celere (art. 17), dall’inizio della fase preparatoria alla scadenza del termine di ricorso;
 RS 142.20
 
 O sulle fasi di test
 
 142.318.1
+
+2 I richiedenti l’asilo sono alloggiati in un centro di procedura in particolare:
+
+a.
+
+nel quadro di una procedura celere (art. 17), dall’inizio della fase preparatoria alla scadenza del termine di ricorso;
 
 b.
 
@@ -206,18 +212,18 @@ d.
 
 adotta i provvedimenti di sicurezza necessari per garantire un esercizio ordinato.
 
+3
+
+142.318.1
+
+Migrazione
+
 3 Il Cantone o il Comune d’ubicazione può delegare a terzi l’adempimento di tutti o
 
 parte dei compiti di cui al capoverso 2.
 4 La concessione di prestazioni d’aiuto sociale e del soccorso d’emergenza è retta
 
 dal diritto cantonale.
-3
-
-142.318.1
-
-Cittadinanza. Domicilio. Dimora
-
 5 L’UFM versa al Cantone o al Comune d’ubicazione sussidi federali, stabiliti con-
 
 trattualmente, a titolo di indennizzo delle spese amministrative, di personale e di
@@ -225,7 +231,7 @@ altre spese sostenute nell’adempimento dei compiti di cui al capoverso 2. Tale
 indennizzo può avvenire anche mediante somme forfettarie.
 6 Le rimanenti disposizioni della presente ordinanza quanto ai centri della Confede-
 
-razione nonché l’articolo 16b dell’ordinanza 1 dell’11 agosto 19993 sull’asilo
+razione nonché l’articolo 16b dell’ordinanza 1 dell’11 agosto 19994 sull’asilo
 (OAsi 1) sono applicati per analogia anche ai centri cantonali o comunali.
 Art. 12
 
@@ -259,26 +265,28 @@ immediatamente della notificazione. Se il richiedente l’asilo è entrato in cl
 
 Art. 14
 
-Lingua della procedura
-(in deroga all’art. 16 cpv. 2 LAsi)
+Lingua della procedura5
+(in deroga all’art. 16 cpv. 2 e 3 LAsi)
 
 1 Le istanze dei richiedenti l’asilo che si trovano presso il centro della Confedera-
 
 zione vanno inoltrate nella lingua ufficiale del Cantone d’ubicazione.
-2 Nel centro della Confederazione, l’UFM notifica le decisioni nella lingua ufficiale
-
-del Cantone d’ubicazione.
-
-3
+4
+5
 
 4
 
 RS 142.311
+Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014
+(RU 2013 5363).
 
 O sulle fasi di test
 
 142.318.1
 
+2 Nel centro della Confederazione, l’UFM notifica le decisioni nella lingua ufficiale
+
+del Cantone d’ubicazione.
 3 L’UFM può derogare eccezionalmente dai capoversi 1 e 2 se:
 
 a.
@@ -289,25 +297,13 @@ b.
 
 in considerazione delle domande entrate o della situazione a livello di personale, ciò è provvisoriamente necessario per un disbrigo efficiente e tempestivo delle domande.
 
-Art. 15
-
-Disposizioni procedurali speciali
-(in deroga all’art. 26 cpv. 2bis LAsi)
-
-1 Se sussistono indizi che un richiedente l’asilo sedicente minorenne ha già raggiun-
-
-to la maggiore età, l’UFM può disporre una perizia volta ad accertarne l’effettiva
-età.
-2 Se è stata ordinata l’esecuzione dell’allontanamento, al momento della notifica-
-
-zione di una decisione conformemente agli articoli 32–35a e 38–41 LAsi, l’UFM
-consegna simultaneamente gli atti procedurali al richiedente l’asilo o al suo procuratore.
+Art. 156
 
 Sezione 2: Procedura di prima istanza
 Art. 16
 
 Fase preparatoria
-(in deroga all’art. 26 LAsi)
+(in deroga agli art. 25a e 26 LAsi)7
 
 1 Dopo l’assegnazione al centro della Confederazione inizia la fase preparatoria.
 
@@ -317,8 +313,8 @@ massimo 21 giorni.
 
 norma li fotografa e ne allestisce schede dattiloscopiche. Può rilevare altri dati
 biometrici, disporre perizie volte ad accertarne l’effettiva età conformemente
-all’articolo 15 capoverso 1, verificare mezzi di prova e documenti di viaggio e di
-identità ed effettuare accertamenti specifici sull’origine e l’identità.
+all’articolo 17 capoverso 3bis LAsi, verificare mezzi di prova e documenti di viaggio
+e di identità ed effettuare accertamenti specifici sull’origine e l’identità.8
 3 L’UFM può interrogare i richiedenti l’asilo sulla loro identità, sull’itinerario del
 
 viaggio e sommariamente sui motivi per cui hanno lasciato il loro Paese. Chiarifica
@@ -333,12 +329,23 @@ effettuati durante la fase preparatoria.
 5 L’UFM può incaricare terzi di svolgere compiti di cui al capoverso 2. I terzi incari-
 
 cati sottostanno allo stesso obbligo del segreto che vincola il personale della Confederazione.
+
+6
+7
+8
+
+Abrogato dal n. I dell’O del 13 dic. 2013, con effetto dal 1° feb. 2014 (RU 2013 5363).
+Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014
+(RU 2013 5363).
+Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014
+(RU 2013 5363).
+
 5
 
 142.318.1
 Art. 17
 
-Cittadinanza. Domicilio. Dimora
+Migrazione
 
 Procedura celere
 
@@ -399,7 +406,7 @@ tere d–h.
 
 vanno notificate entro tre giorni lavorativi dall’approvazione, da parte dello Stato
 Dublino interpellato, della domanda di trasferimento secondo gli articoli 19 e 20 del
-regolamento (CE) n. 343/20034.
+regolamento (CE) n. 343/20039.
 Art. 19
 
 Procedura al di fuori delle fasi di test
@@ -410,7 +417,7 @@ sentiti risulta impossibile emanare una decisione di prima istanza nel quadro de
 procedura celere, la domanda d’asilo viene trattata secondo una procedura al di fuori
 delle fasi di test e il richiedente l’asilo è assegnato a un Cantone.
 
-4
+9
 
 6
 
@@ -422,10 +429,10 @@ O sulle fasi di test
 
 142.318.1
 
-2 Il passaggio a una procedura al di fuori delle fasi di test interviene segnatamente
+2 Il passaggio a una procedura al di fuori delle fasi di test interviene in particolare
+qualora si rendano necessari ulteriori chiarimenti o se l’UFM ha deciso di trattare le
+domande d’asilo conformemente all’articolo 37b LAsi.10
 
-qualora si rendano necessari ulteriori chiarimenti conformemente all’articolo 41
-LAsi o se l’UFM ha fissato delle priorità per il trattamento delle domande d’asilo.
 Art. 20
 
 Rappresentanti delle istituzioni di soccorso durante le fasi di test
@@ -441,7 +448,7 @@ in base alla chiave di riparto
 
 1 Al Cantone d’ubicazione del centro della Confederazione sono computati i posti
 
-nella sua quota parte stabilita nella chiave di riparto di cui all’articolo 21 capoverso 1 OAsi 15. Per il resto vigono le convenzioni concluse con i Cantoni sul computo
+nella sua quota parte stabilita nella chiave di riparto di cui all’articolo 21 capoverso 1 OAsi 111. Per il resto vigono le convenzioni concluse con i Cantoni sul computo
 dei posti dei centri della Confederazione.
 2 Le persone nei cui confronti è stata ordinata l’esecuzione dell’allontanamento in
 
@@ -474,8 +481,11 @@ Consulenza sulla procedura d’asilo
 La consulenza comprende segnatamente l’informazione dei richiedenti l’asilo sui
 loro diritti e i loro obblighi nella procedura d’asilo.
 
-5
+10
+11
 
+Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014
+(RU 2013 5363).
 RS 142.311
 
 7
@@ -483,7 +493,7 @@ RS 142.311
 142.318.1
 Art. 25
 
-Cittadinanza. Domicilio. Dimora
+Migrazione
 
 Rappresentanza legale
 
@@ -620,7 +630,7 @@ sette giorni.
 
 142.318.1
 
-Cittadinanza. Domicilio. Dimora
+Migrazione
 
 2 Se circostanze particolari quali la situazione familiare o problemi di salute lo
 
@@ -661,7 +671,7 @@ gendo il Cantone d’ubicazione, la Conferenza dei direttori cantonali delle ope
 sociali e la Conferenza delle direttrici e dei direttori cantonali di giustizia e polizia e
 applicando criteri definiti congiuntamente, lo sviluppo delle spese del soccorso
 d’emergenza per le persone la cui decisione di allontanamento è stata emanata nel
-quadro delle fasi di test. La procedura è retta per analogia dall’articolo 30 capoversi 3–5 dell’ordinanza 2 dell’11 agosto 19996 sull’asilo (OAsi 2).
+quadro delle fasi di test. La procedura è retta per analogia dall’articolo 30 capoversi 3–5 dell’ordinanza 2 dell’11 agosto 199912 sull’asilo (OAsi 2).
 2 Il DFGP adegua l’importo della somma forfettaria per il soccorso d’emergenza a
 
 favore del Cantone d’ubicazione in base ai risultati di cui al capoverso 1.
@@ -672,7 +682,7 @@ Altri sussidi
 I contributi forfettari alle spese per la sicurezza a favore dei Cantoni d’ubicazione
 dei centri della Confederazione e i sussidi per lo svolgimento di programmi
 d’occupazione destinati alle persone che soggiornano nei centri della Confederazione sono versati in base all’articolo 91 capoversi 2ter e 4bis LAsi.
-6
+12
 
 10
 
@@ -706,7 +716,7 @@ Art. 36
 
 Aiuto finanziario supplementare
 
-1 Nel quadro dell’aiuto individuale al ritorno secondo l’articolo 74 OAsi 27, l’UFM
+1 Nel quadro dell’aiuto individuale al ritorno secondo l’articolo 74 OAsi 213, l’UFM
 
 può concedere un aiuto finanziario supplementare alle persone nelle fasi di test.
 2 L’aiuto finanziario supplementare è di al massimo:
@@ -730,7 +740,7 @@ soggiorno. L’importo può essere ridotto quanto più si protrae il soggiorno i
 
 alcun aiuto finanziario supplementare. Per il resto si applica per analogia l’articolo 76a OAsi 2.
 
-7
+13
 
 RS 142.312
 
@@ -738,7 +748,7 @@ RS 142.312
 
 142.318.1
 
-Cittadinanza. Domicilio. Dimora
+Migrazione
 
 Capitolo 6: Procedura di ricorso a livello federale
 Art. 37
@@ -769,7 +779,7 @@ Ordine di carcerazione
 1 Riguardo
 
 alle persone che soggiornano in un centro della Confederazione, la
-competenza di ordinare la carcerazione preliminare (art. 75 LStr8) spetta al Cantone
+competenza di ordinare la carcerazione preliminare (art. 75 LStr14) spetta al Cantone
 d’ubicazione.
 
 2 Se la decisione di allontanamento è stata notificata in un centro della Confedera-
@@ -782,14 +792,14 @@ Art. 40
 Partecipazione alle spese di carcerazione
 
 L’UFM stipula con le autorità preposte alla giustizia e alla sicurezza del Cantone
-d’ubicazione una convenzione amministrativa sull’esecuzione del fermo conformemente all’articolo 73 e della carcerazione conformemente agli articoli 75–78 LStr9
+d’ubicazione una convenzione amministrativa sull’esecuzione del fermo conformemente all’articolo 73 e della carcerazione conformemente agli articoli 75–78 LStr15
 per le persone che soggiornano in un centro della Confederazione. L’ammontare del
-contributo forfettario si fonda sull’articolo 15 dell’ordinanza dell’11 agosto 199910
+contributo forfettario si fonda sull’articolo 15 dell’ordinanza dell’11 agosto 199916
 concernente l’esecuzione dell’allontanamento e dell’espulsione di stranieri.
 
-8
-9
-10
+14
+15
+16
 
 12
 
@@ -803,7 +813,16 @@ O sulle fasi di test
 
 Capitolo 8: Disposizione finale
 Art. 41
-La presente modifica entra in vigore il 1° ottobre 2013 e ha effetto fino al 28 settembre 2015.
+1 La presente modifica entra in vigore il 1° ottobre 2013 e ha effetto fino al 28 set-
+
+tembre 2015.
+2 La modifica del 13 dicembre 2013 entra in vigore il 1° febbraio 2014 e ha effetto
+
+fino al 28 settembre 2015.17
+
+17
+
+Introdotto dal n. I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014 (RU 2013 5363).
 
 13
 
@@ -811,4 +830,4 @@ La presente modifica entra in vigore il 1° ottobre 2013 e ha effetto fino al 28
 
 14
 
-Cittadinanza. Domicilio. Dimora
+Migrazione
