@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "551.11"
 title: "Kantonspolizeiverordnung"
 lang: "de"
-version: "2012-04-01"
-source: "https://www.lexfind.ch/tolv/123969/de"
+version: "2014-02-01"
+source: "https://www.lexfind.ch/tolv/123972/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22289"
 format: "pdf"
 ---
@@ -32,15 +32,15 @@ b. das Personal der Verwaltung.
 
 Aufgabenträger
 
-§ 3.6 Das Polizeikorps besteht aus höchstens 42 Offizierinnen und Bestand des
-Offizieren sowie 2205 Unteroffizierinnen und Unteroffizieren, Gefrei- Polizeikorps
+§ 3.11 Das Polizeikorps besteht aus höchstens 48 Offizierinnen und Bestand des
+Offizieren sowie 2199 Unteroffizierinnen und Unteroffizieren, Gefrei- Polizeikorps
 ten, Soldatinnen und Soldaten sowie Aspirantinnen und Aspiranten.
 § 4. 1 Die Kantonspolizei ist der Sicherheitsdirektion6 unterstellt. Organisation
 2 Die Organisation der Kantonspolizei richtet sich unter Berücksichtigung betriebswirtschaftlicher Gesichtspunkte nach den polizeitaktischen Erfordernissen.
 3 Die Kommandantin oder der Kommandant und die ihr oder ihm
 direkt unterstellten Offizierinnen und Offiziere bilden das Polizeikommando.
 
-1. 4. 12 - 76
+1. 4. 14 - 84
 
 1
 
@@ -131,7 +131,7 @@ den im Rahmen des Projekts «Stellenbewertung Kantonspolizei» gültigen Grunds�
 § 16.8 Als Beförderung gilt die Verleihung eines höheren Dienst- Beförderung
 grades.
 
-1. 4. 12 - 76
+1. 4. 14 - 84
 
 3
 
@@ -226,7 +226,7 @@ und Lohnklasse gemäss bisheriger Regelung bei der Flughafen-Sicherheitspolizei.
 2 Das Polizeikommando bietet Zusatzausbildungen an, um Angehörigen der ehemaligen Flughafen-Sicherheitspolizei zu ermöglichen,
 eine ihrer bisherigen Funktion entsprechende Funktion beim Polizeikorps zu übernehmen.
 
-1. 4. 12 - 76
+1. 4. 14 - 84
 
 5
 
@@ -253,6 +253,8 @@ In Kraft seit 1. März 2011.
 In Kraft seit 1. April 2012.
 10 Fassung gemäss RRB vom 13. Dezember 2011 (OS 67, 104; ABl 2011, 3842).
 In Kraft seit 1. April 2012.
+11 Fassung gemäss RRB vom 23. Oktober 2013 (OS 69, 9; ABl 2013-11-01). In
+Kraft seit 1. Februar 2014.
 2
 
 6
