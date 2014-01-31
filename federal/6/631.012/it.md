@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20140101-it-pdf-a.pdf"
+version: "2014-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20140201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20140201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° gennaio 2014)
+del 4 aprile 2007 (Stato 1° febbraio 2014)
 
 Il Dipartimento federale delle finanze (DFF),
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -733,17 +733,17 @@ dei 30 giu. 2007 (RU 2007 3415), 24 lug. 2007 (RU 2007 3721), 31 ago. 2007 (RU 2
 4645), 31 ott. 2007 (RU 2007 5257), del DFF del 17 dic. 2007 (RU 2008 3), della DGD
 dei 27 feb. 2008 (RU 2008 687), 29 mag. 2008 (RU 2008 2625), del DFF dei 30 giu. 2008
 (RU 2008 3157), 30 giu. 2008 (RU 2008 3219), della DGD dei 28 lug. 2008 (RU 2008
-3677), 29 ago. 2008 (RU 2008 4147), 30 set. 2008 (RU 2008 4693), 29 ott. 2008
-(RU 2008 5161), 26 nov. 2008 (RU 2008 5991), del DFF del 19 dic. 2008 (RU 2009 87),
-della DGD dei 23 dic. 2008 (RU 2009 89), 30 gen. 2009 (RU 2009 579), 27 feb. 2009
-(RU 2009 1021), 25 mar. 2009 (RU 2009 1507), 29 apr. 2009 (RU 2009 1837), 27 mag.
-2009 (RU 2009 2619), 28 giu. 2009 (RU 2009 3549), dal n. II dell’O del DFF del 17 lug.
-2009 (RU 2009 3731), dal n. I delle O della DGD dei 29 lug. 2009 (RU 2009 3945),
-28 ago. 2009 (RU 2009 4551), 30 set. 2009 (RU 2009 5175), 29 ott. 2009 (RU 2009
-5691), 25 nov. 2009 (RU 2009 6509), 23 dic. 2009 (RU 2010 67), 29 gen. 2010
-(RU 2010 531), 23 feb. 2010 (RU 2010 881), 30 mar. 2010 (RU 2010 1497), 26 mag.
-2010 (RU 2010 2211), dell’O del DFF del 26 mag. 2010 (RU 2010 2307), dell’O della
-DGD del 29 giu. 2010 (RU 2010 2961), dal n. II dell’O del DFF del 4 ago. 2010
+3677), 29 ago. 2008 (RU 2008 4147), 30 set. 2008 (RU 2008 4693), 29 ott. 2008 (RU
+2008 5161), 26 nov. 2008 (RU 2008 5991), del DFF del 19 dic. 2008 (RU 2009 87), della
+DGD dei 23 dic. 2008 (RU 2009 89), 30 gen. 2009 (RU 2009 579), 27 feb. 2009 (RU
+2009 1021), 25 mar. 2009 (RU 2009 1507), 29 apr. 2009 (RU 2009 1837), 27 mag. 2009
+(RU 2009 2619), 28 giu. 2009 (RU 2009 3549), dal n. II dell’O del DFF del 17 lug. 2009
+(RU 2009 3731), dal n. I delle O della DGD dei 29 lug. 2009 (RU 2009 3945), 28 ago.
+2009 (RU 2009 4551), 30 set. 2009 (RU 2009 5175), 29 ott. 2009 (RU 2009 5691), 25
+nov. 2009 (RU 2009 6509), 23 dic. 2009 (RU 2010 67), 29 gen. 2010 (RU 2010 531), 23
+feb. 2010 (RU 2010 881), 30 mar. 2010 (RU 2010 1497), 26 mag. 2010 (RU 2010 2211),
+dell’O del DFF del 26 mag. 2010 (RU 2010 2307), dell’O della DGD del 29 giu. 2010
+(RU 2010 2961), dal n. II dell’O del DFF del 4 ago. 2010
 (RU 2010 3503), dal n. I delle O del DGD dei 30 ago. 2010 (RU 2010 3979), 28 set. 2010
 (RU 2010 4479), dell’O del DFF del 14 ott. 2010 (RU 2010 4607), dal n. I delle O della
 DGD dei 28 ott. 2010 (RU 2010 5015), 26 nov. 2010 (RU 2010 5831), dell’O del DFF del
@@ -762,8 +762,8 @@ DFF del 9 nov. 2012 (RU 2012 6289), delle O della DGD dei 19 nov. 2012 (RU 2013
 (RU 2013 1251), del 24 mag. 2013 (RU 2013 1539), del 24 giu. 2013 (RU 2013 2063),
 del 30 lug. 2013 (RU 2013 2471), del 27 ago. 2013 (RU 2013 2801), dell’O del DFF
 dell’11 set. 2013 (RU 2013 3169), della DGD del 27 set. 2013 (RU 2013 3259), del
-28 ott. 2013 (RU 2013 3547), del 21 nov. 2013 (RU 2013 4127) e del 24 dic. 2013, in
-vigore dal 1° gen. 2014 (RU 2014 65).
+28 ott. 2013 (RU 2013 3547), del 21 nov. 2013 (RU 2013 4127), del 24 dic. 2013
+(RU 2014 65) e del 28 gen. 2014, in vigore dal 1° feb. 2014 (RU 2014 367).
 RS 632.10 all.
 
 11
@@ -1633,9 +1633,9 @@ sgrassatura parziale
 ––.35
 
 10.—
-7.20
+6.––
 
-10.00
+10.—
 10.—
 10.—
 26.13
