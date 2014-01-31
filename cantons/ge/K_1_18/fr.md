@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 18"
 title: "Loi sur l'interdiction de fumer dans les lieux publics"
 lang: "fr"
-version: "2013-11-16"
-source: "https://www.lexfind.ch/tolv/179502/fr"
+version: "2014-02-01"
+source: "https://www.lexfind.ch/tolv/179503/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31826"
 format: "pdf"
 ---
@@ -94,13 +94,16 @@ c) l'exploitant ou le responsable des lieux publics qui aménage des lieux ou de
 3 Les jugements pénaux rendus en vertu de la présente loi sont communiqués au département.
 4 Le département informe le propriétaire des lieux publics des injonctions adressées à l'exploitant ou au responsable ainsi que des sanctions prononcées en application de la présente
 loi.
+Art. 8A (3) Mesures et sanctions administratives
+Tout exploitant ou responsable d'un établissement soumis à la loi sur la restauration, le débit de boissons et l'hébergement, du 17 décembre 1987, est en outre soumis aux mesures et
+sanctions administratives prévues par cette dernière législation en cas d'infraction à la présente loi.
 
 Chapitre IV Dispositions finales et transitoires
 Art. 9 Dispositions d'application
+
 Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la présente loi.
 Art. 10 Entrée en vigueur
 La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuille d'avis officielle.
-
 Art. 11 Disposition transitoire
 L'exploitant ou le responsable de lieux à caractère privatif visés à l'article 4, alinéa 1, de la présente loi dispose d'un délai de 12 mois dès son entrée en vigueur pour soumettre à
 l'approbation du département les modalités d'application des exceptions prévues.
@@ -123,10 +126,13 @@ Entrée en vigueur
 
 01.05.2012
 20.09.2013
+29.11.2013
 
 01.05.2012
 16.11.2013
+01.02.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (4/2)
 2. n. : 7/5
+3. n. : 8A
