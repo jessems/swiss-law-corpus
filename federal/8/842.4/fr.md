@@ -4,8 +4,8 @@ sr: "842.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/60"
 title: "Ordonnance de l'OFL du 27 janvier 2004 concernant les limites de coûts et les montants des prêts en faveur des immeubles locatifs ou en propriété"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/60/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-60-20120101-fr-pdf-a.pdf"
+version: "2014-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/60/20140201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-60-20140201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance de l’OFL
 concernant les limites de coûts et les montants des prêts
 en faveur des immeubles locatifs ou en propriété
-du 27 janvier 2004 (Etat le 1er janvier 2012)
+du 27 janvier 2004 (Etat le 1er février 2014)
 
 L’Office fédéral du logement (OFL),
 vu les art. 8, al. 2, 16, al. 2, et 24, al. 4, de la loi fédérale du 21 mars 2003
@@ -60,54 +60,56 @@ Niveau V
 Niveau VI
 
 1 pièce
-2 pièce
-3 pièce
-4 pièce
-5 pièce
+2 pièces
+3 pièces
+4 pièces
+5 pièces
 
-140 000
-205 000
-280 000
-345 000
-420 000
+175 000
+225 000
+300 000
+375 000
+455 000
 
-170 000
-235 000
-310 000
+185 000
+250 000
+325 000
+405 000
+495 000
+
+200 000
+275 000
+355 000
+440 000
+530 000
+
+220 000
+300 000
 385 000
 475 000
+570 000
 
-190 000
-265 000
-345 000
-420 000
+240 000
+325 000
+415 000
 510 000
-
-215 000
-290 000
-375 000
-465 000
-560 000
-
-230 000
-315 000
-400 000
-495 000
-590 000
+610 000
 
 260 000
-345 000
-440 000
-535 000
-640 000
-2
+350 000
+450 000
+545 000
+650 000.2
+
+2 Les coûts sont pris en compte à l’intérieur des limites fixées à l’al. 1 en fonction
+des loyers demandés pour des logements comparables situés au même endroit.
 
 RO 2004 659
 1
 RS 842
 2
-Nouvelle teneur selon le ch. I de l’O de l’OFL du 7 déc. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 6263).
+Nouvelle teneur selon le ch. I de l’O du l’OFL du 14 janv. 2014, en vigueur depuis le
+1er fév. 2014 (RO 2014 197).
 
 1
 
@@ -115,12 +117,9 @@ Nouvelle teneur selon le ch. I de l’O de l’OFL du 7 déc. 2011, en vigueur d
 
 Habitat
 
-2 Les coûts sont pris en compte à l’intérieur des limites fixées à l’al. 1 en fonction
-des loyers demandés pour des logements comparables situés au même endroit.
+Art. 43
 
 Limites de coûts pour les immeubles en propriété
-
-Art. 43
 
 1 Pour les prêts directs et les prêts du Fonds de roulement accordés pour l’acquisition
 
@@ -140,41 +139,40 @@ Niveau V
 
 Niveau VI
 
-2 pièce
-3 pièce
-4 pièce
-5 pièce
+2 pièces
+3 pièces
+4 pièces
+5 pièces
 
-265 000
-330 000
-400 000
-470 000
-
-295 000
-365 000
-440 000
-525 000
-
-325 000
-395 000
-480 000
-560 000
-
+285 000
 355 000
 430 000
-525 000
-615 000
+505 000
 
-385 000
-465 000
+315 000
+390 000
+470 000
 560 000
-660 000
 
-410 000
-500 000
-600 000
-700 000
-4
+345 000
+420 000
+510 000
+595 000
+
+375 000
+455 000
+555 000
+650 000
+
+405 000
+490 000
+590 000
+695 000
+
+430 000
+525 000
+630 000
+735 0004
 
 2 Pour les prêts directs et les prêts du Fonds de roulement accordés pour des maisons
 
@@ -194,34 +192,33 @@ Niveau V
 
 Niveau VI
 
-3 pièce
-4 pièce
-5 pièce
+3 pièces
+4 pièces
+5 pièces
 
-430 000
-480 000
-585 000
+455 000
+510 000
+620 000
 
-470 000
-540 000
-640 000
+500 000
+570 000
+680 000
 
-520 000
-595 000
-705 000
+545 000
+625 000
+740 000
 
-560 000
-655 000
-770 000
+590 000
+690 000
+810 000
 
-600 000
-705 000
-820 000
+625 000
+735 000
+855 000
 
-645 000
-760 000
-885 000
-5
+670 000
+790 000
+920 0005
 
 3 En cas d’acquisition d’un objet en propriété de plus de cinq ans et normalement
 
@@ -242,23 +239,6 @@ c.
 
 ments accordés par des coopératives de cautionnement hypothécaire, l’OFL peut
 relever les limites de coûts jusqu’à 15 %.
-
-3
-4
-5
-
-2
-
-Nouvelle teneur selon le ch. I de l’O de l’OFL du 27 fév. 2007 (RO 2007 679).
-Nouvelle teneur selon le ch. I de l’O de l’OFL du 7 déc. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 6263).
-Nouvelle teneur selon le ch. I de l’O de l’OFL du 7 déc. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 6263).
-
-842.4
-
-Immeubles locatifs ou en propriété. Limites de coûts et montants des prêts
-
 Art. 5
 
 Limites de coûts pour les places de parking et les locaux annexes
@@ -267,32 +247,66 @@ Limites de coûts pour les places de parking et les locaux annexes
 
 priété, les coûts de revient pris en compte ne peuvent dépasser les limites de coûts
 suivantes:
+Garage, box en sous-sol ou place de
+stationnement intérieure pour dix
+deux-roues
 
-Garage ou box en sous-sol
-Place de parking couverte
-Place de parking en plein air
-Local annexe
+3
+4
+5
 
-Niveau I + II
+2
 
-Niveau III + IV
+Niveaux I + II
 
-Niveau V + VI
+Niveaux III + IV
+
+Niveaux V + VI
 
 27 000
-16 000
-6 000
-13 000
 
 30 000
-19 000
-8 000
-16 000
 
 33 000
+
+Nouvelle teneur selon le ch. I de l’O de l’OFL du 27 fév. 2007, en vigueur depuis le
+1er mars 2007 (RO 2007 679).
+Nouvelle teneur selon le ch. I de l’O du l’OFL du 14 janv. 2014, en vigueur depuis le
+1er fév. 2014 (RO 2014 197).
+Nouvelle teneur selon le ch. I de l’O du l’OFL du 14 janv. 2014, en vigueur depuis le
+1er fév. 2014 (RO 2014 197).
+
+842.4
+
+Immeubles locatifs ou en propriété. Limites de coûts et montants des prêts.
+O de l’OFL
+
+Place de parking ou de stationnement
+couverte pour dix deux-roues
+Place de parking ou de stationnement en
+plein air pour dix deux-roues
+Local annexe
+
+Niveaux I + II
+
+Niveaux III + IV
+
+Niveaux V + VI
+
+18 000
+
+19 000
+
 22 000
+
+6 000
+16 000
+
+8 000
+18 000
+
 10 000
-19 000 6
+20 000.6
 
 2 En règle générale, les coûts de revient pris en compte pour les logements locatifs
 
@@ -317,7 +331,12 @@ des mesures spéciales permettant des économies d’énergie;
 
 b.
 
-des mesures de construction spéciales en faveur des personnes âgées ou handicapées. 8
+des mesure spéciales à caractère écologique;
+
+c.
+
+des mesures de construction spéciales en faveur des personnes âgées ou
+handicapées.8
 
 2 Lorsque
 
@@ -340,19 +359,6 @@ montants suivants:
 7
 8
 
-Nouvelle teneur selon le ch. I de l’O de l’OFL du 7 déc. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 6263).
-Nouvelle teneur selon le ch. I de l'O de l'OFL du 9 déc. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6147).
-Nouvelle teneur selon le ch. I de l’O de l’OFL du 7 déc. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 6263).
-
-3
-
-842.4
-
-Habitat
-
 a.
 
 pour un 2-pièces
@@ -364,6 +370,19 @@ b.
 pour un 3-pièces
 
 90 000 francs
+
+Nouvelle teneur selon le ch. I de l’O du l’OFL du 14 janv. 2014, en vigueur depuis le
+1er fév. 2014 (RO 2014 197).
+Nouvelle teneur selon le ch. I de l’O de l’OFL du 9 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6147).
+Nouvelle teneur selon le ch. I de l’O du l’OFL du 14 janv. 2014, en vigueur depuis le
+1er fév. 2014 (RO 2014 197).
+
+3
+
+842.4
+
+Habitat
 
 c.
 
