@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/597"
 title: "Ordonnance du 4 septembre 2013 sur la réalisation de phases de test relatives aux mesures d'accélération dans le domaine de l'asile (Ordonnance sur les phases de test, OTest)"
 short: "OTest"
 lang: "fr"
-version: "2013-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/597/20131001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-597-20131001-fr-pdf-a.pdf"
+version: "2014-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/597/20140201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-597-20140201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 sur la réalisation de phases de test relatives aux mesures
 d’accélération dans le domaine de l’asile
 (Ordonnance sur les phases de test, OTest)
-du 4 septembre 2013 (Etat le 1er octobre 2013)
+du 4 septembre 2013 (Etat le 1er février 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 112b, al. 2, de la loi du 26 juin 1998 sur l’asile (LAsi)1,
@@ -141,7 +141,7 @@ ou centres de départ.
 
 RS 142.20
 
-Ordonnance sur les phases de test
+O sur les phases de test
 
 142.318.1
 
@@ -273,24 +273,28 @@ selon l’art. 12 LAsi.
 Art. 14
 
 Langue de la procédure
-(en dérogation à l’art. 16, al. 2, LAsi)
+(en dérogation à l’art. 16, al. 2 et 3, LAsi)4
 
 1 Le requérant séjournant dans un centre de la Confédération formule ses requêtes
 
 dans la langue officielle du canton dans lequel se situe ce centre.
-2 Dans un centre de la Confédération, l’ODM notifie les décisions dans la langue
 
-officielle du canton dans lequel se situe ce centre.
 3
+4
 
 4
 
 RS 142.311
+Nouvelle teneur selon le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er fév. 2014
+(RO 2013 5363).
 
-Ordonnance sur les phases de test
+O sur les phases de test
 
 142.318.1
 
+2 Dans un centre de la Confédération, l’ODM notifie les décisions dans la langue
+
+officielle du canton dans lequel se situe ce centre.
 3 L’ODM peut exceptionnellement déroger aux al. 1 et 2:
 
 a.
@@ -302,25 +306,14 @@ b.
 si une telle mesure s’avère provisoirement nécessaire pour traiter les demandes d’asile de façon efficace et dans les délais en raison du nombre des
 demandes d’asile ou de la situation sur le plan du personnel.
 
-Art. 15
-
-Dispositions de procédure particulières
-(en dérogation à l’art. 26, al. 2bis, LAsi)
-
-1 Si des indices laissent supposer qu’un requérant prétendument mineur a atteint
-
-l’âge de la majorité, l’ODM peut ordonner une expertise visant à déterminer son âge.
-2 Lors de la notification d’une décision rendue en vertu des art. 32 à 35a ou 38 à 41
-
-LAsi, l’ODM fait parvenir les pièces procédurales au requérant ou à son mandataire
-si l’exécution du renvoi a été ordonnée.
+Art. 155
 
 Section 2
 Art. 16
 
 Procédure de première instance
 Phase préparatoire
-(en dérogation à l’art. 26 LAsi)
+(en dérogation à l’art. 25a et 26 LAsi) 6
 
 1 La phase préparatoire commence au moment de l’assignation à un centre de la
 
@@ -330,9 +323,9 @@ plus 21 jours pour les autres procédures.
 
 rant, relève en règle générale ses empreintes digitales puis le photographie. Il peut
 aussi saisir d’autres données biométriques le concernant, établir une expertise visant
-à déterminer son âge conformément à l’art. 15, al. 1, vérifier les moyens de preuve,
-les documents de voyage ainsi que les papiers d’identité et prendre des mesures
-d’instruction concernant la provenance et l’identité du requérant.
+à déterminer son âge conformément à l’art. 17, al. 3bis, LAsi, vérifier les moyens de
+preuve, les documents de voyage ainsi que les papiers d’identité et prendre des
+mesures d’instruction concernant la provenance et l’identité du requérant.7
 3 L’ODM peut, dans le cadre d’un premier entretien, interroger le requérant sur son
 
 identité, sur l’itinéraire emprunté et, sommairement, sur les motifs qui l’ont poussé à
@@ -345,6 +338,16 @@ engagée.
 ou reprise en charge adressée à l’Etat responsable lié par un des accords d’association à Dublin (Etat Dublin) ont lieu en règle générale durant la phase préparatoire.
 5 L’ODM peut confier à des tiers des tâches mentionnées à l’al. 2. Les tiers mandatés sont soumis à l’obligation de garder le secret au même titre que le personnel de la
 Confédération.
+
+5
+6
+7
+
+Abrogé par le ch. I de l’O du 13 déc. 2013, avec effet au 1er fév. 2014 (RO 2013 5363).
+Nouvelle teneur selon le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er fév. 2014
+(RO 2013 5363).
+Nouvelle teneur selon le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er fév. 2014
+(RO 2013 5363).
 
 5
 
@@ -412,7 +415,7 @@ demande d’asile.
 décision de non-entrée en matière relevant d’une procédure Dublin est
 notifiée dans les trois jours ouvrables qui suivent l’approbation par l’Etat Dublin
 requis de la demande de transfert conformément aux art. 19 et 20 du règlement
-(CE) no 343/20034.
+(CE) no 343/20038.
 
 Art. 19
 
@@ -423,7 +426,7 @@ Procédure hors phases de test
 entendu qu’une décision en première instance ne peut être rendue dans le cadre
 d’une procédure accélérée, le traitement de la demande se poursuit dans une procédure hors phases de test et le requérant est attribué à un canton.
 
-4
+8
 
 6
 
@@ -431,15 +434,14 @@ R (CE) no 343/2003 du Conseil du 18 fév. 2003 établissant les critères et mé
 détermination de l’Etat membre responsable de l’examen d’une demande d’asile présentée dans l’un des Etats membres par un ressortissant d’un pays-tiers,
 JO L 50 du 25.2.2003, p.1.
 
-Ordonnance sur les phases de test
+O sur les phases de test
 
 142.318.1
 
-2 Le passage à une procédure hors phases de test intervient notamment lorsqu’il
+2 Le passage à une procédure hors phases de test intervient en particulier lorsqu’il
 
-s’avère nécessaire d’engager des mesures d’instruction supplémentaires au sens de
-l’art. 41 LAsi, ou que l’ODM a décidé de fixer des priorités pour le traitement des
-demandes.
+s’avère nécessaire d’engager des mesures d’instruction supplémentaires ou que
+l’ODM a décidé de traiter la demande conformément à l’art. 37b LAsi.9
 Art. 20
 
 Représentant des œuvres d’entraide durant les phases de test
@@ -456,7 +458,7 @@ dans la clé de répartition
 1 Les places d’hébergement sont comptabilisées sur le nombre de requérants qui
 
 reviennent au canton abritant le centre de la Confédération selon la clé de répartition
-prévue à l’art. 21, al. 1, OA 15. Pour le reste, les arrangements conclus entre les
+prévue à l’art. 21, al. 1, OA 110. Pour le reste, les arrangements conclus entre les
 cantons concernant la prise en compte des places d’hébergement des centres de la
 Confédération s’appliquent.
 2 Les personnes pour lesquelles l’exécution du renvoi a été ordonnée suite au rejet de
@@ -484,22 +486,26 @@ a droit à un conseil et une représentation juridique gratuits.
 2 L’ODM mandate un ou plusieurs prestataires pour accomplir les tâches visées à
 
 l’al. 1.
-Art. 24
 
-Conseil concernant la procédure d’asile
+9
+10
 
-Le conseil comprend notamment les informations fournies au requérant sur les droits
-et obligations durant la procédure d’asile.
-5
-
+Nouvelle teneur selon le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er fév. 2014
+(RO 2013 5363).
 RS 142.311
 
 7
 
 142.318.1
-Art. 25
+Art. 24
 
 Migration
+
+Conseil concernant la procédure d’asile
+
+Le conseil comprend notamment les informations fournies au requérant sur les droits
+et obligations durant la procédure d’asile.
+Art. 25
 
 Représentation juridique
 
@@ -553,18 +559,18 @@ préparatoire, de l’audition sur les motifs d’asile et d’autres étapes de
 pour lesquelles la participation du représentant légal est requise. Lorsque les échéances sont communiquées à temps, les actes de l’ODM déploient leur effet juridique
 même sans la présence ni la participation d’un représentant légal. Restent réservés
 les empêchements à court terme pour raisons graves et excusables.
+
+8
+
+O sur les phases de test
+
+142.318.1
+
 2 Si le représentant légal ne donne pas son avis sur le projet de décision négative, ou
 
 le donne en dehors des délais impartis, bien que le prestataire ait reçu ce projet en
 temps utile, on considère qu’il a renoncé à prendre position.
-
-8
-
-Ordonnance sur les phases de test
-
 Art. 28
-
-142.318.1
 
 Indemnité pour le conseil et la représentation juridique
 
@@ -624,7 +630,13 @@ Interdiction d’exercer une activité lucrative
 Pendant son séjour dans un centre de la Confédération, le requérant n’a pas le droit
 d’exercer d’activité lucrative. Reste réservée la participation à un programme
 d’occupation.
+
+9
+
+142.318.1
 Art. 30
+
+Migration
 
 Décision de renvoi
 (en dérogation à l’art. 45, al. 2, LAsi)
@@ -632,13 +644,6 @@ Décision de renvoi
 1 La décision de renvoi est assortie d’un délai de départ raisonnable. Pour les déci-
 
 sions prises lors d’une procédure accélérée, le délai de départ est de sept jours.
-
-9
-
-142.318.1
-
-Migration
-
 2 Un délai de départ plus long est imparti ou le délai de départ est prolongé lorsque
 
 des circonstances particulières telles que la situation familiale ou des problèmes de
@@ -680,18 +685,18 @@ déterminés d’un commun accord, l’ODM examine, en commençant six mois apr�
 début des phases de test, l’évolution des dépenses liées à l’aide d’urgence pour les
 personnes frappées d’une décision de renvoi prononcée dans le cadre des phases de
 test. La procédure est régie, par analogie, par l’art. 30, al. 3 à 5, de l’ordonnance 2
-du 11 août 1999 sur l’asile (OA 2)6.
+du 11 août 1999 sur l’asile (OA 2)11.
 2 Le DFJP adapte, sur la base des résultats obtenus conformément à l’al. 1, le mon-
 
 tant du forfait d’aide d’urgence alloué au canton abritant un centre.
 
-6
+11
 
 10
 
 RS 142.312
 
-Ordonnance sur les phases de test
+O sur les phases de test
 
 Art. 33
 
@@ -732,9 +737,9 @@ Art. 36
 
 Aide financière supplémentaire
 
-1 L’ODM peut, au titre de l’aide au retour individuelle selon l’art. 74, OA 27, accor-
+1 L’ODM peut, au titre de l’aide au retour individuelle selon l’art. 74, OA 212, ac-
 
-der une aide financière supplémentaire aux personnes dont la demande d’asile est
+corder une aide financière supplémentaire aux personnes dont la demande d’asile est
 traitée dans le cadre de phases de test.
 2 Cette aide financière supplémentaire s’élève au maximum:
 
@@ -756,7 +761,7 @@ supplémentaire. Plus le séjour en Suisse a été long, plus ce montant peut ê
 la décision de première instance. Au surplus, l’art. 76a OA 2 est applicable par
 analogie.
 
-7
+12
 
 RS 142.312
 
@@ -803,7 +808,7 @@ Ordre de détention
 
 1 S’agissant de personnes séjournant dans un centre de la Confédération, la compé-
 
-tence d’ordonner une détention en phase préparatoire (art. 75 LEtr)8 ressortit au
+tence d’ordonner une détention en phase préparatoire (art. 75 LEtr)13 ressortit au
 canton abritant ce centre.
 2 Lorsque la décision de renvoi a été notifiée dans un centre de la Confédération et
 
@@ -817,13 +822,13 @@ Participation aux frais de détention
 L’ODM conclut avec les autorités compétentes en matière de justice et de sécurité
 du canton abritant un centre de la Confédération un accord administratif sur
 l’exécution de la détention visée à l’art. 73 et de la détention visée aux art. 75 à 78
-LEtr9 concernant les personnes séjournant dans ce centre. Le montant de l’indemnité
-forfaitaire se fonde sur l’art. 15 de l’ordonnance du 11 août 1999 sur l’exécution du
-renvoi et de l’expulsion d’étrangers10.
+LEtr14 concernant les personnes séjournant dans ce centre. Le montant de
+l’indemnité forfaitaire se fonde sur l’art. 15 de l’ordonnance du 11 août 1999 sur
+l’exécution du renvoi et de l’expulsion d’étrangers15.
 
-8
-9
-10
+13
+14
+15
 
 12
 
@@ -831,7 +836,7 @@ RS 142.20
 RS 142.20
 RS 142.281
 
-Ordonnance sur les phases de test
+O sur les phases de test
 
 Chapitre 8
 
@@ -840,8 +845,16 @@ Chapitre 8
 Disposition finale
 
 Art. 41
-La présente ordonnance entre en vigueur le 1er octobre 2013 et a effet jusqu’au
+1 La présente ordonnance entre en vigueur le 1er octobre 2013 et a effet jusqu’au
 28 septembre 2015.
+2 La modification du 13 décembre 2013 entre en vigueur le 1er février 2014 et a effet
+
+jusqu’au 28 septembre 2015.16
+
+16
+
+Introduit par le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er fév. 2014
+(RO 2013 5363).
 
 13
 
