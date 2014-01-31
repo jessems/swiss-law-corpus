@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 21"
 title: "Loi sur la restauration, le débit de boissons et l’hébergement"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/173308/fr"
+version: "2014-02-01"
+source: "https://www.lexfind.ch/tolv/173309/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31228"
 format: "pdf"
 ---
@@ -386,10 +386,10 @@ Art. 69 Fermeture pour cause de perturbation de l’ordre public
 1 Si les circonstances le justifient, un officier de police peut procéder à la fermeture. avec apposition de scellés, pour une durée maximale de 4 jours, de tout établissement dans lequel
 survient une perturbation grave et flagrante de l’ordre public. Il fait rapport sans délai au département, qui examine s’il y a lieu de faire application des alinéas 2 et 3.
 2 Le département peut procéder à la fermeture, avec apposition de scellés, pour une durée maximale de 4 mois, de tout établissement dont l’exploitation perturbe ou menace gravement
-l’ordre public, notamment la sécurité, la moralité et la tranquillité publiques, ou, en dépit d’un avertissement, en cas de violation répétée des prescriptions.
+l’ordre public, notamment la sécurité, la santé, la moralité et la tranquillité publiques, ou, en dépit d’un avertissement, en cas de violation répétée des prescriptions. (20)
 3 Si l’établissement est mal famé ou favorise la débauche, la durée de la fermeture peut être portée à 12 mois.
-4 La réouverture de l’établissement peut toutefois être autorisée par le département avant l’expiration de la durée pour laquelle la fermeture a été prononcée, si toutes les mesures ont
 
+4 La réouverture de l’établissement peut toutefois être autorisée par le département avant l’expiration de la durée pour laquelle la fermeture a été prononcée, si toutes les mesures ont
 été prises pour assainir l’établissement et en garantir une exploitation régulière.
 5 La fermeture d’un établissement n’exclut pas l’application des sanctions administratives prévues aux articles 70 à 74.
 
@@ -609,6 +609,7 @@ n.t. : 3/1c, 4/1, 4/2, 5/1 phr. 1, 5/1a, 5/1c, 5/2, 7/2b, chap. III du titre I, 
 a. : 59/3, 62/3
 18. n. : 3/3
 19. a. : 49/1d
+20. n.t. : 69/2
 
 01.01.1997
 
@@ -643,6 +644,8 @@ a. : 59/3, 62/3
 
 10.06.2011
 11.10.2012
+29.11.2013
 
 30.08.2011
 01.01.2013
+01.02.2014
