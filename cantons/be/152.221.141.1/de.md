@@ -3,388 +3,929 @@ jurisdiction: "BE"
 number: "152.221.141.1"
 title: "Direktionsverordnung über die Delegation von Befugnissen der Polizei- und Militärdirektion"
 lang: "de"
-version: "2011-05-01"
-source: "https://www.lexfind.ch/tolv/132960/de"
+version: "2014-02-01"
+source: "https://www.lexfind.ch/tolv/132967/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23690"
 format: "pdf"
 ---
 
-28. Februar 2011
+1
+
+152.221.141.1
 
 Direktionsverordnung
-über die Delegation von Befugnissen der Polizei- und Militärdirektion (DelDV POM)
+über die Delegation von Befugnissen der Polizei- und Militärdirektion
+(DelDV POM)
+vom 28.02.2011 (Stand 01.02.2014)
 
 Die Polizei- und Militärdirektion des Kantons Bern,
-gestützt auf Artikel 19 Absatz 2 des Personalgesetzes vom 16. September 2004 (PG [BSG 153.01]), Artikel 2 Absatz 2 und Artike
-Buchstabe b der Personalverordnung vom 18. Mai 2005 (PV [BSG 153.011.1]), Artikel 78 Absatz 2 des Gesetzes vom 26. März 20
-Steuerung von Finanzen und Leistungen (FLG [BSG 620.0]), Artikel 153 Absatz 1 der Verordnung vom 3. September 2003 über d
-Finanzen und Leistungen (FLV [BSG 621.1]), Artikel 21 Absatz 2, Artikel 25 Absatz 4 und Artikel 43 Absatz 1 des Gesetzes vom 2
-die Organisation des Regierungsrates und der Verwaltung (OrG [BSG 152.01]) sowie Artikel 5 Absatz 2 der Verordnung vom 18. O
-die Organisation und die Aufgaben der Polizei- und Militärdirektion (Organisationsverordnung POM, OrV POM [BSG 152.221.141]
+gestützt auf Artikel 19 Absatz 2 des Personalgesetzes vom 16. September
+2004 (PG1)), Artikel 2 Absatz 2 und Artikel 14 Absatz 1 Buchstabe b der Personalverordnung vom 18. Mai 2005 (PV 2)), Artikel 78 Absatz 2 des Gesetzes vom
+26. März 2002 über die Steuerung von Finanzen und Leistungen (FLG 3)), Artikel 153 Absatz 1 der Verordnung vom 3. September 2003 über die Steuerung
+von Finanzen und Leistungen (FLV 4)), Artikel 21 Absatz 2, Artikel 25 Absatz 4
+und Artikel 43 Absatz 1 des Gesetzes vom 20. Juni 1995 über die Organisation
+des Regierungsrates und der Verwaltung (OrG 5)) sowie Artikel 5 Absatz 2 der
+Verordnung vom 18. Oktober 1995 über die Organisation und die Aufgaben der
+Polizei- und Militärdirektion (Organisationsverordnung POM, OrV POM 6)),
 beschliesst:
-1. Gegenstand
+
+1 Gegenstand
 Art. 1
+1
+Diese Verordnung regelt die Delegation von Personal- und Ausgabenbefugnissen der Polizei- und Militärdirektion an die ihr unterstellten Organisationseinheiten.
+2
 
-1 Diese Verordnung regelt die Delegation von Personal- und Ausgabenbefugnissen der Polizei- und Militärdirektion an die ihr unt
+Sie regelt im Weiteren die Delegation von sonstigen Entscheid- und Verfügungsbefugnissen, unter Vorbehalt spezialgesetzlicher Vorschriften.
 
-Organisationseinheiten.
+2 Befugnisse im Personalbereich
+Art. 2 *
+1)
 
-2 Sie regelt im Weiteren die Delegation von sonstigen Entscheid- und Verfügungsbefugnissen, unter Vorbehalt spezialgesetzliche
+…
 
-2. Befugnisse im Personalbereich
-Art. 2
-Anstellungsbehörden
-1. Regierungsrat
+BSG 153.01
+BSG 153.011.1
+BSG 620.0
+4)
+BSG 621.1
+5)
+BSG 152.01
+6)
+BSG 152.221.141
+* Änderungstabellen am Schluss des Erlasses
+11-25
+2)
+3)
 
-Der Regierungsrat ist zuständig für Anstellungen für die Direktionskaderstellen gemäss Artikel 14 Absatz 1 OrV POM, die Anstell
-Stellvertreterin oder des Stellvertreters der Polizeikommandantin oder des Polizeikommandanten sowie für Anstellungen für die S
-4 der Kantonspolizei.
+152.221.141.1
+
+2
+
 Art. 3
-2. Generalsekretariat und Ämter
 
-1 Die Generalsekretärin oder der Generalsekretär, die Amtsvorsteherinnen und Amtsvorsteher und die Polizeikommandantin ode
+Anstellungsbehörden
+1. Grundsatz *
+1
+Die Generalsekretärin oder der Generalsekretär, die Amtsvorsteherinnen und
+Amtsvorsteher sowie die Polizeikommandantin oder der Polizeikommandant
+sind zuständig für die Anstellung der Mitarbeiterinnen und Mitarbeiter in ihrem
+Zuständigkeitsbereich, unter Vorbehalt der Artikel 4 bis 6. *
+2
 
-Polizeikommandant sind zuständig für die Anstellung der übrigen Mitarbeiterinnen und Mitarbeiter in ihrem Zuständigkeitsbereich,
-Artikel 4 bis 6.
-2 Im Verhinderungsfall kommt die Befugnis nach Absatz 1 den Stellvertreterinnen und Stellvertretern zu.
-
+Im Verhinderungsfall kommt die Befugnis nach Absatz 1 den Stellvertreterinnen und Stellvertretern zu.
 Art. 4
-3. Sonderfälle
-3.1 Amt für Freiheitsentzug und Betreuung
-1 Die Vorsteherin oder der Vorsteher des Amts für Freiheitsentzug und Betreuung (FB) ist zuständig für die Anstellung ihrer oder
 
-Stellvertreterin bzw. ihres oder seines Stellvertreters, der Stabschefin oder des Stabschefs, der Vorsteherinnen und Vorsteher de
-Vollzuganstalten, der Jugendheime, der Gefängnisregionen, der Bewachungsstation und des Transportdienstes. Die Vorsteherinn
-dieser Gliederungseinheiten sind zuständig für die Anstellung ihrer Mitarbeiterinnen und Mitarbeiter.
-2 Im Verhinderungsfall kommt die Befugnis nach Absatz 1 den Stellvertreterinnen und Stellvertretern zu.
+2. Sonderfälle
+2.1 Amt für Freiheitsentzug und Betreuung *
+1
+Die Vorsteherin oder der Vorsteher des Amts für Freiheitsentzug und Betreuung (FB) ist zuständig für die Anstellung ihrer oder seiner Stellvertreterin bzw.
+ihres oder seines Stellvertreters, der Stabschefin oder des Stabschefs, der Vorsteherinnen und Vorsteher der Abteilungen, der Vollzuganstalten, der Jugendheime, der Gefängnisregionen, der Bewachungsstation und des Transportdienstes. Die Vorsteherinnen und Vorsteher dieser Gliederungseinheiten sind
+zuständig für die Anstellung ihrer Mitarbeiterinnen und Mitarbeiter.
+2
 
+Im Verhinderungsfall kommt die Befugnis nach Absatz 1 den Stellvertreterinnen und Stellvertretern zu.
 Art. 5
-3.2 Strassenverkehrs- und Schifffahrtsamt
+2.2 Strassenverkehrs- und Schifffahrtsamt *
+1
+Die Vorsteherin oder der Vorsteher des Strassenverkehrs- und Schifffahrtsamt
+(SVSA) ist zuständig für die Anstellung der Kadermitarbeiterinnen und -mitarbeiter ab Stufe Bereichsleiterin oder Bereichsleiter. Im Verhinderungsfall kommt
+die Befugnis der Stellvertreterin oder dem Stellvertreter zu. Die Anstellung der
+übrigen Mitarbeiterinnen und Mitarbeiter der Organisationseinheit erfolgt durch
+die Personalverantwortlichen des zentralen Personaldienstes, in Absprache mit
+den Linienvorgesetzten der betroffenen Abteilungen.
+2
 
-1 Die Vorsteherin oder der Vorsteher des Strassenverkehrs- und Schifffahrtsamt (SVSA) ist zuständig für die Anstellung der Kade
-
-und -mitarbeiter ab Stufe Bereichsleiterin oder Bereichsleiter. Im Verhinderungsfall kommt die Befugnis der Stellvertreterin oder d
-Die Anstellung der übrigen Mitarbeiterinnen und Mitarbeiter der Organisationseinheit erfolgt durch die Personalverantwortlichen d
-Personaldienstes, in Absprache mit den Linienvorgesetzten der betroffenen Abteilungen.
-
-2 Die Kündigung von Anstellungsverhältnissen erfolgt durch die Amtsvorsteherin oder den Amtsvorsteher. Im Verhinderungsfall k
-
-der Stellvertreterin oder dem Stellvertreter zu.
-
+Die Kündigung von Anstellungsverhältnissen erfolgt durch die Amtsvorsteherin oder den Amtsvorsteher. Im Verhinderungsfall kommt die Befugnis der Stellvertreterin oder dem Stellvertreter zu.
 Art. 6
-3.3. Kantonspolizei
+2.3 Kantonspolizei *
+1
+Die Polizeikommandantin oder der Polizeikommandant ist zuständig für die
+Anstellungen für die Stellen der Kaderstufen 3 und 4. Die Chefin oder der Chef
+der Abteilung Ressourcen und Dienstleistungen ist zuständig für die Anstellung
+der übrigen Mitarbeiterinnen und Mitarbeiter. *
 
-1 Die Kommandantin oder der Kommandant ist zuständig für Anstellungen für die Stellen der Kaderstufe 3. Die Chefin oder der C
+3
 
-Personalabteilung ist zuständig für die Anstellung der übrigen Mitarbeiterinnen und Mitarbeiter.
-2 Im Verhinderungsfalle kommt die Befugnis nach Absatz 1 den Stellvertreterinnen oder Stellvertretern zu.
+152.221.141.1
 
+2
+
+Im Verhinderungsfalle kommt die Befugnis nach Absatz 1 den Stellvertreterinnen oder Stellvertretern zu.
 Art. 7
 Weitere personalrechtliche Bewilligungen und Anordnungen
-
-1 Die Befugnis zur Erteilung der folgenden personalrechtlichen Bewilligungen und Anordnungen folgt unter Vorbehalt der Absätze
-
-Zuständigkeit für die Begründung von Arbeitsverhältnissen:
+1
+Die Befugnis zur Erteilung der folgenden personalrechtlichen Bewilligungen
+und Anordnungen folgt unter Vorbehalt der Absätze 2 bis 4 der Zuständigkeit
+für die Begründung von Arbeitsverhältnissen:
 a
 
-Festlegung des Ortes der tatsächlichen Erbringung der Arbeitsleistung (Art. 8 Abs 2 PV),
-
+Festlegung des Ortes der tatsächlichen Erbringung der Arbeitsleistung
+(Art. 8 Abs 2 PV),
 b
-
-Bewilligung von bezahltem Urlaub für eine ärztlich verordnete Bade- oder Erholungskur (Art. 59 PV),
-
+Bewilligung von bezahltem Urlaub für eine ärztlich verordnete Bade- oder
+Erholungskur (Art. 59 PV),
 c
-
 Umwandlung der Treueprämie in Entgelt (Art. 99 Abs. 1 PV),
-
 d
-
-Bewilligung höherer Leistungen für Verpflegung und Unterkunft (Art. 107 PV),
-
+Bewilligung höherer Leistungen für Verpflegung und Unterkunft (Art. 107
+PV),
 e
-
-Bewilligung zur dienstlichen Benützung von privaten Motorfahrzeugen (Art. 113 Abs. 1 PV),
-
+Bewilligung zur dienstlichen Benützung von privaten Motorfahrzeugen
+(Art. 113 Abs. 1 PV),
 f
-
 Anordnung von Pikettdienst (Art. 118 PV),
-
 g
-
-Anordnung einer Abweichung vom ordentlichen Arbeitszeitrahmen (Art. 125 PV), vom Jahresarbeitszeitmodell (Art. 128 Abs.
-Art. 129 PV) und Treffen von speziellen Regelungen gemäss Art. 126 Abs. 3 PV)
-
+Anordnung einer Abweichung vom ordentlichen Arbeitszeitrahmen (Art.
+125 PV), vom Jahresarbeitszeitmodell (Art. 128 Abs. 1 und 2 und Art. 129
+PV) und Treffen von speziellen Regelungen gemäss Art. 126 Abs. 3 PV)
 h
-
 Bewilligung von bezahltem Kurzurlaub (Art. 156 Abs. 1 und 4 PV),
-
 i
-
-Bewilligung von unbezahltem Urlaub bis zu einem Monat (Art. 157 Abs. 1 PV) sowie Bewilligung von länger dauerndem unbe
-Urlaub, sofern keine Beiträge des Kantons an die Versicherungen zu leisten sind (Art. 157 Abs. 2 PV),
-
+Bewilligung von unbezahltem Urlaub bis zu einem Monat (Art. 157 Abs. 1
+PV) sowie Bewilligung von länger dauerndem unbezahltem Urlaub, sofern
+keine Beiträge des Kantons an die Versicherungen zu leisten sind (Art.
+157 Abs. 2 PV),
 k
-
 Bewilligung von Urlaub für den Besuch von externen Weiterbildungsveranstaltungen (Art. 175 Abs. 2 Bst. a und b PV),
-
 l
+Ausrichtung von Leistungsprämien und Festlegung des Anfangsgehalts
+(Art. 85 Abs. 1 und Art. 38 Abs. 1 PV).
+2
+Bei den Direktionskaderstellen nach Artikel 14 Absatz 1 OrV POM kommt sie
+der Polizei- und Militärdirektorin oder dem Polizei- und Militärdirektor zu, bei
+der Stellvertreterin oder dem Stellvertreter der Polizeikommandantin oder des
+Polizeikommandanten der Polizeikommandantin oder dem Polizeikommandanten. *
 
-Ausrichtung von Leistungsprämien und Festlegung des Anfangsgehalts (Art. 85 Abs. 1 und Art. 38 Abs. 1 PV).
+152.221.141.1
 
-2 In den Fällen von Artikel 2 kommt sie der Direktionsvorsteherin oder dem Direktionsvorsteher zu, bei der Stellvertreterin oder de
+4
 
-Polizeikommandantin oder des Polizeikommandanten sowie bei Stellen der Kaderstufe 4 der Kantonspolizei der Polizeikommand
-Polizeikommandanten.
+3
 
-3 Die personalrechtlichen Bewilligungen gemäss Absatz 1 Buchstaben c, f, g, i und k werden im SVSA durch die Abteilungsleiteri
+Die personalrechtlichen Bewilligungen gemäss Absatz 1 Buchstaben c, f, g, i
+und k werden im SVSA durch die Abteilungsleiterinnen und Abteilungsleiter erteilt, in Absprache mit den Personalverantwortlichen des zentralen Personaldienstes. Die Bewilligungen nach den Buchstaben b und h werden durch die
+Personalverantwortlichen, diejenigen nach den Buchstaben d und e durch die
+Abteilungsleiterinnen und Abteilungsleiter erteilt.
+4
 
-Abteilungsleiter erteilt, in Absprache mit den Personalverantwortlichen des zentralen Personaldienstes. Die Bewilligungen nach d
-h werden durch die Personalverantwortlichen, diejenigen nach den Buchstaben d und e durch die Abteilungsleiterinnen und Abteil
+Die personalrechtlichen Bewilligungen gemäss Absatz 1 Buchstaben c, e und
+h werden im Amt für Bevölkerungsschutz, Sport und Militär (BSM) durch die
+Abteilungsleiterinnen und Abteilungsleiter erteilt. Dasselbe gilt für die Bewilligungen gemäss Absatz 1 Buchstabe g, soweit nicht Abweichungen vom
+Jahresarbeitszeitmodell betreffend, sowie Absatz 1 Buchstabe k, soweit die
+Weiterbildungen nicht nach Artikel 176 ff. PV reverspflichtig sind. *
 
-4 Die personalrechtlichen Bewilligungen gemäss Absatz 1 Buchstaben c und e werden im Amt für Bevölkerungsschutz, Sport und
-
-die Abteilungsleiterinnen und Abteilungsleiter erteilt. Dasselbe gilt für Bewilligungen gemäss Buchstabe g, soweit nicht Abweichun
-Jahresarbeitszeitmodell betreffend. Für Bewilligungen gemäss den Buchstaben h und k ist jeweils die oder der direkte Vorgesetzt
-3. Ausgabenbefugnisse
+3 Ausgabenbefugnisse
 Art. 8
 Polizei- und Militärdirektorin oder Polizei- und Militärdirektor
-Die Polizei- und Militärdirektorin oder der Polizei- und Militärdirektor bewilligt folgende Ausgaben:
+1
+Die Polizei- und Militärdirektorin oder der Polizei- und Militärdirektor bewilligt
+folgende Ausgaben:
 a
-
-neue einmalige Ausgaben von 200 001 bis 500 000 Franken,
-
 b
 
-gebundene einmalige Ausgaben von 500 001 bis 1 000 000 Franken.
+neue einmalige Ausgaben von 200'001 bis 500'000 Franken,
+gebundene einmalige Ausgaben von 500'001 bis 1'000'000 Franken.
 
 Art. 9
 Generalsekretariat, Ämter, Kantonspolizei
-
-1 Die Generalsekretärin oder der Generalsekretär sowie die Amtsvorsteherinnen und Amtsvorsteher sowie die Polizeikommanda
-
-Polizeikommandant bewilligen
+1
+Die Generalsekretärin oder der Generalsekretär sowie die Amtsvorsteherinnen und Amtsvorsteher sowie die Polizeikommandantin oder der Polizeikommandant bewilligen
 a
-
-neue einmalige Ausgaben bis 200 000 Franken,
-
 b
-
-neue wiederkehrende Ausgaben bis 100 000 Franken,
-
 c
-
-gebundene einmalige Ausgaben bis 500 000 Franken,
-
 d
 
-gebundene wiederkehrende Ausgaben bis 200 000 Franken.
+neue einmalige Ausgaben bis 200'000 Franken,
+neue wiederkehrende Ausgaben bis 100'000 Franken,
+gebundene einmalige Ausgaben bis 500'000 Franken,
+gebundene wiederkehrende Ausgaben bis 200'000 Franken.
+2
+Im Verhinderungsfalle erstrecken sich diese Ausgabenbefugnisse auf die jeweiligen Stellvertreterinnen und Stellvertreter.
 
-2 Im Verhinderungsfalle erstrecken sich diese Ausgabenbefugnisse auf die jeweiligen Stellvertreterinnen und Stellvertreter.
+5
+
+152.221.141.1
 
 Art. 10
+
 Untergeordnete Gliederungseinheiten
 1. Bereich Amt FB
+1
+Die Ausgabenbefugnisse der Amtsvorsteherin oder des Amtsvorstehers des
+FB werden vollumfänglich an die Stabschefin oder den Stabschef, die Vorsteherinnen und Vorsteher der Abteilungen, der Vollzugsanstalten, der Gefängnisregionen, der Bewachungsstation und des Transportdienstes delegiert, soweit
+sie ihre Gliederungseinheiten betreffen.
+2
 
-1 Die Ausgabenbefugnisse der Amtsvorsteherin oder des Amtsvorstehers des FB werden vollumfänglich an die Stabschefin oder
-
-Vorsteherinnen und Vorsteher der Abteilungen, der Vollzugsanstalten, der Gefängnisregionen, der Bewachungsstation und des T
-delegiert, soweit sie ihre Gliederungseinheiten betreffen.
-2 Im Verhinderungsfalle erstrecken sich diese Ausgabenbefugnisse auf die jeweiligen Stellvertreterinnen und Stellvertreter.
-
+Im Verhinderungsfalle erstrecken sich diese Ausgabenbefugnisse auf die jeweiligen Stellvertreterinnen und Stellvertreter.
 Art. 11
-2. Bereich SVSA
+2. Bereich SVSA *
+1
+Die Ausgabenbefugnisse der Amtsvorsteherin oder des Amtsvorstehers des
+SVSA werden an die Abteilungseiterinnen und Abteilungsleiter entsprechend
+den ihnen übertragenen Aufgabenbereichen delegiert.
+2
 
-1 Die Ausgabenbefugnisse der Amtsvorsteherin oder des Amtsvorstehers des SVSA werden an die Abteilungseiterinnen und Abt
+Im Verhinderungsfalle erstrecken sich diese Ausgabenbefugnisse auf die jeweiligen Stellvertreterinnen und Stellvertreter.
+3
 
-entsprechend den ihnen übertragenen Aufgabenbereichen delegiert.
-2 Im Verhinderungsfalle erstrecken sich diese Ausgabenbefugnisse auf die jeweiligen Stellvertreterinnen und Stellvertreter.
-
-3 Vorbehalten bleibt die vorgängige Zustimmung zu Ausgaben durch die Amtsvorsteherin oder den Amtsvorsteher aufgrund beso
-
-finanzpolitischer Vorgaben des Grossen Rates oder des Regierungsrates (z.B. bei Nichtgenehmigung des Voranschlags) sowie fü
-Betrag 20 000 Franken übersteigt und die eine vorgängige Kreditverschiebung von einer Kostenart auf eine andere voraussetzen
-wiederkehrenden Kosten verbundenen Grundsatzentscheide und Aktionen bedürfen der Zustimmung der Amtsvorsteherin oder d
+Vorbehalten bleibt die vorgängige Zustimmung zu Ausgaben durch die Amtsvorsteherin oder den Amtsvorsteher aufgrund besonderer finanzpolitischer Vorgaben des Grossen Rates oder des Regierungsrates sowie für Ausgaben, deren Betrag 20'000 Franken übersteigt und die eine vorgängige Kreditverschiebung von einer Kostenart auf eine andere voraussetzen. Sämtliche mit wiederkehrenden Kosten verbundenen Grundsatzentscheide und Aktionen bedürfen
+der Zustimmung der Amtsvorsteherin oder des Amtsvorstehers. *
 Art. 12
 3. Bereich BSM
+1
+Die Ausgabenbefugnisse der Amtsvorsteherin oder des Amtsvorstehers des
+BSM werden bis zu 10'000 Franken an die Stabschefin oder den Stabschef sowie die Vorsteherinnen und Vorsteher der Abteilungen delegiert, soweit sie ihre
+Gliederungseinheiten betreffen.
+2
 
-1 Die Ausgabenbefugnisse der Amtsvorsteherin oder des Amtsvorstehers des BSM werden bis zu 10 000 Franken an die Stabsc
-
-Stabschef sowie die Vorsteherinnen und Vorsteher der Abteilungen delegiert, soweit sie ihre Gliederungseinheiten betreffen.
-2 Im Verhinderungsfalle erstrecken sich diese Ausgabenbefugnisse auf die jeweiligen Stellvertreterinnen oder Stellvertreter.
-
+Im Verhinderungsfalle erstrecken sich diese Ausgabenbefugnisse auf die jeweiligen Stellvertreterinnen oder Stellvertreter.
 Art. 13
 4. Bereich Kantonspolizei
+1
+Die Ausgabenbefugnisse der Polizeikommandantin oder des Polizeikommandanten werden gemäss Anhang (Finanzkompetenzen der Kantonspolizei) an
+die darin bezeichneten Stellen delegiert. *
 
-1 Die Ausgabenbefugnisse der Polizeikommandantin oder des Polizeikommandanten werden gemäss Anhang (Finanzkompetenz
+152.221.141.1
 
-Kantonspolizei) an die darin bezeichneten Stellen delegiert.
-2 Im Verhinderungsfalle erstrecken sich diese Ausgabenbefugnisse auf die jeweiligen Stellvertreterinnen oder Stellvertreter.
+6
 
+2
+
+Im Verhinderungsfalle erstrecken sich diese Ausgabenbefugnisse auf die jeweiligen Stellvertreterinnen oder Stellvertreter.
+Art. 13a * 5. Bereich MIP
+1
+Die Ausgabenbefugnisse der Vorsteherin oder des Vorstehers des Amts für
+Migration und Personenstand (MIP) werden für Ausgaben bis zu 10'000 Franken an die Vorsteherinnen und Vorsteher der Abteilungen sowie an die Leiterinnen und Leiter der Ressourcenbereiche entsprechend der ihnen übertragenen
+Aufgabenbereiche delegiert.
+2
+
+Vorbehalten bleibt in Fällen nach Absatz 1 die vorgängige Zustimmung zu
+Ausgaben durch die Amtsvorsteherin oder den Amtsvorsteher aufgrund besonderer finanzpolitischer Vorgaben des Grossen Rates oder des Regierungsrates. Sämtliche mit wiederkehrenden Kosten verbundenen Grundsatzentscheide
+und Aktionen bedürfen der Zustimmung der Amtsvorsteherin oder des Amtsvorstehers.
+3
+
+Im Verhinderungsfalle erstrecken sich die Ausgabenbefugnisse nach den Absätzen 1 und 2 auf die jeweiligen Stellvertreterinnen und Stellvertreter.
 Art. 14
 Vorbehalt der Lotteriegesetzgebung
+1
 Allfällige abweichende Finanzkompetenzen gemäss der Lotteriegesetzgebung bleiben vorbehalten.
 Art. 15
 Mehrjährige Verpflichtungskredite
+1
 Die Bewilligung von mehrjährigen Verpflichtungskrediten richtet sich nach Artikel 152 FLV.
-4. Sonstige Entscheid- und Verfügungsbefugnisse oder -zuständigkeiten
+
+4 Sonstige Entscheid- und Verfügungsbefugnisse oder
+-zuständigkeiten
 Art. 16
 Grundsatz
+1
+Die Entscheid- und Verfügungszuständigkeiten innerhalb der Ämter und der
+Kantonspolizei richten sich in erster Linie nach den bestehenden
+spezialgesetzlichen Regelungen, so namentlich in den Bereichen des Ausländer- und Asylrechts, des Zivilstandswesens, des Bürgerrechts sowie des Strafund Massnahmenvollzugs.
+2
 
-1 Die Entscheid- und Verfügungszuständigkeiten innerhalb der Ämter und der Kantonspolizei richten sich in erster Linie nach den
+Soweit weder diese noch die nachfolgenden Bestimmungen spezielle Vorschriften enthalten, ist jeweils das betroffene Amt oder die Kantonspolizei zuständig.
 
-spezialgesetzlichen Regelungen, so namentlich in den Bereichen des Ausländer- und Asylrechts, des Zivilstandswesens, des Bür
-Straf- und Massnahmenvollzugs.
+7
 
-2 Soweit weder diese noch die nachfolgenden Bestimmungen spezielle Vorschriften enthalten, ist jeweils das betroffene Amt ode
+152.221.141.1
 
-zuständig.
 Art. 17
 Direktion und Generalsekretariat
+1
+Die Entscheid- und Verfügungszuständigkeiten im Bereich der Direktion richten sich in erster Linie nach den bestehenden spezialgesetzlichen Regelungen.
+Besteht keine Delegation, entscheidet die Polizei- und Militärdirektorin oder der
+Polizei- und Militärdirektor, bei einer Verhinderung die ordentliche Stellvertreterin oder der ordentliche Stellvertreter.
+2
 
-1 Die Entscheid- und Verfügungszuständigkeiten im Bereich der Direktion richten sich in erster Linie nach den bestehenden spez
+Im Verhinderungsfall vertritt die Leiterin oder der Leiter Rechtsdienst die stellvertretende juristische Generalsekretärin oder den stellvertretenden juristischen Generalsekretär. *
+3
 
-Regelungen. Besteht keine Delegation, entscheidet die Polizei- und Militärdirektorin oder der Polizei- und Militärdirektor, bei einer
-ordentliche Stellvertreterin oder der ordentliche Stellvertreter.
-
-2 Im Bereich Verwaltungsjustiz und in Staatshaftungssachen ist die stellvertretende juristische Generalsekretärin oder der stellve
-
-Generalsekretär zuständig für Vernehmlassungen, Abschreibungsverfügungen und selbstständig anfechtbare Vor- und Zwischen
-entscheide, die Leiterin oder der Leiter Beschwerdedienstes für Entscheide betr. unentgeltliche Prozessführung, soweit nicht im H
-darüber befunden wird. Die stellvertretende juristische Generalsekretärin oder der stellvertretende juristische Generalsekretär und
-Leiter des Beschwerdedienstes vertreten sich gegenseitig. Zuständig für prozessleitende Verfügungen sind die wissenschaftliche
-und Mitarbeiter des Beschwerdedienstes.
+Im Bereich Verwaltungsjustiz und in Staatshaftungssachen ist die Leiterin
+oder der Leiter Rechtsdienst zuständig für Vernehmlassungen, Abschreibungsverfügungen und selbstständig anfechtbare Zwischenverfügungen und -entscheide sowie für Entscheide betreffend unentgeltliche Rechtspflege, soweit
+nicht im Hauptentscheid darüber befunden wird. Im Verhinderungsfall kommen
+die Befugnisse der Stellvertreterin oder dem Stellvertreter zu. Zuständig für
+prozessleitende Verfügungen sind die wissenschaftlichen Mitarbeiterinnen und
+Mitarbeiter des Rechtsdienstes. *
 Art. 18
 SVSA
+1
+Wo in der Spezialgesetzgebung das SVSA oder die entsprechende zuständige kantonale Behörde oder Stelle als entscheid- und verfügungszuständig bezeichnet wird, wird diese Zuständigkeit der betroffenen Abteilung oder im Massengeschäft dem betroffenen Fachbereich übertragen.
+2
 
-1 Wo in der Spezialgesetzgebung das SVSA oder die entsprechende zuständige kantonale Behörde oder Stelle als entscheid- un
+Zuständig für Vernehmlassungen in Beschwerdeverfahren ist die Abteilung
+Administrative Verkehrssicherheit im Bereich ADMAS und Rekurskommission,
+in den übrigen Fällen der Stab/Rechtsdienst.
 
-verfügungszuständig bezeichnet wird, wird diese Zuständigkeit der betroffenen Abteilung oder im Massengeschäft dem betroffene
-übertragen.
+152.221.141.1
 
-2 Zuständig für Vernehmlassungen in Beschwerdeverfahren ist die Abteilung Administrative Verkehrssicherheit im Bereich ADMA
+8
 
-Rekurskommission, in den übrigen Fällen der Stab/Rechtsdienst.
 Art. 19
 Kantonspolizei
-
-1 Wo in der Spezialgesetzgebung die Kantonspolizei als entscheid- und verfügungszuständig bezeichnet wird, wird diese Zustän
-
-Kommandantin, dem Kommandanten, der stellvertretenden Kommandantin oder dem stellvertretenden Kommandanten wahrgeno
-bleiben spezielle Zuständigkeiten im gerichtspolizeilichen Bereich gemäss der Schweizerischen Strafprozessordnung vom 5. Okto
-312.0]) sowie die nachfolgend aufgelisteten Fälle:
-a
-
-Einziehung und Beschlagnahme von Waffen sowie Rückführung der beschlagnahmten Waffen (Art. 1 und 3 der Verordnung
-Dezember 2004 über den Vollzug des eidgenössischen Waffenrechts [Kantonale Waffenverordnung, KWV [BSG 943.511.1]
-oder Mitarbeiter des Fachbereichs WSG, Kriminalabteilung;
+1
+Wo in der Spezialgesetzgebung die Kantonspolizei als entscheid- und verfügungszuständig bezeichnet wird, wird diese Zuständigkeit von der Polizeikommandantin, dem Polizeikommandanten, der stellvertretenden Polizeikommandantin oder dem stellvertretenden Polizeikommandanten wahrgenommen. Vorbehalten bleiben spezielle Zuständigkeiten im gerichtspolizeilichen Bereich gemäss der Schweizerischen Strafprozess-ordnung vom 5. Oktober 2007
+(StPO)1) sowie die nachfolgend aufgelisteten Fälle: *
+a*
 
 b
-
-Erteilung eines Waffenscheins; (Art. 1 und 2 KWV): Mitarbeiterin oder Mitarbeiter des Fachbereichs WSG, Kriminalabteilung;
-
 c
 
-Erteilung von Erwerbsscheinen für Sprengmittel (Art. 3 der Verordnung vom 15. Dezember 2004 zum Bundesgesetz über
-explosionsgefährliche Stoffe [Kantonale Sprengstoffverordnung, KSprstV [BSG 943.521]]: Mitarbeiterin oder Mitarbeiter des F
-WSG, Kriminalabteilung;
+d*
+e*
 
-d
+f*
 
-Sicherstellung Fahrzeuge (Art. 7 Strassenverkehrsverordnung vom 20. Oktober 2004 [StrVV [BSG 761.111]]: Chefin oder Ch
-Fachbereichs Verkehr der Abteilung Verkehr und Umwelt;
+1)
+2)
+3)
+4)
+5)
+6)
 
-e
+Einziehung und Beschlagnahme von Waffen sowie Rückführung der beschlagnahmten Waffen (Art. 1 und 3 der Verordnung vom 15. Dezember
+2004 über den Vollzug des eidgenössischen Waffenrechts [Kantonale
+Waffenverordnung, KWV2)]: Mitarbeiterin oder Mitarbeiter des Fachbereichs Waffen, Sprengstoff und Gewerbe (WSG), Kriminalabteilung;
+Erteilung eines Waffenscheins; (Art. 1 und 2 KWV): Mitarbeiterin oder Mitarbeiter des Fachbereichs WSG, Kriminalabteilung;
+Erteilung von Erwerbsscheinen für Sprengmittel (Art. 3 der Verordnung
+vom 15. Dezember 2004 zum Bundesgesetz über explosionsgefährliche
+Stoffe [Kantonale Sprengstoffverordnung, KSprstV3)]: Mitarbeiterin oder
+Mitarbeiter des Fachbereichs WSG, Kriminalabteilung;
+Sicherstellung von Fahrzeugen (Art. 7 Strassenverkehrsverordnung vom
+20. Oktober 2004 [StrVV4)]: Chefin oder Chef des Fachbereichs Verkehr
+der Abteilung Verkehr, Umwelt und Prävention;
+Sicherstellung von anderen Gegenständen; (Art 40 des Polizeigesetzes
+vom 8. Juni 1997, PolG 5)): alle Mitarbeiterinnen und Mitarbeiter der Regionalpolizeien, der Kriminalabteilung und der Abteilung Verkehr, Umwelt und
+Prävention;
+Bewilligungen gemäss Artikel 67 der eidgenössischen Signalisationsverordnung vom 5. September 1979 (SSV 6)): Chefin oder Chef des Fachbereichs Verkehr der Abteilung Verkehr, Umwelt und Prävention.
 
-Sicherstellung von anderen Gegenständen; (Art 40 des Polizeigesetzes vom 8. Juni 1997, PolG [BSG 551.1]): alle Mitarbeite
-Mitarbeiter der Regionalpolizeien, der Kriminalabteilung und der Abteilung Verkehr und Umwelt;
+SR 312.0
+BSG 943.511.1
+BSG 943.521
+BSG 761.111
+BSG 551.1
+SR 741.21
 
-f
+9
 
-Bewilligungen gemäss Artikel 67 der eidgenössischen Signalisationsverordnung vom 5. September 1979 (SSV [SR 741.21]
-Chef des Fachbereichs Verkehr der Abteilung Verkehr und Umwelt.
+152.221.141.1
 
-2 In den nachfolgenden Fällen wird die Verfügungszuständigkeit der betreffenden Abteilung der Kantonspolizei übertragen, wobe
+2
 
-Polizeikommandantin oder der Polizeikommandant im von der Polizei- und Militärdirektorin oder dem Polizei- und Militärdirektor g
-Reglement der Kantonspolizei festlegt, welche Mitarbeiterinnen und Mitarbeiter mit Polizeifunktion innerhalb der jeweiligen Abteilu
-Unterzeichnung ermächtigt sind:
+In den nachfolgenden Fällen wird die Verfügungszuständigkeit der betreffenden Abteilung der Kantonspolizei übertragen, wobei die Polizeikommandantin
+oder der Polizeikommandant im von der Polizei- und Militärdirektorin oder dem
+Polizei- und Militärdirektor genehmigten Reglement der Kantonspolizei festlegt,
+welche Mitarbeiterinnen und Mitarbeiter mit Polizeifunktion innerhalb der jeweiligen Abteilung zur Unterzeichnung ermächtigt sind:
 a
+b
 
 Fernhalteverfügung gemäss Artikel 29 PolG,
-
-b
-
-Rayonverfügung gemäss Artikel 2 der Einführungsverordnung vom 14. Oktober 2009 zum Konkordat über Massnahmen geg
-anlässlich von Sportveranstaltungen [BSG 551.212],
-
+Rayonverfügung gemäss Artikel 2 der Einführungsverordnung vom 14.
+Oktober 2009 zum Konkordat über Massnahmen gegen Gewalt anlässlich
+von Sportveranstaltungen1),
 c
-
-Meldeauflage gemäss Artikel 2 der Einführungsverordnung zum Konkordat über Massnahmen gegen Gewalt anlässlich von
-Sportveranstaltungen,
-
+Meldeauflage gemäss Artikel 2 der Einführungsverordnung zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen,
 d
-
-Polizeigewahrsam gemäss Artikel 2 der Einführungsverordnung zum Konkordat über Massnahmen gegen Gewalt anlässlich
-Sportveranstaltungen,
-
+Polizeigewahrsam gemäss Artikel 2 der Einführungsverordnung zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen,
 e
-
 Vorläufige Festnahme gemäss Artikel 217 StPO,
-
 f
-
 Polizeigewahrsam gemäss Artikel 32 PolG.
-
-3 Im Verhinderungsfall kommen die Befugnisse nach den Absätzen 1 und 2 den jeweiligen Stellvertreterinnen und Stellvertretern
-
+3
+Im Verhinderungsfall kommen die Befugnisse nach den Absätzen 1 und 2 den
+jeweiligen Stellvertreterinnen und Stellvertretern zu.
 Art. 20
-
 BSM
+1
+Wo in der Spezialgesetzgebung das BSM oder die zuständige kantonale Mili tärbehörde als entscheid- und verfügungszuständig bezeichnet wird, wird diese
+Zuständigkeit der betroffenen Abteilung übertragen, unter Vorbehalt des Bereichs Wehrpflichtersatz, in dem Entscheide und Verfügungen auf Stufe Fachbereich ergehen.
+2
 
-1 Wo in der Spezialgesetzgebung das BSM oder die zuständige kantonale Militärbehörde als entscheid- und verfügungszuständi
+Zuständig für Vernehmlassungen in Beschwerdeverfahren ist das Amt, unter
+Vorbehalt des Bereichs Wehrpflichtersatz, in dem der Fachbereich dafür zuständig ist.
+3
 
-wird diese Zuständigkeit der betroffenen Abteilung übertragen, unter Vorbehalt des Bereichs Wehrpflichtersatz, in dem Entscheid
-auf Stufe Fachbereich ergehen.
+Verfügungen und Entscheide im Bereich des Submissionsverfahrens zur Erstellung von Sirenen ergehen auf Stufe Amt.
+Art. 20a * MIP
+1
+Wo in der Spezialgesetzgebung das MIP als entscheid- und verfügungszuständig bezeichnet wird, wird diese Zuständigkeit der betroffenen Abteilung
+übertragen.
+1)
 
-2 Zuständig für Vernehmlassungen in Beschwerdeverfahren ist das Amt, unter Vorbehalt des Bereichs Wehrpflichtersatz, in dem
+BSG 551.212
 
-dafür zuständig ist.
-3 Verfügungen und Entscheide im Bereich des Submissionsverfahrens zur Erstellung von Sirenen ergehen auf Stufe Amt.
+152.221.141.1
 
+10
+
+2
+
+Zuständig für Vernehmlassungen in Beschwerdeverfahren ist das Amt. Die
+Amtsvorsteherin oder der Amtsvorsteher kann die Zuständigkeit für einzelne
+Bereiche den Abteilungsleiterinnen und den Abteilungsleitern übertragen.
+3
+
+Im Verhinderungsfall kommen die Befugnisse nach den Absätzen 1 und 2 den
+jeweiligen Stellvertreterinnen und Stellvertretern zu.
 Art. 21
 Unterschriftsberechtigung
+1
+Grundsätzlich unterzeichnen die Vorsteherinnen und Vorsteher der verfügenden und entscheidenden Behörden, im Verhinderungsfalle deren Stellvertreterinnen und Stellvertreter.
+2
 
-1 Grundsätzlich unterzeichnen die Vorsteherinnen und Vorsteher der verfügenden und entscheidenden Behörden, im Verhinderu
+Soweit fachliche, organisatorische (insbesondere hohe Anzahl gleichartiger
+Verfügungen oder Amtsberichte und eigentliche Massenverfügungen) oder führungstechnische Gründe eine Delegation der Unterschriftenregelung nahe legen, kann im Amtsreglement der jeweiligen Organisationseinheit durch die Linienverantwortlichen festgelegt werden, welche Personen innerhalb der Organisationseinheit bzw. der Abteilungen und Fachbereiche in deren Namen unterzeichnen dürfen.
+3
 
-Stellvertreterinnen und Stellvertreter.
+Bei Geschäften von besonderer Tragweite unterzeichnen die Generalsekretärin oder der Generalsekretär, die Amtsvorsteherinnen und die Amtsvorsteher
+sowie die Polizeikommandantin oder der Polizeikommandant auf Stufe Generalsekretariat, Amt und Kantonspolizei. Im Verhinderungsfall kommt die Befugnis deren Stellvertreterinnen und Stellvertretern zu.
 
-2 Soweit fachliche, organisatorische (insbesondere hohe Anzahl gleichartiger Verfügungen oder Amtsberichte und eigentliche Ma
-
-oder führungstechnische Gründe eine Delegation der Unterschriftenregelung nahe legen, kann im Amtsreglement der jeweiligen O
-durch die Linienverantwortlichen festgelegt werden, welche Personen innerhalb der Organisationseinheit bzw. der Abteilungen un
-deren Namen unterzeichnen dürfen.
-
-3 Bei Geschäften von besonderer Tragweite unterzeichnen die Generalsekretärin oder der Generalsekretär, die Amtsvorsteherinn
-
-Amtsvorsteher sowie die Polizeikommandantin oder der Polizeikommandant auf Stufe Generalsekretariat, Amt und Kantonspolize
-Verhinderungsfall kommt die Befugnis deren Stellvertreterinnen und Stellvertretern zu.
-5. Übergangs- und Schlussbestimmungen
+5 Übergangs- und Schlussbestimmungen
 Art. 22
 Übergangsbestimmung
-
-Diese Direktionsverordnung gilt für alle zum Zeitpunkt des Inkrafttretens bestehenden Angestelltenverhältnisse und hängigen An
+1
+Diese Direktionsverordnung gilt für alle zum Zeitpunkt des Inkrafttretens bestehenden Angestelltenverhältnisse und hängigen Anstellungsverfahren.
 Art. 23
 Inkrafttreten
+1
 Diese Verordnung tritt am 1. Mai 2011 in Kraft.
+
 Bern, 28. Februar 2011
+
 Der Polizei- und Militärdirektor
 Hans-Jürg Käser
+
+11
+
+152.221.141.1
+
+Änderungstabelle - nach Beschluss
+Beschluss
+28.02.2011
+06.12.2013
+06.12.2013
+06.12.2013
+06.12.2013
+06.12.2013
+06.12.2013
+06.12.2013
+06.12.2013
+06.12.2013
+06.12.2013
+06.12.2013
+06.12.2013
+06.12.2013
+06.12.2013
+06.12.2013
+06.12.2013
+06.12.2013
+06.12.2013
+06.12.2013
+06.12.2013
+06.12.2013
+06.12.2013
+
+Inkrafttreten
+01.05.2011
+01.02.2014
+01.02.2014
+01.02.2014
+01.02.2014
+01.02.2014
+01.02.2014
+01.02.2014
+01.02.2014
+01.02.2014
+01.02.2014
+01.02.2014
+01.02.2014
+01.02.2014
+01.02.2014
+01.02.2014
+01.02.2014
+01.02.2014
+01.02.2014
+01.02.2014
+01.02.2014
+01.02.2014
+01.02.2014
+
+Element
+Erlass
+Art. 2
+Art. 3
+Art. 3 Abs. 1
+Art. 4
+Art. 5
+Art. 6
+Art. 6 Abs. 1
+Art. 7 Abs. 2
+Art. 7 Abs. 4
+Art. 11
+Art. 11 Abs. 3
+Art. 13 Abs. 1
+Art. 13a
+Art. 17 Abs. 2
+Art. 17 Abs. 3
+Art. 19 Abs. 1
+Art. 19 Abs. 1, a
+Art. 19 Abs. 1, d
+Art. 19 Abs. 1, e
+Art. 19 Abs. 1, f
+Art. 20a
 Anhang 1
-Del DV POM
-zu Artikel 13
+
+Änderung
+Erstfassung
+aufgehoben
+Titel geändert
+geändert
+Titel geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Inhalt geändert
+
+BAG-Fundstelle
+11-25
+14-12
+14-12
+14-12
+14-12
+14-12
+14-12
+14-12
+14-12
+14-12
+14-12
+14-12
+14-12
+14-12
+14-12
+14-12
+14-12
+14-12
+14-12
+14-12
+14-12
+14-12
+14-12
+
+152.221.141.1
+
+12
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Art. 2
+Art. 3
+Art. 3 Abs. 1
+Art. 4
+Art. 5
+Art. 6
+Art. 6 Abs. 1
+Art. 7 Abs. 2
+Art. 7 Abs. 4
+Art. 11
+Art. 11 Abs. 3
+Art. 13 Abs. 1
+Art. 13a
+Art. 17 Abs. 2
+Art. 17 Abs. 3
+Art. 19 Abs. 1
+Art. 19 Abs. 1, a
+Art. 19 Abs. 1, d
+Art. 19 Abs. 1, e
+Art. 19 Abs. 1, f
+Art. 20a
+Anhang 1
+
+Beschluss
+28.02.2011
+06.12.2013
+06.12.2013
+06.12.2013
+06.12.2013
+06.12.2013
+06.12.2013
+06.12.2013
+06.12.2013
+06.12.2013
+06.12.2013
+06.12.2013
+06.12.2013
+06.12.2013
+06.12.2013
+06.12.2013
+06.12.2013
+06.12.2013
+06.12.2013
+06.12.2013
+06.12.2013
+06.12.2013
+06.12.2013
+
+Inkrafttreten
+01.05.2011
+01.02.2014
+01.02.2014
+01.02.2014
+01.02.2014
+01.02.2014
+01.02.2014
+01.02.2014
+01.02.2014
+01.02.2014
+01.02.2014
+01.02.2014
+01.02.2014
+01.02.2014
+01.02.2014
+01.02.2014
+01.02.2014
+01.02.2014
+01.02.2014
+01.02.2014
+01.02.2014
+01.02.2014
+01.02.2014
+
+Änderung
+Erstfassung
+aufgehoben
+Titel geändert
+geändert
+Titel geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Inhalt geändert
+
+BAG-Fundstelle
+11-25
+14-12
+14-12
+14-12
+14-12
+14-12
+14-12
+14-12
+14-12
+14-12
+14-12
+14-12
+14-12
+14-12
+14-12
+14-12
+14-12
+14-12
+14-12
+14-12
+14-12
+14-12
+14-12
+
+1
+
+152.221.141.1-A1
+
+Anhang 1 zu Artikel 13
+(Stand 01.02.2014)
+
+Finanzkompetenzen der Kantonspolizei
+Zuständigkeit und
+Kompetenz
+
+Geschäftsfall
+Ausgabenbefugnisse
+– einmalig, pro Fall
+CHF 1000
+– einmalig, pro Fall
+CHF 2000
+Neue, einmalige
+Ausgabe
+– bis CHF 10’000
+– bis CHF 50’000
+– bis CHF 100’000
+– bis CHF 200’000
+– über CHF 200’000
+Neue, wiederkehrende Ausgabe
+– bis CHF 10’000
+– bis CHF 25’000
+– bis CHF 75’000
+– bis CHF 100’000
+– über CHF 100’000
+Gebundene, einmalige Ausgabe
+– bis CHF 50’000
+– bis CHF 100’000
+– bis CHF 250’000
+– bis CHF 500’000
+– über CHF 500’000
+Gebundene, wiederkehrende Ausgabe
+– bis CHF 10’000
+– bis CHF 25’000
+– bis CHF 100’000
+– bis CHF 200’000
+– über CHF 200’000
+
+Führungsr Komman- Abteilungs Chef/in
+Chef/in
+apport
+dant/
+chef/ in
+ResFinanzen
+Kommansourcen
+dant Stellund Diensvertreter
+tleistungen
+
+MitarMitarbeiter/in
+beiter/in
+Kostens- Finanzen
+telle Technik
+
+1En, 2IA
+1En, 2IA
+
+5In
+
+5In
+
+5In
+
+5In
+
+3In
+3In
+
+4En
+1An, 4AnD
+
+1An
+1An
+1An
+1An
+1An
+
+1An
+1An
+1An, 3En
+1An, 3Vo
+1An, 3Vo
+
+1An
+1An, 3En
+1An, 2Mi
+1An, 3Vo
+1An, 3Vo
+
+1An
+1An
+1An
+1An
+1An
+
+2En
+1An, 2Mi
+1An, 2Mi
+1An, 2Mi
+11An, 2Mi
+
+4En
+1An, 4AnD
+
+1An
+1An
+1An
+1An
+1An
+
+1An
+1An
+1An, 3En
+1An, 3Vo
+1An, 3Vo
+
+1An
+1An, 3En
+1An, 2Mi
+1An, 3Vo
+1An, 3Vo
+
+1An
+1An
+1An
+1An
+1An
+
+2En
+1An, 2Mi
+1An, 2Mi
+1An, 2Mi
+1An, 2Mi
+
+4En
+1An, 4AnD
+
+1An
+1An
+1An
+1An
+1An
+
+1An
+1An
+1An, 3En
+1An, 3Vo
+1An, 3Vo
+
+1An
+1An, 3En
+1An, 2Mi
+1An, 3Vo
+1An, 3Vo
+
+1An
+1An
+1An
+1An
+1An
+
+2En
+1An, 2Mi
+1An, 2Mi
+1An, 2Mi
+1An, 2Mi
+
+4En
+1An, 4AnD
+
+1An
+1An
+1An
+1An
+1An
+
+1An
+1An
+1An, 3En
+1An, 3Vo
+1An, 3Vo
+
+1An
+1An, 3En
+1An, 2Mi
+1An, 3Vo
+1An, 3Vo
+
+1An
+1An
+1An
+1An
+1An
+
+2En
+1An, 2Mi
+1An, 2Mi
+1An, 2Mi
+1An, 2Mi
+
+2
+
+152.221.141.1-A1
 
 Ergänzung:
-Für eigene Geschäfte ist immer die nächsthöhere Finanzkompetenz nachzufragen. Im Zweifelsfalle entscheidet der Kommandant
+Für eigene Geschäfte ist immer die nächsthöhere Finanzkompetenz nachzufragen. Im
+Zweifelsfalle entscheidet der Kommandant.
 Legende:
 Nummerierung = Reihenfolge der Schritte
 Abkürzungen:
@@ -398,6 +939,3 @@ Ko = Koordination
 Kt = Kontrolle
 St = Stellungnahme
 Z = Zeichnung
-Anhang 2
-28.2.2011 DV
-BAG 11–25, in Kraft am 1. 5. 2011
