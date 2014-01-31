@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "726.100"
 title: "Legge sui percorsi pedonali ed i sentieri escursionistici"
 lang: "it"
-version: "2012-02-07"
-source: "https://www.lexfind.ch/tolv/112500/it"
+version: "2014-02-01"
+source: "https://www.lexfind.ch/tolv/112501/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20848"
 format: "pdf"
 ---
@@ -73,8 +73,6 @@ trasferimento di compiti e oneri.
 
 RS 704
 
-1
-
 CAPITOLO III
 Sentieri escursionistici
 Piano cantonale
@@ -126,13 +124,17 @@ b) ricorsi
 Art. 12
 Contro il piano di finanziamento tutti gli interessati alla spesa possono interporre ricorso
 al Consiglio di Stato.
-c) crediti
 Art. 13
-Il credito necessario è stanziato:
-a) dal Gran Consiglio per importi superiori a fr. 200 000.-;
-b) dal Consiglio di Stato negli altri casi.
+
+6
+
+…
+
 Sistemazione, manutenzione
 e segnalazione
+1I costi di sistemazione, manutenzione e segnalazione dei sentieri escursionistici sono
+Art. 14
+assunti dagli Enti turistici locali.
 
 2
 
@@ -144,30 +146,27 @@ Nota marginale modificata dalla L 15.12.2011; in vigore dal 7.2.2012 - BU 2012, 
 Art. modificato dalla L 15.12.2011; in vigore dal 7.2.2012 - BU 2012, 74.
 5
 Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 34.
+6
+Art. abrogato dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 15.
 
-2
-
-1I costi di sistemazione, manutenzione e segnalazione dei sentieri escursionistici sono
-Art. 14
-assunti dagli Enti turistici locali.
 2Il Cantone vi contribuisce annualmente con un importo globale che il Gran Consiglio decide in
+
 sede di preventivo.
 3Il Dipartimento assegna i contributi ai singoli Enti turistici locali in base all’estensione della loro
 rete ed al tipo dei sentieri escursionistici.
-
 Criteri di segnalazione
 1Su tutta la rete cantonale dei sentieri escursionistici la segnalazione è conforme alle
 Art. 15
 direttive federali e cantonali.
-2Il Dipartimento può ordinare la rimozione di segnaletica non conforme.6
+2Il Dipartimento può ordinare la rimozione di segnaletica non conforme.7
 Compiti delegabili
-7
+8
 Art. 16
 Gli Enti turistici locali possono delegare in tutto o in parte i compiti di sistemazione e di
 manutenzione dei sentieri escursionistici ad altri Enti locali, a Gruppi di gestione dei sentieri formati
 da Enti turistici locali oppure ad altri enti pubblici o privati.
 Gruppi di gestione dei sentieri
-8
+9
 Art. 16a I Gruppi di gestione dei sentieri sono enti di diritto pubblico, creati da più Enti turistici
 locali, il cui compito consiste nella sistemazione, manutenzione e segnalazione dei sentieri
 escursionistici.
@@ -202,61 +201,57 @@ adempiute le condizioni previste dalla legislazione federale (art. 7 LPS).
 2Prima di procedere alla sostituzione deve essere ottenuta la modifica del piano, se la funzione o il
 tracciato del percorso pedonale o del sentiero escursionistico viene alterato in modo apprezzabile.
 Rimedi di diritto
-9
+10
 Art. 20a 1Contro le decisioni del Municipio o del Dipartimento è dato ricorso al Consiglio di Stato,
 le cui decisioni sono impugnabili davanti al Tribunale cantonale amministrativo.
 2Restano riservate le procedure rette da leggi speciali.
-6
+CAPITOLO V
+7
 
 Cpv. introdotto dalla L 15.12.2011; in vigore dal 7.2.2012 - BU 2012, 74.
 Art. modificato dal DL 22.3.2007; in vigore dal 15.5.2007 - BU 2007, 277.
-8
-Art. introdotto dal DL 22.3.2007; in vigore dal 15.5.2007 - BU 2007, 277.
 9
+Art. introdotto dal DL 22.3.2007; in vigore dal 15.5.2007 - BU 2007, 277.
+10
 Art. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 34.
-7
+8
 
-3
-
-CAPITOLO V
 Norme finali
 Modificazione di leggi
 Art. 21
 I. La legge sulle strade del 23 marzo 1983 è così modificata:
-10
-Art. 4
 11
+Art. 4
+12
 Art. 9 cpv. 1 lett. h)
 II. La Legge sul turismo del 19 novembre 1970 è così modificata:
-12
-Art. 6 cpv. 1 lett. a)
 13
+Art. 6 cpv. 1 lett. a)
+14
 Art. 37 cpv. 4 (nuovo) e 5
 Art. 42 cpv. 3 lett. a)
 a) abrogata
-14
+15
 Art. 53 cpv. 1 lett. f)
 Entrata in vigore
 Art. 22
 Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata
 nel Bollettino ufficiale delle leggi e degli atti esecutivi. Il Consiglio di Stato ne fissa la data
-15
+16
 dell’entrata in vigore.
 
 Pubblicata nel BU 1994, 95.
 
-10
+11
 
 Le modifiche sono inserite nella L menzionata.
-Le modifiche sono inserite nella L menzionata.
-12
 Le modifiche sono inserite nella L menzionata.
 13
 Le modifiche sono inserite nella L menzionata.
 14
 Le modifiche sono inserite nella L menzionata.
 15
+Le modifiche sono inserite nella L menzionata.
+16
 Entrata in vigore: 1° aprile 1994 - BU 1994, 95.
-11
-
-4
+12
