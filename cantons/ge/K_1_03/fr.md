@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 03"
 title: "Loi sur la santé"
 lang: "fr"
-version: "2013-10-01"
-source: "https://www.lexfind.ch/tolv/178813/fr"
+version: "2014-02-01"
+source: "https://www.lexfind.ch/tolv/178814/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31738"
 format: "pdf"
 ---
@@ -330,25 +330,35 @@ Art. 55 Consultation du dossier
 professionnel de la santé de son choix.
 2 Ce droit ne s’étend pas aux notes rédigées par le professionnel de la santé exclusivement pour son usage personnel, ni aux données concernant des tiers et protégées par le secret
 professionnel.
+Art. 55A(14) Information des proches d’un patient décédé
+1 Pour autant qu’ils puissent justifier d’un intérêt digne de protection, les proches d’un patient décédé peuvent être informés sur les causes de son décès et sur le traitement qui l’a
+précédé, à moins que le défunt ne s’y soit expressément opposé. L’intérêt des proches ne doit pas se heurter à l’intérêt du défunt à la sauvegarde du secret médical, ni à l’intérêt
+prépondérant de tiers.
+
+2 A cet effet, les proches désignent un médecin chargé de recueillir les données médicales nécessaires à leur information et de les leur transmettre.
+3 Les médecins concernés doivent saisir la commission chargée de statuer sur les demandes de levée du secret professionnel, au sens de l’article 321, alinéa 2, du code pénal suisse.
+4 Par proches, on entend les personnes visées à l’article 378, alinéa 1, du code civil suisse.
 Art. 56 Traitement des données
 1 Le traitement des données du patient, en particulier la communication de données à autrui, est régi par la législation fédérale, la législation cantonale sur la protection des données
 personnelles ainsi que par les dispositions spéciales de la présente loi.
 2 Le traitement des données dans le cadre du réseau communautaire d’informatique médicale est au surplus régi par la loi spéciale y relative.
-
 Art. 57 Conservation du dossier
 1 Les éléments du dossier doivent être conservés aussi longtemps qu’ils présentent un intérêt pour la santé du patient, mais au moins pendant dix ans dès la dernière consultation.
 2 Si aucun intérêt prépondérant pour la santé du patient ou pour la santé publique ne s’y oppose, le dossier est détruit après vingt ans au plus tard. Sont réservées les dispositions de
 la loi sur les archives publiques, du 1er décembre 2000 imposant un délai de conservation plus long.
 3 Le patient peut consentir à une prolongation de la durée de conservation de son dossier à des fins de recherche.
+4 Les institutions médicales publiques conservent les dossiers médicaux de leurs patients en leur sein ou peuvent les archiver auprès des Archives d'Etat de Genève. (13)
 Art. 58 Sort du dossier en cas de cessation d'activité
-1 Le professionnel de la santé qui cesse ou interrompt son activité en informe ses patients. A leur demande, il leur remet leur dossier ou le transmet au professionnel de la santé qu’ils
-ont désigné. Sans réponse du patient dans un délai raisonnable, il remet les dossiers à l’association professionnelle à laquelle il appartient ou, à défaut, à la direction générale de la
-santé, contre émolument.
-2 En cas de décès du professionnel de la santé, ses dossiers sont placés sous la responsabilité de l’association professionnelle à laquelle il appartient ou de la direction générale de la
-santé.
-3 Les dépositaires sont tenus au respect de la protection des données. En particulier, ils ne peuvent ni consulter, ni utiliser, ni communiquer les données contenues dans les dossiers
-placés sous leur responsabilité.
-4 L’article 57 relatif à la conservation du dossier leur est applicable.
+1 Le professionnel de la santé qui cesse son activité en informe ses patients. A leur demande, il leur remet leur dossier ou le transmet au professionnel de la santé qu’ils ont désigné.
+Sans réponse du patient dans un délai de 3 mois, le professionnel de la santé remet les dossiers à son successeur, pour archivage et moyennant le respect des règles sur le secret
+professionnel. A défaut, il les archive avec soin ou les remet à ses frais à l’association de son groupe professionnel pour une durée de 10 ans. Il informe la direction générale de la santé
+sur le sort des dossiers.(13)
+2 Les dossiers des professionnels de la santé exerçant en institution privée sont archivés par cette dernière sous la responsabilité du médecin responsable de l’institution. (13)
+3 En cas d’incapacité durable ou de décès du professionnel de la santé, ses dossiers sont placés sous la responsabilité de la direction générale de la santé qui peut habiliter, avec leur
+accord,l’association de son groupe professionnel ou un tiers. Les frais sont à la charge du professionnel de la santé ou de sa succession. (13)
+4 Les dépositaires sont tenus au respect de la protection des données. En particulier, ils ne peuvent ni consulter, ni utiliser, ni communiquer les données contenues dans les dossiers
+placés sous leur responsabilité.(13)
+5 L’article 57 relatif à la conservation du dossier leur est applicable. (13)
 
 Section 4 Mesures médicales spéciales
 Art. 58A(3) Prélèvement et transplantation – Autorité compétente
@@ -408,6 +418,7 @@ Le Conseil d’Etat fixe les modalités d’application des dispositions du code
 Art. 67(11) Stérilisation des personnes incapables de discernement
 Avant de procéder à toute intervention sur une personne incapable de discernement provoquant une interruption permanente de la fécondité, le médecin concerné doit le signaler au
 Tribunal de protection de l'adulte et de l'enfant.
+
 Art. 68 Constatation de la mort
 1 La confirmation de l'annonce d'un décès par l'arrondissement de l'état civil ne peut être délivrée que sur la base d'un certificat de décès original établi par un médecin. (12)
 2 En cas de mort suspecte, violente ou sur la voie publique et en cas de mort par maladie transmissible présentant un risque grave de santé publique, le médecin concerné doit refuser
@@ -417,7 +428,6 @@ Art. 69(12) Sort du cadavre et sépulture
 règlement d'exécution.
 2 Le Conseil d'Etat fixe les conditions de levée de corps ainsi que les interventions qui peuvent être pratiquées sur des cadavres. Il fixe également les conditions auxquelles une
 personne peut faire don de son corps à la science, à des fins d'enseignement ou de recherche.
-
 Art. 70 Autopsie
 1 Une autopsie ou un prélèvement sur un cadavre ne peut être pratiqué que si la personne décédée ou ses proches y ont expressément consenti, la volonté de la personne décédée
 devant toujours être respectée.
@@ -486,6 +496,7 @@ et imminent pour la santé du patient.
 2 Lorsque les intérêts du patient l’exigent, le professionnel de la santé a l’obligation de collaborer avec l’ensemble des autres professionnels.
 Art. 82 Objection de conscience
 1 Le professionnel de la santé ne peut être tenu de fournir, directement ou indirectement, des soins incompatibles avec ses convictions éthiques ou religieuses.
+
 2 L’objecteur doit dans tous les cas donner au patient les informations nécessaires afin que ce dernier puisse obtenir, par d’autres professionnels de la santé, les soins qu’il n’est pas
 disposé à lui fournir.
 3 En cas de danger grave et imminent pour la santé du patient, le professionnel de la santé doit prendre toutes les mesures nécessaires pour écarter le danger , même si elles sont
@@ -496,7 +507,6 @@ Art. 84 Compétences et responsabilité
 1 Le professionnel de la santé ne peut fournir que les soins pour lesquels il a la formation et l’expérience nécessaires.
 2 Il doit s’abstenir de tout acte superflu ou inapproprié, même sur requête du patient ou d’un autre professionnel de la santé.
 3 Il ne peut déléguer des soins à un autre professionnel de la santé que si ce dernier possède la formation et les compétences pour fournir ces soins.
-
 4 Lorsque les soins exigés par l’état de santé du patient excèdent ses compétences, le professionnel de la santé est tenu de s’adjoindre le concours d’un autre professionnel habilité à
 fournir ces soins ou d’adresser le patient à un professionnel compétent.
 Art. 85(4) Assurance responsabilité civile
@@ -565,6 +575,7 @@ Art. 98 Inscription dans les registres
 Art. 99 Devoirs
 1 Une personne qui ne pratique pas une profession de la santé et qui recourt à une pratique complémentaire doit s’abstenir de tout acte superflu ou inapproprié, même sur requête du
 patient ou d’un professionnel de la santé. En cas de doute sur l’état de santé du patient, elle a en outre l’obligation de l’en informer et de l’inciter à consulter un professionnel de la
+
 santé.
 2 Les personnes exerçant des pratiques complémentaires n’ont pas le droit :
 a) de traiter des personnes atteintes de maladies transmissibles au sens de la législation fédérale;
@@ -650,6 +661,7 @@ thérapeutiques ou, dans le cadre des attributions cantonales, par le départeme
 2 Les conditions d’octroi de l’autorisation cantonale sont définies par le Conseil d’Etat.
 Art. 111 Autorisation de mise sur le marché
 1 La mise sur le marché des médicaments est soumise à l’autorisation de l’Institut suisse des produits thérapeutiques, sous réserve des exceptions prévues par le droit fédéral.
+
 2 Est soumise à l’autorisation du département la mise sur le marché des médicaments préparés d’après une formule propre à l’établissement titulaire d’une autorisation de fabrication
 (spécialités de comptoir).
 Art. 112 Interdiction
@@ -659,7 +671,6 @@ Art. 113 Prescription de médicaments
 1 Seuls les médecins, les dentistes, les chiropraticiens et les vétérinaires autorisés à pratiquer peuvent prescrire des médicaments, dans les limites de leurs compétences et compte
 tenu de la législation fédérale en la matière. Le département peut également établir une liste de médicaments pouvant être prescrits par les personnes exerçant la profession de sagefemme et à quelles conditions.(4)
 2 Les ordonnances médicales sont exécutées sous la responsabilité d’un pharmacien dans une officine.
-
 3 Les professionnels de la santé sont tenus de contribuer à la lutte contre l’usage inadéquat et dangereux des produits thérapeutiques.
 Art. 114 Professionnels de la santé autorisés à remettre des médicaments
 1 Les professionnels de la santé habilités à remettre des médicaments, dans la mesure fixée par le droit fédéral, doivent posséder une autorisation délivrée par le département.
@@ -731,6 +742,7 @@ b) limiter ou interdire la circulation des personnes, des animaux ou des biens;
 c) ordonner la fermeture de locaux;
 d) ordonner le séquestre, la confiscation ou la destruction de biens ayant servi ou pouvant servir à des activités contraires au droit ou de biens résultant de telles activités.
 2 Il prend en outre toutes les mesures prévues par la présente loi qui ne sont pas attribuées à une autre autorité.
+
 3 Les coûts de ces mesures sont à la charge des personnes responsables.
 Art. 127 (4) Sanctions administratives – Dispositions générales
 Professionnels de la santé
@@ -824,6 +836,7 @@ l) aura, sans droit, proposé à la vente, administré ou remis des produits th�
 m) aura contrevenu aux injonctions et interdictions fixées par le Conseil d’Etat en application de l’article 124.
 2 La tentative et la complicité sont punissables. (4)
 3 Les dispositions pénales de la loi fédérale sur les professions médicales universitaires, du 23 juin 2006, sont réservées. (4)
+
 4 La poursuite et le jugement des infractions ont lieu conformément au code de procédure pénale suisse, du 5 octobre 2007. (9)
 Art. 135 (6) Voies de droit
 1 Les décisions prises par le médecin cantonal et le pharmacien cantonal en vertu de l’article 127, alinéa 1, lettre c, de la présente loi peuvent faire l’objet d’un recours préalable dans
@@ -833,7 +846,6 @@ qui peuvent faire l'objet d'un recours préalable dans les 10 jours auprès de l
 
 Chapitre XII Dispositions finales et transitoires
 Art. 136 Clause abrogatoire
-
 Sont abrogées :
 a) la loi instituant un plan directeur des prestations sanitaires, du 30 mars 1995;
 b) la loi concernant la constatation des décès et les interventions sur les cadavres humains, du 16 septembre 1988;
@@ -848,6 +860,10 @@ dès l'entrée en vigueur de la présente loi.
 2 Les autorisations délivrées avant l'entrée en vigueur de la présente loi sur la base de l'ancien droit restent valables à l'exception des autorisations délivrées aux permanences et aux
 médecins-assistants qui y exercent, lesquels disposent d'un délai de 5 ans pour s'adapter aux nouvelles exigences et conditions légales. Dans l'intervalle, les médecins-assistants
 continuent à travailler sous la responsabilité et la surveillance d'un médecin inscrit au registre de sa profession.
+Modification du 29 novembre 2013
+
+3 Les dossiers remis à la direction générale de la santé jusqu’à l’entrée en vigueur de l’article 58 tel que modifié par la loi 11173, du 29 novembre 2013, demeurent placés sous sa
+responsabilité. Elle peut déléguer cette activité à une association professionnelle.(13)
 
 RSG
 
@@ -885,6 +901,7 @@ Entrée en vigueur
 23.09.2011
 12.10.2012
 26.04.2013
+29.11.2013
 
 01.04.2010
 01.01.2011
@@ -894,6 +911,11 @@ Entrée en vigueur
 01.01.2012
 01.01.2013
 01.10.2013
+01.02.2014
+
+29.11.2013
+
+01.02.2014
 
 Modifications et commentaire :
 a. ad 59, 136/c : (autre date d’entrée en vigueur)
@@ -911,3 +933,6 @@ a. : 75/1d, 76, 77
 10. n. : (d. : 28/2-4 >> 28/3-5) 28/2; n.t. : 28/3
 11. n.t. : 35, 38/2, 47, 48, 49, 50/1, 50/2, 51/2, 59, 67
 12. n.t. : 12/2, 68/1, 69
+13. n. : 57/4, (d. : 58/2-4 >> 58/3-5) 58/2, 138/3;
+n.t. : 58/1, 58/3
+14. n. : 55A
