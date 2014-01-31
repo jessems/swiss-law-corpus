@@ -1,356 +1,252 @@
 ---
 jurisdiction: "LU"
 number: "539i"
-title: "Rahmenreglement für die Weiterbildung an der Universität Luzern"
+title: "Rahmenreglement für das Weiterbildungsangebot der Universität Luzern"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/61397/de"
+version: "2014-02-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/539i/versions/2323/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11603"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 539i
-Rahmenreglement
-für die Weiterbildung an der Universität Luzern
-vom 6. Dezember 2006* (Stand 1. Januar 2009)
+539i
+
+Rahmenreglement<br>für das Weiterbildungsangebot der Universität Luzern
+
+vom 24.01.2014 (Stand 01.02.2014)
 
 Der Universitätsrat der Universität Luzern,
-gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000, 1
+
+gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000[^1],
+
 auf Antrag des Senats,
+
 beschliesst:
 
-I. Allgemeine Bestimmungen
-§1
+# 1 Allgemeine Bestimmungen
 
-Gegenstand und Geltungsbereich
-Dieses Rahmenreglement enthält Allgemeine Bestimmungen für das Weiterbildungsangebot an der Universität Luzern und stellt Mindestvorschriften für die inhaltliche und
-formale Gestaltung der einzelnen Weiterbildungsreglemente im Sinne von § 16 Absatz
-1g des Universitätsstatuts 2 auf.
-1
+###### § 1 Gegenstand und Geltungsbereich
 
-2
-Für Weiterbildungsangebote, die zusammen mit anderen Hochschulen erbracht werden, findet dieses Rahmenreglement so weit Anwendung, als es die Zusammenarbeit zulässt. An die Stelle eines Reglements (§ 15 Abs. 1) kann eine Vereinbarung mit den
-Partnern treten, die der Genehmigung durch den Universitätsrat bedarf.
+<sup>1</sup> Dieses Rahmenreglement enthält Allgemeine Bestimmungen für das Weiterbildungsangebot an der Universität Luzern und stellt Mindestvorschriften für die inhaltliche und formale Gestaltung der einzelnen Weiterbildungsreglemente im Sinne von § 5 des Universitätsstatuts[^2] auf.
 
-§2
+<sup>2</sup> Für Weiterbildungsangebote, die zusammen mit anderen Hochschulen erbracht werden, findet dieses Rahmenreglement so weit Anwendung, als es die Zusammenarbeit zulässt. An die Stelle eines Reglements (§ 18 Abs. 1) kann eine Vereinbarung mit den Partnern treten, die der Genehmigung durch den Universitätsrat bedarf.
 
-Arten der Weiterbildung
-Als Weiterbildung im Sinne dieses Reglements gelten:
-a. Weiterbildungskurse; diese umfassen mindestens einen halben Tag,
-b. Zertifikatsstudiengänge; diese umfassen mindestens 150 Kontaktstunden oder mindestens 10 ECTS-Kreditpunkte,
-1
+###### § 2 Arten der Weiterbildung
 
-* G 2006 413
-1
-SRL Nr. 539
-2
-SRL Nr. 539c. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
+<sup>1</sup> Als Weiterbildung im Sinne dieses Reglements gelten:
 
-2
+- a. Weiterbildungskurse; diese umfassen mindestens einen halben Tag,
+- b. Zertifikatslehrgänge (CAS); diese umfassen mindestens 10 ECTS- Kreditpunkte,
+- c. Diplomlehrgänge (DAS); diese umfassen mindestens 30 ECTS-Kreditpunkte,
+- d. Master-of-Advanced-Studies-(MAS-)Programme; diese umfassen mindestens 60 ECTS-Kreditpunkte und eine schriftliche Abschlussarbeit.
 
-Nr. 539i
+<sup>2</sup> Bei Vergabe von ECTS-Kreditpunkten legt das Weiterbildungsreglement die Allokation fest.
 
-c. Diplomstudiengänge; diese umfassen mindestens 300 Kontaktstunden oder mindestens 30 ECTS-Kreditpunkte,
-d. Studiengänge zum Master of Advanced Studies (MAS); diese umfassen mindestens
-600 Kontaktstunden oder mindestens 60 ECTS-Kreditpunkte.
-2
+###### § 3 Bereiche und Finanzierung der Weiterbildung
 
-Bei Vergabe von ECTS-Kreditpunkten legt das Weiterbildungsreglement die Berechnungsweise fest.
+<sup>1</sup> Die Universität Luzern engagiert sich in universitären Weiterbildungsangeboten nur in Bereichen, in denen bereits Kernkompetenzen in der Grundausbildung (Bachelor, Master) bestehen.
 
-3
+<sup>2</sup> Vor der Einführung eines Lehrgangs beziehungsweise Programms im Sinne von § 2 Absatz 1b–d dieses Reglements ist der Bedarf abzuklären.
 
-Kontaktstunden können durch äquivalente IT-gestützte Lerneinheiten ersetzt werden.
+<sup>3</sup> Für die Weiterbildung an der Universität Luzern werden grundsätzlich Entgelte erhoben. Weiterbildungskurse können ausnahmsweise kostenlos angeboten werden.
 
-§3
+<sup>4</sup> Bei allen Weiterbildungen sind die direkten Kosten grundsätzlich voll zu decken.
 
-Bereiche und Finanzierung der Weiterbildung
-Die Universität Luzern engagiert sich in universitären Weiterbildungsangeboten nur in
-Bereichen, in denen bereits Kernkompetenzen in der Grundausbildung (Bachelor, Master) bestehen.
-1
+<sup>5</sup> Die Entgelte (Studiengebühren) werden gemäss der Schulgeldverordnung[^3] (Ziff. I.1.a) durch den Rektor oder die Rektorin festgelegt.
 
-2
+###### § 4 Leitung von Weiterbildungsangeboten
 
-Für die Weiterbildung an der Universität Luzern werden grundsätzlich Entgelte erhoben. Weiterbildungskurse können ausnahmsweise kostenlos angeboten werden.
-3
+<sup>1</sup> Die Studienleitung nimmt die Gesamtleitung von Weiterbildungsangeboten wahr. Sie obliegt Inhaberinnen und Inhabern einer Professur. Andere Fakultätsmitglieder mit Promotion, in begründeten Ausnahmefällen auch ohne, können als Co-Leiterinnen oder Co-Leiter bezeichnet werden.
 
-Bei allen Weiterbildungen ist schrittweise die Vollkostenrechnung einzuführen und
-mindestens die volle Kostendeckung zu verwirklichen.
+<sup>2</sup> Bei interfakultären oder interinstitutionellen Programmen sind nötigenfalls Co-Leiterinnen oder Co-Leiter aus anderen Fakultäten oder anderen Institutionen beizuziehen.
 
-4
+###### § 5 Zulassung zu Weiterbildungsangeboten
 
-Die Entgelte (Studiengebühren) werden durch den Rektor im Rahmen der Schulgeldverordnung3 festgelegt (Ziff. I.1.a).
+<sup>1</sup> Für Weiterbildungskurse kann eine offene Zulassung vorgesehen werden; es ist kein Hochschulabschluss erforderlich.
 
-§4
+<sup>2</sup> Bei der Einrichtung von Zertifikations- und Diplomlehrgängen (CAS und DAS) legt das Reglement fest, ob Bachelorabschlüsse von Universitäten und Fachhochschulen neben Masterabschlüssen generell zur Zulassung berechtigen. Weitere Zulassungen «sur dossier» sollen möglich sein.
 
-Leitung von Weiterbildungsangeboten
-Die wissenschaftliche Leitung nimmt die Gesamtleitung von Weiterbildungsangeboten
-wahr. Sie obliegt Inhaberinnen und Inhabern zeitlich unbefristeter Professuren. Andere
-Fakultätsmitglieder mit Promotion können als Co-Leiterinnen oder als Co-Leiter bezeichnet werden.
-1
+<sup>3</sup> Bei Weiterbildungsangeboten zum Master of Advanced Studies (MAS) legt das Reglement fest, dass für die Zulassung in der Regel ein Lizentiat, ein Diplom, ein Master-Abschluss oder ein äquivalenter Abschluss einer Universität, einer Fachhochschule oder Pädagogischen Hochschule erforderlich ist. Das Reglement kann vorsehen, dass höchstens 20 Prozent der Teilnehmerinnen und Teilnehmer mit Bachelor und Berufserfahrung oder gleichwertigem Bildungsstand «sur dossier» zugelassen werden können. Für MAS-Programme können restriktivere Zulassungsvoraussetzungen und -bedingungen definiert werden.
 
-2
+<sup>4</sup> Über die Äquivalenz von Abschlüssen entscheidet die Zulassungsstelle der Universität aufgrund der Zulassungsrichtlinien.
 
-Bei interdisziplinären Programmen sind nötigenfalls Co-Leiterinnen oder Co-Leiter aus
-anderen Fakultäten oder anderen Hochschulen beizuziehen. Die operative und administrative Leitung werden durch diese Anforderungen nicht präjudiziert.
+<sup>5</sup> Alle Teilnehmerinnen und Teilnehmer von MAS-Programmen sowie Zertifikats- und Diplomlehrgängen (CAS und DAS) haben sich als Studierende einzuschreiben. Die Studienleitung ist für die Datenlieferung an die Studiendienste der Universität verantwortlich.
 
-§5
+###### § 6 Entscheid über die Zulassung zu Weiterbildungsangeboten
 
-Zulassung zu Weiterbildungsangeboten
+<sup>1</sup> Bei Weiterbildungsangeboten entscheidet die Studienleitung über die Aufnahme.
 
-1
+<sup>2</sup> Es besteht kein Anspruch auf Zulassung.
 
-Für Weiterbildungskurse kann eine offene Zulassung vorgesehen werden; es ist kein
-Hochschulabschluss erforderlich.
-2
+###### § 7 Rückzug der Anmeldung und Abbruch der Weiterbildung
 
-Bei der Einrichtung von Zertifikations- und Diplombildungsgängen legt das Reglement
-fest, ob Bachelorabschlüsse von Universitäten und Fachhochschulen neben Masterabschlüssen generell zur Zulassung berechtigen. Weitere Zulassungen «sur dossier» sollen
-möglich sein.
+<sup>1</sup> Der Rückzug der Anmeldung zu einem Weiterbildungsangebot und dessen vorzeitige Beendigung sind der Studienleitung schriftlich mitzuteilen.
 
-3
+<sup>2</sup> Wird die Anmeldung zum Weiterbildungsangebot nach Erhalt der Aufnahmebestätigung zurückgezogen, ist eine Aufwandentschädigung zu entrichten.
 
-SRL Nr. 544
+<sup>3</sup> Wer eine Weiterbildung vorzeitig abbricht oder die Anmeldung innerhalb von zwei Monaten vor Kursbeginn zurückzieht, hat die gesamten Kosten beziehungsweise die Kosten eines Semesters der Weiterbildung zu bezahlen. Vorbehalten bleibt ein teilweiser Erlass bei Vorliegen triftiger Gründe.
 
-Nr. 539i
+###### § 8 Kreditpunktesystem in der Weiterbildung
 
-3
+<sup>1</sup> Weiterbildungslehrgänge und -programme nach § 2 Absatz 1b–d dieses Reglements wenden grundsätzlich das ECTS-Kreditpunktesystem (European Credit Transfer and Accumulation System) an.
 
-3
-Bei Weiterbildungsangeboten zum Master of Advanced Studies legt das Reglement
-fest, dass für die Zulassung grundsätzlich ein Lizentiat oder ein Master-Abschluss einer
-Universität oder einer Fachhochschule erforderlich ist. Das Reglement kann vorsehen,
-dass höchstens 20 Prozent der Teilnehmerinnen und Teilnehmer mit Bachelor und Berufserfahrung oder gleichwertigem Bildungsstand «sur dossier» zugelassen werden können.
+<sup>2</sup> Jeder Lern- und Bewertungseinheit wird im Voraus eine Anzahl ECTS-Kreditpunkte zugeordnet.
 
-§6
+<sup>3</sup> Der Erwerb von Kreditpunkten bedingt einen bestandenen Leistungsnachweis.
 
-Entscheid über die Zulassung zu Weiterbildungsangeboten
-Bei Weiterbildungsangeboten zum Master of Advanced Studies entscheidet die Kursleitung über die Aufnahme vorbehältlich der Genehmigung durch ein Organ der jeweiligen
-Fakultät.
+<sup>4</sup> Ein ECTS-Kreditpunkt entspricht einem Studienaufwand von 30 Stunden.
 
-§7
+<sup>5</sup> Für Weiterbildungskurse können bei Vorliegen triftiger Gründe ECTS-Kreditpunkte vergeben werden.
 
-Rückzug der Anmeldung und Abbruch der Weiterbildung
-Der Rückzug der Anmeldung zu einem Weiterbildungsangebot und dessen vorzeitige
-Beendigung sind der Studienleitung schriftlich mitzuteilen.
-1
+###### § 9 Anrechnung von Kreditpunkten
 
-2
+<sup>1</sup> Die Studienleitung entscheidet über die Äquivalenz von Kompetenzen und die Anrechnung von Kreditpunkten, welche Studierende in anderen (Weiterbildungs-) Lehrgängen und Programmen erworben haben.
 
-Wird die Anmeldung zum Weiterbildungsangebot nach Erhalt der Aufnahmebestätigung zurückgezogen, ist eine Aufwandentschädigung zu entrichten.
-3
-Wer eine Weiterbildung vorzeitig abbricht oder die Anmeldung innerhalb von zwei
-Monaten vor Kursbeginn zurückzieht, hat die gesamten Kosten beziehungsweise die
-Kosten eines Semesters der Weiterbildung zu bezahlen. Vorbehalten bleibt ein teilweiser
-Erlass bei Vorliegen triftiger Gründe.
+<sup>2</sup> Werden von einer Fakultät verschiedene Weiterbildungslehrgänge und -programme angeboten, die sich inhaltlich stark überschneiden (beispielsweise ein CAS und ein MAS), ist die Anerkennung der Kreditpunkte für Studierende, welche beide Weiterbildungsprogramme konsekutiv absolvieren, im Weiterbildungsreglement zu regeln.
 
-§8
+<sup>3</sup> ECTS-Punkte von Abschlussarbeiten aus anderen (Weiterbildungs-) Lehrgängen und Programmen können grundsätzlich nicht angerechnet werden.
 
-Bewertung der Studienleistungen in der Weiterbildung
-Die Bewertung der Studienleistungen in der Weiterbildung nach § 2 Absatz 1b bis d
-dieses Reglements erfolgt grundsätzlich nach dem ECTS-Kreditpunktesystem (European
-Credit Transfer System),
-1
+###### § 10 Leistungsnachweise
 
-2
+<sup>1</sup> Die Leistungsnachweise bescheinigen das Erreichen der in den Lernzielen definierten Kompetenzen.
 
-Jeder Lern- und Bewertungseinheit wird im Voraus eine Anzahl ECTS-Kreditpunkte
-zugeordnet.
-3
+<sup>2</sup> Es können die folgenden Leistungsnachweise gehandhabt werden:
 
-Ein ECTS-Kreditpunkt entspricht einem Studienaufwand von 30 Stunden.
+- a. schriftliche oder mündliche Prüfungen,
+- b. schriftliche Arbeiten, Projektarbeiten, Präsentationen.
 
-4
+<sup>3</sup> Leistungsnachweise sind grundsätzlich in derjenigen Sprache zu erbringen, in der die Lehrveranstaltung geführt wird. Die Verwendung anderer Sprachen ist mit Zustimmung der Studienleitung zulässig.
 
-Für Weiterbildungskurse können bei Vorliegen triftiger Gründe ECTS-Kreditpunkte
-vergeben werden.
+###### § 11 Leistungsbewertungen
 
-§9
+<sup>1</sup> Soweit die Studienleistungen benotet werden, sind die folgenden Wertungen zu erteilen:
 
-Leistungsnachweise
-Die Leistungsnachweise bescheinigen den Kompetenzerwerb während der Weiterbildung.
-1
+| Note | Bedeutung |
+|---|---|
+| 6 | hervorragend |
+| 5,5 | sehr gut |
+| 5 | gut |
+| 4,5 | befriedigend |
+| 4 | genügend |
+| 3,5–1 | ungenügend |
 
-2
+<sup>2</sup> Für Studienleistungen kann statt einer Note die Wertung «bestanden» (passed) beziehungsweise «nicht bestanden» (failed) erteilt werden.
 
-Es können die folgenden Leistungsnachweise gehandhabt werden:
-a. schriftliche oder mündliche Prüfungen,
-b. schriftliche Arbeiten, Projektarbeiten, Präsentationen.
+<sup>3</sup> Bei international ausgerichteten Weiterbildungsprogrammen soll neben der nationalen Notenskala zusätzlich die ECTS-Notenskala angewendet werden.
 
-4
+###### § 12 Unkorrektheiten bei Prüfungen
 
-Nr. 539i
+<sup>1</sup> Es ist unzulässig, während einer Prüfung:
 
-3
+- a. andere als die zugelassenen Hilfsmittel mitzuführen oder zu verwenden,
+- b. mit anderen Personen Informationen auszutauschen,
+- c. die Ruhe im Raum absichtlich zu stören.
 
-Leistungsnachweise sind grundsätzlich in derjenigen Sprache zu erbringen, in der die
-Lehrveranstaltung geführt wird. Die Verwendung anderer Sprachen ist mit Zustimmung
-der Studienleitung zulässig.
+<sup>2</sup> Im Falle von Unkorrektheiten kann auf failed beziehungsweise die Note 1 in der betreffenden Prüfung erkannt werden. Die Studienleitung trifft den Entscheid nach Anhören der fehlbaren Person.
 
-§ 10
+###### § 13 Unkorrektheiten bei schriftlichen Arbeiten
 
-Leistungsbewertungen
-Soweit die Studienleistungen benotet werden, sind die folgenden Wertungen zu erteilen:
-a. 6
-hervorragend
-b. 5,5
-sehr gut
-c. 5
-gut
-d. 4,5
-befriedigend
-e. 4
-genügend
-f. 3,5–1
-ungenügend
-1
+<sup>1</sup> Es ist unzulässig, bei schriftlichen Arbeiten:
 
-2
-Für propädeutische Studienleistungen kann statt einer Note die Wertung «bestanden»
-(pass) beziehungsweise «nicht bestanden» (fail) erteilt werden.
+- a. die fachliche Mithilfe von Drittpersonen in Anspruch zu nehmen,
+- b. aus anderen Quellen ohne Quellenangabe zu zitieren (Plagiate). Es gelten die universitären und fakultären Bestimmungen zu Plagiaten und unredlichem Verhalten in der Wissenschaft.
 
-§ 11
+<sup>2</sup> Im Fall von Unkorrektheiten bei schriftlichen Arbeiten kann auf failed beziehungsweise die Note 1 erkannt werden. Die Studienleitung entscheidet nach Anhören der fehlbaren Person.
 
-Unkorrektheiten bei schriftlichen Prüfungen
-Es ist unzulässig, während einer schriftlichen Prüfung
-a. andere als die zugelassenen Hilfsmittel zu verwenden,
-b. mit anderen Personen Informationen auszutauschen,
-c. die Ruhe im Raum absichtlich zu stören.
+<sup>3</sup> Der Entzug von Titeln wegen Unkorrektheiten bei schriftlichen Arbeiten und Dissertationen richtet sich nach § 19 des Statuts der Universität Luzern.
 
-1
+###### § 14 Nichtbestehen und Wiederholen von Leistungsnachweisen
 
-2
+<sup>1</sup> Das Weiterbildungsreglement regelt die Folgen beim Nichtbestehen sowie das Wiederholen von Leistungsnachweisen. Dafür sind die folgenden Prinzipien zu beachten:
 
-Im Falle von Unkorrektheiten kann auf fail beziehungsweise die Note 1 in der betreffenden Prüfung erkannt werden. Die Kursleitung trifft den Entscheid nach Anhören der
-fehlbaren Person.
+- a. Der Weiterbildungslehrgang oder das -programm ist bestanden, wenn 1) die notwendige Anzahl ECTS-Punkte erreicht ist und 2) alle im Weiterbildungsreglement definierten obligatorischen Leistungsnachweise bestanden sind.
+- b. Wer einen ungenügenden Leistungsnachweis erzielt hat, kann den Leistungsnachweis einmal wiederholen.
+- c. Die Studienleitung kann zusätzliche Leistungsnachweise (z.B. schriftliche Arbeiten) für Studierende anbieten, welche die erforderliche Anzahl ECTS-Punkte nicht erreichen.
+- d. Teilnehmerinnen und Teilnehmer, deren Leistungsnachweise als ungenügend bewertet werden, können Einsicht in die Bewertungsunterlagen und eine Besprechung verlangen.
+- e. Ist eine Teilnehmerin oder ein Teilnehmer mit der Bewertung nicht einverstanden, kann sie oder er innert einer Frist von 30 Tagen nach Erhalt der Bewertung eine anfechtbare Verfügung verlangen.
 
-§ 12
+###### § 15 Titel
 
-Unkorrektheiten bei schriftlichen Arbeiten
-Es ist unzulässig, bei schriftlichen Arbeiten
-a. die fachliche Mithilfe von Drittpersonen in Anspruch zu nehmen,
-b. aus anderen Quellen ohne Quellenangabe zu zitieren (Plagiate).
-1
+<sup>1</sup> Die für Weiterbildungslehrgänge und -programme verliehenen Titel lauten wie folgt:
 
-2
+- a. für ein MAS-Programm: «Master of Advanced Studies (MAS) in xx der Universität Luzern».
+- b. für einen Diplomlehrgang «Diploma of Advanced Studies (DAS) in xx der Universität Luzern».
+- c. für einen Zertifikatslehrgang: «Certificate of Advanced Studies (CAS) in xx der Universität Luzern».
 
-Im Fall von Unkorrektheiten bei schriftlichen Arbeiten kann auf fail beziehungsweise
-die Note 1 erkannt werden. Die Studienleitung entscheidet nach Anhören der fehlbaren
-Person.
-3
+<sup>2</sup> Der Titel und die Diplomurkunde werden in der Unterrichtssprache ausgestellt.
 
-Der Entzug von Titeln wegen Unkorrektheiten bei schriftlichen Arbeiten und Dissertationen richtet sich nach § 19 des Statuts der Universität Luzern.
+<sup>3</sup> Bei Weiterbildungsprogrammen darf der Begriff «Master» nur mit dem Zusatz «of Advanced Studies» verwendet werden.
 
-§ 13
-Nichtbestehen und Wiederholen von Leistungsnachweisen
-Das Weiterbildungsreglement regelt die Folgen beim Nichtbestehen sowie das Wiederholen von Leistungsnachweisen. Dafür sind die folgenden Prinzipien zu beachten:
+<sup>4</sup> Es können weitere in der Praxis seit langem eingeführte Weiterbildungsabschlüsse (namentlich LL.M. und Executive MBA) vorgesehen werden.
 
-Nr. 539i
-
-5
+###### § 16 Dokumente
 
-a. Der Weiterbildungsstudiengang ist bestanden, wenn nicht mehr als ein Fünftel der
-Leistungsnachweise ungenügend ist und der Notendurchschnitt nicht weniger als 4,0
-beträgt.
-b. Wer einen ungenügenden Leistungsnachweis erzielt hat, kann den Leistungsnachweis einmal wiederholen.
-c. Wer den Weiterbildungsstudiengang endgültig nicht besteht, erhält auf Wunsch einen Ausweis über die bestandenen Leistungsnachweise.
-d. Teilnehmerinnen und Teilnehmer, deren Leistungsnachweise als ungenügend bewertet werden, können Einsicht in die Bewertungsunterlagen und eine Besprechung verlangen.
-e. Ist eine Teilnehmerin oder ein Teilnehmer mit der Bewertung nicht einverstanden,
-kann sie oder er innert einer Frist von dreissig Tagen nach Erhalt der Bewertung eine anfechtbare Verfügung verlangen.
-
-§ 14
-Titel
-Die für einen Weiterbildungs-Studiengang verliehenen Titel lauten wie folgt:
-a. für einen MAS-Studiengang: «Master of Advanced Studies (Universität Luzern) in
-xx»,
-b. für einen Nachdiplomstudiengang: «Diploma of Advanced Studies (Universität Luzern) in xx»,
-c. für einen Zertifikatstudiengang: «Certificate of Advanced Studies (Universität Luzern) in xx».
-§ 15
-
-Verwaltungsbeschwerde
-Gegen Verfügungen kann nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege des Kantons Luzern vom 3. Juli 1972 4 beim Bildungs- und Kulturdepartement des Kantons Luzern schriftlich und begründet Verwaltungsbeschwerde geführt
-werden.
-1
-
-2
-
-Die Beschwerdefrist beträgt 30 Tage. 5
-
-II. Weiterbildungsreglemente
-§ 16
-
-Erlass von Weiterbildungsreglementen
-Weiterbildungsreglemente werden für Weiterbildungen im Sinne von § 2 Absatz 1b bis
-d erlassen.
-1
-
-4
-5
-
-SRL Nr. 40
-Fassung gemäss Änderung vom 29. April 2009, in Kraft seit dem 1. Januar 2009 (G 2009 154).
-
-6
-
-Nr. 539i
-
-2
-Weiterbildungsreglemente beachten die §§ 2 bis 15 dieses Rahmenreglements sowie
-die Empfehlungen der CRUS vom 16. Juni 2004 für die koordinierte Erneuerung der
-Lehre an den universitären Hochschulen der Schweiz.
-3
-
-Weiterbildungskurse bedürfen keiner besonderen Regelung. Über deren Angebot entscheiden die Fakultäten.
-
-§ 17
-Weitere Regelungen
-Das Weiterbildungsreglement regelt im Weiteren insbesondere die folgenden Aspekte
-der Weiterbildung:
-a. die Ernennung der für die Weiterbildung verantwortlichen Personen,
-b. das Verfahren der Zulassung zur Weiterbildung,
-c. die Lehreveranstaltungen beziehungsweise Module sowie die zu erbringenden Leistungsnachweise,
-d. die Anmeldung zu Leistungsnachweisen sowie den Rückzug der Anmeldung; diese
-ist aus triftigen Gründen zuzulassen,
-e. die Ausstellung und Verleihung von Abschlussausweisen; in der Regel ist bei Abschlussausweisen über Weiterbildungen nach § 2 Absatz 1c und d auch die Unterschrift der Bildungsdirektorin oder des Bildungsdirektors des Kantons Luzern vorzusehen, bei Abschlussausweisen über Weiterbildungen nach § 2 Absatz 1b in der
-Regel auch die Unterschrift der Rektorin oder des Rektors,
-f. die Massnahmen der Qualitätssicherung, einschliesslich der Evaluation der Lehreinheiten und der Organisation, sowie die Berichterstattung über die Weiterbildung,
-g. die Entschädigung der Lehrenden und gegebenenfalls weiterer Funktionsträgerinnen
-und Funktionsträger in Weiterbildungen,
-h. die Verteilung eines Überschusses und die Deckung eines Defizits der Weiterbildung.
-
-III. Übergangs- und Schlussbestimmung
-§ 18
-
-Übergangsbestimmungen
-Die bestehenden Weiterbildungslehrgänge können während einer Übergangsfrist von
-fünf Jahren mit folgenden Vorgaben weitergeführt werden:
-a. In laufenden MAS-Lehrgängen beenden die bereits zugelassenen Teilnehmerinnen
-und Teilnehmer das Programm im Erfolgsfall mit einem Mastertitel.
-b. Bisherige Diplomlehrgänge können nur in MAS-Lehrgänge umgewandelt werden,
-falls höchstens 20 Prozent der Teilnehmerinnen und Teilnehmer «sur dossier» zugelassen werden sollen. Andernfalls sind sie höchstens als Diplomlehrgänge weiterzuführen.
-c. Die bisherigen MAS-Lehrgänge werden in Diplomlehrgänge umgewandelt, es wäre
-denn, die Zulassungsquote «sur dossier» werde auf höchstens 20 Prozent abgesenkt.
-1
-
-Nr. 539i
-
-7
-
-Vorbehalten bleibt die Überprüfung dieser Anforderung aufgrund der Ergebnisse,
-Schlussfolgerungen und allfälligen Empfehlungen der laufenden Evaluationen. Vorbehalten bleibt auf jeden Fall auch die Überprüfung der Einstufung nach Ablauf der
-Übergangsfrist, unabhängig von der Zulassungsquote «sur dossier».
-d. Nach zwei Jahren ist zuhanden des Universitätsrates ein erster Bericht über die Entwicklung des Weiterbildungsangebotes zu verfassen. Es ist alsdann zu prüfen, ob
-Anpassungen des Nachdiplomangebots und Anpassungen der Weiterbildungsstrategie nötig sind.
-2
-Vor Ablauf der Übergangsfrist ist – entsprechend der weiteren Entwicklung der Strategie der Universität Luzern und der Vorgaben der CRUS – zu prüfen und zu entscheiden,
-ob und in welcher Form die betroffenen Weiterbildungsangebote weitergeführt werden
-sollen. Die Betroffenen müssen spätestens zwei Jahre vor dem Ende der Übergangsfrist
-Gewissheit über die Zukunft der von ihnen betreuten Weiterbildungsangebote haben.
-
-§ 19
-Inkrafttreten
-Das Reglement tritt am 1. Januar 2007 in Kraft. Es ist zu veröffentlichen.
-
-Luzern, 6. Dezember 2006
-Im Namen des Universitätsrates
-Der Präsident: Dr. Anton Schwingruber
-Der Rektor: Prof. Dr. Rudolf Stichweh
+<sup>1</sup> Neben der Diplomurkunde wird ein Diploma Supplement und/oder Zeugnis ausgestellt, welches die Studienleistungen näher umschreibt.
+
+<sup>2</sup> Bei gemeinsamen Weiterbildungslehrgängen und -programmen (Joint Degrees) werden alle teilnehmenden Institutionen aufgelistet.
+
+<sup>3</sup> Wer den Weiterbildungslehrgang oder das -programm endgültig nicht besteht, erhält auf Wunsch einen Ausweis über die bestandenen Leistungsnachweise (Academic Record).
+
+###### § 17 Verwaltungsbeschwerde
+
+<sup>1</sup> Gegen Verfügungen kann nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege des Kantons Luzern vom 3. Juli 1972[^4] beim Bildungs- und Kulturdepartement des Kantons Luzern schriftlich und begründet Verwaltungsbeschwerde geführt werden.
+
+<sup>2</sup> Die Beschwerdefrist beträgt 30 Tage.
+
+# 2 Weiterbildungsreglemente
+
+###### § 18 Erlass von Weiterbildungsreglementen
+
+<sup>1</sup> Weiterbildungsreglemente werden für Weiterbildungen im Sinne von § 2 Absatz 1b–d erlassen.
+
+<sup>2</sup> Weiterbildungsreglemente beachten die §§ 2 bis 17 dieses Rahmenreglements, die Empfehlungen der CRUS vom 1. Oktober 2008 für die koordinierte Erneuerung der Lehre an den universitären Hochschulen der Schweiz, die Empfehlungen der SwissUni vom 10. März 2005 für die Anwendung von ECTS in der universitären Weiterbildung, die Spezifischen Qualitätsstandards nach Art. 11 der Akkreditierungsrichtlinien für die Akkreditierung von Weiterbildungsstudiengängen der SUK vom 31. Januar 2013.
+
+<sup>3</sup> Weiterbildungskurse bedürfen keiner besonderen Regelung. Über deren Angebot entscheiden die Fakultäten.
+
+###### § 19 Weitere Regelungen
+
+<sup>1</sup> Das Weiterbildungsreglement regelt im Weiteren insbesondere die folgenden Aspekte der Weiterbildung:
+
+- a. die Ernennung der für die Weiterbildung verantwortlichen Personen,
+- b. das Verfahren der Zulassung zur Weiterbildung,
+- c. die Lernziele des Lehrgangs respektive des Programms,
+- d. die Lehrveranstaltungen beziehungsweise Module sowie die zu erbringenden Leistungsnachweise,
+- e. die Anmeldung zu Leistungsnachweisen sowie den Rückzug der Anmeldung; diese ist aus triftigen Gründen zuzulassen,
+- f. die Ausstellung und Verleihung von Diplomausweisen über Weiterbildungen nach § 2 Absatz 1b–d; in der Regel ist die Unterschrift der Dekanin oder des Dekans und der Rektorin oder des Rektors vorzusehen,
+- g. die Massnahmen der Qualitätssicherung, einschliesslich der Evaluation der Lehreinheiten und der Organisation, sowie die Berichterstattung über die Weiterbildung,
+- h. die Entschädigung der Lehrenden und gegebenenfalls weiterer Funktionsträgerinnen und Funktionsträger in Weiterbildungen,
+- i. die Verteilung eines Überschusses und die Deckung eines Defizits der Weiterbildung.
+
+# 3 Übergangs- und Schlussbestimmungen
+
+###### § 20 Übergangsbestimmungen
+
+<sup>1</sup> Die bestehenden Weiterbildungslehrgänge und -programme sind spätestens bis am 31. Juli 2020 auf dieses Rahmenreglement anzupassen.
+
+###### § 21 Aufhebung eines Erlasses
+
+<sup>1</sup> Das Rahmenreglement für die Weiterbildung an der Universität Luzern vom 6. Dezember 2006[^5] wird aufgehoben.
+
+###### § 22 Inkrafttreten
+
+<sup>1</sup> Dieses Reglement tritt auf den 1. Februar 2014 in Kraft. Es ist zu veröffentlichen.
+
+G 2014 15
+
+# Änderungstabelle - nach Paragraf
+
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 24.01.2014 | 01.02.2014 | Erstfassung | G 2014 15 |
+
+# Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 24.01.2014 | 01.02.2014 | Erlass | Erstfassung | G 2014 15 |
+
+[^1]: SRL Nr. 539
+[^2]: SRL Nr. 539c. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
+[^3]: SRL Nr. 544
+[^4]: SRL Nr. 40
+[^5]: G 2006 413 (SRL Nr. 539i)
