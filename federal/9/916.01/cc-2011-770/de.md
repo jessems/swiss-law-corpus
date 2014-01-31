@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20140101-de-pdf-a.pdf"
+version: "2014-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20140201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20140201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 26. Oktober 2011 (Stand am 1. Januar 2014)
+vom 26. Oktober 2011 (Stand am 1. Februar 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absätze 2 und 4, 24 Absatz 1, 177
@@ -8097,28 +8097,28 @@ brutto
 0.70
 3.70
 0.00
-0.40 *
-0.40 *
-0.50 *
-0.90 *
+0.40
+0.40
+0.50
+0.45 *
 42.00
 0.00
-7.00 *
-7.00 *
-7.00 *
-0.20
-7.00 *
-3.00
-0.10 *
-57.00
-7.00 *
 6.00 *
-10.00 *
-9.00 *
-11.00 *
-11.00 *
+7.00
+7.00
+0.20
+7.00
+3.00
+0.10
+57.00
+7.00
+6.00
+10.00
+9.00
+11.00
+11.00
 14.70
-21.30 *
+20.65 *
 
 4.70
 0.00
@@ -8140,108 +8140,108 @@ brutto
 40.00
 55.00
 51.50
-7.00 *
+7.00
 0.00
 43.00
-0.70 *
-0.00
-0.00
-7.00 *
-0.00
-0.10
-7.00 *
-7.00 *
-4.00 *
-22.50 *
-8.00 *
-9.00 *
-11.70
-9.00 *
-20.00
-15.00 *
-
-0.00
-7.00 *
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-7.00 *
-7.00 *
-7.00 *
-2.00 *
-4.00 *
-7.00 *
-1.75 *
-7.00 *
-7.00 *
-7.00 *
-3.00
-0.00
-7.00 *
-4.00 *
-6.00 *
-0.10 *
-9.00 *
-1.70
-12.00 *
-20.00
-11.00 *
-9.00 *
-20.00
-
-3.70
-7.00 *
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-3.70
-4.00 *
-4.00 *
-5.00 *
-0.10 *
 0.60 *
 0.00
-7.00 *
+0.00
+7.00
+0.00
+0.10
+7.00
+7.00
+4.00
+22.15 *
+8.00
+9.00
+11.70
+9.00
+20.00
+15.00
+
+0.00
+6.00 *
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+7.00
+7.00
+7.00
+1.00 *
+2.00 *
+7.00
+1.50 *
+7.00
+7.00
+7.00
+3.00
+0.00
+7.00
+4.00
+6.00
+0.10
+8.00 *
+1.70
+11.00 *
+20.00
+11.00
+9.00
+20.00
+
+3.70
+6.00 *
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+3.70
+4.00
+4.00
+5.00
+0.05 *
+0.30 *
+0.00
+7.00
 0.00
 0.00
 7.00
 0.10
-7.00 *
-4.00 *
-0.10 *
-0.60 *
-9.00 *
-9.00 *
-9.00 *
-23.50 *
+7.00
+4.00
+0.10
+0.60
+9.00
+9.00
+9.00
+23.00 *
 0.00
-11.00 *
-12.00 *
+11.00
+10.00 *
 14.70
 
-Fassung gemäss Ziff. I der V des BLW vom 16. Dez. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 5487).
+Fassung gemäss Ziff. I der V des BLW vom 21. Jan. 2014, in Kraft seit 1. Febr. 2014
+(AS 2014 285).
 
 59
 
@@ -8496,9 +8496,9 @@ brutto
 60
 
 0.00
-21.30 *
+20.65 *
 2.70
-0.70 *
+0.00 *
 2.70
 0.00
 3.70
@@ -8550,8 +8550,8 @@ brutto
 0.00
 0.00
 
-24.85 *
-12.00 *
+24.15 *
+10.00 *
 0.00
 0.00
 3.70
@@ -8605,8 +8605,8 @@ brutto
 0.00
 0.00
 
-8.00 *
-14.00 *
+8.00
+14.00
 8.70
 9.70
 4.70
@@ -8854,12 +8854,12 @@ brutto
 8.70
 0.00
 0.00
-0.00 *
 0.00
 0.00
 0.00
 0.00
-160.70 *
+0.00
+160.65 *
 11.70
 0.00
 
@@ -8879,7 +8879,7 @@ brutto
 0.00
 2.70
 0.00
-2.35 *
+1.65 *
 17.70
 
 0.00
@@ -8897,8 +8897,8 @@ brutto
 0.00
 0.00
 0.00
-2.35 *
-2.35 *
+1.65 *
+1.65 *
 0.00
 
 Die Zollansätze können vom Generaltarif abweichen. Neu festgelegte Zollansätze sind
@@ -8985,11 +8985,9 @@ Samen von Stieren (Dosen/Anwendungseinheiten)
 
 62
 
-Bereinigt gemäss Ziff. I der V vom 23. Mai 2012 (AS 2012 3437), des BLW vom
-12. April 2013 (AS 2013 1099), vom 10. Juni 2013 (AS 2013 1735), vom 15. Juli 2013
-(AS 2013 2341), vom 17. Sept. 2013 (AS 2013 3193), vom 14. Okt. 2013
-(AS 2013 3491) und Ziff. II 3 der V vom 23. Okt. 2013, in Kraft seit 1. Dez. 2013
-(AS 2013 3931).
+Bereinigt gemäss Ziff. I der V vom 23. Mai 2012 (AS 2012 3437), Ziff. II 3 der V vom
+23. Okt. 2013 (AS 2013 3931) und Ziff. I der V vom 9. Jan. 2014, in Kraft seit
+1. Febr. 2014 (AS 2014 199).
 gültig ab 1. Juli 2012
 
 916.01
@@ -9310,10 +9308,6 @@ Zollkontingents
 14
 14.1
 14.1.1
-14.1.2
-14.1.3
-14.1.4
-14.1.5
 14.2
 
 Erzeugnis
@@ -9323,15 +9317,7 @@ Kartoffeln, inklusive Saatkartoffeln,
 sowie Kartoffelprodukte, davon:
 Kartoffeln, inklusive Saatkartoffeln
 Vorübergehende Erhöhung des Zollkontingents
-für 2013
-Vorübergehende Erhöhung des Zollkontingents
-für 2013
-Vorübergehende Erhöhung des Zollkontingents
-für 2013
-Vorübergehende Erhöhung des Zollkontingents
-für 2013
-Vorübergehende Erhöhung des Zollkontingents
-für 2013
+für 2014: auf 1. Februar
 Kartoffelprodukte
 
 Umfang des Zollkontingents (Tonnen)
@@ -9339,11 +9325,7 @@ Umfang des Zollkontingents (Tonnen)
 
 22 250
 18 250
-6 000
-3 000
-9 500
-25 000
-1 500
+15 000
 4 000
 
 [1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus
