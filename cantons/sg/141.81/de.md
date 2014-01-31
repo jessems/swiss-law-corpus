@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.81"
 title: "Verordnung über die Raumnutzung im Regierungsgebäude"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/141.81/versions/911/show_as_json"
+version: "2014-02-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/141.81/versions/1529/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17016"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Raumnutzung im Regierungsgebäude
 
-vom 20.09.2011 (Stand 01.01.2012)
+vom 20.09.2011 (Stand 01.02.2014)
 
 Die Regierung des Kantons St.Gallen
 
@@ -177,17 +177,17 @@ als Verordnung:[^1]
 
 <sup>1</sup> Die Benützungsgebühr beträgt für:
 
-- a) den Pfalzkeller: halber Tag Fr. 500.–, ganzer Tag Fr. 800.–
-- b) das Forum des Pfalzkellers: halber Tag Fr. 400.–, ganzer Tag Fr. 600.–
-- c) den Pfalzkeller mit Forum: halber Tag Fr. 800.–, ganzer Tag Fr. 1200.–
-- d) den Hofkeller: halber Tag Fr. 400.–, ganzer Tag Fr. 600.–
-- e) den Kantonsratssaal: halber Tag Fr. 600.–, ganzer Tag Fr. 900.–
+- a)\* den Pfalzkeller: halber Tag Fr. 750.–, ganzer Tag Fr. 1200.–
+- b)\* das Forum des Pfalzkellers: halber Tag Fr. 600.–, ganzer Tag Fr. 900.–
+- c)\* den Pfalzkeller mit Forum: halber Tag Fr. 1200.–, ganzer Tag Fr. 1800.–
+- d)\* den Hofkeller: halber Tag Fr. 500.–, ganzer Tag Fr. 800.–
+- e)\* den Kantonsratssaal: halber Tag Fr. 900.–, ganzer Tag Fr. 1400.–
 - f) das Sitzungszimmer:
-  -  Nummer 200 (Tafelzimmer): halber Tag Fr. 200.–, ganzer Tag Fr. 300.–
-  -  Nummer 215 a (Lesezimmer): halber Tag Fr. 70.–, ganzer Tag Fr. 100.–
-  -  Nummer 308: halber Tag Fr. 70.–, ganzer Tag Fr. 100.–
-  -  Nummer 310: halber Tag Fr. 70.–, ganzer Tag Fr. 100.–
-  -  Nummer 311 (Medien- und Schulungsraum): halber Tag Fr. 120.–, ganzer Tag Fr. 200.–
+  -  Nummer 200 (Tafelzimmer): halber Tag Fr. 300.–, ganzer Tag Fr. 500.–
+  -  Nummer 215 a (Lesezimmer): halber Tag Fr. 110.–, ganzer Tag Fr. 150.–
+  -  Nummer 308: halber Tag Fr. 110.–, ganzer Tag Fr. 150.–
+  -  Nummer 310: halber Tag Fr. 110.–, ganzer Tag Fr. 150.–
+  -  Nummer 311 (Medien- und Schulungsraum): halber Tag Fr. 180.–, ganzer Tag Fr. 300.–
 
 <sup>2</sup> Die Benützungsgebühr wird zusätzlich für die Tage oder die halben Tage, die für die Bereitstellung der Räume sowie für den Auf- und Abbau von Einrichtungen benötigt werden, entrichtet.
 
@@ -259,12 +259,32 @@ nGS 46–101
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 46–101 | 20.09.2011 | 01.01.2012 |
+| Art. 17, Abs. 1, a) | geändert | 2014–025 | 07.01.2014 | 01.02.2014 |
+| Art. 17, Abs. 1, b) | geändert | 2014–025 | 07.01.2014 | 01.02.2014 |
+| Art. 17, Abs. 1, c) | geändert | 2014–025 | 07.01.2014 | 01.02.2014 |
+| Art. 17, Abs. 1, d) | geändert | 2014–025 | 07.01.2014 | 01.02.2014 |
+| Art. 17, Abs. 1, e) | geändert | 2014–025 | 07.01.2014 | 01.02.2014 |
+| Art. 17, Abs. 1, f), 1. | geändert | 2014–025 | 07.01.2014 | 01.02.2014 |
+| Art. 17, Abs. 1, f), 2. | geändert | 2014–025 | 07.01.2014 | 01.02.2014 |
+| Art. 17, Abs. 1, f), 3. | geändert | 2014–025 | 07.01.2014 | 01.02.2014 |
+| Art. 17, Abs. 1, f), 4. | geändert | 2014–025 | 07.01.2014 | 01.02.2014 |
+| Art. 17, Abs. 1, f), 5. | geändert | 2014–025 | 07.01.2014 | 01.02.2014 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 20.09.2011 | 01.01.2012 | Erlass | Grunderlass | 46–101 |
+| 07.01.2014 | 01.02.2014 | Art. 17, Abs. 1, a) | geändert | 2014–025 |
+| 07.01.2014 | 01.02.2014 | Art. 17, Abs. 1, b) | geändert | 2014–025 |
+| 07.01.2014 | 01.02.2014 | Art. 17, Abs. 1, c) | geändert | 2014–025 |
+| 07.01.2014 | 01.02.2014 | Art. 17, Abs. 1, d) | geändert | 2014–025 |
+| 07.01.2014 | 01.02.2014 | Art. 17, Abs. 1, e) | geändert | 2014–025 |
+| 07.01.2014 | 01.02.2014 | Art. 17, Abs. 1, f), 1. | geändert | 2014–025 |
+| 07.01.2014 | 01.02.2014 | Art. 17, Abs. 1, f), 2. | geändert | 2014–025 |
+| 07.01.2014 | 01.02.2014 | Art. 17, Abs. 1, f), 3. | geändert | 2014–025 |
+| 07.01.2014 | 01.02.2014 | Art. 17, Abs. 1, f), 4. | geändert | 2014–025 |
+| 07.01.2014 | 01.02.2014 | Art. 17, Abs. 1, f), 5. | geändert | 2014–025 |
 
 [^1]: In Vollzug ab 1. Januar 2012.
 [^2]: Änderungen bisherigen Rechts werden nicht aufgeführt.
