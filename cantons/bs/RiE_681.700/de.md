@@ -1,155 +1,235 @@
 ---
 jurisdiction: "BS"
 number: "RiE 681.700"
-title: "Sportplatzordnung"
+title: "Reglement für die Benützung der Sportanlage Grendelmatte"
 lang: "de"
-version: "1981-12-02"
-source: "https://www.lexfind.ch/tolv/21164/de"
+version: "2014-02-02"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20681.700/versions/2860/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4829"
-format: "pdf"
+format: "lexwork"
 ---
 
-Sportplatzordnung
-
 RiE 681.700
 
-Sportplatzordnung
-Vom 2. Dezember 1981
-Der Gemeinderat Riehen, gestützt auf § 10 Abs. 1 des Gemeindegesetzes vom 6. Juli 19161), erlässt für die Sportanlagen Grendelmatte und
-Bändli nachstehende Ordnung:
-Allgemeine Bestimmungen
-§ 1. Die Turn- und Sportanlagen Grendelmatte und Bändli sind Eigentum der Einwohnergemeinde Riehen. Sie stehen der Schule sowie
-den Turn- und Sportvereinen zur Verfügung. Organisationen mit Sitz in
-Riehen erhalten den Vorzug.
-§ 2. Für alle mit den Sportanlagen zusammenhängenden Fragen ist
-der Gemeinderat zuständig. Er wird durch den Ressortchef «Kultur
-und Freizeit» vertreten. Dieser trifft die nötigen Entscheide in Verbindung mit dem Abteilungsleiter «Kultur und Freizeit». In allen grundsätzlichen oder wichtigen Fragen, namentlich bei Änderungen der
-Sportplatzordnung und bei der Zuteilung der Sportanlagen für die regelmässige und vorübergehende Benützung, ist der Sportplatzkommission der Interessengemeinschaft der Riehener Turn- und Sportvereine
-ein Mitspracherecht zu gewähren.
-§ 3. Unterhalt und Pflege der Sportanlagen sowie die allgemeine
-Aufsicht obliegen den vom Gemeinderat bestimmten Organen.
-§ 4. Die Anlagen können von mehreren Vereinen gleichzeitig benützt werden. Die gemäss Belegungsplan der Interessengemeinschaft
-der Riehener Turn- und Sportvereine aufgestellten Prioritäten sind
-dabei zu beachten.
-§ 5. Die vom Gemeinderat bestimmten Organe überwachen die Einhaltung der Platzordnung und erteilen die nötigen Weisungen für
-Pflege und Unterhalt. Ihren Weisungen ist strikte Folge zu leisten. Sie
-sind ausserdem für die allgemeine Verwaltung der Sportanlagen verantwortlich.
-§ 6. Auf dem gesamten Areal der Sportanlagen ist grundsätzlich untersagt:
-a) das Anbringen von bleibenden Reklamen,
-b) das Mitführen von Tieren,
-c) die Änderung von bestehenden Einrichtungen und Anlagen,
-d) das Betreten der Leichtathletikanlagen und der Spielfelder durch
-Zuschauer.
+Reglement für die Benützung der Sportanlage Grendelmatte
 
-1)
+(Sportplatzreglement)
 
-Jetzt: § 15 des Gemeindegesetzes vom 17. 10. 1984 (SG 170.100).
+Vom 21. Januar 2014 (Stand 2. Februar 2014)
 
-1
-1. 5. 2006 G26
+Der Gemeinderat Riehen,
 
-681.700 RiE
+gestützt auf § 24 Abs. 3 lit. e Gemeindeordnung der Einwohnergemeinde Riehen vom 27. Februar 2002[^1],
 
-Riehen: Einwohnergemeinde
+erlässt für die Sportanlage Grendelmatte nachstehendes Reglement:
 
-§ 7. Die Benützer der Anlagen sind dafür verantwortlich, dass diese
-in ordnungsgemässem Zustand wieder verlassen werden.
-§ 8. Die einzelnen Teile der Anlagen sind ihrer Zweckbestimmung
-entsprechend zu benützen.
-§ 9. Nagel-, Fussball- und Handballschuhe sind ausschliesslich in dem
-dafür reservierten Waschtrog zu reinigen.
-§ 10. Die Garderobenräume dürfen mit Nagelschuhen nicht betreten
-werden und sind besenrein zu verlassen.
-§ 11. Während des Trainings dürfen keine Fussballschuhe (mit auswechselbaren Zapfen), sondern nur Nockenfussballschuhe (sog. «Tausendfüssler» mit mindestens je acht Zapfen) getragen werden.
-§ 12. Die zu den Anlagen gehörenden Geräte werden den Vereinen
-mit Sitz in Riehen unentgeltlich zur Verfügung gestellt und sind nach
-Gebrauch gereinigt in die entsprechenden Magazine zurückzubringen.
-Beschädigungen und Verluste sind dem Platzwart sofort zu melden.
-Die Geräte dürfen ausserhalb der Sportanlagen nicht verwendet werden.
-Benützungszeiten für Training
-§ 13. Die Sportanlagen stehen den Schulen während der Schulzeiten
-gemäss Stundenplan zur Verfügung. Das Erziehungsdepartement des
-Kantons Basel-Stadt leistet der Gemeinde dafür eine Entschädigung,
-welche zur Zeit auf Fr. 1600.–pro Jahr festgelegt ist.
-§ 14. Die Übungsplätze sind spätestens um 21.30 Uhr, die Sportplatzanlage spätestens um 22.00 Uhr zu verlassen.
-§ 15. Am Karfreitag, Ostersonntag, Ostermontag, Tag der Arbeit,
-Auffahrt, Pfingstsonntag, Pfingstmontag, Eidgenössischen Bettag und
-zwischen Weihnachten und Neujahr bleiben die Sportanlagen geschlossen. An den Vorabenden dieser Feiertage werden die Anlagen um
-20.00 Uhr geschlossen. Vorbehalten bleiben die Bestimmungen
-des kantonalen Gesetzes betreffend die öffentlichen Ruhetage (vom
-13. März 1947)2).
-§ 16. Anlässe bedingen eine spezielle Regelung mit den Organen der
-Gemeinde (siehe §§ 22–28).
+# I. Allgemeine Bestimmungen
 
-2)
+###### § 1 Grundsatz
 
-2
+<sup>1</sup> Die Gemeinde Riehen betreibt auf der Grendelmatte eine Sportanlage. Sie steht den Schulen, den Turn- und Sportvereinen sowie der Allgemeinheit nach Massgabe dieses Reglements zur Verfügung.
 
-§ 15: Dieses Gesetz ist aufgehoben, massgebend ist jetzt das Gesetz über öffentliche Ruhetage und Ladenöffnung (RLG) vom 29. 6. 2005 (SG 811.100).
+<sup>2</sup> Ortsansässige erhalten den Vorzug. Ein Verein gilt als ortsansässig, wenn mehr als die Hälfte seiner aktiven Mitglieder ihren Wohnsitz in Riehen hat.
 
-Sportplatzordnung
+###### § 2 Bewilligungspflicht
 
-RiE 681.700
+<sup>1</sup> Die Benützung der Sportanlage ist bewilligungspflichtig.
 
-Benützungsvorschriften
-§ 17. Der Platzwart kann für den Trainingsbetrieb zur Schonung der
-Anlagen deren Benützung untersagen. Er entscheidet gemeinsam mit
-dem Abteilungsleiter Kultur und Freizeit über die Verschiebung von
-Anlässen und Wettkämpfen aufgrund der Platzverhältnisse zusammen
-mit einem Mitglied des von diesem Entscheid betroffenen Verbandes.
-§ 18. Markierungen, die von den Sportvereinen selbst angelegt werden, sind im Einvernehmen mit dem Platzwart vorzunehmen.
-§ 19. Kugel- und Steinstossen sind ausschliesslich auf den speziell
-dafür eingerichteten Plätzen gestattet.
-§ 20. Hammerwerfen ist nur mit ausdrücklicher Erlaubnis des Platzwartes gestattet.
-§ 21. Jegliches Fussballspielen ausserhalb der Spielfelder ist untersagt.
-Wettkämpfe (Anlässe und Turniere)
-§ 22. Die Organisatoren haben darauf zu achten, dass die Anlagen
-geschont und den angrenzenden Grundstücken und Gebäuden kein
-Schaden zugefügt wird. Sie haben die Teilnehmer des Wettkampfes
-entsprechend zu instruieren.
-§ 23. Der Gemeinde ist das Rahmenprogramm von Veranstaltungen
-und Wettkämpfen (Anlässen und Turnieren) mindestens drei Monate
-vorher zu unterbreiten. Vorbehalten bleiben die Bestimmungen dieser
-Ordnung, namentlich die §§ 2, 24, 25 und 33. Das Rahmenprogramm
-soll folgende Angaben enthalten: Art der Veranstaltung, genaues
-Datum, Dauer der Wettkämpfe an den einzelnen Tagen, benützte
-Sportanlagen und Felder, Garderobenbedarf, Wirtschaftszeiten, verantwortliche Kontaktpersonen. Das Detailprogramm mit den Wettkampfzeiten ist den Platzwarten mindestens eine Woche vor dem Anlass bekanntzugeben.
-§ 24. Über die Bewilligung von Freinächten entscheidet der Gemeinderat; über den Standort von Verkaufsständen die Verwaltung.
-§ 25. Der Wirtschaftsbetrieb im Zusammenhang mit Veranstaltungen ist spätestens um 23.00 Uhr einzustellen. Der Veranstalter hat
-dafür zu sorgen, dass die Sportler und Gäste das Festzelt und die Sportanlagen zu diesem Zeitpunkt verlassen. Ausnahmen kann der Gemeinderat auf schriftliches und begründetes Gesuch hin bewilligen.
+<sup>2</sup> Von der Bewilligungspflicht ausgenommen ist die Benützung durch die Allgemeinheit gemäss § 3 Abs. 2.
 
-3
-1. 5. 2006 G26
+###### § 3 Benützung durch die Schulen und die Allgemeinheit
 
-681.700 RiE
+<sup>1</sup> Während der Schulzeit (Montag–Freitag von 07.30 bis 17.00 Uhr) steht die Sportanlage in erster Linie den Schulen zur Verfügung. Sie kann anderen Benützerinnen und Benützern für fest zu bestimmende Zeiten überlassen werden, soweit sie nicht von den Schulen beansprucht wird.
 
-Riehen: Einwohnergemeinde
+<sup>2</sup> Ausserhalb der Trainings- und Wettkampfzeiten stehen der Kunstrasen, der Hartplatz, das Beachvolleyballfeld, die Rundbahn und der Spielplatz der Allgemeinheit zur Benützung offen.
 
-§ 26. Vor den Wettkämpfen übernimmt der betreffende Verein den
-Sportplatz sowie das benötigte Material vom Platzwart. Anlässlich dieser Übernahme wird der Zeitpunkt im gegenseitigen Einvernehmen
-festgelegt, zu welchem der Sportplatz sowie das benötigte Material
-dem Platzwart in ordnungsgemässem und gereinigtem Zustand wieder
-zu übergeben sind. In der Zeit zwischen Übernahme und Abgabe des
-Sportplatzes sind die Vereine für die Einhaltung der Sportplatzordnung verantwortlich. Für allfällige Schäden haftet der betreffende Verein. Den vom Gemeinderat beauftragten Organen bleibt auch während
-den Wettkämpfen die Kontroll- und Weisungsbefugnis vorbehalten.
-§ 27. Den Vereinen und Verbänden wird freigestellt, ob sie Eintrittsgelder erheben wollen. Die Bestimmungen über die Billetsteuer bleiben vorbehalten.
-§ 28. Die Zuschauer haben die Weisungen der Veranstalter zu beachten. Sie dürfen sich lediglich auf den für sie bestimmten Plätzen und
-Wegen aufhalten. Das Betreten der übrigen Anlagen ist ihnen untersagt.
-Diverses
-§ 29. Für sämtliche Kosten, die infolge absichtlicher oder fahrlässiger
-Beschädigung oder Verunreinigung der Sportanlagen entstehen, haftet
-der Verursacher bzw. bei Wettkämpfen (Anlässen und Turnieren) der
-veranstaltende Verein oder Verband.
-§ 30. Für Diebstähle von privatem Eigentum sowie für dessen Beschädigung durch Dritte lehnt die Gemeinde jede Haftung ab.
-§ 31. Die Einwohnergemeinde Riehen lehnt jede Haftung für Personen- oder Sachschaden ab, der im Zusammenhang mit der Benützung
-oder dem Besuch ihrer Sportanlagen entstehen kann. Vorbehalten bleiben jene Fälle, wo eine gesetzliche Haftpflicht besteht.
-§ 32. Ausnahmen von den Bestimmungen dieser Ordnung kann der
-Gemeinderat beschliessen.
-§ 33. Zuwiderhandlungen gegen diese Ordnung werden mit Sanktionen geahndet, die der Gemeinderat im Einzelfall je nach Schwere des
-Verstosses festlegt. Personen, Vereine und Verbände, die wiederholt
-gegen diese Ordnung verstossen, können von der Benützung der Sportanlagen zeitweise oder ganz ausgeschlossen werden.
+###### § 4 Benützung für den Trainingsbetrieb
+
+<sup>1</sup> Der regelmässige Trainingsbetrieb wird in ein Winter- und Sommersemester unterteilt.
+
+<sup>2</sup> Das Sommersemester beginnt mit dem Beginn der Frühjahrsferien und endet mit dem Ende der Herbstferien. Das Wintersemester beginnt nach den Herbstferien und dauert bis zum Beginn der Frühjahrsferien.
+
+<sup>3</sup> Für neue Belegungen für ein regelmässiges Training ist bis spätestens vier Wochen vor Beginn des Semesters ein schriftliches Gesuch bei der Leitung Sportanlage einzureichen. Semesterbelegungen werden an einer separaten Belegungssitzung mit der Leitung Sportanlage neu festgelegt.
+
+<sup>4</sup> Fussballclubs müssen Gesuche betreffend zusätzliche Mannschaften für die Hinrunde bis spätestens 1. Juli und für die Rückrunde bis spätestens 1. Dezember einreichen.
+
+<sup>5</sup> Vor der Zuteilung der Sportanlage für die regelmässigen Trainings wird die Interessengemeinschaft der Riehener Sportvereine angehört.
+
+###### § 5 Organisierte Anlässe und Wettkämpfe
+
+<sup>1</sup> Ein Gesuch für einzelne Anlässe oder Wettkämpfe ist spätestens sechs Monate vor dem Anlass bei der Leitung Sportanlage auf dem dafür vorgesehenen Formular einzureichen.
+
+<sup>2</sup> Bei mehreren Gesuchen für den gleichen Termin haben Ortsansässige den Vorrang. Im Übrigen erfolgt die Zuteilung nach dem zeitlichen Eingang der Gesuche.
+
+<sup>3</sup> Das Detailprogramm mit den Wettkampfzeiten muss der Leitung Sportanlage mindestens 10 Tage vor dem Anlass bekannt gegeben werden.
+
+<sup>4</sup> Für die entgeltliche Abgabe von Speisen und Getränken zum Konsum an Ort und Stelle muss bei den zuständigen kantonalen Stellen die erforderliche Bewilligung eingeholt werden.
+
+###### § 6 Benützungszeiten
+
+<sup>1</sup> Die Übungsplätze müssen beim ordentlichen Trainingsbetrieb und bei der Benützung durch die Allgemeinheit spätestens um 22.00 Uhr, die Sportanlage spätestens um 22.30 Uhr verlassen werden. Am Vorabend gesetzlicher Feiertage kann die Leitung Sportanlage die Anlage bereits um 20.00 Uhr schliessen.
+
+<sup>2</sup> An Sonn- und gesetzlichen Feiertagen bleibt die Sportanlage für den ordentlichen Trainingsbetrieb geschlossen.
+
+<sup>3</sup> Die Benützungszeiten für organisierte Anlässe und Wettkämpfe werden in der Bewilligung festgesetzt.
+
+###### § 7 Veranstaltungszeiten
+
+<sup>1</sup> Der Wirtschaftsbetrieb im Zusammenhang mit organisierten Anlässen und Wettkämpfen ist spätestens um 23.00 Uhr einzustellen. Die Organisatorinnen und Organisatoren haben dafür zu sorgen, dass die Sportlerinnen und Sportler und die Zuschauerinnen und Zuschauer das Festzelt und die Sportanlage zu diesem Zeitpunkt verlassen.
+
+<sup>2</sup> Ausnahmen können in der Bewilligung erteilt werden und benötigen die Zustimmung des zuständigen Mitglieds des Gemeinderats.
+
+<sup>3</sup> Die Nachtruhe ist zwingend einzuhalten.
+
+###### § 8 Unbewilligte Benützung
+
+<sup>1</sup> Die Mitarbeitenden der Sportanlage überwachen die Benützung der Sportanlage. Ist eine Benützung bewilligungspflichtig, so verweigern sie den Zutritt zur Sportanlage ohne entsprechende Bewilligung. Sie sind befugt, eine Strafanzeige wegen Hausfriedensbruch einzureichen.
+
+<sup>2</sup> Bei widerrechtlicher Benützung der Sportanlage können die Fehlbaren von der Benützung der Sportanlage ausgeschlossen werden.
+
+###### § 9 Zutrittssperren
+
+<sup>1</sup> Wenn es zur Schonung der Anlage erforderlich ist, können die Mitarbeitenden der Sportanlage die Anlage vorübergehend sperren.
+
+<sup>2</sup> Die Leitung Sportanlage entscheidet aufgrund der Platzverhältnisse über die Verschiebung von organisierten Anlässen und Wettkämpfen. Sie hört vorher die Betroffenen an.
+
+<sup>3</sup> Ist keine für das Training verantwortliche Person anwesend, so sind die Mitarbeitenden der Sportanlage ermächtigt, einer Trainingsgruppe den Zutritt zur Anlage zu verweigern oder eine begonnene Übung abzubrechen.
+
+<sup>4</sup> Die Anlage wird jeweils im Sommer saniert. Während der Sanierung bleiben die Rasenfelder gesperrt. Von Anfang Dezember bis Mitte Januar bleibt die Sportanlage in der Regel geschlossen.
+
+###### § 10 Bewilligungserteilung und Sanktionen
+
+<sup>1</sup> Zuständig für die Erteilung der Bewilligungen und das Aussprechen von Sanktionen ist die Gemeindeverwaltung, Abteilung Kultur, Freizeit und Sport. Sie kann die Zuständigkeit ganz oder teilweise an die Leitung Sportanlage delegieren.
+
+<sup>2</sup> Die Bewilligung kann verweigert oder entschädigungslos entzogen werden, wenn die Gesuchstellerinnen und Gesuchsteller den ordentlichen Betrieb, insbesondere bezüglich Lärm und Sicherheit, sowie eine verantwortungsbewusste, sorgfältige und rücksichtsvolle Benützung der Sportanlage nicht gewährleisten können.
+
+###### § 11 Rekurs
+
+<sup>1</sup> Gegen Entscheide der Gemeindeverwaltung kann beim Gemeinderat innert 10 Tagen ein begründeter Rekurs eingereicht werden.
+
+<sup>2</sup> Der Gemeinderat entscheidet endgültig.
+
+# II. Benützungsordnung
+
+###### § 12 Sorgfaltspflicht
+
+<sup>1</sup> Die Benützerinnen und Benützer sind verpflichtet, verantwortungsbewusst und sorgfältig mit der Sportanlage umzugehen.
+
+<sup>2</sup> Die einzelnen Teile der Anlage dürfen nur entsprechend ihren Zweckbestimmungen benutzt werden.
+
+<sup>3</sup> Vereine und die Organisatorinnen und Organisatoren sind dafür verantwortlich, dass ihre Mitglieder bzw. die Besucherinnen und Besucher auf die Nachbarschaft Rücksicht nehmen.
+
+<sup>4</sup> Bei begründeten Reklamationen und Beschwerden wegen übermässigen Lärms oder unsachgemässer Benützung können die Fehlbaren sowie die verantwortlichen Vereine bzw. Organisatorinnen und Organisatoren für eine bestimmte Zeit von der Benützung ausgeschlossen und bereits erteilte Bewilligungen entzogen werden.
+
+###### § 13 Aufsicht
+
+<sup>1</sup> Für die Aufsicht über die Sportanlage ist die Leitung Sportanlage zuständig. Sie teilt die Plätze und Anlagen ein und erteilt die nötigen Weisungen für Pflege und Unterhalt. Ihre Anweisungen sind für die Benützerinnen und Benützer verbindlich.
+
+<sup>2</sup> Räume und Anlagen werden von den Mitarbeitenden der Sportanlage übergeben und am Schluss der Veranstaltung wieder abgenommen. Die Mitarbeitenden sind nicht verpflichtet, während der Benützungszeit dauernd anwesend zu sein.
+
+###### § 14 Schadenfall
+
+<sup>1</sup> Die zuständigen Verantwortlichen der Vereine oder Organisatorinnen und Organisatoren melden allfällige Schäden unverzüglich einem Mitarbeitenden der Sportanlage.
+
+###### § 15 Haftung
+
+<sup>1</sup> Für sämtliche Kosten, die infolge absichtlicher oder fahrlässiger Beschädigung oder Verunreinigung der Sportanlagen entstehen, haftet der Verursacher oder die Verursacherin. Bei organisierten Anlässen und Wettkämpfen haften auch die Organisatorinnen und Organisatoren.
+
+<sup>2</sup> Für Diebstähle von privatem Eigentum sowie für dessen Beschädigung durch Dritte lehnt die Gemeinde jede Haftung ab.
+
+###### § 16 Reinigung
+
+<sup>1</sup> Die Benützerinnen und Benützer der Sportanlage sind dafür verantwortlich, dass diese in ordnungsgemässem Zustand wieder verlassen wird.
+
+<sup>2</sup> Sie sind für Sauberkeit in Duschen und Garderoben verantwortlich. Die Garderoben sind besenrein zu verlassen.
+
+<sup>3</sup> Die Reinigungszeit, welche durch eine übermässige Verschmutzung verursacht wird, wird den Benützerinnen und Benützern in Rechnung gestellt.
+
+###### § 17 Allgemeine Verbote
+
+<sup>1</sup> Auf dem gesamten Areal der Sportanlage ist grundsätzlich untersagt:
+
+- a) Das Mitführen von Hunden auf den Sportflächen; ausserhalb der Sportflächen besteht Leinenpflicht,
+- b) die Änderung von bestehenden Einrichtungen und Anlagen,
+- c) das Betreten der Leichtathletikanlagen und der Spielfelder durch Zuschauerinnen und Zuschauer,
+- d) das Befahren mit Fahrzeugen aller Art (ausgenommen mit Erlaubnis der Mitarbeitenden der Sportanlage),
+- e) das Mitnehmen von Gläsern, Flaschen und anderen zerbrechlichen Gebinden auf die Sportflächen,
+- f) der Betrieb von Musikanlagen aller Art bei der Benützung durch die Allgemeinheit ausserhalb des Trainings- und Wettkampfbetriebs oder anderer bewilligter Veranstaltungen,
+- g) jegliches Fussballspielen ausserhalb der Spielfelder,
+- h) Kugelstossen ausserhalb der speziell dafür eingerichteten Plätze sowie
+- i) Hammerwerfen.
+
+###### § 18 Trainingsschuhe
+
+<sup>1</sup> Während des Trainings und bei Vorbereitungsspielen dürfen nur Nokenfussballschuhe (keine Stollen) getragen werden.
+
+<sup>2</sup> Die Garderobenräume dürfen nicht mit Nagelschuhen betreten werden.
+
+<sup>3</sup> Nagel- und Fussballschuhe dürfen ausschliesslich in den dafür reservierten Waschanlagen gereinigt werden.
+
+<sup>4</sup> Auf Kunstrasen darf nur mit Nocken- und Turnschuhen gespielt werden. Stollenschuhe sind verboten.
+
+<sup>5</sup> Das Training auf den Spielfeldern darf nur quer zur Hauptspielrichtung erfolgen.
+
+###### § 19 Geräte
+
+<sup>1</sup> Die zu den Anlagen gehörenden Geräte werden den ortsansässigen Vereinen unentgeltlich zur Verfügung gestellt und sind nach Gebrauch gereinigt in die entsprechenden Magazine zurückzubringen. Die übrigen Benützerinnen und Benützer dürfen sie im Rahmen ihrer Bewilligung benützen.
+
+<sup>2</sup> Beschädigungen und Verluste müssen sofort einem Mitarbeitenden der Sportanlage gemeldet werden.
+
+<sup>3</sup> Ausserhalb der Sportanlage dürfen die Geräte nur mit Bewilligung der Leitung Sportanlage verwendet werden.
+
+# III. Weitere Bestimmungen für organisierte Anlässe und Wettkämpfe
+
+###### § 20 Übergabe der Sportanlage
+
+<sup>1</sup> Vor den Wettkämpfen übernehmen die Organisatorinnen und Organisatoren die Sportanlage sowie das benötigte Material von den Mitarbeitenden der Sportanlage. Anlässlich dieser Übernahme wird der Zeitpunkt festgelegt, zu welchem die Sportanlage sowie das benötigte Material wieder zu übergeben sind.
+
+<sup>2</sup> In der Zeit zwischen Übernahme und Abgabe der Sportanlage sind die Organisatorinnen und Organisatoren für die Einhaltung dieses Reglements verantwortlich. Sie haften für allfällige Schäden.
+
+<sup>3</sup> Den Mitarbeitenden der Sportanlage bleibt auch während den Wettkämpfen die Kontroll- und Weisungsbefugnis vorbehalten.
+
+###### § 21 Sorgfaltspflicht der Organisatorinnen und Organisatoren
+
+<sup>1</sup> Die Organisatorinnen und Organisatoren sind dafür verantwortlich, dass die Anlagen geschont und den angrenzenden Grundstücken und Gebäuden kein Schaden zugefügt wird.
+
+<sup>2</sup> Sie instruieren die Teilnehmerinnen und Teilnehmer entsprechend.
+
+###### § 22 Eintrittsgeld
+
+<sup>1</sup> Den Organisatorinnen und Organisatoren wird freigestellt, ob sie Eintrittsgelder erheben wollen.
+
+###### § 23 Zuschauerinnen und Zuschauer
+
+<sup>1</sup> Die Zuschauerinnen und Zuschauer sind verpflichtet, die Weisungen der Organisatorinnen und Organisatoren zu beachten.
+
+<sup>2</sup> Sie dürfen sich lediglich auf den für sie bestimmten Plätzen und Wegen aufhalten. Das Betreten der übrigen Anlagen ist ihnen untersagt.
+
+# IV. Benützungsgebühr
+
+###### § 24 Gebührenerhebung
+
+<sup>1</sup> Für die bewilligungspflichtige Benützung der Sportanlage werden Gebühren erhoben. Die Höhe der Gebühren wird von der Gemeindeverwaltung, Abteilung Kultur, Freizeit und Sport in einem Gebührentarif festgesetzt.
+
+<sup>2</sup> Ortsansässige Vereine sind von diesen Gebühren ausgenommen. Ihnen werden nur die Stromkosten für das Flutlicht sowie die Kosten für Abfall und Verbrauchsmaterial in Rechnung gestellt.
+
 Schlussbestimmungen
-§ 34. Diese Ordnung ersetzt die Sportplatzordnung für die Sportanlagen Grendelmatte und Bändli der Gemeinde Riehen vom 4. August
-1976.
-Die Ordnung ist zu publizieren; sie wird sofort wirksam.
-4
+
+Dieses Reglement wird publiziert; es wird sofort wirksam.[^2] Auf den gleichen Zeitpunkt wird die Sportplatzordnung vom 2. Dezember 1981 aufgehoben.
+
+KB 01.02.2014
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 21.01.2014 | 02.02.2014 | Erlass | Erstfassung | KB 01.02.2014 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 21.01.2014 | 02.02.2014 | Erstfassung | KB 01.02.2014 |
+
+[^1]: RiE 111.100.
+[^2]: Wirksam seit 2. 2. 2014.
