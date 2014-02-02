@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2014-01-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140110/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140110-de-pdf-a.pdf"
+version: "2014-02-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140203/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140203-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 10. Januar 2014)
+vom 16. Mai 2007 (Stand am 3. Februar 2014)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -263,8 +263,8 @@ Juli 2013 (AS 2013 2343), vom 6. Aug. 2013 (AS 2013 2487), vom 14. Aug. 2013 (AS
 2013 2697), vom 21. Aug. 2013 (AS 2013 2783), vom 19. Sept. 2013 (AS 2013 3249),
 vom 30. Sept. 2013 (AS 2013 3265), vom 6. Nov. 2013 (AS 2013 4005), vom 11. Nov.
 2013 (AS 2013 4089), vom 13. Nov. 2013 (AS 2013 4093), vom 11. Dez. 2013
-(AS 2013 5345), vom 12. Dez. 2013 (AS 2013 5491) und vom 7. Jan. 2014, in Kraft seit
-10. Jan. 2014 (AS 2014 203).
+(AS 2013 5345), vom 12. Dez. 2013 (AS 2013 5491), vom 7. Jan. 2014 (AS 2014 203)
+und vom 24. Jan. 2014, in Kraft seit 3. Febr. 2014 (AS 2014 391).
 
 916.443.106
 
@@ -503,8 +503,8 @@ Bescheinigungsvorschriften für das Inverkehrbringen und die
 Einfuhr in die Gemeinschaft von Tieren in Aquakultur und
 Aquakulturerzeugnissen sowie zur Festlegung einer Liste von
 Überträgerarten, ABl. L 337 vom 16.12.2008, S. 41;
-zuletzt geändert durch Verordnung (EU) Nr. 519/2013,
-ABl. L 158 vom 10.6.2013, S. 74.
+zuletzt geändert durch Durchführungsverordnung (EU)
+Nr. 25/2014, ABl. L 9 vom 14.1.2014, S. 5.
 Entscheidung 2008/946/EG der Kommission vom
 12. Dezember 2008 zur Durchführung der Richtlinie
 2006/88/EG des Rates in Bezug auf Quarantänevorschriften für
@@ -1034,8 +1034,8 @@ Bescheinigungsvorschriften für das Inverkehrbringen und die
 Einfuhr in die Gemeinschaft von Tieren in Aquakultur und
 Aquakulturerzeugnissen sowie zur Festlegung einer Liste von
 Überträgerarten, ABl. L 337 vom 16.12.2008, S. 41;
-zuletzt geändert durch Verordnung (EU) Nr. 519/2013,
-ABl. L 158 vom 10.6.2013, S. 74.
+zuletzt geändert durch Durchführungsverordnung (EU)
+Nr. 25/2014, ABl. L 9 vom 14.1.2014, S. 5.
 Entscheidung 2008/946/EG der Kommission vom
 12. Dezember 2008 zur Durchführung der Richtlinie
 2006/88/EG des Rates in Bezug auf Quarantänevorschriften

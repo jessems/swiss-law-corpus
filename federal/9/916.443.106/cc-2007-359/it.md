@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2014-01-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140110/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140110-it-pdf-a.pdf"
+version: "2014-02-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140203/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140203-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 10 gennaio 2014)
+del 16 maggio 2007 (Stato 3 febbraio 2014)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -268,8 +268,8 @@ giu. 2012 (RU 2012 3469), del 16 nov. 2012 (RU 2012 6439), del 28 feb. 2013 (RU 
 2013 (RU 2013 2129), del 6 ago. 2013 (RU 2013 2487), del 14 ago. 2013 (RU 2013
 2697), del 21 ago. 2013 (RU 2013 2783), del 30 set. 2013 (RU 2013 3265), del 6 nov.
 2013 (RU 2013 4005), dell’11 nov. 2013 (RU 2013 4089), del 13 nov. 2013 (RU 2013
-4093), dell’11 dic. 2013 (RU 2013 5345), del 12 dic. 2013 (RU 2013 5491) e del
-7 gen. 2014, in vigore dal 10 gen. 2014 (RU 2014 203).
+4093), dell’11 dic. 2013 (RU 2013 5345), del 12 dic. 2013 (RU 2013 5491), del
+7 gen. 2014 (RU 2014 203) e del 24 gen. 2014, in vigore dal 3 feb. 2014 (RU 2014 391).
 
 916.443.106
 
@@ -508,12 +508,11 @@ Regolamento (CE) n. 1251/2008 della Commissione, del
 l’importazione nella Comunità di animali d’acquacoltura e i
 relativi prodotti e che stabilisce un elenco di specie vettrici,
 GU L 337 del 16.12.2008, pag. 41;
-modificato in ultimo dal regolamento (UE) n. 519/2013,
-GU L 158 del 10.6.2013, pag. 74.
-Decisione 2008/946/CE della Commissione, del 12 dicembre 2008, recante modalità di applicazione della direttiva
-2006/88/CE del Consiglio per quanto riguarda le prescrizioni
-in materia di quarantena degli animali d’acquacoltura, versione
-della GU L 337 del 16.12.2008, pag. 94.
+modificato in ultimo dal regolamento di esecuzione (UE)
+n. 25/2014, GU L 9 del 14.1.2014, pag. 5.
+Decisione 2008/946/CE della Commissione, del
+12 dicembre 2008, recante modalità di applicazione della direttiva 2006/88/CE del Consiglio per quanto riguarda le prescrizioni in materia di quarantena degli animali d’acquacoltura,
+versione della GU L 337 del 16.12.2008, pag. 94.
 Decisione 2011/163/UE della Commissione, del
 16 marzo 2011, relativa all’approvazione dei piani presentati
 da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
@@ -1037,12 +1036,12 @@ di questi animali e animali
 acquatici ornamentali
 
 Regolamento (CE) n. 1251/2008 della Commissione, del
-12 dicembre 2008, recante modalità di esecuzione della direttiva 2006/88/CE per quanto riguarda le condizioni e le certificazioni necessarie per l’immissione sul mercato e l’importazione
-nella Comunità di animali d’acquacoltura e i relativi prodotti e
-che stabilisce un elenco di specie vettrici, GU L 337 del
-16.12.2008, pag. 41;
-modificato in ultimo dal regolamento (UE) n. 519/2013,
-GU L 158 del 10.6.2013, pag. 74.
+12 dicembre 2008, recante modalità di esecuzione della direttiva 2006/88/CE per quanto riguarda le condizioni e le certificazioni necessarie per l’immissione sul mercato e
+l’importazione nella Comunità di animali d’acquacoltura e i
+relativi prodotti e che stabilisce un elenco di specie vettrici,
+GU L 337 del 16.12.2008, pag. 41;
+modificato in ultimo dal regolamento di esecuzione (UE)
+n. 25/2014, GU L 9 del 14.1.2014, pag. 5.
 Decisione 2008/946/CE della Commissione, del
 12 dicembre 2008, recante modalità di applicazione della
 direttiva 2006/88/CE del Consiglio per quanto riguarda le
