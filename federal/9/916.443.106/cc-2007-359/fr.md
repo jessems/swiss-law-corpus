@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2014-01-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140110/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140110-fr-pdf-a.pdf"
+version: "2014-02-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140203/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140203-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 10 janvier 2014)
+du 16 mai 2007 (Etat le 3 février 2014)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -277,8 +277,8 @@ du 5 juin 2013 (RO 2013 1755), du 26 juin 2013 (RO 2013 2129), du 15 juil. 2013
 (RO 2013 2343), du 6 août 2013 (RO 2013 2487), du 14 août 2013 (RO 2013 2697), du
 21 août 2013 (RO 2013 2783), du 30 sept. 2013 (RO 2013 3265), du 6 nov. 2013
 (RO 2013 4005), du 11 nov. 2013 (RO 2013 4089), du 13 nov. 2013 (RO 2013 4093), du
-11 déc. 2013 (RO 2013 5345), du 12 déc. 2013 (RO 2013 5491) et du 7 janv. 2014, en
-vigueur depuis le 10 janv. 2014 (RO 2014 203).
+11 déc. 2013 (RO 2013 5345), du 12 déc. 2013 (RO 2013 5491), du 7 janv. 2014
+(RO 2014 203) et du 24 janv. 2014, en vigueur depuis le 3 fév. 2014 (RO 2014 391).
 
 916.443.106
 
@@ -525,8 +525,8 @@ exigences de certification applicables à la mise sur le marché et
 à l’importation dans la Communauté d’animaux d’aquaculture
 et de produits issus de ces animaux et établissant une liste des
 espèces vectrices, JO L 337 du 16.12.2008, p. 41;
-modifié en dernier lieu par le règlement (UE) no 519/2013,
-JO L 158 du 10.6.2013, p. 74.
+modifié en dernier lieu par le règlement d’exécution(UE)
+no 25/2014, JO L 9 du 14.1.2014, p. 5.
 Décision 2008/946/CE de la Commission du
 12 décembre 2008 portant application de la directive
 2006/88/CE du Conseil en ce qui concerne les exigences liées
@@ -1068,8 +1068,8 @@ exigences de certification applicables à la mise sur le marché et
 à l’importation dans la Communauté d’animaux d’aquaculture
 et de produits issus de ces animaux et établissant une liste des
 espèces vectrices, JO L 337 du 16.12.2008, p. 41;
-modifié en dernier lieu par le règlement (UE) no 519/2013,
-JO L 158 du 10.6.2013, p. 74.
+modifié en dernier lieu par le règlement d’exécution(UE)
+no 25/2014, JO L 9 du 14.1.2014, p. 5.
 Décision 2008/946/CE de la Commission du 12 décembre
 2008 portant application de la directive 2006/88/CE du Conseil
 en ce qui concerne les exigences liées à la mise en quarantaine
