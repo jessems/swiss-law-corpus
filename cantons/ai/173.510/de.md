@@ -3,100 +3,204 @@ jurisdiction: "AI"
 number: "173.510"
 title: "Verordnung über die Anstellung des Bezirksgerichtspräsidenten"
 lang: "de"
-version: "2006-09-12"
-source: "https://www.lexfind.ch/tolv/187457/de"
+version: "2014-02-03"
+source: "https://www.lexfind.ch/tolv/3921/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1141"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
-1
+Kanton Appenzell Innerrhoden
 
-183
+173.510
 
-Verordnung über die Anstellung
-des Bezirksgerichtspräsidenten
-vom 14. Februar 20051
-
+Verordnung über die Anstellung des
+Bezirksgerichtspräsidenten
+vom 14. Februar 2005 (Stand 3. Februar 2014)
 Der Grosse Rat des Kantons Appenzell I. Rh.,
-bis
-gestützt auf Art. 29 Abs. 2 der Kantonsverfassung vom 24. Wintermonat 1872
-(KV),
+gestützt auf Art. 29bis Abs. 2 der Kantonsverfassung vom 24. Wintermonat
+1872 (KV),
 beschliesst:
 Art. 1
-1
-
-Die Ausschreibung der Stelle des Bezirksgerichtspräsidenten erfolgt durch die
-Standeskommission.
 
 Ausschreibung
 
+Die Ausschreibung der Stelle des Bezirksgerichtspräsidenten1) erfolgt
+durch die Standeskommission.
+1
+
+Sie stellt aufgrund der eingegangenen Bewerbungen nach Rücksprache
+mit den Bezirksgerichten dem Grossen Rat Antrag.
 2
 
-Sie stellt aufgrund der eingegangenen Bewerbungen nach Rücksprache mit den
-Bezirksgerichten dem Grossen Rat Antrag.
 Art. 2
-Wahlfähig als Bezirksgerichtspräsident∗ ist jeder Schweizerbürger mit juristischem
-Universitätsabschluss. Im Zeitpunkt des Amtsantrittes und während der Amtsdauer
-besteht Wohnsitzpflicht im Kanton Appenzell I.Rh.
 
 Wahlfähigkeit/Wohnsitzpflicht
 
+Wahlfähig als Bezirksgerichtspräsident ist jeder Schweizerbürger mit juristischem Universitätsabschluss. Im Zeitpunkt des Amtsantrittes und während
+der Amtsdauer besteht Wohnsitzpflicht im Kanton Appenzell I.Rh.
+1
+
 Art. 3
-Der Bezirksgerichtspräsident kann nicht gleichzeitig einer anderen Behörde im Kanton Appenzell I.Rh. angehören.
 
 Unvereinbarkeit
 
-Art. 4
+Der Bezirksgerichtspräsident kann nicht gleichzeitig einer anderen Behörde
+im Kanton Appenzell I.Rh. angehören.
 1
 
-Die Amtsdauer des Bezirksgerichtspräsidenten beträgt vier Jahre. Sie richtet sich
-nach der Gesamterneuerung des Grossen Rates.
-2
-
-Eine allfällige Neuausschreibung der Stelle des Bezirksgerichtspräsidenten hat
-mindestens vier Monate vor Ablauf der Amtsdauer zu erfolgen.
-3
-
-In begründeten Fällen kann der Bezirksgerichtspräsident unter Einhaltung einer
-Kündigungsfrist von drei Monaten während der Amtsdauer kündigen.
-4
-
-Aus wichtigen Gründen kann der Grosse Rat das Arbeitsverhältnis auch während
-der Amtsdauer auflösen.
-
-1 Mit Revision vom 12. September 2006.
-∗ Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+Art. 4
 
 Amtsdauer
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
-
-183
-
-2
-
-Art. 5
-Weitere Aufgaben
-
+Die Amtsdauer des Bezirksgerichtspräsidenten beträgt vier Jahre. Sie richtet sich nach der Gesamterneuerung des Grossen Rates.
 1
 
-Dem Bezirksgerichtspräsidenten können durch die Standeskommission in gegenseitiger Absprache weitere juristische Aufgaben ausserhalb des Gerichtswesens bis
-zum Erreichen von 100 Stellenprozenten zugewiesen werden.
+Eine allfällige Neuausschreibung der Stelle des Bezirksgerichtspräsidenten
+hat mindestens vier Monate vor Ablauf der Amtsdauer zu erfolgen.
 2
 
-Er darf während seiner Amtszeit im Kanton Appenzell I.Rh. nicht als Rechtsanwalt
-tätig sein.
+1)
+
+Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+
+1
+* vgl. Änderungstabelle am Schluss des Erlasses
+
+173.510
+
+Kanton Appenzell Innerrhoden
+
+In begründeten Fällen kann der Bezirksgerichtspräsident unter Einhaltung
+einer Kündigungsfrist von drei Monaten während der Amtsdauer kündigen.
+3
+
+Aus wichtigen Gründen kann der Grosse Rat das Arbeitsverhältnis auch
+während der Amtsdauer auflösen.
+4
+
+Art. 5
+
+Weitere Aufgaben
+
+Dem Bezirksgerichtspräsidenten können durch die Standeskommission in
+gegenseitiger Absprache weitere juristische Aufgaben ausserhalb des Gerichtswesens bis zum Erreichen von 100 Stellenprozenten zugewiesen werden.
+1
+
+Er darf während seiner Amtszeit im Kanton Appenzell I.Rh. nicht als
+Rechtsanwalt tätig sein.
+2
+
 Art. 6
-Ergänzendes
-Recht
+
+Ergänzendes Recht
 
 Die Personalverordnung findet als ergänzendes Recht sinngemäss Anwendung.
-Art. 71
+1
+
+An die Stelle des Mitarbeitergesprächs tritt ein Gespräch über die Arbeitssituation mit einer Delegation der Staatswirtschaftlichen Kommission des
+Grossen Rates. *
+2
+
+Art. 7 *
 
 Inkrafttreten
 
-Diese Verordnung tritt nach Annahme durch den Grossen Rat am 25. April 2005 in
-Kraft.
+Diese Verordnung tritt nach Annahme durch den Grossen Rat am 25. April
+2005 in Kraft.
+1
 
-1 Bisherige Absatzzahl 1 sowie Abs. 2 und 3 aufgehoben durch StKB vom 12. September 2006.
+2
+
+173.510
+
+Kanton Appenzell Innerrhoden
+
+Änderungstabelle – Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+14.02.2005
+
+25.04.2005
+
+Erlass
+
+Erstfassung
+
+-
+
+12.09.2006
+
+12.09.2006
+
+Art. 7
+
+geändert
+
+-
+
+03.02.2014
+
+03.02.2014
+
+Art. 6 Abs. 2
+
+eingefügt
+
+-
+
+3
+
+173.510
+
+Kanton Appenzell Innerrhoden
+
+Änderungstabelle – Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
+Erlass
+
+14.02.2005
+
+25.04.2005
+
+Erstfassung
+
+-
+
+Art. 6 Abs. 2
+
+03.02.2014
+
+03.02.2014
+
+eingefügt
+
+-
+
+Art. 7
+
+12.09.2006
+
+12.09.2006
+
+geändert
+
+-
+
+4
