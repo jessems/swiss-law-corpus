@@ -3,24 +3,26 @@ jurisdiction: "AI"
 number: "177.310"
 title: "Verordnung über die Gebühren der Anwaltskammer"
 lang: "de"
-version: "2003-06-23"
-source: "https://www.lexfind.ch/tolv/187490/de"
+version: "2014-02-03"
+source: "https://www.lexfind.ch/tolv/3569/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1069"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – Februar 2014
 1
 
-273
+177.310
 
 Verordnung
 über die Gebühren der Anwaltskammer
 vom 18. November 20021
+
 Der Grosse Rat des Kantons Appenzell I. Rh.,
-in Ausführung von Art. 16 des Gesetzes über die Ausübung des Anwaltsberufes
-(Anwaltsgesetz, AnwG) vom 28. April 2002 und Art. 46 des Verwaltungsverfahrensgesetzes (VerwVG) vom 30. April 2000
+gestützt auf Art. 16 des Gesetzes über die Ausübung des Anwaltsberufes (Anwaltsgesetz, AnwG) vom 28. April 2002 und Art. 46 des Verwaltungsverfahrensgesetzes
+(VerwVG) vom 30. April 2000
 beschliesst:
+
 I. Allgemeine Bestimmung
 
 Art. 1
@@ -30,36 +32,35 @@ Geltungsbereich
 
 II. Gebühren
 
-Art.2
+Art.22
 1
 
 Die Prüfungsgebühr beinhaltet die gesamten Kosten der Prüfung durch die Prüfungskommission:
-a) Anwaltsprüfung oder die Eignungsprüfung nach Art. 31 BGFA2
-1'000.—
+a) Anwaltsprüfung oder Eignungsprüfung nach Art. 31 BGFA3
+2‘000.—
 b) Wiederholung eines Prüfungsteils
-je
-500.—
+je 1‘000.—
 c) Prüfungsgespräch nach Art. 32 BGFA
-500.—
+1‘000.—
 2
 
-Bei Nichtantritt einer Prüfung oder eines Prüfungsteils werden Fr. 200.— als Unkostenbeitrag berechnet.
+Bei Nichtantritt einer Prüfung oder eines Prüfungsteils werden Fr. 400.— als Unkostenbeitrag berechnet.
 3
 
 Die Prüfungsgebühren sind bis spätestens 14 Tage vor Beginn der Prüfung der
-Anwaltskammer einzuzahlen, ansonsten der Kandidat* nicht zur Prüfung zugelassen
-wird.
+Anwaltskammer einzuzahlen, ansonsten der Kandidat* nicht zur Prüfung zugelassen wird.
 
-1 Mit Revision vom 23. Juni 2003.
-2 Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte (Anwaltsgesetz, BGFA) vom
+1 Mit Revisionen vom 23. Juni 2003 und 3 Februar 2014.
+2 Abgeändert (Abs. 1 und 2) und durch GrRB vom 3. Februar 2014.
+3 Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte (Anwaltsgesetz, BGFA) vom
 23. Juni 2000 (SR 935.61).
-* Die Verwendung der männlichen Bezeichnung gilt sinngemäss für beide Geschlechter.
+* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
 Prüfungsgebühren
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – Februar 2014
 
-273
+177.310
 
 2
 
@@ -128,10 +129,10 @@ Gebühren unter Fr. 10.— werden nicht in Rechnung gestellt.
 1 Angefügt (Abs. 2) durch GrRB vom 23. Juni 2003.
 2 Abgeändert (Abs. 2) durch GrRB vom 23. Juni 2003.
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – Februar 2014
 3
 
-273
+177.310
 
 III. Schlussbestimmung
 
