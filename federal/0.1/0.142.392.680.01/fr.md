@@ -4,8 +4,8 @@ sr: "0.142.392.680.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/882"
 title: "Échange de notes du 14 août 2013 entre la Suisse et l'Union européenne concernant la reprise du règlement UE n<sup>o</sup> 604/2013 établissant les critères et mécanismes de détermination de l'État membre responsable de l'examen d'une demande de protection internationale (Développement de l'acquis de Dublin/Eurodac)"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/882/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-882-20140101-fr-pdf-a.pdf"
+version: "2014-02-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/882/20140204/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-882-20140204-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ d’une demande de protection internationale
 (Développement de l’acquis de «Dublin/Eurodac»)
 Appliqué provisoirement par la Suisse depuis le 1er janvier 20141
 
-(Etat le 1er janvier 2014)
+(Etat le 4 février 2014)
 
 Traduction2
 Mission de la Suisse auprès
@@ -52,7 +52,7 @@ Conseil du 26 juin 2013 établissant les critères et mécanismes de déterminat
 membre responsable de l’examen d’une demande de protection internationale introduite
 dans l’un des Etats membres par un ressortissant de pays tiers ou un apatride (refonte)
 sont provisoirement appliquées par la Suisse:
-art. 1 à 18, par. 1, 19 à 27, par. 3, 27, par. 4 à 6, 29 à 49.
+art. 1 à 18, par. 1, 19 à 27, par. 2, 27, par. 4 à 6, 29 à 49 (RO 2014 407).
 2
 Traduction du texte original anglais.
 3
