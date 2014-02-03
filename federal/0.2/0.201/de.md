@@ -4,8 +4,8 @@ sr: "0.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/1957/477_476_495"
 title: "Statut vom 31. Oktober 1951 der Haager Konferenz für internationales Privatrecht"
 lang: "de"
-version: "2011-06-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/477_476_495/20110608/de/pdf-a/fedlex-data-admin-ch-eli-cc-1957-477_476_495-20110608-de-pdf-a.pdf"
+version: "2014-02-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/477_476_495/20140204/de/pdf-a/fedlex-data-admin-ch-eli-cc-1957-477_476_495-20140204-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Gemäss Art. 12 von den Vertragstaaten angenommen am 30. September 2006
 Schweizerische Annahmeurkunde hinterlegt am 29. März 2006
 In Kraft getreten am 1. Januar 2007
 
-(Stand am 8. Juni 2011)
+(Stand am 4. Februar 2014)
 
 Die Regierungen der nachstehend genannten Staaten:
 Bundesrepublik Deutschland, Österreich, Belgien, Dänemark, Spanien, Finnland,
@@ -43,7 +43,9 @@ Art. 2
 1. Mitglieder der Haager Konferenz für Internationales Privatrecht sind die Staaten,
 die bereits an einer oder mehreren Tagungen der Konferenz teilgenommen haben
 und diese Satzung annehmen.
-
+2. Mitglieder können alle anderen Staaten werden, deren Teilnahme für die Arbeiten
+der Konferenz von juristischem Interesse ist. Über die Zulassung neuer Mitgliedstaaten entscheiden die Regierungen der teilnehmenden Staaten auf Vorschlag einer oder
+mehrerer von ihnen mit der Mehrheit der abgegebenen Stimmen innerhalb von sechs
 AS 1957 477; BBl 1956 II 285
 1
 Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
@@ -61,9 +63,6 @@ AS 2007 425
 
 Organisationen
 
-2. Mitglieder können alle anderen Staaten werden, deren Teilnahme für die Arbeiten
-der Konferenz von juristischem Interesse ist. Über die Zulassung neuer Mitgliedstaaten entscheiden die Regierungen der teilnehmenden Staaten auf Vorschlag einer oder
-mehrerer von ihnen mit der Mehrheit der abgegebenen Stimmen innerhalb von sechs
 Monaten nach dem Tag, an dem die Regierungen mit dem Vorschlag befasst worden
 sind.
 3. Die Zulassung wird mit der Annahme dieser Satzung durch den betreffenden
@@ -91,15 +90,16 @@ für alle Angelegenheiten zuständig sind, bezüglich derer die Übertragung der
 Ersuchen hin erteilt wird.
 7. Die Mitgliedsorganisation übt ihre Mitgliedsrechte im Wechsel mit ihren Mitgliedstaaten, die Mitglieder der Konferenz sind, in den Bereichen ihrer jeweiligen
 Zuständigkeit aus.
+8. Die Mitgliedsorganisation kann in Angelegenheiten ihrer Zuständigkeit in jeder
+Sitzung der Konferenz, in der sie zur Teilnahme berechtigt ist, ihr Stimmrecht mit
+der Anzahl von Stimmen ausüben, die der Anzahl der Mitgliedstaaten entspricht, die
+
 2
 
 Statut der Haager Konferenz für internationales Privatrecht
 
 0.201
 
-8. Die Mitgliedsorganisation kann in Angelegenheiten ihrer Zuständigkeit in jeder
-Sitzung der Konferenz, in der sie zur Teilnahme berechtigt ist, ihr Stimmrecht mit
-der Anzahl von Stimmen ausüben, die der Anzahl der Mitgliedstaaten entspricht, die
 der Mitgliedsorganisation die Zuständigkeit für die betreffende Angelegenheit
 übertragen haben und die bei dieser Sitzung stimmberechtigt und für sie angemeldet
 sind. Wenn die Mitgliedsorganisation ihr Stimmrecht ausübt, üben ihre Mitgliedstaaten das ihrige nicht aus, und umgekehrt.
@@ -126,6 +126,11 @@ Regierung der Niederlande bitten, die Konferenz zu einer ausserordentlichen Tagu
 einzuberufen.
 8. Der Rat kann die Staatskommission in jeder anderen die Konferenz betreffenden
 Angelegenheit konsultieren.
+Art. 5
+1. Das Ständige Büro hat seinen Sitz in Den Haag. Es besteht aus einem Generalsekretär und vier Sekretären, die von der Regierung der Niederlande auf Vorschlag
+der Staatskommission ernannt werden.
+2. Der Generalsekretär und die Sekretäre müssen über angemessene juristische
+Kenntnisse und praktische Erfahrung verfügen. Bei ihrer Ernennung sind auch eine
 
 3
 
@@ -133,11 +138,6 @@ Angelegenheit konsultieren.
 
 Organisationen
 
-Art. 5
-1. Das Ständige Büro hat seinen Sitz in Den Haag. Es besteht aus einem Generalsekretär und vier Sekretären, die von der Regierung der Niederlande auf Vorschlag
-der Staatskommission ernannt werden.
-2. Der Generalsekretär und die Sekretäre müssen über angemessene juristische
-Kenntnisse und praktische Erfahrung verfügen. Bei ihrer Ernennung sind auch eine
 ausgewogene geographische Vertretung und juristisches Fachwissen zu berücksichtigen.
 3. Die Zahl der Sekretäre kann nach Konsultation des Rates und in Übereinstimmung mit Artikel 10 erhöht werden.
 Art. 6
@@ -169,14 +169,15 @@ Art. 9
 2. Eine Mitgliedsorganisation ist nicht verpflichtet, zusätzlich zu ihren Mitgliedstaaten einen Beitrag zum Jahreshaushalt der Konferenz zu leisten; sie zahlt jedoch
 einen von der Konferenz in Konsultation mit der Mitgliedsorganisation festzusetzenden Betrag, um die zusätzlichen Verwaltungskosten zu decken, die durch ihre
 Mitgliedschaft entstehen.
+3. In jedem Fall werden die Reise- und Aufenthaltskosten der Delegierten des Rates
+und der Sonderausschüsse von den vertretenen Mitgliedern getragen.
+
 4
 
 Statut der Haager Konferenz für internationales Privatrecht
 
 0.201
 
-3. In jedem Fall werden die Reise- und Aufenthaltskosten der Delegierten des Rates
-und der Sonderausschüsse von den vertretenen Mitgliedern getragen.
 Art. 10
 1. Der Haushaltsplan der Konferenz wird dem Rat der diplomatischen Vertreter der
 Mitgliedstaaten in Den Haag alljährlich zur Genehmigung vorgelegt.
@@ -204,6 +205,7 @@ Art. 14
 Um die Durchführung dieser Satzung sicherzustellen, wird sie durch Geschäftsordnungen ergänzt. Diese Geschäftsordnungen werden durch das Ständige Büro ausgearbeitet und einer diplomatischen Tagung, dem Rat der diplomatischen Vertreter
 oder dem Rat für Allgemeine Angelegenheiten und die Politik der Konferenz zur
 Genehmigung vorgelegt.
+
 5
 
 In der AS nicht veröffentlicht.
@@ -235,11 +237,30 @@ Der französische und der englische Wortlaut dieser Satzung in der am 1. Januar
 
 6
 
-0.201
-
 Statut der Haager Konferenz für internationales Privatrecht
 
-Geltungsbereich am 8. Juni 20116
+0.201
+
+Schweiz – innerstaatliches Organ6
+Bundesamt für Justiz (BJ)
+Bundesrain 20
+3003 Bern
+Schweiz
+Tel.: +41 (31) 323 8864
+fax: +41 (31) 322 7864
+e-mail: ipr@bj.admin.ch
+
+6
+
+AS 2014 479
+
+7
+
+0.201
+
+Organisationen
+
+Geltungsbereich am 4. Februar 20147
 Vertragsstaaten
 
 Ratifikation
@@ -257,6 +278,7 @@ Belgien
 Bosnien und Herzegowina
 Brasilien
 Bulgarien
+Burkina Faso
 Chile
 China
 Macau
@@ -282,7 +304,6 @@ Korea (Süd-)
 Kroatien
 Lettland
 Litauen
-Luxemburg
 
 24. April
 1961
@@ -300,6 +321,8 @@ Luxemburg
 2001
 22. April
 1999
+16. Oktober
+2013
 25. April
 1986
 3. Juli
@@ -345,8 +368,6 @@ Luxemburg
 1992
 23. Oktober
 2001
-12. März
-1956
 
 24. April
 1961
@@ -365,6 +386,8 @@ Luxemburg
 2001
 22. April
 1999
+16. Oktober
+2013
 25. April
 1986
 3. Juli
@@ -409,21 +432,19 @@ Luxemburg
 1992
 23. Oktober
 2001
-12. März
-1956
-
-6
-
-AS 1972 1624, 1978 548, 1984 199, 1985 24, 1987 427, 1990 602, 1994 1154,
-2003 4083, 2006 3257, 2009 2649 und 2011 3293.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
 
 7
 
+8
+
+AS 1972 1624, 1978 548, 1984 199, 1985 24, 1987 427, 1990 602, 1994 1154,
+2003 4083, 2006 3257, 2009 2649, 2011 3293 und 2014 479.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
+
 0.201
 
-Organisationen
+Statut der Haager Konferenz für internationales Privatrecht
 
 Vertragsstaaten
 
@@ -433,6 +454,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Luxemburg
 Malaysia
 Malta
 Marokko
@@ -445,6 +467,8 @@ Neuseelanda
 Niederlande
 Aruba
 Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
 Sint Maarten
 Norwegen
 Österreich
@@ -456,6 +480,7 @@ Polen
 Portugal
 Rumänien
 Russland
+Sambia
 Schweden
 Schweiz
 Serbien
@@ -470,9 +495,9 @@ Türkei
 Ukraine
 Ungarn
 Uruguay
-Venezuela
-Vereinigte Staaten
 
+12. März
+1956
 2. Oktober
 2002
 30. Januar
@@ -490,8 +515,34 @@ Vereinigte Staaten
 5. Februar
 2002
 25. September 1954
-29. Januar
+25. September 1954
+25. September 1954
+
+12. März
+1956
+2. Oktober
+2002
+30. Januar
+1995
+6. September 1993
+19. Januar
+2011
+20. September 1993
+18. März
 1986
+8. August
+1996
+3. Juni
+2006
+5. Februar
+2002
+15. Juli
+1955
+15. Juli
+1955
+15. Juli
+1955
+
 25. September 1954
 25. September 1954
 15. Juli
@@ -511,6 +562,8 @@ Vereinigte Staaten
 10. April
 1991
 6. Dezember 2001 B
+17. Mai
+2013
 9. Dezember 1953
 6. Mai
 1957
@@ -534,31 +587,7 @@ Vereinigte Staaten
 1987
 27. Juli
 1983
-25. Juli
-1979
-15. Oktober
-1964
 
-2. Oktober
-2002
-30. Januar
-1995
-6. September 1993
-19. Januar
-2011
-20. September 1993
-18. März
-1986
-8. August
-1996
-3. Juni
-2006
-5. Februar
-2002
-15. Juli
-1955
-1. Januar
-1986
 15. Juli
 1955
 15. Juli
@@ -582,6 +611,8 @@ Vereinigte Staaten
 10. April
 1991
 6. Dezember 2001
+17. Mai
+2013
 15. Juli
 1955
 6. Mai
@@ -608,16 +639,12 @@ Vereinigte Staaten
 1987
 27. Juli
 1983
-25. Juli
-1979
-15. Oktober
-1964
 
-8
+9
 
 0.201
 
-Statut der Haager Konferenz für internationales Privatrecht
+Organisationen
 
 Vertragsstaaten
 
@@ -625,38 +652,46 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Venezuela
+Vereinigte Staaten
 Vereinigtes Königreich
+Vietnam
 Zypern
 
+25. Juli
+15. Oktober
 3. Januar
+10. April
 8. Oktober
 
 *
 
 a
 
+10
+
 Inkrafttreten
 
+1979
+1964
 1955
+2013
 1984
 
+25. Juli
+15. Oktober
 15. Juli
+10. April
 8. Oktober
 
+1979
+1964
 1955
+2013
 1984
 
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internetseite der Haager Konferenz:
-http://www.hcch.net/index_fr.php?act=conventions.listing eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Haager Konferenz:
+www.hcch.net/index_fr.php?act=conventions.listing eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Das Statut gilt nicht für Tokelau.
-
-9
-
-0.201
-
-10
-
-Organisationen

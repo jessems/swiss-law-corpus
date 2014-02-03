@@ -4,8 +4,8 @@ sr: "0.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/1957/477_476_495"
 title: "Statut du 31 octobre 1951 de la Conférence de La Haye de droit international privé"
 lang: "fr"
-version: "2011-06-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/477_476_495/20110608/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1957-477_476_495-20110608-fr-pdf-a.pdf"
+version: "2014-02-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/477_476_495/20140204/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1957-477_476_495-20140204-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -25,7 +25,7 @@ Approuvé par les Etats membres selon art. 12 le 30 septembre 2006
 Instrument d’acceptation déposé par la Suisse le 29 mars 2006
 Entré en vigueur le 1er janvier 2007
 
-(Etat le 8 juin 2011)
+(Etat le 4 février 2014)
 
 Les Gouvernements des Pays ci-après énumérés:
 la République Fédérale d’Allemagne, l’Autriche, la Belgique, le Danemark,
@@ -45,7 +45,7 @@ qui ont déjà participé à une ou plusieurs Sessions de la Conférence et qui 
 le présent Statut.
 2. Peuvent devenir Membres tous autres Etats dont la participation présente un
 intérêt de nature juridique pour les travaux de la Conférence. L’admission de nouveaux Etats membres est décidée par les Gouvernements des Etats participants, sur
-
+proposition de l’un ou de plusieurs d’entre eux, à la majorité des voix émises, dans
 RO 1957 476 ; FF 1956 II 289
 1
 La date du 1er mars 1954 indiquée au RO est erronée.
@@ -60,7 +60,6 @@ RO 2007 425
 
 Organisations
 
-proposition de l’un ou de plusieurs d’entre eux, à la majorité des voix émises, dans
 un délai de six mois à dater du jour où les Gouvernements ont été saisis de cette
 proposition.
 3. L’admission devient définitive du fait de l’acceptation du présent Statut par l’Etat
@@ -96,6 +95,7 @@ sont fournies en réponse à une telle demande.
 de compétence respectifs.
 8. L’Organisation membre peut disposer, pour les questions relevant de sa compétence, dans toute réunion de la Conférence à laquelle elle est habilitée à participer,
 d’un nombre de voix égal au nombre de ses Etats membres qui lui ont transféré
+compétence sur la matière en question, et qui sont habilités à voter lors de cette
 
 2
 
@@ -103,7 +103,6 @@ Statut de la Conférence de La Haye de droit international privé
 
 0.201
 
-compétence sur la matière en question, et qui sont habilités à voter lors de cette
 réunion et se sont enregistrés pour celle-ci. Lorsque l’Organisation membre exerce
 son droit de vote, ses Etats membres n’exercent pas le leur, et inversement.
 9. «Organisation régionale d’intégration économique» signifie une organisation
@@ -244,11 +243,30 @@ Les textes français et anglais du Statut, tel qu’amendé le premier janvier 2
 
 6
 
-0.201
-
 Statut de la Conférence de La Haye de droit international privé
 
-Champ d’application le 8 juin 20115
+0.201
+
+Suisse – Organe national5
+Office fédéral de la Justice (OFJ)
+Bundesrain 20
+3003 Berne
+Suisse
+Tel.: +41 (31) 323 8864
+fax: +41 (31) 322 7864
+e-mail: ipr@bj.admin.ch
+
+5
+
+RO 2014 479
+
+7
+
+0.201
+
+Organisations
+
+Champ d’application le 4 février 20146
 Etats parties
 
 Ratification
@@ -267,6 +285,7 @@ Belgique
 Bosnie et Herzégovine
 Brésil
 Bulgarie
+Burkina Faso
 Canada
 Chili
 Chine
@@ -292,7 +311,6 @@ Islande
 Israël
 Italie
 Japon
-Jordanie
 
 14 février
 4 juin
@@ -305,6 +323,7 @@ Jordanie
 7 juin
 23 février
 22 avril
+16 octobre
 7 octobre
 25 avril
 3 juillet
@@ -330,9 +349,10 @@ Jordanie
 24 septembre
 26 juin
 27 juin
-13 juin
 
-5
+6
+
+8
 
 Entrée en vigueur
 
@@ -347,6 +367,7 @@ Entrée en vigueur
 2001
 2001
 1999
+2013
 1968
 1986
 1987
@@ -372,7 +393,6 @@ Entrée en vigueur
 1964
 1957
 1957
-2001
 
 14 février
 4 juin
@@ -385,6 +405,7 @@ Entrée en vigueur
 7 juin
 23 février
 22 avril
+16 octobre
 7 octobre
 25 avril
 3 juillet
@@ -410,7 +431,6 @@ Entrée en vigueur
 24 septembre
 26 juin
 27 juin
-13 juin
 
 2002
 2002
@@ -423,6 +443,7 @@ Entrée en vigueur
 2001
 2001
 1999
+2013
 1968
 1986
 1987
@@ -448,18 +469,15 @@ Entrée en vigueur
 1964
 1957
 1957
-2001
 
-RO 1972 1654, 1978 548, 1984 199, 1985 24, 1987 427, 1990 602, 1994 1154, 2003
-4083, 2006 3257, 2009 2649 et 2011 3293.
+RO 1972 1654, 1978 548, 1984 199, 1985 24, 1987 427, 1990 602, 1994 1154,
+2003 4083, 2006 3257, 2009 2649, 2011 3293, 2014 479.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
-
-7
+(www.dfae.admin.ch/traites).
 
 0.201
 
-Organisations
+Statut de la Conférence de La Haye de droit international privé
 
 Etats parties
 
@@ -468,6 +486,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Entrée en vigueur
+
+Jordanie
 Lettonie
 Lituanie
 Luxembourg
@@ -484,9 +505,10 @@ Nouvelle-Zélandea
 Panama
 Paraguay
 Pays-Bas
-Antilles néerlandaises
 Aruba
 Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
 Sint Maarten
 Pérou
 Philippines
@@ -506,6 +528,7 @@ Suriname
 Turquie
 Ukraine
 
+13 juin
 11 août
 23 octobre
 12 mars
@@ -523,7 +546,68 @@ Ukraine
 28 juin
 25 septembre
 25 septembre
-29 janvier
+25 septembre
+
+2001
+1992
+2001
+1956
+1993 S
+2002
+1995
+1993
+2011
+1986
+1996
+2007 S
+1955
+2002
+2002
+2005
+1954
+1954
+1954
+
+13 juin
+11 août
+23 octobre
+12 mars
+20 septembre
+2 octobre
+30 janvier
+6 septembre
+19 janvier
+18 mars
+8 août
+3 juin
+15 juillet
+5 février
+29 mai
+28 juin
+15 juillet
+15 juillet
+15 juillet
+
+2001
+1992
+2001
+1956
+1993
+2002
+1995
+1993
+2011
+1986
+1996
+2006
+1955
+2002
+2002
+2005
+1955
+1955
+1955
+
 25 septembre
 25 septembre
 29 janvier
@@ -544,28 +628,6 @@ Ukraine
 26 août
 3 décembre
 
-8
-
-Entrée en vigueur
-
-1992
-2001
-1956
-1993 S
-2002
-1995
-1993
-2011
-1986
-1996
-2007 S
-1955
-2002
-2002
-2005
-1954
-1954
-1986
 1954
 1954
 2001
@@ -586,24 +648,6 @@ Entrée en vigueur
 1955
 2003
 
-11 août
-23 octobre
-12 mars
-20 septembre
-2 octobre
-30 janvier
-6 septembre
-19 janvier
-18 mars
-8 août
-3 juin
-15 juillet
-5 février
-29 mai
-28 juin
-15 juillet
-15 juillet
-1er janvier
 15 juillet
 15 juillet
 29 janvier
@@ -624,24 +668,6 @@ Entrée en vigueur
 26 août
 3 décembre
 
-1992
-2001
-1956
-1993
-2002
-1995
-1993
-2011
-1986
-1996
-2006
-1955
-2002
-2002
-2005
-1955
-1955
-1986
 1955
 1955
 2001
@@ -662,9 +688,11 @@ Entrée en vigueur
 1955
 2003
 
+9
+
 0.201
 
-Statut de la Conférence de La Haye de droit international privé
+Organisations
 
 Etats parties
 
@@ -676,40 +704,44 @@ succession (S)
 Union européenne*
 Uruguay
 Venezuela
+Vietnam
+Zambie
 
 3 avril
 27 juillet
 25 juillet
+10 avril
+17 mai
 
 *
 
 a
+
+10
 
 Entrée en vigueur
 
 2007
 1983
 1979
+2013
+2013
 
 3 avril
 27 juillet
 25 juillet
+10 avril
+17 mai
 
 2007
 1983
 1979
+2013
+2013
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet de la Conférence de la Haye:
+anglais peuvent être consultés à l’adresse du site Internet de la Conférence de la Haye:
 http://hcch.e-vision.nl/index_fr.php?act=conventions.listing ou obtenus à la Direction du
 droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 Le statut ne s’applique pas au Tokélaou.
-
-9
-
-0.201
-
-10
-
-Organisations
