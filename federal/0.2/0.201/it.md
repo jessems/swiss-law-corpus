@@ -4,8 +4,8 @@ sr: "0.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/1957/477_476_495"
 title: "Statuto del 31 ottobre 1951 della Conferenza dell'Aia di diritto internazionale privato"
 lang: "it"
-version: "2011-06-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/477_476_495/20110608/it/pdf-a/fedlex-data-admin-ch-eli-cc-1957-477_476_495-20110608-it-pdf-a.pdf"
+version: "2014-02-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/477_476_495/20140204/it/pdf-a/fedlex-data-admin-ch-eli-cc-1957-477_476_495-20140204-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -25,7 +25,7 @@ Approvato dagli Stati membri secondo l’articolo 12 il 30 settembre 2006
 Strumenti depositati dalla Svizzera il 29 marzo 2006
 Entrato in vigore 1° gennaio 2007
 
-(Stato 8 giugno 2011)
+(Stato 4 febbraio 2014)
 
 I Governi dei Paesi di seguito specificati:
 Repubblica federale di Germania, Austria, Belgio, Danimarca, Spagna, Finlandia,
@@ -95,7 +95,7 @@ suoi Stati membri che sono Membri della Conferenza, nei rispettivi settori di co
 
 2
 
-Statuto della Conferenza dell’Aia di Diritto Internazionale Privato
+Conferenza dell’Aia di Diritto Internazionale Privato. Statuto
 
 0.201
 
@@ -180,7 +180,7 @@ Ministro degli Affari esteri del Regno dei Paesi Bassi.
 
 4
 
-Statuto della Conferenza dell’Aia di Diritto Internazionale Privato
+Conferenza dell’Aia di Diritto Internazionale Privato. Statuto
 
 0.201
 
@@ -216,7 +216,8 @@ la dichiarazione di accettazione di questo nuovo Membro a tutti i Membri.
 Art. 16
 1. Ogni Membro potrà denunciare il presente Statuto decorsi cinque anni dalla sua
 entrata in vigore ai sensi dell’articolo 15, paragrafo 1.
-
+2. La denuncia è notificata al Ministero degli Affari esteri dei Paesi Bassi almeno
+sei mesi prima della scadenza dell’esercizio finanziario della Conferenza e diventa
 5
 
 Non publicati nella RU.
@@ -227,8 +228,6 @@ Non publicati nella RU.
 
 Organizzazioni
 
-2. La denuncia è notificata al Ministero degli Affari esteri dei Paesi Bassi almeno
-sei mesi prima della scadenza dell’esercizio finanziario della Conferenza e diventa
 effettiva allo scadere di quest’esercizio, ma unicamente per il Membro che l’avrà
 notificata.
 I testi in lingua francese e inglese del presente Statuto, modificato il primo gennaio
@@ -236,11 +235,30 @@ I testi in lingua francese e inglese del presente Statuto, modificato il primo g
 
 6
 
+Conferenza dell’Aia di Diritto Internazionale Privato. Statuto
+
 0.201
 
-Statuto della Conferenza dell’Aia di Diritto Internazionale Privato
+Svizzera – Organo nazionale6
+Ufficio federale di giustizia (UFG)
+Bundesrain 20
+3003 Berna
+Svizzera
+Tel.: +41 (31) 323 8864
+fax: +41 (31) 322 7864
+e-mail: ipr@bj.admin.ch
 
-Campo d'applicazione l'8 giugno 20116
+6
+
+RU 2014 479
+
+7
+
+0.201
+
+Organizzazioni
+
+Campo d’applicazione il 4 febbraio 20147
 Stati partecipanti
 
 Ratifica
@@ -259,6 +277,7 @@ Belgio
 Bosnia e Erzegovina
 Brasile
 Bulgaria
+Burkina Faso
 Canada
 Ceca, Repubblica
 Cile
@@ -300,6 +319,8 @@ Israele
 2001
 22 aprile
 1999
+16 ottobre
+2013
 7 ottobre
 1968
 1° aprile
@@ -363,6 +384,8 @@ Israele
 2001
 22 aprile
 1999
+16 ottobre
+2013
 7 ottobre
 1968
 28 gennaio
@@ -408,18 +431,18 @@ Israele
 14 novembre 2003
 24 settembre 1964
 
-6
+7
+
+8
 
 RU 1972 1828, 1978 548, 1984 199, 1985 24, 1987 427, 1990 602, 1994 1154, 2003
-4083, 2006 3257, 2009 2649 e 2011 3293.
+4083, 2006 3257, 2009 2649, 2011 3293 e 2014 479.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
-
-7
+DFAE (www.dfae.admin.ch/trattati).
 
 0.201
 
-Organizzazioni
+Conferenza dell’Aia di Diritto Internazionale Privato. Statuto
 
 Stati partecipanti
 
@@ -427,6 +450,8 @@ Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
+
+Entrata in vigore
 
 Italia
 Lettonia
@@ -445,7 +470,9 @@ Nuova Zelandaa
 Paesi Bassi
 Aruba
 Curaçao
-Sint Maarten
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Marteen
 Panama
 Paraguay
 Perù
@@ -468,6 +495,7 @@ Turchia
 Ucraina
 Ungheria
 Unione europea*
+Uruguay
 
 26 giugno
 11 agosto
@@ -484,7 +512,63 @@ Unione europea*
 15 luglio
 5 febbraio
 25 settembre
-29 gennaio
+25 settembre
+25 settembre
+
+1957
+1992
+2001
+1956
+1993 S
+2002
+1995
+1993
+2011
+1986
+1996
+2007 S
+1955
+2002
+1954
+1954
+1954
+
+26 giugno
+11 agosto
+23 ottobre
+12 marzo
+20 settembre
+2 ottobre
+30 gennaio
+6 settembre
+19 gennaio
+18 marzo
+8 agosto
+3 giugno
+15 luglio
+5 febbraio
+15 luglio
+15 luglio
+15 luglio
+
+1957
+1992
+2001
+1956
+1993
+2002
+1995
+1993
+2011
+1986
+1996
+2006
+1955
+2002
+1955
+1955
+1955
+
 25 settembre
 25 settembre
 29 maggio
@@ -509,27 +593,8 @@ Unione europea*
 3 dicembre
 6 gennaio
 3 aprile
+27 luglio
 
-8
-
-Entrata in vigore
-
-1957
-1992
-2001
-1956
-1993 S
-2002
-1995
-1993
-2011
-1986
-1996
-2007 S
-1955
-2002
-1954
-1986
 1954
 1954
 2002
@@ -554,23 +619,8 @@ Entrata in vigore
 2003
 1987
 2007
+1983
 
-26 giugno
-11 agosto
-23 ottobre
-12 marzo
-20 settembre
-2 ottobre
-30 gennaio
-6 settembre
-19 gennaio
-18 marzo
-8 agosto
-3 giugno
-15 luglio
-5 febbraio
-15 luglio
-1° gennaio
 15 luglio
 15 luglio
 29 maggio
@@ -595,23 +645,8 @@ Entrata in vigore
 3 dicembre
 6 gennaio
 3 aprile
+27 luglio
 
-1957
-1992
-2001
-1956
-1993
-2002
-1995
-1993
-2011
-1986
-1996
-2006
-1955
-2002
-1955
-1986
 1955
 1955
 2002
@@ -636,10 +671,13 @@ Entrata in vigore
 2003
 1987
 2007
+1983
+
+9
 
 0.201
 
-Statuto della Conferenza dell’Aia di Diritto Internazionale Privato
+Organizzazioni
 
 Stati partecipanti
 
@@ -648,26 +686,33 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Uruguay
 Venezuela
+Vietnam
+Zambia
 
-27 luglio
 25 luglio
+10 aprile
+17 maggio
 
 *
 
 a
 
+10
+
 Entrata in vigore
 
-1983
 1979
+2013
+2013
 
-27 luglio
 25 luglio
+10 aprile
+17 maggio
 
-1983
 1979
+2013
+2013
 
 Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi, in francese ed inglese,
@@ -675,11 +720,3 @@ possono essere consultati sul sito Internet della Conferenza dell’Aja:
 http://hcch.e-vision.nl/index_fr.php oppure ottenuto presso la Direzione del diritto
 internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Lo statuto non vale per Tokelau.
-
-9
-
-0.201
-
-10
-
-Organizzazioni
