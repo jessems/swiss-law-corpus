@@ -4,8 +4,8 @@ sr: "0.142.392.680.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/882"
 title: "Notenaustausch vom 14. August 2013 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) Nr. 604/2013 zur Festlegung der Kriterien und Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines Antrags auf internationalen Schutz zuständig ist (Weiterentwicklung des Dublin/Eurodac-Besitzstands)"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/882/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-882-20140101-de-pdf-a.pdf"
+version: "2014-02-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/882/20140204/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-882-20140204-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ die Prüfung eines Antrags auf internationalen Schutz zuständig ist
 (Weiterentwicklung des Dublin/Eurodac-Besitzstands)
 Von der Schweiz vorläufig angewendet seit dem 1. Januar 20141
 
-(Stand am 1. Januar 2014)
+(Stand am 4. Februar 2014)
 
 Übersetzung2
 Mission der Schweiz
@@ -49,7 +49,7 @@ AS 2013 5505
 Folgende Bestimmungen der Verordnung (EU) Nr. 604/2013 des Europäischen Parlaments und des Rates vom 26. Juni 2013 zur Festlegung der Kriterien und Verfahren zur
 Bestimmung des Mitgliedstaats, der für die Prüfung eines von einem Drittstaatsangehörigen oder Staatenlosen in einem Mitgliedstaat gestellten Antrags auf internationalen
 Schutz zuständig ist (Neufassung) werden von der Schweiz vorläufig angewendet:
-Art. 1–18 Abs. 1, 19–27 Abs. 3, 27 Abs. 4–6, 29–49.
+Art. 1–18 Abs. 1, 19–27 Abs. 2, 27 Abs. 4–6, 29–49 (AS 2014 407).
 2
 Übersetzung des englischen Originaltextes.
 3
