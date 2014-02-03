@@ -4,8 +4,8 @@ sr: "0.142.392.680.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/882"
 title: "Scambio di note del 14 agosto 2013 tra la Svizzera e l'Unione europea concernente il recepimento del regolamento (UE) n. 604/2013 che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l'esame di una domanda di protezione internazionale (Sviluppo dell'acquis «Dublino/Eurodac»)"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/882/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-882-20140101-it-pdf-a.pdf"
+version: "2014-02-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/882/20140204/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-882-20140204-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ di una domanda di protezione internazionale
 (Sviluppo dell’acquis «Dublino/Eurodac»)
 Applicato provvisoriamente dalla Svizzera dal 1° gennaio 20141
 
-(Stato 1° gennaio 2014)
+(Stato 4 febbraio 2014)
 
 Traduzione2
 Missione della Svizzera
@@ -48,7 +48,7 @@ Consiglio del 26 giugno 2013 che stabilisce i criteri e i meccanismi di determin
 dello Stato membro competente per l’esame di una domanda di protezione internazionale
 presentata in uno degli Stati membri da un cittadino di un paese terzo o da un apolide
 (rifusione) sono applicate provvisoriamente dalla Svizzera:
-art. 1–18 par. 1, 19–27 par. 3, 27 par. 4–6, 29–49.
+art. 1–18 par. 1, 19–27 par. 2, 27 par. 4–6, 29–49 (RU 2014 407).
 2
 Traduzione dal testo originale inglese.
 3
