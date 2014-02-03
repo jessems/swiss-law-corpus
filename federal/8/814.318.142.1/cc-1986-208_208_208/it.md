@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Ordinanza del 16 dicembre 1985 contro l'inquinamento atmosferico (OIAt)"
 short: "OIAt"
 lang: "it"
-version: "2010-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20100715/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20100715-it-pdf-a.pdf"
+version: "2014-02-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20140204/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20140204-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ contro l’inquinamento atmosferico
 814.318.142.1
 
 (OIAt)1
-del 16 dicembre 1985 (Stato 15 luglio 2010)
+del 16 dicembre 1985 (Stato 4 febbraio 2014)
 
 Il Consiglio federale svizzero,
 visti gli articoli 12, 13, 16 e 39 della legge del 7 ottobre 19832 sulla protezione
@@ -88,7 +88,7 @@ Introdotta dal n. I dell’O del 20 nov. 1991, in vigore dal 1° feb. 1992 (RU 1
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 3 Sono considerate infrastrutture per i trasporti le strade, gli aeroporti, le strade
 
@@ -159,7 +159,7 @@ per gli impianti a combustione: le esigenze secondo l’allegato 3;
 Nuovo testo giusta il n. I dell’O del 18 giu. 2010, in vigore dal 15 lug. 2010
 (RU 2010 2965).
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 814.318.142.1
 
@@ -234,7 +234,7 @@ Nuovo testo giusta il n. I dell’O del 20 nov. 1991, in vigore dal 1° feb. 199
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 sostitutivo, rende più severe le limitazioni delle emissioni previste negli allegati
 1 a 3.
@@ -295,10 +295,10 @@ il risanamento può essere eseguito senza importanti investimenti;
 
 Per. 2 introdotto dal n. I dell’O del 20 nov. 1991, in vigore dal 1° feb. 1992
 (RU 1992 124).
-Vedi anche le disp. fin. della modifica del 20 nov. 1991 (RU 1992 124) e del 15 dic. 1997
+Vedi anche le disp. fin. della mod. del 20 nov. 1991 (RU 1992 124) e del 15 dic. 1997
 (RU 1998 223) alla fine del presente testo.
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 814.318.142.1
 
@@ -380,7 +380,7 @@ RU 1986 835
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 3 Di regola la misurazione o il controllo sono da ripetere ogni due anni per gli
 
@@ -441,13 +441,14 @@ Nuovo testo del per. 2 giusta il n. I dell’O del 20 nov. 1991, in vigore dal 1
 La designazione dell’unità amministrativa è stata adattata in applicazione
 dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
 Nuova espr. giusta il n. I dell’O del 18 giu. 2010, in vigore dal 15 lug. 2010
-(RU 2010 2965).Di detta modifica é stato tenuto conto in tutto il presente testo.
+(RU 2010 2965). Di detta mod. é stato tenuto conto in tutto il presente testo.
 Nuovo testo del per. 2 giusta il n. I dell’O del 20 nov. 1991, in vigore dal 1° feb. 1992
 (RU 1992 124).
 RS 941.210
-Per. introdotto dal n. I dell'O del 18 giu. 2010, in vigore dal 15 giu. 2010 (RU 2010 2965).
+Per. introdotto dal n. I dell’O del 18 giu. 2010, in vigore dal 15 giu. 2010 (RU 2010
+2965).
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 814.318.142.1
 
@@ -507,7 +508,7 @@ Se è accertato o se c’è da aspettarsi che veicoli o infrastrutture per i tra
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Sezione 4a:18
 Esigenze per le macchine di cantiere e i relativi sistemi
@@ -567,7 +568,7 @@ il contrassegno secondo l’allegato 4 numero 33.
 Introdotta dal n. I dell’O del 19 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4639).
 RS 946.51
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 814.318.142.1
 
@@ -637,9 +638,9 @@ impianti individuali fabbricati artigianalmente:
 
 Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° gen. 2005
 (RU 2004 3561).
-Vedi anche le disp. fin. della modifica del 23 giu. 2004 alla fine del presente testo.
+Vedi anche le disp. fin. della mod. del 23 giu. 2004 alla fine del presente testo.
 Introdotta dal n. I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007 (RU 2007 3875).
-Vedi anche le disp. fin. di detta modifica alla fine del presente testo.
+Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
 
 9
 
@@ -647,7 +648,7 @@ Vedi anche le disp. fin. di detta modifica alla fine del presente testo.
 1.
 2.
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 costruiti secondo un metodo di calcolo riconosciuto, in particolare
 secondo il programma per la progettazione di stufe in maiolica
@@ -700,11 +701,11 @@ dieci anni a decorrere dalla messa in commercio dell’impianto.
 
 Il programma è ottenibile presso l’Associazione svizzera degli impresari fumisti e
 piastrellisti ASIFP, Solothurnerstrasse 236, 4603 Olten.
-Abrogato dal n. I dell'O del 18 giu. 2010, con effetto dal 15 giu. 2010 (RU 2010 2965).
+Abrogato dal n. I dell’O del 18 giu. 2010, con effetto dal 15 giu. 2010 (RU 2010 2965).
 RS 946.51
 Introdotto dal n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5163).
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 814.318.142.1
 
@@ -763,7 +764,7 @@ tenuto a presentare una tale dichiarazione anche alle autorità doganali.
 28
 29
 
-Introdotta dal n. I dell'O del 18 giu. 2010, in vigore dal 15 giu. 2010 (RU 2010 2965).
+Introdotta dal n. I dell’O del 18 giu. 2010, in vigore dal 15 giu. 2010 (RU 2010 2965).
 GU L 059 del 27.02.1998, pag. 1, modificata da ultimo dalla direttiva 2010/26/UE, GU
 L 86 del 01.04.2010, pag. 29.
 RS 946.51
@@ -772,7 +773,7 @@ RS 946.51
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Art. 2330
 
@@ -833,7 +834,7 @@ Nuovo testo giusta il n. I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007
 (RU 2007 3875).
 Introdotto dal n. I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007 (RU 2007 3875).
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 814.318.142.1
 
@@ -887,7 +888,7 @@ L’autorità giudica se le immissioni misurate sono eccessive (art. 2 cpv. 5).
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Sezione 2: Provvedimenti contro le immissioni eccessive
 Art. 3134
@@ -976,7 +977,7 @@ Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° mar. 199
 Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° mar. 1998
 (RU 1998 223).
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 Art. 34
 
@@ -1052,14 +1053,14 @@ Nuovo testo giusta il n. II 13 dell’O del 2 feb. 2000 relativa alla LF sul coo
 la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
-Introdotto dal n. I dell'O del 18 giu. 2010, in vigore dal 15 giu. 2010 (RU 2010 2965).
+Introdotto dal n. I dell’O del 18 giu. 2010, in vigore dal 15 giu. 2010 (RU 2010 2965).
 
 15
 
 814.318.142.1
 Art. 3742
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Sorveglianza del mercato delle macchine di cantiere,
 dei relativi sistemi di filtri antiparticolato, degli impianti
@@ -1126,7 +1127,7 @@ Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° gen. 200
 Nuovo testo giusta il n. I dell’O del 20 nov. 1991, in vigore dal 1° feb. 1992
 (RU 1992 124).
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 Art. 39a46
 
@@ -1183,7 +1184,7 @@ diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Disposizioni finali della modifica del 20 novembre 199150
 Disposizioni finali della modifica del 15 dicembre 199751
@@ -1236,7 +1237,7 @@ RU 2003 1345
 RU 2004 3561
 RU 1998 223
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 814.318.142.1
 
@@ -1300,7 +1301,7 @@ RU 2008 4639
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Disposizioni transitorie della modifica del 18 giugno 201059
 Le esigenze di cui all’allegato 4 cifra 4 si applicano agli strumenti di lavoro a partire
@@ -1312,7 +1313,7 @@ dal 1° gennaio 2011.
 
 RU 2010 2965
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 814.318.142.1
 Allegato 160
@@ -1383,7 +1384,7 @@ dal 1° set. 2007 (RU 2007 3875).
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 d.
 
@@ -1406,8 +1407,9 @@ d’emissione
 
 di riferimento si riferiscono al volume del gas di scarico rapportato alle condizioni
 standard (0 °C, 1013 mbar) dopo eliminazione dell’umidità (secco).
-2 I valori limite d’emissione espressi in concentrazioni si riferiscono alla quantità di
-gas di scarico non diluito più di quanto sia inevitabile dal punto di vista tecnico e
+2 I valori limite espressi in concentrazioni delle emissioni si riferiscono alla quantità
+
+di gas di scarico non diluito più di quanto sia inevitabile dal punto di vista tecnico e
 dell’esercizio.
 3 Se per un impianto descritto negli allegati 2 a 4 è indicato come grandezza di rife-
 
@@ -1454,7 +1456,7 @@ e.
 
 per le sostanze cancerogene: secondo la cifra 8.
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 814.318.142.1
 
@@ -1523,7 +1525,7 @@ secondo le cifre 5, 7 e 8.
 
 43
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Misure applicabili a operazioni di trattamento,
 d’immagazzinamento, di trasbordo e di trasporto
@@ -1617,7 +1619,7 @@ Cianuri2
 
 814.318.142.1
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 Sostanza
 
@@ -1808,7 +1810,7 @@ con flusso di massa pari o superiore a 2500 g/h
 
 62
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Tabella delle sostanze inorganiche che si presentano
 sotto forma di gas o di vapore
@@ -1907,7 +1909,7 @@ polvere secondo la cifra 41.
 
 814.318.142.1
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 3 Se il gas di scarico contiene più sostanze della stessa classe, il valore limite vale
 
@@ -2017,7 +2019,7 @@ RS 814.81
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Sostanza
 
@@ -2176,7 +2178,7 @@ C6H4Cl2O
 
 814.318.142.1
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 Sostanza
 
@@ -2190,7 +2192,7 @@ CH2Cl2
 
 1
 
-Dietanolammina
+Dietanolammina (v. 2,2’-imminodietanolo)
 
 C4H11NO2
 
@@ -2281,7 +2283,7 @@ Etere monometilico del glicole etilenico (v. 2-metossietanolo)
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Sostanza
 
@@ -2412,7 +2414,7 @@ MetanoIo (v. alcooli alchilici)
 
 814.318.142.1
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 Sostanza
 
@@ -2553,7 +2555,7 @@ C8H8
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Sostanza
 
@@ -2683,7 +2685,7 @@ postale, 6002 Lucerna.
 
 814.318.142.1
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 82
 
@@ -2802,7 +2804,7 @@ C7H7Cl
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Sostanza
 
@@ -2855,7 +2857,7 @@ C2H4Br2
 
 3
 
-3,3-diclorobenzidina
+3,3’-diclorobenzidina
 
 C12H10N2Cl2
 
@@ -2953,7 +2955,7 @@ Polvere di legno di quercia, in forma respirabile
 
 814.318.142.1
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 Sostanza
 
@@ -2979,7 +2981,7 @@ C6H9NO
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Allegato 264
 (art. 3 cpv. 2 lett. a)
@@ -3086,7 +3088,7 @@ dal n. II dell’O del 30 apr. 2003 (RU 2003 1345), dal n. II 5 dell’all. 3 al
 22 giu. 2005 sul traffico di rifiuti (RU 2005 4199), dai n. II delle O del 4 lug. 2007
 (RU 2007 3875) e del 18 giu. 2010, in vigore dal 15 lug. 2010 (RU 2010 2965).
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 45
 
@@ -3205,7 +3207,7 @@ Cantieri edili
 11
 111
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Pietre e terre
 Forni per cemento e forni per klinker di calcio
@@ -3263,7 +3265,7 @@ d’azoto, devono essere limitate nella maggior misura possibile dal punto di vi
 
 814.318.142.1
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 pari o superiore a 2000 g/h, dette emissioni non devono comunque superare
 150 mg/m3.
@@ -3335,7 +3337,7 @@ altro vetro
 
 134
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Polvere
 
@@ -3391,7 +3393,7 @@ Le emissioni di triossido di zolfo non devono superare, in condizioni di gas cos
 
 814.318.142.1
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 22
 221
@@ -3456,7 +3458,7 @@ l’allegato 1 valgono indipendentemente dai flussi di massa ivi fissati.
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 25
 
@@ -3517,7 +3519,7 @@ Impregnazione
 Le emissioni di sostanze organiche nei gas di scarico di impianti per l’impregnazione, nei quali sono usati prodotti impregnanti a base di catrame, non devono superare 50 mg/m3.
 42
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 285
 
@@ -3590,7 +3592,7 @@ serbatoi con tetto fisso ma raccordo alla condotta del gas della raffineria o mi
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 analoghe. I serbatoi con tetto galleggiante devono essere muniti di un’impermeabilizzazione efficace del bordo.
 2 I serbatoi con tetto fisso devono essere muniti di un sistema di ricambio forzato dei
@@ -3676,7 +3678,7 @@ degassaggio prima della loro immissione in un sistema aperto.
 
 44
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 32
 321
@@ -3741,7 +3743,7 @@ OSX, England.
 41
 411
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Metalli
 Fonderie
@@ -3801,7 +3803,7 @@ Le disposizioni della cifra 81 sono applicabili.
 
 46
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 43
 431
@@ -3867,7 +3869,7 @@ cento almeno, mediante campana, cappa, aspirazione sui bordi o mezzi analoghi.
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 3 Le emissioni si misurano solo durante il periodo d’immersione. Il periodo d’im-
 
@@ -3930,7 +3932,7 @@ i valori secondo il diagramma seguente:
 
 48
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 474
 
@@ -3963,7 +3965,7 @@ Le disposizioni della presente cifra valgono per gli impianti per l’allevament
 
 512
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Distanze minime
 
@@ -4030,7 +4032,7 @@ Ottenibili presso: Stazione di ricerca Agroscope Reckenholz-Tänikon (ART),
 8356 Ettenhausen.
 Ottenibile presso l’Istituto delle scienze degli animali da reddito, Centro PF, 8092 Zurigo.
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 53
 
@@ -4107,7 +4109,7 @@ economico; non devono comunque superare 150 mg/m3.
 
 543
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Applicabilità della cifra 81
 
@@ -4176,7 +4178,7 @@ zione sia per i relativi impianti d’essiccazione e di cottura.
 
 814.318.142.1
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 612
 
@@ -4254,7 +4256,7 @@ esclusi gli impianti d’incenerimento di legno, carta e di rifiuti simili (cifr
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 impianti d’incenerimento della lisciva solfitica proveniente dalla produzione di
 cellulosa (cifra 73) e i forni per cemento (cifra 11).
@@ -4342,7 +4344,7 @@ un periodo d’esercizio di parecchie ore.
 
 RS 814.610
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 714
 
@@ -4456,7 +4458,7 @@ Bürglistrasse 29, 8400 Winterthur.
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 2 Il funzionamento dell’impianto di depurazione dei gas di scarico deve essere sor-
 
@@ -4521,7 +4523,7 @@ prodotte dai rifiuti secondo le lettere a e b.
 sizioni della cifra 71.
 56
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 814.318.142.1
 
@@ -4595,7 +4597,7 @@ potenza termica inferiore a 350 kW.
 73
 731
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Impianti d’incenerimento della lisciva solfitica
 proveniente dalla produzione di cellulosa
@@ -4642,7 +4644,7 @@ l’allegato 3 cifra 82.
 
 814.318.142.1
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 742
 
@@ -4732,7 +4734,7 @@ del 5 per cento (% vol).
 
 822
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Combustibili e carburanti
 
@@ -4795,7 +4797,7 @@ tenore di ossigeno nei gas di scarico del 15 per cento (% vol.).
 
 814.318.142.1
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 832
 
@@ -4880,7 +4882,7 @@ dell’allegato 5 cifra 41
 
 837
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Banchi di collaudo e gruppi elettrogeni d’emergenza
 
@@ -4943,7 +4945,7 @@ i gas di combustione valgono inoltre le disposizioni della cifra 81.
 
 62
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 85
 
@@ -5007,7 +5009,7 @@ delle aperture che servono all’aspirazione dei gas di scarico, è chiusa;
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 b.
 
@@ -5053,7 +5055,7 @@ chine di cantiere e ai cantieri edili.
 
 814.318.142.1
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 Allegato 370
 (art. 3 cpv. 2 lett. b)
@@ -5139,7 +5141,7 @@ f.
 
 23
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 gli impianti a combustione alimentati con legna, con una potenza termica
 pari o inferiore a 70 kW, se viene impiegata unicamente legna da ardere allo
@@ -5194,7 +5196,7 @@ devono superare i valori seguenti:
 
 66
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 814.318.142.1
 
@@ -5263,7 +5265,7 @@ termica pari o inferiore a 1 MW.
 
 413
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Particelle d’olio non completamente combuste
 
@@ -5370,7 +5372,7 @@ oltre
 
 814.318.142.1
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 Potenza termica
 
@@ -5433,9 +5435,9 @@ Carbone, mattonelle di carbone, coke
 – Grandezze di riferimento:
 i valori limite si riferiscono ad
 un tenore in ossigeno dei gas
-di scarico di
 %vol
 7
+di scarico di
 – Particelle solide in totale:
 mg/m3
 – dal 1° settembre 2007
@@ -5545,7 +5547,7 @@ a
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Potenza termica
 fino
@@ -5648,7 +5650,7 @@ all’incenerimento in tali impianti.
 
 814.318.142.1
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 2 Negli impianti con una potenza termica pari o inferiore a 40 kW che si caricano a
 
@@ -5829,7 +5831,7 @@ dispositivo di denitrificazione.
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 2 Sono salve le esigenze particolari secondo la cifra 523 relative ai nuovi impianti a
 combustione da caricare a mano.
@@ -5890,7 +5892,7 @@ a. negli impianti ai sensi dell’articolo 20 capoverso 1 lettere a–d:
 100 mg/m3
 120 mg/m3
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 814.318.142.1
 
@@ -5967,7 +5969,7 @@ può fissare valori limite meno severi, per le caldaie nelle quali la temperatur
 
 7
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Impianti a combustione alimentati con combustibili
 liquidi secondo l’allegato 5 cifra 13
@@ -6015,7 +6017,7 @@ Etot
 Etot ( 21  B2 )
 Etot ( 21  Bn )
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 814.318.142.1
 
@@ -6071,7 +6073,7 @@ G = 38 mg/m3, riferito ad un tenore di ossigeno dei gas di scarico del 3 per cen
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Allegato 472
 (art. 3 cpv. 2 lett. c)
@@ -6161,7 +6163,7 @@ normalizzazione (www.snv.ch), Bürglistrasse 29, 8400 Winterthur.
 
 814.318.142.1
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 Tipo d’impianto
 
@@ -6283,7 +6285,7 @@ normalizzazione (www.snv.ch), Bürglistrasse 29, 8400 Winterthur.
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 determinante
 
@@ -6371,7 +6373,7 @@ gas di scarico.
 
 78
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 3
 
@@ -6456,7 +6458,7 @@ fonte: http://www.unece.org/trans/doc/2008/wp29grpe/PMP-22-04e.pdf.
 814.318.142.1
 h.
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 limitare le emissioni secondarie di inquinanti per quanto possibile dal punto
 di vista tecnico e dell’esercizio, e sostenibile sotto il profilo economico.
@@ -6529,7 +6531,7 @@ Bürglistrasse 29, 8400 Winterthur.
 GU L 59 del 27.02.1998, pag. 1, modificata da ultimo dalla direttiva 2010/26/UE,
 GU L 86 del 01.04.2010, pag. 29.
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 814.318.142.1
 Allegato 579
@@ -6593,7 +6595,7 @@ vigore dal 15 lug. 2010 (RU 2010 2965).Vedi anche le disp. trans. della mod. del
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 2 Il tenore di sostanze nocive nel combustibile non deve superare i valori seguenti:
 
@@ -6668,7 +6670,7 @@ b.
 
 tutti gli altri materiali in legno, come:
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 1.
 2.
@@ -6743,7 +6745,7 @@ di 190 mg/kg.
 
 5
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Benzine
 
@@ -6900,7 +6902,7 @@ Altri monoalcoli ed eteri con punto di ebollizione non superiore a 210 °C.
 
 814.318.142.1
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 1bis Se la benzina per motori è miscelata con bioetanolo, fino al 30 settembre 2015 la
 tensione di vapore massima di 60,0 kPa di cui al capoverso 1 può essere superata
@@ -6997,7 +6999,7 @@ In deroga alla presente tabella, il numero di cetano per le qualità invernali d
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Allegato 680
 (art. 6 cpv. 3)
@@ -7059,7 +7061,7 @@ la temperatura dei gas di scarico è inferiore a 55 °C.
 Aggiornato giusta il n. II dell’O del 15 dic. 1997, in vigore dal 1° mar. 1998
 (RU 1998 223).
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 814.318.142.1
 
@@ -7132,7 +7134,7 @@ I
 I1
 f
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Simboli
 (m)
@@ -7219,7 +7221,7 @@ Sostanze secondo l’allegato 1 cifra 5:
 
 88
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 814.318.142.1
 
@@ -7264,9 +7266,9 @@ inferiore a 10 µm.
 
 90
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 814.318.142.1
 
@@ -7283,7 +7285,7 @@ H1 = altezza minima del camino in zona piana senza ostacoli (cifra 4)
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Allegato 781
 (art. 2 cpv. 5)
@@ -7316,19 +7318,27 @@ Diossido d’azoto (NO2)
 100 µg/m3
 80 µg/m3
 
-Monossido di carbonio (CO)
+Monossido di carbonio (CO)82
 
 Ozono (O3)
 
-8 mg/m3 a
+8 mg/m3
+
+Valore medio su 24 h; può
+essere superato al massimo
+una volta all’anno
 
 100 µg/m3
+
+98 % dei valori medi su ½ h
+di un mese  100 µg/m3
+Valore medio su 1 h; può
+essere superato al massimo
+una volta all’anno
+
 120 µg/m3
 
-Polvere in sospensione (PM10)b
-
-20 µg/m3
-50 ng/m3
+Polvere in sospensione (PM10)a
 
 Valore medio annuo
 (media aritmetica)
@@ -7337,14 +7347,10 @@ di un anno  100 µg/m3
 Valore medio su 24 h; può
 essere superato al massimo
 una volta all’anno
-Valore medio su 24 h; può
-essere superato al massimo
-una volta all’anno
-98 % dei valori medi su ½ h
-di un mese  100 µg/m3
-Valore medio su 1 h; può
-essere superato al massimo
-una volta all’anno
+
+20 µg/m3
+50 µg/m3
+
 Valore medio annuo
 (media aritmetica)
 Valore medio su 24 h;
@@ -7354,7 +7360,7 @@ una volta all’anno
 Piombo (Pb) nella polvere
 in sospensione (PM10)
 
-500 µg/m3
+500 ng /m3
 
 Valore medio annuo
 (media aritmetica)
@@ -7379,6 +7385,7 @@ di polvere
 100 µg/m2  giorno
 
 81
+82
 
 92
 
@@ -7386,11 +7393,12 @@ Valore medio annuo
 (media aritmetica)
 
 Aggiornato giusta il n. II dell’O del 15 dic. 1997, in vigore dal 1° mar. 1998
-(RU 1998 223).
+(RU 1998 223). Correzione del 4 feb. 2014 (RU 2014 403).
+RU 1988 1404
 
 814.318.142.1
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 Sostanza nociva
 
@@ -7429,15 +7437,14 @@ ng = nanogrammo;
 1 ng = 0,001 µg
 Il segno «» significa «inferiore o uguale».
 a
-RU 1988 1404
-b
-Sostanze finemente disperse in sospensione con una velocità di caduta inferiore a 10 cm/s.
+Sostanze finemente disperse in sospensione con un diametro aerodinamico inferiore a 10
+µm.
 
 93
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Indice
 Capitolo 1: Disposizioni generali
@@ -7479,7 +7486,7 @@ Misure contro le immissioni eccessive del traffico ..................... Art. 19
 
 94
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 814.318.142.1
 
@@ -7527,7 +7534,7 @@ Proposte dei Cantoni............................................................
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Capitolo 4: Disposizioni finali
 Sezione 1: Esecuzione
@@ -7564,7 +7571,7 @@ Disposizioni transitorie della modifica del 18 giugno
 
 96
 
-Inquinamento atmosferico
+Inquinamento atmosferico. O
 
 814.318.142.1
 
@@ -7587,4 +7594,4 @@ Valori limite d’immissione ...................................................
 
 98
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
