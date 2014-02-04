@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 15.03"
 title: "Règlement pour l’organisation du Conseil d’Etat de la République et canton de Genève"
 lang: "fr"
-version: "2013-02-27"
-source: "https://www.lexfind.ch/tolv/171793/fr"
+version: "2014-02-05"
+source: "https://www.lexfind.ch/tolv/171795/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31071"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ du 25 août 2005
 (Entrée en vigueur : 30 août 2005)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu les articles 101 à 129 de la constitution de la République et canton de Genève, du 24 mai 1847,
+vu les articles 101 à 114 de la constitution de la République et canton de Genève, du 14 octobre 2012; (4)
 vu notamment la loi sur l’exercice des compétences du Conseil d’Etat et l’organisation de l’administration, du 16 septembre 1993,
 arrête :
 
@@ -40,10 +40,10 @@ préalable de ladite divergence.
 
 Chapitre II Présidence
 Art. 4 Désignation
-1 Le Conseil d’Etat nomme chaque année, parmi ses membres et selon le principe du tournus, son président ou sa présidente et son vice-président ou sa vice-présidente en fonction
-de son ancienneté, chaque titulaire de la charge devant avoir siégé sous la présidence de son prédécesseur.
-2 Le président absent ou empêché est remplacé, avec toutes les attributions de la présidence, par le vice-président ou, à défaut, par le doyen de fonction des membres du Conseil
-d’Etat.
+1 Le Conseil d'Etat nomme parmi ses membres sa présidente ou son président pour la durée de la législature. La présidente ou le président dirige le département présidentiel. (4)
+2 Le Conseil d'Etat nomme chaque année parmi ses membres et selon le principe du tournus sa vice-présidente ou son vice-président en fonction de son ancienneté. (4)
+3 Le président absent ou empêché est remplacé, avec toutes les attributions de la présidence, par le vice-président ou, à défaut, par le doyen de fonction des membres du Conseil
+d’Etat.(4)
 Art. 5 Convocation du Conseil d’Etat
 1 Le président convoque le Conseil d’Etat en séance ordinaire aussi souvent que nécessaire, mais au moins une fois par semaine pendant l’année parlementaire.
 2 Il prépare chaque année le calendrier des séances ordinaires du Conseil d’Etat, avec l’assistance du chancelier d’Etat, au moment de son entrée en fonction. Le calendrier est arrêté
@@ -66,11 +66,10 @@ Art. 8 Droit d’évocation
 Le président peut demander en tout temps, à l’attention du collège gouvernemental, des éclaircissements aux membres du Conseil d’Etat et à l’administration sur des affaires
 déterminées et proposer au Conseil d’Etat les mesures qui lui paraissent opportunes.
 Art. 9 Pouvoir provisionnel
-1 Le président exerce en cas d’urgence ou de nécessité le pouvoir provisionnel qui lui est conféré par la Constitution, s’il n’est pas possible de tenir une séance extraordinaire du
-Conseil d’Etat.
+1 Le président exerce en cas d’urgence ou de nécessité le pouvoir provisionnel, s’il n’est pas possible de tenir une séance extraordinaire du Conseil d’Etat. (4)
 2 Il en réfère au Conseil d’Etat lors de sa plus proche séance.
-3 Lorsque l’objet pris par pouvoir provisionnel est soumis au Conseil d’Etat par le département dont le président du Conseil d’Etat a par ailleurs la charge, le pouvoir provisionnel est
-adopté par le vice-président, sur proposition du président. (2)
+3 Lorsque l’objet pris par pouvoir provisionnel est soumis au Conseil d’Etat par le département présidentiel, le pouvoir provisionnel est adopté par le vice‑président, sur proposition du
+président.(4)
 4 En cas d’absence du président, le vice-président ne peut faire usage du pouvoir provisionnel que pour les objets normalement soumis au Conseil d’Etat par un autre département que
 celui dont il a lui-même la charge. (2)
 Art. 9A (2) Cas d’application
@@ -90,11 +89,10 @@ f) l’adoption d’un règlement ou d’un projet de loi.
 Art. 10 Communication gouvernementale
 1 Le président veille à la cohérence de la politique de communication du Conseil d’Etat.
 2 Il exprime l’avis du conseil sur les affaires de grande importance, préside les points presse et les conférences de presse du Conseil d’Etat.
-Art. 11 Surveillance de la chancellerie d’Etat
-Le président exerce la surveillance sur la chancellerie d’Etat.
+Art. 11(4)
 Art. 12 Surveillance de l’administration cantonale
-
 Le président veille à ce que le Conseil d’Etat organise et exerce efficacement la surveillance de l’administration cantonale.
+
 Art. 13 Signature
 Le président signe avec le chancelier les expéditions faites au nom du Conseil d’Etat, soit les lettres du Conseil d’Etat et les communications destinées au Grand Conseil, tels les
 projets de loi et les rapports du Conseil d’Etat.
@@ -110,11 +108,11 @@ Le chancelier d’Etat est nommé par le Conseil d’Etat lors de sa séance d�
 Art. 17 Serment
 A son entrée en fonctions, le chancelier d’Etat prête au Conseil d’Etat le serment suivant :
 Je jure ou je promets solennellement :
-d’être fidèle à la République et canton de Genève ;
-de remplir avec dévouement les devoirs des fonctions auxquelles je suis appelé ;
-de me conformer scrupuleusement à ce qu’exigent les lois et règlements qui les concernent ;
+d’être fidèle à la République et canton de Genève;
+de remplir avec dévouement les devoirs des fonctions auxquelles je suis appelé;
+de me conformer scrupuleusement à ce qu’exigent les lois et règlements qui les concernent;
 de suivre exactement les prescriptions relatives à mon office qui me seront transmises par le Conseil d’Etat et, en général, d’apporter à l’exécution des travaux qui me seront
-confiés, fidélité, zèle et exactitude ;
+confiés, fidélité, zèle et exactitude;
 enfin, d’observer une sage et prudente discrétion relativement aux délibérations du Conseil d’Etat.
 Art. 18 Secrétariat du Conseil d’Etat
 1 Le chancelier d’Etat assiste le Conseil d’Etat dans l’exercice de ses fonctions exécutives et assure son secrétariat.
@@ -126,21 +124,22 @@ mesures arrêtées, en tant que cette exécution ne concerne pas directement un 
 6 Il a la garde des sceaux authentifiant les actes du Conseil d’Etat.
 7 Il veille au respect du protocole.
 Art. 19 Autres attributions
-1 Le chancelier d’Etat dirige la chancellerie d’Etat, qui est placée sous la surveillance du président ou de la présidente du Conseil d’Etat.
+1 Le chancelier d’Etat dirige la chancellerie d’Etat, qui est placée sous l’autorité du département présidentiel, dont elle assure le secrétariat général. (4)
 2 Il assure et coordonne l’information du collège gouvernemental, de l’administration et du public, suivant les instructions du Conseil d’Etat.
 3 Il veille à ce que les bureaux de la chancellerie d’Etat soient toujours accessibles aux membres du conseil et pourvoit à la communication de tous les documents, de toutes les pièces
 et de tous les éclaircissements à sa disposition qu’ils peuvent requérir.
-4 Il veille à ce que le Conseil d’Etat nouvellement élu et non encore en fonction, dispose de toutes les facilités pour s’organiser et préparer le discours de Saint-Pierre.
+4 Il veille à ce que le Conseil d’Etat nouvellement élu et non encore en fonction dispose de toutes les facilités pour s’organiser et préparer le discours de Saint-Pierre.
 5 Il préside le collège des secrétaires généraux.
 6 Il exécute en outre toutes les autres missions qui lui sont confiées par le Conseil d’Etat.
+
 Chapitre IV Mode de procéder du Conseil d’Etat
 Art. 20 Séances et quorum
 1 Les membres du conseil sont tenus à participer à toutes les séances, sauf en cas d’empêchement majeur. En cas d’absence prévisible, le président doit en être informé en temps
 utile.
-2 Le Conseil d’Etat ne peut délibérer que lorsque trois membres au moins, et le président ou son suppléant sont présents à la séance. Sont réservés les cas de maladie, de récusation
-ou d’absence du canton.
+2 Le Conseil d’Etat ne peut délibérer que lorsque 3 membres au moins, et le président ou son suppléant sont présents à la séance. Sont réservés les cas de maladie, de récusation ou
+d’absence du canton.
 3 Le chancelier d’Etat assiste aux délibérations du Conseil d’Etat avec voix consultative.
-4 Le secrétaire général de la chancellerie d’Etat assiste le chancelier d’Etat dans la tenue du procès-verbal des séances ; il le supplée en cas d’absence ou d’empêchement.
+4 Le vice-chancelier assiste le chancelier d’Etat dans la tenue du procès‑verbal des séances; il le supplée en cas d’absence ou d’empêchement. (4)
 5 Des agents de la fonction publique et des experts peuvent être auditionnés en tant que de besoin.
 Art. 21 Récusation
 1 Dans le cas où l’un des conseillers d’Etat ou le chancelier d’Etat est sujet à récusation, le conseil statue.
@@ -166,7 +165,7 @@ d'Etat, sur requête du département rapporteur.
 7.3 Réponses aux objets parlementaires et rapports divers, soit toute réponse du Conseil d'Etat à un objet parlementaire et tout rapport divers destinés à être portés à l'ordre
 du jour du Grand Conseil.
 8 Politiques générales, soit tout sujet de nature politique ou d'intérêt général, sur lequel le Conseil d'Etat entend avoir un échange préalable à la prise de décision.
-9 Affaires protocolaires, soit examen des sollicitations et désignation des représentations du Conseil d'Etat.
+9 Affaires protocolaires et agenda, soit examen des agendas et des sollicitations et désignation des représentations du Conseil d'Etat. (4)
 10 Point de presse, soit l'approbation du contenu et des modalités de la communication gouvernementale en lien avec l'ordre du jour.
 2 En tout temps, un membre du Conseil d’Etat peut demander le renvoi ou le retrait d'un objet inscrit à l'ordre du jour d'une séance ordinaire.
 3 Les modalités de préparation des affaires portées à l'ordre du jour et les délais d'inscription sont fixés par extrait de procès-verbal.
@@ -185,7 +184,7 @@ Art. 26 Procédure de vote
 1 En règle générale, le conseil statue par consensus.
 2 En cas de divergences non conciliées, le président fait procéder au vote.
 3 Les décisions sont prises à la majorité simple.
-4 Le vote se fait par main levée pour et contre ; il porte en principe d’abord sur l’entrée en matière, puis sur les amendements et sur l’objet mis en délibération.
+4 Le vote se fait par main levée pour et contre; il porte en principe d’abord sur l’entrée en matière, puis sur les amendements et sur l’objet mis en délibération.
 5 En cas d’égalité des votes, le président dispose d’une voix décisive.
 6 Le résultat du vote est consigné au procès verbal.
 Art. 27 Désignation de départements rapporteurs ou co-rapporteur
@@ -211,7 +210,7 @@ Chapitre V Délégations du Conseil d’Etat
 Art. 31 Compétence et composition
 1 Le Conseil d’Etat peut constituer parmi ses membres des délégations chargées, à titre permanent ou temporaire, de l’examen ou du suivi d’affaires de grande importance et de lui
 soumettre des propositions.
-2 Elles ne peuvent en règle générale compter plus de trois membres.
+2 Elles ne peuvent en règle générale compter plus de 3 membres.
 3 Exceptionnellement, elles peuvent être habilitées par le conseil à prendre des décisions. Dans ce cas, tout membre d’une délégation peut demander que celles-ci soient soumises à
 l’approbation du Conseil d’Etat.
 4 Elles sont assistées par des collaborateurs et collaboratrices de l’administration.
@@ -220,7 +219,7 @@ l’approbation du Conseil d’Etat.
 
 Chapitre VI Collège des secrétaires généraux
 Art. 32 Collège des secrétaires généraux
-1 Le collège des secrétaires généraux est composé des secrétaires généraux des départements et de la chancellerie, ainsi que du chancelier d’Etat.
+1 Le collège des secrétaires généraux est composé des secrétaires généraux des départements et du vice-chancelier, ainsi que du chancelier d’Etat. (4)
 2 En fonction des objets traités, d’autres participants peuvent être invités à assister aux séances du collège, tels le sautier du Grand Conseil, le secrétaire général du pouvoir judiciaire
 et le chargé de mission ayant rang de secrétaire général.
 3 Le directeur général de l’office du personnel de l’Etat participe aux séances du collège.
@@ -231,17 +230,17 @@ cantonale.
 2 Il est chargé de préparer les dossiers du Conseil d’Etat, afin de faciliter la prise de décision de ce dernier quant aux objets portés à l’ordre du jour de ses séances.
 3 Il prend en outre les décisions administratives dont la compétence lui est confiée par délégation du Conseil d’Etat.
 
-Chapitre VII Conseil d’Etat élu et installation
-du nouveau Conseil d’Etat
+Chapitre VII Conseil d’Etat élu et installation du nouveau Conseil d’Etat
 Art. 34 Organisation du Conseil d’Etat élu
 1 Les membres du Conseil d’Etat élu se réunissent à bref délai sous la présidence du doyen de fonction.
 2 Ils organisent la répartition des départements et des suppléances.
 3 Ils se déterminent sur la désignation du chancelier d’Etat.
 4 Ils préparent les orientations de l’action gouvernementale de la nouvelle législature (discours de Saint-Pierre).
 5 La chancellerie d’Etat assiste le Conseil d’Etat nouvellement élu et non encore en fonction, afin qu’il dispose de toutes les facilités pour s’organiser.
-Art. 35 Séance d’installation du nouveau Conseil d’Etat
-1 Immédiatement après avoir prêté serment à la cathédrale de Saint-Pierre, le Conseil d’Etat se rend solennellement dans la salle de ses séances à l’Hôtel de Ville.
-2 Il reçoit le serment du chancelier d’Etat et arrête les décisions prises par le Conseil d’Etat élu.
+Art. 35(4) Séance d’installation du nouveau Conseil d’Etat
+1 Après la prestation de serment à la cathédrale de Saint-Pierre, la séance d'installation du nouveau Conseil d'Etat a lieu au plus tôt le 1 er juin, dans la salle de ses séances à l’Hôtel de
+Ville.
+2 Lors de sa séance d'installation, le nouveau Conseil d'Etat reçoit le serment du chancelier d’Etat et arrête les décisions prises par le Conseil d’Etat élu.
 
 Chapitre VIII(3) Traités internationaux et conventions
 Art. 36(3) Approbation par le Conseil d'Etat
@@ -312,12 +311,18 @@ Entrée en vigueur
 30.06.2010
 24.11.2010
 20.02.2013
+29.01.2014
 
 08.07.2010
 02.12.2010
 27.02.2013
+05.02.2014
 
 Modifications :
 1. n.t. : 22
 2. n. : 9/3, 9/4, 9A
 3. n. : (d. : chap. VIII >> chap. IX) chap. VIII, ( d. : 36 >> 41) 36, ( d. : 37 >> 42) 37, 38, 39, 40
+4. n. : (d. : 4/2 >> 4/3) 4/2;
+n.t. : 1°cons., 4/1, 9/1, 9/3, 19/1, 20/4,
+22/1 ch. 9, 32/1, 35;
+a. : 11
