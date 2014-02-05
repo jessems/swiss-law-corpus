@@ -4,8 +4,8 @@ sr: "0.232.142.202"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/252"
 title: "Übereinkommen vom 17. Oktober 2000 über die Anwendung des Artikels 65 des Übereinkommens über die Erteilung europäischer Patente (Sprachenübereinkommen)"
 lang: "de"
-version: "2011-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/252/20110623/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-252-20110623-de-pdf-a.pdf"
+version: "2014-02-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/252/20140206/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-252-20140206-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 16. Dezember 20051
 Schweizerische Ratifikationsurkunde hinterlegt am 12. Juni 2006
 Inkrafttreten für die Schweiz am 1. Mai 2008
 
-(Stand am 23. Juni 2011)
+(Stand am 6. Februar 2014)
 
 Präambel
 Die Vertragsstaaten dieses Übereinkommens,
@@ -183,7 +183,7 @@ Geschehen zu London am 17. Oktober 2000 in einer Urschrift in deutscher, englisc
 ist.
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 23. Juni 20114
+Geltungsbereich am 6. Februar 20144
 Vertragsstaaten
 
 Ratifikation
@@ -191,15 +191,19 @@ Beitritt (B)
 
 Inkrafttreten
 
+Albanien
 Dänemark
 Deutschland
+Finnland
 Frankreich
+Irland
 Island
 Kroatien
 Lettland
 Liechtenstein
 Litauen
 Luxemburg
+Mazedonien
 Monaco
 Niederlande
 Schweden
@@ -208,12 +212,17 @@ Slowenien
 Ungarn
 Vereinigtes Königreich
 
+31. Mai
+2013 B
 18. Januar
 2008
 19. Februar
 2004
+25. Juli
+2011 B
 29. Januar
 2008
+25. November 2013 B
 31. August
 2004 B
 31. Oktober
@@ -224,6 +233,8 @@ Vereinigtes Königreich
 22. Januar
 2009 B
 18. September 2007
+20. Oktober
+2011 B
 12. November 2003
 5. Oktober
 2006
@@ -236,43 +247,47 @@ Vereinigtes Königreich
 15. August
 2005
 
+1. September 2013
 1. Mai
-1. Mai
-1. Mai
-1. Mai
-1. Mai
-1. Mai
-1. Mai
-1. Mai
-1. Mai
-1. Mai
-1. Mai
-1. Mai
-1. Mai
-1. Mai
-1. Januar
-1. Mai
-
-4
-
-4
-
 2008
+1. Mai
 2008
+1. November 2011
+1. Mai
 2008
+1. März
+2014
+1. Mai
 2008
+1. Mai
 2008
+1. Mai
 2008
+1. Mai
 2008
+1. Mai
 2009
+1. Mai
 2008
+1. Februar
+2012
+1. Mai
 2008
+1. Mai
 2008
+1. Mai
 2008
+1. Mai
 2008
+1. Mai
 2008
+1. Januar
 2011
+1. Mai
 2008
 
-AS 2008 1744 und 2011 3301. Eine aktualisierte Fassung des Geltungsbereiches findet
-sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+4
+
+4
+
+AS 2008 1744, 2011 3301 und 2014 485. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
