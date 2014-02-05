@@ -4,8 +4,8 @@ sr: "0.232.142.202"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/252"
 title: "Accord du 17 octobre 2000 sur l'application de l'article 65 de la Convention sur la délivrance de brevets européens (Accord sur les langues)"
 lang: "fr"
-version: "2011-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/252/20110623/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-252-20110623-fr-pdf-a.pdf"
+version: "2014-02-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/252/20140206/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-252-20140206-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,9 +22,9 @@ Approuvé par l’Assemblée fédérale le 16 décembre 20051
 Instrument de ratification déposé par la Suisse le 12 juin 2006
 Entré en vigueur pour la Suisse le 1er mai 2008
 
-(Etat le 23
+(Etat le 6
 
-juin 2011)
+février 2014)
 
 Préambule
 Les Etats parties au présent Accord;
@@ -121,7 +121,7 @@ nombre de brevets européens a pris effet en 1999.
 
 2
 
-Accord sur les langues
+Ac. sur les langues
 
 0.232.142.202
 
@@ -193,22 +193,32 @@ pleins pouvoirs, reconnus en bonne et due forme, ont signé le présent Accord.
 Fait à Londres le dix-sept octobre deux mille en un exemplaire original, en allemand, anglais et français, tous les textes faisant également foi.
 (Suivent les signatures)
 
-Champ d’application le 23 juin 20114
+4
+
+0.232.142.202
+
+Ac. sur les langues
+
+Champ d’application le 6 février 20144
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Albanie
 Allemagne
 Croatie
 Danemark
+Finlande
 France
 Hongrie
+Irlande
 Islande
 Lettonie
 Liechtenstein
 Lituanie
 Luxembourg
+Macédoine
 Monaco
 Pays-Bas
 Royaume-Uni
@@ -216,16 +226,20 @@ Slovénie
 Suède
 Suisse
 
+31 mai
 19 février
 31 octobre
 18 janvier
+25 juillet
 29 janvier
 28 septembre
+25 novembre
 31 août
 5 avril
 23 novembre
 22 janvier
 18 septembre
+20 octobre
 12 novembre
 5 octobre
 15 août
@@ -235,20 +249,22 @@ Suisse
 
 4
 
-4
-
 Entrée en vigueur
 
+2013 A
 2004
 2007 A
 2008
+2011 A
 2008
 2010 A
+2013 A
 2004 A
 2005 A
 2006
 2009 A
 2007
+2011 A
 2003
 2006
 2005
@@ -256,16 +272,20 @@ Entrée en vigueur
 2008
 2006
 
+1er septembre
 1er mai
 1er mai
 1er mai
+1er novembre
 1er mai
 1er janvier
+1er mars
 1er mai
 1er mai
 1er mai
 1er mai
 1er mai
+1er février
 1er mai
 1er mai
 1er mai
@@ -273,16 +293,20 @@ Entrée en vigueur
 1er mai
 1er mai
 
-2008
+2013
 2008
 2008
 2008
 2011
 2008
+2011
+2014
+2008
 2008
 2008
 2009
 2008
+2012
 2008
 2008
 2008
@@ -290,6 +314,14 @@ Entrée en vigueur
 2008
 2008
 
-RO 2008 1744 et 2011 3301.
+RO 2008 1744, 2011 3301, 2014 485.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
+
+5
+
+0.232.142.202
+
+6
+
+Propriété industrielle
