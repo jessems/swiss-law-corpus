@@ -4,8 +4,8 @@ sr: "0.232.142.202"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/252"
 title: "Accordo del 17 ottobre 2000 relativo all'applicazione dell'articolo 65 della Convenzione sul brevetto europeo (Accordo sulle lingue)"
 lang: "it"
-version: "2011-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/252/20110623/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-252-20110623-it-pdf-a.pdf"
+version: "2014-02-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/252/20140206/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-252-20140206-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 16 dicembre 20052
 Ratificato con strumenti depositati dalla Svizzera il 12 giugno 2006
 Entrato in vigore per la Svizzera il 1° maggio 2008
 
-(Stato 23 giugno 2011)
+(Stato 6 febbraio 2014)
 
 Preambolo
 Gli Stati contraenti del presente Accordo,
@@ -121,9 +121,9 @@ deposito dell’ultimo strumento di ratifica o di adesione di otto Stati contrae
 
 2
 
-Accordo sulle lingue
-
 0.232.142.202
+
+Acc. sulle lingue
 
 Convenzione sul brevetto europeo, ivi compresi i tre Stati in cui nel 1999 ha prodotto effetto il maggior numero di brevetti europei.
 (2) Ogni ratifica o adesione successiva all’entrata in vigore del presente Accordo
@@ -199,23 +199,27 @@ inglese e francese, i tre testi facenti ugualmente fede.
 
 0.232.142.202
 
-Accordo sulle lingue
+Acc. sulle lingue
 
-Campo d’applicazione il 23 giugno 20115
+Campo d’applicazione il 6 febbraio 20145
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Albania
 Croazia
 Danimarca
+Finlandia
 Francia
 Germania
+Irlanda
 Islanda
 Lettonia
 Liechtenstein
 Lituania
 Lussemburgo
+Macedonia
 Monaco
 Paesi Bassi
 Regno Unito
@@ -224,15 +228,19 @@ Svezia
 Svizzera
 Ungheria
 
+31 maggio
 31 ottobre
 18 gennaio
+25 luglio
 29 gennaio
 19 febbraio
+25 novembre
 31 agosto
 5 aprile
 23 novembre
 22 gennaio
 18 settembre
+20 ottobre
 12 novembre
 5 ottobre
 15 agosto
@@ -245,15 +253,19 @@ Ungheria
 
 Entrata in vigore
 
+2013 A
 2007 A
 2008
+2011 A
 2008
 2004
+2013 A
 2004 A
 2005 A
 2006
 2009 A
 2007
+2011 A
 2003
 2006
 2005
@@ -262,43 +274,46 @@ Entrata in vigore
 2006
 2010 A
 
+1° settembre 2013
 1° maggio
-1° maggio
-1° maggio
-1° maggio
-1° maggio
-1° maggio
-1° maggio
-1° maggio
-1° maggio
-1° maggio
-1° maggio
-1° maggio
-1° maggio
-1° maggio
-1° maggio
-1° gennaio
-
 2008
+1° maggio
 2008
+1° novembre 2011
+1° maggio
 2008
+1° maggio
 2008
+1° marzo
+2014
+1° maggio
 2008
+1° maggio
 2008
+1° maggio
 2008
+1° maggio
 2009
+1° maggio
 2008
+1° febbraio 2012
+1° maggio
 2008
+1° maggio
 2008
+1° maggio
 2008
+1° maggio
 2008
+1° maggio
 2008
+1° maggio
 2008
-2011
+1° gennaio 2011
 
-RU 2008 1744 e 2011 3301.
+RU 2008 1741, 2011 3301 e 2014 485.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 5
 
