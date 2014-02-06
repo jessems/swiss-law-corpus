@@ -4,8 +4,8 @@ sr: "0.231.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2659_2659_2659"
 title: "Convention de Berne pour la protection des œuvres littéraires et artistiques, révisée à Paris le 24 juillet 1971 (avec annexe)"
 lang: "fr"
-version: "2009-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2659_2659_2659/20090401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2659_2659_2659-20090401-fr-pdf-a.pdf"
+version: "2014-02-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2659_2659_2659/20140207/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2659_2659_2659-20140207-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 4 juin 19921
 Instrument de ratification déposé par la Suisse le 25 juin 1993
 Entrée en vigueur pour la Suisse le 25 septembre 1993
 
-(Etat le 1er avril 2009)
+(Etat le 7 février 2014)
 
 Les pays de l’Union,
 également animés du désir de protéger d’une manière aussi efficace et aussi uniforme que possible les droits des auteurs sur leurs œuvres littéraires et artistiques,
@@ -90,7 +90,7 @@ visées à l’art. 11bis.1) de la présente Convention, lorsqu’une telle util
 
 2
 
-Convention de Berne révisée à Paris
+Protection des œuvres littéraires et artistiques. Conv. de Berne de 1971
 
 0.231.15
 
@@ -188,7 +188,7 @@ des droits des auteurs, le notifieront au Directeur général de l’Organisatio
 
 4
 
-Convention de Berne révisée à Paris
+Protection des œuvres littéraires et artistiques. Conv. de Berne de 1971
 
 0.231.15
 
@@ -270,7 +270,7 @@ sens de la présente Convention.
 
 RS 0.231.12
 
-Convention de Berne révisée à Paris
+Protection des œuvres littéraires et artistiques. Conv. de Berne de 1971
 
 0.231.15
 
@@ -345,7 +345,7 @@ qu’un effet strictement limité au pays qui les aurait établies et ne pourron
 
 8
 
-Convention de Berne révisée à Paris
+Protection des œuvres littéraires et artistiques. Conv. de Berne de 1971
 
 0.231.15
 
@@ -446,7 +446,7 @@ usitée.
 
 10
 
-Convention de Berne révisée à Paris
+Protection des œuvres littéraires et artistiques. Conv. de Berne de 1971
 
 0.231.15
 
@@ -543,7 +543,7 @@ pays de l’Union qui ne sont pas liés par les Art. 22 à 26;
 
 RS 0.230
 
-Convention de Berne révisée à Paris
+Protection des œuvres littéraires et artistiques. Conv. de Berne de 1971
 
 0.231.15
 
@@ -673,7 +673,7 @@ L’Assemblée réglemente les modalités de l’élection et de la réélection
 
 14
 
-Convention de Berne révisée à Paris
+Protection des œuvres littéraires et artistiques. Conv. de Berne de 1971
 
 0.231.15
 
@@ -805,7 +805,7 @@ les budgets des autres Unions administrées par l’Organisation.
 
 16
 
-Convention de Berne révisée à Paris
+Protection des œuvres littéraires et artistiques. Conv. de Berne de 1971
 
 0.231.15
 
@@ -939,7 +939,7 @@ sont membres de l’Assemblée au moment où la modification entre en vigueur ou
 
 18
 
-Convention de Berne révisée à Paris
+Protection des œuvres littéraires et artistiques. Conv. de Berne de 1971
 
 0.231.15
 
@@ -1055,7 +1055,7 @@ limitation prévue par l’art. 28.1)b)i) dudit Acte.
 RS 0.231.13
 RS 0.230
 
-Convention de Berne révisée à Paris
+Protection des œuvres littéraires et artistiques. Conv. de Berne de 1971
 
 0.231.15
 
@@ -1172,7 +1172,7 @@ ratifier.
 [RO 10 202, 16 586; RS 11 879 893]
 RS 0.231.12/.14
 
-Convention de Berne révisée à Paris
+Protection des œuvres littéraires et artistiques. Conv. de Berne de 1971
 
 0.231.15
 
@@ -1248,7 +1248,7 @@ droits, obligations et biens du Bureau de l’Union sont dévolus au Bureau inte
 
 24
 
-Convention de Berne révisée à Paris
+Protection des œuvres littéraires et artistiques. Conv. de Berne de 1971
 
 0.231.15
 Annexe
@@ -1368,7 +1368,7 @@ année,
 
 26
 
-Convention de Berne révisée à Paris
+Protection des œuvres littéraires et artistiques. Conv. de Berne de 1971
 
 i)
 ii)
@@ -1468,7 +1468,7 @@ pendant une durée de six mois, dans le pays concerné pour répondre aux
 besoins soit du grand public, soit de l’enseignement scolaire et universitaire,
 à un prix comparable à celui qui est demandé dans ledit pays pour des œuvres analogues.
 
-Convention de Berne révisée à Paris
+Protection des œuvres littéraires et artistiques. Conv. de Berne de 1971
 
 0.231.15
 
@@ -1587,7 +1587,7 @@ ou de la recherche;
 
 30
 
-Convention de Berne révisée à Paris
+Protection des œuvres littéraires et artistiques. Conv. de Berne de 1971
 
 0.231.15
 
@@ -1677,11 +1677,11 @@ Fait à Paris, le 24 juillet 1971.
 
 32
 
+Protection des œuvres littéraires et artistiques. Conv. de Berne de 1971
+
 0.231.15
 
-Convention de Berne révisée à Paris
-
-Champ d’application le 1er avril 200914
+Champ d’application le 7 février 201414
 Etats parties
 
 Ratification
@@ -1888,8 +1888,9 @@ Entrée en vigueur
 1997
 1999
 
+RO 2004 1291, 2006 757, 2009 2497, 2014 483.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 33
 
@@ -2133,9 +2134,9 @@ Entrée en vigueur
 1984b
 1997
 
-0.231.15
+Protection des œuvres littéraires et artistiques. Conv. de Berne de 1971
 
-Convention de Berne révisée à Paris
+0.231.15
 
 Etats parties
 
@@ -2160,6 +2161,7 @@ Jordanie*
 Kazakhstan
 Kenya
 Kirghizistan
+Laos
 Lesotho*
 Lettonie
 Libéria*
@@ -2181,6 +2183,7 @@ Moldova
 Monaco
 Mongolie*
 Monténégro
+Mozambique
 Namibie
 Népal
 Nicaragua
@@ -2196,6 +2199,7 @@ Norvège*
 12 janvier
 11 mars
 8 avril
+14 décembre
 27 juin
 11 mai
 8 décembre
@@ -2216,7 +2220,8 @@ Norvège*
 1er août
 5 août
 12 décembre
-14 juin
+4 décembre
+22 août
 21 septembre
 11 octobre
 23 mai
@@ -2232,6 +2237,7 @@ Norvège*
 1999 A
 1993 A
 1999 A
+2011 A
 1989 A
 1995 A
 1988 A
@@ -2252,7 +2258,8 @@ Norvège*
 1995 A
 1974
 1997 A
-2001
+2006 S
+2013 A
 1993 A
 2005 A
 2000 A
@@ -2263,17 +2270,14 @@ Norvège*
 Oman*
 Ouzbékistan*
 Panama
-Paraguay
 
 14 avril
 19 janvier
 8 mars
-9 septembre
 
 1999 A
 2005 A
 1996 A
-1991 A
 
 2 mars
 28 décembre
@@ -2286,6 +2290,7 @@ Paraguay
 12 avril
 11 juin
 8 juillet
+14 mars
 28 septembre
 11 août
 8 mars
@@ -2307,6 +2312,7 @@ Paraguay
 23 novembre
 12 mars
 3 juin
+22 novembre
 24 décembre
 11 janvier
 23 août
@@ -2317,7 +2323,6 @@ Paraguay
 14 juillet
 19 avril
 8 juin
-2 janvier
 
 2005
 1984a
@@ -2330,6 +2335,7 @@ Paraguay
 1999
 1993
 1999
+2012
 1989
 1995
 1989
@@ -2351,6 +2357,7 @@ Paraguay
 1974
 1998
 2006
+2013
 1993
 2006
 2000
@@ -2361,8 +2368,6 @@ Paraguay
 1999
 2005
 1996
-1992
-
 35
 
 0.231.15
@@ -2376,18 +2381,48 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Entrée en vigueur
+
+Paraguay
 Pays-Bas*
 
+9 septembre 1991 A
 9 octobre
-
 1974
 
+Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Pérou
 Philippines*
 
+9 octobre
+9 octobre
+
+1974
+1974
+
+2 janvier
+10 janvier
+30 janvier
+1er janvier
+1er janvier
+
+1992
+1975a
+1986b
+1975a
+1975a
+
+9 octobre
+9 octobre
 20 mai
 14 avril
 
+1974
+1974
 1988 A
 1980 A
 
@@ -2478,7 +2513,6 @@ Swaziland
 Syrie*
 Tadjikistan
 Tanzanie*
-Thaïlande*
 
 25 juin
 16 novembre
@@ -2486,7 +2520,6 @@ Thaïlande*
 11 mars
 9 décembre
 25 avril
-29 septembre
 
 1993
 1976 A
@@ -2494,26 +2527,9 @@ Thaïlande*
 2004 A
 1999 A
 1994 A
-1980 A
 
-Togo
-Tonga
-Trinité-et-Tobago
-
-28 janvier
-14 mars
-16 mai
-
-1975 A
-2001 A
-1988 A
-
-36
-
-Entrée en vigueur
-
-10 janvier
-30 janvier
+1er janvier
+1er janvier
 20 août
 16 juillet
 18 juin
@@ -2550,14 +2566,9 @@ Entrée en vigueur
 11 juin
 9 mars
 25 juillet
-29 décembre
-2 septembre
-30 avril
-14 juin
-16 août
 
 1975a
-1986b
+1975a
 1988
 1980a
 1997b
@@ -2594,15 +2605,12 @@ Entrée en vigueur
 2004
 2000
 1994
-1980a
-1995b
-1975
-2001
-1988
+
+36
+
+Protection des œuvres littéraires et artistiques. Conv. de Berne de 1971
 
 0.231.15
-
-Convention de Berne révisée à Paris
 
 Etats parties
 
@@ -2611,25 +2619,55 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Entrée en vigueur
+
+Thaïlande*
+
+29 septembre 1980 A
+
+Togo
+Tonga
+Trinité-et-Tobago
 Tunisie*
 Turquie*
 Ukraine
 Uruguay
+Vanuatu
 Venezuela*
 Vietnam*
 Yémen*
 Zambie
 Zimbabwe
 
+28 janvier
+14 mars
+16 mai
 14 mai
 1er octobre
 25 juillet
 21 septembre
+27 septembre
 20 septembre
 26 juin
 14 avril
 13 septembre
 29 septembre
+
+29 décembre
+2 septembre
+30 avril
+14 juin
+16 août
+16 août
+1er janvier
+25 octobre
+28 décembre
+27 décembre
+30 décembre
+26 octobre
+14 juillet
+2 janvier
+30 décembre
 
 *
 **
@@ -2637,32 +2675,30 @@ Zimbabwe
 a
 b
 
-Entrée en vigueur
-
+1975 A
+2001 A
+1988 A
 1975
 1995 A
 1995 A
 1979
+2012 A
 1982 A
 2004 A
 2008 A
 1991 A
 1981 A
 
-16 août
-1er janvier
-25 octobre
-28 décembre
-30 décembre
-26 octobre
-14 juillet
-2 janvier
-30 décembre
-
+1980a
+1995b
+1975
+2001
+1988
 1975
 1996
 1995
 1979
+2012
 1982
 2004
 2008
@@ -2672,10 +2708,10 @@ Entrée en vigueur
 Réserves et déclarations.
 Objections.
 Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
-et en anglais pourront être consultés à l’adresse du site Internet de l’Organisation
+et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation
 mondiale de la propriété intellectuelle:
-http://www.wipo.int/treaties/fr ou obtenus à la Direction du droit international public
-(DDIP), Section des traités internationaux, 3003 Berne.
+www.wipo.int/treaties/fr ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
 La ratification ou l’adhésion est applicable aux art. 22 à 38.
 La ratification ou l’adhésion est applicable aux art. 1 à 21.
 
