@@ -4,8 +4,8 @@ sr: "0.231.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2659_2659_2659"
 title: "Berner Übereinkunft zum Schutze von Werken der Literatur und Kunst, revidiert in Paris am 24. Juli 1971 (mit Anhang)"
 lang: "de"
-version: "2009-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2659_2659_2659/20090401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2659_2659_2659-20090401-de-pdf-a.pdf"
+version: "2014-02-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2659_2659_2659/20140207/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2659_2659_2659-20140207-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 4. Juni 19921
 Schweizerische Ratifikationsurkunde hinterlegt am 25. Juni 1993
 In Kraft getreten für die Schweiz am 25. September 1993
 
-(Stand am 1. April 2009)
+(Stand am 7. Februar 2014)
 
 Die Verbandsländer,
 gleichermassen von dem Wunsch geleitet, die Rechte der Urheber an ihren Werken
@@ -93,7 +93,7 @@ und 2) genannten Werke in Sammlungen zu vereinigen.
 
 2
 
-Schutz von Werken der Literatur und Kunst. Berner Übereink., revidiert in Paris
+Schutz von Werken der Literatur und Kunst. Berner Übereink. von 1971
 
 0.231.15
 
@@ -185,7 +185,7 @@ schriftliche Erklärung; darin sind die Länder, denen gegenüber der Schutz ein
 
 4
 
-Schutz von Werken der Literatur und Kunst. Berner Übereink., revidiert in Paris
+Schutz von Werken der Literatur und Kunst. Berner Übereink. von 1971
 
 0.231.15
 
@@ -272,7 +272,7 @@ dieser Übereinkunft.
 
 SR 0.231.12
 
-Schutz von Werken der Literatur und Kunst. Berner Übereink., revidiert in Paris
+Schutz von Werken der Literatur und Kunst. Berner Übereink. von 1971
 
 0.231.15
 
@@ -370,7 +370,7 @@ Recht, Bearbeitungen, Arrangements und andere Umarbeitungen ihrer Werke zu
 erlauben.
 8
 
-Schutz von Werken der Literatur und Kunst. Berner Übereink., revidiert in Paris
+Schutz von Werken der Literatur und Kunst. Berner Übereink. von 1971
 
 0.231.15
 
@@ -469,7 +469,7 @@ Schutz beansprucht wird.
 
 10
 
-Schutz von Werken der Literatur und Kunst. Berner Übereink., revidiert in Paris
+Schutz von Werken der Literatur und Kunst. Berner Übereink. von 1971
 
 0.231.15
 
@@ -558,7 +558,7 @@ entsandt hat.
 
 12
 
-Schutz von Werken der Literatur und Kunst. Berner Übereink., revidiert in Paris
+Schutz von Werken der Literatur und Kunst. Berner Übereink. von 1971
 
 0.231.15
 
@@ -675,7 +675,7 @@ entsandt hat.
 
 14
 
-Schutz von Werken der Literatur und Kunst. Berner Übereink., revidiert in Paris
+Schutz von Werken der Literatur und Kunst. Berner Übereink. von 1971
 
 0.231.15
 
@@ -798,7 +798,7 @@ vor.
 
 SR 0.232.01/.04
 
-Schutz von Werken der Literatur und Kunst. Berner Übereink., revidiert in Paris
+Schutz von Werken der Literatur und Kunst. Berner Übereink. von 1971
 
 0.231.15
 
@@ -936,7 +936,7 @@ Jahres wirksam, in dem sie notifiziert worden ist.
 
 18
 
-Schutz von Werken der Literatur und Kunst. Berner Übereink., revidiert in Paris
+Schutz von Werken der Literatur und Kunst. Berner Übereink. von 1971
 
 0.231.15
 
@@ -1036,7 +1036,7 @@ Beitrittsurkunden werden beim Generaldirektor hinterlegt.
 
 SR 0.231.01
 
-Schutz von Werken der Literatur und Kunst. Berner Übereink., revidiert in Paris
+Schutz von Werken der Literatur und Kunst. Berner Übereink. von 1971
 
 0.231.15
 
@@ -1144,7 +1144,7 @@ die Bestimmungen der jüngsten Fassung der Übereinkunft, durch die es gebunden 
 [AS 10 219, 16 611, BS 11 931 945]
 SR 0.231.12/.14
 
-Schutz von Werken der Literatur und Kunst. Berner Übereink., revidiert in Paris
+Schutz von Werken der Literatur und Kunst. Berner Übereink. von 1971
 
 ii)
 
@@ -1231,7 +1231,7 @@ Artikel 38 Absatz 1) sowie die im Anhang vorgesehenen Notifikationen.
 
 24
 
-Schutz von Werken der Literatur und Kunst. Berner Übereink., revidiert in Paris
+Schutz von Werken der Literatur und Kunst. Berner Übereink. von 1971
 
 0.231.15
 
@@ -1304,7 +1304,7 @@ kann, kann für dieses Gebiet die Erklärung gemäss Absatz 1) abgeben und die N
 
 26
 
-Schutz von Werken der Literatur und Kunst. Berner Übereink., revidiert in Paris
+Schutz von Werken der Literatur und Kunst. Berner Übereink. von 1971
 
 0.231.15
 
@@ -1406,7 +1406,7 @@ und erworben wurde;
 ii) die Übersetzung ist nur für den Gebrauch in Rundfunksendungen bestimmt, die ausschliesslich dem Unterricht oder der Verbreitung wissenschaftlicher oder technischer Forschungsergebnisse an Sachverständige eines bestimmten Berufs dienen;
 iii) die Übersetzung wird ausschliesslich zu den unter Ziffer ii) bezeichneten Zwecken in rechtmässig ausgestrahlten Rundfunksendungen benutzt, die für Empfänge im Hoheitsgebiet dieses Landes bestimmt sind,
 
-Schutz von Werken der Literatur und Kunst. Berner Übereink., revidiert in Paris
+Schutz von Werken der Literatur und Kunst. Berner Übereink. von 1971
 
 0.231.15
 
@@ -1516,7 +1516,7 @@ bereits vor Erlöschen der Lizenz hergestellt worden sind, dürfen weiterhin in 
 
 30
 
-Schutz von Werken der Literatur und Kunst. Berner Übereink., revidiert in Paris
+Schutz von Werken der Literatur und Kunst. Berner Übereink. von 1971
 
 0.231.15
 
@@ -1615,7 +1615,7 @@ ii) sofern es ein Land ist, auf das Artikel 30 Absatz 2) Buchstabe a) nicht
 zutrifft, und selbst wenn es sich nicht um ein verbandsfremdes Land
 handelt, die in Artikel 30 Absatz 2) Buchstabe b) erster Satz vorgesehene Erklärung abgeben.
 
-Schutz von Werken der Literatur und Kunst. Berner Übereink., revidiert in Paris
+Schutz von Werken der Literatur und Kunst. Berner Übereink. von 1971
 
 0.231.15
 
@@ -1669,7 +1669,7 @@ Geschehen zu Paris am 24. Juli 1971.
 
 Urheberrecht
 
-Geltungsbereich am 1. April 200917
+Geltungsbereich am 7. Februar 201417
 Vertragsstaaten
 
 Ratifikation
@@ -1777,13 +1777,6 @@ Deutschland**
 30. März
 18. Oktober
 
-Dominica
-Dominikanische Republik
-
-7. Mai
-1999 B
-24. September 1997 B
-
 7. Juni
 1977
 6. März
@@ -1852,9 +1845,6 @@ Dominikanische Republik
 1974a
 10. Oktober
 1974b
-7. August
-1999
-24. Dezember 1997
 
 17
 
@@ -1863,10 +1853,11 @@ Dominikanische Republik
 1979
 1973
 
+AS 2004 1291, 2006 757, 2009 2497 und 2014 483.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+EDA (www.eda.admin.ch/vertraege).
 
-Schutz von Werken der Literatur und Kunst. Berner Übereink., revidiert in Paris
+Schutz von Werken der Literatur und Kunst. Berner Übereink. von 1971
 
 0.231.15
 
@@ -1878,6 +1869,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Dominica
+Dominikanische Republik
 Dschibuti
 Ecuador
 El Salvador
@@ -1885,6 +1878,9 @@ Estland
 Finnland
 Frankreich
 
+7. Mai
+1999 B
+24. September 1997 B
 13. Februar
 2002 B
 8. Juli
@@ -1976,8 +1972,6 @@ Kenia
 Kirgisistan
 Kolumbien
 Komoren
-Kongo (Brazzaville)
-Kongo (Kinshasa)
 
 26. März
 1998 B
@@ -1994,10 +1988,10 @@ Kongo (Kinshasa)
 4. Dezember 1987 B
 17. Januar
 2005 B
-2. September 1975
-28. Oktober
-1974 B
 
+7. August
+1999
+24. Dezember 1997
 13. Mai
 2002
 9. Oktober
@@ -2074,9 +2068,6 @@ Kongo (Kinshasa)
 1988
 17. April
 2005
-5. Dezember 1975
-31. Januar
-1975
 35
 
 0.231.15
@@ -2091,10 +2082,13 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kongo (Brazzaville)
+Kongo (Kinshasa)
 Korea (Nord-)*
 Korea (Süd-)
 Kroatien
 Kuba*
+Laos
 Lesotho*
 Lettland
 Liberia*
@@ -2116,11 +2110,15 @@ Moldau
 Monaco
 Mongolei*
 Montenegro
+Mosambik
 Namibia
 Nepal
 Nicaragua
 Niederlande*
 
+2. September 1975
+28. Oktober
+1974 B
 28. Januar
 2003 B
 21. Mai
@@ -2128,6 +2126,7 @@ Niederlande*
 28. Juli
 1992 N
 20. November 1996 B
+14. Dezember 2011 B
 27. Juni
 1989 B
 11. Mai
@@ -2163,8 +2162,9 @@ Niederlande*
 5. August
 1974
 12. Dezember 1997 B
-14. Juni
-2001
+4. Dezember 2006 N
+22. August
+2013 B
 21. September 1993 B
 11. Oktober
 2005 B
@@ -2173,45 +2173,24 @@ Niederlande*
 9. Oktober
 1974
 
+Aruba
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Niger
 Nigeria
 Norwegen*
 
-18. Februar
-10. Juni
-8. März
+9. Oktober
+9. Oktober
 
-Oman*
-Österreich
-Panama
-Paraguay
-Peru
-Philippinen*
+1974
+1974
 
-14. April
-1999 B
-19. Mai
-1982
-8. März
-1996 B
-9. September 1991 B
-20. Mai
-1988 B
-14. April
-1980 B
-
-Polen
-
-1. Mai
-
-1990 B
-
-Portugal*
-
-10. Oktober
-
-1978 B
-
+5. Dezember 1975
+31. Januar
+1975
 28. April
 2003
 21. August
@@ -2220,6 +2199,8 @@ Portugal*
 1991
 20. Februar
 1997
+14. März
+2012
 28. September 1989
 11. August
 1995
@@ -2251,6 +2232,7 @@ Portugal*
 1998
 3. Juni
 2006
+22. November 2013
 24. Dezember 1993
 11. Januar
 2006
@@ -2260,6 +2242,35 @@ Portugal*
 1975a
 30. Januar
 1986b
+1. Januar
+1975a
+1. Januar
+1975a
+
+9. Oktober
+9. Oktober
+18. Februar
+10. Juni
+8. März
+
+1974
+1974
+1975 B
+1993 B
+1974
+
+Oman*
+
+14. April
+
+1999 B
+
+36
+
+1. Januar
+1975a
+1. Januar
+1975a
 21. Mai
 1975
 14. September 1993
@@ -2269,32 +2280,8 @@ Portugal*
 1995b
 14. Juli
 1999
-21. August
-1982
-8. Juni
-1996
-2. Januar
-1992
-20. August
-1988
-16. Juli
-1980a
-18. Juni
-1997b
-4. August
-1990a
-22. Oktober
-1994b
-12. Januar
-1979
 
-36
-
-1975 B
-1993 B
-1974
-
-Schutz von Werken der Literatur und Kunst. Berner Übereink., revidiert in Paris
+Schutz von Werken der Literatur und Kunst. Berner Übereink. von 1971
 
 0.231.15
 
@@ -2306,6 +2293,27 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Österreich
+Panama
+Paraguay
+Peru
+Philippinen*
+
+19. Mai
+1982
+8. März
+1996 B
+9. September 1991 B
+20. Mai
+1988 B
+14. April
+1980 B
+
+Polen
+
+1. Mai
+
+Portugal*
 Ruanda
 Rumänien
 Russland
@@ -2317,6 +2325,8 @@ Samoa*
 Saudi-Arabien
 Schweden
 
+10. Oktober
+1978 B
 3. November 1983 B
 9. Juni
 1998
@@ -2384,10 +2394,6 @@ Togo
 Tonga
 Trinidad und Tobago
 Tschechische Republik
-Tunesien*
-Türkei
-Ukraine
-Ungarn
 
 28. Januar
 1975 B
@@ -2396,26 +2402,25 @@ Ungarn
 16. Mai
 1988 B
 18. Dezember 1992 N
-14. Mai
-1975
-1. Oktober
-1995 B
-25. Juli
-1995 B
-11. September 1972
 
-Uruguay
-Usbekistan*
-Venezuela*
-Vereinigte Arabische Emirate*
-
-21. September 1979
-19. Januar
-2005 B
-20. September 1982 B
-14. April
-2004 B
-
+21. August
+1982
+8. Juni
+1996
+2. Januar
+1992
+20. August
+1988
+16. Juli
+1980a
+18. Juni
+1997b
+4. August
+1990a
+22. Oktober
+1994b
+12. Januar
+1979
 1. März
 1984
 9. September 1998
@@ -2475,21 +2480,8 @@ Vereinigte Arabische Emirate*
 1988
 1. Januar
 1993
-16. August
-1975
-1. Januar
-1996
-25. Oktober
-1995
-15. Dezember 1972a
-10. Oktober
-1974b
-28. Dezember 1979
-19. April
-2005
-30. Dezember 1982
-14. Juli
-2004
+
+1990 B
 
 1978 B
 
@@ -2507,6 +2499,24 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Tunesien*
+Türkei
+Ukraine
+Ungarn
+
+14. Mai
+1975
+1. Oktober
+1995 B
+25. Juli
+1995 B
+11. September 1972
+
+Uruguay
+Usbekistan*
+Vanuatu
+Venezuela*
+Vereinigte Arabische Emirate*
 Vereinigte Staaten
 Vereinigtes Königreich*
 Insel Man
@@ -2514,6 +2524,13 @@ Vietnam*
 Zentralafrikanische Republik
 Zypern*
 
+21. September 1979
+19. Januar
+2005 B
+27. September 2012 B
+20. September 1982 B
+14. April
+2004 B
 16. November 1988 B
 29. September 1989
 13. Dezember 1995
@@ -2524,6 +2541,22 @@ Zypern*
 22. April
 1983
 
+16. August
+1975
+1. Januar
+1996
+25. Oktober
+1995
+15. Dezember 1972a
+10. Oktober
+1974b
+28. Dezember 1979
+19. April
+2005
+27. Dezember 2012
+30. Dezember 1982
+14. Juli
+2004
 1. März
 1989
 2. Januar
