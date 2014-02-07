@@ -3,87 +3,47 @@ jurisdiction: "TG"
 number: "661.11"
 title: "Verordnung des Regierungsrates zum Bundesgesetz über die Wehrpflichtersatzabgabe"
 lang: "de"
-version: "2008-01-12"
-source: "https://www.lexfind.ch/tolv/92628/de"
+version: "2014-02-08"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/661.11/versions/2665/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18492"
-format: "pdf"
+format: "lexwork"
 ---
 
 661.11
 
-Verordnung des Regierungsrates zum Bundesgesetz über
-die Wehrpflichtersatzabgabe
-vom 18. November 2003 (Stand 12. Januar 2008)
+Verordnung des Regierungsrates zum Bundesgesetz über die Wehrpflichtersatzabgabe
 
-§ 1
-Departement
-1 Das Departement für Justiz und Sicherheit übt die Aufsicht über die Wehrpflichtersatzabgabe aus.
-§ 2
-Für die Wehrpflichtersatzabgabe zuständige Behörde
-1 Zuständig für die Veranlagung und den Bezug des Wehrpflichtersatzes ist die
-kantonale Behörde für die Wehrpflichtersatzabgabe.
-§ 3
-Rekurskommission
-1 Rekurskommission im Sinne von Artikel 22 Absatz 3 des Bundesgesetzes 1) ist die
-Steuerrekurskommission.
-§ 4*
+vom 04.02.2014 (Stand 08.02.2014)
 
-…
+###### § 1 Für die Wehrpflichtersatzabgabe zuständige Behörde
 
-§ 5*
+<sup>1</sup> Zuständig für die Veranlagung und die Abgabeerhebung ist die kantonale Behörde für die Wehrpflichtersatzabgabe.
 
-…
+###### § 2 Aufsicht
 
-§ 6
-Mahngebühr
-1 Für die zweite Mahnung wird eine Gebühr von Fr. 50.– erhoben.
-§ 7*
+<sup>1</sup> Das Departement für Justiz und Sicherheit übt die Aufsicht über die Wehrpflichtersatzabgabe aus.
 
-…
+###### § 3 Rekurskommission
 
-§ 8
-Aufhebung bisherigen Rechtes
-1 Die Verordnung des Regierungsrates zum Bundesgesetz über den Wehrpflichtersatz vom 12. November 1996 wird aufgehoben.
-§ 9
-Inkrafttreten
-1 Diese Verordnung tritt auf den 1. Januar 2004 in Kraft.
+<sup>1</sup> Rekurskommission im Sinne von Art. 22 Abs. 3 des Bundesgesetzes über die Wehrpflichtersatzabgabe (WPEG)[^1] ist die Steuerrekurskommission.
 
-1)
+###### § 4 Stundung und Erlass
 
-SR 661
+<sup>1</sup> Gesuche um Erlass oder Stundung sind bei der kantonalen Behörde für die Wehrpflichtersatzabgabe einzureichen.
 
-* Änderungstabelle am Schluss des Erlasses
+<sup>2</sup> Gegen deren Entscheid kann Rekurs beim Departement für Justiz und Sicherheit erhoben werden.
 
-1
+###### § 5 Pass- und Schriftensperre
 
-661.11
+<sup>1</sup> Zuständige richterliche Behörde im Sinne von Art. 49 Abs. 2 der Verordnung über die Wehrpflichtersatzabgabe (WEPV)[^2] ist die Steuerrekurskommission.
 
-RRV Wehrpflichtersatzabgabe
+6/2014
 
-Änderungstabelle - Nach Paragraph
-Element
-§4
-§5
-§7
+# Änderungstabelle - Nach Paragraph
 
-2
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 04.02.2014 | 08.02.2014 | Erstfassung | 6/2014 |
 
-Beschluss
-08.01.2008
-08.01.2008
-08.01.2008
-
-Inkrafttreten
-12.01.2008
-12.01.2008
-12.01.2008
-
-Änderung
-aufgehoben
-aufgehoben
-aufgehoben
-
-Amtsblatt
-2/2008
-2/2008
-2/2008
+[^1]: SR 661
+[^2]: SR 661.1
