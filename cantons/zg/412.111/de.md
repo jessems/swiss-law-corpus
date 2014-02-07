@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.111"
 title: "Verordnung zum Schulgesetz"
 lang: "de"
-version: "2013-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/412.111/versions/1182/show_as_json"
+version: "2014-02-08"
+source: "https://bgs.zg.ch/api/de/texts_of_law/412.111/versions/1296/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20798"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Schulgesetz \*
 
-Vom 7. Juli 1992 (Stand 1. August 2013)
+Vom 7. Juli 1992 (Stand 8. Februar 2014)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -406,7 +406,7 @@ beschliesst:
 
 <sup>2</sup> Die Schulkommission hat eine Disziplinarordnung zu erlassen, worin die möglichen Verstösse, die zuständigen Disziplinarorgane, die Disziplinarmassnahmen, das Disziplinarverfahren sowie die Beschwerdemöglichkeiten abschliessend bestimmt sind.
 
-<sup>3</sup> Die Schulordnung und die Disziplinarordnung bedürfen im Sinne von § 36 Abs. 1 Ziffer 2 des Gemeindegesetzes[^5] der Genehmigung der Direktion für Bildung und Kultur. \*
+<sup>3</sup> … \*
 
 ###### § 28 Fachkommissionen
 
@@ -500,11 +500,11 @@ beschliesst:
 
 <sup>1</sup> Auf den Zeitpunkt des Inkrafttretens dieser Verordnung werden folgende Erlasse aufgehoben:
 
-- a) die Verordnung II zum Schulgesetz (Schulanlagen und Schulmobiliar) vom 28. April 1970[^6];
-- b) die Verordnung VIII zum Schulgesetz (Kindergarten) vom 16. August 1979[^7];
-- c) das Reglement über den schulärztlichen Dienst an den Schulen im Kanton Zug vom 29. März 1966[^8];
-- d) die Verordnung über die Schulzahnpflege und den Schulzahnarzt-Dienst vom 8. Juli 1986[^9];
-- e) die Vollziehungsverordnung betreffend Beiträge an ausserkantonale höhere Schulen vom 29. August 1978[^10].
+- a) die Verordnung II zum Schulgesetz (Schulanlagen und Schulmobiliar) vom 28. April 1970[^5];
+- b) die Verordnung VIII zum Schulgesetz (Kindergarten) vom 16. August 1979[^6];
+- c) das Reglement über den schulärztlichen Dienst an den Schulen im Kanton Zug vom 29. März 1966[^7];
+- d) die Verordnung über die Schulzahnpflege und den Schulzahnarzt-Dienst vom 8. Juli 1986[^8];
+- e) die Vollziehungsverordnung betreffend Beiträge an ausserkantonale höhere Schulen vom 29. August 1978[^9].
 
 ###### § 40 Übergangsbestimmungen
 
@@ -662,6 +662,7 @@ GS 24, 55
 | 09.07.2013 | 01.08.2013 | § 35 Abs. 1 | aufgehoben | GS 2013/038 |
 | 09.07.2013 | 01.08.2013 | § 36 Abs. 2, h) | geändert | GS 2013/038 |
 | 09.07.2013 | 01.08.2013 | § 37 Abs. 2, e1) | eingefügt | GS 2013/038 |
+| 28.01.2014 | 08.02.2014 | § 27 Abs. 3 | aufgehoben | GS 2014/005 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -790,6 +791,7 @@ GS 24, 55
 | § 27 Abs. 1, 3. | 09.07.2013 | 01.08.2013 | eingefügt | GS 2013/038 |
 | § 27 Abs. 1, 4. | 09.07.2013 | 01.08.2013 | eingefügt | GS 2013/038 |
 | § 27 Abs. 3 | 21.08.2007 | 01.08.2007 | geändert | GS 29, 309 |
+| § 27 Abs. 3 | 28.01.2014 | 08.02.2014 | aufgehoben | GS 2014/005 |
 | Titel 7. | 09.07.2013 | 01.08.2013 | aufgehoben | GS 2013/038 |
 | § 30 | 15.01.2008 | 01.01.2008 | aufgehoben | GS 29, 623 |
 | § 31 | 09.07.2002 | 20.07.2002 | totalrevidiert | GS 27, 439 |
@@ -814,9 +816,8 @@ GS 24, 55
 [^2]: BGS 861.52
 [^3]: BGS 411.2
 [^4]: BGS 412.35
-[^5]: BGS 171.1
-[^6]: GS 19, 739
-[^7]: GS 21, 315
-[^8]: GS 19, 145
-[^9]: GS 22, 773
-[^10]: GS 21, 151
+[^5]: GS 19, 739
+[^6]: GS 21, 315
+[^7]: GS 19, 145
+[^8]: GS 22, 773
+[^9]: GS 21, 151
