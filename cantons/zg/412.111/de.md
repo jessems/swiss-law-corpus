@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.111"
 title: "Verordnung zum Schulgesetz"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/112127/de"
+version: "2014-02-08"
+source: "https://www.lexfind.ch/tolv/112131/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20798"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Verordnung
 zum Schulgesetz *
-Vom 7. Juli 1992 (Stand 1. August 2013)
+Vom 7. Juli 1992 (Stand 8. Februar 2014)
 
 Der Regierungsrat des Kantons Zug,
 in Vollziehung des Schulgesetzes vom 27. September 19901),
@@ -128,8 +128,9 @@ c) * Sekundarstufe I:
 3.
 9. Schuljahr: 26 1/4 Stunden
 2
-Die Auffangzeit im Kindergarten ist ein fakultatives Angebot für das
-Kind. Sie ermöglicht ein individuelles Eintreffen sowie selbstständige Tätigkeiten und eine gezielte Förderung des einzelnen Kindes durch die Kindergartenlehrperson. *
+Die Auffangzeit im Kindergarten ist ein fakultatives Angebot für das Kind.
+Sie ermöglicht ein individuelles Eintreffen sowie selbstständige Tätigkeiten
+und eine gezielte Förderung des einzelnen Kindes durch die Kindergartenlehrperson. *
 3
 Im Pflichtpensum nicht berücksichtigt ist der von den anerkannten Kirchen gemäss § 14bis Abs. 1 des Schulgesetzes erteilte Religionsunterricht im
 Umfang von maximal 3/4 – 1 1/2 Stunden vom 2. bis 6. Schuljahr bzw. 3/4
@@ -154,8 +155,8 @@ in Mathematik und in Französisch geführt. Die Gemeinden können zusätzlich Ni
 412.111
 2
 
-Sofern die Werkschule in die kooperative Oberstufe einbezogen wird,
-kann die Gemeinde pro Niveaufach Kurse mit drei unterschiedlichen Leistungsanforderungen anbieten.
+Sofern die Werkschule in die kooperative Oberstufe einbezogen wird, kann
+die Gemeinde pro Niveaufach Kurse mit drei unterschiedlichen Leistungsanforderungen anbieten.
 3
 Für die Bildung der Niveaukurse gelten die Klassengrössen gemäss § 12
 des Schulgesetzes.
@@ -175,7 +176,8 @@ mit ihnen;
 e) Kostenvoranschlag;
 f)
 die Bedeutung für den Kanton.
-§ 8bis * Schulaufsicht
+§ 8bis *
+Schulaufsicht
 1
 Die Schulaufsicht prüft die Einhaltung der gesetzlichen Bestimmungen sowie kantonaler Vorgaben an den gemeindlichen und privaten Schulen sowie
 bei Privatschulungen. Sie beantragt der Direktion für Bildung und Kultur
@@ -285,11 +287,14 @@ ihr Kind direkt beim Heilpädagogischen Dienst Zug an.
 1
 Die Kantons- und Gemeindebeiträge werden in Form von Pauschalen
 gewährt. Die Höhe der Pauschalen und der Zahlungsmodus werden in den
-Leistungsvereinbarungen geregelt. Die Pauschale wird erstmalig vom Regierungsrat festgelegt. Die Direktion für Bildung und Kultur stellt den Gemeinden deren Anteil in Rechnung.
+Leistungsvereinbarungen geregelt. Die Pauschale wird erstmalig vom Regierungsrat festgelegt. Die Direktion für Bildung und Kultur stellt den
+Gemeinden deren Anteil in Rechnung.
 2
 Die Erziehungsberechtigten haben pro Kalenderjahr an das Kostgeld einen
-Beitrag von Fr. 2700. – bei internem bzw. Fr. 1000. – bei externem Schulbesuch sowie anfällige Nebenkosten zu zahlen. Dieser wird von den Schulen in der Regel quartalsweise direkt den Erziehungsberechtigten in Rechnung gestellt. Bei Ein- oder Austritten während des Schuljahres reduziert
-sich der Kostgeldbeitrag anteilsmässig. *
+Beitrag von Fr. 2700. – bei internem bzw. Fr. 1000. – bei externem Schulbesuch sowie anfällige Nebenkosten zu zahlen. Dieser wird von den Schulen
+in der Regel quartalsweise direkt den Erziehungsberechtigten in Rechnung
+gestellt. Bei Ein- oder Austritten während des Schuljahres reduziert sich der
+Kostgeldbeitrag anteilsmässig. *
 3
 Erfolgt die Zuweisung in eine Sonderschule direkt durch die Erziehungsberechtigten, jedoch ohne Entscheid durch die Gemeinde und ohne kantonalen Mitfinanzierungsentscheid, entfällt der Kantonsbeitrag. *
 § 11ter * Zuständige Instanzen
@@ -411,7 +416,8 @@ Der Schulpsychologische Dienst hat folgende Aufgaben:
 a) * Abklärung von schulischen Fragestellungen und erzieherischen Fragestellungen im Zusammenhang mit der schulischen Situation bei Zuger
 Schülern während der obligatorischen Schulzeit;
 b) * Abklärung von Lern- und Leistungsproblemen bei Schülern bzw. Lernenden, welche eine Zuger Mittelschule oder ein Brückenangebot besuchen oder über einen vom Amt für Berufsbildung genehmigten
-Lehrvertrag verfügen sowie bei Jugendlichen und jungen Erwachsenen ohne abgeschlossene Erstausbildung mit Wohnort im Kanton Zug;
+Lehrvertrag verfügen sowie bei Jugendlichen und jungen Erwachsenen ohne abgeschlossene Erstausbildung mit Wohnort im
+Kanton Zug;
 c) * Beratung und Begleitung der Erziehungsberechtigten, des Schülers,
 der Lehr- und Fachpersonen sowie der Schulbehörden während der
 obligatorischen Schulzeit;
@@ -468,7 +474,9 @@ Es steht allen Lehrpersonen der Schulen im Kanton Zug, den gemeindlichen und kan
 Pädagogischen Hochschule Zug Studierenden sowie im Rahmen des bestehenden Angebotes auch den Kursleitern der Erwachsenenbildungsinstitutionen im Kanton Zug zur Verfügung. *
 
 4a Lehrpersonen *
-§ 22bis * …
+§ 22bis *
+
+…
 
 11
 
@@ -589,22 +597,18 @@ Die Schulkommission hat eine Disziplinarordnung zu erlassen, worin die
 möglichen Verstösse, die zuständigen Disziplinarorgane, die Disziplinarmassnahmen, das Disziplinarverfahren sowie die Beschwerdemöglichkeiten
 abschliessend bestimmt sind.
 3
-Die Schulordnung und die Disziplinarordnung bedürfen im Sinne von
-§ 36 Abs. 1 Ziffer 2 des Gemeindegesetzes2) der Genehmigung der Direktion für Bildung und Kultur. *
-
-1)
-2)
-
-14
-
-BGS 412.35
-BGS 171.1
-
-412.111
+…*
 § 28
 Fachkommissionen
 1
 Die Direktion für Bildung und Kultur kann im Rahmen des Voranschlagskredites und nach Rücksprache mit den gemeindlichen Schulbehörden einzelne Mitglieder von Fachkommissionen teilweise vom Unterricht entlasten.
+1)
+
+14
+
+BGS 412.35
+
+412.111
 § 29
 Projektleiter und Fachbeauftragte
 1
@@ -638,16 +642,15 @@ b) * Direktion für Bildung und Kultur: die übrigen weiterführenden Schulen.
 3
 Anspruchsberechtigt sind Absolventen, die gemäss Artikel 23 ff. ZGB im
 Kanton Zug Wohnsitz haben.
-
-15
-
-412.111
 § 34
 Beiträge
 1
 Der Beitrag für eine gleichwertige Ausbildung gemäss § 72 Abs. 4 des
 Schulgesetzes ist so anzusetzen, dass er höchstens dem Schulgeld der Absolventen von vergleichbaren Konkordatsschulen entspricht.
 
+15
+
+412.111
 9. Privatschulen
 § 35
 Kantonsbeiträge
@@ -679,17 +682,19 @@ e) der Kommission Kostenbudgets und -abrechnungen offenlegt;
 f)
 eine angemessene Eigenleistung erbringt;
 g) in der Regel privatrechtlich organisiert ist;
-
-16
-
-412.111
 h) * EduQua zertifiziert ist oder über ein geprüftes Qualitätssicherungsprogramm verfügt.
 3
 Nicht unterstützt werden Organisationen,
 a) deren Angebote vorwiegend der Erholung, der körperlichen Ertüchtigung, der Unterhaltung oder der Therapie dienen;
 b) die von dritter Seite finanziell massgeblich unterstützt werden;
-c) die Veranstaltungen durchführen, die zu ideellen und/oder finanziellen
+16
+
+412.111
+c)
+
+die Veranstaltungen durchführen, die zu ideellen und/oder finanziellen
 Abhängigkeiten führen können.
+
 § 37
 Kommission
 1
@@ -720,25 +725,28 @@ Auf den Zeitpunkt des Inkrafttretens dieser Verordnung werden folgende
 Erlasse aufgehoben:
 a) die Verordnung II zum Schulgesetz (Schulanlagen und Schulmobiliar)
 vom 28. April 19701);
+b) die Verordnung VIII zum Schulgesetz (Kindergarten) vom 16. August
+19792);
+c) das Reglement über den schulärztlichen Dienst an den Schulen im
+Kanton Zug vom 29. März 19663);
+
 1)
+2)
+3)
 
 GS 19, 739
+GS 21, 315
+GS 19, 145
 
 17
 
 412.111
-b)
-c)
 d)
 e)
 
-die Verordnung VIII zum Schulgesetz (Kindergarten) vom 16. August
-19791);
-das Reglement über den schulärztlichen Dienst an den Schulen im
-Kanton Zug vom 29. März 19662);
-die Verordnung über die Schulzahnpflege und den SchulzahnarztDienst vom 8. Juli 19863);
+die Verordnung über die Schulzahnpflege und den Schulzahnarzt-Dienst vom 8. Juli 19864);
 die Vollziehungsverordnung betreffend Beiträge an ausserkantonale
-höhere Schulen vom 29. August 19784).
+höhere Schulen vom 29. August 19785).
 
 § 40
 Übergangsbestimmungen
@@ -751,15 +759,11 @@ Inkrafttreten
 1
 Diese Verordnung tritt auf den 1. August 1992 in Kraft.
 
-1)
-2)
-3)
 4)
+5)
 
 18
 
-GS 21, 315
-GS 19, 145
 GS 22, 773
 GS 21, 151
 
@@ -1404,6 +1408,7 @@ Beschluss
 09.07.2013
 09.07.2013
 09.07.2013
+28.01.2014
 
 22
 
@@ -1436,6 +1441,7 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
+08.02.2014
 
 Element
 § 18 Abs. 2, b)
@@ -1466,6 +1472,7 @@ Titel 7.
 § 35 Abs. 1
 § 36 Abs. 2, h)
 § 37 Abs. 2, e1)
+§ 27 Abs. 3
 
 Änderung
 geändert
@@ -1496,6 +1503,7 @@ aufgehoben
 aufgehoben
 geändert
 eingefügt
+aufgehoben
 
 GS Fundstelle
 GS 2013/038
@@ -1526,6 +1534,7 @@ GS 2013/038
 GS 2013/038
 GS 2013/038
 GS 2013/038
+GS 2014/005
 
 412.111
 
@@ -2149,6 +2158,7 @@ Element
 § 27 Abs. 1, 3.
 § 27 Abs. 1, 4.
 § 27 Abs. 3
+§ 27 Abs. 3
 Titel 7.
 § 30
 § 31
@@ -2181,6 +2191,7 @@ Beschluss
 09.07.2013
 09.07.2013
 21.08.2007
+28.01.2014
 09.07.2013
 15.01.2008
 09.07.2002
@@ -2211,6 +2222,7 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2007
+08.02.2014
 01.08.2013
 01.01.2008
 20.07.2002
@@ -2243,6 +2255,7 @@ eingefügt
 geändert
 aufgehoben
 aufgehoben
+aufgehoben
 totalrevidiert
 aufgehoben
 aufgehoben
@@ -2271,6 +2284,7 @@ GS 2013/038
 GS 2013/038
 GS 2013/038
 GS 29, 309
+GS 2014/005
 GS 2013/038
 GS 29, 623
 GS 27, 439
