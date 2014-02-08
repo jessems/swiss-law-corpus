@@ -3,15 +3,15 @@ jurisdiction: "LU"
 number: "620"
 title: "Steuergesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/51867/de"
+version: "2014-02-09"
+source: "https://www.lexfind.ch/tolv/51869/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9796"
 format: "pdf"
 ---
 
 Nr. 620
 Steuergesetz
-vom 22. November 1999* (Stand 1. Januar 2014)
+vom 22. November 1999* (Stand 9. Februar 2014)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 5. Februar 1999 1, 2
@@ -61,7 +61,6 @@ als 1,60 Einheiten zu beziehen, unterliegt dem fakultativen Referendum nach § 2
 
 Liegt nach Ablauf des Rechnungsjahres kein Beschluss zu den Steuereinheiten vor,
 gelten die letzten gültig festgesetzten Steuereinheiten. 7
-
 5
 
 Ist die Steuer unabhängig von den Steuereinheiten gesamthaft zu berechnen, wird sie
@@ -396,11 +395,9 @@ ihrer Erbteile, einschliesslich der Vorempfänge. Die Erbteile sind ohne Berück
 1
 
 2
-
 Der überlebende Ehegatte haftet mit seinem Erbteil und dem Betrag, den er aufgrund
 ehelichen Güterrechts vom Vorschlag oder Gesamtgut über den gesetzlichen Anteil nach
 schweizerischem Recht hinaus erhält.
-
 3
 
 Die überlebenden eingetragenen Partner haften mit ihrem Erbteil und dem Betrag, den
@@ -587,6 +584,7 @@ Stammkapital einer Kapitalgesellschaft oder Genossenschaft, sofern der Eigentüm
 Für Steuerpflichtige, die eine ordnungsgemässe Buchhaltung führen, gilt § 72 sinngemäss.
 
 28
+
 Fassung gemäss Änderung vom 9. März 2009, in Kraft seit dem 1. Januar 2009 (K 2009 2990 und
 G 2009 321).
 
@@ -608,7 +606,6 @@ der Überführung nur die Differenz zwischen den Anlagekosten und dem massgebend
 Einkommenssteuerwert besteuert wird. In diesem Fall gelten die Anlagekosten als neuer
 massgebender Einkommenssteuerwert, und die Besteuerung der übrigen stillen Reserven
 als Einkommen aus selbständiger Erwerbstätigkeit wird bis zur Veräusserung der Liegenschaft aufgeschoben.
-
 2
 
 Die Verpachtung eines Geschäftsbetriebs gilt nur auf Antrag der steuerpflichtigen Person als Überführung in das Privatvermögen.
@@ -796,7 +793,6 @@ von Einlagen, Prämien und Beiträgen.
 2
 
 Als Einkünfte aus der beruflichen Vorsorge gelten insbesondere Leistungen aus Vorsorgekassen, aus Spar- und Gruppenversicherungen sowie aus Freizügigkeitspolicen.
-
 3
 
 Einkünfte aus Leibrenten sowie aus Verpfründung sind zu 40 Prozent steuerbar.
@@ -961,7 +957,6 @@ bleibt die Besteuerung beim Ersatz von Liegenschaften durch Gegenstände des bew
 Findet die Ersatzbeschaffung nicht im gleichen Geschäftsjahr statt, kann im Umfang
 der stillen Reserven eine Rückstellung gebildet werden. Diese Rückstellung ist innert
 angemessener Frist zur Abschreibung auf dem Ersatzobjekt zu verwenden oder zugunsten der Erfolgsrechnung aufzulösen.
-
 3
 
 Als betriebsnotwendig gilt nur Anlagevermögen, das dem Betrieb unmittelbar dient;
@@ -976,7 +971,6 @@ Verluste
 Verluste aus den sieben der Steuerperiode vorangegangenen Geschäftsjahren können
 abgezogen werden, soweit sie bei der Berechnung des steuerbaren Einkommens dieser
 Jahre nicht berücksichtigt werden konnten.
-
 2
 
 Mit Leistungen Dritter, die zum Ausgleich einer Unterbilanz im Rahmen einer Sanierung erbracht werden, können auch Verluste verrechnet werden, die in früheren Geschäftsjahren entstanden sind und noch nicht mit Einkommen verrechnet werden konnten.
@@ -997,7 +991,6 @@ Privatvermögen
 Bei beweglichem Privatvermögen können die Kosten der Verwaltung durch Dritte und
 die weder rückforderbaren noch anrechenbaren ausländischen Quellensteuern abgezogen
 werden.
-
 2
 
 Bei Liegenschaften im Privatvermögen können die Unterhaltskosten, die Kosten der
@@ -1147,7 +1140,6 @@ der steuerpflichtigen Person leben. 53
 
 Ehegatten in rechtlich und tatsächlich ungetrennter Ehe können die Abzüge gemäss
 Absatz 1a–d nur einmal beanspruchen. 54
-
 3
 
 Die Sozialabzüge werden nach den Verhältnissen am Ende der Steuerperiode oder der
@@ -1306,7 +1298,6 @@ Für die Ermittlung des Einkommens aus selbständiger Erwerbstätigkeit ist das 
 Steuerpflichtige mit selbständiger Erwerbstätigkeit müssen in jeder Steuerperiode und
 am Ende der Steuerpflicht einen Geschäftsabschluss erstellen. Kein Geschäftsabschluss
 ist zu erstellen, wenn die Erwerbstätigkeit erst im letzten Quartal der Steuerperiode aufgenommen wird.
-
 4
 Besteht die Steuerpflicht nur während eines Teils der Steuerperiode, wird die Steuer
 auf den in diesem Zeitraum erzielten Einkünften erhoben. Dabei bestimmt sich der Steuersatz für regelmässig fliessende Einkünfte nach dem auf zwölf Monate berechneten
@@ -1729,6 +1720,7 @@ berücksichtigt wurden. Verzeichnet diese Betriebsstätte innert der folgenden s
 Auslandverluste nur in den von Doppelbesteuerungsabkommen vorgeschriebenen Fällen
 zu berücksichtigen.
 3
+
 Betriebsstätten im Ausland werden nur anerkannt, wenn für sie dort die ordentlichen
 Steuern entrichtet werden.
 
@@ -1767,6 +1759,7 @@ Endet die Steuerpflicht einer juristischen Person, haften die mit ihrer Verwaltu
 die mit ihrer Liquidation betrauten Personen solidarisch für die von ihr geschuldeten
 Steuern bis zum Betrag des Liquidationsergebnisses oder, falls die juristische Person ihren Sitz oder die tatsächliche Verwaltung ins Ausland verlegt, bis zum Betrag des Reinvermögens der juristischen Person.
 2
+
 Für die Steuern einer aufgrund wirtschaftlicher Zugehörigkeit steuerpflichtigen juristischen Person haften bis zum Betrag des Reinerlöses Personen solidarisch, die
 a. Geschäftsbetriebe oder Betriebsstätten im Kanton Luzern auflösen,
 b. Grundstücke im Kanton Luzern oder durch solche Grundstücke gesicherte Forderungen veräussern oder verwerten.
@@ -1832,7 +1825,6 @@ nach Absatz 1e oder steuerbefreite inländische Sozialversicherungs- und Ausglei
 Der Kanton Luzern, die Einwohnergemeinden und die Gemeindeverbände entrichten
 die Gewinnsteuer vom Reingewinn ihrer gewerblichen und industriellen Betriebe nach
 den für die Kapitalgesellschaften und Genossenschaften geltenden Grundsätzen. 78
-
 3
 
 Der Kanton Luzern, die Einwohnergemeinden und die Gemeindeverbände entrichten
@@ -1961,7 +1953,6 @@ Bei einer Übertragung auf eine Tochtergesellschaft nach Absatz 1d werden die ü
 soweit während der der Umstrukturierung nachfolgenden fünf Jahre die übertragenen
 Vermögenswerte oder Beteiligungs- oder Mitgliedschaftsrechte an der Tochtergesellschaft veräussert werden; die Tochtergesellschaft kann in diesem Fall entsprechende als
 Gewinn versteuerte stille Reserven geltend machen.
-
 3
 
 Zwischen inländischen Kapitalgesellschaften und Genossenschaften, welche nach dem
@@ -1970,7 +1961,6 @@ Prozent am Grund- oder Stammkapital einer anderen Kapitalgesellschaft oder Genos
 Die Übertragung auf eine Tochtergesellschaft nach Absatz 1d und die Übertragung von
 Gegenständen des betrieblichen Anlagevermögens auf Gesellschaften, die nach den
 §§ 85 und 86 besteuert werden, bleiben vorbehalten.
-
 4
 
 Werden im Fall einer Übertragung nach Absatz 3 während der nachfolgenden fünf Jahre die übertragenen Vermögenswerte veräussert oder wird während dieser Zeit die einheitliche Leitung aufgegeben, werden die übertragenen stillen Reserven im Verfahren
@@ -2128,7 +2118,6 @@ c. Beteiligungsrechte im Verkehrswert von mindestens 1 Million Franken hält. 89
 Der Nettoertrag aus Beteiligungen nach Absatz 1 entspricht dem Ertrag dieser Beteiligungen abzüglich des darauf entfallenden Finanzierungsaufwands und eines Beitrags
 von fünf Prozent zur Deckung des Verwaltungsaufwands. Der Nachweis des tatsächlichen Verwaltungsaufwands bleibt vorbehalten. Als Finanzierungsaufwand gelten
 Schuldzinsen sowie weiterer Aufwand, der wirtschaftlich den Schuldzinsen gleichzustellen ist.
-
 3
 
 Keine Beteiligungserträge sind
@@ -2158,15 +2147,16 @@ Kapitalgewinne und Buchgewinne infolge Aufwertung gemäss Artikel 670 OR werden
 bei der Berechnung der Ermässigung gemäss § 82 nur berücksichtigt,
 a. soweit der Erlös oder die Aufwertung die Gestehungskosten übersteigt,
 b. wenn die veräusserte Beteiligung mindestens 10 Prozent des Grund- oder Stammkapitals einer anderen Gesellschaft betrug oder einen Anspruch auf mindestens 10 Prozent des Gewinns und der Reserven einer anderen Gesellschaft begründete und während mindestens eines Jahres im Besitz der veräussernden Kapitalgesellschaft oder
-Genossenschaft war; fällt die Beteiligungsquote infolge Teilveräusserung unter 10
-Prozent, kann die Ermässigung für jeden folgenden Veräusserungsgewinn nur bean89
+Genossenschaft war; fällt die Beteiligungsquote infolge Teilveräusserung unter
+10 Prozent, kann die Ermässigung für jeden folgenden Veräusserungsgewinn nur
+89
 
 Fassung gemäss Änderung vom 9. März 2009, in Kraft seit dem 1. Januar 2011 (G 2009 321).
 
 40
 
 Nr. 620
-sprucht werden, wenn die Beteiligungsrechte am Ende des Steuerjahres vor dem
+beansprucht werden, wenn die Beteiligungsrechte am Ende des Steuerjahres vor dem
 Verkauf einen Verkehrswert von mindestens 1 Million Franken hatten 90.
 
 3
@@ -2494,7 +2484,6 @@ Der Regierungsrat bestimmt die Höhe des Steuerabzugs entsprechend den für die 
 Für Einkommen aus Nebenerwerb beträgt der Steuersatz 9 Prozent.
 
 100
-
 Fassung gemäss Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer vom
 14. September 2009, in Kraft seit dem 1. Januar 2010 (G 2009 349).
 
@@ -2702,7 +2691,6 @@ Der Steuerabzug ist auch dann vorzunehmen, wenn die steuerpflichtige Person in e
 
 Die Schuldnerinnen und Schuldner der steuerbaren Leistung haften für die Entrichtung
 der Quellensteuer.
-
 4
 
 Sie erhalten eine Bezugsprovision, deren Ansatz der Regierungsrat festlegt.
@@ -2841,7 +2829,6 @@ Vorbehalt der ordentlichen Veranlagung
 
 Die der Quellensteuer unterliegenden Personen werden für ihr Einkommen, das dem
 Steuerabzug an der Quelle nicht unterworfen ist, sowie für ihr Vermögen im ordentlichen Verfahren veranlagt. Für den Steuersatz gilt § 14 Absatz 1 sinngemäss.
-
 2
 
 Übersteigen die dem Steuerabzug an der Quelle unterworfenen Bruttoeinkünfte einer
@@ -3026,6 +3013,7 @@ Ausstand
 
 Wer im Veranlagungsverfahren mitgewirkt hat, darf im Beschwerdeverfahren nicht als
 sachverständige Person beigezogen werden.
+
 2
 Die steuerpflichtige Person kann ausserdem die Mitwirkung eines Behördenmitglieds
 oder eines Organs dieser Behörde ablehnen, sofern sie glaubhaft macht, dass sie mit diesem in einem geschäftlichen Konkurrenzverhältnis steht.
@@ -3213,7 +3201,6 @@ Steuerforderungen verjähren fünf Jahre, nachdem die Veranlagung rechtskräftig
 
 Beginn und Stillstand der Verjährung richten sich nach § 142 Absatz 2. Ausserdem beginnt die Verjährung nicht oder steht still während eines Revisionsverfahrens oder der
 Stundung der Steuerforderung.
-
 3
 
 Die Unterbrechung der Verjährung richtet sich nach § 142 Absatz 3. Ausserdem beginnt die Verjährung neu mit der Einreichung eines Erlassgesuchs sowie der Einleitung
@@ -3258,6 +3245,7 @@ und vollständig ausfüllen, persönlich unterzeichnen und samt den vorgeschrieb
 
 Die Steuerpflichtigen, die ihren Pflichten nicht nachkommen, werden aufgefordert, das
 Versäumte innert angemessener Frist nachzuholen.
+
 4
 Mahnungen sind im Wiederholungsfall gebührenpflichtig. Der Regierungsrat setzt die
 Gebühren fest und regelt deren Aufteilung.
@@ -3463,7 +3451,6 @@ Frist zur Verbesserung zurückzuweisen, unter Androhung des Nichteintretens bei 
 Richtet sich die Einsprache gegen eine einlässlich begründete Veranlagungsverfügung,
 kann sie mit Zustimmung aller Beteiligten als Verwaltungsgerichtsbeschwerde an das
 Kantonsgericht weitergeleitet werden.
-
 4
 
 Eine Veranlagung nach pflichtgemässem Ermessen wegen Verletzung von Mitwirkungspflichten kann die steuerpflichtige Person nur wegen offensichtlicher Unrichtigkeit anfechten. Die Einsprache ist zu begründen und muss allfällige Beweismittel nennen.
@@ -3752,6 +3739,7 @@ Entscheid und Rechtsmittel
 1
 
 Sind die Voraussetzungen für eine Revision erfüllt, hebt die Revisionsinstanz den angefochtenen Entscheid auf und entscheidet neu über die Sache.
+
 2
 
 Hebt die Revisionsinstanz einen Rechtsmittelentscheid auf, kann sie die Sache zum
@@ -3796,6 +3784,7 @@ zurückzuführen, wird die nicht erhobene Steuer samt Zins nachgefordert. Der Re
 
 Hat die steuerpflichtige Person Einkommen, Vermögen, Reingewinn oder Eigenkapital
 in ihrer Steuererklärung vollständig und genau angegeben und haben die Steuerbehörden
+
 119
 
 Fassung gemäss Änderung vom 9. März 2009, in Kraft seit dem 1. Januar 2010 (G 2009 321).
@@ -3853,7 +3842,6 @@ Verwirkung
 
 Das Recht, ein Nachsteuerverfahren einzuleiten, erlischt zehn Jahre nach Ablauf der
 Steuerperiode, für die eine Veranlagung zu Unrecht unterblieben oder eine rechtskräftige Veranlagung unvollständig ist.
-
 2
 Das Recht, die Nachsteuer festzusetzen, erlischt 15 Jahre nach Ablauf der Steuerperiode, auf die sie sich bezieht.
 
@@ -3883,7 +3871,6 @@ Alle Erbinnen und Erben haben unabhängig voneinander Anspruch auf eine vereinfa
 a. die Hinterziehung keiner Steuerbehörde bekannt ist,
 b. sie die Verwaltung bei der Feststellung der hinterzogenen Vermögens- und Einkommenselemente vorbehaltlos unterstützen und
 c. sie sich ernstlich um die Bezahlung der geschuldeten Nachsteuer bemühen.
-
 2
 
 Die Nachsteuer wird für die letzten drei vor dem Todesjahr abgelaufenen Steuerperioden nach den Vorschriften über die ordentliche Veranlagung berechnet und samt Verzugszins nachgefordert.
@@ -4003,7 +3990,6 @@ a. über alle Verhältnisse, die für die Feststellung der Steuerfaktoren der Er
 oder des Erblassers von Bedeutung sein können, wahrheitsgemäss Auskunft zu erteilen,
 b. alle Bücher, Urkunden, Ausweise und Aufzeichnungen, die über den Nachlass Aufschluss verschaffen können, vorzuweisen,
 c. alle Räumlichkeiten und Behältnisse zu öffnen, die der Erblasserin oder dem Erblasser zur Verfügung gestanden haben.
-
 2
 
 Erbinnen und Erben sowie deren gesetzliche Vertreterinnen oder Vertreter, die mit der
@@ -4172,6 +4158,7 @@ Vorauszahlungen
 
 Die Steuerpflichtigen können vor Eintritt der allgemeinen Fälligkeit Vorauszahlungen
 leisten.
+
 2
 
 Der Regierungsrat bestimmt, inwieweit Vorauszahlungen zu verzinsen sind.
@@ -4290,6 +4277,7 @@ Erlass
 Steuerpflichtigen, für die infolge einer Notlage die Bezahlung der Steuern, Bussen,
 Zinsen und Kosten eine grosse Härte bedeuten würde, können die geschuldeten Beträge
 ganz oder teilweise erlassen werden.
+
 1
 
 2
@@ -4361,7 +4349,6 @@ Sicherstellung
 Hat die steuerpflichtige Person keinen Wohnsitz in der Schweiz oder erscheint die Bezahlung der von ihr geschuldeten Steuer als gefährdet, kann die Bezugsbehörde oder die
 Dienststelle Steuern des Kantons auch vor der rechtskräftigen Feststellung des Steuerbetrags jederzeit Sicherstellung verlangen. Die Sicherstellungsverfügung gibt den sicherzustellenden Betrag an und ist sofort vollstreckbar. Sie hat im Betreibungsverfahren die
 gleichen Wirkungen wie ein vollstreckbares Gerichtsurteil.
-
 2
 
 Die Sicherstellung muss in Geld, durch Hinterlegung sicherer, marktgängiger Wertschriften oder durch Bankbürgschaft geleistet werden.
@@ -4452,9 +4439,11 @@ Steuerhinterziehung bleiben vorbehalten.
 Eine Mahnung ist nicht erforderlich bei Verletzung der Aufbewahrungspflicht gemäss
 § 147 Absatz 3 und der Meldepflicht gemäss § 150 Absatz 2.
 3
+
 Werden mit Wirkung für eine juristische Person Verfahrenspflichten verletzt, wird die
 juristische Person gebüsst. Die handelnden Organe oder Vertreterinnen und Vertreter
 können zudem wegen Teilnahme bestraft werden.
+
 4
 Bei Körperschaften und Anstalten des ausländischen Rechts und bei ausländischen
 Personengesamtheiten ohne juristische Persönlichkeit gelten die Absätze 1–3 sinngemäss.
@@ -4489,7 +4478,6 @@ c. Verjährung und Bezug
 1
 
 Die Strafverfolgung verjährt zwei Jahre nach dem rechtskräftigen Abschluss des Verfahrens, in dem die Verfahrenspflichten verletzt wurden.
-
 2
 Die Verjährung wird durch jede Strafverfolgungshandlung gegenüber der steuerpflichtigen Person oder gegenüber einer der in § 213 genannten Personen unterbrochen. Sie
 kann aber insgesamt nicht um mehr als die Hälfte ihrer ursprünglichen Dauer hinausgeschoben werden.
@@ -4653,7 +4641,6 @@ begangene Steuerhinterziehung selbst an, wird von einer Strafverfolgung abgesehe
 a. die Hinterziehung keiner Steuerbehörde bekannt ist,
 b. sie die Verwaltung bei der Festsetzung der Nachsteuer vorbehaltlos unterstützt und
 c. sie sich ernstlich um die Bezahlung der geschuldeten Nachsteuer bemüht.
-
 2
 
 Die straflose Selbstanzeige kann auch eingereicht werden:
@@ -4668,7 +4655,6 @@ Abspaltung begangenen Steuerhinterziehungen.
 
 Die straflose Selbstanzeige muss von den Organen oder Vertretungen der juristischen
 Person eingereicht werden. Von einer Strafverfolgung gegen diese Organe oder Vertretungen wird abgesehen und ihre Solidarhaftung entfällt.
-
 4
 
 Zeigt ein ausgeschiedenes Organmitglied oder eine ausgeschiedene Vertretung der juristischen Person diese wegen Steuerhinterziehung erstmals an und ist die Steuerhinterziehung keiner Steuerbehörde bekannt, wird von einer Strafverfolgung der juristischen
@@ -4755,7 +4741,6 @@ eingestellt.
 
 Wird eine Busse ausgesprochen, trägt die gebüsste Person die Verfahrenskosten. Bei
 Einstellung des Verfahrens werden der betroffenen Person die Kosten ganz oder teilweise überbunden, soweit sie das Verfahren durch eine schuldhafte und erhebliche Verletzung von Rechtspflichten verursacht hat.
-
 3
 
 Der Entscheid wird der betroffenen Person schriftlich eröffnet.
@@ -4794,10 +4779,8 @@ Die Strafverfolgung wegen vollendeter Steuerhinterziehung verjährt zehn Jahre n
 dem Ablauf der Steuerperiode, für welche die steuerpflichtige Person nicht oder unvollständig veranlagt wurde oder der Steuerabzug an der Quelle nicht gesetzmässig erfolgte,
 oder zehn Jahre nach Ablauf des Kalenderjahres, in dem eine unrechtmässige Rückerstattung oder ein ungerechtfertigter Erlass erwirkt wurde oder Nachlasswerte im Inventarverfahren verheimlicht oder beiseite geschafft wurden.
 2
-
 Die Strafverfolgung wegen versuchter Steuerhinterziehung verjährt vier Jahre nach
 dem rechtskräftigen Abschluss des Verfahrens, in dem die versuchte Steuerhinterziehung begangen wurde.
-
 3
 Die Verjährung wird durch jede Strafverfolgungshandlung gegenüber der steuerpflichtigen Person oder gegenüber einer der in § 213 genannten Personen unterbrochen. Die
 Unterbrechung wirkt sowohl gegenüber der steuerpflichtigen Person wie gegenüber diesen andern Personen. Mit jeder Unterbrechung beginnt die Verjährungsfrist von neuem
@@ -4983,10 +4966,12 @@ Sonderregelungen auch für die Gemeindesteuern.
 ... 155
 
 154
+
 Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008
 (G 2007 342).
-155
 Aufgehoben durch Änderung vom 25. Januar 2010, in Kraft seit dem 1. Januar 2013 (G 2010 57).
+
+155
 
 90
 
@@ -5061,7 +5046,6 @@ erhoben.
 
 Gehören die Mitglieder einer Familie verschiedenen Konfessionen an, teilt die Bezugsbehörde den Steueranspruch im Verhältnis der Konfessionsangehörigen zur Gesamtzahl
 der Mitglieder auf. Bei einer gemäss § 17 Absatz 2 besteuerten Erbengemeinschaft richtet sich die Kirchensteuer nach der Konfession der verstorbenen Person.
-
 3
 
 Die Steuerpflicht endet am Tag, an dem die schriftliche Erklärung über den Austritt aus
@@ -5072,98 +5056,24 @@ Bestehen in einer Einwohnergemeinde mehrere Kirchgemeinden verschiedener Konfess
 die beteiligten Kirchgemeinden im Verhältnis der Konfessionsangehörigen aufzuteilen.
 Die juristischen Personen mit konfessionellem Zweck können nur von der Kirchgemeinde ihrer Konfession besteuert werden.
 
-III. Liegenschaftssteuer
-1. Steuerhoheit
-§ 241
-Die Einwohnergemeinden erheben ausser den in Spezialgesetzen vorgesehenen Steuern
-und Abgaben auf den in ihrem Gebiet gelegenen Grundstücken eine Liegenschaftssteuer.
-
-2. Bestand und Umfang der Steuerpflicht
-§ 242
-
-Steuerpflicht
-Die Liegenschaftssteuer ist jährlich von allen natürlichen und juristischen Personen zu
-entrichten, die am 1. Januar Eigentümerinnen oder Eigentümer oder Nutzniesserinnen
-oder Nutzniesser eines Grundstücks sind.
-1
-
-2
-
-Ist die gemäss Absatz 1 steuerpflichtige Person nur beschränkt steuerpflichtig oder endet ihre unbeschränkte Steuerpflicht während des Jahres und wird das Eigentum oder die
-Nutzniessung nach dem 1. Januar auf eine andere Person übertragen, ist die Liegenschaftssteuer je anteilsmässig zu entrichten. Massgebend ist der Zeitpunkt des tatsächlichen Übergangs von Nutzen und Schaden, sofern der Veräusserungsvertrag vor diesem
-Datum abgeschlossen worden ist. Ist der Übergang von Nutzen und Schaden auf einen
-
-92
-
-Nr. 620
-
-vor dem Vertragsabschluss liegenden Zeitpunkt vereinbart, ist für die Zurechnung der
-Zeitpunkt des Vertragsabschlusses massgebend.
-3
-
-Bei Personengesamtheiten ohne juristische Persönlichkeit sind die einzelnen Teilhaberinnen und Teilhaber im Verhältnis ihrer Anteilsberechtigung am Grundstück steuerpflichtig. Die Kollektiv- und Kommanditgesellschaften sowie die Erbengemeinschaften
-im Sinn von § 17 Absatz 2 haften neben den Teilhaberinnen und Teilhabern solidarisch
-für die Liegenschaftssteuer.
-
-§ 243
-
-Steuerbefreiung
-
-Von der Liegenschaftssteuer sind nur befreit
-a. die Grundstücke des Bundes, soweit das Bundesrecht die Besteuerung ausschliesst,
-b. die Grundstücke des Kantons und seiner Anstalten, soweit sie zu dem gemäss § 70
-Absatz 1b steuerbefreiten Vermögen gehören,
-c. die Grundstücke der Einwohner- und der Kirchgemeinden sowie der Gemeindeverbände, soweit sie zu deren gemäss § 70 Absatz 1c und d steuerbefreiten Vermögen
-gehören, 158
-d. die Grundstücke der gemäss § 70 Absatz 1h und i von der Steuerpflicht befreiten juristischen Personen, soweit sie ausschliesslich den steuerbefreiten Zwecken gewidmet sind.
-
-3. Steuerberechnung
-§ 244
-1
-
-Die Liegenschaftssteuer beträgt 0,5 Promille des Steuerwerts gemäss § 48.
-
-2
-
-Der Ertrag fällt zur einen Hälfte der Einwohnergemeinde und zur andern dem Staat
-zu. 159
-
-4. Einsprache
-§ 245
-Gegen die Veranlagung der Liegenschaftssteuer kann die steuerpflichtige Person innert
-30 Tagen nach Zustellung schriftlich Einsprache bei der Einwohnergemeinde erheben.
-
-158
-
-Fassung gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 294).
-Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008
-(G 2007 342).
-
-159
-
-Nr. 620
-
-93
-
-5. Revision
-§ 246
-1
-Ändert sich der Steuerwert gemäss § 48 nach Rechtskraft der Veranlagung infolge
-rückwirkender Inkraftsetzung des Katasterwertes wesentlich, ist die Veranlagung auf
-Antrag oder von Amtes wegen zu revidieren.
-2
-
-Für das Verfahren gelten die Bestimmungen über die Revision sinngemäss.
-
-6. Bezug 160
-§ 246a 161
-Die Liegenschaftssteuer wird durch die Einwohnergemeinde bezogen, auf deren Gebiet
-das Grundstück liegt.
+… 158
+§§ 241–246a 159
 
 D. Schlussbestimmungen
 I. Vollzugsbestimmungen
 § 247
 Der Regierungsrat erlässt eine Vollzugsverordnung.
+
+158
+Der Abschnitt «III. Liegenschaftssteuer» mit den dazugehörigen §§ 241–246a und Zwischentiteln wurde durch die Volksabstimmung vom 9. Februar 2014 aufgehoben. Die Aufhebung trat am 9. Februar
+2014 in Kraft (G 2014 38).
+159
+Der Abschnitt «III. Liegenschaftssteuer» mit den dazugehörigen §§ 241–246a und Zwischentiteln wurde durch die Volksabstimmung vom 9. Februar 2014 aufgehoben. Die Aufhebung trat am 9. Februar
+2014 in Kraft (G 2014 38).
+
+92
+
+Nr. 620
 
 II. Aufhebung und Änderung von Erlassen
 § 248
@@ -5171,77 +5081,67 @@ II. Aufhebung und Änderung von Erlassen
 Aufhebung von Erlassen
 
 Folgende Erlasse werden aufgehoben:
-a. Steuergesetz vom 27. Mai 1946 162,
-b. Gesetz betreffend die Besteuerung der Stifte und Klöster vom 16. Mai 1928 163.
-
-160
-
-Eingefügt durch Änderung vom 25. Januar 2010, in Kraft seit dem 1. Januar 2013 (G 2010 57).
-Eingefügt durch Änderung vom 25. Januar 2010, in Kraft seit dem 1. Januar 2013 (G 2010 57).
-G XIII 243 (SRL Nr. 620)
-163
-G XI 117 (SRL Nr. 186)
-161
-162
-
-94
+a. Steuergesetz vom 27. Mai 1946 160,
+b. Gesetz betreffend die Besteuerung der Stifte und Klöster vom 16. Mai 1928 161.
 
 § 249
 
-Nr. 620
 Änderung von Erlassen
 
-Folgende Erlasse werden gemäss Anhang 164 geändert:
-a. Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches vom 10.
-Dezember 1907 im Kanton Luzern, vom 21. März 1911 165,
-b. Übertretungsstrafgesetz vom 14. September 1976 166,
-c. Gesetz betreffend die Erbschaftssteuern vom 27. Mai 1908 167,
-d. Gesetz über die Handänderungssteuer vom 28. Juni 1983 168,
-e. Gesetz über die Grundstückgewinnsteuer vom 31. Oktober 1961 169,
+Folgende Erlasse werden gemäss Anhang 162 geändert:
+a. Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches vom
+10. Dezember 1907 im Kanton Luzern, vom 21. März 1911 163,
+b. Übertretungsstrafgesetz vom 14. September 1976 164,
+c. Gesetz betreffend die Erbschaftssteuern vom 27. Mai 1908 165,
+d. Gesetz über die Handänderungssteuer vom 28. Juni 1983 166,
+e. Gesetz über die Grundstückgewinnsteuer vom 31. Oktober 1961 167,
 f. Gesetz über die steuerbegünstigten Arbeitsbeschaffungsreserven vom 13. September
-1988 170,
-g. Gesetz über den direkten Finanzausgleich vom 22. Juni 1987 171,
+1988 168,
+g. Gesetz über den direkten Finanzausgleich vom 22. Juni 1987 169,
 h. Gesetz über Abgaben und Beiträge im Tourismus (Tourismusgesetz) vom 30. Januar
-1996 172,
-i. Gesetz über den Feuerschutz vom 5. November 1957 173,
-k. Energiegesetz vom 7. März 1989 174,
-l. Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995 175,
-m. Gesetz über die Familienzulagen vom 10. März 1981 176,
-n. Gesetz über die amtliche Schatzung des unbeweglichen Vermögens (Schatzungsgesetz) vom 27. Juni 1961 177.
+1996 170,
+i. Gesetz über den Feuerschutz vom 5. November 1957 171,
+k. Energiegesetz vom 7. März 1989 172,
+l. Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995 173,
+m. Gesetz über die Familienzulagen vom 10. März 1981 174,
+160
 
-164
+G XIII 243 (SRL Nr. 620)
+G XI 117 (SRL Nr. 186)
+162
 Die Gesetzesänderungen, die der Grosse Rat am 22. November 1999 zusammen mit dem Steuergesetz beschlossen hat, bilden gemäss § 249 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 12. Februar 2000 in der Gesetzessammlung veröffentlicht wurde (G 2000
 88). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhanges mit den Gesetzesänderungen verzichtet.
-165
+163
 SRL Nr. 200
-166
+164
 SRL Nr. 300
-167
+165
 SRL Nr. 630
-168
+166
 SRL Nr. 645
-169
+167
 SRL Nr. 647
-170
+168
 SRL Nr. 861
-171
+169
 SRL Nr. 610
-172
+170
 SRL Nr. 650
-173
+171
 SRL Nr. 740
-174
+172
 SRL Nr. 773
-175
+173
 SRL Nr. 866
-176
+174
 SRL Nr. 885
-177
-SRL Nr. 626
+161
 
 Nr. 620
 
-95
+93
+
+n. Gesetz über die amtliche Schatzung des unbeweglichen Vermögens (Schatzungsgesetz) vom 27. Juni 1961 175.
 
 III. Übergangsbestimmungen
 1. Allgemeine Bestimmungen
@@ -5250,8 +5150,8 @@ Das neue Recht findet erstmals Anwendung auf die im Kalenderjahr 2001 zu Ende ge
 bis und mit 2000 werden nach altem Recht vorgenommen. Vorbehalten bleiben die
 nachstehenden Bestimmungen.
 
-... 178
-§§ 251 und 252 179
+... 176
+§§ 251 und 252 177
 
 3. Vorsorge
 § 253
@@ -5266,23 +5166,25 @@ Von den Renten und Kapitalabfindungen aus beruflicher Vorsorge, die vor dem 1. J
 erbracht worden sind,
 3. der ganze Betrag in den übrigen Fällen.
 
-2
+175
 
+SRL Nr. 626
+Der Zwischentitel «2. Wechsel der zeitlichen Bemessung» und die §§ 251 und 252 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben.
+177
+Der Zwischentitel «2. Wechsel der zeitlichen Bemessung» und die §§ 251 und 252 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben.
+176
+
+94
+
+Nr. 620
+
+2
 Den Leistungen der steuerpflichtigen Person im Sinn von Absatz 1 Ziffern 1 und 2 sind
 die Leistungen von Angehörigen gleichgestellt; dasselbe gilt für die Leistungen von
 Dritten, wenn die steuerpflichtige Person den Versicherungsanspruch durch Erbgang,
 Vermächtnis oder Schenkung erworben hat.
 
-178
-Der Zwischentitel «2. Wechsel der zeitlichen Bemessung» und die §§ 251 und 252 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben.
-179
-Der Zwischentitel «2. Wechsel der zeitlichen Bemessung» und die §§ 251 und 252 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben.
-
-96
-
-Nr. 620
-
-§ 254 180
+§ 254 178
 § 255
 
 Kapitalversicherungen mit Einmalprämie
@@ -5295,8 +5197,8 @@ nach dem 31. Dezember 1998 abgeschlossen wurden.
 Für Renten, die aufgrund einer vor dem 1. Januar 2001 ohne Besteuerung des Liquidationsgewinns erfolgten Geschäftsübergabe an einen Familienangehörigen ausgerichtet
 werden, gilt das alte Recht.
 
-... 181
-§ 257 182
+... 179
+§ 257 180
 
 6. Nach- und Strafsteuern
 § 258
@@ -5305,33 +5207,34 @@ werden, gilt das alte Recht.
 Nachsteuern werden für die Steuerperioden, die vor dem 1. Januar 2001 enden, nach
 altem Recht festgesetzt. Für das Verfahren gilt neues Recht, ebenso für die Verjährung,
 wenn sie am 1. Januar 2001 nach altem Recht noch nicht eingetreten ist.
-2
-Bussen wegen Verletzung von Verfahrenspflichten und Steuerhinterziehung werden
-für Steuerperioden, die vor dem 1. Januar 2001 enden, nach altem Recht festgesetzt, sofern das neue Recht für die betroffene Person nicht milder ist. Für das Verfahren gilt
-neues Recht, ebenso für die Verjährung, wenn sie am 1. Januar 2001 nach altem Recht
-noch nicht eingetreten ist.
 
-180
+178
 
 Aufgehoben durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007
 (G 2007 9).
 Der Zwischentitel «5. Vereine» und § 257 wurden durch Änderung vom 11. September 2006, in Kraft
 seit dem 1. Januar 2007 (G 2007 9), aufgehoben.
-182
+180
 Der Zwischentitel «5. Vereine» und § 257 wurden durch Änderung vom 11. September 2006, in Kraft
 seit dem 1. Januar 2007 (G 2007 9), aufgehoben.
-181
+179
 
 Nr. 620
 
-97
+95
 
+2
+Bussen wegen Verletzung von Verfahrenspflichten und Steuerhinterziehung werden
+für Steuerperioden, die vor dem 1. Januar 2001 enden, nach altem Recht festgesetzt, sofern das neue Recht für die betroffene Person nicht milder ist. Für das Verfahren gilt
+neues Recht, ebenso für die Verjährung, wenn sie am 1. Januar 2001 nach altem Recht
+noch nicht eingetreten ist.
 3
+
 Bussen von Erbinnen und Erben nach § 215 sind nicht mehr vollstreckbar und können
 von den Steuerbehörden nicht mehr verrechnungsweise geltend gemacht werden. Entsprechende Eintragungen im Betreibungsregister werden auf Antrag der betroffenen
-Person gelöscht. 183
+Person gelöscht. 181
 
-§ 258a 184 Nachsteuer bei Erbgängen
+§ 258a 182 Nachsteuer bei Erbgängen
 Auf Erbgängen, die vor Inkrafttreten des Bundesgesetzes über die Vereinfachung der
 Nachbesteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige vom
 20. März 2008 eröffnet wurden, sind die Bestimmungen über die Nachsteuern nach bisherigem Recht anwendbar.
@@ -5339,33 +5242,34 @@ Nachbesteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige v
 7. Kapitalgewinne von Beteiligungsgesellschaften
 § 259
 1
+
 Kapitalgewinne auf Beteiligungen sowie der Erlös aus dem Verkauf von zugehörigen
 Bezugsrechten werden bei der Berechnung des Nettoertrags nach § 82 Absatz 2 nicht
 berücksichtigt, wenn die betreffenden Beteiligungen schon vor dem 1. Januar 1997 im
 Besitz der Kapitalgesellschaft oder der Genossenschaft waren und die erwähnten Gewinne vor dem 1. Januar 2007 erzielt werden.
 2
-
 Für Beteiligungen, die vor dem 1. Januar 1997 im Besitz der Kapitalgesellschaft oder
 der Genossenschaft waren, gelten die Gewinnsteuerwerte zu Beginn des Geschäftsjahres, das im Kalenderjahr 1997 endet, als Gestehungskosten (§ 76 Abs. 4 und § 83).
 3
-
 Überträgt eine Kapitalgesellschaft oder Genossenschaft eine Beteiligung von mindestens 20 Prozent am Grund- oder Stammkapital anderer Gesellschaften, welche vor dem
 1. Januar 1997 in ihrem Besitz war, auf eine ausländische Konzerngesellschaft, wird die
 Differenz zwischen dem Gewinnsteuerwert und dem Verkehrswert der Beteiligung zum
 steuerbaren Reingewinn gerechnet. In diesem Fall gehören die betreffenden Beteiligungen weiterhin zum Bestand der vor dem 1. Januar 1997 gehaltenen Beteiligung. Gleichzeitig ist die Kapitalgesellschaft oder Genossenschaft berechtigt, in der Höhe dieser Differenz eine unbesteuerte Reserve zu bilden. Diese Reserve ist steuerlich wirksam
-aufzulösen, wenn die übertragene Beteiligung an einen konzernfremden Dritten veräussert wird, wenn die Gesellschaft, deren Beteiligungsrechte übertragen wurden, ihre Aktiven und Passiven in wesentlichem Umfang veräussert oder wenn sie liquidiert wird.
-Die Kapitalgesellschaft oder Genossenschaft hat jeder Steuererklärung ein Verzeichnis
-der Beteiligungen beizulegen, für die eine unbesteuerte Reserve im Sinn dieser Bestimmung besteht. Am 31. Dezember 2006 wird die unbesteuerte Reserve steuerneutral aufgelöst.
-183
-184
+aufzulösen, wenn die übertragene Beteiligung an einen konzernfremden Dritten veräus-
+
+181
+182
 
 Eingefügt durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
 Eingefügt durch Änderung vom 9. März 2009, in Kraft seit dem 1. Januar 2010 (G 2009 321).
 
-98
+96
 
 Nr. 620
 
+sert wird, wenn die Gesellschaft, deren Beteiligungsrechte übertragen wurden, ihre Aktiven und Passiven in wesentlichem Umfang veräussert oder wenn sie liquidiert wird.
+Die Kapitalgesellschaft oder Genossenschaft hat jeder Steuererklärung ein Verzeichnis
+der Beteiligungen beizulegen, für die eine unbesteuerte Reserve im Sinn dieser Bestimmung besteht. Am 31. Dezember 2006 wird die unbesteuerte Reserve steuerneutral aufgelöst.
 4
 Sofern das Geschäftsjahr nach dem Inkrafttreten dieses Gesetzes endet, wird die Gewinnsteuer für dieses Geschäftsjahr nach neuem Recht festgesetzt.
 
@@ -5376,25 +5280,26 @@ IV. Direkte Bundessteuer
 Die direkte Bundessteuer der natürlichen Personen wird ab dem Kalenderjahr 2001
 jährlich veranlagt.
 2
+
 Der Abzug der in den Jahren 1999 und 2000 angefallenen ausserordentlichen Aufwendungen erfolgt von den der Steuerperiode 1999/2000 zugrunde gelegten steuerbaren
 Einkommen. Bereits rechtskräftige Veranlagungen werden zugunsten der steuerpflichtigen Person revidiert.
 
+... 183
+§ 261 184
+
 ... 185
-§ 261 186
+§ 262 186
 
-... 187
-§ 262 188
-
+183
+Der Zwischentitel «V. Allgemeiner Fälligkeitstermin» und § 261 wurden durch Änderung vom
+11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben.
+184
+Der Zwischentitel «V. Allgemeiner Fälligkeitstermin» und § 261 wurden durch Änderung vom
+11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben.
 185
-Der Zwischentitel «V. Allgemeiner Fälligkeitstermin» und § 261 wurden durch Änderung vom
-11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben.
-186
-Der Zwischentitel «V. Allgemeiner Fälligkeitstermin» und § 261 wurden durch Änderung vom
-11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben.
-187
 Der Zwischentitel «VI. Beibehaltung der Steuerpflicht am bisherigen Steuerort» und § 262 wurden
 durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben.
-188
+186
 Der Zwischentitel «VI. Beibehaltung der Steuerpflicht am bisherigen Steuerort» und § 262 wurden
 durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), aufgehoben.
 
@@ -5402,18 +5307,18 @@ Nr. 620
 
 VII. Inkrafttreten
 § 263
-Das Gesetz tritt am 1. Januar 2001 in Kraft. Es unterliegt dem fakultativen Referendum 189.
+Das Gesetz tritt am 1. Januar 2001 in Kraft. Es unterliegt dem fakultativen Referendum 187.
 
 Luzern, 22. November 1999
 Im Namen des Grossen Rates
 Der Präsident: Ruedi Lustenberger
 Der Staatsschreiber: Viktor Baumeler
 
-189
+187
 
 Die Referendumsfrist lief am 2. Februar 2000 unbenützt ab (K 2000 287).
 
-99
+97
 
 III. Berechnungstabelle zu § 57 des Steuergesetzes
 Einkommenssteuertarif für Alleinstehende
