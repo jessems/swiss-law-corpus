@@ -3,15 +3,15 @@ jurisdiction: "LU"
 number: "621"
 title: "Steuerverordnung"
 lang: "de"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/51786/de"
+version: "2014-02-09"
+source: "https://www.lexfind.ch/tolv/51790/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9794"
 format: "pdf"
 ---
 
 Nr. 621
 Steuerverordnung
-vom 12. Dezember 2000* (Stand 1. Juli 2013)
+vom 12. Dezember 2000* (Stand 9. Februar 2014)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 6 Unterabsatz e, 21 Absatz 4, 39 Absatz 4, 40 Absatz 1h, 125 Absatz
@@ -239,7 +239,6 @@ e. durch eine ärztlich verordnete Diät entstandene Verpflegungsmehrkosten,
 f. durch Krankheit und Unfall bedingte Mehrkosten des Wohnens, der Bekleidung, der
 Mobilität,
 g. Zahnbehandlungskosten, soweit sie nicht rein kosmetisch bedingt sind.
-
 2
 
 An die Krankheits- und Unfallkosten sind insbesondere Leistungen Dritter aus Versicherung und Haftpflicht sowie die Hilflosenentschädigung anzurechnen. Ergänzungsleistungen zur AHV und IV, andere öffentliche und private Leistungen mit Fürsorgecharakter, Stipendien und Verwandtenunterstützungen sind anzurechnen, soweit sie zur
@@ -269,7 +268,6 @@ Berechnung des Zweitverdienerabzugs
 Als Erwerbseinkommen im Sinn von § 40 Absatz 2 StG gilt bei unselbständiger
 Erwerbstätigkeit das Nettoeinkommen nach Abzug der Beiträge an die Alters- und Hinterbliebenen-, Invaliden-, Arbeitslosen-, Nichtbetriebsunfallversicherung und Erwerbsersatzordnung sowie der Beiträge an die berufliche Vorsorge (2. Säule). Bei selbständiger Erwerbstätigkeit gilt als Erwerbseinkommen der Saldo der Gewinn- und
 Verlustrechnung nach Vornahme allfälliger steuerlicher Berichtigungen.
-
 1
 
 13
@@ -326,7 +324,6 @@ Geschäftsjahr
 Das Geschäftsjahr umfasst bei Selbständigerwerbenden in der Regel 12 Monate.
 
 2
-
 Der Geschäftsabschluss kann ausnahmsweise aus sachlichen, wirtschaftlich vertretbaren Gründen verschoben werden.
 
 16
@@ -405,7 +402,6 @@ Ermässigung der Vermögenssteuer für Beteiligungen
 Ob die Voraussetzungen für eine Ermässigung der Vermögenssteuer im Sinn von § 60
 Absatz 3 StG erfüllt sind, wird nach den Verhältnissen am Vermögensstichtag gemäss
 § 55 Absatz 1 StG beurteilt.
-
 2
 
 In Bezug auf die Beteiligungsquote und die Anzahl Titel sind diejenigen Werte verbindlich, die für die Vermögenssteuer gelten. 23
@@ -493,7 +489,6 @@ Kantons ist vor der Anstellung anzuhören.
 c. Die Stellvertretung ist gewährleistet.
 d. Für den Datenaustausch beziehungsweise die Datenbearbeitung werden die von der
 Dienststelle Steuern des Kantons definierten Anforderungen erfüllt.
-
 2
 
 Die Dienststelle Steuern des Kantons wählt je Einwohnergemeinde mindestens eine
@@ -513,6 +508,7 @@ die Bestimmungen der Absätze 1–3 sinngemäss.
 Steuerkommission
 Zur Beschlussfassung der Steuerkommission sind mindestens zwei Mitglieder erforderlich. Vorbehältlich einer Einspracheverhandlung nach § 156 StG erfolgt die Erledigung
 von Einsprachen auf dem Zirkulationsweg. 28
+
 1
 
 27
@@ -563,6 +559,7 @@ solche bei einer Steuerbehörde angebracht, hat diese den Einsprecher oder die E
 2
 
 Einsprachen ohne einen bestimmten Antrag sind unter Ansetzung einer Frist von mindestens 10 Tagen zur Verbesserung zurückzuweisen, unter Androhung des Nichteintretens bei Unterlassung.
+
 3
 
 Kann den in der Einsprache gestellten Anträgen schon aufgrund der Einspracheschrift
@@ -583,7 +580,6 @@ ist von der Steuerbehörde und der steuerpflichtigen Person zu unterzeichnen.
 
 Die Veranlagung wird mit der Unterzeichnung rechtskräftig. Das Einspracherecht nach
 § 161 Absatz 2 StG bleibt vorbehalten.
-
 29
 
 Aufgehoben durch Änderung vom 30. April 2013, in Kraft seit dem 1. Juli 2013 (G 2013 169).
@@ -725,8 +721,9 @@ Erlassbehörde
 Die Zuständigkeit der Erlassbehörde richtet sich nach dem Betrag des anbegehrten
 Erlasses, der sich aus der direkten Bundessteuer, den Staats- und Gemeindesteuern, Bussen, Mahngebühren und Verfahrenskosten ohne Zinsen aller betroffenen Gemeinden
 summiert. Über Erlassgesuche entscheidet
-a. bis 10 000 Franken die Einwohnergemeinde des Veranlagungsorts,
+a. bis 10000 Franken die Einwohnergemeinde des Veranlagungsorts,
 b. bei mehr als 10 000 Franken die Dienststelle Steuern des Kantons.
+
 1
 
 2
@@ -871,8 +868,10 @@ der Einwohnergemeinde am Wohnsitz der steuerpflichtigen Person.
 1
 
 2
+
 Bei juristischen Personen und Selbständigerwerbenden erfolgt die Ausscheidung durch
 die Veranlagungsbehörde. 36
+
 36
 
 Fassung gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juli 2013 (G 2013 169).
@@ -893,112 +892,109 @@ auf elektronischem Weg zu eröffnen. 37
 Eine Einsprache ist den übrigen Einspracheberechtigten unter Ansetzung einer Frist
 von 30 Tagen zur Vernehmlassung zuzustellen.
 
-II. Liegenschaftssteuer
-§ 51
-1
-
-Die Liegenschaftssteuer ist für das ganze Jahr geschuldet. Änderungen in den Eigentums- oder Nutzniessungsverhältnissen am Grundstück, die nach dem 1. Januar eintreten, sind für Personen, die bis Ende Jahr aufgrund persönlicher Zugehörigkeit im Kanton
-steuerpflichtig sind, ohne Einfluss auf die Steuerpflicht.
-
-2
-Für Grundstücke, die mit einer Nutzniessung belastet sind, hat die Nutzniesserin oder
-der Nutzniesser die Liegenschaftssteuer zu entrichten.
-3
-
-Für Personengesamtheiten ohne juristische Persönlichkeit, die das Eigentum oder die
-Nutzniessung an einem Grundstück haben, ist eine Gesamtveranlagung der Liegenschaftssteuer zulässig. Personengesamtheiten haben auf Verlangen der Veranlagungsbehörde eine Vertretung zu bezeichnen. Unterlassen sie dies, gelten amtliche Mitteilungen
-an Personengesamtheiten als rechtsgültig eröffnet, wenn sie einem handlungsfähigen
-Mitglied der Personengesamtheit zugestellt wurden.
-4
-
-Als wesentliche Änderung des Steuerwertes gemäss § 246 Absatz 1 StG gilt eine
-Änderung um mehr als 400 000 Franken.
+… 38
+§ 51 39
 
 C. Schlussbestimmungen
 I. Aufhebung und Änderung von Erlassen
 § 52
 
 Aufhebung von Erlassen
+
 Folgende Erlasse werden aufgehoben:
 a. Beschluss über die Milderung der kalten Progression im Steuergesetz vom
-23. September 1986 38,
+23. September 1986 40,
+b. Beschluss über die Milderung der kalten Progression im Steuergesetz vom
+28. August 1990 41,
+c. Beschluss über die Milderung der kalten Progression im Steuergesetz vom
+22. September 1992 42,
+d. Vollzugsverordnung zum Steuergesetz vom 7. April 1975 43,
+e. Verordnung über die Gewährung besonderer Steuererleichterungen gemäss § 95 des
+Steuergesetzes vom 13. Februar 1961 44,
+
 37
-38
 
 Fassung gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juli 2013 (G 2013 169).
+Gemäss Änderung vom 6. Mai 2014, rückwirkend in Kraft seit dem 9. Februar 2014 (G 2014 249),
+wurde der Zwischentitel «II. Liegenschaftssteuer» aufgehoben.
+39
+Aufgehoben durch Änderung vom 6. Mai 2014, rückwirkend in Kraft seit dem 9. Februar 2014
+(G 2014 249).
+40
 G 1986 161 (SRL Nr. 620a)
+41
+G 1990 508 (SRL Nr. 620b)
+42
+G 1992 298 (SRL Nr. 620c)
+43
+G 1975 58 (SRL Nr. 621)
+44
+V XVI 140 (SRL Nr. 623)
+38
 
 Nr. 621
 
 17
 
-b. Beschluss über die Milderung der kalten Progression im Steuergesetz vom
-28. August 1990 39,
-c. Beschluss über die Milderung der kalten Progression im Steuergesetz vom
-22. September 1992 40,
-d. Vollzugsverordnung zum Steuergesetz vom 7. April 1975 41,
-e. Verordnung über die Gewährung besonderer Steuererleichterungen gemäss § 95 des
-Steuergesetzes vom 13. Februar 1961 42,
-f. Verordnung über die Grundstückgewinnsteuer und die nachträgliche Vermögenssteuer bei der Veräusserung landwirtschaftlicher Grundstücke im Grenzgebiet vom
-9. September 1986 43,
-g. Verordnung über den zusätzlichen Steuerrückbehalt USA vom 5. Oktober 1953 44.
+f.
+
+Verordnung über die Grundstückgewinnsteuer und die nachträgliche Vermögenssteuer bei der Veräusserung landwirtschaftlicher Grundstücke im Grenzgebiet vom
+9. September 1986 45,
+g. Verordnung über den zusätzlichen Steuerrückbehalt USA vom 5. Oktober 1953 46.
 
 § 53
 
 Änderung von Erlassen
-
-Folgende Erlasse werden gemäss Anhang 45 geändert:
-a. Verordnung über das Verfahren in Erbschaftsfällen vom 6. September 1965 46,
-b. Verordnung zum Stipendiengesetz vom 4. September 1992 47,
-c. Vollziehungsverordnung zum Gesetz über die amtliche Schatzung des unbeweglichen Vermögens (Schatzungsverordnung) vom 24. Juli 1967 48,
+Folgende Erlasse werden gemäss Anhang 47 geändert:
+a. Verordnung über das Verfahren in Erbschaftsfällen vom 6. September 1965 48,
+b. Verordnung zum Stipendiengesetz vom 4. September 1992 49,
+c. Vollziehungsverordnung zum Gesetz über die amtliche Schatzung des unbeweglichen Vermögens (Schatzungsverordnung) vom 24. Juli 1967 50,
 d. Verordnung über die Vollziehung des Gesetzes vom 27. Mai 1908 betreffend die
-Erbschaftssteuern vom 22. Juli 1908 49,
+Erbschaftssteuern vom 22. Juli 1908 51,
 e. Verordnung zum Bundesgesetz über die direkte Bundessteuer vom 6. Dezember
-1994 50,
-f. Verordnung über die Entschädigung im Steuerwesen vom 5. Dezember 1995 51,
-g. Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsverordnung) vom 12. Dezember 1995 52,
-h. Verordnung über die berufliche Vorsorge vom 11. Juni 1996 53,
-i. Sozialhilfeverordnung vom 13. Juli 1990 54.
-39
+1994 52,
+f. Verordnung über die Entschädigung im Steuerwesen vom 5. Dezember 1995 53,
+g. Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsverordnung) vom 12. Dezember 1995 54,
+h. Verordnung über die berufliche Vorsorge vom 11. Juni 1996 55,
+i. Sozialhilfeverordnung vom 13. Juli 1990 56.
 
-G 1990 508 (SRL Nr. 620b)
-G 1992 298 (SRL Nr. 620c)
-41
-G 1975 58 (SRL Nr. 621)
-42
-V XVI 140 (SRL Nr. 623)
-43
-G 1986 154 (SRL Nr. 647a)
-44
-V XIV 900 (SRL Nr. 661)
+... 57
+§ 54 58
+
 45
+
+G 1986 154 (SRL Nr. 647a)
+V XIV 900 (SRL Nr. 661)
 Die Erlassänderungen, die der Regierungsrat am 12. Dezember 2000 zusammen mit der Steuerverordnung beschlossen hat, bilden gemäss § 53 einen Bestandteil dieser Verordnung. Sie wurden in einem
 Anhang wiedergegeben, der am 30. Dezember 2000 in der Gesetzessammlung veröffentlicht wurde
 (G 2000 448). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhanges mit den Erlassänderungen verzichtet.
-46
-SRL Nr. 210
-47
-SRL Nr. 575a
 48
-SRL Nr. 627
+SRL Nr. 210
 49
-SRL Nr. 631
+SRL Nr. 575a
 50
-SRL Nr. 665
+SRL Nr. 627
 51
-SRL Nr. 688
+SRL Nr. 631
 52
-SRL Nr. 866a
+SRL Nr. 665
 53
+SRL Nr. 688
+54
+SRL Nr. 866a
+55
 SRL Nr. 875
-40
+56
+SRL Nr. 892a
+57
+Der Zwischentitel «II. Übergangsbestimmung» und § 54 wurden durch Änderung vom 3. April 2007, in
+Kraft seit dem 1. Januar 2007 (G 2007 42), aufgehoben.
+46
+47
 
 18
 
 Nr. 621
-
-... 55
-§ 54 56
 
 III. Inkrafttreten
 § 55
@@ -1009,12 +1005,7 @@ Im Namen des Regierungsrates
 Der Schultheiss: Max Pfister
 Der Staatsschreiber: Viktor Baumeler
 
-54
+58
 
-SRL Nr. 892a
 Der Zwischentitel «II. Übergangsbestimmung» und § 54 wurden durch Änderung vom 3. April 2007, in
 Kraft seit dem 1. Januar 2007 (G 2007 42), aufgehoben.
-56
-Der Zwischentitel «II. Übergangsbestimmung» und § 54 wurden durch Änderung vom 3. April 2007, in
-Kraft seit dem 1. Januar 2007 (G 2007 42), aufgehoben.
-55
