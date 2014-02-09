@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "140.100"
 title: "Einführungsgesetz zum Bundesgesetz über die Gleichstellung von Frau und Mann"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/140.100/versions/2687/show_as_json"
+version: "2014-02-10"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/140.100/versions/3241/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4068"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über die Gleichstellung von Frau und Mann
 
 (EG GIG)
 
-Vom 26. Juni 1996 (Stand 1. Januar 2011)
+Vom 26. Juni 1996 (Stand 10. Februar 2014)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -77,7 +77,7 @@ beschliesst:
 
 <sup>1</sup> Die ordentlichen und ausserordentlichen Mitglieder der Schlichtungsstelle werden vom Regierungsrat auf Vorschlag der vertretenen Organisationen gewählt.
 
-<sup>2</sup> Vor der Wahl der Präsidentin oder des Präsidenten, der Vizepräsidentin oder des Vizepräsidenten hört der Regierungsrat das kantonale Gleichstellungsbüro an. \*
+<sup>2</sup> Vor der Wahl der Präsidentin oder des Präsidenten, der Vizepräsidentin oder des Vizepräsidenten hört der Regierungsrat das kantonale Gleichstellungsbüro[^2] an. \*
 
 ###### § 8
 
@@ -177,9 +177,27 @@ beschliesst:
 
 ###### § 23
 
-<sup>1</sup> Der kantonale Frauenrat unterstützt das zuständige Departement als Fachkommission.
+<sup>1</sup> Der kantonale Frauenrat[^3] unterstützt das zuständige Departement als Fachkommission.
 
-# IV. Änderung bestehender Erlasse[^2]
+# III.<sup>bis</sup> Ausgewogene Besetzung von Strategie- und Aufsichtsgremien \*
+
+###### § 24 \*
+
+<sup>1</sup> Der Kanton strebt eine ausgewogene Vertretung der Geschlechter in Strategie- und Aufsichtsorganen, namentlich Verwaltungsräten, von öffentlichrechtlichen Anstalten und öffentlichen Unternehmen an.
+
+<sup>2</sup> In Strategie- und Aufsichtsorganen, die vollumfänglich von öffentlichen Organen des Kantons bestellt werden, stellen diese im Rahmen ihrer Wahlbefugnis sicher, dass Frauen und Männer zu mindestens je einem Drittel vertreten sind.
+
+<sup>3</sup> Bestellen öffentliche Organe des Kantons ein Strategie- und Aufsichtsorgan nur teilweise, so kommen sie im Rahmen ihrer Wahlbefugnis der Drittelsquote gemäss Abs. 2 nach und setzen sich bzgl. der Übrigen zu Wählenden dafür ein, dass die Zusammensetzung des gesamten Gremiums den Erfordernissen von Abs. 2 entspricht.
+
+<sup>4</sup> In Verhandlungen zu Vereinbarungen setzt sich der Regierungsrat dafür ein, dass Vorschriften zu Strategie- und Aufsichtsorganen auch den Erfordernissen von Abs. 2 entsprechen.
+
+<sup>5</sup> Die vorstehenden Absätze kommen auch bei Ersatzwahlen zur Anwendung.
+
+###### § 25 \*
+
+<sup>1</sup> Wer den Kanton von Amtes wegen in einem Strategie- und Aufsichtsorgan eines privat- oder gemischtwirtschaftlichen Unternehmens vertritt, setzt sich dafür ein, dass die Zusammensetzung des gesamten Gremiums den Erfordernissen von § 24 Abs. 2 entspricht.
+
+# IV. Änderung bestehender Erlasse[^4]
 
 # V. Inkrafttreten
 
@@ -213,6 +231,9 @@ KB 29.06.1996
 | 13.10.2010 | 01.01.2011 | § 20 | aufgehoben | - |
 | 13.10.2010 | 01.01.2011 | § 21 | aufgehoben | - |
 | 13.10.2010 | 01.01.2011 | § 22 Abs. 1, lit. b) | geändert | - |
+| 09.02.2014 | 10.02.2014 | Titel III.<sup>bis</sup> | eingefügt | - |
+| 09.02.2014 | 10.02.2014 | § 24 | eingefügt | - |
+| 09.02.2014 | 10.02.2014 | § 25 | eingefügt | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -240,6 +261,11 @@ KB 29.06.1996
 | § 20 | 13.10.2010 | 01.01.2011 | aufgehoben | - |
 | § 21 | 13.10.2010 | 01.01.2011 | aufgehoben | - |
 | § 22 Abs. 1, lit. b) | 13.10.2010 | 01.01.2011 | geändert | - |
+| Titel III.<sup>bis</sup> | 09.02.2014 | 10.02.2014 | eingefügt | - |
+| § 24 | 09.02.2014 | 10.02.2014 | eingefügt | - |
+| § 25 | 09.02.2014 | 10.02.2014 | eingefügt | - |
 
 [^1]: SR 151.1.
-[^2]: Die Änderungen anderer Erlasse werden hier nicht abgedruckt.
+[^2]: § 7 Abs. 2: Die heutige Bezeichnung lautet "Abteilung Gleichstellung von Frauen und Männern" (RRB vom 25. 9. 2012).
+[^3]: § 23: Die heutige Bezeichnung lautet "Gleichstellungskommission" (RRB vom 25. 9. 2012).
+[^4]: Die Änderungen anderer Erlasse werden hier nicht abgedruckt.
