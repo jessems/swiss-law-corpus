@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX D/633/2"
 title: "Verordnung zum kantonalen Tierschutz- und Tierseuchengesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/34558/de"
+version: "2014-02-11"
+source: "https://www.lexfind.ch/tolv/34564/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6981"
 format: "pdf"
 ---
@@ -13,10 +13,11 @@ IX D/633/2
 Verordnung zum kantonalen Tierschutz- und
 Tierseuchengesetz
 (Veterinärverordnung)
-Vom 17. September 2013 (Stand 1. Januar 2014)
+Vom 17. September 2013 (Stand 11. Februar 2014)
 
 Der Regierungsrat,
-gestützt auf die Artikel 5, 8, 13, 17, 19–23, 26–28, 33, 38 und 39 des Einführungsgesetzes zum Tierschutzgesetz und zum Tierseuchengesetz 1) und Artikel 9 des Bevölkerungsschutzgesetzes 2),
+gestützt auf die Artikel 5, 8, 13, 17, 19–23, 26–28, 33, 38 und 39 des Einführungsgesetzes zum Tierschutzgesetz und zum Tierseuchengesetz 1) und
+Artikel 9 des Bevölkerungsschutzgesetzes 2),
 verordnet:
 
 1. Allgemeine Bestimmungen
@@ -43,8 +44,9 @@ Beizug der Gemeinden zu Kantonsaufgaben
 
 1
 
-Sind aussergewöhnliche Fälle im Sinne von Artikel 3 Absatz 3 des Gesetzes, die einen Beizug der Gemeinden zur Unterstützung bei kantonalen Vollzugsaufgaben bedingen, voraussehbar, orientiert die kantonale Vollzugsbehörde rechtzeitig den Gemeinderat über den Bedarf. In den übrigen Fällen
-gelangt sie direkt an die betreffenden Gemeindestellen.
+Sind aussergewöhnliche Fälle im Sinne von Artikel 3 Absatz 3 des Gesetzes, die einen Beizug der Gemeinden zur Unterstützung bei kantonalen
+Vollzugsaufgaben bedingen, voraussehbar, orientiert die kantonale
+Vollzugsbehörde rechtzeitig den Gemeinderat über den Bedarf. In den übrigen Fällen gelangt sie direkt an die betreffenden Gemeindestellen.
 2
 Die Entschädigung richtet sich nach dem Zeitaufwand und den Kosten der
 beigezogenen kommunalen Arbeitskräfte.
@@ -155,8 +157,7 @@ Inhaber von tierischen Nebenprodukten müssen diese in die regionalen
 Sammelstellen liefern, sofern sie zu deren Entsorgung nicht selber in der
 Lage sind.
 3
-Wer Tiere schlachtet oder Fleisch verarbeitet und die anfallenden tierischen Nebenprodukte durch Dritte entsorgen lässt, muss dem kantonstierärztlichen Dienst durch Vorlegen schriftlicher Vereinbarungen nachweisen,
-dass die vorschriftsgemässe Entsorgung für mindestens zwei Jahre gesichert ist.
+Wer Tiere schlachtet oder Fleisch verarbeitet und die anfallenden tierischen Nebenprodukte durch Dritte entsorgen lässt, muss dem kantonstierärztlichen Dienst durch Vorlegen schriftlicher Vereinbarungen nachweisen, dass die vorschriftsgemässe Entsorgung für mindestens zwei Jahre gesichert ist.
 4
 Die Gemeinden melden dem Departement die Standorte der von ihnen
 ausgeschiedenen Wasenplätze. Diese müssen die Anforderungen von Anhang 7 der Verordnung über die Entsorgung von tierischen Nebenprodukten
@@ -191,34 +192,28 @@ Entsorgungsgebühren und -beiträge
 
 Die von den Schlachtbetrieben zu entrichtenden Gebühren für die Entsorgung tierischer Abfälle errechnen sich aus den Halte- und den Transportkosten sowie den Entsorgungsgebühren des Extraktionswerkes. Sie betragen
 pro Stück:
-a.
-Grossvieh
-16.00 Franken;
-b.
-Kälber (< 6 Wochen alt)
-8.00 Franken;
-c.
-Schweine
-4.00 Franken;
+a. * Grossvieh
+11.00 Franken;
+b. * Kalb (jünger als sechs Wochen)
+6.00 Franken;
+c. * Schwein
+3.00 Franken;
 3
 
 IX D/633/2
-d.
-Schafe und Ziegen
-3.00 Franken;
-e.
-Zicklein, Milchlämmer
+d. * Schaf und Ziege
+2.00 Franken;
+e. * Zicklein, Milchlamm
 1.00 Franken;
-f.
-Geflügel
-0.24 Franken.
+f. * Geflügel
+0.18 Franken.
 2
 Für die Entsorgung von Fett und Knochen leistet jeder Metzgereibetrieb
 einen Pauschalbetrag, der vom Kantonstierarzt oder von der Kantonstierärztin festgelegt wird. Die Festlegung orientiert sich an der Grösse des Betriebes.
 3
 Der Entsorgungsbeitrag der Nutztierhalter wird pro Nutztier erhoben. Dieser errechnet sich aus den Gesamtkosten für die Entsorgung abzüglich des
-Kantonsbeitrags und der Gebühreneingänge. Der Einzug erfolgt zusammen
-mit jenem der Viehsteuer.
+Kantonsbeitrags und der Gebühreneingänge. Er wird vom Kantonstierarzt
+oder der Kantonstierärztin festgelegt. Der Einzug erfolgt zusammen mit jenem der Viehsteuer. *
 4
 Der Entsorgungsbeitrag der Jäger und Jägerinnen beträgt 10 Franken pro
 gelöstes Patent.
@@ -259,7 +254,6 @@ Tierpfleger oder Tierpflegerinnen melden jeden Verdacht respektive Ausbruch eine
 oder der Betriebsinhaberin. Dieser oder diese veranlasst die Abklärung der
 Krankheitsursache. Im Falle einer Krankheit gemäss Artikel 11 des eidgenössischen Tierseuchengesetzes erstattet er oder sie Meldung beim
 kantonstierärztlichen Dienst.
-
 4
 
 IX D/633/2
@@ -361,7 +355,7 @@ Zeitpunkt der Gesuchseinreichung
 
 1
 
-Das Gesuch zur Erteilung der Bewilligung ist, sofern möglich, vor, spätestens aber vierzehn Tage nach Übernahme des Hundes beim kantonstierärztlichen Dienst einzureichen. Für aus anderen Kantonen oder dem Ausland
+Das Gesuch zur Erteilung der Bewilligung ist, sofern möglich, vor, spätes tens aber vierzehn Tage nach Übernahme des Hundes beim kantonstierärztlichen Dienst einzureichen. Für aus anderen Kantonen oder dem Ausland
 zugezogene Hundehalter beträgt die Frist zur Gesuchseinreichung einen
 Monat seit Wohnsitznahme.
 2
@@ -417,6 +411,24 @@ bestanden haben. Ist dies nicht der Fall, prüft der Kantonstierarzt oder die
 Kantonstierärztin, ob die Haltung des Hundes unter Auflagen zum Schutz
 der Allgemeinheit bewilligt werden kann. Andernfalls wird die Bewilligung
 verweigert.
+Art. 25a * Geltungsbereich der Leinen- und Maulkorbpflicht für Hunde
+auswärtiger Halter
+1
+
+Die Leinen- und Maulkorbpflicht gemäss Artikel 31 Absatz 2 des Gesetzes
+entfällt, wenn die auswärtigen Halter oder Halterinnen:
+a.
+von Hunden gemäss Artikel 19 Buchstaben a–f sowie Mischlingen mit
+Anteilen der betreffenden Rassen über eine Erlaubnis des kantonstierärztlichen Dienstes zum freien Ausführen verfügen; eine solche Erlaubnis wird Haltern und Halterinnen erteilt, welche die persönlichen
+Voraussetzungen gemäss Artikel 21 Absatz 2 erfüllen und eine Prüfung
+gemäss Artikel 24 bestanden haben oder über eine Halterbewilligung
+eines andern Kantons verfügen; zur Gesuchstellung sind die Unterlagen gemäss Artikel 23 einzureichen;
+b.
+von Hunden gemäss Artikel 19 Buchstaben g–l und deren Mischlingen
+eine Prüfung gemäss Artikel 24 bestanden haben oder über eine Halterbewilligung eines anderen Kantons verfügen.
+2
+Die entsprechenden Nachweise sind stets mitzuführen und auf Verlangen
+den zur Kontrolle befugten Personen vorzuweisen.
 Art. 26
 
 Melde- und Registrierstelle; Vereinbarung
@@ -428,6 +440,10 @@ AG (ANIS), Bern, bezeichnet.
 2
 Das Departement schliesst mit der ANIS die entsprechende Vereinbarung
 ab.
+
+7
+
+IX D/633/2
 Art. 27
 
 Stammdaten; Datenerfassung und Datenzugriff der Gemeinden
@@ -436,7 +452,8 @@ Stammdaten; Datenerfassung und Datenzugriff der Gemeinden
 
 Als Stammdaten registriert werden die in Artikel 16 Absatz 3 der eidgenössischen Tierseuchenverordnung aufgeführten Daten.
 2
-Das Departement kann in der Vereinbarung mit ANIS vorsehen, dass zusätzlich zu den Daten gemäss Absatz 1 folgende Angaben registriert werden:
+Das Departement kann in der Vereinbarung mit ANIS vorsehen, dass
+zusätzlich zu den Daten gemäss Absatz 1 folgende Angaben registriert werden:
 a.
 die Erlangung der bundesrechtlich vorgeschriebenen Sachkundenachweise;
 b.
@@ -446,10 +463,6 @@ c.
 Auflagen zur Hundehaltung.
 3
 Es kann für die Registrierung der Zusatzdaten eine andere Stelle vorsehen.
-
-7
-
-IX D/633/2
 Art. 28
 
 Sachkundenachweise
@@ -477,10 +490,9 @@ Meldepflichten des Kantonstierarztes oder der Kantonstierärztin
 
 Der Kantonstierarzt meldet der ANIS beziehungsweise der vom Departement bestimmten Stelle rechtskräftig verfügte Massnahmen zu verhaltensauffälligen Hunden.
 Art. 31
+1
 
 Hundetaxe; Zuschlag
-
-1
 
 Die von den Hundehaltern oder Hundehalterinnen jährlich zu entrichtende
 Taxe beträgt 55 Franken pro Hund ab dem sechsten Lebensmonat.
@@ -496,24 +508,26 @@ für sechs bis elf Hunde
 b.
 ab zwölf Hunden
 500 Franken.
+8
+
+IX D/633/2
 4
+
 Die Einwohnerämter besorgen den Einzug.
-5
 Die Gemeinden entscheiden nach Massgabe von Artikel 33 Absatz 2 des
 Gesetzes über die Erhebung des Gemeindezuschlages.
+5
+
 Art. 32
-1
 
 Übertragung von Hundetaxe und Zuschlag; Rückerstattung
+
+1
 
 Stirbt ein Hund oder wird er dauerhaft nach ausserhalb des Kantons verbracht, können für ihn geleistete Tax- und Zuschlagszahlungen des laufenden Jahres auf einen neu angeschafften Hund übertragen werden.
 2
 Die hälftige Rückerstattung von Taxe und Zuschlag kann verlangt werden,
 wenn das betreffende Tier im ersten Halbjahr abgeht und nicht durch ein anderes ersetzt wird. Das Einwohneramt entscheidet über entsprechende Gesuche.
-
-8
-
-IX D/633/2
 Art. 33
 
 Befreiungsgründe
@@ -551,6 +565,9 @@ ausgebildete Herdenschutzhunde.
 2
 Der Kantonstierarzt oder die Kantonstierärztin entscheidet über entsprechende Gesuche.
 
+9
+
+IX D/633/2
 5. Gebühren und Entschädigungen
 Art. 34
 
@@ -563,14 +580,6 @@ Die Gebühren für Verwaltungsentscheide richten sich nach der Verordnung
 2
 Die Gebühren für Dienstleistungen, die mit einem über die Amtstätigkeit
 hinausgehenden Aufwand verbunden sind, werden nach Personal-, Sachund weiterem Aufwand erhoben.
-
-1)
-
-GS III G/2
-
-9
-
-IX D/633/2
 Art. 35
 
 Entschädigung Dritter für Leistungen im Auftrag des Kantons
@@ -619,28 +628,31 @@ von 80 Rappen pro gefahrenen Kilometer in Rechnung gestellt werden.
 Art. 36
 1
 
-Zur Erhebung der Entsorgungsgebühren und der Entsorgungsbeiträge gemäss Artikel 12 Absatz 1 Buchstaben a und b werden die Rechnungen als
+Zur Erhebung der Entsorgungsgebühren und der Entsorgungsbeiträge
+gemäss Artikel 12 Absatz 1 Buchstaben a und b werden die Rechnungen als
 Verfügungen ausgestaltet.
 2
 Gegen diese Rechnungen kann binnen 30 Tagen beim Kantonstierarzt oder
 bei der Kantonstierärztin Einsprache erhoben werden.
+1)
 
+10
+
+GS III G/2
+
+IX D/633/2
 7. Übergangs- und Schlussbestimmungen
 Art. 37
-1
 
 Bewilligungspflicht von Hundehaltungen
+
+1
 
 Für bereits gehaltene Hunde mit erhöhtem Gefährdungspotenzial (Art. 19)
 und für bestehende Mehrhundehaltungen (Art. 20) muss innert drei Monaten
 seit Inkrafttreten dieser Verordnung ein Bewilligungsgesuch eingereicht werden. Die Anforderungen an die Gesuchsunterlagen richten sich sinngemäss
 nach Artikel 23.
-
-10
-
-IX D/633/2
 2
-
 Für Hunde mit erhöhtem Gefährungspotenzial, die vor dem 1. Juli 2013 geboren sind, entfällt die Bewilligungsvoraussetzung des Bestehens einer anerkannten Prüfung gemäss den Artikeln 24 und 25. Die Bewilligung wird erteilt, wenn kein spezielles Risiko und keine Missachtung des Tierschutzes
 erkennbar sind.
 3
@@ -681,6 +693,19 @@ Hundehalterbrevet (HHB);
 Begleithund (BH);
 3.
 Vielseitigkeitsprüfung für Gebrauchshunde (VPG);
+1)
+2)
+3)
+4)
+
+GS IX D/633/2
+GS IX D/633/3
+GS VI C/4/6
+GS IX D/633/4
+
+11
+
+IX D/633/2
 4.
 Sanitätshunde (SanH);
 5.
@@ -698,25 +723,201 @@ Katastrophenhund (KH);
 Ebenso anerkannt sind:
 1.
 Jagdhunde mit erfüllter Anlageprüfung;
-1)
-2)
-3)
-4)
-
-GS IX D/633/2
-GS IX D/633/3
-GS VI C/4/6
-GS IX D/633/4
-
-11
-
-IX D/633/2
 2.
+Dienst- und Einsatzhunde von Polizei, Militär, REDOG, SAC und Zoll;
 3.
+Blindenführhunde;
 4.
+Therapie- und Assistenzhunde.
 
 12
 
-Dienst- und Einsatzhunde von Polizei, Militär, REDOG, SAC und Zoll;
-Blindenführhunde;
-Therapie- und Assistenzhunde.
+IX D/633/2
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+11.02.2014
+
+11.02.2014
+
+Art. 25a
+
+eingefügt
+
+SBE 2014 04
+
+22.04.2014
+
+01.01.2014
+
+Art. 13 Abs. 1, a.
+
+geändert
+
+SBE 2014 11
+
+22.04.2014
+
+01.01.2014
+
+Art. 13 Abs. 1, b.
+
+geändert
+
+SBE 2014 11
+
+22.04.2014
+
+01.01.2014
+
+Art. 13 Abs. 1, c.
+
+geändert
+
+SBE 2014 11
+
+22.04.2014
+
+01.01.2014
+
+Art. 13 Abs. 1, d.
+
+geändert
+
+SBE 2014 11
+
+22.04.2014
+
+01.01.2014
+
+Art. 13 Abs. 1, e.
+
+geändert
+
+SBE 2014 11
+
+22.04.2014
+
+01.01.2014
+
+Art. 13 Abs. 1, f.
+
+geändert
+
+SBE 2014 11
+
+22.04.2014
+
+01.01.2014
+
+Art. 13 Abs. 3
+
+geändert
+
+SBE 2014 11
+
+13
+
+IX D/633/2
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 13 Abs. 1, a.
+
+22.04.2014
+
+01.01.2014
+
+geändert
+
+SBE 2014 11
+
+Art. 13 Abs. 1, b.
+
+22.04.2014
+
+01.01.2014
+
+geändert
+
+SBE 2014 11
+
+Art. 13 Abs. 1, c.
+
+22.04.2014
+
+01.01.2014
+
+geändert
+
+SBE 2014 11
+
+Art. 13 Abs. 1, d.
+
+22.04.2014
+
+01.01.2014
+
+geändert
+
+SBE 2014 11
+
+Art. 13 Abs. 1, e.
+
+22.04.2014
+
+01.01.2014
+
+geändert
+
+SBE 2014 11
+
+Art. 13 Abs. 1, f.
+
+22.04.2014
+
+01.01.2014
+
+geändert
+
+SBE 2014 11
+
+Art. 13 Abs. 3
+
+22.04.2014
+
+01.01.2014
+
+geändert
+
+SBE 2014 11
+
+Art. 25a
+
+11.02.2014
+
+11.02.2014
+
+eingefügt
+
+SBE 2014 04
+
+14
