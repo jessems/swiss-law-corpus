@@ -4,8 +4,8 @@ sr: "946.231.132.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/107"
 title: "Ordinanza del 2 febbraio 2011 che istituisce provvedimenti nei confronti di talune persone originarie della Repubblica araba d'Egitto"
 lang: "it"
-version: "2012-09-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/107/20120906/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-107-20120906-it-pdf-a.pdf"
+version: "2014-02-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/107/20140211/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-107-20140211-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 che istituisce provvedimenti nei confronti di talune
 persone originarie della Repubblica araba d’Egitto
-del 2 febbraio 2011 (Stato 6 settembre 2012)
+del 2 febbraio 2011 (Stato 11 febbraio 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 184 capoverso 3 della Costituzione federale1,
@@ -58,7 +58,7 @@ RS 101
 
 946.231.132.1
 
-Commercio con l'estero
+Commercio con l’estero
 
 c.
 
@@ -110,7 +110,7 @@ giudizio delle infrazioni.
 
 RS 313.0
 
-Provvedimenti nei confronti di talune persone originarie d’Egitto
+Provvedimenti nei confronti di talune persone originarie d’Egitto. O
 
 946.231.132.1
 
@@ -124,16 +124,22 @@ Art. 7
 
 Entrata in vigore
 
-La presente ordinanza entra in vigore l’11 febbraio 2011 alle ore 17.30 e con effetto
-sino al 10 febbraio 2014.
+1 La presente ordinanza entra in vigore l’11 febbraio 2011 alle ore 17.30 e con
+
+effetto sino al 10 febbraio 2014.
+2 La validità della presente ordinanza è prorogata fino al 10 febbraio 2017.3
+
+3
+
+Introdotto dal n. I dell’O del 18 dic. 2013, in vigore dall’11 feb. 2014 (RU 2013 5497).
 
 3
 
 946.231.132.1
 
-Commercio con l'estero
+Commercio con l’estero
 
-Allegato3
+Allegato4
 (art. 1 cpv. 1)
 
 Persone fisiche, imprese e organizzazioni alle quali si applicano
@@ -167,14 +173,14 @@ ex Ministro dell’alloggio e dello sviluppo urbano
 Mona Salah El Din El Monayeri, nata il 7 novembre 1954,
 moglie di Mohamed Ibrahim Ibrahim Soliman
 Yassin Ibrahim Lotfy Mansour, nato l’8 agosto 1961, imprenditore
-3
+4
 
 4
 
 Aggiornato dai n. I delle O del DFAE del 16 feb. 2011 (RU 2011 803) e del 4 set. 2012,
 in vigore dal 6 set. 2012 (RU 2012 4613).
 
-Provvedimenti nei confronti di talune persone originarie d’Egitto
+Provvedimenti nei confronti di talune persone originarie d’Egitto. O
 
 946.231.132.1
 
@@ -206,4 +212,4 @@ Hussein Rasikh (passaporto numero A00533208)
 
 6
 
-Commercio con l'estero
+Commercio con l’estero

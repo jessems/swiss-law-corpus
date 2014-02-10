@@ -4,8 +4,8 @@ sr: "946.231.132.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/107"
 title: "Verordnung vom 2. Februar 2011 über Massnahmen gegen gewisse Personen aus der Arabischen Republik Ägypten"
 lang: "de"
-version: "2012-09-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/107/20120906/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-107-20120906-de-pdf-a.pdf"
+version: "2014-02-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/107/20140211/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-107-20140211-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 über Massnahmen gegen gewisse Personen aus der
 Arabischen Republik Ägypten
-vom 2. Februar 2011 (Stand am 6. September 2012)
+vom 2. Februar 2011 (Stand am 11. Februar 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 184 Absatz 3 der Bundesverfassung1,
@@ -115,7 +115,7 @@ wendbar. Das Eidgenössische Finanzdepartement ist mit der Verfolgung und Beurte
 
 SR 313.0
 
-Massnahmen gegen gewisse Personen aus Ägypten
+Massnahmen gegen gewisse Personen aus Ägypten. V
 
 946.231.132.1
 
@@ -129,8 +129,15 @@ Art. 7
 
 Inkrafttreten
 
-Diese Verordnung tritt am 11. Februar 2011 um 17.30 Uhr in Kraft und gilt bis zum
-10. Februar 2014.
+1 Diese Verordnung tritt am 11. Februar 2011 um 17.30 Uhr in Kraft und gilt bis
+
+zum 10. Februar 2014.
+2 Die Geltungsdauer dieser Verordnung wird bis zum 10. Februar 2017 verlängert.3
+
+3
+
+Eingefügt durch Ziff. I der V vom 18. Dez. 2013, in Kraft seit 11. Febr. 2014
+(AS 2013 5497).
 
 3
 
@@ -138,7 +145,7 @@ Diese Verordnung tritt am 11. Februar 2011 um 17.30 Uhr in Kraft und gilt bis zu
 
 Aussenhandel
 
-Anhang3
+Anhang4
 (Art. 1 Abs. 1)
 
 Natürliche Personen, Unternehmen und Organisationen,
@@ -172,14 +179,14 @@ Mohamed Ibrahim Ibrahim Soliman, geboren am 6. Juni 1946,
 ehemaliger Minister für Wohnungsbau und Stadtentwicklung
 Mona Salah El Din El Monayeri, geboren am 7. November 1954,
 Ehefrau von Mohamed Ibrahim Ibrahim Soliman
-3
+4
 
 4
 
 Bereinigt gemäss Ziff. I der V des EDA vom 16. Febr. 2011 (AS 2011 803) und vom
 4. Sept. 2012, in Kraft seit 6. Sept. 2012 (AS 2012 4613).
 
-Massnahmen gegen gewisse Personen aus Ägypten
+Massnahmen gegen gewisse Personen aus Ägypten. V
 
 946.231.132.1
 
