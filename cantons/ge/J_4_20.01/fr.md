@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 20.01"
 title: "Règlement d’application de la loi sur les prestations fédérales complémentaires à l’assurance-vieillesse et survivants et à l’assurance-invalidité"
 lang: "fr"
-version: "2012-11-01"
-source: "https://www.lexfind.ch/tolv/180116/fr"
+version: "2014-02-12"
+source: "https://www.lexfind.ch/tolv/180117/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31915"
 format: "pdf"
 ---
@@ -35,7 +35,7 @@ Art. 4 (7) Séjour dans un home ou dans un établissement médico-social
 au prix de pension agréé par l'autorité cantonale, conformément à la loi sur la gestion des établissements pour personnes âgées, du 4 décembre 2009, et à la loi sur l'intégration des
 personnes handicapées, du 16 mai 2003.(11)
 2 Le forfait pour dépenses personnelles s'élève à 3 600 F par an pour les personnes âgées et à 5 400 F par an pour les personnes invalides. Il est versé par mensualités avec la
-prestation. Il est de 120 F par an lorsque la personne dispose d'un montant capitalisé de 1 200 F pour les personnes âgées, respectivement 1 800 F pour les personnes invalides. (10)
+prestation. (15)
 3 Tant qu’une personne invalide séjourne dans un établissement pour personnes handicapées, même lorsqu’elle atteint l’âge de la retraite, son forfait pour dépenses personnelles est
 celui des personnes invalides.(12)
 Art. 5 (7) Frais de maladie et d'invalidité
@@ -168,6 +168,7 @@ survivants et à l’assurance-invalidité
 01.01.2011
 27.06.2012
 01.11.2012
+05.02.2014
 
 11.11.2008
 01.01.2009
@@ -177,6 +178,7 @@ survivants et à l’assurance-invalidité
 01.01.2011
 01.11.2012
 01.11.2012
+12.02.2014
 
 Modifications et commentaire :
 1. n.t. : 2, 3/1, 4/2, 11
@@ -198,3 +200,4 @@ a. : 2, 3
 13. n.t. : rectification selon 7C/1, B 2 05 (16/3)
 14. n.t. : 7/2
 a. changement de la référence du règlement (anc. J 7 10.01)
+15. n.t. : 4/2
