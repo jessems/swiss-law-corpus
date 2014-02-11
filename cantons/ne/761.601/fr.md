@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NE"
 number: "761.601"
-title: "Arrêté d'application de la loi concernant l'élimination des véhicules automobiles"
+title: "Arrêté d'application de la loi concernant l'élimination des véhicules automobiles, des remorques et des bateaux"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/56481/fr"
+version: "2014-02-12"
+source: "https://www.lexfind.ch/tolv/56483/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10633"
 format: "pdf"
 ---
@@ -14,27 +14,27 @@ format: "pdf"
 mars
 1974
 
-Arrêté
-d'application de la loi concernant
-l'élimination des véhicules automobiles
+Arrêté1)
+d'application de la loi concernant l'élimination des
+véhicules automobiles, des remorques et des bateaux
 
 Etat au
-er
-1 août 2013
+12 février 2014
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi concernant l'élimination des véhicules automobiles et autres objets
-abandonnés, du 18 octobre 19711);
+abandonnés, du 18 octobre 19712);
 sur la proposition du conseiller d'Etat, chef du département des Travaux
 publics,
 arrête:
 
 Autorité
-Article premier2) 1L'application de la loi concernant l'élimination des
+Article premier3) 1L'application de la loi concernant l'élimination des
 compétente
-véhicules automobiles et autres objets abandonnés, du 18 octobre 19713)
+véhicules automobiles, des remorques et des bateaux, du 18 octobre 19714)
 a) Département du
 développement (abrégée ci-après: "loi") incombe au Département du développement territorial
+5)
 territorial et de et de l'environnement (ci-après: le département).
 l'environnement 2
 
@@ -44,14 +44,14 @@ l'aménagement du territoire et à celle de la police cantonale.
 
 b) Communes
 
-Art. 2 1Il incombe à chaque commune d'organiser un service de surveillance
-de son territoire et de faire évacuer tout véhicule automobile ou autre objet
-abandonné sur une place désignée par elle-même ou par l'Etat, cela selon la
-nature de l'objet.
+Art. 26) 1Il incombe à chaque commune d'organiser un service de surveillance
+de son territoire et de faire évacuer tout véhicule automobile, remorques ou
+bateaux ainsi que toute partie de ces derniers abandonnés sur une place
+désignée par elle-même ou par l'Etat, cela selon la nature de l'objet.
 2
 
 En cas de besoin, le service communal compétent alerte le département pour
-faire application de l'article 2 de la loi4).
+faire application de l'article 2 de la loi7).
 Véhicules
 automobiles,
 véhicules
@@ -70,18 +70,24 @@ contrôle et parqués à la vue du public sur un bien-fonds public ou privé son
 considérés comme abandonnés et assujettis à la loi, à moins de se trouver
 dans un endroit admis par l'autorité chargée d'appliquer la législation sur les
 constructions et l'aménagement du territoire.
-
-RLN V 592
 1)
-Actuellement L sur l'élimination des véhicules automobiles du 18 octobre 1971 (RSN 761.60)
+
+Teneur selon A du 12 février 2014 (FO 2014 N° 7) avec effet immédiat
+RLN V 592
 2)
+Actuellement L sur l'élimination des véhicules automobiles du 18 octobre 1971 (RSN 761.60)
+3)
+Teneur selon A du 12 février 2014 (FO 2014 N° 7) avec effet immédiat
+4)
+Actuellement L sur l'élimination des véhicules automobiles du 18 octobre 1971 (RSN 761.60)
+5)
 Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
 er
 26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
-3)
-Actuellement L sur l'élimination des véhicules automobiles du 18 octobre 1971 (RSN 761.60)
-4)
+6)
+Teneur selon A du 12 février 2014 (FO 2014 N° 7) avec effet immédiat
+7)
 Actuellement L sur l'élimination des véhicules automobiles du 18 octobre 1971 (RSN 761.60)
 
 1
@@ -94,7 +100,7 @@ automobiles à des fins commerciales, notamment en vue de leur réparation ou
 stationnement de
 de leur vente, ne peut être ouverte, transformée ou agrandie sans un permis
 véhicules
-5)
+8)
 automobiles à des délivré conformément à la loi sur les constructions, du 12 février 1957 .
 fins commerciales 2
 Ce permis est subordonné aux conditions suivantes:
@@ -125,55 +131,45 @@ moyennant observation de toutes les conditions prévues par ledit article.
 Autres objets
 abandonnés
 
-Art. 6 Sont assimilés aux véhicules automobiles et parties de véhicules
-automobiles abandonnés et doivent ainsi être traités conformément aux
-articles premier à 6 de la loi tous les objets abandonnés en matière
-principalement métallique, dont le poids est supérieur à 30 kilos.
+Art. 69)
 
 Taxe unique
 
-Art. 76) 1Tous les véhicules automobiles immatriculés pour la première fois
-dans le canton sont soumis dès le 1er janvier 1973 au paiement d'une taxe
-unique de 100 francs.
-2
+Art. 710)
 
-La taxe est réduite à:
-
-a) Fr. 10.–
-b) Fr. 20.–
 Arrêtés abrogés
-
-Pour les motocycles légers (plaques de contrôle jaunes);
-Pour les autres motocycles (plaques de contrôle blanches).
 
 Art. 8 Sont abrogés:
 a) l'arrêté concernant le paiement d'une taxe unique pour tous les véhicules
 automobiles immatriculés pour la première fois dans le canton, du 22
-décembre 19727);
+décembre 197211);
 b) l'arrêté soumettant les motocycles immatriculés pour la première fois dans
-le canton au paiement d'une taxe unique, du 29 décembre 19728).
+le canton au paiement d'une taxe unique, du 29 décembre 197212).
 
 Dispositions
 transitoires
 
 Art. 9 Le département prend d'office toutes mesures pour que les places de
 parc privées, qui sont destinées au stationnement de véhicules automobiles à
-5)
-6)
-7)
-8)
-
-2
-
-RLN II 638; actuellement L du 25 mars 1996 (RSN 720.0)
-Teneur selon A du 4 juillet 1994 (FO 1994 N° 51)
-RLN V 222
-RLN V 237
-
-761.601
 des fins commerciales et qui ont été ouvertes, transformées ou agrandies
 avant l'entrée en vigueur du présent arrêté, soient conformes aux articles 4 et
 5.
+
+8)
+
+RLN II 638; actuellement L du 25 mars 1996 (RSN 720.0)
+Abrogé par A du 12 février 2014 (FO 2014 N° 7) avec effet immédiat
+10)
+Abrogé par A du 12 février 2014 (FO 2014 N° 7) avec effet immédiat
+11)
+RLN V 222
+12)
+RLN V 237
+9)
+
+2
+
+761.601
 Dispositions
 finales
 
