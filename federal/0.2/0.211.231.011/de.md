@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/380"
 title: "Übereinkommen vom 19. Oktober 1996 über die Zuständigkeit, das anzuwendende Recht, die Anerkennung, Vollstreckung und Zusammenarbeit auf dem Gebiet der elterlichen Verantwortung und der Massnahmen zum Schutz von Kindern (Haager Kindesschutzübereinkommen, HKsÜ)"
 short: "HKsÜ"
 lang: "de"
-version: "2011-05-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/380/20110512/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-380-20110512-de-pdf-a.pdf"
+version: "2014-02-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/380/20140213/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-380-20140213-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Von der Bundesversammlung genehmigt am 21. Dezember 20072
 Schweizerische Ratifikationsurkunde hinterlegt am 27. März 2009
 In Kraft getreten für die Schweiz am 1. Juli 2009
 
-(Stand am 12. Mai 2011)
+(Stand am 13. Februar 2014)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 in der Erwägung, dass der Schutz von Kindern im internationalen Bereich verbessert
@@ -117,7 +117,7 @@ die Vormundschaft, die Beistandschaft7 und entsprechende Einrichtungen;
 Deutschland (DE): das Recht zum persönlichen Umgang
 DE: die Pflegschaft; AT: die besondere Sachwalterschaft
 
-Elterliche Verantwortung und Massnahmen zum Schutz der Kinder
+Haager Kindesschutzübereinkommen
 
 0.211.231.011
 
@@ -244,7 +244,7 @@ Art. 8
 
 4
 
-Elterliche Verantwortung und Massnahmen zum Schutz der Kinder
+Haager Kindesschutzübereinkommen
 
 0.211.231.011
 
@@ -351,7 +351,7 @@ anerkannt werden.
 
 6
 
-Elterliche Verantwortung und Massnahmen zum Schutz der Kinder
+Haager Kindesschutzübereinkommen
 
 0.211.231.011
 
@@ -431,7 +431,7 @@ anderen Staates anzuwenden. Betrachtet sich das Recht dieses anderen Nichtvertra
 anzuwenden.
 8
 
-Elterliche Verantwortung und Massnahmen zum Schutz der Kinder
+Haager Kindesschutzübereinkommen
 
 0.211.231.011
 
@@ -519,7 +519,7 @@ Zentrale Behörde in diesem Staat gerichtet werden können.
 
 10
 
-Elterliche Verantwortung und Massnahmen zum Schutz der Kinder
+Haager Kindesschutzübereinkommen
 
 0.211.231.011
 
@@ -624,7 +624,7 @@ DE: des Rechts zum persönlichen Umgang
 DE: des Rechts zum persönlichen Umgang
 DE: des Rechts zum persönlichen Umgang
 
-Elterliche Verantwortung und Massnahmen zum Schutz der Kinder
+Haager Kindesschutzübereinkommen
 
 0.211.231.011
 
@@ -696,7 +696,7 @@ Regeln dieses Übereinkommens nicht auf Kollisionen anwenden, die allein zwische
 
 DE: Legalisation
 
-Elterliche Verantwortung und Massnahmen zum Schutz der Kinder
+Haager Kindesschutzübereinkommen
 
 0.211.231.011
 
@@ -811,7 +811,7 @@ SR 0.211.230.02
 DE: das Recht zum persönlichen Umgang
 [BS 11 800. AS 1977 766]
 
-Elterliche Verantwortung und Massnahmen zum Schutz der Kinder
+Haager Kindesschutzübereinkommen
 
 0.211.231.011
 
@@ -890,7 +890,7 @@ der Gebietseinheiten notifiziert, auf die dieses Übereinkommen angewendet wird.
 
 18
 
-Elterliche Verantwortung und Massnahmen zum Schutz der Kinder
+Haager Kindesschutzübereinkommen
 
 0.211.231.011
 
@@ -973,7 +973,7 @@ Staat, der zur Zeit der Achtzehnten Tagung der Haager Konferenz für Internation
 
 20
 
-Elterliche Verantwortung und Massnahmen zum Schutz der Kinder
+Haager Kindesschutzübereinkommen
 
 0.211.231.011
 
@@ -993,7 +993,7 @@ E-Mail: kindesschutz@bj.admin.ch
 
 Personen-, Familien, Erb- und Sachenrecht
 
-Geltungsbereich am 12. Mai 201119
+Geltungsbereich am 13. Februar 201419
 Vertragsstaaten
 
 Ratifikation
@@ -1005,25 +1005,35 @@ Albanien*
 Armenien*
 Australien
 Bulgarien*
+Dänemark* a
 Deutschland*
 Dominikanische Republik
 Ecuador
 Estland*
 Finnland*
 Frankreich*
+Griechenland*
 Irland*
 Kroatien*
+Lesotho
 Lettland*
 Litauen*
 Luxemburg*
+Malta*
 Marokko
 Monaco
+Montenegro
 Niederlande*
 Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
 Österreich*
 Polen*
+Portugal*
 Rumänien*
+Russland*
 Schweiz*
+Schweden*
 Slowakei*
 Slowenien*
 Spanien*
@@ -1031,7 +1041,6 @@ Tschechische Republik*
 Ukraine*
 Ungarn*
 Uruguay
-Zypern*
 
 18. Mai
 2006 B
@@ -1041,6 +1050,8 @@ Zypern*
 2003
 8. März
 2006 B
+30. Juni
+2011
 17. September 2010
 14. Dezember 2009 B
 5. November 2002 B
@@ -1049,40 +1060,28 @@ Zypern*
 19. November 2010
 15. Oktober
 2010
+7. November 2012
 30. September 2010
 4. September 2009
+18. Juni
+2012 B
 12. Dezember 2002
 29. Oktober
 2003 B
 5. August
 2010
+24. Februar
+2011 B
 22. August
 2002
 14. Mai
 1997
+14. Februar
+2012 B
 31. Januar
 2011
 31. Januar
 2011
-22. Dezember 2010
-27. Juli
-2010
-8. September 2010
-27. März
-2009
-21. September 2001
-11. Oktober
-2004
-6. September 2010
-13. März
-2000
-3. April
-2007 B
-13. Januar
-2006
-17. November 2009
-21. Juli
-2010
 
 1. April
 2007
@@ -1092,6 +1091,8 @@ Zypern*
 2003
 1. Februar
 2007
+1. Oktober
+2011
 1. Januar
 2011
 1. Oktober
@@ -1103,28 +1104,70 @@ Zypern*
 2011
 1. Februar
 2011
+1. Juni
+2012
 1. Januar
 2011
 1. Januar
 2010
+1. Juni
+2013
 1. April
 2003
 1. September 2004
 1. Dezember 2010
+1. Januar
+2012
 1. Dezember 2002
 1. Januar
 2002
+1. Januar
+2013
 1. Mai
 2011
+1. Mai
+2011
+
+31. Januar
+2011
+22. Dezember 2010
+27. Juli
+2010
+14. April
+2011
+8. September 2010
+20. August
+2012 B
+27. März
+2009
+26. September 2012
+21. September 2001
+11. Oktober
+2004
+6. September 2010
+13. März
+2000
+3. April
+2007 B
+13. Januar
+2006
+17. November 2009
+
 1. Mai
 2011
 1. April
 2011
 1. November 2010
+1. August
+2011
 1. Januar
 2011
+1. Juni
+2013
 1. Juli
 2009
+1. Januar
+2013
 1. Januar
 2002
 1. Februar
@@ -1139,25 +1182,51 @@ Zypern*
 2006
 1. März
 2010
-1. November 2010
-
-*
-
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
-der Haager Konferenz: http://www.hcch.net/index_fr.php eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 19
 
-AS 2009 3105 und 2011 2965. Eine aktualisierte Fassung des Geltungsbereiches findet
-sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
-
 22
 
-Elterliche Verantwortung und Massnahmen zum Schutz der Kinder
+AS 2009 3085, 2011 2965 und 2014 543. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.211.231.011
+
+Haager Kindesschutzübereinkommen
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Vereinigtes Königreich*
+Gibraltar
+Zypern*
+
+27. Juli
+27. Juli
+21. Juli
+
+*
+
+a
+
+Inkrafttreten
+
+2012
+2012
+2010
+
+1. November 2012
+1. November 2012
+1. November 2010
+
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
+der Haager Konferenz: http://hcch.e-vision.nl/index_fr.php eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Der Beitritt Albaniens, Armeniens, Ecuadors, der Dominikanischen Republik und der
+Ukraine wurde durch Dänemark nicht angenommen.
 
 Vorbehalte und Erklärungen
 Schweiz

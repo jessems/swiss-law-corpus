@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/380"
 title: "Convention du 19 octobre 1996 concernant la compétence, la loi applicable, la reconnaissance, l'exécution et la coopération en matière de responsabilité parentale et de mesures de protection des enfants (Convention HCCH Protection des enfants de 1996, CLaH 96)"
 short: "CLaH 96"
 lang: "fr"
-version: "2011-05-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/380/20110512/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-380-20110512-fr-pdf-a.pdf"
+version: "2014-02-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/380/20140213/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-380-20140213-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Approuvée par l’Assemblée fédérale le 21 décembre 20071
 Instrument de ratification déposé par la Suisse le 27 mars 2009
 Entrée en vigueur pour la Suisse le 1er juillet 2009
 
-(Etat le 12 mai 2011)
+(Etat le 13 février 2014)
 
 Les Etats signataires de la présente Convention,
 considérant qu’il convient de renforcer la protection des enfants dans les situations à
@@ -978,7 +978,7 @@ des enfants. Conv.
 
 0.211.231.011
 
-Champ d’application le 12 mai 20116
+Champ d’application le 13 février 20146
 Etats parties
 
 Ratification
@@ -992,29 +992,36 @@ Autriche*
 Bulgarie*
 Chypre*
 Croatie*
+Danemark* a
 Equateur
 Espagne*
 Estonie*
 Finlande*
 France*
+Grèce*
 Hongrie*
 Irlande*
+Lesotho
 Lettonie*
 Lituanie*
 Luxembourg*
+Malte*
 Maroc
 Monaco
+Monténégro
 Pays-Bas*
 Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
 Pologne*
+Portugal*
 République dominicaine
 République tchèque*
 Roumanie*
+Royaume-Uni*
+Gibraltar
+Russie*
 Slovaquie*
-Slovénie*
-Suisse*
-Ukraine*
-Uruguay
 
 18 mai
 17 septembre
@@ -1024,31 +1031,25 @@ Uruguay
 8 mars
 21 juillet
 4 septembre
+30 juin
 5 novembre
 6 septembre
 6 août
 19 novembre
 15 octobre
+7 novembre
 13 janvier
 30 septembre
+18 juin
 12 décembre
 29 octobre
 5 août
+24 février
 22 août
 14 mai
+14 février
 31 janvier
 31 janvier
-27 juillet
-14 décembre
-13 mars
-8 septembre
-21 septembre
-11 octobre
-27 mars
-3 avril
-17 novembre
-
-Entrée en vigueur
 
 2006 A
 2010
@@ -1058,29 +1059,25 @@ Entrée en vigueur
 2006 A
 2010
 2009
+2011
 2002 A
 2010
 2002 A
 2010
 2010
+2012
 2006
 2010
+2012 A
 2002
 2003 A
 2010
+2011 A
 2002
 1997
+2012 A
 2011
 2011
-2010
-2009 A
-2000
-2010
-2001
-2004
-2009
-2007 A
-2009
 
 1er avril
 1er janvier
@@ -1090,29 +1087,25 @@ Entrée en vigueur
 1er février
 1er novembre
 1er janvier
+1er octobre
 1er septembre
 1er janvier
 1er juin
 1er mars
 1er février
+1er juin
 1er mai
 1er janvier
+1er juin
 1er avril
 1er septembre
 1er décembre
+1er janvier
 1er décembre
 1er janvier
+1er janvier
 1er mai
 1er mai
-1er novembre
-1er octobre
-1er janvier
-1er janvier
-1er janvier
-1er février
-1er juillet
-1er février
-1er mars
 
 2007
 2011
@@ -1122,47 +1115,130 @@ Entrée en vigueur
 2007
 2010
 2010
-2003
 2011
 2003
 2011
+2003
 2011
+2011
+2012
 2006
 2011
+2013
 2003
 2004
 2010
+2012
 2002
 2002
+2013
 2011
 2011
-2010
-2010
-2002
-2011
-2002
-2005
-2009
-2008
-2010
 
-*
+31 janvier
+27 juillet
+14 avril
+14 décembre
+13 mars
+8 septembre
+27 juillet
+27 juillet
+20 août
+21 septembre
 
-Réserves et déclarations.
-Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
-RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
-de la Conférence de La Haye: http://hcch.e-vision.nl/index_fr.php ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+2011
+2010
+2011
+2009 A
+2000
+2010
+2012
+2012
+2012 A
+2001
+
+1er mai
+1er novembre
+1er août
+1er octobre
+1er janvier
+1er janvier
+1er novembre
+1er novembre
+1er juin
+1er janvier
+
+2011
+2010
+2011
+2010
+2002
+2011
+2012
+2012
+2013
+2002
 
 6
 
-RO 2009 3104 et 2011 2965. Une version du champ d’application mise à jour est publiée
-sur le site web du DFAE (http://www.dfae.admin.ch/traites).
+Entrée en vigueur
+
+RO 2009 3104, 2011 2965, 2014 543. Une version du champ d’application mise à jour est
+publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
 
 21
 
 0.211.231.011
 
 Droit des personnes, de la famille et des successions. Droits réels
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Slovénie*
+Suède*
+Suisse*
+Ukraine*
+Uruguay
+
+11 octobre
+26 septembre
+27 mars
+3 avril
+17 novembre
+
+*
+
+a
+
+Entrée en vigueur
+
+2004
+2012
+2009
+2007 A
+2009
+
+1er février
+1er janvier
+1er juillet
+1er février
+1er mars
+
+2005
+2013
+2009
+2008
+2010
+
+Réserves et déclarations.
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
+RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
+de la Conférence de La Haye: http://hcch.e-vision.nl/index_fr.php ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+L’adhésion de l’Albanie, de l’Arménie, de l’Equateur, de la République dominicaine et
+de l’Ukraine n’est pas acceptée par le Danemark.
 
 Réserves et déclarations
 Suisse
