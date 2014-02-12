@@ -4,8 +4,8 @@ sr: "0.105.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/664"
 title: "Protocole facultatif du 18 décembre 2002 se rapportant à la Convention contre la torture et autres peines ou traitements cruels, inhumains ou dégradants"
 lang: "fr"
-version: "2013-02-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/664/20130204/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-664-20130204-fr-pdf-a.pdf"
+version: "2014-02-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/664/20140213/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-664-20140213-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 20 mars 20091
 Instrument de ratification suisse déposé le 24 septembre 2009
 Entré en vigueur pour la Suisse le 24 octobre 2009
 
-(Etat le 4 février 2013)
+(Etat le 13 février 2014)
 
 Préambule
 Les Etats parties au présent Protocole,
@@ -672,7 +672,7 @@ Prot. facultatif
 
 0.105.1
 
-Champ d’application le 4 février 20137
+Champ d’application le 13 février 20147
 Etats parties
 
 Ratification
@@ -690,6 +690,7 @@ Bosnie et Herzégovine*
 Brésil
 Bulgarie
 Burkina Faso
+Burundi
 Cambodge
 Chili
 Chypre
@@ -703,19 +704,18 @@ Estonie
 France*
 Gabon
 Géorgie
+Grèce
 Guatemala
 Honduras
 Hongrie*
+Italie
 Kazakhstan*
 Kirghizistan
 Liban
 Libéria
 Liechtenstein
+Lituanie
 Luxembourg
-Macédoine
-Maldives
-Mali
-Malte
 
 1er octobre
 4 décembre
@@ -729,6 +729,7 @@ Malte
 12 janvier
 1er juin
 7 juillet
+18 octobre
 30 mars
 12 décembre
 29 avril
@@ -742,19 +743,18 @@ Malte
 11 novembre
 22 septembre
 9 août
+11 février
 9 juin
 23 mai
 12 janvier
+3 avril
 22 octobre
 29 décembre
 22 décembre
 22 septembre
 3 novembre
+20 janvier
 19 mai
-13 février
-15 février
-12 mai
-24 septembre
 
 7
 
@@ -772,6 +772,7 @@ Entrée en vigueur
 2007
 2011
 2010
+2013 A
 2007
 2008
 2009
@@ -785,19 +786,18 @@ Entrée en vigueur
 2008
 2010
 2005 A
+2014
 2008
 2006
 2012 A
+2013
 2008
 2008 A
 2008 A
 2004 A
 2006
+2014 A
 2010
-2009
-2006
-2005
-2003
 
 22 juin
 3 janvier
@@ -811,6 +811,7 @@ Entrée en vigueur
 11 février
 1er juillet
 6 août
+17 novembre
 29 avril
 11 janvier
 29 mai
@@ -824,19 +825,18 @@ Entrée en vigueur
 11 décembre
 22 octobre
 22 juin
+13 mars
 9 juillet
 22 juin
 11 février
+3 mai
 21 novembre
 28 janvier
 21 janvier
 22 juin
 3 décembre
+19 février
 18 juin
-15 mars
-22 juin
-22 juin
-22 juin
 
 2006
 2009
@@ -850,6 +850,7 @@ Entrée en vigueur
 2007
 2011
 2010
+2013
 2007
 2009
 2009
@@ -863,21 +864,20 @@ Entrée en vigueur
 2008
 2010
 2006
+2014
 2008
 2006
 2012
+2013
 2008
 2009
 2009
 2006
 2006
+2014
 2010
-2009
-2006
-2006
-2006
 
-RO 2009 5463, 2010 6407, 2011 4555 et 2013 697.
+RO 2009 5463, 2010 6407, 2011 4555, 2013 697, 2014 511.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -892,6 +892,10 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Macédoine
+Maldives
+Mali
+Malte
 Maurice
 Mauritanie
 Mexique
@@ -900,6 +904,7 @@ Monténégro*
 Nauru
 Nicaragua
 Nigéria
+Norvège
 Nouvelle-Zélandea
 Pakistan
 Panama
@@ -923,6 +928,10 @@ Turquie
 Ukraine
 Uruguay
 
+13 février
+15 février
+12 mai
+24 septembre
 21 juin
 3 octobre
 11 avril
@@ -931,6 +940,7 @@ Uruguay
 24 janvier
 25 février
 27 juillet
+27 juin
 14 mars
 5 juillet
 2 juin
@@ -963,6 +973,10 @@ b
 
 Entrée en vigueur
 
+2009
+2006
+2005
+2003
 2005 A
 2012
 2005
@@ -971,6 +985,7 @@ Entrée en vigueur
 2013 A
 2009
 2009 A
+2013
 2007
 2011
 2011
@@ -994,6 +1009,10 @@ Entrée en vigueur
 2006
 2005
 
+15 mars
+22 juin
+22 juin
+22 juin
 22 juin
 2 novembre
 22 juin
@@ -1002,6 +1021,7 @@ Entrée en vigueur
 23 février
 27 mars
 26 août
+27 juillet
 13 avril
 4 août
 2 juillet
@@ -1033,6 +1053,10 @@ Section des traités internationaux, 3003 Berne.
 Le protocole ne s’applique pas à Tokélaou.
 Pour le Royaume en Europe.
 
+2009
+2006
+2006
+2006
 2006
 2012
 2006
@@ -1041,6 +1065,7 @@ Pour le Royaume en Europe.
 2013
 2009
 2009
+2013
 2007
 2011
 2011

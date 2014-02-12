@@ -4,8 +4,8 @@ sr: "0.105.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/664"
 title: "Protocollo facoltativo del 18 dicembre 2002 alla Convenzione contro la tortura ed altre pene o trattamenti crudeli, inumani o degradanti"
 lang: "it"
-version: "2013-02-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/664/20130204/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-664-20130204-it-pdf-a.pdf"
+version: "2014-02-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/664/20140213/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-664-20140213-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall'Assemblea federale il 20 marzo 20092
 Strumento di ratificazione depositato dalla Svizzera il 24 settembre 2009
 Entrato in vigore per la Svizzera il 24 ottobre 2009
 
-(Stato 4 febbraio 2013)
+(Stato 13 febbraio 2014)
 
 Preambolo
 Gli Stati Parte al presente Protocollo,
@@ -654,7 +654,7 @@ copia certificata conforme a tutti gli Stati.
 Tortura ed altre pene o trattamenti crudeli, inumani o degradanti.
 Prot. facoltativo
 
-Campo d’applicazione il 4 febbraio 20138
+Campo d’applicazione il 13 febbraio 20148
 Stati partecipanti
 
 Ratifica
@@ -671,6 +671,7 @@ Bosnia ed Erzegovina*
 Bulgaria
 Brasile
 Burkina Faso
+Burundi
 Cambogia
 Ceca, Repubblica
 Cile
@@ -686,18 +687,17 @@ Francia*
 Gabon
 Georgia
 Germania*
+Grecia
 Guatemala
 Honduras
+Italia
 Kazakistan*
 Kirghizistan
 Libano
 Liberia
 Liechtenstein
+Lituania
 Lussemburgo
-Macedonia
-Maldive
-Mali
-Malta
 
 1° ottobre
 15 novembre
@@ -710,6 +710,7 @@ Malta
 1° giugno
 12 gennaio
 7 luglio
+18 ottobre
 30 marzo
 10 luglio
 12 dicembre
@@ -725,18 +726,17 @@ Malta
 22 settembre
 9 agosto
 4 dicembre
+11 febbraio
 9 giugno
 23 maggio
+3 aprile
 22 ottobre
 29 dicembre
 22 dicembre
 22 settembre
 3 novembre
+20 gennaio
 19 maggio
-13 febbraio
-15 febbraio
-12 maggio
-24 settembre
 
 8
 
@@ -753,6 +753,7 @@ Entrata in vigore
 2011
 2007
 2010
+2013 A
 2007
 2006
 2008
@@ -768,18 +769,17 @@ Entrata in vigore
 2010
 2005 A
 2008
+2014
 2008
 2006
+2013
 2008
 2008 A
 2008 A
 2004 A
 2006
+2014 A
 2010
-2009
-2006
-2005
-2003
 
 22 giugno
 22 giugno
@@ -792,6 +792,7 @@ Entrata in vigore
 1° luglio
 11 febbraio
 6 agosto
+17 novembre
 29 aprile
 9 agosto
 11 gennaio
@@ -807,18 +808,17 @@ Entrata in vigore
 22 ottobre
 22 giugno
 3 gennaio
+13 marzo
 9 luglio
 22 giugno
+3 maggio
 21 novembre
 28 gennaio
 21 gennaio
 22 giugno
 3 dicembre
+19 febbraio
 18 giugno
-15 marzo
-22 giugno
-22 giugno
-22 giugno
 
 2006
 2006
@@ -831,6 +831,7 @@ Entrata in vigore
 2011
 2007
 2010
+2013
 2007
 2006
 2009
@@ -846,20 +847,19 @@ Entrata in vigore
 2010
 2006
 2009
+2014
 2008
 2006
+2013
 2008
 2009
 2009
 2006
 2006
+2014
 2010
-2009
-2006
-2006
-2006
 
-RU 2009 5463, 2010 6407, 2011 4555 e 2013 697.
+RU 2009 5463, 2010 6407, 2011 4555, 2013 697 e 2014 511.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -874,6 +874,10 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Macedonia
+Maldive
+Mali
+Malta
 Mauritania
 Maurizio
 Messico
@@ -882,6 +886,7 @@ Montenegro*
 Nauru
 Nicaragua
 Nigeria
+Norvegia
 Nuova Zelandaa
 Paesi Bassib
 Pakistan
@@ -905,6 +910,10 @@ Ucraina
 Ungheria*
 Uruguay
 
+13 febbraio
+15 febbraio
+12 maggio
+24 settembre
 3 ottobre
 21 giugno
 11 aprile
@@ -913,6 +922,7 @@ Uruguay
 24 gennaio
 25 febbraio
 27 luglio
+27 giugno
 14 marzo
 28 settembre
 5 luglio
@@ -945,6 +955,10 @@ b
 
 Entrata in vigore
 
+2009
+2006
+2005
+2003
 2012
 2005 A
 2005
@@ -953,6 +967,7 @@ Entrata in vigore
 2013 A
 2009
 2009 A
+2013
 2007
 2010
 2011
@@ -976,6 +991,10 @@ Entrata in vigore
 2012 A
 2005
 
+15 marzo
+22 giugno
+22 giugno
+22 giugno
 2 novembre
 22 giugno
 22 giugno
@@ -984,6 +1003,7 @@ Entrata in vigore
 23 febbraio
 27 marzo
 26 agosto
+27 luglio
 13 aprile
 28 ottobre
 4 agosto
@@ -1007,6 +1027,10 @@ Entrata in vigore
 11 febbraio
 22 giugno
 
+2009
+2006
+2006
+2006
 2012
 2006
 2006
@@ -1015,6 +1039,7 @@ Entrata in vigore
 2013
 2009
 2009
+2013
 2007
 2010
 2011
