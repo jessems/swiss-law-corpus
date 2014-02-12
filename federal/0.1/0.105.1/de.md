@@ -4,8 +4,8 @@ sr: "0.105.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/664"
 title: "Fakultativprotokoll vom 18. Dezember 2002 zum Übereinkommen gegen Folter und andere grausame, unmenschliche oder erniedrigende Behandlung oder Strafe"
 lang: "de"
-version: "2013-02-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/664/20130204/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-664-20130204-de-pdf-a.pdf"
+version: "2014-02-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/664/20140213/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-664-20140213-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 20. März 20092
 Schweizerische Ratifikationsurkunde hinterlegt am 24. September 2009
 In Kraft getreten für die Schweiz am 24. Oktober 2009
 
-(Stand am 4. Februar 2013)
+(Stand am 13. Februar 2014)
 
 Präambel
 Die Vertragsstaaten dieses Protokolls,
@@ -643,7 +643,7 @@ Strafe. Fakultativprot.
 
 0.105.1
 
-Geltungsbereich am 4. Februar 20138
+Geltungsbereich am 13. Februar 20148
 Vertragsstaaten
 
 Ratifikation
@@ -661,6 +661,7 @@ Bosnien und Herzegowina*
 Brasilien
 Bulgarien
 Burkina Faso
+Burundi
 Chile
 Costa Rica
 Dänemark
@@ -670,8 +671,10 @@ Estland
 Frankreich*
 Gabun
 Georgien
+Griechenland
 Guatemala
 Honduras
+Italien
 Kambodscha
 Kasachstan*
 Kirgisistan
@@ -680,14 +683,12 @@ Kroatien
 Libanon
 Liberia
 Liechtenstein
+Litauen
 Luxemburg
 Malediven
 Mali
 Malta
 Mauretanien
-Mauritius
-Mazedonien
-Mexiko
 
 1. Oktober
 2003 B
@@ -706,6 +707,8 @@ Mexiko
 2011
 7. Juli
 2010
+18. Oktober
+2013 B
 12. Dezember 2008
 1. Dezember 2005
 25. Juni
@@ -718,10 +721,14 @@ Mexiko
 22. September 2010
 9. August
 2005 B
+11. Februar
+2014
 9. Juni
 2008
 23. Mai
 2006
+3. April
+2013
 30. März
 2007
 22. Oktober
@@ -733,6 +740,8 @@ Mexiko
 22. Dezember 2008 B
 22. September 2004 B
 3. November 2006
+20. Januar
+2014 B
 19. Mai
 2010
 15. Februar
@@ -742,12 +751,6 @@ Mexiko
 24. September 2003
 3. Oktober
 2012
-21. Juni
-2005 B
-13. Februar
-2009
-11. April
-2005
 
 22. Juni
 2006
@@ -768,6 +771,7 @@ Mexiko
 2011
 6. August
 2010
+17. November 2013
 11. Januar
 2009
 22. Juni
@@ -785,10 +789,14 @@ Mexiko
 2010
 22. Juni
 2006
+13. März
+2014
 9. Juli
 2008
 22. Juni
 2006
+3. Mai
+2013
 29. April
 2007
 21. November 2008
@@ -803,6 +811,8 @@ Mexiko
 22. Juni
 2006
 3. Dezember 2006
+19. Februar
+2014
 18. Juni
 2010
 22. Juni
@@ -812,16 +822,10 @@ Mexiko
 22. Juni
 2006
 2. November 2012
-22. Juni
-2006
-15. März
-2009
-22. Juni
-2006
 
 8
 
-AS 2009 5449, 2010 6407, 2011 4555 und 2013 697.
+AS 2009 5449, 2010 6407, 2011 4555, 2013 697 und 2014 511.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -838,6 +842,9 @@ Beitritt (B)
 
 Inkrafttreten
 
+Mauritius
+Mazedonien
+Mexiko
 Moldau
 Montenegro*
 Nauru
@@ -845,6 +852,7 @@ Neuseelanda
 Nicaragua
 Niederlandeb
 Nigeria
+Norwegen
 Österreich
 Pakistan
 Panama
@@ -870,6 +878,12 @@ Uruguay
 Vereinigtes Königreich
 Zypern
 
+21. Juni
+2005 B
+13. Februar
+2009
+11. April
+2005
 24. Juli
 2006
 6. März
@@ -883,6 +897,8 @@ Zypern
 28. September 2010
 27. Juli
 2009 B
+27. Juni
+2013
 4. Dezember 2012
 5. Juli
 2011
@@ -921,6 +937,12 @@ Zypern
 29. April
 2009
 
+22. Juni
+2006
+15. März
+2009
+22. Juni
+2006
 23. August
 2006
 5. April
@@ -935,6 +957,8 @@ Zypern
 2010
 26. August
 2009
+27. Juli
+2013
 3. Januar
 2013
 4. August
