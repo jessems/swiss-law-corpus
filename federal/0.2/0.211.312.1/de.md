@@ -4,8 +4,8 @@ sr: "0.211.312.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/1370_1366_1366"
 title: "Übereinkommen vom 5. Oktober 1961 über das auf die Form letztwilliger Verfügungen anzuwendende Recht"
 lang: "de"
-version: "2009-05-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1370_1366_1366/20090512/de/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1370_1366_1366-20090512-de-pdf-a.pdf"
+version: "2014-02-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1370_1366_1366/20140214/de/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1370_1366_1366-20140214-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 8. Juni 19712
 Schweizerische Ratifikationsurkunde hinterlegt am 18. August 1971
 In Kraft getreten für die Schweiz am 17. Oktober 1971
 
-(Stand am 12. Mai 2009)
+(Stand am 14. Februar 2014)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 in dem Wunsch, gemeinsame Regeln zur Lösung der Frage des auf die Form letztwilliger Verfügungen anzuwendenden Rechtes aufzustellen,
@@ -95,9 +95,8 @@ Staatsangehörigkeit oder andere persönliche Eigenschaften des Erblassers besch
 die für die Gültigkeit einer letztwilligen Verfügung erforderlichen Zeugen besitzen
 müssen.
 Art. 6
-Die Anwendung der in diesem Übereinkommen aufgestellten Regeln über das
-anzuwendende Recht hängt nicht von der Gegenseitigkeit ab. Das Übereinkommen
-ist auch dann anzuwenden, wenn die Beteiligten nicht Staatsangehörige eines Vertragsstaates sind oder das auf Grund der vorangehenden Artikel anzuwendende
+Die Anwendung der in diesem Übereinkommen aufgestellten Regeln über das anzuwendende Recht hängt nicht von der Gegenseitigkeit ab. Das Übereinkommen ist
+auch dann anzuwenden, wenn die Beteiligten nicht Staatsangehörige eines Vertragsstaates sind oder das auf Grund der vorangehenden Artikel anzuwendende
 Recht nicht das eines Vertragsstaates ist.
 Art. 7
 Die Anwendung eines durch dieses Übereinkommen für massgebend erklärten
@@ -105,7 +104,7 @@ Rechtes darf nur abgelehnt werden, wenn sie mit der öffentlichen Ordnung offens
 
 2
 
-Auf die Form letztwilliger Verfügungen anzuwendendes Recht
+Auf die Form letztwilliger Verfügungen anzuwendendes Recht. Übereink.
 
 0.211.312.1
 
@@ -162,8 +161,7 @@ für internationales Privatrecht vertretenen Staaten zur Unterzeichnung auf.
 Es bedarf der Ratifizierung; die Ratifikationsurkunden sind beim Ministerium für
 Auswärtige Angelegenheiten der Niederlande zu hinterlegen.
 Art. 15
-Dieses Übereinkommen tritt am sechzigsten Tage nach der gemäss Artikel 14
-Absatz 2 vorgenommenen Hinterlegung der dritten Ratifikationsurkunde in Kraft.
+Dieses Übereinkommen tritt am sechzigsten Tage nach der gemäss Artikel 14 Absatz 2 vorgenommenen Hinterlegung der dritten Ratifikationsurkunde in Kraft.
 Das Übereinkommen tritt für jeden Unterzeichnerstaat, der es später ratifiziert, am
 sechzigsten Tage nach Hinterlegung seiner Ratifikationsurkunde in Kraft.
 Art. 16
@@ -188,7 +186,7 @@ einzelne der Gebiete, auf die sich die Ausdehnung erstreckt, erklären.
 
 4
 
-Auf die Form letztwilliger Verfügungen anzuwendendes Recht
+Auf die Form letztwilliger Verfügungen anzuwendendes Recht. Übereink.
 
 0.211.312.1
 
@@ -251,119 +249,89 @@ in einer einzigen Ausfertigung, die im Archiv der Regierung der Niederlande hint
 
 6
 
+Auf die Form letztwilliger Verfügungen anzuwendendes Recht. Übereink.
+
 0.211.312.1
 
-Auf die Form letztwilliger Verfügungen anzuwendendes Recht
-
-Geltungsbereich am 12. Mai 20093
+Geltungsbereich am 14. Februar 20143
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
-
-Antigua und Barbuda
-17. Mai
-1985 N
-Armenien*
-1. März
-2007 B
-Australien*
-22. September 1986 B
-Australisches AntarktisTerritorium
-22. September 1986 B
-Bundesstaaten Australiens und
-Territorien Australiens auf dem
-Kontinent
-22. September 1986 B
-Korallensee-Territorium
-22. September 1986 B
-Territorium der Insel Heard und
-der Mc Donald-Inseln
-22. September 1986 B
-Belgien*
-20. Oktober
-1971
-Bosnien und Herzegowina
-1. Oktober
-1993 N
-Botsuana*
-18. November 1968 B
-Brunei
-10. Mai
-1988 B
-China
-Hongkonga
-16. Juni
-1997
-Dänemark
-21. Juli
-1976
-Deutschland
-2. November 1965
-Estland*
-13. Mai
-1998 B
-Fidschi*
-19. Juli
-1971 N
-Finnland
-24. Juni
-1976
-Frankreich*
-20. September 1967
-Europäische Departemente,
-Überseeische Departemente
-und Gebiete
-20. September 1967 B
-Grenada
-3. Juni
-1985 N
-Griechenland
-3. Juni
-1983
-Irland
-3. August
-1967 B
-Israel
-11. November 1977 B
-Japan
-3. Juni
-1964
-Kroatien
-23. April
-1993 N
-Lesotho
-1. Juni
-1977 N
-Luxemburg*
-7. Dezember 1978
-Mauritius
-24. August
-1970 N
-Mazedonien
-23. September 1993 N
-Montenegro
-1. März
-2007 N
-Niederlande*
-2. Juni
-1982
-Aruba
-1. Januar
-1986
-3
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Albanien*
+Antigua und Barbuda
+Armenien*
+Australien*
+Australisches AntarktisTerritorium
+Bundesstaaten Australiens und
+Territorien Australiens auf dem
+Kontinent
+Korallensee-Territorium
+Territorium der Insel Heard und
+der Mc Donald-Inseln
+Belgien*
+Bosnien und Herzegowina
+Botsuana*
+Brunei
+China
+Hongkonga
+Dänemark
+Deutschland
+Estland*
+Fidschi*
+Finnland
+Frankreich*
+Europäische Departemente,
+Überseeische Departemente und
+Gebiete
+Grenada
+Griechenland
+Irland
+Israel
+Japan
+Kroatien
+Lesotho
+Luxemburg*
+Mauritius
+Mazedonien
+
+25. Oktober
+2013 B
+17. Mai
+1985 N
+1. März
+2007 B
+22. September 1986 B
+
+24. Dezember 2013
 1. November 1981
 30. April
 2007
 21. November 1986
+
+22. September 1986 B
+
+21. November 1986
+
+22. September 1986 B
+22. September 1986 B
+
 21. November 1986
 21. November 1986
-21. November 1986
+
+22. September 1986 B
+20. Oktober
+1971
+1. Oktober
+1993 N
+18. November 1968 B
+10. Mai
+1988 B
+
 21. November 1986
 19. Dezember 1971
 6. März
@@ -372,6 +340,20 @@ Inkrafttreten
 1969
 9. Juli
 1988
+
+16. Juni
+1997
+21. Juli
+1976
+2. November 1965
+13. Mai
+1998 B
+19. Juli
+1971 N
+24. Juni
+1976
+20. September 1967
+
 1. Juli
 1997
 19. September 1976
@@ -384,6 +366,26 @@ Inkrafttreten
 23. August
 1976
 19. November 1967
+
+20. September 1967 B
+3. Juni
+1985 N
+3. Juni
+1983
+3. August
+1967 B
+11. November 1977 B
+3. Juni
+1964
+23. April
+1993 N
+1. Juni
+1977 N
+7. Dezember 1978
+24. August
+1970 N
+23. September 1993 N
+
 19. November 1967
 7. Februar
 1974
@@ -404,15 +406,13 @@ Inkrafttreten
 12. März
 1968
 8. September 1991
-3. Juni
-2006
-1. August
-1982
-2. März
-1986
 
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+3
+
+AS 1971 1370, 1976 1944, 1978 803, 1979 1014, 1982 1359, 1983 1434, 1985 1374,
+1987 497, 1988 2025, 1994 1795, 2005 4939, 2009 3149 und 2014 545.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 7
 
@@ -424,11 +424,14 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Moldau*
+Montenegro
+Niederlande*
+Aruba
 Norwegen
 Österreich*
 Polen*
@@ -441,6 +444,7 @@ Südafrika*
 Swasiland*
 Tonga*
 Türkei*
+Ukraine*
 Vereinigtes Königreich*
 Anguilla*
 Bermudas*
@@ -455,6 +459,14 @@ St. Helena und Nebengebiete
 Cunha)*
 Turks- und Caicosinseln*
 
+11. August
+2011 B
+1. März
+2007 N
+2. Juni
+1982
+1. Januar
+1986
 2. November 1972
 28. Oktober
 1963
@@ -476,6 +488,8 @@ Turks- und Caicosinseln*
 1978 N
 23. August
 1983 B
+15. März
+2011 B
 6. November 1963
 6. November 1963
 6. November 1963
@@ -486,6 +500,14 @@ Turks- und Caicosinseln*
 6. November 1963
 6. November 1963
 
+10. Oktober
+2011
+3. Juni
+2006
+1. August
+1982
+2. März
+1986
 1. Januar
 1973
 5. Januar
@@ -507,6 +529,8 @@ Turks- und Caicosinseln*
 1965
 22. Oktober
 1983
+14. Mai
+2011
 5. Januar
 1964
 5. Januar
@@ -545,14 +569,14 @@ Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
 der Haager Konferenz: http://hcch.e-vision.nl/index_fr.php eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden
 Vom 23. August 1968 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
 Ausdehnungserklärung des VereinigtenKönigreichs in Hongkong anwendbar. Seit dem 1.
 Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepublik
 China. Auf Grund der chinesischen Erklärung vom 16. Juni 1997 ist das Übereinkommen
 seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
 
-Auf die Form letztwilliger Verfügungen anzuwendendes Recht
+Auf die Form letztwilliger Verfügungen anzuwendendes Recht. Übereink.
 
 0.211.312.1
 

@@ -4,8 +4,8 @@ sr: "0.211.312.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/1370_1366_1366"
 title: "Convenzione del 5 ottobre 1961 sui conflitti di leggi relativi alla forma delle disposizioni testamentarie"
 lang: "it"
-version: "2009-05-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1370_1366_1366/20090512/it/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1370_1366_1366-20090512-it-pdf-a.pdf"
+version: "2014-02-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1370_1366_1366/20140214/it/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1370_1366_1366-20140214-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale l’8 giugno 19712
 Istrumento di ratificazione depositato dalla Svizzera il 18 agosto 1971
 Entrata in vigore per la Svizzera il 17 ottobre 1971
 
-(Stato 12 maggio 2009)
+(Stato 14 febbraio 2014)
 
 Gli Stati firmatari della presente Convenzione,
 animati dal desiderio di stabilire regole comuni di soluzione dei conflitti di leggi in
@@ -103,8 +103,7 @@ Ciascun Stato contraente può riservarsi, derogando all’articolo 1 capoverso 3
 determinare, secondo la legge del foro, il luogo ove il testatore aveva il domicilio.
 2
 
-Conflitti di legge relativi alla forma
-delle disposizioni testamentarie
+Conflitti di legge relativi alla forma delle disposizioni testamentarie. Conv.
 
 0.211.312.1
 
@@ -189,8 +188,7 @@ Essa potrà essere ristretta a taluni dei territori, ai quali la Convenzione è 
 La disdetta produrrà effetto soltanto rispetto allo Stato che l’avrà notificata. La Convenzione rimarrà in vigore per gli altri Stati contraenti.
 4
 
-Conflitti di legge relativi alla forma
-delle disposizioni testamentarie
+Conflitti di legge relativi alla forma delle disposizioni testamentarie. Conv.
 
 0.211.312.1
 
@@ -237,7 +235,7 @@ sessione della Conferenza dell’Aia di diritto internazionale privato.
 
 Diritto delle persone, di famiglia e successorio. Diritti reali
 
-Campo di applicazione il 12 maggio 20093
+Campo d’applicazione il 14 febbraio 20143
 Stati partecipanti
 
 Ratifica
@@ -245,12 +243,14 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Albania*
+25 ottobre
 Antigua e Barbuda
 17 maggio
 Armenia*
 1° marzo
-22 settembre
 Australia*
+22 settembre
 Stati australiani e territori
 continentali australiani
 22 settembre
@@ -288,8 +288,8 @@ Finlandia
 24 giugno
 Francia*
 20 settembre
-Dipartimenti europei e d'oltremare e territori d'oltremare
-20 settembre
+Dipartimenti europei e
+d'oltremare e territori d'oltremare 20 settembre
 Germania
 2 novembre
 Giappone
@@ -310,21 +310,18 @@ Macedonia
 23 settembre
 Maurizio
 24 agosto
-Montenegro
-1° marzo
-Norvegia
-2 novembre
-
 3
 
 6
 
 Entrata in vigore
 
+2013 A
 1985 S
 2007 A
 1986 A
 
+24 dicembre 2013
 1° novembre 1981
 30 aprile
 2007
@@ -404,8 +401,6 @@ Entrata in vigore
 1978
 1993 S
 1970 S
-2007 S
-1972
 
 19 novembre
 1° gennaio
@@ -418,8 +413,6 @@ Entrata in vigore
 5 febbraio
 8 settembre
 12 marzo
-3 giugno
-1° gennaio
 
 1967
 1966
@@ -432,16 +425,13 @@ Entrata in vigore
 1979
 1991
 1968
-2006
-1973
 
+RU 1971 1366, 1976 1944, 1978 803, 1979 1014, 1982 1359, 1983 1434, 1985 1374,
+1987 497, 1988 2025, 1994 1795, 2005 4939, 2009 3149 e 2014 545.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
-0.211.312.1
-
-Conflitti di legge relativi alla forma
-delle disposizioni testamentarie
+Conflitti di legge relativi alla forma delle disposizioni testamentarie. Conv.
 
 Stati partecipanti
 
@@ -450,36 +440,40 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Moldova*
+11 agosto
+Montenegro
+1° marzo
+Norvegia
+2 novembre
 Paesi Bassi*
 2 giugno
 Aruba
 1° gennaio
 Polonia*
 3 settembre
-6 novembre
 Regno Unito*
+6 novembre
 Anguilla*
 6 novembre
 Bermuda*
 6 novembre
-6 novembre
 Gibilterra*
+6 novembre
 Isola di Man*
 6 novembre
 Isole Caimane*
 6 novembre
-6 novembre
 Isole Falkland*
+6 novembre
 Isole Turche e Caicos*
 6 novembre
 Isole Vergini britanniche*
 16 dicembre
-6 novembre
 Montserrat*
-Sant'Elena e dipendenze (Ascension e Tristan da Cunha)*
 6 novembre
-6 novembre
-Seicelle*
+Sant'Elena e dipendenze
+(Ascension e Tristan da Cunha)* 6 novembre
 Serbia
 26 aprile
 Slovenia
@@ -490,6 +484,8 @@ Sudafrica*
 5 ottobre
 Svezia
 9 luglio
+Ucraina*
+15 marzo
 Svizzera*
 18 agosto
 Swaziland*
@@ -502,8 +498,13 @@ Turchia*
 
 a
 
+0.211.312.1
+
 Entrata in vigore
 
+2011 A
+2007 S
+1972
 1982
 1986
 1969 A
@@ -518,6 +519,9 @@ Entrata in vigore
 1964 A
 1963
 
+10 ottobre
+3 giugno
+1° gennaio
 1° agosto
 2 marzo
 2 novembre
@@ -532,6 +536,9 @@ Entrata in vigore
 14 febbraio
 5 gennaio
 
+2011
+2006
+1973
 1982
 1986
 1969
@@ -547,12 +554,12 @@ Entrata in vigore
 1964
 
 1963
-1963
 2001 S
 1992 S
 1988
 1970 A
 1976
+2011 A
 1971
 1970 A
 1978 S
@@ -560,11 +567,11 @@ Entrata in vigore
 
 5 gennaio
 5 gennaio
-5 gennaio
 25 giugno
 10 giugno
 4 dicembre
 7 settembre
+14 maggio
 10 ottobre
 22 gennaio
 14 febbraio
@@ -572,26 +579,26 @@ Entrata in vigore
 
 1964
 1964
-1964
 1991
 1988
 1970
 1976
+2011
 1971
 1971
 1965
 1983
 
 Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
+Le riserve e dichiarazione non sono pubblicate nella RU, eccetto quelle della Svizzera.
 Il testo, in francese e inglese, può essere consultato sul sito Internet della Conferenza
 dell’Aja: http://hcch.e-vision.nl/index_fr.php oppure ottenuto presso la Direzione del
 diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Dal 23 ago. 1968 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
 dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
 diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
-In virtù della dichiarazione cinese del 16 giu. 1997, la Conv. è applicabile anche alla RAS
-Hong Kong dal 1° lug. 1997.
+In virtù della dichiarazione cinese del 16 giu. 1997, la Conv. è applicabile anche alla
+RAS Hong Kong dal 1° lug. 1997.
 
 7
 

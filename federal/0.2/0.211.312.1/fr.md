@@ -4,8 +4,8 @@ sr: "0.211.312.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/1370_1366_1366"
 title: "Convention du 5 octobre 1961 sur les conflits de loi en matière de forme des dispositions testamentaires"
 lang: "fr"
-version: "2009-05-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1370_1366_1366/20090512/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1370_1366_1366-20090512-fr-pdf-a.pdf"
+version: "2014-02-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1370_1366_1366/20140214/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1370_1366_1366-20140214-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,34 +21,34 @@ Approuvée par l’Assemblée fédérale le 8 juin 19711)
 Instrument de ratification déposé par la Suisse le 18 août 1971
 Entrée en vigueur pour la Suisse le 17 octobre 1971
 
-(Etat le 12 mai 2009)
+(Etat le 14 février 2014)
 
 Les Etats signataires de la présente Convention
-Désirant établir des règles communes de solution des conflits de lois en matière de
+désirant établir des règles communes de solution des conflits de lois en matière de
 forme des dispositions testamentaires,
-Ont résolu de conclure une Convention à cet effet et sont convenus des dispositions
+ont résolu de conclure une Convention à cet effet et sont convenus des dispositions
 suivantes:
 Art. 1
 Une disposition testamentaire est valable quant à la forme si celle-ci répond à la loi
 interne:
 a)
 
-du lieu où le testateur a disposé, ou
+du lieu où le testateur a disposé; ou
 
 b)
 
 d’une nationalité possédée par le testateur, soit au moment où il a disposé,
-soit au moment de son décès, ou
+soit au moment de son décès; ou
 
 c)
 
 d’un lieu dans lequel le testateur avait son domicile, soit au moment où il a
-disposé, soit au moment de son décès, ou
+disposé, soit au moment de son décès; ou
 
 d)
 
 du lieu dans lequel le testateur avait sa résidence habituelle, soit au moment
-où il a disposé, soit au moment de son décès, ou
+où il a disposé, soit au moment de son décès; ou
 
 e)
 
@@ -100,7 +100,7 @@ déterminer selon la loi du for le lieu dans lequel le testateur avait son domic
 
 2
 
-Conflits de lois en matière de forme des dispositions testamentaires
+Conflits de loi en matière de forme des dispositions testamentaires. Conv.
 
 0.211.312.1
 
@@ -112,15 +112,15 @@ Chaque Etat contractant peut se réserver de ne pas reconnaître, en vertu de pr
 l’étranger, si les conditions suivantes sont réunies:
 a)
 
-la disposition testamentaire n’est valable en la forme que selon une loi compétente uniquement en raison du lieu où le testateur a disposé,
+la disposition testamentaire n’est valable en la forme que selon une loi compétente uniquement en raison du lieu où le testateur a disposé;
 
 b)
 
-le testateur avait la nationalité de l’Etat qui aura fait la réserve,
+le testateur avait la nationalité de l’Etat qui aura fait la réserve;
 
 c)
 
-le testateur était domicilié dans ledit Etat ou y avait sa résidence habituelle,
+le testateur était domicilié dans ledit Etat ou y avait sa résidence habituelle;
 et
 
 d)
@@ -186,7 +186,7 @@ La dénonciation n’aura d’effet qu’à l’égard de l’Etat qui l’aura 
 
 4
 
-Conflits de lois en matière de forme des dispositions testamentaires
+Conflits de loi en matière de forme des dispositions testamentaires. Conv.
 
 0.211.312.1
 
@@ -233,7 +233,7 @@ session de la Conférence de La Haye de droit international privé.
 
 Droit des personnes, de la famille et des successions. Droits réels
 
-Champ d’application le 12 mai 20092
+Champ d’application le 14 février 20142
 Etats parties
 
 Ratification
@@ -242,76 +242,50 @@ Déclaration de
 succession (S)
 
 Afrique du Sud*
-5 octobre
+Albanie*
 Allemagne
-2 novembre
 Antigua-et-Barbuda
-17 mai
 Arménie*
-1er mars
 Australie*
-22 septembre
 Etats australiens et Territoires
 continentaux australiens
-22 septembre
-Territoire antarctique australien 22 septembre
-Territoire de l’Ile de Heard et des
-Iles Mc Donald
-22 septembre
+Territoire antarctique australien
+Territoire de l’Ile de Heard et
+des Iles Mc Donald
 Territoire des Iles de la mer
 de Corail
-22 septembre
 Autriche*
-28 octobre
 Belgique*
-20 octobre
 Bosnie et Herzégovine
-1er octobre
 Botswana*
-18 novembre
 Brunéi
-10 mai
 Chine
 Hong Kong a
-16 juin
 Croatie
-23 avril
 Danemark
-21 juillet
 Espagne
-11 avril
 Estonie*
-13 mai
 Fidji*
-19 juillet
 Finlande
-24 juin
 France*
-20 septembre
 Départements européens,
 départements et territoires
 d’outre-mer
-20 septembre
 Grèce
-3 juin
 Grenade
-3 juin
 Irlande
-3 août
 Israël
-11 novembre
 Japon
-3 juin
 Lesotho
-1er juin
 Luxembourg*
-7 décembre
-Macédoine
-23 septembre
-Maurice
-24 août
-Monténégro
+
+5 octobre
+25 octobre
+2 novembre
+17 mai
 1er mars
+22 septembre
+
 2
 
 6
@@ -319,25 +293,28 @@ Monténégro
 Entrée en vigueur
 
 1970 A
+2013 A
 1965
 1985 S
 2007 A
 1986 A
 
 4 décembre
+24 décembre
 1er janvier
 1er novembre
 30 avril
 21 novembre
 
 1970
+2013
 1966
 1981
 2007
 1986
 
-1986 A
-1986 A
+22 septembre 1986 A
+22 septembre 1986 A
 
 21 novembre
 21 novembre
@@ -345,11 +322,18 @@ Entrée en vigueur
 1986
 1986
 
-1986 A
+22 septembre 1986 A
 
 21 novembre
 
 1986
+
+22 septembre
+28 octobre
+20 octobre
+1er octobre
+18 novembre
+10 mai
 
 1986 A
 1963
@@ -371,6 +355,15 @@ Entrée en vigueur
 1992
 1969
 1988
+
+16 juin
+23 avril
+21 juillet
+11 avril
+13 mai
+19 juillet
+24 juin
+20 septembre
 
 1997
 1993 S
@@ -399,6 +392,15 @@ Entrée en vigueur
 1976
 1967
 
+20 septembre
+3 juin
+3 juin
+3 août
+11 novembre
+3 juin
+1er juin
+7 décembre
+
 1967 A
 1983
 1985 S
@@ -407,9 +409,6 @@ Entrée en vigueur
 1964
 1977 S
 1978
-1993 S
-1970 S
-2007 S
 
 19 novembre
 2 août
@@ -419,9 +418,6 @@ Entrée en vigueur
 2 août
 4 octobre
 5 février
-8 septembre
-12 mars
-3 juin
 
 1967
 1983
@@ -431,14 +427,13 @@ Entrée en vigueur
 1964
 1966
 1979
-1991
-1968
-2006
 
+RO 1971 1366, 1976 1944, 1978 803, 1979 1014, 1982 1359, 1983 1434, 1985 1374,
+1987 497, 1988 2025, 1994 1795, 2005 4939, 2009 3149, 2014 545.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
-Conflits de lois en matière de forme des dispositions testamentaires
+Conflits de loi en matière de forme des dispositions testamentaires. Conv.
 
 0.211.312.1
 
@@ -449,6 +444,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Macédoine
+Maurice
+Moldova*
+Monténégro
 Norvège
 Pays-Bas*
 Aruba
@@ -473,7 +472,12 @@ Suisse*
 Swaziland*
 Tonga*
 Turquie*
+Ukraine*
 
+23 septembre
+24 août
+11 août
+1er mars
 2 novembre
 2 juin
 1er janvier
@@ -489,6 +493,10 @@ Turquie*
 16 décembre
 6 novembre
 
+1993 S
+1970 S
+2011 A
+2007 S
 1972
 1982
 1986
@@ -504,6 +512,10 @@ Turquie*
 1964 A
 1963
 
+8 septembre
+12 mars
+10 octobre
+3 juin
 1er janvier
 1er août
 2 mars
@@ -519,6 +531,10 @@ Turquie*
 14 février
 5 janvier
 
+1991
+1968
+2011
+2006
 1973
 1982
 1986
@@ -542,6 +558,7 @@ Turquie*
 23 novembre
 10 août
 23 août
+15 mars
 
 1963
 2001 S
@@ -551,6 +568,7 @@ Turquie*
 1970 A
 1978 S
 1983 A
+2011 A
 
 5 janvier
 5 janvier
@@ -560,6 +578,7 @@ Turquie*
 22 janvier
 14 février
 22 octobre
+14 mai
 
 1964
 1964
@@ -569,6 +588,7 @@ Turquie*
 1971
 1965
 1983
+2011
 
 *
 
@@ -578,10 +598,8 @@ Entrée en vigueur
 
 Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
-RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
-de la Conférence de la Haye: http://hcch.e-vision.nl/index_fr.php ou obtenus à la
-Direction du droit international public (DDIP), Section des traités internationaux,
-3003 Berne.
+RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
+de la Conférence de La Haye: http://hcch.e-vision.nl/index_fr.php ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 Du 23 août 1968 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base
 d'une déclaration d'extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République
