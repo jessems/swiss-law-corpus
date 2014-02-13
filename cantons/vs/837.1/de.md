@@ -3,942 +3,592 @@ jurisdiction: "VS"
 number: "837.1"
 title: "Gesetz über die Beschäftigung und die Massnahmen zugunsten von Arbeitslosen"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/98672/de"
+version: "2014-02-14"
+source: "https://lex.vs.ch/api/fr/texts_of_law/837.1/versions/814/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19321"
-format: "pdf"
+format: "lexwork"
 ---
 
 837.1
--1-
 
-Gesetz
-über die Beschäftigung und die Massnahmen
-zugunsten von Arbeitslosen (BMAG)
-vom 23. November 1995
+Gesetz<br>über die Beschäftigung und die Massnahmen zugunsten von Arbeitslosen
+
+(BMAG)
+
+vom 13.12.2012 (Stand 14.02.2014)
+
 Der Grosse Rat des Kantons Wallis
-eingesehen die Artikel 40 und 41, Absatz 2 des Bundesgesetzes vom 6.
-Oktober 1989 über die Arbeitsvermittlung und den Personalverleih (AVG),
-welches am 1. Juli 1991 in Kraft getreten ist;
-eingesehen den Artikel 113 des Bundesgesetzes vom 25. Juni 1982 über die
-obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung
-(AVIG);
-eingesehen die Artikel 31, Absatz 1 und 42, Absatz 1 und 2 der
-Kantonsverfassung;
+
+eingesehen das Bundesgesetz über die Arbeitsvermittlung und den Personalverleih vom 6. Oktober 1989 (AVG) und dessen Ausführungsbestimmungen;
+
+eingesehen das Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom 25. Juni 1982 (AVIG) und dessen Ausführungsbestimmungen;
+
+eingesehen das Bundesgesetz über die Ausländerinnen und Ausländer vom 16. Dezember 2005 (AuG) und dessen Ausführungsbestimmungen;
+
+eingesehen das Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (FZA) und dessen Ausführungsbestimmungen, namentlich die Verordnung vom 22. Mai 2002 über die schrittweise Einführung des freien Personenverkehrs zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft und deren Mitgliedstaaten sowie unter den Mitgliedstaaten der Europäischen Freihandelsassoziation (Verordnung über die Einführung des freien Personenverkehrs, VEP);
+
+eingesehen die Artikel 335d und folgende des Obligationenrechts (OR);
+
+eingesehen die Artikel 31 Absatz 1 und 42 Absätze 1 und 2 der Kantonsverfassung;
+
+eingesehen Artikel 43 des Gesetzes über die Organisation der Räte und die Beziehungen zwischen den Gewalten vom 28. März 1996;
+
 auf Antrag des Staatsrates,
+
 verordnet:
 
-1. Kapitel:
-
-Geltungsbereich
-
-Art. 1
-Vollzug und ergänzende Massnahmen zugunsten von Arbeitslosen
-Dieses Gesetz regelt:
-a) den Vollzug der Bundesgesetze über die Arbeitsvermittlung und den
-Personalverleih sowie über die Arbeitslosenversicherung;
-b) die
-ergänzenden
-kantonalen
-Massnahmen
-zur
-beruflichen
-Wiedereingliederung.
-
-2. Kapitel:
-
-Private Arbeitsvermittlung und Personalverleih
-
-Art. 2
-Vollzug
-1
-Das kantonale Arbeitsamt ist Bewilligungsbehörde und übt die Aufsicht aus.
-2
-Der Staatsrat erlässt die zum Vollzug der bundesrechtlichen Vorschriften
-notwendigen Ausführungsbestimmungen.
-3
-Er sorgt, im Rahmen des Möglichen, dafür, dass für Arbeitnehmer, welche
-durch Personalverleihunternehmen eingesetzt werden, die in den betreffenden
-Berufen üblichen und vertraglichen Normen eingehalten werden.
-
-3. Kapitel:
-1. Abschnitt:
-
-Öffentliche Arbeitsvermittlung
-Organisation der Arbeitsmarktbehörden
-
-Art. 3
-Behörden
-Die Arbeitsmarktbehörden im Kanton sind:
-a) das kantonale Arbeitsamt;
-b) die Gemeindearbeitsämter;
-
-837.1
--2c) die regionalen Arbeitsvermittlungszentren (RAV);
-d) die tripartiten Kommissionen.
-Art. 4
-Gemeindearbeitsämter
-1
-Jede Gemeinde führt ein Arbeitsamt.
-2
-In Gemeinden mit einer voll- bzw. teilzeitigen Kanzlei ist diese Aufgabe dem
-eigenen Verwaltungspersonal zu übertragen. Die Gemeinde verfügt hiefür,
-ihren Möglichkeiten entsprechend, über geeignete Räumlichkeiten und
-Einrichtungen.
-3
-In den anderen Gemeinden bestimmt der Gemeinderat die verantwortliche
-Person, welche mit diesen Aufgaben betraut wird. Die Räumlichkeiten werden
-durch die Gemeinde zur Verfügung gestellt. Es bedarf hiezu der Zustimmung
-des kantonalen Arbeitsamtes.
-4
-Die Gemeinden können, mittels Vereinbarung (interkommunales
-Abkommen) oder mittels Zusammenschluss im Sinne des Gesetzes über die
-Gemeindeordnung ein interkommunales Arbeitsamt schaffen, um die ihnen
-durch dieses Gesetz übertragenen Aufgaben auszuführen. Es bedarf hiezu die
-Zustimmung des kantonalen Arbeitsamtes.
-Art. 5 2
-
-Regionale Arbeitsvermittlungszentren
-
-1
-
-Der Staatsrat bestimmt die RAV, die dem kantonalen Arbeitsamt unterstellt
-sind. Nach Anhören der betroffenen Gemeinden begrenzt der Staatsrat deren
-Tätigkeitsgebiet.
-2
-Bei geringer Arbeitslosigkeit kann die Tätigkeit eines RAV durch
-Staatsratsentscheid erweitert werden.
-3
-Das RAV wird in einer Zentrumsgemeinde errichtet.
-4
-Der Staatsrat kann zur Errichtung und zum Betrieb gemeinsamer RAV
-interkantonale
-Abkommen
-abschliessen,
-falls
-die
-regionalen
-arbeitsmarktlichen Verhältnisse jene rechtfertigen.
-Art. 6 2
-1
-
-Personalstatut der regionalen Arbeitsvermittlungszentren
-
-Der Staatsrat stellt die Mitarbeiter der RAV für eine bestimmte oder
-unbestimmte Zeit an. Die Arbeitsverhältnisse sind öffentlich-rechtlich
-geregelt.
-2
-Unter Vorbehalt von vom Staatsrat erlassenen Sonderbestimmungen ist die
-kantonale Gesetzgebung über das Personal des Staates anwendbar. Der
-Staatsrat veranlasst namentlich alles, damit der Personalbestand jederzeit dem
-Bedarf des Arbeitsmarktes (Entwicklung der Zahl der Stellensuchenden) und
-damit
-den
-durch
-den
-eidgenössischen
-Ausgleichsfonds
-der
-Arbeitslosenversicherung zur Verfügung gestellten finanziellen Mitteln
-angepasst werden kann.
-3
-Aufgehoben
-4
-Die Zahl der regionalen Personalberater richtet sich nach jener der
-Stellensuchenden.
-
-837.1
--36bis
-
-2
-
-Zusammenarbeit des kantonalen Arbeitsamtes mit den Gemeinden
-und den sozioökonomischen Regionen
-Das kantonale Arbeitsamt sorgt für die Gestaltung einer engen und
-wirkungsvollen Zusammenarbeit mit den Gemeinden und den
-sozioökonomischen Regionen.
-Art. 7
-Tripartite Kommission
-1
-Jedes RAV wird von einer durch den Staatsrat ernannten tripartiten
-Kommission unterstützt. Sie setzt sich aus gleichviel Vertretern der
-Arbeitgeber, der Arbeitnehmer und der Arbeitsmarktbehörden zusammen.
-2
-Eine tripartite Kommission kann mehrere RAV unterstützen.
-Art. 8
-Informationssystem
-1
-Das kantonale Arbeitsamt, die RAV und die Gemeindearbeitsämter, bei
-denen eine grosse Zahl von Arbeitslosen eingeschrieben ist, betreiben in
-Zusammenarbeit mit dem Bund und den anderen Kantonen ein
-Informationssystem über die Stellensuchenden und die offenen Stellen.
-2
-Das
-Informationssystem
-dient
-der
-Arbeitsvermittlung,
-der
-Arbeitsmarkt-beobachtung und -statistik.
-
-2. Abschnitt:
-Art. 9 2
-1
-
-Zuständigkeiten
-
-Kantonales Arbeitsamt
-
-Das kantonale Arbeitsamt ist verantwortlich zum Vollzug der Vorschriften
-über die Arbeitsvermittlung.
-2
-Es übt die Aufsicht über die Gemeindearbeitsämter aus, koordiniert und
-genehmigt ihre Massnahmen, erlässt die nötigen Weisungen und sorgt für die
-Aus- und Weiterbildung ihrer Mitarbeiter.
-3
-Es sorgt für eine wirksame Zusammenarbeit:
-a) zwischen den für die Arbeitsvermittlung und die Arbeitslosenversicherung
-zuständigen Organen;
-b) mit den privaten Vermittlungsunternehmen;
-c) mit den Arbeitgeber- und Arbeitnehmerverbänden sowie mit anderen
-Berufs- und spezialisierten Organisationen, die auf dem Gebiet der
-Arbeitsvermittlung tätig sind;
-d) mit den Organen der Sozialfürsorge.
-4
-Es arbeitet mit anderen öffentlichen und privaten Einrichtungen zusammen,
-insbesondere mit den Dienststellen für Berufsbildung und Berufsberatung, für
-Arbeitnehmerschutz und Dienstverhältnisse, sowie mit den verschiedenen
-Organen der Sozialversicherungen.
-5
-Das kantonale Arbeitsamt delegiert an Gemeinden, die ein entsprechendes
-Gesuch stellen, die Zuständigkeit zur Durchführung der An- und Abmeldung
-von Stellensuchenden, soweit dies nicht Bundesrecht widerspricht. Die
-Gemeinden übernehmen die Kosten dieser an sie delegierten Aufgaben.
-
-837.1
--4Art. 10
-Gemeindearbeitsämter
-1
-Die Gemeindearbeitsämter vollziehen die Vorschriften über die öffentliche
-Arbeitsvermittlung, die ihnen aufgrund dieses Gesetzes obliegen.
-2
-Sie erfassen die sich meldenden Stellensuchenden und die gemeldeten
-offenen Stellen. Sie übermitteln dem RAV alle zur Vermittlung nötigen
-Informationen.
-3
-Sie weisen diejenigen Stellensuchenden an die RAV, die auf deren Dienste
-angewiesen sind. Sie bemühen sich, die anderen Stellensuchenden zu
-vermitteln.
-Art. 11 2
-
-Regionale Arbeitsvermittlungszentren
-
-1
-
-Die RAV unterhalten regelmässige Beziehungen mit den Unternehmen der
-Region.
-2
-Sie beraten und unterstützen die Stellensuchenden bei ihrer Wahl und stehen
-den Arbeitgebern bei ihrer Personalsuche zur Verfügung.
-3
-Sie bemühen sich, die offenen Stellen zu besetzen und Arbeitskräfte
-entsprechend zu vermitteln. Sie arbeiten insbesondere mit den privaten
-Vermittlungsunternehmen zusammen, die eine Rahmenvereinbarung mit dem
-kantonalen Arbeitsamt abgeschlossen haben.
-4
-Sie arbeiten bei der Erfüllung ihrer Aufgaben mit den Instanzen zusammen,
-die ähnliche Ziele verfolgen, besonders mit dem Berufsinformationszentrum
-für Erwachsene (BIZ), den Berufsverbänden sowie anderen Organisationen,
-die sich mit der Vermittlung beschäftigen.
-5
-Die RAV sind für die Durchführung der An- und Abmeldung der
-Stellensuchenden zuständig, soweit diese Kompetenz nicht delegiert wurde.
-Das Verfahren wir im Reglement geregelt.
-Art. 12
-Tripartite Kommissionen
-1
-1Die tripartiten Kommissionen beraten die RAV bei ihrer Tätigkeit
-2
-Sie erfüllen die Aufgaben, die ihnen die Bundesgesetzgebung zuweist oder
-die ihnen der Staatsrat überträgt.
-Art. 13
-Zusammenarbeit mit den privaten Vermittlungsunternehmungen
-1
-Das kantonale Arbeitsamt bemüht sich, mit den privaten
-Vermittlungsunternehmen Rahmenvereinbarungen abzuschliessen.
-2
-Wenn es besondere Umstände rechtfertigen, können die RAV, im
-Einverständnis
-mit
-dem
-kantonalen
-Arbeitsamt,
-ein
-privates
-Vermittlungsunternehmen gegen Entgelt beauftragen. Diese Bestimmung ist
-nicht anwendbar, falls die Bundesgesetzgebung ein Entschädigungssystem
-durch den Ausgleichsfonds der Arbeitslosenversicherung vorsieht.
-3
-Der Staatsrat bestimmt die Einzelheiten.
-
-837.1
--5-
-
-3. Abschnitt:
-
-Finanzierung
-
-Art. 14
-Übernahme der Kosten
-1
-1Die Gemeinde trägt die Verwaltungskosten ihres Arbeitsamtes.
-2
-Der kantonale Beschäftigungsfonds übernimmt die Einrichtungs- und
-Betriebskosten der RAV, welche nicht von der Arbeitslosenversicherung
-getragen werden.
-3
-Die durch die Mitarbeit mit den privaten Vermittlungsunternehmen
-verursachten Kosten (Art. 13, Abs. 2) sind ebenfalls vom kantonalen
-Beschäftigungsfonds zu tragen.
-
-4. Abschnitt:
-
-Meldepflichten der Arbeitgeber
-
-Art. 15
-Entlassungen
-1
-Entlassungen von Arbeitnehmern sowie Betriebsschliessungen müssen,
-sofern mindestens sechs Arbeitnehmer betroffen sind, dem kantonalen
-Arbeitsamt gemeldet werden.
-2
-Die Meldung hat möglichst frühzeitig zu erfolgen, spätestens aber zum
-Zeitpunkt der Kündigung der Arbeitsverträge.
-3
-Das kantonale Arbeitsamt benachrichtigt das RAV und das betreffende
-Gemeindearbeitsamt über die gemeldeten Entlassungen.
-Art. 16
-Offene Stellen
-Der Staatsrat kann in Zeiten andauernder erheblicher Arbeitslosigkeit die
-Meldepflicht in den besonders betroffenen Branchen bzw. aller offener Stellen
-einführen, ohne indes das Recht des Arbeitgebers zur freien Wahl seiner
-Arbeitnehmer anzutasten.
-
-4. Kapitel:
-Art. 17
-1
-
-2
-
-Arbeitslosenversicherung
-
-Zuständigkeit und Vollzug
-
-Das kantonale Arbeitsamt ist, soweit die Zuständigkeit nicht ausdrücklich
-einer anderen Behörde übertragen worden ist, die zuständige kantonale
-Behörde
-zum
-Vollzug
-der
-Bundesvorschriften
-über
-die
-Arbeitslosenversicherung und die Insolvenzentschädigung. Es verfügt
-insbesondere Einstellungen in der Anspruchsberechtigung, namentlich
-gegenüber Arbeitslosen, welche sich nicht genügend um zumutbare Arbeit
-bemühen, eine solche nicht annehmen oder vorgeschriebene Massnahmen
-nicht befolgen.
-2
-Der Staatsrat erlässt die zum Vollzug der bundesrechtlichen Vorschriften
-notwendigen Ausführungsbestimmungen.
-3
-Aufgehoben
-4
-Er entscheidet über die Übertragung von Aufgaben an die RAV.
-
-837.1
--6Art. 18
-Gemeindearbeitsämter
-1
-Die Gemeindearbeitsämter erfassen die Arbeitslosen, weisen sie umgehend
-der Kasse ihrer Wahl zu und vollziehen die Kontrollvorschriften.
-2
-Sie beraten die Arbeitslosen und weisen jene an die RAV, die auf deren
-Dienste angewiesen sind. Sie bemühen sich, die anderen Arbeitslosen durch
-Zuweisung zumutbarer Stellen zu vermitteln.
-Art. 19
-Regionale Arbeitsvermittlungszentren
-1
-Die RAV laden die ihr gemeldeten Arbeitslosen zu einem Einzelgespräch
-oder zu einer gemeinsamen Informationssitzung ein.
-2
-In Form von Einzelgesprächen beraten, vermitteln, weisen sie die
-Arbeitslosen zu und prüfen die Möglichkeit, sie an arbeitsmarktlichen und
-ergänzenden kantonalen Massnahmen zur beruflichen Wiedereingliederung
-teilhaben zu lassen.
-3
-Sie weisen die Arbeitslosen zur Information und Berufsberatung sowie einer
-eingehenden beruflichen Standortbestimmung dem BIZ zu.
-4
-Sie kontrollieren die vom Arbeitslosen unternommenen Bemühungen zur
-Annahme einer zumutbaren Arbeit und unterrichten die für Einstellungen in
-der Anspruchsberechtigung zuständige Behörde über die festgestellten
-Missbräuche.
-5
-Sie arbeiten mit den Arbeitslosenkassen, sowie mit anderen Institutionen,
-Organisationen und Unternehmungen, die sich mit der Vermittlung
-beschäftigen oder ähnliche Ziele verfolgen, zusammen.
-6
-Sie vollziehen die Aufgaben, die ihnen übertragen werden können,
-insbesondere betreffend die Einstellung in der Anspruchsberechtigung.
-Art. 20
-Öffentliche kantonale Arbeitslosenkasse
-1
-Der Kanton führt eine öffentliche kantonale Arbeitslosenkasse.
-2
-Die Kasse ist eine selbständige, öffentlichrechtliche Anstalt.
-3
-Der Staatsrat erlässt ein Reglement über die Organisation und
-Geschäftsführung der Kasse und ist als Träger gegenüber der Bundesbehörde
-verantwortlich.
-Art. 21
-Feiertage
-Der Entschädigungsanspruch besteht für die im Bundesgesetz über die
-Arbeitslosenversicherung festgesetzten Feiertage sowie für die folgenden
-kantonalen Feiertage, sofern sie auf einen Arbeitstag fallen: Sankt-Josef,
-Fronleichnamsfest, Maria Himmelfahrt, Allerheiligen, Maria unbefleckte
-Empfängnis.
-
-5. Kapitel:
-1. Abschnitt:
-
-Massnahmen zur beruflichen Wiedereingliederung
-Geltungsbereich
-
-Art. 22
-Massnahmen
-Als Massnahmen zur beruflichen Wiedereingliederung gelten:
-
-837.1
--7a) die ganz oder zum Teil von der Arbeitslosenversicherung finanzierten
-arbeitsmarktlichen Massnahmen;
-b) die
-ergänzenden
-kantonalen
-Massnahmen
-zur
-beruflichen
-Wiedereingliederung.
-
-2. Abschnitt:
-
-Arbeitsmarktliche Massnahmen und
-ersatzweise
-auszurichtende Taggelder
-
-Art. 23
-Finanzielle Beiträge
-1
-Für die in der Bundesgesetzgebung vorgesehenen Massnahmen zur
-Schaffung eines ausgeglichenen Arbeitsmarktes sowie zur Verhütung und
-Bekämpfung der Arbeitslosigkeit werden Beiträge gewährt.
-2
-Die Beiträge können nach Abzug der Bundesbeiträge der
-Arbeitslosenversicherung bis zu 100 Prozent der anrechenbaren Kosten
-decken.
-3
-Die Beiträge werden dem kantonalen Beschäftigungsfonds entnommen.
-Art. 24
-Anspruchsberechtigte
-1
-Die Beteiligungen werden gewährt:
-a) den Gemeinden, den Regionen und dem Kanton;
-b) privaten und öffentlichen Institutionen, Vereinigungen oder Unternehmen
-sowie Berufsorganisationen und gemeinsamen Einrichtungen der
-Sozialpartner, die mit der Organisation und der Durchführung von
-Massnahmen beauftragt sind;
-c) den Arbeitgebern für Massnahmen zur beruflichen Eingliederung.
-2
-Der Staatsrat bestimmt die Beitragsvoraussetzungen und das Verfahren
-sowie die weiteren Einzelheiten über Anspruchsberechtigte, anrechenbare
-Kosten, Auflagen und Bedingungen.
-Art. 25
-
-Aufteilung der Massnahmen und ersatzweise auszurichtende
-Taggelder
-1
-Der Staatsrat nimmt jedes Jahr die Aufteilung der Mindestzahl an
-arbeitsmarktlichen Massnahmen vor, welche der Kanton bereitzustellen hat.
-Diese erfolgt nach RAV unter Berücksichtigung der aktiven Bevölkerung und
-der auf ihrem jeweiligen Tätigkeitsgebiet erfassten Arbeitslosenquote.
-2
-Erreicht die Zahl der auf dem Tätigkeitsgebiet eines RAV organisierten
-Massnahmen jene im obigen Absatz festgelegten Zahl nicht, finanzieren die
-Gemeinden des betreffenden RAV und der kantonale Beschäftigungsfonds je
-zu 50 Prozent den Anteil an den Kosten für die ersatzweise auszurichtenden
-Taggelder zulasten des Kantons. Der Staatsrat bestimmt den Verteilschlüssel.
-
-837.1
--8-
-
-3. Abschnitt:
-
-Ergänzende kantonale Massnahmen zur
-beruflichen Wiedereingliederung
-
-Art. 26
-Massnahme
-Als ergänzende kantonale Massnahmen zur beruflichen Wiedereingliederung
-sind vorgesehen:
-a) die kantonalen Einarbeitungszuschüsse;
-b) die kantonalen Beiträge an die Pendler- und Wochenaufenthalterkosten;
-c) die Eingliederungsverträge (Temporärstellen);
-d) die Arbeitsmarktstudien, welche nicht durch die Arbeitslosenversicherung
-subventioniert werden;
-e) weitere Massnahmen, die der Eingliederung dienen und nicht durch die
-Arbeitslosenversicherung subventioniert werden.
-Art. 27
-Kantonale Einarbeitungszuschüsse: Voraussetzungen
-1
-Schwervermittelbaren Personen, die in einem Betrieb eingearbeitet werden
-und deshalb einen verminderten Lohn erhalten, können kantonale
-Einarbeitungszuschüsse gewährt werden, wenn sie nach der Einarbeitung mit
-einer Anstellung zu orts- und branchenüblichen Bedingungen rechnen können.
-2
-Kantonale Einarbeitungszuschüsse können ausgerichtet werden an:
-a) Arbeitslose,
-die
-ihren
-Anspruch
-auf
-Leistungen
-der
-Arbeitslosenversicherung ausgeschöpft haben;
-b) Personen, die eine selbständige Erwerbstätigkeit ausgeübt haben und
-deshalb keinen Anspruch auf Leistungen der obligatorischen
-Arbeitslosenversicherung haben.
-3
-Der Begünstigte muss das Gesuch der zuständigen Behörde vor Beginn der
-Einarbeitung einreichen.
-4
-Der Staatsrat regelt die Einzelheiten. Er kann den Kreis der Begünstigten zur
-Förderung der Umschulung und Wiedereingliederung erweitern.
-Art. 28
-Höhe und Dauer
-1
-Die Einarbeitungszuschüsse decken den Unterschied zwischen dem
-tatsächlich bezahlten Lohn und dem normalen Lohn, den der Versicherte nach
-der Einarbeitung unter Berücksichtigung seiner Leistungsfähigkeit erwarten
-darf, höchstens jedoch 60 Prozent des normalen Lohnes.
-2
-Sie werden für längstens sechs Monate, in Ausnahmefällen, insbesondere für
-ältere Arbeitslose, für längstens zwölf Monate ausgerichtet. Der Staatsrat
-bestimmt die Einzelheiten.
-3
-Sie werden nach jedem Drittel der vorgesehenen Einarbeitungszeit,
-frühestens aber nach jeweils zwei Monaten, um je einen Drittel des
-ursprünglichen Betrages gekürzt.
-4
-Die kantonalen Einarbeitungszuschüsse werden zusammen mit dem
-vereinbarten Lohn vom Arbeitgeber ausbezahlt. Der Arbeitgeber hat darauf
-die üblichen Sozialversicherungsbeiträge zu entrichten und dem Arbeitnehmer
-den auf ihn entfallenden Anteil abzuziehen.
-
-837.1
--9Art. 29
-
-Kantonale
-Beiträge
-an
-die
-Pendlerund
-Wochenaufenthalterkosten: Voraussetzungen
-1
-Arbeitnehmern, denen in ihrer Wohnortsregion keine zumutbare Arbeit
-vermittelt werden konnte und die zur Vermeidung von Arbeitslosigkeit Arbeit
-ausserhalb ihrer Wohnortsregion angenommen haben, können folgende
-kantonalen Beiträge zugesprochen werden:
-a) Pendlerkostenbeitrag;
-b) Beitrag an Wochenaufenthalter.
-2
-Die Arbeitnehmer müssen ihren Anspruch auf die entsprechenden
-Bundesbeiträge ausgeschöpft haben oder nicht berechtigt sein, diese zu
-beanspruchen.
-3
-Die kantonalen Beiträge an die Pendler- und Wochenaufenthalterkosten
-werden nur in dem Masse ausgerichtet, als dem Arbeitnehmer im Vergleich zu
-seiner letzten Tätigkeit durch die auswärtige Arbeit finanzielle Einbussen
-entstehen.
-4
-Das Gesuch um Leistungen im Sinne von Absatz 1 muss der zuständigen
-Behörde eingereicht werden, bevor der Anspruch auf entsprechende
-Bundesbeiträge ausgeschöpft ist oder bevor auswärtige Arbeit angenommen
-wird.
-Art. 30
-Höhe und Dauer
-1
-Der kantonale Pendlerkostenbeitrag deckt die nachgewiesenen notwendigen
-Fahrkosten vom Arbeitnehmer, der täglich vom Arbeitsort an seinen Wohnort
-zurückkehrt.
-2
-Der Beitrag an Wochenaufenthalter deckt Kosten, die dem Arbeitnehmer
-dadurch entstehen, dass er nicht täglich an seinen Wohnort zurückkehren
-kann. Er setzt sich zusammen aus einer Pauschalentschädigung für die
-auswärtige Unterkunft und den Mehrkosten der Verpflegung sowie aus dem
-Ersatz der nachgewiesenen notwendigen Kosten.
-3
-Die kantonalen Beiträge an die Pendler- und Wochenaufenthalterkosten
-werden innerhalb von zwei Jahren höchstens während sechs Monaten
-ausgerichtet.
-4
-Der Staatsrat bestimmt die Einzelheiten.
-Art. 31
-Eingliederungsverträge (Temporärstellen): Grundsatz
-1
-Die öffentlichen Gemeinwesen schaffen Temporärstellen im Rahmen von
-Programmen, die dazu bestimmt sind, Personen, die älter als 25 Jahre sind und
-deren Vermittlung sehr schwer ist, Arbeit zu verschaffen und so dem
-Erwerbsleben zu erhalten. Die betroffenen Berufsverbände werden vor der
-Schaffung von Eingliederungsprogrammen angehört. Die öffentlichen
-Gemeinwesen bemühen sich, die privaten Unternehmen und die Verbände an
-der Durchführung der Massnahmen teilhaben zu lassen.
-2
-In den Genuss von Temporärstellen können kommen:
-a) Arbeitslose, die ihren Anspruch auf Leistungen der obligatorischen
-Arbeitslosenversicherung ausgeschöpft haben;
-b) Personen, die eine selbständige Tätigkeit ausgeübt haben und die aus
-diesem Grunde keinen Anspruch auf Leistungen der obligatorischen
-
-837.1
-- 10 Arbeitslosenversicherung haben.
-Die Temporärstelle hat im Verhältnis zum kantonalen Einarbeitungszuschuss
-subsidiären Charakter.
-4
-Die Annahme der angebotenen Temporärstelle ist obligatorisch.
-3
-
-Art. 32
-Höhe und Dauer
-1
-Die Entlöhnung entspricht höchstens jener eines Arbeitslosen, welcher an
-einem
-durch
-die
-Arbeitslosenversicherung
-finanzierten
-Beschäftigungsprogramm teilnimmt.
-2
-Der Eingliederungsvertrag kann für höchstens zwölf Monate abgeschlossen
-werden.
-Art. 33
-Weitere Massnahmen
-Der Staatsrat kann weitere Massnahmen vorsehen, die der Eingliederung
-dienen und die nicht durch die Arbeitslosenversicherung subventioniert
-werden.
-Art. 34 2
-
-Zuständigkeit
-
-1
-
-Das kantonale Arbeitsamt ist für die Anwendung der Bestimmungen über die
-ergänzenden kantonalen Massnahmen zur beruflichen Wiedereingliederung
-zuständig.
-2
-Aufgehoben
-Art. 35
-Finanzierung
-1
-Der kantonale Beschäftigungsfonds finanziert die Organisation und die
-Durchführung der ergänzenden kantonalen Massnahmen zur beruflichen
-Wiedereingliederung.
-2
-Die Träger können zur Deckung der durch die Einarbeitungsverträge
-verursachten Kosten angemessen beteiligt werden. Der Staatsrat bestimmt die
-Voraussetzungen und die Grenzen dieser Beteiligung.
-
-6. Kapitel:
-Art. 36 1
-1
-
-Kantonaler Beschäftigungsfonds
-
-Äufnung
-
-Der kantonale Beschäftigungsfonds ist ein Spezialfonds im Sinne des
-Gesetzes über die Geschäftsführung und den Finanzhaushalt des Kantons und
-deren Kontrolle.
-2
-Der kantonale Beschäftigungsfonds wird vom Kanton und den Gemeinden
-entsprechend den Bestimmungen des Gesetzes über die Harmonisierung der
-Finanzierung der Sozialsysteme sowie der Systeme für die soziale und
-berufliche Eingliederung finanziert.
-3
-Der Grosse Rat bestimmt bei der Festlegung des Voranschlags den
-Gesamtbetrag, den der kantonale Beschäftigungsfonds für das kommende
-Rechnungsjahr erhält. Die Gemeinden zahlen ihren Beitrag periodisch in den
-kantonalen Beschäftigungsfonds ein.
-
-837.1
-- 11 Art. 37
-Verwendung
-1
-Die Mittel des Fonds dienen:
-a) der Finanzierung der Einrichtungs- und Betriebskosten der RAV, soweit
-sie nicht von der Arbeitslosenversicherung übernommen werden (Art. 14,
-Abs. 2);
-b) der
-Finanzierung
-der
-Zusammenarbeit
-mit
-den
-privaten
-Vermittlungsunternehmen (Art. 14, Abs. 3);
-c) der Finanzierung der Pauschalbeteiligung an den Kosten der
-arbeitsmarktlichen Massnahmen;
-d) der Beteiligung an den Kosten der arbeitsmarktlichen Massnahmen, die
-nicht durch die Arbeitslosenversicherung gedeckt sind (Art. 23 f.);
-e) der Mitfinanzierung der Kosten für die anstelle der Massnahmen
-ersatzweise auszurichtenden Taggelder zulasten des Kantons (Art. 25);
-f) der Finanzierung der ergänzenden kantonalen Massnahmen zur
-beruflichen Wiedereingliederung (Art. 26f;
-g) der Deckung der Ausbildungs- und Weiterbildungskosten des
-Vermittlungspersonals;
-h) der Finanzierung der Zinskosten des dem Ausgleichsfonds der
-Arbeitslosenversicherung durch den Kanton gewährten Darlehens.
-2
-Der Fonds dient ferner für die Haftung des Kantons als Träger der
-Arbeitsvermittlung und der Arbeitslosenversicherung.
-3
-Der Staatsrat entscheidet abschliessend über die Verwendung der
-Fondsgelder. Er kann einen Teil seiner Ausgabenbefugnisse an das
-Volkswirtschaftsdepartement oder an das kantonale Arbeitsamt übertragen.
-Art. 38
-Verwaltung
-1
-Die kantonale öffentliche Arbeitslosenkasse verwaltet den kantonalen
-Beschäftigungsfonds und führt die Zahlungen der ergänzenden kantonalen
-Massnahmen zur beruflichen Wiedereingliederung aus.
-2
-Die Verwaltungskosten werden durch den Fonds entschädigt. Der Staatsrat
-bestimmt die anrechenbaren Kosten.
-3
-Das kantonale Finanzinspektorat waltet als Kontrollorgan.
-
-7. Kapitel:
-
-Rechtspflege und Strafbestimmungen
-
-1. Abschnitt:
-
-Beschwerdeinstanzen
-
-2
-
-Art. 39
-Beschwerdeinstanzen
-Beschwerdeinstanzen sind:
-a) aufgehoben
-b) das Kantonsgericht für Verfügungen des kantonalen Arbeitsamtes, der
-RAV und der Arbeitslosenkassen gestützt auf das Bundesgesetz über die
-obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung
-und auf die Bestimmungen über die ergänzenden kantonalen Massnahmen;
-c) die zuständigen Instanzen gemäss kantonalem Gesetz über das
-Verwaltungsverfahren und die Verwaltungsrechtspflege für alle übrigen
-Verfügungen des kantonalen Arbeitsamtes;
-
-837.1
-- 12 d) das Arbeitsgericht für Streitigkeiten aus dem Vermittlungsverhältnis
-zwischen dem Vermittler und dem Stellensuchenden (Art. 10 AVG) sowie
-aus dem Arbeitsverhältnis zwischen dem Verleiher und dem Arbeitnehmer
-(Art. 23 AVG).
-
-2. Abschnitt:
-
-Beschwerdeverfahren vor dem kantonalen
-Arbeitsamt
-
-Art. 40 2
-Aufgehoben
-
-3. Abschnitt:
-
-Verfahren vor der kantonalen
-Rekurskommission in Sachen Arbeitslosigkeit
-
-Art. 41 bis 46 2
-Aufgehoben
-
-4. Abschnitt:
-
-Ergänzende Bestimmungen
-
-Art. 47
-Verwaltungsverfahren
-1
-Wenn sich der Versicherte im Verfahren von einem Auftragnehmer vertreten
-lässt, wird nur der Vertreter in den Schriftenwechsel einbezogen.
-2
-Im Übrigen finden die Bestimmungen des Gesetzes über das
-Verwaltungsverfahren und die Verwaltungsrechtspflege sinngemäss
-Anwendung.
-Art. 48
-Zivilverfahren
-Das Arbeitsgericht wendet sinngemäss das Verfahren für Zivilstreitigkeiten
-aus dem Arbeitsverhältnis an.
-Art. 49
-Strafbestimmungen
-1
-Wer den Vorschriften dieses Gesetzes, dessen Ausführungsbestimmungen
-sowie den gestützt darauf erlassenen Verfügungen und Anordnungen
-zuwiderhandelt, wird mit Busse bis zu 20 000 Franken bestraft, soweit nicht
-die eidgenössischen Bestimmungen zur Anwendung kommen.
-2
-Das Volkswirtschaftsdepartement oder im Falle einer Kompetenzdelegation
-das kantonale Arbeitsamt ahndet die in Artikel 106 und 107 des
-Arbeitslosenversicherungsgesetzes,
-Artikel
-39
-des
-Arbeitsvermittlungsgesetzes und Artikel 49, Absatz 1 des vorliegenden
-Gesetzes unter Busse gestellten Übertretungen.
-3
-Die
-allgemeinen
-Bestimmungen
-des
-Gesetzes
-über
-das
-Verwaltungsverfahren und die Verwaltungsrechtspflege sind anwendbar.
-Gegen den Entscheid des Departementes bzw. des Arbeitsamtes kann
-Einsprache erhoben werden und jener bildet anschliessend Gegenstand einer
-Berufung an den Instruktionsrichter, der auf Kantonsebene letztinstanzlich
-urteilt.
-
-837.1
-- 13 Die
-Vergehen
-gemäss
-Artikel
-105
-und
-107
-des
-Arbeitslosenversicherungsgesetzes und Artikel 39, Absatz 4 des
-Arbeitsvermittlungsgesetzes, falls es sich bei der Strafe um Gefängnis handelt,
-fallen in die Zuständigkeit der ordentlichen Strafbehörden, welche laut
-Strafprozessordnung urteilen.
-5
-Das kantonale Arbeitsamt sowie die anderen mit der Anwendung des
-Gesetzes beauftragten Instanzen zeigen dem Strafrichter die festgestellten
-Übertretungen an, die in dessen Kompetenzbereich fallen.
-6
-Dem kantonalen Arbeitsamt ist von allen, gestützt auf die Gesetzgebung über
-die Beschäftigung und die Massnahmen zugunsten von Arbeitslosen gefällten
-Strafurteilen Kenntnis zu geben.
-4
-
-8. Kapitel:
-
-Übergangs- und Schlussbestimmungen
-
-Art. 50
-Vollzug
-1
-Der Staatsrat erlässt die zum Vollzug dieses Gesetzes notwendigen
-Ausführungsbestimmungen.
-2
-Soweit dieses Gesetz nicht anders bestimmt, ist das kantonale Arbeitsamt für
-den Vollzug zuständig.
-Art. 51
-Übergangsbestimmungen
-1
-Die Massnahmen, die vor Inkrafttreten dieses Gesetzes eingeleitet wurden,
-werden nach altem Recht zu Ende geführt und finanziert. Vorbehalten bleiben
-abweichende Bundesbestimmungen.
-2
-Der Anspruch auf kantonale Arbeitslosenhilfe nach altem Recht besteht
-weiter, solange der Begünstigte nicht an ergänzenden kantonalen
-Massnahmen zur beruflichen Wiedereingliederung nach neuem Recht
-teilhaben kann.
-3
-Bei Inkrafttreten dieses Gesetzes hängige Verfahren sind nach neuem Recht
-zu beurteilen.
-Art. 52
-Änderung des geltenden Rechts
-Das Gesetz vom 14. November 1984 über den Vollzug des Bundesgesetzes
-vom 19. April 1978 über die Berufsbildung wird wie folgt ergänzt:
-Art. 10bis
-1
-Die
-Studienund
-Berufsberatungsstellen
-betreiben
-in
-jeder
-sozio-ökonomischen Region ein Berufsinformationszentrum (BIZ) für
-Erwachsene. Der Staatsrat kann die Tätigkeit eines BIZ jedoch auf mehrere
-Regionen ausdehnen.
-2
-Die BIZ versehen die Beratung und die Neuorientierung von Erwachsenen,
-insbesondere von Arbeitslosen, in Zusammenarbeit mit den regionalen
-Arbeitsvermittlungszentren (RAV). Sie nehmen eine berufliche
-Standortbestimmung vor und stellen die erworbenen Kenntnisse fest.
-3
-Diese Leistungen werden einzeln oder gruppenweise erbracht.
-4
-Die betroffenen Gemeinden tragen die Kosten der Räumlichkeiten und ihrer
-Ausstattung. Diese Kosten werden nach dem in jeder sozio-ökonomischen
-Region geltenden Schlüssel verteilt.
-
-837.1
-- 14 Art. 53
-Aufhebung von Gesetzeserlassen
-Das Dekret vom 26. Juni 1992 über die Arbeitsvermittlung und den
-Personalverleih, die Arbeitslosenversicherung und die ergänzende kantonale
-Arbeits-losenunterstützung (AVUD) wird aufgehoben.
-Art. 54
-Fakultatives Referendum und Inkrafttreten
-1
-Dieses Gesetz unterliegt dem fakultativen Referendum.
-2
-Der Staatsrat bestimmt den Zeitpunkt des Inkrafttretens.
-So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 23.
-November 1995.
-Der Präsident des Grossen Rates: Jean-René Fournier
-Die Schriftführer: Herbert Marty, Florian Boisset
-Übergangsbestimmungen der Änderung vom 15. September 2011:
-1
-Infolge Integration der RAV in den Staat Wallis wird letzterer beauftragt,
-die Übernahme der Arbeitsverhältnisse der Mitarbeiter der RAV zu
-veranlassen, und zwar mit Wirkung ab Inkrafttreten der vorliegenden
-Gesetzesänderung.
-2
-Die Mietverträge betreffend der Büroräumlichkeiten der RAV müssen
-ebenfalls vom Staat Wallis übernommen werden, und zwar innerhalb einer
-Maximalfrist von vier Monaten ab Inkrafttreten der vorliegenden
-Gesetzesänderung.
-Titel und Änderungen
-1
-
-Änderung vom 8.04.2004
-Fassung gemäss Ziff. II/20 des Gesetzes über
-die zweite Etappe der Neugestaltung des
-Finanzausgleichs und der Aufgabenteilung
-zwischen Bund, Kanton und Gemeinden vom
-15.09.2011
-2
-
-Powered by TCPDF (www.tcpdf.org)
-
-Veröffentlichung
-GS/VS 1996, 63
-Abl. Nr. 19/2004
-Abl. Nr. 38/2011
-
-Inkrafftreten
-1.05.1996
-1.01.2005
-1.01.2012
+# 1 Zweck, Aufsicht und allgemeiner Vollzug
+
+###### Art. 1 Zweck
+
+<sup>1</sup> Das vorliegende Gesetz regelt:
+
+- a) den Vollzug der bundesrechtlichen Bestimmungen in den Bereichen Arbeitsvermittlung und Personalverleih, Arbeitslosenversicherung und Insolvenzentschädigung, Verfahren bei Massenentlassungen und Ausländerrecht zwecks Prüfung der Zulassung von ausländischen Staatsangehörigen zur Erwerbstätigkeit aus arbeitsmarktlicher Sicht;
+- b) die ergänzenden kantonalen Massnahmen zur beruflichen Wiedereingliederung;
+- c) die beruflichen Tätigkeitsverträge.
+
+<sup>2</sup> Es bezweckt insbesondere:
+
+- a) eine öffentliche Arbeitsvermittlung sicherzustellen, die zur Schaffung und Erhaltung eines ausgeglichenen Arbeitsmarktes beiträgt;
+- b) drohende Arbeitslosigkeit zu verhindern, bestehende Arbeitslosigkeit zu bekämpfen sowie die rasche und dauerhafte Eingliederung von Stellensuchenden in den Arbeitsmarkt zu fördern;
+- c) die interinstitutionelle Zusammenarbeit mit Partnern zu fördern, die ähnliche Ziele verfolgen;
+- d) zu prüfen, ob die arbeitsmarktlichen Voraussetzungen für ausländische Arbeitskräfte erfüllt sind;
+- e) einen Beitrag zur Problemlösung bei einer Massenentlassung zu leisten.
+
+###### Art. 2 Staatsrat
+
+<sup>1</sup> Der Staatsrat übt die Oberaufsicht über den Vollzug des vorliegenden Gesetzes aus.
+
+<sup>2</sup> Er erlässt die Ausführungsbestimmungen und hat insbesondere folgende Befugnisse:
+
+- a) Leistungsabkommen mit dem Bund abschliessen;
+- b) die Mitglieder der tripartiten Kommission der Regionalen Arbeitsvermittlungszentren sowie der tripartiten Kommission für arbeitsmarktliche Massnahmen (AMM) für die Verwaltungsperiode ernennen;
+- c) interkantonale Vereinbarungen über den gemeinsamen Betrieb von Strukturen zur Bekämpfung der Arbeitslosigkeit abschliessen;
+- d) darauf achten, dass Stellensuchenden und Arbeitslosen regelmässig Praktikumsplätze und Programme zur vorübergehenden Beschäftigung zur Verfügung gestellt werden.
+
+<sup>3</sup> Er kann alle oder einen Teil seiner Befugnisse an das Departement, dem die Dienststelle für Industrie, Handel und Arbeit angegliedert ist, übertragen (nachstehend: Departement).
+
+###### Art. 3 Dienststelle für Industrie, Handel und Arbeit
+
+<sup>1</sup> Die Dienststelle für Industrie, Handel und Arbeit (nachstehend: Dienststelle) ist die kantonale Arbeitsmarktbehörde. Als solche übt sie die Aufsicht über den Vollzug des vorliegenden Gesetzes aus und führt alle Aufgaben aus, die nicht ausdrücklich einer anderen Behörde zugewiesen sind.
+
+<sup>2</sup> Die Dienststelle umfasst namentlich:
+
+- a) die regionalen Arbeitsvermittlungszentren;
+- b) die Logistik arbeitsmarktlicher Massnahmen;
+- c) die Arbeitsmarktbeobachtung Wallis;
+- d) das Organ, das mit der Erteilung von Arbeitsbewilligungen an ausländische Arbeitskräfte betraut ist;
+- e) das Büro der interinstitutionellen Zusammenarbeit.
+
+<sup>3</sup> Die Dienststelle übt namentlich die Aufgaben aus, die der kantonalen Behörde in Anwendung des AVG, des AVIG sowie der Artikel 335d und folgende OR übertragen sind. Insbesondere:
+
+- a) erteilt sie Arbeitsbewilligungen an ausländische Arbeitskräfte;
+- b) übt sie die öffentliche Arbeitsvermittlung aus;
+- c) stellt sie arbeitsmarktliche Massnahmen bereit und gewährt durch Verfügung oder Leistungsvereinbarung Beiträge an die Organisatoren von arbeitsmarktlichen Massnahmen;
+- d) beobachtet sie den Arbeitsmarkt;
+- e) entscheidet sie über Gesuche um Kurzarbeits- und Schlechtwetterentschädigung;
+- f) bearbeitet sie Einsprachen aus den in ihrer Zuständigkeit liegenden Bereichen.
+
+# 2 Private Arbeitsvermittlung und Personalverleih
+
+###### Art. 4 Aufsicht und Bewilligung
+
+<sup>1</sup> Die Dienststelle übt die kantonale Aufsicht über die Vermittlungs- und/oder Personalverleihunternehmen aus.
+
+<sup>2</sup> Sie erteilt, überprüft, entzieht und hebt die kantonalen Bewilligungen zur Ausübung der privaten Arbeitsvermittlung und/oder des Personalverleihs auf.
+
+<sup>3</sup> Sie führt ein Register der zugelassenen Unternehmen und vollzieht die Aufgaben, welche die Bundesgesetzgebung dem Kanton zuweist.
+
+###### Art. 5 Überprüfung
+
+<sup>1</sup> Die Dienststelle überprüft regelmässig, ob die Aufrechterhaltung der Bewilligung gerechtfertigt ist.
+
+<sup>2</sup> Sie führt regelmässig Kontrollen durch und erstellt Berichte zuhanden der kontrollierten Unternehmen.
+
+<sup>3</sup> Sie setzt dem Unternehmen eine Frist, um die anlässlich der Kontrolle festgestellten Unregelmässigkeiten zu beheben.
+
+<sup>4</sup> Sie kann für die Durchführung der Kontrollen die Mitwirkung von Dritten anfordern.
+
+###### Art. 6 Gebühren
+
+<sup>1</sup> Die Dienststelle erhebt die vom Bundesrecht vorgesehenen Gebühren.
+
+<sup>2</sup> Der Staatsrat legt die Höhe der Gebühren in einem Reglement fest.
+
+# 3 Öffentliche Arbeitsvermittlung
+
+## 3.1 Behörden und Kompetenzen
+
+###### Art. 7 Dienststelle
+
+<sup>1</sup> Die Dienststelle ist für den Vollzug der Vorschriften über die öffentliche Arbeitsvermittlung zuständig.
+
+<sup>2</sup> Sie übt insbesondere folgende Kompetenzen aus:
+
+- a) für die Ausführung der Leistungsvereinbarungen sorgen;
+- b) die RAV verwalten und ihre Tätigkeiten führen, koordinieren und kontrollieren;
+- c) für die Aus- und Weiterbildung der RAV-Mitarbeiter sorgen;
+- d) ein qualitativ hochstehendes Angebot an arbeitsmarktlichen Massnahmen garantieren, das den Bedürfnissen der Stellensuchenden und der Unternehmen entspricht, sowie die Tätigkeit der Organisatoren solcher Massnahmen koordinieren und beaufsichtigen;
+- e) eine enge und effiziente Zusammenarbeit aufbauen, namentlich mit:
+  -  den zuständigen Stellen in den Bereichen Vermittlung und Arbeitslosenversicherung,
+  -  den von der interinstitutionellen Zusammenarbeit betroffenen Stellen,
+  -  den privaten Vermittlungs- und Personalverleihunternehmen,
+  -  den Gemeinden und den sozio-ökonomischen Regionen,
+  -  den Sozialpartnern,
+  -  anderen wichtigen öffentlichen und privaten Einrichtungen, insbesondere mit den Dienststellen für Berufsbildung und Berufsberatung, für Arbeitnehmerschutz und Arbeitsverhältnisse, sowie mit den verschiedenen Organen der Sozialversicherungen;
+- f) den Arbeitsmarkt beobachten;
+- g) das Informationssystem betreffend die Vermittlung und die Arbeitsmarktstatistik verwalten;
+- h) die in Artikel 85 AVIG vorgesehenen Kompetenzen ausüben, die nicht direkt den RAV zugewiesen sind;
+- i) den Gemeinden auf Anfrage die Zuständigkeit für die Anmeldung von Stellensuchenden überlassen, sofern das Bundesrecht dies nicht ausschliesst. Die Gemeinden finanzieren die Kosten für diese an sie übertragenen Aufgaben selbst;
+- j) aus arbeitsmarktlicher Sicht über die Zulassung von ausländischen Personen zu einer Erwerbstätigkeit befinden, sofern das Bundesrecht dies vorsieht.
+
+<sup>3</sup> Sie übt alle Kompetenzen aus, die nicht ausdrücklich einer anderen Behörde zugewiesen sind.
+
+###### Art. 8 Regionale Arbeitsvermittlungszentren a) Einrichtung
+
+<sup>1</sup> Nach Anhörung der betroffenen Gemeinden bezeichnet der Staatsrat die Regionalen Arbeitsvermittlungszentren (nachstehend: RAV), die der Dienststelle angegliedert sind, und legt deren Tätigkeitsgebiet fest.
+
+<sup>2</sup> Das RAV wird in einer Zentrumsgemeinde angesiedelt.
+
+<sup>3</sup> Der Staatsrat kann zur Schaffung und zum Betrieb gemeinsamer RAV interkantonale Abkommen abschliessen, falls die regionalen arbeitsmarktlichen Verhältnisse es rechtfertigen.
+
+###### Art. 9 b) Kompetenzen
+
+<sup>1</sup> Jedes RAV stellt sich Stellensuchenden und arbeitslosen Personen sowie Arbeitgebern auf Personalsuche zur Verfügung.
+
+<sup>2</sup> Die RAV führen Aufgaben im Bereich der öffentlichen Arbeitsvermittlung aus. Insbesondere:
+
+- a) vollziehen sie die Leistungsvereinbarung zwischen dem Kanton und dem Bund;
+- b) akquirieren sie offene Stellen und bemühen sich, diese neu zu besetzen;
+- c) bestimmen sie die Zumutbarkeit der gemeldeten offenen Stellen;
+- d) beraten sie Stellensuchende und arbeitslose Personen bei ihren Bestrebungen eine Arbeit zu finden, vermitteln sie und weisen sie arbeitsmarktlichen Massnahmen zu, die ihre rasche und dauerhafte Wiedereingliederung fördern;
+- e) pflegen sie regelmässig mit den Unternehmen der Region Kontakt und beraten sie bei der Wahl eines künftigen Mitarbeiters;
+- f) ergreifen sie die nötigen Massnahmen, um Missbräuchen seitens der Stellensuchenden und der Arbeitgeber vorzubeugen;
+- g) fällen sie Entscheide in den Bereichen, in denen ihnen diese Kompetenz übertragen wurde;
+- h) arbeiten sie eng mit den regionalen Instanzen, die gleiche Ziele verfolgen, zusammen, insbesondere mit privaten Vermittlungsunternehmen;
+- i) nehmen sie An- und Abmeldungen von Stellensuchenden vor, sofern diese Kompetenz nicht delegiert wurde.
+
+###### Art. 10 c) Statut des RAV-Personals
+
+<sup>1</sup> Die zuständige Behörde stellt die Mitarbeiter der RAV befristet oder unbefristet an. Die Arbeitsverhältnisse sind öffentlich-rechtlich geregelt.
+
+<sup>2</sup> Unter Vorbehalt vom Staatsrat erlassener Sonderbestimmungen ist die kantonale Gesetzgebung über das Personal des Staates anwendbar. Der Staatsrat achtet darauf, dass der Personalbestand jederzeit dem Bedarf des Arbeitsmarktes, das heisst der Entwicklung der Anzahl Stellensuchender und den durch den eidgenössischen Ausgleichsfonds der Arbeitslosenversicherung zur Verfügung gestellten finanziellen Mitteln, angepasst wird.
+
+###### Art. 11 Logistik arbeitsmarktlicher Massnahmen
+
+<sup>1</sup> Die Logistik arbeitsmarktlicher Massnahmen (nachstehend: LAM) sorgt namentlich für die Planung, Entwicklung und Anpassung von Wiedereingliederungsmassnahmen zugunsten von Arbeitslosen. Sie kann zudem über die Bewilligung von eidgenössischen oder kantonalen Massnahmen zur beruflichen Wiedereingliederung verfügen, soweit dies nicht den RAV übertragen wurde.
+
+<sup>2</sup> Sie verwaltet und kontrolliert die Organisation, Finanzierung und Qualität der arbeitsmarktlichen Massnahmen.
+
+<sup>3</sup> Sie unterstützt die RAV bei der Nutzung dieser Massnahmen.
+
+###### Art. 12 Arbeitsmarktbeobachtung Wallis
+
+<sup>1</sup> Die Arbeitsmarktbeobachtung Wallis (nachstehend: ABW) beobachtet die Lage und die Entwicklung auf dem Arbeitsmarkt.
+
+<sup>2</sup> Sie führt Analysen durch, um die Tätigkeiten der öffentlichen Vermittlung zu lenken, den Bedarf an arbeitsmarktlichen Massnahmen zu identifizieren und Vorschläge zur Verbesserung der Prävention, der Bekämpfung und der Verwaltung der Arbeitslosigkeit auszuarbeiten.
+
+<sup>3</sup> Sie führt die nötigen Studien durch, veröffentlicht regelmässig statistische Informationen über den Arbeitsmarkt, koordiniert ihre Arbeiten mit jenen der anderen Kantone und kann an interkantonalen oder eidgenössischen Studien teilnehmen.
+
+<sup>4</sup> Sie führt im Auftrag der tripartiten Kommission im Sinne von Artikel 360b OR Studien zur Beobachtung der Lohn- und Arbeitsbedingungen in Wirtschaftszweigen mit Dumpingrisiko durch.
+
+<sup>5</sup> Sie führt andere Aufträge im Zusammenhang mit dem Arbeitsmarkt durch.
+
+###### Art. 13 Tripartite Kommissionen
+
+<sup>1</sup> Im Sinne von Artikel 85d AVIG wird eine tripartite Kommission der RAV (nachstehend: tripartite Kommission RAV) und eine tripartite Kommission der arbeitsmarktlichen Massnahmen (nachstehend: tripartite Kommission AMM) eingesetzt.
+
+<sup>2</sup> Die tripatiten Kommissionen vollziehen die Aufgaben, die ihnen von der Bundesgesetzgebung übertragen werden oder mit denen sie der Staatsrat betraut. Insbesondere:
+
+- a) berät die tripartite Kommission RAV die RAV in ihrer Tätigkeit und erteilt ihre Zustimmung gemäss Artikel 16 Absatz 2 Buchstabe i AVIG;
+- b) berät die tripartite Kommission AMM die LAM. Sie ist damit beauftragt, die Konkurrenzrisiken der vorübergehenden Beschäftigung gegenüber den privaten Unternehmen, den Selbstständigerwerbenden und der gewöhnlichen Erwerbsarbeit zu prüfen.
+
+<sup>3</sup> Der Staatsrat regelt die Organisation und die Funktionsweise der tripartiten Kommission RAV und der tripartiten Kommission AMM. Er kann namentlich Unterkommissionen bestellen.
+
+###### Art. 14 Kantonale Arbeitslosenkasse
+
+<sup>1</sup> Der Kanton verwaltet eine kantonale Arbeitslosenkasse.
+
+<sup>2</sup> Die Kasse ist eine selbständige öffentlich-rechtliche Anstalt.
+
+<sup>3</sup> Der Staatsrat erlässt ein Reglement über die Organisation und Geschäftsführung der Kasse und ist als Träger gegenüber den Bundesbehörden verantwortlich.
+
+## 3.2 Zusammenarbeit
+
+###### Art. 15 Zusammenarbeit der Dienststelle mit den Gemeinden und den sozio-ökonomischen Regionen
+
+<sup>1</sup> Die Dienststelle achtet darauf, mit den Gemeinden und sozio-ökonomischen Regionen eine enge und effiziente Zusammenarbeit aufzubauen.
+
+<sup>2</sup> Die Dienststelle mit ihren RAV und die Gemeinden, die sich die Anmeldung der Stellensuchenden vorbehalten haben, betreiben in Zusammenarbeit mit dem Bund und den anderen Kantonen ein Informationssystem bezüglich der Stellensuchenden und der offenen Stellen. Dieses System dient der Vermittlung, der Arbeitsmarktbeobachtung und der diesbezüglichen Statistikerhebung.
+
+<sup>3</sup> Die Gemeinden bemühen sich, den Stellensuchenden und den Organisatoren von arbeitsmarktlichen Massnahmen Praktikumsplätze und Plätze für eine vorübergehende Beschäftigung zur Verfügung zu stellen. Die Dienststelle kann die Gemeinden im Rahmen der Erteilung einer Arbeitsbewilligung für ausländische Arbeitskräfte beiziehen.
+
+###### Art. 16 Kooperation mit den privaten Vermittlungsunternehmen
+
+<sup>1</sup> Die Dienststelle bemüht sich, mit den privaten Vermittlungsunternehmen Vereinbarungen abzuschliessen.
+
+<sup>2</sup> Wenn es besondere Umstände rechtfertigen, kann die Dienststelle ein privates Vermittlungsunternehmen gegen Entgelt beauftragen. Diese Bestimmung ist nicht anwendbar, wenn die Bundesgesetzgebung ein Entschädigungssystem durch den Ausgleichsfonds der Arbeitslosenversicherung vorsieht.
+
+<sup>3</sup> Der Staatsrat bestimmt die Einzelheiten.
+
+###### Art. 17 Offene Stellen
+
+<sup>1</sup> Der Staatsrat kann in Zeiten anhaltender erheblicher Arbeitslosigkeit die Meldepflicht für die offenen Stellen in allen Wirtschaftszweigen einführen, ohne indes das Recht des Arbeitgebers zur freien Wahl seiner Arbeitnehmer anzutasten.
+
+# 4 Ergänzende kantonale Massnahmen zur beruflichen Wiedereingliederung
+
+## 4.1 Allgemeines
+
+###### Art. 18 Grundsätze
+
+<sup>1</sup> Die ergänzenden kantonalen Massnahmen zur beruflichen Wiedereingliederung verfolgen das Ziel, die Vermittlungsfähigkeit von Stellensuchenden zu verbessern und ihre Rückkehr in den ersten Arbeitsmarkt zu fördern.
+
+<sup>2</sup> Sie werden gemäss denselben Kriterien und Bedingungen bewilligt wie die im AVIG vorgesehenen arbeitsmarktlichen Massnahmen, sofern keine gegenteiligen Bestimmungen vorliegen.
+
+<sup>3</sup> Sie sind subsidiär zu den Leistungen der eidgenössischen Arbeitslosenversicherung und zu den in anderen diesbezüglichen Bundesgesetzgebungen vorgesehenen Leistungen. In Ausnahmefällen können sie zusammen mit einer Bundesmassnahme bewilligt werden.
+
+<sup>4</sup> Es besteht kein Anspruch auf ergänzende kantonale Massnahmen zur beruflichen Wiedereingliederung. Sie werden je nach den zur Verfügung stehenden finanziellen Mitteln sowie je nach den Bedürfnissen der Stellensuchenden und des Arbeitsmarktes organisiert. Die Massnahmen werden unverzüglich abgebrochen, wenn die betreffenden Weisungen nicht eingehalten werden.
+
+<sup>5</sup> Die Dienststelle ist für den Vollzug der Bestimmungen über die ergänzenden kantonalen Massnahmen zur beruflichen Wiedereingliederung zuständig.
+
+###### Art. 19 Allgemeine Bewilligungsvoraussetzungen
+
+<sup>1</sup> Ergänzende kantonale Massnahmen zur beruflichen Wiedereingliederung werden an Stellensuchende ausgerichtet, die kumulativ folgende Voraussetzungen erfüllen:
+
+- a) sie sind im Besitz der Schweizer Nationalität oder der Aufenthaltsbewilligung C oder B, wenn der Ehepartner die Schweizer Nationalität oder eine Aufenthaltsbewilligung C hat;
+- b) sie sind im Kanton wohnhaft;
+- c) sie sind als Stellensuchende angemeldet und werden regelmässig von einem RAV des Kantons betreut;
+- d) sie sind im Sinne des AVIG vermittlungsfähig.
+
+<sup>2</sup> Spezielle massnahmenbezogene Voraussetzungen bleiben vorbehalten.
+
+###### Art. 20 Finanzierung
+
+<sup>1</sup> Der kantonale Beschäftigungsfonds finanziert ganz oder teilweise die Organisation und die Durchführung der ergänzenden kantonalen Massnahmen zur beruflichen Wiedereingliederung.
+
+<sup>2</sup> Die Organisatoren können zur Deckung der durch die ergänzenden kantonalen Massnahmen zur beruflichen Wiedereingliederung verursachten Kosten angemessen herangezogen werden. Der Staatsrat legt die Bedingungen und die Grenzen dieser Beteiligung fest.
+
+## 4.2 Massnahmen
+
+###### Art. 21 Typologie
+
+<sup>1</sup> Als ergänzende kantonale Massnahmen zur beruflichen Wiedereingliederung sind vorgesehen:
+
+- a) die kantonalen Ausbildungsmassnahmen;
+- b) die qualifizierenden Programme;
+- c) die Unterstützungsmassnahmen zur Arbeitsaufnahme;
+- d) weitere arbeitsmarktliche Massnahmen, Studien oder Projekte, die der Eingliederung dienen und nicht durch die Arbeitslosenversicherung subventioniert werden.
+
+### 4.2.1 Kantonale Ausbildungsmassnahmen
+
+###### Art. 22 Grundsatz
+
+<sup>1</sup> Als kantonale Ausbildungsmassnahmen gelten individuelle oder kollektive Umschulungs-, Weiterbildungs- oder Eingliederungskurse sowie die kaufmännischen Praxisfirmen. Die Grundausbildung und die allgemeine berufliche Weiterbildung sind von diesen Ausbildungsmassnahmen ausgeschlossen.
+
+<sup>2</sup> Die kantonalen Ausbildungsmassnahmen umfassen:
+
+- a) Kurse von anerkannten und von der Dienststelle genehmigten Leistungsträgern;
+- b) Massnahmen zur Abklärung der beruflichen und sozialen Fähigkeiten;
+- c) Ausbildung in einem Unternehmen.
+
+###### Art. 23 Begünstigte
+
+<sup>1</sup> In den Genuss von kantonalen Ausbildungsmassnahmen können Stellensuchende gelangen, welche die allgemeinen Bewilligungsvoraussetzungen für die ergänzenden kantonalen Massnahmen zur beruflichen Wiedereingliederung gemäss Artikel 19 erfüllen.
+
+###### Art. 24 Dauer und Umfang
+
+<sup>1</sup> Die Ausbildungsmassnahmen werden für höchstens zwölf Monate finanziert.
+
+<sup>2</sup> Die Ausbildungskosten beinhalten das Schulgeld und das Kursmaterial. Sie werden direkt an den Organisator entrichtet.
+
+### 4.2.2 Qualifizierende Programme
+
+###### Art. 25 Grundsatz
+
+<sup>1</sup> Die qualifizierenden Programme (nachstehend: QP) bestehen aus einer befristeten qualifizierenden Beschäftigung bei einer öffentlichen Körperschaft oder einer gemeinnützigen Institution.
+
+<sup>2</sup> Sie bezwecken, die beruflichen und sozialen Kompetenzen des Teilnehmers durch eine unterstützte Betreuung am Arbeitsplatz weiterzuentwickeln und zu ergänzen. Diesem kann ein integriertes Ausbildungsprogramm hinzugefügt werden. Am Ende des QP wird eine Standortbestimmung der Arbeitsmarktfähigkeit des Teilnehmers erstellt.
+
+<sup>3</sup> Die Anforderungen an die Organisatoren dieser Programme sowie die Teilnahmebedingungen sind dieselben wie jene, die im Rahmen der Organisation von Beschäftigungsmassnahmen, welche von der obligatorischen Arbeitslosenversicherung finanziert werden, erfüllt sein müssen.
+
+###### Art. 26 Begünstigte
+
+<sup>1</sup> In den Genuss von QP können Stellensuchende gelangen, welche die allgemeinen Bewilligungsvoraussetzungen für die ergänzenden kantonalen Massnahmen zur beruflichen Wiedereingliederung gemäss Artikel 19 erfüllen. Sie müssen zudem ihren Anspruch auf Leistungen der Arbeitslosenversicherung ausgeschöpft haben oder eine selbstständige Erwerbstätigkeit ausgeübt und deshalb keinen Anspruch auf Leistungen der Arbeitslosenversicherung haben.
+
+###### Art. 27 Dauer und Umfang
+
+<sup>1</sup> Das QP kann für höchstens sechs Monate abgeschlossen werden und ist innerhalb von zwei Jahren nicht erneuerbar.
+
+<sup>2</sup> Zwischen Teilnehmer und Organisator wird ein Vertrag abgeschlossen. Der Staatsrat bestimmt die Lohnhöhe und die Höhe der übernommenen Betreuungskosten.
+
+### 4.2.3 Unterstützungsmassnahmen zur Arbeitsaufnahme
+
+###### Art. 28 Grundsatz
+
+<sup>1</sup> Unterstützungsmassnahmen zur Arbeitsaufnahme sind Massnahmen, die bezwecken, die Anstellung eines Stellensuchenden mit grossen Schwierigkeiten bei der Arbeitssuche zu erleichtern.
+
+<sup>2</sup> Zu den Unterstützungsmassnahmen zur Arbeitsaufnahme gehören:
+
+- a) die kantonalen Einarbeitungszuschüsse;
+- b) die kantonalen Berufspraktika;
+- c) die kantonalen Beiträge an Pendler- und/oder Wochenaufenthalterkosten.
+
+<sup>3</sup> In den Genuss von Unterstützungsmassnahmen zur Arbeitsaufnahme können Stellensuchende gelangen, welche die allgemeinen Bewilligungsvoraussetzungen für die ergänzenden kantonalen Massnahmen zur beruflichen Wiedereingliederung gemäss Artikel 19 erfüllen.
+
+###### Art. 29 a) Kantonale Einarbeitungszuschüsse
+
+<sup>1</sup> Die kantonalen Einarbeitungszuschüsse (nachstehend: kEAZ) können zugunsten von Personen ausgerichtet werden, deren Vermittlung sich als schwierig gestaltet und die Zeit brauchen, um sich an die beruflichen Anforderungen ihrer neuen Tätigkeit anzupassen. Die kEAZ bestehen aus einer finanziellen Beteiligung des kantonalen Beschäftigungsfonds am Lohn des Teilnehmers während der Einarbeitungszeit.
+
+<sup>2</sup> Die Bewilligung von kEAZ bedingt den Abschluss eines unbefristeten Arbeitsvertrags. Die Arbeits- und Lohnbedingungen müssen den orts- und berufsüblichen Normen entsprechen.
+
+###### Art. 30 Dauer und Höhe
+
+<sup>1</sup> Die kEAZ werden für höchstens zwölf aufeinanderfolgende Monate ausbezahlt. In Ausnahmefällen, insbesondere für ältere Stellensuchende über 55, kann die Auszahlung auf höchstens 18 aufeinanderfolgende Monate erweitert werden.
+
+<sup>2</sup> Sie decken die Differenz zwischen dem tatsächlich bezahlten und dem normalen Lohn, auf den der Arbeitnehmer nach der Einarbeitung Anspruch erheben darf, höchstens jedoch 60 Prozent des normalen Lohns.
+
+<sup>3</sup> Sie werden nach jedem Drittel der vorgesehenen Einarbeitungszeit, frühestens aber nach zwei Monaten, um je einen Drittel des ursprünglichen Betrags gekürzt. Für versicherte Personen im Alter von 55 Jahren oder mehr werden sie ab dem Monat nach Ablauf der ersten Hälfte der vorgesehenen Zeit um einen Drittel des ursprünglichen Betrags gekürzt.
+
+<sup>4</sup> Die kEAZ werden zusammen mit dem vereinbarten Lohn über den Arbeitgeber ausbezahlt. Der Arbeitgeber hat darauf die üblichen Sozialversicherungsbeiträge zu entrichten und dem Arbeitnehmer den auf ihn entfallenden Anteil abzuziehen.
+
+###### Art. 31 b) Kantonale Berufspraktika
+
+<sup>1</sup> Die kantonalen Berufspraktika bezwecken die erleichterte Wiedereingliederung von Stellensuchenden durch das Anbieten einer befristeten Arbeit, die ihnen Folgendes ermöglicht:
+
+- a) eine erste Berufserfahrung zu sammeln;
+- b) nach langer Abwesenheit wieder in den Arbeitsmarkt einzusteigen;
+- c) die bereits erlangten Berufskenntnisse zu ergänzen und zu vertiefen.
+
+###### Art. 32 Dauer und Höhe
+
+<sup>1</sup> Die entlöhnten Berufspraktika bilden Gegenstand eines Arbeitsvertrags mit einem zwischen dem Praktikanten und dem Arbeitgeber vereinbarten Ausbildungsplan. Der Vertrag kann höchstens sechs Monate dauern und ist innerhalb von zwei Jahren im selben Unternehmen nicht erneuerbar.
+
+<sup>2</sup> Das Unternehmen zahlt dem Praktikanten den Monatslohn, bezahlt die betreffenden Soziallasten und erhält 50 Prozent der Lohnkosten bis zu einem vom Staatsrat festgelegten Höchstbetrag zurückerstattet.
+
+###### Art. 33 c) Kantonale Beiträge an Pendler- und/oder Wochenaufenthalterkosten (kPeWo)
+
+<sup>1</sup> Kantonale Beiträge an die täglichen Pendlerkosten und kantonale Beiträge an die Pendler- und Wochenaufenthalterkosten können an Stellensuchende ausbezahlt werden, denen keine geeignete Arbeit in der Wohnortsregion zugewiesen werden konnte und die eine Beschäftigung ausserhalb angenommen haben.
+
+<sup>2</sup> Die kPeWo werden nur in dem Masse ausgerichtet, als dass dem Arbeitnehmer im Vergleich zu seiner letzten Tätigkeit durch die auswärtige Arbeit finanzielle Einbussen entstehen.
+
+###### Art. 34 Dauer und Höhe
+
+<sup>1</sup> Der kantonale Beitrag an die täglichen Pendlerkosten deckt die nachgewiesenen notwendigen Fahrkosten des Arbeitnehmers, der täglich vom Arbeitsort an seinen Wohnort zurückkehrt.
+
+<sup>2</sup> Der kantonale Beitrag an die Pendler- und Wochenaufenthalterkosten deckt einen Teil der Kosten, die dem Arbeitnehmer dadurch entstehen, dass er nicht täglich an seinen Wohnort zurückkehren kann. Er setzt sich aus einer Pauschalentschädigung für die auswärtige Unterkunft und den Mehrkosten für Verpflegung sowie aus dem Ersatz der nachgewiesenen notwendigen Reisekosten zusammen.
+
+<sup>3</sup> Die kantonalen Beiträge im Sinne der Absätze 1 und 2 werden innerhalb von zwei Jahren höchstens während sechs Monaten ausgerichtet.
+
+### 4.2.4 Weitere arbeitsmarktliche Massnahmen oder Studien
+
+###### Art. 35 Grundsatz
+
+<sup>1</sup> Der Staatsrat kann weitere nicht von der Arbeitslosenversicherung subventionierte arbeitsmarktliche Massnahmen, Studien oder Projekte vorsehen, die der Eingliederung von Stellensuchenden, der Unterstützung von Unternehmen bei der Bekämpfung der Arbeitslosigkeit oder dem Gleichgewicht auf dem Arbeitsmarkt dienen.
+
+# 5 Beruflicher Tätigkeitsvertrag
+
+###### Art. 36 Grundsätze
+
+<sup>1</sup> Der berufliche Tätigkeitsvertrag (nachstehend: BTV) verschafft Personen mit Schwierigkeiten bei der Arbeitssuche eine berufliche Erwerbstätigkeit im ersten Arbeitsmarkt.
+
+<sup>2</sup> Gemeinden, öffentliche Körperschaften oder gemeinnützige Institutionen sind befugt, Stellensuchende im Rahmen eines BTV anzustellen.
+
+<sup>3</sup> Es besteht kein Anspruch auf BTV. Sie werden je nach den zur Verfügung stehenden finanziellen Mitteln sowie je nach den Bedürfnissen der Stellensuchenden und des Arbeitsmarktes organisiert.
+
+<sup>4</sup> Die Dienststelle ist für die Anwendung der Bestimmungen über die BTV zuständig.
+
+<sup>5</sup> Der Staatsrat regelt die Einzelheiten.
+
+###### Art. 37 Begünstigte
+
+<sup>1</sup> In den Genuss von BTV können Stellensuchende gelangen, die kumulativ folgende Voraussetzungen erfüllen:
+
+- a) sie sind im Besitz der Schweizer Nationalität oder der Aufenthaltsbewilligung C oder B, wenn der Ehepartner die Schweizer Nationalität oder eine Aufenthaltsbewilligung C hat;
+- b) sie sind im Kanton wohnhaft;
+- c) sie haben ihren Anspruch auf Leistungen der Arbeitslosenversicherung ausgeschöpft oder sie haben eine selbstständige Erwerbstätigkeit ausgeübt und deshalb keinen Anspruch auf Leistungen der Arbeitslosenversicherung;
+- d) sie sind als Stellensuchende angemeldet und werden regelmässig von einem RAV des Kantons betreut;
+- e) sie sind älter als 25 Jahre;
+- f) sie haben nachgewiesen, dass sie für eine Tätigkeit von mindestens 50 Prozent vermittlungsfähig sind.
+
+###### Art. 38 Organisation
+
+<sup>1</sup> Die Organisation und die Verwaltung der BTV werden von anerkannten und von der Dienststelle genehmigten Leistungsträgern garantiert.
+
+<sup>2</sup> Diese Leistungsträger prüfen die Art der Arbeit, stellen dem Arbeitgeber die möglichen Kandidaten vor und vergewissern sich, dass die Arbeitsverträge den orts- und berufsüblichen Bedingungen entsprechen.
+
+###### Art. 39 Dauer
+
+<sup>1</sup> Die Verträge werden für eine unbestimmte Dauer abgeschlossen mit Ausnahme von Spezialfällen, die eine Befristung rechtfertigen. Die üblichen Sozialbeiträge werden abgezogen.
+
+###### Art. 40 Finanzierung
+
+<sup>1</sup> Der kantonale Beschäftigungsfonds beteiligt sich während höchstens sechs Monaten an der Lohnzahlung durch den Arbeitgeber bis zu der vom Staatsrat für die qualifizierenden Programme festgelegten Höhe. Die Organisations- und Verwaltungskosten gehen zulasten der Empfangsinstitution.
+
+# 6 Interinstitutionelle Zusammenarbeit
+
+###### Art. 41 Zweck und Funktionsweise
+
+<sup>1</sup> Die interinstitutionelle Zusammenarbeit (nachstehend: IIZ) hat zur Aufgabe, die Aktivitäten der Vollzugsorgane für die berufliche und soziale Wiedereingliederung von Personen in einer Problemsituation, die in den Zuständigkeitsbereich mehrerer Dispositive fallen, optimal aufeinander abzustimmen, um deren Wiedereingliederungschancen zu steigern. Dabei soll die bestmögliche Übereinstimmung zwischen dem Interesse der Person und den institutionellen Mitteln gefunden werden.
+
+<sup>2</sup> In diesem Sinne handelt jede Partnerinstitution in Übereinstimmung mit der Gesetzgebung, der sie untersteht.
+
+<sup>3</sup> Die IIZ stützt sich auf die vom Staatsrat geschaffenen Strukturen.
+
+<sup>4</sup> Eine Vereinbarung regelt die Einzelheiten der Zusammenarbeit zwischen der Dienststelle und den anderen Partnern. Die Vereinbarung muss vom Staatsrat genehmigt werden.
+
+###### Art. 42 Finanzierung
+
+<sup>1</sup> Die Finanzierung der IIZ wird durch das ordentliche Budget der Vertragsparteien der IIZ-Vereinbarung garantiert.
+
+<sup>2</sup> Jede Partnerinstitution übernimmt die Kosten der verordneten Massnahmen für eine Wiedereingliederung in den Arbeitsmarkt, wenn sie in ihrem gesetzlichen Leistungskatalog aufgeführt sind und die Bewilligungsvoraussetzungen erfüllt sind. Der kantonale Beschäftigungsfonds kann für die Vorfinanzierung von Wiedereingliederungsmassnahmen eingesetzt werden, bis die Partnerinstitutionen die Leistungsansprüche geklärt haben.
+
+<sup>3</sup> Kann eine Wiedereingliederungsmassnahme keinem Partner zugeordnet werden, kann das durch die Vereinbarung bezeichnete zuständige Organ entscheiden, die Kosten auf den kantonalen Beschäftigungsfonds abzuwälzen.
+
+# 7 Verfahren bei Entlassungen
+
+###### Art. 43 Meldung von Entlassungen und Betriebsschliessungen
+
+<sup>1</sup> Entlassungen und Betriebsschliessungen, die mindestens sechs Arbeitnehmer betreffen, müssen der Dienststelle gemeldet werden.
+
+<sup>2</sup> Die Meldung muss möglichst frühzeitig erfolgen, spätestens aber zum Zeitpunkt der Kündigung der Arbeitsverträge.
+
+<sup>3</sup> Die in der Bundesgesetzgebung vorgesehenen Strafbestimmungen bei Zuwiderhandlung gegen die Meldepflicht bleiben vorbehalten.
+
+###### Art. 44 Massenentlassungen
+
+<sup>1</sup> Die Dienststelle ist die zuständige Behörde für Massenentlassungen gemäss Artikel 335d und folgende OR.
+
+<sup>2</sup> Sie bietet ihre Dienste an, indem sie versucht, Lösungen für die durch die beabsichtigten beziehungsweise vorgenommenen Entlassungen entstandenen Probleme zu finden.
+
+<sup>3</sup> Auf Anfrage kann sie anlässlich der Konsultation der Arbeitnehmervertretung als Mediatorin wirken.
+
+# 8 Ausländische Arbeitskräfte
+
+###### Art. 45 Zuständigkeit der Dienststelle
+
+<sup>1</sup> Die Dienststelle entscheidet aus arbeitsmarktlicher Sicht und im Rahmen der Bundesgesetzgebung über die Zulassung von ausländischen Personen zur Ausübung einer Erwerbstätigkeit.
+
+<sup>2</sup> Sie arbeitet mit den verschiedenen wirtschaftlichen Partnern und den für diesen Bereich zuständigen Verwaltungsbehörden zusammen.
+
+###### Art. 46 Gebühren
+
+<sup>1</sup> Der Staatsrat legt in einem Reglement die Gebühren fest, die der Arbeitgeber für die Bearbeitung der Dossiers schuldet.
+
+# 9 Kantonaler Beschäftigungsfonds
+
+###### Art. 47 Äufnung
+
+<sup>1</sup> Der kantonale Beschäftigungsfonds ist ein Spezialfonds im Sinne des Gesetzes über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle.
+
+<sup>2</sup> Der kantonale Beschäftigungsfonds wird vom Kanton und den Gemeinden entsprechend den Bestimmungen des Gesetzes über die Harmonisierung der Finanzierung der Sozialsysteme sowie der Systeme für die soziale und berufliche Eingliederung geäufnet.
+
+<sup>3</sup> Der Grosse Rat bestimmt bei der Festlegung des Voranschlags den Gesamtbetrag, den der kantonale Beschäftigungsfonds für das kommende Rechnungsjahr erhält. Die Gemeinden zahlen ihren Beitrag periodisch in den kantonalen Beschäftigungsfonds ein.
+
+###### Art. 48 Verwendung
+
+<sup>1</sup> Die Mittel des Fonds dienen:
+
+- a) der Finanzierung der Einrichtungs- und Betriebskosten der RAV, die nicht von der Arbeitslosenversicherung übernommen werden;
+- b) der Finanzierung der Zusammenarbeit mit den privaten Vermittlungsunternehmen;
+- c) der Finanzierung der kantonalen Pauschalbeteiligung an den Kosten der öffentlichen Arbeitsvermittlung und der arbeitsmarktlichen Massnahmen;
+- d) der Beteiligung an den Kosten der arbeitsmarktlichen Massnahmen, die nicht durch die Arbeitslosenversicherung im Sinne von Artikel 59d AVIG gedeckt sind;
+- e) der Finanzierung der ergänzenden kantonalen Massnahmen zur beruflichen Wiedereingliederung sowie der BTV;
+- f) der Finanzierung aller arbeitsmarktbezogener Projekte oder Aufgaben;
+- g) im Rahmen der IIZ der Vorfinanzierung von Wiedereingliederungsmassnahmen bei nicht geklärten Situationen sowie der Finanzierung von Wiedereingliederungsmassnahmen, die gemäss Artikel 42 Absätze 2 und 3 keinem Partner verrechnet werden können.
+
+<sup>2</sup> Der Fonds dient ferner für die Haftung des Kantons als Träger der Arbeitsvermittlung und der Arbeitslosenversicherung.
+
+<sup>3</sup> Der Staatsrat entscheidet abschliessend über die Verwendung der Fondsgelder. Er kann einen Teil seiner Ausgabenbefugnisse an das Departement oder die Dienststelle übertragen.
+
+###### Art. 49 Verwaltung
+
+<sup>1</sup> Der Staatsrat ernennt das Verwaltungsorgan des Fonds.
+
+<sup>2</sup> Dieses Organ ist namentlich mit der Bezahlung der zusätzlichen kantonalen Massnahmen zur beruflichen Wiedereingliederung beauftragt.
+
+<sup>3</sup> Es erstellt zuhanden des Staatsrates einen jährlichen Rechnungsbericht über die Verwaltung des Fonds, insbesondere über den Stand der Reserven und Ausgaben.
+
+<sup>4</sup> Die Verwaltungskosten werden durch den Fonds gedeckt. Der Staatsrat bestimmt die anrechenbaren Kosten.
+
+<sup>5</sup> Die Bestimmungen des Gesetzes über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle sind anwendbar. Das kantonale Finanzinspektorat waltet als Kontrollorgan.
+
+# 10 Ergänzende Bestimmungen
+
+## 10.1 Präventivmassnahmen
+
+###### Art. 50 Kurzarbeits- und Schlechtwetterentschädigung[^1]
+
+<sup>1</sup> Der Staatsrat ist befugt, alle notwendigen Massnahmen zu ergreifen, um bei den betroffenen Unternehmen die Nutzung der bundesrechtlichen Instrumente der Kurzarbeits- und Schlechtwetterentschädigung zu fördern. Er bestimmt die Kosten, die vollumfänglich oder teilweise zulasten des kantonalen Beschäftigungsfonds gehen.
+
+## 10.2 Rechtsmittel, Gebühren und Kosten
+
+###### Art. 51 Verfahren
+
+<sup>1</sup> Es gelten die Bestimmungen des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege (VVRG) unter Vorbehalt der nachfolgenden Bestimmungen und jener des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG).
+
+<sup>2</sup> Die in Anwendung des vorliegenden Gesetzes gefällten Entscheide unterliegen der Einsprache gemäss VVRG, unter Vorbehalt von Absatz 3 sowie der Bestimmungen des ATSG.
+
+<sup>3</sup> Die Entscheide der Dienststelle in Sachen ergänzende kantonale Massnahmen zur beruflichen Wiedereingliederung, BTV sowie Präventivmassnahmen können innert 30 Tagen mittels Einsprache bei der Dienststelle angefochten werden.
+
+###### Art. 52 Gebühren und Kosten
+
+<sup>1</sup> Wird ein Entscheid gefällt, kann die zuständige Behörde die Verfahrens- und Entscheidkosten der betroffenen Person auferlegen.
+
+<sup>2</sup> Die Gebühren und anderen Kosten werden im Reglement festgelegt.
+
+<sup>3</sup> Spezielle eidgenössische und kantonale Bestimmungen bleiben vorbehalten.
+
+# 11 Strafbestimmungen
+
+###### Art. 53 Strafbestimmungen
+
+<sup>1</sup> Wer den Vorschriften des vorliegenden Gesetzes, dessen Ausführungsbestimmungen sowie den gestützt darauf erlassenen Verfügungen und Anordnungen zuwiderhandelt, wird mit einer Busse bis zu 20'000 Franken bestraft. Vorbehalten bleiben die Bestimmungen des Bundesrechts.
+
+<sup>2</sup> Das Departement oder im Falle einer ausdrücklichen Kompetenzdelegation die Dienststelle ahndet die in Artikel 105 und 106 AVIG, Artikel 39 AVG und Artikel 53 Absatz 1 des vorliegenden Gesetzes unter Busse gestellten Übertretungen.
+
+<sup>3</sup> Das VVRG regelt das Verfahren und die Rechtsmittel bezüglich kantonalrechtlicher Übertretungen. Es verweist ausserdem für bundesrechtliche Übertretungen auf die Bestimmungen der Schweizerischen Strafprozessordnung.
+
+<sup>4</sup> Die Dienststelle sowie die anderen mit der Anwendung des vorliegenden Gesetzes beauftragten Instanzen zeigen der Strafbehörde die festgestellten Straftaten an, die in deren Kompetenzbereich fallen.
+
+<sup>5</sup> Die Strafbehörden übermitteln der Dienststelle eine Kopie des in Anwendung des vorliegenden Gesetzes gefällten Urteils.
+
+# 12 Schlussbestimmungen und Vollzug
+
+###### Art. 54 Vollzug
+
+<sup>1</sup> Der Staatsrat erlässt die zum Vollzug des vorliegenden Gesetzes notwendigen Ausführungsbestimmungen.
+
+<sup>2</sup> Soweit das vorliegende Gesetz nichts anderes bestimmt, ist die Dienststelle für den Vollzug zuständig.
+
+###### Art. 55 Übergangsbestimmungen
+
+<sup>1</sup> Das vorliegende Gesetz findet auf alle zum Zeitpunkt seines Inkrafttretens hängigen Verfahren Anwendung.
+
+###### Art. 56 Aufhebung
+
+<sup>1</sup> Alle Bestimmungen, die dem vorliegenden Gesetz widersprechen, werden aufgehoben, insbesondere:
+
+- a) das Gesetz über die Beschäftigung und die Massnahmen zugunsten von Arbeitslosen vom 23. November 1995;
+- b) der Beschluss betreffend Zuteilung ausländischer Arbeitskräfte vom 21. April 1982.
+
+###### Art. 57 Referendum und Inkrafttreten
+
+<sup>1</sup> Das vorliegende Gesetz untersteht dem fakultativen Referendum mit Ausnahme der Kapitel 1, 2, 3, 7, 8, 11 und 12, welche Ausführungsbestimmungen zum Bundesrecht enthalten.
+
+<sup>2</sup> Der Staatsrat bestimmt den Zeitpunkt des Inkrafttretens des vorliegenden Gesetzes.
+
+CSW BO/Abl. 4/2013, 7/2014
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 13.12.2012 | 14.02.2014 | Erlass | Erstfassung | BO/Abl. 4/2013, 7/2014 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 13.12.2012 | 14.02.2014 | Erstfassung | BO/Abl. 4/2013, 7/2014 |
+
+[^1]: Das BMAG wurde mit Ausnahme des Artikels 50 durch das zuständige eidgenössische Departement (WBF) genehmigt. Artikel 50 tritt demnach nicht in Kraft. Alle andern Bestimmungen des BMAG treten in Kraft.
