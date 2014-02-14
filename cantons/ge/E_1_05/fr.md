@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 05"
 title: "Loi d'application du code civil suisse et d'autres lois fédérales en matière civile"
 lang: "fr"
-version: "2013-06-03"
-source: "https://www.lexfind.ch/tolv/175909/fr"
+version: "2014-02-15"
+source: "https://www.lexfind.ch/tolv/175910/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31463"
 format: "pdf"
 ---
@@ -427,7 +427,7 @@ Art. 55 Appui social ou médical
 Si les circonstances le permettent, le Tribunal de protection invite la personne concernée à accepter les conseils d'un service social ou à se soumettre à un examen médical. Il s'efforce
 de l'amener à suivre le traitement préconisé ou à prendre toutes les autres mesures préventives appropriées.
 Art. 56 Exécution des décisions
-1 L'exécution des décisions est assurée par le département de la sécurité.
+1 L'exécution des décisions est assurée par le département de la sécurité et de l’économie (4).
 2 En cas de nécessité, le Tribunal de protection peut requérir l'assistance de la force publique.
 Art. 57 Sursis et prescription
 1 Le Tribunal de protection peut surseoir pendant 2 ans au plus à l’exécution d’une mesure de placement et imposer des conditions. Le sursis est révoqué lorsque les conditions ne
@@ -1063,233 +1063,114 @@ publication dans la Feuille d'avis officielle et par affichage au pilier public 
 
 Section 2 Service de la mensuration officielle
 Sous-section 1 Dispositions générales
-Art. 170 Eléments de la mensuration officielle
-1 Outre les éléments énoncés à l'article 5 de l'ordonnance fédérale sur la mensuration officielle, du 18 novembre 1992, la mensuration officielle genevoise comprend :
-a) le plan d'ensemble;
-b) le plan de ville;
-c) le plan des adresses;
-d) d'autres données de base nécessaires à la gestion du territoire.
-2 Le plan d'ensemble est un plan topographique d'échelle moyenne établi uniformément pour tout le territoire.
-3 Le plan de ville est un plan qui présente les voies de communication, les dénominations, les bâtiments publics et privés, les parcs et les places.
-4 Le plan des adresses est un plan de référence pour la nomenclature des artères et la numérotation municipale.
-Art. 171 Organisation du service de la mensuration officielle
-1 Le Conseil d'Etat désigne le département responsable de la gestion administrative du service de la mensuration officielle.
-2 Il arrête son organisation et les dispositions d'exécution relatives à ses attributions. Il en nomme le directeur ainsi que le géomètre cantonal.
-Art. 172 Service de la mensuration officielle
-1 Le service de la mensuration officielle (ci-après : service de la mensuration) est responsable de :
-a) l'établissement et la mise à jour des points fixes de la mensuration officielle;
-b) l'établissement et la mise à jour de l'abornement et de la mensuration officielle, dans le cadre de la législation fédérale ou cantonale;
-c) l'établissement et la mise à jour de la banque informatique des données de base relative à la gestion du territoire;
-d) l'établissement et la mise à jour du plan d'ensemble;
-e) l'établissement et la mise à jour du plan de ville;
-f) l'établissement et la mise à jour du plan des adresses;
-g) l'élaboration des directives techniques d'exécution;
-h) l'exécution d'autres tâches qui lui incombent en vertu de la législation fédérale ou cantonale.
-2 Le service de la mensuration peut mandater des spécialistes en mensuration pour l'exécution de tout ou partie des tâches qui lui incombent.
-Art. 173 Géomètre cantonal
-1 Le géomètre cantonal assure la direction technique du service de la mensuration.
-Réclamations
-
-2 Il statue sur les réclamations formulées lors des enquêtes publiques portant sur les premiers relevés et sur les renouvellements de mensuration, de même qu'en cas d'opérations
-effectuées d'office par les ingénieurs géomètres officiels.
-Art. 174 Ingénieurs géomètres officiels
-1 Les ingénieurs géomètres officiels sont porteurs du brevet fédéral, au sens de l'ordonnance fédérale concernant les ingénieurs géomètres, du 21 mai 2008.
+Art. 170 (3) Service de la mensuration officielle (SEMO)
+1 Le Conseil d'Etat désigne le département responsable de la gestion administrative du service de la mensuration officielle (ci-après : service).
+2 Il arrête son organisation et les dispositions d'exécution relatives à ses attributions. Il en nomme le directeur qui est aussi le géomètre cantonal.
+3 Le service conçoit, planifie, attribue, surveille et vérifie les travaux de mensuration officielle (au sens des art. 3 et 42, al. 2, de l’ordonnance fédérale sur la mensuration officielle, du
+18 novembre 1992) sous la haute surveillance de la Direction fédérale des mensurations cadastrales.
+4 Le service coordonne les travaux de mensuration officielle en fonction des exigences de la gestion du territoire.
+5 Le service établit et met à jour les produits et les prestations cartographiques liés aux données de la mensuration officielle.
+6 Le service participe à l'établissement et à la mise à jour de données de références et de produits cartographiques relatifs à l'agglomération franco-valdo-genevoise.
+7 Le service peut mandater des spécialistes en mensuration pour l'exécution de tout ou partie des tâches qui lui incombent.
+8 Le service est l'organe responsable du cadastre des restrictions de droit public à la propriété foncière (au sens de l'art. 17, al. 2, de l'ordonnance fédérale sur le cadastre des
+restrictions de droit public à la propriété foncière, du 2 septembre 2009).
+Art. 171 (3) Géomètre cantonal
+1 Le géomètre cantonal est le directeur du service au sens de l’article 42, alinéa 1, de l’ordonnance fédérale sur la mensuration officielle, du 18 novembre 1992. Il est porteur du brevet
+fédéral et inscrit au registre des géomètres, au sens de l'ordonnance fédérale concernant les ingénieurs géomètres, du 21 mai 2008.
+2 Le géomètre cantonal statue sur les réclamations formulées, en cas d'opérations effectuées d'office par les ingénieurs géomètres officiels, lors des enquêtes publiques portant sur les
+premiers relevés et sur les renouvellements de mensuration.
+Art. 172 (3) Ingénieurs géomètres officiels
+1 Les ingénieurs géomètres officiels sont porteurs du brevet fédéral et inscrits au registre des géomètres, au sens de l'ordonnance fédérale concernant les ingénieurs géomètres, du
+21 mai 2008.
 2 Ils sont seuls habilités à exécuter les tâches prévues à l'article 44, alinéa 2, de l'ordonnance fédérale sur la mensuration officielle, du 18 novembre 1992.
+Art. 173 (3) Spécialistes en mensuration
+Les spécialistes en mensuration peuvent effectuer toutes opérations, à l'exclusion de celles réservées aux ingénieurs géomètres officiels.
 
-Sous-section 2 Points fixes
-Art. 175 Obligations
-1 Chacun est tenu de tolérer l'établissement de points fixes de mensuration sur son fonds.
-2 Les frais de rétablissement de points fixes enlevés, déplacés ou endommagés par le fait du propriétaire ou de ses auxiliaires ou ayants droit sont à la charge du propriétaire.
-3 Les points fixes enlevés, déplacés ou endommagés sis sur les immeubles du patrimoine administratif de l'Etat ou des communes sont rétablis aux frais de ces derniers.
-
-Sous-section 3 Abornement
-Art. 176 Définition de l'abornement
-L'abornement consiste en la détermination et la matérialisation des limites. Il concerne :
-a) les biens-fonds;
-b) les droits distincts et permanents immatriculés comme immeubles au registre foncier, dans la mesure où ils sont localisables;
-
-c) les limites territoriales nationales, cantonales et communales.
-Art. 177 Détermination de limites
-1 Les ingénieurs géomètres officiels procèdent en vue de l'abornement à la détermination des limites :
-a) d'office avant un premier relevé;
-b) si nécessaire avant un renouvellement;
-c) obligatoirement lors d'une mutation aux limites;
-d) ensuite d'une mutation de projet, au sens de l'article 191.
-2 L'action civile est réservée.
-Art. 178 Respect des limites cantonales et communales
-Les limites des biens-fonds doivent coïncider avec celles du canton et celles des communes.
-Art. 179 Amélioration de limites
-1 Dans le cadre de l'abornement précédant un premier relevé ou un renouvellement, l'ingénieur géomètre officiel peut procéder à des améliorations de limites qui sont :
-a) les modifications de limites prévues par la législation sur les améliorations foncières et sur l'aménagement du territoire, ainsi que celles consécutives à des réunions parcellaires
-volontaires, au sens de la présente loi;
-b) les modifications de limites destinées à adapter celles-ci à l'état des lieux et à réduire le nombre des points limites;
-c) les réunions de biens-fonds contigus, appartenant au même propriétaire.
-2 L'ingénieur géomètre officiel invite par écrit les propriétaires qui veulent procéder à des améliorations de limites à s'annoncer au début des travaux; il peut également leur proposer
-d'effectuer de telles opérations en cours de travaux.
-Art. 180 Prescriptions de forme
-Sauf disposition légale contraire, l'amélioration de limites ne peut être effectuée qu'avec le consentement de tous les intéressés, lequel est assujetti aux exigences de forme suivantes :
-a) la forme écrite pour la réunion de biens-fonds appartenant au même propriétaire;
-b) la forme authentique dans les autres cas.
-Art. 181 Régularisation de limites
-1 Sont des régularisations les modifications de limites de peu d'importance, effectuées dans la marge de tolérance de la mensuration d'origine.
-2 L'ingénieur géomètre officiel procède d'office aux régularisations de limites.
-3 Si la régularisation de limites a lieu en dehors d'une procédure de premier relevé ou de renouvellement et qu'elle entraîne une modification de l'état descriptif des immeubles
-concernés, les propriétaires en sont avisés par écrit. Toute réclamation doit être adressée par écrit au géomètre cantonal dans un délai de 30 jours à compter de la réception de l'avis.
-4 Le géomètre cantonal instruit chaque réclamation, au besoin en faisant intervenir des tiers et en faisant procéder à des expertises; il rend une décision motivée, par pli recommandé
-qu'il notifie aux intéressés.
-
-Sous-section 4 Premier relevé – Renouvellement
-Art. 182 Cas d'application
-1 Un premier relevé, selon l'article 18, chiffre 1, de l'ordonnance fédérale sur la mensuration officielle, du 18 novembre 1992, doit avoir lieu pour remplacer les plans et états descriptifs
-du cadastre cantonal, en vue de l'introduction du registre foncier fédéral.
-2 Un renouvellement, selon l'article 18, chiffre 2, de l'ordonnance fédérale sur la mensuration officielle, du 18 novembre 1992, est nécessaire :
-a) si la qualité des données est devenue insuffisante pour satisfaire les besoins des usagers;
-b) pour constituer, mettre à jour et compléter les données relatives à la gestion du territoire.
-Art. 183 Mensuration simplifiée
-Une mensuration simplifiée peut être effectuée dans les périmètres qui ne sont pas destinés à la construction. Cette mensuration simplifiée comprend au moins :
-a) la révision générale des points fixes;
-b) la détermination des limites et des éléments devant figurer sur le plan du registre foncier, par une méthode simplifiée, le cas échéant sans opérations sur le terrain;
-c) la révision de l'état descriptif.
-Art. 184 Mise en service technique (caractère provisoire)
-1 Dès qu'il a procédé au contrôle technique du nouveau plan du registre foncier, le service de la mensuration met en service, à titre provisoire, les documents de la nouvelle
-mensuration, lesquels font foi jusqu'à l'aboutissement de la procédure de mise en vigueur prévue aux articles 185 et suivants.
-2 Cette mise en service technique fait l'objet, à titre d'information, d'une publication dans la Feuille d'avis officielle, laquelle n'ouvre pas de voie de recours.
-3 La mise en service est mentionnée sur les plans, les extraits de plans et dans l'état descriptif; les anciens documents sont archivés.
-Art. 185 Enquête publique
-1 Le premier relevé est soumis, par le service de la mensuration, à une enquête publique de 30 jours.
-2 Un renouvellement de la couche d'information « biens-fonds » doit également être soumis à une enquête publique de 30 jours.
-Art. 186 Avis aux propriétaires
-1 L'ouverture de l'enquête publique est annoncée par publication dans la Feuille d'avis officielle. En outre, les propriétaires de biens-fonds et les titulaires de droits distincts et
-permanents immatriculés, sis dans le périmètre concerné, en sont avisés par courrier personnel.
-2 Les personnes dont les adresses exactes n'ont pu être obtenues auprès du registre foncier ou qui n'ont pas de domicile en Suisse sont réputées avisées par la publication faite dans
-la Feuille d'avis officielle.
-Art. 187 Objet de l'enquête
-L'enquête porte sur :
-a) la conformité de la délimitation nouvelle avec les anciennes limites;
-b) la conformité des limites modifiées avec les conventions passées;
-c) les régularisations de limites effectuées d'office par l'ingénieur géomètre officiel;
-d) l'abornement;
-e) le rétablissement des limites du domaine public, en particulier celui des eaux;
-f) l'état descriptif.
-Art. 188 Réclamations
-1 Les propriétaires de biens-fonds et les titulaires de droits distincts et permanents immatriculés peuvent former une réclamation écrite et motivée, adressée au géomètre cantonal,
-durant le délai de l'enquête publique.
-2 Sont irrecevables :
-a) les réclamations tardives, sous réserve d'une restitution de délai pour de justes motifs;
-b) les réclamations portant sur des opérations qui ne sont pas l'objet de l'enquête.
-3 A l'expiration du délai d'enquête, le géomètre cantonal instruit chaque réclamation, au besoin en faisant intervenir des tiers et en faisant procéder à des expertises; il rend une décision
-motivée, par pli recommandé qu'il notifie aux intéressés.
-4 Les procédures judiciaires sont réservées.
-Art. 189 Mise en vigueur
-1 Lorsque la procédure est terminée, les limites nouvellement déterminées et abornées sont définitives.
-2 Le Conseil d'Etat décide de la mise en vigueur des nouveaux documents, laquelle fait l'objet d'une publication dans la Feuille d'avis officielle.
-3 Le Conseil d'Etat peut décider la mise en vigueur partielle des nouveaux documents, les cas litigieux demeurant réservés.
-
-Sous-section 5 Foi publique
-Art. 190 Mensuration informatisée
-1 Les effets de l'inscription définis aux articles 971 à 974 CC s'appliquent également aux plans et extraits de plans établis par le service de la mensuration ou par un ingénieur géomètre
-officiel conformément aux articles 950 et 970 CC et 37 de l'ordonnance fédérale sur la mensuration officielle, du 18 novembre 1992, à partir des données de la mensuration enregistrée
-en base de données cadastrales informatique.
-2 Le plan du registre foncier au sens de l'article 950 CC est établi à partir de la base de données informatique existante.
-
-Sous-section 6 Mise à jour
-
-Art. 191 Tableau de mutation
-1 Les modifications de limites de biens-fonds ou de droits distincts et permanents figurés sur le plan du registre foncier ne peuvent être opérées que sur la base d'un dossier de
-mutation établi par un ingénieur géomètre officiel.
-2 Sauf dans les cas prévus par les instructions fédérales, la matérialisation des points limites doit avoir eu lieu au plus tard au moment de l'enregistrement de la mutation au service de
-la mensuration.
+Sous-section 2(3) Mise à jour
+Art. 174 (3) Tableau de mutation
+1 Les modifications de limites de biens-fonds, des cahiers de répartition des locaux de propriété par étage ou de droits distincts et permanents figurés sur le plan du registre foncier ne
+peuvent être opérées que sur la base d'un dossier de mutation établi par un ingénieur géomètre officiel.
+2 Sauf dans les cas prévus par les instructions fédérales, la matérialisation des points limites doit avoir eu lieu au plus tard au moment de l'enregistrement de la mutation au service.
 3 La forme, le contenu et la durée de validité du tableau de mutation jusqu'à son dépôt au registre foncier sont arrêtés dans le règlement d'exécution de la loi et dans les directives
-techniques du service de la mensuration.
-4 Lorsque la matérialisation ne peut avoir lieu avant l'enregistrement de la mutation au service de la mensuration, l'ingénieur géomètre officiel signale le fait et procède d'office à cette
-matérialisation dès que possible.
-Art. 192 Cas particuliers
-1 L'ingénieur géomètre officiel peut établir un dossier de mutation sans matérialisation préalable de l'abornement, le cas échéant sans levé préalable :
+techniques du service.
+4 Lorsque la matérialisation ne peut avoir lieu avant l'enregistrement de la mutation au service, l'ingénieur géomètre officiel signale le fait et procède d'office à cette matérialisation dès
+que possible.
+Art. 175 (3) Mutation de projet avec abornement différé
+1 En application de l'article 126 de l'ordonnance fédérale sur le registre foncier, du 23 septembre 2011, l'ingénieur géomètre officiel peut établir un dossier de mutation de projet sans
+matérialisation préalable de l'abornement et sans levé préalable :
 a) si les lieux sont inaccessibles pour effectuer ces opérations et s'il n'est pas possible d'enlever ces obstacles sans causer des dégâts importants;
-b) si des morcellements importants sont effectués en relation avec des constructions ou des équipements dont la réalisation est imminente.
-2 Lorsque les obstacles ont disparu ou que les constructions ou les équipements ont été réalisés, l'ingénieur géomètre officiel procède d'office à l'abornement et au levé.
-3 Le règlement d'exécution de la présente loi et les directives du service de la mensuration précisent les conditions techniques et financières d'exécution et d'inscription au registre
-foncier de telles mutations.
-Art. 193 Construction débordant une limite
-1 Au cas où une construction, prévue en limite de parcelles, déborde la limite de parcelles, l'ingénieur géomètre officiel peut, lorsque ce débordement est de peu d'importance, procéder
-d'office aux régularisations de limites.
+b) si des morcellements importants sont effectués en relation avec des constructions ou des équipements en limite de biens-fonds dont la réalisation est imminente.
+2 Dans les deux cas, une mention de mutation de projet avec abornement différé doit être requise auprès du registre foncier.
+3 Lorsque les constructions ou les équipements ont été réalisés ou que les obstacles ont disparu, l'ingénieur géomètre officiel procède d'office à l'abornement et au levé et communique
+au registre foncier que la mention peut être radiée.
+4 Le règlement sur le service de la mensuration officielle, du 9 juin 1997, et les directives du service précisent les conditions techniques et financières d'exécution et d'inscription au
+
+registre foncier de telles mutations.
+Art. 176 (3) Construction débordant une limite
+1 Suite à une mutation de projet avec abornement différé, si une construction prévue en limite de parcelles déborde la limite de parcelles, l'ingénieur géomètre officiel doit, lorsque ce
+débordement est de peu d'importance, procéder d'office aux rectifications de limites.
 2 A cette fin, il doit préalablement soumettre pour accord un projet de tableau de mutation aux propriétaires concernés. Dans la mesure du possible, la rectification de limites est établie
 de manière à ce que les surfaces restent identiques.
 3 Au cas où l'accord de l'ensemble des propriétaires concernés n'est pas acquis, le projet de mutation est soumis au géomètre cantonal pour approbation éventuelle. Sa décision est
 communiquée par courrier recommandé aux propriétaires concernés.
-Art. 194 Obligation de mise à jour
-1 Le propriétaire est tenu de faire mettre à jour à ses frais, par un ingénieur géomètre officiel ou toute autre personne autorisée, le plan du registre foncier après toute modification de
-l'état des lieux de sa parcelle.
+Art. 177 (3) Obligation de mise à jour
+1 Le propriétaire est tenu de faire mettre à jour à ses frais et dans un délai de 3 mois, par un ingénieur géomètre officiel ou toute autre personne autorisée, les données de la
+mensuration officielle après toute modification de l'état des lieux de sa parcelle.
 2 En cas de refus ou si le propriétaire n'obtempère pas après une sommation du géomètre cantonal, ce dernier fait procéder d'office à la mise à jour. Les frais sont garantis par une
 hypothèque légale au sens de l'article 147.
-Art. 195 Rectifications
-Quiconque constate une erreur dans les documents de la mensuration officielle en informe d'office le service de la mensuration.
-Art. 196 Limites
+Art. 178 (3) Rectifications
+Quiconque constate une erreur dans les données de la mensuration officielle en informe d'office le service.
+Art. 179 (3) Limites
 1 Lorsque la rectification porte sur la limite d'un bien-fonds ou d'un droit distinct et permanent immatriculé, le géomètre cantonal ne peut y procéder sans le consentement des
 intéressés.
 2 A défaut de consentement, l'Etat est autorisé à ouvrir une action en rectification auprès du Tribunal de première instance.
-Art. 197 Responsabilité
-La responsabilité des ingénieurs géomètres officiels ainsi que de toute autre personne autorisée conformément à l'article 194 se prescrit par 10 ans dès l'enregistrement du dossier de
-mutation au service de la mensuration.
+Art. 180 (3) Responsabilité
+La responsabilité des ingénieurs géomètres officiels ainsi que de toute autre personne autorisée conformément à l'article 177 se prescrit par 10 ans dès l'enregistrement du dossier de
+mutation au service.
 
-Sous-section 7 Extraits du catalogue des données
-Art. 198 Etat descriptif et plan du registre foncier
-1 Le fichier de l'état descriptif ainsi que le plan du registre foncier sont conservés par le service de la mensuration comme partie intégrante du registre foncier (art. 38, titre final du code
-civil).
-2 Les surfaces mentionnées sur l'état descriptif ont une valeur indicative liée à la précision des mesures et peuvent être modifiées d'office lors de toute nouvelle mensuration de
-l'immeuble ou lors de l'application d'une transformation mathématique.
-3 Les éléments du plan du registre foncier et du fichier des états descriptifs laissés par le droit fédéral à la compétence des cantons sont déterminés par le règlement d'exécution de la
-loi et les directives techniques du service de la mensuration.
-Art. 199 Publicité
-Consultation
+Sous-section 3(3) Foi publique
+Art. 181 (3) Données de la mensuration officielle et du cadastre des restrictions de droit public à la propriété foncière
+1 Les effets de l'inscription définis aux articles 971 à 974 du code civil suisse s'appliquent également aux plans et extraits de plans établis par le service ou par un ingénieur géomètre
+officiel conformément aux articles 950 et 970 du code civil suisse et 37 de l'ordonnance fédérale sur la mensuration officielle, du 18 novembre 1992, à partir des données de la
+mensuration enregistrée dans le système d'information de la mensuration officielle.
+2 Le plan du registre foncier au sens de l'article 950 du code civil suisse est établi à partir de la base de données informatique existante.
+3 Le contenu du cadastre des restrictions de droit public à la propriété foncière est réputé connu en application de l'article 17 de la loi fédérale sur la géoinformation, du 5 octobre 2007.
 
-1 Toute personne a le droit de consulter les données et documents de la mensuration officielle au service de la mensuration, auprès d'un ingénieur géomètre officiel ou auprès de toute
-administration autorisée par le Conseil d'Etat et peut en demander des extraits.
-Accès direct aux données par connexion informatique
-
-2 Le directeur du service de la mensuration peut autoriser des personnes et établissements de droit privé, justifiant d'un intérêt, au sens de l'article 970 CC, à accéder directement aux
-données informatisées du cadastre, dans la stricte mesure nécessaire à la satisfaction de cet intérêt.
-3 Le directeur du service de la mensuration peut autoriser, en fixant des normes y relatives, l'accès direct du public aux informations de la base de données cadastrales.
-4 Demeurent réservées les dispositions applicables à la protection des données et au secret militaire.
-Art. 200 Extraits
-1 Sont des extraits de la mensuration officielle :
-a) les copies brutes identifiées et datées de documents établis sur support papier ou équivalent;
-b) les copies du plan du registre foncier authentifiées par leur numéro d'enregistrement dans le journal du service de la mensuration ou certifiées conformes par un ingénieur
-géomètre officiel;
-c) les copies de la base de données de la mensuration informatisée sur support informatique.
-Foi publique
-
-2 Seuls bénéficient des effets du registre foncier, au sens de l'article 973 CC, les extraits établis conformément aux dispositions énoncées sous alinéa 1, lettre b, ci-dessus.
-Art. 201 Délégation de compétences en matière d'extraits
-1 Les communes sont autorisées à fournir au public, pour leur territoire, des données informatisées du service de la mensuration concernant la contenance et les limites des
-immeubles.
-2 Les informations fournies par les communes sont dépourvues de la foi publique; cette indication doit figurer explicitement sur les documents.
-3 Le directeur du service de la mensuration est l'autorité de surveillance des administrations municipales pour l'exercice de cette activité.
-Art. 202 Autorisation d'utilisation
-1 L'utilisation directe ou indirecte de données provenant du service de la mensuration pour tous genres de publication est soumise à autorisation du directeur de la direction de la
-mensuration.
-Rediffusion des données informatisées
-
-2 La rediffusion à des tiers de documents de quelque nature que ce soit, comportant des informations obtenues par accès direct à la base de données cadastrales, doit faire l'objet
-d'une autorisation délivrée par le directeur du service de la mensuration.
-3 Le Conseil d'Etat arrête les conditions et la procédure d'obtention de l'autorisation prévue aux alinéas 1 et 2.
-
-Sous-section 8 Dispositions spéciales
-Art. 203 Accès aux immeubles
-1 Les personnes chargées de la mensuration cadastrale doivent pouvoir accéder aux biens-fonds, pénétrer dans les bâtiments, déplacer temporairement ou enlever des plantes et
-autres objets, dans la mesure nécessaire à l'exécution de leur activité.
-2 Le propriétaire, le locataire ou l'occupant est avisé préalablement lorsque la mensuration est de nature à le gêner d'une manière notable, notamment lorsqu'il est nécessaire de
-pénétrer dans des bâtiments ou d'enlever des choses.
-3 Au besoin, à la demande du service de la mensuration, le Ministère public requiert l'intervention de la force publique.
-Art. 204 Respect des signes de démarcation
-
+Sous-section 4(3) Repère de la mensuration officielle
+Art. 182 (3) Obligation du propriétaire
+Tout propriétaire est tenu de supporter sur son fonds les points fixes et les signes de repérage nécessaires à l’établissement et à la conservation des mensurations cadastrales, sous
+réserve des indemnités auxquelles il peut avoir droit en cas de dommage évident.
+Art. 183 (3) Respect des signes de démarcation
 1 Il est interdit d'enlever, de déplacer ou d'endommager sans droit :
 a) les piquets, marques ou signes de délimitation;
 b) les bornes, chevilles ou autres signes de démarcation;
 c) les signes de démarcation territoriaux;
 d) les points fixes ou signaux de mensuration.
-2 Les frais de rétablissement sont à la charge des personnes responsables.
-3 Les dispositions des articles 256 et 257 du code pénal suisse sont réservées.
+2 Les frais de rétablissement sont à la charge des personnes responsables, soit les propriétaires des biens-fonds pour les lettres a et b ci-dessus.
+Art. 184 (3) Amende
+1 Est puni de l'amende celui qui supprime, dégrade, détruit ou déplace les points fixes de la mensuration et les repères de nivellement placés par les soins des autorités fédérales ou
+cantonales dans le territoire du canton, les bornes frontières, les repères des points fixes, les signes de démarcation entre les propriétés privées et les domaines publics (bornes,
+chevilles, croix) et, d’une manière générale, tous les repères et signes de démarcation tant publics que privés, même provisoires, servant à la mensuration officielle, à l'abornement et à
+la détermination des frontières du canton.
+2 Les dispositions des articles 256 et 257 du code pénal suisse sont réservées.
+
+Sous-section 5(3) Dispositions spéciales
+Art. 185 (3) Accès aux immeubles
+1 Les personnes chargées de la mensuration officielle doivent pouvoir accéder aux biens-fonds, pénétrer dans les bâtiments, déplacer temporairement ou enlever des plantes et autres
+objets, dans la mesure nécessaire à l'exécution de leur activité.
+2 Le propriétaire, le locataire ou l'occupant est avisé préalablement lorsque la mensuration est de nature à le gêner d'une manière notable, notamment lorsqu'il est nécessaire de
+pénétrer dans des immeubles ou d'enlever des choses.
+3 Au besoin, à la demande du service, le Ministère public requiert l'assistance de la force publique.
+[Art. 186, 187, 188, 189, 190](3)
+
+Sous-section 6(3)
+[Art. 191, 192, 193, 194, 195, 196, 197](3)
+
+Sous-section 7(3)
+[Art. 198, 199, 200, 201, 202](3)
+
+Sous-section 8(3)
+[Art. 203, 204] (3)
 
 Titre VI Autres dispositions de droit civil
 Chapitre I Dispositions générales
@@ -1301,6 +1182,7 @@ a) les actes spéciaux dressés selon les formes prévues par le droit fédéral
 b) les actes qui, en vertu de la loi, peuvent être dressés par le conservateur du registre foncier ou par un agent autorisé désigné par lui;
 c) les actes qui, en vertu des articles 139, alinéa 5, 167 et 179, alinéa 1, lettre b, de la présente loi, peuvent être dressés par un ingénieur géomètre officiel, lorsque la valeur des
 prestations, contre-prestations et soultes relatives à ces actes ne dépasse pas le montant maximum arrêté par le Conseil d'Etat.
+
 4 L'acte authentique est dressé dans la forme et selon les conditions prescrites par la loi sur le notariat, du 25 novembre 1988, quel que soit l'auteur de l'acte.
 5 Si l'acte authentique a pour effet de créer, modifier ou supprimer une limite de propriété, il est accompagné d'un dossier de mutation.
 6 Les décisions officielles, déclarations et consentements des titulaires de droits réels ne nécessitant pas la forme authentique sont annexés à l'acte.
@@ -1364,7 +1246,6 @@ des contestations qui ont pu s'élever incidemment et fait connaître qu’elle 
 Art. 220 Capacité pour enchérir
 1 Toute personne ayant la capacité d'acquérir peut enchérir par elle-même ou par fondé de pouvoir spécial, si elle n'est notoirement insolvable.
 2 Toutefois, le cahier des charges peut obliger l'adjudicataire à fournir, s'il en est requis, une caution qui s'oblige, solidairement avec lui, au paiement de son prix en principal et intérêts,
-
 ainsi que les frais à sa charge. Cette disposition n'est pas applicable aux colicitants.
 Art. 221 Portée de l'enchère
 Tout enchérisseur cesse d'être obligé dès que son enchère est couverte par une autre, à moins que celle-ci ne soit immédiatement déclarée nulle.
@@ -1380,6 +1261,7 @@ Art. 224 Vente à tout prix
 articles 217 et 218.
 2 La date fixée pour la vente est notifiée aux parties selon la procédure prévue à l'article 215.
 Art. 225 Demeure de l'adjudicataire
+
 1 Faute par l'adjudicataire de payer le prix au terme fixé ou 8 jours après une sommation demeurée infructueuse, la vente est purement et simplement résiliée et le notaire procède à de
 nouvelles enchères, dans un délai qui ne peut être inférieur à 15 jours.
 2 La date des nouvelles enchères est signifiée par écrit aux parties intéressées ou à leurs mandataires et la vente est annoncée, par des avis insérés à 5 jours au moins d'intervalle, 2
@@ -1401,13 +1283,13 @@ Titre VII Autres autorités
 Art. 228 Registre du commerce – Préposé
 1 La tenue du registre du commerce est assurée par un préposé, assisté de substituts ou d’adjoints.
 2 Le préposé est responsable de la conservation de l’ancien registre des régimes matrimoniaux.
-Art. 229 Département de la sécurité et département des affaires régionales, de l’économie et de la santé
-1 Le département de la sécurité est compétent pour les avis concernant les enfants trouvés (art. 330 CC).
+Art. 229 Département de la sécurité et de l’économie (4) et département de l’emploi, des affaires sociales et de la santé (4)
+1 Le département de la sécurité et de l’économie (4) est compétent pour les avis concernant les enfants trouvés (art. 330 CC).
 2 Il est également compétent pour :
 a) la défense de pénétrer, de circuler ou de stationner sur le fonds d'autrui (art. 641 et 699 CC);
 b) les mesures concernant les choses trouvées (art. 720 à 722 CC).
-3 Le département des affaires régionales, de l’économie et de la santé est compétent, en collaboration avec le département de la sécurité, pour recevoir les déclarations relatives aux
-chiens errants (art. 720a CC).
+3 Le département de l’emploi, des affaires sociales et de la santé (4) est compétent, en collaboration avec le département de la sécurité et de l’économie (4), pour recevoir les
+déclarations relatives aux chiens errants (art. 720a CC).
 4 Le Conseil d'Etat fixe par règlement les modalités selon lesquelles s'effectue, entre les mains de la police, le dépôt des choses trouvées. Il peut notamment ordonner ce dépôt pour
 les choses dont la valeur excède manifestement 10 F, ainsi que régler la procédure à suivre à l'expiration du délai de 5 ans prévu à l'article 722 CC.
 Art. 230 (1) Surveillance des fondations et des institutions de prévoyance
@@ -1444,7 +1326,6 @@ Art. 237 Mesures
 Dans les limites de l'article 238, le chef du département chargé de la gestion administrative du service de la mensuration peut ordonner les mesures suivantes :
 a) le retrait du droit d'accès par connexion directe à la base de données du service de la mensuration, tel que prévu à l'article 199;
 b) l'interdiction de faire usage de données obtenues sans autorisation.
-
 Art. 238 Cas d'application
 1 Cette mesure peut être ordonnée lorsque l'accès aux informations, leur utilisation et leur diffusion ne sont pas conformes aux prescriptions de la présente loi ou des autorisations
 délivrées en application de ces dispositions légales.
@@ -1461,6 +1342,7 @@ sanctions sont applicables aux personnes qui ont agi ou auraient dû agir en son
 solidairement des amendes. Les sanctions sont applicables directement aux sociétés ou entreprises précitées lorsqu'il n'apparaît pas de prime abord quelles sont les personnes
 responsables.
 3 L'action pénale se prescrit par 5 ans.
+
 4 Les amendes sont infligées par le chef du département concerné sans préjudice des sanctions prévues en cas de crimes ou de délits.
 
 Chapitre II Anciens droits – Dispositions d’exécution
@@ -1506,7 +1388,9 @@ informatiques des services mentionnés dans la présente loi.
 Art. 251 Clause abrogatoire
 Sont abrogées :
 a) la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010;
-b) la loi concernant la privation de liberté à des fins d’assistance, du 7 avril 2006.
+b) la loi concernant la privation de liberté à des fins d’assistance, du 7 avril 2006;
+c) la loi sur les repères de la mensuration cadastrale, du 16 mars 1912; (3)
+d) la loi sur les frais d'abornement en cas de révision cadastrale officielle, du 14 septembre 1979. (3)
 Art. 252 Disposition transitoire
 Les articles 15, 22, alinéa 1, et 30 de la présente loi succèdent et correspondent, inchangés, aux articles de la loi d’application du code civil suisse et autres lois fédérales en matière
 civile, du 28 novembre 2010, mentionnés à l'article 160F, lettre f, de la constitution de la République et canton de Genève, du 24 mai 1847. Toute modification de ceux-ci est soumise à
@@ -1518,24 +1402,25 @@ RSG
 
 Intitulé
 
+Date
+Entrée en
+d'adoption vigueur
+
 E 1 05
 
 L d’application du code civil suisse et d’autres lois fédérales en matière civile
 
-Date d'adoption
-
-Entrée en vigueur
-
-11.10.2012
-
-01.01.2013
-
-21.02.2013
-03.06.2013
-
-21.02.2013
-03.06.2013
+11.10.2012 01.01.2013
 
 Modifications :
 1. n.t. : rectification selon 216A/3a, B 1 01 (230)
+21.02.2013 21.02.2013
 2. n.t. : rectification selon 7C/1, B 2 05 (36/3, 231 (note), 231)
+03.06.2013 03.06.2013
+3. n. : 251/c, 251/d;
+29.11.2013 01.02.2014
+n.t. : 170, 171, 172, 173, sous-section 2 de la section 2 du chap. II du titre V, 174, 175, 176, 177, 178, 179, 180, sous‑section 3 de la section 2 du chap. II du titre V, 181, soussection 4 de la section 2 du chap. II du titre V, 182, 183, 184, sous-section 5 de la section 2 du chap. II du titre V, 185;
+a. : 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, sous-section 6 de la section 2 du chap. II du titre V, sous‑section 7 de la
+section 2 du chap. II du titre V, sous-section 8 de la section 2 du chap. II du titre V
+4. n.t. : rectification selon 7C/1, B 2 05 (56/1, 229 (note), 229/1, 229/3)
+15.02.2014 15.02.2014
