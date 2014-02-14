@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05.01"
 title: "Règlement d’exécution de la loi d’application de la loi fédérale sur l’assurance-maladie"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/176766/fr"
+version: "2014-02-15"
+source: "https://www.lexfind.ch/tolv/176767/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31537"
 format: "pdf"
 ---
@@ -25,11 +25,11 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Département compétent
-1 Le département de la solidarité et de l’emploi (10) (ci-après : département), soit pour lui le service de l’assurance-maladie (ci-après : service), est chargé de l’exécution de la loi.
-2 Le département des affaires régionales, de l’économie et de la santé est compétent pour l'admission des fournisseurs de prestations et la définition de leurs mandats de
-prestations. (20)
-3 Le département des affaires régionales, de l'économie et de la santé (19), soit pour lui la direction générale de la santé, est compétent pour la délivrance de la garantie de paiement
-pour les traitements extra-cantonaux au sens de l'article 41, alinéa 3, de la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 1994.(20)
+1 Le département de l’emploi, des affaires sociales et de la santé (25) (ci-après : département), soit pour lui le service de l’assurance-maladie (ci-après : service), est chargé de
+l’exécution de la loi.
+2 Le département (25) est compétent pour l'admission des fournisseurs de prestations et la définition de leurs mandats de prestations. (20)
+3 Le département (25), soit pour lui la direction générale de la santé, est compétent pour la délivrance de la garantie de paiement pour les traitements extra-cantonaux au sens de
+l'article 41, alinéa 3, de la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 1994. (20)
 4 Sont réservées les compétences attribuées au Conseil d’Etat en vertu de l’article 3 de la loi. (20)
 Art. 2 Champ d’application
 Le présent règlement détermine :
@@ -39,8 +39,8 @@ b) la procédure relative à l’octroi et la détermination du montant des subs
 Chapitre II Affiliation et contrôle
 Art. 3 Communications incombant aux assureurs
 Les assureurs communiquent au service toute affiliation ou démission d’un assuré dans les 30 jours.
-Art. 4 Communications de l’office cantonal de la population
-L’office cantonal de la population communique au service les départs, décès, arrivées et naissances, ainsi que les types de permis octroyés et leurs modifications.
+Art. 4 Communications de l’office cantonal de la population et des migrations (25)
+L’office cantonal de la population et des migrations (25) communique au service les départs, décès, arrivées et naissances, ainsi que les types de permis octroyés et leurs modifications.
 Art. 5 Informations
 1 Le service informe toute personne tenue de s’assurer et lui impartit, le cas échéant, un bref délai pour ce faire. A défaut d’affiliation dans ce délai, il ordonne l’affiliation d’office.
 2 Le service n’est pas responsable du défaut d’assurance.
@@ -424,8 +424,10 @@ Entrée en vigueur
 01.11.2012
 
 27.11.2013
+15.02.2014
 
 01.01.2014
+15.02.2014
 
 Modifications :
 1. n.t. : 11/2
@@ -462,3 +464,4 @@ a. : 9
 23. n. : (d.: 11A-11B >> 11B-11C) 11A;
 n.t. : 8A/d, 11B (note)
 24. n. : 14A/4, 14C; n.t. : 14A (note), 14B
+25. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/2, 1/3, 4 (note), 4)
