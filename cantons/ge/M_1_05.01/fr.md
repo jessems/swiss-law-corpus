@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 1 05.01"
 title: "Règlement d’application de la loi sur les améliorations foncières"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/178450/fr"
+version: "2014-02-15"
+source: "https://www.lexfind.ch/tolv/178451/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31706"
 format: "pdf"
 ---
@@ -24,8 +24,8 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorités compétentes
-1 Le département de l’intérieur, de la mobilité et de l’environnement (9) (ci‑après : département) est chargé de l’application de la loi sur les améliorations foncières (ci-après : la loi) et du
-présent règlement (ci-après : règlement).(2)
+1 Le département de l’environnement, des transports et de l’agriculture (12) (ci‑après : département) est chargé de l’application de la loi sur les améliorations foncières (ci-après : la loi)
+et du présent règlement (ci-après : règlement).(2)
 Autorité de surveillance
 
 2 Il a qualité d’autorité de surveillance.
@@ -39,8 +39,8 @@ Art. 2 Contrôle
 1 La direction générale (4) contrôle tous les travaux d’améliorations foncières ainsi que leurs incidences financières.
 Coordination
 
-2 Elle assure la liaison entre le syndicat, constitué selon les articles 23 à 27, et les services de l’Etat, plus particulièrement le service de la mensuration officielle et l'office du registre
-foncier.(10)
+2 Elle assure la liaison entre le syndicat, constitué selon les articles 23 à 27, et les services de l’Etat, plus particulièrement l'office du registre foncier et de la mensuration
+officielle(12).(10)
 3 Elle coordonne, dans la mesure du possible, les travaux effectués par les administrations et les services publics qui sont en relation avec les travaux d’améliorations foncières.
 Art. 3 Information
 1 La direction générale (4) doit être informée de tous les travaux d’améliorations foncières effectués en zone agricole, qu’ils soient ou non subventionnés.
@@ -117,9 +117,9 @@ b) les autorités exécutives des communes concernées par l’étude;
 c) l'Office fédéral de l'agriculture. (6)
 Art. 21 Choix du technicien
 La direction générale (4) désigne comme technicien chargé de l’étude, un ingénieur en génie rural et géomètre ou tout autre ingénieur compétent en la matière.
-Art. 22 Requête à l'office du registre foncier (10)
-La direction générale est seule compétente pour demander à l'office du registre foncier la mise à disposition, à titre gratuit, et en fonction du périmètre provisoire, des documents
-suivants :(10)
+Art. 22 Requête à l'office du registre foncier et de la mensuration officielle (12)
+La direction générale est seule compétente pour demander à l'office du registre foncier et de la mensuration officielle (12) la mise à disposition, à titre gratuit, et en fonction du périmètre
+provisoire, des documents suivants :(10)
 a) la liste des parcelles et leur surface;
 b) la liste des propriétaires et leur adresse;
 c) les plans cadastraux.
@@ -236,8 +236,8 @@ Le ou les contrats signés entre le ou les techniciens et le syndicat ne sont va
 Art. 44 Rapports périodiques
 Le technicien rend périodiquement compte au comité du déroulement des travaux.
 Art. 45 Opérations géométriques
-Les opérations géométriques, lors de remaniements parcellaires, doivent être effectuées par un ingénieur-géomètre conformément aux directives établies par le service de la
-mensuration officielle(4) de manière à pouvoir être utilisées pour la mensuration cadastrale.
+Les opérations géométriques, lors de remaniements parcellaires, doivent être effectuées par un ingénieur-géomètre conformément aux directives établies par l'office du registre foncier
+et de la mensuration officielle(12) de manière à pouvoir être utilisées pour la mensuration cadastrale.
 
 Chapitre VII Remaniement parcellaire
 Section 1 Enquêtes publiques
@@ -301,7 +301,7 @@ d) sa profondeur physiologique.
 2 Cette estimation peut être pondérée par des critères particuliers tels que les conditions topographiques et microclimatiques, les obstacles à l’exploitation, les ombrages.
 Art. 59 Calcul des valeurs foncières de l’ancien état
 Le calcul des valeurs foncières de l’ancien état s’opère sur la base des surfaces cadastrales. A l’occasion de ce calcul, les surfaces cadastrales doivent être contrôlées; les surfaces
-inexactes font l’objet d’une rectification au registre foncier par l’intermédiaire du service de la mensuration officielle (4).
+inexactes font l’objet d’une rectification au registre foncier par l’intermédiaire de l'office du registre foncier et de la mensuration officielle (12).
 Art. 60 Vœux des propriétaires
 Avant l’étude de la répartition des terres, la commission de classification demande aux propriétaires quels sont leurs vœux pour l’attribution des nouvelles parcelles.
 Art. 61 Valeurs passagères
@@ -334,8 +334,8 @@ Art. 65 Inscription de l’hypothèque légale
 
 Section 3 Nouvel état – Immatriculation et mise en vigueur
 Art. 66 Inscription(8)
-Un dossier de transfert de propriété établi par la commission de classification, dont le contenu est précisé dans des directives, est adressé au registre foncier et au service de la
-mensuration officielle(4) pour l’inscription du nouvel état.
+Un dossier de transfert de propriété établi par la commission de classification, dont le contenu est précisé dans des directives, est adressé à l'office du registre foncier et de la
+mensuration officielle(12) pour l’inscription du nouvel état.
 
 Section 4 Dissolution du syndicat
 Art. 67 Dissolution du syndicat
@@ -422,6 +422,8 @@ a. : section 1 du chap. VIII, section 2 du chap. VIII, 75, 76, 77, 78, 79
 29.05.2013
 11. n. : 9/1f; n.t. : 6/2
 24.07.2013
+12. n.t. : rectification selon 7C/1, B 2 05 (1/1, 2/2, 22 (note), 22 phr. 1, 45, 59, 66)
+15.02.2014
 
 30.12.1989
 07.01.1995
@@ -437,3 +439,4 @@ Modifications :
 03.09.2012
 05.06.2013
 01.01.2014
+15.02.2014
