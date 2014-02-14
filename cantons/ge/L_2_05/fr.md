@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 05"
 title: "Loi sur les eaux"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/178004/fr"
+version: "2014-02-15"
+source: "https://www.lexfind.ch/tolv/178005/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31663"
 format: "pdf"
 ---
@@ -142,16 +142,16 @@ surfaces inconstructibles annexée à la présente loi (s'il existe un projet de
 modifications ultérieures sont établies selon la procédure prévue par la loi générale sur les zones de développement, du 29 juin 1957.
 2 Au cas où l'espace minimal défini pour un cours d'eau est supérieur aux distances mentionnées à l'alinéa précédent, un plan de zone à protéger ou un plan de site fixant notamment
 la surface inconstructible d'un cours d'eau peut être établi selon la procédure prévue par la loi d'application de la loi fédérale sur l'aménagement du territoire, du 4 juin 1987.
-3 Dans le cadre de projets de constructions, le département de l’urbanisme (33) peut accorder des dérogations, pour autant que celles-ci ne portent atteinte aux fonctions écologiques
-du cours d'eau et de ses rives ou à la sécurité de personnes et des biens pour :
+3 Dans le cadre de projets de constructions, le département de l’aménagement, du logement et de l’énergie (35) peut accorder des dérogations, pour autant que celles-ci ne portent
+atteinte aux fonctions écologiques du cours d'eau et de ses rives ou à la sécurité de personnes et des biens pour :
 a) des constructions ou installations d'intérêt général dont l'emplacement est imposé par leur destination;
 b) des constructions ou installations en relation avec le cours d'eau;
 c) la construction de piscines au bord du lac, pour autant que celles-ci ne dépassent pas le niveau moyen du terrain naturel.
 4 Ces dérogations doivent être approuvées par le département (33) et faire l'objet d'une consultation de la commune et de la commission des monuments, de la nature et des sites (33).
 5 Ces dérogations peuvent être assorties de charges ou conditions.
 6 Les constructions et installations existantes dûment autorisées, qui peuvent être utilisées conformément à leur destination mais qui ne sont pas conformes à l'affectation de la zone,
-bénéficient en principe de la garantie de la situation acquise. Le département de l’urbanisme (33) peut autoriser la rénovation de telles constructions et installations, leur transformation
-partielle, leur agrandissement mesuré ou leur reconstruction.
+bénéficient en principe de la garantie de la situation acquise. Le département de l’aménagement, du logement et de l’énergie (35) peut autoriser la rénovation de telles constructions et
+installations, leur transformation partielle, leur agrandissement mesuré ou leur reconstruction.
 7 Les surfaces inconstructibles prévues par les plans d'affectation du sol visés aux alinéas 1 et 2 entrent dans le calcul de l'indice d'utilisation du sol pour autant qu'elles se superposent
 à des zones à bâtir adoptées conformément aux buts, principes et procédures prévues par la loi fédérale sur l'aménagement du territoire, du 22 juin 1979, ou à des secteurs déjà
 largement bâtis.
@@ -825,6 +825,7 @@ a. : rectification selon 7C/1, B 2 05 (section 2 du chap. IV du titre VI)
 33. n.t. : rectification selon 7C/1, B 2 05 (7/1, 7/2, 7/4, 8/1, 9/1, 13/1, 13/5, 15/3, 15/4, 15/6, 19/1a, 33/5, 38, 39/1, 39/3, 40, 41, 55/1, 55/6, 56/1, 58/2, 58/3, 59/3, 64/1, 64/3,
 66/1, 66/2, 67/1 phr. 1, 67/1a, 67/1b, 67/2, 68/1, 69/1, 71/1, 71/2, 72/2, 73, 75/1, 75/2, 75/3, 76/1, 76/2, 90/1, 91/9, 95/5, 121A/1, 126/1, 128/3, 129/5, 130, 154A)
 34. n.t. : 46, 47/a; a. : 48
+35. n.t. : rectification selon 7C/1, B 2 05 (15/3 phr. 1, 15/6)
 
 19.04.1963 31.05.1963
 06.12.1968 01.03.1969
@@ -865,3 +866,4 @@ a. : rectification selon 7C/1, B 2 05 (section 2 du chap. IV du titre VI)
 15.05.2012 15.05.2012
 03.06.2013 03.06.2013
 04.10.2013 01.01.2014
+15.02.2014 15.02.2014
