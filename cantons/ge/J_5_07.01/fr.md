@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 07.01"
 title: "Règlement d’application de la loi instituant une assurance en cas de maternité et d’adoption"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/178263/fr"
+version: "2014-02-15"
+source: "https://www.lexfind.ch/tolv/178264/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31687"
 format: "pdf"
 ---
@@ -99,7 +99,7 @@ Art. 12 Paiement des prestations
 paiement par les soins de la caisse de compensation.
 Art. 13 Dénonciation
 Les caisses de compensation autorisées à pratiquer l'assurance cantonale en cas de maternité et d'adoption et le fonds de compensation de l'assurance-maternité ont le devoir de
-dénoncer les infractions dont ils ont connaissance au département de la solidarité et de l’emploi.(2)
+dénoncer les infractions dont ils ont connaissance au département de l’emploi, des affaires sociales et de la santé(9).(2)
 
 Chapitre VI Voies de droit
 Art. 14 Procédure d'opposition
@@ -162,6 +162,7 @@ Entrée en vigueur
 01.01.2011
 14.11.2012
 18.12.2013
+15.02.2014
 
 01.01.2006
 28.02.2006
@@ -171,6 +172,7 @@ Entrée en vigueur
 01.01.2011
 01.01.2013
 01.01.2014
+15.02.2014
 
 Modifications :
 1. n.t. : 2/2, 7/3
@@ -181,3 +183,4 @@ Modifications :
 6. n.t. : rectification selon 7C/1, B 2 05 (18/3)
 7. n.t. : 2/2
 8. n.t. : 2/2
+9. n.t. : rectification selon 7C/1, B 2 05 (13)
