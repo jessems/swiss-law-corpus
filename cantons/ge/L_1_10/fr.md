@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 10"
 title: "Loi sur les routes"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/172646/fr"
+version: "2014-02-15"
+source: "https://www.lexfind.ch/tolv/172647/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31163"
 format: "pdf"
 ---
@@ -65,7 +65,7 @@ Art. 5 (16) Déclassement et désaffectation
 1 Toute voie publique cantonale doublée par une autre voie publique cantonale peut être désaffectée par le Grand Conseil ou classée route communale. Dans ce dernier cas, la
 décision n’est prise qu’après consultation de la commune intéressée.
 2 Toute voie publique communale doublée par une autre voie publique communale peut être désaffectée par la loi sur préavis de la commune intéressée et du département de
-l’urbanisme(37) (ci-après : département).
+l’aménagement, du logement et de l’énergie(39) (ci-après : département).
 Art. 6 Droits des riverains
 1 Les voies du domaine public ne peuvent être désaffectées que dans la mesure où les riverains ne sont pas privés de tout accès au réseau des voies publiques.
 2 La cession à des particuliers du terrain désaffecté est subordonnée à la conclusion d’accords relatifs aux conduites de tous genres qui s’y trouvent.
@@ -212,8 +212,8 @@ Art. 28(29) Eclairage et signalisation
 1 L'éclairage des voies publiques communales est à la charge des communes.
 2 Les frais de signalisation des voies publiques communales sont à la charge de l'Etat, à l'exclusion des dépenses relatives :
 a) à l'acquisition et à la pose des installations de signalisation verticale non lumineuse demandées par les communes; la fourniture et la pose de la signalisation doivent être
-confiées à des mandataires agréés par le département de l’intérieur, de la mobilité et de l’environnement(37); l'entretien et le remplacement de ces installations sont à la charge
-de la collectivité publique qui en a assumé les frais de fourniture et de pose;
+confiées à des mandataires agréés par le département de l’environnement, des transports et de l’agriculture(39); l'entretien et le remplacement de ces installations sont à la
+charge de la collectivité publique qui en a assumé les frais de fourniture et de pose;
 b) à l'entretien et à la consommation d'énergie des signaux éclairés et des bornes lumineuses;
 c) au marquage des chaussées;
 d) à l'établissement et à l'entretien des refuges.
@@ -477,8 +477,8 @@ b) 4 m au moins pour tous les autres arbres.
 2 Sur l’espace réservé à l’élargissement définitif des voies, les plantations existantes peuvent être maintenues à titre précaire et à condition de se trouver aux distances fixées ci-dessus
 de la limite actuelle de la voie.
 Art. 75(16) Enlèvement d’arbres
-L’enlèvement des arbres dont les racines empiètent sur le domaine public et provoquent une gêne peut être ordonné moyennant l’accord du département de l’intérieur, de la mobilité et
-de l’environnement(37).
+L’enlèvement des arbres dont les racines empiètent sur le domaine public et provoquent une gêne peut être ordonné moyennant l’accord du département de l’environnement, des
+transports et de l’agriculture(39).
 Art. 76 Taille des arbres et haies
 Les propriétaires sont tenus de couper jusqu’à une hauteur de 4,50 m au‑dessus du niveau de la chaussée toutes les branches qui s’étendent sur la voie publique. Les haies doivent
 être taillées aux hauteurs fixées à l’article 70 et ne pas empiéter sur la voie publique.
@@ -681,6 +681,7 @@ Entrée en vigueur
 15.05.2012
 03.09.2012
 04.10.2013
+15.02.2014
 
 01.01.2009
 18.05.2010
@@ -690,6 +691,7 @@ Entrée en vigueur
 15.05.2012
 03.09.2012
 01.01.2014
+15.02.2014
 
 Modifications et commentaires :
 1. a. : 93-95
@@ -739,3 +741,4 @@ c. ad 4/2, 96/2 : pour consultation, s’adresser au département des constructi
 36. n.t. : rectification selon 7C/1, B 2 05 (13/2, 46/2, 68/2)
 37. n.t. : rectification selon 7C/1, B 2 05 (5/2, 28/2a, 75, 90/2)
 38. n.t. : 24
+39. n.t. : rectification selon 7C/1, B 2 05 (5/2, 28/2a, 75)
