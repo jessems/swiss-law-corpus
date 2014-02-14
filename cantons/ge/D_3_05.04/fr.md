@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05.04"
 title: "Règlement d’application de diverses dispositions de la loi générale sur les contributions publiques"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/177273/fr"
+version: "2014-02-15"
+source: "https://www.lexfind.ch/tolv/177274/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31586"
 format: "pdf"
 ---
@@ -47,16 +47,15 @@ Art. 11(173)
 Chapitre I(26) Centimes additionnels communaux
 Art. 11A(138) Part privilégiée : échelle des taux
 Le taux de la part privilégiée est déterminé en fonction de l’échelle suivante :
-Indice de capacité
-Part
-Indice de capacité
-Part
-financière
-privilégiée
-financière
-privilégiée
+Indice de capacité financière
+
 150 points et plus
 
+Part
+Indice de capacité financière
+Part
+privilégiée
+privilégiée
 20%
 
 moins de
@@ -430,17 +429,14 @@ Chapitre II(26) Taxe professionnelle communale
 Art. 12A(26) Coefficients applicables au chiffre des affaires
 1 Les coefficients sur le chiffre des affaires sont les suivants :
 N°
-
-Groupes professionnels
-
 1.
 
-a) location de locaux meublés, sous-location et affermage de locaux
-(meublés et non meublés)
+Groupes professionnels
+a) location de locaux meublés, sous-location et affermage de locaux (meublés et non meublés)
 b) (203)
 
-Chiffre des
-affaires (‰)
+Chiffre des affaires (‰)
+
 4,9(221)
 
 c) location, sous-location et affermage d’emplacements publicitaires
@@ -457,17 +453,14 @@ b) s/chiffre d’affaires
 
 0,1(227)
 
-7. Appareils et fournitures médicales
-
-1,0(227)
-
-8. Architectes et géomètres
-
-2,9(235)
-
 4. (213)
 5. (235)
 6. (213)
+7. Appareils et fournitures médicales
+8. Architectes et géomètres
+
+1,0(227)
+2,9(235)
 
 9. (235)
 10. Journalistes et écrivains
@@ -487,27 +480,20 @@ b) s/primes brutes d’assurance et autres produits
 
 c) (221)
 12. Véhicules
-a) exploitation de garages, importation et distribution, accessoires,
-équipements électriques et pièces détachées
+a) exploitation de garages, importation et distribution, accessoires, équipements électriques et pièces détachées 0,2
 b) parkings
 
-0,2
 6,0(235)
 
 13. (221)
 14. Avocats, huissiers, notaires et conseillers juridiques
-
-6,0(213)
-
-15. Banques, sociétés financières, gérants de fortune, bureaux de change et
-intermédiaires financiers
+15. Banques, sociétés financières, gérants de fortune, bureaux de change et intermédiaires financiers
 a) s/intérêts actifs
-
-1,6
-
 b) s/commissions et autres produits
 16. Bars, dancings et discothèques
 
+6,0(213)
+1,6
 6,0(235)
 0,6(235)
 
@@ -568,45 +554,30 @@ c) ambulances
 35. (108)
 36. (108)
 37. Chauffage et climatisation
-
-0,8(235)
-
 38. Chaussures, maroquinerie, sellerie (réparation et vente)
 
+0,8(235)
 1,9(235)
 
 39. Chenils, pensions pour animaux, zoos
-
-0,6(235)
-
 40. Laboratoires d’analyses
 
+0,6(235)
 1,9(227)
 
 41. (124)
 42. Cinémas
-
-2,1(227)
-
 43. Cliniques
-
-2,1(235)
-
 44. Combustibles solides et liquides, énergie (détail)
-
-0,1(235)
-
-45. Produits pétroliers et autres énergies : importateurs, grossistes et réseaux de
-distribution
-
-0,3(235)
-
+45. Produits pétroliers et autres énergies : importateurs, grossistes et réseaux de distribution
 46. Comptables et fiduciaires
-
-1,8(227)
-
 47. Commissaires-priseurs
 
+2,1(227)
+2,1(235)
+0,1(235)
+0,3(235)
+1,8(227)
 6,0(235)
 
 48. (108)
@@ -638,16 +609,12 @@ distribution
 
 60. (108)
 61. Ecoles privées
-
-0,9(235)
-
 62. Editions, livres, journaux (fabrication et vente)
-
-0,5(221)
-
 63. Electricité
 a) installation et détail, appareils électroménagers
 
+0,9(235)
+0,5(221)
 0,7(221)
 
 b) fabrication et gros
@@ -658,12 +625,10 @@ c) centrales de production
 
 1,7(183)
 
-64. Entrepreneurs : entreprise générale, génie civil, maçonnerie, carrelage, gypseriepeinture
-
-0,6(235)
-
+64. Entrepreneurs : entreprise générale, génie civil, maçonnerie, carrelage, gypserie-peinture
 65. Entreprises de garde et de police
 
+0,6(235)
 0,5(221)
 
 66. Produits alimentaires
@@ -676,23 +641,18 @@ b) vente en gros
 0,6(221)
 
 67. (221)
+
 68. Ferblanterie, installations sanitaires et couvreurs
 a) détail et installation
 b) gros
+69. Films (producteurs et distributeurs)
+70. Fleuristes (fleurs naturelles et artificielles)
+71. Fourrures
 
 0,8
 1,7(235)
-
-69. Films (producteurs et distributeurs)
-
 0,7(235)
-
-70. Fleuristes (fleurs naturelles et artificielles)
-
 0,4(221)
-
-71. Fourrures
-
 0,5(221)
 
 72. (213)
@@ -701,145 +661,93 @@ b) gros
 75. (108)
 76. Habillement
 a) détail
-
-2,1(221)
-
 b) fabrication et gros
 
+2,1(221)
 0,7(221)
 
+77. (221)
 78. Horlogerie, bijouterie, orfèvrerie (détail)
-
-1,2(221)
-
 79. Horlogerie, bijouterie, orfèvrerie (fabrication et gros)
-
-1,7(221)
-
 80. Horticulteurs, jardiniers-paysagistes, pépiniéristes
 
+1,2(221)
+1,7(221)
 0,4(227)
 
 81. Hôtels
 
 1,6(221)
 
-77. (221)
-
 82. (213)
 83. (213)
 84. (133)
 85. Imprimerie, arts graphiques et divers
-
-0,6(221)
-
 86. Industries métallurgiques
-
-0,6(225)
-
 87. Ingénieurs, agents de brevets, bureaux techniques et géologues
 
+0,6(221)
+0,6(225)
 1,2(232)
 
 88. (114)
 89. Instituts d'éducation physique, fitness
-
-1,4(232)
-
 90. Jeux automatiques, salons de jeux
-
-0,4(232)
-
 91. Jouets, articles de bazars
 
+1,4(232)
+0,4(232)
 1,0(225)
 
 92. (213)
 93. Location de matériels divers
-
-1,8(225)
-
 94. Matériel de bureau et informatique (vente, location et entretien)
-
-0,3(232)
-
 95. Magasins d’assortiments et grands magasins
-
-0,7(225)
-
 96. Marbriers, tailleurs de pierre
-
-0,6(225)
-
-97. Prestations de services en matière informatique (conseil, analyse et
-programmation)
-
-1,2(225)
-
+97. Prestations de services en matière informatique (conseil, analyse et programmation)
 98. Matériaux de construction (fabriques et vente en gros)
-
-0,9(232)
-
 99. Techniciens-dentistes, prothèses dentaires
-
-2,0(225)
-
 100. Médecins et professions assimilées
-
-5,8(225)
-
 101. Meubles (fabrication et vente)
-
-0,7(225)
-
 102. Meubles et objets d’occasion, entreprises de récupération
-
-0,7(232)
-
 103. Minoteries
-
-0,8(205)
-
 104. Musique (magasins spécialisés et production)
-
-1,0(225)
-
 105. Nettoyage, imprégnation de sols et désinfection
 
+1,8(225)
+0,3(232)
+0,7(225)
+0,6(225)
+1,2(225)
+0,9(232)
+2,0(225)
+5,8(225)
+0,7(225)
+0,7(232)
+0,8(205)
+1,0(225)
 0,9(232)
 
 106. (108)
 107. Casinos
-
-6,0(225)
-
 108. Antiquaires, galeries de tableaux et d’objets d’art
 
+6,0(225)
 0,9(232)
 
 109. (213)
 110. Vente d’animaux et produits y relatifs
-
-0,3(225)
-
 111. Opticiens, acousticiens
-
-1,3(225)
-
 112. Optique (fabriques et commerce de gros)
-
-1,4(225)
-
 113. Outillage, fournitures industrielles et peintures, quincailleries
-
-0,8(225)
-
 114. Papeteries
-
-0,6(186)
-
 115. Papiers et cartonnage (fabriques et commerce de gros)
 
+0,3(225)
+1,3(225)
+1,4(225)
+0,8(225)
+0,6(186)
 0,9(225)
 
 116. (114)
@@ -860,14 +768,12 @@ programmation)
 
 123. (225)
 124. Photographes et laboratoires de développement
+125. Pierres précieuses, pierres artificielles et industrielles (en gros)
+126. (225)
 
 1,7(225)
-
-125. Pierres précieuses, pierres artificielles et industrielles (en gros)
-
 0,4(225)
 
-126. (225)
 127. (213)
 128. Pompes funèbres
 
@@ -875,8 +781,7 @@ programmation)
 
 129. (213)
 130. (213)
-131. Parfums, produits chimiques et de droguerie, médicaments (fabrication et
-grossistes)
+131. Parfums, produits chimiques et de droguerie, médicaments (fabrication et grossistes)
 
 1,7(225)
 
@@ -892,89 +797,62 @@ b) autres
 2,1(225)
 
 135. Psychologues et professions assimilées
-
-5,0(225)
-
 136. Publicité
 a) agences de publicité, communication et conception
-
-0,7(232)
-
 b) entreprises de publicité et d’affichage s/chiffres d’affaires
 
+5,0(225)
+0,7(232)
 1,0(232)
 
 c) (225)
 137. (114)
 138. Appareils et supports audio et visuels
-
-0,4(232)
-
 139. Ramoneurs
-
-4,1(225)
-
 140. Régies et agences immobilières (s/commissions de régie et honoraires)
 
+0,4(232)
+4,1(225)
 1,1(225)
 
 141. (108)
 142. (114)
-143. Renseignements, conseils commerciaux et autres services
-
-1,6(216)
-
+143. Renseignements, conseils commerciaux
+et autres services
 144. Achats et ventes à l’étranger
-
-0,2(225)
-
 145. Sables et graviers (en gros)
-
-1,7(232)
-
 146. Salons de coiffure, instituts de beauté et de bien-être
-
-0,5(225)
-
 147. Serrureries et constructions métalliques
-
-0,8(232)
-
 148. Sociétés d’exploitation de brevets ou de licences (s/royalties encaissées)
 
+1,6(216)
+0,2(225)
+1,7(232)
+0,5(225)
+0,8(232)
 3,0(232)
 
 149. (155)
 150.
 
 a) sociétés de service, bureaux de liaison
-
-3,0(216)
-
 b) société de base
-
-2,0(180)
 
 151. Articles de sport, de chasse et de pêche, armuriers
 
+3,0(216)
+2,0(180)
 0,4(235)
 
 152. (114)
 153. Tabac (grossistes et manufactures)
-
-0,5(225)
-
 154. Kiosques, tabacs-journaux
-
-0,6(225)
-
-155. Tapissiers, décorateurs d’intérieur, pose de papiers peints, de moquettes et de
-revêtements de sols
-
-0,7(216)
-
+155. Tapissiers, décorateurs d’intérieur, pose de papiers peints, de moquettes et de revêtements de sols
 156. Tapis
 
+0,5(225)
+0,6(225)
+0,7(216)
 2,9(225)
 
 157. Téléphonie : fixe, mobile et connexion Internet
@@ -993,19 +871,13 @@ b) s/commissions et honoraires
 
 161. (108)
 162. Transports aériens
-
-0,8(232)
-
 163. Transports internationaux, transitaires et déclarants en douane
-
-1,0(232)
-
 164. Travaux du bois (menuiserie, charpenterie, ébénisterie)
-
-0,6(225)
-
 165. Treillageurs, stores et clôtures
 
+0,8(232)
+1,0(232)
+0,6(225)
 0,4(232)
 
 166. (108)
@@ -1023,7 +895,6 @@ production, cette part est taxée au taux des ventes au détail si un tel taux e
 5 Par ventes en gros, il faut entendre les ventes de marchandises à une entreprise en vue de leur transformation ou de leur revente. (108)
 6 Les intérêts des placements effectués par les entreprises qui n’ont pas une vocation financière sont imposés selon le coefficient applicable aux « intérêts actifs ». (164)
 Art. 12B(119) Intensité de rendement
-
 Lors de la détermination de l’intensité de rendement au sens de l’article 307B, alinéa 4, de la loi, les principes suivants sont appliqués :
 a) les charges fiscales directes et indirectes, les charges financières, sauf celles des entreprises à caractère financier, les amortissements et la constitution de provisions non
 justifiés par l’usage commercial, ne sont pas des charges retenues pour la détermination du résultat net d’exploitation;(216)
@@ -1096,9 +967,8 @@ la délivrance du signe distinctif.
 
 Chapitre III(2) Impôt sur les véhicules à moteur et sur leurs remorques
 Art. 30(193) Délégation de compétence
-Le département de la sécurité (229), soit pour lui l’office cantonal des véhicules (233), est compétent pour calculer, notifier et percevoir l’impôt sur les véhicules à moteur et sur leurs
-
-remorques.
+Le département de l’environnement, des transports et de l’agriculture (236), soit pour lui la direction générale des véhicules (236), est compétent pour calculer, notifier et percevoir l’impôt
+sur les véhicules à moteur et sur leurs remorques.
 Art. 31(193) Coefficient de conversion
 1 Lorsque la puissance effective du véhicule n’est pas connue, le coefficient de conversion suivant est applicable :
 a) pour les voitures de tourisme (art. 415 de la loi) : 0,045 kW/cm 3 ;
@@ -1106,17 +976,20 @@ b) pour les motocycles, tricycles et quadricycles (art. 418 de la loi) : 0,055 k
 2 Ce coefficient est multiplié par la cylindrée exprimée en cm 3 et permet ainsi d’obtenir les kW fiscalement imposables.
 Art. 32(193) Exonération
 1 Les véhicules spécialement aménagés et utilisés exclusivement pour le transport d’une personne gravement infirme sont exonérés de l’impôt sur les véhicules à moteur lorsque leur
-détenteur est régulièrement assisté par une institution d’aide aux infirmes et que son revenu imposable ne dépasse pas le seuil fixé par le département de la sécurité(229).
+détenteur est régulièrement assisté par une institution d’aide aux infirmes et que son revenu imposable ne dépasse pas le seuil fixé par le département de l’environnement, des
+transports et de l’agriculture(236).
 2 Le détenteur, titulaire d’une carte de forain délivrée dans le canton, bénéficie de 50% d’exonération sur les véhicules destinés au transport de choses (au sens des art. 416 et 422,
 al. 1, de la loi), s’ils sont utilisés exclusivement pour l’activité foraine.
 3 Dans le but d’inciter à l’acquisition de véhicules de faible consommation ou peu polluants, le Conseil d’Etat détermine chaque année, par voie d’arrêté, les modèles mis au bénéfice
-d’une exonération s’appliquant depuis la date de première mise en circulation du véhicule jusqu’à la fin de l’année en cours ainsi que les deux années suivantes. Le département de la
-sécurité(229) est chargé d’établir un récapitulatif annuel des actions engagées et de l’intégrer au rapport annuel de gestion de l’Etat de Genève.
+d’une exonération s’appliquant depuis la date de première mise en circulation du véhicule jusqu’à la fin de l’année en cours ainsi que les deux années suivantes. Le département de
+l’environnement, des transports et de l’agriculture(236) est chargé d’établir un récapitulatif annuel des actions engagées et de l’intégrer au rapport annuel de gestion de l’Etat de
+Genève.
 4 Sont réputés de faible consommation les véhicules dont le quotient consommation/poids est inférieur à la valeur fixée par arrêté du Conseil d’Etat.
 5 Sont réputés peu polluants les véhicules qui respectent la norme ou le label fixé par arrêté du Conseil d’Etat.
 6 Pour les modèles qui devraient être ajoutés à la liste du Conseil d’Etat, la demande d’exonération doit être formulée par l’importateur, en fournissant les données nécessaires.
-7 Sous l’égide du département de la sécurité (229), il est institué un groupe de travail chargé d’étudier la préparation de l’arrêté annuel du Conseil d’Etat. Il est composé comme suit :
-a) 1 représentant de l’office cantonal des véhicules (233);
+7 Sous l’égide du département de l’environnement, des transports et de l’agriculture (236), il est institué un groupe de travail chargé d’étudier la préparation de l’arrêté annuel du Conseil
+d’Etat. Il est composé comme suit :
+a) 1 représentant de la direction générale des véhicules (236);
 b) 1 représentant de l’office cantonal de l’énergie (233);
 c) 1 représentant du service de l’air, du bruit et des rayonnements non ionisants (230).
 Art. 33(193) Frais de rappel
@@ -1124,7 +997,7 @@ Le supplément pour frais de rappel d’impôt s’élève à 10 F par bordereau
 [Art. 34, 35] (193)
 Art. 36(2) Ambulances
 1 Les ambulances sont des voitures automobiles spécialement aménagées et utilisées exclusivement pour le transport de personnes malades ou blessées, étendues sur un lit portatif.
-2 Pour bénéficier du tarif prévu à l’article 421 de la loi, les détenteurs d’ambulances doivent fournir chaque année à l’office cantonal des véhicules (233) une attestation signée du
+2 Pour bénéficier du tarif prévu à l’article 421 de la loi, les détenteurs d’ambulances doivent fournir chaque année à la direction générale des véhicules (236) une attestation signée du
 médecin cantonal, établissant qu’après examen, le véhicule a été reconnu en bon état d’entretien intérieur et qu’il présente les qualités d’hygiène et de confort que l’on peut exiger d’une
 ambulance.
 Art. 37(193) Plaques professionnelles(218)
@@ -1141,7 +1014,8 @@ Lorsqu’un véhicule peut être taxé selon plusieurs barèmes différents, le 
 
 Chapitre IIIA(90) Impôt sur les bateaux
 Art. 40(218) Délégation de compétence
-Le département de la sécurité (229), soit pour lui l'office cantonal des véhicules (233), est compétent pour calculer, notifier et percevoir l’impôt sur les bateaux.
+Le département de l’environnement, des transports et de l’agriculture (236), soit pour lui la direction générale des véhicules (236), est compétent pour calculer, notifier et percevoir l’impôt
+sur les bateaux.
 Art. 41(218)
 Art. 42(90) Calcul de l’impôt
 1 La puissance déterminante du moteur est la puissance en kilowatts (kW) fixée par le constructeur ou un service de contrôle. La puissance fiscale est calculée selon la formule
@@ -1157,7 +1031,7 @@ Art. 43(193) Non-paiement de l’impôt
 2 Le signe distinctif du bateau est annulé en cas de non-paiement de l’impôt.
 Art. 44(218)
 Art. 45(218) Modification du bateau
-Tout changement apporté à un bateau de nature à entraîner une modification de l’impôt doit être signalé, sans délai, à l'office cantonal des véhicules (233).
+Tout changement apporté à un bateau de nature à entraîner une modification de l’impôt doit être signalé, sans délai, à la direction générale des véhicules (236).
 Art. 45A(218)
 
 Chapitre IV(125)
@@ -1170,7 +1044,6 @@ de sûreté contre l’incendie, est fixé à 0,05‰; soit 5 centimes par mille
 
 Chapitre VI Dispositions finales et transitoires
 Art. 59 Clause abrogatoire
-
 Sont abrogés les arrêtés et règlements suivants dont le texte est incorporé dans le présent règlement :
 1° règlement concernant la taxe imposée aux personnes domiciliées à l’étranger et travaillant sur le territoire genevois, du 22 novembre 1955;
 2° arrêté concernant la taxe imposée aux personnes domiciliées à l’étranger, autres que les frontaliers, et travaillant temporairement sur territoire genevois, du 21 octobre 1947;
@@ -1761,6 +1634,11 @@ a. : 12A/1 (n° : 5, 9, 17, 28, 50, 52, 132)
 07.11.2012 14.11.2012
 28.11.2012 01.01.2013
 19.12.2012 01.01.2013
+
+236. n.t. : rectification selon 7C/1, B 2 05 (30, 32/1, 32/3, 32/7 phr. 1, 32/7a, 36/2, 40, 45)
+
+15.02.2014 15.02.2014
+
 04.03.2013 04.03.2013
 04.12.2013 01.01.2014
 18.12.2013 01.01.2014
