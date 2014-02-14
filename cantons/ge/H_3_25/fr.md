@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 3 25"
 title: "Loi sur l’Aéroport international de Genève"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/174788/fr"
+version: "2014-02-15"
+source: "https://www.lexfind.ch/tolv/174789/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31358"
 format: "pdf"
 ---
@@ -205,8 +205,8 @@ survolant le canton, conformément à l’article 93 de l’ordonnance fédéral
 Art. 25 Composition
 1 La commission consultative se compose :
 a) du directeur général de l’aéroport et du chef de service chargé des questions d’environnement;
-b) d’un représentant du département de la solidarité et de l’emploi (5);
-c) d’un représentant du département de l’urbanisme (10);
+b) d’un représentant du département de la sécurité et de l’économie (13);
+c) d’un représentant du département de l’aménagement, du logement et de l’énergie (13);
 d) d’un représentant du département chargé de l’environnement (9);
 e) de 5 représentants des communes genevoises sur le territoire desquelles s’étendent les zones de bruit de l’Aéroport international de Genève, proposés par l’Association des
 communes genevoises;
@@ -316,6 +316,7 @@ Entrée en vigueur
 03.09.2012
 14.09.2012
 04.10.2013
+15.02.2014
 
 25.06.1994
 07.02.1997
@@ -329,6 +330,7 @@ Entrée en vigueur
 03.09.2012
 23.03.2013
 01.01.2014
+15.02.2014
 
 Modifications :
 1. n.t. : dénomination du département (25/1c)
@@ -343,3 +345,4 @@ Modifications :
 10. n.t. : rectification selon 7C/1, B 2 05 (25/1c)
 11. a. : 41/3
 12. n.t. : 13/2e 2°, 13/2e 3°, 38
+13. n.t. : rectification selon 7C/1, B 2 05 (25/1b, 25/1c)
