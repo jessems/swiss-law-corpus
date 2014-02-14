@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 4 15.01"
 title: "Règlement sur les caisses de secours et primes d’ancienneté des sapeurs-pompiers des trois arrondissements ruraux du canton de Genève : lac et Arve, Arve et Rhône, Rhône et lac"
 lang: "fr"
-version: "2014-01-22"
-source: "https://www.lexfind.ch/tolv/170168/fr"
+version: "2014-02-15"
+source: "https://www.lexfind.ch/tolv/170169/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30916"
 format: "pdf"
 ---
@@ -65,8 +65,8 @@ Art. 9 Assurance décès, maladie et accidents
 Les sapeurs-pompiers sont assurés à des conditions au moins égales à celles garanties par la caisse de secours de la Fédération suisse des sapeurs-pompiers (art. 17 de la loi sur la
 prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers, du 25 janvier 1990).(4)
 Art. 10 Administration
-1 Les caisses de secours et primes d'ancienneté des sapeurs-pompiers des trois arrondissements ruraux sont placées sous la surveillance et le contrôle du département de la
-sécurité(13) (ci-après : département). (12)
+1 Les caisses de secours et primes d'ancienneté des sapeurs-pompiers des trois arrondissements ruraux sont placées sous la surveillance et le contrôle du département de la sécurité
+et de l’économie (16) (ci-après : département). (12)
 2 Elles sont chacune administrées par un comité ayant à sa tête un bureau de 4 membres, soit : un président, un vice-président, un trésorier et un secrétaire. Les comités comprennent
 un délégué de chaque compagnie (2 pour les corps de plus de 50 hommes). Les membres des comités sont élus pour 5 ans et sont rééligibles.
 3 Elles sont valablement représentées et engagées vis-à-vis des tiers par la signature collective à deux du président ou du vice-président et du secrétaire ou du trésorier. (6)
@@ -158,6 +158,7 @@ vigueur
 03.09.2012
 04.03.2013
 15.01.2014
+15.02.2014
 
 30.05.2002
 02.09.2004
@@ -168,6 +169,7 @@ vigueur
 03.09.2012
 04.03.2013
 22.01.2014
+15.02.2014
 
 Modifications :
 1. n.t. : 5/2; a. : 5/3
@@ -186,3 +188,4 @@ n.t. : 3, 10/1
 13. n.t. : rectification selon 7C/1, B 2 05 (10/1)
 14. n.t. : rectification selon 7C/1, B 2 05 (17)
 15. n.t. : 10A/2
+16. n.t. : rectification selon 7C/1, B 2 05 (10/1)
