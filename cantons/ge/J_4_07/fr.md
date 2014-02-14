@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 07"
 title: "Loi sur l'Hospice général"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/178619/fr"
+version: "2014-02-15"
+source: "https://www.lexfind.ch/tolv/178620/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31723"
 format: "pdf"
 ---
@@ -46,7 +46,8 @@ bénéficiaires et d'une contribution relative aux frais de fonctionnement et d'
 5 Dans l'exécution de ce mandat, l'Hospice général collabore avec les communes et d'autres organismes publics et privés actifs dans les domaines afférents aux prestations découlant
 des lois qu'il applique ou confiées par mandat de prestations.
 Art. 5 Surveillance
-1 L'Hospice général est soumis à la haute surveillance du Conseil d'Etat, effectuée pour lui par le département de la solidarité et de l'emploi (ci-après : le département).
+1 L'Hospice général est soumis à la haute surveillance du Conseil d'Etat, effectuée pour lui par le département de l'emploi, des affaires sociales et de la santé (5) (ci-après :
+département).
 2 Elle porte sur l'exécution du mandat de prestations défini à l'article 4 de la présente loi ainsi que sur le respect des lois par l'Hospice général.
 3 A cet effet, le Conseil d'Etat reçoit les tableaux de bord et les indicateurs définis dans le mandat de prestations.
 Art. 6 Biens et revenus
@@ -281,14 +282,17 @@ Entrée en vigueur
 31.08.2010
 27.11.2011
 04.10.2013
+15.02.2014
 
 01.01.2011
 31.08.2010
 01.01.2013
 01.01.2014
+15.02.2014
 
 Modifications :
 1. n.t. : 24/7
 2. n.t. : rectification selon 7C/1, B 2 05 (24/1)
 3. a. : 6/2d
 4. n.t. : 30/1, 31; a. : 30/2b
+5. n.t. : rectification selon 7C/1, B 2 05 (5/1)
