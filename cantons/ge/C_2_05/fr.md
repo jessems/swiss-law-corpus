@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 05"
 title: "Loi sur la formation professionnelle"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/176392/fr"
+version: "2014-02-15"
+source: "https://www.lexfind.ch/tolv/176394/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31507"
 format: "pdf"
 ---
@@ -435,7 +435,7 @@ h) actions de promotion pour la formation professionnelle et continue;
 
 i) mesures incitatives visant à une qualification professionnelle.
 5 Aucune participation financière ne peut être octroyée en faveur d'un bénéficiaire qui fait l'objet, en vertu de l'article 13 de la loi fédérale concernant des mesures en matière de lutte
-contre le travail au noir, du 17 juin 2005, d'une sanction en force prononcée par le département de la solidarité et de l'emploi. (2)
+contre le travail au noir, du 17 juin 2005, d'une sanction en force prononcée par le département de la sécurité et de l’économie(14).(2)
 Art. 61 Ressources de la fondation (5)
 1 Les ressources de la fondation (5) sont constituées par :
 a) une cotisation à la charge des employeurs et des employeuses définis à l’article 62;
@@ -489,8 +489,10 @@ Art. 70 Conditions de prise en charge des mesures
 3 La direction de la fondation (5) établit chaque année un rapport de gestion destiné au Conseil d’Etat et au conseil interprofessionnel pour la formation.
 Art. 71 Recours
 Les décisions de la direction de la fondation (5) peuvent faire l’objet d’un recours auprès de la chambre administrative de la Cour de justice (11).
-Art. 71A(5) Approbation des statuts
-Les statuts de la fondation, tels qu'ils ont été adoptés par les membres de la fondation le 7 octobre 2008, sont approuvés.
+Art. 71A(15) Approbation des statuts
+1 Les statuts de la fondation, tels qu’ils ont été adoptés par les membres du conseil de la fondation le 1 er septembre 2013, sont approuvés et remplacent les statuts adoptés par les
+membres du conseil de fondation le 7 octobre 2008.
+2 Le Conseil d’Etat a la compétence d’approuver les modifications ultérieures des statuts de la fondation.
 
 Titre VIII Autorités administratives et consultatives
 Art. 72 Département
@@ -513,9 +515,9 @@ j) de développer des projets dans le domaine de la formation, après consultati
 Art. 74 Conseil interprofessionnel pour la formation (CIF)
 1 Il est institué un conseil interprofessionnel pour la formation, organe consultatif, chargé de donner des avis sur toutes les questions d’orientation, de formation professionnelle et de
 formation continue des adultes.
+
 2 Les compétences du conseil interprofessionnel pour la formation s’étendent à l’ensemble des professions et des filières de formation régies par la loi fédérale ainsi que par la
 présente loi.
-
 3 Le conseil interprofessionnel pour la formation est composé de 30 membres et d’un nombre égal de suppléants et de suppléantes nommés pour 4 ans par le Conseil d’Etat, soit :
 a) 10 personnes représentant les associations professionnelles d’employeurs et d'employeuses, proposées par celles-ci, en priorité désignées parmi des personnes émanant des
 milieux de la formation;
@@ -600,9 +602,9 @@ Chapitre II Dispositions pénales et disciplinaires
 Art. 85 Infractions à la loi et abus de titres
 1 Est puni de l’amende quiconque :
 a) forme des personnes sans en avoir obtenu l’autorisation de la part de l’office;
+
 b) forme des personnes sans avoir conclu un contrat d’apprentissage, sans avoir soumis le contrat d’apprentissage à l’approbation de l’office ou en le lui soumettant tardivement;
 c) porte un titre protégé sans avoir réussi l’examen correspondant ou sans avoir suivi avec succès une procédure de qualification équivalente;
-
 d) utilise un titre donnant l’impression qu’il a réussi l’examen correspondant ou suivi avec succès une procédure de qualification équivalente.
 2 Les dispositions pénales de la loi fédérale contre la concurrence déloyale, du 19 décembre 1986, sont réservées.
 3 Dans les cas visés aux lettres a et b de l'alinéa 1, l’amende peut être remplacée par un avertissement en cas de faute légère. Le département peut le prononcer.
@@ -665,11 +667,15 @@ L sur la formation professionnelle
 01.01.2011
 27.05.2011
 04.10.2013
+15.02.2014
+27.08.2015
 
 01.01.2011
 01.01.2011
 27.09.2011
 01.01.2014
+15.02.2014
+01.09.2013
 
 Modifications :
 1. n.t. : annexe : 98/5a, 99/1b, 118/1
@@ -688,3 +694,5 @@ a. : 81/2, 81/3, 81/5 (d. : 81/4 >> 81/2)
 11. n.t. : rectification selon 7C/1, B 2 05 (71)
 12. n.t. : 86
 13. n.t. : 61/1b
+14. n.t. : rectification selon 7C/1, B 2 05 (60/5)
+15. n.t. : 71A
