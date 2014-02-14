@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2013-03-23"
-source: "https://www.lexfind.ch/tolv/171255/fr"
+version: "2014-02-15"
+source: "https://www.lexfind.ch/tolv/171256/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31020"
 format: "pdf"
 ---
@@ -51,9 +51,9 @@ c) les antennes paraboliques dont le diamètre n'excède pas 90 cm pour les inst
 les installations collectives;
 d) en cinquième zone, la création de jours inclinés en toiture d’une surface totale inférieure à 1 m2.(31)
 
-5 Dès que les conditions légales sont réunies, le département de l’urbanisme(52) (ci-après : département) est tenu de
+5 Dès que les conditions légales sont réunies, le département de l’aménagement, du logement et de l’énergie(57) (ci-
 
-délivrer l'autorisation de construire.(33)
+après : département) est tenu de délivrer l'autorisation de construire.(33)
 6 Aucun travail ne doit être entrepris avant que l’autorisation ait été délivrée. Si les travaux portent sur une démolition, ils ne
 peuvent commencer avant l’entrée en force de l’autorisation s’y rapportant.(33)
 
@@ -146,10 +146,11 @@ Caducité
 d’avis officielle.(24) En cas de recours, le délai est suspendu pendant la durée comprise entre cette publication et la fin de la
 procédure, y compris une éventuelle instance devant une juridiction fédérale.
 6 En cas de recours contre une autorisation de construire, la durée de validité des autres autorisations délivrées par le
+
 département en relation avec l’autorisation principale et nécessaires à la réalisation du projet, telles les autorisations de
 démolir ou de transformer, est prolongée jusqu’à l’échéance de validité reportée de l’autorisation de construire. Le présent
 alinéa s’applique par analogie aux autorisations énergétiques et aux autorisations d’abattage d’arbres délivrées par le
-département de l’intérieur, de la mobilité et de l’environnement(52) en relation avec une autorisation de construire.(30)
+département de l’environnement, des transports et de l’agriculture(57) en relation avec une autorisation de construire.(30)
 Prolongation
 
 7 Lorsque la demande en est présentée un mois au moins avant l’échéance du délai fixé à l’alinéa précédent, le département
@@ -227,8 +228,8 @@ Dossier de cadastration
 
 5 Pour les bâtiments neufs ou qui ont subi une transformation de leur surface ou de leur affectation, un dossier de
 
-cadastration doit être communiqué au service de la mensuration officielle du département de l’intérieur, de la mobilité et de
-l’environnement(52).
+cadastration doit être communiqué à l’office du registre foncier et de la mensuration officielle(57) du département de
+l’aménagement, du logement et de l’énergie(57).
 Art. 8 Visite des constructions, installations et dépôts
 1 Le département peut faire visiter en tout temps par ses agents ou ceux des départements intéressés les constructions, les
 installations et les dépôts en tout genre.
@@ -241,9 +242,9 @@ doit requérir l’assistance d’un officier de police ou du maire de la commun
 4 Les propriétaires ou leurs mandataires, les architectes et les entrepreneurs sont tenus de faciliter l’exercice de leur mandat
 aux agents chargés de l’application de la loi et de ses règlements et de répondre dans un délai convenable à toute demande
 de renseignements qui leur est adressée.
-
 Art. 9(7) Etats étrangers et organisations intergouvernementales
 1 Les requêtes déposées par des Etats étrangers ou des organisations intergouvernementales, au bénéfice d’un accord de
+
 siège, font l’objet d’une publication spéciale dans la Feuille d’avis officielle. L’avis mentionne que chacun peut consulter la
 partie non confidentielle du dossier au département pendant un délai de 30 jours à compter de la publication et lui
 transmettre ses observations par une déclaration écrite. L’autorisation est également publiée sous la forme d’un avis spécial.
@@ -594,10 +595,10 @@ dont la hauteur est définie à l’article 32.
 
 Art. 32 Dimensions du gabarit
 1 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut dépasser la moitié de la distance fixée
-entre alignements
 
+entre alignements augmentée de 1 m (H ≤ ½ D + 1).(56)
 2 La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l’article
-34 (H ≤ D).
+34 (H ≤ D + 1).(56)
 3 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 15 m en zone urbaine et 10 m en zone rurale;
 
 restent toutefois réservées les dispositions des articles 10 et 11 et celles des plans localisés de quartier au sens de la loi sur
@@ -622,9 +623,9 @@ d'inconvénient quant à la salubrité des habitations et à l'aspect des locali
 d'urbanisme et d'architecture, du 24 février 1961, est réservé.(36)
 Art. 34 Distances aux limites de propriétés
 1 Lorsqu’une construction n’est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite
-doit être au moins égale à la hauteur du gabarit (D ≥ H).
+doit être au moins égale à la hauteur du gabarit diminuée de 1 m (D ≥ H – 1).(56)
 2 Sous réserve des dispositions des articles 33, 42 et 43, la distance entre une construction et une limite de propriété ne
-peut en aucun cas être inférieure à 6 m (D ≥ 6).(7)
+peut en aucun cas être inférieure à 5 m (D ≥ 5).(56)
 3 Les alinéas 4 et 5 de l’article 21 sont applicables pour le surplus.
 
 Chapitre V Dispositions communes aux quatre premières zones de
@@ -636,14 +637,15 @@ Art. 35 Calcul du gabarit
 maximum et la hauteur de la ligne verticale du gabarit se mesure séparément pour chaque section, comme s’il s’agissait de
 constructions distinctes.
 Art. 36(3) Gabarit de toiture
-
 Les constructions peuvent être couvertes par une toiture comprenant un niveau habitable avec d’éventuels prolongements
 en galerie, qui doivent s’inscrire dans un gabarit limité par :
 a) une ligne horizontale de base partant du sommet du gabarit défini aux articles 19, 23, 27 et 32 et son
+
 prolongement en saillie de 1,50 m au maximum;(7)
 b) une ligne oblique nette formant un angle de 35° avec la ligne de base;
 
 c) une ligne horizontale de faîtage (brute) située à 4,80 m au maximum de la ligne de base.(7)
+
 Art. 37 Constructions d’angle
 1 Sous réserve des dispositions de l’article 10, les constructions d’angle ne peuvent avoir un gabarit différent du gabarit
 
@@ -713,9 +715,9 @@ registre foncier.
 Section 6 Vues droites
 Art. 47 Baies et vues droites
 Les pièces servant à l’habitation de jour ou de nuit, les cuisines et les locaux où l’on travaille en permanence doivent être
-
 pourvus de baies ouvrant directement sur l’extérieur et disposant d’un champ de vue libre dénommé vue droite.
 Art. 48 Calcul des vues droites
+
 1 La longueur des vues droites se calcule de la même manière que les distances entre constructions (art. 45).
 
 2 Elle est mesurée, pour chaque baie, perpendiculairement à la façade et sur une longueur de 4 m au moins. Le champ visuel
@@ -878,6 +880,7 @@ ramenée à 70 m2 si cette réduction ne nuit pas à l’esthétique de la const
 
 Art. 63 Calcul du gabarit
 1 La hauteur de la ligne verticale du gabarit se mesure, pour chaque construction, à partir du niveau moyen du sol adjacent.
+
 2 Sur les voies en pente, la façade d’une construction d’une longueur supérieure à 25 m est divisée en sections de 25 m au
 maximum et la hauteur de la ligne verticale du gabarit se mesure séparément pour chaque section, comme s’il s’agissait de
 constructions distinctes.
@@ -955,7 +958,6 @@ Art. 73 Calcul des vues droites
 d’une baie doit s’étendre en outre sur toute la hauteur et toute la largeur de cette baie.
 
 Section 5 Constructions sur cour
-
 Art. 74 Cours couvertes
 Il est interdit de couvrir les cours au-dessus des jours des pièces habitables.
 
@@ -1035,10 +1037,10 @@ Dérogations
 2 A cet effet, les bâtiments existants sont maintenus. Le département peut toutefois autoriser exceptionnellement leur
 
 reconstruction lorsqu’il s’agit de constructions qui ne méritent pas d’être protégées en raison de leur caractère ou d’un motif
-
 prépondérant d’intérêt général.
 3 Dans les quartiers de la Vieille-Ville, en cas de rénovation ou de transformation, les structures intérieures de même que les
 autres éléments dignes de protection doivent, en règle générale, être sauvegardés.
+
 4 Dans le secteur sud des anciennes fortifications, en cas de rénovation ou de transformation, les structures porteuses de
 même que les éléments particulièrement dignes de protection doivent, en règle générale, être sauvegardés.
 5 Dans tous les cas, l’architecture notamment le volume, l’échelle, les matériaux et la couleur des constructions doivent
@@ -1113,9 +1115,9 @@ Art. 93(36) Préavis
 l'aménagement initial du quartier, de la rue et des constructions au XIXe siècle et au début du XXe siècle.
 
 Section 2B(14) Secteur Rôtisserie-Pélisserie
-
 Art. 93A(14) Normes spéciales
 1 Dans le secteur Rôtisserie-Pélisserie, il ne peut être édifié qu’un ensemble de bâtiments comprenant des habitations, ainsi
+
 que des locaux à usage administratif et un garage collectif souterrain, dont les modalités d’exploitation sont fixées par le
 Conseil d’Etat.
 2 Les constructions doivent s’harmoniser avec celles de la zone protégée de la Vieille-Ville et du secteur sud des anciennes
@@ -1185,11 +1187,12 @@ conditions sont fixées par voie de règlement.(45)
 
 Art. 102 Vides d’étages
 1 Les vides d’étages (hauteur entre planchers et plafonds) ne peuvent être inférieurs à 2,80 m pour le rez-de-chaussée et
+
 2,50 m pour tous les autres étages éclairés au-dessous de la corniche. Dans l’étage éclairé au-dessus de la corniche, la
 hauteur peut être réduite à 2,30 m.
-
 2 Les locaux en rez-de-chaussée ne peuvent être utilisés pour l’habitation que si leur plancher est situé à 0,30 m au-dessus
 du niveau général du trottoir adjacent. Dans ce cas, le vide d’étage ne peut être inférieur à 2,50 m.
+
 3 En vue de maintenir les structures existantes, le département peut accorder des dérogations aux dispositions des alinéas
 précédents : demeurent réservées les conditions fixées par voie de règlement.
 Art. 103 Aménagements et assainissement des îlots
@@ -1272,6 +1275,7 @@ b) bâtiments offrant des places de travail;
 
 c) habitations collectives de logements subventionnées ou non.(49)
 3 Le règlement d'application détermine à partir de quel nombre de places de travail et de logements l'alinéa 2 s'applique ainsi
+
 que les mesures à prendre. Lors de son élaboration, le département consulte les milieux intéressés, notamment les
 associations actives depuis plus de 3 ans dans le secteur du handicap ou de la personne âgée.(49)
 
@@ -1349,9 +1353,9 @@ Au surplus, les dispositions de la loi sur l’énergie, du 18 septembre 1986, s
 [Art. 117, 118, 119](30)
 
 Titre IV Sécurité des constructions et installations
-
 Art. 120 Champ d’application
 Les dispositions du présent titre sont applicables à toutes les constructions, quelle que soit la date de leur établissement.
+
 Art. 121 Entretien des constructions
 1 Une construction, une installation et, d’une manière générale, toute chose doit remplir en tout temps les conditions de
 
@@ -1376,8 +1380,8 @@ Art. 122 Responsabilité des propriétaires
 Les propriétaires sont responsables, dans l’application de la présente loi et sous réserve des droits civils, de la sécurité et de
 la salubrité des constructions et installations.
 Art. 123 Eau de puits
-L’eau de puits ne peut être utilisée pour la consommation que si elle est reconnue potable par le département des affaires
-régionales, de l’économie et de la santé(46).
+L’eau de puits ne peut être utilisée pour la consommation que si elle est reconnue potable par le département de l’emploi,
+des affaires sociales et de la santé(57).
 Art. 124 Contrôle
 Le département compétent contrôle la propreté des réservoirs d’eau, la qualité de l’eau des puits et des fontaines alimentées
 par des sources.
@@ -1388,7 +1392,6 @@ Art. 125A(22) Ascenseurs et monte-charge
 1 Le règlement d’application édicte les dispositions relatives aux ascenseurs et monte-charge, plus particulièrement en ce qui
 concerne les prescriptions de sécurité.
 2 Les propriétaires d’ascenseurs et monte-charge existant au moment de l’entrée en vigueur du présent article sont tenus
-
 de faire adapter leurs installations aux prescriptions de sécurité édictées par le règlement d’application dans un délai d’une
 année à compter de l’entrée en vigueur de la présente loi. Si, du fait de la surcharge de travail des entreprises spécialisées, le
 propriétaire n’a pu procéder à l’adaptation prescrite dans le délai susmentionné, il doit, à cette même échéance, avoir passé
@@ -1428,9 +1431,9 @@ Art. 129 Nature des mesures
 Dans les limites des dispositions de l’article 130, le département peut ordonner, à l’égard des constructions, des installations
 ou d’autres choses les mesures suivantes :
 a) la suspension des travaux;
-
 b) l’évacuation;
 c) le retrait du permis d’occupation;
+
 d) l’interdiction d’utiliser ou d’exploiter;
 e) la remise en état, la réparation, la modification, la suppression ou la démolition.
 Art. 130 Cas d’application
@@ -1510,6 +1513,7 @@ fixe le montant et la durée selon la gravité de l’infraction.
 3 En cas de retard dans le paiement, la redevance est productive d’intérêts au taux de 5% l’an dès son exigibilité.
 
 Chapitre II Recouvrement des frais
+
 Art. 140 Frais des travaux d’office
 1 Les frais résultant de l’exécution des travaux d’office sont mis à la charge des intéressés par la notification d’un bordereau
 par le département. Ce bordereau peut être frappé d’un recours, conformément aux dispositions de la présente loi.
@@ -1579,8 +1583,8 @@ nombre important de personnes handicapées appartient, en outre, aux association
 personnes handicapées qui existent depuis 10 ans au moins, selon la liste établie par le Conseil fédéral en annexe de
 l’ordonnance fédérale sur l’élimination des inégalités frappant les personnes handicapées, du 19 novembre 2003.(49)
 Composition du Tribunal administratif de première instance(48)
-5 En cas de recours formé contre les décisions rendues en vertu de la présente loi et de la loi sur les démolitions,
 
+5 En cas de recours formé contre les décisions rendues en vertu de la présente loi et de la loi sur les démolitions,
 transformations et rénovations de maisons d’habitation, du 25 janvier 1996, le Tribunal administratif de première
 instance(48) siège dans la composition prévue à l’article 45, alinéa 3, de cette dernière loi.(49)
 
@@ -1596,9 +1600,9 @@ Art. 147(39) Publication des recours
 
 contre les autorisations délivrées par le département ou les refus.
 2 L'avis publié par le Tribunal administratif de première instance(48) mentionne que les tiers disposent d'un délai de 30 jours
+
 pour intervenir dans la procédure et que, s'ils s'abstiennent de cette démarche, ils n'auront plus la possibilité de recourir
 contre la décision du Tribunal administratif de première instance(48), ni de participer aux procédures ultérieures.
-
 Art. 148 Ouvrage d’utilité publique
 Le recours dirigé contre une autorisation définitive concernant un ouvrage déclaré d’utilité publique par le Grand Conseil n’a
 pas d’effet suspensif, à moins qu’il ne soit restitué sur requête du recourant.
@@ -2019,3 +2023,15 @@ n.t. : 59/1, 59/3a, 59/4, 61/2, 61/3, 69/1, 69/2
 25.01.2013
 
 23.03.2013
+
+56. n.t. : 32/1, 32/2, 34/1, 34/2
+
+29.11.2013
+
+01.02.2014
+
+57. n.t. : rectification selon 7C/1, B 2 05 (1/5, 4/6, 7/5, 123)
+
+15.02.2014
+
+15.02.2014
