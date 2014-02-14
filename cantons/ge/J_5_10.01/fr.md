@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 10.01"
 title: "Règlement d’exécution de la loi sur les allocations familiales"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/178177/fr"
+version: "2014-02-15"
+source: "https://www.lexfind.ch/tolv/178178/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31679"
 format: "pdf"
 ---
@@ -33,7 +33,7 @@ b) les augmentations prévues par l'article 8, alinéa 4, de la loi, pour le tro
 par l'article 22, alinéa 1, de la loi fédérale sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité, du 25 juin 1982, et qui sont domiciliées dans le canton.
 
 Chapitre II Allocations
-Art. 2 (5) Prestation d'allocation pour famille nombreuse – Art. 8, al. 5, de la loi
+Art. 2 (5) Prestation d'allocation pour famille nombreuse –Art. 8, al. 5, de la loi
 1 Le nombre d'enfants pris en considération pour l'octroi des suppléments prévus par l'article 8, alinéa 4, de la loi est celui des enfants donnant droit aux allocations pour un même
 ayant droit en application de l'article 3B, alinéa 1, de la loi.
 2 Sur requête, les suppléments sont également octroyés à l'ayant droit dès le troisième enfant pour lequel il peut faire valoir un droit aux allocations familiales au sens de l'article 4,
@@ -88,7 +88,7 @@ a) les statuts de la caisse;
 b) la liste de ses représentants;
 c) la liste contenant nom, prénom, raison sociale et adresse des employeurs et personnes exerçant une activité indépendante qu’elle regroupe;
 d) l’indication du nombre des salariés occupés par chaque employeur mentionné à la lettre c.
-2 Le département de la solidarité et de l’emploi (ci-après : département) statue par écrit dans les 3 mois dès la réception de la demande complète. (2)
+2 Le département de l’emploi, des affaires sociales et de la santé (10) (ci-après : département) statue par écrit dans les 3 mois dès la réception de la demande complète. (2)
 Art. 6 Procédure d'autorisation pour une caisse d'allocations familiales privée gérée par une caisse de compensation AVS – Art. 14, al. 2, de la loi
 1 Ces caisses doivent s'annoncer par écrit auprès du fonds cantonal de compensation des allocations familiales et joindre l'attestation de l'Office fédéral des assurances sociales
 autorisant la caisse de compensation concernée à gérer une caisse d'allocations familiales.
@@ -227,6 +227,7 @@ Entrée en vigueur
 14.11.2012
 21.11.2012
 06.11.2013
+15.02.2014
 
 01.01.2009
 11.11.2010
@@ -237,6 +238,7 @@ Entrée en vigueur
 01.01.2013
 01.01.2013
 01.01.2014
+15.02.2014
 
 Modifications :
 1. n. : 2/2, 2/3, 11A
@@ -248,3 +250,4 @@ Modifications :
 7. n.t. : 12/2
 8. n.t. : 12/1
 9. n.t. : 12/1
+10. n.t. : rectification selon 7C/1, B 2 05 (5/2)
