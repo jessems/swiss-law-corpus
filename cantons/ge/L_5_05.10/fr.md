@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05.10"
 title: "Règlement relatif aux places de stationnement sur fonds privés"
 lang: "fr"
-version: "2013-11-13"
-source: "https://www.lexfind.ch/tolv/179282/fr"
+version: "2014-02-15"
+source: "https://www.lexfind.ch/tolv/179283/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31793"
 format: "pdf"
 ---
@@ -57,11 +57,11 @@ de plancher réservée à la vente.
 7 Par cases clients, on entend les cases affectées aux clients des surfaces commerciales qui viennent en leur qualité de consommateurs,
 8 Par cases visiteurs, on entend les cases affectées aux personnes qui viennent en leur qualité de partenaire commercial lié aux activités développées sur place.
 Art. 3 Autorités compétentes
-1 Le Conseil d’Etat ou le département de l’urbanisme (2) est chargé d’appliquer le présent règlement.
+1 Le Conseil d’Etat ou le département de l’aménagement, du logement et de l’énergie (4) est chargé d’appliquer le présent règlement.
 2 Les modalités régissant l'aménagement de places de stationnement sur fonds privés sont fixées dans les plans d’affectation du sol spéciaux visés à l’article 13, alinéa 1, lettres a, b et
 c, de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987, et dans les autorisations de construire.
-3 Le département de l’urbanisme (2), en matière d’aménagement de places de stationnement sur fonds privés, ne peut délivrer une autorisation de construire qu'après consultation du
-département chargé de la mobilité.
+3 Le département de l’aménagement, du logement et de l’énergie (4), en matière d’aménagement de places de stationnement sur fonds privés, ne peut délivrer une autorisation de
+construire qu'après consultation du département chargé des transports (4).
 
 Chapitre II Dimensionnement des parcs de stationnement sur fonds privés
 Section 1 Ratios de stationnement
@@ -117,7 +117,7 @@ Secteur VII et reste du canton
 
 2 Concernant les logements d'utilité publique au sens de la loi pour les constructions de logements d'utilité publique, du 24 mai 2007, ou de la loi générale sur le logement et la
 protection des locataires, du 4 décembre 1977, les ratios indiqués à l'alinéa 1 peuvent en principe être diminués de 20% sous réserve que des analyses de mobilités soient effectuées,
-si le département chargé de la mobilité le juge nécessaire, pour justifier objectivement de la réduction du nombre de places de stationnement et s'assurer que les occupants futurs
+si le département chargé des transports(4) le juge nécessaire, pour justifier objectivement de la réduction du nombre de places de stationnement et s'assurer que les occupants futurs
 auront la possibilité d'avoir un taux de motorisation plus faible.
 3 Dans les secteurs III, IV et V, sous réserve des dispositions de l'alinéa 2, le nombre de places est au minimum de 1 place par logement, à l'exception des logements étudiants. Si le
 secteur en cause est régi par un plan localisé de quartier, le nombre de places de parc prévu par les autorisations de construire découlant de ce plan peut être adapté dans les limites
@@ -197,8 +197,7 @@ les besoins de stationnement maximums pour les employés et les visiteurs ou cli
 facteur de réduction figurant pour chacun des secteurs I à VII ci-dessous :
 Secteurs
 
-Offre de stationnement en % des valeurs de la
-norme VSS SN 640 281 du 1er février 2006
+Offre de stationnement en % des valeurs de la norme VSS SN 640 281 du 1 er février 2006
 
 Secteur I
 
@@ -296,7 +295,7 @@ b) par l’autorisation de construire.
 stationnement qui leur sont applicables conformément à ces mêmes dispositions.
 Art. 8 Dérogations
 1 L’autorité compétente pour délivrer l’autorisation de construire sollicitée ou adopter le projet de plan d’affectation du sol concerné peut accorder ou imposer, après consultation des
-services cantonaux compétents et de la direction générale de la mobilité, des dérogations quant au nombre de places à aménager.
+services cantonaux compétents et de la direction générale des transports(4), des dérogations quant au nombre de places à aménager.
 2 La dérogation se fonde :
 a) sur des exigences tirées de la protection de l’environnement, notamment en application des articles 11 et 12 de la loi sur la protection de l’environnement, du 2 octobre 1983,
 de la préservation du milieu naturel ou du patrimoine;
@@ -308,8 +307,8 @@ incendie engendrant un surcoût constructif avéré, soit 5% du prix plafond adm
 d) sur des engagements ou conventions particulières lorsque ceux-ci comportent des clauses permettant de justifier objectivement la réduction du nombre de places de
 stationnement et qui lient les usagers futurs et figurent au registre foncier;
 e) sur des améliorations notables en matière d’offre en transports publics en lien avec des plans directeurs de quartier ou des plans localisés de quartier importants;
-f) dans le cadre de l'exploitation de l'entreprise, sur des besoins nouveaux justifiés par un plan de mobilité d'entreprise et sur préavis des départements chargés de l'économie, de
-la mobilité et de l'environnement;
+f) dans le cadre de l'exploitation de l'entreprise, sur des besoins nouveaux justifiés par un plan de mobilité d'entreprise et sur préavis des départements chargés de l'économie,
+des transports(4) et de l'environnement;
 g) dans le cas de la création d’un ou de plusieurs appartements par le biais d’aménagement de combles ou de surélévation d’immeubles situés dans les secteurs I, II et III
 délimités selon la carte figurant en annexe au présent règlement. (1)
 
@@ -350,12 +349,15 @@ Entrée en vigueur
 18.11.2009
 03.09.2012
 06.11.2013
+15.02.2014
 
 26.11.2009
 03.09.2012
 13.11.2013
+15.02.2014
 
 Modifications :
 1. n. : 8/2g, 9/3
 2. n.t. : rectification selon 7C/1, B 2 05 (3/1, 3/3)
 3. n.t. : 6/2, 6/4, annexe
+4. n.t. : rectification selon 7C/1, B 2 05 (3/1, 3/3, 5/2, 8/1, 8/2f)
