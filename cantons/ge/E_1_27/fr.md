@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 27"
 title: "Loi sur le partenariat"
 lang: "fr"
-version: "2013-11-23"
-source: "https://www.lexfind.ch/tolv/174077/fr"
+version: "2014-02-15"
+source: "https://www.lexfind.ch/tolv/174079/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31299"
 format: "pdf"
 ---
@@ -46,9 +46,9 @@ jours à compter de la notification précitée à moins que la déclaration de r
 4 Le partenariat est dissous d’office si l’un des partenaires ou les deux s’engagent par un partenariat enregistré, avec effet au jour de l’enregistrement de celui-ci. (1)
 5 Le partenariat est également dissous d’office si l’un des partenaires ou les deux se marient, avec effet au jour du mariage. (1)
 Art. 5 Registre cantonal du partenariat (1)
-1 La direction cantonale de l’état civil tient un registre cantonal du partenariat. Les officiers ou collaborateurs d'état civil lui communiquent dans les 3 jours les déclarations
-d'enregistrement de partenariat et leur résiliation. Le registre est soumis à la législation sur la protection des données.(2)
-2 La direction cantonale de l’état civil radie d’office les partenariats qui ont pris fin en vertu d’un des motifs d’exclusion de l’article 3. (2)
+1 Le service de l’état civil (3) tient un registre cantonal du partenariat. Les officiers ou collaborateurs d'état civil lui communiquent dans les 3 jours les déclarations d'enregistrement de
+partenariat et leur résiliation. Le registre est soumis à la législation sur la protection des données. (2)
+2 Le service de l’état civil (3) radie d’office les partenariats qui ont pris fin en vertu d’un des motifs d’exclusion de l’article 3. (2)
 3 Le registre cantonal du partenariat n’est pas accessible au public. Seuls les services concernés de l’Etat ou des communes y ont accès.
 Art. 6 Audition du partenaire(1)
 1 Un partenaire ne peut être entendu qu’à titre de renseignement dans la procédure judiciaire dans le cadre de laquelle son partenaire est partie. Ils ou elles sont récusables comme
@@ -58,7 +58,7 @@ Art. 7 Droits des membres de la fonction publique (1)
 Les partenaires bénéficient des mêmes droits que les personnes mariées dans le cadre des dispositions applicables à la fonction publique, à l’exclusion des dispositions relatives aux
 caisses de retraite.
 Art. 8 Emoluments(1)
-Il est perçu un émolument entre 100 F et 200 F lors de la délivrance de certificat et lors de sa résiliation.
+Il est perçu un émolument entre 100 francs et 200 francs lors de la délivrance de certificat et lors de sa résiliation.
 Art. 9 Dispositions d’application (1)
 Le Conseil d’Etat édicte les mesures d’exécution et fixe le montant des émoluments.
 
@@ -83,10 +83,13 @@ Entrée en vigueur
 01.07.2008
 
 20.09.2013
+15.02.2014
 
 23.11.2013
+15.02.2014
 
 Modifications :
 1. n. : 1 (note), 2 (note), 3 (note), 4 (note), 4/4, 4/5, 5 (note), 6 (note), 7 (note), 8 (note), 9 (note);
 n.t. : 2/c
 2. n.t. : 1/1, 3/1, 4/1, 4/3, 5/1, 5/2
+3. n.t. : rectification selon 7C/1, B 2 05 (5/1, 5/2)
