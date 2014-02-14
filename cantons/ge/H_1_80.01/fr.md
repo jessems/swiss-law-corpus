@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 80.01"
 title: "Règlement sur la mobilité douce"
 lang: "fr"
-version: "2013-12-04"
-source: "https://www.lexfind.ch/tolv/180195/fr"
+version: "2014-02-15"
+source: "https://www.lexfind.ch/tolv/180196/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31939"
 format: "pdf"
 ---
@@ -24,9 +24,9 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorité compétente
-1 Le département de l’intérieur, de la mobilité et de l’environnement est l’autorité compétente chargée d’appliquer la loi (ci-après : département). La direction générale de la mobilité est
-chargée de la planification et de la mise en œuvre des mesures prévues dans le Plan directeur cantonal du réseau de mobilité douce (ci-après : plan directeur), tandis que la direction
-générale du génie civil est chargée du financement et de l’exécution des travaux, ceci selon leurs compétences respectives.
+1 Le département de l’environnement, des transports et de l’agriculture (1) est l’autorité compétente chargée d’appliquer la loi (ci-après : département). La direction générale des
+transports(1) est chargée de la planification et de la mise en œuvre des mesures prévues dans le Plan directeur cantonal du réseau de mobilité douce (ci-après : plan directeur), tandis
+que la direction générale du génie civil est chargée du financement et de l’exécution des travaux, ceci selon leurs compétences respectives.
 2 Les sollicitations des communes en vue d’un appui financier au sens de l’article 4, alinéa 2, ainsi que le suivi de celles-ci sont assurés par la direction générale du génie civil.
 Art. 2 Définitions
 1 Par mobilité douce, on entend tous les moyens de locomotion basés sur l’utilisation de la force musculaire. Les fauteuils roulants à propulsion électrique font également partie de cette
@@ -54,12 +54,12 @@ de la direction générale du génie civil.
 4 Un crédit cadre complémentaire est intégré, en fonction des possibilités financières de l'Etat, dans les plans financiers pluriannuels pour permettre la mise en œuvre des objectifs
 décrits à l'article 3, alinéa 2, du présent règlement.
 Art. 5 Organisation
-1 Un comité de pilotage « mobilité douce » est créé. Il est présidé par le directeur général de la mobilité et est composé des représentants de la direction générale de la mobilité, de la
-direction générale du génie civil, de la direction générale de la nature et du paysage et de l'office de l’urbanisme.
+1 Un comité de pilotage « mobilité douce » est créé. Il est présidé par le directeur général des transports (1) et est composé des représentants de la direction générale des transports (1),
+de la direction générale du génie civil, de la direction générale de la nature et du paysage et de l'office de l’urbanisme.
 2 Le comité de pilotage a pour mission de surveiller l’élaboration, la mise en œuvre et l’évaluation du plan directeur et du plan d’actions, et d’en assurer la coordination avec les autres
 instruments de planification cantonale.
-3 Un coordinateur « mobilité douce », rattaché à la direction générale de la mobilité, est désigné. Il a pour mission d’élaborer le plan directeur ainsi que son plan d’actions et de piloter
-les projets permettant la mise en œuvre des mesures y figurant et d’en assurer un suivi régulier.
+3 Un coordinateur « mobilité douce », rattaché à la direction générale des transports (1), est désigné. Il a pour mission d’élaborer le plan directeur ainsi que son plan d’actions et de
+piloter les projets permettant la mise en œuvre des mesures y figurant et d’en assurer un suivi régulier.
 Art. 6 Consultation
 1 L’établissement du plan directeur et de son plan d’actions se base sur un processus de participation et de consultation large.
 2 Le coordinateur « mobilité douce » peut s’appuyer sur des structures de consultation existantes, telles que la commission des pistes cyclables telle que visée aux articles 7 et suivants
@@ -68,7 +68,7 @@ et le Conseil des déplacements.
 Chapitre II Commission des pistes cyclables
 Art. 7 Constitution et composition
 1 Il est institué, sous la désignation de « commission des pistes cyclables » (ci-après : la commission), une commission composée de deux représentants du département, d’un
-représentant du département de la sécurité et des associations PRO VELO Suisse et Touring Club Suisse.
+représentant du département de la sécurité et de l’économie(1) et des associations PRO VELO Suisse et Touring Club Suisse.
 2 La commission est présidée par le directeur de la voirie cantonale qui fixe les séances d’entente avec les membres. La tenue des procès-verbaux des séances est assurée par la
 voirie cantonale.
 Art. 8 Rôle
@@ -97,10 +97,17 @@ H 1 80.01
 
 R sur la mobilité douce
 
-Modification : néant
-
 Date d'adoption
-27.11.2013
 
 Entrée en vigueur
+
+27.11.2013
+
 04.12.2013
+
+15.02.2014
+
+15.02.2014
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (1/1, 5/1, 5/3, 7/1) 1.
