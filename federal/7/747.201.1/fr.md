@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/337_337_337"
 title: "Ordonnance du 8 novembre 1978 sur la navigation dans les eaux suisses (Ordonnance sur la navigation intérieure, ONI)"
 short: "ONI"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/337_337_337/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1979-337_337_337-20130101-fr-pdf-a.pdf"
+version: "2014-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/337_337_337/20140215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1979-337_337_337-20140215-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,13 @@ sur la navigation dans les eaux suisses
 747.201.1
 
 (Ordonnance sur la navigation intérieure, ONI)1
-du 8 novembre 1978 (Etat le 1er janvier 2013)
+du 8 novembre 1978 (Etat le 15 février 2016)
 
 Le Conseil fédéral suisse,
-vu l’art. 56 de la loi fédérale du 3 octobre 1975 sur la navigation intérieure2,
-et en application de la loi fédérale du 6 octobre 1995 sur les entraves techniques au
-commerce (LETC)3,4
+vu l’art. 24b, al. 5 et 6, et l’art. 56 de la loi fédérale du 3 octobre 1975
+sur la navigation intérieure (LNI)2,
+et en application de la loi fédérale du 6 octobre 1995 sur les entraves techniques
+au commerce3,4
 arrête:
 
 1
@@ -54,8 +55,6 @@ propulsion mécanique;
 3. le terme «convoi remorqué» désigne une composition formée de
 bateaux non propulsés, remorquée par un bateau à moteur au moins. Les
 compositions formées uniquement de bateaux de plaisance, de bateaux
-de sport ou de bateaux de plaisance et de bateaux de sport ne sont pas
-considérées comme convois remorqués;
 
 RO 1979 337
 1
@@ -66,8 +65,8 @@ RS 747.201
 3
 RS 946.51
 4
-2e phrase introduite par le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
-(RO 2001 1089).
+Nouvelle teneur selon le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014
+(RO 2014 261).
 5
 Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
 (RO 2007 2275).
@@ -76,10 +75,28 @@ Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er 
 
 747.201.1
 
+4.
+5.
+6.
+7.
+8.
+9.
+
+10.
+11.
+12.
+13.
+14.
+15.
+
+6
+
+2
+
 Navigation
 
-4.
-
+de sport ou de bateaux de plaisance et de bateaux de sport ne sont pas
+considérées comme convois remorqués;
 le terme «convoi poussé» désigne une composition formée de bateaux
 non propulsés réunis en un ensemble rigide, poussée par un bateau à
 moteur au moins;
@@ -110,36 +127,21 @@ le terme «bateau de sport» désigne un bateau soumis au champ
 d’application de la directive 94/25/CE du Parlement européen et du
 Conseil du 16 juin 1994 concernant le rapprochement des dispositions
 législatives, réglementaires et administratives des Etats membres relatives aux bateaux de sport (directive CE)6;
-le terme «kitesurf» désigne un bateau qui est tiré par des engins volants
-(cerfs-volants, parachutes ascensionnels et engins similaires, non motorisés);
-
-5.
-6.
-7.
-8.
-9.
-
-10.
-11.
-12.
-13.
-14.
-15.
-
-16.
-
-6
-
-2
 
 JO L 164 du 30.6.1994, p. 15; modifié par la directive 2003/44/CE du Parlement
-européen et du Conseil du 16 juin 2003 (JO L 214 du 26.8.2003, p. 18). Le texte de la directive peut être obtenu auprès de l’OSEC, Stampfenbachstr. 85, 8021 Zurich,
-(www.osec.ch); il peut aussi être consulté sur le site Internet de la banque de données officielle de l’UE (www.eur-lex.europa.eu).
+européen et du Conseil du 16 juin 2003 (JO L 214 du 26.8.2003, p. 18). Le texte de la
+directive peut être obtenu auprès de l’OSEC, Stampfenbachstr. 85, 8021 Zurich,
+(www.osec.ch); il peut aussi être consulté sur le site Internet de la banque de données
+officielle de l’UE (www.eur-lex.europa.eu).
 
-Navigation intérieure. O
+O sur la navigation intérieure
 
 747.201.1
 
+16.7 le terme «kitesurf» désigne un bateau à voile avec une coque fermée,
+tiré par des engins volants non motorisés (cerfs-volants, voiles et engins
+similaires). Les engins volants sont reliés par un système de cordes à la
+personne qui se trouve sur le kitesurf;
 17. le terme «bateau d’habitation» désigne un bateau qui est équipé pour
 vivre en permanence à son bord, qui est habité et qui reste au même
 endroit durant plus de deux mois civils consécutifs ou qui retourne régulièrement au même lieu d’amarrage durant cet intervalle;
@@ -152,11 +154,10 @@ sont considérés comme des bateaux de plaisance au sens de la présente
 ordonnance (autres termes ayant la même signification: scooters aquatiques et jet-bikes);
 19. le terme «bateau de location» désigne un bateau que le propriétaire prête à des tiers pour une durée déterminée et, contre rémunération, à des
 personnes conduisant elles-mêmes;
-20. le terme «engin de plage» désigne un engin destiné à la baignade ou à la
-natation, formé d’une chambre à air ou de chambres à air reliées et d’un
-matériau sans porteurs et non renforcé. Les matelas pneumatiques, les
-bouées et autres sont considérés comme des engins de plages au sens de
-la présente ordonnance;
+20.8 le terme «engin de plage» désigne un article de délassement flottant,
+formé d’un compartiment à air d’un seul tenant et d’un matériau sans
+porteurs et non renforcé, destiné à la baignade. Les matelas pneumatiques, les bouées et autres sont considérés comme des engins de plage au
+sens de la présente ordonnance,
 21. le terme «bateau à pagaie» désigne un bateau mû par la force humaine
 au moyen d’une ou de plusieurs pagaies simples ou doubles. Sont
 notamment considérés comme bateaux à pagaies les canoës, les kayaks,
@@ -166,22 +167,23 @@ b.
 
 7
 8
+9
+10
 
 Définitions techniques spécifiques aux bateaux:
 1. le terme «élément de construction» désigne une partie d’un bateau de
 sport, telle qu’elle est mentionnée à l’annexe II de la directive CE;
 2. le terme «longueur» désigne:
 – pour les bateaux de sport au sens de la let. a, ch. 15, la longueur de
-la coque LH conformément à la norme SN EN ISO 86667,
-– 8 pour les autres bateaux, la longueur de la coque (LH) y compris
+la coque LH conformément à la norme SN EN ISO 86669,
+– 10 pour les autres bateaux, la longueur de la coque (LH) y compris
 tous les éléments structurels ou intégrés. Font partie de la longueur
 tous les éléments habituellement fixés sur le bateau, même s’ils
-dépassent la poupe. Les moteurs hors-bord, les transmissions Z et
-les éléments de construction qui peuvent être démontés sans être
-détruits ou sans employer d’outils ne sont pas pris en compte dans
-le calcul de la longueur. Lorsqu’un bateau a plusieurs coques, c’est
-la plus grande des coques mesurées qui est déterminante;
 
+Nouvelle teneur selon le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014
+(RO 2014 261).
+Nouvelle teneur selon le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014
+(RO 2014 261).
 La norme SN EN ISO 8666 peut être obtenue auprès de l’Association suisse de
 normalisation, Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
 Nouvelle teneur selon le ch. I de l’O du 18 juin 2008, en vigueur depuis le 1er janv. 2009
@@ -193,11 +195,14 @@ Nouvelle teneur selon le ch. I de l’O du 18 juin 2008, en vigueur depuis le 1e
 
 Navigation
 
-3.
-
-le terme «largeur» désigne:
+dépassent la poupe. Les moteurs hors-bord, les transmissions Z et
+les éléments de construction qui peuvent être démontés sans être
+détruits ou sans employer d’outils ne sont pas pris en compte dans
+le calcul de la longueur. Lorsqu’un bateau a plusieurs coques, c’est
+la plus grande des coques mesurées qui est déterminante;
+3. le terme «largeur» désigne:
 – pour les bateaux de sport ayant une seule coque, la largeur BH de
-celle-ci conformément à la norme SN EN ISO 86669. En dérogation à la norme, pour les bateaux ayant plusieurs coques, il
+celle-ci conformément à la norme SN EN ISO 866611. En dérogation à la norme, pour les bateaux ayant plusieurs coques, il
 convient de mesurer la largeur sur toutes les coques,
 – pour les autres bateaux, la largeur maximale de la coque (Bmax) y
 compris tous les éléments structurels ou intégrés du bateau. Les
@@ -212,30 +217,23 @@ du soleil;
 du soleil;
 8. le terme «puissance propulsive» correspond à la puissance nominale
 visée au ch. 2.10 de l’ordonnance du 13 décembre 1993 sur les prescriptions relatives aux gaz d’échappement des moteurs de bateaux dans les
-eaux suisses (OEMB)10;
-11
+eaux suisses (OEMB)12;
+13
 9. le terme «étanche» désigne des éléments de construction, des dispositifs
 ou des secteurs d’un bateau qui sont aménagés de manière à empêcher
 la pénétration de l’eau;
-10.12 le terme «étanche aux éclaboussures et aux intempéries» désigne les
+10.14 le terme «étanche aux éclaboussures et aux intempéries» désigne les
 éléments de construction, les dispositifs ou les secteurs d’un bateau qui
 dans les conditions habituelles ne laissent pénétrer qu’une quantité
-d’eau insignifiante.
-c.
-
-9
-10
+d’eau insignifiante;
+11.15le terme «appareil Satnav» désigne un appareil de navigation par satellite; il inclut les appareils fonctionnant avec les systèmes de positionnement par satellite GPS, GLONASS et Galileo.
 11
 12
+13
+14
+15
 
 4
-
-Tableaux et signaux nautiques:
-1. le terme «feu scintillant» désigne un feu rythmé à 40 apparitions régulières de lumière par minute au moins;
-2. le terme «feu à éclats» désigne un feu rythmé à 20 apparitions régulières
-de lumière par minute au maximum;
-3. le terme «feu à éclats groupés» désigne un feu qui, 20 fois par minute
-au maximum, apparaît suivant un rythme déterminé.
 
 La norme SN EN ISO 8666 peut être obtenue auprès de l’Association suisse de
 normalisation, Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
@@ -244,20 +242,35 @@ Introduit par le ch. I de l’O du 18 juin 2008, en vigueur depuis le 1er janv. 
 (RO 2008 3221).
 Introduit par le ch. I de l’O du 18 juin 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 3221).
+Introduit par le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014
+(RO 2014 261).
 
-Navigation intérieure. O
-
-d.
+O sur la navigation intérieure
 
 747.201.1
+
+c.
+
+Tableaux et signaux nautiques:
+1. le terme «feu scintillant» désigne un feu rythmé à 40 apparitions régulières de lumière par minute au moins;
+2. le terme «feu à éclats» désigne un feu rythmé à 20 apparitions régulières
+de lumière par minute au maximum;
+3. le terme «feu à éclats groupés» désigne un feu qui, 20 fois par minute
+au maximum, apparaît suivant un rythme déterminé.
+
+d.
 
 Définitions générales:
 1. le terme «mise sur le marché» désigne le transfert ou la cession d’un
 bateau de sport neuf ou usagé, à titre onéreux ou gratuit, en vue de sa
 commercialisation ou de son usage en Suisse;
-2. le terme «transport à titre professionnel» désigne un transport de personnes ou de marchandises remplissant les conditions visées à l’art. 3 de
-l’ordonnance du 25 novembre 1998 sur les concessions pour le transport
-des voyageurs (OCTV)13.
+2.16 le terme «transport professionnel» désigne un transport de personnes ou
+de marchandises qui remplit par analogie les conditions du transport
+professionnel conformément à l’art. 2, al. 1, let. b, de la loi du 20 mars
+2009 sur le transport de voyageurs17 et à ses dispositions d’exécution;
+3.18 le terme «navigation au radar» désigne une course par temps bouché
+lors de laquelle la vitesse du bateau est plus élevée que ce que permettent les conditions de visibilité et lors de laquelle le radar est utilisé pour
+conduire le véhicule.
 
 2
 21
@@ -286,16 +299,29 @@ ordonnance.
 
 donnés par le conducteur dans l’intérêt de la sécurité de la navigation et de l’ordre à
 bord.
+
+16
+17
+18
+
+Nouvelle teneur selon le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014
+(RO 2014 261).
+RS 745.1
+Introduit par le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014
+(RO 2014 261).
+
+5
+
+747.201.1
 Art. 5
+
+Navigation
 
 Devoir général de vigilance
 
 Le conducteur s’assure que la navigation sur le plan d’eau est possible sans danger.
 Il adapte la route aux conditions locales et prend toutes les mesures de précaution
 que commande le devoir de vigilance, en vue notamment d’éviter
-
-13
-
 a.
 
 de mettre en danger ou d’incommoder des personnes;
@@ -314,16 +340,7 @@ d.
 
 de polluer l’eau ou d’altérer d’une autre manière ses propriétés.
 
-[RO 1999 721, 2000 2103 annexe ch. II 5, 2005 1167 annexe ch. II 5, 2008 3547.
-RO 2009 6027 art. 82 ch. 1]. Voir actuellement l’O du 4 nov. 2009 sur le transport de
-voyageurs (RS 745.11).
-
-5
-
-747.201.1
 Art. 6
-
-Navigation
 
 Conduite en cas de circonstances particulières
 
@@ -362,7 +379,14 @@ destination les signaux de la voie navigable, ou de s’y amarrer.
 2 Celui qui endommage un signal de la voie navigable doit en aviser sans délai la
 
 police.
+
+6
+
+O sur la navigation intérieure
+
 Art. 10
+
+747.201.1
 
 Protection des eaux
 
@@ -379,19 +403,8 @@ lubrifiant en quantité appréciable ou d’autres substances dangereuses pour l
 tenu d’aviser la police.
 4 Pour les moteurs utilisant un mélange de carburant et de lubrifiant, l’huile doit être
 
-biodégradable.14
-14
-
-6
-
-Introduit par le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
-
-Navigation intérieure. O
-
+biodégradable.19
 Art. 11
-
-747.201.1
 
 Protection contre les nuisances
 
@@ -426,7 +439,18 @@ Lorsqu’un bateau est échoué ou coulé et qu’il en résulte un danger pour 
 la navigation, les signaux prévus aux art. 26 et 29 doivent être montrés et les mesures
 propres à écarter le danger, prises immédiatement. S’il n’est pas possible de le faire,
 la police sera avisée sans délai.
+
+19
+
+Introduit par le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
+
+7
+
+747.201.1
 Art. 14
+
+Navigation
 
 Ordres des autorités
 
@@ -446,23 +470,17 @@ Contrôle
 Les conducteurs et les surveillants d’établissements flottants doivent prêter l’appui
 nécessaire aux autorités de surveillance compétentes.
 
-7
-
-747.201.1
-
-Navigation
-
 22
 
 Signes distinctifs des bateaux
 
 Art. 16
 
-Signes distinctifs15
+Signes distinctifs20
 
 1 Les bateaux qui sont mis en service ou qui stationnent sur un plan d’eau ou au des-
 
-sus de celui-ci doivent être pourvus de signes distinctifs attribués par l’autorité compétente, conformément à l’annexe 1.16
+sus de celui-ci doivent être pourvus de signes distinctifs attribués par l’autorité compétente, conformément à l’annexe 1.21
 2 Ne sont pas soumis à cette disposition:
 
 a.
@@ -473,42 +491,20 @@ b.
 
 les bateaux dont la longueur est inférieure à 2,50 m;
 
-c.17
-
-les engins de plage et autres bateaux semblables;
-
-d.18 les bateaux à pagaie, les bateaux de compétition à l’aviron, les planches à
-voile et les kitesurfs.19
+c.22 les engins de plage et autres bateaux semblables;
+d.23 les bateaux à pagaie, les bateaux de compétition à l’aviron, les planches à
+voile et les kitesurfs.24
 3 Les bateaux visés à l’al. 2, let. a, portent un nom qui peut se composer de lettres et
 
 de chiffres. Ceux qui sont mentionnés aux let. b à d portent à un endroit bien visible
-le nom et l’adresse du propriétaire ou du détenteur.20
-Art. 17
+le nom et l’adresse du propriétaire ou du détenteur.25
 
-Application des signes distinctifs
-
-1 Les signes distinctifs sont appliqués sur chaque bord du bateau, à un endroit bien
-
-visible, en caractères latins et chiffres arabes résistant aux intempéries. Le canton
-peut en outre prévoir un symbole nautique ou des armoiries. Pour les bateaux ayant
-un permis de navigation collectif, il suffit de mettre les signes distinctifs à un endroit
-bien visible.21
-2 Les caractères et les chiffres doivent avoir au moins 8 cm de haut pour les bateaux
-
-d’une longueur ne dépassant pas 15 m, au moins 20 cm pour les autres bateaux. Leur
-largeur et l’épaisseur des traits seront adaptées à la hauteur. Les caractères et chiffres
-doivent être clairs sur fond foncé ou foncés sur fond clair et bien lisibles.
-3 L’autorité compétente peut prescrire l’utilisation de plaques de contrôle selon l’an-
-
-nexe 1.
-
-15
-16
-17
-18
-19
 20
 21
+22
+23
+24
+25
 
 8
 
@@ -524,60 +520,66 @@ Nouvelle teneur selon le ch. I de l’O du 8 avril 1998, en vigueur depuis le 15
 (RO 1998 1476).
 Introduit par le ch. I de l’O du 8 avril 1998, en vigueur depuis le 15 mai 1998
 (RO 1998 1476).
-Nouvelle teneur selon le ch. I de l’O du 8 avril 1998, en vigueur depuis le 15 mai 1998
-(RO 1998 1476).
 
-Navigation intérieure. O
+O sur la navigation intérieure
+
+Art. 17
+
+747.201.1
+
+Application des signes distinctifs
+
+1 Les signes distinctifs sont appliqués sur chaque bord du bateau, à un endroit bien
+
+visible, en caractères latins et chiffres arabes résistant aux intempéries. Le canton
+peut en outre prévoir un symbole nautique ou des armoiries. Pour les bateaux ayant
+un permis de navigation collectif, il suffit de mettre les signes distinctifs à un endroit
+bien visible.26
+2 Les caractères et les chiffres doivent avoir au moins 8 cm de haut pour les bateaux
+
+d’une longueur ne dépassant pas 15 m, au moins 20 cm pour les autres bateaux. Leur
+largeur et l’épaisseur des traits seront adaptées à la hauteur. Les caractères et chiffres
+doivent être clairs sur fond foncé ou foncés sur fond clair et bien lisibles.
+3 L’autorité compétente peut prescrire l’utilisation de plaques de contrôle selon l’an-
+
+nexe 1.
 
 23
 
 Signalisation des bateaux
 
-Art. 1822
+Art. 1827
 
 Généralités
-
-747.201.1
 
 Les bateaux portent, de nuit et par temps bouché (brouillard, rafales de neige, etc.)
 les feux prescrits, de jour, les panneaux, pavillons et ballons prescrits. Les signaux
 sont reproduits à l’annexe 2.
-Art. 18a23
+Art. 18a28
 
 Genres de feux
 
 1 Les feux de mât doivent émettre une lumière blanche visible de l’avant sur un arc
 
-d’horizon de 225°, soit 112° 30’ sur chaque bord.24
-1bis Ils
-
-doivent être placés dans l’axe longitudinal du bateau. L’écart du point
-d’intersection de la ligne reliant les feux de mât aux feux de côté et de l’axe longitudinal doit être de 0,5 m au moins.25
+d’horizon de 225°, soit 112° 30’ sur chaque bord.29
+1bis Ils doivent être placés dans l’axe longitudinal du bateau. L’écart du point
+d’intersection de la ligne reliant les feux de mât aux feux de côté et de l’axe longitudinal doit être de 0,5 m au moins.30
 2 Deux feux de côté seront placés sur le bateau, un vert à tribord et un rouge à
 
 bâbord, cela à la même hauteur au-dessus de la ligne de flottaison. Chacun sera
 visible de l’avant, sur le bord correspondant, sur un arc d’horizon de 112° 30. Sur les
 bateaux de plaisance et les bateaux de sport, au lieu des feux de côté séparés, on peut
 utiliser un feu bicolore à la proue, mais il doit être placé dans la partie avant du
-bateau, sur l’axe longitudinal central.26
-3 Les feux de poupe doivent émettre une lumière blanche visible de l’arrière sur un
-
-arc d’horizon de 135°, soit 67° 30’ de chaque bord.27
-3bis Ils doivent être placés dans l’axe longitudinal du bateau. Sur les bateaux de sport
-et de plaisance, ils peuvent être déplacés latéralement par rapport à cet axe s’il n’est
-pas possible de les y installer. L’écart par rapport à l’axe longitudinal doit être aussi
-faible que possible. Il ne doit pas dépasser 50 % de la moitié de la largeur du bateau
-(BH).28
-4 Les feux visibles de tous les côtés le seront sur un arc d’horizon de 360°.
-
-22
-23
-24
-25
+bateau, sur l’axe longitudinal central.31
 26
 27
 28
+29
+30
+31
 
+Nouvelle teneur selon le ch. I de l’O du 8 avril 1998, en vigueur depuis le 15 mai 1998
+(RO 1998 1476).
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
 (RO 1992 219).
 Introduit par le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
@@ -588,23 +590,31 @@ Introduit par le ch. I de l’O du 2 mai 2007 (RO 2007 2275). Nouvelle teneur se
 ch. I de l’O du 18 juin 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 3221).
 Nouvelle teneur selon le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
 (RO 2001 1089).
-Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 2275).
-Introduit par le ch. I de l’O du 2 mai 2007 (RO 2007 2275). Nouvelle teneur selon le
-ch. I de l’O du 18 juin 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 3221).
 
 9
 
 747.201.1
-Art. 19
 
 Navigation
+
+3 Les feux de poupe doivent émettre une lumière blanche visible de l’arrière sur un
+
+arc d’horizon de 135°, soit 67° 30’ de chaque bord.32
+3bis Ils doivent être placés dans l’axe longitudinal du bateau. Sur les bateaux de sport
+
+et de plaisance, ils peuvent être déplacés latéralement par rapport à cet axe s’il n’est
+pas possible de les y installer. L’écart par rapport à l’axe longitudinal doit être aussi
+faible que possible. Il ne doit pas dépasser 50 % de la moitié de la largeur du bateau
+(BH).33
+4 Les feux visibles de tous les côtés le seront sur un arc d’horizon de 360°.
+
+Art. 19
 
 Feux
 
 1 Les feux prescrits seront placés de manière bien visible et n’éblouiront pas le con-
 
-ducteur. Sauf disposition contraire, ils doivent émettre une lumière uniforme et continue.29
+ducteur. Sauf disposition contraire, ils doivent émettre une lumière uniforme et continue.34
 2 Par nuit sombre et air limpide, la portée sera d’au moins:
 Genre du feu
 
@@ -636,11 +646,11 @@ Intensité en candelas
 10,0
 4,1
 1,4
-0,7.30
+0,7.35
 
 4 Pour les bateaux de plaisance et les bateaux de sport, il suffit que les feux soient
 
-alimentés par une source de courant de 5 watts.31
+alimentés par une source de courant de 5 watts.36
 Art. 20
 
 Panneaux, pavillons et ballons
@@ -648,6 +658,29 @@ Panneaux, pavillons et ballons
 1 Les panneaux, pavillons et ballons prescrits sont placés de manière à être bien
 
 visibles. Leurs couleurs doivent être aisément reconnaissables. Les panneaux et
+32
+33
+34
+35
+36
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 2275).
+Introduit par le ch. I de l’O du 2 mai 2007 (RO 2007 2275). Nouvelle teneur selon le
+ch. I de l’O du 18 juin 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 3221).
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
+Introduit par le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
+Introduit par le ch. I de l’O du 11 sept. 1991 (RO 1992 219). Nouvelle teneur selon le ch. I
+de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001 (RO 2001 1089).
+
+O sur la navigation intérieure
+
+747.201.1
+
 pavillons auront une hauteur et une largeur d’au moins 60 cm. Les ballons doivent
 avoir un diamètre d’au moins 30 cm.
 2 Les
@@ -664,25 +697,7 @@ utiliser dans des conditions autres que celles prescrites ou admises.
 2 L’Office fédéral des transports peut autoriser dans des buts déterminés d’autres
 
 signaux visuels.
-
-29
-30
-31
-
-10
-
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
-Introduit par le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
-Introduit par le ch. I de l’O du 11 sept. 1991 (RO 1992 219). Nouvelle teneur selon le ch. I
-de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001 (RO 2001 1089).
-
-Navigation intérieure. O
-
 Art. 22
-
-747.201.1
 
 Feux de secours
 
@@ -708,7 +723,7 @@ b.
 qui produisent un éblouissement et mettent en danger ou gênent la navigation
 ou la circulation à terre.
 
-Art. 2432
+Art. 2437
 
 Bateaux motorisés
 
@@ -729,6 +744,9 @@ un feu de poupe ordinaire.
 2 Pour les bateaux de plaisance, les bateaux de sport et les bateaux de pêche profes-
 
 sionnelle, les feux suivants sont également autorisés:
+
+37
+
 a.
 
 des feux ordinaires au lieu de feux clairs;
@@ -737,7 +755,16 @@ b.
 
 un feu blanc visible de tous les côtés, placé dans l’axe longitudinal central du
 bateau, au lieu des feux de mât et de poupe. Le feu peut aussi être placé sur
-la partie arrière du bateau.33
+la partie arrière du bateau.38
+
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
+
+11
+
+747.201.1
+
+Navigation
 
 3 De nuit, les bateaux à voile naviguant à moteur portent:
 
@@ -756,27 +783,14 @@ du mât.
 4 Lorsque la puissance propulsive n’excède pas 6 kW, un feu blanc visible de tous
 les côtés suffit dans tous les cas.
 
-32
-33
-
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
-Nouvelle teneur selon le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
-(RO 2001 1089).
-
-11
-
-747.201.1
-Art. 2534
-
-Navigation
+Art. 2539
 
 Bateaux non motorisés
 
 1 De nuit, en cours de route, les bateaux non motorisés portent un feu ordinaire blanc
 
 visible de tous les côtés. Sur les bateaux à rames, ce dernier peut aussi prendre la
-forme d’un feu à éclats (art. 2, let. c, ch. 2).35
+forme d’un feu à éclats (art. 2, let. c, ch. 2).40
 2 Pour les bateaux à voile ne naviguant qu’à la voile, les feux suivants sont aussi
 
 autorisés:
@@ -796,7 +810,7 @@ Bateaux en stationnement
 1 De nuit, les bateaux en stationnement, à l’exception de ceux qui sont amarrés à la
 
 rive ou sur un lieu de stationnement autorisé officiellement, portent un feu ordinaire
-blanc, visible de tous les côtés.36
+blanc, visible de tous les côtés.41
 2 Lorsque la sécurité de la navigation l’exige, les engins flottants doivent être éclairés
 
 de telle manière que leurs contours soient reconnaissables.
@@ -805,29 +819,18 @@ Art. 27
 Bateaux en service régulier
 
 Les bateaux en service régulier portent:
-a.37 de nuit, outre les feux prescrits à l’art. 24, al. 1, un feu clair vert, visible de
+a.42 de nuit, outre les feux prescrits à l’art. 24, al. 1, un feu clair vert, visible de
 tous les côtés, placé autant que possible 1 m plus haut que le feu de mât;
-b.
-Art. 28
-
-de jour, un ballon vert.
-Protection contre les remous
-
-Les bateaux affectés à des tâches spéciales (mesures, recherches hydrologiques et
-actions de sauvetage) qui doivent être protégés contre les remous peuvent porter,
-avec l’accord de l’autorité compétente:
-a.38 de nuit, outre les feux prescrits, un feu ordinaire rouge, visible de tous les
-côtés, et un feu ordinaire blanc, visible de tous les côtés et placé environ 1 m
-au-dessous du premier;
-
-34
-35
-36
-37
 38
+39
+40
+41
+42
 
 12
 
+Nouvelle teneur selon le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
+(RO 2001 1089).
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
 (RO 1992 219).
 Nouvelle teneur selon le ch. I de l’O du 18 juin 2008, en vigueur depuis le 1er janv. 2009
@@ -836,16 +839,26 @@ Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1
 (RO 1992 219).
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
 (RO 1992 219).
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
 
-Navigation intérieure. O
+O sur la navigation intérieure
 
+b.
+Art. 28
+
+747.201.1
+
+de jour, un ballon vert.
+Protection contre les remous
+
+Les bateaux affectés à des tâches spéciales (mesures, recherches hydrologiques et
+actions de sauvetage) qui doivent être protégés contre les remous peuvent porter,
+avec l’accord de l’autorité compétente:
+a.43 de nuit, outre les feux prescrits, un feu ordinaire rouge, visible de tous les
+côtés, et un feu ordinaire blanc, visible de tous les côtés et placé environ 1 m
+au-dessous du premier;
 b.
 
 Art. 29
-
-747.201.1
 
 de jour, un pavillon dont la moitié supérieure est rouge, la moitié inférieure
 blanche. Ce pavillon peut être remplacé par deux pavillons superposés, le
@@ -854,7 +867,7 @@ Ancrages dangereux
 
 1 Les bateaux dont les ancrages peuvent mettre en danger la navigation portent:
 
-a.39 de nuit, deux feux ordinaires blancs, visibles de tous les côtés et placés l’un
+a.44 de nuit, deux feux ordinaires blancs, visibles de tous les côtés et placés l’un
 au-dessus de l’autre à un intervalle d’au moins 1 m;
 b.
 
@@ -862,7 +875,7 @@ de jour, deux pavillons blancs superposés.
 
 2 Lorsque la sécurité de la navigation l’exige, chaque ancrage sera signalé de nuit par
 
-des feux ordinaires blancs, visibles de tous les côtés, et de jour par des flotteurs jaunes.40
+des feux ordinaires blancs, visibles de tous les côtés, et de jour par des flotteurs jaunes.45
 Art. 30
 
 Bateaux de la police et des services de secours
@@ -872,37 +885,17 @@ Bateaux de la police et des services de secours
 plusieurs feux scintillants bleus, visibles de tous les côtés. Avec l’accord de l’autorité
 compétente, les bateaux de l’administration des douanes, des pompiers, de la lutte
 contre la pollution et des services de sauvetage peuvent aussi porter de tels feux
-lorsqu’ils se trouvent en service urgent.41
+lorsqu’ils se trouvent en service urgent.46
 2 Si un bateau de la police ou des services de surveillance de la frontière ou de la
 pêche veut entrer en communication avec un autre bateau, il montre le pavillon lettre
 «K» du Code international de signaux (pavillon dont la moitié côté hampe est jaune
 et l’autre moitié bleue).
 
-Art. 31
-
-Bateaux des pêcheurs au travail42
-
-1 Pendant la pose et le relèvement des filets, les bateaux de pêche professionnelle
-
-portent:
-a.
-
-de nuit, un feu ordinaire jaune visible de tous les côtés;
-
-b.
-
-de jour, un ballon jaune.43
-
-2 Les bateaux pêchant de jour à la traîne portent un ballon blanc.
-
-39
-40
-41
-42
 43
+44
+45
+46
 
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
 (RO 1992 219).
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
@@ -915,9 +908,26 @@ Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1
 13
 
 747.201.1
-Art. 32
+Art. 31
 
 Navigation
+
+Bateaux des pêcheurs au travail47
+
+1 Pendant la pose et le relèvement des filets, les bateaux de pêche professionnelle
+
+portent:
+a.
+
+de nuit, un feu ordinaire jaune visible de tous les côtés;
+
+b.
+
+de jour, un ballon jaune.48
+
+2 Les bateaux pêchant de jour à la traîne portent un ballon blanc.
+
+Art. 32
 
 Signalisation lors de plongée subaquatique
 
@@ -927,10 +937,10 @@ Signalisation lors de plongée subaquatique
 dont la moitié côté hampe est blanche et l’autre moitié bleue) doit être hissé.
 2 Lors de plongée subaquatique à partir d’un bateau, le panneau visé à l’al. 1 doit être
 
-mis sur le bateau et être visible de tous les côtés.44
+mis sur le bateau et être visible de tous les côtés.49
 3 De nuit et par temps bouché, le panneau visé aux al. 1 et 2 doit être éclairé de
 
-manière efficace.45
+manière efficace.50
 
 24
 
@@ -942,7 +952,7 @@ Généralités
 
 1 Les signaux sonores prescrits et ceux admis selon l’annexe 3 doivent être émis:
 
-a.46 sur les bateaux à moteur, excepté les bateaux de plaisance et les bateaux de
+a.51 sur les bateaux à moteur, excepté les bateaux de plaisance et les bateaux de
 sport, au moyen d’avertisseurs sonores actionnés mécaniquement ou électriquement;
 b.
 
@@ -955,37 +965,39 @@ quatre secondes. L’intervalle entre deux sons successifs est d’environ une s
 3 La volée de cloche a une durée d’environ quatre secondes. Elle peut être remplacée
 
 par des coups frappés sur un objet métallique.
-4 Les bateaux de la police en service urgent peuvent faire usage d’un avertisseur à
-
-deux sons alternés ou d’une sirène. Avec l’accord de l’autorité compétente, les
-bateaux de l’administration des douanes, des pompiers, de la lutte contre la pollution
-et des services de sauvetage peuvent aussi utiliser de tels appareils lorsqu’ils se trouvent en service urgent.47
-Art. 34
-
-Signaux sonores
-
-Les signaux sonores ci-après ne doivent être émis que lorsque la sécurité de la navigation et des autres usagers de la voie navigable l’exige:
-
-44
-45
-46
 47
+48
+49
+50
+51
 
 14
 
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
 Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
 (RO 2007 2275).
 Introduit par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
 (RO 2007 2275).
 Nouvelle teneur selon le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
 (RO 2001 1089).
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
 
 747.201.1
 
-Navigation intérieure. O
+O sur la navigation intérieure
 
+4 Les bateaux de la police en service urgent peuvent faire usage d’un avertisseur à
+
+deux sons alternés ou d’une sirène. Avec l’accord de l’autorité compétente, les
+bateaux de l’administration des douanes, des pompiers, de la lutte contre la pollution
+et des services de sauvetage peuvent aussi utiliser de tels appareils lorsqu’ils se trouvent en service urgent.52
+Art. 34
+
+Signaux sonores
+
+Les signaux sonores ci-après ne doivent être émis que lorsque la sécurité de la navigation et des autres usagers de la voie navigable l’exige:
 a.
 
 un son prolongé:
@@ -1057,18 +1069,8 @@ Signalisation de certains plans d’eau
 
 nes de forme sphérique. Cette signalisation peut être complétée par des panneaux
 A.1.
-2 Les plans d’eau interdits à certaines catégories de bateaux seulement sont signalés
 
-au moyen de bouées jaunes de forme sphérique et de panneaux indiquant la nature de
-l’interdiction (A.2, A.3 ou A.4).
-3 Les plans d’eau et les couloirs de départ ouverts au ski nautique dans les zones
-
-riveraines sont signalés au moyen de bouées jaunes de forme sphérique et par des
-panneaux E.5 placés sur la rive. Les bouées des couloirs de départ côté large ont un
-diamètre double par rapport aux autres; vu du large, le sommet de la bouée gauche
-est peint en rouge, celui de la bouée droite en vert.48
-
-48
+52
 
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
 (RO 1992 219).
@@ -1079,6 +1081,16 @@ Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1
 
 Navigation
 
+2 Les plans d’eau interdits à certaines catégories de bateaux seulement sont signalés
+
+au moyen de bouées jaunes de forme sphérique et de panneaux indiquant la nature de
+l’interdiction (A.2, A.3 ou A.4).
+3 Les plans d’eau et les couloirs de départ ouverts au wakesurfing et au ski nautique
+
+dans les zones riveraines sont signalés au moyen de bouées jaunes de forme sphérique et par des panneaux E.5 (annexe 4, ch. I) placés sur la rive. Les bouées des
+couloirs de départ côté large ont un diamètre double par rapport aux autres; vu du
+large, le sommet de la bouée gauche est peint en rouge, celui de la bouée droite en
+vert.53
 4 Les chenaux d’accès aux ports et aux embouchures de rivières ou canaux peuvent
 
 être signalés, vus du large, à gauche par des bouées rouges de forme cylindrique, à
@@ -1088,9 +1100,9 @@ nuit, la signalisation peut être constituée par des feux à éclats rouges à 
 5 Les chenaux des rivières et des canaux peuvent être signalés par des panneaux A.12
 
 ou D.2.
-6 Les plans d’eau ouverts au kitesurf peuvent être signalés par des panneaux E.5ter
+6 Les plans d’eau ouverts au kitesurf dans les zones riveraines peuvent être signalés
 
-(cf. annexe 4) placés sur la rive.49
+par des panneaux E.5ter (annexe 4, ch. I) placés sur la rive.54
 Art. 38
 
 Entrées des ports et débarcadères
@@ -1107,43 +1119,551 @@ de nuit et par temps bouché, signalés en règle générale par un ou plusieurs
 mentionnés aux al. 1 et 2 peuvent être signalés de la même manière.
 4 Les feux visés aux al. 1 et 2, à l’exception des feux de direction, peuvent être à
 
-éclats ou à éclats groupés.50
+éclats ou à éclats groupés.55
 5 Les endroits où il est interdit de se baigner (art. 77) peuvent être signalés par le
 
-panneau A.14 (cf. annexe 4).51
-Art. 3952
+panneau A.14 (cf. annexe 4).56
 
-Signaux de balisage
-
-De nuit et par temps bouché, les signaux sonores prévus à l’annexe 4, ou des feux à
-éclats jaunes, peuvent être émis à partir d’installations fixes.
-Art. 40
-
-Signaux d’avis de tempête
-
-1 L’avis de prudence (feu orange scintillant à environ 40 apparitions de lumière par
-
-minute) attire l’attention sur le danger de l’arrivée de vents tempétueux, sans indication précise de l’heure. Il est émis aussitôt que possible.
-2 L’avis de tempête (feu orange scintillant à environ 90 apparitions de lumière par
-
-minute) annonce un danger imminent de tempête.
-49
-50
-51
-52
+53
+54
+55
+56
 
 16
 
-Introduit par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 2275).
+Nouvelle teneur selon le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014
+(RO 2014 261).
+Introduit par le ch. I de l’O du 2 mai 2007 (RO 2007 2275). Nouvelle teneur selon le
+ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014 (RO 2014 261).
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
 (RO 1992 219).
 Introduit par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
 (RO 2007 2275).
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
 
-Navigation intérieure. O
+O sur la navigation intérieure
+
+Art. 3957
+
+747.201.1
+
+Signaux de balisage
+
+1 De nuit ou par temps bouché, les signaux sonores prévus à l’annexe 4, ch. II, ou des
+
+feux à éclats jaunes peuvent être émis à partir d’installations fixes.
+2 Si la sécurité de la navigation l’exige, les ponts, les obstacles à la navigation et les
+
+installations pour la navigation doivent être signalisés aux frais de leurs propriétaires
+par des réflecteurs radars conformément à l’annexe 4, ch. I, let. G.4.
+Art. 4058
+
+Signaux d’avis de tempête
+
+1 L’avis de gros vent (feu orange scintillant à environ 40 apparitions de lumière par
+
+minute) attire l’attention sur le danger de l’arrivée de vents dont les rafales peuvent
+atteindre 25 à 33 nœuds (env. 46 à 61 km/h), sans indication précise de l’heure. Il est
+émis aussi tôt que possible.
+2 L’avis de tempête (feu orange scintillant à environ 90 apparitions de lumière par
+
+minute) attire l’attention sur le danger de l’arrivée de vents dont les rafales peuvent
+dépasser 33 nœuds (env. 60 km/h), sans indication précise de l’heure.
+
+25a59 Incapacité de conduire
+Art. 40a
+1 L’incapacité de conduire due à l’alcool (état d’ébriété) est dans tous les cas consi-
+
+dérée comme avérée lorsqu’une personne conduisant un bateau ou participant à la
+conduite de celui-ci:
+a.
+
+a une alcoolémie de 0,50 ‰ ou plus; ou
+
+b.
+
+a dans le corps une quantité d’alcool qui conduit à une alcoolémie de 0,50 ‰
+ou plus.
+
+2 Pour les personnes conduisant un bateau utilisé pour le transport professionnel,
+
+participant à la conduite de celui-ci ou exerçant un service nautique à bord de ce
+bateau, l’état d’ébriété est considéré comme avéré lorsque la personne en question:
+a.
+
+a une alcoolémie de 0,10 ‰ ou plus; ou
+
+b.
+
+a dans le corps une quantité d’alcool qui conduit à une alcoolémie de 0,10 ‰
+ou plus.
+
+3 Une alcoolémie de 0,80 ‰ ou plus est considérée comme qualifiée.
+4 L’incapacité de conduire due à des stupéfiants est considérée comme avérée lors-
+
+que l’une des substances suivantes est détectée dans le sang d’une personne:
+57
+58
+59
+
+Nouvelle teneur selon le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014
+(RO 2014 261).
+Nouvelle teneur selon le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014
+(RO 2014 261).
+Introduit par le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014
+(RO 2014 261).
+
+17
+
+747.201.1
+
+Navigation
+
+a.
+
+tétrahydrocannabinol (cannabis)
+
+1,5 µg/l
+
+b.
+
+morphine libre (héroïne/morphine)
+
+15 µg/l
+
+c.
+
+cocaïne
+
+15 µg/l
+
+d.
+
+amphétamine
+
+15 µg/l
+
+e.
+
+méthamphétamine
+
+15 µg/l
+
+f.
+
+MDEA (méthylènedioxyéthylamphétamine)
+
+15 µg/l
+
+g.
+
+MDMA (méthylènedioxyméthylamphétamine)
+
+15 µg/l
+
+5 Pour les personnes qui peuvent prouver qu’elles consomment une ou plusieurs
+
+substances énumérées à l’al. 4 sur ordonnance médicale, l’incapacité de conduire
+n’est pas considérée comme avérée par la seule détection de ces substances.
+
+25b60 Contrôle de la capacité de conduire
+Art. 40b
+
+Tests préliminaires
+
+1 La police peut utiliser des appareils de test préliminaire pour déterminer s’il y a eu
+
+consommation d’alcool.
+2 Lorsqu’il existe des indices accréditant que la personne contrôlée est incapable de
+
+conduire à cause d’une autre substance que l’alcool et qu’elle a conduit un bateau
+dans cet état, participé à la conduite de celui-ci ou exercé un service nautique à bord
+d’un bateau, la police peut ordonner un test préliminaire permettant de déceler la
+présence de stupéfiants ou de médicaments, notamment dans les urines, la salive ou
+la sueur.
+3 Les tests préliminaires doivent être effectués conformément aux prescriptions du
+
+fabricant de l’appareil.
+4 Il y a lieu de renoncer à d’autres mesures d’investigation lorsque le résultat du test
+
+préliminaire est négatif et que la personne contrôlée ne présente aucun signe
+d’incapacité de conduire.
+5 Si le résultat du test préliminaire révèle la présence d’alcool ou que la police a
+
+renoncé à utiliser un appareil de test préliminaire, elle procède à un contrôle au
+moyen d’un éthylomètre.
+Art. 40c
+
+Contrôle au moyen de l’éthylomètre
+
+1 Le contrôle effectué au moyen de l’éthylomètre peut avoir lieu:
+
+60
+
+18
+
+a.
+
+au plus tôt 20 minutes après la dernière consommation d’alcool; ou
+
+b.
+
+après que la personne contrôlée s’est rincé la bouche, conformément aux
+indications éventuelles du fabricant de l’appareil.
+
+Introduit par le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014
+(RO 2014 261).
+
+O sur la navigation intérieure
+
+747.201.1
+
+2 Les contrôles doivent être effectués au moyen d’éthylomètres qui convertissent le
+
+taux d’alcool mesuré dans l’haleine (mg/l) avec un facteur de 2000 l/kg en taux
+d’alcool dans le sang (g/kg).
+3 Les éthylomètres sont régis par l’ordonnance du 15 février 2006 sur les instruments
+
+de mesure61 et les dispositions d’exécution ad hoc du Département fédéral de justice
+et police.
+4 Le maniement des éthylomètres est régi par l’art. 11, al. 3, de l’ordonnance du
+
+28 mars 2007 sur le contrôle de la circulation routière (OCCR)62.
+5 Il y a lieu d’effectuer deux mesures. Si elles divergent de plus de 0,10 ‰, il
+
+convient de procéder à deux nouvelles mesures. Si la différence dépasse de nouveau
+0,10 ‰ et s’il y a des indices de consommation d’alcool, il y a lieu d’ordonner une
+analyse de sang.
+6 L’incapacité de conduire est réputée établie si la personne contrôlée:
+
+a.
+
+a conduit un bateau ou participé à la conduite de celui-ci, le résultat inférieur
+des deux mesures du taux d’alcool dans le sang étant supérieur ou égal à
+0,50 ‰, mais inférieur 0,80 ‰, et qu’elle reconnaisse cette valeur par sa
+signature;
+
+b.
+
+a conduit un bateau sans moteur ou participé à la conduite de celui-ci, le
+résultat inférieur des deux mesures du taux d’alcool dans le sang étant supérieur ou égal à 0,50 ‰, mais inférieur à 1,10 ‰, et qu’elle reconnaisse cette
+valeur par sa signature.
+
+7 Pour les personnes conduisant un bateau utilisé pour le transport professionnel,
+
+participant à la conduite de celui-ci ou exerçant un service nautique à bord de ce
+bateau, l’incapacité de conduire conformément à l’art. 40a, al. 2, est réputée établie
+si le résultat inférieur des deux mesures correspond à un taux d’alcool dans le sang
+de 0,10 ‰ ou plus, mais de moins de 0,80 ‰, et que la personne concernée reconnaisse cette valeur par sa signature.
+Art. 40d
+
+Analyse de sang et des urines
+
+1 Il y a lieu d’ordonner une analyse de sang dans les cas suivants:
+
+a.
+
+61
+62
+
+le résultat inférieur des deux mesures du contrôle au moyen de l’éthylomètre
+correspond:
+1. pour une personne qui a conduit un bateau ou participé à la conduite de
+celui-ci: à un taux d’alcool dans le sang de 0,80 ‰ et plus,
+2. pour une personne qui a conduit un bateau sans moteur ou participé à la
+conduite de celui-ci: à un taux d’alcool dans le sang de 1,10 ‰ et plus,
+3. pour une personne qui a conduit un bateau ou participé à la conduite de
+celui-ci: à un taux d’alcool dans le sang de 0,50 ‰ et plus, mais de
+moins de 0,80 ‰, alors que la personne concernée ne reconnaît pas le
+résultat des mesures,
+RS 941.210
+RS 741.013
+
+19
+
+747.201.1
+
+Navigation
+
+4.
+
+pour une personne qui a conduit un bateau sans moteur ou participé à la
+conduite de celui-ci: à un taux d’alcool dans le sang de 0,50 ‰ et plus,
+mais de moins de 1,10 ‰, alors que la personne concernée ne reconnaît
+pas le résultat des mesures,
+pour une personne qui conduit un bateau utilisé pour le transport professionnel, participe à la conduite de celui-ci ou exerce un service nautique
+à bord de ce bateau: à un taux d’alcool dans le sang de 0,10 ‰ et plus,
+mais de moins de 0,80 ‰, alors que la personne concernée ne reconnaît
+pas le résultat des mesures,
+à un taux d’alcool dans le sang de 0,30 ‰ et plus et la personne concernée est soupçonnée d’avoir conduit un bateau, participé à la conduite de
+celui-ci ou exercé un service nautique à bord d’un bateau en état
+d’ébriété deux heures ou plus avant le contrôle;
+
+5.
+
+6.
+
+b.
+
+il existe des indices accréditant que la personne contrôlée est incapable de
+conduire à cause d’une autre substance que l’alcool et qu’elle a conduit un
+bateau, participé à la conduite de celui-ci ou exercé un service nautique à
+bord d’un bateau;
+
+c.
+
+il n’est pas possible de procéder à un test préliminaire ou à un contrôle au
+moyen de l’éthylomètre et il existe des indices d’incapacité de conduire.
+
+2 Il est en outre possible d’ordonner de recueillir les urines lorsqu’il existe des indi-
+
+ces accréditant que la personne concernée est incapable de conduire à cause d’une
+autre substance que l’alcool et qu’elle a conduit un bateau, participé à la conduite de
+celui-ci ou exercé un service nautique à bord d’un bateau dans cet état.
+3 S’il n’est pas possible de déterminer, parmi plusieurs personnes, celle qui condui-
+
+sait le bateau, participait à la conduite de celui-ci ou exerçait un service nautique à
+bord du bateau, toutes peuvent être soumises aux examens.
+Art. 40e
+
+Obligations de la police
+
+1 La police est notamment tenue d’informer la personne concernée:
+
+a.
+
+qu’une prise de sang sera ordonnée en cas de refus de coopérer à un test préliminaire ou au contrôle au moyen de l’éthylomètre (art. 24b, al. 3, LNI);
+
+b.
+
+que l’acceptation du résultat du contrôle au moyen de l’éthylomètre entraînera l’introduction d’une procédure administrative et d’une procédure pénale.
+
+2 Si la personne concernée refuse de se soumettre à un examen préliminaire, à un
+
+contrôle au moyen de l’éthylomètre, à une prise de sang, à une récolte des urines ou
+à un examen médical, la police l’informe des conséquences de son refus (art. 20b,
+al. 1, let. d en relation avec l’al. 2 et art. 41a, al. 1, LNI).
+3 Le déroulement du contrôle au moyen de l’éthylomètre, la récolte des urines, les
+
+constatations de la police, la reconnaissance du résultat dudit contrôle ainsi que le
+mandat de procéder à un prélèvement de sang et à la récolte des urines, ou la confirmation dudit mandat, doivent être consignés dans un rapport. Les exigences minima-
+
+20
+
+O sur la navigation intérieure
+
+747.201.1
+
+les relatives au contenu et à la forme de ce rapport sont fixées par analogie à l’art. 13,
+al. 3, OCCR63.
+Art. 40f
+
+Prélèvement du sang et récolte des urines
+
+1 Le prélèvement du sang doit être effectué par un médecin ou par un auxiliaire
+
+qualifié, désigné par le médecin et agissant sous la responsabilité de celui-ci.
+2 La récolte des urines se fait par une personne qualifiée; celle-ci exerce un contrôle
+
+visuel approprié du prélèvement d’échantillons.
+3 Le récipient contenant le sang ou les urines sera muni d’inscriptions évitant toute
+
+confusion, placé dans un emballage convenant au transport, conservé à basse température et expédié pour analyse par le moyen le plus rapide à un laboratoire reconnu
+conformément à l’art. 14, al. 3, OCCR64.
+Art. 40g
+
+Examen médical
+
+1 Lorsqu’un prélèvement de sang a été ordonné, le médecin mandaté à cet effet
+
+examinera en outre si le suspect présente des indices d’incapacité de conduire qui, en
+raison d’une consommation d’alcool, de stupéfiants ou de médicaments, peuvent être
+médicalement constatés. Les exigences minimales relatives à la forme et au contenu
+du rapport correspondant sont fixées par analogie à l’art. 15. al. 1, OCCR65.
+2 L’autorité compétente peut libérer le médecin de l’obligation de procéder à un
+
+examen si la personne concernée ne présente, dans son comportement, aucun indice
+révélant une autre cause d’incapacité de conduire que l’alcool.
+Art. 40h
+
+Avis d’experts
+
+1 Les résultats de l’analyse du sang et des urines quant à leur portée sur la capacité de
+
+conduire sont soumis à l’appréciation d’experts reconnus lorsque:
+a.
+
+il est prouvé que le sang contient une substance diminuant la capacité de
+conduire autre que l’alcool ou une substance visée à l’art. 40a, al. 4;
+
+b.
+
+une personne a consommé sur ordonnance médicale une substance visée à
+l’art. 40a, al. 4, mais qu’il existe des indices d’incapacité de conduire.
+
+2 L’expert prend en compte les constatations de la police, les résultats de l’examen
+médical et ceux de l’examen chimique et toxicologique, et motive les conclusions
+qu’il en tire.
+3 La reconnaissance d’experts est régie par l’art. 16, al. 3, OCCR66.
+
+63
+64
+65
+66
+
+RS 741.013
+RS 741.013
+RS 741.013
+RS 741.013
+
+21
+
+747.201.1
+Art. 40i
+
+Navigation
+
+Autre constatation de l’incapacité de conduire
+
+1 Il est également possible, notamment lorsque le contrôle au moyen de l’éthylo-
+
+mètre, le test préliminaire en matière de stupéfiants ou de médicaments ou le prélèvement de sang n’ont pas pu être effectués, de constater l’ébriété ou l’influence
+d’une substance diminuant la capacité de conduire autre que l’alcool:
+a.
+
+d’après l’état et le comportement de la personne suspectée; ou
+
+b.
+
+par les indications obtenues sur la quantité consommée.
+
+2 Les dispositions plus sévères du droit de procédure sont réservées.
+
+Art. 40j
+
+Procédure
+
+Les autres exigences concernant la procédure de constatation de l’incapacité de
+conduire sous l’effet de l’alcool, de stupéfiants ou de médicaments sont réglées
+d’après les dispositions d’exécution de l’OCCR67.
+Art. 40k
+
+Diplomates et personnes ayant un statut analogue
+
+Les personnes qui conduisent un bateau, ont participé à la conduite de celui-ci ou qui
+exercent un service nautique à bord d’un bateau et qui bénéficient de privilèges ou
+d’immunités diplomatiques ou consulaires ne peuvent faire l’objet, sans leur consentement, de tests visant à constater l’incapacité de conduire.
+
+25c68 Interdiction d’exercer une activité nautique et saisie du permis
+Art. 40l
+
+Interdiction d’exercer l’activité nautique
+
+La police interdit la conduite d’un bateau, la participation à la conduite de celui-ci ou
+l’exercice d’un service nautique à bord du bateau:
+
+67
+68
+
+22
+
+a.
+
+si la personne contrôlée n’est pas titulaire du permis de conduire requis ou si
+elle a conduit malgré le refus ou le retrait du permis;
+
+b.
+
+si la personne contrôlée se trouve dans un état qui ne lui permet pas, avec sûreté, de conduire un bateau pour lequel le permis de conduire n’est pas
+nécessaire ou de participer à la conduite d’un tel bateau;
+
+c.
+
+si le contrôle au moyen d’un éthylomètre révèle un taux d’alcool dans le sang
+de 0,50 ‰ ou plus;
+
+d.
+
+si la personne contrôlée conduit un bateau utilisé pour le transport professionnel, participe à la conduite de celui-ci ou exerce un service nautique à
+bord de ce bateau et que le contrôle au moyen d’un éthylomètre révèle un
+taux d’alcool dans le sang de 0,10 ‰ ou plus;
+
+RS 741.013
+Introduit par le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014
+(RO 2014 261).
+
+O sur la navigation intérieure
+
+e.
+
+747.201.1
+
+si la personne contrôlée n’observe pas une condition concernant la capacité
+visuelle ou auditive.
+
+Art. 40m
+
+Saisie du permis de conduire
+
+1 La police saisit le permis de conduire des bateaux sur-le-champ:
+
+a.
+
+si le conducteur d’un bateau est manifestement pris de boisson ou présente
+un taux d’alcool dans le sang de 0,80 ‰ ou plus, déterminé par un éthylomètre;
+
+b.
+
+si une personne qui conduit un bateau utilisé pour le transport professionnel,
+qui participe à la conduite de celui-ci ou qui exerce un service nautique à
+bord de ce bateau est manifestement prise de boisson ou présente un taux
+d’alcool dans le sang de 0,50 ‰ ou plus, déterminé par un éthylomètre;
+
+c.
+
+si une personne est manifestement incapable de conduire pour d’autres raisons.
+
+2 La saisie du permis de conduire des bateaux d’une catégorie, sous-catégorie ou
+
+catégorie spéciale déterminée entraîne la saisie du permis de conduire pour toutes les
+catégories, sous-catégories et catégories spéciales, jusqu’à ce que le permis soit
+restitué ou que l’autorité administrative pour prononcer le retrait ait arrêté sa décision.
+Art. 40n
+
+Procédure
+
+1 L’organe de contrôle confirme par écrit la saisie du permis de conduire et l’inter-
+
+diction d’exercer un service nautique, en indiquant les conséquences juridiques de
+ces mesures.
+2 Les permis de conduire saisis sont transmis à l’autorité du canton de domicile
+
+chargée des retraits de permis. Le rapport de police y est joint.
+3 Si les motifs qui ont donné lieu à la saisie d’un permis ou à l’interdiction d’exercer
+
+un service nautique deviennent sans objet, le permis est restitué avec permission
+d’exercer le service nautique.
+Art. 40o
+
+Diplomates et personnes ayant un statut analogue
+
+1 Les personnes bénéficiant de privilèges ou d’immunités diplomatiques ou consulai-
+
+res qui commettent des infractions en matière de transport par voie navigable peuvent être retenues pour une vérification de l’identité. Elles doivent présenter la carte
+d’identité délivrée par le Département fédéral des affaires étrangères.
+2 Ni les papiers d’identité ni les permis de conduire ne sont saisis.
+3 La police interdit la conduite du bateau si la personne est dans un état qui exclut
+une conduite du bateau sans mise en danger des autres usagers des eaux.
+
+23
+
+747.201.1
+
+Navigation
+
+25d69 Durée du retrait du permis
+Art. 40p
+L’autorité administrative peut fixer le retrait du permis de conduire des bateaux aux
+mois d’avril à septembre.
 
 26
 
@@ -1153,18 +1673,14 @@ Art. 41
 
 Règles générales de comportement
 
-747.201.1
-
 1 Le conducteur règle la vitesse du bateau de manière à pouvoir, en tout temps, satis-
 
 faire aux obligations qui lui incombent dans le trafic. Il exécute toute manoeuvre
 franchement et suffisamment tôt.
 2 Les changements de route et de vitesse ne doivent pas créer de danger d’abordage.
-3 Quiconque n’est pas en mesure, par suite de maladie, d’infirmité physique ou men-
+3 …70
 
-tale, d’abus de boissons alcooliques ou pour d’autres raisons, de conduire avec sûreté
-un bateau doit s’en abstenir.
-Art. 4253
+Art. 4271
 
 Règles particulières
 
@@ -1172,7 +1688,7 @@ Les bateaux dont la longueur est inférieure à 2,50 m (art. 16, al. 2, let. b),
 de plage et les autres bateaux semblables (art. 16, al. 2, let. c) ne peuvent naviguer
 que dans la zone riveraine intérieure (150 m) ou à une distance maximale de 150 m
 des bateaux qui les accompagnent.
-Art. 42a54
+Art. 42a72
 
 Route
 
@@ -1191,33 +1707,35 @@ Bateaux tenus de s’écarter d’autres bateaux
 
 1 En cas de rencontre et de dépassement, et sous réserve de l’art. 43:
 
-53
-54
+69
+70
+71
+72
 
-a.
+24
 
-tout bateau s’écarte des bateaux en service régulier;
-
-b.
-
-tout bateau, à l’exception des bateaux en service régulier, s’écarte des
-bateaux à marchandises;
-
-c.
-
-tout bateau, à l’exception de ceux en service régulier et des bateaux à marchandises, s’écarte des bateaux de pêche professionnelle portant les signaux
-visés à l’art. 31;
-
+Introduit par le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014
+(RO 2014 261).
+Abrogé par le ch. I de l’O du 15 janv. 2014, avec effet au 15 fév. 2014 (RO 2014 261).
 Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
 (RO 2007 2275).
 Introduit par l’art. 56 ch. 2 de l’O du 14 mars 1994 sur la construction de bateaux,
 en vigueur depuis le 1er mai 1994 (RO 1994 1011).
 
-17
+O sur la navigation intérieure
+
+a.
 
 747.201.1
 
-Navigation
+tout bateau s’écarte des bateaux en service régulier;
+
+b.73 tout bateau, à l’exception des bateaux en service régulier, s’écarte des
+bateaux à marchandises et des bateaux à passagers;
+c.
+
+tout bateau, à l’exception de ceux en service régulier et des bateaux à marchandises, s’écarte des bateaux de pêche professionnelle portant les signaux
+visés à l’art. 31;
 
 d.
 
@@ -1230,8 +1748,8 @@ tout bateau motorisé, à l’exception de ceux en service régulier, des bateau
 marchandises et des bateaux de pêche professionnelle portant les signaux
 visés à l’art. 31, s’écarte des bateaux à rames;
 
-f.55 les planches à voiles tirés par des cerfs-volants doivent s’écarter de tous les
-autres bateaux.
+f.74 les planches à voile et les kitesurfs doivent s’écarter de tous les autres
+bateaux.
 2 Les convois remorqués sont considérés comme bateaux en service régulier, les
 
 convois poussés comme bateaux à marchandises.
@@ -1264,6 +1782,21 @@ autre s’écarte de la route de ce dernier.
 
 par l’arrière, de manière qu’il ne pourrait, de nuit, apercevoir que le feu de poupe de
 ce dernier. En cas de doute, le conducteur doit admettre qu’une telle situation existe.
+
+73
+74
+
+Nouvelle teneur selon le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014
+(RO 2014 261).
+Introduite par le ch. I de l’O du 9 mars 2001 (RO 2001 1089). Nouvelle teneur selon le
+ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014 (RO 2014 261).
+
+25
+
+747.201.1
+
+Navigation
+
 3 Aucun changement ultérieur dans la position des deux bateaux ne peut faire admet-
 
 tre que le bateau rattrapant l’autre croise la route de ce dernier, au sens de l’art. 45, ni
@@ -1275,18 +1808,6 @@ Comportement des bateaux à voile entre eux
 Lorsque deux bateaux à voile s’approchent l’un de l’autre de telle sorte qu’un danger
 d’abordage n’est pas exclu, l’un d’eux doit s’écarter de la route de l’autre, comme il
 suit:
-
-55
-
-18
-
-Introduite par le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
-(RO 2001 1089).
-
-Navigation intérieure. O
-
-747.201.1
-
 a.
 
 quand les bateaux reçoivent le vent d’un bord diffèrent, celui qui le reçoit de
@@ -1311,7 +1832,7 @@ l’art. 31, al. 1 et une distance de 200 m au moins s’ils croisent par l’ar
 bateaux de pêche professionnelle.
 2 Autant que possible:
 
-a.56 les bateaux de plaisance et les bateaux de sport maintiennent aussi les distances indiquées à l’al. 1 par rapport à des bateaux qui pêchent à la traîne et portent le signal visé à l’art. 31, al. 2;
+a.75 les bateaux de plaisance et les bateaux de sport maintiennent aussi les distances indiquées à l’al. 1 par rapport à des bateaux qui pêchent à la traîne et portent le signal visé à l’art. 31, al. 2;
 b.
 
 les bateaux à marchandises et les convois poussés maintiennent une distance
@@ -1331,7 +1852,18 @@ Remous à éviter
 
 Tout bateau réduit sa vitesse dans une mesure appropriée et maintient la distance la
 plus grande possible par rapport à des bateaux signalés conformément à l’art. 28.
+75
+
+26
+
+Nouvelle teneur selon le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
+(RO 2001 1089).
+
+O sur la navigation intérieure
+
 Art. 51
+
+747.201.1
 
 Bateaux incapables de manoeuvrer
 
@@ -1341,17 +1873,7 @@ que d’autres bateaux s’approchent. Ils peuvent aussi émettre le signal sono
 sons brefs».
 2 Tout autre bateau doit s’écarter des bateaux incapables de manœuvrer.
 
-56
-
-Nouvelle teneur selon le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
-(RO 2001 1089).
-
-19
-
-747.201.1
 Art. 52
-
-Navigation
 
 Ports et débarcadères
 
@@ -1379,7 +1901,7 @@ Navigation dans la zone riveraine
 1 A l’exception des bateaux en service régulier circulant selon l’horaire officiel, des
 
 bateaux de police, de l’administration des douanes et des forces de sauvetage, les
-bateaux à moteur ne peuvent:57
+bateaux à moteur ne peuvent:76
 a.
 
 parcourir la zone riveraine intérieure que pour accoster ou partir, stationner
@@ -1397,10 +1919,7 @@ champs de végétation aquatique situés devant la rive ou des constructions éd
 dans l’eau.
 2 L’al. 1, let. a, ne s’applique pas aux:
 
-57
-58
-
-20
+76
 
 a.
 
@@ -1410,23 +1929,22 @@ b.
 
 bateaux de pêche professionnelle au travail;
 
-c.
-
-bateaux de pêche à la traîne si l’autorité compétente a donné une autorisation.58
-
 Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
 (RO 2007 2275).
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
 
-Navigation intérieure. O
+27
 
 747.201.1
+c.
+
+Navigation
+
+bateaux de pêche à la traîne si l’autorité compétente a donné une autorisation.77
 
 3 Il est interdit de naviguer dans les champs de végétation aquatique tels que roseaux,
 
-joncs et nénuphars. En règle générale,59 on observera une distance d’au moins
-25 m.60
+joncs et nénuphars. En règle générale,78 on observera une distance d’au moins
+25 m.79
 4 L’autorité compétente peut limiter à la zone riveraine intérieure la vitesse maximale
 
 de 10 km/h lorsque:
@@ -1443,58 +1961,64 @@ Art. 54
 
 Utilisation de skis nautiques ou d’engins analogues
 
-1 La circulation à ski nautique, au moyen de planches à voile, de kitesurfs, d’engins
+1 Le wakesurfing et la circulation à ski nautique, au moyen de planches à voile, de
 
-tractés, gonflables ou autres n’est autorisée que de jour et par temps clair, au plus tôt
-dès 8 heures et jusqu’à 21 heures au plus tard.61
-2 L’utilisation de skis nautiques ou d’engins analogues est interdite dans les zones
+kitesurfs, d’engins tractés, gonflables ou autres n’est autorisée que de jour et par
+temps clair, au plus tôt dès 8 heures et jusqu’à 21 heures au plus tard.80
+2 Le wakesurfing et l’utilisation de skis nautiques ou d’engins analogues est interdite
 
-riveraines en dehors des couloirs de départ autorisés officiellement et des plans d’eau
-signalés comme plans réservés exclusivement à cet usage.
+dans les zones riveraines en dehors des couloirs de départ autorisés officiellement et
+des plans d’eau signalés comme plans réservés exclusivement à cet usage.81
 2bis La circulation au moyen de planches à voile tirées par des cerfs-volants est interdite en dehors des plans d’eau autorisés par les autorités. Les plans d’eau ne peuvent
 être ouverts à l’utilisation desdites planches que si la sécurité des autres usagers du
 lac est garantie à l’intérieur de la surface autorisée et s’il n’est pas porté atteinte au
-milieu ambiant.62
+milieu ambiant.82
+2ter Les autorités compétentes peuvent restreindre l’utilisation de kitesurfs dans les
+zones riveraines à des couloirs de départ autorisés officiellement et signalés comme
+tels.83
 3 Le conducteur du bateau remorqueur doit être accompagné par une personne char-
 
 gée du service de la remorque et de la surveillance des engins et des personnes
-tractés.63
-4 Le bateau remorqueur, le skieur nautique et les engins tractés doivent se tenir à une
+tractés.84
+77
+78
+79
+80
+81
+82
+83
+84
 
-distance d’au moins 50 m de tout autre bateau et des baigneurs. La corde de traction
-ne doit pas être élastique ni être traînée à vide.64
-5 Il
+28
 
-est interdit de remorquer simultanément plus de deux skieurs nautiques ou
-engins.65
-
-59
-60
-61
-62
-63
-64
-65
-
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
 RO 1992 506
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
 (RO 1992 219).
-Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 2275).
+Nouvelle teneur selon le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014
+(RO 2014 261).
+Nouvelle teneur selon le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014
+(RO 2014 261).
 Introduit par le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
 (RO 2001 1089).
-Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 2275).
-Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 2275).
+Introduit par le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014
+(RO 2014 261).
 Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
 (RO 2007 2275).
 
-21
+O sur la navigation intérieure
 
 747.201.1
 
-Navigation
+4 Le bateau remorqueur, le skieur nautique et les engins tractés doivent se tenir à une
+
+distance d’au moins 50 m de tout autre bateau et des baigneurs. La corde de traction
+ne doit pas être élastique ni être traînée à vide.85
+5 Il
+
+est interdit de remorquer simultanément plus de deux skieurs nautiques ou
+engins.86
 
 6 Est également interdit le remorquage d’engins volants (cerfs-volants, parachutes
 
@@ -1502,50 +2026,159 @@ ascensionnels et engins analogues).
 7 le bateau remorqueur doit pouvoir accueillir à son bord toutes les personnes trac-
 
 tées. Le nombre maximal de personnes admises sur le bateau selon le permis de
-navigation ne doit pas être dépassé.66
-Art. 55
+navigation ne doit pas être dépassé.87
+Art. 5588
 
 Navigation par temps bouché
 
-1 Les bateaux qui ne peuvent pas émettre les signaux visuels et sonores prescrits et
+1 Par temps bouché (par ex. brouillard, neige, forte pluie), la vitesse de tous les
 
-qui ne disposent ni d’une boussole ni d’un radar ne doivent pas sortir par temps bouché (p. ex. brouillard, rafales de neige). Si le temps se bouche en cours de route, ils
-doivent gagner un port ou se rapprocher de la rive aussi rapidement que les circonstances le permettent.
-2 Les bateaux sans radar ainsi que les bateaux de plaisance et les bateaux de sport qui
+bateaux doit être adaptée aux circonstances. Il y a lieu de tenir compte du type et de
+l’étendue de l’équipement de navigation à bord ainsi que de la signalisation des plans
+d’eau sur lesquels les bateaux circulent.
+2 Si les circonstances l’exigent, tout bateau est tenu de s’arrêter.
+3 Les bateaux qui ne satisfont pas aux exigences de l’art. 55a, al. 1, et qui sont en
 
-disposent d’un radar réduiront leur vitesse en fonction de la diminution de la visibilité. Ils doivent s’arrêter si les circonstances l’exigent.67
-3 Une vigie sera placée sur les bateaux et convois lorsque la distance entre la timonerie et la proue est supérieure à 15 m. Elle doit être à portée de vue ou d’ouïe du
-conducteur ou être en relation avec lui par une installation permettant la transmission
-de communications.
+train de naviguer lors de l’arrivée du temps bouché doivent être conduits aussi rapidement que possible à un port ou à proximité de la rive.
+4 Lorsque le conducteur d’un bateau localise un autre bateau uniquement à l’aide du
 
-Art. 5668
+radar, il doit déterminer s’il y a danger de collision. Si tel est le cas, il est tenu de
+prendre des mesures appropriées pour prévenir la collision.
+5 Une vigie doit être placée sur les bateaux et convois lorsque la distance entre la
+
+timonerie et la proue est supérieure à 15 m. Elle doit être à portée de vue ou d’ouïe
+du conducteur ou être en relation avec lui par une installation permettant la transmission de communications.
+6 Lors de la navigation au radar, on peut renoncer à la vigie visée à l’al. 5.
+
+Art. 55a89
+
+Sortie par temps bouché
+
+1 Les bateaux qui sortent par temps bouché doivent être équipés des dispositifs
+
+permettant d’émettre les signaux visuels et sonores prescrits.
+
+85
+86
+87
+88
+89
+
+Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 2275).
+Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 2275).
+Introduit par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 2275).
+Nouvelle teneur selon le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014
+(RO 2014 261).
+Introduit par le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014
+(RO 2014 261).
+
+29
+
+747.201.1
+
+Navigation
+
+2 Les bateaux qui sortent par temps bouché en adaptant leur vitesse aux conditions de
+
+visibilité doivent être équipés au moins d’un compas, d’un appareil Satnav ou d’un
+radar.
+3 Les bateaux navigant au radar doivent être équipés au moins:
+
+a.
+
+d’un indicateur de vitesse de giration conformément à l’art. 133, al. 1;
+
+b.
+
+d’un radar conformément à l’art. 133, al. 1 à 3;
+
+c.
+
+d’un appareil Satnav conformément à l’art. 133, al. 4;
+
+d.
+
+d’un appareil radiotéléphonique conforme aux prescriptions du droit relatif à
+la télécommunication; l’utilisation d’installations de radiocommunication
+maritime n’est pas admise.
+
+4 Les
+
+appareils qui remplissent simultanément plusieurs fonctions des appareils
+énumérés à l’al. 3 et qui satisfont pour chacune de ces fonctions aux exigences de
+l’art. 133 peuvent être reconnus équivalents.
+
+5 Il incombe au conducteur d’être à même de commander en tout temps avec sûreté
+
+un radar, un appareil Satnav ou un appareil radiotéléphonique. Au besoin, il est tenu
+de suivre une formation à cet effet.
+Art. 55b90
+
+Navigation au radar pour bateaux en service régulier
+
+Les bateaux en service régulier circulant selon un horaire doivent être pourvus de
+l’équipement de navigation visé à l’art. 55a, al. 3 et prêt à l’emploi.
+Art. 5691
 
 Signaux sonores pendant la marche par temps bouché
 
 Par temps bouché, les bateaux en service régulier émettent les signaux sonores «deux
 sons prolongés», les autres bateaux «un son prolongé». Ces signaux sont répétés au
 moins une fois par minute.
-Art. 57
+Art. 5792
 
-Utilisation du radar
+Utilisation de radars
 
-1 Le radar peut être utilisé comme moyen auxiliaire de navigation, lorsque l’obser-
+1 Lors des courses conformément à l’art. 55a, al. 2, effectuées à l’aide d’un radar, le
 
-vateur sait utiliser l’appareil et interpréter les renseignements qu’il fournit.
-2 La vigie prescrite à l’art. 55, al. 3, n’est pas nécessaire en cas d’utilisation du radar.
+conducteur du bateau doit être suffisamment familiarisé avec l’utilisation du radar et
+avec l’évaluation des informations que fournit l’appareil ou faire appel à un observateur de radar qualifié.
+2 Lors de la navigation au radar, le conducteur du bateau ou l’observateur du radar
+
+doit être titulaire d’une patente radar ou d’une autorisation officielle de naviguer au
+radar.
+
+90
+91
+92
+
+30
+
+Introduit par le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014
+(RO 2014 261).
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
+Nouvelle teneur selon le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014
+(RO 2014 261).
+
+O sur la navigation intérieure
+
+Art. 57a93
+
+747.201.1
+
+Utilisation de l’appareil radiotéléphonique sur le canal 16 OUC
+
+1 Durant la navigation au radar, l’appareil radiotéléphonique doit être enclenché et
+
+prêt à l’emploi sur le canal 16 OUC.
+2 Ce canal est réservé aux messages nécessaires pour le service de sauvetage et pour
+
+la sécurité de la navigation.
+3 L’octroi
+
+de la concession de radiocommunication en vue de l’utilisation de
+l’appareil radiotéléphonique est régi par l’ordonnance du 9 mars 2007 sur la gestion
+des fréquences et les concessions de radiocommunication94.
 
 Art. 58
 
 Bateaux en détresse
 
 Pour demander du secours, un bateau en détresse peut utiliser les moyens suivants:
-
-66
-67
-68
-
-22
-
 a.
 
 agiter circulairement un pavillon rouge, un feu ou tout autre objet approprié;
@@ -1557,18 +2190,8 @@ tirer des fusées rouges ou montrer d’autres signaux lumineux rouges;
 c.
 
 émettre une série de sons prolongés;
-Introduit par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 2275).
-Nouvelle teneur selon le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
-(RO 2001 1089).
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
-
-Navigation intérieure. O
 
 d.
-
-747.201.1
 
 émettre par des moyens acoustiques ou optiques le signal composé du groupe
 · · · – – – · · · (SOS) du Code Morse;
@@ -1588,8 +2211,8 @@ Stationnement
 1 Les bateaux choisissent leur lieu de stationnement de manière à ne pas gêner la
 
 navigation. Il est interdit de stationner dans les champs de végétation aquatique tels
-que roseaux, joncs et nénuphars. En règle générale,69 on observera une distance d’au
-moins 25 m.70
+que roseaux, joncs et nénuphars. En règle générale,95 on observera une distance d’au
+moins 25 m.96
 2 Les bateaux en stationnement doivent être ancrés ou amarrés de façon suffisam-
 
 ment solide, compte tenu de remous et de l’effet de succion causés par les bateaux
@@ -1599,13 +2222,33 @@ faisant route. Ils doivent pouvoir suivre les variations du niveau de l’eau.
 signalés.
 4 Les bateaux ne peuvent rester plus de 24 heures ancrés ou amarrés à l’extérieur des
 
-lieux de stationnement autorisés, que si une personne se trouve à bord. Cette disposition n’est pas applicable aux engins flottants.71
+lieux de stationnement autorisés, que si une personne se trouve à bord. Cette disposition n’est pas applicable aux engins flottants.97
+93
+94
+95
+96
+97
+
+Introduit par le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014
+(RO 2014 261).
+RS 784.102.1
+RO 1992 506
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
+Introduit par le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
+
+31
+
+747.201.1
+
+Navigation
 
 27
 
 Dispositions particulières pour les rivières et canaux
 
-Art. 6072
+Art. 6098
 
 Champ d’application
 
@@ -1618,26 +2261,7 @@ Définition
 
 Dans le présent chapitre, le terme «amont» désigne la direction vers la source, le
 terme «aval» la direction opposée.
-
-69
-70
-71
-72
-
-RO 1992 506
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
-Introduit par le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
-
-23
-
-747.201.1
 Art. 62
-
-Navigation
 
 Dispositions dont l’application est exclue
 
@@ -1675,6 +2299,17 @@ Passage sous les ponts
 
 immédiate. En cas de danger de rencontre à proximité d’un pont ou sous un pont, le
 bateau montant doit attendre à l’aval du pont que le bateau descendant l’ait franchi.
+98
+
+32
+
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
+
+O sur la navigation intérieure
+
+747.201.1
+
 Si la sécurité de la navigation l’exige, les bateaux doivent annoncer à temps par «un
 son prolongé» qu’ils s’approchent d’un pont.
 2 La rencontre à proximité d’un pont ou sous un pont est autorisée lorsque le chenal
@@ -1685,14 +2320,7 @@ Art. 65
 Franchissement des écluses et des rampes de passage
 
 Les conducteurs doivent se conformer aux ordres qui leurs sont donnés par le personnel des écluses et des rampes de passage en vue d’assurer la sécurité de la navigation.
-
-24
-
-Navigation intérieure. O
-
-Art. 6673
-
-747.201.1
+Art. 6699
 
 Priorité des bateaux en service régulier
 
@@ -1733,36 +2361,34 @@ des bateaux échoués ou coulés
 1 Les engins flottants et les bateaux d’où sont effectués des travaux dans l’eau, ainsi
 
 que les bateaux échoués ou coulés portent:
-
-73
-
 a.
+99
 
 De nuit:
-1. du ou des côtés où le passage peut s’effectuer, un feu ordinaire rouge et,
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
+
+33
+
+747.201.1
+
+Navigation
+
+1.
+
+du ou des côtés où le passage peut s’effectuer, un feu ordinaire rouge et,
 à 1 m plus bas environ, un feu ordinaire blanc;
-2. du ou des côtés où le passage ne peut pas s’effectuer, un feu ordinaire
+du ou des côtés où le passage ne peut pas s’effectuer, un feu ordinaire
 rouge placé à la même hauteur que le feu rouge prévu sur l’autre côté.
 
+2.
 b.
 
 De jour:
 1. du ou des côtés où le passage peut s’effectuer, un pavillon dont la moitié
 supérieure est rouge et la moitié inférieure blanche ou deux pavillons
 superposés, le supérieur étant rouge et l’inférieur blanc;
-
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
-
-25
-
-747.201.1
-
-Navigation
-
-2.
-
-du ou des côtés où le passage ne peut pas s’effectuer, un pavillon rouge
+2. du ou des côtés où le passage ne peut pas s’effectuer, un pavillon rouge
 placé à la même hauteur que le pavillon rouge et blanc ou le pavillon
 rouge prévu sur l’autre côté.
 
@@ -1787,7 +2413,7 @@ duire à des concentrations de bateaux ou gêner la navigation sont soumises à
 l’autorisation de l’autorité compétente.
 2 L’autorisation est accordée seulement:
 
-a.74 s’il n’y a pas lieu de craindre des atteintes importantes au déroulement normal de la navigation, à la qualité de l’eau, à l’exercice de la pêche ou à
+a.100 s’il n’y a pas lieu de craindre des atteintes importantes au déroulement normal de la navigation, à la qualité de l’eau, à l’exercice de la pêche ou à
 l’environnement, ou s’il est possible de les prévenir en mettant des conditions à la tenue de la manifestation et si la sécurité des personnes concernées
 est garantie;
 b.
@@ -1806,7 +2432,18 @@ Les transports au moyen de bateaux ou de convois qui ne peuvent satisfaire aux
 prescriptions concernant la circulation, ainsi que les transports d’établissements
 flottants et de bateaux ou corps flottants sans permis de navigation sont soumis à
 autorisation de l’autorité compétente.
+100
+
+34
+
+Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 2275).
+
+O sur la navigation intérieure
+
 Art. 74
+
+747.201.1
 
 Transport de personnes sur des bateaux à marchandises
 
@@ -1817,20 +2454,9 @@ sonnes sur des bateaux à marchandises.
 
 a.
 
-74
-
-26
-
 les dispositions de droit fédéral concernant le transport professionnel de personnes ne sont pas transgressées;
 
-Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 2275).
-
-Navigation intérieure. O
-
 b.
-
-747.201.1
 
 les conditions nécessaires pour assurer la sécurité des personnes sont remplies;
 
@@ -1842,10 +2468,10 @@ d.
 
 l’assurance responsabilité civile prescrite a été conclue;
 
-e.75 le conducteur est détenteur d’un permis de conduire de la catégorie B. Ce
+e.101 le conducteur est détenteur d’un permis de conduire de la catégorie B. Ce
 dernier doit inclure la sous-catégorie nécessaire pour transporter le nombre
 de personnes demandé sur le bateau à marchandises concerné.
-Art. 7576
+Art. 75102
 
 Transport de marchandises pouvant polluer l’eau
 
@@ -1854,7 +2480,7 @@ Transport de marchandises pouvant polluer l’eau
 comme pouvant polluer l’eau les marchandises:
 a.
 
-qui sont considérées comme dangereuses conformément au RID77; ou
+qui sont considérées comme dangereuses conformément au RID103; ou
 
 b.
 
@@ -1875,10 +2501,33 @@ b.
 
 sur des bacs: transport de véhicules à moteur et de leurs remorques ou
 d’autres moyens de transport conformément à l’ordonnance du 29 novembre
-2002 relative au transport des marchandises dangereuses par route (SDR)78
+2002 relative au transport des marchandises dangereuses par route (SDR)104
 sur les lignes:
 1. Horgen–Meilen,
-2. Beckenried–Gersau.
+
+101
+
+Introduite par le ch. I de l’O du 11 sept. 1991 (RO 1992 219). Nouvelle teneur selon le
+ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007 (RO 2007 2275).
+102 Nouvelle teneur selon le ch. II 3 de l’annexe 3 à l’O du 31 oct. 2013 sur le transport de
+marchandises dangereuses par chemin de fer et par installation à câbles, en vigueur depuis
+le 1er janv. 2013 (RO 2012 6541).
+103 Le RID (appendice C à la Convention du 9 mai 1980 relative aux transports internationaux
+ferroviaires; COTIF; RS 0.742.403.12) n’est publié ni au RO ni au RS.
+Des exemplaires tirés à part incluant les modifications peuvent être commandés à l’Office
+fédéral des constructions et de la logistique, Vente des publications fédérales, 3003 Berne,
+ou directement à l’Organisation intergouvernementale pour les transports internationaux
+ferroviaires (OTIF), www.otif.org.
+104 RS 741.621
+
+35
+
+747.201.1
+2.
+
+Navigation
+
+Beckenried–Gersau.
 
 3 Les chap. 1.3 et 1.4 du RID sont applicables par analogie aux entreprises de navi-
 
@@ -1886,32 +2535,6 @@ gation qui transportent des marchandises pouvant polluer l’eau.
 4 La partie 4 du RID sur l’utilisation des emballages et des citernes doit être respec-
 
 tée pour le transport par bac de marchandises pouvant polluer l’eau.
-
-75
-76
-
-77
-
-78
-
-Introduite par le ch. I de l’O du 11 sept. 1991 (RO 1992 219). Nouvelle teneur selon le
-ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007 (RO 2007 2275).
-Nouvelle teneur selon le ch. II 3 de l’annexe 3 à l’O du 31 oct. 2013 sur le transport de
-marchandises dangereuses par chemin de fer et par installation à câbles, en vigueur depuis
-le 1er janv. 2013 (RO 2012 6541).
-Le RID (appendice C à la Convention du 9 mai 1980 relative aux transports internationaux
-ferroviaires; COTIF; RS 0.742.403.12) n’est publié ni au RO ni au RS.
-Des exemplaires tirés à part incluant les modifications peuvent être commandés à l’Office
-fédéral des constructions et de la logistique, Vente des publications fédérales, 3003 Berne,
-ou directement à l’Organisation intergouvernementale pour les transports internationaux
-ferroviaires (OTIF), www.otif.org.
-RS 741.621
-
-27
-
-747.201.1
-
-Navigation
 
 282
 
@@ -1936,7 +2559,7 @@ flottants qui ne peuvent être confondus avec les signaux de navigation.
 2 Les filets de pêche, les nasses et autres engins de pêche ne peuvent être posés sur la
 
 route des bateaux en service régulier, à proximité des entrées de ports et de débarcadères pour bateaux à passagers, ainsi que dans les passages étroits, que si la navigation n’en est pas gênée.
-Art. 7779
+Art. 77105
 
 Baignade et plongée
 
@@ -1949,6 +2572,10 @@ si la navigation s’en trouve entravée.
 
 autorisé.
 3 La plongée subaquatique sportive est interdite:
+
+105
+
+36
 
 a.
 
@@ -1971,6 +2598,45 @@ e.
 dans un rayon de 100 m autour des débarcadères autorisés par les autorités
 pour les bateaux en service régulier.
 
+Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 2275).
+
+O sur la navigation intérieure
+
+747.201.1
+
+29106 Déclarations de la police
+Art. 77a
+
+Dénonciations
+
+La police communique les dénonciations de détenteurs de permis de conduire des
+bateaux pour infraction à des prescriptions sur la navigation à l’autorité compétente
+dans le domaine de la navigation intérieure du canton dans lequel la personne dénoncée est domiciliée.
+Art. 77b
+
+Soupçon d’inaptitude à la conduite
+
+Si la police est informée de faits, par exemple de graves maladies ou de toxicomanie,
+pouvant entraîner un refus ou un retrait du permis de conduire, elle en avise l’autorité
+compétente en matière de navigation qui a établi le permis.
+Art. 77c
+
+Bateaux défectueux
+
+La police signale à l’autorité d’immatriculation les bateaux ayant subi des dommages
+importants lors d’accidents ou présentant des défectuosités graves lors de contrôles.
+Art. 77d
+
+Diplomates et personnes ayant un statut analogue
+
+1 La police signale immédiatement au Département fédéral des affaires étrangères les
+
+infractions constatées qui sont le fait de conducteurs bénéficiant de privilèges ou
+d’immunités diplomatiques ou consulaires. Il en va de même lorsque l’interdiction
+de conduire a dû être prononcée en vertu de l’art. 40o.
+2 Cette communication indique le véhicule et l’identité du conducteur.
+
 3
 31
 
@@ -1983,10 +2649,6 @@ Généralités
 
 1 Un permis est nécessaire pour conduire un bateau dont:
 
-79
-
-28
-
 a.
 
 la puissance propulsive dépasse 6 kW;
@@ -1995,20 +2657,24 @@ b.
 
 la surface vélique, calculée selon l’annexe 12, est de plus de 15 m2.
 
-Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 2275).
+2 Le conducteur d’un bateau motorisé doit être âgé de 14 ans au moins.
 
-Navigation intérieure. O
+106
+
+Introduit par le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014
+(RO 2014 261).
+
+37
 
 747.201.1
 
-2 Le conducteur d’un bateau motorisé doit être âgé de 14 ans au moins.
+Navigation
 
 311
 
 Permis de conduire
 
-Art. 7980
+Art. 79107
 
 Catégories de permis
 
@@ -2036,12 +2702,11 @@ Bateaux ayant une construction particulière.
 
 1bis Les permis de la catégorie B sont divisés en sous-catégories. Les dispositions de
 
-l’art. 45 de l’ordonnance du 14 mars 1994 sur la construction des bateaux81 et les
-dispositions d’exécution du département sont applicables.82
-
+l’art. 45 de l’ordonnance du 14 mars 1994 sur la construction des bateaux108 et les
+dispositions d’exécution du département sont applicables.109
 2 Equivalences inscrites dans le permis de conduire:
 
-a.83 le permis de conduire de la catégorie B, y compris toutes ses sous-catégories,
+a.110 le permis de conduire de la catégorie B, y compris toutes ses sous-catégories,
 est valable pour la conduite de bateaux de la catégorie A. Lorsque le permis
 de la catégorie B est établi pour la conduite de bateaux de plus de 60 personnes, il est également valable pour la conduite de bateaux de la catégorie C;
 b.
@@ -2049,21 +2714,28 @@ b.
 le permis de conduire de la catégorie C est valable pour la conduite de
 bateaux de la catégorie A.
 
-3 Les conducteurs de bateaux pouvant transporter jusqu’à douze voyageurs à titre
+3 Les conducteurs de bateaux admis au transport professionnel de douze voyageurs
 
-professionnel (indication dans le permis de navigation) doivent être au bénéfice d’un
-permis de la catégorie A, D ou E, selon le mode de propulsion du bateau. En cas de
-doute, l’autorité compétente détermine la catégorie de permis nécessaire.84
+au plus conformément à l’indication dans le permis de navigation doivent être au
+bénéfice d’un permis de la catégorie A, D ou E, selon le mode de propulsion du
+bateau. En cas de doute, l’autorité compétente détermine la catégorie de permis
+nécessaire.111
 4 Le titulaire d’un permis de conduire des catégories A, B ou C est autorisé à con-
 
 duire des bateaux à voile motorisés ayant une surface vélique de plus de 15 m2, pour
 autant qu’il navigue uniquement à moteur.
+5 Le titulaire d’un permis de conduire de la catégorie D est autorisé à conduire des
 
-80
-81
-82
-83
-84
+bateaux à voile motorisés ayant une puissance propulsive de plus de 6 kW, pour
+autant qu’il navigue uniquement à la voile.
+
+107
+108
+109
+110
+111
+
+38
 
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
 (RO 1992 219).
@@ -2072,19 +2744,24 @@ Introduit par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 20
 (RO 2007 2275).
 Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
 (RO 2007 2275).
-Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 2275).
+Nouvelle teneur selon le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014
+(RO 2014 261).
 
-29
+O sur la navigation intérieure
+
+Art. 79a112
 
 747.201.1
 
-Navigation
+Champ d’application de la patente radar et de l’autorisation
+de naviguer au radar
 
-5 Le titulaire d’un permis de conduire de la catégorie D est autorisé à conduire des
+1 La patente radar est valable dans toute la Suisse, y compris sur les eaux frontaliè-
 
-bateaux à voile motorisés ayant une puissance propulsive de plus de 6 kW, pour
-autant qu’il navigue uniquement à la voile.
+res.
+2 L’autorisation officielle de naviguer au radar est valable uniquement sur les eaux
+
+pour lesquelles le conducteur a passé l’examen.
 Art. 80
 
 Obligations et restrictions
@@ -2093,7 +2770,7 @@ Obligations et restrictions
 2 La validité du permis de la catégorie A peut être limitée aux bateaux à voile avec
 
 moteur, celle du permis de la catégorie E à un genre déterminé de bateaux.
-Art. 8185
+Art. 81113
 
 Validité territoriale
 
@@ -2125,36 +2802,33 @@ b.
 
 18 ans pour la conduite des bateaux de la catégorie A;
 
-c.86 20 ans pour la conduite des bateaux des catégories C et E.
+c.114 20 ans pour la conduite des bateaux des catégories C et E.
 1bis L’âge minimum pour obtenir un permis de la catégorie B, y compris ses souscatégories, est fixé en fonction des dispositions de l’art. 43 de l’ordonnance du
-14 mars 1994 sur la construction des bateaux87 et des dispositions d’exécution du
-département.88
+
+112
+
+Introduit par le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014
+(RO 2014 261).
+113 Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
+114 Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 2275).
+
+39
+
+747.201.1
+
+Navigation
+
+14 mars 1994 sur la construction des bateaux115 et des dispositions d’exécution du
+département.116
 1ter En dérogation aux dispositions de l’al. 1, let. b, l’âge minimal pour obtenir un
 
 permis de conduire des bateaux de la catégorie A est fixé à 16 ans pour les membres
 de la famille de pêcheurs professionnels apportant leur aide à l’exploitation ainsi que
-pour les apprentis titulaires d’un contrat d’apprentissage valable de pêcheur profes85
-86
-87
-88
-
-30
-
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
-Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 2275).
-RS 747.201.7
-Introduit par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 2275).
-
-Navigation intérieure. O
-
-747.201.1
-
-sionnel, constructeur de bateaux ou agent d’entretien de bateaux. Les permis de
+pour les apprentis titulaires d’un contrat d’apprentissage valable de pêcheur professionnel, constructeur de bateaux ou agent d’entretien de bateaux. Les permis de
 conduire ne peuvent être utilisés qu’en rapport avec les activités professionnelles
-durant le temps de travail. L’autorité qui délivre le permis l’indique dans le permis.89
+durant le temps de travail. L’autorité qui délivre le permis l’indique dans le permis.117
 2 Le candidat au permis de conduire doit:
 
 a.
@@ -2175,54 +2849,51 @@ et C, ainsi que pour tous ceux qui sont âgés de plus de 65 ans.
 
 examiner par un médecin-conseil tous les cinq ans jusqu’à l’âge de 50 ans révolus,
 tous les trois ans entre l’âge de 51 ans et de 70 ans révolus et tous les deux ans à
-partir de cet âge.90
-5 Les conducteurs de bateaux de la catégorie C doivent satisfaire aux exigences
+partir de cet âge.118
+5 Les candidats au permis des catégories B et C ainsi que les titulaires de ces permis
+doivent satisfaire aux exigences médicales minimales pour le groupe 2 qui figurent à
+l’annexe 1 de l’ordonnance du 27 octobre 1976 réglant l’admission des personnes et
+des véhicules à la circulation routière119.120
+6 …121
 
-médicales minimales pour le groupe 2 qui figurent à l’annexe 1 de l’ordonnance du
-27 octobre 1976 réglant l’admission des personnes et des véhicules à la circulation
-routière (OAC)91.92
-6 Les candidats au permis de la catégorie B, y compris ses sous-catégories, et ses
-
-détenteurs doivent satisfaire aux exigences médicales minimales auxquelles sont
-soumis les candidats au permis de la catégorie D1 (voitures automobiles affectées au
-transport de personnes à titre professionnel et dont le nombre de places assises est
-supérieur à huit mais n’excède pas seize, outre le siège du conducteur) de l’OAC.93
-Art. 8394
+Art. 83122
 
 Conditions particulières
 
-1 …95
-2 Le candidat au permis de conduire de la catégorie C doit établir qu’il a une pratique
-de la navigation de 150 jours. S’il est titulaire d’un permis de la catégorie B pour
-bateaux de moins de 60 personnes, 10 jours sont suffisants.
+1 …123
+115
+116
+117
+118
+119
+120
+121
+122
 
-89
-90
-91
-92
-93
-94
-95
+40
 
+RS 747.201.7
 Introduit par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
 (RO 2007 2275).
-Introduit par le ch. I de l’O du 11 sept. 1991 (RO 1992 219). Nouvelle teneur selon le ch. I
-de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001 (RO 2001 1089).
+Introduit par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 2275).
+Introduit par le ch. I de l’O du 11 sept. 1991 (RO 1992 219). Nouvelle teneur selon le
+ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001 (RO 2001 1089).
 RS 741.51
-Introduit par le ch. I de l’O du 11 sept. 1991 (RO 1992 219). Nouvelle teneur selon le ch. I
-de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007 (RO 2007 2275).
-Introduit par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 2275).
+Introduit par le ch. I de l’O du 11 sept. 1991 (RO 1992 219). Nouvelle teneur selon le
+ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014 (RO 2014 261).
+Introduit par le ch. I de l’O du 2 mai 2007 (RO 2007 2275). Abrogé par le ch. I de l’O
+du 15 janv. 2014, avec effet au 15 fév. 2014 (RO 2014 261).
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
 (RO 1992 219).
-Abrogé par le ch. I de l’O du 2 mai 2007, avec effet au 1er déc. 2007 (RO 2007 2275).
 
-31
+O sur la navigation intérieure
 
 747.201.1
 
-Navigation
-
+2 Le candidat au permis de conduire de la catégorie C doit établir qu’il a une pratique
+de la navigation de 150 jours. S’il est titulaire d’un permis de la catégorie B pour
+bateaux de moins de 60 personnes, 10 jours sont suffisants.
 3 Le temps de navigation doit avoir été accompli à bord d’un bateau de la même
 
 catégorie que celle pour laquelle le permis de conduire sera valable. Le nombre de
@@ -2234,20 +2905,26 @@ lorsque le temps d’instruction ou de navigation effectué ce jour-là à bord 
 a duré au moins 5 heures.
 4 Les conducteurs de bateaux à passagers sont soumis aux dispositions de l’ordon-
 
-nance du 14 mars 1994 sur la construction des bateaux96 et aux dispositions d’exécution du département.97
+nance du 14 mars 1994 sur la construction des bateaux124 et aux dispositions
+d’exécution du département.125
 Art. 84
 
 Etablissement du permis
 
 1 Le permis de conduire doit être établi selon les modèles de l’annexe 5. Le Dépar-
 
-tement fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC) y fixe la forme et le contenu du permis de conduire.98
-2 Lorsque la Confédération n’est pas compétente, le permis de conduire est établi par
+tement fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC) y fixe la forme et le contenu du permis de conduire.126
+2 Lorsque la Confédération n’est pas compétente, le permis de conduire, la patente
 
-le canton dans lequel le candidat a son domicile ou séjourne de manière permanente.
-S’il n’est pas possible d’obtenir des permis dans le canton de domicile ou de séjour,
-c’est celui du lieu où stationne le bateau qui est compétent. A défaut, le permis est
-établi par le canton choisi par le candidat.99
+radar et l’autorisation officielle de naviguer au radar sont établis par le canton dans
+lequel le candidat est domicilié ou séjourne de manière permanente. S’il n’est pas
+possible d’obtenir des permis, des patentes radar ou des autorisations officielles de
+naviguer au radar dans le canton de domicile ou de séjour, c’est celui du lieu où
+stationne le bateau qui est compétent. A défaut, le permis, la patente radar ou
+l’autorisation officielle de naviguer au radar sont établis par le canton choisi par le
+candidat.127
+2bis Toute personne physique peut être titulaire d’un permis de conduire national au
+plus.128
 3 Lorsque le titulaire d’un permis de conduire, délivré par une autorité cantonale,
 
 prend domicile dans un autre canton, il doit échanger son permis, dans les 14 jours,
@@ -2256,7 +2933,27 @@ contre un permis établi par le canton de son nouveau domicile.
 
 un duplicata désigné comme tel. S’il retrouve le document original, le titulaire doit
 restituer spontanément le duplicata à l’autorité qui l’a établi.
+123
+124
+125
+
+Abrogé par le ch. I de l’O du 2 mai 2007, avec effet au 1er déc. 2007 (RO 2007 2275).
+RS 747.201.7
+Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 2275).
+126 Nouvelle teneur selon le ch. I de l’O du 18 juin 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 3221).
+127 Nouvelle teneur selon le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014
+(RO 2014 261).
+128 Introduit par le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014
+(RO 2014 261).
+
+41
+
+747.201.1
 Art. 85
+
+Navigation
 
 Modifications et compléments
 
@@ -2268,32 +2965,13 @@ permis de conduire.
 présentant le document tout fait qui nécessite une modification ou un complément du
 permis de conduire ou qui entraîne le remplacement.
 
-96
-97
-98
-99
-
-32
-
-RS 747.201.7
-Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 2275).
-Nouvelle teneur selon le ch. I de l’O du 18 juin 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 3221).
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
-
-Navigation intérieure. O
-
 312
 
 Examen
 
-Art. 86100
+Art. 86129
 
 Généralités
-
-747.201.1
 
 1 Le candidat au permis de conduire doit prouver son aptitude lors d’un examen
 
@@ -2305,8 +2983,8 @@ définie à l’art. 84, al. 2, l’examen peut être subi dans un autre canton.
 3 L’admission à l’examen et l’ampleur des examens théorique et pratique pour les
 
 permis de la catégorie B, y compris ses sous-catégories, sont régies par les art. 43 et
-45 de l’ordonnance du 14 mars 1994 sur la construction des bateaux101 et les dispositions d’exécution du département.102
-3bis et 3ter …103
+45 de l’ordonnance du 14 mars 1994 sur la construction des bateaux130 et les dispositions d’exécution du département.131
+3bis et 3ter …132
 4 Ne devront se soumettre qu’à un examen pratique:
 
 a.
@@ -2322,25 +3000,21 @@ c.
 
 les candidats au permis de conduire des catégories A ou D, s’ils sont titulaires d’un permis de la catégorie E.
 
-Art. 87104
+Art. 87133
 
-Examen théorique
+Examen théorique en vue de l’obtention du permis de conduire134
 
 1 L’examen théorique a pour but d’établir si le candidat connaît les règles et les bases
 
-de la navigation.105
-2 Une nouvelle épreuve théorique est exigée lorsque le candidat ne subit pas l’exa-
+de la navigation.135
+129
+130
+131
+132
+133
+134
 
-men pratique dans les 18 mois qui suivent la réussite de l’épreuve théorique. Ce délai
-peut être prolongé de six mois si son expiration est annoncée et si l’examen pratique
-ne peut avoir lieu qu’à une date ultérieure.
-
-100
-101
-102
-103
-104
-105
+42
 
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
 (RO 1992 219).
@@ -2351,17 +3025,21 @@ Introduits par le ch. I de l’O du 9 mars 2001 (RO 2001 1089). Abrogés par le 
 du 2 mai 2007, avec effet au 1er déc. 2007 (RO 2007 2275).
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le
 1er janv. 1992 (RO 1992 219).
-Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 2275).
+Nouvelle teneur selon le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014
+(RO 2014 261).
 
-33
+O sur la navigation intérieure
 
 747.201.1
+
+2 Une nouvelle épreuve théorique est exigée lorsque le candidat ne subit pas l’exa-
+
+men pratique dans les 18 mois qui suivent la réussite de l’épreuve théorique. Ce délai
+peut être prolongé de six mois si son expiration est annoncée et si l’examen pratique
+ne peut avoir lieu qu’à une date ultérieure.
 Art. 88
 
-Navigation
-
-Examen pratique
+Examen pratique en vue de l’obtention du permis de conduire136
 
 1 L’examen pratique a pour but d’établir si le candidat est capable de conduire un
 
@@ -2371,27 +3049,78 @@ bateau de manière sûre, conformément aux règles de circulation et dans des c
 veut obtenir le permis.
 3 L’examen pratique de la catégorie D ne peut se dérouler que lorsque le vent atteint
 
-au moins la force 2 sur l’échelle de Beaufort.106
+au moins la force 2 sur l’échelle de Beaufort.137
 4 L’examen pratique ne peut avoir lieu que lorsque l’épreuve théorique a été réus-
 
-sie.107
+sie.138
+Art. 88a139
+
+Obtention de la patente radar et de l’autorisation officielle
+de naviguer au radar
+
+1 Quiconque souhaite obtenir une patente radar ou une autorisation officielle de
+
+naviguer au radar doit attester de sa qualification lors d’un examen théorique et d’un
+examen pratique. L’examen pratique ne peut avoir lieu que lorsque l’examen théorique a été réussi.
+2 Sont admises à l’examen en vue de l’obtention de la patente radar uniquement les
+
+personnes qui ont accompli un cours de formation ad hoc. Des organisations reconnues par l’Office fédéral des transports (OFT) donnent des cours de formation et font
+passer les examens en vue de l’obtention de la patente radar. L’OFT fixe les exigences en matière d’organisation, de contenu de la formation et des examens dans une
+directive.
+3 Sont admises à l’examen en vue de l’obtention de l’autorisation officielle de navi-
+
+guer au radar uniquement les personnes qui ont accompli un cours de formation ad
+hoc. Ce cours doit être suivi auprès d’une entreprise appropriée, sous la direction
+d’un instructeur titulaire de la patente radar. L’examen est mené par l’instructeur de
+l’entreprise.
+
+135
+136
+137
+138
+139
+
+Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 2275).
+Nouvelle teneur selon le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014
+(RO 2014 261).
+Introduit par le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
+Introduit par le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
+Introduit par le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014
+(RO 2014 261).
+
+43
+
+747.201.1
+
+Navigation
+
+4 Les examens donnent lieu à un procès-verbal à présenter à l’autorité compétente
+
+pour l’établissement de la patente radar ou de l’autorisation officielle de naviguer au
+radar. La patente et l’autorisation sont octroyées par une inscription dans le permis
+de conduire.
 Art. 89
 
 Répétition de l’examen
 
-1 Celui qui échoue à l’examen théorique ou pratique a la faculté de le répéter. La
+1 Quiconque échoue à l’examen théorique ou pratique en vue de l’obtention du
 
-répétition porte sur l’ensemble de la matière pour l’examen théorique; en ce qui concerne l’examen pratique, elle peut être limitée à la partie pour laquelle le candidat a
-échoué.
+permis de conduire, de la patente radar ou d’une autorisation officielle de naviguer
+au radar a la possibilité de le répéter. La répétition porte sur l’ensemble de la matière
+pour l’examen théorique; en ce qui concerne l’examen pratique, elle peut être limitée
+à la partie pour laquelle le candidat a échoué.140
 2 L’examen pratique peut être répété après un délai d’un mois au plus tôt. Cette dis-
 
-position ne s’applique pas aux examens des conducteurs de bateaux militaires.108
+position ne s’applique pas aux examens des conducteurs de bateaux militaires.141
 
 313
 
 Documents étrangers et internationaux
 
-Art. 90109
+Art. 90142
 
 Etablissement des documents
 
@@ -2401,34 +3130,11 @@ sur demande, obtenir de l’autorité qui a délivré le permis national un cert
 l’annexe 6. Le certificat n’est pas reconnu en tant que permis valable sur les eaux
 suisses.
 1bis Le champ de validité du certificat international établi sur la base des permis de
-conduire selon l’al. 1 doit être limité aux voies d’eau navigables intérieures. 110
+conduire selon l’al. 1 doit être limité aux voies d’eau navigables intérieures. 143
 2 Le certificat international établi en Suisse est valable aussi longtemps que son
 
 détenteur est en mesure de présenter un permis de conduire des bateaux suisse valable, mais au plus dix ans à compter de son établissement.
-106
-107
-108
-109
-110
-
-34
-
-Introduit par le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
-Introduit par le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le
-1er janv. 1992 (RO 1992 219).
-Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 2275).
-Introduit par le ch. I de l’O du 18 juin 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 3221).
-
-Navigation intérieure. O
-
-Art. 91111
-
-747.201.1
+Art. 91144
 
 Reconnaissance des documents
 
@@ -2437,22 +3143,42 @@ Reconnaissance des documents
 suisse de la catégorie pour laquelle il est en mesure de présenter l’un des documents
 suivants:
 a.
+140
+141
+142
+143
+144
+
+44
 
 un permis de conduire national;
+Nouvelle teneur selon le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014
+(RO 2014 261).
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le
+1er janv. 1992 (RO 1992 219).
+Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 2275).
+Introduit par le ch. I de l’O du 18 juin 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 3221).
+Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 2275).
+
+O sur la navigation intérieure
 
 b.
+
+747.201.1
 
 un certificat international délivré sur la base de la résolution no 40 de la
 Commission économique pour l’Europe des Nations Unies.
 
 2 Il est autorisé à conduire son bateau étranger s’il ressort de l’un des documents
 visés à l’al. 1 qu’il est autorisé à conduire ce bateau dans son pays.
-3 Pour autant qu’ils aient atteint l’âge minimum fixé à l’art. 82, les ressortissants des
-Etats qui assurent la réciprocité aux titulaires de permis de conduire ou de certificats
-suisses bénéficient des dispositions visées aux al. 1 et 2. L’Office fédéral des transports tient une liste de ces Etats.
+3 Pour autant qu’ils aient atteint l’âge minimum fixé à l’art. 82, les titulaires de
+permis bénéficient des dispositions visées aux al. 1 et 2.145
 4 Le certificat international doit être établi selon les modèles 1 ou 2 de l’annexe 6.
 
-Art. 91a112
+Art. 91a146
 
 Obtention du permis de conduire suisse
 
@@ -2486,22 +3212,33 @@ sont fixés au même article.
 permis international ou étranger, avaient leur domicile dans l’Etat où l’examen a été
 subi. Les permis obtenus à l’étranger par des personnes domiciliées en Suisse peuvent aussi être reconnus pour autant qu’ils ont été obtenus lors d’un séjour d’au
 moins douze mois consécutifs dans l’Etat qui les a délivrés.
-111
+6 …147
 
-Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 2275).
-112 Introduit par le ch. I de l’O du 8 avril 1998, en vigueur depuis le 15 mai 1998
+Art. 91b148
+
+Reconnaissance de patentes radar étrangères
+
+Sur demande du titulaire d’une patente radar étrangère, l’autorité compétente peut lui
+délivrer sans examen une patente radar suisse, à condition que le titulaire de la paten145
+
+Nouvelle teneur selon le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014
+(RO 2014 261).
+146 Introduit par le ch. I de l’O du 8 avril 1998, en vigueur depuis le 15 mai 1998
 (RO 1998 1476).
+147 Abrogé par le ch. I de l’O du 15 janv. 2014, avec effet au 15 fév. 2014 (RO 2014 261).
+148 Introduit par le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014
+(RO 2014 261).
 
-35
+45
 
 747.201.1
 
 Navigation
 
-6 Les autorités consignent dans le permis international ou étranger qu’il n’est pas
-
-valable en Suisse et le restituent à l’ayant droit. Le contenu des permis est enregistré.
+te atteste qu’il a suivi une formation et réussi un examen théorique et pratique auprès
+d’une organisation ou administration reconnue dans le pays où la patente a été établie
+et que la formation, l’examen et l’organisation satisfont à des exigences au moins
+équivalentes à celles de la directive de l’OFT (art. 88a, al. 2).
 
 32
 321
@@ -2509,7 +3246,7 @@ valable en Suisse et le restituent à l’ayant droit. Le contenu des permis est
 Bateaux
 Permis de navigation
 
-Art. 92113
+Art. 92149
 
 Permis de bateaux soumis à des signes distinctifs
 
@@ -2526,17 +3263,20 @@ a.
 
 l’admission normale de bateaux;
 
-b.114 l’admission de bateaux n’ayant pas fait l’objet d’un placement sous régime
+b.150 l’admission de bateaux n’ayant pas fait l’objet d’un placement sous régime
 douanier;
 c.
 
 l’admission de bateaux d’entreprises de la construction navale ainsi que du
-commerce de bateaux et de moteurs marins (permis de navigation collectif).115
+commerce de bateaux et de moteurs marins (permis de navigation collectif).151
 
 2 Les permis pour l’admission normale et ceux pour l’admission de bateaux n’ayant
 
 pas fait l’objet d’un placement sous régime douanier se répartissent en permis
-pour:116
+pour:152
+
+149
+
 a.
 
 bateaux motorisés (bateau à moteur, bateau à vapeur, etc.);
@@ -2558,44 +3298,42 @@ e.
 bateaux de construction particulière (bateau à coussins d’air, bateau à ailes
 portantes, sous-marin, etc.).
 
+Nouvelle teneur selon le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
+(RO 2001 1089).
+150 Nouvelle teneur selon le ch. 37 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+151 Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
+152 Nouvelle teneur selon le ch. 37 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+
+46
+
+O sur la navigation intérieure
+
 Art. 94
+
+747.201.1
 
 Conditions et restrictions
 
 1 Le permis de navigation peut être assorti de conditions.
 2 Le permis peut être limité à certains plans d’eau ou secteurs.
-113
-
-Nouvelle teneur selon le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
-(RO 2001 1089).
-114 Nouvelle teneur selon le ch. 37 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RO 2007 1469).
-115 Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
-116 Nouvelle teneur selon le ch. 37 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RO 2007 1469).
-
-36
-
-Navigation intérieure. O
-
-747.201.1
-
 3
 
 Le détenteur d’un bateau qui loue ce dernier (leasing) peut demander à l’autorité
 d’admission, par un formulaire officiel, que le changement de détenteur soit soumis à
 l’autorisation de la société de leasing. L’autorité d’admission inscrit cette restriction
 dans le permis de navigation et, pendant toute la durée de l’inscription, conserve
-l’original du formulaire ou une copie pouvant être reproduite d’une autre manière.117
+l’original du formulaire ou une copie pouvant être reproduite d’une autre manière.153
 
 Art. 95
 
-Validité territoriale118
+Validité territoriale154
 
 1 Sous réserve de l’art. 94, al. 2, le permis de navigation est valable dans toutes les
 
-eaux ouvertes à la navigation, y compris les eaux limitrophes.119
+eaux ouvertes à la navigation, y compris les eaux limitrophes.155
 2 Il n’est cependant pas valable:
 
 a.
@@ -2607,10 +3345,10 @@ mélange de carburant et de lubrifiant et dont la puissance dépasse 7,4 kW;
 b.
 
 sur le Rhin, en aval du pont routier de Rheinfelden jusqu’à «Mittlere Rheinbrücke» à Bâle, pour les bateaux dont le déplacement est égal ou supérieur à
-100 m3, ainsi que pour ceux d’une longueur de 20 m ou davantage.120
+100 m3, ainsi que pour ceux d’une longueur de 20 m ou davantage.156
 
 3 Les permis de bateaux n’ayant pas fait l’objet d’un placement sous régime douanier
-ne sont valables que pour la durée de l’autorisation douanière.121
+ne sont valables que pour la durée de l’autorisation douanière.157
 
 Art. 96
 
@@ -2626,7 +3364,7 @@ b.
 
 l’attestation de l’assurance-responsabilité civile est fournie;
 
-c.122 l’origine suisse, le dédouanement ou l’exonération sont établis;
+c.158 l’origine suisse, le dédouanement ou l’exonération sont établis;
 d.
 
 le bateau a été inspecté.
@@ -2634,16 +3372,12 @@ le bateau a été inspecté.
 1bis La conformité des bateaux de sport aux prescriptions relatives à la construction
 
 est établie lorsqu’ils disposent d’une déclaration de conformité telle que visée aux
-art. 148j ou 148k et d’une attestation du résultat de l’inspection officielle visée à
-l’art. 100, al. 2.123
-
-117
-118
-119
-120
-121
-122
-123
+153
+154
+155
+156
+157
+158
 
 Introduit par le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
 (RO 2001 1089).
@@ -2657,24 +3391,24 @@ Nouvelle teneur selon le ch. 37 de l’annexe 4 à l’O du 1er nov. 2006 sur le
 en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
 (RO 2007 2275).
-Introduit par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 2275).
 
-37
+47
 
 747.201.1
 
 Navigation
 
+art. 148j ou 148k et d’une attestation du résultat de l’inspection officielle visée à
+l’art. 100, al. 2.159
 2 Les bateaux que leur mode de construction ou d’exploitation destine avant tout à
 
 l’habitation (par exemple, maisons ou habitations flottantes) et les véhicules amphibies ne sont pas admis.
 3 Le Département édicte les dispositions nécessaires pour autoriser les bateaux dont
 
-la construction ou le moteur est inhabituel ou nouveau.124
+la construction ou le moteur est inhabituel ou nouveau.160
 4 L’Administration fédérale des douanes renseigne les autorités d’admission sur les
 
-catégories de bateaux pour lesquelles il n’est pas nécessaire d’obtenir une autorisation ou d’apporter la preuve du placement sous régime douanier. Aucune autorisation n’est nécessaire pour l’octroi d’un permis de navigation collectif.125
+catégories de bateaux pour lesquelles il n’est pas nécessaire d’obtenir une autorisation ou d’apporter la preuve du placement sous régime douanier. Aucune autorisation n’est nécessaire pour l’octroi d’un permis de navigation collectif.161
 5 Lorsque l’autorité d’admission est confrontée à un permis de navigation qui con-
 
 tient l’inscription visée à l’art. 94, al. 3, elle refuse:
@@ -2688,11 +3422,11 @@ l’établissement d’un permis de navigation au nom du nouveau détenteur;
 
 c.
 
-la radiation de l’inscription.126
+la radiation de l’inscription.162
 
 6 Le refus selon l’al. 5 est caduc lorsqu’il existe une approbation écrite de la société
 
-de leasing ou un jugement exécutoire sur les rapports de propriété.127
+de leasing ou un jugement exécutoire sur les rapports de propriété.163
 7 Un bateau est considéré comme un effet de déménagement lorsqu’il est mis sur le
 
 marché en Suisse par une personne physique qui quitte son domicile à l’étranger
@@ -2700,17 +3434,20 @@ pour s’établir en Suisse. La copie de la déclaration «traitement en douane 
 de déménagement» (formulaire 18.44) munie du timbre du bureau de douane en
 établit la preuve. Ce document doit montrer que l’importation du bateau découle
 d’un transfert de domicile depuis l’étranger vers le territoire douanier suisse. Le
-bateau doit avoir été utilisé au moins six mois à l’étranger par la personne s’établissant en Suisse. L’importation du bateau doit coïncider avec le transfert de domicile. Le propriétaire du bateau est tenu d’attester le respect des présentes dispositions.128
+bateau doit avoir été utilisé au moins six mois à l’étranger par la personne s’établissant en Suisse. L’importation du bateau doit coïncider avec le transfert de domicile. Le propriétaire du bateau est tenu d’attester le respect des présentes dispositions.164
 
-124
-125
+159
+160
+161
 
-126
-127
-128
+162
+163
+164
 
-38
+48
 
+Introduit par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 2275).
 Introduit par le ch. I de l’O du 11 sept. 1991 (RO 1992 219). Nouvelle teneur selon le ch. I
 de l’O du 8 avril 1998, en vigueur depuis le 15 mai 1998 (RO 1998 1476)
 Introduit par le ch. I de l’O du 11 sept. 1991 (RO 1992 219). Nouvelle teneur selon le
@@ -2723,9 +3460,9 @@ Introduit par le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 200
 Introduit par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
 (RO 2007 2275).
 
-Navigation intérieure. O
+O sur la navigation intérieure
 
-Art. 96a129
+Art. 96a165
 
 747.201.1
 
@@ -2744,7 +3481,7 @@ b.
 sont en mesure de prouver qu’une personne travaillant dans l’entreprise possède les connaissances et les acquis professionnels nécessaires à la conduite
 de bateaux non inspectés;
 
-c.130 ont conclu une assurance-responsabilité civile (couverture minimale deux
+c.166 ont conclu une assurance-responsabilité civile (couverture minimale deux
 millions de francs par accident) pour les dommages causés aux personnes et
 aux biens par des bateaux au bénéfice d’un permis de navigation collectif.
 2 Sont autorisés à conduire un bateau avec un permis de navigation collectif:
@@ -2758,7 +3495,7 @@ b.
 les membres de la famille du propriétaire ou du chef de l’entreprise, pour
 autant qu’ils fassent ménage commun avec celui-ci;
 
-c.131 les experts de l’autorité d’admission et de l’organe d’homologation.
+c.167 les experts de l’autorité d’admission et de l’organe d’homologation.
 Ils doivent être en possession du permis de conduire nécessaire.
 3 Le permis de navigation collectif ne peut être utilisé que:
 
@@ -2773,7 +3510,7 @@ des types, les inspections officielles et le commerce de bateaux, ainsi que
 pour les réparations, les transformations et les autres travaux réalisés sur des
 bateaux;
 
-c.132 pour d’autres courses gratuites si le bateau a fait l’objet d’un placement sous
+c.168 pour d’autres courses gratuites si le bateau a fait l’objet d’un placement sous
 régime douanier.
 4 Au même titre que tout détenteur, le titulaire du permis de navigation collectif est
 
@@ -2785,12 +3522,12 @@ Etablissement du permis
 
 1 Le permis de navigation est établi selon les modèles 1 ou 3 de l’annexe 7. Le
 
-département y fixe la forme et le contenu du permis de navigation.133
-129
-130
-131
-132
-133
+département y fixe la forme et le contenu du permis de navigation.169
+165
+166
+167
+168
+169
 
 Introduit par le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
 (RO 1992 219).
@@ -2803,7 +3540,7 @@ en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
 (RO 2007 2275).
 
-39
+49
 
 747.201.1
 
@@ -2824,10 +3561,10 @@ de, un duplicata désigné comme tel. S’il retrouve le document original, le t
 doit restituer spontanément le duplicata à l’autorité qui l’a établi.
 5 Le permis de navigation collectif est délivré par le canton où se trouve le siège
 
-social de l’entreprise; il est établi au nom de l’entreprise ou de son directeur responsable.134
+social de l’entreprise; il est établi au nom de l’entreprise ou de son directeur responsable.170
 6 Lorsque plusieurs personnes sont détenteurs d’un bateau, elles désignent aux auto-
 
-rités d’admission le représentant responsable qui est inscrit dans le permis de navigation en tant que détenteur.135
+rités d’admission le représentant responsable qui est inscrit dans le permis de navigation en tant que détenteur.171
 Art. 98
 
 Modification et compléments
@@ -2844,37 +3581,37 @@ au permis de navigation ou qui en entraîne le remplacement.
 
 Inspection
 
-Art. 99136
+Art. 99172
 
 Généralités
 
 1 En règle générale, le bateau sera mis à l’eau et présenté lège à l’inspection. Il doit
 
-être propre et accessible dans toutes ses parties essentielles.137
+être propre et accessible dans toutes ses parties essentielles.173
 2 Les personnes chargées de la présentation du bateau doivent accorder bénévole-
 
 ment l’aide nécessaire lors de l’inspection et fournir gratuitement le matériel nécessaire.
-134
+170
 
 Introduit par le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
 (RO 1992 219).
-135 Introduit par le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
+171 Introduit par le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
 (RO 2001 1089).
-136 Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+172 Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
 (RO 1992 219).
-137 Nouvelle teneur selon le ch. I de l’O du 8 avril 1998, en vigueur depuis le 15 mai 1998
+173 Nouvelle teneur selon le ch. I de l’O du 8 avril 1998, en vigueur depuis le 15 mai 1998
 (RO 1998 1476)
 
-40
+50
 
-Navigation intérieure. O
+O sur la navigation intérieure
 
 747.201.1
 
 3 Lorsque la sécurité ou la protection de l’environnement l’exigent, l’autorité com-
 
 pétente peut demander que les compartiments fermés soient rendus accessibles.
-Art. 100138
+Art. 100174
 
 Inspection officielle d’admission
 
@@ -2887,7 +3624,7 @@ déterminer la surface vélique selon l’annexe 12.
 
 gramme de l’annexe 32 si les dispositions des art. 18a, 19, 24, 25, 107, al. 1 et 2, 108
 et 109 sont respectées.
-3 Tous les bateaux homologués en Suisse sont dispensés de l’inspection officielle.139
+3 Tous les bateaux homologués en Suisse sont dispensés de l’inspection officielle.175
 4 Pour les bateaux mentionnés à l’al. 3, il y a lieu d’établir le procès-verbal d’ad-
 
 mission selon l’annexe 33. Ce document et les procès-verbaux visés à l’annexe 32
@@ -2898,8 +3635,8 @@ premier permis de navigation, cela sous forme de l’original ou d’une copie p
 
 totale des moteurs de propulsion dépasse 40 kW et pour lesquels un procès-verbal de
 mesure des émissions sonores n’a pas été établi se limite aux émissions sonores
-mesurées selon l’annexe 10.140
-Art. 100a141
+mesurées selon l’annexe 10.176
+Art. 100a177
 
 Etablissement du procès-verbal d’admission
 
@@ -2908,19 +3645,19 @@ Etablissement du procès-verbal d’admission
 sport ou de plaisance, l’autorité peut déléguer l’établissement du procès-verbal
 d’admission visé à l’annexe 33 à des personnes ou à des entreprises à condition que
 celles-ci soient titulaires d’un permis de navigation collectif et en mesure d’effectuer
-un travail de contrôle et de vérification irréprochable.142
+un travail de contrôle et de vérification irréprochable.178
 2 La personne ou l’entreprise habilitée doit confirmer sur le procès-verbal d’admis-
 
 sion qu’elle a contrôlé les points selon le programme de contrôle des bateaux de
 sport ou de plaisance et que les documents et procès-verbaux requis sont disponibles.
 L’autorité procède à des sondages. Elle peut retirer l’autorisation en cas de défauts
-graves ou répétés.143
-138
-139
-140
-141
-142
-143
+graves ou répétés.179
+174
+175
+176
+177
+178
+179
 
 Nouvelle teneur selon le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
 (RO 2001 1089).
@@ -2935,7 +3672,7 @@ Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er 
 Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
 (RO 2007 2275).
 
-41
+51
 
 747.201.1
 
@@ -2970,36 +3707,37 @@ de deux ans pour les bateaux de location;
 c.
 
 de trois ans pour les rafts, les bateaux à marchandises et les autres
-bateaux.144
+bateaux.180
 
 2 Dans des cas particuliers ainsi que pour certaines installations, l’autorité compé-
 
-tente peut fixer d’autres délais.145
+tente peut fixer d’autres délais.181
 3 Les délais pour l’inspection périodique des installations à gaz liquides montées sur
 
 des bateaux immatriculés, à l’exception des bateaux à passagers, sont régis par les
 dispositions de la directive mentionnée à l’annexe 17. Pour les bateaux à passagers,
 on appliquera les dispositions d’exécution du département concernant l’art. 50 de
-l’ordonnance du 14 mars 1994 sur la construction des bateaux146.147
+l’ordonnance du 14 mars 1994 sur la construction des bateaux182.183
 4 Les délais pour l’inspection périodique des installations électriques des bateaux
 
 immatriculés sont régis par les prescriptions fédérales sur les installations à courant
-fort et à courant faible.148
-Art. 102149
+fort et à courant faible.184
+5 L’inspection périodique des bateaux de plaisance et de sport a lieu dans l’eau.
 
-Inspection spéciale
+L’autorité compétente peut exiger que l’inspection de ces bateaux ait lieu à sec.185
+6 Pour tous les autres bateaux, l’autorité compétente décide si l’inspection périodique
 
-Après toute modification ou remise en état importante qui touche à la résistance de la
-coque, à des caractéristiques de construction mentionnées dans le permis de navigation, à la stabilité ou à la sécurité, le propriétaire ou détenteur est tenu de présenter le
-bateau à une nouvelle inspection avant la remise en service.
-144
-145
-146
-147
-148
-149
+a lieu sur le bateau à sec ou dans l’eau.186
 
-42
+180
+181
+182
+183
+184
+185
+186
+
+52
 
 Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
 (RO 2007 2275).
@@ -3010,14 +3748,23 @@ Introduit par le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 200
 (RO 2001 1089).
 Introduit par le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
 (RO 2001 1089).
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
+Introduit par le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014
+(RO 2014 261).
+Introduit par le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014
+(RO 2014 261).
 
-Navigation intérieure. O
+O sur la navigation intérieure
 
-Art. 103
+Art. 102187
 
 747.201.1
+
+Inspection spéciale
+
+Après toute modification ou remise en état importante qui touche à la résistance de la
+coque, à des caractéristiques de construction mentionnées dans le permis de navigation, à la stabilité ou à la sécurité, le propriétaire ou détenteur est tenu de présenter le
+bateau à une nouvelle inspection avant la remise en service.
+Art. 103
 
 Inspection d’office
 
@@ -3040,64 +3787,58 @@ Obligation d’avoir des signes distinctifs et une autorisation
 
 1 L’obligation de porter des signes distinctifs conformément à l’art. 16 s’applique
 
-sans restrictions aux bateaux qui ont leur lieu d’attache à l’étranger.150
+sans restrictions aux bateaux qui ont leur lieu d’attache à l’étranger.188
 2 Une autorisation est nécessaire pour la mise en service ou le stationnement sur les
 
 eaux publiques de bateaux qui ont leur lieu d’attache à l’étranger. Elle est délivrée
 par le canton sur le territoire duquel le bateau étranger est mis à l’eau ou stationné
-pour la première fois après le passage de la frontière.151
+pour la première fois après le passage de la frontière.189
 3 L’autorisation est valable à partir de la date d’établissement jusqu’à la fin du mois
 
-suivant, dans toutes les eaux ouvertes à la navigation.152 Demeurent réservées les
+suivant, dans toutes les eaux ouvertes à la navigation.190 Demeurent réservées les
 restrictions de caractère général en vigueur sur certains plans d’eau en application du
 droit cantonal ou intercantonal. L’autorisation ne peut être renouvelée durant l’année
 civile.
 4 L’autorité compétente peut autoriser des exceptions aux dispositions des al. 1 et 2
 
 pour les bateaux qui prennent part à des manifestations nautiques.
+
+187
+
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
+188 Nouvelle teneur selon le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
+(RO 2001 1089).
+189 Nouvelle teneur selon le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
+(RO 2001 1089).
+190 Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
+
+53
+
+747.201.1
 Art. 106
+
+Navigation
 
 Conditions et établissement de l’autorisation
 
 1 L’autorisation pour les bateaux ayant leur lieu d’attache à l’étranger est accordée
 
-si:153
+si:191
 a.
 
 le bateau est construit et équipé de manière que les prescriptions de circulation puissent être observées;
 
-b.154 aucune pollution des eaux ou émission importante n’est à craindre;
-150
-151
-152
-153
-154
-
-Nouvelle teneur selon le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
-(RO 2001 1089).
-Nouvelle teneur selon le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
-(RO 2001 1089).
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
-Nouvelle teneur selon le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
-(RO 2001 1089).
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
-
-43
-
-747.201.1
-
-Navigation
-
-c.155 le propriétaire ou détenteur peut présenter un permis de conduire national ou
+b.192 aucune pollution des eaux ou émission importante n’est à craindre;
+c.193 le propriétaire ou détenteur peut présenter un permis de conduire national ou
 un certificat international de conducteur de bateau de plaisance ou de bateau
 de sport tel que visé à l’art. 91, al. 1, let. b.
-d.156 l’attestation d’assurance-responsabilité civile prescrite ou une police d’assurance-responsabilité civile accompagnée d’une quittance attestant que la
+d.194 l’attestation d’assurance-responsabilité civile prescrite ou une police d’assurance-responsabilité civile accompagnée d’une quittance attestant que la
 prime annuelle a été payée sont fournies; elles doivent garantir la couverture
 minimale exigée en Suisse ou certifier que le propriétaire ou détenteur a versé à l’autorité une prime d’assurance collective;
-e.157 le propriétaire ou détenteur peut établir qu’il a son domicile à l’étranger.
-2 L’autorisation est établie selon le modèle 1 de l’annexe 7.158
+e.195 le propriétaire ou détenteur peut établir qu’il a son domicile à l’étranger.
+2 L’autorisation est établie selon le modèle 1 de l’annexe 7.196
 
 4
 41
@@ -3129,43 +3870,43 @@ les propriétés de l’eau ne puissent être altérées.
 2 Peuvent seuls être utilisés des matériaux de construction appropriés. Les propriétés
 
 de matériaux nouveaux dont on ignore s’ils sont appropriés, doivent être démontrées.
+191
+192
+193
+194
+195
+196
+
+54
+
+Nouvelle teneur selon le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
+(RO 2001 1089).
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
+Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 2275).
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
+Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 2275).
+
+O sur la navigation intérieure
+
+747.201.1
+
 3 L’autorité compétente peut exiger la classification de bateaux de construction par-
 
 ticulière (bateau à coussins d’air, bateau à ailes portantes, sous-marin, etc.) par une
-société de classification reconnue.159
-Art. 107a160
+société de classification reconnue.197
+Art. 107a198
 
 Dispositions non applicables
 
 1 Les art. 110 à 120, 121, al. 1 et 2, 122 à 125, 126, al. 1 à 3 et 5 à 7, 127, 128 et 129
 
-ne s’appliquent pas aux bateaux de sport au sens de l’art. 2, let. a, ch. 15.161
-155
-156
-157
-158
-159
-160
-
-44
-
-Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 2275).
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
-Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 2275).
-Introduit par le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
-Introduit par le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
-(RO 2001 1089).
-
-Navigation intérieure. O
-
-747.201.1
-
+ne s’appliquent pas aux bateaux de sport au sens de l’art. 2, let. a, ch. 15.199
 2 L’art. 125 (installations électriques) ne s’applique pas aux bateaux de plaisance
 
 dont la tension n’excède pas 24 V.
@@ -3173,14 +3914,9 @@ dont la tension n’excède pas 24 V.
 
 ni aux bateaux de sport motorisés dont la puissance est inférieure à 30 kW, ni aux
 bateaux qui ne portent que le feu blanc prévu par l’art. 25, al. 1.
-4 …162
-5 L’art. 134, al. 5, ne s’applique pas aux bateaux de plaisance ou de sport motorisés
+4 …200
+5 et 6 …201
 
-dont la puissance est inférieure à 30 kW.
-6 L’art. 134, al. 5, ne s’applique pas aux bateaux à voile dont la surface vélique est
-
-inférieure à 15 m2 ni aux bateaux à rames, même s’ils sont considérés comme
-bateaux de sport au sens de l’art. 2, let. 1bis.
 Art. 108
 
 Protection des eaux
@@ -3195,9 +3931,9 @@ parois d’un récipient contenant des substances dangereuses pour l’eau.
 3 Des récipients de récupération seront installés sous les moteurs fixes et agrégats
 
 semblables, à moins que d’autres mesures ne garantissent qu’aucune substance dangereuse pour l’eau ne peut s’écouler et se répandre dans l’eau.
-4 …163
+4 …202
 
-Art. 109164
+Art. 109203
 
 Emissions sonores d’exploitation
 
@@ -3209,34 +3945,40 @@ Emissions sonores d’exploitation
 2 Des dispositions appropriées doivent être prises contre les émissions sonores d’ex-
 
 ploitation excessives.
+
+197
+198
+199
+200
+201
+202
+203
+
+Introduit par le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
+Introduit par le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
+(RO 2001 1089).
+Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 2275).
+Abrogé par le ch. I de l’O du 2 mai 2007, avec effet au 1er déc. 2007 (RO 2007 2275).
+Abrogés par le ch. I de l’O du 15 janv. 2014, avec effet au 15 fév. 2014 (RO 2014 261).
+Abrogé par le ch. I de l’O du 11 sept. 1991, avec effet au 1er janv. 1992 (RO 1992 219).
+Nouvelle teneur selon le ch. I de l’O du 8 avril 1998, en vigueur depuis le 15 mai 1998
+(RO 1998 1476)
+
+55
+
+747.201.1
+
+Navigation
+
 3 Le mesurage des émissions sonores d’exploitation est supprimé, en règle générale,
 
 pour les bateaux dont la puissance globale de tous les moteurs de propulsion ne
 dépasse pas 40 kW. Si l’on doute qu’un bateau ne respecte pas la valeur-limite
 mentionnée à l’al. 1, l’autorité compétente peut ordonner ce mesurage selon l’annexe
-10.165
-
-161
-162
-163
-164
-165
-
-Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 2275).
-Abrogé par le ch. I de l’O du 2 mai 2007, avec effet au 1er déc. 2007 (RO 2007 2275).
-Abrogé par le ch. I de l’O du 11 sept. 1991, avec effet au 1er janv. 1992 (RO 1992 219).
-Nouvelle teneur selon le ch. I de l’O du 8 avril 1998, en vigueur depuis le 15 mai 1998
-(RO 1998 1476)
-Introduit par le ch. I de l’O du 18 juin 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 3221).
-
-45
-
-747.201.1
+10.204
 Art. 110
-
-Navigation
 
 Charge
 
@@ -3244,10 +3986,10 @@ Charge
 
 du franc-bord, de la flottabilité en cas d’envahissement et de la place disponible.
 Lorsque la charge admissible a été fixée par le constructeur, elle ne doit pas être
-augmentée.166
+augmentée.205
 2 Le poids d’une personne, bagages compris, est compté pour 75 kg.
 
-Art. 111167
+Art. 111206
 
 Marques de construction
 
@@ -3258,12 +4000,12 @@ a.
 sur la coque: la marque et le type ou le nom du constructeur, ainsi que le
 numéro individuel de la coque;
 
-b.168sur le moteur: la marque et le type ou le nom du constructeur, ainsi que la
+b.207sur le moteur: la marque et le type ou le nom du constructeur, ainsi que la
 puissance propulsive en kW et le numéro du moteur.
 2 Les numéros de la coque et du moteur doivent être indélébiles.
 3 Si la puissance propulsive n’est pas indiquée sur le moteur, elle doit être attestée
 
-par le constructeur ou son représentant.169
+par le constructeur ou son représentant.208
 Art. 112
 
 Locaux d’habitation et de séjour
@@ -3273,6 +4015,27 @@ manière à garantir la sécurité et la santé des personnes qui les utilisent.
 être aérés de manière suffisante, offrir un accès direct depuis le pont et être pourvus
 de fenêtres, de hublots et de claires-voies.
 
+204
+205
+206
+207
+208
+
+56
+
+Introduit par le ch. I de l’O du 18 juin 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 3221).
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
+Nouvelle teneur selon le ch. I de l’O du 8 avril 1998, en vigueur depuis le 15 mai 1998
+(RO 1998 1476)
+Nouvelle teneur selon le ch. I de l’O du 8 avril 1998, en vigueur depuis le 15 mai 1998
+(RO 1998 1476)
+
+O sur la navigation intérieure
+
 412
 
 Franc-bord et stabilité
@@ -3281,29 +4044,14 @@ Art. 113
 
 Franc-bord
 
+747.201.1
+
 1 Les bateaux doivent présenter en pleine charge un franc-bord suffisant.
 2 Le franc-bord est mesuré du plan du plus grand enfoncement au point le plus bas de
 l’arête supérieure de la coque ou, si celle-ci comporte des ouvertures, jusqu’à leur
 point le plus bas.
 
-166
-
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
-167 Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
-168 Nouvelle teneur selon le ch. I de l’O du 8 avril 1998, en vigueur depuis le 15 mai 1998
-(RO 1998 1476)
-169 Nouvelle teneur selon le ch. I de l’O du 8 avril 1998, en vigueur depuis le 15 mai 1998
-(RO 1998 1476)
-
-46
-
-Navigation intérieure. O
-
 Art. 114
-
-747.201.1
 
 Stabilité
 
@@ -3339,36 +4087,36 @@ particulièrement solides;
 
 b.
 
-aux conduites d’eau de refroidissement des moteurs «Z-drive».170
+aux conduites d’eau de refroidissement des moteurs «Z-drive».209
 
 Art. 117
 
 Cloisons
 
 Si la flottabilité en cas d’envahissement est prescrite et qu’elle est garantie par des
-cloisons, celles-ci doivent être totalement étanches.171 Les trous d’homme et les orifices pour le passage des commandes du gouvernail, des lignes d’arbres, des câbles
+cloisons, celles-ci doivent être totalement étanches.210 Les trous d’homme et les orifices pour le passage des commandes du gouvernail, des lignes d’arbres, des câbles
 électriques, etc. seront rendus étanches.
+
+209
+
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
+210 Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
+
+57
+
+747.201.1
 Art. 118
+
+Navigation
 
 Sorties de secours
 
 Des sorties de secours permettant d’accéder sans obstacle de l’intérieur à l’extérieur
 seront aménagées, dans la mesure où la sécurité des personnes à bord l’exige. Les
 dimensions de ces sorties seront d’au moins 50 x 40 cm.
-
-170
-
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
-171 Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
-
-47
-
-747.201.1
-Art. 119172
-
-Navigation
+Art. 119211
 
 Planchers et revêtements
 
@@ -3386,13 +4134,13 @@ Installations et engins d’épuisement
 sants. Les pompes seront auto-aspirantes.
 2 Sur les bateaux pourvus de cloisons étanches, chaque compartiment doit pouvoir
 
-être vidé. Sont exceptés les compartiments de moindre importance ainsi que les caissons à air et autres aménagements semblables.173
+être vidé. Sont exceptés les compartiments de moindre importance ainsi que les caissons à air et autres aménagements semblables.212
 
 414
 
 Installations des machines
 
-Art. 121174
+Art. 121213
 
 Généralités
 
@@ -3420,42 +4168,41 @@ que la passerelle de commande soit équipée d’un dispositif d’arrêt.
 seront couverts de manière appropriée et bien aérés. Lorsque des moteurs utilisant un
 carburant volatil sont installés sous le pont ou sous un capot fermé, il faut prévoir
 une installation de ventilation protégée contre les explosions.
+211
+
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
+212 Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
+213 Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
+
+58
+
+O sur la navigation intérieure
+
+747.201.1
+
 3 Les moteurs utilisant un mélange de carburant et de lubrifiant ne peuvent être utili-
 
 sés que si le carburant ne contient pas plus de deux pour cent d’huile en volume
 (mélange 1:50) et si aucun produit de condensation provenant du carter ne peut se
 répandre dans l’eau.
-
-172
-
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
-173 Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
-174 Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
-
-48
-
-Navigation intérieure. O
-
-747.201.1
-
 4 Les moteurs à combustion utilisés pour la propulsion des bateaux et leurs systèmes
 
 d’échappement, doivent être construits et entretenus de manière à répondre aux prescriptions de l’ordonnance du 13 décembre 1993 sur les prescriptions relatives aux
-gaz d’échappement des moteurs de bateaux dans les eaux suisses175.176
+gaz d’échappement des moteurs de bateaux dans les eaux suisses214.215
 5 Les bateaux visés à l’art. 16, al. 2, let. b, c et d, ainsi que les engins pneumatiques
 
 et les engins semblables de divertissement et de plage ne peuvent être équipés d’un
-moteur.177
+moteur.216
 Art. 122
 
 Tuyaux d’échappement
 
 Les tuyaux d’échappement doivent être étanches aux gaz. Ils seront installés et, si
 nécessaire, isolés ou refroidis de manière à exclure les dangers d’incendie et les atteintes à la santé.
-Art. 123178
+Art. 123217
 
 Installations pour le combustible
 
@@ -3465,26 +4212,22 @@ appropriés.
 2 Les réservoirs à carburant doivent permettre un contrôle visuel; ils doivent être
 
 fixés solidement et, si nécessaire, pourvus de chicanes. Leurs raccordements doivent
-être accessibles.179
-3 Les réservoirs fixes doivent être pourvus d’une aération.180 Les passages de con-
+être accessibles.218
+3 Les réservoirs fixes doivent être pourvus d’une aération.219 Les passages de con-
 
 duites au travers de la coque seront étanches.
-3bis …181
-3ter …182
-3quater Les conduites de remplissage et d’aération des réservoirs doivent être construites et posées dans le bateau de manière que le combustible ne puisse pas
-s’écouler si le bateau est utilisé conformément aux dispositions en la matière.183
+3bis …220
+3ter …221
 
-175
-176
-177
-178
-179
-180
-181
+214
+215
+216
+217
+218
+219
+220
 
-182
-
-183
+221
 
 RS 747.201.3
 Nouvelle teneur selon le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
@@ -3502,22 +4245,22 @@ d’échappement des moteurs de bateaux dans les eaux suisses (RO 1993 3333). Ab
 le ch. I de l’O du 9 mars 2001, avec effet au 1er mai 2001 (RO 2001 1089).
 Introduit par le ch. 16.2 de l’O du 13 déc. 1993 sur les prescriptions relatives aux gaz
 d’échappement des moteurs de bateaux dans les eaux suisses (RO 1993 3333). Abrogé par
-le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007 (RO 2007 2275).
-Introduit par le ch. I de l’O du 8 avril 1998, en vigueur depuis le 15 mai 1998
-(RO 1998 1476).
+le ch. I de l’O du 2 mai 2007, avec effet au 1er déc. 2007 (RO 2007 2275).
 
-49
+59
 
 747.201.1
 
 Navigation
 
+3quater Les conduites de remplissage et d’aération des réservoirs doivent être construites et posées dans le bateau de manière que le combustible ne puisse pas
+s’écouler si le bateau est utilisé conformément aux dispositions en la matière.222
 4 La tuyauterie d’alimentation doit être pourvue, à un endroit facilement accessible,
 
 d’une vanne ou d’un robinet.
 5 Les compartiments et capots renfermant des réservoirs à carburant seront aérés effi-
 
-cacement.184
+cacement.223
 6 De plus, pour les installations utilisant des combustibles volatils:
 
 a.
@@ -3544,7 +4287,7 @@ l’aide d’un interrupteur ainsi que les commandes électromagnétiques action
 
 7 L’utilisation des robinets puisards munis d’un système de refoulement des gaz doit
 
-être possible.185
+être possible.224
 Art. 124
 
 Installations à air comprimé
@@ -3563,7 +4306,23 @@ Prescriptions applicables
 La construction, l’exploitation et l’entretien des installations électriques doivent être
 conformes aux prescriptions fédérales sur les installations électriques à faible et à
 fort courant.
+
+222
+
+Introduit par le ch. I de l’O du 8 avril 1998, en vigueur depuis le 15 mai 1998
+(RO 1998 1476).
+223 Nouvelle teneur selon le ch. I de l’O du 8 avril 1998, en vigueur depuis le 15 mai 1998
+(RO 1998 1476)
+224 Introduit par le ch. I de l’O du 8 avril 1998, en vigueur depuis le 15 mai 1998
+(RO 1998 1476).
+
+60
+
+O sur la navigation intérieure
+
 Art. 126
+
+747.201.1
 
 Dispositions particulières
 
@@ -3571,20 +4330,6 @@ Dispositions particulières
 
 riaux appropriés résistant aux effets du climat, à ceux de la chaleur et de l’humidité,
 et qui sont difficilement inflammables.
-
-184
-
-Nouvelle teneur selon le ch. I de l’O du 8 avril 1998, en vigueur depuis le 15 mai 1998
-(RO 1998 1476)
-185 Introduit par le ch. I de l’O du 8 avril 1998, en vigueur depuis le 15 mai 1998
-(RO 1998 1476).
-
-50
-
-Navigation intérieure. O
-
-747.201.1
-
 2 La tension admissible est de:
 
 a.
@@ -3605,7 +4350,7 @@ navigation doit être assuré par des mesures appropriées lorsque des courants 
 être commandés depuis le poste du timonier.
 5 Sauf sur les bateaux de plaisance, les conducteurs et l’appareillage électrique seront
 
-posés de manière que l’influence magnétique sur la boussole soit inférieure à 0,5°.
+posés de manière que l’influence magnétique sur le compas225 soit inférieure à 0,5°.
 6 Les accumulateurs seront fixés solidement et protégés contre les détériorations, afin
 
 d’éviter l’écoulement d’électrolyte dans la cale. Les compartiments et les caisses à
@@ -3632,7 +4377,17 @@ aux bateaux dont la manoeuvre est assurée par d’autres bateaux.
 2 L’angle de barre doit être limité dans la mesure où la sécurité de l’exploitation
 l’exige.
 
+225
+
+Nouvelle expression selon le ch. I de l’O du 15 janv. 2014, en vigueur depuis le
+15 fév. 2014 (RO 2014 261). Il a été tenu compte de cette mod. dans tout le texte.
+
+61
+
+747.201.1
 Art. 128
+
+Navigation
 
 Postes de timonier
 
@@ -3645,23 +4400,17 @@ d’accostage et de départ.
 conditions normales d’exploitation, le niveau de pression acoustique des
 bateaux, à l’exception de ceux de plaisance, ne doit pas dépasser 70 dB (A) à la hauteur de la tête de l’homme de barre.
 
-51
-
-747.201.1
-
-Navigation
-
 417
 
 Installations à gaz liquéfié
 
-Art. 129186
+Art. 129226
 
 Prescriptions applicables
 
 La construction, l’exploitation et l’entretien des installations à gaz liquéfié sur les
 bateaux doivent être conformes à l’annexe 17.
-Art. 130187
+Art. 130227
 
 418
 
@@ -3683,48 +4432,54 @@ Equipement minimum
 
 1 Les bateaux soumis à l’obligation de porter des signes distinctifs doivent être
 
-équipés des objets visés à l’annexe 15.188
+équipés des objets visés à l’annexe 15.228
 2 Les feux prescrits aux art. 24, 25, 27 et 30 doivent être installés à demeure.
 3 Les avertisseurs sonores actionnés mécaniquement ou électriquement qui sont pré-
 
 vus à l’art. 33 doivent être disposés de manière à permettre autant que possible la
 libre propagation du son. A 1 m de distance du milieu de l’ouverture du pavillon, ils
 auront un niveau de pression acoustique compris entre 120 et 130 dB (A).
-4 Les cordages et le dispositif d’ancrage doivent avoir une tenue suffisante.189
-5 …190
-
-Art. 133191
-
-Appareils radar
-
-L’Office fédéral des transports désigne les appareils radar qui peuvent être installés
-sur les bateaux. Les appareils radar, de même que leur exploitation, doivent répondre
-aux normes légales en matière de télécommunication.
-186
-187
-188
-189
-190
-191
-
-52
+4 Les cordages et le dispositif d’ancrage doivent avoir une tenue suffisante.229
+226
 
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
 (RO 1992 219).
-Abrogé par le ch. I de l’O du 11 sept. 1991, avec effet au 1er janv. 1992 (RO 1992 219).
-Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
+227 Abrogé par le ch. I de l’O du 11 sept. 1991, avec effet au 1er janv. 1992 (RO 1992 219).
+228 Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
 (RO 2007 2275).
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+229 Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
 (RO 1992 219).
-Abrogé par le ch. I de l’O du 11 sept. 1991, avec effet au 1er janv. 1992 (RO 1992 219).
-Abrogé par le ch. II 51 de l’O du 1er déc. 1997 (RO 1997 2779). Nouvelle teneur selon le
-ch. I de l’O du 8 avril 1998, en vigueur depuis le 15 mai 1998 (RO 1998 1476)
 
-Navigation intérieure. O
+62
 
-Art. 134
+O sur la navigation intérieure
 
 747.201.1
+
+5 …230
+
+Art. 133231
+
+Exigences auxquelles doivent satisfaire les indicateurs de vitesse
+de giration, les radars et les appareils Satnav
+
+1 Sur les bateaux naviguant au radar, les indicateurs de vitesse de giration et les
+
+radars doivent satisfaire aux exigences de l’annexe M du règlement de visite des
+bateaux du Rhin du 18 mai 1994232 (agrément de type).
+2 Peuvent en outre être utilisés sur les bateaux naviguant au radar sur les lacs les
+
+radars et les indicateurs de vitesse de giration qui ont fait l’objet d’une approbation
+«CE» de type et d’une déclaration «CE» de conformité établie par le fabricant
+conformément à la directive 96/98/CE du Conseil du 20 décembre 1996233 relative
+aux équipements marins dans leur version valable dans l’UE.
+3 Les radars doivent satisfaire aux prescriptions du droit relatif à la radiocommunica-
+
+tion et être utilisés conformément à celui-ci.
+4 Les exigences auxquelles doivent satisfaire les appareils Satnav et leur installation
+
+à bord sont définies à l’annexe 34.
+Art. 134
 
 Engins de sauvetage
 
@@ -3733,19 +4488,51 @@ Engins de sauvetage
 moyens de sauvetage collectifs. Sont considérés comme des moyens de sauvetage
 individuels les gilets de sauvetage avec cols et les bouées de sauvetage. Les îlots de
 sauvetage pour l’embarquement et les canots de sauvetage sont considérés comme
-des moyens de sauvetage collectifs.192
-2 Les engins individuels, sauf pour les personnes à bord des rafts, doivent avoir une
+des moyens de sauvetage collectifs.234
+2 Les engins individuels doivent avoir une poussée hydrostatique d’au moins 75 N;
 
-poussée hydrostatique d’au moins 75 N au moins.193
+font exception les engins individuels sur les bateaux visés à l’art. 134a.235
 2bis Les gilets de sauvetage gonflables sont reconnus lorsque le dispositif de gonflage
-
-est actionné automatiquement ou à la main.194
+est actionné automatiquement ou à la main.236
 3 Les conditions auxquelles doivent satisfaire les îlots de sauvetage pour l’embarquement et les canots de sauvetage sont fixées dans l’ordonnance du 14 mars 1994
-sur la construction des bateaux195 et les dispositions d’exécution du département. Les
-youyous ne sont pas considérés comme des canots de sauvetage.196
+
+230
+231
+232
+
+233
+234
+235
+236
+
+Abrogé par le ch. I de l’O du 11 sept. 1991, avec effet au 1er janv. 1992 (RO 1992 219).
+Nouvelle teneur selon
+le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014 (RO 2014 261).
+RS 747.224.131. Ce texte n’est publié ni au RO ni au RS. Des tirés à part peuvent être
+obtenus auprès de l’OFCL, Vente des publications fédérales, 3003 Berne. Le texte peut
+également être consulté sur le site Internet de l’Office fédéral des transports sous
+www.bav.admin.ch > Références > Conventions internationales > Règlement de visite des
+bateaux du Rhin.
+Directive 96/98/CE du Conseil du 20 déc. 1996 relative aux équipements marins,
+JO L 46 du 17.2.1997, p. 25.
+Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 2275).
+Nouvelle teneur selon le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014
+(RO 2014 261).
+Introduit par le ch. I de l’O du 11 sept. 1991 (RO 1992 219). Nouvelle teneur selon le ch. I
+de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007 (RO 2007 2275).
+
+63
+
+747.201.1
+
+Navigation
+
+sur la construction des bateaux237 et les dispositions d’exécution du département. Les
+youyous ne sont pas considérés comme des canots de sauvetage.238
 4 Sur les bateaux, chaque personne à bord doit pouvoir disposer d’un moyen de
 
-sauvetage individuel ou d’une place dans un moyen collectif de sauvetage.197
+sauvetage individuel ou d’une place dans un moyen collectif de sauvetage.239
 4bis La disposition de l’al. 4 n’est pas applicable:
 
 a.
@@ -3757,29 +4544,42 @@ extérieure des lacs.
 b.
 
 aux bateaux à passagers. La quantité et la composition des moyens de sauvetage à bord des bateaux à passagers sont régies par les dispositions de
-l’ordonnance du 14 mars 1994 sur la construction des bateaux198.199
+l’ordonnance du 14 mars 1994 sur la construction des bateaux240.241
 
-5 Sauf sur les rafts, en plus des engins de sauvetage mentionnés à l’al. 4, il doit y
+5 Les bateaux de plaisance ou de sport motorisés dont la puissance est supérieure à
 
-avoir à bord au moins un engin de sauvetage approprié, pouvant être jeté à l’eau,
-d’une poussée hydrostatique de 75 N ainsi qu’une drisse de rappel de 10 m.200
+30 kW ainsi que les bateaux à voile dont la surface vélique dépasse 15 m2 doivent
+être pourvus, en sus des engins de sauvetage énumérés à l’al. 4, d’un engin de sauvetage approprié pouvant être jeté à l’eau, dont la poussée hydrostatique est d’au moins
+75 N et dont la drisse de rappel mesure au moins 10 m.242
+6 La poussée hydrostatique des gilets de sauvetage destinés aux enfants de moins de
 
-192
-193
-194
-195
-196
-197
-198
-199
-200
+douze ans n’est pas prescrite. Cependant, seuls les gilets de sauvetage appropriés
+avec col peuvent être utilisés.243
+7 …244
 
-Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 2275).
-Nouvelle teneur selon le ch. I de l’O du 8 avril 1998, en vigueur depuis le 15 mai 1998
-(RO 1998 1476)
-Introduit par le ch. I de l’O du 11 sept. 1991 (RO 1992 219). Nouvelle teneur selon le ch. I
-de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007 (RO 2007 2275).
+Art. 134a245
+
+Engins de sauvetage pour engins de sports nautiques de compétition
+
+1 Sont considérés comme engins de sport nautique de compétition les kitesurfs, les
+
+planches à voile, les bateaux de compétition à l’aviron, les kayaks de compétition,
+les canoës, les rafts et autres bateaux semblables, ainsi que les bateaux à voile qui ne
+disposent pas de suffisamment d’espace de stockage refermable, étanche aux éclaboussures et aux intempéries pour embarquer les engins de sauvetage visés à
+l’art. 134.
+
+237
+238
+239
+240
+241
+242
+243
+244
+245
+
+64
+
 RS 747.201.7
 Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
 (RO 2007 2275).
@@ -3788,47 +4588,34 @@ Nouvelle teneur selon le ch. I de l’O du 18 juin 2008, en vigueur depuis le 1e
 RS 747.201.7
 Introduit par le ch. I de l’O du 18 juin 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 3221).
-Nouvelle teneur selon le ch. I de l’O du 8 avril 1998, en vigueur depuis le 15 mai 1998
-(RO 1998 1476)
+Nouvelle teneur selon le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014
+(RO 2014 261).
+Introduit par le ch. I de l’O du 9 mars 2001 (RO 2001 1089). Nouvelle teneur selon le
+ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007 (RO 2007 2275).
+Introduit par le ch. I de l’O du 9 mars 2001 (RO 2001 1089). Abrogé par le ch. I de l’O du
+2 mai 2007, avec effet au 1er déc. 2007 (RO 2007 2275).
+Introduit par le ch. I de l’O du 2 mai 2007 (RO 2007 2275). Nouvelle teneur selon le
+ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014 (RO 2014 261).
 
-53
+O sur la navigation intérieure
 
 747.201.1
 
-Navigation
+2 Les engins de sport nautique circulant sur les rivières ou en dehors des zones rive-
 
-6 La poussée hydrostatique des gilets de sauvetage destinés aux enfants de moins de
+raines intérieures et extérieures peuvent être munis d’aides à la flottaison au lieu
+d’engins de sauvetage visés à l’art. 134.
+3 Sont considérées comme aides à la flottaison les gilets de sauvetage correspondant
 
-douze ans n’est pas prescrite. Cependant, seuls les gilets de sauvetage appropriés
-avec col peuvent être utilisés.201
-7 …202
-
-Art. 134a203
-
-Engins de sauvetage pour engins de sports nautiques de compétition
-
-1 En dérogation aux dispositions de l’art. 134, les aides à la flottaison sont autorisées
-
-sur les engins de sport nautique de compétition circulant sur les rivières ou en dehors
-des zones riveraines intérieures et extérieures des lacs. Sont considérés comme tels
-les kitesurfs, les planches à voile, les bateaux de compétition à l’aviron, les kayaks
-de compétition, les canoës et autres bateaux semblables, ainsi que les bateaux à voile
-qui ne disposent pas de suffisamment d’espace de stockage refermable, étanche aux
-éclaboussures et aux intempéries pour embarquer les engins de sauvetage visés à
-l’art. 134. 204
-2 Les aides à la flottaison doivent avoir la taille correspondant aux personnes qui les
-
-portent.
-3 Les aides à la flottaison sont des gilets de sauvetage correspondant à la norme
-
-SN EN 393:1994 dans la version de novembre 1993205.
+à la norme SN EN 12402-5:2006 dans la version de novembre 2006246.
+4 L’aide à la flottaison doit être à la taille de la personne à laquelle elle est destinée.
 
 42
 
 Dispositions particulières pour les bateaux de plaisance
 
-Art. 135206
-Art. 136207
+Art. 135247
+Art. 136248
 
 Franc-bord
 
@@ -3836,44 +4623,14 @@ Franc-bord
 
 a.
 
-201
-202
-203
-204
-205
-206
-207
-
-54
-
 pour les bateaux motorisés, à l’exception des bateaux à voile et des bateaux
 pneumatiques:
 – 30 cm pour une puissance propulsive ne dépassant pas 6 kW,
 – 35 cm pour une puissance propulsive supérieure à 6 kW mais ne
 dépassant pas 30 kW,
+– 40 cm pour une puissance propulsive supérieure à 30 kW;
 
-Introduit par le ch. I de l’O du 9 mars 2001 (RO 2001 1089). Nouvelle teneur selon le ch. I
-de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007 (RO 2007 2275).
-Introduit par le ch. I de l’O du 9 mars 2001 (RO 2001 1089). Abrogé par le ch. I de l’O du
-2 mai 2007, avec effet au 1er déc. 2007 (RO 2007 2275).
-Introduit par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 2275).
-Nouvelle teneur selon le ch. I de l’O du 18 juin 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 3221).
-La norme SN EN ISO 8666 peut être obtenue auprès de l’Association suisse de
-normalisation, Bürglistrasse 29, 8400 Winterthour.
-Abrogé par le ch. I de l’O du 9 mars 2001, avec effet au 1er mai 2001 (RO 2001 1089).
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
-
-Navigation intérieure. O
-
-–
 b.
-
-747.201.1
-
-40 cm pour une puissance propulsive supérieure à 30 kW;
 
 pour les bateaux à rames et les bateaux pneumatiques: 25 cm.
 
@@ -3889,7 +4646,7 @@ l’al. 1.
 
 l’exception des bateaux pneumatiques, un franc-bord inférieur est admis lorsque la
 stabilité est suffisante.
-Art. 137208
+Art. 137249
 
 Stabilité
 
@@ -3899,6 +4656,21 @@ a.
 
 la gîte des bateaux de plaisance, à l’exception des bateaux à voile, ne doit pas
 dépasser 30°;
+
+246
+
+La norme peut être consultée ou commandée auprès de l’Association suisse de normalisation, Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
+247 Abrogé par le ch. I de l’O du 9 mars 2001, avec effet au 1er mai 2001 (RO 2001 1089).
+248 Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
+249 Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
+
+65
+
+747.201.1
+
+Navigation
 
 b.
 
@@ -3940,18 +4712,7 @@ l’al. 1, let. d et e.
 3 Les bateaux visés à l’al. 1, let. d et e, doivent être construits de manière à permettre
 
 à l’eau apportée par les embruns de s’écouler librement.
-
-208
-
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
-
-55
-
-747.201.1
-Art. 138209
-
-Navigation
+Art. 138250
 
 Flottabilité
 
@@ -3971,10 +4732,23 @@ c.
 
 les bateaux de louage à rames;
 
-d.210 les bateaux servant au transport professionnel de douze passagers au maximum.
+d.251 les bateaux servant au transport professionnel de douze passagers au maximum.
 2 La poussée hydrostatique résiduelle sera d’au moins 15 kg par personne admise.
 
-Art. 138a211
+250
+
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
+251 Introduite par le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
+(RO 2001 1089).
+
+66
+
+O sur la navigation intérieure
+
+Art. 138a252
+
+747.201.1
 
 Places disponibles et nombre de personnes
 
@@ -3994,52 +4768,23 @@ Installations de gouverne
 
 mande à distance lorsque la puissance propulsive excède 30 kW ou si la sécurité de
 l’exploitation l’exige.
-2 …212
+2 …253
 
-Art. 140a213
+Art. 140a254
 
 Manœuvrabilité des bateaux à voile
 
 La manoeuvrabilité d’un bateau à voile est réputée suffisante lorsqu’il n’a pas besoin
 d’autres moyens de propulsion que les voiles pour retourner à son point de départ.
-
-209
-210
-211
-212
-213
-
-56
-
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
-Introduite par le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
-(RO 2001 1089).
-Introduit par le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
-Abrogé par le ch. I de l’O du 11 sept. 1991, avec effet au 1er janv. 1992 (RO 1992 219).
-Introduit par le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
-
-Navigation intérieure. O
-
-Art. 140b214
-
-747.201.1
-
-Cordes de traction et de manœuvre pour les planches à voiles tirées
-par des cerfs-volants
-
-La longueur des cordes de traction et de manœuvre des planches à voile tirées par
-des cerfs-volants ne doit pas dépasser 25 m.
-Art. 141215
+Art. 140b255
+Art. 141256
 
 43
 
 Dispositions s’appliquant spécialement aux bateaux
 à marchandises et aux engins flottants
 
-Art. 142216
+Art. 142257
 Art. 143
 
 Marques d’enfoncement
@@ -4047,12 +4792,35 @@ Marques d’enfoncement
 1 Les bateaux à marchandises doivent porter sur chaque bord des marques d’enfon-
 
 cement placées respectivement à une distance de la proue et de la poupe égale à un
-sixième environ de la longueur.217
+sixième environ de la longueur.258
+252
+253
+254
+255
+256
+257
+
+Introduit par le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
+Abrogé par le ch. I de l’O du 11 sept. 1991, avec effet au 1er janv. 1992 (RO 1992 219).
+Introduit par le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
+Introduit par le ch. I de l’O du 9 mars 2001 (RO 2001 1089). Abrogé par le ch. I de l’O
+du 15 janv. 2014, avec effet au 15 fév. 2014 (RO 2014 261).
+Abrogé par le ch. I de l’O du 9 mars 2001, avec effet au 1er mai 2001 (RO 2001 1089).
+Abrogé par le ch. I de l’O du 11 sept. 1991, avec effet au 1er janv. 1992 (RO 1992 219).
+
+67
+
+747.201.1
+
+Navigation
+
 2 Les marques d’enfoncement doivent avoir la forme indiquée à l’annexe 13. Elles
 
 seront apposées de manière ineffaçable en couleur claire sur fond foncé ou en couleur foncée sur fond clair, de manière que leur arête inférieure corresponde au plus
 grand enfoncement.
-Art. 143a218
+Art. 143a259
 
 Stabilité des bateaux à marchandises
 
@@ -4070,27 +4838,6 @@ La hauteur métacentrique du bateau chargé prêt au départ ne doit pas être i
 3 Il convient de prendre en compte l’influence que d’éventuelles nappes de liquides
 
 en surface peut avoir sur la stabilité.
-214
-215
-216
-217
-218
-
-Introduit par le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
-(RO 2001 1089).
-Abrogé par le ch. I de l’O du 9 mars 2001, avec effet au 1er mai 2001 (RO 2001 1089).
-Abrogé par le ch. I de l’O du 11 sept. 1991, avec effet au 1er janv. 1992 (RO 1992 219).
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
-Introduit par le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
-(RO 2001 1089).
-
-57
-
-747.201.1
-
-Navigation
-
 4 Aucun essai d’inclinaison n’est nécessaire si la position du centre de gravité du
 
 bateau non chargé, prêt à partir peut être déterminée sur la base d’un calcul garantissant une précision suffisante.
@@ -4105,16 +4852,19 @@ b.
 
 moment d’inclinaison résultant des forces centrifuges lors d’une manœuvre
 de giration
+M K giration 
+
 c  v2  D
+L CWL
+
 T
 
-kNm
-M K giration 
  KG  
-L
 2
 
-CWL
+
+kNm
+
 Signification des abréviations:
 LCWL longueur de la ligne de flottaison, en m;
 c
@@ -4128,6 +4878,18 @@ D
 déplacement du bateau en pleine charge, en t;
 KG
 hauteur du centre de gravité sur l’arête supérieure de la quille, en m.
+258
+
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
+259 Introduit par le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
+(RO 2001 1089).
+
+68
+
+O sur la navigation intérieure
+
+747.201.1
 
 6 S’il
 
@@ -4145,29 +4907,15 @@ Franc-bord
 
 1 Le franc-bord des bateaux à marchandises se détermine d’après la zone de naviga-
 
-tion dans laquelle ils circulent.219 Le Léman, le lac de Neuchâtel et le lac de Constance appartiennent à la zone 2, tous les autres plans d’eau à la zone 3 (classification
+tion dans laquelle ils circulent.260 Le Léman, le lac de Neuchâtel et le lac de Constance appartiennent à la zone 2, tous les autres plans d’eau à la zone 3 (classification
 conforme à la recommandation de la Commission économique pour l’Europe).
 2 Le franc-bord, mesuré de la ligne de flottaison en pleine charge au point le plus bas
 
 de l’arête supérieure de la coque est de
-a.220 pour les bateaux à pont fixe continu sans tonture ni superstructure:
+a.261 pour les bateaux à pont fixe continu sans tonture ni superstructure:
 – 30 cm en zone 2
 – 15 cm en zone 3;
-
-219
-
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
-220 Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
-
-58
-
-Navigation intérieure. O
-
 b.
-
-747.201.1
 
 pour les bateaux non pontés:
 – 100 cm en zone 2
@@ -4200,7 +4948,22 @@ a.
 
 b.
 
-45 cm en zone 3.221
+45 cm en zone 3.262
+
+260
+
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
+261 Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
+262 Introduit par le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
+
+69
+
+747.201.1
+
+Navigation
 
 6 Le franc-bord peut être réduit de manière appropriée si un calcul de stabilité prouve
 qu’avec un chargement défavorable de l’engin flottant et avec le moment
@@ -4208,7 +4971,7 @@ d’inclinaison mentionné à l’al. 7, le plus petit franc-bord résiduel de l
 n’est pas inférieur à 20 cm. Le calcul de stabilité doit se fonder sur le résultat d’un
 essai de stabilité effectué avec l’engin flottant complètement équipé et en état de
 fonctionnement. Il y a lieu de tenir compte des influences provenant des surfaces
-libres.222
+libres.263
 7 S’agissant du moment d’inclinaison, il faut admettre simultanément au moins les
 hypothèses suivantes en matière de charge:
 
@@ -4223,29 +4986,12 @@ déplacement latéral de la charge en fonction des sollicitations prévisibles d
 c.
 
 autres sollicitations extérieures (p. ex. forces centrifuges, courant transversal,
-contraintes des câbles, etc.).223
+contraintes des câbles, etc.).264
 
 8 Si les conditions de navigation locale laissent entrevoir une plus forte pression du
 
-vent, l’autorité compétente peut prescrire des suppléments ad hoc.224
-
-221
-
-Introduit par le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
-222 Introduit par le ch. I de l’O du 8 avril 1998, en vigueur depuis le 15 mai 1998
-(RO 1998 1476).
-223 Introduit par le ch. I de l’O du 8 avril 1998, en vigueur depuis le 15 mai 1998
-(RO 1998 1476).
-224 Introduit par le ch. I de l’O du 8 avril 1998, en vigueur depuis le 15 mai 1998
-(RO 1998 1476).
-
-59
-
-747.201.1
+vent, l’autorité compétente peut prescrire des suppléments ad hoc.265
 Art. 145
-
-Navigation
 
 Distance de sécurité
 
@@ -4260,7 +5006,7 @@ d’au moins:
 
 –
 
-30 cm en zone 3.225
+30 cm en zone 3.266
 
 Sans préjudice des dispositions concernant la distance de sécurité, les ouvertures
 doivent avoir un seuil d’au moins 15 cm en dessus du pont.
@@ -4269,11 +5015,28 @@ doivent avoir un seuil d’au moins 15 cm en dessus du pont.
 le plus bas du surbau de l’écoutille des bateaux qui naviguent avec des cales ouvertes, est augmentée, par rapport à la distance de sécurité, selon l’al. 1:
 a.
 
+263
+
 s’il s’agit de cales s’étendant d’un bord à l’autre:
 – de 40 cm en zone 2,
 – de 20 cm en zone 3;
 
+Introduit par le ch. I de l’O du 8 avril 1998, en vigueur depuis le 15 mai 1998
+(RO 1998 1476).
+264 Introduit par le ch. I de l’O du 8 avril 1998, en vigueur depuis le 15 mai 1998
+(RO 1998 1476).
+265 Introduit par le ch. I de l’O du 8 avril 1998, en vigueur depuis le 15 mai 1998
+(RO 1998 1476).
+266 Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
+
+70
+
+O sur la navigation intérieure
+
 b.
+
+747.201.1
 
 s’il s’agit de cales qui ne s’étendent pas d’un bord à l’autre et qui sont séparées de la coque de manière totalement étanche, dans la mesure prescrite par
 le tableau reproduit au ch. 4 de l’annexe 14.
@@ -4281,7 +5044,7 @@ le tableau reproduit au ch. 4 de l’annexe 14.
 3 Les ouvertures sur les ponts d’engins flottants, telles que portes, fenêtres, hublots
 
 fermés par des dispositifs étanches aux embruns et intempéries, doivent avoir un
-seuil d’au moins 15 cm au-dessus du pont.226
+seuil d’au moins 15 cm au-dessus du pont.267
 Art. 146
 
 Coque
@@ -4289,48 +5052,57 @@ Coque
 1 Le dimensionnement des éléments de la coque des bateaux à marchandises et des
 
 engins flottants doit être conforme aux prescriptions d’une société de classification
-reconnue.227
+reconnue.268
 2 Les bateaux doivent être dotés au moins d’une cloison d’abordage et de deux cloi-
 
-sons pour la salle des machines. Si la salle des machines se trouve à l’extrémité arrière du bateau, la deuxième cloison n’est pas nécessaire.228
+sons pour la salle des machines. Si la salle des machines se trouve à l’extrémité arrière du bateau, la deuxième cloison n’est pas nécessaire.269
 3 A l’intersection de l’étrave avec la ligne de flottaison en pleine charge, la cloison
 
 d’abordage doit comporter une distance de 1/12 à 1/8 de cette longueur au niveau de la
 ligne de flottaison. Si cette distance est plus petite, il faut prouver par un calcul que
 le bateau en pleine charge, prêt au départ reste à flot lorsque les deux compartiments
 placés le plus en avant sont envahis par l’eau. Cette preuve n’est pas nécessaire lorsque le bateau dispose de compartiments étanches sur chaque côté de la coque sur une
-
-225
-
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
-226 Introduit par le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
-227 Nouvelle teneur selon le ch. I de l’O du 8 avril 1998, en vigueur depuis le 15 mai 1998
-(RO 1998 1476).
-228 Nouvelle teneur selon le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
-(RO 2001 1089).
-
-60
-
-Navigation intérieure. O
-
-747.201.1
-
 distance de 1/8 de la longueur sur la ligne de flottaison, mesurée à partir de
 l’intersection de l’étrave avec la ligne de flottaison en pleine charge; la largeur de
 chacun de ces compartiments, mesurée sur la ligne de flottaison en pleine charge,
-doit être d’au moins 1/5 de la largeur de la coque à cet endroit.229
+doit être d’au moins 1/5 de la largeur de la coque à cet endroit.270
+
 4 La preuve de la flottabilité en cas d’envahissement des deux premiers comparti-
 
 ments est considérée comme apportée lorsque dans les phases de l’envahissement, y
 compris pendant la phase finale, le pont du bateau n’est pas immergé. Lors du calcul,
-il faut tenir compte des inclinaisons créées par d’éventuels envahissements asymétriques.230
+il faut tenir compte des inclinaisons créées par d’éventuels envahissements asymétriques.271
 5 La cloison d’abordage doit être étanche et construite d’un côté à l’autre de la coque.
 
 Elle doit être construite du fond de cale jusqu’au pont et ne doit pas comporter de
-portes, d’écoutilles, de trous d’hommes ou d’autres ouvertures.231
-Art. 146a232
+portes, d’écoutilles, de trous d’hommes ou d’autres ouvertures.272
+
+267
+268
+269
+270
+271
+272
+
+Introduit par le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
+Nouvelle teneur selon le ch. I de l’O du 8 avril 1998, en vigueur depuis le 15 mai 1998
+(RO 1998 1476).
+Nouvelle teneur selon le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
+(RO 2001 1089).
+Introduit par le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
+(RO 2001 1089).
+Introduit par le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
+(RO 2001 1089, 2003 1948).
+Introduit par le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
+(RO 2001 1089).
+
+71
+
+747.201.1
+Art. 146a273
+
+Navigation
 
 Ancre, chaîne de l’ancre
 
@@ -4347,7 +5119,7 @@ chaîne. Il n’est pas autorisé de cumuler les réductions de poids en utilisa
 à haut pouvoir de tenue.
 3 L’extrémité de la chaîne de l’ancre doit être fixée solidement à la coque.
 
-Art. 147233
+Art. 147274
 
 Installation d’épuisement
 
@@ -4359,34 +5131,9 @@ doit pouvoir être épuisé. Cette condition ne s’applique pas aux compartimen
 doivent pas être installées dans le même local; l’une d’entre elles au moins doit être
 actionnée par un moteur à combustion.
 3 Chaque pompe à épuisement doit être utilisable pour chaque compartiment étanche.
-
-229
-230
-231
-232
-233
-
-Introduit par le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
-(RO 2001 1089).
-Introduit par le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
-(RO 2001 1089, 2003 1948).
-Introduit par le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
-(RO 2001 1089).
-Introduit par le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
-(RO 2001 1089).
-Nouvelle teneur selon le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
-(RO 2001 1089).
-
-61
-
-747.201.1
-
-Navigation
-
 4 Le débit d’épuisement minimal Q de la pompe doit être calculé selon la formule
 
 suivante:
-
 Q
 
 
@@ -4417,7 +5164,20 @@ H
 
 hauteur latérale minimale du bateau ou de l’engin flottant, en m.
 
-Art. 147a234
+273
+
+Introduit par le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
+(RO 2001 1089).
+274 Nouvelle teneur selon le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
+(RO 2001 1089).
+
+72
+
+O sur la navigation intérieure
+
+Art. 147a275
+
+747.201.1
 
 Engins de sauvetage
 
@@ -4428,36 +5188,17 @@ bateau à rames ou à moteur, offrant un nombre suffisant de places, doit être 
 44
 
 Dispositions particulières applicables aux bateaux servant
-au transport professionnel de personnes235
+au transport professionnel de personnes276
 
-Art. 148236
+Art. 148277
 1 Les
 
 dispositions de l’ordonnance du 14 mars 1994 sur la construction des
-bateaux237 sont applicables à la construction et à l’équipement des bateaux à passagers.
-
+bateaux278 sont applicables à la construction et à l’équipement des bateaux à passagers.
 2 Les art. 107 à 114, 124, et 131 à 140a et les art. 22, 27, al. 1 et 2, 28 à 36, 38 et 39
-
 de l’ordonnance du 14 mars 1994 sur la construction des bateaux et les dispositions
 d’exécution du département y relatives sont applicables aux bateaux servant au
 transport professionnel de douze passagers au maximum.
-
-234
-
-Introduit par le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
-235 Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
-236 Nouvelle teneur selon le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
-(RO 2001 1089).
-237 RS 747.201.7
-
-62
-
-Navigation intérieure. O
-
-747.201.1
-
 3 En dérogation à l’al. 2, les bateaux destinés au transport, à titre professionnel, de
 
 douze voyageurs au plus ne doivent pas remplir les dispositions de l’art. 27, al. 1 et 2
@@ -4466,15 +5207,40 @@ pour autant qu’il y ait pour chaque passager admis à bord un engin de sauveta
 individuel ainsi qu’une place dans un engin de sauvetage collectif. Les exigences
 auxquelles doit satisfaire le matériel de sauvetage s’orientent d’après l’ordonnance
 du 14 mars 1994 sur la construction des bateaux et les dispositions d’exécution ad
-hoc définies par le Département.238
+hoc définies par le Département.279
 4 Les bateaux à marchandises servant essentiellement au transport professionnel de
 
 plus de douze personnes et occasionnellement au transport de marchandises doivent
 satisfaire aux dispositions de l’ordonnance du 14 mars 1994 sur la construction des
 bateaux et aux dispositions d’exécution du département. Ils doivent être désignés
-dans le permis de navigation en tant que bateaux à passagers.239
+dans le permis de navigation en tant que bateaux à passagers.280
 
-45240
+275
+276
+277
+278
+279
+280
+
+Introduit par le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
+Nouvelle teneur selon le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
+(RO 2001 1089).
+RS 747.201.7
+Introduit par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 2275).
+Introduit par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 2275).
+
+73
+
+747.201.1
+
+Navigation
+
+45281
 
 Dispositions particulières applicables aux rafts
 
@@ -4509,21 +5275,7 @@ Système d’épuisement
 
 Si le raft est équipé d’un système d’épuisement automatique, celui-ci doit évacuer
 rapidement l’eau, quel que soit le sens de marche du raft.
-238
-
-Introduit par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 2275).
-239 Introduit par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 2275).
-240 Introduit par le ch. I de l’O du 8 avril 1998, en vigueur depuis le 15 mai 1998
-(RO 1998 1476).
-
-63
-
-747.201.1
 Art. 148d
-
-Navigation
 
 Drisses de sécurité, dispositifs de fixation
 
@@ -4547,8 +5299,18 @@ Nombre de personnes admises
 Il peut tout au plus dépasser d’une unité le nombre calculé selon l’annexe 18, ch. 1,
 let. c.
 2 Ce nombre doit être inscrit à bord de manière particulièrement visible.
+281
 
-46241
+74
+
+Introduit par le ch. I de l’O du 8 avril 1998, en vigueur depuis le 15 mai 1998
+(RO 1998 1476).
+
+O sur la navigation intérieure
+
+747.201.1
+
+46282
 
 Dispositions particulières pour les bateaux de sport
 
@@ -4557,37 +5319,17 @@ Art. 148g
 Mise sur le marché de bateaux de sport, de bateaux de sport
 inachevés et d’éléments de construction
 
-1 Les bateaux de sport, les bateaux de sport inachevés ou les éléments de construc-
-
-tion ne peuvent être mis sur le marché que s’ils répondent aux exigences essentielles
+1 Les bateaux de sport, les bateaux de sport inachevés ou les éléments de construction ne peuvent être mis sur le marché que s’ils répondent aux exigences essentielles
 en matière de conception et de construction de bateaux de sport selon l’annexe I
-(partie A) de la directive CE.242
+(partie A) de la directive CE.283
 2 L’Office fédéral des transports désigne, en accord avec le Secrétariat d’Etat à
 l’économie, les normes techniques permettant de concrétiser les exigences essentielles auxquelles doivent satisfaire les éléments de construction, les bateaux de sport ou
 les bateaux de sport inachevés en matière de conception et de construction ainsi que
-d’émissions sonores. Il les publie dans la Feuille fédérale avec leurs titres et références243.244
+d’émissions sonores. Il les publie dans la Feuille fédérale avec leurs titres et références284.285
 3 Lorsque des bateaux de sport ou des éléments de construction sont fabriqués selon
 
 les normes techniques visées à l’al. 2, il est supposé qu’ils satisfont aux exigences
 essentielles de sécurité.
-
-241
-
-Introduit par le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
-(RO 2001 1089).
-242 Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 2275).
-243 La liste des titres des normes et leur texte peuvent être obtenus auprès de l’Association
-Suisse de Normalisation (SNV), Bürglistrasse 29, 8400 Winterthour.
-244 Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 2275).
-
-64
-
-Navigation intérieure. O
-
-747.201.1
-
 4 Lorsque ces normes ne sont pas appliquées ou ne le sont qu’en partie, la personne
 
 responsable de la mise sur le marché doit être en mesure de prouver que les exigences essentielles de sécurité sont satisfaites d’une autre manière.
@@ -4601,11 +5343,35 @@ présentés ou remis à l’autorité compétente dans une langue officielle de 
 en anglais. En cas de présentation en anglais, l’autorité compétente peut exiger que la
 documentation soit traduite, en tout ou en partie, dans une langue officielle de la
 Suisse.
-Art. 148h245
+Art. 148h286
 
 Procédure d’évaluation de la conformité
 
 1 Les procédures d’évaluation de la conformité sont régies par l’annexe 20.
+
+282
+283
+284
+285
+286
+
+Introduit par le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
+(RO 2001 1089).
+Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 2275).
+La liste des titres des normes et leur texte peuvent être obtenus auprès de l’Association
+Suisse de Normalisation (SNV), Bürglistrasse 29, 8400 Winterthour.
+Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 2275).
+Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 2275).
+
+75
+
+747.201.1
+
+Navigation
+
 2 Si un service d’évaluation de la conformité participe à la procédure d’évaluation de
 
 la conformité, il faut que son numéro d’identification figure sur le bateau de sport ou
@@ -4621,7 +5387,7 @@ consultés pour l’appréciation de la conformité aux termes des annexes 23 à
 a.
 
 être accrédités selon l’ordonnance du 17 juin 1996 sur l’accréditation et la
-désignation246; ou
+désignation287; ou
 
 b.
 
@@ -4643,21 +5409,8 @@ Déclaration de conformité
 
 tion doit présenter une déclaration de conformité telle que visée à l’annexe 31, de
 laquelle il ressort que le bateau de sport ou l’élément de construction répond aux
-
-245
-
-Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 2275).
-246 RS 946.512
-
-65
-
-747.201.1
-
-Navigation
-
 exigences essentielles en matière de conception et de construction des bateaux de
-sport visés à l’annexe I (partie A) de la directive CE, et qu’une procédure d’évaluation de la conformité telle que visée à l’art. 148h a été effectuée.247
+sport visés à l’annexe I (partie A) de la directive CE, et qu’une procédure d’évaluation de la conformité telle que visée à l’art. 148h a été effectuée.288
 2 Celui qui met sur le marché un bateau de sport inachevé doit uniquement joindre la
 
 déclaration visée à l’annexe 21.
@@ -4665,23 +5418,38 @@ déclaration visée à l’annexe 21.
 
 années suivant la fabrication du bateau de sport. En cas de fabrication en série, ce
 délai commence à courir dès la fabrication de la dernière unité.
-4 La déclaration visée à l’annexe 21 ou la déclaration de conformité selon l’an-
-
-nexe 31 doit être rédigée dans une langue officielle de la Suisse ou en anglais. En cas
+4 La déclaration visée à l’annexe 21 ou la déclaration de conformité selon l’annexe 31 doit être rédigée dans une langue officielle de la Suisse ou en anglais. En cas
 de présentation en anglais, l’autorité compétente peut exiger qu’elle soit traduite, en
 tout ou en partie, dans une langue officielle de la Suisse.
-Art. 148k248
+
+Art. 148k289
 
 Evaluation de la conformité après construction
 
 1 Si, pour un bateau de sport déjà construit, il n’existe plus de fabricant ni de repré-
 
 sentant, ou si celui-ci ne s’acquitte pas de ses obligations en matière de certification
+287
+288
+
+RS 946.512
+Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 2275).
+289 Introduit par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 2275).
+
+76
+
+O sur la navigation intérieure
+
+747.201.1
+
 de la conformité, la déclaration de conformité peut être établie par n’importe quelle
 personne qui met, sous sa propre responsabilité, le bateau de sport en circulation ou
 en exploitation sur le marché suisse. Un organisme d’évaluation de la conformité
 doit vérifier à cet effet que le bateau est conforme aux exigences de la directive CE.
 2 Il convient de mettre à la disposition de l’organisme d’évaluation de la conformité
+
 tous les documents ou dossiers techniques disponibles qui se rapportent à la première
 mise en circulation du bateau de sport dans son pays d’origine.
 3 Le service d’évaluation de la conformité établit un rapport sur l’évaluation effec-
@@ -4692,34 +5460,20 @@ ses obligations éventuelles.
 
 fabricant portera le numéro d’identification de l’organisme d’évaluation de la
 conformité ainsi que la mention «certification ultérieure de la construction».
+Art. 148l290
 
-247
-
-Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 2275).
-248 Introduit par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 2275).
-
-66
-
-Navigation intérieure. O
-
-Art. 148l249
-
-747.201.1
-
-Surveillance du marché250
+Surveillance du marché291
 
 1 Les autorités compétentes peuvent contrôler les bateaux de sport, les bateaux de
 
 sport inachevés et les éléments de construction mis sur le marché même en dehors
-des délais prescrits pour les contrôles périodiques prévus à l’art. 101.251 Les contrôles garantiront que les produits mis sur le marché satisfont aux prescriptions de la
+des délais prescrits pour les contrôles périodiques prévus à l’art. 101.292 Les contrôles garantiront que les produits mis sur le marché satisfont aux prescriptions de la
 présente ordonnance. Des sondages seront effectués à cette fin et l’on donnera suite
 aux indices justifiés qui laissent supposer que les prescriptions de la présente ordonnance ne sont pas observées.
 2 Dans le cadre de la surveillance du marché et pour s’assurer de la conformité des
 
 bateaux de sport, des bateaux de sport inachevés ou des éléments de construction, les
-autorités compétentes sont habilitées à: 252
+autorités compétentes sont habilitées à: 293
 a.
 
 exiger les documents et informations nécessaires;
@@ -4740,6 +5494,27 @@ pénétrer dans les locaux commerciaux durant les heures normales d’ouverture.
 
 ment les documents demandés dans le délai fixé par l’autorité compétente, celle-ci
 peut ordonner un contrôle du bateau de sport, du bateau de sport inachevé ou de
+
+290
+291
+
+Anciennement art. 148k.
+Nouvelle teneur selon le ch. I 6 de l’O du 11 juin 2010 portant adaptation d’O sectorielles
+dans le domaine de la sécurité des produits, en vigueur depuis le 1er juil. 2010
+(RO 2010 2749).
+292 Nouvelle teneur selon le ch. I 6 de l’O du 11 juin 2010 portant adaptation d’O sectorielles
+dans le domaine de la sécurité des produits, en vigueur depuis le 1er juil. 2010
+(RO 2010 2749).
+293 Nouvelle teneur selon le ch. I 6 de l’O du 11 juin 2010 portant adaptation d’O sectorielles
+dans le domaine de la sécurité des produits, en vigueur depuis le 1er juil. 2010
+(RO 2010 2749).
+
+77
+
+747.201.1
+
+Navigation
+
 l’élément de construction. La personne responsable de la mise sur le marché supporte
 les coûts.
 4 Avant d’ordonner un contrôle, les autorités compétentes donnent l’occasion à la
@@ -4748,38 +5523,7 @@ personne responsable de la mise sur le marché de se déterminer.
 5 Si le contrôle ou la vérification révèle une violation des dispositions de la présente
 
 ordonnance, les autorités compétentes prennent des mesures conformément à
-l’art. 10, al. 2 à 5, de la loi du 12 juin 2009 sur la sécurité des produits253.254
-
-249
-250
-
-251
-
-252
-
-253
-254
-
-Anciennement art. 148k.
-Nouvelle teneur selon le ch. I 6 de l’O du 11 juin 2010 portant adaptation d’O sectorielles
-dans le domaine de la sécurité des produits, en vigueur depuis le 1er juil. 2010
-(RO 2010 2749).
-Nouvelle teneur selon le ch. I 6 de l’O du 11 juin 2010 portant adaptation d’O sectorielles
-dans le domaine de la sécurité des produits, en vigueur depuis le 1er juil. 2010
-(RO 2010 2749).
-Nouvelle teneur selon le ch. I 6 de l’O du 11 juin 2010 portant adaptation d’O sectorielles
-dans le domaine de la sécurité des produits, en vigueur depuis le 1er juil. 2010
-(RO 2010 2749).
-RS 930.11
-Nouvelle teneur selon le ch. I 6 de l’O du 11 juin 2010 portant adaptation d’O sectorielles
-dans le domaine de la sécurité des produits, en vigueur depuis le 1er juil. 2010
-(RO 2010 2749).
-
-67
-
-747.201.1
-
-Navigation
+l’art. 10, al. 2 à 5, de la loi du 12 juin 2009 sur la sécurité des produits294.295
 
 5
 
@@ -4792,7 +5536,7 @@ Généralités
 1 Les bateaux et engins flottants en cours de route doivent être dotés, en plus du con-
 
 ducteur, d’un équipage suffisamment nombreux et qualifié pour garantir la sécurité
-des personnes se trouvant à bord et celle de la navigation.255
+des personnes se trouvant à bord et celle de la navigation.296
 2 Les membres de l’équipage seront âgés de 16 ans au moins. L’un d’eux doit être
 
 capable de remplacer temporairement le conducteur et être familiarisé avec la commande des machines.
@@ -4832,8 +5576,24 @@ pour les convois poussés d’une capacité de charge totale
 
 a.
 
+294
+295
+
 lorsque les conditions de navigation et le genre de construction du bateau
 l’exigent, notamment en cas de disposition particulière des superstructures;
+
+RS 930.11
+Nouvelle teneur selon le ch. I 6 de l’O du 11 juin 2010 portant adaptation d’O sectorielles
+dans le domaine de la sécurité des produits, en vigueur depuis le 1er juil. 2010
+(RO 2010 2749).
+296 Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
+
+78
+
+O sur la navigation intérieure
+
+747.201.1
 
 b.
 
@@ -4855,19 +5615,9 @@ lorsque la charge exige une surveillance particulière en cours de route.
 conditions de visibilité sont bonnes, il peut être diminué d’un matelot si:
 a.
 
-255
-
-68
-
 le bateau concerné circule entre des lieux d’où il peut être observé en permanence; on peut renoncer au contact visuel lorsque la surveillance du bateau
 entre les lieux de départ et d’arrivée peut être assurée d’une autre manière
 appropriée ;
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
-
-Navigation intérieure. O
-
-747.201.1
 
 b.
 
@@ -4882,11 +5632,11 @@ permanent de l’entreprise à terre;
 
 d.
 
-une personne est prête à amarrer le bateau à l’arrivée.256
+une personne est prête à amarrer le bateau à l’arrivée.297
 
 5 Dans la mesure où les circonstances locales l’exigent, l’autorité compétente peut
 
-fixer des conditions supplémentaires.257
+fixer des conditions supplémentaires.298
 Art. 151
 
 Engins flottants, remorqueurs et pousseurs
@@ -4899,6 +5649,19 @@ Bateaux à passagers
 L’effectif de l’équipage des bateaux à passagers doit être conforme aux prescriptions
 fédérales concernant la navigation soumise à concession ou à autorisation.
 
+297
+
+Introduit par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 2275).
+298 Introduit par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 2275).
+
+79
+
+747.201.1
+
+Navigation
+
 6
 
 Assurance-responsabilité civile
@@ -4909,7 +5672,7 @@ Assurance obligatoire
 
 1 Un bateau ne peut être mis en circulation ni stationné sur des eaux publiques avant
 
-qu’ait été conclue une assurance-responsabilité civile.258
+qu’ait été conclue une assurance-responsabilité civile.299
 2 Pour autant qu’ils ne sont pas utilisés à des fins commerciales, les bateaux suivants
 
 sont exemptés de l’obligation de s’assurer:
@@ -4924,35 +5687,11 @@ les rafts d’une longueur inférieure à 2,5 m;
 c.
 
 les bateaux à voile non motorisés dont la surface vélique est inférieure à
-15 m2;259
+15 m2;300
 
 2bis Indépendamment des dérogations prévues à l’al. 2, les bateaux utilisés comme
 planches à voiles tirées par des cerfs-volants sont soumis à l’obligation de s’assurer
-prévue à l’al. 1.260
-
-256
-257
-258
-259
-260
-
-Introduit par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 2275).
-Introduit par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 2275).
-Nouvelle teneur selon le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
-(RO 2001 1089).
-Nouvelle teneur selon le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
-(RO 2001 1089).
-Introduit par le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
-(RO 2001 1089).
-
-69
-
-747.201.1
-
-Navigation
-
+prévue à l’al. 1.301
 3 Une attestation doit certifier qu’une assurance-responsabilité civile obligatoire a été
 
 conclue.
@@ -4961,7 +5700,7 @@ Art. 154
 Assureur
 
 L’assurance-responsabilité civile doit être conclue auprès d’une entreprise d’assurance autorisée par le Conseil fédéral à pratiquer la branche. Pour les bateaux étrangers, l’autorité compétente peut reconnaître une assurance conclue à l’étranger à condition qu’elle soit conforme à la présente ordonnance.
-Art. 155261
+Art. 155302
 
 Assurance minimale pour les bateaux non concessionnaires
 
@@ -4974,9 +5713,34 @@ au moins couvrir les droits au dédommagement des lésés jusqu’à un montant 
 
 les bateaux servant au transport professionnel de voyageurs, l’assurance
 minimale par sinistre est de 70 000 francs par passager admis, mais la couverture
-doit être d’au moins 5 millions de francs.262
+doit être d’au moins 5 millions de francs.303
 
-3 …263
+3 …304
+299
+300
+301
+302
+303
+304
+
+80
+
+Nouvelle teneur selon le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
+(RO 2001 1089).
+Nouvelle teneur selon le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
+(RO 2001 1089).
+Introduit par le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
+(RO 2001 1089).
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1993
+(RO 1992 219).
+Nouvelle teneur selon le ch. I de l’O du 8 avril 1998, en vigueur depuis le 15 mai 1998
+(RO 1998 1476).
+Abrogé par le ch. I de l’O du 8 avril 1998, avec effet au 15 mai 1998 (RO 1998 1476).
+
+O sur la navigation intérieure
+
+747.201.1
+
 4 Pour les bateaux servant au transport professionnel des marchandises, l’assurance
 
 minimale s’élève à 5 millions de francs par sinistre.
@@ -4997,7 +5761,7 @@ et dont la surface vélique est inférieure à 15 m2;
 
 d.
 
-les planches à voile tirées par un cerf-volant.264
+les planches à voile tirées par un cerf-volant.305
 
 6 Pour les manifestations nautiques, une assurance spéciale devra être conclue. Elle
 
@@ -5005,24 +5769,7 @@ couvrira la responsabilité des organisateurs, des participants et des auxiliair
 manifestation, dans la mesure où cette responsabilité n’est pas couverte par
 l’assurance des bateaux participants. L’autorité compétente pour accorder les autorisations fixe le montant de l’assurance minimale en tenant compte des circonstances.
 Les sommes assurées ne doivent pas être inférieures à celles prévues pour l’assurance ordinaire.
-
-261
-
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1993
-(RO 1992 219).
-262 Nouvelle teneur selon le ch. I de l’O du 8 avril 1998, en vigueur depuis le 15 mai 1998
-(RO 1998 1476).
-263 Abrogé par le ch. I de l’O du 8 avril 1998, avec effet au 15 mai 1998 (RO 1998 1476).
-264 Nouvelle teneur selon le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
-(RO 2001 1089).
-
-70
-
-Navigation intérieure. O
-
-Art. 155a265
-
-747.201.1
+Art. 155a306
 
 Contrats d’assurance des bateaux concessionnaires
 
@@ -5040,10 +5787,10 @@ Attestation d’assurance
 
 l’assurance seront établis conformément aux modèles reproduits à l’annexe 9. Le
 département détermine dans cette annexe la forme et le contenu des formulaires
-d’annonce.266
+d’annonce.307
 2 Une nouvelle attestation d’assurance sera présentée à l’autorité lorsqu’un bateau
-doit être maintenu ou remis en circulation:
 
+doit être maintenu ou remis en circulation:
 a.
 
 après changement du propriétaire ou du détenteur;
@@ -5056,7 +5803,21 @@ c.
 
 après que l’assureur aura annoncé la suspension ou la cessation de l’assurance (art. 36, al. 3 de la LF du 3 oct. 1975 sur la navigation intérieure);
 
+305
+
+Nouvelle teneur selon le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
+(RO 2001 1089).
+306 Introduit par le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
+307 Nouvelle teneur selon le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
+(RO 2001 1089).
+
+81
+
+747.201.1
 d.
+
+Navigation
 
 lors du remplacement des signes distinctifs par d’autres comportant un
 numéro différent.
@@ -5066,7 +5827,7 @@ numéro différent.
 l’absence d’une nouvelle attestation d’assurance, aussi longtemps que le bateau est
 au bénéfice de l’ancien permis de navigation.
 4 Pour les cas visés à l’al. 2, ainsi qu’au moment de la mise hors service du bateau, le
-permis de navigation doit être déposé auprès de l’autorité qui l’a délivré.267
+permis de navigation doit être déposé auprès de l’autorité qui l’a délivré.308
 L’assurance cesse de déployer ses effets le lendemain du jour du dépôt, si une nouvelle attestation n’est pas présentée. L’autorité avise l’assureur du dépôt du permis
 de navigation. Elle tient une liste des permis de navigation déposés, qui indiquera le
 jour à partir duquel les effets de l’assurance sont suspendus.
@@ -5075,24 +5836,7 @@ jour à partir duquel les effets de l’assurance sont suspendus.
 département édicte une directive qui régit la transmission électronique des
 données (annonces de mise en circulation ou de retrait de la circulation, ainsi qu’e
 d’autres annonces) de l’autorité d’immatriculation à l’assureur via un centre de
-traitement.268
-
-265
-
-Introduit par le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
-266 Nouvelle teneur selon le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
-(RO 2001 1089).
-267 Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
-268 Introduit par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 2275).
-
-71
-
-747.201.1
-
-Navigation
+traitement.309
 
 7
 
@@ -5109,10 +5853,12 @@ commandée par les circonstances, que le bateau n’est pas admis à la navigati
 que le conducteur n’a pas le droit de conduire.
 2 Le prêt de bateaux n’ayant pas fait l’objet d’un placement sous régime douanier
 
-n’est admis qu’avec l’accord de l’administration des douanes.269
-3 Le prêt à titre professionnel d’un bateau avec conducteur afin de transporter des
+n’est admis qu’avec l’accord de l’administration des douanes.310
+3 L’art. 2, al. 1, let. b, de la loi du 20 mars 2009 sur le transport de voyageurs311 et
 
-passagers ou des marchandises est régi par l’art. 3 de l’OCTV270.271
+ses dispositions d’exécution sont appliqués par analogie pour évaluer s’il y a prêt à
+titre professionnel d’un bateau avec conducteur en vue du transport de passagers ou
+de marchandises.312
 Art. 158
 
 Louage
@@ -5120,6 +5866,29 @@ Louage
 1 Les bateaux pour la conduite desquels un permis est nécessaire ne peuvent être
 
 loués qu’à des personnes en mesure de présenter au loueur leur permis de conduire.
+
+308
+309
+310
+311
+312
+
+82
+
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
+Introduit par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 2275).
+Nouvelle teneur selon le ch. 37 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+RS 745.1
+Introduit par le ch. I de l’O du 2 mai 2007 (RO 2007 2275). Nouvelle teneur selon le
+ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014 (RO 2014 261).
+
+O sur la navigation intérieure
+
+747.201.1
+
 2 Les bateaux pour la conduite desquels un permis n’est pas nécessaire ne peuvent
 
 être loués qu’à des personnes ayant atteint l’âge minimum suivant:
@@ -5129,11 +5898,11 @@ quatorze ans révolus pour les bateaux motorisés et les bateaux à voile;
 
 b.
 
-dix ans révolus pour les autres bateaux.272
+dix ans révolus pour les autres bateaux.313
 
 3 Il est interdit de louer des bateaux aux personnes qui paraissent dépourvues des
-aptitudes ou de l’expérience nécessaires pour conduire d’une manière sûre.
 
+aptitudes ou de l’expérience nécessaires pour conduire d’une manière sûre.
 Art. 159
 
 Devoirs du loueur
@@ -5150,20 +5919,6 @@ loueur. Les bateaux seront en outre pourvus des feux prescrits, à moins qu’il
 convenu qu’ils seraient loués seulement de jour. Le nombre de personnes autorisé
 doit être inscrit sur le bateau de manière bien visible.
 
-269
-
-Nouvelle teneur selon le ch. 37 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RO 2007 1469).
-270 Voir actuellement l’O du 4 nov. 2009 sur le transport de voyageurs (RS 745.11).
-271 Introduit par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 2275).
-272 Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
-
-72
-
-Navigation intérieure. O
-
 8
 
 Installations pour la navigation
@@ -5172,13 +5927,12 @@ Art. 160
 
 Généralités
 
-747.201.1
-
 1 Sous réserve de compétences de la Confédération, les installations destinées à la
 
 navigation ne peuvent être édifiées qu’avec l’accord du canton sur le territoire
 duquel elles se trouvent.
 2 Ces installations doivent être construites, équipées et entretenues de manière à
+
 satisfaire aux exigences de la présente ordonnance et à assurer la sécurité de la navigation.
 3 La signalisation des places d’amarrage au moyen de bouées ou d’autres engins
 
@@ -5190,11 +5944,22 @@ Distance à observer
 Les entrées de ports, les lieux de louage et les places d’amarrage des bateaux, ainsi
 que d’autres installations fixes dans l’eau doivent se trouver à une distance appropriée des débarcadères et de la route des bateaux en service régulier.
 
+313
+
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
+
+83
+
+747.201.1
+
+Navigation
+
 9
 
 Dispositions spéciales
 
-Art. 162273
+Art. 162314
 
 Droits particuliers
 
@@ -5213,26 +5978,13 @@ Art. 163
 
 Dérogations
 
-1 L’autorité compétente peut autoriser des dérogations aux dispositions suivantes:274
+1 L’autorité compétente peut autoriser des dérogations aux dispositions suivantes:315
 
 a.
 
 art. 53, al. 1, let. a. La navigation le long des rives peut être autorisée s’il n’y
 a pas à craindre des nuisances ni d’autres inconvénients, notamment là où la
 rive est abrupte;
-
-273
-
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
-274 Nouvelle teneur selon le ch. I de l’O du 8 avril 1998, en vigueur depuis le 15 mai 1998
-(RO 1998 1476).
-
-73
-
-747.201.1
-
-Navigation
 
 b.
 
@@ -5249,10 +6001,7 @@ d.
 
 art. 75, notamment en l’absence d’une autre possibilité de transport;
 
-e.
-
-…275
-
+e.316 …
 f.
 
 art. 91, al. 1, pour les participants à des manifestations nautiques;
@@ -5262,57 +6011,53 @@ g.
 art. 111, al. 1, let. a. Un numéro de construction n’est pas nécessaire pour les
 bateaux qui ne sont pas construits par des professionnels;
 
-h.
-
-…276
-
+h.317 …
 i.
 
 art. 139. Une puissance propulsive plus élevée peut être admise si elle permet
 d’éliminer des insuffisances dans le comportement du bateau;
 
-k.
+k.318 …
 
-…277
+314
+315
+316
+317
+318
 
-l.278 art. 148, let. a à f, pour les rafts non utilisés à titre professionnel, mais
+84
+
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
+Nouvelle teneur selon le ch. I de l’O du 8 avril 1998, en vigueur depuis le 15 mai 1998
+(RO 1998 1476).
+Abrogée par le ch. I de l’O du 2 mai 2007, avec effet au 1er déc. 2007 (RO 2007 2275).
+Abrogée par le ch. I de l’O du 11 sept. 1991, avec effet au 1er janv. 1992 (RO 1992 219).
+Introduite par le ch. I de l’O du 8 avril 1998 (RO 1998 1476). Abrogée par le ch. I de l’O
+du 2 mai 2007, avec effet au 1er déc. 2007 (RO 2007 2275).
+
+O sur la navigation intérieure
+
+747.201.1
+
+l.319 art. 148, let. a à f, pour les rafts non utilisés à titre professionnel, mais
 exclusivement à des fins de compétition. Le permis de navigation en indiquera l’affectation;
-m.279annexe 15, ch. 7, al. 1, premier tiret, et al. 2, premier tiret, pour les courses
+m.320annexe 15, ch. 7, al. 1, premier tiret, et al. 2, premier tiret, pour les courses
 de compétition;
-n.280 art. 77, al. 3, let. e. Elle peut réduire de façon appropriée le périmètre de
+n.321 art. 77, al. 3, let. e. Elle peut réduire de façon appropriée le périmètre de
 100 m, dans la mesure où cela ne met pas en danger la sécurité de la navigation en service régulier.
 2 La commission d’expertise des types peut autoriser des dérogations à l’art. 132
 
 pour certaines catégories de petits bateaux si des équipements prescrits ne peuvent
 pas y être logés convenablement.
 3 D’autres dérogations ne peuvent être accordées qu’avec l’assentiment de l’Office
+
 fédéral des transports. Cette disposition ne s’applique pas aux dérogations visées à
 l’art. 72, al. 3 (manifestations nautiques) et à l’art. 73 (transports spéciaux).
 4 Les dispositions spéciales relatives à la navigation militaire, aux bateaux de l’armée
+
 et à leurs conducteurs sont réservées.
-
-275
-276
-277
-
-Abrogée par le ch. I de l’O du 2 mai 2007, avec effet au 1er déc. 2007 (RO 2007 2275).
-Abrogée par le ch. I de l’O du 11 sept. 1991, avec effet au 1er janv. 1992 (RO 1992 219).
-Introduite par le ch. I de l’O du 8 avril 1998 (RO 1998 1476). Abrogée par le ch. I de l’O
-du 2 mai 2007, avec effet au 1er déc. 2007 (RO 2007 2275).
-278 Introduite par le ch. I de l’O du 8 avril 1998, en vigueur depuis le 15 mai 1998
-(RO 1998 1476).
-279 Introduite par le ch. I de l’O du 8 avril 1998, en vigueur depuis le 15 mai 1998
-(RO 1998 1476).
-280 Introduite par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 2275).
-
-74
-
-Navigation intérieure. O
-
-Art. 164281
-
-747.201.1
+Art. 164322
 
 Contrôle de l’Administration fédérale des douanes
 
@@ -5341,37 +6086,71 @@ agit pour le compte de la Confédération.
 
 département peut émettre des instructions pour l’exécution de la présente
 ordonnance. Auparavant, il consulte en principe les cantons et des spécialistes en la
-matière.282
+matière.323
 
+319
+
+Introduite par le ch. I de l’O du 8 avril 1998, en vigueur depuis le 15 mai 1998
+(RO 1998 1476).
+320 Introduite par le ch. I de l’O du 8 avril 1998, en vigueur depuis le 15 mai 1998
+(RO 1998 1476).
+321 Introduite par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 2275).
+322 Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
+(RO 1992 219).
+
+85
+
+747.201.1
 Art. 166
+
+Navigation
 
 Dispositions transitoires
 
 1 Les permis de conduire délivrés avant le 1er avril 1979 restent valables; ils doivent
 
 toutefois être échangés avant le 1er avril 1989 contre un permis de conduire conforme à l’annexe 5.
-2 …283
-3 …284
+2 …324
+3 …325
 4 Les art. 109, al. 1, et 121, al. 1, modifiés le 1er janvier 1992, ne s’appliquent qu’aux
 bateaux dont la première mise en service a eu lieu après le 1er janvier 1992. Dès que
 les moteurs sont remplacés, ces articles s’appliquent aux bateaux qui, le 31 décembre
-1991, étaient au bénéfice d’un permis de navigation valable.285
+1991, étaient au bénéfice d’un permis de navigation valable.326
 5 L’art.
 
 144, al. 5, ne s’applique qu’aux engins flottants commandés après le
-1er janvier 1992.286
+1er janvier 1992.327
 
-6 …287
-281
-282
-283
-284
-285
-286
-287
+6 …328
+7 …329
+8 Les permis de navigation pour les rafts, délivrés avant l’entrée en vigueur de la
 
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
+modification du 8 avril 1998, restent valables durant quinze ans au maximum, à
+compter de leur date d’établissement; la sécurité d’exploitation des rafts doit cependant être garantie et les contrôles périodiques doivent être effectués.330
+9 L’art. 123, al. 3quater et 7, s’applique aux installations de combustible des bateaux
+lorsque ces dernières ont été mises en service pour la première fois après le
+1er janvier 1999. Il s’applique aussi aux installations de combustible transformées
+après l’entrée en vigueur de la modification du 8 avril 1998.331
+10 La puissance propulsive inscrite dans les permis de navigation délivrés après
+l’entrée en vigueur de la modification du 8 avril 1998 reste inchangée jusqu’au remplacement du ou des moteurs.332
+11 Les permis de navigation des bateaux de sport octroyés avant le 1er mai 2001 selon
+l’ancien droit applicable aux bateaux de plaisance restent valables à condition que les
+dispositions de l’art. 153 concernant l’assurance obligatoire soient observées. Un
+
+323
+324
+325
+326
+327
+328
+329
+330
+331
+332
+
+86
+
 Introduit par le ch. I de l’O du 8 avril 1998, en vigueur depuis le 15 mai 1998
 (RO 1998 1476).
 Abrogé par le ch. I de l’O du 11 sept. 1991, avec effet au 1er janv. 1992 (RO 1992 219).
@@ -5381,53 +6160,6 @@ Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
 (RO 1992 219).
 Abrogé par le ch. I de l’O du 9 mars 2001, avec effet au 1er mai 2001 (RO 2001 1089).
-
-75
-
-747.201.1
-
-Navigation
-
-7 …288
-8 Les permis de navigation pour les rafts, délivrés avant l’entrée en vigueur de la
-
-modification du 8 avril 1998, restent valables durant quinze ans au maximum, à
-compter de leur date d’établissement; la sécurité d’exploitation des rafts doit cependant être garantie et les contrôles périodiques doivent être effectués.289
-9 L’art. 123, al. 3quater et 7, s’applique aux installations de combustible des bateaux
-
-lorsque ces dernières ont été mises en service pour la première fois après le
-1er janvier 1999. Il s’applique aussi aux installations de combustible transformées
-après l’entrée en vigueur de la modification du 8 avril 1998.290
-10 La puissance propulsive inscrite dans les permis de navigation délivrés après
-
-l’entrée en vigueur de la modification du 8 avril 1998 reste inchangée jusqu’au remplacement du ou des moteurs.291
-11 Les permis de navigation des bateaux de sport octroyés avant le 1er mai 2001 selon
-l’ancien droit applicable aux bateaux de plaisance restent valables à condition que les
-dispositions de l’art. 153 concernant l’assurance obligatoire soient observées. Un
-nouveau permis doit être établi dès que les transformations et les rénovations touchent considérablement la sécurité. En ce qui concerne les transformations ou les
-rénovations, les bateaux de sport sont soumis aux dispositions du chap. 46.292
-12 Les bateaux de sport mis pour la première fois sur le marché suisse avant le
-1er mai 2001 ne doivent pas satisfaire aux exigences du chap. 46 s’ils ne comportent
-pas de défauts qui peuvent influencer négativement l’environnement, la santé des
-utilisateurs ou celle d’autres personnes.293
-13 Les bateaux de sport qui, le 1er mai 2001, sont en construction auprès d’un fabricant établi en Suisse sont exemptés de l’application des dispositions du chap. 46. Ils
-doivent cependant être enregistrés avant le 1er janvier 2002 auprès de l’Association
-suisse des constructeurs navals294 en indiquant le constructeur, le type du bateau et le
-numéro de construction. Lors de l’admission technique, il y a lieu de présenter une
-attestation prouvant que le bateau de sport a été annoncé dans les délais à
-l’Association suisse des constructeurs navals.295
-
-288
-289
-290
-291
-292
-293
-294
-295
-
-76
-
 Introduit par le ch. I de l’O du 11 sept. 1991 (RO 1992 219). Abrogé par le ch. I de l’O du
 9 mars 2001, avec effet au 1er mai 2001 (RO 2001 1089).
 Introduit par le ch. I de l’O du 8 avril 1998, en vigueur depuis le 15 mai 1998
@@ -5436,6 +6168,47 @@ Introduit par le ch. I de l’O du 8 avril 1998, en vigueur depuis le 15 mai 199
 (RO 1998 1476).
 Introduit par le ch. I de l’O du 8 avril 1998, en vigueur depuis le 15 mai 1998
 (RO 1998 1476).
+
+O sur la navigation intérieure
+
+747.201.1
+
+nouveau permis doit être établi dès que les transformations et les rénovations touchent considérablement la sécurité. En ce qui concerne les transformations ou les
+rénovations, les bateaux de sport sont soumis aux dispositions du chap. 46.333
+12 Les bateaux de sport mis pour la première fois sur le marché suisse avant le
+1er mai 2001 ne doivent pas satisfaire aux exigences du chap. 46 s’ils ne comportent
+pas de défauts qui peuvent influencer négativement l’environnement, la santé des
+utilisateurs ou celle d’autres personnes.334
+13 Les bateaux de sport qui, le 1er mai 2001, sont en construction auprès d’un fabricant établi en Suisse sont exemptés de l’application des dispositions du chap. 46. Ils
+doivent cependant être enregistrés avant le 1er janvier 2002 auprès de l’Association
+suisse des constructeurs navals335 en indiquant le constructeur, le type du bateau et le
+numéro de construction. Lors de l’admission technique, il y a lieu de présenter une
+attestation prouvant que le bateau de sport a été annoncé dans les délais à
+l’Association suisse des constructeurs navals.336
+14 Les bateaux qui relèvent du champ d’application de la directive CE et pour lesquels il n’existe aucune attestation de conformité au sens de l’art. 148j peuvent être
+immatriculés comme bateaux de plaisance selon l’ancien droit jusqu’au 1er janvier
+2002.337
+15 Les permis de navigation des bateaux servant au transport professionnel de douze
+personnes au maximum restent en vigueur jusqu’au 31 décembre 2007 si les contrôles périodiques prescrits ne donnent pas lieu à des contestations et si les dispositions
+de l’art. 153 sur l’assurance obligatoire sont remplies. Les nouveaux permis sont
+délivrés à partir du 1er janvier 2008. les bateaux concernés sont soumis à une nouvelle inspection. Les dispositions de l’art. 148, al. 2 et 3, sont applicables.338
+16 L’art. 143a s’applique à tous les bateaux à marchandises. Lorsque la preuve de la
+
+stabilité suffisante des bateaux à marchandises n’est pas apportée au sens de
+l’art. 143a, une telle preuve doit être présentée à l’autorité compétente jusqu’au
+31 décembre 2007 au plus tard. Elle peut exiger des mesures pour améliorer la stabilité. Les art. 146, al. 2 à 5, 146a et 147 sont applicables aux bateaux à marchandises
+immatriculés pour la première fois en Suisse après le 1er mai 2001. Pour les bateaux
+à marchandises existants, ces articles ne sont applicables que lorsque les parties
+directement touchées par une transformation ou une rénovation sont adaptées.339
+
+333
+334
+335
+336
+337
+338
+339
+
 Introduit par le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
 (RO 2001 1089).
 Introduit par le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
@@ -5443,104 +6216,81 @@ Introduit par le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 200
 Association suisse des constructeurs navals, Case postale 74, 8117 Fällanden.
 Introduit par le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
 (RO 2001 1089).
-
-Navigation intérieure. O
-
-747.201.1
-
-14 Les bateaux qui relèvent du champ d’application de la directive CE et pour les-
-
-quels il n’existe aucune attestation de conformité au sens de l’art. 148j peuvent être
-immatriculés comme bateaux de plaisance selon l’ancien droit jusqu’au 1er janvier
-2002.296
-15 Les permis de navigation des bateaux servant au transport professionnel de douze
-
-personnes au maximum restent en vigueur jusqu’au 31 décembre 2007 si les contrôles périodiques prescrits ne donnent pas lieu à des contestations et si les dispositions
-de l’art. 153 sur l’assurance obligatoire sont remplies. Les nouveaux permis sont
-délivrés à partir du 1er janvier 2008. les bateaux concernés sont soumis à une nouvelle inspection. Les dispositions de l’art. 148, al. 2 et 3, sont applicables.297
-16 L’art. 143a s’applique à tous les bateaux à marchandises. Lorsque la preuve de la
-stabilité suffisante des bateaux à marchandises n’est pas apportée au sens de
-l’art. 143a, une telle preuve doit être présentée à l’autorité compétente jusqu’au
-31 décembre 2007 au plus tard. Elle peut exiger des mesures pour améliorer la stabilité. Les art. 146, al. 2 à 5, 146a et 147 sont applicables aux bateaux à marchandises
-immatriculés pour la première fois en Suisse après le 1er mai 2001. Pour les bateaux
-à marchandises existants, ces articles ne sont applicables que lorsque les parties
-directement touchées par une transformation ou une rénovation sont adaptées.298
-17
-Les cantons désignent jusqu’au 30 avril 2002 les plans d’eau de leur territoire qui,
-vu l’art. 54, al. 2bis, sont ouverts à la circulation des planches à voiles tirées par des
-cerfs-volants.299
-
-18 Les cartes et certificats internationaux de capacité qui ont été établis à l’étranger
-
-avant l’entrée en vigueur de la modification du 2 mai 2007300 sont reconnus jusqu’à
-leur échéance. L’autorité compétente échange, sur demande du détenteur, les cartes
-et certificats internationaux de capacité délivrés en Suisse contre un certificat international de conducteur de bateau de plaisance, dans la mesure où les conditions
-fixées à l’art. 90 sont remplies.301
-19 Les bateaux à marchandises dont il est prouvé qu’ils ont servi à transporter des
-
-voyageurs à titre professionnel jusqu’au moment de l’entrée en vigueur de la modification du 2 mai 2007 et qui ne sont utilisés qu’occasionnellement pour transporter
-des marchandises peuvent être utilisés pour effectuer des transports de voyageurs à
-titre professionnel jusqu’au 31 décembre 2014, pour autant que les contrôles périodiques ne donnent pas lieu à des contestations et que les dispositions de l’art. 153
-
-296
-297
-298
-299
-300
-301
-
 Introduit par le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
 (RO 2001 1089).
 Introduit par le ch. I de l’O du 9 mars 2001 (RO 2001 1089). Nouvelle teneur selon le ch. I
 de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007 (RO 2007 2275).
 Introduit par le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
 (RO 2001 1089).
-Introduit par le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
-(RO 2001 1089).
-RO 2007 2275
-Introduit par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 2275).
 
-77
+87
 
 747.201.1
 
 Navigation
 
-concernant l’assurance obligatoire soient remplies. Les dispositions de l’art. 148,
-al. 4, s’appliquent à partir du 1er janvier 2015.302
-20 Les autorisations octroyées au titre de l’art. 74 pour le transport de voyageurs sur
+17
+Les cantons désignent jusqu’au 30 avril 2002 les plans d’eau de leur territoire qui,
+vu l’art. 54, al. 2bis, sont ouverts à la circulation des planches à voiles tirées par des
+cerfs-volants.340
 
+18 Les cartes et certificats internationaux de capacité qui ont été établis à l’étranger
+avant l’entrée en vigueur de la modification du 2 mai 2007341 sont reconnus jusqu’à
+leur échéance. L’autorité compétente échange, sur demande du détenteur, les cartes
+et certificats internationaux de capacité délivrés en Suisse contre un certificat international de conducteur de bateau de plaisance, dans la mesure où les conditions
+fixées à l’art. 90 sont remplies.342
+19 Les bateaux à marchandises dont il est prouvé qu’ils ont servi à transporter des
+voyageurs à titre professionnel jusqu’au moment de l’entrée en vigueur de la modification du 2 mai 2007 et qui ne sont utilisés qu’occasionnellement pour transporter
+des marchandises peuvent être utilisés pour effectuer des transports de voyageurs à
+titre professionnel jusqu’au 31 décembre 2014, pour autant que les contrôles périodiques ne donnent pas lieu à des contestations et que les dispositions de l’art. 153
+concernant l’assurance obligatoire soient remplies. Les dispositions de l’art. 148,
+al. 4, s’appliquent à partir du 1er janvier 2015.343
+20 Les autorisations octroyées au titre de l’art. 74 pour le transport de voyageurs sur
 des bateaux à marchandises sont valables jusqu’à leur échéance, mais au plus tard
 jusqu’au 31 décembre 2010. Passé cette date, elles pourront être prolongées uniquement si les conditions de l’art. 74 sont remplies. L’autorité compétente peut octroyer
 une prolongation des permis de la catégorie nécessaire pour les conducteurs de
 bateaux au-delà du 31 décembre 2010 dans des cas exceptionnels justifiés, mais au
-plus tard jusqu’au 31 décembre 2011.303
+plus tard jusqu’au 31 décembre 2011.344
 21 Les cols, les coussins et les radeaux de sauvetage ne peuvent être remplacés que
-
 par des engins de sauvetage visés à l’art. 134, al. 1. Ils doivent être remplacés d’ici
 au 31 décembre 2012 au plus tard. Dans certains cas particuliers, ce délai peut être
-prolongé sur demande par l’autorité compétente jusqu’au 31 décembre 2017.304
-22 Les permis de navigation des bateaux propulsés par des moteurs à allumage com-
-
-mandé à deux temps et pour lesquels ni une approbation de type des gaz
+prolongé sur demande par l’autorité compétente jusqu’au 31 décembre 2017.345
+22 Les permis de navigation des bateaux propulsés par des moteurs à allumage commandé à deux temps et pour lesquels ni une approbation de type des gaz
 d’échappement ni une déclaration de conformité n’ont été établies au sens de
-l’OEMB305 sont valables jusqu’au 31 décembre 2017. A partir du 1er janvier 2018,
-seuls les bateaux dont les moteurs à allumage commandé à deux temps correspondent aux dispositions de l’OEMB sont autorisés à circuler.306
-23 En dérogation à l’art. 96, al. 1, let. a, et sous réserve des dispositions de l’OEMB,
+l’OEMB346 sont valables jusqu’au 31 décembre 2017. A partir du 1er janvier 2018,
 
+340
+341
+342
+343
+344
+345
+346
+
+88
+
+Introduit par le ch. I de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
+(RO 2001 1089).
+RO 2007 2275
+Introduit par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 2275).
+Introduit par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 2275).
+Introduit par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 2275).
+Introduit par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 2275).
+RS 747.201.3
+
+O sur la navigation intérieure
+
+747.201.1
+
+seuls les bateaux dont les moteurs à allumage commandé à deux temps correspondent aux dispositions de l’OEMB sont autorisés à circuler.347
+23 En dérogation à l’art. 96, al. 1, let. a, et sous réserve des dispositions de l’OEMB,
 le permis de navigation peut être octroyé pour les bateaux de plaisance ou de sport
 mis sur le marché en Suisse en raison de l’établissement en Suisse de leur propriétaire ou de leur détenteur (effets de déménagement), si les conditions suivantes sont
 remplies:
-
-302
-303
-304
-305
-306
-307
-
-78
 
 a.
 
@@ -5553,29 +6303,13 @@ dispositions de la section 46 sont applicables;
 b.
 
 les bateaux de sport construits après le 30 avril 2001 doivent respecter les
-dispositions de la section 46. Il convient notamment de présenter une déclaration de conformité valable ainsi qu’une attestation selon laquelle les examens ont été effectués conformément à l’art. 100, al. 2.307
-
-Introduit par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 2275).
-Introduit par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 2275).
-Introduit par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 2275).
-RS 747.201.3
-Introduit par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 2275).
-Introduit par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 2275).
-
-Navigation intérieure. O
-
-747.201.1
+dispositions de la section 46. Il convient notamment de présenter une déclaration de conformité valable ainsi qu’une attestation selon laquelle les examens ont été effectués conformément à l’art. 100, al. 2.348
 
 24 Les permis de conduire des bateaux de la catégorie B émis jusqu’au 30 novembre
-
 2007 doivent être échangés contre de nouveaux permis d’ici au 31 décembre 2012 au
 plus tard. Indépendamment du champ de validité de la catégorie de permis B, les
 nouvelles catégories suivantes seront inscrites:
+
 a.
 
 jusqu’à 60 personnes, nouvelle catégorie B I;
@@ -5596,8 +6330,23 @@ navigation, qu’il a conduit, en tant que responsable, des bateaux de cette gra
 Une telle attestation n’est pas nécessaire si l’ancien permis de conduire des bateaux à
 passagers indique déjà que son titulaire est autorisé à conduire des bateaux de plus de
 300 personnes (remarque de l’autorité compétente). La validité du permis doit être
-limitée aux eaux pour lesquelles l’ancien permis était valable (art. 81, al. 2).308
-Art. 166a309
+limitée aux eaux pour lesquelles l’ancien permis était valable (art. 81, al. 2).349
+
+347
+
+Introduit par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 2275).
+348 Introduit par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 2275).
+349 Introduit par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 2275).
+
+89
+
+747.201.1
+Art. 166a350
+
+Navigation
 
 Dispositions transitoires de la modification du 18 juin 2008
 
@@ -5609,34 +6358,75 @@ peuvent rester tels quels.
 anciennes dispositions de l’art. 18 a peuvent rester tels quels.
 3 La puissance admissible des bateaux établie sur la base de la définition figurant à
 
-l’art. 2, let. b, ch. 2, 2e par., selon la version du 1er décembre 2007310 peut rester
+l’art. 2, let. b, ch. 2, 2e par., selon la version du 1er décembre 2007351 peut rester
 inchangée.
+Art. 166b352
+
+Dispositions transitoires de la modification du 15 janvier 2014
+
+1 Les bateaux qui ne disposent pas de l’équipement suffisant pour naviguer au radar
+
+sont autorisés à naviguer par temps bouché, conformément au droit en vigueur,
+jusqu’au 15 février 2019.
+2 Les conducteurs qui ne sont pas titulaires de la patente radar ou d’une autorisation
+
+officielle de naviguer au radar sont autorisés à naviguer par temps bouché, conformément au droit en vigueur, jusqu’au 15 février 2019.
+3 Les conducteurs qui naviguaient au radar avant l’entrée en vigueur de la modifica-
+
+tion du 15 janvier 2014 peuvent demander avant le 15 février 2019 à l’autorité compétente de leur octroyer sans examen une autorisation officielle de naviguer au radar.
+Une confirmation écrite de l’employeur doit être jointe à la demande. Il doit apparoir
+de cette confirmation que le conducteur a effectué un temps de navigation au radar
+d’au moins 50 jours.
+4 Les conducteurs qui ont suivi un cours de navigation au radar et qui ont réussi un
+
+examen théorique et pratique en la matière avant l’entrée en vigueur de la modification du 15 janvier 2014 peuvent demander, dans les deux ans qui suivent l’entrée en
+vigueur de la présente modification, à l’autorité compétente de leur délivrer une
+patente radar. Une attestation de formation et de la réussite des examens doit être
+jointe à la demande. La patente est octroyée si le cours de navigation au radar et les
+examens satisfont à des exigences au moins équivalentes à celles de la directive de
+l’OFT (art. 88a, al. 2).
+5 D’ici au 15 février 2019, les cantons vérifient si leur territoire inclut des plans
+
+d’eau qui, pour des raisons de sécurité, doivent être signalés par des réflecteurs radar
+(art. 39, al. 2) conformément à la let. G.4 de l’annexe 4, ch. I, et procèdent à la pose
+des signaux le cas échéant.
+6 Sur les rafts, les gilets de sauvetage utilisés selon le droit en vigueur peuvent conti-
+
+nuer à être utilisés.
+7 Les aides à la flottaison utilisées selon le droit en vigueur (SN EN 393:1994) peu-
+
+vent continuer à être utilisées.
+350
+
+Introduit par le ch. I de l’O du 18 juin 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 3221).
+351 RO 2007 2275
+352 Introduit par le ch. I de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014
+(RO 2014 261).
+
+90
+
+O sur la navigation intérieure
+
 Art. 167
+
+747.201.1
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er avril 1979.
 
-308
-
-Introduit par le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 2275).
-309 Introduit par le ch. I de l’O du 18 juin 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 3221).
-310 RO 2007 2275
-
-79
+91
 
 747.201.1
 
 Navigation
 
-Annexe 1311
+Annexe 1353
 (art. 16, 17 et 105)
 
 Signes distinctifs des bateaux
 1. Signes distinctifs des cantons
-
 Les bateaux soumis au contrôle cantonal doivent porter deux lettres majuscules suivies de chiffres comme il suit:
 Zurich
 Berne
@@ -5695,7 +6485,6 @@ GE
 JU
 
 2. Signes distinctifs de la Confédération
-
 Les bateaux de la Confédération doivent porter une lettre majuscule suivie des chiffres comme il suit:
 Bateaux de l’Administration
 
@@ -5707,9 +6496,9 @@ M
 
 3. Signes distinctifs particuliers
 
-311
+353
 
-80
+92
 
 a.
 
@@ -5730,7 +6519,7 @@ Mise à jour selon le ch. II de l’O du 11 sept. 1991 (RO 1992 219) et le ch. 3
 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007
 1469).
 
-Navigation intérieure. O
+O sur la navigation intérieure
 
 747.201.1
 
@@ -5749,18 +6538,17 @@ Exemple:
 – bande noire
 – chiffres blancs dans la bande
 
-81
+93
 
 747.201.1
 
 Navigation
 
-Annexe 2312
+Annexe 2354
 (art. 18 à 32, 51, 58 et 71)
 
 Signalisation visuelle des bateaux
 Généralités
-
 1.
 
 les croquis ci-après n’ont qu’un caractère indicatif. Il convient de se référer
@@ -5790,9 +6578,9 @@ panneaux ou pavillons et ballons:
 
 panneau ou pavillon
 
-312
+354
 
-82
+94
 
 ballon
 
@@ -5801,10 +6589,9 @@ en vigueur depuis le 1er janv. 2009 (RO 2008 3221).
 
 747.201.1
 
-Navigation intérieure. O
+O sur la navigation intérieure
 
 Bateaux motorisés
-
 art. 24, al. 1
 – bateaux naviguant isolément ou
 remorqueurs
@@ -5842,7 +6629,7 @@ des feux clairs
 
 3
 
-83
+95
 
 747.201.1
 
@@ -5890,11 +6677,11 @@ tricolore placée au sommet du mât
 
 4c
 
-84
+96
 
 747.201.1
 
-Navigation intérieure. O
+O sur la navigation intérieure
 
 al. 4
 lorsque la puissance propulsive n’excède
@@ -5905,7 +6692,6 @@ feu ordinaire blanc
 
 6
 Bateaux non motorisés
-
 art. 25, al. 1
 – bateaux naviguant isolément ou en
 convoi remorqué
@@ -5914,7 +6700,7 @@ côtés
 
 7
 
-85
+97
 
 747.201.1
 
@@ -5944,18 +6730,17 @@ du mât
 
 9a
 Bateaux en stationnement
-
 art. 26, al. 1
 feu ordinaire blanc visible de tous les
 côtés
 
 10
 
-86
+98
 
 747.201.1
 
-Navigation intérieure. O
+O sur la navigation intérieure
 
 al. 2
 – engins flottants
@@ -5964,7 +6749,6 @@ lorsque la sécurité de la navigation l’exige:
 contour
 11
 Bateaux en service régulier
-
 art. 27, let. a
 feu de mât:
 feu clair blanc
@@ -5984,7 +6768,6 @@ ballon vert
 
 13
 Protection contre les remous
-
 art. 28, let. a
 outre les feux prescrits:
 feu ordinaire rouge visible de tous les
@@ -5992,7 +6775,7 @@ côtés au-dessus d’un feu ordinaire blanc
 visible de tous les côtés
 14
 
-87
+99
 
 747.201.1
 
@@ -6009,7 +6792,6 @@ l’inférieur blanc
 
 16
 Ancrages dangereux
-
 art. 29, al. 1, let. a
 feu ordinaire blanc visible de tous les
 côtés, au-dessus du feu blanc visible lui
@@ -6021,11 +6803,11 @@ deux pavillons blancs superposés
 
 18
 
-88
+100
 
 747.201.1
 
-Navigation intérieure. O
+O sur la navigation intérieure
 
 al. 2
 lorsque la sécurité de la navigation l’exige:
@@ -6038,7 +6820,6 @@ ancrage
 
 20
 Bateaux de la police et d’autres services
-
 art. 30, al. 1
 
 21
@@ -6046,7 +6827,7 @@ feu bleu scintillant
 
 22
 
-89
+101
 
 747.201.1
 
@@ -6080,14 +6861,13 @@ ballon blanc
 
 26
 
-90
+102
 
 747.201.1
 
-Navigation intérieure. O
+O sur la navigation intérieure
 
 Signaux pour la plongée subaquatique
-
 art. 32, al. 1
 – en cas de plongée à partir de la rive
 panneau, lettre «A»
@@ -6103,7 +6883,6 @@ hampe est blanche, l’autre moitié bleue),
 visible de tous les côtés
 28
 Bateaux incapables de manœuvrer
-
 art. 51, al. 1
 balancer un feu
 
@@ -6112,14 +6891,13 @@ balancer un pavillon rouge
 
 30
 
-91
+103
 
 747.201.1
 
 Navigation
 
 Bateaux en détresse
-
 art. 58, let. a
 balancer circulairement un feu
 
@@ -6135,7 +6913,6 @@ des bras étendus de chaque côté
 33
 Engins flottants, bateaux au travail et
 bateaux échoués ou coulés
-
 art. 71, al. 1, let a
 – du ou des côtés ou le passage est libre:
 feu ordinaire rouge
@@ -6146,11 +6923,11 @@ feu ordinaire blanc
 libre:
 feu ordinaire rouge
 
-92
+104
 
 747.201.1
 
-Navigation intérieure. O
+O sur la navigation intérieure
 
 let. b
 – du ou des côtés où le passage est libre:
@@ -6171,13 +6948,13 @@ libre:
 
 pavillon rouge
 
-93
+105
 
 747.201.1
 
 Navigation
 
-Annexe 3313
+Annexe 3355
 (art. 34, 45, 51, 52, 56, 58, 63 et 64)
 
 Signaux sonores des bateaux
@@ -6249,7 +7026,6 @@ un son prolongé
 B. Signaux de rencontre
 
 C. Signaux pour l’entrée et la sortie des ports
-
 —
 un son prolongé
 
@@ -6265,16 +7041,16 @@ en service régulier et des bateaux en détresse»
 
 52, al. 1
 
-313
+355
 
-94
+106
 
 Mise à jour selon le ch. II de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
 (RO 1992 219).
 
 747.201.1
 
-Navigation intérieure. O
+O sur la navigation intérieure
 
 D. Signaux par temps bouché
 Signal
@@ -6314,7 +7090,6 @@ Article
 58, let. e
 
 E. Signaux de détresse
-
 ————
 série de sons prolongés
 ou
@@ -6326,22 +7101,17 @@ ou
 
 volées de cloches
 
-95
+107
 
 747.201.1
 
 Navigation
 
-Annexe 4314
+Annexe 4356
 (art. 36 à 40)
 
 Signalisation de la voie navigable
 Généralités
-
-314
-
-96
-
 1.
 
 Les signaux de la voie navigable, à l’exception de ceux constitués par des
@@ -6367,16 +7137,20 @@ d’au moins 45 cm.
 
 Les signaux de la voie navigable peuvent être éclairés.
 
-Mise à jour selon le ch. II de l’O du 11 sept. 1991 (RO 1992 219) et le ch. II al. 2 de l’O
-du 2 mai 2007, en vigueur depuis le 1er déc. 2007 (RO 2007 2275).
+356
 
-Navigation intérieure. O
+108
+
+Mise à jour selon le ch. II de l’O du 11 sept. 1991 (RO 1992 219), le ch. II al. 2 de
+l’O du 2 mai 2007 (RO 2007 2275) et le ch. II al. 1 de l’O du 15 janv. 2014, en vigueur
+depuis le 15 fév. 2014 (RO 2014 261).
+
+O sur la navigation intérieure
 
 747.201.1
 
-I. Signaux visuels315
+I. Signaux visuels357
 A. Signaux d’interdiction
-
 A.1
 
 Interdiction de passer
@@ -6399,11 +7173,11 @@ A.4
 Interdiction de passer pour bateaux
 à voile
 
-315
+357
 
 Pour la légende des couleurs, voir à la fin du ch. I de la présente annexe.
 
-97
+109
 
 747.201.1
 
@@ -6426,11 +7200,11 @@ A.8
 
 Interdiction d’ancrer
 
-98
+110
 
 Navigation
 
-Navigation intérieure. O
+O sur la navigation intérieure
 
 A.9
 
@@ -6457,7 +7231,7 @@ vous mettre en marche
 
 747.201.1
 
-99
+111
 
 747.201.1
 
@@ -6466,7 +7240,6 @@ A.14
 Baignade interdite
 
 B. Signaux d’obligation
-
 B.1
 
 Obligation de prendre la direction
@@ -6486,11 +7259,11 @@ B.4
 
 Obligation de siffler
 
-100
+112
 
 Navigation
 
-Navigation intérieure. O
+O sur la navigation intérieure
 
 B.5
 
@@ -6500,7 +7273,6 @@ Obligation d’observer une vigilance
 particulière
 
 C. Signaux de restriction
-
 C.1
 
 La hauteur de la passe est limitée
@@ -6520,11 +7292,10 @@ C.4
 
 Le tirant d’eau est limité
 
-101
+113
 
 747.201.1
 D. Signaux de recommandation
-
 D.1
 
 Passe recommandée des ponts
@@ -6533,19 +7304,18 @@ b. dans le seul sens indiqué
 
 D.2
 
-102
+114
 
 Recommandation de se tenir dans
 l’espace indiqué en «vert»
 
 Navigation
 
-Navigation intérieure. O
+O sur la navigation intérieure
 
 747.201.1
 
 E. Signaux d’indication
-
 E.1
 
 Autorisation de passer
@@ -6572,7 +7342,7 @@ Autorisation de naviguer à la planche à voile
 – fond bleu
 – signe blanc
 
-103
+115
 
 747.201.1
 
@@ -6600,11 +7370,11 @@ E.10
 
 Lieu de mise à terre de bateaux
 
-104
+116
 
 Navigation
 
-Navigation intérieure. O
+O sur la navigation intérieure
 
 E.11
 
@@ -6617,14 +7387,13 @@ Lignes aériennes à haute tension
 
 747.201.1
 
-105
+117
 
 747.201.1
 
 Navigation
 
 F. Cartouches et inscriptions additionnels
-
 Les signaux de la voie navigable A.1 jusqu’à E. 12 peuvent être complétés par:
 1.
 
@@ -6648,14 +7417,13 @@ Les cartouches sont placés en dessous du signal de la voie navigable.
 Exemple:
 Arrêt pour la douane
 
-106
+118
 
-Navigation intérieure. O
+O sur la navigation intérieure
 
 747.201.1
 
 G. Signalisation des hauts-fonds et d’autres obstacles
-
 G.1
 
 Obstacles isolés
@@ -6686,7 +7454,7 @@ cônes verts
 – côté gauche vu du large:
 cylindres rouges
 
-107
+119
 
 747.201.1
 
@@ -6718,25 +7486,62 @@ Les marques indiquent que des
 eaux profondes se trouvent dans le
 quadrant Nord et Ouest.
 
-108
+120
 
 Navigation
 
-Navigation intérieure. O
+O sur la navigation intérieure
+
+G.4
+
+747.201.1
+
+Signaux supplémentaires pour la navigation au radar (si nécessaire) conformément à l’annexe 8, section V, let. A et B du règlement de police pour la
+navigation du Rhin du 1er décembre 1993358.
+A. Balisage des cibles de radar
+1. Flotteurs jaunes avec réflecteurs radar
+(par ex. placés à l’amont et à l’aval des piles)
+
+2. Perche avec réflecteur radar
+(placés à l’amont et à l’aval des piles)
+
+B. Balisage des lignes aériennes
+1. Réflecteurs radar fixés sur la ligne aérienne
+(donnant comme image radar une série de points pour identifier la ligne
+aérienne)
+
+358
+
+RS 747.224.111. Ce texte n’est publié ni au RO ni au RS. Des tirés à part peuvent être
+obtenus auprès de l’OFCL, Vente des publications fédérales, 3003 Berne
+(www.publicationsfederales.ch). Le texte peut également être consulté sur le site Internet
+de l’Office fédéral des transports sous www.bav.admin.ch > Références > Conventions internationales > Règlement de police pour la navigation du Rhin.
+
+121
+
+747.201.1
+
+Navigation
+
+2. Réflecteurs radar placés sur des flotteurs jaunes disposés par paire près de
+chaque rive (chaque paire donnant comme image radar 2 points l’un à côté de l’autre pour identifier la ligne aérienne)
+
+122
+
+O sur la navigation intérieure
 
 747.201.1
 
 H. Signaux d’avis de tempête
-
 H.1
 
-Avis de prudence
+Avis de gros vent
 
 H.2
 
 Avis de tempête
 
-109
+123
 
 747.201.1
 
@@ -6790,13 +7595,12 @@ volées de cloches continues
 ou
 hurlement d’une sirène
 
-110
+124
 
-Navigation intérieure. O
+O sur la navigation intérieure
 
 747.201.1
-
-Annexe 5316
+Annexe 5359
 (art. 84, al. 1)
 
 Permis de conduire des bateaux
@@ -6860,48 +7664,53 @@ validité.
 Les dispositions de la présente annexe sont applicables dès le 1er janvier
 2003 pour les modifications de permis de circulation existants et l’établissement de nouveaux permis. Il sera possible d’établir de nouveaux permis
 selon les dispositions de la présente annexe dès le 1er mars 2002.
+Modèle 1
 
-316
+Permis de conduire pour conducteurs de bateaux d’entreprises
+de navigation titulaires d’une concession fédérale
 
-Nouvelle teneur selon le ch. I de l’O du DETEC du 29 janv. 2002, en vigueur depuis le
-1er mars 2002 (RO 2002 545).
+359
 
-111
+Nouvelle teneur selon le ch. I de l’O du DETEC du 29 janv. 2002 (RO 2002 545). Mise à
+selon le ch. II al. 1 de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014
+(RO 2014 261).
 
-112
+125
 
+126
+
+Auflagen
+Obligations
+Obblighi
 Muss Brille oder Kontaktschalen tragen
 Doit porter des lunettes ou des verres de contact
 Deve portare occhiali o lenti a contatto
-
 Darf nur das bezeichnete Schiff führen
 Ne doit conduire que Ie bateau indiqué
 Può condurre solo il natante indicato
-
 Kat. B beschränkt auf das bezeichnete Gewässer
 Cat. B limitée au plan d'eau indiqué
 Cat. B limitata al piano d'acqua indicato
-
-Kat. B beschränkt auf die bezeichnete Personenzahl
-Cat. B limitée au nombre de passagers indiqué
-Cat. B limitata al numero di passeggeri indicato
-
+Kat. B beschränkt auf die bezeichnete Personenzahl/Antriebsart
+Cat. B limitée au nombre de passagers indiqué/type de propulsion indiqué
+Cat. B limitata al numero di passeggeri indicato/tipo di propulsione indicato
 Dieser Ausweis gilt auch für die Grenzgewässer wie Genfersee, Bodensee
 (Schifferpatent), Langensee und Luganersee.
 Le présent permis est aussi valable sur toutes les eaux frontalières telles que le
 Léman, Ie lac de Constance, Ie lac Majeur et Ie lac de Lugano.
 Questo permesso è anche valevole su tutte Ie acque confinarie aperte alla
 navigazione come il Lemano, il lago di Costanza, il lago Maggiore e il lago di Lugano.
+Amtliche Radarfahrtberechtigung
+Autorisation officielle de naviguer au radar
+Autorizzazione ufficiale per la navigazione a mezzo radar
+Amtliches Radarpatent, gilt auch für die Grenzgewässer wie Genfersee, Bodensee,
+Langensee und Luganersee
+Patente radar, valable également sur les eaux frontalières telles que le Léman, le lac
+de Constance, le lac Majeur et le lac de Lugano
+Il brevetto radar ufficiale è valido anche su tutte le acque di confine come il lago
+Lemano, il lago di Costanza, il lago Maggiore e il lago di Lugano
 
-02
-
-03
-
-04
-
-05
-
-06
+4
 
 Prescrizioni
 Il titolare è tenuto ad annunciare entro 14 giorni all'autorità competente, presentando la
@@ -6921,11 +7730,19 @@ zuständigen Behörde (bei Wohnsitzverlegung in einen andern Kanton der Behörde
 neuen Wohnsitzkantons) innert 14 Tagen anzuzeigen und den Ausweis vorzulegen.
 Der Ausweis ist an Bord mitzuführen und auf Verlangen den Kontrollorganen vorzuweisen.
 
-Auflagen
-Obligations
-Obblighi
+08
 
-4
+07
+
+06
+
+05
+
+04
+
+03
+
+02
 
 01
 
@@ -6949,11 +7766,6 @@ Confederazione svizzera
 
 747.201.1
 Navigation
-
-Modèle 1
-
-Permis de conduire pour conducteurs de bateaux d’entreprises
-de navigation titulaires d’une concession fédérale
 
 2
 
@@ -7022,46 +7834,46 @@ Bollo dell’autorità.
 
 3
 
-Navigation intérieure. O
+O sur la navigation intérieure
 
 747.201.1
 
-113
+127
 
-114
+128
 
+Auflagen
+Obligations
+Obblighi
 Muss Brille oder Kontaktschalen tragen
 Doit porter des lunettes ou des verres de contact
 Deve portare occhiali o lenti a contatto
-
 Darf nur das bezeichnete Schiff führen
 Ne doit conduire que Ie bateau indiqué
 Può condurre solo il natante indicato
-
 Kat. B beschränkt auf das bezeichnete Gewässer
 Cat. B limitée au plan d'eau indiqué
 Cat. B limitata al piano d'acqua indicato
-
-Kat. B beschränkt auf die bezeichnete Personenzahl
-Cat. B limitée au nombre de passagers indiqué
-Cat. B limitata al numero di passeggeri indicato
-
+Kat. B beschränkt auf die bezeichnete Personenzahl/Antriebsart
+Cat. B limitée au nombre de passagers indiqué/type de propulsion indiqué
+Cat. B limitata al numero di passeggeri indicato/tipo di propulsione indicato
 Dieser Ausweis gilt auch für die Grenzgewässer wie Genfersee, Bodensee
 (Schifferpatent), Langensee und Luganersee.
 Le présent permis est aussi valable sur toutes les eaux frontalières telles que le
 Léman, Ie lac de Constance, Ie lac Majeur et Ie lac de Lugano.
 Questo permesso è anche valevole su tutte Ie acque confinarie aperte alla
 navigazione come il Lemano, il lago di Costanza, il lago Maggiore e il lago di Lugano.
+Amtliche Radarfahrtberechtigung
+Autorisation officielle de naviguer au radar
+Autorizzazione ufficiale per la navigazione a mezzo radar
+Amtliches Radarpatent, gilt auch für die Grenzgewässer wie Genfersee, Bodensee,
+Langensee und Luganersee
+Patente radar, valable également sur les eaux frontalières telles que le Léman, le lac
+de Constance, le lac Majeur et le lac de Lugano
+Il brevetto radar ufficiale è valido anche su tutte le acque di confine come il lago
+Lemano, il lago di Costanza, il lago Maggiore e il lago di Lugano
 
-02
-
-03
-
-04
-
-05
-
-06
+4
 
 Prescrizioni
 Il titolare è tenuto ad annunciare entro 14 giorni all'autorità competente, presentando la
@@ -7081,11 +7893,19 @@ zuständigen Behörde (bei Wohnsitzverlegung in einen andern Kanton der Behörde
 neuen Wohnsitzkantons) innert 14 Tagen anzuzeigen und den Ausweis vorzulegen.
 Der Ausweis ist an Bord mitzuführen und auf Verlangen den Kontrollorganen vorzuweisen.
 
-Auflagen
-Obligations
-Obblighi
+08
 
-4
+07
+
+06
+
+05
+
+04
+
+03
+
+02
 
 01
 
@@ -7201,17 +8021,17 @@ Prüfungsdatum und Stempel
 Date de I'examen et sceau
 Data dell'esame e bollo
 
-Navigation intérieure. O
+O sur la navigation intérieure
 
 747.201.1
 
-115
+129
 
 747.201.1
 
 Navigation
 
-Annexe 6317
+Annexe 6360
 (art. 90 et 91)
 
 Documents internationaux
@@ -7259,9 +8079,9 @@ DE BATEAU DE PLAISANCE
 conformément à la résolution n° 40 du Groupe de travail
 des transports par voie navigable de la Commission
 économique pour l’Europe des Nations Unies
-317
+360
 
-116
+130
 
 Nouvelle teneur selon le ch. II al. 3 de l’O du 2 mai 2007 (RO 2007 2275, 2008 3211).
 Mise à jour selon le ch. II de l’O du 18 juin 2008, en vigueur depuis le 1er janv. 2009
@@ -7269,7 +8089,7 @@ Mise à jour selon le ch. II de l’O du 18 juin 2008, en vigueur depuis le 1er 
 
 747.201.1
 
-Navigation intérieure. O
+O sur la navigation intérieure
 
 Modèle 1, pages 2 et 3
 Certificat n°
@@ -7307,7 +8127,6 @@ agréé par:
 Modèle 2, recto
 CERTIFICAT INTERNATIONAL DE CONDUCTEUR
 DE BATEAU DE PLAISANCE
-
 CONFÉDÉRATION SUISSE
 
 CH
@@ -7323,7 +8142,9 @@ CH
 6.
 
 9.
-10. I
+10.
+
+I
 
 C
 
@@ -7331,7 +8152,7 @@ M
 
 S
 
-117
+131
 
 747.201.1
 
@@ -7416,15 +8237,14 @@ Agréé par
 
 Conditions
 
-118
+132
 
-Navigation intérieure. O
+O sur la navigation intérieure
 
 Permis de navigation
 
 747.201.1
-
-Annexe 7318
+Annexe 7361
 (art. 97, al. 1)
 
 1.
@@ -7491,13 +8311,13 @@ Les permis de navigation pour les bateaux non dédouanés et les permis de
 navigation collectifs sont établis d’après le modèle 1; ils sont désignés
 comme tels par une mention dans le permis.
 
-318
+361
 
 Nouvelle teneur selon le ch. I de l’O du DETEC du 29 janv. 2002 (RO 2002 545). Mise à
 jour selon le ch. 37 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes (RO 2007 1469)
 et le ch. II al. 2 de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007 (RO 2007 2275).
 
-119
+133
 
 747.201.1
 
@@ -7517,6 +8337,12 @@ validité.
 Les dispositions de la présente annexe sont applicables dès le 1er janvier
 2003 pour les modifications de permis de circulation existants et l’établissement de nouveaux permis. Il sera possible d’établir de nouveaux permis
 selon les dispositions de la présente annexe dès le 1er mars 2002.
+
+134
+
+O sur la navigation intérieure
+
+747.201.1
 Modèle 1
 
 Permis de navigation pour l’immatriculation ordinaire
@@ -7524,9 +8350,11 @@ de bateaux sous surveillance cantonale, permis de navigation
 collectif et permis de navigation pour bateaux n’ayant pas fait
 l’objet d’un placement sous régime douanier
 
-120
+135
 
 4
+
+136
 
 Ausrüstung - Equipement - Armamento
 
@@ -7588,13 +8416,9 @@ Confederazione svizzera
 
 Rilasciata da:
 
-Navigation intérieure. O
-
 747.201.1
+Navigation
 
-121
-
-122
 Marca & tipo motore
 Motore No
 Potenza
@@ -7722,12 +8546,15 @@ Wohnsitz
 
 2
 
+O sur la navigation intérieure
+
 747.201.1
+
+137
+
+747.201.1
+
 Navigation
-
-Navigation intérieure. O
-
-747.201.1
 
 Permis de navigation pour bateaux des entreprises
 de navigation titulaires d’une concession fédérale
@@ -7897,28 +8724,27 @@ Der Chef
 Le chef
 Il capo
 
+138
+
 ______________________________________
 
-123
+O sur la navigation intérieure
+
+747.201.1
+Annexe 8362
+
+362
+
+Abrogée par le ch. II al. 1 de l’O du 2 mai 2007, avec effet au 1er déc. 2007
+(RO 2007 2275).
+
+139
 
 747.201.1
 
 Navigation
 
-Annexe 8319
-
-319
-
-124
-
-Abrogée par le ch. II al. 1 de l’O du 2 mai 2007, avec effet au 1er déc. 2007
-(RO 2007 2275).
-
-747.201.1
-
-Navigation intérieure. O
-
-Annexe 9320
+Annexe 9363
 (art. 156)
 
 Documents d’assurance
@@ -7940,7 +8766,6 @@ Les inscriptions sur l’attestation d’assurance doivent être faites sans exc
 L’attestation doit se présenter comme suit:
 
 Attestation d’assurance
-
 Signes distinctifs:
 Genre du bateau:
 Marque/Type:
@@ -7981,18 +8806,18 @@ Mise hors circulation (HC):
 Date:
 Raison de la mutation:
 
-320
+363
+
+140
 
 Nouvelle teneur selon le ch. I de l’O du DETEC du 24 oct. 2003, en vigueur depuis le
 1er janv. 2004 (RO 2003 4211)
 
-125
-
-747.201.1
+O sur la navigation intérieure
 
 4.
 
-Navigation
+747.201.1
 
 Les assureurs peuvent utiliser jusqu’au 30 juin 2004 les attestations d’assurance délivrées selon l’ancien droit.
 Modèle 2
@@ -8026,18 +8851,17 @@ intérieure (nettement mis en évidence)
 Les assureurs peuvent utiliser jusqu’au 31 mars 2004 le formulaire prévu
 selon l’ancien droit pour annoncer la suspension ou la fin de l’assurance.
 
-126
-
-Navigation intérieure. O
+141
 
 747.201.1
 
-Annexe 10321
+Navigation
+
+Annexe 10364
 (art. 109)
 
 Mesure de l’émission sonore causée par les bateaux motorisés
 1. Conditions de fonctionnement du bateau
-
 Les émissions sonores d’exploitation sont mesurées au passage du bateau à vide. Il y
 a lieu de relever le niveau de pression acoustique maximal dB(A) indiqué durant le
 passage du bateau.
@@ -8064,7 +8888,6 @@ Durant les courses d’essai, tous les moteurs auxiliaires nécessaires au servi
 Avant le début des mesures, les installations de propulsion seront portées à leur état
 d’exploitation normal.
 2. Appareils et unités de mesure
-
 Pour les mesures d’émission sonore faites par la commission d’expertise des types et
 lors des inspections d’admission, seuls seront utilisés des sonomètres de précision ou
 des systèmes de mesure équivalents qui répondent à la recommandation no 651,
@@ -8072,29 +8895,27 @@ classe 1, de la Commission électrotechnique internationale (CEI).
 Les mesures auront lieu avec le réseau de pondération conforme à la courbe A et au
 temps de «FAST/réponse rapide».
 
-321
+364
+
+142
 
 Mise à jour selon le ch. II des O du 11 sept. 1991 (RO 1992 219) et du 8 avril 1998,
 en vigueur depuis le 15 mai 1998 (RO 1998 1476).
 
-127
+O sur la navigation intérieure
 
 747.201.1
 
-Navigation
-
 Les appareils de mesure utilisés doivent être d’un type homologué par l’Institut
-fédéral de métrologie (METAS)322. Avant chaque mesure, ils seront vérifiés au
+fédéral de métrologie (METAS)365. Avant chaque mesure, ils seront vérifiés au
 moyen d’une source sonore d’étalonnage homologuée. Les sonomètres et les émetteurs étalons doivent être contrôlés tous les deux ans par METAS ou par une institution de calibrage reconnue.
 3. Lieu de mesure
-
 Les mesures d’émission sonore seront effectuées d’un endroit s’avançant le plus loin
 possible dans le plan d’eau. Jusqu’à une distance de 25 m, il ne doit y avoir aucun
 obstacle qui pourrait perturber le champ sonore. De plus, jusqu’à une distance de
 50 m du microphone, il ne doit y avoir aucun obstacle pouvant altérer le résultat de
 la mesure.
 4. Emissions sonores perturbatrices et influence du vent
-
 A l’endroit des mesures, les émissions sonores de l’environnement et les éventuels
 mouvements de l’aiguille provoqués par le vent doivent avoir au minimum 10 dB
 (A) de moins que l’émission sonore à mesurer du bateau faisant route. Un dispositif
@@ -8103,14 +8924,12 @@ par vent d’une vitesse supérieure à 5 m/s.
 Pendant les mesures, personne ne doit se tenir entre le bateau à examiner et le
 microphone ou immédiatement derrière le microphone.
 5. Parcours de mesure, emplacement du microphone
-
 Le parcours de mesure sera délimité, par exemple au moyen de bouées. Le départ
 aura lieu d’un point suffisamment éloigné afin de garantir un fonctionnement régulier du dispositif propulseur au moment où le bateau passe devant le microphone.
 Le microphone sera placé entre 2 et 6 m au-dessus du plan d’eau et orienté perpendiculairement au parcours de mesure. Sa hauteur par rapport à la surface réfléchissante
 solide sur laquelle il se trouve sera de 1,2 à 1,5 m. La distance entre le bordé du
 bateau et le microphone doit être de 25 m.
 6. Nombre de mesures et niveau de pression acoustique déterminant
-
 Les mesures seront effectuées pendant au moins deux parcours en direction opposée.
 Est considéré comme résultat le niveau de pression acoustique le plus élevé obtenu
 pour chaque parcours, arrondi ou réduit au nombre entier le plus proche. Le résultat
@@ -8119,25 +8938,25 @@ Pour tenir compte de l’imprécision des appareils, les résultats obtenus lors
 Si ce résultat dépasse le niveau admissible, une série de mesures sera effectuée sur
 deux parcours dans les deux directions. C’est alors le deuxième des résultats les plus
 élevés qui sera déterminant.
-322
-
-128
+365
 
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
 l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
 été tenu compte de cette mod. dans tout le texte.
 
-Navigation intérieure. O
+143
 
 747.201.1
 
-129
-
-747.201.1
+144
 
 Navigation
 
-Annexe 11323
+747.201.1
+
+O sur la navigation intérieure
+
+Annexe 11366
 (art. 139)
 
 Puissance propulsive admissible des bateaux de plaisance
@@ -8175,9 +8994,7 @@ Bateaux d’une longueur de plus de 4 m à 6,5 m
 
 3.
 
-323
-
-130
+366
 
 – Glisseurs à moteur fixe
 
@@ -8198,28 +9015,30 @@ décimale supérieure ou inférieure.
 Mise à jour selon le ch. II de l’O du 11 sept. 1991 (RO 1992 219) et le ch. II al. 2 de l’O
 du 2 mai 2007, en vigueur depuis le 1er déc. 2007 (RO 2007 2275).
 
-Navigation intérieure. O
+145
 
 747.201.1
 
-Annexe 12324
+Navigation
+
+Annexe 12367
 (art. 100)
 
 Calcul de la surface vélique
 1. Eléments de la surface vélique
-
 La surface vélique est donnée en cas de gréement Marconi, par la somme des triangles du foc et de la grande voile.
 Pour les ketch ou les yawl, la voile d’artimon est considérée comme deuxième grande voile; pour les cotres, le triangle du foc est compté jusqu’à l’étai le plus avancé.
 Les spinnaker ne sont pas pris en considération.
 Pour la détermination de la surface vélique totale en m2, le résultat du calcul est
 ramené au nombre inférieur entier.
 2. Triangle du foc
-
 La surface du triangle du foc se calcule d’après la formule:
-1  h1
-(m2)
-01 = 1
+11  h1
 2
+(m2)
+
+01 =
+
 Dans la formule:
 11
 
@@ -8234,16 +9053,14 @@ drisse étant hissée le plus haut possible. Pour le cotre, on prendra le point
 d’amure de la voile la plus avancée.
 
 3. Triangle de la grande voile
-
 La surface du triangle de la grande voile se calcule d’après la formule:
-l  h2
-= (m2)
-02 = 2
+l 2  h2
 2
+= (m2)
+
+02 =
+
 Dans la formule:
-
-324
-
 12
 
 est la longueur du gui mesurée du vit de mulet au milieu de la marque de
@@ -8255,49 +9072,48 @@ h2
 est la hauteur entre le milieu de la marque de jauge inférieure et le milieu de
 la marque supérieure. En l’absence de telles marques, la hauteur est mesurée
 du vit de mulet à la manille de la drisse de grande voile, la drisse étant hissée
-le plus haut possible; lorsque le gui peut être déplacé dans le sens vertical, la
-position moyenne est déterminante.
+
+367
+
+146
 
 Mise à jour selon le ch. II al. 1 de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
 (RO 2001 1089).
 
-131
+O sur la navigation intérieure
+
+747.201.1
+
+le plus haut possible; lorsque le gui peut être déplacé dans le sens vertical, la
+position moyenne est déterminante.
+4. Voiles de forme particulière
+En cas de gréement particulier, le calcul de la surface vélilque est fixé dans chaque
+cas.
+5. Arrondi des ralingues
+L’arrondi des ralingues n’est pas pris en considération.
+
+147
 
 747.201.1
 
 Navigation
 
-4. Voiles de forme particulière
-
-En cas de gréement particulier, le calcul de la surface vélilque est fixé dans chaque
-cas.
-5. Arrondi des ralingues
-
-L’arrondi des ralingues n’est pas pris en considération.
-
-132
-
-Navigation intérieure. O
-
-747.201.1
-
-Annexe 13325
+Annexe 13368
 (art. 143)
 
 Marques d’enfoncement
 
-325
+368
+
+148
 
 Mise à jour selon le ch. II de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
 (RO 1992 219).
 
-133
+O sur la navigation intérieure
 
 747.201.1
-
-Navigation
-
-Annexe 14326
+Annexe 14369
 (art. 144 et 145
 
 Calcul de franc-bord pour bateaux à marchandises
@@ -8348,16 +9164,16 @@ est, en cm, la tonture réelle à l’extrémité considérée du bateau;
 p est le coefficient obtenu en fonction du rapport x/L, x étant la distance
 entre l’extrémité du bateau et le point où la tonture est égale à 0.25 s.
 
-326
-
-134
+369
 
 Mise à jour selon le ch. II al. 2 de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
 (RO 2007 2275).
 
+149
+
 747.201.1
 
-Navigation intérieure. O
+Navigation
 
 x/L
 
@@ -8406,11 +9222,11 @@ k1 × se1.
 La longueur efficace d’une superstructure se calcule d’après la formule:
 le = 1  (2,5 
 
-h
 b
+h
  1,5)X
-0,6 H
 B
+0,6 H
 
 Dans la formule:
 l
@@ -8429,16 +9245,17 @@ pour la zone 2 1,20 m
 pour la zone 3 0,60 m
 Si
 
+150
+
 b
 est inférieur à 0,6, la longueur efficace le est égale à zéro.
 B
-135
 
 747.201.1
 
-4.
+O sur la navigation intérieure
 
-Navigation
+4.
 
 L’augmentation de la distance de sécurité selon l’art. 145, al. 2, let. b varie
 d’après le rapport de la largeur de la cale sur le pont (b) à la largeur du
@@ -8484,19 +9301,19 @@ en zone 3
 Pour les valeurs intermédiaires b/B, l’augmentation est obtenue par interpolation linéaire.
 5.
 
-327
+370
 
-136
-
-Le calcul du franc-bord sera effectué d’après le modèle ci-après:327
+Le calcul du franc-bord sera effectué d’après le modèle ci-après:370
 
 Le modèle, publié au RO 1979 438, n’est pas reproduit dans le présent recueil.
 
-Navigation intérieure. O
+151
 
 747.201.1
 
-Annexe 15328
+Navigation
+
+Annexe 15371
 (art. 132)
 
 Equipement minimum
@@ -8504,18 +9321,15 @@ Les bateaux soumis à l’obligation de porter des signes distinctifs doivent em
 les moyens de sauvetage visés aux art. 134 ou 134a. S’ajoutent les objets énumérés
 ci-après.
 1. Bateaux à rames
-
 – écope ou seau
 – corne ou sifflet
 2. Bateaux à voile jusqu’à 15 m2 de surface vélique
-
 – seau
 – gaffe
 – rames ou pagaie
 – pavillon de détresse
 – corne ou sifflet
 3. Bateaux à voile de plus de 15 m2 de surface vélique
-
 – ancre avec corde ou chaîne
 – cordages
 – seau
@@ -8523,36 +9337,40 @@ ci-après.
 – rames ou pagaie, lorsque le bateau peut être mû ou gouverné ainsi
 – pavillon de détresse
 – klaxon ou corne
-– extincteur d’un contenu de 2 kg, s’il existe un moteur fixe329
-4. Bateaux à moteur jusqu’à 30 kW de puissance propulsive
+– extincteur d’un contenu de 2 kg, s’il existe un moteur fixe*
+*
 
+Extincteurs supplémentaires de même contenu ou couverture servant à l’extinction
+s’il existe un appareil de chauffage ou de cuisson.
+
+4. Bateaux à moteur jusqu’à 30 kW de puissance propulsive
 – ancre avec corde ou chaîne
 – écope ou seau
 – gaffe
 – rames ou pagaie
 – pavillon de détresse
 – klaxon ou corne
-– extincteur d’un contenu de 2 kg, s’il existe un moteur fixe330
+– extincteur d’un contenu de 2 kg, s’il existe un moteur fixe*
 
-328
+371
+
+152
 
 Mise à jour selon le ch. II des O du 11 sept. 1991 (RO 1992 219), du 8 avril 1998
 (RO 1998 1476), le ch. II al. 1 de l’O du 9 mars 2001 (RO 2001 1089), le ch. II al. 2 de
-l’O du 2 mai 2007 (RO 2007 2275) et le ch. II de l’O du 18 juin 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 3221).
-329 Extincteurs supplémentaires de même contenu ou couverture servant à l’extinction s’il
-existe un appareil de chauffage ou de cuisson.
-330 Extincteurs supplémentaires de même contenu ou couverture servant à l’extinction s’il
-existe un appareil de chauffage ou de cuisson.
+l’O du 2 mai 2007 (RO 2007 2275), le ch. II de l’O du 18 juin 2008 (RO 2008 3221) et le
+ch. II al. 1 de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014 (RO 2014 261).
 
-137
+O sur la navigation intérieure
+
+*
 
 747.201.1
 
-Navigation
+Extincteurs supplémentaires de même contenu ou couverture servant à l’extinction
+s’il existe un appareil de chauffage ou de cuisson.
 
 5. Bateaux à moteur de plus de 30 kW de puissance propulsive
-
 – ancre avec corde ou chaîne
 – cordages
 – pompe d’épuisement
@@ -8561,9 +9379,13 @@ Navigation
 – rames ou pagaie, lorsque le bateau peut être mû ou gouverné ainsi
 – pavillon de détresse
 – klaxon ou corne
-– extincteur d’un contenu de 2 kg, s’il existe un moteur fixe331
-6. Bateaux à marchandises et engins flottants motorisés
+– extincteur d’un contenu de 2 kg, s’il existe un moteur fixe*
+*
 
+Extincteurs supplémentaires de même contenu ou couverture servant à l’extinction
+s’il existe un appareil de chauffage ou de cuisson.
+
+6. Bateaux à marchandises et engins flottants motorisés
 – ancre avec corde ou chaîne
 – cordages
 – pompe d’épuisement selon l’art. 147
@@ -8571,9 +9393,16 @@ Navigation
 – pavillon de détresse
 – klaxon ou corne
 – avertisseur sonore selon les art. 33 et 132
-– boussole
-– extincteur d’un contenu de 6 kg332
+– compas**
+– extincteur d’un contenu de 6 kg*
 – pharmacie
+*
+
+Extincteurs supplémentaires de même contenu ou couverture servant à l’extinction
+s’il existe un appareil de chauffage ou de cuisson.
+** Les bateaux à marchandises doivent être munis d’une boussole dont l’indicateur est influencé le moins possible par les variations de charge. Il y a lieu de tenir compte des
+indications d’installation du fabricant.
+
 7. Rafts
 1 Chaque raft ou convoi de rafts doit comporter l’équipement suivant:
 
@@ -8585,33 +9414,28 @@ minimal de 8 mm);
 – 1 plaquette indiquant le fabricant, l’année de fabrication, le numéro de construction, le type de raft et la pression nominale des compartiments à air.
 2 Chaque personne à bord d’un raft porte l’équipement suivant:
 
-– 1 moyen de sauvetage individuel adapté à sa taille (gilet de sauvetage avec col)
-avec au moins 75 N de poussée hydrostatique pour les adultes, la poussée hydrostatique peut être diminuée de manière appropriée pour les enfants; le gilet doit être
-muni d’un système de fermeture facile à utiliser;
-
-331
-
-Extincteurs supplémentaires de même contenu ou couverture servant à l’extinction s’il
-existe un appareil de chauffage ou de cuisson.
-332 Extincteurs supplémentaires de même contenu ou couverture servant à l’extinction s’il
-existe un appareil de chauffage ou de cuisson.
-
-138
-
-Navigation intérieure. O
+– 1 aide à la flottaison adaptée à sa taille, conformément à l’art. 134a;
+– 1 casque adapté (en règle générale sur les eaux à fort courant III*** ou plus);
+153
 
 747.201.1
 
-– 1 casque adapté (en règle générale sur les eaux à fort courant III333 ou plus);
+Navigation
+
 – 1 combinaison de protection contre le froid (en règle générale sur les eaux à fort
 courant III1 ou plus, ou en cas de température de l’eau inférieure à 15° C);
 – 1 pagaie (pour chaque personne qui rame activement)
-8. Bateaux servant au transport professionnel de douze personnes au maximum
+*** La carte des eaux du Touring Club Suisse sert de ligne directrice pour attribuer les degrés
+de difficulté aux eaux à fort courant. Cette classification dépend de divers facteurs soumis
+notamment aux changements saisonniers. Avant de commencer la course, chaque conducteur de raft doit donc s’informer sur les conditions du parcours et choisir pour tous les participants un équipement adapté aux circonstances.
+La carte nautique peut être obtenue auprès du Touring Club Suisse, Cyclisme et loisirs,
+1214 Vernier ou consultée auprès de l’Office fédéral des transports, 3003 Berne.
 
+8. Bateaux servant au transport professionnel de douze personnes au maximum
 –
 
 ancre avec corde ou chaîne selon les dispositions de l’art. 38 de l’ordonnance
-du 14 mars 1994 sur la construction des bateaux334 et les dispositions
+du 14 mars 1994 sur la construction des bateaux372 et les dispositions
 d’exécution y relatives;
 
 –
@@ -8651,62 +9475,63 @@ avertisseur sonore selon les art. 33 et 132;
 
 –
 
-boussole;
+compas;
 
 –
 
 feux de secours.
 
-333
+372
 
-La carte des eaux du Touring Club Suisse sert de ligne directrice pour attribuer les degrés
-de difficulté aux eaux à fort courant. Cette classification dépend de divers facteurs soumis
-notamment aux changements saisonniers. Avant de commencer la course, chaque conducteur de raft doit donc s’informer sur les conditions du parcours et choisir pour tous les participants un équipement adapté aux circonstances.
-La carte nautique peut être obtenue auprès du Touring Club Suisse, Cyclisme et loisirs,
-1214 Vernier ou consultée auprès de l’Office fédéral des transports, 3003 Berne.
-334 RS 747.201.7
+154
 
-139
+RS 747.201.7
+
+O sur la navigation intérieure
 
 747.201.1
+Annexe 16373
 
-Navigation
-
-Annexe 16335
-
-335
-
-140
+373
 
 Introduite par le ch. II de l’O du 11 sept. 1991 (RO 1992 219). Abrogée par le ch. II al. 1
 de l’O du 8 avril 1998, avec effet au 15 mai 1998 (RO 1998 1476).
 
-Navigation intérieure. O
-
-747.201.1
-
-Annexe 17336
-(art. 129)
-
-Installations à gaz liquéfié
-La construction, l’exploitation et l’entretien doivent être conformes à la directive
-concernant les gaz liquéfiés, partie 4, Utilisation des gaz liquéfiés à bord des
-bateaux, édition 1.89337.
-
-336
-
-Introduite par le ch. II de l’O du 11 sept. 1991, en vigueur depuis le 1er janv. 1992
-(RO 1992 219).
-337 Editeur: CFST, Commission fédérale de coordination pour la sécurité au travail, Bureau
-des directives, Fluhmattstrasse 1, Case postale, 6002 Lucerne
-
-141
+155
 
 747.201.1
 
 Navigation
 
-Annexe 18338
+Annexe 17374
+(art. 129)
+
+Installations à gaz liquéfié
+1 Sur les bateaux, les installations à gaz liquéfié doivent être fabriquées, exploitées et
+
+entretenues selon les règles reconnues de la technique. Est reconnue comme telle
+règle la directive no 2388 «Gaz liquéfiés, 4e partie» de la Commission fédérale de
+coordination pour la sécurité du travail (CFST), édition de juillet 2001375 (Utilisation
+des gaz liquéfiés à bord des bateaux).
+2 Les installations à gaz liquéfié sur les bateaux à passagers sont en outre régies par
+les dispositions de l’ordonnance du 14 mars 1994 sur la construction des bateaux376
+et par ses dispositions d’exécution.
+
+374
+
+Introduite par le ch. II de l’O du 11 sept. 1991 (RO 1992 219). Nouvelle teneur selon le
+ch. II al. 2 de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014 (RO 2014 261).
+375 La directive est consultable gratuitement sur le site Internet de la CFST sous
+www.ekas.admin.ch > Documentation > Service des commandes > Directives CFST. Elle
+peut être commandée à la même adresse Internet ou à l’adresse postale CFST, Case postale, 6002 Lucerne.
+376 RS 747.201.7
+
+156
+
+O sur la navigation intérieure
+
+747.201.1
+Annexe 18377
 (art. 138a et 148f)
 
 Nombre de personnes admises à bord des bateaux
@@ -8767,20 +9592,20 @@ P = (Li × Bi)/0,45
 dans la formule:
 Li est, en m, la longueur maximale à l’intérieur du raft, mesurée à l’endroit
 du plus grand diamètre des boudins longitudinaux;
-338
-
-142
+377
 
 Introduite par le ch. II de l’O du 11 sept. 1991 (RO 1992 219). Mise à jour selon le ch. II
 de l’O du 8 avril 1998 (RO 1998 1476), le ch. II al. 1 de l’O du 9 mars 2001
 (RO 2001 1089) et le ch. II al. 2 de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
 (RO 2007 2275).
 
-Navigation intérieure. O
-
-Bi
+157
 
 747.201.1
+
+Navigation
+
+Bi
 
 est, en m, la largeur maximale à l’intérieur du raft, mesurée à l’endroit
 du plus grand diamètre des boudins longitudinaux.
@@ -8818,17 +9643,17 @@ au moins.
 Les bateaux à voile doivent offrir un espace suffisant pour un maniement sûr
 des voiles et de la barre.
 
-143
+158
 
 747.201.1
 
-Navigation
+O sur la navigation intérieure
 
-Annexe 19339
+Annexe 19378
 (art. 86)
 
-Programme d’examen pour les permis de conduire
-de la catégorie A
+Programme d’examen
+A. Programme d’examen pour les permis de conduire de la catégorie A
 1
 
 Examen théorique
@@ -8840,19 +9665,19 @@ Droit de la navigation
 111
 
 Lois et ordonnances
-
 – loi fédérale sur la navigation intérieure
 – ordonnance sur la navigation dans les eaux suisses (ordonnance sur
 la navigation intérieure)
 – règlements et ordonnances concernant la navigation dans les eaux
 limitrophes
+
 112
 
-Connaissances fondamentales de la conduite de bateaux340
-
+Connaissances fondamentales de la conduite de bateaux379
 – matelotage
 – caractéristiques de manoeuvrabilité des bateaux motorisés
 – navigation dans les eaux courantes
+
 2
 
 Examen pratique
@@ -8890,6 +9715,19 @@ Mettre le bateau à sec
 Evaluation de la météorologie et des éventuelles mesures à prendre
 Manœuvre liée à l’ancrage
 
+378
+
+Introduite par le ch. II de l’O du 11 sept. 1991 (RO 1992 219). Mise à jour selon le
+ch. II al. 2 de l’O du 2 mai 2007 (RO 2007 2275) et le ch. II al. 2 de l’O du 15 janv. 2014,
+en vigueur depuis le 15 fév. 2014 (RO 2014 261).
+379 Le candidat peut être interrogé sur cette matière au cours de l’examen pratique.
+
+159
+
+747.201.1
+
+Navigation
+
 23
 
 Préparation du bateau pour naviguer
@@ -8902,26 +9740,6 @@ Navigation
 
 Départ et accostage à un débarcadère tribord et bâbord en marche avant et
 marche arrière
-
-339
-
-Introduite par le ch. II de l’O du 11 sept. 1991 (RO 1992 219). Mise à jour selon le ch. II
-al. 2 de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007 (RO 2007 2275).
-340 Le candidat peut être interrogé sur cette matière au cours de l’examen pratique.
-
-144
-
-Navigation intérieure. O
-
-242
-243
-244
-245
-246
-246
-
-747.201.1
-
 Manoeuvre sur un plan d’eau étroit
 Approche perpendiculaire en marche avant et marche arrière
 Homme à l’eau
@@ -8931,171 +9749,19 @@ les eaux calmes, ancrer
 Dans les eaux courantes: virer, accoster dans le courant et dans les eaux
 calmes
 
-Programme d’examen pour les permis de conduire de la catégorie B
-Le programme d’examen pour les permis de conduire de la catégorie B est régi par
-l’art. 43 de l’ordonnance du 14 mars 1994 sur la construction des bateaux341 et par
-les dispositions d’exécution du département.
-1
-
-Examen théorique
-
-11
-
-Droit de la navigation
-
-111
-
-Lois, ordonnances et règlements
-
-– loi fédérale sur la navigation intérieure
-– ordonnance sur la navigation dans les eaux suisses (ordonnance sur
-la navigation intérieure)
-– règlements et ordonnances concernant la navigation dans les eaux
-limitrophes
-– ordonnance concernant la navigation soumise à concession ou à
-autorisation (ordonnance des concessions)
-– ordonnance concernant la navigation soumise à concession ou à
-autorisation (ordonnance technique)
-112
-
-Prescriptions douanières
-(pour les eaux limitrophes seulement)
-
-113
-
-Permis et documents
-
-– modifications et compléments
-– remplacement
-12
-
-Connaissance des bateaux et des machines
-
-121
-122
-123
-124
-125
-
-Construction des bateaux
-Charge et franc-bord
-Stabilité et flottabilité
-Installations des machines
-Installations de bord, aménagement et équipement
-
-341
-
-RS 747.201.7
-
-145
-
-747.201.1
-
-13
-
-Sécurité à bord
-
-131
-132
-
-Rôles de bord
-Connaissance des manoeuvres
-
-14
-
-Navigation
-
-141
-142
-143
-144
-145
-
-Connaissance des eaux
-Installations pour la navigation
-Route à suivre
-Moyens de navigation
-Météorologie
-
-15
-
-Questions de transport et comptabilité
-
-151
-152
-
-Horaire
-Transports spéciaux
-
-2
-
-Examen pratique
-
-21
-
-Travail dans la timonerie
-
-Navigation
-
-– course en ligne droite
-– départ tribord et bâbord
-– accostage tribord et bâbord avec approche en marche avant (aussi avec
-une seule hélice pour les bateaux à deux hélices)
-– approche perpendiculaire en marche avant
-– accostage en marche arrière
-– accostage à un bateau en stationnement
-– manoeuvre sur un plan d’eau étroit
-de plus sur des eaux courantes:
-– virer vers l’amont
-– s’arrêter cap à l’amont
-– s’arrêter cap à l’aval
-– accoster et partir cap à l’aval (dans des circonstances particulières
-seulement)
-22
-
-Navigation par temps bouché
-
-– à la boussole
-– à l’aide du radar (le cas échéant)
-23
-
-Matelotage
-
-24
-
-Rôles de bord
-
-241
 242
 243
 244
 245
-
-Homme à l’eau (repêchage tribord et bâbord)
-Voie d’eau
-Pose du bateau
-Naufrage du bateau
-Incendie
-
-146
-
-Navigation intérieure. O
-
 246
-247
-248
-249
+246
 
-747.201.1
+B. Programme d’examen pour les permis de conduire de la catégorie B
+Le programme d’examen pour les permis de conduire de la catégorie B est régi par
+l’art. 43 de l’ordonnance du 14 mars 1994 sur la construction des bateaux380 et par
+les dispositions d’exécution du département.
 
-Fuite de vapeur (pour les bateaux à vapeur seulement)
-Navigation avec la barre de secours
-– course en ligne droite
-– accostage tribord et bâbord
-Mise à l’ancre
-Assistance aux bateaux en détresse
-
-Programme d’examen pour les permis de conduire de la catégorie C
+C. Programme d’examen pour les permis de conduire de la catégorie C
 1
 
 Examen théorique
@@ -9107,18 +9773,18 @@ Droit de la navigation
 111
 
 Lois, ordonnances et règlements
-
 – loi fédérale sur la navigation intérieure
 – ordonnance sur la navigation dans les eaux suisses (ordonnance sur
 la navigation intérieure)
 – règlements et ordonnances concernant la navigation dans les eaux
 limitrophes
+
 112
 
 Permis et documents
-
 – changements et compléments
 – remplacement
+
 12
 
 Connaissance des bateaux et des machines
@@ -9133,6 +9799,14 @@ Stabilité et flottabilité
 Installations des machines
 Installations de bord, aménagement et équipement
 
+380
+
+160
+
+RS 747.201.7
+
+O sur la navigation intérieure
+
 13
 
 Sécurité à bord
@@ -9140,6 +9814,8 @@ Sécurité à bord
 131
 
 Connaissance des manoeuvres
+
+747.201.1
 
 14
 
@@ -9166,10 +9842,6 @@ Questions de transport et comptabilité
 Horaire
 Transports spéciaux
 
-147
-
-747.201.1
-
 2
 
 Examen pratique
@@ -9177,9 +9849,6 @@ Examen pratique
 21
 
 Travail dans la timonerie
-
-Navigation
-
 – course en ligne droite
 – départ tribord et bâbord
 – accostage tribord et bâbord avec approche en marche avant (aussi avec
@@ -9193,12 +9862,15 @@ de plus sur des eaux courantes:
 – s’arrêter cap à l’amont
 – s’arrêter cap à l’aval
 – accoster et partir cap à l’aval
+
 22
 
 Navigation par temps bouché
+– au compas et à l’appareil Satnav
+– au radar à titre d’aide à la navigation (pour autant que le conducteur ne
+soit pas titulaire d’une patente radar ou d’une autorisation officielle de
+naviguer au radar).
 
-– à la boussole
-– à l’aide du radar (le cas échéant)
 23
 
 Matelotage
@@ -9212,13 +9884,22 @@ Rôles de bord
 243
 244
 245
-246
 
 Homme à l’eau (repêchage tribord et bâbord)
 Voie d’eau
 Pose du bateau
 Naufrage du bateau
 Incendie
+161
+
+747.201.1
+246
+247
+248
+249
+
+Navigation
+
 Navigation avec la barre de secours
 – course en ligne droite
 – accostage tribord et bâbord
@@ -9226,17 +9907,7 @@ Mise à l’ancre
 Service de remorquage
 Assistance aux bateaux en détresse
 
-247
-248
-249
-
-148
-
-Navigation intérieure. O
-
-747.201.1
-
-Programme d’examen pour les permis de conduire de la catégorie D
+D. Programme d’examen pour les permis de conduire de la catégorie D
 1
 
 Examen théorique
@@ -9248,18 +9919,18 @@ Droit de la navigation
 111
 
 Lois et ordonnances
-
 – loi fédérale sur la navigation intérieure
 – ordonnance sur la navigation dans les eaux suisses (ordonnance sur
 la navigation intérieure)
 – règlements et ordonnances concernant la navigation dans les eaux
 limitrophes
+
 112
 
-Connaissances fondamentales de la conduite de bateaux342
-
+Connaissances fondamentales de la conduite de bateaux381
 – matelotage
 – technique de la voile
+
 2
 
 Examen pratique
@@ -9284,10 +9955,6 @@ Sécurité à bord
 221
 222
 223
-224
-225
-226
-227
 
 Incendie
 Eau dans la cale
@@ -9297,6 +9964,19 @@ Mesures en cas d’avaries et de collisions
 Mettre le bateau à sec
 Evaluation de la météorologie et des éventuelles mesures à prendre
 Manœuvre liée à l’ancrage
+
+224
+225
+226
+227
+
+381
+
+162
+
+Le candidat peut être interrogé sur cette matière au cours de l’examen pratique.
+
+O sur la navigation intérieure
 
 23
 
@@ -9320,26 +10000,23 @@ Hisser et amener les voiles à la bouée et en route
 Virer de bord vent devant et vent arrière
 Accostage et départ d’une bouée ou d’un débarcadère
 
-342
+747.201.1
 
-Le candidat peut être interrogé sur cette matière au cours de l’examen pratique.
-
-149
+163
 
 747.201.1
 
 Navigation
 
-Annexe 20343
+Annexe 20382
 (art. 148h)
 
 Procédure d’évaluation de la conformité
 Exigences essentielles relatives à la conception et à la construction
 des bateaux de sport
-
 Avant de mettre sur le marché un bateau de sport, un bateau de sport inachevé ou un
 élément de construction d’une catégorie visée à l’annexe I, ch. 1, de la directive
-CE344, il faut le soumettre à l’une des procédures indiquées ci-dessous pour apporter
+CE383, il faut le soumettre à l’une des procédures indiquées ci-dessous pour apporter
 la preuve de l’exécution des exigences essentielles de sécurité relatives à la conception et à la construction conformément à l’annexe I, partie A, de la directive CE.
 1
 
@@ -9376,17 +10053,17 @@ annexes 24 et 26, 24 et 26a, 24 et 27, 28 ou 29;
 – en cas de non-respect des normes mentionnées à l’art. 148g, al. 2, concernant les points 3.2 et 3.3 de l’annexe I partie A de la directive CE: le
 contrôle interne de la fabrication complété par les essais visés à
 
-343
+382
 
 Introduite par le ch. II al. 2 de l’O du 9 mars 2001 (RO 2001 1089). Nouvelle teneur selon
 le ch. II al. 3 de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007 (RO 2007 2275).
-344 JO L 164 du 30.6.1994, p. 15; modifié par la directive 2003/44/CE du Parlement
+383 JO L 164 du 30.6.1994, p. 15; modifié par la directive 2003/44/CE du Parlement
 européen et du Conseil du 16 juin 2003 (JO L 214 du 26.8.2003, p. 18). Le texte de la
 directive peut être obtenu auprès de l’OSEC ou sur le site Internet de la banque de données officielle de l’UE.
 
-150
+164
 
-Navigation intérieure. O
+O sur la navigation intérieure
 
 747.201.1
 
@@ -9416,13 +10093,13 @@ Pour les éléments et pièces d’équipement visés à l’annexe II de la dir
 CE: une des procédures figurant aux annexes 24 et 25, 24 et 26, 24 et 27, 28
 ou 29.
 
-151
+165
 
 747.201.1
 
 Navigation
 
-Annexe 21345
+Annexe 21384
 (art. 148j)
 
 Déclaration du constructeur ou de son mandataire établi
@@ -9449,18 +10126,17 @@ une déclaration indiquant que le bateau est destiné à être achevé par d’a
 et que, à ce stade de construction, il est conforme aux exigences essentielles
 de sécurité.
 
-345
+384
 
-152
+166
 
 Introduite par le ch. II al. 2 de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
 (RO 2001 1089).
 
-Navigation intérieure. O
+O sur la navigation intérieure
 
 747.201.1
-
-Annexe 22346
+Annexe 22385
 (annexe 20)
 
 Contrôle interne de la fabrication
@@ -9468,7 +10144,7 @@ Contrôle interne de la fabrication
 
 Le fabricant ou son mandataire établi en Suisse, qui remplit les obligations
 prévues au point 2, assure et déclare que les produits en question satisfont
-aux exigences de la directive CE347 qui leur sont applicables. Le fabricant ou
+aux exigences de la directive CE386 qui leur sont applicables. Le fabricant ou
 son mandataire établi en Suisse établit par écrit une déclaration de conformité sur le modèle de l’annexe 31.
 
 2.
@@ -9494,35 +10170,34 @@ Le fabricant prend toutes les mesures nécessaires pour que le procédé de
 fabrication assure la conformité des produits manufacturés à la documentation technique visée au point 2 et aux exigences de la directive CE qui leur
 sont applicables.
 
-346
+385
 
 Introduite par le ch. II al. 2 de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
 (RO 2001 1089).
-347 JO L 164 du 30.6.1994, p. 15; modifié en dernier lieu par la directive 2003/44/CE du
+386 JO L 164 du 30.6.1994, p. 15; modifié en dernier lieu par la directive 2003/44/CE du
 Parlement européen et du Conseil du 16 juin 2003 (JO L 214 du 26.8.2003, p. 18).*
 * Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le
 1er déc. 2007 (RO 2007 2275). Il a été tenu compte de cette mod. dans tout le texte.
 
-153
+167
 
 747.201.1
 
 Navigation
 
-Annexe 23348
+Annexe 23387
 (annexe 20)
 
 Contrôle interne de la fabrication complété par des essais
 Cette procédure correspond à celle qui est présentée à l’annexe 22, complétée par les
 dispositions supplémentaires suivantes:
 Conception et construction
-
 Sur un ou plusieurs bateaux représentatifs de la production du fabricant, celui-ci ou
 son mandataire établi en Suisse effectue un ou plusieurs des essais suivants, des calculs équivalents ou des contrôles:
 –
 
 essai de stabilité conformément au point 3.2 de l’annexe I, partie A, de la
-directive CE349 (exigences sécuritaires essentielles en matière de conception
+directive CE388 (exigences sécuritaires essentielles en matière de conception
 et de construction de bateaux de plaisance);
 
 –
@@ -9535,23 +10210,22 @@ Ces essais, calculs ou contrôles sont effectués sous la responsabilité d’un
 choisi par le fabricant et accrédité, reconnu ou habilité conformément à l’art. 148i
 (organisme notifié).
 
-348
+387
 
 Introduite par le ch. II al. 2 de l’O du 9 mars 2001 (RO 2001 1089). Nouvelle teneur selon
 le ch. II al. 3 de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
 (RO 2007 2275).
-349 JO L 164 du 30.6.1994, p. 15; modifié par la directive 2003/44/CE du Parlement
+388 JO L 164 du 30.6.1994, p. 15; modifié par la directive 2003/44/CE du Parlement
 européen et du Conseil du 16 juin 2003 (JO L 214 du 26.8.2003, p. 18). Le texte de la
 directive est disponible sur demande à l’ OSEC ou sur le site Internet de la banque de
 données officielle de l’UE.
 
-154
+168
 
-Navigation intérieure. O
+O sur la navigation intérieure
 
 747.201.1
-
-Annexe 24350
+Annexe 24389
 (annexe 20)
 
 Examen de type
@@ -9570,13 +10244,13 @@ La demande comporte:
 introduite auprès d’un autre organisme notifié;
 – la documentation technique décrite au point 3.
 Le demandeur met à la disposition de l’organisme notifié un exemplaire
-représentatif de la production en question («type»)351. L’organisme notifié
+représentatif de la production en question («type»)390. L’organisme notifié
 peut demander d’autres exemplaires si le programme d’essais le requiert.
 
 3.
 
 La documentation technique doit permettre l’évaluation de la conformité du
-produit aux exigences essentielles de sécurité de la directive CE352. A cette
+produit aux exigences essentielles de sécurité de la directive CE391. A cette
 fin, elle doit couvrir la conception, la fabrication et le fonctionnement du
 produit (cf. annexe 30).
 
@@ -9595,17 +10269,17 @@ selon l’art. 148g, al. 2, n’ont pas été appliquées;
 si, au cas où les normes désignées comme applicables selon l’art. 148g, al. 2,
 ont été appliquées, celles-ci l’ont été correctement;
 
-350
+389
 
 Introduite par le ch. II al. 2 de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
 (RO 2001 1089).
-351 Un type peut couvrir plusieurs variantes du produit dans la mesure où les différences entre
+390 Un type peut couvrir plusieurs variantes du produit dans la mesure où les différences entre
 les variantes n’affectent pas le niveau de sécurité et les autres exigences de performance
 du produit.
-352 JO L 164 du 30.6.1994, p. 15; modifié en dernier lieu par la directive 2003/44/CE du
+391 JO L 164 du 30.6.1994, p. 15; modifié en dernier lieu par la directive 2003/44/CE du
 Parlement européen et du Conseil du 16 juin 2003 (JO L 214 du 26.8.2003, p. 18).
 
-155
+169
 
 747.201.1
 
@@ -9650,20 +10324,19 @@ exemplaire d’une catégorie de produits. Lorsque ni le fabricant ni son mandat
 technique à disposition incombe à la personne responsable de la mise du
 produit sur le marché suisse.
 
-156
+170
 
-Navigation intérieure. O
+O sur la navigation intérieure
 
 747.201.1
-
-Annexe 25353
+Annexe 25392
 (annexe 20)
 
 Conformité au type
 1.
 
 Le fabricant ou son mandataire établi en Suisse assure et déclare que les produits en question sont conformes au type décrit dans l’attestation d’examen
-de type et satisfont aux exigences de la directive CE354 qui leur sont applicables. Le fabricant établit une déclaration écrite de conformité. (cf.
+de type et satisfont aux exigences de la directive CE393 qui leur sont applicables. Le fabricant établit une déclaration écrite de conformité. (cf.
 annexe 31).
 
 2.
@@ -9681,20 +10354,20 @@ obligation de tenir la documentation technique à disposition incombe à la
 personne responsable de la mise du produit sur le marché suisse (cf.
 annexe 30).
 
-353
+392
 
 Introduite par le ch. II al. 2 de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
 (RO 2001 1089).
-354 JO L 164 du 30.6.1994, p. 15; modifié en dernier lieu par la directive 2003/44/CE du
+393 JO L 164 du 30.6.1994, p. 15; modifié en dernier lieu par la directive 2003/44/CE du
 Parlement européen et du Conseil du 16 juin 2003 (JO L 214 du 26.8.2003, p. 18).
 
-157
+171
 
 747.201.1
 
 Navigation
 
-Annexe 26355
+Annexe 26394
 (annexe 20)
 
 Garantie de la qualité de la production
@@ -9702,7 +10375,7 @@ Garantie de la qualité de la production
 
 Le fabricant qui remplit les obligations prévues au point 2 assure et déclare
 que les produits visés sont conformes au type décrit dans l’attestation
-d’examen de type et répondent aux exigences de la directive CE356 qui leur
+d’examen de type et répondent aux exigences de la directive CE395 qui leur
 sont applicables. Le fabricant ou son mandataire établi en Suisse établit une
 déclaration écrite de conformité (annexe 31). Celle-ci est accompagnée du
 numéro d’identification de l’organisme accrédité, reconnu ou habilité conformément à l’art. 148i (organisme notifié) responsable de la surveillance
@@ -9737,16 +10410,16 @@ cadres et de leurs pouvoirs en ce qui concerne la qualité des produits;
 – des procédés de fabrication, des techniques de contrôle et de garantie de
 la qualité et autres mesures systématiques;
 
-355
+394
 
 Introduite par le ch. II al. 2 de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
 (RO 2001 1089).
-356 JO L 164 du 30.6.1994, p. 15; modifié en dernier lieu par la directive 2003/44/CE du
+395 JO L 164 du 30.6.1994, p. 15; modifié en dernier lieu par la directive 2003/44/CE du
 Parlement européen et du Conseil du 16 juin 2003 (JO L 214 du 26.8.2003, p. 18).
 
-158
+172
 
-Navigation intérieure. O
+O sur la navigation intérieure
 
 –
 –
@@ -9797,7 +10470,7 @@ concerné, etc.
 le fabricant maintient et applique le système de qualité; il fournit un rapport
 d’audit au fabricant.
 
-159
+173
 
 747.201.1
 
@@ -9825,13 +10498,12 @@ Chaque organisme notifié communique aux autres organismes notifiés les
 informations pertinentes concernant les approbations de systèmes de qualité
 délivrées ou retirées.
 
-160
+174
 
-Navigation intérieure. O
+O sur la navigation intérieure
 
 747.201.1
-
-Annexe 26a357
+Annexe 26a396
 (annexe 20)
 
 Garantie de la qualité du produit
@@ -9880,12 +10552,12 @@ Elle doit comprendre en particulier une description adéquate:
 cadres et de leurs pouvoirs en ce qui concerne la qualité des produits;
 – des contrôles et essais qui sont effectués après la fabrication;
 
-357
+396
 
 Introduite par le ch. II al. 4 de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007
 (RO 2007 2275).
 
-161
+175
 
 747.201.1
 
@@ -9948,9 +10620,9 @@ L’organisme notifié effectue périodiquement des audits afin de s’assurer q
 le fabricant maintient et applique le système de qualité; il fournit un rapport
 d’audit au fabricant.
 
-162
+176
 
-Navigation intérieure. O
+O sur la navigation intérieure
 
 747.201.1
 
@@ -9977,13 +10649,13 @@ organismes d’évaluation de la conformité les informations pertinentes
 concernant les approbations de systèmes de garantie de la qualité délivrées
 ou retirées.
 
-163
+177
 
 747.201.1
 
 Navigation
 
-Annexe 27358
+Annexe 27397
 (annexe 20)
 
 Vérification des produits
@@ -9991,7 +10663,7 @@ Vérification des produits
 
 Cette annexe décrit la procédure par laquelle le fabricant ou son mandataire
 établi en Suisse assure et déclare que les produits qui ont été soumis aux dispositions du point 3 sont conformes au type décrit dans l’attestation
-d’examen de type et remplissent les exigences de la directive CE359 qui s’y
+d’examen de type et remplissent les exigences de la directive CE398 qui s’y
 appliquent.
 
 2.
@@ -10033,16 +10705,16 @@ Vérification statistique
 6.1 Le fabricant présente ses produits sous la forme de lots homogènes et prend
 toutes les mesures nécessaires pour que le procédé de fabrication assure
 l’homogénéité de chaque lot produit.
-358
+397
 
 Introduite par le ch. II al. 2 de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
 (RO 2001 1089).
-359 JO L 164 du 30.6.1994, p. 15; modifié en dernier lieu par la directive 2003/44/CE du
+398 JO L 164 du 30.6.1994, p. 15; modifié en dernier lieu par la directive 2003/44/CE du
 Parlement européen et du Conseil du 16 juin 2003 (JO L 214 du 26.8.2003, p. 18).
 
-164
+178
 
-Navigation intérieure. O
+O sur la navigation intérieure
 
 747.201.1
 
@@ -10066,13 +10738,13 @@ numéro d’identification de ce dernier au cours du processus de fabrication.
 6.5 Le fabricant ou son mandataire doit être en mesure de présenter sur demande
 les attestations de conformité de l’organisme notifié.
 
-165
+179
 
 747.201.1
 
 Navigation
 
-Annexe 28360
+Annexe 28399
 (annexe 20)
 
 Vérification à l’unité
@@ -10086,14 +10758,14 @@ Suisse établit une déclaration de conformité (cf. annexe 31).
 
 L’organisme accrédité, reconnu ou habilité conformément à l’art. 148i (organisme notifié) examine le produit et effectue les essais appropriés, définis
 dans la ou les normes désignées comme applicables selon l’art. 148g, al. 2,
-ou des essais équivalents pour vérifier sa conformité aux exigences applicables de la directive CE361.
+ou des essais équivalents pour vérifier sa conformité aux exigences applicables de la directive CE400.
 L’organisme notifié appose ou fait apposer son numéro d’identification sur le
 produit approuvé et établit une attestation de conformité relative aux essais
 effectués.
 
 3.
 
-360
+399
 
 La documentation technique a pour but de permettre d’évaluer la conformité
 aux exigences de la directive CE ainsi que de comprendre la conception, la
@@ -10101,23 +10773,22 @@ fabrication et le fonctionnement du produit (cf. annexe 30).
 
 Introduite par le ch. II al. 2 de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
 (RO 2001 1089).
-361 JO L 164 du 30.6.1994, p. 15; modifié en dernier lieu par la directive 2003/44/CE du
+400 JO L 164 du 30.6.1994, p. 15; modifié en dernier lieu par la directive 2003/44/CE du
 Parlement européen et du Conseil du 16 juin 2003 (JO L 214 du 26.8.2003, p. 18).
 
-166
+180
 
-Navigation intérieure. O
+O sur la navigation intérieure
 
 747.201.1
-
-Annexe 29362
+Annexe 29401
 (annexe 20)
 
 Garantie de qualité complète
 1.
 
 Cette annexe décrit la procédure par laquelle le fabricant qui remplit les obligations du point 2 assure et déclare que les produits considérés satisfont aux
-exigences de la directive CE363 qui leur sont applicables. Le fabricant ou son
+exigences de la directive CE402 qui leur sont applicables. Le fabricant ou son
 mandataire établi en Suisse rédige une déclaration écrite de conformité (cf.
 annexe 31). Cette déclaration est accompagnée du numéro d’identification de
 l’organisme accrédité, reconnu ou habilité conformément à l’art. 148i (organisme notifié), responsable de la surveillance visée au point 4.
@@ -10148,14 +10819,14 @@ la qualité des produits;
 appliquées et, lorsque les normes désignées comme applicables selon
 l’art. 148g, al. 2, ne sont pas appliquées entièrement, des moyens qui
 seront utilisés pour que les exigences essentielles de sécurité de la directive CE soient respectées;
-362
+401
 
 Introduite par le ch. II al. 2 de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
 (RO 2001 1089).
-363 JO L 164 du 30.6.1994, p. 15; modifié en dernier lieu par la directive 2003/44/CE du
+402 JO L 164 du 30.6.1994, p. 15; modifié en dernier lieu par la directive 2003/44/CE du
 Parlement européen et du Conseil du 16 juin 2003 (JO L 214 du 26.8.2003, p. 18).
 
-167
+181
 
 747.201.1
 
@@ -10206,9 +10877,9 @@ aux lieux de conception, de fabrication, d’inspection et d’essais et de stoc
 – la documentation sur le système de qualité;
 – les dossiers de qualité prévus dans la partie du système de qualité consacrée à la conception, tels que résultats des analyses, des calculs, des
 essais, etc.;
-168
+182
 
-Navigation intérieure. O
+O sur la navigation intérieure
 
 –
 
@@ -10238,13 +10909,13 @@ Chaque organisme notifié communique aux autres organismes notifiés les
 informations pertinentes concernant les approbations de système de qualité
 délivrées ou retirées.
 
-169
+183
 
 747.201.1
 
 Navigation
 
-Annexe 30364
+Annexe 30403
 (art. 148g)
 
 Documentation technique fournie par le fabricant
@@ -10275,26 +10946,25 @@ n’ont pas été appliquées;
 e. les résultats des calculs de conception, des contrôles, etc.;
 f. les procès-verbaux d’essais ou les calculs équivalents, concernant
 notamment la stabilité selon le point 3.2, et les caractéristiques de flottabilité selon le point 3.3 (exigences essentielles de sécurité) de l’annexe
-I, partie A, de la directive CE365;
+I, partie A, de la directive CE404;
 g. les procès-verbaux des mesures des émissions gazeuses démontrant le
 respect des dispositions du ch. 2 des exigences essentielles de l’annexe
 I, partie B de la directive CE
 
-364
+403
 
 Introduite par le ch. II al. 2 de l’O du 9 mars 2001 (RO 2001 1089). Nouvelle teneur selon
 le ch. II al. 3 de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007 (RO 2007 2275).
-365 JO L 164 du 30.6.1994, p. 15; modifié par la directive 2003/44/CE du Parlement
+404 JO L 164 du 30.6.1994, p. 15; modifié par la directive 2003/44/CE du Parlement
 européen et du Conseil du 16 juin 2003 (JO L 214 du 26.8.2003, p. 18). Le texte de la
 directive peut être obtenu auprès de l’OSEC ou sur le site Internet de la banque de données officielle de l’UE.
 
-170
+184
 
-Navigation intérieure. O
+O sur la navigation intérieure
 
 747.201.1
-
-Annexe 31366
+Annexe 31405
 (art. 148j)
 
 Déclaration de conformité
@@ -10303,7 +10973,7 @@ Déclaration de conformité
 La déclaration écrite de conformité aux dispositions de la section 46 de la
 présente ordonnance doit accompagner:
 a. le bateau de sport et être jointe au manuel du propriétaire;
-b. les pièces d’équipement visées à l’annexe II de la directive CE367;
+b. les pièces d’équipement visées à l’annexe II de la directive CE406;
 c. les moteurs de propulsion et être jointe au manuel du propriétaire.
 2.
 
@@ -10334,21 +11004,20 @@ la déclaration de conformité inclut, en plus des informations mentionnées au 
 de la directive CE s’il est installé dans un bateau de sport conformément
 aux instructions fournies par le fabricant,
 
-366
+405
 
 Introduite par le ch. II al. 2 de l’O du 9 mars 2001 (RO 2001 1089). Nouvelle teneur selon
 le ch. II al. 3 de l’O du 2 mai 2007, en vigueur depuis le 1er déc. 2007 (RO 2007 2275).
-367 JO L 164 du 30.6.1994, p. 15; modifié par la directive 2003/44/CE du Parlement
+406 JO L 164 du 30.6.1994, p. 15; modifié par la directive 2003/44/CE du Parlement
 européen et du Conseil du 16 juin 2003 (JO L 214 du 26.8.2003, p. 18). Le texte de la
 directive peut être obtenu auprès de l’OSEC ou sur le site Internet de la banque de données officielle de l’UE.
 
-171
+185
 
 747.201.1
-
 –
 
-172
+186
 
 Navigation
 
@@ -10356,18 +11025,17 @@ que ce moteur ne doit pas être mis en service tant que le bateau dans lequel il
 doit être installé n’a pas été déclaré conforme, si nécessaire, aux dispositions
 pertinentes de ladite directive.
 
-Navigation intérieure. O
+O sur la navigation intérieure
 
 747.201.1
-
-Annexe 32368
+Annexe 32407
 (art. 100)
 
 Programme de contrôle des bateaux de sport
 1 A part les exigences essentielles de sécurité figurant à l’annexe 1 de la directive
-CE369, les bateaux de sport doivent être inspectés selon le programme suivant afin de
-vérifier si les exigences de l’art. 107 (Principe) sont remplies:
 
+CE408, les bateaux de sport doivent être inspectés selon le programme suivant afin de
+vérifier si les exigences de l’art. 107 (Principe) sont remplies:
 a.
 
 Procès-verbal du contrôle technique
@@ -10389,22 +11057,24 @@ Procès-verbal de mesure des émissions sonores
 Ce procès-verbal confirme le mesurage des émissions sonores d’exploitation
 des bateaux motorisés selon l’art. 109 et l’annexe 10.
 
-2 Les procès-verbaux de contrôle doivent être rédigés dans les trois langues officielles de la Suisse; ils sont publiés par l’Association des services cantonaux de la navigation.
+2 Les procès-verbaux de contrôle doivent être rédigés dans les trois langues officiel-
 
-368
+les de la Suisse; ils sont publiés par l’Association des services cantonaux de la navigation.
+
+407
 
 Introduite par le ch. II al. 2 de l’O du 9 mars 2001, en vigueur depuis le 1er mai 2001
 (RO 2001 1089).
-369 JO L 164 du 30.6.1994, p. 15; modifié en dernier lieu par la directive 2003/44/CE du
+408 JO L 164 du 30.6.1994, p. 15; modifié en dernier lieu par la directive 2003/44/CE du
 Parlement européen et du Conseil du 16 juin 2003 (JO L 214 du 26.8.2003, p. 18).
 
-173
+187
 
 747.201.1
 
 Navigation
 
-Annexe 33370
+Annexe 33409
 (art. 100, al. 4)
 
 Procès-verbal relatif à l’inspection d’admission
@@ -10447,10 +11117,76 @@ services cantonaux de la navigation.
 L’éditeur a toute latitude quant à la présentation formelle du procès-verbal de
 l’inspection d’admission. Ce procès-verbal doit cependant contenir les indications visées à l’al. 1.
 
-370
+409
 
 Introduite par le ch. II al. 2 de l’O du 9 mars 2001 (RO 2001 1089). Nouvelle teneur selon
 le ch. II al. 3 de l’O du 2 mai 2007 (RO 2007 2275). Mise à jour selon le ch. II de l’O du
 18 juin 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 3221).
 
-174
+188
+
+747.201.1
+
+O sur la navigation intérieure
+
+Annexe 34410
+(art. 133, al. 4)
+
+Exigences auxquelles doivent satisfaire les appareils Satnav
+et leur installation
+1. Exigences auxquelles doivent satisfaire les appareils
+Les appareils Satnav doivent satisfaire au moins aux exigences suivantes:
+a.
+
+sauvegarde des itinéraires et des waypoints;
+
+b.
+
+fonction de vérification de la précision du positionnement;
+
+c.
+
+identification univoque des itinéraires;
+
+d.
+
+fonction d’homme à l’eau;
+
+e.
+
+réglage de la luminosité de l’image;
+
+f.
+
+diagonale de l’écran d’au moins 14 cm.
+
+2. Installation des appareils
+
+410
+
+a.
+
+Le capteur de position (par ex. antenne de l’appareil Satnav) doit être installé
+de manière à ce que son fonctionnement atteigne la plus grande précision
+possible et soit entravé le moins possible par les superstructures et les installations émettrices à bord.
+
+b.
+
+L’installation et l’utilisation doivent se faire conformément aux indications
+du fabricant.
+
+c.
+
+L’appareil Satnav doit être installé de manière fixe dans la timonerie et se
+situer dans le champ de vision normal du conducteur.
+
+Introduite par le ch. II al. 3 de l’O du 15 janv. 2014, en vigueur depuis le 15 fév. 2014
+(RO 2014 261).
+
+189
+
+747.201.1
+
+190
+
+Navigation
