@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 4 06.02"
 title: "Règlement d'application de la loi fédérale relative à la recherche sur l'être humain"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/180217/fr"
+version: "2014-02-15"
+source: "https://www.lexfind.ch/tolv/180218/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31944"
 format: "pdf"
 ---
@@ -27,12 +27,12 @@ vu l'ordonnance fédérale sur les essais cliniques dans le cadre de la recherch
 vu la loi sur les commissions officielles, du 18 septembre 2009;
 vu la loi sur la santé, du 7 avril 2006;
 vu le règlement sur les commissions officielles, du 10 mars 2010;
-vu le règlement fixant les émoluments perçus par le département des affaires régionales, de l'économie et de la santé et ses services, du 22 août 2006,
+vu le règlement fixant les émoluments perçus par le département de l’emploi, des affaires sociales et de la santé (1) et ses services, du 22 août 2006,
 arrête :
 
 Chapitre I Dispositions générales
 Art. 1 But
-Le présent règlement a pour but de définir les modalités d'application de la loi fédérale relative à la recherche sur l'être humain, du 30 septembre 2011 (ci-après : la loi fédérale).
+Le présent règlement a pour but de définir les modalités d'application de la loi fédérale relative à la recherche sur l'être humain, du 30 septembre 2011 (ci‑après : la loi fédérale).
 Art. 2 Principe
 Toute recherche sur l'être humain effectuée sur le canton ou, s'agissant de projets de recherche multicentriques, dont le coordinateur exerce son activité sur le canton, et entrant dans
 le champ d'application de la loi fédérale doit être soumise à la commission cantonale d'éthique de la recherche (ci-après : la commission d'éthique) et être autorisée par elle avant d'être
@@ -63,7 +63,7 @@ Conformément à l'article 51 de la loi fédérale, la commission d'éthique peu
 demande de facultés universitaires.
 Art. 10 Emoluments
 1 La commission d'éthique peut prélever des émoluments pour l'évaluation des dossiers.
-2 Le règlement fixant les émoluments perçus par le département des affaires régionales, de l'économie et de la santé et ses services, du 22 août 2006, est applicable.
+2 Le règlement fixant les émoluments perçus par le département de l’emploi, des affaires sociales et de la santé (1) et ses services, du 22 août 2006, est applicable.
 Art. 11 Archivage
 1 La commission d'éthique archive et conserve 10 ans dans ses locaux les documents visés à l'article 8 de l'ordonnance fédérale d'organisation.
 2 Ces documents peuvent être consultés par l'autorité de surveillance.
@@ -91,10 +91,17 @@ K 4 06.02
 
 R d'application de la loi fédérale relative à la recherche sur l'être humain
 
-Modification : néant
-
 Date d'adoption
-04.12.2013
 
 Entrée en vigueur
+
+04.12.2013
+
 01.01.2014
+
+15.02.2014
+
+15.02.2014
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (8°cons., 10/2) 1.
