@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 36"
 title: "Loi sur l’intégration des personnes handicapées"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/174980/fr"
+version: "2014-02-15"
+source: "https://www.lexfind.ch/tolv/174982/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31374"
 format: "pdf"
 ---
@@ -55,7 +55,7 @@ doivent être effectués en vertu de l'article 109 de la loi sur les constructio
 Art. 6 Ressources
 Chaque année, sur proposition du Conseil d'Etat, le Grand Conseil fixe, lors du vote du budget, une ligne de crédit permettant le financement des mesures visées par l'article 5.
 Art. 7 Affectation et utilisation
-1 Le département de la solidarité et de l’emploi (2) (ci-après : le département) est chargé de la coordination de la mise en œuvre de ces mesures.
+1 Le département de l’emploi, des affaires sociales et de la santé (16) (ci-après : département) est chargé de la coordination de la mise en œuvre de ces mesures.
 2 Le Conseil d'Etat fixe la procédure d'attribution.
 
 Chapitre III Education et formation
@@ -465,14 +465,14 @@ Art. 59A(6) Disposition transitoire relative à la réforme de la péréquation 
 Subventions d'investissement
 
 1 Dès l'entrée en vigueur de la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (ci-après : réforme), en application de l'article
-197, chiffre 4, de la constitution fédérale, les subventions d'investissement, prévues par les articles 22 et suivants de la présente loi, sont calculées de manière à tenir compte de la
+197, chiffre 4, de la Constitution fédérale, les subventions d'investissement, prévues par les articles 22 et suivants de la présente loi, sont calculées de manière à tenir compte de la
 subvention fédérale précédemment versée par la Confédération en vertu de l'article 73, alinéa 2, lettres b et c, de la loi sur l'assurance-invalidité fédérale, du 19 juin 1959, abrogées
 dans le cadre de la réforme. Le montant versé en remplacement de l'ancienne subvention fédérale s'élève au maximum à un tiers du montant des coûts donnant droit à une subvention.
-2 Le canton reprend le financement des projets de construction soumis à l'office fédéral des assurances sociales avant l'entrée en vigueur de la réforme, qui n'ont pas été traités par cet
-office, en application de l'article 20 de la loi fédérale sur la péréquation financière et la compensation des charges, du 3 octobre 2003.
+2 Le canton reprend le financement des projets de construction soumis à l'Office fédéral des assurances sociales avant l'entrée en vigueur de la réforme, qui n'ont pas été traités par
+cet office, en application de l'article 20 de la loi fédérale sur la péréquation financière et la compensation des charges, du 3 octobre 2003.
 Subventions d'exploitation
 
-3 Dès l'entrée en vigueur de la réforme, en application de l'article 197, chiffre 4, de la constitution fédérale, la subvention d'exploitation, prévue par les articles 27 et suivants de la
+3 Dès l'entrée en vigueur de la réforme, en application de l'article 197, chiffre 4, de la Constitution fédérale, la subvention d'exploitation, prévue par les articles 27 et suivants de la
 présente loi, est calculée de manière à tenir compte de la subvention fédérale précédemment versée par la Confédération en vertu de l'article 73, alinéa 2, lettre a, de la loi sur
 l'assurance-invalidité fédérale, du 19 juin 1959, abrogée dans le cadre de la réforme.
 4 Le département définit les modalités de reprise du montant qui est dû par le canton en remplacement de l'ancienne subvention fédérale.
@@ -536,6 +536,7 @@ vigueur
 28.11.2010
 11.10.2012
 04.10.2013
+15.02.2014
 
 11.11.2008
 13.01.2009
@@ -546,6 +547,7 @@ vigueur
 01.01.2011
 01.01.2013
 01.01.2014
+15.02.2014
 
 Modifications :
 1. n.t. : 39/1
@@ -567,3 +569,4 @@ a. : 10/1b (d. : 10/1c >> 10/1b), 21/g
 13. n.t. : 24/4
 14. n.t. : 24/4
 15. n.t. : 20/2, 21/f
+16. n.t. : rectification selon 7C/1, B 2 05 (7/1)
