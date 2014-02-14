@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 10"
 title: "Loi sur les forêts"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/173624/fr"
+version: "2014-02-15"
+source: "https://www.lexfind.ch/tolv/173625/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31258"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Tableau historique
 du 20 mai 1999
 (Entrée en vigueur : 15 novembre 1999)
 
-Le GRAND CONSEIL de la République et canton de Genève ,
+Le GRAND CONSEIL de la République et canton de Genève,
 vu l'article 50 de la loi fédérale sur les forêts, du 4 octobre 1991,
 décrète ce qui suit :
 
@@ -106,8 +106,8 @@ fixée à 80% de la plus-value.
 Section 3 Constructions
 Art. 11 Constructions à proximité de la forêt
 1 L'implantation de constructions à moins de 30 mètres de la lisière de la forêt, telle que constatée au sens de l'article 4 de la présente loi, est interdite.
-2 Le département de l’urbanisme (10) peut, après consultation du département, de la commune, de la commission des monuments, de la nature et des sites et de la commission
-consultative de la diversité biologique, accorder des dérogations pour : (1)
+2 Le département de l’aménagement, du logement et de l’énergie (12) peut, après consultation du département, de la commune, de la commission des monuments, de la nature et des
+sites et de la commission consultative de la diversité biologique, accorder des dérogations pour :(1)
 a) des constructions ou installations d'intérêt général dont l'emplacement est imposé par leur destination;
 b) des constructions de peu d'importance contiguës au bâtiment principal ou des rénovations, reconstructions, transformations, ainsi que pour un léger agrandissement de
 constructions existantes;
@@ -408,8 +408,10 @@ Entrée en vigueur
 03.09.2012
 
 04.10.2013
+15.02.2014
 
 01.01.2014
+15.02.2014
 
 Modifications :
 1. n.t. : 11/2 phr. 1, 47
@@ -425,3 +427,4 @@ Modifications :
 10. n.t. : rectification selon 7C/1, B 2 05
 (11/2 phr. 1)
 11. n.t. : 58/2a
+12. n.t. : rectification selon 7C/1, B 2 05 (11/2)
