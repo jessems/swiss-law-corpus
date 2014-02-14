@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 lang: "fr"
-version: "2013-11-30"
-source: "https://www.lexfind.ch/tolv/171586/fr"
+version: "2014-02-15"
+source: "https://www.lexfind.ch/tolv/171587/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31050"
 format: "pdf"
 ---
@@ -453,7 +453,7 @@ Art. 55 Inscription au budget de l’Etat
 financière de l’Etat de Genève, du 7 octobre 1993.
 Art. 56 Procédure
 1 La proposition de la commission de gestion du pouvoir judiciaire relativement à son budget est soumise à l’approbation du Conseil d’Etat.
-2 Elle est intégrée au projet de budget général de l’Etat, sous un chapitre séparé du projet de budget du département de la sécurité (13).
+2 Elle est intégrée au projet de budget général de l’Etat, sous un chapitre séparé du projet de budget du département de la sécurité et de l’économie (18).
 3 Si le Conseil d’Etat modifie la proposition de la commission de gestion, la proposition initiale doit figurer en marge du projet de budget.
 
 Titre VI Levée du secret de fonction
@@ -522,7 +522,7 @@ f) ne font l’objet d’aucune condamnation pour un crime ou un délit relatif 
 
 Art. 68 Commission de préavis
 1 Le Conseil d’Etat instaure une commission de préavis (ci-après : la commission) composée :
-a) d’un représentant du département de la sécurité (13), désigné par le Conseil d’Etat;
+a) d’un représentant du département de la sécurité et de l’économie (18), désigné par le Conseil d’Etat;
 b) de 2 magistrats ou anciens magistrats du pouvoir judiciaire, désignés par la commission de gestion du pouvoir judiciaire;
 c) de 4 médiateurs, désignés par le Conseil d’Etat.
 2 La commission est compétente pour donner un préavis au Conseil d’Etat sur : (4)
@@ -1125,6 +1125,7 @@ n.t. : 1/d, 43/1d, 58 (note), 58 phr. 1, 58/a, titre IV de la 2 e partie, chap. 
 17. n. : 16/3, 18A;
 n.t. : 15, 22;
 a. : 19/1, 19/2 (d. : 19/3-8 >> 19/1-6)
+18. n.t. : rectification selon 7C/1, B 2 05 (56/2, 68/1a)
 
 29.06.2012 01.01.2013
 03.09.2012 03.09.2012
@@ -1132,3 +1133,5 @@ a. : 19/1, 19/2 (d. : 19/3-8 >> 19/1-6)
 21.03.2013 18.05.2013
 22.09.2013 02.11.2013
 04.10.2013 30.11.2013
+
+15.02.2014 15.02.2014
