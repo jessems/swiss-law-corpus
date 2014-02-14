@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 25.03"
 title: "Règlement relatif aux prestations cantonales complémentaires à l'assurance-vieillesse et survivants et à l’assurance-invalidité"
 lang: "fr"
-version: "2013-05-01"
-source: "https://www.lexfind.ch/tolv/180102/fr"
+version: "2014-02-15"
+source: "https://www.lexfind.ch/tolv/180103/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31912"
 format: "pdf"
 ---
@@ -35,8 +35,8 @@ l'adulte(19), le service de protection des mineurs (7), Pro Infirmis.
 placement peut être soumise à l’appréciation a posteriori des autorités mentionnées à l’alinéa 2. Les prestations sont calculées de façon à ne pas assurer au bénéficiaire une situation
 économique réelle plus aisée que s’il avait été placé dans le canton.
 Art. 2 Durée de domicile et de séjour
-1 La durée de domicile de l’intéressé est comptée à dater du premier jour du mois où il a déposé des papiers à l’office cantonal de la population, à moins qu’il ne puisse faire la preuve
-qu’il avait constitué son domicile dans le canton à une date antérieure.
+1 La durée de domicile de l’intéressé est comptée à dater du premier jour du mois où il a déposé des papiers à l’office cantonal de la population et des migrations (21), à moins qu’il ne
+puisse faire la preuve qu’il avait constitué son domicile dans le canton à une date antérieure.
 2 Pour la computation de la durée de séjour des Suisses et des étrangers, il n’est pas tenu compte, lors de la demande de prestations, d’interruptions de moins de 3 mois. Si le délai est
 interrompu par un séjour de plus de 3 mois hors du canton, le délai recommence à courir à partir de la nouvelle entrée à Genève. Si, pour des cas de force majeure, le séjour est
 prolongé, le délai de carence n’est pas considéré comme interrompu, dans la mesure où l’intéressé conserve le centre de tous ses intérêts à Genève.
@@ -64,7 +64,7 @@ k) 4 217 F, à partir du 5 e enfant ou orphelin et pour les suivants. (18)
 des besoins vitaux des invalides. S'il est marié ou lié par un partenariat enregistré, le montant prévu pour la couverture des besoins vitaux du couple correspond aux montants prévus
 sous lettres g ou h, mentionnés ci-dessus.(5)
 3 Le forfait pour dépenses personnelles s'élève à 3 600 F par an pour les personnes âgées et à 5 400 F par an pour les personnes invalides. Il est versé par mensualités avec la
-prestation. Il est de 120 F par an lorsque la personne dispose d'un montant capitalisé de 1 200 F pour les personnes âgées, respectivement 1 800 F pour les personnes invalides. (11)
+prestation. (20)
 4 Tant qu’une personne invalide séjourne dans un établissement pour personnes handicapées, même lorsqu’elle atteint l’âge de la retraite, son forfait pour dépenses personnelles est
 celui des personnes invalides.(12)
 Art. 4 (8)
@@ -211,6 +211,8 @@ l’assurance-invalidité
 01.11.2012
 14.11.2012
 24.04.2013
+05.02.2014
+15.02.2014
 
 01.01.2005
 01.01.2007
@@ -229,6 +231,8 @@ l’assurance-invalidité
 01.11.2012
 01.01.2013
 01.05.2013
+12.02.2014
+15.02.2014
 
 Modifications et commentaire :
 1. n.t. : 3/1, 4/1, 13
@@ -253,3 +257,5 @@ n.t. : 9/4, 14, chap. IV
 a. changement de la référence du règlement (anc. J 7 15.01)
 18. n.t. : 2°cons., 3/1
 19. n.t. : Remplacement de « service des tutelles d'adultes » par « service de protection de l’adulte » : 1/2
+20. n.t. : 3/3
+21. n.t. : rectification selon 7C/1, B 2 05 (2/1)
