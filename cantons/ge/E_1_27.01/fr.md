@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 27.01"
 title: "Règlement d’application de la loi sur le partenariat"
 lang: "fr"
-version: "2013-12-11"
-source: "https://www.lexfind.ch/tolv/176942/fr"
+version: "2014-02-15"
+source: "https://www.lexfind.ch/tolv/176943/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31554"
 format: "pdf"
 ---
@@ -25,8 +25,8 @@ arrête :
 Art. 1 Mise en œuvre
 Les services de l'administration cantonale doivent fournir l'appui nécessaire à la mise en œuvre de la loi dans leurs domaines respectifs de compétence.
 Art. 2 Déclarations de partenariat
-Les déclarations de partenariat doivent être faites au moyen du formulaire établi par la direction cantonale de l'état civil, à remplir et signer devant un officier ou un collaborateur d'état
-civil de l'arrondissement de l'état civil du domicile de l'un des deux partenaires.
+Les déclarations de partenariat doivent être faites au moyen du formulaire établi par le service de l'état civil (1), à remplir et signer devant un officier ou un collaborateur d'état civil de
+l'arrondissement de l'état civil du domicile de l'un des deux partenaires.
 Art. 3 Certificat de partenariat
 1 Si les conditions légales sont remplies, l'arrondissement de l'état civil délivre un certificat de partenariat à chacun des déclarants.
 2 Le certificat de partenariat atteste du caractère officiel, dès le jour de sa délivrance, du partenariat déclaré.
@@ -34,7 +34,7 @@ Art. 3 Certificat de partenariat
 4 Si les conditions prévues par la loi ne sont pas remplies, l'arrondissement de l'état civil en informe les déclarants et, après les avoir invités à exercer leur droit d'être entendus dans un
 délai de 10 jours, leur notifie un refus d'attester du caractère officiel du partenariat qu'ils ont déclaré.
 Art. 4 Enregistrement
-1 La direction cantonale de l'état civil tient le registre cantonal du partenariat.
+1 Le service de l'état civil (1) tient le registre cantonal du partenariat.
 2 Ce registre comprend :
 a) les déclarations de partenariat en copie;
 b) un original du certificat de partenariat;
@@ -46,12 +46,12 @@ a) les déclarations de partenariat en original;
 b) un original du certificat de partenariat;
 c) les pièces nécessaires à l'instruction des dossiers.
 4 Le registre cantonal du partenariat est accessible seulement :
-a) à la direction cantonale de l'état civil;
+a) au service de l'état civil (1);
 b) aux arrondissements d'état civil;
 c) sur décision du Conseil d'Etat, à d'autres services concernés de l'Etat ou des communes.
 Art. 5 Résiliation
-1 Les déclarations de résiliation doivent être faites au moyen du formulaire établi par la direction cantonale de l'état civil, à remplir et signer devant un officier ou un collaborateur d'état
-civil de l'arrondissement de l'état civil du lieu de la conclusion du partenariat.
+1 Les déclarations de résiliation doivent être faites au moyen du formulaire établi par le service de l'état civil (1), à remplir et signer devant un officier ou un collaborateur d'état civil de
+l'arrondissement de l'état civil du lieu de la conclusion du partenariat.
 2 Elles doivent être versées en original au registre cantonal du partenariat.
 3 La fin du partenariat est enregistrée à la date à laquelle la résiliation prend effet au regard de la loi.
 4 Le mariage, le partenariat enregistré, le décès et la déclaration d'absence d'un des partenaires mettent fin au partenariat. Ils sont inscrits comme tels au registre cantonal du
@@ -86,10 +86,17 @@ E 1 27.01
 
 R d'application de la loi sur le partenariat
 
-Modification : néant
-
 Date d'adoption
-04.12.2013
 
 Entrée en vigueur
+
+04.12.2013
+
 11.12.2013
+
+15.02.2014
+
+15.02.2014
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (2, 4/1, 4/4a, 5/1) 1.
