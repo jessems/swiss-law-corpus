@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10"
 title: "Loi sur l’instruction publique"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/174462/fr"
+version: "2014-02-15"
+source: "https://www.lexfind.ch/tolv/174463/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31331"
 format: "pdf"
 ---
@@ -260,7 +260,7 @@ L’enseignement religieux donné dans les locaux scolaires est facultatif. Il e
 département, qui veille à faciliter son organisation. Cet enseignement, de même que celui qui est destiné aux catéchumènes, ne doit pas empiéter sur les heures de l’enseignement
 ordinaire.
 Art. 19(21) Cours agricoles (47)
-Le département de l’intérieur, de la mobilité et de l’environnement (133) peut organiser des cours agricoles.
+Le département de l’environnement, des transports et de l’agriculture (139) peut organiser des cours agricoles.
 
 Art. 20(47) Education routière
 1 L'éducation routière est enseignée pendant la scolarité obligatoire. (132)
@@ -274,7 +274,7 @@ b) la directrice générale ou le directeur général de l’enseignement primai
 c) la directrice générale ou le directeur général de l’enseignement secondaire I ou sa représentante ou son représentant;
 d) 4 membres du corps enseignant, soit 2 appartenant à l’enseignement primaire, 1 à l’enseignement secondaire I, et 1 à l’enseignement secondaire II, chaque corps enseignant
 désignant son délégué;
-e) 4 représentantes ou représentants du département de la sécurité (133);
+e) 4 représentantes ou représentants du département de la sécurité et de l’économie (139);
 f) 1 représentante ou 1 représentant des autorités communales désigné par l’Association des communes genevoises;
 g) 2 spécialistes des problèmes de circulation désignés par le Conseil d’Etat;
 h) 3 représentantes ou représentants des associations de parents à raison de :
@@ -777,8 +777,8 @@ La formation continue se définit comme l’ensemble des mesures dont peuvent b�
 civique, les personnes désireuses d’améliorer leur niveau de formation, de développer leur culture générale ou leurs qualifications professionnelles.
 Art. 90(76) Organisation
 1 Le département organise l’enseignement complémentaire nécessaire.
-2 Demeurent réservées les compétences dévolues au département de la solidarité et de l'emploi, en application de la loi cantonale sur la formation professionnelle, du 15 juin
-2007.(110)
+2 Demeurent réservées les compétences dévolues au département de l'emploi, des affaires sociales et de la santé (139) en application de la loi cantonale sur la formation
+professionnelle, du 15 juin 2007. (110)
 Art. 91(76) Financement
 Les dépenses affectées à la formation continue figurent au budget de l’Etat. Des émoluments peuvent être perçus.
 [Art. 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119] (52)
@@ -1414,6 +1414,7 @@ a. : chap. II du titre II, 24, chap. III du titre II ( d. : chap. IV et VI du ti
 136. n.t. : rectification selon 7C/1, B 2 05 (20E, 54B/1)
 137. n.t. : 6A/6, 33/1
 138. n. : 168; n.t. : 127
+139. n.t. : rectification selon 7C/1, B 2 05 (19, 20A/2e, 90/2)
 
 18.05.2010 18.05.2010
 02.07.2010 31.08.2010
@@ -1434,3 +1435,4 @@ a. : chap. II du titre II, 24, chap. III du titre II ( d. : chap. IV et VI du ti
 03.06.2013 03.06.2013
 04.10.2013 01.01.2014
 20.12.2013 01.01.2014
+15.02.2014 15.02.2014
