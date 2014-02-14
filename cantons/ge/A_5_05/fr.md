@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2013-11-30"
-source: "https://www.lexfind.ch/tolv/169874/fr"
+version: "2014-02-15"
+source: "https://www.lexfind.ch/tolv/169875/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30888"
 format: "pdf"
 ---
@@ -35,7 +35,8 @@ La titularité des droits politiques en matière cantonale est définie par l’
 Art. 3 (53) En matière communale
 La titularité des droits politiques en matière communale est définie par l’article 48, alinéas 2, 3 et 4, de la constitution de la République et canton de Genève, du 14 octobre 2012.
 Art. 4 (39) Rôles électoraux
-1 Les électeurs et électrices, à l'exception des Suisses de l'étranger, sont inscrits d'office sur les rôles électoraux, tenus à jour par l'office cantonal de la population (ci-après : l’office).
+1 Les électeurs et électrices, à l'exception des Suisses de l'étranger, sont inscrits d'office sur les rôles électoraux, tenus à jour par l'office cantonal de la population et des
+migrations(59).
 2 Les Suisses de l'étranger sont inscrits sur un rôle électoral ad hoc tenu à jour par le service des votations et élections.
 3 Les rôles électoraux font autorité pour chaque opération électorale, sous réserve des dispositions de l'article 13.
 Art. 5 (53) Publication du nombre d’électeurs et d’électrices
@@ -61,15 +62,17 @@ inscrites sur les rôles électoraux.
 Art. 10(9) Radiation d’office
 Sont radiés d’office des rôles électoraux :
 a) les noms des électeurs et électrices décédés après transmission de l’avis de décès par les officiers de l’état civil;
-b) les noms des électeurs et électrices qui ont définitivement retiré les papiers qu’ils avaient déposés à l’office ou dont les papiers ont été renvoyés à la commune d’origine.
+b) les noms des électeurs et électrices qui ont définitivement retiré les papiers qu’ils avaient déposés à l’office cantonal de la population et des migrations (59) ou dont les papiers
+ont été renvoyés à la commune d’origine.
 Art. 11(46)
 Art. 12(9) Consultation
-Les rôles électoraux peuvent être consultés soit à l’office, soit auprès des mairies.
+Les rôles électoraux peuvent être consultés soit à l’office cantonal de la population et des migrations (59), soit auprès des mairies.
 Art. 13(9) Réclamations
 1 Les réclamations concernant les rôles électoraux peuvent être adressées :
-a) à l’autorité communale qui les transmet à l’office;
-b) directement à l’office.
-2 L’office se prononce sur les réclamations dans un délai de 48 heures, sous réserve d’une décision immédiate au cours d’une opération électorale.
+a) à l’autorité communale qui les transmet à l’office cantonal de la population et des migrations (59);
+b) directement à l’office cantonal de la population et des migrations (59).
+2 L’office cantonal de la population et des migrations (59) se prononce sur les réclamations dans un délai de 48 heures, sous réserve d’une décision immédiate au cours d’une opération
+électorale.
 Art. 14(46)
 
 Chapitre II Domicile politique
@@ -81,6 +84,7 @@ Art. 16(9)
 Art. 17(9) Lieu où s’exerce le droit de vote
 1 L’électeur ou l’électrice exerce son droit de vote dans l’arrondissement électoral où il a son domicile politique.
 2 Le Suisse ou la Suissesse de l’étranger exerce son droit de vote conformément à la loi fédérale sur les droits politiques des Suisses de l’étranger, du 19 décembre 1975.
+
 Etablissements hospitaliers ou de retraite
 
 3 L’électeur ou l’électrice séjournant durablement dans un établissement hospitalier ou de retraite a la faculté d’exercer son droit de vote dans l’arrondissement électoral où se trouvait
@@ -128,7 +132,7 @@ a) le lundi avant midi, 7 semaines avant le dernier jour du scrutin pour les él
 b) le lundi avant midi, 27 jours avant le dernier jour du scrutin en cas de deuxième tour. (53)
 2 Les listes de candidats doivent porter, sous réserve de l’article 149, alinéa 1, le nom d’un candidat au moins et être accompagnées de l’acceptation écrite de chaque candidat. (53)
 3 Le règlement fixe l’ordre des dépôts des listes. (9)
-4 Pour les élections du Grand Conseil, du Conseil d’Etat, du pouvoir judiciaire, de la Cour des comptes et des Conseils administratifs communaux, chaque candidat doit indiquer par
+4 Pour les élections du Grand Conseil, du Conseil d’Etat, du pouvoir judiciaire, de la Cour des comptes et des conseils administratifs communaux, chaque candidat doit indiquer par
 écrit, outre son acceptation prévue par l’alinéa 2 de la présente disposition :(53)
 a) sa formation professionnelle et son activité actuelle;
 b) les conseils professionnels ou civils importants où il siège. (23)
@@ -169,10 +173,10 @@ fin de l’énumération.(46)
 Art. 26 Conditions
 1 Un électeur ne peut signer qu’une liste de candidats ou qu’une prise de position.
 2 Il ne peut pas retirer sa signature après le dépôt de la liste ou de la prise de position.
+
 3 Si un électeur a signé plusieurs listes de candidats ou plusieurs prises de position, seule la signature apposée sur la première liste déposée est valable; les autres sont nulles. (46)
 Art. 27(9) Mandataire
 Les signataires de chaque liste de candidats ou chaque prise de position désignent parmi eux un mandataire ainsi qu’un remplaçant, seuls interlocuteurs reconnus par les autorités.
-
 Art. 28(9) Publicité des signatures
 1 Les listes des signatures peuvent être consultées au service des votations et élections jusqu’à la clôture du scrutin.
 2 Après la validation du scrutin, les listes sont détruites. (46)
@@ -190,8 +194,9 @@ leurs obligations et les délais à respecter.
 une fondation d’utilité publique poursuivant un but caritatif.
 Obligations en cas de prise de position pour les votations
 
-5 Tout groupement qui dépose une prise de position lors d’une votation fédérale, cantonale ou communale soumet dans les 60 jours à l'autorité compétente les comptes relatifs à
-l’opération de vote concernée, la liste complète de ses donateurs et l’attestation de conformité prévue à l’alinéa 10.
+5 Tout groupement qui dépose une prise de position lors d’une votation fédérale, cantonale ou communale soumet dans les 60 jours à l’autorité compétente les comptes relatifs à
+l’opération de vote concernée, la liste complète de ses donateurs et l’attestation de conformité prévue à l’alinéa 10. Si ses dépenses totales pour toutes les opérations électorales d’une
+même date sont inférieures à 5 000 F, il est dispensé de la vérification au sens des alinéas 9 et 10.(58)
 6 A défaut, la prise en charge par l'Etat des frais du parti politique, association ou groupement, relatifs à la votation, au sens de l’article 30, n’est pas versée.
 7 L’autorité compétente transmet un modèle de comptes qui est adressé aux groupements concernés en leur rappelant leurs obligations et les délais à respecter.
 Vérification et consultation publique
@@ -221,7 +226,7 @@ déterminé.
 Art. 30A(52) Emplacements d’affichage en élection
 1 Les communes mettent gratuitement à la disposition de chaque parti politique, autre association ou groupement ayant déposé une liste de candidats, un nombre égal
 d’emplacements d’affichage de mêmes formes et surfaces, à partir du :
-a) 28e jour précédant le dernier jour du scrutin pour les élections du Conseil national, du Grand Conseil et des Conseils municipaux, du premier tour du Conseil des Etats, du
+a) 28e jour précédant le dernier jour du scrutin pour les élections du Conseil national, du Grand Conseil et des conseils municipaux, du premier tour du Conseil des Etats, du
 Conseil d’Etat et des exécutifs communaux;
 b) 14e jour précédant le dernier jour du scrutin pour les autres élections cantonales et communales. (53)
 2 Le Conseil d’Etat fixe, par voie réglementaire, le format et le nombre minimal d’emplacements pour chaque commune.
@@ -254,10 +259,10 @@ Art. 33(9) Choix
 2 Le choix doit s’opérer en respectant autant que possible une juste répartition entre les diverses tendances politiques.
 3 Les propositions doivent être munies de l’acceptation écrite des personnes désignées.
 4 Tout citoyen peut faire acte de candidature auprès de la mairie pour les fonctions de président et vice-président des locaux de vote de sa commune.
+
 Art. 34(9) Décision du service des votations et élections(34)
 1 Le service des votations et élections (34) nomme, selon les propositions des autorités communales pour chaque scrutin et par arrondissement électoral un président et un viceprésident chargés de la direction et de la surveillance des opérations électorales.
 2 Le règlement d’application fixe le montant des indemnités pour les présidents, vice-présidents et secrétaires de locaux de vote.
-
 Art. 35(9)
 Art. 36(46)
 Art. 37 Jurés électoraux
@@ -290,7 +295,7 @@ Art. 44(9)
 Art. 45 Police du local
 1 La police du local et de ses abords appartient à la présidence qui peut requérir l’aide de la force publique.
 2 Toute manifestation est interdite à l’intérieur du local de vote, ainsi qu’à ses abords.
-3 La récolte des signatures aux abords du local de vote est soumise à autorisation du département de la sécurité (49).(9)
+3 La récolte des signatures aux abords du local de vote est soumise à autorisation du département de la sécurité et de l’économie (59).(9)
 [Art. 46, 47] (9)
 Art. 48(9) Matériel
 Le service des votations et élections (34) fournit à tous les locaux de vote le matériel nécessaire au scrutin.
@@ -329,12 +334,12 @@ Les électeurs reçoivent, au plus tôt 4 semaines avant le jour de la votation 
 explications y relatives.
 Art. 53(20) Votations cantonales et communales
 1 Les électeurs reçoivent de l’Etat pour les votations cantonales et des communes pour les votations communales, au plus tôt 4 semaines avant le jour de la votation mais au plus tard
+
 3 semaines avant cette date :(53)
 – le bulletin de vote;
 – les textes soumis à la votation;
 – des explications qui comportent s'il y a lieu, un commentaire des autorités d'une part et des auteurs du référendum ou de l’initiative d'autre part;
 – les recommandations du Grand Conseil ou du Conseil municipal. (35)
-
 2 En matière cantonale, le commentaire des autorités est rédigé par le Conseil d'Etat. Il comprend une synthèse brève et neutre de chaque objet soumis à votation, défend de façon
 objective le point de vue du Grand Conseil et indique le résultat du vote en mentionnant, le cas échéant, l’avis du Conseil d’Etat et d’importantes minorités.(48) Le Conseil d'Etat soumet
 son projet de commentaire au bureau du Grand Conseil, dont il recueille les observations.(35)
@@ -415,10 +420,10 @@ fixe alors le délai de réception du matériel nécessaire en vue de l’impres
 3 Pour exercer le vote par correspondance, l'électeur doit renvoyer au service des votations et élections le bulletin de vote inséré dans l'enveloppe de vote fermée, d'une part, et la
 carte de vote dûment remplie et signée, d'autre part.(46)
 4 Pour être enregistré, le vote, dûment authentifié, doit parvenir au service des votations et élections au plus tard le samedi précédant la clôture du scrutin à 12 heures. (46)
+
 Art. 63 Vote par procuration
 Le vote par procuration est interdit.
 Art. 64(38) Nullité des bulletins
-
 1 Les bulletins sont nuls :
 a) s'ils ne sont pas conformes à ceux visés aux articles 50 et 51;
 b) s'ils sont remplis ou modifiés autrement qu'à la main;
@@ -493,10 +498,10 @@ Art. 75A(38) Commission électorale centrale
 2 La commission électorale centrale est composée d'un membre par parti représenté au Grand Conseil et de 4 membres indépendants, ainsi que de 5 membres suppléants désignés
 par le Conseil d'Etat, pour une période correspondant à une législature du Grand Conseil.
 3 Les membres doivent jouir, durant l'intégralité de leur mandat, de leurs droits politiques dans le canton.
+
 4 La ou le membre qui participe à une opération électorale en tant que candidate ou candidat doit se récuser pour le contrôle de l'opération en cause.
 5 La qualité de membre de la commission électorale centrale est incompatible avec tout mandat électif au sein d'une collectivité publique.
 Art. 75B(38) Pouvoirs de contrôle
-
 1 La commission électorale centrale a accès à toutes les opérations du processus électoral. Elle reçoit sans délai tous les procès-verbaux et les documents établis durant les opérations
 électorales.
 2 La commission électorale centrale contrôle également la régularité du vote électronique, ainsi que le fonctionnement des moyens techniques utilisés lors de l'ensemble des opérations
@@ -557,7 +562,8 @@ Art. 83(9) Propagande communale
 1 Les communes ne sont pas autorisées à faire de la propagande électorale, ni à supporter les frais de celle des partis politiques, autres associations ou groupements.
 2 Elles peuvent en revanche organiser des débats contradictoires ou y participer.
 Art. 83A(46) Participation aux frais
-1 Lorsque le service des votations et élections ou l’office cantonal de la population effectue des prestations en faveur d’autres entités, ces prestations peuvent être facturées.
+1 Lorsque le service des votations et élections ou l’office cantonal de la population et des migrations (59) effectue des prestations en faveur d’autres entités, ces prestations peuvent être
+facturées.
 2 Le Conseil d’Etat fixe par voie réglementaire le tarif de ces prestations.
 
 Chapitre XV(45) Partis politiques
@@ -571,11 +577,11 @@ versés ou doivent être remboursés.
 Titre II Votations et élections
 Chapitre I Votations
 Section 1 Référendum et initiative en matière fédérale
+
 Art. 84 Référendum fédéral obligatoire ou facultatif et initiative fédérale
 La procédure relative au référendum obligatoire ou facultatif, ainsi qu’à l’initiative, est régie par les dispositions de la loi fédérale sur les droits politiques, du 17 décembre 1976.
 Art. 84A(46) Autorité compétente pour le contrôle des signatures
 1 L’autorité compétente au sens de l’article 62, alinéa 1, et de l’article 70, de la loi fédérale sur les droits politiques, du 17 décembre 1976, est la commune.
-
 2 La commune peut déléguer le contrôle des signatures au service des votations et élections. Cette prestation est facturée.
 3 Le Conseil d’Etat fixe par voie réglementaire le tarif des prestations fournies par le service des votations et élections.
 
@@ -663,10 +669,10 @@ Art. 92 Fin du contrôle
 1 Le contrôle est arrêté lorsque le nombre de signatures reconnues valables atteint le chiffre exigé par la constitution de la République et canton de Genève, du 14 octobre 2012, pour
 le dépôt d’un référendum ou d’une initiative. (53)
 2 Le Conseil d’Etat constate par arrêté le résultat du contrôle prévu en cas de référendum ou d’initiative. Cet arrêté est publié dans la Feuille d’avis officielle. (9)
+
 Art. 92A(53) Examen de la validité de l’initiative populaire cantonale
 1 Le Conseil d’Etat se prononce sur la validité de l’initiative populaire cantonale au plus tard 4 mois après la constatation de son aboutissement.
 2 Il notifie sa décision aux initiants.
-
 3 Il transmet au Grand Conseil le texte de l’initiative et l’arrêté de validation. En cas de recours subséquent, il lui transmet les écritures.
 4 La décision du Conseil d’Etat est publiée dans la Feuille d’avis officielle.
 Art. 92B(53) Examen de la validité de l’initiative populaire communale
@@ -743,6 +749,7 @@ Art. 106 Incompatibilité pour cause de parenté
 en ligne directe, des frères et des sœurs, ainsi que des alliés au premier degré.(37)
 2 En cas d’incompatibilité, le candidat ayant obtenu le plus de suffrages est élu.
 3 En cas d’égalité des voix, le candidat le plus âgé est élu.
+
 4 En cas d’égalité de suffrages entre candidats du même âge, il est procédé à un tirage au sort par les soins de la chancellerie d’Etat.
 5 Le Conseil d’Etat déclare d’office démissionnaire le conseiller administratif, maire ou adjoint qui se trouve dans un cas d’inéligibilité ou d’incompatibilité et qui n’a pas de lui-même
 démissionné.(46)
@@ -819,11 +826,11 @@ avant le jour du scrutin.
 4 Les listes sont pourvues d’un numéro d’ordre selon la date de leur dépôt.
 5 Le candidat qui ne veut pas être maintenu sur une liste doit en informer, par écrit, le service des votations et élections (34), au plus tard 2 jours après le dépôt des listes de candidats
 (mercredi à midi). Le mandataire est aussitôt avisé et peut présenter un remplaçant éventuel au plus tard 3 jours après le dépôt des listes de candidats (jeudi à midi).
+
 Art. 124 (17) Bulletins
 Par bulletins, il faut comprendre :
 a) les bulletins officiels comptant autant de lignes blanches numérotées qu’il y a de candidats à élire;
 b) les bulletins des organisations professionnelles reproduisant les listes des candidats déposés au service des votations et élections (34) conformément à l’article 123.
-
 Art. 125 (17) Composition
 Les bulletins peuvent contenir moins de noms qu’il n’y a de personnes à élire; s’il y en a davantage, les derniers noms ne sont pas pris en considération.
 Art. 126 (17) Impression
@@ -856,10 +863,10 @@ domiciliés dans le canton et jouissant de leurs droits politiques.
 inscrits au registre du commerce, ainsi que celles qui emploient du personnel de maison sans exercer une profession, sont aussi électeurs en qualité d’employeurs, conformément à
 l’alinéa 1.
 Art. 132 (17) Rôle des électeurs
-1 L’office cantonal de la population tient à jour un rôle des électeurs pour chaque groupe professionnel.
-2 Les électeurs peuvent adresser leurs réclamations concernant leur appartenance à un groupe à l’office cantonal de la population.
-3 L’office cantonal de la population peut faire appel aux organisations professionnelles pour examiner les réclamations concernant l’appartenance des électeurs aux divers groupes
-professionnels.
+1 L’office cantonal de la population et des migrations (59) tient à jour un rôle des électeurs pour chaque groupe professionnel.
+2 Les électeurs peuvent adresser leurs réclamations concernant leur appartenance à un groupe à l’office cantonal de la population et des migrations (59).
+3 L’office cantonal de la population et des migrations (59) peut faire appel aux organisations professionnelles pour examiner les réclamations concernant l’appartenance des électeurs
+aux divers groupes professionnels.
 Art. 133 (17) Exercice du droit de vote
 1 Le second tour de scrutin a lieu exclusivement par correspondance, sous réserve de l’article 135.
 2 Le vote ne peut s’exercer que par l’utilisation d’un bulletin officiel rempli à la main ou d’un bulletin d’une organisation professionnelle, éventuellement modifié par des inscriptions
@@ -874,8 +881,8 @@ d) une enveloppe de vote;
 e) la propagande des organisations professionnelles imprimée selon les instructions du service des votations et élections (34).
 Art. 135 (17) Nouveau matériel de vote
 1 Les électeurs qui n’ont pas reçu leur matériel de vote ou qui n’étaient pas inscrits au rôle avant l’expédition du matériel et qui ont obtenu leur inscription conformément à l’article 132
-peuvent obtenir un nouveau matériel auprès de l’office jusqu’à la clôture du scrutin.
-2 Ces électeurs peuvent déposer leur vote dans l’urne de l’office ou voter par correspondance.
+peuvent obtenir un nouveau matériel auprès de l’office cantonal de la population et des migrations (59) jusqu’à la clôture du scrutin.
+2 Ces électeurs peuvent déposer leur vote dans l’urne de l’office cantonal de la population et des migrations (59) ou voter par correspondance.
 Art. 136 (17) Clôture du scrutin
 Les enveloppes de vote doivent parvenir au service des votations et élections avant 17 h le jour officiel du scrutin.
 Art. 137 (17) Dépouillement
@@ -896,9 +903,10 @@ Art. 140 (17) Fin de la fonction de prud’hommes
 a) lorsque le titulaire employeur ou salarié :
 1° a subi une condamnation criminelle ou correctionnelle pour des faits portant atteinte à la probité et à l’honneur,
 2° est tombé en faillite ou a été l’objet d’un acte de défaut de biens délivré dans des conditions portant atteinte à la probité et à l’honneur;
+
 b) lorsque le titulaire employeur devient salarié ou inversement.
-2 Tout prud’homme qui tombe sous le coup des dispositions de l’alinéa 1 est tenu d’en aviser immédiatement le département de la sécurité (49).
-3 Le greffier des tribunaux de prud’hommes signale d’office et sans délai au département de la sécurité (49) les cas de fin de fonction dont il a connaissance.
+2 Tout prud’homme qui tombe sous le coup des dispositions de l’alinéa 1 est tenu d’en aviser immédiatement le département de la sécurité et de l’économie (59).
+3 Le greffier des tribunaux de prud’hommes signale d’office et sans délai au département de la sécurité et de l’économie (59) les cas de fin de fonction dont il a connaissance.
 4 Ce département informe aussitôt l’intéressé que sa fonction prend fin immédiatement.
 
 § 7(31) Cour des comptes
@@ -974,11 +982,11 @@ Election tacite
 Election complémentaire
 
 3 Si les signataires de la liste initiale ne font pas usage de leur droit de dépôt, ils perdent leur droit prioritaire et un scrutin a lieu selon la procédure qui règle les élections générales.
+
 4 Le délai de dépôt des candidatures est fixé par le règlement.
 Art. 165 Ordre de remplacement
 En cas de vacance, le candidat qui a obtenu le plus de suffrages après le dernier élu de la liste où la vacance s’est produite est élu en remplacement.
 Art. 166 (46) Liste épuisée en cours de législature
-
 Si la liste est épuisée, avant les 6 mois qui précèdent la date de l’élection générale, la procédure prévue à l’article 164 s’applique.
 
 Section 2 Types d’élections proportionnelles
@@ -997,8 +1005,8 @@ Le Grand Conseil prononce d’office la démission d’un député qui se trouve
 
 § 3(53) Conseillers municipaux
 Art. 171 (53) Mode et date
-L’élection des membres des Conseils municipaux a lieu, conformément aux articles 54 et 140 de la constitution de la République et canton de Genève, du 14 octobre 2012, et à la loi
-sur l’administration des communes, du 13 avril 1984, au cours de la période allant du 1er mars au 30 avril.
+L’élection des membres des conseils municipaux a lieu, conformément aux articles 54 et 140 de la constitution de la République et canton de Genève, du 14 octobre 2012, et à la loi sur
+l’administration des communes, du 13 avril 1984, au cours de la période allant du 1 er mars au 30 avril.
 Art. 172 Choix des candidats
 1 Les conseillers municipaux doivent être choisis parmi les électeurs de la commune. (46)
 2 Les conseillers d’Etat et le chancelier ne sont pas éligibles.
@@ -1047,13 +1055,13 @@ connaît la fausseté,
 6° vote plus d’une fois dans une même opération électorale;
 b) (9)
 c) concernant le bulletin :
+
 1° reproduit sans droit ou contrefait un bulletin,
 2° distribue ou fait distribuer un bulletin reproduit sans droit ou contrefait,
 3° détourne ou soustrait des bulletins ou en ajoute aux bulletins extraits de l’urne, (9)
 4° distribue des bulletins de vote dans les locaux de vote,
 5° modifie des bulletins mis à la disposition des électeurs dans les isoloirs;
 d) concernant diverses opérations :
-
 1° renverse ou détruit intentionnellement une urne, ou détruit ou endommage le matériel informatique contenant des données relatives au vote électronique, (38)
 2° détruit ou tente de détruire, altère ou tente d'altérer tout ou partie des bulletins, bulletins électroniques, registres ou pièces destinés à établir le résultat du vote, (38)
 3° procède ou fait procéder, moyennant rétribution, à la quête de signatures en matière de référendum ou d’initiative,
@@ -1266,3 +1274,7 @@ a. : 53/4, 98, 103/5, 103/6, 105, § 4 de la section 2 du chap. II du titre II, 
 28.06.2013 28.09.2013
 57. n. : 116A, 193
 04.10.2013 30.11.2013
+58. n.t. : 29A/5
+29.11.2013 01.02.2014
+59. n.t. : rectification selon 7C/1, B 2 05 (4/1, 10/b, 12, 13/1a, 13/1b, 13/2, 45/3, 83A/1, 132/1, 132/2, 132/3, 135/1, 135/2, 140/2, 140/3)
+15.02.2014 15.02.2014
