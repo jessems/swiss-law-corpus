@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05"
 title: "Loi d’application de la législation fédérale sur la circulation routière"
 lang: "fr"
-version: "2013-11-30"
-source: "https://www.lexfind.ch/tolv/173911/fr"
+version: "2014-02-15"
+source: "https://www.lexfind.ch/tolv/173912/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31285"
 format: "pdf"
 ---
@@ -32,7 +32,7 @@ juin 1970, ainsi que de leurs dispositions d’exécution.
 Chapitre II Réglementation et restriction de la circulation
 Section 1 Généralités
 Art. 2 Autorité compétente
-1 Le département de l’intérieur, de la mobilité et de l’environnement (22) (ci‑après : département) est compétent en matière de gestion de la circulation, notamment pour interdire,
+1 Le département de l’environnement, des transports et de l’agriculture (25) (ci‑après : département) est compétent en matière de gestion de la circulation, notamment pour interdire,
 restreindre ou régler la circulation sur certaines routes.
 2 La compétence de la police ou du Département fédéral de justice et police stipulée par la législation fédérale est réservée.
 
@@ -54,8 +54,8 @@ Observations
 déclaration écrite.
 Art. 5 Préavis
 1 Les projets de réglementation locale du trafic sont soumis, à titre consultatif, au préavis des communes, des divers départements cantonaux et des organismes intéressés.
-2 En particulier, les interdictions ou restrictions importantes de circuler et de parquer dans des zones d’intense activité commerciale font l’objet d’un préavis du département des affaires
-régionales, de l’économie et de la santé(19).
+2 En particulier, les interdictions ou restrictions importantes de circuler et de parquer dans des zones d’intense activité commerciale font l’objet d’un préavis du département de la
+sécurité et de l’économie(25).
 Art. 6 Décision
 Toute réglementation locale du trafic adoptée par le département fait l’objet d’une décision publiée dans la Feuille d’avis officielle.
 Art. 6A (16) Recours
@@ -114,8 +114,8 @@ autorisés à utiliser les voies réservées aux bus munies du marquage TAXI, à
 
 Chapitre III Conducteurs et véhicules
 Art. 9 (17) Compétence
-Le département de la sécurité (22) prend toutes les décisions relatives aux conducteurs et aux véhicules que la législation fédérale ou le droit cantonal n'attribuent pas à une autre
-autorité.
+Le département de la sécurité et de l’économie (25) prend toutes les décisions relatives aux conducteurs et aux véhicules que la législation fédérale ou le droit cantonal n'attribuent pas à
+une autre autorité.
 Art. 9A (8) Obligation de renseigner
 1 En cas d’infraction à la loi sur la circulation routière commise avec un véhicule immatriculé au nom d’une personne morale ou immatriculé sous l’adresse d’une entreprise à raison
 individuelle, le détenteur de ce véhicule est tenu d’indiquer à la police l’identité du conducteur ou de désigner la personne à laquelle le véhicule a été confié.
@@ -152,14 +152,15 @@ Fondation des parkings
 infliger des amendes d’ordre, en matière de stationnement. (10)
 Coordination
 
-5 Une commission présidée par un représentant du département de la sécurité (22) et composée d’un responsable de chacun des corps d’agents habilités à infliger des amendes
-d’ordre en matière de stationnement, est chargée de coordonner les interventions des agents concernés.(10)
+5 Une commission présidée par un représentant du département de la sécurité et de l’économie (25) et composée d’un responsable de chacun des corps d’agents habilités à infliger des
+amendes d’ordre en matière de stationnement, est chargée de coordonner les interventions des agents concernés.(10)
 
 Chapitre V Organismes consultatifs
 Section 1 Groupe de travail interdépartemental
 Art. 13 Composition
-Le groupe de travail interdépartemental est composé de représentants désignés par les départements de l’intérieur, de la mobilité et de l’environnement (22), de l’urbanisme (22) et de la
-sécurité(22), la Ville de Genève et les Transports publics genevois. Il peut s’adjoindre d’autres personnes, en particulier des représentants d’autres communes.
+Le groupe de travail interdépartemental est composé de représentants désignés par les départements de l’environnement, des transports et de l’agriculture (25), de l’aménagement, du
+logement et de l’énergie(25) et de la sécurité et de l’économie (25), la Ville de Genève et les Transports publics genevois. Il peut s’adjoindre d’autres personnes, en particulier des
+représentants d’autres communes.
 Art. 14 Rôle
 Le groupe de travail interdépartemental émet un préavis sur les projets de réglementation locale du trafic et des travaux d’aménagements routiers.
 
@@ -173,8 +174,8 @@ questions importantes intéressant le domaine de la circulation.
 
 Chapitre VI(16) Tribunal administratif de première instance(20)
 Art. 17(16) Compétence
-Le Tribunal administratif de première instance (20) est compétent pour statuer en première instance sur les recours portant sur les décisions prises par l'office cantonal des véhicules (23)
-en application de la loi fédérale sur la circulation routière, du 19 décembre 1958.
+Le Tribunal administratif de première instance (20) est compétent pour statuer en première instance sur les recours portant sur les décisions prises par la direction générale des
+véhicules (25) en application de la loi fédérale sur la circulation routière, du 19 décembre 1958.
 [Art. 18, 19] (6)
 
 Chapitre VII Disposition pénale
@@ -259,10 +260,12 @@ Entrée en vigueur
 03.09.2012
 04.03.2013
 04.10.2013
+15.02.2014
 
 03.09.2012
 04.03.2013
 30.11.2013
+15.02.2014
 
 Modifications et commentaire :
 a. ad 10 : (autre date d’entrée en vigueur)
@@ -291,3 +294,4 @@ a. ad 10 : (autre date d’entrée en vigueur)
 22. n.t. : rectification selon 7C/1, B 2 05 (2/1, 9, 12/5, 13)
 23. n.t. : rectification selon 7C/1, B 2 05 (17)
 24. n. : 8A
+25. n.t. : rectification selon 7C/1, B 2 05 (2/1, 5/2, 9, 12/5, 13, 17)
