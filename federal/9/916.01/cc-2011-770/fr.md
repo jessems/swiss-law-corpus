@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2014-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20140201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20140201-fr-pdf-a.pdf"
+version: "2014-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20140215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20140215-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 26 octobre 2011 (Etat le 1er février 2014)
+du 26 octobre 2011 (Etat le 15 février 2014)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la loi
@@ -8952,8 +8952,8 @@ Contingent tarifaire
 30
 
 Mise à jour selon le ch. I de l’O du 23 mai 2012 (RO 2012 3437), le ch. II al. 3 de l’O du
-23 oct. 2013 (RO 2013 3931) et le ch. I de l’O de l’OFAG du 9 janv. 2014, en vigueur
-depuis le 1er fév. 2014 (RO 2014 199).
+23 oct. 2013 (RO 2013 3931), le ch. I des O de l’OFAG du 9 janv. 2014 (RO 2014 199) et
+du 27 janv. 2014, en vigueur depuis le 15 fév. 2014 (RO 2014 389).
 Applicable à partir du 1er juil. 2012.
 
 63
@@ -9280,10 +9280,13 @@ semence et produits à base de pommes de terre, dont:
 Pommes de terre, plants inclus
 Augmentation temporaire du contingent tarifaire
 pour 2014: au 1er février
+Augmentation temporaire du contingent tarifaire
+pour 2014: au 15 février
 Produits à base de pommes de terre
 
 14.1
 14.1.1
+14.1.2
 14.2
 
 [1]
@@ -9295,6 +9298,7 @@ Contingent tarifaire
 22 250
 18 250
 15 000
+2 000
 4 000
 
 [1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
@@ -9415,21 +9419,11 @@ contingent tarifaire autonome
 
 [1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
 
-68
-
-O sur les importations agricoles
-
-916.01
-
 12. Marchés du blé dur, du blé panifiable et des
 céréales secondaires destinés à l’alimentation humaine
 Numéro du contingent tarifaire
 
 Désignation de la marchandise
-
-Contingent tarifaire
-(en tonnes)
-[1]
 
 26
 
@@ -9445,9 +9439,27 @@ Céréales panifiables
 70 000
 [2]
 
+68
+
+Contingent tarifaire
+(en tonnes)
+[1]
+
+O sur les importations agricoles
+
+Numéro du contingent tarifaire
+
+Désignation de la marchandise
+
 28
 
 Céréales secondaire destinées à l’alimentation humaine
+
+916.01
+
+Contingent tarifaire
+(en tonnes)
+[1]
 
 70 000
 [2]

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2014-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20140201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20140201-de-pdf-a.pdf"
+version: "2014-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20140215/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20140215-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 26. Oktober 2011 (Stand am 1. Februar 2014)
+vom 26. Oktober 2011 (Stand am 15. Februar 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absätze 2 und 4, 24 Absatz 1, 177
@@ -8986,8 +8986,8 @@ Samen von Stieren (Dosen/Anwendungseinheiten)
 62
 
 Bereinigt gemäss Ziff. I der V vom 23. Mai 2012 (AS 2012 3437), Ziff. II 3 der V vom
-23. Okt. 2013 (AS 2013 3931) und Ziff. I der V vom 9. Jan. 2014, in Kraft seit
-1. Febr. 2014 (AS 2014 199).
+23. Okt. 2013 (AS 2013 3931), Ziff. I der V des BLW vom 9. Jan. 2014 (AS 2014 199)
+und vom 27. Jan. 2014, in Kraft seit 15. Febr. 2014 (AS 2014 389).
 gültig ab 1. Juli 2012
 
 916.01
@@ -9308,6 +9308,7 @@ Zollkontingents
 14
 14.1
 14.1.1
+14.1.2
 14.2
 
 Erzeugnis
@@ -9318,6 +9319,8 @@ sowie Kartoffelprodukte, davon:
 Kartoffeln, inklusive Saatkartoffeln
 Vorübergehende Erhöhung des Zollkontingents
 für 2014: auf 1. Februar
+Vorübergehende Erhöhung des Zollkontingents
+für 2014: auf 15. Februar
 Kartoffelprodukte
 
 Umfang des Zollkontingents (Tonnen)
@@ -9326,6 +9329,7 @@ Umfang des Zollkontingents (Tonnen)
 22 250
 18 250
 15 000
+2 000
 4 000
 
 [1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus
