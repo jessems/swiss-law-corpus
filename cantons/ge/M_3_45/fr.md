@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 45"
 title: "Loi sur les chiens"
 lang: "fr"
-version: "2013-12-01"
-source: "https://www.lexfind.ch/tolv/173170/fr"
+version: "2014-02-15"
+source: "https://www.lexfind.ch/tolv/173171/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31214"
 format: "pdf"
 ---
@@ -209,7 +209,7 @@ Art. 28 Autorisation de détention
 de comportement.
 2 L'attestation de réussite du test de maîtrise et de comportement vaut autorisation de détention.
 3 Tout changement d’adresse, de détenteur, de même que la mort, la cession, le vol ou la disparition du chien doivent être annoncés par le détenteur dans les 10 jours au
-département. Sur demande de ce dernier, l’office cantonal de la population lui communique tout changement d’adresse, conformément à l’article 34, alinéa 3.(1)
+département. Sur demande de ce dernier, l’office cantonal de la population et des migrations (2) lui communique tout changement d’adresse, conformément à l’article 34, alinéa 3. (1)
 4 La personne souhaitant acquérir auprès d'un tiers un chien de grande taille autorisé et âgé de moins de 8 ans est tenue aux mêmes obligations.
 
 Section 4 Chiens d'intervention utilisés par la police et les entreprises de sécurité
@@ -243,14 +243,14 @@ Chapitre VI Banque de données
 Art. 34 Contenu et utilisation
 1 La banque de données visée par l'article 7 contient les informations relatives à l'ensemble des chiens dont les détenteurs sont domiciliés dans le canton.
 2 Cette banque de données sert également de base pour l’établissement du registre fiscal en vue de la perception des impôts cantonal et communal sur les chiens. A cette fin, les
-détenteurs de chiens sont identifiés au moyen d’un numéro d’identification personnel commun délivré par l’office cantonal de la population. Les dispositions de la loi instituant les
-numéros d’identification personnels communs, du 20 septembre 2013, sont applicables. (1)
-3 Sur demande du département, les données actualisées relatives aux détenteurs lui sont communiquées par l’office cantonal de la population. (1)
+détenteurs de chiens sont identifiés au moyen d’un numéro d’identification personnel commun délivré par l’office cantonal de la population et des migrations (2). Les dispositions de la
+loi instituant les numéros d’identification personnels communs, du 20 septembre 2013, sont applicables. (1)
+3 Sur demande du département, les données actualisées relatives aux détenteurs lui sont communiquées par l’office cantonal de la population et des migrations (2).(1)
 Art. 35 Accès aux données
 1 Les autorités chargées de la taxation et de la délivrance de la marque de contrôle ainsi que les agents de la force publique, les gardes-faune et les agents de la police municipale
 peuvent obtenir la communication des données contenues dans la banque de données et exploiter celles-ci dans la mesure nécessaire à l'accomplissement de leurs tâches légales.
 2 Dans la même mesure, les autorités chargées de la taxation ainsi que le département sont en outre autorisés à utiliser un numéro d’identification personnel commun délivré par
-l’office cantonal de la population. Les dispositions de la loi instituant les numéros d’identification personnels communs, du 20 septembre 2013, sont applicables.(1)
+l’office cantonal de la population et des migrations (2). Les dispositions de la loi instituant les numéros d’identification personnels communs, du 20 septembre 2013, sont applicables. (1)
 3 Par règlement, le Conseil d'Etat précise notamment :
 a) les données qui doivent être relevées au moment de l'identification du chien et le contenu de la banque de données;
 b) les procédures d'identification et d'enregistrement;
@@ -263,8 +263,8 @@ Art. 36 Obligations d'annonce
 à la norme.
 2 Cette obligation incombe aussi aux agents de la force publique, aux organes des douanes, aux communes, aux agents de la police municipale, aux gardes-faune, au corps médical,
 aux vétérinaires, aux responsables de refuges ou de pensions pour animaux, et aux éducateurs et moniteurs canins pour les cas portés à leur connaissance; cette obligation leur
-incombe également pour les cas de maltraitance portés à leur connaissance.
 
+incombe également pour les cas de maltraitance portés à leur connaissance.
 3 Le détenteur annonce au département les dégâts aux cultures ou à la flore sauvage, ainsi que les blessures infligées aux animaux de rente ou à la faune sauvage.
 Art. 37 Constatation des infractions
 Les agents de la force publique et tout autre agent ayant mandat de veiller à l'observation de la loi et de son règlement d'application, notamment les agents de la police municipale et
@@ -351,6 +351,11 @@ Entrée en vigueur
 
 01.12.2013
 
+15.02.2014
+
+15.02.2014
+
 Modifications :
 1. n. : 34/3, (d. : 35/2 >> 35/3) 35/2;
 n.t. : 28/3, 34/2
+2. n.t. : rectification selon 7C/1, B 2 05 (28/3, 34/2, 34/3, 35/2)
