@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 60"
 title: "Loi sur le développement des infrastructures ferroviaires"
 lang: "fr"
-version: "2014-01-18"
-source: "https://www.lexfind.ch/tolv/179931/fr"
+version: "2014-02-15"
+source: "https://www.lexfind.ch/tolv/179932/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31881"
 format: "pdf"
 ---
@@ -31,7 +31,7 @@ dans le cadre du projet Rail 2030.
 2 Elle met ainsi en œuvre l'article 12, alinéa 3, de la loi fédérale, autorisant les gestionnaires de l'infrastructure, sous réserve de l'approbation de l'Office fédéral des transports, à passer
 des conventions avec les cantons concernés pour préfinancer les mesures décidées et financées par l'Assemblée fédérale qui sont visées à l'article 4 de la loi fédérale.
 Art. 2 Autorités compétentes
-Le département de l'intérieur, de la mobilité et de l’environnement (1) et le département de l’urbanisme (1) sont chargés d'exécuter la présente loi.
+Le département de l’environnement, des transports et de l’agriculture (3) et le département de l’aménagement, du logement et de l’énergie (3) sont chargés d'exécuter la présente loi.
 
 Chapitre II Mesures
 Art. 3 En général
@@ -112,10 +112,13 @@ Entrée en vigueur
 
 03.09.2012
 08.11.2013
+15.02.2014
 
 03.09.2012
 18.01.2014
+15.02.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2)
 2. n. : 3/2; n.t. : 9/1
+3. n.t. : rectification selon 7C/1, B 2 05 (2)
