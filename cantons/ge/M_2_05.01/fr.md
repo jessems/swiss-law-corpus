@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 05.01"
 title: "Règlement d’application de la loi sur la promotion de l’agriculture"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/178246/fr"
+version: "2014-02-15"
+source: "https://www.lexfind.ch/tolv/178247/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31686"
 format: "pdf"
 ---
@@ -355,8 +355,8 @@ b) 3 F/m2 dans tous les autres cas. (9)
 4 La compensation est exigible dès l’ouverture du chantier.
 5 La direction générale (3) perçoit les compensations financières auprès de la Confédération et des communes sur la base des déclarations d’ouverture de chantier qui lui sont
 
-communiquées par le département de l’urbanisme(10). Les entités du canton qui doivent s’acquitter d’une compensation financière la versent spontanément à la direction générale (3)
-dès qu’elle est exigible.
+communiquées par le département de l’aménagement, du logement et de l’énergie(13). Les entités du canton qui doivent s’acquitter d’une compensation financière la versent
+spontanément à la direction générale(3) dès qu’elle est exigible.
 
 Section 2 Mesures de protection (5)
 Art. 35A(5) Protection des ressources naturelles
@@ -399,7 +399,7 @@ Art. 39 Procédure
 3 Les recours contre les décisions de la direction générale (3) n'ont pas d'effet suspensif.
 Art. 40 Collaboration
 1 La direction générale (3) collabore avec les offices fédéraux compétents en la matière et coordonne ses activités avec les autres cantons.
-2 Elle exécute ses tâches conformément aux directives, en particulier, de l'office fédéral de l'agriculture et des stations fédérales de recherches agronomiques.
+2 Elle exécute ses tâches conformément aux directives, en particulier, de l'Office fédéral de l'agriculture et des stations fédérales de recherches agronomiques.
 3 Elle peut déléguer certaines tâches de contrôle et de lutte aux communes, ainsi qu'aux organisations professionnelles reconnues.
 Art. 41 Contrôles
 L'accès aux propriétés privées ou publiques par les contrôleurs munis d'une pièce de légitimation délivrée par l'autorité compétente, doit être facilité.
@@ -468,9 +468,11 @@ b) pour les prêts :
 250 F
 
 3° au-delà de 300 000 et jusqu'à 500 000 F
-4° au-delà de 500 000 F
 
 400 F
+
+4° au-delà de 500 000 F
+
 500 F (7)
 
 2 Lorsque le traitement d'une demande de contributions ou de prêts nécessite des démarches administratives complémentaires, du fait notamment d'indications incomplètes ou
@@ -539,3 +541,5 @@ a. :35/3
 33E, 33F, 37/i, 47/f, 47/g, 47/h;
 n.t. : 1, 3/1, 3/2, 3/3, 3/4, 12/1, 19/a, 19/f, 21/1, chap. V, section 4 du chap. V, 34/1, 35/2;
 a. : 4/3 (d. : 4/4 >> 4/3), 21/2 ( d. : 21/3 >> 21/2)
+13. n.t. : rectification selon 7C/1, B 2 05 (35/5)
+15.02.2014 15.02.2014
