@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "153.270"
 title: "Verordnung über die Information und den Datenschutz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/153.270/versions/2107/show_as_json"
+version: "2014-02-16"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/153.270/versions/6144/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4772"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Information und den Datenschutz (Informations- und Datenschutzverordnung, IDV)
 
-Vom 9. August 2011 (Stand 1. Januar 2012)
+Vom 9. August 2011 (Stand 16. Februar 2014)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -29,17 +29,51 @@ beschliesst:
 
 <sup>1</sup> Der Auftrag zum Bearbeiten von Personendaten durch Organisationseinheiten oder Private, welche dem Gesetz über die Information und den Datenschutz nicht unterstehen, muss schriftlich erteilt werden.
 
+## I. 1a. Datenpools mit Personendaten (§§ 6 Abs. 2 und 9 IDG) \*
+
+###### § 1a \* Datenpools
+
+<sup>1</sup> Ein Datenpool im Sinne dieser Verordnung liegt vor, wenn ein Informationsbestand mit Personendaten
+
+- a) zum Zweck der Aufgabenerfüllung von mindestens zwei öffentlichen Organen oder mindestens einem öffentlichen Organ und einem Dritten erstellt wird und
+- b) Informationen von mindestens zwei öffentlichen Organen oder mindestens einem öffentlichen Organ und mindestens einem Dritten enthält und
+- c) die in ihm enthaltenen Informationen von mehreren öffentlichen Organen und/oder Dritten gemeinsam verwendet werden, wobei die informationenbeziehenden und die informationenliefernden öffentlichen Organe und/oder Dritten nicht identisch sein müssen.
+
+###### § 1b \* Rechtliche Grundlagen
+
+<sup>1</sup> Zugriffe auf den Informationsbestand eines Datenpools setzen das Vorhandensein von rechtlichen Grundlagen nach den Vorgaben von § 9 und § 21 IDG voraus.
+
+<sup>2</sup> Für die Errichtung, den Betrieb und die Organisation eines Datenpools sind rechtliche Grundlagen mindestens auf Verordnungsstufe zu schaffen.
+
+<sup>3</sup> Sie regeln insbesondere
+
+- a) den Zweck des Datenpools,
+- b) den Inhalt des Datenpools,
+- c) das verantwortliche Organ und dessen Aufgaben (§ 6 Abs. 2 IDG),
+- d) die Rechte und Pflichten der informationenliefernden öffentlichen Organe und/oder Dritten,
+- e) die Rechte und Pflichten der informationenbeziehenden öffentlichen Organe und/oder Dritten,
+- f) den Umgang mit nicht mehr benötigten Informationen,
+- g) die Vorgaben für eine Übertragung der Bearbeitung auf Dritte (§ 7 IDG),
+- h) die Auflösung des Datenpools unter Beachtung von § 1c dieser Verordnung.
+
+###### § 1c \* Auflösung
+
+<sup>1</sup> Wird ein Datenpool aufgelöst, sind die darin enthaltenen Informationsbestände den jeweiligen informationenliefernden öffentlichen Organen und/oder Dritten zurückzugeben.
+
+<sup>2</sup> Ist eine Rückgabe nicht möglich, sind die Informationsbestände unter Berücksichtigung der Regelung von § 16 IDG zu vernichten.
+
 ## I. 2. Vorabkontrolle (§ 13 IDG)
 
 ###### § 2 Pflicht zur Vorlage zur Vorabkontrolle
 
-<sup>1</sup> Das Vorhaben der Bearbeitung von Personendaten unterliegt insbesondere dann der Vorabkontrolle durch die oder den Datenschutzbeauftragen:
+<sup>1</sup> Das Vorhaben der Bearbeitung von Personendaten unterliegt insbesondere dann der Vorabkontrolle durch die oder den Datenschutzbeauftragen: \*
 
-- a) wenn sie ein Online-Abrufverfahren vorsieht,
+- a) \* wenn sie ein Abrufverfahren vorsieht,
 - b) wenn sie besondere Personendaten betrifft,
 - c) wenn sie mit dem Einsatz neuer Technologie verbunden ist,
-- d) wenn sie eine grosse Anzahl Personen betrifft, oder
-- e) wenn ein Gesetz oder eine Verordnung es vorsieht.
+- d) \* wenn sie eine grosse Anzahl Personen betrifft,
+- e) \* wenn ein Datenpool im Sinn von § 1a errichtet werden soll, oder
+- f) \* wenn ein Gesetz oder eine Verordnung es vorsieht.
 
 <sup>2</sup> Ein Vorhaben muss nicht zur Vorabkontrolle vorgelegt werden, wenn die oder der Datenschutzbeauftragte bereits in der Projektorganisation des Vorhabens mitwirkt.
 
@@ -116,6 +150,28 @@ beschliesst:
 - b) inwieweit Änderungen gegenüber der vorgängigen Konfiguration möglich sind oder sich aufdrängen.
 
 ## I. 4. Bekanntgabe von Personendaten zur Aufgabenerfüllung (§§ 21–23 IDG)
+
+### I. 4.1. Mittels Abrufverfahren \*
+
+###### § 9a \* Abrufverfahren
+
+<sup>1</sup> Abrufverfahren sind automatisierte Verfahren, die es öffentlichen Organen und/oder Dritten ermöglichen, auf Informationen, die sich im Zuständigkeitsbereich von mindestens einem öffentlichen Organ befinden, online zuzugreifen.
+
+###### § 9b \* Schriftliches Gesuch
+
+<sup>1</sup> Bezieht sich ein Abrufverfahren auf Personendaten, ist dieses mittels schriftlichen Gesuchs beim verantwortlichen Organ im Sinn von § 6 IDG zu beantragen.
+
+<sup>2</sup> Das verantwortliche Organ überprüft das erhaltene Gesuch auf die Vereinbarkeit mit den datenschutzrechtlichen Vorgaben und teilt dem antragstellenden öffentlichen Organ und/oder den anstragstellenden Dritten sein Prüfergebnis schriftlich mit.
+
+<sup>3</sup> Hat das verantwortliche Organ die Personendaten, auf welche sich der beantragte Zugriff bezieht, seinerseits vollständig oder teilweise mittels Abrufverfahren bezogen, ist es nicht befugt, diese ohne Einwilligung des öffentlichen Organs, von dem es die beantragten Personendaten bezogen hat, mittels Abrufverfahren weiterzugeben.
+
+###### § 9c \* Mustervorlagen
+
+<sup>1</sup> Für die Gesuchstellung bzw. die Gesuchgenehmigung im Sinne von § 9b Abs. 1 und 2 sind die kantonalen Mustervorlagen zu verwenden.
+
+<sup>2</sup> In begründeten Fällen kann von dieser Regelung abgewichen werden.
+
+### I. 4.2. Zu nicht personenbezogenen Zwecken und grenzüberschreitend \*
 
 ###### § 10 Bekanntgabe von Personendaten für einen nicht personenbezogenen Zweck (§ 22 IDG)
 
@@ -395,12 +451,40 @@ KB 13.08.2011
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 09.08.2011 | 01.01.2012 | Erlass | Erstfassung | KB 13.08.2011 |
+| 11.02.2014 | 16.02.2014 | Titel I. 1a. | eingefügt | - |
+| 11.02.2014 | 16.02.2014 | § 1a | eingefügt | - |
+| 11.02.2014 | 16.02.2014 | § 1b | eingefügt | - |
+| 11.02.2014 | 16.02.2014 | § 1c | eingefügt | - |
+| 11.02.2014 | 16.02.2014 | § 2 Abs. 1 | geändert | - |
+| 11.02.2014 | 16.02.2014 | § 2 Abs. 1, lit. a) | geändert | - |
+| 11.02.2014 | 16.02.2014 | § 2 Abs. 1, lit. d) | geändert | - |
+| 11.02.2014 | 16.02.2014 | § 2 Abs. 1, lit. e) | geändert | - |
+| 11.02.2014 | 16.02.2014 | § 2 Abs. 1, lit. f) | eingefügt | - |
+| 11.02.2014 | 16.02.2014 | Titel I. 4.1. | eingefügt | - |
+| 11.02.2014 | 16.02.2014 | § 9a | eingefügt | - |
+| 11.02.2014 | 16.02.2014 | § 9b | eingefügt | - |
+| 11.02.2014 | 16.02.2014 | § 9c | eingefügt | - |
+| 11.02.2014 | 16.02.2014 | Titel I. 4.2. | eingefügt | - |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 09.08.2011 | 01.01.2012 | Erstfassung | KB 13.08.2011 |
+| Titel I. 1a. | 11.02.2014 | 16.02.2014 | eingefügt | - |
+| § 1a | 11.02.2014 | 16.02.2014 | eingefügt | - |
+| § 1b | 11.02.2014 | 16.02.2014 | eingefügt | - |
+| § 1c | 11.02.2014 | 16.02.2014 | eingefügt | - |
+| § 2 Abs. 1 | 11.02.2014 | 16.02.2014 | geändert | - |
+| § 2 Abs. 1, lit. a) | 11.02.2014 | 16.02.2014 | geändert | - |
+| § 2 Abs. 1, lit. d) | 11.02.2014 | 16.02.2014 | geändert | - |
+| § 2 Abs. 1, lit. e) | 11.02.2014 | 16.02.2014 | geändert | - |
+| § 2 Abs. 1, lit. f) | 11.02.2014 | 16.02.2014 | eingefügt | - |
+| Titel I. 4.1. | 11.02.2014 | 16.02.2014 | eingefügt | - |
+| § 9a | 11.02.2014 | 16.02.2014 | eingefügt | - |
+| § 9b | 11.02.2014 | 16.02.2014 | eingefügt | - |
+| § 9c | 11.02.2014 | 16.02.2014 | eingefügt | - |
+| Titel I. 4.2. | 11.02.2014 | 16.02.2014 | eingefügt | - |
 
 [^1]: SG 153.260.
 [^2]: Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder -buchstaben.
