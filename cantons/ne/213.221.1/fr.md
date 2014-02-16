@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "213.221.1"
 title: "Arrêté concernant le recouvrement et l'avance des contributions d'entretien"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/62509/fr"
+version: "2014-02-17"
+source: "https://www.lexfind.ch/tolv/62511/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11815"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ concernant le recouvrement et l'avance
 des contributions d'entretien (ARACE)
 
 Etat au
-er
-1 janvier 2014
+17 février 2014
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le recouvrement et l'avance des contributions d'entretien (LRACE),
@@ -198,6 +197,11 @@ défaut.
 Le débiteur est considéré comme durablement insolvable et le recouvrement
 de la créance comme exclu, notamment, lorsque l’arriéré des contributions est
 égal à 24 mensualités.
+5
+
+Pour une durée de huit mois à compter du 1er février 2014, le renouvellement
+des avances interviendra sans examen de l'UER, du RDU et de la fortune du
+requérant
 Limites
 
 Art. 9 L'office n'accorde des avances que dans la mesure où le requérant et
@@ -256,18 +260,25 @@ dans la Feuille officielle et inséré au Recueil de la législation neuchâtelo
 
 8)
 
-Teneur selon A du 8 mars 1999 (FO 1999 N° 20)
+Teneur selon A du 8 mars 1999 (FO 1999 N° 20) et A temporaire du 17 février 2014 (FO
+2014 N° 8) avec effet immédiat.
+9)
 Teneur selon A du 28 novembre 2007 (FO 2007 N° 91)
 10)
 Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
 11)
 o
 FO 1996 N 95
+
+3
+
+213.221.1
+
 12)
+
+4
+
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
 er
 (FO 2013 N° 31), avec effet au 1 août 2013.
-9)
-
-3
