@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "521.10"
 title: "Règlement d'exécution de la loi d'application de la législation fédérale sur la protection de la population et sur la protection civile"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/54026/fr"
+version: "2014-02-17"
+source: "https://www.lexfind.ch/tolv/54028/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10159"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ de la loi d'application de la législation fédérale sur la
 protection de la population et sur la protection civile
 
 Etat au
-er
-1 août 2013
+17 février 2014
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi d'application de la législation fédérale sur la protection de la population
@@ -50,18 +49,10 @@ expressément réservées à une autre autorité.
 CHAPITRE 2
 Système coordonné de protection de la population
 Section 1: Dispositions générales
-Nom
+Art. 3 à Art. 63)
 
-Art. 3 L'organe de conduite cantonal est l'institution chargée de l'intervention
-et de la conduite en cas de catastrophe et dans des situations d'urgence
-pouvant aller jusqu'à l'état de nécessité (ci-après: ORCAN).
-
-Définitions
-a) catastrophe
-
-Art. 4 Est réputé catastrophe tout événement imprévu et subit qui cause ou
-peut causer des dommages et des pertes dont les effets ne peuvent être
-maîtrisés par les moyens usuels à disposition.
+Section 2: Organes
+Art. 7 à Art. 174)
 
 o
 
@@ -73,288 +64,19 @@ Dans tout le texte, la désignation du département a été adaptée en applicat
 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
 er
 26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
-
-1
-
-521.10
-b) situations
-extraordinaires
-
-Art. 5 On entend par situation extraordinaire une situation qui découle d'une
-menace ou d'une action illicite mettant en danger la souveraineté, les
-institutions démocratiques ou la survie de tout ou partie de la population.
-
-c) état de
-nécessité
-
-Art. 6 Il y a état de nécessité lorsqu'en raison des circonstances
-extraordinaires la mission des autorités constituées et le fonctionnement de
-l'administration ne peuvent plus être assurés que par des mesures d'urgence.
-
-Section 2: Organes
-Structures
-
-Art. 7 Les structures suivantes sont mises en place:
-a) pour les cas de catastrophe:
-– un bureau permanent de catastrophe (BPC);
-– un état-major de catastrophe (EMC);
-b) pour les situations extraordinaires:
-– un état-major civil de conduite (EMCD).
-
-Bureau permanent Art. 83) Le BPC est composé comme suit:
-de catastrophe
-a) composition
-– un ou une président-e, en la personne du-de la chef-fe de service;
-
-– le ou la commandant-e de la police cantonale et l'un-e des membres de son
-état-major;
-– un ou une responsable de l'information et de la communication;
-– l'adjoint ou l'adjointe du-de la chef-fe du service de la sécurité civile et
-militaire en charge de la protection civile et du feu;
-– un ou une commandant-e de police locale d'une ville;
-– un ou une commandant-e de SIS;
-– le ou la chef-fe du service de la santé publique ou l'un-e de ses adjoint-e-s;
-– l'ingénieur-e cantonal-e;
-– le ou la chef-fe du service de la consommation;
-– le ou la chef-fe du service de l'énergie et de l'environnement;
-– un ou une représentant-e du service informatique de l'Entité neuchâteloise;
-– un ou une représentant-e de l'approvisionnement en énergie;
-– d'autres expert-e-s, en fonction des problèmes particuliers à étudier, sur
-proposition du ou de la président-e du BPC.
-b) compétences
-
-Art. 9 1Le BPC est l'organe permanent en matière de catastrophe, chargé de
-la planification, de l'instruction et de la coordination.
-2
-
-Il établit notamment:
-
-– les plans généraux d'intervention et de secours en cas de catastrophe;
-– les documents concernant l'engagement des services, du matériel et des
-véhicules spécialisés;
 3)
-
-2
-
-Teneur selon A du 10 décembre 2007 (FO 2007 N° 94) et A du 22 février 2010 (FO 2010
-N° 8)
-
-521.10
-– les cahiers des charges.
-3
-
-Il fonctionne comme commission consultative du service, qui lui soumet les
-mesures préconisées dans le domaine de la protection de la population.
-Etat-major de
-catastrophe
-a) composition
-
-Art. 10 1L'EMC est constitué, en cas de besoin, par le ou la commandant-e
-de la police cantonale après consultation du ou de la président-e du BPC, si
-les circonstances le permettent.
-2
-
-Il est composé des membres du BPC concernés par la catastrophe et, selon
-la nature de l'événement, il peut s'adjoindre d'autres spécialistes.
-3
-
-Le ou la commandant-e de la police cantonale assume la fonction de chef-fe
-de l'EMC, c'est-à-dire le ou la chef-fe des opérations.
-b) compétences
-
-Art. 11 1Dès le déclenchement de tout ou partie du plan ORCAN, l'EMC
-dirige les opérations et prend toutes dispositions utiles en vue d'assurer
-l'efficacité des secours.
-2
-
-Il engage tous les moyens qu'impose la situation.
-
-3
-
-Il organise la collaboration dans l'engagement, l'information et la logistique.
-
-4
-
-Il établit le contact avec les Conseils communaux concernés.
-
-5
-
-S'il doit faire appel à des services de la Confédération ou d'autres cantons,
-voire d'un pays voisin, il en informe sans délai le Conseil d'Etat, à travers le ou
-la chef-fe du département.
-Service
-Compétences
-
-Art. 12 1Le service planifie et organise l'information et l'instruction du Conseil
-d'Etat, du BPC et de l'EMCD.
-2
-
-Il assume la responsabilité des préparatifs pour toutes les situations
-extraordinaires définies aux articles 5 et 6 ci-devant.
-Etat-major civil de
-conduite
-a) composition
-
-Art. 13 1L'EMCD est composé des membres du BPC, ainsi que des cadres et
-du personnel de l'administration cantonale nécessaires à l'exécution des
-tâches mentionnées à l'article 14 du présent règlement, en particulier:
-a) le ou la chancelier-ère et les secrétaires généraux-ales pour les cas où le
-gouvernement est dans l'impossibilité d'exercer sa mission;
-b) le ou la chef-fe du service de l'approvisionnement économique du pays;
-c) le ou la médecin cantonal-e.
-2
-
-Sur proposition du ou de la chef-fe de l'EMCD, d'autres personnes en dehors
-de l'administration cantonale peuvent être membres de l'EMCD.
-3
-
-Le ou la chef-fe de service assume la fonction de chef de l'EMCD.
-
-4
-
-Le secrétariat est assumé par le service.
-
-b) compétences
-
-Art. 14 Les tâches de l'EMCD sont notamment les suivantes:
-1. En temps normal:
-participer aux exercices et cours en matière de protection de la
-population;
-2. En situation extraordinaire et de nécessité:
-
-3
-
-521.10
-a) garantir le maintien de l'activité gouvernementale et administrative;
-b) assurer l'information des autorités communales et de la population;
-c) maintenir l'ordre et la tranquillité sur le territoire cantonal;
-d) assurer l'exécution des mesures de protection civile;
-e) accueillir et assister les réfugiés;
-f) maintenir le service de la santé publique en état de fonctionnement;
-g) assurer l'approvisionnement de la population en biens vitaux;
-h) maintenir en état les voies de communication, ainsi que les installations
-des services publics;
-i) assurer la protection des biens culturels;
-j) assurer l'exécution d'autres tâches déléguées au canton par la
-Confédération;
-k) assurer la liaison entre l'autorité civile et le commandement militaire,
-lorsque celui-ci est en service.
-Nominations et
-obligations
-
-Art. 15
+Abrogés par A du 17 février 2014 (RSN 521.16; FO 2014 N° 8) avec effet immédiat
+4)
+Abrogés par A du 17 février 2014 (RSN 521.16; FO 2014 N° 8) avec effet immédiat
 
 1
 
-Les membres du BPC sont nommés par le Conseil d'Etat.
-
-2
-
-La participation au BPC et à l'EMCD est un devoir de fonction pour les
-membres de l'administration cantonale.
-Communes
-
-Art. 16
-
-1
-
-Les communes collaborent avec ORCAN.
-
-2
-
-Elles peuvent être requises par le ou la chef-fe des opérations pour exécuter
-des mesures particulières imposées par une situation de catastrophe,
-lorsqu'une partie importante de la population est concernée.
-Collaboration
-externe
-
-Art. 17 1Outre tous les services cantonaux, les services communaux ou
-entreprises suivants sont appelés à collaborer à ORCAN:
-– les polices locales;
-– les centres de secours intercommunaux (CS) et les centres de renfort
-chimique (CRC);
-– les corps de sapeurs-pompiers locaux;
-– les organisations de protection civile;
-– les services industriels communaux;
-– les entreprises de fourniture d'énergie.
-2
-
-Selon les besoins, le ou la chef-fe de l'EMC ou le ou la chef-fe de l'EMCD
-peut faire appel à d'autres services publics ou privés.
-
+521.10
 Section 3: Interventions
-Déclenchement
-d'ORCAN
-a) catastrophes
-
-Art. 18 1Les CS s'engagent en premier lieu sous les ordres de leur
-commandant-e respectif-ve.
-2
-
-S'il apparaît qu'un événement a pris ou peut prendre les proportions d'une
-catastrophe au sens de l'article 4 ci-devant, le ou la responsable du centre
-engagé doit alerter immédiatement l'officier de service de la police cantonale.
-
-4
-
-521.10
-3
-
-Ils requièrent ensemble le déclenchement de tout ou partie d'ORCAN.
-
-4
-
-L'officier de service de la police cantonale alarme immédiatement le ou la
-chef-fe des opérations qui contacte le ou la chef-fe du département, à défaut,
-un autre membre du gouvernement, pour information.
-b) situations
-extraordinaires
-
-Art. 19 Le ou la chef-fe du département décide de la mise sur pied de
-l'EMCD.
+Art. 18 et Art. 195)
 
 Section 4: Frais
-I. Catastrophes
-a) matériel et
-instruction
-
-Art. 20 1Les frais consécutifs à l'achat du matériel propre à ORCAN, son
-entreposage et son entretien, de même que les frais occasionnés par la
-planification, l'instruction et les exercices, sont supportés par l'Etat.
-2
-
-L'article 10 de l'arrêté concernant l'organisation et l'intervention des centres de
-secours intercommunaux et des centres de renfort chimique, du 11 avril
-20014), est réservé.
-b) interventions
-
-Art. 21 1Les frais occasionnés par chaque intervention ORCAN sont répartis
-entre le canton et les communes par décision du Conseil d'Etat, après
-consultation des communes intéressées.
-2
-
-Est réservé le droit de recours de l'Etat contre les tiers civilement
-responsables de la catastrophe.
-3
-
-L'article 34 de la loi sur la police du feu, du 7 février 19965), est réservé pour
-les sinistres visés par cette loi.
-II. Situations
-extraordinaires
-a) fonctionnement
-
-Art. 22 1Les dépenses de coordination des préparatifs à la protection de la
-population émargent au budget du service.
-2
-
-Les services de l'administration cantonale et les communes supportent les
-frais occasionnés par leur collaboration.
-b) en cas de mise
-sur pied de
-l'EMCD
-
-Art. 23 Les dépenses résultant de la mise sur pied de l'EMCD sont à la
-charge de l'Etat.
+Art. 20 à Art. 236)
 
 CHAPITRE 3
 Protection civile
@@ -370,24 +92,15 @@ secours, à savoir:
 –
 –
 –
+–
 
 OPC Littoral centre;
 OPC Entre-deux-Lacs;
 OPC Littoral ouest;
 OPC Val-de-Travers;
 OPC Val-de-Ruz;
+OPC Montagnes neuchâteloises.
 
-4)
-
-RSN 174.210
-RSN 861.10
-
-5)
-
-5
-
-521.10
-– OPC Montagnes neuchâteloises.
 Domaines
 d'activité
 
@@ -437,6 +150,15 @@ de catastrophe.
 
 Elles encadrent les sans-abri et les personnes en quête de protection et
 assument les engagements nécessaires au profit de la communauté.
+5)
+6)
+
+2
+
+Abrogés par A du 17 février 2014 (RSN 521.16; FO 2014 N° 8) avec effet immédiat
+Abrogés par A du 17 février 2014 (RSN 521.16; FO 2014 N° 8) avec effet immédiat
+
+521.10
 3
 
 S'il y a lieu elles procèdent aux travaux de remise en état.
@@ -472,10 +194,6 @@ Les commissions de gestion ou les comités directeurs appliquent les
 prescriptions édictées par la Confédération et le canton, en particulier:
 a) ils représentent et administrent l'OPC;
 b) ils établissent les modalités de mise sur pied de l'OPC;
-
-6
-
-521.10
 c) ils proposent à la commune siège de l'OPC, la nomination du ou de la
 commandant-e ainsi que du personnel professionnel nécessaire;
 d) ils établissent et gèrent le budget de l'OPC;
@@ -511,6 +229,10 @@ demandée.
 
 Les demandes de libération doivent parvenir au service au moins trois mois
 avant la fin de l'engagement.
+
+3
+
+521.10
 Incorporation
 
 Art. 34 1Après le cours de base, les personnes astreintes sont incorporées
@@ -548,10 +270,6 @@ OPC de catégorie 6 ainsi qu'aux commandant-e-s des OPC de catégorie 1 à 5.
 Le grade de premier-lieutenant est attribué aux suppléant-e-s des
 commandant-e-s des OPC de catégorie 1 à 5 ainsi qu'aux chef-fe-s
 coordination d'assistance et chef-fe-s coordination d'appui.
-
-7
-
-521.10
 4
 
 Le grade de sergent est attribué aux caporaux lorsqu'ils-elles sont nommé-e-s
@@ -602,7 +320,9 @@ réserve et la libération anticipée.
 Elles définissent la répartition des tâches en relation avec le système de
 gestion électronique des données exploité par le canton et mis à disposition
 des OPC.
+4
 
+521.10
 Section 3: Convocation en cas de catastrophe ou d'urgence et autres
 interventions
 Compétences
@@ -632,13 +352,9 @@ travaux de remise
 en état
 a) convocation
 
-8
-
 Art. 43 1Les membres des OPC sont convoqués par le canton pour des
 interventions s'étendant sur le plan cantonal et par l'OPC pour des
 interventions se déployant sur le plan régional ou communal.
-
-521.10
 2
 
 Les convocations pour les interventions au profit de la collectivité doivent
@@ -686,6 +402,9 @@ d'autres cantons pour dispenser l'instruction nécessaire.
 
 Les OPC sont responsables des cours de répétition.
 
+5
+
+521.10
 Jours de service
 a) instruction de
 base
@@ -720,10 +439,6 @@ deux cas, le cours est considéré comme pleinement accompli.
 
 Lorsque le cours de perfectionnement est divisé en jours isolés, il compte 14
 jours qui doivent s'accomplir en une période maximale de 4 ans.
-
-9
-
-521.10
 e) cours de
 répétition
 
@@ -774,6 +489,9 @@ Confédération.
 Le service est chargé de coordonner et de centraliser l'acquisition du matériel
 des OPC, d'en optimiser la gestion et l'utilisation.
 
+6
+
+521.10
 Section 6: Ouvrages de protection
 Construction
 d'abris
@@ -803,10 +521,6 @@ Il en va de même de toute mesure prescrite qui n'est pas respectée.
 
 Si le délai n'est pas observé, le département fait exécuter, aux frais du
 propriétaire, la mesure ordonnée.
-
-10
-
-521.10
 Restitution des
 subventions en
 cas de
@@ -819,7 +533,7 @@ selon les mêmes critères retenus par la Confédération.
 Section 7: Contribution de remplacement
 Principe
 
-Art. 596) 1Le montant de la contribution de remplacement est de 800 francs
+Art. 597) 1Le montant de la contribution de remplacement est de 800 francs
 par place protégée.
 2La
 
@@ -829,14 +543,14 @@ Obligations du
 canton et des
 communes
 
-Art. 607) 1Le canton est tenu de gérer un compte exclusivement libellé et
+Art. 608) 1Le canton est tenu de gérer un compte exclusivement libellé et
 réservé à l'encaissement des contributions de remplacement.
 2Les
 
 communes doivent obtenir l'autorisation du service avant d'utiliser les
 contributions de remplacement encaissées jusqu'au 31 décembre 2011 selon
 l'article 33 de la loi cantonale.
-Utilisation spéciale Art. 618)
+Utilisation spéciale Art. 619)
 
 Lorsque les exigences mentionnées à l'article 33 de la loi cantonale
 sont satisfaites, le service est compétent pour autoriser les communes à
@@ -850,6 +564,22 @@ Exécution par
 Art. 62 Si la construction ultérieure d'un abri initialement prévu ou si son
 adaptation aux prescriptions entraîne des dépenses disproportionnées pour le
 propriétaire, le département peut l'astreindre à verser une contribution de
+
+7)
+8)
+9)
+
+er
+
+Teneur selon A du 21 décembre 2011 (FO 2011 N° 51) avec effet au 1 janvier 2012
+er
+Teneur selon A du 21 décembre 2011 (FO 2011 N° 51) avec effet au 1 janvier 2012
+er
+Teneur selon A du 21 décembre 2011 (FO 2011 N° 51) avec effet au 1 janvier 2012
+
+7
+
+521.10
 remplacement pour chaque place protégée obligatoire faisant défaut ou qui
 n'est pas conforme aux prescriptions.
 
@@ -865,7 +595,7 @@ temps que la demande de sanction préalable ou définitive.
 Le Conseil communal transmet le dossier au service de l'aménagement du
 territoire ainsi que son préavis, dans les délais et selon la procédure définie
 par le règlement d'exécution de la loi sur les constructions, du 16 octobre
-19969).
+199610).
 3
 
 Le service de l'aménagement du territoire se charge de mettre le dossier en
@@ -875,24 +605,6 @@ circulation auprès du service de la sécurité civile et militaire.
 Le service examine si les plans d'abris sont conformes aux exigences
 requises et préavise le dossier à l'intention du service de l'aménagement du
 territoire.
-
-6)
-7)
-8)
-9)
-
-er
-
-Teneur selon A du 21 décembre 2011 (FO 2011 N° 51) avec effet au 1 janvier 2012
-er
-Teneur selon A du 21 décembre 2011 (FO 2011 N° 51) avec effet au 1 janvier 2012
-er
-Teneur selon A du 21 décembre 2011 (FO 2011 N° 51) avec effet au 1 janvier 2012
-RSN 720.1
-
-11
-
-521.10
 Dispense de
 construction
 d'abris et
@@ -921,7 +633,7 @@ Communes
 autonomes
 
 Art. 65 Pour les communes qui disposent de moyens de contrôle suffisants
-au sens de la loi cantonale sur les constructions, du 25 mars 199610), leur
+au sens de la loi cantonale sur les constructions, du 25 mars 199611), leur
 service d'urbanisme agit en lieu et place du service de l'aménagement du
 territoire.
 
@@ -929,7 +641,7 @@ Emoluments
 
 Art. 66 1Le service fixe les émoluments dus dans le cas prévu à l'article 64 du
 présent règlement, conformément à l'article 3 de l'arrêté d'exécution de la loi
-concernant les émoluments, du 7 janvier 192111).
+concernant les émoluments, du 7 janvier 192112).
 2
 
 Les contrôles subséquents de conformité des abris privés sont aussi sujets à
@@ -941,6 +653,17 @@ Art. 67 Aucun permis de construire ne peut être délivré en vertu de la loi
 cantonale sur les constructions, du 25 mars 1996, avant que la procédure fixée
 aux articles 63 et 64 du présent règlement ait été respectée.
 
+10)
+
+RSN 720.1
+RSN 720.0
+12)
+RSN 152.150.10
+11)
+
+8
+
+521.10
 Section 9: Dispositions financières
 Clé de répartition
 
@@ -968,15 +691,6 @@ Le solde restant en fin d'année est versé sur un compte de réserve destiné �
 absorber les fluctuations financières annuelles générées par les frais
 d'investissement.
 
-10)
-11)
-
-12
-
-RSN 720.0
-RSN 152.150.10
-
-521.10
 Section 10: Fonctions professionnelles
 Principe
 
@@ -1018,14 +732,21 @@ abrogées
 
 Art. 77 Sont abrogés dès l'entrée en vigueur du présent arrêté:
 a) l'arrêté d'application de la loi d'exécution de la législation fédérale sur la
-protection civile, du 22 janvier 199712);
+protection civile, du 22 janvier 199713);
+
+13)
+
+FO 1997 N° 8
+
+9
+
+521.10
 b) l'arrêté concernant le regroupement des communes et les formations
 d'intervention de la protection civile en cas d'urgence, du 14 décembre
-199813);
+199814);
 c) l'arrêté relatif à la création d'une organisation d'intervention et de conduite
 en cas de catastrophe et dans des situations extraordinaires, du 30
-novembre 199814).
-
+novembre 199815).
 Entrée en vigueur
 et publication
 
@@ -1036,15 +757,13 @@ entre en vigueur le 1er juin 2005.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-12)
-
-FO 1997 N° 8
-FO 1998 N° 97
 14)
-FO 1998 N° 93
-13)
+15)
 
-13
+10
+
+FO 1998 N° 97
+FO 1998 N° 93
 
 521.10
 REGLEMENT D'EXECUTION DE LA LOI D'APPLICATION
@@ -1067,14 +786,17 @@ population
 Section 1
 
 Dispositions générales
-Nom ..................................................................
+Abrogé ..............................................................
 Définitions
-a) catastrophe ..................................................
-b) situations extraordinaires .............................
-c) état de nécessité ..........................................
+a) abrogée ........................................................
+b) abrogée ........................................................
+c) abrogée ........................................................
 
 Section 2
 
+4
+5
+6
 7
 8
 9
@@ -1087,16 +809,47 @@ Section 2
 16
 17
 
+Interventions
+Déclenchement d'ORCAN
+a) abrogée ........................................................
+b) abrogée ........................................................
+
+Section 4
+
+3
+
+Organes
+Abrogé ..............................................................
+Bureau permanent de catastrophe
+a) abrogée ........................................................
+b) abrogée ........................................................
+Etat-major de catastrophe
+a) abrogée ........................................................
+b) abrogée ........................................................
+Service
+Abrogé ..............................................................
+Etat-major civil de conduite
+a) abrogée ........................................................
+b) abrogée ........................................................
+Abrogé ..............................................................
+Abrogé ..............................................................
+Abrogé ..............................................................
+
+Section 3
+
+1
+2
+
 18
 19
 
 Frais
 I. Catastrophes
-a) matériel et instruction ..............................
-b) interventions ............................................
+a) abrogée ...................................................
+b) abrogée ...................................................
 II. Situations extraordinaires
-a) fonctionnement ........................................
-b) en cas de mise sur pied de l'EMCD .........
+a) abrogée ...................................................
+b) abrogée ...................................................
 
 CHAPITRE 3
 
@@ -1108,43 +861,6 @@ Organisation de protection civile (OPC)
 Divisions territoriales .........................................
 Domaines d'activité ...........................................
 
-14
-
-4
-5
-6
-
-Interventions
-Déclenchement d'ORCAN
-a) catastrophes ................................................
-b) situations extraordinaires .............................
-
-Section 4
-
-3
-
-Organes
-Structures .........................................................
-Bureau permanent de catastrophe
-a) composition ..................................................
-b) compétences ................................................
-Etat-major de catastrophe
-a) composition ..................................................
-b) compétences ................................................
-Service
-Compétences ...................................................
-Etat-major civil de conduite
-a) composition ..................................................
-b) compétences ................................................
-Nominations et obligations ................................
-Communes .......................................................
-Collaboration externe ........................................
-
-Section 3
-
-1
-2
-
 20
 21
 22
@@ -1152,6 +868,7 @@ Section 3
 
 24
 25
+11
 
 521.10
 Missions
@@ -1164,12 +881,6 @@ b) service .........................................................
 c) commissions de gestion ou comités directeurs
 .....................................................................
 Section 2
-
-35
-36
-37
-38
-39
 
 40
 41
@@ -1187,6 +898,21 @@ Section 2
 52
 53
 54
+55
+
+Ouvrages de protection
+Construction d'abris ..........................................
+Exécution en cas de carence ............................
+Restitution des subventions en cas de
+désaffectation ...................................................
+
+12
+
+35
+36
+37
+38
+39
 
 Matériel
 Gestion du matériel ..........................................
@@ -1248,19 +974,9 @@ Section 3
 27
 28
 
-55
-
-Ouvrages de protection
-Construction d'abris ..........................................
-Exécution en cas de carence ............................
-Restitution des subventions en cas de
-désaffectation ...................................................
-
 56
 57
 58
-
-15
 
 521.10
 Section 7
@@ -1283,26 +999,14 @@ Permis de construire .........................................
 
 Section 9
 
-68
-69
-70
-71
-72
-73
-74
-75
-76
-
-Dispositions finales
-Dispositions abrogées ......................................
-Entrée en vigueur et publication .......................
-
-16
-
 64
 65
 66
 67
+68
+69
+70
+71
 
 Fonctions professionnelles
 Principe ............................................................
@@ -1328,5 +1032,17 @@ Section 10
 61
 62
 
+72
+73
+74
+75
+76
+
+Dispositions finales
+Dispositions abrogées ......................................
+Entrée en vigueur et publication .......................
+
 77
 78
+
+13
