@@ -4,8 +4,8 @@ sr: "0.814.291.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031"
 title: "Protocollo del 1992 del 27 novembre 1992 che modifica la Convenzione internazionale del 1969 sulla responsabilità civile per i danni derivanti da inquinamento da idrocarburi (con allegato)"
 lang: "it"
-version: "2011-04-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031/20110408/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1031_1031_1031-20110408-it-pdf-a.pdf"
+version: "2014-02-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031/20140218/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1031_1031_1031-20140218-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale l’11 dicembre 19952
 Ratificato dalla Svizzera con strumento depositato il 4 luglio 1996
 Entrato in vigore per la Svizzera il 4 luglio 1997
 
-(Stato 8 aprile 2011)
+(Stato 18 febbraio 2014)
 
 Le Parti del presente Protocollo,
 avendo esaminato la Convenzione internazionale del 19693 sulla responsabilità
@@ -114,7 +114,7 @@ Convenzione.
 
 Le mod. possono essere consultate alla RU 1998 1031.
 
-Inquinamento da idrocarburi. Responsabilità civile.
+Responsabilità civile per i danni derivanti da inquinamento da idrocarburi.
 Prot. del 1992
 
 0.814.291.2
@@ -215,7 +215,7 @@ parte del Comitato giuridico, che essi non l’accettano, nel quale caso l’eme
 
 4
 
-Inquinamento da idrocarburi. Responsabilità civile.
+Responsabilità civile per i danni derivanti da inquinamento da idrocarburi.
 Prot. del 1992
 
 0.814.291.2
@@ -310,13 +310,12 @@ Fatto a Londra, il 27 novembre 1992.
 
 RS 0.120
 
-0.814.291.2
-
-Inquinamento da idrocarburi. Responsabilità civile.
+Responsabilità civile per i danni derivanti da inquinamento da idrocarburi.
 Prot. del 1992
 
-Campo d’applicazione del Protocollo e della Convenzione
-l’8 aprile 20119
+0.814.291.2
+
+Campo d’applicazione il 18 febbraio 20149
 Stati partecipanti
 
 Ratifica
@@ -335,6 +334,7 @@ Bahrein
 Barbados
 Belgio
 Belize
+Benin
 Brasile
 Brunei
 Bulgaria
@@ -350,6 +350,7 @@ Colombia
 Comore
 Congo (Brazzaville)
 Corea (Sud)*
+Costa d’Avorio
 Croazia
 Danimarca
 Dominica
@@ -358,7 +359,6 @@ Ecuador
 Egitto
 El Salvador
 Emirati Arabi Uniti
-Estonia
 
 30 giugno
 11 giugno
@@ -373,6 +373,7 @@ Estonia
 7 luglio
 6 ottobre
 27 novembre
+5 febbraio
 18 gennaio
 3 gennaio
 28 novembre
@@ -388,6 +389,7 @@ Estonia
 15 gennaio
 7 agosto
 7 marzo
+8 luglio
 12 gennaio
 30 maggio
 31 agosto
@@ -396,7 +398,6 @@ Estonia
 21 aprile
 2 gennaio
 19 novembre
-8 agosto
 
 9
 
@@ -415,6 +416,7 @@ Entrata in vigore
 1998 A
 1998 A
 1998 A
+2010 A
 2008
 2002 A
 2003 A
@@ -430,6 +432,7 @@ Entrata in vigore
 2000 A
 2002 A
 1997 A
+2013 A
 1998 A
 1995
 2001 A
@@ -438,7 +441,6 @@ Entrata in vigore
 1995 A
 2002 A
 1997 A
-2004 A
 
 30 giugno
 11 giugno
@@ -453,6 +455,7 @@ Entrata in vigore
 7 luglio
 6 ottobre
 27 novembre
+5 febbraio
 17 aprile
 3 gennaio
 28 novembre
@@ -468,6 +471,7 @@ Entrata in vigore
 15 gennaio
 7 agosto
 16 maggio
+8 luglio
 12 gennaio
 30 maggio
 31 agosto
@@ -476,7 +480,6 @@ Entrata in vigore
 30 maggio
 2 gennaio
 19 novembre
-8 agosto
 
 2006
 1999
@@ -506,6 +509,7 @@ Entrata in vigore
 2001
 2003
 1998
+2014
 1999
 1996
 2002
@@ -514,11 +518,10 @@ Entrata in vigore
 1996
 2003
 1998
-2005
 
-RU 1998 1043, 2005 1673 5011, 2008 27 753 e 2011 1607.
+RU 1998 1031, 2005 1673 5011, 2008 27 753, 2011 1607 e 2014 555.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 7
 
@@ -531,6 +534,7 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Estonia
 Figi
 Filippine
 Finlandia
@@ -567,16 +571,16 @@ Malaysia
 Maldive
 Malta
 Marocco
+Mauritania
 Maurizio**
 Messico
 Moldova
 Monaco
 Mongolia
+Montenegro
 Mozambico
-Namibia
-Nigeria
-Norvegia
 
+8 agosto
 30 novembre
 7 luglio
 24 novembre
@@ -613,20 +617,20 @@ Norvegia
 20 maggio
 6 gennaio
 22 agosto
+4 maggio
 6 dicembre
 13 maggio
 11 ottobre
 8 novembre
 8 agosto
+29 novembre
 26 aprile
-18 dicembre
-24 maggio
-3 aprile
 
 8
 
 Entrata in vigore
 
+2004 A
 1999 A
 1997 A
 1995
@@ -663,16 +667,16 @@ Entrata in vigore
 2005 A
 2000 A
 2000
+2012 A
 1999 A
 1994 A
 2005 A
 1996
 2008 A
+2011 A
 2002 A
-2002 A
-2002 A
-1995
 
+8 agosto
 30 novembre
 7 luglio
 24 novembre
@@ -709,16 +713,16 @@ Entrata in vigore
 20 maggio
 6 gennaio
 22 agosto
+4 maggio
 6 dicembre
 30 maggio
 11 ottobre
 8 novembre
 8 agosto
+29 novembre
 26 aprile
-18 dicembre
-24 maggio
-30 maggio
 
+2005
 2000
 1998
 1996
@@ -755,19 +759,16 @@ Entrata in vigore
 2006
 2001
 2001
+2012
 2000
 1996
 2006
 1997
 2009
+2012
 2003
-2003
-2003
-1996
 
-0.814.291.2
-
-Inquinamento da idrocarburi. Responsabilità civile.
+Responsabilità civile per i danni derivanti da inquinamento da idrocarburi.
 Prot. del 1992
 
 Stati partecipanti
@@ -775,6 +776,14 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Namibia
+18 dicembre
+Nigeria
+24 maggio
+Niue
+27 giugno
+Norvegia
+3 aprile
 Nuova Zelanda*
 25 giugno
 Oman
@@ -783,6 +792,8 @@ Paesi Bassi
 15 novembre
 Pakistan
 2 marzo
+Palau
+29 settembre
 Panama
 18 marzo
 Papua Nuova Guinea
@@ -822,8 +833,8 @@ Jersey
 29 settembre
 Montserrat
 29 settembre
-Sant’Elena e dipendenze (Ascension e Tristan da Cunha)
-15 maggio
+Sant’Elena e dipendenze
+(Ascension e Tristan da Cunha) 15 maggio
 Terra antartica britannica
 20 febbraio
 Territorio britannico dell’Oceano
@@ -846,23 +857,20 @@ Salomone, Isole
 30 giugno
 Samoa
 1° febbraio
-Seicelle
-23 luglio
-Sierra Leone
-4 giugno
-Singapore
-18 settembre
-Siria
-22 febbraio
-Slovenia
-19 luglio
+
+0.814.291.2
 
 Entrata in vigore
 
+2002 A
+2002 A
+2012 A
+1995
 1998 A
 1994 A
 1996 A
 2005
+2011 A
 1999 A
 2001 A
 2005 A
@@ -874,10 +882,15 @@ Entrata in vigore
 1998
 1998
 
+18 dicembre
+24 maggio
+27 giugno
+30 maggio
 25 giugno
 30 maggio
 15 novembre
 2 marzo
+29 settembre
 18 marzo
 23 gennaio
 1° settembre
@@ -889,10 +902,15 @@ Entrata in vigore
 20 febbraio
 20 febbraio
 
+2003
+2003
+2013
+1996
 1999
 1996
 1997
 2006
+2012
 2000
 2002
 2006
@@ -957,11 +975,6 @@ Entrata in vigore
 2001 A
 2004 A
 2002 A
-1999 A
-2001 A
-1997 A
-2005 A
-2000 A
 
 20 febbraio
 27 novembre
@@ -971,11 +984,6 @@ Entrata in vigore
 9 ottobre
 30 giugno
 1° febbraio
-23 luglio
-4 giugno
-18 settembre
-22 febbraio
-19 luglio
 
 1998
 2001
@@ -985,11 +993,6 @@ Entrata in vigore
 2002
 2005
 2003
-2000
-2002
-1998
-2006
-2001
 9
 
 0.814.291.2
@@ -1001,16 +1004,26 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Seicelle
+Senegal
+Serbia
+Sierra Leone
+Singapore
+Siria
+Slovacchia
+Slovenia
 Spagna
 Sri Lanka
 Sudafrica
 Svezia
 Svizzera
 Tanzania
+Togo
 Tonga
 Trinidad e Tobago
 Tunisia
 Turchia* **
+Turkmenistan
 Tuvalu
 Ucraina
 Ungheria
@@ -1020,16 +1033,26 @@ Venezuela
 Vietnam
 Yemen
 
+23 luglio
+2 agosto
+25 maggio
+4 giugno
+18 settembre
+22 febbraio
+8 luglio
+19 luglio
 6 luglio
 22 gennaio
 1° ottobre
 25 maggio
 4 luglio
 19 novembre
+23 aprile
 10 dicembre
 6 marzo
 29 gennaio
 17 agosto
+21 settembre
 30 giugno
 29 novembre
 30 marzo
@@ -1044,16 +1067,26 @@ Yemen
 
 Entrata in vigore
 
+1999 A
+2011
+2011 A
+2001 A
+1997 A
+2005 A
+2013 A
+2000 A
 1995 A
 1999 A
 2004 A
 1995
 1996 A
 2002 A
+2012 A
 1999 A
 2000 A
 1997 A
 2001 A
+2009 A
 2004 A
 2007 A
 2007 A
@@ -1063,16 +1096,26 @@ Entrata in vigore
 2003 A
 2006 A
 
+23 luglio
+2 agosto
+25 dicembre
+4 giugno
+18 settembre
+22 febbraio
+8 luglio
+19 luglio
 6 luglio
 22 gennaio
 1° ottobre
 30 maggio
 4 luglio
 19 novembre
+23 aprile
 10 dicembre
 6 marzo
 29 gennaio
 17 agosto
+21 settembre
 30 giugno
 29 novembre
 30 marzo
@@ -1082,16 +1125,26 @@ Entrata in vigore
 17 giugno
 20 settembre
 
+2000
+2012
+2012
+2002
+1998
+2006
+2014
+2001
 1996
 2000
 2005
 1996
 1997
 2003
+2013
 2000
 2001
 1998
 2002
+2010
 2005
 2008
 2008

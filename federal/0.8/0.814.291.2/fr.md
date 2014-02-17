@@ -4,8 +4,8 @@ sr: "0.814.291.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031"
 title: "Protocole de 1992 du 27 novembre 1992 modifiant la Convention internationale de 1969 sur la responsabilité civile pour les dommages dus à la pollution par les hydrocarbures (avec annexe)"
 lang: "fr"
-version: "2011-04-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031/20110408/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1031_1031_1031-20110408-fr-pdf-a.pdf"
+version: "2014-02-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031/20140218/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1031_1031_1031-20140218-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,21 +22,23 @@ Approuvé par l’Assemblée fédérale le 11 décembre 19951
 Instrument d’adhésion déposé par la Suisse le 4 juillet 1996
 Entré en vigueur pour la Suisse le 4 juillet 1997
 
-(Etat le 8 avril 2011)
+(Etat le 18
+
+février 2014)
 
 Les Parties au présent Protocole,
-Ayant examiné la Convention internationale de 19692 sur la responsabilité civile
-pour les dommages dus à la pollution par les hydrocarbures et le Protocole de 1984 y
+ayant examiné la Convention internationale de 19692 sur la responsabilité civile pour
+les dommages dus à la pollution par les hydrocarbures et le Protocole de 1984 y
 relatif,
-Ayant noté que le Protocole de 1984 à cette convention qui en élargit la portée et
+ayant noté que le Protocole de 1984 à cette convention qui en élargit la portée et
 offre une indemnisation accrue n’est pas encore entré en vigueur,
-Affirmant qu’il importe de préserver la viabilité du système international de responsabilité et d’indemnisation pour la pollution par les hydrocarbures,
-Conscientes de la nécessité d’assurer dès que possible l’entrée en vigueur du contenu
+affirmant qu’il importe de préserver la viabilité du système international de responsabilité et d’indemnisation pour la pollution par les hydrocarbures,
+conscientes de la nécessité d’assurer dès que possible l’entrée en vigueur du contenu
 du Protocole de 1984,
-Reconnaissant que des dispositions spéciales sont nécessaires pour l’introduction
+reconnaissant que des dispositions spéciales sont nécessaires pour l’introduction
 d’amendements correspondant à la Convention internationale de 19713 portant création d’un Fonds international d’indemnisation pour les dommages dus à la pollution
 par les hydrocarbures,
-Sont convenues des dispositions suivantes:
+sont convenues des dispositions suivantes:
 Art. 1
 La Convention qui est modifiée par les dispositions du présent Protocole est la Convention internationale de 1969 sur la responsabilité civile pour les dommages dus à
 la pollution par les hydrocarbures, ci-après dénommée la «Convention de 1969 sur la
@@ -61,7 +63,7 @@ RS 0.814.291
 Protection de l’équilibre écologique
 
 Art. 2 à 10
-...5
+…5
 Art. 11
 1. La Convention de 1969 sur la responsabilité et le présent Protocole sont, entre les
 Parties au présent Protocole, considérés et interprétés comme formant un seul instrument.
@@ -109,9 +111,10 @@ Etats parties au Protocole, mais n’est pas lié par les dispositions de la Con
 
 2
 
-Les modifications de la convention peuvent être consultées au RO 1998 1031.
+Les mod. de la conv. peuvent être consultées au RO 1998 1031.
 
-Pollution par les hydrocarbures. Responsabilité civile - Prot. de 1992
+Responsabilité civile pour les dommages dus à la pollution
+par les hydrocarbures. Prot. de 1992
 
 0.814.291.2
 
@@ -214,7 +217,8 @@ pas d’effet.
 8. Un amendement réputé avoir été accepté conformément au par. 7 entre en vigueur dix-huit mois après son acceptation.
 4
 
-Pollution par les hydrocarbures. Responsabilité civile - Prot. de 1992
+Responsabilité civile pour les dommages dus à la pollution
+par les hydrocarbures. Prot. de 1992
 
 0.814.291.2
 
@@ -262,7 +266,6 @@ de la date à laquelle cette signature ou ce dépôt sont intervenus;
 ii) de toute déclaration et notification effectuées en vertu de l’art. 13 et de
 toute déclaration et communication effectuées en vertu de l’art. V,
 par. 9, de la Convention de 1992 sur la responsabilité;
-
 5
 
 0.814.291.2
@@ -307,11 +310,12 @@ Fait à Londres, ce vingt-sept novembre mil neuf cent quatre-vingt-douze.
 
 RS 0.120
 
-Pollution par les hydrocarbures. Responsabilité civile - Prot. de 1992
-
 0.814.291.2
 
-Champ d’application le 8 avril 20117
+Responsabilité civile pour les dommages dus à la pollution
+par les hydrocarbures. Prot. de 1992
+
+Champ d’application le 18 février 20147
 Etats parties
 
 Ratification
@@ -332,6 +336,7 @@ Bahreïn
 Barbade
 Belgique
 Belize
+Bénin
 Brésil
 Brunéi
 Bulgarie
@@ -347,16 +352,13 @@ Colombie
 Comores
 Congo (Brazzaville)
 Corée (Sud)*
+Côte d’Ivoire
 Croatie
 Danemark
 Djibouti
 Dominique
 Egypte
 El Salvador
-Emirats arabes unis
-Equateur
-Espagne
-Estonie
 
 1er octobre
 30 juin
@@ -373,6 +375,7 @@ Estonie
 7 juillet
 6 octobre
 27 novembre
+5 février
 18 janvier
 3 janvier
 28 novembre
@@ -388,16 +391,13 @@ Estonie
 15 janvier
 7 août
 7 mars
+8 juillet
 12 janvier
 30 mai
 8 janvier
 31 août
 21 avril
 2 janvier
-19 novembre
-11 décembre
-6 juillet
-8 août
 
 7
 
@@ -418,6 +418,7 @@ Entrée en vigueur
 1998 A
 1998 A
 1998 A
+2010 A
 2008
 2002 A
 2003 A
@@ -433,16 +434,13 @@ Entrée en vigueur
 2000 A
 2002 A
 1997 A
+2013 A
 1998 A
 1995
 2001 A
 2001 A
 1995 A
 2002 A
-1997 A
-2007 A
-1995 A
-2004 A
 
 1er octobre
 30 juin
@@ -459,6 +457,7 @@ Entrée en vigueur
 7 juillet
 6 octobre
 27 novembre
+5 février
 17 avril
 3 janvier
 28 novembre
@@ -474,16 +473,13 @@ Entrée en vigueur
 15 janvier
 7 août
 16 mai
+8 juillet
 12 janvier
 30 mai
 8 janvier
 31 août
 30 mai
 2 janvier
-19 novembre
-11 décembre
-6 juillet
-8 août
 
 2005
 2006
@@ -500,6 +496,7 @@ Entrée en vigueur
 1999
 1999
 1999
+2011
 2008
 2003
 2004
@@ -515,20 +512,17 @@ Entrée en vigueur
 2001
 2003
 1998
+2014
 1999
 1996
 2002
 2002
 1996
 2003
-1998
-2008
-1996
-2005
 
-RO 1998 1043, 2005 1673 5011, 2008 27 753 et 2011 1607.
+RO 1998 1043, 2005 1673 5011, 2008 27 753, 2011 1607, 2014 555.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 7
 
@@ -541,6 +535,10 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Emirats arabes unis
+Equateur
+Espagne
+Estonie
 Fidji
 Finlande
 France
@@ -577,16 +575,16 @@ Maldives
 Malte
 Maroc
 Maurice**
+Mauritanie
 Mexique
 Moldova
 Monaco
 Mongolie
-Mozambique
-Namibie
-Nigéria
-Norvège
-Nouvelle-Zélande*
 
+19 novembre
+11 décembre
+6 juillet
+8 août
 30 novembre
 24 novembre
 29 septembre
@@ -623,20 +621,20 @@ Nouvelle-Zélande*
 6 janvier
 22 août
 6 décembre
+4 mai
 13 mai
 11 octobre
 8 novembre
 8 août
-26 avril
-18 décembre
-24 mai
-3 avril
-25 juin
 
 8
 
 Entrée en vigueur
 
+1997 A
+2007 A
+1995 A
+2004 A
 1999 A
 1995
 1994
@@ -673,16 +671,16 @@ Entrée en vigueur
 2000 A
 2000
 1999 A
+2012 A
 1994 A
 2005 A
 1996
 2008 A
-2002 A
-2002 A
-2002 A
-1995
-1998 A
 
+19 novembre
+11 décembre
+6 juillet
+8 août
 30 novembre
 24 novembre
 30 mai
@@ -719,16 +717,16 @@ Entrée en vigueur
 6 janvier
 22 août
 6 décembre
+4 mai
 30 mai
 11 octobre
 8 novembre
 8 août
-26 avril
-18 décembre
-24 mai
-30 mai
-25 juin
 
+1998
+2008
+1996
+2005
 2000
 1996
 1996
@@ -765,27 +763,32 @@ Entrée en vigueur
 2001
 2001
 2000
+2012
 1996
 2006
 1997
 2009
-2003
-2003
-2003
-1996
-1999
 
 0.814.291.2
 
-Pollution par les hydrocarbures. Responsabilité civile - Prot. de 1992
+Responsabilité civile pour les dommages dus à la pollution
+par les hydrocarbures. Prot. de 1992
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Monténégro
+Mozambique
+Namibie
+Nigéria
+Nioué
+Norvège
+Nouvelle-Zélande*
 Oman
 Pakistan
+Palaos
 Panama
 Papouasie-Nouvelle-Guinée
 Pays-Bas
@@ -820,18 +823,17 @@ Territoire antarctique
 britannique
 Territoire britannique de
 l’Océan Indien
-Russie*
-Saint-Kitts-et-Nevis
-Sainte-Lucie
-Saint-Vincent-et-les Grenadines
-Samoa
-Seychelles
-Sierra Leone
-Singapour
-Slovénie
 
+29 novembre
+26 avril
+18 décembre
+24 mai
+27 juin
+3 avril
+25 juin
 8 juillet
 2 mars
+29 septembre
 18 mars
 23 janvier
 15 novembre
@@ -853,8 +855,16 @@ Slovénie
 
 Entrée en vigueur
 
+2011 A
+2002 A
+2002 A
+2002 A
+2012 A
+1995
+1998 A
 1994 A
 2005
+2011 A
 1999 A
 2001 A
 1996 A
@@ -874,8 +884,16 @@ Entrée en vigueur
 1994
 1998
 
+29 novembre
+26 avril
+18 décembre
+24 mai
+27 juin
+30 mai
+25 juin
 30 mai
 2 mars
+29 septembre
 18 mars
 23 janvier
 15 novembre
@@ -895,8 +913,16 @@ Entrée en vigueur
 30 mai
 15 mai
 
+2012
+2003
+2003
+2003
+2013
+1996
+1999
 1996
 2006
+2012
 2000
 2002
 1997
@@ -963,48 +989,12 @@ Entrée en vigueur
 1998
 
 20 février
-20 mars
-7 octobre
-20 mai
-9 octobre
-1er février
-23 juillet
-4 juin
-18 septembre
-19 juillet
 
 1998
-2000 A
-2004 A
-2004 A
-2001 A
-2002 A
-1999 A
-2001 A
-1997 A
-2000 A
 
 20 février
-20 mars
-7 octobre
-20 mai
-9 octobre
-1er février
-23 juillet
-4 juin
-18 septembre
-19 juillet
 
 1998
-2001
-2005
-2005
-2002
-2003
-2000
-2002
-1998
-2001
 9
 
 0.814.291.2
@@ -1016,14 +1006,28 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Russie*
+Saint-Kitts-et-Nevis
+Sainte-Lucie
+Saint-Vincent-et-les Grenadines
+Samoa
+Sénégal
+Serbie
+Seychelles
+Sierra Leone
+Singapour
+Slovaquie
+Slovénie
 Sri Lanka
 Suède
 Suisse
 Syrie
 Tanzanie
+Togo
 Tonga
 Trinité-et-Tobago
 Tunisie
+Turkménistan
 Turquie* **
 Tuvalu
 Ukraine
@@ -1033,14 +1037,28 @@ Venezuela
 Vietnam
 Yémen
 
+20 mars
+7 octobre
+20 mai
+9 octobre
+1er février
+2 août
+25 mai
+23 juillet
+4 juin
+18 septembre
+8 juillet
+19 juillet
 22 janvier
 25 mai
 4 juillet
 22 février
 19 novembre
+23 avril
 10 décembre
 6 mars
 29 janvier
+21 septembre
 17 août
 30 juin
 29 novembre
@@ -1057,14 +1075,28 @@ Yémen
 
 Entrée en vigueur
 
+2000 A
+2004 A
+2004 A
+2001 A
+2002 A
+2011
+2011 A
+1999 A
+2001 A
+1997 A
+2013 A
+2000 A
 1999 A
 1995
 1996 A
 2005 A
 2002 A
+2012 A
 1999 A
 2000 A
 1997 A
+2009 A
 2001 A
 2004 A
 2007 A
@@ -1074,14 +1106,28 @@ Entrée en vigueur
 2003 A
 2006 A
 
+20 mars
+7 octobre
+20 mai
+9 octobre
+1er février
+2 août
+25 décembre
+23 juillet
+4 juin
+18 septembre
+8 juillet
+19 juillet
 22 janvier
 30 mai
 4 juillet
 22 février
 19 novembre
+23 avril
 10 décembre
 6 mars
 29 janvier
+21 septembre
 17 août
 30 juin
 29 novembre
@@ -1091,14 +1137,28 @@ Entrée en vigueur
 17 juin
 20 septembre
 
+2001
+2005
+2005
+2002
+2003
+2012
+2012
+2000
+2002
+1998
+2014
+2001
 2000
 1996
 1997
 2006
 2003
+2013
 2000
 2001
 1998
+2010
 2002
 2005
 2008
@@ -1111,7 +1171,7 @@ Entrée en vigueur
 Réserves et déclarations.
 Objections.
 Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en anglais
-pourront être consultés à l’adresse du site Internet l’Organisation maritime internationale
-(OMI): http://www.imo.org/About/Conventions/Pages/Home.aspx
+peuvent être consultés à l’adresse du site Internet l’Organisation maritime internationale
+(OMI): www.imo.org/About/Conventions/Pages/Home.aspx
 ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
