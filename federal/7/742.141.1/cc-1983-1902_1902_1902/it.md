@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1902_1902_1902"
 title: "Ordinanza del 23 novembre 1983 sulla costruzione e l'esercizio delle ferrovie (Ordinanza sulle ferrovie, Oferr)"
 short: "Oferr"
 lang: "it"
-version: "2013-08-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1902_1902_1902/20130820/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1902_1902_1902-20130820-it-pdf-a.pdf"
+version: "2014-02-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1902_1902_1902/20140218/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1902_1902_1902-20140218-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -333,7 +333,7 @@ Art. 5g31
 Rapporto annuale delle imprese ferroviarie
 
 Le imprese ferroviarie presentano annualmente all’UFT, entro il 31 maggio, un
-rapporto sull’anno civile precedente con le indicazioni di cui all’articolo 9 paragrafo 4 della direttiva 2004/49/CE32 e all’articolo 9 capoverso 1 del regolamento
+rapporto sull’anno civile precedente con le indicazioni di cui all’articolo 9 paragrafo 4 della direttiva 2004/49/CE32 e all’articolo 9 paragrafo 1 del regolamento
 (CE) n. 352/200933.
 Art. 5h34
 
