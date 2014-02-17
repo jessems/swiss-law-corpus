@@ -4,8 +4,8 @@ sr: "0.814.291.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031"
 title: "Protokoll von 1992 vom 27. November 1992 zur Änderung des Internationalen Übereinkommens von 1969 über die zivilrechtliche Haftung für Ölverschmutzungsschäden (mit Anlage)"
 lang: "de"
-version: "2011-04-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031/20110408/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1031_1031_1031-20110408-de-pdf-a.pdf"
+version: "2014-02-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031/20140218/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1031_1031_1031-20140218-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 11. Dezember 19952
 Schweizerische Beitrittsurkunde hinterlegt am 4. Juli 1996
 In Kraft getreten für die Schweiz am 4. Juli 1997
 
-(Stand am 8. April 2011)
+(Stand am 18. Februar 2014)
 
 Die Vertragsparteien dieses Protokolls,
 nach Prüfung des Internationalen Übereinkommens von 19693 über die zivilrechtliche Haftung für Ölverschmutzungsschäden und des Protokolls dazu von 1984,
@@ -104,7 +104,7 @@ nicht durch die Bestimmungen des Haftungsübereinkommens von 1969 im Verhältnis
 
 Die Änderungen können unter AS 1998 1031 konsultiert werden.
 
-Zivilrechtliche Haftung für Ölverschmutzungsschäden
+Zivilrechtliche Haftung für Ölverschmutzungsschäden. Prot. von 1992
 
 0.814.291.2
 
@@ -204,7 +204,7 @@ nach ihrer Annahme in Kraft.
 
 4
 
-Zivilrechtliche Haftung für Ölverschmutzungsschäden
+Zivilrechtliche Haftung für Ölverschmutzungsschäden. Prot. von 1992
 
 0.814.291.2
 
@@ -295,13 +295,15 @@ SR 0.120
 
 0.814.291.2
 
-Zivilrechtliche Haftung für Ölverschmutzungsschäden
+Zivilrechtliche Haftung für Ölverschmutzungsschäden. Prot. von 1992
 
-Geltungsbereich am 8. April 20118
+Geltungsbereich am 18. Februar 20148
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+
+Inkrafttreten
 
 Ägypten
 Albanien
@@ -316,6 +318,7 @@ Bahrain
 Barbados
 Belgien
 Belize
+Benin
 Brasilien
 Brunei
 Bulgarien
@@ -323,6 +326,7 @@ Chile
 China
 Hongkong
 Cook-Inseln
+Côte d’Ivoire
 Dänemark
 Deutschland*
 Dominica
@@ -342,113 +346,156 @@ Griechenland**
 Guinea
 
 21. April
-1995 B 30. Mai
-1996
+1995 B
 30. Juni
-2005 B 30. Juni
-2006
+2005 B
 11. Juni
-1998 B 11. Juni
-1999
-4. Oktober 2001 B 4. Oktober
-2002
+1998 B
+4. Oktober
+2001 B
 14. Juni
-2000 B 14. Juni
-2001
-13. Oktober 2000 B 13. Oktober
-2001
+2000 B
+13. Oktober
+2000 B
 16. Juli
-2004 B 16. Juli
-2005
-9. Oktober 1995 B 9. Oktober
-1996
+2004 B
+9. Oktober
+1995 B
 1. April
-1997 B 1. April
-1998
+1997 B
 3. Mai
-1996 B 3. Mai
-1997
+1996 B
 7. Juli
-1998 B 7. Juli
-1999
-6. Oktober 1998 B 6. Oktober
-1999
-27. November 1998 B 27. November 1999
+1998 B
+6. Oktober
+1998 B
+27. November 1998 B
+5. Februar
+2010 B
 18. Januar
 2008
+3. Januar
+2002 B
+28. November 2003 B
+29. Mai
+2002 B
+5. Januar
+1999 B
+5. Januar
+1999
+12. März
+2007 B
+8. Juli
+2013 B
+30. Mai
+1995
+29. September 1994
+31. August
+2001 B
+24. Juni
+1999 B
+8. Januar
+2001 B
+11. Dezember 2007 B
+2. Januar
+2002 B
+8. August
+2004 B
+30. November 1999 B
+24. November 1995
+29. September 1994
+31. Mai
+2002 B
+18. April
+2000 B
+3. Februar
+2003 B
+7. Januar
+1998 B
+9. Oktober
+1995
+2. Oktober
+2002 B
+
+30. Mai
+1996
+30. Juni
+2006
+11. Juni
+1999
+4. Oktober
+2002
+14. Juni
+2001
+13. Oktober
+2001
+16. Juli
+2005
+9. Oktober
+1996
+1. April
+1998
+3. Mai
+1997
+7. Juli
+1999
+6. Oktober
+1999
+27. November 1999
+5. Februar
+2011
 17. April
 2008
 3. Januar
-2002 B 3. Januar
 2003
-28. November 2003 B 28. November 2004
+28. November 2004
 29. Mai
-2002 B 29. Mai
 2003
 5. Januar
-1999 B 5. Januar
 2000
-5. Januar
-1999
 5. Januar
 2000
 12. März
-2007 B 12. März
 2008
-30. Mai
-1995
+8. Juli
+2014
 30. Mai
 1996
-29. September 1994
 30. Mai
 1996
 31. August
-2001 B 31. August
 2002
 24. Juni
-1999 B 24. Juni
 2000
 8. Januar
-2001 B 8. Januar
 2002
-11. Dezember 2007 B 11. Dezember 2008
+11. Dezember 2008
 2. Januar
-2002 B 2. Januar
 2003
 8. August
-2004 B 8. August
 2005
-30. November 1999 B 30. November 2000
-24. November 1995
+30. November 2000
 24. November 1996
-29. September 1994
 30. Mai
 1996
 31. Mai
-2002 B 31. Mai
 2003
 18. April
-2000 B 18. April
 2001
 3. Februar
-2003 B 3. Februar
 2004
 7. Januar
-1998 B 7. Januar
 1999
-9. Oktober 1995
 9. Oktober
 1996
-2. Oktober 2002 B 2. Oktober
+2. Oktober
 2003
 
 8
 
-Inkrafttreten
-
-AS 1998 1043, 2005 1673 5011, 2008 27 753 und 2011 1607. Eine aktualisierte
-Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
-http://www.eda.admin.ch/vertraege).
+AS 1998 1031, 2005 1673 5011, 2008 27 753, 2011 1607 und 2014 555.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 7
 
@@ -460,6 +507,8 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+
+Inkrafttreten
 
 Indien
 Indonesien
@@ -495,149 +544,178 @@ Malediven
 Malta
 Marokko
 Marshallinseln
+Mauretanien
 Mauritius**
 Mexiko
 Moldau
 Monaco
 Mongolei
+Montenegro
 Mosambik
 Namibia
 Neuseeland*
-Niederlande
-Nigeria
-Norwegen
 
-15. November 1999 B 15. November
+15. November 1999 B
 6. Juli
-1999 B 6. Juli
-24. Oktober 2007 B 24. Oktober
+1999 B
+24. Oktober
+2007 B
 15. Mai
-1997 B 16. Mai
-13. November 1998 B 13. November
-21. Oktober 2004 B 21. Oktober
-16. September 1999 B 16. September
+1997 B
+13. November 1998 B
+21. Oktober
+2004 B
+16. September 1999 B
 6. Juni
-1997 B 6. Juni
+1997 B
 24. August
-1994 B 30. Mai
-20. September 2006 B 20. September
+1994 B
+20. September 2006 B
 8. Juni
-2001 B 8. Juni
-15. Oktober 2001 B 15. Oktober
+2001 B
+15. Oktober
+2001 B
 29. Mai
-1998 B 29. Mai
+1998 B
 4. Juli
-2003 B 4. Juli
-20. November 2001 B 20. November
+2003 B
+20. November 2001 B
 2. Februar
-2000 B 2. Februar
+2000 B
 5. Februar
-2007 B 5. Februar
-19. November 2001 B 19. November
+2007 B
+19. November 2001 B
 15. Januar
-2000 B 15. Januar
+2000 B
 7. August
-2002 B 7. August
+2002 B
 7. März
-1997 B 16. Mai
+1997 B
 12. Januar
-1998 B 12. Januar
+1998 B
 16. April
-2004 B 16. April
+2004 B
 9. März
-1998 B 9. März
+1998 B
 30. März
-2005 B 30. März
-5. Oktober 1995 B 5. Oktober
+2005 B
+5. Oktober
+1995 B
 27. Juni
-2000 B 27. Juni
-21. November 2005 B 21. November
+2000 B
+21. November 2005 B
 21. Mai
-2002 B 21. Mai
+2002 B
 9. Juni
-2004 B 9. Juni
+2004 B
 20. Mai
-2005 B 20. Mai
+2005 B
 6. Januar
-2000 B 6. Januar
+2000 B
 22. August
 2000
-22. August
-16. Oktober 1995 B 16. Oktober
-6. Dezember 1999 B 6. Dezember
+16. Oktober
+1995 B
+4. Mai
+2012 B
+6. Dezember 1999 B
 13. Mai
-1994 B 30. Mai
-11. Oktober 2005 B 11. Oktober
+1994 B
+11. Oktober
+2005 B
 8. November 1996
-8. November
 8. August
 2008 B
-8. August
+29. November 2011 B
 26. April
-2002 B 26. April
-18. Dezember 2002 B 18. Dezember
+2002 B
+18. Dezember 2002 B
 25. Juni
-1998 B 25. Juni
-15. November 1996 B 15. November
-24. Mai
-2002 B 24. Mai
-3. April
-1995
+1998 B
+
+15. November 2000
+6. Juli
+2000
+24. Oktober
+2008
+16. Mai
+1998
+13. November 1999
+21. Oktober
+2005
+16. September 2000
+6. Juni
+1998
 30. Mai
+1996
+20. September 2007
+8. Juni
+2002
+15. Oktober
+2002
+29. Mai
+1999
+4. Juli
+2004
+20. November 2002
+2. Februar
+2001
+5. Februar
+2008
+19. November 2002
+15. Januar
+2001
+7. August
+2003
+16. Mai
+1998
+12. Januar
+1999
+16. April
+2005
+9. März
+1999
+30. März
+2006
+5. Oktober
+1996
+27. Juni
+2001
+21. November 2006
+21. Mai
+2003
+9. Juni
+2005
+20. Mai
+2006
+6. Januar
+2001
+22. August
+2001
+16. Oktober
+1996
+4. Mai
+2012
+6. Dezember 2000
+30. Mai
+1996
+11. Oktober
+2006
+8. November 1997
+8. August
+2009
+29. November 2012
+26. April
+2003
+18. Dezember 2003
+25. Juni
+1999
 
 8
 
-Inkrafttreten
-
-2000
-2000
-2008
-1998
-1999
-2005
-2000
-1998
-1996
-2007
-2002
-2002
-1999
-2004
-2002
-2001
-2008
-2002
-2001
-2003
-1998
-1999
-2005
-1999
-2006
-1996
-2001
-2006
-2003
-2005
-2006
-2001
-2001
-1996
-2000
-1996
-2006
-1997
-2009
-2003
-2003
-1999
-1997
-2003
-1996
-
 0.814.291.2
 
-Zivilrechtliche Haftung für Ölverschmutzungsschäden
+Zivilrechtliche Haftung für Ölverschmutzungsschäden. Prot. von 1992
 
 Vertragsstaaten
 
@@ -646,8 +724,13 @@ Beitritt (B)
 
 Inkrafttreten
 
+Niederlande
+Nigeria
+Niue
+Norwegen
 Oman
 Pakistan
+Palau
 Panama
 Papua-Neuguinea
 Peru
@@ -661,9 +744,12 @@ Samoa
 Saudi-Arabien
 Schweden
 Schweiz
+Senegal
+Serbien
 Seychellen
 Sierra Leone
 Singapur
+Slowakei
 Slowenien
 Spanien
 Sri Lanka
@@ -673,22 +759,29 @@ St. Vincent und die Grenadinen
 Südafrika
 Syrien
 Tansania
+Togo
 Tonga
 Trinidad und Tobago
 Tunesien
 Türkei* **
+Turkmenistan
 Tuvalu
 Ukraine
 Ungarn
 Uruguay
-Vanuatu
-Venezuela
-Vereinigte Arabische Emirate
 
+15. November 1996 B
+24. Mai
+2002 B
+27. Juni
+2012 B
+3. April
+1995
 8. Juli
 1994 B
 2. März
 2005
+29. September 2011 B
 18. März
 1999 B
 23. Januar
@@ -711,25 +804,36 @@ Vereinigte Arabische Emirate
 1995
 4. Juli
 1996 B
+2. August
+2011
+25. Mai
+2011 B
 23. Juli
 1999 B
 4. Juni
 2001 B
 18. September 1997 B
+8. Juli
+2013 B
 19. Juli
 2000 B
 6. Juli
 1995 B
 22. Januar
 1999 B
-7. Oktober 2004 B
+7. Oktober
+2004 B
 20. Mai
 2004 B
-9. Oktober 2001 B
-1. Oktober 2004 B
+9. Oktober
+2001 B
+1. Oktober
+2004 B
 22. Februar
 2005 B
 19. November 2002 B
+23. April
+2012 B
 10. Dezember 1999 B
 6. März
 2000 B
@@ -737,6 +841,7 @@ Vereinigte Arabische Emirate
 1997 B
 17. August
 2001 B
+21. September 2009 B
 30. Juni
 2004 B
 29. November 2007 B
@@ -744,204 +849,218 @@ Vereinigte Arabische Emirate
 2007 B
 9. Juli
 1997 B
+
+15. November 1997
+24. Mai
+2003
+27. Juni
+2013
+30. Mai
+1996
+30. Mai
+1996
+2. März
+2006
+29. September 2012
+18. März
+2000
+23. Januar
+2002
+1. September 2006
+7. Juli
+1998
+21. Dezember 2000
+13. November 2002
+27. November 2001
+20. März
+2001
+30. Juni
+2005
+1. Februar
+2003
+23. Mai
+2006
+30. Mai
+1996
+4. Juli
+1997
+2. August
+2012
+25. Dezember 2012
+23. Juli
+2000
+4. Juni
+2002
+18. September 1998
+8. Juli
+2014
+19. Juli
+2001
+6. Juli
+1996
+22. Januar
+2000
+7. Oktober
+2005
+20. Mai
+2005
+9. Oktober
+2002
+1. Oktober
+2005
+22. Februar
+2006
+19. November 2003
+23. April
+2013
+10. Dezember 2000
+6. März
+2001
+29. Januar
+1998
+17. August
+2002
+21. September 2010
+30. Juni
+2005
+29. November 2008
+30. März
+2008
+9. Juli
+1998
+9
+
+0.814.291.2
+
+Schutz des ökologischen Gleichgewichts
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Vanuatu
+Venezuela
+Vereinigte Arabische Emirate
+Vereinigtes Königreich*
+Akrotiri und Dhekelia
+Anguilla
+Bermudas
+Britische Jungferninseln
+Britisches AntarktisTerritorium
+Britisches Territorium im
+Indischen Ozean
+Falkland-Inseln und abhängige
+Gebiete (Südgeorgien und
+Südliche Sandwich-Inseln)
+Gibraltar
+Guernsey
+Insel Man
+Jersey
+Kaimaninseln
+Montserrat
+Pitcairn-Inseln (Ducie,
+Oeno, Henderson und Pitcairn)
+St. Helena und Nebengebiete
+(Ascension und Tristan da
+Cunha)
+Turks- und Caicosinseln
+Vietnam
+Zypern
+
 18. Februar
 1999 B
 22. Juli
 1998 B
 19. November 1997 B
-
-30. Mai
-2. März
-18. März
-23. Januar
-1. September
-7. Juli
-21. Dezember
-13. November
-27. November
-20. März
-30. Juni
-1. Februar
-23. Mai
-30. Mai
-4. Juli
-23. Juli
-4. Juni
-18. September
-19. Juli
-6. Juli
-22. Januar
-7. Oktober
-20. Mai
-9. Oktober
-1. Oktober
-22. Februar
-19. November
-10. Dezember
-6. März
-29. Januar
-17. August
-30. Juni
-29. November
-30. März
-9. Juli
-18. Februar
-22. Juli
-19. November
-
-1996
-2006
-2000
-2002
-2006
-1998
-2000
-2002
-2001
-2001
-2005
-2003
-2006
-1996
-1997
-2000
-2002
-1998
-2001
-1996
-2000
-2005
-2005
-2002
-2005
-2006
-2003
-2000
-2001
-1998
-2002
-2005
-2008
-2008
-1998
-2000
-1999
-1998
-
-9
-
-0.814.291.2
-
-Vertragsstaaten
-
-Schutz des ökologischen Gleichgewichts
-
-Ratifikation
-Beitritt (B)
-
-Vereinigtes Königreich*
 29. September 1994 B
-Akrotiri und Dhekelia
 20. Februar
 1998
-Anguilla
 20. Februar
 1998
-Bermudas
 20. Februar
 1998
-Britische Jungferninseln
 20. Februar
 1998
-Britisches AntarktisTerritorium
+
+18. Februar
+2000
+22. Juli
+1999
+19. November 1998
+30. Mai
+1996
 20. Februar
 1998
-Britisches Territorium im
-Indischen Ozean
 20. Februar
 1998
-Falkland-Inseln und abhängige
-Gebiete (Südgeorgien und
-Südliche Sandwich-Inseln)
+20. Februar
+1998
+20. Februar
+1998
+
+20. Februar
+
+1998
+
+20. Februar
+
+1998
+
+20. Februar
+
+1998
+
+20. Februar
+
+1998
+
 29. September 1994
-Gibraltar
 15. Mai
 1998
-Guernsey
 20. Februar
 1998
-Insel Man
 29. September 1994
-Jersey
 29. September 1994
-Kaimaninseln
 15. Mai
 1998
-Montserrat
 29. September 1994
-Pitcairn-Inseln (Ducie,
-Oeno, Henderson und Pitcairn) 20. Februar
-1998
-St. Helena und Nebengebiete
-(Ascension und Tristan da
-Cunha)
+
+30. Mai
 15. Mai
-1998
-Turks- und Caicosinseln
 20. Februar
+30. Mai
+30. Mai
+15. Mai
+30. Mai
+
+1996
 1998
-Vietnam
+1998
+1996
+1996
+1998
+1996
+
+20. Februar
+
+1998
+
+20. Februar
+
+1998
+
+15. Mai
+20. Februar
 17. Juni
-2003 B
-Zypern
 12. Mai
+
+1998
+1998
+2003 B
 1997 B
-*
-**
-
-10
-
-Inkrafttreten
-
-30. Mai
-20. Februar
-20. Februar
-20. Februar
-20. Februar
-
-1996
-1998
-1998
-1998
-1998
-
-20. Februar
-
-1998
-
-20. Februar
-
-1998
-
-30. Mai
-15. Mai
-20. Februar
-30. Mai
-30. Mai
-15. Mai
-30. Mai
-
-1996
-1998
-1998
-1996
-1996
-1998
-1996
-
-20. Februar
-
-1998
 
 15. Mai
 20. Februar
@@ -953,8 +1072,10 @@ Inkrafttreten
 2004
 1998
 
-Vorbehalte und Erklärungen.
-Einwendungen.
+* Vorbehalte und Erklärungen.
+** Einwendungen.
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
 Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): http://www.imo.org/About/Conventions/Pages/Home.aspx eingesehen
 oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+
+10
