@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1902_1902_1902"
 title: "Ordonnance du 23 novembre 1983 sur la construction et l'exploitation des chemins de fer (Ordonnance sur les chemins de fer, OCF)"
 short: "OCF"
 lang: "fr"
-version: "2013-08-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1902_1902_1902/20130820/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1902_1902_1902-20130820-fr-pdf-a.pdf"
+version: "2014-02-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1902_1902_1902/20140218/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1902_1902_1902-20140218-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des chemins de fer
 742.141.1
 
 (Ordonnance sur les chemins de fer, OCF)
-du 23 novembre 1983 (Etat le 1er juillet 2013)
+du 23 novembre 1983 (Etat le 18 février 2014)
 
 Le Conseil fédéral suisse,
 vu les art. 17, al. 2, et 97 de la loi fédérale du 20 décembre 1957 sur les chemins
@@ -152,7 +152,7 @@ Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1e
 Introduit par le ch. I de l’O du 16 nov. 2011 (RO 2011 6233). Nouvelle teneur selon le
 ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1659).
 
-Construction et exploitation
+O sur les chemins de fer
 
 742.141.1
 
@@ -274,16 +274,18 @@ délai d’un mois après réception.
 la première année qui a suivi son octroi.
 Art. 5c24
 
-Système de sécurité et certificats complémentaires
+Système de gestion de sécurité et certificats complémentaires
 
-1 Par son système de sécurité conformément à l’art. 8a, al. 2, ou 8e, al. 2, LCdF, le
+1 Par son système de gestion de sécurité conformément à l’art. 8a, al. 2, ou 8e, al. 2,
 
-requérant doit garantir que les prescriptions sont respectées et que tous les risques
-inhérents à l’exploitation sont contrôlés et gérés.
-2 Le requérant doit fournir des certificats complémentaires s’il ne montre pas com-
+LCdF, le requérant doit garantir que les prescriptions sont respectées et que tous les
+risques inhérents à l’exploitation sont contrôlés et gérés.
+2 Le
 
-ment son système de sécurité satisfait aux exigences visées à l’art. 5a, al. 1, ou 5b, al.
-1.
+requérant doit fournir des certificats complémentaires s’il ne montre pas
+comment son système de gestion de sécurité satisfait aux exigences visées à l’art. 5a,
+al. 1, ou 5b, al. 1.
+
 Art. 5d25
 
 Allègements
@@ -308,11 +310,11 @@ Introduit par le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2
 (RO 2013 1659).
 Cf. note relative à l’art. 5a, al. 1, deuxième phrase.
 Introduit par le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1659).
+(RO 2013 1659, 2014 487).
 Introduit par le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1659).
 
-Construction et exploitation
+O sur les chemins de fer
 
 742.141.1
 
@@ -471,7 +473,7 @@ les gestionnaires d’infrastructure après l’obtention d’un certificat de s
 agrément de sécurité, ainsi que les entités chargées de l’entretien (JO L 320 du
 17.11.2012, p. 8).
 
-Construction et exploitation
+O sur les chemins de fer
 
 Section 3
 
@@ -619,7 +621,7 @@ du 12.3.2013, p. 55.
 Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1659).
 
-Construction et exploitation
+O sur les chemins de fer
 
 Art. 8a52
 
@@ -761,7 +763,7 @@ Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012
 (RO 2011 6233).
 
-Construction et exploitation
+O sur les chemins de fer
 
 Art. 11a61
 
@@ -929,7 +931,7 @@ Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012
 (RO 2011 6233).
 
-Construction et exploitation
+O sur les chemins de fer
 
 742.141.1
 
@@ -1061,7 +1063,7 @@ Cf. note relative à l’art. 7, al. 4.
 Cf. note relative à l’art. 7, al. 4.
 Cf. note relative à l’art. 7, al. 4.
 
-Construction et exploitation
+O sur les chemins de fer
 
 742.141.1
 
@@ -1208,12 +1210,12 @@ mis en exploitation avant l’entrée en vigueur des STI déterminantes.
 16
 
 Cf. note relative à l’art. 7, al. 4.
-D 2010/713/UE de la Commission du 9 nov. 2010 relative à des modules pour les procédures concernant l’évaluation de la conformité, l’aptitude à l’emploi et la vérification CE à
-utiliser dans le cadre des spécifications techniques d’interopérabilité adoptées en vertu de
-la directive 2008/57/CE du Parlement européen et du Conseil, JO L 319 du 4.12.2010, p.
-1.
+D 2010/713/UE de la Commission du 9 nov. 2010 relative à des modules pour les procédures concernant l’évaluation de la conformité, l’aptitude à l’emploi et la vérification CE
+à utiliser dans le cadre des spécifications techniques d’interopérabilité adoptées en vertu
+de la directive 2008/57/CE du Parlement européen et du Conseil, JO L 319 du 4.12.2010,
+p. 1.
 
-Construction et exploitation
+O sur les chemins de fer
 
 Art. 15l
 
@@ -1363,7 +1365,7 @@ complète, le requérant est autorisé à mettre en service le véhicule en ques
 
 18
 
-Construction et exploitation
+O sur les chemins de fer
 
 742.141.1
 
@@ -1496,7 +1498,7 @@ de la responsabilité civile.
 
 Cf. note relative à l’art. 5g.
 
-Construction et exploitation
+O sur les chemins de fer
 
 742.141.1
 
@@ -1632,7 +1634,7 @@ Nouvelle teneur selon le ch. I de l’O du 25 nov. 1998, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 25 nov. 1998, en vigueur depuis le 1er janv. 1999
 (RO 1999 1083).
 
-Construction et exploitation
+O sur les chemins de fer
 
 742.141.1
 
@@ -1763,7 +1765,7 @@ Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er
 (RO 2009 5991).
 Abrogé par le ch. I de l’O du 12 nov. 2003, avec effet au 14 déc. 2003 (RO 2003 4289).
 
-Construction et exploitation
+O sur les chemins de fer
 
 Section 4
 
@@ -1905,7 +1907,7 @@ passages à niveau. Sont réservés les passages à niveau visés à l’al. 5.
 Nouvelle teneur selon le ch. I de l’O du 12 nov. 2003, en vigueur depuis le 14 déc. 2003
 (RO 2003 4289).
 
-Construction et exploitation
+O sur les chemins de fer
 
 a.
 
@@ -2032,7 +2034,7 @@ Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er
 Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010
 (RO 2009 5991).
 
-Construction et exploitation
+O sur les chemins de fer
 
 742.141.1
 
@@ -2178,7 +2180,7 @@ depuis le 1er juil. 2010 (RO 2009 5991).
 
 30
 
-Construction et exploitation
+O sur les chemins de fer
 
 Section 9
 
@@ -2316,7 +2318,7 @@ Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1e
 
 32
 
-Construction et exploitation
+O sur les chemins de fer
 
 Chapitre 3
 Section 1
@@ -2456,7 +2458,7 @@ de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012 (RO 2011 6233).
 
 34
 
-Construction et exploitation
+O sur les chemins de fer
 
 742.141.1
 
@@ -2592,7 +2594,7 @@ Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er
 
 36
 
-Construction et exploitation
+O sur les chemins de fer
 
 742.141.1
 
@@ -2733,7 +2735,7 @@ RS 742.141.11
 Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er juil. 2012
 (RO 2011 6233).
 
-Construction et exploitation
+O sur les chemins de fer
 
 b.
 
@@ -2855,7 +2857,7 @@ Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1e
 
 40
 
-Construction et exploitation
+O sur les chemins de fer
 
 Art. 69
 
@@ -3004,7 +3006,7 @@ Nouvelle teneur selon le ch. I de l’O du 25 nov. 1998, en vigueur depuis le 1e
 
 42
 
-Construction et exploitation
+O sur les chemins de fer
 
 Art. 77
 
@@ -3160,7 +3162,7 @@ ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1659
 
 44
 
-Construction et exploitation
+O sur les chemins de fer
 
 b.
 
@@ -3243,7 +3245,7 @@ La présente ordonnance entre en vigueur le 1er janvier 1984.
 
 46
 
-Construction et exploitation
+O sur les chemins de fer
 
 742.141.1
 Annexe 1167
@@ -3331,7 +3333,7 @@ wagon couvert de construction standard
 Introduite par le ch. II de l’O du 25 nov. 1998, en vigueur depuis le 1er janv. 1999
 (RO 1999 1083).
 
-Construction et exploitation
+O sur les chemins de fer
 
 H
 
@@ -3463,7 +3465,7 @@ locomotives électriques munies de plus de quatre essieux moteurs
 
 50
 
-Construction et exploitation
+O sur les chemins de fer
 
 8
 
@@ -3522,7 +3524,7 @@ les types de trains.
 Introduite par le ch. I 5 de l’O du 4 nov. 2009 (1re phase de la réforme des chemins de
 fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959).
 
-Construction et exploitation
+O sur les chemins de fer
 
 742.141.1
 Annexe 4170
@@ -3630,7 +3632,7 @@ g.
 les éléments électriques de véhicules, notamment les éléments électriques de
 véhicules ferroviaires et de trolleybus.
 
-Construction et exploitation
+O sur les chemins de fer
 
 742.141.1
 Annexe 5171
@@ -3704,7 +3706,7 @@ Bussigny–Cossonay–Daillens (bif)
 Introduite par le ch. II al. 2 de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1659).
 
-Construction et exploitation
+O sur les chemins de fer
 
 742.141.1
 
@@ -3784,7 +3786,7 @@ Pratteln–Basel SBB RB
 Basel SBB RB–Ruchfeld (Abzw)
 58
 
-Construction et exploitation
+O sur les chemins de fer
 
 742.141.1
 
@@ -3864,7 +3866,7 @@ Effretikon–Hürlistein (Abzw)–Bassersdorf
 Bassersdorf–Zürich Flughafen–Opfikon (Abzw)
 60
 
-Construction et exploitation
+O sur les chemins de fer
 
 742.141.1
 
@@ -3932,7 +3934,7 @@ modifiée en dernier lieu par la décision 2012/464/UE, JO L 217 du 14.8.2012, p
 
 62
 
-Construction et exploitation
+O sur les chemins de fer
 
 742.141.1
 
