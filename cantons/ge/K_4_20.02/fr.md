@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 4 20.02"
 title: "Règlement relatif à l’application de la loi fédérale sur les stupéfiants et les substances psychotropes"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/176891/fr"
+version: "2014-02-19"
+source: "https://www.lexfind.ch/tolv/176892/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31550"
 format: "pdf"
 ---
@@ -36,11 +36,13 @@ d'appliquer la loi.
 Art. 2 (3) Département
 Le département délivre aux établissements hospitaliers, aux instituts de recherche scientifique ainsi qu'aux autorités cantonales et communales les autorisations prévues aux articles 14
 et 14a de la loi fédérale.
-Art. 3 (3) Médecin cantonal et pharmacien cantonal
+Art. 3 (3) Instances compétentes (6)
 1 Le médecin cantonal est chargé notamment de recueillir les cas d'abus de stupéfiants et de leur donner la suite qu'ils appellent, ainsi que prévu à l'article 10 de l'ordonnance fédérale,
 et de délivrer les autorisations destinées au traitement des personnes dépendantes selon l'article 3e de la loi fédérale.
 2 Le pharmacien cantonal est chargé notamment de procéder aux contrôles visés aux articles 16 à 18 de la loi fédérale et à l'élimination des substances soumises à contrôle selon
 l'article 70 de l'ordonnance fédérale.
+3 L'office de l'enfance et de la jeunesse est l'instance compétente pour recevoir les annonces de cas d'enfants ou de jeunes souffrant de troubles liés à l'addiction ou en situation à
+risque et les orienter vers les services compétents pour leur suivi, conformément à l'article 3c de la loi fédérale.(6)
 
 Chapitre II Autorisations
 Art. 4 Demande d'autorisation
@@ -89,9 +91,9 @@ f) l'état du stock.
 3 Concernant les substances soumises à contrôle du tableau b, il peut être renoncé à tenir la comptabilité prévue à l'article 57 de l'ordonnance fédérale pour autant que les éléments
 exigés par cette comptabilité puissent être obtenus par un moyen électronique et fournis rapidement à la demande de l'autorité.
 Art. 12(3) Inventaires
+
 1 Les personnes visées à l'article 11, alinéa 1, sont tenues d'arrêter au 31 décembre un relevé exact des quantités de stupéfiants des tableaux a, d et e qu'elles détiennent.
 2 Un inventaire peut être demandé. Les personnes responsables remplissent et signent les formules d'inventaire remises par le pharmacien cantonal et les retournent à ce dernier pour
-
 le 1er février au plus tard. Ces inventaires doivent répertorier la totalité des mouvements effectués pendant l'année écoulée, y compris pour les stupéfiants dont le stock est à zéro en
 fin d'année.
 Art. 13(3)
@@ -180,9 +182,11 @@ Entrée en vigueur
 
 18.04.2012
 03.09.2012
+12.02.2014
 
 25.04.2012
 03.09.2012
+19.02.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/2)
@@ -192,3 +196,4 @@ n.t. : 2°cons., 3°cons., 2, 3, 4/1, 5/2, chap. III, 7, 8, 10, 11, 12, 23/2;
 a. : 9, 13, 20/2
 4. n.t. : 15/1, 15/2
 5. n.t. : rectification selon 7C/1, B 2 05 (1/2)
+6. n. : 3/3; n.t. : 3 (note)
