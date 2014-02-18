@@ -4,8 +4,8 @@ sr: "0.440.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/676"
 title: "Convention du 20 octobre 2005 sur la protection et la promotion de la diversité des expressions culturelles (avec annexe)"
 lang: "fr"
-version: "2012-11-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20121106/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-676-20121106-fr-pdf-a.pdf"
+version: "2014-02-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20140219/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-676-20140219-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,13 +17,13 @@ Convention
 sur la protection et la promotion
 de la diversité des expressions culturelles
 Conclue à Paris le 20 octobre 2005
-Approuvée par l'Assemblée fédérale le 20 mars 20081
+Approuvée par l’Assemblée fédérale le 20 mars 20081
 Instrument de ratification suisse déposé le 16 juillet 2008
 Entrée en vigueur pour la Suisse le 16 octobre 2008
 
-(Etat le 6
+(Etat le 19
 
-novembre 2012)
+février 2014)
 
 La Conférence générale de l’Organisation des Nations Unies pour l’éducation,
 la science et la culture,
@@ -104,7 +104,7 @@ utiles pour faciliter la libre circulation des idées par le mot et par l’imag
 
 2
 
-Protection et promotion de la diversité des expressions culturelles
+Protection et promotion de la diversité des expressions culturelles. Conv.
 
 0.440.8
 
@@ -170,13 +170,13 @@ La diversité culturelle ne peut être protégée et promue que si les droits de
 et les libertés fondamentales telles que la liberté d’expression, d’information et de
 communication, ainsi que la possibilité pour les individus de choisir les expressions
 culturelles, sont garantis. Nul ne peut invoquer les dispositions de la présente
+Convention pour porter atteinte aux droits de l’homme et aux libertés fondamentales
 3
 
 0.440.8
 
 Arts. Culture
 
-Convention pour porter atteinte aux droits de l’homme et aux libertés fondamentales
 tels que consacrés par la Déclaration universelle des droits de l’homme ou garantis
 par le droit international, ou pour en limiter la portée.
 2. Principe de souveraineté
@@ -214,7 +214,7 @@ poursuivis par la présente Convention.
 
 RS 0.120
 
-Protection et promotion de la diversité des expressions culturelles
+Protection et promotion de la diversité des expressions culturelles. Conv.
 
 0.440.8
 
@@ -308,7 +308,7 @@ des expressions culturelles;
 
 RS 0.120
 
-Protection et promotion de la diversité des expressions culturelles
+Protection et promotion de la diversité des expressions culturelles. Conv.
 
 0.440.8
 
@@ -441,7 +441,7 @@ participation active de la société civile à leurs efforts en vue d’atteindr
 de la présente Convention.
 8
 
-Protection et promotion de la diversité des expressions culturelles
+Protection et promotion de la diversité des expressions culturelles. Conv.
 
 Art. 12
 
@@ -559,7 +559,7 @@ Les Parties coopèrent pour se porter mutuellement assistance, en veillant en pa
 
 10
 
-Protection et promotion de la diversité des expressions culturelles
+Protection et promotion de la diversité des expressions culturelles. Conv.
 
 Art. 18
 
@@ -675,7 +675,7 @@ adressée au Comité intergouvernemental par au moins un tiers des Parties.
 
 12
 
-Protection et promotion de la diversité des expressions culturelles
+Protection et promotion de la diversité des expressions culturelles. Conv.
 
 0.440.8
 
@@ -793,7 +793,7 @@ déposés auprès du Directeur général de l’UNESCO.
 
 14
 
-Protection et promotion de la diversité des expressions culturelles
+Protection et promotion de la diversité des expressions culturelles. Conv.
 
 Art. 27
 
@@ -900,7 +900,7 @@ constitutionnel de la fédération, tenus de prendre des mesures législatives, 
 gouvernement fédéral portera, si nécessaire, lesdites dispositions à la connaissance des autorités compétentes des unités constituantes telles qu’Etats,
 comtés, provinces ou cantons avec son avis favorable pour adoption.
 
-Protection et promotion de la diversité des expressions culturelles
+Protection et promotion de la diversité des expressions culturelles. Conv.
 
 Art. 31
 
@@ -980,7 +980,7 @@ Enregistrement
 Conformément à l’art. 102 de la Charte des Nations Unies4, la présente Convention
 sera enregistrée au Secrétariat de l’Organisation des Nations Unies à la requête du
 Directeur général de l’UNESCO.
-(suivent les signatures)
+(Suivent les signatures)
 
 4
 
@@ -988,7 +988,7 @@ Directeur général de l’UNESCO.
 
 RS 0.120
 
-Protection et promotion de la diversité des expressions culturelles
+Protection et promotion de la diversité des expressions culturelles. Conv.
 
 0.440.8
 Annexe
@@ -1047,7 +1047,7 @@ celle-ci décide si elle est ou non compétente.
 
 Arts. Culture
 
-Champ d’application le 6 novembre 20125
+Champ d’application le 19 février 20145
 Etats parties
 
 Ratification
@@ -1059,6 +1059,7 @@ Albanie
 Allemagne
 Andorre
 Angola
+Antigua-et-Barbuda
 Argentine*
 Arménie
 Australie*
@@ -1066,13 +1067,16 @@ Autorité palestinienne
 Autriche
 Azerbaïdjan
 Bangladesh
+Barbade
 Bélarus
+Belgique
 Bénin
 Bolivie
 Bosnie et Herzégovine
 Brésil
 Bulgarie
 Burkina Faso
+Burundi
 Cambodge
 Cameroun
 Canada
@@ -1081,15 +1085,13 @@ Chine
 Hong Kong
 Macao
 Chypre
+Colombie
+Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Sud)
 Costa Rica
 Côte d’Ivoire
-Croatie
-Cuba
-Danemark
-Djibouti
 
 30 mars
 21 décembre
@@ -1097,6 +1099,7 @@ Djibouti
 12 mars
 6 février
 7 février
+25 avril
 7 mai
 27 février
 18 septembre
@@ -1104,13 +1107,16 @@ Djibouti
 18 décembre
 15 février
 31 mai
+2 octobre
 6 septembre
+9 août
 20 décembre
 4 août
 27 janvier
 16 janvier
 18 décembre
 15 septembre
+14 octobre
 19 septembre
 22 novembre
 28 novembre
@@ -1119,15 +1125,13 @@ Djibouti
 30 janvier
 30 janvier
 19 décembre
+19 mars
+20 novembre
 22 octobre
 28 septembre
 1er avril
 15 mars
 16 avril
-31 août
-29 mai
-18 décembre
-9 août
 
 5
 
@@ -1141,6 +1145,7 @@ Entrée en vigueur
 2007
 2007 A
 2012 A
+2013
 2008
 2007 A
 2009 A
@@ -1148,13 +1153,16 @@ Entrée en vigueur
 2006
 2010 A
 2007
+2008 A
 2006
+2013
 2007
 2006
 2009
 2007
 2006
 2006
+2008
 2007 A
 2006 A
 2005
@@ -1163,15 +1171,13 @@ Entrée en vigueur
 2007
 2007
 2006
+2013
+2013
 2008
 2010
 2010
 2011
 2007
-2006
-2007
-2006
-2006
 
 30 juin
 21 mars
@@ -1179,6 +1185,7 @@ Entrée en vigueur
 18 mars
 6 mai
 7 mai
+25 juillet
 7 août
 27 mai
 18 décembre
@@ -1186,13 +1193,16 @@ Entrée en vigueur
 18 mars
 15 mai
 31 août
+2 janvier
 18 mars
+9 novembre
 20 mars
 18 mars
 27 avril
 16 avril
 18 mars
 18 mars
+14 janvier
 19 décembre
 18 mars
 18 mars
@@ -1201,15 +1211,17 @@ Entrée en vigueur
 30 avril
 30 avril
 19 mars
+19 juin
+20 février
 22 février
 28 décembre
 1er juillet
 15 juin
 16 juillet
-18 mars
-29 août
-18 mars
-18 mars
+
+RO 2008 4842, 2010 715, 2012 109, 2013 277, 2014 549. Une version du champ
+d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 2009
 2007
@@ -1217,6 +1229,7 @@ Entrée en vigueur
 2007
 2007
 2012
+2013
 2008
 2007
 2009
@@ -1224,8 +1237,14 @@ Entrée en vigueur
 2007
 2010
 2007
+2009
 2007
+2013
 2008
+2007
+2009
+2007
+2007
 2007
 2009
 2007
@@ -1236,36 +1255,32 @@ Entrée en vigueur
 2007
 2007
 2007
-2007
-2007
-2007
+2013
+2014
 2009
 2010
 2010
 2011
 2007
-2007
-2007
-2007
-2007
 
-RO 2008 4842, 2010 715, 2012 109, 2013 277. Une version du champ d’application mise
-à jour est publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
-
-0.440.8
-
-Protection et promotion de la diversité des expressions culturelles
+Protection et promotion de la diversité des expressions culturelles. Conv.
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Croatie
+Cuba
+Danemark
+Djibouti
 Egypte
+El Salvador
 Emirats arabes unis*
 Equateur
 Espagne
 Estonie
+Ethiopie
 Finlande
 France
 Gabon
@@ -1282,6 +1297,7 @@ Honduras
 Hongrie
 Inde
 Indonésie*
+Iraq
 Irlande
 Islande
 Italie
@@ -1299,15 +1315,18 @@ Madagascar
 Malawi
 Mali
 Malte
-Maurice
-Mexique*
-Moldova
 
+31 août
+29 mai
+18 décembre
+9 août
 23 août
+2 juillet
 6 juin
 8 novembre
 18 décembre
 18 décembre
+2 septembre
 18 décembre
 18 décembre
 15 mai
@@ -1324,6 +1343,7 @@ Moldova
 9 mai
 15 décembre
 12 janvier
+22 juillet
 22 décembre
 1er février
 19 février
@@ -1341,17 +1361,22 @@ Moldova
 16 mars
 9 novembre
 18 décembre
-29 mars
-5 juillet
-5 octobre
+
+0.440.8
 
 Entrée en vigueur
 
+2006
 2007
+2006
+2006
+2007
+2013
 2012 A
 2006 A
 2006
 2006
+2008
 2006
 2006 A
 2007
@@ -1368,6 +1393,7 @@ Entrée en vigueur
 2008
 2006
 2012 A
+2013
 2006
 2007
 2007
@@ -1385,15 +1411,18 @@ Entrée en vigueur
 2010
 2006
 2006 A
-2006
-2006
-2006
 
+18 mars
+29 août
+18 mars
+18 mars
 23 novembre
+2 octobre
 6 septembre
 18 mars
 18 mars
 18 mars
+2 décembre
 18 mars
 18 mars
 15 août
@@ -1410,6 +1439,7 @@ Entrée en vigueur
 9 août
 18 mars
 12 avril
+22 octobre
 22 mars
 1er mai
 19 mai
@@ -1427,15 +1457,18 @@ Entrée en vigueur
 16 juin
 18 mars
 18 mars
-18 mars
-18 mars
-18 mars
 
 2007
+2007
+2007
+2007
+2007
+2013
 2012
 2007
 2007
 2007
+2008
 2007
 2007
 2007
@@ -1452,6 +1485,7 @@ Entrée en vigueur
 2008
 2007
 2012
+2013
 2007
 2007
 2007
@@ -1469,10 +1503,6 @@ Entrée en vigueur
 2010
 2007
 2007
-2007
-2007
-2007
-
 21
 
 0.440.8
@@ -1484,6 +1514,10 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Maroc
+Maurice
+Mexique*
+Moldova
 Monaco
 Mongolie
 Monténégro
@@ -1517,6 +1551,7 @@ Slovénie
 Soudan
 Suède
 Suisse
+Swaziland
 Syrie
 Tadjikistan
 Tanzanie
@@ -1524,9 +1559,11 @@ Tchad
 Togo
 Trinité-et-Tobago
 Tunisie
-Ukraine
-Union européenne (UE)*
 
+4 juin
+29 mars
+5 juillet
+5 octobre
 31 juillet
 15 octobre
 24 juin
@@ -1560,6 +1597,7 @@ Union européenne (UE)*
 19 juin
 18 décembre
 16 juillet
+30 octobre
 5 février
 24 octobre
 18 octobre
@@ -1567,13 +1605,15 @@ Union européenne (UE)*
 5 septembre
 26 juillet
 15 février
-10 mars
-18 décembre
 
 22
 
 Entrée en vigueur
 
+2013
+2006
+2006
+2006
 2006
 2007 A
 2008
@@ -1607,6 +1647,7 @@ Entrée en vigueur
 2008
 2006
 2008
+2012
 2008 A
 2007
 2011
@@ -1614,9 +1655,11 @@ Entrée en vigueur
 2006
 2010
 2007
-2010
-2006 A
 
+4 septembre
+18 mars
+18 mars
+18 mars
 18 mars
 15 janvier
 24 septembre
@@ -1650,6 +1693,7 @@ Entrée en vigueur
 19 septembre
 18 mars
 16 octobre
+30 janvier
 5 mai
 24 janvier
 18 janvier
@@ -1657,9 +1701,11 @@ Entrée en vigueur
 18 mars
 26 octobre
 15 mai
-10 juin
-18 mars
 
+2013
+2007
+2007
+2007
 2007
 2008
 2008
@@ -1693,6 +1739,7 @@ Entrée en vigueur
 2008
 2007
 2008
+2013
 2008
 2008
 2012
@@ -1700,23 +1747,25 @@ Entrée en vigueur
 2007
 2010
 2007
-2010
-2007
 
-0.440.8
-
-Protection et promotion de la diversité des expressions culturelles
+Protection et promotion de la diversité des expressions culturelles. Conv.
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Ukraine
+Union européenne (UE)*
 Uruguay
+Venezuela
 Vietnam*
 Zimbabwe
 
+10 mars
+18 décembre
 18 janvier
+28 mai
 7 août
 15 mai
 
@@ -1724,17 +1773,28 @@ Zimbabwe
 
 a
 
+0.440.8
+
 Entrée en vigueur
 
+2010
+2006 A
 2007
+2013
 2007
 2008
 
+10 juin
+18 mars
 18 avril
+28 août
 7 novembre
 15 août
 
+2010
 2007
+2007
+2013
 2007
 2008
 
