@@ -4,8 +4,8 @@ sr: "0.440.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/676"
 title: "Übereinkommen vom 20. Oktober 2005 über den Schutz und die Förderung der Vielfalt kultureller Ausdrucksformen (mit Anlage)"
 lang: "de"
-version: "2012-11-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20121106/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-676-20121106-de-pdf-a.pdf"
+version: "2014-02-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20140219/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-676-20140219-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 20. März 20082
 Schweizerische Ratifikationsurkunde hinterlegt am 16. Juli 2008
 In Kraft getreten für die Schweiz am 16. Oktober 2008
 
-(Stand am 6. November 2012)
+(Stand am 19. Februar 2014)
 
 Die Generalkonferenz der Organisation der Vereinten Nationen
 für Erziehung, Wissenschaft und Kultur,
@@ -93,7 +93,7 @@ sie nur einen kommerziellen Wert;
 angesichts dessen, dass der Prozess der Globalisierung, der durch die rasche Entwicklung der Informations- und Kommunikationstechnologien erleichtert worden
 2
 
-Schutz und Förderung der Vielfalt kultureller Ausdrucksformen
+Schutz und Förderung der Vielfalt kultureller Ausdrucksformen. Übereink.
 
 0.440.8
 
@@ -199,7 +199,7 @@ Aspekte der Entwicklung ebenso wichtig wie ihre wirtschaftlichen Aspekte; Einzel
 
 SR 0.120
 
-Schutz und Förderung der Vielfalt kultureller Ausdrucksformen
+Schutz und Förderung der Vielfalt kultureller Ausdrucksformen. Übereink.
 
 0.440.8
 
@@ -283,7 +283,7 @@ schaffen.
 
 6
 
-Schutz und Förderung der Vielfalt kultureller Ausdrucksformen
+Schutz und Förderung der Vielfalt kultureller Ausdrucksformen. Übereink.
 
 0.440.8
 
@@ -402,7 +402,7 @@ a)
 
 legen alle vier Jahre in ihren Berichten an die UNESCO geeignete Informationen über die zum Schutz und zur Förderung der Vielfalt kultureller
 
-Schutz und Förderung der Vielfalt kultureller Ausdrucksformen
+Schutz und Förderung der Vielfalt kultureller Ausdrucksformen. Übereink.
 
 0.440.8
 
@@ -524,7 +524,7 @@ und Fachwissen sowie durch die Ausbildung der menschlichen Ressourcen
 in den Entwicklungsländern im öffentlichen und privaten Sektor, unter anderem in den Bereichen Planungs- und Managementkapazitäten, Entwicklung
 und Umsetzung von Politik, Förderung und Vertrieb kultureller Ausdrucksformen, Entwicklung von mittleren, kleinen und Kleinstunternehmen, Einsatz von Technologien sowie Entwicklung und Weitergabe von Fertigkeiten;
 
-Schutz und Förderung der Vielfalt kultureller Ausdrucksformen
+Schutz und Förderung der Vielfalt kultureller Ausdrucksformen. Übereink.
 
 0.440.8
 
@@ -637,7 +637,7 @@ Vertragsparteien, die einen Antrag auf derartige Unterstützung stellen.
 nach Artikel 9 gesammelten Informationen.
 12
 
-Schutz und Förderung der Vielfalt kultureller Ausdrucksformen
+Schutz und Förderung der Vielfalt kultureller Ausdrucksformen. Übereink.
 
 0.440.8
 
@@ -758,7 +758,7 @@ f)
 alle sonstigen Aufgaben, die ihm von der Konferenz der Vertragsparteien
 zugewiesen werden, wahrzunehmen.
 
-Schutz und Förderung der Vielfalt kultureller Ausdrucksformen
+Schutz und Förderung der Vielfalt kultureller Ausdrucksformen. Übereink.
 
 0.440.8
 
@@ -852,7 +852,7 @@ haben eine Organisation der regionalen Wirtschaftsintegration und ihr Mitgliedst
 Weise mit:
 i) In ihrer Beitrittsurkunde erklärt die Organisation der regionalen Wirtschaftsintegration genau die Aufteilung der jeweiligen Verantwortlichkeiten in Bezug auf die durch das Übereinkommen erfassten Angelegenheiten,
 
-Schutz und Förderung der Vielfalt kultureller Ausdrucksformen
+Schutz und Förderung der Vielfalt kultureller Ausdrucksformen. Übereink.
 
 ii)
 
@@ -949,7 +949,7 @@ Beschlussfassung vor.
 Vertragsparteien zur Ratifikation, Annahme, Genehmigung oder zum Beitritt vorgelegt.
 18
 
-Schutz und Förderung der Vielfalt kultureller Ausdrucksformen
+Schutz und Förderung der Vielfalt kultureller Ausdrucksformen. Übereink.
 
 0.440.8
 
@@ -1044,11 +1044,11 @@ Kommission.
 
 20
 
+Schutz und Förderung der Vielfalt kultureller Ausdrucksformen. Übereink.
+
 0.440.8
 
-Schutz und Förderung der Vielfalt kultureller Ausdrucksformen
-
-Geltungsbereich am 6. November 20126
+Geltungsbereich am 19. Februar 20146
 Vertragsstaaten
 
 Ratifikation
@@ -1061,19 +1061,24 @@ Afghanistan
 Albanien
 Andorra
 Angola
+Antigua und Barbuda
 Äquatorialguinea
 Argentinien*
 Armenien
 Aserbaidschan
+Äthiopien
 Australien*
 Bangladesch
+Barbados
 Belarus
+Belgien
 Benin
 Bolivien
 Bosnien und Herzegowina
 Brasilien
 Bulgarien
 Burkina Faso
+Burundi
 Chile*
 China
 Hongkong
@@ -1085,17 +1090,11 @@ Deutschland
 Dominikanische Republik
 Dschibuti
 Ecuador
+El Salvador
 Estland
 Europäische Union*
 Finnland
 Frankreich
-Gabun
-Gambia
-Georgien
-Grenada
-Griechenland
-Guatemala
-Guinea
 
 30. März
 2009
@@ -1106,6 +1105,8 @@ Guinea
 2007 B
 7. Februar
 2012 B
+25. April
+2013
 17. Juni
 2010
 7. Mai
@@ -1114,10 +1115,15 @@ Guinea
 2007 B
 15. Februar
 2010 B
+2. September 2008
 18. September 2009 B
 31. Mai
 2007
+2. Oktober
+2008 B
 6. September 2006
+9. August
+2013
 20. Dezember 2007
 4. August
 2006
@@ -1127,6 +1133,8 @@ Guinea
 2007
 18. Dezember 2006
 15. September 2006
+14. Oktober
+2008
 13. März
 2007
 30. Januar
@@ -1146,24 +1154,12 @@ Guinea
 9. August
 2006
 8. November 2006 B
+2. Juli
+2013
 18. Dezember 2006
 18. Dezember 2006 B
 18. Dezember 2006
 18. Dezember 2006 B
-15. Mai
-2007
-26. Mai
-2011
-1. Juli
-2008
-15. Januar
-2009
-3. Januar
-2007
-25. Oktober
-2006
-20. Februar
-2008
 
 30. Juni
 2009
@@ -1174,6 +1170,8 @@ Guinea
 2007
 7. Mai
 2012
+25. Juli
+2013
 17. September 2010
 7. August
 2008
@@ -1181,11 +1179,15 @@ Guinea
 2007
 15. Mai
 2010
+2. Dezember 2008
 18. Dezember 2009
 31. August
 2007
+2. Januar
+2009
 18. März
 2007
+9. November 2013
 20. März
 2008
 18. März
@@ -1198,6 +1200,8 @@ Guinea
 2007
 18. März
 2007
+14. Januar
+2009
 13. Juni
 2007
 30. April
@@ -1219,6 +1223,8 @@ Guinea
 2007
 18. März
 2007
+2. Oktober
+2013
 18. März
 2007
 18. März
@@ -1227,24 +1233,12 @@ Guinea
 2007
 18. März
 2007
-15. August
-2007
-26. August
-2011
-1. Oktober
-2008
-15. April
-2009
-3. April
-2007
-18. März
-2007
-20. Mai
-2008
 
 6
 
-AS 2008 4843, 2010 715, 2012 109 und 2013 277. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2008 4823, 2010 715, 2012 109, 2013 277 und 2014 549.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 21
 
@@ -1259,11 +1253,19 @@ Beitritt (B)
 
 Inkrafttreten
 
+Gabun
+Gambia
+Georgien
+Grenada
+Griechenland
+Guatemala
+Guinea
 Guyana
 Haiti
 Honduras
 Indien
 Indonesien*
+Irak
 Irland
 Island
 Italien
@@ -1274,6 +1276,8 @@ Kamerun
 Kanada
 Katar
 Kenia
+Kolumbien
+Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Süd-)
@@ -1289,22 +1293,25 @@ Madagaskar
 Malawi
 Mali
 Malta
+Marokko
 Mauritius
 Mazedonien
 Mexiko*
-Moldau
-Monaco
-Mongolei
-Montenegro
-Mosambik
-Namibia
-Neuseeland* a
-Nicaragua
-Niederlande
-Niger
-Nigeria
-Norwegen
 
+15. Mai
+2007
+26. Mai
+2011
+1. Juli
+2008
+15. Januar
+2009
+3. Januar
+2007
+25. Oktober
+2006
+20. Februar
+2008
 14. Dezember 2009
 8. Februar
 2010
@@ -1313,6 +1320,8 @@ Norwegen
 15. Dezember 2006
 12. Januar
 2012 B
+22. Juli
+2013
 22. Dezember 2006
 1. Februar
 2007
@@ -1329,6 +1338,9 @@ Norwegen
 2009 B
 24. Oktober
 2007
+19. März
+2013
+20. November 2013
 22. Oktober
 2008
 28. September 2010
@@ -1352,36 +1364,29 @@ Norwegen
 2010
 9. November 2006
 18. Dezember 2006 B
+4. Juni
+2013
 29. März
 2006
 22. Mai
 2007
 5. Juli
 2006
-5. Oktober
-2006
-31. Juli
-2006
-15. Oktober
-2007 B
-24. Juni
-2008
-18. Oktober
-2007
-29. November 2006
-5. Oktober
-2007 B
-5. März
-2009
-9. Oktober
-2009 B
-14. März
-2007
-21. Januar
-2008
-17. Januar
-2007
 
+15. August
+2007
+26. August
+2011
+1. Oktober
+2008
+15. April
+2009
+3. April
+2007
+18. März
+2007
+20. Mai
+2008
 14. März
 2010
 8. Mai
@@ -1391,6 +1396,8 @@ Norwegen
 2007
 12. April
 2012
+22. Oktober
+2013
 22. März
 2007
 1. Mai
@@ -1410,6 +1417,10 @@ Norwegen
 2009
 24. Januar
 2008
+19. Juni
+2013
+20. Februar
+2014
 22. Februar
 2009
 28. Dezember 2010
@@ -1438,41 +1449,19 @@ Norwegen
 2007
 18. März
 2007
+4. September 2013
 18. März
 2007
 22. August
 2007
 18. März
 2007
-18. März
-2007
-18. März
-2007
-15. Januar
-2008
-24. September 2008
-18. Januar
-2008
-18. März
-2007
-5. Januar
-2008
-5. Juni
-2009
-9. Januar
-2010
-14. Juni
-2007
-21. April
-2008
-17. April
-2007
 
 22
 
-0.440.8
+Schutz und Förderung der Vielfalt kultureller Ausdrucksformen. Übereink.
 
-Schutz und Förderung der Vielfalt kultureller Ausdrucksformen
+0.440.8
 
 Vertragsstaaten
 
@@ -1481,6 +1470,18 @@ Beitritt (B)
 
 Inkrafttreten
 
+Moldau
+Monaco
+Mongolei
+Montenegro
+Mosambik
+Namibia
+Neuseeland* a
+Nicaragua
+Niederlande
+Niger
+Nigeria
+Norwegen
 Oman
 Österreich
 Palästinensische Behörde
@@ -1503,6 +1504,7 @@ St. Lucia
 St. Vincent und die Grenadinen
 Südafrika
 Sudan
+Swasiland
 Syrien
 Tadschikistan
 Tansania
@@ -1513,13 +1515,30 @@ Tschechische Republik
 Tunesien
 Ukraine
 Ungarn
-Vereinigte Arabische Emirate*
-Uruguay
-Vereinigtes Königreich
-Vietnam*
-Vereinigte Arabische Emirate*
-Zypern
 
+5. Oktober
+2006
+31. Juli
+2006
+15. Oktober
+2007 B
+24. Juni
+2008
+18. Oktober
+2007
+29. November 2006
+5. Oktober
+2007 B
+5. März
+2009
+9. Oktober
+2009 B
+14. März
+2007
+21. Januar
+2008
+17. Januar
+2007
 16. März
 2007
 18. Dezember 2006
@@ -1555,6 +1574,8 @@ Zypern
 21. Dezember 2006
 19. Juni
 2008
+30. Oktober
+2012
 5. Februar
 2008 B
 24. Oktober
@@ -1574,17 +1595,30 @@ Zypern
 2010
 9. Mai
 2008
-6. Juni
-2012 B
-18. Januar
-2007
-7. Dezember 2008
-7. August
-2007
-6. Juni
-2012 B
-19. Dezember 2006
 
+18. März
+2007
+18. März
+2007
+15. Januar
+2008
+24. September 2008
+18. Januar
+2008
+18. März
+2007
+5. Januar
+2008
+5. Juni
+2009
+9. Januar
+2010
+14. Juni
+2007
+21. April
+2008
+17. April
+2007
 16. Juni
 2007
 18. März
@@ -1624,6 +1658,8 @@ Zypern
 21. März
 2007
 19. September 2008
+30. Januar
+2013
 5. Mai
 2008
 24. Januar
@@ -1642,6 +1678,42 @@ Zypern
 2010
 9. August
 2008
+23
+
+0.440.8
+
+Kunst.Kultur
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Venezuela
+Vereinigte Arabische Emirate*
+Uruguay
+Vereinigtes Königreich
+Vietnam*
+Vereinigte Arabische Emirate*
+Zypern
+
+28. Mai
+2013
+6. Juni
+2012 B
+18. Januar
+2007
+7. Dezember 2008
+7. August
+2007
+6. Juni
+2012 B
+19. Dezember 2006
+
+28. August
+2013
 6. September 2012
 18. April
 2007
@@ -1656,17 +1728,11 @@ Zypern
 
 a
 
+24
+
 Vorbehalte und Erklärungen
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten
 Nationen für Bildung, Wissenschaft und Kultur (UNESCO): www.unesco.org (siehe
 «Conventions et recommandations») eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern bezogen werden.
+Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Das Übereinkommen gilt nicht für Tokelau.
-
-23
-
-0.440.8
-
-24
-
-Kunst.Kultur

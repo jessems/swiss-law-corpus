@@ -4,8 +4,8 @@ sr: "0.440.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/676"
 title: "Convenzione del 20 ottobre 2005 sulla protezione e la promozione della diversità delle espressioni culturali (con all.)"
 lang: "it"
-version: "2012-11-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20121106/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-676-20121106-it-pdf-a.pdf"
+version: "2014-02-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20140219/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-676-20140219-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall'Assemblea federale il 20 marzo 20082
 Strumento di ratifica depositato dalla Svizzera il 16 luglio 2008
 Entrata in vigore per la Svizzera il 16 ottobre 2008
 
-(Stato 6 novembre 2012)
+(Stato 19 febbraio 2014)
 
 La Conferenza generale dell’Organizzazione delle Nazioni Unite per l’educazione,
 la scienza e la cultura,
@@ -96,7 +96,7 @@ per facilitare la libera circolazione delle idee nelle parole e nelle immagini,
 
 2
 
-Protezione e promozione della diversità delle espressioni culturali
+Protezione e promozione della diversità delle espressioni culturali. Conv.
 
 0.440.8
 
@@ -208,7 +208,7 @@ presente Convenzione.
 
 RS 0.120
 
-Protezione e promozione della diversità delle espressioni culturali
+Protezione e promozione della diversità delle espressioni culturali. Conv.
 
 0.440.8
 
@@ -305,7 +305,7 @@ delle espressioni culturali;
 
 RS 0.120
 
-Protezione e promozione della diversità delle espressioni culturali
+Protezione e promozione della diversità delle espressioni culturali. Conv.
 
 0.440.8
 
@@ -439,7 +439,7 @@ volti a conseguire gli obiettivi della presente Convenzione.
 
 8
 
-Protezione e promozione della diversità delle espressioni culturali
+Protezione e promozione della diversità delle espressioni culturali. Conv.
 
 Art. 12
 
@@ -561,7 +561,7 @@ di seguito «Fondo».
 
 10
 
-Protezione e promozione della diversità delle espressioni culturali
+Protezione e promozione della diversità delle espressioni culturali. Conv.
 
 0.440.8
 
@@ -688,7 +688,7 @@ d)
 nel prendere qualsiasi altra misura che ritiene necessaria per promuovere gli
 obiettivi della presente Convenzione.
 
-Protezione e promozione della diversità delle espressioni culturali
+Protezione e promozione della diversità delle espressioni culturali. Conv.
 
 Art. 23
 
@@ -797,7 +797,7 @@ sue istituzioni specializzate, invitati ad aderirvi dalla Conferenza generale de
 
 14
 
-Protezione e promozione della diversità delle espressioni culturali
+Protezione e promozione della diversità delle espressioni culturali. Conv.
 
 0.440.8
 
@@ -903,7 +903,7 @@ Direttore generale dell’UNESCO.
 
 16
 
-Protezione e promozione della diversità delle espressioni culturali
+Protezione e promozione della diversità delle espressioni culturali. Conv.
 
 0.440.8
 
@@ -979,7 +979,7 @@ Direttore generale dell’UNESCO.
 
 RS 0.120
 
-Protezione e promozione della diversità delle espressioni culturali
+Protezione e promozione della diversità delle espressioni culturali. Conv.
 
 0.440.8
 Allegato
@@ -1034,7 +1034,7 @@ Nel caso di disaccordi riguardanti la competenza della Commissione di conciliazi
 
 Arti. Cultura
 
-Campo di applicazione il 6 novembre 20126
+Campo d’applicazione il 19 febbraio 20146
 Stati partecipanti
 
 Ratifica
@@ -1044,6 +1044,7 @@ Afghanistan
 Albania
 Andorra
 Angola
+Antigua e Barbuda
 Argentina*
 Armenia
 Australia*
@@ -1051,13 +1052,16 @@ Austria
 Autorità palestinese
 Azerbaigian
 Bangladesh
+Barbados
 Belarus
+Belgio
 Benin
 Bolivia
 Bosnia ed Erzegovina
 Brasile
 Bulgaria
 Burkina Faso
+Burundi
 Cambogia
 Camerun
 Canada
@@ -1069,18 +1073,18 @@ Cina
 Hong Kong
 Macao
 Cipro
+Colombia
+Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Sud)
 Costa Rica
-Côte d'Ivoire
-Croazia
-Cuba
 
 30 marzo
 17 novembre
 6 febbraio
 7 febbraio
+25 aprile
 7 maggio
 27 febbraio
 18 settembre
@@ -1088,13 +1092,16 @@ Cuba
 8 dicembre
 15 febbraio
 31 maggio
+2 ottobre
 6 settembre
+9 agosto
 20 dicembre
 4 agosto
 27 gennaio
 16 gennaio
 18 dicembre
 15 settembre
+14 ottobre
 19 settembre
 22 novembre
 28 novembre
@@ -1106,13 +1113,12 @@ Cuba
 30 gennaio
 30 gennaio
 19 dicembre
+19 marzo
+20 novembre
 22 ottobre
 28 settembre
 1° aprile
 15 marzo
-16 aprile
-31 agosto
-29 maggio
 
 6
 
@@ -1124,6 +1130,7 @@ Entrata in vigore
 2006 A
 2007 A
 2012 A
+2013
 2008
 2007 A
 2009 A
@@ -1131,13 +1138,16 @@ Entrata in vigore
 2011
 2010 A
 2007
+2008 A
 2006
+2013
 2007
 2006
 2009
 2007
 2006
 2006
+2008
 2007 A
 2006 A
 2005
@@ -1149,18 +1159,18 @@ Entrata in vigore
 2007
 2007
 2006
+2013
+2013
 2008
 2010
 2010
 2011
-2007
-2006
-2007
 
 30 giugno
 18 marzo
 6 maggio
 7 maggio
+25 luglio
 7 agosto
 27 maggio
 18 dicembre
@@ -1168,13 +1178,16 @@ Entrata in vigore
 8 dicembre
 15 maggio
 31 agosto
+2 gennaio
 18 marzo
+9 novembre
 20 marzo
 18 marzo
 27 aprile
 16 aprile
 18 marzo
 18 marzo
+14 gennaio
 19 dicembre
 18 marzo
 18 marzo
@@ -1186,15 +1199,14 @@ Entrata in vigore
 30 aprile
 30 aprile
 19 marzo
+19 giugno
+20 febbraio
 22 febbraio
 28 dicembre
 1° luglio
 15 giugno
-16 luglio
-18 marzo
-29 agosto
 
-RU 2008 4823, 2010 715, 2012 109 e 2013 277.
+RU 2008 4823, 2010 715, 2012 109, 2013 277 e 2014 549.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1202,6 +1214,7 @@ DFAE (www.dfae.admin.ch/trattati).
 2007
 2007
 2012
+2013
 2008
 2007
 2009
@@ -1209,13 +1222,16 @@ DFAE (www.dfae.admin.ch/trattati).
 2012
 2010
 2007
+2009
 2007
+2013
 2008
 2007
 2009
 2007
 2007
 2007
+2009
 2007
 2007
 2007
@@ -1227,29 +1243,31 @@ DFAE (www.dfae.admin.ch/trattati).
 2007
 2007
 2007
+2013
+2014
 2009
 2010
 2010
 2011
-2007
-2007
-2007
 
-0.440.8
-
-Protezione e promozione della diversità delle espressioni culturali
+Protezione e promozione della diversità delle espressioni culturali. Conv.
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Côte d'Ivoire
+Croazia
+Cuba
 Danimarca
 Dominicana, Repubblica
 Ecuador
 Egitto
+El Salvador
 Emirati Arabi Uniti*
 Estonia
+Etiopia
 Finlandia
 Francia
 Gabon
@@ -1269,6 +1287,7 @@ Haiti
 Honduras
 India
 Indonesia*
+Iraq
 Irlanda
 Islanda
 Italia
@@ -1283,16 +1302,18 @@ Macedonia
 Madagascar
 Malawi
 Mali
-Malta
-Maurizio
-Messico*
 
+16 aprile
+31 agosto
+29 maggio
 18 dicembre
 24 settembre
 8 novembre
 23 agosto
+2 luglio
 6 giugno
 18 dicembre
+2 settembre
 18 dicembre
 18 dicembre
 15 maggio
@@ -1312,6 +1333,7 @@ Messico*
 31 agosto
 15 dicembre
 12 gennaio
+22 luglio
 22 dicembre
 1° febbraio
 19 febbraio
@@ -1326,18 +1348,22 @@ Messico*
 11 settembre
 16 marzo
 9 novembre
-18 dicembre
-29 marzo
-5 luglio
+
+0.440.8
 
 Entrata in vigore
 
+2007
+2006
+2007
 2006
 2009 A
 2006 A
 2007
+2013
 2012 A
 2006
+2008
 2006
 2006 A
 2007
@@ -1357,6 +1383,7 @@ Entrata in vigore
 2010
 2006
 2012 A
+2013
 2006
 2007
 2007
@@ -1371,16 +1398,18 @@ Entrata in vigore
 2006
 2010
 2006
-2006 A
-2006
-2006
 
+16 luglio
+18 marzo
+29 agosto
 18 marzo
 24 dicembre
 18 marzo
 23 novembre
+2 ottobre
 6 settembre
 18 marzo
+2 dicembre
 18 marzo
 18 marzo
 15 agosto
@@ -1400,6 +1429,7 @@ Entrata in vigore
 30 novembre
 18 marzo
 12 aprile
+22 ottobre
 22 marzo
 1° maggio
 19 maggio
@@ -1414,16 +1444,18 @@ Entrata in vigore
 18 marzo
 16 giugno
 18 marzo
-18 marzo
-18 marzo
-18 marzo
 
+2007
+2007
+2007
 2007
 2009
 2007
 2007
+2013
 2012
 2007
+2008
 2007
 2007
 2007
@@ -1443,6 +1475,7 @@ Entrata in vigore
 2010
 2007
 2012
+2013
 2007
 2007
 2007
@@ -1457,10 +1490,6 @@ Entrata in vigore
 2007
 2010
 2007
-2007
-2007
-2007
-
 21
 
 0.440.8
@@ -1472,6 +1501,10 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Malta
+Marocco
+Maurizio
+Messico*
 Moldova
 Monaco
 Mongolia
@@ -1506,15 +1539,18 @@ Sudafrica
 Sudan
 Svezia
 Svizzera
+Swaziland
 Tagikistan
 Tanzania
 Togo
 Trinidad e Tobago
 Tunisia
 Ucraina
-Ungheria
-Unione europea*
 
+18 dicembre
+4 giugno
+29 marzo
+5 luglio
 5 ottobre
 31 luglio
 15 ottobre
@@ -1549,19 +1585,22 @@ Unione europea*
 19 giugno
 18 dicembre
 16 luglio
+30 ottobre
 24 ottobre
 18 ottobre
 5 settembre
 26 luglio
 15 febbraio
 10 marzo
-9 maggio
-18 dicembre
 
 22
 
 Entrata in vigore
 
+2006 A
+2013
+2006
+2006
 2006
 2006
 2007 A
@@ -1596,15 +1635,18 @@ Entrata in vigore
 2008
 2006
 2008
+2012
 2007
 2011
 2006
 2010
 2007
 2010
-2008
-2006 A
 
+18 marzo
+4 settembre
+18 marzo
+18 marzo
 18 marzo
 18 marzo
 15 gennaio
@@ -1639,15 +1681,18 @@ Entrata in vigore
 19 settembre
 18 marzo
 16 ottobre
+30 gennaio
 24 gennaio
 18 gennaio
 18 marzo
 26 ottobre
 15 maggio
 10 giugno
-9 agosto
-18 marzo
 
+2007
+2013
+2007
+2007
 2007
 2007
 2008
@@ -1682,43 +1727,57 @@ Entrata in vigore
 2008
 2007
 2008
+2013
 2008
 2012
 2007
 2010
 2007
 2010
-2008
-2007
 
-0.440.8
-
-Protezione e promozione della diversità delle espressioni culturali
+Protezione e promozione della diversità delle espressioni culturali. Conv.
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Ungheria
+Unione europea*
 Uruguay
+Venezuela
 Vietnam*
 Zimbabwe
 
+9 maggio
+18 dicembre
 18 gennaio
+28 maggio
 7 agosto
 15 maggio
 
+0.440.8
+
 Entrata in vigore
 
+2008
+2006 A
 2007
+2013
 2007
 2008
 
+9 agosto
+18 marzo
 18 aprile
+28 agosto
 7 novembre
 15 agosto
 
+2008
 2007
+2007
+2013
 2007
 2008
 
