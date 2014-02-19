@@ -4,8 +4,8 @@ sr: "0.274.132"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824"
 title: "Convention du 18 mars 1970 sur l'obtention des preuves à l'étranger en matière civile ou commerciale"
 lang: "fr"
-version: "2011-10-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824/20111031/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2824_2824_2824-20111031-fr-pdf-a.pdf"
+version: "2014-02-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824/20140220/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2824_2824_2824-20140220-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Conclue à La Haye le 18 mars 1970
 Approuvée par l’Assemblée fédérale le 9 juin 19941
 Instrument de ratification déposé par la Suisse le 2 novembre 1994
 Entrée en vigueur pour la Suisse le 1er janvier 1995
-(Etat le 31 octobre 2011)
+(Etat le 20 février 2014)
 
 Les Etats signataires de la présente Convention,
 Désirant faciliter la transmission et l’exécution des commissions rogatoires et promouvoir le rapprochement des diverses méthodes qu’ils utilisent à ces fins,
@@ -53,7 +53,7 @@ Art. 2 al. 1 de l’ AF du 9 juin 1994 (RO 1994 2807)
 
 0.274.132
 
-Procédure civile
+Procédure civile et entraide judiciaire
 
 Les commissions rogatoires sont transmises à l’Autorité centrale de l’Etat requis
 sans intervention d’une autre autorité de cet Etat.
@@ -117,7 +117,7 @@ rogatoire peut être adressée à son Autorité centrale.
 
 2
 
-Obtention des preuves à l'étranger en matière civile ou commerciale
+Obtention des preuves à l’étranger en matière civile ou commerciale. Conv.
 
 0.274.132
 
@@ -158,7 +158,7 @@ l’Etat requis ou d’une demande formulée à cet effet par une partie intére
 
 0.274.132
 
-Procédure civile
+Procédure civile et entraide judiciaire
 
 Art. 11
 La commission rogatoire n’est pas exécutée pour autant que la personne qu’elle vise
@@ -207,7 +207,7 @@ une personne habilitée à cet effet, après avoir obtenu le consentement de l�
 requérante. En demandant celui-ci, l’autorité requise indique le montant approximatif des frais qui résulteraient de cette intervention. Le consentement implique pour
 4
 
-Obtention des preuves à l'étranger en matière civile ou commerciale
+Obtention des preuves à l’étranger en matière civile ou commerciale. Conv.
 
 0.274.132
 
@@ -258,7 +258,7 @@ Tout Etat contractant peut déclarer que les actes d’instruction prévus ci-de
 
 0.274.132
 
-Procédure civile
+Procédure civile et entraide judiciaire
 
 Art. 18
 Tout Etat contractant peut déclarer qu’un agent diplomatique ou consulaire ou un
@@ -311,7 +311,7 @@ e.
 
 la personne visée par l’acte d’instruction peut invoquer les dispenses et interdictions prévues à l’art. 11.
 
-Obtention des preuves à l'étranger en matière civile ou commerciale
+Obtention des preuves à l’étranger en matière civile ou commerciale. Conv.
 
 0.274.132
 
@@ -349,7 +349,7 @@ déclare que des commissions rogatoires peuvent être transmises à ses autorit�
 
 0.274.132
 
-Procédure civile
+Procédure civile et entraide judiciaire
 
 b.
 
@@ -397,24 +397,21 @@ La présente Convention remplacera, dans les rapports entre les Etats qui l’au
 ratifiée, les art. 8 à 16 des Conventions relatives à la procédure civile, respectivement signées à La Haye le 17 juillet 19052 et le 1er mars 19543, dans la mesure où
 lesdits Etats sont Parties à l’une ou l’autre de ces Conventions.
 Art. 30
-La présente Convention ne porte pas atteinte à l’application de l’arti. 23 de la Convention de 19054, ni de l’art. 24 de celle de 19545.
+La présente Convention ne porte pas atteinte à l’application de l’arti. 23 de la Convention de 1905, ni de l’art. 24 de celle de 1954.
 Art. 31
 Les accords additionnels aux Conventions de 1905 et de 1954, conclus par les Etats
 contractants, sont considérés comme également applicables à la présente Convention, à moins que les Etats intéressés n’en conviennent autrement.
 
 2
 3
-4
-5
 
 8
 
-[RS 12 249. RO 2009 7101]. Voir actuellement la Conv. du 1er mars 1954 (RS 0.274.12).
-RS 0.274.12
-[RS 12 249. RO 2009 7101]. Voir actuellement la Conv. du 1er mars 1954 (RS 0.274.12).
+[RS 12 249. RO 2009 7101]
+
 RS 0.274.12
 
-Obtention des preuves à l'étranger en matière civile ou commerciale
+Obtention des preuves à l’étranger en matière civile ou commerciale. Conv.
 
 0.274.132
 
@@ -465,7 +462,7 @@ session de la Conférence de La Haye de droit international privé.
 
 0.274.132
 
-Procédure civile
+Procédure civile et entraide judiciaire
 
 Elle sera ratifiée et les instruments de ratification seront déposés auprès du Ministère
 des Affaires Etrangères des Pays-Bas.
@@ -477,7 +474,7 @@ Art. 39
 Tout Etat non représenté à la Onzième session de la Conférence de La Haye de droit
 international privé qui est Membre de la Conférence ou de l’Organisation des
 Nations Unies ou d’une institution spécialisée de celle-ci ou Partie au Statut de la
-Cour internationale de Justice6 pourra adhérer à la présente Convention après son
+Cour internationale de Justice4 pourra adhérer à la présente Convention après son
 entrée en vigueur en vertu de l’art. 38, al. 1.
 L’instrument d’adhésion sera déposé auprès du Ministère des Affaires Etrangères
 des Pays-Bas.
@@ -496,13 +493,13 @@ Etrangères des Pays-Bas.
 La Convention entrera en vigueur, pour les territoires visés par l’extension, le
 soixantième jour après la notification mentionnée à l’alinéa précédent.
 
-6
+4
 
 10
 
 RS 0.193.501
 
-Obtention des preuves à l'étranger en matière civile ou commerciale
+Obtention des preuves à l’étranger en matière civile ou commerciale. Conv.
 
 0.274.132
 
@@ -555,9 +552,9 @@ de La Haye de droit international privé.
 
 0.274.132
 
-Procédure civile
+Procédure civile et entraide judiciaire
 
-Champ d’application le 31 octobre 20117
+Champ d’application le 20 février 20145
 Etats parties
 
 Ratification
@@ -600,9 +597,10 @@ Lettonie* a
 Liechtenstein* a
 Lituanie* a
 Luxembourg*
-Malte* a
+Malte* a d
 Maroca
 Mexique* a
+Monaco* a
 
 8 juillet
 16 juillet
@@ -642,8 +640,9 @@ Mexique* a
 24 février
 24 mars
 27 juillet
+17 janvier
 
-7
+5
 
 12
 
@@ -687,6 +686,7 @@ Entrée en vigueur
 2011 A
 2011 A
 1989 A
+1986 A
 
 11 juillet
 22 novembre
@@ -723,9 +723,6 @@ Entrée en vigueur
 23 novembre
 12 mars
 24 septembre
-22 novembre
-22 novembre
-13 janvier
 
 1998
 2011
@@ -762,14 +759,19 @@ Entrée en vigueur
 2009
 2002
 1977
-2011
+
+22 novembre
+13 janvier
+13 janvier
+
 2011
 1995
+1995
 
-RO 2005 1139 4989 et 2012 101. Une version du champ d’application mise à jour est
-publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
+RO 2005 1139 4989, 2012 101 et 2014 583. Une version du champ d’application mise à
+jour est publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
 
-Obtention des preuves à l'étranger en matière civile ou commerciale
+Obtention des preuves à l’étranger en matière civile ou commerciale. Conv.
 
 0.274.132
 
@@ -780,7 +782,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Monaco* a
 Norvège*
 Pays-Bas*
 Aruba*
@@ -812,7 +813,6 @@ Turquie*
 Ukraine* a
 Venezuela* a
 
-17 janvier
 3 août
 8 avril
 28 mai
@@ -828,7 +828,6 @@ Venezuela* a
 16 avril
 16 septembre
 
-1986 A
 1972
 1981
 1986
@@ -844,7 +843,6 @@ Venezuela* a
 1980 A
 1980 A
 
-13 janvier
 7 octobre
 7 juin
 27 juillet
@@ -860,7 +858,6 @@ Venezuela* a
 15 juin
 15 novembre
 
-1995
 1972
 1981
 1986
@@ -941,8 +938,6 @@ Venezuela* a
 a
 b
 
-c
-
 Entrée en vigueur
 
 Réserves et déclarations.
@@ -959,7 +954,6 @@ Hong Kong est devenue une Région administrative spéciale (RAS) de la Républiq
 populaire de Chine. En vertu de la déclaration sino-britannique due 19 déc. 1984,
 les accords qui étaient applicables à Hong Kong avant sa rétrocession à la République
 populaire de Chine demeurent applicables à la RAS.
-Suite à une déclaration de la République populaire de Chine du 16 déc. 1999,
 
 13
 
@@ -967,7 +961,11 @@ Suite à une déclaration de la République populaire de Chine du 16 déc. 1999,
 
 Etats parties
 
-Procédure civile
+c
+
+d
+
+Procédure civile et entraide judiciaire
 
 Ratification
 Adhésion (A)
@@ -976,8 +974,14 @@ succession (S)
 
 Entrée en vigueur
 
+Suite à une déclaration de la République populaire de Chine du 16 déc. 1999,
 la convention est applicable à la Région administrative spéciale de Macao à partir du
 20 déc. 1999.
+Le 1er août 2012 Malte a déclaré que son adhésion à la Convention ne sera effective
+qu’après l’accomplissement des procédures relatives à ladite adhésion au sein de l’UE et,
+en particulier, l’adoption d’une décision du Conseil autorisant Malte à adhérer à la
+Convention. Lorsque cette décision aura été adoptée, Malte notifiera au dépositaire la date
+à laquelle ladite Convention s’appliquera à Malte.
 
 Réserves et déclarations
 Suisse
@@ -1006,17 +1010,18 @@ Conformément à l’art. 35, al. 2, la Suisse déclare, s’agissant de l’art
 magistrats de l’autorité requérante d’un autre Etat contractant peuvent assister à
 l’exécution d’une commission rogatoire s’ils ont obtenu l’autorisation préalable de
 l’autorité d’exécution.
+
+14
+
+Obtention des preuves à l’étranger en matière civile ou commerciale. Conv.
+
+0.274.132
+
 5. Ad art. 15, 16 et 17
 Conformément à l’art. 35, la Suisse déclare que l’obtention des preuves selon les
 art. 15, 16 et 17 est subordonnée à une autorisation préalable du Département fédéral
 de justice et police. La demande d’autorisation doit être adressée à l’autorité centrale
 du canton où aura lieu l’acte d’instruction.
-14
-
-Obtention des preuves à l'étranger en matière civile ou commerciale
-
-0.274.132
-
 6. Ad art. 23
 Conformément à l’art. 23, la Suisse déclare que les commissions rogatoires qui ont
 pour objet une procédure «pre-trial discovery of documents» ne seront pas exécutées
@@ -1058,4 +1063,4 @@ Département fédéral de Justice et Police, DFJP, Office fédéral de la justic
 
 16
 
-Procédure civile
+Procédure civile et entraide judiciaire
