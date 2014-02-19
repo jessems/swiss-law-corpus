@@ -4,8 +4,8 @@ sr: "0.274.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2809_2809_2809"
 title: "Convention du 15 novembre 1965 relative à la signification et la notification à l'étranger des actes judiciaires et extrajudiciaires en matière civile ou commerciale (avec annexe)"
 lang: "fr"
-version: "2014-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2809_2809_2809/20140123/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2809_2809_2809-20140123-fr-pdf-a.pdf"
+version: "2014-02-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2809_2809_2809/20140220/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2809_2809_2809-20140220-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 9 juin 19941
 Instrument de ratification déposé par la Suisse le 2 novembre 1994
 Entrée en vigueur pour la Suisse le 1er janvier 1995
 
-(Etat le 23 janvier 2014)
+(Etat le 20 février 2014)
 
 Les Etats signataires de la présente Convention,
 désirant créer les moyens appropriés pour que les actes judiciaires et extrajudiciaires
@@ -57,7 +57,7 @@ Art. 1 al. 1 de l’AF du 9 juin 1994 (RO 1994 2807)
 
 0.274.131
 
-Procédure civile
+Procédure civile et entraide judiciaire
 
 Art. 3
 L’autorité ou l’officier ministériel compétents selon les lois de l’Etat d’origine
@@ -140,7 +140,7 @@ compétents de l’Etat de destination.
 
 0.274.131
 
-Procédure civile
+Procédure civile et entraide judiciaire
 
 Art. 11
 La présente Convention ne s’oppose pas à ce que des Etats contractants s’entendent
@@ -237,7 +237,7 @@ Le présent article ne s’applique pas aux décisions concernant l’état des 
 
 0.274.131
 
-Procédure civile
+Procédure civile et entraide judiciaire
 
 Chapitre II Actes extrajudiciaires
 Art. 17
@@ -345,7 +345,7 @@ RS 0.274.12
 
 0.274.131
 
-Procédure civile
+Procédure civile et entraide judiciaire
 
 Art. 27
 La présente Convention entrera en vigueur le soixantième jour après le dépôt du
@@ -425,7 +425,7 @@ de La Haye de droit international privé.
 
 0.274.131
 
-Procédure civile
+Procédure civile et entraide judiciaire
 
 Annexe à la convention
 Formules de demande et d’attestation
@@ -523,7 +523,7 @@ Rayer les mentions inutiles.
 
 0.274.131
 
-Procédure civile
+Procédure civile et entraide judiciaire
 
 Eléments essentiels de l’acte
 Convention relative à la signification et à la notification à l’étranger des actes
@@ -557,7 +557,7 @@ Actes judiciaires et extrajudiciaires en matière civile ou commerciale. Conv.
 
 0.274.131
 
-Champ d’application le 23 janvier 20148
+Champ d’application le 20 février 20148
 Etats parties
 
 Ratification
@@ -584,7 +584,8 @@ Iles Ashmore et Cartier
 12 août
 Iles Cocos
 12 août
-Territoire antarctique australien
+Territoire antarctique
+australien
 12 août
 Territoire de l’Ile de Heard et
 des Iles Mc Donald
@@ -761,7 +762,7 @@ Entrée en vigueur
 
 1994
 
-RO 1995 934, 2003 733, 2006 2117, 2009 3639, 2011 2291, 2014 397.
+RO 1995 934, 2003 733, 2006 2117, 2009 3639, 2011 2291, 2014 397, 581.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -771,7 +772,7 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 
 Etats parties
 
-Procédure civile
+Procédure civile et entraide judiciaire
 
 Ratification
 Adhésion (A)
@@ -809,7 +810,7 @@ Macédoine*
 23 décembre
 Malawi
 25 novembre
-Malte*
+Malte* c
 24 février
 Maroc*
 24 mars
@@ -910,21 +911,6 @@ Entrée en vigueur
 7 septembre
 1er septembre
 1er décembre
-1er octobre
-1er novembre
-1er juin
-1er février
-1er novembre
-1er septembre
-1er octobre
-1er août
-2 janvier
-27 juillet
-1er septembre
-25 février
-1er janvier
-1er avril
-10 février
 
 1969
 1972
@@ -942,7 +928,22 @@ Entrée en vigueur
 1975
 2009
 1972
-2011
+
+1er novembre
+1er juin
+1er février
+1er novembre
+1er septembre
+1er octobre
+1er août
+2 janvier
+27 juillet
+1er septembre
+25 février
+1er janvier
+1er avril
+10 février
+
 2011
 2000
 2013
@@ -1015,6 +1016,8 @@ a
 
 b
 
+c
+
 0.274.131
 
 Entrée en vigueur
@@ -1064,6 +1067,11 @@ déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, 
 devenue une Région administrative spéciale (RAS) de la République populaire de Chine.
 En vertu de la déclaration chinoise du 13 avril 1987, la convention est également
 applicable à la RAS Macao à partir du 20 déc. 1999.
+Le 1er août 2012 Malte a déclaré que son adhésion à la Convention ne sera effective
+qu’après l’accomplissement des procédures relatives à ladite adhésion au sein de l’UE et,
+en particulier, l’adoption d’une décision du Conseil autorisant Malte à adhérer à la
+Convention. Lorsque cette décision aura été adoptée, Malte notifiera au dépositaire la date
+à laquelle ladite Convention s’appliquera à Malte.
 
 Réserves et déclarations
 Suisse9
@@ -1073,10 +1081,6 @@ exclusive entre les Etats contractants. Elle considère en particulier que des a
 le destinataire effectif est domicilié à l’étranger ne sauraient être notifiés ou signifiés
 à une entité juridique non autorisée à les recevoir dans le pays où ils ont été dressés
 sans déroger notamment aux art. 1 et 15, al. 1, let. b, de la convention.
-2. Ad art. 2 et 18
-Conformément à l’art. 21, al. 1, let. a, la Suisse désigne les autorités cantonales
-énumérées ci-après en tant qu’autorités centrales au sens des art. 2 et 18 de la
-convention. Les demandes en vue de signification ou de notification d’actes pourront
 
 9
 
@@ -1086,8 +1090,12 @@ Art. 1 al. 3 de l’AF du 9 juin 1994 (RO 1994 2807)
 
 0.274.131
 
-Procédure civile
+Procédure civile et entraide judiciaire
 
+2. Ad art. 2 et 18
+Conformément à l’art. 21, al. 1, let. a, la Suisse désigne les autorités cantonales
+énumérées ci-après en tant qu’autorités centrales au sens des art. 2 et 18 de la
+convention. Les demandes en vue de signification ou de notification d’actes pourront
 également être adressées au Département fédéral de justice et police à Berne, qui se
 chargera de les transmettre aux autorités centrales compétentes.
 3. Ad art. 5, al. 3
@@ -1107,6 +1115,7 @@ son territoire, des voies de transmission prévues aux art. 8 et 10.
 6. Ad art. 9
 Conformément à l’art. 21, al. 1, let. c, la Suisse désigne les autorités centrales cantonales en tant qu’autorités compétentes pour recevoir les actes transmis par la voie
 consulaire selon l’art. 9 de la convention.
+
 Liste des autorités suisses10
 a) Autorités centrales cantonales
 Une liste mise à jour des autorités centrales cantonales avec leurs coordonnées peut
