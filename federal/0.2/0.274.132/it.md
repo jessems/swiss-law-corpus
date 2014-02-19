@@ -4,8 +4,8 @@ sr: "0.274.132"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824"
 title: "Convenzione del 18 marzo 1970 sull'assunzione all'estero delle prove in materia civile o commerciale"
 lang: "it"
-version: "2011-10-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824/20111031/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2824_2824_2824-20111031-it-pdf-a.pdf"
+version: "2014-02-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824/20140220/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2824_2824_2824-20140220-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 9 giugno 19942
 Istrumento di ratificazione depositato dalla Svizzera il 2 novembre 1994
 Entrata in vigore per la Svizzera il 1° gennaio 1995
 
-(Stato 31 ottobre 2011)
+(Stato 20 febbraio 2014)
 
 Gli Stati firmatari della presente Convenzione,
 desiderando facilitare la trasmissione e l’esecuzione delle Commissioni rogatorie
@@ -58,7 +58,7 @@ Art. 2 cpv. 1 del DF del 9 giu. 1994 (RU 1994 2807)
 
 0.274.132
 
-Procedura civile
+Procedura civile ed assistenza giudiziaria
 
 Le rogatorie vengono trasmesse all’Autorità centrale dello Stato richiesto senza l’intervento di un’altra autorità di tale Stato.
 Art. 3
@@ -122,7 +122,7 @@ rogatorio può essere inviato alla propria Autorità centrale.
 
 2
 
-Assunzione all’estero delle prove in materia civile o commerciale
+Assunzione all’estero delle prove in materia civile o commerciale. Conv.
 
 0.274.132
 
@@ -162,7 +162,7 @@ richiesto o di una domanda formulata a tal fine da una parte interessata.
 
 0.274.132
 
-Procedura civile
+Procedura civile ed assistenza giudiziaria
 
 Art. 11
 La rogatoria non viene eseguita se la persona interessata rifiuta di deporre in quanto
@@ -213,7 +213,7 @@ consenso, l’autorità richiesta indica l’ammontare approssimativo delle spes
 deriveranno da tale intervento. Il consenso implica l’obbligo di rimborsare le spese da
 4
 
-Assunzione all’estero delle prove in materia civile o commerciale
+Assunzione all’estero delle prove in materia civile o commerciale. Conv.
 
 0.274.132
 
@@ -267,7 +267,7 @@ possono essere compiuti senza sua previa autorizzazione.
 
 0.274.132
 
-Procedura civile
+Procedura civile ed assistenza giudiziaria
 
 Art. 18
 Ogni Stato contraente può dichiarare che un agente diplomatico o consolare o un
@@ -321,7 +321,7 @@ e)
 
 la persona cui l’atto istruttorio si riferisce può invocare i privilegi e gli obblighi di cui all’articolo 11.
 
-Assunzione all’estero delle prove in materia civile o commerciale
+Assunzione all’estero delle prove in materia civile o commerciale. Conv.
 
 0.274.132
 
@@ -367,7 +367,7 @@ di eseguire gli atti ai quali essa si applica in condizioni meno restrittive;
 0.274.132
 c)
 
-Procedura civile
+Procedura civile ed assistenza giudiziaria
 
 di permettere metodi a termini della propria legge o consuetudine interna, per
 ottenere le prove, diversi da quelli previsti dalla presente Convenzione.
@@ -410,7 +410,7 @@ gli articoli da 8 a 16 delle Convenzioni relative alla procedura civile, firmate
 rispettivamente il 17 luglio 19053 e il 1° marzo 19544, nella misura in cui i detti Stati
 sono Parti dell’una o dell’altra di tali Convenzioni.
 Art. 30
-La presente Convenzione non pregiudica l’applicazione dell’articolo 23 della Convenzione del 19055, né dell’articolo 24 di quella del 19546.
+La presente Convenzione non pregiudica l’applicazione dell’articolo 23 della Convenzione del 1905, né dell’articolo 24 di quella del 1954.
 Art. 31
 Gli accordi aggiuntivi alle Convenzioni del 1905 e del 1954, conclusi fra gli Stati
 contraenti sono ritenuti ugualmente applicabili alla presente Convenzione, a meno che
@@ -419,21 +419,16 @@ Art. 32
 Fatta salva l’applicazione degli articoli 29 e 31, la presente Convenzione non deroga
 alle Convenzioni di cui siano o saranno Parti gli Stati contraenti e che contengono
 delle disposizioni sulle materie regolate dalla presente Convenzione.
+
 3
 4
-5
-6
 
 8
 
-[CS 12 257. RU 2009 7101]. Vedi ora: Convenzione del 1° marzo 1954 relativa alla
-procedura civile (RS 0.274.12).
-RS 0.274.12
-[CS 12 257. RU 2009 7101]. Vedi ora: Convenzione del 1° marzo 1954 relativa alla
-procedura civile (RS 0.274.12).
+[CS 12 257. RU 2009 7101]
 RS 0.274.12
 
-Assunzione all’estero delle prove in materia civile o commerciale
+Assunzione all’estero delle prove in materia civile o commerciale. Conv.
 
 0.274.132
 
@@ -487,14 +482,14 @@ strumento di ratifica previsto dal comma 2 dell’articolo 37.
 
 0.274.132
 
-Procedura civile
+Procedura civile ed assistenza giudiziaria
 
 La Convenzione entrerà in vigore, per ogni Stato firmatario che la ratifichi successivamente, sessanta giorni dopo il deposito del proprio strumento di ratifica.
 Art. 39
 Ogni Stato non rappresentato all’Undicesima sessione della Conferenza dell’Aja sul
 diritto internazionale privato che sia Membro della Conferenza o dell’Organizzazione
 delle Nazioni Unite o di una istituzione specializzata di quest’ultima, o Parte dello
-Statuto della Corte internazionale di Giustizia 7 potrà aderire alla presente Convenzione dopo la sua entrata in vigore in base al primo comma dell’articolo 38.
+Statuto della Corte internazionale di Giustizia 5 potrà aderire alla presente Convenzione dopo la sua entrata in vigore in base al primo comma dell’articolo 38.
 Lo strumento di adesione sarà depositato presso il Ministero degli Affari Esteri dei
 Paesi Bassi.
 La Convenzione entrerà in vigore, per lo Stato aderente, sessanta giorni dopo il
@@ -523,13 +518,13 @@ La Convenzione sarà rinnovata tacitamente di cinque in cinque anni, salvo denun
 La denuncia, almeno sei mesi prima dello spirare del termine di cinque anni, sarà
 notificata al Ministero degli Affari Esteri dei Paesi Bassi.
 Essa potrà essere limitata ad alcuni dei territori ai quali si applica la Convenzione.
-7
+5
 
 10
 
 RS 0.193.501
 
-Assunzione all’estero delle prove in materia civile o commerciale
+Assunzione all’estero delle prove in materia civile o commerciale. Conv.
 
 0.274.132
 
@@ -573,9 +568,9 @@ sul diritto internazionale privato.
 
 0.274.132
 
-Procedura civile
+Procedura civile ed assistenza giudiziaria
 
-Campo d’applicazione 31 ottobre 20118
+Campo d’applicazione il 20 febbraio 20146
 Stati partecipanti
 
 Ratifica
@@ -612,11 +607,13 @@ Lettonia* a
 Liechtenstein* a
 Lituania* a
 Lussemburgo*
-Malta* a
+Malta* a d
 Maroccoa
 Messico* a
 Monaco* a
 Norvegia*
+Paesi Bassi*
+Aruba*
 
 16 luglio
 8 maggio
@@ -652,8 +649,10 @@ Norvegia*
 27 luglio
 17 gennaio
 3 agosto
+8 aprile
+28 maggio
 
-8
+6
 
 12
 
@@ -693,6 +692,8 @@ Entrata in vigore
 1989 A
 1986 A
 1972
+1981
+1986
 
 22 novembre
 13 gennaio
@@ -723,11 +724,6 @@ Entrata in vigore
 23 novembre
 12 marzo
 24 settembre
-22 novembre
-22 novembre
-13 gennaio
-13 gennaio
-7 ottobre
 
 2011
 1995
@@ -758,17 +754,26 @@ Entrata in vigore
 2009
 2002
 1977
-2011
+
+22 novembre
+13 gennaio
+13 gennaio
+7 ottobre
+7 giugno
+27 luglio
+
 2011
 1995
 1995
 1972
+1981
+1986
 
-RU 2005 1139 4989 e 2012 101.
+RU 2005 1139 4989, 2012 101 e 2014 583.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.dfae.admin.ch/trattati).
+(www.dfae.admin.ch/trattati).
 
-Assunzione all’estero delle prove in materia civile o commerciale
+Assunzione all’estero delle prove in materia civile o commerciale. Conv.
 
 0.274.132
 
@@ -781,8 +786,6 @@ successione (S)
 
 Entrata in vigore
 
-Paesi Bassi*
-Aruba*
 Polonia* a
 Portogallo*
 Regno Unito*
@@ -816,8 +819,6 @@ Turchia*
 Ucraina* a
 Ungheria* a
 
-8 aprile
-28 maggio
 13 febbraio
 12 marzo
 16 luglio
@@ -828,8 +829,6 @@ Ungheria* a
 16 aprile
 16 settembre
 
-1981
-1986
 1996 A
 1975
 1976
@@ -840,8 +839,6 @@ Ungheria* a
 1980 A
 1980 A
 
-7 giugno
-27 luglio
 11 luglio
 11 maggio
 14 settembre
@@ -852,8 +849,6 @@ Ungheria* a
 15 giugno
 15 novembre
 
-1981
-1986
 1998
 1975
 1976
@@ -956,7 +951,7 @@ Ungheria* a
 
 0.274.132
 
-Procedura civile
+Procedura civile ed assistenza giudiziaria
 
 Stati partecipanti
 
@@ -975,6 +970,7 @@ a
 b
 
 c
+d
 
 Entrata in vigore
 
@@ -985,8 +981,8 @@ Entrata in vigore
 1998
 
 Riserve e dichiarazioni.
-Le riserve e le dichiarazioni, eccetto quelle della Svizzera, non sono pubblicate nella RU. Il
-testo, in francese e inglese, può essere consultato sul sito Internet della Conferenza
+Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
+Il testo, in francese e inglese, può essere consultato sul sito Internet della Conferenza
 dell’Aja: http://hcch.e-vision.nl/index_fr.php oppure ottenuto presso la Direzione del
 diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 L’adesione è sottoposta a una procedura d’accettazione. La data d’entrata in vigore è quella
@@ -999,6 +995,11 @@ Kong prima della sua retrocessione alle Repubblica Popolare Cinese restano appli
 RAS.
 In base a una dichiarazione della Repubblica Popolare Cinese del 16 dic. 1999, la Conv. è
 applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di Macao.
+Il 1° ago. 2012 Malta ha dichiarato che la sua adesione alla Conv. sarà effettiva soltanto
+dopo la conclusione delle procedure relative a detta adesione in seno all’UE e,
+in particolare, soltanto dopo che il Consiglio avrà adottato una dec. che autorizzi Malta ad
+aderire alla Conv. Non appena la dec. sarà adottata, Malta notificherà al depositario la data
+a partire dalla quale la Conv. si applicherà a Malta.
 
 Riserve e dichiarazioni
 Svizzera
@@ -1015,17 +1016,16 @@ giudiziario possono pure essere indirizzate al Dipartimento federale di giustizi
 polizia a Berna che si incarica di trasmetterle alle autorità centrali competenti.
 3. Ad art. 4 commi 2 e 3
 Conformemente agli articoli 33 e 35, la Svizzera dichiara che per quanto concerne
-l’articolo 4 commi 2 e 3 le rogatorie ed i loro allegati devono essere redatti nella lingua dell’autorità richiesta, vale a dire in tedesco, francese o italiano oppure accompagnati da una traduzione in una di queste lingue, a seconda della regione della
-Svizzera in cui devono essere eseguite. I documenti che constatano l’esecuzione sono
-redatti nella lingua ufficiale dell’autorità richiesta (cfr. lista delle autorità svizzere più
-sotto).
+l’articolo 4 commi 2 e 3 le rogatorie ed i loro allegati devono essere redatti nella lingua dell’autorità richiesta, vale a dire in tedesco, francese o italiano oppure accom14
 
-14
-
-Assunzione all’estero delle prove in materia civile o commerciale
+Assunzione all’estero delle prove in materia civile o commerciale. Conv.
 
 0.274.132
 
+pagnati da una traduzione in una di queste lingue, a seconda della regione della
+Svizzera in cui devono essere eseguite. I documenti che constatano l’esecuzione sono
+redatti nella lingua ufficiale dell’autorità richiesta (cfr. lista delle autorità svizzere più
+sotto).
 4. Ad art. 8
 Conformemente all’articolo 35 comma 2, la Svizzera dichiara che per quanto riguarda
 l’articolo 8 i magistrati dell’autorità richiedente di un altro Stato contraente possono
@@ -1076,4 +1076,4 @@ Dipartimento federale di giustizia e polizia, DFGP, Ufficio federale di giustizi
 
 16
 
-Procedura civile
+Procedura civile ed assistenza giudiziaria
