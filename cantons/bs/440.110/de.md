@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "440.110"
 title: "Statut der Universität Basel"
 lang: "de"
-version: "2013-05-16"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/440.110/versions/2579/show_as_json"
+version: "2014-02-20"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/440.110/versions/3304/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4034"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Statut der Universität Basel
 
 (Universitätsstatut)
 
-Vom 3. Mai 2012 (Stand 16. Mai 2013)
+Vom 3. Mai 2012 (Stand 20. Februar 2014)
 
 Der Universitätsrat,
 
@@ -198,7 +198,8 @@ beschliesst:
 <sup>2</sup> Das Rektorat
 
 - a) hat ein Mitspracherecht bei der Zusammensetzung der Kommissionen für Entwicklungs- und Strukturpläne sowie für Berufungen und kann ein stimmberechtigtes Mitglied in diese Kommissionen delegieren;
-- b) verfügt über das Hausrecht in sämtlichen Räumlichkeiten der Universität.
+- b) \* kann universitäre Einheiten ausserhalb der Fakultät ermächtigen, akademische Grade zu verleihen;
+- c) verfügt über das Hausrecht in sämtlichen Räumlichkeiten der Universität.
 
 <sup>3</sup> Das Rektorat nimmt Stellung zu allen Anträgen inneruniversitärer Gremien an den Universitätsrat. Zu Handen des Universitätsrates bereitet das Rektorat insbesondere folgende Geschäfte vor und stellt Anträge:
 
@@ -283,7 +284,7 @@ beschliesst:
 - a) verleiht akademische Grade;
 - b) stellt der Regenz Antrag auf Erteilung und Entzug der Venia docendi und auf Verleihung des Titels Professorin bzw. Professor aufgrund spezifischer Qualifikationsverfahren;
 - c) erteilt Lehraufträge;
-- d) erlässt Studienordnungen, die vom Universitätsrat genehmigt werden;
+- d) erlässt Studienordnungen, die vom Universitätsrat genehmigt werden;[^2]
 - e) wird angehört bei der Schaffung und Aufhebung von Studienangeboten sowie von strukturellen Professuren in ihrem Bereich;
 - f) erarbeitet unter Beizug ihrer Gliederungseinheiten einen fakultären Entwicklungs- und Strukturplan. Sie formuliert zuhanden des Rektorates den Ausschreibungstext für die Berufung auf eine Professur aufgrund der vom Universitätsrat bewilligten Stellenfreigabe;
 - g) evaluiert die Bewerbungen und erstellt unter Berücksichtigung der Vorgaben des Rektorats bezüglich der akademischen Ausrichtung und des finanziellen Rahmens eine Liste ausgewählter Bewerberinnen und Bewerber zuhanden des Rektorats;
@@ -376,7 +377,7 @@ beschliesst:
 
 <sup>1</sup> Die Verfahren zur Berufung von Professorinnen und Professoren werden von der Fakultät in Absprache mit dem Rektorat und auf der Basis von Freigabebeschlüsse des Universitätsrates aus der Behandlung der Entwicklungs- und Strukturplänen ausgelöst. Verantwortlich für die Durchführung der Berufungsverfahren sind die Fakultäten. Die Wahl der Inhaberinnen bzw. Inhaber von strukturellen Professuren erfolgt durch den Universitätsrat.
 
-<sup>2</sup> Der Ablauf des Berufungsverfahrens ist in einer Ordnung[^2] geregelt, die vom Universitätsrat erlassen wird.
+<sup>2</sup> Der Ablauf des Berufungsverfahrens ist in einer Ordnung[^3] geregelt, die vom Universitätsrat erlassen wird.
 
 <sup>3</sup> Für die klinischen Professuren in der Medizinischen Fakultät werden Berufungsabläufe mit den anstellenden Spitälern koordiniert.
 
@@ -451,6 +452,7 @@ KB 20.06.2012
 | 25.04.2013 | 16.05.2013 | § 24 | aufgehoben | - |
 | 25.04.2013 | 16.05.2013 | § 27 Abs. 2, lit. a), ac) | geändert | - |
 | 25.04.2013 | 16.05.2013 | § 27 Abs. 2, lit. b), bb) | geändert | - |
+| 19.12.2013 | 20.02.2014 | § 11 Abs. 2, lit. b) | eingefügt | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -459,6 +461,7 @@ KB 20.06.2012
 | Erlass | 03.05.2012 | 01.08.2012 | Erstfassung | KB 20.06.2012 |
 | § 4 Abs. 5, Tabelle, "Gruppierung III:" / "" | 25.04.2013 | 16.05.2013 | geändert | - |
 | § 4 Abs. 5, Tabelle, "Gruppierung V:" / "" | 25.04.2013 | 16.05.2013 | geändert | - |
+| § 11 Abs. 2, lit. b) | 19.12.2013 | 20.02.2014 | eingefügt | - |
 | § 22 Abs. 1 | 25.04.2013 | 16.05.2013 | geändert | - |
 | § 22 Abs. 2 | 25.04.2013 | 16.05.2013 | geändert | - |
 | § 22 Abs. 3 | 25.04.2013 | 16.05.2013 | geändert | - |
@@ -469,4 +472,5 @@ KB 20.06.2012
 | § 27 Abs. 2, lit. b), bb) | 25.04.2013 | 16.05.2013 | geändert | - |
 
 [^1]: SG 442.400.
-[^2]: § 25 Abs. 2: Berufungsordnung der Universität Basel vom 25. 4. 2013, einzusehen unter http://www.unibs.ch, "Dokumente", "Rechtserlasse".
+[^2]: § 16 lit. d: Sämtliche Studien- und Prüfungsordnungen können beim Rechtsdienst der Universität Basel oder unter www.unibas.ch eingesehen werden.
+[^3]: § 25 Abs. 2: Berufungsordnung der Universität Basel vom 25. 4. 2013, einzusehen unter http://www.unibs.ch, "Dokumente", "Rechtserlasse".
