@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2014-02-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140203/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140203-de-pdf-a.pdf"
+version: "2014-02-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140220/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140220-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 3. Februar 2014)
+vom 16. Mai 2007 (Stand am 20. Februar 2014)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -246,7 +246,6 @@ Mägen, Blasen und Därme für den menschlichen Verzehr aus
 Drittländern sowie zur Aufhebung der Entscheidung
 2005/432/EG, ABl. L 312 vom 30.11.2007, S. 49;
 zuletzt geändert durch Durchführungsbeschluss 2013/436/EU,
-ABl. L 220 vom 17.8.2013, S. 46.
 
 20
 
@@ -263,8 +262,9 @@ Juli 2013 (AS 2013 2343), vom 6. Aug. 2013 (AS 2013 2487), vom 14. Aug. 2013 (AS
 2013 2697), vom 21. Aug. 2013 (AS 2013 2783), vom 19. Sept. 2013 (AS 2013 3249),
 vom 30. Sept. 2013 (AS 2013 3265), vom 6. Nov. 2013 (AS 2013 4005), vom 11. Nov.
 2013 (AS 2013 4089), vom 13. Nov. 2013 (AS 2013 4093), vom 11. Dez. 2013
-(AS 2013 5345), vom 12. Dez. 2013 (AS 2013 5491), vom 7. Jan. 2014 (AS 2014 203)
-und vom 24. Jan. 2014, in Kraft seit 3. Febr. 2014 (AS 2014 391).
+(AS 2013 5345), vom 12. Dez. 2013 (AS 2013 5491), vom 7. Jan. 2014 (AS 2014 203),
+vom 24. Jan. 2014 (AS 2014 391) und vom 18. Febr. 2014, in Kraft seit 20. Febr. 2014
+(AS 2014 509).
 
 916.443.106
 
@@ -274,6 +274,7 @@ Kategorie
 
 EU-Erlass
 
+ABl. L 220 vom 17.8.2013, S. 46.
 Entscheidung 2007/453/EG der Kommission vom
 29. Juni 2007 zur Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder Gebieten davon nach ihrem BSERisiko, ABl. L 172 vom 30.6.2007, S. 84;
 zuletzt geändert durch Durchführungsbeschluss 2013/429/EU,
@@ -294,8 +295,8 @@ Einfuhr von lebenden Equiden sowie von Equidensperma,
 -eizellen und -embryonen zulassen, und zur Änderung der
 Entscheidungen 93/195/EWG und 94/63/EG, ABl. L 73 vom
 11.3.2004, S. 1;
-zuletzt geändert durch Durchführungsbeschluss 2013/718/EU,
-ABl. L 326 vom 6.12.2013, S. 49.
+zuletzt geändert durch Durchführungsbeschluss 2014/86/EU,
+ABl. L 45 vom 15.2.2014, S. 24.
 
 4. Geflügel; Eintagsküken;
 Bruteier; spezifiziert
@@ -335,19 +336,19 @@ ABl. L 172 vom 25.6.2013, S. 32.
 Durchführungsbeschluss 2011/630/EU der Kommission vom
 20. September 2011 über die Einfuhr von Rindersperma in die
 Europäische Union, ABl. L 247 vom 24.9.2011, S. 32;
-zuletzt geändert durch Verordnung (EU) Nr. 519/2013,
-ABl. L 158 vom 10.6.2013, S. 74.
 
 5
 
 916.443.106
 
-Landwirtschaftliche Produktion
-
 Kategorie
+
+Landwirtschaftliche Produktion
 
 EU-Erlass
 
+zuletzt geändert durch Verordnung (EU) Nr. 519/2013,
+ABl. L 158 vom 10.6.2013, S. 74.
 7. Sperma von Hausschweinen
 
 Durchführungsbeschluss 2012/137/EU der Kommission vom 1.
@@ -752,8 +753,8 @@ und die Beurkundung für die Wiedereinfuhr von registrierten
 Renn-, Turnier- und für kulturelle Veranstaltungen bestimmten
 Pferden nach vorübergehender Ausfuhr, ABl. L 86 vom
 6.4.1993, S. 1;
-zuletzt geändert durch Durchführungsbeschluss 2013/416/EU,
-ABl. L 206 vom 2.8.2013, S. 9.
+zuletzt geändert durch Durchführungsbeschluss 2014/86/EU,
+ABl. L 45 vom 15.2.2014, S. 24.
 
 5. Schlachtequiden
 

@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2014-02-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140203/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140203-fr-pdf-a.pdf"
+version: "2014-02-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140220/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140220-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 3 février 2014)
+du 16 mai 2007 (Etat le 20 février 2014)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -260,8 +260,6 @@ de police sanitaire ainsi que les modèles de certificats pour
 l’importation de certains produits à base de viande et
 d’estomacs, vessies et boyaux traités destinés à la consommation humaine en provenance de pays tiers et abrogeant la
 décision 2005/432/CE, JO L 312 du 30.11.2007, p. 49;
-modifiée en dernier lieu par la décision d’exécution
-2013/436/UE, JO L 220 du 17.8.2013, p. 46.
 
 20
 
@@ -278,7 +276,8 @@ du 5 juin 2013 (RO 2013 1755), du 26 juin 2013 (RO 2013 2129), du 15 juil. 2013
 21 août 2013 (RO 2013 2783), du 30 sept. 2013 (RO 2013 3265), du 6 nov. 2013
 (RO 2013 4005), du 11 nov. 2013 (RO 2013 4089), du 13 nov. 2013 (RO 2013 4093), du
 11 déc. 2013 (RO 2013 5345), du 12 déc. 2013 (RO 2013 5491), du 7 janv. 2014
-(RO 2014 203) et du 24 janv. 2014, en vigueur depuis le 3 fév. 2014 (RO 2014 391).
+(RO 2014 203), du 24 janv. 2014 (RO 2014 391) et du 18 fév. 2014, en vigueur depuis le
+20 fév. 2014 (RO 2014 509).
 
 916.443.106
 
@@ -288,6 +287,8 @@ Catégorie
 
 Texte législatif de l’UE
 
+modifiée en dernier lieu par la décision d’exécution
+2013/436/UE, JO L 220 du 17.8.2013, p. 46.
 Décision 2007/453/CE de la Commission du 29 juin 2007
 déterminant le statut au regard de l’ESB des États membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
@@ -306,11 +307,11 @@ embryons de l’espèce équine
 Décision 2004/211/CE de la Commission du 6 janvier 2004
 établissant la liste des pays tiers et des parties de territoires de
 ces pays en provenance desquels les Etats membres autorisent
-les importations d’équidés vivants et de sperme, d’ovules et
-d’embryons de l’espèce équine, et modifiant les décisions
+les importations d’équidés vivants et de sperme, d’ovules
+et d’embryons de l’espèce équine, et modifiant les décisions
 93/195/CEE et 94/63/CE, JO L 73 du 11.3.2004, p. 1;
 modifiée en dernier lieu par la décision d’exécution
-2013/718/UE, JO L 326 du 6.12.2013, p. 49.
+2014/86/UE, JO L 45 du 15.2.2014, p. 24.
 
 4. volailles; poussins d’un
 jour; œufs à couver; œufs
@@ -781,7 +782,7 @@ requises pour la réadmission de chevaux enregistrés en vue
 des courses, de la compétition et de manifestations culturelles
 après exportation temporaire, JO L 86 du 6.4.1993, p. 1;
 modifiée en dernier lieu par la décision d’exécution
-2013/416/UE, JO L 206 du 2.8.2013, p. 9.
+2014/86/UE, JO L 45 du 15.2.2014, p. 24.
 
 5. équidés de boucherie
 
