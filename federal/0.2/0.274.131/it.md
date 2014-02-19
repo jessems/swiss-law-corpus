@@ -4,8 +4,8 @@ sr: "0.274.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2809_2809_2809"
 title: "Convenzione del 15 novembre 1965 relativa alla notificazione e alla comunicazione all'estero degli atti giudiziari e extragiudiziari in materia civile o commerciale"
 lang: "it"
-version: "2014-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2809_2809_2809/20140123/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2809_2809_2809-20140123-it-pdf-a.pdf"
+version: "2014-02-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2809_2809_2809/20140220/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2809_2809_2809-20140220-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 9 giugno 19942
 Istrumento di ratificazione depositato dalla Svizzera il 2 novembre 1994
 Entrata in vigore per la Svizzera il 1° gennaio 1995
 
-(Stato 23 gennaio 2014)
+(Stato 20 febbraio 2014)
 
 Gli Stati firmatari della presente Convenzione,
 desiderando creare i mezzi idonei affinché gli atti giudiziari e extragiudiziari che
@@ -56,7 +56,7 @@ Art. 1 cpv. 1 del DF del 9 giu. 1994 (RU 1994 2807).
 
 0.274.131
 
-Procedura civile
+Procedura civile e assistenza giudiziaria
 
 Art. 3
 L’Autorità o l’ufficiale ministeriale competenti in base alle leggi dello Stato di origine trasmette all’Autorità centrale dello Stato richiesto una richiesta in conformità al
@@ -147,7 +147,7 @@ la comunicazione diretta tra le loro rispettive autorità.
 
 0.274.131
 
-Procedura civile
+Procedura civile e assistenza giudiziaria
 
 Art. 12
 Le notificazioni o comunicazioni degli atti giudiziari provenienti da uno Stato contraente non possono dar luogo al pagamento o al rimborso di tasse o spese per i servizi dello Stato richiesto.
@@ -244,7 +244,7 @@ Il presente articolo non si applica alle decisioni che riguardano lo stato delle
 
 0.274.131
 
-Procedura civile
+Procedura civile e assistenza giudiziaria
 
 Capitolo II:
 Atti extragiudiziari
@@ -350,7 +350,7 @@ RS 0.274.12
 
 0.274.131
 
-Procedura civile
+Procedura civile e assistenza giudiziaria
 
 Art. 26
 La presente Convenzione è aperta alla firma degli Stati rappresentati alla Decima
@@ -435,7 +435,7 @@ Decima sessione della Conferenza dell’Aja di diritto internazionale privato.
 
 0.274.131
 
-Procedura civile
+Procedura civile e assistenza giudiziaria
 
 Allegato
 Modulo di domanda e di attestazione
@@ -519,7 +519,7 @@ Rayer les mentions inutiles
 
 0.274.131
 
-Procedura civile
+Procedura civile e assistenza giudiziaria
 
 Verso della domanda
 Verso de la demande
@@ -615,7 +615,7 @@ Rayer les mentions inutiles
 
 0.274.131
 
-Procedura civile
+Procedura civile e assistenza giudiziaria
 
 Elementi essenziali dell’atto
 Eléments essentiels de l’acte
@@ -679,9 +679,9 @@ Rayer les mentions inutiles.
 
 0.274.131
 
-Procedura civile
+Procedura civile e assistenza giudiziaria
 
-Campo d’applicazione il 23 gennaio 201411
+Campo d’applicazione il 20 febbraio 201411
 Stati partecipanti
 
 Ratifica
@@ -862,7 +862,7 @@ Germania*
 
 16
 
-RU 1995 934, 2003 733, 2006 2117, 2009 3639, 2011 2291 e 2014 397.
+RU 1995 934, 2003 733, 2006 2117, 2009 3639, 2011 2291, 2014 397 e 581.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -893,7 +893,7 @@ Lituania*
 Lussemburgo*
 Macedonia*
 Malawi
-Malta*
+Malta* c
 Marocco*
 Messico*
 Moldova*
@@ -984,28 +984,6 @@ Russia*
 1970
 1970
 
-27 luglio
-1970
-18 settembre 1983
-1° agosto
-2007
-4 giugno
-1994
-1° luglio
-2009
-13 ottobre
-1972
-24 gennaio
-1982
-1° dicembre 2002
-1° novembre 1995
-1° giugno
-2001
-7 settembre 1975
-1° settembre 2009
-1° dicembre 1972
-1° ottobre
-2011
 1° novembre 2011
 1° giugno
 2000
@@ -1073,6 +1051,27 @@ Russia*
 1° aprile
 1° dicembre
 
+27 luglio
+1970
+18 settembre 1983
+1° agosto
+2007
+4 giugno
+1994
+1° luglio
+2009
+13 ottobre
+1972
+24 gennaio
+1982
+1° dicembre 2002
+1° novembre 1995
+1° giugno
+2001
+7 settembre 1975
+1° settembre 2009
+1° dicembre 1972
+
 1970
 1970
 1970
@@ -1090,7 +1089,7 @@ Russia*
 
 0.274.131
 
-Procedura civile
+Procedura civile e assistenza giudiziaria
 
 Stati partecipanti
 
@@ -1184,6 +1183,10 @@ a
 
 b
 
+a
+
+18
+
 Entrata in vigore
 
 1994
@@ -1210,23 +1213,21 @@ dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Maca
 una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In base
 alla dichiarazione cinese del 13 apr. 1987 la Conv. è applicabile dal 20 dic. 1999 alla
 RAS Macao.
-
-Riserve e dichiarazioni
-Svizzera12
-1. Ad Articolo 1
-1. Riferendosi all’articolo 1, la Svizzera ritiene che la Convenzione si applichi in
-maniera esclusiva tra Stati contraenti. In particolare ritiene che gli atti il cui destinatario effettivo è domiciliato all’estero non possano essere notificati o comunicati a
-12
-
-18
-
-Art. 1 cpv. 3 del DF del 9 giu. 1994 (RU 1994 2807).
+Il 1° ago. 2012 Malta ha dichiarato che la sua adesione alla Conv. sarà effettiva soltanto
+dopo la conclusione delle procedure relative a detta adesione in seno all’UE e, in particolare, soltanto dopo che il Consiglio avrà adottato una dec. che autorizzi Malta ad aderire
+alla Conv. Non appena la dec. sarà adottata, Malta notificherà al depositario la data a
+partire dalla quale la Conv. si applicherà a Malta.
 
 Notificazione e comunicazione all'estero degli atti giudiziari
 e extragiudiziari in materia civile o commerciale. Conv.
 
 0.274.131
 
+Riserve e dichiarazioni
+Svizzera12
+1. Ad Articolo 1
+1. Riferendosi all’articolo 1, la Svizzera ritiene che la Convenzione si applichi in
+maniera esclusiva tra Stati contraenti. In particolare ritiene che gli atti il cui destinatario effettivo è domiciliato all’estero non possano essere notificati o comunicati a
 un’entità giuridica non autorizzata a riceverli nel Paese in cui sono stati redatti senza
 derogare in particolare agli articoli 1 e 15 comma 1 lettera b) della Convenzione.
 2. Ad Articoli 2 e 18
@@ -1251,6 +1252,17 @@ all’uso, sul proprio territorio, delle vie di trasmissione previste negli arti
 6. Ad Articolo 9
 6. Conformemente all’articolo 21 comma 1 lettera c), la Svizzera designa le autorità
 centrali cantonali come autorità competenti a ricevere gli atti trasmessi per via consolare ai sensi dell’articolo 9 della Convenzione.
+
+12
+
+Art. 1 cpv. 3 del DF del 9 giu. 1994 (RU 1994 2807).
+
+19
+
+0.274.131
+
+Procedura civile e assistenza giudiziaria
+
 Elenco delle autorità svizzere13
 a) Autorità centrali cantonali
 Una lista aggiornata delle autorità centrali cantonali con gli indirizzi completi può
@@ -1261,13 +1273,7 @@ Dipartimento federale di giustizia e polizia, Ufficio federale di giustizia, 300
 
 13
 
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
-
-19
-
-0.274.131
-
 20
 
-Procedura civile
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).

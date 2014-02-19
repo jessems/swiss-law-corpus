@@ -4,8 +4,8 @@ sr: "0.274.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2809_2809_2809"
 title: "Übereinkommen vom 15. November 1965 über die Zustellung gerichtlicher und aussergerichtlicher Schriftstücke im Ausland in Zivil- oder Handelssachen (mit Anhang)"
 lang: "de"
-version: "2014-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2809_2809_2809/20140123/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2809_2809_2809-20140123-de-pdf-a.pdf"
+version: "2014-02-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2809_2809_2809/20140220/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2809_2809_2809-20140220-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 9. Juni 19942
 Schweizerische Ratifikationsurkunde hinterlegt am 2. November 1994
 Inkrafttreten für die Schweiz am 1. Januar 1995
 
-(Stand am 23. Januar 2014)
+(Stand am 20. Februar 2014)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 in dem Wunsch, durch geeignete Massnahmen sicherzustellen, dass gerichtliche und
@@ -55,7 +55,7 @@ Art. 1 Abs. 1 des BB vom 9. Juni 1994 (AS 1994 2807)
 
 0.274.131
 
-Zivilrechtspflege
+Zivilprozess und Rechtshilfe
 
 Art. 3
 Die nach dem Recht des Ursprungsstaats zuständige Behörde oder der nach diesem
@@ -146,7 +146,7 @@ sonst zuständige Personen des Bestimmungsstaats bewirken lassen darf.
 
 0.274.131
 
-Zivilrechtspflege
+Zivilprozess und Rechtshilfe
 
 Art. 11
 Dieses Übereinkommen schliesst nicht aus, dass Vertragsstaaten vereinbaren, zum
@@ -248,7 +248,7 @@ betreffen.
 
 0.274.131
 
-Zivilrechtspflege
+Zivilprozess und Rechtshilfe
 
 Kapitel II:
 Aussergerichtliche Schriftstücke
@@ -347,7 +347,7 @@ SR 0.274.12
 
 0.274.131
 
-Zivilrechtspflege
+Zivilprozess und Rechtshilfe
 
 Art. 25
 Unbeschadet der Artikel 22 und 24 berührt dieses Übereinkommen nicht die Übereinkommen, denen die Vertragsstaaten angehören oder angehören werden und die
@@ -434,7 +434,7 @@ Staat auf diplomatischem Weg eine beglaubigte Abschrift übermittelt wird.
 
 0.274.131
 
-Zivilrechtspflege
+Zivilprozess und Rechtshilfe
 
 Anhang zu dem Übereinkommen
 Muster für das Ersuchen und das Zustellungszeugnis
@@ -517,7 +517,7 @@ Rayer les mentions inutiles
 
 0.274.131
 
-Zivilrechtspflege
+Zivilprozess und Rechtshilfe
 
 Rückseite des Ersuchens
 Verso de la demande
@@ -614,7 +614,7 @@ Rayer les mentions inutiles
 
 0.274.131
 
-Zivilrechtspflege
+Zivilprozess und Rechtshilfe
 
 Angaben über den wesentlichen Inhalt des zuzustellenden Schriftstücks
 Eléments essentiels de l’acte
@@ -681,9 +681,9 @@ Rayer les mentions inutiles
 
 0.274.131
 
-Zivilrechtspflege
+Zivilprozess und Rechtshilfe
 
-Geltungsbereich am 23. Januar 201411
+Geltungsbereich am 20. Februar 201411
 Vertragsstaaten
 
 Ratifikation
@@ -887,8 +887,9 @@ Inkrafttreten
 1982
 1970
 
-AS 1995 934, 2003 733, 2006 2117, 2009 3639, 2011 2291 und 2014 397. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
-(www.eda.admin.ch/vertraege).
+AS 1995 934, 2003 733, 2006 2117, 2009 3639, 2011 2291, 2014 397 und 581.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 0.274.131
 
@@ -912,7 +913,7 @@ Lettland*
 Litauen*
 Luxemburg*
 Malawi*
-Malta*
+Malta* c
 Marokko*
 Mazedonien*
 Mexiko*
@@ -1037,7 +1038,17 @@ Nördlichen Marianen
 1. Juni
 7. September
 1. Dezember
-1. Oktober
+
+1989
+2013
+2000
+2006
+2002
+1995
+2001
+1975
+1972
+
 1. November
 1. September
 1. Juni
@@ -1069,16 +1080,6 @@ Nördlichen Marianen
 1. Juli
 10. Februar
 
-1989
-2013
-2000
-2006
-2002
-1995
-2001
-1975
-1972
-2011
 2011
 2009
 2000
@@ -1122,7 +1123,7 @@ Nördlichen Marianen
 
 0.274.131
 
-Zivilrechtspflege
+Zivilprozess und Rechtshilfe
 
 Vertragsstaaten
 
@@ -1233,6 +1234,8 @@ a
 
 b
 
+c
+
 18
 
 Inkrafttreten
@@ -1241,7 +1244,7 @@ Vorbehalte und Erklärungen
 Einwendungen
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
-der Haager Konferenz: http://hcch.e-vision.nl/index_fr.php eingesehen oder bei der
+der Haager Konferenz: http://www.hcch.net/index_de.php eingesehen oder bei der
 Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung
 des Vereinigten Königreiches in Hong Kong anwendbar. Seit dem 1. Juli 1997 bildet
@@ -1252,6 +1255,11 @@ Hong Kong anwendbar waren, auch in der SAR anwendbar.
 Vom 11. Februar 1999 bis zum 19. Dezember 1999 war das Übereinkommen auf Grund
 einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem
 20. Dezember 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 13. April 1987 ist das Übereinkommen seit dem 20. Dezember 1999 auch in der SAR Macau anwendbar.
+Am 1. August 2012 hat Malta erklärt, dass sein Beitritt zum Übereinkommen erst nach
+Abschluss der Verfahren innerhalb der EU betreffend den Beitritt zum erwähnten Übereinkommen erfolgen könne, insbesondere erst nachdem ein Beschluss des Rats vorliege,
+welcher Malta ermächtige, dem Übereinkommen beizutreten. Sobald dieser Beschluss
+gefasst sei, werde Malta dem Depositar das Datum mitteilen, ab welchem das erwähnte
+Übereinkommen für Malta anwendbar wird.
 
 Zustellung gerichtlicher und aussergerichtlicher Schriftstücke
 im Ausland in Zivil- oder Handelssachen. Übereink.
@@ -1294,7 +1302,7 @@ Art. 1 Abs. 3 des BB vom 9. Juni 1994 (AS 1994 2807)
 
 0.274.131
 
-Zivilrechtspflege
+Zivilprozess und Rechtshilfe
 
 Liste der schweizerischen Behörden13
 a) kantonale Zentralbehörden
