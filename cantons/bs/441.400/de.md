@@ -3,201 +3,279 @@ jurisdiction: "BS"
 number: "441.400"
 title: "Habilitationsordnung der Universität Basel"
 lang: "de"
-version: "2003-06-26"
-source: "https://www.lexfind.ch/tolv/19293/de"
+version: "2014-02-20"
+source: "https://www.lexfind.ch/tolv/223128/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4474"
 format: "pdf"
 ---
 
-Habilitation: O
+Habilitationsordnung
 
 441.400
 
 Habilitationsordnung der Universität Basel
-Vom 22. Mai 2003
-Der Universitätsrat der Universität Basel erlässt, gestützt auf § 9
-Ziff. 8 des Universitätsgesetzes vom 8. November 19951), folgende Ordnung:
+Vom 19. Dezember 2013 (Stand 20. Februar 2014)
+Der Universitätsrat der Universität Basel,
+gestützt auf § 25 des Vertrags zwischen den Kantonen Basel-Landschaft und Basel-Stadt über die
+gemeinsame Trägerschaft der Universität Basel vom 27. Juni 2006 1),
+beschliesst:
 
-i. allgemeine bestimmungen
+I. Allgemeine Bestimmungen
+§ 1
+
 Zweck
-§ 1. Diese Ordnung regelt das Verfahren zur Verleihung und zum
-Entzug der Lehrbefugnis, im Folgenden venia docendi, an der Universität Basel.
+
+Diese Ordnung regelt das Verfahren zur Verleihung und zum Entzug des Grades Dr. habil. sowie zur
+Verleihung und zum Entzug der Lehrbefugnis (venia docendi) an der Universität Basel.
 2
-Im Rahmen dieser Ordnung können die Fakultätsversammlungen ergänzende Bestimmungen erlassen, unter Vorbehalt der Genehmigung
-durch das Rektorat.
+Im Rahmen dieser Ordnung können die Fakultäten unter dem Vorbehalt der Genehmigung durch das
+Rektorat ergänzende Verfahrensbestimmungen erlassen.
+1
+
+§ 2
+
 Bedeutung und Ziel der Habilitation
-§ 2. Mit der Habilitation werden wissenschaftlich ausgewiesene Personen zu Privatdozentinnen bzw. Privatdozenten ernannt. Sie erhalten
-damit die venia docendi für einen Wissenschaftsbereich.
-2
-Die erfolgreiche Habilitation bestätigt dem Kandidaten bzw. der
-Kandidatin die Fähigkeit, einen Wissenschaftsbereich in Forschung
-und Lehre selbständig an der Universität zu vertreten.
+
+Mit der Habilitation wird wissenschaftlich ausgewiesenen Personen der Grad eines Dr. habil. erteilt.
+Die erfolgreiche Habilitation und der Grad Dr. habil. bestätigen die Fähigkeit, einen Wissenschaftsbereich in Forschung und Lehre zu vertreten.
 3
-Jede Privatdozentin bzw. jeder Privatdozent ist verpflichtet, wissenschaftlich tätig zu bleiben und eine Lehrveranstaltung im durchschnittlichen Umfang von zwei Semesterwochenstunden in dem Wissenschaftsbereich wahrzunehmen, für den die venia docendi erteilt worden ist. Anrechenbar sind auch Lehrveranstaltungen im Rahmen von
-transdisziplinären Programmen.
-4
-Die Fakultät kann auf begründetes Gesuch hin Habilitierte für maximal zwei aufeinander folgende Semester von der Lehrverpflichtung befreien.
+Die Habilitation gibt keinen Anspruch auf die Erteilung der Lehrbefugnis oder auf eine Anstellung an
+der Universität Basel.
+1
+2
+
+II. Habilitationsverfahren
+§ 3
+1
+
+Voraussetzungen für die Habilitation
+
+Voraussetzungen sind:
+a)
+Promotion an einer schweizerischen oder anerkannten ausländischen Hochschule,
+b)
+schriftliche Habilitationsleistung,
+c)
+Nachweis pädagogisch-didaktischer Fähigkeiten,
+d)
+Probevorlesung und Kolloquium.
+
+§ 4
+
+Schriftliche Habilitationsleistung
+
+Die schriftliche Habilitationsleistung ist ein selbständiger wissenschaftlicher Beitrag aus dem Wissenschaftsbereich, für den der Grad eines Dr. habil. erteilt wird.
+2
+Sie besteht aus einer Monographie oder aus einer Reihe wissenschaftlicher Arbeiten (Sammelhabilitation), wobei beide Arten der schriftlichen Habilitationsleistung gleichwertig sind.
+1
+
+§ 5
+
+Nachweis pädagogisch-didaktischer Fähigkeiten
+
+Pädagogisch-didaktische Fähigkeiten werden durch erfolgreiche Lehr- und Vortragserfahrung sowie
+durch den Besuch methodisch-didaktischer Weiterbildungen nachgewiesen.
+1
 
 1)
 
-SG 440.100.
+SG 442.400.
 
 1
-1. 10. 2003 65
+
+Habilitationsordnung
+
+§ 6
 
 441.400
 
-Organisation / Behörden / Personal
-
-Erlöschen und Wiederverleihung der venia docendi
-§ 3. Die Lehrbefugnis erlischt durch
-a) den Verzicht,
-b) die Übernahme einer hauptamtlichen bzw. die Annahme einer
-ständigen Lehrtätigkeit an einer Hochschule.
-2
-Die venia docendi kann ehemaligen Habilitierten der Universität
-Basel auf deren Gesuch hin wieder verliehen werden, wenn die venia
-docendi der Betreffenden aufgrund von Abs. 1 lit. b erloschen ist, sie
-diese Art von Tätigkeit an keiner anderen Hochschule mehr ausüben
-und die Voraussetzungen gemäss § 2 Abs. 2 dieser Ordnung nach wie
-vor erfüllt sind.
-3
-Liegt einer der in Abs. 1 aufgezählten Gründe vor, so stellt die Fakultät der Regenz Antrag auf Feststellung des Erlöschens der venia docendi.
-Entzug der venia docendi
-§ 4. Die Fakultät überprüft mindestens alle fünf Jahre, ob die Voraussetzungen gemäss § 2 Abs. 3 dieser Ordnung noch erfüllt sind.
-2
-Sind diese Voraussetzungen für die venia docendi nicht mehr erfüllt,
-stellt die Fakultät der Regenz Antrag auf Entzug.
-Stellung der Privatdozentinnen und Privatdozenten
-§ 5. Die Stellung der Privatdozentinnen und Privatdozenten, insbesondere deren Rechte und Pflichten, sind in separaten Erlassen geregelt.
-2
-Die Habilitation gibt keinen Anspruch auf Anstellung oder Gewährung eines Lehrauftrags.
-
-ii. habilitationsverfahren
-Voraussetzungen für die Habilitation
-§ 6. Voraussetzungen sind:
-a) Promotion an einer schweizerischen Hochschule bzw. ein Äquivalent,
-b) schriftliche Habilitationsleistung,
-c) Nachweis pädagogisch-didaktischer Fähigkeiten,
-d) Probevorlesung und Kolloquium.
-2
-Auf eine schriftliche Habilitationsleistung kann verzichtet werden,
-wenn sich die Habilitandin bzw. der Habilitand bereits an einer anderen Hochschule unter vergleichbaren Bedingungen für den Wissenschaftsbereich habilitiert hat, für den sie bzw. er sich an der Universität
-Basel bewirbt.
-
-2
-
-Habilitation: O
-
-441.400
-
-Schriftliche Habilitationsleistung
-§ 7. Die schriftliche Habilitationsleistung ist ein selbständiger wissenschaftlicher Beitrag aus dem Wissenschaftsbereich, für den die venia
-docendi erteilt werden soll
-2
-Sie besteht aus einer Monographie oder aus einer Reihe wissenschaftlicher Abhandlungen (Sammelhabilitation).
-Nachweis pädagogisch-didaktischer Fähigkeiten
-§ 8. Pädagogisch-didaktische Fähigkeiten werden in der Regel durch
-erfolgreiche Lehr- und Vortragserfahrung sowie durch den Besuch
-eines methodisch-didaktischen Grundkurses nachgewiesen.
 Probevorlesung und Kolloquium
-§ 9. Die Probevorlesung und das Kolloquium dienen dem Nachweis
-der Befähigung der Habilitandin bzw. des Habilitanden, wissenschaftliche Sachverhalte in didaktisch-methodisch fundierter Weise zu vermitteln.
-2
-An Stelle der Probevorlesung kann eine andere Form der Lehrveranstaltung treten.
+
+Die Probevorlesung und das Kolloquium dienen dem Nachweis der Befähigung der Kandidatin bzw.
+des Kandidaten, wissenschaftliche Sachverhalte in didaktisch-methodisch fundierter Weise zu vermitteln.
+1
+
+§ 7
+
 Habilitationsverfahren
-§ 10. Habilitationsgesuche werden bei der Fakultät eingereicht. Das
-Gesuch bezeichnet den Wissenschaftsbereich, für den die venia docendi erteilt werden soll. Gleichzeitig mit dem Gesuch werden folgende Unterlagen eingereicht:
-a) schriftliche Habilitationsleistung,
-b) Lebenslauf,
-c) Publikationsliste,
-d) Nachweis pädagogisch-didaktischer Fähigkeiten,
-e) eine Erklärung über etwaige frühere Habilitationsversuche.
+
+Das Habilitationsgesuch wird bei der Fakultät eingereicht. Es bezeichnet den Wissenschaftsbereich,
+für den der Grad Dr. habil. erteilt werden soll. Gleichzeitig mit dem Gesuch werden folgende Unterlagen eingereicht:
+a)
+schriftliche Habilitationsleistung,
+b)
+Lebenslauf,
+c)
+Publikationsliste,
+d)
+Nachweis pädagogisch-didaktischer Fähigkeiten.
+1
+
+Bei einer Verzögerung des Verfahrens kann sich die bzw. der Bewerbende mit dem Gesuch um Vermittlung an das Rektorat wenden.
 2
-Bei einer Verzögerung des Verfahrens kann sich die bzw. der Bewerbende mit der Bitte um Vermittlung an das Rektorat wenden.
+
+§ 8
+
 Überprüfung der formalen Voraussetzungen
-§ 11. Die Dekanin bzw. der Dekan überprüft, ob die formalen Voraussetzungen einer Habilitation erfüllt sind, und unterbreitet das Gesuch der Fakultät.
+
+Die Dekanin bzw. der Dekan überprüft, ob die formalen Voraussetzungen einer Habilitation erfüllt
+sind, und unterbreitet das Gesuch der Fakultät.
 2
-Die Fakultät entscheidet binnen zehn Wochen nach Einreichen des
-Gesuches über die Einleitung des Habilitationsverfahrens. Diese Frist
-steht während der vorlesungsfreien Zeit still.
+Die Fakultät entscheidet binnen zehn Wochen nach Einreichen des Gesuches über die Einleitung des
+Habilitationsverfahrens. Diese Frist steht während der vorlesungsfreien Zeit still.
 3
-Die Fakultäten können eine Kommission mit dem Habilitationsverfahren betrauen. Die Mitbestimmung der Gruppierungen muss dabei
-entsprechend dem Mitbestimmungsschlüssel der Fakultätsversammlung gewährleistet bleiben.
+Die Fakultät kann eine Kommission mit dem Habilitationsverfahren betrauen. Die angemessene Mitbestimmung der Gruppierungen wird dabei gewährleistet.
+1
 
-3
-1. 10. 2003 65
-
-441.400
-
-Organisation / Behörden / Personal
+§ 9
 
 Gutachtende
-§ 12. Die Fakultät wählt drei Gutachtende, davon in der Regel zwei
-externe Personen.
+
+Die Fakultät wählt drei Gutachtende, davon in der Regel zwei externe Personen.
+Die Kandidatin bzw. der Kandidat kann eine weitere Person als Gutachterin bzw. Gutachter benennen.
+1
 2
-Die Habilitandin bzw. der Habilitand kann eine weitere Person als
-Gutachterin bzw. Gutachter benennen.
+
+§ 10
+
 Zulassung zu Probevortrag und Kolloquium
-§ 13. Die Fakultät (bzw. die mit der Habilitation betraute Kommission) entscheidet nach Kenntnisnahme der Gutachten über die Zulassung zur Probevorlesung mit anschliessendem Kolloquium. Sie bestimmt das Thema der Probevorlesung aus den drei Vorschlägen der
-Habilitandin bzw. des Habilitanden. und teilt dem Bewerber bzw. der
-Bewerberin die Themenwahl spätestens zwei Wochen vor dem Termin
-mit.
-2
-Für die Probevorlesung soll die Habilitandin bzw. der Habilitand
-Themen wählen, die nicht unmittelbar den Gegenstand der Habilitationsschrift betreffen.
-3
-Der Beschluss der Fakultät über die Zulassung zur Probevorlesung
-ist der Bewerberin bzw. dem Bewerber spätestens sechs Monate nach
-der Einleitung des Habilitationsverfahrens mitzuteilen.
-Verleihung der venia docendi
-§ 14. Wenn die Fakultät nach Anhörung der Probevorlesung und des
-Kolloquiums befindet, der Bewerber bzw. die Bewerberin sei geeignet,
-so stellt und begründet sie bei der Regenz schriftlich den Antrag, die
-venia docendi für einen durch die Fakultät beschlossenen Wissenschaftsbereich zu erteilen. Aus ihm muss der Umfang des Wissenschaftsgebietes, für das die Lehrbefähigung verliehen wird, klar ersichtlich sein.
-2
-Wird die schriftliche Habilitationsleistung angenommen, die Probevorlesung und/oder das Kolloquium aber als ungenügend beurteilt, erhält die Habilitandin bzw. der Habilitand einmal Gelegenheit, im Rahmen des laufenden Habilitationsverfahrens eine neue Probevorlesung
-zu halten. Ein zweiter ungenügender Probevortrag führt zur Ablehnung der Habilitation.
-3
-Eine Umhabilitation, wie sie § 6 Abs. 2 vorsieht, kann unter dem Vorbehalt vorgenommen werden, dass der Nachweis pädagogisch-didaktischer Fähigkeiten nachträglich erbracht wird.
-4
-Die Regenz verleiht die venia docendi.
 
-4
+Die Fakultät (bzw. die mit der Habilitation betraute Kommission) entscheidet nach Kenntnisnahme
+der Gutachten über die Zulassung zur Probevorlesung mit anschliessendem Kolloquium. Sie bestimmt
+das Thema der Probevorlesung aus den drei Vorschlägen der Kandidatin bzw. des Kandidaten und teilt
+ihm bzw. ihr die Themenwahl spätestens zwei Wochen vor dem Termin mit.
+2
+Für die Probevorlesung soll die Kandidatin bzw. der Kandidat Themen wählen, die nicht in unmittel barem Zusammenhang mit dem Gegenstand der Habilitationsschrift stehen.
+3
+Der Beschluss der Fakultät über die Zulassung zur Probevorlesung ist der Kandidatin bzw. dem Kandidaten spätestens sechs Monate nach der Einleitung des Habilitationsverfahrens mitzuteilen.
+1
 
-Habilitation: O
+§ 11
+
+Verleihung des Grades eines Dr. habil.
+
+Wenn die Fakultät nach Anhörung der Probevorlesung und des Kolloquiums befindet, die Kandidatin
+bzw. der Kandidat sei geeignet, so stellt und begründet sie bei der Regenz schriftlich den Antrag, die
+Habilitation für einen durch die Fakultät beschlossenen Wissenschaftsbereich zu erteilen.
+2
+Wird die schriftliche Habilitationsleistung angenommen, die Probevorlesung und/oder das Kolloquium aber als ungenügend beurteilt, erhält die Kandidatin bzw. der Kandidat einmal Gelegenheit, im
+Rahmen des laufenden Habilitationsverfahrens eine neue Probevorlesung zu halten. Ein zweiter ungenügender Probevortrag führt zur Ablehnung der Habilitation.
+3
+Die Regenz verleiht aufgrund der angenommenen Habilitationsleistung, der bestandenen Probevorlesung und des bestandenen Kolloquiums den Grad eines Dr. habil.
+1
+
+2
+
+Habilitationsordnung
+
+§ 12
 
 441.400
 
 Ablehnung der Habilitation
-§ 15. Die Ablehnung muss die Fakultät der Habilitandin bzw. dem
-Habilitanden mittels begründeter Verfügung mitteilen.
+
+Die Ablehnung muss die Fakultät der Kandidatin bzw. dem Kandidaten mittels begründeter Verfügung mitteilen.
 2
-Bei Ablehnung der Habilitation kann das Verfahren nicht wiederholt
-werden.
+Bei Ablehnung der Habilitation kann das Verfahren nicht wiederholt werden.
 3
-Der Habilitandin bzw. dem Habilitanden steht das Recht auf Einsicht
-in die für den Entscheid massgebenden Akten zu.
-Antrittsvorlesung
-§ 16. Die Privatdozentinnen und Privatdozenten halten innerhalb
-eines Jahres nach der Verleihung der venia docendi eine öffentliche
-Antrittsvorlesung.
-Rechtsweg
-§ 17. Die Verfügungen betreffend die Verleihung und den Entzug der
-venia docendi können bei der vom Universitätsrat gewählten Rekurskommission angefochten werden.
+Der Kandidatin bzw. dem Kandidaten steht das Recht auf Einsicht in die für den Entscheid massge benden Akten zu.
+1
 
-iii. übergangs- und schlussbestimmungen
-Übergangsbestimmung
-§ 18. Diese Ordnung gilt für alle Habilitationsverfahren, die nach Inkrafttreten dieser Ordnung eingereicht werden. Für alle übrigen Habilitationsverfahren gilt die Ordnung über die Habilitation zum Privatdozenten an der Universität Basel vom 26. Februar 1975.
-Schlussbestimmung
-§ 19. Diese Ordnung ist zu publizieren; sie wird sofort wirksam.2)
-Diese Ordnung ersetzt die Ordnung über die Habilitation zum Privatdozenten an der Universität Basel vom 26. Februar 1975.
+§ 13
 
+Unlauteres wissenschaftliches Verhalten
+
+Wird vor der Verleihung festgestellt, dass die Kandidatin bzw. der Kandidat das Prüfungsverfahren
+unlauter beeinflusst oder wissentlich irreführende Angaben gemacht hat, so wird das Habilitationsverfahren eingestellt, oder im Zweifelsfall bis zur Klärung ausgesetzt. Der Kandidatin bzw. dem Kandidaten ist Gelegenheit zu geben, zu den gegen sie bzw. ihn erhobenen Vorwürfen Stellung zu nehmen.
 2
+Besteht die Habilitationsleistung ganz oder teilweise aus einem Plagiat, gilt die Habilitation als nicht
+bestanden.
+3
+Wird das Plagiat erst nach der Verleihung des Grades Dr. habil. festgestellt, so entzieht die Regenz
+auf Antrag der Fakultät den erteilten Grad.
+1
+
+III. Lehrbefugnis (venia docendi)
+§ 14
+
+Voraussetzung und Verfahren
+
+Auf Antrag der Fakultät erteilt die Regenz die Lehrbefugnis (venia docendi) und den Titel „Privatdozent“ bzw. „Privatdozentin“ als Auszeichnung erfolgreicher und positiv evaluierter universitärer Lehr tätigkeit sowie erfolgreicher Habilitation oder einer vergleichbaren Qualifikation an einer anderen
+Hochschule.
+1
+
+§ 15
+
+Lehrverpflichtung
+
+Mit der Annahme des Titels verpflichten sich Privatdozierende, eine unentgeltliche Lehrveranstal tung und deren Leistungsüberprüfung im Umfang von mindestens zwei Semesterwochenstunden an
+der Universität Basel durchzuführen.
+2
+Die Fakultät kann auf begründetes Gesuch hin Privatdozierende für maximal zwei aufeinander folgende Semester von der Lehrverpflichtung befreien.
+3
+Die Fakultät legt den Inhalt der Lehrverpflichtung fest.
+1
+
+§ 16
+
+Antrittsvorlesung
+
+Die Privatdozentinnen und Privatdozenten halten innerhalb eines Jahres nach der Verleihung der
+Lehrbefugnis eine öffentliche Antrittsvorlesung.
+1
+
+§ 17
+
+Überprüfung der wissenschaftlichen Voraussetzungen
+
+Die Fakultät überprüft alle fünf Jahre, ob die Voraussetzungen gemäss dieser Ordnung noch erfüllt
+sind und erstattet dem Regenzausschuss Bericht.
+2
+Werden die mit der Lehrbefugnis verbundenen und von der Fakultät festgelegten Verpflichtungen
+nicht oder nur teilweise erfüllt, so wird der Regenz der Entzug des Titels beantragt.
+1
+
+§ 18
+1
+
+Erlöschen der Lehrbefugnis bzw. des Titels
+
+Die Lehrbefugnis bzw. der Titel erlischt durch
+a)
+Verzicht;
+b)
+Übernahme einer hauptamtlichen Lehrtätigkeit an einer anderen Hochschule;
+c)
+Entzug durch die Regenz.
+
+3
+
+Habilitationsordnung
+
+§ 19
+
+441.400
+
+Rechtsweg
+
+Verfügungen gemäss dieser Habilitationsordnung können bei der Rekurskommission der Universität
+Basel angefochten werden.
+1
+
+IV. Übergangs- und Schlussbestimmungen
+§ 20
+
+Übergangsbestimmung
+
+Diese Ordnung gilt für alle Habilitationsverfahren, die nach Wirksamwerden dieser Ordnung eingereicht werden. Für frühere Habilitationsverfahren gilt die Habilitationsordnung der Universität Basel
+vom 22. Mai 2003.
+1
+
+Schlussbestimmung
+Diese Ordnung ist zu publizieren. Sie wird sofort wirksam. 2) Auf den gleichen Zeitpunkt wird die Habilitationsordnung der Universität Basel vom 22. Mai 2003 aufgehoben.
 
 2)
 
-Wirksam seit 26. 6. 2003.
+Wirksam seit 20. 2. 2014.
 
-5
-1. 10. 2003 65
+4
