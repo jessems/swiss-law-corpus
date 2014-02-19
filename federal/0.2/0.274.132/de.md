@@ -4,8 +4,8 @@ sr: "0.274.132"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824"
 title: "Übereinkommen vom 18. März 1970 über die Beweisaufnahme im Ausland in Zivil- oder Handelssachen"
 lang: "de"
-version: "2011-10-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824/20111031/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2824_2824_2824-20111031-de-pdf-a.pdf"
+version: "2014-02-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824/20140220/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2824_2824_2824-20140220-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 9. Juni 19942
 Schweizerische Ratifikationsurkunde hinterlegt am 2. November 1994
 Inkrafttreten für die Schweiz am 1. Januar 1995
 
-(Stand am 31. Oktober 2011)
+(Stand am 20. Februar 2014)
 
 Die Unterzeichnerstaaten dieses Übereinkommens
 in dem Wunsch, die Übermittlung und Erledigung von Rechtshilfeersuchen zu
@@ -51,7 +51,7 @@ Art. 2 Abs. 1 des BB vom 9. Juni 1994 (AS 1994 2807)
 
 0.274.132
 
-Zivilrechtspflege
+Zivilprozess und Rechtshilfe
 
 Art. 2
 Jeder Vertragsstaat bestimmt eine Zentrale Behörde, die von einer gerichtlichen
@@ -116,7 +116,7 @@ bekannt geben, in der ein Rechtshilfeersuchen abgefasst oder in die es übersetz
 
 2
 
-Beweisaufnahme im Ausland in Zivil- oder Handelssachen
+Beweisaufnahme im Ausland in Zivil- oder Handelssachen. Übereink.
 
 0.274.132
 
@@ -157,7 +157,7 @@ Das Rechtshilfeersuchen muss rasch erledigt werden.
 
 0.274.132
 
-Zivilrechtspflege
+Zivilprozess und Rechtshilfe
 
 Art. 10
 Bei der Erledigung des Rechtshilfeersuchens wendet die ersuchte Behörde geeignete
@@ -207,7 +207,7 @@ Auslagen irgendwelcher Art nicht verlangt werden.
 
 4
 
-Beweisaufnahme im Ausland in Zivil- oder Handelssachen
+Beweisaufnahme im Ausland in Zivil- oder Handelssachen. Übereink.
 
 0.274.132
 
@@ -255,7 +255,7 @@ vorherige Genehmigung aufgenommen werden darf.
 
 0.274.132
 
-Zivilrechtspflege
+Zivilprozess und Rechtshilfe
 
 Art. 17
 In Zivil- oder Handelssachen kann jede Person, die zu diesem Zweck ordnungsgemäss zum Beauftragten bestellt worden ist, im Hoheitsgebiet eines Vertragsstaats
@@ -295,7 +295,7 @@ so kann er alle Beweise aufnehmen, soweit dies nicht mit dem Recht des
 Staates, in dem Beweis aufgenommen werden soll, unvereinbar ist oder der
 nach den angeführten Artikeln erteilten Genehmigung widerspricht, und un-
 
-Beweisaufnahme im Ausland in Zivil- oder Handelssachen
+Beweisaufnahme im Ausland in Zivil- oder Handelssachen. Übereink.
 
 0.274.132
 
@@ -344,7 +344,7 @@ Bundesstaaten steht es frei, mehrere Zentrale Behörden zu bestimmen.
 
 0.274.132
 
-Zivilrechtspflege
+Zivilprozess und Rechtshilfe
 
 Art. 25
 Jeder Vertragsstaat, in dem mehrere Rechtssysteme bestehen, kann bestimmen, dass
@@ -407,7 +407,7 @@ g)
 
 den Bestimmungen des Kapitels II.
 
-Beweisaufnahme im Ausland in Zivil- oder Handelssachen
+Beweisaufnahme im Ausland in Zivil- oder Handelssachen. Übereink.
 
 0.274.132
 
@@ -417,7 +417,7 @@ Stelle der Artikel 8–16 der am 17. Juli 19053 und am 1. März 19544 in Den Haa
 unterzeichneten Übereinkünfte betreffend Zivilprozessrecht, soweit diese Staaten
 Vertragsparteien jener Übereinkünfte sind.
 Art. 30
-Dieses Übereinkommen berührt weder die Anwendung des Artikels 23 der Übereinkunft von 19055 noch die Anwendung des Artikels 24 der Übereinkunft von 19546.
+Dieses Übereinkommen berührt weder die Anwendung des Artikels 23 der Übereinkunft von 1905 noch die Anwendung des Artikels 24 der Übereinkunft von 1954.
 Art. 31
 Zusatzvereinbarungen zu den Übereinkünften von 1905 und 1954, die Vertragsstaaten geschlossen haben, sind auch auf das vorliegende Übereinkommen anzuwenden, es sei denn, dass die beteiligten Staaten etwas anderes vereinbaren.
 Art. 32
@@ -433,28 +433,21 @@ Hat ein Staat einen Vorbehalt gemacht, so kann jeder andere Staat, der davon ber
 gemacht hat.
 Art. 34
 Jeder Staat kann eine Erklärung jederzeit zurücknehmen oder ändern.
-
+Art. 35
+Jeder Vertragsstaat notifiziert dem Ministerium für Auswärtige Angelegenheiten der
+Niederlande bei der Hinterlegung seiner Ratifikations- oder Beitrittsurkunde oder zu
 3
 4
-5
-6
 
-[BS 12 277. AS 2009 7101]. Siehe heute: die Internationale Übereinkunft vom
-1. März 1954 (SR 0.274.12).
-SR 0.274.12
-[BS 12 277. AS 2009 7101]. Siehe heute: die Internationale Übereinkunft vom
-1. März 1954 (SR 0.274.12).
+[BS 12 277. AS 2009 7101]
 SR 0.274.12
 
 9
 
 0.274.132
 
-Zivilrechtspflege
+Zivilprozess und Rechtshilfe
 
-Art. 35
-Jeder Vertragsstaat notifiziert dem Ministerium für Auswärtige Angelegenheiten der
-Niederlande bei der Hinterlegung seiner Ratifikations- oder Beitrittsurkunde oder zu
 einem späteren Zeitpunkt die nach den Artikeln 2, 8, 24 und 25 bestimmten Behörden.
 Er notifiziert gegebenenfalls auf gleiche Weise:
 a)
@@ -494,16 +487,19 @@ Art. 39
 Jeder auf der Elften Tagung der Haager Konferenz für Internationales Privatrecht
 nicht vertretene Staat, der Mitglied der Konferenz oder der Vereinten Nationen oder
 einer ihrer Spezialorganisationen oder Vertragspartei des Statuts des Internationalen
+Gerichtshofs5 ist, kann diesem Übereinkommen beitreten, nachdem es gemäss Artikel 38 Absatz 1 in Kraft getreten ist.
+Die Beitrittsurkunde wird beim Ministerium für Auswärtige Angelegenheiten der
+Niederlande hinterlegt.
+5
 
 10
 
-Beweisaufnahme im Ausland in Zivil- oder Handelssachen
+SR 0.193.501
+
+Beweisaufnahme im Ausland in Zivil- oder Handelssachen. Übereink.
 
 0.274.132
 
-Gerichtshofs7 ist, kann diesem Übereinkommen beitreten, nachdem es gemäss Artikel 38 Absatz 1 in Kraft getreten ist.
-Die Beitrittsurkunde wird beim Ministerium für Auswärtige Angelegenheiten der
-Niederlande hinterlegt.
 Das Übereinkommen tritt für den beitretenden Staat am sechzigsten Tag nach Hinterlegung seiner Beitrittsurkunde in Kraft.
 Der Beitritt wirkt nur für die Beziehungen zwischen dem beitretenden Staat und den
 Vertragsstaaten, die erklären, dass sie diesen Beitritt annehmen. Diese Erklärung
@@ -527,17 +523,6 @@ Die Geltungsdauer des Übereinkommens verlängert sich, ausser im Fall der Künd
 Die Kündigung wird spätestens sechs Monate vor Ablauf der fünf Jahre dem Ministerium für Auswärtige Angelegenheiten der Niederlande notifiziert.
 Sie kann sich auf bestimmte Hoheitsgebiete beschränken, für die das Übereinkommen gilt.
 Die Kündigung wirkt nur für den Staat, der sie notifiziert hat. Für die anderen Vertragsstaaten bleibt das Übereinkommen in Kraft.
-
-7
-
-SR 0.193.501
-
-11
-
-0.274.132
-
-Zivilrechtspflege
-
 Art. 42
 Das Ministerium für Auswärtige Angelegenheiten der Niederlande notifiziert den in
 Artikel 37 bezeichneten Staaten, sowie den Staaten, die nach Artikel 39 beigetreten
@@ -546,7 +531,12 @@ a)
 
 jede Unterzeichnung und Ratifikation nach Artikel 37;
 
+11
+
+0.274.132
 b)
+
+Zivilprozess und Rechtshilfe
 
 den Tag, an dem dieses Übereinkommen nach Artikel 38 Absatz 1 in Kraft
 tritt;
@@ -580,9 +570,9 @@ diplomatischem Weg eine beglaubigte Abschrift übermittelt wird.
 
 0.274.132
 
-Beweisaufnahme im Ausland in Zivil- oder Handelssachen
+Beweisaufnahme im Ausland in Zivil- oder Handelssachen. Übereink.
 
-Geltungsbereich am 31. Oktober 20118
+Geltungsbereich am 20. Februar 20146
 Vertragsstaaten
 
 Ratifikation
@@ -618,7 +608,7 @@ Lettland* a
 Liechtenstein* a
 Litauen* a
 Luxemburg*
-Malta* a
+Malta* a d
 Marokkoa
 Mexiko* a
 Monaco* a
@@ -629,7 +619,6 @@ Polen* a
 Portugal*
 Rumänien* a
 Russlanda
-Schweden*
 
 16. Juli
 2010 B
@@ -701,8 +690,6 @@ Schweden*
 2003 B
 1. Mai
 2001 B
-2. Mai
-1975
 
 22. November 2011
 13. Januar
@@ -747,7 +734,9 @@ Schweden*
 12. März
 2002
 24. September 1977
-22. November 2011
+
+6
+
 22. November 2011
 13. Januar
 1995
@@ -766,19 +755,14 @@ Schweden*
 11. November 2005
 12. März
 2002
-1. Juli
-1975
 
-8
-
-AS 2005 1139 4989 und 2012 101. Eine aktualisierte Fassung des Geltungsbereiches
-findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2005 1139 4989, 2012 101 und 2014 583. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 13
 
 0.274.132
 
-Zivilrechtspflege
+Zivilprozess und Rechtshilfe
 
 Vertragsstaaten
 
@@ -788,6 +772,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Schweden*
 Schweiz*
 Serbien* a
 Seychellen* a
@@ -817,8 +802,9 @@ Guernsey*
 Insel Man*
 Jersey*
 Kaimaninseln*
-Zypern* a
 
+2. Mai
+1975
 2. November 1994
 2. Juli
 2010 B
@@ -859,6 +845,8 @@ Zypern* a
 3. Juli
 1986 B
 
+1. Juli
+1975
 1. Januar
 1995
 22. November 2011
@@ -905,8 +893,6 @@ Zypern* a
 6. Januar
 1987 B
 16. September 1980 B
-13. Januar
-1983 B
 
 25. Januar
 1980
@@ -919,8 +905,22 @@ Zypern* a
 7. März
 1987
 15. November 1980
+
+14
+
+0.274.132
+
+Beweisaufnahme im Ausland in Zivil- oder Handelssachen. Übereink.
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Zypern* a
+
 13. Januar
-1995
 
 *
 
@@ -928,13 +928,20 @@ a
 b
 
 c
+d
 
-14
+Inkrafttreten
+
+1983 B
+
+13. Januar
+
+1995
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
-der Haager Konferenz: http://hcch.e-vision.nl/index_fr.php eingesehen oder bei der
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
+der Haager Konferenz: http://www.hcch.net/index_de.php eingesehen oder bei der
 Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Der Beitritt unterliegt dem Annahmeverfahren. Das Datum des Inkrafttretens ist jenes
 zwischen der Schweiz und diesem Vertragsstaat, bzw. Hoheitsgebiet.
@@ -946,10 +953,11 @@ welche vor der Rückgabe an die Volksrepublik China in Hong Kong anwendbar waren
 auch in der SAR anwendbar.
 Auf Grund einer Erklärung der Volksrepublik China vom 16. Dez. 1999 ist das Übereink.
 seit dem 20. Dez. 1999 auf die Besondere Verwaltungsregion (SAR) Macau anwendbar.
-
-Beweisaufnahme im Ausland in Zivil- oder Handelssachen
-
-0.274.132
+Am 1. August 2012 hat Malta erklärt, dass sein Beitritt zum Übereinkommen erst nach
+Abschluss der Verfahren innerhalb der EU betreffend den Beitritt zum erwähnten Übereinkommen erfolgen könne, insbesondere erst nachdem ein Beschluss des Rats vorliege,
+welcher Malta ermächtige, dem Übereinkommen beizutreten. Sobald dieser Beschluss
+gefasst sei, werde Malta dem Depositar das Datum mitteilen, ab welchem das erwähnte
+Übereinkommen für Malta anwendbar wird.
 
 Vorbehalte und Erklärungen
 Schweiz
@@ -965,6 +973,13 @@ Gemäss Artikel 35 Absatz 1 bezeichnet die Schweiz als Zentralbehörden im Sinne
 von Artikel 2 und 24 des Übereinkommens die nachstehend genannten kantonalen
 Behörden. Ersuchen und Beweisaufnahme oder Vornahme einer anderen gerichtlichen Handlung werden nebst den genannten Zentralbehörden auch vom Eidgenössischen Justiz- und Polizeidepartement in Bern entgegengenommen und an die im
 Einzelfall zuständigen Zentralbehörden weitergeleitet.
+
+15
+
+0.274.132
+
+Zivilprozess und Rechtshilfe
+
 3. Zu Art. 4 Abs. 2 und 3
 Gemäss den Artikeln 33 und 35 erklärt die Schweiz, was Artikel 4 Absätze 2 und 3
 betrifft, dass die Rechtshilfeersuchen und deren Beilagen in der Sprache der ersuchten Behörde, d. h. auf deutsch, französisch oder italienisch abgefasst oder mit einer
@@ -981,13 +996,6 @@ Artikel 15, 16 und 17 eine vorherige Genehmigung voraussetzt, die vom Eidgenöss
 Gemäss Artikel 23 erklärt die Schweiz, dass Rechtshilfeersuchen, die ein «pre-trial
 discovery of documents»-Verfahren zum Gegenstand haben, abgelehnt werden,
 wenn:
-
-15
-
-0.274.132
-
-Zivilrechtspflege
-
 a)
 
 das Ersuchen keine direkte und notwendige Beziehung mit dem zugrunde
@@ -1013,8 +1021,21 @@ Eine aktualisierte Liste der kantonalen Zentralbehörden mit den vollständigen 
 www.rhf.admin.ch/rhf/de/home/zivil/behoerden/zentral.html
 Die örtlich zuständige schweizerische Behörde kann im Internet auf der Orts- und
 Gerichtsdatenbank Schweiz ermittelt werden: www.elorge.admin.ch
+
+16
+
+Beweisaufnahme im Ausland in Zivil- oder Handelssachen. Übereink.
+
+0.274.132
+
 b) Bundesbehörden
 Eidgenössisches Justiz- und Polizeidepartement, EJPD, Bundesamt für Justiz,
 3003 Bern.
 
-16
+17
+
+0.274.132
+
+18
+
+Zivilprozess und Rechtshilfe
