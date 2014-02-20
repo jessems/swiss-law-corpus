@@ -1,117 +1,205 @@
 ---
 jurisdiction: "TI"
 number: "421.110"
-title: "Regolamento della Legge sull’Università della Svizzera italiana, sulla Scuola universitaria professionale della Svizzera italiana e sugli Istituti di ricerca"
+title: "Regolamento della legge sull’Università della Svizzera italiana, sulla Scuola universitaria professionale della Svizzera italiana e sugli Istituti di ricerca"
 lang: "it"
-version: "2007-03-23"
-source: "https://www.lexfind.ch/tolv/124813/it"
+version: "2014-02-21"
+source: "https://www.lexfind.ch/tolv/124816/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22395"
 format: "pdf"
 ---
 
 5.3.1.1.1
 Regolamento
-della Legge sull’Università della Svizzera italiana, sulla Scuola universitaria
-professionale della Svizzera italiana e sugli Istituti di ricerca
-(del 13 marzo 2007)
+della legge sull’Università della Svizzera italiana,
+sulla Scuola universitaria professionale della Svizzera italiana
+e sugli Istituti di ricerca
+(del 18 febbraio 2014)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-vista la Legge sull’Università della Svizzera italiana, sulla Scuola universitaria professionale della
-Svizzera italiana e sugli Istituti di ricerca, del 3 ottobre 1995,
+vista la legge sull’Università della Svizzera italiana, sulla Scuola universitaria professionale della
+Svizzera italiana e sugli Istituti di ricerca del 3 ottobre 1995,
 decreta:
 Capitolo primo
-Università e Scuola universitaria professionale
-Competenze per la politica universitaria
-(art. 2, 3 e 8)
-1Il Consiglio di Stato, tramite il Dipartimento dell’educazione, della cultura e dello sport,
+Generalità
+Dipartimento competente
 Art. 1
-cura gli interessi del Ticino come cantone universitario negli o davanti agli organi confederati
-preposti alla politica universitaria e della ricerca scientifica e sovrintende alla collaborazione
-transfrontaliera in questi campi.
-2Il Consiglio dell’Università e il Consiglio della Scuola universitaria professionale della Svizzera
-italiana, curano, conformemente alla politica universitaria del Cantone, i rapporti diretti con
-università e scuole universitarie professionali svizzere ed estere, delegandoli agli organi loro
-subordinati per gli aspetti di loro competenza.
+Il Dipartimento dell’educazione, della cultura e dello sport (di seguito Dipartimento) è
+competente per l’applicazione della legge sull’Università della Svizzera italiana, sulla Scuola
+universitaria professionale della Svizzera italiana e sugli Istituti di ricerca del 3 ottobre 1995 (di
+seguito Legge) e del presente regolamento.
+Capitolo secondo
+Università della Svizzera italiana (USI) e Scuola universitaria professionale
+della Svizzera italiana (SUPSI)
+Politica universitaria
+1Il Consiglio di Stato, tramite il Dipartimento, cura gli interessi del Ticino come Cantone
+Art. 2
+universitario negli organi nazionali ed intercantonali preposti alla politica universitaria e della
+ricerca scientifica o dinanzi ad essi. Esso sovrintende alla collaborazione transfrontaliera in questi
+campi.
+2Il Consiglio dell’USI e il Consiglio della SUPSI curano, conformemente alla politica universitaria
+del Cantone, i rapporti diretti con università e scuole universitarie professionali svizzere ed estere,
+delegandoli agli organi loro subordinati per gli aspetti di loro competenza.
 3Rientrano segnatamente nella politica universitaria del Cantone e limitano l’autonomia degli
-organi dell’Università e della Scuola universitaria professionale:
+organi dell’USI e della SUPSI:
 a) gli aspetti di reciprocità che determinano conseguenze importanti per gli studenti ticinesi in
 altre università o scuole universitarie professionali;
 b) gli aspetti che determinano, anche indirettamente, conseguenze finanziarie rilevanti per il
 Cantone.
-4Il Consigliere di Stato Direttore del Dipartimento dell’educazione, della cultura e dello sport e il
-Presidente del Consiglio dell’Università rispettivamente della Scuola universitaria professionale
-rappresentano o concordano la rappresentanza nei diversi organi, secondo le competenze
-rispettive e le necessità di coordinamento.
-Commissione di ricorso
-(art. 7)
-1La Commissione indipendente di ricorso è composta di tre membri designati ogni
-Art. 2
-quattro anni; il Consiglio di Stato designa pure due supplenti.
-2Davanti alla Commissione si applica la procedura prevista per i ricorsi al Tribunale cantonale
-amministrativo secondo la Legge di procedura per le cause amministrative del 19 aprile 1966, con
-le seguenti particolarità:
-a) il ricorso è possibile contro le decisioni di diritto pubblico di organi universitari che non siano
-espressamente impugnabili davanti a organi superiori;
-b) la procedura davanti alla Commissione è introdotta con domanda scritta senza speciali
-requisiti;
-c) nei casi urgenti e nella procedura di conciliazione per rapporti di diritto privato la
-Commissione tratta oralmente la domanda.
-3In materia di voti e promozioni e in genere di valutazione delle prestazioni di uno studente,
-compresa la mancata ammissione per valutazione di titoli o curricoli di studio precedenti, il potere
-d’esame della Commissione è limitato all’arbitrio.
+4Il direttore del Dipartimento e il presidente dell’USI rispettivamente della SUPSI rappresentano o
+concordano la rappresentanza nei diversi organi, secondo le competenze rispettive e le necessità
+di coordinamento.
 Commissione permanente di
 coordinamento universitario
-(art. 2 cpv. 4)
+1La Commissione permanente di coordinamento si riunisce su richiesta di uno dei
 Art. 3
-La Commissione permanente di coordinamento si riunisce su richiesta di uno dei
 membri e coordina le linee strategiche della politica universitaria cantonale, nel rispetto delle
+competenze e dell’autonomia dei rispettivi organi decisionali.
+2La Divisione della cultura e degli studi universitari (di seguito DCSU) ne assume i compiti di
+segretariato.
+Capitolo terzo
+Protezione della denominazione
+Denominazioni tutelate
 
-1
-
-competenze e dell’autonomia dei rispettivi organi decisionali. La Divisione della cultura e degli
-studi universitari assume i compiti di segretariato.
-Capitolo secondo
-Istituti di ricerca
-Istituti di ricerca - Modalità di contributi
-(art. 16)
-1I contributi di cui all’art 16 cpv. 3 della Legge USI/SUPSI/Ricerca possono essere
 Art. 4
-erogati:
+Le denominazioni tutelate che necessitano di autorizzazione, inclusi i casi di
+declinazioni al plurale o al femminile, di utilizzo dei termini in nomi composti, di uso di termini
+omologhi o analoghi in altre lingue, sono le seguenti:
+a) università, universitario;
+b) accademia, accademico;
+c) ateneo;
+d) politecnico (sostantivo e aggettivo);
+e) alta scuola (o altre accezioni corrispondenti ai termini «Hochschule» oppure «haute école»);
+f) facoltà;
+g) campus, college.
+Effetti dell’autorizzazione
+1È vietato usare le denominazioni tutelate senza autorizzazione da parte delle scuole e
+Art. 5
+degli istituti che sul territorio cantonale offrono in proprio, attraverso terzi o per conto di terzi ed in
+forma completa o parziale, corsi di livello terziario volti all’ottenimento di titoli universitari (bachelor,
+master, dottorato).
+2L’utilizzo senza autorizzazione delle denominazioni tutelate è precluso ai soggetti di cui al cpv. 1
+nelle forme seguenti:
+a) nella definizione principale;
+b) nelle definizioni secondarie;
+c) nel testo che definisce lo scopo nell’iscrizione a Registro di commercio;
+d) negli atti ufficiali e nella comunicazione a terzi (pubblicazioni, internet ecc.).
+Autorizzazione provvisoria
+1L’autorizzazione provvisoria è concessa dal Consiglio di Stato quando l’autorità di
+Art. 6
+accreditamento o l’ente da essa delegato stabilisce l’entrata in materia dichiarando superato
+l’esame preliminare.
+2L’autorizzazione provvisoria è valida al massimo per due anni e può venire rinnovata per
+giustificati motivi. A tal fine il titolare informa il Consiglio di Stato sullo stato della procedura di
+accreditamento.
+3L’autorizzazione provvisoria è revocata se la decisione di accreditamento è negativa.
+4L’autorizzazione provvisoria deve essere esplicitamente dichiarata come tale nella
+comunicazione a terzi secondo la formulazione indicata nella decisione del Consiglio di Stato.
+Autorizzazione definitiva
+1L’autorizzazione definitiva è concessa dal Consiglio di Stato quando l’autorità di
+Art. 7
+accreditamento ha concesso l’accreditamento istituzionale.
+2L’autorizzazione definitiva ha validità fino alla scadenza del periodo di accreditamento e può
+essere rinnovata solo dopo comprovato rinnovo dell’accreditamento stesso.
+Titolarietà e procedura
+1Le richieste di autorizzazione provvisoria o definitiva sono presentate da un soggetto
+Art. 8
+giuridico titolare della scuola o dell’istituto.
+2Esse non possono essere trasferite ad altro soggetto giuridico senza il consenso del Consiglio di
+Stato.
+3Le richieste devono essere inviate alla DCSU corredate dei seguenti documenti:
+a) in caso di richiesta di autorizzazione provvisoria, la lettera di conferma di entrata in materia
+dell’autorità di accreditamento o dell’ente da essa delegato;
+b) in caso di richiesta di autorizzazione definitiva, la decisione di accreditamento dell’autorità di
+accreditamento;
+c) gli statuti e i regolamenti;
+d) la lista degli studenti iscritti e delle matricole per provenienza (Svizzera, Italia, altri Paesi)
+all’inizio dell’ultimo semestre autunnale;
+e) il numero di diplomi del precedente anno per tipologia (bachelor, master, dottorato).
+Obbligo di informare
+Art. 9
+I titolari di un’autorizzazione provvisoria o definitiva sono responsabili della
+comunicazione tempestiva di tutte le modifiche del loro status alla DCSU.
+Sospensione e revoca dell’autorizzazione
+Art. 10
+In caso di violazione delle prescrizioni dell’art. 5 nonché di mancate comunicazioni o di
+comunicazioni ingannevoli il Consiglio di Stato, su proposta del Dipartimento, può:
+
+a)
+b)
+c)
+
+ammonire l’ente che incorre nella scorrettezza o nell’abuso;
+sospendere l’autorizzazione;
+revocare l’autorizzazione.
+
+Elenco delle scuole e degli istituti
+1L’elenco aggiornato delle scuole e degli istituti accreditati o in via di accreditamento è
+Art. 11
+pubblicato sul sito Internet dell’amministrazione cantonale.
+2L’elenco menziona:
+a) la denominazione e la sede;
+b) lo status dell’autorizzazione;
+c) lo status di accreditamento istituzionale.
+Vigilanza
+Art. 12
+Il Dipartimento vigila affinché siano rispettate le prescrizioni in materia di protezione
+delle denominazioni. In particolare esso:
+a) vigila sulla conformità dell’utilizzo delle denominazioni tutelate da parte di enti presenti sul
+territorio cantonale;
+b) verifica la conformità delle informazioni fornite agli studenti sul valore dell’autorizzazione e
+sullo status di accreditamento;
+c) chiede alle scuole o agli istituti l’immediata rettifica delle informazioni non chiare, errate o
+ingannevoli fornite a terzi;
+d) segnala all’autorità penale i casi di cui all’art. 14 cpv. 10 della Legge.
+Capitolo quarto
+Istituti di ricerca
+Modalità per i contributi
+1I contributi di cui all’art. 16 cpv. 3 della Legge possono essere erogati:
+Art. 13
 a) come partecipazione al capitale di dotazione o per sostenere particolari fasi di sviluppo;
-b) per il tramite di un Contratto di prestazione, di regola per istituzioni consolidate con le quali è
-possibile definire un montante globale annuo;
+b) per il tramite di un contratto di prestazioni, di regola per istituzioni consolidate con le quali è
+possibile definire un contributo di gestione annuo;
 c) come capitale di avvio per un progetto di polo di competenza definito dal Consiglio di Stato.
-2I contributi ai cpv. a) e b) sono riservati agli istituti che adempiono ai requisiti del cpv. 2 e che non
-ricevono finanziamenti cantonali per altri canali; la verifica compete alla Divisione della cultura e
-degli studi universitari.
+2I contributi di cui al cpv. 1 lett. a) e b) sono riservati agli istituti che adempiono ai requisiti dell’art.
+16 cpv. 2 della legge e che non ricevono altri finanziamenti cantonali. La verifica compete alla
+DCSU.
 3Il Consiglio di Stato istituisce una Commissione consultiva che ha il compito di esprimere un
 preavviso sull’attribuzione dei fondi destinati alla ricerca. La Commissione è composta di 3 membri
-di alto profilo accademico e può avvalersi di esperti esterni. Il segretariato è assunto dalla
-Divisione della cultura e degli studi universitari.
-Sviluppo della ricerca e di poli
-scientifici di competenze
-Art. 5
-Per finanziare i contributi previsti all’art. 4 cpv. a) e c) il Cantone può creare un credito
-quadro per lo sviluppo della ricerca scientifica.
+di alto profilo accademico e può avvalersi di esperti esterni. La DCSU ne assume il segretariato.
+Sviluppo della ricerca e di poli scientifici
+di competenze
+Art. 14
+Per finanziare i contributi previsti all’art. 10 cpv. 1 lett. a) e c) il Cantone può avvalersi di
+un credito quadro per lo sviluppo della ricerca scientifica.
 Valorizzazione dei risultati della ricerca
-(art. 17)
-Art. 6
-La valorizzazione dei risultati della ricerca deve essere contemplata nello statuto
-dell’Istituto che richiede i contributi cantonali.
+Art. 15
+La valorizzazione dei risultati della ricerca deve essere prevista espressamente dallo
+statuto dell’Istituto che richiede i contributi cantonali.
+Capitolo quinto
+Contenzioso
+Autorità di ricorso
+Art. 16
+Oltre a quanto previsto dagli art. 11a e 14 della Legge, contro tutte le decisioni
+emanate in ultima istanza dagli organi o dalle autorità dell’USI o della SUPSI nonché dal Consiglio
+di Stato in applicazione della legge e del regolamento, è dato ricorso al Tribunale cantonale
+amministrativo.
+Capitolo sesto
+Norme finali
 Abrogazione
-Art. 7
-Il Regolamento della Legge sull’Università della Svizzera italiana e sulla Scuola
-universitaria professionale della Svizzera italiana, del 13 maggio 2003 è abrogato.
+
+Art. 17
+Il regolamento della legge sull’Università della Svizzera italiana, sulla Scuola
+universitaria professionale della Svizzera italiana e sugli Istituti di ricerca del 13 marzo 2007 è
+abrogato.
 Entrata in vigore
-Art. 8
+Art. 18
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
 1
 esecutivi ed entra immediatamente in vigore.
 
-Pubblicato nel BU 2007, 117.
+Pubblicato nel BU 2014, 109.
 
 1
 
-Entrata in vigore: 23 marzo 2007 - BU 2007, 117.
-
-2
+Entrata in vigore: 21 febbraio 2014 - BU 2014, 109.
