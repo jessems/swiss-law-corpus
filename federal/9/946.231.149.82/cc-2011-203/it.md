@@ -4,15 +4,15 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Ordinanza del 30 marzo 2011 che istituisce provvedimenti nei confronti della Libia"
 lang: "it"
-version: "2013-09-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20130914/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20130914-it-pdf-a.pdf"
+version: "2014-02-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20140221/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20140221-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.149.82
 Ordinanza
 che istituisce provvedimenti nei confronti della Libia
-del 30 marzo 2011 (Stato 14 settembre 2013)
+del 30 marzo 2011 (Stato 21 febbraio 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -144,7 +144,7 @@ dividendi o altri redditi o plusvalori generati da valori patrimoniali; crediti,
 diritti a compensazione, garanzie, fideiussioni o altri impegni finanziari; acNuovo testo giusta il n. I dell’O del 26 ott. 2011, in vigore dal 27 ott. 2011
 (RU 2011 4857).
 
-Provvedimenti nei confronti della Libia
+Provvedimenti nei confronti della Libia. O
 
 946.231.149.82
 
@@ -281,7 +281,7 @@ Abrogato dal n. I dell’O del 26 ott. 2011, con effetto dal 27 ott. 2011 (RU 20
 Nuovo testo giusta il n. I dell’O del 26 ott. 2011, in vigore dal 27 ott. 2011
 (RU 2011 4857).
 
-Provvedimenti nei confronti della Libia
+Provvedimenti nei confronti della Libia. O
 
 946.231.149.82
 
@@ -391,7 +391,7 @@ Prodotti industriali > Leggi ed elenchi dei beni).
 
 6
 
-Provvedimenti nei confronti della Libia
+Provvedimenti nei confronti della Libia. O
 
 946.231.149.82
 
@@ -494,7 +494,7 @@ degli articoli di cui al presente elenco.
 
 8
 
-Provvedimenti nei confronti della Libia
+Provvedimenti nei confronti della Libia. O
 
 946.231.149.82
 Allegato 213
@@ -526,12 +526,12 @@ dalle sanzioni finanziarie
 
 10
 
-Non pubblicato nella RU (vedi RU 2013 255 957 e 2073). È possibile ordinare il
-contenuto degli allegati presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003
-Berna oppure consultarli al seguente indirizzo Internet: www.seco.admin.ch > Temi >
+Non pubblicato nella RU (vedi RU 2013 255 957 2073 e 2014 541). È possibile ordinare
+il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003
+Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi >
 Politica economica esterna > Sanzioni / Embarghi.
 
-Provvedimenti nei confronti della Libia
+Provvedimenti nei confronti della Libia. O
 
 946.231.149.82
 Allegato 415
