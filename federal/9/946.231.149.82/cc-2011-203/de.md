@@ -4,8 +4,8 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Verordnung vom 30. März 2011 über Massnahmen gegenüber Libyen"
 lang: "de"
-version: "2013-09-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20130914/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20130914-de-pdf-a.pdf"
+version: "2014-02-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20140221/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20140221-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.149.82
 
-vom 30. März 2011 (Stand am 14. September 2013)
+vom 30. März 2011 (Stand am 21. Februar 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -49,6 +49,17 @@ Staatssekretariat für Wirtschaft (SECO) kann nach Rücksprache mit den
 zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA) und, soweit anwendbar, in Übereinstimmung mit den Beschlüssen des
 zuständigen Komitees des UNO-Sicherheitsrates Ausnahmen von den Verboten der
 Absätze 1–4 bewilligen für:
+
+AS 2011 1305
+1
+SR 946.231
+
+1
+
+946.231.149.82
+
+Aussenhandel
+
 a.
 
 nicht letales militärisches Gerät, das ausschliesslich für humanitäre Zwecke
@@ -61,16 +72,6 @@ sonstige Rüstungsgüter und damit zusammenhängende Unterstützung, einschliess
 c.
 
 Jagd- und Sportwaffen sowie Munition, Zubehör und Ersatzteile dafür.
-
-AS 2011 1305
-1
-SR 946.231
-
-1
-
-946.231.149.82
-
-Aussenhandel
 
 6 Die
 
@@ -106,6 +107,11 @@ Ressourcen sonst wie direkt oder indirekt zur Verfügung zu stellen.
 
 des EDA und des Eidgenössischen Finanzdepartements (EFD) sowie, soweit anwendbar, nach Meldung an das zuständige Komitee des UNO-Sicherheitsrates und
 in Übereinstimmung mit den Beschlüssen dieses Komitees, Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermögenswerte sowie die Freigabe gesperrter wirtschaftlicher Ressourcen bewilligen zur:
+
+2
+
+2
+
 a.
 
 Vermeidung von Härtefällen;
@@ -131,31 +137,28 @@ f
 
 Wahrung schweizerischer Interessen.
 
+Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 27. Okt. 2011 (AS 2011 4857).
+
+Massnahmen gegenüber Libyen
+
 Art. 3
+
+946.231.149.82
 
 Begriffsbestimmungen
 
 In dieser Verordnung bedeuten:
 a.
 
-2
-
-2
-
 Gelder: finanzielle Vermögenswerte, einschliesslich Bargeld, Schecks,
 Geldforderungen, Wechsel, Geldanweisungen oder anderer Zahlungsmittel,
 Guthaben, Schulden und Schuldenverpflichtungen, Wertpapieren und
 Schuldtiteln, Wertpapierzertifikaten, Obligationen, Schuldscheinen, Optionsscheinen, Pfandbriefen, Derivaten; Zinserträge, Dividenden oder andere
 Einkünfte oder Wertzuwächse aus Vermögenswerten; Kredite, Rechte auf
-Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 27. Okt. 2011 (AS 2011 4857).
-
-Massnahmen gegenüber Libyen
-
-946.231.149.82
-
 Verrechnung, Bürgschaften, Vertragserfüllungsgarantien oder andere finanzielle Zusagen; Akkreditive, Konnossemente, Sicherungsübereignungen,
 Dokumente zur Verbriefung von Anteilen an Fondsvermögen oder anderen
 Finanzressourcen und jedes andere Finanzierungsinstrument für Exporte;
+
 b.
 
 Sperrung von Geldern: die Verhinderung jeder Handlung, welche die Verwaltung oder die Nutzung der Gelder ermöglicht, mit Ausnahme von normalen Verwaltungshandlungen von Finanzinstituten;
@@ -199,7 +202,18 @@ c.
 zur Wahrung schweizerischer Interessen.
 
 Art. 53
+
+3
+
+Aufgehoben durch Ziff. I der V vom 26. Okt. 2011, mit Wirkung seit 27. Okt. 2011
+(AS 2011 4857).
+
+3
+
+946.231.149.82
 Art. 6
+
+Aussenhandel
 
 Verbot der Erfüllung bestimmter Forderungen
 
@@ -207,10 +221,6 @@ Es ist verboten, Forderungen der folgenden natürlichen Personen, Unternehmen un
 Organisationen zu erfüllen, wenn sie auf einen Vertrag oder ein Geschäft zurückzuführen sind, dessen Durchführung durch Massnahmen nach dieser Verordnung oder
 nach der Verordnung vom 21. Februar 20114 über Massnahmen gegen gewisse
 Personen aus Libyen direkt oder indirekt verhindert oder beeinträchtigt wurde:
-
-3
-4
-
 a.
 
 der Regierung Libyens;
@@ -219,17 +229,7 @@ b.
 
 natürlicher Personen, Unternehmen und Organisationen in Libyen;
 
-Aufgehoben durch Ziff. I der V vom 26. Okt. 2011, mit Wirkung seit 27. Okt. 2011
-(AS 2011 4857).
-
-[AS 2011 869 961 1195]
-
-3
-
-946.231.149.82
 c.
-
-Aussenhandel
 
 natürlicher Personen, Unternehmen und Organisationen, die im Auftrag oder
 zugunsten von unter den Buchstaben a und b erwähnten Personen, Unternehmen und Organisationen handeln.
@@ -260,7 +260,22 @@ nach Artikel 2 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.
 2 Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert
 
 der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.
+
+4
+5
+
+4
+
+[AS 2011 869 961 1195]
+
+Aufgehoben durch Ziff. I der V vom 26. Okt. 2011, mit Wirkung seit 27. Okt. 2011
+(AS 2011 4857).
+
+Massnahmen gegenüber Libyen
+
 Art. 9
+
+946.231.149.82
 
 Strafbestimmungen
 
@@ -269,19 +284,6 @@ Strafbestimmungen
 3 Verstösse nach den Artikeln 9 und 10 EmbG werden vom SECO verfolgt und
 
 beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
-
-5
-6
-
-4
-
-Aufgehoben durch Ziff. I der V vom 26. Okt. 2011, mit Wirkung seit 27. Okt. 2011
-(AS 2011 4857).
-Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 27. Okt. 2011 (AS 2011 4857).
-
-Massnahmen gegenüber Libyen
-
-946.231.149.82
 
 3. Abschnitt: Veröffentlichung und Inkrafttreten7
 Art. 9a8
@@ -309,10 +311,13 @@ Inkrafttreten
 
 Diese Verordnung tritt am 31. März 2011 in Kraft.
 
+6
 7
 8
 9
 10
+
+Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 27. Okt. 2011 (AS 2011 4857).
 
 Fassung gemäss Ziff. I 16 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung
 der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
@@ -530,10 +535,10 @@ gegen die sich die Finanzsanktionen richten
 
 10
 
-In der AS nicht veröffentlicht (siehe AS 2013 255 957 2073). Der Inhalt des Anhangs
-kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden
-oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos
-eingesehen werden.
+In der AS nicht veröffentlicht (siehe AS 2013 255 957 2073, 2014 541).
+Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36,
+3003 Bern, bestellt werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft
+> Sanktionen/Embargos eingesehen werden.
 
 Massnahmen gegenüber Libyen
 
