@@ -4,8 +4,8 @@ sr: "0.632.401.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997"
 title: "Protokoll Nr. 2 vom 22. Juli 1972 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse (mit Tabellen)"
 lang: "de"
-version: "2013-03-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20130322/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20130322-de-pdf-a.pdf"
+version: "2014-02-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20140222/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20140222-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 3. Oktober 19722
 Schweizerische. Ratifikation mitgeteilt am 21. Dezember 1972
 In Kraft getreten am 1. Januar 1973
 
-(Stand am 22. März 2013)
+(Stand am 22. Februar 2014)
 
 Art. 1
 
@@ -70,7 +70,7 @@ SR 0.632.401
 0.632.401.2
 Art. 3
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
 Preisausgleichsmassnahmen bei Einfuhren
 
@@ -110,7 +110,7 @@ Referenzpreise
 Rohstoffe auf den Inlandsmärkten der Gemeinschaft und der Schweiz sind in Tabelle III aufgeführt.
 2
 
-Prot. Nr. 2
+Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
 
 0.632.401.2
 
@@ -142,9 +142,10 @@ Tabellen und den Anhang zu diesem Protokoll zu ändern.
 
 0.632.401.2
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
 Tabelle I6
+
 Erzeugnisse, für die Preisausgleichsmassnahmen gelten
 HS-Position
 Nr.
@@ -222,10 +223,10 @@ ex .10
 
 4
 
-Bereinigt gemäss Art. 1 des Beschlusses Nr. 2/2006 des Gemischten Ausschusses vom
-31. Januar 2006 (AS 2006 1163).
+Bereinigt gemäss Art. 1 des Beschlusses Nr. 2/2006 des Gemischten Ausschusses
+Schweiz–EU vom 31. Januar 2006 (AS 2006 1163).
 
-Prot. Nr. 2
+Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
 
 0.632.401.2
 
@@ -325,8 +326,6 @@ ex.90
 
 0.632.401.2
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
-
 HS-Position
 Nr.
 
@@ -343,7 +342,15 @@ Casein, Caseinate und andere Caseinderivate; Caseinleime:
 .90
 ex .90
 
+6
+
+Zolltarife
+
+Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
+
+0.632.401.2
 Tabelle II7
+
 Freihandelserzeugnisse
 HS-Position
 Nr.
@@ -382,6 +389,10 @@ dem Salz, Schwefeldioxid oder andere vorläufig konservierend wirkende Stoffe
 zugesetzt sind), zum unmittelbaren Genuss nicht geeignet:
 – anderes Gemüse; Mischungen von Gemüsen:
 – – Zuckermais (Zea mays var. saccharata)
+Kaffee, auch geröstet oder entkoffeiniert; Kaffeeschalen und Kaffeehäutchen;
+Kaffeemittel mit beliebigem Kaffeegehalt
+Tee
+Mate
 
 0503
 0505
@@ -403,29 +414,28 @@ ex .00
 0711
 90
 ex .90
+0901
+0902
+0903
 
 7
 
-6
+Bereinigt gemäss Art. 1 des Beschlusses Nr. 2/2006 des Gemischten Ausschusses
+Schweiz–EU vom 31. Januar 2006 (AS 2006 1163).
 
-Bereinigt gemäss Art. 1 des Beschlusses Nr. 2/2006 des Gemischten Ausschusses vom
-31. Januar 2006 (AS 2006 1163).
-
-Prot. Nr. 2
+7
 
 0.632.401.2
+
+Zolltarife
 
 HS-Position
 Nr.
 
 Warenbeschreibung
 
-0901
+1212
 
-Kaffee, auch geröstet oder entkoffeiniert; Kaffeeschalen und Kaffeehäutchen;
-Kaffeemittel mit beliebigem Kaffeegehalt
-Tee
-Mate
 Johannisbrot, Algen, Tange, Zuckerrüben und Zuckerrohr, frisch, gekühlt,
 gefroren oder getrocknet, auch gemahlen; Steine und Kerne von Früchten sowie
 andere pflanzliche Waren (einschliesslich nichtgerösteter Zichorienwurzeln der
@@ -470,10 +480,8 @@ Fette und Öle dieses Kapitels, anderweit weder genannt noch inbegriffen:
 – Linoxyn
 Glycerin, roh; Glycerinwasser und Glycerinunterlaugen
 Pflanzenwachse (ausgenommen Triglyceride), Bienenwachs, andere Insektenwachse und Walrat, auch raffiniert oder gefärbt
-
-0902
-0903
-1212
+Degras; Rückstände aus der Verarbeitung von Fettstoffen oder von tierischen oder
+pflanzlichen Wachsen
 
 ex .20
 1302
@@ -501,22 +509,21 @@ ex .90
 ex .00
 1520
 1521
+1522
 
-7
+8
+
+Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
 
 0.632.401.2
-
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
 
 HS-Position
 Nr.
 
 Warenbeschreibung
 
-1522
+1702
 
-Degras; Rückstände aus der Verarbeitung von Fettstoffen oder von tierischen oder
-pflanzlichen Wachsen
 Andere Zucker, einschliesslich chemisch reine Lactose, Maltose, Glucose und
 Fructose, fest; Zuckersirupe, ohne Zusatz von Aroma- oder Farbstoffen;
 Invertzuckercreme, auch mit natürlichem Honig vermischt; Zucker und Melassen,
@@ -567,8 +574,6 @@ sowie Auszüge, Essenzen und Konzentrate hieraus:
 Grundlage dieser Auszüge, Essenzen und Konzentrate oder auf der Grundlage
 von Kaffee:
 
-1702
-
 .50
 .90
 ex .90
@@ -596,9 +601,9 @@ ex .11
 ex .99
 2101
 
-8
+9
 
-Prot. Nr. 2
+0.632.401.2
 
 HS-Position
 Nr.
@@ -631,8 +636,11 @@ ex.90
 2203
 2205
 2207
+2208
 
-0.632.401.2
+10
+
+Zolltarife
 
 Warenbeschreibung
 
@@ -684,29 +692,13 @@ Wermutwein und andere Weine aus frischen Weintrauben, mit Pflanzen oder
 anderen Stoffen aromatisiert
 Ethylalkohol mit einem Alkoholgehalt von 80 % vol oder mehr, unvergällt;
 Ethylalkohol und Branntwein mit beliebigem Alkoholgehalt, vergällt
+Ethylalkohol mit einem Alkoholgehalt von weniger als 80 % vol, unvergällt;
+Branntwein, Likör und andere alkoholhaltige Getränke:
 
-9
-
-0.632.401.2
-
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
 
 HS-Position
 Nr.
-
-Warenbeschreibung
-
-2208
-
-Ethylalkohol mit einem Alkoholgehalt von weniger als 80 % vol, unvergällt;
-Branntwein, Likör und andere alkoholhaltige Getränke:
-– Branntwein aus Wein oder Traubentrester
-– Whisky
-– Rum und Taffia
-– Gin und Genever
-– Wodka
-– Likör
-Speiseessig
 
 .20
 .30
@@ -716,7 +708,26 @@ Speiseessig
 .70
 2209
 
+0.632.401.2
+
+Warenbeschreibung
+
+– Branntwein aus Wein oder Traubentrester
+– Whisky
+– Rum und Taffia
+– Gin und Genever
+– Wodka
+– Likör
+Speiseessig
+
+11
+
+0.632.401.2
+
+Zolltarife
+
 Tabelle III8
+
 Referenzpreise der EU und der Schweiz auf dem Inlandsmarkt
 Landwirtschaftlicher
 Rohstoff
@@ -737,7 +748,7 @@ Pflanzliche Fette
 
 8
 
-10
+12
 
 Art. 4 Abs. 1
 auf Schweizer
@@ -770,49 +781,49 @@ Eigengewicht
 Fr. je 100 kg
 Eigengewicht
 
-€ per 100 kg
+€ je 100 kg
 Eigengewicht
 
-52.60
+50.60
 –
-44.50
-–
-–
-95.50
-603.80
-419.50
-1037.65
+42.20
 –
 –
-42.10
-–
-
-32.55
-–
-27.65
+94.60
+634.10
+421.15
+1068.00
 –
 –
-57.15
-348.65
-316.45
-383.65
-–
-–
-31.35
+44.10
 –
 
-20.05
+24.30
+–
+18.95
+–
+–
+46.65
+463.85
+401.20
+521.20
+–
+–
+27.75
+–
+
+26.30
 1.20
-16.85
+23.25
 –
 –
-38.35
-255.15
-103.05
-654.00
+47.95
+170.25
+19.95
+546.80
 –
 38.00
-10.75
+16.35
 170.00
 
 0.00
@@ -829,10 +840,10 @@ Eigengewicht
 0.00
 0.00
 
-Fassung gemäss Art. 1 Bst. a des Beschlusses Nr. 1/2013 des Gemischten Ausschusses
-vom 18. März 2013, in Kraft seit 22. März 2013 (AS 2013 1137).
+Fassung gemäss Art. 1 Bst. a des Beschlusses Nr. 1/2014 des Gemischten Ausschusses
+Schweiz–EU vom 13. Febr. 2014, in Kraft seit 22. Febr. 2014 (AS 2014 591).
 
-Prot. Nr. 2
+Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
 
 0.632.401.2
 Tabelle IV9
@@ -859,20 +870,20 @@ angewendeter Grundbetrag
 
 Fr. je 100 kg Eigengewicht
 
-€ per 100 kg Eigengewicht
+€ je 100 kg Eigengewicht
 
-17.00
+22.00
 1.00
-14.00
+20.00
 –
 –
-33.00
-217.00
-88.00
-514.00
+41.00
+145.00
+17.00
+465.00
 –
 32.00
-9.00
+14.00
 145.00
 
 0.00
@@ -901,12 +912,12 @@ Butter
 Weisszucker
 Eier
 Kartoffeln, frisch
-Pflanzenfette
+Pflanzliche Fette
 
 c)
 
 Der Zoll für die in der folgenden Tabelle genannten Waren ist gleich Null.
-Schweizerische Zollposition10
+Schweizerische Zollposition10 Anmerkungen
 
 1901.9099
 1904.9020
@@ -928,19 +939,18 @@ ex 2202.9090
 
 10
 
-Anmerkungen
-
 ausgenommen Mango-Chutney, flüssig
 
-Milcherzeugnisse der Positionen 0401 und 0402
-enthaltend
+Milcherzeugnisse der Positionen 0401 und 0402 enthaltend
 
-Bereinigt durch Art. 1 des Beschlusses Nr. 2/2006 des Gemischten Ausschusses vom
-31. Jan. 2006 (AS 2006 1163), Art. 1 Bst. b der Beschlüsse Nr. 1/2011 des Gemischten
-Ausschusses vom 14. Jan. 2011 (AS 2011 1217) und Nr. 1/2013 des Gemischten Ausschusses vom 18. März 2013, in Kraft seit 22. März 2013 (AS 2013 1137).
+Bereinigt durch Art. 1 des Beschlusses Nr. 2/2006 des Gemischten Ausschusses
+Schweiz–EU vom 31. Jan. 2006 (AS 2006 1163), Art. 1 Bst. b der Beschlüsse Nr. 1/2011
+des Gemischten Ausschusses Schweiz–EU vom 14. Jan. 2011 (AS 2011 1217) und
+Nr. 1/2014 des Gemischten Ausschusses Schweiz–EU vom 13. Febr. 2014, in Kraft seit
+22. Febr. 2014 (AS 2014 591).
 SR 632.10 Anhang
 
-11
+13
 
 0.632.401.2
 d)
@@ -955,9 +965,9 @@ Zollposition
 
 e)
 
-12
+14
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
 Zoll ab Inkrafttreten
 
@@ -992,9 +1002,10 @@ dieser Tabelle.
 
 0.632.401.2
 
-Prot. Nr. 2
+Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
 
 Anlage zu Tabelle IV
+
 Schweizerische Standardrezepturen
 In der folgenden Tabelle befinden sich die in Tabelle IV Absatz a (Schweizerische Einfuhrregelung) genannten Standardrezepturen, die für die
 Berechnung der Agrarteilbeträge herangezogen werden.
@@ -1089,7 +1100,7 @@ mit einem Fettgehalt von
 39 GHT oder mehr, aber
 weniger als 75 GHT
 
-13
+15
 
 6
 
@@ -1105,7 +1116,7 @@ Fette
 
 0.632.401.2
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
 Schweizerische Anmerkungen
 Zollposition
@@ -1194,7 +1205,7 @@ mit einem Milchfettgehalt von mehr als
 
 40
 
-14
+16
 
 6
 
@@ -1204,7 +1215,7 @@ mit einem Milchfettgehalt von mehr als
 
 0.632.401.2
 
-Prot. Nr. 2
+Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
 
 Schweizerische Anmerkungen
 Zollposition
@@ -1297,11 +1308,11 @@ mit einem Milchfettgehalt von mehr als
 
 85
 
-15
+17
 
 0.632.401.2
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
 Schweizerische Anmerkungen
 Zollposition
@@ -1409,7 +1420,7 @@ mit einem Milchfettgehalt von mehr als
 
 61
 
-16
+18
 
 11
 
@@ -1419,7 +1430,7 @@ mit einem Milchfettgehalt von mehr als
 
 0.632.401.2
 
-Prot. Nr. 2
+Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
 
 Schweizerische Anmerkungen
 Zollposition
@@ -1512,7 +1523,7 @@ kg Rohstoff je 100 kg Eigengewicht des Enderzeugnisses
 
 55
 
-17
+19
 
 Eier
 
@@ -1522,7 +1533,7 @@ Fette
 
 0.632.401.2
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
 Schweizerische Anmerkungen
 Zollposition
@@ -1648,7 +1659,7 @@ höchstens 20 GHT
 
 1806.3121
 
-18
+20
 
 45
 
@@ -1658,7 +1669,7 @@ höchstens 20 GHT
 
 0.632.401.2
 
-Prot. Nr. 2
+Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
 
 Schweizerische Anmerkungen
 Zollposition
@@ -1783,11 +1794,11 @@ höchstens 15 GHT
 
 12
 
-19
+21
 
 0.632.401.2
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
 Schweizerische Anmerkungen
 Zollposition
@@ -1907,7 +1918,7 @@ mit einem Milchfettgehalt von mehr als
 
 1901.1021
 
-20
+22
 
 30
 
@@ -1917,7 +1928,7 @@ mit einem Milchfettgehalt von mehr als
 
 0.632.401.2
 
-Prot. Nr. 2
+Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
 
 Schweizerische Anmerkungen
 Zollposition
@@ -2065,7 +2076,7 @@ mit einem Milchfettgehalt von mehr als
 
 1901.2091
 
-21
+23
 
 50
 
@@ -2073,7 +2084,7 @@ mit einem Milchfettgehalt von mehr als
 
 0.632.401.2
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
 Schweizerische Anmerkungen
 Zollposition
@@ -2198,7 +2209,7 @@ mit einem Milchfettgehalt von mehr als
 
 1901.9021
 
-22
+24
 
 166
 
@@ -2206,7 +2217,7 @@ mit einem Milchfettgehalt von mehr als
 
 0.632.401.2
 
-Prot. Nr. 2
+Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
 
 Schweizerische Anmerkungen
 Zollposition
@@ -2323,7 +2334,7 @@ kg Rohstoff je 100 kg Eigengewicht des Enderzeugnisses
 1901.9046
 1901.9047
 
-23
+25
 
 10
 
@@ -2337,7 +2348,7 @@ kg Rohstoff je 100 kg Eigengewicht des Enderzeugnisses
 
 0.632.401.2
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
 Schweizerische Anmerkungen
 Zollposition
@@ -2456,7 +2467,7 @@ Roggen, Gerste, Mais
 oder Kartoffeln; nicht
 für Futterzwecke
 
-24
+26
 
 30
 
@@ -2479,7 +2490,7 @@ für Futterzwecke
 
 0.632.401.2
 
-Prot. Nr. 2
+Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
 
 Schweizerische Anmerkungen
 Zollposition
@@ -2598,7 +2609,7 @@ ex
 
 125
 
-25
+27
 
 5
 
@@ -2606,7 +2617,7 @@ ex
 
 0.632.401.2
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
 Schweizerische Anmerkungen
 Zollposition
@@ -2715,11 +2726,11 @@ mit einem Milchfettgehalt von mehr als
 
 9
 
-26
+28
 
 0.632.401.2
 
-Prot. Nr. 2
+Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
 
 Schweizerische Anmerkungen
 Zollposition
@@ -2835,7 +2846,7 @@ mit einem Milchfettgehalt von mehr als
 
 90
 
-27
+29
 
 3
 
@@ -2843,7 +2854,7 @@ mit einem Milchfettgehalt von mehr als
 
 0.632.401.2
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
 Schweizerische Anmerkungen
 Zollposition
@@ -2966,7 +2977,7 @@ kg Rohstoff je 100 kg Eigengewicht des Enderzeugnisses
 
 35
 
-28
+30
 
 370
 
@@ -2981,7 +2992,7 @@ kg Rohstoff je 100 kg Eigengewicht des Enderzeugnisses
 
 0.632.401.2
 
-Prot. Nr. 2
+Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
 
 Schweizerische Anmerkungen
 Zollposition
@@ -3088,7 +3099,7 @@ Griess und Flocken
 2005.2012
 2008.1110
 
-29
+31
 
 15
 
@@ -3103,7 +3114,7 @@ Griess und Flocken
 
 0.632.401.2
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
 Schweizerische Anmerkungen
 Zollposition
@@ -3194,11 +3205,11 @@ mehr Stärke
 
 35
 
-30
+32
 
 0.632.401.2
 
-Prot. Nr. 2
+Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
 
 Schweizerische Anmerkungen
 Zollposition
@@ -3291,7 +3302,7 @@ mit einem Milchfettgehalt von mehr als
 
 10
 
-31
+33
 
 7
 
@@ -3299,7 +3310,7 @@ mit einem Milchfettgehalt von mehr als
 
 0.632.401.2
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
 Schweizerische Anmerkungen
 Zollposition
@@ -3394,7 +3405,7 @@ mit einem Milchfettgehalt von mehr als
 ex
 2106.9085
 
-32
+34
 
 1
 
@@ -3418,7 +3429,7 @@ mit einem Milchfettgehalt von mehr als
 
 0.632.401.2
 
-Prot. Nr. 2
+Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
 
 Schweizerische Anmerkungen
 Zollposition
@@ -3517,13 +3528,13 @@ mit einem Milchfettgehalt von mehr als
 
 30
 
-33
+35
 
 40
 
 0.632.401.2
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
 Schweizerische Anmerkungen
 Zollposition
@@ -3630,11 +3641,11 @@ mit einem Milchfettgehalt von mehr als
 
 32
 
-34
+36
 
 0.632.401.2
 
-Prot. Nr. 2
+Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
 
 Schweizerische Anmerkungen
 Zollposition
@@ -3728,11 +3739,11 @@ ausgenommen Caseinleime
 
 301
 
-35
+37
 
 0.632.401.2
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife
 
 Anlage zu Protokoll Nr. 2
 
@@ -3772,9 +3783,9 @@ ein Verstoss gegen die Verwaltungszusammenarbeit und/oder Unregelmässigkeiten o
 den Sachverhalt und die objektiven Informationen und nimmt unter Berücksichtigung sämtlicher sachdienlicher Informationen und objektiver Feststellungen im Gemischten Ausschuss Beratungen auf, um zu einer für beide
 Vertragsparteien annehmbaren Lösung zu gelangen.
 
-36
+38
 
-Protokoll Nr. 2
+Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
 
 0.632.401.2
 
@@ -3802,10 +3813,10 @@ eine Mitteilung an Einführer veröffentlichen. Darin sollten Einführer darübe
 Verstoss gegen die Verwaltungszusammenarbeit und/oder Unregelmässigkeiten oder
 Betrug festgestellt wurden.
 
-37
+39
 
 0.632.401.2
 
-38
+40
 
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+Zolltarife

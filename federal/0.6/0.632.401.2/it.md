@@ -4,8 +4,8 @@ sr: "0.632.401.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997"
 title: "Protocollo n. 2 del 22 luglio 1972 riguardante taluni prodotti agricoli trasformati"
 lang: "it"
-version: "2013-03-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20130322/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20130322-it-pdf-a.pdf"
+version: "2014-02-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20140222/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20140222-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 3 ottobre 19722
 Ratificazione svizzera comunicata il 21 dicembre 1972
 Entrato in vigore per la Svizzera il 1° gennaio 1973
 
-(Stato 22 marzo 2013)
+(Stato 22 febbraio 2014)
 
 Art. 1
 
@@ -68,7 +68,7 @@ RS 0.632.401
 0.632.401.2
 Art. 3
 
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+Tariffe doganali
 
 Misure di compensazione del prezzo all’importazione
 
@@ -116,9 +116,9 @@ parte contraente. Essi devono corrispondere ai prezzi normalmente praticati alla
 
 2
 
-0.632.401.2
+Taluni prodotti agricoli trasformati. Prot. n. 2
 
-Prot. n. 2
+0.632.401.2
 
 vendita all’ingrosso o pagati allo stadio della fabbricazione dalle industrie di trasformazione. Se una materia prima agricola è disponibile per l’industria di trasformazione, o per una parte di questa, ad un prezzo inferiore a quello vigente sul mercato
 nazionale, i prezzi interni di riferimento comunicati vanno adeguati di conseguenza.
@@ -146,9 +146,10 @@ l’appendice del presente protocollo.
 
 0.632.401.2
 
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+Tariffe doganali
 
 Tabella I6
+
 Prodotti oggetto di misure di compensazione del prezzo
 Codice SA
 
@@ -232,9 +233,9 @@ ex .10
 Aggiornata dall’art. 1 della Dec. n. 2/2006 del Comitato misto Svizzera–UE del 31 gen.
 2006 (RU 2006 1163).
 
-0.632.401.2
+Taluni prodotti agricoli trasformati. Prot. n. 2
 
-Prot. n. 2
+0.632.401.2
 
 Codice SA
 
@@ -334,9 +335,10 @@ Caseine, caseinati e altri derivati delle caseine, colle di caseine:
 
 0.632.401.2
 
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+Tariffe doganali
 
 Tabella II7
+
 Prodotti oggetto di libero scambio
 Codice SA
 
@@ -420,9 +422,9 @@ ex .90
 Aggiornata dall’art. 1 della Dec. n. 2/2006 del Comitato misto Svizzera–UE del 31 gen.
 2006 (RU 2006 1163).
 
-0.632.401.2
+Taluni prodotti agricoli trasformati. Prot. n. 2
 
-Prot. n. 2
+0.632.401.2
 
 Codice SA
 
@@ -516,7 +518,7 @@ ex .90
 
 0.632.401.2
 
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+Tariffe doganali
 
 Codice SA
 
@@ -610,9 +612,7 @@ ex .10
 
 8
 
-0.632.401.2
-
-Prot. n. 2
+Taluni prodotti agricoli trasformati. Prot. n. 2
 
 Codice SA
 
@@ -643,6 +643,8 @@ ex.90
 .60
 .70
 2209
+
+0.632.401.2
 
 Denominazione dei prodotti
 
@@ -689,9 +691,10 @@ Aceti commestibili e loro succedanei commestibili ottenuti dall’acido acetico
 
 0.632.401.2
 
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+Tariffe doganali
 
 Tabella III8
+
 Prezzi di riferimento interni dell’UE e della Svizzera
 Materia prima agricola
 
@@ -747,46 +750,46 @@ netti
 € per 100 kg
 netti
 
-52.60
+50.60
 –
-44.50
-–
-–
-95.50
-603.80
-419.50
-1037.65
+42.20
 –
 –
-42.10
-–
-
-32.55
-–
-27.65
+94.60
+634.10
+421.15
+1068.00
 –
 –
-57.15
-348.65
-316.45
-383.65
-–
-–
-31.35
+44.10
 –
 
-20.05
+24.30
+–
+18.95
+–
+–
+46.65
+463.85
+401.20
+521.20
+–
+–
+27.75
+–
+
+26.30
 1.20
-16.85
+23.25
 –
 –
-38.35
-255.15
-103.05
-654.00
+47.95
+170.25
+19.95
+546.80
 –
 38.00
-10.75
+16.35
 170.00
 
 0.00
@@ -803,12 +806,12 @@ netti
 0.00
 0.00
 
-Nuovo testo giusta l’art. 1 lett. a della Dec. n. 1/2013 del Comitato misto Svizzera–UE
-del 18 mar. 2013, in vigore dal 22 mar. 2013 (RU 2013 1137).
+Nuovo testo giusta l’art. 1 lett. a della Dec. n. 1/2014 del Comitato misto Svizzera–UE
+del 13 feb. 2014, in vigore dal 22 feb. 2014 (RU 2014 591).
 
 0.632.401.2
 
-Prot. n. 2
+Taluni prodotti agricoli trasformati. Prot. n. 2
 
 Tabella IV9
 Regime d’importazione svizzero
@@ -863,18 +866,18 @@ fr. per 100 kg netti
 
 € per 100 kg netti
 
-17.00
+22.00
 1.00
-14.00
+20.00
 –
 –
-33.00
-217.00
-88.00
-514.00
+41.00
+145.00
+17.00
+465.00
 –
 32.00
-9.00
+14.00
 145.00
 
 0.00
@@ -904,10 +907,9 @@ Osservazioni
 
 Diverse dal «chutney» di mango liquido
 
-Aggiornata dall’art. 1 della Dec. n. 2/2006 del 31 gen. 2006 (RU 2006 1163), dagli
-art. 1 lett. b delle Dec. n. 1/2011 del Comitato misto Svizzera–UE del 14 gen. 2011
-(RU 2011 1217) e n. 1/2013 del Comitato misto Svizzera–UE del 18 mar. 2013,
-in vigore dal 22 mar. 2013 (RU 2013 1137).
+Aggiornata dall’art. 1 della Dec. n. 2/2006 del Comitato misto Svizzera–UE del 31 gen.
+2006 (RU 2006 1163), dagli art. 1 lett. b delle Dec. n. 1/2011 del Comitato misto Svizzera–UE del 14 gen. 2011 (RU 2011 1217) e n. 1/2014 del Comitato misto Svizzera–UE del
+13 feb. 2014, in vigore dal 22 feb. 2014 (RU 2014 591).
 RS 632.10, All.
 
 11
@@ -937,7 +939,7 @@ e)
 
 12
 
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+Tariffe doganali
 
 Dazio applicato
 dall’entrata in vigore
@@ -968,7 +970,7 @@ non modificano i termini della presente tabella.
 
 0.632.401.2
 
-Prot. n. 2
+Taluni prodotti agricoli trasformati. Prot. n. 2
 
 Appendice della tabella IV
 Ricette standard svizzere
@@ -1081,7 +1083,7 @@ vegetale
 
 0.632.401.2
 
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+Tariffe doganali
 
 Voce tariffaria Osservazioni
 svizzera
@@ -1185,7 +1187,7 @@ inferiore al 15 %
 
 0.632.401.2
 
-Prot. n. 2
+Taluni prodotti agricoli trasformati. Prot. n. 2
 
 Voce tariffaria Osservazioni
 svizzera
@@ -1284,7 +1286,7 @@ inferiore al 15 %
 
 0.632.401.2
 
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+Tariffe doganali
 
 Voce tariffaria Osservazioni
 svizzera
@@ -1390,7 +1392,7 @@ inferiore al 15 %
 
 0.632.401.2
 
-Prot. n. 2
+Taluni prodotti agricoli trasformati. Prot. n. 2
 
 Voce tariffaria Osservazioni
 svizzera
@@ -1512,7 +1514,7 @@ Kg di materia prima per 100 kg netti di prodotto finito
 
 0.632.401.2
 
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+Tariffe doganali
 
 Voce tariffaria Osservazioni
 svizzera
@@ -1637,7 +1639,7 @@ superiore al 15 %
 
 0.632.401.2
 
-Prot. n. 2
+Taluni prodotti agricoli trasformati. Prot. n. 2
 
 Voce tariffaria Osservazioni
 svizzera
@@ -1768,7 +1770,7 @@ o inferiore al 20 %
 
 0.632.401.2
 
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+Tariffe doganali
 
 Voce tariffaria Osservazioni
 svizzera
@@ -1895,7 +1897,7 @@ uguale o inferiore al 15 %
 
 0.632.401.2
 
-Prot. n. 2
+Taluni prodotti agricoli trasformati. Prot. n. 2
 
 Voce tariffaria Osservazioni
 svizzera
@@ -2013,7 +2015,7 @@ inferiore all’ 1,5 %
 
 0.632.401.2
 
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+Tariffe doganali
 
 Voce tariffaria Osservazioni
 svizzera
@@ -2160,7 +2162,7 @@ inferiore al 3 %
 
 0.632.401.2
 
-Prot. n. 2
+Taluni prodotti agricoli trasformati. Prot. n. 2
 
 Voce tariffaria Osservazioni
 svizzera
@@ -2286,7 +2288,7 @@ inferiore al 6 %
 
 0.632.401.2
 
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+Tariffe doganali
 
 Voce tariffaria Osservazioni
 svizzera
@@ -2436,7 +2438,7 @@ inferiore al 12 %
 
 0.632.401.2
 
-Prot. n. 2
+Taluni prodotti agricoli trasformati. Prot. n. 2
 
 Voce tariffaria Osservazioni
 svizzera
@@ -2594,7 +2596,7 @@ Kg di materia prima per 100 kg netti di prodotto finito
 
 0.632.401.2
 
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+Tariffe doganali
 
 Voce tariffaria Osservazioni
 svizzera
@@ -2717,7 +2719,7 @@ Altri
 
 0.632.401.2
 
-Prot. n. 2
+Taluni prodotti agricoli trasformati. Prot. n. 2
 
 Voce tariffaria Osservazioni
 svizzera
@@ -2846,7 +2848,7 @@ ex
 
 0.632.401.2
 
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+Tariffe doganali
 
 Voce tariffaria Osservazioni
 svizzera
@@ -2959,7 +2961,7 @@ inferiore al 6 %
 
 0.632.401.2
 
-Prot. n. 2
+Taluni prodotti agricoli trasformati. Prot. n. 2
 
 Voce tariffaria Osservazioni
 svizzera
@@ -3079,7 +3081,7 @@ di materie grasse superiore al 15 %
 
 0.632.401.2
 
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+Tariffe doganali
 
 Voce tariffaria Osservazioni
 svizzera
@@ -3219,7 +3221,7 @@ Kg di materia prima per 100 kg netti di prodotto finito
 
 0.632.401.2
 
-Prot. n. 2
+Taluni prodotti agricoli trasformati. Prot. n. 2
 
 Voce tariffaria Osservazioni
 svizzera
@@ -3358,7 +3360,7 @@ semolino o fiocchi
 
 0.632.401.2
 
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+Tariffe doganali
 
 Voce tariffaria Osservazioni
 svizzera
@@ -3451,7 +3453,7 @@ uguale o superiore al 5 %
 
 0.632.401.2
 
-Prot. n. 2
+Taluni prodotti agricoli trasformati. Prot. n. 2
 
 Voce tariffaria Osservazioni
 svizzera
@@ -3546,7 +3548,7 @@ uguale o inferiore al 3 %
 
 0.632.401.2
 
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+Tariffe doganali
 
 Voce tariffaria Osservazioni
 svizzera
@@ -3639,7 +3641,7 @@ inferiore al 7 %
 
 0.632.401.2
 
-Prot. n. 2
+Taluni prodotti agricoli trasformati. Prot. n. 2
 
 Voce tariffaria Osservazioni
 svizzera
@@ -3759,7 +3761,7 @@ al 13 %
 
 0.632.401.2
 
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+Tariffe doganali
 
 Voce tariffaria Osservazioni
 svizzera
@@ -3859,7 +3861,7 @@ inferiore al 6 %
 
 0.632.401.2
 
-Prot. n. 2
+Taluni prodotti agricoli trasformati. Prot. n. 2
 
 Voce tariffaria Osservazioni
 svizzera
@@ -3974,7 +3976,7 @@ inferiore al 60 %
 
 0.632.401.2
 
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+Tariffe doganali
 
 Voce tariffaria Osservazioni
 svizzera
@@ -4094,7 +4096,7 @@ inferiore al 10 %
 
 0.632.401.2
 
-Prot. n. 2
+Taluni prodotti agricoli trasformati. Prot. n. 2
 
 Voce tariffaria Osservazioni
 svizzera
@@ -4166,7 +4168,7 @@ vegetale
 
 0.632.401.2
 
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+Tariffe doganali
 
 Appendice del protocollo n. 2
 
@@ -4221,7 +4223,7 @@ dalla notifica del problema, la parte contraente interessata ha la facoltà di
 sospendere temporaneamente il trattamento preferenziale del prodotto o dei
 prodotti in questione. La decisione di sospensione temporanea va tempestivamente notificata al comitato misto.
 
-Protocollo n. 2
+Taluni prodotti agricoli trasformati. Prot. n. 2
 
 c)
 
@@ -4245,4 +4247,4 @@ sulla base di informazioni oggettive l’assenza di cooperazione e/o frodi o irr
 
 42
 
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+Tariffe doganali
