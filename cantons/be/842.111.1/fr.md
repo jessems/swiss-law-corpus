@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "842.111.1"
 title: "Kantonale Krankenversicherungsverordnung"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/103230/fr"
+version: "2014-02-24"
+source: "https://www.lexfind.ch/tolv/103248/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19920"
 format: "pdf"
 ---
@@ -409,7 +409,7 @@ Art. 10c [Teneur du 14. 9. 2011]
 1 Les jeunes adultes qui sont réputés membres de la famille de leurs parents, au sens de l'article 5,
 
 bénéficient d'une réduction des primes de 50 pour cent si le revenu familial déterminant ne dépasse pas
-35 000 francs [Le montant correct est 31 000 francs; il sera corrigé par publication dans le ROB] .
+31 000 francs [Teneur du 22. 1. 2014] .
 2 ... [Abrogé le 30. 10. 2013]
 3 La prime déterminante pour la réduction est calculée sur la base de la prime moyenne exigée des
 
@@ -954,3 +954,5 @@ en vigueur dès le 1. 1. 2012
 ROB 12–70; en vigueur dès le 1. 1. 2013
 30.10.2013 O
 ROB 13–96; en vigueur dès le 1. 1. 2014
+22.1.2014 O
+ROB 14–21; en vigueur dès le 24. 2. 2014

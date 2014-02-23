@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "842.111.1"
 title: "Kantonale Krankenversicherungsverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/103230/de"
+version: "2014-02-24"
+source: "https://www.lexfind.ch/tolv/103248/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19920"
 format: "pdf"
 ---
@@ -407,8 +407,8 @@ Art. 10c [Fassung vom 14. 9. 2011]
 4. Junge Erwachsene, die zur Familie ihrer Eltern zählen
 1 Zählen junge Erwachsene nach Artikel 5 zur Familie ihrer Eltern, erhalten sie 50 Prozent der Prämie
 
-verbilligt, wenn das massgebende Familieneinkommen 35 000 Franken [Korrekt ist 31 000 Franken; wird in
-der BAG berichtigt] nicht übersteigt.
+verbilligt, wenn das massgebende Familieneinkommen 31 000 Franken [Fassung vom 22. 1. 2014] nicht
+übersteigt.
 2 … [Aufgehoben am 30. 10. 2013]
 3 Massgebende Prämie für die Verbilligung ist die durchschnittliche Vorjahresprämie für junge
 
@@ -473,7 +473,7 @@ Art. 10g [Fassung vom 12. 9. 2012]
 1 Junge Erwachsene, die nach Artikel 5 nicht zur Familie ihrer Eltern zählen, die ihren Wohnsitz im
 
 Ausland haben, in der Schweiz versicherungspflichtig sind und sich nicht in Ausbildung befinden, erhalten
-monatlich folgende Prämienverbilligungen: [Fassung vom 30. 10. 2013]
+monatlich folgende Prämienverbilligungen:
 Massgebendes jährliches Einkommen
 (Art. 9 Abs. 2)
 
@@ -951,3 +951,5 @@ BAG 11–129, in Kraft am 1. 1. 2012
 BAG 12–70, in Kraft am 1. 1. 2013
 30.10.2013 V
 BAG 13–96, in Kraft am 1. 1. 2014
+22.1.2014 V
+BAG 14–21, in Kraft am 24. 2. 2014
