@@ -4,8 +4,8 @@ sr: "0.312.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1152_1152_1152"
 title: "Convention européenne du 24 novembre 1983 relative au dédommagement des victimes d'infractions violentes"
 lang: "fr"
-version: "2010-02-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1152_1152_1152/20100217/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1152_1152_1152-20100217-fr-pdf-a.pdf"
+version: "2014-02-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1152_1152_1152/20140227/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1152_1152_1152-20140227-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,25 +21,26 @@ Approuvée par l’Assemblée fédérale le 20 juin 19911
 Instrument de ratification déposé par la Suisse le 7 septembre 1992
 Entrée en vigueur pour la Suisse le 1er janvier 1993
 
-(Etat le 17
+(Etat le 27
 
-février 2010)
+février 2014)
 
 Les Etats membres du Conseil de l’Europe,
 signataires de la présente Convention,
-Considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite
+considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite
 entre ses membres;
-Considérant que, pour des raisons d’équité et de solidarité sociale, il est nécessaire
-de se préoccuper de la situation des personnes victimes d’infractions intentionnelles
-de violence qui ont subi des atteintes au corps ou à la santé ou des personnes qui
-étaient à la charge de victimes décédées à la suite de telles infractions;
-Considérant qu’il est nécessaire d’introduire ou de développer des régimes de dédommagement de ces victimes par l’Etat sur le territoire duquel de telles infractions
+considérant que, pour des raisons d’équité et de solidarité sociale, il est nécessaire de
+se préoccuper de la situation des personnes victimes d’infractions intentionnelles de
+violence qui ont subi des atteintes au corps ou à la santé ou des personnes qui étaient
+à la charge de victimes décédées à la suite de telles infractions;
+considérant qu’il est nécessaire d’introduire ou de développer des régimes de dédommagement de ces victimes par l’Etat sur le territoire duquel de telles infractions
 ont été commises, notamment pour les cas où l’auteur de l’infraction est inconnu ou
 sans ressources;
-Considérant qu’il est nécessaire d’établir des dispositions minimales dans le domaine considéré;
-Vu la Résolution (77) 27 du Comité des Ministres du Conseil de l’Europe sur le
+considérant qu’il est nécessaire d’établir des dispositions minimales dans le domaine
+considéré;
+vu la Résolution (77) 27 du Comité des Ministres du Conseil de l’Europe sur le
 dédommagement des victimes d’infractions pénales,
-Sont convenus de ce qui suit:
+sont convenus de ce qui suit:
 
 Titre I
 Principes fondamentaux
@@ -99,7 +100,7 @@ la victime ou du requérant avant, pendant ou après l’infraction, ou en relat
 dommage causé.
 2
 
-Dédommagement des victimes d’infractions violentes
+Dédommagement des victimes d’infractions violentes. Conv. européenne
 
 0.312.5
 
@@ -178,7 +179,7 @@ Général.
 
 RS 0.192.030
 
-Dédommagement des victimes d’infractions violentes
+Dédommagement des victimes d’infractions violentes. Conv. européenne
 
 0.312.5
 
@@ -239,11 +240,11 @@ l’Europe et à tout Etat invité à adhérer à la présente Convention.
 
 6
 
+Dédommagement des victimes d’infractions violentes. Conv. européenne
+
 0.312.5
 
-Dédommagement des victimes d’infractions violentes
-
-Champ d'application le 17 février 20103
+Champ d’application le 27 février 20143
 Etats parties
 
 Ratification
@@ -264,6 +265,7 @@ Finlande
 France*
 Liechtenstein
 Luxembourg
+Monténégro
 Norvège
 Pays-Bas b
 Portugal
@@ -290,6 +292,7 @@ Suisse
 1er février
 17 décembre
 21 mai
+19 mars
 22 juin
 16 juillet
 13 août
@@ -325,6 +328,7 @@ Entrée en vigueur
 1990
 2008
 1985
+2010
 1992
 1984
 2001
@@ -364,6 +368,8 @@ Entrée en vigueur
 2009
 1er février
 1988
+1er juillet
+2010
 1er octobre 1992
 1er février
 1988
@@ -386,14 +392,15 @@ Entrée en vigueur
 Réserves et déclarations (les * du champ d’application ci-dessus ne comprennent pas les
 déclarations de tous les Etats parties concernant les autorités compétentes, selon art. 12).
 Les réserves, déclarations et autorités compétentes ne sont pas publiées au RO.
-Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
+Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
 du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit
 international public (DDIP), Section des traités internationaux, 3003 Berne.
-La convention ne s'applique pas aux Iles Féroé ni au Groenland.
-La convention ne s'applique qu'au Royaume en Europe.
+La convention ne s’applique pas aux Iles Féroé ni au Groenland.
+La convention ne s’applique qu’au Royaume en Europe.
 
+RO 1993 1152, 2005 1149, 2007 1371, 2010 939, 2014 637.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 7
 
