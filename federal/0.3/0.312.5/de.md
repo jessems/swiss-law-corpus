@@ -4,8 +4,8 @@ sr: "0.312.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1152_1152_1152"
 title: "Europäisches Übereinkommen vom 24. November 1983 über die Entschädigung für Opfer von Gewalttaten"
 lang: "de"
-version: "2010-02-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1152_1152_1152/20100217/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1152_1152_1152-20100217-de-pdf-a.pdf"
+version: "2014-02-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1152_1152_1152/20140227/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1152_1152_1152-20140227-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 20. Juni 19912
 Schweizerische Ratifikationsurkunde hinterlegt am 7. September 1992
 In Kraft getreten für die Schweiz am 1. Januar 1993
 
-(Stand am 17. Februar 2010)
+(Stand am 27. Februar 2014)
 
 Die Mitgliedstaaten des Europarats,
 die dieses Übereinkommen unterzeichnen –
@@ -96,7 +96,7 @@ Antragstellers gekürzt oder versagt werden.
 
 2
 
-Entschädigung für Opfer von Gewalttaten – Europäisches Übereink.
+Entschädigung für Opfer von Gewalttaten. Europäisches Übereink.
 
 0.312.5
 
@@ -167,7 +167,7 @@ in Kraft, der auf einen Zeitabschnitt von drei Monaten nach Hinterlegung der Bei
 
 SR 0.192.030
 
-Entschädigung für Opfer von Gewalttaten – Europäisches Übereink.
+Entschädigung für Opfer von Gewalttaten. Europäisches Übereink.
 
 0.312.5
 
@@ -227,7 +227,13 @@ Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift
 im Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats übermittelt allen Mitgliedstaaten des Europarats und allen zum Beitritt zu diesen Übereinkommen eingeladenen Staaten beglaubigte Abschriften.
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 17. Februar 20104
+6
+
+0.312.5
+
+Entschädigung für Opfer von Gewalttaten. Europäisches Übereink.
+
+Geltungsbereich am 27. Februar 20144
 Vertragsstaaten
 
 Ratifikation
@@ -245,6 +251,7 @@ Frankreich*
 Kroatien
 Liechtenstein
 Luxemburg
+Montenegro
 Niederlandeb
 Norwegen
 Österreich*
@@ -253,6 +260,11 @@ Rumänien
 Schweden
 Schweiz
 Slowakei*
+Spanien*
+Tschechische Republik*
+Vereinigtes Königreich
+Insel Man
+Zypern*
 
 26. November
 28. März
@@ -266,6 +278,7 @@ Slowakei*
 4. Juli
 17. Dezember
 21. Mai
+19. März
 16. Juli
 22. Juni
 30. August
@@ -274,10 +287,18 @@ Slowakei*
 30. September
 7. September
 12. März
+31. Oktober
+8. September
+7. Februar
+1. Juni
+17. Januar
+
+*
+
+a
+b
 
 4
-
-6
 
 Inkrafttreten
 
@@ -293,6 +314,7 @@ Inkrafttreten
 2008
 2008
 1985
+2010
 1984
 1992
 2006
@@ -301,6 +323,11 @@ Inkrafttreten
 1988
 1992
 2009
+2001
+2000
+1990
+1995
+2001
 
 1. März
 1. Juli
@@ -314,6 +341,7 @@ Inkrafttreten
 1. November
 1. April
 1. Februar
+1. Juli
 1. Februar
 1. Oktober
 1. Dezember
@@ -322,9 +350,11 @@ Inkrafttreten
 1. Januar
 1. Januar
 1. Juli
-
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+1. Februar
+1. Januar
+1. Juni
+1. Juni
+1. Mai
 
 2005
 2000
@@ -338,6 +368,7 @@ EDA (http://www.eda.admin.ch/vertraege).
 2008
 2009
 1988
+2010
 1988
 1992
 2006
@@ -346,47 +377,6 @@ EDA (http://www.eda.admin.ch/vertraege).
 1989
 1993
 2009
-
-0.312.5
-
-Entschädigung für Opfer von Gewalttaten – Europäisches Übereink.
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-
-Spanien*
-Tschechische Republik*
-Vereinigtes Königreich
-Insel Man
-Zypern*
-
-31. Oktober
-8. September
-7. Februar
-1. Juni
-17. Januar
-
-*
-
-a
-b
-
-Inkrafttreten
-
-2001
-2000
-1990
-1995
-2001
-
-1. Februar
-1. Januar
-1. Juni
-1. Juni
-1. Mai
-
 2002
 2001
 1990
@@ -402,6 +392,10 @@ Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für V
 Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Das Übereinkommen gilt nicht für die Färöer-Inseln und Grönland.
 Das Übereinkommen gilt nur für das Königreich in Europa.
+
+AS 1993 1152, 2005 1149, 2007 1371, 2010 939 und 2014 637.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 7
 

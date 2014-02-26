@@ -4,8 +4,8 @@ sr: "0.312.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1152_1152_1152"
 title: "Convenzione europea del 24 novembre 1983 relativa al risarcimento delle vittime di reati violenti"
 lang: "it"
-version: "2010-02-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1152_1152_1152/20100217/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1152_1152_1152-20100217-it-pdf-a.pdf"
+version: "2014-02-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1152_1152_1152/20140227/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1152_1152_1152-20140227-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 20 giugno 19912
 Istrumento di ratificazione depositato dalla Svizzera il 7 settembre 1992
 Entrata in vigore per la Svizzera il 1° gennaio 1993
 
-(Stato 17 febbraio 2010)
+(Stato 27 febbraio 2014)
 
 Gli Stati membri del Consiglio d’Europa,
 firmatari della presente Convenzione,
@@ -101,7 +101,7 @@ implicata(o) nella criminalità organizzata o appartiene a un’organizzazione d
 reati violenti.
 2
 
-Risarcimento delle vittime di reati violenti
+Risarcimento delle vittime di reati violenti. Conv. europea
 
 0.312.5
 
@@ -179,7 +179,7 @@ ritirata, per quanto concerne i territori designati nella dichiarazione, mediant
 
 RS 0.192.030
 
-Risarcimento delle vittime di reati violenti
+Risarcimento delle vittime di reati violenti. Conv. europea
 
 0.312.5
 
@@ -240,9 +240,9 @@ invitati ad aderire alla presente Convenzione.
 
 0.312.5
 
-Risarcimento delle vittime di reati violenti
+Risarcimento delle vittime di reati violenti. Conv. europea
 
-Campo di applicazione il 17 febbraio 20104
+Campo d’applicazione il 27 febbraio 20144
 Stati partecipanti
 
 Ratifica
@@ -264,6 +264,7 @@ Germania*
 Liechtenstein
 Lussemburgo
 Norvegia
+Montenegro
 Paesi Bassib
 Portogallo
 Regno Unito
@@ -290,6 +291,7 @@ Svizzera
 17 dicembre
 21 maggio
 22 giugno
+19 marzo
 16 luglio
 13 agosto
 7 febbraio
@@ -325,6 +327,7 @@ Entrata in vigore
 2008
 1985
 1992
+2010
 1984
 2001
 1990
@@ -362,6 +365,8 @@ Entrata in vigore
 1° febbraio 1988
 1° ottobre
 1992
+1° luglio
+2010
 1° febbraio 1988
 1° dicembre 2001
 1° giugno
@@ -382,11 +387,12 @@ Le riserve e le dichiarazioni non sono pubblicate nella RU.
 Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa:
 http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale
 pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-La Conv. non s'applica alle Isole Feroe né alla Groenlandia.
-La Conv. s'applica al Regno in Europa.
+La Conv. non si applica alle Isole Faroe né alla Groenlandia.
+La Conv. si applica al Regno in Europa.
 
+Completa quelli in RU 1993 1152, 2005 1149, 2007 1371, 2010 939 e 2014 637.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.dfae.admin.ch/trattati).
+(www.dfae.admin.ch/trattati).
 
 7
 
