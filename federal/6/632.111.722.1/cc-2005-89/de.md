@@ -4,8 +4,8 @@ sr: "632.111.722.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/89"
 title: "Verordnung des EFD vom 27. Januar 2005 über die anwendbaren beweglichen Teilbeträge bei der Einfuhr von Erzeugnissen aus Landwirtschaftsprodukten"
 lang: "de"
-version: "2013-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/89/20130401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-89-20130401-de-pdf-a.pdf"
+version: "2014-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/89/20140301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-89-20140301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des EFD
 über die anwendbaren beweglichen Teilbeträge
 bei der Einfuhr von Erzeugnissen aus
 Landwirtschaftsprodukten
-vom 27. Januar 2005 (Stand am 1. April 2013)
+vom 27. Januar 2005 (Stand am 1. März 2014)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf Artikel 3 Absatz 1 der Verordnung vom 22. Dezember 20041 über
@@ -55,9 +55,9 @@ Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 ang
 
 632.111.722.1
 
-Schweizerischer Zolltarif
+Zolltarife
 
-Anhang3
+Anhang4
 (Art. 1)
 
 Bewegliche Teilbeträge
@@ -360,8 +360,8 @@ brutto
 
 632.111.722.1
 
-Anwendbare bewegliche Teilbeträge bei der Einfuhr von Erzeugnissen
-aus Landwirtschaftsprodukten
+Anwendbare bewegliche Teilbeträge bei der Einfuhr
+von Erzeugnissen aus Landwirtschaftsprodukten. V des EFD
 
 Tarif-Nummera
 
@@ -694,7 +694,7 @@ brutto
 
 Tarif-Nummera
 
-Schweizerischer Zolltarif
+Zolltarife
 
 Beweglicher
 Beweglicher
@@ -891,5 +891,5 @@ Gestützt auf die Freihandelsverordnung 1 vom 18. Juni 2008 (SR 632.421.0)
 
 4
 
-Fassung gemäss Ziff. I der V des EFD vom 14. März 2013, in Kraft seit 1. April 2013
-(AS 2013 895).
+Fassung gemäss Ziff. I der V des EFD vom 13. Febr. 2014, in Kraft seit 1. März 2014
+(AS 2014 495).
