@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "857.100"
 title: "Legge sul rilancio dell’occupazione e sul sostegno ai disoccupati"
 lang: "it"
-version: "2011-06-01"
-source: "https://www.lexfind.ch/tolv/129365/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/129368/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23026"
 format: "pdf"
 ---
@@ -53,7 +53,9 @@ Incentivo all’assunzione
 3
 1Lo Stato incentiva la creazione di nuovi posti di lavoro. A tal fine può concedere un
 Art. 3
-aiuto finanziario alle aziende. Il Consiglio di Stato ne disciplina le modalità d’applicazione.
+aiuto finanziario alle aziende che assumono disoccupati iscritti al servizio pubblico di collocamento.
+4
+Il Consiglio di Stato disciplina le modalità d’applicazione.
 2L’aiuto finanziario corrisponde al 100% degli oneri sociali (AVS/AI/IPG/AD/LPP obbligatoria) a
 carico del datore di lavoro, relativi alle persone assunte conformemente al cpv. 1, per la durata
 effettiva del rapporto di lavoro ma al massimo per 24 mesi. Il regolamento ne disciplina l’importo
@@ -63,48 +65,38 @@ dell’anno civile precedente l’assunzione è superiore o uguale al tasso di d
 riferimento fissato dal Consiglio di Stato in funzione della situazione del mercato del lavoro, ritenuto
 un tasso massimo del 4%.
 4L’aiuto finanziario non può essere riconosciuto alle aziende che:
-nei dodici mesi precedenti la richiesta hanno operato licenziamenti o soppresso posti di lavoro
-per motivi economici;
-non rispettano i contratti collettivi a cui sono assoggettate e i contratti normali di lavoro.
+
 1
 
 Ingresso modificato dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 23.
 Art. modificato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
 3
 Art. modificato dalla L 20.12.2000; in vigore dal 16.2.2001 - BU 2001, 41.
+4
+Cpv. modificato dalla L 29.1.2014; in vigore dal 1.1.2014 - BU 2014, 157.
 2
 
-1
+-
 
+nei dodici mesi precedenti la richiesta hanno operato licenziamenti o soppresso posti di lavoro
+per motivi economici;
+non rispettano i contratti collettivi a cui sono assoggettate e i contratti normali di lavoro.
 Le eccezioni sono disciplinate dal Regolamento.
 5Il sussidio non è riconosciuto per i periodi in cui l’azienda è al beneficio di indennità per lavoro
-4
+5
 ridotto.
 6Il Consiglio di Stato, tramite Regolamento, può limitare l’aiuto finanziario ai settori o alle regioni
-5
-particolarmente colpiti dalla crisi economica e dalla disoccupazione.
-Bonus di inserimento in azienda
 6
-1Lo Stato incentiva il reinserimento di disoccupati residenti nel Cantone che beneficiano
+particolarmente colpiti dalla crisi economica e dalla disoccupazione.
 Art. 4
-di un assegno per il periodo d’introduzione previsto dalla LADI.
-2Per il periodo d’introduzione può essere riconosciuto un contributo finanziario cantonale (bonus)
-che, addizionato all’assegno d’introduzione, non può superare il 60% del salario determinante
-giusta la LADI.
-3Il contributo finanziario è versato per la durata dell’assegno d’intruzione LADI ma al massimo per
-12 mesi.
-4Il contributo è pagato al lavoratore per il tramite del datore di lavoro insieme alla retribuzione
-pattuita. Il datore di lavoro deve versare i contributi usuali alle assicurazioni sociali e prelevare la
-quota del lavoratore. Le modalità di rimborso al datore di lavoro sono fissate dal Consiglio di Stato
-tramite Regolamento.
-5L’autorità cantonale si riserva il diritto di richiedere la restituzione del sussidio qualora, per motivi
-economici, il rapporto lavorativo venisse interrotto prima del termine fissato con la decisione di
-concessione dell’assegno d’introduzione. Il Consiglio di Stato ne disciplina le modalità.
-6Il sussidio non è riconosciuto per i periodi in cui l’azienda è al beneficio di indennità per lavoro
-ridotto.
+
+7
+
+…
+
 Incentivo all’assunzione di giovani
 al primo impiego
-7
+8
 1Per incentivare l’assunzione di giovani al primo impiego l’autorità competente può
 Art. 4a
 assumere in parte o integralmente i costi di partecipazione finanziaria del datore di lavoro ai periodi
@@ -114,7 +106,7 @@ riferimento, la procedura, le condizioni di concessione, di revoca e dell’even
 aiuti.
 Sostegno al collocamento per giovani soggetti
 al periodo d’attesa speciale LADI
-8
+9
 1L’autorità competente può autorizzare, durante il periodo d’attesa speciale imposto
 Art. 4b
 dalla legislazione federale alle persone esonerate dal periodo contributivo in relazione a una
@@ -131,37 +123,18 @@ Art. 5
 Cantone, che hanno esaurito il diritto alle prestazioni previste dalla LADI o che non ne hanno
 diritto, e il cui collocamento è problematico.
 2Il sussidio ammonta ad un massimo del 60% del salario d’uso per una durata fino a 12 mesi ed è
-9
+10
 cumulabile con l’incentivo all’assunzione (art. 3).
 3Il sussidio non è riconosciuto per i periodi in cui l’azienda è al beneficio di indennità per lavoro
 ridotto.
 4Il sussidio non può essere riconosciuto alle aziende che:
-4
-
-Cpv. introdotto dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
-Numerazione cpv. modificata dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
-6
-Art. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 83; precedente modifica: BU 2008,
-33.
-7
-Art. introdotto dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 36.
-8
-Art. introdotto dalla L 15.3.2011; in vigore dal 1.6.2011 - BU 2011, 316.
-9
-Cpv. modificato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 36.
-5
-
-2
-
--
-
 nei dodici mesi precedenti la richiesta hanno operato licenziamenti o soppresso posti di lavoro
 per motivi economici;
 non rispettano i contratti collettivi a cui sono assoggettate e i contratti normali di lavoro.
 Le eccezioni sono stabilite dal Regolamento.
 Sostegno al collocamento per persone
 disoccupate al termine del diritto alle indennità LADI
-10
+11
 1L’autorità competente può autorizzare le persone disoccupate, che hanno esaurito il
 Art. 5a
 diritto alle indennità di disoccupazione secondo la legislazione federale e che non hanno più diritto
@@ -169,10 +142,29 @@ a provvedimenti di formazione, a partecipare a misure di sostegno alla ricerca d
 2Per beneficiare del sostegno gli interessati devono essere iscritti presso un ufficio regionale di
 collocamento, essere idonei al collocamento e devono rispettare le prescrizioni di controllo.
 3I costi di partecipazione ai provvedimenti autorizzati sono assunti dal Cantone.
-4Il Consiglio di Stato precisa, tramite regolamento, la procedura d’autorizzazione, i costi di
-partecipazione massimi, le condizioni di concessione e dell’eventuale restituzione degli aiuti.
-Incentivi per nuove attività indipendenti
+5
+
+Cpv. modificato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
+Numerazione cpv. modificata dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
+7
+Art. abrogato dalla L 29.1.2014; in vigore dal 1.1.2014 - BU 2014, 157; precedenti modifiche: BU 2008,
+33; BU 2009, 83.
+8
+Art. introdotto dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 36.
+9
+Art. introdotto dalla L 15.3.2011; in vigore dal 1.6.2011 - BU 2011, 316.
+10
+Cpv. modificato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 36.
 11
+Art. introdotto dalla L 15.3.2011; in vigore dal 1.6.2011 - BU 2011, 316.
+6
+
+Consiglio di Stato precisa, tramite regolamento, la procedura d’autorizzazione, i costi di
+partecipazione massimi, le condizioni di concessione e dell’eventuale restituzione degli aiuti.
+4Il
+
+Incentivi per nuove attività indipendenti
+12
 1Per incentivare nuove attività indipendenti l’autorità competente può concedere:
 Art. 6
 un aiuto finanziario per la copertura degli oneri sociali obbligatori (AVS/AI/IPG) a carico dei
@@ -182,7 +174,7 @@ il finanziamento, durante il primo anno di attività, di un sostegno tecnico tra
 specializzato designato dall’autorità competente;
 in caso di progetti ritenuti particolarmente meritevoli, una fideiussione pari al 20% al massimo
 dei rischi di perdite per fideiussioni concesse da terzi in relazione alle nuove attività.
-12
+13
 il rimborso dei costi di partecipazione a corsi di formazione.
 2I progetti relativi alle nuove attività per cui vengono richiesti gli aiuti devono essere sottoposti
 all’autorità per esame, segnatamente della loro fattibilità, durevolezza, nonché sostenibilità
@@ -200,14 +192,14 @@ importo massimo di 5’000 franchi.
 2L’indennità può essere versata anche ad assicurati direttamente minacciati di disoccupazione ai
 sensi della LADI.
 Borse dell’impiego
-13
+14
 Art. 8
 Per favorire il collocamento di disoccupati, in collaborazione con le associazioni di
 categoria e sindacali, l’autorità competente può organizzare ogni anno una borsa dell’impiego o
 iniziative tendenti a favorire il ricollocamento dei disoccupati, tenendo conto delle esigenze dei
 singoli settori economici.
 Progetti pilota
-14
+15
 Art. 9
 In alternativa o sussidiariamente ai progetti pilota fondati sulla LADI, l’autorità
 competente può autorizzare o sovvenzionare progetti pilota di particolare interesse cantonale o
@@ -215,55 +207,59 @@ regionale.
 Sezione 2
 Sostegno ai disoccupati
 Indipendenti disoccupati
-10
-
-Art. introdotto dalla L 15.3.2011; in vigore dal 1.6.2011 - BU 2011, 316.
-Art. modificato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 36.
-12
-Cpv. modificato dalla L 15.3.2011; in vigore dal 1.6.2011 - BU 2011, 316.
-13
-Art. modificato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
-14
-Art. modificato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
-11
-
-3
-
-15
-
-I. Titolare del diritto
-1Ai disoccupati che hanno cessato da 6 mesi al massimo un’attività indipendente e non
-Art. 10
-hanno diritto alle prestazioni della LADI, lo Stato può versare indennità straordinarie interamente a
 16
+I. Titolare del diritto
+1
+Art. 10
+Ai disoccupati che hanno cessato da 6 mesi al massimo un’attività indipendente e non
+hanno diritto alle prestazioni della LADI, lo Stato può versare indennità straordinarie interamente a
+17
 carico del Cantone.
 2Può beneficiare di tali indennità chi:
 a) è idoneo al collocamento;
 b) ha dimostrato di aver fatto il possibile per evitare o abbreviare la disoccupazione;
 c) non riceve rendite AVS o AI intere;
 d) soddisfa i requisiti della Legge sull’armonizzazione e il coordinamento delle prestazioni sociali
-17
-del 5 giugno 2000 (Laps).
-3In caso di capacità lavorativa temporaneamente inesistente o ridotta per malattia o infortunio i
-beneficiari hanno diritto all’intera indennità. Questo diritto è limitato a 15 indennità giornaliere entro
 18
-il periodo di percezione fissato dall’art. 11 cpv. 2.
+del 5 giugno 2000 (Laps).
+12
+
+Art. modificato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 36.
+Cpv. modificato dalla L 15.3.2011; in vigore dal 1.6.2011 - BU 2011, 316.
+14
+Art. modificato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
+15
+Art. modificato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
+16
+Nota marginale modificata dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 23.
+17
+Cpv. modificato dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 23.
+18
+Cpv. modificato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33; precedente modifica: BU
+2003, 23.
+13
+
+3In caso di capacità lavorativa temporaneamente inesistente o ridotta per malattia o infortunio i
+
+beneficiari hanno diritto all’intera indennità. Questo diritto è limitato a 15 indennità giornaliere entro
 19
+il periodo di percezione fissato dall’art. 11 cpv. 2.
+20
 
 II. Importo massimo
-20
+21
 1Richiamati gli articoli 10 e 11 Laps, l’importo massimo dell’indennità straordinaria è
 Art. 11
 pari alla differenza fra il reddito disponibile residuale e la soglia d’intervento ai sensi della Laps.
 2Possono essere concesse al massimo 120 indennità giornaliere intere sull’arco di un anno.
 Art. 12
 
-21
+22
 
 …
 
 Contributo ai premi assicurativi
-22
+23
 1Lo Stato può concedere, ai disoccupati assicurati contro il rischio di perdita delle
 Art. 13
 indennità di disoccupazione per malattia e maternità durante il periodo di indennizzazione previsto
@@ -275,7 +271,7 @@ straordinarie cantonali) causata da malattia o maternità.
 e più anni di età.
 Aumento straordinario delle indennità
 di disoccupazione
-23
+24
 Art. 13a 1In caso di disoccupazione elevata lo Stato può chiedere al Consiglio federale
 l’aumento, sino a un massimo di 120 unità, del numero di indennità giornaliere di disoccupazione
 previste dalla legislazione federale (art. 27 cpv. 5 LADI).
@@ -286,40 +282,12 @@ provvedimento a carico del Cantone.
 Capitolo III
 Organizzazione
 Consiglio di Stato
-1Il Consiglio di Stato definisce e organizza il servizio pubblico di collocamento.24
+1Il Consiglio di Stato definisce e organizza il servizio pubblico di collocamento.25
 Art. 14
-2Istituisce le Commissioni tripartite.25
+2Istituisce le Commissioni tripartite.26
 3Promuove la collaborazione tra gli enti pubblici e privati attivi nel collocamento e nell’aiuto ai
 disoccupati, le organizzazioni economiche interessate e i Comuni.
-15
-
-Nota marginale modificata dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 23.
-Cpv. modificato dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 23.
-17
-Cpv. modificato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33; precedente modifica: BU
-2003, 23.
-18
-Cpv. introdotto dalla L 26.6.2002; in vigore dal 1.2.2003 - BU 2003, 33.
-19
-Nota marginale modificata dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 23.
-20
-Art. modificato dalla L 5.6.2002; in vigore dal 1.2.2003 - BU 2003, 23.
-21
-Art. abrogato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
-22
-Art. modificato dalla L 20.12.2000; in vigore dal 16.2.2001 - BU 2001, 41.
-23
-Art. introdotto dalla L 23.2.2010; in vigore dal 30.4.2010 - BU 2010, 163.
-24
-Cpv. modificato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
-25
-Cpv. modificato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
-16
-
-4
-
 4Decide l’attribuzione dei sussidi previsti dalla legge nei limiti fissati dal preventivo. I limiti massimi
-
 dei sussidi possono essere ridotti a dipendenza della situazione occupazionale e finanziaria del
 Cantone; il Consiglio di Stato ne informa tempestivamente il Gran Consiglio.
 5Può informare i Comuni e delegare loro compiti derivanti dalla presente legge nei limiti di quanto
@@ -327,26 +295,47 @@ previsto dalla LADI.
 6Il Consiglio di Stato informa annualmente, nell’ambito dei consuntivi, sui risultati derivati
 dall’applicazione della presente legge.
 Esecuzione
-26
+27
 1Sono incaricati dell’esecuzione dei provvedimenti previsti dalla LADI e dalla presente
 Art. 15
 legge:
 a) la Cassa cantonale di assicurazione contro la disoccupazione;
 b) le unità amministrative del Dipartimento competente;
 c) le Commissioni tripartite.
+19
+
+Cpv. introdotto dalla L 26.6.2002; in vigore dal 1.2.2003 - BU 2003, 33.
+Nota marginale modificata dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 23.
+21
+Art. modificato dalla L 5.6.2002; in vigore dal 1.2.2003 - BU 2003, 23.
+22
+Art. abrogato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
+23
+Art. modificato dalla L 20.12.2000; in vigore dal 16.2.2001 - BU 2001, 41.
+24
+Art. introdotto dalla L 23.2.2010; in vigore dal 30.4.2010 - BU 2010, 163.
+25
+Cpv. modificato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
+26
+Cpv. modificato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
+27
+Art. modificato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
+20
+
 2La delega di competenze esecutive avviene tramite regolamento.
+
 Cassa cantonale
 1Il Cantone è titolare della Cassa cantonale di assicurazione contro la disoccupazione.
 Art. 16
 2Il Consiglio di Stato ne stabilisce le norme di funzionamento.
 Art. 17
 
-27
+28
 
 …
 
 Commissioni tripartite
-28
+29
 Art. 18
 Le Commissioni tripartite svolgono i compiti attribuiti loro dalla LADI. Inoltre hanno il
 compito di preavvisare:
@@ -357,10 +346,10 @@ d) l’esonero integrale della quota parte a carico degli organizzatori di progr
 Art. 19
 Art. 20
 
-29
+30
 
 …
-30
+31
 …
 Capitolo IV
 Disposizioni diverse
@@ -368,7 +357,7 @@ Disposizioni diverse
 Obblighi dei datori di lavoro
 1I datori di lavoro segnalano tempestivamente al servizio competente:
 Art. 21
-31
+32
 a) …
 b) i licenziamenti per motivi economici e le cessazioni di attività che concernono almeno sei
 dipendenti sull’arco di due mesi;
@@ -383,39 +372,17 @@ diritto all’ottenimento delle prestazioni stabilite dall’assicurazione contr
 una cassa di loro scelta.
 Art. 23
 
-32
+33
 
 …
 
 Privazione dell’aiuto
 Art. 24
 Può essere privato degli aiuti cantonali:
-26
-
-Art. modificato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
-Art. abrogato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
-28
-Art. modificato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
-29
-Art. abrogato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
-30
-Art. abrogato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
-31
-Lett. abrogata dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
-32
-Art. abrogato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
-27
-
-5
-
-a)
-b)
-
-chiunque abbia subìto delle sospensioni dalle indennità LADI per colpa grave;
-chiunque rifiuta di assumere un’occupazione adeguata o non prova di aver fatto tutto quanto si
+a) chiunque abbia subìto delle sospensioni dalle indennità LADI per colpa grave;
+b) chiunque rifiuta di assumere un’occupazione adeguata o non prova di aver fatto tutto quanto si
 poteva ragionevolmente pretendere per trovare un’occupazione o non è in grado per colpa
 sua di intraprendere un’attività lucrativa indipendente ai sensi della legislazione federale.
-
 Restituzione delle prestazioni
 1Chiunque, mediante indicazioni inveritiere o incomplete o in altro modo, ottiene
 Art. 25
@@ -424,19 +391,35 @@ restituzione.
 2Il Consiglio di Stato ne stabilisce le modalità.
 3Il diritto di restituzione si prescrive in un anno dal momento in cui il servizio competente ne ha
 avuto conoscenza, al più tardi però entro 5 anni dal pagamento della prestazione.
-4Resta riservato l’art. 26 Laps per quanto concerne le prestazioni agli indipendenti disoccupati.33
+4Resta riservato l’art. 26 Laps per quanto concerne le prestazioni agli indipendenti disoccupati.34
+28
+
+Art. abrogato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
+Art. modificato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
+30
+Art. abrogato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
+31
+Art. abrogato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
+32
+Lett. abrogata dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
+33
+Art. abrogato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
+34
+Cpv. introdotto dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 23.
+29
+
 Festività
 Art. 26
 Ai fini dell’applicazione della presente legge valgono le festività stabilite dalla legge
 cantonale sul lavoro.
 Termini
-34
+35
 Art. 26a Il Consiglio di Stato stabilisce i termini perentori per la presentazione delle domande di
 concessione delle misure cantonali (capitolo II, sezione 1), delle relative domande di versamento
 degli aiuti finanziari concessi, come pure per la presentazione della documentazione richiesta
 dall’autorità competente.
 Segreto d’ufficio
-35
+36
 Art. 27
 Richiamato l’art. 31 Laps per quanto concerne le prestazioni agli indipendenti
 disoccupati, sono tenuti al segreto d’ufficio tutti coloro che:
@@ -450,46 +433,22 @@ Contravvenzioni
 Art. 28
 punita con una multa fino a fr. 20’000.--.
 2Le contravvenzioni definite dalla LADI, dalla LC e dal precedente capoverso sono decise
-36
+37
 dall’autorità designata dal Consiglio di Stato.
-3È applicabile la legge del 20 aprile 2010 di procedura per le contravvenzioni.37
-4Resta riservato l’art. 36 Laps per quanto concerne le prestazioni agli indipendenti disoccupati.38
+3È applicabile la legge del 20 aprile 2010 di procedura per le contravvenzioni.38
+4Resta riservato l’art. 36 Laps per quanto concerne le prestazioni agli indipendenti disoccupati.39
 Delitti
 Art. 29
-2...39
+2...40
 
 1I delitti definiti dalla legislazione federale sono perseguiti dall’autorità giudiziaria.
 
 Capitolo VI
 Rimedi giuridici
-Rimedi giuridici
-
-40
-
-33
-
-Cpv. introdotto dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 23.
-Art. modificato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33; precedente modifica: BU 2001,
-41.
-35
-Art. modificato dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 23.
-36
-Cpv. modificato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
-37
-Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 261; precedente modifica: BU
-2003, 23.
-38
-Cpv. introdotto dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 23.
-39
-Cpv. abrogato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 259.
-40
-Nota marginale modificata dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
-34
-
-6
-
 41
 
+Rimedi giuridici
+42
 1Contro le decisioni emesse in materia di assicurazione contro la disoccupazione,
 Art. 30
 riservate disposizioni diverse dalla LADI, è possibile interporre opposizione scritta entro 30 giorni
@@ -498,20 +457,46 @@ dall’intimazione presso l’autorità che le ha notificate.
 contro la disoccupazione possono essere impugnate mediante ricorso al Tribunale cantonale delle
 assicurazioni entro 30 giorni dall’intimazione.
 3Contro le altre decisioni emesse in applicazione della presente legge e della LC è dato ricorso al
-Consiglio di Stato entro 15 giorni dall’intimazione.
-4Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.42
-5Resta riservato l’art. 33 Laps per quanto concerne le prestazioni agli indipendenti disoccupati.
-
-Art. 31
-
 43
+Consiglio di Stato.
+4Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.44
+5Resta riservato l’art. 33 Laps per quanto concerne le prestazioni agli indipendenti disoccupati.
+Art. 31
+35
+
+45
 
 …
+
+Art. modificato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33; precedente modifica: BU 2001,
+41.
+36
+Art. modificato dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 23.
+37
+Cpv. modificato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
+38
+Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 261; precedente modifica: BU
+2003, 23.
+39
+Cpv. introdotto dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 23.
+40
+Cpv. abrogato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 259.
+41
+Nota marginale modificata dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
+42
+Art. modificato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33; precedente modifica: BU 2003,
+23.
+43
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 479.
+44
+Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 41.
+45
+Art. abrogato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
 
 Capitolo VII
 Disposizioni transitorie, abrogative e finali
 Norma transitoria
-44
+46
 Art. 32
 Le domande d’incentivo all’assunzione relative a rapporti di lavoro con inizio effettivo
 prima dell’entrata in vigore del nuovo articolo 3 cpv. 3 sono regolate dal diritto previgente.
@@ -523,24 +508,15 @@ Entrata in vigore
 1Decorsi i termini per l’esercizio del diritto di referendum, il Consiglio di Stato ordina la
 Art. 34
 pubblicazione della presente legge nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa la data di entrata in vigore45, dopo l’approvazione46 del Consiglio
+2Il Consiglio di Stato ne fissa la data di entrata in vigore47, dopo l’approvazione48 del Consiglio
 federale ai sensi della LADI.
 
 Pubblicata nel BU 1998, 31.
 
-41
-
-Art. modificato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33; precedente modifica: BU 2003,
-23.
-42
-Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 41.
-43
-Art. abrogato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
-44
-Art. modificato dalla L 20.12.2000; in vigore dal 16.2.2001 - BU 2001, 41.
-45
-Entrata in vigore: 1° marzo 1998 - BU 1998, 37.
 46
-Approvazione federale: 13 novembre 1997 - BU 1998, 37.
 
-7
+Art. modificato dalla L 20.12.2000; in vigore dal 16.2.2001 - BU 2001, 41.
+Entrata in vigore: 1° marzo 1998 - BU 1998, 37.
+48
+Approvazione federale: 13 novembre 1997 - BU 1998, 37.
+47
