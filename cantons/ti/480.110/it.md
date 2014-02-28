@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "480.110"
 title: "Regolamento della legge cantonale sulla protezione della natura"
 lang: "it"
-version: "2013-01-29"
-source: "https://www.lexfind.ch/tolv/100110/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/100112/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19548"
 format: "pdf"
 ---
@@ -71,8 +71,6 @@ Comuni per gli oggetti d’importanza cantonale (art. 34 cpv. 2 legge);
 g) decide il sussidio cantonale per la protezione e la gestione degli oggetti d’importanza locale
 (art. 35 cpv. 2 e 36 legge) sino a fr. 100’000.–.
 
-1
-
 Ufficio della natura e del paesaggio
 1L’Ufficio della natura e del paesaggio (in seguito UNP) è il servizio ufficiale incaricato
 Art. 3
@@ -135,8 +133,6 @@ distinguono per il loro grado di naturalità (sorgenti e cascate, massi erratici
 3. Sono biotopi gli spazi vitali di popolazioni indigene di vegetali, funghi o animali (torbiere, prati
 magri, boschi golenali, siepi e cespuglieti, ecc.).
 
-2
-
 4. Sono geotopi le porzioni limitate di territorio di particolare significato morfologico (es. fenomeni
 carsici come grotte e doline, fenomeni di erosione fluviale o glaciale come le gole o le rocce
 montonate), geologico (es. giacimenti di minerali, manifestazioni del corrugamento alpino) o
@@ -197,8 +193,6 @@ d) i geotopi di particolare interesse morfologico, geologico o paleontologico pe
 scientifico, valore didattico, significato storico-culturale o esemplarità paesaggistica;
 e) le specie indigene vegetali, fungine e animali rare, perché poco diffuse sul territorio in ragione
 della loro bassa densità di popolazione, di specifiche esigenze di habitat o al margine della
-
-3
 
 f)
 g)
@@ -264,8 +258,6 @@ garantito.
 forestali.
 IV. Parco naturale
 
-4
-
 Il parco naturale è costituito da un comparto di territorio con contenuti naturalistici e paesaggistici
 importanti, nel quale la salvaguardia e la valorizzazione delle componenti naturali sono abbinate
 ad attività didattiche, ricreative, culturali ed economiche.
@@ -328,8 +320,6 @@ comprometterne l’integrità.
 dall’accordo, tenuto conto dei contributi già previsti dalla legislazione in materia di agricoltura; esso
 è stabilito in base ad una Direttiva cantonale emanata dal DT.
 
-5
-
 Capitolo 3
 Protezione di flora, funghi e fauna
 Prevenzione dall’estinzione delle specie
@@ -391,8 +381,6 @@ a) soggette a protezione giusta l’art. 7 legge federale su la caccia e la prot
 e degli uccelli selvatici del 20 giugno 1986 (LCP) e nella legge sulla caccia e la protezione dei
 mammiferi e degli uccelli selvatici dell’11 dicembre 1990;
 
-6
-
 b) elencate nell’allegato 3 all’OPN;
 c) elencate nell’allegato 2 al regolamento.
 2È vietato, per malizia o a scopo alimentare o di lucro:
@@ -453,8 +441,6 @@ b) lo scopo della ricerca.
 2Per la ricerca a scopo scientifico, la richiesta deve inoltre contenere:
 a) la documentazione e le referenze che comprovino tale scopo;
 b) l’indicazione delle zone di esplorazione;
-
-7
 
 c)
 d)
@@ -524,8 +510,6 @@ effettuati, nel caso delle patenti entro il 31 marzo dell’anno seguente a quel
 rispettivamente entro 60 giorni nel caso delle autorizzazioni per escursioni.
 2Su richiesta, i ritrovamenti di rocce e minerali devono essere presentati al MCSN.
 
-8
-
 3I ritrovamenti di fossili, così come quelli di rocce e minerali di eccezionale valore scientifico,
 
 nonché i ritrovamenti effettuati nell’esecuzione di opere pubbliche, devono essere sempre
@@ -587,8 +571,6 @@ DT, esse ricevono una tessera di legittimazione della validità di tre anni.
 4L’UNP procede al rinnovo della tessera, previa verifica delle attività svolte e dell’aggiornamento
 delle conoscenze in materia di protezione della natura e del paesaggio.
 
-9
-
 d) Prestazioni dell’UNP
 1L’UNP:
 Art. 39
@@ -649,8 +631,6 @@ legittimazione e delle buste affrancate per la corrispondenza.
 Capitolo 2
 Disposizioni finanziarie
 Contributo comunale per la protezione e la gestione
-
-10
 
 di oggetti d’importanza nazionale e cantonale
 (art. 34 cpv. 2 legge)
@@ -721,16 +701,15 @@ dell’art. 24a LPN o del diritto cantonale è stabilita nell’ambito della dec
 Obbligo di ripristino
 (art. 43 legge)
 
-11
-
 Art. 52
 Il ripristino è ordinato dal DT per gli oggetti d’importanza nazionale o cantonale; dal
 Municipio, sentita la SST, per quelli d’importanza locale.
 Ricorsi
 (art. 45 legge)
+1
 Art. 53
 Contro le decisioni del DT, della DSTM, della SST, dell’UNP e del MCSN è dato ricorso
-al Consiglio di Stato giusta la legge di procedura per le cause amministrative del 19 aprile 1966.
+al Consiglio di Stato giusta la legge sulla procedura amministrativa del 24 settembre 2013.
 TITOLO VII
 Disposizioni finali
 Abrogazione
@@ -745,7 +724,7 @@ il regolamento sulla protezione della flora, della fauna e dei funghi del 1. lug
 Entrata in vigore
 Art. 55
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-1
+2
 esecutivi del Cantone Ticino ed entra immediatamente in vigore.
 Norma transitoria
 1La Riserva naturale della foce della Maggia e l’art. 4 del regolamento sulla protezione
@@ -784,8 +763,8 @@ Anemone narcissiflora L.
 Anogramma leptophylla (L.) Link
 Apium nodiflorum (L.) Lag.
 Aquilegia einseleana F. W. Schultz
-Aquilegia vulgaris L.
 1
+2
 
 Italiano
 Piante vascolari
@@ -809,13 +788,12 @@ Anemone narcissino
 Felcetta annuale
 Sedano d’acqua
 Aquilegia di Einsele
-Aquilegia comune
 
+Art. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 121.
 Entrata in vigore: 29 gennaio 2013 - BU 2013, 55.
 
-12
-
 Nome scientifico
+Aquilegia vulgaris L.
 Arabis auriculata Lam.
 Aristolochia rotunda L.
 Artemisia borealis Pall.
@@ -879,9 +857,9 @@ Eleocharis atropurpurea (Retz.) C.
 Presl
 Eleocharis mamillata H. Lindb.
 Eleocharis ovata (Roth) Roem. &
-Schult.
 
 Italiano
+Aquilegia comune
 Arabetta orecchiuta
 Aristolochia rotonda
 Assenzio nano
@@ -940,9 +918,8 @@ Giunchina minore
 Giunchina mammellonata
 Giunchina ovata
 
-13
-
 Nome scientifico
+Schult.
 Eleocharis uniglumis (Link) Schult.
 Epilobium lanceolatum Sebast. &
 Mauri
@@ -1006,7 +983,6 @@ Limosella aquatica L.
 Linaria repens (L.) Mill.
 Littorella uniflora (L.) Asch.
 Lomelosia graminifolia (L.) Greuter
-& Burdet
 
 Italiano
 Giunchina con una brattea
@@ -1069,9 +1045,8 @@ Linajola striata
 Littorella
 Vedovina strisciante
 
-14
-
 Nome scientifico
+& Burdet
 Lonicera etrusca Santi
 Ludwigia palustris (L.) Elliott
 Lythrum hyssopifolia L.
@@ -1135,7 +1110,6 @@ Pyrus pyraster Burgsd.
 Ranunculus aquatilis L.
 Ranunculus lingua L.
 Ranunculus peltatus Schrank
-Ranunculus reptans L.
 
 Italiano
 Caprifoglio etrusco
@@ -1194,11 +1168,9 @@ Pero selvatico
 Ranuncolo acquatico comune
 Ranuncolo delle canne
 Ranuncolo peltato
-Ranuncolo reptante
-
-15
 
 Nome scientifico
+Ranunculus reptans L.
 Ranunculus sardous Crantz
 Ranunculus sceleratus L.
 Ranunculus thora L.
@@ -1263,9 +1235,9 @@ Utricularia australis R. Br.
 Utricularia bremii Heer
 Utricularia minor L.
 Vaccaria hispanica (Mill.) Rauschert
-Veratrum album L. s.str.
 
 Italiano
+Ranuncolo reptante
 Ranuncolo sardo
 Ranuncolo tossico
 Ranuncolo erba-tora
@@ -1322,11 +1294,9 @@ Erba-vescica delle risaie
 Erba-vescica di Bremi
 Erba-vescica minore
 Cetino dei campi
-Veratro bianco, Veratro comune
-
-16
 
 Nome scientifico
+Veratrum album L. s.str.
 Veratrum nigrum L.
 Verbascum pulverulentum Vill.
 Veronica fruticulosa L.
@@ -1342,6 +1312,7 @@ Vulpia bromoides (L.) Gray
 Woodsia pulchella Bertol.
 
 Italiano
+Veratro bianco, Veratro comune
 Veratro nero
 Verbasco a candelabro
 Veronica rosea
@@ -1409,10 +1380,8 @@ Cephaloziella grimsulana (Gott. &
 Rabenh.) Lac.
 Cephaloziella phyllacantha (Mass. &
 Carest.) K. Müll.
+
 Cinclidotus aquaticus (Hedw.) B. &
-
-17
-
 S.
 Cinclidotus mucronatus (Brid.)
 Mach.
@@ -1479,10 +1448,8 @@ Orthotrichum urnigerum Myr.
 Paludella squarrosa (Hedw.) Brid.
 Phascum floerkeanum Web. & Mohr
 Philonotis marchica (Hedw.) Brid.
+
 Physcomitrium sphaericum (Ludw.)
-
-18
-
 Brid.
 Plagiobryum demissum (Hook.)
 Lindb.
@@ -1548,12 +1515,10 @@ Nyl.
 Arthonia elegans (Pers.) A. L. Sm.
 Arthonia helvola Schaer.
 Arthonia medusula (Ach.) Almq.
-Arthonia pruinata (Nyl.) Nyl.
 
 Licheni
 
-19
-
+Arthonia pruinata (Nyl.) Nyl.
 Arthothelium spectabile A. Massal.
 Arthrorhaphis vacillans Th. Fr.
 Bacidia auerswaldii (Stizenb.) Mig.
@@ -1620,10 +1585,8 @@ Myriostoma coliforme (Dicks.) Corda
 Porodaedalea pini (Brot.) Murrill
 Russula galochroa (Fr.) Fr.
 Scleroderma polyrhizum (J.F.
+
 Gmel.) Pers.
-
-20
-
 Skeletocutis lilacina A. David & Jean
 Keller
 Stropharia hornemannii (Fr.) S.
@@ -1704,12 +1667,10 @@ Leste virente
 Simpetro piemontese
 
 Plecoptera
-Besdolus ventralis (Pictet, 1841)
 
 Plecotteri
 
-21
-
+Besdolus ventralis (Pictet, 1841)
 Brachyptera braueri (Klapalek,
 1900)
 Brachyptera monilicornis (Pictet,
@@ -1779,8 +1740,6 @@ Wormaldia subnigra McLachlan,
 
 Tricotteri
 
-22
-
 Lepidoptera
 Lepidotteri (farfalle e falene)
 Bembecia albanensis (Rebel, 1918)
@@ -1848,8 +1807,6 @@ Calosoma maderae (Fabricius,
 1775)
 Carabus castanopterus A. Villa &
 G.B. Villa, 1833
-
-23
 
 Carabus lepontinus Born, 1908
 Carabus monticola Dejean, 1826
@@ -1920,8 +1877,6 @@ Sericoda quadripunctata (De Geer,
 1774)
 Stenopterus ater (Linnaeus, 1767)
 
-24
-
 Stomis rostratus rostratus
 (Duftschmid, 1812)
 Tachys micros (Fischer von
@@ -1987,5 +1942,3 @@ Pitymys savii
 
 Roditori
 Arvicola di Savi
-
-25
