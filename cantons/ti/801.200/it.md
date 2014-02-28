@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "801.200"
 title: "Decreto legislativo concernente l’autorizzazione delle attrezzature medico-tecniche di diagnosi o di cura a tecnologia avanzata o particolarmente costosa (clausola del bisogno)"
 lang: "it"
-version: "2012-08-10"
-source: "https://www.lexfind.ch/tolv/121525/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/121529/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21963"
 format: "pdf"
 ---
@@ -77,8 +77,6 @@ Cpv. introdotto dal DL 1.6.2004; in vigore dal 27.7.2004 - BU 2004, 297.
 4
 Cpv. introdotto dal DL 1.6.2004; in vigore dal 27.7.2004 - BU 2004, 297.
 2
-
-1
 
 5
 
@@ -158,8 +156,6 @@ Nota marginale modificata dal DL 26.1.2010; in vigore dal 23.3.2010 - BU 2010, 1
 8
 Cpv. modificato dal DL 1.6.2004; in vigore dal 27.7.2004 - BU 2004, 297.
 
-2
-
 4Le deliberazioni della Commissione sono valide se sono presenti almeno quattro membri.10
 5Le votazioni avvengono per alzata di mano; in caso di parità, decide il voto del presidente, o, in
 
@@ -203,22 +199,18 @@ Rimedi di diritto
 1Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale
 Art. 9
 amministrativo.
-2È applicabile la Legge di procedura per le cause amministrative.
+2È applicabile la legge sulla procedura amministrativa del 24 settembre 2013.16
 Disposizioni transitorie
 Art. 10
 I titolari delle attrezzature a tecnologia avanzata esistenti al momento dell’entrata in
 vigore del presente Decreto devono notificare al Consiglio di Stato l’esistenza delle stesse entro sei
 mesi dalla sua entrata in vigore.
 Domande pendenti
-16
+17
 Art. 10a Le domande di autorizzazione già pendenti alla data dell’entrata in vigore di una
 modifica del presente Decreto legislativo verranno trattate secondo il nuovo diritto.
 Entrata in vigore
-1Trascorsi i termini per l’esercizio del diritto di referendum, il presente decreto è
-Art. 11
-pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino ed entra
-17
-immediatamente in vigore.
+
 9
 
 Cpv. introdotto dal DL 1.6.2004; in vigore dal 27.7.2004 - BU 2004, 297.
@@ -236,19 +228,22 @@ Cpv. modificato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 366; preced
 Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 29; precedente modifica: BU
 2004, 297.
 16
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 481.
+17
 Art. introdotto dal DL 26.1.2010; in vigore dal 23.3.2010 - BU 2010, 123.
 10
 
-3
-
-2Esso è soggetto a verifica ogni 3 anni e rimane in vigore fino al 31 dicembre 2015.18
+1Trascorsi i termini per l’esercizio del diritto di referendum, il presente decreto è
+Art. 11
+pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino ed entra
+18
+immediatamente in vigore.
+2Esso è soggetto a verifica ogni 3 anni e rimane in vigore fino al 31 dicembre 2015.19
 
 Pubblicato nel BU 2001, 120.
 
-17
 18
+19
 
 Entrata in vigore: 25 maggio 2001 - BU 2001, 120.
 Cpv. modificato dal DL 26.1.2010; in vigore dal 23.3.2010 - BU 2010, 123.
-
-4
