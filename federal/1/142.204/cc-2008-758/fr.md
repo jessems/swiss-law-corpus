@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/758"
 title: "Ordonnance du 22 octobre 2008 sur l'entrée et l'octroi de visas (OEV)"
 short: "OEV"
 lang: "fr"
-version: "2013-10-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20131018/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20131018-fr-pdf-a.pdf"
+version: "2014-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20140301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20140301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’entrée et l’octroi de visas
 142.204
 
 (OEV)
-du 22 octobre 2008 (Etat le 18 octobre 2013)
+du 22 octobre 2008 (Etat le 1er mars 2014)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)1,
@@ -69,7 +69,7 @@ Nouvelle teneur selon le ch. I de l’O du 12 mars 2010, en vigueur depuis le 5 
 
 142.204
 
-Droit de cité. Etablissement. Séjour
+Migration
 
 3 Pour un séjour supérieur à 90 jours5, l’étranger doit remplir, outre les conditions
 
@@ -146,7 +146,7 @@ Nouvelle teneur selon le ch. I de l’O du 14 août 2013, en vigueur depuis le 1
 (RO 2013 2733).
 RS 0.748.0
 
-Entrée et octroi de visas
+Entrée et octroi de visas. O
 
 142.204
 
@@ -211,10 +211,11 @@ de l’UE ou de l’AELE conformément à l’accord du 15 octobre 1946 concerna
 (RO 2012 4891).
 R (CE) no 539/2001 du Conseil du 15 mars 2001 fixant la liste des pays tiers dont les
 ressortissants sont soumis à l’obligation de visa pour franchir les frontières extérieures
-des Etats membres et la liste de ceux dont les ressortissants sont exemptés de cette obligation, JO L 81 du 21.3.2001, p. 1; modifié en dernier lieu par le R (UE) no 610/2013,
-JO L 182 du 29.6.2013, p. 1.
-Nouvelle teneur selon le ch. I de l’O du 14 août 2013, en vigueur depuis le 18 oct. 2013
-(RO 2013 2733).
+des Etats membres et la liste de ceux dont les ressortissants sont exemptés de cette
+obligation, JO L 81 du 21.3.2001, p. 1; modifié en dernier lieu par le R (UE) no
+1289/2013, JO L 347 du 20.12.2013, p. 74.
+Nouvelle teneur selon le ch. I de l’O du 19 fév. 2014, en vigueur depuis le 1er mars 2014
+(RO 2014 491).
 Accords énumérés à l’annexe 1.
 Cf. note de bas de page de l’art. 2, al. 1.
 D 94/795/JAI du Conseil du 30 nov. 1994 relative à une action commune adoptée par le
@@ -226,7 +227,7 @@ dans un Etat membre, JO L 327 du 19.12.1994, p. 1.
 
 142.204
 
-Droit de cité. Etablissement. Séjour
+Migration
 
 tence du Comité intergouvernemental pour les réfugiés18 ou à la convention
 du 28 juillet 1951 relative au statut des réfugiés19, pour autant qu’ils séjournent dans cet Etat;
@@ -287,7 +288,7 @@ RS 0.142.40
 Nouvelle teneur selon le ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1er oct. 2012
 (RO 2012 4891).
 
-Entrée et octroi de visas
+Entrée et octroi de visas. O
 
 Art. 6
 
@@ -370,7 +371,7 @@ Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 23
 
 142.204
 
-Droit de cité. Etablissement. Séjour
+Migration
 
 c.31 les ressortissants d’un Etat qui n’est membre ni de l’UE, ni de l’AELE,
 titulaires d’un visa valide pour un Etat de l’UE ou de l’AELE, ou pour le
@@ -437,7 +438,7 @@ RS 0.142.112.681
 Nouvelle teneur selon le ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1er oct. 2012
 (RO 2012 4891).
 
-Entrée et octroi de visas
+Entrée et octroi de visas. O
 
 142.204
 
@@ -521,7 +522,7 @@ Introduit par le ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1er oct. 
 142.204
 Art. 1045
 
-Droit de cité. Etablissement. Séjour
+Migration
 
 Assurance médicale de voyage
 
@@ -604,7 +605,7 @@ en vigueur depuis le 5 avril 2010 (RO 2010 1205).
 Introduit par le ch. I de l’O du 12 mars 2010 (RO 2010 1205). Nouvelle teneur selon le
 ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1er oct. 2012 (RO 2012 4891).
 
-Entrée et octroi de visas
+Entrée et octroi de visas. O
 
 d.
 
@@ -694,7 +695,7 @@ Cf. note de bas de page de l’art. 3, al. 2.
 
 142.204
 
-Droit de cité. Etablissement. Séjour
+Migration
 
 g.59 le motif du séjour n’est pas fourni;
 h.60 le demandeur a déjà séjourné pendant 90 jours avec un visa Schengen ou un
@@ -771,7 +772,7 @@ Nouvelle teneur selon le ch. I de l’O du 12 mars 2010, en vigueur depuis le 5 
 (RO 2010 1205).
 R (CE) no 333/2002 du Conseil du 18 fév. 2002 (JO L 53 du 23.2.2002, p. 4)
 
-Entrée et octroi de visas
+Entrée et octroi de visas. O
 
 Art. 13a70
 
@@ -843,7 +844,7 @@ Cf. note de bas de page relative à l’art. 2, al. 1.
 
 142.204
 
-Droit de cité. Etablissement. Séjour
+Migration
 
 d.80 …
 e.81 les art. 12 à 18 et 27 à 35 de la présente ordonnance.
@@ -921,7 +922,7 @@ R CE no 810/2009 du Parlement européen et du Conseil du 13 juil. 2009 établiss
 code communautaire des visas (code des visas), nouvelle teneur selon le JO L 243 du
 15.9.2009, p. 1.
 
-Entrée et octroi de visas
+Entrée et octroi de visas. O
 
 142.204
 
@@ -997,7 +998,7 @@ Nouvelle teneur selon le ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1
 
 142.204
 
-Droit de cité. Etablissement. Séjour
+Migration
 
 Art. 1991
 
@@ -1071,7 +1072,7 @@ Nouvelle teneur selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 12 mars 2010, en vigueur depuis le 5 avril 2010
 (RO 2010 1205).
 
-Entrée et octroi de visas
+Entrée et octroi de visas. O
 
 Art. 23
 
@@ -1149,7 +1150,7 @@ Nouvelle teneur selon le ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1
 
 142.204
 
-Droit de cité. Etablissement. Séjour
+Migration
 
 b.
 
@@ -1215,7 +1216,7 @@ matière de visas.
 
 16
 
-Entrée et octroi de visas
+Entrée et octroi de visas. O
 
 Art. 28
 
@@ -1290,7 +1291,7 @@ Cf. note de bas de page de l’art. 3, al. 2.
 142.204
 Art. 30
 
-Droit de cité. Etablissement. Séjour
+Migration
 
 DFAE
 
@@ -1373,7 +1374,7 @@ Nouvelle teneur selon le ch. I de l’O du 12 mars 2010, en vigueur depuis le 5 
 Nouvelle teneur selon le ch. I de l’O du 12 mars 2010, en vigueur depuis le 5 avril 2010
 (RO 2010 1205).
 
-Entrée et octroi de visas
+Entrée et octroi de visas. O
 
 Art. 33
 
@@ -1440,7 +1441,7 @@ Nouvelle teneur selon le ch. I de l’O du 12 mars 2010, en vigueur depuis le 5 
 142.204
 b.
 
-Droit de cité. Etablissement. Séjour
+Migration
 
 les données personnelles des participants sont contrôlées au moyen du système de recherches informatisées de police (RIPOL) visé à l’art. 1, de
 l’ordonnance du 15 octobre 2008 sur le système de recherches informatisées
@@ -1514,7 +1515,7 @@ Nouvelle teneur selon le ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1
 
 20
 
-Entrée et octroi de visas
+Entrée et octroi de visas. O
 
 142.204
 
@@ -1605,7 +1606,7 @@ système d’information en vertu de l’art. 39.
 142.204
 Art. 41
 
-Droit de cité. Etablissement. Séjour
+Migration
 
 Responsabilité et effacement des données
 
@@ -1672,7 +1673,7 @@ RS 235.11
 [RO 2003 3687, 2007 3401 art. 22 al. 2, 2010 635 annexe ch. 2, 2011 4491.
 RO 2011 6093 art. 29 al. 1]. Voir actuellement l’O du 9 déc. 2011 (RS 172.010.58).
 
-Entrée et octroi de visas
+Entrée et octroi de visas. O
 
 Art. 44
 
@@ -1758,7 +1759,7 @@ RS 235.1
 142.204
 Art. 47
 
-Droit de cité. Etablissement. Séjour
+Migration
 
 Conditions de la saisie des données
 
@@ -1831,7 +1832,7 @@ raison avec la photographie initiale, et les données biométriques y relatives 
 être détruites immédiatement après la consultation des données.
 24
 
-Entrée et octroi de visas
+Entrée et octroi de visas. O
 
 Art. 52
 
@@ -1901,7 +1902,7 @@ Introduite par le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv.
 142.204
 Art. 53c130
 
-Droit de cité. Etablissement. Séjour
+Migration
 
 Recours aux services de conseillers suisses en matière de
 documents à l’étranger
@@ -1974,7 +1975,7 @@ Nouvelle teneur selon le ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1
 
 26
 
-Entrée et octroi de visas
+Entrée et octroi de visas. O
 
 Section 11
 
@@ -2036,7 +2037,7 @@ Nouvelle teneur selon le ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1
 
 142.204
 
-Droit de cité. Etablissement. Séjour
+Migration
 
 Annexe 1
 (art. 1, al. 2)

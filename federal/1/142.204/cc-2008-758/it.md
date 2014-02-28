@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/758"
 title: "Ordinanza del 22 ottobre 2008 concernente l'entrata e il rilascio del visto (OEV)"
 short: "OEV"
 lang: "it"
-version: "2013-10-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20131018/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20131018-it-pdf-a.pdf"
+version: "2014-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20140301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20140301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’entrata e il rilascio del visto
 142.204
 
 (OEV)
-del 22 ottobre 2008 (Stato 18 ottobre 2013)
+del 22 ottobre 2008 (Stato 1° marzo 2014)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 16 dicembre 20051 sugli stranieri (LStr),
@@ -63,7 +63,7 @@ Nuovo testo giusta il n. I dell’O del 14 ago. 2013, in vigore dal 18 ott. 2013
 
 142.204
 
-Cittadinanza. Domicilio. Dimora
+Migrazione
 
 contante o depositi in banca, una dichiarazione di garanzia, un’assicurazione sanitaria di viaggio o altre garanzie (art. 7–11).4
 3 Gli stranieri che intendono soggiornare in Svizzera per più di 90 giorni 5 devono
@@ -140,7 +140,7 @@ pag. 1.
 Nuovo testo giusta il n. I dell’O del 14 ago. 2013, in vigore dal 18 ott. 2013
 (RU 2013 2733).
 
-Entrata e rilascio del visto
+Entrata e rilascio del visto. O
 
 d.
 
@@ -163,9 +163,10 @@ Obbligo del visto per soggiorni non superiori a 90 giorni
 
 1I
 
-cittadini di uno degli Stati di cui all’allegato I del regolamento (CE) n.
-539/200113 sono soggetti all’obbligo del visto per entrate in vista di un soggiorno di
-durata non superiore a 90 giorni.14
+cittadini di uno degli Stati di cui all’allegato I del regolamento (CE)
+n. 539/200113 sono soggetti all’obbligo del visto per entrate in vista di un soggiorno
+di durata non superiore a 90 giorni.14
+
 2 In deroga al capoverso 1, le persone seguenti sono esentate dall’obbligo del visto:
 
 11
@@ -208,10 +209,10 @@ Nuovo testo giusta il n. I dell’O del 14 set. 2012, in vigore dal 1° ott. 201
 Regolamento (CE) n. 539/2001 del Consiglio, del 15 mar. 2001, che adotta l’elenco dei
 paesi terzi i cui cittadini devono essere in possesso del visto all’atto dell’attraversamento
 delle frontiere esterne e l’elenco dei paesi terzi i cui cittadini sono esenti da tale obbligo,
-GU L 81 del 21.3.2001, pag. 1; modificato da ultimo dal regolamento (UE) n. 610/2013,
-GU L 182 del 29.6.2013, pag. 1.
-Nuovo testo giusta il n. I dell’O del 14 ago. 2013, in vigore dal 18 ott. 2013
-(RU 2013 2733).
+GU L 81 del 21.3.2001, pag. 1; modificato da ultimo dal regolamento (UE) n. 1289/2013,
+GU L 347 del 20.12.2013, pag. 74.
+Nuovo testo giusta il n. I dell’O del 19 feb. 2014, in vigore dal 1° mar. 2014
+(RU 2014 491).
 Tali accordi sono elencati all’all. 1.
 Cfr. nota a piè di pagina relativa all’art. 2 cpv. 1.
 
@@ -219,7 +220,7 @@ Cfr. nota a piè di pagina relativa all’art. 2 cpv. 1.
 
 142.204
 
-Cittadinanza. Domicilio. Dimora
+Migrazione
 
 rilasciato o autenticato dall’autorità competente dello Stato interessato, conformemente alla decisione 94/795/GAI17;
 f.
@@ -286,7 +287,7 @@ RS 0.142.40
 Nuovo testo giusta il n. I dell’O del 14 set. 2012, in vigore dal 1° ott. 2012
 (RU 2012 4891).
 
-Entrata e rilascio del visto
+Entrata e rilascio del visto. O
 
 142.204
 
@@ -370,7 +371,7 @@ Nuovo testo giusta il n. I dell’O del 4 lug. 2012, in vigore dal 23 lug. 2012
 
 142.204
 
-Cittadinanza. Domicilio. Dimora
+Migrazione
 
 c.31 i cittadini di uno Stato non membro dell’UE o dell’AELS, in possesso di un
 visto valido per uno Stato membro dell’UE o dell’AELS, per il Giappone, il
@@ -436,7 +437,7 @@ RS 0.142.112.681
 Nuovo testo giusta il n. I dell’O del 14 set. 2012, in vigore dal 1° ott. 2012
 (RU 2012 4891).
 
-Entrata e rilascio del visto
+Entrata e rilascio del visto. O
 
 142.204
 
@@ -513,7 +514,7 @@ Introdotto dal n. I dell’O del 14 set. 2012, in vigore dal 1° ott. 2012 (RU 2
 142.204
 Art. 1045
 
-Cittadinanza. Domicilio. Dimora
+Migrazione
 
 Assicurazione sanitaria di viaggio
 
@@ -596,7 +597,7 @@ Introdotto dal n. I dell’O del 14 set. 2012, in vigore dal 1° ott. 2012 (RU 2
 Introdotto dal n. I dell’O del 12 mar. 2010 (RU 2010 1205). Nuovo testo giusta il n. I
 dell’O del 14 set. 2012, in vigore dal 1° ott. 2012 (RU 2012 4891).
 
-Entrata e rilascio del visto
+Entrata e rilascio del visto. O
 
 Art. 11b50
 
@@ -655,8 +656,7 @@ sussistono fondati dubbi sull’identità del richiedente o sullo scopo del sogg
 d.57 il periodo di validità del documento di viaggio è inferiore alla durata prevista
 del soggiorno, compreso il tempo necessario al viaggio di ritorno; è fatto
 salvo il visto eccezionale rilasciato in virtù dell’articolo 2 capoverso 4;
-e.58 nell’ambito della procedura di consultazione prevista dall’articolo 22 del
-codice CE dei visti59, uno Stato Schengen si oppone al rilascio del visto;
+
 50
 51
 52
@@ -681,8 +681,10 @@ Nuovo testo giusta il n. I dell’O del 12 mar. 2010, in vigore dal 5 apr. 2010
 
 142.204
 
-Cittadinanza. Domicilio. Dimora
+Migrazione
 
+e.58 nell’ambito della procedura di consultazione prevista dall’articolo 22 del
+codice CE dei visti59, uno Stato Schengen si oppone al rilascio del visto;
 f.60 è presentato un documento di viaggio che non è riconosciuto per l’entrata in
 tutti gli Stati dello spazio Schengen;
 g.61 lo scopo del soggiorno previsto non è motivato;
@@ -714,10 +716,7 @@ Art. 13
 Presentazione dei visti 67
 
 1 ... 68
-2 La compilazione del visto è retta dall’articolo 27 e dell’allegato VII del codice CE
 
-dei visti69.3 L’UFM mette a disposizione i fogli necessari secondo il regolamento
-(CE) 333/200270.71
 58
 59
 60
@@ -729,8 +728,6 @@ dei visti69.3 L’UFM mette a disposizione i fogli necessari secondo il regolame
 66
 67
 68
-69
-70
 
 10
 
@@ -750,15 +747,16 @@ Introdotto dal n. I dell’O del 14 set. 2012, in vigore dal 1° ott. 2012 (RU 2
 Nuovo testo giusta il n. I dell’O del 14 set. 2012, in vigore dal 1° ott. 2012
 (RU 2012 4891).
 Abrogato dal n. I dell’O del 14 set. 2012, con effetto dal 1° ott. 2012 (RU 2012 4891).
-Cfr. nota a piè di pagina relativa all’art. 5 cpv. 1 lett. a.
-R (CE) n. 333/2002 del Consiglio, del 18 feb. 2002, relativo ad un modello uniforme di
-foglio utilizzabile per l’apposizione di un visto rilasciato dagli Stati membri a persone
 
-Entrata e rilascio del visto
-
-Art. 13a72
+Entrata e rilascio del visto. O
 
 142.204
+
+2 La compilazione del visto è retta dall’articolo 27 e dell’allegato VII del codice CE
+
+dei visti69.3 L’UFM mette a disposizione i fogli necessari secondo il regolamento
+(CE) 333/200270.71
+Art. 13a72
 
 Periodo di validità dei visti
 
@@ -789,8 +787,9 @@ Schengen tra i governi degli Stati dell’Unione economica Benelux, della
 Repubblica federale di Germania e della Repubblica francese relativo
 all’eliminazione graduale dei controlli alle frontiere comuni, firmata il
 19 giugno 199077;
-b.78 dagli articoli 4–36 del codice CE dei visti79;
-c.80 dall’articolo 5 paragrafo 4 lettera b del codice frontiere Schengen81;
+
+69
+70
 
 71
 72
@@ -799,11 +798,10 @@ c.80 dall’articolo 5 paragrafo 4 lettera b del codice frontiere Schengen81;
 75
 76
 77
-78
-79
-80
-81
 
+Cfr. nota a piè di pagina relativa all’art. 5 cpv. 1 lett. a.
+R (CE) n. 333/2002 del Consiglio, del 18 feb. 2002, relativo ad un modello uniforme di
+foglio utilizzabile per l’apposizione di un visto rilasciato dagli Stati membri a persone
 titolari di un documento di viaggio non riconosciuto dallo Stato membro che emette il
 foglio (GU L 53 del 23.2.2002, pag. 4).
 Nuovo testo giusta il n. I dell’O del 12 mar. 2010, in vigore dal 5 apr. 2010
@@ -817,19 +815,15 @@ Nuovo testo giusta il n. I dell’O del 14 ago. 2013, in vigore dal 18 ott. 2013
 (RU 2013 2733).
 GU L 239 del 22.9.2000, pag. 19; modificato da ultimo dal regolamento (UE)
 n. 610/2013, GU L 182 del 29.6.2013, pag. 1.
-Nuovo testo giusta il n. I dell’O del 12 mar. 2010, in vigore dal 5 apr. 2010
-(RU 2010 1205).
-Cfr. nota a piè di pagina relativa all’art. 5 cpv. 1 lett. a.
-Nuovo testo giusta il n. I dell’O del 12 mar. 2010, in vigore dal 5 apr. 2010
-(RU 2010 1205).
-Cfr. nota a piè di pagina relativa all’art. 2 cpv. 1.
 
 11
 
 142.204
 
-Cittadinanza. Domicilio. Dimora
+Migrazione
 
+b.78 dagli articoli 4–36 del codice CE dei visti79;
+c.80 dall’articolo 5 paragrafo 4 lettera b del codice frontiere Schengen81;
 d.82 …
 e.83 dagli articoli 12–18 e 27–35 della presente ordinanza.
 Art. 1584
@@ -862,8 +856,11 @@ servizi esterni che garantiscono un livello adeguato di protezione dei dati.87
 
 taluni compiti nel quadro della procedura del visto, conformemente all’articolo 43
 paragrafo 2 e all’allegato X del codice dei visti CE88.
-3 Spetta al DFAE:
 
+78
+79
+80
+81
 82
 83
 84
@@ -874,18 +871,12 @@ paragrafo 2 e all’allegato X del codice dei visti CE88.
 
 12
 
-a.
-
-verificare la solvenza e l’affidabilità dei prestatori di servizi incaricati;
-
-b.
-
-verificare che i prestatori di servizi rispettino le condizioni e modalità stabilite nella convenzione di cui al capoverso 2;
-
-c.
-
-controllare l’attuazione della convenzione di cui al capoverso 2, conformemente all’articolo 43 paragrafo 11 del codice dei visti CE;
-
+Nuovo testo giusta il n. I dell’O del 12 mar. 2010, in vigore dal 5 apr. 2010
+(RU 2010 1205).
+Cfr. nota a piè di pagina relativa all’art. 5 cpv. 1 lett. a.
+Nuovo testo giusta il n. I dell’O del 12 mar. 2010, in vigore dal 5 apr. 2010
+(RU 2010 1205).
+Cfr. nota a piè di pagina relativa all’art. 2 cpv. 1.
 Abrogata dal n. I dell’O del 12 mar. 2010, con effetto dal 5 apr. 2010 (RU 2010 1205).
 Nuovo testo giusta il n. I dell’O del 14 set. 2012, in vigore dal 1° ott. 2012
 (RU 2012 4891).
@@ -898,9 +889,23 @@ Nuovo testo giusta il n. I dell’O del 6 lug. 2011, in vigore dal 1° ago. 2011
 R (CE) n. 810/2009 del Parlamento europeo e del Consiglio, del 13 lug. 2009, che istituisce un codice comunitario dei visti (codice dei visti), versione della GU L 243 del
 15.9.2009, pag. 1.
 
-Entrata e rilascio del visto
+Entrata e rilascio del visto. O
 
 142.204
+
+3 Spetta al DFAE:
+
+a.
+
+verificare la solvenza e l’affidabilità dei prestatori di servizi incaricati;
+
+b.
+
+verificare che i prestatori di servizi rispettino le condizioni e modalità stabilite nella convenzione di cui al capoverso 2;
+
+c.
+
+controllare l’attuazione della convenzione di cui al capoverso 2, conformemente all’articolo 43 paragrafo 11 del codice dei visti CE;
 
 d.
 
@@ -948,7 +953,18 @@ un permesso di dimora o di domicilio se:
 89
 90
 91
-92
+
+Nuovo testo giusta il n. I dell’O del 14 ago. 2013, in vigore dal 18 ott. 2013
+(RU 2013 2733).
+Cfr. nota a piè di pagina relativa all’art. 2 cpv. 1.
+Nuovo testo giusta il n. I dell’O del 14 set. 2012, in vigore dal 1° ott. 2012
+(RU 2012 4891).
+
+13
+
+142.204
+
+Migrazione
 
 a.
 
@@ -962,20 +978,7 @@ cui all’articolo 17 capoverso 2 LStr; oppure
 
 c.
 
-sono adempiute le condizioni di cui all’articolo 4 dell’ordinanza del
-20 gennaio 201092 concernente il rilascio di documenti di viaggio per stranieri.
-Nuovo testo giusta il n. I dell’O del 14 ago. 2013, in vigore dal 18 ott. 2013
-(RU 2013 2733).
-Cfr. nota a piè di pagina relativa all’art. 2 cpv. 1.
-Nuovo testo giusta il n. I dell’O del 14 set. 2012, in vigore dal 1° ott. 2012
-(RU 2012 4891).
-RS 143.5
-
-13
-
-142.204
-
-Cittadinanza. Domicilio. Dimora
+sono adempiute le condizioni di cui all’articolo 4 dell’ordinanza del 20 gennaio 201092 concernente il rilascio di documenti di viaggio per stranieri.
 
 Art. 1993
 
@@ -1010,16 +1013,12 @@ Reintroduzione dei controlli alle frontiere interne
 
 frontiere Schengen99, il Consiglio federale decide in merito alla reintroduzione dei
 controlli alle frontiere interne.100
-2 In casi urgenti il DFGP ordina a breve termine le misure immediate necessarie per
-
-reintrodurre i controlli alle frontiere. Ne informa senza indugio il Consiglio federale.101
-3 Il Corpo delle guardie di confine procede ai controlli alle frontiere interne d’intesa
-con i Cantoni di confine.
-
+92
 93
 94
 95
 
+RS 143.5
 Abrogato dal n. I dell’O del 14 set. 2012, con effetto dal 1° ott. 2012 (RU 2012 4891).
 Cfr. nota a piè di pagina ad art. 2 cpv. 1.
 Nuovo testo giusta il n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011
@@ -1035,16 +1034,20 @@ Nuovo testo giusta il n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 201
 Cfr. nota a piè di pagina ad art. 2 cpv. 1.
 100 Nuovo testo giusta il n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5763).
-101 Nuovo testo giusta il n. I dell’O del 12 mar. 2010, in vigore dal 5 apr. 2010
-(RU 2010 1205).
 
 14
 
-Entrata e rilascio del visto
-
-Art. 23
+Entrata e rilascio del visto. O
 
 142.204
+
+2 In casi urgenti il DFGP ordina a breve termine le misure immediate necessarie per
+
+reintrodurre i controlli alle frontiere. Ne informa senza indugio il Consiglio federale.101
+3 Il Corpo delle guardie di confine procede ai controlli alle frontiere interne d’intesa
+con i Cantoni di confine.
+
+Art. 23
 
 Competenza per il controllo delle persone
 
@@ -1089,35 +1092,35 @@ a.
 
 determinati collegamenti sono a forte rischio di migrazione, o
 
-b.
+101
 
-è in forte aumento il numero delle persone sprovviste dei necessari documenti di viaggio per il transito, l’entrata o la partenza.
-
-Art. 26
-
-Convenzioni con le imprese di trasporto
-
-1 L’UFM può concludere con le imprese di trasporto convenzioni che disciplinino:
-
-a.
-
-la collaborazione dell’UFM alla formazione e al perfezionamento professionali nell’ambito delle pertinenti prescrizioni di diritto e dei metodi tesi a im-
-
-102
-103
-
-RS 631.0
-Nuovo testo giusta il n. I dell’O del 14 set. 2012, in vigore dal 1° ott. 2012
+Nuovo testo giusta il n. I dell’O del 12 mar. 2010, in vigore dal 5 apr. 2010
+(RU 2010 1205).
+102 RS 631.0
+103 Nuovo testo giusta il n. I dell’O del 14 set. 2012, in vigore dal 1° ott. 2012
 (RU 2012 4891).
 104 Abrogato dal n. I dell’O del 14 set. 2012, con effetto dal 1° ott. 2012 (RU 2012 4891).
 
 15
 
 142.204
+b.
 
-Cittadinanza. Domicilio. Dimora
+Art. 26
 
-pedire l’entrata di persone sprovviste dei documenti di viaggio e dei visti necessari;
+Migrazione
+
+è in forte aumento il numero delle persone sprovviste dei necessari documenti di viaggio per il transito, l’entrata o la partenza.
+Convenzioni con le imprese di trasporto
+
+1 L’UFM può concludere con le imprese di trasporto convenzioni che disciplinino:
+
+a.
+
+la collaborazione dell’UFM alla formazione e al perfezionamento professionali nell’ambito delle pertinenti prescrizioni di diritto e dei metodi tesi a
+impedire l’entrata di persone sprovviste dei documenti di viaggio e dei visti
+necessari;
+
 b.
 
 la consulenza dell’UFM al fine di prevenire e scoprire documenti e visti contraffatti;
@@ -1169,6 +1172,13 @@ il soggiorno previsto è richiesto un permesso di dimora.
 visti, il controllo alle frontiere esterne Schengen e le misure sostitutive nazionali alle
 frontiere interne. A tal fine collabora con le autorità e le organizzazioni nazionali e
 internazionali interessate.
+
+16
+
+Entrata e rilascio del visto. O
+
+142.204
+
 3 L’UFM collabora alla formazione e al perfezionamento professionali dei funzio-
 
 nari incaricati dell’esecuzione della presente ordinanza.
@@ -1177,13 +1187,7 @@ nari incaricati dell’esecuzione della presente ordinanza.
 di visti.
 5 L’UFM è competente per tutte le mansioni non attribuite ad altre autorità federali.
 
-16
-
-Entrata e rilascio del visto
-
 Art. 28
-
-142.204
 
 Rappresentanze all’estero
 
@@ -1234,20 +1238,12 @@ motivi d’entrata invocati.
 
 il visto è rifiutato, l’autorità competente per il controllo delle condizioni
 d’entrata emana una decisione.
-Art. 30
-
-DFAE
-
-Il DFAE è competente per le autorizzazioni e i rifiuti d’entrata nei confronti di:
-a.
 
 105
 106
 107
 108
 109
-
-persone che, in ragione della loro posizione politica, sono suscettibili di influire sulle relazioni internazionali della Svizzera;
 
 Nuovo testo giusta il n. I dell’O del 14 set. 2012, in vigore dal 1° ott. 2012
 (RU 2012 4891).
@@ -1261,8 +1257,17 @@ Cfr. nota a piè di pagina relativa all’art. 3 cpv. 2.
 17
 
 142.204
+Art. 30
 
-Cittadinanza. Domicilio. Dimora
+Migrazione
+
+DFAE
+
+Il DFAE è competente per le autorizzazioni e i rifiuti d’entrata nei confronti di:
+a.
+
+persone che, in ragione della loro posizione politica, sono suscettibili di
+influire sulle relazioni internazionali della Svizzera;
 
 b.
 
@@ -1314,7 +1319,6 @@ retta dall’articolo 22 del codice CE dei visti.114
 3 Nei casi previsti dagli articoli 31 e 34 del codice CE dei visti, l’UFM informa gli
 
 altri Stati Schengen.115
-
 110
 111
 112
@@ -1335,7 +1339,7 @@ Nuovo testo giusta il n. I dell’O del 12 mar. 2010, in vigore dal 5 apr. 2010
 Nuovo testo giusta il n. I dell’O del 12 mar. 2010, in vigore dal 5 apr. 2010
 (RU 2010 1205).
 
-Entrata e rilascio del visto
+Entrata e rilascio del visto. O
 
 Art. 33
 
@@ -1413,7 +1417,7 @@ RS 362.0
 
 142.204
 
-Cittadinanza. Domicilio. Dimora
+Migrazione
 
 3 Se la persona interessata è iscritta nel RIPOL o nel SIS, l’entrata o la partenza nel
 
@@ -1479,12 +1483,10 @@ Art. 39
 
 Sistema d’informazione
 
-1 Le
+1 Le autorità competenti per il controllo alla frontiera gestiscono un sistema d’infor-
 
-autorità competenti per il controllo alla frontiera gestiscono un sistema
-d’informazione per l’elaborazione dei dati personali registrati in vista del controllo
-di frontiera automatizzato.
-
+mazione per l’elaborazione dei dati personali registrati in vista del controllo di
+frontiera automatizzato.
 123
 
 Nuovo testo giusta il n. I dell’O del 14 set. 2012, in vigore dal 1° ott. 2012
@@ -1493,7 +1495,7 @@ Nuovo testo giusta il n. I dell’O del 14 set. 2012, in vigore dal 1° ott. 201
 
 20
 
-Entrata e rilascio del visto
+Entrata e rilascio del visto. O
 
 142.204
 
@@ -1588,7 +1590,7 @@ capoverso 1 non sono più adempiute.
 142.204
 Art. 42
 
-Cittadinanza. Domicilio. Dimora
+Migrazione
 
 Diritti degli interessati
 
@@ -1643,7 +1645,7 @@ art. 29 cpv. 1]. Vedi ora l’O del 9. dic. 2011 sull’informatica nell’Ammin
 
 22
 
-Entrata e rilascio del visto
+Entrata e rilascio del visto. O
 
 142.204
 
@@ -1728,7 +1730,7 @@ volo.
 142.204
 Art. 49
 
-Cittadinanza. Domicilio. Dimora
+Migrazione
 
 Procedura per interrogare il sistema
 
@@ -1787,7 +1789,7 @@ Gli articoli 41 capoverso 3 e 42–44 si applicano per analogia ai diritti degli
 
 24
 
-Entrata e rilascio del visto
+Entrata e rilascio del visto. O
 
 142.204
 
@@ -1867,7 +1869,7 @@ Nuovo testo giusta il n. I dell’O del 14 set. 2012, in vigore dal 1° ott. 201
 142.204
 Art. 53d133
 
-Cittadinanza. Domicilio. Dimora
+Migrazione
 
 Impiego in Svizzera di consulenti stranieri in materia di documenti
 
@@ -1903,7 +1905,8 @@ verso 5 sono emanate a nome dell’UFM (art. 27) o del DFAE (art. 30) mediante i
 modulo standard di cui all’allegato VI del codice CE dei visti134.135
 2 Se a uno straniero viene negata l’entrata in Svizzera all’aeroporto in seguito a un
 
-controllo delle condizioni d’entrata, l’UFM emana una decisione impugnabile secondo l’articolo 65 capoverso 2 LStr.
+controllo delle condizioni d’entrata, l’UFM emana una decisione impugnabile
+secondo l’articolo 65 capoverso 2 LStr.
 3 Le decisioni pronunciate dalle autorità cantonali degli stranieri in virtù dell’articolo 13b possono essere impugnate mediante i rimedi giuridici cantonali.136
 
 Sezione 12: Disposizioni finali
@@ -1928,7 +1931,7 @@ Nuovo testo giusta il n. I dell’O del 14 set. 2012, in vigore dal 1° ott. 201
 
 26
 
-Entrata e rilascio del visto
+Entrata e rilascio del visto. O
 
 Art. 56
 
@@ -1957,7 +1960,7 @@ La mod. può essere consultata alla RU 2008 5441.
 
 142.204
 
-Cittadinanza. Domicilio. Dimora
+Migrazione
 
 Allegato 1
 (art. 1 cpv. 2)
@@ -1981,12 +1984,16 @@ all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen
 
 b.
 
-Accordo del 26 ottobre 2004140 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+Accordo del 26 ottobre 2004140 sotto forma di scambio di lettere tra il
+Consiglio dell’Unione europea e la Confederazione Svizzera concernente i
+comitati che assistono la Commissione europea nell’esercizio dei suoi poteri
+esecutivi;
 
 c.
 
 Accordo del 17 dicembre 2004141 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
-sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
+sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per
+determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
 
 d.
 
