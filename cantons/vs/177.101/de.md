@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "177.101"
 title: "Reglement betreffend das Gesetz über den Anwaltsberuf"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/182046/de"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/182047/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32192"
 format: "pdf"
 ---
@@ -50,19 +50,19 @@ Artikel 7 des Bundesgesetztes über die Freizügigkeit der Anwältinnen und
 Anwälte verfügt.
 2
 Dem Gesuch sind beizulegen:
-a) aufgehoben;
-b) eine oder mehrere Bestätigungen über die Anstellung bei einem gemäss
-Artikel 4 anerkannten Praktikumsmeister;
-c) ein Auszug aus dem Strafregister;
-d) eine Bescheinigung des Betreibungs- und Konkursamtes, die belegt, dass
+a) eine oder mehrere Bestätigungen über die Anstellung bei einem
+anerkannten Praktikumsmeister gemäss Artikel 6 des Gesetzes über den
+Anwaltsberuf;4
+b) ein Auszug aus dem Strafregister;4
+c) eine Bescheinigung des Betreibungs- und Konkursamtes, die belegt, dass
 sich der Bewerber weder im Konkurs noch in Nachlassstundung befindet
 und er keine durch einen provisorischen oder definitiven Verlustschein
-festgestellten Schulden hat.
+festgestellten Schulden hat.4
 Art. 3
 Dauer und Bedingungen des Praktikums
 1
-Das Praktikum besteht in anhaltender Arbeit und dauert mindestens zwei
-Jahre.
+Das Praktikum besteht in anhaltender Arbeit und dauert mindestens 18
+Monate.4
 2
 Das Praktikum hat in der Regel vollzeitlich zu erfolgen. Aus wichtigen
 Gründen kann das zuständige Departement eine Verkürzung der Arbeitszeit
@@ -79,8 +79,7 @@ Ausbildung während des Praktikums: a) im Allgemeinen
 1
 Damit die Anstellung und die Ausbildung der Praktikanten möglichst gut
 aufeinander abgestimmt werden können, verständigen sich die
-Praktikumsmeister des öffentlichen Dienstes sowie der Anwaltschaft
-untereinander.
+Praktikumsmeister untereinander.4
 2
 Die Praktikumsmeister der Anwaltschaft müssen im kantonalen
 Anwaltsregister als Unabhängige, Partner oder Mitarbeiter eingetragen sein.
@@ -262,7 +261,7 @@ nacheinander befragt.
 Zur Vorbereitung des Plädoyers stehen dem Kandidaten sechs auf einander
 folgende Stunden in Klausur zur Verfügung.
 3
-Die Prüfungen sind öffentlich.
+Aufgehoben4
 Art. 18
 Bewertung der Prüfungen
 1
@@ -323,14 +322,9 @@ schriftlichen Prüfung genügend war.
 Art. 22
 Beschwerde
 1
-Gegen
-Entscheide
-des
-zuständigen
-Departements
-und
-der
-Prüfungskommission kann beim Staatsrat Beschwerde geführt werden.
+Gegen Entscheide des zuständigen Departements kann beim Staatsrat
+Beschwerde geführt werden, gegen diejenigen der Prüfungskommission beim
+Kantonsgericht.4
 2
 Unter Vorbehalt besonderer Bestimmungen des Gesetzes oder dieses
 Reglements wird das Verfahren durch das Gesetz über das
@@ -382,11 +376,11 @@ Art. 25 3
 Honorare der Mitglieder der Aufsichtskammer
 
 Der Präsident der Aufsichtskammer erhält:
-a) einen jährlichen Pauschalbetrag von 8'000 Franken für das Aktenstudium
-sowie für seine administrativen und organisatorischen Aufgaben;
 
 177.101
--7b) dieselbe Entschädigung wie die übrigen Mitglieder der Aufsichtskammer
+-7a) einen jährlichen Pauschalbetrag von 8'000 Franken für das Aktenstudium
+sowie für seine administrativen und organisatorischen Aufgaben;
+b) dieselbe Entschädigung wie die übrigen Mitglieder der Aufsichtskammer
 für die Prüfung und die Fällung von disziplinarischen Entscheiden.
 2
 Die gewährten Entschädigungen für die Mitglieder der Aufsichtskammer für
@@ -430,6 +424,8 @@ vom 7.09.2005
 Änderung vom 15.11.2006
 3
 Änderung vom 18.04.2012
+4
+Änderung vom 4. Dezember 2013
 
 Powered by TCPDF (www.tcpdf.org)
 
@@ -443,6 +439,8 @@ Inkrafftreten
 
 Abl. Nr. 47/2006
 Abl. Nr. 19/2012
+Abl. Nr. 9/2014
 
 1.01.2007
 1.01.2012
+01.03.14
