@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "821.11"
 title: "Vollzugsverordnung zum Landwirtschaftsgesetz"
 lang: "de"
-version: "2013-03-01"
-source: "https://www.lexfind.ch/tolv/180874/de"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/180876/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32106"
 format: "pdf"
 ---
@@ -32,10 +32,13 @@ Grundsatz 30
 
 § 1
 
-Der Kanton entrichtet für die Neu- oder Ersatzpflanzungen eines Hochstammbaumes einen Beitrag von Fr. 200.–, sofern
-mindestens drei Hochstammbäume im Zeitraum eines Beitragsjahres gepflanzt werden. Je Beitragsjahr und
+1 Der Kanton entrichtet für die Neu- oder Ersatzpflanzungen eines Hochstammbaumes einen Beitrag von Fr. 200.–,
+sofern mindestens drei Hochstammbäume im Zeitraum eines Beitragsjahres gepflanzt werden. Je Beitragsjahr und
 Gesuchstellerin oder Gesuchsteller werden Neu- oder Ersatzpflanzungen von höchstens 15 Hochstammbäumen
 unterstützt.
+2 Der Anspruch entfällt, wenn für dieselben Pflanzungen Landschaftsqualitätsbeiträge gemäss § 15 ff. geltend gemacht
+
+werden können. 33
 Beitragsberechtigte Bäume 21
 
 § 2
@@ -81,10 +84,11 @@ ein Situationsplan, auf dem die Pflanzstandorte eingetragen sind.
 3 Das Amt für Landwirtschaft kontrolliert die Einhaltung der Bedingungen und Auflagen.
 4 Die Beiträge werden einmalig je Beitragsjahr ausbezahlt. Dieses dauert von Juli bis Juni.
 
+… 21
+
 § 5
 2.
 
-… 21
 Schutz von Fliessgewässern und Seen
 
 § 6
@@ -107,10 +111,9 @@ auf Dauerweiden;
 3.
 
 ausserhalb der landwirtschaftlichen Nutzfläche.
-
 3 Als Fliessgewässer gelten oberirdische Gewässer mit ständiger Wasserführung gemäss Art. 4 des Bundesgesetzes
-über den Schutz der Gewässer 5 .
 
+über den Schutz der Gewässer 5 .
 § 7
 
 Voraussetzungen
@@ -179,6 +182,7 @@ bei zusätzlichen baulichen Massnahmen bei Ställen und deren Einrichtungen. 32
 Voraussetzungen 27
 
 Beiträge werden ausgerichtet, wenn die gesuchstellende Person:
+
 1.
 
 nach Bundesrecht direktzahlungsberechtigt ist;
@@ -282,7 +286,6 @@ Grossvieheinheit.
 
 1 Die gesuchstellende Person hat bis spätestens Ende Jahr unaufgefordert den Nachweis des Einsatzes des
 stickstoffoptimierten Schweinefutters zu erbringen.
-
 2 Für den Nachweis der Verminderung der Ammoniakverluste durch die stickstoffoptimierte Milchviehfütterung werden
 die notwendigen Daten zu den Milchharnstoffwerten mit Zustimmung der gesuchstellenden Person durch das Amt für
 Landwirtschaft von den Datenbanken der anerkannten Organisationen bezogen.
@@ -298,8 +301,8 @@ Förderung zusätzlicher Massnahmen 32
 1 Beiträge für zusätzliche bauliche Massnahmen im Stallbereich werden ausgerichtet, wenn diese wesentlich dazu
 beitragen, dass die Ammoniakverluste verringert werden.
 2 Die förderungswürdigen zusätzlichen Massnahmen legt das Amt für Landwirtschaft in Abstimmung mit den
-Empfehlungen der überkantonalen Begleitgruppe zum Ressourcenprojekt 28 fest.
 
+Empfehlungen der überkantonalen Begleitgruppe zum Ressourcenprojekt 28 fest.
 § 9j
 
 2. Beiträge
@@ -315,8 +318,8 @@ ausgerichtet.
 1 Als anrechenbare Kosten gelten nur jene Kosten, die in unmittelbarem Zusammenhang mit den Massnahmen zur
 Verringerung der Ammoniakverluste stehen.
 2 Das Amt für Landwirtschaft legt in Abstimmung mit den Empfehlungen der überkantonalen Begleitgruppe zum
-
 Ressourcenprojekt 28 die anrechenbaren Kosten fest.
+
 Kontrollen 32
 
 § 9l
@@ -355,52 +358,93 @@ Projekte
 Unterstützung von Projekten
 
 Projekte, welche die Förderung der umweltgerechten Bewirtschaftung zum Ziel haben, kann die zuständige Direktion mit
+
 Beiträgen unterstützen.
 4.
+
+Biodiversität 33
+
 § 11
 
-Förderung hochwertiger ökologischer Ausgleichsflächen
 Grundsatz
 
-1 Die Gewährung der kantonalen Öko-Qualitätsbeiträge richtet sich nach den Bestimmungen der Verordnung über die
-regionale Förderung der Qualität und der Vernetzung von ökologischen Ausgleichsflächen in der Landwirtschaft (ÖkoQualitätsverordnung; ÖQV) 6 .
+1 Die Gewährung der Biodiversitätsbeiträge richtet sich nach den Bestimmungen der Verordnung über die
+Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung, DZV) 3 . 33
 2 Das Landwirtschaftsamt ist für den Vollzug verantwortlich, soweit nichts anderes bestimmt ist.
+
+Qualitätsbeitrag 33
 
 § 12
 
-Biologische Qualität
-
-1 Die Mindestanforderungen des Bundes nach Art. 3 und 20 sowie Anhang I ÖQV 6 an die biologische Qualität gelten
-
-als kantonale Anforderungen. Die für Natur- und Landschaftschutz zuständige Direktion kann die Liste der IndikatorPflanzenarten in den technischen Ausführungsbestimmungen zum Anhang I der ÖQV zur Abstimmung auf die
-kantonalen Gegebenheiten anpassen.
-2 Zurechnungsflächen dürfen höchstens 50 m von beitragsberechtigten Hochstammobstgärten entfernt liegen.
+Die für Natur- und Landschaftsschutz zuständige Direktion kann unter Vorbehalt von Art. 59 Abs. 3 DZV 3 andere
+Grundlagen für die Bewertung der botanischen Qualitätsstufe II und der für die Biodiversität förderlichen Strukturen
+festlegen.
+Vernetzungsbeitrag 33
 
 § 13
 
-Vernetzung
+1 Der Kanton gewährt Vernetzungsbeiträge.
+2 Die Mindestanforderungen des Bundes gemäss Art. 62 sowie Anhang 4 lit. B DZV 3 an die Vernetzung gelten als
 
-1 Die Mindestanforderungen des Bundes nach Art. 4 sowie Anhang II ÖQV an die Vernetzung gelten als kantonale
-Anforderungen.
-2 Beiträge werden nur gewährt, wenn die Flächen nach den Vorgaben eines von der für Natur- und Landschaftschutz
-zuständigen Direktion erlassenen oder genehmigten regionalen Vernetzungskonzept angelegt und bewirtschaftet
+kantonale Anforderungen.
+3 Beiträge werden nur gewährt, wenn die Flächen nach den Vorgaben eines von der für Natur- und Landschaftsschutz
+zuständigen Direktion erlassenen oder genehmigten regionalen Vernetzungskonzepts angelegt und bewirtschaftet
 werden.
+4 Die Höhe der Beiträge richtet sich nach den entsprechenden Höchstansätzen gemäss Art. 61 Abs. 4 sowie Anhang 7
+Ziffer 3.2.1 DZV.
 
 § 14
 
-Nachweis der biologischen Qualität und der Vernetzung
+Nachweis der Biodiversität
 
-1 Das Landwirtschaftsamt bezeichnet in Absprache mit der Fachstelle Natur- und Landschaftsschutz die für die
-Beurteilung und die Kontrolle der biologischen Qualität und der Vernetzung zuständigen Expertinnen und Experten.
+1 Das Landwirtschaftsamt bezeichnet in Absprache mit der Fachstelle für Natur- und Landschaftsschutz die für die
+Beurteilung und die Kontrolle der botanischen Qualitätsstufe II und der Vernetzung zuständigen Expertinnen und
+Experten. 33
 2 Für Flächen in rechtskräftigen nationalen und kantonalen Naturschutzgebieten und für Flächen, für die kantonale
 Naturschutzverträge bestehen, ist die Fachstelle für Natur- und Landschaftsschutz für die Beurteilung und die Kontrolle
 zuständig.
 
-Höhe der Beiträge 26
+5.
+
+Landschaftsqualität 33
 
 § 15
 
-Die Höhe der Beiträge richtet sich nach den entsprechenden Höchstansätzen gemäss Art. 7 Abs. 2 ÖQV 6 .
+Grundsatz 33
+
+1 Der Kanton fördert im Rahmen von Landschaftsqualitätsprojekten Massnahmen zur Erhaltung, Förderung und
+Weiterentwicklung vielfältiger Kulturlandschaften.
+2 Die Gewährung von Landschaftsqualitätsbeiträgen richtet sich nach Art. 63 und 64 DZV 3 sowie der Richtlinie für
+
+Landschaftsqualitätsbeiträge des Bundesamtes für Landwirtschaft 34 .
+§ 15a
+
+Landschaftsqualitätsprojekte 33
+
+1 Die Fachstelle für Natur- und Landschaftsschutz unterstützt das Landwirtschaftsamt bei der Entwicklung und
+Umsetzung von kantonalen Landschaftsqualitätsprojekten.
+2 Die Direktion reicht die kantonalen Landschaftsqualitätsprojekte nach Konsultation der für die Natur- und
+Landschaftsschutz zuständigen Direktion beim Bundesamt für Landwirtschaft ein.
+
+§ 15b
+
+Voraussetzungen 33
+
+Beiträge werden ausgerichtet, wenn die gesuchstellende Person:
+1.
+
+nach Bundesrecht direktzahlungsberechtigt ist; und
+
+2.
+
+sich verpflichtet, die vereinbarten Massnahmen zur Landschaftsqualität durchzuführen.
+
+§ 15c
+
+Beitragshöhe 33
+
+Die Höhe der Beiträge pro Massnahme richtet sich nach den vom Bundesamt für Landwirtschaft genehmigten
+kantonalen Landschaftsqualitätsprojekten.
 B.
 
 Steillagenbeiträge
@@ -410,12 +454,12 @@ Beitragsberechtigung 21
 
 Beitragsberechtigt sind Flächen, welche die Bedingungen für Steillagenbeiträge des Bundes nach der
 Direktzahlungsverordnung 3 erfüllen und von einem direktzahlungsberechtigten Betrieb bewirtschaftet werden.
+Beitragshöhe 33
+
 § 17
 
-Beitragshöhe
-
-Der Beitrag für die standortgerechte Bewirtschaftung von Mäh- und Streuwiesen in Steillagen gemäss Art. 7
-Landwirtschaftsgesetz 2 beträgt Fr. 160.– je Hektare landwirtschaftlicher Nutzfläche und Jahr.
+Der Beitrag für die standortgerechte Bewirtschaftung von Mäh- und Streuwiesen in Steillagen gemäss Art. 7 des
+kantonalen Landwirtschaftsgesetzes 2 beträgt Fr. 80.– je Hektare landwirtschaftlicher Nutzfläche und Jahr.
 § 18
 
 Beitragsausschluss
@@ -481,36 +525,34 @@ Kantonsbeitrag
 3 Für die gleiche Massnahme wird nur einmal ein Beitrag gewährt. Eine Massnahme, die auf Grund eines bereits
 unterstützten Projektes umgesetzt wird, kann mit einem Beitrag unterstützt werden.
 4 Soll mit der Massnahme der Absatz von Landwirtschaftsprodukten, die nicht ausschliesslich im Kanton hergestellt
+
 werden, ist der Kantonsbeitrag entsprechend herabzusetzen.
 5 Die Beiträge können zusätzlich zu Investitionshilfen an Strukturverbesserungen gewährt werden.
 
 D.
 
 Qualität 20
+Sicherung der Milchqualität 33
 
 § 23a
 
-Sicherung der Milchqualität 20
-
-1 Die Kantonstierärztin oder der Kantonstierarzt ist zuständig für die Kontrolle der Tierhaltungen und der Tiere gemäss
-
-Art. 12 der Milchqualitätsverordnung (MQV) 16 und verfügt die Milchliefersperre gemäss Art. 14 MQV 16 .
-2 Das Landwirtschaftsamt ist zuständig für die Durchführung der Kontrollen insbesondere gemäss Art. 2–5 und Art. 11–
-
-25 der Verordnung des EVD über die Hygiene bei der Milchproduktion (VhyMP) 17 .
-§ 23b
-
+Die Kantonstierärztin oder der Kantonstierarzt ist zuständig für die Kontrolle der Tierhaltungen und der Tiere gemäss Art.
+14 der Milchprüfungsverordnung (MiPV) 16 und verfügt die Milchliefersperre gemäss Art. 15 MiPV.
 Primärproduktion 23
 
-1 Die Kantonstierärztin oder der Kantonstierarzt ist zuständig für die Kontrollen in der Primärproduktion gemäss Art. 7
-und 8 der Verordnung über die Primärproduktion (VPrP) 24 .
-2 Das Landwirtschaftsamt ist zuständig für die Durchführung der Kontrollen insbesondere gemäss Art. 1, 2 und 4–6 der
+§ 23b
 
-Verordnung des EVD über die Hygiene bei der Primärproduktion (VHyPrP) 25 .
+1 Die Kantonstierärztin oder der Kantonstierarzt ist zuständig für die Kontrollen in der Primärproduktion gemäss Art. 7
+
+und 8 der Verordnung über die Primärproduktion (VPrP) 24 .
+2 … 33
+
 II.
-§ 24
 
 SOZIALE BEGLEITMASSNAHMEN
+
+§ 24
+
 Betriebshilfe
 
 Für die Beurteilung der wirtschaftlichen Tragbarkeit sowie für die Auflagen sind die Bestimmungen von § 32–34
@@ -522,19 +564,18 @@ Betriebsumstellungen, Betriebsaufgaben 21
 
 Der Kanton leistet im Rahmen von Art. 13 des kantonalen Landwirtschaftsgesetzes 2 Beiträge an die Erarbeitung von
 Entscheidungsgrundlagen für Betriebsumstellungen oder Betriebsaufgaben.
+§ 26
 
 2. Voraussetzungen 21
-
-§ 26
 
 1 Die Betriebsleitung hat im schriftlichen Gesuch insbesondere ihre Erwartungen an die Entwicklungspfade und ihre
 Bereitschaft, sich aktiv an der Erarbeitung der Entscheidungsgrundlage zu beteiligen, darzulegen.
 2 Über den Umsetzungsplan des erarbeiteten Entwicklungspfades beziehungsweise Betriebskonzeptes haben die
 Beteiligten schriftlich Rechenschaft abzulegen.
 
-3. Kosten, Beiträge 21
-
 § 27
+
+3. Kosten, Beiträge 21
 
 1 Anrechenbar sind nur jene Kosten, die einen unmittelbaren Zusammenhang mit der Massnahme haben.
 2 Die Betriebsleitung hat mindestens 50 Prozent der Kosten zu tragen.
@@ -542,13 +583,11 @@ Beteiligten schriftlich Rechenschaft abzulegen.
 
 § 28 –31
 III.
+§ 32
 
 … 21
 
 STRUKTURVERBESSERUNGEN
-
-§ 32
-
 Einzelbetriebliche Massnahmen
 1. Betriebsführung
 
@@ -588,11 +627,10 @@ Betriebe mit mehr als 15'000 kg vermarkteter Verkehrsmilch gelten als Betriebe d
 Abs. 2 des kantonalen Landwirtschaftsgesetzes 2 .
 § 35
 
-Veröffentlichung der Projekte
+Veröffentlichung der Projekte 33
 
-Das Landwirtschaftsamt macht Projekte für Bodenverbesserungen und landwirtschaftliche Gebäude im Amtsblatt unter
-Hinweis auf die Einsprachemöglichkeit bekannt und legt die Projekte während 30 Tagen beim Landwirtschaftsamt
-öffentlich auf.
+Das Landwirtschaftsamt veröffentlicht Projekte für Bodenverbesserungen und landwirtschaftliche Gebäude im Amtsblatt
+unter Hinweis auf die Einsprachemöglichkeit und legt sie während 20 Tagen beim Landwirtschaftsamt zur Einsicht auf.
 § 36
 
 Vertragliche Landumlegungen
@@ -601,7 +639,6 @@ Vertragliche Landumlegungen
 
 durch vertraglich zusammengeschlossene Grundeigentümerinnen und Grundeigentümer eines bestimmten Gebietes
 durchgeführt.
-
 2 Die beteiligten Parteien haben sich im Vertrag über folgende Punkte zu einigen:
 
 1.
@@ -683,19 +720,18 @@ Fr. 200'000.– in der Hügelzone und in den Bergzonen I und II;
 2.
 
 Fr. 240'000.– in den Bergzonen III und IV.
+Beitragsbemessung 21
 
 § 38
-
-Beitragsbemessung 21
 
 1 Der Beitrag für Umbauten und Sanierungen entspricht höchstens dem pauschalen Beitrag für einen Neubau.
 2 Der Beitrag wird auf Grund eines Kostenvoranschlages zugesichert.
 3 Die endgültige Höhe des Beitrages wird nach Vorliegen der auf Grund von Belegen erstellten Schlussabrechnung
 festgelegt. Sie entspricht höchstens der Höhe des zugesicherten Beitrages.
 
-§ 39
-
 Anspruch bei Betriebsgemeinschaften 21
+
+§ 39
 
 1 Bei Betriebsgemeinschaften ist jeder beteiligte Betrieb einzeln beitragsberechtigt.
 2 Für die Beitragsberechtigung des einzelnen Betriebes ist die Anzahl Standardarbeitskräfte im Zeitpunkt der
@@ -721,7 +757,6 @@ die Anforderung gemäss Art. 20 Abs. 2 des Landwirtschaftsgesetzes nicht mehr er
 Rückerstattung 21
 
 1 Die Rückerstattungspflicht gemäss Art. 23 des kantonalen Landwirtschaftsgesetzes 2 endet 20 Jahre nach der
-
 Schlusszahlung.
 2 Massgebend für die Höhe der Rückerstattung ist das Verhältnis der tatsächlichen Nutzungsdauer zur Dauer der
 Rückerstattungspflicht.
@@ -740,12 +775,12 @@ landwirtschaftlichen Betriebsdaten.
 3 Das Landwirtschaftsamt sorgt für die Aus- und Weiterbildung der Beauftragten für die Landwirtschaft und erstellt ein
 Pflichtenheft.
 
+Gesuche 33
+
 § 42
 
-Gesuche
-
-Unter Vorbehalt anderer Bestimmungen sind Gesuche zusammen mit den erforderlichen Unterlagen schriftlich beim
-Landwirtschaftsamt einzureichen.
+Unter Vorbehalt abweichender Bestimmungen sind Gesuche zusammen mit den erforderlichen Unterlagen elektronisch
+über Internet oder schriftlich beim Landwirtschaftsamt einzureichen.
 § 43
 
 Rückerstattung und Verrechnung von Beiträgen
@@ -755,6 +790,10 @@ Direktzahlungen verrechnet werden.
 VI.
 
 SCHLUSSBESTIMMUNGEN
+
+§ 43a
+
+Übergangsbestimmung zur Aufhebung der Beiträge für die Umstellung auf biologischen Landbau 21
 
 § 43a
 
@@ -918,3 +957,11 @@ Fassung gemäss Regierungsratsbeschluss vom 20. November 2012, A 2012, 1806; in 
 32
 
 Fassung gemäss Regierungsratsbeschluss vom 19. Februar 2013, A 2013, 323; in Kraft seit 1. März 2013
+
+33
+
+Fassung gemäss Regierungsratsbeschluss vom 19. Februar 2014, A 2014, 258, in Kraft seit 1. März 2014
+
+34
+
+http://www.blw.admin.ch/themen/01471/01577/index.html?lang=de
