@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "164.110"
 title: "Regolamento di applicazione della legge sull’archiviazione e sugli archivi pubblici"
 lang: "it"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/130542/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/130545/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23195"
 format: "pdf"
 ---
@@ -65,8 +65,6 @@ danno comunicazione all’Archivio di Stato.
 3Essi definiscono un sistema di classificazione dei documenti che riflette i loro compiti e attività
 (piano di classificazione, piano di spurgo o simili), e ordinano i loro documenti in base a tale
 sistema.
-
-1
 
 4Il sistema di classificazione costituisce la base per l’archiviazione dei documenti; esso viene
 
@@ -130,8 +128,6 @@ soggetti indicati dalle leggi speciali e, per i servizi del Cantone, del relativ
 2La responsabilità civile è retta dalla legge sulla responsabilità civile degli enti pubblici e degli
 agenti pubblici del 24 ottobre 1988.
 
-2
-
 Delega dell’archiviazione e
 della gestione documentaria
 (art. 4 cpv. 4 e 5 LArch)
@@ -194,8 +190,6 @@ il termine di protezione
 Art. 19
 presentate e motivate in forma scritta.
 
-3
-
 2La consultazione durante il termine di protezione va autorizzata se i documenti richiesti relativi a
 
 fatti o persone erano accessibili al pubblico già prima della scadenza del termine di protezione;
@@ -223,15 +217,16 @@ l’obbligo di rendere anonimi i dati e l’obbligo di presentare il prodotto de
 pubblicazione.
 2La persona autorizzata può essere tenuta a sottoscrivere una dichiarazione scritta in cui
 quest’ultima conferma di aver preso conoscenza degli oneri e delle condizioni.
-Procedura in caso di rifiuto di
-concedere la consultazione e le informazioni
-(art. 24 LArch)
+1
+
+Rimedi di diritto
 1In caso di rifiuto anche parziale dell’autorizzazione, il richiedente può chiedere
 Art. 22
 l’emanazione di una decisione formale motivata e impugnabile con ricorso secondo l’art. 24 della
 legge.
-2In difetto di norme particolari, alla procedura sono applicabili i disposti della legge di procedura
-per le cause amministrative del 19 aprile 1966.
+2In difetto di norme particolari, alla procedura sono applicabili i disposti della legge sulla procedura
+2
+amministrativa del 24 settembre 2013.
 Capitolo V
 Ruolo e competenze dell’Archivio di Stato
 Archiviazione e conservazione
@@ -256,8 +251,11 @@ Art. 25
 2Promuove in proprio, nei limiti del possibile, la ricerca storica concernente il Ticino e la
 divulgazione dei suoi risultati, e collabora per questo con istituti accademici e altri enti attivi nel
 settore.
+1
+2
 
-4
+Nota marginale modificata dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 115.
+Cpv. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 115.
 
 3Promuove
 
@@ -322,8 +320,6 @@ Art. 30
 nella consultazione dei documenti, sono gratuiti, sempre che l’impegno sia compatibile con una
 gestione amministrativa razionale.
 
-5
-
 2Per ulteriori servizi al pubblico, quali segnatamente il supporto approfondito per l’avvio o il
 
 completamento di ricerche o le riproduzioni di documenti, i costi vengono fatturati in base al tempo
@@ -348,15 +344,13 @@ e dello sport.
 Capitolo VII
 Disposizioni finali
 Entrata in vigore
-1
+3
 Art. 33
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
 esecutivi ed entra in vigore il 1° giugno 2012.
 
 Pubblicato nel BU 2012, 129.
 
-1
+3
 
 Art. modificato dal R 28.3.2012; in vigore dal 1.6.2012 - BU 2012, 147.
-
-6
