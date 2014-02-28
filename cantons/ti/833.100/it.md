@@ -1,18 +1,18 @@
 ---
 jurisdiction: "TI"
 number: "833.100"
-title: "Legge d’applicazione della legge federale contro l’inquinamento delle acque dell’8 ottobre 1971"
+title: "Legge d’applicazione della legge federale contro l’inquinamento delle acque"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/106063/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/189282/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20199"
 format: "pdf"
 ---
 
-9.1.1.2
+833.100
+
 Legge
 d’applicazione della legge federale contro l’inquinamento delle acque
-dell’8 ottobre 1971
 (del 2 aprile 1975)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
@@ -26,18 +26,15 @@ decreta:
 CAPITOLO I
 Norme generali - Autorità competenti
 Scopo
-1
-Art. 1
+Art. 11
 La presente legge disciplina i provvedimenti di competenza del Cantone in virtù della
 legge federale dell’8 ottobre 1971 contro l’inquinamento delle acque (LIA), nonché delle relative
 ordinanze d’esecuzione.
 Autorità competenti
 a) Gran Consiglio
-2
-Art. 2
+Art. 22
 Il Gran Consiglio è competente:
-3
-a) …
+a) …;3
 b) a concludere accordi di limitata importanza con Stati esteri ai sensi dell’art. 12 cpv. 2 LIA.
 b) Consiglio di Stato
 1Il Consiglio di Stato esercita la sorveglianza sulla protezione delle acque.
@@ -49,53 +46,49 @@ l’evento dannoso o pericoloso (giusta l’articolo 8 LIA); più obbligati risp
 il loro grado di responsabilità.
 5...5
 c) Dipartimento
-6
-Art. 4
-Il Dipartimento designato dal Consiglio di Stato ha tutte le competenze non attribuite ad
+Art. 46
+Il Dipartimento7 designato dal Consiglio di Stato ha tutte le competenze non attribuite ad
 altre Autorità; segnatamente per:
 a) ordinare i provvedimenti giusta l’articolo 16 capoverso 4 LIA;
 b) rilasciare o ritirare alle imprese le autorizzazioni per la revisione di impianti di deposito giusta
 l’articolo 26 capoverso 1 LIA e l’articolo 54 OLiq 28 settembre 1981;
 c) impartire le istruzioni per la raccolta e lo scarico dei residui dei natanti ed allestire il piano
 d’urgenza giusta l’articolo 29 OGen;
-d) fissare le misure di protezione per gli impianti giusta gli articoli 19 e seguenti OLiq 28
-settembre 1981;
-e) chiedere il parere e la mediazione dell’Ufficio federale per la protezione dell’ambiente (UFPA)
-giusta l’articolo 7 capoverso 3 OGen.
-d) Servizio tecnico
-1Il Consiglio di Stato istituisce un Servizio tecnico a cui spetta segnatamente di:
-Art. 5
-a) coordinare tutte le attività tecniche connesse con la protezione delle acque;
-1
+d) fissare le misure di protezione per gli impianti giusta gli articoli 19 e seguenti OLiq 28 settembre
+1981;
 
 Art. modificato dalla L 24.3.2004; in vigore dal 1.1.2006 - BU 2005, 341; precedente modifica: BU 1988,
 287.
-2
-Art. modificato dalla L 20.6.1988; in vigore dal 7.10.1988 - BU 1988, 287.
-3
-Lett. abrogata dalla L 24.3.2004; in vigore dal 1.1.2006 - BU 2005, 341.
-4
-Cpv. modificato dalla L 24.3.2004; in vigore dal 1.1.2006 - BU 2005, 341; precedenti modifiche: BU
-1988, 287; BU 1994, 210.
-5
-Cpv. abrogato dalla L 20.6.1988; in vigore dal 7.10.1988 - BU 1988, 287.
-6
-Art. modificato dalla L 5.11.1985; in vigore dal 1.5.1986 - BU 1986, 61.
+2 Art. modificato dalla L 20.6.1988; in vigore dal 7.10.1988 - BU 1988, 287.
+3 Lett. abrogata dalla L 24.3.2004; in vigore dal 1.1.2006 - BU 2005, 341.
+4 Cpv. modificato dalla L 24.3.2004; in vigore dal 1.1.2006 - BU 2005, 341; precedenti modifiche: BU 1988,
+287; BU 1994, 210.
+5 Cpv. abrogato dalla L 20.6.1988; in vigore dal 7.10.1988 - BU 1988, 287.
+6 Art. modificato dalla L 5.11.1985; in vigore dal 1.5.1986 - BU 1986, 61.
+7 Con DE 3.9.1991 è stato designato il Dipartimento dell’ambiente (adesso Dipartimento del territorio) BU 1991, 313.
+1
 
 1
 
-cooperare all’adempimento di compiti di diritto pubblico concernenti gli interessi della
+833.100
+e)
+
+chiedere il parere e la mediazione dell’Ufficio federale per la protezione dell’ambiente (UFPA)
+giusta l’articolo 7 capoverso 3 OGen.
+
+d) Servizio tecnico
+1Il Consiglio di Stato istituisce un Servizio tecnico8 a cui spetta segnatamente di:
+Art. 5
+a) coordinare tutte le attività tecniche connesse con la protezione delle acque;
+b) cooperare all’adempimento di compiti di diritto pubblico concernenti gli interessi della
 protezione delle acque (art. 10 OGen.);
 c) verificare il buon funzionamento degli impianti di depurazione e di evacuazione (art. 17 cpv. 3
 LIA);
-d) permettere l’applicazione di nuovi tipi e sistemi di impianti di depurazione (art. 23 cpv. 1
-OGen.);
+d) permettere l’applicazione di nuovi tipi e sistemi di impianti di depurazione (art. 23 cpv. 1 OGen.);
 e) approvare il verbale di consegna dei lavori eseguiti (art. 50 cpv. 2 OGen);
 f) autorizzare l’utilizzazione di nuovi materiali, ecc. (art. 55 cpv. 1 OLiq.).
 2Ogni provvedimento di protezione delle acque deve essere stabilito d’intesa con il Servizio tecnico
 (art. 10 cpv. 2 OGen.).
-b)
-
 Altri servizi
 1Il Consiglio di Stato istituisce il servizio di allarme e il servizio avarie.
 Art. 6
@@ -112,14 +105,13 @@ Art. 7
 g) Municipi
 1I Municipi esercitano le funzioni di polizia locale.
 Art. 8
-2Essi devono notificare al Dipartimento ogni violazione della legislazione contro l’inquinamento
-delle acque.
+2Essi devono notificare al Dipartimento ogni violazione della legislazione contro l’inquinamento delle
+acque.
 CAPITOLO II
 Consorzi di Comuni
 (art. 17 cpv. 2 LIA)
 Istituzione di Consorzi di Comuni
-7
-Art. 9
+Art. 99
 Se ragioni di interesse pubblico lo esigono, il Consiglio di Stato può istituire Consorzi di
 Comuni per l’esecuzione dei provvedimenti che la presente legge attribuisce ai Comuni e, in
 particolare, per:
@@ -138,31 +130,23 @@ Norme sussidiarie
 Art. 11
 Sono applicabili, per il resto, le norme della legge sul consorziamento di Comuni.
 CAPITOLO III
+Con DE 3.9.1991 è stata designata la Sezione protezione acque (adesso Sezione della protezione
+dell'aria, dell'acqua e del suolo) - BU 1991, 313.
+9 Art. modificato dalla L 24.3.2004; in vigore dal 1.1.2006 - BU 2005, 341; precedenti modifiche: BU 1986,
+61; BU 1988, 287; BU 1994, 210.
 8
-Pianificazione
-Principi
-9
-1I provvedimnti devono essere pianificati avuto riguardo:
-Art. 12
-a) del rispetto delle esigenze ambientali;
-b) della scelta e della gestione razionale delle misure.
-2La pianificazione si esplicita segnatamente per il tramite del progetto generale delle
-canalizzazioni, del piano direttore delle canalizzazioni, del piano dei settori di protezione, del piano
-
-7
-
-Art. modificato dalla L 24.3.2004; in vigore dal 1.1.2006 - BU 2005, 341; precedenti modifiche: BU
-1986, 61; BU 1988, 287; BU 1994, 210.
-8
-Titolo modificato dalla L 20.6.1988; in vigore dal 7.10.1988 - BU 1988, 287.
-9
-Art. modificato dalla L 20.6.1988; in vigore dal 7.10.1988 - BU 1988, 287.
 
 2
 
-delle zone di protezione delle acque sotterranee e del piano delle aree di protezione delle acque
-10
-sotterranee.
+833.100
+Pianificazione10
+Principi
+Art. 1211 1I provvedimenti devono essere pianificati avuto riguardo:
+a) del rispetto delle esigenze ambientali;
+b) della scelta e della gestione razionale delle misure.
+2La pianificazione si esplicita segnatamente per il tramite del progetto generale delle canalizzazioni,
+del piano direttore delle canalizzazioni, del piano dei settori di protezione, del piano delle zone di
+protezione delle acque sotterranee e del piano delle aree di protezione delle acque sotterranee.12
 A. Piano cantonale di risanamento
 Art. 13
 Art. 14
@@ -170,17 +154,11 @@ Art. 15
 Art. 16
 Art. 17
 
-11
-
-...
-12
-...
-13
-...
-14
-...
-15
-...
+...13
+...14
+...15
+...16
+...17
 B. Progetto generale delle canalizzazioni
 (art. 15 OGen.)
 
@@ -209,14 +187,35 @@ Art. 21
 2La sua decisione è definitiva.
 3È riservata l’approvazione del Dipartimento.
 Intervento coattivo
-1Se il pubblico interesse o ragioni d’urgenza lo esigono il Consiglio di Stato può
+1Se il pubblico interesse o ragioni d’urgenza lo esigono il Consiglio di Stato può obbligare
 Art. 22
-obbligare il Comune a adottare, modificare o adeguare il PGC, assegnandogli congruo termine.
+il Comune a adottare, modificare o adeguare il PGC, assegnandogli congruo termine.
 2Se questo termine non fosse rispettato il Consiglio di Stato interviene in luogo ed a spese del
 Comune.
-3Il progetto del Consiglio di Stato è sottoposto al Comune, il quale può presentare le sue
-osservazioni entro il termine non prorogabile di sessanta giorni; trascorso questo termine il
-Consiglio di Stato adotta il PGC.
+Titolo modificato dalla L 20.6.1988; in vigore dal 7.10.1988 - BU 1988, 287.
+Art. modificato dalla L 20.6.1988; in vigore dal 7.10.1988 - BU 1988, 287.
+12 Cpv. modificato dalla L 18.5.1994; in vigore dal 1.7.1994 - BU 1994, 210.
+13 Art. abrogato dalla L 18.5.1994; in vigore dal 1.7.1994 - BU 1994, 210; precedenti modifiche: BU 1986,
+61; BU 1988, 287.
+14 Art. abrogato dalla L 18.5.1994; in vigore dal 1.7.1994 - BU 1994, 210; precedente modifica: BU 1988,
+287.
+15 Art. abrogato dalla L 18.5.1994; in vigore dal 1.7.1994 - BU 1994, 210.
+16 Art. abrogato dalla L 18.5.1994; in vigore dal 1.7.1994 - BU 1994, 210; precedente modifica: BU 1988,
+287.
+17 Art. abrogato dalla L 18.5.1994; in vigore dal 1.7.1994 - BU 1994, 210; precedente modifica: BU 1988,
+287.
+10
+11
+
+3
+
+833.100
+3Il
+
+progetto del Consiglio di Stato è sottoposto al Comune, il quale può presentare le sue
+osservazioni entro il termine non prorogabile di sessanta giorni; trascorso questo termine il Consiglio
+di Stato adotta il PGC.
+
 Modificazioni
 Art. 23
 
@@ -225,37 +224,14 @@ C. Piano direttore delle canalizzazioni
 (art. 16 OGen.)
 
 Contenuto
-Art. 24
-
 1Il Comune adotta il piano direttore delle canalizzazioni.
-
-10
-
-Cpv. modificato dalla L 18.5.1994; in vigore dal 1.7.1994 - BU 1994, 210.
-Art. abrogato dalla L 18.5.1994; in vigore dal 1.7.1994 - BU 1994, 210; precedenti modifiche: BU 1986,
-61; BU 1988, 287.
-12
-Art. abrogato dalla L 18.5.1994; in vigore dal 1.7.1994 - BU 1994, 210; precedente modifica: BU 1988,
-287.
-13
-Art. abrogato dalla L 18.5.1994; in vigore dal 1.7.1994 - BU 1994, 210.
-14
-Art. abrogato dalla L 18.5.1994; in vigore dal 1.7.1994 - BU 1994, 210; precedente modifica: BU 1988,
-287.
-15
-Art. abrogato dalla L 18.5.1994; in vigore dal 1.7.1994 - BU 1994, 210; precedente modifica: BU 1988,
-287.
-11
-
-3
-
+Art. 24
 2Il Dipartimento emana prescrizioni e direttive circa il contenuto, la forma e la rappresentazione
-
 grafica del piano.
 Estensione
 Art. 25
-Per l’estensione del piano deve essere considerato il territorio prevedibilmente
-raggiunto dallo sviluppo edilizio in un periodo minimo di trent’anni.
+Per l’estensione del piano deve essere considerato il territorio prevedibilmente raggiunto
+dallo sviluppo edilizio in un periodo minimo di trent’anni.
 Procedura
 Art. 26
 Il piano è allestito e adottato dal Municipio che lo sottopone al Dipartimento per
@@ -285,10 +261,10 @@ a) D’ufficio
 Art. 31
 Il piano deve essere costantemente adeguato alle nuove conoscenze.
 b) Su istanza di un interessato
-1I Comuni e le persone fisiche e giuridiche che dimostrano un interesse legittimo
+1I Comuni e le persone fisiche e giuridiche che dimostrano un interesse legittimo possono
 Art. 32
-possono presentare in ogni tempo al Consiglio di Stato istanza di modificazione del piano, con la
-necessaria documentazione, come rapporti idrogeologici, risultati di sondaggi e di ricerche, ecc.
+presentare in ogni tempo al Consiglio di Stato istanza di modificazione del piano, con la necessaria
+documentazione, come rapporti idrogeologici, risultati di sondaggi e di ricerche, ecc.
 2La decisione del Consiglio di Stato dev’essere pronunciata entro un anno ed è definitiva.
 Effetti
 1Il piano fa stato per i provvedimenti dell’Autorità competente (art. 14 e segg. OLiq.).
@@ -301,14 +277,17 @@ delle aree di protezione delle acque sotterranee.
 5Qualora circostanze speciali la giustificano, il Consiglio di Stato può, con decreto motivato,
 sospendere la decisione per un periodo massimo di due anni; decorso questo termine è applicabile
 il cpv. 4.
+
+4
+
+833.100
 E. Piano delle zone di protezione delle acque sotterranee
 (art. 30 LIA)
 Competenza
-1Nell’ambito dei settori S gli enti pubblici proprietari delle prese d’acqua sotterranea
+1Nell’ambito dei settori S gli enti pubblici proprietari delle prese d’acqua sotterranea sono
 Art. 34
-sono obbligati nel termine di due anni dall’entrata in vigore del piano dei settori di protezione delle
-acque ad allestire il piano delle zone di protezione delle captazioni di acque sotterranee e delle
-sorgenti.
+obbligati nel termine di due anni dall’entrata in vigore del piano dei settori di protezione delle acque
+ad allestire il piano delle zone di protezione delle captazioni di acque sotterranee e delle sorgenti.
 2Se questo termine non fosse rispettato il Consiglio di Stato interviene in luogo ed a spese dell’ente
 pubblico proprietario.
 3Del pari ogni proprietario di prese d’acqua sotterranea può allestire questo piano.
@@ -317,18 +296,13 @@ Art. 35
 
 Il piano indica di regola alla scala 1:1000 le zone I, II, III secondo le direttive federali.
 
-4
-
-16
-
-Procedura e ricorsi
+Procedura e ricorsi18
 1Il piano, previa approvazione del Dipartimento, è notificato per iscritto ai proprietari
 Art. 36
 gravati, i quali entro il termine di trenta giorni possono presentare ricorso al Consiglio di Stato.
 2Il Consiglio di Stato decide entro sei mesi i ricorsi ed approva definitivamente il piano.
 3Contro la decisione del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo;
-17
-sono applicabili le disposizioni della legge di procedura per le cause amministrative.
+sono applicabili le disposizioni della legge sulla procedura amministrativa del 24 settembre 2013.19
 Diritto di espropriazione
 1Il Consiglio di Stato, con l’approvazione del piano, conferisce ai proprietari delle prese
 Art. 37
@@ -346,25 +320,33 @@ Nell’ambito dei settori S il Dipartimento, nel termine di cinque anni dall’e
 del piano dei settori di protezione delle acque allestisce il piano delle aree di protezione delle acque
 sotterranee.
 Contenuto
-18
-1Il piano indica, di regola alla scala 1:1000, le zone I, II e III relative alle aree che
-Art. 40
+Art. 4020 1Il piano indica, di regola alla scala 1:1000, le zone I, II e III relative alle aree che
 presentano interesse per la futura utilizzazione e la rialimentazione artificiale delle falde freatiche.
 2L’uso delle riserve idriche di cui al cpv. 1 è regolato dal piano cantonale di approvvigionamento
 idrico (PCAI) ai sensi dell’art. 12 della legge sull’approvvigionamento idrico.
-19
-
-Procedura e ricorsi
-1Il piano è notificato per iscritto ai proprietari gravati, i quali entro il termine di trenta
+Procedura e ricorsi21
+1Il piano è notificato per iscritto ai proprietari gravati, i quali entro il termine di trenta giorni
 Art. 41
-giorni possono presentare ricorso al Consiglio di Stato.
+possono presentare ricorso al Consiglio di Stato.
 2Il Consiglio di Stato decide entro sei mesi i ricorsi ed approva definitivamente il piano.
 3Contro la decisione del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo;
-20
-sono applicabili le disposizioni della legge di procedura per le cause amministrative.
-21
-4Espropriante è il Cantone.
+sono applicabili le disposizioni della legge sulla procedura amministrativa del 24 settembre 2013.22
+4Espropriante è il Cantone.23
 Inserimento nel piano dei settori
+Nota marginale modificata dalla L 12.3.1997; in vigore dal 9.5.1997 - BU 1997, 217.
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 482; precedenti modifiche: BU
+1997, 217; BU 2006, 233.
+20 Art. modificato dalla L 22.6.1994; in vigore dal 5.8.1994 - BU 1994, 289.
+21 Nota marginale modificata dalla L 12.3.1997; in vigore dal 9.5.1997 - BU 1997, 217.
+22 Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 482; precedenti modifiche: BU
+1997, 217; BU 2006, 233.
+23 Cpv. introdotto dalla L 12.3.1997; in vigore dal 9.5.1997 - BU 1997, 217.
+18
+19
+
+5
+
+833.100
 Art. 42
 Il piano cresciuto in giudicato diventa parte integrante del piano dei settori di protezione
 delle acque.
@@ -383,31 +365,13 @@ Costruzioni ed impianti esistenti entro il perimetro del PGC devono essere allac
 spese dei proprietari alla rete delle canalizzazioni e tutte le acque di rifiuto devono essere immesse
 nella stessa.
 b) Sistemi speciali
-16
-
-Nota marginale modificata dalla L 12.3.1997; in vigore dal 9.5.1997 - BU 1997, 217.
-Cpv. modificato dalla L 10.5.2006; in vigore dal 14.7.2006 - BU 2006, 233; precedente modifica: BU
-1997, 217.
-18
-Art. modificato dalla L 22.6.1994; in vigore dal 5.8.1994 - BU 1994, 289.
-19
-Nota marginale modificata dalla L 12.3.1997; in vigore dal 9.5.1997 - BU 1997, 217.
-20
-Cpv. modificato dalla L 10.5.2006; in vigore dal 14.7.2006 - BU 2006, 233; precedente modifica: BU
-1997, 217.
-21
-Cpv. introdotto dalla L 12.3.1997; in vigore dal 9.5.1997 - BU 1997, 217.
-17
-
-5
-
 Art. 45
 Il dipartimento prescrive i sistemi speciali di evacuazione e di depurazione delle acque
 di rifiuto:
 a) che non possono essere depurate o che per altri motivi gravi non è consigliabile di depurare in
 una stazione centrale;
-b) provenienti da costruzioni e da impianti che non possono ancora essere allacciati alla rete
-delle canalizzazioni.
+b) provenienti da costruzioni e da impianti che non possono ancora essere allacciati alla rete delle
+canalizzazioni.
 Fuori del perimetro del PGC
 a) Obbligo di allacciamento
 1Il Dipartimento ordina l’allacciamento alla rete delle canalizzazioni delle costruzioni e
@@ -421,15 +385,15 @@ b) Ripartizione delle spese
 1Se un allacciamento opportuno non è ragionevolmente esigibile dal profilo finanziario
 Art. 47
 dal proprietario, il Dipartimento può ordinarlo, mettendo a carico del Comune parte delle spese.
-2In ogni caso il proprietario deve sopportare le spese corrispondenti al costo del necessario
-sistema speciale di eliminazione delle acque di rifiuto maggiorato delle spese d’esercizio
-capitalizzate per un periodo di 15 anni.
+2In ogni caso il proprietario deve sopportare le spese corrispondenti al costo del necessario sistema
+speciale di eliminazione delle acque di rifiuto maggiorato delle spese d’esercizio capitalizzate per
+un periodo di 15 anni.
 c) Sistemi speciali
 Art. 48
 Il Dipartimento prescrive i sistemi speciali di evacuazione e di depurazione delle acque
 di rifiuto provenienti da costruzioni e da impianti esistenti fuori del perimetro del PGC ed il cui
-allacciamento alla rete delle canalizzazioni non è stato ordinato giusta gli art. 46 e 47 o non è
-ancora possibile.
+allacciamento alla rete delle canalizzazioni non è stato ordinato giusta gli art. 46 e 47 o non è ancora
+possibile.
 B. Costruzioni ed impianti nuovi
 (art. 18/20 LIA; art. 25/28 OGen.)
 Obbligo dell’allacciamento
@@ -442,36 +406,35 @@ Il Dipartimento prescrive i sistemi speciali di evacuazione e di depurazione del
 di rifiuto:
 a) che non possono essere depurate o che per altri motivi gravi non è consigliabile di depurare in
 una stazione centrale;
-b) provenienti da costruzioni e da impianti che non possono ancora essere allacciati alla rete
-delle canalizzazioni;
-c) provenienti da costruzioni e da impianti per i quali esiste un bisogno oggettivamente fondato
+b) provenienti da costruzioni e da impianti che non possono ancora essere allacciati alla rete delle
+canalizzazioni;
+
+6
+
+833.100
+c)
+
+provenienti da costruzioni e da impianti per i quali esiste un bisogno oggettivamente fondato
 giusta l’art. 20 LIA.
 C. Impianti di evacuazione e di depurazione
 (art. 17 LIA; art. 19/23 e 30/31 OGen.)
+
 Impianti pubblici
 a) In generale
-1L’evacuazione e la depurazione delle acque deve avvenire, di regola, mediante
+1L’evacuazione e la depurazione delle acque deve avvenire, di regola, mediante impianti
 Art. 51
-impianti pubblici.
+pubblici.
 2Sono pubblici gli impianti comunali e consortili.
 b) Obbligo della depurazione
 Art. 52
-Ogni Comune deve provvedere alla depurazione e all’evacuazione delle acque
-mediante uno o più impianti comunali o consortili, tenuto conto del piano cantonale di risanamento.
+Ogni Comune deve provvedere alla depurazione e all’evacuazione delle acque mediante
+uno o più impianti comunali o consortili, tenuto conto del piano cantonale di risanamento.
 c) Approvazione
-22
-1Il progetto dev’essere sottoposto per l’approvazione al Dipartimento, accompagnato da
-Art. 53
+Art. 5324 1Il progetto dev’essere sottoposto per l’approvazione al Dipartimento, accompagnato da
 un rapporto dell’impatto sull’ambiente in applicazione dell’articolo 9 legge federale 7 ottobre 1983
 sulla protezione dell’ambiente.
 2L’impianto può essere eseguito solo dopo l’approvazione del progetto.
 3Il Dipartimento può imporre modificazioni o completazioni.
-22
-
-Art. modificato dalla L 5.11.1985; in vigore dal 1.5.1986 - BU 1986, 61.
-
-6
-
 d) Manutenzione
 Art. 54
 L’ente pubblico proprietario deve provvedere alla manutenzione dell’impianto.
@@ -481,7 +444,8 @@ Il Comune provvede al finanziamento:
 a) con i sussidi federali e cantonali;
 b) con le tasse e l’imposta comunale;
 c) con i contributi di costruzione.
-Impianti privati a) In generale
+Impianti privati
+a) In generale
 1Impianti privati devono essere eseguiti in tutti i casi previsti dalla legislazione federale e
 Art. 56
 cantonale.
@@ -509,23 +473,30 @@ esecuzione e di esercizio.
 rifiuto.
 3In caso di disaccordo decide definitivamente il Dipartimento.
 f) Esecuzione
+24
+
+Art. modificato dalla L 5.11.1985; in vigore dal 1.5.1986 - BU 1986, 61.
+7
+
+833.100
 1Nei casi degli art. 44 e 49 il Municipio fissa il termine entro il quale l’allacciamento deve
 Art. 61
 essere eseguito.
 2Il relativo progetto deve essere preventivamente approvato dal Municipio.
-3In tutti gli altri casi il termine entro il quale l’allacciamento o il sistema speciale di eliminazione
-delle acque di rifiuto deve essere eseguito è fissato dal Dipartimento.
+3In tutti gli altri casi il termine entro il quale l’allacciamento o il sistema speciale di eliminazione delle
+acque di rifiuto deve essere eseguito è fissato dal Dipartimento.
 4Il relativo progetto deve essere preventivamente approvato dal Dipartimento.
 5Se il termine o il modo di esecuzione non sono rispettati, il Municipio, rispettivamente il
 Dipartimento, previa diffida, possono ordinare la cessazione dell’attività da cui derivano le acque di
 rifiuto oppure eseguire o modificare l’impianto, addebitando le spese al proprietario.
+
 g) Vigilanza comunale
 1Il Municipio vigila sull’efficienza e la manutenzione degli impianti privati.
 Art. 62
 2Il Comune può assumere il servizio di manutenzione per tutto il suo territorio addebitando al
 proprietario le relative spese.
-3Se il proprietario non esegue la manutenzione, il Municipio, previa diffida, vi provvede,
-addebitando le spese al proprietario.
+3Se il proprietario non esegue la manutenzione, il Municipio, previa diffida, vi provvede, addebitando
+le spese al proprietario.
 Norme comuni
 a) Requisiti tecnici
 Art. 63
@@ -537,9 +508,6 @@ Art. 64
 affidata a persone specializzate.
 2Esso organizza corsi d’istruzione per gli addetti agli impianti pubblici.
 CAPITOLO V
-
-7
-
 Rifiuti
 A. Risanamento di discariche esistenti
 (art. 27 cpv. 3 LIA)
@@ -547,8 +515,8 @@ Rimozione
 a) Discariche pubbliche
 1I Comuni devono rimuovere indilatamente le discariche pubbliche di detriti solidi
 Art. 65
-inquinanti nelle acque, nelle loro vicinanze e nei settori S e A, di protezione delle acque,
-ripristinando lo stato naturale.
+inquinanti nelle acque, nelle loro vicinanze e nei settori S e A, di protezione delle acque, ripristinando
+lo stato naturale.
 2Nelle altre zone le discariche devono essere rimosse in conformità del piano cantonale di
 risanamento.
 3Se le circostanze lo esigono il Dipartimento può ordinare la immediata rimozione di discariche.
@@ -567,30 +535,32 @@ congruo termine i depositi di materiale di demolizione e in genere di rottami.
 3Resta riservata la legislazione sull’eliminazione degli autoveicoli inservibili.
 B. Raccolta ed eliminazione dei rifiuti
 (art. 27 cpv. 2 e 4 LIA)
-23
-
 Art. 68
+
+…25
+
+Art. abrogato dalla L 24.3.2004; in vigore dal 1.1.2006 - BU 2005, 341; precedente modifica: BU 1986,
+61.
+
+25
+
+8
+
+833.100
 Art. 69
 Art. 70
 
-…
-24
-…
-25
-…
+…26
+…27
 
 Art. 71
 
-…
+…28
 
 a) …
-26
-
-b) impianti di depurazione individuali
-o centralizzati; fanghi
-27
+b) impianti di depurazione individuali o centralizzati; fanghi
 1I residui liquidi o fangosi provenienti dalla manutenzione degli impianti di
-Art. 71bis
+Art. 71bis29
 depurazione individuali, che non sono ancora allacciati o non possono essere allacciati alle
 canalizzazioni, devono essere eliminati negli impianti di depurazione centralizzati debitamente
 attrezzati del rispettivo Comune o Consorzio. In mancanza di tale impianto, l’eliminazione deve
@@ -602,35 +572,10 @@ gli impianti centralizzati provvisti di tali istallazioni di trattamento. A ques
 tenuti a collaborare tra di loro.
 3I fanghi che non possono essere convenientemente utilizzati sono equiparati ai detriti solidi di cui
 all’articolo 69.
-28
-
 Art. 72
-…
-29
-Art. 73-74 …
+…30
+Art. 73-74 …31
 CAPITOLO VI
-23
-
-Art. abrogato dalla L 24.3.2004; in vigore dal 1.1.2006 - BU 2005, 341; precedente modifica: BU 1986,
-61.
-24
-Art. abrogato dalla L 24.3.2004; in vigore dal 1.1.2006 - BU 2005, 341; precedenti modifiche: BU 1986,
-61; BU 1988, 287.
-25
-Art. abrogato dalla L 24.3.2004; in vigore dal 1.1.2006 - BU 2005, 341.
-26
-Art. abrogato dalla L 24.3.2004; in vigore dal 1.1.2006 - BU 2005, 341; precedente modifica: BU 1986,
-61.
-27
-Art. introdotto dalla L 5.11.1985; in vigore dal 1.5.1986 - BU 1986, 61.
-28
-Art. abrogato dalla L 24.3.2004; in vigore dal 1.1.2006 - BU 2005, 341; precedente modifica: BU 1986,
-61.
-29
-Art. abrogato dalla L 24.3.2004; in vigore dal 1.1.2006 - BU 2005, 341.
-
-8
-
 Impianti per liquidi nocivi
 A. Risanamento degli impianti esistenti
 (art. 49 segg. OLiq.)
@@ -642,8 +587,8 @@ ordina i relativi provvedimenti.
 Termini
 Art. 76
 Nel settore S di protezione delle acque il risanamento deve avvenire entro il 30 giugno
-1975; nel settore A entro il 30 giugno 1977; nel settore B entro il 30 giugno 1982; nel settore C
-entro il 30 giugno 1987.
+1975; nel settore A entro il 30 giugno 1977; nel settore B entro il 30 giugno 1982; nel settore C entro
+il 30 giugno 1987.
 B. Norme diverse
 Revisione
 Art. 77
@@ -653,12 +598,26 @@ Autorità competente
 Art. 78
 Il Servizio tecnico e l’Autorità competente in materia di revisione degli impianti (art. 36
 cpv. 2 e 3, 37 cpv. 2, 38, 39 cpv. 2 e 3, 42 e 45 OLiq.).
-Catasto degli impianti e dei sinistri,
-registro delle imprese, elenco dei capi-squadra
+Catasto degli impianti e dei sinistri, registro delle imprese, elenco dei capi-squadra
 Art. 79
 Il Servizio tecnico allestisce e tiene aggiornati il catasto degli impianti (art. 31 OLiq.), dei
 sinistri (art. 34 OLiq.), il registro delle imprese (art. 44 OLiq.) e l’elenco dei capi-squadra (art. 47
 OLiq.).
+
+Art. abrogato dalla L 24.3.2004; in vigore dal 1.1.2006 - BU 2005, 341; precedenti modifiche: BU 1986,
+61; BU 1988, 287.
+27 Art. abrogato dalla L 24.3.2004; in vigore dal 1.1.2006 - BU 2005, 341.
+28 Art. abrogato dalla L 24.3.2004; in vigore dal 1.1.2006 - BU 2005, 341; precedente modifica: BU 1986,
+61.
+29 Art. introdotto dalla L 5.11.1985; in vigore dal 1.5.1986 - BU 1986, 61.
+30 Art. abrogato dalla L 24.3.2004; in vigore dal 1.1.2006 - BU 2005, 341; precedente modifica: BU 1986,
+61.
+31 Art. abrogato dalla L 24.3.2004; in vigore dal 1.1.2006 - BU 2005, 341.
+26
+
+9
+
+833.100
 CAPITOLO VII
 Permessi
 Obbligo del permesso
@@ -667,12 +626,11 @@ Art. 80
 ogni genere e per ogni intervento che possa avere effetto sulle acque deve essere chiesto
 preventivamente il permesso.
 2Il permesso è anche necessario per i lavori interni in edifici esistenti, che non determinano un
-cambiamento della destinazione, per lavori di trasformazione non sostanziali e per lavori di
-ordinaria manutenzione che non modificano l’aspetto esterno né la destinazione dei fondi, se
-rilevanti dal profilo dell’inquinamento delle acque (installazioni d’impianti sanitari, ecc.).
+cambiamento della destinazione, per lavori di trasformazione non sostanziali e per lavori di ordinaria
+manutenzione che non modificano l’aspetto esterno né la destinazione dei fondi, se rilevanti dal
+profilo dell’inquinamento delle acque (installazioni d’impianti sanitari, ecc.).
 3Il permesso è segnatamente necessario per:
-30
-a) …
+a) …;32
 b) ogni immissione di acque e di liquidi in genere nonché di materiali solidi in corsi d’acqua;
 c) ogni immissione di liquidi nel suolo;
 d) il deposito anche temporaneo di liquidi e di materiali solidi solubili, nocivi alle acque;
@@ -687,19 +645,13 @@ l’approvazione del Servizio tecnico.
 2Negli altri casi il permesso è concesso dal Servizio tecnico.
 3Il Servizio tecnico è l’Autorità competente giusta l’art. 20 cpv. 2 OLiq.
 Costruzioni rustiche
-1La riattazione e la trasformazione di costruzioni rustiche per la loro conservazione
+1La riattazione e la trasformazione di costruzioni rustiche per la loro conservazione giusta
 Art. 82
-giusta l’art. 27 cpv. 1 OGen. sono permesse se sia possibile l’allacciamento alla rete delle
-canalizzazioni oppure se il proprietario, a sue spese, esegua un impianto di depurazione in
-conformità delle direttive del Servizio tecnico (art. 48).
+l’art. 27 cpv. 1 OGen. sono permesse se sia possibile l’allacciamento alla rete delle canalizzazioni
+oppure se il proprietario, a sue spese, esegua un impianto di depurazione in conformità delle
+direttive del Servizio tecnico (art. 48).
 2Resta riservato l’art. 57.
 Obblighi del Municipio
-30
-
-Lett. abrogata dalla L 24.3.2004; in vigore dal 1.1.2006 - BU 2005, 341.
-
-9
-
 1Il Municipio nel suo preavviso giusta l’art. 45 cpv. 1 della legge edilizia deve
 Art. 83
 segnatamente attestare se l’allacciamento alla rete delle canalizzazioni è garantito subito o entro
@@ -708,15 +660,14 @@ la presenza di captazioni e di sorgenti.
 2L’allacciamento si ritiene garantito entro tre anni rispettivamente entro il momento della messa in
 esercizio dell’impianto di depurazione se l’esecuzione della canalizzazione entro questi termini è
 prevista dal piano di attuazione del PGC, provvisorio o definitivo, approvato dal Dipartimento.
-
 Modificazione del progetto
 Art. 84
 Ogni variante di progetto rilevante dal profilo della protezione delle acque deve essere
 preventivamente approvata.
 Permesso preliminare
-1Per costruzioni e impianti particolarmente importanti o complessi può essere chiesto
+1Per costruzioni e impianti particolarmente importanti o complessi può essere chiesto un
 Art. 85
-un permesso preliminare, eventualmente nell’ambito di una licenza di costruzione preliminare.
+permesso preliminare, eventualmente nell’ambito di una licenza di costruzione preliminare.
 2Il permesso preliminare è vincolante soltanto nei limiti degli elementi portati a conoscenza del
 Servizio tecnico.
 3Vale per il resto l’art. 51 della legge edilizia.
@@ -727,11 +678,18 @@ norme legali e delle condizioni del permesso.
 2In casi complessi il Comune può chiedere l’assistenza del Servizio tecnico.
 3Il titolare del permesso deve notificare tempestivamente all’Autorità comunale competente l’inizio
 dei lavori.
+32
+
+10
+
+Lett. abrogata dalla L 24.3.2004; in vigore dal 1.1.2006 - BU 2005, 341.
+
+833.100
 Collaudo
 1L’abitabilità di edifici e la messa in esercizio di impianti è subordinata al collaudo delle
 Art. 87
-installazioni contro l’inquinamento delle acque ad opera dell’Autorità comunale competente, la
-quale può chiedere l’assistenza del Servizio tecnico.
+installazioni contro l’inquinamento delle acque ad opera dell’Autorità comunale competente, la quale
+può chiedere l’assistenza del Servizio tecnico.
 2Il collaudo d’impianti per il deposito di liquidi nocivi nei settori di protezione delle acque S e A
 nonché di quelli di capienza utile superiore a litri 50.000 deve essere compiuto dall’Autorità
 comunale competente in unione con il Servizio tecnico.
@@ -764,16 +722,13 @@ Art. 91
 nei luoghi attrezzati secondo le direttive del Servizio tecnico ed autorizzati da quest’ultimo.
 Lavaggio di veicoli
 Art. 92
-Il lavaggio professionale di veicoli a motore di ogni tipo è vietato nei luoghi ove non
-sono garantite l’evacuazione e la depurazione delle acque di rifiuto.
-
-10
-
+Il lavaggio professionale di veicoli a motore di ogni tipo è vietato nei luoghi ove non sono
+garantite l’evacuazione e la depurazione delle acque di rifiuto.
 Divieto di transito
 Art. 93
 Il Consiglio di Stato può vietare il transito di autocisterne ed in genere di veicoli che
-trasportano liquidi nocivi alle acque nel settore S di protezione delle acque sulle strade non
-conformi alle direttive federali.
+trasportano liquidi nocivi alle acque nel settore S di protezione delle acque sulle strade non conformi
+alle direttive federali.
 CAPITOLO X
 Regolamento delle canalizzazioni
 contributi e tasse
@@ -791,6 +746,9 @@ l’allacciamento e l’uso.
 3Il regolamento dev’essere approvato dal Consiglio di Stato.
 4Il Consiglio di Stato fissa, per decreto esecutivo, il contenuto del regolamento, i criteri ed i limiti
 delle imposizioni.
+11
+
+833.100
 Intervento coattivo
 Art. 95
 Il Consiglio di Stato può obbligare il Comune ad adottare il regolamento, assegnandogli
@@ -802,8 +760,8 @@ a) Obbligo di prelevare i contributi; misura
 1Il Comune deve imporre contributi di costruzione per l’esecuzione degli impianti
 Art. 96
 comunali e per la partecipazione a quella degli impianti consortili.
-2La misura complessiva dei contributi non può essere inferiore al 60%, né essere superiore
-all’80% del costo effettivo per il Comune; essa è decisa dal Consiglio o dall’Assemblea comunale.
+2La misura complessiva dei contributi non può essere inferiore al 60%, né essere superiore all’80%
+del costo effettivo per il Comune; essa è decisa dal Consiglio o dall’Assemblea comunale.
 3Creditore del contributo è il Comune anche quando l’opera è consortile.
 4Se il Consorzio provvede direttamente al finanziamento parziale o totale delle opere il costo
 complessivo è ripartito fra i Comuni membri applicando il criterio di ripartizione delle spese previsto
@@ -819,43 +777,23 @@ b) il titolare di diritti reali limitati che ritrae dall’opera un incremento d
 c) Delimitazione del comprensorio
 Art. 98
 Il Municipio delimita il comprensorio di imposizione dei contributi.
-31
-
-d) Calcolo dei contributi 1.provvisorio
+d) Calcolo dei contributi
+1. provvisorio33
 1Il contributo provvisorio è calcolato dal Municipio sulla base del costo preventivo
 Art. 99
 dell’opera e in proporzione al valore ufficiale di stima dei fondi o dei diritti reali limitati, ritenuto che
-32
-non può superare il 3% del valore di stima.
+non può superare il 3% del valore di stima.34
 2Il Comune può prelevare più contributi provvisori, ritenuto che la somma dei singoli contributi non
-può superare il 3% del valore di stima in vigore al momento dell’ultima pubblicazione del
-33
-prospetto.
+può superare il 3% del valore di stima in vigore al momento dell’ultima pubblicazione del prospetto.35
 2aNel caso di nuova edificazione di un fondo, di trasformazione o di riattazione di un edificio, il
 Comune deve adeguare il contributo provvisorio all’incremento del valore di stima determinato
-34
-dall’intervento edile.
-31
-
-Nota marginale modificata dalla L 18.5.1994; in vigore dal 1.7.1994 - BU 1994, 210.
-Cpv. modificato dalla L 18.5.1994; in vigore dal 1.7.1994 - BU 1994, 210.
-33
-Cpv. reintrodotto dalla L 26.6.2001; in vigore dal 24.8.2001 - BU 2001, 270; precedente abrogazione:
-BU 1994, 210.
-34
-Cpv. introdotto dalla L 26.6.2001; in vigore dal 24.8.2001 - BU 2001, 270.
-32
-
-11
-
+dall’intervento edile.36
 3La valutazione dei diritti reali limitati, se non esistesse un valore ufficiale di stima, è operata
-
 dall’Ufficio di stima.
 4Il contributo deve essere aumentato o diminuito quando vi sia una manifesta divergenza dal
 normale rapporto tra il valore ufficiale di stima e gli equivalenti di abitanti.
 2. definitivo
-35
-Art. 99a 1Il contributo è definitivamente calcolato dal Municipio sulla base del costo consuntivo
+Art. 99a37 1Il contributo è definitivamente calcolato dal Municipio sulla base del costo consuntivo
 dell’opera e in proporzione al valore ufficiale di stima dei fondi o dei diritti reali limitati, ritenuto che
 non può superare il 3% del valore di stima.
 2Prima del calcolo del contributo definitivo, deve essere eseguita la revisione generale dei valori di
@@ -863,12 +801,25 @@ stima.
 3Il contributo deve essere aumentato o diminuito quando vi sia una manifesta divergenza dal
 normale rapporto tra il valore ufficiale di stima e gli equivalenti di abitanti.
 e) Contributo supplementare
+
+Nota marginale modificata dalla L 18.5.1994; in vigore dal 1.7.1994 - BU 1994, 210.
+Cpv. modificato dalla L 18.5.1994; in vigore dal 1.7.1994 - BU 1994, 210.
+35 Cpv. reintrodotto dalla L 26.6.2001; in vigore dal 24.8.2001 - BU 2001, 270; precedente abrogazione:
+BU 1994, 210.
+36 Cpv. introdotto dalla L 26.6.2001; in vigore dal 24.8.2001 - BU 2001, 270.
+37 Art. introdotto dalla L 18.5.1994; in vigore dal 1.7.1994 - BU 1994, 210.
+33
+34
+
+12
+
+833.100
 Art. 100 1Nel caso di nuova edificazione di un fondo, di trasformazione o di riattazione di un
 edificio entro quindici anni dal compimento dell’opera è dovuto un contributo supplementare,
 calcolato sull’aumento del valore di stima determinato dall’intervento edile.
-2Per il contributo supplementare non vale, né il limite della misura complessiva per la singola
-opera, né quello generale dell’80% ritenuto che non può essere superato il limite del costo effettivo
-per il Comune.
+2Per il contributo supplementare non vale, né il limite della misura complessiva per la singola opera,
+né quello generale dell’80% ritenuto che non può essere superato il limite del costo effettivo per il
+Comune.
 f) Prospetto di contributi
 Art. 101 Il Municipio provvede all’allestimento del prospetto dei contributi che deve indicare:
 a) l’elenco dei contribuenti;
@@ -889,13 +840,12 @@ c) contro l’elenco dei contribuenti o il contributo loro imposto.
 legittimi interessi di terzi, quest’ultimi devono essere chiamati in lite. La decisione sul reclamo
 dev’essere motivata e notificata al reclamante e a ogni altro interessato.
 i) Ricorsi
-Art. 104 1Contro la decisione su reclamo è dato ricorso al Tribunale di espropriazione entro
-36
-trenta giorni; il Tribunale esamina liberamente il fatto e il diritto.
+Art. 104 1Contro la decisione su reclamo è dato ricorso al Tribunale di espropriazione entro trenta
+giorni; il Tribunale esamina liberamente il fatto e il diritto.38
 1aContro la decisione del Tribunale di espropriazione è dato ricorso al Tribunale cantonale
-37
-amministrativo entro il termine di trenta giorni.
-2La procedura è disciplinata per il resto dalla legge di procedura per le cause amministrative.
+amministrativo entro il termine di trenta giorni.39
+2La procedura è disciplinata per il resto dalla legge sulla procedura amministrativa del 24 settembre
+2013.40
 l) Procedura per il calcolo provvisorio e definitivo
 Art. 105 Le norme di cui agli art. 101, 102, 103, 104 sono applicabili, sia nella procedura di
 imposizione fondata sul conto preventivo, sia in quella successiva basata sul consuntivo dell’opera.
@@ -906,16 +856,6 @@ definitivamente calcolato sul consuntivo dell’opera.
 annuo.
 3In caso di pagamento anticipato parziale o totale l’interesse corrispondente non viene conteggiato.
 Natura e garanzia del contributo
-35
-
-Art. introdotto dalla L 18.5.1994; in vigore dal 1.7.1994 - BU 1994, 210.
-Cpv. modificato dalla L 29.11.1999; in vigore dal 1.1.2001 - BU 2000, 282.
-37
-Cpv. introdotto dalla L 24.3.2010; in vigore dal 18.5.2010 - BU 2010, 185.
-36
-
-12
-
 Art. 107 1Il contributo è personale.
 2A garanzia del pagamento spetta al Comune una ipoteca legale a carico del fondo per cui il
 contributo è stato imposto.
@@ -925,6 +865,15 @@ validità l’iscrizione nel Registro fondiario.
 contributo.
 5L’iscrizione dell’ipoteca legale può essere chiesta in via provvisoria dall’inizio della procedura
 d’imposizione per il presumibile ammontare del contributo.
+Cpv. modificato dalla L 29.11.1999; in vigore dal 1.1.2001 - BU 2000, 282.
+Cpv. introdotto dalla L 24.3.2010; in vigore dal 18.5.2010 - BU 2010, 185.
+40 Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 482.
+38
+39
+
+13
+
+833.100
 Prescrizione
 Art. 108 1Le singole rate di contributo si prescrivono con il decorso di dieci anni.
 2Alla prescrizione sono per il resto applicabili per analogia le norme del Codice delle obbligazioni.
@@ -943,12 +892,12 @@ Art. 111 Il Consiglio di Stato fissa, per decreto esecutivo, il contenuto del re
 condizioni e i limiti delle imposizioni.
 CAPITOLO XI
 Sussidi
-Autorità competenti
-Art. 112 Il sussidio è accordato dal Consiglio di Stato quando non superi fr. 200.000.—; negli
-altri casi dal Gran Consiglio.
+Art. 112
+
+…41
+
 Destinatari
-38
-Art. 113 Il sussidio è accordato ai Comuni o, nel caso di consorziamento, ai Consorzi.
+Art. 11342 Il sussidio è accordato ai Comuni o, nel caso di consorziamento, ai Consorzi.
 Base di calcolo
 Art. 114 1Il sussidio è calcolato in base al preventivo di spesa.
 2Il sussidio è adeguato agli eventuali sorpassi riconosciuti del costo preventivato; per gli impianti
@@ -957,11 +906,9 @@ Procedura
 Art. 115 La forma della domanda di sussidio e la documentazione da presentare sono stabilite
 per decreto esecutivo.
 Impianti di evacuazione e di depurazione
-39
-a) Sussidio cantonale
-40 41
+a) Sussidio cantonale43
 1Il sussidio cantonale per gli impianti pubblici di evacuazione e di depurazione è
-Art. 116
+Art. 11644 45
 calcolato in base alla capacità finanziaria dei Comuni, risultante dagli indici fiscali-finanziari dei
 Comuni ticinesi.
 2Per opere sussidiate dalla Confederazione il sussidio è il seguente:
@@ -971,126 +918,92 @@ a) per Comuni finanziariamente forti:
 b) per Comuni finanziariamente medi:
 - 35% (gruppo II, zona superiore e inferiore)
 c) per Comuni finanziariamente deboli:
-38
-
-Art. modificato dalla L 24.3.2004; in vigore dal 1.1.2006 - BU 2005, 341; precedenti modifiche: BU
-1986, 61; BU 1988, 287; BU 1994, 210.
-39
-Nota marginale modificata dalla L 18.5.1994; in vigore dal 1.7.1994 - BU 1994, 210.
-40
-Art. modificato dalla L 18.5.1994; in vigore dal 1.7.1994 - BU 1994, 210.
-41
-Norma transitoria del cpv. 2: v. BU 1994, 213 e 283, testo completo, nota a fine legge.
-
-13
-
--
-
-45% per un massimo complessivo dell’80% (gruppo III)
-
+- 45% per un massimo complessivo dell’80% (gruppo III)
 3Per opere non sussidiate dalla Confederazione il sussidio è il seguente:
+a) per Comuni finanziariamente forti:
+- 10% (gruppo I, zona superiore)
+- 20% (gruppo I, zona inferiore)
+b) per Comuni finanziariamente medi:
+Art. abrogato dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 15.
+Art. modificato dalla L 24.3.2004; in vigore dal 1.1.2006 - BU 2005, 341; precedenti modifiche: BU 1986,
+61; BU 1988, 287; BU 1994, 210.
+43 Nota marginale modificata dalla L 18.5.1994; in vigore dal 1.7.1994 - BU 1994, 210.
+44 Art. modificato dalla L 18.5.1994; in vigore dal 1.7.1994 - BU 1994, 210.
+45 Norma transitoria del cpv. 2: v. BU 1994, 213 e 283, testo completo, nota a fine legge.
+41
+42
 
-a)
+14
 
-b)
+833.100
 
 c)
 
-per Comuni finanziariamente forti:
-- 10% (gruppo I, zona superiore)
-- 20% (gruppo I, zona inferiore)
-per Comuni finanziariamente medi:
 - 30% (gruppo II, zona superiore)
 - 40% (gruppo II, zona inferiore)
 per Comuni finanziariamente deboli:
 - dal 50% all’80% (gruppo III)
-42
 
-b) Sussidio federale
+b) Sussidio federale46
 Art. 117 1Il sussidio federale, versato al Cantone quale unico beneficiario (art. 61 LPAc), viene
-43
-riversato in uguale misura all’Ente esecutore delle opere.
-44
-2...
+riversato in uguale misura all’Ente esecutore delle opere.47
+2...48
 Sussidio supplementare
-45
-Art. 118 1Per le opere di cui agli art. 116 e 117 il Cantone accorda un sussidio supplementare
+Art. 11849 1Per le opere di cui agli art. 116 e 117 il Cantone accorda un sussidio supplementare
 corrispondente alla parte non coperta dai contributi di costruzione a dipendenza dell’applicazione
 del contributo di massimo esigibile del 3% giusta l’art. 99.
 2Il sussidio supplementare è accordato limitatamente al raggiungimento della quota del 60% del
-46 47
-costo effettivo a carico del Comune ai sensi dell’art. 96 cpv. 2.
-3Il sussidio supplementare è calcolato e versato decorso il termine di 15 anni previsto dall’art.
-48 49
-100.
-4Il sussidio supplementare è versato al Comune.50 51
+costo effettivo a carico del Comune ai sensi dell’art. 96 cpv. 2.50 51
+3Il sussidio supplementare è calcolato e versato decorso il termine di 15 anni previsto dall’art. 100.52
+53
+
+4Il sussidio supplementare è versato al Comune.54 55
+
 Modo di calcolo
 Art. 119 Il sussidio è calcolato e conteggiato separatamente per ogni Comune.
 Lavori di progettazione
 Art. 120 L’allestimento del PGC e le altre spese di progettazione sono sussidiati in conformità
 degli art. 116 e 117.
 a) …
-52
-
 Art. 121
-…
-53
-Art. 121bis …
+…56
+Art. 121bis …57
 b) …
-54
-
-Art. 121a …
-55
-Art. 121b …
-56
-Art. 122 …
+Art. 121a …58
+Art. 121b …59
+Art. 122 …60
 Spese di esercizio
-57
-Art. 123 Le spese di esercizio degli impianti di evacuazione e di depurazione non sono
-sussidiate.
-42
+Art. 12361 Le spese di esercizio degli impianti di evacuazione e di depurazione non sono sussidiate.
+Restituzione
 
 Nota marginale modificata dalla L 18.5.1994; in vigore dal 1.7.1994 - BU 1994, 210.
 Cpv. modificato dalla L 18.5.1994; in vigore dal 1.7.1994 - BU 1994, 210.
-44
-Cpv. abrogato dalla L 18.5.1994; in vigore dal 1.7.1994 - BU 1994, 210.
-45
-Norma transitoria: v. BU 1994, 213, testo completo, nota a fine legge.
-46
-Cpv. modificato dalla L 18.5.1994; in vigore dal 1.7.1994 - BU 1994, 210.
-47
-Norma transitoria: v. BU 1994, 213, testo completo, nota a fine legge.
-48
-Cpv. introdotto dalla L 18.5.1994; in vigore dal 1.7.1994 - BU 1994, 210.
-49
-Norma transitoria: v. BU 1994, 213, testo completo, nota a fine legge.
-50
-Cpv. introdotto dalla L 18.5.1994; in vigore dal 1.7.1994 - BU 1994, 210.
-51
-Norma transitoria: v. BU 1994, 213, testo completo, nota a fine legge.
-52
-Art. abrogato dalla L 24.3.2004; in vigore dal 1.1.2006 - BU 2005, 341; precedenti modifiche: BU 1986,
+48 Cpv. abrogato dalla L 18.5.1994; in vigore dal 1.7.1994 - BU 1994, 210.
+49 Norma transitoria: v. BU 1994, 213, testo completo, nota a fine legge.
+50 Cpv. modificato dalla L 18.5.1994; in vigore dal 1.7.1994 - BU 1994, 210.
+51 Norma transitoria: v. BU 1994, 213, testo completo, nota a fine legge.
+52 Cpv. introdotto dalla L 18.5.1994; in vigore dal 1.7.1994 - BU 1994, 210.
+53 Norma transitoria: v. BU 1994, 213, testo completo, nota a fine legge.
+54 Cpv. introdotto dalla L 18.5.1994; in vigore dal 1.7.1994 - BU 1994, 210.
+55 Norma transitoria: v. BU 1994, 213, testo completo, nota a fine legge.
+56 Art. abrogato dalla L 24.3.2004; in vigore dal 1.1.2006 - BU 2005, 341; precedenti modifiche: BU 1986,
 61; BU 1994, 210 e 213.
-53
-Art. abrogato dalla L 18.5.1994; in vigore dal 1.7.1994 - BU 1994, 210; precedenti modifiche: BU
+57 Art. abrogato dalla L 18.5.1994; in vigore dal 1.7.1994 - BU 1994, 210; precedenti modifiche: BU
 1977, 107; BU 1986, 61, BU 1988, 287.
-54
-Art. abrogato dalla L 24.3.2004; in vigore dal 1.1.2006 - BU 2005, 341; introdotto dalla L 18.5.1994 BU 1994, 210.
-55
-Art. abrogato dalla L 24.3.2004; in vigore dal 1.1.2006 - BU 2005, 341; introdotto dalla L 18.5.1994 BU 1994, 210.
-56
-Art. abrogato dalla L 17.12.1998; in vigore dal 1.1.1999 - BU 1999, 45.
-57
-Art. modificato dalla L 24.3.2004; in vigore dal 1.1.2006 - BU 2005, 341; precedente modifica: BU
+58 Art. abrogato dalla L 24.3.2004; in vigore dal 1.1.2006 - BU 2005, 341; introdotto dalla L 18.5.1994 - BU
 1994, 210.
-43
+59 Art. abrogato dalla L 24.3.2004; in vigore dal 1.1.2006 - BU 2005, 341; introdotto dalla L 18.5.1994 - BU
+1994, 210.
+60 Art. abrogato dalla L 17.12.1998; in vigore dal 1.1.1999 - BU 1999, 45.
+61 Art. modificato dalla L 24.3.2004; in vigore dal 1.1.2006 - BU 2005, 341; precedente modifica: BU 1994,
+210.
+46
+47
 
-14
+15
 
-Restituzione
-58
-1I sussidi, aumentati dagli interessi legali, devono essere restituiti se ottenuti
-Art. 123bis
+833.100
+Art. 123bis62 1I sussidi, aumentati dagli interessi legali, devono essere restituiti se ottenuti
 indebitamente o se un impianto o un’attrezzatura sono stati sottratti al loro scopo.
 2A garanzia della restituzione dei sussidi spetta al Cantone un’ipoteca legale a carico del fondo su
 cui sorge l’impianto o l’attrezzatura; essa richiede per la sua validità l’iscrizione a registro fondiario.
@@ -1106,9 +1019,7 @@ c) contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato;
 d) contro le decisioni del Dipartimento prese in applicazione dell’art. 81 cpv. 1 è dato ricorso in
 conformità delle norme della legge edilizia;
 e) contro le decisioni del Servizio tecnico è dato ricorso al Dipartimento.
-f) contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale
-59
-amministrativo.
+f) contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.63
 Responsabilità civile
 Art. 125 L’azione di risarcimento dei danni giusta l’art. 36 LIA è di competenza del giudice civile.
 CAPITOLO XIII
@@ -1116,9 +1027,9 @@ Disposizioni coattive e penali
 (art. 7 e 37 segg. LIA)
 Provvedimenti coattivi a) Contro privati
 Art. 126 1Ogni Autorità competente ad ordinare provvedimenti può, non appena la relativa
-decisione sia divenuta definitiva, imporne coattivamente l’esecuzione entro un congruo termine,
-con la comminatoria delle sanzioni penali dell’art. 292 CP e dell’adempimento sostitutivo ad opera
-di un terzo a spese dell’obbligato.
+decisione sia divenuta definitiva, imporne coattivamente l’esecuzione entro un congruo termine, con
+la comminatoria delle sanzioni penali dell’art. 292 CP e dell’adempimento sostitutivo ad opera di un
+terzo a spese dell’obbligato.
 2Se l’adempimento sostitutivo implica prevedibilmente spese rilevanti, l’Autorità competente può
 imporre all’obbligato la prestazione preventiva di un’adeguata garanzia.
 b) Contro enti di diritto pubblico
@@ -1130,7 +1041,7 @@ tecnico può far eseguire direttamente i necessari provvedimenti d’urgenza.
 2Il ricorso contro la relativa decisione non ha effetto sospensivo.
 Reati
 Art. 129
-2...60
+2...64
 
 1I reati di cui agli art. 37, 38, 39 e 40 LIA sono perseguiti dall’Autorità giudiziaria.
 
@@ -1138,23 +1049,21 @@ Infrazioni
 Art. 130 1Le infrazioni alla presente legge sono punite con la multa fino a fr. 20.000.-- inflitta dal
 Dipartimento.
 2Sono applicabili per analogia gli art. 40 cpv. 2 e 42 LIA.
-3È applicabile la legge del 20 aprile 2010 di procedura per le contravvenzioni.61
+3È applicabile la legge del 20 aprile 2010 di procedura per le contravvenzioni.65
 Comunicazione delle decisioni penali
-Art. 131 Tutte le decisioni penali definitive concernenti la legislazione federale e cantonale
-contro l’inquinamento delle acque devono essere comunicate al Dipartimento.
-58
-
+Art. 131 Tutte le decisioni penali definitive concernenti la legislazione federale e cantonale contro
+l’inquinamento delle acque devono essere comunicate al Dipartimento.
 Art. introdotto dalla L 5.11.1985; in vigore dal 1.5.1986 - BU 1986, 61.
 Lett. introdotta dalla L 12.3.1997; in vigore dal 9.5.1997 - BU 1997, 217.
-60
-Cpv. abrogato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 259.
-61
-Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 261; precedente modifica: BU
+64 Cpv. abrogato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 259.
+65 Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 261; precedente modifica: BU
 2004, 390.
-59
+62
+63
 
-15
+16
 
+833.100
 CAPITOLO XIV
 Norme finali e transitorie
 Modificazioni di leggi esistenti
@@ -1166,8 +1075,7 @@ B. Legge sulla costruzione, sulla manutenzione e sull’uso delle strade cantona
 1951.
 Sono abrogati gli art. 41, 42 e 43.
 Gli art. 38, 39 e 40 sono abrogati e sostituiti dai seguenti:
-62
-Art. 38; 39; 40;
+Art. 38; 39; 40;66
 C. Legge sanitaria del 18 novembre 1954.
 Sono abrogati gli art. 11 lett. g, h, i, 115, 117, 119, 120, 121.
 D. Decreto legislativo concernente l’azione di risanamento del suolo e dell’abitato del 5 dicembre
@@ -1178,19 +1086,16 @@ c) le sistemazioni, gli ampliamenti o i rifacimenti (prese, serbatoi, condotte) 
 comunali o consortili;
 E. Legge sui campeggi del 15 gennaio 1963.
 L’art. 15 è abrogato e sostituito dal seguente:
-63
-Art. 15
+Art. 1567
 F. Decreto legislativo regolante gli scavi nell’alveo di laghi, fiumi e torrenti del 17 settembre 1928.
 È aggiunto l’art. 7 bis del seguente tenore:
-64
-Art. 7bis
+Art. 7bis68
 G. È abrogata ogni norma contraria o incompatibile con la presente legge.
 Norme transitorie
-65
-Art. 133 1Gli esercenti delle esistenti attrezzature per l’immissione diretta nelle acque o la
-dispersione nel sottosuolo di residui liquidi non ancora o insufficientemente trattati, devono
-notificare indilatamente al Servizio tecnico, per il tramite del Municipio, la natura e la quantità dei
-residui eliminati.
+Art. 13369 1Gli esercenti delle esistenti attrezzature per l’immissione diretta nelle acque o la
+dispersione nel sottosuolo di residui liquidi non ancora o insufficientemente trattati, devono notificare
+indilatamente al Servizio tecnico, per il tramite del Municipio, la natura e la quantità dei residui
+eliminati.
 2I proprietari o esercenti degli esistenti impianti per liquidi nocivi devono notificarli indilatamente al
 Servizio tecnico, per il tramite del Municipio.
 3Gli esistenti PGC, regolamenti comunali sul servizio di raccolta e di eliminazione dei detriti solidi e
@@ -1201,44 +1106,40 @@ vigore della presente legge. Fino a questo termine essi conservano efficacia pro
 dicembre 1968 sulla base di un PGC approvato dall’Autorità cantonale, sempreché non abbia già
 provveduto a tale imposizione.
 5Le norme sui sussidi di cui agli art. 116, 117, 119, 120 e 121 prima della modifica del 5 novembre
-1985 sono applicabili agli impianti messi in esercizio ed agli studi effettuati dopo il 31 dicembre
-1968 inteso che i sussidi pagati o garantiti in applicazione della legge del 21 aprile 1965 non
-devono essere rimborsati e non possono essere ridotti.
+1985 sono applicabili agli impianti messi in esercizio ed agli studi effettuati dopo il 31 dicembre 1968
+inteso che i sussidi pagati o garantiti in applicazione della legge del 21 aprile 1965 non devono
+essere rimborsati e non possono essere ridotti.
 6Il sussidiamento presuppone l’approvazione ed il collaudo degli impianti.
 7I sussidi cantonali per opere di cui all’articolo 121 già accordati prima del 5 novembre 1985 non
 possono essere diminuiti.
 Entrata in vigore
 Art. 134 Trascorsi i termini per l’esercizio del diritto di referendum e ottenuta l’approvazione del
-66
-Consiglio federale , la presente legge è pubblicata nel Bollettino ufficiale delle leggi e degli atti
+Consiglio federale70, la presente legge è pubblicata nel Bollettino ufficiale delle leggi e degli atti
 esecutivi.
-67
-Il Consiglio di Stato fissa la data dell’entrata in vigore .
-N.B. NORMA TRANSITORIA
-BU 1994, 213 e 283 (18 maggio 1994)
-
-62
 
 Le modifiche qui appresse sono inserite nella L menzionata.
 Le modifiche qui appresse sono inserite nella L menzionata.
-64
-Le modifiche qui appresse sono inserite nella L menzionata.
-65
-Art. modificato dalla L 5.11.1985; in vigore dal 1.5.1986 - BU 1986, 61.
+68 Le modifiche qui appresse sono inserite nella L menzionata.
+69 Art. modificato dalla L 5.11.1985; in vigore dal 1.5.1986 - BU 1986, 61.
+70 Approvazione del Consiglio federale: 17 settembre 1975.
 66
-Approvazione del Consiglio federale: 17 settembre 1975.
 67
-Entrata in vigore: 1. ottobre 1975 - BU 1975, 211.
-63
-
-16
-
-Le norme sui sussidi di cui agli art. 116 cpv. 2 e 121 sono applicabili con effetto retroattivo al 1°
-novembre 1992, alle opere per le quali il sussidio federale è accordato secondo la LPAc, ritenuto
-tuttavia che per le opere iniziate prima del 1° novembre 1992 e per le quali, a tale data, era già
-stato stanziato un sussidio cantonale, quest’ultimo non può essere ridotto.
-Le norme sui sussidi di cui agli art. 118 e 121b sono applicate a tutte le nuove decisioni.
-
-Pubblicata nel BU 1975, 211.
 
 17
+
+833.100
+Il Consiglio di Stato fissa la data dell’entrata in vigore71.
+N.B. NORMA TRANSITORIA
+BU 1994, 213 e 283 (18 maggio 1994)
+Le norme sui sussidi di cui agli art. 116 cpv. 2 e 121 sono applicabili con effetto retroattivo al 1°
+novembre 1992, alle opere per le quali il sussidio federale è accordato secondo la LPAc, ritenuto
+tuttavia che per le opere iniziate prima del 1° novembre 1992 e per le quali, a tale data, era già stato
+stanziato un sussidio cantonale, quest’ultimo non può essere ridotto.
+Le norme sui sussidi di cui agli art. 118 e 121b sono applicate a tutte le nuove decisioni.
+Pubblicata nel BU 1975, 211.
+
+71
+
+18
+
+Entrata in vigore: 1. ottobre 1975 - BU 1975, 211.
