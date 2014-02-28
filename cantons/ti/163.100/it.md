@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "163.100"
 title: "Legge sulla protezione dei dati personali"
 lang: "it"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/118475/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/118479/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21501"
 format: "pdf"
 ---
@@ -69,8 +69,6 @@ Cpv. modificato dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549.
 3
 Art. modificato dalla L 13.12.1999; in vigore dal 1.1.2001 - BU 2000, 383.
 2
-
-1
 
 Art. 5
 
@@ -140,8 +138,6 @@ Art. modificato dalla L 15.3.2011; in vigore dal 1.1.2013 - BU 2012, 426.
 6
 Art. modificato dalla L 15.3.2011; in vigore dal 1.1.2013 - BU 2012, 426.
 5
-
-2
 
 2Nell’ambito dell’informazione ufficiale del pubblico l’organo responsabile può trasmettere dati
 
@@ -219,8 +215,6 @@ Cpv. introdotto dalla L 15.3.2011; in vigore dal 1.1.2013 - BU 2012, 426.
 Art. introdotto dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549.
 8
 
-3
-
 e)
 
 la persona interessata ha reso i dati accessibili a chiunque e non si è opposta formalmente
@@ -292,8 +286,6 @@ Cpv. introdotto dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549.
 Art. modificato dalla L 15.3.2011; in vigore dal 1.6.2012 - BU 2012, 128.
 14
 
-4
-
 2Il Consiglio di Stato regola, in particolare, il contenuto e la pubblicazione di questo registro.
 3È riservata la facoltà ai Comuni di istituire un proprio registro centrale, qualora, conformemente
 
@@ -359,8 +351,6 @@ dati personali, se ciò non può senz’altro essere preteso dall’istante.
 Nota marginale modificata dalla L 15.3.2011; in vigore dal 1.6.2012 - BU 2012, 128.
 Art. modificato dalla L 15.3.2011; in vigore dal 1.6.2012 - BU 2012, 128.
 
-5
-
 3Qualora non fosse possibile provare né l’esattezza né l’inesattezza di dati personali, in particolare
 
 se si tratta di dati che implicano una valutazione del comportamento umano, la persona interessata
@@ -390,23 +380,25 @@ persona interessata può far valere i suoi diritti presso ogni organo.
 2Se una domanda di rettifica o di distruzione di dati personale è accolta, l’organo responsabile ne
 informa i terzi che hanno fornito o ricevuto i dati, ritenuto che la persona interessata abbia un
 interesse meritevole di tutela oppure una norma legale lo esiga.
-Procedura: norme applicabili
+Procedura:
+norme applicabili
+20
 Art. 28
 In difetto di norme particolari della presente legge, alla procedura sono applicabili i
-disposti della legge di procedura per le cause amministrative del 19 aprile 1966.
+disposti della legge sulla procedura amministrativa del 24 settembre 2013.
 Art. 29
 
-20
+21
 
 …
 
 TITOLO V
-21
+22
 Vigilanza, rimedi giuridici e sanzioni
 Incaricato cantonale della protezione dei dati
-22
-a) Funzione e organizzazione
 23
+a) Funzione e organizzazione
+24
 1Il Consiglio di Stato nomina un Incaricato cantonale della protezione dei dati quale
 Art. 30
 autorità di vigilanza e controllo. Egli è sottoposto all’alta vigilanza del Gran Consiglio, che conferma
@@ -416,66 +408,54 @@ adeguate.
 3All’Incaricato sottostanno le elaborazioni di dati personali alle quali è applicabile la presente legge,
 come pure le elaborazioni di uffici e Istituti cantonali cui siano demandati compiti di diritto pubblico
 federale.
-24
-
 b) Compiti generali
-25
-Art. 30a L’Incaricato cantonale della protezione dei dati segnatamente:
 19
+
+25
 
 Art. modificato dalla L 15.3.2011; in vigore dal 1.1.2013 - BU 2012, 426; precedente modifica: BU
 2000, 383.
 20
-Art. abrogato dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549.
+Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 480.
 21
-Sottotitolo modificato dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549.
+Art. abrogato dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549.
 22
+Sottotitolo modificato dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549.
+23
 Nota marginale modificata dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549; precedente
 modifica: BU 2000, 383.
-23
+24
 Art. modificato dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549; precedente modfica: BU
 2000, 383.
-24
-Nota marginale modificata dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549.
 
-6
+26
 
-a)
-b)
-c)
-d)
-e)
-f)
-
-g)
-h)
-i)
-j)
-
-sorveglia l’applicazione delle norme sulla protezione dei dati da parte dei soggetti ai sensi
+Art. 30a L’Incaricato cantonale della protezione dei dati segnatamente:
+a) sorveglia l’applicazione delle norme sulla protezione dei dati da parte dei soggetti ai sensi
 dell’articolo 2 capoverso 2;
-informa le persone interessate sui loro diritti;
-fa da intermediario fra persone interessate e gli organi responsabili;
-consiglia gli organi responsabili sulle questioni relative alla protezione e alla sicurezza dei dati,
+b) informa le persone interessate sui loro diritti;
+c) fa da intermediario fra persone interessate e gli organi responsabili;
+d) consiglia gli organi responsabili sulle questioni relative alla protezione e alla sicurezza dei dati,
 particolarmente sui progetti di elaborazione automatizzata di dati personali;
-invita l’autorità competente a prendere, in caso di violazione o di rischio di violazione delle
+e) invita l’autorità competente a prendere, in caso di violazione o di rischio di violazione delle
 prescrizioni legali in materia di protezione dati, le misure necessarie;
-esamina preliminarmente i progetti di atti legislativi e i provvedimenti rilevanti per la protezione
+f) esamina preliminarmente i progetti di atti legislativi e i provvedimenti rilevanti per la protezione
 dei dati, inclusi i trattamenti che potenzialmente presentano rischi specifici per i diritti e le
 libertà delle persone;
-esercita l’alta vigilanza in materia di protezione dei dati sugli Incaricati comunali per la
+g) esercita l’alta vigilanza in materia di protezione dei dati sugli Incaricati comunali per la
 protezione dei dati;
-ogni anno presenta al Gran Consiglio e al Consiglio di Stato un rapporto nel quale commenta
+h) ogni anno presenta al Gran Consiglio e al Consiglio di Stato un rapporto nel quale commenta
 la propria attività. Questo rapporto viene pubblicato;
+i)
 è organo consultivo del Cantone in materia di protezione dei dati;
+j)
 collabora, nella misura necessaria allo svolgimento dei propri compiti, con le altre autorità di
 controllo dei Cantoni, della Confederazione e degli altri Paesi, in particolare scambiando con
 loro ogni informazione utile.
-
 c) Competenze
-26
+27
 e modo d’intervento
-27 1
+28 1
 Art. 30b
 L’Incaricato cantonale della protezione dei dati quale autorità di vigilanza e di controllo
 interviene di propria iniziativa o su segnalazione di terzi.
@@ -498,9 +478,9 @@ comunicata con atto formale alla persona interessata e all’Incaricato.
 7L’Incaricato è legittimato a ricorrere contro la decisione di cui al capoverso 6 e contro la decisione
 dell’autorità di ricorso.
 Commissione cantonale per la protezione dei dati
-28
-a) Funzione e composizione
 29
+a) Funzione e composizione
+30
 1
 Art. 31
 Il Consiglio di Stato nomina ogni quattro anni una Commissione cantonale per la
@@ -508,26 +488,25 @@ protezione dei dati. Il Gran Consiglio ne conferma la nomina.
 2La Commissione è indipendente. Essa è composta da cinque membri, compreso un magistrato o
 un ex magistrato dell’ordine giudiziario che ne assume la presidenza.
 3La Commissione giudica nei casi previsti dalla legge.
-b) Competenze e procedura
 25
 
+Nota marginale modificata dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549.
+Art. modificato dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549; precedente modifica: BU
+2000, 383.
+27
+Nota marginale modificata dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549.
+28
+Art. modificato dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549; precedente modifica: BU
+2000, 383.
+29
+Nota marginale modificata dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549.
+30
 Art. modificato dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549; precedente modifica: BU
 2000, 383.
 26
-Nota marginale modificata dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549.
-27
-Art. modificato dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549; precedente modifica: BU
-2000, 383.
-28
-Nota marginale modificata dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549.
-29
-Art. modificato dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549; precedente modifica: BU
-2000, 383.
 
-7
-
-30
-
+b) Competenze e procedura
+31
 Art. 31a 1Ogni persona dei cui dati si tratta può far valere i diritti istituiti dalla presente legge
 chiedendo il giudizio della Commissione cantonale per la protezione dei dati.
 2La richiesta di giudizio è fatta di regola come ricorso contro una decisione dell’organo che elabora
@@ -541,19 +520,19 @@ l’Incaricato cantonale della protezione dei dati.
 Sono legittimati a ricorrere la persona dei cui dati si tratta, l’organo che elabora i dati e l’Incaricato
 cantonale della protezione dei dati.
 Autorità di vigilanza comunali
-31
+32
 Art. 31b I comuni possono nominare una propria autorità di vigilanza, secondo le modalità
 previste dal regolamento di applicazione.
-32
+33
 
 Sanzioni
 Art. 32
 Chiunque elabori dati personali su mandato e, intenzionalmente, non si attenga alle
 condizioni stipulate, è punito a querela di parte con la multa sino a fr. 10’000.--.
-33
+34
 
 Segreto d’ufficio
-34
+35
 1L’organo che elabora i dati, le autorità di vigilanza e di ricorso, e i loro membri e
 Art. 33
 funzionari, sono sottoposti all’obbligo di mantenere il segreto, riservati i casi in cui la trasmissione
@@ -574,12 +553,12 @@ TITOLO VII
 Art. 35
 Art. 36
 
-35
-
 36
 
-…
 37
+
+…
+38
 …
 TITOLO VIII
 Norme finali
@@ -588,42 +567,39 @@ Disposizioni esecutive
 1Il Consiglio di Stato emana le disposizioni necessarie all’esecuzione di questa legge.
 Art. 37
 2Esso regolamenta in particolare:
-a) i principi della sicurezza dei dati;
-30
+31
 
 Art. introdotto dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549.
 Art. introdotto dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549.
-32
-Nota marginale modificata dalla L 13.12.1999; in vigore dal 1.1.2001 - BU 2000, 383.
 33
 Nota marginale modificata dalla L 13.12.1999; in vigore dal 1.1.2001 - BU 2000, 383.
 34
-Art. modificato dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549.
+Nota marginale modificata dalla L 13.12.1999; in vigore dal 1.1.2001 - BU 2000, 383.
 35
-Titolo abrogato dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549.
+Art. modificato dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549.
 36
-Art. abrogato dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549.
+Titolo abrogato dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549.
 37
+Art. abrogato dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549.
+38
 Art. abrogato dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549; precedenti modifiche: BU
 2000, 383; BU 2002, 130.
-31
+32
 
-8
-
+a)
 b)
 
+i principi della sicurezza dei dati;
 l’organizzazione e la gestione della autorità cantonale di vigilanza.
 
 Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è
 Art. 38
 pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa la data dell’entrata in vigore.38
+2Il Consiglio di Stato ne fissa la data dell’entrata in vigore.39
 
 Pubblicata nel BU 1990, 209.
 
-38
+39
 
 Entrata in vigore: 10 luglio 1990 - BU 1990, 209.
-
-9
