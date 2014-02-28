@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "853.100"
 title: "Legge di applicazione della Legge federale sull’assicurazione malattie"
 lang: "it"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/117994/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/117997/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21434"
 format: "pdf"
 ---
@@ -1587,22 +1587,23 @@ C. Altre contestazioni
 Art. 76
 Contro le decisioni emesse in virtù della presente legge, è data facoltà di reclamo
 all’organo amministrativo che le ha emesse entro 30 giorni dalla notificazione. È applicabile la
-Legge di procedura per le cause amministrative.
+159
+legge sulla procedura amministrativa del 24 settembre 2013.
 2Contro le decisioni su reclamo di cui al cpv. 1, è data facoltà di ricorso al Tribunale cantonale delle
 assicurazioni entro 30 giorni dalla notificazione.
 3Contro le decisioni concernenti il rilascio dell’autorizzazione e la garanzia dell’assunzione dei costi
 per le ospedalizzazioni fuori Cantone non è dato reclamo e vi è la facoltà di ricorso diretto al
 Tribunale cantonale delle assicurazioni.
 4È riservato l’art. 76b.
-159
+160
 
 Capitolo Ibis
 Tribunale cantonale amministrativo
-160
+161
 
 Art. 76a Le controversie derivanti dall’applicazione dei contratti di prestazioni sono di
-competenza del Tribunale cantonale amministrativo quale istanza unica ai sensi dell’art. 71 lett. b)
-della Legge di procedura per le cause amministrative.
+competenza del Tribunale cantonale amministrativo quale istanza unica ai sensi dell’articolo 91
+lettera b) della legge sulla procedura amministrativa del 24 settembre 2013.
 156
 
 Art. abrogato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301; precedente modifica: BU 2006,
@@ -1613,11 +1614,11 @@ Cpv. abrogato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 326.
 Art. modificato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301; precedenti modifiche: BU
 1999, 41; BU 2006, 201.
 159
-Capitolo introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 481.
 160
-Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+Capitolo introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
 
-161
+162
 
 Art. 76b Contro le decisioni del Consiglio di Stato in materia di finanziamento è dato ricorso al
 Tribunale cantonale amministrativo.
@@ -1630,12 +1631,12 @@ arbitrale, con giurisdizione su tutto il Cantone.
 2Il Tribunale arbitrale si compone di un presidente neutrale e, in numero uguale, di una
 rappresentanza di ciascuno degli assicuratori e dei fornitori di prestazioni.
 3L’organizzazione e la procedura del Tribunale arbitrale sono regolate dal Consiglio di Stato; per le
-162
+163
 decisioni, oltre alle spese, è dovuta una tassa da 100.– a 10'000.– franchi.
 4Le convenzioni tariffali o relative al controllo della qualità delle prestazioni possono prevedere una
 Commissione cantonale paritetica per una procedura di conciliazione.
 In questo caso il Tribunale arbitrale può essere adito solo dopo aver esperito una procedura
-163
+164
 conciliativa, entro 30 giorni dalla notifica della risoluzione della Commissione paritetica.
 Capitolo III
 Sentenze dei Tribunali
@@ -1670,30 +1671,33 @@ fossero Casse malati riconosciute per rischi coperti dall’assicurazione medico
 secondo la LAMal, decadono all’entrata in vigore di quest’ultima.
 2I premi pagati per il periodo posteriore l’entrata in vigore della LAMal devono essere restituiti.
 A1. Nuovi diritti e limiti dal 2010
-164
+165
 Art. 81a 1A partire dall’anno 2010, il sussidio minimo è garantito anche ai seguenti assicurati:
-a. le persone sole il cui reddito (di cui all’art. 29 cpv. 1 lett. a) è compreso tra fr. 20'000.– e fr.
-22'000.–;
 161
 
-Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
-Cpv. modificato dalla L 30.11.2010; in vigore dal 1.1.2011 - BU 2011, 42.
-163
-Cpv. modificato dalla L 10.5.2006; in vigore dal 4.7.2006 - BU 2006, 201.
-164
-Art. introdotto dalla L 15.12.2009; in vigore dal 1.1.2010 - BU 2010, 46.
+Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 476; precedente modifica: BU
+2011, 301.
 162
+Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 301.
+163
+Cpv. modificato dalla L 30.11.2010; in vigore dal 1.1.2011 - BU 2011, 42.
+164
+Cpv. modificato dalla L 10.5.2006; in vigore dal 4.7.2006 - BU 2006, 201.
+165
+Art. introdotto dalla L 15.12.2009; in vigore dal 1.1.2010 - BU 2010, 46.
 
-le famiglie il cui reddito (di cui all’art. 29 cpv. 1 lett. b) è compreso tra fr. 32'000.– e fr. 34'000.–
+le persone sole il cui reddito (di cui all’art. 29 cpv. 1 lett. a) è compreso tra fr. 20'000.– e fr.
+22'000.–;
+b. le famiglie il cui reddito (di cui all’art. 29 cpv. 1 lett. b) è compreso tra fr. 32'000.– e fr. 34'000.–
 ;
 c. le famiglie il cui reddito di riferimento (di cui all’art. 32 cpv. 2) è compreso tra fr. 50'000.– e fr.
 55'000.–;
 d. le altre famiglie il cui reddito (di cui all’art. 46 cpv. 1) è compreso tra fr. 60'000.– e fr. 65'000.–.
 2In deroga all’art. 28 cpv. 2, l’istanza di sussidio per l’anno 2010 degli assicurati di cui al cpv. 1 può
 essere presentata entro il 31 marzo 2010.
-b.
+a.
 
-165
+166
 
 Art. 81b 1Per l’anno 2011, il sussidio minimo è garantito anche ai seguenti assicurati:
 a. le persone sole il cui reddito (di cui all’art. 29 cpv. 1 lett. a) è compreso tra fr. 22'000.– e fr.
@@ -1709,7 +1713,7 @@ presentata entro il 30 aprile 2011.
 B.
 Art. 82
 
-166
+167
 
 ...
 
@@ -1722,17 +1726,17 @@ scadenza delle stesse.
 forma e nella sostanza fino al termine di scadenza.
 D. Assicurati con sospensione di prestazioni LAMal
 o in mora con i pagamenti
-167
+168
 Art. 83a Per i crediti riferiti all’assicurazione obbligatoria delle cure medico-sanitarie maturati
 prima del 1. gennaio 2012 si applica il diritto previgente.
 E. Disposizione transitoria federale
-168
+169
 Art. 83b 1Il Cantone non assume i premi e le partecipazioni ai costi in arretrato scaduti al
 momento dell’entrata in vigore della modifica dell’art. 64a LAMal.
 2Si richiama il capoverso 2 delle Disposizioni transitorie della modifica del 19 marzo 2010
 riguardante l’art. 64a LAMal.
 F. Valutazione
-169
+170
 Art. 83c Trascorsi due anni dell’entrata in vigore della modifica del 12 dicembre 2011, il
 Consiglio di Stato presenta al Gran Consiglio una valutazione dell’efficacia, delle conseguenze
 economiche e dell’impatto sui Comuni delle misure introdotte.
@@ -1740,30 +1744,30 @@ La valutazione riguarda anche il ruolo svolto del Cantone, dai Comuni, dalle CTR
 assicuratori malattia, per prevenire, gestire e risolvere il problema degli assicurati morosi.
 TITOLO XI
 Disposizioni finali
-170
-
 A. Valutazione della riduzione dei premi
+
+166
+
 171
-Art. 84
-Dopo due anni di applicazione della riforma delle riduzioni dei premi (art. 23 e segg.)
-proposta con il messaggio 6264, il Consiglio di Stato presenterà al Gran Consiglio un rapporto di
-valutazione dei suoi effetti, se del caso corredato dai correttivi legislativi necessari.
-165
 
 Art. introdotto dalla L 13.12.2010; in vigore dal 1.1.2011 - BU 2011, 95.
 Art. abrogato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
-167
-Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
 168
 Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
 169
 Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
 170
-Nota marginale modificata dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
+Art. introdotto dalla L 14.12.2011; in vigore dal 1.1.2012 - BU 2012, 49.
 171
-Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
-166
+Nota marginale modificata dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
+167
 
+172
+
+Art. 84
+Dopo due anni di applicazione della riforma delle riduzioni dei premi (art. 23 e segg.)
+proposta con il messaggio 6264, il Consiglio di Stato presenterà al Gran Consiglio un rapporto di
+valutazione dei suoi effetti, se del caso corredato dai correttivi legislativi necessari.
 B. Abrogazione
 Art. 85
 Con l’entrata in vigore della presente legge sono abrogati:
@@ -1776,3 +1780,7 @@ allegato di modifica di altre leggi, è pubblicata nel Bollettino ufficiale dell
 del Cantone Ticino ed entra in vigore con effetto retroattivo al 1° gennaio 1996.
 
 Pubblicata nel BU 1997, 379.
+
+172
+
+Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2012 - BU 2010, 297.
