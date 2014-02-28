@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.111.1"
 title: "Verordnung der Gesundheitsdirektion über den Vollzug der Taxordnung der kantonalen Spitäler"
 lang: "de"
-version: "2013-01-01"
-source: "https://zh.odat.ch/cc/813.111.1-079.html"
+version: "2014-03-01"
+source: "https://zh.odat.ch/cc/813.111.1-084.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22877"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -164,14 +164,13 @@ Die Grundtaxe für Akutpatientinnen und -patienten setzt sich zusammen aus
 - b. Zuschlag für 1:1-Betreuung,
 - c. Arzneimittel über Fr. 1000 pro Abgabeeinheit zum Publikumspreis.
 
-###### § 27[^1] Pauschalen
+###### § 27[^12] Pauschalen
 
 <sup>1</sup> Die Pauschale beträgt (in Fr. pro Tag):
 
 |  | Zürcherische Patientinnen und Patienten | Schweizerische Patientinnen und Patienten | Ausländische Patientinnen und Patienten |
 |---|---|---|---|
-| Psychiatrische |  |  |  |
-| Universitätsklinik Zürich (ohne Psychiatriezentrum Rheinau) |  |  |  |
+| Psychiatrische Universitätsklinik Zürich (ohne Zentrum für Integrative) Psychiatrie und Klinik für Forensische Psychiatrie) |  |  |  |
 | 1.–5. Aufenthaltstag | 991 | 1 101 | 1 211 |
 | ab 6. Aufenthaltstag | 630 | 700 | 770 |
 | Kinder- und Jugendpsychiatrischer Dienst |  |  |  |
@@ -183,17 +182,18 @@ Die Grundtaxe für Akutpatientinnen und -patienten setzt sich zusammen aus
 | Adoleszenzstation der Integrierten Psychiatrie Winterthur |  |  |  |
 | 1.–60. Aufenthaltstag | 1 331 | 1 479 | 1 626 |
 | ab 61. Aufenthaltstag | 932 | 1 035 | 1 139 |
-| Psychiatriezentrum Rheinau der Psychiatrischen |  |  |  |
+| Zentrum für Integrative Psychiatrie der Psychiatrischen |  |  |  |
 | Universitätsklinik Zürich |  |  |  |
 | 1.–60. Aufenthaltstag | 720 | 800 | 880 |
 | ab 61. Aufenthaltstag | 495 | 550 | 605 |
 
-<sup>2</sup> Bei Patientinnen und Patienten der Psychiatrischen Universitätsklinik Zürich (ohne Psychiatriezentrum Rheinau) wird ab dem sechsten Aufenthaltstag zusätzlich pro Fall eine Fallteilpauschale verrechnet (in Fr. pro Fall):
+<sup>2</sup> Bei Patientinnen und Patienten der Psychiatrischen Universitätsklinik Zürich (ohne Zentrum für Integrative Psychiatrie und Klinik für Forensische Psychiatrie) wird ab dem sechsten Aufenthaltstag zusätzlich pro Fall eine Fallteilpauschale verrechnet (in Fr. pro Fall):
 
 |  | Zürcherische Patientinnen und Patienten | Schweizerische Patientinnen und Patienten | Ausländische Patientinnen und Patienten |
 |---|---|---|---|
 | Fallteilpauschale | 8 527 | 9 474 | 10 421 |
-| Bei aufeinanderfolgenden stationären Aufenthalten in der Psychiatrischen Universitätsklinik Zürich (ohne Psychiatriezentrum Rheinau) wird nur dann ein neuer Fall eröffnet bzw. erneut eine Fallteilpauschale verrechnet, wenn zwischen zwei stationären Aufenthalten mehr als 30 Tage (einschliesslich Aus- und Eintrittstag) liegen. |  |  |  |
+
+Bei aufeinanderfolgenden stationären Aufenthalten in der Psychiatrischen Universitätsklinik Zürich (ohne Zentrum für Integrative Psychiatrie und Klinik für Forensische Psychiatrie) wird nur dann ein neuer Fall eröffnet bzw. erneut eine Fallteilpauschale verrechnet, wenn zwischen zwei stationären Aufenthalten mehr als 30 Tage (einschliesslich Aus- und Eintrittstag) liegen.
 
 ###### § 28 Zuschlag 1:1-Betreuung
 
@@ -220,20 +220,18 @@ Rechnungen von auf Wunsch der Patientin bzw. des Patienten oder deren bzw. desse
 
 ## D. Besondere Patientengruppen
 
-###### § 32 Taxen für von einer Behörde eingewiesene Personen
+###### § 32 Taxen für von einer Behörde eingewiesene Patientinnen und Patienten
 
-<sup>1</sup> Für Personen, die von einer Behörde (Strafuntersuchungs- und Strafvollzugsbehörde, Gericht usw.) in die forensische Abteilung des Psychiatriezentrums Rheinau der Psychiatrischen Universitätsklinik Zürich eingewiesen werden, wird je Person und Tag für die Sicherheitsabteilung eine Taxe von Fr. 1879 und für den Massnahmenvollzug von Fr. 1276 verrechnet.[^1]
+<sup>1</sup> Für Personen, die von einer Behörde (Strafuntersuchungs- und Strafvollzugsbehörde, Gericht usw.) in die Klinik für Forensische Psychiatrie der Psychiatrischen Universitätsklinik Zürich eingewiesen werden, wird je Patientin und Patient pro Tag eine Taxe von Fr. 1879 für die Sicherheitsabteilung, von Fr. 1500 für die Massnahmestation 80A und von Fr. 1276 für den übrigen Massnahmenvollzug verrechnet.[^12]
 
 <sup>2</sup> Patientinnen oder Patienten, die von einer Behörde (Strafuntersuchungs-, Strafvollzugs- und andere Behörde, Gerichte usw.) in eine andere psychiatrische Klinik eingewiesen werden, oder sich in einer anderen psychiatrischen Klinik im Massnahmenvollzug befinden, werden die Taxen für schweizerische Patientinnen und Patienten verrechnet. Für zürcherische Patientinnen und Patienten gelten die mit der Direktion der Justiz und des Innern vereinbarten Taxen.
 
 ###### § 33[^1] Tages- und Nachtpatientinnen und -patienten
 
-Patientinnen oder Patienten, die sich regelmässig nur tagsüber oder während der Nacht im Spital aufhalten, wird pro Aufenthaltstag bzw. pro Übernachtung eine Pauschale verrechnet. Die Pauschale beträgt (in Fr.):
+Patientinnen oder Patienten, die sich regelmässig nur tagsüber oder während der Nacht im Spital aufhalten, wird pro Aufenthaltstag bzw. pro Übernachtung eine Pauschale verrechnet. Die Pauschale beträgt (in Fr.):[^12]
 
-|  | Zürcherische Patientinnen und Patienten | Schweizerische Patientinnen und Patienten | Ausländische Patientinnen und Patienten |
+| Psychiatrische Universitätsklinik Zürich (ohne Zentrum für Integrative Psychiatrie und Klinik für Forensische Psychiatrie) | Zürcherische Patientinnen und Patienten | Schweizerische Patientinnen und Patienten | Ausländische Patientinnen und Patienten |
 |---|---|---|---|
-| Psychiatrische |  |  |  |
-| Universitätsklinik Zürich (ohne Psychiatriezentrum Rheinau) |  |  |  |
 | Tagesklinik ganzer Tag | 456 | 495 | 545 |
 | Tagesklinik halber Tag | 238 | 270 | 298 |
 | Nachtklinik | 348 | 395 | 435 |
@@ -241,8 +239,8 @@ Patientinnen oder Patienten, die sich regelmässig nur tagsüber oder während d
 | Integrierte Psychiatrie Winterthur mit Standorten Winterthur und Embrach |  |  |  |
 | Tagesklinik ganzer Tag | 585 | 650 | 715 |
 | Tagesklinik halber Tag | 410 | 455 | 501 |
-| Psychiatriezentrum Rheinau der Psychiatrischen Universitätsklinik Zürich |  |  |  |
-| Tagesklinik ganzer Tag | 456 | 495 | 545 |
+| Zentrum für Integrative Psychiatrie der Psychiatrischen |  |  |  |
+| Universitätsklinik Zürich Tagesklinik ganzer Tag | 456 | 495 | 545 |
 | Tagesklinik halber Tag | 238 | 270 | 298 |
 
 ###### § 34 Ferienpatienten
@@ -273,3 +271,4 @@ Diese Verordnung[^4] tritt auf den 1. Januar 2005 in Kraft.
 [^9]: Aufgehoben durch Vfg. der Gesundheitsdirektion vom 3. Oktober 2006 (OS 61, 365). In Kraft seit 1. November 2006.
 [^10]: Eingefügt durch Vfg. der Gesundheitsdirektion vom 30. November 2005 (OS 60, 501). In Kraft seit 1. Januar 2006.
 [^11]: Fassung gemäss Vfg. der Gesundheitsdirektion vom 3. Oktober 2006 (OS 61, 365). In Kraft seit 1. November 2006.
+[^12]: Fassung gemäss Vfg. der Gesundheitsdirektion vom 16. Dezember 2013 (OS 69, 65; ABl 2013-12-20). In Kraft seit 1. März 2014.
