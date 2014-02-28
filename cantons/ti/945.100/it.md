@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "945.100"
 title: "Legge di applicazione della legge federale sul commercio ambulante e della legge federale sul gioco d’azzardo e sulle case da gioco"
 lang: "it"
-version: "2012-08-10"
-source: "https://www.lexfind.ch/tolv/121616/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/121623/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21977"
 format: "pdf"
 ---
 
-11.1.2.2
+945.100
+
 Legge
 di applicazione della legge federale sul commercio ambulante
 e della legge federale sul gioco d’azzardo e sulle case da gioco
@@ -64,9 +65,9 @@ comunale.
 TITOLO III
 Apparecchi automatici per i giochi di destrezza
 Capitolo I
-
 1
 
+945.100
 Procedura e competenze
 Principio
 Art. 6
@@ -127,6 +128,7 @@ l’applicazione della presente legge.
 
 2
 
+945.100
 2Esse segnalano inoltre d’ufficio tutti i casi, costatati nella loro attività, che possono dare adito ad
 
 un intervento da parte del dipartimento.
@@ -135,8 +137,7 @@ Sanzioni e rimedi di diritto
 Infrazioni
 1Le infrazioni alla presente legge ed al regolamento sono punite con una multa sino a
 Art. 14
-1
-fr. 20'000.-- secondo la legge del 20 aprile 2010 di procedura per le contravvenzioni.
+fr. 20'000.-- secondo la legge del 20 aprile 2010 di procedura per le contravvenzioni.1
 2Al contravventore non domiciliato in Svizzera può essere richiesto un deposito cauzionale
 proporzionato alla gravità dei fatti o un’altra adeguata garanzia.
 3Chi gestisce apparecchi da gioco in qualità di locatario o per altro titolo è solidalmente
@@ -150,12 +151,11 @@ sequestrati o confiscati.
 2Nei casi di violazione dell’art. 10 della presente legge gli apparecchi da gioco sono sequestrati e
 confiscati.
 Rimedi di diritto
-1…2
-Art. 16
+Art. 162 1…
 2Contro le decisioni amministrative del dipartimento competente è dato ricorso al Consiglio di
-Stato entro 15 giorni dalla notifica.
-3Le decisioni del Consiglio di Stato sono impugnabili, nel termine di 15 giorni, al Tribunale
-cantonale amministrativo.
+Stato.
+3Le decisioni del Consiglio di Stato sono impugnabili davanti al Tribunale cantonale
+amministrativo.
 Capitolo VI
 Disposizioni transitorie finali
 Esecuzione
@@ -175,13 +175,12 @@ Entrata in vigore
 Art. 20
 Decorsi i termini per l’esercizio del diritto di referendum la presente legge è pubblicata
 nel Bollettino Ufficiale delle leggi e degli atti esecutivi ed entra in vigore il 1° gennaio 2003.
-
 Pubblicata nel BU 2003, 137.
 
+Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 261.
+Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 479; precedente modifica: BU
+2012, 367.
 1
 2
-
-Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 261.
-Cpv. abrogato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 367.
 
 3
