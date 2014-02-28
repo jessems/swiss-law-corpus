@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.415.1"
 title: "Rahmenverordnung über den Bachelor- und Masterstudiengang sowie die Nebenfachstudienprogramme an der Rechtswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/131275/de"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/131278/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23345"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ B. Allgemeines zum Studium
 § 3. 1 Die Fakultät bietet einen Bachelorstudiengang und einen Studienangebot
 Masterstudiengang an.
 
-1. 7. 13 - 81
+1. 4. 14 - 84
 
 1
 
@@ -130,7 +130,7 @@ die Anerkennung und Anrechnung bereits erworbener ECTS Credits.
 3 Erworbene ECTS Credits können während zehn Jahren ab dem
 Semester des Erwerbs an den Bachelor- bzw. Masterabschluss angerechnet werden.
 
-1. 7. 13 - 81
+1. 4. 14 - 84
 
 3
 
@@ -157,15 +157,10 @@ b. Aufbaustufe (120 ECTS Credits, vier Semester).
 3 Das Lehrangebot des Bachelorstudiums ist auf den Studienbeginn im Herbstsemester ausgerichtet.
 4 Im Rahmen des Bachelorstudiengangs ist eine mindestens mit der
 Note 4,0 bewertete Bachelorarbeit zu verfassen.
+§ 14.7
 
-Prüfungsmodalitäten
-der Assessmentstufe
-
-§ 14. Die Prüfungen der Assessmentstufe werden im Block, d. h.
-während der gleichen Prüfungsperiode, absolviert.
-
-Übergang in die
-Aufbaustufe
+Übergang von
+der Assessmentin die Aufbaustufe6
 
 § 15. Studierende, die alle Module der Assessmentstufe bis auf
 eines erfolgreich absolviert haben, können bereits Module der Aufbaustufe buchen. Bis zum Bestehen des letzten Assessmentmoduls
@@ -209,8 +204,9 @@ zum Masterstudium zugelassen werden.
 angerechnet.
 5 Die Überprüfung der Abschlüsse für die Zulassung zum Masterstudium erfolgt nach Massgabe von Art. 3 der Bologna-Richtlinien der
 Schweizerischen Universitätskonferenz.
-§ 20. Studierende des Bachelor of Law der Rechtswissenschaft- Übergang von
-lichen Fakultät der Universität Zürich haben die Möglichkeit, Master- Bachelormodule im Umfang von maximal 30 ECTS Credits zu buchen, wenn in Masterstufe
+§ 20.6 Studierende des Bachelor of Law der Rechtswissenschaft- Übergang von
+lichen Fakultät der Universität Zürich haben die Möglichkeit, Master- der Bachelor- in
+module im Umfang von maximal 60 ECTS Credits zu buchen, wenn die Masterstufe
 ihnen für den Bachelorabschluss nicht mehr als 18 ECTS Credits fehlen.
 § 21. 1 Für den Masterabschluss müssen insgesamt 90 ECTS Cre- Aufbau des
 dits erworben werden. Bei einem Vollzeitstudium entspricht dies einer Masterstudiengangs
@@ -222,7 +218,7 @@ erfüllt und nach Massgabe der Studienordnung 90 ECTS Credits Mastergrades
 erworben worden sind, davon mindestens 60 ECTS Credits an der
 Universität Zürich.
 
-1. 7. 13 - 81
+1. 4. 14 - 84
 
 5
 
@@ -306,12 +302,11 @@ genügend
 3,5 und 3 ungenügend
 2,5 und 2 schlecht
 1,5 und 1 sehr schlecht
-§ 31. 1 Nicht erfolgreich erbrachte Leistungsnachweise der Assess- Wiederholung
-mentstufe können, unter Vorbehalt von Abs. 3, einmal wiederholt wer- von Leistungsnachweisen der
+§ 31.6 1 Nicht erfolgreich erbrachte Leistungsnachweise der Assess- Wiederholung
+mentstufe können, unter Vorbehalt von Abs. 2, einmal wiederholt wer- von Leistungsnachweisen der
 den.
-Assessment2 Die Wiederholungsprüfungen sind im Block, d. h. während der stufe
-gleichen Prüfungsperiode, zu absolvieren.
-3 Die Fallbearbeitung der Assessmentstufe kann beliebig oft wiederholt werden.
+Assessment2 Die Fallbearbeitung der Assessmentstufe kann beliebig oft wie- stufe
+derholt werden.
 § 32. 1 In der Aufbaustufe des Bachelorstudiengangs sind sechs Wiederholung
 von LeistungsFehlversuche gestattet.
 nachweisen der
@@ -322,7 +317,7 @@ Wahlmodule.
 3 Nicht erfolgreich erbrachte Leistungsnachweise der Aufbaustufe
 können, unter Vorbehalt von Abs. 4, zweimal wiederholt werden.
 
-1. 7. 13 - 81
+1. 4. 14 - 84
 
 7
 
@@ -414,7 +409,7 @@ an den Studien2 Wenn nicht alle Module berücksichtigt werden können, werden
 abschluss
 bei Modulen, die im gleichen Semester absolviert wurden, die von den
 Studierenden bezeichneten Module an den Studienabschluss angerechnet.
-1. 7. 13 - 81
+1. 4. 14 - 84
 
 9
 
@@ -478,8 +473,10 @@ Rahmenverordnung der Rechtswissenschaftlichen Fakultät
 des Universitätsgesetzes4 und §§ 19 ff. des Verwaltungsrechtspflegegesetzes3.
 
 J. Schlussbestimmungen
-§ 47. 1 Für Studierende, die den Bachelorstudiengang, den Master- Übergangsstudiengang oder Recht als Nebenfach an der Rechtswissenschaftlichen bestimmungen
-Fakultät der Universität Zürich vor dem Inkrafttreten dieser Rahmenverordnung begonnen, aber nicht abgeschlossen haben und nicht endgültig abgewiesen wurden, gelten folgende Übergangsbestimmungen:
+§ 47. 1 Für Studierende, welche den Bachelorstudiengang, den ÜbergangsMasterstudiengang oder Recht als Nebenfach an der Rechtswissen- bestimmungen
+schaftlichen Fakultät der Universität Zürich vor dem Inkrafttreten
+dieser Rahmenverordnung begonnen, aber nicht abgeschlossen haben
+und nicht endgültig abgewiesen wurden, gelten folgende Übergangsbestimmungen:6
 1. Mit Beginn des Herbstsemesters 2013 erfolgt ein Wechsel in den
 entsprechenden Studiengang bzw. das entsprechende Studienprogramm nach neuer Ordnung. Der Wechsel steht unter dem Vorbehalt, dass keine endgültige Abweisung aufgrund bis und mit Frühjahrssemester 2013 nicht bestandener Leistungsnachweise erfolgt.
 2. Ab Herbstsemester 2013 werden keine Wiederholungen von Leistungsnachweisen nach alter Ordnung durchgeführt.
@@ -487,13 +484,10 @@ entsprechenden Studiengang bzw. das entsprechende Studienprogramm nach neuer Ord
 4. In einem Studiengang bzw. einem Studienprogramm nach alter
 Ordnung bestandene Module können im Studiengang bzw. im Studienprogramm nach neuer Ordnung nicht nochmals absolviert
 werden.
-5. Die Fakultätsversammlung regelt, welche Module des Studiengangs
-bzw. des Studienprogramms nach neuer Ordnung unter Berücksichtigung der bereits erbrachten Leistungen nicht mehr absolviert
-werden können. Darüber hinaus besteht auf Bachelorstufe Wahlfreiheit bezüglich der restlichen für den Abschluss erforderlichen
-Module. Die Blockpflicht gemäss § 14 und § 31 Abs. 2 gilt auch in
-diesem Fall.
+5. Die Fakultätsversammlung regelt, welche Module des Studiengangs bzw. des Studienprogramms nach neuer Ordnung unter Berücksichtigung der bereits erbrachten Leistungen nicht mehr absolviert werden können. Darüber hinaus besteht auf Bachelorstufe
+Wahlfreiheit bezüglich der restlichen für den Abschluss erforderlichen Module.
 
-1. 7. 13 - 81
+1. 4. 14 - 84
 
 11
 
@@ -517,6 +511,10 @@ Inkrafttreten: 1. August 2013.
 3 LS 175.2.
 4 LS 415.11.
 5 LS 415.31.
+6 Fassung gemäss URB vom 2. Dezember 2013 (OS 69, 63; ABl 2013-12-27). In
+Kraft seit 1. März 2014.
+7 Aufgehoben durch URB vom 2. Dezember 2013 (OS 69, 63; ABl 2013-12-27).
+In Kraft seit 1. März 2014.
 2
 
 12
