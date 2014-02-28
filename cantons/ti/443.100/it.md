@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "443.100"
 title: "Legge sul cinema"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/109541/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/109543/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20558"
 format: "pdf"
 ---
@@ -70,8 +70,6 @@ precedente, con possibilità di fissare un’età minima inferiore per assistere
 o di elevarla a diciotto anni compiuti quando il pericolo di un’influenza negativa è particolarmente
 grave.
 
-1
-
 3Durante le proiezioni accessibili anche ai minori di sedici anni è vietato presentare spezzoni di
 
 film ed esporre in sala e nei vani d’aspetto e di disimpegno, immagini o scritti pubblicitari con un
@@ -103,11 +101,10 @@ punito con una multa fino a fr. 10'000.-- secondo la legge del 20 aprile 2010 di
 contravvenzioni.
 2È riservata l’azione penale.
 Rimedi di diritto
-1Contro le decisioni dell’autorità competente è ammesso il ricorso al Consiglio di Stato
+2
+1Contro le decisioni dell’autorità competente è ammesso il ricorso al Consiglio di Stato.
 Art. 11
-nel termine di 15 giorni dall’intimazione.
-2Le decisioni del Consiglio di Stato sono impugnabili davanti il Tribunale cantonale amministrativo
-nel termine di 15 giorni.
+2Le decisioni del Consiglio di Stato sono impugnabili davanti il Tribunale cantonale amministrativo.
 Norma abrogativa
 Art. 12
 È abrogata la Legge sui cinematografi del 26 maggio 1986.
@@ -115,14 +112,14 @@ Entrata in vigore
 1Decorsi i termini per l’esercizio del diritto di referendum, la presente Legge è
 Art. 13
 pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa la data dell’entrata in vigore.2
+2Il Consiglio di Stato ne fissa la data dell’entrata in vigore. 3
 
 Pubblicata nel BU 2006, 35.
 
 1
-2
 
 Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 260.
+Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 474.
+3
 Entrata in vigore: 1° marzo 2006 - BU 2006, 37.
-
 2
