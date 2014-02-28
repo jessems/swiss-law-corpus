@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.311"
 title: "Verordnung zum EG BBG"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/120647/de"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/120650/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21838"
 format: "pdf"
 ---
@@ -19,13 +19,15 @@ zum EG BBG (VEG BBG)
 Der Regierungsrat beschliesst:
 
 1. Teil: Grundlagen
-§ 1. Diese Verordnung regelt den Vollzug des Einführungsgeset- Gegenstand
-zes zum Bundesgesetz über die Berufsbildung (EG BBG) vom 14. Januar 20083 mit Ausnahme der §§ 26 a–26 e (Berufsbildungsfonds) und
-35–40 EG BBG (Leistungsvereinbarungen und Finanzierung).
+§ 1.6 Diese Verordnung regelt den Vollzug des Einführungsgeset- Gegenstand
+zes zum Bundesgesetz über die Berufsbildung vom 14. Januar 2008
+(EG BBG)3 mit Ausnahme der §§ 26 a–26 e (Berufsbildungsfonds), 34–
+34 b (Berufs-, Studien- und Laufbahnberatung), 35–40 EG BBG (Leistungsvereinbarungen und Finanzierung) und 42 EG BBG (Gebühren
+für die Berufs-, Studien- und Laufbahnberatung).
 § 2. 1 Der Vollzug des EG BBG und dieser Verordnung obliegt Vollzug und
 dem Mittelschul- und Berufsbildungsamt (Amt), soweit keine andere Koordination
-Direktion des Regierungsrates zuständig ist und diese Verordnung
-nichts anderes bestimmt.
+Direktion des Regierungsrates zuständig ist und diese Verordnung oder
+eine andere Verordnung des Regierungsrates nichts anderes bestimmt.6
 2 Das Amt unterstützt und koordiniert die Leistungserbringung der
 kantonalen und nicht kantonalen Bildungsinstitutionen mit Leistungsvereinbarungen.
 3 Es pflegt die Beziehungen zu den Organisationen der Arbeitswelt
@@ -41,7 +43,7 @@ Versorgung des Arbeitsmarktes gefährdet, kann der Regierungsrat Nachwuchses
 unter Einbezug der Organisationen der Arbeitswelt in Ergänzung zur
 Lehrstellenförderung gemäss § 8 EG BBG weitere Fördermassnahmen ergreifen.
 
-1. 1. 11 - 71
+1. 4. 14 - 84
 
 1
 
@@ -136,7 +138,7 @@ verfügen, öffentlich bekannt geben.
 § 13. Das Amt berät und begleitet die Lehrbetriebe und die Ler- Beratung und
 nenden sowie die übrigen Anbietenden der Bildung in beruflicher Praxis. Begleitung
 
-1. 1. 11 - 71
+1. 4. 14 - 84
 
 3
 
@@ -224,7 +226,7 @@ sondere die Beschlüsse enthält. Das Protokoll wird den Teilnehmenden und dem A
 sionen bilden die Präsidialkonferenz.
 2 Diese wählt aus ihrem Kreis eine Vorsitzende oder einen Vorsitzenden sowie eine Stellvertretung.
 
-1. 1. 11 - 71
+1. 4. 14 - 84
 
 5
 
@@ -307,7 +309,7 @@ Stütz- und
 2 Das Amt entscheidet bei Uneinigkeiten hinsichtlich des Besuchs Freikurse
 von Stütz- und Freikursen gemäss Art. 20 Abs. 3 BBV.
 
-1. 1. 11 - 71
+1. 4. 14 - 84
 
 7
 
@@ -398,7 +400,7 @@ a. die Bildungsinstitution die schulischen, betrieblichen und personellen Voraus
 b. die erforderlichen Praktikumsplätze nachgewiesen sind,
 c. die Berufsbildungsverantwortlichen über die notwendigen fachlichen und persönlichen Eigenschaften verfügen,
 
-1. 1. 11 - 71
+1. 4. 14 - 84
 
 9
 
@@ -480,7 +482,7 @@ Vertretungen der Berufsmaturitätsschulen, der Fachhochschulen, der
 Arbeitgeber- und der Arbeitnehmerschaft sowie des Amtes an. Für die
 Amtsdauer gilt § 11 Abs. 2 EG BBG.
 
-1. 1. 11 - 71
+1. 4. 14 - 84
 
 11
 
@@ -552,39 +554,17 @@ Reglement, insbesondere
 a. Dispensationen und Prüfungserleichterungen,
 b. die Leistungsbewertung sowie Massnahmen bei Absenzen und
 anderen Unregelmässigkeiten.
+§§ 52 und 53.7
 
-3. Teil: Berufs-, Studien- und Laufbahnberatung
-§ 52. 1 Das Amt für Jugend und Berufsberatung führt die Berufs-, Allgemeines
-Studien- und Laufbahnberatung durch.
-2 Die Bildungsdirektion legt die Standorte der Berufs-, Studienund Laufbahnberatung fest.
-
-1. 1. 11 - 71
+1. 4. 14 - 84
 
 13
 
 413.311
-Leistungen
 
 VEG BBG
 
-§ 53. Die Leistungen der Berufs-, Studien- und Laufbahnberatung umfassen
-a. Information und Beratung von Jugendlichen und Erwachsenen bei
-der Berufs- und Studienwahl, der Weiterbildung und der Laufbahngestaltung,
-b. Führung von Infotheken mit Informationsangeboten über alle Bildungsstufen, Ausbildungsmöglichkeiten und Berufsaussichten,
-c. Führung von spezialisierten Informations- und Beratungsstellen,
-d. Unterstützung und Begleitung von Jugendlichen und Erwachsenen, insbesondere von Personen mit Migrationshintergrund, bei
-ihrer Integration in das Bildungssystem und in die Berufs- und
-Arbeitswelt,
-e. Unterstützung der Lehrpersonen der Sekundarstufe I und II bei
-der Vorbereitung auf die Schul-, Berufs- und Studienwahl ihrer
-Lernenden,
-f. Unterstützung und Begleitung Erwachsener bei der Zusammenstellung ihrer informell erworbenen Bildungsleistungen sowie die
-Mitwirkung in Validierungsverfahren,
-g. Zusammenarbeit mit den Aus- und Weiterbildungsinstitutionen
-aller Stufen sowie mit den Lehrbetrieben und den Organisationen
-der Arbeitswelt.
-
-4. Teil: Rechtspflege
+3.6 Teil: Rechtspflege
 Einsprache
 
 § 54. Der Einsprache an das prüfende Organ unterstehen:
@@ -594,7 +574,7 @@ der höheren Fachschulen mit Leistungsvereinbarung,
 b. Entscheide betreffend Anerkennung nicht formalisiert erworbener
 Bildung.
 
-5. Teil: Schlussbestimmungen
+4.6 Teil: Schlussbestimmungen
 Amtszeitbeschränkung
 
 § 55. Für die im Amt stehenden Schulleitungsmitglieder beginnt
@@ -606,12 +586,6 @@ Inkrafttreten
 § 56. Diese Verordnung tritt auf Beginn des Schuljahres 2009/
 2010 (17. August 2009) in Kraft.
 
-14
-
-VEG BBG
-
-413.311
-
 Anhang5
 
 1
@@ -622,8 +596,10 @@ LS 413.21.
 4 SR 412.101.
 5 Aufgehoben durch RRB vom 24. November 2010 (OS 65, 913; ABl 2010, 2650).
 In Kraft seit 1. Januar 2011.
+6 Fassung gemäss RRB vom 27. November 2013 (OS 69, 61; ABl 2013-12-06). In
+Kraft seit 1. März 2014.
+7 Aufgehoben durch RRB vom 27. November 2013 (OS 69, 61; ABl 2013-12-06).
+In Kraft seit 1. März 2014.
 2
 
-1. 1. 11 - 71
-
-15
+14
