@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "400.100"
 title: "Legge della scuola"
 lang: "it"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/118876/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/118881/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21547"
 format: "pdf"
 ---
@@ -1160,10 +1160,13 @@ formazione professionale.
 78
 
 Norme applicabili e riserva
-1Ai ricorsi è applicabile la Legge di procedura per le cause amministrative.
-Art. 97
-2Il ricorso in materia di assegni e prestiti di studio è disciplinato dalla legge del 5 giugno 2000
 79
+1Ai ricorsi è applicabile la legge sulla procedura amministrativa del 24 settembre 2013; il
+Art. 97
+termine di ricorso è di quindici giorni.
+1aNelle procedure di reclamo e di ricorso in materia di valutazioni scolastiche e esami (art. 96) non vi
+sono ferie.
+2Il ricorso in materia di assegni e prestiti di studio è disciplinato dalla legge del 5 giugno 2000
 sull’armonizzazione e il coordinamento delle prestazioni sociali (LAPS).
 TITOLO X
 Disposizioni transitorie
@@ -1190,32 +1193,30 @@ della Scuola cantonale di segretariato d’albergo di Bellinzona, del 5 novembre
 legislativo concernente l’istituzione del Corso di formazione per programmatore-analista in informatica
 di gestione presso la Scuola cantonale di commercio di Bellinzona, del 23 giugno 1986, sono modificati
 come segue:
-80
-
 A. Legge della scuola, del 29 maggio 1958
 B. Legge sulla scuola media
-
-81
-
-C. Legge sulle scuole medie superiori e sulla scuola tecnica superiore
-
 76
 
-82
+80
+
+81
 
 Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 26.
 Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 26.
 78
 Nota marginale modificata dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 26.
 79
-Cpv. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 26.
+Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 474; precedente modifica: BU 2009,
+26.
 80
 Le modifiche sono inserite nella L menzionata.
 81
 Le modifiche sono inserite nella L menzionata.
-82
-Le modifiche sono inserite nella L menzionata.
 77
+
+C. Legge sulle scuole medie superiori e sulla scuola tecnica superiore
+
+82
 
 D. Decreto legislativo concernente l’istituzione, con sede a Bellinzona, di una scuola tecnica
 83
@@ -1257,9 +1258,11 @@ l’art. 27 cpv. 3 lett. d) e l’art. 33.
 
 Pubblicata nel BU 1991, 287.
 
-83
+82
 
 Le modifiche sono inserite nella L menzionata.
+Le modifiche sono inserite nella L menzionata.
+84
 Le modifiche sono inserite nella L menzionata.
 85
 Le modifiche sono inserite nella L menzionata.
@@ -1273,4 +1276,4 @@ Le modifiche sono inserite nella L menzionata.
 Le modifiche sono inserite nella L menzionata.
 90
 Entrata in vigore: 2 settembre 1991 - BU 1991, 287.
-84
+83
