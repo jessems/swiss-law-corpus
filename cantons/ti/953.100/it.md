@@ -3,15 +3,17 @@ jurisdiction: "TI"
 number: "953.100"
 title: "Legge sull’esercizio delle professioni di fiduciario"
 lang: "it"
-version: "2012-08-10"
-source: "https://www.lexfind.ch/tolv/103362/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/103366/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19932"
 format: "pdf"
 ---
 
-11.1.4.1
+953.100
+
 Legge
-sull’esercizio delle professioni di fiduciario (LFid)
+sull’esercizio delle professioni di fiduciario
+(LFid)
 (del 1° dicembre 2009)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
@@ -71,10 +73,10 @@ e) consulenza e conduzione di promozioni immobiliari.
 Fiduciario finanziario
 1È considerato fiduciario finanziario chi svolge una o più tra le seguenti attività:
 Art. 5
-a) consulenza negli investimenti;
-
 1
 
+953.100
+a) consulenza negli investimenti;
 b) gestione e amministrazione di patrimoni e di portafogli;
 c) intermediazione, amministrazione e commercio di titoli, valori e quote di proprietà;
 d) intermediazione di investimenti a termine segnatamente attraverso le borse merci;
@@ -115,8 +117,7 @@ d’investimento, alla legge federale sugli investimenti collettivi di capitale,
 nell’ambito della legge stessa;
 c) commercianti di valori mobiliari ai sensi della legge federale sulle borse ed il commercio di
 valori mobiliari, per l’attività svolta nell’ambito della legge stessa;
-1
-d) …
+d) …1
 Requisiti
 1L’autorità di vigilanza rilascia l’autorizzazione all’istante che adempie i seguenti
 Art. 8
@@ -136,10 +137,11 @@ a) negli ultimi dieci anni, ad una pena pecuniaria superiore a 180 aliquote gior
 una pena detentiva superiore a sei mesi;
 1
 
-Lett. annullata dalla sentenza 24.11.2011 del Tf - BU 2012, 203.
-
 2
 
+Lett. annullata dalla sentenza 24.11.2011 del Tribunale federale - BU 2012, 203.
+
+953.100
 b)
 
 negli ultimi cinque anni, al massimo ad una pena pecuniaria fino a 180 aliquote giornaliere
@@ -204,6 +206,7 @@ annuale di esercizio; essa può prelevare una tassa anche per le altre decisioni
 
 3
 
+953.100
 3Per la tassa di rilascio dell’autorizzazione all’esercizio dell’attività di fiduciario e per quella relativa
 
 all’iscrizione all’albo cantonale dei fiduciari rimane riservata, per richiedenti provenienti da un altro
@@ -226,8 +229,7 @@ Art. 14
 Chi gestisce patrimoni è tenuto ai seguenti doveri:
 a) dovere di informazione: in particolare deve informare il cliente sui rischi inerenti al genere di
 investimento proposto.
-2
-…
+…2
 b) dovere di diligenza: in particolare deve garantire la miglior esecuzione possibile degli ordini
 del cliente;
 c) dovere di lealtà: in particolare deve evitare che il suo cliente venga leso da conflitti di
@@ -266,11 +268,12 @@ vigila sull’osservanza della legge e può compiere ispezioni.
 2
 3
 
-Frase annullata dalla sentenza 24.11.2011 del Tf - BU 2012, 203.
-Cpv. annullato dalla sentenza 24.11.2011 del Tf - BU 2012, 203.
-
 4
 
+Frase annullata dalla sentenza 24.11.2011 del Tribunale federale - BU 2012, 203.
+Cpv. annullato dalla sentenza 24.11.2011 del Tribunale federale - BU 2012, 203.
+
+953.100
 3Nelle sue decisioni l’autorità di vigilanza non è sottoposta alle istruzioni del Consiglio di Stato;
 
 essa è indipendente da ogni autorità amministrativa.
@@ -313,7 +316,7 @@ fiduciario cui vengono inflitte sanzioni disciplinari.
 Procedimento disciplinare
 1Il procedimento disciplinare è avviato d’ufficio o su segnalazione. Esso è retto dalla
 Art. 22
-legge di procedura per le cause amministrative.
+legge sulla procedura amministrativa del 24 settembre 2013.4
 2All’interessato dev’essere data la facoltà di esprimersi sulle censure a suo carico e di consultare
 gli atti.
 3Al denunciante è trasmessa copia del dispositivo, egli non è tuttavia legittimato ad impugnare il
@@ -329,12 +332,16 @@ Ministero pubblico.
 5I profitti conseguiti con l’esercizio abusivo della professione sono confiscati dall’autorità
 competente ed incamerati dallo Stato.
 Sospensione cautelare
+
+4
+
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 482.
+5
+
+953.100
 1Se un fiduciario è soggetto ad un procedimento penale per reati intenzionali contrari
 Art. 24
 alla dignità professionale, oppure se contro di lui è pendente un procedimento per la revoca
-
-5
-
 dell’autorizzazione, l’autorità di vigilanza può sospenderlo a titolo cautelare dall’esercizio della
 professione, in attesa della decisione definitiva.
 2L’autorità di vigilanza può prendere anche altre misure provvisionali a tutela degli interessi dei
@@ -342,13 +349,13 @@ clienti.
 3La sospensione è pubblicata nel Foglio ufficiale.
 4Il procuratore pubblico notifica all’autorità di vigilanza, al più presto ma al massimo entro tre mesi
 dall’apertura dell’istruzione, l’esistenza di un procedimento penale contro un fiduciario, ad
-4
-eccezione dei casi senza rilevanza per la professione.
+eccezione dei casi senza rilevanza per la professione.5
+
 Provvedimenti interdettivi
 1In caso di esercizio della professione senza autorizzazione, l’autorità di vigilanza
 Art. 25
 ordina tutte le misure atte ad evitare abusi e segnatamente la cessazione dell’attività fiduciaria.
-2È applicabile l’art. 34 della legge di procedura per le cause amministrative.
+2È applicabile l’articolo 56 della legge sulla procedura amministrativa del 24 settembre 2013.6
 3La decisione può essere pubblicata nel Foglio ufficiale.
 Capitolo V
 Informazione e indagine
@@ -362,29 +369,38 @@ a carico di un fiduciario in Svizzera o all’estero.
 2Gli uffici di esecuzione e fallimenti informano l’autorità di vigilanza riguardo agli attestati di
 carenza beni oppure ai fallimenti a carico di un fiduciario.
 Mezzi di indagine
-Art. 27
-Nei procedimenti relativi a:
+Art. 277 Nei procedimenti relativi a:
 a) rilascio dell’autorizzazione;
 b) sospensione cautelare;
 c) revoca dell’autorizzazione;
 d) accertamento dell’attività;
 e) misure disciplinari;
 f) misure contravvenzionali,
-l’autorità di vigilanza può avvalersi, oltre che dei mezzi di prova previsti dalla Legge di procedura
-per le cause amministrative, anche delle facoltà di eseguire d’ufficio ispezioni e di chiedere agli
-uffici giudiziari e amministrativi e agli interessati i documenti e le informazioni necessarie.
+l’autorità di vigilanza può avvalersi, oltre che dei mezzi di prova previsti dalla legge sulla procedura
+amministrativa del 24 settembre 2013, anche delle facoltà di eseguire d’ufficio ispezioni e di
+chiedere agli uffici giudiziari e amministrativi e agli interessati i documenti e le informazioni
+necessarie.
 Capitolo VI
 Rimedi giuridici
 Ricorso
-5
-1Contro le decisioni dell’autorità di vigilanza è dato ricorso al Tribunale cantonale
-Art. 28
+Art. 288 1Contro le decisioni dell’autorità di vigilanza è dato ricorso al Tribunale cantonale
 amministrativo entro il termine di trenta giorni.
 2Alle contravvenzioni perseguite dall’autorità di vigilanza è applicabile la legge del 20 aprile 2010
 sulla procedura per le contravvenzioni.
 Capitolo VII
 Norme transitorie e finali
 Norma transitoria
+
+Cpv. modificato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 368.
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 479.
+7 Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 482.
+8 Art. modificato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 368.
+5
+6
+
+6
+
+953.100
 1Per i procedimenti pendenti all’entrata in vigore della presente legge, si applica la
 Art. 29
 nuova legge soltanto se essa è più favorevole all’interessato.
@@ -392,18 +408,10 @@ nuova legge soltanto se essa è più favorevole all’interessato.
 dell’entrata in vigore della presente legge sono deferiti all’autorità di vigilanza.
 3I fiduciari devono adeguarsi alle nuove disposizioni entro un anno dall’entrata in vigore della
 legge.
-4
-5
-
-Cpv. modificato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 368.
-Art. modificato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 368.
-
-6
-
 4Chi è stato riammesso all’esercizio dell’attività di fiduciario secondo la precedente normativa non
-
 dovrà più essere oggetto di revoca con l’entrata in vigore della presente legge solo per il fatto che
 non sono ancora trascorsi 10 anni dalla condanna.
+
 Abrogazione
 Art. 30
 
@@ -413,12 +421,10 @@ Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è
 Art. 31
 pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne stabilisce la data di entrata in vigore. 6
-
+2Il Consiglio di Stato ne stabilisce la data di entrata in vigore.9
 Pubblicata nel BU 2010, 199 e BU 2012, 203.
 
-6
+9
 
 Entrata in vigore: 1° luglio 2012 - BU 2012, 203.
-
 7
