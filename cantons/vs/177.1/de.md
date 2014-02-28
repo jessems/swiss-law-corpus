@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "177.1"
 title: "Gesetz über den Anwaltsberuf zur Vertretung von Parteien vor den Gerichtsbehörden"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/97763/de"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/97765/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19188"
 format: "pdf"
 ---
@@ -14,8 +14,8 @@ format: "pdf"
 
 Gesetz
 über den Anwaltsberuf zur Vertretung von
-Parteien vor den Gerichtsbehörden ( über den
-Anwaltsberuf)
+Parteien vor den Gerichtsbehörden (Gesetz über
+den Anwaltsberuf - AnwG)
 vom 6. Februar 2001
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 95, 122 Absatz 2 und 123 Absatz 3 der
@@ -37,15 +37,13 @@ Allgemeine Bestimmungen
 Art. 1
 Geltungsbereich
 1
-Das vorliegende Gesetz gilt:
-a) für Personen die über ein Anwaltspatent verfügen und in der Schweiz im
-Rahmen des Anwaltsmonopols Parteien vor Gerichtsbehörden vertreten;
+Unter Vorbehalt gegenteiliger Bestimmungen gilt das vorliegende Gesetz:2
+a) für Personen, die über ein Anwaltspatent verfügen und in der Schweiz im
+Rahmen des Anwaltsmonopols Parteien vor Gerichtsbehörden vertreten;2
 b) für Personen, die gemäss dem BGFA und dem vorliegenden Gesetz als
-Anwaltspraktikanten zugelassen sind.
+Anwaltspraktikanten zugelassen sind.2
 2
-Es ist nicht anwendbar auf den nicht im Anwaltsregister eingetragenen
-Anwalt, welcher seine Tätigkeit auf die Rechtsberatung und die nicht
-monopolisierte Vertretung vor Gerichtsbehörden beschränkt.
+Aufgehoben.2
 Art. 2
 Anwaltsmonopol
 1
@@ -68,22 +66,23 @@ Kantonales Register und öffentliche Liste der Anwälte
 1
 Der Präsident der kantonalen Aufsichtsbehörde der Anwälte führt das
 kantonale Anwaltsregister sowie die öffentliche Liste der Anwälte aus
-Mitgliedstaaten der Europäischen Gemeinschaft (EG), die in der Schweiz
-unter ihrer ursprünglichen Berufsbezeichnung ständig Parteien vor
-Gerichtsbehörden vertreten dürfen; zu diesem Zweck
-a) untersucht und entscheidet er die Gesuche;
+Mitglied-staaten der Europäischen Gemeinschaft (EG) oder der Europäischen
+Freihandelsassoziation (EFTA), die in der Schweiz unter ihrer ursprünglichen
+Berufsbezeichnung ständig Parteien vor Gerichtsbehörden vertreten dürfen.
+Zu diesem Zweck:2
+a) untersucht und entscheidet er die Gesuche;2
 b) entscheidet er über die Zulassung eines Anwalts aus einem Mitgliedstaat
-der EG zur Eignungsprüfung oder zum Gespräch zur Prüfung der
-erforderlichen Fähigkeiten;
+der EG oder der EFTA zur Eignungsprüfung oder zum Gespräch zur
+Prüfung der erforderlichen Fähigkeiten;2
 c) nimmt er die notwendigen Eintragungen, Publikationen und Löschungen
-vor;
+vor;2
 d) bewilligt er die Einsichtnahme ins Register und bearbeitet
-Auskunftsgesuche;
+Auskunftsgesuche;2
 e) ordnet er die anderen vom Bundesrecht vorgesehenen Massnahmen
-betreffend die administrative Aufsicht an;
+betreffend die administrative Aufsicht an;2
 f) publiziert er im Amtsblatt jede Eintragung im Register und zu Beginn des
 Jahres die Liste der im Anwaltsregister oder in der öffentlichen Liste
-eingetragenen Anwälte.
+eingetragenen Anwälte.2
 2
 Das Verfahren vor den Verwaltungsbehörden ist anwendbar.
 3
@@ -108,31 +107,43 @@ Praktikums und der Prüfung sowie den Prüfungsstoff.
 Art. 5
 Praktikum: a) Zulassung und Dauer
 1
-Das Praktikum kann antreten, wer ein juristisches Studium absolviert hat, das
-mit einem Lizentiat einer schweizerischen Hochschule oder einem
-gleichwertigen Hochschuldiplom eines Staates abgeschlossen wurde, der mit
-der Schweiz die gegenseitige Anerkennung vereinbart hat.
+Das Praktikum kann antreten, wer ein juristisches Studium absolviert und
+abgeschlossen hat mit:2
+a) einem Lizentiat, einem Bachelor oder einem Master in Recht einer
+schweizerischen Hochschule;2
+b) einem gleichwertigen Hochschuldiplom eines Staates, der mit der Schweiz
+die gegenseitige Anerkennung vereinbart hat.2
 2
 Im Übrigen muss der Anwaltspraktikant die persönlichen Voraussetzungen
 von Artikel 8 Absatz 1 Buchstaben a bis c BGFA erfüllen.
 3
-Die Dauer des Praktikums beträgt zwei Jahre; sie darf fünf Jahre nicht
-überschreiten.
-Art. 6
+Die Dauer des Praktikums beträgt 18 Monate. Sie darf fünf Jahre nicht
+überschreiten.2
+
+177.1
+-3Art. 6
 b) Praktikumsmeister
 1
 Das Praktikum ist mindestens während eines Jahres im Büro eines im
 kantonalen Anwaltsregister eingetragenen Anwalts zu absolvieren.
-
-177.1
--3Der andere Teil des Praktikums kann während höchstens sechs Monaten pro
-Tätigkeitsbereich auf der Kanzlei eines Walliser Gerichtes oder bei der
-Staatsanwaltschaft oder auch, mit Bewilligung des zuständigen Departements
-(nachfolgend Departement), in der Walliser Kantonsverwaltung, bei einem in
-der Schweiz niedergelassenen und im Register eingetragenen Anwalt oder auf
-einer Gerichtskanzlei eines anderen Kantons absolviert werden.
 2
-
+Der andere Teil des Praktikums kann, vor oder nach dem im Absatz 1
+erwähnten Praktikum, absolviert werden:2
+- im Wallis auf der Kanzlei eines Walliser Gerichtes oder der
+Staatsanwaltschaft, bei einem Rechtsdienst der Kantonsverwaltung oder
+einer Gemeindeverwaltung oder beim Rechtsdienst eines anderen
+Walliser Organismus,2
+- in einem anderen Kanton bei einem im kantonalen Register
+eingetragenen Anwalt, auf der Kanzlei einer Gerichtsbehörde oder der
+Staatsanwaltschaft, bei einem Rechtsdienst der Kantonsverwaltung oder
+einer Gemeindeverwaltung oder beim Rechtsdienst eines anderen
+Organismus, oder2
+- bei einem Rechtsdienst der Bundesverwaltung oder bei einer
+eidgenössischen Gerichtsbehörde.2
+3
+Bei der Anmeldung zur Prüfung sorgt der Anwaltspraktikant dafür, dass er
+mit Unterlagen belegen kann, dass er die vom Gesetz vorgeschriebene
+Praktikumsdauer absolviert hat.2
 Art. 7
 c) Stellung des Praktikanten
 1
@@ -154,49 +165,63 @@ und mündlichen Examen vor einer kantonalen Anwaltsprüfungskommission.
 3
 Das nicht Bestehen der dritten Prüfung ist endgültig. Zwischen der zweiten
 und dritten Prüfung muss mindestens ein Jahr verflossen sein.
-Art. 9
-b) Gebühr
+Art. 8bis 2 b) Öffentlichkeit der mündlichen Examen
+Das mündliche Examen ist öffentlich.
+Art. 9 2
+c) Gebühr
 Es wird eine Prüfungsgebühr laut einem vom Staatsrat beschlossenen Tarif
 erhoben. Diese Gebühr wird jedoch nicht höher sein als die von einem
 Departement erhobene Siegelgebühr in einer nicht vermögensrechtlichen
 Verwaltungssache.
-Art. 10 1
+
+177.1
+-4Art. 10
+
 1
 
 Kantonale Anwaltsprüfungskommission: a) Grundsätze
 
-Es wird eine kantonale Anwaltsprüfungskommission geschaffen, welche
-erstinstanzlich zuständig ist:
+1
+
+Es wird eine kantonale Anwaltsprüfungskommission geschaffen, die
+erstinstanzlich zuständig ist:2
 a) sich über das Resultat der schriftlichen und mündlichen Examen des
 Anwaltskandidaten auszusprechen;
 b) den Inhalt der Eignungsprüfung (Art. 31 Abs. 3 BGFA) oder den Rahmen
 des Gesprächs zur Prüfung der beruflichen Fähigkeiten (Art. 32 BGFA)
 festzulegen;
-c) einem Anwalt aus den Mitgliedstaaten der EG, der sich ins kantonale
-Anwaltsregister eintragen lassen will, die Eignungsprüfung abzunehmen
-(Art. 30 Abs. 1 Bst. a) oder seine Fähigkeiten anlässlich eines Gespräches
-zu beurteilen (Art. 30 Abs. 1 Bst. b Ziff. 2).
+c) einem Anwalt aus den Mitgliedstaaten der EG oder der EFTA, der sich ins
+kantonale Anwaltsregister eintragen lassen will, die Eignungsprüfung
+abzunehmen (Art. 30 Abs. 1 Bst. a BGFA) oder seine Fähigkeiten
+anlässlich eines Gespräches zu beurteilen (Art. 30 Abs. 1 Bst. b Ziff. 2
+BGFA).2
 2
-Der Entscheid der Kommission kann beim Staatsrat mit Beschwerde
-angefochten werden.
+Der Entscheid der Kommission kann beim Kantonsgericht mit
+Verwaltungsgerichtsbeschwerde angefochten werden.2
 3
 Im Übrigen wird das Verfahren durch das Gesetz über das
 Verwaltungsverfahren und die Verwaltungsrechtspflege geregelt.
-
-177.1
--4Art. 11
+Art. 11
 b) Zusammensetzung
 1
-Die Prüfungskommission wird vom Staatsrat für eine Amtsdauer von vier
-Jahren gewählt. Sie besteht aus einem Vorsitzenden und sechs Mitgliedern,
-sowie aus drei bis sechs Ersatzmännern.
+Die Prüfungskommission besteht aus dreizehn Mitgliedern und drei
+Ersatzmitgliedern, die vom Staatsrat für vier Jahre ernannt werden und die
+Walliser Anwälte und die Gerichtsbehörden angemessen vertreten.2
 2
-In ihr sollen beide Landessprachen vertreten sein.
+Die Mitglieder werden auf Vorschlag des Kantonsgerichts, des Büros der
+Staatsanwaltschaft oder des Walliser Anwaltsverbandes ernannt. Die
+ernannten Kommissionsmitglieder müssen während des Zeitraums, für den sie
+ernannt wurden, ihr Mandat ausführen; Rücktritte aus berechtigten Gründen
+bleiben vorbehalten.2
 3
-Als Mitglieder der Kommission dürfen nicht amten:
+In ihr müssen beide Landessprachen vertreten sein. Die Prüfungen müssen
+von Kommissionsmitgliedern, welche dieselbe Amtssprache sprechen wie der
+Kandidat, abgenommen respektive korrigiert werden.2
+4
+Als Mitglieder der Kommission dürfen nicht amten:2
 a) Verwandte oder Verschwägerte des Kandidaten bis zum vierten Grad
-einschliesslich;
-b) Personen, bei welchen der Kandidat sein Praktikum gemacht hat.
+einschliesslich;2
+b) Personen, bei welchen der Kandidat sein Praktikum gemacht hat.2
 Art. 12
 c) Organisation
 1
@@ -216,16 +241,24 @@ Art. 13
 Grundsätze und Organisation
 1
 Die disziplinarische Aufsicht der Anwälte wird ausgeübt durch:
-a) die Aufsichtskammer der Anwälte in erster Instanz;
+
+177.1
+-5a) die Aufsichtskammer der Anwälte in erster Instanz;
 b) die kantonale Aufsichtsbehörde als Beschwerdeinstanz.
 2
-Die Aufsichtskammer setzt sich aus sieben Mitgliedern und zwei
-Suppleanten zusammen. Vier Mitglieder und ein Suppleant werden aus den im
-kantonalen Anwaltsregister eingetragenen Anwälten bezeichnet. Drei
-Mitglieder und ein Suppleant werden aus den erstinstanzlichen Richtern
-bezeichnet. Sie wird von einem Anwalt präsidiert. Der Staatsrat ernennt auf
-Vorschlag des Kantonsgerichtes und des Anwaltsverbandes hin den
-Präsidenten, die Mitglieder und Suppleanten der Aufsichtskammer.
+Die Aufsichtskammer setzt sich aus sechs Mitgliedern und drei Suppleanten
+zusammen, die vom Staatsrat für vier Jahre ernannt werden. Die ernannten
+Mitglieder der Kammer müssen während des Zeitraums, für den sie ernannt
+wurden, ihr Mandat ausführen; Rücktritte aus berechtigten Gründen bleiben
+vorbehalten.2
+a) Ein Mitglied und ein Suppleant werden auf Vorschlag des Kantonsgerichts
+aus den erstinstanzlichen Richtern bezeichnet.2
+b) Ein Mitglied und ein Suppleant werden auf Vorschlag des Büros der
+Staatsanwaltschaft aus den Staatsanwälten bezeichnet.2
+c) Vier Mitglieder und ein Suppleant werden auf Vorschlag des Walliser
+Anwaltsverbandes aus den Anwälten, die im kantonalen Register
+eingetragen sind, bezeichnet.2
+d) Ein Anwalt führt den Vorsitz der Aufsichtskammer.2
 3
 Die kantonale Aufsichtsbehörde setzt sich aus drei Kantonsrichtern
 zusammen. Das interne Organisationsreglement des Kantonsgerichtes
@@ -239,15 +272,13 @@ Mitglieder und Suppleanten nicht gültig tagen, ernennt der Staatsrat ein oder
 mehrere ausserordentliche Mitglieder unter Berücksichtigung des Grundsatzes
 in Absatz 4.
 6
-In disziplinarischen Fällen wird das Sekretariat der Aufsichtskammer durch
-das Departement gewährleistet.
+In disziplinarischen Fällen führt das Departement die Instruktion durch und
+unterbreitet seine Entscheidanträge der Aufsichtskammer.2
 7
 Der Staatsrat setzt die Entschädigung der Anwälte für ihre Tätigkeit im
 Rahmen der Aufsichtskammer fest; im Übrigen organisiert sich diese
 selbständig.
-
-177.1
--5Art. 14
+Art. 14
 Zuständigkeit und Verfahren
 1
 Die Aufsichtskammer:
@@ -266,12 +297,47 @@ Mitgliedstaaten der Europäischen Gemeinschaft.
 3
 Das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege
 ist anwendbar.
-Art. 15
-c) Gebühr
-Die Aufsichtskammer erhebt eine Entscheidgebühr gemäss einem vom
-Staatsrat erlassenen Tarif. Diese Gebühr wird jedoch nicht höher sein als die
-von einem Departement erhobene Siegelgebühr in einer nicht
-vermögensrechtlichen Verwaltungssache.
+
+177.1
+-6Art. 15
+
+2
+
+Gebühr
+
+Die Aufsichtskammer erhebt eine Entscheidgebühr gemäss dem Gesetz
+betreffend den Tarif der Kosten und Entschädigungen von Gerichts- oder
+Verwaltungsbehörden (TarG). Diese Gebühr ist jedoch nicht höher als die von
+einem
+Departement
+erhobene
+Gerichtsgebühr
+in
+einer
+nicht
+vermögensrechtlichen Verwaltungssache.2
+Art. 15a 2 Missbräuchliche Anzeige
+Endet ein Verfahren damit, dass der Präsident der Aufsichtskammer verfügt,
+es einzustellen, und wurde das Verfahren aufgrund eines unüberlegten,
+verwerflichen oder streitsüchtigen Verhaltens des Anzeigers eröffnet, so kann
+dieser mit einer Busse von bis zu 5000 Franken bestraft werden.
+Art. 15b 2 Fähigkeit des Anwalts, Parteien zu vertreten
+1
+
+Es liegt an der Behörde, die mit einer hängigen Angelegenheit befasst ist, zu
+prüfen, ob ein Anwalt in dieser Angelegenheit Parteien vertreten kann.
+2
+Rechtsmittel können gemäss dem Verfahren, das für diese Angelegenheit
+gilt, eingelegt werden.
+Art. 15c 2 Berufsgeheimnis
+Mittels vorgängigem Entscheid kann die Aufsichtskammer oder die kantonale
+Aufsichtsbehörde das Berufsgeheimnis des Anwalts für die Belange des
+Disziplinarverfahrens aufheben.
+Art. 15d 2 Zugang zu den Unterlagen
+Wenn kein überwiegendes öffentliches oder privates Interesse entgegensteht,
+können die Aufsichtskammer und die kantonale Aufsichtsbehörde Unterlagen
+von Zivil-, Straf- und Verwaltungsverfahren einsehen, wenn sie diese
+brauchen, um ein Disziplinarverfahren durchzuführen.
 
 4. Abschnitt:
 
@@ -288,26 +354,35 @@ Entbindung vom Berufsgeheimnis
 Der Präsident der kantonalen Aufsichtsbehörde ist zuständig einen Anwalt zu
 ermächtigen, ein Geheimnis zu offenbaren, das ihm im Rahmen seiner
 beruflichen Tätigkeit anvertraut wurde.
-Art. 18
-Missbrauch einer Berufsbezeichnung
+Art. 18 2
 1
-Wer ohne Berechtigung seine Dienste unter Berufung auf seine Eintragung
-im kantonalen Anwaltsregister oder in der öffentlichen Liste anbietet, wird
-mit Busse bestraft.
+
+Strafbestimmungen
+
+Mit Busse bis zu 20'000 Franken wird bestraft, wer:2
+
+177.1
+-7a) ohne Berechtigung den Anwaltsberuf ausübt;2
+b) die Berufsbezeichnung als Anwalt verwendet, ohne über ein
+Anwaltspatent zu verfügen oder gemäss den Artikeln 11 und 33 BGFA
+berechtigt zu sein, diese Berufsbezeichnung zu verwenden;2
+c) eine andere Berufsbezeichnung als Anwalt verwendet, ohne dazu in
+Anwendung der Artikel 11, 24, 27 Absatz 2 und 33 BGFA berechtigt zu
+sein;2
+d) zu Unrecht in seinen Geschäftsbeziehungen die Eintragung in das
+Anwaltsregister erwähnt.2
 2
 Das Departement entscheidet gemäss dem für administrative Strafentscheide
-anwendbaren Verfahren.
+anwendbaren Verfahren.2
 3
-Der Entscheid kann veröffentlicht werden.
+Der Entscheid kann veröffentlicht werden.2
 Art. 19
 Änderung des geltenden Rechts
 1. Die Artikel 33 und 34 Absatz 1 und 186 Buchstabe c der
 Zivilprozessordnung vom 24. März 1998 werden wie folgt geändert:
 Art. 33 B.
 Vertretung: 1. Im Allgemeinen
-
-177.1
--6Unter Vorbehalt gegenteiliger Bestimmungen kommt das Gesetz über den
+Unter Vorbehalt gegenteiliger Bestimmungen kommt das Gesetz über den
 Anwaltsberuf für die Vertretung von Parteien vor den Gerichtsbehörden zur
 Anwendung.
 Art. 34 Abs. 1 2. Unfähigkeit der Partei
@@ -354,7 +429,9 @@ die im Kanton tätigen Rechtspraktikanten.
 3. Der Artikel 9 Absatz 4 der Ausführungsverordnung zur Gesetzgebung über
 Schuldbetreibung und Konkurs vom 18. September 1996 wird wie folgt
 geändert:
-Art. 9 Abs.4 Register der Verlustscheine
+
+177.1
+-8Art. 9 Abs.4 Register der Verlustscheine
 4
 Jeder provisorische oder definitive Verlustschein und jedes Konkursurteil,
 welche einen Anwalt der Parteien vor Gerichtsbehörden vertritt oder einen
@@ -369,9 +446,7 @@ a) die Artikel 1 bis 26, 33 bis 40, 41 Absatz 1 und 2, 42 und 43 des Gesetzes
 Rechtsbeistand vom 29. Januar 1988;
 b) das Ausführungsreglement zum Gesetz über den Anwaltsberuf und den
 gerichtlichen und administrativen Rechtsbeistand vom 14. Juni 1989.
-
-177.1
--7Art. 21
+Art. 21
 Gerichtlicher und administrativer Rechtsbeistand
 Die nicht aufgehobenen Bestimmungen des Gesetzes über den Anwaltsberuf
 und den gerichtlichen und administrativen Rechtsbeistand vom 29. Januar
@@ -399,22 +474,29 @@ So angenommen in zweiter Lesung, in der Sitzung des Grossen Rates, in
 Crans-Montana, am 6. Februar 2001.
 Der Präsident des Grossen Rates: Yves-Gérard Rebord
 Die Sekretäre: Hans-Peter Constantin, Madeleine Mayor
-Titel und Änderungen
-G über den Anwaltsberuf vom 6. Februar
-2001
+
+177.1
+-9Titel und Änderungen
+Gesetz über den Anwaltsberuf vom 6.
+Februar 2001 (AnwG)
 1
-Änderung vom 9. November 2006: n. W.:
-Art. 10
-a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
+Änderung vom 9. November 2006
+2
+Änderung vom 15. November 2013
 
 Powered by TCPDF (www.tcpdf.org)
 
 Veröffentlichung
-GS/VS 2002, 2
 
 Inkrafftreten
-1.6.2002
+
+GS/VS 2002, 2
+
+01.06.2002
 
 Abl Nr. 48/2006
+Abl. Nr. 48/2013,
+Abl. Nr. 9/2014
 
-1.7.2007
+01.07.2007
+01.03.2014
