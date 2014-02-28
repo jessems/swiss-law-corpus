@@ -3,565 +3,401 @@ jurisdiction: "AI"
 number: "923.010"
 title: "Fischereiverordnung"
 lang: "de"
-version: "2006-10-23"
-source: "https://www.lexfind.ch/tolv/187726/de"
+version: "2014-03-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/923.010/versions/1674/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/863"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
-1
+923.010
 
-686
+Fischereiverordnung \*
 
-Fischereiverordnung (FischV)
-vom 28. Oktober 19961
+(FischV)
 
-Der Grosse Rat des Kantons Appenzell I. Rh.,
-gestützt auf 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872 und Art. 7
-des Fischereigesetzes vom 28. April 1996 (FischG),2
+vom 28.10.1996 (Stand 01.03.2014)
+
+Der Grosse Rat des Kantons Appenzell I.Rh.,
+
+gestützt auf 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872 und Art. 7 des Fischereigesetzes vom 28. April 1996 (FischG), \*
+
 beschliesst:
 
-l. Allgemeine Bestimmungen
-Art. 13
-1
-
-Dem Kanton steht allein das Recht zu, den Fang von Fischen, Krebsen und Fischnährtieren in den folgenden Gewässern zu bewilligen:
-a) öffentliche Gewässer;
-b) private Gewässer, in die auf natürliche Weise Fische aus öffentlichen Gewässern gelangen können.
-
-Fischereiberechtigung
-
-2
-
-Der Kanton erteilt die entsprechende Bewilligung durch die Ausgabe von Patenten
-gemäss drittem Abschnitt dieser Verordnung.
-3
-
-Das Bau- und Umweltdepartement (nachstehend Departement genannt) kann Sonderbewilligungen erteilen.
-II. Organisation der Fischereibehörden
-Art. 24
-1
-
-Die Standeskommission erlässt Ausführungsbestimmungen und allgemeine Anordnungen. Sie übt die Oberaufsicht über die Fischerei aus. Insbesondere ist sie zuständig für:
-a) die Wahl des kantonalen Fischereiverwalters;
-b) die Wahl der freiwilligen kantonalen Fischereiaufseher;
-c) die Wahl der Fischereiprüfungskommission;
-d) den Erlass eines Bestimmungen über den Fischereifonds;
-
-1 Mit Revisionen vom 13. September 1999, 25. Juni 2001, 25. Oktober 2004 und 23. Oktober 2006.
-2 Titel und Ingress abgeändert durch GrRB vom 25. Oktober 2004.
-3 Geändert (Abs. 3) durch GrRB vom 13. September 1999 (Inkrafttreten: 1. Januar 2000).
-4 Abgeändert (Abs. 1 lit. c und Abs. 2 lit. a) durch GrRB vom 25. Oktober 2004. Abs. 1 lit. c, e und ii
-eingefügt, bisherige lit. c - g in lit. d, f und k abgeändert sowie Abs. 2 lit. c angefügt durch GrRB vom
-23. Oktober 2006.
-
-Zuständigkeiten
-
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
-
-686
-
-e)
-f)
-g)
-h)
-i)
-k)
-
-2
-
-den Erlass eines Reglements über den Erwerb des kantonalen Fähigkeitsausweises;
-den Abschluss interkantonaler Vereinbarungen über die Fischerei in den
-Grenzgewässern;
-die Einführung des Pachtsystems für die Grenzgewässer;
-den Erlass von zusätzlichen Bestimmungen und Schutzvorschriften über die
-Fischerei in dringenden Fällen;
-die Bezeichnung von Schongewässern und Fliegenstrecken;
-den Erlass der jährlichen Fischereivorschriften.
-
-2
-
-Das Departement ist zuständig für:
-a) den Erlass von Bestimmungen über die Fischereiaufsicht;
-b) den administrativen Entzug der Fischereiberechtigung;
-c) die Erteilung von Betriebsbewilligungen für Fischzuchtanlagen.
-3
-
-Die Fischereiverwaltung ist zuständig für:
-a) den Vollzug der Vorschriften über die Fischerei, soweit weder das Bundesrecht
-noch das kantonale Recht ein anderes Organ als zuständig erklärt;
-b) den Vollzug der kantonalen Fischereivorschriften sowie weiterer Verfügungen
-der Standeskommission und des Departementes;
-c) die Instruktion, die Beaufsichtigung und die Weiterbildung der Fischereiaufsichtsorgane;
-d) die Aufsicht über die kantonalen und die privaten Fischzuchtanlagen;
-e) die Prüfung von Projekten für Bauten an und in Gewässern zuhanden des Departementes, ausgenommen Uferrodungen;
-f) die Beschaffung und den Einsatz der Besatzfische;
-g) den Erlass von Bestimmungen über die Fangstatistik;
-h) das Abfischen der Gewässer sowie für die Erteilung von Bewilligungen für den
-Laichfischfang und die Elektrofischerei;
-i) die Abgrenzung zwischen der See- und Bachfischerei;
-j) die Erteilung der Bewilligung von Sonderfängen;
-k) die Erteilung der fischereirechtlichen Bewilligung für technische Eingriffe in Gewässer.
-Art. 3
-Fischereiaufsicht
-
-Zur Ausübung der Fischereiaufsicht sind verpflichtet:
-a) der kantonale Fischereiverwalter;
-b) der Wildhüter;
-c) die Polizeiorgane;
-d) die freiwilligen kantonalen Fischereiaufseher.
-Art. 4
-
-Fischereikontrollen
-
-1
-
-Jeder Fischer hat während der Ausübung der Fischerei das Patent sowie die Fangstatistik auf sich zu tragen und sich auf Verlangen den Fischereiaufsichtsorganen
-entsprechend auszuweisen.
-
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
-3
-
-686
+# l. Allgemeine Bestimmungen
 
-2
+###### Art. 1 Fischereiberechtigung
 
-Jeder Fischer hat sich den Kontrollmassnahmen der Organe der Fischereiaufsicht
-zu unterziehen.
-3
+<sup>1</sup> Dem Kanton steht allein das Recht zu, den Fang von Fischen, Krebsen und Fischnährtieren in den folgenden Gewässern zu bewilligen:
 
-Die Organe der Fischereiaufsicht haben sich auszuweisen. Sie sind berechtigt,
-Behälter, Taschen, Geräte, Motorfahrzeuge usw. der Fischer zu kontrollieren sowie
-widerrechtlich verwendete Fischereigerätschaften zu beschlagnahmen.
-Art. 51
-Aufsichtsorgane und Inhaber von Fischereipatenten sind verpflichtet, Übertretungen
-der Fischereibestimmungen sofort bei der Fischereiverwaltung anzuzeigen.
+- a) öffentliche Gewässer;
+- b) private Gewässer, in die auf natürliche Weise Fische aus öffentlichen Gewässern gelangen können.
 
-Anzeige
+<sup>2</sup> Der Kanton erteilt die entsprechende Bewilligung durch die Ausgabe von Patenten gemäss drittem Abschnitt dieser Verordnung.
 
-III. Fischereipatent
-Art. 6
-1
+<sup>3</sup> Das Bau- und Umweltdepartement (nachfolgend Departement genannt) kann Sonderbewilligungen erteilen. \*
 
-Wer in den Gewässern des Kantons Appenzell I. Rh. fischen will, bedarf einer kantonalen Bewilligung.
+# II. Organisation der Fischereibehörden
 
-Patentpflicht
+###### Art. 2 \* Zuständigkeiten
 
-2
+<sup>1</sup> Die Standeskommission erlässt Ausführungsbestimmungen und allgemeine Anordnungen. Sie übt die Oberaufsicht über die Fischerei aus. Insbesondere ist sie zuständig für:
 
-Das Fischerpatent berechtigt die betreffende Person zur Ausübung der Fischerei in
-den dafür zugelassenen Gewässern. Das Patent ist nicht übertragbar.
-Art. 72
-Es werden folgende Fischereipatente erteilt:
-a) Saisonpatent;
-b) Wochenpatent;
-c) Tagespatent Bergseen (Seealpsee, Sämtisersee, Fälensee).
+- a) die Wahl des kantonalen Fischereiverwalters;
+- b) die Wahl der freiwilligen kantonalen Fischereiaufseher;
+- c) die Wahl der Fischereiprüfungskommission;
+- d) den Erlass von Bestimmungen über den Fischereifonds;
+- e) den Erlass eines Reglements über den Erwerb des kantonalen Fähigkeitsausweises;
+- f) den Abschluss interkantonaler Vereinbarungen über die Fischerei in den Grenzgewässern;
+- g) die Einführung des Pachtsystems für die Grenzgewässer;
+- h) den Erlass von zusätzlichen Bestimmungen und Schutzvorschriften über die Fischerei in dringenden Fällen;
+- i) die Bezeichnung von Schongewässern und Fliegenstrecken;
+- k) den Erlass der jährlichen Fischereivorschriften.
 
-Patentarten
+<sup>2</sup> Das Departement ist zuständig für:
 
-Art. 8
-Die Ausgabestellen für die Patente werden von der Standeskommission bestimmt.
+- a) den Erlass von Bestimmungen über die Fischereiaufsicht;
+- b) den administrativen Entzug der Fischereiberechtigung;
+- c) die Erteilung von Betriebsbewilligungen für Fischzuchtanlagen.
 
-Ausgabestellen
+<sup>3</sup> Die Fischereiverwaltung ist zuständig für:
 
-Art. 93
-1
+- a) den Vollzug der Vorschriften über die Fischerei, soweit weder das Bundesrecht noch das kantonale Recht ein anderes Organ als zuständig erklärt;
+- b) den Vollzug der kantonalen Fischereivorschriften sowie weiterer Verfügungen der Standeskommission und des Departementes;
+- c) die Instruktion, die Beaufsichtigung und die Weiterbildung der Fischereiaufsichtsorgane;
+- d) die Aufsicht über die kantonalen und die privaten Fischzuchtanlagen;
+- e) die Prüfung von Projekten für Bauten an und in Gewässern zuhanden des Departementes, ausgenommen Uferrodungen;
+- f) \* die Organisation der Besatzmassnahmen;
+- g) den Erlass von Bestimmungen über die Fangstatistik;
+- h) das Abfischen der Gewässer sowie für die Erteilung von Bewilligungen für den Laichfischfang und die Elektrofischerei;
+- i) die Abgrenzung zwischen der See- und Bachfischerei;
+- j) die Erteilung der Bewilligung von Sonderfängen;
+- k) die Erteilung der fischereirechtlichen Bewilligung für technische Eingriffe in Gewässer.
 
-Die Patente können nur auf den Namen einer bestimmten, natürlichen Person lauten und sind nicht übertragbar.
-2
+###### Art. 3 Fischereiaufsicht
 
-Personen im Sinne von Abs. 1 dieses Artikels müssen das 18. Altersjahr vollendet
-haben und im Besitz eines Fähigkeitsausweises eines Kantons oder des Schweizerischen Sportfischerbrevets oder eines gleichwertigen ausländischen Ausweises
-sein. Hievon ausgenommen sind Personen, die zwischen dem 1. Januar 2001 und
-dem 31. Dezember 2006 mindestens ein Patent erworben haben.
-1 Abgeändert durch GrRB vom 13. September 1999 (Inkrafttreten 1. Januar 2000).
-2 Abgeändert (lit. c) durch GrRB vom 25. Oktober 2004. Abgeändert durch GrRB vom 23. Oktober
-2006.
-3 Abgeändert (Abs. 5) durch GrRB vom 25. Oktober 2004. Abs. 2 abgeändert, Abs. 3 und 4 eingefügt
-und bisherige Abs. 3 - 5 werden Abs. 5 - 7 durch GrRB vom 23. Oktober 2006.
+<sup>1</sup> Zur Ausübung der Fischereiaufsicht sind verpflichtet:
 
-Persönliche Voraussetzungen
+- a) der kantonale Fischereiverwalter;
+- b) der Wildhüter;
+- c) die Polizeiorgane;
+- d) die freiwilligen kantonalen Fischereiaufseher.
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+###### Art. 4 Fischereikontrollen
 
-686
+<sup>1</sup> Jeder Fischer hat während der Ausübung der Fischerei das Patent sowie die Fangstatistik auf sich zu tragen und sich auf Verlangen den Fischereiaufsichtsorganen entsprechend auszuweisen.
 
-4
+<sup>2</sup> Jeder Fischer hat sich den Kontrollmassnahmen der Organe der Fischereiaufsicht zu unterziehen.
 
-3
+<sup>3</sup> Die Organe der Fischereiaufsicht haben sich auszuweisen. Sie sind berechtigt, Behälter, Taschen, Geräte, Motorfahrzeuge usw. der Fischer zu kontrollieren sowie widerrechtlich verwendete Fischereigerätschaften zu beschlagnahmen.
 
-Jugendliche sind zum Bezug eines Patentes berechtigt, wenn sie das 12. Altersjahr
-vollendet haben oder während des Bezugsjahres vollenden und den kantonalen
-Fähigkeitsausweis besitzen. Für den Bezug von Wochen- und Tagespatenten wird
-neben dem kantonalen Fähigkeitsausweis auch der Besitz des Schweizer Sportfischerbrevets anerkannt.
-4
+###### Art. 5 \* Anzeige
 
-Jugendlichen Patentinhabern ist das Fischen nur in Begleitung eines volljährigen
-Patentinhabers gestattet. Jugendliche Inhaber eines Saisonpatents dürfen ab dem
-vollendeten 15. Altersjahr das Fischen ohne Begleitung ausüben.
-5
+<sup>1</sup> Aufsichtsorgane und Inhaber von Fischereipatenten sind verpflichtet, Übertretungen der Fischereibestimmungen sofort bei der Fischereiverwaltung anzuzeigen.
 
-Saisonpatente werden nur an Kantonseinwohner abgegeben, die wenigstens drei
-Monate vor dessen Erwerb den Wohnsitz im Kanton Appenzell I.Rh. begründet haben.
-6
+# III. Fischereipatent
 
-Ausserkantonale Fischer werden nur im Rahmen der Patentlösungen von 1968
-zugelassen; wer das Saisonpatent im Jahre 1968 nicht löste, aber nachweisbar
-während fünf Jahren vorher gelöst hatte, wird zum Bezug des Saisonpatents zugelassen.
-7
+###### Art. 6 Patentpflicht
 
-An Ausländer werden Saisonpatente nur abgegeben, wenn diese zusätzlich zu den
-übrigen persönlichen Voraussetzungen die Niederlassungsbewilligung "C" besitzen.
-Art. 10
-Verweigerung
-und Entzug des
-Patentes
+<sup>1</sup> Wer in den Gewässern des Kantons Appenzell I. Rh. fischen will, bedarf einer kantonalen Bewilligung.
 
-Die Verweigerung und der Entzug der Patente liegt in der Kompetenz des Departementes und ist gegeben bzw. anzuordnen:
-a) wenn die Voraussetzungen der Patenterteilungen nicht erfüllt bzw. dahingefallen sind;
-b) bei fischereistrafrechtlichem Rückfall innerhalb von fünf Jahren oder bei gravierenden Übertretungen der Fischereivorschriften;
-c) wenn Pflichten, die durch diese Verordnung auferlegt sind, trotz Mahnung nicht
-erfüllt werden;
-d) wenn in einem anderen Kanton begangene Straftaten dort zum Entzug der Fischereiberechtigung geführt haben.
-Art. 111
+<sup>2</sup> Das Fischerpatent berechtigt die betreffende Person zur Ausübung der Fischerei in den dafür zugelassenen Gewässern. Das Patent ist nicht übertragbar.
 
-Fangstatistik
+###### Art. 7 \* Patentarten
 
-1
+<sup>1</sup> Es werden folgende Fischereipatente erteilt:
 
-Sämtliche Patentinhaber sind zur Führung einer Fangstatistik verpflichtet. Die erforderlichen Formulare werden zusammen mit dem Fischereipatent abgegeben.
-2
+- a) Saisonpatent;
+- b) Wochenpatent;
+- c) Tagespatent Bergseen (Seealpsee, Sämtisersee, Fählensee).
 
-Das Fischereipatent und die Fischfangstatistik sind innerhalb einer Woche nach
-Beendigung der Fischereiberechtigung der Fischereiverwaltung abzugeben oder
-dieser mit eingeschriebener Post zuzustellen.
-3
+###### Art. 8 Ausgabestellen
 
-Patentinhaber, die den Vorschriften dieses Artikels nicht nachkommen, werden für
-die Dauer von zwei Jahren von der Erteilung jedes Patentes ausgeschlossen.
-1 Geändert (Abs. 3) durch GrRB vom 13. September 1999 (Inkrafttreten: 1. Januar 2000). Abgeändert
-(Abs. 4) durch GrRB vom 25. Oktober 2004. Abs. 2 aufgehoben durch GrRB vom 23. Oktober 2006.
+<sup>1</sup> Die Ausgabestellen für die Patente werden von der Standeskommission bestimmt.
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
-5
+###### Art. 9 \* Persönliche Voraussetzungen
 
-686
+<sup>1</sup> Die Patente können nur auf den Namen einer bestimmten, natürlichen Person lauten und sind nicht übertragbar.
 
-IV. Fanggeräte und Fangmethoden
-Art. 121
-1
+<sup>2</sup> Personen im Sinne von Abs. 1 dieses Artikels müssen das 18. Altersjahr vollendet haben und im Besitz eines Fähigkeitsausweises eines Kantons oder des Schweizerischen Sportfischerbrevets oder eines gleichwertigen ausländischen Ausweises sein. Hievon ausgenommen sind Personen, die zwischen dem 1. Januar 2001 und dem 31. Dezember 2006 mindestens ein Patent erworben haben.
 
-Das Fischereipatent berechtigt den Inhaber, mit einer Angelrute zu fischen. Diese
-ist dauernd zu überwachen.
+<sup>3</sup> Jugendliche sind zum Bezug eines Patentes berechtigt, wenn sie das 12. Altersjahr vollendet haben oder während des Bezugsjahres vollenden und den kantonalen Fähigkeitsausweis besitzen. Für den Bezug von Wochen- und Tagespatenten wird neben dem kantonalen Fähigkeitsausweis auch der Besitz des Schweizer Sportfischerbrevets anerkannt.
 
-Fangarten
+<sup>4</sup> Jugendliche Patentinhaber dürfen nur in Begleitung eines Patentinhabers, welcher das 15. Altersjahr im Bezugsjahr vollendet oder älter ist, oder einer patentberechtigten volljährigen Person fischen, es sei denn, sie vollenden selber das 15. Altersjahr im Bezugsjahr oder sind älter. \*
 
-2
+<sup>5</sup> Saisonpatente werden nur an Kantonseinwohner abgegeben, die wenigstens drei Monate vor dessen Erwerb den Wohnsitz im Kanton Appenzell I.Rh. begründet haben.
 
-Personen, welche nicht über ein eigenes Patent verfügen, dürfen unter Aufsicht
-eines volljährigen Patentinhabers mit dessen Angelrute den Fischfang ausüben.
-3
+<sup>6</sup> Ausserkantonale Fischer werden nur im Rahmen der Patentlösungen von 1968 zugelassen; wer das Saisonpatent im Jahre 1968 nicht löste, aber nachweisbar während fünf Jahren vorher gelöst hatte, wird zum Bezug des Saisonpatents zugelassen.
 
-Das Fischen von Booten oder Flossen aus ist verboten.
+<sup>7</sup> An Ausländer werden Saisonpatente nur abgegeben, wenn diese zusätzlich zu den übrigen persönlichen Voraussetzungen die Niederlassungsbewilligung «C» besitzen.
 
-4
+###### Art. 10 Verweigerung und Entzug des Patentes
 
-Das Fischen in den Bergseen ist nur vom Ufer aus gestattet.
-Art. 132
+<sup>1</sup> Die Verweigerung und der Entzug der Patente liegt in der Kompetenz des Departementes und ist gegeben bzw. anzuordnen:
 
-1
+- a) wenn die Voraussetzungen der Patenterteilungen nicht erfüllt bzw. dahingefallen sind;
+- b) bei fischereistrafrechtlichem Rückfall innerhalb von fünf Jahren oder bei gravierenden Übertretungen der Fischereivorschriften;
+- c) wenn Pflichten, die durch diese Verordnung auferlegt sind, trotz Mahnung nicht erfüllt werden;
+- d) wenn in einem anderen Kanton begangene Straftaten dort zum Entzug der Fischereiberechtigung geführt haben.
 
-Das Fischen ist zwischen 5.30 Uhr und 22.00 Uhr gestattet.
+###### Art. 11 \* Fangstatistik
 
-Fangzeiten
+<sup>1</sup> Sämtliche Patentinhaber sind zur Führung einer Fangstatistik verpflichtet. Die erforderlichen Formulare werden zusammen mit dem Fischereipatent abgegeben.
 
-2
+<sup>2</sup> Das Fischereipatent und die Fischfangstatistik sind innerhalb einer Woche nach Beendigung der Fischereiberechtigung der Fischereiverwaltung abzugeben oder dieser mit eingeschriebener Post zuzustellen.
 
-Die Fischereisaison beginnt frühestens am 1. April und endet spätestens am
-30. September. Die genauen Daten werden in den jährlichen Fischereivorschriften
-festgelegt.
-3
+<sup>3</sup> Patentinhaber, die den Vorschriften dieses Artikels nicht nachkommen, werden für die Dauer von zwei Jahren von der Erteilung jedes Patentes ausgeschlossen.
 
-Für die Wochen- und Tagespatente beginnt die Fischereisaison frühestens am
-1. Mai und endet spätestens am 15. September.
-Art. 143
-1
+# IV. Fanggeräte und Fangmethoden
 
-Die Netzfischerei ist verboten.
+###### Art. 12 Fangarten
 
-2
+<sup>1</sup> Das Fischereipatent berechtigt den Inhaber, mit einer Angelrute zu fischen. Diese ist dauernd zu überwachen.
 
-In den Fliessgewässern und in den Bergseen ist das Verwenden und Mitführen von
-lebenden Köderfischen verboten; tote oder künstliche Köder sind nur im Rahmen
-der Bundesvorschriften erlaubt. Mit Ausnahme der künstlichen Fliege ist das Fischen mit Widerhaken verboten. Ganz angedrückte Widerhaken sind den widerhakenlosen Angeln gleichgestellt.
-3
+<sup>2</sup> Personen, welche nicht über ein eigenes Patent verfügen, dürfen unter Aufsicht eines volljährigen Patentinhabers mit dessen Angelrute den Fischfang ausüben. \*
 
-In den Fliessgewässern sind nur einfache Angeln oder höchstens zwei künstliche
-Fliegen erlaubt.
-4
+<sup>3</sup> Das Fischen von Booten oder Flossen aus ist verboten.
 
-In den Fliegenstrecken darf mit höchstens zwei künstlichen Fliegen gefischt werden. Andere Köder sind in diesen Strecken verboten.
-5
+<sup>4</sup> Das Fischen in den Bergseen ist nur vom Ufer aus gestattet. \*
 
-In den Bergseen darf mit höchstens einer Drillingsangel oder einer einfachen Angel
-gefischt werden.
-6
+###### Art. 13 Fangzeiten
 
-Die Zuflüsse in die Bergseen sowie der Abfluss des Seealpsees vom Überlauf beim
-Berggasthaus Seealpsee bis zum Wasserfall oberhalb des Chobels gelten als
-Fliessgewässer.
-1 Abgeändert (Abs. 4) durch GrRB vom 25. Oktober 2004. Abs. 2 abgeändert durch GrRB vom 23.
-Oktober 2006.
-2 Abgeändert (Abs. 2) durch GrRB vom 25. Juni 2001 (Inkrafttreten: 1. Januar 2002).
-3 Abgeändert (Abs. 2 und 3) durch GrRB vom 25. Juni 2001 (Inkrafttreten: 1. Januar 2002).
+<sup>1</sup> Das Fischen ist zwischen 5.30 Uhr und 22.00 Uhr gestattet.
 
-Fanggeräte,
-Köder
+<sup>2</sup> Die Fischereisaison beginnt frühestens am 1. April und endet spätestens am 30. September. Die genauen Daten werden in den jährlichen Fischereivorschriften festgelegt. \*
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+<sup>3</sup> Für die Wochen- und Tagespatente beginnt die Fischereisaison frühestens am 1. Mai und endet spätestens am 15. September.
 
-686
+###### Art. 14 Fanggeräte, Köder
 
-6
+<sup>1</sup> Die Netzfischerei ist verboten.
 
-V. Schutzvorschriften
-Art. 15
-Elritzen
+<sup>2</sup> In den Fliessgewässern und den Bergseen ist das Verwenden und Mitführen von lebenden Köderfischen, unter Vorbehalt von Art. 15, verboten. Tote oder künstliche Köder sind nur im Rahmen der Bundesvorschriften erlaubt. Das Fischen mit Widerhaken ist verboten. \*
 
-1
+<sup>3</sup> In den Fliessgewässern sind nur einfache Angeln oder höchstens zwei künstliche Fliegen erlaubt. \*
 
-Elritzen dürfen für das Fischen im betreffenden Bergsee mittels Flasche, Reusen
-oder Feumer gefangen werden. Nicht benutzte Elritzen sind wieder in den betreffenden Bergsee zurückzuversetzen.
-2
+<sup>4</sup> In den Fliegenstrecken darf mit höchstens zwei künstlichen Fliegen gefischt werden. Andere Köder sind in diesen Strecken verboten.
 
-Das Mitnehmen von lebenden oder toten Elritzen ist verboten.
-Art. 16
+<sup>5</sup> In den Bergseen darf mit höchstens einer Drillingsangel, einer einfachen Angel oder zwei künstlichen Fliegen gefischt werden. \*
 
-Groppen /
-Krebse
+<sup>6</sup> Die Zuflüsse in die Bergseen sowie der Abfluss des Seealpsees vom Überlauf beim Berggasthaus Seealpsee bis zum Wasserfall oberhalb des Chobels gelten als Fliessgewässer.
 
-Groppen und Krebse dürfen weder gefangen noch als Köder verwendet werden.
-Art. 17
+# V. Schutzvorschriften
 
-Beeinträchtigung
-des Uferbegehungsrechts
+###### Art. 15 Elritzen
 
-Wer an den Ufern von Fischereigewässern Vorkehren trifft, die das Uferbegehungsrecht beeinträchtigen, bedarf einer Bewilligung des Departementes, soweit nicht das
-Baubewilligungsverfahren durchzuführen ist.
-Art. 18
+<sup>1</sup> Elritzen dürfen für das Fischen im betreffenden Bergsee mittels Flasche, Reusen oder Feumer gefangen werden. Nicht benutzte Elritzen sind wieder in den betreffenden Bergsee zurückzuversetzen.
 
-Wasserbauten
+<sup>2</sup> Das Mitbringen und Mitnehmen von Elritzen ist verboten. Lebende Elritzen dürfen in geeigneten Behältnissen mitgeführt werden, wenn sie unmittelbar danach am gleichen See als tote Köder verwendet werden. \*
 
-Während der Schonzeit sind technische Eingriffe in Gewässern untersagt. In ausserordentlichen und begründeten Fällen kann die Fischereiverwaltung eine Ausnahmebewilligung erteilen.
-Art. 19
+###### Art. 16 Groppen / Krebse
 
-Mindestmasse
+<sup>1</sup> Groppen und Krebse dürfen weder gefangen noch als Köder verwendet werden.
 
-1
+###### Art. 17 Beeinträchtigung des Uferbegehungsrechts
 
-Die Fische müssen, gemessen von der Kopfspitze bis zu den Spitzen der natürlich
-ausgebreiteten Schwanzflosse, eine gewisse Länge aufweisen. Die entsprechenden
-Längen werden in den jährlichen Fischereivorschriften festgelegt.
-2
+<sup>1</sup> Wer an den Ufern von Fischereigewässern Vorkehren trifft, die das Uferbegehungsrecht beeinträchtigen, bedarf einer Bewilligung des Departementes, soweit nicht das Baubewilligungsverfahren durchzuführen ist.
 
-Es sind geeignete Messvorrichtungen mitzuführen.
-Art. 20
+###### Art. 18 Wasserbauten
 
-Sorgfaltspflicht
+<sup>1</sup> Während der Schonzeit sind technische Eingriffe in Gewässern untersagt. In aus-serordentlichen und begründeten Fällen kann die Fischereiverwaltung eine Ausnahmebewilligung erteilen.
 
-Fische, die das festgesetzte Fangmindestmass im Sinne von Art. 19 Abs. 1 dieser
-Verordnung nicht erreichen, sind sofort und mit aller Sorgfalt wieder ins Gewässer
-zurückzuversetzen.
-Art. 21
+###### Art. 19 Mindestmasse
 
-Angelplatz
+<sup>1</sup> Die Fische müssen, gemessen von der Kopfspitze bis zu den Spitzen der natürlich ausgebreiteten Schwanzflosse, eine gewisse Länge aufweisen. Die entsprechenden Längen werden in den jährlichen Fischereivorschriften festgelegt.
 
-Der Angelplatz ist so zu wählen, dass Fische im Sinne von Art. 20 dieser Verordnung unter Einhaltung der dort stipulierten Sorgfaltspflicht wieder ins Wasser zurückversetzt werden können.
+<sup>2</sup> Es sind geeignete Messvorrichtungen mitzuführen.
 
-Schonzeiten
+###### Art. 20 Sorgfaltspflicht
 
-1
+<sup>1</sup> Fische, die das festgesetzte Fangmindestmass im Sinne von Art. 19 Abs. 1 dieser Verordnung nicht erreichen, sind sofort und mit aller Sorgfalt wieder ins Gewässer zurückzuversetzen.
 
-Art. 22
-Die Zeit vom 1. November bis 1. März gilt in allen Gewässern des Kantons als
-Schonzeit.
+###### Art. 21 Angelplatz
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
-7
+<sup>1</sup> Der Angelplatz ist so zu wählen, dass Fische im Sinne von Art. 20 dieser Verordnung unter Einhaltung der dort stipulierten Sorgfaltspflicht wieder ins Wasser zurückversetzt werden können.
 
-686
+###### Art. 22 Schonzeiten
 
-2
+<sup>1</sup> Die Zeit vom 1. November bis 1. März gilt in allen Gewässern des Kantons als Schonzeit.
 
-An den Fliessgewässern gilt jeweils der Mittwoch als kantonaler Schontag.
+<sup>2</sup> Öffentliche Ruhetage im Sinne von Art. 2 des Gesetzes über die öffentlichen Ruhetage sowie der Bundesfeiertag sind Schontage. \*
 
-3
+<sup>3</sup> Die Standeskommission kann, sofern dies fischereibiologisch oder für die nachhaltige Nutzung der Fischbestände erforderlich ist, für bestimmte Zeiten und bestimmte Gewässer zusätzliche Schontage festlegen. \*
 
-Öffentliche Ruhetage im Sinne von Art. 2 des Gesetzes über die öffentlichen Ruhetage sowie der Bundesfeiertag sind Schontage.
-4
+<sup>4</sup> … \*
 
-Der Mittwoch fällt als kantonaler Schontag jeweils in denjenigen Wochen aus, in
-denen ein Feiertag auf einen Werktag fällt.
-Art. 231
-In den Schongewässern ist der Fischfang verboten.
+###### Art. 23 \* Schongewässer
 
-Schongewässer
+<sup>1</sup> In den Schongewässern ist der Fischfang verboten.
 
-Art. 23a2
-1
+###### Art. 23a \* Fischzuchtanlagen
 
-Errichtung und Betrieb von Fischzuchtanlagen sind bewilligungspflichtig. Die Bewilligung ist zu befristen und kann mit Auflagen versehen werden.
+<sup>1</sup> Errichtung und Betrieb von Fischzuchtanlagen sind bewilligungspflichtig. Die Bewilligung ist zu befristen und kann mit Auflagen versehen werden.
 
-Fischzuchtanlagen
+<sup>2</sup> Die Anlagen können jederzeit kontrolliert werden.
 
-2
+# VI. Spezielle Gewässer
 
-Die Anlagen können jederzeit kontrolliert werden.
-2
+###### Art. 24 \* Fliegenstrecken
 
-Die Anlagen können jederzeit kontrolliert werden.VI. Spezielle Gewässer
+<sup>1</sup> In den ausgeschiedenen Fliegenstrecken darf nur mit der Fliege gefischt werden.
 
-Art. 243
-In den ausgeschiedenen Fliegenstrecken darf nur mit der Fliege gefischt werden.
+# VII. Gebühren
 
-Fliegenstrecken
+###### Art. 25 \* Patentgebühren
 
-VII. Gebühren
-Art. 254
-Die jährlichen Patentgebühren werden von der Standeskommission festgelegt und
-liegen im Rahmen von:
-a)
-b)
-c)
-d)
+<sup>1</sup> Die jährlichen Patentgebühren werden von der Standeskommission festgelegt und liegen im Rahmen von:
 
-Patentgebühren
+- a) Fr. 100.-- bis Fr. 400.--: für das Saisonpatent für Einheimische;
+- b) Fr. 500.-- bis Fr. 700.--: für das Saisonpatent für Ausserkantonale im Sinne von Art. 9 Abs. 6 dieser Verordnung;
+- c) Fr. 20.-- bis Fr. 150.--: für das Wochenpatent;
+- d) Fr. 10.-- bis Fr. 40.--: für das Tagespatent Bergseen.
 
-Fr. 100.— bis Fr. 400.— für das Saisonpatent für Einheimische;
-Fr. 500.— bis Fr. 700.— für das Saisonpatent für Ausserkantonale im Sinne
-von Art. 9 Abs. 6 dieser Verordnung;
-Fr. 20.— bis Fr. 150.— für das Wochenpatent;
-Fr. 10.— bis Fr. 40.—
-für das Tagespatent Bergseen.
-Art. 26
+###### Art. 26 Zuschläge
 
-Nebst der Patenttaxe wird zusätzlich eine Kanzleigebühr erhoben.
-1 Abgeändert durch GrRB vom 25. Oktober 2004. Neue Fassung durch GrRB vom 23. Oktober 2006.
-2 Eingefügt durch GrRB vom 23. Oktober 2006.
-3 Abgeändert (lit. b) durch GrRB vom 25. Oktober 2004. Neue Fassung durch GrRB vom 23. Oktober
-2006.
-4 Abgeändert durch GrRB vom 23. Oktober 2006.
+<sup>1</sup> Nebst der Patenttaxe wird zusätzlich eine Kanzleigebühr erhoben.
 
-Zuschläge
+###### Art. 27 Fischereifonds
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+<sup>1</sup> Die Hälfte des Erlöses der Fischereipatente sowie allfällige weitere Einnahmen wie zum Beispiel Schadenersatz bei Fischereischäden fallen in einen Spezialfonds mit der Bezeichnung Fischereifonds. \*
 
-686
+<sup>2</sup> Die Aufwendungen der zuständigen Fischereiorgane zu Gunsten Dritter sind nach dem Verursacherprinzip weiterzuverrechnen. Diese Einnahmen fallen in den Fischereifonds.
 
-8
+<sup>3</sup> Der Fischereifonds dient ausschliesslich der Fischerei. Das Departement bestimmt über die Verwendung der diesbezüglichen Mittel.
 
-Art. 271
-Fischereifonds
+# VIII. Förderung der Fischerei
 
-1
+###### Art. 28 Hege und Pflege
 
-Die Hälfte des Erlöses der Fischereipatente sowie allfällige weitere Einnahmen wie
-zum Beispiel Schadenersatz bei Fischereischäden fallen in einen Spezialfonds mit
-der Bezeichnung Fischereifonds.
-2
+<sup>1</sup> Eine nachhaltige Nutzung der Fischbestände ist durch geeignete Vorkehren zur Förderung der natürlichen Verjüngung der Bestände zu gewährleisten. Reichen die Vorkehren nicht aus, können Besatzmassnahmen getroffen werden. \*
 
-Die Aufwendungen der zuständigen Fischereiorgane zu Gunsten Dritter sind nach
-dem Verursacherprinzip weiterzuverrechnen. Diese Einnahmen fallen in den Fischereifonds.
-3
+<sup>2</sup> Die Hege und Pflege des Fischbestandes sowie die Förderung der Fischzucht in Gewässern gemäss Art. 1 Abs. 1 des Bundesgesetzes über die Fischerei ist Sache des Kantons.
 
-Der Fischereifonds dient ausschliesslich der Fischerei. Das Departement bestimmt
-über die Verwendung der diesbezüglichen Mittel.
-VIII. Förderung der Fischerei
-Art. 28
-Hege und Pflege
+<sup>3</sup> Wenn durch öffentliche Massnahmen ein Fischgewässer beeinträchtigt wird, ist ein Ausgleichsbeitrag in sinngemässer Anwendung von Art. 15 des Bundesgesetzes über die Fischerei vom betreffenden Gemeinwesen in den kantonalen Fischereifonds einzuzahlen.
 
-1
+<sup>4</sup> Private Zuchtanstalten sowie gemeinnützige Bestrebungen zur Hebung des Fischbestandes in öffentlichen Gewässern können vom Staat unterstützt werden.
 
-Eine nachhaltige Nutzung der Fisch- und Krebsbestände ist durch Besatzmassnahmen und andere geeignete Vorkehren zu gewährleisten.
-2
+###### Art. 29 Fischbesatz
 
-Die Hege und Pflege des Fischbestandes sowie die Förderung der Fischzucht in
-Gewässern gemäss Art. 1 Abs. 1 des Bundesgesetzes über die Fischerei ist Sache
-des Kantons.
-3
+<sup>1</sup> Der Fischbesatz in die öffentlichen Gewässer im Sinne von Art. 1 Abs. 1 lit. a des Bundesgesetzes über die Fischerei obliegt der kantonalen Fischereiverwaltung. Sie ist befugt, geeignetes Hilfspersonal beizuziehen.
 
-Wenn durch öffentliche Massnahmen ein Fischgewässer beeinträchtigt wird, ist ein
-Ausgleichsbeitrag in sinngemässer Anwendung von Art. 15 des Bundesgesetzes
-über die Fischerei vom betreffenden Gemeinwesen in den kantonalen Fischereifonds einzuzahlen.
-4
+<sup>2</sup> Besatzmaterial darf nur mit Bewilligung der kantonalen Fischereiverwaltung in öffentliche Gewässer eingesetzt werden. Es dürfen nur gesunde Fische eingesetzt werden. In Fliessgewässer dürfen nur einheimische und genetisch dem Lebensraum angepasste Bachforellen eingesetzt werden. \*
 
-Private Zuchtanstalten sowie gemeinnützige Bestrebungen zur Hebung des Fischbestandes in öffentlichen Gewässern können vom Staat unterstützt werden.
-Art. 292
-Fischbesatz
+<sup>3</sup> Die kantonale Fischereiverwaltung kann Bestimmungen über die fischereiliche Bewirtschaftung von öffentlichen Gewässern erlassen.
 
-1
+# IX. Haftpflicht
 
-Der Fischbesatz in die öffentlichen Gewässer im Sinne von Art. 1 Abs. 1 lit. a des
-Bundesgesetzes über die Fischerei obliegt der kantonalen Fischereiverwaltung. Sie
-ist befugt, geeignetes Hilfspersonal beizuziehen.
-2
+###### Art. 30 Schäden an Beständen
 
-Jegliches Besatzmaterial darf nur mit Bewilligung der kantonalen Fischereiverwaltung in öffentliche Gewässer eingesetzt werden. Es dürfen nur gesunde Fische eingesetzt werden.
-3
+<sup>1</sup> Die Haftung für Schäden an Fischen, Krebsen und Fischnährtieren infolge Gewässerverschmutzung richtet sich nach Art. 15 des Bundesgesetzes über die Fischerei.
 
-Die kantonale Fischereiverwaltung kann Bestimmungen über die fischereiliche Bewirtschaftung von öffentlichen Gewässern erlassen.
+<sup>2</sup> Wer in anderer Weise, sei es mit Absicht, sei es aus Fahrlässigkeit, widerrechtlich der Fischerei Schaden verursacht, ist gemäss Art. 15 des Bundesgesetzes über die Fischerei zum Ersatz verpflichtet.
 
-1 Abgeändert (Abs. 1) durch GrRB vom 25. Oktober 2004.
-2 Abs. 2 abgeändert durch GrRB vom 23. Oktober 2006.
+###### Art. 31 Gefährdung von Beständen
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
-9
+<sup>1</sup> Wer den Bestand an Fischen, Krebsen und Fischnährtieren gefährdet, hat gemäss Art. 15 des Bundesgesetzes über die Fischerei die durch die getroffenen Massnahmen verursachten Kosten zu tragen.
 
-686
+# X. Beschwerde- und Rekursrecht
 
-IX. Haftpflicht
-Art. 30
-1
+###### Art. 32 \* …
 
-Die Haftung für Schäden an Fischen, Krebsen und Fischnährtieren infolge Gewässerverschmutzung richtet sich nach Art. 15 des Bundesgesetzes über die Fischerei.
+# XI. Ausführungs- und Schlussbestimmungen
 
-Schäden an Beständen
+###### Art. 33 Ausführungsbestimmungen
 
-2
+<sup>1</sup> Die Standeskommission sowie das Departement erlassen die zu dieser Verordnung notwendigen Ausführungsbestimmungen.
 
-Wer in anderer Weise, sei es mit Absicht, sei es aus Fahrlässigkeit, widerrechtlich
-der Fischerei Schaden verursacht, ist gemäss Art. 15 des Bundesgesetzes über die
-Fischerei zum Ersatz verpflichtet.
-Art. 31
-Wer den Bestand an Fischen, Krebsen und Fischnährtieren gefährdet, hat gemäss
-Art. 15 des Bundesgesetzes über die Fischerei die durch die getroffenen Massnahmen verursachten Kosten zu tragen.
+###### Art. 34 \* Inkrafttreten und Aufhebung bisherigen Rechts
 
-Gefährdung von
-Beständen
+<sup>1</sup> Diese Verordnung tritt nach Annahme durch den Grossen Rat auf den 1. Januar 1997 unter Vorbehalt der Genehmigung durch den Bund in Kraft.
 
-X. Beschwerde- und Rekursrecht
-Art. 321
+<sup>2</sup> Auf den gleichen Zeitpunkt wird das Fischereigesetz vom 28. April 1996 (FischG) in Kraft gesetzt.
 
-XI. Ausführungs- und Schlussbestimmungen
-Art. 33
-Die Standeskommission sowie das Departement erlassen die zu dieser Verordnung
-notwendigen Ausführungsbestimmungen.
+cGS -
 
-Ausführungsbestimmungen
+# Änderungstabelle – Nach Beschluss
 
-Art. 342
-1
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 28.10.1996 | 01.01.1997 | Erlass | Erstfassung | - |
+| 13.09.1999 | 01.01.2000 | Art. 1 Abs. 3 | geändert | - |
+| 13.09.1999 | 01.01.2000 | Art. 5 | geändert | - |
+| 13.09.1999 | 01.01.2000 | Art. 11 | geändert | - |
+| 25.06.2001 | 01.01.2002 | Art. 13 Abs. 2 | geändert | - |
+| 25.06.2001 | 01.01.2002 | Art. 14 Abs. 2 | geändert | - |
+| 25.06.2001 | 01.01.2002 | Art. 14 Abs. 3 | geändert | - |
+| 25.10.2004 | 25.10.2004 | Erlasstitel | geändert | - |
+| 25.10.2004 | 25.10.2004 | Ingress | geändert | - |
+| 25.10.2004 | 25.10.2004 | Art. 2 | geändert | - |
+| 25.10.2004 | 25.10.2004 | Art. 7 | geändert | - |
+| 25.10.2004 | 25.10.2004 | Art. 9 | geändert | - |
+| 25.10.2004 | 25.10.2004 | Art. 11 | geändert | - |
+| 25.10.2004 | 25.10.2004 | Art. 12 Abs. 4 | geändert | - |
+| 25.10.2004 | 25.10.2004 | Art. 23 | geändert | - |
+| 25.10.2004 | 25.10.2004 | Art. 24 | geändert | - |
+| 25.10.2004 | 25.10.2004 | Art. 27 Abs. 1 | geändert | - |
+| 25.10.2004 | 25.10.2004 | Art. 32 | aufgehoben | - |
+| 25.10.2004 | 25.10.2004 | Art. 34 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 2 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 7 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 9 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 11 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 12 Abs. 2 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 23 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 23a | eingefügt | - |
+| 23.10.2006 | 23.10.2006 | Art. 24 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 25 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 29 Abs. 2 | geändert | - |
+| 03.02.2014 | 01.03.2014 | Art. 2 Abs. 3, f) | geändert | - |
+| 03.02.2014 | 01.03.2014 | Art. 9 Abs. 4 | geändert | - |
+| 03.02.2014 | 01.03.2014 | Art. 14 Abs. 2 | geändert | - |
+| 03.02.2014 | 01.03.2014 | Art. 14 Abs. 5 | geändert | - |
+| 03.02.2014 | 01.03.2014 | Art. 15 Abs. 2 | geändert | - |
+| 03.02.2014 | 01.03.2014 | Art. 22 Abs. 2 | geändert | - |
+| 03.02.2014 | 01.03.2014 | Art. 22 Abs. 3 | geändert | - |
+| 03.02.2014 | 01.03.2014 | Art. 22 Abs. 4 | aufgehoben | - |
+| 03.02.2014 | 01.03.2014 | Art. 28 Abs. 1 | geändert | - |
+| 03.02.2014 | 01.03.2014 | Art. 29 Abs. 2 | geändert | - |
 
-Diese Verordnung tritt nach Annahme durch den Grossen Rat auf den 1. Januar
-1997 unter Vorbehalt der Genehmigung durch den Bund in Kraft.
-2
+# Änderungstabelle – Nach Artikel
 
-Auf den gleichen Zeitpunkt wird das Fischereigesetz vom 28. April 1996 (FischG) in
-Kraft gesetzt.
-
-1 Aufgehoben durch GrRB vom 25. Oktober 2004.
-2 Abgeändert durch GrRB vom 25. Oktober 2004.
-
-Inkrafttreten und
-Aufhebung bisherigen Rechts
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 28.10.1996 | 01.01.1997 | Erstfassung | - |
+| Erlasstitel | 25.10.2004 | 25.10.2004 | geändert | - |
+| Ingress | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 1 Abs. 3 | 13.09.1999 | 01.01.2000 | geändert | - |
+| Art. 2 | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 2 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 2 Abs. 3, f) | 03.02.2014 | 01.03.2014 | geändert | - |
+| Art. 5 | 13.09.1999 | 01.01.2000 | geändert | - |
+| Art. 7 | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 7 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 9 | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 9 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 9 Abs. 4 | 03.02.2014 | 01.03.2014 | geändert | - |
+| Art. 11 | 13.09.1999 | 01.01.2000 | geändert | - |
+| Art. 11 | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 11 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 12 Abs. 2 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 12 Abs. 4 | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 13 Abs. 2 | 25.06.2001 | 01.01.2002 | geändert | - |
+| Art. 14 Abs. 2 | 25.06.2001 | 01.01.2002 | geändert | - |
+| Art. 14 Abs. 2 | 03.02.2014 | 01.03.2014 | geändert | - |
+| Art. 14 Abs. 3 | 25.06.2001 | 01.01.2002 | geändert | - |
+| Art. 14 Abs. 5 | 03.02.2014 | 01.03.2014 | geändert | - |
+| Art. 15 Abs. 2 | 03.02.2014 | 01.03.2014 | geändert | - |
+| Art. 22 Abs. 2 | 03.02.2014 | 01.03.2014 | geändert | - |
+| Art. 22 Abs. 3 | 03.02.2014 | 01.03.2014 | geändert | - |
+| Art. 22 Abs. 4 | 03.02.2014 | 01.03.2014 | aufgehoben | - |
+| Art. 23 | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 23 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 23a | 23.10.2006 | 23.10.2006 | eingefügt | - |
+| Art. 24 | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 24 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 25 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 27 Abs. 1 | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 28 Abs. 1 | 03.02.2014 | 01.03.2014 | geändert | - |
+| Art. 29 Abs. 2 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 29 Abs. 2 | 03.02.2014 | 01.03.2014 | geändert | - |
+| Art. 32 | 25.10.2004 | 25.10.2004 | aufgehoben | - |
+| Art. 34 | 25.10.2004 | 25.10.2004 | geändert | - |
