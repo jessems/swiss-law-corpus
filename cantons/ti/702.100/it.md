@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "702.100"
 title: "Legge sul raggruppamento e la permuta dei terreni"
 lang: "it"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/122781/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/122783/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22119"
 format: "pdf"
 ---
@@ -83,8 +83,6 @@ Art. introdotto dalla L 21.2.1989; in vigore dal 1.6.1991 - BU 1991, 189.
 Lett. abrogata dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 530.
 2
 
-1
-
 6
 
 Art. 2d
@@ -151,14 +149,13 @@ Capitolo II
 Raggruppamento a carattere generale
 Art. 8
 Art. 9
+6
 
 22
 
 ...
 23
 ...
-
-6
 
 Art. introdotto dalla L 21.2.1989; in vigore dal 1.6.1991 - BU 1991, 189.
 Frase modificata dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 530.
@@ -196,8 +193,6 @@ Titolo modificato dalla L 21.2.1989; in vigore dal 1.6.1991 - BU 1991, 189.
 22
 Art. abrogato dalla L 21.2.1989; in vigore dal 1.6.1991 - BU 1991, 189.
 7
-
-2
 
 Art. 10
 
@@ -293,8 +288,6 @@ Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 530; prece
 Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 530.
 24
 
-3
-
 essere espropriati in sede di nuovo riparto. La destinazione delle superfici espropriate sarà
 31
 determinata dall’interesse pubblico prevalente.
@@ -386,8 +379,6 @@ Cpv. modificato dalla L 21.2.1989; in vigore dal 1.6.1991 - BU 1991, 189.
 Cpv. abrogato dalla L 21.2.1989; in vigore dal 1.6.1991 - BU 1991, 189.
 32
 
-4
-
 progetto è quindi sottoposto all’autorità federale per lo stanziamento dei sussidi della
 Confederazione.
 2Il
@@ -476,8 +467,6 @@ Cpv. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 530.
 51
 Cpv. abrogati dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 530.
 43
-
-5
 
 1La decisione dei ricorsi è affidata alla Commissione di ricorso prevista dall’art. 107
 Art. 34
@@ -573,8 +562,6 @@ Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 35; preced
 2006, 530.
 53
 
-6
-
 e) prescrizione
 1Il credito per i contributi ed i conguagli si prescrive in dieci anni; il termine decorre dal
 Art. 44
@@ -639,10 +626,9 @@ Sussidiamento
 1Per le opere di ricomposizione particellare il sussidio cantonale è del 40% al massimo
 Art. 52
 ed è fissato tenendo conto della forza finanziaria del Comune.
-2Competenti per l’assegnazione dei sussidi sono:
-fino a un importo di fr. 200 000.- il Consiglio di Stato;
-per importi superiori ai fr. 200 000.- il Gran Consiglio.
+2…71
 Capitolo IV
+Raggruppamento volontario
 62
 
 Cpv. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 473.
@@ -661,12 +647,11 @@ Nota marginale modificata dalla L 21.2.1989; in vigore dal 1.6.1991 - BU 1991, 1
 Art. modificato dalla L 21.2.1989; in vigore dal 1.6.1991 - BU 1991, 189.
 70
 Art. modificato dalla L 21.2.1989; in vigore dal 1.6.1991 - BU 1991, 189.
+71
+Cpv. abrogato dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 16.
 63
 
-7
-
-Raggruppamento volontario
-71
+72
 
 Art. 53-55 …
 
@@ -688,7 +673,7 @@ pubblico aventi proprietà o interessi fuori del comprensorio quando dalle opere
 derivi loro un vantaggio particolare.
 Art. 58
 
-72
+73
 
 …
 
@@ -701,11 +686,11 @@ b. nomina dei revisori dei conti;
 c. approvazione del regolamento consortile e delle sue modificazioni, riservata l’approvazione del
 Consiglio di Stato;
 d. esame ed approvazione della gestione annuale e dei conti del consorzio;
-73
+74
 e) ratifica di eventuali accordi sull’espropriazione collettiva secondo l’art. 22 cpv. 2 e 3;
 f.
 decisione sull’eventuale scioglimento del Consorzio, riservata la norma dell’art. 72;
-74
+75
 g. decisione sull’alienazione di particelle assegnate al Consorzio.
 b) diritto di voto
 1Ogni consorziato ha diritto a un numero di voti in ragione della sua interessenza.
@@ -725,7 +710,7 @@ maggioranza relativa.
 Non possono essere prese deliberazioni su proposte non contenute nell’avviso di convocazione.
 Art. 62
 
-75
+76
 
 …
 
@@ -736,20 +721,19 @@ Art. 63
 delibera delle opere.
 2Essa può prendere deliberazioni sopra tutte le materie che non sono rimesse o riservate
 all’assemblea consortile o ad altro organo.
-71
+
+72
 
 Art. abrogati dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 530; precedente modifica: BU
 1991, 189.
-72
-Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 530.
 73
-Lett. modificata dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 530.
-74
-Lett. introdotta dalla L 21.2.1989; in vigore dal 1.6.1991 - BU 1991, 189.
-75
 Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 530.
-
-8
+74
+Lett. modificata dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 530.
+75
+Lett. introdotta dalla L 21.2.1989; in vigore dal 1.6.1991 - BU 1991, 189.
+76
+Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 530.
 
 3Ogni anno sottopone all’approvazione dell’assemblea la gestione annuale ed i conti e presenta il
 
@@ -797,16 +781,16 @@ I Consorzi che hanno un comprensorio molto vasto possono essere divisi in sezion
 amministrative dal Consiglio di Stato secondo le norme del decreto legislativo 2 giugno 1921 in
 aggiunta ed a complemento della legge sui Consorzi del 21 luglio 1913.
 Ricorsi contro le decisioni degli organi consortili
-76
+77
 1Le decisioni della delegazione consortile e dell’assemblea possono essere impugnate
 Art. 70
 con ricorso al Consiglio di Stato:
-a) entro quindici giorni dal giorno dell’assemblea;
-b) entro quindici giorni da quando è nota la decisione della delegazione. Tale diritto decade in
-tutti i casi con l’approvazione della gestione annuale da parte dell’assemblea.
+a) entro trenta giorni dal giorno dell’assemblea;
+b) entro trenta giorni da quando è nota la decisione della delegazione. Tale diritto decade in tutti i
+casi con l’approvazione della gestione annuale da parte dell’assemblea.
 2Contro le decisioni del Consiglio di Stato che non siano demandate dalla presente legge ad altra
-istanza è dato ricorso al Tribunale cantonale amministrativo nel termine di quindici giorni, in
-applicazione per analogia delle norme della legge organica comunale.
+istanza è dato ricorso al Tribunale cantonale amministrativo, in applicazione per analogia delle
+norme della legge organica comunale del 10 marzo 1987.
 Intervento del Consiglio di Stato
 1Se l’Assemblea non si costituisce o non provvede ai propri incombenti, il Consiglio di
 Art. 71
@@ -816,17 +800,16 @@ Consorzio.
 multe e prendere in sua vece le necessarie deliberazioni; in casi gravi può anche procedere alla
 destituzione, nominando uno o più gerenti del Consorzio, fino all’elezione della nuova delegazione.
 Scioglimento del Consorzio
+77
+
+Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 477; precedente modifica: BU
+2009, 35.
+
 1Il Consorzio può essere sciolto solo per decreto del Consiglio di Stato.
 Art. 72
-76
-
-Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 35.
-
-9
-
 2Lo scioglimento può avvenire solo dopo la completa esecuzione delle opere, estinti i debiti
-
 consortili e assicurata la manutenzione delle opere.
+
 Capitolo VI
 Manutenzione delle opere consortili - Divieto di frazionamento Rimborso dei sussidi
 Obbligo di manutenzione
@@ -843,13 +826,13 @@ l’autorità cantonale o quella comunale possono provvedervi a spese dello stes
 causate da queste misure e per il rimborso dei sussidi, è data l’ipoteca legale, senza iscrizione a
 registro fondiario. Può inoltre essere chiesto il rimborso totale o parziale dei sussidi corrisposti.
 Divieto di frazionamento
-77
+78
 1Il frazionamento di fondi raggruppati con sussidi dello Stato è in principio vietato.
 Art. 75
 2Sono riservate le eccezioni previste dalla Legge federale sul diritto fondiario rurale.
 3Nelle zone edificabili, definite dal piano regolatore in vigore il frazionamento è ammesso.
 4Fuori dalle zone edificabili il frazionamento può essere autorizzato dal Dipartimento a condizione
-78
+79
 che il fondo sia edificato e presenti almeno un edificio utilizzato a scopo abitativo extra-agricolo.
 Modificazione d’uso e di godimento
 1Il consenso del Dipartimento è necessario per sottrarre terreni raggruppati allo
@@ -884,20 +867,19 @@ delle opere.
 riparto. Prima di questa data l’obbligo di rimborso sarà fatto valere solo per le nuove costruzioni
 che traggono beneficio immediato dalle opere sussidiate.
 3La decisione sul rimborso spetta al Dipartimento competente; è dato ricorso al Consiglio di Stato,
-79
+80
 la cui decisione è impugnabile davanti al Tribunale cantonale amministrativo.
 4Il Consiglio di Stato fissa le condizioni e i modi del rimborso.
-5Sono riservate le disposizioni della legislazione federale.
-77
+78
 
 Art. modificato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 530; precedente modifica: BU
 1991, 189.
-78
-Cpv. introdotto dalla L 20.10.2009; in vigore dal 15.12.2009 - BU 2009, 543.
 79
+Cpv. introdotto dalla L 20.10.2009; in vigore dal 15.12.2009 - BU 2009, 543.
+80
 Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 35.
 
-10
+5Sono riservate le disposizioni della legislazione federale.
 
 Menzioni nel registro fondiario
 1Tutte le limitazioni di disporre, e in particolare il divieto di modificare la destinazione dei
@@ -927,11 +909,11 @@ Scopo e condizioni
 1Allo scopo di conseguire un uso del suolo più razionale il proprietario di un fondo può
 Art. 83
 domandare la cessione in permuta del fondo confinante o di parte di esso, a condizione che non ne
-80
+81
 risulti un danno al proprietario di quest’ultimo.
 2La permuta può avere anche lo scopo di eliminare i diritti promiscui nei fabbricati civili e rurali.
 Permuta generale
-81
+82
 Art. 83a 1Allo scopo di una migliore utilizzazione del terreno edificabile, l’esecuzione della
 permuta può essere inoltre decisa dal Consiglio di Stato d’ufficio o su proposta dei Comuni
 interessati e concernere più particelle confinanti, ritenuto che in ogni caso il relativo comprensorio
@@ -942,7 +924,7 @@ estendersi a qualsiasi fondo inserito nella zona edificabile.
 3Il valore dei terreni oggetto di permuta generale è fissato da uno o più periti estimatori, di cui
 all’art. 106, nominati dal Municipio, riservata la ratifica del Dipartimento.
 Diritto applicabile
-82
+83
 Art. 84
 La permuta può avvenire durante la misurazione catastale o all’infuori di questa: nel
 primo caso è applicabile la procedura della legge dell’8 novembre 2005 sulla misurazione ufficiale;
@@ -951,7 +933,7 @@ Estensione
 1Se la permuta concerne o si estende a fondi edili, il proprietario del fondo richiesto in
 Art. 85
 permuta può esigere in cambio un altro fondo edile.
-2...83
+2...84
 Controprestazione
 1Chi domanda un fondo in permuta è tenuto ad offrirne un altro possibilmente della
 Art. 86
@@ -960,21 +942,18 @@ medesima natura, superficie e valore.
 3Ossequiati i requisiti del capoverso precedente, il proprietario può chiedere un fondo del
 proponente diverso da quello offertogli, oppure esigere il prezzo commerciale del fondo chiesto in
 permuta.
-Offerta in denaro
-80
+81
 
 Cpv. modificato dalla L 21.2.1989; in vigore dal 1.6.1991 - BU 1991, 189.
 Art. introdotto dalla L 21.2.1989; in vigore dal 1.6.1991 - BU 1991, 189.
-82
-Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 326.
 83
-Cpv. abrogato dalla L 21.2.1989; in vigore dal 1.6.1991 - BU 1991, 189.
-81
-
-11
-
+Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 326.
 84
+Cpv. abrogato dalla L 21.2.1989; in vigore dal 1.6.1991 - BU 1991, 189.
+82
 
+Offerta in denaro
+85
 1Basterà l’offerta del compenso in denaro:
 Art. 87
 a. se il fondo è in zona edificabile quando non supera i 30 mq;
@@ -982,9 +961,8 @@ b. se il fondo non è in zona edificabile quando non supera i 200 mq se è campi
 prativo, 400 mq se è zerbivo o boscato.
 2È pure sufficiente l’offerta del compenso in denaro per le parti di proprietà di stalle e fabbricati
 rurali promiscui sino a valori di fr. 5000.- o se si tratta di diroccati.
-
 Riscatto
-85
+86
 1Stalle e fabbricati rurali costruiti da privati su terreni di proprietà patriziale o comunale,
 Art. 88
 se abbandonati o diroccati, possono essere riscattati dal Patriziato o dal Comune per far luogo alla
@@ -996,7 +974,7 @@ a) domanda
 1La domanda di permuta dev’essere presentata al perito distrettuale del luogo in cui si
 Art. 89
 trova il fondo chiesto in permuta.
-2-3…86
+2-3…87
 b) notifica alla controparte
 1Il perito distrettuale notifica immediatamente la domanda al proprietario o ai proprietari
 Art. 90
@@ -1018,7 +996,7 @@ d) citazione delle parti
 1Con la notificazione della risposta, o decorso infruttuosamente il termine, il perito cita
 Art. 92
 entro quindici giorni le parti per l’esperimento di conciliazione ed il contraddittorio.
-2-3…87
+2-3…88
 4La citazione può essere omessa se non esistono punti in contestazione; in tal caso il perito emana
 immediatamente la decisione.
 e) decisione del perito
@@ -1026,7 +1004,7 @@ e) decisione del perito
 Art. 93
 2Egli decide anche sulle spese, che di regola sono a carico del richiedente. Nel caso di permuta
 generale le stesse sono assunte dal Comune che potrà ripartirle fra i proprietari interessati in base
-88
+89
 ai benefici derivanti dall’opera.
 f) ricorso
 Art. 94
@@ -1034,29 +1012,27 @@ Art. 94
 Contro la decisione del perito è dato ricorso al Tribunale cantonale amministrativo.
 
 Procedura di permuta generale
-89
+90
 Art. 94a 1Contro la decisione del Consiglio di Stato è dato ricorso al perito distrettuale entro il
 termine di 30 giorni; la decisione del perito è impugnabile davanti al Tribunale cantonale
-90
+91
 amministrativo entro il termine di 30 giorni.
 2Sono applicabili per analogia gli articoli 91-94.
-84
+85
 
 Art. modificato dalla L 21.2.1989; in vigore dal 1.6.1991 - BU 1991, 189.
 Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 35.
-86
-Cpv. abrogati dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 530.
 87
 Cpv. abrogati dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 530.
 88
-Cpv. modificato dalla L 21.2.1989; in vigore dal 1.6.1991 - BU 1991, 189.
+Cpv. abrogati dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 530.
 89
-Art. introdotto dalla L 21.2.1989; in vigore dal 1.6.1991 - BU 1991, 189.
+Cpv. modificato dalla L 21.2.1989; in vigore dal 1.6.1991 - BU 1991, 189.
 90
+Art. introdotto dalla L 21.2.1989; in vigore dal 1.6.1991 - BU 1991, 189.
+91
 Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 35.
-85
-
-12
+86
 
 3Il Consiglio di Stato comunica all’Ufficio dei registri l’apertura della procedura per l’annotazione nel
 
@@ -1070,12 +1046,12 @@ Iscrizioni nel registro fondiario
 Art. 96
 per l’iscrizione.
 2L’iscrizione può tuttavia avvenire solo contro deposito presso l’Ufficio dei registri della somma
-91
+92
 dovuta a conguaglio o a compenso
 3Nel caso di permuta generale il Municipio è incaricato dell’incasso delle somme dovute e del
 relativo riversamento in deposito all’Ufficio dei registri il quale provvede in base all’art. 804 del
 Codice civile svizzero. Per conto dei beneficiari il Municipio è legittimato a procedere per via
-92
+93
 esecutiva.
 Trasferimento oneri
 1I diritti reali limitati, le restrizioni della facoltà di disporre ed ogni altro onere si
@@ -1087,7 +1063,7 @@ all’Ufficio registri, il quale provvede secondo l’art. 804 del Codice civile
 TITOLO III
 Rettifica dei confini
 Scopo e condizione
-93
+94
 Art. 98
 Se un fondo ha confini irregolari, il proprietario o il Comune ne possono domandare la
 rettifica obbligatoria nei confronti dei confinanti interessati per conseguire un uso del suolo più
@@ -1098,7 +1074,7 @@ Art. 99
 La rettifica si estende anche agli orti, ai giardini ed al terreno contiguo a costruzioni.
 
 Diritto applicabile
-94
+95
 Art. 100 La rettifica può avvenire durante la misurazione catastale o all’infuori di questa: nel
 primo caso è applicabile la procedura della legge dell’8 novembre 2005 sulla misurazione ufficiale;
 nel secondo, le norme concernenti la permuta.
@@ -1106,7 +1082,7 @@ TITOLO IV
 Norme varie
 Art. 101
 
-95
+96
 
 …
 
@@ -1122,20 +1098,18 @@ piani della situazione indicanti il particellare interessato.
 c) procedura
 Art. 104 Il Consiglio di Stato decide se la sistemazione fondiaria deve avvenire secondo la
 procedura della legge di espropriazione o secondo quella prevista dalla presente legge.
-91
+92
 
 Cpv. modificato dalla L 21.2.1989; in vigore dal 1.6.1991 - BU 1991, 189.
 Cpv. introdotto dalla L 21.2.1989; in vigore dal 1.6.1991 - BU 1991, 189.
-93
-Art. modificato dalla L 21.2.1989; in vigore dal 1.6.1991 - BU 1991, 189.
 94
-Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 326.
+Art. modificato dalla L 21.2.1989; in vigore dal 1.6.1991 - BU 1991, 189.
 95
+Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 326.
+96
 Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 530; precedente modifica: BU
 1991, 189.
-92
-
-13
+93
 
 TITOLO V
 Organi e norme generali di procedura
@@ -1144,102 +1118,101 @@ Art. 105 1Per ogni Distretto sono nominati, per un periodo di quattro anni, un p
 un supplente. La nomina è fatta dal Consiglio di Stato entro il mese di giugno dell’anno successivo
 a quello del rinnovo dei poteri cantonali.
 2Il supplente sostituisce il perito in caso d’impedimento o di ricusa o su richiesta del Consiglio di
-96
+97
 Stato.
 Periti estimatori
 Art. 106 1Il collegio dei periti estimatori, composto al massimo di cinque membri, incaricato della
 stima dei terreni e delle colture, è designato dalla delegazione consortile, riservata la ratifica del
 Dipartimento.
 2Devono far parte del collegio peritale, oltre a un perito della regione, persone esperte in materia.
-97
+98
 
 Commissione di ricorso
-98
+99
 Art. 107 La Commissione di ricorso si compone di tre membri e di un supplente ed è nominata,
 volta per volta, dal Consiglio di Stato, che ne designa il presidente.
 Art. 108
 Art. 109
 
-99
+100
 
 …
-100
+101
 …
 
 Onorari e spese; tasse di giudizio
 Art. 110 1Il Consiglio di Stato fissa la retribuzione del perito distrettuale, dei membri del collegio
-101
+102
 dei periti estimatori e dei membri della Commissione di ricorso.
 2Le spese e le retribuzioni sono a carico del Consorzio.
 3Le tasse di giudizio spettano al Consorzio, che provvede al loro incasso.
 Norme sussidiarie
+103
 Art. 111 Ove non sia diversamente stabilito dalla presente legge, sono applicabili le norme della
-legge di procedura per le cause amministrative.
+legge sulla procedura amministrativa del 24 settembre 2013.
 Autorità di vigilanza
 Art. 112 Autorità di vigilanza sui raggruppamenti è il Consiglio di Stato.
-102
+104
 
 Rimedi di diritto
-103
+105
 Art. 113 1Contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato.
 2Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.
 3Restano riservate le procedure rette da altre leggi.
 Iscrizioni nel registro fondiario
-104
+106
 Art. 114 Le operazioni a registro fondiario dipendenti dalle procedure contemplate dalla presente
 legge sono gratuite. L’imposizione degli utili immobiliari è differita conformemente all’articolo 125
 lettera d) della Legge tributaria.
 TITOLO VI
 Norme finali e transitorie
-105
+107
 
 Art. 115 …
-106
+108
 Art. 115a …
-107
+109
 Art. 116 …
-96
+97
 
 Cpv. modificato dalla L 21.2.1989; in vigore dal 1.6.1991 - BU 1991, 189.
 Nota marginale modificata dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 35.
-98
-Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 35.
 99
-Art. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 35.
-100
-Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 530.
-101
-Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 35.
-102
-Nota marginale modificata dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 35.
-103
 Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 35.
-104
-Art. modificato dalla L 26.6.1995; in vigore dal 1.1.1995 - BU 1995, 412.
-105
+100
+Art. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 35.
+101
 Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 530.
+102
+Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 35.
+103
+Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 481.
+104
+Nota marginale modificata dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 35.
+105
+Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 35.
 106
-Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 530; precedente modifica: BU
-1991, 189.
+Art. modificato dalla L 26.6.1995; in vigore dal 1.1.1995 - BU 1995, 412.
 107
 Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 530.
-97
-
-14
+108
+Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 530; precedente modifica: BU
+1991, 189.
+109
+Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 530.
+98
 
 Approvazione ed entrata in vigore
 Art. 117 1Decorsi i termini per l’esercizio del diritto di referendum e ottenuta l’approvazione del
-108
+110
 Consiglio federale , la presente legge è pubblicata nel Bollettino ufficiale delle leggi e degli atti
 esecutivi.
-2Il Consiglio di Stato ne fissa l’entrata in vigore.109
+2Il Consiglio di Stato ne fissa l’entrata in vigore.111
 
 Pubblicata nel BU 1971, 187.
 
-108
-109
+110
+111
 
 Approvazione federale: 10 maggio 1971.
 Entrata in vigore: 1° luglio 1971 - BU 1971, 187.
-
-15
