@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "910.110"
 title: "Regolamento sull’agricoltura"
 lang: "it"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/115545/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/115554/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21157"
 format: "pdf"
 ---
@@ -1129,9 +1129,11 @@ Protezione giuridica, misure amministrative e disposizioni penali
 Capitolo I
 Protezione giuridica
 Reclamo
-Art. 106 Contro le decisioni della Sezione relative alla concessione di contributi è data facoltà di
-reclamo entro 15 giorni dall’intimazione.
 
+17
+
+Art. 106 Contro le decisioni della Sezione relative alla concessione di contributi è data facoltà di
+reclamo entro il termine di 30 giorni dalla notifica.
 Opposizione
 Art. 107 Contro le decisioni della Sezione che riducono il carico usuale in base all’art. 8 OCEst è
 data facoltà di opposizione entro 30 giorni conformemente all’art. 8 cpv. 4 OCEst.
@@ -1147,7 +1149,7 @@ date.
 l’ottenimento dei contributi può essere escluso, per un periodo di 5 anni al massimo, dal diritto ai
 contributi.
 4A chi viola in modo grave o ripetutamente le normative sull’uso delle DOC, l’IVVT vieta l’uso delle
-17
+18
 medesime fino ad un massimo di 5 anni.
 5Le spese causate da provvedimenti presi a seguito di indicazioni false, inesatte o mancanti sono
 a carico dell’ente o della persona responsabile.
@@ -1178,16 +1180,20 @@ Art. 113 1I Municipi, le Cancellerie comunali, le Amministrazioni patriziali, gl
 di categoria e gli Uffici dell’Amministrazione cantonale sono tenuti a collaborare con la Sezione.
 2La Sezione può delegare le rilevazioni dei dati delle aziende agricole giusta il Titolo XVI ai
 Comuni o a altri Enti, nella misura in cui la protezione dei dati sia garantita.
-3La Sezione è autorizzata a trasmettere all’IVVT, alle Condotte, all’UCT e al Servizio di cui all’art.
-18
-16 cpv. 2 OPD i dati necessari allo svolgimento dei propri compiti.
-Obbligo di informare
+
 17
 18
 
+Art. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 119.
 Cpv. modificato dal R 27.4.2010, in vigore dal 4.5.2010 - BU 2010, 169.
-Cpv. modificato dal R 27.4.2010; in vigore dal 4.5.2010 - BU 2010, 169.
 
+3La Sezione è autorizzata a trasmettere all’IVVT, alle Condotte, all’UCT e al Servizio di cui all’art.
+
+16 cpv. 2 OPD i dati necessari allo svolgimento dei propri compiti.
+
+19
+
+Obbligo di informare
 Art. 114 Il richiedente è tenuto a fornire alle autorità e agli organi competenti all’applicazione del
 Regolamento tutte le informazioni necessarie, a presentare i documenti giustificativi e a
 permettere l’accesso agli edifici e alle superfici e l’esame dei libri contabili e della corrispondenza
@@ -1234,22 +1240,21 @@ una tassa in conformità dell’OPV.
 7I richiedenti sono solidalmente responsabili del pagamento della tassa.
 8La Sezione può esigere un anticipo equivalente alle presunte spese di cui al cpv. 1.
 DOC
-
+Art. 121
 19
 
-Art. 121 1L’uso delle DOC è soggetto al pagamento delle tasse fissate dall’IVVT.
+20
+
+1L’uso delle DOC è soggetto al pagamento delle tasse fissate dall’IVVT.
+
+Cpv. modificato dal R 27.4.2010; in vigore dal 4.5.2010 - BU 2010, 169.
+
 2Per le seguenti attività, le tasse di cui al cpv. 1 non possono superare:
-a)
+
 per l’esame delle etichette;
-fr. 100.-b)
-per vino analizzato;
-fr. 100.-c)
-per vino analizzato in sede di contestazione;
-fr. 1500.-19
-
-Art. modificato dal R 27.4.2010; in vigore dal 4.5.2010 - BU 2010, 169.
-
-all’ora per altri lavori, esclusi gli onorari di terzi
+fr. 100.-per vino analizzato;
+fr. 100.-per vino analizzato in sede di contestazione;
+fr. 1500.-all’ora per altri lavori, esclusi gli onorari di terzi
 fr. 150.-computati al costo effettivo;
 e)
 al quintale di uva vinificata DOC per anno, quale
@@ -1258,6 +1263,9 @@ fr.
 tassa base per la gestione e i controlli.
 3Le decisioni e fatture dell’IVVT emanate per l’esecuzione di compiti attribuiti dal presente
 Regolamento, indicano i termini di ricorso.
+a)
+b)
+c)
 d)
 
 Autorizzazione utilizzazione di prodotti
@@ -1299,29 +1307,28 @@ Art. 125 1Le superfici vitate computate, definite dal previgente Regolamento sul
 iscritte nel Registro dei vigneti al momento dell’entrata in vigore del presente Regolamento, sono
 iscritte d’ufficio nel Catasto viticolo a condizione che la loro produzione per l’uso commerciale di
 vino non sia espressamente stata limitata.
-2…20
-3…21
+2…21
+3…22
 Condotte veterinarie
 Art. 126 Gli Statuti delle Condotte sono da adeguare alle normative del presente Regolamento
 entro 1 anno dall’entrata in vigore dello stesso.
 Capitolo IV
+20
+
+Art. modificato dal R 27.4.2010; in vigore dal 4.5.2010 - BU 2010, 169.
+Cpv. abrogato dal R 23.11.2004; in vigore dal 1.10.2004 e sono applicabili a partire dalla vendemmia
+2004 - BU 2004, 409.
+22
+Cpv. abrogato dal R 23.11.2004; in vigore dal 1.10.2004 e sono applicabili a partire dalla vendemmia
+2004 - BU 2004, 409.
+21
+
 Abrogazione
 Abrogazione
 Art. 127 Con l’entrata in vigore del presente Regolamento sono abrogati i seguenti regolamenti:
 a) Regolamento sulla terminologia agricola del 7 febbraio 1995;
-20
-
-Cpv. abrogato dal R 23.11.2004; in vigore dal 1.10.2004 e sono applicabili a partire dalla vendemmia
-2004 - BU 2004, 409.
-21
-Cpv. abrogato dal R 23.11.2004; in vigore dal 1.10.2004 e sono applicabili a partire dalla vendemmia
-2004 - BU 2004, 409.
-
-b)
-c)
-
-Regolamento concernente i pagamenti diretti in agricoltura del 4 maggio 1994;
-Regolamento sulla promozione regionale della qualità e dell’interconnessione delle superfici
+b) Regolamento concernente i pagamenti diretti in agricoltura del 4 maggio 1994;
+c) Regolamento sulla promozione regionale della qualità e dell’interconnessione delle superfici
 di compensazione ecologica nell’agricoltura del 2 luglio 2003;
 d) Regolamento sui dati delle aziende agricole del 28 marzo 1995;
 e) Regolamento sulla consulenza agricola del 3 dicembre 1996;
@@ -1347,11 +1354,11 @@ Capitolo V
 Entrata in vigore
 Entrata in vigore
 Art. 128 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-22
+23
 esecutivi ed entra immediatamente in vigore.
 
 Pubblicato nel BU 2004, 3.
 
-22
+23
 
 Entrata in vigore: 2 gennaio 2004 - BU 2004, 3.
