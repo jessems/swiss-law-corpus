@@ -3,24 +3,26 @@ jurisdiction: "TI"
 number: "953.110"
 title: "Regolamento della legge sull’esercizio delle professioni di fiduciario"
 lang: "it"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/115743/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/115749/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21177"
 format: "pdf"
 ---
 
-11.1.4.1.1
+953.110
+
 Regolamento
-della legge sull’esercizio delle professioni di fiduciario (RFid)
+della legge sull’esercizio delle professioni di fiduciario
+(RFid)
 (del 30 maggio 2012)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 richiamata la legge sull’esercizio delle professioni di fiduciario del 1° dicembre 2009 (LFid);
-de cr et a:
+decreta:
 Procedura applicabile
 1Per le procedure davanti all’Autorità di vigilanza sull’esercizio delle professioni di
 Art. 1
-fiduciario si applica la legge di procedura per le cause amministrative del 19 aprile 1966.
+fiduciario si applica la legge sulla procedura amministrativa del 24 settembre 2013.1
 2È riservata l’applicazione della legge di procedura per le contravvenzioni del 20 aprile 2010 per il
 perseguimento dell’esercizio abusivo da parte dell’Autorità di vigilanza.
 Albo dei fiduciari
@@ -68,13 +70,19 @@ per i fiduciari commercialisti;
 –
 500’000 franchi
 per i fiduciari immobiliari;
-–
-1’000’000 di franchi
-per i fiduciari finanziari.
-b) nel caso di persone giuridiche
-
 1
 
+Cpv. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 121.
+1
+
+953.110
+–
+
+1’000’000 di franchi
+
+per i fiduciari finanziari.
+
+b) nel caso di persone giuridiche
 Art. 6
 Nei casi dell’articolo 6 LFid, qualora il fiduciario non disponga di una copertura per la
 responsabilità civile estesa alla sua attività nella persona giuridica, la copertura per la
@@ -134,9 +142,10 @@ Entrata in vigore
 Art. 13
 Il presente regolamento viene pubblicato nel Bollettino ufficiale delle leggi e degli atti
 esecutivi e entra in vigore il 1° luglio 2012.
+2
+
+953.110
 
 Pubblicato nel BU 2012, 203.
-
-2
 
 3
