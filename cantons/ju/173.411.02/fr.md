@@ -1,110 +1,94 @@
 ---
 jurisdiction: "JU"
 number: "173.411.02"
-title: "Règlement concernant la commission d’évaluation des fonctions"
+title: "Ordonnance concernant la commission paritaire d’évaluation et de classification des fonctions"
 lang: "fr"
-version: "1991-09-24"
-source: "https://www.lexfind.ch/tolv/47811/fr"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/47813/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9001"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-173.411.02
+Ordonnance concernant la commission paritaire d’évaluation et de classification des fonctions
 
-Règlement
-concernant la commission d’évaluation des fonctions
-du 4 février 1986
+du 4 février 2014
 
 Le Gouvernement de la République et Canton du Jura,
-vu l'article 3a, alinéa 2, du décret du 6 décembre 1978 concernant le
-traitement des magistrats, fonctionnaires et employés de la République
-et Canton du Jura1),
+
+vu les articles 20, 22, alinéa 1, et 38 du décret du 18 décembre 2013 sur les traitements du personnel de l'Etat[^1],
+
 arrête :
-Article premier 1 Il est créé une commission permanente chargée de
-procéder à l'évaluation des fonctions.
-2
 
-Elle se compose de sept membres.2)
+# SECTION 1 : Dispositions générales
 
-3
+###### Article premier Objet
 
-Le personnel y est équitablement représenté.
+La présente ordonnance régit la commission paritaire d’évaluation et de classification des fonctions (ci-après : "la commission").
 
-4
+###### Art. 2 Terminologie
 
-Le chef du Service du personnel en est le président; un vice-président
-est désigné parmi les membres.
-5
+Les termes utilisés dans la présente ordonnance pour désigner des personnes s’appliquent indifféremment aux femmes et aux hommes.
 
-Le secrétariat est assumé par le Service du personnel.
+# SECTION 2 : Composition et fonctionnement
 
-Art. 2 1 Elle examine les requêtes qui lui sont soumises par les chefs de
-département; préalablement à la détermination du mandat, ces derniers
-s'entretiennent avec le président de la commission.
-2
+###### Art. 3 Composition
 
-Les requêtes, dûment motivées, peuvent être élaborées par l'intéressé
-lui-même, son chef de service ou le chef du département concerné; elles
-sont préavisées par le chef hiérarchique.
-Art. 3 1 La commission étudie une demande d'examen ou de révision de
-classification lorsqu‘une nouvelle fonction est créée, lorsque des
-modifications significatives sont intervenues dans les tâches dévolues à
-un emploi ou lors de la réorganisation d'un service.
-2
+<sup>1</sup> La commission est composée de six membres titulaires nommés par le Gouvernement, dont trois sur proposition de la Coordination des syndicats.
 
-Lorsque plusieurs emplois d'un même service font l'objet d'une
-demande de révision, lors d'une restructuration par exemple, la
-commission examine l'ensemble des postes du service et procède
-ensuite à l'évaluation de tous les emplois concernés.
+<sup>2</sup> Cinq membres suppléants sont nommés, dont deux sur proposition de la Coordination des syndicats.
 
-173.411.02
+###### Art. 4 Fonctionnement
 
-Art. 4 1 La commission détermine la valeur de chaque poste selon la
-procédure fixée dans le règlement concernant l'évaluation des
-fonctions3), à l'exception des postes et fonctions relevant des
-établissements hospitaliers cantonaux.4)
-2
+<sup>1</sup> La commission se réunit, sur convocation du président, aussi souvent que nécessaire, mais au moins deux fois par année.
 
-Pour l'évaluation de fonctions présentant des caractéristiques
-particulières, la commission sollicitera, à titre consultatif, le concours de
-personnes exerçant ou connaissant parfaitement la fonction à évaluer.
-3
+<sup>2</sup> La commission ne peut délibérer valablement que si quatre membres au moins sont présents.
 
-L'évaluation des fonctions relevant des établissements hospitaliers
-cantonaux est soumise à une commission particulière dont le mandat et
-la composition sont fixés par le Gouvernement. La classification de cette
-catégorie de personnel est déterminée en fonction de l'échelle de
-traitement des hôpitaux jurassiens.5)
-Art. 5 Le résultat de la nouvelle évaluation peut conduire au statu quo
-ou à une modification de la classification, aussi bien dans le sens positif
-que négatif.
-Art. 6
-Les propositions de la commission sont adressées au
-Gouvernement, pour décision.
-Art. 7
-La commission établit annuellement, à
-Gouvernement, un rapport sur ses activités.
+<sup>3</sup> Le président participe au vote et tranche en cas d'égalité.
 
-l'intention
+###### Art. 5 Secret de fonction
 
-Art. 8 Le présent règlement prend effet le 1er janvier 1986.
-Delémont, le 4 février 1986
+Les membres de la commission sont soumis au secret de fonction au sens de l'article 25 de la loi du 22 septembre 2010 sur le personnel de l'Etat[^2].
 
-AU NOM DU GOUVERNEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-Le président : François Mertenat
-Le chancelier : Joseph Boinay
+###### Art. 6 Indemnisation
 
-1)
+Les membres de la commission qui ne sont pas employés de l'Etat sont indemnisés conformément à l'ordonnance du 11 novembre 1980 concernant la durée des mandats et les indemnités journalières et de déplacement des membres de commissions cantonales[^3].
 
-RSJU 173.411
-Nouvelle teneur selon le ch. 1 du règlement du 15 janvier 1991
-3)
-RSJU 173.411.01 (non publié au Recueil systématique)
-4)
-Nouvelle teneur selon le ch. 1 du règlement du 24 septembre 1991
-5)
-Introduit par le ch. l du règlement du 24 septembre 1991
-2)
+# SECTION 3 : Attributions et procédure
 
-du
+###### Art. 7 Attributions
+
+<sup>1</sup> La commission assure la gestion du système d'évaluation des fonctions et propose au Gouvernement les adaptations rendues nécessaires par l'évolution du monde du travail. Elle tient à jour la liste des fonctions de référence de l'Etat ainsi que des tâches particulières.
+
+<sup>2</sup> Elle préavise à l'intention du Gouvernement tout dossier relatif aux questions d'évaluation et de classification des fonctions ainsi qu'en matière de rémunération des tâches particulières.
+
+<sup>3</sup> Elle conseille les institutions subventionnées par l'Etat en matière d'évaluation et de classification des fonctions.
+
+###### Art. 8 Participation des employés
+
+<sup>1</sup> La commission peut inviter des employés à lui fournir des renseignements. Ils sont tenus de collaborer.
+
+<sup>2</sup> En cas de nouvelle évaluation d'une fonction, la commission décide des titulaires de fonction appelés à participer à l'évaluation.
+
+###### Art. 9 Procédure en cas de nouvelle évaluation ou de changement de fonction
+
+<sup>1</sup> Sur la base des préavis de la commission et du supérieur hiérarchique, le Gouvernement indique à l'employé quelle fonction et quelle classification il entend lui attribuer.
+
+<sup>2</sup> L'employé peut demander à consulter le dossier et à être reçu par la commission. Il peut formuler des remarques finales avant que la décision du Gouvernement ne soit prise.
+
+# SECTION 4 : Dispositions finales
+
+###### Art. 10 Clause abrogatoire
+
+Le règlement du 4 février 1986 concernant la commission d'évaluation des fonctions est abrogé.
+
+###### Art. 11 Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er mars 2014.
+
+Delémont, le 4 février 2014
+
+AU NOM DU GOUVERNEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : Charles Juillard Le chancelier : Jean-Christophe Kübler
+
+[^1]: RSJU 173.411
+[^2]: RSJU 173.11
+[^3]: RSJU 172.356
