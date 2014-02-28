@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "500.100"
 title: "Legge sulla protezione della popolazione"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/116359/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/116361/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21239"
 format: "pdf"
 ---
@@ -74,8 +74,6 @@ organizzazioni partner nonché di svolgere lavori di ripristino e di pubblica ut
 
 Cpv. introdotto dal DL 18.3.2009; in vigore dal 12.5.2009 - BU 2009, 206.
 
-1
-
 Intervento di altri enti o organizzazioni
 1Quando i mezzi civili non sono sufficienti, le organizzazioni partner possono, su
 Art. 6
@@ -140,8 +138,6 @@ assicurare in settori tecnico-specialistici l’impiego efficace del personale, 
 installazioni civili, militari e della protezione civile necessari per far fronte alla protezione della
 popolazione.
 
-2
-
 2Il Consiglio di Stato istituisce un Servizio sanitario coordinato e ne definisce le competenze e
 
 l’organizzazione.
@@ -203,8 +199,6 @@ d’emergenza che comportano un pericolo imminente per lo Stato, le persone o le
 possibile garantire con i mezzi ordinari l’attività amministrativa o i servizi d’interesse pubblico e la
 protezione e l’assistenza delle persone e delle cose a livello cantonale, regionale o locale.
 
-3
-
 Dichiarazione e revoca dello stato di necessità
 Art. 21
 Lo stato di necessità è dichiarato e revocato:
@@ -258,15 +252,18 @@ Rimedi di diritto
 Art. 27
 del 10 marzo 1987.
 2Contro le decisioni di autorità amministrative cantonali è dato ricorso al Consiglio di Stato, le cui
-decisioni sono impugnabili al Tribunale amministrativo; è applicabile la legge di procedura per le
-cause amministrative del 19 aprile 1966.
+decisioni sono impugnabili al Tribunale amministrativo; è applicabile la legge sulla procedura
+2
+amministrativa del 24 settembre 2013.
 3Dichiarato lo stato di necessità, tutte le decisioni sono immediatamente esecutive; i ricorsi non
 hanno effetto sospensivo.
+
+2
+
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 480.
+
 Capitolo VI
 Disposizioni penali
-
-4
-
 Violazioni delle norme della presente legge
 Art. 28
 Chiunque viola le prescrizioni della presente legge o delle sue disposizioni esecutive è
@@ -277,7 +274,7 @@ Procedura
 Art. 29
 Le infrazioni alla legislazione federale e cantonale sono perseguite:
 a) dal Dipartimento nei casi di multa o ammonimento secondo la legge del 20 aprile 2010 di
-2
+3
 procedura per le contravvenzioni;
 b) dall’autorità giudiziaria nei casi di pena detentiva.
 Capitolo VII
@@ -289,14 +286,12 @@ Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è
 Art. 31
 pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne determina la data di entrata in vigore. 3
+2Il Consiglio di Stato ne determina la data di entrata in vigore. 4
 
 Pubblicata nel BU 2008, 307.
 
-2
 3
+4
 
 Lett. modificata dalla L 20.4.2010, in vigore dal 1.1.2011 - BU 2010, 260.
 Entrata in vigore: 1° luglio 2008 - BU 2008, 307.
-
-5
