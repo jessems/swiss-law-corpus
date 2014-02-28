@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "914.31"
 title: "Grundbuchbereinigungsverordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/914.31/versions/1464/show_as_json"
+version: "2014-03-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/914.31/versions/1513/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14619"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Grundbuchbereinigungsverordnung
 
 (GBBV)
 
-vom 29.08.1978 (Stand 30.10.2007)
+vom 29.08.1978 (Stand 01.03.2014)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 
@@ -140,13 +140,13 @@ als Verordnung:[^3]
 
 ###### Art. 15 Dienstbarkeiten, Grundlasten, Vormerkungen a) Löschungen
 
-<sup>1</sup> Von Amtes wegen werden gelöscht:
+<sup>1</sup> Von Amtes wegen werden die zweifelsfrei bedeutungslosen Einträge gelöscht[^18].\*
 
-- a) Nutzniessung und Wohnrecht infolge Todes des Berechtigten,
-- b) befristete Dienstbarkeiten und Grundlasten infolge Zeitablaufs,
-- c) Vormerkungen gemäss den Vorschriften der eidgenössischen Verordnung betreffend das Grundbuch.[^18]
+- a)\* …
+- b)\* …
+- c)\* …
 
-<sup>2</sup> Andere Einträge, die jede rechtliche Bedeutung verloren haben oder nicht eintragsfähig sind, werden gemäss Art. 964 ZGB[^19], nötigenfalls gemäss Art. 976 ZGB[^20] gelöscht.
+<sup>2</sup> Einträge, die höchstwahrscheinlich jede rechtliche Bedeutung verloren haben oder nicht eintragungsfähig sind, werden nach Art. 964 ZGB[^19], nötigenfalls nach Art. 976a f. ZGB[^20] gelöscht.\*
 
 <sup>3</sup> Ist der Berechtigte nicht feststellbar, so wird die Löschungsverfügung während des Schlussaufrufes[^21] beim Grundbuchamt öffentlich aufgelegt.
 
@@ -273,6 +273,11 @@ nGS 13–53
 |---|---|---|---|---|
 | Erlass | Grunderlass | 13–53 | 29.08.1978 | 01.11.1978 |
 | Art. 6 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
+| Art. 15, Abs. 1 | geändert | 2014-041 | 07.01.2014 | 01.03.2014 |
+| Art. 15, Abs. 1, a) | aufgehoben | 2014-041 | 07.01.2014 | 01.03.2014 |
+| Art. 15, Abs. 1, b) | aufgehoben | 2014-041 | 07.01.2014 | 01.03.2014 |
+| Art. 15, Abs. 1, c) | aufgehoben | 2014-041 | 07.01.2014 | 01.03.2014 |
+| Art. 15, Abs. 2 | geändert | 2014-041 | 07.01.2014 | 01.03.2014 |
 | Art. 28 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
 
 # \* Änderungstabelle - Nach Erlassdatum
@@ -282,6 +287,11 @@ nGS 13–53
 | 29.08.1978 | 01.11.1978 | Erlass | Grunderlass | 13–53 |
 | 30.10.2007 | *keine Angabe* | Art. 6 | geändert | 42–101 |
 | 30.10.2007 | *keine Angabe* | Art. 28 | geändert | 42–101 |
+| 07.01.2014 | 01.03.2014 | Art. 15, Abs. 1 | geändert | 2014-041 |
+| 07.01.2014 | 01.03.2014 | Art. 15, Abs. 1, a) | aufgehoben | 2014-041 |
+| 07.01.2014 | 01.03.2014 | Art. 15, Abs. 1, b) | aufgehoben | 2014-041 |
+| 07.01.2014 | 01.03.2014 | Art. 15, Abs. 1, c) | aufgehoben | 2014-041 |
+| 07.01.2014 | 01.03.2014 | Art. 15, Abs. 2 | geändert | 2014-041 |
 
 [^1]: SR 210.
 [^2]: sGS 911.1.
@@ -300,7 +310,7 @@ nGS 13–53
 [^15]: Art. 31 ff. der eidgV betreffend das Grundbuch vom 22 Februar 1910, SR 211.432.1.
 [^16]: Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
 [^17]: sGS 911.1.
-[^18]: Art. 72 und 76 der eidgV betreffend das Grundbuch vom 22 Februar 1910, SR 211.432.1.
+[^18]: Art. 976 ZGB, SR 210.
 [^19]: Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
 [^20]: Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
 [^21]: Art. 26 dieser V.
