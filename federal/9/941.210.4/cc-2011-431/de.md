@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/431"
 title: "Verordnung des EJPD vom 28. Mai 2011 über Atemalkoholmessmittel (AAMV)"
 short: "AAMV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/431/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-431-20130101-de-pdf-a.pdf"
+version: "2014-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/431/20140301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-431-20140301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EJPD
 941.210.4
 
 (AAMV)
-vom 28. Mai 2011 (Stand am 1. Januar 2013)
+vom 28. Mai 2011 (Stand am 1. März 2014)
 
 Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
 gestützt auf die Artikel 5 Absatz 2, 8 Absatz 2, 11 Absatz 2, 24 Absatz 3 und 33 der
@@ -57,10 +57,7 @@ b.
 
 der Angetrunkenheit nach Artikel 1 der Verordnung der Bundesversammlung vom 21. März 20034 über Blutalkoholgrenzwerte im Strassenverkehr;
 
-c.
-
-der Überschreitung der erlaubten Blutalkoholkonzentration nach Artikel 17
-der Fahrlehrerverordnung vom 28. September 20075;
+c.5 der Missachtung des Verbots, unter Alkoholeinfluss zu fahren, nach Artikel 2a der Verkehrsregelnverordnung vom 13. November 19626;
 
 AS 2011 3275
 1
@@ -72,32 +69,31 @@ SR 510.710
 4
 SR 741.13
 5
-SR 741.522
+Fassung gemäss Ziff. I der V des EJPD vom 30. Jan. 2014, in Kraft seit 1. März 2014
+(AS 2014 475).
+6
+SR 741.11
 
 1
 
 941.210.4
+d.
 
 Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
-d.
-
 der Dienstunfähigkeit wegen Alkohol nach Artikel 14 der Verordnung vom
-4. November 20096 über die sicherheitsrelevanten Tätigkeiten im Eisenbahnbereich;
+4. November 20097 über die sicherheitsrelevanten Tätigkeiten im Eisenbahnbereich;
 
-e.
-
-der Angetrunkenheit nach Artikel 20 Absatz 2 Buchstabe b des Bundesgesetzes vom 3. Oktober 19757 über die Binnenschifffahrt;
-
+e.8 der Fahrunfähigkeit wegen Alkoholeinfluss nach Artikel 24a des Bundesgesetzes vom 3. Oktober 19759 über die Binnenschifffahrt;
 f.
 
 der Überschreitung der erlaubten Blut- oder Atemalkoholkonzentration nach
 Artikel 6.01 Absatz 3 der Bodensee-Schifffahrts-Ordnung vom 13. Januar
-19768;
+197610;
 
 g.
 
-der Angetrunkenheit nach Artikel 90bis des Luftfahrtgesetzes vom 21. Dezember 19489.
+der Angetrunkenheit nach Artikel 90bis des Luftfahrtgesetzes vom 21. Dezember 194811.
 
 Art. 3
 
@@ -121,7 +117,7 @@ d.
 
 umgerechneter Blutalkoholmassengehalt: Blutalkoholmassengehalt, der über
 einen Umrechnungsfaktor aus der Atemalkoholkonzentration errechnet worden ist, angegeben in g/kg oder ‰ (Promille); es gilt der Umrechnungsfaktor
-von 2000 l/kg nach Artikel 11 Absatz 2 Buchstabe c der Strassenverkehrskontrollverordnung vom 28. März 200710.
+von 2000 l/kg nach Artikel 11 Absatz 2 Buchstabe c der Strassenverkehrskontrollverordnung vom 28. März 200712.
 
 2. Abschnitt: Atemalkoholtestgeräte
 Art. 4
@@ -131,21 +127,24 @@ Grundlegende Anforderungen
 Atemalkoholtestgeräte müssen die grundlegenden Anforderungen nach Anhang 1
 der Messmittelverordnung und nach Anhang 1 der vorliegenden Verordnung erfüllen.
 
-6
 7
 8
 9
 10
+11
+12
 
 2
 
 SR 742.141.2
+Fassung gemäss Ziff. I der V des EJPD vom 30. Jan. 2014, in Kraft seit 1. März 2014
+(AS 2014 475).
 SR 747.201
 SR 747.223.1
 SR 748.0
 SR 741.013
 
-Atemalkoholmessmittel
+Atemalkoholmessmittel. V des EJPD
 
 Art. 5
 
@@ -171,7 +170,7 @@ ständigkeit unterzogen werden:
 a.
 
 Nacheichung nach Anhang 7 Ziffer 1 der Messmittelverordnung und nach
-Anhang 3 Ziffer 1 der vorliegenden Verordnung jährlich durch das Eidgenössische Institut für Metrologie (METAS)11 oder eine ermächtigte Eichstelle;
+Anhang 3 Ziffer 1 der vorliegenden Verordnung jährlich durch das Eidgenössische Institut für Metrologie (METAS)13 oder eine ermächtigte Eichstelle;
 
 b.
 
@@ -194,7 +193,7 @@ Bei Beanstandungen im Sinne von Artikel 29 Absatz 1 der Messmittelverordnung
 oder bei der amtlichen Kontrolle von Messmitteln ausserhalb der Nacheichung
 gelten die in den Anhängen 1 und 3 festgelegten Fehlergrenzen.
 
-11
+13
 
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
@@ -230,7 +229,7 @@ Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 
 941.210.4
 
-Atemalkoholmessmittel
+Atemalkoholmessmittel. V des EJPD
 
 Anhang 1
 (Art. 4 und 8)
@@ -239,7 +238,7 @@ Spezifische Anforderungen an Atemalkoholtestgeräte
 A
 
 Messtechnische Anforderungen
-Atemalkoholtestgeräte müssen die Anforderungen der Norm EN 1596412
+Atemalkoholtestgeräte müssen die Anforderungen der Norm EN 1596414
 und dieses Anhangs an den Aufbau und die messtechnischen Eigenschaften
 erfüllen.
 
@@ -287,12 +286,11 @@ Für den Umgebungsdruck:
 – Die Mindest- und Höchstwerte des Umgebungsdrucks betragen:
 pmin ≤ 860 hPa, pmax ≥ 1060 hPa.
 
-12
+14
 
 Europäische Norm EN 15964: 2011, Atemalkohol-Testgeräte zur Mehrfachverwendung –
 Anforderungen und Prüfverfahren. Die Norm kann beim Eidgenössischen Institut für
-Metrologie, 3003 Bern kostenlos eingesehen oder bei der Schweiz. Normen-Vereinigung
-(SNV), 8400 Winterthur (www.snv.ch) bezogen werden.
+Metrologie, 3003 Bern kostenlos eingesehen oder bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
 
 5
 
@@ -315,10 +313,10 @@ oder ‰ und 10 % des Wertes des Blutalkoholmassengehaltes im Bereich
 
 6
 
-Atemalkoholmessmittel
+Atemalkoholmessmittel. V des EJPD
 
 941.210.4
-Anhang 213
+Anhang 215
 (Art. 6)
 
 Konformitätskennzeichen und zusätzliche erforderliche
@@ -332,8 +330,6 @@ Atemalkoholtestgeräte müssen versehen sein mit:
 a. folgendem Konformitätskennzeichen und folgender Kennnummer:
 1. Konformitätskennzeichen, dargestellt durch folgendes Symbol, mit
 einer Mindesthöhe von 5 mm:
-
-CH
 2.
 
 b.
@@ -366,7 +362,7 @@ können, es sei denn, es lässt sich nicht entfernen, ohne zerstört zu werden.
 Ist das Kennzeichnungsschild zu sichern, so muss ein Sicherungsstempel
 angebracht werden können.
 
-13
+15
 
 Bereinigt gemäss Ziff. I 5 der V des EJPD vom 7. Dez. 2012 (Neue gesetzliche Grundlagen im Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7183).
 
@@ -393,7 +389,7 @@ Fehlergrenzen unter Nennbetriebsbedingungen. Das METAS legt das Vorgehen bei der
 1.2
 
 Für die Erzeugung der Ethanolgemische muss die Methode nach Dubowski,
-wie sie in der Empfehlung OIML R12614 beschrieben ist, angewendet werden.
+wie sie in der Empfehlung OIML R12616 beschrieben ist, angewendet werden.
 
 2
 
@@ -433,7 +429,7 @@ Wird das Ethanolgemisch gemäss der Methode nach Ziffer 1.2 erzeugt, ist
 ein zertifiziertes Ethanol-Wasser-Gemisch mit 1,03 g/l Ethanol in Wasser zu
 verwenden.
 
-14
+16
 
 8
 
@@ -442,7 +438,7 @@ Norm kann in französischer oder englischer Sprache beim Eidgenössischen Instit
 Metrologie, 3003 Bern gegen Verrechnung bezogen, kostenlos eingesehen oder unter
 www.oiml.org/publications/ abgerufen werden.
 
-Atemalkoholmessmittel
+Atemalkoholmessmittel. V des EJPD
 
 3.2
 
