@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "550.400"
 title: "Legge sulle attività private di investigazione e di sorveglianza"
 lang: "it"
-version: "2013-06-14"
-source: "https://www.lexfind.ch/tolv/110642/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/110645/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20652"
 format: "pdf"
 ---
@@ -317,14 +317,15 @@ Ricorsi
 38
 1Contro le decisioni prese dal Dipartimento in applicazione della presente legge è
 Art. 23
-ammesso ricorso al Consiglio di Stato, secondo le norme della legge di procedura per le cause
-amministrative.
-2Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.39
-3I ricorsi di cui ai capoversi precedenti non hanno effetto sospensivo.40
+ammesso ricorso al Consiglio di Stato, secondo le norme della legge sulla procedura
+39
+amministrativa del 24 settembre 2013.
+2Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.40
+3I ricorsi di cui ai capoversi precedenti non hanno effetto sospensivo.41
 TITOLO V
 Norme transitorie e finali
 Regolamento di applicazione
-41
+42
 1Il Consiglio di Stato promulga le norme d’applicazione e designa il Dipartimento
 Art. 24
 competente.
@@ -340,9 +341,6 @@ e) la tassa di concessione dell’autorizzazione;
 f) il rilascio della tessera di legittimazione ai titolari di un’autorizzazione;
 g) le attività per le quali è sufficiente la notifica;
 h) ulteriori dettami di correttezza nei rapporti di titolari di un’autorizzazione con i terzi e le autorità;
-42
-i)
-i requisiti minimi di formazione scolastica e professionale.
 33
 
 Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
@@ -357,25 +355,33 @@ Art. modificato dalla L 15.4.2013; in vigore dal 14.6.2013 - BU 2013, 273; prece
 38
 Numero dell’art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
 39
-Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 21.
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 480.
 40
-Cpv. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 21.
+Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 21.
 41
+Cpv. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 21.
+42
 Numero dell’art. e testo modificati dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
 34
 
-Norme transitorie
+i)
+
+i requisiti minimi di formazione scolastica e professionale.
+
 43
+
+Norme transitorie
+44
 Art. 25
 Gli enti morali e le singole persone, esercitanti le attività disciplinate dalle presenti
 disposizioni, sono tenuti ad adeguarsi alle nuove norme e chiedere l’autorizzazione entro 6 mesi
 dall’entrata in vigore della presente legge.
 Entrata in vigore
-44
+45
 1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è
 Art. 26
 pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa la data dell’entrata in vigore.45
+2Il Consiglio di Stato ne fissa la data dell’entrata in vigore.46
 
 N.B. NORMA TRANSITORIA:
 - BU 1991, 223 (11 marzo 1991)
@@ -387,12 +393,12 @@ disposizioni entro 6 mesi dall’entrata in vigore.
 
 Pubblicata nel BU 1976, 373.
 
-42
+43
 
 Lett. introdotta dalla L 15.4.2013; in vigore dal 1.1.2014 - BU 2013, 273.
 Numero dell’art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
-44
-Numero dell’art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
 45
+Numero dell’art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
+46
 Entrata in vigore: 1° gennaio 1977 - BU 1976, 373.
-43
+44
