@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "856.100"
 title: "Legge sugli assegni di famiglia"
 lang: "it"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/109751/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/109754/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20580"
 format: "pdf"
 ---
@@ -51,7 +51,8 @@ Art. 1
 La legge disciplina:
 a) le disposizioni di esecuzione e complemento della legislazione federale sugli assegni familiari
 relative all’assegno per figli e all’assegno di formazione;
-b) il diritto alle prestazioni familiari ai salariati in malattia di lunga durata;
+2
+b) …
 c) il diritto all’assegno integrativo, all’assegno di prima infanzia ed al rimborso della spesa di
 collocamento del figlio.
 B. Campo di applicazione personale
@@ -61,7 +62,7 @@ applica:
 a) ai lavoratori salariati di professioni non agricole ed ai salariati il cui datore di lavoro non
 sottostà all’obbligo contributivo;
 b) alle persone senza attività lucrativa.
-2
+3
 c) ai lavoratori indipendenti.
 2Il Titolo III della legge si applica:
 a) ai lavoratori salariati;
@@ -72,14 +73,13 @@ Disposizioni di esecuzione e complemento della LAFam:
 assegno per figli e assegno di formazione
 Capitolo primo
 Disposizioni generali
-
 1
-2
 
 Art. modificato dalla L 27.11.2012; in vigore dal 1.1.2013 - BU 2013, 1.
+Lett. abrogata dalla L 16.12.2013; in vigore dal 1.1.2014 - BU 2014, 77.
+3
 Lett. introdotta dalla L 27.11.2012; in vigore dal 1.1.2013 - BU 2013, 1.
-
-1
+2
 
 A. Importo
 Art. 3
@@ -98,12 +98,12 @@ determinazione dell’aliquota contributiva per il finanziamento dell’assegno 
 di formazione e devono essere gestiti e contabilizzati separatamente rispetto alle prestazioni
 familiari della legge.
 Capitolo secondo
-3
-Lavoratori salariati di professioni non agricole e lavoratori indipendenti
 4
+Lavoratori salariati di professioni non agricole e lavoratori indipendenti
+5
 
 A. Condizioni del diritto
-5
+6
 Art. 5
 Le condizioni del diritto agli assegni per figli e di formazione per i lavoratori salariati di
 professioni non agricole e per i lavoratori indipendenti sono disciplinate dalla legislazione federale
@@ -131,7 +131,7 @@ b) sull’importo degli stessi;
 c) sulla scadenza del diritto;
 d) sui rimedi di diritto.
 III. Lavoratori indipendenti
-6
+7
 1Il lavoratore indipendente inoltra una richiesta alla Cassa di compensazione per gli
 Art. 7a
 assegni familiari presso la quale è affiliato.
@@ -140,20 +140,18 @@ a) sul suo diritto agli assegni per figli o di formazione;
 b) sull’importo degli stessi;
 c) sulla scadenza del diritto;
 d) sui rimedi di diritto.
-C. Casse di compensazione per gli assegni familiari
-3
+4
 
 Titolo modificato dalla L 27.11.2012; in vigore dal 1.1.2013 - BU 2013, 1.
 Nota marginale modificata dalla L 20.9.2010; in vigore dal 1.1.2011 - BU 2010, 435.
-5
+6
 Art. modificato dalla L 27.11.2012; in vigore dal 1.1.2013 - BU 2013, 1; precedente modifica: BU 2010,
 47.
-6
+7
 Art. introdotto dalla L 27.11.2012; in vigore dal 1.1.2013 - BU 2013, 1.
-4
+5
 
-2
-
+C. Casse di compensazione per gli assegni familiari
 Art. 8
 Sono organi d’esecuzione della legge:
 a) la Cassa cantonale di compensazione per gli assegni familiari;
@@ -178,7 +176,7 @@ b) applicano la procedura di diffida e di esecuzione nei confronti degli affilia
 c) procedono alle necessarie compensazioni fra i contributi dovuti dai loro affiliati e gli assegni
 familiari anticipati dai datori di lavoro ai loro salariati, rispettivamente procedono alle
 necessarie compensazioni fra i contributi dovuti e gli assegni familiari che spettano di diritto ai
-7
+8
 lavoratori indipendenti;
 d) vigilano sulla corretta applicazione della legge da parte dei loro affiliati;
 e) ricevono le richieste dei loro affiliati e procedono alla necessaria istruttoria;
@@ -190,11 +188,11 @@ Art. 11
 Le Casse di compensazione per gli assegni familiari tengono annualmente una
 statistica che indica separatamente:
 a) il numero dei propri affiliati (datori di lavoro, salariati il cui datore di lavoro non sottostà
-8
+9
 all’obbligo contributivo e lavoratori indipendenti);
 b) il numero degli aventi diritto agli assegni per figli;
 c) il numero degli aventi diritto agli assegni di formazione;
-9
+10
 d) la massa salariale o reddituale sulla quale sono stati riscossi i contributi nell’anno civile;
 e) il totale dei contributi riscossi nell’anno civile;
 f) il totale degli assegni per figli versati nell’anno civile,
@@ -213,25 +211,24 @@ proprie affiliazioni e di quelle comunicatele dalle altre Casse professionali ed
 compensazione per gli assegni familiari, il controllo dell’assoggettamento:
 a) dei datori di lavoro;
 b) dei salariati il cui datore di lavoro non sottostà all’obbligo contributivo.
-10
+11
 c) dei lavoratori indipendenti.
-2Una volta all’anno almeno la Cassa cantonale di compensazione per gli assegni familiari richiama
-l’attenzione degli interessati, in particolare, sull’affiliazione, sulle condizioni del diritto e sulla
-procedura.
-7
 
-Lett. modificata dalla L 27.11.2012; in vigore dal 1.1.2013 - BU 2013, 1.
-Lett. modificata dalla L 27.11.2012; in vigore dal 1.1.2013 - BU 2013, 1.
-9
-Lett. modificata dalla L 27.11.2012; in vigore dal 1.1.2013 - BU 2013, 1.
-10
-Lett. introdotta dalla L 27.11.2012; in vigore dal 1.1.2013 - BU 2013, 1.
 8
 
-3
+Lett. modificata dalla L 27.11.2012; in vigore dal 1.1.2013 - BU 2013, 1.
+Lett. modificata dalla L 27.11.2012; in vigore dal 1.1.2013 - BU 2013, 1.
+10
+Lett. modificata dalla L 27.11.2012; in vigore dal 1.1.2013 - BU 2013, 1.
+11
+Lett. introdotta dalla L 27.11.2012; in vigore dal 1.1.2013 - BU 2013, 1.
+9
 
+2Una volta all’anno almeno la Cassa cantonale di compensazione per gli assegni familiari richiama
+
+l’attenzione degli interessati, in particolare, sull’affiliazione, sulle condizioni del diritto e sulla
+procedura.
 3La Cassa cantonale di compensazione per gli assegni familiari tiene e pubblica un elenco delle
-
 Casse per gli assegni familiari autorizzate ad applicare l’ordinamento degli assegni familiari.
 4Per l’esecuzione di questi compiti, la Cassa cantonale di compensazione per gli assegni familiari
 riceve un indennizzo tramite le Casse di compensazione per gli assegni familiari
@@ -244,7 +241,7 @@ a) i datori di lavoro tenuti al pagamento dei contributi conformemente alla legi
 sull’AVS;
 b) i salariati il cui datore di lavoro non sottostà all’obbligo contributivo conformemente alla
 legislazione federale sull’AVS.
-11
+12
 c) i lavoratori indipendenti.
 2Per le condizioni, la procedura ed i termini d’affiliazione è applicabile la legislazione federale
 sull’AVS.
@@ -256,7 +253,7 @@ a) gli enti pubblici e gli enti parastatali che hanno la loro sede legale nel Ca
 b) le succursali degli enti pubblici e degli enti parastatali che hanno sede nel Cantone;
 c) i datori di lavoro, i salariati il cui datore di lavoro non sottostà all’obbligo contributivo e i
 lavoratori indipendenti che non sono affiliati ad una Cassa professionale o interprofessionale
-12
+13
 di compensazione per gli assegni familiari.
 G. Cambiamento di Cassa
 1Il passaggio da una Cassa di compensazione per gli assegni familiari ad un’altra è
@@ -274,12 +271,14 @@ riguardante l’affiliazione:
 a) dalle Casse di compensazione per gli assegni familiari interessate;
 b) dalle persone interessate.
 3Per le condizioni, la procedura ed i termini è applicabile la legislazione federale sull’AVS.
-II. Tribunale amministrativo
+14
+
+II. Tribunale cantonale amministrativo
+15
 1Contro la decisione del Consiglio di Stato è data facoltà di ricorso al Tribunale
 Art. 17
-amministrativo entro 15 giorni dall’intimazione.
-2Al procedimento è applicabile la legge di procedura per le cause amministrative del 19 aprile
-1966.
+cantonale amministrativo.
+2Al procedimento è applicabile la legge sulla procedura amministrativa del 24 settembre 2013.
 I. Annuncio delle Casse amministrate da una
 Cassa di compensazione AVS/AI/IPG
 I. Primo annuncio
@@ -288,22 +287,22 @@ Art. 18
 amministrata da una Cassa di compensazione AVS/AI/IPG che intende esercitare nel Cantone si
 annuncia entro il 31 agosto.
 2Allo scopo essa trasmette al Consiglio di Stato una notifica scritta, corredata dagli statuti.
-II. Annuncio in caso di fusione
-
-11
 12
 
 Lett. introdotta dalla L 27.11.2012; in vigore dal 1.1.2013 - BU 2013, 1.
 Lett. modificata dalla L 27.11.2012; in vigore dal 1.1.2013 - BU 2013, 1.
+14
+Nota marginale modificata dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 475.
+15
+Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 475.
+13
 
-4
-
+II. Annuncio in caso di fusione
 1In caso di fusione fra Casse professionali o interprofessionali di compensazione per gli
 Art. 19
 assegni familiari amministrate da una Cassa di compensazione AVS/AI/IPG, la Cassa che
 continua l’attività si annuncia entro il 31 agosto.
 2Allo scopo essa trasmette al Consiglio di Stato una notifica scritta, corredata dagli statuti.
-
 III. Ammissione all’esercizio nel Cantone
 1La decisione di ammissione all’esercizio nel Cantone è formalizzata tramite risoluzione
 Art. 20
@@ -324,8 +323,9 @@ affiliati;
 b) la liberazione della riserva di fluttuazione nei confronti della Cassa cantonale di
 compensazione per gli assegni familiari.
 4Contro la decisione di revoca del riconoscimento cantonale o di ammissione all’esercizio, la
-Cassa può interporre ricorso al Tribunale amministrativo entro 15 giorni dall’intimazione. Al
-procedimento è applicabile la legge di procedura per le cause amministrative del 19 aprile 1966.
+Cassa può interporre ricorso al Tribunale cantonale amministrativo; al procedimento è applicabile
+16
+la legge sulla procedura amministrativa del 24 settembre 2013.
 II. Affiliazione
 1Gli affiliati alla Cassa professionale o interprofessionale di compensazione per gli
 Art. 22
@@ -358,15 +358,18 @@ risoluzione.
 a) lo scioglimento della Cassa o la cessazione dell’attività nel Cantone;
 b) l’affiliazione d’ufficio alla Cassa cantonale di compensazione per gli assegni familiari dei suoi
 affiliati;
-c) la liberazione della riserva di fluttuazione nei confronti della Cassa cantonale di
+16
+
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 475.
+
+c)
+
+la liberazione della riserva di fluttuazione nei confronti della Cassa cantonale di
 compensazione per gli assegni familiari.
-
-5
-
 4Contro la decisione di scioglimento o di cessazione dell’attività, la Cassa può interporre ricorso al
-
-Tribunale amministrativo entro 15 giorni dall’intimazione. Al procedimento è applicabile la legge di
-procedura per le cause amministrative del 19 aprile 1966.
+Tribunale cantonale amministrativo. Al procedimento è applicabile la legge sulla procedura
+17
+amministrativa.
 5Lo scioglimento o la cessazione dell’attività hanno effetto per il 1° gennaio dell’anno seguente.
 II. Affiliazione
 Art. 25
@@ -416,22 +419,23 @@ I. Contributi degli affiliati
 Art. 30
 loro oneri tramite la riscossione di un contributo a carico dei loro affiliati.
 2Il contributo è determinato in percentuale sui salari soggetti ad imposizione AVS, rispettivamente
-13
+18
 sui redditi soggetti ad imposizione AVS nei limiti previsti dalla legislazione federale.
 3Sono considerati oneri ai sensi della presente legge:
 a) la spesa degli assegni per figli e degli assegni di formazione;
 b) la copertura delle spese di amministrazione;
 c) l’alimentazione della riserva di fluttuazione.
-4La singola Cassa di compensazione per gli assegni familiari può applicare aliquote contributive
-diverse ai redditi dei salariati sottoposti all’AVS e a quelli delle persone esercitanti un’attività
-14
-lucrativa indipendente.
-13
+17
+18
 
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 475.
 Cpv. modificato dalla L 27.11.2012; in vigore dal 1.1.2013 - BU 2013, 1.
 
-6
+4La singola Cassa di compensazione per gli assegni familiari può applicare aliquote contributive
 
+diverse ai redditi dei salariati sottoposti all’AVS e a quelli delle persone esercitanti un’attività
+19
+lucrativa indipendente.
 II. Organi competenti
 Art. 31
 La percentuale del contributo è determinata:
@@ -442,11 +446,11 @@ O. Perequazione degli oneri
 fra le Casse di
 compensazione per gli assegni familiari
 I. Principio
-15
+20
 Art. 31a È istituito il principio della perequazione degli oneri fra le Casse di compensazione per
 gli assegni familiari che esercitano nel Cantone.
 II. Competenza
-16
+21
 Art. 31b 1Il Consiglio di Stato introduce integralmente una perequazione degli oneri tra le casse,
 al più tardi entro sette anni dall’entrata in vigore della legge.
 2Il Consiglio di Stato determina le modalità di applicazione della perequazione degli oneri, ritenuto
@@ -456,7 +460,7 @@ perequazione degli oneri.
 Capitolo terzo
 Persone senza attività lucrativa
 A. Condizioni del diritto
-17
+22
 1Le condizioni del diritto agli assegni familiari per figli e di formazione per le persone
 Art. 32
 senza attività lucrativa sono disciplinate dalla legislazione federale sugli assegni familiari.
@@ -486,23 +490,24 @@ a) procede alla fissazione ed alla riscossione dei contributi presso le persone 
 lucrativa;
 b) applica la procedura di diffida e di esecuzione nei confronti degli affiliati inadempienti;
 c) provvede all’equilibrio finanziario alimentando un’adeguata riserva di fluttuazione;
-d) riceve le richieste e procede alla necessaria istruttoria;
-e) emana le decisioni e le decisioni su opposizione;
-f) gestisce le procedure ricorsuali;
-14
+19
 
 Cpv. introdotto dalla L 27.11.2012; in vigore dal 1.1.2013 - BU 2013, 1.
 Art. introdotto dalla L 27.11.2012; in vigore dal 1.1.2013 - BU 2013, 1.
-16
+21
 Art. introdotto dalla L 27.11.2012; in vigore dal 1.1.2013 - BU 2013, 1.
-17
+22
 Art. modificato dalla L 27.11.2012; in vigore dal 1.1.2013 - BU 2013, 1.
-15
+20
 
-7
-
+d)
+e)
+f)
 g)
 
+riceve le richieste e procede alla necessaria istruttoria;
+emana le decisioni e le decisioni su opposizione;
+gestisce le procedure ricorsuali;
 determina l’ammontare degli assegni familiari e provvede al versamento.
 
 II. Dati statistici
@@ -558,20 +563,20 @@ finanziario alimentando un’adeguata riserva di fluttuazione.
 2Il Consiglio di Stato determina l’ammontare minimo e massimo della riserva di fluttuazione.
 Capitolo quarto
 Aspetti organizzativi comuni al regime sui salariati, sui lavoratori indipendenti
-18
+23
 e sulle persone senza attività lucrativa
 A. Vigilanza del Cantone
 1Il Consiglio di Stato richiama la Cassa di compensazione per gli assegni familiari:
 Art. 42
-a) in caso di irregolarità di tipo organizzativo o strutturale della Cassa, rispettivamente di
-irregolarità negli aspetti contabili (contabilità e tenuta dei conti) incompatibili con una corretta
-applicazione della legge;
-18
+23
 
 Titolo modificato dalla L 27.11.2012; in vigore dal 1.1.2013 - BU 2013, 1.
 
-8
+a)
 
+in caso di irregolarità di tipo organizzativo o strutturale della Cassa, rispettivamente di
+irregolarità negli aspetti contabili (contabilità e tenuta dei conti) incompatibili con una corretta
+applicazione della legge;
 b) in caso di non corretta applicazione materiale delle disposizioni legali.
 2Il Consiglio di Stato impartisce alla Cassa le necessarie istruzioni per porvi rimedio; allo scopo il
 Consiglio di Stato le assegna un adeguato termine.
@@ -604,71 +609,15 @@ b) i conti ed il bilancio dell’esercizio precedente;
 c) i dati statistici indicati agli art. 11 (ordinamento sui salariati) e 36 (ordinamento sulle persone
 senza attività lucrativa) della legge.
 2Il rendiconto e i dati statistici devono essere inviati entro il 31 marzo dell’anno seguente.
-19
+24
 
 Capitolo quinto
 Diritto a prestazioni familiari per il periodo successivo all’estinzione
 del diritto allo stipendio
-A. Prestazioni familiari in caso di malattia
-I. Diritto
-20
-Art. 45a 1Se il salariato è impossibilitato a lavorare a causa di malattia e il suo diritto agli
-assegni familiari è estinto in applicazione dell’art. 10 cpv. 1 OAFami, egli ha ancora diritto a
-prestazioni familiari per il periodo successivo fino al dodicesimo mese dall’inizio dell’impedimento,
-anche se il diritto legale al salario è estinto.
-2Dall’importo dell’assegno è dedotta la quota-parte corrisposta allo stesso titolo dall’ente
-assicuratore.
-II. Condizioni del diritto, importo delle
-prestazioni e priorità
-21
-Art. 45b 1Per le condizioni del diritto e l’importo, alle prestazioni familiari ai salariati in malattia è
-applicabile la legislazione federale sugli assegni familiari e la relativa legislazione cantonale di
-esecuzione e complemento.
-2Il diritto agli assegni familiari o ad altre prestazioni d’assicurazione sociale per la medesima
-persona che da diritto è prioritario rispetto al diritto alle prestazioni familiari in caso di malattia.
-B. Organo di esecuzione
-22
-Art. 45c L’ordinamento sulle prestazioni familiari ai salariati in malattia è applicato dalla Cassa
-cantonale di compensazione per gli assegni familiari.
-19
-
-Capitolo introdotto dalla L 20.9.2010; in vigore dal 1.1.2011 - BU 2010, 435.
-Art. introdotto dalla L 20.9.2010; in vigore dal 1.1.2011 - BU 2010, 435.
-21
-Art. introdotto dalla L 20.9.2010; in vigore dal 1.1.2011 - BU 2010, 435.
-22
-Art. introdotto dalla L 20.9.2010; in vigore dal 1.1.2011 - BU 2010, 435.
-20
-
-9
-
-C. Procedura e contenzioso
-23
-Art. 45d 1Il salariato inoltra una richiesta alla Cassa cantonale di compensazione per gli assegni
-familiari.
-2La Cassa emana una formale decisione, con la quale si pronuncia:
-a) sul diritto alle prestazioni familiari;
-b) sull’importo delle stesse;
-c) sulla scadenza del diritto;
-d) sui rimedi di diritto.
-D. Finanziamento
-24
-Art. 45e 1Le prestazioni familiari ai salariati in malattia sono finanziate dal Cantone.
-2Le Casse di compensazione per gli assegni familiari partecipano alle spese amministrative
-proporzionalmente al numero dei figli assicurati per l’assegno per figli e l’assegno di formazione.
-E. Fondo di compensazione
 25
-Art. 45f 1Per il finanziamento e le spese amministrative delle prestazioni familiari ai salariati in
-malattia è istituito un fondo di compensazione.
-2Le Casse di compensazione per gli assegni familiari e il Cantone versano al fondo di
-compensazione l’importo di cui all’art. 45e cpv. 2 della legge.
-3Il fondo di compensazione è gestito dalla Cassa cantonale di compensazione per gli assegni
-familiari.
-F. Diritto suppletorio
-26
-Art. 45g Alle prestazioni familiari ai salariati in malattia sono applicabili, per quanto non disposto
-diversamente, le disposizioni della legge per i lavoratori salariati di professioni non agricole e la
-legislazione federale sugli assegni familiari.
+
+Art. 45a a 45g …
+
 TITOLO III
 Prestazioni familiari cantonali
 Capitolo primo
@@ -684,6 +633,13 @@ c) della legislazione federale sull’AVS;
 d) della legislazione federale sulle prestazioni complementari.
 Capitolo secondo
 Assegno integrativo
+24
+
+Capitolo introdotto dalla L 20.9.2010; in vigore dal 1.1.2011 - BU 2010, 435.
+Art. abrogati dalla L 16.12.2013; in vigore dal 1.1.2014 - BU 2014, 77; precedente modifica: BU 2010,
+435.
+25
+
 A. Condizioni
 1Richiamata la Laps, il genitore ha diritto all’assegno, per il figlio, se cumulativamente:
 Art. 47
@@ -695,23 +651,10 @@ B. Limite di età del figlio
 Art. 48
 L’assegno è riconosciuto per il figlio che non ha ancora compiuto i quindici anni.
 C. Importo massimo dell’assegno
-23
-
-Art. introdotto dalla L 20.9.2010; in vigore dal 1.1.2011 - BU 2010, 435.
-Art. introdotto dalla L 20.9.2010; in vigore dal 1.1.2011 - BU 2010, 435.
-25
-Art. introdotto dalla L 20.9.2010; in vigore dal 1.1.2011 - BU 2010, 435.
-26
-Art. introdotto dalla L 20.9.2010; in vigore dal 1.1.2011 - BU 2010, 435.
-24
-
-10
-
 1L’importo massimo dell’assegno corrisponde alle soglie di intervento per i figli definite
 Art. 49
 dalla Laps.
 2Dall’importo erogabile vanno dedotti gli eventuali assegni per figli e di formazione.
-
 D. Ricerca di un’occupazione più redditizia
 Art. 50
 Il titolare del diritto ed i membri dell’unità di riferimento di cui alla Laps devono
@@ -740,7 +683,7 @@ un’attività a tempo pieno da lui esigibile.
 3Il reddito ipotetico minimo è pari al doppio della soglia di intervento per il titolare del diritto ai sensi
 della Laps.
 B. Limite di età del figlio
-27
+26
 Art. 53
 L’assegno è riconosciuto:
 a) fino alla fine del mese di agosto dell’anno in cui l’ultimo figlio compie i tre anni, se egli li
@@ -755,6 +698,10 @@ all’assegno di età inferiore ai tre anni.
 2Dall’importo erogabile vanno dedotti gli eventuali assegni per figli e di formazione.
 Capitolo quarto
 Rimborso della spesa di collocamento del figlio
+26
+
+Art. modificato dalla L 23.1.2012; in vigore dal 1.1.2012 - BU 2012, 101.
+
 A. Definizione e genere di collocamento
 1È considerata spesa di collocamento del figlio quella che il genitore o i genitori devono
 Art. 55
@@ -768,15 +715,7 @@ B. Diritto
 Art. 56
 a) i genitori che beneficiano di un assegno integrativo o di prima infanzia e che adempiono le
 condizioni legali ed economiche per ottenere un assegno di prima infanzia;
-27
-
-Art. modificato dalla L 23.1.2012; in vigore dal 1.1.2012 - BU 2012, 101.
-
-11
-
-b)
-
-i genitori che non beneficiano di un assegno integrativo o di prima infanzia e che adempiono
+b) i genitori che non beneficiano di un assegno integrativo o di prima infanzia e che adempiono
 le condizioni legali ma non le condizioni economiche per ottenere un assegno di prima
 infanzia, per la parte di spesa che supera il loro reddito disponibile.
 2Il diritto al rimborso della spesa di collocamento del figlio presso terzi è garantito fino all’accesso
@@ -824,6 +763,7 @@ a) del vincolo di filiazione;
 b) di decesso del figlio;
 c) del rapporto instauratosi con il figlio accolto in vista di adozione.
 3Sono riservate le condizioni particolari previste dalla legge.
+
 C. Impiego conforme
 1Il pagamento dell’assegno può essere fatto a chi cura il figlio, a richiesta motivata.
 Art. 62
@@ -835,11 +775,7 @@ Art. 63
 nei tre anni precedenti la richiesta.
 2La residenza abituale non si considera interrotta se l’assenza dal Cantone è stata inferiore a
 dodici mesi consecutivi.
-
-12
-
 3In caso di interruzione, il titolare del diritto deve adempiere nuovamente la condizione relativa al
-
 periodo di carenza prima di poter inoltrare una nuova richiesta.
 E. Esclusione dal diritto
 Art. 64
@@ -888,7 +824,10 @@ revisione periodica una volta all’anno. La revisione deve avvenire nel corso d
 2La revisione si estende agli aspetti contabili (contabilità e tenuta dei conti) e all’organizzazione
 interna della Cassa, nonché all’applicazione materiale delle disposizioni legali. La revisione è
 adattata al movimento degli affari della Cassa.
-3La revisione della Cassa cantonale di compensazione per gli assegni familiari può essere
+
+3La
+
+revisione della Cassa cantonale di compensazione per gli assegni familiari può essere
 effettuata simultaneamente alla revisione della Cassa cantonale di compensazione AVS/AI/IPG.
 Capitolo sesto
 Aspetti organizzativi
@@ -900,17 +839,11 @@ compensazione per gli assegni familiari.
 a) la determinazione del diritto e il pagamento dell’assegno integrativo;
 b) la determinazione del diritto e il pagamento dell’assegno di prima infanzia;
 c) la determinazione del diritto ed il rimborso della spesa di collocamento del figlio;
-
-13
-
-d)
-
-il controllo dell’assoggettamento delle persone che esercitano un’attività lucrativa
+d) il controllo dell’assoggettamento delle persone che esercitano un’attività lucrativa
 indipendente, delle persone senza attività lucrativa, dei datori di lavoro e dei salariati il cui
 datore di lavoro non sottostà all’obbligo contributivo.
 Capitolo settimo
 Finanziamento
-
 A. Assegno integrativo
 1L’assegno integrativo è finanziato:
 Art. 73
@@ -951,6 +884,7 @@ A. Disposizione abrogativa
 Art. 77
 La legge sugli assegni di famiglia dell’11 giugno 1996 è abrogata.
 B. Entrata in vigore
+
 1Trascorso il termine per l’esercizio del diritto di referendum, la legge è pubblicata nel
 Art. 78
 Bollettino ufficiale delle leggi e degli atti esecutivi.
@@ -958,5 +892,3 @@ Bollettino ufficiale delle leggi e degli atti esecutivi.
 3Essa entra in vigore retroattivamente al 1° gennaio 2009.
 
 Pubblicata nel BU 2009, 59.
-
-14
