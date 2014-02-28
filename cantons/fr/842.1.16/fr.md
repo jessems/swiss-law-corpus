@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "842.1.16"
 title: "Verordnung über den Kantonsanteil an der Abgeltung von stationären Leistungen"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/31408/fr"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/31410/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6477"
 format: "pdf"
 ---
 
 842.1.16
 Ordonnance
-du 4 février 2013
+du 24 mars 2014
 
 fixant la part cantonale à la rémunération des prestations
 hospitalières
@@ -35,19 +35,25 @@ financement des hôpitaux privés et de ceux qui sont occasionnés par
 l’ouverture des frontières cantonales en matière d’hospitalisation. Pour que
 l’Etat puisse absorber progressivement la prise en charge de ces coûts
 supplémentaires, la part cantonale à la rémunération des prestations
-hospitalières a été fixée à 49 % pour l’année 2013. Cette part devra
+hospitalières a été fixée à 49 % pour l’année 2014. Cette part devra
 atteindre 55 % le 1er janvier 2017.
 Sur la proposition de la Direction de la santé et des affaires sociales,
 
 Arrête :
 Art. 1
 La part cantonale à la rémunération des prestations hospitalières pour les
-habitants du canton est de 49 % en 2014.
+habitants du canton est de 51 % en 2015.
 1
 
 842.1.16
 Art. 2
-Cette ordonnance entre en vigueur le 1er janvier 2014 et porte effet jusqu’au
-31 décembre 2014.
+La part cantonale à la rémunération des prestations hospitalières pour les
+habitants du canton est de 53 % en 2016.
+Art. 3
+La part cantonale à la rémunération des prestations hospitalières pour les
+habitants du canton est de 55 % en 2017.
+Art. 4
+Cette ordonnance entre en vigueur avec effet rétroactif au 1er mars 2014 et
+porte effet jusqu’au 31 décembre 2017.
 
 2
