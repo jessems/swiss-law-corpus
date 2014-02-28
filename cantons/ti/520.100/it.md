@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "520.100"
 title: "Legge sulla protezione civile"
 lang: "it"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/105599/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/105603/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20154"
 format: "pdf"
 ---
@@ -463,14 +463,15 @@ Reclamo e ricorso
 Art. 50
 del 10 marzo 1987.
 2Contro la decisione del Dipartimento è dato ricorso al Consiglio di Stato, le cui decisioni sono
-impugnabili al Tribunale amministrativo; è applicabile la legge di procedura per le cause
-amministrative del 19 aprile 1966.
+impugnabili al Tribunale amministrativo; è applicabile la legge sulla procedura amministrativa del
+18
+24 settembre 2013.
 3In deroga ai precedenti capoversi, il Consiglio di Stato decide quale ultima istanza cantonale le
 controversie impugnabili davanti alle autorità federali ai sensi della legge federale.
 4Dichiarato lo stato di necessità, tutte le decisioni sono immediatamente esecutive; i ricorsi non
 hanno effetto sospensivo.
 Responsabilità per danni
-18
+19
 Art. 51
 Il Dipartimento è competente a trattare le pretese per titolo di risarcimento danni a
 norma della legislazione federale; è applicabile la legge del 19 aprile 1966 di procedura per le
@@ -486,7 +487,7 @@ Art. 53
 Le infrazioni alla legislazione federale e cantonale in materia di protezione civile sono
 perseguite:
 a) dal Dipartimento nei casi di multa o ammonimento secondo la legge del 20 aprile 2010 di
-19
+20
 procedura per le contravvenzioni;
 b) dall’autorità giudiziaria nei casi di pena detentiva o pena pecuniaria.
 16
@@ -494,8 +495,10 @@ b) dall’autorità giudiziaria nei casi di pena detentiva o pena pecuniaria.
 Cpv. modificato dalla L 14.10.2013; in vigore dal 1.1.2014 - BU 2013, 507.
 Cpv. modificato dalla L 14.10.2013; in vigore dal 1.1.2014 - BU 2013, 507.
 18
-Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 21.
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 480.
 19
+Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 21.
+20
 Lett. modificata dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 260.
 17
 
@@ -512,10 +515,10 @@ Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è
 Art. 55
 pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne determina la data di entrata in vigore.20
+2Il Consiglio di Stato ne determina la data di entrata in vigore. 21
 
 Pubblicata nel BU 2008, 312.
 
-20
+21
 
 Entrata in vigore: 1° luglio 2008 - BU 2008, 312.
