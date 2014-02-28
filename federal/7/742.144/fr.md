@@ -5,257 +5,199 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/342"
 title: "Loi fédérale du 24 mars 2000 sur la réduction du bruit émis par les chemins de fer (LBCF)"
 short: "LBCF"
 lang: "fr"
-version: "2000-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/342/20001001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-342-20001001-fr-pdf-a.pdf"
-format: "pdf"
+version: "2014-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/342/20140301/fr/xml/fedlex-data-admin-ch-eli-cc-2000-342-20140301-fr-xml-5.xml"
+format: "akn"
 ---
 
 742.144
-Loi fédérale
-sur la réduction du bruit émis par les chemins de fer
-du 24 mars 2000 (Etat le 12 septembre 2000)
+
+Loi fédérale<br>sur la réduction du bruit émis par les chemins de fer
+
+(LBCF)[^1]
+
+du 24 mars 2000 (État le 1er mars 2014)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 74 et 87 de la Constitution1,
-vu le message du Conseil fédéral du 1er mars 19992,
+
+vu les art. 74 et 87 de la Constitution[^2],<br>vu le message du Conseil fédéral du 1er mars 1999[^3],
+
 arrête:
 
-Chapitre 1
+# Section 1 Dispositions générales[^4]
 
-Dispositions générales
+###### Art. 1[^5] Objet
 
-Art. 1
+<sup>1</sup>
 
-Objet
+La présente loi, qui complète la loi du 7 octobre 1983 sur la protection de l’environnement[^6], règle la réduction du bruit émis par les chemins de fer grâce à des mesures sur:
 
-1 La présente loi, qui complète la loi du 7 octobre 1983 sur la protection de l’envi-
+- a. les véhicules ferroviaires;
+- b. la voie;
+- c. le chemin de propagation du son;
+- d. les bâtiments existants.
 
-ronnement3, règle la réduction du bruit émis par les installations ferroviaires existantes.
-2 La protection contre le bruit sera atteinte par:
+<sup>2</sup> Elle règle en outre l’encouragement à l’investissement en faveur de technologies ferroviaires particulièrement silencieuses et les activités de recherche de l’administration fédérale dans le domaine ferroviaire (recherche).
 
-a.
+###### Art. 2 Priorités
 
-des mesures techniques destinées à limiter les émissions des véhicules ferroviaires;
+<sup>1</sup> La protection contre le bruit doit être réalisée en premier lieu par des mesures appliquées aux véhicules ferroviaires et à la voie.[^7]
 
-b.
+<sup>2</sup> Si les mesures visées à l’al. 1 ne suffisent pas, des mesures doivent être appliquées sur le chemin de propagation du son.[^8]
 
-la construction d’ouvrages antibruit destinés à limiter le bruit émis par les
-installations ferroviaires fixes existantes (mesures antibruit);
+<sup>3</sup> Les mesures prévues aux al. 1 et 2 doivent protéger, sur l’ensemble du réseau, au moins deux tiers de la population exposée au bruit nuisible ou incommodant des chemins de fer. Le tiers restant doit être protégé par l’isolation acoustique des bâtiments existants.
 
-c.
+###### Art. 3[^9] Délais
 
-l’isolation acoustique des bâtiments existants.
+<sup>1</sup> Les mesures appliquées aux véhicules ferroviaires et aux bâtiments existants ainsi que sur le chemin de propagation du son doivent être réalisées d’ici au 31 décembre 2015.
 
-Art. 2
+<sup>2</sup> Les mesures complémentaires visées à l’art. 7*a* doivent être réalisées d’ici au 31 décembre 2025.
 
-Priorités
+# Section 2 Mesures appliquées aux véhicules ferroviaires[^10]
 
-1 La protection contre le bruit doit être réalisée en premier lieu par des mesures
+###### Art. 4 Réduction du bruit
 
-techniques appliquées aux véhicules ferroviaires.
-2 Si les mesures techniques ne suffisent
+<sup>1</sup> Les mesures techniques visant à réduire le bruit émis par les véhicules ferroviaires doivent être réalisables sur le plan de la technique et de l’exploitation et être économiquement supportables.
 
-pas, des mesures antibruit doivent être
+<sup>2</sup> Le Conseil fédéral détermine ces mesures. Il tient compte des progrès de la technique.
 
-prises.
-3 Les mesures prévues aux al. 1 et 2 doivent protéger, sur l’ensemble du réseau, au
-moins deux tiers de la population exposée au bruit nuisible ou incommodant des
-chemins de fer. Le tiers restant doit être protégé par l’isolation acoustique des bâtiments existants.
+<sup>3</sup> Le Conseil fédéral fixe des valeurs limites d’émission applicables aux wagons circulant sur le réseau ferroviaire à voie normale. Ces valeurs sont applicables dès le 1<sup>er</sup> janvier 2020.[^11]
 
-RO 2000 2206
-1
-RS 101
-2
-FF 1999 4530
-3
-RS 814.01
+<sup>4</sup> Pour des motifs importants, le Conseil fédéral peut reporter de deux ans au plus l’entrée en vigueur des valeurs limites.[^12]
 
-1
+<sup>5</sup> Il peut prévoir des exceptions notamment pour les véhicules spéciaux à faible prestation kilométrique et pour les véhicules historiques.[^13]
 
-742.144
+###### Art. 5 Contributions
 
-Art. 3
+<sup>1</sup> La Confédération alloue aux ayants droit propriétaires de véhicules des contributions à fonds perdu destinées à couvrir les frais imputables des mesures techniques appliquées aux véhicules ferroviaires en exploitation. Les contributions peuvent être versées sous forme de forfait.
 
-Chemins de fer
+<sup>2</sup> Les véhicules ferroviaires conformes aux nouvelles normes de réduction du bruit bénéficient d’un traitement préférentiel en ce qui concerne le calcul de la contribution de couverture.
 
-Délais
+<sup>3</sup> Les aides financières sont allouées uniquement pour les véhicules ferroviaires qui restent en exploitation au moins jusqu’au 31 décembre 2019 ou durant les dix années qui suivent la réalisation de la mesure de protection contre le bruit. Si les véhicules en question sont mis hors service prématurément, l’aide financière doit être remboursée.[^14]
 
-Les mesures techniques appliquées aux véhicules ferroviaires devront être achevées
-d’ici au 31 décembre 2009, les mesures antibruit et l’isolation acoustique des bâtiments existants, d’ici au 31 décembre 2015.
+# Section 3 Mesures appliquées à la voie et sur le chemin de propagation du son[^15]
 
-Chapitre 2
-Section 1
+###### Art. 6 Répertoire des émissions
 
-Mesures
-Mesures techniques appliquées aux véhicules ferroviaires
+<sup>1</sup> Le Conseil fédéral établit, après avoir entendu les cantons, un répertoire des émissions sonores provenant des installations ferroviaires fixes existantes, prévisibles d’ici au 31 décembre 2015. Les mesures antibruit seront planifiées en conséquence.
 
-Art. 4
+<sup>2</sup>
 
-Réduction du bruit
+Ce faisant, le Conseil fédéral tient notamment compte:
 
-1 Les mesures techniques visant à réduire le bruit émis par les véhicules ferroviaires
+- a. de l’infrastructure qui sera en service jusqu’au 31 décembre 2015, ainsi que du volume et de la composition du trafic prévisible à cette date;
+- b. des émissions sonores prévisibles des véhicules ferroviaires.
 
-doivent être réalisables sur le plan de la technique et de l’exploitation et être économiquement supportables.
-2 Le Conseil fédéral détermine ces mesures. Il tient compte des progrès de la techni-
+###### Art. 7 Ampleur des mesures
 
-que.
-Art. 5
+<sup>1</sup> Pour les installations ferroviaires fixes existantes, les mesures appliquées à la voie et sur le chemin de propagation du son doivent garantir le respect des valeurs limites d’immission.[^16]
 
-Contributions
+<sup>2</sup> Les mesures antibruit prises par le propriétaire du fonds seront prises en compte.
 
-1 La Confédération alloue aux ayants droit propriétaires de véhicules des contribu-
+<sup>3</sup>
 
-tions à fonds perdu destinées à couvrir les frais imputables des mesures techniques
-appliquées aux véhicules ferroviaires en exploitation. Les contributions peuvent être
-versées sous forme de forfait.
-2 Les véhicules ferroviaires conformes aux nouvelles normes de réduction du bruit
-bénéficient d’un traitement préférentiel en ce qui concerne le calcul de la contribution de couverture.
-3 Aucune aide financière ne sera accordée pour les véhicules qui seront mis hors service avant 2010 ou moins de dix ans après l’instauration de ces mesures.
+L’autorité accorde des allégements lorsque:
 
-Section 2
+- a. les mesures entraîneraient des frais disproportionnés;
+- b. des intérêts prépondérants, relevant notamment de la protection des sites, de la nature et du paysage, de la sécurité du trafic ou de l’exploitation, s’opposent aux mesures.
 
-Mesures antibruit
+<sup>4</sup> Le Conseil fédéral réglemente l’évaluation de la proportionnalité des coûts.
 
-Art. 6
+<sup>5</sup> …[^17]
 
-Répertoire des émissions
+###### Art. 7a[^18] Mesures complémentaires
 
-1 Le Conseil fédéral établit, après avoir entendu les cantons, un répertoire des émis-
+<sup>1</sup> Si des allégements ont été accordés conformément à l’art. 7, al. 3, l’Office fédéral des transports peut ordonner dès 2016 des mesures applicables à la voie et d’autres mesures à réaliser sur le chemin de propagation du son.
 
-sions sonores provenant des installations ferroviaires fixes existantes, prévisibles
-d’ici au 31 décembre 2015. Les mesures antibruit seront planifiées en conséquence.
-2 Ce faisant, le Conseil fédéral tient notamment compte:
+<sup>2</sup> Le Conseil fédéral réglemente les mesures et l’évaluation de la proportionnalité des coûts.
 
-2
+###### Art. 8 Coûts
 
-a.
+La Confédération prend en charge les coûts des mesures appliquées à la voie et sur le chemin de propagation du son.[^19] Elle alloue les contributions nécessaires à fonds perdu. Celles-ci peuvent être versées sous forme de forfait.
 
-de l’infrastructure qui sera en service jusqu’au 31 décembre 2015, ainsi que
-du volume et de la composition du trafic prévisible à cette date;
+###### Art. 9 Remboursement
 
-b.
+Les coûts des mesures antibruit prises depuis 1985 par les ayants droit propriétaires seront remboursés en fonction de leur prise en compte.
 
-des émissions sonores prévisibles des véhicules ferroviaires.
+# Section 4 Isolation acoustique des bâtiments existants[^20]
 
-Réduction du bruit émis par les chemins de fer
+###### Art. 10 …[^21]
 
-Art. 7
+<sup>1</sup> Si, en raison des allégements accordés, les installations ferroviaires fixes existantes ne permettent pas de respecter les valeurs d’alarme, les propriétaires de bâtiments existants doivent isoler les fenêtres des locaux où le bruit est considéré comme sensible ou prendre des mesures similaires. La Confédération prend à sa charge le coût de ces mesures. Elle alloue les contributions nécessaires à fonds perdu.
 
-742.144
+<sup>2</sup> En cas de dépassement des valeurs limites d’immission, la Confédération alloue aux propriétaires de bâtiments existants qui isolent les fenêtres des locaux où le bruit est considéré comme sensible ou prennent des mesures similaires 50 % des moyens financiers nécessaires sous forme de contributions à fonds perdu.
 
-Ampleur des mesures
+<sup>3</sup> Les contributions peuvent être versées sous forme de forfait.
 
-1 Pour les installations ferroviaires fixes existantes, les mesures antibruit doivent ga-
+<sup>4</sup> Les bâtiments sont considérés comme existants lorsque l’autorisation de construire est entrée en force avant le 1<sup>er</sup> janvier 1985.
 
-rantir le respect des valeurs limites d’immission.
-2 Les mesures antibruit prises par le propriétaire du fonds seront prises en compte.
-3 L’autorité accorde des allégements lorsque:
+# Section 5[^22] Encouragement à l’investissement et recherche
 
-a.
+###### Art. 10a
 
-les mesures entraîneraient des frais disproportionnés;
+<sup>1</sup> La Confédération peut accorder des aides financières en vue de l’acquisition et de l’exploitation de wagons particulièrement silencieux.
 
-b.
+<sup>2</sup> Les moyens alloués à la recherche sont prélevés sur le crédit d’engagement destiné au financement de la réduction du bruit émis par les chemins de fer.
 
-des intérêts prépondérants, relevant notamment de la protection des sites, de
-la nature et du paysage, de la sécurité du trafic ou de l’exploitation,
-s’opposent aux mesures.
+# Section 6 Dispositions finales[^23]
 
-4 Le Conseil fédéral réglemente l’évaluation de la proportionnalité des coûts.
-5 Les mesures antibruit doivent être concentrées en premier lieu sur les couloirs ferroutiers.
-
-Art. 8
-
-Coûts
-
-La Confédération prend à sa charge les coûts des mesures antibruit. Elle alloue les
-contributions nécessaires à fonds perdu. Celles-ci peuvent être versées sous forme de
-forfait.
-Art. 9
-
-Remboursement
-
-Les coûts des mesures antibruit prises depuis 1985 par les ayants droit propriétaires
-seront remboursés en fonction de leur prise en compte.
-
-Section 3
-
-Isolation acoustique des bâtiments existants
-
-Art. 10
-
-Mesures et coût
-
-1 Si, en raison des allégements accordés, les installations ferroviaires fixes existantes
-
-ne permettent pas de respecter les valeurs d’alarme, les propriétaires de bâtiments
-existants doivent isoler les fenêtres des locaux où le bruit est considéré comme sensible ou prendre des mesures similaires. La Confédération prend à sa charge le coût
-de ces mesures. Elle alloue les contributions nécessaires à fonds perdu.
-2 En cas de dépassement des valeurs limites d’immission, la Confédération alloue
-aux propriétaires de bâtiments existants qui isolent les fenêtres des locaux où le bruit
-est considéré comme sensible ou prennent des mesures similaires 50 % des moyens
-financiers nécessaires sous forme de contributions à fonds perdu.
-3 Les contributions peuvent être versées sous forme de forfait.
-4 Les bâtiments sont considérés comme existants lorsque l’autorisation de construire
-est entrée en force avant le 1er janvier 1985.
-
-3
-
-742.144
-
-Chemins de fer
-
-Chapitre 3
-
-Dispositions finales
-
-Art. 11
-
-Dispositions d’exécution
+###### Art. 11 Dispositions d’exécution
 
 Le Conseil fédéral édicte les dispositions d’exécution.
-Art. 12
 
-Personnel
+###### Art. 12 Personnel
 
-1 Le Conseil fédéral peut créer les postes nécessaires à l’application de la présente
+<sup>1</sup> Le Conseil fédéral peut créer les postes nécessaires à l’application de la présente loi à l’Office fédéral des transports et à l’Office fédéral de l’environnement[^24], en dérogeant au plafonnement des effectifs prévu par la loi fédérale du 4 octobre 1974 instituant des mesures destinées à améliorer les finances fédérales[^25].
 
-loi à l’Office fédéral des transports et à l’Office fédéral de l’environnement, des forêts et du paysage, en dérogeant au plafonnement des effectifs prévu par la loi fédérale du 4 octobre 1974 instituant des mesures destinées à améliorer les finances fédérales4.
-2 Les frais relatifs au personnel sont imputés au crédit d’engagement.
+<sup>2</sup> Les frais relatifs au personnel sont imputés au crédit d’engagement.
 
-Art. 13
+###### Art. 13 Procédures et compétences
 
-Procédures et compétences
+<sup>1</sup> Les procédures et les compétences sont régies par la loi du 20 décembre 1957 sur les chemins de fer[^26].
 
-1 Les procédures et les compétences sont régies par la loi du 20 décembre 1957 sur
+<sup>2</sup> Les cantons veillent à l’application des prescriptions concernant l’isolation acoustique des bâtiments.
 
-les chemins de fer5.
-2 Les cantons veillent à l’application des prescriptions concernant l’isolation acoustique des bâtiments.
+###### Art. 14 Disposition transitoire
 
-Art. 14
+Les projets relatifs à la réduction du bruit en cours au moment de l’entrée en vigueur de la présente loi sont évaluées selon celle-ci.
 
-Disposition transitoire
+###### Art. 15 Référendum, entrée en vigueur et durée de validité
 
-Les projets relatifs à la réduction du bruit en cours au moment de l’entrée en vigueur
-de la présente loi sont évaluées selon celle-ci.
-Art. 15
+<sup>1</sup> La présente loi est sujette au référendum facultatif.
 
-Référendum, entrée en vigueur et durée de validité
+<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-1 La présente loi est sujette au référendum facultatif.
-2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-3 La présente loi
+<sup>3</sup> La présente loi a effet jusqu’au 31 décembre 2015.
 
-a effet jusqu’au 31 décembre 2015.
+<sup>4</sup> La présente loi est prorogée jusqu’au 31 décembre 2028.[^27]
 
-Date de l'entrée en vigueur: 1er octobre 20006
+Date de l’entrée en vigueur: 1<sup>er</sup> octobre 2000[^28]
 
-4
-5
-6
-
-4
-
-RS 611.010
-RS 742.101
-ACF du 29 août 2000 (RO 2000 2210)
+[^1]: Abréviation introduite par le ch. I de la LF du 27 septembre 2013, en vigueur depuis le 1er mars 2014 (RO 2014 469; FF 2013 443).
+[^2]: RS 101
+[^3]: FF 1999 4530
+[^4]: Nouvelle teneur selon le ch. I de la LF du 27 septembre 2013, en vigueur depuis le 1er mars 2014 (RO 2014 469; FF 2013 443).
+[^5]: Nouvelle teneur selon le ch. I de la LF du 27 septembre 2013, en vigueur depuis le 1er mars 2014 (RO 2014 469; FF 2013 443).
+[^6]: RS 814.01
+[^7]: Nouvelle teneur selon le ch. I de la LF du 27 septembre 2013, en vigueur depuis le 1er mars 2014 (RO 2014 469; FF 2013 443).
+[^8]: Nouvelle teneur selon le ch. I de la LF du 27 septembre 2013, en vigueur depuis le 1er mars 2014 (RO 2014 469; FF 2013 443).
+[^9]: Nouvelle teneur selon le ch. I de la LF du 27 septembre 2013, en vigueur depuis le 1er mars 2014 (RO 2014 469; FF 2013 443).
+[^10]: Nouvelle teneur selon le ch. I de la LF du 27 septembre. 2013, en vigueur depuis le 1er mars 2014 (RO 2014 469; FF 2013 443).
+[^11]: Introduit par le ch. I de la LF du 27 septembre 2013, en vigueur depuis le 1er mars 2014 (RO 2014 469; FF 2013 443).
+[^12]: Introduit par le ch. I de la LF du 27 septembre 2013, en vigueur depuis le 1er mars 2014 (RO 2014 469; FF 2013 443).
+[^13]: Introduit par le ch. I de la LF du 27 septembre 2013, en vigueur depuis le 1er mars 2014 (RO 2014 469; FF 2013 443).
+[^14]: Nouvelle teneur selon le ch. I de la LF du 27 septembre 2013, en vigueur depuis le 1er mars 2014 (RO 2014 469; FF 2013 443).
+[^15]: Nouvelle teneur selon le ch. I de la LF du 27 septembre 2013, en vigueur depuis le 1er mars 2014 (RO 2014 469; FF 2013 443).
+[^16]: Nouvelle teneur selon le ch. I de la LF du 27 septembre 2013, en vigueur depuis le 1er mars 2014 (RO 2014 469; FF 2013 443).
+[^17]: Abrogé par le ch. I de la LF du 27 septembre 2013, avec effet au 1er mars 2014 (RO 2014 469; FF 2013 443).
+[^18]: Introduit par le ch. I de la LF du 27 septembre 2013, en vigueur depuis le 1er mars 2014 (RO 2014 469; FF 2013 443).
+[^19]: Nouvelle teneur selon le ch. I de la LF du 27 septembre 2013, en vigueur depuis le 1er mars 2014 (RO 2014 469; FF 2013 443).
+[^20]: Nouvelle teneur selon le ch. I de la LF du 27 septembre 2013, en vigueur depuis le 1er mars 2014 (RO 2014 469; FF 2013 443).
+[^21]: Abrogé par le ch. I de la LF du 27 septembre 2013, avec effet au le 1er mars 2014 (RO 2014 469; FF 2013 443).
+[^22]: Introduite par le ch. I de la LF du 27 septembre 2013, en vigueur depuis le 1er mars 2014 (RO 2014 469; FF 2013 443).
+[^23]: Nouvelle teneur selon le ch. I de la LF du 27 septembre 2013, en vigueur depuis le 1er mars 2014 (RO 2014 469; FF 2013 443).
+[^24]: La désignation de l’unité administrative a été adaptée en application de l’art. 16, al. 3, de l’O du 17 novembre 2004 sur les publications officielles (RO 2004 4937).
+[^25]: RS 611.010
+[^26]: RS 742.101
+[^27]: Introduit par le ch. I de la LF du 27 septembre 2013, en vigueur depuis le 1er mars 2014 (RO 2014 469; FF 2013 443).
+[^28]: ACF du 29 août 2000
