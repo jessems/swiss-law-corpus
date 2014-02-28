@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/515"
 title: "Geschäftsreglement des Ständerates vom 20. Juni 2003 (GRS)"
 short: "GRS"
 lang: "de"
-version: "2013-11-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20131125/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-515-20131125-de-pdf-a.pdf"
+version: "2014-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20140301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-515-20140301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Geschäftsreglement des Ständerates
 171.14
 
 (GRS)
-vom 20. Juni 2003 (Stand am 25. November 2013)
+vom 20. Juni 2003 (Stand am 1. März 2014)
 
 Der Ständerat,
 gestützt auf Artikel 36 des Parlamentsgesetzes vom 13. Dezember 20021 (ParlG),
@@ -121,7 +121,8 @@ unterstützen die Präsidentin oder den Präsidenten;
 
 b.
 
-nehmen zusammen mit der Präsidentin oder dem Präsidenten die vom Gesetz dem Präsidium zugewiesenen Aufgaben wahr.
+nehmen zusammen mit der Präsidentin oder dem Präsidenten die vom
+Gesetz dem Präsidium zugewiesenen Aufgaben wahr.
 
 5 Beschlüsse des Präsidiums bedürfen der Zustimmung von mindestens zwei Mit-
 
@@ -303,7 +304,8 @@ plant die Kommissionsarbeiten;
 
 b.
 
-legt die Tagesordnung der Kommissionssitzungen fest, unter Vorbehalt anders lautender Kommissionsbeschlüsse;
+legt die Tagesordnung der Kommissionssitzungen fest, unter Vorbehalt
+anders lautender Kommissionsbeschlüsse;
 
 c.
 
@@ -390,7 +392,8 @@ Rat Bericht erstattet und die Anträge der Kommission vertritt.
 2 Die
 
 Kommission kann dem Rat einen schriftlichen Bericht unterbreiten. Ein
-schriftlicher Bericht ist notwendig, wenn kein anderes erläuterndes amtliches Dokument vorliegt.
+schriftlicher Bericht ist notwendig, wenn kein anderes erläuterndes amtliches
+Dokument vorliegt.
 
 3. Kapitel: Verfahren
 1. Abschnitt:
@@ -447,7 +450,8 @@ Zuweisung
 Vorberatung zugewiesen.
 2 Ein Bericht des Bundesrates kann der zuständigen Kommission zur direkten Erle-
 
-digung zugewiesen werden. Die Kommission kann dem Büro beantragen, die Behandlung des Berichtes in das Sessionsprogramm aufzunehmen.
+digung zugewiesen werden. Die Kommission kann dem Büro beantragen, die
+Behandlung des Berichtes in das Sessionsprogramm aufzunehmen.
 Art. 19
 
 Überprüfung auf formale Rechtmässigkeit
@@ -572,7 +576,8 @@ Erklärung des Ständerates
 zu wichtigen Ereignissen oder Problemen der Aussen- oder Innenpolitik eine Erklärung abgeben.
 2 Der Rat kann beschliessen, über den Entwurf zu einer Erklärung eine Diskussion
 
-zu führen. Er kann den Entwurf annehmen, ablehnen oder an die Kommission zurückweisen.
+zu führen. Er kann den Entwurf annehmen, ablehnen oder an die Kommission
+zurückweisen.
 3 Der Entwurf zu einer Erklärung wird abgeschrieben, wenn er nicht in der laufen-
 
 den oder nächsten Session behandelt wird.
@@ -635,32 +640,25 @@ Art. 30
 
 Protokoll
 
-1 Die Ratssekretärin oder der Ratssekretär erstellt für jede Sitzung ein Protokoll in
+1 In den Fällen nach Artikel 44 Absatz 2 erstellt die Ratssekretärin oder der Rats-
 
-der Sprache der Präsidentin oder des Präsidenten. Das Protokoll nennt:
+sekretär ein Protokoll in der Sprache der Präsidentin oder des Präsidenten. Das
+Protokoll nennt:
 a.
 
-die behandelten und zurückgezogenen Beratungsgegenstände;
+die behandelten Beratungsgegenstände;
 
 b.
 
-die Namen der Rednerinnen und Redner;
+die Anträge;
 
 c.
 
-die Anträge;
+das Ergebnis der Abstimmungen und Wahlen;
 
 d.
 
-das Ergebnis der Abstimmungen und Wahlen;
-
-e.
-
-die entschuldigten Ratsmitglieder;
-
-f.
-
-die Mitteilungen der Präsidentin oder des Präsidenten.
+die entschuldigten Ratsmitglieder.10
 
 2 Die Präsidentin oder der Präsident genehmigt das Protokoll.
 
@@ -673,7 +671,7 @@ a.
 
 vor Wahlen, Gesamt- und Schlussabstimmungen sowie Abstimmungen, bei
 denen die Zustimmung der Mehrheit der Ratsmitglieder gemäss Artikel 159
-Absatz 3 der Bundesverfassung10 erforderlich ist;
+Absatz 3 der Bundesverfassung11 erforderlich ist;
 
 b.
 
@@ -691,9 +689,11 @@ Namensaufruf statt.
 der Sitzung mit, wenn sie an der Teilnahme verhindert sind.
 
 10
+11
 
 10
 
+Fassung gemäss Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
 SR 101
 
 Geschäftsreglement des Ständerates
@@ -764,19 +764,19 @@ Persönliche Erklärung
 Jedes Ratsmitglied kann eine kurze persönliche Erklärung abgeben; mit dieser darf
 es auf eine Äusserung antworten, die sich auf seine Person bezogen hat, oder seine
 eigenen Ausführungen richtig stellen.
+
+11
+
+171.14
 Art. 37
+
+Bundesversammlung
 
 Eintreten und Detailberatung
 
 1 Der Rat kann auf die Eintretensdebatte verzichten, sofern keine Anträge auf Nicht-
 
 eintreten gestellt sind.
-11
-
-171.14
-
-Bundesversammlung
-
 2 Er kann beschliessen, einen Beratungsgegenstand artikelweise, abschnittweise oder
 
 in seiner Gesamtheit zu beraten.
@@ -825,35 +825,118 @@ Fragestellung
 Vor der Abstimmung gibt die Präsidentin oder der Präsident eine kurze Übersicht
 über die vorhandenen Anträge und beantragt dem Rat die Fragestellung und die
 Reihenfolge der Abstimmungen nach den Artikeln 78 und 79 ParlG.
-Art. 43
-
-Stimmenthaltung und Begründung der Stimmabgabe
-
-1 Kein Ratsmitglied ist zur Stimmabgabe verpflichtet.
 
 12
 
 Geschäftsreglement des Ständerates
 
+Art. 43
+
 171.14
 
+Stimmenthaltung und Begründung der Stimmabgabe
+
+1 Kein Ratsmitglied ist zur Stimmabgabe verpflichtet.
 2 Jedes Ratsmitglied kann vor der Gesamt- und vor der Schlussabstimmung über
 
 einen Erlassentwurf sowie vor einer Abstimmung, in welcher die Zustimmung der
-Mehrheit der Ratsmitglieder nach Artikel 159 Absatz 3 der Bundesverfassung11
+Mehrheit der Ratsmitglieder nach Artikel 159 Absatz 3 der Bundesverfassung12
 erforderlich ist, seine Stimmabgabe oder Stimmenthaltung kurz begründen.
-Art. 44
+Art. 4413
 
 Stimmabgabe
 
-Die Stimmabgabe erfolgt durch Handerheben.
+1 Jedes Ratsmitglied stimmt von seinem Pult aus mit dem elektronischen Abstim-
+
+mungssystem.
+2 Bei geheimer Beratung oder falls die elektronische Abstimmungsanlage defekt ist,
+
+erfolgt die Stimmabgabe durch Handerheben oder unter Namensaufruf.
+Art. 44a14
+
+Erfassung und Veröffentlichung der Abstimmungsdaten
+
+1 Das
+
+elektronische Abstimmungssystem zählt und speichert die abgegebenen
+Stimmen bei jeder Abstimmung.
+
+2 Das Stimmverhalten der Ratsmitglieder und das Ergebnis werden auf elektroni-
+
+schen Anzeigetafeln angezeigt.
+3 Die Präsidentin oder der Präsident gibt das Ergebnis bekannt.
+4 Das Ergebnis wird in Form einer Namensliste veröffentlicht:
+
+a.
+
+bei Gesamtabstimmungen;
+
+b.
+
+bei Schlussabstimmungen;
+
+c.
+
+bei Abstimmungen über Bestimmungen, für deren Annahme die Mehrheit
+der Ratsmitglieder gemäss Artikel 159 Absatz 3 der Bundesverfassung15 erforderlich ist;
+
+d.
+
+wenn mindestens zehn Ratsmitglieder dies verlangen.
+
+5 Auf der Namensliste wird für jedes Ratsmitglied vermerkt, ob es:
+
+12
+13
+14
+15
+
+a.
+
+Ja stimmt;
+
+b.
+
+Nein stimmt;
+
+c.
+
+sich der Stimme enthält;
+
+d.
+
+an der Abstimmung nicht teilnimmt; oder
+
+e.
+
+entschuldigt ist.
+
+SR 101
+Fassung gemäss Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
+Eingefügt durch Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
+SR 101
+
+13
+
+171.14
+
+Bundesversammlung
+
+6 Als entschuldigt gilt, wer sich spätestens bis zu Sitzungsbeginn für einen ganzen
+
+Sitzungstag aufgrund eines Auftrages einer ständigen Delegation gemäss Artikel 60
+ParlG oder wegen Mutterschaft, Unfall oder Krankheit abgemeldet hat.
+7 Das Büro kann auf Gesuch hin eine wissenschaftliche Auswertung der nicht veröf-
+
+fentlichten Abstimmungsergebnisse bewilligen.
 Art. 45
 
-Feststellung des Ergebnisses
+Stimmabgabe durch Handerheben16
 
-1 Auf das Zählen der Stimmen kann verzichtet werden, wenn das Ergebnis einer
+1 Bei Stimmabgabe durch Handerheben nach Artikel 44 Absatz 2 kann auf das
 
-Abstimmung offensichtlich ist.
+Zählen der Stimmen verzichtet werden, wenn das Ergebnis einer Abstimmung
+offensichtlich ist.17
 2 Die Stimmenzahlen und die Enthaltungen sind in jedem Fall zu ermitteln bei:
 
 a.
@@ -867,25 +950,45 @@ Schlussabstimmungen;
 c.
 
 Abstimmungen, bei denen die Zustimmung der Mehrheit der Ratsmitglieder
-gemäss Artikel 159 Absatz 3 der Bundesverfassung12 erforderlich ist.
+gemäss Artikel 159 Absatz 3 der Bundesverfassung18 erforderlich ist.
 
-Art. 46
+Art. 4619
 
 Namensaufruf
 
-1 Die Abstimmung findet unter Namensaufruf statt, wenn mindestens zehn Ratsmit-
+1 Die Stimmabgabe findet in den Fällen nach Artikel 44 Absatz 2 unter Namens-
 
-glieder es verlangen.
-2 Bei
+aufruf statt, wenn einem entsprechenden Ordnungsantrag mindestens zehn Ratsmitglieder zustimmen.
+2 Bei der Stimmabgabe unter Namensaufruf ruft die Ratssekretärin oder der Rats-
 
-der Abstimmung unter Namensaufruf antworten die Ratsmitglieder in der
-alphabetischen Reihenfolge ihrer Namen auf die von der Präsidentin oder vom
-Präsidenten vorgelegte Abstimmungsfrage von ihrem Platz aus mit «Ja», «Nein»
-oder «Enthaltung».
-
+sekretär die Ratsmitglieder in der alphabetischen Reihenfolge ihrer Namen auf.
+Diese antworten auf die von der Präsidentin oder vom Präsidenten vorgelegte
+Abstimmungsfrage von ihrem Platz aus mit «Ja», «Nein» oder «Enthaltung».
 3 Es zählt nur die Stimme, die unmittelbar nach der Verlesung des einzelnen Namens
 
 abgegeben wird.
+4 Nach jeder Antwort teilt die Ratssekretärin oder der Ratssekretär das Zwischen-
+
+ergebnis mit.
+5 Das Ergebnis wird in Form einer Namensliste veröffentlicht; ausgenommen sind
+
+geheime Beratungen.
+
+16
+17
+18
+19
+
+14
+
+Fassung gemäss Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
+Fassung gemäss Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
+SR 101
+Fassung gemäss Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
+
+Geschäftsreglement des Ständerates
+
+171.14
 
 4. Kapitel: Hausrecht
 Art. 47
@@ -893,9 +996,6 @@ Art. 47
 Zutritt zum Ratssaal und zu seinen Vorzimmern
 
 1 Zum Ratssaal und zu seinen Vorzimmern haben während der Sessionen Zutritt:
-
-11
-12
 
 a.
 
@@ -908,15 +1008,6 @@ die Mitglieder des Bundesrates und die Bundeskanzlerin oder der Bundeskanzler;
 c.
 
 das Mitglied des Bundesgerichts, das bei Beratungsgegenständen nach Artikel 162 Absatz 2 ParlG die eidgenössischen Gerichte vertritt;
-
-SR 101
-SR 101
-
-13
-
-171.14
-
-Bundesversammlung
 
 d.
 
@@ -966,22 +1057,23 @@ Ratssaal.
 
 dem Ratssaal oder Besucherinnen und Besucher von der Tribüne, wenn sie sich trotz
 Mahnung weiterhin ungebührlich benehmen oder die Ruhe stören.
+
+15
+
+171.14
+
+Bundesversammlung
+
 4 Die Präsidentin oder der Präsident unterbricht die Sitzung, wenn die Ordnung im
 
 Ratssaal oder auf den Tribünen nicht unverzüglich wiederhergestellt werden kann.
-
-14
-
-Geschäftsreglement des Ständerates
-
-171.14
 
 5. Kapitel: Schlussbestimmungen
 Art. 49
 
 Aufhebung bisherigen Rechts
 
-Das Geschäftsreglement des Ständerates vom 24. September 198613 wird aufgehoben.
+Das Geschäftsreglement des Ständerates vom 24. September 198620 wird aufgehoben.
 Art. 50
 
 Inkrafttreten
@@ -989,15 +1081,9 @@ Inkrafttreten
 Dieses Reglement tritt zusammen mit dem Parlamentsgesetz auf den 1. Dezember
 2003 in Kraft.
 
-13
-
-[AS 1987 2, 1991 2340, 1994 2151, 1995 4360, 1997 1475, 1998 785, 1999 2614,
-2000 1 und 241]
-
-15
-
-171.14
+20
 
 16
 
-Bundesversammlung
+[AS 1987 2, 1991 2340, 1994 2151, 1995 4360, 1997 1475, 1998 785, 1999 2614,
+2000 1 und 241]
