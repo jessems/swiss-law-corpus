@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "725.100"
 title: "Legge sulle strade"
 lang: "it"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/116488/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/116495/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21252"
 format: "pdf"
 ---
 
-7.2.1.2
+725.100
+
 Legge
 sulle strade1
 (del 23 marzo 1983)
@@ -33,9 +34,8 @@ motore o dei pedoni.
 possono essere usate da una cerchia indeterminata di persone.
 4…3
 Delimitazione delle strade
-4
 1Fanno parte delle strade pubbliche, oltre al corpo stradale, tutti gli impianti necessari a
-Art. 3
+Art. 34
 un’adeguata sistemazione tecnica delle medesime, come i manufatti, i raccordi, le fermate dei
 mezzi di trasporto pubblico, le aree di sosta e di servizio, gli impianti di sicurezza, i centri e le
 attrezzature per l’esercizio e la manutenzione, le opere di protezione esterna e quelle di raccolta e
@@ -45,61 +45,44 @@ ragionevolmente pretendere che il confinante le utilizzi.
 destinate al traffico veicolare, quali i posteggi d’interscambio, i terminali bus, i centri di
 manutenzione e di polizia, i posti doganali e i centri per il traffico pesante.
 Attribuzioni generali
-5
-a) strade cantonali
-6
-1
-Art. 4
-Il Cantone provvede alla costruzione, alla sistemazione e alla manutenzione delle
+a) strade cantonali5
+1Il Cantone provvede alla costruzione, alla sistemazione e alla manutenzione delle
+Art. 46
 strade d’importanza generale, come le strade che collegano i grandi poli di traffico, quelle che
 assicurano i più importanti collegamenti interregionali e regionali e quelle che garantiscono il
 collegamento dell’abitato principale di un Comune col resto della rete viaria cantonale.
 2Il Cantone può delegare ai comuni o ad altri enti pubblici, con il loro accordo, determinati compiti
 cantonali.
-7
-
-b) strade locali
-8
-1I comuni e gli altri enti locali provvedono alla costruzione, alla sistemazione e alla
-Art. 5
-manutenzione delle altre strade, come le strade di raccolta e distribuzione del traffico, quelle che
-garantiscono i collegamenti locali e quelle che servono l’insieme dei fondi.
-2Il Cantone può sostituirsi ai comuni o agli altri enti locali nell’adempimento dei loro compiti.
-Catasto delle strade
-1
+b) strade locali7
 
 Legge modificata e riordinata dalla L 12.4.2006; in vigore dal 1.1.2007 - BU 2006, 436. Vedi inoltre il
 messaggio 11 febbraio 2003 n. 5361 e il rapporto 25 agosto 2005 n. 5361. Precedenti modifiche: vedi
 note in calce alla legge.
-2
-Cpv. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-3
-Cpv. abrogato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-4
-Art. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-5
-Nota marginale modificata dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-6
-Art. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-7
-Nota marginale modificata dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-8
-Art. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+2 Cpv. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+3 Cpv. abrogato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+4 Art. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+5 Nota marginale modificata dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+6 Art. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+7 Nota marginale modificata dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+1
 
 1
 
-9
+725.100
+1I comuni e gli altri enti locali provvedono alla costruzione, alla sistemazione e alla
+Art. 58
+manutenzione delle altre strade, come le strade di raccolta e distribuzione del traffico, quelle che
+garantiscono i collegamenti locali e quelle che servono l’insieme dei fondi.
+2Il Cantone può sostituirsi ai comuni o agli altri enti locali nell’adempimento dei loro compiti.
 
-1Il Consiglio di Stato allestisce e tiene aggiornato un catasto delle strade cantonali.
-Art. 5a
+Catasto delle strade
+Art. 5a9 1Il Consiglio di Stato allestisce e tiene aggiornato un catasto delle strade cantonali.
 2Nel catasto sono definiti il tracciato e le principali caratteristiche tecniche di ogni tratto di strada
 cantonale.
 3Esso è pubblico e ha soltanto un valore informativo.
-
 Concezione delle strade
-10
 1Le strade devono essere concepite secondo metodi tecnici progrediti e con criteri
-Art. 6
+Art. 610
 economici.
 2Devono in particolare essere prese le misure necessarie alla sicurezza dell’opera, delle persone e
 dei beni, curati gli elementi tecnico-architettonici e limitate al massimo le cause di disturbo del
@@ -113,9 +96,7 @@ da associazioni professionali.
 6Nell’esecuzione di lavori importanti di sistemazione della rete di strade cantonali, di regola devono
 essere favoriti i provvedimenti atti a migliorare la mobilità lenta.
 Distanza dalle strade
-11
-1Le distanze dalle strade, da mantenere per la realizzazione di edifici o impianti, sono
-Art. 6a
+Art. 6a11 1Le distanze dalle strade, da mantenere per la realizzazione di edifici o impianti, sono
 indicate nei piani regolatori mediante delle linee di arretramento. Di regola, riservate le norme
 speciali applicabili all’interno dei nuclei, per le strade cantonali tali linee sono fissate a quattro metri
 dal ciglio.
@@ -129,66 +110,49 @@ pregiudicata.
 può essere menzionata nel registro fondiario a cura dell’ente pubblico.
 Capitolo II
 Pianificazione delle strade
-12
-
-Strade cantonali
-13
+Strade cantonali12
 1Il piano cantonale dei trasporti previsto dalla legge sul coordinamento pianificatorio e
-Art. 7
+Art. 713
 finanziario in materia di infrastrutture e di servizi di trasporto del 12 marzo 1997 è lo strumento per
 promuovere ed organizzare la politica cantonale anche in materia stradale.
 2Il progetto stradale previsto all’art. 10 deve essere allestito ed attuato secondo la pianificazione di
 cui al cpv. 1.
-14
-
-Strade locali
-15
-Art. 8
+Strade locali14
+Art. 815
 I comuni provvedono alla pianificazione delle strade locali nell’ambito del Piano
 regolatore, vegliando in particolare al coordinamento con la pianificazione di ordine superiore e dei
 comuni vicini.
+Art. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+Art. introdotto dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+10 Art. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+11 Art. introdotto dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+12 Nota marginale modificata dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+13 Art. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+14 Nota marginale modificata dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+15 Art. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+8
+9
+
+2
+
+725.100
 Informazione e partecipazione
-16
-1Nell’ambito della pianificazione delle strade il Cantone e i comuni assicurano
-Art. 8a
+Art. 8a16 1Nell’ambito della pianificazione delle strade il Cantone e i comuni assicurano
 un’adeguata informazione e partecipazione della popolazione ai sensi dell’art. 4 della legge
 federale sulla pianificazione del territorio del 22 giugno 1979.
 2Essi possono prescindere da questa fase in particolare quando non siano previsti cambiamenti
 della funzione di una strada già pianificata.
 Capitolo III
 Costruzioni delle strade
-9
-
-Art. introdotto dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-Art. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-11
-Art. introdotto dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-12
-Nota marginale modificata dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-13
-Art. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-14
-Nota marginale modificata dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-15
-Art. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-16
-Art. introdotto dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-10
-
-2
-
 A. Strade cantonali
 Competenze
-17
 1La costruzione delle strade cantonali è di competenza del Consiglio di Stato.
-Art. 9
+Art. 917
 2Ai comuni e ad altri enti pubblici può essere delegato, con il loro accordo, la progettazione, la
 pubblicazione e la realizzazione di opere stradali cantonali. Per queste opere è applicabile la
 procedura di progetto stradale comunale di cui agli art. 30 e seguenti.
 Progetto stradale
-18
-1Il progetto stradale costituisce lo strumento per pianificare e realizzare le strade
-Art. 10
+Art. 1018 1Il progetto stradale costituisce lo strumento per pianificare e realizzare le strade
 cantonali.
 2Il progetto stradale indica:
 a) il tracciato delle strade, l’assetto, lo sviluppo planimetrico e altimetrico, le opere previste,
@@ -199,22 +163,17 @@ c) le altre attrezzature e gli altri impianti previsti dall’art. 3.
 3Il progetto stradale è allestito dal Dipartimento con la collaborazione dei comuni interessati. Esso
 è coordinato con il progetto della relativa segnaletica.
 Salvaguardia della disponibilità dell’area stradale
-19
-Art. 11
-La disponibilità dell’area stradale può essere salvaguardata mediante le misure di
+Art. 1119 La disponibilità dell’area stradale può essere salvaguardata mediante le misure di
 salvaguardia della pianificazione previste dalla Lst.
 Zona di riserva stradale
-20
-Art. 11a 1Il Consiglio di Stato può destinare a strada le superfici necessarie per la futura
+Art. 11a20 1Il Consiglio di Stato può destinare a strada le superfici necessarie per la futura
 realizzazione di opere stradali tramite lo strumento del piano di utilizzazione cantonale ai sensi
 degli art. 44 e seguenti LST.
 2La zona di riserva stradale ha l’effetto di riservare definitivamente le superfici necessarie senza
 conferire all’opera pubblica utilità.
 Finanziamento
 a) principio
-21
-Art. 12
-Il Cantone provvede al finanziamento della costruzione e della sistemazione delle strade
+Art. 1221 Il Cantone provvede al finanziamento della costruzione e della sistemazione delle strade
 cantonali con mezzi propri, contributi singoli e globali della Confederazione, contributi dei Comuni e
 contributi di miglioria.
 b) contributo dei Comuni
@@ -223,44 +182,35 @@ Art. 13
 un vantaggio, come il miglioramento della viabilità, la soppressione o la riduzione delle immissioni,
 la sicurezza della circolazione locale e la possibilità di una migliore utilizzazione dei fondi.
 2Nello stabilire il contributo si deve tenere conto del vantaggio e della capacità economica del
-22
-Comune.
+Comune.22
+Art. introdotto dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+Art. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+18 Art. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+19 Art. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554; precedente modifica: BU
+2011, 542.
+20 Art. introdotto dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+21 Art. modificato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 715.
+22 Cpv. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+16
+17
+
+3
+
+725.100
 3L’ammontare del contributo comunale non può superare il 50% della spesa, dedotti eventuali
+
 sussidi federali.
 4Il contributo è dovuto di regola a opera ultimata, sulla scorta della liquidazione finale approvata dal
 Consiglio di Stato.
 5Quando l’ammontare è di una certa importanza possono essere chiesti acconti, calcolati sulla
 scorta del preventivo o di liquidazioni provvisorie.
 c) contributi di miglioria
-23
-Art. 13a 1Nel caso in cui una nuova opera procuri dei vantaggi particolari il Cantone è tenuto a
+Art. 13a23 1Nel caso in cui una nuova opera procuri dei vantaggi particolari il Cantone è tenuto a
 prelevare contributi di miglioria conformemente alla legge sui contributi di miglioria del 24 aprile
 1996.
 2Costituiscono segnatamente dei vantaggi particolari:
 a) la realizzazione di accessi a fondi privati;
-
-17
-
-Art. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-Art. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-19
-Art. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554; precedente modifica: BU
-2011, 542.
-20
-Art. introdotto dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-21
-Art. modificato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 715.
-22
-Cpv. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-23
-Art. introdotto dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-18
-
-3
-
-b)
-
-la costruzione di rotonde e altre sistemazioni stradali che favoriscono l’accesso ai fondi di terzi
+b) la costruzione di rotonde e altre sistemazioni stradali che favoriscono l’accesso ai fondi di terzi
 o che sono necessarie per rendere compatibile il traffico generato dalle opere di terzi con
 quello delle strade cantonali.
 3La procedura di approvazione della convenzione prevista dall’art. 14 cpv. 2 della legge sui
@@ -275,8 +225,8 @@ d) stanziamento dei crediti ed evasione dei ricorsi
 1Il Gran Consiglio decide sui ricorsi e vota i crediti necessari nonché i relativi piani di
 Art. 15
 finanziamento. La richiesta di credito deve essere accompagnata dal progetto stradale.
-2Il Consiglio di Stato è competente per i crediti inferiori a fr. 500'000.-- e per decidere sui relativi
-ricorsi dei comuni.
+2Se i crediti sono stanziati dal Consiglio di Stato, lo stesso è competente per decidere sui relativi
+ricorsi dei comuni.24
 Procedura d’approvazione del
 progetto stradale: avvio e diritto applicabile
 1Approvati i crediti necessari ed i relativi piani di finanziamento, il Dipartimento dà avvio
@@ -305,9 +255,18 @@ b) pubblicazione
 1Ottenuta l’autorizzazione dal Consiglio di Stato, il Dipartimento pubblica il progetto
 Art. 18
 stradale presso le cancellerie dei comuni, dove è previsto d’eseguire l’opera, per 30 giorni, durante
+i quali chiunque abbia interesse può prenderne conoscenza.25
+Art. introdotto dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+Cpv. modificato dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 15.
+25 Cpv. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+23
 24
-i quali chiunque abbia interesse può prenderne conoscenza.
+
+4
+
+725.100
 2Le mutazioni dello stato dei luoghi conseguenti all’opera devono essere adeguatamente indicate
+
 sul terreno con picchetti e modine.
 3Preliminarmente è pubblicato un avviso sul Foglio ufficiale ed agli albi dei Comuni interessati, nel
 quale si rendono noti:
@@ -326,15 +285,7 @@ c) avviso personale
 Art. 19
 intimata la diffida di cui all’art. 18 cpv. 3 lett. b, unitamente ad un estratto della tabella
 d’espropriazione concernente i fondi e i diritti del destinatario.
-24
-
-Cpv. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-
-4
-
-2Per
-
-gli interessati che ricevono l’avviso personale dopo la pubblicazione, il termine per le
+2Per gli interessati che ricevono l’avviso personale dopo la pubblicazione, il termine per le
 notificazioni decorre dall’intimazione dell’avviso.
 d) opposizioni
 1Nel termine di pubblicazione ogni persona che dimostri un interesse legittimo può fare
@@ -363,9 +314,7 @@ opposizioni alla pubblica utilità e sulle domande di modificazione dei piani.
 2Può approvare progetti a tappe, se la loro trattazione separata non pregiudica la valutazione
 globale del progetto.
 2. Procedura semplificata
-25
-1La procedura semplificata di approvazione del progetto stradale è applicata a:
-Art. 24
+Art. 2426 1La procedura semplificata di approvazione del progetto stradale è applicata a:
 a) progetti di costruzioni e impianti limitati localmente e che concernono pochi interessati
 chiaramente individuabili;
 b) costruzioni e impianti la cui modifica non altera in maniera sostanziale l’aspetto esterno, non
@@ -377,7 +326,14 @@ pochi interessati chiaramente individuabili.
 2In caso di dubbio è eseguita la procedura ordinaria.
 3Il progetto stradale non è pubblicato né depositato pubblicamente. Il Dipartimento può ordinare il
 picchettamento e la modinatura.
+26
+
+Art. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+5
+
+725.100
 4Il Dipartimento notifica il progetto stradale ai Comuni e ai proprietari interessati, sempre che non
+
 abbiano dato precedentemente il loro consenso scritto. Nel contempo esso pubblica sul Foglio
 ufficiale e all’albo comunale un avviso contenente una descrizione dell’opera, l’intenzione di
 realizzarla tramite procedura semplificata e la possibilità per ogni interessato di formulare
@@ -388,40 +344,28 @@ Dipartimento approva il progetto stradale mediante una decisione immediatamente 
 il progetto stradale.
 7Per il resto si applicano le disposizioni della procedura ordinaria.
 3. Ricorso
-Art. 25
-La decisione di approvazione del progetto stradale e le altre decisioni del Consiglio di
+Art. 2527 La decisione di approvazione del progetto stradale e le altre decisioni del Consiglio di
 Stato possono essere impugnate dinanzi al Tribunale cantonale amministrativo nel termine di 30
-giorni. Il Tribunale decide con piena cognizione. Per il resto valgono le norme della legge di
-procedura per le cause amministrative (LPAmm).
+giorni. Il Tribunale decide con piena cognizione. Per il resto valgono le norme della legge sulla
+procedura amministrativa del 24 settembre 2013.
 4. Acquisto del terreno
 1Quando l’acquisto dei terreni e degli altri diritti necessari per la realizzazione del
 Art. 26
 progetto stradale non possa aver luogo bonalmente, dopo la conclusione della procedura
 d’approvazione del progetto stradale si esegue la procedura d’espropriazione ai sensi della Lespr.
 Vengono discusse soltanto le pretese annunciate, riservato l’art. 32 Lespr.
-
-25
-
-Art. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-
-5
-
 2Il Dipartimento trasmette al Tribunale d’espropriazione il progetto approvato, il piano dei fondi
-
 toccati dall’espropriazione, la tabella d’espropriazione e le pretese annunciate.
 3Il Tribunale d’espropriazione può autorizzare l’anticipata immissione in possesso sulla base della
 decisione d’approvazione del progetto stradale esecutiva. Si presume che, senza l’anticipata
 immissione in possesso, l’espropriante subirebbe un significativo pregiudizio. Per il resto si
-26
-applicano gli art. 51, 52 e 53 Lespr.
+applicano gli art. 51, 52 e 53 Lespr.28
 4Se è in corso un raggruppamento, lo Stato può chiedere l’attribuzione dei terreni necessari per
 l’esecuzione di tutte le opere previste dal piano direttore nel quadro della procedura prevista
 dall’art. 22 della Legge sul raggruppamento e la permuta dei terreni.
 Altri oneri comunali
 a) Immissione acque nelle canalizzazioni
-27
-Art. 27
-I comuni e gli altri enti pubblici devono tollerare nelle loro canalizzazioni lo scolo delle
+Art. 2729 I comuni e gli altri enti pubblici devono tollerare nelle loro canalizzazioni lo scolo delle
 acque delle strade cantonali nella misura in cui le canalizzazioni esistenti lo permettono;
 l’immissione è esente da tasse.
 b) impianti di illuminazione
@@ -431,9 +375,7 @@ Comuni.
 2Il Cantone esegue gli impianti nell’interesse della sicurezza della circolazione al di fuori delle zone
 edificabili; casi particolari possono essere regolati mediante apposite convenzioni.
 Sussidi ai Comuni ed altri Enti pubblici
-28
-1Il Cantone può sussidiare, nei limiti di credito stanziati, la costruzione di opere di
-Art. 29
+Art. 2930 1Il Cantone può sussidiare, nei limiti di credito stanziati, la costruzione di opere di
 moderazione del traffico, di sopra e sottopassi e l’impianto di segnali luminosi eseguiti dai Comuni
 sulle strade cantonali, fino ad un massimo del 50%, quando queste opere giovano in maniera
 rilevante alla sicurezza e alla fluidità della circolazione.
@@ -443,11 +385,22 @@ della spesa, della capacità finanziaria e di ogni altra possibilità di finanzi
 preventivo.
 B. Strade comunali
 Progetto stradale comunale
+Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 481.
+Cpv. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+29 Art. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+30 Art. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+27
+28
+
+6
+
+725.100
 1Approvati i crediti necessari ed i relativi piani di finanziamento, il Municipio dà avvio alla
 Art. 30
 procedura d’approvazione del progetto stradale comunale.
 2Il progetto stradale comunale indica quanto previsto all’art. 10 cpv. 2 lett. a e b.
 3Esso deve essere corredato dagli atti elencati all’art. 17 cpv. 1.
+
 Procedura
 a) principio
 1Oltre a quanto stabilito dagli art. da 32 a 35, si applicano per analogia gli art. 16 cpv. 2
@@ -460,47 +413,22 @@ b) pubblicazione
 1Il Municipio pubblica il progetto stradale comunale presso la cancelleria comunale per
 Art. 32
 30 giorni, durante i quali chiunque abbia interesse può prenderne conoscenza. Gli atti sono pure
-29
-inviati al Dipartimento.
+inviati al Dipartimento.31
 2Le richieste di cui all’art. 18 cpv. 3 lett. b devono essere notificate al Municipio.
 c) opposizioni
-30
-1Non sono ammesse opposizioni su oggetti già decisi con l’approvazione dei piani
-Art. 33
+Art. 3332 1Non sono ammesse opposizioni su oggetti già decisi con l’approvazione dei piani
 regolatori, ed in particolare sulla pubblica utilità.
 2Al Dipartimento è riconosciuta la facoltà di formulare opposizione. Si applica per analogia l’art. 7
 della legge edilizia cantonale del 13 marzo 1991.
-
-26
-
-Cpv. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-Art. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-28
-Art. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-29
-Cpv. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-30
-Art. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554; precedente modifica: BU
-2009, 79.
-27
-
-6
-
-3Per
-
-l’esame del progetto stradale comunale il Dipartimento può prelevare una tassa
+3Per l’esame del progetto stradale comunale il Dipartimento può prelevare una tassa
 amministrativa da un minimo di fr. 100.– ad un massimo di fr. 1000.– qualora necessitino delle
 verifiche o degli approfondimenti particolari.
 d) approvazione del progetto
 stradale comunale
-31
-Art. 34
-Il Municipio approva il progetto stradale comunale e decide simultaneamente sulle
+Art. 3433 Il Municipio approva il progetto stradale comunale e decide simultaneamente sulle
 opposizioni alla pubblica utilità e sulle domande di modificazione dei piani.
 e) ricorso
-32
-1Contro la decisione di approvazione del progetto stradale comunale e le altre decisioni
-Art. 35
+Art. 3534 1Contro la decisione di approvazione del progetto stradale comunale e le altre decisioni
 del Municipio è dato ricorso al Consiglio di Stato entro il termine di trenta giorni.
 2Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo
 entro il termine di trenta giorni.
@@ -512,16 +440,24 @@ direttamente tramite un progetto stradale comunale.
 2Sono migliorie gli interventi di adeguamento alle nuove esigenze tecniche, di sicurezza e
 protezione dell’ambiente che non comportano una modifica sostanziale dell’uso e della funzione
 della strada.
-C. Altre strade
-
-33
-
-34
-
-Art. 36a Nella misura in cui il contenuto e l’approvazione dei progetti di altre strade pubbliche o
+C. Altre strade35
+Art. 36a36 Nella misura in cui il contenuto e l’approvazione dei progetti di altre strade pubbliche o
 aperte al pubblico non sono regolati da leggi speciali è applicabile per analogia la procedura
 stabilita dagli articoli 30 e seguenti.
 Capitolo IV
+Cpv. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+Art. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554; precedente modifica: BU
+2009, 79.
+33 Art. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+34 Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 34.
+35 Lett. introdotta dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+36 Art. introdotto dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+31
+32
+
+7
+
+725.100
 Manutenzione delle strade
 Manutenzione
 a) Criteri
@@ -541,9 +477,7 @@ la copertura delle spese di pulizia.
 e sentieri comunali che non adempiono a scopi d’interesse generale; questi oneri possono in
 particolare essere stabiliti dai piani regolatori.
 c) Oneri speciali dei Comuni
-35
-1Delle strade cantonali situate all’interno delle zone edificabili i Comuni devono
-Art. 39
+Art. 3937 1Delle strade cantonali situate all’interno delle zone edificabili i Comuni devono
 provvedere:
 –
 alla manutenzione dei marciapiedi, dei sopra e sottopassi nonché degli eventuali percorsi
@@ -558,33 +492,14 @@ alla manutenzione delle aree di parcheggio e delle aree di attesa e di servizio 
 trasporto pubblico, compreso il servizio invernale;
 –
 alla manutenzione delle opere di arredo urbano e di moderazione del traffico.
-
-31
-
-Art. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 34.
-33
-Lett. introdotta dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-34
-Art. introdotto dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-35
-Art. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-32
-
-7
-
 2I comuni devono altresì provvedere alla manutenzione di tutte le opere o impianti da loro realizzati
-
 sulle strade cantonali.
 3Il Cantone e i comuni possono regolare mediante delle apposite convenzioni i casi particolari e
 segnatamente la manutenzione delle opere o degli impianti situati in prossimità delle zone
 edificabili e/o nelle zone urbane.
 Rapporti con il
-36
-trasporto pubblico
-37
-Art. 40
-I comuni e gli altri enti pubblici informano preventivamente e concordano con il
+trasporto pubblico38
+Art. 4039 I comuni e gli altri enti pubblici informano preventivamente e concordano con il
 Dipartimento e l’impresa di trasporto interessata gli eventuali interventi suscettibili di ostacolare o
 rendere disagevole il passaggio di veicoli addetti al servizio di trasporto pubblico.
 Capitolo V
@@ -599,10 +514,21 @@ di strade pubbliche che hanno prevalentemente interesse per il traffico locale.
 b) Volontario
 1Il proprietario può chiedere al Cantone il trasferimento di una strada che sia divenuta
 Art. 42
-38
-d’importanza cantonale.
+d’importanza cantonale.40
 2La decisione, che può essere subordinata a condizioni e oneri, spetta al Gran Consiglio.
+
+Art. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+Nota marginale modificata dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+39 Art. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+40 Cpv. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+37
+38
+
+8
+
+725.100
 3Se i presupposti per il trasferimento non sono dati per intero, il Gran Consiglio può concedere
+
 adeguati sussidi, sia per lavori di miglioria che di manutenzione.
 Abbandono
 1Il proprietario di una strada pubblica può deciderne l’abbandono.
@@ -611,23 +537,18 @@ Art. 43
 3Le persone che dimostrano un interesse legittimo possono chiedere, entro sei mesi dalla
 pubblicazione, che la strada sia loro ceduta in proprietà. Di preferenza la cessione viene fatta a
 favore delle persone che assicurano l’uso pubblico della strada. In questo caso la cessione avviene
-39
-di regola a titolo gratuito.
+di regola a titolo gratuito.41
 4Se non è ceduta in proprietà a terzi conformemente al precedente capoverso, la strada entra a far
 parte dei beni patrimoniali del Cantone. In tale evenienza, salvo disposizione contraria del
-40
-Dipartimento, essa è chiusa al pubblico.
+Dipartimento, essa è chiusa al pubblico.42
 Capitolo Va
-41
-Percorsi ciclabili
+Percorsi ciclabili43
 Pianificazione
-42
-Art. 43a 1Il Cantone pianifica i percorsi ciclabili di interesse nazionale, cantonale o regionale
+Art. 43a44 1Il Cantone pianifica i percorsi ciclabili di interesse nazionale, cantonale o regionale
 tramite il Piano cantonale dei trasporti previsto dall’art. 7.
 2I percorsi ciclabili locali sono definiti dai piani regolatori comunali.
 Attuazione
-43
-Art. 43b 1Di principio i percorsi ciclabili sono attuati sulle strade già esistenti e ritenute idonee.
+Art. 43b45 1Di principio i percorsi ciclabili sono attuati sulle strade già esistenti e ritenute idonee.
 Qualora queste strade appartengano a terzi, l’ente pubblico competente è tenuto a raccogliere
 preventivamente l’accordo dei proprietari e, nella misura in cui le stesse non fossero aperte al
 pubblico, acquisire i diritti d’uso necessari.
@@ -635,29 +556,7 @@ pubblico, acquisire i diritti d’uso necessari.
 federale oppure dalle norme tecniche emanate da associazioni professionali e dichiarate vincolanti
 dal Consiglio di Stato. La posa della segnaletica di direzione è in ogni caso approvata dal Consiglio
 di Stato.
-
-36
-
-Nota marginale modificata dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-Art. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-38
-Cpv. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-39
-Cpv. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-40
-Cpv. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-41
-Titolo introdotto dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-42
-Art. introdotto dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-43
-Art. introdotto dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-37
-
-8
-
 3Ove non fosse possibile o opportuno far capo alle strade già esistenti, l’ente pubblico competente
-
 provvede alla realizzazione delle necessarie opere stradali (piste ciclabili, corsie ciclabili e simili) e
 ai necessari cambiamenti di funzione secondo la procedura stabilita da questa legge.
 4I percorsi ciclabili inseriti nel Piano cantonale dei trasporti sono attuati dal Cantone. L’autorità
@@ -665,8 +564,7 @@ cantonale può, previo accordo, delegare questo compito ai comuni oppure ad altr
 pubblico o privato. Per il finanziamento di questi percorsi fanno stato gli art. 12, 13, 14 e 15.
 5I comuni attuano a loro spese i percorsi locali.
 Manutenzione
-44
-Art. 43c 1La manutenzione dei percorsi ciclabili deve garantire la sicurezza dell’uso ed il valore
+Art. 43c46 1La manutenzione dei percorsi ciclabili deve garantire la sicurezza dell’uso ed il valore
 delle opere secondo criteri tecnici ed economici progrediti, assicurare la piena capacità di transito
 nonché la massima sicurezza per il ciclista nel rispetto anche dell’ambiente circostante.
 2Essa comprende, oltre agli interventi elencati all’art. 37 capoverso 2, pure la manutenzione della
@@ -679,8 +577,20 @@ delle zone edificabili e che non fanno capo alle strade cantonali, il Cantone ve
 interessati dei contributi determinati in funzione della tipologia degli interventi necessari per
 assicurare gli standard di cui al capoverso 1.
 Catasto dei percorsi ciclabili
-45
-Art. 43d 1Il Consiglio di Stato allestisce e tiene aggiornato un catasto dei percorsi ciclabili. I
+
+Cpv. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+Cpv. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+43 Titolo introdotto dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+44 Art. introdotto dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+45 Art. introdotto dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+46 Art. introdotto dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+41
+42
+
+9
+
+725.100
+Art. 43d47 1Il Consiglio di Stato allestisce e tiene aggiornato un catasto dei percorsi ciclabili. I
 comuni forniscono le informazioni relative ai percorsi da loro attuati.
 2Nel catasto sono definiti il tracciato e le principali caratteristiche tecniche di ogni tratto nonché la
 segnaletica.
@@ -692,14 +602,11 @@ a) A scopo di circolazione
 Art. 44
 dalla legislazione federale sulla circolazione stradale.
 2Il Consiglio di Stato può vietare, limitare o disciplinare la circolazione su determinate strade
-46
-cantonali, riservato il diritto federale.
+cantonali, riservato il diritto federale.48
 3I Comuni sono competenti a disciplinare la circolazione sulle strade comunali o consortili secondo
 quanto previsto dalla legge organica comunale o da altre leggi cantonali.
 b) Per altri bisogni
-47
-1L’uso delle strade pubbliche per bisogni diversi da quelli della circolazione è consentito,
-Art. 45
+Art. 4549 1L’uso delle strade pubbliche per bisogni diversi da quelli della circolazione è consentito,
 previo ottenimento di un’autorizzazione o di una concessione a titolo precario, se è compatibile alla
 destinazione della strada e non vi ostano motivi di polizia.
 2Sono in particolare soggetti ad autorizzazione o concessione:
@@ -720,24 +627,11 @@ concessione, o anche revocarle, senza che l’avente diritto possa pretendere un
 comunali.
 6Per quanto non è espressamente disciplinato da questa legge, in relazione alle strade cantonali
 fanno stato le norme della legge sul demanio pubblico del 18 marzo 1986.
-44
-
-Art. introdotto dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-Art. introdotto dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-46
-Cpv. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-47
-Art. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-45
-
-9
-
 Chiusure di strade
 a) Nel periodo invernale
 1Il Consiglio di Stato stabilisce annualmente le strade cantonali che rimangono chiuse
 Art. 46
-48
-nel periodo invernale, dandone comunicazione pubblica; la decisione è definitiva.
+nel periodo invernale, dandone comunicazione pubblica; la decisione è definitiva.50
 2La decisione sulla chiusura delle altre strade spetta al rispettivo proprietario, che ne darà notizia
 negli albi comunali.
 3La chiusura dev’essere motivata da ragioni economiche e di sicurezza del traffico.
@@ -748,10 +642,21 @@ Art. 47
 Le strade pubbliche possono essere chiuse anche totalmente al traffico quando ciò è
 indispensabile per l’esecuzione di lavori.
 c) Per altri motivi
-49
-Art. 47a 1La chiusura di strade cantonali per altri motivi, quali gare, manifestazioni e feste, è
+Art. 47a51 1La chiusura di strade cantonali per altri motivi, quali gare, manifestazioni e feste, è
 subordinata all’autorizzazione del Consiglio di Stato.
+Art. introdotto dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+Cpv. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+49 Art. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+50 Cpv. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+51 Art. introdotto dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+47
+48
+
+10
+
+725.100
 2Per la chiusura delle strade locali l’autorizzazione è rilasciata dal Municipio dietro preavviso dei
+
 competenti servizi cantonali.
 3In ogni caso la chiusura deve essere attuata conformemente alle norme sulla circolazione
 stradale.
@@ -765,14 +670,9 @@ gerarchicamente inferiore.
 sicurezza e della fluidità del traffico.
 4Qualora un accesso esistente comprometta la sicurezza della strada, l’ente pubblico titolare della
 stessa può esigere dal proprietario la sua modifica o, qualora esistano altre possibilità di accesso,
-50
-la sua chiusura.
-51
-
-Scavi, edifici e impianti
-52
-1Chiunque intraprenda scavi o costruzioni deve fare in modo di non danneggiare la
-Art. 49
+la sua chiusura.52
+Scavi, edifici e impianti53
+Art. 4954 1Chiunque intraprenda scavi o costruzioni deve fare in modo di non danneggiare la
 strada o mettere in pericolo la circolazione provocando franamenti di terreno o recando pregiudizio
 agli impianti che vi si trovano o mettendola altrimenti in pericolo, segnatamente tramite
 l’immissione o lo scolo di acque.
@@ -783,11 +683,8 @@ devono essere restaurate o demolite per ordine del Municipio. Il Dipartimento pu
 direttamente quando si tratta di opere adiacenti alla strada cantonale e il Municipio non agisca con
 la necessaria sollecitudine.
 Ostacoli alla
-53
-circolazione
-54
-1Sui fondi adiacenti alle strade, in particolare all’interno delle linee di arretramento, è
-Art. 50
+circolazione55
+Art. 5056 1Sui fondi adiacenti alle strade, in particolare all’interno delle linee di arretramento, è
 vietato realizzare opere o impianti (quali ad esempio opere di cinta o muri) come pure mettere a
 dimora o lasciar crescere vegetali che impediscono la visuale oppure nuocciono in altro modo alla
 sicurezza della circolazione.
@@ -795,29 +692,7 @@ sicurezza della circolazione.
 circolazione. Le eventuali contestazioni sono risolte conformemente alla Lespr.
 3Si possono tagliare i rami sporgenti e le radici penetranti quando danneggiano la strada o il fondo
 privato se il proprietario, dopo reclamo, non vi provvede entro un termine conveniente.
-55
-
-Art. 51-52 …
-48
-
-Cpv. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-Art. introdotto dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-50
-Cpv. introdotto dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-51
-Nota marginale modificata dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-52
-Art. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-53
-Nota marginale modificata dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-54
-Art. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-55
-Art. abrogati dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-49
-
-10
-
+Art. 51-52 …57
 Centri commerciali
 1La costruzione o l’ampliamento di centri commerciali aventi una superficie di vendita di
 Art. 53
@@ -833,25 +708,33 @@ d) il proprietario assume le spese per la costruzione e l’esercizio delle infr
 per l’allacciamento del centro, in particolare per l’adattamento della rete stradale interessata;
 gli oneri sono stabiliti nel permesso di costruzione o in una decisione preliminare separata,
 oppure in una speciale convenzione.
+
+Cpv. introdotto dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+Nota marginale modificata dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+54 Art. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+55 Nota marginale modificata dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+56 Art. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+57 Art. abrogati dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+52
+53
+
+11
+
+725.100
 2Quando il loro uso ha conseguenze analoghe sul traffico, le restrizioni del primo capoverso sono
+
 applicabili anche ad altri tipi di costruzioni e di utilizzazione dei fondi.
 Capitolo VII
 Norme finali e transitorie
 Capitolo VII
-56
-Vigilanza, disposizioni penali e rimedi giuridici
-57
-
-Vigilanza
-58
-1Il Consiglio di Stato vigila sull’applicazione di questa legge.
-Art. 54
+Vigilanza, disposizioni penali e rimedi giuridici58
+Vigilanza59
+Art. 5460 1Il Consiglio di Stato vigila sull’applicazione di questa legge.
 2In capo di omissioni da parte dell’autorità comunale, esso può, previa diffida, sostituirsi alle
 competenze del Comune.
 3Sono riservate le disposizioni della legge organica comunale e l’azione penale.
 Contravvenzioni
-59
-Art. 54a 1Le contravvenzioni alla presente legge sono punite con la multa fino a 20’000 franchi.
+Art. 54a61 1Le contravvenzioni alla presente legge sono punite con la multa fino a 20’000 franchi.
 2Le infrazioni concernenti le strade cantonali sono perseguite dal Dipartimento. È applicabile la
 legge di procedura per le contravvenzioni del 20 aprile 2010.
 3Le altre infrazioni sono perseguite dal Municipio in base alla legge organica comunale.
@@ -859,14 +742,10 @@ Ricorsi
 1Contro le decisioni del Dipartimento e degli organi comunali, consortili e patriziali è
 Art. 55
 dato ricorso al Consiglio di Stato.
-2-3…60
-61
-
-Capitolo VIII
+2-3…62
+Capitolo VIII63
 Disposizioni transitorie e finali
-62
-
-Progetto stradale
+Progetto stradale64
 Art. 56
 La procedura del progetto stradale è applicabile anche in presenza di piani generali
 approvati. Nell’ambito del progetto stradale non sono ammesse opposizioni al principio
@@ -874,43 +753,28 @@ dell’espropriazione o su oggetti già decisi con l’approvazione di piani gen
 modifica legislativa in vigore dal 15 marzo 1995.
 Art. 57
 
-63
-
-…
+…65
 
 Entrata in vigore
 1Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata
 Art. 58
 nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa l’entrata in vigore.64
-
-56
+2Il Consiglio di Stato ne fissa l’entrata in vigore.66
+Pubblicato nel BU 1983, 133.
 
 Titolo modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
 Nota marginale modificata dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-58
-Art. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-59
-Art. introdotto dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-60
-Cpv. abrogati dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-61
-Capitolo introdotto dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-62
-Nota marginale modificata dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
-63
-Art. abrogato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554; precedente modifica: BU
+60 Art. modificato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+61 Art. introdotto dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+62 Cpv. abrogati dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+63 Capitolo introdotto dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+64 Nota marginale modificata dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554.
+65 Art. abrogato dalla L 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 554; precedente modifica: BU
 2006, 575.
-57
-
-11
-
-Pubblicato nel BU 1983, 133.
-
-64
-
-Entrata in vigore: 1° luglio 1983 - BU 1983, 133. Entrata in vigore e riordino del 12 aprile 2006: 1°
+66 Entrata in vigore: 1° luglio 1983 - BU 1983, 133. Entrata in vigore e riordino del 12 aprile 2006: 1°
 gennaio 2007 - BU 2006, 446. Precedenti modifiche: BU 1989, 41; 1990, 365; 1994, 95; 1994, 317; 1995,
 159; 1997, 185; 2003, 156.
+58
+59
 
 12
