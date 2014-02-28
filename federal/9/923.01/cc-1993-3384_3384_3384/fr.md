@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384"
 title: "Ordonnance du 24 novembre 1993 relative à la loi fédérale sur la pêche (OLFP)"
 short: "OLFP"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3384_3384_3384-20140101-fr-pdf-a.pdf"
+version: "2014-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384/20140301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3384_3384_3384-20140301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ format: "pdf"
 Ordonnance
 relative à la loi fédérale sur la pêche
 (OLFP1)
-du 24 novembre 1993 (Etat le 1er janvier 2014)
+du 24 novembre 1993 (Etat le 1er mars 2014)
 
 Le Conseil fédéral suisse,
 vu les art. 4, al. 1 et 2, 5, al. 1, 6, al. 3, et 21, al. 1, de la loi fédérale du 21 juin 1991
@@ -157,11 +157,11 @@ Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 4 mai 2011, en vigueur 
 Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 4 mai 2011, en vigueur depuis le
 1er juin 2011 (RO 2011 1955).
 
-923.01
-
-O
+LF sur la pêche. O
 
 Art. 2a13
+
+923.01
 
 Interdiction de capture
 
@@ -265,12 +265,12 @@ titulaires d’une attestation de compétences conforme à l’art. 5a dans des 
 parties d’eaux où ces poissons carnassiers ne peuvent pas être capturés autrement.
 Les poissons d’appât vivants ne peuvent être attachés que par la bouche.21
 
-4 En dérogation à l’art. 23, al. 1, let. c, OPAn, les pêcheurs professionnels et les
+4 En dérogation à l’art. 23, al. 1, let. c, OPAn, les cantons peuvent autoriser l’utilisa-
 
-pêcheurs à la ligne titulaires d’une attestation de compétences au sens de l’art. 5a
-peuvent utiliser des hameçons avec ardillon dans les lacs et dans les lacs de barrage.
-L’Office fédéral de l’environnement (Office fédéral) émet des directives sur
-l’utilisation des hameçons avec ardillon.22
+tion d’hameçons avec ardillon par des pêcheurs professionnels et des pêcheurs à la
+ligne titulaires d’une attestation de compétences conforme à l’art. 5a dans les lacs et
+les lacs de barrage. Dans les lacs et lacs de barrage intercantonaux, les cantons
+concernés s’efforcent de trouver une réglementation concordante.22
 Art. 5c23
 
 Lutte contre les épizooties
@@ -294,18 +294,18 @@ depuis le 1er janv. 2009 (RO 2008 2985 6253).
 RS 455.1
 Nouvelle teneur selon le ch. III 2 de l’O du 13 mai 2009, en vigueur depuis le
 1er juil. 2009 (RO 2009 2525).
-Nouvelle teneur selon le ch. III 2 de l'O du 13 mai 2009, en vigueur depuis le
+Nouvelle teneur selon le ch. III 2 de l’O du 13 mai 2009, en vigueur depuis le
 1er juil. 2009 (RO 2009 2525).
-Nouvelle teneur selon le ch. III de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3709).
+Nouvelle teneur selon le ch. I de l’O du 29 janv. 2014, en vigueur depuis le 1er mars 2014
+(RO 2014 473).
 Introduit par le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 3951).
 
-923.01
-
-O
+LF sur la pêche. O
 
 Art. 5d24
+
+923.01
 
 Disposition pénale
 
@@ -452,11 +452,11 @@ Nouvelle teneur selon le ch. I de l’O du 30 août 2006, en vigueur depuis le 1
 Nouvelle teneur selon le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 3951).
 
-923.01
-
-O
+LF sur la pêche. O
 
 c.
+
+923.01
 
 de poissons qui figurent à l’annexe 2, lorsque le lieu d’introduction appartient au domaine d’introduction autorisé et lorsque les mesures nécessaires
 contre l’évasion sont prises;
@@ -475,8 +475,10 @@ Procédure
 des espèces, des races ou des variétés de poissons ou d’écrevisses étrangères au pays
 est régie par l’art. 20 de l’ordonnance du 4 septembre 2013 sur la circulation des
 espèces de faune et de flore protégées34.35
-2 Une autorisation de l’Office fédéral est nécessaire pour l’introduction d’espèces, de
-races et de variétés de poissons et d’écrevisses étrangères au pays et à la région.36
+2 Une autorisation de l’Office fédéral de l’environnement (Office fédéral) est néces-
+
+saire pour l’introduction d’espèces, de races et de variétés de poissons et
+d’écrevisses étrangères au pays et à la région.36
 3 Les demandes d’autorisation pour l’introduction doivent être dûment motivées et
 
 adressées à l’autorité cantonale. Cette dernière se charge de les transmettre à l’Office
@@ -578,9 +580,9 @@ Introduite par le ch. 3 de l’annexe à l’O du 4 mai 2011, en vigueur depuis 
 (RO 2011 1955).
 RS 730.01
 
-923.01
+LF sur la pêche. O
 
-O
+923.01
 
 Section 3
 Collecte de données et encouragement de la pêche
@@ -750,9 +752,9 @@ depuis le 1er janv. 2008 (RO 2007 5823).
 Introduit par le ch. I de l’O du 10 sept. 1997, en vigueur depuis le 15 nov. 1997
 (RO 1997 2278).
 
-923.01
+LF sur la pêche. O
 
-O
+923.01
 
 a.
 
@@ -881,9 +883,9 @@ sur la pêche dans les eaux italo-suisses (RS 0.923.51).
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
-923.01
+LF sur la pêche. O
 
-O
+923.01
 
 Art. 1654
 Art. 17
@@ -1028,7 +1030,7 @@ Anciennement art. 14.
 
 923.01
 
-O
+LF sur la pêche. O
 
 Annexe 168
 (art. 2a, 5, 5b, 6 à 8)
@@ -1429,7 +1431,7 @@ DI
 
 923.01
 
-O
+LF sur la pêche. O
 
 Nom vernaculaire /local
 
@@ -1546,7 +1548,7 @@ Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 4 mai 2011, en vigueur 
 
 923.01
 
-O
+LF sur la pêche. O
 
 Annexe 370
 (art. 7, 8 et 9a)
