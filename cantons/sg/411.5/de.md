@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "411.5"
 title: "Verordnung zur Bundesgesetzgebung über die Wehrpflichtersatzabgabe"
 lang: "de"
-version: "2008-04-08"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/411.5/versions/1575/show_as_json"
+version: "2014-03-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/411.5/versions/1576/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15026"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zur Bundesgesetzgebung über die Wehrpflichtersatzabgabe\*
 
-vom 25.04.1961 (Stand 08.04.2008)
+vom 25.04.1961 (Stand 01.03.2014)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 
@@ -30,7 +30,8 @@ als Verordnung:[^3]
 <sup>1</sup> Das Amt für Militär und Zivilschutz ist nach den Bestimmungen der Bundesgesetzgebung über die Wehrpflichtersatzabgabe zuständige kantonale Behörde für:
 
 - a) Veranlagung und Bezug;
-- a<sup>bis</sup>) Mahnung. Für die zweite Mahnung wird eine Gebühr von Fr. 50.– erhoben;
+- a<sup>bis</sup>)\* Mahnung;
+- a<sup>ter</sup>\* Beantragung einer Pass- und Schriftensperre;
 - b) Stundung und Erlass;
 - c) Rückerstattung bei Dienstnachholung.
 
@@ -39,10 +40,14 @@ als Verordnung:[^3]
 <sup>1</sup> Die Sektionschefs sind zuständig für:
 
 - a) Abklärung der persönlichen und wirtschaftlichen Verhältnisse von Ersatzpflichtigen im Erlass- und Betreibungsverfahren;
-- b) Bescheinigung der Zahlung im Dienstbüchlein;
+- b)\* …
 - c) Erteilung von Auskünften an Ersatzpflichtige.
 
 <sup>2</sup> Das Amt für Militär und Zivilschutz kann ihnen weitere Aufgaben übertragen.
+
+###### Art. 2<sup>bis</sup>\* Hauptamtlicher Richter der Verwaltungsrekurskommission
+
+<sup>1</sup> Ein hauptamtlicher Richter der Verwaltungsrekurskommissionentscheidet über die Anordnung einer Pass- und Schriftensperre.[^4]
 
 ###### Art. 3\* …
 
@@ -78,11 +83,11 @@ als Verordnung:[^3]
 
 ###### Art. 17<sup>bis</sup>\* Rechtsmittel
 
-<sup>1</sup> Verfügungen des Amtes für Militär und Zivilschutz betreffend Erlass[^4] können mit Rekurs bei der Verwaltungsrekurskommission angefochten werden.
+<sup>1</sup> Verfügungen des Amtes für Militär und Zivilschutz betreffend Erlass[^5] können mit Beschwerde beim Verwaltungsgericht angefochten werden.\*
 
 ###### Art. 18 Aufhebung bisherigen Rechtes
 
-<sup>1</sup> Die Vollzugsverordnung zum Bundesgesetz betreffend den Militärpflichtersatz vom 27. Juni 1955[^5] wird aufgehoben.
+<sup>1</sup> Die Vollzugsverordnung zum Bundesgesetz betreffend den Militärpflichtersatz vom 27. Juni 1955[^6] wird aufgehoben.
 
 ###### Art. 19 Vollzugsbeginn
 
@@ -97,7 +102,11 @@ nGS 2, 67
 | Erlass | Grunderlass | 2, 67 | 25.04.1961 | 01.01.1961 |
 | Erlasstitel | geändert | 38–91 | 11.11.2003 | *keine Angabe* |
 | Art. 1 | geändert | 38–91 | 11.11.2003 | *keine Angabe* |
+| Art. 1, Abs. 1, a<sup>bis</sup>) | geändert | 2014-043 | 11.02.2014 | 01.03.2014 |
+| Art. 1, Abs. 1, a<sup>ter</sup> | eingefügt | 2014-043 | 11.02.2014 | 01.03.2014 |
 | Art. 2 | geändert | 36–69 | 26.06.2001 | *keine Angabe* |
+| Art. 2, Abs. 1, b) | aufgehoben | 2014-043 | 11.02.2014 | 01.03.2014 |
+| Art. 2<sup>bis</sup> | eingefügt | 2014-043 | 11.02.2014 | 01.03.2014 |
 | Art. 3 | aufgehoben | 33–7 | 16.12.1997 | *keine Angabe* |
 | Art. 4 | aufgehoben | 33–7 | 16.12.1997 | *keine Angabe* |
 | Art. 5 | aufgehoben | 33–7 | 16.12.1997 | *keine Angabe* |
@@ -114,6 +123,7 @@ nGS 2, 67
 | Art. 16 | aufgehoben | 33–7 | 16.12.1997 | *keine Angabe* |
 | Art. 17 | aufgehoben | 33–7 | 16.12.1997 | *keine Angabe* |
 | Art. 17<sup>bis</sup> | eingefügt | 43–102 | 08.04.2008 | *keine Angabe* |
+| Art. 17<sup>bis</sup>, Abs. 1 | geändert | 2014-043 | 11.02.2014 | 01.03.2014 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -139,9 +149,15 @@ nGS 2, 67
 | 11.11.2003 | *keine Angabe* | Erlasstitel | geändert | 38–91 |
 | 11.11.2003 | *keine Angabe* | Art. 1 | geändert | 38–91 |
 | 08.04.2008 | *keine Angabe* | Art. 17<sup>bis</sup> | eingefügt | 43–102 |
+| 11.02.2014 | 01.03.2014 | Art. 1, Abs. 1, a<sup>bis</sup>) | geändert | 2014-043 |
+| 11.02.2014 | 01.03.2014 | Art. 1, Abs. 1, a<sup>ter</sup> | eingefügt | 2014-043 |
+| 11.02.2014 | 01.03.2014 | Art. 2, Abs. 1, b) | aufgehoben | 2014-043 |
+| 11.02.2014 | 01.03.2014 | Art. 2<sup>bis</sup> | eingefügt | 2014-043 |
+| 11.02.2014 | 01.03.2014 | Art. 17<sup>bis</sup>, Abs. 1 | geändert | 2014-043 |
 
 [^1]: BG über die Wehrpflichtersatzabgabe vom 12.Juni 1959, SR 661.
 [^2]: AS 1959, 2052; AS 1972, 6; inzwischen aufgehoben und ersetzt durch die eidgV über die Wehrpflichtersatzabgabe vom 30. August 1995, SR 661.1.
 [^3]: nGS 2, 67; nGS 10–127; nGS 33–8; nGS 36–68. In Vollzug ab 1. Januar 1961.
-[^4]: Art. 37 Abs. 2 des BG über die Wehrpflichtersatzabgabe vom 12. Juni 1959, SR 661.
-[^5]: bGS 1, 632.
+[^4]: Art. 49 Abs. 2 der eidgV über die Wehrpflichtersatzabgabe vom 30. August 1995, SR 661.1.
+[^5]: Art. 37 Abs. 2 des BG über die Wehrpflichtersatzabgabe vom 12. Juni 1959, SR 661.
+[^6]: bGS 1, 632.
