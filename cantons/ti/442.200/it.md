@@ -3,199 +3,167 @@ jurisdiction: "TI"
 number: "442.200"
 title: "Legge sui musei etnografici regionali"
 lang: "it"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/119896/it"
+version: "2014-03-01"
+source: "https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/256"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21715"
-format: "pdf"
+format: "portal-html"
 ---
 
-5.5.1.2
 Legge
+
 sui musei etnografici regionali
+
 (del 18 giugno 1990)
+
 IL GRAN CONSIGLIO
+
 DELLA REPUBBLICA E CANTONE TICINO
+
 visto il messaggio 21 febbraio 1990 n. 3567 del Consiglio di Stato,
+
 decreta:
-Capitolo I
-Generalità
-Campo di applicazione
-Art. 1
-La presente legge si applica ai musei che documentano, studiano e valorizzano le tradizioni
-e la cultura del mondo popolare, contadino e artigiano, espresse dalla popolazione di un comprensorio
-regionale (detti di seguito: musei etnografici regionali).
-Principio e scopo
-1Il Cantone sostiene e promuove l’attività dei musei etnografici regionali.
-Art. 2
-2A tale scopo riconosce e sussidia musei gestiti da enti privati o pubblici, ne coordina le attività, vigila
-sull’attuazione delle stesse, promuove e esegue le necessarie ricerche.
-Capitolo II
-Riconoscimento dei musei
-Competenza e condizioni
-1Il Consiglio di Stato, su proposta del Dipartimento competente (detto di seguito:
-Art. 3
-Dipartimento), riconosce quali musei etnografici regionali quei musei che:
-a) provvedono alla formazione, alla conservazione e alla valorizzazione di una collezione propria;
-b) dispongono di una sede espositiva accessibile al pubblico;
-c) contribuiscono con programmi di ricerca e attività di animazione alla promozione della vita
-culturale del loro comprensorio;
-d) sono dotati di un regolamento che ne garantisca il corretto funzionamento;
-e) non sono in conflitto con altri musei precedentemente riconosciuti.
-2Il riconoscimento è subordinato all’approvazione da parte del Dipartimento dello statuto di costituzione
-del museo.
-3Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.1
-Effetti
-1Il riconoscimento garantisce il sussidiamento e la consulenza da parte del Cantone.
-Art. 4
-2Esso vincola il museo alle direttive di coordinamento emanate dal Dipartimento.
-Capitolo III
-Sussidiamento dei musei
-Attività sussidiate
-2
-1Ai musei etnografici regionali riconosciuti il Cantone concede sussidi:
-Art. 5
-a) per l’attività ordinaria, la ricerca, le attività espositive temporanee, di animazione e di promozione
-culturale;
-b) per l’acquisto e il restauro di beni mobili di interesse etnografico;
-1
-2
 
-Cpv. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 28.
-Art. modificato dalla L 4.6.2002; in vigore dal 30.7.2002 - BU 2002, 222.
+# Capitolo I Generalità
 
-1
+###### Art. 1 Campo di applicazione
 
-c) per l’arredamento e le attrezzature necessarie alle attività museografiche;
-2Il Cantone può inoltre concedere sussidi per l’acquisto, il restauro o la trasformazione di beni immobili
-di interesse etnografico, fino ad un massimo del 50% della spesa preventivata.
-3
+La presente legge si applica ai musei che documentano, studiano e valorizzano le tradizioni e la cultura del mondo popolare, contadino e artigiano, espresse dalla popolazione di un comprensorio regionale (detti di seguito: musei etnografici regionali).
 
-1I sussidi sono concessi a condizione che:
-Art. 5a
-a) i beni mobili di interesse etnografico oggetto dei finanziamenti del Cantone siano o divengano
-proprietà del museo;
-b) lo statuto di costituzione del museo preveda l’inalienabilità dei beni del museo e, in caso di
-cessazione dell’attività, il trasferimento degli stessi ad altro ente che può adempiere i requisiti del
-riconoscimento o al Cantone; eccezioni motivate devono essere autorizzate dal Dipartimento.
-2I sussidi di cui all’art. 5 cpv. 1 della presente legge vengono erogati nella forma del contributo globale.
-Quest’ultimo è calcolato sulla base dei compiti attribuiti all’ente sussidiato mediante contratto di
-prestazione e della relativa attività, tenuto conto della sua capacità finanziaria, nonché di eventuali altri
-contributi pubblici o privati.
+###### Art. 2 Principio e scopo
 
-Autorità competente
-4
-1La determinazione del contributo globale e la stipulazione del contratto di prestazione è di
-Art. 6
-competenza del Consiglio di Stato.
-2I sussidi di investimento sono accordati dal Gran Consiglio quando superino i fr. 200’000.--. Negli altri
-casi dal Consiglio di Stato.
-Art. 7
+<sup>1</sup> Il Cantone sostiene e promuove l’attività dei musei etnografici regionali.
 
-5
+<sup>2</sup> A tale scopo riconosce e sussidia musei gestiti da enti privati o pubblici, ne coordina le attività, vigila sull’attuazione delle stesse, promuove e esegue le necessarie ricerche.
 
-…
+# Capitolo II Riconoscimento dei musei
 
-Capitolo IV
-Coordinamento dei musei, vigilanza e ricerca
-Coordinamento
-1Il Cantone provvede al coordinamento delle attività dei musei etnografici regionali
-Art. 8
-riconosciuti per il tramite del Dipartimento.
-2Il coordinamento mira segnatamente al miglioramento qualitativo delle attività, alla loro
-differenziazione, nonché all’introduzione di comuni criteri metodologici. A tal scopo il Dipartimento
-emana le necessarie direttive.
-Vigilanza
-1Il Consiglio di Stato è l’autorità superiore di vigilanza sui musei etnografici regionali
-Art. 9
-riconosciuti, al quale questi ultimi rendono conto annualmente dell’attività svolta.
-2Su preavviso del Dipartimento il Consiglio di Stato può revocare il riconoscimento ai musei che non
-adempiono ai requisiti di legge.
-Ricerca e informazione
-1Per adempiere ai propri compiti il Dipartimento esegue le ricerche necessarie e provvede
-Art. 10
-alla debita informazione.
-2Il Dipartimento provvede inoltre a valorizzare i beni etnografici di proprietà dello Stato o in suo
-affidamento, segnatamente con esposizioni, acquisti e pubblicazioni.
-Capitolo V
-Norme procedurali e riserve
-a) ...
-Art. 11
+###### Art. 3 Competenza e condizioni
 
-6
+<sup>1</sup> Il Consiglio di Stato, su proposta del Dipartimento competente (detto di seguito: Dipartimento), riconosce quali musei etnografici regionali quei musei che:
 
-…
+- a) provvedono alla formazione, alla conservazione e alla valorizzazione di una collezione propria;
+- b) dispongono di una sede espositiva accessibile al pubblico;
+- c) contribuiscono con programmi di ricerca e attività di animazione alla promozione della vita culturale del loro comprensorio;
+- d) sono dotati di un regolamento che ne garantisca il corretto funzionamento;
+- e) non sono in conflitto con altri musei precedentemente riconosciuti.
 
-b) domanda di sussidio
-3
+<sup>2</sup> Il riconoscimento è subordinato all’approvazione da parte del Dipartimento dello statuto di costituzione del museo.
 
-Art. introdotto dalla L 4.6.2002; in vigore dal 30.7.2002 - BU 2002, 222.
-Art. modificato dalla L 4.6.2002; in vigore dal 30.7.2002 - BU 2002, 222.
-5
-Art. abrogato dalla L 4.6.2002; in vigore dal 30.7.2002 - BU 2002, 222.
-6
-Art. abrogato dalla L 4.6.2002; in vigore dal 30.7.2002 - BU 2002, 222.
-4
+<sup>3</sup> Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.[^1]
 
-2
+###### Art. 4 Effetti
 
-7
+<sup>1</sup> Il riconoscimento garantisce il sussidiamento e la consulenza da parte del Cantone.
 
-1Le modalità per l’ottenimento dei sussidi per le attività di cui all’art. 6 cpv. 1 sono specificati
-Art. 12
-nel contratto di prestazione.
-2La forma della domanda per l’ottenimento dei sussidi di investimento e la documentazione da
-presentare sono stabilite dal Dipartimento.
+<sup>2</sup> Esso vincola il museo alle direttive di coordinamento emanate dal Dipartimento.
 
-Riserve a favore del Cantone
-a) restituzione dei sussidi
-1Il Consiglio di Stato può revocare le prestazioni concesse in virtù della presente legge,
-Art. 13
-rispettivamente ordinarne la restituzione totale o parziale con l’aggiunta degli interessi qualora:
-a) per il loro ottenimento siano state fornite informazioni false o inesatte o occultati fatti determinanti
-per la loro concessione;
-b) non siano più adempiute le condizioni o gli obblighi stabiliti dalla legge o fissati dal contratto di
-8
-prestazione che assegna i sussidi;
-c) l’oggetto (mobile o immobile) per il quale il sussidio è stato concesso è destinato ad altro uso o è
-alienato.
-2È riservata l’azione penale.
-3Contro le decisioni di cui al Capitoloverso 1 è dato ricorso al Tribunale cantonale amministrativo entro
-quindici giorni dall’intimazione, secondo le norme della legge di procedura per le cause amministrative.
-b) ...
-9
+# Capitolo III Sussidiamento dei musei
 
-…
+###### Art. 5[^2] Attività sussidiate
 
-Art. 14
+<sup>1</sup> Ai musei etnografici regionali riconosciuti il Cantone concede sussidi:
 
-c) diritto di prelazione
-Art. 15
-Al Cantone compete inoltre un diritto di prelazione sui beni mobili e immobili acquisiti,
-restaurati o trasformati con sussidi concessi in applicazione dell’articolo 5.
-Capitolo VI
-Norme finali
-10
+- a) per l’attività ordinaria, la ricerca, le attività espositive temporanee, di animazione e di promozione culturale;
+- b) per l’acquisto e il restauro di beni mobili di interesse etnografico;
+- c) per l’arredamento e le attrezzature necessarie alle attività museografiche;
 
-Art. 15a Fino all’entrata in vigore dei contratti di prestazione, stabilita dal Consiglio di Stato, i sussidi
-vengono erogati in base alle disposizioni legali previgenti.
-Entrata in vigore
-Art. 16
-Trascorsi i termini per l’esercizio del diritto di referendum la presente legge è pubblicata nel
-11
-Bollettino ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in vigore.
+<sup>2</sup> Il Cantone può inoltre concedere sussidi per l’acquisto, il restauro o la trasformazione di beni immobili di interesse etnografico, fino ad un massimo del 50% della spesa preventivata.
 
-Pubblicata nel BU 1990, 249.
+###### Art. 5a[^3]
 
-7
+<sup>1</sup> I sussidi sono concessi a condizione che:
 
-Art. modificato dalla L 4.6.2002; in vigore dal 30.7.2002 - BU 2002, 222.
-Let. modificata dalla L 4.6.2002; in vigore dal 30.7.2002 - BU 2002, 222.
-9
-Art. abrogato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 472.
-10
-Art. introdotto dalla L 4.6.2002; in vigore dal 30.7.2002 - BU 2002, 222.
-11
-Entrata in vigore: 27 luglio 1990 - BU 1990, 249.
-8
+- a) i beni mobili di interesse etnografico oggetto dei finanziamenti del Cantone siano o divengano proprietà del museo;
+- b) lo statuto di costituzione del museo preveda l’inalienabilità dei beni del museo e, in caso di cessazione dell’attività, il trasferimento degli stessi ad altro ente che può adempiere i requisiti del riconoscimento o al Cantone; eccezioni motivate devono essere autorizzate dal Dipartimento.
 
-3
+<sup>2</sup> I sussidi di cui all’art. 5 cpv. 1 della presente legge vengono erogati nella forma del contributo globale.
+
+Quest’ultimo è calcolato sulla base dei compiti attribuiti all’ente sussidiato mediante contratto di prestazione e della relativa attività, tenuto conto della sua capacità finanziaria, nonché di eventuali altri contributi pubblici o privati.
+
+###### Art. 6[^4] Autorità competente
+
+<sup>1</sup> La determinazione del contributo globale e la stipulazione del contratto di prestazione è di competenza del Consiglio di Stato.
+
+<sup>2</sup> …[^5]
+
+###### Art. 7
+
+…[^6]
+
+# Capitolo IV Coordinamento dei musei, vigilanza e ricerca
+
+###### Art. 8 Coordinamento
+
+<sup>1</sup> Il Cantone provvede al coordinamento delle attività dei musei etnografici regionali riconosciuti per il tramite del Dipartimento.
+
+<sup>2</sup> Il coordinamento mira segnatamente al miglioramento qualitativo delle attività, alla loro differenziazione, nonché all’introduzione di comuni criteri metodologici. A tal scopo il Dipartimento emana le necessarie direttive.
+
+###### Art. 9 Vigilanza
+
+<sup>1</sup> Il Consiglio di Stato è l’autorità superiore di vigilanza sui musei etnografici regionali riconosciuti, al quale questi ultimi rendono conto annualmente dell’attività svolta.
+
+<sup>2</sup> Su preavviso del Dipartimento il Consiglio di Stato può revocare il riconoscimento ai musei che non adempiono ai requisiti di legge.
+
+###### Art. 10 Ricerca e informazione
+
+<sup>1</sup> Per adempiere ai propri compiti il Dipartimento esegue le ricerche necessarie e provvede alla debita informazione.
+
+<sup>2</sup> Il Dipartimento provvede inoltre a valorizzare i beni etnografici di proprietà dello Stato o in suo affidamento, segnatamente con esposizioni, acquisti e pubblicazioni.
+
+# Capitolo V Norme procedurali e riserve
+
+###### Art. 11 a) ...
+
+…[^7]
+
+###### Art. 12[^8] b) domanda di sussidio
+
+<sup>1</sup> Le modalità per l’ottenimento dei sussidi per le attività di cui all’art. 6 cpv. 1 sono specificati nel contratto di prestazione.
+
+<sup>2</sup> La forma della domanda per l’ottenimento dei sussidi di investimento e la documentazione da presentare sono stabilite dal Dipartimento.
+
+###### Art. 13 Riserve a favore del Cantone – a) restituzione dei sussidi
+
+<sup>1</sup> Il Consiglio di Stato può revocare le prestazioni concesse in virtù della presente legge, rispettivamente ordinarne la restituzione totale o parziale con l’aggiunta degli interessi qualora:
+
+- a) per il loro ottenimento siano state fornite informazioni false o inesatte o occultati fatti determinanti per la loro concessione;
+- b) non siano più adempiute le condizioni o gli obblighi stabiliti dalla legge o fissati dal contratto di prestazione che assegna i sussidi;[^9]
+- c) l’oggetto (mobile o immobile) per il quale il sussidio è stato concesso è destinato ad altro uso o è alienato.
+
+<sup>2</sup> È riservata l’azione penale.
+
+<sup>3</sup> Contro le decisioni di cui al capoverso 1 è dato ricorso al Tribunale cantonale amministrativo; è applicabile la legge sulla procedura amministrativa del 24 settembre 2013.[^10]
+
+###### Art. 14 b) ...
+
+…[^11]
+
+###### Art. 15 c) diritto di prelazione
+
+Al Cantone compete inoltre un diritto di prelazione sui beni mobili e immobili acquisiti, restaurati o trasformati con sussidi concessi in applicazione dell’articolo 5.
+
+# Capitolo VI Norme finali
+
+###### Art. 15a[^12]
+
+Fino all’entrata in vigore dei contratti di prestazione, stabilita dal Consiglio di Stato, i sussidi vengono erogati in base alle disposizioni legali previgenti.
+
+###### Art. 16 Entrata in vigore
+
+Trascorsi i termini per l’esercizio del diritto di referendum la presente legge è pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in vigore.[^13]
+
+Pubblicata nel BU **1990**, 249.
+
+[^1]: Cpv. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 28.
+[^2]: Art. modificato dalla L 4.6.2002; in vigore dal 30.7.2002 - BU 2002, 222.
+[^3]: Art. introdotto dalla L 4.6.2002; in vigore dal 30.7.2002 - BU 2002, 222.
+[^4]: Art. modificato dalla L 4.6.2002; in vigore dal 30.7.2002 - BU 2002, 222.
+[^5]: Cpv. abrogato dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 13.
+[^6]: Art. abrogato dalla L 4.6.2002; in vigore dal 30.7.2002 - BU 2002, 222.
+[^7]: Art. abrogato dalla L 4.6.2002; in vigore dal 30.7.2002 - BU 2002, 222.
+[^8]: Art. modificato dalla L 4.6.2002; in vigore dal 30.7.2002 - BU 2002, 222.
+[^9]: Let. modificata dalla L 4.6.2002; in vigore dal 30.7.2002 - BU 2002, 222.
+[^10]: Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 474.
+[^11]: Art. abrogato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 472.
+[^12]: Art. introdotto dalla L 4.6.2002; in vigore dal 30.7.2002 - BU 2002, 222.
+[^13]: Entrata in vigore: 27 luglio 1990 - BU 1990, 249.
