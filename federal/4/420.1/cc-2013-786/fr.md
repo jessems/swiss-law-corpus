@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/786"
 title: "Loi fédérale du 14 décembre 2012 sur l'encouragement de la recherche et de l'innovation (LERI)"
 short: "LERI"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/786/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-786-20140101-fr-pdf-a.pdf"
+version: "2014-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/786/20140301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-786-20140301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’encouragement de la recherche et de l’innovation
 420.1
 
 (LERI)
-du 14 décembre 2012 (Etat le 1er janvier 2014)
+du 14 décembre 2012 (Etat le 1er mars 2014)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 64, al. 1 et 3, de la Constitution1,
@@ -1102,17 +1102,19 @@ Conseil fédéral peut exiger en contrepartie que les bénéficiaires fournissen
 Encouragement de la recherche et de l’innovation
 
 des prestations appropriées qui répondent aux intérêts de la politique internationale de la Suisse en matière de recherche et d’innovation;
-d.
-
-soutien à la diffusion d’informations relatives aux activités et aux programmes de coopération scientifique internationale en matière de recherche et
+d.11 contributions à des entreprises suisses pour l’élaboration de propositions de
+projets en vue de la participation aux programmes-cadres de recherche de
+l’Union européenne;
+e.12 contributions à des entreprises suisses pour encourager leur participation aux
+programmes-cadres de recherche de l’Union européenne et à des initiatives
+et programmes cofinancés par ces programmes-cadres, dans la mesure où la
+participation suppose que les entreprises reçoivent des contributions de
+l’Etat;
+f.13 soutien à la diffusion d’informations relatives aux activités et aux programmes de coopération scientifique internationale en matière de recherche et
 d’innovation dans les milieux intéressés en Suisse;
-
-e.
-
-conseil et soutien aux milieux intéressés en Suisse pour l’élaboration et le
+g.14 conseil et soutien aux milieux intéressés en Suisse pour l’élaboration et le
 dépôt des requêtes dans le cadre de programmes et de projets internationaux
 en matière de recherche et d’innovation.
-
 2 Le Conseil fédéral règle le calcul des contributions et la procédure.
 
 Art. 30
@@ -1149,7 +1151,23 @@ Conclusion d’accords internationaux par le Conseil fédéral
 tion internationale dans le domaine de la recherche et de l’innovation.
 2 Dans le cadre de ces accords, il peut également régler:
 
+11
+12
+13
+14
+
 16
+
+Introduite par le ch. I de la LF du 27 sept. 2013, en vigueur depuis le 1er mars 2014
+(RO 2014 463; FF 2013 1759).
+Introduite par le ch. I de la LF du 27 sept. 2013, en vigueur depuis le 1er mars 2014
+(RO 2014 463; FF 2013 1759).
+Anciennement let. d.
+Anciennement let. e.
+
+Encouragement de la recherche et de l’innovation. LF
+
+420.1
 
 a.
 
@@ -1179,10 +1197,6 @@ les activités de contrôle exercées par des représentants d’Etats tiers et 
 des organisations internationales auprès d’établissements de recherche du
 domaine des hautes écoles et d’autres institutions de recherche privées ou
 publiques concernées en Suisse.
-
-Encouragement de la recherche et de l’innovation. LF
-
-420.1
 
 3 Les organes de recherche concernés, la Conférence suisse des hautes écoles ou le
 
@@ -1241,6 +1255,11 @@ la vente de bien-fonds appropriés appartenant à la Confédération;
 b.
 
 la cession de bien-fonds appropriés de la Confédération en droit de superficie sans renonciation aux rentes des droits de superficie;
+17
+
+420.1
+
+Encouragement de la recherche et de l’innovation
 
 c.
 
@@ -1265,13 +1284,8 @@ instruments de financement appropriés.
 a.
 
 à l’adoption de l’arrêté fédéral visé à l’art. 32, al. 2, l’affectation des biensfonds est entièrement compatible avec les exigences en matière de gestion
-17
-
-420.1
-
-Encouragement de la recherche et de l’innovation
-
 territoriale et de planification des zones relatives à l’affectation des biensfonds;
+
 b.
 
 la mise en place du parc d’innovation est confiée à une institution de droit
@@ -1307,9 +1321,14 @@ Contrat de droit public
 
 au sens de l’art. 33, al. 2, let. b, en se fondant sur l’arrêté fédéral visé à l’art. 32,
 al. 2.
-2 Ce contrat règle notamment les points suivants:
 
 18
+
+Encouragement de la recherche et de l’innovation. LF
+
+420.1
+
+2 Ce contrat règle notamment les points suivants:
 
 a.
 
@@ -1324,8 +1343,6 @@ c.
 les modalités de la restitution du soutien à la Confédération au cas où le but
 n’est pas atteint.
 
-Encouragement de la recherche et de l’innovation. LF
-
 Section 8
 
 Financement
@@ -1333,8 +1350,6 @@ Financement
 Art. 35
 
 Proposition du Conseil fédéral
-
-420.1
 
 1 Le Conseil fédéral soumet à l’Assemblée fédérale:
 
@@ -1387,15 +1402,19 @@ institutions et approuvés par les services fédéraux compétents (art. 48).
 
 (art. 15) sont libérées conformément aux décisions et conventions de prestations
 concernées.
+
+19
+
+420.1
+
+Encouragement de la recherche et de l’innovation
+
 3 Les contributions fédérales libérées sont versées conformément à l’art. 23 de la loi
 
-du 5 octobre 1990 sur les subventions11.
+du 5 octobre 1990 sur les subventions15.
 4 Les contributions fédérales allouées dans le cadre de la coopération internationale
 
 sont libérées et versées conformément aux actes suivants:
-
-11
-
 a.
 
 les accords internationaux concernés;
@@ -1403,14 +1422,6 @@ les accords internationaux concernés;
 b.
 
 les décisions et conventions de prestations concernées.
-
-RS 616.1
-
-19
-
-420.1
-
-Encouragement de la recherche et de l’innovation
 
 Section 9
 
@@ -1465,6 +1476,16 @@ Art. 40
 1 Tout organe de recherche est tenu de coordonner les recherches exécutées sous sa
 
 responsabilité ou avec son appui.
+15
+
+20
+
+RS 616.1
+
+Encouragement de la recherche et de l’innovation. LF
+
+420.1
+
 2 Les organes de recherche coordonnent leurs activités en échangeant des informa-
 
 tions à un stade précoce.
@@ -1474,14 +1495,7 @@ fédérale, dans la mesure où elle assume des tâches d’encouragement de la r
 ou de l’innovation, coordonnent leurs activités en concertant leurs mesures d’encouragement et en coopérant dans le cadre de leurs activités d’encouragement. Elles
 tiennent compte dans leurs efforts de coordination des exigences de l’enseignement,
 de la recherche exécutée sans l’aide de la Confédération, de la recherche exécutée à
-l’étranger et de la coordination au sens de la LEHE12.
-12
-
-20
-
-RS 414.20; FF 2011 6863
-
-Encouragement de la recherche et de l’innovation. LF
+l’étranger et de la coordination au sens de la LEHE16.
 
 Section 2
 
@@ -1490,8 +1504,6 @@ Coordination par le Conseil fédéral
 Art. 41
 
 Principes
-
-420.1
 
 1 Le Conseil fédéral veille à l’utilisation coordonnée, rationnelle et efficace des
 
@@ -1532,6 +1544,16 @@ organisationnelle et financière.
 6 Le Conseil fédéral veille ce faisant à ce que les organes de recherche, la Conféren-
 
 ce suisse des hautes écoles et le Conseil des EPF soient associés à la planification.
+16
+
+RS 414.20; FF 2011 6863
+
+21
+
+420.1
+
+Encouragement de la recherche et de l’innovation
+
 Les propositions à l’Assemblée fédérale concernant des mesures d’encouragement
 au sens de l’al. 5 sont élaborées en accord avec la Conférence suisse des hautes
 écoles, y compris en ce qui concerne les modalités de financement et d’exécution.
@@ -1550,11 +1572,6 @@ a.
 
 il coordonne les travaux d’élaboration des programmes pluriannuels au sens
 de l’art. 45, al. 3;
-21
-
-420.1
-
-Encouragement de la recherche et de l’innovation
 
 b.
 
@@ -1603,7 +1620,13 @@ tive des résultats de l’expertise.
 procéder à des examens au sens de l’al. 1 ou d’assurer leur coordination.
 4 Le Conseil fédéral définit l’orientation stratégique de la politique d’encouragement
 
-de la recherche et de l’innovation de la Confédération en se fondant sur les expertises visées à l’al. 1. A cette fin, il consulte préalablement la Conférence suisse des
+de la recherche et de l’innovation de la Confédération en se fondant sur les experti22
+
+Encouragement de la recherche et de l’innovation. LF
+
+420.1
+
+ses visées à l’al. 1. A cette fin, il consulte préalablement la Conférence suisse des
 hautes écoles, le Conseil des EPF, le FNS, la CTI et, au besoin, d’autres organes de
 recherche concernés.
 5 Le Conseil fédéral adapte l’orientation de la politique d’encouragement aux cir-
@@ -1620,12 +1643,6 @@ Programmes pluriannuels
 1 Dans leurs programmes pluriannuels, les organes de recherche fournissent des
 
 renseignements sur la politique qu’ils poursuivent en matière de recherche et d’innovation, ainsi que sur les priorités qu’ils se sont fixées à moyen terme.
-22
-
-Encouragement de la recherche et de l’innovation. LF
-
-420.1
-
 2 Les programmes pluriannuels sous-tendent la coordination et la coopération entre
 
 les organes de recherche et contiennent les informations nécessaires à l’élaboration
@@ -1660,12 +1677,24 @@ d.
 
 les unités de l’administration fédérale désignées par le Conseil fédéral.
 
-2 …13
+2 …17
 3 Les deux EPF et les établissements de recherche du domaine des EPF fournissent
 
 les informations nécessaires sur leurs recherches dans le cadre de la procédure
-prévue par la loi du 4 octobre 1991 sur les EPF14.
+prévue par la loi du 4 octobre 1991 sur les EPF18.
+
+17
+18
+
+Pas encore en vigueur. Voir art. 58 al. 3 ci-après.
+RS 414.110
+
+23
+
+420.1
 Art. 47
+
+Encouragement de la recherche et de l’innovation
 
 Procédure
 
@@ -1693,19 +1722,7 @@ ne sont pas harmonisés ou si les demandes de crédits dépassent les ressources
 4 Le Conseil fédéral soumet à l’Assemblée fédérale un rapport sur les programmes
 
 pluriannuels dans le cadre du message FRI.
-
-13
-14
-
-Pas encore en vigueur. Voir art. 58 al. 3 ci-après.
-RS 414.110
-
-23
-
-420.1
 Art. 48
-
-Encouragement de la recherche et de l’innovation
 
 Planification annuelle
 
@@ -1740,7 +1757,14 @@ Accès aux résultats de la recherche
 
 Les institutions chargées d’encourager la recherche, la CTI et l’administration fédérale veillent à ce que les résultats de la recherche soient accessibles au public dans le
 cadre prévu par la loi.
+
+24
+
+Encouragement de la recherche et de l’innovation. LF
+
 Art. 51
+
+420.1
 
 Assurance de la qualité
 
@@ -1765,13 +1789,6 @@ Rapports
 dans la mesure où elle fait de la recherche ou l’encourage, rendent périodiquement
 compte de leurs activités et de l’exécution des programmes pluriannuels au Conseil
 fédéral ou au département compétent.
-
-24
-
-Encouragement de la recherche et de l’innovation. LF
-
-420.1
-
 2 Le département compétent règle la forme, l’ampleur et l’échéance des rapports, le
 cas échéant dans le cadre de la convention de prestations passée avec l’institution
 concernée.
@@ -1789,7 +1806,7 @@ Art. 53
 présente loi.
 2 Il consulte auparavant les organes de recherche concernés, ainsi que la Conférence
 
-suisse des hautes écoles lorsque ces relevés concernent des bénéficiaires de contributions au sens de la LEHE15 ou le Conseil des EPF lorsqu’ils concernent des bénéficiaires de contributions au sens de la loi du 4 octobre 1991 sur les EPF16.
+suisse des hautes écoles lorsque ces relevés concernent des bénéficiaires de contributions au sens de la LEHE19 ou le Conseil des EPF lorsqu’ils concernent des bénéficiaires de contributions au sens de la loi du 4 octobre 1991 sur les EPF20.
 3 Le Conseil fédéral assure l’information sur les projets de recherche et d’innovation
 
 de l’administration fédérale et du domaine des EPF, dans la mesure où cette activité
@@ -1797,6 +1814,18 @@ entre dans le cadre de l’art. 50.
 4 Le SEFRI gère une banque de données sur les projets de recherche de l’admini-
 
 stration.
+
+19
+20
+
+RS 414.20; FF 2011 6863
+RS 414.110
+
+25
+
+420.1
+
+Encouragement de la recherche et de l’innovation
 
 Chapitre 6
 
@@ -1808,16 +1837,12 @@ Tâches
 
 1 Le Conseil suisse de la science et de l’innovation (CSSI) est une commission
 
-extraparlementaire au sens de l’art. 57a, al. 1, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration17. Il conseille le Conseil fédéral de
+extraparlementaire au sens de l’art. 57a, al. 1, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration21. Il conseille le Conseil fédéral de
 sa propre initiative ou sur mandat du gouvernement ou du DEFR sur toutes les
 questions relevant de la politique de la recherche et de l’innovation.
 2 Sur mandat du gouvernement ou du DEFR, le CSSI exerce les tâches suivantes:
 
 a.
-
-15
-16
-17
 
 évaluer notamment:
 1. les mesures d’encouragement de la Confédération,
@@ -1826,15 +1851,6 @@ a.
 recherche et de la CTI,
 4. les mesures de la recherche de l’administration sous l’angle de leur
 efficacité;
-RS 414.20; FF 2011 6863
-RS 414.110
-RS 172.010
-
-25
-
-420.1
-
-Encouragement de la recherche et de l’innovation
 
 b.
 
@@ -1871,46 +1887,42 @@ Art. 56
 Exécution
 
 Le Conseil fédéral édicte les dispositions d’exécution.
+
+21
+
+26
+
+RS 172.010
+
+Encouragement de la recherche et de l’innovation. LF
+
 Art. 57
+
+420.1
 
 Abrogation et modification du droit en vigueur
 
-1 La loi du 7 octobre 1983 sur l’encouragement de la recherche et de l’innovation18
+1 La loi du 7 octobre 1983 sur l’encouragement de la recherche et de l’innovation22
 
 est abrogée, sous réserve de l’al. 2.
 2 Les art. 5, let. b, ch. 2 et 3, 6, al. 1, let. b et c, et 24, al. 2, de la loi du 7 octobre
 
 1983 sur la recherche et l’innovation ont effet jusqu’à l’entrée en vigueur de la
-LEHE19.
+LEHE23.
 3 La LEHE est modifiée comme suit:
 
-…20
+…24
 Art. 58
 
 Référendum et entrée en vigueur
 
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-3 Il met en vigueur les dispositions ci-après en même temps que la LEHE21:
+3 Il met en vigueur les dispositions ci-après en même temps que la LEHE25:
 
 a.
-18
-
-19
-20
-21
-
-26
 
 art. 4, let. c, ch. 2;
-[RO 1984 28, 1992 1027 art. 19, 1993 901 annexe ch. 4 2080 annexe ch. 9, 1996 99,
-2000 1858, 2003 4265, 2004 4261, 2006 2197 annexe ch. 39, 2008 433, 2010 651,
-2011 4497 ch. I 1, 2012 3655 ch. I 13, 2013 2639]
-RS 414.20; FF 2011 6863
-La mod. peut être consultée au RO 2013 4425.
-RS 414.20; FF 2011 6863
-
-Encouragement de la recherche et de l’innovation. LF
 
 b.
 
@@ -1920,24 +1932,33 @@ c.
 
 art. 46, al. 2.
 
-420.1
-
 4 Les art. 5, let. b, ch. 2 et 3, 6, al. 1, let. b et c, et 24, al. 2, de la loi du 7 octobre
 
-1983 sur la recherche et l’innovation22 sont abrogés à l’entrée en vigueur de la
+1983 sur la recherche et l’innovation26 sont abrogés à l’entrée en vigueur de la
 LEHE.
-Date de l’entrée en vigueur: 1er janvier 201423.
+Date de l’entrée en vigueur: 1er janvier 201427.
 Les art. 4, let. c, ch. 2, art. 7, al. 1, let. b, et art. 46, al. 2 entrent en vigueur en même temps que
 la LEHE (art. 58, al. 3).
 L’art. 24, al. 3, entre en vigueur en même temps que les dispositions sur le financement et les
 contributions fédérales des chapitres 7 et 8 de la LEHE, mais au plus tard le 1er janvier 2017.
 Jusqu’à l’entrée en vigueur de l’art. 24, al. 3, restent applicables les art. 8, al. 5 et 16b, al. 4, de
-la loi du 7 octobre 1983 sur la recherche et l’innovation24.
+la loi du 7 octobre 1983 sur la recherche et l’innovation28.
 
 22
+
 23
 24
+25
+26
+27
+28
 
+[RO 1984 28, 1992 1027 art. 19, 1993 901 annexe ch. 4 2080 annexe ch. 9, 1996 99,
+2000 1858, 2003 4265, 2004 4261, 2006 2197 annexe ch. 39, 2008 433, 2010 651,
+2011 4497 ch. I 1, 2012 3655 ch. I 13, 2013 2639]
+RS 414.20; FF 2011 6863
+La mod. peut être consultée au RO 2013 4425.
+RS 414.20; FF 2011 6863
 RO 1984 28, 2008 433
 ACF du 29 nov. 2013
 RO 2008 433, 2010 651
@@ -1955,9 +1976,9 @@ Les organes de recherche sont:
 b.
 
 les organes chargés de la recherche universitaire:
-2. les universités et les institutions universitaires ayant droit à des subventions en vertu de la loi du 8 octobre 1999 sur l’aide aux universités25,
+2. les universités et les institutions universitaires ayant droit à des subventions en vertu de la loi du 8 octobre 1999 sur l’aide aux universités29,
 3. les hautes écoles spécialisées ayant droit à des subventions en vertu de
-la loi fédérale du 6 octobre 1995 sur les hautes écoles spécialisées26;
+la loi fédérale du 6 octobre 1995 sur les hautes écoles spécialisées30;
 
 Art. 6, al. 1, let. b et c
 1 La Confédération encourage la recherche et l’innovation selon la présente loi et
@@ -1966,12 +1987,12 @@ selon des lois spéciales:
 b.
 
 en allouant des subventions en vertu de la loi du 8 octobre 1999 sur l’aide
-aux universités27;
+aux universités31;
 
 c.
 
 en allouant des subventions en vertu de la loi fédérale du 6 octobre 1995 sur
-les hautes écoles spécialisées28;
+les hautes écoles spécialisées32;
 
 Art. 8, al. 5
 5 Le Fonds national suisse peut, dans le cadre de ses activités d’encouragement,
@@ -1985,13 +2006,13 @@ Art. 16b, al. 4
 Art. 24, al. 2
 2 Les bénéficiaires de subventions versées en vertu de la loi fédérale du 28 juin 1968
 
-sur l’aide aux universités29 fournissent les informations nécessaires sur leurs recherches dans le cadre de la planification prévue par cette loi.
+sur l’aide aux universités33 fournissent les informations nécessaires sur leurs recherches dans le cadre de la planification prévue par cette loi.
 
-25
-26
-27
-28
 29
+30
+31
+32
+33
 
 28
 

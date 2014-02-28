@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/786"
 title: "Bundesgesetz vom 14. Dezember 2012 über die Förderung der Forschung und der Innovation (FIFG)"
 short: "FIFG"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/786/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-786-20140101-de-pdf-a.pdf"
+version: "2014-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/786/20140301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-786-20140301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ der Innovation
 420.1
 
 (FIFG)
-vom 14. Dezember 2012 (Stand am 1. Januar 2014)
+vom 14. Dezember 2012 (Stand am 1. März 2014)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 64 Absätze 1 und 3 der Bundesverfassung1,
@@ -927,8 +927,7 @@ der guten wissenschaftlichen Praxis.
 
 c.
 
-Sie sind im Stande, bei Verstössen gegen diese Regeln Massnahmen zu
-ergreifen, und sie verfügen über die entsprechenden Verfahren.
+Sie sind im Stande, bei Verstössen gegen diese Regeln Massnahmen zu ergreifen, und sie verfügen über die entsprechenden Verfahren.
 
 2 Massnahmen sind insbesondere vorzusehen für den Fall, dass:
 
@@ -1055,15 +1054,31 @@ Beiträge an Hochschulforschungsstätten für die bilaterale oder multilaterale
 Zusammenarbeit im Forschungsbereich ausserhalb internationaler Programme und Organisationen; dabei kann er seine Leistungen von der Voraussetzung abhängig machen, dass die begünstigten Institutionen im Interesse der internationalen Forschungs- und Innovationspolitik der Schweiz
 angemessene Eigenleistungen erbringen;
 
-d.
-
-Förderung der Information über Aktivitäten und Programme der internationalen wissenschaftlichen Zusammenarbeit im Bereich von Forschung und
+d.11 Beiträge an Schweizer Unternehmen für die Ausarbeitung von Projektvorschlägen für die Teilnahme an den Forschungsrahmenprogrammen der
+Europäischen Union;
+e.12 Beiträge an Schweizer Unternehmen zur Förderung von deren Beteiligung
+an den Forschungsrahmenprogrammen der Europäischen Union und an Initiativen und Programmen, die von diesen Rahmenprogrammen mitfinanziert
+werden, sofern für solche Beteiligungen vorausgesetzt wird, dass die Unternehmen staatliche Beiträge erhalten;
+f.13 Förderung der Information über Aktivitäten und Programme der internationalen wissenschaftlichen Zusammenarbeit im Bereich von Forschung und
 Innovation bei den interessierten Stellen in der Schweiz;
 
-e.
+11
+12
+13
 
-Beratung und Unterstützung interessierter Stellen in der Schweiz bei der Erarbeitung und Einreichung von Gesuchen bezüglich internationaler Programme und Projekte im Bereich von Forschung und Innovation.
+Eingefügt durch Ziff. I des BG vom 27. Sept. 2013, in Kraft seit 1. März 2014
+(AS 2014 463; BBl 2013 1987).
+Eingefügt durch Ziff. I des BG vom 27. Sept. 2013, in Kraft seit 1. März 2014
+(AS 2014 463; BBl 2013 1987).
+Ursprünglich: Bst. d.
 
+15
+
+420.1
+
+Förderung der Forschung und Innovation
+
+g.14 Beratung und Unterstützung interessierter Stellen in der Schweiz bei der Erarbeitung und Einreichung von Gesuchen bezüglich internationaler Programme und Projekte im Bereich von Forschung und Innovation.
 2 Der Bundesrat regelt die Bemessung der Beiträge und das Verfahren.
 
 Art. 30
@@ -1079,12 +1094,6 @@ Konzipierung und Planung internationaler Förderprogramme unter Beteiligung der 
 b.
 
 Prüfung von Gesuchen für Programme mit Beteiligung der Schweiz;
-
-15
-
-420.1
-
-Förderung der Forschung und Innovation
 
 c.
 
@@ -1137,6 +1146,16 @@ Schweiz.
 der Schweizerischen Hochschulkonferenz oder des ETH-Rates, so sind diese vorher
 anzuhören.
 
+14
+
+16
+
+Ursprünglich: Bst. e.
+
+Förderung der Forschung und Innovation. BG
+
+420.1
+
 7. Abschnitt: Schweizerischer Innovationspark
 Art. 32
 
@@ -1145,9 +1164,6 @@ Voraussetzungen der Unterstützung durch den Bund
 1 Der Bund kann die Errichtung eines schweizerischen Innovationsparks unter den
 
 folgenden Voraussetzungen unterstützen:
-
-16
-
 a.
 
 Der Innovationspark dient einem übergeordneten nationalen Interesse, der
@@ -1168,11 +1184,7 @@ d.
 Er ergänzt in geeigneter Weise die ordentliche Förderung nach dem 2. und
 dem 4. Abschnitt.
 
-Förderung der Forschung und Innovation. BG
-
 e.
-
-420.1
 
 Er leistet einen wirkungsvollen Beitrag zur Vernetzung der Innovationstätigkeiten in der Schweiz auf den Ebenen der Institutionen und der Regionen.
 
@@ -1223,6 +1235,12 @@ a.
 Die raum- und zonenplanerischen Voraussetzungen für die zweckgebundene
 Nutzung der betroffenen Grundstücke sind zum Zeitpunkt des Bundesbeschlusses nach Artikel 32 Absatz 2 vollumfänglich erfüllt.
 
+17
+
+420.1
+
+Förderung der Forschung und Innovation
+
 b.
 
 Für die Errichtung des Innovationsparks ist eine privatrechtliche oder eine
@@ -1239,16 +1257,9 @@ Vorgaben für öffentliche und private Investoren,
 hinsichtlich Rechnungslegung, Finanzkontrolle und Berichterstattung
 zuhanden der Träger beachtet,
 4. geregelte Mitwirkungsrechte des ETH-Rates, von Institutionen des
-ETH-Bereichs und weiterer interessierter Hochschulen in Entscheidver-
-
-17
-
-420.1
-
-Förderung der Forschung und Innovation
-
-fahren über Sachverhalte, welche die Aufgaben und Interessen dieser
+ETH-Bereichs und weiterer interessierter Hochschulen in Entscheidverfahren über Sachverhalte, welche die Aufgaben und Interessen dieser
 Organe und Institutionen betreffen.
+
 3 Die Errichtung des Innovationsparks erfolgt verteilt auf mehrere Standorte. Für die
 
 Institutionen, die für die Standorte verantwortlich sind, können unterschiedliche
@@ -1265,6 +1276,8 @@ mit der verantwortlichen Institution nach Artikel 33 Absatz 2 Buchstabe b einen
 öffentlich-rechtlichen Vertrag ab.
 2 Darin werden namentlich die folgenden Sachverhalte geregelt:
 
+18
+
 a.
 
 die Zweckbindung der einzelnen Unterstützungsmassnahmen des Bundes;
@@ -1278,6 +1291,10 @@ c.
 
 die Modalitäten der Rückerstattung der Unterstützung an den Bund, falls der
 Zweck nicht erfüllt wird.
+
+Förderung der Forschung und Innovation. BG
+
+420.1
 
 8. Abschnitt: Finanzierung
 Art. 35
@@ -1295,19 +1312,15 @@ b.
 nach Bedarf weitere spezifische Botschaften zur Förderung der Forschung
 und der Innovation.
 
-2 Mit
+2 Mit den Botschaften beantragt er der Bundesversammlung die notwendigen Fi-
 
-den Botschaften beantragt er der Bundesversammlung die notwendigen
-Finanzbeschlüsse.
+nanzbeschlüsse.
 Art. 36
 
 Bewilligung der Mittel
 
 Die Bundesversammlung bewilligt mit einfachem Bundesbeschluss jeweils für eine
 mehrjährige Periode:
-
-18
-
 a.
 
 den Zahlungsrahmen für die Forschungsförderungsinstitutionen;
@@ -1320,11 +1333,7 @@ c.
 
 den Verpflichtungskredit für die Innovationsförderung der KTI;
 
-Förderung der Forschung und Innovation. BG
-
 d.
-
-420.1
 
 die Verpflichtungskredite für die Beiträge im Rahmen der internationalen
 Zusammenarbeit im Bereich von Forschung und Innovation.
@@ -1345,10 +1354,13 @@ Leistungsvereinbarungen freigegeben.
 
 3 Die Auszahlung der freigegebenen Bundesbeiträge erfolgt nach Artikel 23 des
 
-Subventionsgesetzes vom 5. Oktober 199011.
+Subventionsgesetzes vom 5. Oktober 199015.
 4 Die Freigabe und die Auszahlung der Bundesbeiträge im Rahmen der internatio-
 
 nalen Zusammenarbeit richten sich nach:
+
+15
+
 a.
 
 den Bestimmungen der völkerrechtlichen Verträge; oder
@@ -1356,6 +1368,14 @@ den Bestimmungen der völkerrechtlichen Verträge; oder
 b.
 
 den Bestimmungen der Beitragsverfügungen und Vereinbarungen.
+
+SR 616.1
+
+19
+
+420.1
+
+Förderung der Forschung und Innovation
 
 9. Abschnitt: Rückforderung und Rückzahlung
 Art. 38
@@ -1382,9 +1402,6 @@ Rückzahlung bei wirtschaftlichem Nutzen und Gewinnbeteiligung
 die Resultate der ganz oder teilweise mit Bundesmitteln finanzierten
 Forschung wirtschaftlich genutzt, so können die Forschungsförderungsinstitutionen
 verlangen:
-
-11
-
 a.
 
 die Rückzahlung der von ihnen gewährten Mittel nach Massgabe der erzielten Erträge; und
@@ -1392,14 +1409,6 @@ die Rückzahlung der von ihnen gewährten Mittel nach Massgabe der erzielten Ert
 b.
 
 eine angemessene Gewinnbeteiligung.
-
-SR 616.1
-
-19
-
-420.1
-
-Förderung der Forschung und Innovation
 
 2 Die
 
@@ -1419,7 +1428,17 @@ tige gegenseitige Information.
 
 Forschungsförderungsinstitutionen, die KTI sowie die Bundesverwaltung,
 soweit sie Aufgaben der Forschungs- oder Innovationsförderung wahrnimmt, koordinieren ihre Tätigkeiten durch Abstimmung ihrer Fördermassnahmen und Zusammenarbeit im Rahmen ihrer Förderaktivitäten. Sie berücksichtigen bei ihren Koordinationsanstrengungen die Bedürfnisse der Lehre, die ohne Bundeshilfe durchgeführte Forschung, die Forschung im Ausland und die Koordination nach dem
-HFKG12.
+HFKG16.
+
+16
+
+20
+
+SR 414.20; BBl 2011 7455
+
+Förderung der Forschung und Innovation. BG
+
+420.1
 
 2. Abschnitt: Koordination durch den Bundesrat
 Art. 41
@@ -1449,16 +1468,6 @@ Forschung und Innovation und der Wirtschaftsaussen- und Entwicklungspolitik sowi
 
 strukturen, die erforderlichen Massnahmen für eine kohärente Abstimmung der
 internationalen Forschungs- und Innovationsförderung des Bundes mit:
-12
-
-20
-
-SR 414.20; BBl 2011 7455
-
-Förderung der Forschung und Innovation. BG
-
-420.1
-
 a.
 
 der Entwicklungsplanung im ETH-Bereich; und
@@ -1495,6 +1504,12 @@ a.
 Er koordiniert das Vorgehen beim Erarbeiten der Mehrjahresprogramme
 (Art. 45 Abs. 3).
 
+21
+
+420.1
+
+Förderung der Forschung und Innovation
+
 b.
 
 Er erlässt Richtlinien über die Qualitätssicherung im Bereich der Ressortforschung.
@@ -1521,12 +1536,7 @@ c.
 
 die Jahresplanung.
 
-21
-
-420.1
 Art. 44
-
-Förderung der Forschung und Innovation
 
 Überprüfung der strategischen Ausrichtung der Förderpolitik
 des Bundes
@@ -1565,8 +1575,14 @@ Prioritäten.
 Mehrjahresprogramme dienen der Koordination und der Zusammenarbeit
 unter den Forschungsorganen und enthalten die für die BFI-Botschaften und für die
 Finanzplanung des Bundes erforderlichen Angaben. Sie dienen im Weiteren als
-Basis für die periodischen Leistungsvereinbarungen des Bundes mit den Forschungsförderungsinstitutionen.
 
+22
+
+Förderung der Forschung und Innovation. BG
+
+420.1
+
+Basis für die periodischen Leistungsvereinbarungen des Bundes mit den Forschungsförderungsinstitutionen.
 3 Die Mehrjahresprogramme der Ressortforschung werden in Form von ressortüber-
 
 greifenden Forschungskonzepten dargelegt. Die Bundesverwaltung gibt darin Auskunft über die geplanten Schwerpunkte in der Ressortforschung. Dabei berücksichtigt sie namentlich die bestehenden Forschungsschwerpunkte der Hochschulen, die
@@ -1576,8 +1592,6 @@ Art. 46
 Pflicht zur Ausarbeitung
 
 1 Zur Ausarbeitung von Mehrjahresprogrammen sind verpflichtet:
-
-22
 
 a.
 
@@ -1595,15 +1609,11 @@ d.
 
 die vom Bundesrat bezeichneten Stellen der Bundesverwaltung.
 
-Förderung der Forschung und Innovation. BG
-
-420.1
-
-2 …13
+2 …17
 3 Die beiden ETH und die Forschungsanstalten des ETH-Bereichs liefern die erfor-
 
 derlichen Informationen über ihre Forschung im Rahmen der Verfahren nach dem
-ETH-Gesetz vom 4. Oktober 199114.
+ETH-Gesetz vom 4. Oktober 199118.
 Art. 47
 
 Verfahren
@@ -1632,7 +1642,19 @@ Kreditbegehren die voraussichtlich verfügbaren Bundesmittel, so kann der Bundes
 4 Der Bundesrat unterbreitet der Bundesversammlung im Rahmen der BFI-Botschaft
 
 einen Bericht über die Mehrjahresprogramme.
+
+17
+18
+
+Noch nicht in Kraft (siehe Art. 58 Abs. 3 hiernach).
+SR 414.110
+
+23
+
+420.1
 Art. 48
+
+Förderung der Forschung und Innovation
 
 Jahresplanung
 
@@ -1658,19 +1680,7 @@ mieren die Öffentlichkeit in geeigneter Form über ihre Förderaktivitäten.
 2 Sie betreiben zu diesem Zweck öffentlich zugängliche Informationssysteme über
 
 die von ihnen geförderten Projekte im Bereich von Forschung und Innovation.
-
-13
-14
-
-Noch nicht in Kraft (siehe Art. 58 Abs. 3 hiernach).
-SR 414.110
-
-23
-
-420.1
 Art. 50
-
-Förderung der Forschung und Innovation
 
 Zugänglichkeit der Forschungsresultate
 
@@ -1699,6 +1709,13 @@ Berichterstattung
 
 Forschung betreibt oder fördert, berichten dem Bundesrat oder dem zuständigen
 Departement periodisch über ihre Tätigkeiten und über die Durchführung der Mehrjahresprogramme.
+
+24
+
+Förderung der Forschung und Innovation. BG
+
+420.1
+
 2 Das zuständige Departement regelt Art, Umfang und Zeitpunkt der Berichterstat-
 
 tung, gegebenenfalls im Rahmen der jeweils abgeschlossenen Leistungsvereinbarungen.
@@ -1714,24 +1731,13 @@ schen Erhebungen an.
 2 Er
 
 hört vorher die betroffenen Forschungsorgane und, soweit die Erhebungen
-Empfängerinnen und Empfänger von Beiträgen nach dem HFKG15 oder dem ETHGesetz vom 4. Oktober 199116 betreffen, die Schweizerische Hochschulkonferenz
+Empfängerinnen und Empfänger von Beiträgen nach dem HFKG19 oder dem ETHGesetz vom 4. Oktober 199120 betreffen, die Schweizerische Hochschulkonferenz
 beziehungsweise den ETH-Rat an.
 3 Er stellt die Information über die Forschungs- und Innovationsprojekte der Bun-
 
 desverwaltung und des ETH-Bereichs sicher, soweit dies im Sinne von Artikel 50
 möglich ist.
 4 Das SBFI führt für die Projekte der Ressortforschung eine Datenbank.
-15
-16
-
-24
-
-SR 414.20; BBl 2011 7455
-SR 414.110
-
-Förderung der Forschung und Innovation. BG
-
-420.1
 
 6. Kapitel: Schweizerischer Wissenschafts- und Innovationsrat
 Art. 54
@@ -1741,11 +1747,15 @@ Aufgaben
 1 Der Schweizerische Wissenschafts- und Innovationsrat (SWIR) ist eine ausserpar-
 
 lamentarische Kommission im Sinne von Artikel 57a Absatz 1 des Regierungs- und
-Verwaltungsorganisationsgesetzes vom 21. März 199717. Er berät aus eigener Initiative oder im Auftrag des Bundesrates oder des WBF den Bundesrat in allen Fragen
+Verwaltungsorganisationsgesetzes vom 21. März 199721. Er berät aus eigener Initiative oder im Auftrag des Bundesrates oder des WBF den Bundesrat in allen Fragen
 der Forschungs- und Innovationspolitik.
 2 Er erfüllt im Auftrag des Bundesrates oder des WBF die folgenden Aufgaben:
 
 a.
+
+19
+20
+21
 
 Er evaluiert namentlich:
 1. die Fördermassnahmen des Bundes;
@@ -1753,6 +1763,16 @@ Er evaluiert namentlich:
 3. die Förderinstrumente der Forschungsförderungsinstitutionen und der
 KTI;
 4. die Massnahmen der Ressortforschung hinsichtlich ihrer Wirksamkeit.
+
+SR 414.20; BBl 2011 7455
+SR 414.110
+SR 172.010
+
+25
+
+420.1
+
+Förderung der Forschung und Innovation
 
 b.
 
@@ -1790,36 +1810,44 @@ Art. 56
 Vollzug
 
 Der Bundesrat erlässt die Ausführungsbestimmungen.
-
-17
-
-SR 172.010
-
-25
-
-420.1
 Art. 57
-
-Förderung der Forschung und Innovation
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Das Forschungs- und Innovationsförderungsgesetz vom 7. Oktober 198318 wird,
+1 Das Forschungs- und Innovationsförderungsgesetz vom 7. Oktober 198322 wird,
 
 unter Vorbehalt von Absatz 2, aufgehoben.
-2 Bis zum Inkrafttreten des HFKG19 bleiben die Artikel 5 Buchstabe b Ziffern 2 und
+2 Bis zum Inkrafttreten des HFKG23 bleiben die Artikel 5 Buchstabe b Ziffern 2 und
 
 3, 6 Absatz 1 Buchstaben b und c sowie 24 Absatz 2 des Forschungs- und Innovationsförderungsgesetzes vom 7. Oktober 1983 anwendbar.
 3 Das HFKG wird wie folgt geändert:
 
-…20
+…24
 Art. 58
 
 Referendum und Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
-3 Er setzt die folgenden Bestimmungen gleichzeitig mit dem HFKG21 in Kraft:
+
+22
+
+23
+24
+
+26
+
+[AS 1984 28, 1992 1027 Art. 19, 1993 901 Anhang Ziff. 4 2080 Anhang Ziff. 9, 1996 99,
+2000 1858, 2003 4265, 2004 4261, 2006 2197 Anhang Ziff. 39, 2008 433, 2010 651,
+2011 4497 Ziff. I 1, 2012 3655 Ziff. I 13, 2013 2639]
+SR 414.20; BBl 2011 7455
+Die Änderung kann unter AS 2013 4425 konsultiert werden.
+
+Förderung der Forschung und Innovation. BG
+
+420.1
+
+3 Er setzt die folgenden Bestimmungen gleichzeitig mit dem HFKG25 in Kraft:
 
 a.
 
@@ -1836,55 +1864,46 @@ Artikel 46 Absatz 2.
 4 Die Artikel 5 Buchstabe b Ziffern 2 und 3, 6 Absatz 1 Buchstaben b und c sowie
 
 24 Absatz 2 des Forschungs- und Innovationsförderungsgesetzes vom 7. Oktober
-198322 werden gleichzeitig mit dem Inkrafttreten des HFKG aufgehoben.
-Datum des Inkrafttretens: 1. Januar 201423
+198326 werden gleichzeitig mit dem Inkrafttreten des HFKG aufgehoben.
+Datum des Inkrafttretens: 1. Januar 201427
 Artikel 4 Buchstabe c Ziffer 2, 7 Absatz 1 Buchstabe b und 46 Absatz 2 werden gleichzeitig
 mit dem HFKG in Kraft gesetzt (Art. 58 Abs. 3).
 Artikel 24 Absatz 3 wird auf das Datum des Inkrafttretens der Bestimmungen über die Finanzierung und die Bundesbeiträge nach dem 7. und dem 8. Kapitel HFKG, spätestens jedoch auf
 den 1. Januar 2017 in Kraft gesetzt. Bis zum Inkrafttreten von Artikel 24 Absatz 3, gelten
 Artikel 8 Absatz 5 und 16b Absatz 4 des Bundesgesetzes vom 7. Oktober 1983 über die Förderung der Forschung und der Innovation.
 
-18
-
-19
-20
-21
-22
-23
-
+25
 26
+27
 
-[AS 1984 28, 1992 1027 Art. 19, 1993 901 Anhang Ziff. 4 2080 Anhang Ziff. 9, 1996 99,
-2000 1858, 2003 4265, 2004 4261, 2006 2197 Anhang Ziff. 39, 2008 433, 2010 651,
-2011 4497 Ziff. I 1, 2012 3655 Ziff. I 13, 2013 2639]
-SR 414.20; BBl 2011 7455
-Die Änderung kann unter AS 2013 4425 konsultiert werden.
 SR 414.20; BBl 2011 7455
 AS 1984 28, 2008 433, 2010
 BRB vom 29. Nov. 2013
 
-Förderung der Forschung und Innovation. BG
+27
 
 420.1
 
-Noch nicht in Kraft befindliche Bestimmungen des Forschungs- und
+Förderung der Forschung und Innovation
+
+Noch in Kraft befindliche Bestimmungen des Forschungs- und
 Innovationsförderungsgesetzes vom 7. Okt. 1983
 Art. 5 Bst. b Ziff. 2 und 3
 Forschungsorgane sind:
 b. die Organe der Hochschulforschung:
-2. die nach dem Universitätsförderungsgesetz vom 8. Oktober 199924 beitragsberechtigten Universitäten und Universitätsinstitutionen,
-3. die nach dem Fachhochschulgesetz vom 6. Oktober 199525 beitragsberechtigten Fachhochschulen;
+2. die nach dem Universitätsförderungsgesetz vom 8. Oktober 199928 beitragsberechtigten Universitäten und Universitätsinstitutionen,
+3. die nach dem Fachhochschulgesetz vom 6. Oktober 199529 beitragsberechtigten Fachhochschulen;
 Art. 6 Abs. 1 Bst. b und c
 1 Der Bund fördert die Forschung und die Innovation nach diesem Gesetz sowie
 
 nach Spezialgesetzen durch:
 b.
 
-Beiträge nach dem Universitätsförderungsgesetz vom 8. Oktober 199926;
+Beiträge nach dem Universitätsförderungsgesetz vom 8. Oktober 199930;
 
 c.
 
-Beiträge nach dem Fachhochschulgesetz vom 6. Oktober 199527;
+Beiträge nach dem Fachhochschulgesetz vom 6. Oktober 199531;
 
 Art. 8 Abs. 5
 5 Er kann im Rahmen seiner Förderung den Organen der Hochschulforschung und
@@ -1898,12 +1917,14 @@ Art. 24 Abs. 2
 2 Die Empfänger von Hochschulsubventionen liefern die erforderlichen Informatio-
 
 nen über ihre Forschung im Rahmen der nach dem Bundesgesetz vom 28. Juni
-196828 über die Hochschulförderung zu erstellenden Planung.
+196832 über die Hochschulförderung zu erstellenden Planung.
 
-24
-25
-26
-27
+28
+29
+30
+31
+32
+
 28
 
 SR 414.20
@@ -1912,11 +1933,3 @@ SR 414.20
 SR 414.71
 [AS 1968 1585, 1972 779, 1985 660 Ziff. I 24, 1991 857 Anhang Ziff. 5. AS 1992 1027
 Art. 20]. Siehe heute: das Universitätsförderungsgesetz vom 8. Okt. 1999 (SR 414.20).
-
-27
-
-420.1
-
-28
-
-Förderung der Forschung und Innovation
