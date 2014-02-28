@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.292"
 title: "Règlement concernant la filière ES de droguiste"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/64138/fr"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/64140/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12268"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant la filière ES de droguiste
 
 Etat au
 er
-1 août 2013
+1 mars 2014
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 13 décembre 20021);
@@ -164,19 +164,19 @@ collective à deux.
 Commission
 d'examen
 
-Art. 7
+Art. 76)
 
 1
 
 La commission d'examen est composée:
 
-– d'un membre de la commission d'école;
-– de la directrice ou du directeur de l'école;
-– de trois à quatre représentants de l'ASD, proposés par l'organe compétent
+a) d'un membre de la commission d'école;
+b) de la directrice ou du directeur de l'école;
+c) de trois à quatre représentants de l'ASD, proposés par l'organe compétent
 de l'ASD;
-– de un à deux représentants des "Employés Droguistes Suisses", proposés
+d) de un à deux représentants des "Employés Droguistes Suisses", proposés
 par le comité central des "Employés Droguistes Suisses";
-– de un à deux représentants des enseignants, proposés par la conférence
+e) de un à deux représentants des enseignants, proposés par la conférence
 des enseignants de l'école.
 2
 
@@ -184,26 +184,23 @@ Les membres sont élus par la commission d'école pour une durée de quatre
 ans et nommés par le département.
 Compétences
 
-Art. 8
+Art. 87)
 
 1
 
 La commission d'examen se prononce sur:
 
-– les dates d'examen;
-– l'accès aux examens d'admission;
-– l'admission dans l'école;
-– les résultats des examens et leur réussite;
-– les conséquences en cas de comportement inadéquat durant les examens;
-– l'octroi du diplôme ES;
-– les branches d'examen, sur proposition de la direction;
-– la pondération des notes de promotion, la définition du type et de la durée
+a) les dates d'examen;
+b) l'accès aux examens d'admission;
+c) l'admission dans l'école;
+d) les résultats des examens et leur réussite;
+e) les conséquences en cas de comportement inadéquat durant les examens;
+f) l'octroi du diplôme ES;
+g) l'approbation des travaux de projets proposés par la direction d'école;
+h) les branches d'examen, sur proposition de la direction;
+i) la pondération des notes de promotion, la définition du type et de la durée
 des examens dans les différentes branches;
-– la fixation des frais d'examen et de recours.
-2
-
-Elle est valablement représentée par sa présidente ou son président et la
-directrice ou le directeur de l'école.
+j) la fixation des frais d'examen et de recours.
 Convocation et
 quorum
 
@@ -231,6 +228,14 @@ circulation. Les membres communiquent leur vote au secrétariat par écrit. Les
 décisions sont prises à la majorité simple des voix, à condition que la moitié
 des membres au moins vote. En cas d'égalité, la voix de la présidente ou du
 président est prépondérante.
+6)
+7)
+
+er
+
+Teneur selon A du 17 février 2014 (FO 2014 N° 8) avec effet au 1 mars 2014
+er
+Teneur selon A du 17 février 2014 (FO 2014 N° 8) avec effet au 1 mars 2014
 
 3
 
@@ -266,23 +271,24 @@ demandes de la commission d'école et des mesures proposées.
 La direction
 d'école
 
-Art. 12 1La direction d'école (ci-après: la direction) se compose des membres
-suivants:
+Art. 128) 1La direction d'école (ci-après: la direction) se compose des
+membres suivants:
 a) la directrice ou le directeur;
 b) la vice-rectrice ou le vice-recteur;
 c) un membre, si nécessaire.
 2
 
 Elle est responsable de la préparation et du déroulement des examens
-(admission, préliminaire et de diplôme), plus particulièrement elle:
+(admission, préliminaire et de diplôme), plus particulièrement, elle:
 a) propose les dates d'examen à la commission d'examen;
 b) organise et réalise l'examen d'admission, l'examen préliminaire et l'examen
 de diplôme;
 c) organise et encadre le travail de diplôme;
-d) désigne et convoque les enseignants et les experts;
-e) organise la surveillance des examens;
-f) vérifie si les conditions d'admission sont remplies;
-g) prend position sur les objections soulevées contre les enseignants et les
+d) désigne les travaux qui seront évalués comme travaux de projets;
+e) désigne et convoque les enseignants et les experts;
+f) organise la surveillance des examens;
+g) vérifie si les conditions d'admission sont remplies;
+h) prend position sur les objections soulevées contre les enseignants et les
 experts.
 3
 
@@ -299,26 +305,31 @@ assume la présidence.
 
 D'autres personnes peuvent être invitées.
 
-Tâches et
-organisation
+8)
 
 4
 
-Art. 14
+er
+
+Teneur selon A du 17 février 2014 (FO 2014 N° 8) avec effet au 1 mars 2014
+
+414.292
+Tâches et
+organisation
+
+Art. 149)
 
 1
 
 La conférence des enseignants a les fonctions suivantes:
 
-– échange d'informations entre enseignants et direction d'école;
-
-414.292
-– consultation sur des questions relatives à l'école, aux étudiants et aux
+a) échange d'informations entre enseignants et direction d'école;
+b) consultation sur des questions relatives à l'école, aux étudiants et aux
 intérêts professionnels des enseignants;
-– droit de consultation et de proposition à la commission d'école sur des
+c) droit de consultation et de propositions à la commission d'école sur des
 questions touchant au personnel, à l'organisation de la formation et à la
 pédagogie;
-– élection de la personne représentant les enseignants au sein de la
+d) élection de la personne représentant les enseignants au sein de la
 commission d'école et de la commission d'examen.
 2
 
@@ -379,23 +390,29 @@ examens oraux sont évalués par une enseignante ou un enseignant et une
 experte ou un expert par branche d'examen. Ils consignent leurs conclusions
 par écrit et peuvent participer, sur demande, à la commission d'examen
 correspondante.
+9)
+
+er
+
+Teneur selon A du 17 février 2014 (FO 2014 N° 8) avec effet au 1 mars 2014
+
+5
+
+414.292
 Devoir de
 discrétion et
 récusation
 
-Art. 18 1La direction, les membres des commissions, les experts externes et
-le corps enseignant sont tenus par le devoir de discrétion.
+Art. 1810) 1La direction, les membres des commissions, les experts externes
+et le corps enseignant sont tenus par le devoir de discrétion.
 2
 
 Les enseignants et experts ne peuvent examiner un étudiant ou une étudiante
 lorsqu'il y a présomption de partialité, notamment:
-5
-
-414.292
-– s'il y a mariage, partenariat enregistré ou concubinage;
-– parenté en ligne directe, par alliance ou en ligne collatérale jusqu'au 3e
+a) s'il y a mariage, partenariat enregistré ou concubinage;
+b) parenté en ligne directe, par alliance ou en ligne collatérale jusqu'au 3e
 degré inclus;
-– toute autre raison, telle qu'une amitié particulière, un rapport d'obligation ou
+c) toute autre raison, telle qu'une amitié particulière, un rapport d'obligation ou
 de dépendance particulier.
 3
 
@@ -443,16 +460,22 @@ d'examen et qui possèdent:
 a) un certificat fédéral de capacité de droguiste et qui peuvent justifier d'une
 expérience professionnelle de deux ans, dont au moins une année
 effectuée dans une droguerie suisse (à plein temps);
+
+10)
+
+6
+
+er
+
+Teneur selon A du 17 février 2014 (FO 2014 N° 8) avec effet au 1 mars 2014
+
+414.292
 b) un certificat fédéral de capacité d'assistante ou d'assistant en pharmacie et
 qui peuvent justifier d'une expérience professionnelle de trois ans, dont au
 moins deux années effectuées dans une droguerie suisse (à plein temps);
 c) un certificat d'école de culture générale et qui peuvent justifier d'une
 expérience professionnelle de trois ans, dont au moins deux années
 effectuées dans une droguerie suisse (à plein temps);
-
-6
-
-414.292
 d) un certificat d'école de culture générale avec maturité spécialisée et qui
 peuvent justifier d'une expérience professionnelle de deux ans dans une
 droguerie suisse (à plein temps);
@@ -518,28 +541,23 @@ prochaine date d'examen ordinaire.
 Si le non-respect des directives est constaté ultérieurement, l'échec à
 l'examen d'admission peut être prononcé. Les candidats doivent être
 préalablement entendus.
-Réussite de
-l'examen
-d'admission
-
-Art. 27
-
-1
-
-L'examen est réputé réussi si:
-
-– la moyenne des notes obtenues dans les différentes branches est
-supérieure ou égale à 4.0;
-– il n'y a pas plus de deux notes de branches inférieures à 4.0;
-– aucune note inférieure à 3.0 n'a été attribuée dans aucune branche.
-2
-
-Chaque candidate ou candidat reçoit un certificat d'examen mentionnant les
-notes obtenues dans chaque branche.
 
 7
 
 414.292
+Réussite de
+l'examen
+d'admission
+
+Art. 2711) L'examen est réussi si:
+a) la moyenne des notes obtenues dans les différentes branches est
+supérieure ou égale à 4.0;
+b) il n'y a pas plus de deux notes de branches inférieures à 4.0;
+c) aucune note inférieure à 3.0 n'a été attribuée dans aucune branche.
+2
+
+Chaque candidate ou candidat reçoit un certificat d'examen mentionnant les
+notes obtenues dans chaque branche.
 Répétition de
 l'examen
 d'admission
@@ -558,13 +576,13 @@ La taxe d'examen est fixée en fonction du nombre de branches à répéter.
 
 Capacité d'accueil
 
-Art. 29 1Si le nombre de candidats satisfaisant aux conditions d'admission est
-supérieur au nombre de places disponibles, la direction admettra
+Art. 2912) 1Si le nombre de candidats satisfaisant aux conditions d'admission
+est supérieur au nombre de places disponibles, la direction admettra
 prioritairement:
-– les étudiants qui redoublent la première année;
-– ensuite les droguistes possédant un certificat de maturité professionnelle;
-– ensuite les candidats possédant une maturité gymnasiale;
-– et enfin les candidats possédant un certificat fédéral de capacité.
+a) les étudiants qui redoublent la première année;
+b) ensuite les droguistes possédant un certificat de maturité professionnelle;
+c) ensuite les candidats possédant une maturité gymnasiale;
+d) et enfin les candidats possédant un certificat fédéral de capacité.
 2
 
 La date de naissance sert de référence pour fixer l'ordre des admissions.
@@ -597,6 +615,19 @@ période de vacances ou congé.
 La direction de l'école peut également proposer des cours et séminaires
 supplémentaires au minimum autofinancés, dans la mesure où cela n'entrave
 pas le déroulement des cours habituels.
+
+11)
+12)
+
+8
+
+er
+
+Teneur selon A du 17 février 2014 (FO 2014 N° 8) avec effet au 1 mars 2014
+er
+Teneur selon A du 17 février 2014 (FO 2014 N° 8) avec effet au 1 mars 2014
+
+414.292
 Langue de
 formation
 
@@ -615,12 +646,8 @@ allemand, tant durant l'année scolaire que lors des examens.
 Absence et
 désistement
 
-8
-
 Art. 33 1Les absences en raison de maladie, d'accident, de service militaire
 ou tout autre motif impératif doivent être communiquées à la direction et être
-
-414.292
 justifiées par un document officiel (par exemple: certificat médical ou ordre de
 marche).
 2
@@ -672,13 +699,10 @@ Les notes égales ou supérieures à 4 traduisent des résultats suffisants, les
 notes inférieures à 4 des résultats insuffisants. Excepté les demi-notes, les
 notes intermédiaires ne sont pas admises.
 
-Evaluations durant Art. 38
+Evaluations durant Art. 38 1Les notes d'année correspondent à la moyenne des notes des
 l'année
-
-1
-
-Les notes d'année correspondent à la moyenne des notes des
 épreuves et/ou travaux de la première ou de la deuxième année d'études,
+
 arrondie à la première décimale.
 2
 
@@ -686,6 +710,9 @@ Un minimum de deux notes par branche est requis. Un examen de rattrapage
 est organisé pour les étudiants qui peuvent justifier leur absence. La matière,
 la forme et la durée de l'examen ne doivent pas être identiques à celles de
 l'examen manqué.
+9
+
+414.292
 3
 
 Les étudiants qui ne rendent pas une épreuve et/ou un travail qui compte pour
@@ -701,10 +728,6 @@ Promotion
 
 Art. 40 1La note de promotion correspond à la moyenne des notes obtenues
 pendant l'année et des notes d'examen, arrondie à la première décimale.
-
-9
-
-414.292
 2
 
 Elle n'est pas prise en considération pour le calcul des notes de branche.
@@ -768,6 +791,9 @@ concernant les absences;
 c) ont passé toutes les épreuves et travaux qui comptent pour le calcul de la
 moyenne des notes obtenues pendant l'année;
 d) ont rendu leur travail de diplôme dans les délais;
+10
+
+414.292
 e) se sont acquittés des taxes d'examen dans les délais.
 2
 
@@ -781,10 +807,6 @@ Inscription
 
 Art. 48 1Les étudiants s'inscrivent à l'examen concerné en s'acquittant du
 paiement de la taxe d'examen dans le délai fixé.
-
-10
-
-414.292
 2
 
 En effectuant le paiement, les étudiants acceptent le règlement de l'examen
@@ -805,7 +827,7 @@ d) nom des enseignants et experts.
 Non-respect des
 directives
 
-Art. 50 1Le non-respect des directives concernant le comportement exigé
+Art. 5013) 1Le non-respect des directives concernant le comportement exigé
 durant les examens et des directives concernant l'exécution du travail de
 diplôme doit être consigné dans un procès-verbal par l'enseignante ou
 enseignant ou l'experte ou expert responsable et communiqué à la direction.
@@ -815,7 +837,7 @@ La commission d'examen peut prendre les mesures suivantes:
 
 a) invalidation de l'examen dans la branche concernée ou du travail de
 diplôme;
-b) invalidation de l'examen de diplôme.
+b) invalidation de l'examen correspondant.
 3
 
 L'examen peut être repassé lors de la prochaine session.
@@ -823,29 +845,47 @@ L'examen peut être repassé lors de la prochaine session.
 Réussite de
 l'examen
 
-Art. 51 L'examen est réputé réussi si:
-– la moyenne des notes de promotion est supérieure ou égale à 4.0;
-– il n'y a pas plus de deux notes de promotion inférieures à 4.0 et aucune
+Art. 5114) L'examen est réputé réussi si:
+a) la moyenne des notes de promotion est supérieure ou égale à 4.0;
+b) il n'y a pas plus de deux notes de promotion inférieures à 4.0 et aucune
 note de promotion inférieure à 3.0;
-– la différence entre la note 4.0 et les notes insuffisantes doit être doublement
+c) la différence entre la note 4.0 et les notes insuffisantes est doublement
 compensée.
 
 Répétition de
 l'examen
 
-Art. 52 1En cas d'échec, l'examen préliminaire ou de diplôme peut être
+Art. 5215) 1En cas d'échec, l'examen préliminaire ou de diplôme peut être
 repassé une seconde fois, au plus tôt un an et au plus tard deux ans après le
 premier échec.
 2
 
 L'examen préliminaire et l'examen de diplôme ne peuvent être repassés
 qu'une fois chacun.
+13)
+
+er
+
+Teneur selon A du 17 février 2014 (FO 2014 N° 8) avec effet au 1 mars 2014
+er
+Teneur selon A du 17 février 2014 (FO 2014 N° 8) avec effet au 1 mars 2014
+15)
+er
+Teneur selon A du 17 février 2014 (FO 2014 N° 8) avec effet au 1 mars 2014
+14)
+
+11
+
+414.292
 3
 
 En cas d'échec, seules les branches présentant une note de promotion
-inférieure à 5.0 doivent être repassées. Le travail de diplôme ne doit être refait
-qu'en cas d'insuffisance.
+inférieure à 5.0 doivent être repassées.
 4
+
+Le travail de diplôme et les travaux de projets ne doivent être refaits qu'en cas
+d'insuffisance.
+5
 
 La commission d'examen fixe la taxe due en tenant compte du nombre de
 branches examinées.
@@ -859,10 +899,6 @@ l'année écoulée.
 
 Les étudiants qui ne conservent pas leurs notes doivent suivre la totalité des
 cours.
-
-11
-
-414.292
 3
 
 Pour les étudiants qui conservent leurs notes, la fréquentation des cours est
@@ -910,6 +946,9 @@ c) taxe d'examen;
 d) contribution intercantonale (cas échéant);
 e) matériel d'enseignement et polycopiés.
 
+12
+
+414.292
 TITRE VIII
 Dispositions finales
 Modification
@@ -922,8 +961,8 @@ consultation des
 épreuves
 d'examen
 
-Art. 59 1Les dossiers d'examen sont conservés au moins un an. En cas de
-recours, le dossier est conservé jusqu'au règlement final.
+Art. 5916) 1Les épreuves d'examen sont conservées au moins un an. En cas
+de recours, les épreuves d'examen sont conservées jusqu'au règlement final.
 2
 
 L'école doit conserver les documents suivants durant dix ans:
@@ -934,10 +973,6 @@ c) les procès-verbaux de la commission d'examen;
 d) les formulaires de notes et les copies des bulletins de notes;
 e) les éventuels documents de recours;
 f) tout autre document important, tel que certificat médical, ordre de marche.
-
-12
-
-414.292
 3
 
 Les candidats ont le droit de consulter leurs épreuves d'examen après
@@ -955,7 +990,7 @@ commission d'école.
 
 Les décisions prises par la commission d'école peuvent faire l'objet d'un
 recours, en deux exemplaires, dans les 30 jours au département, puis auprès
-du Tribunal administratif6).
+du Tribunal administratif17).
 3
 
 Le recours doit être signé, indiquer la décision attaquée, les motifs, les
@@ -963,7 +998,7 @@ conclusions et les moyens de preuve éventuels.
 4
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19797), s'applique pour le surplus.
+197918), s'applique pour le surplus.
 Abrogation
 
 Art. 61 Le présent règlement abroge:
@@ -985,10 +1020,14 @@ Le présent règlement entre en vigueur à la rentrée scolaire 2010-
 Il fera l'objet d'un avis dans la Feuille officielle et sera inséré au Recueil de la
 législation neuchâteloise.
 
-6)
-7)
+16)
 
+er
+
+Teneur selon A du 17 février 2014 (FO 2014 N° 8) avec effet au 1 mars 2014
 Actuellement: Tribunal cantonal
+18)
 RSN 152.130
+17)
 
 13
