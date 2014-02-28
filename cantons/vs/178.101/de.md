@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "178.101"
 title: "Reglement betreffend das Notariatsgesetz"
 lang: "de"
-version: "2011-06-17"
-source: "https://www.lexfind.ch/tolv/95855/de"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/95857/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18940"
 format: "pdf"
 ---
@@ -301,8 +301,8 @@ Art. 20 1
 
 Beschwerde
 
-Gegen Entscheide des Departements und der Kommission kann beim
-Staatsrat Beschwerde geführt werden.
+Gegen Entscheide des Departements kann beim Staatsrat Beschwerde geführt
+werden, gegen diejenigen der Prüfungskommission beim Kantonsgericht.3
 2
 Aufgehoben
 3
@@ -779,6 +779,8 @@ Art. 20
 Änderung vom 1. Juni 2011: n.W.: Art. 1
 Abs. 5
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
+3
+Änderung vom 4. Dezember 2013
 
 Powered by TCPDF (www.tcpdf.org)
 
@@ -795,3 +797,7 @@ Abl. Nr. 50/2007
 Abl. Nr. 24/2011
 
 17.6.2011
+
+Abl. Nr. 9/2014
+
+01.03.14
