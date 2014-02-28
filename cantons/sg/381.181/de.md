@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.181"
 title: "Regierungsbeschluss über die Pflegeheimliste"
 lang: "de"
-version: "2013-02-01"
-source: "https://www.lexfind.ch/tolv/181089/de"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/181094/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32122"
 format: "pdf"
 ---
@@ -15,43 +15,43 @@ Gesetzessammlung des Kantons St.Gallen
 
 Regierungsbeschluss
 über die Pflegeheimliste
-vom 20. Dezember 2011 (Stand 1. Februar 2013)
+vom 20. Dezember 2011 (Stand 1. März 2014)
 
 Die Regierung des Kantons St.Gallen
 erlässt
-gestützt auf Art. 39 Abs. 1 Bst. e in Verbindung mit Abs. 3 des Bundesgesetzes
-über die Krankenversicherung vom 18. März 19941
-als Beschluss:2
+gestützt auf Art. 39 Abs. 1 Bst. e in Verbindung mit Abs. 3 des Bundesgesetzes über
+die Krankenversicherung vom 18. März 19941
+als Beschluss: 2
 Art. 1
 
 Pflegeheimliste
 
-1
-
 Für den Kanton St.Gallen gilt die Pflegeheimliste nach dem Anhang zu diesem
 Erlass.
+1
+
 Art. 2
 
 Leistungsauftrag
-
-1
 
 Die in der Pflegeheimliste aufgeführten Leistungserbringer sind beauftragt, Leistungen der Langzeitpflege nach Art. 6 der Verordnung über die Kostenermittlung
 und die Leistungserfassung durch Spitäler, Geburtshäuser und Pflegeheime in der
 Krankenversicherung vom 3. Juli 20023 über alle Pflegestufen nach Art. 7a Abs. 3
 der Krankenpflege-Leistungsverordnung vom 29. September 19954 zu erbringen.
+1
+
+Die beauftragten Leistungserbringer können zusätzlich Leistungen der Akut- und
+Übergangspflege nach Art. 7 Abs. 3 der Krankenpflege-Leistungsverordnung vom
+29. September 19955 erbringen.
 2
 
-Die beauftragten Leistungserbringer können zusätzlich Leistungen der Akutund Übergangspflege nach Art. 7 Abs. 3 der Krankenpflege-Leistungsverordnung
-vom 29. September 19955 erbringen.
 Art. 3
 
 Aufhebung bisherigen Rechts
 
-1
-
 Der Regierungsbeschluss über die Pflegeheimliste vom 23. August 20056 wird
 aufgehoben.
+1
 
 1
 2
@@ -78,11 +78,11 @@ Vollzug
 Dieser Erlass wird ab 1. Januar 2012 angewendet.
 
 Art. 5
-1
 
 Rechtsmittel
 
 Gegen diesen Erlass kann nach Art. 53 des Bundesgesetzes über die Krankenversicherung vom 18. März 19947 innert dreissig Tagen Beschwerde beim Bundesverwaltungsgericht geführt werden.
+1
 
 7
 
@@ -107,9 +107,11 @@ Erlassdatum Vollzugsbeginn
 01.01.2012
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
+Erlassdatum Vollzugsbeginn
 20.12.2011
 01.01.2012
+
+Bestimmung
 Erlass
 
 Änderungstyp
@@ -138,9 +140,9 @@ Senioren- und Spitex-Zentrum
 Altersheim Abendruh
 1.04
 Altersheim Espel
-1.05
-Regionales Pflegeheim Gossau
-1.061
+1.051
+Betagtenzentrum Schwalbe
+1.06 2
 VitaTertia
 1.07
 Altersheim Rotmonten
@@ -166,7 +168,7 @@ Evang. Pflegeheim Bruggen
 Evang. Pflegeheim Heiligkreuz
 1.18
 GHG Marthaheim
-1.19
+1.191
 Josefshaus Pflege- und Betagtenheim
 1.20
 Kursana Residenz
@@ -184,8 +186,7 @@ Wienerberg Wohn- und Pflegehaus
 Alterszentrum Kappelhof
 
 1
-
-Geändert durch Nachtrag vom 22. Januar 2013, nGS 48–62.
+2
 
 Standort
 
@@ -230,7 +231,7 @@ St.Gallen
 92
 82
 39
-66
+70
 64
 
 St.Gallen
@@ -246,6 +247,9 @@ Wittenbach
 125
 63
 100
+
+Geändert durch II. Nachtrag vom 4. Februar 2014, nGS 2014-032.
+Geändert durch Nachtrag vom 22. Januar 2013, nGS 48–62.
 
 381.181
 Nr.
@@ -418,7 +422,7 @@ Wohn- und Pflegeheim Quodera
 Alters- und Pflegeheim Aeschen
 6.02
 Altersheim Tschächli
-6.03
+6.03 2
 Pension Mürtschen
 6.04
 Alters- und Pflegeheim Haldrain
@@ -431,11 +435,8 @@ RaJoVita Pflegewohnung Porthof
 6.08
 RaJoVita Pflegewohnung Spinnerei­
 strasse
-6.09
-RaJoVita Pflegezentrum Bühl
 1
-
-Geändert durch Nachtrag vom 22. Januar 2013, nGS 48–62.
+2
 
 Standort
 
@@ -493,17 +494,18 @@ Rapperswil-Jona
 
 22
 29
-42
+50
 26
 44
 41
 8
 
 Rapperswil-Jona
-Rapperswil-Jona
 
 8
-70
+
+Geändert durch Nachtrag vom 22. Januar 2013, nGS 48–62.
+Geändert durch II. Nachtrag vom 4. Februar 2014, nGS 2014-032.
 
 381.181
 Nr.
@@ -513,17 +515,19 @@ Name der Einrichtung
 
 Standort
 
+6.09
 6.10
 6.11
 6.12
 6.13
 6.141
-6.15
+6.152
 6.16
 6.17
 6.181
 6.19
 
+RaJoVita Pflegezentrum Bühl
 RaJoVita Pflegezentrum Meienberg
 Alters- und Pflegeheim Bellevue AG
 Pflegeheim Harder
@@ -536,6 +540,7 @@ Wohn- und Pflegezentrum Wismetpark
 Alters- und Pflegeheim St.Josef
 
 Rapperswil-Jona
+Rapperswil-Jona
 Rieden
 Rieden
 Schänis
@@ -546,12 +551,13 @@ Uznach
 Weesen
 Weesen
 
+70
 69
 22
 12
 69
 46
-29
+32
 32
 75
 43
@@ -581,7 +587,7 @@ Wattwil
 80
 16
 …
-26
+36
 
 7 Wahlkreis Toggenburg
 7.011
@@ -598,9 +604,9 @@ Perlavita Rosenau
 Sonnegrund, Haus für Betagte
 7.07
 Pflegeheim Rosengarten
-7.082
+7.08 3
 …
-7.09
+7.09 2
 Alters- und Pflegeheim Hofwis
 7.10
 Alterszentrum Churfirsten
@@ -620,8 +626,10 @@ Wohn- und Pflegeheim Kronenwiese
 
 1
 2
+3
 
 Geändert durch Nachtrag vom 22. Januar 2013, nGS 48–62.
+Geändert durch II. Nachtrag vom 4. Februar 2014, nGS 2014-032.
 Aufgehoben durch Nachtrag vom 22. Januar 2013, nGS 48–62.
 
 Plätze
@@ -668,12 +676,11 @@ Pflegeheim Eggfeld
 Pflegewohnung Flurhofstrasse 5
 8.13
 Pflegewohnung Bergholzstrasse 16 a
-8.14
-Altersheim Lindenbaum
+8.14 2
+Wohn- und Pflegeheim Lindenbaum
 
 1
-
-Geändert durch Nachtrag vom 22. Januar 2013, nGS 48–62.
+2
 
 Standort
 
@@ -709,4 +716,7 @@ Züberwangen
 94
 15
 15
-21
+46
+
+Geändert durch Nachtrag vom 22. Januar 2013, nGS 48–62.
+Geändert durch II. Nachtrag vom 4. Februar 2014, nGS 2014-032.
