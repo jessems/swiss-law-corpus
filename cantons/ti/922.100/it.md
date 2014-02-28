@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "922.100"
 title: "Legge sulla caccia e la protezione dei mammiferi e degli uccelli selvatici"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/108212/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/108214/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20414"
 format: "pdf"
 ---
@@ -68,8 +68,6 @@ RS 922.01
 3
 Art. modificato dalla L 4.12.2007; in vigore dal 1.3.2008 - BU 2008, 121.
 2
-
-1
 
 1L’esercizio della caccia è vincolato al possesso della patente.
 Art. 5
@@ -139,8 +137,6 @@ Art. modificato dalla L 29.5.2006; in vigore dal 31.8.2006 - BU 2006, 282; prece
 Art. abrogato dalla L 29.5.2006; in vigore dal 31.8.2006 - BU 2006, 282.
 5
 
-2
-
 Art. 11
 Il cacciatore è tenuto a registrare la selvaggina da lui uccisa e a permetterne il controllo,
 secondo le norme fissate dal Consiglio di Stato.
@@ -208,8 +204,6 @@ Art. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 80.
 Art. modificato dalla L 29.5.2006; in vigore dal 31.8.2006 - BU 2006, 282.
 8
 
-3
-
 Armi e munizioni
 1Le seguenti armi e munizioni sono autorizzate:
 Art. 18
@@ -273,8 +267,6 @@ Cpv. introdotto dalla L 4.12.2007; in vigore dal 1.3.2008 - BU 2008, 121.
 Cpv. introdotto dalla L 4.12.2007; in vigore dal 1.3.2008 - BU 2008, 121.
 12
 
-4
-
 Disturbi
 Art. 24
 Il Consiglio di Stato emana restrizioni al traffico di persone, veicoli a motore, aeromobili o
@@ -335,8 +327,6 @@ natura.
 
 Lett. modificata dalla L 12.5.2009; in vigore dal 31.8.2009 - BU 2009, 301.
 
-5
-
 a)
 
 sequestrano armi, munizioni, mezzi ausiliari proibiti per la caccia, registri, selvatici vivi o morti
@@ -355,9 +345,9 @@ uccelli selvatici o una violazione particolarmente grave della legislazione cant
 4Gli agenti di polizia della caccia trasmettono entro 24 ore la patente ritirata e un verbale dei fatti
 17
 all’Ufficio della caccia e della pesca, il quale decide sollecitamente sul ritiro.
-5Contro la decisione di ritiro dell’Ufficio della caccia e della pesca è dato ricorso al Consiglio di Stato
+5Contro la decisione di ritiro dell’Ufficio della caccia e della pesca è dato ricorso al Consiglio di Stato; il
 18
-entro il termine di 15 giorni. Il ricorso non ha effetto sospensivo.
+ricorso non ha effetto sospensivo.
 6Nei casi di ritiro ingiustificato, viene rimborsata la tassa dell’autorizzazione annuale proporzionalmente
 19
 ai giorni di caccia inutilizzati.
@@ -390,9 +380,7 @@ quando.
 4Previo consenso del Dipartimento federale competente, il Consiglio di Stato ordina misure atte a
 diminuire gli effettivi di specie protette presenti in forte numero e causa di danni ingenti o grave
 pericolo.
-5Nelle immediate adiacenze di stabili, il Consiglio di Stato può autorizzare l’uso di trappole a
-trabocchetto per la cattura di animali selvatici non protetti che arrecano danni rilevanti. Le catture
-devono essere sollecitamente annunciate al locale guardacaccia.
+
 15
 
 Lett. modificata dalla L 12.5.2009; in vigore dal 31.8.2009 - BU 2009, 301.
@@ -401,14 +389,18 @@ Lett. modificata dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 259; prece
 17
 Cpv. introdotto dalla L 22.6.2004; in vigore dal 1.9.2004 - BU 2004, 322.
 18
-Cpv. introdotto dalla L 22.6.2004; in vigore dal 1.9.2004 - BU 2004, 322.
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 478; precedente modifica: BU 2004,
+322.
 19
 Cpv. introdotto dalla L 22.6.2004; in vigore dal 1.9.2004 - BU 2004, 322.
 20
 Art. modificato dalla L 22.6.2004; in vigore dal 1.9.2004 - BU 2004, 322.
 16
 
-6
+immediate adiacenze di stabili, il Consiglio di Stato può autorizzare l’uso di trappole a
+trabocchetto per la cattura di animali selvatici non protetti che arrecano danni rilevanti. Le catture
+devono essere sollecitamente annunciate al locale guardacaccia.
+5Nelle
 
 Risarcimento dei danni
 1Per i danni causati dalla selvaggina al bosco, alle colture agricole e ad animali da reddito è
@@ -459,10 +451,6 @@ commissione consultiva per la protezione della fauna composta da esperti.
 Capitolo VI
 Responsabilità civile e assicurazione
 Responsabilità civile, assicurazione
-Art. 39
-Chi ai sensi della presente Legge richiede la patente o l’autorizzazione di attuare misure di
-autodifesa con armi da fuoco deve fornire la prova di avere stipulato presso una compagnia con sede
-in Svizzera un’assicurazione per la responsabilità civile che copra gli eventuali danni causati
 
 21
 
@@ -474,8 +462,10 @@ Art. modificato dalla L 14.12.1998; in vigore dal 12.2.1999 - BU 1999, 42.
 Cpv. introdotto dalla L 4.12.2007; in vigore dal 1.3.2008 - BU 2008, 121.
 22
 
-7
-
+Art. 39
+Chi ai sensi della presente Legge richiede la patente o l’autorizzazione di attuare misure di
+autodifesa con armi da fuoco deve fornire la prova di avere stipulato presso una compagnia con sede
+in Svizzera un’assicurazione per la responsabilità civile che copra gli eventuali danni causati
 dall’esercizio della caccia o dalle misure di autodifesa. La somma minima di copertura è fissata dalla
 legislazione federale.
 Capitolo VII
@@ -527,10 +517,6 @@ Art. 43
 Oltre ai casi previsti dalla Legge federale sulla caccia, la patente è ritirata dall’Autorità
 giudicante in caso di grave o reiterata violazione della legislazione cantonale.
 Competenza e procedura
-1I reati elencati all’art. 17 della Legge federale sulla caccia sono perseguiti e giudicati
-Art. 44
-dall’Autorità giudiziaria.
-
 25
 
 Lett. modificata dalla L 22.6.2004; in vigore dal 1.9.2004 - BU 2004, 322.
@@ -543,14 +529,14 @@ Nota marginale modificata dalla L 29.5.2006; in vigore dal 31.8.2006 - BU 2006, 
 Art. modificato dalla L 29.5.2006; in vigore dal 31.8.2006 - BU 2006, 282.
 26
 
-8
-
-2Gli
-
-altri reati di caccia previsti dalla Legge federale sulla caccia e le contravvenzioni di diritto
+1I reati elencati all’art. 17 della Legge federale sulla caccia sono perseguiti e giudicati
+Art. 44
+dall’Autorità giudiziaria.
+2Gli altri reati di caccia previsti dalla Legge federale sulla caccia e le contravvenzioni di diritto
 cantonale sono perseguiti e giudicati dal Dipartimento in applicazione alle norme della legge del 20
 30
 aprile 2010 di procedura per le contravvenzioni.
+
 Risarcimento per danni causati
 al patrimonio faunistico
 1Chi contravviene alle disposizioni federali o cantonali è tenuto al risarcimento del danno.
@@ -574,16 +560,17 @@ di cattura illegalmente adoperati o destinati all’esercizio della caccia od al
 Capitolo IX
 Ricorsi
 Ricorso
-1Contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato entro il termine di
+32
+1Contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato; è riservata la
 Art. 48
-15 giorni. È riservata la regolamentazione prevista al capitolo VIII.
+regolamentazione prevista al capitolo VIII.
 2Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale amministrativo cantonale.
-3È applicabile la Legge di procedura per le cause amministrative del 19 aprile 1966.
+3È applicabile la legge sulla procedura amministrativa del 24 settembre 2013.
 Capitolo X
 Disposizioni transitorie
 Art. 49
 
-32
+33
 
 …
 
@@ -602,11 +589,8 @@ La Legge cantonale sulla caccia e la protezione degli uccelli del 7 luglio 1964 
 Pubblicazione, entrata in vigore
 Art. 52
 Decorsi i termini per l’esercizio del diritto di referendum ed ottenuta l’approvazione del
-33
-Consiglio federale in conformità con l’art. 25 cpv. 2 della Legge federale sulla caccia, il Consiglio di
-Stato ordina la pubblicazione della presente Legge nel Bollettino ufficiale delle leggi e degli atti
 34
-esecutivi e ne fissa la data d’entrata in vigore.
+Consiglio federale in conformità con l’art. 25 cpv. 2 della Legge federale sulla caccia, il Consiglio di
 30
 
 Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 261; precedenti modifiche: BU 2004,
@@ -614,14 +598,18 @@ Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 261; preced
 31
 Cpv. modificato dalla L 12.5.2009; in vigore dal 31.8.2009 - BU 2009, 301.
 32
-Art. abrogato dalla L 22.6.2004; in vigore dal 1.9.2004 - BU 2004, 322.
+Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 478 e 482.
 33
-Approvazione federale: 22 aprile 1991.
+Art. abrogato dalla L 22.6.2004; in vigore dal 1.9.2004 - BU 2004, 322.
 34
-Entrata in vigore: 1° settembre 1991 - BU 1991, 240.
+Approvazione federale: 22 aprile 1991.
 
-9
+Stato ordina la pubblicazione della presente Legge nel Bollettino ufficiale delle leggi e degli atti
+35
+esecutivi e ne fissa la data d’entrata in vigore.
 
 Pubblicata nel BU 1991, 231.
 
-10
+35
+
+Entrata in vigore: 1° settembre 1991 - BU 1991, 240.
