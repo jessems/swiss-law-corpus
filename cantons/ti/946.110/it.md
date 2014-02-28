@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "946.110"
 title: "Regolamento sulla metrologia"
 lang: "it"
-version: "2011-12-23"
-source: "https://www.lexfind.ch/tolv/114379/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/114382/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21049"
 format: "pdf"
 ---
@@ -68,8 +68,6 @@ Art. modificato dal R 21.12.2011; in vigore dal 23.12.2011 - BU 2011, 616.
 Cpv. modificato dal R 21.12.2011; in vigore dal 23.12.2011 - BU 2011, 616; precedente modifica: BU
 2005, 45.
 2
-
-1
 
 Art. 7
 Il proprietario della bilancia pubblica risponde della buona manutenzione della
@@ -143,8 +141,6 @@ Cpv. modificato dal R 21.12.2011; in vigore dal 23.12.2011 - BU 2011, 616; prece
 Cpv. modificato dal R 21.12.2011; in vigore dal 23.12.2011 - BU 2011, 616.
 5
 
-2
-
 3...9
 4Essi inviano all’Ufficio copia del rapporto di attività allestito per l’Ufficio federale di metrologia e
 
@@ -160,7 +156,8 @@ Rimedi di diritto
 Reclamo
 1Contro le decisioni inerenti le tasse e i provvedimenti dei verificatori è dato reclamo
 Art. 16
-all’Ufficio entro 15 giorni.
+11
+all’Ufficio entro il termine di 30 giorni.
 2Le persone interessate sono informate direttamente dai verificatori circa la possibilità del reclamo.
 TITOLO VI
 Norma abrogativa ed entrata in vigore
@@ -172,7 +169,7 @@ e bilance a ponte.
 Entrata in vigore
 Art. 18
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-11
+12
 esecutivi del Cantone Ticino ed entra immediatamente in vigore.
 
 Pubblicato nel BU 2001, 82.
@@ -182,7 +179,7 @@ Pubblicato nel BU 2001, 82.
 Cpv. abrogato dal R 21.12.2011; in vigore dal 23.12.2011 - BU 2011, 616.
 Art. modificato dal R 21.12.2011; in vigore dal 23.12.2011 - BU 2011, 616.
 11
+Cpv. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 121.
+12
 Entrata in vigore: 13 aprile 2001 - BU 2001, 79.
 10
-
-3
