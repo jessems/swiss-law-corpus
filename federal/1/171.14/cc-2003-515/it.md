@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/515"
 title: "Regolamento del Consiglio degli Stati del 20 giugno 2003 (RCS)"
 short: "RCS"
 lang: "it"
-version: "2013-11-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20131125/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-515-20131125-it-pdf-a.pdf"
+version: "2014-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20140301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-515-20140301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Regolamento del Consiglio degli Stati
 171.14
 
 (RCS)
-del 20 giugno 2003 (Stato 25 novembre 2013)
+del 20 giugno 2003 (Stato 1° marzo 2014)
 
 Il Consiglio degli Stati,
 visto l’articolo 36 della legge del 13 dicembre 20021 sul Parlamento (LParl);
@@ -153,7 +153,8 @@ d.
 
 171.14
 
-di un altro membro di ciascuno dei gruppi parlamentari dell’Assemblea federale che, nel Consiglio degli Stati, annoverano almeno cinque membri e
+di un altro membro di ciascuno dei gruppi parlamentari dell’Assemblea
+federale che, nel Consiglio degli Stati, annoverano almeno cinque membri e
 non sono rappresentati nell’Ufficio secondo le lettere a–c.
 
 2 In seno all’Ufficio si applicano le norme procedurali previste per le commissioni.
@@ -197,7 +198,8 @@ stabilisce il piano annuale delle sedute delle commissioni;
 
 g.
 
-elegge i presidenti, i vicepresidenti e i membri delle commissioni, salvo diversa disposizione della legge;
+elegge i presidenti, i vicepresidenti e i membri delle commissioni, salvo
+diversa disposizione della legge;
 
 h.
 
@@ -216,10 +218,10 @@ Camera.
 2 Prima di prendere decisioni a tenore del capoverso 1 lettere b, c ed f, l’Ufficio
 
 sente i presidenti delle commissioni.
-3 Se un deputato contesta entro tre giorni un’elezione secondo il capoverso 1 lettera
+3 Se un deputato contesta entro tre giorni un’elezione secondo il capoverso 1 lette-
 
-g e propone di eleggere un altro deputato, la questione è sottoposta per decisione alla
-Camera.
+ra g e propone di eleggere un altro deputato, la questione è sottoposta per decisione
+alla Camera.
 
 3
 
@@ -234,16 +236,43 @@ Commissioni permanenti
 
 1 La Camera dispone delle seguenti commissioni permanenti:
 
-1. Commissione delle finanze (CdF);
-2. Commissione della gestione (CdG);
-3. Commissione della politica estera (CPE);
-4. Commissione della scienza, dell’educazione e della cultura (CSEC);
-5. Commissione della sicurezza sociale e della sanità (CSSS);
-6. Commissione dell’ambiente, della pianificazione del territorio e dell’energia
+1.
+
+Commissione delle finanze (CdF);
+
+2.
+
+Commissione della gestione (CdG);
+
+3.
+
+Commissione della politica estera (CPE);
+
+4.
+
+Commissione della scienza, dell’educazione e della cultura (CSEC);
+
+5.
+
+Commissione della sicurezza sociale e della sanità (CSSS);
+
+6.
+
+Commissione dell’ambiente, della pianificazione del territorio e dell’energia
 (CAPTE);
-7. Commissione della politica di sicurezza (CPS);
-8. Commissione dei trasporti e delle telecomunicazioni (CTT);
-9. Commissione dell’economia e dei tributi (CET);
+
+7.
+
+Commissione della politica di sicurezza (CPS);
+
+8.
+
+Commissione dei trasporti e delle telecomunicazioni (CTT);
+
+9.
+
+Commissione dell’economia e dei tributi (CET);
+
 10. Commissione delle istituzioni politiche (CIP);
 11. Commissione degli affari giuridici (CAG);
 123. ...
@@ -558,7 +587,7 @@ un’interrogazione urgente.8
 
 Nuovo testo giusta il n. I della D del CS del 21 giu. 2013 (Miglioramento
 dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013
-(RU 2013 3695; FF 2011 6049 6085).
+(213; FF 2011 6049 6085).
 Nuovo testo giusta il n. I della D del CS del 21 giu. 2013 (Miglioramento
 dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013
 (RU 2013 3695; FF 2011 6049 6085).
@@ -595,7 +624,6 @@ o problemi concernenti la politica estera o la politica interna.
 2 Su proposta di un deputato, la Camera può decidere d’aprire la discussione su una
 
 tale dichiarazione.
-
 c.9 Soppressione dell’immunità
 Art. 28a
 La Commissione degli affari giuridici è competente per trattare le richieste di soppressione dell’immunità di un deputato o di un magistrato e le altre richieste analoghe.
@@ -632,39 +660,30 @@ la trattazione delle richieste di soppressione dell’immunità), in vigore dal 
 9
 
 171.14
+Art. 30
 
 Assemblea federale
 
-Art. 30
-
 Processo verbale
 
-1 Per ogni seduta, il segretario della Camera redige un verbale nella lingua del presi-
+1 Nei casi di cui all’articolo 44 capoverso 2, il segretario della Camera redige un
 
-dente. Il verbale menziona:
+verbale nella lingua del presidente. Il verbale menziona:
 a.
 
-gli oggetti in deliberazione trattati o ritirati;
+gli oggetti in deliberazione trattati;
 
 b.
 
-i nomi degli oratori;
+le proposte;
 
 c.
 
-le proposte;
+il risultato di votazioni ed elezioni;
 
 d.
 
-il risultato di votazioni ed elezioni;
-
-e.
-
-i nomi dei deputati scusati;
-
-f.
-
-le comunicazioni del presidente.
+i nomi dei deputati scusati.10
 
 2 Il verbale va sottoposto per approvazione al presidente.
 
@@ -676,7 +695,7 @@ Il presidente accerta se la Camera è in numero legale:
 a.
 
 prima che si proceda ad elezioni, votazioni sul complesso o votazioni finali
-nonché a votazioni per cui è richiesto il consenso della maggioranza dei deputati conformemente all’articolo 159 capoverso 3 della Costituzione federale10;
+nonché a votazioni per cui è richiesto il consenso della maggioranza dei deputati conformemente all’articolo 159 capoverso 3 della Costituzione federale11;
 
 b.
 
@@ -712,9 +731,12 @@ secondo l’articolo 13 capoverso 1 LParl.
 3 Se l’interessato fa opposizione, la Camera decide senza discussione.
 
 10
+11
 
 10
 
+Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in
+vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
 RS 101
 
 R del Consiglio degli Stati
@@ -824,32 +846,37 @@ Astensione dal voto e motivazione del voto
 2 Prima di una votazione sul complesso o di una votazione finale su un progetto o
 
 disegno di atto legislativo, nonché prima di una votazione in cui è richiesto il consenso della maggioranza dei deputati conformemente all’articolo 159 capoverso 3
-della Costituzione federale11, ogni deputato può motivare brevemente il suo voto o
+della Costituzione federale12, ogni deputato può motivare brevemente il suo voto o
 la sua astensione.
-Art. 44
+Art. 4413
 
 Espressione del voto
 
-La votazione avviene per alzata di mano.
+1 Ogni deputato vota dal proprio banco mediante il sistema di voto elettronico.
+2 In caso di deliberazione segreta o di difetto del sistema di voto elettronico, la
 
-11
+votazione avviene per alzata di mano o per appello nominale.
+12
+13
 
 12
 
 RS 101
+Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in
+vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
 
 R del Consiglio degli Stati
 
-Art. 45
+Art. 44a14
 
 171.14
 
-Accertamento del risultato
+Rilevamento e pubblicazione dei dati relativi alle votazioni
 
-1 Si può rinunciare al conteggio dei voti qualora il risultato della votazione sia mani-
-
-festo.
-2 I voti e le astensioni sono conteggiati in ogni caso:
+1 Il sistema di voto elettronico conta e registra i voti emessi durante ogni votazione.
+2 I voti dei deputati e il risultato della votazione appaiono su tabelloni elettronici.
+3 Il presidente comunica il risultato della votazione.
+4 Il risultato è pubblicato sotto forma di elenco nominativo:
 
 a.
 
@@ -861,21 +888,103 @@ nelle votazioni finali;
 
 c.
 
-nelle votazioni in cui è richiesto il consenso della maggioranza dei deputati
-conformemente all’articolo 159 capoverso 3 della Costituzione federale12.
+nelle votazioni su disposizioni per la cui accettazione è richiesto il consenso
+della maggioranza dei deputati conformemente all’articolo 159 capoverso 3
+della Costituzione federale15;
 
-Art. 46
+d.
+
+a richiesta di almeno dieci deputati.
+
+5 Sull’elenco nominativo si menziona per ogni deputato se:
+
+a.
+
+ha votato «sì»;
+
+b.
+
+ha votato «no»;
+
+c.
+
+si è astenuto;
+
+d.
+
+non ha partecipato al voto; o
+
+e.
+
+è scusato.
+
+6 È considerato scusato il deputato che, al più tardi entro l’inizio della seduta, ha
+
+annunciato la sua assenza per l’intera giornata a causa di un mandato conferitogli da
+una delegazione permanente conformemente all’articolo 60 LParl o a causa di
+maternità, infortunio o malattia.
+7 L’Ufficio
+
+può autorizzare, su richiesta, un’analisi scientifica dei risultati della
+votazione non pubblicati.
+Art. 45
+
+Votazione per alzata di mano16
+
+1 Nelle votazioni per alzata di mano di cui all’articolo 44 capoverso 2 si può rinun-
+
+ciare al conteggio dei voti qualora il risultato della votazione sia manifesto.17
+2 I voti e le astensioni sono conteggiati in ogni caso:
+
+14
+15
+16
+17
+
+a.
+
+nelle votazioni sul complesso;
+
+b.
+
+nelle votazioni finali;
+
+Introdotto dal n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in vigore
+dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
+RS 101
+Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in
+vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
+Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in
+vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
+
+13
+
+171.14
+c.
+
+Assemblea federale
+
+nelle votazioni in cui è richiesto il consenso della maggioranza dei deputati
+conformemente all’articolo 159 capoverso 3 della Costituzione federale18.
+
+Art. 4619
 
 Votazione per appello nominale
 
-1 La votazione si svolge per appello nominale a richiesta di almeno dieci deputati.
-2 Nella votazione per appello nominale i deputati, nominati in ordine alfabetico,
+1 Nei casi di cui all’articolo 44 capoverso 2 la votazione si svolge per appello nomi-
 
-rispondono dal loro banco con «sì» o «no» oppure con «astensione» al quesito posto
-dal presidente.
+nale se la mozione d’ordine presentata a tal fine è accolta da almeno dieci deputati.
+2 Nelle votazioni per appello nominale il segretario della Camera chiama i deputati
+
+in ordine alfabetico. Questi rispondono dal loro banco con «sì» o «no» oppure con
+«astensione» al quesito posto dal presidente.
 3 Contano soltanto i voti dei deputati che hanno risposto immediatamente dopo la
 
 loro chiamata.
+4 Dopo ogni risposta, il segretario della Camera comunica il risultato intermedio.
+5 Il risultato è pubblicato sotto forma di elenco nominativo; sono eccettuate le deli-
+
+berazioni segrete..
 
 Capitolo 4: Polizia della Camera
 Art. 47
@@ -915,20 +1024,22 @@ dai Servizi del Parlamento.
 2 Durante la sessione hanno inoltre diritto di accedere alle sale laterali i giornalisti
 
 accreditati e le persone provviste di una tessera di libero accesso ai sensi dell’articolo 69 capoverso 2 LParl.
-
-12
-
-RS 101
-
-13
-
-171.14
-
-Assemblea federale
-
 3 Per il pubblico è a disposizione un’apposita tribuna; per i giornalisti accreditati, la
 
 tribuna per la stampa.
+18
+19
+
+14
+
+RS 101
+Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in
+vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
+
+R del Consiglio degli Stati
+
+171.14
+
 4 In caso di deliberazione segreta (art. 4 cpv. 2 e 3 LParl) hanno accesso all’aula e
 
 alle sale laterali soltanto le persone di cui al capoverso 1 lettere a–d. Le tribune
@@ -961,7 +1072,7 @@ Art. 49
 
 Diritto previgente: abrogazione
 
-Il regolamento del Consiglio degli Stati del 24 settembre 198613 è abrogato.
+Il regolamento del Consiglio degli Stati del 24 settembre 198620 è abrogato.
 Art. 50
 
 Entrata in vigore
@@ -969,9 +1080,15 @@ Entrata in vigore
 Il presente regolamento entra in vigore il 1° dicembre 2003, simultaneamente alla
 legge sul Parlamento.
 
-13
-
-14
+20
 
 [RU 1987 2, 1991 2340, 1994 2151, 1995 4360, 1997 1475, 1998 785, 1999 2614,
 2000 1 e 241]
+
+15
+
+171.14
+
+16
+
+Assemblea federale
