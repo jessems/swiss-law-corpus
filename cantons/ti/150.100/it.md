@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "150.100"
 title: "Legge sull’esercizio dei diritti politici"
 lang: "it"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/117764/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/117768/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21400"
 format: "pdf"
 ---
@@ -1829,23 +1829,26 @@ pure di raccolta di firme per iniziative o referendum può essere interposto rec
 Stato.
 3Per atti di procedura preparatoria si intendono quelli compresi tra la convocazione delle
 assemblee e la chiusura delle operazioni di voto.
-4Il termine è di tre giorni a contare da quello in cui fu compiuto l’atto che si intende impugnare.
+4Il termine è di tre giorni a contare da quello in cui fu compiuto l’atto che si intende impugnare; non
+93
+vi sono ferie.
 5Il Tribunale cantonale amministrativo o il Consiglio di Stato, previa sommaria indagine, decreta i
 provvedimenti d’urgenza con decisione inappellabile, riservato il ricorso a norma degli art. 164 e
 165.
-93
+94
 
 3. contro votazioni ed elezioni
-94
+95
 Art. 164 1I ricorsi contro le decisioni dell’ufficio cantonale di accertamento devono essere
 inoltrati al Gran Consiglio entro quindici giorni dalla pubblicazione dei risultati.
 2I ricorsi contro altre votazioni o elezioni devono essere inoltrati al Tribunale cantonale
 amministrativo entro quindici giorni dalla pubblicazione dei risultati.
 3I ricorsi contro la validità delle elezioni non sospendono l’entrata in carica delle persone elette.
+4Non vi sono ferie.96
 4. ...
 Art. 165
 
-95
+97
 
 …
 
@@ -1854,7 +1857,7 @@ Art. 166 I ricorsi contro le operazioni concernenti una votazione o elezione fed
 essere inoltrati al Consiglio di Stato entro tre giorni dalla scoperta del motivo di impugnazione, ma
 al più tardi il terzo giorno dopo la pubblicazione dei risultati nel Foglio ufficiale.
 6. Impugnabilità delle decisioni
-96
+98
 Art. 166a Il Gran Consiglio e il Consiglio di Stato decidono i ricorsi in modo definitivo, salvo
 diversa disposizione della legge.
 II. Sanzioni disciplinari
@@ -1862,38 +1865,41 @@ Art. 167 1Il Consiglio di Stato può infliggere multe disciplinari fino ad un ma
 membri del Municipio e degli uffici elettorali colpevoli di inosservanza della presente legge e delle
 relative norme di applicazione.
 2Le infrazioni commesse dagli aventi diritto di voto sono punibili con una multa fino ad un massimo
-97
+99
 di fr. 1’000.-- dal Consiglio di Stato.
-3Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.98
+3Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.100
 III. Obbligatorietà della carica
+
+92
+
+Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 20.
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 470.
+94
+Nota marginale modificata dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 20.
+95
+Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 20.
+96
+Cpv. introdotto dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 470.
+97
+Art. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 20.
+98
+Art. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 20.
+99
+Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 20.
+100
+Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 20.
+93
+
 Art. 168 1Ogni eletto dal popolo ad una carica pubblica ha l’obbligo di accettarla a meno che non
 vi ostino ragioni di salute o altri motivi giustificati.
 2Il Consiglio di Stato, e il Gran Consiglio per l’elezione del Governo, può infliggere una multa fino
 ad un massimo di fr. 5’000.-- all’eletto o al subentrante che non accetta la carica senza giustificati
 motivi.
-92
-
-Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 20.
-Nota marginale modificata dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 20.
-94
-Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 20.
-95
-Art. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 20.
-96
-Art. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 20.
-97
-Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 20.
-98
-Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 20.
-93
-
-3Contro
-
-le decisioni del Consiglio di Stato o del Gran Consiglio è dato ricorso al Tribunale
+3Contro le decisioni del Consiglio di Stato o del Gran Consiglio è dato ricorso al Tribunale
 cantonale amministrativo.
 Art. 169
 
-99
+101
 
 …
 
@@ -1906,7 +1912,7 @@ delle elezioni e votazioni; in particolare per la ripresa automatica dei voti, i
 elettorale, la ripartizione dei seggi e l’elenco degli eletti e dei non eletti.
 Norma transitoria: pubblicazione dei
 dati statistici per l’elezione del Consiglio nazionale
-100
+102
 Art. 170a
 La pubblicazione dei dati statistici a norma dell’art. 52 cpv. 2 relative al Consiglio
 nazionale include anche i risultati delle elezioni 2011.
@@ -1914,15 +1920,15 @@ Disposizione finale
 Art. 171 Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge, unitamente
 al suo allegato, è pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone
 Ticino.
-101
+103
 Il Consiglio di Stato ne fissa la data dell’entrata in vigore.
 
 Pubblicata nel BU 1998, 365.
 
-99
+101
 
 Art. abrogato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 251.
 Art. introdotto dalla L 18.4.2012; in vigore dal 22.6.2012 - BU 2012, 233.
-101
+103
 Entrata in vigore: 1° gennaio 1999 - BU 1998, 394.
-100
+102
