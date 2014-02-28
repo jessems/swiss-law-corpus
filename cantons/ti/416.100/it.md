@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "416.100"
 title: "Legge sull’orientamento scolastico e professionale e sulla formazione professionale e continua"
 lang: "it"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/119092/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/119096/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21581"
 format: "pdf"
 ---
@@ -65,10 +65,9 @@ f) la stipulazione di accordi transfrontalieri.
 d’importanza cantonale (in seguito OML).
 3Ove queste non esistono, il Cantone ne promuove la costituzione.
 Documentazione e sussidi didattici
+1
 
 4
-
-1
 
 Nota marginale modificata dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 Art. modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
@@ -77,8 +76,6 @@ Art. modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 4
 Nota marginale modificata dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 2
-
-1
 
 5
 
@@ -177,8 +174,6 @@ Nota marginale modificata dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 
 Art. modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 6
 
-2
-
 b)
 
 prestazioni per la perdita di guadagno in caso di malattia analoghe a quelle degli altri lavoratori
@@ -271,8 +266,6 @@ Nota marginale modificata dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 
 Art. modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 20
 
-3
-
 2ll Cantone organizza, tramite un servizio di formazione per adulti, attività di formazione continua,
 
 rispettando le esigenze di coordinamento e di collaborazione con le attività di formazione
@@ -358,8 +351,6 @@ Nota marginale modificata dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 
 Art. modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 33
 
-4
-
 2Il titolo di studio è l’attestazione pubblica o privata di frequenza di una scuola, corso o altro
 
 curricolo formativo, o di superamento di un esame, necessaria per conseguire un’abilitazione o
@@ -438,8 +429,6 @@ Titolo modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 Art. introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 43
 
-5
-
 50
 
 Art. 27
@@ -517,8 +506,6 @@ Titolo introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 Art. introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 51
 
-6
-
 2Se il Cantone opera in sostituzione di OML o altri enti responsabili, esso provvede al ricupero dei
 
 costi non di sua spettanza.
@@ -587,8 +574,6 @@ Art. introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 59
 Art. introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 58
-
-7
 
 Riduzione, rifiuto e restituzione di sussidi
 60
@@ -661,8 +646,6 @@ Art. introdotto dalla L 18.3.2009; in vigore dal 1.7.2009 - BU 2009, 246.
 66
 Art. introdotto dalla L 18.3.2009; in vigore dal 1.7.2009 - BU 2009, 246.
 61
-
-8
 
 2La gestione del fondo è affidata a una commissione tripartita, nominata dal Consiglio di Stato, di
 
@@ -740,23 +723,24 @@ Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 27; preced
 2006, 554.
 68
 
-9
-
 2Contro le valutazioni degli esami finali di tirocinio o per il conseguimento di titoli o di abilitazioni
 
 cantonali è dato reclamo all’istituzione che ha emesso la decisione; la decisione su reclamo è
 impugnabile dapprima al Consiglio di Stato, e poi al Tribunale cantonale amministrativo.
+3Nelle procedure di reclamo e di ricorso in materia di valutazioni scolastiche e esami di cui al
 74
+capoverso 2 non vi sono ferie.
+75
 
 Capitolo X
 Disposizioni finali
 Norme finali
-75
+76
 1Trascorso il termine per l’esercizio del diritto di referendum, la presente legge,
 Art. 39
 unitamente al suo allegato di modifica e di abrogazione di altre leggi, è pubblicata nel Bollettino
 ufficiale delle leggi e degli atti esecutivi del Cantone Ticino.
-2Il Consiglio di Stato fissa la data dell’entrata in vigore.76
+2Il Consiglio di Stato fissa la data dell’entrata in vigore.77
 
 Pubblicata nel BU 1998, 327.
 
@@ -764,10 +748,10 @@ La denominazione dei titoli è stata modificata in capitoli dalla L 17.10.2006; 
 
 74
 
+Cpv. introdotto dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 474.
 Capitolo introdotto dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
-Numero dell’articolo modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
 76
+Numero dell’articolo modificato dalla L 17.10.2006; in vigore dal 1.1.2007 - BU 2006, 554.
+77
 Entrata in vigore: 1° settembre 1998 - BU 1998, 333.
 75
-
-10
