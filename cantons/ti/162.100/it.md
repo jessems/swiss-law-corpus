@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "162.100"
 title: "Legge sull’informazione e sulla trasparenza dello Stato"
 lang: "it"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/130718/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/130719/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23234"
 format: "pdf"
 ---
@@ -71,8 +71,6 @@ Esclusione del diritto di accesso
 Art. 4
 accessibili.
 
-1
-
 2Il Consiglio di Stato può escludere dal diritto di accesso altre categorie di documenti ufficiali.
 
 TITOLO II
@@ -133,8 +131,6 @@ c) mettere in pericolo la sicurezza dello Stato o l’ordine pubblico;
 d) compromettere la politica estera del Cantone;
 e) ledere la sfera privata di terzi; eccezionalmente può tuttavia prevalere l’interesse pubblico
 all’accesso;
-
-2
 
 f)
 g)
@@ -198,8 +194,6 @@ richiedente e alle persone consultate senza ulteriori formalità.
 persone consultate, la presa di posizione dell’autorità dev’essere motivata e comunicata per
 iscritto alle persone che hanno richiesto l’accesso e a quelle che sono state consultate.
 
-3
-
 5L’opposizione delle persone consultate secondo l’art. 14 sospende l’accesso al documento fino a
 
 quando la situazione giuridica sia chiarita; rimangono riservati i casi eccezionali ove l’accesso sia
@@ -257,18 +251,20 @@ mediazione ai sensi dell’art. 18 cpv. 5 della presente legge.
 Ricorsi
 1Contro la decisione dell’autorità responsabile è dato ricorso alla Commissione
 Art. 20
-cantonale per la protezione dei dati entro 15 giorni dall’intimazione.
+1
+cantonale per la protezione dei dati.
+
+1
+
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 470.
+
 2Le decisioni della Commissione cantonale per la protezione dei dati sono impugnabili davanti al
+
 Tribunale cantonale amministrativo.
-3È applicabile la legge di procedura per le cause amministrative del 19 aprile 1966.
-
-4
-
-autorità di ricorso hanno accesso ai documenti ufficiali sottoposti al segreto d’ufficio e
+3È applicabile la legge sulla procedura amministrativa del 24 settembre 2013. 2
+4Le autorità di ricorso hanno accesso ai documenti ufficiali sottoposti al segreto d’ufficio e
 sottostanno a questo segreto nella stessa misura delle autorità di cui consultano i documenti
 ufficiali o da cui ottengono informazioni.
-4Le
-
 TITOLO IV
 Classificazione e gestione dei documenti
 Classificazione
@@ -311,7 +307,7 @@ Modifica di altre leggi
 Art. 26
 La modifica del diritto vigente è disciplinata nell’allegato.
 Norma transitoria
-1
+3
 Art. 27
 I documenti ufficiali confezionati prima dell’entrata in vigore della presente legge sono
 accessibili secondo le modalità stabilite dagli art. 9 e seguenti, allo stato in cui essi si trovano.
@@ -319,14 +315,13 @@ Referendum ed entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge, con il suo
 Art. 28
 allegato, è pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa l’entrata in vigore. 2
-
-Pubblicata nel BU 2012, 421.
-
-1
+2Il Consiglio di Stato ne fissa l’entrata in vigore. 4
 2
 
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 470.
 Art. modificato dalla L 8.11.2011; in vigore dal 1.1.2013 - BU 2012, 428.
+4
 Entrata in vigore: 1° gennaio 2013 - BU 2012, 428.
+3
 
-5
+Pubblicata nel BU 2012, 421.
