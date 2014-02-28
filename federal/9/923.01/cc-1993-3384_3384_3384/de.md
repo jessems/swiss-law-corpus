@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384"
 title: "Verordnung vom 24. November 1993 zum Bundesgesetz über die Fischerei (VBGF)"
 short: "VBGF"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3384_3384_3384-20140101-de-pdf-a.pdf"
+version: "2014-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384/20140301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3384_3384_3384-20140301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ format: "pdf"
 Verordnung
 zum Bundesgesetz über die Fischerei
 (VBGF)
-vom 24. November 1993 (Stand am 1. Januar 2014)
+vom 24. November 1993 (Stand am 1. März 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 4 Absätze 1 und 2, 5 Absatz 1, 6 Absatz 3 und 21 Absatz 1
@@ -154,11 +154,11 @@ Fassung gemäss Anhang Ziff. 3 der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011
 Eingefügt durch Ziff. I der V vom 30. Aug. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 3951).
 
-923.01
-
-Verordnung
+Bundesgesetz über die Fischerei. V
 
 Art. 313
+
+923.01
 
 Sonderfänge
 
@@ -253,11 +253,10 @@ und Angler, welche über einen Sachkundenachweis nach Artikel 5a verfügen, in
 Gewässern oder in Teilen von Gewässern zulassen, in denen Raubfische anders
 kaum gefangen werden können. Die lebenden Köderfische dürfen nur am Maul
 befestigt werden.20
-4 Abweichend von Artikel 23 Absatz 1 Buchstabe c TSchV ist das Verwenden von
+4 Abweichend von Artikel 23 Absatz 1 Buchstabe c TSchV können die Kantone für
 
-Angeln mit Widerhaken durch Berufsfischerinnen und Berufsfischer sowie durch
-Anglerinnen und Angler, die über einen Sachkundenachweis nach Artikel 5a verfügen, erlaubt für Seen und Stauhaltungen. Das Bundesamt für Umwelt (Bundesamt)
-erlässt Bestimmungen über die Verwendung von Angeln mit Widerhaken.21
+Seen und Stauhaltungen zulassen, dass Berufsfischerinnen und Berufsfischer sowie
+Anglerinnen und Angler, die über einen Sachkundenachweis nach Artikel 5a verfügen, Angeln mit Widerhaken verwenden. Bei interkantonalen Seen und Stauhaltungen streben die betroffenen Kantone eine übereinstimmende Regelung an.21
 Art. 5c22
 
 Bekämpfung von Tierseuchen
@@ -276,16 +275,16 @@ Fassung gemäss Ziff. III 2 der V vom 13. Mai 2009, in Kraft seit 1. Juli 2009
 (AS 2009 2525).
 Fassung gemäss Ziff. III 2 der V vom 13. Mai 2009, in Kraft seit 1. Juli 2009
 (AS 2009 2525).
-Fassung gemäss Ziff. III der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
+Fassung gemäss Ziff. I der V vom 29. Jan. 2014, in Kraft seit 1. März 2014
+(AS 2014 473).
 Eingefügt durch Ziff. I der V vom 30. Aug. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 3951).
 
-923.01
-
-Verordnung
+Bundesgesetz über die Fischerei. V
 
 Art. 5d23
+
+923.01
 
 Strafbestimmung
 
@@ -428,11 +427,11 @@ Fassung gemäss Ziff. I der V vom 30. Aug. 2006, in Kraft seit 1. Jan. 2007
 Fassung gemäss Ziff. I der V vom 30. Aug. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 3951).
 
-923.01
-
-Verordnung
+Bundesgesetz über die Fischerei. V
 
 c.
+
+923.01
 
 Fische nach Anhang 2, wenn ihr Einsatzort innerhalb des erlaubten Einsatzbereichs liegt und die notwendigen Massnahmen gegen das Entweichen
 getroffen werden;
@@ -453,9 +452,10 @@ Arten, Rassen und Varietäten von Fischen und Krebsen richtet sich nach Artikel 
 der Verordnung vom 4. September 201333 über den Verkehr mit Tieren und Pflanzen
 geschützter Arten.34
 
-2 Eine Bewilligung des Bundesamtes ist erforderlich für das Einsetzen landes- und
+2 Eine Bewilligung des Bundesamtes für Umwelt (Bundesamt) ist erforderlich für
 
-standortfremder Arten, Rassen und Varietäten von Fischen und Krebsen.35
+das Einsetzen landes- und standortfremder Arten, Rassen und Varietäten von Fischen
+und Krebsen.35
 3 Die Bewilligungsgesuche für das Einsetzen müssen der kantonalen Behörde mit
 
 begründetem Antrag eingereicht werden. Diese leitet sie mit ihrer Stellungnahme an
@@ -555,9 +555,9 @@ Eingefügt durch Anhang Ziff. 3 der V vom 4. Mai 2011, in Kraft seit 1. Juni 201
 (AS 2011 1955).
 SR 730.01
 
-923.01
+Bundesgesetz über die Fischerei. V
 
-Verordnung
+923.01
 
 3. Abschnitt: Grundlagenbeschaffung und Förderung
 Art. 10
@@ -723,7 +723,7 @@ Eingefügt durch Ziff. I der V vom 10. Sept. 1997, in Kraft seit 15. Nov. 1997
 Abk. vom 20. Nov. 1980 zwischen dem Schweizerischen Bundesrat und der Regierung
 der Französischen Republik über die Fischerei im Genfersee (SR 0.923.21).
 
-Verordnung
+Bundesgesetz über die Fischerei. V
 
 b.
 
@@ -850,11 +850,11 @@ Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 Aufgehoben durch Ziff. II 22 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, mit Wirkung seit 1. März 2000
 (AS 2000 703).
 
-923.01
-
-Verordnung
+Bundesgesetz über die Fischerei. V
 
 Art. 17
+
+923.01
 
 Strafbestimmungen
 
@@ -982,7 +982,7 @@ Ursprünglich Art. 14.
 
 923.01
 
-Verordnung
+Bundesgesetz über die Fischerei. V
 
 Anhang 166
 (Art. 2a, 5, 5b, 6–8)
@@ -1351,7 +1351,7 @@ DU
 
 923.01
 
-Verordnung
+Bundesgesetz über die Fischerei. V
 
 Name
 deutsch/lokal
@@ -1465,7 +1465,7 @@ Fassung gemäss Anhang Ziff. 3 der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011
 
 923.01
 
-Verordnung
+Bundesgesetz über die Fischerei. V
 
 Anhang 368
 (Art. 7, 8 und 9)
