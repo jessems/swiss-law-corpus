@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "213.410"
 title: "Regolamento concernente l’accoglienza di adottandi"
 lang: "it"
-version: "2013-10-15"
-source: "https://www.lexfind.ch/tolv/113431/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/113434/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20952"
 format: "pdf"
 ---
@@ -99,9 +99,10 @@ Art. 11
 Le contravvenzioni di cui all’art. 11 OAdoz sono inflitte dalla Divisione dell’azione
 sociale e delle famiglie (DASF). I casi di particolare gravità sono trasmessi al Ministero pubblico.
 Ricorso
-1Contro le decisioni dell’UAP è dato ricorso al Consiglio di Stato nel termine di 15 giorni
+1Contro le decisioni dell’UAP è dato ricorso al Consiglio di Stato nel termine di 30 giorni
 Art. 12
-dall’intimazione.
+1
+dalla notifica.
 2Contro le decisioni del Consiglio di Stato è dato ricorso alla Camera di protezione del Tribunale
 d’appello nel termine di 30 giorni dall’intimazione.
 Norma abrogativa
@@ -111,11 +112,13 @@ novembre 1988 è abrogato.
 Entrata in vigore
 Art. 14
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-1
+2
 esecutivi ed entra immediatamente in vigore.
 
 Pubblicato nel BU 2013, 411.
 
 1
+2
 
+Cpv. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 117.
 Entrata in vigore: 15 ottobre 2013 - BU 2013, 411.
