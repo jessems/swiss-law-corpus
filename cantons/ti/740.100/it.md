@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "740.100"
 title: "Legge cantonale sull’energia"
 lang: "it"
-version: "2011-02-01"
-source: "https://www.lexfind.ch/tolv/109406/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/109410/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20546"
 format: "pdf"
 ---
@@ -70,8 +70,6 @@ Nota marginale modificata dalla L 29.11.2010; in vigore dal 1.2.2011 - BU 2011, 
 Art. modificato dalla L 29.11.2010; in vigore dal 1.2.2011 - BU 2011, 70.
 2
 
-1
-
 5
 
 b) procedura
@@ -125,11 +123,13 @@ finanziario degli investimenti.
 3Il Consiglio di Stato, nei limiti del credito quadro stanziato dal Gran Consiglio, è competente per la
 concessione dei singoli contributi o sussidi e per stabilire eventuali ordini di priorità.
 
-TITOLO IV
-Provvedimenti
-CAPITOLO I
-Provvedimenti sull’utilizzazione dell’energia
-
+Fondo per le energie rinnovabili (FER)
+a) costituzione e finanziamento
+10
+1È costituito un fondo cantonale destinato a favorire la realizzazione di nuovi impianti di
+Art. 8b
+produzione di energia elettrica da fonte rinnovabile sul territorio cantonale nonché l’efficienza ed il
+risparmio energetici ai sensi della Legge federale sull’energia del 26 giugno 1998 (LEne).
 5
 
 Nota marginale modificata dalla L 29.11.2010; in vigore dal 1.2.2011 - BU 2011, 70.
@@ -142,8 +142,85 @@ Art. modificato dalla L 29.11.2010; in vigore dal 1.2.2011 - BU 2011, 69.
 Art. introdotto dalla L 29.11.2010; in vigore dal 1.2.2011 - BU 2011, 69.
 6
 
-2
+2Il fondo è alimentato come segue:
 
+a)
+
+per ogni kWh della produzione media annua prevista di energia elettrica proveniente da quote di
+partecipazione già acquisite da AET in centrali elettriche a carbone, l’azienda versa un importo
+stabilito ogni quattro anni dal Gran Consiglio, non inferiore a 0.6 cts/kWh e non superiore alla
+quota massima stabilita dalle relative disposizioni federali (prelievo sulla produzione);
+b) per ogni kWh di energia elettrica erogata al consumatore finale, il Cantone preleva, per il tramite
+del gestore di rete e analogamente al prelievo federale, un importo non inferiore a 0.2 cts/kWh e
+non superiore a 0.5 cts/kWh, la cui entità e messa in vigore è decisa dal Gran Consiglio ogni
+quattro anni (prelievo sul consumo).
+3Sul prelievo sul consumo di cui al cpv. 2 lett. b) può essere applicato un supplemento, deciso dal
+Gran Consiglio ogni quattro anni, pari ad un importo compreso tra 0.9 a 1.1 cts. L’introito risultante
+sarà riversato ai Comuni per finanziare le attività di cui all’art. 8c lett. g) secondo una specifica chiave
+di riparto, che il Consiglio di Stato elaborerà in sede di regolamento tenendo conto, in modo ponderato,
+dei consumi, degli abitanti, della superficie delle zone edificabili e del numero di edifici di ogni singolo
+Comune.
+4I consumatori finali con un consumo superiore ad una determinata soglia fissata dal Consiglio di Stato
+sono esonerati dal prelievo sul consumo eccedente la soglia stessa.
+b) scopo
+11
+Art. 8c
+Il fondo è destinato a finanziare:
+a) la costruzione di impianti da parte dell’AET, da sola o in collaborazione con enti di diritto pubblico
+ticinesi;
+b) la costruzione di impianti fotovoltaici con una potenza fino a 10 kW di proprietà pubblica o privata;
+c) l’acquisto di energia rinnovabile proveniente da nuovi impianti siti in Ticino di proprietà di enti di
+diritto pubblico ticinesi o di enti con sede sociale in Ticino, il cui capitale sociale sia detenuto per
+almeno il 50% da uno o più enti di diritto pubblico ticinesi;
+d) l’acquisto di energia rinnovabile da nuovi impianti privati siti in Ticino con una potenza installata di
+principio non superiore a 50 kW;
+e) progetti di ricerca innovativi nel campo energetico svolti da enti con sede in Ticino;
+f) interventi per promuovere l’efficienza e il risparmio energetico in Ticino;
+g) se il supplemento al prelievo di cui all’art. 8b cpv. 3 è applicato, le attività dei Comuni, debitamente
+documentate, nell’ambito dell’efficienza e del risparmio energetico, in particolare per il
+risanamento del proprio parco immobiliare e di quello in comproprietà, per la costruzione di nuovi
+edifici ad alto standard energetico, per interventi sulle proprie infrastrutture, per la costruzione di
+reti di teleriscaldamento alimentate prevalentemente con energie rinnovabili, per
+l’implementazione di reti intelligenti (smartgrid), per incentivi a favore dei privati, delle aziende e
+degli enti pubblici e in genere per tutti gli altri provvedimenti adottati per promuovere
+un’utilizzazione più parsimoniosa e razionale dell’energia elettrica.
+c) rapporti con AET
+12
+1Il Cantone acquisisce e cede a titolo gratuito ad AET l’energia elettrica acquistata a costo
+Art. 8d
+di remunerazione grazie al fondo (art. 8c lettera c e d) e i relativi certificati di origine.
+2AET fornisce il supporto tecnico e amministrativo per la gestione del fondo in relazione alle attività
+legate all’art. 8c lettere a), b), c), d).
+3AET gestisce fisicamente e commercializza, in proprio o in collaborazione con le aziende distributrici
+ticinesi, l’energia acquisita in base al capoverso 1.
+d) organizzazione
+13
+1Le modalità di utilizzo del fondo e le condizioni di accesso ai finanziamenti di cui all’art. 8c,
+Art. 8e
+saranno definite dal Consiglio di Stato mediante apposito regolamento di applicazione.
+
+10
+
+Art. introdotto dalla L 19.12.2013; in vigore dal 1.3.2014 - BU 2014, 123.
+Art. introdotto dalla L 19.12.2013; in vigore dal 1.3.2014 - BU 2014, 123.
+12
+Art. introdotto dalla L 19.12.2013; in vigore dal 1.3.2014 - BU 2014, 123.
+13
+Art. introdotto dalla L 19.12.2013; in vigore dal 1.3.2014 - BU 2014, 123.
+11
+
+2Il
+
+Consiglio di Stato istituisce una Commissione consultiva, nella quale siano rappresentati i
+competenti servizi cantonali, l’AET, i Comuni, i gestori di rete, l’associazione TicinoEnergia, la SUPSI
+ed altri enti interessati.
+3La Commissione ha il compito, in particolare, di valutare e preavvisare i progetti e l’attività dei
+Comuni, nonché i relativi contributi alla costruzione, le remunerazioni dell’energia elettrica prodotta e la
+riversione ai Comuni degli introiti dedicati alla politica energetica comunale.
+TITOLO IV
+Provvedimenti
+CAPITOLO I
+Provvedimenti sull’utilizzazione dell’energia
 Provvedimenti sugli edifici
 Art. 9
 Edifici e locali riscaldati o raffreddati devono essere isolati termicamente, resi ermetici e
@@ -169,10 +246,10 @@ Il Consiglio di Stato fissa le norme tecniche, i limiti di potenza, i criteri di
 eventuali deroghe, nonché le procedure di autorizzazione relativi alle norme del presente capitolo.
 CAPITOLO II
 Provvedimenti sulla distribuzione dell’energia in rete
-10
+14
 
 Art. 13-14 …
-11
+15
 Art. 15
 …
 TITOLO V
@@ -187,8 +264,18 @@ Art. 17
 I Municipi:
 a) allestiscono il catasto degli impianti soggetti alle norme della legislazione federale e cantonale
 sull’energia;
-b) designano le persone autorizzate ad eseguire i controlli secondo le modalità stabilite dal Consiglio
+
+14
+15
+
+Art. abrogati dalla L 30.11.2009; in vigore dal 1.1.2010 - BU 2010, 17; precedente modifica: BU 2009, 54.
+Art. abrogato dalla L 30.11.2009; in vigore dal 1.1.2010 - BU 2010, 27; precedente modifica: BU 2009, 54.
+
+b)
+
+designano le persone autorizzate ad eseguire i controlli secondo le modalità stabilite dal Consiglio
 di Stato per decreto esecutivo e fissano le relative tasse.
+
 Proprietari
 1I proprietari sono tenuti a gestire i loro edifici e impianti conformemente alle possibilità date
 Art. 18
@@ -199,28 +286,18 @@ b) consentire l’esecuzione di eventuali piccoli interventi connessi al control
 c) notificare al Municipio la messa in funzione di ogni nuovo impianto, le modifiche importanti, come
 pure tutti i dati necessari all’allestimento del catasto di cui all’articolo 17 lett. a).
 Ricorsi
-10
-11
-
-Art. abrogati dalla L 30.11.2009; in vigore dal 1.1.2010 - BU 2010, 17; precedente modifica: BU 2009, 54.
-Art. abrogato dalla L 30.11.2009; in vigore dal 1.1.2010 - BU 2010, 27; precedente modifica: BU 2009, 54.
-
-3
-
-12
-
+16
 1Contro le decisioni comunali è dato ricorso al Consiglio di Stato in conformità alla legge
 Art. 19
 organica comunale del 10 marzo 1987.
 2Contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato.
 3Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.
-
 Disposizioni penali
 1I reati puniti dalla legislazione federale sull’energia sono perseguiti dall’autorità giudiziaria.
 Art. 20
-2…13
+2…17
 3Le infrazioni alla presente legge sono perseguite dal Dipartimento competente con la multa fino al
-14
+18
 massimo di fr. 10'000.--, è applicabile la legge del 20 aprile 2010 di procedura per le contravvenzioni.
 TITOLO VI
 Disposizioni transitorie e finali
@@ -247,6 +324,18 @@ energie alternative.
 3In materia di altre energie, segnatamente di gas naturale, essa collabora con gli Enti pubblici,
 parapubblici e privati che si prefiggono lo stesso scopo e concorre con essi alla realizzazione e
 alla gestione dei relativi impianti.
+
+16
+
+Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 39; precedente modifica: BU 1997,
+218.
+17
+Cpv. abrogato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 259; precedente modifica: BU 2009,
+39.
+18
+Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 261; precedente modifica: BU 2004,
+390.
+
 Mezzi
 Art. 2a
 Per adempiere ai suoi compiti l’AET dispone:
@@ -258,20 +347,6 @@ Amministrazione dell’azienda
 Art. 2b (nuovo) Avuto riguardo al fabbisogno energetico cantonale, l’AET è amministrata
 secondo criteri commerciali.
 Energia elettrica di complemento
-
-12
-
-Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 39; precedente modifica: BU 1997,
-218.
-13
-Cpv. abrogato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 259; precedente modifica: BU 2009,
-39.
-14
-Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 261; precedente modifica: BU 2004,
-390.
-
-4
-
 Art. 3
 Le aziende di distribuzione di energia nel Cantone coprono il fabbisogno di energia
 elettrica di complemento presso l’AET, acquistando da essa l’energia non proveniente da impianti
@@ -313,12 +388,9 @@ Entrata in vigore
 1Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel
 Art. 23
 Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone.
-2Il Consiglio di Stato ne fissa la data di entrata in vigore.15
-
-Pubblicata nel BU 1994, 105.
-
-15
+2Il Consiglio di Stato ne fissa la data di entrata in vigore.19
+19
 
 Entrata in vigore: 1° aprile 1994 - BU 1994, 105.
 
-5
+Pubblicata nel BU 1994, 105.
