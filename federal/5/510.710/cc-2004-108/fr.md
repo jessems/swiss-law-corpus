@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/108"
 title: "Ordonnance du 11 février 2004 sur la circulation militaire (OCM)"
 short: "OCM"
 lang: "fr"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/108/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-108-20130701-fr-pdf-a.pdf"
+version: "2014-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/108/20140301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-108-20140301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la circulation militaire
 510.710
 
 (OCM)
-du 11 février 2004 (Etat le 1er juillet 2013)
+du 11 février 2004 (Etat le 1er mars 2014)
 
 Le Conseil fédéral suisse,
 vu les art. 2, 8, 43, 55, 57, 106 de la loi fédérale du 19 décembre 1958
@@ -149,7 +149,7 @@ Abrogée par le ch. I de l’O du 14 juin 2013, avec effet au 1er juil. 2013 (RO
 
 510.710
 
-Circulation militaire
+Circulation militaire. O
 
 Art. 5
 
@@ -355,7 +355,7 @@ Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1e
 (RO 2013 1801).
 Nouvelle teneur selon le ch. II 3 de l’annexe 4 à l’O du 7 nov. 2007 sur les routes nationales, en vigueur depuis le 1er janv. 2008 (RO 2007 5957).
 
-Circulation militaire
+Circulation militaire. O
 
 Art. 11
 
@@ -486,7 +486,7 @@ Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1801).
 
-Circulation militaire
+Circulation militaire. O
 
 510.710
 
@@ -679,7 +679,7 @@ Nouvelle expression selon le ch. I de l’O du 14 juin 2013, en vigueur depuis l
 Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5653).
 
-Circulation militaire
+Circulation militaire. O
 
 510.710
 
@@ -822,7 +822,7 @@ RS 741.51
 Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5653).
 
-Circulation militaire
+Circulation militaire. O
 
 510.710
 
@@ -949,7 +949,7 @@ Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1801).
 
-Circulation militaire
+Circulation militaire. O
 
 Art. 38
 
@@ -1085,7 +1085,7 @@ RS 741.41
 Introduit par le ch. I de l’O du 12 nov. 2008 (RO 2008 5653). Nouvelle teneur selon le
 ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
 
-Circulation militaire
+Circulation militaire. O
 
 Section 2
 
@@ -1228,7 +1228,7 @@ Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1e
 Abrogé par le ch. I de l’O du 14 juin 2013, avec effet au 1er juil. 2013 (RO 2013 1801).
 RS 510.301
 
-Circulation militaire
+Circulation militaire. O
 
 510.710
 
@@ -1378,7 +1378,7 @@ Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1801).
 
-Circulation militaire
+Circulation militaire. O
 
 Art. 55
 
@@ -1470,6 +1470,16 @@ Organisation et administration
 d’un feu orange de danger enclenché se trouve à l’avant de la colonne ou devant le
 véhicule à chenilles isolé. Sur les autoroutes et les semi-autoroutes, le véhicule
 d’accompagnement roule derrière la colonne ou le véhicule à chenilles isolé.77
+6 Peuvent circuler sans véhicule d’accompagnement, hormis sur les autoroutes et les
+
+semi-autoroutes:
+a.
+
+les chars de grenadiers de la série M-113;
+
+b.
+
+les véhicules à chenilles de transport M-548.78
 
 Chapitre 5
 
@@ -1485,17 +1495,17 @@ dangereuses.
 2 Le DDPS est compétent pour modifier les annexes 1 et 2 de la présente ordon-
 
 nance, en accord avec le DETEC.
-Art. 5978
+Art. 5979
 
-Instruction79
+Instruction80
 
 1 Toute personne qui transporte des marchandises dangereuses doit avoir suivi une
 
 formation appropriée.
 2 L’OCRNA définit les directives pour l’instruction et les examens sur la base des
 
-prescriptions ADR80.
-3 …81
+prescriptions ADR81.
+3 …82
 
 Chapitre 6
 Section 1
@@ -1510,12 +1520,7 @@ Aptitude à conduire du conducteur
 personne qui conduit un véhicule pendant le service militaire ou lors
 d’activités militaires hors du service doit être apte à le conduire. Elle est tenue
 d’informer son supérieur de tout ce qui pourrait entraver ou rendre impossible la
-conduite du véhicule. Le conducteur est dans tous les cas réputé inapte à la conduite
-lorsqu’il contrevient aux prescriptions des art. 60 à 63.82
 
-2 En principe, les supérieurs surveillent l’aptitude à conduire des conducteurs de vé-
-
-hicules.
 77
 78
 79
@@ -1527,32 +1532,37 @@ hicules.
 
 Introduit par le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1801).
+Introduit par le ch. I de l’O du 29 janv. 2014, en vigueur depuis le 1er mars 2014
+(RO 2014 467).
 Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5653).
 Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1801).
 RS 0.741.621
 Abrogé par le ch. I de l’O du 14 juin 2013, avec effet au 1er juil. 2013 (RO 2013 1801).
-Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1801).
 
-Circulation militaire
+Circulation militaire. O
 
 510.710
 
+conduite du véhicule. Le conducteur est dans tous les cas réputé inapte à la conduite
+lorsqu’il contrevient aux prescriptions des art. 60 à 63.83
+2 En principe, les supérieurs surveillent l’aptitude à conduire des conducteurs de vé-
+
+hicules.
 3 L’aptitude à la conduite du personnel militaire et des enseignants spécialisés, qui
 
 conduisent des véhicules militaires durant leurs activités professionnelles, est régie
 par la législation civile sur la circulation routière. Les art. 61 à 63 ne s’appliquent
-pas à eux.83
-Art. 6184
+pas à eux.84
+Art. 6185
 
 Temps de repos et temps passé au volant
 
 1 Toute personne qui conduit un véhicule pendant le service militaire doit à tout
 
 moment de cette activité avoir eu au moins six heures de repos consécutives dans les
-24 heures qui précèdent.85
+24 heures qui précèdent.86
 2 Lors d’exercices, le temps de repos peut être réparti sur plusieurs périodes. Dans ce
 
 cas, le temps de repos doit totaliser au moins huit heures. Il peut être réparti en blocs
@@ -1560,7 +1570,7 @@ de quatre heures plus deux fois deux heures, en une fois cinq plus une fois troi
 heures, ou en deux blocs de quatre heures.
 3 Est considéré comme temps de repos:
 
-a.86 le temps durant lequel le conducteur n’exerce aucune activité de service et
+a.87 le temps durant lequel le conducteur n’exerce aucune activité de service et
 durant lequel il a la possibilité de dormir;
 b.
 
@@ -1572,20 +1582,13 @@ repos.
 5 Le temps effectif de conduite ne doit pas dépasser dix heures sur une période de
 
 24 heures.
-Art. 6287
+Art. 6288
 
 Contrôle du temps d’engagement
 
 Toute personne qui conduit un véhicule pendant le service militaire doit tenir un
 contrôle du temps d’engagement sur les 24 heures précédant la course et le porter
 sur elle.
-Art. 6388
-
-Consommation d’alcool et de stupéfiants
-
-1 Toute personne qui sait ou qui, compte tenu des circonstances, peut savoir qu’elle
-
-devra conduire un véhicule à moteur durant un service militaire ou une activité
 
 83
 84
@@ -1594,6 +1597,8 @@ devra conduire un véhicule à moteur durant un service militaire ou une activit
 87
 88
 
+Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1801).
 Introduit par le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1801).
 Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
@@ -1604,17 +1609,21 @@ Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1e
 (RO 2013 1801).
 Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1801).
-Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 5653).
 
 21
 
 510.710
+Art. 6389
 
 Organisation et administration
 
+Consommation d’alcool et de stupéfiants
+
+1 Toute personne qui sait ou qui, compte tenu des circonstances, peut savoir qu’elle
+
+devra conduire un véhicule à moteur durant un service militaire ou une activité
 militaire hors du service ne doit consommer aucune boisson alcoolisée pendant les
-six heures qui précèdent le début de la course.89
+six heures qui précèdent le début de la course.90
 2 Il ne doit en aucun cas conduire de véhicule s’il présente une alcoolémie de
 
 0,10 ‰ ou plus ou s’il a, dans l’organisme, une quantité d’alcool correspondant à ce
@@ -1628,20 +1637,20 @@ mé des stupéfiants.
 tion de médicaments ou d’autres substances susceptibles d’entraver l’aptitude à
 conduire, et informer son supérieur de la diminution de son aptitude à conduire.
 Dans ce cas, le conducteur n’est pas autorisé à prendre le volant.
-Art. 63a90
+Art. 63a91
 
 Procédure
 
 La violation de l’interdiction de consommer de l’alcool est constatée par les autorités militaires compétentes conformément aux directives de la législation civile sur la
 circulation routière. Sont réservés les art. 63b et 63c.
-Art. 63b91
+Art. 63b92
 
 Acceptation des résultats du contrôle au moyen de l’éthylomètre
 
 La violation de l’interdiction de consommer de l’alcool est constatée lorsque le
 résultat le plus bas des deux mesures au moyen de l’éthylomètre correspond à une
 alcoolémie de 0,10 ‰ ou plus, mais de moins de 0,80 ‰ et que le chauffeur reconnaît ce résultat.
-Art. 63c92
+Art. 63c93
 
 Analyse de sang
 
@@ -1649,25 +1658,16 @@ Il y a lieu d’ordonner une analyse de sang lorsque le résultat le plus bas de
 mesures au moyen de l’éthylomètre correspond à une alcoolémie de 0,10 ‰ ou plus,
 mais de moins de 0,80 ‰ et que le chauffeur ne reconnaît pas ce résultat.
 
-Section 2
-
-Règles de la circulation
-
-Art. 64
-
-Dérogations au droit civil
-
-1 Les règles de la circulation civile s’appliquent au trafic militaire pour autant que la
-
-présente ordonnance ne prévoie pas de dérogations ou de compléments.
-
 89
 90
 91
 92
+93
 
 22
 
+Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5653).
 Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1801).
 Introduit par le ch. I de l’O du 12 nov. 2008 (RO 2008 5653). Nouvelle teneur selon le
@@ -1677,16 +1677,27 @@ Introduit par le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 
 Introduit par le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5653).
 
-Circulation militaire
+Circulation militaire. O
+
+Section 2
+
+Règles de la circulation
+
+Art. 64
+
+Dérogations au droit civil
 
 510.710
 
+1 Les règles de la circulation civile s’appliquent au trafic militaire pour autant que la
+
+présente ordonnance ne prévoie pas de dérogations ou de compléments.
 2 Les exceptions aux règles de la circulation civile ne peuvent être appliquées que
+
 lorsque des besoins militaires l’exigent et que les mesures nécessaires ont été prises
 pour garantir la sécurité et pour préserver l’intérêt des autres usagers de la route. Ces
 exceptions ne peuvent en aucun cas être appliquées sur les autoroutes et les semiautoroutes.
-
-Art. 6593
+Art. 6594
 
 Vitesses maximales
 
@@ -1722,12 +1733,26 @@ les formations de plus de 30 voitures automobiles ou des fractions de formations
 
 b.
 
-les véhicules blindés à roues, les véhicules spéciaux et les transports exceptionnels qui dépassent les dimensions et poids mentionnés à l’art. 54.94
+les véhicules blindés à roues, les véhicules spéciaux et les transports exceptionnels qui dépassent les dimensions et poids mentionnés à l’art. 54.95
 
 2 Les exercices de combat, le jalonnement, les défilés et la construction de lignes
 
 sont interdits sur les autoroutes et les semi-autoroutes.
+
+94
+95
+
+Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1801).
+Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1801).
+
+23
+
+510.710
 Art. 67
+
+Organisation et administration
 
 Formations de véhicules militaires
 
@@ -1738,21 +1763,6 @@ localités.
 
 sont autorisées qu’à défaut d’autres possibilités et moyennant une régulation de la
 circulation et une signalisation suffisantes.
-
-93
-94
-
-Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1801).
-Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1801).
-
-23
-
-510.710
-
-Organisation et administration
-
 3 Le public doit être informé à temps par les médias sur les déplacements de forma-
 
 tions importantes de véhicules militaires de nature à perturber le trafic civil ou la
@@ -1769,7 +1779,7 @@ Art. 68
 
 1 De jour, les véhicules à moteur militaires circulent avec les feux de croisement ou
 
-les feux de circulation diurne allumés.95
+les feux de circulation diurne allumés.96
 2 De nuit, les véhicules militaires ne peuvent circuler sans éclairage que dans les en-
 
 droits interdits à la circulation civile et pour autant que toutes les mesures de sécurité
@@ -1786,7 +1796,7 @@ cet effet et barrés. La troupe s’assure au moyen d’une signalisation et de 
 qu’aucun véhicule civil et qu’aucune personne civile ne puisse y avoir accès. Des
 secteurs barrés doivent être définis pour les troupes à pied impliquées dans
 l’exercice si celles-ci ne disposent pas de lunettes à amplificateur de lumière.
-Art. 7096
+Art. 7097
 
 Ceintures de sécurité
 
@@ -1796,18 +1806,26 @@ Ceintures de sécurité
 2 Le commandant et l’observateur tourné vers l’arrière d’un véhicule blindé à chenil-
 
 les sont dispensés de cette obligation.
-Art. 70a97
 
-Casque et équipement de protection
-
-Les militaires portent:
-
-95
 96
 97
 
 24
 
+Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1801).
+Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1801).
+
+Circulation militaire. O
+
+Art. 70a98
+
+510.710
+
+Casque et équipement de protection
+
+Les militaires portent:
 a.
 
 sur les motocycles, le casque intégral militaire et l’équipement de protection
@@ -1817,18 +1835,7 @@ b.
 
 sur les bicyclettes, le casque militaire pour cyclistes.
 
-Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1801).
-Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1801).
-Introduit par le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1801).
-
-Circulation militaire
-
 Art. 71
-
-510.710
 
 Signalisation des montures, des bêtes de trait et de somme
 
@@ -1873,6 +1880,17 @@ Lorsque la troupe pose des lignes téléphoniques ou des conduites d’eau le lo
 route ou à travers la route, elle doit prendre les mesures de sécurité et de signalisation nécessaires. Lorsque les conduites sont posées le long de la route, une signalisation n’est nécessaire que lorsque les conduites rétrécissent la route ou entravent la
 circulation. Une régulation de la circulation est en outre obligatoire sur les pontons.
 
+98
+
+Introduit par le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1801).
+
+25
+
+510.710
+
+Organisation et administration
+
 Chapitre 7
 
 Mesures de police en rapport avec la circulation routière
@@ -1887,12 +1905,6 @@ teur. Elle veille à la régulation de la circulation, à la discipline sur la r
 2 La régulation de la circulation par la troupe comprend également le trafic civil pen-
 
 dant la durée de l’opération concernée.
-25
-
-510.710
-
-Organisation et administration
-
 3 Pour pouvoir régler la circulation à des fins d’instruction et aux carrefours pourvus
 
 de signaux lumineux, la troupe doit avoir l’accord de la police civile.
@@ -1944,6 +1956,13 @@ tests
 
 sont habilités à ordonner une prise de sang ou d’urine ou tout autre test qui peut
 s’avérer nécessaire.
+
+26
+
+Circulation militaire. O
+
+510.710
+
 2 Le juge d’instruction militaire est seul compétent pour ordonner une prise de sang
 
 ou d’urine ou tout autre test lorsqu’ils doivent être effectués contre la volonté de la
@@ -1953,31 +1972,25 @@ personne concernée.
 médecin de troupe ou par un médecin civil. Celui-ci veille à ce que l’échantillon soit
 remis pour analyse à un institut reconnu par le DETEC.
 
-26
-
-Circulation militaire
-
-510.710
-
 Chapitre 8 Accidents de la circulation
 Section 1
 Conservation des moyens de preuve, recours à la police et
 à la justice militaire
 Art. 79
 
-Enregistreur de données; tachygraphe98
+Enregistreur de données; tachygraphe99
 
 1 Lors de tout accident devant être déclaré, le support de données ou le feuillet du
 
 tachygraphe doit, le cas échéant, être démonté et saisi sur le lieu de l’accident avant
-tout enlèvement ou déplacement du véhicule.99
+tout enlèvement ou déplacement du véhicule.100
 2 Ils doivent être immédiatement envoyés pour examen au Centre de dommages du
 
 DDPS.
 3 Il appartient à la troupe de monter un nouveau support de données dans le véhicule
 
 avant toute nouvelle utilisation, mais au plus tard après 48 heures.
-Art. 80100
+Art. 80101
 
 Recours au juge d’instruction militaire et à la police
 
@@ -2006,25 +2019,12 @@ c.
 
 les faits sont peu clairs ou contestées.
 
-Section 2101 Règlement des dommages
-Art. 81
-
-Responsabilité de la Confédération, participation aux frais
-
-1 Le règlement des dommages se fait par le Centre de dommages du DDPS. En cas
-
-d’utilisation autorisée d’un véhicule privé à des fins de service, le règlement des
-dommages s’effectue au préalable par l’assurance automobile privée.
-
-98
-
-Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 5653).
 99
+
 Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5653).
-100 Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1801).
+100 Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5653).
 101 Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1801).
 
@@ -2034,6 +2034,15 @@ Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1e
 
 Organisation et administration
 
+Section 2102 Règlement des dommages
+Art. 81
+
+Responsabilité de la Confédération, participation aux frais
+
+1 Le règlement des dommages se fait par le Centre de dommages du DDPS. En cas
+
+d’utilisation autorisée d’un véhicule privé à des fins de service, le règlement des
+dommages s’effectue au préalable par l’assurance automobile privée.
 2 Le Centre de dommages du DDPS statue en première instance à l’égard des mili-
 
 taires sur les recours et la participation aux frais découlant de sinistres en rapport
@@ -2047,7 +2056,7 @@ Section 3
 
 Annonces et remise en état
 
-Art. 83102
+Art. 83103
 
 Déclaration d’accident et avis de sinistre
 
@@ -2082,6 +2091,9 @@ lorsqu’un dommage a été causé par des tiers.
 3 Le supérieur transmet la déclaration dans les cinq jours au moyen du formulaire
 
 «Déclaration d’accident/Avis de sinistre»:
+
+102
+
 a.
 
 au Centre de dommages du DDPS;
@@ -2095,22 +2107,21 @@ c.
 
 à l’assurance militaire lorsque des militaires ont été blessés ou tués.
 
-4 Lorsqu’un véhicule privé est utilisé pour les besoins du service, le conducteur doit
-
-en outre informer sa propre assurance automobile.
-
-102
+Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1801).
+103 Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1801).
 
 28
 
-Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1801).
-
-Circulation militaire
+Circulation militaire. O
 
 510.710
 
-Art. 84103
+4 Lorsqu’un véhicule privé est utilisé pour les besoins du service, le conducteur doit
+en outre informer sa propre assurance automobile.
+
+Art. 84104
 Art. 85
 
 Accidents graves; information aux proches
@@ -2122,8 +2133,8 @@ délai au moyen du formulaire approprié.
 2 Il est de la responsabilité du commandant compétent d’informer immédiatement
 
 les proches de militaires blessés ou décédés.
-Art. 86104
-Art. 87105
+Art. 86105
+Art. 87106
 
 Remise en état
 
@@ -2136,7 +2147,7 @@ Chapitre 9
 
 Dispositions finales
 
-Art. 88106
+Art. 88107
 
 Exécution et application de la présente ordonnance
 
@@ -2151,38 +2162,37 @@ Art. 89
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 17 août 1994 sur la circulation militaire (OCM)107 est abrogée.
+L’ordonnance du 17 août 1994 sur la circulation militaire (OCM)108 est abrogée.
 Art. 90
 
 Modification du droit en vigueur
 
 Les ordonnances suivantes sont modifiées comme suit.
-…108
-
-103
 104
 105
+106
 
 Abrogé par le ch. I de l’O du 14 juin 2013, avec effet au 1er juil. 2013 (RO 2013 1801).
 Abrogé par le ch. I de l’O du 14 juin 2013, avec effet au 1er juil. 2013 (RO 2013 1801).
 Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1801).
-106 Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+107 Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5653).
-107 [RO 1994 2211, 1996 158, 1997 2779 ch. II 29, 1998 1796 art. 1 ch. 1]
-108 Les mod. peuvent être consultées au RO 2004 945.
+108 [RO 1994 2211, 1996 158, 1997 2779 ch. II 29, 1998 1796 art. 1 ch. 1]
 
 29
 
 510.710
-Art. 91
 
 Organisation et administration
+
+…109
+Art. 91
 
 Dispositions transitoires
 
 1 Le permis de conduite militaire de couleur rouge conserve sa validité.
-2 à 4 …109
+2 à 4 …110
 5 Les remorques militaires mises en service avant le 1er janvier 1995 ne sont pas
 équipées de cales.
 6 Il n’est pas nécessaire de compléter l’équipement des véhicules militaires autorisés
@@ -2194,7 +2204,7 @@ en vertu de l’ancien droit restent valables.
 res déjà en service, pour autant que les véhicules tracteurs autorisés et la vitesse
 maximale permise soient mentionnés sur une plaque fixée à la remorque. Le permis
 de circulation est déposé au lieu de remise de la remorque.
-Art. 91a110
+Art. 91a111
 
 Dispositions transitoires sur les modifications du 12 novembre 2008
 
@@ -2204,7 +2214,7 @@ fois après le 1er janvier 2004, doivent être équipés d’un enregistreur de 
 d’un tachygraphe avant le 31 décembre 2010.
 2 Les véhicules militaires mis en circulation avant le 1er janvier 2000 ne nécessitent
 
-pas de certificat d’agrément selon l’ADR111 pour les transports en colis de marchandises dangereuses.
+pas de certificat d’agrément selon l’ADR112 pour les transports en colis de marchandises dangereuses.
 3 Sauf spécification contraire dans le permis de circulation, les véhicules militaires
 bâchés munis d’un moteur à allumage par compression et d’un poids total excédant
 3,5 tonnes, les remorques pour superstructures interchangeables mobiles de 9,6 t à 2
@@ -2222,19 +2232,21 @@ La présente ordonnance entre en vigueur le 1er mars 2004.
 
 109
 110
+111
 
+Les mod. peuvent être consultées au RO 2004 945.
 Abrogés par le ch. I de l’O du 12 nov. 2008, avec effet au 1er janv. 2009 (RO 2008 5653).
 Introduit par le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5653).
-111 RS 0.741.621
+112 RS 0.741.621
 
 30
 
 510.710
 
-Circulation militaire
+Circulation militaire. O
 
-Annexe 1112
+Annexe 1113
 (art. 41, al. 2 et 58)
 
 Dispositions relatives au transport des marchandises dangereuses
@@ -2249,22 +2261,22 @@ Champ d’application et applicabilité
 1101
 
 La classification et le transport de marchandises dangereuses sont en principe réglés dans l’ordonnance du 29 novembre 2002
-relative au transport de marchandises dangereuses par route (SDR)113.
+relative au transport de marchandises dangereuses par route (SDR)114.
 
 1102
 
 Les annexes 1 et 2 de la présente ordonnance s’appliquent:
 
-112
 113
 114
+115
 
 31
 
 a.
 
 à la troupe durant le service militaire lorsque celle-ci intervient en tant qu’expéditeur, transporteur, destinataire, chargeur,
-emballeur ou déchargeur de marchandises dangereuses au sens du chap. 1.4 de l’ADR114;
+emballeur ou déchargeur de marchandises dangereuses au sens du chap. 1.4 de l’ADR115;
 
 b.
 
@@ -2305,7 +2317,7 @@ au transport de marchandises dangereuses ne figurant pas à l’annexe 2;
 e.
 
 pour les mouvements de déchets, et plus particulièrement de déchets spéciaux ou d’autres déchets soumis à contrôle, à des
-entreprises d’élimination civiles au sens de l’ordonnance du 22 juin 2005 sur les mouvements de déchets115.
+entreprises d’élimination civiles au sens de l’ordonnance du 22 juin 2005 sur les mouvements de déchets116.
 
 1104
 
@@ -2326,7 +2338,7 @@ la SDR et à l’ADR, de même que les conducteurs de tels véhicules.
 L’OCRNA est compétent pour accorder, avec le consentement de l’OFROU, des dérogations, en particulier aux prescriptions
 concernant le mode de transport des marchandises, les véhicules à employer à cet effet ainsi que le marquage des colis, des conteneurs, des véhicules et des groupes électrogènes.
 
-115
+116
 
 32
 
@@ -2334,7 +2346,7 @@ RS 814.610
 
 510.710
 
-Circulation militaire
+Circulation militaire. O
 
 1200
 
@@ -2437,7 +2449,7 @@ Les marchandises dangereuses exemptées selon les ch. 1200 à 1401 ne sont pas p
 
 510.710
 
-Circulation militaire
+Circulation militaire. O
 
 1504
 
@@ -2467,7 +2479,7 @@ Restrictions de transport par les autorités compétentes
 1601
 
 Dans les tunnels munis du signal «tunnel» (art. 45, al. 3, et annexe 2, ch. 4.07, de l’O du 5 sept. 1979 sur la signalisation routière,
-OSR116), les véhicules transportant des marchandises dangereuses au-delà de la limite libre ne doivent circuler que sur la voie de
+OSR117), les véhicules transportant des marchandises dangereuses au-delà de la limite libre ne doivent circuler que sur la voie de
 droite.
 
 1602
@@ -2485,7 +2497,7 @@ autorisation unique pour traverser, avec des marchandises dangereuses excédant 
 partie 10, tableau 10B. Le cas échéant, elle peut ordonner des mesures opérationnelles particulières (p. ex. traversée à des heures
 déterminées, traversée en convois accompagnés ou utilisation de dispositifs d’avertissement précis).
 
-116
+117
 
 35
 
@@ -2503,7 +2515,7 @@ Transport de matières radioactives
 
 Le matériel militaire comportant des matières radioactives qui peuvent être transportées en tant que colis exceptés conformément à
 la SDR/ADR et les objets homologués par l’Office fédéral de la santé publique (OFSP) en vertu de l’art. 128 de l’ordonnance du
-22 juin 1994 sur la radioprotection117 ne sont pas soumis aux prescriptions de transport de la classe 7 de la SDR/ADR.
+22 juin 1994 sur la radioprotection118 ne sont pas soumis aux prescriptions de transport de la classe 7 de la SDR/ADR.
 
 1702
 
@@ -2551,7 +2563,7 @@ Classification
 La classification des marchandises dangereuses (attribution des numéros ONU, des codes de classification et des éventuels groupes
 d’emballages) se fonde sur l’ADR.
 
-117
+118
 
 36
 
@@ -2559,7 +2571,7 @@ RS 814.501
 
 510.710
 
-Circulation militaire
+Circulation militaire. O
 
 Partie 3
 
@@ -2661,9 +2673,9 @@ désignation «UN0328 PATRONEN FÜR WAFFEN, MIT INERTEM GESCHOSS/CARTOUCHES À P
 INERTE POUR ARMES» ou l’étiquette de danger 1.4C et la désignation «UN0339 PATRONEN FÜR WAFFEN, MIT
 INERTEM GESCHOSS/CARTOUCHES À PROJECTILE INERTE POUR ARMES»;
 
-510.710
+Circulation militaire. O
 
-Circulation militaire
+510.710
 
 e.
 
@@ -2742,7 +2754,7 @@ Prescriptions relatives à la construction des emballages et des citernes et aux
 Les prescriptions de la SDR et de l’ADR relatives à la construction et au contrôle des emballages, des grands récipients pour vrac
 (GRV), des grands emballages et des citernes sont applicables par analogie. Armasuisse est habilitée à procéder à l’agrément des
 emballages. Elle peut, en accord avec l’un des organismes d’évaluation de la conformité désignés à l’art. 15 de l’ordonnance du
-31 octobre 2012 sur les contenants de marchandises dangereuses118, autoriser des dérogations à la SDR et à l’ADR.
+31 octobre 2012 sur les contenants de marchandises dangereuses119, autoriser des dérogations à la SDR et à l’ADR.
 
 Partie 7
 
@@ -2763,7 +2775,7 @@ Les colis munis d’étiquettes de danger différentes ne doivent pas être char
 moins que le chargement en commun ne soit autorisé selon le tableau ci-après se fondant sur les étiquettes de danger dont ils sont
 munis.
 
-118
+119
 
 40
 
@@ -2771,7 +2783,7 @@ RS 930.111.4
 
 510.710
 
-Circulation militaire
+Circulation militaire. O
 
 Classe 1
 
@@ -2977,7 +2989,7 @@ Ces consignes doivent être remises par le transporteur à l’équipage du véh
 
 42
 
-Circulation militaire
+Circulation militaire. O
 
 510.710
 
@@ -3088,7 +3100,7 @@ de véhicules qui transportent des modules carburant légers.
 
 510.710
 
-Circulation militaire
+Circulation militaire. O
 
 8204
 
@@ -3197,7 +3209,7 @@ du domaine départemental de la Défense.
 
 46
 
-Circulation militaire
+Circulation militaire. O
 
 510.710
 
@@ -3292,7 +3304,7 @@ E
 
 510.710
 
-Circulation militaire
+Circulation militaire. O
 
 Code de restriction en
 tunnels applicable à
@@ -3392,7 +3404,7 @@ RC 80, Route de Veyrier–hameau de Vessy (longueur 1,1 km)1, 2;
 
 510.710
 
-Circulation militaire
+Circulation militaire. O
 
 GE
 GE
@@ -3486,14 +3498,14 @@ Galerie du Marcolet
 
 a
 
-119
+120
 
 52
 
 RS 741.11
 
 Les restrictions s’appliquent les samedis et dimanches ainsi que les jours fériés mentionnés à l’art. 91, al. 1,
-de l’O du 13 nov. 1962 sur les règles de la circulation routière119. Les autres jours, elles sont valables
+de l’O du 13 nov. 1962 sur les règles de la circulation routière120. Les autres jours, elles sont valables
 entre 17 h 00 et 07 h 00.
 
 Catégorie de tunnel
@@ -3513,9 +3525,9 @@ E
 
 510.710
 
-Circulation militaire
+Circulation militaire. O
 
-Annexe 2120
+Annexe 2121
 (art. 58)
 
 Liste des marchandises et quantités autorisées
@@ -3633,7 +3645,7 @@ E
 E
 E
 
-120
+121
 
 53
 
@@ -3890,7 +3902,7 @@ danger
 
 510.710
 
-Circulation militaire
+Circulation militaire. O
 
 Spécification de la marchandise dangereuse
 NSA
@@ -4412,7 +4424,7 @@ E
 
 510.710
 
-Circulation militaire
+Circulation militaire. O
 
 Spécification de la marchandise dangereuse
 NSA
@@ -4939,7 +4951,7 @@ B1000C
 
 510.710
 
-Circulation militaire
+Circulation militaire. O
 
 Spécification de la marchandise dangereuse
 
@@ -5488,7 +5500,7 @@ B1000C
 
 510.710
 
-Circulation militaire
+Circulation militaire. O
 
 Spécification de la marchandise dangereuse
 
@@ -6030,7 +6042,7 @@ E
 
 510.710
 
-Circulation militaire
+Circulation militaire. O
 
 Spécification de la marchandise dangereuse
 NSA
@@ -6578,7 +6590,7 @@ B1000C
 
 510.710
 
-Circulation militaire
+Circulation militaire. O
 
 Spécification de la marchandise dangereuse
 NSA
@@ -7087,7 +7099,7 @@ E
 
 510.710
 
-Circulation militaire
+Circulation militaire. O
 
 Spécification de la marchandise dangereuse
 
@@ -7615,7 +7627,7 @@ B1000C
 
 510.710
 
-Circulation militaire
+Circulation militaire. O
 
 Spécification de la marchandise dangereuse
 
@@ -8160,7 +8172,7 @@ C5000D
 
 510.710
 
-Circulation militaire
+Circulation militaire. O
 
 Spécification de la marchandise dangereuse
 
@@ -8670,7 +8682,7 @@ E
 
 510.710
 
-Circulation militaire
+Circulation militaire. O
 
 Spécification de la marchandise dangereuse
 
@@ -9204,7 +9216,7 @@ E
 
 510.710
 
-Circulation militaire
+Circulation militaire. O
 
 Spécification de la marchandise dangereuse
 NSA
@@ -9732,7 +9744,7 @@ E
 
 510.710
 
-Circulation militaire
+Circulation militaire. O
 
 Spécification de la marchandise dangereuse
 NSA
@@ -10008,7 +10020,6 @@ B1000C
 Organisation et administration
 
 Spécification de la marchandise dangereuse
-NSA
 
 Calcul de la limite libre
 
@@ -10016,6 +10027,8 @@ Tunnels
 
 Protection
 des eaux
+
+NSA
 
 No ONU Nom et description
 
@@ -10261,7 +10274,7 @@ E
 
 510.710
 
-Circulation militaire
+Circulation militaire. O
 
 Spécification de la marchandise dangereuse
 NSA
@@ -10780,7 +10793,7 @@ E
 
 510.710
 
-Circulation militaire
+Circulation militaire. O
 
 Spécification de la marchandise dangereuse
 
@@ -11171,7 +11184,7 @@ C/E
 
 510.710
 
-Circulation militaire
+Circulation militaire. O
 
 Spécification de la marchandise dangereuse
 
@@ -11721,7 +11734,7 @@ E
 
 510.710
 
-Circulation militaire
+Circulation militaire. O
 
 Spécification de la marchandise dangereuse
 
@@ -11833,7 +11846,6 @@ E
 E
 E
 
-0 litre
 0 litre
 0 litre
 0 litre
@@ -11969,6 +11981,8 @@ E
 85
 
 (9)
+
+0 litre
 
 0 litre
 0 litre
@@ -12182,7 +12196,7 @@ AÉROSOLS, toxiques, comburants, corrosifs
 
 510.710
 
-Circulation militaire
+Circulation militaire. O
 
 Spécification de la marchandise dangereuse
 
@@ -12657,7 +12671,7 @@ dangereuses comme équipement
 
 510.710
 
-Circulation militaire
+Circulation militaire. O
 
 Spécification de la marchandise dangereuse
 
@@ -13049,7 +13063,7 @@ E
 
 (11)
 
-Circulation militaire
+Circulation militaire. O
 
 91
 
