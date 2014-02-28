@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2014-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20140201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20140201-fr-pdf-a.pdf"
+version: "2014-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20140301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20140301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er février 2014)
+du 4 avril 2007 (Etat le 1er mars 2014)
 
 Le Département fédéral des finances (DFF),
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -717,30 +717,24 @@ buts médicaux
 
 pour la fabrication de
 viande séchée
-pour la fabrication
-de viande séchée
 
 1190.––
 
 0201.
+
+14
+
+15
 
 10 90
 91 90
 
 Morceaux parés de la cuisse de boeuf,
 30 99 désossés, frais ou réfrigérés
-0202.
-Morceaux parés de la cuisse de bœuf,
-30 99 désossés, congelés
-14
-
-15
 
 Taux du droit
 Fr. par 100 kg
 brut
-
-1190.––
 
 Mise à jour selon le ch. I des O du DFF du 29 mai 2007 (RO 2007 2691), de la DGD du
 6 juin 2007 (RO 2007 2883), du DFF du 29 juin 2007 (RO 2007 3413), de la DGD du
@@ -779,17 +773,23 @@ du 26 sept. 2012 (RO 2012 5419), du 28 nov. 2012 (RO 2012 6799), du DFF du
 (RO 2013 1251), du 24 mai 2013 (RO 2013 1539), du 24 juin 2013 (RO 2013 2063), du
 30 juil. 2013 (RO 2013 2471), du 27 août 2013 (RO 2013 3801), du DFF du 11 sept. 2013
 (RO 2013 3169), de la DGD du 27 sept. 2013 (RO 2013 3259), du 28 oct. 2013
-(RO 2013 3547), du 21 nov. 2013 (RO 2013 4127), du 24 déc. 2013 (RO 2014 65) et du
-28 janv. 2014, en vigueur depuis le 1er fév. 2014 (RO 2014 367).
+(RO 2013 3547), du 21 nov. 2013 (RO 2013 4127), du 24 déc. 2013 (RO 2014 65), du
+28 janv. 2014 (RO 2014 367) et du 26 fév. 2014, en vigueur depuis le 1er mars 2014
+(RO 2014 563).
 RS 632.10 annexe
 
 11
 
 631.012
 
-No du tarif
+0202.
 
 Régime général
+
+Morceaux parés de la cuisse de bœuf,
+30 99 désossés, congelés
+
+No du tarif
 
 Désignation de la marchandise
 
@@ -835,6 +835,8 @@ Viandes et abats comestibles de lapins
 10 00 ou de lièvres ou de gibier, congelés
 90 10
 
+pour la fabrication
+de viande séchée
 Emploi
 
 pour la fabrication de
@@ -888,6 +890,7 @@ caprine, ainsi que les
 lapins et les volailles
 domestiques)
 
+1190.––
 Taux du droit
 Fr. par 100 kg
 brut
@@ -1426,13 +1429,13 @@ exempt
 
 1.50
 
-2. —
-
-2. —
+3. —
 
 3. —
 
-2. —
+3.50
+
+3.––
 
 20.—
 20.—
@@ -1667,7 +1670,7 @@ pour l’affouragement
 —.20
 
 10.—
-6.—
+7.20
 
 10.—
 

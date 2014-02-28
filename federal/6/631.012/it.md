@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2014-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20140201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20140201-it-pdf-a.pdf"
+version: "2014-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20140301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20140301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° febbraio 2014)
+del 4 aprile 2007 (Stato 1° marzo 2014)
 
 Il Dipartimento federale delle finanze (DFF),
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -743,27 +743,26 @@ DGD dei 23 dic. 2008 (RU 2009 89), 30 gen. 2009 (RU 2009 579), 27 feb. 2009 (RU
 nov. 2009 (RU 2009 6509), 23 dic. 2009 (RU 2010 67), 29 gen. 2010 (RU 2010 531), 23
 feb. 2010 (RU 2010 881), 30 mar. 2010 (RU 2010 1497), 26 mag. 2010 (RU 2010 2211),
 dell’O del DFF del 26 mag. 2010 (RU 2010 2307), dell’O della DGD del 29 giu. 2010
-(RU 2010 2961), dal n. II dell’O del DFF del 4 ago. 2010
-(RU 2010 3503), dal n. I delle O del DGD dei 30 ago. 2010 (RU 2010 3979), 28 set. 2010
-(RU 2010 4479), dell’O del DFF del 14 ott. 2010 (RU 2010 4607), dal n. I delle O della
-DGD dei 28 ott. 2010 (RU 2010 5015), 26 nov. 2010 (RU 2010 5831), dell’O del DFF del
-13 dic. 2010 (RU 2010 6389), dai n. I delle O della DGD dei 29 dic. 2010 (RU 2011 111),
-31 gen. 2011 (RU 2011 489), 27 mag. 2011 (RU 2011 2353), 27 lug. 2011 (RU 2011
-3717), dell’O del DFF dell’11 ago. 2011 (RU 2011 3895), delle O del DFF dei 26 ott.
-2011 (RU 2011 5017), 28 nov. 2011 (RU 2011 5917), delle O della DGD dei 28 nov.
-2011 (RU 2011 5921), 21 dic. 2011 (RU 2012 349), 30 gen. 2012 (RU 2012 701),
-29 feb. 2012 (RU 2012 953), 27 mar. 2012 (RU 2012 1603), 25 apr. 2012 (RU 2012
-2395), dell’O del DFF del 27 apr. 2012 (RU 2012 2581), delle O della DGD dei 29 mag.
-2012 (RU 2012 3135), 26 giu. 2012 (RU 2012 3779), 27 lug. 2012 (RU 2012 4171),
-27 ago. 2012 (RU 2012 4581), dell’O del DFF del 21 set. 2012 (RU 2012 5273), delle O
-della DGD dei 26 set. 2012 (RU 2012 5419), 28 nov. 2012 (RU 2012 6799), dell’O del
-DFF del 9 nov. 2012 (RU 2012 6289), delle O della DGD dei 19 nov. 2012 (RU 2013
-25), del 25 gen. 2013 (RU 2013 393), del 25 mar. 2013 (RU 2013 941), del 24 apr. 2013
-(RU 2013 1251), del 24 mag. 2013 (RU 2013 1539), del 24 giu. 2013 (RU 2013 2063),
-del 30 lug. 2013 (RU 2013 2471), del 27 ago. 2013 (RU 2013 2801), dell’O del DFF
-dell’11 set. 2013 (RU 2013 3169), della DGD del 27 set. 2013 (RU 2013 3259), del
-28 ott. 2013 (RU 2013 3547), del 21 nov. 2013 (RU 2013 4127), del 24 dic. 2013
-(RU 2014 65) e del 28 gen. 2014, in vigore dal 1° feb. 2014 (RU 2014 367).
+(RU 2010 2961), dal n. II dell’O del DFF del 4 ago. 2010 (RU 2010 3503), dal n. I delle
+O del DGD dei 30 ago. 2010 (RU 2010 3979), 28 set. 2010 (RU 2010 4479), dell’O del
+DFF del 14 ott. 2010 (RU 2010 4607), dal n. I delle O della DGD dei 28 ott. 2010 (RU
+2010 5015), 26 nov. 2010 (RU 2010 5831), dell’O del DFF del 13 dic. 2010 (RU 2010
+6389), dai n. I delle O della DGD dei 29 dic. 2010 (RU 2011 111), 31 gen. 2011 (RU
+2011 489), 27 mag. 2011 (RU 2011 2353), 27 lug. 2011 (RU 2011 3717), dell’O del DFF
+dell’11 ago. 2011 (RU 2011 3895), delle O del DFF dei 26 ott. 2011 (RU 2011 5017), 28
+nov. 2011 (RU 2011 5917), delle O della DGD dei 28 nov. 2011 (RU 2011 5921), 21 dic.
+2011 (RU 2012 349), 30 gen. 2012 (RU 2012 701), 29 feb. 2012 (RU 2012 953), 27 mar.
+2012 (RU 2012 1603), 25 apr. 2012 (RU 2012 2395), dell’O del DFF del 27 apr. 2012
+(RU 2012 2581), delle O della DGD dei 29 mag. 2012 (RU 2012 3135), 26 giu. 2012 (RU
+2012 3779), 27 lug. 2012 (RU 2012 4171), 27 ago. 2012 (RU 2012 4581), dell’O del DFF
+del 21 set. 2012 (RU 2012 5273), delle O della DGD dei 26 set. 2012 (RU 2012 5419), 28
+nov. 2012 (RU 2012 6799), dell’O del DFF del 9 nov. 2012 (RU 2012 6289), delle O della DGD dei 19 nov. 2012 (RU 2013 25), del 25 gen. 2013 (RU 2013 393), del 25 mar.
+2013 (RU 2013 941), del 24 apr. 2013 (RU 2013 1251), del 24 mag. 2013 (RU 2013
+1539), del 24 giu. 2013 (RU 2013 2063), del 30 lug. 2013 (RU 2013 2471), del 27 ago.
+2013 (RU 2013 2801), dell’O del DFF dell’11 set. 2013 (RU 2013 3169), della DGD del
+27 set. 2013 (RU 2013 3259), del 28 ott. 2013 (RU 2013 3547), del 21 nov. 2013 (RU
+2013 4127), del 24 dic. 2013 (RU 2014 65), del 28 gen. 2014 (RU 2014 367) e del
+26 feb. 2014, in vigore dal 1° mar. 2014 (RU 2014 563).
 RS 632.10 all.
 
 11
@@ -1390,13 +1389,13 @@ esente
 
 1.50
 
-2.––
-
-2.––
+3.––
 
 3.––
 
-2.––
+3.50
+
+3.––
 
 20.—
 20.—
@@ -1633,7 +1632,7 @@ sgrassatura parziale
 ––.35
 
 10.—
-6.––
+7.20
 
 10.—
 10.—
@@ -4351,6 +4350,13 @@ ospedali e nelle cliniche
 
 ––.10
 
+38.—
+5. —
+
+––.10
+
+40.––
+
 per utilizzo negli
 ospedali e nelle cliniche
 
@@ -4378,13 +4384,6 @@ filtri
 per la fusione e per il
 recupero dei metalli
 preziosi
-
-38.—
-5. —
-
-––.10
-
-40.––
 
 27.—
 8.––
