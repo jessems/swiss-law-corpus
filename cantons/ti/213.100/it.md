@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "213.100"
 title: "Legge sull’organizzazione e la procedura in materia di protezione del minore e dell’adulto"
 lang: "it"
-version: "2013-11-01"
-source: "https://www.lexfind.ch/tolv/119029/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/119032/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21571"
 format: "pdf"
 ---
@@ -268,8 +268,8 @@ Principio
 29
 Art. 21
 Per quanto non disciplinato dagli art. 443 e seguenti CC, ai procedimenti definibili
-mediante una decisione dell’autorità regionale di protezione è applicabile la legge di procedura per
-le cause amministrative del 19 aprile 1966, riservate le norme che seguono.
+mediante una decisione dell’autorità regionale di protezione è applicabile la legge sulla procedura
+amministrativa del 24 settembre 2013, riservate le norme che seguono.
 Attivazione dell’autorità
 1L’autorità adotta d’ufficio o ad istanza di parte le misure di protezione necessarie.
 Art. 22
@@ -308,14 +308,12 @@ Se nel corso del procedimento sono state assunte prove, al termine deve essere d
 facoltà alle parti di discussione verbale o scritta.
 Tasse di giustizia e spese
 a) Tasse
-34
-1Le autorità regionali di protezione possono applicare alle proprie decisioni le seguenti
-Art. 29
-tasse:
+
 28
 
 Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
-Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 481; precedente modifica: BU
+2013, 127.
 30
 Cpv. abrogato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
 31
@@ -326,12 +324,18 @@ Art. abrogato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
 Art. abrogato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
 29
 
+34
+
+1Le autorità regionali di protezione possono applicare alle proprie decisioni le seguenti
+Art. 29
+tasse:
 a) per l’approvazione di rendiconti morali da fr. 20.– a fr. 200.–;
 b) per ogni altra decisione fino a fr. 5000.–.
 b) Spese
 2Possono inoltre condannare la parte soccombente al pagamento delle spese o chiedere anticipi
 sulle stesse. È applicabile per analogia il Codice di diritto processuale civile svizzero del 19
 dicembre 2008 (CPC) e la legge sulla tariffa giudiziaria del 30 novembre 2010.
+
 Ripetibili
 Art. 30
 ripetibili.
@@ -402,9 +406,6 @@ Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
 Art. abrogato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
 39
 Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
-40
-Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127; precedente modifica: BU
-2007, 580.
 35
 
 Forma
@@ -453,24 +454,26 @@ Provvedimenti disciplinari
 Art. 51
 protezione e dei loro membri, l’autorità di protezione nei confronti dei curatori.
 2Per le sanzioni e il procedimento si applicano per analogia le disposizioni della legge
-sull’ordinamento degli impiegati dello Stato e dei docenti del 15 marzo 1995 e della legge di
-procedura per le cause amministrative del 19 aprile 1966.
+sull’ordinamento degli impiegati dello Stato e dei docenti del 15 marzo 1995 e della legge sulla
+50
+procedura amministrativa del 24 settembre 2013.
 3Il denunciante non è parte.
 4Se vi è il sospetto di un illecito penale, gli atti sono trasmessi al Ministero pubblico.
 Norme transitorie
 Procedure pendenti
-50
+51
 Art. 52
 Le procedure pendenti al momento dell’entrata in vigore della nuova legge vengono
 evase dall’autorità in base alle nuove disposizioni.
 Verifica periodica della legge
-51
-Art. 52a Il Consiglio di Stato verifica entro il 31 dicembre 2014 l’efficacia delle misure della legge
-e delle disposizioni di esecuzione ai sensi del diritto federale, indirizzando al Gran Consiglio un
 
+40
+
+Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127; precedente modifica: BU
+2007, 580.
 41
-
 Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+42
 Cpv. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
 43
 Art. abrogato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
@@ -488,26 +491,31 @@ Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
 49
 Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
 50
-Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 481.
 51
-Art. introdotto dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
-42
+Art. modificato dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
 
+52
+
+Art. 52a Il Consiglio di Stato verifica entro il 31 dicembre 2014 l’efficacia delle misure della legge
+e delle disposizioni di esecuzione ai sensi del diritto federale, indirizzando al Gran Consiglio un
 rapporto in merito e proponendo i necessari adeguamenti legislativi per la riorganizzazione delle
 autorità regionali di protezione in autorità giudiziaria.
 Entrata in vigore
 Art. 53
 Trascorsi i termini per l’esercizio del referendum e ottenuta l’approvazione del Consiglio
-52
+53
 federale, la presente legge unitamente al suo allegato di modifica di leggi, è pubblicata nel
 Bollettino ufficiale delle leggi e degli atti esecutivi.
-53
+54
 Il Consiglio di Stato ne stabilisce la data di entrata in vigore.
 
 Pubblicata nel BU 2000, 361.
 
 52
-53
 
+Art. introdotto dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 127.
 Approvazione federale: 27.5.1999 - BU 2000, 367.
+54
 Entrata in vigore: 1.1.2001 - BU 2000, 367.
+53
