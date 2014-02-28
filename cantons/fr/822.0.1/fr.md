@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "822.0.1"
 title: "Gesetz über das freiburger spital"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/25200/fr"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/25203/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5596"
 format: "pdf"
 ---
@@ -24,21 +24,26 @@ CHAPITRE PREMIER
 Dispositions générales
 Art. 1
 
-But
+Objet et but
 
-1 La présente loi réunit les structures hospitalières publiques existantes, à
-
-l’exception de l’Hôpital psychiatrique cantonal, au sein de l’hôpital
-fribourgeois (ci-après : HFR), cela afin que soient garantis des soins de
-qualité à des coûts maîtrisés.
+La présente loi réunit les structures hospitalières publiques de soins
+somatiques, à l’exception de l’Hôpital intercantonal de la Broye, au sein de
+l’hôpital fribourgeois (ci-après : HFR), cela afin que soient garantis des
+soins de qualité à des coûts maîtrisés.
+1
 
 2 Elle règle l’organisation, le fonctionnement et le financement du HFR.
 
 Art. 2
+
 Champ d’application
-La présente loi s’applique au HFR, à ses sites ainsi qu’à l’Hôpital
-intercantonal de la Broye, sous réserve des dispositions particulières de la
-convention intercantonale passée entre les cantons de Fribourg et de Vaud.
+
+1 La présente loi s’applique au HFR et à ses sites.
+
+L’Hôpital intercantonal de la Broye est régi par la convention sur
+l’Hôpital intercantonal de la Broye (HIB) Vaud–Fribourg.
+2
+
 Art. 3
 Réserve
 Les dispositions de la loi sur la santé régissant l’exploitation des
@@ -79,15 +84,14 @@ conduite sanitaire.
 2 La prise en charge d’autres domaines, notamment le service des
 ambulances, est soumise à l’approbation du Conseil d’Etat.
 3 Le Conseil d’Etat fixe, dans un mandat, les prestations du HFR.
-
-Il fixe également, dans un mandat, les prestations de l’Hôpital
-intercantonal de la Broye pour les patients et patientes fribourgeois ; le
-conseil d’administration du HFR est préalablement consulté.
-4
+4…
 
 Art. 6
+
 Devoirs envers les patients et patientes
+
 1 Le HFR a l’obligation d’accueillir en tout temps toutes les personnes
+
 malades, blessées ou handicapées et les femmes enceintes qui requièrent
 une prise en charge, de procéder à leur examen médical et, au besoin, de les
 soigner, pour autant qu’il dispose du personnel, des locaux et des
@@ -99,16 +103,14 @@ sa globalité et dans le respect de la liberté, de la dignité, de l’intégri
 personne humaine et de la protection des données personnelles.
 4 Il s’assure que le patient ou la patiente soit pris-e en charge par des
 structures sanitaires adéquates.
+5 Il veille à ce que le patient ou la patiente soit compris-e et puisse recevoir
+les informations nécessaires à sa prise en charge.
 
 2
 
 Hôpital fribourgeois – L
 
 822.0.1
-
-5 Il veille à ce que le patient ou la patiente soit compris-e et puisse recevoir
-
-les informations nécessaires à sa prise en charge.
 
 Art. 7
 Relations avec d’autres institutions
@@ -146,10 +148,14 @@ Art. 10
 Conseil d’administration
 a) Composition
 
-1 Le conseil d’administration se compose de sept à neuf membres.
+1 Le conseil d’administration se compose de neuf membres.
 2 Les membres du conseil d’administration sont choisis en fonction de leurs
+
 compétences et de leur expérience dans les domaines de la santé ou de la
 gestion.
+3 Le conseil d’administration compte parmi ses membres le conseiller
+d’Etat-Directeur ou la conseillère d’Etat-Directrice en charge du domaine
+de la santé ainsi que trois membres du Grand Conseil.
 
 3
 
@@ -157,21 +163,11 @@ Hôpital fribourgeois – L
 
 822.0.1
 
-Le conseil d’administration compte parmi ses membres le conseiller
-d’Etat-Directeur ou la conseillère d’Etat-Directrice en charge du domaine
-de la santé. Le ou la chef-fe du service chargé de la santé 1) participe aux
-séances du conseil d’administration avec voix consultative.
-3
-
-1) Actuellement : Service de la santé publique.
-
 Art. 11
-
 b) Nomination, durée du mandat et rétribution
-
-1 Le Conseil d’Etat nomme les membres du conseil d’administration.
+1 Le Grand Conseil nomme en son sein trois membres du conseil
+d’administration, les autres membres étant nommés par le Conseil d’Etat.
 2 Le président ou la présidente du conseil d'administration est nommé-e par
-
 le Conseil d'Etat, sur la proposition du conseil d’administration.
 3 La loi réglant la durée des fonctions publiques accessoires est applicable à
 la durée du mandat et à la rééligibilité des membres; la rétribution de ces
@@ -190,8 +186,8 @@ fonctionnement et à la qualité des prestations, notamment par la
 formation continue ; il donne à cet effet les directives nécessaires ;
 c) il arrête l’organisation du HFR dans un règlement ;
 d) il adopte le budget, les comptes ainsi que le rapport de gestion et les
-présente annuellement au Conseil d’Etat, qui en prend acte et les
-transmet au Grand Conseil pour information ;
+présente annuellement au Conseil d’Etat et au Grand Conseil, qui en
+prend acte ;
 e) il collabore à l’élaboration du mandat de prestations ;
 f) il procède à l’allocation des ressources ;
 g) il propose l’organe de révision au Conseil d’Etat ;
@@ -201,25 +197,27 @@ classification des emplois et des conditions salariales qui relèvent de la
 compétence du Conseil d’Etat ;
 i) il engage le directeur ou la directrice général-e, sous réserve de
 l’approbation du Conseil d’Etat ;
-
+j) il engage le directeur ou la directrice médical-e, les responsables
+administratifs, médicaux et soignants en étroite collaboration avec le
+directeur ou la directrice général-e ;
+k) il se détermine dans les cas de responsabilité civile ;
+l) il veille au respect des règles de l’éthique ;
 4
 
 Hôpital fribourgeois – L
 
 822.0.1
 
-j) il engage le directeur ou la directrice médical-e, les responsables
-administratifs, médicaux et soignants en étroite collaboration avec le
-directeur ou la directrice général-e ;
-k) il se détermine dans les cas de responsabilité civile ;
-l) il veille au respect des règles de l’éthique ;
 m) il met en place un concept de protection des données et contrôle son
 application ;
 n) il exerce les autres attributions qui ne relèvent pas de la compétence des
 autorités cantonales ou d’un autre organe.
 Art. 13
+
 d) Séances
+
 1 Le président ou la présidente convoque le conseil d’administration aussi
+
 souvent que les affaires l’exigent, mais au moins une fois par trimestre.
 2 Le conseil d’administration se réunit en outre à la demande écrite de trois
 administrateurs.
@@ -246,16 +244,17 @@ mandat.
 d’autres personnes représentant le HFR à ses séances.
 5 A titre exceptionnel, le conseil d’administration peut siéger en l’absence
 de la délégation mentionnée à l’alinéa 2 ci-dessus.
+Art. 15
+f) Règlement interne
+Le conseil d’administration adopte un règlement interne qui fixe les détails
+de son fonctionnement.
+
 5
 
 Hôpital fribourgeois – L
 
 822.0.1
 
-Art. 15
-f) Règlement interne
-Le conseil d’administration adopte un règlement interne qui fixe les détails
-de son fonctionnement.
 Art. 16
 
 Direction du HFR
@@ -294,6 +293,8 @@ charges est adopté par le conseil d’administration.
 2 Le collège des médecins a pour tâche principale de veiller au bon
 fonctionnement, à la bonne cohésion et au développement des différentes
 disciplines médicales du HFR.
+3 Le collège des médecins collabore étroitement avec le directeur ou la
+directrice médical-e dans l'accomplissement de ses tâches.
 
 6
 
@@ -301,16 +302,9 @@ Hôpital fribourgeois – L
 
 822.0.1
 
-3 Le collège des médecins
-
-collabore étroitement avec le directeur ou la
-directrice médical-e dans l'accomplissement de ses tâches.
 Art. 21
-
 d) Conseil de direction
-
 1 Un conseil de direction réunit sous la présidence du directeur ou de la
-
 directrice général-e quatre à huit collaborateurs ou collaboratrices, désignés
 par le conseil d’administration sur la proposition du directeur ou de la
 directrice général-e.
@@ -330,9 +324,13 @@ d’Etat.
 2 L’organe de révision présente à la fin de chaque exercice un rapport de
 révision qui est joint aux comptes.
 Art. 24
+
 b) Inspection des finances
+
 1 L’Inspection des finances peut procéder au contrôle de la gestion et des
+
 comptes du HFR.
+
 2 L’organe de révision est tenu de collaborer avec l’Inspection des finances.
 
 CHAPITRE 3
@@ -533,13 +531,15 @@ ans. Les autres conditions de travail peuvent être modifiées sans donner
 lieu à des indemnités ou compensations en faveur des employé-e-s.
 Art. 48
 Prévoyance professionnelle
-1 En matière de prévoyance professionnelle, les rapports d’assurance
+En matière de prévoyance professionnelle, les rapports d’assurance
 passent à l’institution de prévoyance du HFR ; le HFR est ainsi affilié à la
 Caisse de prévoyance du personnel de l’Etat.
 2 Le passage s’opère selon les dispositions légales et statutaires ; les
 capitaux destinés à financer les prestations surobligatoires accordées par
 l’ancienne institution de prévoyance à ses assurés sont transférés, dans les
 limites des statuts et règlements, à la nouvelle institution de prévoyance.
+1
+
 Art. 49
 Reprise de l’exploitation des hôpitaux existants
 1 A la date de l’entrée en vigueur de la présente loi, le HFR reprend
@@ -552,13 +552,7 @@ Hôpital fribourgeois – L
 
 822.0.1
 
-Le HFR se substitue à l’association des communes de la Broye pour
-l’exploitation de l’Hôpital intercantonal de la Broye. Le Conseil d'Etat
-nomme les membres fribourgeois du conseil d'administration de l'Hôpital
-intercantonal de la Broye; un membre du conseil d'administration et un
-membre du conseil de direction représentent le HFR, deux autres personnes
-représentent la Broye fribourgeoise.
-3
+3…
 
 Art. 50
 
@@ -598,6 +592,12 @@ contre le versement d'une indemnité équitable. Cette indemnité est fixée
 compte tenu du montant de l’indemnité versée au district concerné lors de
 la reprise des biens par le HFR et des investissements réalisés par le canton
 après la mise en place du HFR.
+Art. 53
+
+d) Reprise de la part fribourgeoise de l’Hôpital intercantonal de
+la Broye
+
+...
 
 12
 
@@ -605,16 +605,6 @@ Hôpital fribourgeois – L
 
 822.0.1
 
-Art. 53
-
-d) Reprise de la part fribourgeoise de l’Hôpital intercantonal de
-la Broye
-1 Selon les modalités fixées à l’article 52 al. 1, le HFR reprend la propriété
-de la part fribourgeoise de l’Hôpital intercantonal de la Broye, à l’exception
-des terrains qui restent propriété de l’association des communes de la Broye
-pour l’exploitation de l’Hôpital.
-2 Les alinéas 2 et 3 de l’article 52 s’appliquent à la reprise des terrains
-nécessaires à l’exploitation des hôpitaux.
 Art. 54
 
 e) Conventions réglant la reprise des biens et l’usage en
@@ -653,16 +643,9 @@ droit de propriété sur les terrains nécessaires à l’exploitation des hôpi
 au profit du HFR.
 2 Dans ce cas, l’article 55 reste applicable, et les immeubles transférés
 doivent être francs de gage.
-
-13
-
-Hôpital fribourgeois – L
-
-822.0.1
-
 Art. 57
 h) Préavis et contestation
-1 Le Conseil d’Etat institue une commission paritaire consultative
+Le Conseil d’Etat institue une commission paritaire consultative
 composée de personnes représentant l’Etat et les associations de communes
 en vue de préaviser la teneur des conventions prévues à l’article 54 et les
 décisions à prendre selon l’alinéa 2 ci-dessous.
@@ -670,6 +653,14 @@ décisions à prendre selon l’alinéa 2 ci-dessous.
 l’article 52, les contestations portant sur la reprise des biens et les modalités
 d’octroi du droit de superficie sont vidées en dernier ressort par le Conseil
 d’Etat.
+1
+
+13
+
+Hôpital fribourgeois – L
+
+822.0.1
+
 Art. 58
 i) Exonération fiscale
 Les opérations de transfert de biens sont exonérées de tout impôt, taxe ou
@@ -698,20 +689,16 @@ réaffectation des fondations et des fonds liés aux activités hospitalières.
 professionnelle.
 
 Art. 62
+
 Trésorerie initiale
+
 1 Dans la mesure où les liquidités obtenues lors de la reprise des biens des
+
 hôpitaux ne suffisent pas, le HFR se dote des liquidités nécessaires au
 démarrage de ses activités. Au besoin, l’Etat met à sa disposition un fonds
 de roulement.
 2 Les frais financiers de ces liquidités sont pris en charge par l’Etat, dans la
 mesure où le Conseil d’Etat a reconnu leur nécessité.
-
-14
-
-Hôpital fribourgeois – L
-
-822.0.1
-
 CHAPITRE 9
 Dispositions finales
 Art. 63
@@ -724,18 +711,23 @@ augmentation des charges de fonctionnement, dont l’impact est exprimé par
 une augmentation du coefficient de l’impôt sur le revenu et la fortune des
 personnes physiques et du coefficient de l’impôt sur le bénéfice et le capital
 des personnes morales.
+
+14
+
+Hôpital fribourgeois – L
+
+822.0.1
+
 2 La mesure de l’augmentation du coefficient de l’impôt sera fixée par le
+
 Conseil d’Etat dans une ordonnance d’exécution de la présente loi, compte
 tenu des excédents de charges d’exploitation estimés des hôpitaux pour
 l’exercice 2006.
 3 Le décret fixant le coefficient annuel des impôts cantonaux directs tiendra
 compte de cette augmentation.
 Art. 64
-
 b) Pour les communes
-
 1 Pour les communes, les économies réalisées par la reprise par le canton de
-
 la totalité des excédents de charges d’exploitation des hôpitaux
 correspondent à une diminution des charges de fonctionnement, dont
 l’impact est exprimé par une diminution du coefficient de l’impôt sur le
@@ -755,13 +747,6 @@ les distorsions provenant d’une augmentation ou d’une diminution
 importante des ressources fiscales d’une commune, survenues depuis
 les dernières statistiques fiscales 2003 publiées, donnent lieu à une
 correction.
-
-15
-
-Hôpital fribourgeois – L
-
-822.0.1
-
 Art. 65
 
 Modifications
@@ -776,7 +761,14 @@ b) Santé
 La loi du 16 novembre 1999 sur la santé (RSF 821.0.1) est modifiée comme
 il suit :
 …
+
+15
+
+Hôpital fribourgeois – L
+
 Art. 67
+
+822.0.1
 
 Abrogations
 
