@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "705.500"
 title: "Legge sull’esercizio della professione di impresario costruttore e di operatore specialista nel settore principale della costruzione"
 lang: "it"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/117015/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/117019/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21305"
 format: "pdf"
 ---
@@ -276,16 +276,17 @@ nell’esercizio della loro funzione.
 Procedura
 1Il procedimento disciplinare è avviato d’ufficio su segnalazione. Esso è retto dalla
 Art. 17
-legge di procedura per le cause amministrative.
-2L’interessato ha diritto di essere sentito e di consultare gli atti.26
-3…27
+26
+legge sulla procedura amministrativa del 24 settembre 2013.
+2L’interessato ha diritto di essere sentito e di consultare gli atti.27
+3…28
 4Al denunciante è comunicato l’avvio del procedimento.
 Rimedi di diritto
-28
+29
 Art. 17a Contro le decisioni della Commissione di vigilanza è dato ricorso al Tribunale cantonale
 amministrativo.
 Obbligo del Municipio
-29
+30
 1Il Municipio è tenuto a vigilare sul rispetto della legge, in particolare a segnalare alla
 Art. 18
 Commissione di vigilanza eventuali violazioni.
@@ -293,10 +294,9 @@ Commissione di vigilanza eventuali violazioni.
 siano iscritti all’albo per tutti i lavori soggetti alla presente legge.
 3In caso di inadempienza grave il Municipio può essere sanzionato dall’autorità di vigilanza.
 Norme transitorie
-30
+31
 Art. 18a 1Il diritto all’iscrizione di cui all’art. 3a è pure conferito:
-a) alle imprese di costruzione che, pur non disponendo dei requisiti professionali, figurano già
-iscritte al 1° gennaio 2014;
+
 20
 
 Art. modificato dalla L 23.9.2013; in vigore dal 1.1.2014 - BU 2013, 487.
@@ -310,20 +310,24 @@ Cpv. modificato dalla L 23.9.2013; in vigore dal 1.1.2014 - BU 2013, 487.
 25
 Cpv. modificato dalla L 23.9.2013; in vigore dal 1.1.2014 - BU 2013, 487.
 26
-Cpv. modificato dalla L 23.9.2013; in vigore dal 1.1.2014 - BU 2013, 487.
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 481.
 27
-Cpv. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 34.
+Cpv. modificato dalla L 23.9.2013; in vigore dal 1.1.2014 - BU 2013, 487.
 28
-Art. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 34.
+Cpv. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 34.
 29
-Art. modificato dalla L 23.9.2013; in vigore dal 1.1.2014 - BU 2013, 487.
+Art. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 34.
 30
+Art. modificato dalla L 23.9.2013; in vigore dal 1.1.2014 - BU 2013, 487.
+31
 Art. introdotto dalla L 23.9.2013; in vigore dal 1.1.2014 - BU 2013, 487.
 21
 
-b)
+a)
 
-agli operatori specialisti attivi al 1° gennaio 2014 che dimostrano di ossequiare i requisiti di cui
+alle imprese di costruzione che, pur non disponendo dei requisiti professionali, figurano già
+iscritte al 1° gennaio 2014;
+b) agli operatori specialisti attivi al 1° gennaio 2014 che dimostrano di ossequiare i requisiti di cui
 all’art. 5 cpv. 3 e 5a e di esercitare la medesima attività da almeno tre anni.
 2Questi ultimi sono tenuti ad inoltrare la domanda di iscrizione prevista dall’art. 9 entro il 30 giugno
 2014.
@@ -333,10 +337,10 @@ Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge,
 Art. 19
 unitamente al suo allegato, è pubblicata nel Bollettino delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa la data di entrata in vigore.31
+2Il Consiglio di Stato ne fissa la data di entrata in vigore.32
 
 Pubblicata nel BU 1998, 123.
-32
+33
 
 ALLEGATO
 I settori professionali di cui all’art. 1 cpv. 3 sono:
@@ -349,8 +353,8 @@ l’esecuzione di murature in cotto e pietra,
 –
 l’esecuzione di cappe di sottofondo (betoncini).
 
-31
 32
+33
 
 Entrata in vigore: 1° maggio 1998 - BU 1998, 127.
 Allegato introdotto dalla L 23.9.2013; in vigore dal 1.1.2014 - BU 2013, 487.
