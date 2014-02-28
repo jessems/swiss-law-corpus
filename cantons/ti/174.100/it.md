@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "174.100"
 title: "Legge sull’Istituto di previdenza del Cantone Ticino"
 lang: "it"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/110322/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/110325/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20627"
 format: "pdf"
 ---
@@ -70,8 +70,6 @@ l’invalidità e il decesso.
 4L’Istituto di previdenza disciplina le particolarità relative all’inizio e alla fine dell’assicurazione.
 Capitolo secondo
 
-1
-
 Prestazioni dell’Istituto di previdenza
 Prestazioni
 Art. 6
@@ -136,8 +134,6 @@ amministrative e il fondo di garanzia LPP.
 2Il contributo ordinario totale è pari al 22.1%, dello stipendio assicurato, di cui l’11.6% a carico dei
 datori di lavoro e il 10.5% a carico degli assicurati.
 
-2
-
 3Il contributo straordinario è del 4% dello stipendio assicurato ed è a carico dei datori di lavoro.
 4Per gli assicurati con meno di 20 anni sono prelevati solo i premi per l’assicurazione contro i
 
@@ -198,8 +194,6 @@ Consiglio di Stato.
 dell’Istituto di previdenza per l’importo di fr. 454’500’000.00. Pari importo è registrato all’attivo del
 bilancio del Cantone, con termine di ammortamento entro il 31.12.2051.
 
-3
-
 4Il Cantone può procedere alla ricapitalizzazione dell’Istituto di previdenza anche mediante la
 
 cessione di beni immobili sulla base di una convenzione da stipulare tra l’Organo supremo e il
@@ -243,6 +237,9 @@ istanza unica.
 2Il Tribunale cantonale delle assicurazioni deve essere adito mediante petizione.
 3Contro le decisioni di diritto amministrativo dell’Istituto di previdenza è dato ricorso al Tribunale
 cantonale amministrativo entro 30 giorni dall’intimazione.
+4Sono applicabili la legge sulla procedura amministrativa del 24 settembre 2013 e la legge di
+1
+procedura per le cause davanti al Tribunale cantonale delle assicurazioni del 23 giugno 2008.
 Responsabilità
 Art. 21
 Le responsabilità degli organi direttivi dell’Istituto di previdenza sono definite dall’art. 52
@@ -254,16 +251,17 @@ Art. 22
 La legge sulla Cassa pensioni dei dipendenti dello Stato del 14 settembre 1976 è
 abrogata. Rimangono in vigore a tempo indeterminato le disposizioni transitorie di suddetta legge
 riportate nell’Allegato.
+
+1
+
+Cpv. introdotto dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 472.
+
 Ripresa dell’attività della Cassa pensioni
 dei dipendenti dello Stato
 1Con la sua costituzione l’Istituto di previdenza dei dipendenti dello Stato prosegue
 Art. 23
 l’attività della Cassa pensioni dei dipendenti dello Stato.
-
-4
-
 2L’Istituto di previdenza dei dipendenti dello Stato riprende attivi e passivi della Cassa pensioni dei
-
 dipendenti dello Stato.
 Norma transitoria In vigore dal
 1° gennaio 2013
@@ -354,43 +352,25 @@ massimo del 50%.
 I tassi di conversione per la capitalizzazione dell’importo garantito di pensione sono i seguenti:
 Età
 60
-61
-62
-63
-64
 
 Uomini
 Vecchiaia
 13.796
-13.448
-13.099
-12.748
-12.394
 
 Vedovile
 3.418
-3.474
-3.526
-3.572
-3.613
 
 Donne
 Vecchiaia
 15.008
-14.692
-14.375
-14.053
-13.731
 
 Vedovile
 0.142
-0.132
-0.122
-0.111
-0.101
 
-5
-
+61
+62
+63
+64
 65
 66
 67
@@ -398,6 +378,10 @@ Vedovile
 69
 70
 
+13.448
+13.099
+12.748
+12.394
 12.037
 11.677
 11.313
@@ -405,6 +389,10 @@ Vedovile
 10.581
 10.211
 
+3.474
+3.526
+3.572
+3.613
 3.648
 3.679
 3.704
@@ -412,6 +400,10 @@ Vedovile
 3.732
 3.736
 
+14.692
+14.375
+14.053
+13.731
 13.403
 13.072
 12.734
@@ -419,6 +411,10 @@ Vedovile
 12.037
 11.677
 
+0.132
+0.122
+0.111
+0.101
 0.091
 0.080
 0.071
@@ -498,14 +494,11 @@ pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi, ed entra
 2013.
 
 Allegato
+
 Disposizioni transitorie della legge sulla Cassa pensioni dei dipendenti dello Stato del 14
 settembre 1976.
 Disposizioni in vigore dal 1° gennaio 1976 e dal 1° novembre 1976
-
-6
-
 1Con l’entrata in vigore della nuova legge e per i membri assicurati alla Cassa i nuovi stipendi
-
 assicurati non possono essere inferiori a quelli validi in precedenza; in caso di aumenti di salario,
 lo stipendio assicurato resterà tuttavia invariato sino a quando esso supererà l’importo calcolato
 secondo la nuova legge.
@@ -564,13 +557,11 @@ b) per le pensioni maturate dopo il 1° gennaio 1973 con l’adeguamento dello s
 determinante per il calcolo della pensione in modo uguale a quello del personale in servizio;
 c) per le pensioni degli assicurati in base all’art. 4 cpv. 2 e all’art. 11 LCP, iniziate dopo il 1°
 gennaio 1984, con l’identico adeguamento a quello dei pensionati statali secondo la lettera b).
+
 Disposizioni in vigore dal 1° novembre 1976
 1Gli impiegati non iscritti alla Cassa o iscritti precedentemente all’assicurazione risparmio sono
 considerati obbligatoriamente membri attivi, con effetto a contare dall’entrata in vigore della legge,
 se sono soddisfatti i requisiti previsti dall’art. 4 della presente legge. Per questi nuovi assicurati
-
-7
-
 l’art. 5 concernente la riserva medica non ha effetto se il dipendente ha già superato l’età di 50
 anni.
 2Per gli impiegati sinora iscritti all’assicurazione risparmio che non possono essere iscritti alla
@@ -622,12 +613,11 @@ supplementi sostitutivi sono calcolati aumentando di 1/3 il periodo di assicuraz
 momento del pensionamento per anzianità; tale periodo non può superare i 40 anni.
 2Le pensioni di invalidità e decesso e i relativi supplementi sostitutivi sono calcolati aumentando di
 1/3 il periodo di assicurazione possibile a 65 anni; tale periodo non può superare i 40 anni.
+
 3In caso di pensionamento anticipato, per ogni mese di anticipo rispetto al compimento dei 60
+
 anni, il tasso di rendita della pensione di vecchiaia è diminuito di 0,125 punti (1,5% all’anno). La
 rendita risultante viene inoltre ridotta dello 0,4% per ogni mese di anticipo. Il supplemento
-
-8
-
 sostitutivo delle rendite AVS/AI è ridotto dello 0,20833% per ogni mese di anticipo (1/40 per ogni
 anno).
 4Per le prestazioni di libero passaggio degli attuali assicurati fanno stato le prestazioni assicurate
@@ -684,13 +674,11 @@ secondo le nuove disposizioni.
 3A chi ha già compiuto 58 anni al momento dell’entrata in vigore della legge non si applicano le
 nuove disposizioni concernenti il finanziamento del supplemento sostitutivo della rendita AVS/AI. Il
 finanziamento del supplemento sostitutivo rimane interamente a carico della Cassa.
+
 4Il nuovo articolo 15a concernente l’adeguamento delle pensioni al rincaro si applica anche ai
+
 beneficiari di rendita alla data d’entrata in vigore della legge.
-
-9
-
 5Il supplemento sostitutivo di chi è al beneficio di una rendita alla data d’entrata in vigore della
-
 legge ammonta all’85% della rendita massima AVS/AI. Il supplemento sostitutivo è ridotto
 applicando per analogia le disposizioni in materia di rendita di vecchiaia anticipata prevista dalla
 LAVS.
@@ -699,6 +687,4 @@ LAVS.
 assicurati acquisiti dopo l’entrata in vigore della legge e lo stipendio assicurato al 31.12.2004,
 moltiplicato per il numero di anni mancanti al limite di 10.
 
-Pubblicato nel BU 2012, 623.
-
-10
+Pubblicata nel BU 2012, 623.
