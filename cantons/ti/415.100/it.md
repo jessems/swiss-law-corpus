@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "415.100"
 title: "Legge sulle scuole professionali"
 lang: "it"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/123548/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/123551/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22229"
 format: "pdf"
 ---
@@ -84,8 +84,6 @@ Cpv. modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 -
 7
 Cpv. modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
 2
-
-1
 
 2Esso adotta per ciascuna scuola o gruppo di scuole un regolamento che precisa l’organizzazione,
 
@@ -171,8 +169,6 @@ Nota marginale modificata dalla L 17.3.2009; in vigore con l’anno scolastico 2
 Art. modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
 9
 
-2
-
 pubblica, l’ammissione per tutte le persone che soddisfano i requisiti di formazione preliminare, la
 qualità dei programmi e della formazione pratica e la qualificazione degli insegnanti.
 2Il Dipartimento disciplina nel regolamento le modalità di riconoscimento o di proposta di
@@ -254,8 +250,6 @@ Nota marginale modificata dalla L 17.3.2009; in vigore con l’anno scolastico 2
 25
 Art. modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
 18
-
-3
 
 2Il docente di classe coordina eventuali provvedimenti all’indirizzo delle persone in formazione con
 
@@ -349,8 +343,6 @@ Art. modificato dalla L 17.3.2009; in vigore dall’anno scolastico 2009/2010 - 
 modifica: BU 2002, 32.
 27
 
-4
-
 a)
 
 le scuole specializzate superiori di tecnica (SSST), con cicli di formazione e studi postdiploma
@@ -413,10 +405,9 @@ universitario federale per la formazione professionale.
 termine dell’abilitazione, può essere chiesto, ai docenti che hanno beneficiato di retribuzione
 durante la medesima, il rimborso delle spese secondo regolamento o accordi preventivi.
 Altre collaborazioni con l’IUFFP
+39
 
 44
-
-39
 
 Nota marginale modificata dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
 Art. modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241; precedenti
@@ -430,8 +421,6 @@ Art. modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 -
 44
 Nota marginale modificata dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
 40
-
-5
 
 45
 
@@ -455,23 +444,32 @@ Art. 24
 professionale.
 49
 
+Capitolo quintobis
+Rimedi di diritto
+
+Autorità di ricorso
+50
+Art. 24a Per i rimedi di diritto si applica l’articolo 38 della legge sull’orientamento scolastico e
+professionale e sulla formazione professionale continua del 4 febbraio 1998.
+51
+
 Capitolo sesto
 Disposizioni transitorie
-50
+52
 
 Disposizioni transitorie
-51
+53
 Art. 25
 I cicli di studio delle scuole professionali di base e specializzate superiori che hanno
 iniziato secondo il diritto previgente si concludono secondo lo stesso, segnatamente i cicli di studio:
 a) delle scuole specializzate superiori;
 b) della scuola superiore per le formazioni sanitarie.
-52
+54
 
 Capitolo settimo
 Disposizioni finali
 Entrata in vigore
-53
+55
 1Trascorso il termine per l’esercizio del diritto di referendum, la presente legge,
 Art. 26
 unitamente al suo allegato di modifica di altre leggi, è pubblicata nel Bollettino ufficiale delle leggi e
@@ -491,15 +489,17 @@ Nota marginale modificata dalla L 17.3.2009; in vigore con l’anno scolastico 2
 48
 Art. modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
 49
-Capitolo modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
+Capitolo introdotto dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 474.
 50
-Nota marginale modificata dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
+Art. introdotto dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 474.
 51
-Art. modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
-52
 Capitolo modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
+52
+Nota marginale modificata dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
 53
 Art. modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
+54
+Capitolo modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
+55
+Art. modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
 46
-
-6
