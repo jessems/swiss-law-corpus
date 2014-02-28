@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.025"
 title: "Verordnung über das Vernehmlassungs- und das Mitberichtsverfahren"
 lang: "fr"
-version: "2013-10-01"
-source: "https://www.lexfind.ch/tolv/128283/fr"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/128291/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22869"
 format: "pdf"
 ---
@@ -43,22 +43,24 @@ Art. 2
 Participation politique
 Les dispositions concernant la participation politique du Jura bernois et de la population francophone du
 district de Bienne sont applicables dans tous les cas.
-Art. 3
-Coordination des affaires législatives
+Art. 3 [Teneur du 19. 2. 2014]
+Suivi législatif
 1 Tous les projets d'actes législatifs qui sont envoyés aux Directions et à la Chancellerie d'Etat pour avis
 
-sont en même temps soumis au Bureau de coordination des affaires législatives de la Direction de la
-justice, des affaires communales et des affaires ecclésiastiques.
-2 Les projets d'ordonnance de Direction sont soumis pour avis au Bureau de coordination des affaires
+sont en même temps soumis au Service de législation, des affaires jurassiennes et du bilinguisme de la
+Chancellerie d'Etat.
+2 Les projets d'ordonnances de Direction sont soumis pour avis au Service de législation, des affaires
 
-législatives de la Direction de la justice, des affaires communales et des affaires ecclésiastiques même
-s'ils ne font l'objet d'aucune consultation auprès des Directions et de la Chancellerie d'Etat.
-3 Les questions particulières concernant l'entrée en vigueur et la publication officielle doivent être réglées
+jurassiennes et du bilinguisme dans les deux langues officielles même si les Directions et la Chancellerie
+d'Etat ne sont pas consultées.
+3 Les projets législatifs sont adressés au Service de législation, des affaires jurassiennes et du
 
-d'entente avec la Chancellerie d'Etat au plus tard lors de la procédure de corapport.
-4 Les projets d'actes législatifs sont soumis dans les deux langues officielles à l'Office des services
+bilinguisme dans les deux langues officielles. Si cela n'est pas possible, la traduction lui est remise au plus
+vite pour contrôle.
+4 Les questions particulières concernant l'entrée en vigueur et la publication officielle doivent être réglées
 
-linguistiques et juridiques pour contrôle de la traduction au plus tard lors de la procédure de corapport.
+avec le Service de législation, des affaires jurassiennes et du bilinguisme de la Chancellerie d'Etat au plus
+tard pendant la procédure de corapport.
 Art. 3a [Introduit le 22. 10. 2008]
 Coordination avec l’autorité de surveillance de la protection des données
 Les projets d’actes législatifs et d’autres mesures au sens de l’article 34, alinéa 1, lettre k de la loi du 19
@@ -67,8 +69,8 @@ personnelles et la protection des données sont soumis à l’autorité de surve
 données.
 2. Procédure de consultation en procédure préliminaire
 2.1 Procédure de consultation
-2.1.1 Généralités
 
+2.1.1 Généralités
 Art. 4 [Teneur du 17. 5. 2006]
 Principe
 1 La procédure de consultation requiert l’avis des autorités cantonales, des communes, des Eglises
@@ -152,8 +154,8 @@ Art. 8
 Langue
 Les documents soumis à la consultation sont rédigés en allemand et en français et en principe adressés à
 tous les destinataires dans les deux langues.
-Art. 9
 
+Art. 9
 Délai
 1 Le délai de consultation est en principe de trois mois. Il est notamment fonction de la nature et de
 
@@ -223,10 +225,10 @@ professionnels des médias accrédités. [Teneur du 17. 5. 2006]
 envergure.
 Art. 15
 Principe de la publicité
+
 1 Les documents soumis à la consultation, les avis émis, les procès-verbaux des consultations menées
 
 par voie de conférence et les rapports d’évaluation sont accessibles au public. [Teneur du 17. 5. 2006]
-
 2 Il incombe à la Chancellerie d’Etat de publier les documents soumis à la consultation dès l’adoption de
 
 l’arrêté du Conseil-exécutif sur l’ouverture de la procédure de consultation. [Teneur du 17. 5. 2006]
@@ -249,7 +251,8 @@ les Directions de l'administration cantonale et la Chancellerie d'Etat,
 
 b
 
-le Bureau de coordination des affaires législatives,
+le Service de législation, des affaires jurassiennes et du bilinguisme de la Chancellerie d'Etat,
+[Teneur du 19. 2. 2014]
 
 c
 
@@ -257,7 +260,7 @@ la Commission de l'égalité,
 
 d
 
-la Cour suprême,
+la Direction de la magistrature, [Teneur du 19. 2. 2014]
 
 e
 
@@ -265,40 +268,48 @@ le Tribunal administratif,
 
 f
 
-le Parquet général, [Teneur du 13. 3. 2013]
+... [Abrogée le 19. 2. 2014]
 
 g
 
-les Eglises nationales, [Anciennes lettres f à o]
+les Eglises nationales, [Anciennes lettres f à k]
 
 h
 
-la Communauté d'intérêt des communautés israélites du canton de Berne, [Anciennes lettres f à o]
+la Communauté d'intérêt des communautés israélites du canton de Berne, [Anciennes lettres f à k]
 
 i
 
-les associations des communes bernoises, [Anciennes lettres f à o]
+les associations des communes bernoises, [Anciennes lettres f à k]
 
 k
 
-les communes de plus de 10 000 habitants, [Anciennes lettres f à o]
+les communes de plus de 10 000 habitants, [Anciennes lettres f à k]
 
 l
 
-les conférences régionales, [Anciennes lettres f à o]
+les conférences régionales, [Anciennes lettres f à k]
 
-m l'Association des préfets bernois, [Anciennes lettres f à o]
+m le Conseil du Jura bernois, [Teneur du 19. 2. 2014]
 n
 
-les partis politiques représentés au Grand Conseil, [Anciennes lettres f à o]
+le Conseil des affaires francophones du district bilingue de Bienne, [Teneur du 19. 2. 2014]
 
 o
 
-les associations faîtières patronales et syndicales du canton de Berne et [Anciennes lettres f à o]
+l'Association des préfets bernois, [Anciennes lettres m à p]
 
 p
 
-les associations faîtières des organisations féminines bernoises. [Anciennes lettres f à o]
+les partis politiques représentés au Grand Conseil, [Anciennes lettres m à p]
+
+q
+
+les associations faîtières patronales et syndicales du canton de Berne et [Anciennes lettres m à p]
+
+r
+
+les associations faîtières des organisations féminines bernoises. [Anciennes lettres m à p]
 
 2 La Chancellerie d'Etat publie la liste des destinataires. [Teneur du 17. 5. 2006]
 3 Chaque Direction et la Chancellerie d'Etat peuvent compléter cette liste avec les noms des autres
@@ -316,11 +327,11 @@ selon les dispositions de la loi sur la procédure et la juridiction administrat
 à l'inscription sur ces listes.
 Art. 17a [Introduit le 17. 5. 2006]
 Autres participants et participantes
+
 Les organisations et les particuliers qui ne figurent pas sur la liste des destinataires au sens de l’article 16
 peuvent également déposer un avis par écrit.
 Art. 17b [Introduit le 17. 5. 2006]
 Traitement des avis
-
 1 Il est pris connaissance des avis exprimés, qui sont pondérés et évalués.
 2 Le dépôt d’un avis ne confère pas le droit de recevoir une réponse ni d’être consulté une seconde fois.
 
@@ -383,6 +394,7 @@ dans des cas particuliers avant que ne soit décidée l'ouverture d'une procédu
 3 La procédure de corapport a lieu juste avant que la Direction ou la Chancellerie d'Etat soumette le projet
 
 au Conseil-exécutif pour décision, indépendamment de toute consultation durant la procédure préliminaire.
+
 Art. 23 [Teneur du 13. 3. 2013]
 Forme
 1 La procédure de corapport se déroule par écrit, sur support papier ou électronique.
@@ -439,11 +451,11 @@ L'ordonnance du 22 février 1995 fixant les émoluments de l'administration cant
 Art. 28
 Abrogation d'un acte législatif
 L'ordonnance du 24 février 1993 sur la procédure de consultation (OPC) est abrogée.
+
 Art. 29
 Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er août 1996.
 Berne, 26 juin 1996
-
 Au nom du Conseil-exécutif,
 le président: Lauri
 le chancelier: Nuspliger
@@ -466,3 +478,6 @@ ROB 10–1; en vigueur dès le 1. 2. 2010
 13.3.2013 O
 ROB 13–19 (art. 16); O sur la classification, la publication et l'archivage des documents relatifs aux affaires
 du Conseil-exécutif (O sur la classification, OCACE); en vigueur dès le 1. 10. 2013
+19.2.2014 O
+ROB 14–28 (II.); O sur l'organisation et les tâches de la Chancellerie d'Etat (O d'organisation CHA, OO
+CHA); en vigueur dès le 1. 3. 2014

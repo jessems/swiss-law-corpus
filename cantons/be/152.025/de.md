@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.025"
 title: "Verordnung über das Vernehmlassungs- und das Mitberichtsverfahren"
 lang: "de"
-version: "2013-10-01"
-source: "https://www.lexfind.ch/tolv/128283/de"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/128291/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22869"
 format: "pdf"
 ---
@@ -43,22 +43,24 @@ Art. 2
 Politische Mitwirkung
 Die Bestimmungen über die politische Mitwirkung des Berner Jura und der französischsprachigen
 Bevölkerung des Amtsbezirks Biel finden in jedem Fall Anwendung.
-Art. 3
-Koordination der Rechtsetzung
+Art. 3 [Fassung vom 19. 2. 2014]
+Begleitende Rechtsetzung
 1 Alle Erlassentwürfe, die den Direktionen und der Staatskanzlei zur Stellungnahme unterbreitet werden,
 
-werden gleichzeitig der Koordinationsstelle für Gesetzgebung der Justiz-, Gemeinde- und Kirchendirektion
-zugestellt.
-2 Direktionsverordnungen werden der Koordinationsstelle für Gesetzgebung der Justiz-, Gemeinde- und
+werden gleichzeitig dem Dienst für begleitende Rechtsetzung, jurassische Angelegenheiten und
+Zweisprachigkeit der Staatskanzlei zugestellt.
+2 Direktionsverordnungen werden dem Dienst für begleitende Rechtsetzung, jurassische Angelegenheiten
 
-Kirchendirektion auch dann vorgelegt, wenn keine Konsultation der Direktionen und der Staatskanzlei
-stattfindet.
-3 Besondere Fragen der Inkraftsetzung und der amtlichen Veröffentlichung werden spätestens während
+und Zweisprachigkeit der Staatskanzlei in den beiden Amtssprachen auch dann vorgelegt, wenn keine
+Konsultation der Direktionen und der Staatskanzlei stattfindet.
+3 Die Erlassentwürfe werden dem Dienst für begleitende Rechtsetzung, jurassische Angelegenheiten und
 
-des Mitberichtsverfahrens mit der Staatskanzlei abgesprochen.
-4 Die Erlassentwürfe werden dem Amt für Sprachen- und Rechtsdienste spätestens während des
+Zweisprachigkeit in den beiden Amtssprachen zugestellt. Ist dies nicht möglich, wird die übersetzte
+Fassung so rasch als möglich zur Überprüfung der Übersetzung nachgereicht.
+4 Besondere Fragen der Inkraftsetzung und der amtlichen Veröffentlichung werden spätestens während
 
-Mitberichtsverfahrens in beiden Amtssprachen zur Überprüfung der Übersetzung unterbreitet.
+des Mitberichtsverfahrens mit dem Dienst für begleitende Rechtsetzung, jurassische Angelegenheiten und
+Zweisprachigkeit der Staatskanzlei abgesprochen.
 Art. 3a [Eingefügt am 22. 10. 2008]
 Koordination mit der Aufsichtsstelle für Datenschutz
 Erlassentwürfe und andere Massnahmen nach Artikel 34 Absatz 1 Buchstabe k des Datenschutzgesetzes
@@ -67,8 +69,8 @@ Datenschutz betreffen, werden der Aufsichtsstelle für Datenschutz vorgelegt.
 
 2. Konsultation während des Vorverfahrens
 2.1 Vernehmlassungsverfahren
-2.1.1 Grundsätzliches
 
+2.1.1 Grundsätzliches
 Art. 4 [Fassung vom 17. 5. 2006]
 Grundsatz
 1 Im Vernehmlassungsverfahren werden kantonale Behörden, Gemeinden, Landeskirchen, politische
@@ -152,8 +154,8 @@ und Organisationen.
 Art. 8
 Sprachen
 Die Unterlagen für die Vernehmlassung werden in deutscher und französischer Sprache bereitgestellt und
-grundsätzlich an alle Adressaten in beiden Sprachen versandt.
 
+grundsätzlich an alle Adressaten in beiden Sprachen versandt.
 Art. 9
 Frist
 1 Die Vernehmlassungsfrist beträgt grundsätzlich drei Monate. Sie bemisst sich insbesondere nach Art
@@ -224,8 +226,8 @@ Unterlagen elektronisch zur Verfügung. [Fassung vom 17. 5. 2006]
 2 Bei wichtigen Vorlagen findet in der Regel eine Medienkonferenz statt.
 
 Art. 15
-Öffentlichkeitsprinzip
 
+Öffentlichkeitsprinzip
 1 Die Vernehmlassungsunterlagen, die Stellungnahmen, die Protokolle konferenzieller Anhörungen sowie
 
 der Auswertungsbericht sind öffentlich zugänglich. [Fassung vom 17. 5. 2006]
@@ -244,14 +246,15 @@ Art. 16
 Adressatenliste
 1 Die Staatskanzlei führt eine Liste der Adressaten, die in jedem Vernehmlassungsverfahren anzuhören
 
-sind. In diese Liste werden aufgenommen
+sind. In diese Liste werden aufgenommen [Fassung vom 13. 3. 2013]
 a
 
 die Direktionen und die Staatskanzlei,
 
 b
 
-die Koordinationsstelle für Gesetzgebung,
+der Dienst für begleitende Rechtsetzung, jurassische Angelegenheiten und Zweisprachigkeit der
+Staatskanzlei, [Fassung vom 19. 2. 2014]
 
 c
 
@@ -259,7 +262,7 @@ die Fachkommission für Gleichstellungsfragen,
 
 d
 
-das Obergericht,
+die Justizleitung, [Fassung vom 19. 2. 2014]
 
 e
 
@@ -267,48 +270,56 @@ das Verwaltungsgericht,
 
 f
 
-die Generalstaatsanwaltschaft, [Fassung vom 13. 3. 2013]
+... [Aufgehoben am 19. 2. 2014]
 
 g
 
-die Landeskirchen, [Die Buchstaben g bis p entsprechen den bisherigen Buchstaben f bis o]
+die Landeskirchen, [Die Buchstaben g bis l entsprechen den bisherigen Buchstaben f bis k]
 
 h
 
-die Interessengemeinschaft der jüdischen Gemeinden des Kantons Bern, [Die Buchstaben g bis p
-entsprechen den bisherigen Buchstaben f bis o]
+die Interessengemeinschaft der jüdischen Gemeinden des Kantons Bern, [Die Buchstaben g bis l
+entsprechen den bisherigen Buchstaben f bis k]
 
 i
 
-die Interessenverbände bernischer Gemeinden, [Die Buchstaben g bis p entsprechen den
-bisherigen Buchstaben f bis o]
+die Interessenverbände bernischer Gemeinden, [Die Buchstaben g bis l entsprechen den bisherigen
+Buchstaben f bis k]
 
 k
 
-die Gemeinden mit über 10 000 Einwohnerinnen und Einwohnern, [Die Buchstaben g bis p
-entsprechen den bisherigen Buchstaben f bis o]
+die Gemeinden mit über 10 000 Einwohnerinnen und Einwohnern, [Die Buchstaben g bis l
+entsprechen den bisherigen Buchstaben f bis k]
 
 l
 
-die Regionalkonferenzen, [Die Buchstaben g bis p entsprechen den bisherigen Buchstaben f bis o]
+die Regionalkonferenzen, [Die Buchstaben g bis l entsprechen den bisherigen Buchstaben f bis k]
 
-m der Verein bernischer Regierungsstatthalter, [Die Buchstaben g bis p entsprechen den bisherigen
-Buchstaben f bis o]
-
+m der Bernjurassische Rat, [Fassung vom 19. 2. 2014]
 n
 
-die im Grossen Rat vertretenen politischen Parteien, [Die Buchstaben g bis p entsprechen den
-bisherigen Buchstaben f bis o]
+der Rat für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel (RFB),
+[Fassung vom 19. 2. 2014]
 
 o
 
-die Dachverbände der bernischen Arbeitgeber- und Arbeitnehmerorganisationen, [Die
-Buchstaben g bis p entsprechen den bisherigen Buchstaben f bis o]
+der Verein bernischer Regierungsstatthalter, [Die Buchstaben o bis r entsprechen den bisherigen
+Buchstaben m bis p]
 
 p
 
-die Dachverbände bernischer Frauenorganisationen. [Die Buchstaben g bis p entsprechen den
-bisherigen Buchstaben f bis o]
+die im Grossen Rat vertretenen politischen Parteien, [Die Buchstaben o bis r entsprechen den
+bisherigen Buchstaben m bis p]
+
+q
+
+die Dachverbände der bernischen Arbeitgeber- und Arbeitnehmerorganisationen, [Die
+Buchstaben o bis r entsprechen den bisherigen Buchstaben m bis p]
+
+r
+
+die Dachverbände bernischer Frauenorganisationen. [Die Buchstaben o bis r entsprechen den
+bisherigen Buchstaben m bis p]
 
 2 Die Staatskanzlei veröffentlicht die Adressatenliste. [Fassung vom 17. 5. 2006]
 3 Die Direktionen und die Staatskanzlei können diese Liste mit den in ihren Fachgebieten zusätzlich
@@ -319,13 +330,13 @@ Aufnahmegesuche
 1 Gesuche um Aufnahme in die Adressatenliste für sämtliche Vernehmlassungsverfahren (Art. 16 Abs. 1)
 
 sind an die Staatskanzlei zu richten. Über diese Gesuche verfügt die Staatskanzlei. Die Abweisung des
+
 Gesuches kann nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege [BSG 155.21]
 angefochten werden.
 2 Gesuche um Aufnahme in die ergänzenden Listen der Direktionen und der Staatskanzlei (Art. 16 Abs. 3)
 
 sind an die fachlich zuständige Direktion bzw. an die Staatskanzlei zu richten. Es besteht kein Anspruch
 auf Aufnahme in diese Listen.
-
 Art. 17a [Eingefügt am 17. 5. 2006]
 Übrige Teilnehmer
 Organisationen und Einzelpersonen, die nicht zum Adressatenkreis gemäss Artikel 16 gehören, können
@@ -442,12 +453,12 @@ sind nach den Bestimmungen der Verordnung vom 24. Juni 1992 über das Staatsarch
 [Aufgehoben durch V vom 4. 11. 2009 über die Archivierung, BSG 108.111] in Papierform zu archivieren.
 5. Schlussbestimmungen
 Art. 27
+
 Änderung eines Erlasses
 Die Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung [BSG 154.21]
 (Gebührenverordnung, GebV) wird wie folgt geändert:
 Art. 28
 Aufhebung eines Erlasses
-
 Die Verordnung vom 24. Februar 1993 über das Vernehmlassungsverfahren (VvV) wird aufgehoben.
 Art. 29
 Inkrafttreten
@@ -476,3 +487,5 @@ BAG 10–1, in Kraft am 1. 2. 2010
 13.3.2013 V
 über die Klassifizierung, die Veröffentlichung und die Archivierung von Dokumenten zu
 Regierungsratsgeschäften, BAG 13–19 (Art. 16), in Kraft am 1. 10. 2013
+19.2.2014 V
+über die Organisation und die Aufgaben der Staatskanzlei, BAG 14–28 (II.), in Kraft am 1. 3. 2014
