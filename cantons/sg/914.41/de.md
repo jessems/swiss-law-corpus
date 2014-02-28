@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "914.41"
 title: "Verordnung über das Alpbuch"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/914.41/versions/1465/show_as_json"
+version: "2014-03-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/914.41/versions/1510/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15882"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Alpbuch
 
-vom 22.03.1951 (Stand 30.10.2007)
+vom 22.03.1951 (Stand 01.03.2014)
 
 Landammann und Regierungsrat des Kantons St.Gallen,
 
@@ -65,7 +65,7 @@ verordnen:[^2]
 
 ###### Art. 6
 
-<sup>1</sup> Die Verträge über Kauf, Tausch, Schenkung oder Verpfändung von Anteilrechten, die Begründung eines Nutzniessungsrechtes an solchen und die Begründung eines Kauf- oder Rückkaufsrechtes bedürfen der öffentlichen Beurkundung durch den Grundbuchverwalter.[^7]
+<sup>1</sup> Rechtsgeschäfte über Kauf, Tausch, Schenkung oder Verpfändung von Anteilrechten, die Begründung eines Nutzniessungsrechtes an solchen und die Begründung eines Kauf- oder Rückkaufsrechtes bedürfen der öffentlichen Beurkundung durch den Grundbuchverwalter.\*
 
 ###### Art. 7
 
@@ -81,7 +81,7 @@ verordnen:[^2]
 
 <sup>1</sup> Die Korporation kann Anteilrechte an der eigenen Alp oder Weide erwerben und als Eigentum beibehalten. Sie kann zu Lasten des Grundstückes Baurechte zu eigenen Gunsten oder zu Gunsten Dritter errichten oder auf dem Grundstück bestehende selbständige Baurechte erwerben.
 
-<sup>2</sup> Zu Lasten des Grundstückes eingetragene selbständige und dauernde Baurechte können auf Verlangen der Berechtigten als Grundstücke in das Grundbuch aufgenommen werden.[^8]
+<sup>2</sup> Zu Lasten des Grundstückes eingetragene selbständige und dauernde Baurechte können auf Verlangen der Berechtigten als Grundstücke in das Grundbuch aufgenommen werden.[^7]
 
 ###### Art. 9
 
@@ -99,7 +99,7 @@ verordnen:[^2]
 
 ###### Art. 11\*
 
-<sup>1</sup> Auf die Anteilrechte wird die eidgenössische[^9] und die kantonale[^10] Gesetzgebung über das bäuerliche Bodenrecht angewendet.
+<sup>1</sup> Auf die Anteilrechte wird die eidgenössische[^8] und die kantonale[^9] Gesetzgebung über das bäuerliche Bodenrecht angewendet.
 
 ###### Art. 12
 
@@ -109,7 +109,7 @@ verordnen:[^2]
 
 <sup>3</sup> Spätestens drei Jahre nach dem Inkrafttreten dieser Verordnung ist für jede unter dieselbe fallende Alp ein provisorisches Alpbuch anzulegen. Dieses ist bis zur Einführung des definitiven Alpbuches nachzuführen.
 
-<sup>4</sup> Die eidgenössischen[^11] und kantonalen[^12] Vorschriften über die Einführung des Grundbuches finden sachgemässe Anwendung.
+<sup>4</sup> Die eidgenössischen[^10] und kantonalen[^11] Vorschriften über die Einführung des Grundbuches finden sachgemässe Anwendung.
 
 ###### Art. 13
 
@@ -119,11 +119,11 @@ verordnen:[^2]
 
 ###### Art. 14
 
-<sup>1</sup> Dem Regierungsrat steht jederzeit die Entscheidung zu, ob die an einem Alp- oder Weidegrundstück Beteiligten eine privatrechtliche Korporation im Sinne von Art. 44/45 EG zum ZGB[^13] bilden.[^14]
+<sup>1</sup> Dem Regierungsrat steht jederzeit die Entscheidung zu, ob die an einem Alp- oder Weidegrundstück Beteiligten eine privatrechtliche Korporation im Sinne von Art. 44/45 EG zum ZGB[^12] bilden.[^13]
 
 ###### Art. 15\*
 
-<sup>1</sup> Die gemäss Art. 4 Abs. 3 vom Alpbuch ausgeschlossenen Anteile können bei der Einführung des Alpbuches innert einer vom Grundbuchamt, im Beschwerdeverfahren[^15] vom Departement des Innern festzusetzenden Notfrist durch Veräusserung und Erwerb zu eintragsfähigen Anteilen zusammengelegt werden. Soweit dies unterbleibt, hat die Korporation die vom Alpbuch ausgeschlossenen Anteile zum Schätzungswert auszulösen.
+<sup>1</sup> Die gemäss Art. 4 Abs. 3 vom Alpbuch ausgeschlossenen Anteile können bei der Einführung des Alpbuches innert einer vom Grundbuchamt, im Beschwerdeverfahren[^14] vom Departement des Innern festzusetzenden Notfrist durch Veräusserung und Erwerb zu eintragsfähigen Anteilen zusammengelegt werden. Soweit dies unterbleibt, hat die Korporation die vom Alpbuch ausgeschlossenen Anteile zum Schätzungswert auszulösen.
 
 <sup>2</sup> Ebenso sind die nach bisherigem Rechte bestehenden beschränkten dinglichen Rechte, die nicht mehr begründet werden können, zu bereinigen und in gleicher Weise auszulösen.
 
@@ -131,7 +131,7 @@ verordnen:[^2]
 
 ###### Art. 16
 
-<sup>1</sup> Die Verwaltung der Alpkorporation ist verpflichtet, von jeder bei ihr angemeldeten Handänderung von Anteilrechten dem Grundbuchamt sofort Mitteilung zu machen. Das Grundbuchamt seinerseits hat der Alpkorporation jede im Grundbuch bzw. Alpbuch eingetragene Eigentumsübertragung mitzuteilen.[^16]
+<sup>1</sup> Die Verwaltung der Alpkorporation ist verpflichtet, von jeder bei ihr angemeldeten Handänderung von Anteilrechten dem Grundbuchamt sofort Mitteilung zu machen. Das Grundbuchamt seinerseits hat der Alpkorporation jede im Grundbuch bzw. Alpbuch eingetragene Eigentumsübertragung mitzuteilen.[^15]
 
 # (4.) IV. Schlussbestimmung
 
@@ -147,6 +147,7 @@ nGS GS 20, 14
 |---|---|---|---|---|
 | Erlass | Grunderlass | GS 20, 14 | 22.03.1951 | 09.04.1951 |
 | Art. 3 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
+| Art. 6, Abs. 1 | geändert | 2014-041 | 07.01.2014 | 01.03.2014 |
 | Art. 11 | geändert | 29–38 | 01.03.1994 | *keine Angabe* |
 | Art. 12, Abs. 1 | aufgehoben | 13–53 | 29.08.1978 | *keine Angabe* |
 | Art. 15 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
@@ -160,6 +161,7 @@ nGS GS 20, 14
 | 01.03.1994 | *keine Angabe* | Art. 11 | geändert | 29–38 |
 | 30.10.2007 | *keine Angabe* | Art. 3 | geändert | 42–101 |
 | 30.10.2007 | *keine Angabe* | Art. 15 | geändert | 42–101 |
+| 07.01.2014 | 01.03.2014 | Art. 6, Abs. 1 | geändert | 2014-041 |
 
 [^1]: sGS 911.1.
 [^2]: GS 20, 14; bGS 5, 188. Vom Bundesrat genehmigt am 9. April 1951; in Vollzug ab 9. April 1951.
@@ -167,13 +169,12 @@ nGS GS 20, 14
 [^4]: sGS 911.1.
 [^5]: Vgl. aber Art. 44 Abs. 2 EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1, wonach die Genehmigung durch das zuständige Departement genügt.
 [^6]: Art. 942 ff. des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210; eidgV betreffend das Grundbuch vom 22. Februar 1910, SR 211.432.1; Art. 66 ff. EV zum Schweizerischen Zivilgesetzbuch, sGS 911.11.
-[^7]: Art. 49 ff. EV zum Schweizerischen Zivilgesetzbuch, sGS 911.11.
-[^8]: Vgl. Art. 943 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210; Art. 7 und 9 der eidgV betreffend das Grundbuch vom 22. Februar 1910, SR 211.432.1.
-[^9]: BG über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR 211.412.11.
-[^10]: EG zum BG über das bäuerliche Bodenrecht; V zum EG zum BG über das bäuerliche Bodenrecht.
-[^11]: Art. 38 ff. des Schlusstitels vom Schweizerischen Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
-[^12]: Art. 183 ff. EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1; GBBV, sGS 914.31; RRB über Massnahmen zur Beschleunigung der Einführung des eidgenössischen Grundbuches, sGS 914.311.
-[^13]: sGS 911.1.
-[^14]: Vgl. Art. 44 Abs. 3 EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1.
-[^15]: Art. 28 GBBV, sGS 914.31.
-[^16]: Vgl. Art. 130 Ziff. 9 EV zum Schweizerischen Zivilgesetzbuchs, sGS 911.11.
+[^7]: Vgl. Art. 943 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210; Art. 7 und 9 der eidgV betreffend das Grundbuch vom 22. Februar 1910, SR 211.432.1.
+[^8]: BG über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR 211.412.11.
+[^9]: EG zum BG über das bäuerliche Bodenrecht; V zum EG zum BG über das bäuerliche Bodenrecht.
+[^10]: Art. 38 ff. des Schlusstitels vom Schweizerischen Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
+[^11]: Art. 183 ff. EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1; GBBV, sGS 914.31; RRB über Massnahmen zur Beschleunigung der Einführung des eidgenössischen Grundbuches, sGS 914.311.
+[^12]: sGS 911.1.
+[^13]: Vgl. Art. 44 Abs. 3 EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1.
+[^14]: Art. 28 GBBV, sGS 914.31.
+[^15]: Vgl. Art. 130 Ziff. 9 EV zum Schweizerischen Zivilgesetzbuchs, sGS 911.11.
