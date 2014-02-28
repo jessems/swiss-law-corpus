@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/251"
 title: "Verordnung des EJPD vom 19. März 2006 über Abgasmessmittel für Verbrennungsmotoren (VAMV)"
 short: "VAMV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/251/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-251-20130101-de-pdf-a.pdf"
+version: "2014-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/251/20140301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-251-20140301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EJPD
 941.242
 
 (VAMV)
-vom 19. März 2006 (Stand am 1. Januar 2013)
+vom 19. März 2006 (Stand am 1. März 2014)
 
 Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
 gestützt auf die Artikel 5 Absatz 2, 8 Absatz 2, 11 Absatz 2, 16 Absatz 2,
@@ -141,7 +141,7 @@ Eingefügt durch Ziff. I der V des EJPD vom 22. Aug. 2012, in Kraft seit 1. Jan.
 Eingefügt durch Ziff. I der V des EJPD vom 22. Aug. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 5371).
 
-Abgasmessmittel für Verbrennungsmotoren
+Abgasmessmittel für Verbrennungsmotoren. V des EJPD
 
 941.242
 
@@ -275,7 +275,7 @@ und
 Eingefügt durch Ziff. I der V des EJPD vom 22. Aug. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 5371).
 
-Abgasmessmittel für Verbrennungsmotoren
+Abgasmessmittel für Verbrennungsmotoren. V des EJPD
 
 b.
 
@@ -353,7 +353,7 @@ Diese Verordnung tritt am 30. Oktober 2006 in Kraft.
 
 6
 
-Abgasmessmittel für Verbrennungsmotoren
+Abgasmessmittel für Verbrennungsmotoren. V des EJPD
 
 941.242
 Anhang 1
@@ -466,7 +466,7 @@ Es gelten folgende Fehlergrenzen:
 
 941.242
 
-Abgasmessmittel für Verbrennungsmotoren
+Abgasmessmittel für Verbrennungsmotoren. V des EJPD
 
 Fehlergrenzen
 
@@ -638,7 +638,7 @@ Unklarheit in Bezug auf die anzuwendende Formel besteht.
 
 941.242
 
-Abgasmessmittel für Verbrennungsmotoren
+Abgasmessmittel für Verbrennungsmotoren. V des EJPD
 
 Anhang 2
 (Art. 7)
@@ -779,7 +779,7 @@ offizielle Beleg deutlich als ungültig bezeichnet sein.
 
 12
 
-Abgasmessmittel für Verbrennungsmotoren
+Abgasmessmittel für Verbrennungsmotoren. V des EJPD
 
 6
 
@@ -891,7 +891,7 @@ Bereinigt gemäss Ziff. I der V des EJPD vom 22. Aug. 2012 (AS 2012 5371) und ge
 Ziff. I 14 der V des EJPD vom 7. Dez. 2012 (Neue gesetzliche Grundlagen im Messwesen),
 in Kraft seit 1. Jan. 2013 (AS 2012 7183).
 
-Abgasmessmittel für Verbrennungsmotoren
+Abgasmessmittel für Verbrennungsmotoren. V des EJPD
 
 941.242
 
@@ -964,19 +964,21 @@ Der Messbereich für die Partikelanzahlkonzentration von Nanopartikeln liegt
 mindestens zwischen 5 × 104 cm–3 und 5 × 106 cm–3.
 
 28
+
 29
 
 16
 
-Eingefügt durch Ziff. II der V des EJPD vom 22. Aug. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 5371).
+Eingefügt durch Ziff. II der V des EJPD vom 22. Aug. 2012 (AS 2012 5371).
+Bereinigt gemäss Ziff. I der V des EJPD vom 30. Jan. 2014, in Kraft seit 1. März 2014
+(AS 2014 477).
 ISO 15900:2009, Determination of particle size distribution – Differential electrical
 mobility analysis for aerosol particles. Der Text der Norm kann bei der Schweizerischen
 Normen-Vereinigung (SNV), 8400 Winterthur, www.snv.ch bezogen oder beim Eidgenössischen Institut für Metrologie, 3003 Bern kostenlos eingesehen werden.
 
 941.242
 
-Abgasmessmittel für Verbrennungsmotoren
+Abgasmessmittel für Verbrennungsmotoren. V des EJPD
 
 1.2
 
@@ -999,7 +1001,7 @@ Folgende Nennbetriebsbedingungen müssen erfüllt werden:
 Klimatische, mechanische und elektromagnetische Umgebungsbedingungen:
 – Bereich für Umgebungstemperatur von –10 °C bis 40 °C;
 – Bereich für Umgebungsdruck von 860 hPa bis 1060 hPa;
-– mechanische Umgebungsklasse M3;
+– mechanische Umgebungsklasse M2;
 – elektromagnetische Umgebungsklasse E2.
 
 2.2
@@ -1098,9 +1100,9 @@ der Verwenderin eliminiert werden.
 
 5.2
 
-Bei der offiziellen Messung nach Ziffer 7 muss die Sprungantwort des
-Messwerts von 10 Prozent auf 90 Prozent bei einer rechteckförmigen, aufsteigenden oder absteigenden Änderung der Eingangskonzentration 4.5 s bis
-5.5 s (Ansprechzeit) dauern.
+Bei der offiziellen Messung nach Ziffer 7 darf die Sprungantwort des
+Messwerts von 10 Prozent auf 90 Prozent bei einer rechteckförmigen, aufsteigenden oder absteigenden Änderung der Eingangskonzentration maximal
+5 s (Ansprechzeit) dauern.
 
 5.3
 
@@ -1130,14 +1132,14 @@ Angaben über die Instandhaltungspflicht des Halters, die Instandhaltungsarbeite
 
 Mindestens folgende Arbeiten gehören zu den Instandhaltungsarbeiten:
 – Reinigung der mit Partikeln in Berührung kommenden Komponenten;
-– Kontrolle der eingebauten Sensoren, namentlich für Feuchtigkeit,
-Temperatur und Druck;
+– Kontrolle der eingebauten Sensoren, namentlich für Temperatur und
+Druck;
 – bei Bedarf eine Justierung der zur Messung der Partikelanzahl relevanten
 Sensoren.
 
 18
 
-Abgasmessmittel für Verbrennungsmotoren
+Abgasmessmittel für Verbrennungsmotoren. V des EJPD
 
 941.242
 
@@ -1172,8 +1174,8 @@ Die offizielle Messung muss:
 – von der Verwenderin ein- und ausgeschaltet werden;
 – ohne Unterbruch durchgeführt werden;
 – maximal 5 Minuten dauern;
-– aus den Messwerten den Spitzenwert bestimmen;
-– mindestens folgende Werte anzeigen: aktueller Messwert, Spitzenwert
+– aus den Messwerten den Mittelwert bestimmen;
+– mindestens folgende Werte anzeigen: aktueller Messwert, Mittelwert
 sowie Messdauer nach Einschalten der offiziellen Messung in Sekunden.
 
 7.3
@@ -1182,7 +1184,7 @@ Am Ende der offiziellen Messung muss das Messmittel folgende Angaben
 dauerhaft aufzeichnen:
 – Bezeichnung «offizielle Messung»;
 – Datum und Zeit der Messung;
-– Spitzenwert der Anzahlkonzentration;
+– Mittelwert der Anzahlkonzentration;
 – Dauer der Messung.
 
 19
@@ -1204,8 +1206,6 @@ Messmittel für Nanopartikel müssen versehen sein mit:
 a. folgendem Konformitätskennzeichen und folgender Kennnummer:
 1. Konformitätskennzeichen, dargestellt durch folgendes Symbol, mit
 einer Mindesthöhe von 5 mm:
-
-CH
 2.
 
 b.
