@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "215.400"
 title: "Legge cantonale di applicazione alla Legge federale sull’acquisto di fondi da parte di persone all’estero"
 lang: "it"
-version: "2012-08-10"
-source: "https://www.lexfind.ch/tolv/103850/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/103853/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19975"
 format: "pdf"
 ---
@@ -86,8 +86,6 @@ Cpv. modificato dalla L 23.4.1990; in vigore dal 7.2.1992 - BU 1992, 59.
 Cpv. introdotto dalla L 23.4.1990; in vigore dal 7.2.1992 - BU 1992, 59.
 2
 
-1
-
 IV. Ripartizione del contingente
 (art. 11 cpv. 4 LAFE)
 1La ripartizione regionale del contingente è decisa dal Consiglio di Stato, sentiti i
@@ -143,10 +141,11 @@ Per l’autorità cantonale di ricorso è necessaria la presenza di almeno 3 mem
 le decisioni della commissione siano validi, è necessario il voto della maggioranza assoluta dei
 presenti.
 5. Sostituzioni
-1In caso di assenza o di impedimento legale a norma dell’art. 32 cpv. 1 della Legge
+12
+1In caso di assenza o di impedimento legale secondo l’articolo 50 della legge sulla
 Art. 11
-cantonale di procedura per le cause amministrative (LPAmm), i supplenti sostituiscono i membri
-delle autorità. Il vice presidente sostituisce il presidente. L’istanza di ricusa di un membro della
+procedura amministrativa del 24 settembre 2013 (LPAmm), i supplenti sostituiscono i membri delle
+autorità. Il vice presidente sostituisce il presidente. L’istanza di ricusa di un membro della
 commissione di prima istanza o dell’autorità legittimata a ricorrere deve essere presentata
 unitamente alla domanda di approvazione. La ricusa di un membro dell’autorità cantonale di ricorso
 deve essere fatta unitamente al gravame. Se quest’ultimo è presentato dall’autorità legittimata a
@@ -155,8 +154,8 @@ giudicante entro 5 giorni a partire dalla data in cui le è stato notificato il 
 2La domanda di ricusa dei membri dell’autorità di prima istanza è decisa dal presidente della
 commissione cantonale di ricorso. Quella dei membri delle altre autorità dal presidente del
 Tribunale di appello.
-3All’astensione si applica l’art. 32 cpv. 1 e 6 LPAmm. Le autorità che decidono sull’astensione sono
-quelle di cui al capoverso precedente.
+3All’astensione si applicano gli articoli 50 e 51 LPAmm. Le autorità che decidono sull’astensione
+sono quelle di cui al capoverso precedente.
 6. Vigilanza
 8
 
@@ -166,14 +165,14 @@ Art. abrogati dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 512.
 Art. abrogati dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 512.
 11
 Cpv. introdotto dalla L 27.9.2005; in vigore dal 1.7.2006 - BU 2005, 393.
+12
+Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 473.
 9
-
-2
 
 1Per la vigilanza sulle autorità previste dalla presente legge e per le misure disciplinari
 Art. 12
 nei confronti dei membri delle medesime, si applica la legge del 10 maggio 2006
-12
+13
 sull’organizzazione giudiziaria se si tratta di magistrati dell’ordine giudiziario.
 2Negli altri casi è riservata la competenza del Consiglio di Stato in applicazione delle norme della
 legge sull’ordinamento degli impiegati dello Stato e dei docenti.
@@ -237,18 +236,16 @@ Art. 22
 Tutte le autorità cantonali tengono un registro nel quale iscrivono in ordine cronologico,
 le istanze di approvazione, il nome delle parti, la natura del contratto, il valore (prezzo e valore di
 
-12
+13
 
 Cpv. modificato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 366.
-
-3
 
 stima) dei terreni, la loro ubicazione ed estensione, come pure il corso e l’esito del procedimento.
 Ogni atto processuale deve essere indicato con la data.
 VIII. …
 Art. 23
 
-13
+14
 
 …
 
@@ -259,16 +256,17 @@ sull’osservanza degli oneri imposti con autorizzazioni concernenti fondi siti 
 Di ogni infrazione o fondato indizio di irregolarità essi informano l’autorità di prima istanza e le
 autorità legittimate a ricorrere (art. 27 cpv. 1 LAFE e 11 cpv. 5 OAFE).
 X. Perseguimento penale
-14
+15
 Art. 25
 I reati previsti dagli art. 28, 29, 30 e 31 LAFE sono perseguiti, se trattasi:
-15
+16
 a) di contravvenzioni, giusta la legge del 20 aprile 2010 di procedura per le contravvenzioni;
 b) di delitti, giusta la procedura ordinaria.
 XI. Tasse
+17
 Art. 26
 Sono a carico del richiedente le spese e le tasse di giustizia. Queste ultime sono
-stabilite conformemente all’art. 28 LPAmm.
+stabilite conformemente all’articolo 47 LPAmm.
 XII. Diritto suppletorio
 Art. 27
 In quanto il diritto federale non preveda diversamente, sono applicabili, per analogia,
@@ -279,7 +277,7 @@ Art. 28
 federale 16 dicembre 1983 sull’acquisto di fondi da parte di persone all’estero (LAFE) del 15
 gennaio 1985 e il decreto esecutivo di proroga del 9 dicembre 1987.
 2Trascorsi i termini per l’esercizio del diritto di referendum e ottenuta l’approvazione del Consiglio
-16
+18
 federale, giusta l’art. 36 cpv. 3 LAFE, la presente legge entra in vigore con la pubblicazione nel
 Bollettino ufficiale delle leggi e degli atti esecutivi.
 IL CONSIGLIO DI STATO, visto l’art. 28 cpv. 2 della legge che precede;
@@ -291,14 +289,14 @@ sospesa.
 
 Pubblicata nel BU 1988, 177.
 
-13
+14
 
 Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 512.
 Art. modificato dal DL 20.9.2004; in vigore dal 12.11.2004 - BU 2004, 388.
-15
-Lett. modificata dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 260.
 16
+Lett. modificata dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 260.
+17
+Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 473.
+18
 Entrata in vigore: 21 giugno 1988 - BU 1988, 177.
-14
-
-4
+15
