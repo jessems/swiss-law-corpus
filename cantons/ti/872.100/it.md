@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "872.100"
 title: "Legge sull’assistenza e cura a domicilio"
 lang: "it"
-version: "2013-03-22"
-source: "https://www.lexfind.ch/tolv/122320/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/122323/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22065"
 format: "pdf"
 ---
 
-6.4.5.5
+872.100
+
 Legge
 sull’assistenza e cura a domicilio
 (LACD)
@@ -70,9 +71,9 @@ rimozione di barriere architettoniche.
 1Sono considerati servizi di assistenza e cura a domicilio (SACD) le organizzazioni e gli
 Art. 6
 operatori che offrono prestazioni di assistenza e cura a domicilio.
-
 1
 
+872.100
 2Sono considerati servizi d’appoggio gli enti che offrono prevalentemente prestazioni di supporto.
 3È considerato volontario ai sensi della presente legge la persona che di propria volontà partecipa,
 
@@ -90,12 +91,10 @@ Competenze
 Sezione I
 Cantone
 A. Gran Consiglio
-Art. 8
-Il Gran Consiglio:
-a) discute, ogni 4 anni, i principi della pianificazione degli interventi di assistenza e cura a
-domicilio e li approva oppure li rinvia totalmente o parzialmente al Consiglio di Stato; la
-presentazione per il voto di emendamenti è esclusa;
-b) concede i contributi per le spese d’investimento per importi superiori a fr. 500’000.–.
+Art. 81
+Il Gran Consiglio discute, ogni 4 anni, i principi della pianificazione degli interventi di
+assistenza e cura a domicilio e li approva oppure li rinvia totalmente o parzialmente al Consiglio di
+Stato; la presentazione per il voto di emendamenti è esclusa.
 B. Consiglio di Stato
 1Il Consiglio di Stato, tenuto conto delle specifiche realtà locali:
 Art. 9
@@ -110,8 +109,7 @@ d) riconosce gli enti e le prestazioni ai sensi della presente legge e stipula o
 convenzioni;
 e) decide, in caso di divergenze tra i Comuni, la forma istituzionale del SACD d’interesse
 pubblico;
-f) concede i contributi per le spese d’investimento inferiori a fr. 500’000.-, per le spese
-d’esercizio e quelle di cui all’art. 43 della presente legge;
+f) concede contributi per le spese d’esercizio e quelle di cui all’art. 43 della presente legge;2
 g) concede gli aiuti diretti previsti dagli art. 5 e 44 della presente legge;
 h) può promuovere, finanziare e partecipare alla gestione di servizi e programmi di assistenza e
 cura a domicilio sperimentali;
@@ -134,14 +132,19 @@ Sezione II
 Comuni
 A. Comuni
 Art. 10
-
-I Comuni:
+1
+2
 
 2
 
+I Comuni:
+
+Art. modificato dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 14.
+Lett. modificata dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 14.
+
+872.100
 a)
 b)
-
 c)
 d)
 e)
@@ -155,12 +158,10 @@ possono definire eventuali progetti specifici o supplementari per il proprio com
 finanziamento avviene in modo distinto;
 partecipano alla copertura del fabbisogno finanziario dei SACD e dei servizi d’appoggio nei
 limiti previsti dalla presente legge.
-1
-partecipano alla copertura dei costi degli aiuti diretti nei limiti previsti dalla presente legge.
+partecipano alla copertura dei costi degli aiuti diretti nei limiti previsti dalla presente legge.3
 
 B. Commissione consultiva dei Comuni
-2
-Art. 10a Al fine di garantire il coinvolgimento dei rappresentanti dei Comuni nell’applicazione
+Art. 10a4 Al fine di garantire il coinvolgimento dei rappresentanti dei Comuni nell’applicazione
 della presente legge il Consiglio di Stato nomina una Commissione consultiva dei Comuni e ne
 definisce composizione, compiti e organizzazione.
 TITOLO II
@@ -208,13 +209,14 @@ dell’associazione ai sensi degli art. 60 e seguenti del Codice civile svizzero
 della convenzione tra un Comune che gestisce direttamente un SACD e altri Comuni;
 –
 del consorzio di Comuni.
-1
-2
+3
+4
 
 Lett. introdotta dalla L 20.12.2012; in vigore dal 15.2.2013 - BU 2013, 96.
 Art. introdotto dalla L 28.1.2013; in vigore dal 22.3.2013 - BU 2013, 136.
-
 3
+
+872.100
 
 D. Requisiti per le associazioni
 1L’associazione
@@ -280,9 +282,9 @@ operatore/trice appartenente ad ognuna delle seguenti categorie professionali:
 infermiere/a;
 –
 operatore sociosanitario o aiuto familiare;
-
 4
 
+872.100
 –
 ausiliario/a dell’assistenza a domicilio.
 2Ogni unità operativa è diretta da un/a capo-équipe che vigila affinché gli interventi dei vari
@@ -343,9 +345,9 @@ Art. 28
 assistenza e cura a domicilio elencate all’art. 3 cpv. 2 della presente legge.
 2Gli altri percepiscono contributi unicamente per le prestazioni di cure definite all’art. 3 cpv. 2 lett.
 a della presente legge.
-
 5
 
+872.100
 3I servizi d’appoggio riconosciuti percepiscono contributi per tutte le prestazioni di supporto di cui
 
 all’art. 4 della presente legge.
@@ -406,9 +408,9 @@ fino ad un massimo del 70% delle spese riconosciute e documentabili.
 Capitolo terzo
 Spese d’esercizio e di acquisto di attrezzature
 Sezione I
-
 6
 
+872.100
 SACD
 A. Principio
 1Il finanziamento del fabbisogno dei SACD è assicurato da tutte le entrate d’esercizio e
@@ -469,6 +471,7 @@ B. Determinazione e ripartizione
 
 7
 
+872.100
 1Alla determinazione del contributo fisso e alla ripartizione dello stesso tra Cantone e
 Art. 42
 Comuni si applicano per analogia gli art. 38 e 39 della presente legge.
@@ -509,40 +512,40 @@ architettoniche ammonta al massimo al 75% delle spese riconosciute e documentabi
 nonché la restituzione dell’aiuto diretto; definisce inoltre i criteri per la valutazione del grado di
 dipendenza.
 5I Comuni si assumono complessivamente i quattro quinti degli aiuti diretti, ripartiti nella misura
-3
-corrispondente alla popolazione residente permanente comunale.
-6Il quinto rimanente viene assunto dal Cantone. 4
+corrispondente alla popolazione residente permanente comunale.5
+6Il quinto rimanente viene assunto dal Cantone.6
 TITOLO IV
 Rimedi di diritto
 A. In ambito di riconoscimento
-Art. 45
-Contro le decisioni concernenti il riconoscimento dei servizi ambulatoriali e dei servizi
+Art. 457 Contro le decisioni concernenti il riconoscimento dei servizi ambulatoriali e dei servizi
 d’appoggio è data facoltà di ricorso al Tribunale cantonale amministrativo secondo quanto previsto
-dalla Legge di procedura per le cause amministrative del 19 aprile 1966.
+dalla legge sulla procedura amministrativa del 24 settembre 2013.
 B. In ambito di finanziamento
 1Contro le decisioni concernenti il finanziamento è data facoltà di reclamo all’autorità
 Art. 46
 che ha emesso la decisione nel termine di 30 giorni; il reclamo deve essere presentato per iscritto
 e motivato. La procedura di reclamo è gratuita.
-2Contro le decisioni su reclamo è dato ricorso al Consiglio di Stato nel termine di 15 giorni, le cui
-decisioni sono impugnabili davanti al Tribunale cantonale amministrativo nel termine di 15 giorni,
-secondo quanto previsto dalla Legge di procedura per le cause amministrative del 19 aprile 1966.
-3
-4
 
 Cpv. introdotto dalla L 20.12.2012; in vigore dal 15.2.2013 - BU 2013, 96.
 Cpv. introdotto dalla L 20.12.2012; in vigore dal 15.2.2013 - BU 2013, 96.
+7 Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 476 e 481.
+5
+6
 
 8
 
+872.100
+2Contro
+
+le decisioni su reclamo è dato ricorso al Consiglio di Stato, le cui decisioni sono
+impugnabili davanti al Tribunale cantonale amministrativo; è applicabile la legge sulla procedura
+amministrativa del 24 settembre 2013.8
 C. In ambito di prestazioni
-1Contro le decisioni concernenti l’erogazione delle prestazioni di assistenza e cura a
-Art. 47
-domicilio finanziate ai sensi della presente legge è dato ricorso al Dipartimento nel termine di 15
-giorni.
-2Contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato nel termine di 15 giorni, le
-cui decisioni sono impugnabili davanti al Tribunale cantonale amministrativo nel termine di 15
-giorni, secondo quanto previsto dalla Legge di procedura per le cause amministrative.
+Art. 479 1Contro le decisioni concernenti l’erogazione delle prestazioni di assistenza e cura a
+domicilio finanziate ai sensi della presente legge è dato ricorso al Dipartimento.
+2Contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato, le cui decisioni sono
+impugnabili davanti al Tribunale cantonale amministrativo; è applicabile la legge sulla procedura
+amministrativa del 24 settembre 2013.
 TITOLO V
 Disposizioni transitorie e finali
 A. Norma transitoria
@@ -558,12 +561,13 @@ C. Entrata in vigore
 1Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata
 Art. 50
 nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne stabilisce l’entrata in vigore. 5
-
+2Il Consiglio di Stato ne stabilisce l’entrata in vigore.10
 Pubblicata nel BU 2011, 60.
 
-5
-
-Entrata in vigore: 1° gennaio 2011 - BU 2011, 55.
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 476.
+Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 476 e 481.
+10 Entrata in vigore: 1° gennaio 2011 - BU 2011, 55.
+8
+9
 
 9
