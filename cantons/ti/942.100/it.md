@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "942.100"
 title: "Legge sugli esercizi alberghieri e sulla ristorazione"
 lang: "it"
-version: "2012-08-10"
-source: "https://www.lexfind.ch/tolv/122567/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/122571/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22103"
 format: "pdf"
 ---
@@ -72,8 +72,6 @@ d) esercizi provvisori.
 2Di regola allo stesso gerente è rilasciata una sola autorizzazione, la quale può essere munita di
 oneri e condizioni.
 
-1
-
 3Il Consiglio di Stato fissa le condizioni per le quali possono essere rilasciate eccezionalmente alla
 
 stessa persona più autorizzazioni di gerenza, nei casi in cui gli esercizi sono situati nello stesso
@@ -133,8 +131,6 @@ Diploma
 Art. 12
 2Sono esentati dall’esame per l’ottenimento del diploma coloro che hanno ottenuto il diploma di
 una scuola alberghiera riconosciuta dalla Confederazione.
-
-2
 
 Condizioni
 1Il diploma si ottiene dopo aver svolto un periodo di pratica e superato l’esame finale.
@@ -196,8 +192,6 @@ vece una persona in grado di assumersi le necessarie responsabilità.
 2Il gerente, assente per cause di forza maggiore deve chiedere al Dipartimento la sua sostituzione
 con una persona con adeguata pratica professionale per il periodo massimo di un anno.
 Limitazione della vendita di bevande alcoliche
-
-3
 
 1Il gerente non deve servire bevande alcoliche:
 Art. 23
@@ -261,8 +255,6 @@ Art. 32
 a) ai municipi;
 b) alle associazioni di categoria.
 2Esso ne stabilisce le condizioni, la procedura e l’eventuale indennità nel regolamento.
-
-4
 
 Insegne per gli esercizi
 1Qualsiasi esercizio deve disporre all’esterno di un’insegna con il proprio nome e il tipo
@@ -328,8 +320,6 @@ Multe
 Art. 44
 un minimo di fr. 50.– ad un massimo di fr. 40’000.–.
 
-5
-
 2L’importo minimo per le contravvenzioni relative alla vendita di bevande alcoliche ai sensi dell’art.
 
 24 e al divieto di fumo ai sensi dell’art. 35 è fissato a fr. 200.–.
@@ -376,32 +366,32 @@ le sentenze ed i decreti di accusa aventi tratto a comportamenti illeciti.
 CAPITOLO XIV
 Procedura di ricorso
 In generale
-1Contro le decisioni dei municipi e del Dipartimento è dato ricorso al Consiglio di Stato
+2
+1Contro le decisioni dei municipi e del Dipartimento è dato ricorso al Consiglio di Stato.
 Art. 50
-entro 15 giorni dall’intimazione della decisione. È riservato l’art. 51.
-2Le decisioni del Consiglio di Stato sono impugnabili nel termine di 15 giorni al Tribunale
-cantonale amministrativo.
+È riservato l’art. 52.
+2Le decisioni del Consiglio di Stato sono impugnabili davanti al Tribunale cantonale
+amministrativo.
 Art. 51
 
-2
+3
 
 …
 
 CAPITOLO XV
 Norme finali, transitorie e abrogative
-Competenze comunali
+
 1
-2
 
 Art. modificato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 368.
+Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 480.
+3
 Art. abrogato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 368.
+2
 
-6
-
+Competenze comunali
 Art. 52
-
 Il municipio disciplina mediante ordinanza le materie delegategli dalla presente legge.
-
 Norme transitorie
 a) patente
 1La validità delle patenti rilasciate conformemente all’art. 5 della Legge sugli esercizi
@@ -441,12 +431,10 @@ Entrata in vigore
 1Decorsi i termini per l’esercizio del diritto di referendum la legge è pubblicata sul
 Art. 59
 Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato fissa la data dell’entrata in vigore. 3
+2Il Consiglio di Stato fissa la data dell’entrata in vigore. 4
 
 Pubblicata nel BU 2011, 135.
 
-3
+4
 
 Entrata in vigore: 1° aprile 2011 - BU 2011, 135.
-
-7
