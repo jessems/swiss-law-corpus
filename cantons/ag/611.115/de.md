@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "611.115"
 title: "Verordnung über die Verwendung der Mittel des Swisslos-Fonds"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/1175/de"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/1177/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/400"
 format: "pdf"
 ---
@@ -13,13 +13,13 @@ format: "pdf"
 
 Verordnung
 über die Verwendung der Mittel des Swisslos-Fonds *
-(Swisslos-Fonds-Verordnung)
-Vom 13. September 1999 (Stand 1. August 2013)
+(Swisslos-Fonds-Verordnung, SLFV)
+Vom 13. September 1999 (Stand 1. März 2014)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 33 des Dekrets über die wirkungsorientierte Steuerung von Aufgaben
 und Finanzen (DAF) vom 5. Juni 2012 1), *
-erlässt nachfolgende Verordnung:
+beschliesst:
 
 1. Beiträge
 § 1
@@ -29,16 +29,19 @@ Die Mittel aus dem Swisslos-Fonds sind wirtschaftlich einzusetzen. *
 2
 Es besteht kein Rechtsanspruch auf die Ausrichtung von Beiträgen aus dem Swisslos-Fonds. *
 § 2
-Verwendungszweck der Mittel aus dem Lotteriefonds 2) *
+Verwendungszweck der Mittel aus dem Swisslos-Fonds *
 1
-Die Verwendung von Mitteln aus dem Swisslos-Fonds zur Erfüllung öffentlichrechtlicher gesetzlicher Verpflichtungen ist ausgeschlossen. *
+Die Verwendung von Mitteln aus dem Swisslos-Fonds zur Finanzierung von Tätigkeiten im Kernbereich der öffentlichen Aufgaben ist ausgeschlossen. *
+2
+Beiträge können ausgerichtet werden zur Realisierung von Vorhaben, die gemeinnützigen oder wohltätigen Zwecken dienen. Insbesondere können Mittel aus
+dem Swisslos-Fonds verwendet werden *
+a) * für die Durchführung von Produktionen und kulturellen Anlässen;
+b) * für kulturelle Einrichtungen und Publikationen;
+c) * für die Denkmalpflege, die Archäologie und den Ortsbildschutz;
 
 1)
-2)
 
 SAR 612.310
-Vgl. auch Art. 5 des Bundesgesetzes betreffend die Lotterien und die gewerbs¬mässigen
-Wetten vom 8. Juni 1923 (SR 935.51).
 
 * Änderungstabellen am Schluss des Erlasses
 AGS 1999 S. 255
@@ -46,42 +49,32 @@ AGS 1999 S. 255
 1
 
 611.115
-2
-
-Beiträge können ausgerichtet werden zur Realisierung von Projekten, die gemeinnützigen oder wohltätigen Zwecken dienen. Insbesondere können Mittel aus
-dem Swisslos-Fonds verwendet werden für *
-a)
-die Durchführung von Produktionen und kulturellen Anlässen;
-b)
-kulturelle Einrichtungen und Publikationen;
-c)
-die Denkmalpflege, Archäologie und den Ortsbildschutz;
-d)
-den Natur- und Umweltschutz;
-e)
-die Katastrophenhilfe, die humanitäre Hilfe und Projekte der Entwicklungszusammenarbeit;
-f)
-wissenschaftliche und soziale Projekte von allgemeinem Interesse.
-
+d) * für den Natur- und Umweltschutz;
+e) * für die Katastrophenhilfe, die humanitäre Hilfe und für Vorhaben der Entwicklungszusammenarbeit;
+f) * für wissenschaftliche und für soziale Vorhaben von allgemeinem Interesse.
 § 3
 Grundsätze für die Ausrichtung von Beiträgen
+1
 Beiträge aus dem Swisslos-Fonds werden in der Regel nur ausgerichtet *
-a)
-an Vorhaben im Kanton Aargau mit regionaler oder gesamtkantonaler Bedeutung;
+a) * an Vorhaben im Kanton Aargau mit regionaler oder überregionaler Bedeutung;
 b)
 an Vorhaben ausserhalb des Kantonsgebietes, wenn sie für den Kanton Aargau oder gesamtschweizerisch von erheblicher Bedeutung sind;
 c)
 an Vorhaben humanitärer, sozialer, ökologischer, kultureller oder weltwirtschaftlicher Art, an denen sich der Kanton Aargau auf Grund seiner globalen
 Mitverantwortung beteiligt.
 2
-Die Ausrichtung eines Beitrags wird in der Regel von einer möglichst breit abgestützten Finanzierung und angemessenen Eigenleistungen abhängig gemacht, die
-den Fortbestand des unterstützten Werkes sichern.
+Die Ausrichtung eines Beitrags wird in der Regel von einer möglichst breit abgestützten Finanzierung durch die interessierten Kreise und angemessenen Eigenleistungen abhängig gemacht, die den Fortbestand des unterstützten Vorhabens sichern. *
 3
-Betriebsbeiträge und Beiträge an den Unterhalt von Gebäuden sowie wiederkehrende Leistungen werden nicht gewährt.
+Nicht gewährt werden Beiträge an *
+a) * laufende Personal- und Sachaufwände;
+b) * wiederkehrende Leistungen;
+c) * Unterhaltsaufwand ohne Investitionscharakter von Sachanlagen.
+3bis
+Zum direkten Aufwand des Vorhabens kann ein Gemeinkostenzuschlag von
+höchstens 25 % des Bruttolohns (inkl. Arbeitgeberbeiträge) hinzugerechnet werden. *
 4
 Beiträge können auch in Form von zinslosen oder verzinslichen Darlehen gewährt
-werden. Die Verzinsung richtet sich nach den Bestimmungen des Finanzhaushaltsrechts.
-1
+werden. Die Verzinsung richtet sich nach den Bestimmungen des Finanzrechts. *
 
 2. Verfahren
 § 4
@@ -102,12 +95,22 @@ verlangen.
 611.115
 § 5
 Nachträgliche Gesuche
-1
 Auf Gesuche, die gestellt werden, nachdem das zu unterstützende Vorhaben bereits
 in Angriff genommen wurde, wird nicht eingetreten.
+1
+
 § 6
-Investitionsbeiträge für Bauten und Anlagen
-Beiträge für Bauten und Anlagen werden in der Regel gestützt auf den Kostenvoranschlag, der als Kostendach gilt, zugesichert.
+Beiträge an Sachanlagen und Gebäudemieten *
+1
+Beiträge können ausgerichtet werden an den Erwerb, die Erstellung, die Erneuerung und die Erweiterung von Sachanlagen sowie an die Miete von Gebäuden, die
+für gemeinnützige oder wohltätige Zwecke erforderlich sind. *
+1bis
+Beiträge an Sachanlagen werden in der Regel gestützt auf den Kostenvoranschlag, der als Kostendach gilt, zugesichert. *
+1ter
+Beiträge an die Miete von Gebäuden können im Sinne einer Anschubfinanzierung über höchstens fünf Jahre gewährt werden. *
+1quater
+Bei Beiträgen an Sachanlagen sowie an die Miete von Gebäuden ist die
+zweckkonforme Verwendung in der Regel durch einen schriftlichen Rückforderungsvorbehalt zu sichern. *
 2
 Beitragszusicherungen erfolgen unter dem Vorbehalt, dass alle notwendigen Bewilligungen und Zustimmungen des eidgenössischen, kantonalen und kommunalen
 Rechts eingeholt und erteilt werden.
@@ -118,8 +121,6 @@ Festlegung des Beitrags erfolgt gestützt auf die Bauabrechnung und allfällige 
 Der Beitrag kann nach Massgabe des Baufortschritts gestützt auf Teilabrechnungen
 in Teilbeiträgen ausgerichtet werden. In diesem Fall ist eine genügende Summe bis
 zur Schlussabrechnung zurückzubehalten.
-1
-
 § 7
 Beiträge für Veranstaltungen
 Beiträge für Veranstaltungen werden in der Form eines festen Beitrags oder einer
@@ -134,25 +135,23 @@ durch das Departement.
 
 § 8
 Auszahlung der Beiträge
+1
 Das zuständige Departement überprüft die Einhaltung allfälliger Bedingungen und
 Auflagen und beauftragt anschliessend die zuständige Zentrale Rechnungsstelle mit
 der Beitragsauszahlung.
 
-1
+3
 
+611.115
 § 9
 Kontrolle
 Das zuständige Departement sorgt für die Überprüfung einer zweckmässigen Verwendung der gewährten Beiträge.
 2
-Es ist zur Überprüfung aller subventionierten Objekte und Veranstaltungen befugt
-und kann die Vorlage aller zweckdienlichen Unterlagen verlangen.
+Es ist zur Überprüfung aller Vorhaben befugt und kann die Vorlage aller zweckdienlichen Unterlagen verlangen. *
 3
 Vorbehalten bleiben die Vorschriften über die Finanzkontrolle.
 1
 
-3
-
-611.115
 3. Organisation
 § 10
 Zuständigkeiten des Regierungsrates
@@ -160,7 +159,7 @@ Zuständigkeiten des Regierungsrates
 Der Regierungsrat
 a)
 befindet über alle Beitragsgesuche;
-b) * genehmigt die Finanzplanung mit den Jahresschwerpunkten und legt das jährliche Rahmenbudget für einzelne Bereiche fest, insbesondere für
+b) * genehmigt die Finanzplanung mit den Jahresschwerpunkten für
 1.
 Kultur (Kultur allgemein; Kunst; Theater, Film und Musik),
 2.
@@ -175,8 +174,7 @@ Umwelt und Entwicklungshilfe (Natur, Umwelt und Landschaft; Entwicklungszusammen
 Sozialwesen (Soziale Wohlfahrt),
 7.
 Gesundheit,
-8.
-Übrige gemeinnützige Projekte;
+8. * übrige gemeinnützige Vorhaben;
 c)
 bestimmt das für die Federführung eines Bereichs zuständige Departement;
 d) * genehmigt die Jahresrechnung und orientiert den Grossen Rat zusammen mit
@@ -201,17 +199,17 @@ Ziff. 6 Abs. 3 und Ziff. 7 Abs. 2 fest und veranlassen die Auszahlung der bewill
 e)
 weisen ungenügend dokumentierte Gesuche zur Vervollständigung an die
 Gesuchstellenden zurück;
-f)
-können offensichtlich aussichtslose Gesuche mit entsprechender Begründung
-zurückweisen.
 
 4
 
 611.115
+f)
+
+können offensichtlich aussichtslose Gesuche mit entsprechender Begründung
+zurückweisen.
 
 § 12
 Zuständigkeiten des Departementes Finanzen und Ressourcen *
-1
 Das Departement Finanzen und Ressourcen verwaltet den Swisslos-Fonds und *
 a)
 stellt dem Regierungsrat Antrag über die Festlegung der Jahresschwerpunkte
@@ -220,27 +218,26 @@ b) * legt jeweils zum Jahresbeginn dem Regierungsrat eine Gesamtübersicht über
 die geplanten Erträge und Aufwendungen sowie über die hängigen Verpflichtungen vor;
 c) * erstellt die Jahresrechnung, lässt sie durch die Finanzkontrolle prüfen und
 unterbreitet sie dem Regierungsrat zusammen mit dem Jahresbericht zur Genehmigung.
+1
 
 4. Schluss- und Übergangsbestimmungen
 § 13
 Kürzung, Verweigerung oder Rückforderung von Beiträgen
 1
-Werden Vorschriften dieser Richtlinie missachtet oder Beiträge zu Unrecht beansprucht, können Beitragsleistungen gekürzt, verweigert oder zurückverlangt werden.
+Werden Vorschriften dieser Verordnung missachtet oder Beiträge zu Unrecht beansprucht, können Beitragsleistungen gekürzt, verweigert oder zurückverlangt werden. *
 2
 Die strafrechtliche Ahndung bleibt vorbehalten.
-§ 14
-Übergangsbestimmung
-Diese Richtlinie findet Anwendung auf alle nach ihrem Inkrafttreten eingereichten
-Beitragsgesuche.
+§ 14 *
 
+…
+
+§ 14a * Übergangsbestimmung zur Änderung vom 22. Januar 2014
 1
-
+Die im Zeitpunkt des Inkrafttretens der Rechtsänderung vom 22. Januar 2014 hängigen Gesuche werden nach neuem Recht beurteilt.
 § 15
 Inkrafttreten
-Diese Richtlinie ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar
-2000 in Kraft.
-
 1
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 2000 in Kraft. *
 
 Aarau, 13. September 1999
 
@@ -249,7 +246,6 @@ Landammann
 PFISTERER
 Staatsschreiber
 PFIRTER
-
 5
 
 611.115
@@ -280,6 +276,35 @@ Beschluss
 05.12.2012
 05.12.2012
 05.12.2012
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
 
 6
 
@@ -308,6 +333,35 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
 
 Element
 Erlasstitel
@@ -334,6 +388,35 @@ Ingress
 § 4 Abs. 1
 § 10 Abs. 1, lit. d)
 § 12 Abs. 1
+§2
+§ 2 Abs. 1
+§ 2 Abs. 2
+§ 2 Abs. 2, lit. a)
+§ 2 Abs. 2, lit. b)
+§ 2 Abs. 2, lit. c)
+§ 2 Abs. 2, lit. d)
+§ 2 Abs. 2, lit. e)
+§ 2 Abs. 2, lit. f)
+§ 3 Abs. 1, lit. a)
+§ 3 Abs. 2
+§ 3 Abs. 3
+§ 3 Abs. 3, lit. a)
+§ 3 Abs. 3, lit. b)
+§ 3 Abs. 3, lit. c)
+§ 3 Abs. 3bis
+§ 3 Abs. 4
+§6
+§ 6 Abs. 1
+§ 6 Abs. 1bis
+§ 6 Abs. 1ter
+§ 6 Abs. 1quater
+§ 9 Abs. 2
+§ 10 Abs. 1, lit. b)
+§ 10 Abs. 1, lit. b), 8.
+§ 13 Abs. 1
+§ 14
+§ 14a
+§ 15 Abs. 1
 
 Änderung
 geändert
@@ -359,6 +442,35 @@ geändert
 geändert
 geändert
 geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
 geändert
 
 AGS Fundstelle
@@ -386,6 +498,35 @@ AGS 2013/1-17
 AGS 2013/1-17
 AGS 2013/1-17
 AGS 2013/1-17
+AGS 2014/1-4
+AGS 2014/1-4
+AGS 2014/1-4
+AGS 2014/1-4
+AGS 2014/1-4
+AGS 2014/1-4
+AGS 2014/1-4
+AGS 2014/1-4
+AGS 2014/1-4
+AGS 2014/1-4
+AGS 2014/1-4
+AGS 2014/1-4
+AGS 2014/1-4
+AGS 2014/1-4
+AGS 2014/1-4
+AGS 2014/1-4
+AGS 2014/1-4
+AGS 2014/1-4
+AGS 2014/1-4
+AGS 2014/1-4
+AGS 2014/1-4
+AGS 2014/1-4
+AGS 2014/1-4
+AGS 2014/1-4
+AGS 2014/1-4
+AGS 2014/1-4
+AGS 2014/1-4
+AGS 2014/1-4
+AGS 2014/1-4
 
 611.115
 
@@ -399,13 +540,38 @@ Ingress
 § 1 Abs. 1
 § 1 Abs. 2
 §2
+§2
+§ 2 Abs. 1
 § 2 Abs. 1
 § 2 Abs. 1
 § 2 Abs. 2
 § 2 Abs. 2
+§ 2 Abs. 2
+§ 2 Abs. 2, lit. a)
+§ 2 Abs. 2, lit. b)
+§ 2 Abs. 2, lit. c)
+§ 2 Abs. 2, lit. d)
+§ 2 Abs. 2, lit. e)
+§ 2 Abs. 2, lit. f)
 § 3 Abs. 1
+§ 3 Abs. 1, lit. a)
+§ 3 Abs. 2
+§ 3 Abs. 3
+§ 3 Abs. 3, lit. a)
+§ 3 Abs. 3, lit. b)
+§ 3 Abs. 3, lit. c)
+§ 3 Abs. 3bis
+§ 3 Abs. 4
 § 4 Abs. 1
+§6
+§ 6 Abs. 1
+§ 6 Abs. 1bis
+§ 6 Abs. 1ter
+§ 6 Abs. 1quater
+§ 9 Abs. 2
 § 10 Abs. 1, lit. b)
+§ 10 Abs. 1, lit. b)
+§ 10 Abs. 1, lit. b), 8.
 § 10 Abs. 1, lit. d)
 § 10 Abs. 1, lit. d)
 § 11
@@ -415,6 +581,10 @@ Ingress
 § 12 Abs. 1
 § 12 Abs. 1, lit. b)
 § 12 Abs. 1, lit. c)
+§ 13 Abs. 1
+§ 14
+§ 14a
+§ 15 Abs. 1
 
 Beschluss
 29.06.2005
@@ -425,13 +595,38 @@ Beschluss
 05.12.2012
 05.12.2012
 27.08.2008
+22.01.2014
 27.08.2008
 05.12.2012
+22.01.2014
 27.08.2008
 05.12.2012
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
 05.12.2012
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
 05.12.2012
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
 27.08.2008
+22.01.2014
+22.01.2014
 27.08.2008
 05.12.2012
 27.06.2012
@@ -441,6 +636,10 @@ Beschluss
 05.12.2012
 27.08.2008
 29.06.2005
+22.01.2014
+22.01.2014
+22.01.2014
+22.01.2014
 
 Inkrafttreten
 01.09.2005
@@ -451,13 +650,38 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.01.2009
+01.03.2014
 01.01.2009
 01.08.2013
+01.03.2014
 01.01.2009
 01.08.2013
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
 01.08.2013
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
 01.08.2013
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
 01.01.2009
+01.03.2014
+01.03.2014
 01.01.2009
 01.08.2013
 01.01.2013
@@ -467,6 +691,10 @@ Inkrafttreten
 01.08.2013
 01.01.2009
 01.09.2005
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
 
 Änderung
 geändert
@@ -477,9 +705,34 @@ geändert
 geändert
 geändert
 Titel geändert
+Titel geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -492,6 +745,10 @@ Titel geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+aufgehoben
+eingefügt
 geändert
 
 AGS Fundstelle
@@ -503,13 +760,38 @@ AGS 2008 S. 489
 AGS 2013/1-17
 AGS 2013/1-17
 AGS 2008 S. 489
+AGS 2014/1-4
 AGS 2008 S. 489
 AGS 2013/1-17
+AGS 2014/1-4
 AGS 2008 S. 489
 AGS 2013/1-17
+AGS 2014/1-4
+AGS 2014/1-4
+AGS 2014/1-4
+AGS 2014/1-4
+AGS 2014/1-4
+AGS 2014/1-4
+AGS 2014/1-4
 AGS 2013/1-17
+AGS 2014/1-4
+AGS 2014/1-4
+AGS 2014/1-4
+AGS 2014/1-4
+AGS 2014/1-4
+AGS 2014/1-4
+AGS 2014/1-4
+AGS 2014/1-4
 AGS 2013/1-17
+AGS 2014/1-4
+AGS 2014/1-4
+AGS 2014/1-4
+AGS 2014/1-4
+AGS 2014/1-4
+AGS 2014/1-4
 AGS 2008 S. 489
+AGS 2014/1-4
+AGS 2014/1-4
 AGS 2008 S. 489
 AGS 2013/1-17
 AGS 2012/5-9
@@ -519,5 +801,9 @@ AGS 2005 S. 345
 AGS 2013/1-17
 AGS 2008 S. 489
 AGS 2005 S.345
+AGS 2014/1-4
+AGS 2014/1-4
+AGS 2014/1-4
+AGS 2014/1-4
 
 7
