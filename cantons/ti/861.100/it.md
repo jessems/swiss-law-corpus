@@ -3,684 +3,559 @@ jurisdiction: "TI"
 number: "861.100"
 title: "Legge sull’abitazione"
 lang: "it"
-version: "2009-01-27"
-source: "https://www.lexfind.ch/tolv/122111/it"
+version: "2014-03-01"
+source: "https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/386"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22039"
-format: "pdf"
+format: "portal-html"
 ---
 
-6.4.10.1
 Legge
+
 sull’abitazione
+
 (del 22 ottobre 1985)
+
 IL GRAN CONSIGLIO
+
 DELLA REPUBBLICA E CANTONE TICINO
+
 visto il messaggio 8 febbraio 1983 n. 2679 del Consiglio di Stato,
+
 decreta:
-CAPITOLO I
-Principi generali
-Scopo
-1
-1Lo Stato, allo scopo di assicurare un’offerta adeguata di abitazioni, nonché di ridurre i
-Art. 1
-costi d’abitazione, segnatamente le pigioni, promuove una politica attiva e coordinata intesa a
-favorire:
-a) la costruzione e il rinnovo di abitazioni;
-b) l’accesso alla loro proprietà;
-c) l’acquisizione di terreni di riserva da parte dei Comuni;
-2
-d) l’acquisto di stabili esistenti.
-2Gli interventi soggettivi, aiuti individualizzati ai locatari, sono di competenza dei Comuni; lo Stato
-assicura ai Comuni la necessaria consulenza.
-3La legge persegue altresì lo scopo di una politica regionale tendente a mantenere o ad aumentare
-convenientemente la popolazione nelle regioni economicamente deboli.
-Campo di applicazione
-Art. 2
-Questa legge si applica alle case unifamiliari ed agli appartamenti abitati durevolmente,
-escluse le abitazioni secondarie e di vacanza, ed ai terreni riservati dai Comuni per la costruzione
-di abitazioni a tal fine.
-Requisiti delle abitazioni
-1Gli aiuti previsti dalla presente legge possono essere assegnati per le abitazioni che
-Art. 3
-soddisfano i seguenti requisiti:
-a) rispondere per la loro concezione e caratteristiche ai bisogni della popolazione;
-b) essere dotati di attrezzature confortevoli;
-c) essere costruiti o rinnovati conformemente alle regole dell’arte e con l’utilizzazione di materiale
-di buona qualità atti anche a favorire il risparmio energetico.
-2Gli immobili devono costantemente essere mantenuti in buono stato.
-Ricerca e informazione
-Art. 4
-In collaborazione con la Confederazione il Cantone favorisce la ricerca sul mercato
-dell’abitazione e un’adeguata informazione sulle possibilità offerte dalla legge.
-CAPITOLO II
-Promovimento della costruzione di abitazioni
-Sussidi
-a) Ordinari
-1Per favorire la costruzione di abitazioni a pigione moderata lo Stato può concedere un
-Art. 5
-sussidio pari al massimo al 13.8% dell’investimento necessario, versato su un periodo di 19 anni,
-così ripartito:
+
+# Capitolo I Principi generali
+
+###### Art. 1[^1] Scopo
+
+<sup>1</sup> Lo Stato, allo scopo di assicurare un’offerta adeguata di abitazioni, nonché di ridurre i costi d’abitazione, segnatamente le pigioni, promuove una politica attiva e coordinata intesa a favorire:
+
+- a) la costruzione e il rinnovo di abitazioni;
+- b) l’accesso alla loro proprietà;
+- c) l’acquisizione di terreni di riserva da parte dei Comuni;
+- d) l’acquisto di stabili esistenti.[^2]
+
+<sup>2</sup> Gli interventi soggettivi, aiuti individualizzati ai locatari, sono di competenza dei Comuni; lo Stato assicura ai Comuni la necessaria consulenza.
+
+<sup>3</sup> La legge persegue altresì lo scopo di una politica regionale tendente a mantenere o ad aumentare convenientemente la popolazione nelle regioni economicamente deboli.
+
+###### Art. 2 Campo di applicazione
+
+Questa legge si applica alle case unifamiliari ed agli appartamenti abitati durevolmente, escluse le abitazioni secondarie e di vacanza, ed ai terreni riservati dai Comuni per la costruzione di abitazioni a tal fine.
+
+###### Art. 3 Requisiti delle abitazioni
+
+<sup>1</sup> Gli aiuti previsti dalla presente legge possono essere assegnati per le abitazioni che soddisfano i seguenti requisiti:
+
+- a) rispondere per la loro concezione e caratteristiche ai bisogni della popolazione;
+- b) essere dotati di attrezzature confortevoli;
+- c) essere costruiti o rinnovati conformemente alle regole dell’arte e con l’utilizzazione di materiale di buona qualità atti anche a favorire il risparmio energetico.
+
+<sup>2</sup> Gli immobili devono costantemente essere mantenuti in buono stato.
+
+###### Art. 4 Ricerca e informazione
+
+In collaborazione con la Confederazione il Cantone favorisce la ricerca sul mercato dell’abitazione e un’adeguata informazione sulle possibilità offerte dalla legge.
+
+# Capitolo II Promovimento della costruzione di abitazioni
+
+###### Art. 5 Sussidi – a) Ordinari
+
+<sup>1</sup> Per favorire la costruzione di abitazioni a pigione moderata lo Stato può concedere un sussidio pari al massimo al 13.8% dell’investimento necessario, versato su un periodo di 19 anni, così ripartito:
+
 0.6% per i primi 11 anni;
+
 1.2% dal 12° al 15° anno;
-3
-0.6% dal 16° al 19° anno.
 
-1
+0.6% dal 16° al 19° anno.[^3]
 
-Art. modificato dalla L 22.5.1989; in vigore dal 1.1.1989 - BU 1989, 203.
-Lett. introdotta dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 203.
-3
-Cpv. modificato dalla L 16.2.1993; in vigore dal 6.4.1993 - BU 1993, 129.
-2
+<sup>2</sup> Il sussidio può essere subordinato alla costruzione di un adeguato numero di alloggi per famiglie numerose, per invalidi e per persone anziane.
 
-1
+###### Art. 6 b) Supplementari
 
-2Il sussidio può essere subordinato alla costruzione di un adeguato numero di alloggi per famiglie
+<sup>1</sup> Per alloggi occupati da famiglie numerose lo Stato può concedere un sussidio supplementare pari al massimo al 5% dell’investimento necessario, così ripartito:
 
-numerose, per invalidi e per persone anziane.
-b) Supplementari
-1Per alloggi occupati da famiglie numerose lo Stato può concedere un sussidio
-Art. 6
-supplementare pari al massimo al 5% dell’investimento necessario, così ripartito:
 0,2% per i primi 11 anni;
+
 0,5% dal 12° al 15° anno;
-4
-0,2% dal 16° al 19° anno.
-2Per alloggi occupati da anziani e da invalidi, compreso il personale necessario per la loro
-assistenza, lo Stato può concedere un sussidio complessivo pari al massimo al 19%
-5
-dell’investimento necessario versato su un periodo di 19 anni in ragione dell’1% all’anno.
-Art. 7
 
-6
+0,2% dal 16° al 19° anno.[^4]
 
-...
+<sup>2</sup> Per alloggi occupati da anziani e da invalidi, compreso il personale necessario per la loro assistenza, lo Stato può concedere un sussidio complessivo pari al massimo al 19% dell’investimento necessario versato su un periodo di 19 anni in ragione dell’1% all’anno.[^5]
 
-Alloggi per motulesi
-1Un sussidio a fondo perso pari ai maggiori costi di costruzione è concesso allo scopo
-Art. 8
-di favorire la costruzione di alloggi per motulesi. Gli alloggi devono essere conformi alle norme
-tecniche del Centro per la razionalizzazione della costruzione (CRB).
-2La maggior spesa non è computabile ai fini del calcolo dei sussidi di cui agli art. 5 e 6 e delle
-pigioni.
-Condizioni soggettive
-Art. 9
-I sussidi di cui agli art. 5 e 6 possono essere concessi unicamente per alloggi occupati
-da persone residenti nel Cantone e il cui reddito e sostanza non superano i limiti stabiliti dal diritto
-federale.
-Soppressione e sospensione
-del sussidio
-1Il sussidio è soppresso fintanto che un’abitazione rimane vuota o è utilizzata da
-Art. 10
-persone che non soddisfano o non soddisfano più le condizioni personali o finanziarie.
-2È fatta riserva per il personale necessario per l’assistenza alle persone anziane o invalide di cui
-all’art. 6.
-3Il sussidio è sospeso qualora l’immobile non sia mantenuto in buono stato.
-CAPITOLO III
-Promovimento dell’accesso alla proprietà
-Sussidi
-1Lo Stato promuove l’accesso alla proprietà di appartamenti e di case familiari con la
-Art. 11
-concessione di un sussidio pari al massimo al 13.8% dell’investimento necessario, versato su un
-periodo di 19 anni, così ripartito:
+###### Art. 7
+
+..[^6]
+
+###### Art. 8 Alloggi per motulesi
+
+<sup>1</sup> Un sussidio a fondo perso pari ai maggiori costi di costruzione è concesso allo scopo di favorire la costruzione di alloggi per motulesi. Gli alloggi devono essere conformi alle norme tecniche del Centro per la razionalizzazione della costruzione (CRB).
+
+<sup>2</sup> La maggior spesa non è computabile ai fini del calcolo dei sussidi di cui agli art. 5 e 6 e delle pigioni.
+
+###### Art. 9 Condizioni soggettive
+
+I sussidi di cui agli art. 5 e 6 possono essere concessi unicamente per alloggi occupati da persone residenti nel Cantone e il cui reddito e sostanza non superano i limiti stabiliti dal diritto federale.
+
+###### Art. 10 Soppressione e sospensione – del sussidio
+
+<sup>1</sup> Il sussidio è soppresso fintanto che un’abitazione rimane vuota o è utilizzata da persone che non soddisfano o non soddisfano più le condizioni personali o finanziarie.
+
+<sup>2</sup> È fatta riserva per il personale necessario per l’assistenza alle persone anziane o invalide di cui all’art. 6.
+
+<sup>3</sup> Il sussidio è sospeso qualora l’immobile non sia mantenuto in buono stato.
+
+# Capitolo III Promovimento dell’accesso alla proprietà
+
+###### Art. 11 Sussidi
+
+<sup>1</sup> Lo Stato promuove l’accesso alla proprietà di appartamenti e di case familiari con la concessione di un sussidio pari al massimo al 13.8% dell’investimento necessario, versato su un periodo di 19 anni, così ripartito:
+
 0.6% per i primi 11 anni;
+
 1.2% dal 12° al 15° anno;
-7
-0.6% dal 16° al 19° anno.
-2Il sussidio è accordato per la costruzione o l’acquisto di un’abitazione già esistente.
-3L’art. 8 è applicabile per analogia.
-4Il sussidio è concesso se il proprietario rinuncia alla rimunerazione del capitale proprio ai fini del
-8
-calcolo della riduzione di base prevista dalla legge federale.
-Art. 12
 
-9
+0.6% dal 16° al 19° anno.[^7]
 
-...
+<sup>2</sup> Il sussidio è accordato per la costruzione o l’acquisto di un’abitazione già esistente.
 
-Condizioni soggettive
-Art. 13
-L’aiuto è concesso soltanto a cittadini maggiorenni svizzeri o stranieri in possesso del
-permesso di domicilio ed il cui reddito e sostanza non superano i limiti stabiliti dal diritto federale.
-4
+<sup>3</sup> L’art. 8 è applicabile per analogia.
 
-Cpv. modificato dalla L 16.2.1993; in vigore dal 6.4.1993 - BU 1993, 129.
-Cpv. introdotto dalla L 16.2.1993; in vigore dal 6.4.1993 - BU 1993, 129.
-6
-Art. abrogato dalla L 22.5.1989; in vigore dal 1.1.1989 - BU 1989, 203.
-7
-Cpv. modificato dalla L 16.2.1993; in vigore dal 6.4.1993 - BU 1993, 129.
-8
-Cpv. introdotto dalla L 16.2.1993; in vigore dal 6.4.1993 - BU 1993, 129.
-9
-Art. abrogato dalla L 22.5.1989; in vigore dal 1.1.1989 - BU 1989, 203.
-5
+<sup>4</sup> Il sussidio è concesso se il proprietario rinuncia alla rimunerazione del capitale proprio ai fini del calcolo della riduzione di base prevista dalla legge federale.[^8]
 
-2
+###### Art. 12
 
-Soppressione del sussidio
-Art. 14
+..[^9]
+
+###### Art. 13 Condizioni soggettive
+
+L’aiuto è concesso soltanto a cittadini maggiorenni svizzeri o stranieri in possesso del permesso di domicilio ed il cui reddito e sostanza non superano i limiti stabiliti dal diritto federale.
+
+###### Art. 14 Soppressione del sussidio
+
 È applicabile per analogia l’art. 10 cpv. 1.
-CAPITOLO IV
-Rinnovo di abitazioni
-Principio
-1Allo scopo di salvaguardare gli spazi abitativi e di migliorare la qualità delle condizioni
-Art. 15
-di abitazione, lo Stato può concedere un sussidio pari al massimo al 18.8% dei costi d’investimento
-10
-per il rinnovo di abitazioni costruite, di regola, almeno 20 anni prima della richiesta del sussidio.
-2Il sussidio è versato su un periodo di 19 anni, così ripartito:
+
+# Capitolo IV Rinnovo di abitazioni
+
+###### Art. 15 Principio
+
+<sup>1</sup> Allo scopo di salvaguardare gli spazi abitativi e di migliorare la qualità delle condizioni di abitazione, lo Stato può concedere un sussidio pari al massimo al 18.8% dei costi d’investimento per il rinnovo di abitazioni costruite, di regola, almeno 20 anni prima della richiesta del sussidio.[^10]
+
+<sup>2</sup> Il sussidio è versato su un periodo di 19 anni, così ripartito:
+
 0.8% per i primi 11 anni;
+
 1.7% dal 12° al 15° anno;
-11
-0.8% dal 16° al 19° anno.
-3Per il rinnovo di abitazioni locative occupate da anziani e da invalidi, compreso il personale
-necessario per la loro assistenza, lo Stato può concedere un sussidio complessivo pari al 19%
-12
-dell’investimento necessario versato su un periodo di 19 anni in ragione dell’1% all’anno.
-Abitazioni locative
-13
-a) Sussidio
-14
-Art. 15a 1Il sussidio può essere proporzionalmente ridotto qualora la pigione dopo il rinnovo
-risultasse inferiore alla pigione richiesta prima del rinnovo.
-2Il sussidio può essere rifiutato qualora la pigione dopo il rinnovo, senza gli aiuti federali e il
-sussidio cantonale, risultasse nei limiti di quella in uso nella località o nel quartiere per abitazioni
-paragonabili, tenuto conto dell’ubicazione, delle attrezzature, dello stato della cosa locata e
-dell’epoca di costruzione.
-3Il sussidio può parimenti essere rifiutato o proporzionalmente ridotto qualora il progetto fosse in
-palese contrasto con le norme della legge sulla protezione del territorio circa l’uso razionale del
-territorio.
-4Non sono sussidiabili i rinnovi di costo inferiore a quanto stabilito dal diritto federale.
-15
 
-b) Costi e valori computabili
-16
-Art. 15b 1I costi d’investimento computabili si compongono della pigione capitalizzata che
-precede il rinnovo e dei costi di rinnovo per migliorie di valorizzazione, conformemente al diritto
-federale.
-2Per gli edifici inutilizzati o adibiti ad altri scopi, per i quali non può essere determinata una vecchia
-pigione, il valore viene stabilito conformemente al diritto federale.
-3Sono sussidiabili anche i soli provvedimenti intesi a favorire il risparmio energetico.
-4Il costo complessivo del rinnovo non può superare quello di nuove abitazioni equiparabili.
-Abitazioni in proprietà
-a) Sussidio
-17
-Art. 15c 1Dopo il rinnovo, l’onere per il proprietario non può essere inferiore a quello esistente
-prima del rinnovo.
-2Il sussidio può essere proporzionalmente ridotto o negato.
-b) Costi e valori computabili
-18
-Art. 15d 1I costi d’investimento computabili si compongono dell’importo dell’ipoteca esistente
-prima del rinnovo e dei costi del rinnovo per miglioria e di valorizzazione conformemente al diritto
-federale.
-10
+0.8% dal 16° al 19° anno.[^11]
 
-Cpv. modificato dalla L 16.2.1993; in vigore dal 6.4.1993 - BU 1993, 129; precedenti modifiche: BU
-1987, 68; BU 1989, 203.
-11
-Cpv. introdotto dalla L 16.2.1993; in vigore dal 6.4.1993 - BU 1993, 129.
-12
-Cpv. introdotto dalla L 16.2.1993; in vigore dal 6.4.1993 - BU 1993, 129.
-13
-Nota marginale modificata dalla L 16.2.1993; in vigore dal 6.4.1993 - BU 1993, 129.
-14
-Numero dell’art. modificato dalla L 16.2.1993; in vigore dal 6.4.1993 - BU 1993, 129; introdotto dalla L
-22.5.1989 - BU 1989, 203.
-15
-Nota marginale modificata dalla L 16.2.1993; in vigore dal 6.4.1993 - BU 1993, 129.
-16
-Numero dell’art. modificato dalla L 16.2.1993; in vigore dal 6.4.1993 - BU 1993, 129; introdotto dalla L
-22.5.1989 - BU 1989, 203.
-17
-Art. introdotto dalla L 16.2.1993; in vigore dal 6.4.1993 - BU 1993, 129.
-18
-Art. introdotto dalla L 16.2.1993; in vigore dal 6.4.1993 - BU 1993, 129.
+<sup>3</sup> Per il rinnovo di abitazioni locative occupate da anziani e da invalidi, compreso il personale necessario per la loro assistenza, lo Stato può concedere un sussidio complessivo pari al 19% dell’investimento necessario versato su un periodo di 19 anni in ragione dell’1% all’anno.[^12]
 
-3
+###### Art. 15a[^14] Abitazioni locative – a) Sussidio[^13]
 
-2L’art. 11 cpv. 4 si applica per analogia.
+<sup>1</sup> Il sussidio può essere proporzionalmente ridotto qualora la pigione dopo il rinnovo risultasse inferiore alla pigione richiesta prima del rinnovo.
 
-Art. 16
+<sup>2</sup> Il sussidio può essere rifiutato qualora la pigione dopo il rinnovo, senza gli aiuti federali e il sussidio cantonale, risultasse nei limiti di quella in uso nella località o nel quartiere per abitazioni paragonabili, tenuto conto dell’ubicazione, delle attrezzature, dello stato della cosa locata e dell’epoca di costruzione.
 
-19
+<sup>3</sup> Il sussidio può parimenti essere rifiutato o proporzionalmente ridotto qualora il progetto fosse in palese contrasto con le norme della legge sulla protezione del territorio circa l’uso razionale del territorio.
 
-...
+<sup>4</sup> Non sono sussidiabili i rinnovi di costo inferiore a quanto stabilito dal diritto federale.
 
-Beneficiari
-20
-Art. 17
-Il sussidio di cui all’art. 15 può essere concesso per il rinnovo di abitazioni occupate da
-persone o famiglie residenti nel Cantone ed il cui reddito o sostanza non superano i limiti stabiliti
-dal diritto federale.
-Trasformazione dell’istanza
-21
-Art.17a
-Qualora l’autorità federale consideri un’abitazione da rinnovare come una nuova
-costruzione a cagione dello stato dell’immobile e dell’entità dei costi, lo stesso vale per il Cantone.
-In tal caso sono concessi gli aiuti di cui al capitolo II o III.
-Art. 18
+###### Art. 15b[^16] b) Costi e valori computabili[^15]
 
-22
+<sup>1</sup> I costi d’investimento computabili si compongono della pigione capitalizzata che precede il rinnovo e dei costi di rinnovo per migliorie di valorizzazione, conformemente al diritto federale.
 
-...
+<sup>2</sup> Per gli edifici inutilizzati o adibiti ad altri scopi, per i quali non può essere determinata una vecchia pigione, il valore viene stabilito conformemente al diritto federale.
 
-Soppressione e sospensione del sussidio
-23
-1Il sussidio è soppresso fintanto che un’abitazione rimane vuota o è utilizzata da
-Art. 18bis
-persone che non soddisfano o non soddisfano più le condizioni personali o finanziarie.
-2È fatta riserva per il personale necessario per l’assistenza alle persone anziane o invalide di cui
-all’art. 6.
-3Il sussidio è sospeso qualora l’immobile non sia mantenuto in buono stato.
-Art. 19
+<sup>3</sup> Sono sussidiabili anche i soli provvedimenti intesi a favorire il risparmio energetico.
 
-24
+<sup>4</sup> Il costo complessivo del rinnovo non può superare quello di nuove abitazioni equiparabili.
 
-...
+###### Art. 15c[^17] Abitazioni in proprietà – a) Sussidio
 
-CAPITOLO V
-Acquisto terreni edificabili
-Principio
-Art. 20
-Lo Stato sostiene con la concessione di sussidi l’acquisto, da parte di Comuni, di terreni
-edificabili da destinare alla costruzione di abitazioni.
-Condizioni
-Art. 21
-Il Comune deve fornire indicazioni sulle previsioni pianificatorie e di sviluppo sui bisogni
-e sulle caratteristiche delle abitazioni che si intendono realizzare.
-Sussidio
-Art. 22
+<sup>1</sup> Dopo il rinnovo, l’onere per il proprietario non può essere inferiore a quello esistente prima del rinnovo.
+
+<sup>2</sup> Il sussidio può essere proporzionalmente ridotto o negato.
+
+###### Art. 15d[^18] b) Costi e valori computabili
+
+<sup>1</sup> I costi d’investimento computabili si compongono dell’importo dell’ipoteca esistente prima del rinnovo e dei costi del rinnovo per miglioria e di valorizzazione conformemente al diritto federale.
+
+<sup>2</sup> L’art. 11 cpv. 4 si applica per analogia.
+
+###### Art. 16
+
+..[^19]
+
+###### Art. 17[^20] Beneficiari
+
+Il sussidio di cui all’art. 15 può essere concesso per il rinnovo di abitazioni occupate da persone o famiglie residenti nel Cantone ed il cui reddito o sostanza non superano i limiti stabiliti dal diritto federale.
+
+###### Art.17a[^21] Trasformazione dell’istanza
+
+Qualora l’autorità federale consideri un’abitazione da rinnovare come una nuova costruzione a cagione dello stato dell’immobile e dell’entità dei costi, lo stesso vale per il Cantone. In tal caso sono concessi gli aiuti di cui al capitolo II o III.
+
+###### Art. 18
+
+..[^22]
+
+###### Art. 18bis[^23] Soppressione e sospensione del sussidio
+
+<sup>1</sup> Il sussidio è soppresso fintanto che un’abitazione rimane vuota o è utilizzata da persone che non soddisfano o non soddisfano più le condizioni personali o finanziarie.
+
+<sup>2</sup> È fatta riserva per il personale necessario per l’assistenza alle persone anziane o invalide di cui all’art. 6.
+
+<sup>3</sup> Il sussidio è sospeso qualora l’immobile non sia mantenuto in buono stato.
+
+###### Art. 19
+
+..[^24]
+
+# Capitolo V Acquisto terreni edificabili
+
+###### Art. 20 Principio
+
+Lo Stato sostiene con la concessione di sussidi l’acquisto, da parte di Comuni, di terreni edificabili da destinare alla costruzione di abitazioni.
+
+###### Art. 21 Condizioni
+
+Il Comune deve fornire indicazioni sulle previsioni pianificatorie e di sviluppo sui bisogni e sulle caratteristiche delle abitazioni che si intendono realizzare.
+
+###### Art. 22 Sussidio
+
 Il sussidio può ammontare:
-per i Comuni finanziariamente forti:
+
+- per i Comuni finanziariamente forti:
+
 al 10% (gruppo I zona superiore)
+
 al 20% (gruppo I zona inferiore);
-per i Comuni finanziariamente medi:
+
+- per i Comuni finanziariamente medi:
+
 al 30% (gruppo II zona superiore)
+
 al 40% (gruppo II zona inferiore);
-per i Comuni finanziariamente deboli:
+
+- per i Comuni finanziariamente deboli:
+
 al 50%
+
 del costo del terreno.
-Utilizzazione dei terreni
-1I terreni possono essere utilizzati dal Comune per la costruzione di abitazioni a pigione
-Art. 23
-moderata secondo gli art. 5 e seguenti della presente legge, oppure concessi a terzi con diritto di
-superficie per la realizzazione dello stesso scopo.
-2I terreni possono essere venduti, ad un prezzo non superiore agli oneri sopportati dal Comune,
-unicamente per favorire l’accesso alla proprietà secondo gli art. 11 e seguenti della presente legge.
-19
 
-Art. abrogato dalla L 22.5.1989; in vigore dal 1.1.1989 - BU 1989, 203; precedente modifica: BU 1987,
-68.
-20
-Art. modificato dalla L 22.5.1989; in vigore dal 1.1.1989 - BU 1989, 203.
-21
-Art. introdotto dalla L 10.2.1987; in vigore dal 1.1986 - BU 1987, 68.
-22
-Art. abrogato dalla L 22.5.1989; in vigore dal 1.1.1989 - BU 1989, 203; precedente modifica: BU 1987,
-68.
-23
-Art. introdotto dalla L 22.5.1989; in vigore dal 1.1.1989 - BU 1989, 203.
-24
-Art. abrogato dalla L 22.5.1989; in vigore dal 1.1.1989 - BU 1989, 203.
+###### Art. 23 Utilizzazione dei terreni
 
-4
+<sup>1</sup> I terreni possono essere utilizzati dal Comune per la costruzione di abitazioni a pigione moderata secondo gli art. 5 e seguenti della presente legge, oppure concessi a terzi con diritto di superficie per la realizzazione dello stesso scopo.
 
-L’acquirente è tenuto alla retrocessione del terreno, allo stesso prezzo, in caso di mancata
-realizzazione dell’abitazione entro due anni dall’acquisto.
-3È esclusa la concessione del diritto di superficie o la vendita al proprietario che ha ceduto il
-terreno al Comune, nonché ai suoi ascendenti o discendenti in linea retta o al coniuge o al partner
-25
-registrato.
-4Il sussidio deve essere restituito se il comune utilizza il terreno per scopi diversi da quelli previsti
-dalla legge o diversi dalla:
-a) costruzione di abitazioni a pigione moderata, non sussidiata;
-b) promozione di alloggi in proprietà, non sussidiati, per persone di condizioni finanziarie
-26
-limitate.
-27
+<sup>2</sup> I terreni possono essere venduti, ad un prezzo non superiore agli oneri sopportati dal Comune, unicamente per favorire l’accesso alla proprietà secondo gli art. 11 e seguenti della presente legge. L’acquirente è tenuto alla retrocessione del terreno, allo stesso prezzo, in caso di mancata realizzazione dell’abitazione entro due anni dall’acquisto.
 
-CAPITOLO V BIS
-Acquisto di stabili esistenti
-Beneficiari dei sussidi
-28
-Art. 23a I sussidi per l’acquisto di stabili esistenti sono assegnati a enti pubblici ed a imprenditori
-ed organizzazioni della costruzione di abitazione di pubblica utilità.
-Concessione dei sussidi
-29
-Art. 23b I sussidi per l’acquisto di stabili esistenti da parte di enti pubblici e da parte di
-imprenditori ed organizzazioni della costruzione di abitazioni di pubblica utilità sono concessi nella
-misura prevista dagli articoli 5 e 6.
-CAPITOLO VI
-Misure di promovimento in favore di imprenditori e di organizzazioni
-della costruzione d’abitazioni di pubblica utilità
-Genere dell’aiuto
-1Lo Stato sostiene l’attività di imprenditori e di organizzazioni della costruzione
-Art. 24
-d’abitazioni di pubblica utilità mediante la partecipazione al capitale, come pure con mutui e
-fideiussioni.
-2È considerata di pubblica utilità una società anonima, società in accomandita, società a garanzia
-limitata o società cooperativa che svolge durevolmente la parte preponderante della sua attività in
-favore del promovimento della costruzione di abitazioni e di accesso alla proprietà, esclusi ogni fine
-di lucro, la distribuzione di dividendo superiore al 6% del capitale sociale versato e l’assegnazione
-di tantièmes.
-3Lo Stato promuove la formazione ed il perfezionamento, lo scambio d’esperienze e il
-coordinamento tra gli imprenditori e le organizzazioni della costruzione d’abitazioni di pubblica
-utilità.
-Partecipazione al capitale
-1Lo Stato può partecipare al capitale di organizzazioni mantello, come pure di
-Art. 25
-imprenditori ed organizzazioni della costruzione di abitazioni di pubblica utilità.
-2La partecipazione pubblica non deve di regola superare il 50% del capitale sociale.
-Mutui e fideiussioni vincolati
-all’immobile
-1Lo Stato può accordare agli imprenditori o organizzazioni della costruzione d’abitazioni
-Art. 26
-di pubblica utilità, congiuntamente alla Confederazione, mutui o fideiussioni fino a concorrenza del
-95% dei costi d’investimento delle singole abitazioni, escluso il costo del terreno.
-2I mutui devono essere rimborsati entro 30 anni al più tardi e rimunerati al saggio d’interesse delle
-ipoteche di secondo grado.
-CAPITOLO VII
-Piano cantonale
-25
+<sup>3</sup> È esclusa la concessione del diritto di superficie o la vendita al proprietario che ha ceduto il terreno al Comune, nonché ai suoi ascendenti o discendenti in linea retta o al coniuge o al partner registrato.[^25]
 
-Cpv. modificato dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 581.
-Cpv. modificato dalla L 9.3.1999; in vigore dal 1.1.1997 - BU 1999, 133.
-27
-Capitolo introdotto dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 203.
-28
-Numero dell’art. modificato dalla L 16.2.1993; in vigore dal 6.4.1993 - BU 1993, 129; introdotto dalla L
-11.3.1991 - BU 1991, 114.
-29
-Numero dell’art. modificato dalla L 16.2.1993; in vigore dal 6.4.1993 - BU 1993, 129; introdotto dalla L
-11.3.1991 - BU 1991, 114.
-26
+<sup>4</sup> Il sussidio deve essere restituito se il comune utilizza il terreno per scopi diversi da quelli previsti dalla legge o diversi dalla:
 
-5
+- a) costruzione di abitazioni a pigione moderata, non sussidiata;
+- b) promozione di alloggi in proprietà, non sussidiati, per persone di condizioni finanziarie limitate.[^26]
 
-Scopo e contenuto
-1Il piano cantonale ha per scopo di coordinare gli interventi del Cantone nel settore
-Art. 27
-dell’alloggio sussidiato e dell’accesso alla proprietà e di promuovere un’adeguata attività di
-informazione. Questo piano è coordinato con il piano direttore cantonale.
-2Esso indica, in particolare, la necessità di nuovi alloggi, di risanamento degli esistenti e
-dell’acquisto di aree da parte dei Comuni da destinare alla costruzione di abitazioni.
-3Il piano specifica la distribuzione e la priorità degli interventi nelle singole regioni.
-4Il piano stabilisce l’ammontare annuo delle spese per l’applicazione della legge.
-Elaborazione e approvazione
-1Il piano è elaborato ed approvato dal Consiglio di Stato previa consultazione dei
-Art. 28
-Comuni e delle Regioni.
-2I Comuni sono consultati preventivamente dallo Stato prima della decisione di sussidiamento, in
-30
-applicazione degli art. 5 e 6.
-Durata e modificazioni
-1Il piano ha durata indeterminata.
-Art. 29
-2Esso deve essere costantemente aggiornato e riesaminato almeno ogni quattro anni.
-3Le modificazioni sono introdotte osservando la procedura per l’elaborazione e l’approvazione;
-modificazioni secondarie possono essere introdotte dal Consiglio di Stato, sentiti i Comuni
-direttamente interessati.
-CAPITOLO VIII
-Controllo delle pigioni
-Principio
-Art. 30
-Le abitazioni in locazione sussidiate con questa legge sono sottoposte al controllo delle
-pigioni in base al diritto federale.
-Riduzione della pigione
-Art. 31
-Il proprietario di abitazioni in locazione sussidiate con questa legge è tenuto a ridurre le
-pigioni in misura corrispondente agli aiuti percepiti.
-Contratto tipo
-Art. 32
-Il Consiglio di Stato, sentito l’avviso delle Associazioni cantonali interessate, stabilisce
-un contratto tipo per alloggi sottoposti al controllo delle pigioni secondo questa legge.
-CAPITOLO IX
-Conservazione della destinazione
-Principio e distrazione della destinazione
-1Le abitazioni sussidiate in base a questa legge non possono essere sottratte alla loro
-Art. 33
-destinazione per il periodo stabilito dal diritto federale.
-2Vi è distrazione della destinazione se un’abitazione viene destinata a scopi diversi dall’abitazione
-oppure se viene utilizzata quale residenza secondaria.
-Conseguenze
-1Qualora vi sia distrazione della destinazione per le abitazioni sussidiate in base al
-Art. 34
-capitolo II e capitolo III, il versamento del sussidio è sospeso.
-2...31
-Alienazione
-Art. 35
-L’alienazione di abitazioni sussidiate con questa legge è ammissibile alle condizioni
-stabilite dal diritto federale applicato in via analogetica.
-Conversione
-Art. 36
+# Capitolo V bis[^27] Acquisto di stabili esistenti
 
-30
-31
+###### Art. 23a[^28] Beneficiari dei sussidi
+
+I sussidi per l’acquisto di stabili esistenti sono assegnati a enti pubblici ed a imprenditori ed organizzazioni della costruzione di abitazione di pubblica utilità.
+
+###### Art. 23b[^29] Concessione dei sussidi
+
+I sussidi per l’acquisto di stabili esistenti da parte di enti pubblici e da parte di imprenditori ed organizzazioni della costruzione di abitazioni di pubblica utilità sono concessi nella misura prevista dagli articoli 5 e 6.
+
+# Capitolo VI Misure di promovimento in favore di imprenditori e di organizzazioni
+
+## della costruzione d’abitazioni di pubblica utilità
+
+###### Art. 24 Genere dell’aiuto
+
+<sup>1</sup> Lo Stato sostiene l’attività di imprenditori e di organizzazioni della costruzione d’abitazioni di pubblica utilità mediante la partecipazione al capitale, come pure con mutui e fideiussioni.
+
+<sup>2</sup> È considerata di pubblica utilità una società anonima, società in accomandita, società a garanzia limitata o società cooperativa che svolge durevolmente la parte preponderante della sua attività in favore del promovimento della costruzione di abitazioni e di accesso alla proprietà, esclusi ogni fine di lucro, la distribuzione di dividendo superiore al 6% del capitale sociale versato e l’assegnazione di tantièmes.
+
+<sup>3</sup> Lo Stato promuove la formazione ed il perfezionamento, lo scambio d’esperienze e il coordinamento tra gli imprenditori e le organizzazioni della costruzione d’abitazioni di pubblica utilità.
+
+###### Art. 25 Partecipazione al capitale
+
+<sup>1</sup> Lo Stato può partecipare al capitale di organizzazioni mantello, come pure di imprenditori ed organizzazioni della costruzione di abitazioni di pubblica utilità.
+
+<sup>2</sup> La partecipazione pubblica non deve di regola superare il 50% del capitale sociale.
+
+###### Art. 26 Mutui e fideiussioni vincolati – all’immobile
+
+<sup>1</sup> Lo Stato può accordare agli imprenditori o organizzazioni della costruzione d’abitazioni di pubblica utilità, congiuntamente alla Confederazione, mutui o fideiussioni fino a concorrenza del 95% dei costi d’investimento delle singole abitazioni, escluso il costo del terreno.
+
+<sup>2</sup> I mutui devono essere rimborsati entro 30 anni al più tardi e rimunerati al saggio d’interesse delle ipoteche di secondo grado.
+
+# Capitolo VII Piano cantonale
+
+###### Art. 27 Scopo e contenuto
+
+<sup>1</sup> Il piano cantonale ha per scopo di coordinare gli interventi del Cantone nel settore dell’alloggio sussidiato e dell’accesso alla proprietà e di promuovere un’adeguata attività di informazione. Questo piano è coordinato con il piano direttore cantonale.
+
+<sup>2</sup> Esso indica, in particolare, la necessità di nuovi alloggi, di risanamento degli esistenti e dell’acquisto di aree da parte dei Comuni da destinare alla costruzione di abitazioni.
+
+<sup>3</sup> Il piano specifica la distribuzione e la priorità degli interventi nelle singole regioni.
+
+<sup>4</sup> Il piano stabilisce l’ammontare annuo delle spese per l’applicazione della legge.
+
+###### Art. 28 Elaborazione e approvazione
+
+<sup>1</sup> Il piano è elaborato ed approvato dal Consiglio di Stato previa consultazione dei Comuni e delle Regioni.
+
+<sup>2</sup> I Comuni sono consultati preventivamente dallo Stato prima della decisione di sussidiamento, in applicazione degli art. 5 e 6.[^30]
+
+###### Art. 29 Durata e modificazioni
+
+<sup>1</sup> Il piano ha durata indeterminata.
+
+<sup>2</sup> Esso deve essere costantemente aggiornato e riesaminato almeno ogni quattro anni.
+
+<sup>3</sup> Le modificazioni sono introdotte osservando la procedura per l’elaborazione e l’approvazione; modificazioni secondarie possono essere introdotte dal Consiglio di Stato, sentiti i Comuni direttamente interessati.
+
+# Capitolo VIII Controllo delle pigioni
+
+###### Art. 30 Principio
+
+Le abitazioni in locazione sussidiate con questa legge sono sottoposte al controllo delle pigioni in base al diritto federale.
+
+###### Art. 31 Riduzione della pigione
+
+Il proprietario di abitazioni in locazione sussidiate con questa legge è tenuto a ridurre le pigioni in misura corrispondente agli aiuti percepiti.
+
+###### Art. 32 Contratto tipo
+
+Il Consiglio di Stato, sentito l’avviso delle Associazioni cantonali interessate, stabilisce un contratto tipo per alloggi sottoposti al controllo delle pigioni secondo questa legge.
+
+# Capitolo IX Conservazione della destinazione
+
+###### Art. 33 Principio e distrazione della destinazione
+
+<sup>1</sup> Le abitazioni sussidiate in base a questa legge non possono essere sottratte alla loro destinazione per il periodo stabilito dal diritto federale.
+
+<sup>2</sup> Vi è distrazione della destinazione se un’abitazione viene destinata a scopi diversi dall’abitazione oppure se viene utilizzata quale residenza secondaria.
+
+###### Art. 34 Conseguenze
+
+<sup>1</sup> Qualora vi sia distrazione della destinazione per le abitazioni sussidiate in base al capitolo II e capitolo III, il versamento del sussidio è sospeso.
+
+<sup>2</sup> ...[^31]
+
+###### Art. 35 Alienazione
+
+L’alienazione di abitazioni sussidiate con questa legge è ammissibile alle condizioni stabilite dal diritto federale applicato in via analogetica.
+
+###### Art. 36 Conversione
 
 La conversione di abitazioni è regolata dalle disposizioni del diritto federale.
 
-Cpv. modificato dalla L 22.5.1989; in vigore dal 1.1.1989 - BU 1989, 203.
-Cpv. abrogato dalla L 22.5.1989; in vigore dal 1.1.1989 - BU 1989, 203.
+# Capitolo X Competenze e procedura
 
-6
+###### Art. 37 Autorità competente
 
-CAPITOLO X
-Competenze e procedura
-Autorità competente
-Art. 37
-Il Consiglio di Stato vigila sull’applicazione della legge, designa il Dipartimento
-competente, elabora il regolamento e decide sulle domande di sussidio.
-Commissione consultiva
-32
-Art. 37a 1Il Consiglio di Stato nomina ogni quadriennio una Commissione consultiva.
-2La Commissione è in particolare chiamata a dare il suo avviso sul coordinamento degli interventi
-dal Cantone nel settore dell’alloggio sussidiato.
-3Le competenze ed il funzionamento della Commissione sono disciplinate dal regolamento di
-applicazione.
-Regolamento
-Art. 38
+Il Consiglio di Stato vigila sull’applicazione della legge, designa il Dipartimento competente, elabora il regolamento e decide sulle domande di sussidio.
+
+###### Art. 37a[^32] Commissione consultiva
+
+<sup>1</sup> Il Consiglio di Stato nomina ogni quadriennio una Commissione consultiva.
+
+<sup>2</sup> La Commissione è in particolare chiamata a dare il suo avviso sul coordinamento degli interventi dal Cantone nel settore dell’alloggio sussidiato.
+
+<sup>3</sup> Le competenze ed il funzionamento della Commissione sono disciplinate dal regolamento di applicazione.
+
+###### Art. 38 Regolamento
+
 In particolare il regolamento definisce:
-a) le esigenze minime costruttive;
-b) i limiti di costo delle costruzioni;
-c) le condizioni personali e finanziarie dei beneficiari;
-d) le condizioni particolari che devono essere adempiute dai Comuni oltre a quelle previste
-dall’art. 21;
-e) le procedure per le domande di sussidio;
-f) i criteri applicabili per l’acquisto di abitazioni già esistenti;
-g) le modalità di controllo del rispetto delle condizioni di sussidiamento;
-h) il tasso di occupazione degli alloggi in locazione;
-i)
-le abitazioni destinate alle famiglie numerose, agli anziani e agli invalidi;
-33
-l)
-...
-Condizioni particolari
-1I sussidi sono concessi solo per lavori iniziati dopo l’accoglimento dell’istanza di
-Art. 39
-sussidio.
-2L’inizio anticipato è permesso previa autorizzazione del Dipartimento.
-3L’acquisto di un alloggio in proprietà per piani o di una casa unifamiliare già esistente o in
-costruzione prima che sia emanata la decisione di sussidiamento, dev’essere preventivamente
-autorizzato dal Dipartimento.
-4Il sussidio previsto al capitolo III è pure concesso per i casi di rigore stabiliti dall’autorità federale
-34
-dall’entrata in vigore della legge.
-5L’acquisto di stabili esistenti da parte di enti pubblici e di imprenditori ed organizzazioni della
-costruzione di abitazioni di pubblica utilità, prima che sia emanata la decisione di sussidiamento,
-35
-dev’essere preventivamente autorizzato dal Dipartimento.
-Ricorsi
-1Contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato.
-Art. 40
-2Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.36
-3La procedura è retta dalla legge di procedura per le cause amministrative.
-Cumulo con altri sussidi cantonali
-1I sussidi concessi in base alla presente legge non sono cumulativi con altri sussidi
-Art. 41
-cantonali, fatta eccezione per quelli concessi secondo il decreto legislativo sulla protezione delle
-bellezze naturali.
-2Nel caso di accesso alla proprietà tramite l’acquisto e il contemporaneo rinnovo di un’abitazione il
-sussidio è concesso unicamente in base al capitolo III.
-Competenze comunali
-37
-Art. 41a 1I Comuni possono utilizzare dei crediti-quadro per l’acquisto di immobili nell’ambito di
-una politica volta al mantenimento di un’offerta adeguata di alloggi a pigione moderata.
-32
 
-Numero dell’art. modificato dalla L 16.2.1993; in vigore dal 6.4.1993 - BU 1993, 129; introdotto dalla L
-22.5.1989 - BU 1989, 203.
-33
-Lett. abrogata dalla L 2.2.1998; in vigore dal 31.3.1998 - BU 1998, 84.
-34
-Cpv. introdotto dalla L 10.2.1987; in vigore dal 1.1986 - BU 1987, 68.
-35
-Cpv. introdotto dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 203.
-36
-Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 32.
+- a) le esigenze minime costruttive;
+- b) i limiti di costo delle costruzioni;
+- c) le condizioni personali e finanziarie dei beneficiari;
+- d) le condizioni particolari che devono essere adempiute dai Comuni oltre a quelle previste dall’art. 21;
+- e) le procedure per le domande di sussidio;
+- f) i criteri applicabili per l’acquisto di abitazioni già esistenti;
+- g) le modalità di controllo del rispetto delle condizioni di sussidiamento;
+- h) il tasso di occupazione degli alloggi in locazione;
+- i) le abitazioni destinate alle famiglie numerose, agli anziani e agli invalidi;
+- l) ...[^33]
 
-7
+###### Art. 39 Condizioni particolari
 
-2La possibilità di utilizzare lo strumento del credito-quadro deve essere contenuta nel regolamento
+<sup>1</sup> I sussidi sono concessi solo per lavori iniziati dopo l’accoglimento dell’istanza di sussidio.
 
-comunale che deve inoltre precisare:
-a) l’ammontare globale massimo del credito-quadro;
-b) l’autorità competente per la suddivisione in singoli crediti d’opera;
-c) il termine massimo di perenzione del credito-quadro.
-CAPITOLO XI
-Norme finali e abrogative
-Obbligo di informare
-Art. 42
-Chi chiede un aiuto previsto nella presente legge deve fornire qualsiasi informazione e,
-su domanda, consentire l’esame dei libri, conteggi ed altri documenti.
-Rifiuto, revoca e restituzione dei sussidi
-1Il Consiglio di Stato può rifiutare, revocare od ordinare la restituzione dei sussidi
-Art. 43
-quando:
-a) il beneficiario non ottempera alle disposizioni di questa legge o non fornisce le informazioni
-richieste;
-b) il sussidio è stato utilizzato per uno scopo diverso da quello per cui fu concesso;
-c) il sussidio è stato ottenuto con informazioni inveritiere.
-2È riservata l’azione penale.
-Rifiuto per inadempimento di
-obblighi fiscali e sociali
-a) richiedenti
-38 39
-1Il Consiglio di Stato rifiuta il sussidio se il richiedente, al momento del deposito
-Art. 43a
-della domanda, non ha assolto i seguenti obblighi:
-a) pagamento delle imposte cantonali a dipendenza di tassazioni cresciute in giudicato;
-b) pagamento, se esercita attività in proprio, dei contributi AVS/AI/IPG e LPP, rispettivamente
-riversamento delle trattenute d’imposta alla fonte dei dipendenti.
-b) prestatori d’opera
-2Il sussidio per la costruzione di abitazioni è pure rifiutato se, al momento dell’aggiudicazione dei
-lavori, il richiedente fa capo ad un’impresa iscritta all’albo, conformemente alla legge sull’esercizio
-della professione d’impresario costruttore, che non ha adempiuto agli obblighi fiscali e sociali
-previsti dal capoverso 1.
-c) verifica
-3Il pagamento delle imposte e dei contributi sociali dev’essere comprovato dal richiedente, per sé e
-per il prestatore d’opera, attraverso la produzione di un attestato, secondo le modalità fissate dal
-Dipartimento.
-Cumulo con gli aiuti federali
-40
-1La concessione degli aiuti cantonali in base agli articoli 5, 6, 11 e 15 della presente
-Art. 44
-legge è vincolata all’ottenimento delle riduzioni suppletive stabilite dal diritto federale.
-2Il sussidio di cui agli articoli 5 e 6 è pure concesso qualora un terzo si sostituisce alla
-Confederazione per le anticipazioni rimborsabili e si sottomette al piano delle pigioni ed alle
-condizioni generali, secondo il diritto federale. Le riduzioni suppletive non concesse dalla
-Confederazione sono assunte dal Cantone.
-3La concessione del sussidio di cui all’art. 15, per le abitazioni locative, non è vincolata
-all’ottenimento delle riduzioni suppletive stabilite dal diritto federale nel caso di esaurimento del
-contingente federale. Il richiedente si sottomette al piano delle pigioni ed alle condizioni generali,
-secondo il diritto federale.
-Norme transitorie
-1Con l’entrata in vigore di questa legge non sono più concessi sussidi in base al decreto
-Art. 45
-legislativo concernente il rinnovo di abitazioni del 12 settembre 1978.
-2Rimangono riservati i sussidi già promessi.
-37
+<sup>2</sup> L’inizio anticipato è permesso previa autorizzazione del Dipartimento.
 
-Numero dell’art. modificato dalla L 16.2.1993; in vigore dal 6.4.1993 - BU 1993, 129; introdotto dalla L
-11.3.1991 - BU 1991, 114.
-38
-Art. introdotto dalla L 21.12.1994; in vigore dal 3.2.1995 - BU 1995, 54.
-39
-Norma transitoria: v. BU 1995, 54; testo completo, nota a fine legge.
-40
-Art. modificato dalla L 22.5.1989; in vigore dal 1.1.1989 - BU 1989, 203; precedente modifica: BU
-1987, 68.
+<sup>3</sup> L’acquisto di un alloggio in proprietà per piani o di una casa unifamiliare già esistente o in costruzione prima che sia emanata la decisione di sussidiamento, dev’essere preventivamente autorizzato dal Dipartimento.
 
-8
+<sup>4</sup> Il sussidio previsto al capitolo III è pure concesso per i casi di rigore stabiliti dall’autorità federale dall’entrata in vigore della legge.[^34]
 
-3Il sussidio di cui agli art. 5 e 6 è concesso per le abitazioni a pigione moderata già beneficianti
+<sup>5</sup> L’acquisto di stabili esistenti da parte di enti pubblici e di imprenditori ed organizzazioni della costruzione di abitazioni di pubblica utilità, prima che sia emanata la decisione di sussidiamento, dev’essere preventivamente autorizzato dal Dipartimento.[^35]
 
-delle riduzioni suppletive del diritto federale all’entrata in vigore della legge, qualora il permesso di
-41
-abitabilità sia concesso dopo l’entrata in vigore della presente legge.
-42
+###### Art. 40 Ricorsi
 
-Art. 45a La partecipazione dei Comuni per le abitazioni sussidiate dall’entrata in vigore della
-legge in base ai capitoli II e III, è assunta dal Cantone con l’entrata in vigore della presente
-modificazione.
-43
+<sup>1</sup> Contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato.
 
-Art. 45b 1Per le abitazioni sussidiate in base al capitolo IV della legge fino al momento
-dell’entrata in vigore della presente modificazione non è applicabile l’art. 18 bis.
-2Sono per contro applicabili:
-a) nel caso in cui un’abitazione rinnovata è utilizzata da persone che non soddisfano le condizioni
-personali o finanziarie o rimane vuota, il proprietario è tenuto a pagare un interesse
-sull’importo del sussidio percepito al tasso dell’ipoteca di I. grado, per il periodo
-corrispondente;
-b) al proprietario dell’abitazione rinnovata da esso stesso utilizzata è data la possibilità di:
-- pagare gli interessi di cui alla lett. a;
-- o rimborsare il sussidio pro-rata;
-c) qualora vi sia distrazione dalla destinazione è chiesto il rimborso pro-rata del sussidio.
-44
+<sup>2</sup> Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.[^36]
 
-Art. 45c 1Per le abitazioni locative che hanno beneficiato del sussidio decennale dell’1,2%
-all’anno in base all’art. 5 prima della modifica del 6 febbraio 1993, è concesso un sussidio
-complementare del 3,2% dell’investimento necessario, così ripartito:
-a) 0,8% dall’11° al 13° anno;
-b) 0,4% dal 14° al 15° anno.
-2Per gli alloggi occupati da anziani e invalidi che hanno beneficiato del sussidio decennale
-dell’1,7% all’anno in base all’art. 6 prima della modifica del 16 febbraio 1993, è concesso un
-sussidio complementare del 4,8% dell’investimento necessario, così ripartito:
-a) 1,2% dall’11° al 13° anno;
-b) 0,6% dal 14° al 15° anno.
-45
+<sup>3</sup> La procedura è retta dalla legge sulla procedura amministrativa del 24 settembre 2013.[^37]
 
-Art. 45d Per le abitazioni locative rinnovate che hanno beneficiato del sussidio decennale in
-base all’art. 15 prima della modifica del 16 febbraio 1993, è concesso un sussidio complementare
-del 3,2% dei costi d’investimento, così ripartito:
-a) 0,8% dall’11° al 13° anno;
-b) 0,4% dal 14° al 15° anno.
-Entrata in vigore
-1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è
-Art. 46
-pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa l’entrata in vigore.46
-N.B. Norma transitoria
-BU 1995, 54 (21 dicembre 1994)
-L’art. 43a si applica a tutte le domande pendenti per le quali non è ancora stata emessa la
-promessa di sussidi a partire dal 3.2.1995.
+###### Art. 41 Cumulo con altri sussidi cantonali
 
-Pubblicato nel BU 1985, 447.
+<sup>1</sup> I sussidi concessi in base alla presente legge non sono cumulativi con altri sussidi cantonali, fatta eccezione per quelli concessi secondo il decreto legislativo sulla protezione delle bellezze naturali.
 
-41
+<sup>2</sup> Nel caso di accesso alla proprietà tramite l’acquisto e il contemporaneo rinnovo di un’abitazione il sussidio è concesso unicamente in base al capitolo III.
 
-Cpv. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 203.
-Numero dell’art. modificato dalla L 16.2.1993; in vigore dal 6.4.1993 - BU 1993, 129; introdotto dalla L
-22.5.1989 - BU 1989, 203.
-43
-Numero dell’art. modificato dalla L 16.2.1993; in vigore dal 6.4.1993 - BU 1993, 129; introdotto dalla L
-22.5.1989 - BU 1989, 203.
-44
-Art. introdotto dalla L 12.3.1996; in vigore dal 1.1.1996 - BU 1996, 94.
-45
-Art. introdotto dalla L 12.3.1996; in vigore dal 1.1.1996 - BU 1996, 94.
-46
-Entrata in vigore: 1° gennaio 1986 - BU 1985, 447.
-42
+###### Art. 41a[^38] Competenze comunali
 
-9
+<sup>1</sup> I Comuni possono utilizzare dei crediti-quadro per l’acquisto di immobili nell’ambito di una politica volta al mantenimento di un’offerta adeguata di alloggi a pigione moderata.
+
+<sup>2</sup> La possibilità di utilizzare lo strumento del credito-quadro deve essere contenuta nel regolamento comunale che deve inoltre precisare:
+
+- a) l’ammontare globale massimo del credito-quadro;
+- b) l’autorità competente per la suddivisione in singoli crediti d’opera;
+- c) il termine massimo di perenzione del credito-quadro.
+
+# Capitolo XI Norme finali e abrogative
+
+###### Art. 42 Obbligo di informare
+
+Chi chiede un aiuto previsto nella presente legge deve fornire qualsiasi informazione e, su domanda, consentire l’esame dei libri, conteggi ed altri documenti.
+
+###### Art. 43 Rifiuto, revoca e restituzione dei sussidi
+
+<sup>1</sup> Il Consiglio di Stato può rifiutare, revocare od ordinare la restituzione dei sussidi quando:
+
+- a) il beneficiario non ottempera alle disposizioni di questa legge o non fornisce le informazioni richieste;
+- b) il sussidio è stato utilizzato per uno scopo diverso da quello per cui fu concesso;
+- c) il sussidio è stato ottenuto con informazioni inveritiere.
+
+<sup>2</sup> È riservata l’azione penale.
+
+###### Art. 43a[^39][^40] Rifiuto per inadempimento di – obblighi fiscali e sociali – a) richiedenti
+
+<sup>1</sup> Il Consiglio di Stato rifiuta il sussidio se il richiedente, al momento del deposito della domanda, non ha assolto i seguenti obblighi:
+
+- a) pagamento delle imposte cantonali a dipendenza di tassazioni cresciute in giudicato;
+- b) pagamento, se esercita attività in proprio, dei contributi AVS/AI/IPG e LPP, rispettivamente riversamento delle trattenute d’imposta alla fonte dei dipendenti.
+
+*b) prestatori d’opera*
+
+<sup>2</sup> Il sussidio per la costruzione di abitazioni è pure rifiutato se, al momento dell’aggiudicazione dei lavori, il richiedente fa capo ad un’impresa iscritta all’albo, conformemente alla legge sull’esercizio della professione d’impresario costruttore, che non ha adempiuto agli obblighi fiscali e sociali previsti dal capoverso 1.
+
+*c) verifica*
+
+<sup>3</sup> Il pagamento delle imposte e dei contributi sociali dev’essere comprovato dal richiedente, per sé e per il prestatore d’opera, attraverso la produzione di un attestato, secondo le modalità fissate dal Dipartimento.
+
+###### Art. 44[^41] Cumulo con gli aiuti federali
+
+<sup>1</sup> La concessione degli aiuti cantonali in base agli articoli 5, 6, 11 e 15 della presente legge è vincolata all’ottenimento delle riduzioni suppletive stabilite dal diritto federale.
+
+<sup>2</sup> Il sussidio di cui agli articoli 5 e 6 è pure concesso qualora un terzo si sostituisce alla Confederazione per le anticipazioni rimborsabili e si sottomette al piano delle pigioni ed alle condizioni generali, secondo il diritto federale. Le riduzioni suppletive non concesse dalla Confederazione sono assunte dal Cantone.
+
+<sup>3</sup> La concessione del sussidio di cui all’art. 15, per le abitazioni locative, non è vincolata all’ottenimento delle riduzioni suppletive stabilite dal diritto federale nel caso di esaurimento del contingente federale. Il richiedente si sottomette al piano delle pigioni ed alle condizioni generali, secondo il diritto federale.
+
+###### Art. 45 Norme transitorie
+
+<sup>1</sup> Con l’entrata in vigore di questa legge non sono più concessi sussidi in base al decreto legislativo concernente il rinnovo di abitazioni del 12 settembre 1978.
+
+<sup>2</sup> Rimangono riservati i sussidi già promessi.
+
+<sup>3</sup> Il sussidio di cui agli art. 5 e 6 è concesso per le abitazioni a pigione moderata già beneficianti delle riduzioni suppletive del diritto federale all’entrata in vigore della legge, qualora il permesso di abitabilità sia concesso dopo l’entrata in vigore della presente legge.[^42]
+
+###### Art. 45a[^43]
+
+La partecipazione dei Comuni per le abitazioni sussidiate dall’entrata in vigore della legge in base ai capitoli II e III, è assunta dal Cantone con l’entrata in vigore della presente modificazione.
+
+###### Art. 45b[^44]
+
+<sup>1</sup> Per le abitazioni sussidiate in base al capitolo IV della legge fino al momento dell’entrata in vigore della presente modificazione non è applicabile l’art. 18 bis.
+
+<sup>2</sup> Sono per contro applicabili:
+
+- a) nel caso in cui un’abitazione rinnovata è utilizzata da persone che non soddisfano le condizioni personali o finanziarie o rimane vuota, il proprietario è tenuto a pagare un interesse sull’importo del sussidio percepito al tasso dell’ipoteca di I. grado, per il periodo corrispondente;
+- b) al proprietario dell’abitazione rinnovata da esso stesso utilizzata è data la possibilità di:
+  - pagare gli interessi di cui alla lett. a;
+  - o rimborsare il sussidio pro-rata;
+- c) qualora vi sia distrazione dalla destinazione è chiesto il rimborso pro-rata del sussidio.
+
+###### Art. 45c[^45]
+
+<sup>1</sup> Per le abitazioni locative che hanno beneficiato del sussidio decennale dell’1,2% all’anno in base all’art. 5 prima della modifica del 6 febbraio 1993, è concesso un sussidio complementare del 3,2% dell’investimento necessario, così ripartito:
+
+- a) 0,8% dall’11° al 13° anno;
+- b) 0,4% dal 14° al 15° anno.
+
+<sup>2</sup> Per gli alloggi occupati da anziani e invalidi che hanno beneficiato del sussidio decennale dell’1,7% all’anno in base all’art. 6 prima della modifica del 16 febbraio 1993, è concesso un sussidio complementare del 4,8% dell’investimento necessario, così ripartito:
+
+- a) 1,2% dall’11° al 13° anno;
+- b) 0,6% dal 14° al 15° anno.
+
+###### Art. 45d[^46]
+
+Per le abitazioni locative rinnovate che hanno beneficiato del sussidio decennale in base all’art. 15 prima della modifica del 16 febbraio 1993, è concesso un sussidio complementare del 3,2% dei costi d’investimento, così ripartito:
+
+- a) 0,8% dall’11° al 13° anno;
+- b) 0,4% dal 14° al 15° anno.
+
+###### Art. 46 Entrata in vigore
+
+<sup>1</sup> Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi.
+
+<sup>2</sup> Il Consiglio di Stato ne fissa l’entrata in vigore.[^47]
+
+**N.B. Norma transitoria**
+
+- BU 1995, 54 (21 dicembre 1994)
+
+L’art. 43a si applica a tutte le domande pendenti per le quali non è ancora stata emessa la promessa di sussidi a partire dal 3.2.1995.
+
+Pubblicato nel BU **1985**, 447.
+
+[^1]: Art. modificato dalla L 22.5.1989; in vigore dal 1.1.1989 - BU 1989, 203.
+[^2]: Lett. introdotta dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 203.
+[^3]: Cpv. modificato dalla L 16.2.1993; in vigore dal 6.4.1993 - BU 1993, 129.
+[^4]: Cpv. modificato dalla L 16.2.1993; in vigore dal 6.4.1993 - BU 1993, 129.
+[^5]: Cpv. introdotto dalla L 16.2.1993; in vigore dal 6.4.1993 - BU 1993, 129.
+[^6]: Art. abrogato dalla L 22.5.1989; in vigore dal 1.1.1989 - BU 1989, 203.
+[^7]: Cpv. modificato dalla L 16.2.1993; in vigore dal 6.4.1993 - BU 1993, 129.
+[^8]: Cpv. introdotto dalla L 16.2.1993; in vigore dal 6.4.1993 - BU 1993, 129.
+[^9]: Art. abrogato dalla L 22.5.1989; in vigore dal 1.1.1989 - BU 1989, 203.
+[^10]: Cpv. modificato dalla L 16.2.1993; in vigore dal 6.4.1993 - BU 1993, 129; precedenti modifiche: BU 1987, 68; BU 1989, 203.
+[^11]: Cpv. introdotto dalla L 16.2.1993; in vigore dal 6.4.1993 - BU 1993, 129.
+[^12]: Cpv. introdotto dalla L 16.2.1993; in vigore dal 6.4.1993 - BU 1993, 129.
+[^13]: Nota marginale modificata dalla L 16.2.1993; in vigore dal 6.4.1993 - BU 1993, 129.
+[^14]: Numero dell’art. modificato dalla L 16.2.1993; in vigore dal 6.4.1993 - BU 1993, 129; introdotto dalla L 22.5.1989 - BU 1989, 203.
+[^15]: Nota marginale modificata dalla L 16.2.1993; in vigore dal 6.4.1993 - BU 1993, 129.
+[^16]: Numero dell’art. modificato dalla L 16.2.1993; in vigore dal 6.4.1993 - BU 1993, 129; introdotto dalla L 22.5.1989 - BU 1989, 203.
+[^17]: Art. introdotto dalla L 16.2.1993; in vigore dal 6.4.1993 - BU 1993, 129.
+[^18]: Art. introdotto dalla L 16.2.1993; in vigore dal 6.4.1993 - BU 1993, 129.
+[^19]: Art. abrogato dalla L 22.5.1989; in vigore dal 1.1.1989 - BU 1989, 203; precedente modifica: BU 1987, 68.
+[^20]: Art. modificato dalla L 22.5.1989; in vigore dal 1.1.1989 - BU 1989, 203.
+[^21]: Art. introdotto dalla L 10.2.1987; in vigore dal 1.1986 - BU 1987, 68.
+[^22]: Art. abrogato dalla L 22.5.1989; in vigore dal 1.1.1989 - BU 1989, 203; precedente modifica: BU 1987, 68.
+[^23]: Art. introdotto dalla L 22.5.1989; in vigore dal 1.1.1989 - BU 1989, 203.
+[^24]: Art. abrogato dalla L 22.5.1989; in vigore dal 1.1.1989 - BU 1989, 203.
+[^25]: Cpv. modificato dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 581.
+[^26]: Cpv. modificato dalla L 9.3.1999; in vigore dal 1.1.1997 - BU 1999, 133.
+[^27]: Capitolo introdotto dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 203.
+[^28]: Numero dell’art. modificato dalla L 16.2.1993; in vigore dal 6.4.1993 - BU 1993, 129; introdotto dalla L 11.3.1991 - BU 1991, 114.
+[^29]: Numero dell’art. modificato dalla L 16.2.1993; in vigore dal 6.4.1993 - BU 1993, 129; introdotto dalla L 11.3.1991 - BU 1991, 114.
+[^30]: Cpv. modificato dalla L 22.5.1989; in vigore dal 1.1.1989 - BU 1989, 203.
+[^31]: Cpv. abrogato dalla L 22.5.1989; in vigore dal 1.1.1989 - BU 1989, 203.
+[^32]: Numero dell’art. modificato dalla L 16.2.1993; in vigore dal 6.4.1993 - BU 1993, 129; introdotto dalla L 22.5.1989 - BU 1989, 203.
+[^33]: Lett. abrogata dalla L 2.2.1998; in vigore dal 31.3.1998 - BU 1998, 84.
+[^34]: Cpv. introdotto dalla L 10.2.1987; in vigore dal 1.1986 - BU 1987, 68.
+[^35]: Cpv. introdotto dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 203.
+[^36]: Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 32.
+[^37]: Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 481.
+[^38]: Numero dell’art. modificato dalla L 16.2.1993; in vigore dal 6.4.1993 - BU 1993, 129; introdotto dalla L 11.3.1991 - BU 1991, 114.
+[^39]: Art. introdotto dalla L 21.12.1994; in vigore dal 3.2.1995 - BU 1995, 54.
+[^40]: Norma transitoria: v. BU 1995, 54; testo completo, nota a fine legge.
+[^41]: Art. modificato dalla L 22.5.1989; in vigore dal 1.1.1989 - BU 1989, 203; precedente modifica: BU 1987, 68.
+[^42]: Cpv. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 203.
+[^43]: Numero dell’art. modificato dalla L 16.2.1993; in vigore dal 6.4.1993 - BU 1993, 129; introdotto dalla L 22.5.1989 - BU 1989, 203.
+[^44]: Numero dell’art. modificato dalla L 16.2.1993; in vigore dal 6.4.1993 - BU 1993, 129; introdotto dalla L 22.5.1989 - BU 1989, 203.
+[^45]: Art. introdotto dalla L 12.3.1996; in vigore dal 1.1.1996 - BU 1996, 94.
+[^46]: Art. introdotto dalla L 12.3.1996; in vigore dal 1.1.1996 - BU 1996, 94.
+[^47]: Entrata in vigore: 1° gennaio 1986 - BU 1985, 447.
