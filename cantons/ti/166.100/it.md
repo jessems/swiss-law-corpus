@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "166.100"
 title: "Legge sulla responsabilità civile degli enti pubblici e degli agenti pubblici"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/108438/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/108441/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20435"
 format: "pdf"
 ---
@@ -68,8 +68,6 @@ Lett. in vigore dal 1.7.1990 - BU 1989, 342.
 Lett. in vigore dal 1.7.1990 - BU 1989, 342.
 2
 
-1
-
 3Il danneggiato non ha azione contro l’agente pubblico.
 
 b) Casi particolari
@@ -131,8 +129,6 @@ con intenzione o per colpa grave ai propri doveri di servizio.
 
 Cpv. in vigore dal 1.7.1990 - BU 1989, 342.
 
-2
-
 II Regresso verso l’agente pubblico
 Art. 14
 L’ente pubblico che ha risarcito il danneggiato ha il diritto di regresso contro il proprio
@@ -192,22 +188,21 @@ Codice di procedura civile; le azioni contro Stato si propongono al foro del cap
 
 Lett. in vigore dal 1.7.1990 - BU 1989, 342.
 
-3
-
 domicilio nel Cantone dell’attore; le azioni contro gli altri enti pubblici si propongono al foro della sede
 6
 dell’ente pubblico convenuto.
 2Per le azioni contro l’agente pubblico e di regresso tra enti pubblici è competente il Tribunale
-cantonale amministrativo quale istanza unica, che applica la legge di procedura per le cause
-amministrative.
-3…7
+cantonale amministrativo quale istanza unica, che applica la legge sulla procedura amministrativa del
+7
+24 settembre 2013.
+3…8
 d) Procedimento penale
 1In caso di procedimento penale, l’ente pubblico può costituirsi parte civile.
 Art. 23
 2Contro la decisione sul risarcimento l’agente pubblico e l’ente pubblico hanno diritto di ricorso al
 Tribunale cantonale amministrativo.
 3I termini per il ricorso decorrono dalla scadenza del termine per il ricorso alla Corte di appello e di
-8
+9
 revisione penale o dall’intimazione della sentenza della Corte di appello e di revisione penale.
 e) Cognizione
 1In un procedimento per responsabilità non può essere riesaminata la legittimità di
@@ -246,17 +241,16 @@ Diritto suppletivo, abrogato e temporale
 a) Diritto suppletivo
 Art. 29
 Il diritto privato federale si applica a titolo suppletivo.
-
 6
 
 Cpv. modificato dalla L 28.1.2002; in vigore dal 29.3.2002 - BU 2002, 81.
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 480.
+8
 Cpv. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 24; precedente modifica: BU 1992, 218
 e 243.
-8
+9
 Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 253.
 7
-
-4
 
 b) Modifiche di altre leggi
 Art. 30
@@ -270,7 +264,7 @@ Con l’entrata in vigore della presente legge sono abrogati:
 a) gli art. 32, 33 cpv. 2 e 34 del Codice di procedura civile del 17 febbraio 1971;
 b) le norme della legge sulla responsabilità del Consiglio di Stato del 28 maggio 1841 in quanto in
 contrasto con la presente legge;
-9
+10
 c) ...
 d) Entrata in vigore
 1La presente legge si applica agli eventi dannosi verificatisi dopo la sua entrata in vigore.
@@ -292,15 +286,13 @@ gennaio 1990, riservato quanto disposto dal seguente punto 2.
 L’entrata in vigore dell’art. 1 cpv. 1 lett. b), c) e d), dell’art. 4 cpv. 2 e dell’art. 20 cpv. 2 lett. b) della
 legge sulla responsabilità civile degli enti pubblici e degli agenti pubblici è fissata al 1° luglio 1990.
 L’entrata in vigore dell’art. 22 cpv. 3 della legge sulla responsabilità civile degli enti pubblici e degli
-10
+11
 agenti pubblici viene differita a una data ancora da stabilire.
 
 Pubblicata nel BU 1989, 337.
 
-9
 10
+11
 
 Lett. abrogata dalla L 2.2.1999; in vigore dal 1.5.2000 - BU 2000, 129.
 Cpv. in vigore dal 26.6.1992 - BU 1992, 218 e 243.
-
-5
