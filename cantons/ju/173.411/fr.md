@@ -1,10 +1,10 @@
 ---
 jurisdiction: "JU"
 number: "173.411"
-title: "Décret concernant le traitement des magistrats, fonctionnaires et employés de la République et Canton du Jura"
+title: "Décret sur les traitements du personnel de l'Etat"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/49186/fr"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/49188/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9283"
 format: "pdf"
 ---
@@ -12,717 +12,865 @@ format: "pdf"
 173.411
 
 Décret
-concernant le traitement des magistrats, fonctionnaires et
-employés de la République et Canton du Jura1)
-du 6 décembre 1978
+sur les traitements du personnel de l'Etat
+du 18 décembre 2013
 
-L'Assemblée constituante de la République et Canton du Jura,
-vu l'article 3 des dispositions finales et transitoires de la Constitution
-cantonale2),
-vu les articles 35 et 37 de la loi du 26 octobre 1978 sur le statut des
-magistrats, fonctionnaires et employés de la République et Canton du Jura3)4),
+Les articles 16, 19, 20, 22, alinéa 1, 32, 38 et 40, chiffres 5 et 6, sont en
+vigueur depuis le 1er mars 2014.
+Les autres articles entreront en vigueur le 1er janvier 2015.
+Le décret du 6 décembre 1978 concernant le traitement des magistrats,
+fonctionnaires et employés de la République et Canton du Jura reste valable
+en 2014.
+
+Le Parlement de la République et Canton du Jura,
+vu l'article 44 de la loi du 22 septembre 2010 sur le personnel de l'Etat1),
 arrête :
 
-Structure des
-traitements
+SECTION 1 : Dispositions générales
+Champ
+d’application
 
-Article premier5) 1 Le traitement des magistrats, des fonctionnaires et des
-employés comprend :
-a) le traitement de base (art. 3);
-b) …6)
-c) les allocations familiales (art. 7);7)
-d) les prestations en nature (art. 12);
-e) les indemnités spéciales (art. 13);
-f) la contribution de l'Etat aux assurances sociales et au régime des
-allocations familiales.7)
-2
+Article premier Le présent décret est applicable à l’évaluation et à la
+classification des fonctions ainsi qu'à la rémunération du personnel de l’Etat.
 
-Le traitement est versé chaque mois.
+Terminologie
 
-3
+Art. 2 Les termes désignant des personnes dans le présent décret
+s'appliquent indifféremment aux femmes et aux hommes.
 
-Droit au
-traitement
+Principes de
+rémunération
 
-Le droit au traitement court du jour de l'entrée au service de l'Etat et cesse le
-jour où ce service prend fin; les dispositions relatives à la jouissance du
-traitement après décès sont réservées.
-Art. 28)
+Art. 3 Le présent décret se fonde sur les principes de rémunération suivants :
+a) le maintien de l'attractivité de l’Etat en qualité d'employeur;
+b) la prise en compte de la situation du marché du travail, de la situation
+financière de l’Etat et de la situation économique et sociale;
+c) la détermination du salaire en tenant compte, pour la classe de
+traitement, de la fonction, pour les annuités, de la durée des rapports de
+service et de l'expérience et, pour les primes, des prestations de
+l'employé.
 
 1
 
 173.411
 
+SECTION 2 : Traitements
+Eléments du
+traitement
+
+Art. 4 La rémunération du personnel de l'Etat comprend les éléments
+suivants :
+a) le traitement de base;
+b) les allocations familiales;
+c) les allocations spécifiques : notamment l'allocation de suppléance, la
+prime, la rétribution de tâches particulières, la gratification de fidélité;
+d) la contribution de l'employeur aux assurances sociales;
+e) les prestations en nature;
+f) les indemnités.
+
 Classes de
 traitement
 
-Art. 35)9) 1 Le traitement annuel de base des magistrats, des fonctionnaires
-et des employés, calculé pour douze mois, est déterminé par les classes
-suivantes :
+Art. 5 1 Le traitement annuel brut du personnel de l’Etat pour un emploi à
+plein temps, treizième mois compris, est déterminé par les classes de
+traitement suivantes :
 Classes
 
 Minimum
-Francs
-
-Classe 1
-Classe 2
-Classe 3
-Classe 4
-Classe 5
-Classe 6
-Classe 7
-Classe 8
-Classe 9
-Classe 10
-Classe 11
-Classe 12
-Classe 13
-Classe 14
-Classe 15
-Classe 16
-Classe 17
-Classe 18
-Classe 19
-Classe 20
-Classe 21
-Classe 22
-Classe 23
-Classe 24
-Classe 25
-
-43 877.55
-45 860.30
-47 937.00
-50 109.95
-52 383.60
-54 760.20
-57 249.75
-59 853.50
-62 575.85
-62 425.70
-68 407.65
-71 527.20
-74 791.10
-78 206.10
-81 778.70
-85 515.95
-89 427.70
-93 520.70
-97 800.55
-102 280.70
-106 966.75
-111 869.85
-117 000.10
-122 367.60
-127 984.50
+en francs
 
 Maximum
-Francs
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
+en francs
+
+Classe 1
+
+46'150.00
+
 à
 
-56 747.40
-59 326.50
-62 025.35
-64 849.50
-67 804.55
-70 896.10
-74 130.90
-77 514.50
-81 054.80
-84 759.55
-88 666.80
-92 691.60
-96 934.50
-101 374.40
-106 019.05
-110 877.35
-115 962.85
-121 283.30
-126 846.60
-132 671.70
-138 764.20
-145 137.55
-151 806.35
-158 785.05
-165 947.25
+66'456.00
 
-Ces traitements annuels de base s'entendent à l'indice 102.6 des prix à la
-consommation (base de référence de 100 points de décembre 2005).
-A compter du 1er janvier 2009, les montants de l'échelle des traitements 2009
-sont réduits d'un quarante-deuxième afin de compenser la réduction de
-l'horaire de travail.29)
-2
+Classe 2
 
-Le Gouvernement détermine la classification des emplois dans l'échelle des
-traitements en se fondant sur le résultat de la procédure d'évaluation; il peut
-s'en écarter dans des cas particuliers.
+48'240.10
 
-3
+à
 
-Il publie les cotations et les classes de traitement attribuées.
+69'465.70
+
+Classe 3
+
+50'424.80
+
+à
+
+72'611.75
+
+Classe 4
+
+52'708.50
+
+à
+
+75'900.20
+
+Classe 5
+
+55'095.60
+
+à
+
+79'337.65
+
+Classe 6
+
+57'590.80
+
+à
+
+82'930.75
+
+Classe 7
+
+60'199.00
+
+à
+
+86'686.60
+
+Classe 8
+
+62'925.35
+
+à
+
+90'612.50
+
+Classe 9
+
+65'775.20
+
+à
+
+94'716.25
+
+Classe 10
+
+68'754.05
+
+à
+
+99'005.85
+
+Classe 11
+
+71'867.85
+
+à
+
+103'489.70
+
+Classe 12
+
+75'122.60
+
+à
+
+108'176.60
+
+Classe 13
+
+78'524.85
+
+à
+
+113'075.80
+
+Classe 14
+
+82'081.15
+
+à
+
+118'196.85
+
+Classe 15
+
+85'798.50
+
+à
+
+123'549.85
+
+Classe 16
+
+89'684.25
+
+à
+
+129'145.25
+
+Classe 17
+
+93'745.90
+
+à
+
+134'994.10
+
+Classe 18
+
+97'991.55
+
+à
+
+141'107.80
+
+Classe 19
+
+102'429.45
+
+à
+
+147'498.40
+
+Classe 20
+
+107'068.35
+
+à
+
+154'178.45
 
 2
 
 173.411
+Classe 21
 
-Art. 3a10) 1 L'évaluation des emplois est confiée à une commission dans
-laquelle le personnel est équitablement représenté.
+111'917.35
+
+à
+
+161'161.00
+
+Classe 22
+
+116'985.95
+
+à
+
+168'459.75
+
+Classe 23
+
+122'284.10
+
+à
+
+176'089.10
+
+Classe 24
+
+127'822.20
+
+à
+
+184'063.95
+
+Classe 25
+
+133'611.10
+
+à
+
+192'400.00
+
 2
 
-Le Gouvernement détermine, par voie de règlement, la constitution et les
-compétences de la commission d'évaluation ainsi que les procédures
-auxquelles elle est soumise.
-Compétence du
-Gouvernement
-
-Art. 45) 1 Le Gouvernement détermine les modalités d'engagement et de
-rétribution du personnel occupé à temps partiel, à titre auxiliaire ou
-temporaire, dans le cadre de l'article premier, alinéas 4 et 5, de la loi sur le
-statut des magistrats, fonctionnaires et employés de la République et Canton
-du Jura; il décide de la rémunération des stagiaires et de toutes autres
-personnes ne pouvant se réclamer d'une fonction assortie d'une classe de
-l'échelle des traitements.
-2
-
-La classe de traitement attribuée à une fonction de la police cantonale
-s'entend pour le grade inférieur admis pour cette fonction; l'octroi d'un grade
-plus élevé entraîne, dès le début de l'année suivante, l'accession à la classe
-de traitement immédiatement supérieure.
+Chaque classe de traitement est divisée en vingt-cinq paliers, appelés
+annuités, dont le minimum et le maximum sont fixés à l'alinéa 1. Les écarts
+entre chaque palier sont fixés par le Gouvernement sur la base d'une
+progression logarithmique.
 3
 
-La classification et le traitement du personnel des unités hospitalières
-cantonales ne sont pas soumis au présent décret. Basés sur les conditions
-en vigueur dans les hôpitaux jurassiens, ils sont déterminés par une
-procédure d'évaluation particulière et approuvés par le Gouvernement ou le
-département désigné par lui11).
-Classe d'attente
+Le treizième salaire est versé en proportion de l'activité exercée durant
+l'année.
+Echéances
 
-Art. 4a12) 1 La rémunération de personnes nouvellement engagées est
-arrêtée à la classe inférieure à celle de la fonction considérée (classe
-d'attente) :
-a) durant l'engagement préalable précédant la nomination au sens de
-l'article 5 de la loi sur le statut des magistrats, fonctionnaires et employés
-de la République et Canton du Jura;
-b) durant la période de douze mois si les rapports de service sont régis par
-un contrat de travail.
+Art. 6 1 Les traitements sont versés chaque mois. Demeurent réservées les
+situations particulières pour lesquelles d'autres échéances peuvent être
+appliquées.
 2
 
-La classe d'attente ne s'applique pas aux magistrats.
+Le treizième salaire est versé au mois de décembre ou, le cas échéant, lors
+de la fin de l'activité de l'employé.
+Adaptation au
+coût de la vie
 
-3
-
-Le Gouvernement peut prendre en compte, au moment de l'engagement ou
-postérieurement à celui-ci, une expérience professionnelle particulière, et
-octroyer, à la personne engagée, une ou plusieurs annuités de la classe
-d'attente.
-
-3
-
-173.411
-
-4
-
-A l'expiration des périodes mentionnées au premier alinéa, les personnes
-qui ont donné satisfaction accèdent à la classe correspondant à leur fonction
-selon la classification des emplois (classe de fonction). Elles y débutent à la
-même annuité que celle dont elles bénéficiaient dans la classe d'attente.
-
-5
-
-Le traitement des personnes devant acquérir, en cours d'emploi, la
-formation de base requise pour une fonction considérée, est diminué d'une
-classe par année de formation; la classe de fonction est attribuée dès le
-début de l'année qui suit l'achèvement de la formation acquise en cours
-d'emploi.
-
-Augmentations
-annuelles
-
-Art. 55) 1 Les augmentations annuelles des traitements de base des
-magistrats, fonctionnaires et employés interviennent de la manière suivante :
-a) une augmentation annuelle correspondant à un dixième de la différence
-entre le minimum et le maximum de la classe attribuée est octroyée au
-début de chaque année civile suivant celle de la nomination, et ce jusqu'à
-acquisition totale de huit augmentations annuelles;
-b) la neuvième augmentation annuelle est attribuée dès le début de la
-troisième année suivant l'échéance de l'augmentation précédente;
-c) la dixième augmentation annuelle est versée dès le début de la
-cinquième année suivant l'échéance de l'augmentation précédente.
+Art. 7 1 Le Gouvernement peut adapter, par voie d'arrêté, les traitements au
+coût de la vie.
 2
 
-Il est loisible au Gouvernement de tenir compte, au moment de la
-nomination, d'une expérience professionnelle particulière et d'octroyer au
-fonctionnaire désigné une ou plusieurs augmentations annuelles s'ajoutant
-au traitement initial prévu pour la fonction.
-3
+L'adaptation intervient annuellement, au mois de janvier, sur la base de
+l'indice des prix à la consommation du mois de juillet précédent.
+Barèmes
+particuliers
 
-Postérieurement à la nomination, le Gouvernement peut, à titre
-exceptionnel, au vu de l'excellence ou, au contraire, de l'insuffisance
-caractérisée des prestations d'un fonctionnaire, lui attribuer plus d'une
-augmentation annuelle ou lui refuser l'augmentation normalement échue.
-
-Traitement et
-augmentations
-annuelles en cas
-d'engagement
-interne et de
-réévaluation de
-fonction
-
-Art. 5a28) 1 Lors de l'engagement d'un candidat qui est déjà au service de
-l'Etat, le nouveau traitement du titulaire se détermine comme suit :
-accession immédiate à la nouvelle classe de fonction;
-détermination des annuités selon la règle suivante : adjonction, dans
-l'ancienne classe, de la valeur d'une annuité par classe d'écart entre
-l'ancienne classe de fonction et la nouvelle, et passage dans la nouvelle
-classe à l'annuité qui, pour son montant, est immédiatement supérieure.
-Les échéances au sens de l'article 5, alinéa 1, lettres b et c, s'appliquent
-dans tous les cas.
-
-4
-
-173.411
-
-2
-
-Lorsqu'une fonction est réévaluée d'une ou plusieurs classes, le nouveau
-traitement du titulaire se détermine comme suit :
-accession à la nouvelle classe de traitement le 1er janvier qui suit la décision
-par laquelle la fonction est réévaluée ou à une autre date fixée par le
-Gouvernement;
-détermination des annuités selon la règle suivante : adjonction de la valeur
-d'une annuité à l'annuité acquise dans l'ancienne classe et passage dans la
-nouvelle classe à l'annuité qui, pour son montant, est immédiatement
-supérieure. Les échéances au sens de l'article 5, alinéa 1, lettres b et c,
-s'appliquent dans tous les cas.
-Allocation de
-couple
-
-Art. 66)
-
-Allocations
-familiales
-
-Art. 77) 1 Les magistrats, fonctionnaires et employés ont droit aux allocations
-familiales prévues par la loi sur les allocations familiales.
-2
-
-L'Etat s'affilie à la Caisse cantonale d'allocations familiales.
-
-Art. 7a13)
-Changements
-
-Art. 814) Les magistrats, fonctionnaires et employés doivent communiquer au
-Service du personnel, par la voie de service et par écrit, toute donnée et tout
-changement de situation liés à l'obtention des allocations familiales.
-Art. 915)
-
-Majoration ou
-réduction de
-traitements
-Allocation
-
-Art. 105) 1 Le Gouvernement détermine les conditions d'octroi et l'importance
-des majorations de traitements ou des allocations spéciales destinées à
-honorer des aptitudes particulières et à rétribuer l'accomplissement de
-tâches supplémentaires ou de suppléance.
-2
-
-Il détermine également les conditions d'application et l'importance des
-réductions de traitements justifiées par une insuffisance de prestations de la
-personne visée.
-
-5
-
-173.411
-
-Gratifications
-d'ancienneté
-
-Art. 1116)9) 1 Après 20, 30 et 40 ans d'activité déployée au service de l'Etat,
-le personnel reçoit une gratification d'ancienneté; cette gratification est égale
-à un traitement mensuel du maximum de la casse 11, majoré des allocations
-de renchérissement échues au moment du versement, toutefois sans aucune
-allocation sociale; elle est proportionnelle au degré d'occupation moyen.17)
-1bis
-
-La gratification n'est toutefois pas versée aux agents qui ont interrompu
-leur activité de leur propre chef dans un but lucratif évident.18)
-2
-
-Les personnes dont les fonctions cessent, après 20 ans de service, pour
-raison d'âge, d'invalidité ou de décès, auront droit, pour chaque année
-complète accomplie depuis la naissance du droit à la précédente
-gratification, à une gratification partielle équivalant au dixième de la
-gratification précisée à l'alinéa 1.
-
-3
-
-En cas de décès, la gratification partielle est versée au conjoint,
-respectivement au partenaire enregistré, ou aux enfants mineurs.27)
-
-4
-
-…19)
+Art. 8 Le Gouvernement arrête la rémunération des apprentis, des stagiaires
+et des autres personnes dont la fonction ne figure pas dans la classification
+des fonctions.
 
 Prestations en
 nature
 
-Art. 12 La valeur des prestations en nature (logement, entretien, chauffage,
-éclairage, etc.) est déduite du traitement. Elle est fixée par le Gouvernement.
+Art. 9 Le Gouvernement arrête la contre-valeur des prestations en nature.
+SECTION 3 : Fixation et évolution du traitement
 
-Indemnités
-spéciales
+Autorité
+compétente
 
-Art. 13 Les indemnités pour travail supplémentaire, de même que celles de
-logement, d'habillement, etc., sont fixées par le Gouvernement.
+Art. 10 L'autorité d'engagement arrête le traitement initial de l'employé,
+conformément aux dispositions de la présente section.
 
-Traitement en
-cas de maladie,
-service militaire,
-etc.
+Traitement initial
 
-Art. 14 Le traitement à payer en cas d'absence pour cause de maladie,
-service militaire, congé ou d'autres motifs, est réglé par le Gouvernement.
+Art. 11
 
-Traitement après
-décès
+1
 
-Art. 15 1 En tant qu'ils étaient à sa charge, les proches d'un agent qui
-décède ont droit à son traitement pendant trois mois encore dès le jour du
-décès. Dans des cas spéciaux, le Gouvernement peut accorder la jouissance
-du traitement aux proches, pour trois mois au maximum, même s'ils n'étaient
-pas entretenus par le défunt.
+Le traitement initial de l'employé est fixé entre le minimum et le
+
+3
+
+173.411
+maximum de la classe ou de l'une des classes attribuées à la fonction.
+L'annuité est déterminée en tenant compte de l'expérience professionnelle et
+personnelle de l'intéressé.
+
+4
+
+173.411
+
 2
 
-Si les proches ne sont pas au bénéfice de prestations de la Caisse de
-pensions de la République et Canton du Jura à teneur des dispositions du
-décret régissant cette institution20), le Gouvernement peut, en cas de besoin
-particulier, étendre la jouissance du traitement de six autres mois encore au
-maximum.
+Lorsque l'intéressé ne dispose pas de la formation ou de l'expérience exigée
+par la description de la fonction et du poste, le traitement initial est arrêté à
+une classe inférieure. Le traitement est adapté, conformément à l'alinéa 1,
+dès que l'intéressé satisfait aux exigences requises. Ses annuités restent
+acquises.
+Augmentation
+annuelle
+a) Principe
+
+Art. 12 L'employé a droit, au 1er janvier, à une augmentation de traitement
+correspondant à une annuité, jusqu'à l'obtention du maximum de sa classe.
+
+b) Refus
+
+Art 13 1 Lorsque les prestations, le comportement ou les aptitudes de
+l'employé ne correspondent pas ou plus aux exigences de la fonction et du
+poste occupé, le Gouvernement peut refuser l'octroi de l'annuité.
+2
+
+La demande de refus de l'annuité ordinaire, dûment motivée, émane en
+principe du supérieur hiérarchique. Elle contient notamment le procès-verbal
+d'un entretien au cours duquel l'employé a pu se déterminer. Elle doit être
+formulée par écrit au Service des ressources humaines, lequel la transmet au
+Gouvernement avec sa détermination.
+3
+
+L'article 87 de la loi du sur le personnel de l'Etat1) demeure réservé.
+
+4
+
+Le refus de l'annuité ordinaire ne peut pas intervenir plus de deux années
+consécutivement, à moins qu'une procédure de licenciement au sens de la loi
+sur le personnel de l'Etat1) ne soit ouverte.
+Allocation de
+suppléance
+
+Art. 14 Le Gouvernement règle, par voie d'ordonnance, l'octroi d'une
+allocation à l'employé qui, en-dehors de ses attributions ordinaires, assume la
+suppléance d'un supérieur hiérarchique.
+
+Prime
+
+Art. 15 1 Le Gouvernement peut allouer une prime en nature ou en espèces à
+un employé ou à un groupe d'employés au vu de l'excellence des prestations
+fournies ou en raison de l'accomplissement d'une tâche dépassant le cadre
+habituel de travail.
+2
+
+Les primes en espèces sont versées en avril suivant l'année de référence.
+
+3
+
+La valeur totale des primes et des gratifications de fidélité selon article 17 ciaprès ne peut excéder, par année et par département, 1 % des salaires totaux
+inscrits au budget du département concerné.
+
+5
+
+173.411
+
+4
+
+La prime en espèces ne peut dépasser 2 000 francs par année et par
+personne. Elle est octroyée sans tenir compte du taux d'activité de l'intéressé.
+
+Rétribution de
+tâches particulières
+
+Art. 16 1 Le Gouvernement dresse la liste des tâches particulières et en
+détermine les conditions et les modalités de rétribution sur proposition de la
+commission paritaire d'évaluation et de classification des fonctions.
+2
+
+Les tâches particulières sont, en principe, rétribuées pour les mois où elles
+sont effectivement exercées.
+Gratification de
+fidélité
+
+Art. 17 1 Après 20, 30 et 40 ans d'activité déployée au service de l'Etat,
+l'employé reçoit une gratification de fidélité.
+2
+
+La gratification est égale à un traitement mensuel du maximum de la classe
+11, majoré des allocations de renchérissement échues au moment du
+versement, toutefois sans aucune allocation sociale; elle est proportionnelle
+au degré d'occupation moyen.
+
+3
+
+L'employé peut convertir l'entier de sa gratification en vacances, à raison de
+quatre semaines, ou la moitié, à raison de deux semaines.
+
+Indemnités
+
+Art. 18 Le Gouvernement peut fixer, par voie d'ordonnance, des indemnités
+pour des obligations imposées à un employé lui causant des frais ou
+inconvénients particuliers.
+SECTION 4 : Evaluation et classification des fonctions
+
+Description,
+évaluation et
+classification
+des fonctions
+
+Art. 19 1 Chaque fonction soumise à la législation sur le personnel de l'Etat
+fait l'objet d'une description, d'une évaluation et d'une classification.
+2
+
+Les critères d’évaluation sont liés aux exigences et aux charges
+intellectuelles, psychosociales, physiques et de responsabilité de la fonction.
+
+3
+
+Le Gouvernement adopte par voie de règlement le système d'évaluation des
+fonctions.
+
+4
+
+Le Gouvernement arrête la classification salariale des fonctions.
+
+5
+
+La liste des fonctions et leur classification sont publiées.
 
 6
 
 173.411
 
+Commission
+d'évaluation et
+de classification
+des fonctions
+
+Art. 20 1 Le Gouvernement dispose d’une commission paritaire d’évaluation
+et de classification des fonctions.
+2
+
+La commission est chargée de procéder à l'évaluation des fonctions et des
+tâches particulières. Elle formule des propositions au Gouvernement
+concernant la description, l’évaluation et la classification des fonctions et des
+tâches particulières. Ses propositions et les rapports qui les accompagnent ne
+sont pas accessibles au public.
 3
 
-Sont considérés comme proches le veuf ou la veuve, le partenaire
-enregistré survivant, les enfants, les père et mère, les petits-enfants, les
-frères et sœurs.27)
+La commission accomplit en outre les autres tâches que lui confie le
+Gouvernement.
 4
 
-Il est loisible à l'Etat de remplacer les prestations en nature par une
-indemnité en espèces.
-Contestations en
-matière de
-traitements
+Le Gouvernement nomme les membres de la commission et détermine son
+mode de fonctionnement. Le Service des ressources humaines en assure la
+présidence ainsi que le secrétariat.
+Evolution du
+poste de travail
 
-Art. 165) 1 Les contestations touchant l'application du présent décret sont
-transmises à une commission de conciliation dont la constitution et les
-compétences sont déterminées par le Gouvernement.
+Art. 21 1 L'employé dont la description de poste ne correspond plus à sa
+fonction peut demander son rattachement à la fonction correspondante.
 2
 
-En cas de litige, elles sont transmises à la Cour administrative, exception
-faite des cas qui, en vertu du Code de procédure administrative21), sont de la
-compétence du Gouvernement.
+La demande peut également émaner de son supérieur hiérarchique.
+
 3
 
-L'article 36 de la loi sur les allocations familiales est applicable lors de
-contestation portant sur les allocations familiales.22)
-Contribution de
-solidarité
+Le Gouvernement statue sur la demande, sur la base du préavis du
+supérieur hiérarchique de l'employé et de la commission paritaire d'évaluation
+et de classification des fonctions.
+SECTION 5 : Nouvelle évaluation et changement de fonction
+Nouvelle
+évaluation
 
-Art. 16a23) 1 Depuis le 1er janvier 1993, une contribution de solidarité est
-prélevée sur les traitements de base adaptés au coût de la vie.
+Art. 22 1 En cas de nouvelle évaluation d'une fonction, le Gouvernement
+arrête le moment auquel celle-ci entre en vigueur. Elle intervient au plus tard
+le 1er janvier de la deuxième année suivant la demande de nouvelle
+évaluation.
 2
 
-Elle se calcule selon le barème suivant :
-Traitement annuel brut
-à
-45 500 francs :
-jusqu'
-52 000 francs :
-de 45 501 à
-65 000 francs :
-de 52 001 à
-78 000 francs :
-de 65 001 à
-100 000 francs :
-de 78 001 à
-120 000 francs :
-de 100 001 à
-à
-120 000 francs :
-supérieur
+L'ensemble des titulaires de la fonction sont colloqués dans la nouvelle
+classe de traitement. Ils sont mis au bénéfice de l'annuité immédiatement
+supérieure au montant obtenu en majorant le salaire nominal individuel de 3%
+par classe supplémentaire attribuée lors de la nouvelle évaluation. Le montant
+obtenu ne peut être inférieur au minimum de la classe considérée.
 
-Contribution de solidarité
-1,00 %
-2,00 %
-2,85 %
-3,20 %
-3,55 %
-4,00 %
-4,25 %
-
-Art. 16b24) 1 A partir du 1er janvier 1996, les taux de la contribution de
-solidarité subissent une diminution annuelle de 25 % selon le tableau
-suivant :
-Année
-
-Diminution cumulée
-
-Taux de prélèvement
-
-1996
-1997
-1998
-1999
-
-25 %
-50 %
-75 %
-100 %
-
-75 %
-50 %
-25 %
-0%
 7
 
 173.411
 
+3
+
+Si la nouvelle évaluation aboutit à une classe de traitement inférieure, les
+titulaires sont mis au bénéfice de l'annuité immédiatement supérieure au
+montant obtenu en réduisant le salaire nominal individuel de 3% par classe de
+différence. Le montant obtenu ne peut excéder le maximum de la classe
+considérée. Le salaire nominal et le renchérissement sont garantis pour une
+durée de deux ans; durant cette période, les titulaires touchent une indemnité
+destinée à compenser la différence entre l'ancien et le nouveau traitement.
+L'indemnité est réduite à mesure que les titulaires progressent dans les
+annuités de la nouvelle classe de traitement.
+Accès à une
+fonction mieux
+rémunérée
+
+Art. 23 L'employé qui, par suite d'un changement de fonction, bénéficie d'une
+classe de traitement supérieure, est colloqué dans la nouvelle classe de
+traitement dès le mois où le changement prend effet. Il est mis au bénéfice de
+l'annuité immédiatement supérieure au montant obtenu en majorant le salaire
+nominal individuel de 3% par classe supplémentaire. Le montant obtenu ne
+peut être inférieur au minimum de la classe considérée.
+
+Mutation
+
+Art. 24 1 En cas de mutation, les articles 68 à 70 de la loi sur le personnel de
+l'Etat1) s'appliquent.
 2
 
-Lorsque le montant de la réduction cumulée de l'allocation de
-renchérissement défini à l'article 3a, alinéas 2 et 3, du décret concernant
-l'adaptation du traitement des magistrats, fonctionnaires, enseignants et
-employés de la République et Canton du Jura à l'évolution du coût de la
-vie25) dépasse le montant de la diminution cumulée de la contribution de
-solidarité, la différence est versée sous forme d'une allocation spéciale.
+L'employé muté est colloqué dans la classe de traitement de sa nouvelle
+fonction. Il est mis au bénéfice de l'annuité immédiatement supérieure au
+montant obtenu en réduisant son salaire nominal de 3% par classe de
+différence. Le montant obtenu ne peut excéder le maximum de la classe
+considérée.
 
 3
 
-L'allocation spéciale ne fait pas partie du traitement assuré au sens de
-l'article 11 du décret sur la Caisse de pensions de la République et Canton
-du Jura20).
-4
+Si son traitement nominal est garanti, il perçoit une indemnité destinée à
+compenser la différence entre l'ancien et le nouveau traitement. L'indemnité
+est réduite à mesure que l'intéressé progresse dans les annuités de la
+nouvelle classe de traitement.
 
-La contribution de solidarité cesse de déployer ses effets au 31 décembre
-1999.
-Application
-
-Art. 17 Le Gouvernement est chargé de l'application du présent décret et
-établit les dispositions d'exécution nécessaires.
-
-Disposition
-transitoire
-
-Art. 17a28) L'article 5a s'applique aux cas de réévaluation de fonction
-pendants ou clos lors de son entrée en vigueur.
-
-Disposition
-transitoire
-relative au
+SECTION 6 : Naissance et extinction du droit au traitement
+Naissance et
+extinction du
+droit au
 traitement
 
-Art. 17b30) Sous réserve de modification du taux d'occupation, le salaire
-nominal acquis à l'entrée en vigueur de la présente modification de l'article 3
-est garanti. La réduction de salaire engendrée par la diminution de l'horaire
-de travail est opérée jusqu'à concurrence d'un quarante-deuxième par
-compensation sur le renchérissement. Au besoin, cette réduction est opérée
-sur plusieurs années.
+Art. 25 1 Le droit au traitement naît le jour de l'entrée de l'employé au service
+de l'Etat et prend fin avec la cessation des rapports de service.
+2
 
-Entrée en
-vigueur
+Traitement après
+décès
 
-Art. 18 Le Gouvernement fixe la date de l'entrée en vigueur26) du présent
-décret.
-Delémont, le 6 décembre 1978
+Demeure réservé l'article 26.
 
-AU NOM DE L'ASSEMBLEE CONSTITUANTE
-DE LA REPUBLIQUE ET CANTON DU JURA
-Le président : François Lachat
-Le secrétaire général : Joseph Boinay
+Art. 26 En cas de décès d'un employé qui avait des proches à sa charge, son
+traitement est encore versé durant trois mois à compter de la date du décès.
 
 8
 
 173.411
 
-Annexe : classement des fonctions dans les diverses classes de traitement
-…15)
+SECTION 7 : Allocations
+Allocations
+familiales
 
-Dispositions transitoires concernant l'article 3 : Passage du statut antérieur au statut
-nouveau (ch. II du décret du 6 décembre 1984)
-Article premier Principe
-1
-
-Les agents de l'Etat sont classés, dès le 1er mars 1985, dans la classe de traitement
-désormais réservée à l'emploi qu'ils occupent.
-
-2
-
-Ils y obtiennent l'annuité qui, pour son montant, est immédiatement supérieure à celui qui a
-été appliqué jusqu'au 28 février 1985.
-Art. 2 Exceptions
+Art. 27
+Jura.
 
 1
 
-Le maintien du traitement acquis au 28 février 1985 est garanti; il est fixé au montant
-maximum de la nouvelle classe, majoré du pourcentage nécessaire.
-2
-
-Les compétences du Gouvernement précisées à l'article 5, alinéa 3, du présent décret
-demeurent réservées.
-
-Dispositions transitoires concernant l'article 11 (introduites par le ch. II du décret du
-3 décembre 1981, en vigueur depuis le 1er janvier 1979)
-1
-
-Les années passées au service de l'administration bernoise ou du secrétariat de
-l'Assemblée constituante jurassienne sont prises en considération pour le calcul de la
-gratification d'ancienneté des fonctionnaires et magistrats qui sont entrés au service de la
-République et Canton du Jura en 1979. Il en va de même pour la délivrance du diplôme.
+L'Etat est affilié à la Caisse d'allocations familiales du Canton du
 
 2
 
-Cette gratification est égale au traitement mensuel du maximum de la classe 11, majoré
-des allocations de renchérissement échues au moment du versement, toutefois sans aucune
-allocation sociale; elle est proportionnelle au degré d'occupation moyen; l'article 11, alinéas
-1 et 3, du présent décret est applicable par analogie. (Nouvelle teneur du deuxième alinéa
-selon le ch. II du décret du 6 décembre 1984, en vigueur depuis le 1er mars 1985)
+L'employé a droit aux allocations familiales prévues par la législation sur les
+allocations familiales.
+3
 
-1)
+L'employé communique au Service des ressources humaines toutes les
+données et tout changement de situation pertinents concernant l'obtention des
+allocations familiales.
+Allocation unique
+en cas de décès
 
-2)
-3)
-4)
+Art. 28 En cas de décès d'un employé laissant des proches dans une
+situation matérielle particulièrement difficile, le Gouvernement peut accorder à
+ces derniers une allocation unique correspondant au maximum à la moitié du
+salaire annuel brut de la personne décédée.
+SECTION 8 : Prescription, restitution de l'indu
 
-5)
+Prescription
 
-Nouvelle teneur du titre selon le ch. I du décret du 6 décembre 1984, en vigueur depuis le
-1er mars 1985
-RSJU 101
-RSJU 173.11
-Nouvelle teneur du préambule selon le décret du 6 décembre 1984, en vigueur depuis le
-1er mars 1985
-Nouvelle teneur selon le ch. I du décret du 6 décembre 1984, en vigueur depuis le 1er
-mars 1985
+Art. 29 La créance en paiement du traitement et des autres prestations
+découlant du présent décret se prescrit par cinq ans à compter de son
+exigibilité.
+
+Restitution de
+l'indu
+
+Art. 30 1 L’employé qui a reçu un traitement ou une autre prestation qui ne lui
+étaient pas dus ou qui ne lui étaient que partiellement dus est tenu de
+restituer l’indu.
+2
+
+Le droit de demander la restitution se prescrit par un an à compter du jour où
+l’Etat a eu connaissance du caractère indu du versement et, dans tous les
+cas, par cinq ans dès le versement de l’indu. Si la créance naît d'un acte
+punissable pour lequel le droit pénal prévoit un délai de prescription plus long,
+celui-ci est déterminant.
+3
+
+Dans les cas de rigueur et lorsque l’employé concerné était de bonne foi, le
+Gouvernement peut renoncer à la restitution de tout ou partie de l’indu.
+Réserve
+
+Art. 31 Demeurent réservées les dispositions particulières de la législation
+fédérale ou cantonale en matière d'allocations familiales et d'assurances
+sociales.
 
 9
 
 173.411
-6)
 
-Suspendu(e) par la section 2 du décret du 21 octobre 1992 instaurant des mesures
-d'économie en matière de frais de personnel, en vigueur du 1er janvier 1993 au
-31 décembre 1993; suspension prorogée jusqu'au 31 décembre 1995 par l'arrêté du
-Parlement du 22 septembre 1993 prorogeant les mesures d'économies appliquées en
-1993 et par l'arrêté du Parlement du 8 juin 1994 prorogeant les mesures d'économies en
-matière de frais du personnel; abrogée par la section 2 du décret du 22 décembre 1995
-instaurant des mesures d'économies définitives en matière de frais de personnel, en
-vigueur depuis le 1er janvier 1996
-7)
-Nouvelle teneur selon l'art. 43, al. 1, de la loi du 20 avril 1989 sur les allocations
-familiales, en vigueur depuis le 1er juillet 1989 (RSJU 836.1)
-8)
-Abrogé par le ch. I du décret du 15 décembre 1989, en vigueur depuis le 1er janvier 1990
-9)
-Voir dispositions transitoires en fin de texte
-10)
-Introduit par le ch. I du décret du 6 décembre 1984, en vigueur depuis le 1er mars 1985
-11)
-Introduit par le ch. II du décret du 20 mai 1992, en vigueur depuis le 1er juillet 1992
-12)
-Introduit par le ch. I du décret du 6 décembre 1984, en vigueur depuis le 1er mars 1985;
-nouvelle teneur selon le ch. I du décret du 22 novembre 1995, en vigueur depuis le
-1er janvier 1996
-13)
-Introduit par le ch. I du décret du 20 juin 1985, en vigueur depuis le 1er octobre 1985;
-abrogé par l'art. 43, al. 1, de la loi du 20 avril 1989 sur les allocations familiales, en
-vigueur depuis le 1er juillet 1989 (RSJU 836.1)
-14)
-Nouvelle teneur selon la section 2 du décret du 22 décembre 1995 instaurant des
-mesures d'économies définitives en matière de frais de personnel, en vigueur depuis le
-1er janvier 1996
-15)
-Abrogé par le ch. I du décret du 6 décembre 1984, en vigueur depuis le 1er mars 1985
-16)
-Nouvelle teneur selon le ch. I du décret du 3 décembre 1981, en vigueur depuis le
-1er janvier 1979
-17)
-Nouvelle teneur selon le ch. I du décret du 21 avril 1993, en vigueur depuis le 1er janvier
-1994
-18)
-Introduit par le ch. I du décret du 21 avril 1993, en vigueur depuis le 1er janvier 1994
-19)
-Abrogé par la section 2 du décret du 22 décembre 1995 instaurant des mesures
-d'économies définitives en matière de frais de personnel, en vigueur depuis le 1er janvier
-1996
-20)
-RSJU 173.51
-21)
-RSJU 175.1
-22)
-Introduit par l'art. 43, al. 1, de la loi du 20 avril 1989 sur les allocations familiales, en
-vigueur depuis le 1er juillet 1989 (RSJU 836.1)
-23)
-Introduit par la section 2 du décret du 21 octobre 1992 instaurant des mesures
-d'économie en matière de frais de personnel, en vigueur du 1er janvier 1993 au 31
-décembre 1993; prorogé jusqu'au 31 décembre 1995 par l'arrêté du Parlement du 22
-septembre 1993 prorogeant les mesures d'économies appliquées en 1993 et par l'arrêté
-du Parlement du 8 juin 1994 prorogeant les mesures d'économies en matière de frais du
-personnel; nouvelle teneur selon la section 1 du décret du 22 décembre 1995 instaurant
-des mesures d'économies en matière de frais de personnel, en vigueur du 1er janvier
-1996 au 31 décembre 1999
-24)
-Introduit par la section 1 du décret du 22 décembre 1995 instaurant des mesures
-d'économies en matière de frais du personnel, en vigueur du 1er janvier 1996 au
-31 décembre 1999
-25)
-RSJU 173.413
-26) er
-1 janvier 1979
-27)
-Nouvelle teneur selon le ch. V de l'annexe à la loi du 22 novembre 2006 portant
-application de la loi fédérale sur le partenariat enregistré entre personnes du même sexe
-(RSJU 211.2), en vigueur depuis le 1er janvier 2007
-28)
-Introduit par le ch. I du décret du 19 mars 2008, en vigueur depuis le 1er mai 2008
+SECTION 9 : Procédure
+Voies de droit
 
+Art. 32 1 Le Code de procédure administrative2) est applicable aux décisions
+prises en application du présent décret.
+2
+
+Demeurent réservées les dispositions particulières de la législation fédérale
+ou cantonale en matière d'assurances sociales.
+
+SECTION 10 : Dispositions transitoires et finales
+Dispositions
+transitoires
+a) Employés de
+l'administration
+et magistrats
+
+Art. 33 1 A l'entrée en vigueur du présent décret, le traitement de l’employé
+est fixé dans la même classe de traitement de la nouvelle échelle, au niveau
+du palier supérieur le plus proche de l’ancien traitement. Sous réserve des
+alinéas 2 et 3, aucune annuité n'est octroyée.
+2
+
+L'employé situé en annuité 8 ou 9 de sa classe de traitement de l'ancienne
+échelle des salaires et dont le traitement n'a pas augmenté deux années
+consécutives à l'entrée en vigueur du présent décret se voit octroyer une
+annuité supplémentaire après collocation dans la nouvelle échelle des
+salaires selon l'alinéa 1. Une seconde annuité supplémentaire est octroyée
+aux employés colloqués en annuité 9 de l'ancienne échelle des salaires et
+dont le traitement n'a pas augmenté quatre années consécutives à l'entrée en
+vigueur du présent décret.
+
+3
+
+Les employés situés dans une classe d’attente se voient octroyer une classe
+de traitement conformément à l'article 11 puis sont rangés selon l’alinéa 1.
+
+b) Enseignants
+
+Art. 34 1 A l'entrée en vigueur du présent décret, le nouveau traitement de
+l'enseignant est fixé dans la classe de traitement de la nouvelle échelle selon
+le tableau ci-dessous, au niveau du palier supérieur le plus proche de l’ancien
+traitement. Sous réserve des alinéas 2 et 3, aucune annuité n'est octroyée.
+Ancienne échelle (E)
+
+Nouvelle échelle
+
+Maîtres d'école enfantine
+3
+4
+5
+6 (6a et I)
+7 (6b)
+8 (6c)
+9 (6d)
+10 (6e)
+
+95% de la classe 12
+12
+17
+19
+20
+19
+18
+16
+15
 10
 
 173.411
+Ancienne échelle (E)
+11 (II)
+12 (IIIa)
+13 (IIIb)
+14 (IIIc)
 
-29)
+Nouvelle échelle
+18
+17
+16
+14
 
-Nouvelle teneur selon le ch. I du décret du 19 décembre 2008, en vigueur depuis le 1er
-janvier 2009
-30)
-Introduit par le ch. I du décret du 19 décembre 2008, en vigueur depuis le 1er janvier 2009
+2
+
+L'enseignant en annuité 8 au moment de l'entrée en vigueur du présent
+décret se voit octroyer, après passage dans la nouvelle échelle des salaires
+selon l'alinéa 1, une annuité supplémentaire s'il est âgé de 33 ans révolus,
+deux ou trois annuités s'il est âgé respectivement de 34 ou 35 ans révolus.
+3
+
+L'enseignant en annuité 9 ou 10 au moment de l'entrée en vigueur du
+présent décret se voit octroyer, après passage dans la nouvelle échelle des
+salaires selon l'alinéa 1, une annuité supplémentaire si son traitement n'a pas
+augmenté au cours de l'année civile écoulée, et deux annuités si son
+traitement n'a pas augmenté au cours des trois dernières années civiles
+écoulées.
+4
+
+L'enseignant dont le salaire est garanti par l'article 19b du décret du 6
+décembre 1978 sur les traitements des membres du corps enseignant voit
+son nouveau traitement calculé sur la base de l'annuité 11. Si son nouveau
+traitement est inférieur au salaire garanti, il perçoit une indemnité destinée à
+compenser la différence. L'indemnité est réduite à mesure que l'intéressé
+progresse dans les annuités.
+c) Introduction de
+la nouvelle
+évaluation des
+fonctions
+
+Art. 35 En cas d'introduction simultanée de la nouvelle échelle des
+traitements et des nouvelles classifications de fonctions, l'intéressé passe,
+dans un premier temps, dans la nouvelle échelle des traitements, puis est
+colloqué dans la classe de traitement issue de la réévaluation de la fonction,
+conformément aux dispositions du présent décret.
+
+c) Entrée en
+vigueur
+progressive des
+annuités 24 à 25
+
+Art. 36 Le Gouvernement peut différer l'introduction des annuités 24 à 25 de
+l'échelle des traitements durant six ans au maximum dès l'entrée en vigueur
+du présent décret.
+
+d) Réduction du
+traitement en
+compensation de
+la réduction de
+l'horaire de
+travail
+
+Art. 37 Si la réduction du traitement d'un quarante-deuxième sous forme de
+non indexation équivalente des traitements à compter du 1er janvier 2009,
+prévue par la modification du 19 décembre 2008 de l'article 3, alinéa 1, du
+décret du 6 décembre 1978 concernant les traitements des magistrats,
+fonctionnaires et employés de la République et Canton du Jura, n'a pas
+déployé tous ses effets au 31 décembre précédant l'entrée en vigueur du
+présent décret, le Gouvernement peut renoncer à l'attribution d'annuités au
+personnel concerné à la prochaine échéance.
 
 11
+
+173.411
+
+Exécution
+
+Art. 38 Le Gouvernement est chargé de l’application du présent décret. Il
+édicte les dispositions d’exécution nécessaires.
+
+Modification du
+décret fixant la
+répartition des
+dépenses
+scolaires entre
+les communes
+
+Art. 39 Le décret du 14 décembre 1994 fixant la répartition des dépenses
+scolaires entre les communes3) est modifié comme il suit :
+Article premier, alinéa 1, lettre a
+…4)
+Article premier, alinéa 1, lettre b
+Abrogée.
+
+Abrogation du
+droit en vigueur
+
+Art. 40 Sont abrogés :
+1. le décret du 6 décembre 1978 concernant le traitement des magistrats,
+fonctionnaires et employés de la République et Canton du Jura;
+2. le décret du 12 février 1981 concernant le versement d’un treizième mois
+de traitement aux magistrats et fonctionnaires de la République et Canton
+du Jura;
+3. le décret du 3 juillet 1980 concernant l’adaptation du traitement des
+magistrats, fonctionnaires, enseignants et employés de la République et
+Canton du Jura à l’évolution du coût de la vie;
+4. le décret du 6 décembre 1978 sur les traitements des membres du corps
+enseignant;
+5. le règlement du 6 décembre 1978 relatif à la classification des fonctions
+dans l'administration cantonale jurassienne;
+6. le règlement du 31 mai 1990 de la commission du personnel de
+l'administration jurassienne;
+7. l'arrêté du 3 juillet 1980 concernant l'adaptation des traitements au coût de
+la vie.
+
+Entrée en
+vigueur
+
+Art. 41 Le Gouvernement fixe l'entrée en vigueur5) du présent décret.
+Delémont, le 18 décembre 2013
+
+AU NOM DU PARLEMENT DE LA
+REPUBLIQUE ET CANTON DU JURA
+Le président : Alain Lachat
+Le secrétaire : Jean-Baptiste Maître
+
+12
+
+173.411
+
+1)
+2
+3)
+4)
+5)
+
+RSJU 173.11
+RSJU 175.1
+RSJU 410.16
+Texte inséré dans ledit décret
+Art. 16, 19, 20, 22, alinéa 1, 32, 38 et 40, chiffres 5 et 6 : 1er mars 2014
+Les autres dispositions : 1er janvier 2015
+
+13
