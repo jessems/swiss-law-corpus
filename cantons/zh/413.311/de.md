@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.311"
 title: "Verordnung zum EG BBG"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/413.311-071.html"
+version: "2014-03-01"
+source: "https://zh.odat.ch/cc/413.311-084.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21838"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -18,13 +18,13 @@ Der Regierungsrat beschliesst:
 
 # 1. Teil: Grundlagen
 
-###### § 1 Gegenstand
+###### § 1[^2] Gegenstand
 
-Diese Verordnung regelt den Vollzug des Einführungsgesetzes zum Bundesgesetz über die Berufsbildung (EG BBG) vom 14. Januar 2008[^2] mit Ausnahme der §§ 26 a–26 e (Berufsbildungsfonds) und 35–40 EG BBG (Leistungsvereinbarungen und Finanzierung).
+Diese Verordnung regelt den Vollzug des Einführungsgesetzes zum Bundesgesetz über die Berufsbildung vom 14. Januar 2008 (EG BBG)[^3] mit Ausnahme der §§ 26 a–26 e (Berufsbildungsfonds), 34– 34 b (Berufs-, Studien- und Laufbahnberatung), 35–40 EG BBG (Leistungsvereinbarungen und Finanzierung) und 42 EG BBG (Gebühren für die Berufs-, Studien- und Laufbahnberatung).
 
 ###### § 2 Vollzug und Koordination
 
-<sup>1</sup> Der Vollzug des EG BBG und dieser Verordnung obliegt dem Mittelschul- und Berufsbildungsamt (Amt), soweit keine andere Direktion des Regierungsrates zuständig ist und diese Verordnung nichts anderes bestimmt.
+<sup>1</sup> Der Vollzug des EG BBG und dieser Verordnung obliegt dem Mittelschul- und Berufsbildungsamt (Amt), soweit keine andere Direktion des Regierungsrates zuständig ist und diese Verordnung oder eine andere Verordnung des Regierungsrates nichts anderes bestimmt.[^2]
 
 <sup>2</sup> Das Amt unterstützt und koordiniert die Leistungserbringung der kantonalen und nicht kantonalen Bildungsinstitutionen mit Leistungsvereinbarungen.
 
@@ -102,7 +102,7 @@ Wird das Berufsvorbereitungsjahr als Vorlehre geführt, ist der Vorlehrvertrag m
 - a. Lehrbetriebe,
 - b. Lehrwerkstätten,
 - c. Leitorganisationen oder Leitbetriebe von Lehrbetriebsverbünden,
-- d. Anbietende von schulisch organisierten Grundbildungen als Verantwortliche für die Praktika gemäss Art. 15 Abs. 2 der Berufsbildungsverordnung vom 19. November 2003 (BBV)[^3].
+- d. Anbietende von schulisch organisierten Grundbildungen als Verantwortliche für die Praktika gemäss Art. 15 Abs. 2 der Berufsbildungsverordnung vom 19. November 2003 (BBV)[^4].
 
 <sup>2</sup> Das Amt erteilt die Bildungsbewilligung, wenn die betrieblichen und personellen Voraussetzungen für die betriebliche Bildung von Lernenden erfüllt sind.
 
@@ -297,7 +297,7 @@ Die Bestimmungen über die Organisation der kantonalen Berufsfachschulen gelten 
 
 ###### § 37 Berufliche Grundbildung an Mittelschulen
 
-<sup>1</sup> Werden Bildungsgänge, die zum Erwerb des eidgenössischen Fähigkeitszeugnisses und der Berufsmaturität führen, an kantonalen Mittelschulen gemäss § 1 des Mittelschulgesetzes vom 13. Juni 1999[^4] angeboten, ist bei disziplinarischen Verstössen das Disziplinarrecht der Mittelschulen anwendbar.
+<sup>1</sup> Werden Bildungsgänge, die zum Erwerb des eidgenössischen Fähigkeitszeugnisses und der Berufsmaturität führen, an kantonalen Mittelschulen gemäss § 1 des Mittelschulgesetzes vom 13. Juni 1999[^5] angeboten, ist bei disziplinarischen Verstössen das Disziplinarrecht der Mittelschulen anwendbar.
 
 <sup>2</sup> Während der Schulferien der Mittelschulen können die Lernenden zu überbetrieblichen Kursen oder Praktika aufgeboten werden, sofern der Ferienanspruch nach den Bestimmungen des Obligationenrechts gewahrt bleibt.
 
@@ -434,27 +434,9 @@ Für Personen, die weder über ein eidgenössisches Fähigkeitszeugnis oder eidg
 - a. Dispensationen und Prüfungserleichterungen,
 - b. die Leistungsbewertung sowie Massnahmen bei Absenzen und anderen Unregelmässigkeiten.
 
-# 3. Teil: Berufs-, Studien- und Laufbahnberatung
+§§ 52 und 53.[^6]
 
-###### § 52 Allgemeines
-
-<sup>1</sup> Das Amt für Jugend und Berufsberatung führt die Berufs-, Studien- und Laufbahnberatung durch.
-
-<sup>2</sup> Die Bildungsdirektion legt die Standorte der Berufs-, Studien- und Laufbahnberatung fest.
-
-###### § 53 Leistungen
-
-Die Leistungen der Berufs-, Studien- und Laufbahnberatung umfassen
-
-- a. Information und Beratung von Jugendlichen und Erwachsenen bei der Berufs- und Studienwahl, der Weiterbildung und der Laufbahngestaltung,
-- b. Führung von Infotheken mit Informationsangeboten über alle Bildungsstufen, Ausbildungsmöglichkeiten und Berufsaussichten,
-- c. Führung von spezialisierten Informations- und Beratungsstellen,
-- d. Unterstützung und Begleitung von Jugendlichen und Erwachsenen, insbesondere von Personen mit Migrationshintergrund, bei ihrer Integration in das Bildungssystem und in die Berufs- und Arbeitswelt,
-- e. Unterstützung der Lehrpersonen der Sekundarstufe I und II bei der Vorbereitung auf die Schul-, Berufs- und Studienwahl ihrer Lernenden,
-- f. Unterstützung und Begleitung Erwachsener bei der Zusammenstellung ihrer informell erworbenen Bildungsleistungen sowie die Mitwirkung in Validierungsverfahren,
-- g. Zusammenarbeit mit den Aus- und Weiterbildungsinstitutionen aller Stufen sowie mit den Lehrbetrieben und den Organisationen der Arbeitswelt.
-
-# 4. Teil: Rechtspflege
+# 3.[^2] Teil: Rechtspflege
 
 ###### § 54 Einsprache
 
@@ -463,7 +445,7 @@ Der Einsprache an das prüfende Organ unterstehen:
 - a. Qualifikationsentscheide der beruflichen Grundbildung und der Berufsmaturität sowie der kantonalen höheren Fachschulen und der höheren Fachschulen mit Leistungsvereinbarung,
 - b. Entscheide betreffend Anerkennung nicht formalisiert erworbener Bildung.
 
-# 5. Teil: Schlussbestimmungen
+# 4.[^2] Teil: Schlussbestimmungen
 
 ###### § 55 Amtszeitbeschränkung
 
@@ -473,10 +455,12 @@ Für die im Amt stehenden Schulleitungsmitglieder beginnt die für die Amtszeitb
 
 Diese Verordnung tritt auf Beginn des Schuljahres 2009/ 2010 (17. August 2009) in Kraft.
 
-# Anhang[^5]
+# Anhang[^7]
 
 [^1]: OS 64, 390; Begründung siehe ABl 2009, 1263.
-[^2]: LS 413.31.
-[^3]: SR 412.101.
-[^4]: LS 413.21.
-[^5]: Aufgehoben durch RRB vom 24. November 2010 (OS 65, 913; ABl 2010, 2650). In Kraft seit 1. Januar 2011.
+[^2]: Fassung gemäss RRB vom 27. November 2013 (OS 69, 61; ABl 2013-12-06). In Kraft seit 1. März 2014.
+[^3]: LS 413.31.
+[^4]: SR 412.101.
+[^5]: LS 413.21.
+[^6]: Aufgehoben durch RRB vom 27. November 2013 (OS 69, 61; ABl 2013-12-06). In Kraft seit 1. März 2014.
+[^7]: Aufgehoben durch RRB vom 24. November 2010 (OS 65, 913; ABl 2010, 2650). In Kraft seit 1. Januar 2011.
