@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/108"
 title: "Ordinanza dell' 11 febbraio 2004 sulla circolazione stradale militare (OCSM)"
 short: "OCSM"
 lang: "it"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/108/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-108-20130701-it-pdf-a.pdf"
+version: "2014-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/108/20140301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-108-20140301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla circolazione stradale militare
 510.710
 
 (OCSM)
-dell’11 febbraio 2004 (Stato 1° luglio 2013)
+dell’11 febbraio 2004 (Stato 1° marzo 2014)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2, 8, 43, 55, 57, 106 della legge federale del 19 dicembre 19581
@@ -30,8 +30,7 @@ Art. 1
 Oggetto
 
 La presente ordinanza contiene prescrizioni complementari alla legislazione civile
-sulla circolazione stradale, deroghe alle norme della circolazione civile e disposizioni concernenti segnatamente i requisiti tecnici per veicoli militari e la circolazione
-stradale militare sulle strade pubbliche e fuori delle strade pubbliche.
+sulla circolazione stradale, deroghe alle norme della circolazione civile e disposizioni concernenti segnatamente i requisiti tecnici per veicoli militari e la circolazione stradale militare sulle strade pubbliche e fuori delle strade pubbliche.
 Art. 25
 
 Campo d’applicazione
@@ -67,7 +66,7 @@ RS 510.10
 Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1801).
 4
-Questo cap., al momento dell’elaborazione del progetto, comprendeva 6 art..
+Questo cap., al momento dell’elaborazione del progetto, comprendeva 6 art.
 5
 Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1801).
@@ -101,7 +100,8 @@ Art. 4
 Definizioni
 
 Nella presente ordinanza sono utilizzate le definizioni seguenti:
-a.8 veicoli militari: i veicoli acquistati, noleggiati, presi in leasing, prestati o requisiti a favore dell’esercito;
+a.8 veicoli militari: i veicoli acquistati, noleggiati, presi in leasing, prestati o
+requisiti a favore dell’esercito;
 b.
 
 conducenti: i titolari di un’autorizzazione a condurre militare;
@@ -166,7 +166,7 @@ Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 201
 (RU 2013 1801).
 Abrogata dal n. I dell’O del 14 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 1801).
 
-Circolazione stradale militare
+Circolazione stradale militare. O
 
 510.710
 
@@ -190,7 +190,8 @@ a.
 
 LCStr:
 
-Legge federale del 19 dicembre 1958 sulla circolazione stradale;
+Legge federale del 19 dicembre 1958 sulla circolazione
+stradale;
 
 b.
 
@@ -347,7 +348,7 @@ Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 201
 Nuovo testo giusta il n. II 3 dell’all. 4 all’O del 7 nov. 2007 sulle strade nazionali, in
 vigore dal 1° gen. 2008 (RU 2007 5957).
 
-Circolazione stradale militare
+Circolazione stradale militare. O
 
 Art. 12
 
@@ -481,7 +482,7 @@ Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 201
 Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1801).
 
-Circolazione stradale militare
+Circolazione stradale militare. O
 
 b.
 
@@ -499,9 +500,9 @@ Art. 19
 
 Categorie di autorizzazioni a condurre
 
-1 L’autorizzazione a condurre militare24 è rilasciata per le seguenti categorie princi-
+1 L’autorizzazione a condurre militare24 è rilasciata per le seguenti categorie prin-
 
-pali:
+cipali:
 Codice
 
 a.
@@ -672,7 +673,7 @@ Introdotto dal n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2
 Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
 (RU 2008 5653).
 
-Circolazione stradale militare
+Circolazione stradale militare. O
 
 Art. 25
 
@@ -702,8 +703,8 @@ Istruttori
 1 Chi istruisce individualmente allievi conducenti delle categorie di autorizzazione a
 
 condurre militare 910, 930 o 930E deve essere titolare dell’abilitazione a maestro
-conducente della pertinente categoria. 34
-1bis L’UCNEs disciplina l’esercizio della professione e il perfezionamento professionale dei maestri conducenti impiegati esclusivamente nell’esercito. 35
+conducente della pertinente categoria.34
+1bis L’UCNEs disciplina l’esercizio della professione e il perfezionamento professionale dei maestri conducenti impiegati esclusivamente nell’esercito.35
 2 Gli accompagnatori impiegati per l’istruzione alla guida devono essere titolari
 dell’autorizzazione a condurre militare o della licenza di condurre civile della pertinente categoria e aver assolto un’istruzione adeguata.
 
@@ -756,8 +757,10 @@ licenza di perito della circolazione militare.
 
 perfezionamento nonché gli esami dei periti della circolazione militare e organizza
 detti esami.
-3 Le licenze di perito della circolazione militare sono rilasciate e revocate dall’UCNEs.
+3 Le
 
+licenze di perito della circolazione militare sono rilasciate e revocate
+dall’UCNEs.
 Art. 30
 
 Veicoli per l’istruzione e veicoli d’esame
@@ -774,7 +777,7 @@ dell’esame teorico e pratico.
 2 Gli
 
 esami di conducente sono svolti da periti della circolazione militare.
-Quest’ultimi sono nominati dall’UCNEs d’intesa con la FOA log. 38
+Quest’ultimi sono nominati dall’UCNEs d’intesa con la FOA log.38
 
 3 Se sono titolari di una licenza di condurre civile della categoria B, sono autorizzati
 a svolgere l’esame di conducente per automobili non fuoristrada anche i responsabili
@@ -795,12 +798,12 @@ Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 201
 (RU 2013 1801).
 Abrogato dal n. I dell’O del 14 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 1801).
 
-Circolazione stradale militare
+Circolazione stradale militare. O
 
 510.710
 
-Sezione 4: Rilascio dell’autorizzazione a condurre militare e controlli
-successivi
+Sezione 4:
+Rilascio dell’autorizzazione a condurre militare e controlli successivi
 Art. 32
 
 Competenza
@@ -877,8 +880,9 @@ veicolo, una formazione e una familiarizzazione teoriche e pratiche.
 2 La FOA log emana le direttive e stabilisce le esigenze necessarie a tal fine.44
 3 I comandanti di truppa sono responsabili dell’esecuzione.
 
-Sezione 5: Revoca della licenza di condurre civile e dell’autorizzazione
-a condurre militare
+Sezione 5:
+Revoca della licenza di condurre civile e dell’autorizzazione a
+condurre militare
 Art. 37
 
 Revoca della licenza di condurre civile
@@ -900,12 +904,6 @@ Revoca dell’autorizzazione a condurre militare
 
 1 L’UCNEs revoca ai militari l’autorizzazione a condurre militare quando:
 
-43
-44
-45
-
-12
-
 a.
 
 la loro licenza di condurre civile è stata ripetutamente o definitivamente revocata;
@@ -914,15 +912,14 @@ b.
 
 non soddisfano più le esigenze poste ai conducenti militari;
 
-c.45
-
-non osservano le prescrizioni militari in materia di consumo di alcol o di
+c.45 non osservano le prescrizioni militari in materia di consumo di alcol o di
 stupefacenti;
 
-d.
+43
+44
+45
 
-non soddisfano più le esigenze e le condizioni per il rilascio della licenza di
-condurre civile o dell’autorizzazione a condurre militare;
+12
 
 Introdotto dal n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
 Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
@@ -930,9 +927,14 @@ Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 200
 Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
 (RU 2008 5653).
 
-Circolazione stradale militare
+Circolazione stradale militare. O
+
+d.
 
 510.710
+
+non soddisfano più le esigenze e le condizioni per il rilascio della licenza di
+condurre civile o dell’autorizzazione a condurre militare;
 
 e.46 non soddisfano più le esigenze mediche.
 2 L’autorizzazione
@@ -974,15 +976,12 @@ rilascio dell’approvazione del tipo del pertinente veicolo sono pure applicabi
 veicoli militari dello stesso tipo messi in circolazione per la prima volta ulteriormente.
 1bis In autoveicoli pesanti, segnatamente in autocarri, possono essere autorizzati
 sedili supplementari nello spazio di carico.50
-2 Le prescrizioni dell’ADR51 e della SDR52 riguardanti la costruzione e l’equipaggiamento di veicoli non sono applicabili ai veicoli militari per il traffico di collettame che sono stati messi in circolazione prima del 1° gennaio 2000 e il cui uso
 
 46
 47
 48
 49
 50
-51
-52
 
 Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1801).
@@ -992,8 +991,6 @@ RS 741.41
 Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
 (RU 2008 5653).
 Introdotto dal n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
-RS 0.741.621
-RS 741.621
 
 13
 
@@ -1001,6 +998,7 @@ RS 741.621
 
 Organizzazione e amministrazione
 
+2 Le prescrizioni dell’ADR51 e della SDR52 riguardanti la costruzione e l’equipaggiamento di veicoli non sono applicabili ai veicoli militari per il traffico di collettame che sono stati messi in circolazione prima del 1° gennaio 2000 e il cui uso
 rientra nel campo d’applicazione degli allegati 1 e 2 della presente ordinanza. Esse
 sono tuttavia applicabili ai veicoli provvisti di cisterne fisse (veicoli cisterna), cisterne smontabili, container-cisterna, casse mobili cisterna o cisterne mobili nonché ai
 veicoli batteria e ai veicoli provvisti di container per gas a elementi multipli
@@ -1026,10 +1024,10 @@ Art. 43
 
 Veicoli militari
 
-1 Di regola, i veicoli militari circolano con targhe di controllo militari. In caso di
+1 Di regola, i veicoli militari circolano con targhe di controllo militari. In caso di uti-
 
-utilizzazione da parte della truppa essi devono essere contrassegnati con
-l’indicazione della formazione.
+lizzazione da parte della truppa essi devono essere contrassegnati con l’indicazione
+della formazione.
 2 La consegna di veicoli militari a terzi è retta dall’articolo 8 OVCC56.57
 
 Art. 44
@@ -1037,13 +1035,9 @@ Art. 44
 Veicoli di requisizione
 
 1 I veicoli di requisizione circolano con targhe di controllo cantonali.
-2 In mancanza di licenza di circolazione e di targhe di controllo, quest’ultime sono
 
-sostituite dalla decisione di requisizione durante le corse volte a consegnare il
-veicolo.
-3 Dopo il ritiro da parte della truppa, il numero di matricola del veicolo diventa il
-numero della targa di controllo militare.
-
+51
+52
 53
 54
 55
@@ -1052,6 +1046,8 @@ numero della targa di controllo militare.
 
 14
 
+RS 0.741.621
+RS 741.621
 Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1801).
 RS 741.41
@@ -1061,10 +1057,16 @@ RS 514.31
 Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1801).
 
-Circolazione stradale militare
+Circolazione stradale militare. O
 
 510.710
 
+2 In mancanza di licenza di circolazione e di targhe di controllo, quest’ultime sono
+
+sostituite dalla decisione di requisizione durante le corse volte a consegnare il
+veicolo.
+3 Dopo il ritiro da parte della truppa, il numero di matricola del veicolo diventa il
+numero della targa di controllo militare.
 4 I veicoli di requisizione devono essere contrassegnati come veicoli militari ed
 
 essere muniti dell’indicazione della formazione.
@@ -1102,7 +1104,6 @@ Corse private e trasporti di civili
 2 I civili non sono autorizzati a viaggiare su veicoli militari, salvo se:
 
 58
-59
 
 a.
 
@@ -1111,27 +1112,29 @@ o a manifestazioni militari fuori del servizio;
 
 b.
 
-devono essere trasportati come visitatori in occasione di esercitazioni militari, giornate delle porte aperte, consegne della bandiera o dello stendardo, cerimonie di promozione oppure durante manifestazioni militari fuori del servizio;
+devono essere trasportati come visitatori in occasione di esercitazioni militari, giornate delle porte aperte, consegne della bandiera o dello stendardo,
+cerimonie di promozione oppure durante manifestazioni militari fuori del
+servizio;
 
 c.
 
-partecipano a visite militari organizzate o devono essere trasportati nel quadro di impieghi della truppa autorizzati conformemente all’ordinanza
-dell’8 dicembre 199759 concernente l’impiego di mezzi militari a favore di
-attività civili e attività fuori del servizio;
-
-d.
-
-devono essere trasportati per altre ragioni di servizio o d’ordine militare;
-
+partecipano a visite militari organizzate o devono essere trasportati nel
+quadro di impieghi della truppa autorizzati conformemente all’ordinanza
 Introdotto dal n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
-RS 513.74
 
 15
 
 510.710
-e.
 
 Organizzazione e amministrazione
+
+dell’8 dicembre 199759 concernente l’impiego di mezzi militari a favore di
+attività civili e attività fuori del servizio;
+d.
+
+devono essere trasportati per altre ragioni di servizio o d’ordine militare;
+
+e.
 
 devono essere trasportati in caso d’urgenza o per prestare soccorso.60
 
@@ -1175,11 +1178,7 @@ geri.
 cingolati. Se necessario, i passeggeri dei rimanenti veicoli speciali e da lavoro possono prendere posto, durante la corsa, fuori della cabina di guida. Essi devono
 potersi tenere saldamente.
 6 ...65
-7 I militari possono viaggiare in piedi sul veicolo per srotolare e arrotolare le mani-
-
-chette antincendio, sempre che possano tenersi saldamente e il veicolo non viaggi a
-più di 30 km/h.
-
+59
 60
 61
 62
@@ -1189,6 +1188,7 @@ più di 30 km/h.
 
 16
 
+RS 513.74
 Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1801).
 Abrogato dal n. I dell’O del 14 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 1801).
@@ -1198,10 +1198,14 @@ Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 200
 Abrogato dal n. I dell’O del 14 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 1801).
 Abrogato dal n. I dell’O del 14 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 1801).
 
-Circolazione stradale militare
+Circolazione stradale militare. O
 
 510.710
 
+7 I militari possono viaggiare in piedi sul veicolo per srotolare e arrotolare le mani-
+
+chette antincendio, sempre che possano tenersi saldamente e il veicolo non viaggi a
+più di 30 km/h.
 8 Su veicoli i cui conducenti portano la maschera di protezione e circolano con
 
 sportelli chiusi, visori notturni e intensificatori della luce residua, possono essere
@@ -1350,7 +1354,7 @@ Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 201
 Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1801).
 
-Circolazione stradale militare
+Circolazione stradale militare. O
 
 510.710
 
@@ -1402,6 +1406,33 @@ te soste.
 devono essere preceduti da un veicolo d’accompagnamento con la luce gialla di
 pericolo accesa. Su semiautostrade e su autostrade, il veicolo d’accompagnamento
 segue la colonna o il singolo veicolo cingolato.71
+6 Tranne
+
+che sulle semiautostrade e autostrade, possono circolare senza veicoli
+d’accompagnamento:
+
+70
+71
+72
+
+a.
+
+i carri armati granatieri della serie M 113;
+
+b.
+
+i veicoli cingolati da trasporto M 548.72
+
+Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1801).
+Introdotto dal n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
+Introdotto dal n. I dell’O del 29 gen. 2014, in vigore dal 1° mar. 2014 (RU 2014 467).
+
+19
+
+510.710
+
+Organizzazione e amministrazione
 
 Capitolo 5: Trasporto di merci pericolose
 Art. 58
@@ -1414,28 +1445,15 @@ ordinanza.
 2 Il DDPS può modificare gli allegati 1 e 2 della presente ordinanza con il consenso
 
 del DATEC.
+Art. 5973
 
-70
-71
-
-Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1801).
-Introdotto dal n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
-
-19
-
-510.710
-Art. 5972
-
-Organizzazione e amministrazione
-
-Istruzione73
+Istruzione74
 
 1 Chi trasporta merci pericolose deve aver assolto la pertinente istruzione.
 2 L’UCNEs definisce le direttive in materia d’istruzione ed esami in base alle pre-
 
-scrizioni dell’ADR74.
-3 ...75
+scrizioni dell’ADR75.
+3 ...76
 
 Capitolo 6: Norme per la circolazione dei veicoli
 Sezione 1: Idoneità alla guida
@@ -1448,32 +1466,18 @@ Idoneità del conducente alla guida
 militare fuori del servizio risponde della propria idoneità alla guida. Essa è tenuta a
 comunicare al suo superiore le ragioni che la rendono parzialmente o totalmente
 inabile alla guida. L’inabilità alla guida è considerata in ogni caso provata se il
-conducente contravviene alle prescrizioni degli articoli 60 a 63.76
+conducente contravviene alle prescrizioni degli articoli 60 a 63.77
 2 I superiori sorvegliano di massima l’idoneità dei conducenti alla guida.
 3 Per quanto concerne l’idoneità alla guida, il personale militare e gli insegnanti
 
-specialisti che conducono veicoli militari durante la loro attività professionale sottostanno alla legislazione civile sulla circolazione stradale. Non si applicano gli articoli 61–63.77
-Art. 6178
+specialisti che conducono veicoli militari durante la loro attività professionale sottostanno alla legislazione civile sulla circolazione stradale. Non si applicano gli articoli 61–63.78
 
-Tempo di riposo e di guida
-
-1 La persona che conduce un veicolo durante il servizio militare osserva in ogni
-
-momento di tale attività un tempo di riposo di sei ore consecutive nelle 24 ore che
-precedono.79
-2 Durante le esercitazioni il tempo di riposo può essere frazionato. In tal caso deve
-
-ammontare ad almeno otto ore. È possibile una suddivisione in blocchi di una volta
-quattro ore più due volte due ore, di una volta cinque ore più una volta tre ore oppure di due volte quattro ore.
-
-72
 73
 74
 75
 76
 77
 78
-79
 
 20
 
@@ -1486,15 +1490,24 @@ Abrogato dal n. I dell’O del 14 giu. 2013, con effetto dal 1° lug. 2013 (RU 2
 Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1801).
 Introdotto dal n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
-Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
-(RU 2008 5653).
-Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1801).
 
-Circolazione stradale militare
+Circolazione stradale militare. O
+
+Art. 6179
 
 510.710
 
+Tempo di riposo e di guida
+
+1 La persona che conduce un veicolo durante il servizio militare osserva in ogni
+
+momento di tale attività un tempo di riposo di sei ore consecutive nelle 24 ore che
+precedono.80
+2 Durante le esercitazioni il tempo di riposo può essere frazionato. In tal caso deve
+
+ammontare ad almeno otto ore. È possibile una suddivisione in blocchi di una volta
+quattro ore più due volte due ore, di una volta cinque ore più una volta tre ore
+oppure di due volte quattro ore.
 3 È considerato tempo di riposo:
 
 a.
@@ -1509,14 +1522,14 @@ il congedo generale (percorso di andata e ritorno non compreso).
 4 Le pause ordinate per i pasti non sono considerate come tempo di riposo.
 5 Su 24 ore, il tempo effettivo di guida non può superare dieci ore.
 
-Art. 6280
+Art. 6281
 
 Controllo delle ore d’impiego
 
 La persona che conduce un veicolo durante il servizio militare tiene un controllo
 delle ore d’impiego relativo alle 24 ore precedenti alla corsa, che porta sempre con
 sé.
-Art. 6381
+Art. 6382
 
 Consumo di alcol e stupefacenti
 
@@ -1524,7 +1537,7 @@ Consumo di alcol e stupefacenti
 
 autoveicolo durante il servizio militare o per un’attività militare fuori del servizio,
 deve astenersi dal consumo di bevande alcoliche nelle sei ore che precedono la
-corsa.82
+corsa.83
 2 Il conducente non può guidare un autoveicolo se presenta un tasso alcolemico pari
 
 o superiore allo 0,10 per mille oppure se ha nell’organismo una quantità di alcol che
@@ -1535,35 +1548,38 @@ consumato stupefacenti.
 4 Il conducente annuncia immediatamente al medico di truppa il consumo di medi-
 
 camenti e di altre sostanze che possono pregiudicare l’idoneità alla guida e informa
-il superiore riguardo alla restrizione all’idoneità alla guida. In tal caso il conducente
-non è autorizzato a mettersi alla guida di un veicolo.
-Art. 63a 83
-
-Procedura
-
-Per stabilire l’inosservanza del divieto di consumare bevande alcoliche si applicano
-alle autorità militari competenti le disposizioni della legislazione civile sulla circolazione stradale. Sono fatti salvi gli articoli 63b e 63c.
-
+79
 80
 81
 82
 83
 
+Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5653).
+Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1801).
 Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1801).
 Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
 (RU 2008 5653).
 Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1801).
-Introdotto dal n. I dell’O del 12 nov. 2008 (RU 2008 5653). Nuovo testo giusta il n. I
-dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
 
 21
 
 510.710
-Art. 63b84
 
 Organizzazione e amministrazione
+
+il superiore riguardo alla restrizione all’idoneità alla guida. In tal caso il conducente
+non è autorizzato a mettersi alla guida di un veicolo.
+Art. 63a 84
+
+Procedura
+
+Per stabilire l’inosservanza del divieto di consumare bevande alcoliche si applicano
+alle autorità militari competenti le disposizioni della legislazione civile sulla circolazione stradale. Sono fatti salvi gli articoli 63b e 63c.
+Art. 63b85
 
 Riconoscimento del risultato dell’analisi dell’alito
 
@@ -1571,7 +1587,7 @@ L’inosservanza del divieto di consumare bevande alcoliche è accertata se il v
 più basso delle due misurazioni del tasso alcolemico dell’alito corrisponde a un tasso
 alcolemico pari o superiore allo 0,10 per mille, ma inferiore allo 0,80 per mille e il
 conducente interessato riconosce questo valore.
-Art. 63c85
+Art. 63c86
 
 Esame del sangue
 
@@ -1592,13 +1608,32 @@ sempre che la presente ordinanza non preveda deroghe o disposizioni complementar
 quando le necessità militari lo esigono e sono stati presi le misure di sicurezza
 necessarie nonché provvedimenti nell’interesse della circolazione in generale. Dette
 deroghe sono tuttavia escluse su semiautostrade e autostrade.
-Art. 6586
+Art. 6587
 
 Velocità massime
 
 1 L’UCNEs può limitare la velocità consentita per singoli tipi di veicoli e per singole
 
 combinazioni di veicoli. Esso iscrive le restrizioni nella licenza di circolazione.
+
+84
+85
+86
+87
+
+22
+
+Introdotto dal n. I dell’O del 12 nov. 2008 (RU 2008 5653). Nuovo testo giusta il n. I
+dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
+Introdotto dal n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5653).
+Introdotto dal n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5653).
+Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1801).
+
+Circolazione stradale militare. O
+
+510.710
+
 2 Fuori dei perimetri delle caserme, dei perimetri degli esercizi logistici dell’esercito
 
 e delle piazze d’esercitazione sono applicabili ai veicoli cingolati sulle strade pubbliche le seguenti velocità massime:
@@ -1615,23 +1650,7 @@ all’esterno delle località: 60 km/h.
 semiautostrade e autostrade, i veicoli cingolati possono essere guidati alla
 velocità massima d’esercizio, tenendo in debita considerazione le condizioni della
 strada, della circolazione e di visibilità.
-
-84
-85
-86
-
-22
-
-Introdotto dal n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5653).
-Introdotto dal n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5653).
-Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1801).
-
-Circolazione stradale militare
-
 Art. 66
-
-510.710
 
 Autostrade e semiautostrade
 
@@ -1646,7 +1665,7 @@ le formazioni di oltre 30 autoveicoli nonché parti di formazioni che si sussegu
 
 b.
 
-i veicoli blindati ruotati, i veicoli speciali e i trasporti speciali che oltrepassano le dimensioni e i limiti di peso di cui all’articolo 54.87
+i veicoli blindati ruotati, i veicoli speciali e i trasporti speciali che oltrepassano le dimensioni e i limiti di peso di cui all’articolo 54.88
 
 2 Le esercitazioni di combattimento, le sfilate e la posa di segnali e di linee sono
 
@@ -1664,8 +1683,7 @@ te soltanto quando non esistono altre possibilità e se si provvede a un discipl
 3 Il pubblico deve essere informato tempestivamente per il tramite dei mezzi di
 
 comunicazione di massa in merito agli spostamenti di grosse formazioni di veicoli
-che possono perturbare la circolazione civile o il riposo degli abitanti.
-L’informazione è di competenza dell’UCNEs.
+che possono perturbare la circolazione civile o il riposo degli abitanti. L’informazione è di competenza dell’UCNEs.
 
 Sezione 3: Misure di sicurezza
 Art. 68
@@ -1674,21 +1692,9 @@ Illuminazione
 
 1 Di giorno gli autoveicoli militari circolano con i fari a luce anabbagliante o le luci
 
-di circolazione diurna.88
-2 Di notte i veicoli militari possono circolare senza luci soltanto dove non è ammes-
-
-sa la circolazione civile e se sono state adottate le necessarie misure di sicurezza.
-Art. 69
-
-Corse con la maschera di protezione, con sportelli chiusi, con visori
-notturni o con occhiali ad intensificazione della luce residua
-
-La guida di veicoli da parte di conducenti che portano la maschera di protezione, con
-sportelli chiusi, con visori notturni o con occhiali ad intensificazione della luce
-residua è ammessa unicamente su terreni d’esercitazione adibiti a tal fine e sbarrati.
-La truppa assicura, mediante un’apposita segnaletica e piantoni, che i veicoli civili e
-le persone di condizione civile non abbiano accesso al terreno. Per le truppe appie87
+di circolazione diurna.89
 88
+89
 
 Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1801).
@@ -1701,9 +1707,21 @@ Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 201
 
 Organizzazione e amministrazione
 
-date coinvolte nell’esercitazione sono stabilite pertinenti zone vietate se dette truppe
+2 Di notte i veicoli militari possono circolare senza luci soltanto dove non è ammes-
+
+sa la circolazione civile e se sono state adottate le necessarie misure di sicurezza.
+Art. 69
+
+Corse con la maschera di protezione, con sportelli chiusi, con visori
+notturni o con occhiali ad intensificazione della luce residua
+
+La guida di veicoli da parte di conducenti che portano la maschera di protezione, con
+sportelli chiusi, con visori notturni o con occhiali ad intensificazione della luce
+residua è ammessa unicamente su terreni d’esercitazione adibiti a tal fine e sbarrati.
+La truppa assicura, mediante un’apposita segnaletica e piantoni, che i veicoli civili e
+le persone di condizione civile non abbiano accesso al terreno. Per le truppe appiedate coinvolte nell’esercitazione sono stabilite pertinenti zone vietate se dette truppe
 non dispongono di occhiali ad intensificazione della luce residua.
-Art. 7089
+Art. 7090
 
 Cinture di sicurezza
 
@@ -1713,7 +1731,7 @@ coli.
 2 Sono esonerati dal suddetto obbligo il comandante e l’osservatore dell’area retro-
 
 stante di un veicolo blindato cingolato.
-Art. 70a90
+Art. 70a91
 
 Casco e equipaggiamento di protezione
 
@@ -1745,6 +1763,19 @@ portano le fasce riflettenti da applicare agli scarponi.
 strade pubbliche sono segnalate almeno all’inizio e alla fine con un’adeguata fonte
 luminosa anabbagliante (pila tascabile, torcia elettrica ecc.).
 
+90
+91
+
+24
+
+Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1801).
+Introdotto dal n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
+
+Circolazione stradale militare. O
+
+510.710
+
 Sezione 4: Lavori sulle strade
 Art. 73
 
@@ -1757,19 +1788,6 @@ deve essere disciplinata conformemente all’articolo 9.
 2 I militari che eseguono lavori sulla strada sono equipaggiati almeno di un giubbot-
 
 to retroriflettente e due gambali alti riflettenti, gli organi addetti al disciplinamento
-89
-90
-
-24
-
-Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1801).
-Introdotto dal n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1801).
-
-Circolazione stradale militare
-
-510.710
-
 della circolazione sono inoltre equipaggiati di guanti bianchi con maniche o di
 soprammaniche e, di notte, con torce elettriche.
 Art. 74
@@ -1816,6 +1834,12 @@ a.
 
 l’esecuzione di controlli in materia di polizia della circolazione;
 
+25
+
+510.710
+
+Organizzazione e amministrazione
+
 b.
 
 il controllo degli autoveicoli civili guidati da militari in servizio militare;
@@ -1831,13 +1855,7 @@ all’articolo 54 LCStr.
 
 caso in cui essi rappresentino un pericolo per la circolazione. Essa fa capo senza
 indugio alla polizia civile competente.
-
-25
-
-510.710
 Art. 77
-
-Organizzazione e amministrazione
 
 Annunci
 
@@ -1859,34 +1877,44 @@ test quando deve essere eseguito contro la volontà della persona interessata.
 medico di truppa o da un medico civile. Quest’ultimi provvedono affinché il prelievo sia inviato per l’analisi a un istituto riconosciuto dal DATEC.
 
 Capitolo 8: Incidenti della circolazione
-Sezione 1: Preservazione dei mezzi di prova, ricorso alla polizia e alla
+Sezione 1:
+Preservazione dei mezzi di prova, ricorso alla polizia e alla
 giustizia militare
 Art. 79
 
-Apparecchio per la registrazione dei dati e odocronografo91
+Apparecchio per la registrazione dei dati e odocronografo92
 
 1 In caso di incidente soggetto all’obbligo d’annuncio, il supporto di dati o il foglio
+
 dell’odocronografo devono, se il veicolo ne è provvisto, essere smontati sul luogo
 dell’incidente e messi al sicuro prima del recupero o dello spostamento del
-veicolo.92
+veicolo.93
 2 Essi sono inviati senza indugio al Centro danni DDPS per la valutazione.
+
+92
+93
+
+26
+
+Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5653).
+Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5653).
+
+Circolazione stradale militare. O
+
+510.710
+
 3 Prima della riutilizzazione dei veicolo, ma al più tardi dopo 48 ore, la truppa è
 
 responsabile del montaggio di un nuovo supporto di dati.
-Art. 8093
+Art. 8094
 
 Ricorso al giudice istruttore militare e alla polizia
 
 1 In caso di incidente della circolazione o di sinistro in cui sono coinvolti veicoli
 
 militari, il ricorso al giudice istruttore militare è imperativamente necessario se:
-
-91
-92
-93
-
-26
-
 a.
 
 vi sono stati feriti gravi o morti; o
@@ -1894,17 +1922,6 @@ vi sono stati feriti gravi o morti; o
 b.
 
 l’ammontare del danno è superiore a 50 000 franchi.
-
-Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
-(RU 2008 5653).
-Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
-(RU 2008 5653).
-Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1801).
-
-Circolazione stradale militare
-
-510.710
 
 2 Il ricorso alla polizia militare o civile è necessario se:
 
@@ -1920,7 +1937,7 @@ c.
 
 i fatti sono poco chiari oppure sono contestati.
 
-Sezione 2:94 Liquidazione dei sinistri
+Sezione 2:95 Liquidazione dei sinistri
 Art. 81
 
 Responsabilità della Confederazione e partecipazione alle spese
@@ -1938,24 +1955,38 @@ Art. 82
 Abrogato
 
 Sezione 3: Annunci e riparazione
-Art. 8395
+Art. 8396
 
 Notifica d’incidente e avviso di sinistro
 
 1 Gli incidenti della circolazione e i sinistri devono sempre essere notificati al supe-
 
 riore.
+94
+95
+96
+
+Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1801).
+Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1801).
+Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1801).
+
+27
+
+510.710
+
+Organizzazione e amministrazione
+
 2 Il superiore inoltra le notifiche concernenti gli incidenti della circolazione e i
 
 sinistri causati o subiti da veicoli militari e da veicoli privati utilizzati per ragioni di
 servizio se:
-
-94
-95
-
 a.
 
-l’ammontare del danno è stimato a oltre 1000 franchi nel caso di veicoli ruotati o a oltre 2000 franchi nel caso di veicoli cingolati;
+l’ammontare del danno è stimato a oltre 1000 franchi nel caso di veicoli
+ruotati o a oltre 2000 franchi nel caso di veicoli cingolati;
 
 b.
 
@@ -1972,16 +2003,6 @@ si presume negligenza grave o intenzionalità; o
 e.
 
 un danno è stato causato da terzi.
-Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1801).
-Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1801).
-
-27
-
-510.710
-
-Organizzazione e amministrazione
 
 3 Il superiore inoltra le notifiche entro cinque giorni mediante il modulo «Notifica
 
@@ -2002,7 +2023,7 @@ all’assicurazione militare, se vi sono stati militari feriti o morti.
 4 In caso di uso di veicoli privati per ragioni di servizio, il conducente del veicolo
 
 informa inoltre la propria assicurazione dei veicoli a motore.
-Art. 8496
+Art. 8497
 Art. 85
 
 Incidenti gravi e informazione dei parenti
@@ -2015,9 +2036,9 @@ mediante l’apposito modulo.
 
 comandante competente è responsabile per un’informazione immediata dei
 parenti di militari feriti o deceduti.
-Art. 8697
+Art. 8698
 
-Art. 8798
+Art. 8799
 
 Riparazione
 
@@ -2025,18 +2046,6 @@ I veicoli militari danneggiati possono essere riparati al più presto al termine
 periodo d’attesa di 14 giorni. Sono riservate le istruzioni di altro tenore degli organi
 incaricati dell’inchiesta, dell’UCNEs o del Centro danni DDPS.
 
-Capitolo 9: Disposizioni finali
-Art. 8899
-
-Esecuzione e applicazione della presente ordinanza
-
-1 La BLEs emana le istruzioni necessarie per l’esecuzione della presente ordinanza.
-
-Se hanno ripercussioni sulla circolazione civile, essa richiede il consenso
-dell’USTRA.
-2 L’UCNEs è l’autorità di vigilanza per i maestri conducenti impiegati esclusivamente nell’esercito.
-
-96
 97
 98
 99
@@ -2047,31 +2056,40 @@ Abrogato dal n. I dell’O del 14 giu. 2013, con effetto dal 1° lug. 2013 (RU 2
 Abrogato dal n. I dell’O del 14 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 1801).
 Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1801).
-Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
-(RU 2008 5653).
 
-Circolazione stradale militare
-
-Art. 89
+Circolazione stradale militare. O
 
 510.710
 
+Capitolo 9: Disposizioni finali
+Art. 88100
+
+Esecuzione e applicazione della presente ordinanza
+
+1 La BLEs emana le istruzioni necessarie per l’esecuzione della presente ordinanza.
+
+Se hanno ripercussioni sulla circolazione civile, essa richiede il consenso
+dell’USTRA.
+2 L’UCNEs è l’autorità di vigilanza per i maestri conducenti impiegati esclusivamente nell’esercito.
+
+Art. 89
+
 Diritto previgente: abrogazione
 
-L’ordinanza del 17 agosto 1994100 sulla circolazione stradale militare (OCSM) è
+L’ordinanza del 17 agosto 1994101 sulla circolazione stradale militare (OCSM) è
 abrogata.
 Art. 90
 
 Modifica del diritto vigente
 
 Le ordinanze qui appresso sono modificate come segue:
-...101
+...102
 Art. 91
 
 Disposizioni transitorie
 
 1 La licenza di condurre militare di colore rosso mantiene la sua validità.
-2 a 4 ... 102
+2 a 4 ... 103
 5 I rimorchi militari messi in circolazione prima del 1° gennaio 1995 non vengono
 
 equipaggiati con un cuneo.
@@ -2084,15 +2102,35 @@ anteriore mantengono la loro validità.
 lazione, sempre che i veicoli trattori ammessi e la velocità massima consentita siano
 indicati su un pannello applicato al rimorchio. La licenza è depositata presso il
 fornitore del rimorchio.
-Art. 91a103
+Art. 91a104
 
 Disposizioni transitorie relative alla modifica del 12 novembre 2008
 
 1 Tutti i veicoli blindati ruotati dell’esercito messi in circolazione per la prima volta
 
 a partire dal 1° gennaio 2004 sono equipaggiati con un apparecchio per la registrazione dei dati o un odocronografo entro il 31 dicembre 2010.
+
+100
+101
+102
+103
+104
+
+Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5653).
+[RU 1994 2211, 1996 158, 1997 2779 II 29, 1998 1796 art. 1 n. 1]
+Le mod. possono essere consultate alla RU 2004 945.
+Abrogati dal n. I dell’O del 12 nov. 2008, con effetto dal 1° gen. 2009 (RU 2008 5653).
+Introdotto dal n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5653).
+
+29
+
+510.710
+
+Organizzazione e amministrazione
+
 2 I veicoli militari messi in circolazione prima del 1° gennaio 2000 non necessitano
-di alcun certificato d’ammissione conformemente all’ADR104 per il trasporto in colli
+di alcun certificato d’ammissione conformemente all’ADR105 per il trasporto in colli
 di merci pericolose.
 3 Salvo specificazione contraria nella licenza di circolazione, i veicoli militari telo-
 
@@ -2101,25 +2139,6 @@ rimorchi per soprastrutture intercambiabili da 9,6 tonnellate a due assi Lanz+Ma
 con soprastruttura C625 telonata e i rimorchi per il trasporto di cose del tipo 85 e 87
 telonati possono essere utilizzati come unità di trasporto EX/II conformemente
 all’ADR fino al 31 dicembre 2015.
-
-100
-101
-102
-103
-104
-
-[RU 1994 2211, 1996 158, 1997 2779 II 29, 1998 1796 art. 1 n. 1]
-Le mod. possono essere consultate alla RU 2004 945.
-Abrogati dal n. I dell’O del 12 nov. 2008, con effetto dal 1° gen. 2009 (RU 2008 5653).
-Introdotto dal n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5653).
-RS 0.741.621
-
-29
-
-510.710
-
-Organizzazione e amministrazione
-
 4 Le automobili PUCH/MBG a otto posti e i veicoli militari della classe N2, messi in
 circolazione prima del 1º marzo 2006 e provvisti di panche disposte trasversalmente
 rispetto alla direzione di marcia, non devono essere dotati di cinture addominali.
@@ -2130,12 +2149,16 @@ Entrata in vigore
 
 La presente ordinanza entra il vigore il 1° marzo 2004.
 
+105
+
 30
 
-Circolazione stradale militare
+RS 0.741.621
+
+Circolazione stradale militare. O
 
 510.710
-Allegato 1105
+Allegato 1106
 (art. 41 cpv. 2 e 58)
 
 Prescrizioni per il trasporto di merci pericolose
@@ -2147,7 +2170,7 @@ Campo d’applicazione e applicabilità
 
 1101
 
-La classificazione e il trasporto di merci pericolose si fondano in linea di principio sull’ordinanza del 29 novembre 2002106 concernente il trasporto di merci pericolose su strada (SDR).
+La classificazione e il trasporto di merci pericolose si fondano in linea di principio sull’ordinanza del 29 novembre 2002107 concernente il trasporto di merci pericolose su strada (SDR).
 
 1102
 
@@ -2155,15 +2178,15 @@ Gli allegati 1 e 2 della presente ordinanza sono applicabili:
 
 1103
 
-105
 106
 107
+108
 
 31
 
 a.
 
-alla truppa in servizio militare, se essa interviene ai sensi del capitolo 1.4 ADR107 in qualità di mittente, trasportatore, destinatario, caricatore, imballatore o scaricatore di merci pericolose;
+alla truppa in servizio militare, se essa interviene ai sensi del capitolo 1.4 ADR108 in qualità di mittente, trasportatore, destinatario, caricatore, imballatore o scaricatore di merci pericolose;
 
 b.
 
@@ -2202,7 +2225,7 @@ se sono trasportate merci pericolose non menzionate nell’allegato 2;
 e.
 
 ai trasporti di rifiuti, segnatamente di rifiuti speciali e di altri rifiuti soggetti a controllo, a destinazione di imprese civili di
-smaltimento ai sensi dell’ordinanza del 22 giugno 2005108 sul traffico di rifiuti.
+smaltimento ai sensi dell’ordinanza del 22 giugno 2005109 sul traffico di rifiuti.
 
 1104
 
@@ -2225,7 +2248,7 @@ Esenzioni relative alla natura dell’operazione di trasporto
 
 Le disposizioni degli allegati 1 e 2 non si applicano:
 
-108
+109
 
 32
 
@@ -2251,7 +2274,7 @@ d.
 
 ai trasporti di merci della classe 1 di cui sono equipaggiati l’equipaggio del veicolo e i passeggeri.
 
-Circolazione stradale militare
+Circolazione stradale militare. O
 
 1300
 
@@ -2348,7 +2371,7 @@ Restrizioni al trasporto emanate dalle autorità competenti
 
 1601
 
-Nelle gallerie contrassegnate con il segnale «Galleria» (art. 45 cpv. 3 e all. 2 n. 4.07 dell’O del 5 set. 1979109 sulla segnaletica stradale, OSStr), i veicoli che trasportano merci pericolose oltre il limite libero possono circolare soltanto sulla corsia di destra.
+Nelle gallerie contrassegnate con il segnale «Galleria» (art. 45 cpv. 3 e all. 2 n. 4.07 dell’O del 5 set. 1979110 sulla segnaletica stradale, OSStr), i veicoli che trasportano merci pericolose oltre il limite libero possono circolare soltanto sulla corsia di destra.
 
 1602
 
@@ -2370,10 +2393,10 @@ Trasporti di materiale radioattivo
 
 Il materiale dell’esercito con materiale radioattivo che conformemente alla SDR/ADR può essere trasportato come collo esente e
 gli oggetti ammessi dall’Ufficio federale della sanità pubblica (UFSP) in virtù dell’articolo 128 dell’ordinanza del 22 giugno
-1994110 sulla radioprotezione non sottostanno alle prescrizioni in materia di trasporti della SDR/ADR concernenti la classe 7.
+1994111 sulla radioprotezione non sottostanno alle prescrizioni in materia di trasporti della SDR/ADR concernenti la classe 7.
 
-109
 110
+111
 
 34
 
@@ -2382,7 +2405,7 @@ RS 814.501
 
 510.710
 
-Circolazione stradale militare
+Circolazione stradale militare. O
 
 1702
 
@@ -2480,7 +2503,7 @@ e.
 i serbatoi sono trasportati con le aperture chiuse ermeticamente oppure, se possibile, su veicoli chiusi o su veicoli telonati
 con sufficiente aerazione;
 
-Circolazione stradale militare
+Circolazione stradale militare. O
 
 510.710
 
@@ -2580,7 +2603,7 @@ seguenti:
 
 38
 
-Circolazione stradale militare
+Circolazione stradale militare. O
 
 1.2E
 1.2H
@@ -2608,14 +2631,14 @@ Prescrizioni relative alla costruzione e alle prove di imballaggi e di cisterne
 6100
 
 Le prescrizioni relative alla costruzione e alle prove della SDR e dell’ADR per imballaggi, grandi recipienti (IBC), grandi imballaggi e cisterne si applicano per analogia. L’Aggruppamento armasuisse è autorizzato a verificare gli imballaggi. Esso può, con il
-consenso di un organismo di valutazione della conformità designato secondo l’articolo 15 dell’ordinanza del 31 ottobre 2012111 sui
+consenso di un organismo di valutazione della conformità designato secondo l’articolo 15 dell’ordinanza del 31 ottobre 2012112 sui
 mezzi di contenimento per merci pericolose, autorizzare deroghe alla SDR e all’ADR.
 
 Parte 7
 Disposizioni concernenti le condizioni di trasporto, carico, scarico e movimentazione
 7100
 
-111
+112
 
 39
 
@@ -2749,7 +2772,7 @@ quelli della divisione 1.4.
 
 510.710
 
-Circolazione stradale militare
+Circolazione stradale militare. O
 
 7202
 
@@ -2867,7 +2890,7 @@ essere esposti i pannelli di segnalazione di colore arancio. Le deroghe e le ecc
 
 42
 
-Circolazione stradale militare
+Circolazione stradale militare. O
 
 8110
 
@@ -2911,9 +2934,9 @@ colli:
 
 a.
 
-i conducenti di veicoli ai quali è stata rilasciata un’autorizzazione a condurre militare della categoria 930/930E dopo il 1°
-gennaio 2004 e che eseguono, in servizio militare, trasporti di merci pericolose in colli oltre il limite libero in veicoli il cui
-peso totale eccede 7,5 t;
+i conducenti di veicoli ai quali è stata rilasciata un’autorizzazione a condurre militare della categoria 930/930E dopo il
+1° gennaio 2004 e che eseguono, in servizio militare, trasporti di merci pericolose in colli oltre il limite libero in veicoli il
+cui peso totale eccede 7,5 t;
 
 b.
 
@@ -2986,7 +3009,7 @@ scaduto deve frequentare un corso di base completo ed eventuali corsi di special
 
 44
 
-Circolazione stradale militare
+Circolazione stradale militare. O
 
 510.710
 
@@ -3110,7 +3133,7 @@ Trasporto per il quale la massa netta totale di materie esplosive per unità di 
 
 510.710
 
-Circolazione stradale militare
+Circolazione stradale militare. O
 
 Codice di restrizione
 in galleria applicabile
@@ -3201,7 +3224,7 @@ Seedorf, strada comunale Räbhalen–biforcazione Holteren/Ruchwil (lunghezza 30
 
 48
 
-Circolazione stradale militare
+Circolazione stradale militare. O
 
 BL
 BL
@@ -3317,7 +3340,7 @@ Galerie du Marcolet
 
 a
 
-112
+113
 
 50
 
@@ -3341,14 +3364,14 @@ E
 E
 E
 
-Le restrizioni sono valevoli il sabato, la domenica e i giorni festivi menzionati all’art. 91 cpv. 1 dell’O del 13 nov. 1962112 sulle norme della
+Le restrizioni sono valevoli il sabato, la domenica e i giorni festivi menzionati all’art. 91 cpv. 1 dell’O del 13 nov. 1962113 sulle norme della
 circolazione stradale. Per gli altri giorni, esse sono valevoli dalle ore 17.00 alle ore 07.00.
 
 510.710
 
-Circolazione stradale militare
+Circolazione stradale militare. O
 
-Allegato 2113
+Allegato 2114
 (art. 58)
 
 Elenco delle merci e delle quantità autorizzate
@@ -3386,7 +3409,7 @@ Nome e descrizione
 0012
 0012
 
-113
+114
 
 51
 
@@ -3735,7 +3758,7 @@ isolata (kg) catore
 
 510.710
 
-Circolazione stradale militare
+Circolazione stradale militare. O
 
 Specificazione della merce pericolosa
 NDEs
@@ -4237,7 +4260,7 @@ E
 
 510.710
 
-Circolazione stradale militare
+Circolazione stradale militare. O
 
 Specificazione della merce pericolosa
 
@@ -4777,7 +4800,7 @@ illimitata
 
 510.710
 
-Circolazione stradale militare
+Circolazione stradale militare. O
 
 Specificazione della merce pericolosa
 NDEs
@@ -5334,7 +5357,7 @@ B1000C
 
 510.710
 
-Circolazione stradale militare
+Circolazione stradale militare. O
 
 Specificazione della merce pericolosa
 NDEs
@@ -5884,7 +5907,7 @@ isolata (kg) catore
 
 510.710
 
-Circolazione stradale militare
+Circolazione stradale militare. O
 
 Specificazione della merce pericolosa
 NDEs
@@ -6451,7 +6474,7 @@ E
 
 510.710
 
-Circolazione stradale militare
+Circolazione stradale militare. O
 
 Specificazione della merce pericolosa
 NDEs
@@ -6963,7 +6986,7 @@ isolata (kg) catore
 
 510.710
 
-Circolazione stradale militare
+Circolazione stradale militare. O
 
 Specificazione della merce pericolosa
 NDEs
@@ -7498,7 +7521,7 @@ B1000C
 
 510.710
 
-Circolazione stradale militare
+Circolazione stradale militare. O
 
 Specificazione della merce pericolosa
 NDEs
@@ -8019,7 +8042,7 @@ E
 
 510.710
 
-Circolazione stradale militare
+Circolazione stradale militare. O
 
 Specificazione della merce pericolosa
 NDEs
@@ -8535,7 +8558,7 @@ isolata (kg) catore
 
 510.710
 
-Circolazione stradale militare
+Circolazione stradale militare. O
 
 Specificazione della merce pericolosa
 
@@ -9067,7 +9090,7 @@ E
 
 510.710
 
-Circolazione stradale militare
+Circolazione stradale militare. O
 
 Specificazione della merce pericolosa
 NDEs
@@ -9608,7 +9631,7 @@ E
 
 510.710
 
-Circolazione stradale militare
+Circolazione stradale militare. O
 
 Specificazione della merce pericolosa
 
@@ -10131,7 +10154,7 @@ E
 
 510.710
 
-Circolazione stradale militare
+Circolazione stradale militare. O
 
 Specificazione della merce pericolosa
 NDEs
@@ -10579,7 +10602,7 @@ Cfr. No ONU 1950 AEROSOL, infiammabili 2.1
 
 510.710
 
-Circolazione stradale militare
+Circolazione stradale militare. O
 
 Altre classi
 Specificazione della merce pericolosa
@@ -11007,30 +11030,25 @@ II
 I
 II
 III
-II
 
 1245
 1261
 1263
 1263
 1263
-1268
 
 METILISOBUTILCHETONE
 NITROMETANO
 PITTURE o MATERIE SIMILI ALLE PITTURE
 PITTURE o MATERIE SIMILI ALLE PITTURE
 PITTURE o MATERIE SIMILI ALLE PITTURE
-DISTILLATI DI PETROLIO, N.A.S o PRODOTTI
 
 3
 3
 3
 3
 3
-3
 
-F1
 F1
 F1
 F1
@@ -11048,30 +11066,25 @@ F1
 3
 3
 3
-3
 
 333 litri
 333 litri
 20 litri
 333 litri
 1000 litri
-333 litri
 
 3
 3
 50
 3
 1
-3
 
 D/E
 E
 D/E
 D/E
 D/E
-D/E
 
-0 litri
 0 litri
 0 litri
 0 litri
@@ -11084,7 +11097,7 @@ D/E
 
 510.710
 
-Circolazione stradale militare
+Circolazione stradale militare. O
 
 Specificazione della merce pericolosa
 
@@ -11128,92 +11141,6 @@ acque protette
 
 (4)
 
-(10)
-
-(11)
-
-PETROLIFERI N.A.S.
-DISTILLATI DI PETROLIO, N.A.S o PRODOTTI
-3
-PETROLIFERI N.A.S.
-n-PROPANOLO (ALCOL n-PROPILICO)
-3
-3
-n-PROPANOLO (ALCOL n-PROPILICO)
-TOLUENE
-3
-ESSENZA DI TREMENTINA
-3
-SUCCEDANEO DELL’ESSENZA DI TREMENTINA
-3
-XILENI
-3
-ESAMETILENTETRAMMINA
-4.1
-METALDEIDE
-4.1
-LIQUIDO ALCALINO CAUSTICO, N.A.S.
-8
-IPOCLORITO DI CALCIO SECCO oppure IPOCLORITO 5.1
-DI CALCIO IN MISCELA SECCA
-LIQUIDO CORROSIVO, N.A.S.
-8
-ACIDO FORMICO
-8
-ACIDO CLORIDRICO
-8
-IPOCLORITO IN SOLUZIONE
-8
-ACIDO FOSFORICO IN
-8
-SOLUZIONE
-
-III
-
-1268
-
-II
-III
-II
-III
-III
-III
-III
-III
-III
-II
-
-1274
-1274
-1294
-1299
-1300
-1307
-1328
-1332
-1719
-1748
-
-III
-II
-II
-III
-III
-
-1760
-1779
-1789
-1791
-1805
-
-II
-
-1813 IDROSSIDO DI POTASSIO SOLIDO
-
-81
-
-8
-
 (5)
 
 (6)
@@ -11222,7 +11149,61 @@ II
 
 (8)
 
-(9)
+(10)
+
+(11)
+
+II
+
+1268 DISTILLATI DI PETROLIO, N.A.S o PRODOTTI
+3
+PETROLIFERI N.A.S.
+1268 DISTILLATI DI PETROLIO, N.A.S o PRODOTTI
+3
+PETROLIFERI N.A.S.
+3
+1274 n-PROPANOLO (ALCOL n-PROPILICO)
+1274 n-PROPANOLO (ALCOL n-PROPILICO)
+3
+1294 TOLUENE
+3
+1299 ESSENZA DI TREMENTINA
+3
+1300 SUCCEDANEO DELL’ESSENZA DI TREMENTINA
+3
+1307 XILENI
+3
+1328 ESAMETILENTETRAMMINA
+4.1
+1332 METALDEIDE
+4.1
+1719 LIQUIDO ALCALINO CAUSTICO, N.A.S.
+8
+1748 IPOCLORITO DI CALCIO SECCO oppure IPOCLORITO 5.1
+DI CALCIO IN MISCELA SECCA
+1760 LIQUIDO CORROSIVO, N.A.S.
+8
+1779 ACIDO FORMICO
+8
+1789 ACIDO CLORIDRICO
+8
+1791 IPOCLORITO IN SOLUZIONE
+8
+1805 ACIDO FOSFORICO IN
+8
+SOLUZIONE
+
+F1
+
+3
+
+333 litri
+
+3
+
+D/E
+
+0 litri
 
 F1
 
@@ -11334,15 +11315,26 @@ E
 0 litri
 0 litri
 
-C6
+III
+II
+III
+II
+III
+III
+III
+III
+III
+III
+II
+III
+II
+II
+III
+III
 
-8
+81
 
-333 kg
-
-3
-
-E
+(9)
 
 0 litri
 
@@ -11405,6 +11397,7 @@ acque protette
 (11)
 
 II
+II
 III
 II
 II
@@ -11415,6 +11408,7 @@ I
 II
 III
 
+1813
 1814
 1814
 1823
@@ -11428,6 +11422,7 @@ III
 1950
 1950
 
+IDROSSIDO DI POTASSIO SOLIDO
 IDROSSIDO DI POTASSIO IN SOLUZIONE
 IDROSSIDO DI POTASSIO IN SOLUZIONE
 IDROSSIDO DI SODIO SOLIDO
@@ -11446,6 +11441,7 @@ AEROSOL, corrosivi
 8
 8
 8
+8
 3
 6.1
 8
@@ -11454,6 +11450,7 @@ AEROSOL, corrosivi
 2
 2
 
+C6
 C5
 C5
 C6
@@ -11467,6 +11464,7 @@ C9
 5A
 5C
 
+333 kg
 333 litri
 1000 litri
 333 kg
@@ -11481,6 +11479,7 @@ C9
 20 kg
 
 3
+3
 1
 3
 3
@@ -11493,6 +11492,7 @@ C9
 1
 50
 
+E
 E
 E
 E
@@ -11505,9 +11505,6 @@ E
 E
 E
 E
-
-0 litri
-0 litri
 
 1950 AEROSOL, corrosivi, comburenti
 
@@ -11545,18 +11542,7 @@ D
 
 5O
 
-1000 kg
-
-1
-
-E
-
-1950 AEROSOL, tossici
-
-2
-
-5T
-
+8
 8
 8
 8
@@ -11578,14 +11564,12 @@ E
 +8
 2.2
 + 5.1
-2.2
-+ 6.1
 
-20 kg
+1000 kg
 
-50
+1
 
-D
+E
 
 82
 
@@ -11598,10 +11582,12 @@ D
 0 litri
 0 litri
 0 litri
+0 litri
+0 litri
 
 510.710
 
-Circolazione stradale militare
+Circolazione stradale militare. O
 
 Specificazione della merce pericolosa
 
@@ -11656,6 +11642,18 @@ acque protette
 (10)
 
 (11)
+
+1950 AEROSOL, tossici
+
+2
+
+5T
+
+20 kg
+
+50
+
+D
 
 1950 AEROSOL, tossici, corrosivi
 
@@ -11717,6 +11715,31 @@ D
 
 D
 
+1F
+1A
+2F
+
+2.2
++ 6.1
+2.2
++ 6.1
++8
+2.1
++ 6.1
+2.1
++ 6.1
++8
+2.2
++ 5.1
++ 6.1
+2.2
++ 5.1
++ 6.1
++8
+2.1
+2.2
+2.1
+
 333 litri
 1000 litri
 333 kg
@@ -11729,9 +11752,15 @@ B/D
 E
 B/D
 
-83
+1F
 
-(9)
+2.1
+
+333 litri
+
+3
+
+B/D
 
 1954 GAS COMPRESSO INFIAMMABILE, N.A.S.
 2
@@ -11743,66 +11772,9 @@ N.A.S. (come miscela A, A01, A02, A1, B1, B2, B o C)
 1971 METANO COMPRESSO o GAS NATURALE
 COMPRESSO (ad alto tenore in metano)
 
-1F
-1A
-2F
+83
 
-2.2
-+ 6.1
-+8
-2.1
-+ 6.1
-2.1
-+ 6.1
-+8
-2.2
-+ 5.1
-+ 6.1
-2.2
-+ 5.1
-+ 6.1
-+8
-2.1
-2.2
-2.1
-
-1F
-
-2.1
-
-333 litri
-
-3
-
-B/D
-
-1974 BROMOCLORODIFLUOROMETANO
-(GAS REFRIGERANTE R 12B1)
-1977 AZOTO LIQUIDO REFRIGERATO
-
-2
-
-2A
-
-2.2
-
-1000 kg
-
-1
-
-C/E
-
-2
-
-3A
-
-2.2
-
-1000 kg
-
-1
-
-C/E
+(9)
 
 510.710
 
@@ -11862,41 +11834,50 @@ acque protette
 
 (11)
 
-III
-III
-II
+2
 
-1978
-1987
-1993
-2031
+2A
 
+2.2
+
+1000 kg
+
+1
+
+C/E
+
+2
 2
 3
 3
 8
 
+3A
 2F
 F1
 F1
 CO1
 
+2.2
 2.1
 3
 3
 8
 + 5.1
 
+1000 kg
 333 kg
 1000 litri
 1000 litri
 333 litri
 
+1
 3
 1
 1
 3
 
+C/E
 B/D
 D/E
 D/E
@@ -11905,10 +11886,6 @@ E
 0 litri
 0 litri
 0 litri
-
-I
-
-2059
 
 3
 
@@ -11923,8 +11900,6 @@ D
 B
 
 0 litri
-
-II
 
 8
 2
@@ -11958,18 +11933,6 @@ E
 
 0 litri
 
-III
-III
-
-2079
-2187
-2208
-2209
-
-II
-
-2465
-
 5.1
 
 O2
@@ -11981,27 +11944,6 @@ O2
 3
 
 E
-
-III
-
-2582
-
-PROPANO
-ALCOLI, N.A.S.
-LIQUIDO INFIAMMABILE, N.A.S.
-ACIDO NITRICO, ad esclusione dell’acido nitrico
-fumante rosso, contenente almeno 65 %, ma non più
-del 70 % di acido.
-NITROCELLULOSA IN SOLUZIONE,
-INFIAMMABILE
-DIETILENTRIAMMINA
-DIOSSIDO DI CARBONIO LIQUIDO REFRIGERATO
-IPOCLORITO DI CALCIO SECCO IN MISCELA
-FORMALDEIDE IN SOLUZIONE contenente almeno il
-25 % di formaldeide
-ACIDO DICLOROISOCIANURICO SECCO o SALI
-DELL'ACIDO DICLOROISOCIANURICO
-CLORURO FERRICO IN SOLUZIONE
 
 8
 
@@ -12015,14 +11957,6 @@ C1
 
 E
 
-III
-
-2623 ACCENDITORI SOLIDI impregnati di un liquido
-infiammabile
-2672 AMMONIACA IN SOLUZIONE
-2789 ACIDO ACETICO GLACIALE o ACIDO ACETICO
-IN SOLUZIONE
-
 4.1
 
 F1
@@ -12032,22 +11966,49 @@ F1
 illimitata
 
 8
-8
 
 C5
-CF1
 
 8
-8
-+3
 
 1000 litri
-333 litri
 
 III
+III
 II
+I
+II
+III
+III
+II
+III
+III
+III
 
 84
+
+1974 BROMOCLORODIFLUOROMETANO
+(GAS REFRIGERANTE R 12B1)
+1977 AZOTO LIQUIDO REFRIGERATO
+1978 PROPANO
+1987 ALCOLI, N.A.S.
+1993 LIQUIDO INFIAMMABILE, N.A.S.
+2031 ACIDO NITRICO, ad esclusione dell’acido nitrico
+fumante rosso, contenente almeno 65 %, ma non più
+del 70 % di acido.
+2059 NITROCELLULOSA IN SOLUZIONE,
+INFIAMMABILE
+2079 DIETILENTRIAMMINA
+2187 DIOSSIDO DI CARBONIO LIQUIDO REFRIGERATO
+2208 IPOCLORITO DI CALCIO SECCO IN MISCELA
+2209 FORMALDEIDE IN SOLUZIONE contenente almeno il
+25 % di formaldeide
+2465 ACIDO DICLOROISOCIANURICO SECCO o SALI
+DELL'ACIDO DICLOROISOCIANURICO
+2582 CLORURO FERRICO IN SOLUZIONE
+2623 ACCENDITORI SOLIDI impregnati di un liquido
+infiammabile
+2672 AMMONIACA IN SOLUZIONE
 
 (9)
 
@@ -12057,17 +12018,14 @@ II
 
 E
 1
-3
 
 E
-D/E
 
-0 litri
 0 litri
 
 510.710
 
-Circolazione stradale militare
+Circolazione stradale militare. O
 
 Specificazione della merce pericolosa
 
@@ -12123,39 +12081,54 @@ acque protette
 
 (11)
 
-8
-
-C11
-
-8
-
-1000 kg
-
-1
-
-E
-
-8
-
-C11
-
-8
-
-1000 kg
-
-1
-
-E
-
 II
-III
 
+2789 ACIDO ACETICO GLACIALE o ACIDO ACETICO
+IN SOLUZIONE
 2794 ACCUMULATORI elettrici RIEMPITI DI
 ELETTROLITA LIQUIDO ACIDO
 2800 ACCUMULATORI elettrici A TENUTA RIEMPITI DI
 ELETTROLITA LIQUIDO
 2837 IDROGENOSOLFATI IN SOLUZIONE ACQUOSA
 2923 SOLIDO CORROSIVO TOSSICO, N.A.S.
+
+8
+
+CF1
+
+333 litri
+
+3
+
+D/E
+
+0 litri
+
+8
+
+C11
+
+8
++3
+8
+
+1000 kg
+
+1
+
+E
+
+8
+
+C11
+
+8
+
+1000 kg
+
+1
+
+E
 
 8
 8
@@ -12221,14 +12194,17 @@ D
 C/E
 
 II
+III
+
+II
 II
 
 85
 
 2990 MEZZI DI SALVATAGGIO AUTOGONFIABILI
 9
-3072 MEZZI DI SALVATAGGIO NON AUTOGONFIABILI
 9
+3072 MEZZI DI SALVATAGGIO NON AUTOGONFIABILI
 contenenti uno o più oggetti o materie pericolosi
 3090 PILE AL LITIO METALLO (incluse le pile in lega di litio) 9
 9
@@ -12448,7 +12424,7 @@ DELL’OCSM/
 
 510.710
 
-Circolazione stradale militare
+Circolazione stradale militare. O
 
 Specificazione della merce pericolosa
 
