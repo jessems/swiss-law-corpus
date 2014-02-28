@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.110.2"
 title: "Organisationsverordnung der Sicherheitsdirektion"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/133947/de"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/133950/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23921"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ Generalleistet Führungsunterstützung für den/die Direktionsvorsteher/in, sekr
 koordiniert und unterstützt die Aufgabenerfüllung der unterstellten Verwaltungseinheiten,
 erfüllt die Aufgaben der Direktion, welche keiner Verwaltungseinheit zugewiesen sind.
 
-1. 1. 13 - 79
+1. 4. 14 - 84
 
 1
 
@@ -79,9 +79,9 @@ a. Ämter:
 – Sozialamt,
 – Sportamt;
 b. Rekursabteilung;
-c. Vollzugsaufgaben:
+c.7 Vollzugsaufgaben:
 – Passbüro,
-– Eichämter (Eichmeister/in ZH+1, ZH+2, ZH+3, ZH+4),
+– Eichämter,
 – Bereiche Gewerbebewilligungen und Beglaubigungen.
 2 Die Verwaltungseinheiten
 – erfüllen die ihnen durch die Rechtsordnung zugewiesenen Aufgaben,
@@ -90,8 +90,7 @@ c. Vollzugsaufgaben:
 – wirken mit bei Gesetzgebungsvorhaben oder leiten solche.
 3 Die Rekursabteilung bearbeitet die Rekurse gegen die in eigenem
 Namen erfolgten erstinstanzlichen Verfügungen der Verwaltungseinheiten der Direktion.
-4 Der/die Eichmeister/in ZH+1 ist mit festem Lohn gemäss kantonalem Personalrecht angestellt. Die übrigen Eichmeister/innen werden durch Verfügung der Direktion ernannt und sind ermächtigt, den
-Ertrag für die Eicharbeiten (Gebühren, Spesen) einzubehalten (vgl. Verordnung über das Messwesen vom 14. Mai 19977).
+4 Die Festlegung der Eichkreise erfolgt durch Verfügung des Direktionsvorstehers / der Direktionsvorsteherin.7
 
 2
 
@@ -108,8 +107,8 @@ der Leitungen
 dem/der Direktionsvorsteher/in unterstellt.
 der Verwal2 Die Leiter/innen der Vollzugsaufgaben sind dem/der Stellvertretungseinheiten
 ter/in des Generalsekretärs / der Generalsekretärin unterstellt. Davon
-ausgenommen sind die Eichämter ZH+2, ZH+3, ZH+4, für welche er/
-sie die entsprechende Aufsicht sicherstellt.
+ausgenommen sind die Eichämter, für welche er/sie die entsprechende
+Aufsicht sicherstellt.7
 § 6. 1 Die Verwaltungseinheiten orientieren die Direktion (Direk- Orientierung
 tionsvorsteher/in, Generalsekretariat) so rechtzeitig über wesentliche der Direktion
 und politisch relevante Vorgänge, dass dieser ein vorausschauendes
@@ -119,8 +118,8 @@ eigenen Zuständigkeitsbereich nehmen sie mit der Direktion Rücksprache.
 § 7. 1 Die Finanz- und Personaladministration sowie die Informa- Administrative
 tikdienstleistungen für die Rekursabteilung und die Vollzugsaufgaben Betreuung
 das
-(mit Ausnahme der Eichämter ZH+2, ZH+3, ZH+4) werden durch das durch
-GeneralGeneralsekretariat wahrgenommen.
+(mit Ausnahme der Eichämter) werden durch das Generalsekretariat durch
+Generalwahrgenommen.7
 sekretariat
 2 Das Generalsekretariat kann mit Genehmigung des Direktionsvorstehers / der Direktionsvorsteherin entsprechende Aufgaben von
 den Ämtern übernehmen.
@@ -134,7 +133,7 @@ diejenigen des Bereichs Beglaubigungen im Namen der Staatskanzlei.
 3 Die Rekursabteilung erlässt zu den bei ihr eingegangenen Geschäften die verfahrensleitenden Anordnungen, vorsorglichen Massnahmen
 und Entscheide im Namen der Direktion.
 
-1. 1. 13 - 79
+1. 4. 14 - 84
 
 3
 
@@ -210,10 +209,11 @@ LS 170.4.
 4 LS 177.111.
 5 LS 611.2.
 6 LS 862.1.
-7 LS 941.1.
+7 Fassung gemäss Vfg. vom 28. Januar 2014 (OS 69, 111; ABl 2014-02-07). In
+Kraft seit 1. März 2014.
 2
 
-1. 1. 13 - 79
+1. 4. 14 - 84
 
 5
 
