@@ -1,17 +1,19 @@
 ---
 jurisdiction: "TI"
 number: "832.120"
-title: "Regolamento di applicazione dell’Ordinanza sul traffico di rifiuti"
+title: "Regolamento di applicazione dell’ordinanza sul traffico di rifiuti"
 lang: "it"
-version: "2007-08-28"
-source: "https://www.lexfind.ch/tolv/126936/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/126940/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22682"
 format: "pdf"
 ---
 
-9.2.1.1.2.1
+832.120
+
 Regolamento
-di applicazione dell’Ordinanza sul traffico di rifiuti (ROTRif)
+di applicazione dell’ordinanza sul traffico di rifiuti
+(ROTRif)
 (del 10 luglio 2007)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
@@ -63,17 +65,18 @@ controlla, sollecita quelle eventualmente mancanti e provvede affinché esse ven
 trasmesse all’UFAM (art. 40 cpv. 3 OTRif);
 f) verifica l’adempimento dell’obbligo di notifica delle imprese di smaltimento che gestiscono
 unità locali nel Cantone (art. 40 cpv. 2 OTRif);
-g) riceve copia dei moduli di notifica dei rifiuti notificati al fine dell’esportazione (art. 16 cpv. 2
-OTRif);
-
 1
 
+832.120
+g)
 h)
 i)
 j)
 
 k)
 
+riceve copia dei moduli di notifica dei rifiuti notificati al fine dell’esportazione (art. 16 cpv. 2
+OTRif);
 assicura il sostegno agli uffici doganali per il prelievo e l’analisi di campioni di rifiuti (art. 40
 cpv. 4 OTRif);
 autorizza le aziende fornitrici a miscelare o diluire rifiuti speciali (art. 5 cpv. 2 OTRif);
@@ -133,21 +136,22 @@ d) le condizioni da osservare per smaltire i rifiuti in modo rispettoso dell’a
 per quanto riguarda le limitazioni delle quantità, l’impiego di determinati impianti e
 infrastrutture nonché il ricorso a personale specializzato;
 e) l’importo della garanzia prevista dall’art. 11;
-f) ogni altra condizione o onere necessari per garantire uno smaltimento conforme alle esigenze
-ecologiche.
-2L’autorizzazione ha una durata massima di cinque anni.
-
 2
 
-3Essa è personale e non trasferibile.
+832.120
+f)
 
+ogni altra condizione o onere necessari per garantire uno smaltimento conforme alle esigenze
+ecologiche.
+2L’autorizzazione ha una durata massima di cinque anni.
+3Essa è personale e non trasferibile.
 Tasse
-Art. 9
+Art. 91
 L’atto di autorizzazione stabilisce, oltre alla tassa amministrativa stabilita
-conformemente all’art. 28 della Legge di procedura per le cause amministrative, pure una tassa di
-autorizzazione ai sensi dell’art. 24 della Legge cantonale di applicazione della legge federale sulla
-protezione dell’ambiente, compresa tra un minimo di fr. 1000.-- ed un massimo di fr. 20’000.-- in
-funzione del tipo e della quantità dei rifiuti smaltiti e stoccati.
+conformemente all’art. 47 della legge sulla procedura amministrativa del 24 settembre 2013, pure
+una tassa di autorizzazione ai sensi dell’art. 24 della legge cantonale di applicazione della legge
+federale sulla protezione dell’ambiente, compresa tra 1’000 e 20’000 franchi in funzione del tipo e
+della quantità dei rifiuti smaltiti e stoccati.
 Obblighi del beneficiario dell’autorizzazione
 1Il beneficiario dell’autorizzazione è tenuto in particolare:
 Art. 10
@@ -196,14 +200,18 @@ Rinnovo dell’autorizzazione
 1La domanda di rinnovo dell’autorizzazione va inoltrata alla SPAAS almeno tre mesi
 Art. 14
 prima della scadenza.
+1
+
+Art. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 120.
+3
+
+832.120
 2La domanda deve essere corredata da una relazione tecnica aggiornata e stilata conformemente
+
 all’art. 7 cpv. 1 nonché da un’attestazione municipale sulla conformità delle costruzioni e degli
 impianti alle prescrizioni del diritto edilizio e pianificatorio.
 Conseguenze in caso di
 mancato rispetto dell’autorizzazione
-
-3
-
 1L’autorizzazione di gestione di un impianto di smaltimento di rifiuti speciali o soggetti a
 Art. 15
 controllo può essere revocata in qualsiasi momento, qualora:
@@ -220,7 +228,6 @@ f) il beneficiario ha omesso ripetutamente di inoltrare tempestivamente le neces
 2La revoca dell’autorizzazione è immediatamente esecutiva e non conferisce al beneficiario alcun
 diritto di risarcimento o indennizzo di qualsiasi natura.
 3Restano riservate le sanzioni penali previste dalla LPAmb e dalla LPAc.
-
 Capitolo quarto
 Disposizioni varie e finali
 Miscelazione e diluizione di rifiuti speciali
@@ -237,18 +244,15 @@ necessaria autorizzazione ai sensi dell’OTRif, devono inoltrare una domanda ai
 entro il 31 dicembre 2007. Scaduto infruttuoso quest’ultimo termine, tali imprese non saranno più
 ammesse all’esercizio di attività di smaltimento di rifiuti.
 Entrata in vigore
-1
 Art. 18
-Ottenuta l’approvazione federale , il presente regolamento è pubblicato nel Bollettino
-2
-ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in vigore.
-
+Ottenuta l’approvazione federale2, il presente regolamento è pubblicato nel Bollettino
+ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in vigore.3
 Pubblicato nel BU 2007, 591.
 
-1
 2
+3
+
+4
 
 Approvazione federale: 20 agosto 2007 - BU 2007, 595.
 Entrata in vigore: 28.8.2007 - BU 2007, 595.
-
-4
