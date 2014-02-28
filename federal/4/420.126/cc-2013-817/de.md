@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/817"
 title: "Verordnung vom 29. November 2013 über die Begleitmassnahmen für die Beteiligung der Schweiz an den Rahmenprogrammen der Europäischen Union im Bereich Forschung und Innovation (FRPBV)"
 short: "FRPBV"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/817/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-817-20140101-de-pdf-a.pdf"
+version: "2014-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/817/20140301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-817-20140301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 Schweiz an den Rahmenprogrammen der Europäischen
 Union im Bereich Forschung und Innovation
 (FRPBV)
-vom 29. November 2013 (Stand am 1. Januar 2014)
+vom 29. November 2013 (Stand am 1. März 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 29 Absatz 2 und 56 des Bundesgesetzes vom
@@ -35,8 +35,7 @@ a.
 
 den Forschungsrahmenprogrammen der Europäischen Union, die der Bund
 im Rahmen der bewilligten Kredite unterstützt; die Forschungsrahmenprogramme umfassen:
-1. das Rahmenprogramm der Europäischen Union für Forschung und
-Innovation,
+1. das Rahmenprogramm der Europäischen Union für Forschung und Innovation,
 2. das Rahmenprogramm der Europäischen Atomgemeinschaft für Forschungs- und Ausbildungsmassnahmen (Euratom-Programm);
 
 b.
@@ -50,8 +49,7 @@ den internationalen Projekten ITER (International Thermonuclear Experimental Rea
 
 2 Diese Verordnung regelt zudem für die Beteiligung der Schweiz in den Bereichen
 
-nach Absatz 1 die Kompetenz zum Abschluss völkerrechtlicher Verträge von
-beschränkter Tragweite.
+nach Absatz 1 die Kompetenz zum Abschluss völkerrechtlicher Verträge von beschränkter Tragweite.
 Art. 2
 
 Begleitmassnahmen
@@ -111,8 +109,8 @@ in Gremien und Institutionen der Europäischen Union oder deren Mitgliedstaaten 
 b.
 
 bei geplanten oder bestehenden Schweizer Beteiligungen in Programmen,
-Initiativen, Projekten sowie weiteren Strukturen, namentlich in gemeinsamen Unternehmungen gemäss Artikel 185 oder 187 des Vertrags zur
-Arbeitsweise der Europäischen Union AEUV in der Fassung vom 1. Dezember 20092 oder im Rahmen des Euratom-Programms.
+Initiativen, Projekten sowie weiteren Strukturen, namentlich in gemeinsamen Unternehmungen gemäss Artikel 185 oder 187 des Vertrags zur Arbeitsweise der Europäischen Union AEUV in der Fassung vom 1. Dezember
+20092 oder im Rahmen des Euratom-Programms.
 
 Art. 5
 
@@ -124,28 +122,38 @@ gramme nach Artikel 1 Absatz 1 Buchstabe a eingereichten Projektvorschlags einen
 Beitrag den folgenden Projektteilnehmerinnen und -teilnehmern gewähren:
 a.
 
-Hochschulforschungsstätten und nichtkommerziellen Forschungsstätten
-ausserhalb des Hochschulbereichs, welche die administrative Projektkoordination übernehmen, unter der Voraussetzung, dass der Projektvorschlag
+Hochschulforschungsstätten und nichtkommerziellen Forschungsstätten ausserhalb des Hochschulbereichs, welche die administrative Projektkoordination übernehmen, unter der Voraussetzung, dass der Projektvorschlag
 durch die von der Europäischen Kommission beauftragten unabhängigen
 Sachverständigen positiv evaluiert wurde;
 
-b. und c.3
-
-…
-
-2 und 3 …4
-2
+b.3 Unternehmen mit Sitz in der Schweiz, welche die administrative Projektkoordination zusätzlich zur eigentlichen Forschungstätigkeit übernehmen,
+unter der Voraussetzung, dass der Projektvorschlag durch die von der Euro2
 3
 
 2
 
 ABl. C 236 vom 26.10.2012, S. 47
-Noch nicht in Kraft. Siehe Art. 10 Abs. 2 hiernach.
+In Kraft seit 1. März 2014 (AS 2014 465).
 
 Begleitmassnahmen für die Beteiligung der Schweiz an den Rahmenprogrammen der Europäischen Union im Bereich Forschung und Innovation. V
 
 420.126
 
+päischen Kommission beauftragten unabhängigen Sachverständigen positiv
+evaluiert wurde;
+c.4 unabhängigen, nach Schweizer Recht errichteten Kleinst-, Klein- und Mittelunternehmen (KMU), unter der Voraussetzung, dass der Projektvorschlag der
+erste des betreffenden Unternehmens in einer Generation der Forschungsrahmenprogramme ist und das Evaluationsverfahren der Europäischen Kommission mit beauftragten unabhängigen Sachverständigen durchlaufen hat.
+2 Unabhängige
+
+Unternehmen sind Unternehmen, die nicht oder zu weniger als
+25 Prozent des Kapitals oder der Stimmrechte direkt oder indirekt von anderen
+Unternehmen oder öffentlichen Stellen oder Körperschaften des öffentlichen Rechts
+einzeln oder gemeinsam kontrolliert werden.5
+
+3 KMU sind Unternehmen mit höchstens 249 Vollzeitstellen und einem Jahresum-
+
+satz von höchstens 77,5 Millionen Franken oder einer Jahresbilanzsumme von
+höchstens 66,7 Millionen Franken.6
 4 Die Beiträge werden auf Gesuch hin nachträglich durch Verfügung gewährt. Sie
 
 betragen 8000 Franken.
@@ -160,7 +168,7 @@ a.
 
 Hochschulforschungsstätten und nichtkommerzielle Forschungsstätten ausserhalb des Hochschulbereichs;
 
-b.5 …
+b.7 Unternehmen im Rahmen von Artikel 29 Absatz 1 Buchstabe e FIFG.
 2 Beiträge können auf Gesuch hin gewährt werden, wenn die Initiativen, Programme
 
 und Projekte einem grossen Bedürfnis der Schweizer Forschung und Innovation
@@ -188,6 +196,22 @@ Forschung und Innovation im Rahmen der Schweizer Teilnahme entstehen.
 4 Über Beiträge bis 1 Million Franken entscheidet das SBFI. Über Beiträge von
 
 mehr als 1 Million Franken entscheidet das WBF auf Antrag des SBFI. Für Beiträge
+4
+5
+6
+7
+
+In Kraft seit 1. März 2014 (AS 2014 465).
+In Kraft seit 1. März 2014 (AS 2014 465).
+In Kraft seit 1. März 2014 (AS 2014 465).
+In Kraft seit 1. März 2014 (AS 2014 465).
+
+3
+
+420.126
+
+Förderung der Forschung und Innovation
+
 von mehr als 2 Millionen Franken muss vorgängig die Zustimmung des Eidgenössischen Finanzdepartementes eingeholt werden. Kommt in einem solchen Fall keine
 Einigung zustande, so entscheidet der Bundesrat auf Antrag des WBF.
 5 Die Beiträge werden durch Verfügungen oder im Rahmen von Verträgen gewährt.
@@ -201,18 +225,6 @@ Evaluation und Berichterstattung
 Artikel 1 Absatz 1 evaluiert wird.
 2 Es erstattet dem Bundesrat periodisch Bericht.
 
-4
-5
-
-Noch nicht in Kraft. Siehe Art. 10 Abs. 2 hiernach.
-Noch nicht in Kraft. Siehe Art. 10 Abs. 2 hiernach.
-
-3
-
-420.126
-
-Förderung der Forschung und Innovation
-
 3. Abschnitt: Kompetenz zum Abschluss völkerrechtlicher Verträge
 Art. 8
 1 Das
@@ -220,7 +232,7 @@ Art. 8
 in der Sache zuständige Departement ist befugt, für die Beteiligung der
 Schweiz in den Bereichen nach Artikel 1 Absatz 1 völkerrechtliche Verträge von
 beschränkter Tragweite im Sinne von Artikel 7a Absatz 2 des Regierungs- und
-Verwaltungsorganisationsgesetzes vom 21. März 19976 abzuschliessen.
+Verwaltungsorganisationsgesetzes vom 21. März 19978 abzuschliessen.
 
 2 Es kann diese Kompetenz einem Bundesamt übertragen.
 3 Vor dem Abschluss von Verträgen nach Absatz 1 im Bereich der Europäischen
@@ -234,7 +246,7 @@ Art. 9
 
 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 22. November 20067 über die Begleitmassnahmen für die
+Die Verordnung vom 22. November 20069 über die Begleitmassnahmen für die
 Beteiligung der Schweiz an den Forschungsrahmenprogrammen der Europäischen
 Gemeinschaften wird aufgehoben.
 Art. 10
@@ -246,8 +258,8 @@ Inkrafttreten
 
 stabe b treten später in Kraft.
 
-6
-7
+8
+9
 
 4
 
