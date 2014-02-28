@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "943.210"
 title: "Decreto esecutivo concernente gli stabilimenti balneari"
 lang: "it"
-version: "2013-06-28"
-source: "https://www.lexfind.ch/tolv/101883/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/101890/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19808"
 format: "pdf"
 ---
 
-7.4.5.2
+943.210
+
 Decreto esecutivo
 concernente gli stabilimenti balneari
 (del 31 marzo 1987)
@@ -27,13 +28,11 @@ indeterminata di persone e messa a disposizione del pubblico come prestazione un
 a) piscine e spiagge (lidi) di esercizi pubblici di edifici di abitazione, di condomini immobiliari e di
 altre attività e strutture la cui utilizzazione rientra nell’ambito di prestazioni previste da specifico
 rapporto contrattuale;
-1
-b) …
+b) …;1
 c) piscine scolastiche;
 d) piscine di istituti di cura.
 3Ai campeggi con piscina o ubicati lungo le rive dei laghi o dei fiumi, è applicabile unicamente l’art.
-2
-17.
+17.2
 Autorizzazione contenuto e allegati
 1L’apertura e la gestione di uno stabilimento balneare è subordinata all’ottenimento dell’
 Art. 2
@@ -63,22 +62,22 @@ capienza oltre 1000 persone: fr. 3 000 000.- per sinistro.
 Decisione
 1Il Municipio decide dopo aver accertato l’esistenza dei requisiti previsti dal presente
 Art. 4
-3
-decreto.
+decreto.3
 2Il municipio accerta periodicamente la esistenza dei requisiti che determinarono il rilascio
 dell’autorizzazione.
+Lett. abrogata dal DL 27.4.2004; in vigore dal 1.6.2004 - BU 2004, 209.
+Cpv. introdotto dal DL 27.4.2004; in vigore dal 1.6.2004 - BU 2004, 209.
+3 Cpv. modificato dal DE 25.6.2013; in vigore dal 28.6.2013 - BU 2013, 291.
+1
+2
+
+1
+
+943.210
 Titolare
 Art. 5
 Il titolare dell’autorizzazione può essere una persona fisica, una persona giuridica o una
 unione di persone.
-1
-
-Lett. abrogata dal DL 27.4.2004; in vigore dal 1.6.2004 - BU 2004, 209.
-Cpv. introdotto dal DL 27.4.2004; in vigore dal 1.6.2004 - BU 2004, 209.
-3
-Cpv. modificato dal DE 25.6.2013; in vigore dal 28.6.2013 - BU 2013, 291.
-2
-
 Requisiti del titolare
 1Il titolare o titolari dell’autorizzazione, rispettivamente il rappresentante della persona
 Art. 6
@@ -121,14 +120,10 @@ persone;
 c) la revoca.
 Art. 13
 
-4
-
-…
+…4
 
 Contenuto particolare dell’autorizzazione
-5
-Art. 14
-Il Municipio stabilisce nell’autorizzazione:
+Art. 145 Il Municipio stabilisce nell’autorizzazione:
 a) il numero massimo di bagnanti che possono essere ospitati nello stabilimento balneare;
 b) il numero minimo di bagnini;
 c) il numero dei locali da adibire a pronto soccorso e la relativa attrezzatura;
@@ -138,43 +133,39 @@ Art. 15
 Ogni stabilimento balneare deve essere dotato:
 a) di un servizio di acqua potabile;
 b) di adeguati impianti igienici;
-c) di recipienti per la raccolta dei rifiuti, in proporzione al numero delle persone ospitate.
+Art. abrogato dal DE 25.6.2013; in vigore dal 28.6.2013 - BU 2013, 291; precedente modifica: BU 2004,
+209.
+5 Art. modificato dal DE 25.6.2013; in vigore dal 28.6.2013 - BU 2013, 291.
+4
+
+2
+
+943.210
+c)
+
+di recipienti per la raccolta dei rifiuti, in proporzione al numero delle persone ospitate.
+
 Installazioni sanitarie e acque residuali
 1Lo stabilimento balneare deve essere dotato di installazioni sanitarie sufficienti.
 Art. 16
 2Le acque residuali provenienti dai servizi e dalle piscine devono essere trattate ed eliminate
 conformemente alle prescrizioni vigenti in materia di protezione delle acque.
 Bagnino
-4
-
-Art. abrogato dal DE 25.6.2013; in vigore dal 28.6.2013 - BU 2013, 291; precedente modifica: BU 2004,
-209.
-5
-Art. modificato dal DE 25.6.2013; in vigore dal 28.6.2013 - BU 2013, 291.
-
 1Durante le ore di apertura, nello stabilimento balneare devono essere costantemente
 Art. 17
 presenti, qualora previsto nell’autorizzazione, uno o più bagnini facilmente riconoscibili dal
 pubblico.
 2Il bagnino deve essere in possesso di un brevetto di salvataggio I valido.
 3Il municipio può riconoscere la validità di certificati o brevetti equivalenti rilasciati all’estero.
-6
-
-Balneabilità delle acque
-7
-Art. 18
-I requisiti di balneabilità delle acque ed i relativi controlli sono disciplinati dal
+Balneabilità delle acque6
+Art. 187 I requisiti di balneabilità delle acque ed i relativi controlli sono disciplinati dal
 regolamento sull’igiene delle acque balneabili del 12 luglio 2011.
 Art. 19
 
-8
-
-...
+...8
 
 Inquinamento
-9
-Art. 20
-Il titolare dell’autorizzazione, il gerente, i municipi nonché gli agenti delle polizie
+Art. 209 Il titolare dell’autorizzazione, il gerente, i municipi nonché gli agenti delle polizie
 cantonali e comunali devono segnalare alla Divisione dell’ambiente ogni caso di inquinamento.
 Delimitazioni e segnali
 1La zona in cui i bagnanti dello stabilimento balneare ubicato lungo la riva di un lago
@@ -209,6 +200,17 @@ Art. 26
 Per l’esercizio dello stabilimento balneare è inoltre prelevata una tassa annuale da un
 minimo di fr. 100.- a un massimo di fr. 1000.- secondo il genere, l’importanza e durata dell’apertura
 dello stabilimento balneare.
+Nota marginale modificata dal R 13.4.1994; in vigore dal 19.4.1994 - BU 1994, 117.
+Art. modificato dal DE 25.6.2013; in vigore dal 28.6.2013 - BU 2013, 291; precedenti modifiche: BU
+1994, 117; BU 2004, 209.
+8 Art. abrogato dal R 13.4.1994; in vigore dal 19.4.1994 - BU 1994, 117.
+9 Art. modificato dal DE 13.11.1995; in vigore dal 17.11.1995 - BU 1995, 560.
+6
+7
+
+3
+
+943.210
 Multa
 Art. 27
 Le infrazioni al presente decreto sono punite dal Municipio con una multa da un minimo
@@ -221,17 +223,6 @@ a) quando viene meno temporaneamente uno dei requisiti previsti dal presente dec
 b) quando il titolare o il gerente contravviene gravemente o ripetutamente alle norme del
 presente decreto;
 c) quando il titolare non ha effettuato il pagamento della tassa.
-6
-
-Nota marginale modificata dal R 13.4.1994; in vigore dal 19.4.1994 - BU 1994, 117.
-Art. modificato dal DE 25.6.2013; in vigore dal 28.6.2013 - BU 2013, 291; precedenti modifiche: BU
-1994, 117; BU 2004, 209.
-8
-Art. abrogato dal R 13.4.1994; in vigore dal 19.4.1994 - BU 1994, 117.
-9
-Art. modificato dal DE 13.11.1995; in vigore dal 17.11.1995 - BU 1995, 560.
-7
-
 Revoca
 Art. 29
 L’autorizzazione deve essere revocata:
@@ -242,9 +233,8 @@ causato la sospensione;
 c) quando viene meno per un periodo superiore a un mese, uno dei requisiti previsti dal presente
 decreto.
 Autorità di ricorso
-Art. 30
-Contro le decisioni del municipio l’interessato può ricorrere nel termine di 15 giorni al
-Consiglio di Stato.
+Art. 3010 Contro le decisioni del municipio l’interessato può ricorrere al Consiglio di Stato entro il
+termine di 30 giorni dalla notifica.
 Norma transitoria
 1Per gli stabilimenti balneari esistenti deve essere presentata al municipio, entro un
 Art. 31
@@ -281,11 +271,13 @@ stabilimenti balneari aperti al pubblico dell’8 novembre 1966.
 Entrata in vigore
 Art. 34
 Il presente decreto è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi ed
-10
-entra immediatamente in vigore .
-
+entra immediatamente in vigore.11
 Pubblicato nel BU 1987, 99.
 
 10
+11
 
+4
+
+Art. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 119.
 Entrata in vigore: 7 aprile 1987 - BU 1987, 99.
