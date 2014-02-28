@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "873.100"
 title: "Legge concernente il promovimento, il coordinamento e il finanziamento delle attività a favore delle persone anziane"
 lang: "it"
-version: "2013-03-22"
-source: "https://www.lexfind.ch/tolv/106876/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/106883/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20281"
 format: "pdf"
 ---
 
-6.4.5.1
+873.100
+
 Legge
 concernente il promovimento, il coordinamento
 e il finanziamento delle attività a favore delle persone anziane
@@ -71,6 +72,9 @@ adempie cumulativamente i seguenti requisiti:
 
 1
 
+873.100
+a)
+
 è in possesso di un’autorizzazione d’esercizio ai sensi dell’articolo 80 della Legge sanitaria
 del 18 aprile 1989;
 b) figura nel Decreto legislativo concernente l’elenco degli istituti autorizzati ad esercitare a
@@ -85,8 +89,6 @@ f) dispone di attrezzature e di personale adeguati secondo parametri stabiliti d
 competente;
 g) non persegue scopo di lucro.
 2Il Consiglio di Stato stabilisce la procedura e le competenze in ambito di riconoscimento.
-a)
-
 B. Finanziamento
 I. Finanziamento per l’acquisto di terreni,
 la costruzione, la ristrutturazione e l’ampliamento
@@ -98,8 +100,7 @@ costruzione, la ristrutturazione nonché l’ampliamento delle stesse.
 2I criteri per la commisurazione del contributo sono stabiliti dal Consiglio di Stato; nella
 commisurazione del contributo si tiene conto della capacità finanziaria dell’ente gestore della
 struttura sociosanitaria in questione e di eventuali partecipazioni finanziarie concesse da altri enti.
-3La concessione del contributo è di competenza del Consiglio di Stato fino a fr. 500’000.– e del
-Gran Consiglio per una somma superiore.
+3 …1
 2. Partecipazione dei Comuni all’onere a
 carico dell’ente proprietario
 1Il Comune o Consorzio proprietario di una struttura sociosanitaria riconosciuta che
@@ -131,14 +132,19 @@ globali, il Cantone si assume il rimanente quinto.
 2La metà della quota a carico dei Comuni è ripartita tra gli stessi in base alle giornate di presenza
 di ciascun ospite domiciliato, considerato che il contributo di ogni singolo Comune non può
 superare il 6% del suo gettito d’imposta cantonale.
-3L’altra metà, maggiorata degli importi che superano il 6% del gettito d’imposta cantonale del
-Comune di cui al capoverso precedente, è assunta dai Comuni in una misura corrispondente ad
-una percentuale uniforme del loro gettito d’imposta cantonale.
+
+1
 
 2
 
-4Le ulteriori modalità di calcolo sono stabilite dal Consiglio di Stato.
+Cpv. abrogato dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 14.
 
+873.100
+3L’altra metà, maggiorata degli importi che superano il 6% del gettito d’imposta cantonale del
+
+Comune di cui al capoverso precedente, è assunta dai Comuni in una misura corrispondente ad
+una percentuale uniforme del loro gettito d’imposta cantonale.
+4Le ulteriori modalità di calcolo sono stabilite dal Consiglio di Stato.
 3. Contributi a carico degli ospiti nelle
 strutture sociosanitarie riconosciute
 1Ogni struttura sociosanitaria riconosciuta è tenuta a prelevare contributi commisurati
@@ -195,12 +201,14 @@ Art. 15
 riconosciuta da un altro Cantone, il Cantone di domicilio della persona anziana assume il
 finanziamento residuo delle cure non coperte dalle assicurazioni sociali e dall’assicurato secondo
 quanto stabilito dall’art. 25a cpv. 5 della LAMal.
-2Tale finanziamento non può essere superiore a quanto concesso dal Consiglio di Stato per lo
-stesso tipo di cure erogate da parte di strutture sociosanitarie riconosciute ai sensi della presente
-legge.
 
 3
 
+873.100
+2Tale finanziamento non può essere superiore a quanto concesso dal Consiglio di Stato per lo
+
+stesso tipo di cure erogate da parte di strutture sociosanitarie riconosciute ai sensi della presente
+legge.
 5. Contributi a carico degli ospiti nelle
 strutture sociosanitarie con finanziamento
 residuo delle cure
@@ -258,30 +266,26 @@ Art. 24
 persone anziane, il Consiglio di Stato riconosce funzione consultiva a un Consiglio costituito dalle
 persone anziane stesse, rispettivamente dalle loro organizzazioni rappresentative, nella forma
 giuridica dell’associazione ai sensi del CC.
+4
+
+873.100
 2Il Consiglio degli anziani, i cui compiti sono definiti dal Consiglio di Stato, deve soddisfare
+
 cumulativamente i seguenti requisiti:
 a) non perseguire scopo di lucro;
 b) essere apartitico e aconfessionale;
-
-4
-
 c) rappresentare le persone anziane ai sensi della presente legge;
 d) perseguire gli obiettivi della presente legge.
 3Il Consiglio degli anziani beneficia di un contributo cantonale annuo fisso stabilito a preventivo dal
 Consiglio di Stato e corrispondente ad almeno Fr. 1.– per ogni persona anziana ai sensi della
 presente legge.
-1
-
-Capitolo quinto
+Capitolo quinto2
 Commissione consultiva dei Comuni
 Principio
-2
-Art. 24a Al fine di garantire il coinvolgimento dei Comuni nell’applicazione della presente legge il
+Art. 24a3 Al fine di garantire il coinvolgimento dei Comuni nell’applicazione della presente legge il
 Consiglio di Stato nomina una Commissione consultiva dei Comuni e ne definisce composizione,
 compiti e organizzazione interna.
-3
-
-Capitolo sesto
+Capitolo sesto4
 Revoca del riconoscimento e restituzione dei contributi
 A. Revoca del riconoscimento
 Art. 25
@@ -298,17 +302,12 @@ c) quando la struttura sociosanitaria è destinata ad altro scopo o alienata;
 d) quando il contributo è stato ottenuto con motivazione infondata, non veritiera o con
 documentazione falsa.
 2È riservata l’azione penale.
-4
-
-Capitolo settimo
+Capitolo settimo5
 Rimedi di diritto e norme finali
 A. Rimedi di diritto
-1Contro le decisioni dell’autorità competente è dato ricorso al Consiglio di Stato nel
-Art. 27
-termine di 15 giorni.
-2Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo nel
-termine di 15 giorni.
-3La procedura è retta dalla Legge di procedura per le cause amministrative del 19 aprile 1966.
+Art. 276 1Contro le decisioni dell’autorità competente è dato ricorso al Consiglio di Stato.
+2Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.
+3La procedura è retta dalla legge sulla procedura amministrativa del 24 settembre 2013.
 B. Norma abrogativa
 Art. 28
 La Legge concernente il promovimento, il coordinamento e il sussidiamento delle
@@ -317,20 +316,19 @@ C. Entrata in vigore
 1Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata
 Art. 29
 nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne stabilisce la data dell’entrata in vigore. 5
-
+2Il Consiglio di Stato ne stabilisce la data dell’entrata in vigore.7
 Pubblicata nel BU 2011, 55.
-
-1
-
 Capitolo modificato dalla L 28.1.2013; in vigore dal 22.3.2013 - BU 2013, 135.
 Art. introdotto dalla L 28.1.2013; in vigore dal 22.3.2013 - BU 2013, 135.
-3
-Capitolo modificato dalla L 28.1.2013; in vigore dal 22.3.2013 - BU 2013, 135.
-4
-Capitolo modificato dalla L 28.1.2013; in vigore dal 22.3.2013 - BU 2013, 135.
-5
-Entrata in vigore: 1° gennaio 2011 - BU 2011, 55.
+4 Capitolo modificato dalla L 28.1.2013; in vigore dal 22.3.2013 - BU 2013, 135.
+5 Capitolo modificato dalla L 28.1.2013; in vigore dal 22.3.2013 - BU 2013, 135.
+6 Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 476 e 481.
+7 Entrata in vigore: 1° gennaio 2011 - BU 2011, 55.
 2
+3
 
 5
+
+873.100
+
+6
