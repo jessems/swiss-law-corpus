@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "321.2"
 title: "Kantonale Ordnungsbussenverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/124279/de"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/124282/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22325"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ Abs. 1)
 Unterlassen des Anleinens von läufigen Hunden im
 öffentlich zugänglichen Raum (§ 11 Abs. 2 lit. a)
 
-1. 1. 11 - 71
+1. 4. 14 - 84
 
 Fr. 60
 
@@ -154,22 +154,44 @@ Fr. 20
 
 9.–13.15
 
-14.12 Gemeindegesetz vom 6. Juni 19262:
-Nichtführen der Gästekontrolle (§ 32 Abs. 3)
+14.22 Gemeindegesetz vom 6. Juni 19262:
+a.
+b.
+c.
 
-Fr. 80
+Verletzung der persönlichen Meldepflicht (§§ 32 und
+32 a in Verbindung mit § 34 Abs. 1)
+Verletzung der Pflicht zur Führung der Gästekontrolle in Beherbergungsbetrieben (§ 35 Satz 2)
+Verletzung der Pflicht, den Meldeschein zur Verfügung zu stellen (§ 35 Satz 3)
+
+Fr. 100
+Fr. 100
+Fr. 100
 
 § 2. Zur Erhebung von kantonalrechtlichen Ordnungsbussen werden neben der Polizei ermächtigt:
-a. die Hilfspolizeiorgane der Gemeinden, die zur Erhebung von
+a.
+die Hilfspolizeiorgane der Gemeinden, die zur Erhebung von
 bundesrechtlichen Ordnungsbussen im Strassenverkehr ermächtigt sind;
-b.11 die haupt- und nebenamtlichen Fischereiaufseher im Bereich des
-Fischereiwesens;
-c. die kommunalen Polizeistundenkontrolleure für die Befolgung
+b.11
+die haupt- und nebenamtlichen Fischereiaufseher im Bereich
+des Fischereiwesens;
+c.
+die kommunalen Polizeistundenkontrolleure für die Befolgung
 der Schliessungsvorschriften.
-d.15
+d.15, 21 die mit der Führung des Einwohnerregisters betrauten Personen, die der Gemeinderat bezeichnet, in den Fällen von § 1
+Ziff. 14 lit. a.
 § 3. Die zur Erhebung von kantonalrechtlichen Ordnungsbussen
 ermächtigten Personen haben sich mit einem amtlichen Ausweis zu
 legitimieren.
+
+1. 4. 14 - 84
+
+3
+
+321.2
+
+Verordnung über das kantonalrechtliche Ordnungsbussenverfahren
+
 § 4. Diese Verordnung tritt am 1. Januar 1993 in Kraft.
 
 1
@@ -178,20 +200,8 @@ OS 52, 245.
 LS 131.1.
 3 Obsolet.
 4 LS 331.
-2
-
-1. 1. 11 - 71
-
-3
-
-321.2
-
-5
-
-Verordnung über das kantonalrechtliche Ordnungsbussenverfahren
-
-LS 554.5.
-LS 554.51.
+5 LS 554.5.
+6 LS 554.51.
 7 LS 713.5.
 8 LS 923.1.
 9 LS 935.11.
@@ -216,6 +226,10 @@ In Kraft seit 1. Januar 2010.
 Kraft seit 1. Mai 2010.
 20 Aufgehoben durch RRB vom 3. November 2010 (OS 65, 778; ABl 2010, 2429).
 In Kraft seit 1. Januar 2011.
-6
+21 Eingefügt durch RRB vom 23. Oktober 2013 (OS 69, 13; ABl 2013-11-01). In
+Kraft seit 1. März 2014.
+22 Fassung gemäss RRB vom 23. Oktober 2013 (OS 69, 13; ABl 2013-11-01). In
+Kraft seit 1. März 2014.
+2
 
 4
