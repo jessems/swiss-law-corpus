@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "922.250"
 title: "Regolamento per l’ottenimento del certificato d’abilitazione alla caccia"
 lang: "it"
-version: "2013-11-08"
-source: "https://www.lexfind.ch/tolv/117507/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/117518/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21373"
 format: "pdf"
 ---
 
-8.5.1.3
+922.250
+
 Regolamento
 per l’ottenimento del certificato d’abilitazione alla caccia
 (del 13 gennaio 1993)
@@ -17,15 +18,13 @@ IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 richiamati:
 la Legge federale sulla caccia e la protezione dei mammiferi e degli uccelli selvatici del 20 giugno
-1
-1986 (LCP);
+1986 (LCP);1
 l’Ordinanza federale sulla caccia e la protezione dei mammiferi e degli uccelli selvatici del 29
-2
-febbraio 1988 (OCP);
+febbraio 1988 (OCP);2
 la Legge cantonale sulla caccia e la protezione dei mammiferi e degli uccelli selvatici dell’11
 dicembre 1990 (LCC);
-il Regolamento cantonale sulla caccia e la protezione dei mammiferi e degli uccelli selvatici dell’11
-agosto 1992 (RALCC), in particolare l’art. 24,
+il Regolamento cantonale sulla caccia e la protezione dei mammiferi e degli uccelli selvatici
+dell’11 agosto 1992 (RALCC), in particolare l’art. 24,
 decreta:
 CAPITOLO I
 Norme generali
@@ -39,9 +38,9 @@ Art. 2
 a) l’applicazione del presente regolamento, ad eccezione dei compiti espressamente attribuiti alla
 Commissione esame;
 b) l’organizzazione degli esami di abilitazione.
-2Alla Commissione esame (in seguito Commissione) compete lo svolgimento e la vigilanza degli esami
-di abilitazione e la relativa valutazione; alla vigilanza possono collaborare gli agenti della polizia della
-caccia.
+2Alla Commissione esame (in seguito Commissione) compete lo svolgimento e la vigilanza degli
+esami di abilitazione e la relativa valutazione; alla vigilanza possono collaborare gli agenti della polizia
+della caccia.
 CAPITOLO II
 Organizzazione
 Organizzazione interna della Commissione
@@ -55,39 +54,37 @@ Domanda per l’ottenimento
 del certificato di abilitazione
 1Può richiedere l’ottenimento del certificato d’abilitazione colui che:
 Art. 4
-a) ha compiuto i 17 anni;
+a) ha compiuto i 16 anni;3
 b) è cittadino svizzero oppure straniero domiciliato o dimorante (permesso B) in Svizzera;
-
+RS 922.0
+RS 922.01
+3 Lett. modificata dal R 12.9.2006; in vigore dal 15.9.2006 - BU 2006, 325.
 1
 2
 
-RS 922.0
-RS 922.01
+1
 
+922.250
 c)
 
 se privato del diritto di cacciare, al momento della scadenza del termine di iscrizione deve ancora
 scontare un massimo di 2 anni.
-2La domanda va inoltrata per lettera raccomandata entro il 31 dicembre di ogni anno tramite formulario
-ufficiale da richiedere all’UCP, allegando:
+2La domanda va inoltrata per lettera raccomandata entro il 31 dicembre di ogni anno tramite
+formulario ufficiale da richiedere all’UCP, allegando:
 a) una fotografia formato passaporto recente;
 b) copia della ricevuta di versamento del premio attestante la copertura assicurativa per la
 responsabilità civile per una somma minima di fr. 2,0 mio.
 3L'UCP verificata la ricevibilità della domanda, invia al richiedente la tessera d'iscrizione, il materiale
-3
-teorico e l'elenco delle giornate di formazione teorica e pratica obbligatorie previste all'art. 8 cpv. 1.
-4
-4La tassa d’iscrizione è fissata a fr. 400.--, oltre al costo del materiale didattico pari a fr. 150.--.
+teorico e l'elenco delle giornate di formazione teorica e pratica obbligatorie previste all'art. 8 cpv. 1.4
+4La tassa d’iscrizione è fissata a fr. 400.--, oltre al costo del materiale didattico pari a fr. 150.--.5
 Rimborso della tassa d’iscrizione
 1In caso di rinuncia per motivi di forza maggiore e quando ne sia fatta richiesta
 Art. 5
 documentata all’UCP entro la prima giornata di formazione, la tassa d’iscrizione è rimborsata in
-5
-ragione di fr. 350.-- (deduzione di fr. 50.-- per copertura delle spese amministrative).
-2L’importo di fr. 150.-- (costo del materiale) non viene rimborsato.6
+ragione di fr. 350.-- (deduzione di fr. 50.-- per copertura delle spese amministrative).6
+2L’importo di fr. 150.-- (costo del materiale) non viene rimborsato.7
 Ottenimento del certificato di abilitazione
-7
-Art. 6
+Art. 68
 Il certificato di abilitazione viene rilasciato a colui che:
 a) ha partecipato a tutte le giornate di formazione, di cura della selvaggina e di lavoro obbligatorie
 previste all'art. 8;
@@ -97,16 +94,14 @@ Giornate di formazione, di cura della selvaggina e di lavoro
 Giornate di formazione, di cura
 della selvaggina e di lavoro
 a) definizione
-8
-Art. 7
+Art. 79
 Le giornate di formazione, di cura della selvaggina e di lavoro obbligatorie possono
 comprendere in particolare censimenti diurni e notturni, valorizzazione biotopi, aiuto ai posti di
 controllo, tiro e maneggio dell’arma, trattamento e igiene delle carni, giornate teoriche.
 b) organizzazione, numero delle giornate,
 tessera di iscrizione
-9
 1Le giornate di formazione, di cura della selvaggina e di lavoro obbligatorie sono
-Art. 8
+Art. 810
 organizzate dall’UCP, il quale può delegarne il compito alla Federazione venatoria.
 2La Federazione e le singole società venatorie possono organizzare delle ulteriori giornate di
 formazione la cui frequenza è facoltativa.
@@ -114,53 +109,44 @@ formazione la cui frequenza è facoltativa.
 indicandole sulla tessera d’iscrizione.
 CAPITOLO V
 Esame di abilitazione
-Ammissione all’esame di abilitazione
-3
 
 Cpv. modificato dal R 12.3.1997; in vigore dal 14.3.1997 - BU 1997, 157.
 Cpv. modificato dal R 4.11.2013; in vigore dall’8.11.2013 - BU 2013, 442; precedente modifica: BU 2013,
 120.
-5
-Cpv. modificato dal R 4.11.2013; in vigore dall’8.11.2013 - BU 2013, 442.
-6
-Cpv. modificato dal R 27.2.2013; in vigore dal 1.3.2013 - BU 2013, 120.
-7
-Art. modificati dal R 12.3.1997; in vigore dal 14.3.1997 - BU 1997, 157.
-8
-Art. modificato dal R 4.11.2013; in vigore dall’8.11.2013 - BU 2013, 442; precedente modifica: BU 1997,
+6 Cpv. modificato dal R 4.11.2013; in vigore dall’8.11.2013 - BU 2013, 442.
+7 Cpv. modificato dal R 27.2.2013; in vigore dal 1.3.2013 - BU 2013, 120.
+8 Art. modificati dal R 12.3.1997; in vigore dal 14.3.1997 - BU 1997, 157.
+9 Art. modificato dal R 4.11.2013; in vigore dall’8.11.2013 - BU 2013, 442; precedente modifica: BU 1997,
 157.
-9
-Art. modificato dal R 4.11.2013; in vigore dall’8.11.2013 - BU 2013, 442; precedenti modifiche: BU 1997,
+10 Art. modificato dal R 4.11.2013; in vigore dall’8.11.2013 - BU 2013, 442; precedenti modifiche: BU 1997,
 157; BU 1999, 50.
 4
+5
 
+2
+
+922.250
+Ammissione all’esame di abilitazione
 1È ammesso all’esame di abilitazione colui che:
 Art. 9
-a) ha compiuto 18 anni entro il 31 dicembre;
-10
-b) è in possesso di una tessera personale d’iscrizione valida;
+a) ha compiuto i 17 anni;11
+b) è in possesso di una tessera personale d’iscrizione valida;12
 c) è cittadino svizzero oppure straniero domiciliato o dimorante (permesso B) in Svizzera;
 d) se privato del diritto di cacciare, la privazione scade entro il 31 dicembre dell’anno in cui viene
 inoltrata la richiesta.
 2L’iscrizione all’esame o alle singole sessioni avviene tramite l’invio per lettera raccomandata all’UCP
-11
-della tessera d’iscrizione entro il 30 aprile di ogni anno.
-
+della tessera d’iscrizione entro il 30 aprile di ogni anno.13
 Validità della tessera d’iscrizione
-12
-Art. 10
-La tessera d’iscrizione perde la sua validità:
+Art. 1014 La tessera d’iscrizione perde la sua validità:
 a) dopo 5 anni a decorrere dalla data d’emissione
 b) in caso di bocciatura durante quattro sessioni d’esame.
 Forma e contenuto dell’esame
 1L’esame comporta una sessione scritta, una orale e una di tiro.
 Art. 11
-2La Commissione fissa al momento dell’iscrizione le modalità d’esame di ogni singola sessione. 13
+2La Commissione fissa al momento dell’iscrizione le modalità d’esame di ogni singola sessione.15
 3Ad ogni sessione il candidato deve presentarsi con un documento di legittimazione valido.
 Tassa in caso di ripetizione di una sessione d’esame
-14
-Art. 12
-In caso di ripetizione di una sessione d’esame, sono fissate le seguenti tasse d’iscrizione:
+Art. 1216 In caso di ripetizione di una sessione d’esame, sono fissate le seguenti tasse d’iscrizione:
 a) per la ripetizione della sessione scritta: fr. 150.–;
 b) per la ripetizione della sessione orale: fr. 100.–;
 c) per la ripetizione della sessione di tiro: fr. 50.–.
@@ -169,9 +155,7 @@ Auditori
 Art. 13
 2Il Presidente, sentito il parere della Commissione, può in via eccezionale accordare deroghe.
 Sessione scritta
-15
-Art. 14
-La sessione scritta comprende domande che vertono fra l’altro sui seguenti argomenti:
+Art. 1417 La sessione scritta comprende domande che vertono fra l’altro sui seguenti argomenti:
 a) legislazione sulla caccia, sulla protezione ambientale e sulla protezione animale;
 b) principi ecologici, sistematica, biologia della selvaggia e malattie;
 c) conoscenza delle armi e delle munizioni, nozioni di balistica;
@@ -188,25 +172,26 @@ selvaggina, riconoscimento delle tracce e delle impronte degli animali;
 c) etica venatoria, equipaggiamento del cacciatore;
 d) rapporto bosco-selvaggina, riconoscimento e prevenzione dei danni alla foresta ed all’agricoltura,
 cura dei biotopi;
-e) cani da caccia;
-f) igiene delle carni;
-
-10
-
+Lett. modificata dal R 12.9.2006; in vigore dal 15.9.2006 - BU 2006, 325.
 Lett. modificata dal R 9.2.1999; in vigore dal 12.2.1999 - BU 1999, 50.
-Cpv. modificato dal R 9.2.1999; in vigore dal 12.2.1999 - BU 1999, 50.
-12
-Art. modificato dal R 28.1.2003; in vigore dal 31.1.2003 - BU 2003, 50; precedente modifica: BU 1999, 50.
-13
-Cpv. modificato dal R 9.2.1999; in vigore dal 12.2.1999 - BU 1999, 50.
-14
-Art. modificato dal R 23.2.2005; in vigore dal 25.2.2005 - BU 2005, 73.
-15
-Art. modificato dal R 27.2.2013; in vigore dal 1.3.2013 - BU 2013, 120.
+13 Cpv. modificato dal R 9.2.1999; in vigore dal 12.2.1999 - BU 1999, 50.
+14 Art. modificato dal R 28.1.2003; in vigore dal 31.1.2003 - BU 2003, 50; precedente modifica: BU 1999,
+50.
+15 Cpv. modificato dal R 9.2.1999; in vigore dal 12.2.1999 - BU 1999, 50.
+16 Art. modificato dal R 23.2.2005; in vigore dal 25.2.2005 - BU 2005, 73.
+17 Art. modificato dal R 27.2.2013; in vigore dal 1.3.2013 - BU 2013, 120.
 11
+12
 
+3
+
+922.250
+e)
+f)
 g)
 
+cani da caccia;
+igiene delle carni;
 conoscenza, maneggio, porto e manutenzione dell’arma, munizioni e balistica, stima delle
 distanze, trappole.
 
@@ -234,46 +219,41 @@ La Commissione è competente per decidere sul superamento dell’esame.
 Sessione scritta
 1La sessione scritta è superata se il candidato raggiunge il punteggio minimo fissato dalla
 Art. 19
-16
-Commissione.
+Commissione.18
 2Il risultato della sessione scritta viene comunicato per iscritto al candidato entro 15 giorni dalla data
 della sessione.
 Sessione orale
-17
-1La prestazione in ciascuna prova orale viene valutata da almeno due membri della
-Art. 20
+Art. 2019 1La prestazione in ciascuna prova orale viene valutata da almeno due membri della
 Commissione esaminatrice con il seguente punteggio: 1 punto (insufficiente); 2 punti (debole), 3 punti
 (sufficiente); 4 punti (buono).
 2La sessione orale è superata se il candidato raggiunge il punteggio complessivo minimo fissato dalla
 Commissione e se in nessuna prova ottiene il punteggio 1.
 3Al candidato non è concessa la partecipazione alle prove rimanenti qualora in una prova ottenga il
-punteggio 1, oppure non gli sia più possibile raggiungere il punteggio complessivo minimo richiesto per
-il superamento della sessione.
+punteggio 1, oppure non gli sia più possibile raggiungere il punteggio complessivo minimo richiesto
+per il superamento della sessione.
 4In caso di ripetizione della sessione orale il candidato deve presentarsi a tutte le prove fissate
 quell’anno dalla Commissione.
 Sessione di tiro
-18
-1La sessione di tiro è superata se per ogni singola prova si ottengono i punteggi minimi
-Art. 21
+Art. 2120 1La sessione di tiro è superata se per ogni singola prova si ottengono i punteggi minimi
 fissati dalla Commissione.
 2In caso di bocciatura, al candidato:
 a) non è concessa la partecipazione alle prove rimanenti;
 b) è concessa la possibilità di ripetere una volta tutta la sessione di tiro nell’arco della stessa
-19
-giornata.
+giornata.21
 3In caso di ripetizione della sessione di tiro il candidato deve presentarsi a tutte le prove fissate
 quell’anno dalla Commissione.
-Presenza e comportamento durante
-16
-
 Cpv. modificato dal R 9.2.1999; in vigore dal 12.2.1999 - BU 1999, 50.
 Art. modificato dal R 9.2.1999; in vigore dal 12.2.1999 - BU 1999, 50.
+20 Art. modificato dal R 9.2.1999; in vigore dal 12.2.1999 - BU 1999, 50.
+21 Cpv. modificato dal R 6.2.2007; in vigore dal 9.2.2007 - BU 2007, 53.
 18
-Art. modificato dal R 9.2.1999; in vigore dal 12.2.1999 - BU 1999, 50.
 19
-Cpv. modificato dal R 6.2.2007; in vigore dal 9.2.2007 - BU 2007, 53.
-17
 
+4
+
+922.250
+
+Presenza e comportamento durante
 la sessione d’esame
 1L’esame è considerato non superato se il candidato non si è presentato ad una sessione
 Art. 22
@@ -285,28 +265,22 @@ copiare o a suggerire), vengono immediatamente allontanati e l’esame è consid
 CAPITOLO VII
 Ricorsi, norme transitorie e finali
 Ricorsi
-20
-Art. 23
-Contro le decisioni della Commissione o del suo Presidente può essere interposto ricorso
-entro 15 giorni presso il Consiglio di Stato.
-21
-
-Art. 24-25 ...
-
+Art. 2322 Contro le decisioni della Commissione o del suo Presidente può essere interposto ricorso
+al Consiglio di Stato entro il termine di 30 giorni dalla notifica.
+Art. 24-25 ...23
 Entrata in vigore
 1Il presente regolamento viene pubblicato nel Bollettino ufficiale delle leggi e degli atti
 Art. 26
-22
-esecutivi ed entra in vigore immediatamente.
-2Esso abroga il regolamento dipartimentale concernente l’esame dei candidati cacciatori del 2 gennaio
-1986.
+esecutivi ed entra in vigore24 immediatamente.
+2Esso abroga il regolamento dipartimentale concernente l’esame dei candidati cacciatori del 2
+gennaio 1986.
 
 Pubblicato nel BU 1993, 44.
 
-20
-
-Art. modificato dal R 12.3.1997; in vigore dal 14.3.1997 - BU 1997, 157.
-Art. abrogati dal R 12.3.1997; in vigore dal 14.3.1997 - BU 1997, 157.
+Art. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 120; precedente modifica: BU 1997,
+157.
+23 Art. abrogati dal R 12.3.1997; in vigore dal 14.3.1997 - BU 1997, 157.
+24 Entrata in vigore: 19 gennaio 1993 - BU 1993, 44.
 22
-Entrata in vigore: 19 gennaio 1993 - BU 1993, 44.
-21
+
+5
