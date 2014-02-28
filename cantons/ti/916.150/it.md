@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "916.150"
 title: "Regolamento concernente l’attribuzione della denominazione di origine controllata ai vini ticinesi"
 lang: "it"
-version: "2013-08-27"
-source: "https://www.lexfind.ch/tolv/107932/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/107935/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20391"
 format: "pdf"
 ---
@@ -305,7 +305,7 @@ Art. modificato dal R 27.4.2010; in vigore dal 4.5.2010 - BU 2010, 167.
 
 Art. 21
 Contro le decisioni dell’IVVT è data facoltà di ricorso al Consiglio di Stato entro il
-termine di 15 giorni.
+termine di 30 giorni dalla notifica.
 Abrogazione
 Art. 22
 Con l’entrata in vigore del presente Regolamento è abrogato il Regolamento
@@ -351,7 +351,6 @@ Categoria
 3R
 
 21
-22
 
 Vitigno
 BIANCHE EUROPEE NON DEFINITE IIA
@@ -379,5 +378,7 @@ SEIBEL 5455 (PLANTET)
 BIANCA DA TERZA
 ROSSA DA TERZA
 
-Art. modificato dal R 27.4.2010; in vigore dal 4.5.2010 - BU 2010, 167.
+Art. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 120; precedente modifica: BU 2010,
+167.
+22
 Allegato introdotto dal R 20.8.2013; in vigore dal 27.8.2013 - BU 2013, 368.
