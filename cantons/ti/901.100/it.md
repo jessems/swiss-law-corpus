@@ -1,18 +1,18 @@
 ---
 jurisdiction: "TI"
 number: "901.100"
-title: "Legge d’applicazione della Legge federale sulla politica regionale del 6 ottobre 2006"
+title: "Legge d’applicazione della Legge federale sulla politica regionale"
 lang: "it"
-version: "2009-10-01"
-source: "https://www.lexfind.ch/tolv/115632/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/115636/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21166"
 format: "pdf"
 ---
 
-11.3.1.1
+901.100
+
 Legge
 d’applicazione della Legge federale sulla politica regionale
-del 6 ottobre 2006
 (del 22 giugno 2009)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
@@ -65,14 +65,13 @@ g) stipulare contratti di prestazione;
 h) fissare i termini e le modalità di presentazione dei progetti;
 i)
 indire bandi di concorso per progetti particolari;
-
-1
-
+l)
 assicurare la collaborazione fra tutte le autorità incaricate dell’esecuzione della presente
 legge;
-m) nominare il gruppo strategico per la politica regionale e la commissione consultiva.
-l)
+1
 
+901.100
+m) nominare il gruppo strategico per la politica regionale e la commissione consultiva.
 b) altre autorità
 Art. 5
 Collaborano nell’applicazione della presente legge:
@@ -130,14 +129,15 @@ agenzie regionali per lo sviluppo, nominati dal Consiglio di Stato.
 2Essa ha il compito di esprimere un preavviso sulla concessione degli aiuti finanziari.
 Capitolo terzo
 Misure
-
+Principio
 2
 
-Principio
+901.100
 1I sussidi federali e cantonali possono essere concessi unicamente per progetti
 Art. 11
 conformi alla Convenzione di programma.
 2I sussidi cantonali devono essere almeno equivalenti agli aiuti federali.
+
 Contributi agli Enti regionali per lo sviluppo
 Art. 12
 Il Cantone concede, per il tramite di un contratto di prestazione, agli ERS riconosciuti
@@ -195,9 +195,9 @@ Autorità competente
 1I sussidi vengono concessi dal Consiglio di Stato che ne stabilisce la forma, le
 Art. 17
 condizioni, gli oneri, l’ammortamento e le eventuali garanzie richieste al beneficiario.
-
 3
 
+901.100
 2Il Gran Consiglio decide gli aiuti finanziari cantonali e federali, previsti dagli art. 12, 13, 14 e 15,
 
 per importi superiori a 1'000’000.-- di franchi.
@@ -218,9 +218,8 @@ cantonali del 22 giugno 1994.
 Capitolo quinto
 Rimedi giuridici
 Diritto di ricorso
-Art. 20
-Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale
-amministrativo entro 15 giorni dall’intimazione.
+Art. 201 Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale
+amministrativo.
 Capitolo sesto
 Disposizioni finali e abrogative
 Norma abrogativa
@@ -231,12 +230,13 @@ Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è
 Art. 22
 pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa la data d’entrata in vigore.1
-
-Pubblicato nel BU 2009, 379.
+2Il Consiglio di Stato ne fissa la data d’entrata in vigore.2
+Pubblicata nel BU 2009, 379.
 
 1
-
-Entrata in vigore: 1° ottobre 2009.
+2
 
 4
+
+Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 480.
+Entrata in vigore: 1° ottobre 2009 - BU 2009, 379.
