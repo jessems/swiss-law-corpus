@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "943.100"
 title: "Legge sui campeggi"
 lang: "it"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/100416/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/100419/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19589"
 format: "pdf"
 ---
@@ -77,8 +77,6 @@ Art. modificato dala L 25.9.2012; in vigore dal 1.1.2013 - BU 2012, 553.
 Art. introdotto dalla L 25.9.2012; in vigore dal 1.1.2013 - BU 2012, 553.
 2
 
-1
-
 2Fanno eccezione a questo principio i campeggi occasionali.
 
 Domanda di costruzione
@@ -146,8 +144,6 @@ Cpv. modificato dalla L 25.9.2012; in vigore dal 1.1.2013 - BU 2012, 553.
 Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 21.
 5
 
-2
-
 1Il gerente, in proprio o per conto del titolare, deve possedere i requisiti indicati per il
 Art. 16
 titolare.
@@ -211,8 +207,6 @@ Tassa di rilascio
 
 Art. modificato dalla L 25.9.2012; in vigore dal 1.1.2013 - BU 2012, 553.
 
-3
-
 Art. 24
 Per il rilascio dell’autorizzazione è prelevata una tassa da un minimo di fr. 200.-- ad un
 massimo di fr. 5000.-- secondo il genere e l’importanza del campeggio.
@@ -246,11 +240,11 @@ b) quando, dopo un provvedimento di sospensione, si persiste o si ricade nella s
 per la quale era stata sospesa l’autorizzazione o non si provvede a rimuovere il motivo che ha
 causato la sospensione.
 Autorità di ricorso
-1Contro le decisioni del Municipio l’interessato può ricorrere nel termine di 15 giorni al
+8
+1Contro le decisioni del Municipio l’interessato può ricorrere al Consiglio di Stato.
 Art. 30
-Consiglio di Stato.
-2Contro le decisioni del Consiglio di Stato è data facoltà di ricorso nel termine di 15 giorni al
-Tribunale cantonale amministrativo.
+2Contro le decisioni del Consiglio di Stato è data facoltà di ricorso al Tribunale cantonale
+amministrativo.
 Capitolo VII
 Norme abrogative finali
 Norma abrogativa
@@ -260,12 +254,12 @@ Entrata in vigore
 1Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata
 Art. 32
 nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa l’entrata in vigore. 8
+2Il Consiglio di Stato ne fissa l’entrata in vigore. 9
 
 Pubblicata nel BU 2004, 199.
 
 8
+9
 
+Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 480.
 Entrata in vigore: 1° giugno 2004 - BU 2004, 202.
-
-4
