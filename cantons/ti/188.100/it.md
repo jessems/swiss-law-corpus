@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "188.100"
 title: "Legge organica patriziale"
 lang: "it"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/122670/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/122674/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22114"
 format: "pdf"
 ---
@@ -180,21 +180,16 @@ associazioni locali di interesse pubblico.
 2Il Consiglio di Stato può accordare l’autorizzazione anche a favore di privati quando l’interesse del
 patriziato è evidente.
 
-Art. 18
-
+Divieto di speculazioni
 3
+Art. 18
+I beni di proprierà del patriziato non possono essere impiegati in speculazioni.
+Art. 19
+
+4
 
 …
 
-Contributo per opere pubbliche
-4
-Art. 19
-Quando il comune fa capo alla perequazione finanziaria intercomunale il patriziato può
-essere chiamato, avuto riguardo alla sua situazione patrimoniale, a contribuire al finanziamento delle
-opere pubbliche interessanti il comune medesimo e la cui esecuzione fosse decisa nel periodo
-compreso nei tre anni precedenti e i tre anni successivi alla domanda di aiuto, limitatamente alle
-disponibilità del patriziato.
-La misura del contributo è stabilita dal Consiglio di Stato nel limite massimo del 30%.
 Copertura del fabbisogno, imposta patriziale
 1Se la gestione corrente del preventivo di un anno chiude con un disavanzo, l’assemblea,
 Art. 20
@@ -237,16 +232,19 @@ Il patriziato può chiedere al Consiglio di Stato la costituzione di un consorzi
 36 quando dovesse affrontare spese rilevanti per l’esecuzione, il ripristino o la manutenzione di opere
 o infrastrutture utilizzate prevalentemente per scopi sociali o collettivi non agricoli o forestali.
 Fondo di aiuto patriziale
-3
-4
-
-Art. abrogato dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
-Art. modificato dalla L 25.6.2002; in vigore dal 1.1.2003 - BU 2002, 444.
-
 a) Contributo
 1È istituito il fondo di aiuto patriziale.
 Art. 26
+
+3
+
+Art. reintrodotto dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2014, 227; precedente modifica: BU 2012,
+151.
+4
+Art. abrogato dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2014, 227; precedente modifica: BU 2002, 444.
+
 2Quando l’esecuzione o il ripristino di un’opera o di un’infrastruttura di interesse pubblico essenziale
+
 dovesse cagionare a un patriziato una spesa sproporzionata ai suoi mezzi e tale da pregiudicare
 l’equilibrio finanziario, il patriziato può chiedere al Cantone un contributo dal fondo di aiuto patriziale.
 b) amministrazione e finanziamento
@@ -297,6 +295,7 @@ condizioni, i criteri e le modalità per il versamento degli incentivi, ritenuto
 stessi.
 CAPO III
 Modi di godimento
+Godimento in generale
 5
 
 Art. modificato dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
@@ -305,7 +304,6 @@ Art. introdotto dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
 Art. introdotto dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
 6
 
-Godimento in generale
 1Il regolamento del patriziato stabilisce i modi e le condizioni del godimento come
 Art. 28
 pascolare, far erba, fieno e strame, e l’approvvigionamento in legna da ardere.
@@ -314,6 +312,7 @@ comune del patriziato, dietro pagamento di un’equa tassa fissata dal regolamen
 3Il regolamento del patriziato può prevedere il godimento per i non patrizi domiciliati nel comune del
 patriziato con aziende agricole, alle stesse condizioni dei patrizi.
 4È riservato l’art. 171a della LAC.
+
 Assegnazione di legna da ardere
 lavorata e in piedi
 1Ai fuochi patrizi può essere concessa, una volta all’anno, legna da ardere lavorata per
@@ -362,11 +361,12 @@ Aggregazione
 Art. 34
 9
 d’interesse economico o amministrativo generali.
+2In particolare, sentiti i rappresentanti degli enti interessati:
 8
+9
 
 Nota marginale modificata dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
-
-2In particolare, sentiti i rappresentanti degli enti interessati:
+Cpv. modificato dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
 
 a)
 b)
@@ -424,29 +424,27 @@ c) d’ufficio dal Consiglio di Stato.
 2Il Consiglio di Stato decreta il consorziamento e ne dà pubblicazione sul Foglio ufficiale.
 3È per il resto applicabile la legge del 21 febbraio 1974 sul consorziamento dei Comuni.13
 Disconoscimento
+1Il patriziato che non adempie più i requisiti di legge viene disconosciuto dal Consiglio di
+Art. 38
+Stato, sentiti i rappresentanti dell’ente.
 
-9
+10
 
-Cpv. modificato dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
 Lett. modificata dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
-11
 Nota marginale modificata dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
 12
 Art. modificato dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151; precedente modifica: BU 2004,
 60.
 13
 Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 22.
-10
+11
 
-1Il patriziato che non adempie più i requisiti di legge viene disconosciuto dal Consiglio di
-Art. 38
-Stato, sentiti i rappresentanti dell’ente.
 2Contro il decreto i rappresentanti dell’ente ed i singoli interessati hanno facoltà di ricorso al Gran
+
 Consiglio entro 30 giorni dalla pubblicazione.
 3Contro la decisione del Gran Consiglio è dato ricorso al Tribunale cantonale amministrativo entro il
 14
 termine di 30 giorni.
-
 Devoluzione dei beni
 Art. 39
 Il decreto di disconoscimento stabilisce la devoluzione dei beni dell’ente disconosciuto.
@@ -493,15 +491,15 @@ Art. 45
 La procedura per l’acquisto dello stato di patrizio è stabilita dal regolamento d’applicazione
 della legge.
 Tasse; importo
+1Per la concessione dello stato di patrizio può essere prelevata una tassa dell’importo
+Art. 46
+massimo di fr. 1000.--.
 14
 15
 
 Cpv. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 22.
 Cpv. modificato dalla L 28.1.2013; in vigore dal 1.6.2013 - BU 2013, 139.
 
-1Per la concessione dello stato di patrizio può essere prelevata una tassa dell’importo
-Art. 46
-massimo di fr. 1000.--.
 2La tassa è commisurata alle condizioni economiche del richiedente.
 
 CAPO II
@@ -556,6 +554,7 @@ Art. 54
 iscrizione nel corrispondente registro.
 2In caso di estinzione per decesso, rinuncia degli aventi diritto, o per altra causa, i diritti di godimento
 cessano con la radiazione del fuoco dal registro.
+Rappresentanza del fuoco
 16
 
 Cpv. modificato dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
@@ -563,11 +562,11 @@ Entrata in vigore anticipata dal CdS rispetto alla entrata in vigore dell’inte
 25.8.1992 - BU 1992, 273.
 17
 
-Rappresentanza del fuoco
 1Per l’esercizio dei diritti di godimento, nei rapporti con l’amministrazione patriziale, il fuoco
 Art. 55
 è rappresentato di regola dal patrizio più anziano.
 2Il diritto di rappresentanza può essere delegato.
+
 CAPO IV
 Registro dei patrizi, dei votanti e dei fuochi
 Registro
@@ -611,16 +610,19 @@ ricorso al Consiglio di Stato.
 chiede o da un suo mandatario.
 3…19
 b) Termini
+1Il ricorso contro il registro deve essere interposto:
 Art. 62
-Il ricorso contro il registro deve essere interposto:
 a) nel caso di pubblicazione annuale, durante il periodo di pubblicazione;
 b) nel caso di variazione, durante il periodo di pubblicazione della variazione medesima.
+2Non vi sono ferie.20
 Contestazioni sullo stato di patrizio
 18
-19
 
 Art. modificato dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
 Cpv. abrogato dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
+20
+Cpv. introdotto dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 471.
+19
 
 in cause civili
 Art. 63
@@ -637,7 +639,7 @@ Art. 64
 l’ufficio patriziale.
 2Essi amministrano il patriziato secondo le competenze conferite dalla legge.
 Elezioni
-20
+21
 Art. 65
 L’elezione del consiglio patriziale e dell’ufficio patriziale ha luogo ogni quattro anni nel mese
 di aprile nella data fissata dal Consiglio di Stato entro la fine del mese di agosto dell’anno precedente.
@@ -655,13 +657,13 @@ Competenze
 Art. 68
 L’assemblea:
 a) elegge il consiglio patriziale, I’ufficio patriziale, il suo presidente e i supplenti;
-21
+22
 b) adotta i regolamenti, li abroga, li modifica o ne sospende l’applicazione;
 c) esercita la sorveglianza sull’amministrazione patriziale;
-22
+23
 d) approva ogni anno il conto preventivo e il conto consuntivo del patriziato e delle sue aziende;
 e) autorizza le spese di investimento, approva la costituzione di fideiussioni, l’accensione di ipoteche,
-23
+24
 la costituzione di pegno su beni mobili;
 f) autorizza l’affitto, la locazione, la permuta, I’alienazione, la commutazione delI’uso e del
 godimento dei beni;
@@ -673,29 +675,29 @@ i)
 fissa per regolamento gli onorari dei membri dell’ufficio, il rimborso delle spese per le missioni o
 funzioni straordinarie, gli stipendi del segretario e degli altri dipendenti o incaricati del patriziato;
 I) concde lo stato di patrizio e prende atto della rinuncia al patriziato;
-24
+25
 m) nomina per il quadriennio la commissione della gestione e le eventuali commissioni speciali;
 n) esercita tutte le competenze non conferite dalla legge ad altro organo del patriziato.
 
-20
+21
 
 Art. modificato dalla L 10.11.2008; in vigore dal 1.1.2009 - BU 2009, 7; precedente modifica: BU 1992,
 273.
-21
-Lett. modificata dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
 22
 Lett. modificata dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
 23
 Lett. modificata dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
 24
 Lett. modificata dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
+25
+Lett. modificata dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
 
 Assemblee ordinarie
 1Le assemblee ordinarie annuali sono due:
 Art. 69
-25
-a) la prima si occupa principalmente della gestione dell’esercizio precedente del patriziato;
 26
+a) la prima si occupa principalmente della gestione dell’esercizio precedente del patriziato;
+27
 b) la seconda si occupa in ogni caso del preventivo dell’anno seguente.
 2Nelle assemblee ordinarie possono essere trattati altri oggetti purché figurino all’ordine del giorno.
 3I patriziati senza un movimento finanziario importante possono prevedere nel loro regolamento la
@@ -708,7 +710,7 @@ b) se richiesto da un numero di aventi diritto di voto corrispondente almeno ad 
 dei patrizi domiciliati nel comune o nei comuni del patriziato.
 2Entro un mese dalla presentazione, l’ufficio patriziale esamina se la domanda di cui alla lettera b del
 capoverso precedente è regolare e ricevibile e pubblica all’albo la sua decisione; riconosciutane la
-27
+28
 regolarità e la ricevibilità, convoca l’assemblea entro trenta giorni dalla pubblicazione all’albo.
 Date e termine
 1Il regolamento del patriziato fissa la data delle assemblee ordinarie, ritenuto che
@@ -716,10 +718,10 @@ Art. 71
 l’approvazione della gestione patriziale deve avvenire entro il 30 aprile, e l’approvazione del preventivo
 entro il 31 dicembre.
 2L’ufficio patriziale, per giustificati motivi, può prorogare il termine della prima e della seconda
-28
+29
 assemblea ordinaria sino al 30 giugno e rispettivamente, sino al 28 febbraio.
 3Il Consiglio di Stato, su istanza motivata dell’ufficio patriziale, può prorogare eccezionalmente i termini
-29
+30
 di cui al cpv. 2.
 Convocazione
 Art. 72
@@ -728,7 +730,7 @@ domicilio dei patrizi aventi diritto di voto domiciliati nel comune del patrizia
 comune, al recapito prescritto dall’art. 51, almeno dieci giorni prima della riunione, indicando il giorno.
 I’ora, il luogo e gli oggetti da trattare.
 Presidente dell’assemblea; ufficio presidenziale
-30
+31
 Art. 72a 1Ogni anno all’inizio della prima assemblea ordinaria viene nominato un Presidente, che sta
 in carica un anno.
 2L’ufficio presidenziale é completato ad ogni assemblea con la designazione di due scrutatori.
@@ -746,22 +748,22 @@ delibera a maggioranza di due terzi dei votanti; in ogni caso i voti affermativi
 dei presenti.
 3In tutti i casi gli astenuti e, per le votazioni a scrutinio segreto, le schede in bianco non sono
 computate.
-25
+26
 
 Lett. modificata dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
 Lett. modificata dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
-27
-Cpv. introdotto dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
 28
-Cpv. modificato dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
+Cpv. introdotto dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
 29
 Cpv. modificato dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
 30
+Cpv. modificato dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
+31
 Art. introdotto dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
-26
+27
 
 Casi di collisione
-31
+32
 1Un patrizio non può prendere parte alle discussioni e al voto su oggetti che riguardano il
 Art. 75
 suo personale interesse o quello di suoi parenti nei seguenti gradi: coniuge, partner registrati,
@@ -790,7 +792,7 @@ g) le interpellanze e le mozioni con le forme ed i termini di presentazione;
 h) I’ordine e la pubblicità dell’assemblea.
 3Il presidente, i membri ed i supplenti dell’ufficio patriziale in carica o che lo furono nell’anno di cui si
 discute la gestione non possono partecipare alle votazioni per la nomina della commissione della
-32
+33
 gestione e per l’approvazione del consuntivo.
 CAPITOLO III
 Il Consiglio patriziale
@@ -816,8 +818,8 @@ diritto di iniziativa e di referendum secondo le modalità previste dalla legge 
 che i quozienti ivi previsti sono computati sul numero dei cittadini patrizi domiciliati nel comune o nei
 comuni del patriziato.
 
-31
 32
+33
 
 Art. modificato dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
 Cpv. modificato dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
@@ -841,20 +843,20 @@ Eleggibilità
 1È eleggibile alla carica di membro e di supplente dell’ufficio ogni patrizio maggiorenne con
 Art. 82
 diritto di voto in materia patriziale.
-2…33
+2…34
 Incompatibilità
 a) Per carica
 Art. 83
 La carica di presidente dell’ufficio patriziale è incompatibile con quella di segretario.
 b) per parentela
-34
+35
 Art. 84
 Non possono far parte contemporaneamente dello stesso ufficio come presidente, membro
 o supplente: coniugi, partner registrati, conviventi di fatto, genitori e figli, fratelli, suoceri con generi e
 nuore.
 Art. 85
 
-35
+36
 
 …
 
@@ -870,37 +872,37 @@ Procedura
 Art. 87
 hanno effetto dopo due mesi dalla presentazione.
 2La rinuncia alla carica e le dimissioni di chi invoca il motivo di cui agli art. 85 e 86 lett. c) sono decise
-36
+37
 dall’ufficio patriziale, riservato il ricorso al Consiglio di Stato.
 Art. 88
 
-37
+38
 
 …
 
 Periodo di elezione
-33
+34
 
-38
+39
 
 Cpv. abrogato dalla L 10.11.2008; in vigore dal 1.1.2009 - BU 2009, 7.
 Art. modificato dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
-35
-Art. abrogato dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
 36
+Art. abrogato dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
+37
 Cpv. modificato dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151; precedente modifica: BU 2009,
 22.
-37
-Art. abrogato dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151; precedente modifica: BU 2009, 22.
 38
+Art. abrogato dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151; precedente modifica: BU 2009, 22.
+39
 Nota marginale modificata dalla L 10.11.2008; in vigore dal 1.1.2009 - BU 2009, 7; precedente modifica:
 BU 1998, 391; FU 1999, 5138.
-34
+35
 
 1Il presidente, i membri e i supplenti dell’ufficio patriziale stanno in carica quattro anni e
 Art. 89
 sono rieleggibili.
-2…39
+2…40
 
 Nomina del vicepresidente
 Art. 90
@@ -955,7 +957,7 @@ disciplinare:
 a) il luogo delle sedute;
 b) il funzionamento delle sedute;
 c) la chiamata dei supplenti;
-39
+40
 
 Cpv. abrogato dalla L 10.11.2008; in vigore dal 1.1.2009 - BU 2009, 7; precedente modifica: BU 1998,
 391; FU 1999, 5138.
@@ -966,7 +968,7 @@ f) l’obbligo di discrezione, l’esame degli atti e il rilascio di estratti.
 2L’art. 76 è applicabile per analogia.
 Art. 95
 
-40
+41
 
 …
 
@@ -977,7 +979,7 @@ maggioranza assoluta dei suoi membri e se gli stessi sono stati avvisati almeno 
 riunione. Se per due volte consecutive tale maggioranza fa difetto, l’ufficio può deliberare la terza volta,
 qualunque sia il numero dei presenti.
 Frequenza
-41
+42
 1La partecipazione alle sedute è obbligatoria.
 Art. 97
 2Se il membro si sottrae, senza legittimo motivo, in modo deliberato e continuo ai doveri della propria
@@ -988,7 +990,7 @@ Art. 98
 2Le risoluzioni possono essere revocate con il voto della maggioranza dei suoi membri, riservati i diritti
 dei terzi.
 Collisione
-42
+43
 1Un membro dell’ufficio patriziale non può essere presente alle discussioni e al voto su
 Art. 99
 oggetti che riguardano il suo personale interesse e quello dei suoi parenti secondo l’art. 75.
@@ -1015,13 +1017,13 @@ disciplinari:
 a) l’ammonimento;
 b) la multa fino a fr. 500.--;
 c) la sospensione dalle funzioni fino a tre mesi;
-40
+41
 
 Art. abrogato dalla L 20.2.2001; in vigore dal 1.5.2001 - BU 2001, 99.
 Art. modificato dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
-42
+43
 Art. modificato dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
-41
+42
 
 d) il licenziamento.
 2L’applicazione d’ogni provvedimento disciplinare dev’essere preceduta da un’inchiesta nella quale
@@ -1059,9 +1061,9 @@ D) Destinazione dei crediti
 Art. 108 I crediti possono essere destinati dall’ufficio patriziale solo per l’oggetto per cui furono
 accordati.
 E) Sorpassi di gestione corrente; credito suppletorio
-43
+44
 e sorpassi di credito
-44 1
+45 1
 Art. 109
 L’ufficio patriziale non può far spese che non siano iscritte nel bilancio preventivo, nè
 superare quelle iscritte, senta il consenso preliminare dell’assemblea o del consiglio patriziale, salvo
@@ -1072,8 +1074,8 @@ riunione del consiglio.
 originario e superiore a fr. 20’000.–; la richiesta deve essere presentata con apposito messaggio, non
 appena il sorpasso diventa prevedibile; per sorpassi inferiori è sufficiente chiedere la ratifica ad opera
 terminata.
-43
 44
+45
 
 Nota marginale modificata dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
 Art. modificato dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
@@ -1095,7 +1097,7 @@ Art. 113 1Il regolamento del patriziato deve stabilire in base all’importanza 
 se applicare i principi e le norme di gestione finanziaria, di contabilità e di controllo, stabiliti dalla legge
 organica comunale.
 2Il Consiglio di Stato introduce la contabilità a partita doppia in tutti i patriziati. Il regolamento ne
-45
+46
 stabilirà modalità e tempi.
 Commissione della gestione; attribuzioni
 Art. 114 1L’esame della gestione è affidato alla commissione della gestione.
@@ -1125,7 +1127,7 @@ motivi all’assemblea o al consiglio patriziale.
 3L’assemblea o il consiglio patriziale stabilisce un nuovo termine non superiore a un mese. Di ciò
 l’ufficio patriziale dà sollecita comunicazione al Dipartimento.
 CAPITOLO VII
-45
+46
 
 Cpv. modificato dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
 
@@ -1140,7 +1142,7 @@ una trasgressione ne fanno rapporto al patriziato.
 2Le segnalazioni possono essere fatte anche da terzi.
 Procedura:
 a) rapporto di contravvenzione
-46
+47
 Art. 120 1Il rapporto di contravvenzione deve indicare i fatti, il luogo, la data e il periodo in cui le
 infrazioni sono avvenute e le norme di legge o di regolamento violate.
 2L’ufficio patriziale lo intima al denunciato, assegnandogli un termine perentorio di quindici giorni per le
@@ -1158,7 +1160,7 @@ d) l’indicazione dei mezzi e dei termini di ricorso.
 3Contro la decisione del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.
 4La decisione di abbandono del procedimento contravvenzionale dev’essere notificata al denunciato.
 Prescrizione
-47
+48
 Art. 122 Per la prescrizione è applicabile la legge del 20 aprile 2010 di procedura per le
 contravvenzioni.
 Pagamento e commutazione
@@ -1168,25 +1170,25 @@ pagamento a rate nel termine massimo di sei mesi.
 3Se la multa non è pagata tempestivamente, l’ufficio patriziale procede in via esecutiva.
 4Non essendo possibile l’incasso, il giudice dell’applicazione della pena, su istanza dell’ufficio patriziale
 e previa diffida di dieci giorni, commuta la multa in pena detentiva sostitutiva fino a un massimo di tre
-48 49
+49 50
 mesi con comunicazione all’autorità di esecuzione.
 5Contro la decisione di commutazione della multa il condannato e l’ufficio patriziale possono interporre
 reclamo alla Corte di appello e di revisione penale giusta il codice di procedura penale del 5 ottobre
-50 51
+51 52
 2007.
-46
+47
 
 Art. modificato dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
 Art. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 260; precedente modifica: BU 2006,
 561.
-48
+49
 Cpv. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 318; precedenti modifiche: BU 2007,
 17; BU 2010, 252.
-49
+50
 Norma transitoria: BU 2007, 21. (27 novembre 2006)
 - Per le multe passate in giudicato prima del 1° gennaio 2007, la commutazione è di competenza dell’autorità
 designata dal diritto anteriore (Tribunale cantonale amministrativo).
-47
+48
 
 TITOLO VI
 Regolamenti
@@ -1197,10 +1199,10 @@ Il patriziato disciplina mediante regolamenti le materie che rientrano nelle sue
 
 Esposizione
 Art. 125 I regolamenti patriziali devono essere esposti al pubblico previo avviso agli albi:
-a) per un periodo di quindici giorni durante il quale è ammesso il ricorso al Consiglio di Stato contro
-le disposizioni in essi contenute;
+53
+a) per il periodo di trenta giorni durante il quale è ammesso il ricorso al Consiglio di Stato;
 b) nei patriziati a regime di consiglio patriziale inoltre per un periodo di quarantacinque giorni durante
-52
+54
 il quale è data la facoltà di referendum.
 Approvazione
 Art. 126 1Trascorsi i termini di esposizione di cui all’art. 125, i regolamenti sono sottoposti al
@@ -1229,21 +1231,23 @@ Coordinamento
 Promovimento e coordinamento
 alla pianificazione cantonale
 Art. 129 1Il Consiglio di Stato, tramite il Dipartimento competente, promuove l’utilizzazione razionale
-dei beni di proprietà patriziale, coordinata con la pianificazione cantonale e la promozione socio53
+dei beni di proprietà patriziale, coordinata con la pianificazione cantonale e la promozione socio55
 economica prevista dagli enti regionali di sviluppo.
 2Esso si avvale di una commissione in cui sono rappresentati l’Alleanza patriziale, i servizi e gli enti
 cantonali interessati.
-50
+51
 
 Norma transitoria: BU 2007, 21. (27 novembre 2006)
 - Per le multe passate in giudicato prima del 1° gennaio 2007, la commutazione è di competenza dell’autorità
 designata dal diritto anteriore (Tribunale cantonale amministrativo).
-51
+52
 Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 252; precedenti modifiche: BU 1994,
 285; BU 2007, 17; BU 2008, 204.
-52
-Lett. modificata dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
 53
+Lett. modificata dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 471.
+54
+Lett. modificata dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
+55
 Cpv. modificato dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
 
 3Il regolamento della commissione ne stabilisce le competenze e il funzionamento.
@@ -1253,7 +1257,7 @@ Vigilanza
 Vigilanza
 Art. 130 1I patriziati sono sottoposti alla vigilanza del Cantone.
 2Essa è esercitata dal Consiglio di Stato che designa il Dipartimento competente.
-54
+56
 
 Oggetto
 Art. 131 1La vigilanza sui patriziati ha per oggetto:
@@ -1266,9 +1270,9 @@ d) i provvedimenti adottati dal presidente dell’assemblea o del consiglio patr
 sue competenze.
 2A tale scopo è conferita al Dipartimento la facoltà di esame dei registri, dei libri contabili e degli archivi
 patriziali come pure sull’uso e sulla gestione dei beni patriziali.
-3…55
+3…57
 Limiti
-56
+58
 
 1L’Autorità di vigilanza è legittimata ad intervenire sia su denuncia privata sia d’ufficio,
 Art. 131a
@@ -1282,7 +1286,7 @@ Stato sospende la procedura di vigilanza.
 
 Annullamento di decisioni
 degli organi patriziali
-57
+59
 Art. 132 1L’Autorità di vigilanza può adottare provvedimenti particolari o annullare le risoluzioni degli
 organi patriziali, allorquando, cumulativamente:
 a) l’agire degli organi patriziali violi manifestamente norme della Costituzione, di leggi o di
@@ -1300,26 +1304,26 @@ a) ...
 b) l’ammonimento;
 c) la multa fino a un massimo di fr. 2000.–;
 d) la sospensione dalla carica fino a un massimo di sei mesi;
-54
+56
 
 Nota marginale modificata dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
 Cpv. abrogato dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
-56
-Art. introdotto dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
-57
-Art. modificato dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
-55
-
 58
+Art. introdotto dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
+59
+Art. modificato dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
+57
+
+60
 
 e) la destituzione.
 2Il provvedimento, di cui alla lett. e), si applica nei casi di gravi e ripetute violazioni nell’esercizio dei
-59
+61
 propri incombenti.
 3Ogni provvedimento dev’essere motivato e preceduto da un’inchiesta nella quale è data
 all’interessato la possibilità di giustificarsi.
 4Il Consiglio di Stato può ordinare la pubblicazione all’albo dei provvedimenti presi; nel caso di
-60
+62
 sospensione o di destituzione la pubblicazione è obbligatoria.
 5I provvedimenti disciplinari si prescrivono nel termine di cinque anni dal compimento dei fatti.
 6Le multe non possono essere messe a carico della cassa patriziale.
@@ -1330,25 +1334,25 @@ può sospenderlo dalle sue funzioni. Esso è sostituito in tal caso da un supple
 ufficio patriziale, ai sensi della Legge federale sull’esecuzione e sul fallimento, fossero adottati i
 seguenti provvedimenti:
 a) rilascio di un attestato di carenza beni;
-61
+63
 b) dichiarazione di fallimento.
 3L’interessato dev’essere udito prima del provvedimento.
 Destituzione
 Art. 135 1Se un membro dell’Ufficio patriziale è condannato alla pena detentiva o alla pena
 pecuniaria, anche se al beneficio della sospensione condizionale, per reati intenzionali contrari alla
-62
+64
 dignità della carica, il Consiglio di Stato deve destituirlo dalle sue funzioni.
 2In tal caso si provvede alla sua sostituzione secondo le norme delle leggi elettorali.
 3Il provvedimento dev’essere motivato e preceduto da un’inchiesta nella quale è data all’interessato la
 possibilità di giustificarsi.
 Art. 136
 
-63
+65
 
 …
 
 Obbligo di notifica dell’autorità giudiziaria
-64
+66
 Art. 137 Il procuratore pubblico notifica al Consiglio di Stato, al più presto ma al massimo entro tre
 mesi dall’apertura dell’istruzione, l’esistenza di un procedimento penale a carico di un membro
 dell’ufficio patriziale quando l’interessato è perseguito per reati contrari alla dignità della carica.
@@ -1365,21 +1369,21 @@ Art. 139 1Se l’assemblea patriziale non provvede alla elezione dell’ufficio 
 non può essere costituito per motivi di incompatibilità secondo la norma dell’art. 84 tra i membri eletti, il
 Consiglio di Stato delega al municipio locale l’amministrazione del patriziato.
 
-58
+60
 
 Cpv. modificato dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
 Cpv. modificato dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
-60
-Cpv. modificato dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
-61
-Cpv. modificato dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
 62
-Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 17.
+Cpv. modificato dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
 63
-Art. abrogato dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
+Cpv. modificato dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
 64
+Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 17.
+65
+Art. abrogato dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
+66
 Art. modificato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 363.
-59
+61
 
 2Tale misura ha fine tosto che si renda possibile l’elezione di un ufficio patriziale o quando siano
 
@@ -1387,10 +1391,10 @@ cessate le cause d’incompatibilità.
 c) Competenze dell’assemblea
 Art. 140 Nei casi stabiliti dagli art. 138 e 139 l’assemblea o il consiglio patriziale mantengono
 nondimeno le proprie competenze.
-65
+67
 
 Aggregazione, disconoscimento
-66
+68
 Art. 141 Perdurando i motivi d’intervento di cui agli art. 138 e 139, il Consiglio di Stato può avviare
 d’ufficio il procedimento di aggregazione a norma dell’art. 35, rispettivamente di disconoscimento a
 norma dell’art. 38.
@@ -1398,20 +1402,20 @@ Spese d’intervento e d’inchiesta
 Art. 142 1Il Consiglio di Stato può recuperare le spese d’intervento o d’inchiesta fino ad un importo
 massimo di fr. 10'000.--.
 2Le spese accollate al patriziato sono a carico della cassa patriziale.
-3Se l’istanza è infondata l’istante deve essere tenuto a pagare le spese.67
+3Se l’istanza è infondata l’istante deve essere tenuto a pagare le spese.69
 Prestiti e aperture di crediti; ratifica
 Art. 143 Le risoluzioni dell’assemblea o del consiglio patriziale concernenti prestiti o aperture di
 crediti devono essere ratificate dal Dipartimento.
 Mancata approvazione dei conti e dei sorpassi
-68
+70
 di credito
-69
+71
 Art. 144 Se i conti patriziali o parte di essi, come pure i sorpassi di credito, non sono approvati,
 l’ufficio patriziale ne fa immediato rapporto al Consiglio di Stato, che statuisce in merito.
-70
+72
 
 Rimedi di diritto
-71
+73
 Art. 145 1Contro le decisioni dell’autorità di vigilanza è dato ricorso al Consiglio di Stato.
 2Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.
 CAPITOLO III
@@ -1429,21 +1433,21 @@ b) ogni altra persona o ente che dimostri un interesse legittimo.
 Nullità assoluta
 Art. 148 Sono nulle e di nessun effetto le decisioni in materia patriziale emanate da un organo
 incompetente a decidere.
-65
+67
 
 Nota marginale modificata dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
 Art. modificato dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
-67
-Cpv. introdotto dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
-68
-Nota marginale modificata dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
 69
-Art. modificato dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
+Cpv. introdotto dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
 70
-Nota marginale modificata dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 22.
+Nota marginale modificata dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
 71
+Art. modificato dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
+72
+Nota marginale modificata dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 22.
+73
 Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 22.
-66
+68
 
 Annullabilità:
 a) Di tutte le decisioni degli organi patriziali
@@ -1463,18 +1467,21 @@ e) quando fossero violate formalità essenziali prescritte da leggi o da regolam
 Termini e forma
 Art. 151 1Le decisioni degli organi patriziali viziate di nullità assoluta possono essere impugnate in
 ogni tempo.
-2Negli altri casi, il ricorso deve essere inoltrato per iscritto, entro quindici giorni dall’intimazione o dalla
+2Negli altri casi, il ricorso deve essere inoltrato per iscritto, entro trenta giorni dall’intimazione o dalla
+74
 data di pubblicazione della decisione impugnata.
-3È applicabile la legge di procedura per le cause amministrative, riservate le disposizioni di altre leggi
-speciali.
-72
+3È applicabile la legge sulla procedura amministrativa del 24 settembre 2013, riservate le disposizioni
+75
+di altre leggi speciali.
+76
 
 Capitolo IV
 Dei ricorsi contro le decisioni delle autorità cantonali
 Autorità di ricorso
-73
-Art. 151a 1Contro le decisioni del Dipartimento e delle autorità ad esso subordinate è dato ricorso al
-Consiglio di Stato.
+77
+1Contro le decisioni del Dipartimento e delle autorità ad esso subordinate è dato
+Art. 151a
+ricorso al Consiglio di Stato.
 2Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.
 TITOLO VIII
 Norme transitorie, abrogative e finali
@@ -1490,17 +1497,21 @@ notifica scritta all’ufficio patriziale del patriziato originario e copia a qu
 2La reintegra comporta il riacquisto del diritto di voto e dei diritti di godimento, nonché la costituzione di
 fuoco ai sensi degli art. 53 e 54.
 Figli: opzione e acquisto
+
+74
+
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 471.
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 480.
+76
+Capitolo introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 22.
+77
+Art. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 22.
+75
+
 Art. 154 1I figli maggiorenni di genitori patrizi la cui madre intende esercitare il diritto di reintegra di
 cui all’articolo precedente possono parimenti optare per il patriziato della madre entro il medesimo
 termine.
-72
-73
-
-Capitolo introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 22.
-Art. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 22.
-
 2I figli maggiorenni di madre patrizia sposata con un non patrizio possono acquistare lo stato di patrizio
-
 della madre entro un anno dall’entrata in vigore della presente legge se ne fanno richiesta all’ufficio
 patriziale.
 Appartenenza a più patriziati
@@ -1519,7 +1530,7 @@ Applicazione della legge
 Art. 158 Il Consiglio di Stato emana i regolamenti d’applicazione della presente legge.
 Art. 159
 
-74
+78
 
 …
 
@@ -1529,12 +1540,12 @@ l’entrata in vigore della presente legge.
 Entrata in vigore
 Art. 161 1Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel
 Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato fissa la data dell’entrata in vigore.75
+2Il Consiglio di Stato fissa la data dell’entrata in vigore.79
 
 Pubblicata nel BU 1994, 523.
 
-74
-75
+78
+79
 
 Art. abrogato dalla L 13.2.2012; in vigore dal 1.1.2013 - BU 2012, 151.
 Entrata in vigore: 1 gennaio 1995 - BU 1994, 523.
