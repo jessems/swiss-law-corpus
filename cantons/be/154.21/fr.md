@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/124918/fr"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/124934/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -5056,7 +5056,7 @@ de données par demiheure (entamée)
 
 50
 
-L'émolument maximum perçu par
+L'émolument maximum perçu par 500
 liste de droits de gage est de
 5.
 

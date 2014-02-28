@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/124918/de"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/124934/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -1631,7 +1631,8 @@ nach Zeitaufwand
 
 5.
 
-... [Aufgehoben am 21. 10. 1998]
+Abteilung Tierproduktion...
+[Aufgehoben am 21. 10. 1998]
 
 6.
 
@@ -1664,7 +1665,9 @@ von Subventionen
 
 7.
 
-... [Aufgehoben am 25. 10. 2006]
+Kantonaler MIBD (Analytik und
+Beratung)... [Aufgehoben am 25.
+10. 2006]
 
 7.1 – 7.5.1
 
@@ -1785,7 +1788,6 @@ Beratungsleistungen aller
 Verwaltungseinheiten des LANAT
 beträgt vorbehältlich Ziffer 9.2.2
 grundsätzlich
-
 9.2.2 [Fassung vom 9. 11. 2011]
 
 10.
@@ -2176,9 +2178,10 @@ von Schutzbestimmungen)
 12.1.2
 
 Wiederherstellungsverfügungen
-[Fassung vom 9. 11. 2011]
 
 200 bis 2000
+
+[Fassung vom 9. 11. 2011]
 
 12.1.3
 
@@ -2299,7 +2302,6 @@ Gebührentarif des Amtes für Wald (KAWA) [Titel Fassung vom 20. 10. 2004]
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch
 Multiplikation des in Artikel 4 vom allgemeinen Teil angegebenen Wertes. Für Gebühren nach Zeitaufwand
 ist Artikel 8 des allgemeinen Teils anzuwenden.
-
 Taxpunkte
 1.
 
@@ -2430,8 +2432,6 @@ Erteilen eines Pflanzenschutzzeugnisses
 
 Prüfung von Exportsendungen
 
-30 bis 50
-
 3.
 
 Forstliche Planung/Bewirtschaftung
@@ -2440,6 +2440,8 @@ Forstliche Planung/Bewirtschaftung
 
 Holzschlagbewilligungen [Fassung vom 27. gebührenfrei
 10. 1999]
+
+30 bis 50
 
 3.2
 
@@ -2455,16 +2457,17 @@ Bestimmungen des Betriebsplanes
 Forstliches Vermehrungsgut: Ausstellung
 von Herkunftszeugnissen
 
+3.5
+
+Abgabe von forstlichen Spezialplänen/karten und Zusammenstellungen (inkl.
+GIS-Leistungen) [Fassung vom 20. 10. 2004]
+
+3.6
+
 gebührenfrei
 
 30 bis 50
 
-3.5
-
-3.6
-
-Abgabe von forstlichen Spezialplänen/karten und Zusammenstellungen (inkl.
-GIS-Leistungen) [Fassung vom 20. 10. 2004]
 a Bearbeitungskosten
 
 10 bis 200
@@ -2592,6 +2595,8 @@ Rückforderung bei Zweckentfremdung
 
 20 bis 2000
 
+gebührenfrei
+
 6.7
 
 Verfügung «Rückerstattung
@@ -2615,14 +2620,10 @@ Forstorganisation
 Bildung eines Waldreviers und Festlegung gebührenfrei
 des Revierbeitrages
 
-gebührenfrei
-
 7.2
 
 Genehmigung von technischen
 Forstverwaltungen
-
-gebührenfrei
 
 7.3
 
@@ -2656,6 +2657,9 @@ gebührenfrei
 8.
 
 Forstliche Bildung [Fassung vom 16. 10.
+
+gebührenfrei
+
 2013]
 
 8.1 bis 8.3
@@ -2725,8 +2729,6 @@ Arbeitszeitbewilligungen
 2.1
 
 Arbeitszeitbewilligungen
-
-140
 
 2.2
 
@@ -2837,6 +2839,10 @@ Arbeitgeber bezüglich CabaretTänzerinnen
 Aufnahme der Erwerbstätigkeit in 500
 der Schweiz
 
+140
+
+nach Zeitaufwand
+
 3.3.2
 
 Änderung der Einsatzzeit oder
@@ -2865,10 +2871,6 @@ Bewilligungssperre
 4.
 
 Gastgewerbe
-
-nach Zeitaufwand
-
-nach Zeitaufwand
 
 4.1
 
@@ -2902,6 +2904,9 @@ Kontingentszuteilung und
 120 bis 600
 Kontrolle der erstinstanzlichen
 Verfügungen [Fassung vom 9. 11.
+
+nach Zeitaufwand
+
 2011]
 
 6.
@@ -3144,6 +3149,8 @@ Bis 10 kg
 
 45
 
+40
+
 8.4.4.6
 
 Über 500 kg bis 1000 kg
@@ -3175,16 +3182,14 @@ Schwarzarbeit
 
 Wirtschaftsdaten
 
-40
-
-nach Zeitaufwand
-
 10.1
 
 Zusammenstellen und Auswerten 100 bis 500
 von Daten, sofern der
 Zeitaufwand grösser ist als eine
 Stunde; je Auswertung
+
+nach Zeitaufwand
 
 Anhang II F [Fassung vom 9. 11. 2011]
 Gebührentarif für Einsätze kantonaler Sonderstützpunkte sowie für Öl- und ABC-Wehr-Einsätze
@@ -3252,9 +3257,6 @@ d
 150
 
 Sonderfahrzeuge mit Anschaffungswert ab CHF 600 001.–
-
-2.2
-
 eKantonale Öl- und ABC-Wehr-Fahrzeuge, gross, Gemeindeölwehr
 
 80
@@ -3280,6 +3282,8 @@ kMobiler Ölabscheider
 
 100
 
+2.2
+
 Stundenansätze für Strassenfahrzeuge
 
 zusätzlich zur
@@ -3292,11 +3296,11 @@ a
 Einsatzleiterfahrzeug/Mannschaftstransportfahrzeuge mit
 Anschaffungswert CHF 10 000.– bis 100 000.–
 b
-Strassenrettungsfahrzeuge/Pionierfahrzeuge/Löschfahrzeuge mit
-Anschaffungswert CHF 100 001.– bis 250 000.–
 
 80
 
+Strassenrettungsfahrzeuge/Pionierfahrzeuge/Löschfahrzeuge mit
+Anschaffungswert CHF 100 001.– bis 250 000.–
 c
 
 120
@@ -3402,15 +3406,15 @@ In Einzelfällen durch Sonderstützpunkte eingesetztes Sondermaterial
 
 6.
 
+nach Aufwand
+
 Kosten beigezogener Hilfskräfte
 Kosten der für die Schadenbewältigung beigezogenen Hilfskräfte und
 Unternehmungen
 
+nach Aufwand
+
 7.
-
-nach Aufwand
-
-nach Aufwand
 
 Brandfälle
 Bei Brandfällen ist der Tarif nach Anhang II F nur anwendbar, soweit
@@ -3421,7 +3425,6 @@ Anhang III [Fassung vom 24. 1. 2001]
 Gebührentarif der Gesundheits- und Fürsorgedirektion
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch
 Multiplikation des in Artikel 4 vom allgemeinen Teil angegebenen Wertes. Für Gebühren nach Zeitaufwand
-
 ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
 1.
@@ -3555,10 +3558,6 @@ Bewilligungen im Heilmittelbereich 300 bis 600
 
 ... [Aufgehoben am 19. 6. 2002]
 
-200 bis 600
-
-300 bis 600
-
 3.6 [Fassung vom 19. 6. 2002]
 
 Bewilligungen im
@@ -3572,6 +3571,10 @@ Inspektionen
 
 Ordentliche Inspektionen
 a
+
+200 bis 600
+
+300 bis 600
 
 300 bis 600
 
@@ -5018,22 +5021,29 @@ Abs. 1 KBüG [BSG 121.1])
 
 3.1.1.6
 
-Entlassung aus dem Schweizer 100–200
-Bürgerrecht (Art. 42 BüG [SR
-141.0]) [Fassung vom 12. 8. 2009]
+Entlassung aus dem Schweizer
+Bürgerrecht
+(Art. 42 BüG [SR 141.0])
+
+100 bis 200
+
+[Fassung vom 11. 12. 2013]
 
 3.1.1.7
 
-... [Aufgehoben am 12. 8. 2009]
+Feststellungsverfahren Schweizer bis 400
+Bürgerrecht
+(Art. 49 BüG) [Fassung vom 11.
+12. 2013]
 
 3.1.1.8
 
 Abweisung eines
 Einbürgerungsgesuches
 
-200–400
+200 bis 400
 
-[Fassung vom 12. 8. 2009]
+[Fassung vom 11. 12. 2013]
 
 3.1.2
 
@@ -5050,12 +5060,9 @@ ZGB [SR 210])
 Bekanntgabe von Personendaten
 an die Behörden der
 Heimatgemeinde (Art. 49 Abs. 1
-ZStV [SR 211.112.2] sowie Art. 21
-Abs. 1 ZV [Aufgehoben durch V
-vom 3. 6. 2009 über das
-Zivilstandswesen, BSG 212.121])
-
-3.1.3
+ZStV [SR 211.112.2]sowie Art. 16
+Abs. 1 ZV [SR 212.121]) [Fassung
+vom 11. 12. 2013]
 
 a
 
@@ -5071,15 +5078,17 @@ c
 
 Bestandeslisten, pro Liste
 
-Die übrigen Gebühren des
-Zivilstandsdienstes richten sich
-nach der Gebührenverordnung
-des Bundes
-
 kostenfrei
 5
 
 100
+
+3.1.3
+
+Die übrigen Gebühren des
+Zivilstandsdienstes richten sich
+nach der Gebührenverordnung
+des Bundes
 
 3.2 [Eingefügt am 23. 5. 2012]
 
@@ -5105,8 +5114,8 @@ Erstellung einer Ausweiskopie
 5.
 
 Amt für Bevölkerungsschutz,
-Sport und Militär [Titel Fassung
-vom 17. 9. 2003]
+Sport und Militär [Fassung vom
+11. 12. 2013]
 
 5.1
 
@@ -5117,54 +5126,44 @@ TWP 1984»
 
 5.1.1
 
-pro Schutzraum bis 13 SP
+pro Schutzraum bis 100 SP
 
-5.1.2
+300
 
-pro Schutzraum von 14 bis 30 SP 300
+[Fassung vom 11. 12. 2013]
 
-5.1.3
+5.1.2 bis 5.1.4
 
-pro Schutzraum von 31 bis 50 SP 360
-
-5.1.4
-
-pro Schutzraum von 51 bis 100
-SP
-
-460
+... [Aufgehoben am 11. 12. 2013]
 
 5.1.5
 
-pro Schutzraum von 101 bis 200
-SP
+pro Schutzraum über 101 SP
 
-630
+600
+
+[Fassung vom 11. 12. 2013]
 
 5.1.6
 
-pro Schutzraum über 200 SP
-
-800
+... [Aufgehoben am 11. 12. 2013]
 
 5.2
 
-Prüfung von SchutzraumBaubewilligungsgesuchen nach
+Prüfung von Schutzraum1600
+Baubewilligungsgesuchen nach
 den «Technischen Weisungen für
 spezielle Schutzräume, TWS
-1982»
+1982», pro Schutzraum [Fassung
+vom 11. 12. 2013]
 
 5.2.1
 
-pro Schutzraum bis 150 SP
-
-1600
+... [Aufgehoben am 11. 12. 2013]
 
 5.2.2
 
-pro Schutzraum über 150 SP
-
-2100
+... [Aufgehoben am 11. 12. 2013]
 
 5.3
 
@@ -5176,59 +5175,45 @@ privaten Schutzraumbau, TWP
 
 5.3.1
 
-pro Schutzraum bis 13 SP
+pro Schutzraum bis 100 SP
 
-5.3.2
+120
 
-pro Schutzraum von 14 bis 30 SP 120
+[Fassung vom 11. 12. 2013]
 
-5.3.3
+5.3.2 – 5.3.4
 
-pro Schutzraum von 31 bis 50 SP 160
-
-5.3.4
-
-pro Schutzraum von 51 bis 100
-SP
-
-210
+... [Aufgehoben am 11. 12. 2013]
 
 5.3.5
 
-pro Schutzraum von 101 bis 200
-SP
+pro Schutzraum über 101 SP
 
-270
+250
+
+[Fassung vom 11. 12. 2013]
 
 5.3.6
 
-pro Schutzraum über 200 SP
-
-410
+... [Aufgehoben am 11. 12. 2013]
 
 5.4
 
 Abnahme der fertiggestellten
+800
 Schutzräume nach den
 «Technischen Weisungen für
 spezielle Schutzräume, TWS
-1982»
+1982», pro Schutzraum [Fassung
+vom 11. 12. 2013]
 
 5.4.1
 
-pro Schutzraum bis 150 SP
-
-250
-
-100
-
-800
+... [Aufgehoben am 11. 12. 2013]
 
 5.4.2
 
-pro Schutzraum über 150 SP
-
-1000
+... [Aufgehoben am 11. 12. 2013]
 
 5.5
 
@@ -5253,6 +5238,17 @@ Gesuch
 
 5.8
 
+Prüfung von
+210
+Schutzraumanpassungsgesuchen,
+pro Gesuch [Fassung vom 11. 12.
+
+210
+
+2013]
+
+5.9
+
 Keine Gebühren werden erhoben
 für den baulichen Zivilschutz
 betreffend Gesuche von Bund,
@@ -5262,7 +5258,7 @@ privaten Heimen mit mehrheitlich
 öffentlicher Beteiligung sowie für
 freiwillige Massnahmen.
 
-5.9 [Eingefügt am 25. 10. 2006]
+5.10
 
 Abnahme und
 200
@@ -5271,14 +5267,22 @@ Sperrung, teilweise Sperrung und
 Aufhebung von stationären
 Sportschiessanlagen, pro Anlage
 
-5.10 [Eingefügt am 25. 10. 2006]
+5.11
 
 Betriebsgenehmigung von
 50
 temporären Sportschiessanlagen,
 pro Anlage
 
-210
+5.12 [Eingefügt am 11.12.2013]
+
+Bearbeitung von
+Plausibilitätsprüfungen, ab dem
+dritten Fall pro
+Zivilschutzorganisation und Jahr,
+pro Stellungnahme
+
+100
 
 Anhang VB [Fassung vom 22. 1. 2003]
 Gebührentarif des Strassenverkehrs- und Schifffahrtsamtes (SVSA)
@@ -5307,6 +5311,8 @@ C1E und D1E (ganze Prüfung,
 Teilprüfung, Kategorie A1 einzeln
 oder in Zweiergruppen)
 
+80.– bis 400.–
+
 1.1.3
 
 Spezialkategorien F, G, M,
@@ -5323,8 +5329,6 @@ Schiffsführerinnen und -führer
 1.2.1
 
 Kategorien A, D und E
-
-80.– bis 400.–
 
 100.– bis 300.–
 
@@ -5560,6 +5564,8 @@ körperlich Behinderte
 
 Schiffsprüfungen
 
+gebührenfrei
+
 1.11.1
 
 Abnahmeprüfung, Sonderprüfung,
@@ -5572,10 +5578,6 @@ a
 
 Vergnügungsschiffe und
 Sportboote
-
-gebührenfrei
-
-50.– bis 300.–
 
 b
 
@@ -5591,6 +5593,8 @@ Schiffe besonderer Bauart
 d
 
 Geräuschmessung
+
+50.– bis 300.–
 
 150.– bis 750.–
 
@@ -5709,7 +5713,6 @@ Fahrlehrer
 3.1.1
 
 Behandlung eines Gesuches
-
 a
 
 um Erteilung eines
@@ -5892,19 +5895,19 @@ Tageskontrollschildern
 Behandlung eines Gesuches um
 Erteilung eines
 Kollektivfahrzeugausweises
-
-3.2.11
-
 a
 
 für Motorfahrzeuge und
 Anhänger
 
+200.– bis 1000.–
+
 b
+3.2.11
+
+3.2.12
 
 für Schiffe
-
-200.– bis 1000.–
 
 100.– bis 500.–
 
@@ -5923,8 +5926,6 @@ für Schiffe
 200.– bis 1000.–
 
 100.– bis 500.–
-
-3.2.12
 
 Andere, in diesem Tarif nicht
 ausdrücklich erwähnte Ausweise,
@@ -6006,6 +6007,10 @@ b
 Veranstaltungen sowie
 Mehrkämpfe
 
+70.– bis 350.–
+
+100.– bis 500.–
+
 c
 
 motorsportliche
@@ -6021,16 +6026,6 @@ e
 
 nautische Veranstaltungen
 
-70.– bis 350.–
-
-100.– bis 500.–
-
-100.– bis 500.–
-
-200.– bis 1000.–
-
-150.– bis 750.–
-
 f
 
 nautische Bewilligungen
@@ -6041,6 +6036,12 @@ Zuschlag für aufwändige
 Korrespondenzen,
 Besichtigungen oder
 Besprechungen [Eingefügt
+
+100.– bis 500.–
+
+200.– bis 1000.–
+
+150.– bis 750.–
 
 150.– bis 750.–
 100.– bis 500.–
@@ -6107,17 +6108,13 @@ vom 11. 1. 2012]
 
 bb Ausnahme Breite und Höhe
 pro weiter 25 cm
+
+10.– bis 40.–
+
 cc Ausnahme Länge pro
 weitere 5 m
 dd Überhang vorne und/oder
 hinten
-
-10.– bis 40.–
-
-10.– bis 40.–
-
-10.– bis 40.–
-
 ee pro zusätzliche Strecke
 oder Fahrt
 
@@ -6145,6 +6142,10 @@ f
 
 Sonderverarbeitung zu spät
 eingereichter Gesuche
+
+10.– bis 40.–
+
+10.– bis 40.–
 
 10.– bis 40.–
 
@@ -6204,6 +6205,9 @@ b
 
 mit mittlerem Aufwand
 
+50.– bis 250.–
+200.– bis 1000.–
+
 c
 
 mit grossem Aufwand
@@ -6220,12 +6224,6 @@ Versuchsfahrten
 
 Kontrollschilder und Kennzeichen
 
-50.– bis 250.–
-200.– bis 1000.–
-500.– bis 2000.–
-
-200.– bis 1000.–
-
 3.4.1
 
 Abgabe oder Ersatz von
@@ -6240,6 +6238,10 @@ Einzelschild
 b
 
 Schilderpaar
+
+500.– bis 2000.–
+
+200.– bis 1000.–
 
 10.– bis 50.–
 20.– bis 100.–
@@ -6288,11 +6290,6 @@ Kontrollschildern infolge
 Erbgangs bei gleich
 bleibender Kombination
 Fahrzeug/Kontrollschildnummer.)
-
-100.– bis 300.–
-
-50.– bis 250.–
-
 [Fassung vom 12. 8. 2009]
 
 3.4.5
@@ -6303,6 +6300,10 @@ Fahrzeug/Kontrollschildnummer.)
 
 ... [Aufgehoben am 20. 8. 2008]
 
+100.– bis 300.–
+
+50.– bis 250.–
+
 3.4.7 [Eingefügt am 25. 10. 2006] Zuschlag bei Expressbehandlung 10.– bis 50.–
 von Kontrollschilderbestellungen
 3.4.8 [Eingefügt am 12. 8. 2009]
@@ -6311,13 +6312,13 @@ Rücktritt nach einem OnlineKontrollschildererwerb (Art. 26a
 StrVV) bei einem Erwerbsbetrag
 ab CHF 500.–
 
-3.5
-
-... [Aufgehoben am 20. 8. 2008]
-
 5 bis 15 Prozent des
 Erwerbsbetrages,
 mindestens 50.–
+
+3.5
+
+... [Aufgehoben am 20. 8. 2008]
 
 3.6
 
@@ -6421,11 +6422,11 @@ VZV oder
 Weiterbildungskurs für
 Fahrzeugführerinnen und führer
 
-100.– bis 400.–
-
 b
 
 Ausbleibegebühr
+
+100.– bis 400.–
 
 100.– bis 400.–
 
@@ -6521,7 +6522,6 @@ empfangsbedürftiger
 Postsendungen oder zur
 Vornahme besonderer
 Abklärungen
-
 4.4.3
 
 Andere
@@ -6609,13 +6609,13 @@ b
 grosse Anzahl einfacher
 und komplexer Abfragen
 
-20.– bis 100.–
-
-nach Aufwand
-
 Besonderer Bezugsaufwand bei
 Verkehrssteuern und Gebühren
 [Fassung vom 12. 8. 2009]
+
+20.– bis 100.–
+
+nach Aufwand
 
 a
 
@@ -6632,14 +6632,14 @@ Stundungsgesuchen bei
 Fahrzeughaltern mit
 grossem Fahrzeugbestand
 
-10.– bis 50.–
-
-100.– bis 500.–
-
 c
 
 schriftliche Androhung
 einer Betreibung [Eingefügt
+
+10.– bis 50.–
+
+100.– bis 500.–
 
 30.– bis 150.–
 
@@ -6723,6 +6723,9 @@ Gebührenreduktion und
 Gebührenerlass [Titel Fassung
 vom 12. 8. 2009]
 
+10.– bis 50.–
+nach Aufwand
+
 6.1
 
 Die Gebühren dieses Anhangs
@@ -6733,9 +6736,6 @@ Organisation mit dauerndem oder
 vorübergehendem
 gemeinnützigem oder
 wohltätigem Zweck erfolgt.
-
-10.– bis 50.–
-nach Aufwand
 
 6.2 [Eingefügt am 12. 8. 2009]
 
@@ -6991,6 +6991,10 @@ Spezialfahrzeuge pro Kilometer
 
 2.5
 
+60
+
+1000
+
 3.2.4
 
 Betriebsstunden
@@ -7012,10 +7016,6 @@ geregelt)
 3.3
 
 Boote
-
-60
-
-1000
 
 3.3.1
 
@@ -7154,8 +7154,6 @@ Aufschaltgebühr inkl. Erstellung
 des Einsatzdispositives, exkl.
 Brandalarmsysteme
 
-600
-
 4.3
 
 Gebühr für Fehlalarme (ohne
@@ -7221,6 +7219,8 @@ Ausweisverlustmeldung
 Herausgabe von Akten an
 Versicherungsgesellschaften
 
+600
+
 10 bis 80
 
 5.2
@@ -7257,6 +7257,10 @@ die vollumfängliche
 Gebührenerhebung offensichtlich
 zu unbilliger Härte führen würde
 
+40
+
+20
+
 6.1.2
 
 die Amtshandlung für eine
@@ -7264,10 +7268,6 @@ Organisation mit dauerndem oder
 vorübergehendem
 gemeinnützigen oder wohltätigen
 Zweck erfolgt
-
-40
-
-20
 
 6.1.3
 
@@ -7352,6 +7352,7 @@ Franken
 Bearbeitung von
 Fristerstreckungsgesuchen in
 Steuersachen [Fassung vom 27.
+11. 2002]
 
 gebührenfrei
 
@@ -7364,8 +7365,6 @@ gebührenfrei
 50 bis 1000
 
 5 bis 300
-
-11. 2002]
 
 2.6
 
@@ -7498,7 +7497,6 @@ Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag bere
 Multiplikation des in Artikel 4 vom allgemeinen Teil angegebenen Wertes. Für Gebühren nach Zeitaufwand
 ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
-
 1.
 
 Generalsekretariat
@@ -7631,6 +7629,10 @@ Verweis
 Berufsmaturitätsschulen für
 gelernte Berufsleute
 
+250
+
+50 bis 100
+
 3.4.1
 
 Einschreibung
@@ -7647,10 +7649,6 @@ Abschlussprüfung
 
 Duplikate von Diplomen und
 Ausweisen
-
-50 bis 100
-
-250
 
 50 bis 100
 
@@ -7926,6 +7924,7 @@ Nach Mietvertrag
 Anhang VIII
 Gebührentarif der Bau-, Verkehrs- und Energiedirektion
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch
+
 Multiplikation des in Artikel 4 vom allgemeinen Teil angegebenen Wertes. Für Gebühren nach Zeitaufwand
 ist Artikel 8 des allgemeinen Teils anzuwenden.
 Die detaillierten Abstufungen innerhalb der angegebenen Gebührenrahmen werden nach sachlichen
@@ -7933,7 +7932,6 @@ Kriterien durch die Fachämter vorgenommen. Für weitere, nur in Einzelfällen a
 der nachfolgenden Zusammenstellung nicht einzeln aufgeführte Gebührentatbestände, werden die Kosten
 nach dem effektiv entstehenden Aufwand berechnet.
 Die Gebühren der nicht aufgeführten Ämter der Bau-, Verkehrs- und Energiedirektion richten sich nach
-
 dem allgemeinen Teil der Gebührenverordnung.
 Taxpunkte
 1.
@@ -8022,6 +8020,9 @@ Toleranzstufen 1 und 2
 
 Toleranzstufe 3
 
+16
+4
+
 -
 
 Toleranzstufen 4 und 5
@@ -8030,13 +8031,10 @@ d
 
 Informationsebene Höhen
 
-gemäss Tarif des Bundesamtes für
-Landestopografie (swisstopo)
-
-16
-4
 1
 
+gemäss Tarif des Bundesamtes für
+Landestopografie (swisstopo)
 e
 
 Gebäudeadressen [Eingefügt
@@ -8117,14 +8115,6 @@ Toleranzstufe 3
 
 Toleranzstufen 4 und 5
 
-c
-
-Informationsebene
-Bodenbedeckung,
-Einzelobjekte, Rohrleitungen,
-Hoheitsgrenzen, dauernde
-Bodenverschiebungen,
-
 1.2
 0.4
 0.1
@@ -8133,6 +8123,13 @@ Bodenverschiebungen,
 0.6
 0.15
 
+c
+
+Informationsebene
+Bodenbedeckung,
+Einzelobjekte, Rohrleitungen,
+Hoheitsgrenzen, dauernde
+Bodenverschiebungen,
 [Fassung vom 22. 9. 2010]
 
 -
@@ -8143,9 +8140,6 @@ Toleranzstufen 1 und 2
 
 Toleranzstufe 3
 
-2.4
-0.8
-
 -
 
 Toleranzstufen 4 und 5
@@ -8154,6 +8148,9 @@ d
 
 Informationsebene Höhen
 
+2.4
+
+0.8
 0.2
 
 gemäss Tarif des Bundesamtes für
@@ -8212,6 +8209,8 @@ oder wenn sich der Bezüger namhaft
 an der Erstellung der Amtlichen
 Vermessung beteiligt hat.
 
+gebührenfrei
+
 2.1.6
 
 Gebühren nach Ziffer 2.1.3 können
@@ -8231,9 +8230,6 @@ Vorschriften des Bundes.
 
 Geografische Daten in numerischer
 Form
-
-gebührenfrei
-
 a
 
 erster Datensatz pro
@@ -8303,11 +8299,12 @@ b
 
 Gebäudeversicherung
 
+5 000
+
 c
 
 Gemeinden
 
-5 000
 v
 
 Bemessungsgrundlage bildet die
@@ -8464,9 +8461,9 @@ Gebühr pro heruntergeladenen
 Auszug
 d
 
-8
-
 Behörden des Bundes
+
+8
 
 Elektronischer Auszug von
 Grundbuchdaten ohne Nutzung des
@@ -8491,8 +8488,8 @@ Vorgefertigte Druckerzeugnisse
 2.8
 
 Spezialarbeiten
-
 Bearbeitungskosten pro Stunde
+
 2.9
 
 2.10
@@ -8519,6 +8516,7 @@ Bezug der
 Ausschreibungsunterlagen
 
 500 bis 2 500
+
 bis 2 Prozent des
 Vergabepreises
 100 bis 500
@@ -8585,14 +8583,13 @@ Abfall [Fassung vom 29. 10. 2008]
 3.1
 
 Subventionsrückforderungen
+[Fassung vom 9. 11. 2011]
 
 50
 
 10
 
 120 bis 580
-
-[Fassung vom 9. 11. 2011]
 
 3.2
 
@@ -8610,9 +8607,10 @@ nach Wasserversorgungsgesetz
 nach WVG sowie Nutzung der
 Wasserkräfte und Gebrauchswasser
 nach Wassernutzungsgesetz (WNG)
-[Fassung vom 4. 5. 2011]
 
 120 bis 580
+
+[Fassung vom 4. 5. 2011]
 
 3.3.1
 
@@ -8690,8 +8688,6 @@ Wasserbaubewilligungen,
 Wasserbaupolizeibewilligungen:
 [Fassung vom 9. 11. 2011]
 
-3.3.8
-
 a
 
 Pauschal-/Grundgebühr
@@ -8700,10 +8696,13 @@ b
 
 Bearbeitungsgebühr
 
-Spezialfälle im öffentlichen Interesse
-
 138
 120 bis 2300
+
+3.3.8
+
+Spezialfälle im öffentlichen Interesse
+
 gebührenfrei
 
 [Fassung vom 4. 5. 2011]
@@ -8728,14 +8727,13 @@ b
 
 mit Benützung Ladekran
 
-290
-360
-
 c
 
 mit Benützung Ladekran und
 Abstützrohren.
 
+290
+360
 390
 
 Langzeiteinsätze können pauschal
@@ -8786,8 +8784,6 @@ Umstellungen der Wehrtore aufgrund
 spezieller Begehren [Fassung vom 9.
 11. 2011]
 
-3.6
-
 a
 
 Grundpauschale
@@ -8817,6 +8813,8 @@ Uhr)
 170
 
 230
+
+3.6
 
 Bohrbewilligungen (ohne
 gebührenfrei
@@ -8906,17 +8904,9 @@ Bewilligungen für
 Gemeindesammelstellen
 
 Materialentnahmen (pro 100 m3)
-Die Gebühr beträgt mindestens 500,
-maximal 20 000 Taxpunkte
-
-3.11 [Fassung vom 9. 11.
-2011]
-
-Tankanlagen
 
 230 bis 580
 230 bis 920
-
 350 bis 920
 120 bis 920
 
@@ -8931,6 +8921,14 @@ Tankanlagen
 120 bis 350
 
 2 bis 6
+
+Die Gebühr beträgt mindestens 500,
+maximal 20 000 Taxpunkte
+3.11 [Fassung vom 9. 11.
+
+Tankanlagen
+
+2011]
 
 a
 
@@ -9001,6 +8999,15 @@ Untersuchungsmethoden
 geändert, sind die Ansätze
 sinngemäss anzupassen.
 
+130 bis 3100
+
+290
+
+350
+120
+
+0,2 bis 0,6
+
 c
 
 Gebühren für neue
@@ -9010,15 +9017,6 @@ Erläuterungen zu den
 zahlenmässigen Ergebnissen
 werden dem Aufwand
 entsprechend festgesetzt.
-
-130 bis 3100
-
-290
-
-350
-120
-
-0,2 bis 0,6
 
 d
 
@@ -9090,7 +9088,6 @@ Bearbeitungsgebühr
 b
 
 Wasserbaupolizeibewilligungen
-
 120
 –
 
@@ -10321,3 +10318,5 @@ zur eidgenössischen Verordnung über den Kataster der öffentlich-rechtlichen E
 BAG 13–80 (Art. 9), in Kraft am 1. 1. 2014
 16.10.2013 V
 Kantonale Waldverordnung, BAG 13–83 (II.), in Kraft am 1. 1. 2014
+11.12.2013 V
+BAG 14–15, in Kraft am 1. 3. 2014
