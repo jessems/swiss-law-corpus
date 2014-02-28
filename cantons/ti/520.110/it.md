@@ -3,15 +3,17 @@ jurisdiction: "TI"
 number: "520.110"
 title: "Regolamento sulla protezione civile"
 lang: "it"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/129648/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/129653/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23070"
 format: "pdf"
 ---
 
-1.5.4.1.1
+520.110
+
 Regolamento
-sulla protezione civile (RPCi)
+sulla protezione civile
+(RPCi)
 (del 3 giugno 2008)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
@@ -54,26 +56,23 @@ Art. 3
 protezione civile) nelle forme previste dalla legge.
 2I comprensori delle Regioni di protezione civile sono i seguenti:
 a) Regione TreValli: Distretti di Riviera, Leventina e Blenio;
-1
-b) Regione Bellinzonese: Distretto di Bellinzona, escluso il Comune di Isone;
+b) Regione Bellinzonese: Distretto di Bellinzona, escluso il Comune di Isone;1
 c) Regione Locarno e Vallemaggia: Distretti di Locarno e Vallemaggia;
 d) Regione Lugano-Campagna: Circoli della Magliasina, Sessa, Breno, Capriasca, Taverne e
-2
-Agno, escluso il Comune di Muzzano, Comuni di Cadempino, Cureglia, Lamone e Isone;
+Agno, escluso il Comune di Muzzano, Comuni di Cadempino, Cureglia, Lamone e Isone;2
 e) Regione Lugano-Città: Comuni di Lugano e Muzzano, Circoli di Paradiso e Vezia, esclusi i
-3
-Comuni di Cadempino, Cureglia e Lamone;
-f) Regione Mendrisiotto: Distretto di Mendrisio e Circolo del Ceresio.
+Comuni di Cadempino, Cureglia e Lamone;3
+Lett. modificata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
+Lett. modificata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
+3 Lett. modificata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
+1
+2
+
 1
 
-Lett. modificata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
-Lett. modificata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
-3
-Lett. modificata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
-2
-
+520.110
+f) Regione Mendrisiotto: Distretto di Mendrisio e Circolo del Ceresio.
 3Le Regioni suddividono il loro territorio tenendo conto delle direttive federali e cantonali.
-
 b. Compiti
 Art. 4
 La Regione esercita tutte le attribuzioni che la legge assegna ai Comuni, riservato
@@ -136,13 +135,16 @@ tra le parti.
 3Al Comune sono inoltre assegnati i compiti seguenti:
 a) allarmare la popolazione in tempo di pace;
 b) comunicare alla Regione le mutazioni del controllo degli abitanti concernenti i militi;
-c) effettuare tempestivamente i controlli richiesti dalla Regione per gli assenti ingiustificati dai
-servizi;
+2
 
+520.110
+c)
 d)
 e)
 f)
 
+effettuare tempestivamente i controlli richiesti dalla Regione per gli assenti ingiustificati dai
+servizi;
 segnalare al Dipartimento ogni modifica o variante effettuata dal proprietario nella
 realizzazione del progetto di costruzione per il quale è stata rilasciata la licenza edilizia;
 segnalare al Dipartimento tutte le notifiche concernenti gli interventi edili che i proprietari di
@@ -150,20 +152,16 @@ edifici intendono effettuare;
 segnalare al Dipartimento ogni abuso in materia di edilizia di protezione civile.
 
 Conferenza dei Presidenti e dei Comandanti
-4
-delle Regioni di protezione civile
-5
+delle Regioni di protezione civile4
 1Il Dipartimento e le Regioni costituiscono la Conferenza dei Presidenti e dei
-Art. 8
+Art. 85
 Comandanti delle Regioni di protezione civile.
 2La Conferenza è presieduta dal Direttore del Dipartimento e si riunisce almeno una volta all’anno
 per discutere temi di portata generale.
 Commissione cantonale di protezione civile
-6
-(CCPCi)
-7
+(CCPCi)6
 1Il Dipartimento nomina una Commissione cantonale di protezione civile per l’esame di
-Art. 9
+Art. 97
 problemi generali e ne definisce compiti e competenze.
 2La Commissione cantonale è composta dal Capo sezione del militare e della protezione della
 popolazione e dai Comandanti delle Regioni di protezione civile.
@@ -190,9 +188,7 @@ legge federale del 4 ottobre 2002 sulla protezione della popolazione e sulla pro
 (LPPC).
 Istruzione
 (art. 15 LPCi)
-8
-1La formazione dei militi incorporati nella protezione civile si compone dei seguenti
-Art. 13
+Art. 138 1La formazione dei militi incorporati nella protezione civile si compone dei seguenti
 moduli:
 istruzione di base;
 istruzione specialistica;
@@ -200,25 +196,23 @@ istruzione complementare per specialisti;
 istruzione quadri.
 2Non esiste il diritto ad accedere automaticamente all’istruzione specialistica.
 3Il Dipartimento stabilisce i contenuti dell’istruzione e ne sorveglia l’esecuzione.
+
+Nota marginale modificata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
+Art. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
+6 Nota marginale modificata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
+7 Art. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
+8 Art. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
+4
+5
+
+3
+
+520.110
 Cambiamenti di funzione e di incorporazione
 1La Regione può richiedere all’ufficiale di reclutamento di modificare la funzione iniziale
 Art. 14
-9
-del milite fino al termine dell’istruzione di base.
-4
-
-Nota marginale modificata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
-Art. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
-6
-Nota marginale modificata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
-7
-Art. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
-8
-Art. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
-5
-
+del milite fino al termine dell’istruzione di base.9
 2Il cambiamento di Regione avviene per decisione delle Regioni interessate, con comunicazione al
-
 Dipartimento.
 Capitolo quarto
 Formazioni specialistiche e di intervento
@@ -230,16 +224,11 @@ formazioni di primo scaglione sono costituite dai primi elementi necessari all�
 3Il Dipartimento emana le necessarie disposizioni per l’istruzione, l’equipaggiamento e le
 attrezzature speciali.
 Costi
-
-10
-
-1I costi per il finanziamento di quanto previsto dall’art. 48 cpv. 1 LPCi sono ripartiti tra
-Art. 16
+Art. 1610 1I costi per il finanziamento di quanto previsto dall’art. 48 cpv. 1 LPCi sono ripartiti tra
 Regioni e Cantone dando priorità alle formazioni di primo intervento.
 2I costi per l’impiego ordinato dalla Regione di protezione civile sono a carico di quest’ultima, quelli
 ordinati dal Cantone o da altre Regioni, al di fuori del comprensorio regionale sono, per principio, a
 carico di chi ha ordinato l’intervento; in casi eccezionali, il Cantone può assumersi tali oneri.
-
 Partecipazioni agli Stati maggiori (SM)
 Art. 17
 I militi della protezione civile possono essere chiamati, previo accordo con le Regioni, a
@@ -254,8 +243,7 @@ Costruzioni protette
 Zone di valutazione
 1La raccolta dei dati e la determinazione delle zone di valutazione sono aggiornate di
 Art. 19
-11
-regola ogni cinque anni.
+regola ogni cinque anni.11
 2Le zone di valutazione possono essere in casi eccezionali estese oltre i confini comunali se
 attraverso questa operazione si ottiene una compensazione ottimale dei posti protetti.
 3Il fabbisogno di posti protetti nelle zone di valutazione è coperto quando esiste un posto protetto
@@ -274,18 +262,23 @@ Sopralluoghi
 Art. 21
 da funzionari cantonali e regionali così come da militi della protezione civile per il controllo dei
 rifugi e delle sirene d’allarme.
-2Le persone che effettuano il controllo devono essere in possesso di un documento di
-legittimazione.
-3Il proprietario e il possessore dell’edificio devono essere preventivamente avvisati e possono
-presenziare al sopralluogo.
-9
 
 Cpv. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
 Art. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
-11
-Cpv. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
+11 Cpv. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
+9
+
 10
 
+4
+
+520.110
+2Le
+
+persone che effettuano il controllo devono essere in possesso di un documento di
+legittimazione.
+3Il proprietario e il possessore dell’edificio devono essere preventivamente avvisati e possono
+presenziare al sopralluogo.
 Raggruppamento di rifugi
 Art. 22
 Per assicurare entro un congruo termine la realizzazione di rifugi collettivi, il proprietario
@@ -332,50 +325,41 @@ costruzione e è incassata dal Cantone.
 tassa di decisione.
 3La tassa per ogni collaudo è dovuta dal proprietario dell’immobile alla Regione che ne esegue il
 collaudo.
-12
-
-Capitolo quinto bis
+Capitolo quinto bis12
 Sistemi di allarme
-
 Impianti di allarme combinati
 (art. 28a LPCi)
-13
-Art. 28a I costi generati dagli impianti di allarme combinati saranno sopportati metà ciascuno
+Art. 28a13 I costi generati dagli impianti di allarme combinati saranno sopportati metà ciascuno
 dalla Regione e dal gestore degli impianti di accumulazione.
-Capitolo sesto
-Contributi sostitutivi
-
 12
 13
 
 Capitolo introdotto dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
 Art. introdotto dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
+5
 
+520.110
+
+Capitolo sesto
+Contributi sostitutivi
 Ammontare e Incasso
 (art. 35 cpv. 1 LPCi)
-14
-1Il Dipartimento fissa l’ammontare dei contributi sostitutivi.
-Art. 29
+Art. 2914 1Il Dipartimento fissa l’ammontare dei contributi sostitutivi.
 2Il Dipartimento fissa all’inizio di ogni anno i contributi sostitutivi a dipendenza del numero dei posti
 protetti obbligatori dei rifugi e ne dà pubblicazione sul Foglio ufficiale.
-3La fatturazione e l’incasso dei contributi sono compito del Cantone. 15
+3La fatturazione e l’incasso dei contributi sono compito del Cantone.15
 4…16
 Impiego
-17
-(art. 36 LPCi)
+(art. 36 LPCi)17
 Art. 30
 L’impiego dei contributi sostitutivi deve essere approvato e autorizzato dal
 Dipartimento, il quale tiene il controllo dei contributi sostitutivi incassati, conservati e spesi.
 Utilizzo per altri scopi di protezione civile
-18
-(art. 36 LPCi)
-19
-Art. 31
-Il Dipartimento definisce le priorità sull’impiego dei contributi sostitutivi per altri scopi di
+(art. 36 LPCi)18
+Art. 3119 Il Dipartimento definisce le priorità sull’impiego dei contributi sostitutivi per altri scopi di
 protezione civile.
 Utilizzo dei fondi
-20
-Art. 31a 1Per i rifugi pubblici e il rinnovo dei rifugi obbligatori, i fondi sono prelevati
+Art. 31a20 1Per i rifugi pubblici e il rinnovo dei rifugi obbligatori, i fondi sono prelevati
 sussidiariamente:
 a) dal conto contributi sostitutivi della Regione di PCi versati nel Comune dove è ubicato il
 rifugio;
@@ -393,13 +377,6 @@ c) dai mezzi propri della Regione interessata.
 3Per gli altri scopi di PCi a favore del Cantone, i fondi sono prelevati sussidiariamente:
 a) dal Fondo contributi sostitutivi del Cantone dall’importo disponibile;
 b) dai mezzi propri del Cantone.
-Modalità di impiego dei contributi sostitutivi
-1I contributi sostitutivi sono versati al beneficiario in base all’avanzamento dei lavori o
-Art. 32
-dietro fattura controllata e accettata.
-2L’ultima rata è versata di regola al termine della prestazione riconosciuta e dopo l’approvazione
-della liquidazione finale.
-14
 
 Norma transitoria introdotta dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
 Norma transitoria dell’articolo 29
@@ -412,25 +389,28 @@ dicembre 2013; il riversamento ha luogo entro il 30 giugno 2014. Per gli anni se
 del 2018, il riversamento avrà luogo ogni anno entro il 30 giugno.
 3Le Regioni riversano al Cantone i contributi sostitutivi decisi tra il 1° gennaio 2012 e il 31 dicembre
 2013; il riversamento, di cui al cpv. 2, ha luogo entro ogni 30 luglio.
-15
-Cpv. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
-16
-Cpv. abrogato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
-17
-Nota marginale modificata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
-18
-Nota marginale modificata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
-19
-Art. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
-20
-Art. introdotto dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
+15 Cpv. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
+16 Cpv. abrogato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
+17 Nota marginale modificata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
+18 Nota marginale modificata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
+19 Art. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
+20 Art. introdotto dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
+14
 
+6
+
+520.110
+Modalità di impiego dei contributi sostitutivi
+1I contributi sostitutivi sono versati al beneficiario in base all’avanzamento dei lavori o
+Art. 32
+dietro fattura controllata e accettata.
+2L’ultima rata è versata di regola al termine della prestazione riconosciuta e dopo l’approvazione
+della liquidazione finale.
 Rimedi di diritto
-1Contro le decisioni in materia di contributi sostitutivi è data facoltà di reclamo al
-Art. 33
-Dipartimento entro il termine di 15 giorni dalla notificazione.
-2Contro la decisione su reclamo è data facoltà di ricorso al Consiglio di Stato entro il termine di 15
-giorni dalla notificazione.
+Art. 3321 1Contro le decisioni in materia di contributi sostitutivi è data facoltà di reclamo al
+Dipartimento entro il termine di 30 giorni.
+2Contro la decisione su reclamo è data facoltà di ricorso al Consiglio di Stato entro il termine di 30
+giorni dalla notifica.
 Capitolo settimo
 Surrogazione
 Inadempienza del Comune e della Regione
@@ -448,8 +428,7 @@ Dipartimento fissa un congruo termine per la realizzazione delle misure corretti
 2Se il termine assegnato scade infruttuosamente, il Dipartimento adotta le misure necessarie.
 3Le spese sono a carico del proprietario.
 4Se la realizzazione del rifugio non è più possibile, il proprietario è tenuto a versare al Cantone il
-21
-contributo sostitutivo e l’eventuale multa.
+contributo sostitutivo e l’eventuale multa.22
 5Rimane riservato il procedimento penale.
 Capitolo ottavo
 Disposizioni finali
@@ -466,5 +445,8 @@ esecutivi ed entra in vigore il 1° luglio 2008.
 Pubblicato nel BU 2008, 320.
 
 21
+22
 
+Art. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 115.
 Cpv. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 561.
+7
