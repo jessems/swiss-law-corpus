@@ -5,17 +5,17 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/515"
 title: "Règlement du Conseil des États du 20 juin 2003 (RCE)"
 short: "RCE"
 lang: "fr"
-version: "2013-11-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20131125/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-515-20131125-fr-pdf-a.pdf"
+version: "2014-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20140301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-515-20140301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-171.14
 Règlement du Conseil des Etats
-(RCE)
-du 20 juin 2003 (Etat le 25
 
-novembre 2013)
+171.14
+
+(RCE)
+du 20 juin 2003 (Etat le 1er mars 2014)
 
 Le Conseil des Etats,
 vu l’art. 36 de la loi du 13 décembre 2002 sur l’Assemblée fédérale
@@ -228,15 +228,16 @@ j.
 
 est compétent pour toutes autres questions touchant l’organisation et les règles de procédure du conseil.
 
+2 Le bureau entend les présidents des commissions avant de prendre une décision sur
+
+les points visés à l’al. 1, let. b, c et f.
+
 3
 
 171.14
 
 Assemblée fédérale
 
-2 Le bureau entend les présidents des commissions avant de prendre une décision sur
-
-les points visés à l’al. 1, let. b, c et f.
 3 Les députés peuvent contester les nominations prévues à l’al. 1, let. g, dans un dé-
 
 lai de trois jours et proposer la nomination d’un autre député; le conseil tranche.
@@ -263,7 +264,7 @@ l’énergie (CEATE);
 9. Commission de l’économie et des redevances (CER);
 10. Commission des institutions politiques (CIP);
 11. Commission des affaires juridiques (CAJ);
-12. ...3
+12.3 …
 2 Chaque commission permanente est composée de treize membres.4
 
 Art. 8
@@ -432,17 +433,17 @@ c.
 
 des motions d’ordre;
 
-R du Conseil des Etats
-
 d.
 
 des déclarations du Conseil fédéral;
 
+R du Conseil des Etats
+
 e.
 
-des autres objets visés par la loi ou par le présent règlement.
-
 171.14
+
+des autres objets visés par la loi ou par le présent règlement.
 
 2 Les commissions consultent les cantons sur l’applicabilité des actes de l’Assem-
 
@@ -450,7 +451,7 @@ blée fédérale, s’ils en font la demande.
 3 Une intervention peut être soumise à examen préalable si la commission compé-
 
 tente ou le conseil en décident ainsi.
-4 ...5
+4 …5
 
 Art. 18
 
@@ -607,15 +608,6 @@ La Commission des affaires juridiques a compétence pour examiner les requêtes
 visant à lever l’immunité d’un député ou d’un magistrat et les requêtes de nature
 analogue.
 
-Section 3
-
-Organisation des séances du conseil
-
-Art. 29
-
-Ordre du jour
-
-1 L’ordre du jour est communiqué:
 7
 
 8
@@ -638,6 +630,16 @@ matière d’examen des requêtes visant à lever l’immunité), en vigueur dep
 
 Assemblée fédérale
 
+Section 3
+
+Organisation des séances du conseil
+
+Art. 29
+
+Ordre du jour
+
+1 L’ordre du jour est communiqué:
+
 a.
 
 pour la première séance de la session: par lettre, avec le programme de la
@@ -655,32 +657,24 @@ Art. 30
 
 Procès-verbal
 
-1 Le secrétaire du conseil établit un procès-verbal de chaque séance, dans la langue
+1 Dans les cas prévus à l’art. 44, al. 2, le secrétaire du conseil établit un procès-
 
-du président. Ce procès-verbal indique:
+verbal dans la langue du président. Ce procès-verbal indique:
 a.
 
-les objets traités ou retirés de l’ordre du jour;
+les objets traités;
 
 b.
 
-le nom des orateurs;
+les propositions déposées;
 
 c.
 
-les propositions déposées;
+le résultat des votes et des élections;
 
 d.
 
-le résultat des votes et des élections;
-
-e.
-
-le nom des députés excusés;
-
-f.
-
-les communications faites par le président.
+le nom des députés excusés.10
 
 2 Le procès-verbal est soumis à l’approbation du président.
 
@@ -693,7 +687,7 @@ a.
 
 avant une élection, un vote sur l’ensemble, un vote final ou un vote sur une
 disposition dont l’adoption requiert l’approbation de la majorité des députés,
-conformément à l’art. 159, al. 3, de la Constitution10;
+conformément à l’art. 159, al. 3, de la Constitution11;
 
 b.
 
@@ -707,24 +701,27 @@ Présence
 2 Le député qui est empêché en informe le secrétaire du conseil, si possible avant la
 
 séance.
+
+10
+11
+
+10
+
+Nouvelle teneur selon le ch. I de la D du CE du 22 mars 2013 (Système de vote
+électronique), en vigueur depuis le 1er mars 2014 (RO 2014 251; FF 2012 8733).
+RS 101
+
+R du Conseil des Etats
+
 Art. 33
+
+171.14
 
 Tenue
 
 Toutes les personnes pénétrant dans la salle du conseil se présentent dans une tenue
 convenable.
-
-10
-
-10
-
-RS 101
-
-R du Conseil des Etats
-
 Art. 34
-
-171.14
 
 Rappel à l’ordre
 
@@ -789,7 +786,6 @@ Entrée en matière et discussion par article
 2 Il peut décider de procéder à l’examen d’un objet article par article, chapitre par
 
 chapitre ou en bloc.
-
 11
 
 171.14
@@ -816,10 +812,10 @@ Motion d’ordre
 champ.
 2 Lorsqu’une proposition de réexamen est déposée, le conseil se prononce sans
 
-discussion, après avoir donné à son auteur et, le cas échéant, à l’auteur d’une contreproposition, la possibilité de les développer brièvement.11
+discussion, après avoir donné à son auteur et, le cas échéant, à l’auteur d’une contreproposition, la possibilité de les développer brièvement.12
 3 Lorsque le conseil approuve une proposition de réexamen, il réexamine l’article ou
 
-le chapitre concerné. 12
+le chapitre concerné. 13
 Art. 40
 
 Clôture de la discussion
@@ -848,11 +844,9 @@ Art. 43
 Abstention et motivation du vote
 
 1 Aucun député n’est obligé de voter.
-2 Chaque député peut motiver brièvement son vote ou son abstention aussi bien
 
-avant le vote sur l’ensemble qu’avant le vote final sur un projet d’acte ou avant un
-11
 12
+13
 
 12
 
@@ -863,20 +857,106 @@ R du Conseil des Etats
 
 171.14
 
+2 Chaque député peut motiver brièvement son vote ou son abstention aussi bien
+
+avant le vote sur l’ensemble qu’avant le vote final sur un projet d’acte ou avant un
 vote sur une disposition dont l’adoption requiert l’approbation de la majorité des
-députés, conformément à l’art. 159, al. 3, de la Constitution13.
-Art. 44
+députés, conformément à l’art. 159, al. 3, de la Constitution14.
+Art. 4415
 
 Mode de scrutin
 
-Le vote a lieu à main levée.
+1 Chaque député vote de sa place, au moyen du système électronique.
+2 Lorsque les délibérations ont lieu à huis clos ou que le système électronique tombe
+
+en panne, le vote a lieu à main levée ou par appel nominal.
+Art. 44a16
+
+Saisie et publication des données relatives aux votes
+
+1 Le système de vote électronique compte et enregistre les suffrages exprimés à
+
+chaque scrutin.
+2 Les suffrages des députés et le résultat du vote sont affichés sur des panneaux
+
+électroniques.
+3 Le président communique le résultat du vote.
+4 Le résultat du vote est publié sous la forme d’une liste nominative:
+
+a.
+
+lorsqu’il s’agit d’un vote sur l’ensemble;
+
+b.
+
+lorsqu’il s’agit d’un vote final;
+
+c.
+
+lorsqu’il s’agit d’un vote sur une disposition dont l’adoption requiert
+l’approbation de la majorité des députés, conformément à l’art. 159, al. 3, de
+la Constitution17;
+
+d.
+
+lorsque dix députés au moins en font la demande.
+
+5 Pour chacun des députés, une des mentions suivantes figure sur la liste nominative:
+
+a.
+
+oui;
+
+b.
+
+non;
+
+c.
+
+abstention;
+
+d.
+
+n’a pas participé au vote;
+
+e.
+
+excusé.
+
+6 Le député qui, avant le début de la séance, a annoncé son absence pour une journée
+
+entière en raison d’un mandat qui lui a été confié par une délégation permanente au
+sens de l’art. 60 LParl ou pour cause de maternité, d’accident ou de maladie est
+considéré comme excusé.
+
+14
+15
+16
+17
+
+RS 101
+Nouvelle teneur selon le ch. I de la D du CE du 22 mars 2013 (Système de vote
+électronique), en vigueur depuis le 1er mars 2014 (RO 2014 251; FF 2012 8733).
+Introduit par le ch. ch. I de la D du CE du 22 mars 2013 (Système de vote électronique),
+en vigueur depuis le 1er mars 2014 (RO 2014 251; FF 2012 8733).
+RS 101
+
+13
+
+171.14
+
+Assemblée fédérale
+
+7 Le bureau peut autoriser, sur demande, l’exploitation scientifique des résultats des
+
+votes non publiés.
 Art. 45
 
-Détermination du résultat
+Vote à main levée18
 
-1 Lorsque le résultat d’un vote est évident, il n’est pas nécessaire de procéder au dé-
+1 Lorsqu’un vote a lieu à main levée selon l’art. 44, al. 2, et que son résultat est
 
-nombrement des voix.
+évident, le comptage des voix est facultatif.19
 2 Les voix et les abstentions sont toujours comptées:
 
 a.
@@ -891,18 +971,26 @@ c.
 
 lorsqu’il s’agit d’un vote sur une disposition dont l’adoption requiert
 l’approbation de la majorité des députés, conformément à l’art. 159, al. 3, de
-la Constitution14.
+la Constitution20.
 
-Art. 46
+Art. 4621
 
 Vote par appel nominal
 
-1 Le vote a lieu à l’appel nominal si dix députés au moins le demandent.
-2 Lorsqu’un vote a lieu par appel nominal, les députés répondent dans l’ordre alpha-
+1 Le vote a lieu par appel nominal selon l’art. 44, al. 2, si la demande en est faite au
 
-bétique et de leur place par «oui», «non» ou «abstention» à la question posée par le
-président.
+moyen d’une motion d’ordre approuvée par dix députés au moins.
+2 Lorsqu’un vote a lieu par appel nominal, le secrétaire du conseil procède à l’appel
+
+des députés par ordre alphabétique. Ces derniers répondent de leur place par «oui»,
+«non» ou «abstention» à la question posée par le président.
 3 Seules comptent les voix des députés qui ont répondu immédiatement à l’appel.
+4 Après chaque réponse, le secrétaire du conseil indique le total des voix que réunit
+
+la dernière opinion exprimée.
+5 Le résultat du vote est publié sous la forme d’une liste nominative, sauf en cas de
+
+délibération à huis clos.
 
 Chapitre 4
 
@@ -916,7 +1004,11 @@ Accès à la salle du conseil et aux salles adjacentes
 
 réservé:
 
-13
+18
+19
+20
+21
+
 14
 
 a.
@@ -927,6 +1019,18 @@ b.
 
 aux membres du Conseil fédéral et au chancelier de la Confédération;
 
+Nouvelle teneur selon le ch. I de la D du CE du 22 mars 2013 (Système de vote
+électronique), en vigueur depuis le 1er mars 2014 (RO 2014 251; FF 2012 8733).
+Nouvelle teneur selon le ch. I de la D du CE du 22 mars 2013 (Système de vote
+électronique), en vigueur depuis le 1er mars 2014 (RO 2014 251; FF 2012 8733)..
+RS 101
+Nouvelle teneur selon le ch. I de la D du CE du 22 mars 2013 (Système de vote
+électronique), en vigueur depuis le 1er mars 2014 (RO 2014 251; FF 2012 8733).
+
+R du Conseil des Etats
+
+171.14
+
 c.
 
 au membre du Tribunal fédéral qui représente les tribunaux de la Confédération pour les objets visés à l’art. 162, al. 2, LParl;
@@ -934,15 +1038,6 @@ au membre du Tribunal fédéral qui représente les tribunaux de la Confédérat
 d.
 
 aux collaborateurs des Services du Parlement, dans la mesure où leur fonction l’exige;
-
-RS 101
-RS 101
-
-13
-
-171.14
-
-Assemblée fédérale
 
 e.
 
@@ -995,17 +1090,23 @@ Art. 49
 
 Abrogation du droit en vigueur
 
-Le règlement du Conseil des Etats du 24 septembre 198615 est abrogé.
+Le règlement du Conseil des Etats du 24 septembre 198622 est abrogé.
+
+22
+
+[RO 1987 2, 1991 2340, 1994 2151, 1995 4360, 1997 1475, 1998 785, 1999 2614,
+2000 1 241]
+
+15
+
+171.14
 Art. 50
+
+Assemblée fédérale
 
 Entrée en vigueur
 
 Le présent règlement entre en vigueur le 1er décembre 2003 en même temps que la
 loi sur le Parlement.
 
-15
-
-14
-
-[RO 1987 2, 1991 2340, 1994 2151, 1995 4360, 1997 1475, 1998 785, 1999 2614,
-2000 1 241]
+16
