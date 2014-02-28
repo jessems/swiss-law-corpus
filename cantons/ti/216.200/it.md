@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "216.200"
 title: "Legge sulle tariffe per le operazioni nel Registro fondiario"
 lang: "it"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/127234/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/127238/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22729"
 format: "pdf"
 ---
@@ -67,8 +67,6 @@ o
 l’iscrizione viene richiesta entro l’anno, se l’ufficiale ha un serio motivo di ritenere trattarsi di
 un unico negozio giuridico, suddiviso con l’intenzione di sfuggire alla progressività.
 Determinazione della tassa
-
-1
 
 1
 
@@ -151,8 +149,6 @@ Nota marginale modificata dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 
 Art. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 75.
 2
 
-2
-
 c) Tassa proporzionale dell’1%
 Art. 14
 Nel caso di iscrizione di una donazione, inclusa la costituzione di una fondazione, è
@@ -230,8 +226,6 @@ Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 470; preced
 2009, 75.
 10
 Cpv. introdotto dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 75.
-
-3
 
 4In caso di fissazione di un canone periodico, l’imposizione avviene sulla base della somma delle
 
@@ -323,8 +317,6 @@ Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 470; preced
 Art. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 75.
 12
 
-4
-
 4. Trasporto di pegni
 21
 Art. 26a Il trasporto di pegni immobiliari conseguente alla costituzione di PPP come pure al
@@ -402,8 +394,6 @@ Art. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 75.
 Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 470.
 22
 
-5
-
 Ispezione di fogli del registro
 30
 Art. 34
@@ -473,37 +463,37 @@ Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 470.
 Art. introdotto dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 470.
 31
 
-6
-
 1Contro la valutazione dell’Ufficio dei registri può essere presentato reclamo a
 Art. 39
-quest’ultimo, nel termine di 15 giorni dalla comunicazione.
+33
+quest’ultimo, nel termine di trenta giorni dalla comunicazione.
 2La procedura di reclamo è per principio gratuita.
 
 Ricorso
-1Contro la decisione su reclamo dell’Ufficio del registro fondiario può essere interposto
+34
+1Contro la decisione su reclamo è dato ricorso al Dipartimento; è in facoltà del
 Art. 40
-ricorso, nel termine di 15 giorni dalla comunicazione, al Dipartimento; è in facoltà del Dipartimento
-di assumere, anche d’ufficio, tutte le informazioni ritenute opportune.
+Dipartimento di assumere, anche d’ufficio, tutte le informazioni ritenute opportune.
 2Quando il ricorso è infondato, il Dipartimento può accollare ai ricorrenti le spese e una tassa di
 giudizio fino a fr. 1’000.--.
-3Contro la decisione del Dipartimento è dato ricorso, nel termine di 15 giorni dalla comunicazione,
-alla Camera di diritto tributario del Tribunale di appello; sono applicabili le disposizioni procedurali
-della legge tributaria.
+3Contro la decisione del Dipartimento è dato ricorso alla Camera di diritto tributario del Tribunale di
+appello; sono applicabili le disposizioni procedurali della legge tributaria.
 Capitolo VII
 Disposizioni finali
 Entrata in vigore e abrogazioni
 1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è
 Art. 41
 pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato fissa la data dell’entrata in vigore. 33
+2Il Consiglio di Stato fissa la data dell’entrata in vigore. 35
 3Il Decreto legislativo che stabilisce la tariffa per le operazioni nel registro fondiario (del 9
 settembre 1941 e successive modificazioni), Testo unico del 21 luglio 1966, è abrogato.
 
-Pubblicato nel BU 2006, 564.
+Pubblicata nel BU 2006, 564.
 
 33
 
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 473.
+Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 473.
+35
 Entrata in vigore: 1° gennaio 2007 - BU 2006, 569.
-
-7
+34
