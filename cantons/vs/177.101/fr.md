@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "177.101"
 title: "Reglement betreffend das Gesetz über den Anwaltsberuf"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/182046/fr"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/182047/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32192"
 format: "pdf"
 ---
@@ -48,20 +48,19 @@ suisse, ou d'un diplôme équivalent au sens de l'article 7 de la loi fédérale
 libre circulation des avocats.
 2
 La demande doit être accompagnée:
-a) abrogé;
-b) d'une ou de plusieurs attestations d'engagement auprès de maîtres de stage
-reconnus selon l'article 4;
-c) d'un extrait du casier judiciaire;
-d) d'une attestation de l'office des poursuites et des faillites établissant que le
+a) d'une ou de plusieurs attestations d'engagement auprès de maîtres de stage
+reconnus selon l'article 6 de la loi sur la profession d'avocat;4
+b) d'un extrait du casier judiciaire;4
+c) d'une attestation de l'office des poursuites et des faillites établissant que le
 requérant n'est pas en faillite ni en sursis concordataire et qu'il n'a aucune
-dette constatée par un acte de défaut de biens provisoire ou définitif.
+dette constatée par un acte de défaut de biens provisoire ou définitif.4
 Art. 3
 Durée et modalités du stage
 1
-Le stage consiste en un travail assidu d'une durée minimale de deux ans.
+Le stage consiste en un travail assidu d'une durée minimale de 18 mois.4
 2
-2Le stage s'effectue en principe à plein temps. Le département compétent
-peut autoriser une réduction du temps de travail pour de justes motifs. Cette
+Le stage s'effectue en principe à plein temps. Le département compétent peut
+autoriser une réduction du temps de travail pour de justes motifs. Cette
 réduction ne doit cependant pas excéder 50 pour cent En cas de réduction du
 temps de travail, la durée minimum du stage est prolongée en proportion.
 3
@@ -72,9 +71,8 @@ une prolongation correspondante du stage.
 -2Art. 4
 Formation durant le stage: a) en général
 1
-Les maîtres de stage du service public et les avocats maîtres de stage se
-concertent entre eux afin de coordonner au mieux l'engagement et la
-formation des stagiaires.
+Les maîtres de stage se concertent entre eux afin de coordonner au mieux
+l'engagement et la formation des stagiaires.4
 2
 Les avocats maîtres de stage doivent être inscrits au registre cantonal des
 avocats comme indépendants, associés ou collaborateurs.
@@ -239,7 +237,7 @@ deux heures.
 Pour la préparation de sa plaidoirie, le candidat dispose de six heures
 consécutives, à huis clos.
 3
-Les épreuves sont publiques.
+Abrogé4
 Art. 18
 Appréciation des épreuves
 1
@@ -295,8 +293,9 @@ autant qu'il ait obtenu la moyenne dans chacune des branches de l'écrit.
 Art. 22
 Recours
 1
-Les décisions du département compétent et de la commission des examens
-peuvent faire l'objet d'un recours auprès du Conseil d'Etat.
+Les décisions du département compétent peuvent faire l'objet d'un recours
+auprès du Conseil d'Etat. Celles de la commission d'examen peuvent faire
+l'objet d'un recours auprès du Tribunal cantonal.4
 2
 Sous réserve de prescriptions particulières de la loi ou du présent règlement,
 la procédure est régie par la loi sur la procédure et la juridiction
@@ -318,10 +317,10 @@ déposées en deux exemplaires.
 2
 Les décisions de la Chambre sont communiquées:
 a) à l'autorité cantonale de surveillance des avocats;
-b) au département compétent;
 
 177.101
--6c) au département des finances qui est chargé de l'encaissement des amendes
+-6b) au département compétent;
+c) au département des finances qui est chargé de l'encaissement des amendes
 et des frais;
 d) au bâtonnier de l'Ordre des avocats.
 3
@@ -396,6 +395,8 @@ Règlement concernant la loi sur le notariat du
 Modification du 15.11.2006
 3
 Modification du 18.04.2012
+4
+Modification du 4 décembre 2013
 
 Powered by TCPDF (www.tcpdf.org)
 
@@ -405,11 +406,13 @@ RO/VS 2005, 240
 
 Entrée en
 vigueur
-1.06.2002
-1.01.2006
+01.06.02
+01.01.06
 
 BO No 47/2006
 BO No 19/2012
+BO No 9/2014
 
-1.01.2007
-1.01.2012
+01.01.07
+01.01.12
+01.03.14
