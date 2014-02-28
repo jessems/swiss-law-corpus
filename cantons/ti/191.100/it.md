@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "191.100"
 title: "Legge sulla Chiesa cattolica"
 lang: "it"
-version: "2012-08-10"
-source: "https://www.lexfind.ch/tolv/123008/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/123011/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22147"
 format: "pdf"
 ---
 
-2.3.1.1
+191.100
+
 Legge
 sulla Chiesa cattolica
 (del 16 dicembre 2002)
@@ -70,9 +71,8 @@ Obbligo di notifica dell’Autorità giudiziaria
 
 1
 
-1
-
-Art. 7
+191.100
+Art. 71
 Il procuratore pubblico notifica all’Ordinario, al più presto ma al massimo entro tre mesi
 dall’apertura dell’istruzione, l’esistenza di un procedimento penale a carico di un ecclesiastico, ad
 eccezione dei casi senza rilevanza per la funzione.
@@ -135,10 +135,11 @@ Art. 16
 astenuti e, per le votazioni segrete, le schede in bianco.
 1
 
-Art. modificato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 363.
-
 2
 
+Art. modificato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 363.
+
+191.100
 2Per la validità delle decisioni di cui alle lettere d), e), f) e g) di cui all’art. 15 è necessaria la
 
 maggioranza assoluta dei presenti nonché il consenso dell’Ordinario.
@@ -202,13 +203,14 @@ su proposta dell’Ordinario.
 2La Commissione è competente a decidere i ricorsi contro le decisioni degli organi parrocchiali.
 Contro le decisioni della Commissione è data facoltà di ricorso al Tribunale cantonale
 amministrativo (TRAM).
-3È applicabile la procedura prevista per i ricorsi al Tribunale cantonale amministrativo secondo la
-legge di procedura per le cause amministrative.
 
 3
 
-4L’organizzazione ed il funzionamento della Commissione sono stabiliti dal Consiglio di Stato. Ai
+191.100
+3È applicabile la procedura prevista per i ricorsi al Tribunale cantonale amministrativo secondo la
 
+legge sulla procedura amministrativa del 24 settembre 2013.2
+4L’organizzazione ed il funzionamento della Commissione sono stabiliti dal Consiglio di Stato. Ai
 membri della Commissione sono riconosciute le indennità di cui all’art. 3 della Legge sugli onorari
 dei magistrati.
 Regolamento e Statuto ecclesiastico
@@ -240,12 +242,13 @@ Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è
 Art. 26
 pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino.
-2Il Consiglio di Stato ne stabilisce la data d’entrata in vigore. 2
-
+2Il Consiglio di Stato ne stabilisce la data d’entrata in vigore.3
 Pubblicata nel BU 2004, 429.
 
 2
-
-Entrata in vigore: 1° gennaio 2005 - BU 2004, 433.
+3
 
 4
+
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 480.
+Entrata in vigore: 1° gennaio 2005 - BU 2004, 433.
