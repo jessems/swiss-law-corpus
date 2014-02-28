@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "843.300"
 title: "Legge d’applicazione della Legge federale concernente condizioni lavorative e salariali minime per lavoratori distaccati in Svizzera e misure collaterali (LDist.) e della Legge federale concernente i provvedimenti in materia di lotta contro il lavoro nero (LLN)"
 lang: "it"
-version: "2012-08-10"
-source: "https://www.lexfind.ch/tolv/128060/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/128064/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22838"
 format: "pdf"
 ---
@@ -72,8 +72,6 @@ b) assicura un’adeguata informazione e sensibilizzazione del pubblico;
 c) organizza e coordina le attività di osservazione del mercato del lavoro;
 d) riferisce periodicamente al Consiglio di Stato e all’Autorità federale sulla propria attività.
 
-1
-
 3La Commissione è dotata di un segretariato permanente (segretariato di coordinamento).
 
 Segretariato di coordinamento
@@ -110,9 +108,11 @@ infrazioni sino a un valore massimo della multa di fr. 40’000.–; è applicab
 b) rimedi di diritto
 1Contro le sanzioni amministrative è dato ricorso al Consiglio di Stato, le cui decisioni
 Art. 9
-sono impugnabili davanti al Tribunale cantonale amministrativo; è applicabile la legge di procedura
-per le cause amministrative.
-2…2
+sono impugnabili davanti al Tribunale cantonale amministrativo; è applicabile la legge sulla
+2
+procedura amministrativa del 24 settembre 2013.
+3
+2…
 Finanziamento
 Art. 10
 Il Consiglio di Stato determina, per quanto non stabilito dalla legislazione federale, il
@@ -125,16 +125,16 @@ Entrata in vigore
 Art. 11
 al suo allegato di modifica di altre leggi, è pubblicata nel Bollettino ufficiale delle leggi e degli atti
 esecutivi.
-2Il Consiglio di Stato fissa la data della sua entrata in vigore. 3
+2Il Consiglio di Stato fissa la data della sua entrata in vigore. 4
 
 Pubblicato nel BU 2008, 557.
 
 1
 
 Cpv. modificato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 367.
-Cpv. abrogato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 367.
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 482.
 3
+Cpv. abrogato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 367.
+4
 Entrata in vigore: 1° ottobre 2008 - BU 2008, 557.
-2
-
 2
