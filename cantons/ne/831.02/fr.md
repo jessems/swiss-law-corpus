@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "831.02"
 title: "Arrêté fixant les normes pour le calcul de l'aide matérielle"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/56754/fr"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/56756/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10749"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ fixant les normes pour le calcul de l'aide matérielle
 
 Etat au
 er
-1 août 2013
+1 mars 2014
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 38 de la loi sur l'action sociale (LASoc), du 25 juin 19961);
@@ -38,17 +38,17 @@ son ménage a droit à un montant forfaitaire pour son entretien.
 
 Les postes de dépenses qui composent le forfait pour l'entretien font l'objet
 d'une directive émise par le service de l'action sociale.
-Montant
+Catégories et
+montants
 
 Art. 22) 1Le forfait mensuel pour l'entretien est déterminé en fonction du
-nombre de personnes faisant ménage commun.
+nombre de personnes faisant ménage commun, de l'âge et de la charge
+d'enfants.
 2
 
-Les montants forfaitaires sont les suivants:
-
-Supplément
-d'intégration
-
+Les personnes de 35 ans ou plus, les personnes de moins de 35 ans avec
+enfants à charge, ainsi que les personnes mineures reçoivent les montants
+forfaitaires suivants:
 Nombre de personnes dans le
 ménage
 
@@ -65,69 +65,82 @@ Montant total
 
 2
 
-743.–
+748.–
 
-1486.–
+1.496.–
 
 3
 
-605.–
+606.–
 
-1815.–
+1.818.–
 
 4
 
 523.–
 
-2092.–
+2.092.–
 
 5
 
 473.–
 
-2365.–
+2.365.–
 
 6
 
 440.–
 
-2640.–
+2.640.–
 
 7
 
 416.–
 
-2912.–
+2.912.–
 
 Par personne supplémentaire
 
 274.–
 
-Art. 33) 1Un supplément mensuel de 100 à 200 francs est versé aux
-personnes sans activité lucrative ayant 16 ans révolus qui fournissent une
-prestation d'intégration sociale et/ou professionnelle.
 o
 
 FO 2011 N 49
 1)
 RSN 831.0
 2)
-Teneur selon A du 18 décembre 2002 (FO 2002 N° 97), A du 31 octobre 2005 (FO 2005 N°
+Teneur selon A du 31 octobre 2005 (FO 2005 N° 85), A du 5 décembre 2011 (FO 2011 N°
 er
-85) et A du 5 décembre 2011 (FO 2011 N° 49) avec effet au 1 janvier 2012
+er
+49) avec effet au 1 janvier 2012 et A du 7 janvier 2014 (FO 2014 N° 2) avec effet au 1
+mars 2014
 
 1
 
 831.02
+3
+
+Les personnes âgées de 18 ans ou plus mais de moins de 35 ans sans
+enfants à charge reçoivent le forfait déterminé selon l'alinéa 2, diminué de
+15%.
+Supplément
+d'intégration
+
+Art. 33) 1Un supplément mensuel de 100 à 200 francs est versé aux
+personnes majeures sans activité lucrative qui fournissent une prestation
+d'intégration sociale et/ou professionnelle.
 2
 
-Ce supplément est de 100 francs pour les personnes qui suivent une
-formation et ne perçoivent aucun revenu.
+Ce supplément est de 100 francs pour les personnes majeures qui suivent
+une formation et ne perçoivent aucun revenu.
 Supplément
 ménage
 
-Art. 3a4) Un supplément mensuel de 200 francs est versé aux ménages
-comprenant un ou des enfants à charge.
+Art. 3a4) 1Un supplément mensuel de 50 francs par enfant mineur est versé
+aux ménages comprenant un ou des enfants à charge.
+2
+
+Ce supplément ne peut dépasser 200 francs par mois et par ménage.
 
 Franchise
 
@@ -146,173 +159,90 @@ Art. 3c6) Le montant mensuel maximum qui résulte du cumul de suppléments
 d'intégration et de franchises est fixé à 850 francs par ménage.
 
 Section 2: Minimum d'existence
+Sous-section 1: En général7)
 Aide matérielle
 minimum
+1. Catégories et
+montants
 
-Art. 47) L'aide matérielle minimum prévue à l'article 39 LASoc est d'un
-montant mensuel de:
-Nombre de personnes dans
-le ménage
+Art. 48) L'aide matérielle minimum prévue à l'article 39 LASoc correspond au
+forfait calculé selon l'article 2, alinéas 2 et 3, diminué de 15%.
 
-Jeunes adultes
+2. Conditions
 
-Montant par personne Montant total
-
-1
-
-835.–
-
-835.–
-
-2
-
-648.–
-
-1296.–
-
-3
-
-525.–
-
-1575.–
-
-4
-
-464.–
-
-1856.–
-
-5
-
-403.–
-
-2015.–
-
-6
-
-373.–
-
-2238.–
-
-7
-
-340.–
-
-2380.–
-
-Par personne supplémentaire
-
-247.–
-
-Art. 58) 1En principe, les bénéficiaires adultes de moins de 30 ans, sans
-enfants à charge et sans activité lucrative, reçoivent l'aide matérielle minimum.
-2
-
-Ils sont si possible mis au bénéfice d’un contrat d’insertion ou d’une autre
-mesure favorisant l’insertion sociale et professionnelle. Dans ces cas, ils
-reçoivent le montant maximum de l’aide matérielle auquel ils peuvent
-prétendre (art. 56 LASoc).
-
-3)
-4)
-5)
-6)
-7)
-
-8)
-
-2
-
-Teneur selon A du 31 octobre 2005 (FO 2005 N° 85)
-Introduit par A du 31 octobre 2005 (FO 2005 N° 85)
-Introduit par A du 31 octobre 2005 (FO 2005 N° 85)
-Introduit par A du 31 octobre 2005 (FO 2005 N° 85)
-Teneur selon A du 31 octobre 2005 (FO 2005 N° 85), A du 29 mai 2007 (FO 2007 N° 39) et
-er
-A du 5 décembre 2011 (FO 2011 N° 49) avec effet au 1 janvier 2012
-Teneur selon A du 31 octobre 2005 (FO 2005 N° 85) et A du 29 mai 2007 (FO 2007 N° 39)
-
-831.02
-Aide matérielle
-minimum réduite
-
-Art. 5a9)
+Art. 59)
 
 1
 
 La personne qui:
 
-a) refuse, sans justes motifs, d’être mise au bénéfice d’un contrat d’insertion
-ou d’une autre mesure favorisant son insertion sociale et professionnelle;
+a) refuse, sans justes motifs, d'être mise au bénéfice d'un contrat d'insertion
+ou d'une autre mesure favorisant son insertion sociale et professionnelle,
+ou;
 b) rend impossible, par son comportement fautif, la poursuite du contrat
-d’insertion ou de la mesure favorisant son insertion sociale et
-professionnelle,
-reçoit l'aide minimum réduite qui est d'un montant mensuel de:
-Nombre de personnes dans le
-ménage
+d'insertion ou de la mesure favorisant son insertion sociale et
+professionnelle, ou;
 
-Montant
-par personne
+3)
 
-Montant
-total
+4)
 
-1
+5)
+6)
+7)
+8)
 
-742.–
-
-742.–
+9)
 
 2
 
-557.–
+Teneur selon A du 31 octobre 2005 (FO 2005 N° 85) et A du 7 janvier 2014 (FO 2014 N° 2)
+er
+avec effet au 1 mars 2014
+Introduit par A du 31 octobre 2005 (FO 2005 N° 85) et modifié par A du 7 janvier 2014 (FO
+er
+2014 N° 2) avec effet au 1 mars 2014
+Introduit par A du 31 octobre 2005 (FO 2005 N° 85)
+Introduit par A du 31 octobre 2005 (FO 2005 N° 85)
+er
+Introduit par A du 7 janvier 2014 (FO 2014 N° 2) avec effet au 1 mars 2014
+Teneur selon A du 29 mai 2007 (FO 2007 N° 39), A du 5 décembre 2011 (FO 2011 N° 49)
+er
+er
+avec effet au 1 janvier 2012 et A du 7 janvier 2014 (FO 2014 N° 2) avec effet au 1 mars
+2014
+Teneur selon A du 31 octobre 2005 (FO 2005 N° 85), A du 29 mai 2007 (FO 2007 N° 39) et
+er
+A du 7 janvier 2014 (FO 2014 N° 2) avec effet au 1 mars 2014
 
-1114.–
+831.02
+c) n'entreprend pas les efforts qui peuvent raisonnablement être attendus
+d'elle pour réduire le besoin d'aide, notamment en négligeant les obligations
+qui lui sont imposées par l'autorité d'aide sociale;
+reçoit l'aide matérielle minimum prévue à l'article 4.
+2
 
+Les décisions en matière d'aide matérielle minimum sont rendues pour une
+durée déterminée à l'échéance de laquelle la situation est réexaminée. Cette
+durée n'excède pas trois mois.
 3
 
-465.–
+La personne qui sollicite une aide matérielle à la suite d'une pénalité infligée
+dans le cadre de l'assurance-chômage reçoit l'aide matérielle minimum prévue
+à l'article 4. L'aide accordée dans ces cas doit l'être sur la base d'un
+engagement de remboursement.
+3. Cas des
+familles
 
-1395.–
+Art. 5a10) Dans les cas des familles, les décisions en matière d'aide matérielle
+minimum s'appliquent aux seuls membres qui remplissent personnellement les
+conditions de l'article 5.
 
-4
-
-402.–
-
-1608.–
-
-5
-
-371.–
-
-1855.–
-
-6
-
-340.–
-
-2040.–
-
-7
-
-309.–
-
-2163.–
-
-Par personne supplémentaire
-
-220.–
-
-2
-
-Les décisions de réduction sont rendues pour une durée déterminée à
-l’échéance de laquelle la situation est réexaminée. Cette durée n’excède pas
-trois mois.
 Refus ou
 suppression de
 l’aide matérielle
 
-Art. 5b10) 1La personne qui est au bénéfice d’une mesure qui lui procure ou
+Art. 5b11) 1La personne qui est au bénéfice d’une mesure qui lui procure ou
 tend à lui procurer une indépendance financière ou à qui une telle mesure est
 proposée et qui:
 a) la refuse sans justes motifs;
@@ -330,21 +260,35 @@ n’excède pas trois mois.
 La personne à laquelle l'aide a été refusée ou supprimée peut à tout moment
 demander une nouvelle décision si elle accepte la mesure ou s'engage à
 adopter un comportement qui en permet la poursuite.
-Exclusion
 
-Art. 611) Sauf exception dûment motivée, les familles avec enfants à charge
-ne sont pas limitées à l'aide matérielle minimum, mais reçoivent le forfait
-mensuel pour l'entretien et les suppléments prévus.
+Sous-section 2: Aide d'urgence12)
+Décision de renvoi
+exécutoire
 
-9)
+Art. 613) 1Lorsqu'une personne indigente n'a pas d'autorisation de séjour
+valable et qu'elle s'est vu impartir un délai de départ par l'autorité compétente,
+une aide matérielle minimum au sens de l'article 39 LASoc peut lui être allouée
+par l'autorité d'aide sociale, sous la forme d'un forfait d'aide d'urgence.
+2
 
-Introduit par A du 29 mai 2007 (FO 2007 N° 39) et modifié par A du 5 décembre 2011 (FO
-er
-2011 N° 49) avec effet au 1 janvier 2012
+Le forfait d'aide d'urgence est de 300 francs par mois.
+
 10)
-Introduit par A du 29 mai 2007 (FO 2007 N° 39)
+
+Introduit par A du 29 mai 2007 (FO 2007 N° 39), modifié par A du 5 décembre 2011 (FO
+er
+2011 N° 49) avec effet au 1 janvier 2012 et A du 7 janvier 2014 (FO 2014 N° 2) avec effet
+er
+au 1 mars 2014
 11)
-Teneur selon A du 31 octobre 2005 (FO 2005 N° 85)
+Introduit par A du 29 mai 2007 (FO 2007 N° 39)
+12)
+er
+Introduit par A du 7 janvier 2014 (FO 2014 N° 2) avec effet au 1 mars 2014
+13)
+Teneur selon A du 31 octobre 2005 (FO 2005 N° 85) et A du 7 janvier 2014 (FO 2014 N° 2)
+er
+avec effet au 1 mars 2014
 
 3
 
@@ -353,7 +297,7 @@ Section 3: Frais de logement
 Loyer
 a) principe
 
-Art. 712) 1Pour autant que son montant soit convenable, le loyer de
+Art. 714) 1Pour autant que son montant soit convenable, le loyer de
 l'appartement est garanti selon le bail.
 2
 
@@ -366,20 +310,21 @@ La détermination du caractère convenable du loyer fait l'objet d'une directive
 émise par le service de l'action sociale.
 b) exceptions
 
-Art. 8 1Lorsqu'un bénéficiaire occupe un appartement dont le loyer est
+Art. 815) 1Lorsqu'un bénéficiaire occupe un appartement dont le loyer est
 considéré comme trop élevé, il doit faire les recherches nécessaires pour
 trouver un appartement meilleur marché.
 2
 
-Après six mois, les autorités d'aide sociale peuvent limiter leur garantie à un
-montant correspondant à un loyer convenable.
+Après six mois, les autorités d'aide sociale limitent leur garantie à un montant
+correspondant à un loyer convenable. Demeurent réservés les cas
+exceptionnels dûment motivés et acceptés par le service de l'action sociale.
 3
 
 Ces principes sont également applicables lorsque les intérêts hypothécaires
 sont considérés comme trop élevés.
 Charges
 
-Art. 913) 1Lorsque les charges ne sont pas comprises dans le loyer, elles sont
+Art. 916) 1Lorsque les charges ne sont pas comprises dans le loyer, elles sont
 garanties sur la base des frais effectifs.
 2
 
@@ -393,18 +338,18 @@ a) prime de base
 
 Art. 10 Pour l'assurance obligatoire des soins, les bénéficiaires de l'aide
 sociale ont droit au subside fixé par la loi d'introduction de la loi fédérale sur
-l'assurance-maladie (LILAMal), du 4 octobre 199514), et ses dispositions
+l'assurance-maladie (LILAMal), du 4 octobre 199517), et ses dispositions
 d'exécution.
 
-b) participations et Art. 11 1L'aide sociale prend en charge les participations et la franchise
+b) participations et Art. 1118) 1L'aide sociale prend en charge les participations et la franchise
 franchise
-facturées aux bénéficiaires, ainsi que les médicaments non remboursés par
 
+facturées aux bénéficiaires, ainsi que les médicaments non remboursés par
 l'assurance-maladie et ordonnés par un médecin.
 2
 
-Les autorités d'aide sociale peuvent exiger certaines modifications s'agissant
-du contrat d'assurance.
+Les autorités d'aide sociale peuvent exiger toute modification du contrat
+d'assurance qui tend à limiter les coûts à charge de l'aide sociale.
 c) assurances
 complémentaires
 
@@ -417,14 +362,20 @@ dentaires
 
 Art. 13 1En principe, seuls sont pris en charge les frais dentaires résultant de
 soins d'urgence ou nécessaires à la conservation de la mastication.
-12)
+14)
 
 Teneur selon A du 18 décembre 2002 (FO 2002 N° 97)
 er
+Teneur selon A du 7 janvier 2014 (FO 2014 N° 2) avec effet au 1 mars 2014
+16)
+er
 Teneur selon A du 5 décembre 2011 (FO 2011 N° 49) avec effet au 1 janvier 2012
-14)
+17)
 RSN 821.10
-13)
+18)
+er
+Teneur selon A du 7 janvier 2014 (FO 2014 N° 2) avec effet au 1 mars 2014
+15)
 
 4
 
@@ -436,7 +387,7 @@ d'un devis soumis par le médecin-dentiste traitant à l'autorité d'aide social
 pour décision.
 3
 
-Lorsque le montant total du devis dépasse 1500 francs, il doit être soumis
+Lorsque le montant total du devis dépasse 1.500 francs, il doit être soumis
 pour contrôle au médecin-dentiste conseil désigné par le département.
 
 CHAPITRE 2
@@ -451,20 +402,20 @@ démontré la nécessité.
 Frais pour repas
 pris à l'extérieur
 
-Art. 1515) Le montant supplémentaire alloué pour les repas qui ne peuvent
-être pris à domicile est de 10 francs par repas, mais au maximum de 200
-francs par mois.
+Art. 1519) Le montant supplémentaire alloué pour les repas qui ne peuvent
+être pris à domicile est de 10 francs par repas, mais au maximum de
+200 francs par mois.
 
 Frais d'acquisition
 du revenu
 
-Art. 1616)
+Art. 1620)
 
 CHAPITRE 3
 Ressources
 Principe
 
-Art. 1717) A l'exception de la franchise prévue à l'article 3b, l'ensemble des
+Art. 1721) A l'exception de la franchise prévue à l'article 3b, l'ensemble des
 revenus et de la fortune du bénéficiaire sont pris en considération dans le
 calcul du budget de l'aide matérielle.
 
@@ -503,18 +454,18 @@ personnes vivant
 dans le ménage
 du bénéficiaire
 
-Art. 1918) 1Lorsqu'une personne vit dans le même ménage que le bénéficiaire,
+Art. 1922) 1Lorsqu'une personne vit dans le même ménage que le bénéficiaire,
 le montant du forfait mensuel pour l'entretien est réduit de la part qui la
 concerne.
-15)
+19)
 
 Teneur selon A du 18 décembre 2002 (FO 2002 N° 97)
 Abrogé par A du 31 octobre 2005 (FO 2005 N° 85)
-17)
+21)
 Teneur selon A du 14 mars 2001 (FO 2001 N° 21) et A du 31 octobre 2005 (FO 2005 N° 85)
-18)
+22)
 Teneur selon A du 31 octobre 2005 (FO 2005 N° 85)
-16)
+20)
 
 5
 
@@ -538,41 +489,22 @@ CHAPITRE 4
 Contribution alimentaire
 Limites de revenu
 
-Art. 2019) 1Une contribution alimentaire en vertu des articles 328 et 329 CC
+Art. 2023) 1Une contribution alimentaire en vertu des articles 328 et 329 CC
 est demandée aux parents ascendants ou descendants du bénéficiaire,
-lorsque ceux-ci disposent:
-a) pour une personne seule, d'un revenu déterminant plus élevé que 75.000
-francs, plus 15.000 francs par enfant à charge;
-b) pour une personne mariée, d'un revenu déterminant plus élevé que 120.000
-francs, plus 15.000 francs par enfant à charge.
+lorsque ceux-ci disposent de revenus et de fortune qui dépassent les montants
+admis par les concepts et normes pour le calcul de l'aide sociale de la
+Conférence suisse des institutions d'action sociale.
 2
 
-Le revenu déterminant se calcule en additionnant le revenu imposable et la
-part de la fortune imposable convertie en revenu.
+Abrogé.
+
 3
 
-Le revenu provenant de la part convertie de la fortune est déterminé selon le
-tableau suivant:
-Age du parent
-tenu à l'obligation
+Abrogé.
 
-Part de la fortune
-convertie en revenu
-
-18 à 30 ans
-31 à 40 ans
-41 à 50 ans
-51 à 60 ans
-61 et plus
 Montant
 
-1/60e
-1/50e
-1/40e
-1/30e
-1/20e
-
-Art. 2120) 1La contribution consiste en la prise en charge d'un montant
+Art. 2124) 1La contribution consiste en la prise en charge d'un montant
 mensuel fixe de 100 francs au minimum, calculé en fonction de l'aide accordée
 et de la situation du débiteur.
 2
@@ -581,8 +513,8 @@ Elle est déterminée par l'autorité d'aide sociale d'entente avec le débiteur
 
 3
 
-En cas de désaccord, le litige est porté devant l'autorité tutélaire.
-
+En cas de désaccord, le litige est porté devant l'Autorité de protection de
+l'enfant et de l'adulte.
 Contribution
 volontaire
 
@@ -593,15 +525,6 @@ revenus déterminants prévues à l'article 20.
 
 Ils peuvent également s'engager à verser une contribution plus élevée.
 
-19)
-20)
-
-6
-
-Teneur selon A du 18 décembre 2002 (FO 2002 N° 97)
-Teneur selon A du 18 décembre 2002 (FO 2002 N° 97)
-
-831.02
 CHAPITRE 5
 Dispositions d'exécution et finales
 Directives
@@ -616,10 +539,23 @@ Art. 24 Les concepts et normes pour le calcul de l'aide sociale de la
 Conférence suisse des institutions d'action sociale font référence pour le
 surplus.
 
+23)
+
+Teneur selon A du 18 décembre 2002 (FO 2002 N° 97) et A du 7 janvier 2014 (FO 2014 N°
+er
+2) avec effet au 1 mars 2014
+24)
+Teneur selon A du 18 décembre 2002 (FO 2002 N° 97) et A du 7 janvier 2014 (FO 2014
+er
+N° 2) avec effet au 1 mars 2014
+
+6
+
+831.02
 Abrogation
 
 Art. 25 L'arrêté fixant les normes pour le calcul de l'aide matérielle, du
-27 novembre 199621), est abrogé dès l'entrée en vigueur du présent arrêté.
+27 novembre 199625), est abrogé dès l'entrée en vigueur du présent arrêté.
 
 Entrée en vigueur
 
@@ -627,12 +563,12 @@ Art. 26 Le présent arrêté entre en vigueur le 1er janvier 1999.
 
 Publication
 
-Art. 2722) Le Département de l'économie et de l'action sociale est chargé de
+Art. 2726) Le Département de l'économie et de l'action sociale est chargé de
 l'application du présent arrêté qui sera publié dans la Feuille officielle et inséré
 au Recueil de la législation neuchâteloise.
 
-21)
-22)
+25)
+26)
 
 o
 
