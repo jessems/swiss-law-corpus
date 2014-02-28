@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "216.100"
 title: "Legge sul registro fondiario"
 lang: "it"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/107093/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/107101/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20299"
 format: "pdf"
 ---
 
-4.1.3.1
+216.100
+
 Legge
 sul registro fondiario
 (del 2 febbraio 1998)
@@ -32,8 +33,7 @@ Ufficio del registro fondiario
 Art. 2
 dell’ufficio dei registri.
 2Esso è diretto da un ufficiale nominato dal Consiglio di Stato; a giudizio del Consiglio di Stato, un
-2
-ufficiale può essere chiamato a dirigere più uffici distrettuali.
+ufficiale può essere chiamato a dirigere più uffici distrettuali.2
 3Ulteriori disposizioni, segnatamente circa i requisiti di nomina, la supplenza del personale
 preposto nonché l’organizzazione dell’ufficio, sono stabilite dal regolamento di applicazione.
 Responsabilità
@@ -53,35 +53,27 @@ abilitato a presentare la richiesta d’iscrizione.
 3Il notaio rimane soggetto alle conseguenze disciplinari ed alla responsabilità di fronte allo Stato, a
 norma della legge notarile e del relativo regolamento.
 Autorità di vigilanza
-3
-Art. 5
+Art. 53
 Il regolamento designa l’autorità di vigilanza a norma dell’articolo 953 CC, alla quale
 spettano le competenze previste dall’articolo 956 CC, e presso cui è pure data possibilità di ricorso
 in prima istanza contro le decisioni degli uffici dei registri ai sensi dell’articolo 956a CC.
-4
-
-Ricorso al Tribunale di appello
-5
-Art. 6
-Contro le decisioni dell’autorità di vigilanza è dato ricorso al Tribunale di appello entro il
-termine di trenta giorni; sono applicabili le disposizioni della legge di procedura per le cause
-amministrative.
-1
+Ricorso al Tribunale di appello4
 
 Cpv. introdotto dalla L 27.9.2005; in vigore dal 1.7.2006 - BU 2005, 392.
 A partire dal 1° luglio 2006 tutte le iscrizioni riguardanti il Circolo del Ceresio sono effettuate dall’ufficio dei
 registri del Distretto di Mendrisio - BU 2005, 393.
-2
-Cpv. modificato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 128.
-3
-Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 469.
-4
-Nota marginale modificata dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 324.
-5
-Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 324.
+2 Cpv. modificato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 128.
+3 Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 469.
+4 Nota marginale modificata dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 324.
+1
 
 1
 
+216.100
+Art. 65
+Contro le decisioni dell’autorità di vigilanza è dato ricorso al Tribunale di appello entro il
+termine di trenta giorni; sono applicabili le disposizioni della legge sulla procedura amministrativa
+del 24 settembre 2013.
 Organi di esecuzione e procedura
 Art. 7
 Il regolamento di applicazione stabilisce inoltre:
@@ -110,9 +102,7 @@ Il registro fondiario provvisorio ha gli effetti del registro fondiario per ciò
 nascita, la trasmissione, la modifica e l’estinzione dei diritti reali (articolo 48 cpv. 2 Titolo finale
 CCS).
 Grida per l’accertamento
-6
-Art. 10
-L’accertamento dei diritti reali può aver luogo mediante una grida, nei casi previsti negli
+Art. 106 L’accertamento dei diritti reali può aver luogo mediante una grida, nei casi previsti negli
 articoli 21a e seguenti e con la procedura ivi stabilita.
 Elementi
 1Il registro fondiario provvisorio si compone:
@@ -134,26 +124,27 @@ riferiscono a diritti di pegno immobiliare, sono eseguite nel registro delle mut
 tenuto in forma di giornale cronologico. Queste possono essere raggruppate per Comune,
 conservando tuttavia l’ordine cronologico.
 2Il registro può essere tenuto in forma di fogli mobili.
+
+Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 481; precedente modifica: BU 2010,
+324.
+6 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 324.
+5
+
+2
+
+216.100
 Comunicazione al Municipio e al geometra
 1All’inizio di ogni mese l’ufficiale del registro fondiario comunica al Municipio del
 Art. 13
 rispettivo Comune ed al geometra revisore od assuntore, tutte le mutazioni di proprietà avvenute
 nel mese precedente, nonché le servitù da rappresentare sui piani catastali.
 Aggiornamento
-6
-
-Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 324.
-
-2
-
 2E’ fatto obbligo al Municipio ed al geometra di eseguire, entro quindici giorni dalla comunicazione,
-
 i relativi aggiornamenti.
 Sanzioni
 3L’incarlto comunale od il geometra che dovesse venir meno alle prescrizioni del presente articolo,
 è passibile di una multa sino a fr. 1000.-- da infliggere dal Consiglio di Stato a norma della legge
-7
-del 20 aprile 2010 di procedura per le contravvenzioni.
+del 20 aprile 2010 di procedura per le contravvenzioni.7
 CAPITOLO III
 Registro dei pegni e dei pignoramenti immobiliari
 Iscrizioni nel registro
@@ -161,24 +152,19 @@ Iscrizioni nel registro
 Art. 14
 immobiliari, sono eseguite nel registro dei pegni e pignoramenti immobiliari. Esso è tenuto in forma
 di giornale cronologico e comprende un libro dei pegni e uno dei pignoramenti.
-2Il registro può essere tenuto in forma di fogli mobili o mediante l’ausilio di sistemi informatici. 8
+2Il registro può essere tenuto in forma di fogli mobili o mediante l’ausilio di sistemi informatici.8
 Vecchi registri
 Art. 15
 Il registro delle ipoteche preesistenti, all’entrata in vigore del CCS (1.1.1912), fa pure
 parte del registro fondiario provvisorio (articoli 22 e 23 Titolo finale CCS).
-9
-
-Cartelle ipotecarie
-10
-Art. 16
-Per l’emissione di cartelle ipotecarie nominative, al portatore o intestate al proprietario
+Cartelle ipotecarie9
+Art. 1610 Per l’emissione di cartelle ipotecarie nominative, al portatore o intestate al proprietario
 del fondo e di cartelle ipotecarie registrali intestate al proprietario o a terzi, è necessario il
 certificato di grida (art. 21a e seguenti).
 Forma
 1Le cartelle ipotecarie devono essere compilate secondo un modulo uniforme e
 Art. 17
-11
-rispettare i requisiti previsti dall’ordinanza sul registro fondiario (ORF).
+rispettare i requisiti previsti dall’ordinanza sul registro fondiario (ORF).11
 2Il titolo deve inoltre contenere l’avvertenza che le servitù apparenti e continue, acquistate
 anteriormente al 1912, non vi sono indicate.
 Cessioni
@@ -188,9 +174,7 @@ all’iscrizione del diritto di pegno immobiliare.
 CAPITOLO IV
 Catasto dei diritti d’acqua
 Diritti d’acqua
-12
-1Il catasto dei diritti d’acqua, a norma della legge del 7 ottobre 2002 sull’utilizzazione
-Art. 19
+Art. 1912 1Il catasto dei diritti d’acqua, a norma della legge del 7 ottobre 2002 sull’utilizzazione
 delle acque, comprende i diritti acquisiti precedentemente e i diritti oggetto di successive
 concessioni.
 2Il catasto dei diritti d’acqua è depositato presso l’autorità designata dal Consiglio di Stato, la quale
@@ -198,38 +182,30 @@ ne cura l’aggiornamento.
 3Qualsiasi iscrizione, modifica o radiazione dei diritti d’acqua avviene unicamente previa iscrizione
 nel registro fondiario provvisorio.
 CAPITOLO V
-Disposizioni comuni ai registri principali
-Richiesta di iscrizione
-
-7
-
 Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 260; precedente modifica: BU
 2004, 388.
-8
-Cpv. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 469.
-9
-Nota marginale modificata dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 469.
-10
-Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 469.
-11
-Cpv. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 469.
-12
-Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 469.
+8 Cpv. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 469.
+9 Nota marginale modificata dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 469.
+10 Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 469.
+11 Cpv. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 469.
+12 Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 469.
+7
 
 3
 
+216.100
+Disposizioni comuni ai registri principali
+Richiesta di iscrizione
 1Le richieste di iscrizione devono essere presentate in forma scritta, in lingua italiana,
 Art. 20
 corredate del titolo costitutivo, a norma degli articoli 963 e seguenti del CC e degli articoli 46 e
-13
-seguenti ORF.
+seguenti ORF.13
 2Alla richiesta di iscrizione deve essere allegato l’estratto censuario la cui data di rilascio non può
 essere superiore ad un mese.
 Iscrizioni nei registri
 3Le iscrizioni nei registri avvengono, di regola, a norma delle disposizioni del RRF, in quanto
 compatibili con la forma di giornale cronologico.
 4Ulteriori disposizioni sono stabilite dal regolamento di applicazione.
-
 Descrizione dei fondi
 1I fondi ai quali le iscrizioni si riferiscono devono essere indicati con il nome del Comune
 Art. 21
@@ -238,26 +214,21 @@ ove sono situati e il numero di mappa apparente dall’estratto censuario.
 designazione del fondo si fa con altre indicazioni atte a farlo riconoscere, indicate nell’estratto
 censuario o nella dichiarazione rilasciata dalla cancelleria comunale, quali il nome locale, la
 denominazione, le coerenze, la superficie approssimativa ed il valore ufficiale di stima.
-14
-
-Capitolo VI
+Capitolo VI14
 Delle grida e dell’accertamento dei diritti contestati
 Scopo della grida
-15
-Art. 21a 1Sino all’entrata in vigore del registro fondiario definitivo è ammessa, nei casi di
+Art. 21a15 1Sino all’entrata in vigore del registro fondiario definitivo è ammessa, nei casi di
 trapasso della proprietà immobiliare in seguito a contratto, la pubblicazione di una grida, allo scopo
 di conoscere i diritti reali che gravano la proprietà.
 2La pubblicazione deve essere chiesta entro tre mesi dall’iscrizione del trapasso nel registro
 fondiario provvisorio.
 Domanda, decisione ed impugnazione
-16
-Art. 21b 1L’istanza di pubblicazione della grida viene presentata al pretore della giurisdizione
+Art. 21b16 1L’istanza di pubblicazione della grida viene presentata al pretore della giurisdizione
 nella quale i beni sono situati, unitamente alla prova dell’iscrizione del trapasso di proprietà.
 2Il pretore rifiuta la pubblicazione se non ritiene giustificata la domanda.
 3Il decreto di rifiuto può essere impugnato dall’istante con appello.
 Contenuto
-17
-Art. 21c La grida deve contenere:
+Art. 21c17 La grida deve contenere:
 a) il nome, il cognome, la paternità e il domicilio del proprietario attuale e di quello precedente;
 b) l’indicazione del comune in cui si trovano gli immobili, della natura, della denominazione e dei
 numeri di mappa; dove non esiste la mappa, l’indicazione degli immobili deve farsi inoltre per
@@ -266,74 +237,55 @@ approssimativa;
 c) l’indicazione del termine per la notificazione delle contraddizioni;
 d) la comminatoria della perenzione.
 Pubblicazione della grida e termine per contraddirvi
-18
-Art. 21d 1La pubblicazione della grida si fa nel Foglio ufficiale per due volte con l’intervallo di 15
+Art. 21d18 1La pubblicazione della grida si fa nel Foglio ufficiale per due volte con l’intervallo di 15
 giorni.
 2La grida deve essere inoltre pubblicata all’albo del comune dove è posto l’immobile.
 3Il termine per le contraddizioni è di almeno tre mesi dalla prima pubblicazione.
 Contraddizioni
-19
-Art. 21e La notificazione dei diritti esistenti o pretesi sugli immobili oggetto della grida si
-propongono mediante contraddizione, introdotta per iscritto alla pretura, in doppio esemplare, di cui
-uno viene restituito al contraddicente con la menzione della data dell’insinuazione.
-13
-
 Cpv. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 469.
 Capitolo introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 324.
-15
-Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 324.
-16
-Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 324.
-17
-Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 324.
-18
-Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 324.
+15 Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 324.
+16 Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 324.
+17 Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 324.
+18 Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 324.
+13
 14
 
 4
 
+216.100
+Art. 21e19 La notificazione dei diritti esistenti o pretesi sugli immobili oggetto della grida si
+propongono mediante contraddizione, introdotta per iscritto alla pretura, in doppio esemplare, di cui
+uno viene restituito al contraddicente con la menzione della data dell’insinuazione.
 Diritti per i quali non vi è obbligo della notificazione
-20
-Art. 21f
-La contraddizione non è necessaria:
+Art. 21f20 La contraddizione non è necessaria:
 a) per i diritti reali e i pegni immobiliari risultanti a registro fondiario provvisorio;
 b) per le servitù apparenti e continue acquistate anteriormente all’anno 1912.
 Certificato di pubblicazione
-21
-Art. 21g La pretura, spirato il termine per le contraddizioni, notifica d’ufficio alle parti indicate
+Art. 21g21 La pretura, spirato il termine per le contraddizioni, notifica d’ufficio alle parti indicate
 nella grida l’avvenuta pubblicazione e dà loro copia delle contraddizioni.
 Diritti dell’istante
-22
-Art. 21h 1L’istante, il suo datore o avente causa, deve dichiarare al pretore entro un mese dalla
+Art. 21h22 1L’istante, il suo datore o avente causa, deve dichiarare al pretore entro un mese dalla
 scadenza del termine per la contraddizione, quali contraddizioni egli contesta.
 2I diritti non contestati sono riconosciuti.
 3Il contraddicente ha la facoltà di chiederne l’iscrizione nel registro fondiario provvisorio,
 producendo come documento giustificativo la relazione della contraddizione, con il certificato del
 pretore che essa non venne contestata.
 Obblighi del contraddicente
-23 1
-Art. 21i
-Il pretore assegna al contraddicente, di cui venne contestato un diritto, un termine di
+Art. 21i23 1Il pretore assegna al contraddicente, di cui venne contestato un diritto, un termine di
 trenta giorni, per promuovere con la procedura ordinaria l’azione di accertamento del diritto.
 2Il diritto è perento se l’azione non è proposta entro il termine assegnato o prorogato.
 3Il riconoscimento di diritti che non siano stati enunciati nella contraddizione non può essere
 chiesto.
 Omissione della contraddizione
-24 1
-Art. 21j
-I diritti reali non notificati alla grida sono perenti, riservato l’articolo 21f.
+Art. 21j24 1I diritti reali non notificati alla grida sono perenti, riservato l’articolo 21f.
 2Un diritto riconosciuto dall’autore della grida nelle forme di legge valide a costituirlo, non è tuttavia
 mai pregiudicato nei suoi confronti anche se non notificato.
 Iscrizione nel registro fondiario
-25
-Art. 21k I diritti accertati in giudizio possono essere iscritti a registro fondiario provvisorio,
+Art. 21k25 I diritti accertati in giudizio possono essere iscritti a registro fondiario provvisorio,
 producendo come documento giustificativo la sentenza definitiva.
-26
-
-Emissione di cartelle ipotecarie
-27
-Art. 21l
-L’emissione di cartelle ipotecarie nei comuni nei quali non è ancora stato introdotto il
+Emissione di cartelle ipotecarie26
+Art. 21l27 L’emissione di cartelle ipotecarie nei comuni nei quali non è ancora stato introdotto il
 registro fondiario definitivo deve essere preceduta dall’accertamento dei diritti reali che gravano i
 fondi oggetto del pegno.
 TITOLO III
@@ -344,31 +296,25 @@ Struttura
 Art. 22
 Il registro fondiario è ordinato per Comune e in base alla numerazione particellare
 catastale.
-Presupposti per l’introduzione del registro
-fondiario definitivo
-19
-
 Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 324.
 Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 324.
-21
-Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 324.
-22
-Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 324.
-23
-Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 324.
-24
-Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 324.
-25
-Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 324.
-26
-Nota marginale modificata dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 469.
-27
-Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 469; precedente modifica: BU
+21 Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 324.
+22 Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 324.
+23 Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 324.
+24 Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 324.
+25 Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 324.
+26 Nota marginale modificata dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 469.
+27 Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 469; precedente modifica: BU
 2010, 324.
+19
 20
 
 5
 
+216.100
+
+Presupposti per l’introduzione del registro
+fondiario definitivo
 Art. 23
 Nei Comuni in possesso di una misurazione ufficiale, si procede all’introduzione del
 registro fondiario definitivo, la quale ha luogo per Comune nell’ordine determinato dal Consiglio di
@@ -425,13 +371,14 @@ Art. 32
 L’iscrizione delle servitù e degli altri diritti reali limitati preesistenti che non siano pegni
 immobiliari, ha luogo a norma dell’articolo 43 Titolo finale CCS.
 Trascrizione delle vecchie ipoteche
+
+6
+
+216.100
 Art. 33
 Le ipoteche iscritte nei registri antecedenti l’entrata in vigore del CCS (1.1.1912), sono
 trascritte d’ufficio in quanto sia provata la loro fondatezza attuale, previa pubblicazione di una grida
 e secondo le modalità stabilite dal regolamento di applicazione.
-
-6
-
 Responsabilità del proprietario
 Art. 34
 Il mancato riporto di un’iscrizione ipotecaria preesistente che fosse ancora attuale,
@@ -485,67 +432,53 @@ modalità di esercizio di tale diritto, nonché le sanzioni contro eventuali abu
 TITOLO V
 Blocco del registro fondiario
 Blocco del registro fondiario
+
+28
+
+Cpv. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 469.
+7
+
+216.100
 1Il blocco del registro fondiario, vieta, nei limiti stabiliti dal giudice o dall’autorità che lo
 Art. 42
 ordina, ogni atto di disposizione nel registro.
 2L’ufficiale del registro fondiario deve rifiutare, nei limiti dell’ordine di blocco, ogni istanza di
 iscrizione.
 a) nel registro fondiario definitivo
-28
-
-Cpv. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 469.
-
-7
-
 3Nel registro fondiario definitivo il blocco è iscritto nella rubrica delle menzioni.29
-
 b) nel registro fondiario provvisorio
 4Nel registro fondiario provvisorio la menzione del blocco avviene nel registro mutazioni, servitù e
 oneri fondiari, nella rubrica mutazioni e servitù e nella rubrica pegni immobiliari.
 5L’ufficiale del registro fondiario dà immediata comunicazione dell’avvenuta menzione alla
 cancelleria comunale ed al geometra competente per l’indicazione del blocco nell’estratto
 censuario.
+
 TITOLO VI
 Pubblicazione degli acquisti di proprietà fondiaria
 Art. 43
 
-30
+…30
 
-…
-
-31
-
-Attestazione municipale LDFR
-32
-1Unitamente all’istanza di iscrizione dei trapassi di proprietà ad eccezione di quelli
-Art. 44
+Attestazione municipale LDFR31
+Art. 4432 1Unitamente all’istanza di iscrizione dei trapassi di proprietà ad eccezione di quelli
 successorali, deve essere allegata un’attestazione municipale nella quale sono indicati per ciascun
 fondo i dati di natura pianificatoria. Tale attestazione vale anche in caso di aggravio ipotecario,
 divisione o frazionamento di fondi ai fini dell’applicazione della legge federale sul diritto fondiario
 rurale del 4 ottobre 1991 (LDFR).
 2Il contenuto dell’attestazione è specificato nel regolamento.
-33
-
-Elaborazioni statistiche
-34
-Art. 45
-I dati raccolti dagli uffici dei registri e quelli iscritti nel registro fondiario possono essere
+Elaborazioni statistiche33
+Art. 4534 I dati raccolti dagli uffici dei registri e quelli iscritti nel registro fondiario possono essere
 oggetto di elaborazioni nel rispetto delle disposizioni in materia di protezione dei dati. A tale scopo
 essi possono essere trasmessi all’ufficio cantonale di statistica.
-35
-
-TITOLO VIA
+TITOLO VIA35
 Transazioni per via elettronica e diffusione dei dati del registro fondiario
 Transazioni elettroniche
-36 1
-Art 45a
-Gli uffici dei registri possono corrispondere o condurre operazioni per via elettronica.
+Art 45a36 1Gli uffici dei registri possono corrispondere o condurre operazioni per via elettronica.
 2ll Cantone può, mediante piattaforme riconosciute, permettere il traffico elettronico con gli uffici
 dei registri, conformemente alle prescrizioni del diritto federale.
 3Il regolamento ne disciplina i tempi e le modalità.
 Pubblicazione dei dati del registro fondiario
-37
-Art. 45b La pubblicazione dei dati del registro fondiario su supporto informatico può essere
+Art. 45b37 La pubblicazione dei dati del registro fondiario su supporto informatico può essere
 integrata nel sistema cantonale dei geodati.
 TITOLO VII
 Proprietà per piani
@@ -553,38 +486,29 @@ Apertura di fogli speciali nel
 registro fondiario definitivo
 1Per la proprietà per piani originaria sono aperti fogli speciali.38
 Art. 46
-2Il Consiglio di Stato può derogare a questa disposizione (articolo 10a cpv. 4 RRF).
-Conferma ufficiale
-1La conferma ufficiale prevista nei casi degli articoli 68 e 69 ORF è rilasciata, a richiesta
-Art. 47
-39
-dell’ufficiale del registro fondiario, dal geometra revisore del rispettivo circondario.
-29
-
 Cpv. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 469.
 Art. abrogato dalla L 22.3.2007; in vigore dal 1.6.2009 - BU 2009, 221.
-31
-Nota marginale modificata dalla L 22.3.2007; in vigore dal 1.6.2009 - BU 2009, 221.
-32
-Art. modificato dalla L 22.3.2007; in vigore dal 1.6.2009 - BU 2009, 221.
-33
-Nota marginale modificata dalla L 22.3.2007; in vigore dal 1.6.2009 - BU 2009, 221.
-34
-Art. modificato dalla L 22.3.2007; in vigore dal 1.6.2009 - BU 2009, 221.
-35
-Titolo introdotto dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 469.
-36
-Art. introdotto dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 469.
-37
-Art. introdotto dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 469.
-38
-Cpv. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 469.
+31 Nota marginale modificata dalla L 22.3.2007; in vigore dal 1.6.2009 - BU 2009, 221.
+32 Art. modificato dalla L 22.3.2007; in vigore dal 1.6.2009 - BU 2009, 221.
+33 Nota marginale modificata dalla L 22.3.2007; in vigore dal 1.6.2009 - BU 2009, 221.
+34 Art. modificato dalla L 22.3.2007; in vigore dal 1.6.2009 - BU 2009, 221.
+35 Titolo introdotto dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 469.
+36 Art. introdotto dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 469.
+37 Art. introdotto dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 469.
+38 Cpv. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 469.
+29
 30
 
 8
 
-2Le spese per il rilascio della conferma, sono calcolate a norma della Tariffa per le operazioni
+216.100
+2Il Consiglio di Stato può derogare a questa disposizione (articolo 10a cpv. 4 RRF).
 
+Conferma ufficiale
+1La conferma ufficiale prevista nei casi degli articoli 68 e 69 ORF è rilasciata, a richiesta
+Art. 47
+dell’ufficiale del registro fondiario, dal geometra revisore del rispettivo circondario.39
+2Le spese per il rilascio della conferma, sono calcolate a norma della Tariffa per le operazioni
 geometriche di tenuta a giorno delle misurazioni catastali.
 TITOLO VIII
 Volture catastali anteriori al 1.1.1912
@@ -608,14 +532,12 @@ Tasse
 Art. 51
 
 La procedura è esente da tasse.
-40
-
-TITOLO VIIIA
+TITOLO VIIIA40
 Procedura di aggiornamento pubblica (art. 976c CC)
+
 Procedura di aggiornamento pubblica
 (art. 976c CC)
-41
-Art. 51a 1La procedura di aggiornamento pubblica può essere intrapresa in presenza di un
+Art. 51a41 1La procedura di aggiornamento pubblica può essere intrapresa in presenza di un
 numero elevato di servitù, annotazioni o menzioni divenute col tempo o le circostanze desuete,
 confuse o di difficile determinazione, su richiesta dell’ufficio dei registri ove è situata la maggior
 parte dei fondi interessati, e su ordine dell’autorità di vigilanza.
@@ -635,27 +557,24 @@ CAPITOLO I
 Spese d’introduzione, adeguamento e epurazione del registro fondiario definitivo
 o prodefinitivo e loro riparto
 Ripartizione
+Cpv. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 469.
+Titolo introdotto dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 469.
+41 Art. introdotto dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 469.
+39
+40
+
+9
+
+216.100
 1Le spese derivanti dalle operazioni previste dal titolo terzo - capitolo II - della presente
 Art. 52
 legge, dedotti eventuali sussidi, sono ripartite fra i Comuni e i proprietari di fondi, di condotte e linee
 ferroviarie, nelle seguenti proporzioni:
 60% a carico del Comune;
-
-39
-
-Cpv. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 469.
-Titolo introdotto dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 469.
-41
-Art. introdotto dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 469.
-40
-
-9
-
-42
-
-40% a carico dei proprietari.
+40% a carico dei proprietari.42
 2Uguale riparto sarà applicato alle procedure di adeguamento del registro fondiario definitivo a
 seguito del nuovo riparto fondi o rinnovo della misurazione catastale.
+
 Art. 53
 Le spese a carico dei proprietari sono ripartite in proporzione al valore di stima ufficiale
 dei fondi intavolati e alla percorrenza delle linee ferroviarie e delle condotte.
@@ -699,29 +618,26 @@ verifica dei diritti reali limitati trascritti d’ufficio e per la notifica dei
 avvenuta, rimangono applicabili gli articoli 95 e seguenti della legge generale sul registro fondiario
 del 2 febbraio 1933.
 Entrata in vigore
-Art. 60
-La presente legge unitamente al suo allegato, ottenuta la necessaria approvazione
-43
-dell’autorità federale e trascorsi i termini di referendum, viene pubblicata sul Bollettino ufficiale
-44
-delle leggi e degli atti esecutivi del Cantone Ticino ed entra immediatamente in vigore.
-42
-
 Cpv. modificato dalla L 27.9.2005; in vigore dal 1.1.2007 - BU 2005, 390.
 Per le procedure d’introduzione del registro fondiario ai sensi dell’articolo 52 iniziate entro il 31 dicembre
 2006 si applica il seguente riparto:
 40% a carico dello Stato
 40% a carico del Comune
 20% a carico dei proprietari - BU 2005, 390.
-43
-Approvazione federale: 30 marzo 1998 - BU 1998, 102.
+42
 
 10
 
+216.100
+Art. 60
+La presente legge unitamente al suo allegato, ottenuta la necessaria approvazione
+dell’autorità federale43 e trascorsi i termini di referendum, viene pubblicata sul Bollettino ufficiale
+delle leggi e degli atti esecutivi del Cantone Ticino ed entra immediatamente in vigore.44
 Pubblicata nel BU 1998, 93.
 
+43
 44
 
+Approvazione federale: 30 marzo 1998 - BU 1998, 102.
 Entrata in vigore: 7 aprile 1998 - BU 1998, 93.
-
 11
