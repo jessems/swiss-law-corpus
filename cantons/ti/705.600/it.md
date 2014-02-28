@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "705.600"
 title: "Legge sugli impianti pubblicitari"
 lang: "it"
-version: "2009-05-01"
-source: "https://www.lexfind.ch/tolv/106503/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/106505/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20249"
 format: "pdf"
 ---
@@ -73,8 +73,6 @@ escluse quelle sportive e per minorenni.
 Art. modificato dalla L 17.2.2009; in vigore dal 1.5.2009 - BU 2009, 191.
 Art. modificato dalla L 17.2.2009; in vigore dal 1.5.2009 - BU 2009, 191.
 
-1
-
 3Le scritte pubblicitarie devono essere in lingua italiana. La traduzione in altre lingue è ammessa,
 
 purché non a caratteri superiori o più appariscenti.
@@ -102,8 +100,7 @@ Art. 7
 l’autorità competente per il rilascio dell’autorizzazione può ordinare le seguenti misure:
 la manutenzione, la riparazione o la modifica dell’impianto pubblicitario;
 la rimozione dell’impianto pubblicitario.
-2La procedura è disciplinata dalla Legge di procedura per le cause amministrative del 19 aprile
-1966.
+2La procedura è disciplinata dalla legge sulla procedura amministrativa del 24 settembre 2013.3
 Contravvenzioni
 Art. 8
 Le contravvenzioni alla presente legge ed al suo regolamento di applicazione sono
@@ -112,7 +109,7 @@ punite dall’autorità competente per il rilascio dell’autorizzazione con una
 Rimedi di diritto
 1Contro le decisioni del Municipio e del Dipartimento è dato ricorso al Consiglio di
 Art. 9
-3
+4
 Stato.
 2Le decisioni del Consiglio di Stato sono impugnabili al Tribunale cantonale amministrativo.
 TITOLO V
@@ -127,18 +124,16 @@ rimossi entro due anni dall’entrata in vigore della presente legge.
 Entrata in vigore
 Art. 12
 Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata
-4
+5
 nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in vigore.
 
 Pubblicata nel BU 2007, 135.
 3
 
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 481.
 Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 36.
+5
 Entrata in vigore: 20 aprile 2007 - BU 2007, 135.
 N.B. La delega al Dipartimento e le vie di ricorso contro le decisioni del medesimo saranno stabilite nel
 regolamento di applicazione che verrà emanato dopo l’entrata in vigore della modifica legislativa.
 4
-
-2
-
-3
