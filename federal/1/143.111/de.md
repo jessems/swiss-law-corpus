@@ -4,8 +4,8 @@ sr: "143.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/96"
 title: "Verordnung des EJPD vom 16. Februar 2010 über die Ausweise für Schweizer Staatsangehörige"
 lang: "de"
-version: "2010-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/96/20100301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-96-20100301-de-pdf-a.pdf"
+version: "2014-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/96/20140301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-96-20140301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des EJPD
 
 143.111
 
-vom 16. Februar 2010 (Stand am 1. März 2010)
+vom 16. Februar 2010 (Stand am 1. März 2014)
 
 Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
 gestützt auf die Artikel 4, 9 Absatz 2 und 58 Absatz 1 der Ausweisverordnung
@@ -62,7 +62,7 @@ ISO/IEC 7810; ID-1-Format; ICAO 9303
 
 143.111
 
-Bürgerrecht. Niederlassung. Aufenthalt
+Ausweisschriften
 
 2. Abschnitt: Inhalt des Ausweises
 Art. 4
@@ -84,10 +84,32 @@ Verfügung.
 halten, so wird er in Absprache mit der antragstellenden Person vorgezogen und als
 letzter Name eingetragen. Gekürzte Namen sind im Pass in der Rubrik amtliche
 Ergänzungen vollständig und in der korrekten Reihenfolge aufzuführen.
-4 Der Allianzname kann auf Verlangen als Name eingetragen werden. Führt die
+4 …5
 
-antragstellende Person einen Doppelnamen nach Artikel 160 Absatz 2 des Zivilgesetzbuches5 kann der Allianzname nicht eingetragen werden. Wird der Allianzname
-nicht als amtlicher Name eingetragen, so kann er im Pass auf Verlangen der antragstellenden Person in der Rubrik amtliche Ergänzungen aufgeführt werden.
+Art. 4a6
+
+Allianzname
+
+1 Der Allianzname im Sinne dieser Verordnung zeigt die Verbindung von zwei
+
+verheirateten oder in eingetragener Partnerschaft lebenden Personen auf. Er kann auf
+Verlangen der antragstellenden Person als Name im Pass und auf der Identitätskarte
+oder als amtliche Ergänzung im Pass eingetragen werden.
+2 Als erster Teil des Allianznamens steht der aktuelle amtliche Name der antragstellenden Person. Mit einem Bindestrich kann diesem angehängt werden:
+
+a.
+
+bei gemeinsamer Namensführung: der unmittelbar vor der Ehe oder eingetragenen Partnerschaft geführte amtliche Name oder Ledigname des nichtnamensgebenden Ehegatten respektive Partners oder der nichtnamensgebenden Ehegattin respektive Partnerin;
+
+b.
+
+bei unterschiedlicher Namensführung: der amtliche Name oder Ledigname
+des Ehegatten respektive Partners oder der Ehegattin respektive Partnerin.
+
+3 Ein bereits verwendeter Allianzname kann nach Auflösung der Ehe oder der Part-
+
+nerschaft weiterverwendet werden, wenn der amtliche Name bei der Auflösung nicht
+geändert wurde.
 Art. 5
 
 Vorname
@@ -96,6 +118,20 @@ Vorname
 
 Heimatschein, Familienregister oder ISA eingetragen. Der Rufname wird nicht
 gekennzeichnet.
+5
+6
+
+2
+
+Aufgehoben durch Ziff. I der V des EJPD vom 29. Jan. 2014, mit Wirkung seit
+1. März 2014 (AS 2014 459).
+Eingefügt durch Ziff. I der V des EJPD vom 29. Jan. 2014, in Kraft seit 1. März 2014
+(AS 2014 459).
+
+Ausweise für Schweizer Staatsangehörige. V des EJPD
+
+143.111
+
 2 Bei der Ausstellung eines Passes stehen für den Vornamen maximal 45 Zeichen
 
 inklusive Leerzeichen zur Verfügung. Für die Ausstellung einer Identitätskarte oder
@@ -111,18 +147,7 @@ Ergänzungen eingetragen werden.
 4 Hat die antragstellende Person keinen Vornamen, so werden drei Sterne (***)
 
 eingetragen.
-
-5
-
-2
-
-SR 210
-
-Ausweise für Schweizer Staatsangehörige. V des EJPD
-
 Art. 6
-
-143.111
 
 Geburtsdatum
 
@@ -163,6 +188,13 @@ maximal 380 Zeichen inklusive Leerzeichen.
 schweizerischen Landessprache oder in einer anderen Sprache aufgeführt werden,
 wenn damit das Reisen für die antragstellende Person erleichtert wird. Es sind nur
 Zeichen gemäss Zeichensatztabelle im Anhang erlaubt.
+
+3
+
+143.111
+
+Ausweisschriften
+
 3 Einschränkungen des Geltungsbereiches des Passes sind als amtliche Ergänzungen
 
 einzutragen.
@@ -176,13 +208,6 @@ Unterschrift
 1 Die antragstellende Person hat den Pass nach Erhalt unverzüglich zu unterschrei-
 
 ben.
-
-3
-
-143.111
-
-Bürgerrecht. Niederlassung. Aufenthalt
-
 2 Bei der Identitätskarte wird die Unterschrift direkt auf dem Ausweis so wiederge-
 
 geben, wie sie anlässlich der persönlichen Vorsprache zur Bestätigung der Richtigkeit der Personendaten erfasst worden ist. Bei nicht schreibfähigen antragstellenden
@@ -197,7 +222,7 @@ Fotografie
 
 einem unverschlüsselten und nicht gegen Zugriff geschützten USB-Stick (Filesystem FAT 32) in einem separaten Verzeichnis gespeichert sein. Die ausstellenden
 Behörden haften nicht für allfällige Datenverluste auf dem USB-Stick.
-2 Die Fotografie muss als Graustufenbild (8 Bit/Pixel) im Format JPEG6 mit Kom-
+2 Die Fotografie muss als Graustufenbild (8 Bit/Pixel) im Format JPEG7 mit Kom-
 
 pression mit hoher Qualität (Dateigrösse ca. 700 kB) und Baseline (Standard)Format beigebracht werden. Sie darf nicht retouchiert sein.
 3 Mit Ausnahme der Anforderungen betreffend Format müssen die Vorgaben der
@@ -214,11 +239,8 @@ b.
 Der Augenabstand (Pupille zu Pupille) muss zwischen 15 und 20 Prozent der
 Bildbreite betragen;
 
-c.
-
-Die Augen müssen im Bereich von 50–70 Prozent der Bildhöhe, gemessen
+c.8 Die Augen müssen im Bereich von 50–60 Prozent der Bildhöhe, gemessen
 vom unteren Bildrand, liegen.
-
 5 Die mitgebrachte Fotografie wird mit einem vor Ort erfassten Bild verifiziert und
 
 im System nachbearbeitet. Es besteht kein Anspruch auf Verwendung der Fotografie, wenn diese nicht alle Anforderungen erfüllt.
@@ -226,13 +248,27 @@ im System nachbearbeitet. Es besteht kein Anspruch auf Verwendung der Fotografie
 
 Mitbringen einer Fotografie hat keine Gebührenreduktion zu Folge. Der
 antragstellenden Person wird kein Ersatz für ihre Auslagen erstattet.
+
+7
+8
+
+4
+
+ISO/IEC IS 10918-1.
+Fassung gemäss Ziff. I der V des EJPD vom 29. Jan. 2014, in Kraft seit 1. März 2014
+(AS 2014 459).
+
+Ausweise für Schweizer Staatsangehörige. V des EJPD
+
 Art. 13
+
+143.111
 
 Fotomustertafel
 
 Die Fotomustertafel wird nach Artikel 5 des Publikationsgesetzes vom 18. Juni
-20047 nicht in der Amtlichen Sammlung des Bundesrechts veröffentlicht. Sie ist in
-elektronischer Form8 zugänglich und kann unentgeltlich bei den ausstellenden
+20049 nicht in der Amtlichen Sammlung des Bundesrechts veröffentlicht. Sie ist in
+elektronischer Form10 zugänglich und kann unentgeltlich bei den ausstellenden
 Behörden eingesehen werden.
 Art. 14
 
@@ -240,21 +276,7 @@ Fingerabdrücke
 
 Können von einer Hand keine Fingerabdrücke genommen werden, müssen zwei
 Fingerabdrücke der anderen Hand erfasst werden.
-6
-7
-8
-
-4
-
-ISO/IEC IS 10918-1.
-SR 170.512
-www.schweizerpass.ch
-
-Ausweise für Schweizer Staatsangehörige. V des EJPD
-
 Art. 15
-
-143.111
 
 Datum der Ausstellung und Gültigkeitsdauer
 
@@ -294,16 +316,37 @@ Namen und Vornamen der Eltern
 1 Die amtlichen Namen und Vornamen der Eltern bei Entstehung des Kindsverhält-
 
 nisses sind zu erfassen.
+
+9
+10
+
+SR 170.512
+www.schweizerpass.ch
+
+5
+
+143.111
+
+Ausweisschriften
+
 2 Hat die Mutter oder der Vater keinen Namen oder Vornamen, bestehen Unsicher-
 
 heiten über Namen oder Vornamen oder sind entweder der Name oder der Vorname
 oder beide unbekannt, so werden drei Sterne (***) eingetragen.
-Art. 19
+Art. 1911
 
-Namen und Vornamen der vormundschaftlichen Vertretung
+Vormundschaft oder umfassende Beistandschaft
 
-Besteht für die antragstellende Person eine Vormundschaft, so wird neben den
-Namen und Vornamen der Eltern, der amtliche Name und Vorname der vormundschaftlichen Vertretung erfasst.
+Besteht für die antragstellende Person eine Vormundschaft oder umfassende Beistandschaft, so werden zusätzlich folgende Daten erfasst:
+a.
+
+bei minderjährigen Personen der amtliche Name und Vorname des Vormunds;
+
+b.
+
+bei volljährigen Personen der amtliche Name und Vorname des Beistands
+oder der Beiständin.
+
 Art. 20
 
 Beilagen
@@ -318,11 +361,6 @@ Personenstandsausweis;
 –
 
 Niederlassungsausweis;
-5
-
-143.111
-
-Bürgerrecht. Niederlassung. Aufenthalt
 
 –
 
@@ -338,7 +376,7 @@ Entscheid über die Zusprechung der elterlichen Sorge;
 
 –
 
-Begründungen für amtliche Ergänzungen nach Artikel 2 Absatz 4 des Ausweisgesetzes vom 22. Juni 20019 (AwG) und Artikel 14 Absatz 5 VAwG;
+Begründungen für amtliche Ergänzungen nach Artikel 2 Absatz 4 des Ausweisgesetzes vom 22. Juni 200112 (AwG) und Artikel 14 Absatz 5 VAwG;
 
 –
 
@@ -350,7 +388,7 @@ Begründung für Austauschpass nach Artikel 20 VAwG;
 
 –
 
-Dokumente im Zusammenhang mit Ausweisverlusten nach Absatz 25.
+Dokumente im Zusammenhang mit Ausweisverlusten nach Artikel 25.
 
 2 Der antragstellenden Person wird kein Ersatz für die Beschaffung der Unterlagen
 
@@ -360,9 +398,24 @@ Art. 21
 Eintragungen im ISA für Personen, für die noch kein Ausweis nach
 AwG ausgestellt wurde
 
-In Zusammenhang mit der Datenbearbeitung nach Artikel 13 AwG10 und Artikel 29
+In Zusammenhang mit der Datenbearbeitung nach Artikel 13 AwG13 und Artikel 29
 VAwG werden im ISA Name(n), Vorname(n), Geburtsdatum und -ort, Heimatort
 sowie Geschlecht und Elternnamen erfasst.
+
+11
+12
+13
+
+6
+
+Fassung gemäss Ziff. I der V des EJPD vom 29. Jan. 2014, in Kraft seit 1. März 2014
+(AS 2014 459).
+SR 143.1
+SR 143.1
+
+Ausweise für Schweizer Staatsangehörige. V des EJPD
+
+143.111
 
 3. Kapitel: Antrag, Ausstellung und Verlust
 1. Abschnitt: Antrags- und Ausstellungsverfahren
@@ -389,20 +442,7 @@ den Umständen gebotenen Sorgfalt rückbestätigt werden.
 4 Die zuständige ausstellende Behörde erfasst die separate Einwilligung des gesetz-
 
 lichen Vertreters im ISA.
-
-9
-10
-
-6
-
-SR 143.1
-SR 143.1
-
-Ausweise für Schweizer Staatsangehörige. V des EJPD
-
 Art. 24
-
-143.111
 
 Berichtigung von Daten im ISA nach Artikel 35 Absatz 1 VAwG
 
@@ -436,7 +476,13 @@ eine Bestätigung, dass diese Darstellung in allen Teilen der Wahrheit entsprich
 sich ein Ausweismissbrauch nicht ausschliessen, meldet die zuständige
 ausstellende Behörde den Fall mit Bericht über die Umstände und angeordneten
 Massnahmen dem Bundesamt für Polizei (Bundesamt).
+
+7
+
+143.111
 Art. 26
+
+Ausweisschriften
 
 Entwertung oder Vernichtung des Ausweises
 
@@ -462,13 +508,7 @@ ist das EDA durch die zuständige ausstellende Behörde vorgängig über die Aus
 ren Passes. In Ausnahmefällen kann der Austauschpass für die Einholung von Visa
 dem vertrauenswürdigen Arbeitgeber der Passinhaberin oder des Passinhabers oder
 anderen vertrauenswürdigen Personen ausgehändigt werden. Sobald der Austauschpass nicht mehr benötigt wird, ist er unaufgefordert bei der zuständigen ausstellenden Behörde abzugeben.
-
-7
-
-143.111
 Art. 28
-
-Bürgerrecht. Niederlassung. Aufenthalt
 
 Ausstellung von Ausweisen bei Heirat
 
@@ -490,7 +530,15 @@ darf nur abgegeben werden, wenn die Personalien mit der Heiratsurkunde übereins
 zuständige ausstellende Behörde zu retournieren, die ihn entwertet oder vernichtet.
 4 Die Personendaten für eine Ausweisausstellung bei Heirat müssen einem amtlichen
 
-Dokument entnommen werden, das die Zivilstandsbeamtin oder der Zivilstandsbeamte oder die zuständige diplomatische oder konsularische Vertretung im Hinblick auf die vorzunehmende Eheschliessung erstellt hat.
+Dokument entnommen werden, das die Zivilstandsbeamtin oder der Zivilstands-
+
+8
+
+Ausweise für Schweizer Staatsangehörige. V des EJPD
+
+143.111
+
+beamte oder die zuständige diplomatische oder konsularische Vertretung im Hinblick auf die vorzunehmende Eheschliessung erstellt hat.
 Art. 29
 
 Fälschungen und Verfälschungen
@@ -514,14 +562,7 @@ Form zu verwalten bzw. aufzubewahren.
 3 Der Diebstahl von Blankopässen ist unverzüglich der Polizei und dem Bundesamt
 
 zu melden. Die entsprechenden Ausweisnummern sind im automatisierten Fahndungsystem RIPOL auszuschreiben und im ISA zu sperren.
-
-8
-
-Ausweise für Schweizer Staatsangehörige. V des EJPD
-
 Art. 31
-
-143.111
 
 Besondere Fälle
 
@@ -546,14 +587,20 @@ Art. 33
 Gültigkeitsdauer und Geltungsbereich
 
 1 Die Gültigkeitsdauer wird auf das absolute Minimum beschränkt.
+
+9
+
+143.111
+
+Ausweisschriften
+
 2 Der Geltungsbereich wird auf die direkte Rückreise in die Schweiz beschränkt. Der
 
 Text des Laissez-passer ist neben mindestens einer schweizerischen Landessprache
 auch in der Sprache aufzuführen, die im Staat, in dem die ausstellende Behörde tätig
 ist, verstanden wird.
 
-6. Kapitel:
-IDK-Antrag mittels Antragsformular bei den Wohnsitzgemeinden
+6. Kapitel: IDK-Antrag bei den Wohnsitzgemeinden14
 Art. 34
 
 Analoge Anwendbarkeit
@@ -573,13 +620,6 @@ digen ausstellenden Behörden.
 
 verschickt die notwendigen Antragsformulare nach separater Vorankündigung an
 die antragstellenden Behörden.
-
-9
-
-143.111
-
-Bürgerrecht. Niederlassung. Aufenthalt
-
 4 Treffen die Antragsformulare nicht innert nützlicher Frist nach Ankündigung des
 
 Versandes durch das BBL ein, muss die antragstellende Behörde die zuständige
@@ -601,16 +641,73 @@ Antragsformular darf aus Sicherheitsgründen nicht zum Ausfüllen an die
 antragstellende Person abgegeben werden. Dies gilt auch dann, wenn ausnahmsweise nach Artikel 12 Absatz 4 VAwG von der persönlichen Vorsprache abgesehen
 werden kann.
 
+14
+
+10
+
+Fassung gemäss Ziff. I der V des EJPD vom 29. Jan. 2014, in Kraft seit 1. März 2014
+(AS 2014 459).
+
+Ausweise für Schweizer Staatsangehörige. V des EJPD
+
+143.111
+
 9 Die antragstellende Behörde hat das Formular wahrheitsgetreu und mit Sorgfalt
 
 auszufüllen. Es muss durch die Verantwortliche oder den Verantwortlichen unterschrieben werden.
+Art. 35a15
+
+Anforderungen an Hard- und Software
+
+1 Die von der Wohnsitzgemeinde eingesetzte Hardware muss folgende Mindestan-
+
+forderungen erfüllen:
+a.
+
+Handelsüblicher Rechner mit 500 MB freiem Speicherplatz und 1 GB
+Arbeitsspeicher und einem Internetzugang;
+
+b.
+
+Scanner: vom Arbeitsplatz via Twain- oder WIA-Treiber ansprechbar mit
+einer auf 600 dpi konfigurierbaren Auflösung und 8 Bit Graustufen;
+
+c.
+
+digitale Fotokamera mit einer Mindestauflösung von 1980×1440 Pixel im
+JPEG-Format.
+
+2 Die von der Wohnsitzgemeinde eingesetzte Software muss folgende Mindestan-
+
+forderungen erfüllen:
+a.
+
+Betriebssystem: Windows 7 oder höher;
+
+b.
+
+Terminalserver: Citrix Xenapp 6.5 mit Windows 2008 R2 oder höher;
+
+c.
+
+aktueller Virenscanner;
+
+d.
+
+aktuelle JAVA-Version;
+
+e.
+
+durchgängige 32-Bit oder 64-Bit Architektur.
+
 Art. 36
 
 Datum der Antragstellung
 
-1 Das Datum der Ausstellung des Antragsformulars ist mit 8 Ziffern und zwei Zwi-
+1 Das Datum der persönlichen Vorsprache der antragstellenden Person gilt als An-
 
-schenpunkten (TT.MM.JJJJ) zu schreiben und dient als Grundlage für die Berechnung der Gültigkeitsdauer nach Artikel 5 Absatz 1 VAwG.
+tragsdatum und dient als Grundlage für die Berechnung der Gültigkeitsdauer nach
+Artikel 5 Absatz 1 VAwG.16
 2 Nach Ablauf einer Frist von zwei Monaten verliert das ausgefüllte und nicht an die
 zuständige ausstellende Behörde zur weiteren Bearbeitung weitergeleitete Antragsformular seine Gültigkeit.
 
@@ -619,7 +716,21 @@ Art. 37
 Fotografie
 
 Die Anforderungen an die mitzubringende Fotografie richten sich nach der Fotomustertafel (Art. 13).
+
+15
+16
+
+Eingefügt durch Ziff. I der V des EJPD vom 29. Jan. 2014, in Kraft seit 1. März 2014
+(AS 2014 459).
+Fassung gemäss Ziff. I der V des EJPD vom 29. Jan. 2014, in Kraft seit 1. März 2014
+(AS 2014 459).
+
+11
+
+143.111
 Art. 38
+
+Ausweisschriften
 
 Unterschrift der antragstellenden Person bzw. der gesetzlichen
 Vertretung
@@ -630,13 +741,6 @@ amt zur Verfügung gestellten Schablone einzutragen.
 2 Die schriftliche Zustimmung der gesetzlichen Vertretung kann auch auf einem
 
 separaten Dokument dem Antragsformular beigelegt werden.
-
-10
-
-Ausweise für Schweizer Staatsangehörige. V des EJPD
-
-143.111
-
 3 Die Unterschrift muss gut erkennbar mit schwarzem oder blauem Stift geschrieben
 
 sein.
@@ -661,11 +765,11 @@ und Bereinigung.
 Art. 40
 Diese Verordnung tritt am 1. März 2010 in Kraft.
 
-11
+12
 
 143.111
 
-Bürgerrecht. Niederlassung. Aufenthalt
+Ausweise für Schweizer Staatsangehörige. V des EJPD
 
 Anhang
 (Art. 10 Abs. 2 und Art. 22)
@@ -703,8 +807,6 @@ ECMA-94 Latin 1 – ISO 8859/1 (True Type Schrift Arial)
 28
 29
 30 31
-
-12
 
 32 Space 64
 33
@@ -897,6 +999,7 @@ z
 |
 }
 ~
+
 
 128
 129
@@ -1156,9 +1259,11 @@ z
 þ
 ÿ
 
-Ausweise für Schweizer Staatsangehörige. V des EJPD
+13
 
 143.111
+
+Ausweisschriften
 
 Umsetzung (nur für die Phonetik-Tabellen)
 138: S
@@ -1185,10 +1290,4 @@ Bemerkung
 Im Namen und Vornamen dürfen nur die grau hinterlegten Zeichen gebraucht werden. Die dunkelgrauen Zeichen sind zusätzlich bei den amtlichen Ergänzungen
 zugelassen.
 
-13
-
-143.111
-
 14
-
-Bürgerrecht. Niederlassung. Aufenthalt

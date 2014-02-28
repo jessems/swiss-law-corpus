@@ -4,15 +4,15 @@ sr: "143.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/96"
 title: "Ordonnance du DFJP du 16 février 2010 sur les documents d'identité des ressortissants suisses"
 lang: "fr"
-version: "2010-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/96/20100301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-96-20100301-fr-pdf-a.pdf"
+version: "2014-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/96/20140301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-96-20140301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 143.111
 Ordonnance du DFJP
 sur les documents d’identité des ressortissants suisses
-du 16 février 2010 (Etat le 1er mars 2010)
+du 16 février 2010 (Etat le 1er mars 2014)
 
 Le Département fédéral de justice et police (DFJP),
 vu les art. 4, 9, al. 2, et 58, al. 1, de l’ordonnance du 20 septembre 2002
@@ -67,7 +67,7 @@ ISO/IEC 7810; format ID-1; OACI 9303
 
 143.111
 
-Droit de cité. Etablissement. Séjour
+Documents d’identité
 
 Section 2
 
@@ -90,11 +90,32 @@ pas comporter plus de 45 caractères, espaces inclus.
 
 disponible pour le nom, il peut être placé comme dernier nom dans l’espace disponible, avec l’accord du requérant. Les noms doivent figurer en entier et dans l’ordre
 correct à la rubrique des compléments officiels du passeport.
-4 Le nom d’alliance peut être inscrit comme nom sur demande. Si le requérant porte
+4 …5
 
-un double nom au sens de l’art. 160, al. 2, du code civil5, le nom d’alliance ne peut
-pas être inscrit. Si le nom d’alliance n’est pas inscrit comme nom officiel, il peut, sur
-demande du requérant, figurer à la rubrique des compléments officiels du passeport.
+Art. 4a6
+
+Nom d’alliance
+
+1 Le nom d’alliance au sens de la présente ordonnance exprime le lien unissant deux
+
+personnes mariées ou deux partenaires enregistrés. Si le requérant en fait la demande, il peut être inscrit soit en tant que nom dans le passeport ou sur la carte
+d’identité, soit comme complément officiel dans le passeport.
+2 La première partie du nom d’alliance est le nom officiel actuel du requérant. A ce
+
+nom, séparé par un trait d’union, peut être ajouté:
+a.
+
+en cas de nom commun: le dernier nom officiel ou le nom de célibataire
+porté avant le mariage ou le partenariat enregistré par l’époux ou le partenaire ne donnant pas son nom au nouveau nom;
+
+b.
+
+en cas de nom différent: le nom officiel ou le nom de célibataire de l’époux
+ou du partenaire.
+
+3 Un nom d’alliance déjà utilisé peut, après la dissolution du mariage ou du partena-
+
+riat, être réutilisé si le nom officiel n’a pas été modifié lors de la dissolution.
 Art. 5
 
 Prénom
@@ -103,6 +124,21 @@ Prénom
 
 trôle des habitants, sur l’acte d’origine, dans le registre des familles ou dans ISA. Le
 prénom usuel n’est pas mentionné.
+
+5
+6
+
+2
+
+Abrogé par le ch. I de l’O du DFJP du 29 janv. 2014, avec effet au 1er mars 2014
+(RO 2014 459).
+Introduit par le ch. I de l’O du DFJP du 29 janv. 2014, en vigueur depuis le 1er mars 2014
+(RO 2014 459).
+
+Documents d’identité des ressortissants suisses. O du DFJP
+
+143.111
+
 2 Pour l’établissement d’un passeport, le prénom ne peut pas comporter plus de
 45 caractères, espaces inclus. Pour l’établissement d’une carte d’identité ou pour une
 offre combinée, il ne peut pas comporter plus de 30 caractères, espaces inclus.
@@ -126,17 +162,7 @@ des points de séparation (JJ.MM.AAAA).
 2 Si le jour ou le mois exacts de naissance ne sont pas connus, les chiffres inconnus
 
 sont remplacés par des zéros. L’année de naissance doit toujours être inscrite.
-5
-
-2
-
-RS 210
-
-Documents d’identité des ressortissants suisses. O du DFJP
-
 Art. 7
-
-143.111
 
 Sexe
 
@@ -168,6 +194,13 @@ figurant en annexe sont autorisés.
 3 Les restrictions au champ d’application du passeport doivent figurer comme com-
 
 pléments officiels.
+
+3
+
+143.111
+
+Documents d’identité
+
 4 L’inscription ultérieure ou la suppression d’un complément officiel doit être requi-
 
 se auprès de l’autorité d’établissement compétente, qui la consigne. Le requérant
@@ -194,15 +227,9 @@ Photographie
 elle doit être enregistrée dans un répertoire séparé sur une clé USB non cryptée et
 non protégée (système de fichiers FAT 32). Les autorités d’établissement n’ont pas à
 répondre d’une éventuelle perte des données enregistrées sur la clé USB.
-3
-
-143.111
-
-Droit de cité. Etablissement. Séjour
-
 2 La photographie doit comporter les caractéristiques suivantes: image en niveaux de
 
-gris (8 bits par pixel) en format JPEG6, avec une compression de haute qualité (taille
+gris (8 bits par pixel) en format JPEG7, avec une compression de haute qualité (taille
 du fichier: env. 700 kB) de format baseline (standard). Elle ne peut pas être retouchée.
 3 A l’exception des exigences relatives au format, les prescriptions prévues par le
 
@@ -219,10 +246,7 @@ b.
 l’espace entre les yeux (entre les deux pupilles) doit représenter entre 15 et
 20 % de la largeur de la photographie;
 
-c.
-
-les yeux doivent figurer dans une zone se situant entre 50 et 70 % de la hauteur de la photographie à compter du bord inférieur de celle-ci.
-
+c.8 Les yeux doivent figurer dans une zone se situant entre 50 et 60 % de la hauteur de la photographie à compter du bord inférieur de celle-ci.
 5 La photographie apportée par le requérant est vérifiée à l’aide d’une photographie
 
 prise sur place et est adaptée dans le système. Il n’existe aucun droit à l’utilisation de
@@ -230,13 +254,27 @@ cette photographie si elle ne répond pas à toutes les exigences requises.
 6 Le fait d’apporter une photographie ne donne aucun droit à une réduction de
 
 l’émolument. Le requérant n’est pas remboursé pour les frais occasionnés.
+
+7
+8
+
+4
+
+ISO/IEC IS 10918-1
+Nouvelle teneur selon le ch. I de l’O du DFJP du 29 janv. 2014, en vigueur depuis le
+1er mars 2014 (RO 2014 459).
+
+Documents d’identité des ressortissants suisses. O du DFJP
+
 Art. 13
+
+143.111
 
 Tableau des photos-types
 
-Conformément à l’art. 5 de la loi du 18 juin 2004 sur les publications officielles7, le
+Conformément à l’art. 5 de la loi du 18 juin 2004 sur les publications officielles9, le
 tableau des photos-types n’est pas publié dans le Recueil officiel du droit fédéral. Il
-est accessible sous forme électronique8 et peut être consulté gratuitement auprès des
+est accessible sous forme électronique10 et peut être consulté gratuitement auprès des
 autorités d’établissement.
 Art. 14
 
@@ -255,22 +293,7 @@ tion et sert de référence pour calculer la durée de validité.
 
 demande est déterminante pour le calcul de la durée de validité. La limitation de la
 durée de validité au sens des art. 5, al. 3, et 13, al. 4, OLDI est réservée.
-
-6
-7
-8
-
-4
-
-ISO/IEC IS 10918-1
-RS 170.512
-www.passeportsuisse.ch
-
-Documents d’identité des ressortissants suisses. O du DFJP
-
 Art. 16
-
-143.111
 
 Numéro du document d’identité
 
@@ -303,16 +326,37 @@ Noms et prénoms des parents
 1 Il faut inscrire les noms et prénoms officiels qui sont ceux des parents au moment
 
 de l’établissement du lien de filiation.
+
+9
+10
+
+RS 170.512
+www.passeportsuisse.ch
+
+5
+
+143.111
+
+Documents d’identité
+
 2 Si la mère ou le père n’a pas de nom ou de prénom, s’il y a des incertitudes quant à
 
 leur nom ou prénom ou si soit le nom, soit le prénom, soit les deux, sont inconnus,
 trois astérisques (***) sont inscrits dans le champ correspondant.
-Art. 19
+Art. 1911
 
-Noms et prénoms du représentant tutélaire
+Tutelle ou curatelle de portée générale
 
-Si le requérant est sous tutelle, le nom et le prénom officiels du représentant tutélaire
-sont inscrits à côté des noms et prénoms des parents.
+Si le requérant est sous tutelle ou sous curatelle de portée générale, les données
+suivantes sont également saisies:
+a.
+
+pour les personnes mineures, le nom officiel et le prénom du tuteur;
+
+b.
+
+pour les personnes majeures, le nom officiel et le prénom du curateur.
+
 Art. 20
 
 Annexes
@@ -320,9 +364,6 @@ Annexes
 1 Les documents suivants notamment peuvent être requis lors de la demande et saisis
 
 dans ISA:
-
-9
-
 –
 
 un certificat individuel d’état civil;
@@ -346,14 +387,7 @@ la décision concernant l’octroi de l’autorité parentale;
 –
 
 les motifs des compléments officiels conformément aux art. 2, al. 4, de la loi
-du 22 juin 2001 sur les documents d’identité (LDI)9 et 14, al. 5, OLDI;
-RS 143.1
-
-5
-
-143.111
-
-Droit de cité. Etablissement. Séjour
+du 22 juin 2001 sur les documents d’identité (LDI)12 et 14, al. 5, OLDI;
 
 –
 
@@ -378,9 +412,22 @@ Art. 21
 Inscriptions dans ISA des personnes pour lesquelles aucun document
 d’identité n’a encore été établi conformément à la LDI
 
-Lorsqu’il y a traitement de données conformément aux art. 13 LDI10 et 29 OLDI, les
+Lorsqu’il y a traitement de données conformément aux art. 13 LDI13 et 29 OLDI, les
 noms, prénoms, date de naissance, lieu de naissance, lieu d’origine et sexe sont
 saisis dans ISA, ainsi que les noms des parents.
+
+11
+12
+13
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du DFJP du 29 janv. 2014, en vigueur depuis le
+1er mars 2014 (RO 2014 459).
+RS 143.1
+RS 143.1
+
+Documents d’identité des ressortissants suisses. O du DFJP
 
 Chapitre 3
 Section 1
@@ -391,6 +438,8 @@ Procédure de demande et d’établissement
 Art. 22
 
 Tableau des caractères
+
+143.111
 
 Pour la saisie des données de la demande, seuls les caractères prévus dans le tableau
 des caractères figurant en annexe sont admis.
@@ -419,16 +468,6 @@ OLDI
 A l’exception de la rubrique des compléments officiels dans le passeport, l’autorité
 d’établissement compétente ne peut rectifier que les données qui ne figurent pas
 directement dans le document d’identité ou qui ne sont pas enregistrées sur la puce.
-10
-
-6
-
-RS 143.1
-
-Documents d’identité des ressortissants suisses. O du DFJP
-
-143.111
-
 Dans tous les autres cas, un nouveau document d’identité doit être demandé, avec
 correction correspondante dans ISA.
 Art. 25
@@ -456,7 +495,13 @@ une confirmation attestant que ce compte rendu est conforme en tous points
 un abus en matière de documents d’identité ne peut être exclu, l’autorité
 d’établissement compétente déclare le cas à l’Office fédéral de la police (office) et
 joint à sa déclaration un rapport sur les circonstances et sur les mesures ordonnées.
+
+7
+
+143.111
 Art. 26
+
+Documents d’identité
 
 Mise hors d’usage ou destruction du document d’identité
 
@@ -495,12 +540,6 @@ Etablissement de documents d’identité en cas de mariage
 
 les données personnelles valables dès le mariage au plus tôt 60 jours ouvrables avant
 la date prévue du mariage. Le document d’identité peut être remis au requérant par
-7
-
-143.111
-
-Droit de cité. Etablissement. Séjour
-
 l’officier d’état-civil lors de la cérémonie de mariage. A l’étranger, le document
 d’identité est remis par la représentation diplomatique ou consulaire après le
 mariage.
@@ -516,6 +555,13 @@ jamais les deux documents d’identité simultanément. Le nouveau document d’
 celles figurant sur l’acte de mariage. L’ancien document d’identité doit être repris au
 moment de la remise du nouveau document et retourné à l’autorité d’établissement
 compétente, qui le met hors d’usage ou le détruit.
+
+8
+
+Documents d’identité des ressortissants suisses. O du DFJP
+
+143.111
+
 4 Les données personnelles permettant de déposer une demande avant le mariage
 
 doivent être extraites d’un document officiel établi par l’officier d’état civil ou la
@@ -555,9 +601,6 @@ Si une personne dépose à plusieurs reprises des demandes de passeport provisoi
 si des éléments donnent à croire que ces passeports ont été utilisés frauduleusement,
 l’autorité d’établissement doit en informer l’office et établir à son intention un
 rapport sur les circonstances entourant le cas, notamment sur l’urgence de l’établissement et les mesures ordonnées.
-8
-
-Documents d’identité des ressortissants suisses. O du DFJP
 
 Chapitre 5
 
@@ -566,8 +609,6 @@ Laissez-passer
 Art. 32
 
 But et contenu
-
-143.111
 
 1 Les
 
@@ -582,14 +623,20 @@ Art. 33
 Durée de validité et champ d’application
 
 1 La durée de validité est limitée au strict minimum.
+
+9
+
+143.111
+
+Documents d’identité
+
 2 Le champ d’application se limite au retour direct en Suisse. Le laissez-passer doit
 
 être rédigé dans au moins une des langues nationales suisses et dans une langue
 comprise dans l’Etat où se trouve l’autorité d’établissement.
 
 Chapitre 6
-Demande de carte d’identité sur la base de la formule de demande
-auprès de la commune de domicile
+Demande de carte d’identité auprès de la commune de domicile14
 Art. 34
 
 Applicabilité par analogie
@@ -620,13 +667,6 @@ dernière informe l’office et bloque, au besoin, les formules de demande dans 
 demande endommagées ou rendues inutilisables lors de l’envoi. Celles-ci doivent
 être envoyées à l’autorité d’établissement compétente pour comptabilisation et
 destruction.
-
-9
-
-143.111
-
-Droit de cité. Etablissement. Séjour
-
 6 Les formules de demande doivent être conservées en lieu sûr. Les vols de formules
 
 de demande doivent être déclarés sans délai à l’office, à la police ainsi qu’à
@@ -642,14 +682,72 @@ personne.
 9 L’autorité chargée de transmettre la demande doit remplir la formule de manière
 
 conforme à la vérité et avec soin. La formule doit être signée par le responsable.
+14
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du DFJP du 29 janv. 2014, en vigueur depuis le
+1er mars 2014 (RO 2014 459).
+
+Documents d’identité des ressortissants suisses. O du DFJP
+
+Art. 35a15
+
+143.111
+
+Exigences concernant le matériel informatique et le logiciel
+
+1 Le matériel informatique utilisé par la commune de domicile doit répondre aux
+
+exigences minimales suivantes:
+a.
+
+ordinateur habituellement disponible sur le marché disposant d’une capacité
+de mémoire libre de 500 MB, d’une mémoire de travail de 1 GB et d’une
+connexion Internet;
+
+b.
+
+scanner: accessible depuis la place de travail via le pilote TWAIN ou le
+pilote WIA avec une résolution configurable jusqu’à 600 dpi et avec 8 bits
+de niveaux de gris;
+
+c.
+
+appareil photo numérique avec une résolution minimale de 1980×1440
+pixels en format JPEG.
+
+2 Le logiciel utilisé par la commune de domicile doit répondre aux exigences mini-
+
+males suivantes:
+a.
+
+système d’exploitation: Windows 7 ou versions suivantes;
+
+b.
+
+terminal server: Citrix Xenapp 6.5 avec Windows 2008 R2 ou versions suivantes;
+
+c.
+
+antivirus à jour;
+
+d.
+
+version JAVA à jour;
+
+e.
+
+architecture entière de 32 bits ou de 64 bits.
+
 Art. 36
 
 Date de dépôt de la demande
 
-1 La date d’établissement de la formule de demande doit être inscrite avec huit
+1 La date à laquelle le requérant s’est présenté en personne auprès de l’autorité est
 
-chiffres et des points de séparation (JJ.MM.AAAA) elle sert de base pour le calcul
-de la durée de validité au sens de l’art. 5, al. 1, OLDI.
+considérée comme étant la date de la demande et sert de base pour le calcul de la
+durée de validité au sens de l’art. 5, al. 1, OLDI.16
 2 La
 
 formule de demande remplie et non transmise à l’autorité d’établissement
@@ -668,6 +766,20 @@ Signature du requérant ou du représentant légal
 
 signature doit être intégralement apposée dans le champ correspondant,
 conformément au modèle fourni par l’office.
+
+15
+16
+
+Introduit par le ch. I de l’O du DFJP du 29 janv. 2014, en vigueur depuis le
+1er mars 2014 (RO 2014 459).
+Nouvelle teneur selon le ch. I de l’O du DFJP du 29 janv. 2014, en vigueur depuis le
+1er mars 2014 (RO 2014 459).
+
+11
+
+143.111
+
+Documents d’identité
 
 2 L’autorisation écrite du représentant légal peut également être jointe à la formule
 
@@ -688,24 +800,19 @@ d’identité, l’autorité d’établissement compétente compare celles-ci av
 déjà saisies dans ISA. Si elle constate que le requérant est déjà en possession d’un
 document d’identité du même type, elle en informe l’autorité chargée de transmettre
 la demande et la prie d’éclaircir la situation et d’y remédier.
-10
-
-Documents d’identité des ressortissants suisses. O du DFJP
 
 Chapitre 7
-
-143.111
 
 Entrée en vigueur
 
 Art. 40
 La présente ordonnance entre en vigueur le 1er mars 2010.
 
-11
+12
 
 143.111
 
-Droit de cité. Etablissement. Séjour
+Documents d’identité des ressortissants suisses. O du DFJP
 
 Annexe
 (art. 10, al. 2, et art. 22)
@@ -743,8 +850,6 @@ ECMA-94 Latin 1 – ISO 8859/1 (police True Type Arial)
 28
 29
 30 31
-
-12
 
 32 Space 64
 33
@@ -937,6 +1042,7 @@ z
 |
 }
 ~
+
 
 128
 129
@@ -1196,9 +1302,11 @@ z
 þ
 ÿ
 
-Documents d’identité des ressortissants suisses. O du DFJP
+13
 
 143.111
+
+Documents d’identité
 
 Application (pour les tableaux de phonétique uniquement)
 138: S
@@ -1225,10 +1333,4 @@ Remarque
 Seuls les caractères surlignés en gris clair peuvent être utilisés pour les noms et les
 prénoms. Les caractères surlignés en gris foncé sont en plus autorisés pour la rubrique des compléments officiels.
 
-13
-
-143.111
-
 14
-
-Droit de cité. Etablissement. Séjour
