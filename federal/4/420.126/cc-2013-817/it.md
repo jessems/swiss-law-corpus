@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/817"
 title: "Ordinanza del 29 novembre 2013 sulle misure collaterali per la partecipazione della Svizzera ai programmi quadro dell'Unione europea nel settore della ricerca e dell'innovazione (OPQRI)"
 short: "OPQRI"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/817/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-817-20140101-it-pdf-a.pdf"
+version: "2014-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/817/20140301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-817-20140301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 420.126
 Ordinanza
-sulle misure collaterali per la partecipazione della Svizzera
-ai programmi quadro dell’Unione europea nel settore della
-ricerca e dell’innovazione
+sulle misure collaterali per la partecipazione
+della Svizzera ai programmi quadro dell’Unione europea
+nel settore della ricerca e dell’innovazione
 (OPQRI)
-del 29 novembre 2013 (Stato 1° gennaio 2014)
+del 29 novembre 2013 (Stato 1° marzo 2014)
 
 Il Consiglio federale svizzero,
 visti gli articoli 29 capoverso 2 e 56 della legge federale del 14 dicembre 20121
@@ -127,27 +127,38 @@ lucrativo che assumono il coordinamento amministrativo di un progetto, a
 condizione che la proposta di progetto sia stata valutata positivamente dai
 periti indipendenti incaricati dalla Commissione europea;
 
-b. e c. ... 3
-2 e 3 ...4
-4 I sussidi sono accordati a posteriori su richiesta tramite decisione. L’importo è di
+b.3 imprese con sede in Svizzera che assumono il coordinamento amministrativo
+di un progetto parallelamente all’attività di ricerca vera e propria, a condizione che la proposta di progetto sia stata valutata positivamente dai periti
+indipendenti incaricati dalla Commissione europea;
 
-8000 franchi.
 2
 3
-4
 
 2
 
 GU C 236 del 26.10.2012, p. 47
-Non ancora in vigore. Vedi l’art. 10 cpv. 2 qui appresso.
-Non ancora in vigore. Vedi l’art. 10 cpv. 2 qui appresso.
+In vigore dal 1° mar. 2014 (RU 2014 465).
 
 Misure collaterali per la partecipazione della Svizzera
 ai programmi quadro dell’UE nel settore della ricerca e dell’innovazione. O
 
-Art. 6
-
 420.126
+
+c.4 microimprese, piccole e medie imprese (PMI) indipendenti costituite in base
+al diritto svizzero, a condizione che la proposta di progetto sia la prima
+presentata dall’impresa interessata nell’ambito di una generazione di programmi quadro di ricerca e che sia stata valutata da periti indipendenti incaricati dalla Commissione europea.
+2 Sono considerate indipendenti le imprese non controllate o controllate per il 25 per
+
+cento al massimo del capitale e dei diritti di voto, direttamente o indirettamente, da
+altre imprese, altri enti pubblici o altre corporazioni di diritto pubblico singolarmente o congiuntamente.5
+3 Sono considerate PMI le imprese con al massimo 249 posti di lavoro a tempo
+
+pieno e con un fatturato annuo non superiore a 77,5 milioni di franchi o un bilancio
+annuo non superiore a 66,7 milioni di franchi.6
+4 I sussidi sono accordati a posteriori su richiesta tramite decisione. L’importo è di
+
+8000 franchi.
+Art. 6
 
 Sussidi per la partecipazione a iniziative, programmi e progetti
 
@@ -159,7 +170,7 @@ a.
 centri di ricerca universitari e centri di ricerca extrauniversitari a scopo non
 lucrativo;
 
-b.5 ...
+b.7 imprese nell’ambito dell’articolo 29 capoverso 1 lettera e LPRI.
 2 Possono essere concessi sussidi su richiesta se tali iniziative, programmi e progetti
 
 soddisfano importanti esigenze del settore svizzero della ricerca e dell’innovazione e
@@ -186,6 +197,23 @@ altre spese imputabili in modo comprovato alla preparazione o alla realizzazione
 4 La SEFRI decide in merito ai sussidi fino a un importo di 1 milione di franchi. Per
 i sussidi superiori a 1 milione di franchi decide il DEFR su proposta della SEFRI.
 Per i sussidi superiori a 2 milioni di franchi occorre il consenso del Dipartimento
+
+4
+5
+6
+7
+
+In vigore dal 1° mar. 2014 (RU 2014 465).
+In vigore dal 1° mar. 2014 (RU 2014 465).
+In vigore dal 1° mar. 2014 (RU 2014 465).
+In vigore dal 1° mar. 2014 (RU 2014 465).
+
+3
+
+420.126
+
+Promozione della ricerca e dell'innovazione
+
 federale delle finanze. In tal caso, qualora non si giunga a un accordo la decisione
 spetta al Consiglio federale su proposta del DEFR.
 5 I sussidi sono concessi tramite decisioni o nell’ambito di contratti.
@@ -204,19 +232,8 @@ Art. 8
 1 Ai fini della partecipazione svizzera a programmi, iniziative e progetti secondo
 
 l’articolo 1 capoverso 1 il Dipartimento competente è autorizzato a concludere tratti
-
-5
-
-Non ancora in vigore. Vedi l’art. 10 cpv. 2 qui appresso.
-
-3
-
-420.126
-
-Promozione della ricerca e dell'innovazione
-
 internazionali di portata limitata ai sensi dell’articolo 7a capoverso 2 della legge del
-21 marzo 19976 sull’organizzazione del Governo e dell’Amministrazione.
+21 marzo 19978 sull’organizzazione del Governo e dell’Amministrazione.
 2 Può delegare tale competenza a un ufficio federale.
 3 Prima di concludere trattati secondo il capoverso 1 nell’ambito della Comunità
 
@@ -229,7 +246,7 @@ Art. 9
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza del 22 novembre 20067 sulle misure collaterali per la partecipazione
+L’ordinanza del 22 novembre 20069 sulle misure collaterali per la partecipazione
 della Svizzera ai programmi quadro di ricerca delle Comunità europee è abrogata.
 Art. 10
 
@@ -240,8 +257,8 @@ Entrata in vigore
 
 tera b entrano in vigore successivamente.
 
-6
-7
+8
+9
 
 4
 

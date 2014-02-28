@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/817"
 title: "Ordonnance du 29 novembre 2013 relative aux mesures d'accompagnement pour la participation de la Suisse aux programmes-cadres de recherche de l'Union européenne (OMAcPCR)"
 short: "OMAcPCR"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/817/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-817-20140101-fr-pdf-a.pdf"
+version: "2014-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/817/20140301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-817-20140301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative aux mesures d’accompagnement
 pour la participation de la Suisse aux programmes-cadres
 de recherche de l’Union européenne
 (OMAcPCR)
-du 29 novembre 2013 (Etat le 1er janvier 2014)
+du 29 novembre 2013 (Etat le 1er mars 2014)
 
 Le Conseil fédéral suisse,
 vu les art. 29, al. 2, et 56 de la loi fédérale du 14 décembre 2012 sur
@@ -131,26 +131,39 @@ a.
 aux établissements de recherche du domaine des hautes écoles et aux établissements de recherche sans but lucratif situés en dehors du domaine des hautes écoles assumant la coordination administrative du projet à condition que
 la proposition de projet ait été évaluée positivement par les experts indépendants mandatés par la Commission européenne;
 
-b. et c.3 …
-2 et 3 …4
-4 Les contributions sont octroyées sur demande, a posteriori, par voie de décision.
-Elles se montent à 8000 francs.
+b.3 aux entreprises domiciliées en Suisse assumant la coordination administrative d’un projet en sus de l’activité de recherche proprement dite à condition
+que la proposition de projet ait été évaluée positivement par les experts
+indépendants mandatés par la Commission européenne;
+
 2
 3
-4
 
 2
 
 JO C 236 du 26.10.2012, p. 47
-Pas encore en vigueur. Voir l’art. 10, al. 2, ci-après.
-Pas encore en vigueur. Voir l’art. 10, al. 2, ci-après.
+En vigueur depuis le 1er mars 2014 (RO 2014 465).
 
 Mesures d’accompagnement pour la participation de la Suisse
 aux programmes-cadres de recherche de l’Union européenne. O
 
-Art. 6
-
 420.126
+
+c.4 aux microentreprises et aux petites et moyennes entreprises (PME) indépendantes constituées selon le droit suisse, à condition que la proposition de
+projet soit la première de l’entreprise concernée par la génération de programmes-cadres de recherche et qu’elle ait été évaluée positivement par les
+experts indépendants mandatés par la Commission européenne.
+2 Sont réputées indépendantes les entreprises qui ne sont pas contrôlées, ou contrô-
+
+lées à moins de 25 % du capital ou des droits de vote, directement ou indirectement,
+par d’autres entreprises, des organismes publics ou des corporations de droit public,
+à titre individuel ou conjointement.5
+3 Sont réputées PME, les entreprises comptant 249 postes à plein temps au plus et
+
+dont le chiffre d’affaires annuel n’excède pas 77,5 millions de francs ou dont le bilan
+annuel n’excède pas 66,7 millions de francs.6
+4 Les contributions sont octroyées sur demande, a posteriori, par voie de décision.
+Elles se montent à 8000 francs.
+
+Art. 6
 
 Octroi de contributions pour la participation à des initiatives,
 programmes ou projets
@@ -163,11 +176,11 @@ a.
 
 aux établissements de recherche du domaine des hautes écoles et aux établissements de recherche sans but lucratif situés en dehors du domaine des hautes écoles;
 
-b.5 …
+b.7 aux entreprises visées à l’art. 29, al. 1, let. e, LERI.
 2 Les contributions sont octroyées sur demande si la participation à ces initiatives,
+
 programmes ou projets répond à un fort besoin de la recherche et innovation suisse
 et qu’elle:
-
 a.
 
 ne peut être financée par d’autres sources; ou
@@ -178,6 +191,11 @@ présuppose qu’une contribution nationale soit octroyée aux participants.
 
 3 Elles sont octroyées pour les dépenses suivantes:
 
+4
+5
+6
+7
+
 a.
 
 frais de personnel sur la base des rémunérations effectives jusqu’à concurrence des montants maximaux prévus dans le barème de la Commission pour
@@ -187,6 +205,17 @@ b.
 
 autres frais occasionnés par la préparation ou l’exécution de travaux de
 recherche et d’innovation dans le cadre de la participation.
+
+En vigueur depuis le 1er mars 2014 (RO 2014 465).
+En vigueur depuis le 1er mars 2014 (RO 2014 465).
+En vigueur depuis le 1er mars 2014 (RO 2014 465).
+En vigueur depuis le 1er mars 2014 (RO 2014 465).
+
+3
+
+420.126
+
+Encouragement de la recherche et de l’innovation
 
 4 Le SEFRI décide de l’octroi des contributions jusqu’à concurrence de 1 million de
 
@@ -206,17 +235,7 @@ Evaluation et rapports
 soit évaluée.
 2 Il fait périodiquement rapport au Conseil fédéral.
 
-5
-
-Pas encore en vigueur. Voir l’art. 10, al. 2, ci-après.
-
-3
-
-420.126
-
 Section 3
-
-Encouragement de la recherche et de l’innovation
 
 Compétence de conclure des traités internationaux
 
@@ -224,7 +243,7 @@ Art. 8
 1 Le département compétent en la matière est autorisé à conclure, sur les objets visés
 
 à l’art. 1, al. 1, des traités internationaux de portée mineure au sens de l’art. 7a, al. 2,
-de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration6.
+de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration8.
 2 Il peut déléguer cette compétence à un office fédéral.
 3 Avant de conclure un traité au sens de l’al. 1 sur des objets relevant de la Commu-
 
@@ -240,7 +259,7 @@ Art. 9
 Abrogation d’un autre acte
 
 L’ordonnance du 22 novembre 2006 relative aux mesures d’accompagnement pour
-la participation de la Suisse aux programmes-cadres des Communautés européennes7 est abrogée.
+la participation de la Suisse aux programmes-cadres des Communautés européennes9 est abrogée.
 Art. 10
 
 Entrée en vigueur
@@ -249,9 +268,8 @@ Entrée en vigueur
 2 Les art. 5, al. 1, let. b et c, 2 et 3, et art. 6, al. 1, let. b, entrent en vigueur ultérieu-
 
 rement.
-
-6
-7
+8
+9
 
 4
 
