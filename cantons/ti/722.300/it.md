@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "722.300"
 title: "Legge sulle acque sotterranee"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/122732/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/122738/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22117"
 format: "pdf"
 ---
 
-9.1.3.2
+722.300
+
 Legge
 sulle acque sotterranee
 (del 12 settembre 1978)
@@ -60,13 +61,14 @@ Ricorsi
 
 1
 
+722.300
 1I ricorsi contro il catasto possono essere proposti al Dipartimento entro 30 giorni
 Art. 6
 dalla scadenza del periodo di pubblicazione.
 2I ricorsi contro la decisione del Dipartimento devono essere presentati entro 30 giorni al
-1
-Consiglio di Stato.
-3La procedura di ricorso è disciplinata dalla legge di procedura per le cause amministrative.
+Consiglio di Stato.1
+3La procedura di ricorso è disciplinata dalla legge sulla procedura amministrativa del 24
+settembre 2013.2
 4È riservato l’art. 8.
 
 Decadenza
@@ -113,13 +115,17 @@ interessati.
 b) Pubblicazione
 3Gli atti sono deposti per il periodo di un mese presso il Dipartimento e le cancellerie dei Comuni
 interessati.
-c) Reiezione senza pubblicazione
 1
-
-Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 37.
+2
 
 2
 
+Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 37.
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 482.
+
+722.300
+
+c) Reiezione senza pubblicazione
 Art. 14
 Quando vi siano evidenti ragioni d’interesse pubblico il Consiglio di Stato può
 respingere la domanda senza la pubblicazione di cui all’art. 13.
@@ -139,8 +145,7 @@ e) Decisione
 Art. 16
 perentorio per le osservazioni.
 2Il Consiglio di Stato decide sulla domanda e sulle eventuali opposizioni tenendo conto della
-2
-migliore utilizzazione dell’acqua nell’interesse della collettività.
+migliore utilizzazione dell’acqua nell’interesse della collettività.3
 3Le contestazioni di natura civile sono rinviate al giudice civile.
 4Se la concessione comporta un’espropriazione, è applicabile la legge cantonale relativa.
 5La concessione è data con la riserva dei diritti dei terzi.
@@ -166,21 +171,21 @@ a) casi straordinari
 Art. 19
 In periodi di grave penuria di acqua il Consiglio di Stato può ridurre
 temporaneamente le quantità di acqua concessionate.
-b) Interesse pubblico; conseguimento fraudolento;
-inadempienze
+b) Interesse pubblico; conseguimento fraudolento; inadempienze
 1La concessione può essere modificata o revocata in ogni tempo, previa diffida del
 Art. 20
 Dipartimento, per motivi di interesse pubblico.
 2Essa è pure revocata quando sia stata ottenuta con indicazioni false o inveritiere, o previa
 diffida, quando il concessionario non rispetti le condizioni.
 3È riservata l’azione penale.
-Indennità
-2
-
-Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 37.
 
 3
 
+Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 37.
+3
+
+722.300
+Indennità
 1Nessuna indennità è dovuta al concessionario alla scadenza della concessione.
 Art. 21
 2Al concessionario è dovuta una indennità, da stabilire in conformità delle norme previste per il
@@ -189,7 +194,6 @@ pubblici:
 a) quando la concessione sia revocata per motivi di interesse pubblico;
 b) quando lo Stato chieda che gli impianti e i fondi del concessionario passino in suo uso e
 proprietà.
-
 Rinnovo
 Art. 22
 
@@ -209,9 +213,7 @@ b) decisione e ricorso
 1Il Dipartimento decide sentito l’avviso dei Comuni e dei Consorzi di Comuni
 Art. 25
 interessati.
-2Contro le decisioni del Dipartimento è dato ricorso nel termine di quindici giorni al Consiglio di
-3
-Stato.
+2Contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato.4
 3L’autorizzazione è data con la riserva dei diritti dei terzi.
 Contenuto dell’autorizzazione
 1L’autorizzazione stabilisce le condizioni d’utilizzazione e la durata e in particolare i
@@ -235,13 +237,13 @@ autorizzate direttamente dal Dipartimento e possono essere date per la durata ma
 mesi.
 D. Tasse
 Principio
-
-3
-
-Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 37.
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 478; precedente modifica: BU
+2009, 37.
+4
 
 4
 
+722.300
 1Le concessioni, le autorizzazioni e le captazioni provvisorie sono soggette alle tasse
 Art. 29
 fissate dal regolamento di applicazione, giusta i criteri seguenti.
@@ -270,15 +272,13 @@ Vigilanza; ricorso
 Art. 32
 2In particolare esso può ispezionare, in ogni tempo, gli impianti di captazione privati e pubblici,
 verificare il funzionamento o ordinare le misure del caso.
-3Contro le decisioni del Dipartimento è dato ricorso nel termine di quindici giorni al Consiglio di
-4
-Stato, le cui decisioni sono impugnabili davanti al Tribunale cantonale amministrativo.
+3Contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato, le cui decisioni sono
+impugnabili davanti al Tribunale cantonale amministrativo.5
 Penalità
 1I contravventori alle norme della presente legge sono punibili con multa fino a fr.
 Art. 33
 20'000.-- secondo le norme della legge del 20 aprile 2010 di procedura per le contravvenzioni,
-5
-dal Dipartimento competente.
+dal Dipartimento competente.6
 2Le persone giuridiche sono solidalmente responsabili del pagamento di multe inflitte a organi o
 incaricati che hanno commesso l’infrazione nell’esercizio aziendale.
 Capitolo V
@@ -288,15 +288,12 @@ Art. 34
 Decorsi i termini per l’esercizio del diritto di referendum, la legge è pubblicata nel
 Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone. Il Consiglio di Stato ne fissa
 l’entrata in vigore.
-
 Messa in vigore a contare dal 1° aprile 1979.
-
 Pubblicata nel BU 1979, 53.
 
-4
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 478; precedente modifica: BU
+2009, 37.
+6 Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 261.
 5
-
-Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 37.
-Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 261.
 
 5
