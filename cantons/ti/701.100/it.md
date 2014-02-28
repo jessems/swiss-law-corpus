@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "701.100"
 title: "Legge sullo sviluppo territoriale"
 lang: "it"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/120274/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/120276/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21769"
 format: "pdf"
 ---
@@ -292,8 +292,9 @@ a) il Comune,
 b) i già ricorrenti, per gli stessi motivi,
 c) ogni altra persona o ente che dimostri un interesse degno di protezione a dipendenza delle
 modifiche decise dal Consiglio di Stato.
-3Per i motivi di ricorso e la procedura si applica la Legge di procedura per le cause amministrative
-del 19 aprile 1966.
+3Per i motivi di ricorso e la procedura si applica la legge sulla procedura amministrativa del 24
+2
+settembre 2013.
 Entrata in vigore
 1Il piano regolatore entra in vigore con l’approvazione del Consiglio di Stato.
 Art. 31
@@ -333,6 +334,10 @@ Procedura del programma d’urbanizzazione
 Art. 36
 finanziario, e lo pubblica per un periodo di trenta giorni presso la cancelleria comunale; durante
 questo periodo ogni interessato può presentare osservazioni.
+2
+
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 476.
+
 2Il Municipio adotta il programma d’urbanizzazione.
 3Il programma d’urbanizzazione è modificato in caso di mutate circostanze.
 
@@ -399,10 +404,11 @@ b) verifica periodica
 1Il Consiglio di Stato ne verifica periodicamente i parametri del Regolamento e l’elenco
 Art. 43
 dei Comuni interessati; li adatta, se del caso, sentita la commissione consultiva.
+
 2Il Regolamento abroga tutte le norme comunali che definiscono il fabbisogno di posteggi privati;
+
 restano riservate disposizioni più restrittive a tutela dei nuclei o per motivi di mobilità e protezione
 dell’ambiente.
-
 Sezione 3
 Piano d’utilizzazione cantonale
 Definizione e componenti
@@ -459,8 +465,8 @@ Art. 50
 d’adozione.
 Sezione 4
 Piano particolareggiato
-Definizione e scopo
 
+Definizione e scopo
 Art. 51
 Il piano particolareggiato stabilisce nel dettaglio scopo, luogo e misura dell’uso
 ammissibile del suolo di una parte esattamente delimitata del territorio comunale, quando lo
@@ -520,8 +526,12 @@ Misure
 Art. 56
 Sono misure di salvaguardia della pianificazione:
 a) la zona di pianificazione,
-b) la decisione sospensiva,
-c) il blocco edilizio.
+
+b)
+c)
+
+la decisione sospensiva,
+il blocco edilizio.
 
 Zona di pianificazione
 a) definizione e scopo
@@ -581,9 +591,9 @@ b) il Comune, contro la zona di pianificazione stabilita dal Consiglio di Stato.
 3Contro le decisioni di sospensione o di blocco edilizio è dato ricorso ai sensi della legge edilizia
 cantonale del 13 marzo 1991 (LE).
 Capitolo terzo
+
 Edificabilità dei fondi
 Sezione 1
-
 Principio e eccezioni
 Autorizzazione edilizia
 1L’edificazione o trasformazione di costruzioni è permessa solo con l’autorizzazione
@@ -643,9 +653,10 @@ sparsi ed edifici tipici del paesaggio
 Art. 70
 l’insediamento duraturo dev’essere rafforzato in vista dello sviluppo auspicabile del territorio ai
 sensi dell’art. 39 cpv. 1 OPT.
-2Può essere autorizzata, siccome d’ubicazione vincolata, la modifica dell’utilizzazione di edifici
-esistenti, protetti perché elementi tipici del paesaggio ai sensi dell’art. 39 cpv. 2 OPT; il piano
 
+2Può essere autorizzata, siccome d’ubicazione vincolata, la modifica dell’utilizzazione di edifici
+
+esistenti, protetti perché elementi tipici del paesaggio ai sensi dell’art. 39 cpv. 2 OPT; il piano
 direttore indica i criteri secondo i quali va valutato il carattere degno di protezione dei paesaggi e
 degli edifici tipici ai sensi di tale norma. Devono essere adempiute le condizioni dell’art. 39 cpv. 3
 OPT.
@@ -708,12 +719,13 @@ unicamente nei comparti per grandi generatori di traffico e nei centri dei poli 
 pianificazione dell’utilizzazione ha delimitato conformemente alle indicazioni del piano direttore.
 2L’autorizzazione alla costruzione o trasformazione di grandi generatori di traffico è rilasciata:
 a) se il progetto è conforme ad una zona ai sensi dell’art. 73 cpv. 2 o cpv. 3 e
-b) se il proprietario assume proporzionalmente le spese di costruzione ed esercizio delle
+
+b)
+
+se il proprietario assume proporzionalmente le spese di costruzione ed esercizio delle
 infrastrutture di mobilità e quelle di sistemazione urbanistica; gli oneri sono stabiliti
 dall’autorizzazione edilizia o da un contratto di diritto pubblico.
-
 3L’autorizzazione alla costruzione o trasformazione di grandi generatori di traffico stabilisce che
-
 l’allacciamento alla rete viaria e l’integrazione nella rete dei trasporti pubblici siano realizzati al più
 tardi con l’entrata in esercizio dell’impianto.
 Eccezioni per grandi generatori di traffico
@@ -768,11 +780,11 @@ Il Comune può delimitare zone edificabili d’interesse comunale (ZEIC), nelle 
 a disposizione delle persone fisiche o giuridiche che adempiono i requisiti legali terreni destinati
 alla residenza primaria o all’attività di produzione non intensiva di beni, al fine di realizzare gli
 obiettivi di sviluppo socio-economico del piano regolatore.
+
 b) acquisizione
 Art. 81
 Il Comune acquisisce i terreni necessari in via contrattuale o mediante espropriazione,
 al valore precedente l’attribuzione alla zona edificabile d’interesse comunale.
-
 c) assegnazione di terreni destinati
 alla residenza primaria
 1Il Comune assegna il terreno destinato alla residenza primaria alle persone fisiche che
@@ -830,9 +842,9 @@ c) le condizioni di assegnazione dei fondi,
 d) la forma, il prezzo d’assegnazione e le condizioni di pagamento,
 e) le condizioni dell’esercizio del diritto di recupera e prelazione e il calcolo del plusvalore.
 TITOLO IV
+
 Finanziamento della pianificazione
 Principio
-
 Art. 88
 Il Cantone ed i Comuni finanziano, nell’ambito delle rispettive competenze,
 l’elaborazione e l’attuazione dei piani previsti da questa legge.
@@ -844,9 +856,8 @@ Comuni aggregati,
 b) sino ad un massimo del 50% per una pianificazione che dipende da progetti di valenza
 regionale o cantonale.
 Condizioni del contributo
-1Sino ad un importo di fr. 500’000.–, il contributo cantonale è stabilito dal Consiglio di
+1Il contributo cantonale è stabilito in base alla capacità finanziaria dei Comuni. 3
 Art. 90
-Stato, in base alla capacità finanziaria dei Comuni.
 2Per il calcolo del contributo sono computati tutti i costi effettivi necessari alla revisione della
 pianificazione locale.
 3Il contributo è subordinato alla disponibilità dei relativi crediti.
@@ -890,11 +901,14 @@ classificati in oggetti d’importanza nazionale, cantonale o locale.
 possibile conservati nelle loro caratteristiche.
 3I Comuni rilevano i paesaggi d’importanza locale nella procedura di pianificazione
 dell’utilizzazione.
+3
+
+Cpv. modificato dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 14.
+
 b) istituzione della tutela
 Art. 96
 Gli strumenti della pianificazione territoriale stabiliscono contenuti e modalità della
 tutela.
-
 Sezione 2
 Misure di valorizzazione
 Progetto di paesaggio
@@ -945,10 +959,10 @@ Art. 103 1Il Cantone finanzia misure di tutela di oggetti d’importanza naziona
 2Per gli oggetti d’importanza cantonale i Comuni, dopo essere stati sentiti, possono essere
 chiamati a partecipare alla spesa in base alla loro capacità finanziaria, sino ad un massimo del
 25%; il contributo è stabilito dal Consiglio di Stato.
+
 b) oggetti d’importanza locale
 Art. 104 I Comuni finanziano misure di tutela di oggetti d’importanza locale, cui il Cantone può
 partecipare accordando contributi sino ad un massimo del 50% della spesa.
-
 Misure di valorizzazione
 Art. 105 1I Comuni finanziano l’elaborazione del progetto di paesaggio comprensoriale, cui il
 Cantone può contribuire nella misura del 50% della spesa.
@@ -957,8 +971,10 @@ leggi settoriali.
 3Il Cantone può eccezionalmente finanziare misure di valorizzazione di oggetti meritevoli, con un
 contributo massimo del 50% della spesa.
 Condizioni del contributo cantonale
-Art. 106 1Sino ad un importo di Fr. 500.000.–, il contributo cantonale è stabilito dal Consiglio di
-Stato.
+Art. 106 1Il contributo cantonale è stabilito in base al tipo di intervento, alla capacità finanziaria
+del beneficiario ed alla copertura provenienti da altre fonti, alla partecipazione della
+4
+Confederazione ed alla disponibilità dei relativi crediti.
 2Esso è stabilito in base al tipo di intervento, alla capacità finanziaria del beneficiario ed alla
 copertura proveniente da altre fonti, alla partecipazione della Confederazione ed alla disponibilità
 dei relativi crediti.
@@ -971,7 +987,7 @@ Tecnici qualificati
 Art. 108 Per il riconoscimento della qualifica di tecnici restano riservati i diritti acquisiti.
 Art. 109
 
-2
+5
 
 …
 
@@ -991,12 +1007,14 @@ Entrata in vigore
 Art. 112 1Trascorsi i termini per l’esercizio del diritto di referendum, questa legge ed il suo
 allegato di abrogazione e modifica di leggi sono pubblicati nel Bollettino ufficiale delle leggi e degli
 atti esecutivi.
-2Il Consiglio di Stato ne fissa la data di entrata in vigore. 3
+2Il Consiglio di Stato ne fissa la data di entrata in vigore.6
 
 Pubblicata nel BU 2011, 525.
 
-2
-3
+4
 
+Cpv. modificato dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 14.
 Art. abrogato dalla L 28.1.2013; in vigore dal 1.1.2014 - BU 2013, 547.
+6
 Entrata in vigore: 1° gennaio 2012 - BU 2011, 525.
+5
