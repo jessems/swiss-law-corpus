@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "611.115"
 title: "Verordnung über die Verwendung der Mittel des Swisslos-Fonds"
 lang: "de"
-version: "2013-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/611.115/versions/1785/show_as_json"
+version: "2014-03-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/611.115/versions/1950/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/400"
 format: "lexwork"
 ---
@@ -13,15 +13,15 @@ format: "lexwork"
 
 Verordnung<br>über die Verwendung der Mittel des Swisslos-Fonds \*
 
-(Swisslos-Fonds-Verordnung)
+(Swisslos-Fonds-Verordnung, SLFV)
 
-Vom 13.09.1999 (Stand 01.08.2013)
+Vom 13.09.1999 (Stand 01.03.2014)
 
 Der Regierungsrat des Kantons Aargau,
 
 gestützt auf § 33 des Dekrets über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (DAF) vom 5. Juni 2012[^1], \*
 
-erlässt nachfolgende Verordnung:
+beschliesst:
 
 # 1. Beiträge
 
@@ -31,32 +31,38 @@ erlässt nachfolgende Verordnung:
 
 <sup>2</sup> Es besteht kein Rechtsanspruch auf die Ausrichtung von Beiträgen aus dem Swisslos-Fonds. \*
 
-###### § 2 Verwendungszweck der Mittel aus dem Lotteriefonds[^2] \*
+###### § 2 Verwendungszweck der Mittel aus dem Swisslos-Fonds \*
 
-<sup>1</sup> Die Verwendung von Mitteln aus dem Swisslos-Fonds zur Erfüllung öffentlich-rechtlicher gesetzlicher Verpflichtungen ist ausgeschlossen. \*
+<sup>1</sup> Die Verwendung von Mitteln aus dem Swisslos-Fonds zur Finanzierung von Tätigkeiten im Kernbereich der öffentlichen Aufgaben ist ausgeschlossen. \*
 
-<sup>2</sup> Beiträge können ausgerichtet werden zur Realisierung von Projekten, die gemeinnützigen oder wohltätigen Zwecken dienen. Insbesondere können Mittel aus dem Swisslos-Fonds verwendet werden für \*
+<sup>2</sup> Beiträge können ausgerichtet werden zur Realisierung von Vorhaben, die gemeinnützigen oder wohltätigen Zwecken dienen. Insbesondere können Mittel aus dem Swisslos-Fonds verwendet werden \*
 
-- a) die Durchführung von Produktionen und kulturellen Anlässen;
-- b) kulturelle Einrichtungen und Publikationen;
-- c) die Denkmalpflege, Archäologie und den Ortsbildschutz;
-- d) den Natur- und Umweltschutz;
-- e) die Katastrophenhilfe, die humanitäre Hilfe und Projekte der Entwicklungszusammenarbeit;
-- f) wissenschaftliche und soziale Projekte von allgemeinem Interesse.
+- a) \* für die Durchführung von Produktionen und kulturellen Anlässen;
+- b) \* für kulturelle Einrichtungen und Publikationen;
+- c) \* für die Denkmalpflege, die Archäologie und den Ortsbildschutz;
+- d) \* für den Natur- und Umweltschutz;
+- e) \* für die Katastrophenhilfe, die humanitäre Hilfe und für Vorhaben der Entwicklungszusammenarbeit;
+- f) \* für wissenschaftliche und für soziale Vorhaben von allgemeinem Interesse.
 
 ###### § 3 Grundsätze für die Ausrichtung von Beiträgen
 
 <sup>1</sup> Beiträge aus dem Swisslos-Fonds werden in der Regel nur ausgerichtet \*
 
-- a) an Vorhaben im Kanton Aargau mit regionaler oder gesamtkantonaler Bedeutung;
+- a) \* an Vorhaben im Kanton Aargau mit regionaler oder überregionaler Bedeutung;
 - b) an Vorhaben ausserhalb des Kantonsgebietes, wenn sie für den Kanton Aargau oder gesamtschweizerisch von erheblicher Bedeutung sind;
 - c) an Vorhaben humanitärer, sozialer, ökologischer, kultureller oder weltwirtschaftlicher Art, an denen sich der Kanton Aargau auf Grund seiner globalen Mitverantwortung beteiligt.
 
-<sup>2</sup> Die Ausrichtung eines Beitrags wird in der Regel von einer möglichst breit abgestützten Finanzierung und angemessenen Eigenleistungen abhängig gemacht, die den Fortbestand des unterstützten Werkes sichern.
+<sup>2</sup> Die Ausrichtung eines Beitrags wird in der Regel von einer möglichst breit abgestützten Finanzierung durch die interessierten Kreise und angemessenen Eigenleistungen abhängig gemacht, die den Fortbestand des unterstützten Vorhabens sichern. \*
 
-<sup>3</sup> Betriebsbeiträge und Beiträge an den Unterhalt von Gebäuden sowie wiederkehrende Leistungen werden nicht gewährt.
+<sup>3</sup> Nicht gewährt werden Beiträge an \*
 
-<sup>4</sup> Beiträge können auch in Form von zinslosen oder verzinslichen Darlehen gewährt werden. Die Verzinsung richtet sich nach den Bestimmungen des Finanzhaushaltsrechts.
+- a) \* laufende Personal- und Sachaufwände;
+- b) \* wiederkehrende Leistungen;
+- c) \* Unterhaltsaufwand ohne Investitionscharakter von Sachanlagen.
+
+<sup>3<sup>bis</sup></sup> Zum direkten Aufwand des Vorhabens kann ein Gemeinkostenzuschlag von höchstens 25 % des Bruttolohns (inkl. Arbeitgeberbeiträge) hinzugerechnet werden. \*
+
+<sup>4</sup> Beiträge können auch in Form von zinslosen oder verzinslichen Darlehen gewährt werden. Die Verzinsung richtet sich nach den Bestimmungen des Finanzrechts. \*
 
 # 2. Verfahren
 
@@ -72,9 +78,15 @@ erlässt nachfolgende Verordnung:
 
 <sup>1</sup> Auf Gesuche, die gestellt werden, nachdem das zu unterstützende Vorhaben bereits in Angriff genommen wurde, wird nicht eingetreten.
 
-###### § 6 Investitionsbeiträge für Bauten und Anlagen
+###### § 6 Beiträge an Sachanlagen und Gebäudemieten \*
 
-<sup>1</sup> Beiträge für Bauten und Anlagen werden in der Regel gestützt auf den Kostenvoranschlag, der als Kostendach gilt, zugesichert.
+<sup>1</sup> Beiträge können ausgerichtet werden an den Erwerb, die Erstellung, die Erneuerung und die Erweiterung von Sachanlagen sowie an die Miete von Gebäuden, die für gemeinnützige oder wohltätige Zwecke erforderlich sind. \*
+
+<sup>1<sup>bis</sup></sup> Beiträge an Sachanlagen werden in der Regel gestützt auf den Kostenvoranschlag, der als Kostendach gilt, zugesichert. \*
+
+<sup>1<sup>ter</sup></sup> Beiträge an die Miete von Gebäuden können im Sinne einer Anschubfinanzierung über höchstens fünf Jahre gewährt werden. \*
+
+<sup>1<sup>quater</sup></sup> Bei Beiträgen an Sachanlagen sowie an die Miete von Gebäuden ist die zweckkonforme Verwendung in der Regel durch einen schriftlichen Rückforderungsvorbehalt zu sichern. \*
 
 <sup>2</sup> Beitragszusicherungen erfolgen unter dem Vorbehalt, dass alle notwendigen Bewilligungen und Zustimmungen des eidgenössischen, kantonalen und kommunalen Rechts eingeholt und erteilt werden.
 
@@ -96,7 +108,7 @@ erlässt nachfolgende Verordnung:
 
 <sup>1</sup> Das zuständige Departement sorgt für die Überprüfung einer zweckmässigen Verwendung der gewährten Beiträge.
 
-<sup>2</sup> Es ist zur Überprüfung aller subventionierten Objekte und Veranstaltungen befugt und kann die Vorlage aller zweckdienlichen Unterlagen verlangen.
+<sup>2</sup> Es ist zur Überprüfung aller Vorhaben befugt und kann die Vorlage aller zweckdienlichen Unterlagen verlangen. \*
 
 <sup>3</sup> Vorbehalten bleiben die Vorschriften über die Finanzkontrolle.
 
@@ -107,7 +119,7 @@ erlässt nachfolgende Verordnung:
 <sup>1</sup> Der Regierungsrat
 
 - a) befindet über alle Beitragsgesuche;
-- b) \* genehmigt die Finanzplanung mit den Jahresschwerpunkten und legt das jährliche Rahmenbudget für einzelne Bereiche fest, insbesondere für
+- b) \* genehmigt die Finanzplanung mit den Jahresschwerpunkten für
   -  Kultur (Kultur allgemein; Kunst; Theater, Film und Musik),
   -  Denkmalpflege und Archäologie,
   -  Jugend und Erziehung,
@@ -115,7 +127,7 @@ erlässt nachfolgende Verordnung:
   -  Umwelt und Entwicklungshilfe (Natur, Umwelt und Landschaft; Entwicklungszusammenarbeit und humanitäre Hilfe),
   -  Sozialwesen (Soziale Wohlfahrt),
   -  Gesundheit,
-  -  Übrige gemeinnützige Projekte;
+  -  übrige gemeinnützige Vorhaben;
 - c) bestimmt das für die Federführung eines Bereichs zuständige Departement;
 - d) \* genehmigt die Jahresrechnung und orientiert den Grossen Rat zusammen mit der Vorlage des Jahresberichts mit Jahresrechnung über die Verwendung der Mittel aus dem Swisslos-Fonds.
 
@@ -142,17 +154,19 @@ erlässt nachfolgende Verordnung:
 
 ###### § 13 Kürzung, Verweigerung oder Rückforderung von Beiträgen
 
-<sup>1</sup> Werden Vorschriften dieser Richtlinie missachtet oder Beiträge zu Unrecht beansprucht, können Beitragsleistungen gekürzt, verweigert oder zurückverlangt werden.
+<sup>1</sup> Werden Vorschriften dieser Verordnung missachtet oder Beiträge zu Unrecht beansprucht, können Beitragsleistungen gekürzt, verweigert oder zurückverlangt werden. \*
 
 <sup>2</sup> Die strafrechtliche Ahndung bleibt vorbehalten.
 
-###### § 14 Übergangsbestimmung
+###### § 14 \* …
 
-<sup>1</sup> Diese Richtlinie findet Anwendung auf alle nach ihrem Inkrafttreten eingereichten Beitragsgesuche.
+###### § 14a \* Übergangsbestimmung zur Änderung vom 22. Januar 2014
+
+<sup>1</sup> Die im Zeitpunkt des Inkrafttretens der Rechtsänderung vom 22. Januar 2014 hängigen Gesuche werden nach neuem Recht beurteilt.
 
 ###### § 15 Inkrafttreten
 
-<sup>1</sup> Diese Richtlinie ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 2000 in Kraft.
+<sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 2000 in Kraft. \*
 
 Aarau, 13. September 1999
 
@@ -197,6 +211,35 @@ Pfirter
 | 05.12.2012 | 01.08.2013 | § 4 Abs. 1 | geändert | 2013/1-17 |
 | 05.12.2012 | 01.08.2013 | § 10 Abs. 1, lit. d) | geändert | 2013/1-17 |
 | 05.12.2012 | 01.08.2013 | § 12 Abs. 1 | geändert | 2013/1-17 |
+| 22.01.2014 | 01.03.2014 | § 2 | Titel geändert | 2014/1-04 |
+| 22.01.2014 | 01.03.2014 | § 2 Abs. 1 | geändert | 2014/1-04 |
+| 22.01.2014 | 01.03.2014 | § 2 Abs. 2 | geändert | 2014/1-04 |
+| 22.01.2014 | 01.03.2014 | § 2 Abs. 2, lit. a) | geändert | 2014/1-04 |
+| 22.01.2014 | 01.03.2014 | § 2 Abs. 2, lit. b) | geändert | 2014/1-04 |
+| 22.01.2014 | 01.03.2014 | § 2 Abs. 2, lit. c) | geändert | 2014/1-04 |
+| 22.01.2014 | 01.03.2014 | § 2 Abs. 2, lit. d) | geändert | 2014/1-04 |
+| 22.01.2014 | 01.03.2014 | § 2 Abs. 2, lit. e) | geändert | 2014/1-04 |
+| 22.01.2014 | 01.03.2014 | § 2 Abs. 2, lit. f) | geändert | 2014/1-04 |
+| 22.01.2014 | 01.03.2014 | § 3 Abs. 1, lit. a) | geändert | 2014/1-04 |
+| 22.01.2014 | 01.03.2014 | § 3 Abs. 2 | geändert | 2014/1-04 |
+| 22.01.2014 | 01.03.2014 | § 3 Abs. 3 | geändert | 2014/1-04 |
+| 22.01.2014 | 01.03.2014 | § 3 Abs. 3, lit. a) | eingefügt | 2014/1-04 |
+| 22.01.2014 | 01.03.2014 | § 3 Abs. 3, lit. b) | eingefügt | 2014/1-04 |
+| 22.01.2014 | 01.03.2014 | § 3 Abs. 3, lit. c) | eingefügt | 2014/1-04 |
+| 22.01.2014 | 01.03.2014 | § 3 Abs. 3<sup>bis</sup> | eingefügt | 2014/1-04 |
+| 22.01.2014 | 01.03.2014 | § 3 Abs. 4 | geändert | 2014/1-04 |
+| 22.01.2014 | 01.03.2014 | § 6 | Titel geändert | 2014/1-04 |
+| 22.01.2014 | 01.03.2014 | § 6 Abs. 1 | geändert | 2014/1-04 |
+| 22.01.2014 | 01.03.2014 | § 6 Abs. 1<sup>bis</sup> | eingefügt | 2014/1-04 |
+| 22.01.2014 | 01.03.2014 | § 6 Abs. 1<sup>ter</sup> | eingefügt | 2014/1-04 |
+| 22.01.2014 | 01.03.2014 | § 6 Abs. 1<sup>quater</sup> | eingefügt | 2014/1-04 |
+| 22.01.2014 | 01.03.2014 | § 9 Abs. 2 | geändert | 2014/1-04 |
+| 22.01.2014 | 01.03.2014 | § 10 Abs. 1, lit. b) | geändert | 2014/1-04 |
+| 22.01.2014 | 01.03.2014 | § 10 Abs. 1, lit. b), 8. | geändert | 2014/1-04 |
+| 22.01.2014 | 01.03.2014 | § 13 Abs. 1 | geändert | 2014/1-04 |
+| 22.01.2014 | 01.03.2014 | § 14 | aufgehoben | 2014/1-04 |
+| 22.01.2014 | 01.03.2014 | § 14a | eingefügt | 2014/1-04 |
+| 22.01.2014 | 01.03.2014 | § 15 Abs. 1 | geändert | 2014/1-04 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -211,13 +254,38 @@ Pfirter
 | § 1 Abs. 1 | 05.12.2012 | 01.08.2013 | geändert | 2013/1-17 |
 | § 1 Abs. 2 | 05.12.2012 | 01.08.2013 | geändert | 2013/1-17 |
 | § 2 | 27.08.2008 | 01.01.2009 | Titel geändert | 2008 S. 489 |
+| § 2 | 22.01.2014 | 01.03.2014 | Titel geändert | 2014/1-04 |
 | § 2 Abs. 1 | 27.08.2008 | 01.01.2009 | geändert | 2008 S. 489 |
 | § 2 Abs. 1 | 05.12.2012 | 01.08.2013 | geändert | 2013/1-17 |
+| § 2 Abs. 1 | 22.01.2014 | 01.03.2014 | geändert | 2014/1-04 |
 | § 2 Abs. 2 | 27.08.2008 | 01.01.2009 | geändert | 2008 S. 489 |
 | § 2 Abs. 2 | 05.12.2012 | 01.08.2013 | geändert | 2013/1-17 |
+| § 2 Abs. 2 | 22.01.2014 | 01.03.2014 | geändert | 2014/1-04 |
+| § 2 Abs. 2, lit. a) | 22.01.2014 | 01.03.2014 | geändert | 2014/1-04 |
+| § 2 Abs. 2, lit. b) | 22.01.2014 | 01.03.2014 | geändert | 2014/1-04 |
+| § 2 Abs. 2, lit. c) | 22.01.2014 | 01.03.2014 | geändert | 2014/1-04 |
+| § 2 Abs. 2, lit. d) | 22.01.2014 | 01.03.2014 | geändert | 2014/1-04 |
+| § 2 Abs. 2, lit. e) | 22.01.2014 | 01.03.2014 | geändert | 2014/1-04 |
+| § 2 Abs. 2, lit. f) | 22.01.2014 | 01.03.2014 | geändert | 2014/1-04 |
 | § 3 Abs. 1 | 05.12.2012 | 01.08.2013 | geändert | 2013/1-17 |
+| § 3 Abs. 1, lit. a) | 22.01.2014 | 01.03.2014 | geändert | 2014/1-04 |
+| § 3 Abs. 2 | 22.01.2014 | 01.03.2014 | geändert | 2014/1-04 |
+| § 3 Abs. 3 | 22.01.2014 | 01.03.2014 | geändert | 2014/1-04 |
+| § 3 Abs. 3, lit. a) | 22.01.2014 | 01.03.2014 | eingefügt | 2014/1-04 |
+| § 3 Abs. 3, lit. b) | 22.01.2014 | 01.03.2014 | eingefügt | 2014/1-04 |
+| § 3 Abs. 3, lit. c) | 22.01.2014 | 01.03.2014 | eingefügt | 2014/1-04 |
+| § 3 Abs. 3<sup>bis</sup> | 22.01.2014 | 01.03.2014 | eingefügt | 2014/1-04 |
+| § 3 Abs. 4 | 22.01.2014 | 01.03.2014 | geändert | 2014/1-04 |
 | § 4 Abs. 1 | 05.12.2012 | 01.08.2013 | geändert | 2013/1-17 |
+| § 6 | 22.01.2014 | 01.03.2014 | Titel geändert | 2014/1-04 |
+| § 6 Abs. 1 | 22.01.2014 | 01.03.2014 | geändert | 2014/1-04 |
+| § 6 Abs. 1<sup>bis</sup> | 22.01.2014 | 01.03.2014 | eingefügt | 2014/1-04 |
+| § 6 Abs. 1<sup>ter</sup> | 22.01.2014 | 01.03.2014 | eingefügt | 2014/1-04 |
+| § 6 Abs. 1<sup>quater</sup> | 22.01.2014 | 01.03.2014 | eingefügt | 2014/1-04 |
+| § 9 Abs. 2 | 22.01.2014 | 01.03.2014 | geändert | 2014/1-04 |
 | § 10 Abs. 1, lit. b) | 27.08.2008 | 01.01.2009 | geändert | 2008 S. 489 |
+| § 10 Abs. 1, lit. b) | 22.01.2014 | 01.03.2014 | geändert | 2014/1-04 |
+| § 10 Abs. 1, lit. b), 8. | 22.01.2014 | 01.03.2014 | geändert | 2014/1-04 |
 | § 10 Abs. 1, lit. d) | 27.08.2008 | 01.01.2009 | geändert | 2008 S. 489 |
 | § 10 Abs. 1, lit. d) | 05.12.2012 | 01.08.2013 | geändert | 2013/1-17 |
 | § 11 | 27.06.2012 | 01.01.2013 | Titel geändert | 2012/5-09 |
@@ -227,6 +295,9 @@ Pfirter
 | § 12 Abs. 1 | 05.12.2012 | 01.08.2013 | geändert | 2013/1-17 |
 | § 12 Abs. 1, lit. b) | 27.08.2008 | 01.01.2009 | geändert | 2008 S. 489 |
 | § 12 Abs. 1, lit. c) | 29.06.2005 | 01.09.2005 | geändert | 2005 S.345 |
+| § 13 Abs. 1 | 22.01.2014 | 01.03.2014 | geändert | 2014/1-04 |
+| § 14 | 22.01.2014 | 01.03.2014 | aufgehoben | 2014/1-04 |
+| § 14a | 22.01.2014 | 01.03.2014 | eingefügt | 2014/1-04 |
+| § 15 Abs. 1 | 22.01.2014 | 01.03.2014 | geändert | 2014/1-04 |
 
 [^1]: SAR 612.310
-[^2]: Vgl. auch Art. 5 des Bundesgesetzes betreffend die Lotterien und die gewerbs¬mässigen Wetten vom 8. Juni 1923 (SR 935.51).
