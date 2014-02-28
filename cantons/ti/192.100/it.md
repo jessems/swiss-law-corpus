@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "192.100"
 title: "Legge sulla Chiesa evangelica riformata nel Cantone Ticino"
 lang: "it"
-version: "1998-07-01"
-source: "https://www.lexfind.ch/tolv/108069/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/108072/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20403"
 format: "pdf"
 ---
@@ -56,8 +56,9 @@ Rimedi di diritto
 1Lo statuto della Chiesa cantonale stabilisce i rimedi di diritto contro le decisioni dei suoi
 Art. 6
 organi e delle Comunità regionali.
-2Le decisioni dell'ultima istanza sono impugnabili al Tribunale cantonale amministrativo secondo la
-legge di procedura per le cause amministrative.
+2Le decisioni dell’ultima istanza sono impugnabili al Tribunale cantonale amministrativo secondo la
+1
+legge sulla procedura amministrativa del 24 settembre 2013.
 Norma transitoria
 Art. 7
 La Chiesa cantonale e le Comunità regionali esistenti sono tenute a conformarsi alla
@@ -66,10 +67,10 @@ Entrata in vigore
 1Decorsi i termini per l'esercizio del diritto di referendum, la presente legge è pubblicata
 Art. 8
 nel Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino.
-
-serie II/97
-
 1
+
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 480.
+serie II/97
 
 1
 
@@ -77,15 +78,13 @@ serie II/97
 
 R
 
-2Il Consiglio di Stato ne stabilisce la data di entrata in vigore.1
+2Il Consiglio di Stato ne stabilisce la data di entrata in vigore.2
 
-Pubblicato nel BU 1997, 437.
+Pubblicata nel BU 1997, 437.
 
-1
+2
 
 Entrata in vigore: 1 luglio 1998 - BU 1997, 437.
 serie II/97
-
-2
 
 2
