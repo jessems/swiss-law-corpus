@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "874.100"
 title: "Legge sul sostegno alle attività delle famiglie e di protezione dei minorenni"
 lang: "it"
-version: "2009-01-27"
-source: "https://www.lexfind.ch/tolv/120576/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/120579/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21821"
 format: "pdf"
 ---
@@ -54,9 +54,8 @@ concernenti il collocamento dei minorenni in vista di adozione.
 TITOLO II
 Competenze
 A. Cantone
-1Il Gran Consiglio concede i sussidi per le spese di investimento per gli importi
+1…1
 Art. 3
-superiori ai fr. 200'000.--.
 2Il Consiglio di Stato assicura l’esecuzione delle prestazioni di servizio sociale individuale di cui
 all’art. 16.
 3Esso assicura le prestazioni di servizio sociale collettivo, in particolare:
@@ -68,10 +67,13 @@ d) rileva i bisogni esistenti nell’ambito dei provvedimenti di cui al capitolo
 obiettivi, ne coordina gli interventi necessari e verifica l’esito delle misure adottate;
 e) coordina le attività di sostegno alle famiglie e di protezione dei minorenni, comprese quelle
 erogate da enti istituiti sulla base di altre leggi;
-f) concede sussidi per le spese di investimento inferiori a fr. 200'000.--;
-
 1
 
+Cpv. abrogato dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 13.
+
+2
+
+f) …;
 g) eroga gli altri sussidi previsti dalla legge;
 h) concede le autorizzazioni ai sensi delle norme federali in materia di affiliazione e di adozione.
 4Il Consiglio di Stato esercita le competenze che non siano espressamente conferite ad altre
@@ -128,13 +130,14 @@ inferiore ai 15 anni.
 legislazione scolastica e le colonie di vacanza ai sensi della Legge sul promovimento e il
 coordinamento delle colonie di vacanza.
 II. Obbligo di autorizzazione e informazione
+2
+
+Lett. abrogata dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 13.
+
 (art. 12 e 13 OAMin)
 1Per l’avvio e la gestione delle attività di accoglienza complementari alle famiglie e alla
 Art. 8
 scuola ai sensi dell’art. 7 cpv. 1 lett. a) e c) situati nel Cantone e destinati ad accogliere e assistere
-
-2
-
 regolarmente durante la giornata minorenni di meno di 12 anni è necessaria l’autorizzazione del
 Consiglio di Stato ai sensi dell’art. 13 OAMin.
 2Le famiglie diurne ai sensi dell’art. 7 cpv. 1 lett. b) o chiunque si offre genericamente di accogliere
@@ -193,11 +196,9 @@ educativo e delle famiglie diurne.
 riconosciuti.
 3I criteri per la commisurazione e il versamento del contributo sono stabiliti dal regolamento.
 Capitolo II
+
 Provvedimenti di protezione
 A. Principi generali
-
-3
-
 1L’intervento dello Stato nella sfera privata e familiare avviene su richiesta della
 Art. 15
 famiglia, su segnalazione di terzi previo consenso del titolare dell’autorità parentale, o su
@@ -206,7 +207,6 @@ decisione dell’autorità tutoria o giudiziaria.
 o sociale del minorenne è minacciato.
 3Ogni intervento avviene nell’interesse superiore del minorenne.
 4Al minorenne capace di discernimento è garantito il diritto di essere sentito.
-
 B. Prestazioni di servizio sociale individuale
 I. Definizione
 1Sono prestazioni di servizio sociale individuale quelle indirizzate alle famiglie o ai loro
@@ -251,23 +251,22 @@ b) presso centri educativi gestiti da enti pubblici o privati senza scopo di luc
 di 4 minorenni.
 2Non sono centri educativi gli istituti cantonali, comunali o privati di utilità pubblica che sottostanno
 a vigilanza particolare in base alla legislazione scolastica, sanitaria o del settore invalidi, e i campi
-1
+3
 e le colonie di vacanza.
 II. Sussidiarietà
 1Il minorenne può essere affidato a terzi se privo di un ambiente familiare idoneo a
 Art. 21
 garantire il suo sviluppo e benessere. Le condizioni di indigenza dei genitori non costituiscono
 motivo per un affidamento.
-2Se le condizioni di affidamento sono adempiute, lo stesso avviene prioritariamente presso
-famiglie affidatarie.
-1
+3
 
 Cpv. modificato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 709.
 
-4
+2Se
 
+le condizioni di affidamento sono adempiute, lo stesso avviene prioritariamente presso
+famiglie affidatarie.
 3L’affidamento in centri educativi è possibile in mancanza di valide alternative presso famiglie
-
 affidatarie o nel caso in cui siano necessarie cure e prestazioni educative specialistiche altrimenti
 non assicurabili tramite affidamento familiare.
 4In caso di comprovata necessità l’affidamento può continuare fino ai 20 anni compiuti.
@@ -321,25 +320,20 @@ IV. Sussidi per l’esercizio e l’acquisto
 di arredamento, di attrezzature e simili
 1. Prestazioni di servizio educativo,
 accoglienza di famiglie
-2
+
+4
+
 1Il finanziamento degli enti pubblici o privati riconosciuti dal Cantone destinati a
 Art. 28
 svolgere una prestazione prevista dagli art. 18 e 19 è assicurato da tutte le entrate d’esercizio, dai
 contributi delle famiglie e dal contributo globale dello Stato.
-
-2
-
-Entrata in vigore tuttora sospesa a norma dell’art. 48 cpv. 1.
-
-5
-
 2Il contributo globale dello Stato è calcolato annualmente dal Consiglio di Stato sulla base dei
-
 compiti attribuiti all’ente sussidiato mediante contratto di prestazione, della relativa attività e nel
 rispetto delle disposizioni legali.
 3Il contributo globale è fisso e rimane acquisito all’ente sussidiato. Esso viene versato a rate.
 4Qualora l’ente sussidiato svolgesse solo parzialmente le attività previste agli art. 18 e 19
 l’intervento finanziario del Cantone sarà accordato parzialmente.
+
 2. Affidamento di minorenni presso centri educativi
 a) Principio
 1Il finanziamento degli enti pubblici o privati riconosciuti dal Cantone destinati a
@@ -390,12 +384,13 @@ Art. 32
 assumere, in via eccezionale, le spese del singolo collocamento in altri centri educativi situati nel
 Cantone o fuori di esso.
 2Il Regolamento stabilisce i requisiti, le modalità e la procedura della richiesta.
+4
+
+Entrata in vigore tuttora sospesa a norma dell’art. 48 cpv. 1.
+
 Capitolo III
 Progetti generali
 A. Informazione
-
-6
-
 1Il Cantone assicura alle famiglie e agli enti pubblici e privati l’accesso all’informazione
 Art. 33
 sull’insieme delle attività e delle prestazioni di sostegno alle famiglie e protezione dei minorenni.
@@ -405,7 +400,6 @@ b) assicurare al richiedente la capacità di potersi orientare tra le differenti
 territorio e di potere scegliere autonomamente;
 c) indirizzare il richiedente in caso di bisogno e con il suo consenso verso servizi pubblici o
 privati specifici.
-
 B. Prevenzione e sensibilizzazione
 Art. 34
 Sono progetti di prevenzione e sensibilizzazione quelli realizzati da enti pubblici o
@@ -455,13 +449,10 @@ a) non perseguono scopo di lucro;
 b) dispongono di un piano di finanziamento;
 c) soddisfano criteri di qualità;
 d) svolgono un’attività che si rivolge all’intero territorio cantonale.
+
 2. Sussidi per l’esercizio e per l’acquisto
 di arredamento e attrezzature
-
-7
-
-3
-
+5
 1Il finanziamento delle spese di esercizio e di quelle relative all’acquisto di arredamento
 Art. 40
 e di attrezzature è assicurato da tutte le entrate d’esercizio e dal contributo dello Stato.
@@ -473,7 +464,6 @@ rimane acquisito all’ente; esso viene versato a rate.
 Consiglio di Stato.
 4Il contributo globale, rispettivamente il contributo fisso non può superare il 75% dei costi di
 gestione.
-
 TITOLO IV
 Disposizioni comuni relative al sussidiamento
 A. Verifica dei bilanci e dei preventivi
@@ -494,38 +484,44 @@ TITOLO V
 Rimedi di diritto
 A. Ricorsi
 I. Consiglio di Stato
-1Contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato nel termine di
+1Contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato.6
 Art. 44
-15 giorni.
 2Salvo diversa disposizione contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale
 cantonale amministrativo.
-3La procedura è quella prevista dalla legge di procedura per le cause amministrative del 19 aprile
-1966.
-4…4
+3La procedura è quella prevista dalla legge sulla procedura amministrativa del 24 settembre
+7
+2013.
+4…8
 II. Tribunale di appello
 1Contro le decisioni del Consiglio di Stato in materia di autorizzazione ad accogliere
 Art. 45
 minorenni in affidamento famigliare e all’apertura e alla gestione di istituti ai sensi dell’OAMin così
 come contro le decisioni di revoca di queste autorizzazioni è dato ricorso alla Camera civile del
 Tribunale di appello.
-2La procedura è quella prevista dalla legge di procedura per le cause amministrative del 19 aprile
-1966.
+2La procedura è quella prevista dalla legge sulla procedura amministrativa del 24 settembre
+9
+2013.
 TITOLO VI
 Norme transitorie e finali
 A. Disposizioni abrogative
+
+5
+
+Entrata in vigore tuttora sospesa a norma dell’art. 48 cpv. 1.
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 475 e 481.
+7
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 475 e 481.
+8
+Cpv. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 31.
+9
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 475 e 481.
+6
+
 Art. 46
 La Legge per la protezione della maternità, dell’infanzia, della fanciullezza e
 dell’adolescenza del 15 gennaio 1963 è abrogata.
 B. Disposizioni transitorie
 Sussidiamento
-3
-4
-
-Entrata in vigore tuttora sospesa a norma dell’art. 48 cpv. 1.
-Cpv. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 31.
-
-8
-
 I. Nidi dell’infanzia
 1Il sussidio per le spese di esercizio dei nidi dell’infanzia attualmente riconosciuti in
 Art. 47
@@ -582,16 +578,13 @@ C. Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum la presente legge viene
 Art. 49
 pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino.
-2Il Consiglio di Stato ne fissa la data di entrata in vigore.5
 
-5
-
-Gli art. 3 cpv. 3 lett. g); 7 cpv. 1 lett. a) e cpv. 2 e 3; 11 cpv. 1 e 2; 13; 14 cpv. 1 e 3; 41-44 sono entrati
-anticipatamente in vigore il 1° dicembre 2004 - BU 2004, 364, limitatamente al sussidio per le spese di
-esercizio dei nidi dell’infanzia ai sensi dell’art. 7 cpv. 1 lett. a) erogato a partire dal 2005.
-
-9
+2Il Consiglio di Stato ne fissa la data di entrata in vigore. 10
 
 Pubblicata nel BU 2004, 355.
 
 10
+
+Gli art. 3 cpv. 3 lett. g); 7 cpv. 1 lett. a) e cpv. 2 e 3; 11 cpv. 1 e 2; 13; 14 cpv. 1 e 3; 41-44 sono entrati
+anticipatamente in vigore il 1° dicembre 2004 - BU 2004, 364, limitatamente al sussidio per le spese di
+esercizio dei nidi dell’infanzia ai sensi dell’art. 7 cpv. 1 lett. a) erogato a partire dal 2005.
