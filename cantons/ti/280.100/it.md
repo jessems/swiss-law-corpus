@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "280.100"
 title: "Legge cantonale di applicazione della legge federale sulla esecuzione e sul fallimento"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/112550/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/112553/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20852"
 format: "pdf"
 ---
@@ -75,8 +75,6 @@ Cpv. modificato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 128.
 5
 Cpv. abrogato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 128.
 
-1
-
 Ubicazione e orario
 Art. 5
 L'ubicazione e l'orario d'apertura degli uffici sono determinati dal Consiglio di Stato.
@@ -137,8 +135,6 @@ cantonale, la vigilanza sugli uffici d'esecuzione e fallimenti.
 
 Nota marginale modificata dalla L 7.10.1998 - BU 1998, 391; in vigore dal 2.6.1999 - FU 1999, 5138.
 Art. modificato dalla L 7.10.1998 - BU 1998, 391; in vigore dal 2.6.1999 - FU 1999, 5138.
-
-2
 
 2Il controllo contabile dell’amministrazione degli uffici viene esercitato dal Controllo cantonale delle
 8
@@ -209,16 +205,14 @@ Art. abrogati dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320; preceden
 Art. abrogati dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320; precedente modifica: BU 1997, 566.
 9
 
-3
-
 1Il Consiglio di Stato è competente per il rilascio dell'autorizzazione a esercitare la
 Art. 24
 professione di rappresentante a chi l'ha ottenuta in un altro Cantone.
-2Contro la decisione è dato ricorso al Tribunale cantonale amministrativo nel termine di 15 giorni.
+2Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.12
 
 Art. 25
 
-12
+13
 
 …
 
@@ -227,17 +221,17 @@ Tasse, spese, indennità e assistenza giudiziaria
 Art. 26
 Art. 27
 
-13
+14
 
 …
-14
+15
 …
 
 Capitolo VI
 Decreti, decisioni e atti parificati alle sentenze esecutive
 Art. 28
 
-15
+16
 
 …
 
@@ -262,21 +256,21 @@ vale il diritto anteriore.
 IX. (BU 1997, 280)
 Trascorsi i termini per l'esercizio del diritto di referendum, la presente legge è pubblicata nel Bollettino
 ufficiale delle leggi e degli atti esecutivi del Cantone Ticino.
-16
+17
 Il Consiglio di Stato ne stabilisce la data di entrata in vigore.
 
 Pubblicata nel BU 1997, 269.
 
 12
 
-Art. abrogato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 473.
 Art. abrogato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
 14
-Art. abrogato dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 221.
-15
 Art. abrogato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
+15
+Art. abrogato dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 221.
 16
+Art. abrogato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
+17
 Entrata in vigore: 6 giugno 1997 - BU 1997, 280.
 13
-
-4
