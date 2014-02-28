@@ -3,13 +3,13 @@ jurisdiction: "TI"
 number: "874.200"
 title: "Legge sul sostegno e il coordinamento delle attività giovanili"
 lang: "it"
-version: "2009-01-27"
-source: "https://www.lexfind.ch/tolv/116004/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/116011/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21203"
 format: "pdf"
 ---
 
-6.4.4.1
+874.200
 Legge
 sul sostegno e il coordinamento delle attività giovanili
 (legge giovani)
@@ -55,9 +55,8 @@ all'accoglienza di giovani, gruppi e associazioni che favoriscono attività rivo
 particolare occasioni d'incontro e di scambio, di comunicazione ed espressione, di creatività e
 partecipazione attiva.
 Finanziamento e mezzi
-1
 1I progetti e i centri giovanili di regola si autofinanziano tramite mezzi propri o di terzi.
-Art. 5
+Art. 51
 2Il Cantone può concedere prestazioni in natura, rispettivamente sussidi secondo la presente legge
 nei limiti stabiliti annualmente dal preventivo.
 3Sono riservate le disposizioni del capitolo IIIa della presente legge.
@@ -71,16 +70,9 @@ che organizzano e svolgono attività giovanili secondo la presente legge.
 1
 
 Art. modificato dalla L 24.1.2005; in vigore dal 18.3.2005 - BU 2005, 105.
-serie II/97
-
 1
 
-1
-
-L sulle attività giovanili
-
-6.4.4.1
-
+874.200
 Sussidi
 1Il Cantone può concedere sussidi fino al massimo del 50% delle spese computabili,
 Art. 7
@@ -113,9 +105,8 @@ c) contributi di enti pubblici e privati.
 b) sussidi
 1Il Cantone può concedere sussidi:
 Art. 11
-a) per la fondazione, l'acquisto di arredamento, le attrezzature, l'ampliamento e
-l'ammodernamento fino ad un massimo del 50% delle spese effettive, decisi sino a fr.
-100’000.-- dal Consiglio di Stato, per gli importi superiori dal Gran Consiglio;
+a) per la fondazione, l’acquisto di arredamento, le attrezzature, l’ampliamento e
+l’ammodernamento fino ad un massimo del 50% delle spese effettive;2
 b) per le spese di esercizio fino al massimo del 50% delle spese computabili, decise dal
 Consiglio di Stato.
 2I sussidi sono commisurati:
@@ -123,49 +114,36 @@ a) al genere e all'importanza del centro di attività giovanile;
 b) alle prestazioni dell'istituzione medesima ed ai contributi di terzi.
 3Singoli progetti realizzati in un centro di attività giovanile possono ricevere sussidi in base ai
 dispositivi del capitolo II.
-2
-
-Capitolo IIIa
+Capitolo IIIa3
 Consiglio cantonale dei Giovani
 Principio
-3
-Art. 11a Il Cantone favorisce la partecipazione alla vita politica dei giovani attraverso:
+Art. 11a4 Il Cantone favorisce la partecipazione alla vita politica dei giovani attraverso:
 a) il riconoscimento del diritto di partecipare al Consiglio cantonale dei Giovani ai giovani dal
 quindicesimo al diciannovesimo anno di età residenti in Ticino;
 b) il finanziamento della sua organizzazione.
 Consiglio cantonale dei Giovani
-4
-Art. 11b 1Il Consiglio cantonale dei Giovani è un progetto realizzato da giovani residenti nel
+Art. 11b5 1Il Consiglio cantonale dei Giovani è un progetto realizzato da giovani residenti nel
 Cantone Ticino in base al principio dell’autodeterminazione.
 2Esso ha lo scopo di avvicinare i giovani alla conoscenza dei meccanismi democratici e di motivarli
 a partecipare alle attività politiche, di favorire l’incontro e lo scambio di idee fra i giovani e tra questi
 e le autorità su temi scelti dai giovani stessi.
-2
-
+Lett. modificata dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 13.
 Capitolo introdotto dalla L 24.1.2005; in vigore dal 18.3.2005 - BU 2005, 105.
-Art. introdotti dalla L 24.1.2005; in vigore dal 18.3.2005 - BU 2005, 105.
-4
-Art. introdotti dalla L 24.1.2005; in vigore dal 18.3.2005 - BU 2005, 105.
+4 Art. introdotti dalla L 24.1.2005; in vigore dal 18.3.2005 - BU 2005, 105.
+5 Art. introdotti dalla L 24.1.2005; in vigore dal 18.3.2005 - BU 2005, 105.
+2
 3
 
-serie II/97
-
 2
 
-2
-
-L sulle attività giovanili
-
-6.4.4.1
-
+874.200
 3Il
 
 Consiglio di Stato riconosce funzione propositiva al Consiglio cantonale dei Giovani e si
 impegna a rispondere alle risoluzioni da esso adottate e a concordare le modalità di dialogo.
 Finanziamento
 a) Principio
-5
-Art. 11c 1Per l’organizzazione del Consiglio cantonale dei Giovani il Consiglio di Stato può
+Art. 11c6 1Per l’organizzazione del Consiglio cantonale dei Giovani il Consiglio di Stato può
 concedere un sussidio ad un ente di diritto privato senza scopo di lucro che opera nel campo delle
 attività giovanili e che garantisce un supporto amministrativo, logistico e operativo
 all’organizzazione del Consiglio cantonale dei Giovani.
@@ -177,8 +155,7 @@ d) della qualifica dei referenti del progetto.
 3Ulteriori criteri di valutazione e di qualità del progetto, l’ordine di priorità e la procedura sono
 disciplinati dal regolamento di applicazione.
 b) Sussidio
-6
-Art. 11d Il Consiglio di Stato può concedere per le spese di esercizio del Consiglio cantonale dei
+Art. 11d7 Il Consiglio di Stato può concedere per le spese di esercizio del Consiglio cantonale dei
 Giovani un contributo fisso stabilito annualmente a preventivo.
 CAPITOLO IV
 Organizzazione
@@ -206,9 +183,7 @@ consultivo del Dipartimento competente per l'applicazione della legge.
 CAPITOLO V
 Disposizioni varie e finali
 Esclusione del cumulo con altri sussidi
-7
-Art. 15
-È escluso il cumulo con sussidi fondati in particolare sulla legge sul sostegno alle
+Art. 158 È escluso il cumulo con sussidi fondati in particolare sulla legge sul sostegno alle
 attività delle famiglie e di protezione dei minorenni o sulla legge sul promovimento e il
 coordinamento delle colonie di vacanza.
 Rifiuto, revoca e restituzione dei sussidi
@@ -218,24 +193,15 @@ a) il beneficiario non ottempera alle disposizioni di questa legge ed alle condi
 fissate in base ad essa, o non fornisce le informazioni richieste;
 b) il sussidio è stato utilizzato per uno scopo diverso da quello per cui fu concesso;
 c) il sussidio è stato ottenuto con informazioni inveritiere;
-5
-
 Art. introdotti dalla L 24.1.2005; in vigore dal 18.3.2005 - BU 2005, 105.
 Art. introdotti dalla L 24.1.2005; in vigore dal 18.3.2005 - BU 2005, 105.
-7
-Art. modificato dalla L 15.9.2003; in vigore dal 1.1.2006 - BU 2005, 457.
+8 Art. modificato dalla L 15.9.2003; in vigore dal 1.1.2006 - BU 2005, 457.
 6
-
-serie II/97
-
-3
+7
 
 3
 
-L sulle attività giovanili
-
-6.4.4.1
-
+874.200
 d) il sussidio dello Stato è cumulato a posteriori con altri contributi.
 2È riservata l'azione penale.
 Eccezione
@@ -245,24 +211,19 @@ con altri contributi.
 Ricorsi
 1Contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato.
 Art. 18
-2Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.8
-3La procedura è retta dalla legge di procedura per le cause amministrative.
+2Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.9
+3La procedura è retta dalla legge sulla procedura amministrativa del 24 settembre 2013.10
 Entrata in vigore
 1Trascorsi i termini per l'esercizio del diritto di referendum, la presente legge è
 Art. 19
 pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino.
-2Il Consiglio di Stato ne fissa la data di entrata in vigore.9
-
+2Il Consiglio di Stato ne fissa la data di entrata in vigore.11
 Pubblicata nel BU 1997, 285.
-
-8
 
 Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 31; precedente modifica: BU
 2005, 105.
+10 Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 481.
+11 Entrata in vigore: 20 giugno 1997 - BU 1997, 285.
 9
-Entrata in vigore: 20 giugno 1997 - BU 1997, 285.
-serie II/97
-
-4
 
 4
