@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/11/6"
 title: "Weisung zur Schulzahnpflege"
 lang: "de"
-version: "2012-08-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/11/6/versions/660/show_as_json"
+version: "2014-03-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/11/6/versions/1365/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7610"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ IV B/11/6
 
 Weisung zur Schulzahnpflege
 
-Vom 26.06.2012 (Stand 01.08.2012)
+Vom 26.06.2012 (Stand 01.03.2014)
 
 (Erlassen vom Departement Finanzen und Gesundheit am 26. Juni 2012)
 
@@ -30,7 +30,7 @@ Vom 26.06.2012 (Stand 01.08.2012)
 <sup>2</sup> Die Prophylaxebesuche der Schulklassen finden statt:
 
 - a. im Kindergarten viermal,
-- b. in der Unterstufe dreimal sowie
+- b. \* in der Unter- und Mittelstufe dreimal sowie
 - c. in der Oberstufe zweimal pro Schuljahr.
 
 <sup>3</sup> Ein Prophylaxebesuch pro Schulklasse dauert höchstens eine Lektion.
@@ -76,9 +76,11 @@ SBE XII/4 320
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 26.06.2012 | 01.08.2012 | Erlass | Erstfassung | SBE XII/4 320 |
+| 13.02.2014 | 01.03.2014 | Art. 2 Abs. 2, b. | geändert | SBE 2014 05 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.06.2012 | 01.08.2012 | Erstfassung | SBE XII/4 320 |
+| Art. 2 Abs. 2, b. | 13.02.2014 | 01.03.2014 | geändert | SBE 2014 05 |
