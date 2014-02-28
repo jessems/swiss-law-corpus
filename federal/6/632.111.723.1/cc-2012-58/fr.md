@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/58"
 title: "Ordonnance du DFF du 9 janvier 2012 sur les taux des contributions à l'exportation de produits agricoles de base"
 lang: "fr"
-version: "2014-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20140201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20140201-fr-pdf-a.pdf"
+version: "2014-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20140301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20140301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de produits agricoles de base
 
 632.111.723.1
 
-du 9 janvier 2012 (Etat le 1er février 2014)
+du 9 janvier 2012 (Etat le 1er mars 2014)
 
 Le Département fédéral des finances (DFF),
 vu les art. 6, al. 2 à 4, et 7, al. 1, de l’ordonnance du 23 novembre 2011
@@ -135,7 +135,7 @@ Sigle
 Différence
 de prix
 Suisse – UE
-fr./100 kg
+fr./100 kg6
 
 Différence
 de prix
@@ -154,13 +154,13 @@ MMP
 VMP
 BUT
 
-43.90
-183.55
-572.95
+19.95
+170.25
+546.80
 
-36.05
-183.00
-657.35
+35.50
+188.95
+667.35
 
 0.00
 0.00
@@ -168,9 +168,9 @@ BUT
 
 eUE  cUE  d 
 
-43.90
-183.55
-572.95
+19.95
+170.25
+546.80
 
 e monde  c monde  d 
 Somme
@@ -179,15 +179,21 @@ Suisse – autres pays et
 aide intérieure
 fr./100 kg
 
-36.05
-183.00
-657.35
+35.50
+188.95
+667.35
 
 3. Les taux suivants sont applicables aux produits de base dont le rapport de la
 graisse du lait en relation avec la protéine du lait est inférieur à 1,04:
 Exportations vers les Etats membres de l’UE
 
 Taux graisse du lait UE 
+
+4
+5
+6
+
+2
 
 MMP
 MMP
@@ -198,12 +204,26 @@ UE  b
 
 aVMP  b MMP  a MMP  b VMP
 
+Taux en fr.
+par 100 kg
+
+=
+
+604.70
+
+Mise à jour selon le ch. I de l’O du DFF du 11 mars 2014, en vigueur depuis le
+1er mars 2014 (RO 2014 601).
+RS 632.10 annexe
+Les différences de prix Suisse – UE correspondent aux différences de prix pour la poudre
+de lait écrémé, la poudre de lait entier et le beurre reprises dans le prot. no 2 du
+22 juillet 1972 concernant certains produits agricoles transformés (RS 0.632.401.2).
+
+632.111.723.1
+
+Taux des contributions à l’exportation de produits agricoles de base.
+O du DFF
+
 Taux protéine du lait UE 
-
-4
-5
-
-2
 
 MMP
 MMP
@@ -214,28 +234,11 @@ UE  a
 
 b VMP  a MMP  b MMP  a VMP
 
-Taux en fr.
-par 100 kg
-
 =
 
-588.30
+Autres exportations7
 
-=
-
-122.30
-
-Mise à jour selon le ch. I de l’O du DFF du 10 fév. 2014, en vigueur depuis le 1er fév.
-2014 (RO 2014 499).
-RS 632.10 annexe
-
-632.111.723.1
-
-Taux des contributions à l’exportation de produits agricoles de base.
-O du DFF
-
-Autres exportations6
-
+52.10
 Taux en fr.
 par 100 kg
 
@@ -263,11 +266,11 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-608.50
+633.20
 
 =
 
-99.20
+97.30
 
 4. Les taux suivants sont applicables aux produits de base dont le rapport de la
 graisse du lait en relation avec la protéine du lait est égal ou supérieur à 1,04:
@@ -298,13 +301,13 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-698.60
+667.00
 
 =
 
-7.60
+–12.70
 
-Autres exportations7
+Autres exportations8
 
 Taux graisse du lait monde 
 
@@ -329,17 +332,18 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-802.90
+815.00
 
 =
 
-–103.00
+–91.80
 
 5. Les taux des contributions à l’exportation calculés sont réduits du montant des
-aides intérieures et réduits de 5 %.
+aides intérieures. Pour les taux des exportations vers d’autres pays que ceux de l’UE,
+le résultat sera réduit de 5 %.
 
-6
 7
+8
 
 Sous réserve de l’art. 2, al. 2.
 Sous réserve de l’art. 2, al. 2.
@@ -367,7 +371,7 @@ fabrication de glaces comestibles
 Crème fraîche, sauf celle pour la
 fabrication de glaces comestibles
 
-20 fr. par 100 kg de matière de base
+21 fr. par 100 kg de matière de base
 
 ex 0401. 5020
 
@@ -409,24 +413,24 @@ les Etats membres de l’UE
 Pour les exportations
 vers les autres pays
 
-36.65a
-36.65a
-36.65a
-36.65a
-36.65a
-36.65a
-36.65a
-36.65a
+36.80a
+36.80a
+36.80a
+36.80a
+36.80a
+36.80a
+36.80a
+36.80a
 23.05c
 
-37.60b
-37.60b
-37.60b
-37.60b
-37.60b
-37.60b
-37.60b
-37.60b
+38.10b
+38.10b
+38.10b
+38.10b
+38.10b
+38.10b
+38.10b
+38.10b
 23.05c
 
 Le taux des contributions à l’exportation se calcule sur la base de la
