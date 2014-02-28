@@ -3,391 +3,1208 @@ jurisdiction: "BE"
 number: "213.223"
 title: "Pflegekinderverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/121824/de"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/121833/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22002"
 format: "pdf"
 ---
 
+1
+
 213.223
-4. Juli 1979
 
 Pflegekinderverordnung
+vom 04.07.1979 (Stand 01.03.2014)
+
 Der Regierungsrat des Kantons Bern,
-in Ausführung des Artikels 316 des Schweizerischen Zivilgesetzbuches (ZGB [SR 210]), und der
-eidgenössischen Verordnung vom 19. Oktober 1977 über die Aufnahme von Kindern zur Pflege und zur
-Adoption (PAVO [SR 211.222.338]),
-auf Antrag der Justizdirektion, [Ingress Fassung vom 3. 12. 2003]
+in Ausführung des Artikels 316 des Schweizerischen Zivilgesetzbuches (ZGB 1)),
+und der Verordnung des Bundesrates vom 19. Oktober 1977 über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO)2),
+auf Antrag der Justizdirektion, *
 beschliesst:
-I. Grundsatz
-Art. 1 [Fassung vom 24. 10. 2012]
+
+1 Grundsatz
+Art. 1 *
 Schutz von Minderjährigen
-1 Diese Verordnung bezweckt den Schutz minderjähriger Personen, die ausserhalb des elterlichen
+1
+Diese Verordnung bezweckt den Schutz Minderjähriger, die ausserhalb des
+elterlichen Haushaltes untergebracht sind. Sie wird in Ergänzung der Verordnung des Bundesrates vom 19. Oktober 1977 über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO)3) erlassen.
+2
 
-Haushaltes [Fassung vom 14. 11. 1990] untergebracht sind. Sie wird in Ergänzung der Verordnung des
-Bundesrates vom 19. Oktober 1977 über die Aufnahme von Kindern zur Pflege und zur Adoption (PAVO
-[SR 211.222.338]) [Fassung vom 3. 12. 2003] (im folgenden eidgenössische Verordnung genannt) erlassen.
-2 Wer solche Kinder oder Jugendliche aufnimmt, bedarf einer Bewilligung und untersteht der Aufsicht der
+Wer Minderjährige gemäss Absatz 1 aufnimmt, bedarf einer Bewilligung und
+untersteht der Aufsicht.
 
-Kindes- und Erwachsenenschutzbehörde.
-II. Familienpflege
-Art. 2
-Begriff und Geltungsbereich
-1 Unter Familienpflege fallen alle minderjährigen Kinder (im folgenden Pflegekinder genannt), deren
+2 Familienpflege
+Art. 2 *
+Begriff
+1
+Als Familienpflege wird die Betreuung von bis zu drei Minderjährigen im eigenen Haushalt durch andere Personen als die Eltern bezeichnet.
+2
 
-Pflege und Erziehung auf mehr als drei Monate oder auf unbestimmte Zeit andern Personen als den Eltern
-unentgeltlich oder entgeltlich anvertraut ist. [Fassung vom 30. 1. 2008]
-2 Als Pflegekinder gelten insbesondere auch Kinder, die zur Pflege und Erziehung bei den Grosseltern
+Als Familienpflege gilt auch die Aufnahme von bis zu vier Geschwistern.
 
-oder andern Verwandten untergebracht sind.
-3 Den gleichen Bestimmungen unterstellt sind ausländische Kinder sowie Adoptivkinder bis zur
+3
 
-vollzogenen Adoption.
-Art. 3
-Bewilligungspflicht
-1 Wer ein Pflegekind aufnimmt, muss die in Artikel 5 der eidgenössischen Verordnung genannten
+Als Familienpflege gilt auch, wenn Kinder zur Pflege und Erziehung bei den
+Grosseltern oder anderen Verwandten untergebracht sind.
+4
 
-Voraussetzungen erfüllen und bedarf einer Bewilligung. [Fassung vom 14. 11. 1990]
-2 Diese Bewilligungspflicht besteht auch für Pflegeeltern ausländischer Herkunft und für die in Artikel 4
+Die Familienpflege hat den Zweck, dem betroffenen Kind Pflege und Erziehung zukommen zu lassen.
 
-Absatz 2 der eidgenössischen Verordnung genannten Fälle.
-3 Das Gesuch um Erteilung der Bewilligung ist vor der Aufnahme des Pflegekindes von den Pflegeeltern
+1)
 
-bei der Kindes- und Erwachsenenschutzbehörde ihres Wohnortes bzw. bei der burgerlichen Kindes- und
-Erwachsenenschutzbehörde schriftlich oder mündlich einzureichen. [Fassung vom 24. 10. 2012]
-4 … [Aufgehoben am 24. 10. 2012]
-5 Die Bewilligungsbehörde hat die Verhältnisse nach Massgabe von Artikel 7 der eidgenössischen
+SR 210
+SR 211.222.338
+3)
+SR 211.222.338
+* Änderungstabellen am Schluss des Erlasses
+1979 d 112 | f 113
+2)
 
-Verordnung zu untersuchen. Die Bewilligung wird für ein bestimmtes Kind erteilt; sie ist weder auf andere
-Pflegeeltern noch auf andere Kinder übertragbar und kann befristet sowie mit Auflagen und Bedingungen
-verbunden werden. Wichtige Veränderungen der Verhältnisse sind der Bewilligungsbehörde zu melden
-(Art. 9 der eidgenössischen Verordnung). [Fassung vom 14. 11. 1990]
-6 Das betroffene Kind ist von der Bewilligungsbehörde oder einer von ihr beauftragten Drittperson
+213.223
 
-persönlich anzuhören, soweit nicht sein Alter oder andere wichtige Gründe dagegen sprechen. [Eingefügt
-am 30. 1. 2008]
+2
 
-Art. 4 [Fassung vom 14. 11. 1990]
+Art. 3 *
+Bewilligung
+1
+Die Familienpflege ist nach Massgabe von Artikel 4 PAVO bewilligungspflichtig.
+2
 
+Den gleichen Bestimmungen unterstellt sind ausländische Pflegeeltern, ausländische Kinder sowie Adoptivkinder bis zur vollzogenen Adoption.
+3
+
+Die Bewilligung wird für ein bestimmtes Kind erteilt; sie ist weder auf andere
+Pflegeeltern noch auf andere Kinder übertragbar und kann befristet sowie mit
+Auflagen und Bedingungen verbunden werden.
+4
+
+Eine Bewilligung kann auch erteilt werden, ohne dass das aufzunehmende
+Kind bekannt ist (generelle Bewilligung). Wird gestützt darauf ein Kind aufgenommen, ist zusätzlich eine Bewilligung gemäss Absatz 3 erforderlich.
+Art. 3a *
+Bewilligungsvoraussetzungen
+1
+Wer ein Pflegekind aufnimmt, muss die in Artikel 5 PAVO genannten Voraussetzungen erfüllen.
+Art. 3b *
+Verfahren
+1
+Das Gesuch um Erteilung der Bewilligung ist vor der Aufnahme des Pflegekindes von den Pflegeeltern bei der Kindes- und Erwachsenenschutzbehörde ihres Wohnorts bzw. bei der burgerlichen Kindes- und Erwachsenenschutzbehörde einzureichen.
+2
+
+Die Bewilligungsbehörde hat die Verhältnisse nach Massgabe von Artikel 7
+PAVO zu untersuchen.
+3
+
+Das betroffene Kind ist von der Bewilligungsbehörde oder einer von ihr beauftragten Drittperson persönlich anzuhören, soweit nicht sein Alter oder andere
+wichtige Gründe dagegen sprechen.
+Art. 3c *
+Kriseninterventionen
+1
+Die Bewilligung gemäss Artikel 4 Absatz 2 PAVO ist genereller Natur und wird
+nicht für ein bestimmtes Kind erteilt. Voraussetzungen und Verfahren richten
+sich nach den Artikeln 3a und 3b.
+2
+
+Dauert der Aufenthalt im Rahmen der Krisenintervention länger als eine Woche, ist dies der zuständigen Kindes- und Erwachsenenschutzbehörde unverzüglich zu melden.
+3
+
+Dauert der Aufenthalt länger als sechs Monate, ist eine Bewilligung gemäss
+Artikel 3 Absatz 3 erforderlich.
+
+3
+
+213.223
+
+Art. 3d *
+Wochenend- und Ferienplatzierungen
+1
+Wer regelmässig Pflegekinder für Wochenenden oder Ferienaufenthalte in
+seinem Haushalt aufnehmen will, benötigt unabhängig von der Dauer der Aufnahme eine Bewilligung. Diese ist genereller Natur und wird nicht für ein bestimmtes Kind erteilt. Voraussetzungen und Verfahren richten sich nach den Artikeln 3a und 3b.
+Art. 4 *
 Verfahren bei der Aufnahme ausländischer Kinder
-1 Das Gesuch um Erteilung der Bewilligung für die Aufnahme ausländischer Kinder, die bisher im Ausland
+1
+Das Gesuch um Erteilung der Bewilligung für die Aufnahme ausländischer
+Kinder, die bisher im Ausland gelebt haben, ist von den künftigen Pflegeeltern
+vor der Aufnahme des Pflegekindes zusammen mit den erforderlichen Unterlagen beim Kantonalen Jugendamt schriftlich einzureichen.
+2
 
-gelebt haben, ist von den künftigen Pflegeeltern vor der Aufnahme des Pflegekindes bei der Kindes- und
-Erwachsenenschutzbehörde schriftlich zuhanden des Kantonalen Jugendamtes einzureichen. [Fassung
-vom 24. 10. 2012]
-2 Das Kantonale Jugendamt beauftragt einen Sachverständigen mit der Sozialabklärung und mit der
+Das Kantonale Jugendamt beauftragt eine sachverständige Person mit der
+Sozialabklärung bei den gesuchstellenden Personen. In der Regel wird auch
+im Herkunftsland des Kindes eine Abklärung durchgeführt.
+3
 
-Sammlung der massgeblichen Unterlagen bei den Gesuchstellern. Es kann zusätzliche Abklärungen
-veranlassen.
-Art. 4a [Eingefügt am 3. 12. 2003]
+Neben der Eignung der Pflegeeltern wird insbesondere auch das Vorliegen eines wichtigen Grundes gemäss Artikel 6 Absatz 1 PAVO geprüft. Ein wichtiger
+Grund liegt namentlich vor, wenn
+a
+
+die gesamten Umstände, insbesondere die Situation im Herkunftsland des
+Kindes, erwarten lassen, dass die Aufnahme des Kindes dessen Wohl am
+besten dient und sich keine Alternative im Herkunftsland anbietet,
+b
+die Aufnahme nicht nur aus wirtschaftlichen Gründen erfolgen soll,
+c
+die Aufnahme nicht nur zu Ausbildungszwecken erfolgen soll und
+d
+die künftigen Pflegeeltern neben den generellen Voraussetzungen gemäss Artikel 5 PAVO auch über genügend zeitliche Ressourcen und finanzielle Mittel verfügen und zum aufzunehmenden Kind eine vorbestehende
+Beziehung pflegen.
+4
+Die Bewilligung wird nur erteilt, wenn die in Artikel 6 Absatz 2 und 3 PAVO ge nannten Unterlagen vorliegen.
+5
+
+Das Kantonale Jugendamt beantragt für das Kind bei der Kindes- und Erwachsenenschutzbehörde am Wohnsitz der Pflegeeltern die Errichtung einer
+Vertretungsbeistandschaft gemäss Artikel 306 Absatz 2 ZGB beziehungsweise
+einer Vormundschaft gemäss Artikel 327a ff. ZGB.
+6
+
+Es übt die Aufsicht über diese Pflegeverhältnisse aus. Es kann einzelne Aufgaben der Kindes- und Erwachsenenschutzbehörde am Wohnsitz der Pflegeeltern übertragen.
+
+213.223
+
+4
+
+Art. 4a *
 Verfahren bei der Aufnahme zur Adoption
-1 Das Gesuch um Erteilung der Bewilligung für die Aufnahme eines Kindes zur späteren Adoption ist von
+1
+Das Gesuch um Erteilung der Bewilligung für die Aufnahme eines Kindes zur
+späteren Adoption ist von den künftigen Adoptiveltern beim Kantonalen Jugendamt einzureichen.
+2
 
-den künftigen Adoptiveltern beim Kantonalen Jugendamt einzureichen.
-2 Das Verfahren richtet sich nach der eidgenössischen Verordnung vom 29. Juni 2011 über die Adoption
+Das Verfahren richtet sich nach der eidgenössischen Verordnung vom 29.
+Juni 2011 über die Adoption (Adoptionsverordnung, AdoV)1) . *
+3
 
-(Adoptionsverordnung, AdoV) [SR 211.221.36] . [Fassung vom 24. 10. 2012]
-Art. 5
-Widerruf der Bewilligung
-1 Der Widerruf der Bewilligung richtet sich nach Artikel 11 bzw. Artikel 11j der eidgenössischen
+Die Aufsicht gemäss Artikel 10 Absatz 1 AdoV wird durch das Kantonale Jugendamt geführt. Es kann einzelne Aufgaben der Kindes- und Erwachsenenschutzbehörde am Wohnsitz der künftigen Adoptiveltern übertragen. *
+Art. 5 *
+Entzug der Bewilligung
+1
+Der Entzug der Bewilligung richtet sich nach Artikel 11 PAVO und ist von der
+Bewilligungsbehörde auszusprechen.
 
-Verordnung [SR 211.222.338] und ist von der Bewilligungsbehörde auszusprechen. [Fassung vom 3. 12.
-2003]
-2 Im Entzugsverfahren ist den beteiligten Parteien das rechtliche Gehör zu gewähren.
+3 Tagespflege
+Art. 6 *
+Meldepflicht *
+1
+Wer sich allgemein anbietet, Kinder unter zwölf Jahren gegen Entgelt regelmässig tagsüber in seinem Haushalt zu betreuen, muss dies der Kindes- und
+Erwachsenenschutzbehörde melden. *
+2
 
-III. Tagespflege
-Art. 6 [Fassung vom 14. 11. 1990]
-Meldepflicht [Fassung vom 26. 10. 2005]
-1 Wer sich allgemein anbietet, Kinder unter zwölf Jahren gegen Entgelt regelmässig tagsüber in seinem
+…*
 
-Haushalt zu betreuen, muss dies der Kindes- und Erwachsenenschutzbehörde [Fassung vom 24. 10. 2012]
-melden. [Fassung vom 26. 10. 2005]
-2 ... [Aufgehoben am 26. 10. 2005]
-3 Die Bestimmungen über die Familien- und Heimpflege bleiben vorbehalten.
+3
 
-Art. 6a... [Aufgehoben am 26. 10. 2005]
+Die Bestimmungen über die Familien- und Heimpflege bleiben vorbehalten.
+
+Art. 6a *
+
+…
 
 Art. 7
 Aufsicht
-1 Die Tagespflege untersteht der Pflegekinderaufsicht.
-2 Die Kindes- und Erwachsenenschutzbehörde [Fassung vom 24. 10. 2012] untersagt den
+1
+Die Tagespflege untersteht der Aufsicht durch die Kindes- und Erwachsenenschutzbehörde am Wohnsitz der Pflegeeltern. *
+2
 
-Tagespflegeeltern, unter Anzeige an die gesetzliche Vertretung, die weitere Aufnahme von Kindern, wenn
-andere Massnahmen zur Behebung von Mängeln oder Schwierigkeiten erfolglos geblieben sind oder von
-vornherein als ungenügend erscheinen. [Fassung vom 26. 10. 2005]
-IV. Heimpflege
+Die Kindes- und Erwachsenenschutzbehörde untersagt den Tagespflegeeltern, unter Anzeige an die gesetzliche Vertretung, die weitere Aufnahme von
+Kindern, wenn andere Massnahmen zur Behebung von Mängeln oder Schwierigkeiten erfolglos geblieben sind oder von vornherein als ungenügend erscheinen. *
+
+1)
+
+SR 211.221.36
+
+5
+
+213.223
+
+4 Heimpflege
 Art. 8
 Begriff und Geltungsbereich
-Unter den Begriff Heimpflege nach Artikel 13 Absatz 1 der eidgenössischen Verordnung [SR 211.222.338]
-fallen u. a.:
-a
-
-Pflegefamilien mit mehr als drei Pflegekindern, unabhängig davon, ob einzelne Kinder auch nur
-tagsüber gehütet werden;
-
-b
-
-Tagespflegefamilien mit mehr als fünf Tagespflegekindern; [Fassung vom 3. 12. 2003]
-
-c
-
-private Kinderheime und private Ferienheime für Kinder, welche zur Aufnahme von mehr als drei
-Kindern bestimmt sind;
-
+1
+Unter den Begriff der Heimpflege nach Artikel 13 Absatz 1 PAVO fallen insbesondere: *
+a*
+b*
+c*
 d
-
-private Schulinternate für Kinder und Jugendliche, welche zur Aufnahme von mehr als drei
-Kindern und/oder Jugendlichen bestimmt sind;
-
 e
-
-Wohngemeinschaften für mehr als drei Kinder und/oder Jugendliche;
-
 f
+g*
+h*
 
+Pflegefamilien mit mehr als drei Pflegekindern, unabhängig davon, ob einzelne Kinder nur tagsüber betreut werden;
+Tagespflegefamilien mit mehr als fünf Tagespflegekindern;
+private Kinder- und Jugendheime, die zur Aufnahme von mehr als drei
+Minderjährigen bestimmt sind;
+private Schulinternate für Kinder und Jugendliche, welche zur Aufnahme
+von mehr als drei Kindern und/oder Jugendlichen bestimmt sind;
+Wohngemeinschaften für mehr als drei Kinder und/oder Jugendliche;
 private Kinderhorte und Tagesheime für mehr als drei normalbegabte Kinder unter zwölf Jahren;
-
-g
-
-private Kinderkrippen für mehr als drei Kinder unter zwölf Jahren;
-
-h
-
-heimähnliche Organisationen, die Pflegekinder aufnehmen und dezentral unter ihrer
-Verantwortung und auf ihre Rechnung in mindestens zehn Familien betreuen lassen. [Eingefügt
-am 12. 11. 2008]
+private Kindertagesstätten für mehr als drei Kinder unter zwölf Jahren;
+heimähnliche Organisationen, die Pflegekinder aufnehmen und dezentral
+unter ihrer Verantwortung und auf ihre Rechnung in mindestens zehn Familien betreuen lassen.
 
 Art. 9
 Bewilligungspflicht
-1 Wer einen unter Artikel 8 Absatz 1 hievor genannten Betrieb führen will, bedarf einer
+1
+Wer einen unter Artikel 8 genannten Betrieb führen will, bedarf einer Betriebsbewilligung. *
+2
 
-Betriebsbewilligung.
-2 Die Ausnahmen von der Bewilligungspflicht richten sich nach Artikel 13 Absatz 2 der eidgenössischen
-
-Verordnung [SR 211.222.338].
+Die Ausnahmen von der Bewilligungspflicht richten sich nach Artikel 13 Absatz 2 der PAVO. *
 Art. 10
 Voraussetzungen der Bewilligung
-1 Die Bewilligung wird nur erteilt, wenn die in Artikel 15 der eidgenössischen Verordnung [SR 211.222.338]
+1
+Die Bewilligung wird nur erteilt, wenn die in Artikel 15 der PAVO genannten
+Voraussetzungen erfüllt sind. *
+2
 
-genannten Voraussetzungen erfüllt sind.
-2 Vorbehalten bleiben ferner die Vorschriften der Feuer-, Bau- und Gewässerschutzpolizei sowie für die
+Vorbehalten bleiben ferner die Vorschriften der Feuer-, Bau- und Gewässerschutzpolizei sowie für die verschiedenen Betriebsgattungen die Richtlinien
+und Empfehlungen des Kantonalen Jugendamtes als Aufsichtsbehörde hinsichtlich des Betriebes, der baulichen und der gesundheitsvorsorglichen Mindestanforderungen.
+3
 
-verschiedenen Betriebsgattungen die Richtlinien und Empfehlungen des Kantonalen Jugendamtes als
-Aufsichtsbehörde hinsichtlich des Betriebes, der baulichen und der gesundheitsvorsorglichen
-Mindestanforderungen.
-Art. 10a [Eingefügt am 12. 11. 2008]
-Voraussetzungen der Bewilligung für heimähnliche Organisationen
+Das Kantonale Jugendamt kann insbesondere die Angemessenheit der Tarifstruktur überprüfen und verlangen, dass der Betrieb eine besondere Rechtsform aufweist, namentlich bei mehreren Standorten oder einer grossen Anzahl
+von Betreuungsplätzen. *
+
+213.223
+
+6
+
+Art. 10a *
+
+Voraussetzungen der Bewilligung für heimähnliche
+Organisationen
+1
 Eine Bewilligung an heimähnliche Organisationen wird erteilt, wenn
 a
-
-die Voraussetzungen gemäss Artikel 10 erfüllt sind;
-
 b
-
-die einzelnen Pflegefamilien über eine Bewilligung nach Artikel 3 verfügen;
-
 c
 
-ein organisatorisches Konzept vorliegt, das
-1. die Dienstleistungen der Organisation gegenüber den Pflegekindern und Pflegeeltern
-sachgerecht beschreibt,
-2. die Rechte und Pflichten der Pflegeeltern definiert und
-3. eine verbindliche Grundlage bildet für die Verträge zwischen der Organisation und den
-Pflegefamilien;
-
 d
-
-ein erzieherisches Konzept vorliegt, das eine dem Wohl des Kindes verpflichtete Betreuung
-gewährleistet und den Zielsetzungen des Aufenthalts entspricht;
-
 e
-
-die Tagesstrukturen definiert sind und den Bedürfnissen der Pflegekinder entsprechen;
-
 f
-
-zwei Drittel des Personals der Organisation über eine anerkannte Ausbildung in Sozialpädagogik
-oder eine gleichwertige Ausbildung verfügen;
-
-g
-
-die Leiterin oder der Leiter der Organisation mindestens drei Jahre Berufserfahrung in der
-sozialpädagogischen Betreuung von Minderjährigen [Fassung vom 24. 10. 2012] aufweist;
-
+g*
 h
-
-der Nachweis erbracht ist, dass genügend Personal zur fachlichen Begleitung und
-Beaufsichtigung der Pflegefamilien und zur Betreuung der Pflegekinder auch bei Notsituationen
-zur Verfügung steht;
-
 i
 
+die Voraussetzungen gemäss Artikel 10 erfüllt sind;
+die einzelnen Pflegefamilien über eine Bewilligung nach Artikel 3 verfügen;
+ein organisatorisches Konzept vorliegt, das
+1. die Dienstleistungen der Organisation gegenüber den Pflegekindern
+und Pflegeeltern sachgerecht beschreibt,
+2. die Rechte und Pflichten der Pflegeeltern definiert und
+3. eine verbindliche Grundlage bildet für die Verträge zwischen der Organisation und den Pflegefamilien;
+ein erzieherisches Konzept vorliegt, das eine dem Wohl des Kindes verpflichtete Betreuung gewährleistet und den Zielsetzungen des Aufenthalts
+entspricht;
+die Tagesstrukturen definiert sind und den Bedürfnissen der Pflegekinder
+entsprechen;
+zwei Drittel des Personals der Organisation über eine anerkannte Ausbildung in Sozialpädagogik oder eine gleichwertige Ausbildung verfügen;
+die Leiterin oder der Leiter der Organisation mindestens drei Jahre
+Berufserfahrung in der sozialpädagogischen Betreuung von Minderjährigen aufweist;
+der Nachweis erbracht ist, dass genügend Personal zur fachlichen Begleitung und Beaufsichtigung der Pflegefamilien und zur Betreuung der Pflegekinder auch bei Notsituationen zur Verfügung steht;
 die Tarifstruktur den zu erbringenden Leistungen angemessen ist.
 
 Art. 11
 Bewilligungsgesuch
-1 Das Gesuch um die Erteilung einer Betriebsbewilligung ist beim Kantonalen Jugendamt einzureichen.
-2 Das Gesuch hat die in Artikel 14 der eidgenössischen Verordnung [SR 211.222.338] aufgezählten
+1
+Das Gesuch um die Erteilung einer Betriebsbewilligung ist beim Kantonalen
+Jugendamt einzureichen.
+2
 
-Angaben zu enthalten; die Gesuchsteller haben sich gemäss Artikel 15 der eidgenössischen Verordnung
-über die erforderlichen Voraussetzungen auszuweisen und eine Empfehlung des Gemeinderates des
-Niederlassungsortes beizubringen.
-3 Das Kantonale Jugendamt stellt für die Einreichung des Gesuches Formulare zur Verfügung.
+Das Gesuch hat die in Artikel 14 der PAVO aufgezählten Angaben zu enthalten; die Gesuchsteller haben sich gemäss Artikel 15 der PAVO über die erforderlichen Voraussetzungen auszuweisen und eine Empfehlung des Gemeinderates des Niederlassungsortes beizubringen. *
+3
+
+Das Kantonale Jugendamt stellt für die Einreichung des Gesuches Formulare
+zur Verfügung.
+
+7
+
+213.223
 
 Art. 12
 Bewilligung
-1 Die Bewilligung wird vom Kantonalen Jugendamt dem verantwortlichen Leiter des Heims erteilt und
+1
+Die Bewilligung wird vom Kantonalen Jugendamt der verantwortlichen Leitung
+des Heims erteilt. Sie kann auf mehrere Personen ausgestellt werden. *
+2
 
-gegebenenfalls dem Träger des Heims angezeigt.
-2 Die Bewilligung hält fest, wie viele und was für Personen aufgenommen werden dürfen; sie kann auf
+Die Bewilligung hält fest, wie viele und was für Personen aufgenommen werden dürfen; sie kann auf Probe erteilt oder befristet sowie mit Auflagen und Bedingungen verbunden werden.
+3
 
-Probe erteilt oder befristet sowie mit Auflagen und Bedingungen verbunden werden.
-3 Wechselt der verantwortliche Leiter, so ist eine neue Betriebsbewilligung einzuholen.
-
+Wechselt die verantwortliche Leitung des Heims oder eines Standortes, ist
+eine neue Bewilligung einzuholen. *
 Art. 13
 Aufsicht
-1 Die Aufsicht über die Heimpflege wird vom Kantonalen Jugendamt ausgeübt. Dieser Amtsstelle obliegt
+1
+Die Aufsicht über die Heimpflege wird vom Kantonalen Jugendamt ausgeübt.
+Dieser Amtsstelle obliegt die Beratung der Heimleitung.
+2
 
-die Beratung der Heimleitung.
-2 Die Aufsicht erstreckt sich in Ergänzung von Artikel 19 der eidgenössischen Verordnung [SR
-
-211.222.338]:
+Die Aufsicht erstreckt sich in Ergänzung von Artikel 19 PAVO: *
 
 a
 
-auf die Überprüfung der zur Eröffnung und Führung eines Heimes notwendigen Voraussetzungen
-entsprechend der Zweckbestimmung des Heimes;
-
+auf die Überprüfung der zur Eröffnung und Führung eines Heimes notwendigen Voraussetzungen entsprechend der Zweckbestimmung des
+Heimes;
 b
-
 auf die Betriebsführung;
-
 c
-
 auf die Betriebseinrichtungen;
+d * auf die Führung des Verzeichnisses der Unmündigen (Art. 17 der PAVO).
+3
+Die Aufsicht wird in der Regel durch unangemeldete Besuche ausgeübt.
+4
 
-d
+Zur Erfüllung der Aufsicht kann das Kantonale Jugendamt die in Artikel 18 Absatz 2 dieser Verordnung genannten Spezialdienste beiziehen.
+5
 
-auf die Führung des Verzeichnisses der Unmündigen (Art. 17 der eidgenössischen Verordnung).
-
-3 Die Aufsicht wird in der Regel durch unangemeldete Besuche ausgeübt.
-4 Zur Erfüllung der Aufsicht kann das Kantonale Jugendamt die in Artikel 18 Absatz 2 dieser Verordnung
-
-genannten Spezialdienste beiziehen.
-5 Das Ergebnis der Besuche ist in einem Bericht festzuhalten. Dieser Bericht hat Aufschluss zu geben
-
-über:
+Das Ergebnis der Besuche ist in einem Bericht festzuhalten. Dieser Bericht
+hat Aufschluss zu geben über:
 a
+b
+c
+d
 
 den Befund der baulichen, hygienischen und feuerpolizeilichen Einrichtungen;
-
-b
-
 die Zahl der Kinder und Jugendlichen sowie die Führung des entsprechenden Verzeichnisses;
-
-c
-
 den Bestand des Personals;
-
-d
-
 den allgemeinen Eindruck von der Betriebsführung.
 
 Art. 14
 Widerruf der Bewilligung
-Der Widerruf der Betriebsbewilligung durch das Kantonale Jugendamt richtet sich nach Artikel 20 der
-eidgenössischen Verordnung [SR 211.222.338].
-V. Organisation und Aufgaben der zuständigen Organe
-Art. 15 [Fassung vom 24. 10. 2012]
+1
+Der Widerruf der Betriebsbewilligung durch das Kantonale Jugendamt richtet
+sich nach Artikel 20 PAVO. *
+
+213.223
+
+8
+
+4a Dienstleistungsangebote in der Familienpflege *
+Art. 14a * Bewilligungspflicht
+1
+Wer nicht über eine Betriebsbewilligung gemäss Artikel 9 verfügt und im Bereich der Familienpflege eine oder mehrere der folgenden Dienstleistungen anbietet, benötigt eine Bewilligung:
+a
+b
+c
+
+Rekrutierung von Pflegefamilien für Minderjährige,
+Vermittlung von Pflegefamilien für Minderjährige,
+sozialpädagogische Begleitung von Pflegeverhältnissen.
+2
+Die Bewilligungspflicht gilt für alle Anbieterinnen und Anbieter mit Sitz oder
+Wohnsitz im Kanton Bern.
+3
+
+Im Übrigen sind die Artikel 20a ff. PAVO sinngemäss anwendbar.
+
+Art. 14b * Bewilligungsvoraussetzungen
+1
+Die Bewilligung wird erteilt, wenn die Anbieterinnen und Anbieter der Dienstleistungen sowie deren Mitarbeiterinnen und Mitarbeiter nach ihrer Persönlichkeit, Ausbildung und beruflichen Erfahrung für diese Aufgabe geeignet sind und
+Gewähr dafür bieten, dass die Ausübung der Tätigkeit dem Schutz von Minderjährigen in Pflegefamilien dient.
+Art. 14c * Zuständigkeit und Verfahren
+1
+Zuständig für die Erteilung der Bewilligung und die Führung der Aufsicht ist
+das Kantonale Jugendamt.
+2
+
+Das Gesuch um Erteilung einer Bewilligung ist zusammen mit einem
+pädagogischen Konzept, einem Organisations- und Betriebskonzept und den
+übrigen erforderlichen Unterlagen schriftlich einzureichen.
+3
+
+Die Bewilligung wird der Leitung ausgestellt. Sie kann mit Auflagen und Bedingungen verbunden werden.
+Art. 14d * Meldepflicht
+1
+Meldepflichtig sind alle übrigen Dienstleistungsangebote von Anbieterinnen
+und Anbietern mit Sitz oder Wohnsitz im Kanton Bern, insbesondere:
+a
+b
+
+Aus- und Weiterbildung von Pflegeeltern,
+Beratung und Therapien für Pflegekinder.
+2
+Zuständig für die Entgegennahme der Meldung und die Führung der Aufsicht
+ist das Kantonale Jugendamt.
+3
+
+Im Übrigen sind die Bestimmungen von Artikel 20a ff. PAVO anwendbar.
+
+9
+
+213.223
+
+5 Organisation und Aufgaben der zuständigen Organe
+Art. 15 *
 Aufsichtsbehörden
-1 Die kantonalen Kindes- und Erwachsenenschutzbehörden führen die Aufsicht über die in ihrem
+1
+Die kantonalen Kindes- und Erwachsenenschutzbehörden führen die Aufsicht
+über die in ihrem Zuständigkeitsgebiet wohnhaften Pflegeeltern.
+2
 
-Zuständigkeitsgebiet wohnhaften Pflegeeltern.
-2 Die burgerliche Kindes- und Erwachsenenschutzbehörde führt die Aufsicht über jene Pflegeeltern, die
+Die burgerliche Kindes- und Erwachsenenschutzbehörde führt die Aufsicht
+über jene Pflegeeltern, die Angehörige der Burgergemeinden im Sinne von Artikel 4 Absatz 1 des Gesetzes vom 1. Februar 2012 über den Kindes- und Erwachsenenschutz (KESG)1) sind.
+3
 
-Angehörige der Burgergemeinden im Sinne von Artikel 4 Absatz 1 des Gesetzes vom 1. Februar 2012
-über den Kindes- und Erwachsenenschutz (KESG) [BSG 213.316] sind.
-3 Die Aufsichtsbehörden richten sich bei der Erfüllung ihrer Aufgaben nach den Weisungen des
-
-Kantonalen Jugendamts.
+Die Aufsichtsbehörden richten sich bei der Erfüllung ihrer Aufgaben nach den
+Richtlinien und Weisungen des Kantonalen Jugendamtes. *
 Art. 16
-… [Aufgehoben am 24. 10. 2012]
-Art. 17
-Die Pflegekinderinspektoren
-... [Aufgehoben am 3. 7. 1985]
-Art. 18 [Fassung vom 24. 10. 2012]
+
+…
+
+Art. 17 *
+
+…
+
+Art. 18 *
 Das Kantonale Jugendamt
-1 Das Kantonale Jugendamt führt die Oberaufsicht über die Anwendung aller in dieser und den
+1
+Das Kantonale Jugendamt führt die Oberaufsicht über die Anwendung aller in
+dieser und den eidgenössischen Verordnungen erlassenen Bestimmungen.
+2
 
-eidgenössischen Verordnungen erlassenen Bestimmungen.
-2 Es kann Fachleute (Ärzte, Psychologen, Feuerpolizei, Lebensmittelinspektoren usw.) zur Mitwirkung
+Es kann Fachleute (Ärzte, Psychologen, Feuerpolizei, Lebensmittelinspektoren usw.) zur Mitwirkung beiziehen.
+3
 
-beiziehen.
-3 Dem Kantonalen Jugendamt obliegt die Förderung von Bestrebungen zum Schutze minderjähriger
+Dem Kantonalen Jugendamt obliegt die Förderung von Bestrebungen zum
+Schutze minderjähriger Personen im Sinne dieser Verordnung sowie von Artikel 3 Absatz 2 der PAVO. *
+4
 
-Personen im Sinne dieser Verordnung sowie von Artikel 3 Absatz 2 der eidgenössischen Verordnung.
-VI. … [Aufgehoben am 24. 10. 2012]
-Art. 19
-… [Aufgehoben am 24. 10. 2012]
-VII. Strafbestimmungen
-Art. 20 [Fassung vom 14. 11. 1990]
+Das Kantonale Jugendamt kann verbindliche Richtlinien erlassen. *
+
+6…*
+Art. 19 *
+
+…
+
+7 Strafbestimmungen
+Art. 20 *
 Widerhandlungen
-1 Vorsätzliche und fahrlässige Widerhandlungen gegen die vorliegende Verordnung sowie gegen darauf
+1
+Vorsätzliche und fahrlässige Widerhandlungen gegen die vorliegende Verordnung sowie gegen darauf sich stützende Einzelverfügungen werden mit Busse
+bis zu 1000 Franken bestraft.
 
-sich stützende Einzelverfügungen werden mit Busse bis zu 1000 Franken bestraft.
-2 Widerhandlungen gemäss Artikel 26 der eidgenössischen Verordnung [SR 211.222.338] und gemäss
+1)
 
-Absatz 1 dieses Artikels werden vom Strafrichter beurteilt.
-VIII. Übergangs- und Schlussbestimmungen
+BSG 213.316
+
+213.223
+
+10
+
+2
+
+Widerhandlungen gemäss Artikel 26 der PAVO und gemäss Absatz 1 dieses
+Artikels werden vom Strafrichter beurteilt. *
+
+8 Übergangs- und Schlussbestimmungen
 Art. 21
 Aufgehobene Bestimmungen
-Die Verordnungen vom 21. Juli 1944 betreffend die Aufsicht über die Pflegekinder sowie vom 17. Juni
-1949 über die Einrichtung und den Betrieb von privaten Kinderheimen werden aufgehoben.
+1
+Die Verordnungen vom 21. Juli 1944 betreffend die Aufsicht über die Pflegekinder sowie vom 17. Juni 1949 über die Einrichtung und den Betrieb von privaten Kinderheimen werden aufgehoben.
 Art. 22
 Übergangsrecht
-Als Übergangsrecht gelten die Bestimmungen in Artikel 28 der eidgenössischen Verordnung [SR
-211.222.338].
-
+1
+Als Übergangsrecht gelten die Bestimmungen in Artikel 28 der PAVO. *
 Art. 23
 Inkrafttreten
+1
 Diese Verordnung tritt sofort in Kraft.
+
+T1 Übergangsbestimmungen der Änderung vom 01.01.1991 *
+Art. T1-1 *
+1
+Für Tagespflegeverhältnisse, für die das neue Recht eine Bewilligung verlangt, ist das Bewilligungsgesuch bis zum 30. Juni 1991 einzureichen.
+2
+
+Pflegekinderbewilligungen für ausländische Kinder in Familienpflege gemäss
+Artikel 6, 6a, 6b und 8a der eidgenössischen Verordnung, die bis 31. Dezember 1990 nach den bisherigen Bestimmungen rechtskräftig erteilt worden sind,
+bleiben in Kraft. Ab dem 1. Januar 1991 erteilte Bewilligungen durch die nicht
+mehr zuständigen Vormundschaftsbehörden gelten als nichtig.
+
+T2 Übergangsbestimmungen der Änderung vom 18.12.2013 *
+Art. T2-1 *
+1
+Für bereits bestehende Angebote oder Pflegeverhältnisse, die ab dem 1.
+März 2014 neu bewilligungspflichtig sind, ist das Gesuch um Erteilung einer
+Bewilligung bis zum 1. Juni 2014 bei der zuständigen Behörde einzureichen.
+2
+
+Neu meldepflichtige Angebote sind bis zum 1. Juni 2014 der zuständigen Behörde zu melden.
+
+11
 Bern, 4. Juli 1979
+
+213.223
 Im Namen des Regierungsrates
 Der Präsident: Blaser
 Der Staatsschreiber: Josi
 
-Anhang
-4.7.1979 V
-GS 1979/112, in Kraft am 4. 7. 1979
-Änderungen
-3.7.1985 V
-GS 1985/254, in Kraft am 1. 1. 1986
-14.11.1990 V
-GS 1990/469, in Kraft am 1. 1. 1991
-Übergangsbestimmungen:
-a
+213.223
 
-Für Tagespflegeverhältnisse, für die das neue Recht eine Bewilligung verlangt, ist das
-Bewilligungsgesuch bis zum 30. Juni 1991 einzureichen.
+12
 
-b
+Änderungstabelle - nach Beschluss
+Beschluss
+04.07.1979
+03.07.1985
+14.11.1990
+14.11.1990
+14.11.1990
+14.11.1990
+03.12.2003
+03.12.2003
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+12.11.2008
+12.11.2008
+24.10.2012
+24.10.2012
+24.10.2012
+24.10.2012
+24.10.2012
+24.10.2012
+24.10.2012
+24.10.2012
+24.10.2012
+18.12.2013
+18.12.2013
+18.12.2013
+18.12.2013
+18.12.2013
+18.12.2013
+18.12.2013
+18.12.2013
+18.12.2013
+18.12.2013
+18.12.2013
+18.12.2013
+18.12.2013
+18.12.2013
+18.12.2013
+18.12.2013
+18.12.2013
+18.12.2013
 
-Pflegekinderbewilligungen für ausländische Kinder in Familienpflege gemäss Artikel 6, 6a, 6b
-und 8a der eidgenössischen Verordnung, die bis 31. Dezember 1990 nach den bisherigen
-Bestimmungen rechtskräftig erteilt worden sind, bleiben in Kraft. Ab dem 1. Januar 1991 erteilte
-Bewilligungen durch die nicht mehr zuständigen Vormundschaftsbehörden gelten als nichtig.
+Inkrafttreten
+04.07.1979
+01.01.1986
+01.01.1991
+01.01.1991
+01.01.1991
+01.01.1991
+01.03.2004
+01.03.2004
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.02.2009
+01.02.2009
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
 
-10.11.1993 V
-GS 1993/682, in Kraft am 1. 1. 1994
-3.12.2003 V
-BAG 04–3, in Kraft am 1. 3. 2004
-26.10.2005 V
-BAG 05–128, in Kraft am 1. 1. 2006
-30.1.2008 V
-BAG 08–29, in Kraft am 1. 5. 2008
-12.11.2008 V
-BAG 08–128, in Kraft am 1. 2. 2009
-27.10.2010 V
-BAG 10–108, in Kraft am 1. 1. 2011
-24.10.2012 V
-über den Kindes- und Erwachsenenschutz , BAG 12–97 (Art. 15), in Kraft am 1. 1. 2013
+Element
+Erlass
+Art. 17
+Art. 6
+Art. 20
+Titel T1
+Art. T1-1
+Art. 4a
+Art. 8 Abs. 1, b
+Art. 6
+Art. 6 Abs. 1
+Art. 6 Abs. 2
+Art. 6a
+Art. 7 Abs. 2
+Art. 8 Abs. 1, h
+Art. 10a
+Art. 6 Abs. 1
+Art. 7 Abs. 2
+Art. 10a Abs. 1, g
+Art. 15
+Art. 16 Abs. 1
+Art. 18
+Titel 6
+Art. 19
+Art. 4a Abs. 2
+Ingress
+Art. 1
+Art. 2
+Art. 3
+Art. 3a
+Art. 3b
+Art. 3c
+Art. 3d
+Art. 4
+Art. 4a Abs. 3
+Art. 5
+Art. 7 Abs. 1
+Art. 8 Abs. 1
+Art. 8 Abs. 1, a
+Art. 8 Abs. 1, c
+Art. 8 Abs. 1, g
+Art. 9 Abs. 1
+Art. 9 Abs. 2
+
+Änderung
+Erstfassung
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+1979 d 112 | f 113
+1985 d 254 | f 268
+1990 d 469 | f 484
+1990 d 469 | f 484
+1990 d 469 | f 484
+1990 d 469 | f 484
+04-3
+04-3
+05-128
+05-128
+05-128
+05-128
+05-128
+08-128
+08-128
+12-97
+12-97
+12-97
+12-97
+12-97
+12-97
+12-97
+12-97
+14-17
+14-17
+14-17
+14-17
+14-17
+14-17
+14-17
+14-17
+14-17
+14-17
+14-17
+14-17
+14-17
+14-17
+14-17
+14-17
+14-17
+14-17
+14-17
+
+13
+Beschluss
+18.12.2013
+18.12.2013
+18.12.2013
+18.12.2013
+18.12.2013
+18.12.2013
+18.12.2013
+18.12.2013
+18.12.2013
+18.12.2013
+18.12.2013
+18.12.2013
+18.12.2013
+18.12.2013
+18.12.2013
+18.12.2013
+18.12.2013
+18.12.2013
+18.12.2013
+18.12.2013
+
+213.223
+Inkrafttreten
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+
+Element
+Art. 10 Abs. 1
+Art. 10 Abs. 3
+Art. 11 Abs. 2
+Art. 12 Abs. 1
+Art. 12 Abs. 3
+Art. 13 Abs. 2
+Art. 13 Abs. 2, d
+Art. 14 Abs. 1
+Titel 4a
+Art. 14a
+Art. 14b
+Art. 14c
+Art. 14d
+Art. 15 Abs. 3
+Art. 18 Abs. 3
+Art. 18 Abs. 4
+Art. 20 Abs. 2
+Art. 22 Abs. 1
+Titel T2
+Art. T2-1
+
+Änderung
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+14-17
+14-17
+14-17
+14-17
+14-17
+14-17
+14-17
+14-17
+14-17
+14-17
+14-17
+14-17
+14-17
+14-17
+14-17
+14-17
+14-17
+14-17
+14-17
+14-17
+
+213.223
+
+14
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Ingress
+Art. 1
+Art. 2
+Art. 3
+Art. 3a
+Art. 3b
+Art. 3c
+Art. 3d
+Art. 4
+Art. 4a
+Art. 4a Abs. 2
+Art. 4a Abs. 3
+Art. 5
+Art. 6
+Art. 6
+Art. 6 Abs. 1
+Art. 6 Abs. 1
+Art. 6 Abs. 2
+Art. 6a
+Art. 7 Abs. 1
+Art. 7 Abs. 2
+Art. 7 Abs. 2
+Art. 8 Abs. 1
+Art. 8 Abs. 1, a
+Art. 8 Abs. 1, b
+Art. 8 Abs. 1, c
+Art. 8 Abs. 1, g
+Art. 8 Abs. 1, h
+Art. 9 Abs. 1
+Art. 9 Abs. 2
+Art. 10 Abs. 1
+Art. 10 Abs. 3
+Art. 10a
+Art. 10a Abs. 1, g
+Art. 11 Abs. 2
+Art. 12 Abs. 1
+Art. 12 Abs. 3
+Art. 13 Abs. 2
+Art. 13 Abs. 2, d
+Art. 14 Abs. 1
+Titel 4a
+
+Beschluss
+04.07.1979
+18.12.2013
+18.12.2013
+18.12.2013
+18.12.2013
+18.12.2013
+18.12.2013
+18.12.2013
+18.12.2013
+18.12.2013
+03.12.2003
+24.10.2012
+18.12.2013
+18.12.2013
+14.11.1990
+26.10.2005
+26.10.2005
+24.10.2012
+26.10.2005
+26.10.2005
+18.12.2013
+26.10.2005
+24.10.2012
+18.12.2013
+18.12.2013
+03.12.2003
+18.12.2013
+18.12.2013
+12.11.2008
+18.12.2013
+18.12.2013
+18.12.2013
+18.12.2013
+12.11.2008
+24.10.2012
+18.12.2013
+18.12.2013
+18.12.2013
+18.12.2013
+18.12.2013
+18.12.2013
+18.12.2013
+
+Inkrafttreten
+04.07.1979
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2004
+01.03.2014
+01.03.2014
+01.03.2014
+01.01.1991
+01.01.2006
+01.01.2006
+01.01.2013
+01.01.2006
+01.01.2006
+01.03.2014
+01.01.2006
+01.01.2013
+01.03.2014
+01.03.2014
+01.03.2004
+01.03.2014
+01.03.2014
+01.02.2009
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.02.2009
+01.01.2013
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+
+BAG-Fundstelle
+1979 d 112 | f 113
+14-17
+14-17
+14-17
+14-17
+14-17
+14-17
+14-17
+14-17
+14-17
+04-3
+14-17
+14-17
+14-17
+1990 d 469 | f 484
+05-128
+05-128
+12-97
+05-128
+05-128
+14-17
+05-128
+12-97
+14-17
+14-17
+04-3
+14-17
+14-17
+08-128
+14-17
+14-17
+14-17
+14-17
+08-128
+12-97
+14-17
+14-17
+14-17
+14-17
+14-17
+14-17
+14-17
+
+15
+Element
+Art. 14a
+Art. 14b
+Art. 14c
+Art. 14d
+Art. 15
+Art. 15 Abs. 3
+Art. 16 Abs. 1
+Art. 17
+Art. 18
+Art. 18 Abs. 3
+Art. 18 Abs. 4
+Titel 6
+Art. 19
+Art. 20
+Art. 20 Abs. 2
+Art. 22 Abs. 1
+Titel T1
+Art. T1-1
+Titel T2
+Art. T2-1
+
+213.223
+Beschluss
+18.12.2013
+18.12.2013
+18.12.2013
+18.12.2013
+24.10.2012
+18.12.2013
+24.10.2012
+03.07.1985
+24.10.2012
+18.12.2013
+18.12.2013
+24.10.2012
+24.10.2012
+14.11.1990
+18.12.2013
+18.12.2013
+14.11.1990
+14.11.1990
+18.12.2013
+18.12.2013
+
+Inkrafttreten
+01.03.2014
+01.03.2014
+01.03.2014
+01.03.2014
+01.01.2013
+01.03.2014
+01.01.2013
+01.01.1986
+01.01.2013
+01.03.2014
+01.03.2014
+01.01.2013
+01.01.2013
+01.01.1991
+01.03.2014
+01.03.2014
+01.01.1991
+01.01.1991
+01.03.2014
+01.03.2014
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+14-17
+14-17
+14-17
+14-17
+12-97
+14-17
+12-97
+1985 d 254 | f 268
+12-97
+14-17
+14-17
+12-97
+12-97
+1990 d 469 | f 484
+14-17
+14-17
+1990 d 469 | f 484
+1990 d 469 | f 484
+14-17
+14-17
