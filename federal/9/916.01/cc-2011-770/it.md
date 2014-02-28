@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2014-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20140215/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20140215-it-pdf-a.pdf"
+version: "2014-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20140301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20140301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 26 ottobre 2011 (Stato 15 febbraio 2014)
+del 26 ottobre 2011 (Stato 1° marzo 2014)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 4, 24 capoverso 1, 177 e 185
@@ -855,7 +855,8 @@ al dettaglio durante il periodo di calcolo;
 c.
 
 per le patate destinate alla valorizzazione: la quantità di patate destinate alla
-valorizzazione che le aziende di valorizzazione hanno ritirato durante il periodo di calcolo ai fini della valorizzazione.
+valorizzazione che le aziende di valorizzazione hanno ritirato durante il
+periodo di calcolo ai fini della valorizzazione.
 
 2 Per periodo di calcolo si intende il periodo fra il diciottesimo mese (luglio) e il
 
@@ -955,7 +956,8 @@ Modifica dell’allegato 5
 D’intesa con il Dipartimento federale delle finanze (AFD), il DEFR può modificare
 l’allegato 5.
 
-Capitolo 6: Rilevazione dei dati, tasse e provvedimenti di salvaguardia
+Capitolo 6:
+Rilevazione dei dati, tasse e provvedimenti di salvaguardia
 Art. 49
 
 Rilevazione dei dati necessari
@@ -988,9 +990,8 @@ clausole di salvaguardia previste da accordi internazionali nel settore agricolo
 2 Se l’applicazione è urgente ed è impossibile attendere la decisione del Consiglio
 
 federale, il DEFR decide dell’applicazione.
-3 Se si deve supporre che tutte le relative condizioni siano soddisfatte, è possibile
 
-ricorrere alle clausole di salvaguardia in via eccezionale anche se tutte le informa24
+24
 
 RS 631.011
 
@@ -1000,7 +1001,9 @@ RS 631.011
 
 Produzione agricola
 
-zioni relative all’accesso al mercato effettivamente accordato e i dati statistici necessari non sono ancora disponibili o valutati integralmente. Se mancano le basi statistiche riguardanti una voce di tariffa si possono utilizzare dati relativi a prodotti
+3 Se si deve supporre che tutte le relative condizioni siano soddisfatte, è possibile
+
+ricorrere alle clausole di salvaguardia in via eccezionale anche se tutte le informazioni relative all’accesso al mercato effettivamente accordato e i dati statistici necessari non sono ancora disponibili o valutati integralmente. Se mancano le basi statistiche riguardanti una voce di tariffa si possono utilizzare dati relativi a prodotti
 agricoli analoghi.
 4 Per i prodotti agricoli deperibili e di stagione possono essere applicati periodi di
 
@@ -8239,26 +8242,26 @@ lordi
 0.70
 3.70
 0.00
-0.40
-0.40
-0.50
-0.45 *
+0.60 *
+0.60 *
+0.60 *
+0.90 *
 42.00
 0.00
-6.00 *
+6.00
 7.00
 7.00
 0.20
 7.00
 3.00
-0.10
+0.20 *
 57.00
 7.00
-6.00
-10.00
-9.00
-11.00
-11.00
+8.00 *
+11.00 *
+11.00 *
+12.00 *
+13.00 *
 14.70
 
 4.70
@@ -8284,7 +8287,7 @@ lordi
 7.00
 0.00
 43.00
-0.60 *
+0.60
 0.00
 0.00
 7.00
@@ -8292,16 +8295,16 @@ lordi
 0.10
 7.00
 7.00
-4.00
-22.15 *
-8.00
-9.00
+6.00 *
+22.15
+9.00 *
+11.00 *
 11.70
-9.00
+11.00 *
 20.00
 
 0.00
-6.00 *
+6.00
 0.00
 0.00
 0.00
@@ -8319,25 +8322,25 @@ lordi
 7.00
 7.00
 7.00
-1.00 *
 2.00 *
+4.00 *
 7.00
-1.50 *
+1.50
 7.00
 7.00
 7.00
 3.00
 0.00
 7.00
-4.00
-6.00
-0.10
-8.00 *
+6.00 *
+7.00 *
+0.20 *
+8.00
 1.70
-11.00 *
-20.00
 11.00
-9.00
+20.00
+12.00 *
+11.00 *
 
 0508.0091
 0708.9010
@@ -8464,7 +8467,7 @@ lordi
 [1]
 
 3.70
-6.00 *
+6.00
 0.00
 0.00
 0.00
@@ -8479,11 +8482,11 @@ lordi
 0.00
 0.00
 3.70
-4.00
-4.00
-5.00
-0.05 *
-0.30 *
+6.00 *
+6.00 *
+6.00 *
+0.10 *
+0.60 *
 0.00
 7.00
 0.00
@@ -8491,19 +8494,19 @@ lordi
 7.00
 0.10
 7.00
-4.00
-0.10
-0.60
-9.00
-9.00
-9.00
-23.00 *
-0.00
-11.00
+6.00 *
+0.20 *
+0.70 *
+11.00 *
 10.00 *
+11.00 *
+23.00
+0.00
+13.00 *
+12.00 *
 
-Nuovo testo giusta il n. I dell’O dell’UFAG del 21 gen. 2014, in vigore dal 1° feb. 2014
-(RU 2014 285).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 18 feb. 2014, in vigore dal 1° mar. 2014
+(RU 2014 505).
 
 59
 
@@ -8584,11 +8587,18 @@ lordi
 (CHF)
 [1]
 
-20.65 *
+Aliquota di Voce di
+dazio per tariffa
+100 kg
+lordi
+(CHF)
+[1]
+
+21.30 *
 0.00
-20.65 *
+21.30 *
 2.70
-0.00 *
+0.00
 2.70
 0.00
 3.70
@@ -8638,9 +8648,9 @@ lordi
 0.00
 0.00
 
-15.00
-24.15 *
-10.00 *
+17.00 *
+24.15
+12.00 *
 0.00
 0.00
 3.70
@@ -8682,6 +8692,60 @@ lordi
 2.70
 9.70
 0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+20.00
+10.00 *
+16.00 *
+8.70
+9.70
+4.70
+1.70
+0.00
+0.10
+0.10
+0.10
+56.80
+0.10
+0.10
+42.90
+0.10
+0.10
+52.90
+0.10
+0.10
+52.90
+0.10
+0.10
+58.30
+0.10
+0.10
+21.50
+0.10
+0.10
+64.30
+0.10
+0.10
+28.65
+0.10
+0.10
+50.05
+0.10
+0.10
+64.65
+0.00
+13.70
+5.70
+0.00
+2.00
 0.00
 0.00
 0.00
@@ -8799,67 +8863,6 @@ lordi
 1508.9091
 1511.1010
 1512.1911
-
-Aliquota di Voce di
-dazio per tariffa
-100 kg
-lordi
-(CHF)
-[1]
-
-20.00
-8.00
-14.00
-8.70
-9.70
-4.70
-1.70
-0.00
-0.10
-0.10
-0.10
-56.80
-0.10
-0.10
-42.90
-0.10
-0.10
-52.90
-0.10
-0.10
-52.90
-0.10
-0.10
-58.30
-0.10
-0.10
-21.50
-0.10
-0.10
-64.30
-0.10
-0.10
-28.65
-0.10
-0.10
-50.05
-0.10
-0.10
-64.65
-0.00
-13.70
-5.70
-0.00
-2.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
 
 1104.2230
 1104.2923
@@ -9081,7 +9084,7 @@ lordi
 0.00
 0.00
 0.00
-160.65 *
+160.80 *
 11.70
 0.00
 
@@ -9131,7 +9134,7 @@ lordi
 0.00
 2.70
 0.00
-1.65 *
+2.55 *
 17.70
 
 1513.1911
@@ -9179,8 +9182,8 @@ lordi
 0.00
 0.00
 0.00
-1.65 *
-1.65 *
+2.55 *
+2.55 *
 0.00
 
 [1] Le aliquote di dazio possono divergere dalla tariffa generale. Le nuove aliquote di dazio
@@ -9269,8 +9272,9 @@ Sperma di toro (dosi/unità di applicazione)
 62
 
 Aggiornato dal n. I dell’O del 23 mag. 2012 (RU 2012 3437), dal n. II cpv. 3 dell’O del
-23 ott. 2013 (RU 2013 3931), dai n. I delle O dell’UFAG del 9 gen. 2014 (RU 2014 199)
-e del 27 gen. 2014, in vigore dal 15 feb. 2014 (RU 2014 389).
+23 ott. 2013 (RU 2013 3931), dai n. I delle O dell’UFAG del 9 gen. 2014 (RU 2014 199),
+del 27 gen. 2014 (RU 2014 389) e del 13 feb. 2014, in vigore dal 1° mar. 2014 (RU 2014
+503).
 con effetto dal 1° lug. 2012
 
 O sulle importazioni agricole
@@ -9615,11 +9619,14 @@ Aumento temporaneo del contingente doganale
 per il 2014: 1° febbraio
 Aumento temporaneo del contingente doganale
 per il 2014: 15 febbraio
+Aumento temporaneo del contingente doganale
+per il 2014: 1° marzo
 Prodotti a base di patate
 
 14.1
 14.1.1
 14.1.2
+14.1.3
 14.2
 
 Volume del contingente doganale
@@ -9630,6 +9637,7 @@ Volume del contingente doganale
 18 250
 15 000
 2 000
+12 000
 4 000
 
 [1] In grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni dalle
