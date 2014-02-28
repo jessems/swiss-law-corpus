@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "743.100"
 title: "Legge istituente l’Azienda elettrica ticinese"
 lang: "it"
-version: "2012-08-10"
-source: "https://www.lexfind.ch/tolv/113839/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/113841/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20982"
 format: "pdf"
 ---
@@ -43,23 +43,8 @@ gestione dei relativi impianti.
 4L’azienda non può acquisire quote di partecipazione a centrali elettriche a carbone - in Svizzera o
 4
 all’estero - né direttamente né indirettamente tramite la partecipazione a società o enti.
-5a) Per ogni kWh della produzione media annua prevista di energia elettrica proveniente da quote
-di partecipazione già acquisite da AET in centrali elettriche a carbone, l’azienda verserà un
-importo definito ogni quattro anni dal Gran Consiglio, non inferiore a 0.6 cts/kWh e non
-superiore alla quota massima stabilita dalle relative disposizioni federali, ad un fondo
-cantonale destinato a favorire la realizzazione di nuovi impianti di energia rinnovabile ai sensi
-della Legge federale sull’energia (LEne) siti in Ticino.
-b) Segnatamente il fondo finanzierà:
-1. la costruzione di impianti da parte dell’AET (da sola o in collaborazione con enti pubblici
-ticinesi);
-2. l’acquisto da parte di AET di energia rinnovabile proveniente da nuovi impianti di enti
-pubblici ticinesi in Ticino oppure da nuovi impianti privati con una potenza installata non
-superiore a 50 kW siti in Ticino;
-3. progetti di ricerca innovativi nel campo energetico svolti da enti con sede in Ticino;
-4. interventi per promuovere l’efficienza e il risparmio energetico in Ticino.
-c) Le modalità di utilizzo del fondo saranno definite dal Consiglio di Stato mediante apposito
 5
-regolamento di applicazione.
+5…
 6
 
 Mezzi
@@ -67,6 +52,18 @@ Mezzi
 Art. 2a
 Per adempiere ai suoi compiti l’AET dispone:
 a) dei mezzi che il Cantone le mette a disposizione (Titolo III della Legge cantonale sull’energia);
+b) delle forze idriche che lo Stato decide di utilizzare in proprio, secondo la legislazione cantonale
+e federale, di altri impianti propri, nonché delle quote di energia provenienti da esistenti o
+future partecipazioni.
+Amministrazione dell’azienda
+8
+Art. 2b
+Avuto riguardo al fabbisogno energetico cantonale, l’AET è amministrata secondo criteri
+commerciali.
+9
+
+Art. 3-3a…
+Prezzi
 
 1
 
@@ -77,32 +74,21 @@ Art. modificato dalla L 8.2.1994; in vigore dal 1.4.1994 - BU 1994, 105.
 4
 Cpv. introdotto dalla L 5.6.2011; in vigore dal 1.8.2011 - BU 2011, 431.
 5
-Cpv. introdotto dalla L 5.6.2011; in vigore dal 1.8.2011 - BU 2011, 431.
+Cpv. abrogato dalla L 19.12.2013; in vigore dal 1.3.2014 - BU 2014, 124; precedente modifica: BU
+2011, 431.
 6
 Nota marginale modificata dalla L 8.2.1994; in vigore dal 1.4.1994 - BU 1994, 105.
 7
 Art. modificato dalla L 8.2.1994; in vigore dal 1.4.1994 - BU 1994, 105; introdotto dalla L 15.12.1981 BU 1982, 13.
+8
+Art. introdotto dalla L 8.2.1994; in vigore dal 1.4.1994 - BU 1994, 105.
+9
+Art. abrogati dalla L 30.11.2009; in vigore dal 1.1.2010 - BU 2010, 17; precedenti modifiche: BU 1994,
+105; BU 2009, 54.
 2
 
-1
-
-b)
-
-delle forze idriche che lo Stato decide di utilizzare in proprio, secondo la legislazione cantonale
-e federale, di altri impianti propri, nonché delle quote di energia provenienti da esistenti o
-future partecipazioni.
-
-Amministrazione dell’azienda
-8
-Art. 2b
-Avuto riguardo al fabbisogno energetico cantonale, l’AET è amministrata secondo criteri
-commerciali.
-9
-
-Art. 3-3a…
-
-Prezzi
 10
+
 1L’AET, con riserva di particolari circostanze di fatto che fossero d’ostacolo, fornisce
 Art. 3b
 l’energia a prezzi competitivi alle aziende comunali o consortili o a organizzazioni di Comuni
@@ -110,6 +96,7 @@ analoghe ai Consorzi che ne fanno richiesta.
 2Allo scopo di far fronte a tale impegno, l’AET favorisce la costituzione di consorzi regionali di
 distribuzione e programma i suoi interventi in vista delle scadenze delle concessioni di
 distribuzione.
+
 Esonero dalle imposte; compenso e riparto
 1L’azienda cantonale è esonerata da imposte e tasse che non siano quelle di
 Art. 4
@@ -148,32 +135,7 @@ ogni anno al Gran Consiglio, il quale si pronuncia nel contempo anche sulla dest
 sullo scarico agli organi dell’Azienda.
 3Ogni due anni l’AET sottopone al Gran Consiglio per discussione un rapporto sull’attività prevista
 che formula anche una valutazione dei conseguenti impegni finanziari.
-
-8
-
-Art. introdotto dalla L 8.2.1994; in vigore dal 1.4.1994 - BU 1994, 105.
-Art. abrogati dalla L 30.11.2009; in vigore dal 1.1.2010 - BU 2010, 17; precedenti modifiche: BU 1994,
-105; BU 2009, 54.
-10
-Art. sospeso dal DL 27.1.2009; in vigore dal 1.1.2009 fino al 31.12.2009 - BU 2009, 54; precedente
-modifica: BU 1994, 105.
-11
-Cpv. modificato dalla L 19.10.1987; in vigore dal 1.1.1986 - BU 1987, 324; precedente modifica: BU
-1969, 69.
-12
-Cpv. modificato dalla L 19.10.1987; in vigore dal 1.1.1986 - BU 1987, 324.
-13
-Cpv. modificato dalla L 19.10.1987; in vigore dal 1.1.1986 - BU 1987, 324.
-14
-Art. modificato dalla L 8.2.1994; in vigore dal 1.4.1994 - BU 1994, 105.
-15
-Cpv. modificato dalla L 5.6.2012; in vigore dal 10.8.2012 - BU 2012, 369.
-9
-
-2
-
 4Gli impegni dell’azienda eccedenti l’ordinaria amministrazione ed il normale commercio di energia,
-
 e segnatamente quelli relativi ai nuovi impianti, partecipazioni, rinnovamenti importanti, o anche
 quelli commerciali, in quanto domandino l’accensione di mutui eccedenti il normale fabbisogno
 d’esercizio o la concessione di importanti garanzie a lunga scadenza, sono soggetti
@@ -187,8 +149,28 @@ verificato da una Commissione di controllo composta da un membro per gruppo parl
 nominati dal Gran Consiglio tra i membri della Commissione speciale dell’energia per la durata
 della legislatura.
 2I membri sono rieleggibili.
+10
+
+Art. sospeso dal DL 27.1.2009; in vigore dal 1.1.2009 fino al 31.12.2009 - BU 2009, 54; precedente
+modifica: BU 1994, 105.
+11
+Cpv. modificato dalla L 19.10.1987; in vigore dal 1.1.1986 - BU 1987, 324; precedente modifica: BU
+1969, 69.
+12
+Cpv. modificato dalla L 19.10.1987; in vigore dal 1.1.1986 - BU 1987, 324.
+13
+Cpv. modificato dalla L 19.10.1987; in vigore dal 1.1.1986 - BU 1987, 324.
+14
+Art. modificato dalla L 8.2.1994; in vigore dal 1.4.1994 - BU 1994, 105.
+15
+Cpv. modificato dalla L 5.6.2012; in vigore dal 10.8.2012 - BU 2012, 369.
+16
+Art. modificato dalla L 22.4.2009; in vigore dal 16.6.2009 - BU 2009, 250; precedente modifica: BU
+2007, 621.
+
 3La nomina decade se il deputato non fa più parte della Commissione speciale dell’energia.
 4La carica di membro della Commissione è incompatibile con quella di membro del Consiglio di
+
 amministrazione dell’AET, di altre aziende pubbliche e private operanti nel campo della produzione,
 distribuzione e commercio di energia.
 5I membri e il segretario della Commissione sono tenuti a serbare il segreto sulle discussioni e
@@ -233,22 +215,6 @@ maggioranza dei presenti.
 In caso di parità di voto decide il voto del presidente.
 Le deliberazioni del consiglio sono consegnate in un verbale firmato dal presidente e dal
 segretario.
-16
-
-Art. modificato dalla L 22.4.2009; in vigore dal 16.6.2009 - BU 2009, 250; precedente modifica: BU
-2007, 621.
-17
-Numero abrogato dalla L 25.6.2009; in vigore dal 1.9.2009 - BU 2009, 367.
-18
-Art. modificato dalla L 25.6.2009; in vigore dal 1.9.2009 - BU 2009, 367; precedente modifica: BU
-1988, 347.
-19
-Art. introdotto dalla L 25.6.2009; in vigore dal 1.9.2009 - BU 2009, 367.
-20
-Art. modificato dalla L 25.6.2009; in vigore dal 1.9.2009 - BU 2009, 367.
-
-3
-
 Compiti e attributi
 Art. 9
 Il consiglio sovrintende alla direzione dell’azienda ed esercita la vigilanza generale sugli
@@ -264,7 +230,19 @@ f) propone i progetti di convenzione circa la costruzione di impianti e le parte
 g) approva i contratti di acquisto e di vendita dell’energia, in quanto non delegati ad altri organi;
 h) delibera sul rapporto di gestione, i conti annuali e il bilancio, all’intenzione del Consiglio di
 Stato e del Gran Consiglio;
+17
+
+Numero abrogato dalla L 25.6.2009; in vigore dal 1.9.2009 - BU 2009, 367.
+Art. modificato dalla L 25.6.2009; in vigore dal 1.9.2009 - BU 2009, 367; precedente modifica: BU
+1988, 347.
+19
+Art. introdotto dalla L 25.6.2009; in vigore dal 1.9.2009 - BU 2009, 367.
+20
+Art. modificato dalla L 25.6.2009; in vigore dal 1.9.2009 - BU 2009, 367.
+18
+
 i)
+
 sottopone al Consiglio di Stato per l’approvazione le convenzioni sulla delimitazione delle
 zone.
 21
@@ -314,6 +292,18 @@ Art. 18
 FER.
 2Il consiglio di amministrazione costituisce le riserve necessarie per un adeguato
 autofinanziamento degli investimenti e per coprire le perdite di esercizi sfavorevoli.
+3Il consiglio di amministrazione riferisce annualmente sui criteri adottati per la costituzione o lo
+scioglimento delle riserve.
+Destinazione dell’utile
+27
+Art. 19
+L’utile rimanente dell’azienda, risultante dopo l’applicazione dell’articolo 18, è devoluto
+allo Stato.
+Rimedi di diritto
+28
+Art. 19a Contro le decisioni di diritto amministrativo dell’azienda è dato ricorso al Tribunale
+cantonale amministrativo.
+Entrata in vigore
 21
 
 Nota marginale modificata dalla L 25.6.2009; in vigore dal 1.9.2009 - BU 2009, 367.
@@ -326,23 +316,13 @@ Art. modificato dalla L 25.6.2009; in vigore dal 1.9.2009 - BU 2009, 367.
 Nota marginale modificata dalla L 5.6.2012; in vigore dal 10.8.2012 - BU 2012, 369.
 26
 Art. modificato dalla L 5.6.2012; in vigore dal 10.8.2012 - BU 2012, 369.
+27
+Art. modificato dalla L 8.2.1994; in vigore dal 1.4.1994 - BU 1994, 105; precedente modifica: BU 1969,
+69.
+28
+Art. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 39.
 22
 
-4
-
-3Il consiglio di amministrazione riferisce annualmente sui criteri adottati per la costituzione o lo
-
-scioglimento delle riserve.
-Destinazione dell’utile
-27
-Art. 19
-L’utile rimanente dell’azienda, risultante dopo l’applicazione dell’articolo 18, è devoluto
-allo Stato.
-Rimedi di diritto
-28
-Art. 19a Contro le decisioni di diritto amministrativo dell’azienda è dato ricorso al Tribunale
-cantonale amministrativo.
-Entrata in vigore
 Art. 20
 Trascorsi i termini per l’esercizio del diritto di referendum la presente legge è pubblicata
 nel Bollettino ufficiale delle leggi e degli atti esecutivi.
@@ -365,17 +345,10 @@ c) 3 mandati per la durata di 3 anni fino al 31 agosto 2012.
 
 Pubblicata nel BU 1958, 145.
 
-27
-
-Art. modificato dalla L 8.2.1994; in vigore dal 1.4.1994 - BU 1994, 105; precedente modifica: BU 1969,
-69.
-28
-Art. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 39.
 29
+
 Entrata in vigore: 1° settembre 1958 - BU 1958, 145.
-30
 Norma transitoria introdotta il 25 giugno 2009; in vigore dal 1.9.2009 - BU 2009, 367.
 31
 Norma transitoria introdotta dalla L 5.6.2011; in vigore dal 1.8.2011 - BU 2011, 431.
-
-5
+30
