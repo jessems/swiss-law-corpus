@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "177.200"
 title: "Legge sugli onorari dei magistrati"
 lang: "it"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/121229/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/121234/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21920"
 format: "pdf"
 ---
@@ -101,8 +101,6 @@ Cpv. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 333; preced
 10
 Cpv. modificato dalla L 16.9.2002; in vigore dall’8.11.2002 - BU 2002, 374.
 
-1
-
 Compenso ai giudici di pace
 11
 Art. 4
@@ -160,9 +158,8 @@ Art. 8
 indicati all’art. 1 in quanto riguardano:
 a) l’orario d’ufficio, le assenze per malattie, infortunio, servizio militare e la corrisponsione dal
 relativo stipendio;
-b) le indennità per economia domestica e per figli, le indennità ai superstiti e le gratificazioni per
 18
-anzianità di servizio;
+b) le indennità per i figli e le indennità ai superstiti;
 c) l’assicurazione contro gli infortuni professionali e non professionali;
 d) le modalità di pagamento dell’onorario.
 2L’epoca della nomina, la durata della carica, le attribuzioni, nonché le norme disciplinari applicabili
@@ -175,6 +172,7 @@ Attribuzione di nuovi compiti
 Art. 10
 I magistrati non hanno diritto a indennità particolari a causa delle modificazioni delle
 funzioni o degli oneri introdotti in forma di legge.
+
 11
 
 Art. modificato dalla L 9.3.1987; in vigore dal 1.1 1987 - BU 1987, 105; precedente modifica: BU 1975,
@@ -195,16 +193,15 @@ Art. abrogato dalla L 15.3.1995; in vigore dal 1.9.1995 (docenti) e 1.1.1996 (im
 17
 Frase modificata dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
 18
-Lett. modificata dalla L 15.3.1995; in vigore dal 1.1.1996 - BU 1995, 237 e 297; precedente modificata:
-BU 1987, 376.
-
-2
+Lett. modificata dalla L 29.1.2014; in vigore dal 1.3.2014 - BU 2014, 177; precedenti modifiche: BU
+1987, 376; 1995, 237 e 297.
 
 Indennità di uscita per mancata rielezione
 19
 Art. 10a 1In caso di mancata rielezione, il magistrato ha diritto ad un’indennità di uscita.
-2L’indennità corrisponde a tante volte l’ultimo onorario mensile, compresa l’indennità per economia
-domestica, quanti sono gli anni interi di funzione prestata.
+2L’indennità corrisponde a tante volte l’ultimo onorario mensile quanti sono gli anni interi di
+20
+funzione prestata.
 3Se la durata in carica è di almeno 15 anni e il magistrato ha compiuto 45 anni, anziché alle
 prestazioni del precedente capoverso, questi ha diritto ad una rendita corrispondente al 2%
 dell’onorario assicurato presso l’Istituto di previdenza del Cantone Ticino per ogni anno di funzione
@@ -219,7 +216,7 @@ La presente legge abroga quella del 9 novembre 1954 sugli onorari dei magistrati
 dell’Ordine giudiziario e ogni altra disposizione incompatibile.
 Art. 11a
 
-20
+21
 
 …
 
@@ -236,7 +233,7 @@ Pubblicata nel BU 1973, 101.
 Art. modificato dalla L 6.11.2012; in vigore dal 1.1.2013 - BU 2012, 636; precedente modifica: BU
 1995, 237 e 297.
 20
+Cpv. modificato dalla L 29.1.2014; in vigore dal 1.3.2014 - BU 2014, 177.
+21
 Art. abrogato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 252; precedenti modifiche: BU 1991,
 216; BU 1995, 237.
-
-3
