@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "822.0.1"
 title: "Gesetz über das freiburger spital"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/25200/de"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/25203/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5596"
 format: "pdf"
 ---
@@ -25,22 +25,24 @@ beschliesst:
 Allgemeine Bestimmungen
 Art. 1
 
-Zweck
+Gegenstand und Zweck
 
-1 Dieses Gesetz fasst die bestehenden öffentlichen Spitaleinrichtungen mit
+1 Dieses Gesetz vereint die öffentlichen Akutpflegespitäler, mit Ausnahme
 
-Ausnahme des Kantonalen Psychiatrischen Spitals Marsens im freiburger
-spital (HFR) zusammen, um eine gute Pflege zu gewährleisten, deren
-Kosten unter Kontrolle bleiben.
-
+des Interkantonalen Spitals der Broye, unter dem freiburger spital (HFR),
+um eine gute Pflege zu gewährleisten, deren Kosten unter Kontrolle
+bleiben.
 2 Es regelt die Organisation, den Betrieb und die Finanzierung des HFR.
 
 Art. 2
+
 Geltungsbereich
-Das Gesetz gilt für das HFR und seine Standorte sowie für das
-Interkantonale Spital der Broye; die besonderen Bestimmungen der
-interkantonalen Vereinbarung zwischen den Kantonen Freiburg und Waadt
-bleiben vorbehalten.
+
+1 Dieses Gesetz gilt für das HFR und seine Standorte.
+2 Das Interkantonale Spital der Broye richtet sich nach der Vereinbarung
+
+über das Interkantonale Spital der Broye (HIB) Waadt‒Freiburg.
+
 Art. 3
 Vorbehalt
 Die Bestimmungen des Gesundheitsgesetzes über den Betrieb der
@@ -83,10 +85,7 @@ die vom SFO beschlossen werden.
 2 Weitere Gebiete, namentlich den Ambulanzdienst, kann es nur mit der
 Zustimmung des Staatsrats übernehmen.
 3 Der Staatsrat setzt in einem Auftrag die Leistungen des HFR fest.
-4 Er setzt auch die Leistungen des Interkantonalen Spitals der Broye für
-
-Freiburger Patientinnen und Patienten in einem Auftrag fest; der
-Verwaltungsrat des HFR wird vorher angehört.
+4…
 
 Art. 6
 Pflichten gegenüber den Patientinnen und Patienten
@@ -97,6 +96,9 @@ behandeln, sofern es über das nötige Personal, die nötigen Räume und
 Anlagen verfügt.
 2 Sind die erforderlichen Voraussetzungen nicht erfüllt, so muss es sie an
 andere stationäre oder nicht stationäre Einrichtungen weiterleiten.
+3 Das HFR erteilt die Spitalpflege, indem es die Patientinnen und Patienten
+in ihrer Ganzheit berücksichtigt, ihre Freiheit, Würde, Integrität und den
+Schutz der Personendaten wahrt.
 1
 
 2
@@ -105,20 +107,15 @@ Freiburger spital – G
 
 822.0.1
 
-3 Das HFR erteilt die Spitalpflege, indem es die Patientinnen und Patienten
-
-in ihrer Ganzheit berücksichtigt, ihre Freiheit, Würde, Integrität und den
-Schutz der Personendaten wahrt.
 4 Es stellt sicher, dass die Patientin oder der Patient durch die geeigneten
+
 Gesundheitseinrichtungen versorgt wird.
 5 Es sorgt dafür, dass die Patientin oder der Patient verstanden wird und alle
 Informationen, die zu ihrer oder seiner Versorgung nötig sind, erhalten
 kann.
 Art. 7
-
 Beziehungen zu anderen Institutionen
-
-Das HFR arbeitet mit den Universitätsspitälern, den öffentlichen und
+1 Das HFR arbeitet mit den Universitätsspitälern, den öffentlichen und
 privaten Institutionen des Gesundheitswesens, den niedergelassenen
 Ärztinnen und Ärzten und weiteren medizinischen Diensten sowie mit den
 Ausbildungseinrichtungen zusammen.
@@ -128,18 +125,12 @@ Staatsrat Formen der Zusammenarbeit vorschlagen.
 3 Unter Vorbehalt der Genehmigung durch den Staatsrat kann es mit
 Institutionen des Gesundheitswesens Vereinbarungen abschliessen, um eine
 enge Zusammenarbeit mit ihnen zu fördern.
-1
-
 Art. 8
-
 Beziehungen zu den Patientinnen und Patienten
-
-Die Rechte und Pflichten der Patientinnen und Patienten sowie ihre
+1 Die Rechte und Pflichten der Patientinnen und Patienten sowie ihre
 Beziehungen zum HFR werden im Gesundheitsgesetz geregelt.
 2 Das HFR kann diese Bestimmungen durch Einzelvorschriften
 organisatorischer Art ergänzen.
-1
-
 2. KAPITEL
 Organe des HFR
 Art. 9
@@ -155,41 +146,35 @@ Der Verwaltungsrat und die Direktion sind verpflichtet, sich an die
 Spitalplanung des Staatsrats zu halten.
 2
 
-3
-
-Freiburger spital – G
-
 Art. 10
-
-822.0.1
 
 Verwaltungsrat
 a) Zusammensetzung
 
-1 Der Verwaltungsrat besteht aus sieben bis neun Mitgliedern.
+1 Der Verwaltungsrat besteht aus neun Mitgliedern.
+
+3
+
+Freiburger spital – G
+
+822.0.1
+
 2 Diese werden nach ihren Kompetenzen und Erfahrungen im Gesundheits-
 
 oder Managementbereich gewählt.
-3 Zu den Mitgliedern zählt die Vorsteherin oder der Vorsteher der für das
-Gesundheitswesen zuständigen Direktion des Staatsrats. Die Vorsteherin
-oder der Vorsteher des für die Gesundheit zuständigen Amtes 1) nimmt mit
-beratender Stimme an den Verwaltungsratssitzungen teil.
-1) Heute : Amt für Gesundheit.
-
+3 Zu den Mitgliedern zählen die Vorsteherin oder der Vorsteher der für das
+Gesundheitswesen zuständigen Direktion des Staatsrats und drei Mitglieder
+des Grossen Rates.
 Art. 11
-
 b) Ernennung, Dauer des Mandats und Entschädigung
-
-1 Der Staatsrat ernennt die Mitglieder des Verwaltungsrats.
-
-Die Präsidentin oder der Präsident des Verwaltungsrats wird vom
+1 Der Grosse Rat ernennt aus seiner Mitte drei Mitglieder des
+Verwaltungsrats; die übrigen Mitglieder werden vom Staatsrat ernannt.
+2 Die Präsidentin oder der Präsident des Verwaltungsrats wird vom
 Staatsrat auf Antrag des Verwaltungsrats ernannt.
 3 Die Dauer des Mandats und die Wiederwählbarkeit richten sich nach dem
 Gesetz betreffend die Dauer der öffentlichen Nebenämter; die
 Entschädigung der Verwaltungsratsmitglieder wird vom Staatsrat
 festgesetzt.
-2
-
 Art. 12
 c) Befugnisse
 1 Der Verwaltungsrat ist das oberste Organ des HFR. Er verantwortet seine
@@ -203,12 +188,16 @@ b) Er ist verantwortlich für die Entwicklung des HFR und sorgt für dessen
 guten Betrieb und, namentlich durch Weiterbildung, für die Qualität der
 Leistungen; er erlässt die nötigen Weisungen.
 c) Er legt die Organisation des HFR in einem Reglement fest.
-d) Er genehmigt das Budget, die Jahresrechnung sowie den
-Geschäftsbericht und unterbreitet sie alljährlich dem Staatsrat, der sie
-zur Kenntnis nimmt und dem Grossen Rat zur Information weiterleitet;
+d) Er genehmigt das Budget, die Jahresrechnung und den Geschäftsbericht
+und unterbreitet sie alljährlich dem Staatsrat und dem Grossen Rat, der
+sie zur Kenntnis nimmt.
 e) Er arbeitet bei der Erstellung des Leistungsauftrages mit;
 f) Er teilt die Mittel zu;
 g) Er schlägt dem Staatsrat das Rechnungsprüfungsorgan vor.
+h) Er trifft aufgrund des Reglements nach Artikel 37 Abs. 3 die wichtigen
+Entscheide auf dem Gebiet der Personalbewirtschaftung; ausgenommen
+sind die Einreihung der Stellen und die Gehaltsbedingungen, die in die
+Zuständigkeit des Staatsrats fallen.
 
 4
 
@@ -216,10 +205,6 @@ Freiburger spital – G
 
 822.0.1
 
-h) Er trifft aufgrund des Reglements nach Artikel 37 Abs. 3 die wichtigen
-Entscheide auf dem Gebiet der Personalbewirtschaftung; ausgenommen
-sind die Einreihung der Stellen und die Gehaltsbedingungen, die in die
-Zuständigkeit des Staatsrats fallen.
 i) Er stellt die Generaldirektorin oder den Generaldirektor an; vorbehalten
 bleibt die Genehmigung des Staatsrats.
 j) Er stellt in enger Zusammenarbeit mit der Generaldirektorin oder dem
@@ -257,6 +242,10 @@ nehmen mit beratender Stimme an den Sitzungen des Verwaltungsrats teil.
 a) die Generaldirektorin oder den Generaldirektor;
 b) zwei Personen als Vertretung der Ärzteschaft;
 c) zwei Personen als Vertretung des Personals.
+3 Der Verwaltungsrat bestimmt in Absprache mit den Ärztekollegien und
+den vom Personal gebildeten Organisationen die Art und Weise, nach der
+die Personen für die Vertretung der Ärzteschaft und des Personals gewählt
+werden, und die Dauer ihres Mandats.
 
 5
 
@@ -264,15 +253,12 @@ Freiburger spital – G
 
 822.0.1
 
-3 Der Verwaltungsrat bestimmt in Absprache mit den Ärztekollegien und
-
-den vom Personal gebildeten Organisationen die Art und Weise, nach der
-die Personen für die Vertretung der Ärzteschaft und des Personals gewählt
-werden, und die Dauer ihres Mandats.
-4 Je nach den Beratungsthemen kann der Verwaltungsrat weitere
+Je nach den Beratungsthemen kann der Verwaltungsrat weitere
 Vertreterinnen und Vertreter des HFR zu seinen Sitzungen einladen.
 5 Ausnahmsweise kann der Verwaltungsrat in Abwesenheit der Delegation
 nach Absatz 2 tagen.
+4
+
 Art. 15
 
 f) Internes Reglement
@@ -314,7 +300,8 @@ medizinische Direktorin oder der medizinische Direktor hauptsächlich
 damit beauftragt, die Koordination der medizinischen Tätigkeiten des HFR
 sicherzustellen, damit eine optimale Versorgung der Patientinnen und
 Patienten gewährleistet ist.
-
+2 Ihre oder seine Aufgabe besteht auch darin, die Qualität und Sicherheit
+der vom HFR angebotenen medizinischen Leistungen zu gewährleisten.
 1
 
 6
@@ -323,16 +310,9 @@ Freiburger spital – G
 
 822.0.1
 
-2 Ihre oder seine Aufgabe besteht auch darin, die Qualität und Sicherheit
-
-der vom HFR angebotenen medizinischen Leistungen zu gewährleisten.
-
 Art. 20
-
 Ärztekollegium
-
 1 Es werden ein oder mehrere Ärztekollegien geschaffen; die Pflichtenhefte
-
 werden vom Verwaltungsrat erlassen.
 2 Der Hauptauftrag des Ärztekollegiums besteht darin, für einen guten
 Betrieb, einen guten Zusammenhalt und die Entwicklung der verschiedenen
@@ -631,12 +611,8 @@ Art. 49
 die Führung des Kantonsspitals Bertigny.
 2 Gleichzeitig übernimmt das HFR die Führung der Spitäler, die den
 Gemeindeverbänden gehören.
-3 Das HFR tritt an die Stelle des Gemeindeverbands des Broyebezirks für
-die Führung des Interkantonalen Spitals der Broye. Der Staatsrat ernennt
-die Freiburger Mitglieder des Verwaltungsrats des Interkantonalen Spitals
-des Broyebezirks; ein Mitglied des Verwaltungsrats und ein Mitglied des
-Vorstands vertreten das HFR und zwei weitere Personen die Freiburger
-Broyeregion.
+3…
+
 Art. 50
 
 Übernahme des Vermögens der bestehenden Spitäler
@@ -646,9 +622,7 @@ dienende Vermögen des Kantonsspitals Bertigny.
 2 Das HFR übernimmt die Rechte und Pflichten aus den Verträgen
 zwischen dem Kantonsspital und Dritten.
 Art. 51
-
 b) Inbesitznahme des Spitalvermögens der Gemeindeverbände
-
 Bei der Übernahme der Tätigkeiten stellen die für die Führung eines
 Spitals geschaffenen Gemeindeverbände ihre Immobilien- und
 Fahrnisgüter, die dem Betrieb ihrer Spitäler dienen, dem HFR zur
@@ -658,11 +632,13 @@ zwischen den übernommenen Spitälern und Dritten.
 1
 
 Art. 52
-
 c) Übernahme des Spitalvermögens der Gemeindeverbände
-
 Nach dem Inkrafttreten dieses Gesetzes, spätestens jedoch vier Jahre
 danach, übernimmt das HFR die Vermögenswerte, die dem Betrieb der
+übernommenen Spitäler dienen; ausgenommen sind die Grundstücke, die
+Eigentum der Gemeindeverbände bleiben.
+2 Für Grundstücke, die für den heutigen Betrieb und die voraussichtliche
+Entwicklung der Spitäler nötig sind, wird zugunsten des HFR ein Baurecht
 1
 
 12
@@ -671,10 +647,6 @@ Freiburger spital – G
 
 822.0.1
 
-übernommenen Spitäler dienen; ausgenommen sind die Grundstücke, die
-Eigentum der Gemeindeverbände bleiben.
-2 Für Grundstücke, die für den heutigen Betrieb und die voraussichtliche
-Entwicklung der Spitäler nötig sind, wird zugunsten des HFR ein Baurecht
 nach Artikel 779 ff. des Zivilgesetzbuchs errichtet. Das Baurecht wird
 unentgeltlich für hundert Jahre erteilt.
 3 Werden die Grundstücke vor Ablauf des Baurechts nicht mehr für
@@ -690,13 +662,8 @@ Art. 53
 
 d) Übernahme des Freiburger Anteils am Interkantonalen Spital
 der Broye
-1 Nach den Modalitäten gemäss Artikel 52 Abs. 1 übernimmt das HFR die
-Eigentumsrechte am Freiburger Anteil des Interkantonalen Spitals der
-Broye; ausgenommen sind die Grundstücke, die Eigentum des für die
-Führung des Spitals geschaffenen Gemeindeverbands des Broyebezirks
-bleiben.
-2 Für die Übernahme von Grundstücken, die zum Betrieb der Spitäler nötig
-sind, gelten die Absätze 2 und 3 von Artikel 52.
+
+…
 Art. 54
 
 e) Vereinbarungen über die Vermögensübernahme und die
@@ -723,12 +690,6 @@ eine Entschädigung von insgesamt 12 Millionen Franken, die zwischen den
 Bezirken aufgeteilt werden.
 2 Die Aufteilung wird im Verhältnis zu den Investitionskosten pro
 Einwohner seit dem 1. Januar 1996 oder zu den Beträgen gemacht, die von
-13
-
-Freiburger spital – G
-
-822.0.1
-
 jedem Bezirk noch investiert werden müssen, damit sein Spital die
 Aufgabe, die ihm von der Spitalplanung zugewiesen wird, erfüllen kann.
 3 Die Gemeindeverbände werden beauftragt, den ihnen zustehenden Betrag
@@ -738,6 +699,13 @@ zu ihrem Anteil an den Investitionen aufgeteilt.
 4 Das HFR übernimmt weder die Schulden der Mitgliedgemeinden der
 Gemeindeverbände noch diejenigen der Gemeindeverbände, die
 Bezirksspitäler führen.
+
+13
+
+Freiburger spital – G
+
+822.0.1
+
 Art. 56
 g) Übertragung des Grundstückeigentums an das HFR
 1 Die Gemeindeverbände können jederzeit auf ihr Eigentumsrecht an den
@@ -746,9 +714,7 @@ HFR verzichten.
 2 In diesem Fall gilt nach wie vor der Artikel 55, und die übertragenen
 Immobilien müssen pfandfrei sein.
 Art. 57
-
 h) Stellungnahme und Anfechtung
-
 Der Staatsrat setzt eine beratende paritätische Kommission aus
 Vertreterinnen und Vertretern des Staates und der Gemeindeverbände ein,
 die zu den Vereinbarungen nach Artikel 54 und den Entscheiden nach
@@ -760,11 +726,15 @@ Baurechtserteilung in letzter Instanz.
 1
 
 Art. 58
+
 i) Steuerbefreiung
+
 Die Vermögensübertragungen sind frei von Steuern, Taxen oder Gebühren
 des Kantons und der Gemeinden.
 Art. 59
+
 j) Eintrag ins Grundbuch
+
 Der Eintrag der Vermögensübertragungen ins Grundbuch erfolgt auf
 einfache Vorlage der Übertragungsentscheide des Staatsrats.
 Art. 60
@@ -777,15 +747,7 @@ Art. 61
 Fonds und Stiftungen
 
 1 Das HFR bewirtschaftet die an die Spitaltätigkeiten gebundenen Fonds.
-
-14
-
-Freiburger spital – G
-
-822.0.1
-
 2 Wenn nötig werden die an die Spitaltätigkeit gebundenen Stiftungen und
-
 Fonds neu zugeteilt; das Amt, das für die Aufsicht über die Stiftungen und
 die Einrichtungen der beruflichen Vorsorge zuständig ist 1), wirkt dabei mit.
 1) Heute: Amt für die Aufsicht über die Stiftungen und die berufliche Vorsorge.
@@ -796,8 +758,17 @@ Erste Kassenmittel
 flüssigen Mittel nicht aus, so versieht sich das HFR mit den für die
 Aufnahme seiner Tätigkeiten nötigen flüssigen Mitteln. Wenn nötig stellt
 ihm der Staat einen Umlauffonds zur Verfügung.
-2 Die Finanzierungskosten für diese flüssigen Mittel werden vom Staat
+14
+
+Freiburger spital – G
+
+822.0.1
+
+Die Finanzierungskosten für diese flüssigen Mittel werden vom Staat
 übernommen, soweit der Staatsrat ihre Notwendigkeit anerkennt.
+
+2
+
 9. KAPITEL
 Schlussbestimmungen
 Art. 63
@@ -826,12 +797,6 @@ und des Steuerfusses für den Gewinn und das Kapital juristischer Personen
 niederschlägt.
 2 Der Staatsrat setzt daher in einer Ausführungsverordnung zu diesem
 Gesetz die Steuerfüsse jeder Gemeinde für das Einkommen und Vermögen
-15
-
-Freiburger spital – G
-
-822.0.1
-
 natürlicher Personen und den Gewinn und das Kapital juristischer Personen
 entsprechend der Lastenverminderung nach Absatz 1 fest; dabei werden
 berücksichtigt:
@@ -846,8 +811,18 @@ b) der für das Rechnungsjahr 2006 veranschlagte Gemeindesteuerertrag
 auf dem Einkommen und Vermögen natürlicher Personen und auf dem
 Gewinn und Kapital juristischer Personen; seit der letzten
 veröffentlichten Steuerstatistik 2003 eingetretene Verzerrungen, die
-sich aus einer erheblichen Zunahme oder Abnahme der
+
+15
+
+Freiburger spital – G
+
+822.0.1
+
+sich aus einer erheblichen Zunahme oder Abnahme
 Steuerressourcen einer Gemeinde ergeben, werden berichtigt.
+
+der
+
 Art. 65
 
 Änderung bisherigen Rechts
@@ -855,9 +830,10 @@ a) Subventionen
 Das Subventionsgesetz vom 17. Dezember 1999 (SGF 616.1) wird wie
 folgt geändert:
 …
-
 Art. 66
+
 b) Gesundheit
+
 Das Gesundheitsgesetz vom 16. November 1999 (SGF 821.0.1) wird wie
 folgt geändert:
 …
@@ -869,15 +845,11 @@ Aufgehoben werden:
 a) das Spitalgesetz vom 23. Februar 1984 (SGF 822.0.1);
 b) das Gesetz vom 2. März 1999 über das Kantonsspital (SGF 822.1.1).
 Art. 68
-
 Inkrafttreten
-
-Der Staatsrat setzt das Inkrafttreten dieses Gesetzes, das in Stufen
+1 Der Staatsrat setzt das Inkrafttreten dieses Gesetzes, das in Stufen
 erfolgen kann, fest. 1)
 2 Die Anpassung der Steuerfüsse für natürliche und juristische Personen
 durch die Gemeinden treten mit diesem Gesetz in Kraft.
-1
-
 1) Datum des Inkrafttretens: 1. Januar 2007 (StRB 22.8.2006).
 
 Art. 69
@@ -887,9 +859,3 @@ Referendum
 Dieses Gesetz untersteht dem fakultativen Finanzreferendum.
 
 16
-
-Freiburger spital – G
-
-822.0.1
-
-17
