@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "831.100"
 title: "Legge cantonale di applicazione della legge federale sulla protezione dell’ambiente"
 lang: "it"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/122873/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/122876/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22129"
 format: "pdf"
 ---
@@ -69,8 +69,6 @@ Art. 5
 loro consenso, compiti di esecuzione, controllo e sorveglianza.
 2Esso può condizionare queste deleghe a requisiti minimi di formazione.
 
-1
-
 3Le deleghe ai privati sono affidate a persone fisiche o giuridiche che garantiscono indipendenza e
 
 qualità sulla base di contratti di prestazione limitati nel tempo e sottoposti di regola a pubblico
@@ -133,8 +131,6 @@ b) Formazione e aggiornamento professionale
 
 Art. modificato dalla L 7.11.2006; in vigore dal 1.1.2007 - BU 2006, 574.
 
-2
-
 1Il Consiglio di Stato promuove la formazione e l’aggiornamento professionale nel
 Art. 9
 campo della protezione dell’ambiente, in particolare dei funzionari e degli impiegati degli enti
@@ -195,14 +191,11 @@ Consiglio con decreto legislativo sottoposto a referendum facoltativo.
 concessione dei singoli contributi o sussidi e per stabilire eventuali ordini di priorità.
 Capitolo V
 Smaltimento dei rifiuti
-
+Autorità competenti:
 2
 
 Art. introdotto dalla L 28.6.2012; in vigore dal 1.1.2013 - BU 2012, 417.
 
-3
-
-Autorità competenti:
 I. Gran Consiglio
 1Il Gran Consiglio esercita i compiti riservatigli dalla Costituzione, segnatamente
 Art. 14
@@ -263,15 +256,14 @@ a) organizzare sull’intero loro territorio la raccolta dei rifiuti urbani;
 b) organizzare la raccolta separata dei rifiuti urbani riciclabili e degli altri tipi di rifiuti per i quali il
 Consiglio di Stato prescrive questo tipo di raccolta ai fini di un più idoneo smaltimento e
 disporre del loro smaltimento;
+c) svolgere gli ulteriori compiti affidati loro dal Consiglio di Stato.
 3
 
 Integrazione del DL sul controllo delle tariffe di smaltimento nelle discariche d’inerti del 19 aprile 2004
 (BU 2004, 258).
 
-4
-
-c) svolgere gli ulteriori compiti affidati loro dal Consiglio di Stato.
 2I Comuni possono organizzare il servizio di raccolta in collaborazione con altri Comuni o affidarne
+
 l’esecuzione a terzi, anche privati.
 3Essi disciplinano i compiti di loro competenza mediante apposito regolamento.
 2. Finanziamento
@@ -315,10 +307,11 @@ d) Spese di esercizio
 Art. 22
 Per le spese di esercizio degli impianti, pubblici o privati, non è concesso alcun
 sussidio.
-e) Competenza
-1Il Gran Consiglio decide la concessione dei sussidi superiori a fr. 500'000.--. Negli altri
+4
+
+e) Diritto applicabile
+1…5
 Art. 23
-casi la competenza decisionale spetta al Consiglio di Stato.
 2Ai sussidi concessi con la partecipazione della Confederazione è applicabile la legge federale
 sugli aiuti finanziari e le indennità del 5 ottobre 1990; a quelli concessi senza, la legge sui sussidi
 cantonali del 22 giugno 1994.
@@ -329,8 +322,11 @@ Tasse
 Art. 24
 controlli e di altre prestazioni specifiche connesse con l’applicazione della legislazione federale e
 delle relative disposizioni cantonali le autorità competenti percepiscono delle tasse.
-
+4
 5
+
+Nota marginale modificata dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 15.
+Cpv. abrogato dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 15.
 
 2Le spese per l’esecuzione di perizie, misurazioni, pubblicazioni e altre prestazioni di questo
 
@@ -345,7 +341,8 @@ nell’ambito della quale la decisione viene emanata.
 a sua volta la procedura applicabile, contro le decisioni di autorità amministrative cantonali è dato
 ricorso al Consiglio di Stato.
 Le decisioni del Consiglio di Stato sono impugnabili al Tribunale cantonale amministrativo.
-È applicabile la legge di procedura per le cause amministrative del 19 aprile 1966.
+6
+È applicabile la legge sulla procedura amministrativa del 24 settembre 2013.
 3Nella misura in cui le decisioni concernenti un medesimo oggetto vengono deferite a più autorità
 ricorsuali, queste provvedono a coordinare anche formalmente le loro decisioni.
 Esecuzione coattiva e sostitutiva
@@ -372,7 +369,7 @@ Procedura penale
 Art. 27
 giudiziaria.
 2Le contravvenzioni punite dalla legge federale (art. 61 LPAmb) sono perseguite dal Dipartimento,
-4
+7
 giusta la legge del 20 aprile 2010 di procedura per le contravvenzioni.
 Capitolo VII
 Disposizioni transitorie e finali
@@ -383,21 +380,18 @@ particolare all’art. 18 entro il termine fissato dal Consiglio di Stato.
 Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum e ottenuta l’approvazione
 Art. 29
-5
+8
 della Confederazione, la presente legge, unitamente al suo allegato, è pubblicata nel Bollettino
 ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa la data d’entrata in vigore. 6
+2Il Consiglio di Stato ne fissa la data d’entrata in vigore. 9
 
 Pubblicata nel BU 2005, 333.
+6
 
-4
-
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 482.
 Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 261.
+8
 Approvazione federale: 8 giugno 2004 - BU 2005, 341.
-6
+9
 Entrata in vigore: 1.1.2006 - BU 2005, 341.
-5
-
-6
-
 7
