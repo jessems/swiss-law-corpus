@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/431"
 title: "Ordinanza del DFGP del 28 maggio 2011 sugli strumenti di misurazione dell'alcol nell'aria espirata (OMAA)"
 short: "OMAA"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/431/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-431-20130101-it-pdf-a.pdf"
+version: "2014-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/431/20140301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-431-20140301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza del DFGP
 sugli strumenti di misurazione dell’alcol nell’aria espirata
 (OMAA)
-del 28 maggio 2011 (Stato 1° gennaio 2013)
+del 28 maggio 2011 (Stato 1° marzo 2014)
 
 Il Dipartimento federale di giustizia e polizia (DFGP),
 visti gli articoli 5 capoverso 2, 8 capoverso 2, 11 capoverso 2, 24 capoverso 3 e 33
@@ -75,38 +75,44 @@ RS 741.13
 
 Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
-c.
-
-il superamento del tasso alcolemico ammesso secondo l’articolo 17
-dell’ordinanza del 28 settembre 20075 che disciplina l’esercizio della professione di maestro conducente;
-
+c.5 l’inosservanza del divieto di guidare sotto l’influsso dell’alcol secondo l’articolo 2a dell’ordinanza del 13 novembre 19626 sulle norme della circolazione
+stradale;
 d.
 
 l’incapacità di prestare servizio per influsso alcolico secondo l’articolo 14
-dell’ordinanza del 4 novembre 20096 sulle attività rilevanti per la sicurezza
+dell’ordinanza del 4 novembre 20097 sulle attività rilevanti per la sicurezza
 nel settore ferroviario;
 
-e.
-
-l’ebrietà secondo l’articolo 20 capoverso 2 lettera b della legge federale del
-3 ottobre 19757 sulla navigazione interna;
-
+e. 8 l’inidoneità alla guida sotto l’influsso di alcol secondo l’articolo 24a della
+legge federale del 3 ottobre 19759 sulla navigazione interna;
 f.
 
 il superamento del tasso alcolemico o del tasso alcolico dell’alito ammesso
-secondo l’articolo 6.01 capoverso 3 dell’ordinanza del 13 gennaio 19768
+secondo l’articolo 6.01 capoverso 3 dell’ordinanza del 13 gennaio 197610
 concernente la navigazione sul lago di Costanza;
 
 g.
 
 l’ebrietà di una persona secondo l’articolo 90bis della legge federale del
-21 dicembre 19489 sulla navigazione aerea.
+21 dicembre 194811 sulla navigazione aerea.
 
 Art. 3
 
 Definizioni
 
 Nella presente ordinanza i seguenti termini significano:
+
+5
+6
+7
+8
+9
+10
+11
+12
+
+2
+
 a.
 
 alcol: etanolo;
@@ -127,7 +133,22 @@ d.
 tasso alcolemico (convertito) nel sangue: tasso alcolemico nel sangue che
 risulta dalla conversione della concentrazione dell’alcol nell’aria espirata, ed
 espresso in g/kg o in ‰ (per mille); si applica un fattore di conversione pari
-a 2000 l/kg conformemente all’articolo 11 capoverso 2 lettera c dell’ordinanza del 28 marzo 200710 sul controllo della circolazione stradale.
+a 2000 l/kg conformemente all’articolo 11 capoverso 2 lettera c dell’ordinanza del 28 marzo 200712 sul controllo della circolazione stradale.
+
+Nuovo testo giusta il n. I dell’O del DFGP del 30 gen. 2014, in vigore dal 1° mar. 2014
+(RU 2014 475).
+RS 741.11
+RS 742.141.2
+Nuovo testo giusta il n. I dell’O del DFGP del 30 gen. 2014, in vigore dal 1° mar. 2014
+(RU 2014 475).
+RS 747.201
+RS 747.223.1
+RS 748.0
+RS 741.013
+
+Strumenti di misurazione dell’alcol nell’aria espirata. O del DFGP
+
+941.210.4
 
 Sezione 2: Apparecchi di rilevazione dell’alcolemia
 Art. 4
@@ -137,27 +158,7 @@ Requisiti essenziali
 Gli apparecchi di rilevazione dell’alcolemia devono adempire i requisiti essenziali
 definiti nell’allegato 1 dell’ordinanza sugli strumenti di misurazione e nell’allegato 1
 della presente ordinanza.
-5
-6
-7
-8
-9
-10
-
-2
-
-RS 741.522
-RS 742.141.2
-RS 747.201
-RS 747.223.1
-RS 748.0
-RS 741.013
-
-Strumenti di misurazione dell’alcol nell’aria espirata
-
 Art. 5
-
-941.210.4
 
 Procedure per l’immissione sul mercato
 
@@ -181,7 +182,7 @@ a.
 
 verificazione successiva secondo l’allegato 7 numero 1 dell’ordinanza sugli
 strumenti di misurazione e l’allegato 3 numero 1 della presente ordinanza,
-eseguita una volta l’anno dall’Istituto federale di metrologia11 (METAS) o
+eseguita una volta l’anno dall’Istituto federale di metrologia13 (METAS) o
 da un laboratorio di verificazione legittimato;
 
 b.
@@ -201,13 +202,7 @@ almeno due volte l’anno da una persona competente.
 richiedono, il METAS può prolungare o abbreviare i termini per determinati tipi di
 strumenti da un fabbricante determinato.
 
-Sezione 3: Errori massimi tollerati in caso di controlli
-Art. 8
-In caso di contestazioni ai sensi dell’articolo 29 capoverso 1 dell’ordinanza sugli
-strumenti di misurazione o in occasione di controlli ufficiali di strumenti di misurazione fuori della verificazione successiva, sono tollerati gli errori massimi definiti
-negli allegati 1 e 3 della presente ordinanza.
-
-11
+13
 
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta mod.
@@ -218,6 +213,12 @@ cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). D
 941.210.4
 
 Moneta. Pesi e misure. Metalli preziosi. Esplosivi
+
+Sezione 3: Errori massimi tollerati in caso di controlli
+Art. 8
+In caso di contestazioni ai sensi dell’articolo 29 capoverso 1 dell’ordinanza sugli
+strumenti di misurazione o in occasione di controlli ufficiali di strumenti di misurazione fuori della verificazione successiva, sono tollerati gli errori massimi definiti
+negli allegati 1 e 3 della presente ordinanza.
 
 Sezione 4: Disposizioni finali
 Art. 9
@@ -246,20 +247,20 @@ La presente ordinanza entra in vigore il 1° gennaio 2012.
 
 4
 
+Strumenti di misurazione dell’alcol nell’aria espirata. O del DFGP
+
 941.210.4
-
-Strumenti di misurazione dell’alcol nell’aria espirata
-
 Allegato 1
 (art. 4 e 8)
 
 Requisiti specifici degli apparecchi di rilevazione dell’alcolemia
+
 A
 
 Requisiti metrologici
 Le prescrizioni riguardanti la costruzione e le caratteristiche metrologiche
 sono considerate adempite se gli apparecchi di rilevazione dell’alcolemia
-soddisfano i requisiti della Norma EN 1596412 e le esigenze del presente allegato.
+soddisfano i requisiti della Norma EN 1596414 e le esigenze del presente allegato.
 
 1
 
@@ -303,20 +304,24 @@ Per le grandezze d’influenza nell’alimentazione elettrica:
 2.3
 
 Per la pressione ambiente:
-– I valori minimo e massimo della pressione ambiente sono per entrambe
-le classi: pmin ≤ 860 hPa, pmax ≥ 1060 hPa.
 
-12
+14
 
 Norma europea EN 15964: 2011, «Atemalkohol-Testgeräte zur Mehrfachverwendung –
-Anforderungen und Prüfverfahren». Le norme possono essere ottenute presso
-l’Associazione svizzera di normalizzazione (SNV), 8400 Winterthur, o consultate gratuitamente presso l’Istituto federale di metrologia, 3003 Berna.
+Anforderungen und Prüfverfahren». Le norme sono disponibili presso l’Associazione
+svizzera di normalizzazione (snv); Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+E consultabili gratuitamente presso l’Istituto federale di metrologia, 3003 Berna.
 
 5
 
 941.210.4
 
 Moneta. Pesi e misure. Metalli preziosi. Esplosivi
+
+–
+
+I valori minimo e massimo della pressione ambiente sono per entrambe
+le classi: pmin ≤ 860 hPa, pmax ≥ 1060 hPa.
 
 3
 
@@ -334,12 +339,19 @@ Ciò corrisponde allo scarto massimo tollerato per il tasso alcolemico convertit
 del 10 % del valore del tasso alcolemico convertito nel campo superiore allo
 0,4 g/kg o ‰.
 
+3.2
+
 6
 
-Strumenti di misurazione dell’alcol nell’aria espirata
+In alternativa, si può utilizzare miscele gassose certificate (campione) di 225
+µmol/mol etanolo nell’azoto di un produttore di materiale di riferimento
+accreditato. Per applicare questo metodo secco occorre conoscere l’influsso
+dell’acqua sul principio di misura degli apparecchi di rilevazione dell’alcolemia. Se del caso, lo strumento deve tener conto di tale influsso e correggerlo automaticamente.
+
+Strumenti di misurazione dell’alcol nell’aria espirata. O del DFGP
 
 941.210.4
-Allegato 213
+Allegato 215
 (art. 6)
 
 Marcature di conformità e iscrizioni supplementari richiesti
@@ -356,7 +368,6 @@ a. del seguente marchio di conformità e dal numero d’identificazione:
 1. l’altezza del marchio rappresentato dal simbolo seguente non può
 essere inferiore a 5 mm:
 
-CH
 2.
 
 b.
@@ -364,6 +375,8 @@ b.
 c.
 
 1.2
+
+CH
 
 il(i) numero(i) d’identificazione dell’(degli) organismo(i) di valutazione della conformità che ha (hanno) eseguito le operazioni di
 verifica;
@@ -386,11 +399,10 @@ apposti sullo strumento in modo che siano ben leggibili.
 1.3
 
 Utilizzazione di una targhetta di supporto
-Se si utilizza una targhetta di supporto, questa deve essere assicurata mediante sigillatura, a meno che la sua eventuale asportazione dello strumento
-comporti il danneggiamento della medesima. Se la targhetta di supporto va
-assicurata mediante sigillatura, deve essere possibile apporvi un sigillo di garanzia.
+Se si utilizza una targhetta di supporto, questa deve essere assicurata
+mediante sigillatura, a meno che la sua eventuale asportazione dello strumento comporti il danneggiamento della medesima. Se la targhetta di sup-
 
-13
+15
 
 Aggiornato dal n. I 5 dell’O del DFGP del 7 dic. 2012 (nuove basi legali in materia di
 metrologia), in vigore dal 1° gen. 2013 (RU 2012 7183).
@@ -401,6 +413,14 @@ metrologia), in vigore dal 1° gen. 2013 (RU 2012 7183).
 
 Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
+porto va assicurata mediante sigillatura, deve essere possibile apporvi un
+sigillo di garanzia.
+
+8
+
+Strumenti di misurazione dell’alcol nell’aria espirata. O del DFGP
+
+941.210.4
 Allegato 3
 (art. 7 e 8)
 
@@ -421,7 +441,7 @@ verificazione.
 1.2
 
 Per produrre la miscela etanolo-acqua si applica la formula Dubowski
-descritta nella Raccomandazione OIML R12614 .
+descritta nella Raccomandazione OIML R12616 .
 
 2
 
@@ -463,13 +483,26 @@ Regolazione
 Gli apparecchi di rilevazione dell’alcolemia vanno regolati con una miscela
 di etanolo corrispondente ad un tasso alcolemico convertito dello 0,8 g/kg
 o ‰.
-Occorre utilizzare una miscela certificata etanolo-acqua dell’1,03 g/l etanolo
-nell’acqua se si applica il metodo descritto nel numero 1.2.
 
-14
-
-8
+16
 
 Raccomandazione Internazionale OIML R 126, Éthylomètres, edizione 1998. Il testo
 francese o inglese della Norma può essere ordinato presso l’Istituto federale di metrologia, 3003 Berna, contro pagamento, consultato gratuitamente o scaricato sull’indirizzo
 Internet www.oiml.org/publications/.
+
+9
+
+941.210.4
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
+
+Occorre utilizzare una miscela certificata etanolo-acqua dell’1,03 g/l etanolo
+nell’acqua se si applica il metodo descritto nel numero 1.2.
+3.2
+
+10
+
+In alternativa, si può utilizzare miscele gassose certificate (campione) di 225
+µmol/mol etanolo nell’azoto di un produttore di materiale di riferimento
+accreditato. Per applicare questo metodo secco occorre conoscere l’influsso
+dell’acqua sul principio di misura degli apparecchi di rilevazione dell’alcolemia. Se del caso, lo strumento deve tener conto di tale influsso e correggerlo automaticamente.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/431"
 title: "Ordonnance du DFJP du 28 mai 2011 sur les instruments de mesure d'alcool dans l'air expiré (OIAA)"
 short: "OIAA"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/431/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-431-20130101-fr-pdf-a.pdf"
+version: "2014-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/431/20140301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-431-20140301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance du DFJP
 sur les instruments de mesure d’alcool dans l’air expiré
 (OIAA)
-du 28 mai 2011 (Etat le 1er janvier 2013)
+du 28 mai 2011 (Etat le 1er mars 2014)
 
 Le Département fédéral de justice et police (DFJP),
 vu les art. 5, al. 2, 8, al. 2, 11, al. 2, 24, al. 3, et 33 de l’ordonnance du 15 février
@@ -79,38 +79,44 @@ RS 741.13
 
 Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
-c.
-
-du dépassement du taux d’alcool dans le sang autorisé selon l’art. 17 de
-l’ordonnance du 28 septembre 2007 sur les moniteurs de conduite5;
-
+c.5 de la violation de l’interdiction de conduire sous l’influence de l’alcool selon
+l’art. 2a de l’ordonnance du 13 novembre 1962 sur les règles de la circulation routière6;
 d.
 
 de l’incapacité de service due à l’alcool selon l’art. 14 de l’ordonnance du
 4 novembre 2009 sur les activités déterminantes pour la sécurité dans le
-domaine ferroviaire6;
+domaine ferroviaire7;
 
-e.
-
-de la conduite sous l’emprise de l’alcool selon l’art. 20, al. 2, let. b, de la loi
-fédérale du 3 octobre 1975 sur la navigation intérieure7;
-
+e.8 de l’incapacité de conduire sous l’influence de l’alcool selon l’art. 24a de la
+loi fédérale du 3 octobre 1975 sur la navigation intérieure9;
 f.
 
 du dépassement du taux d’alcool dans le sang autorisé ou de la concentration
 d’alcool dans l’air expiré autorisée selon l’art. 6.01, al. 3, du règlement du
-13 janvier 1976 de la navigation sur le lac de Constance8;
+13 janvier 1976 de la navigation sur le lac de Constance10;
 
 g.
 
 de la conduite sous l’emprise de l’alcool selon l’art. 90bis de la loi fédérale
-du 21 décembre 1948 sur l’aviation9.
+du 21 décembre 1948 sur l’aviation11.
 
 Art. 3
 
 Définitions
 
 Au sens de la présente ordonnance, on entend par:
+
+5
+6
+7
+8
+9
+10
+11
+12
+
+2
+
 a.
 
 alcool: éthanol;
@@ -131,8 +137,21 @@ d.
 taux d’alcool (calculé) dans le sang: taux d’alcool dans le sang résultant de
 la conversion de la concentration d’alcool dans l’air expiré avec un facteur
 de 2000 l/kg, conformément à l’art. 11, al. 2, let. c, de l’ordonnance du
-28 mars 2007 sur le contrôle de la circulation routière10, et exprimé en g/kg
+28 mars 2007 sur le contrôle de la circulation routière12, et exprimé en g/kg
 ou en ‰ (pour mille).
+
+Nouvelle teneur selon le ch. I de l’O du DFJP du 30 janv. 2014, en vigueur depuis le
+1er mars 2014 (RO 2014 475).
+RS 741.11
+RS 742.141.2
+Nouvelle teneur selon le ch. I de l’O du DFJP du 30 janv. 2014, en vigueur depuis le
+1er mars 2014 (RO 2014 475).
+RS 747.201
+RS 747.223.1
+RS 748.0
+RS 741.013
+
+Instruments de mesure d’alcool dans l’air expiré. O du DFJP
 
 Section 2
 
@@ -142,31 +161,12 @@ Art. 4
 
 Exigences essentielles
 
+941.210.4
+
 Les éthylotests doivent répondre aux exigences essentielles fixées à l’annexe 1 de
 l’ordonnance du 15 février 2006 sur les instruments de mesure et à l’annexe 1 de la
 présente ordonnance.
-
-5
-6
-7
-8
-9
-10
-
-2
-
-RS 741.522
-RS 742.141.2
-RS 747.201
-RS 747.223.1
-RS 748.0
-RS 741.013
-
-Instruments de mesure d’alcool dans l’air expiré
-
 Art. 5
-
-941.210.4
 
 Procédure de mise sur le marché
 
@@ -193,7 +193,7 @@ a.
 vérification ultérieure selon l’annexe 7, ch. 1, de l’ordonnance du 15 février
 2006 sur les instruments de mesure et l’annexe 3, ch. 1, de la présente
 ordonnance, effectuée annuellement par l’Institut fédéral de métrologie
-(METAS)11 ou par un laboratoire de vérification habilité;
+(METAS)13 ou par un laboratoire de vérification habilité;
 
 b.
 
@@ -212,17 +212,7 @@ semestriellement par une personne compétente.
 spécifique, lorsque les caractéristiques métrologiques des instruments de mesure
 utilisés le permettent ou le demandent.
 
-Section 3
-
-Erreurs maximales tolérées lors des contrôles
-
-Art. 8
-En cas de contestation de résultats de mesure au sens de l’art. 29, al. 1, de
-l’ordonnance du 15 février 2006 sur les instruments de mesure ou lors du contrôle
-officiel d’un instrument de mesure effectué en dehors de la vérification ultérieure,
-les erreurs maximales tolérées applicables sont celles fixées aux annexes 1 et 3.
-
-11
+13
 
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
 l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
@@ -232,7 +222,17 @@ l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 
 
 941.210.4
 
+Section 3
+
 Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+
+Erreurs maximales tolérées lors des contrôles
+
+Art. 8
+En cas de contestation de résultats de mesure au sens de l’art. 29, al. 1, de
+l’ordonnance du 15 février 2006 sur les instruments de mesure ou lors du contrôle
+officiel d’un instrument de mesure effectué en dehors de la vérification ultérieure,
+les erreurs maximales tolérées applicables sont celles fixées aux annexes 1 et 3.
 
 Section 4
 
@@ -260,10 +260,9 @@ La présente ordonnance entre en vigueur le 1er janvier 2012.
 
 4
 
+Instruments de mesure d’alcool dans l’air expiré. O du DFJP
+
 941.210.4
-
-Instruments de mesure d’alcool dans l’air expiré
-
 Annexe 1
 (art. 4 et 8)
 
@@ -271,7 +270,7 @@ Exigences spécifiques afférentes aux éthylotests
 A
 
 Exigences métrologiques
-Les éthylotests doivent répondre aux exigences de la norme EN 1596412 et
+Les éthylotests doivent répondre aux exigences de la norme EN 1596414 et
 aux exigences métrologiques et de fabrication de cette annexe.
 
 1
@@ -317,7 +316,7 @@ alternatif;
 Pour la pression ambiante:
 – les valeurs minimale et maximale de la pression ambiante sont les suivantes: pmin ≤ 860 hPa, pmax ≥ 1060 hPa.
 
-12
+14
 
 Norme européenne EN 15964: 2011, Ethylotests autres que les dispositifs à usage unique
 – Exigences et méthodes d’essai. La norme peut être obtenue auprès de l’Association
@@ -347,10 +346,10 @@ taux d’alcool dans le sang pour une valeur > 0,4 g/kg ou ‰.
 
 6
 
-Instruments de mesure d’alcool dans l’air expiré
+Instruments de mesure d’alcool dans l’air expiré. O du DFJP
 
 941.210.4
-Annexe 213
+Annexe 215
 (art. 6)
 
 Marque de conformité et indications supplémentaires nécessaires
@@ -366,7 +365,6 @@ Les éthylotests doivent être munis:
 a. de la marque de conformité suivante et du numéro d’identification suivant:
 1. la marque de conformité est constituée par le symbole suivant,
 d’une taille d’au moins 5 mm:
-
 2.
 
 b.
@@ -375,10 +373,7 @@ c.
 
 1.2
 
-CH
-
-le ou les numéros d’identification du ou des organismes
-d’évaluation de la conformité qui ont effectué le contrôle du produit;
+le ou les numéros d’identification du ou des organismes d’évaluation de la conformité qui ont effectué le contrôle du produit;
 de la marque métrologique suivante: la marque est constituée per la
 lettre «M» et les deux derniers chiffres de l’année de son apposition,
 entourés d’un rectangle; la hauteur du rectangle est égale à la taille de la
@@ -401,7 +396,7 @@ Utilisation d’une plaque de données
 Si l’on utilise une plaque de données, cette plaque doit pouvoir être scellée, à
 moins qu’il soit impossible de la retirer sans la détruire. Si la plaque de données doit être scellée, on doit pouvoir lui appliquer une marque de contrôle.
 
-13
+15
 
 Mise à jour selon le ch. I 5 de l’O du DFJP du 7 déc. 2012 (nouvelles bases légales en
 métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7183).
@@ -429,7 +424,7 @@ fonctionnement nominales définies à l’annexe 1, ch. 3. METAS règle les dét
 1.2
 
 La méthode de Dubowski doit être employée pour créer des mélanges
-d’éthanol, telle qu’elle est décrite dans la recommandation OIML R 12614.
+d’éthanol, telle qu’elle est décrite dans la recommandation OIML R 12616.
 
 2
 
@@ -470,7 +465,7 @@ correspondant à un taux d’alcool (calculé) dans le sang de 0,8 g/kg ou ‰:
 Un mélange certifié eau-éthanol avec 1,03 g/l d’éthanol dans l’eau doit être
 utilisé si le mélange d’éthanol est réalisé selon la méthode du ch. 1.2.
 
-14
+16
 
 8
 
@@ -479,7 +474,7 @@ française ou anglaise des normes mentionnées peut être obtenue contre paiemen
 de l’Institut fédéral de métrologie, 3003 Berne, consultée gratuitement, ou téléchargée à
 l’adresse suivante: www.oiml.org/publications/.
 
-Instruments de mesure d’alcool dans l’air expiré
+Instruments de mesure d’alcool dans l’air expiré. O du DFJP
 
 3.2
 
