@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "721.200"
 title: "Decreto legislativo che designa l’autorità competente ad esercitare la sorveglianza sugli impianti di accumulazione"
 lang: "it"
-version: "2005-06-10"
-source: "https://www.lexfind.ch/tolv/101149/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/101153/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19726"
 format: "pdf"
 ---
 
-9.1.6.4
+721.200
+
 Decreto legislativo
 che designa l’autorità competente ad esercitare la sorveglianza
 sugli impianti di accumulazione
@@ -28,19 +29,18 @@ Art. 1
 Il Consiglio di Stato esercita la sorveglianza sugli impianti di accumulazione che
 sottostanno alla vigilanza cantonale (art. 22 OIA).
 Rimedi giuridici
-Art. 2
+Art. 21
 Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale
-amministrativo entro 15 giorni dall’intimazione.
+amministrativo.
 Entrata in vigore
 Art. 3
 Trascorsi i termini per l’esercizio del referendum, il presente decreto è pubblicato nel
-1
-Bollettino ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in vigore.
-
+Bollettino ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in vigore.2
 Pubblicato nel BU 2005, 185.
 
 1
+2
 
-Entrata in vigore: 10 giugno 2005.
-
+Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 479.
+Entrata in vigore: 10 giugno 2005 – BU 2005, 185.
 1
