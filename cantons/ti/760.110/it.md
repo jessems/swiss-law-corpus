@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "760.110"
 title: "Regolamento della legge cantonale di applicazione alla legislazione federale sulla circolazione stradale"
 lang: "it"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/117121/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/117124/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21314"
 format: "pdf"
 ---
@@ -543,7 +543,9 @@ Opposizioni
 Art. 28
 36
 delle costruzioni rispettivamente ai Municipi se beneficiano della delega dipartimentale.
-2Contro la loro decisione è dato ricorso al Consiglio di Stato entro 15 giorni dalla notificazione.
+2Contro la loro decisione è dato ricorso al Consiglio di Stato entro il termine di 30 giorni dalla
+37
+notifica.
 Spese
 1Le spese per l’acquisto, la posa e la manutenzione della segnaletica verticale od
 Art. 29
@@ -556,76 +558,79 @@ proprietari.
 concernente le opere di moderazione del traffico e dei passaggi pedonali, su strade cantonali
 all’interno degli abitati, sono a carico dei comuni.
 Capitolo V
-37
+38
 Contrassegni di parcheggio per persone disabili
 Titolare
 1Le persone disabili e le organizzazioni che le trasportano frequentemente possono
 Art. 30
 beneficiare di facilitazioni di parcheggio. A tale scopo esse devono richiedere il rilascio
-38
+39
 dell’apposito contrassegno di parcheggio.
 2Per persone disabili s’intendono coloro che, a causa di una netta riduzione della capacità
 deambulatoria, non possono - in modo permanente o per un periodo temporaneo di almeno sei
 mesi - spostarsi a piedi su una distanza superiore a 200 metri circa oppure necessitano per i loro
-39
+40
 spostamenti di mezzi ausiliari speciali.
-3…40
-4…41
+3…41
+4…42
 Art. 31
 Art. 32
 
-42
+43
 
 …
-43
+44
 …
 
 Certificato medico
-44
+45
 1Il contrassegno di parcheggio deve essere richiesto tramite istanza scritta e motivata
 Art. 33
 allegando l’apposito certificato medico compilato dopo verifica dello stato di salute.
 2Il medico cantonale preavvisa i casi dubbi e, ove necessario, stabilisce direttive per la
 compilazione del certificato medico.
-45
-
 Validità e durata
+
+36
+
 46
+
+Cpv. modificato dal R 12.12.2006; in vigore dal 15.12.2006 - BU 2006, 544.
+Cpv. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 119.
+38
+Titolo modificato dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
+39
+Cpv. modificati dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
+40
+Cpv. modificati dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
+41
+Cpv. abrogati dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
+42
+Cpv. abrogati dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
+43
+Art. abrogati dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
+44
+Art. abrogati dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
+45
+Art. modificato dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
+46
+Nota marginale modificata dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
+37
+
+47
+
 1Il contrassegno di parcheggio non è trasmissibile. Esso è valido unicamente nella
 Art. 34
 misura in cui sia utilizzato dal disabile medesimo o nel periodo in cui egli è trasportato o
 accompagnato.
-36
-
-Cpv. modificato dal R 12.12.2006; in vigore dal 15.12.2006 - BU 2006, 544.
-Titolo modificato dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
-38
-Cpv. modificati dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
-39
-Cpv. modificati dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
-40
-Cpv. abrogati dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
-41
-Cpv. abrogati dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
-42
-Art. abrogati dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
-43
-Art. abrogati dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
-44
-Art. modificato dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
-45
-Nota marginale modificata dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
-37
-
-2Il
-
-contrassegno deve essere apposto in modo ben visibile dietro il parabrezza del veicolo
+2Il contrassegno deve essere apposto in modo ben visibile dietro il parabrezza del veicolo
 unitamente al disco orario. Esso è gratuito e la sua durata è iscritta sul documento. Il periodo di
 durata è determinato dalla natura dell’infermità e non supera in ogni caso i cinque anni.
+
 Diritti
 
-47
 48
+49
 
 1Il contrassegno di parcheggio consente al titolare di parcheggiare:
 Art. 35
@@ -638,16 +643,16 @@ condizione che siano consentite eccezioni al divieto d’accesso nella zona,
 purché non si crei pericolo o intralcio per la circolazione e non vi siano posti di parcheggio liberi
 senza limiti di tempo nelle immediate vicinanze.
 2Il contrassegno non è valido nelle zone di parcheggio gestite da privati.
-49
+50
 
 Revoca
-50
+51
 Art. 36
 
 In caso di abuso il permesso può essere revocato.
 
 Controllo tecnico
-51
+52
 Art. 36a Se il disabile è parimenti conducente, deve presentarsi con il proprio veicolo ad un
 controllo tecnico presso la Sezione della circolazione, Ufficio tecnico, in modo da verificare
 l’adeguatezza dell’attrezzatura speciale in relazione alla sua invalidità.
@@ -676,29 +681,29 @@ Il Consiglio di Stato, per motivi ambientali, di sicurezza e di fluidità del tr
 adottare una pianificazione delle manifestazioni sportive dei veicoli a motore.
 Manifestazioni ciclistiche
 a) Annuncio
-1Le manifestazioni con velocipedi devono essere annunciate alla Sezione della
-Art. 40
-circolazione, Ufficio amministrativo, entro il 30 gennaio di ogni anno in modo da poter permettere
-
-46
+47
 
 Art. modificato dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175; precedente modifica: BU
 2003, 361.
-47
-Nota marginale modificata dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
 48
-Art. modificato dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
-49
 Nota marginale modificata dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
-50
+49
 Art. modificato dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
+50
+Nota marginale modificata dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
 51
+Art. modificato dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
+52
 Art. introdotto dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
 
+1Le manifestazioni con velocipedi devono essere annunciate alla Sezione della
+Art. 40
+circolazione, Ufficio amministrativo, entro il 30 gennaio di ogni anno in modo da poter permettere
 alla stessa, in collaborazione con la Federazione ciclistica ticinese ed alla polizia stradale, di
 allestire il calendario annuale ufficiale.
 2L’iscrizione nel calendario annuale ufficiale non esenta dall’obbligo di richiedere l’autorizzazione
 conformemente all’art. 35 cpv. 2.
+
 b) Contingente
 Art. 41
 Sulle strade pubbliche cantonali e comunali possono essere organizzate:
@@ -752,10 +757,11 @@ infrazioni ad altre leggi che hanno un’influenza sull’idoneità alla guida.
 2La Sezione della circolazione trasmette al Ministero pubblico ed al Magistrato dei minorenni gli atti
 concernenti:
 a) le violazioni alle norme del traffico punibili in virtù del CPS;
-b) i delitti previsti dalla LCS;
 
+b)
 c)
 
+i delitti previsti dalla LCS;
 le contravvenzioni elencate dalla LCS e dalle relative ordinanze, nei casi in cui sia prevista
 l’applicazione di una pena privativa della libertà oppure qualora siano in concorso con un
 delitto.
@@ -775,7 +781,7 @@ Procedura in materia di misure amministrative
 Art. 49
 consultare gli atti e di giustificarsi oralmente o per iscritto, nei termini stabiliti dalla Sezione della
 circolazione, Ufficio giuridico.
-2Sono applicabili le norme stabilite dalla legge di procedura per le cause amministrative.
+2È applicabile la legge sulla procedura amministrativa del 24 settembre 2013.53
 Capitolo II
 Medici fiduciari e periti
 Medici fiduciari
@@ -791,9 +797,11 @@ Art. 51
 Il Consiglio di Stato designa uno o più periti chiamati a stabilire il grado di idoneità a
 condurre dei conducenti nell’ambito di un provvedimento amministrativo di sicurezza.
 Procedura
+54
 Art. 52
 Per quanto riguarda la procedura, sono applicabili per analogia le norme
-sull’assunzione delle prove previste dalla Legge di procedura per le cause amministrative.
+sull’assunzione delle prove previste dalla legge sulla procedura amministrativa del 24 settembre
+2013.
 Indennità
 Art. 53
 Le indennità ai periti, se non stabilite nella risoluzione di nomina, sono fissate
@@ -810,11 +818,18 @@ Disposizioni transitorie
 Art. 55
 l’art. 5 RLACS del 26 novembre 1985, rimangono valide fino all’emanazione delle nuove decisioni
 di delega conformemente all’art. 6 del presente regolamento.
+
+53
+54
+
+Cpv. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 119.
+Art. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 119.
+
 2I permessi speciali di parcheggio per disabili rilasciati dalla Sezione della circolazione secondo
+
 l’art. 28 RLACS del 26 novembre 1985, rimangono validi fino all’emanazione di nuovi permessi
 conformemente all’art. 30 del presente regolamento.
 Disposizioni abrogative
-
 Art. 56
 Sono abrogati il Regolamento della legge cantonale di applicazione alla legislazione
 federale sulla circolazione stradale del 26 novembre 1985 ed il Decreto esecutivo concernente il
@@ -822,11 +837,11 @@ formato delle targhe del 22 novembre 1994.
 Entrata in vigore
 Art. 57
 Il presente regolamento è pubblicato nel Bollettino Ufficiale delle leggi e degli atti
-52
+55
 esecutivi del Cantone Ticino ed entra immediatamente in vigore.
 
 Pubblicato nel BU 1999, 76.
 
-52
+55
 
 Entrata in vigore: 5 marzo 1999 - BU 1999, 76.
