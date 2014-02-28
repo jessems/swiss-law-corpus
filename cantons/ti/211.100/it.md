@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "211.100"
 title: "Legge di applicazione e complemento del Codice civile svizzero"
 lang: "it"
-version: "2013-12-06"
-source: "https://www.lexfind.ch/tolv/103680/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/103685/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19958"
 format: "pdf"
 ---
@@ -220,35 +220,38 @@ impugnata mediante ricorso al Tribunale di appello entro il termine di trenta gi
 Art. 15b 1Il Dipartimento delle finanze e dell'economia è l'autorità competente a rilasciare
 l'autorizzazione a emanare fedi di deposito (art. 482 cpv. 1 CO) ed a infliggere l'ammenda agli
 emittenti non autorizzati (art. 1155 cpv. 2 CO).
-2Contro le decisioni del Dipartimento delle finanze e dell'economia in materia di autorizzazione a
+2Contro le decisioni del Dipartimento delle finanze e dell’economia in materia di autorizzazione a
 emanare fedi di deposito è dato ricorso al Consiglio di Stato. Contro le decisioni del Consiglio di
-Stato è dato ricorso al Tribunale cantonale amministrativo. È applicabile la legge di procedura per
-le cause amministrative.
-3...32
-7. del Consiglio di Stato
+Stato è dato ricorso al Tribunale cantonale amministrativo. È applicabile la legge sulla procedura
+32
+amministrativa del 24 settembre 2013.
 33
-a) in generale
+3...
+7. del Consiglio di Stato
 34
+a) in generale
+35
 1Il Consiglio di Stato è competente:
 Art. 16
 a) per l'istanza di scioglimento di un'associazione (art. 78 CCS);
-35
+36
 b) ...
 c) per la sorveglianza dei sorteggi per i titoli emessi per serie ed annullamenti di titoli estratti (art.
 882 CCS);
 d) per l’autorizzazione del pegno sul bestiame (art. 885 CCS), a decretare le tasse per le
 iscrizioni nel relativo registro e le operazioni connesse nonché per l’autorizzazione in genere
 del prestito a pegno (art. 907-915 CCS); le relative decisioni sono impugnabili davanti al
-36
+37
 Tribunale cantonale amministrativo;
 e) per la domanda di adempimento di un onere accettato da un donatario, quando detto onere
 risulti a vantaggio di più comuni, di uno o più distretti o del Cantone (art. 246 cpv. 2 CO).
-2...37
+2...38
 b) ...
 Art. 16a
+
 25
 
-38
+39
 
 ...
 
@@ -269,28 +272,27 @@ Cpv. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
 Art. modificato dalla L 12.3.1997; in vigore dal 6.6.1997 - BU 1997, 212 e 281; introdotto dalla L
 30.9.1996 - BU 1997, 47.
 32
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 481.
+33
 Cpv. abrogato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 254; precedente modifica: BU
 2002, 130.
-33
-Nota marginale modificata dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
 34
+Nota marginale modificata dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
+35
 Art. modificato dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47; precedenti modifiche: BU 1966,
 128; BU 1973, 201; BU 1989, 265; BU 1994, 143.
-35
+36
 Lett. abrogata dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 25 (dal 1.1.2000 al 3.2.2000 R
 provvisorio - BU 1999, 358).
-36
-Lett. modificata dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 26.
 37
+Lett. modificata dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 26.
+38
 Cpv. abrogato dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 25 (dal 1.1.2000 al 3.2.2000 R
 provvisorio - BU 1999, 358).
-38
-Art. abrogato dalla L 29.11.2011; in vigore dal 1.1.2012 - BU 2012, 8; precedenti modifiche: BU 1997,
-47; BU 1982, 111.
 26
 
 c) in materia di mediazione matrimoniale
-39
+40
 Art. 16b 1L’esercizio a titolo professionale della mediazione matrimoniale o di ricerca di partner
 nei confronti di persone all’estero, o per conto di persone all’estero, sottostà all’autorizzazione e
 alla vigilanza del Consiglio di Stato.
@@ -302,7 +304,7 @@ Capitolo I
 Disposizioni generali
 A. Uffici dei registri
 I. Organizzazione
-40
+41
 1L’ufficio del registro fondiario è incaricato della conservazione e direzione del registro
 Art. 17
 fondiario, compresi i registri provvisori ed i precedenti registri delle ipoteche.
@@ -321,7 +323,7 @@ I. In genere
 Art. 19
 Gli istrumenti, i brevetti e gli inventari notarili sono atti pubblici.
 Sono pure atti pubblici i contratti di vendita e permuta di beni immobili stesi da un segretario
-41
+42
 comunale a norma della legge 20 aprile 1914, quando il loro valore non supera i fr. 2000.--.
 2. istromento
 Art. 20
@@ -329,49 +331,52 @@ La forma del pubblico istromento, quale è prevista dalla legge notarile vigente
 mantenuta generalmente come forma dell’atto pubblico.
 3. brevetto
 a) forma
-42
+43
 Art. 21
 
 La forma del brevetto è prevista dalla legge notarile vigente.
 
 b) oggetti
-43
+44
 Art. 22
 
 Gli atti che possono essere fatti per brevetto sono indicati dalla legge notarile vigente.
 
 II. Inventario notarile
-44
+45
 Art. 23
 L’inventario notarile vien fatto per brevetto secondo le norme della procedura civile.
 III. Autenticazione
-45
+46
 Art. 24
 Quando la legge prescrive solo l’autenticazione delle firme o della data, questa viene
 fatta dal notaio secondo le norme stabilite dalla legge notarile.
 L’autenticazione di firme può essere fatta anche dal segretario comunale o da altro dipendente
 comunale espressamente designato dal Municipio, se cumulativamente:
-le parti sono domiciliate nel comune,
-il segretario o il dipendente le conosce personalmente.
 39
 
+Art. abrogato dalla L 29.11.2011; in vigore dal 1.1.2012 - BU 2012, 8; precedenti modifiche: BU 1997,
+47; BU 1982, 111.
+40
 Art. introdotto dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 25 (dal 1.1.2000 al 3.2.2000 R
 provvisorio - BU 1999, 358).
-40
+41
 Art. modificato dalla L 27.9.2005; in vigore dal 1.7.2006 - BU 2005, 392; precedente modifica: BU
 1988, 125.
-41
+42
 Cpv. modificato dal DL 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 509; precedenti modifiche: BU
 1963, 3; BU 1985, 217.
-42
-Art. modificato dalla L 19.1.1967; in vigore dal 4.8.1967 - BU 1967, 150.
 43
 Art. modificato dalla L 19.1.1967; in vigore dal 4.8.1967 - BU 1967, 150.
 44
 Art. modificato dalla L 19.1.1967; in vigore dal 4.8.1967 - BU 1967, 150.
 45
+Art. modificato dalla L 19.1.1967; in vigore dal 4.8.1967 - BU 1967, 150.
+46
 Art. modificato dalla L 26.1.2004; in vigore dal 5.4.2004 - BU 2004, 169.
 
+le parti sono domiciliate nel comune,
+il segretario o il dipendente le conosce personalmente.
 La legalizzazione va menzionata al protocollo delle risoluzioni municipali o in un apposito registro
 delle autenticazioni, a pena di nullità. L’autenticazione dichiara che il tal giorno mese ed anno sono
 comparse le tali persone, domiciliate nel rispettivo comune e personalmente conosciute, le quali in
@@ -379,7 +384,7 @@ sua presenza hanno fatto le premesse firme (o hanno dichiarato di averle fatte),
 dell’autenticazione è stata presa nota al protocollo delle risoluzioni municipali o nell’apposito
 registro delle autenticazioni.
 IV. Rubrica dei brevetti
-46
+47
 Art. 25
 I notai tengono una rubrica speciale per l’iscrizione di tutte le autenticazioni di atti o
 firme fatte in forma privata, indicandone la data, la natura dell’atto ed il nome dei firmatari.
@@ -387,7 +392,7 @@ Vi menzioneranno pure tutti gli inventari di cui fossero richiesti o che fossero
 custodia, nonché l’iscrizione di tutti gli altri atti ricevuti in forma di brevetto.
 Tutte queste iscrizioni ed annotazioni devono portare un numero d’ordine progressivo.
 V. Lingua dell’atto
-47
+48
 Art. 26
 Gli atti ricevuti dal notaio nella forma del pubblico istromento devono essere in lingua
 italiana.
@@ -412,7 +417,7 @@ d’iscrizione di un fondo nel registro fondiario per prescrizione straordinaria
 diritti reali preesistenti (43 Titolo fin.), la pubblicazione deve essere ripetuta almeno due volte.
 Art. 29
 
-48
+49
 
 …
 
@@ -425,39 +430,39 @@ Il godimento dei diritti civici si perde a vita, o temporaneamente, nei casi det
 diritto pubblico.
 B. Stato civile
 (Art. 40 CCS)
-49
+50
 
 I. Circondari e organizzazione
-50
+51
 Art. 31
 Il Consiglio di Stato definisce mediante regolamento i circondari dello Stato civile, fissa
 le sedi degli uffici regionali e stabilisce la ripartizione delle competenze operative tra gli stessi e
 l’ufficio centrale.
 1. gestione dei circondari
-51
-Art. 31a La gestione degli uffici circondariali dello Stato civile è amministrata e coordinata
-dall’ufficio centrale.
-46
+
+47
 
 Art. modificato dalla L 19.1.1967; in vigore dal 4.8.1967 - BU 1967, 150.
 Art. modificato dalla L 23.2.1983; in vigore dal 1.6.1985 - BU 1985, 217.
-48
-Art. abrogato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
 49
-Nota marginale modificata dalla L 26.1.2004; in vigore dal 1.6.2004 - BU 2005, 188.
+Art. abrogato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
 50
+Nota marginale modificata dalla L 26.1.2004; in vigore dal 1.6.2004 - BU 2005, 188.
+51
 Art. modificato dalla L 26.1.2004; in vigore dal 1.6.2004 - BU 2005, 188; precedenti modifiche: BU
 1925, 19; BU 1954, 171; BU 1999, 358; BU 2000, 25.
-51
-Art. introdotto dalla L 26.1.2004; in vigore dal 1.6.2004 - BU 2005, 188.
-47
+48
 
-2. ufficiali dello Stato civile e supplenti
 52
+
+Art. 31a La gestione degli uffici circondariali dello Stato civile è amministrata e coordinata
+dall’ufficio centrale.
+2. ufficiali dello Stato civile e supplenti
+53
 Art. 31b L’Ufficio centrale e le sedi circondariali dello Stato civile comprendono un ufficiale dello
 Stato civile e almeno un supplente.
 a) nomina
-53
+54
 Art. 31c 1Gli ufficiali dello Stato civile e i supplenti sono nominati dal Consiglio di Stato e scelti
 tra persone aventi:
 a) i requisiti previsti dalla legislazione federale;
@@ -465,19 +470,19 @@ b) una formazione professionale specifica attestata da un apposito certificato o
 formazione equivalente riconosciuta dall’Autorità di vigilanza.
 2Il regolamento stabilisce i requisiti e l’autorità competente a designare il supplente straordinario.
 b) nei comuni
-54
+55
 Art. 31d I sindaci e i vicesindaci possono essere designati dal Consiglio di Stato ufficiali dello
 stato civile con esercizio limitato alla sola celebrazione delle nozze nei rispettivi comuni di nomina.
 Art. 31e
 
-55
+56
 
 …
 
-56
+57
 
 II. Vigilanza e ricorso
-57
+58
 1Il servizio dello stato civile del Cantone è soggetto alla sorveglianza del Dipartimento
 Art. 32
 delle istituzioni.
@@ -489,10 +494,10 @@ III. …
 Art. 33
 Art. 34
 
-58
+59
 
 …
-59
+60
 …
 C. Persone giuridiche di diritto pubblico
 (Art. 59 CCS)
@@ -513,148 +518,151 @@ giuridica per il fatto della loro costituzione ed approvazione da parte dell’a
 Questa vigila, in conformità di legge, alla costituzione della loro rappresentanza, ed in mancanza di
 disposizioni applicabili prescrive, caso per caso, le norme necessarie per l’organizzazione e la
 rappresentanza del consorzio.
-III. Consorzi facoltativi d’utilità pubblica
 
 52
 
 Art. introdotto dalla L 26.1.2004; in vigore dal 1.6.2004 - BU 2005, 188.
 Art. introdotto dalla L 26.1.2004; in vigore dal 1.6.2004 - BU 2005, 188.
 54
-Art. introdotto dalla L 22.2.2005; in vigore dal 15.4.2005 - BU 2005, 140.
+Art. introdotto dalla L 26.1.2004; in vigore dal 1.6.2004 - BU 2005, 188.
 55
+Art. introdotto dalla L 22.2.2005; in vigore dal 15.4.2005 - BU 2005, 140.
+56
 Art. abrogato dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 579; precedente modifica: BU 2005,
 140.
-56
+57
 Nota marginale modificata dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320; precedente
 modifica: BU 1997, 47.
-57
+58
 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320; precedenti modifiche: BU
 1954, 171; BU 1978, 25; BU 1997, 47; BU 1999, 358; BU 2000, 25.
-58
+59
 Art. abrogato dalla L 26.1.2004; in vigore dal 1.6.2004 - BU 2005, 188; precedenti modifiche: BU 1954,
 171; BU 1979, 31.
-59
+60
 Art. abrogato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320; precedenti modifiche: BU 1954,
 171; BU 1978, 25; BU 1997, 47; BU 1999, 358; BU 2000, 25.
 53
 
+III. Consorzi facoltativi d’utilità pubblica
 Art. 37
 I consorzi e le associazioni di utilità pubblica di carattere facoltativo, che ricevono dallo
 Stato un sussidio subordinato all’approvazione dei loro statuti, conseguono la personalità giuridica
 con questa approvazione da parte del Consiglio di Stato.
 Capitolo III
 Del diritto di famiglia
-60
+61
 A. Adozione
 (Art. 264 CCS)
-61
+62
 
 I. Competenza
-62
+63
 1Il Dipartimento delle istituzioni è competente per pronunciare l’adozione (art. 268
 Art. 38
 CCS).
-2Contro il diniego dell’adozione è dato ricorso al Tribunale di appello entro trenta giorni.63
+2Contro il diniego dell’adozione è dato ricorso al Tribunale di appello entro trenta giorni.64
 II. …
 Art. 38a
 
-64
+65
 
 …
 
-65
+66
 
 III. Ricorso
-66
+67
 Art. 38b Le decisioni del Dipartimento delle istituzioni giusta l’art. 265d cpv. 2 CCS sulla
 possibilità di prescindere dal consenso del genitore all’adozione sono impugnabili mediante ricorso
 al Tribunale di appello entro trenta giorni.
 IV. Vigilanza sul collocamento degli adottandi
-67
+68
 Art. 38c 1Il Consiglio di Stato provvede alla vigilanza sul collocamento degli adottandi minorenni.
 2Chi si occupa di questi collocamenti a titolo professionale o non professionale o in relazione alla
 sua professione deve avere un'autorizzazione rilasciata dall'autorità designata dal regolamento.
 3Sono stabilite in via di regolamento le condizioni per il collocamento degli adottandi e quelle per la
 concessione dell'autorizzazione agli enti e alle persone di cui al secondo capoverso.
 V. Ricorso
-68
+69
 Art. 38d Le decisioni del Consiglio di Stato in materia di collocamento in vista d’adozione e di
 autorizzazione al collocamento di minorenni in vista d’adozione sono impugnabili mediante ricorso
 al Tribunale di appello entro trenta giorni.
 B. Autorità parentale
 (Art. 296 CCS)
 
-69
+70
 
 I. Privazione dell'autorità parentale
-70
-1. legittimazione
 71
+1. legittimazione
+72
 Art. 39
 L’organizzazione e la procedura in materia di tutele e curatele è disciplinata da speciale
 legge.
 2. procedura
-72
+73
 Art. 39a L'autorità di vigilanza sulle tutele e curatele, uditi i genitori, il minorenne capace di
 discernimento, la persona o l'autorità che ha chiesto la misura e assunte le informazioni del caso,
-se ricorrono i motivi legali, pronuncia, con giudizio motivato, la privazione dell'autorità parentale;
-uguale competenza spetta alla delegazione tutoria nei casi previsti dall'art. 312 CCS.
-60
 
-Sottotitolo modificato dalla L 27.6.1973; in vigore dal 1.7.1973 - BU 1973, 201.
-Nota marginale modificata dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
-62
-Art. modificato dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47; precedente modifica: BU 1973,
-201.
-63
-Cpv. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
-64
-Art. abrogato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320; precedenti modifiche: BU 1973,
-201; BU 1997, 47.
-65
-Nota marginale modificata dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320; precedente
-modifica: BU 1997, 47.
-66
-Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320; precedenti modifiche: BU
-1973, 201; BU 1997, 47.
-67
-Art. introdotto dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
-68
-Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320; precedente modifica: BU
-1997, 212 e 281.
-69
-Sottotitolo modificato dalla L 27.6.1973; in vigore dal 1.7.1973 - BU 1973, 201.
-70
-Nota marginale modificata dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
-71
-Art. modificato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367. Precedenti modifiche: BU 1951,
-87; BU 1973, 201; BU 1978, 25; BU 1997, 47.
-72
-Art. introdotto dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
 61
 
-II. Misure provvisionali e spese
+Sottotitolo modificato dalla L 27.6.1973; in vigore dal 1.7.1973 - BU 1973, 201.
+Nota marginale modificata dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
+63
+Art. modificato dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47; precedente modifica: BU 1973,
+201.
+64
+Cpv. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
+65
+Art. abrogato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320; precedenti modifiche: BU 1973,
+201; BU 1997, 47.
+66
+Nota marginale modificata dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320; precedente
+modifica: BU 1997, 47.
+67
+Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320; precedenti modifiche: BU
+1973, 201; BU 1997, 47.
+68
+Art. introdotto dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
+69
+Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320; precedente modifica: BU
+1997, 212 e 281.
+70
+Sottotitolo modificato dalla L 27.6.1973; in vigore dal 1.7.1973 - BU 1973, 201.
+71
+Nota marginale modificata dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
+72
+Art. modificato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367. Precedenti modifiche: BU 1951,
+87; BU 1973, 201; BU 1978, 25; BU 1997, 47.
 73
+Art. introdotto dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
+62
+
+se ricorrono i motivi legali, pronuncia, con giudizio motivato, la privazione dell'autorità parentale;
+uguale competenza spetta alla delegazione tutoria nei casi previsti dall'art. 312 CCS.
+II. Misure provvisionali e spese
+74
 Art. 39b 1L'autorità di vigilanza sulle tutele e curatele può adottare d'ufficio o a istanza di parte le
 misure provvisionali richieste dalle circostanze; in questo ambito essa può decidere misure
 normalmente di competenza della delegazione tutoria.
 2L'autorità che ha pronunciato la decisione statuisce sulle spese.
 III. Ripristino dell'autorità parentale
-74
+75
 Art. 39c Il ripristino dell'autorità parentale può essere ordinato, su istanza del genitore che ne è
 stato privato o d'ufficio, dall'autorità che ha pronunciato la privazione.
-75
+76
 
 IV. Ricorso
-76
+77
 Art. 39d 1Le decisioni dell’autorità di vigilanza sulle tutele e curatele in materia di privazione e di
 ripristino dell’autorità parentale e le decisioni in materia di misure provvisionali sono impugnabili
-77
+78
 mediante ricorso al Tribunale di appello entro trenta giorni.
 2Tanto in prima istanza quanto in sede di ricorso, l’autorità competente può pronunciare la
 privazione della custodia parentale, la curatela educativa o altre misure opportune anche quando
 fosse chiesta la privazione dell’autorità parentale o la revoca della stessa.
-78
+79
 
 Art. 40-42bis
 
@@ -664,9 +672,9 @@ C. Ricerca della paternità
 (Art. 307 CCS)
 Art. 43-44
 
-79
-
 80
+
+81
 
 ...
 
@@ -678,12 +686,10 @@ Art. 47
 Art. 47a
 Art. 48
 
-81
-
 82
 
-...
 83
+
 ...
 84
 ...
@@ -692,218 +698,218 @@ Art. 48
 86
 ...
 87
+...
+88
 
 E. Tutela dei condannati, volontaria e inabilitazione
 Art. 49
 
-88
+89
 
 ...
 
 F. Dell’organizzazione della tutela
-(Art. 361 CCS)
-73
-
-89
-
-Art. introdotto dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
-Art. introdotto dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
-75
-Nota marginale modificata dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
-76
-Art. introdotto dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
-77
-Cpv. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
-78
-Art. abrogati dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modifiche: BU 1973,
-201; BU 1978, 25.
-79
-Sottotitolo modificato dalla L 27.6.1973; in vigore dal 1.7.1973 - BU 1973, 201.
-80
-Art. abrogati dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedente modifica: BU 1978,
-25.
-81
-Sottotitolo modificato dalla L 27.6.1973; in vigore dal 1.7.1973 - BU 1973, 201.
-82
-Art. abrogati dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modifiche: BU 1951,
-87; BU 1997, 47.
-83
-Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modifiche: BU 1925,
-19; 1951, 87; BU 1989, 265; BU 1997, 47.
-84
-Art. abrogati dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modifiche: BU 1951,
-87; BU 1997, 47.
-85
-Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; introdotto dalla L 30.9.1996: BU
-1997, 47.
-86
-Art. abrogati dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modifiche: BU 1951,
-87; BU 1997, 47.
-87
-Sottotitolo modificato dalla L 27.6.1973; in vigore dal 1.7.1973 - BU 1973, 201.
-88
-Art. abrogati dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modifiche: BU 1951,
-87; BU 1997, 47.
-89
-Sottotitolo modificato dalla L 27.6.1973; in vigore dal 1.7.1973 - BU 1973, 201.
 74
 
 90
 
+Art. introdotto dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
+Art. introdotto dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
+76
+Nota marginale modificata dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
+77
+Art. introdotto dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
+78
+Cpv. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
+79
+Art. abrogati dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modifiche: BU 1973,
+201; BU 1978, 25.
+80
+Sottotitolo modificato dalla L 27.6.1973; in vigore dal 1.7.1973 - BU 1973, 201.
+81
+Art. abrogati dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedente modifica: BU 1978,
+25.
+82
+Sottotitolo modificato dalla L 27.6.1973; in vigore dal 1.7.1973 - BU 1973, 201.
+83
+Art. abrogati dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modifiche: BU 1951,
+87; BU 1997, 47.
+84
+Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modifiche: BU 1925,
+19; 1951, 87; BU 1989, 265; BU 1997, 47.
+85
+Art. abrogati dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modifiche: BU 1951,
+87; BU 1997, 47.
+86
+Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; introdotto dalla L 30.9.1996: BU
+1997, 47.
+87
+Art. abrogati dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modifiche: BU 1951,
+87; BU 1997, 47.
+88
+Sottotitolo modificato dalla L 27.6.1973; in vigore dal 1.7.1973 - BU 1973, 201.
+89
+Art. abrogati dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modifiche: BU 1951,
+87; BU 1997, 47.
+75
+
+(Art. 361 CCS)
+91
+
 Art. 50
 ...
-91
+92
 Art. 51
 ...
-92
-Art. 52-53 ...
 93
+Art. 52-53 ...
+94
 Art. 54
 ...
-94
+95
 Art. 54a-54b ...
 G. Nomina del tutore, del curatore e dell’assistente
 Art. 55
 Art. 56
 Art. 57
 
-95
-
 96
 
-...
 97
+
 ...
 98
+...
+99
 ...
 H. Amministrazione della tutela
 (Art. 398 e 430 CCS)
 
-99
-
 100
+
+101
 
 Art. 58
 ...
-101
+102
 Art. 59
 ...
-102
-Art. 60-61 ...
 103
+Art. 60-61 ...
+104
 Art. 62
 ...
-104
+105
 Art. 63
 ...
-105
+106
 Art. 64
 ...
-106
+107
 Art. 65
 ...
-107
+108
 Art. 66
 ...
-108
+109
 Art. 67
 ...
-109
+110
 Art. 68
 ...
-110
-Art. 69-73 ...
 111
-Art. 74
-...
-
+Art. 69-73 ...
 90
 
+Sottotitolo modificato dalla L 27.6.1973; in vigore dal 1.7.1973 - BU 1973, 201.
+Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modifiche: BU 1993,
+357 e 359.
+92
+Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedente modifica: BU 1997,
+47.
+93
+Art. abrogati dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367.
+94
+Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modifiche: BU 1925,
+19; BU 1978, 25; BU 1993, 357 e 360; BU 1997, 47.
+95
+Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; introdotto dalla L 30.9.1996: BU
+1997, 47.
+96
+Sottotitolo modificato dalla L 27.6.1973; in vigore dal 1.7.1973 - BU 1973, 201.
+97
+Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modifiche: BU 1925,
+19; BU 1978, 25; BU 1993, 357 e 359; BU 1997, 47.
+98
+Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedente modifica: BU 1925,
+19.
+99
+Art. abrogati dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367.
+100
+Sottotitolo modificato dalla L 27.6.1973; in vigore dal 1.7.1973 - BU 1973, 201.
+101
+Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modifiche: BU 1925,
+19; BU 1993, 357 e 359.
+102
+Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedente modifica: BU 1925,
+19.
+103
+Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modifiche: BU 1993,
+357 e 359.
+104
+Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modifiche: BU 1925,
+19; BU 1993, 357 e 359.
+105
+Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modifiche: BU 1993,
+357 e 359.
+106
+Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modifiche: BU 1925,
+19; BU 1993, 357 e 359.
+107
+Art. abrogato dalla L 17.5.1993; in vigore dal 1.1.1993 - BU 1993, 357; precedente modifica: BU 1925,
+19.
+108
+Art. abrogato dalla L 17.5.1993; in vigore dal 1.1.1993 - BU 1993, 357.
+109
+Art. abrogato dalla L 17.5.1993; in vigore dal 1.1.1993 - BU 1993, 357; precedente modifica: BU 1925,
+19.
+110
+Art. abrogato dalla L 17.5.1993; in vigore dal 1.1.1993 - BU 1993, 357; precedenti modifiche: BU
+1925, 19; BU 1978, 25.
+111
 Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modifiche: BU 1993,
 357 e 359.
 91
-Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedente modifica: BU 1997,
-47.
-92
-Art. abrogati dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367.
-93
-Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modifiche: BU 1925,
-19; BU 1978, 25; BU 1993, 357 e 360; BU 1997, 47.
-94
-Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; introdotto dalla L 30.9.1996: BU
-1997, 47.
-95
-Sottotitolo modificato dalla L 27.6.1973; in vigore dal 1.7.1973 - BU 1973, 201.
-96
-Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modifiche: BU 1925,
-19; BU 1978, 25; BU 1993, 357 e 359; BU 1997, 47.
-97
-Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedente modifica: BU 1925,
-19.
-98
-Art. abrogati dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367.
-99
-Sottotitolo modificato dalla L 27.6.1973; in vigore dal 1.7.1973 - BU 1973, 201.
-100
-Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modifiche: BU 1925,
-19; BU 1993, 357 e 359.
-101
-Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedente modifica: BU 1925,
-19.
-102
-Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modifiche: BU 1993,
-357 e 359.
-103
-Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modifiche: BU 1925,
-19; BU 1993, 357 e 359.
-104
-Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modifiche: BU 1993,
-357 e 359.
-105
-Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modifiche: BU 1925,
-19; BU 1993, 357 e 359.
-106
-Art. abrogato dalla L 17.5.1993; in vigore dal 1.1.1993 - BU 1993, 357; precedente modifica: BU 1925,
-19.
-107
-Art. abrogato dalla L 17.5.1993; in vigore dal 1.1.1993 - BU 1993, 357.
-108
-Art. abrogato dalla L 17.5.1993; in vigore dal 1.1.1993 - BU 1993, 357; precedente modifica: BU 1925,
-19.
-109
-Art. abrogato dalla L 17.5.1993; in vigore dal 1.1.1993 - BU 1993, 357; precedenti modifiche: BU
-1925, 19; BU 1978, 25.
-110
-Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modifiche: BU 1993,
-357 e 359.
 
+Art. 74
 Art. 74a
 
 112
 
 ...
-
 113
+...
+114
 
 I. Asili di famiglia
 (Art. 349 CCS)
 Art. 75
 
-114
+115
 
 ...
 
 TITOLO III
-115
+116
 L. Consultori matrimoniali-familiari
 Principio
-116
+117
 Art. 75a 1Il Cantone riconosce e sussidia i consultori matrimoniali-familiari gestiti da enti privati,
 facilitandone l’istituzione.
 2Qualora l’iniziativa privata non sopperisca adeguatamente alle richieste, il Consiglio di Stato
 istituisce consultori statali, che devono sottostare ai medesimi requisiti di quelli privati.
 Requisiti per il riconoscimento
-117
+118
 Art. 75b 1Per essere riconosciuti dal Cantone, i consultori operanti nel Cantone devono
 garantire:
 la disponibilità di almeno tre operatori matrimoniali-familiari, in possesso di un’adeguata
@@ -918,45 +924,40 @@ la gratuità delle consultazioni degli operatori, fatto salvo l’art. 75c.
 degli operatori, fissa eventuali ulteriori condizioni sul personale e le modalità di lavoro dei
 consultori.
 Gratuità delle consultazioni
-118
+119
 Art. 75c 1La consultazione preliminare è gratuita.
 2Per ulteriori consultazioni il consultorio può richiedere degli emolumenti secondo un tariffario
 approvato dal Dipartimento competente.
 3Per gli utenti che comprovano difficoltà finanziarie serie, le consultazioni sono gratuite.
 Attività
-119
+120
 Art. 75d 1I consultori prestano il loro aiuto ai coniugi in difficoltà e a tutti i membri della famiglia
 per la soluzione dei problemi connessi con la vita comunitaria.
 2I consultori hanno facoltà di provvedere anche alla preparazione al matrimonio e di prestare
 consulenza a fidanzati, conviventi e al coniuge vedovo, separato o divorziato.
 Finanziamento
-120
+121
 Art. 75e I consultori si finanziano con:
 a) fondi propri
 b) tutte le entrate d’esercizio
 c) il contributo globale dello Stato.
 Sussidi per l’esercizio e
 per l’acquisto di arredamento
-121 1
-Art. 75f
-Il finanziamento delle spese d’esercizio, di quelle relative all’arredamento, alle
-attrezzature dei consultori come pure al loro eventuale rinnovamento, delle spese di formazione,
-111
+
+112
 
 Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modifiche: BU 1925,
 19; BU 1978, 25; BU 1982, 111; BU 1993, 357 e 359.
-112
+113
 Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modifiche: BU 1993,
 357 e 359.
-113
-Sottotitolo modificato dalla L 27.6.1973; in vigore dal 1.7.1973 - BU 1973, 201.
 114
+Sottotitolo modificato dalla L 27.6.1973; in vigore dal 1.7.1973 - BU 1973, 201.
+115
 Art. abrogato dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 25 (dal 1.1.2000 al 3.2.2000 R
 provvisorio - BU 1999, 358).
-115
-Titolo introdotto dalla L 16.10.2006; in vigore dal 1.1.2008 - BU 2006, 564.
 116
-Art. introdotto dalla L 16.10.2006; in vigore dal 1.1.2008 - BU 2006, 564.
+Titolo introdotto dalla L 16.10.2006; in vigore dal 1.1.2008 - BU 2006, 564.
 117
 Art. introdotto dalla L 16.10.2006; in vigore dal 1.1.2008 - BU 2006, 564.
 118
@@ -965,7 +966,14 @@ Art. introdotto dalla L 16.10.2006; in vigore dal 1.1.2008 - BU 2006, 564.
 Art. introdotto dalla L 16.10.2006; in vigore dal 1.1.2008 - BU 2006, 564.
 120
 Art. introdotto dalla L 16.10.2006; in vigore dal 1.1.2008 - BU 2006, 564.
+121
+Art. introdotto dalla L 16.10.2006; in vigore dal 1.1.2008 - BU 2006, 564.
 
+122
+
+1Il finanziamento delle spese d’esercizio, di quelle relative all’arredamento, alle
+Art. 75f
+attrezzature dei consultori come pure al loro eventuale rinnovamento, delle spese di formazione,
 aggiornamento e specializzazione dei consulenti matrimoniali è assicurato da tutte le entrate
 d’esercizio nonché dal contributo globale dello Stato.
 2Il sussidio corrisponde ad un contributo globale annuo, calcolato dal Consiglio di Stato sulla base
@@ -973,8 +981,9 @@ dei compiti attribuiti all’ente sussidiato mediante contratto di prestazione e
 3Le spese per il personale sono computabili sulla base delle disposizioni vigenti per gli impiegati
 dello Stato.
 4Il contributo globale è fisso e rimane acquisito all’ente sussidiato. Esso viene versato a rate.
+
 Autorità di vigilanza
-122
+123
 Art. 75g Il Consiglio di Stato è l’autorità di vigilanza superiore sui consultori.
 Capitolo IV
 Delle successioni
@@ -982,13 +991,13 @@ A. Legittima dei fratelli e delle sorelle
 (Art. 472 CCS)
 Art. 76
 
-123
+124
 
 ...
 
 B. Successioni vacanti
 Devoluzione
-124
+125
 Art. 77
 Nei casi contemplati dagli art. 466 e 555 CCS la successione o la frazione di
 successione vacante è devoluta al Cantone.
@@ -1028,17 +1037,17 @@ Il pretore legge il testamento, o lo fa leggere dal notaio, il quale redige l’
 pubblicazione.
 L’istrumento di pubblicazione ed il testamento sono firmati dal pretore, dal notaio e dagli eredi
 presenti.
-IV. Copie alle parti ed all’archivio
-121
-
-Art. introdotto dalla L 16.10.2006; in vigore dal 1.1.2008 - BU 2006, 564.
-Art. introdotto dalla L 16.10.2006; in vigore dal 1.1.2008 - BU 2006, 564.
-123
-Art. abrogato dalla L 23.11.1987; in vigore dal 1.5.1988 - BU 1988, 125.
-124
-Art. modificato dalla L 1.12.1921; in vigore dal 20.1.1922 - BU 1922, 21.
 122
 
+Art. introdotto dalla L 16.10.2006; in vigore dal 1.1.2008 - BU 2006, 564.
+Art. introdotto dalla L 16.10.2006; in vigore dal 1.1.2008 - BU 2006, 564.
+124
+Art. abrogato dalla L 23.11.1987; in vigore dal 1.5.1988 - BU 1988, 125.
+125
+Art. modificato dalla L 1.12.1921; in vigore dal 20.1.1922 - BU 1922, 21.
+123
+
+IV. Copie alle parti ed all’archivio
 Art. 83
 Di tutti i testamenti pubblicati il notaio rilascia una copia all’archivio ed una copia od un
 estratto ad ogni interessato indicatogli dal pretore.
@@ -1062,7 +1071,7 @@ Art. 86
 L’archivio notarile tiene una rubrica ed un ordinamento speciale di tutti i testamenti che
 gli sono notificati.
 VII. Competenze del pretore
-125
+126
 Art. 86a 1Il pretore è competente per:
 a) l’ordine di far l’inventario in caso di sostituzione di erede (490 cpv. 1 CC);
 b) i provvedimenti conservativi per la devoluzione dell’eredità (551 e 555 CC);
@@ -1080,56 +1089,54 @@ k) la nomina dei periti per la divisione (618 cpv. 1 CC).
 2È applicabile la procedura sommaria del codice di procedura civile del 19 dicembre 2008.
 D. Devoluzione dell’eredità
 I. Apposizione dei sigilli
-126
-a. Casi
 127
+a. Casi
+128
 Art. 87
 L’apposizione dei sigilli ha luogo:
 a) se fra gli eredi conosciuti vi siano degli assenti o degli eredi non legalmente rappresentati, o
 dei tutelandi non provveduti di tutore o curatore;
 b) se è ordinata dal pretore a richiesta di uno degli eredi.
 b. Procedura
-128
+129
 Art. 87a 1Il pretore che per disposizione di legge (art. 551 e 552 CC, art. 86a lett. b e art. 87
 della presente legge) o di autorità competente deve apporre i sigilli, vi provvede direttamente o per
 delega.
 2I municipi sono obbligati a notificare immediatamente al pretore la morte delle persone che
 lasciano eredi trovantisi nelle condizioni previste dall’articolo 87 lettera a.
 c. Verbale
-129
+130
 Art. 87b 1Il verbale dell’apposizione dei sigilli deve contenere:
 1. la data e l’ora dell’apposizione;
 2. i motivi dell’apposizione;
 3. l’indicazione delle persone intervenute e del loro domicilio;
 4. la designazione dei locali e dei mobili che vengono sigillati;
-5. una sommaria descrizione degli oggetti che non sono posti sotto sigillo.
-
-125
+126
 
 Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
 Nota marginale modificata dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
-127
-Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
 128
-Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
+Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
 129
 Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
-126
+130
+Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
+127
 
+5. una sommaria descrizione degli oggetti che non sono posti sotto sigillo.
 2Il pretore decide se lasciare agli eredi o ai membri della comunione domestica del defunto l’uso o
-
 la proprietà di qualche mobile reclamato facendone menzione nel verbale ed esige, se lo ritiene
 necessario, garanzie per la consegna.
 3Le chiavi sono custodite dal pretore.
 d. Norma per l’apposizione
-130
+131
 Art. 87c 1Se il pretore trova chiusa la casa dove devono apporsi i sigilli, o se incontra
 opposizione, può ricorrere all’impiego di mezzi coercitivi.
 2Prima di apporre i sigilli il pretore si informa se siano stati sottratti o occultati oggetti, procura di
 riaverli, e non riuscendovi, ne fa menzione nel verbale.
 3Per l’apposizione dei sigilli si serve del bollo d’ufficio.
 e. Rimozione
-131
+132
 Art. 87d 1Le parti interessate o i loro rappresentanti, devono essere citate alla rimozione dei
 sigilli.
 2Il pretore tiene un verbale circostanziato.
@@ -1137,15 +1144,15 @@ sigilli.
 avvenuto accidentalmente oppure per frode e farne menzione nel verbale.
 4Nel caso in cui l’autorità fiscale rimuove i sigilli, è in obbligo di rimetterli, informandone il pretore.
 f. Rimedi di diritto
-132
+133
 Art. 87e Contro le operazioni del pretore sono dati i rimedi di diritto del CPC.
 II. Inventario
 1. Assicurativo
-133
+134
 Art. 88
 L’inventario prescritto dall’articolo 553 CC è ordinato dal pretore.
 1a. Procedura
-134
+135
 Art. 88a 1Per l’erezione dell’inventario (art. 553 CC) il pretore designa un notaio, il quale potrà
 farsi assistere da periti.
 2Nella scelta del notaio il pretore deve attenersi, salvo motivi speciali, alle proposte presentate
@@ -1153,7 +1160,7 @@ concordemente da tutti gli interessati.
 3L’inventario dovrà essere allestito entro il termine assegnato dal pretore. Il termine potrà essere
 prorogato se le circostanze lo richiedono.
 Persone che possono intervenire
-135
+136
 Art. 88b 1Hanno diritto di assistere all’erezione dell’inventario:
 a) il coniuge superstite e il partner registrato superstite;
 b) gli eredi legittimi presunti;
@@ -1162,7 +1169,7 @@ d) l’esecutore testamentario.
 2Il notaio deve avvisare almeno tre giorni prima con lettera raccomandata le persone succitate,
 indicando luogo, giorno ed ora in cui darà inizio alle operazioni.
 Contenuto
-136
+137
 Art. 88c 1L’inventario deve contenere:
 a) l’indicazione dell’autorità che lo ha ordinato;
 b) l’indicazione dell’istante, degli intervenuti, dei citati non comparsi, del notaio e del loro
@@ -1175,23 +1182,22 @@ f) la descrizione e la stima dei semoventi e, su richiesta di parte o per ordine
 beni mobili;
 g) la designazione della quantità e della specie delle monete per il denaro contante;
 h) l’indicazione dei titoli di valore, dei crediti e dei debiti;
-
-130
+131
 
 Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
-Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
-132
 Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
 133
+Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
+134
 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320; precedenti modifiche: BU
 1925, 19; BU 1971, 267.
-134
-Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
 135
 Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
 136
 Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
-131
+137
+Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
+132
 
 i)
 
@@ -1204,13 +1210,13 @@ documenti e degli oggetti inventariati.
 2Se l’inventario non può essere compiuto in una sola seduta, è tenuto in forma di verbale e datato
 e firmato, ad ogni ripresa, dal notaio e dalle parti intervenute.
 Constatazioni necessarie
-137
+138
 Art. 88d 1Gli eredi e i detentori della sostanza da inventariare devono permettere al notaio tutte
 le constatazioni necessarie.
 2In caso di resistenza il notaio può valersi di mezzi coercitivi, ma solo con l’intervento del sindaco o
 di un municipale.
 Giuramento di manifestazione
-138
+139
 Art. 88e 1Ciascuno degli interessati può chiedere che sia deferito il giuramento a coloro che
 prima dell’inventario ebbero in loro potere i beni della successione od abitarono la casa in cui gli
 stessi erano collocati.
@@ -1218,7 +1224,7 @@ stessi erano collocati.
 veduto asportare, né sanno essere stato asportato o nascosto alcun oggetto o valore.
 3Si applicano per il resto le norme sul giuramento di edizione.
 Custodia dei beni
-139 1
+140 1
 Art. 88f
 Le parti o, in difetto di accordo, il pretore ad istanza di una delle parti o del notaio
 designano la persona alla quale vanno consegnati in custodia i mobili, i semoventi, le carte, il
@@ -1228,11 +1234,11 @@ facilmente sottratte, salvo diversa disposizione del pretore.
 3Gli oggetti di rapido deterioramento e di costosa manutenzione sono venduti all’incanto o, per
 espressa autorizzazione del pretore, anche con trattative private.
 Contestazioni
-140
+141
 Art. 88g Se sorge contestazione tra gli interessati circa l’iscrizione nell’inventario di qualche
 oggetto o di qualche pretesa, il notaio fa menzione delle domande e delle osservazioni delle parti.
 Chiusura dell’inventario
-141
+142
 Art. 88h Terminate le operazioni di inventario, il notaio lo chiude e ne dà comunicazione al
 pretore entro quindici giorni.
 2. fiscale
@@ -1243,39 +1249,39 @@ III. ...
 1. ...
 Art. 90
 
-142
+143
 
 Art. 91
 
-143
+144
 
 2. ...
 3. Grida per beneficio d’inventario
 a) contenuto
-144 1
+145 1
 Art. 92
 L’inventario successorale per l’adizione di eredità con beneficio d’inventario (art. 580592 CC) viene eseguito giusta le norme dell’inventario assicurativo. La grida (art. 582 CC) viene
 pubblicata dal pretore ad istanza dell’erede legittimato (art. 580 cpv. 1 CC) o del Consiglio di Stato
 in caso di successione vacante (art. 77 della presente legge) e deve contenere:
 a) il nome, cognome e domicilio del defunto e possibilmente la sua paternità e il luogo di origine;
-137
+138
 
 Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
-Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
-139
 Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
 140
 Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
 141
 Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
 142
-Art. abrogato dalla L 17.2.1971; in vigore dal 1.2.1972 - BU 1971, 267.
+Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
 143
 Art. abrogato dalla L 17.2.1971; in vigore dal 1.2.1972 - BU 1971, 267.
 144
+Art. abrogato dalla L 17.2.1971; in vigore dal 1.2.1972 - BU 1971, 267.
+145
 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320; precedente modifica: BU
 1971, 267.
-138
+139
 
 b)
 
@@ -1297,7 +1303,7 @@ defunto, o nel modo indicato dalle circostanze, tenuto calcolo di tutti gli inte
 Il termine per le contraddizioni è fissato dal pretore, secondo le circostanze ed è di un mese
 almeno dalla prima pubblicazione (582).
 4. invito a deliberare
-145
+146
 Art. 94
 Accertato il passivo e terminate le operazioni di stima, entro il termine fissato o
 prorogato dal pretore, il notaio o l’incaricato alla confezione dell’inventario dichiara che questo è
@@ -1318,7 +1324,7 @@ Le divisioni sono fatte a norma del Codice di procedura civile in quanto non sia
 regolate dal CCS.
 L’autorità competente nel caso dell’art. 609 CCS è l’ufficiale delle esecuzioni.
 Nel caso dell’art. 611 CCS è il notaio designato dalle parti o dal pretore; è applicabile per analogia
-146
+147
 la procedura sommaria secondo il codice di procedura civile del 19 dicembre 2008 (CPC).
 II. Limitazione della divisione
 Art. 97
@@ -1338,25 +1344,25 @@ Disposizioni generali
 (Art. 660a, 660b, 664 e 669 CCS)
 Spostamenti di terreno permanenti
 a) designazione
-147
+148
 Art. 99
 La designazione dei terreni interessati da spostamenti di terreno permanenti (art. 660a
 CCS) avviene a norma della legge sui territori soggetti a pericoli naturali.
-145
+146
 
 Art. modificato dal L 14.1.1925; in vigore dal 30.1.1925 - BU 1925, 19.;
 Frase modificata dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 366.
-147
+148
 Art. modificato dalla L 14.3.1994; in vigore dal 17.5.1994 - BU 1994, 143. Cfr. art. 99b.
-146
+147
 
 b) nuova determinazione confini
-148
+149
 Art. 99a La determinazione, entro il perimetro della zona in movimento permanente, dei nuovi
 confini a norma dell’art. 660b CCS avviene secondo le disposizioni della legge sul raggruppamento
 e la permuta dei terreni, applicabile per analogia.
 Cose di dominio pubblico
-149
+150
 Art. 99b Le cose senza padrone e quelle di dominio pubblico soggette alla sovranità del Cantone
 sono disciplinate dalla legge sul demanio pubblico e da leggi speciali.
 Le cose appartenenti al demanio pubblico dei Comuni, Patriziati, Consorzi, Parrocchie ed altri enti
@@ -1382,7 +1388,7 @@ II. Muri comuni
 1. presunzione di comunione
 Art. 103 Ogni muro che sino alla sua sommità serve di divisione tra edifici, corti o giardini ed
 anche tra fondi della stessa natura ed allo stesso livello si presume comune, se non vi è titolo o
-150
+151
 segno in contrario (302 CCT)
 2. eccezioni:
 a) per segni del muro
@@ -1402,14 +1408,14 @@ quello verso cui sono poste delle morse o altro dei segni indicati nell’art. 1
 e) per dislivello degli edifici
 Art. 108 Se il muro è divisorio di due edifici non egualmente elevati, la parte di muro che
 oltrepassa l’edificio più basso si reputa di ragione del proprietario dell’edificio più elevato,
-148
+149
 
 Art. introdotto dalla L 14.3.1994; in vigore dal 17.5.1994 - BU 1994, 143.
 Corrisponde al vecchio art. 99, modificato dalla L 14.3.1994 - BU 1994, 143; precedenti modifiche: BU
 1969, 153; BU 1987, 221.
-150
+151
 Codice civile del Cantone Ticino del 15.11.1882 - BU 1882, 249.
-149
+150
 
 eccettoché il muro non apparisca fatto in tutta la sua altezza nella primitiva costruzione, salvo
 quanto è disposto nel paragrafo dell’art. 116 (304 CCT).
@@ -1435,7 +1441,7 @@ latrina, fucina, forno, fornello, o riporre concime od altre materie fetenti o c
 distanza di metri tre e mediante un contromuro in calce che impedisca ogni danno al vicino (308
 CCT).
 c) temperamenti
-151
+152
 Art. 113 Impregiudicate le disposizioni dei regolamenti edilizi, il pretore può tuttavia autorizzare i
 lavori previsti nel precedente articolo, ad una distanza minore di quella indicata, qualora essi siano
 fatti a regola d’arte, con materiali appropriati, in modo da escludere qualsiasi nocumento al vicino;
@@ -1467,7 +1473,7 @@ causa della suddetta escavazione e pagando questi danni nel caso che si verifica
 III. Riparazioni obbligatorie
 Art. 118 Venendo a cadere muri o terrapieni o piante da un fondo più elevato sopra il terreno del
 vicino è obbligo del proprietario di ricostruire i muri, togliere ilmateriale e le piante ed il tutto
-151
+152
 
 Art. modificato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 366.
 
@@ -1720,7 +1726,7 @@ in via amministrativa.
 E. Restrizioni di diritto pubblico
 I. ...
 1. ...
-152
+153
 
 Art. 164...
 
@@ -1757,7 +1763,7 @@ imprese di pubblica utilità (art. 711) è applicabile la legge cantonale sull�
 pubblica.
 F. Diritti di passaggio
 I. Norme di esercizio Usi locali
-152
+153
 
 Art. abrogato dalla L 15.1.1940; in vigore dal 1.1.1941 - BU 1940, 241.
 
@@ -1767,7 +1773,7 @@ Nel diritto di condur bestie è compreso l’uso dei carretti a mano e nel dirit
 quello del carro a due o più bestie (297 CCT).
 Per quanto non è previsto da questa disposizione è riservato ogni altro uso e regolamento locale.
 Raccolta di funghi bacche e simili
-153
+154
 Art. 171a
 Le modalità di esercizio, dei limiti e i diritti relativi all’art. 699 CCS sono riservati ai
 Municipi, sentite le Amministrazioni patriziali e in conformità del regolamento cantonale sulla
@@ -1775,7 +1781,7 @@ protezione della flora e della fauna.
 Capitolo III
 Diritti di pegno
 A. Interesse legale
-154
+155
 
 Art. 172 Il tasso massimo dell’interesse per i crediti garantiti da pegno immobiliare è fissato al 10
 (dieci) per cento.
@@ -1796,7 +1802,7 @@ Art. 174 Gli enti sopra menzionati possono costituire in pegno i beni immobili d
 privato nelle forme stabilite dalla legge organica comunale e patriziale.
 I beni pertinenti ai servizi pubblici monopolizzati si ritengono di patrimonio privato.
 3. autorizzazione governativa
-155
+156
 Art. 175 Il Consiglio di Stato può autorizzare il Comune od il Patriziato, ad istanza della
 municipalità od amministrazione, a contrarre mutuo ed a costituire in pegno gli immobili del
 patrimonio privato dell’ente, ancorché non consentiti dai due terzi dei presenti all’assemblea (LOC,
@@ -1819,14 +1825,14 @@ senza determinazione di prezzo;
 precedenti proprietari, anteriormente all’acquisto od alla cessione.
 Nella prima colonna sarà dichiarata la data delle inscrizioni, nella seconda il nome e cognome dei
 creditori, nella terza l’importo dei crediti inscritti.
-153
+154
 
 Art. introdotto dalla L 28.4.1992; in vigore dal 1.1.1995 - BU 1994, 523.
 Art. modificato dalla L 25.2.1992; in vigore dal 3.4.1992 - BU 1992, 129; precedente modifica: BU
 1972, 59.
-155
+156
 Art. modificato dalla L 20.6.1989; in vigore dal 10.10.1989 - BU 1989, 265.
-154
+155
 
 La notificazione dovrà inoltre contenere l’offerta, in nome del compratore o concessionario, di
 pagare il prezzo od il valore dichiarato ai creditori aventi grado utile, e la dichiarazione di
@@ -1866,15 +1872,15 @@ f) desistenza
 Art. 182 La desistenza del creditore che lo ha richiesto non può impedire l’incanto, eccetto che vi
 annuiscano tutti i creditori inscritti.
 III. Ipoteca legale
-156
-1. Principio
 157
+1. Principio
+158
 Art. 183 I crediti di diritto pubblico cantonale a favore dello Stato, dei Comuni, delle corporazioni,
 dei consorzi e di altri enti di diritto pubblico cantonale aventi una relazione particolare con immobili
 siti nel Cantone, sono assistiti da ipoteca legale di diritto pubblico solo se il diritto cantonale lo
 prevede; a meno che esso disponga diversamente, valgono le disposizioni che seguono.
 2. Oggetto e iscrizione dell’ipoteca legale
-158
+159
 1L’ipoteca legale sorge unitamente al credito da essa garantito, indipendentemente
 Art. 183a
 dall’iscrizione nel registro fondiario, e grava l’immobile al quale essa si riferisce. In presenza di più
@@ -1887,31 +1893,31 @@ capoverso 2 CC.
 fondiario.
 4L’ipoteca legale prevale sugli altri pegni solamente nei casi previsti espressamente dalla legge. I
 pegni che prevalgono su tutti gli altri, tra di loro occupano il medesimo rango. Le altre ipoteche
-156
+157
 
 Nota marginale modificata dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 467.
 Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 467; precedenti modifiche: BU
 1925, 19; BU 1988, 216.
-158
+159
 Art. introdotto dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 467.
-157
+158
 
 legali ottengono il grado a dipendenza della loro costituzione; esse avanzano di grado a
 dipendenza dell’estinzione di un diritto reale anteriore.
 3. Effetti
-159
+160
 1L’iscrizione dell’ipoteca legale di diritto pubblico non rende imprescrittibile il credito
 Art. 183b
 garantito. Per il resto valgono le disposizioni del CC.
 2Qualora il debitore non si identifichi con il proprietario del pegno, egli non potrà invocare l’articolo
 41 capoverso 1bis della legge federale dell’11 aprile 1889 sulla esecuzione e sul fallimento.
 4. Estinzione
-160
+161
 Art. 183c
 Se il credito si estingue mediante ammortamento, prescrizione condono o in altro
 modo, decade in ogni caso anche la relativa ipoteca.
 5. Costituzione
-161
+162
 1Chi fa valere un’ipoteca legale, oppure vuole impedirne l’estinzione mediante
 Art. 183d
 iscrizione a registro fondiario, deve emanare una decisione di diritto impugnabile contenente tutti
@@ -1921,7 +1927,7 @@ legge che la prevede.
 In caso di ricorso, essa può essere comunque iscritta nel registro fondiario, indipendentemente
 dall’effetto sospensivo dello stesso.
 6. Radiazione
-162
+163
 1L’annotazione e l’iscrizione dell’ipoteca legale vengono radiate su autorizzazione
 Art. 183e
 dell’avente diritto, rispettivamente del giudice competente. L’autorità è tenuta a chiedere la
@@ -1929,14 +1935,14 @@ radiazione di ipoteche legali divenute prive di oggetto.
 2Chi fa valere un interesse legittimo, può esigere di cancellare l’ipoteca legale. In caso di rifiuto,
 l’autorità competente deve emanare una decisione suscettibile di ricorso entro il termine di 30
 giorni.
-163
+164
 
 Art. 183f …
 IV.
 a)
 Art. 184
 
-164
+165
 
 …
 
@@ -1947,13 +1953,13 @@ C. Pegno mobiliare
 I. Pegno sul bestiame
 Art. 186 Le operazioni di pegno sul bestiame senza trasferimento del possesso (885) potranno
 essere fatte solo dalla Banca dello Stato e dagli istituti di prestito e dalle società cooperative a ciò
-165
+166
 specialmente autorizzate dal Consiglio di Stato
 La concessione conferisce la privativa dell’esercizio nel territorio per il quale essa è fatta.
 I consorzi di allevamento e le società di assicurazione del bestiame saranno prese in ispeciale
 considerazione.
 II. Istituti di prestito a pegno
-166
+167
 1. autorizzazione
 Art. 187 L‘autorizzazione ad esercitare un istituto di prestito a pegno (907-915) è data dal
 Consiglio di Stato, sotto riserva della istituzione dell’esercizio di stato.
@@ -1961,43 +1967,39 @@ Tali istituti sono obbligati a tenere una contabilità da cui risulti il princip
 loro operazione di pegno.
 Il Consiglio di Stato fissa mediante regolamento i requisiti per il rilascio dell'autorizzazione e le
 condizioni per la revoca della stessa, le disposizioni circa l'esercizio del prestito a pegno, le
-159
+160
 
 Art. introdotto dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 467.
-Art. introdotto dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 467.
-161
 Art. introdotto dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 467.
 162
 Art. introdotto dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 467.
 163
-Art. abrogato dalla L 14.10.2013; in vigore dal 6.12.2013 - BU 2013, 499.
+Art. introdotto dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 467.
 164
-Art. abrogato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 467.
+Art. abrogato dalla L 14.10.2013; in vigore dal 6.12.2013 - BU 2013, 499.
 165
-Cpv. modificato dal L 14.1.1925; in vigore dal 30.1.1925 - BU 1925, 19.
+Art. abrogato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 467.
 166
+Cpv. modificato dal L 14.1.1925; in vigore dal 30.1.1925 - BU 1925, 19.
+167
 Nota marginale modificata dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
-160
+161
 
 esigenze della contabilità e le relative modalità di controllo, la vigilanza da parte del Dipartimento
 competente, le misure disciplinari, la tassa di autorizzazione, per un massimo di fr. 1000.- e la
-167
-tassa annua di esercizio, per un massimo di fr. 500.-.
 168
-
+tassa annua di esercizio, per un massimo di fr. 500.-.
+2. Ricorso
+169
 Art. 187a
 Contro ogni decisione del Consiglio di Stato e del Dipartimento competente in
-materia di prestito a pegno è dato ricorso al Tribunale cantonale amministrativo entro quindici
-giorni.
+materia di prestito a pegno è dato ricorso al Tribunale cantonale amministrativo.
 2. incanti
 Art. 188
-
-La vendita degli oggetti (910) avviene a mezzo dell’ufficio delle esecuzioni.
-
-3. ...
 Art. 189
 
-169
+La vendita degli oggetti (910) avviene a mezzo dell’ufficio delle esecuzioni.
+170
 
 ...
 
@@ -2008,7 +2010,7 @@ A. Azioni possessorie
 I. ...
 Art. 190
 
-170
+171
 
 ...
 
@@ -2027,7 +2029,7 @@ Eccezionalmente la liquidazione del danno può essere rinviata a nuovo giudizio.
 IV. ...
 Art. 193
 
-171
+172
 
 ...
 
@@ -2038,7 +2040,7 @@ transitorie saranno regolate da speciali decreti legislativi.
 TITOLO IV
 delle obbligazioni
 I. Responsabilità dei funzionari
-172
+173
 Art. 195 La responsabilità degli enti pubblici e degli agenti pubblici è regolata da una legge
 speciale.
 II. Incanti pubblici
@@ -2048,31 +2050,32 @@ prescritti dalla legge devono essere preceduti da sufficienti pubblicazioni, sec
 dell’affare ed avvengono a mezzo di usciere.
 Quando la vendita esiga l’atto pubblico, l’avviso degli incanti deve aver luogo a mezzo del Foglio
 ufficiale e mediante affissione all’albo del comune dove si trovano i beni e dei due viciniori.
-167
+168
 
 Cpv. modificato dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
-Art. introdotto dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
-169
-Art. abrogato dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
+Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 473; precedente modifica: BU
+1997, 47.
 170
-Art. abrogato dalla L 17.2.1971; in vigore dal 1.2.1972 - BU 1971, 267.
+Art. abrogato dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
 171
 Art. abrogato dalla L 17.2.1971; in vigore dal 1.2.1972 - BU 1971, 267.
 172
+Art. abrogato dalla L 17.2.1971; in vigore dal 1.2.1972 - BU 1971, 267.
+173
 Art. modificato dalla L 24.10.1988; in vigore dal 1.1.1990 - BU 1989, 337.
-168
+169
 
 2. ...
 Art. 197
 
-173
+174
 
 ...
 
 III. ...
 Art. 197bis
 
-174
+175
 
 ...
 
@@ -2085,7 +2088,7 @@ legge saranno proseguite e decise colle norme della legge 26 gennaio 1903.
 II. Regime dei beni
 1. regime legale anteriore al 1° gennaio 1912
 a) conservazione di fronte ai terzi
-175
+176
 Art. 199 I coniugi sposati, senza convenzione matrimoniale che intendono rendere opponibile ai
 terzi il loro precedente regime di beni, devono fare insieme, anteriormente al 1° gennaio 1912,
 un’analoga dichiarazione scritta all’Ufficio dei registri del loro domicilio per l’iscrizione nel registro
@@ -2100,7 +2103,7 @@ conchiuse prima dell’entrata in vigore del CCS, nel senso dell’art. 10 del T
 comunicarle, anteriormente al 1° gennaio 1912, all’ufficio dei registri del loro domicilio per
 l’iscrizione nel registro dei beni matrimoniali.
 3. controversie circa il regime anteriore
-176
+177
 Art. 201a
 La competenza per giudicare in merito a controversie fra coniugi che mantengono
 il regime matrimoniale del diritto anteriore (art. 9 e) e 10 b) Tit. Fin. CC) è demandata al giudice
@@ -2126,25 +2129,25 @@ municipalità da parte del curatore.
 In tutti i casi previsti dall’art. 290 CCS, la delegazione tutoria si fa consegnare un inventario della
 sostanza dei figli.
 Il Consiglio di Stato provvederà per l’esecuzione di questo articolo.
-173
+174
 
 Art. abrogato dalla LF 21.12.1937 (CPS); in vigore dal 1.1.1942 - RS 311.0
 Art. abrogato dalla L 9.11.1992; in vigore dal 22.12.1992 - BU 1992, 415; introdotto dal DL 15.6.1937 BU 1937, 205.
-175
-Art. modificato dalla L 23.11.1987; in vigore dal 1.5.1988 - BU 1988, 125.
 176
+Art. modificato dalla L 23.11.1987; in vigore dal 1.5.1988 - BU 1988, 125.
+177
 Art. introdotto dalla L 23.11.1987; in vigore dal 1.5.1988 - BU 1988, 125.
-174
+175
 
 B. Diritti reali ed ipoteche preesistenti
 Art. 205
 
-177
+178
 
 ...
 
 Riscatto
-178
+179
 Art. 206 Qualora una parte di edificio non abbia i requisiti dell’art. 712 b del Codice civile
 svizzero, abbia inoltre un valore di poca entità e rappresenti per il suo proprietario un’utilità minima,
 il proprietario della parte principale può domandarne all’ufficiale del registro fondiario il riscatto al
@@ -2154,7 +2157,7 @@ e dopo aver proceduto ad un esperimento di conciliazione. La decisione dell’uf
 fondiario può essere impugnata entro 30 giorni davanti al Pretore che giudica secondo la
 procedura stabilita dagli art. 361 - 372 del Codice di procedura civile. È esclusa la competenza del
 Giudice di pace: è riservata quella del Tribunale di appello come agli art. 302 - 305 del Codice di
-179
+180
 procedura civile.
 Il riscatto non può essere chiesto dopo che sia stato effettuato l’adeguamento della proprietà per
 piani originaria.
@@ -2196,20 +2199,20 @@ efficacia e renderanno imprescrittibile il credito che garantiscono senza bisogn
 §. Le delegazioni emesse dagli Istituti di credito prima dell’entrata in vigore del CCS, sotto forma di
 obbligazioni ipotecarie rappresentanti delle quote determinate in un prestito ipotecario unico, sono
 parificate in genere ai titoli di prestito con garanzia immobiliare disciplinati dagli art. 875 CCS e
-180
+181
 seguenti con le conseguenze previste dall’art. 33 del titolo finale del Codice stesso
-177
+178
 
 Art. abrogato dalla L 20.4.1966; in vigore dal 1.7.1966 - BU 1966, 365.
 Art. modificato dalla L 20.4.1966; in vigore dal 1.7.1966 - BU 1966, 365.
-179
-Cpv. modificato dalla L 20.4.1966; in vigore dal 1.7.1966 - BU 1966, 365.
 180
+Cpv. modificato dalla L 20.4.1966; in vigore dal 1.7.1966 - BU 1966, 365.
+181
 Cpv. introdotto dal DL 6.7.1916; in vigore dal 10.10.1916 - BU 1916, 109.
-178
+179
 
 2. posti di pegno
-181
+182
 Art. 213 I creditori garantiti da ipoteche costituite prima dell’entrata in vigore del CCS,
 conservano il diritto di subentrare nel grado delle ipoteche precedenti.
 Questo diritto sarà annotato d’ufficio nel registro fondiario.
@@ -2237,14 +2240,14 @@ c. la legge sullo stato civile e sul matrimonio del 4 dicembre 1878;
 d. la legge ipotecaria 21 ottobre 1891;
 e. ed ogni altra incompatibile od in contraddizione colla presente.
 Art. 218 La presente legge di natura urgente, riservata, in quanto necessaria, la ratifica del
-182
+183
 Consiglio federale, entra in vigore col 1° gennaio 1912 ad eccezione degli art. 199 e 201 che
 entrano in vigore col 1° luglio 1911.
 
 Pubblicata nel BU 1911, 69.
 
-181
 182
+183
 
 Art. modificato dal DL 1.12.1916; in vigore dal 19.12.1916 - BU 1916, 166.
 Art. modificato dal DL 1.12.1916; in vigore dal 19.12.1916 - BU 1916, 166.
