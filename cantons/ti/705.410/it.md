@@ -1,17 +1,18 @@
 ---
 jurisdiction: "TI"
 number: "705.410"
-title: "Regolamento di applicazione della Legge cantonale sull’esercizio delle professioni di ingegnere e di architetto"
+title: "Regolamento di applicazione della legge cantonale sull’esercizio delle professioni di ingegnere e di architetto"
 lang: "it"
-version: "2009-02-06"
-source: "https://www.lexfind.ch/tolv/113146/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/113151/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20926"
 format: "pdf"
 ---
 
-7.1.5.1.1
+705.410
+
 Regolamento
-di applicazione della Legge cantonale sull’esercizio
+di applicazione della legge cantonale sull’esercizio
 delle professioni di ingegnere e di architetto
 (del 5 luglio 2005)
 IL CONSIGLIO DI STATO
@@ -33,8 +34,7 @@ al REG (art. 5 cpv. 1 lett. c e d Lepia) o degli atti attestanti il diritto ad e
 professione in base ad un diritto acquisito (art. 5 cpv. 2 Lepia);
 d) certificati in originale che attestino il possesso dei requisiti personali di cui all’art. 6 Lepia
 (estratto dal casellario giudiziale e attestazione dell’Ufficio di esecuzione del domicilio o
-1
-sede).
+sede).1
 2Il Consiglio dell’OTIA può inoltre richiedere la presentazione di ogni ulteriore documento ritenuto
 utile per valutare l’adempimento dei requisiti professionali e personali, segnatamente ai fini della
 verifica dell’equivalenza dei requisiti di coloro che provengono da altri Cantoni o Stati (art. 7
@@ -68,9 +68,9 @@ Gruppi professionali
 1
 
 Lett. modificata dal R 3.2.2009; in vigore dal 6.2.2009 - BU 2009, 57.
-
 1
 
+705.410
 1I gruppi professionali sono così definiti:
 Art. 4
 architettura
@@ -112,9 +112,9 @@ carico del Cantone.
 comunicate al Consiglio dell’OTIA.
 4La Commissione di vigilanza può dotarsi di un proprio regolamento di funzionamento.
 b) assenze, astensione e ricusa
-1Per l’astensione e la ricusa vale quanto disposto dall’art. 32 della Legge di procedura
+1Per l’astensione e la ricusa si applicano gli art. 50 e seguenti della legge sulla
 Art. 10
-per le cause amministrative.
+procedura amministrativa del 24 settembre 2013.2
 2La cognizione dei motivi di astensione e di ricusa spetta alla Commissione di vigilanza composta
 dai membri non ricusati e non astenuti. Se è ricusata l’intera Commissione, il Consiglio di Stato ne
 istituisce una straordinaria, con due giuristi e tre ulteriori membri, questi ultimi proposti dal
@@ -131,13 +131,19 @@ dispongono pure dei requisiti per il rilascio dell’autorizzazione:
 a) nei settori delle installazioni elettriche, degli impianti sanitari e di riscaldamento coloro che, al
 momento dell’entrata in vigore della Lepia, erano in possesso di un diploma professionale
 superiore (maestria) rilasciato in conformità all’art. 55 cpv. 2 della Legge federale sulla
-formazione professionale, con almeno tre anni di pratica presso un ufficio pubblico o privato
-del ramo dopo il conseguimento del diploma;
 
 2
 
+2
+
+Cpv. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 118.
+
+705.410
+
 b)
 
+formazione professionale, con almeno tre anni di pratica presso un ufficio pubblico o privato
+del ramo dopo il conseguimento del diploma;
 nei settori del condizionamento, della ventilazione e della refrigerazione coloro che, al
 momento dell’entrata in vigore della Lepia, esercitavano la professione quali titolari o
 contitolari di studi da almeno dieci anni.
@@ -149,13 +155,10 @@ delle professioni di ingegnere e di architetto del 12 dicembre 1990.
 Entrata in vigore
 Art. 13
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-2
-esecutivi ed entra immediatamente in vigore.
-
+esecutivi ed entra immediatamente in vigore.3
 Pubblicato nel BU 2005, 213.
 
-2
+3
 
 Entrata in vigore: 8 luglio 2005 - BU 2005, 207.
-
 3
