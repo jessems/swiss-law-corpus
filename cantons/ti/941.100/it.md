@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "941.100"
 title: "Legge sul turismo"
 lang: "it"
-version: "2013-02-01"
-source: "https://www.lexfind.ch/tolv/111138/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/111141/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20697"
 format: "pdf"
 ---
@@ -68,8 +68,6 @@ l’ETT, provvede su domanda o d’ufficio alla loro fusione;
 1
 
 Lett. modificata dalla L 26.1.2010; in vigore dal 23.3.2010 - BU 2010, 118.
-
-1
 
 l)
 
@@ -142,8 +140,6 @@ Lett. abrogata dalla L 26.1.2010; in vigore dal 23.3.2010 - BU 2010, 118.
 4
 Lett. modificata dalla L 20.10.2010; in vigore dal 1.1.2011 - BU 2010, 520.
 3
-
-2
 
 b)
 c)
@@ -227,8 +223,6 @@ Lett. modificata dalla L 18.12.2003; in vigore dal 1.1.2004 - BU 2004, 66; prece
 Lett. abrogata dalla L 20.10.2010; in vigore dal 1.1.2011 - BU 2010, 520.
 6
 
-3
-
 Fondo di funzionamento
 11
 1L’ETT e gli ETL costituiscono e gestiscono un fondo di funzionamento a cui possono
@@ -294,13 +288,11 @@ h) il personale addetto ai lavori pubblici o privati quando pernotta in dormitor
 Art. modificato dalla L 20.10.2010; in vigore dal 1.1.2011 - BU 2010, 520.
 Cpv. modificato dalla L 20.10.2010; in vigore dal 1.1.2011 - BU 2010, 520.
 
-4
+2L’ETT,
 
 sentito il preavviso degli ETL interessati, può inoltre accordare l’esenzione in casi
 particolari, quando risulta evidente che il motivo del soggiorno dell’ospite non è preminentemente
 turistico.
-2L’ETT,
-
 f. importo annuale fisso e obbligatorio
 per appartamenti e case di vacanza
 1I proprietari di appartamenti o di case di vacanza, così come i membri delle loro
@@ -362,8 +354,6 @@ Cpv. modificato dalla L 1.6.2010; in vigore dal 1.4.2011 - BU 2011, 142; precede
 15
 Cpv. abrogato dalla L 19.9.2000; in vigore dal 1.4.2000 - BU 2000, 335.
 14
-
-5
 
 1Lo Stato può concedere sussidi per investimenti ed attività, che non siano di
 Art. 22
@@ -434,8 +424,6 @@ Cpv. introdotto dalla L 17.12.2008; in vigore dal 1.4.2009 - BU 2009, 172.
 Art. modificato dalla L 26.1.2010; in vigore dal 23.3.2010 - BU 2010, 118.
 17
 
-6
-
 2Essa
 
 è accordata quando il beneficiario non può dare altre garanzie oppure quando dette
@@ -493,24 +481,25 @@ Esecuzione forzata
 Art. 38
 La decisione di tassazione cresciuta in giudicato costituisce titolo di riconoscimento di
 debito ai sensi dell’art. 82 della Legge sulle esecuzioni e sul fallimento.
-Vie di ricorso
-
+Rimedi di diritto
 19
+
+22
 
 Cpv. modificato dalla L 26.1.2010; in vigore dal 23.3.2010 - BU 2010, 118.
 Cpv. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 474.
 21
 Art. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 260.
+22
+Nota marginale modificata dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 478.
 20
 
-7
+23
 
-1Contro le decisioni degli enti, escluse quelle relative ai rapporti di lavoro, è dato ricorso
+1Contro le decisioni di diritto amministrativo degli enti è dato ricorso al Tribunale
 Art. 39
-al Consiglio di Stato.
-2Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.
-3Le contestazioni riguardanti i rapporti di lavoro negli enti turistici sono sottoposte alla procedura
-civile.
+cantonale amministrativo.
+2Le controversie riguardanti i rapporti di lavoro sottostanno alla giurisdizione civile.
 
 Capitolo secondo
 Disposizioni abrogative e finali
@@ -523,12 +512,12 @@ Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è
 Art. 41
 pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa la data di entrata in vigore.22
+2Il Consiglio di Stato ne fissa la data di entrata in vigore.24
 
 Pubblicata nel BU 1999, 323.
 
-22
+23
+24
 
+Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 478.
 Entrata in vigore: 1° gennaio 2000 - BU 1999, 330.
-
-8
