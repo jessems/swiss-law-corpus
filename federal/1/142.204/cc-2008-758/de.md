@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/758"
 title: "Verordnung vom 22. Oktober 2008 über die Einreise und die Visumerteilung (VEV)"
 short: "VEV"
 lang: "de"
-version: "2013-10-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20131018/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20131018-de-pdf-a.pdf"
+version: "2014-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20140301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20140301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 142.204
 
 (VEV)
-vom 22. Oktober 2008 (Stand am 18. Oktober 2013)
+vom 22. Oktober 2008 (Stand am 1. März 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 16. Dezember 20051 über die Ausländerinnen
@@ -62,7 +62,7 @@ Fassung gemäss Ziff. I der V vom 14. Aug. 2013, in Kraft seit 18. Okt. 2013
 
 142.204
 
-Bürgerrecht. Niederlassung und Aufenthalt
+Migration
 
 guthaben, mit einer Verpflichtungserklärung, einer Reisekrankenversicherung oder
 einer anderen Sicherheit (Art. 7–11) erbracht werden.4
@@ -133,7 +133,7 @@ Verordnung (EG) Nr. 810/2009 des Europäischen Parlaments und des Rates vom
 Fassung gemäss Ziff. I der V vom 14. Aug. 2013, in Kraft seit 18. Okt. 2013
 (AS 2013 2733).
 
-Einreise und Visumerteilung
+Einreise und Visumerteilung. V
 
 d.
 
@@ -205,9 +205,9 @@ Verordnung (EG) Nr. 539/2001 des Rates vom 15. März 2001 zur Aufstellung der Li
 der Drittländer, deren Staatsangehörige beim Überschreiten der Aussengrenzen im Besitz
 eines Visums sein müssen, sowie der Liste der Drittländer, deren Staatsangehörige von
 dieser Visumpflicht befreit sind, ABl. L 81 vom 21.3.2001, S. 1; zuletzt geändert durch
-Verordnung (EU) Nr. 610/2013, ABl. L 182 vom 29.6.2013, S. 1.
-Fassung gemäss Ziff. I der V vom 14. Aug. 2013, in Kraft seit 18. Okt. 2013
-(AS 2013 2733).
+Verordnung (EU) Nr. 1289/2013, ABl. L 347 vom 20.12.2013, S. 74.
+Fassung gemäss Ziff. I der V vom 19. Febr. 2014, in Kraft seit 1. März 2014
+(AS 2014 491).
 Diese Abk. sind in Anhang 1 aufgeführt.
 Siehe Fussnote zu Art. 2 Abs. 1.
 
@@ -215,7 +215,7 @@ Siehe Fussnote zu Art. 2 Abs. 1.
 
 142.204
 
-Bürgerrecht. Niederlassung und Aufenthalt
+Migration
 
 steht, die von der zuständigen Behörde des betreffenden Staats nach dem
 Beschluss 94/795/JI17 ausgestellt beziehungsweise beglaubigt wurde;
@@ -278,7 +278,7 @@ SR 0.142.40
 Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
 (AS 2012 4891).
 
-Einreise und Visumerteilung
+Einreise und Visumerteilung. V
 
 142.204
 
@@ -356,7 +356,7 @@ Fassung gemäss Ziff. I der V vom 4. Juli 2012, in Kraft seit 23. Juli 2012
 
 142.204
 
-Bürgerrecht. Niederlassung und Aufenthalt
+Migration
 
 a.31 Inhaberinnen und Inhaber eines von einem EU- oder EFTA-Mitgliedstaat
 erteilten gültigen Aufenthaltstitels;
@@ -417,7 +417,7 @@ Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 5. April 2010
 Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 5. April 2010
 (AS 2010 1205).
 
-Einreise und Visumerteilung
+Einreise und Visumerteilung. V
 
 142.204
 
@@ -496,7 +496,7 @@ Eingefügt durch Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
 
 142.204
 
-Bürgerrecht. Niederlassung und Aufenthalt
+Migration
 
 4 Die während der Dauer der Verpflichtung entstandenen ungedeckten Kosten kön-
 
@@ -574,7 +574,7 @@ Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
 Eingefügt durch Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
 (AS 2012 4891).
 
-Einreise und Visumerteilung
+Einreise und Visumerteilung. V
 
 142.204
 
@@ -673,7 +673,7 @@ Aufgehoben durch Ziff. I der V vom 12. März 2010, mit Wirkung seit 5. April 201
 142.204
 c.
 
-Bürgerrecht. Niederlassung und Aufenthalt
+Migration
 
 begründete Zweifel an der Identität der Gesuchstellerin oder des Gesuchstellers oder am Aufenthaltszweck bestehen;
 
@@ -739,7 +739,7 @@ Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012 (AS 2012 4891).
 Eingefügt durch Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
 (AS 2012 4891).
 
-Einreise und Visumerteilung
+Einreise und Visumerteilung. V
 
 Art. 13
 
@@ -809,7 +809,7 @@ Eingefügt durch Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
 142.204
 Art. 14
 
-Bürgerrecht. Niederlassung und Aufenthalt
+Migration
 
 Visumverfahren
 
@@ -876,7 +876,7 @@ Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
 (AS 2012 4891).
 Siehe Fussnote zu Art. 3 Abs. 2.
 
-Einreise und Visumerteilung
+Einreise und Visumerteilung. V
 
 Art. 15a86
 
@@ -950,7 +950,7 @@ ABl. L 243 vom 15.9.2009, S. 1.
 142.204
 Art. 16
 
-Bürgerrecht. Niederlassung und Aufenthalt
+Migration
 
 Festgelegter Aufenthaltszweck
 
@@ -1018,7 +1018,7 @@ Fassung gemäss Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5763).
 SR 631.0
 
-Einreise und Visumerteilung
+Einreise und Visumerteilung. V
 
 Art. 21
 
@@ -1095,7 +1095,7 @@ Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
 
 142.204
 
-Bürgerrecht. Niederlassung und Aufenthalt
+Migration
 
 Art. 24104
 
@@ -1167,7 +1167,7 @@ die Einführung von kostendeckenden Pauschalen anstelle der Lebenshaltungs- und 
 Aufgehoben durch Ziff. I der V vom 14. Sept. 2012, mit Wirkung seit 1. Okt. 2012
 (AS 2012 4891).
 
-Einreise und Visumerteilung
+Einreise und Visumerteilung. V
 
 142.204
 
@@ -1233,7 +1233,7 @@ Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
 142.204
 Art. 29107
 
-Bürgerrecht. Niederlassung und Aufenthalt
+Migration
 
 Für die Kontrolle der Einreisevoraussetzungen zuständige Behörden
 
@@ -1302,7 +1302,7 @@ Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
 
 18
 
-Einreise und Visumerteilung
+Einreise und Visumerteilung. V
 
 Art. 31111
 
@@ -1381,7 +1381,7 @@ Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 5. April 2010
 
 142.204
 
-Bürgerrecht. Niederlassung und Aufenthalt
+Migration
 
 berücksichtigt dabei die völkerrechtlichen Verpflichtungen sowie die Gesamtheit der
 Beziehungen der Schweiz zu den betroffenen Staaten.118
@@ -1451,7 +1451,7 @@ Siehe Fussnote zu Art. 5 Abs. 1 Bst. a.
 SR 361.0
 SR 362.0
 
-Einreise und Visumerteilung
+Einreise und Visumerteilung. V
 
 142.204
 
@@ -1535,7 +1535,7 @@ Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
 
 142.204
 
-Bürgerrecht. Niederlassung und Aufenthalt
+Migration
 
 e.
 
@@ -1619,7 +1619,7 @@ kantonalen Datenschutzgesetz.
 
 22
 
-Einreise und Visumerteilung
+Einreise und Visumerteilung. V
 
 142.204
 
@@ -1687,7 +1687,7 @@ AS 2011 6093 Art. 29 Abs. 1]. Siehe heute: die Bundesinformatikverordnung vom
 142.204
 Art. 46
 
-Bürgerrecht. Niederlassung und Aufenthalt
+Migration
 
 Inhalt des Gesichtserkennungssystems
 
@@ -1768,7 +1768,7 @@ Daten.
 
 24
 
-Einreise und Visumerteilung
+Einreise und Visumerteilung. V
 
 142.204
 
@@ -1842,7 +1842,7 @@ Eingefügt durch Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
 
 142.204
 
-Bürgerrecht. Niederlassung und Aufenthalt
+Migration
 
 Staaten Abkommen über den Einsatz von Dokumentenberaterinnen und -beratern
 (Art. 100a Abs. 3 AuG) abschliessen.
@@ -1909,7 +1909,7 @@ Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
 
 26
 
-Einreise und Visumerteilung
+Einreise und Visumerteilung. V
 
 Art. 53d133
 
@@ -1971,7 +1971,7 @@ Eingefügt durch Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
 
 142.204
 
-Bürgerrecht. Niederlassung und Aufenthalt
+Migration
 
 12. Abschnitt: Schlussbestimmungen
 Art. 55
@@ -2005,7 +2005,7 @@ Diese Verordnung tritt am 12. Dezember 2008 in Kraft.
 [AS 2007 5537 6657 Anhang Ziff. 3]
 Die Änderung kann unter AS 2008 5441 konsultiert werden.
 
-Einreise und Visumerteilung
+Einreise und Visumerteilung. V
 
 142.204
 Anhang 1
@@ -2062,4 +2062,4 @@ SR 0.362.311
 
 30
 
-Bürgerrecht. Niederlassung und Aufenthalt
+Migration
