@@ -5,246 +5,199 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/342"
 title: "Bundesgesetz vom 24. März 2000 über die Lärmsanierung der Eisenbahnen (BGLE)"
 short: "BGLE"
 lang: "de"
-version: "2000-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/342/20001001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-342-20001001-de-pdf-a.pdf"
-format: "pdf"
+version: "2014-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/342/20140301/de/xml/fedlex-data-admin-ch-eli-cc-2000-342-20140301-de-xml-5.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über die Lärmsanierung der Eisenbahnen
-
 742.144
 
-vom 24. März 2000 (Stand am 12. September 2000)
+Bundesgesetz<br>über die Lärmsanierung der Eisenbahnen
+
+(BGLE)[^1]
+
+vom 24. März 2000 (Stand am 1. März 2014)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 74 und 87 der Bundesverfassung1,
-nach Einsicht in die Botschaft des Bundesrates vom 1. März 19992,
+
+gestützt auf die Artikel 74 und 87 der Bundesverfassung[^2], <br>nach Einsicht in die Botschaft des Bundesrates vom 1. März 1999[^3],
+
 beschliesst:
 
-1. Kapitel: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen[^4]
 
-Gegenstand
+###### Art. 1[^5] Gegenstand
 
-1 Dieses Gesetz regelt in Ergänzung zum Umweltschutzgesetz vom 7. Oktober 19833
+<sup>1</sup>
 
-die Lärmsanierung der Eisenbahnen.
-2 Der Lärmschutz soll erreicht werden durch:
+Dieses Gesetz regelt in Ergänzung zum Umweltschutzgesetz vom 7. Oktober 1983[^6] die Lärmsanierung der Eisenbahnen durch Massnahmen:
 
-a.
+- a. an Schienenfahrzeugen;
+- b. an der Fahrbahn;
+- c. auf dem Ausbreitungsweg des Schalls;
+- d. an bestehenden Gebäuden.
 
-technische Massnahmen zur Begrenzung der Emissionen von Schienenfahrzeugen;
+<sup>2</sup> Es regelt zudem die Investitionsförderung für besonders lärmarme Technologien und die Ressortforschung im Eisenbahnbereich.
 
-b.
+###### Art. 2 Prioritäten
 
-bauliche Massnahmen zur Begrenzung der Emissionen bestehender ortsfester
-Eisenbahnanlagen;
+<sup>1</sup> Der Lärmschutz soll in erster Linie durch Massnahmen an Schienenfahrzeugen und an der Fahrbahn erreicht werden.[^7]
 
-c.
+<sup>2</sup> Soweit die Massnahmen gemäss Absatz 1 nicht ausreichen, sind Massnahmen auf dem Ausbreitungsweg des Schalls zu treffen.[^8]
 
-Schallschutzmassnahmen an bestehenden Gebäuden.
+<sup>3</sup> Massnahmen nach den Absätzen 1 und 2 sollen netzweit mindestens zwei Drittel der schädlichem oder lästigem Lärm ausgesetzten Bevölkerung vor diesem Lärm schützen. Das restliche Drittel der Bevölkerung ist durch Schallschutzmassnahmen an Gebäuden zu schützen.
 
-Art. 2
+###### Art. 3[^9] Fristen
 
-Prioritäten
+<sup>1</sup> Die Massnahmen an Schienenfahrzeugen, auf dem Ausbreitungsweg des Schalls und an bestehenden Gebäuden müssen bis zum 31. Dezember 2015 durchgeführt werden.
 
-1 Der Lärmschutz soll in erster Linie durch technische Massnahmen an Schienen-
+<sup>2</sup> Ergänzende Massnahmen nach Artikel 7*a* müssen bis zum 31. Dezember 2025 durchgeführt werden.
 
-fahrzeugen erreicht werden.
-2 Soweit technische Massnahmen nicht ausreichen, sind bauliche Massnahmen an
+# 2. Abschnitt: Massnahmen an Schienenfahrzeugen[^10]
 
-bestehenden ortsfesten Eisenbahnanlagen zu treffen.
-3 Massnahmen nach den Absätzen 1 und 2 sollen netzweit mindestens zwei Drittel
+###### Art. 4 Emissionsbegrenzungen
 
-der schädlichem oder lästigem Lärm ausgesetzten Bevölkerung vor diesem Lärm
-schützen. Das restliche Drittel der Bevölkerung ist durch Schallschutzmassnahmen
-an Gebäuden zu schützen.
-Art. 3
+<sup>1</sup> Die Lärmemissionen der Schienenfahrzeuge sind durch technische Massnahmen soweit zu begrenzen, als dies technisch und betrieblich möglich sowie wirtschaftlich tragbar ist.
 
-Fristen
+<sup>2</sup> Der Bundesrat legt die Massnahmen zur Emissionsbegrenzung im Einzelnen fest. Er berücksichtigt die technische Entwicklung.
 
-Die technischen Massnahmen an Schienenfahrzeugen müssen bis zum 31. Dezember
-2009, die baulichen Massnahmen an bestehenden ortsfesten Eisenbahnanlagen und
+<sup>3</sup> Er erlässt Emissionsgrenzwerte für Güterwagen auf dem Normalspurnetz. Diese Grenzwerte gelten ab dem 1. Januar 2020.[^11]
 
-AS 2000 2206
-1
-SR 101
-2
-BBl 1999 4904
-3
-SR 814.01
+<sup>4</sup> Er kann aus wichtigen Gründen das Inkrafttreten der Grenzwerte um höchstens zwei Jahre verschieben.[^12]
 
-1
+<sup>5</sup> Er kann insbesondere für Spezialfahrzeuge mit geringer Laufleistung und historische Fahrzeuge Ausnahmen vorsehen.[^13]
 
-742.144
+###### Art. 5 Beiträge
 
-Eisenbahnen
+<sup>1</sup> Der Bund stellt den anspruchsberechtigten Fahrzeugeigentümerinnen die Mittel à fonds perdu zur Verfügung, die zur Deckung der anrechenbaren Kosten der technischen Massnahmen bei in Betrieb stehenden Schienenfahrzeugen erforderlich sind. Die entsprechenden Beiträge können pauschal ausgerichtet werden.
 
-die Schallschutzmassnahmen an bestehenden Gebäuden bis zum 31. Dezember 2015
-durchgeführt sein.
+<sup>2</sup> Schienenfahrzeuge, die den neuen Standards der Lärmsanierung entsprechen, werden bei der Bemessung des Deckungsbeitrages bevorzugt behandelt.
 
-2. Kapitel: Massnahmen
-1. Abschnitt: Technische Massnahmen an Schienenfahrzeugen
-Art. 4
+<sup>3</sup> Beiträge werden nur für Schienenfahrzeuge ausgerichtet, die mindestens bis zum 31. Dezember 2019 oder während zehn Jahren nach der Lärmschutzmassnahme in Betrieb bleiben. Bei einer vorzeitigen Ausserbetriebnahme ist die Finanzhilfe zurückzuerstatten.[^14]
 
-Emissionsbegrenzungen
+# 3. Abschnitt: Massnahmen an der Fahrbahn und auf dem Ausbreitungsweg des Schalls[^15]
 
-1 Die Lärmemissionen der Schienenfahrzeuge sind durch technische Massnahmen
+###### Art. 6 Emissionsplan
 
-soweit zu begrenzen, als dies technisch und betrieblich möglich sowie wirtschaftlich
-tragbar ist.
-2 Der Bundesrat legt die Massnahmen zur Emissionsbegrenzung im Einzelnen fest.
+<sup>1</sup> Der Bundesrat erlässt nach Anhörung der Kantone einen Plan, der die bis am 31. Dezember 2015 zu erwartenden Lärmemissionen bestehender ortsfester Eisenbahnanlagen enthält. Auf Grund dieses Planes werden die baulichen Massnahmen bestimmt.
 
-Er berücksichtigt die technische Entwicklung.
-Art. 5
+<sup>2</sup>
 
-Beiträge
+Der Bundesrat berücksichtigt beim Erlass des Planes insbesondere:
 
-1 Der Bund stellt den anspruchsberechtigten Fahrzeugeigentümerinnen die Mittel à
+- a. die erstellte Infrastruktur, die bis am 31. Dezember 2015 in Betrieb sein wird, sowie die Menge und die Zusammensetzung des Verkehrs, die zu diesem Zeitpunkt zu erwarten sind;
+- b. die von Schienenfahrzeugen zu erwartenden Lärmemissionen.
 
-fonds perdu zur Verfügung, die zur Deckung der anrechenbaren Kosten der technischen Massnahmen bei in Betrieb stehenden Schienenfahrzeugen erforderlich sind.
-Die entsprechenden Beiträge können pauschal ausgerichtet werden.
-2 Schienenfahrzeuge, die den neuen Standards der Lärmsanierung entsprechen, wer-
+###### Art. 7 Umfang der Massnahmen
 
-den bei der Bemessung des Deckungsbeitrages bevorzugt behandelt.
-3 Für Fahrzeuge, die vor 2010 oder weniger als zehn Jahre nach der Sanierung aus
+<sup>1</sup> Bei bestehenden ortsfesten Eisenbahnanlagen sind Massnahmen an der Fahrbahn und auf dem Ausbreitungsweg des Schalls so weit anzuordnen, bis die Immissionsgrenzwerte eingehalten sind.[^16]
 
-dem Betrieb genommen werden, werden keine Finanzhilfen ausgerichtet.
+<sup>2</sup> Bauliche Massnahmen, die von Grundeigentümern getroffen worden sind, werden bei der Sanierung berücksichtigt.
 
-2. Abschnitt:
-Bauliche Massnahmen an bestehenden ortsfesten Eisenbahnanlagen
-Art. 6
+<sup>3</sup>
 
-Emissionsplan
+Die Behörde gewährt Erleichterungen, wenn:
 
-1 Der Bundesrat erlässt nach Anhörung der Kantone einen Plan, der die bis am
+- a. die Sanierung unverhältnismässige Kosten verursachen würde;
+- b. überwiegende Interessen, namentlich des Ortsbild-, Natur- und Landschaftsschutzes oder der Verkehrs- oder Betriebssicherheit, der Sanierung entgegenstehen.
 
-31. Dezember 2015 zu erwartenden Lärmemissionen bestehender ortsfester Eisenbahnanlagen enthält. Auf Grund dieses Planes werden die baulichen Massnahmen
-bestimmt.
-2 Der Bundesrat berücksichtigt beim Erlass des Planes insbesondere:
+<sup>4</sup> Der Bundesrat regelt die Beurteilung der Verhältnismässigkeit der Kosten.
 
-2
+<sup>5</sup> …[^17]
 
-a.
+###### Art. 7a[^18] Ergänzende Massnahmen
 
-die erstellte Infrastruktur, die bis am 31. Dezember 2015 in Betrieb sein
-wird, sowie die Menge und die Zusammensetzung des Verkehrs, die zu diesem Zeitpunkt zu erwarten sind;
+<sup>1</sup> Wurden Erleichterungen nach Artikel 7 Absatz 3 gewährt, so kann das Bundesamt für Verkehr ab 2016 Massnahmen an der Fahrbahn und weitergehende Massnahmen auf dem Ausbreitungsweg des Schalls anordnen.
 
-b.
+<sup>2</sup> Der Bundesrat regelt die Massnahmen und die Beurteilung der Verhältnismässigkeit der Kosten.
 
-die von Schienenfahrzeugen zu erwartenden Lärmemissionen.
+###### Art. 8 Kosten
 
-742.144
+Der Bund trägt die Kosten der Massnahmen an der Fahrbahn und auf dem Ausbreitungsweg des Schalls.[^19] Er stellt die benötigten Mittel à fonds perdu zur Verfügung. Die entsprechenden Beiträge können pauschal ausgerichtet werden.
 
-Lärmsanierung
+###### Art. 9 Rückerstattung
 
-Art. 7
+Kosten für bauliche Massnahmen, die anspruchsberechtigte Grundeigentümer seit 1985 getroffen haben, sind im Umfang ihrer Berücksichtigung bei der Sanierung zurückzuerstatten.
 
-Umfang der Massnahmen
+# 4. Abschnitt: Schallschutzmassnahmen an bestehenden Gebäuden[^20]
 
-1 Bei bestehenden ortsfesten Eisenbahnanlagen sind bauliche Massnahmen so weit
+###### Art. 10 …[^21]
 
-anzuordnen, bis die Immissionsgrenzwerte eingehalten sind.
-2 Bauliche Massnahmen, die von Grundeigentümern getroffen worden sind, werden
+<sup>1</sup> Können bei bestehenden ortsfesten Eisenbahnanlagen wegen gewährter Erleichterungen die Alarmwerte nicht eingehalten werden, so müssen die Eigentümer von bestehenden Gebäuden die Fenster von Räumen mit lärmempfindlicher Nutzung gegen Schall dämmen oder ähnliche bauliche Massnahmen treffen. Der Bund trägt die Kosten der Massnahmen. Er stellt die benötigten Mittel à fonds perdu zur Verfügung.
 
-bei der Sanierung berücksichtigt.
-3 Die Behörde gewährt Erleichterungen, wenn:
+<sup>2</sup> Sind die Immissionsgrenzwerte überschritten, so stellt der Bund denjenigen Eigentümern der bestehenden Gebäude, welche die Fenster von Räumen mit lärmempfindlicher Nutzung gegen Schall dämmen oder ähnliche bauliche Massnahmen treffen, 50 Prozent der Kosten à fonds perdu zur Verfügung.
 
-a.
+<sup>3</sup> Die entsprechenden Beiträge können pauschal gewährt werden.
 
-die Sanierung unverhältnismässige Kosten verursachen würde;
+<sup>4</sup> Gebäude gelten als bestehend, wenn die Baubewilligung am 1. Januar 1985 rechtskräftig war.
 
-b.
+# 5. Abschnitt:[^22] Investitionsförderung und Ressortforschung
 
-überwiegende Interessen, namentlich des Ortsbild-, Natur- und Landschaftsschutzes oder der Verkehrs- oder Betriebssicherheit, der Sanierung entgegenstehen.
+###### Art. 10a
 
-4 Der Bundesrat regelt die Beurteilung der Verhältnismässigkeit der Kosten.
-5 Die baulichen Massnahmen sind prioritär auf die Huckepack-Korridore zu kon-
+<sup>1</sup> Der Bund kann für den Erwerb und Betrieb von besonders lärmarmen Güterwagen Finanzhilfen gewähren.
 
-zentrieren.
-Art. 8
+<sup>2</sup> Die Mittel für die Ressortforschung werden aus dem Verpflichtungskredit für die Lärmsanierung der Eisenbahnen zur Verfügung gestellt.
 
-Kosten
+# 6. Abschnitt: Schlussbestimmungen[^23]
 
-Der Bund trägt die Kosten der baulichen Massnahmen. Er stellt die benötigten Mittel à fonds perdu zur Verfügung. Die entsprechenden Beiträge können pauschal ausgerichtet werden.
-Art. 9
-
-Rückerstattung
-
-Kosten für bauliche Massnahmen, die anspruchsberechtigte Grundeigentümer seit
-1985 getroffen haben, sind im Umfang ihrer Berücksichtigung bei der Sanierung zurückzuerstatten.
-
-3. Abschnitt: Schallschutzmassnahmen an Gebäuden
-Art. 10
-
-Massnahmen und Kosten
-
-1 Können bei bestehenden ortsfesten Eisenbahnanlagen wegen gewährter Erleichte-
-
-rungen die Alarmwerte nicht eingehalten werden, so müssen die Eigentümer von bestehenden Gebäuden die Fenster von Räumen mit lärmempfindlicher Nutzung gegen
-Schall dämmen oder ähnliche bauliche Massnahmen treffen. Der Bund trägt die
-Kosten der Massnahmen. Er stellt die benötigten Mittel à fonds perdu zur Verfügung.
-2 Sind die Immissionsgrenzwerte überschritten, so stellt der Bund denjenigen Eigentümern der bestehenden Gebäude, welche die Fenster von Räumen mit lärmempfindlicher Nutzung gegen Schall dämmen oder ähnliche bauliche Massnahmen
-treffen, 50 Prozent der Kosten à fonds perdu zur Verfügung.
-3 Die entsprechenden Beiträge können pauschal gewährt werden.
-4 Gebäude gelten als bestehend, wenn die Baubewilligung am 1. Januar 1985 rechtskräftig war.
-
-3
-
-742.144
-
-Eisenbahnen
-
-3. Kapitel: Schlussbestimmungen
-Art. 11
-
-Ausführungsbestimmungen
+###### Art. 11 Ausführungsbestimmungen
 
 Der Bundesrat erlässt die Ausführungsbestimmungen.
-Art. 12
 
-Personal
+###### Art. 12 Personal
 
-1 Der Bundesrat kann die für den Vollzug dieses Gesetzes notwendigen Stellen beim
+<sup>1</sup> Der Bundesrat kann die für den Vollzug dieses Gesetzes notwendigen Stellen beim Bundesamt für Verkehr und beim Bundesamt für Umwelt[^24] ausserhalb der Personalplafonierung nach dem Bundesgesetz vom 4. Oktober 1974[^25] über Massnahmen zur Verbesserung des Bundeshaushaltes schaffen.
 
-Bundesamt für Verkehr und beim Bundesamt für Umwelt, Wald und Landschaft
-ausserhalb der Personalplafonierung nach dem Bundesgesetz vom 4. Oktober 19744
-über Massnahmen zur Verbesserung des Bundeshaushaltes schaffen.
-2 Die Kosten für das Personal werden dem Verpflichtungskredit angelastet.
+<sup>2</sup> Die Kosten für das Personal werden dem Verpflichtungskredit angelastet.
 
-Art. 13
+###### Art. 13 Verfahren und Zuständigkeit
 
-Verfahren und Zuständigkeit
+<sup>1</sup> Die Verfahren und Zuständigkeiten richten sich nach dem Eisenbahngesetz vom 20. Dezember 1957[^26].
 
-1 Die Verfahren und Zuständigkeiten richten sich nach dem Eisenbahngesetz vom
+<sup>2</sup> Die Kantone sorgen für den Vollzug der Vorschriften über Schallschutzmassnahmen an Gebäuden.
 
-20. Dezember 19575.
-2 Die Kantone sorgen für den Vollzug der Vorschriften über Schallschutzmassnah-
+###### Art. 14 Übergangsbestimmung
 
-men an Gebäuden.
-Art. 14
+Lärmsanierungsprojekte, die bei Inkrafttreten dieses Gesetzes noch hängig sind, werden nach diesem Gesetz beurteilt.
 
-Übergangsbestimmung
+###### Art. 15 Referendum, Inkrafttreten und Geltungsdauer
 
-Lärmsanierungsprojekte, die bei Inkrafttreten dieses Gesetzes noch hängig sind,
-werden nach diesem Gesetz beurteilt.
-Art. 15
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-Referendum, Inkrafttreten und Geltungsdauer
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
-3 Dieses Gesetz gilt bis zum 31. Dezember 2015.
+<sup>3</sup> Dieses Gesetz gilt bis zum 31. Dezember 2015.
 
-Datum des Inkrafttretens : 1. Oktober 20006
+<sup>4</sup> Die Geltungsdauer dieses Gesetzes wird bis zum 31. Dezember 2028 verlängert.[^27]
 
-4
-5
-6
+Datum des Inkrafttretens: 1. Oktober 2000[^28]
 
-4
-
-SR 611.010
-SR 742.101
-BRB vom 29. Aug. 2000 (AS 2000 2210)
+[^1]: Abkürzung eingefügt durch Ziff. I des BG vom 27. September 2013, in Kraft seit 1. März 2014 (AS 2014 469; BBl 2013 489).
+[^2]: SR 101
+[^3]: BBl 1999 4904
+[^4]: Fassung gemäss Ziff. I des BG vom 27. September 2013, in Kraft seit 1. März 2014 (AS 2014 469; BBl 2013 489).
+[^5]: Fassung gemäss Ziff. I des BG vom 27. September 2013, in Kraft seit 1. März 2014 (AS 2014 469; BBl 2013 489).
+[^6]: SR 814.01
+[^7]: Fassung gemäss Ziff. I des BG vom 27. September 2013, in Kraft seit 1. März 2014 (AS 2014 469; BBl 2013 489).
+[^8]: Fassung gemäss Ziff. I des BG vom 27. September 2013, in Kraft seit 1. März 2014 (AS 2014 469; BBl 2013 489).
+[^9]: Fassung gemäss Ziff. I des BG vom 27. September 2013, in Kraft seit 1. März 2014 (AS 2014 469; BBl 2013 489).
+[^10]: Fassung gemäss Ziff. I des BG vom 27. September 2013, in Kraft seit 1. März 2014 (AS 2014 469; BBl 2013 489).
+[^11]: Eingefügt durch Ziff. I des BG vom 27. September 2013, in Kraft seit 1. März 2014 (AS 2014 469; BBl 2013 489).
+[^12]: Eingefügt durch Ziff. I des BG vom 27. September 2013, in Kraft seit 1. März 2014 (AS 2014 469; BBl 2013 489).
+[^13]: Eingefügt durch Ziff. I des BG vom 27. September 2013, in Kraft seit 1. März 2014 (AS 2014 469; BBl 2013 489).
+[^14]: Fassung gemäss Ziff. I des BG vom 27. September 2013, in Kraft seit 1. März 2014 (AS 2014 469; BBl 2013 489).
+[^15]: Fassung gemäss Ziff. I des BG vom 27. September 2013, in Kraft seit 1. März 2014 (AS 2014 469; BBl 2013 489).
+[^16]: Fassung gemäss Ziff. I des BG vom 27. September 2013, in Kraft seit 1. März 2014 (AS 2014 469; BBl 2013 489).
+[^17]: Aufgehoben durch Ziff. I des BG vom 27. September 2013, mit Wirkung seit 1. März 2014 (AS 2014 469; BBl 2013 489).
+[^18]: Eingefügt durch Ziff. I des BG vom 27. September 2013, in Kraft seit 1. März 2014 (AS 2014 469; BBl 2013 489).
+[^19]: Fassung gemäss Ziff. I des BG vom 27. September 2013, in Kraft seit 1. März 2014 (AS 2014 469; BBl 2013 489).
+[^20]: Fassung gemäss Ziff. I des BG vom 27. September 2013, in Kraft seit 1. März 2014 (AS 2014 469; BBl 2013 489).
+[^21]: Aufgehoben durch Ziff. I des BG vom 27. September 2013, mit Wirkung seit 1. März 2014 (AS 2014 469; BBl 2013 489).
+[^22]: Eingefügt durch Ziff. I des BG vom 27. September 2013, in Kraft seit 1. März 2014 (AS 2014 469; BBl 2013 489).
+[^23]: Fassung gemäss Ziff. I des BG vom 27. September 2013, in Kraft seit 1. März 2014 (AS 2014 469; BBl 2013 489).
+[^24]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. November 2004 (AS 2004 4937) angepasst.
+[^25]: SR 611.010
+[^26]: SR 742.101
+[^27]: Eingefügt durch Ziff. I des BG vom 27. September 2013, in Kraft seit 1. März 2014 (AS 2014 469; BBl 2013 489).
+[^28]: BRB vom 29. August 2000
