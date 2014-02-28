@@ -5,249 +5,200 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/342"
 title: "Legge federale del 24 marzo 2000 concernente il risanamento fonico delle ferrovie (LRFF)"
 short: "LRFF"
 lang: "it"
-version: "2000-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/342/20001001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-342-20001001-it-pdf-a.pdf"
-format: "pdf"
+version: "2014-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/342/20140301/it/xml/fedlex-data-admin-ch-eli-cc-2000-342-20140301-it-xml-5.xml"
+format: "akn"
 ---
 
-Legge federale
-concernente il risanamento fonico delle ferrovie
-
 742.144
 
-del 24 marzo 2000 (Stato 12 settembre 2000)
+Legge federale <br>concernente il risanamento fonico delle ferrovie
+
+(LRFF)[^1]
+
+del 24 marzo 2000 (Stato 1° marzo 2014)
 
 L’Assemblea federale della Confederazione Svizzera,
-visti gli articoli 74 e 87 della Costituzione federale1;
-visto il messaggio del Consiglio federale del 1° marzo 19992,
+
+visti gli articoli 74 e 87 della Costituzione federale[^2]; <br>visto il messaggio del Consiglio federale del 1° marzo 1999[^3],
+
 decreta:
 
-Capitolo 1: Disposizioni generali
-Art. 1
+# Sezione 1: Disposizioni generali[^4]
 
-Oggetto
+###### Art. 1[^5] Oggetto
 
-1 La presente legge disciplina, a complemento della legge federale del 7 ottobre
+<sup>1</sup>
 
-19833 sulla protezione dell’ambiente, il risanamento fonico delle ferrovie.
-2 Il risanamento fonico dev’essere raggiunto mediante:
+La presente legge disciplina, a complemento della legge del 7 ottobre 1983[^6] sulla protezione dell’ambiente, il risanamento fonico delle ferrovie mediante provvedimenti:
 
-a.
+- a. sui veicoli ferroviari;
+- b. sulla strada ferrata;
+- c. sulla via di propagazione del suono;
+- d. sugli edifici esistenti.
 
-provvedimenti tecnici volti a limitare le emissioni dei veicoli ferroviari;
+<sup>2</sup> La presente legge disciplina inoltre la promozione degli investimenti in tecnologie particolarmente silenziose e la ricerca del settore pubblico nel campo ferroviario.
 
-b.
+###### Art. 2 Priorità
 
-provvedimenti edili volti a limitare le emissioni di impianti ferroviari fissi
-esistenti;
+<sup>1</sup> Il risanamento fonico dev’essere realizzato principalmente mediante provvedimenti sui veicoli ferroviari e sulla strada ferrata.[^7]
 
-c.
+<sup>2</sup> Qualora i provvedimenti di cui al capoverso 1 siano insufficienti, devono essere realizzati provvedimenti sulla via di propagazione del suono.[^8]
 
-provvedimenti d’isolamento acustico sugli edifici esistenti.
+<sup>3</sup> I provvedimenti di cui ai capoversi 1 e 2 devono essere realizzati in modo che, su tutta la rete, almeno due terzi della popolazione esposta ai rumori dannosi e molesti ne sia protetta. Il terzo rimanente della popolazione dev’essere protetto mediante provvedimenti d’isolamento acustico sugli edifici.
 
-Art. 2
+###### Art. 3[^9] Termini
 
-Priorità
+<sup>1</sup> I provvedimenti sui veicoli ferroviari, sulla via di propagazione del suono e sugli edifici esistenti devono essere eseguiti entro il 31 dicembre 2015.
 
-1 La protezione fonica dev’essere raggiunta in primo luogo mediante provvedimenti
+<sup>2</sup> I provvedimenti complementari di cui all’articolo 7*a* devono essere eseguiti entro il 31 dicembre 2025.
 
-tecnici sui veicoli ferroviari.
-2 Qualora i provvedimenti tecnici siano insufficienti, devono essere realizzati provvedimenti edili sugli impianti ferroviari fissi esistenti.
-3 I provvedimenti di cui ai capoversi 1 e 2 devono essere realizzati in modo che, su
-tutta la rete, almeno due terzi della popolazione esposta ai rumori dannosi e molesti
-ne sia protetta. Il terzo rimanente della popolazione dev’essere protetto mediante
-provvedimenti d’isolamento acustico sugli edifici.
+# Sezione 2: Provvedimenti sui veicoli ferroviari[^10]
 
-Art. 3
+###### Art. 4 Limitazione delle emissioni
 
-Termini
+<sup>1</sup> Le emissioni foniche dei veicoli ferroviari devono essere limitate per quanto possibile mediante provvedimenti attuabili dal punto di vista tecnico e dell’esercizio e sopportabili sotto il profilo economico.
 
-I provvedimenti tecnici sui veicoli ferroviari devono essere eseguiti entro il 31 dicembre 2009, i provvedimenti edili sugli impianti ferroviari fissi esistenti e i provvedimenti d’isolamento acustico sugli edifici esistenti, entro il 31 dicembre 2015.
+<sup>2</sup> Il Consiglio federale stabilisce in dettaglio i provvedimenti volti a limitare le emissioni. Tiene conto dell’evoluzione tecnica.
 
-RU 2000 2206
-1
-RS 101
-2
-FF 1999 4234
-3
-RS 814.01
+<sup>3</sup> Il Consiglio federale emana valori limite di emissione per i carri merci che circolano sulla rete a scartamento normale. Tali valori limite si applicano dal 1° gennaio 2020.[^11]
 
-1
+<sup>4</sup> Per motivi importanti, il Consiglio federale può rinviare di due anni al massimo l’entrata in vigore dei valori limite.[^12]
 
-742.144
+<sup>5</sup> Può prevedere eccezioni in particolare per i veicoli speciali con chilometraggio limitato e per i veicoli storici.[^13]
 
-Ferrovie
+###### Art. 5 Contributi
 
-Capitolo 2: Provvedimenti
-Sezione 1: Provvedimenti tecnici sui veicoli ferroviari
-Art. 4
+<sup>1</sup> Per i provvedimenti tecnici su veicoli ferroviari in esercizio la Confederazione mette a disposizione dei proprietari che ne hanno diritto, a fondo perso, i mezzi necessari. I contributi possono essere versati forfettariamente.
 
-Limitazione delle emissioni
+<sup>2</sup> Nel determinare i contributi, è data la priorità ai veicoli ferroviari che corrispondono ai nuovi standard di risanamento acustico.
 
-1 Le emissioni foniche dei veicoli ferroviari devono essere limitate per quanto possi-
+<sup>3</sup> I contributi sono versati soltanto per i veicoli ferroviari che restano in servizio almeno fino al 31 dicembre 2019 o durante dieci anni dopo la realizzazione del provvedimento di protezione fonica. L’aiuto finanziario dev’essere restituito se i veicoli in questione sono messi anticipatamente fuori servizio.[^14]
 
-bile mediante provvedimenti attuabili dal punto di vista tecnico e dell’esercizio e
-sopportabili sotto il profilo economico.
-2 Il Consiglio federale stabilisce in dettaglio i provvedimenti volti a limitare le emis-
+# Sezione 3: Provvedimenti sulla strada ferrata e sulla via di propagazione del suono[^15]
 
-sioni. Tiene conto dell’evoluzione tecnica.
-Art. 5
+###### Art. 6 Piano delle emissioni
 
-Contributi
+<sup>1</sup> Per gli impianti ferroviari fissi esistenti il Consiglio federale, sentiti i Cantoni, allestisce un piano delle emissioni foniche presumibili fino al 31 dicembre 2015. Sulla base di tale piano sono determinati i futuri provvedimenti edili[^16].
 
-1 Per i provvedimenti tecnici su veicoli ferroviari in esercizio la Confederazione
+<sup>2</sup>
 
-mette a disposizione dei proprietari che ne hanno diritto, a fondo perso, i mezzi necessari. I contributi possono essere versati forfettariamente.
-2 Nel determinare i contributi, è data la priorità ai veicoli ferroviari che corrispondono ai nuovi standard di risanamento acustico.
-3 Non è corrisposto alcun aiuto finanziario per i veicoli messi fuori esercizio prima
+Nell’allestimento del piano, il Consiglio federale tiene conto in particolare:
 
-del 2010 o prima che siano trascorsi dieci anni dal risanamento.
+- a. dell’infrastruttura che sarà in funzione entro il 31 dicembre 2015, come pure dell’entità e della struttura del traffico previsti per tale data;
+- b. delle emissioni foniche presumibili per i veicoli ferroviari.
 
-Sezione 2: Provvedimenti edili sugli impianti ferroviari fissi
-Art. 6
+###### Art. 7 Portata dei provvedimenti
 
-Piano delle emissioni
+<sup>1</sup> Per gli impianti ferroviari fissi esistenti devono essere ordinati provvedimenti sulla strada ferrata e sulla via di propagazione del suono fino a che siano osservati i valori limite di immissione.[^17]
 
-1 Per gli impianti ferroviari fissi esistenti il Consiglio federale, sentiti i Cantoni, alle-
+<sup>2</sup> I provvedimenti edili realizzati dai proprietari di fondi sono presi in considerazione nell’ambito del risanamento.
 
-stisce un piano delle emissioni foniche presumibili fino al 31 dicembre 2015. Sulla
-base di tale piano sono determinati i futuri provvedimenti edili4.
-2 Nell’allestimento del piano, il Consiglio federale tiene conto in particolare:
+<sup>3</sup>
 
-a.
+L’autorità accorda facilitazioni se:
 
-dell’infrastruttura che sarà in funzione entro il 31 dicembre 2015, come pure
-dell’entità e della struttura del traffico previsti per tale data;
+- a. il risanamento provoca costi sproporzionati;
+- b. interessi preponderanti, segnatamente nel campo della protezione dei siti, della natura e del paesaggio, della sicurezza del traffico o dell’esercizio si oppongono al risanamento.
 
-b.
+<sup>4</sup> Il Consiglio federale disciplina la valutazione della proporzionalità dei costi.
 
-delle emissioni foniche presumibili per i veicoli ferroviari.
+<sup>5</sup> … [^18]
 
-Art. 7
+###### Art. 7a[^19] Provvedimenti complementari
 
-Portata dei provvedimenti
+<sup>1</sup> Se sono state accordate facilitazioni secondo l’articolo 7 capoverso 3, a partire dal 2016 l’Ufficio federale dei trasporti può ordinare provvedimenti sulla strada ferrata e ulteriori provvedimenti sulla via di propagazione del suono.
 
-1 Per gli impianti ferroviari fissi esistenti, devono essere ordinati provvedimenti edili
+<sup>2</sup> Il Consiglio federale disciplina i provvedimenti e la valutazione della proporzionalità dei costi.
 
-fino a che siano osservati i valori limite di immissione.
-2 I provvedimenti edili realizzati dai proprietari di fondi sono presi in considerazione
+###### Art. 8 Costi
 
-nell’ambito del risanamento.
+La Confederazione assume i costi dei provvedimenti sulla strada ferrata e sulla via di propagazione del suono.[^20]I contributi possono essere versati forfettariamente.
 
-4
+###### Art. 9 Rimborso
 
-2
+Per quanto possano essere tenuti in considerazione in occasione del risanamento, devono essere rimborsati i costi per provvedimenti edili realizzati a partire dal 1985 da proprietari che ne hanno diritto.
 
-Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC)
+# Sezione 4: Provvedimenti d’isolamento acustico sugli edifici esistenti[^21]
 
-Risanamento fonico delle ferrovie
+###### Art. 10 … [^22]
 
-742.144
+<sup>1</sup> Se per impianti ferroviari fissi esistenti non possono essere rispettati i valori d’allarme a causa delle facilitazioni accordate, i proprietari di edifici esistenti sono tenuti a isolare le finestre dei locali sensibili al rumore o a prendere provvedimenti edili analoghi. La Confederazione assume i costi dei provvedimenti. Mette a disposizione, a fondo perso, i mezzi necessari.
 
-3 L’autorità accorda facilitazioni se:
+<sup>2</sup> Se i valori limite di immissione sono superati, la Confederazione mette a disposizione dei proprietari di edifici esistenti che isolano le finestre dei locali sensibili al rumore o prendono provvedimenti edili analoghi, a fondo perso, il 50 per cento dei costi.
 
-a.
+<sup>3</sup> I contributi possono essere versati forfettariamente.
 
-il risanamento provoca costi sproporzionati;
+<sup>4</sup> Gli edifici sono considerati esistenti se il permesso di costruzione era esecutivo al 1° gennaio 1985.
 
-b.
+# Sezione 5:[^23] Promozione degli investimenti e ricerca del settore pubblico
 
-interessi preponderanti, segnatamente nel campo della protezione dei siti,
-della natura e del paesaggio, della sicurezza del traffico o dell’esercizio si
-oppongono al risanamento.
+###### Art. 10a
 
-4 Il Consiglio federale disciplina la valutazione della proporzionalità dei costi.
-5 I provvedimenti edili devono essere concentrati in via prioritaria sulle tratte dei
+<sup>1</sup> La Confederazione può concedere aiuti finanziari per l’acquisto e per l’esercizio di carri merci particolarmente silenziosi.
 
-corridoi huckepack.
-Art. 8
+<sup>2</sup> I mezzi finanziari destinati alla ricerca del settore pubblico sono prelevati dal credito d’impegno per il risanamento fonico delle ferrovie.
 
-Costi
+# Sezione 6: Disposizioni finali[^24]
 
-La Confederazione assume i costi dei provvedimenti edili. Mette a disposizione, a
-fondo perso, i mezzi necessari. I contributi possono essere versati forfettariamente.
-Art. 9
-
-Rimborso
-
-Per quanto possano essere tenuti in considerazione in occasione del risanamento,
-devono essere rimborsati i costi per provvedimenti edili realizzati a partire dal 1985
-da proprietari che ne hanno diritto.
-
-Sezione 3: Provvedimenti d’isolamento acustico su edifici
-Art. 10
-
-Provvedimenti e costi
-
-1 Se
-
-per impianti ferroviari fissi esistenti non possono essere rispettati i valori
-d’allarme a causa delle facilitazioni accordate, i proprietari di edifici esistenti sono
-tenuti a isolare le finestre dei locali sensibili al rumore o a prendere provvedimenti
-edili analoghi. La Confederazione assume i costi dei provvedimenti. Mette a disposizione, a fondo perso, i mezzi necessari.
-2 Se i valori limite di immissione sono superati, la Confederazione mette a disposizione
-dei proprietari di edifici esistenti che isolano le finestre dei locali sensibili al rumore o
-prendono provvedimenti edili analoghi, a fondo perso, il 50 per cento dei costi.
-3 I contributi possono essere versati forfettariamente.
-4 Gli edifici sono considerati esistenti se il permesso di costruzione era esecutivo al
-
-1° gennaio 1985.
-
-3
-
-742.144
-
-Ferrovie
-
-Capitolo 3: Disposizioni finali
-Art. 11
-
-Disposizioni di esecuzione
+###### Art. 11 Disposizioni di esecuzione
 
 Il Consiglio federale emana le disposizioni di esecuzione.
-Art. 12
 
-Personale
+###### Art. 12 Personale
 
-1 Il Consiglio federale può creare i posti necessari all’esecuzione della presente
+<sup>1</sup> Il Consiglio federale può creare i posti necessari all’esecuzione della presente legge presso l’Ufficio federale dei trasporti e l’Ufficio federale dell’ambiente[^25] al di fuori del contingentamento del personale secondo la legge federale del 4 ottobre 1974[^26] a sostegno di provvedimenti per migliorare le finanze federali.
 
-legge presso l’Ufficio federale dei trasporti e l’Ufficio federale dell’ambiente, delle
-foreste e del paesaggio al di fuori del contingentamento del personale secondo la
-legge federale del 4 ottobre 19745 a sostegno di provvedimenti per migliorare le finanze federali.
-2 I costi per il personale sono computati sul credito d’impegno.
+<sup>2</sup> I costi per il personale sono computati sul credito d’impegno.
 
-Art. 13
+###### Art. 13 Procedura e competenze
 
-Procedura e competenze
+<sup>1</sup> Le procedure e le competenze sono rette dalla legge federale del 20 dicembre 1957[^27] sulle ferrovie.
 
-1 Le procedure e le competenze sono rette dalla legge federale del 20 dicembre
+<sup>2</sup> I Cantoni provvedono all’esecuzione delle prescrizioni in materia di provvedimenti d’isolamento acustico su edifici.
 
-19576 sulle ferrovie.
-2 I Cantoni provvedono all’esecuzione delle prescrizioni in materia di provvedimenti
-d’isolamento acustico su edifici.
+###### Art. 14 Disposizione transitoria
 
-Art. 14
+I progetti di risanamento fonico pendenti al momento dell’entrata in vigore della presente legge sono giudicati secondo la presente legge.
 
-Disposizione transitoria
+###### Art. 15 Referendum, entrata in vigore e durata di validità
 
-I progetti di risanamento fonico pendenti al momento dell’entrata in vigore della
-presente legge sono giudicati secondo la presente legge.
-Art. 15
+<sup>1</sup> La presente legge sottostà al referendum facoltativo.
 
-Referendum, entrata in vigore e durata di validità
+<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-1 La presente legge sottostà al referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.
-3 La presente legge ha effetto sino al 31 dicembre 2015.
+<sup>3</sup> La presente legge ha effetto sino al 31 dicembre 2015.
 
-Data dell'entrata in vigore: 1° ottobre 20007
+<sup>4</sup> La durata di validità della presente legge è prorogata sino al 31 dicembre 2028.[^28]
 
-5
-6
-7
+Data dell’entrata in vigore: 1° ottobre 2000[^29]
 
-4
-
-RS 611.010
-RS 742.101
-DCF del 29 ago. 2000 (RU 2000 2210).
+[^1]: Abbreviazione itrodotta dal n. I della LF del 27 set. 2013, in vigore dal 1° mar. 2014 (RU 2014 469; FF 2013 425).
+[^2]: RS 101
+[^3]: FF 1999 4234
+[^4]: Nuovo testo giusta il n. I della LF del 27 set. 2013, in vigore dal 1° mar. 2014 (RU 2014 469; FF 2013 425).
+[^5]: Nuovo testo giusta il n. I della LF del 27 set. 2013, in vigore dal 1° mar. 2014 (RU 2014 469; FF 2013 425).
+[^6]: RS 814.01
+[^7]: Nuovo testo giusta il n. I della LF del 27 set. 2013, in vigore dal 1° mar. 2014 (RU 2014 469; FF 2013 425).
+[^8]: Nuovo testo giusta il n. I della LF del 27 set. 2013, in vigore dal 1° mar. 2014 (RU 2014 469; FF 2013 425).
+[^9]: Nuovo testo giusta il n. I della LF del 27 set. 2013, in vigore dal 1° mar. 2014 (RU 2014 469; FF 2013 425).
+[^10]: Nuovo testo giusta il n. I della LF del 27 set. 2013, in vigore dal 1° mar. 2014 (RU 2014 469; FF 2013 425).
+[^11]: Introdotto dal n. I della LF del 27 set. 2013, in vigore dal 1° mar. 2014 (RU 2014 469; FF 2013 425).
+[^12]: Introdotto dal n. I della LF del 27 set. 2013, in vigore dal 1° mar. 2014 (RU 2014 469; FF 2013 425).
+[^13]: Introdotto dal n. I della LF del 27 set. 2013, in vigore dal 1° mar. 2014 (RU 2014 469; FF 2013 425).
+[^14]: Nuovo testo giusta il n. I della LF del 27 set. 2013, in vigore dal 1° mar. 2014 (RU 2014 469; FF 2013 425).
+[^15]: Nuovo testo giusta il n. I della LF del 27 set. 2013, in vigore dal 1° mar. 2014 (RU 2014 469; FF 2013 425).
+[^16]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC – RU 1974 1051).
+[^17]: Nuovo testo giusta il n. I della LF del 27 set. 2013, in vigore dal 1° mar. 2014 (RU 2014 469; FF 2013 425).
+[^18]: Abrogato dal n. I della LF del 27 set. 2013, con effetto dal 1° mar. 2014 (RU 2014 469; FF 2013 425).
+[^19]: Introdotto dal n. I della LF del 27 set. 2013, in vigore dal 1° mar. 2014 (RU 2014 469; FF 2013 425).
+[^20]: Nuovo testo giusta il n. I della LF del 27 set. 2013, in vigore dal 1° mar. 2014 (RU 2014 469; FF 2013 425).
+[^21]: Nuovo testo giusta il n. I della LF del 27 set. 2013, in vigore dal 1° mar. 2014 (RU 2014 469; FF 2013 425).
+[^22]: Abrogata dal n. I della LF del 27 set. 2013, con effetto dal 1° mar. 2014 (RU 2014 469; FF 2013 425).
+[^23]: Introdotta dal n. I della LF del 27 set. 2013, in vigore dal 1° mar. 2014 (RU 2014 469; FF 2013 425).
+[^24]: Nuovo testo giusta il n. I della LF del 27 set. 2013, in vigore dal 1° mar. 2014 (RU 2014 469; FF 2013 425).
+[^25]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
+[^26]: RS 611.010
+[^27]: RS 742.101
+[^28]: Introdotto dal n. I della LF del 27 set. 2013, in vigore dal 1° mar. 2014 (RU 2014 469; FF 2013 425).
+[^29]: DCF del 29 ago. 2000
