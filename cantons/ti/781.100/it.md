@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "781.100"
 title: "Legge cantonale di applicazione alla legge federale del 3 ottobre 1975 sulla navigazione interna"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/113321/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/113325/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20941"
 format: "pdf"
 ---
@@ -78,8 +78,6 @@ Cpv. modificato dalla L 9.2.1987; in vigore dal 1.1.1987 - BU 1987, 69.
 Cpv. modificato dalla L 9.2.1987; in vigore dal 1.1.1987 - BU 1987, 69.
 2
 
-1
-
 7
 
 Art. 2b
@@ -151,8 +149,6 @@ Art. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 37.
 Art. modificato dalla L 24.6.1997; in vigore dal 1.1.1998 - BU 1997, 396; precedente modifica: BU 1987,
 69.
 
-2
-
 13
 
 1I porti devono essere provvisti di un’adeguata segnaletica per la sicurezza della
@@ -205,12 +201,11 @@ Art. 8
 competente, fatta riserva dell’art. 55, cpv. 2, della stessa legge.
 2Le decisioni del Dipartimento sono impugnabili con ricorso al Consiglio di Stato.
 3Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.
-4E’ applicabile la legge di procedura per le cause amministrative.
+4È applicabile la legge sulla procedura amministrativa del 24 settembre 2013.20
 5Le multe fino a fr. 5000.-- sono inflitte conformemente alle norme della legge del 20 aprile 2010 di
-20
+21
 procedura per le contravvenzioni.
 Abrogazione
-
 13
 
 Art. introdotto dalla L 9.2.1987; in vigore dal 1.1.1987 - BU 1987, 69.
@@ -227,10 +222,10 @@ BU 1987, 69.
 19
 Art. modificato dalla L 12.3.1997; in vigore dal 9.5.1997 - BU 1997, 216.
 20
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 481.
+21
 Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 260.
 14
-
-3
 
 Art. 9
 La legge cantonale sulla polizia lacuale e fluviale e sugli stabilimenti balneari aperti al
@@ -239,13 +234,11 @@ Entrata in vigore
 Art. 10
 Trascorsi i termini per l’esercizio del diritto di referendum la presente legge è pubblicata nel
 Bollettino ufficiale delle leggi e degli atti esecutivi. Il Consiglio di Stato ne fissa la data dell’entrata in
-21
+22
 vigore.
 
 Pubblicata nel BU 1982, 321.
 
-21
+22
 
 Entrata in vigore: 1° gennaio 1983 - BU 1982, 321.
-
-4
