@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "705.100"
 title: "Legge edilizia cantonale"
 lang: "it"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/110984/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/110988/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20680"
 format: "pdf"
 ---
@@ -74,8 +74,6 @@ procedura segue il suo corso.
 
 Cpv. abrogato dalla L 10.10.2005; in vigore dal 1.1.2007 - BU 2006, 434.
 Cpv. modificato dalla L 16.2.1993; in vigore dal 3.5.1993 - BU 1993, 187.
-
-1
 
 c) pubblicazione
 1La domanda di costruzione viene pubblicata sollecitamente, e comunque entro 10
@@ -152,8 +150,6 @@ Cpv. modificato dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 158.
 Art. introdotto dalla L 10.10.2005; in vigore dal 1.1.2007 - BU 2006, 434.
 4
 
-2
-
 costruzioni accessorie nelle zone edificabili, opere di cinta, sistemazioni di terreno, demolizione di
 7
 fabbricati.
@@ -228,8 +224,6 @@ Ora L sugli impianti pubblicitari del 26 febbraio 2007.
 11
 Art. modificato dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 158.
 8
-
-3
 
 12
 
@@ -307,8 +301,6 @@ Art. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 78; preced
 Art. abrogato dal R 25.9.2012; in vigore dal 1.12.2012 - BU 2012, 562; precedente modifica: BU 1995,
 158.
 
-4
-
 1Gli edifici destinati alla convivenza collettiva di molte persone (collegi, convitti, ospizi,
 Art. 28
 asili, ricoveri, fabbriche, ecc.), dovranno avere le caratteristiche previste dalla presente legge per le
@@ -380,8 +372,6 @@ Superficie utile lorda
 
 Nota marginale modificata dalla L 8.11.2004; in vigore dal 1.2.2005 - BU 2005, 16.
 Art. modificato dalla L 8.11.2004; in vigore dal 1.2.2005 - BU 2005, 16.
-
-5
 
 1Quale superficie utile lorda si considera la somma della superficie dei piani sopra e
 Art. 38
@@ -458,8 +448,6 @@ Art. introdotto dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 158.
 19
 Art. introdotto dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 158.
 17
-
-6
 
 Altezza degli edifici
 1L’altezza di un edificio è misurata dal terreno sistemato al punto più alto del filo
@@ -541,8 +529,6 @@ Art. introdotti dalla L 5.2.1996; in vigore dal 1.1.1997 - BU 1996, 375.
 Art. introdotti dalla L 5.2.1996; in vigore dal 1.1.1997 - BU 1996, 375.
 21
 
-7
-
 L'attestato deve essere rilasciato da un tecnico riconosciuto nel campo specifico della polizia del
 fuoco.
 4Il progettista è tenuto a presentare al Municipio un certificato di collaudo prima dell'uso del nuovo
@@ -621,8 +607,6 @@ Numero del capitolo modificato dalla L 5.2.1996; in vigore dal 1.1.1997 - BU 199
 Cpv. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 473.
 28
 
-8
-
 Ricorsi
 Art. 45
 
@@ -674,9 +658,10 @@ approvato; il controllo si estende alle superfici, altezze, aspetto, materiali, 
 33
 per gli edifici previsti dall’art. 30 alle istallazioni a favore degli invalidi motulesi.
 Procedura di ricorso
+34
 Art. 50
-La procedura di ricorso è regolata dalla legge di procedura per le cause amministrative
-in quanto non sia diversamente stabilito dalla presente legge.
+La procedura di ricorso è regolata dalla legge sulla procedura amministrativa del 24
+settembre 2013 in quanto non sia diversamente stabilito dalla presente legge.
 Rapporti con la LAC
 Art. 51
 Con l’entrata in vigore del regolamento edilizio o del piano regolatore, le distanze
@@ -689,25 +674,23 @@ in vigore della presente legge soggiacciono al nuovo diritto.
 non ancora decise dalle istanze inferiori o dal Consiglio di Stato quale autorità di ricorso; sono
 riservate le competenze secondo il diritto anteriore relativamente alle opere abusive compiute
 prima dell’entrata in vigore del nuovo diritto.
-Disposizioni abrogative
 32
-33
 
 Numero del capitolo modificato dalla L 5.2.1996; in vigore dal 1.1.1997 - BU 1996, 375.
 Cpv. modificato dalla L 8.10.1998; in vigore dal 1.3.1999 - BU 1998, 423.
+34
+Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 481.
+33
 
-9
-
+Disposizioni abrogative
 Art. 53
-
 La legge edilizia del 19 febbraio 1973 è abrogata.
-
 Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è
 Art. 54
 pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne determina l’entrata in vigore.34
-35
+2Il Consiglio di Stato ne determina l’entrata in vigore.35
+36
 
 Art. 55
 Le condizioni fissate dall’art. 30 cpv. 1 dovranno essere adempiute al più tardi 7 anni
@@ -715,10 +698,8 @@ dopo l’entrata in vigore della norma.
 
 Pubblicata nel BU 1993, 1.
 
-34
 35
+36
 
 Entrata in vigore: 1° gennaio 1993 - BU 1993, 1.
 Art. introdotto dalla L 8.11.2004; in vigore dal 1.2.2005 - BU 2005, 16.
-
-10
