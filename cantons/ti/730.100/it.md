@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "730.100"
 title: "Legge sulle commesse pubbliche"
 lang: "it"
-version: "2011-12-13"
-source: "https://www.lexfind.ch/tolv/120420/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/120422/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21793"
 format: "pdf"
 ---
@@ -78,8 +78,6 @@ Cpv. modificato dalla L 23.9.2008; in vigore dal 14.11.2008 - BU 2008, 648.
 Art. introdotto dal DL 30.11.2004; in vigore dal 4.2.2005 - BU 2005, 24 e 72.
 2
 
-1
-
 2La presente legge non é applicabile per l’aggiudicazione di commesse sottoposte al concordato
 
 intercantonale sugli appalti pubblici.
@@ -140,8 +138,6 @@ Procedura selettiva
 1Il committente mette pubblicamente a concorso la commessa prevista.
 Art. 9
 2Tutti i candidati possono presentare una domanda di partecipazione.
-
-2
 
 3Il committente determina, in base ai criteri di idoneità fissati dalla legge o dai documenti di gara, i
 
@@ -208,8 +204,6 @@ esprime un preavviso all’indirizzo del committente.
 
 Lett. modificata dal DL 30.11.2004; in vigore dal 4.2.2005 - BU 2005, 24 e 72.
 
-3
-
 CAPITOLO III
 Procedura libera e selettiva: Norme comuni
 Elementi del bando
@@ -268,8 +262,6 @@ esecuzione dei lavori più importanti, indicanti l’importo, il periodo e il lu
 d) attestati sull’esistenza di un sistema riconosciuto di gestione della qualità;
 e) estratto del casellario giudiziario dei quadri dirigenziali e delle persone che sono responsabili
 dell’esecuzione della commessa;
-
-4
 
 f)
 
@@ -339,8 +331,6 @@ Art. 31
 Lett. modificata dalla L 19.10.2011; in vigore dal 13.12.2011 - BU 2011, 582.
 Lett. introdotta dalla L 19.10.2011; in vigore dal 13.12.2011 - BU 2011, 582.
 
-5
-
 2Il committente tiene un verbale d’apertura nel quale vengono indicati i nomi degli offerenti, gli
 
 importi delle offerte e le eventuali osservazioni concernenti i documenti e le irregolarità già
@@ -384,7 +374,7 @@ Ricorso
 1Contro le decisioni dei committenti è dato ricorso diretto al Tribunale cantonale
 Art. 36
 amministrativo nel termine di 10 giorni.
-2L’art. 13 della legge di procedura per le cause amministrative non è applicabile.
+2Non vi sono ferie giudiziarie.8
 Decisioni impugnabili
 Art. 37
 Sono considerate decisioni impugnabili singolarmente mediante ricorso al Tribunale
@@ -399,12 +389,11 @@ Art. 38
 a) le violazioni di diritto, compreso l’abuso e l’eccesso del potere di apprezzamento;
 b) l’accertamento errato o incompleto di fatti giuridicamente rilevanti.
 2Non può essere addotto il motivo dell’inadeguatezza.
-
 7
+8
 
 Art. modificato dal DL 30.11.2004; in vigore dal 4.2.2005 - BU 2005, 24, 72 e 101.
-
-6
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 476.
 
 3Contro le decisioni di aggiudicazione non sono proponibili eccezioni che non sono state sollevate
 
@@ -419,7 +408,9 @@ Art. 40
 di una parte.
 2La concessione dell’effetto sospensivo può essere subordinata alla prestazione di un’adeguata
 garanzia.
-3La procedura è retta dagli art. 21 segg. della legge di procedura per le cause amministrative.
+3In materia di misure provvisionali sono applicabili le disposizioni della legge sulla procedura
+9
+amministrativa del 24 settembre 2013.
 Decisione
 1In caso di accoglimento del ricorso, il Tribunale amministrativo, di regola, rinvia la
 Art. 41
@@ -447,7 +438,7 @@ autorizzata a terzi e di chiedere il risarcimento dei danni.
 contratto può essere ceduto, in tutto o in parte, a terzi, oppure è consentito associarsi con altre
 ditte, sempre che queste adempiano tutti i requisiti prescritti dalla presente legge.
 Archiviazione
-8
+10
 Art. 44a 1Gli atti d’aggiudicazione sono da conservare per tre anni dopo la conclusione legale
 della procedura.
 2Sono da conservare:
@@ -461,14 +452,13 @@ f) l’offerta considerata.
 CAPITOLO IX
 Sanzioni e vigilanza
 Sanzioni amministrative
+9
+10
 
-8
-
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 476.
 Art. introdotto dal DL 30.11.2004; in vigore dal 4.2.2005 - BU 2005, 24 e 72.
 
-7
-
-9
+11
 
 1In caso di gravi violazioni della presente legge, il Consiglio di Stato infligge una
 Art. 45
@@ -491,12 +481,12 @@ g) la corruzione attiva o passiva ai sensi del Codice penale svizzero.
 4Le decisioni di esclusione sono rese pubbliche per il tramite del Foglio ufficiale.
 
 Sanzioni al committente
-10
+12
 Art. 45a 1Il Consiglio di Stato può infliggere ai membri dell’autorità committente ed ai suoi ausiliari,
 che intenzionalmente si rendono colpevoli dell’inosservanza delle disposizioni della presente legge,
 una multa sino ad un massimo di fr. 20’000.-.
 2Per opere sussidiate può pure essere decretata una riduzione o una revoca dei sussidi.
-11
+13
 
 Art. 45b Per le contravvenzioni è applicabile la Legge di procedura per le contravvenzioni del 20
 aprile 2010.
@@ -515,19 +505,17 @@ Entrata in vigore
 Art. 48
 Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata
 nel Bollettino delle leggi e degli atti esecutivi del Cantone Ticino.
-12
+14
 Il Consiglio di Stato ne fissa la data dell’entrata in vigore.
 
 Pubblicata nel BU 2001, 91.
 
-9
+11
 
 Art. modificato dalla L 19.10.2011; in vigore dal 13.12.2011 - BU 2011, 582.
 Art. introdotto dalla L 19.10.2011; in vigore dal 13.12.2011 - BU 2011, 582.
-11
+13
 Art. introdotto dalla L 19.10.2011; in vigore dal 13.12.2011 - BU 2011, 582.
-12
+14
 Entrata in vigore: 1° maggio 2001 - BU 2001, 99.
-10
-
-8
+12
