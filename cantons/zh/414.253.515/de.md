@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.515"
 title: "Studienordnung für den Masterstudiengang in Angewandter Psychologie an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2008-10-01"
-source: "https://zh.odat.ch/cc/414.253.515-062.html"
+version: "2014-03-01"
+source: "https://zh.odat.ch/cc/414.253.515-084.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23588"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -57,11 +57,11 @@ Einzelheiten zum Studiengang, insbesondere zu den zu belegenden Modulen, werden 
 
 <sup>3</sup> Die Leitung Studium entscheidet aufgrund des Abschlusses, ob im Verlauf des Masterstudiums zusätzliche Module zu belegen sind.
 
-###### § 6 Eignungsabklärung
+###### § 6[^3] Eignungsabklärung
 
-<sup>1</sup> Alle Bewerberinnen und Bewerber müssen eine Eignungsabklärung durchlaufen.
+<sup>1</sup> Alle Bewerberinnen und Bewerber mit einem schweizerischen Bachelorabschluss in Psychologie (Hauptfach), deren Abschlussnote weniger als 5,0 beträgt, sowie alle zugelassenen Bewerberinnen und Bewerber mit einem nichtpsychologischen Bachelorabschluss oder einem ausländischen Psychologieabschluss müssen eine Eignungsabklärung durchlaufen.
 
-<sup>2</sup> Fällt der Aufnahmeentscheid positiv aus, wird während der nächsten zwei Jahre ein Studienplatz zur Verfügung gestellt. Nach Ablauf dieser Frist ist das gesamte Zulassungsverfahren erneut zu durchlaufen.
+<sup>2</sup> Den Bewerberinnen und Bewerbern, die eine Eignungsabklärung durchlaufen müssen, wird bei positivem Aufnahmeentscheid während der nächsten zwei Jahre ein Studienplatz zur Verfügung gestellt. Nach Ablauf dieser Frist ist das gesamte Zulassungsverfahren erneut zu durchlaufen.
 
 # C. Module
 
@@ -136,7 +136,7 @@ Das Angebot des Studiengangs setzt sich zusammen aus Pflichtmodulen sowie Wahlpf
 <sup>2</sup> Mit der Masterarbeit kann begonnen werden, wenn
 
 - a. 60 Credits insgesamt sowie
-- b. sämtliche Credits aus der Modulkategorie Forschung erreicht sind.
+- b. [^3] sämtliche Credits aus der Modulkategorie Forschungsmethoden des 1. und 2. Semesters Vollzeit erreicht sind.
 
 <sup>3</sup> Die Masterarbeit kann einzeln oder zu zweit geschrieben werden.
 
@@ -160,7 +160,15 @@ Die Abschlussnote errechnet sich aus dem Durchschnitt sämtlicher Noten in Pflic
 
 <sup>2</sup> Umfasst die Gruppe der Absolventinnen und Absolventen eines Jahrgangs 80 Personen oder mehr, wird der ECTS-Grade gemäss § 57 Abs. 2 RPO berechnet.
 
-<sup>3</sup> Umfasst die Gruppe der Absolventinnen und Absolventen weniger als 80 Personen, wird folgende Zuteilung des ECTS-Grades vorgenommen: Note: ECTS-Grade: 5,75–6,00 A 5,25–5,74 B 4,75–5,24 C 4,25–4,74 D 4,00–4,24 E
+<sup>3</sup> Umfasst die Gruppe der Absolventinnen und Absolventen weniger als 80 Personen, wird folgende Zuteilung des ECTS-Grades vorgenommen:
+
+| Note: | ECTS-Grade: |
+|---|---|
+| 5,75–6,00 | A |
+| 5,25–5,74 | B |
+| 4,75–5,24 | C |
+| 4,25–4,74 | D |
+| 4,00–4,24 | E |
 
 # F. Schlussbestimmung
 
@@ -168,5 +176,23 @@ Die Abschlussnote errechnet sich aus dem Durchschnitt sämtlicher Noten in Pflic
 
 Diese Studienordnung tritt nach der Genehmigung durch den Fachhochschulrat am 1. Oktober 2008 in Kraft.
 
+# Anhang[^4] zur Studienordnung für den Masterstudiengang in Angewandter Psychologie an der Zürcher Hochschule für Angewandte Wissenschaften
+
+Der Anhang zur Studienordnung für den Masterstudiengang in Angewandter Psychologie an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
+
+Zürcher Hochschule für Angewandte Wissenschaften
+
+Ressort Lehre
+
+Gertrudstrasse 15
+
+Postfach
+
+8400 Winterthur
+
+bezogen oder unter www.zhaw.ch eingesehen werden.
+
 [^1]: OS 63, 503. Vom Fachhochschulrat genehmigt am 26. August 2008.
 [^2]: LS 414.252.3.
+[^3]: Fassung gemäss B vom 31. Oktober 2013 (OS 69, 43; ABl 2013-12-20). In Kraft seit 1. März 2014.
+[^4]: Eingefügt durch B vom 31. Oktober 2013 (OS 69, 43; ABl 2013-12-20). In Kraft seit 1. März 2014.
