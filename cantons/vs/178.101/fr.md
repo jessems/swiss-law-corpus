@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "178.101"
 title: "Reglement betreffend das Notariatsgesetz"
 lang: "fr"
-version: "2011-06-17"
-source: "https://www.lexfind.ch/tolv/95855/fr"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/95857/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18940"
 format: "pdf"
 ---
@@ -277,8 +277,9 @@ Recours
 
 1
 
-Les décisions du département et de la commission peuvent faire l'objet d'un
-recours auprès du Conseil d'Etat.
+Les décisions du département peuvent faire l'objet d'un recours auprès du
+Conseil d'Etat. Celles de la commission d'examen peuvent faire l'objet d'un
+recours auprès du Tribunal cantonal.3
 2
 Abrogé
 3
@@ -313,16 +314,16 @@ valaisans nomme un ou plusieurs membre(s) extraordinaire(s).
 Le président de la Chambre mène l'instruction. Dans les cas d'urgence, il peut
 prendre seul une décision qui sera confirmée ou révoquée à la prochaine
 séance plénière.
-4
-Si les circonstances le permettent ou l'exigent, une décision peut être prise
-par voie de circulation sauf si un des membres exige la délibération.
 
 178.101
--6Chaque membre de la Chambre de surveillance minorisé lors d'une décision
+-6Si les circonstances le permettent ou l'exigent, une décision peut être prise
+par voie de circulation sauf si un des membres exige la délibération.
+5
+Chaque membre de la Chambre de surveillance minorisé lors d'une décision
 peut exiger que son opposition soit portée comme telle au procès-verbal.
 6
 Pour le surplus, la Chambre s'organise elle-même.
-5
+4
 
 Chapitre 3: Autorisation d'exercer
 Art. 24
@@ -371,12 +372,12 @@ Sûretés
 Pour la réparation du préjudice non couvert par l'assurance responsabilité
 civile minimale, les sûretés, à concurrence de 200'000 francs au plus par
 sinistre, sont fournies par l'Association au nom de ses membres sous la forme
-d'une assurance cautionnement ou d'un cautionnement au sens des articles 492
-et suivants du code des obligations. A cet effet, l'Association perçoit auprès de
-chacun de ses membres une cotisation annuelle conforme aux principes de la
 
 178.101
--7couverture des frais et de l'équivalence des prestations.
+-7d'une assurance cautionnement ou d'un cautionnement au sens des articles 492
+et suivants du code des obligations. A cet effet, l'Association perçoit auprès de
+chacun de ses membres une cotisation annuelle conforme aux principes de la
+couverture des frais et de l'équivalence des prestations.
 2
 Par son adhésion à l'Association, le notaire satisfait à son obligation de
 fournir des sûretés au sens de l'article 19 alinéa 1 lettre b de la loi sur le
@@ -427,23 +428,23 @@ pièces justificatives des comptes, les reçus concernant les papiers-valeurs,
 ainsi que les quittances ou récépissés séparés pour les montants en espèces
 versés.
 
+178.101
+-8-
+
 Chapitre 5: Surveillance administrative
 Art. 30
 Inspection ordinaire
 1
 Le canton est divisé en six arrondissements d'inspection correspondant aux
 arrondissements du registre foncier.
-
-178.101
--8Le conservateur du registre foncier ou son suppléant procèdent à l'inspection
+2
+Le conservateur du registre foncier ou son suppléant procèdent à l'inspection
 des études des notaires de leur arrondissement, ainsi qu'à leurs minutes. En
 cas d'empêchement, le chef du service cantonal du registre foncier désigne un
 inspecteur ad hoc.
 3
 Le rapport ordinaire d'inspection doit avoir été remis au Département dans
 les 30 jours suivant l'inspection.
-2
-
 Art. 31
 Inspection extraordinaire
 1
@@ -485,13 +486,13 @@ La déclaration sous serment, prévue à l'article 91 de la loi sur le notariat,
 rendue en la forme suivante:
 Le notaire dit au déclarant: «Vous jurez (ou vous promettez) que la déclaration
 que vous avez signée est entièrement conforme à la vérité, et vous
-reconnaissez avoir été rendu attentif aux conséquences civiles et pénales d'une
+
+178.101
+-9reconnaissez avoir été rendu attentif aux conséquences civiles et pénales d'une
 déclaration fausse dans un titre».
 Sur quoi, le déclarant répond en levant la main droite: «Je le jure» ou «je le
 promets».
-
-178.101
--9Art. 37
+Art. 37
 Instrumentation à distance
 L'instrumentation à distance est traitée dans un règlement spécial du Conseil
 d'Etat, soumis à l'approbation du Département fédéral de justice et police.
@@ -544,21 +545,22 @@ boîtes d'archives.
 2
 Les testaments et les pactes successoraux font l'objet d'un classement
 chronologique à part dans une boîte d'archives.
-3
-Chaque boîte d'archives indique sur la tranche les numéros de répertoires des
+
+178.101
+- 10 Chaque boîte d'archives indique sur la tranche les numéros de répertoires des
 actes qu'elle contient.
 4
 Les minutes, testaments olographes ou autres documents confiés faisant
 l'objet d'un acte en dépôt, les copies d'actes en brevet, ainsi que toutes les
 pièces justificatives mentionnées dans ces actes, de même que les répertoires
-
-178.101
-- 10 sont conservés par le notaire à l'abri de toute détérioration, du vol et de
+sont conservés par le notaire à l'abri de toute détérioration, du vol et de
 l'indiscrétion.
 5
 Lors de la cessation des fonctions, le notaire doit, dans les 60 jours, remettre
 à l'inspecteur les répertoires, les actes et les documents mentionnés à l'article
 26 alinéa 2 de la loi sur le notariat.
+3
+
 Art. 43
 Archives
 1
@@ -607,12 +609,12 @@ donne lieu à la perception d'un émolument de 20 francs.
 4
 Le service cantonal du registre foncier est responsable de la centrale
 valaisanne des testaments. Il peut émettre des directives en la matière.
-Art. 46
-b) avis
-L'annonce faite par le notaire contient:
 
 178.101
-- 11 a) les nom, prénom, filiation, date de naissance, origine et domicile du
+- 11 Art. 46
+b) avis
+L'annonce faite par le notaire contient:
+a) les nom, prénom, filiation, date de naissance, origine et domicile du
 testateur, et, si celui-ci est étranger, son lieu de naissance;
 b) la date de l'instrumentation ou du dépôt, ainsi que le numéro du répertoire;
 c) le nom du notaire et sa résidence.
@@ -671,11 +673,11 @@ Art. 12
 1
 Les membres de la commission d'examen perçoivent les indemnités
 suivantes:
-a) 300 francs pour la préparation des thèmes;
-b) 150 francs par candidat, pour la correction des épreuves écrites;
 
 178.101
-- 12 c) 300 francs par candidat, pour les épreuves orales;
+- 12 a) 300 francs pour la préparation des thèmes;
+b) 150 francs par candidat, pour la correction des épreuves écrites;
+c) 300 francs par candidat, pour les épreuves orales;
 d) 150 francs pour la surveillance des épreuves écrites.
 2
 Pour le surplus, l'arrêté sur les indemnités de commissions est applicable.
@@ -707,12 +709,14 @@ Intitulé et modifications
 R concernant la loi sur le notariat du 7
 septembre 2005
 1
-modification du 10 décembre 2007: n.t: art.
+Modification du 10 décembre 2007: n.t: art.
 20
 2
 Modification du 1er juin 2011: n.T.: art. 1 al.
 5
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
+3
+Modification du 4 décembre 2013
 
 Powered by TCPDF (www.tcpdf.org)
 
@@ -721,12 +725,16 @@ RO/VS 2005, 240
 
 Entrée en
 vigueur
-1.1.2006
+01.01.06
 
 BO No 50/2007
 
-1.1.2008
+01.01.08
 
 BO No 24/2011
 
-17.6.2011
+17.06.11
+
+BO No 9/2014
+
+01.03.14
