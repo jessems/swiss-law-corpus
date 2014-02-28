@@ -3,13 +3,13 @@ jurisdiction: "TI"
 number: "181.200"
 title: "Legge sulla municipalizzazione dei servizi pubblici"
 lang: "it"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/105756/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/105761/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20171"
 format: "pdf"
 ---
 
-2.1.3.1
+181.200
 Legge
 sulla municipalizzazione dei servizi pubblici
 (del 12 dicembre 1907)
@@ -27,19 +27,14 @@ I pubblici servizi municipalizzati devono essere amministrati separatamente, e i
 distinto dagli altri rami della gestione comunale.
 Potranno anche essere organizzati separatamente.
 Trasformazioni in vista della liberalizzazione del mercato dell’energia elettrica
-1
-
-1I Comuni proprietari di aziende municipalizzate distributrici d’energia possono
-Art. 2a
+Art. 2a1 1I Comuni proprietari di aziende municipalizzate distributrici d’energia possono
 trasformarle in persone giuridiche di diritto privato, per predisporle alla liberalizzazione del mercato
 dell’energia elettrica.
 2La trasformazione può estendersi, singolarmente o congiuntamente, alle attività di produzione e di
 commercio d’energia elettrica, alla proprietà e alla gestione di reti di distribuzione e ad attività
 analoghe per altre fonti d’energia e servizi connessi.
-2
-
 1Le aziende municipalizzate adottano il modello contabile armonizzato applicando per
-Art. 3
+Art. 32
 analogia le norme degli art. 151 e seguenti della LOC.
 2Il Dipartimento delle istituzioni tramite la Sezione degli enti locali è incaricato di procedere
 all’introduzione del modello contabile armonizzato per le aziende.
@@ -64,40 +59,29 @@ la Commissione di revisione;
 la Direzione.
 CAPO II
 Dell’Assemblea e del Consiglio comunale
-3
 
-Art. 7
 1
 2
 
-L’assemblea, rispettivamente il Consiglio comunale:
-
 Art. introdotto dalla L 5.10.1999; in vigore dal 3.12.1999 - BU 1999, 284.
 Art. modificato dalla L 7.5.2008; in vigore dal 1.1.2009 - BU 2008, 638.
+1
 
-a)
-
-b)
-c)
-d)
-e)
-f)
-g)
-
-risolve l’assunzione dei pubblici servizi e se questi devono essere amministrati dalla
+181.200
+Art. 73
+L’assemblea, rispettivamente il Consiglio comunale:
+a) risolve l’assunzione dei pubblici servizi e se questi devono essere amministrati dalla
 Municipalità o da speciale Commissione mediante organizzazione separata;
 Gli eventuali ricorsi sul quesito se un determinato servizio possa essere ritenuto di pubblico
 interesse, e quindi assunto direttamente dal Comune, saranno introdotti e giudicati a norma di
 legge sulla procedura per le cause amministrative. La decisione del Consiglio di Stato è
 definita;
-adotta il preventivo per le spese d’esercizio;
-approva il conto consuntivo;
-nomina la commissione di revisione;
-stabilisce gli emolumenti del direttore e degli impiegati;
-adotta il regolamento organico dell’azienda;
-4
-approva i regolamenti .
-
+b) adotta il preventivo per le spese d’esercizio;
+c) approva il conto consuntivo;
+d) nomina la commissione di revisione;
+e) stabilisce gli emolumenti del direttore e degli impiegati;
+f) adotta il regolamento organico dell’azienda;
+g) approva i regolamenti4.
 Art. 8
 L’assunzione dei pubblici servizi dovrà venire risolta dai due terzi dell’Assemblea rispettivamente col voto affermativo della maggioranza assoluta dei membri componenti il
 Consiglio comunale.
@@ -127,10 +111,7 @@ I membri di detta Commissione stanno in carica quattro anni e sono sempre rieleg
 La loro nomina è fatta all’entrata in funzione della Municipalità. Eventuali sostituzioni o nomine
 durante il quadriennio si intendono durature nel periodo in corso. Ai membri della Commissione
 potrà venire assegnata una congrua retribuzione da fissarsi nel regolamento organico.
-5
-
-Art. 12
-Nella Commissione amministratrice dovrà entrare a far parte almeno un membro del
+Art. 125 Nella Commissione amministratrice dovrà entrare a far parte almeno un membro del
 Municipio. Possono inoltre farne parte tutti coloro che abbiano i requisiti per essere municipali e
 non siano impiegati o parenti di impiegati dell’azienda nei gradi previsti dall’articolo 83 legge
 organica comunale.
@@ -144,32 +125,29 @@ a) rappresenta l’azienda di fronte ai terzi e in giudizio per gli oggetti dell
 Consiglio comunale, i quali deliberano a semplice maggioranza;
 b) presenta il preventivo e il consuntivo delle spese;
 c) nomina dietro concorso, il Direttore e gli impiegati;
-
-3
-
 Art. modificato dalla L 19.4.1966; in vigore dal 1.7.1966 - BU 1966, 200.
 Lett. introdotta dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982,13.
-5
-Art. modificato dal DL 16.12.1991; in vigore dal 1. 3.1992 - BU 1992, 63.
+5 Art. modificato dal DL 16.12.1991; in vigore dal 1.3.1992 - BU 1992, 63.
+3
 4
 
+2
+
+181.200
+d)
+
 allestisce i regolamenti da sottoporre per l’approvazione al Consiglio comunale e approva le
-6
-tariffe.
+tariffe.6
 2. Nelle vertenze dipendenti da istanza per rigetto di opposizione e così pure nelle azioni
 possessorie o provvisionali può la Municipalità proporre istanze giudiziarie o accettare la
 contestazione delle cause promosse contro il Comune senza essere astretta all’obbligo di chiedere
 l’assenso dell’Assemblea o del Consiglio comunale.
-d)
-
 Art. 14
 
-7
-
-…
-
+…7
 CAPO V
 Dei regolamenti
+
 Art. 15
 Ogni azienda municipale è retta da un regolamento organico adottato come alla lettera
 f) dell’articolo 7.
@@ -189,10 +167,7 @@ Art. 17
 
 La Municipalità adotterà inoltre gli altri regolamenti speciali richiesti dall’azienda.
 
-8
-
-Art. 18
-Tutti i regolamenti devono essere esposti al pubblico e approvati dal Consiglio di Stato
+Art. 188 Tutti i regolamenti devono essere esposti al pubblico e approvati dal Consiglio di Stato
 secondo le norme della LOC.
 CAPO VI
 Della Commissione di revisione
@@ -209,10 +184,7 @@ Art. 20
 Gli obblighi e attributi della Commissione di revisione sono quelli previsti dal Codice
 federale delle Obbligazioni, le cui disposizioni sono pure applicabili per stabilire le responsabilità
 dei commissari.
-9
-
-Art. 21
-La carica di revisore potrà essere retribuita con indennità da fissare nel regolamento
+Art. 219 La carica di revisore potrà essere retribuita con indennità da fissare nel regolamento
 organico. Alla stessa possono venire assunti i cittadini aventi i requisiti per essere municipali, salvo
 le incompatibilità previste dall’articolo 83 legge organica comunale.
 CAPO VII
@@ -220,17 +192,17 @@ Del Direttore
 Art. 22
 Per ogni azienda municipale sarà dalla Municipalità nominato un Direttore.
 1. È in facoltà della Municipalità di riunire sotto unica direzione più aziende municipalizzate.
-6
-
 Lett. introdotta dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13.
 Art. abrogato dalla L 20.2.2001; in vigore dal 1.5.2001 - BU 2001, 99.
-8
-Art. modificato dalla L 30.11.2009; in vigore dal 1.1.2010 - BU 2010, 16; precedenti modifiche: BU
+8 Art. modificato dalla L 30.11.2009; in vigore dal 1.1.2010 - BU 2010, 16; precedenti modifiche: BU
 1982, 13; BU 2009, 54.
-9
-Art. modificato dal DL 16.12.1991; in vigore dal 1.3.1992 - BU 1992, 63.
+9 Art. modificato dal DL 16.12.1991; in vigore dal 1.3.1992 - BU 1992, 63.
+6
 7
 
+3
+
+181.200
 2. Le attribuzioni del Direttore saranno determinate dal regolamento o dal contratto di nomina.
 CAPO VIII
 Degli impiegati
@@ -244,26 +216,15 @@ facoltà dei Comuni di provvedere all’assicurazione dei propri impiegati in ca
 invalidità.
 CAPO IX
 Delle aziende consorziali
-10
-
-Art. 25
-Per ragioni di interesse pubblico e segnatamente per un più razionale coordinamento
+Art. 2510 Per ragioni di interesse pubblico e segnatamente per un più razionale coordinamento
 due o più Comuni possono formare un consorzio. Sono per il resto applicabili le norme della legge
 sul consorziamento dei Comuni.
-11
-
-Art 26-34 ...
-12
-Art. 34bis ...
-13
-
-CAPO X
+Art 26-34 ...11
+Art. 34bis ...12
+CAPO X13
 Delle concessioni
 e del riscatto delle aziende di interesse pubblico
-14
-
-Art. 35
-Qualunque concessione di aziende d’interesse pubblico per essere valida deve
+Art. 3514 Qualunque concessione di aziende d’interesse pubblico per essere valida deve
 rispondere ai seguenti requisiti:
 a) essere votata dai due terzi dell’Assemblea comunale rispettivamente dalla maggioranza
 assoluta dei membri componenti il Consiglio comunale.
@@ -290,20 +251,18 @@ durata della concessione a partire dal secondo anno di concessione; essa dovrà
 segnatamente tener conto dell’evoluzione di tutti i costi determinanti.
 3. La procedura per la stipulazione di tariffe speciali deve pure essere particolarmente
 regolata;
+Art. modificato dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13; precedente modifica: BU
+1975, 97.
+11 Art. abrogati dalla L 21.2.1974; in vigore dal 1.6.1975 - BU 1975, 97.
+12 Art. abrogato dalla L 21.2.1974; in vigore dal 1.6.1975 - BU 1975, 97; introdotto dal DL 27.12.1920 BU 1921, 107.
+13 Capo modificato dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13.
+14 Art. modificato dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13; precedente modifica: BU
+1975, 97.
 10
 
-Art. modificato dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13; precedente modifica: BU
-1975, 97.
-11
-Art. abrogati dalla L 21.2.1974; in vigore dal 1.6.1975 - BU 1975, 97.
-12
-Art. abrogato dalla L 21.2.1974; in vigore dal 1.6.1975 - BU 1975, 97; introdotto dal DL 27.12.1920 BU 1921, 107.
-13
-Capo modificato dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13.
-14
-Art. modificato dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13; precedente modifica: BU
-1975, 97.
+4
 
+181.200
 f)
 
 determinare le multe in caso di contravvenzione e le condizioni di revoca della concessione in
@@ -313,14 +272,9 @@ Gli atti di concessione sono sottoposti per l’approvazione al Consiglio di Sta
 La concessione diventa esecutiva con tale approvazione.
 Art. 35a
 
-15
+...15
 
-...
-
-16
-
-Art. 36
-Le medesime formalità devono esser osservate nei casi di rinnovo, di modificazione o di
+Art. 3616 Le medesime formalità devono esser osservate nei casi di rinnovo, di modificazione o di
 prolungazione di una concessione già accordata: sono esclusi in ogni caso il rinnovo e la
 prolungazione in forma tacita.
 Art. 37
@@ -329,10 +283,7 @@ dai Comuni o Consorzi di Comuni.
 Il voto definitivo sul riscatto spetterà sempre all’Assemblea, rispettivamente al Consiglio comunale
 nelle forme stabilite dall’articolo 8 della presente legge e riservato il diritto di ricorso di cui
 all’articolo 7, lettera a).
-17
-
-1Alla scadenza della concessione e se la medesima non è stata rinnovata, il Comune è
-Art. 38
+Art. 3817 1Alla scadenza della concessione e se la medesima non è stata rinnovata, il Comune è
 tenuto ad assumere in proprio o a concedere ad una propria azienda municipalizzata o un’azienda
 consortile di cui fa parte il servizio d’interesse pubblico.
 2A tale scopo il Comune ha il diritto di chiedere l’anticipata immissione in possesso degli impianti
@@ -344,82 +295,51 @@ L’indennità così determinata potrà essere corretta qualora si verificassero
 le risultanze contabili. Dal valore così determinato sono infine deducibili i contributi di terzi per
 allacciamento.
 4bisIl riscatto può essere chiesto quando sia trascorso un terzo della durata complessiva della
-18
-concessione, e sarà preceduto dal preavviso di due anni.
+concessione, e sarà preceduto dal preavviso di due anni.18
 5Il riscatto della rete di distribuzione di energia elettrica potrà avvenire solo previo esame e
-19
-consenso del Consiglio di Stato, che dovrà determinarsi sulla modifica del comprensorio di rete.
+consenso del Consiglio di Stato, che dovrà determinarsi sulla modifica del comprensorio di rete.19
 6...20
-21
-
-Art. 39
-I Comuni o Consorzi che fanno luogo al riscatto si intendono sostituiti nei contratti, oneri
+Art. 3921 I Comuni o Consorzi che fanno luogo al riscatto si intendono sostituiti nei contratti, oneri
 e diritti dell’azienda riscattata, relativi all’esercizio del servizio pubblico, nonché negli obblighi verso
 il personale addetto al servizio stesso, purché i contratti siano stati stipulati e il personale
 regolarmente assunto prima della denuncia del riscatto.
 Degli oneri e diritti derivanti da detti contratti sarà tenuto calcolo nella determinazione
 dell’indennità di riscatto.
-22
-
-CAPITOLO XI
+CAPITOLO XI22
 Contestazioni e procedura
-23
-
-Art. 40
-Le contestazioni tra utenti e azienda municipalizzata o concessionaria sono decise in
+Art. 4023 Le contestazioni tra utenti e azienda municipalizzata o concessionaria sono decise in
 via di reclamo dal Consiglio di Stato. Contro la decisione del Consiglio di Stato è dato ricorso al
 Tribunale amministrativo.
 
-15
-
 Art. abrogato dalla L 30.11.2009; in vigore dal 1.1.2010 - BU 2010, 16; precedenti modifiche: BU 1982,
 13; BU 2009, 54.
-16
-Art. modificato dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13.
-17
-Art. modificato dalla L 5.10.1999; in vigore dal 3.12.1999 - BU 1999, 284; precedente modifica: BU
+16 Art. modificato dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13.
+17 Art. modificato dalla L 5.10.1999; in vigore dal 3.12.1999 - BU 1999, 284; precedente modifica: BU
 1982, 13.
-18
-Cpv. introdotto dalla L 4.11.2013; in vigore dal 1.1.2014 - BU 2013, 587.
-19
-Cpv. modificato dalla L 30.11.2009; in vigore dal 1.1.2010 - BU 2010, 16.
-20
-Cpv. abrogato dalla L 30.11.2009; in vigore dal 1.1.2010 - BU 2010, 16.
-21
-Art. modificato dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13.
-22
-Capo modificato dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13.
-23
-Art. modificato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 513.
+18 Cpv. introdotto dalla L 4.11.2013; in vigore dal 1.1.2014 - BU 2013, 587.
+19 Cpv. modificato dalla L 30.11.2009; in vigore dal 1.1.2010 - BU 2010, 16.
+20 Cpv. abrogato dalla L 30.11.2009; in vigore dal 1.1.2010 - BU 2010, 16.
+21 Art. modificato dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13.
+22 Capo modificato dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13.
+23 Art. modificato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 513.
+15
 
-24
+5
 
-Art. 41
-Le contestazioni tra Comune e azienda concessionaria sono decise in via di reclamo
+181.200
+Art. 4124 Le contestazioni tra Comune e azienda concessionaria sono decise in via di reclamo
 dal Consiglio di Stato. Contro la decisione del Consiglio di Stato è dato ricorso al Tribunale
 amministrativo.
-25
-
-Art. 42
-Per il resto sono applicabili le norme della legge di procedura per le cause
-amministrative.
-26
-
-Art. 43
-L’indennità di riscatto è stabilita, giusta le norme di cui all’art. 38 di questa legge, dal
+Art. 4225 Per il resto sono applicabili le norme della legge sulla procedura amministrativa del 24
+settembre 2013.
+Art. 4326 L’indennità di riscatto è stabilita, giusta le norme di cui all’art. 38 di questa legge, dal
 Tribunale delle espropriazioni, riservato il ricorso al Tribunale amministrativo ai sensi della legge di
 espropriazione.
 CAPITOLO XII
-27
-
-1I concessionari di reti elettriche possono far uso del suolo pubblico per ogni loro
-Art. 44
+Art. 4427 1I concessionari di reti elettriche possono far uso del suolo pubblico per ogni loro
 necessità. I relativi interventi soggiacciono ad autorizzazione da parte del municipio.
 2Restano riservati eventuali permessi previsti da altre leggi.
-28
-
-1Gli interventi dei concessionari di rete sono eseguiti a loro spese e secondo le regole
-Art. 45
+Art. 4528 1Gli interventi dei concessionari di rete sono eseguiti a loro spese e secondo le regole
 dell’arte. A lavori conclusi lo stato dei luoghi dev’essere ripristinato.
 2I Comuni consultano i gestori di rete nell’ambito della modifica o revisione della pianificazione
 locale e cooperano con essi nell’ambito dei lavori di costruzione di strade, piazze, marciapiedi o
@@ -427,49 +347,34 @@ altro.
 3La modifica delle linee o degli impianti del gestore, che dovesse essere richiesta dall’uso del
 suolo pubblico, dev’essere eseguita dal gestore a proprie spese. Resta riservata una diversa
 ripartizione per ragioni di equità.
-29
-
-Art. 45a 1I proprietari e i gestori di rete sono responsabili di ogni danno cagionato dalla
+Art. 45a29 1I proprietari e i gestori di rete sono responsabili di ogni danno cagionato dalla
 costruzione o dall’esercizio degli impianti elettrici.
 2Essi adottano le necessarie disposizioni per liberare il Comune da ogni responsabilità e si
 assumono i costi di eventuali liti giudiziarie.
 Art. 45b
 
-30
+...30
 
-...
-
-31
-
-32
-
-Art. 46
-La presente legge entra in vigore dopo trascorso il termine per l’esercizio del diritto di
+Art. 4631 La presente legge entra in vigore32 dopo trascorso il termine per l’esercizio del diritto di
 referendum. Da detta epoca si intendono abrogate tutte le disposizioni contrarie o incompatibili
 colla legge stessa.
-
 Pubblicata nel BU 1908, 95
 
-24
-
 Art. modificato dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13.
-Art. modificato dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13.
-26
-Art. modificato dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13.
-27
-Art. modificato dalla L 30.11.2009; in vigore dal 1.1.2010 - BU 2010, 16; precedenti modifiche: BU
+Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 480; precedente modifica: BU
+1982, 13.
+26 Art. modificato dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13.
+27 Art. modificato dalla L 30.11.2009; in vigore dal 1.1.2010 - BU 2010, 16; precedenti modifiche: BU
 1982, 13; BU 2009, 54.
-28
-Art. modificato dalla L 30.11.2009; in vigore dal 1.1.2010 - BU 2010, 16; precedenti modifiche: BU
+28 Art. modificato dalla L 30.11.2009; in vigore dal 1.1.2010 - BU 2010, 16; precedenti modifiche: BU
 1982, 13; BU 1998, 129; BU 2009, 54.
-29
-Art. modificato dalla L 30.11.2009; in vigore dal 1.1.2010 - BU 2010, 16; precedenti modifiche: BU
+29 Art. modificato dalla L 30.11.2009; in vigore dal 1.1.2010 - BU 2010, 16; precedenti modifiche: BU
 1982, 13; BU 2009, 54.
-30
-Art. abrogato dalla L 30.11.2009; in vigore dal 1.1.2010 - BU 2010, 16; precedenti modifiche: BU 1999,
+30 Art. abrogato dalla L 30.11.2009; in vigore dal 1.1.2010 - BU 2010, 16; precedenti modifiche: BU 1999,
 284; BU 2009, 54.
-31
-Art. introdotto dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13.
-32
-Entrata in vigore: 21 febbraio 1908 - BU 1908, 95.
+31 Art. introdotto dalla L 15.12.1981; in vigore dal 22.1.1982 - BU 1982, 13.
+32 Entrata in vigore: 21 febbraio 1908 - BU 1908, 95.
+24
 25
+
+6
