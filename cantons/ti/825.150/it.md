@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "825.150"
 title: "Regolamento sull’igiene delle acque balneabili"
 lang: "it"
-version: "2013-06-14"
-source: "https://www.lexfind.ch/tolv/108161/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/108165/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20411"
 format: "pdf"
 ---
@@ -198,32 +198,35 @@ alle disposizioni del presente regolamento.
 3Le infrazioni sono perseguite e punite dal Laboratorio cantonale; nei casi di esigua gravità si può
 prescindere dal procedimento penale.
 Rimedi di diritto
+8
 1Contro le decisioni del Laboratorio cantonale è data facoltà di reclamo all’autorità che
 Art. 21
-ha pronunciato il provvedimento nel termine di 15 giorni; il reclamo deve essere presentato per
+ha pronunciato il provvedimento entro il termine di 30 giorni; il reclamo deve essere presentato per
 iscritto e motivato.
-2Contro le decisioni su reclamo è dato ricorso al Consiglio di Stato nel termine di 15 giorni, le cui
-decisioni sono impugnabili davanti al Tribunale cantonale amministrativo nel termine di 15 giorni,
-secondo quanto previsto dalla Legge di procedura per le cause amministrative.
+2Contro le decisioni su reclamo è dato ricorso al Consiglio di Stato le cui decisioni sono
+impugnabili davanti al Tribunale cantonale amministrativo entro il termine di 30 giorni; è applicabile
+la legge sulla procedura amministrativa del 24 settembre 2013.
 Abrogazione
 Art. 22
 
+6
+
 Il regolamento sull’igiene delle acque balneabili del 13 aprile 1994 è abrogato.
 
-Entrata in vigore
-6
+Art. modificato dal R 12.6.2013; in vigore dal 14.6.2013 - BU 2013, 279.
+Art. modificato dal R 12.6.2013; in vigore dal 14.6.2013 - BU 2013, 279.
+8
+Art. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 118.
 7
 
-Art. modificato dal R 12.6.2013; in vigore dal 14.6.2013 - BU 2013, 279.
-Art. modificato dal R 12.6.2013; in vigore dal 14.6.2013 - BU 2013, 279.
-
+Entrata in vigore
 Art. 23
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-8
+9
 esecutivi ed entra immediatamente in vigore.
 
 Pubblicato nel BU 2011, 436.
 
-8
+9
 
 Entrata in vigore: 15 luglio 2011 - BU 2011, 436.
