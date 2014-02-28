@@ -3,13 +3,13 @@ jurisdiction: "ZH"
 number: "414.253.515"
 title: "Studienordnung für den Masterstudiengang in Angewandter Psychologie an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/132410/de"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/132412/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23588"
 format: "pdf"
 ---
 
-Masterstudiengang in Angewandter Psychologie, ZHAW
+Masterstudiengang in Angewandter Psychologie – ZHAW
 
 414.253.515
 
@@ -24,9 +24,8 @@ beschliesst:
 
 A. Allgemeine Bestimmungen
 § 1. Diese Studienordnung mit Anhang regelt in Ergänzung zur Gegenstand
-Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an
-der ZHAW vom 29. Januar 2008 (RPO)2 den Masterstudiengang in
-Angewandter Psychologie des Departements Angewandte Psychologie.
+Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der
+ZHAW vom 29. Januar 2008 (RPO)2 den Masterstudiengang in Angewandter Psychologie des Departements Angewandte Psychologie.
 § 2. Einzelheiten zum Studiengang, insbesondere zu den zu bele- Anhang
 genden Modulen, werden in einem Anhang geregelt.
 § 3. 1 Der Masterstudiengang in Angewandter Psychologie kann Vollzeit- und
@@ -42,13 +41,13 @@ von Credits
 während zehn Jahren ab dem Semester ihres Erwerbs angerechnet.
 2 Die Leitung Studium entscheidet über Ausnahmen.
 
-1. 10. 08 - 62
+1. 4. 14 - 84
 
 1
 
 414.253.515
 
-Masterstudiengang in Angewandter Psychologie, ZHAW
+Masterstudiengang in Angewandter Psychologie – ZHAW
 
 B. Zulassung zum Studium
 Allgemeine
@@ -67,9 +66,14 @@ im Verlauf des Masterstudiums zusätzliche Module zu belegen sind.
 
 Eignungsabklärung
 
-§ 6. 1 Alle Bewerberinnen und Bewerber müssen eine Eignungsabklärung durchlaufen.
-2 Fällt der Aufnahmeentscheid positiv aus, wird während der nächsten zwei Jahre ein Studienplatz zur Verfügung gestellt. Nach Ablauf
-dieser Frist ist das gesamte Zulassungsverfahren erneut zu durchlaufen.
+§ 6.4 1 Alle Bewerberinnen und Bewerber mit einem schweizerischen Bachelorabschluss in Psychologie (Hauptfach), deren Abschlussnote weniger als 5,0 beträgt, sowie alle zugelassenen Bewerberinnen
+und Bewerber mit einem nichtpsychologischen Bachelorabschluss oder
+einem ausländischen Psychologieabschluss müssen eine Eignungsabklärung durchlaufen.
+2 Den Bewerberinnen und Bewerbern, die eine Eignungsabklärung
+durchlaufen müssen, wird bei positivem Aufnahmeentscheid während
+der nächsten zwei Jahre ein Studienplatz zur Verfügung gestellt. Nach
+Ablauf dieser Frist ist das gesamte Zulassungsverfahren erneut zu
+durchlaufen.
 
 C. Module
 Angebot
@@ -86,19 +90,17 @@ Wahlpflichtmodule
 die im gleichen Semester abgelegt wurden, fallen jene mit den tieferen
 Noten als überzählig weg.
 
-D. Prüfungen und andere Leistungsnachweise
-Zeitpunkt
-der Leistungsnachweise
-
-§ 9. 1 Leistungsnachweise werden laufend erbracht.
-2 In den Modulbeschreibungen können für bestimmte Module zeitlich abgesetzte Prüfungen vorgesehen werden.
-
 2
 
-Masterstudiengang in Angewandter Psychologie, ZHAW
+Masterstudiengang in Angewandter Psychologie – ZHAW
 
 414.253.515
 
+D. Prüfungen und andere Leistungsnachweise
+§ 9. 1 Leistungsnachweise werden laufend erbracht.
+Zeitpunkt
+2 In den Modulbeschreibungen können für bestimmte Module zeit- der Leistungsnachweise
+lich abgesetzte Prüfungen vorgesehen werden.
 § 10. 1 Mündliche Prüfungen finden unter Beizug einer Expertin Expertinnen
 und Experten
 oder eines Experten statt.
@@ -130,24 +132,26 @@ Anschlussmoduls erst nach erfolgreicher Wiederholung des vorangehenden Moduls m�
 § 14. 1 Am nächsten regulären Termin müssen wiederholt werden: Wiederholung
 a. Module mit einer Bewertung unter 3,5,
 b. Module mit dem Prädikat «nicht bestanden»,
-c. Module nach einer erfolglosen Nachbesserung,
-d. Module, bei denen auf eine Nachbesserung verzichtet wurde.
-2 Es sind sämtliche ungenügenden Leistungsnachweise des Moduls
-zu wiederholen.
 
-1. 10. 08 - 62
+1. 4. 14 - 84
 
 3
 
 414.253.515
-Masterarbeit
 
-Masterstudiengang in Angewandter Psychologie, ZHAW
+Masterstudiengang in Angewandter Psychologie – ZHAW
+
+c. Module nach einer erfolglosen Nachbesserung,
+d. Module, bei denen auf eine Nachbesserung verzichtet wurde.
+2 Es sind sämtliche ungenügenden Leistungsnachweise des Moduls
+zu wiederholen.
+Masterarbeit
 
 § 15. 1 Die Masterarbeit wird in der gewählten Vertiefungsrichtung geschrieben. Die Studienleitung entscheidet über begründete Ausnahmen.
 2 Mit der Masterarbeit kann begonnen werden, wenn
 a. 60 Credits insgesamt sowie
-b. sämtliche Credits aus der Modulkategorie Forschung erreicht sind.
+b.4 sämtliche Credits aus der Modulkategorie Forschungsmethoden
+des 1. und 2. Semesters Vollzeit erreicht sind.
 3 Die Masterarbeit kann einzeln oder zu zweit geschrieben werden.
 
 E. Studienabschluss und Masterdiplom
@@ -194,7 +198,7 @@ E
 
 4
 
-Masterstudiengang in Angewandter Psychologie, ZHAW
+Masterstudiengang in Angewandter Psychologie – ZHAW
 
 414.253.515
 
@@ -205,11 +209,34 @@ den Fachhochschulrat am 1. Oktober 2008 in Kraft.
 Inkrafttreten
 
 1
-2
 
 OS 63, 503. Vom Fachhochschulrat genehmigt am 26. August 2008.
 LS 414.252.3.
+3 Eingefügt durch B vom 31. Oktober 2013 (OS 69, 43; ABl 2013-12-20). In
+Kraft seit 1. März 2014.
+4 Fassung gemäss B vom 31. Oktober 2013 (OS 69, 43; ABl 2013-12-20). In Kraft
+seit 1. März 2014.
+2
 
-1. 10. 08 - 62
+1. 4. 14 - 84
 
 5
+
+414.253.515
+
+Masterstudiengang in Angewandter Psychologie – ZHAW
+
+Anhang3
+zur Studienordnung für den Masterstudiengang
+in Angewandter Psychologie an der Zürcher Hochschule
+für Angewandte Wissenschaften
+Der Anhang zur Studienordnung für den Masterstudiengang in Angewandter Psychologie an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch
+in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
+Zürcher Hochschule für Angewandte Wissenschaften
+Ressort Lehre
+Gertrudstrasse 15
+Postfach
+8400 Winterthur
+bezogen oder unter www.zhaw.ch eingesehen werden.
+
+6
