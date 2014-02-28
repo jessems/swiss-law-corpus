@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "910.100"
 title: "Legge sull’agricoltura"
 lang: "it"
-version: "2014-01-17"
-source: "https://www.lexfind.ch/tolv/181289/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/181290/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32135"
 format: "pdf"
 ---
@@ -229,7 +229,8 @@ finanziamento dell’amministrazione delle organizzazioni dei produttori e delle
 categoria né al finanziamento di misure i cui benefici sono riservati ai membri di tali organizzazioni.
 3I contributi sono prelevati dalle organizzazioni sia dei produttori sia di categoria.
 4Contro l’imposizione della tassa è dato ricorso al Dipartimento delle finanze e dell’economia
-secondo le norme della legge di procedura per le cause amministrative.
+7
+secondo le norme della legge sulla procedura amministrativa del 24 settembre 2013.
 5Le decisioni di tassazione cresciute in giudicato sono parificate alle sentenze esecutive ai sensi
 dell’art. 80 LEF.
 Capitolo V
@@ -261,19 +262,22 @@ Art. 17
 a oneri il versamento dei contributi.
 Azienda senza successione familiare
 a) beneficiari
+
+6
+7
+
+Art. modificato dalla L 26.11.2013; in vigore dal 1.9.2013 - BU 2014, 10.
+Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 481.
+
 1Ai giovani agricoltori che hanno seguito e concluso una formazione di base nel settore
 Art. 18
 agricolo e affittano a lunga scadenza o comperano un’azienda agricola, secondo i criteri dell’art.
 16 cpv. 2 lett. a) e b), senza successione può essere concesso un aiuto iniziale unico.
-6
-
-Art. modificato dalla L 26.11.2013; in vigore dal 1.9.2013 - BU 2014, 10.
-
 2Possono pure beneficiare di questo aiuto persone che, con una formazione adeguata, intendono
-
 comperare o affittare un’azienda agricola.
 3Il gestore deve lavorare a titolo principale nell’agricoltura.
 4L’aiuto iniziale può essere concesso, di regola, fino al compimento del 40° anno di età.
+
 b) contributo
 1L’ammontare massimo dell’aiuto iniziale è di fr. 50'000.--.
 Art. 19
@@ -289,7 +293,7 @@ ticinese per i quali vengono versati i contributi di declività generali federal
 3Il Consiglio di Stato fissa il contributo di superficie per ettaro. Esso non può essere superiore a
 quello federale.
 Contributi per la qualità ecologica
-7
+8
 Art. 20a 1Al fine di conservare e favorire la varietà naturale delle specie, il Cantone, con la
 Confederazione, promuove, mediante aiuti finanziari, superfici di compensazione ecologica di
 qualità biologica superiore e l’interconnessione di superfici di compensazione ecologica sulla
@@ -325,13 +329,13 @@ qualora i tenitori si organizzano in consorzi di allevamento o in associazioni e
 tale servizio.
 3Il Cantone è pure tenuto a contribuire alle spese per l’organizzazione di esposizioni per
 l’approvazione dei riproduttori maschi o le esposizioni consortili.
-Capitolo VI
-Condotte veterinarie e assicurazione bestiame
 
-7
+8
 
 Art. introdotto dalla L 20.10.2009; in vigore dal 15.12.2009 - BU 2009, 542.
 
+Capitolo VI
+Condotte veterinarie e assicurazione bestiame
 Condotte veterinarie
 1Il territorio cantonale è suddiviso in condotte veterinarie.
 Art. 24
@@ -357,7 +361,7 @@ Contributo alle casse di assicurazione
 del bestiame
 1Il Cantone sostiene le casse di assicurazione del bestiame bovino, ovino e caprino
 Art. 27
-8
+9
 con un contributo annuo forfetario, determinato annualmente dal Consiglio di Stato.
 2Per beneficiare del contributo le casse devono avere almeno 10 proprietari di bestiame affiliati o
 100 unità di bestiame grosso (UBG).
@@ -389,14 +393,14 @@ concesso un contributo annuo.
 2Il versamento del contributo è subordinato allo svolgimento di opera fattiva a favore
 dell’agricoltura ticinese, coordinando l’attività delle associazioni agricole affiliate, allo scopo di
 assicurare un’unità d’azione nel contesto organizzativo e socio-economico dell’agricoltura.
-3L’ammontare del contributo è stabilito in sede di preventivo. Il Consiglio di Stato può subordinarlo
-ad un mandato di prestazione.
-8
+9
 
 Cpv. modificato dalla L 17.12.2008; in vigore dal 1.4.2009 - BU 2009, 173.
 
-4Il Consiglio di Stato collabora nell’incasso delle quote volontarie versate dalle aziende agricole.
+3L’ammontare del contributo è stabilito in sede di preventivo. Il Consiglio di Stato può subordinarlo
 
+ad un mandato di prestazione.
+4Il Consiglio di Stato collabora nell’incasso delle quote volontarie versate dalle aziende agricole.
 Organizzazioni agricole nazionali
 Art. 32
 Il Cantone può aderire a enti o ad associazioni intercantonali o nazionali di interesse
@@ -428,7 +432,7 @@ in materia di agricoltura, con facoltà di delega delle proprie competenze alle 
 subordinate.
 2L’esecuzione può essere delegata alle organizzazioni dei produttori o di categoria.
 Prestazioni finanziarie
-9
+10
 1Lo Stato garantisce le prestazioni finanziarie, quando la Confederazione subordina
 Art. 37
 alla partecipazione del Cantone la concessione di contributi e crediti federali.
@@ -438,9 +442,7 @@ massimo sussidiabile secondo la legislazione federale in materia.
 globalmente ogni quattro anni dal Gran Consiglio, all’inizio della legislatura.
 4Il Consiglio di Stato, nei limiti del credito quadro accordato dal Gran Consiglio di cui al cpv. 3, è
 competente per la concessione dei singoli contributi e per stabilire eventuali ordini di priorità.
-5Concede inoltre gli aiuti agli investimenti di cui al capitolo III della presente legge fino all’importo
-annuo globale per beneficiario di fr. 500’000.--; per importi superiori la competenza è del Gran
-Consiglio.
+5…11
 Statistiche
 Art. 38
 Il Consiglio di Stato può ordinare rilevamenti coordinati e indagini statistiche
@@ -453,10 +455,11 @@ dell’uso razionale delle opere e attrezzature realizzate con l’aiuto dello S
 2I beneficiari di contributi sono tenuti al rispetto delle norme particolari relative all’ottenimento dei
 contributi federali o cantonali specifici.
 Tasse e spese
-
-9
+10
+11
 
 Art. modificato dalla L 17.12.2008; in vigore dal 1.4.2009 - BU 2009, 173.
+Cpv. abrogato dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 16.
 
 Art. 40
 Il Consiglio di Stato fissa tasse e spese prelevate per gli accertamenti e per le decisioni
@@ -473,14 +476,14 @@ d) quando per motivi ingiustificati, si verifica un cambiamento di destinazione 
 sussidiate.
 2L’obbligo di restituzione si estingue dopo un periodo di venti anni per le costruzioni rurali e dopo
 dieci anni per le attrezzature.
-3…10
+3…12
 Ipoteca legale
-11
+13
 Art. 42
 A garanzia della restituzione di cui all’art. 41 è riconosciuta allo Stato un’ipoteca legale,
 che richiede per la sua validità l’iscrizione nel registro fondiario.
 Rimedi di diritto
-12
+14
 Art. 42a Contro le decisioni del Dipartimento in materia di miglioramenti strutturali sussidiati è
 dato ricorso al Consiglio di Stato, le cui decisioni sono impugnabili davanti al Tribunale cantonale
 amministrativo.
@@ -488,7 +491,7 @@ Disposizioni penali
 1Le contravvenzioni alla presente Legge e alle disposizioni esecutive sono punibili con
 Art. 43
 una multa fino a fr. 5'000.-- in base alla legge del 20 aprile 2010 di procedura per le
-13
+15
 contravvenzioni.
 2La multa è inflitta dal Dipartimento competente.
 3Sono riservate le decisioni circa la revoca e la restituzione delle prestazioni.
@@ -516,23 +519,23 @@ l’art. 18 della Legge sulla conservazione del territorio agricolo del 19 dicem
 il Decreto legislativo del 6 febbraio 1995 concernente lo stanziamento di un contributo allo
 smercio del bestiame e un sussidio all’Unione contadini ticinesi.
 Entrata in vigore
-10
+12
 
 Cpv. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 37.
 Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 474.
-12
+14
 Art. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 37.
-13
+15
 Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 260.
-11
+13
 
 1La presente Legge, trascorsi i termini per l’esercizio del diritto di referendum, è
 Art. 48
 pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino.
-2Il Consiglio di Stato ne fissa la data dell’entrata in vigore.14
+2Il Consiglio di Stato ne fissa la data dell’entrata in vigore. 16
 
-Pubblicato nel BU 2003, 129.
+Pubblicata nel BU 2003, 129.
 
-14
+16
 
 Entrata in vigore: 1° gennaio 2003 - BU 2003, 137.
