@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "835.110"
 title: "Regolamento sull’organizzazione della lotta contro gli incendi, gli inquinamenti ed i danni della natura"
 lang: "it"
-version: "1998-08-11"
-source: "https://www.lexfind.ch/tolv/102533/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/102537/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19857"
 format: "pdf"
 ---
@@ -64,9 +64,7 @@ decisa dal Dipartimento delle finanze e dell’economia, su proposta dei Comuni 
 
 1
 
-Lett. modificata dal R 5.8.1998; in vigore dall' 11.8.1998 - BU 1998, 268.
-
-1
+Lett. modificata dal R 5.8.1998; in vigore dall'11.8.1998 - BU 1998, 268.
 
 il parere della Federazione Cantonale Ticinese dei Corpi Pompieri. Il Dipartimento dispone di
 facoltà autonoma di proposta.
@@ -132,8 +130,6 @@ b) Quadri:
 primotenente dopo aver frequentato con esito positivo i corsi cantonali e federali di
 
 2
-
-2
 a)
 b)
 
@@ -189,8 +185,9 @@ Cantonale Ticinese dei Corpi Pompieri e ratificato dal Dipartimento delle finanz
 2La ratifica del reclutamento può essere revocata in caso di mancato assolvimento della scuola
 reclute entro un termine di tre anni dal reclutamento stesso.
 3Le dimissioni e le destituzioni devono essere segnalate all’Ufficio della difesa contro gli incendi.
-Contro la decisione di destituzione é data facoltà di ricorso al Consiglio di Stato entro un termine di
-15 giorni dall’intimazione.
+Contro la decisione di destituzione è data facoltà di ricorso al Consiglio di Stato entro il termine di
+2
+30 giorni dalla notifica.
 4Il grado di appuntato può essere conferito ai pompieri particolarmente meritevoli. Il numero degli
 appuntati non può essere superiore a quello dei sottufficiali.
 Limiti di età
@@ -202,17 +199,18 @@ dal Medico Cantonale.
 3Sono riservate eccezioni in favore di militi attivi occupati almeno a metà tempo nei corpi pompieri
 in qualità di dipendenti comunali.
 Criteri di idoneità
+2
+
+Cpv. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 120.
+
 1I militi dai 50 ai 60 anni devono inoltre venire sottoposti ogni 2 anni ad una visita
 Art. 11
 medica di controllo, che attesti l’idoneità a svolgere il servizio nei corpi pompieri.
-
-3
-
 2Il Comandante può ordinare in ogni tempo una visita di controllo indipendentemente dall’età del
-
 milite.
 3Sono riservate le disposizioni particolari emanate dall’Ufficio della difesa contro gli incendi per i
 portatori di apparecchi per la protezione della respirazione.
+
 Specialisti tecnici
 Art. 12
 I Dipartimenti competenti assicurano ai singoli corpi pompieri la collaborazione di
@@ -266,8 +264,6 @@ a) Acquisto e proprietà
 Art. 17
 veicoli atti a garantire l’esecuzione dei compiti previsti dalla legge e da contratti di prestazione
 specifici è effettuata dai Dipartimenti competenti.
-
-4
 
 2L’equipaggiamento, il materiale, le attrezzature e i veicoli acquistati dallo Stato sono di proprietà di
 
@@ -330,10 +326,8 @@ dalla Legge sullo stato di necessità, riservata la facoltà di recupero delle s
 3Lo Stato rimborsa integralmente ai singoli corpi pompieri i costi relativi agli interventi di lotta contro
 gli incendi di bosco e in caso di inquinamenti e incidenti chimici.
 
-5
-
 b) Recupero
-2
+3
 1I Dipartimenti competenti procedono, nei limiti stabiliti dalla legge, all’allestimento della
 Art. 25
 casistica per la quale è previsto il recupero delle spese. Per le spese derivanti da interventi in caso
@@ -391,10 +385,6 @@ Il presente regolamento è pubblicato sul Bollettino ufficiale delle leggi e deg
 esecutivi del Cantone Ticino ed entra in vigore retroattivamente al 1 gennaio 1998.
 
 Pubblicato nel BU 1998, 103.
-2
+3
 
-Art. modificato dal R 5.8.1998; in vigore dall' 11.8.1998 - BU 1998, 268.
-
-6
-
-7
+Art. modificato dal R 5.8.1998; in vigore dall'11.8.1998 - BU 1998, 268.
