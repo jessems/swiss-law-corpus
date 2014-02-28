@@ -4,8 +4,8 @@ sr: "143.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/96"
 title: "Ordinanza del DFGP del 16 febbraio 2010 sui documenti d'identità dei cittadini svizzeri"
 lang: "it"
-version: "2010-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/96/20100301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-96-20100301-it-pdf-a.pdf"
+version: "2014-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/96/20140301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-96-20140301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sui documenti d’identità dei cittadini svizzeri
 
 143.111
 
-del 16 febbraio 2010 (Stato 1° marzo 2010)
+del 16 febbraio 2010 (Stato 1° marzo 2014)
 
 Il Dipartimento federale di giustizia e polizia (DFGP),
 visti gli articoli 4, 9 capoverso 2 e 58 capoverso 1 dell’ordinanza
@@ -60,7 +60,7 @@ ISO/IEC 7810; formato ID-1; OACI 9303
 
 143.111
 
-Cittadinanza. Domicilio. Dimora
+Documenti d’identità
 
 Sezione 2: Contenuto del documento d’identità
 Art. 4
@@ -82,12 +82,35 @@ trattini.
 anticipato e iscritto nel campo come ultima componente del cognome, d’intesa con
 la persona richiedente. I cognomi abbreviati sono iscritti interamente e nell’ordine
 corretto nella rubrica delle integrazioni d’ufficio del passaporto.
-4 Su richiesta è consentito iscrivere come cognome il cognome d’affinità. Se la
+4 ...5
 
-persona richiedente ha un cognome doppio ai sensi dell’articolo 160 capoverso 2 del
-Codice civile5, non è consentito iscrivere il cognome d’affinità. Se il cognome
-d’affinità non è iscritto come cognome ufficiale, è consentito iscriverlo, su richiesta
-della persona richiedente, nella rubrica delle integrazioni d’ufficio del passaporto.
+Art. 4a6
+
+Cognome d’affinità
+
+1 Il cognome d’affinità ai sensi della presente ordinanza evidenzia il legame tra due
+
+persone coniugate o due partner di un’unione domestica registrata. Su richiesta della
+persona richiedente, esso può essere iscritto come cognome nel passaporto e nella
+carta d’identità oppure come complemento ufficiale nel passaporto.
+2 La prima parte del cognome d’affinità è costituita dall’attuale cognome ufficiale
+
+della persona richiedente. A esso può essere aggiunto mediante un trattino:
+a.
+
+in caso di cognome comune: l’ultimo cognome ufficiale o il cognome da
+celibe o nubile portato prima del matrimonio o della registrazione dell’unione domestica dalla persona il cui cognome non figura nel cognome
+comune;
+
+b.
+
+in caso di cognome diverso: il cognome ufficiale o il cognome da celibe o
+nubile del coniuge o del partner.
+
+3 Un cognome d’affinità già utilizzato può essere mantenuto anche dopo lo sciogli-
+
+mento del matrimonio o dell’unione registrata, se il cognome ufficiale non è stato
+modificato al momento dello scioglimento.
 Art. 5
 
 Nome
@@ -96,6 +119,20 @@ Nome
 
 degli abitanti, nell’atto d’origine, nel registro delle famiglie o in ISA. Il nome usuale
 non è contrassegnato.
+5
+6
+
+2
+
+Abrogato dal n. I dell’O del DFGP del 29 gen. 2014, con effetto dal 1° mar. 2014
+(RU 2014 459).
+Introdotto dal n. I dell’O del DFGP del 29 gen. 2014, in vigore dal 1° mar. 2014
+(RU 2014 459).
+
+Documenti d’identità dei cittadini svizzeri. O del DFGP
+
+143.111
+
 2 Per il rilascio di un passaporto sono disponibili per il nome al massimo 45 caratteri
 
 compresi gli spazi vuoti. Per il rilascio di una carta d’identità o in caso di un’offerta
@@ -117,16 +154,6 @@ Data di nascita
 1 La data di nascita è indicata nella successione giorno, mese, anno, con otto cifre e
 
 due punti di separazione (gg.mm.aaaa).
-5
-
-2
-
-RS 210
-
-Documenti d’identità dei cittadini svizzeri. O del DFGP
-
-143.111
-
 2 Se il giorno esatto o il mese di nascita non è noto o se entrambi sono sconosciuti, le
 
 cifre ignote sono sostituite con degli zeri. L’anno di nascita dev’essere sempre
@@ -135,8 +162,8 @@ Art. 7
 
 Sesso
 
-Il sesso è iscritto nel documento d’identità in forma abbreviata (F = femminile; M =
-maschile).
+Il sesso è iscritto nel documento d’identità in forma abbreviata (F = femminile;
+M = maschile).
 Art. 8
 
 Statura
@@ -164,9 +191,15 @@ caratteri allegata.
 3 Le limitazioni della validità del passaporto sono iscritte sotto forma di integrazioni
 
 d’ufficio.
+3
+
+143.111
+
+Documenti d’identità
+
 4 La
 
-successiva iscrizione di un’integrazione d’ufficio o la sua cancellazione
+successiva iscrizione di un complemento ufficiale7 o la sua cancellazione
 dev’essere richiesta all’autorità di rilascio competente, che la documenta. La persona
 richiedente deve portare con sé il passaporto quando si presenta personalmente
 all’autorità.
@@ -183,12 +216,7 @@ di età inferiore a 7 anni, per il rilascio di una carta d’identità invece de
 iscrivono tre asterischi (***).
 3 I documenti d’identità non possono essere firmati da un’altra persona.
 
-3
-
-143.111
 Art. 12
-
-Cittadinanza. Domicilio. Dimora
 
 Fotografia
 
@@ -199,7 +227,7 @@ dev’essere registrata in una cartella separata su una chiave USB non cifrata e
 protetta contro l’accesso (sistema di file FAT 32). Le autorità di rilascio non rispondono di eventuali perdite di dati registrati sulla chiave USB.
 2 La fotografia dev’essere consegnata come immagine a livelli di grigio (8 bit/pixel)
 
-in formato JPEG6 compresso e di qualità elevata (dimensioni del file pari a circa
+in formato JPEG8 compresso e di qualità elevata (dimensioni del file pari a circa
 700 KB) nonché in formato Baseline (standard). È vietato ritoccarla.
 3 Ad eccezione dei requisiti riguardanti il formato si devono rispettare le prescrizioni
 
@@ -216,11 +244,8 @@ b.
 la distanza fra gli occhi (da pupilla a pupilla) deve corrispondere al 15–20
 per cento della larghezza dell’immagine;
 
-c.
-
-gli occhi devono essere situati in una zona compresa tra il 50 e il 70 per
+c.9 gli occhi devono essere situati in una zona compresa tra il 50 e il 60 per
 cento dell’altezza dell’immagine misurata dal margine inferiore.
-
 5 La
 
 fotografia portata dalla persona richiedente è controllata con l’ausilio di
@@ -230,13 +255,29 @@ alcun diritto all’uso della fotografia se essa non soddisfa tutti i requisiti.
 6 Il fatto di portare una fotografia non comporta una riduzione dell’emolumento.
 
 Alla persona richiedente non sono rimborsate le spese.
+7
+8
+9
+
+4
+
+Nuova espr. giusta il n. I dell’O del DFGP del 29 gen. 2014, in vigore dal 1° mar. 2014
+(RU 2014 459).
+ISO/IEC IS 10918-1
+Nuovo testo giusta il n. I dell’O del DFGP del 29 gen. 2014, in vigore dal 1° mar. 2014
+(RU 2014 459).
+
+Documenti d’identità dei cittadini svizzeri. O del DFGP
+
 Art. 13
+
+143.111
 
 Campionario di fotografie
 
-In virtù dell’articolo 5 della legge del 18 giugno 20047 sulle pubblicazioni ufficiali il
-campionario di fotografie non è pubblicato nella Raccolta ufficiale delle leggi federali. Esso è accessibile in forma elettronica8 e può essere consultato gratuitamente
-presso le autorità di rilascio.
+In virtù dell’articolo 5 della legge del 18 giugno 200410 sulle pubblicazioni ufficiali
+il campionario di fotografie non è pubblicato nella Raccolta ufficiale delle leggi
+federali. Esso è accessibile in forma elettronica11 e può essere consultato gratuitamente presso le autorità di rilascio.
 Art. 14
 
 Impronte digitali
@@ -250,21 +291,6 @@ Data del rilascio e validità
 1 La data del rilascio di un documento d’identità corrisponde alla data di produzione
 
 e costituisce la base per il calcolo della validità.
-
-6
-7
-8
-
-4
-
-ISO/IEC IS 10918-1
-RS 170.512
-www.passaportosvizzero.ch
-
-Documenti d’identità dei cittadini svizzeri. O del DFGP
-
-143.111
-
 2 Determinante
 
 per il calcolo della validità è l’età della persona richiedente al
@@ -274,7 +300,7 @@ Art. 16
 
 Numero del documento d’identità
 
-Il servizio preposto alla stesura assegna un numero unico a ogni documento
+Il servizio preposto all’allestimento12 assegna un numero unico a ogni documento
 d’identità. Per i passaporti il numero è inoltre creato secondo il principio di casualità.
 
 Sezione 3: Registrazione di ulteriori dati in ISA
@@ -298,16 +324,40 @@ Cognomi e nomi dei genitori
 1 È obbligatorio registrare i cognomi e i nomi ufficiali dei genitori al momento del
 
 sorgere del rapporto di filiazione.
+
+10
+11
+12
+
+RS 170.512
+www.passaportosvizzero.ch
+Nuova espr. giusta il n. I dell’O del DFGP del 29 gen. 2014, in vigore dal 1° mar. 2014
+(RU 2014 459). Di detta mod. é tenuto conto in tutto il presente testo.
+
+5
+
+143.111
+
+Documenti d’identità
+
 2 Se la madre o il padre non ha un cognome o un nome, se vi sono dubbi sui nomi o i
 
 cognomi oppure se il cognome, il nome o entrambi sono sconosciuti, si iscrivono tre
 asterischi (***).
-Art. 19
+Art. 1913
 
-Cognomi e nomi del tutore
+Tutela o curatela generale
 
-Se la persona richiedente è sotto tutela, oltre ai cognomi e ai nomi dei genitori si
-registrano anche il cognome e il nome ufficiale del tutore.
+Se la persona richiedente è sotto tutela o curatela generale, si registrano anche i
+seguenti dati:
+a.
+
+per le persone minorenni, il cognome ufficiale e il nome del tutore;
+
+b.
+
+per le persone maggiorenni, il cognome ufficiale e il nome del curatore.
+
 Art. 20
 
 Allegati
@@ -335,16 +385,10 @@ il consenso del rappresentante legale;
 
 la decisione sull’assegnazione dell’autorità parentale;
 
-5
-
-143.111
-
-Cittadinanza. Domicilio. Dimora
-
 –
 
 le motivazioni delle integrazioni d’ufficio effettuate secondo l’articolo 2
-capoverso 4 della legge del 22 giugno 20019 sui documenti d’identità (LDI)
+capoverso 4 della legge del 22 giugno 200114 sui documenti d’identità (LDI)
 e l’articolo 14 capoverso 5 ODI;
 
 –
@@ -368,9 +412,24 @@ Art. 21
 Registrazioni in ISA per le persone cui non è ancora stato rilasciato
 alcun documento d’identità ai sensi della LDI
 
-In relazione al trattamento dei dati previsto all’articolo 13 LDI10 e all’articolo 29
+In relazione al trattamento dei dati previsto all’articolo 13 LDI15 e all’articolo 29
 ODI, sono registrati in ISA cognome/i, nome/i, data e luogo di nascita, luogo
 d’origine, sesso e cognome dei genitori.
+
+13
+14
+15
+
+6
+
+Nuovo testo giusta il n. I dell’O del DFGP del 29 gen. 2014, in vigore dal 1° mar. 2014
+(RU 2014 459).
+RS 143.1
+RS 143.1
+
+Documenti d’identità dei cittadini svizzeri. O del DFGP
+
+143.111
 
 Capitolo 3: Richiesta, rilascio e perdita
 Sezione 1: Procedura di richiesta e di rilascio
@@ -399,20 +458,7 @@ adeguata con la diligenza richiesta dalle circostanze.
 
 di rilascio competente registra in ISA l’autorizzazione separata del
 rappresentante legale.
-
-9
-10
-
-6
-
-RS 143.1
-RS 143.1
-
-Documenti d’identità dei cittadini svizzeri. O del DFGP
-
 Art. 24
-
-143.111
 
 Rettifica dei dati in ISA conformemente all’articolo 35 capoverso 1
 ODI
@@ -445,7 +491,13 @@ sue parti.
 
 rilascio competente notifica il caso all’Ufficio federale di polizia (Ufficio federale)
 mediante un rapporto sulle circostanze e sulle misure ordinate.
+
+7
+
+143.111
 Art. 26
+
+Documenti d’identità
 
 Invalidamento o distruzione del documento d’identità
 
@@ -473,12 +525,7 @@ sostitutivo al datore di lavoro del titolare del passaporto, qualora persona deg
 fiducia, o a qualsiasi altra persona degna di fiducia, affinché possa procurare i visti.
 Non appena non è più utilizzato, il passaporto sostitutivo deve essere consegnato
 spontaneamente all’autorità di rilascio competente.
-7
-
-143.111
 Art. 28
-
-Cittadinanza. Domicilio. Dimora
 
 Rilascio di documenti d’identità in caso di matrimonio
 
@@ -500,6 +547,13 @@ celebrazione del matrimonio.
 
 temporaneamente in possesso di entrambi i documenti d’identità. Il nuovo documento d’identità può essere rilasciato soltanto se i dati personali corrispondono a
 quelli dell’atto di matrimonio. Il vecchio documento d’identità dev’essere ritirato al
+
+8
+
+Documenti d’identità dei cittadini svizzeri. O del DFGP
+
+143.111
+
 momento del rilascio di quello nuovo e restituito all’autorità di rilascio competente,
 che lo invalida o lo distrugge.
 4 I dati personali per il rilascio di un documento d’identità in caso di matrimonio
@@ -521,20 +575,15 @@ Conservazione di passaporti vergini
 
 1 Le autorità di rilascio ritirano i passaporti provvisori non ancora personalizzati
 
-(passaporti vergini) presso il servizio preposto alla stesura adottando misure di sicurezza adeguate.
+(passaporti vergini) presso il servizio preposto all’allestimento adottando misure di
+sicurezza adeguate.
 2 Le autorità di rilascio gestiscono e conservano i passaporti vergini in modo sicuro e
 
 documentato.
 3 Il furto di passaporti vergini dev’essere notificato senza indugio alla polizia e
 
 all’Ufficio federale. I numeri dei relativi documenti d’identità devono essere segnalati nel sistema informatizzato di ricerca RIPOL e bloccati in ISA.
-8
-
-Documenti d’identità dei cittadini svizzeri. O del DFGP
-
 Art. 31
-
-143.111
 
 Casi speciali
 
@@ -553,7 +602,13 @@ lari. Tali documenti fungono da documenti d’identità sostitutivi per i cittad
 2 I lasciapassare devono contenere almeno i dati personali, la durata di validità e una
 
 fotografia.
+
+9
+
+143.111
 Art. 33
+
+Documenti d’identità
 
 Durata e settore di validità
 
@@ -563,9 +618,7 @@ Durata e settore di validità
 lasciapassare deve essere redatto in almeno una delle lingue nazionali svizzere
 nonché nella lingua compresa nello Stato in cui opera l’autorità di rilascio.
 
-Capitolo 6:
-Richiesta di una CID mediante il modulo di richiesta presso il Comune
-di domicilio
+Capitolo 6: Richiesta di una CID presso il Comune di domicilio16
 Art. 34
 
 Applicazione analoga
@@ -588,13 +641,6 @@ viso separato l’UFCL invia alle autorità richiedenti i moduli di richiesta ne
 4 Se i moduli di richiesta non arrivano a destinazione in tempo utile dopo il preav-
 
 viso dell’invio da parte dell’UFCL, l’autorità richiedente deve informare senza
-
-9
-
-143.111
-
-Cittadinanza. Domicilio. Dimora
-
 indugio del ritardo l’autorità di rilascio competente. Quest’ultima informa l’Ufficio
 federale e, se del caso, esegue il blocco dei moduli di richiesta in ISA.
 5 L’autorità richiedente invalida i moduli di richiesta danneggiati o altrimenti dive-
@@ -615,14 +661,70 @@ dall’obbligo di presentarsi personalmente conformemente all’articolo 12 capo
 
 richiedente compila il modulo in modo veritiero e accurato. Esso
 dev’essere firmato dal responsabile.
+
+16
+
+10
+
+Nuovo testo giusta il n. I dell’O del DFGP del 29 gen. 2014, in vigore dal 1° mar. 2014
+(RU 2014 459).
+
+Documenti d’identità dei cittadini svizzeri. O del DFGP
+
+Art. 35a17
+
+143.111
+
+Requisiti di hardware e software
+
+1 L’hardware utilizzato dal Comune di domicilio deve soddisfare i seguenti requisiti
+
+minimi:
+a.
+
+computer standard reperibile in commercio con uno spazio di memoria
+disponibile di 500 MB, una memoria di lavoro di 1 GB e accesso a Internet;
+
+b.
+
+scanner: accessibile dalla postazione di lavoro tramite il driver Twain o
+WIA, con risoluzione configurabile fino a 600 dpi e livelli di grigio a 8 bit;
+
+c.
+
+fotocamera digitale con una risoluzione minima di 1980x1440 pixel nel formato JPEG.
+
+2 Il software utilizzato dal Comune di domicilio deve soddisfare i seguenti requisiti
+
+minimi:
+a.
+
+sistema operativo: Windows 7 o versioni successive;
+
+b.
+
+terminal server: Citrix Xenapp 6.5 con Windows 2008 R2 o versioni successive;
+
+c.
+
+software antivirus aggiornato;
+
+d.
+
+versione aggiornata di JAVA;
+
+e.
+
+architettura interamente a 32 o 64 bit
+
 Art. 36
 
 Data della presentazione della richiesta
 
-1 La data del rilascio sul modulo è indicata con otto cifre e due punti di separazione
+1 La data in cui la persona richiedente si presenta personalmente presso l’autorità è
 
-(gg.mm.aaaa) e costituisce la base per il calcolo della validità conformemente
-all’articolo 5 capoverso 1 ODI.
+considerata come data della richiesta e costituisce la base per il calcolo della validità
+ai sensi dell’articolo 5 capoverso 1 ODI.18
 2 Allo scadere di un termine di due mesi il modulo di richiesta compilato e non
 inoltrato all’autorità di rilascio per l’ulteriore trattamento perde la propria validità.
 
@@ -644,32 +746,40 @@ modello messo a disposizione dall’Ufficio federale.
 rato allegato al modulo di richiesta.
 3 La firma dev’essere effettuata con una penna nera o blu in modo ben riconoscibile.
 
+17
+18
+
+Introdotto dal n. I dell’O del DFGP del 29 gen. 2014, in vigore dal 1° mar. 2014
+(RU 2014 459).
+Nuovo testo giusta il n. I dell’O del DFGP del 29 gen. 2014, in vigore dal 1° mar. 2014
+(RU 2014 459).
+
+11
+
+143.111
 Art. 39
 
-Trasmissione al servizio preposto alla stesura
+Documenti d’identità
+
+Trasmissione al servizio preposto all’allestimento
 
 1 L’autorità richiedente invia il giorno stesso all’autorità di rilascio competente il
 
 modulo di richiesta per posta A non raccomandata.
+2 Quando registra in ISA i dati del documento d’identità, l’autorità di rilascio com-
 
-10
-
-Documenti d’identità dei cittadini svizzeri. O del DFGP
-
-143.111
-
-2 Quando registra in ISA i dati del documento d’identità, l’autorità di rilascio competente li confronta con i dati già registrati in ISA. Se constata che la persona richiedente possiede già un documento d’identità dello stesso tipo, l’autorità di rilascio
+petente li confronta con i dati già registrati in ISA. Se constata che la persona richiedente possiede già un documento d’identità dello stesso tipo, l’autorità di rilascio
 informa l’autorità richiedente e la esorta a verificare e a correggere la situazione.
 
 Capitolo 7: Entrata in vigore
 Art. 40
 La presente ordinanza entra in vigore il 1° marzo 2010.
 
-11
+12
 
 143.111
 
-Cittadinanza. Domicilio. Dimora
+Documenti d’identità dei cittadini svizzeri. O del DFGP
 
 Allegato
 (art. 10 cpv. 2 e art. 22)
@@ -707,8 +817,6 @@ ECMA-94 Latin 1 – ISO 8859/1 (True Type carattere Arial)
 28
 29
 30 31
-
-12
 
 32 Space 64
 33
@@ -901,6 +1009,7 @@ z
 |
 }
 ~
+
 
 128
 129
@@ -1160,9 +1269,11 @@ z
 þ
 ÿ
 
-Documenti d’identità dei cittadini svizzeri. O del DFGP
+13
 
 143.111
+
+Documenti d’identità
 
 Applicazione (solo per i fonemi)
 138: S
@@ -1190,10 +1301,4 @@ Nei cognomi e nei nomi è consentito utilizzare esclusivamente i segni evidenzia
 grigio chiaro. I segni evidenziati in grigio scuro sono anche consentiti nella rubrica
 delle integrazioni d’ufficio.
 
-13
-
-143.111
-
 14
-
-Cittadinanza. Domicilio. Dimora
