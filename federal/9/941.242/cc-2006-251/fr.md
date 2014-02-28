@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/251"
 title: "Ordonnance du DFJP du 19 mars 2006 sur les instruments mesureurs des gaz d'échappement des moteurs à combustion (OIGE)"
 short: "OIGE"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/251/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-251-20130101-fr-pdf-a.pdf"
+version: "2014-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/251/20140301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-251-20140301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DFJP
 sur les instruments mesureurs des gaz d’échappement
 des moteurs à combustion1
 (OIGE)
-du 19 mars 2006 (Etat le 1er janvier 2013)
+du 19 mars 2006 (Etat le 1er mars 2014)
 
 Le Département fédéral de justice et police (DFJP),
 vu les art. 5, al. 2, 8, al. 2, 11, al. 2, 16, al. 2, 17, al. 2, 24, al. 3, et 33
@@ -143,10 +143,11 @@ RS 747.223.1
 Nouvelle teneur selon le ch. I de l’O du DFJP du 22 août 2012, en vigueur depuis le
 1er janv. 2013 (RO 2012 5371).
 RS 814.318.142.1
-Introduite par le ch. I de l’O du DFJP du 22 août 2012, en vigueur depuis le
-1er janv. 2013 (RO 2012 5371).
+Introduite par le ch. I de l’O du DFJP du 22 août 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 5371).
 
-Instruments mesureurs des gaz d’échappement des moteurs à combustion
+Instruments mesureurs des gaz d’échappement des moteurs à combustion.
+O du DFJP
 
 941.242
 
@@ -215,8 +216,8 @@ ajustage, selon l’annexe 7, ch. 8, de l’ordonnance sur les instruments de
 mesure et l’annexe 3, ch. 3, de la présente ordonnance, effectué au minimum
 une fois par an par une personne compétente.
 
-Introduite par le ch. I de l’O du DFJP du 22 août 2012, en vigueur depuis le
-1er janv. 2013 (RO 2012 5371).
+Introduite par le ch. I de l’O du DFJP du 22 août 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 5371).
 
 3
 
@@ -272,28 +273,28 @@ Procédures de mise sur le marché
 
 La conformité des instruments mesureurs des nanoparticules des moteurs à combustion avec les exigences prévues à l’art. 9a est évaluée et certifiée à l’aide des procédures ci-après, conformément à l’annexe 2 de l’ordonnance sur les instruments de
 mesure:
+a.
 
 16
 
 4
 
-a.
-
 examen de type (module B); et
 
+Introduite le ch. I de l’O du DFJP du 22 août 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 5371).
+
+Instruments mesureurs des gaz d’échappement des moteurs à combustion.
+O du DFJP
+
 b.
+
+941.242
 
 déclaration de conformité au type sur la base d’une vérification du produit
 (module F).
 
-Introduite le ch. I de l’O du DFJP du 22 août 2012, en vigueur depuis le
-1er janv. 2013 (RO 2012 5371).
-
-Instruments mesureurs des gaz d’échappement des moteurs à combustion
-
 Art. 9c
-
-941.242
 
 Procédures de maintien de la stabilité de mesure
 
@@ -343,18 +344,14 @@ Erreurs maximales tolérées lors des contrôles
 Art. 11
 Pour les contestations au sens de l’art. 29, al. 1, de l’ordonnance sur les instruments
 de mesure ou pour les contrôles officiels d’instruments de mesure autres que la
-vérification, les erreurs maximales tolérées fixées aux annexes 1, 2 et 4 de la présente ordonnance sont applicables.17
-
-17
-
-Nouvelle teneur selon le ch. I de l’O du DFJP du 22 août 2012, en vigueur depuis le
-1er janv. 2013 (RO 2012 5371).
 
 5
 
 941.242
 
 Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+
+vérification, les erreurs maximales tolérées fixées aux annexes 1, 2 et 4 de la présente ordonnance sont applicables.17
 
 Section 6
 
@@ -385,15 +382,20 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 30 octobre 2006.
 
+17
 18
 
 6
 
+Nouvelle teneur selon le ch. I de l’O du DFJP du 22 août 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 5371).
 [RO 1993 2985, 1998 1796 art. 1 ch. 23]
 
-Instruments mesureurs des gaz d’échappement des moteurs à combustion
+Instruments mesureurs des gaz d’échappement des moteurs à combustion.
+O du DFJP
 
 941.242
+
 Annexe 1
 (art. 4)
 
@@ -420,19 +422,7 @@ combustion d’un moteur en termes de rapport air/carburant dans les gaz
 d’échappement. Il est déterminé à l’aide d’une formule normalisée de référence.
 La valeur lambda est déterminée par un instrument mesureur des composants gazeux à partir des titres volumiques des composants gazeux.
 
-19
-
-La fraction de quantité de matière (titre molaire) des composants des gaz d’échappement
-est considérée, dans la présente ordonnance, comme égale à leur fraction volumique
-(titre volumique).
-
-7
-
-941.242
-
 B
-
-Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Exigences métrologiques
 
@@ -445,14 +435,24 @@ Classes d’instrument
 Deux classes, 0 et I, sont définies pour les instruments mesureurs des composants gazeux. Les étendues de mesure minimales pertinentes pour ces
 classes sont indiquées au tableau 1.
 Classes et étendues de mesure
+Paramètre
+
+19
+
+Tableau 1
+Classes 0 et I
+
+La fraction de quantité de matière (titre molaire) des composants des gaz d’échappement
+est considérée, dans la présente ordonnance, comme égale à leur fraction volumique
+(titre volumique).
+
+7
+
+941.242
 
 2
 
-Tableau 1
-
-Paramètre
-
-Classes 0 et I
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 titre en CO
 
@@ -504,8 +504,6 @@ Les EMT sont définies comme suit:
 
 3.1
 
-8
-
 Pour chacun des titres mesurés, la valeur de l’écart maximal toléré dans les
 conditions de fonctionnement nominales, conformément à l’annexe 1,
 ch. 1.1, de l’ordonnance sur les instruments de mesure, est la plus grande des
@@ -513,13 +511,9 @@ deux valeurs indiquées au tableau 2. Les valeurs absolues sont exprimées en
 % vol ou en ppm vol; les valeurs en % sont des pourcentages de la valeur
 vraie.
 
-941.242
-
-Instruments mesureurs des gaz d’échappement des moteurs à combustion
-
 Erreurs maximales tolérées
 
-3.2
+8
 
 Tableau 2
 
@@ -548,12 +542,20 @@ titre en CO2
 titre en HC
 
 ± 10 ppm vol
-±5%
 
 ± 12 ppm vol
-±5%
+
+941.242
+
+Instruments mesureurs des gaz d’échappement des moteurs à combustion.
+O du DFJP
 
 titre en O2
+3.2
+
+±5%
+
+±5%
 
 ± 0,1 % vol
 ±5%
@@ -618,16 +620,6 @@ HC
 * 0,01 % vol pour les valeurs mesurées inférieures ou égales à 4 % vol, sinon 0,1 % vol.
 
 La valeur lambda doit être affichée avec une résolution de 0,001.
-20
-
-JO L 350 du 28.12.1998, p. 17.
-
-9
-
-941.242
-
-Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
-
 5.2
 
 L’écart-type de 20 mesurages ne doit pas être supérieur à un tiers de la
@@ -639,10 +631,20 @@ gaz applicable.
 Pour mesurer le CO, le CO2 et les HC, l’instrument, y compris le système
 spécifique de circulation du gaz, doit indiquer 95 % de la valeur finale
 déterminée avec des gaz pour étalonnage dans les 15 s qui suivent un changement à partir d’un gaz à teneur zéro, par exemple l’air frais. Pour mesurer
+
+20
+
+JO L 350 du 28.12.1998, p. 17.
+
+9
+
+941.242
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+
 le O2, l’instrument utilisé dans des conditions similaires doit indiquer une
 valeur s’écartant de moins de 0,1 % vol de zéro dans les 60 s qui suivent un
 passage d’air frais à un gaz sans oxygène.
-
 5.4
 
 Les composants des gaz d’échappement autres que les composants dont les
@@ -691,9 +693,11 @@ manière à ne laisser subsister aucune ambiguïté concernant la formule adéqu
 
 10
 
-Instruments mesureurs des gaz d’échappement des moteurs à combustion
+Instruments mesureurs des gaz d’échappement des moteurs à combustion.
+O du DFJP
 
 941.242
+
 Annexe 2
 (art. 7)
 
@@ -745,7 +749,6 @@ Les instruments mesureurs doivent être équipés d’une imprimante. La
 transmission des données entre l’instrument de mesure et l’imprimante doit
 être conçue de telle manière que les résultats ne puissent pas être altérés. Il
 ne doit pas être possible d’imprimer un document pour utilisation légale si le
-dispositif de contrôle a détecté un défaut significatif ou un mauvais fonctionnement de l’instrument de mesure.
 
 21
 
@@ -774,6 +777,7 @@ la lumière des gaz d’échappement», édition 1999-09-01.
 
 Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
+dispositif de contrôle a détecté un défaut significatif ou un mauvais fonctionnement de l’instrument de mesure.
 2.6
 
 Une pièce officielle doit comprendre au minimum les données suivantes:
@@ -831,18 +835,19 @@ A la fin de la mesure officielle, l’instrument mesureur de fumée de diesel
 doit imprimer la pièce officielle selon la norme ISO 11614, ch. 10.1.6, let. f,
 complétée par les valeurs mesurées du régime.
 
+12
+
+Instruments mesureurs des gaz d’échappement des moteurs à combustion.
+O du DFJP
+
+941.242
+
 5.3
 
 Si les mesures ne remplissent pas les conditions visées au ch. 5.1, la pièce
 officielle doit être clairement invalidée.
 
-12
-
-Instruments mesureurs des gaz d’échappement des moteurs à combustion
-
 6
-
-941.242
 
 Données à inscrire sur les instruments mesureurs de fumée de diesel
 En complément de l’annexe 1, ch. 9.1, de l’ordonnance sur les instruments
@@ -952,7 +957,8 @@ Mise à jour par le ch. I de l’O du DFJP du 22 août 2012 (RO 2012 5371) et le
 l’O du DFJP du 7 déc. 2012 (Nouvelles bases légales en métrologie), en vigueur depuis
 le 1er janv. 2013 (RO 2012 7183).
 
-Instruments mesureurs des gaz d’échappement des moteurs à combustion
+Instruments mesureurs des gaz d’échappement des moteurs à combustion.
+O du DFJP
 
 941.242
 
@@ -1033,12 +1039,14 @@ Pour les valeurs de mesure situées en dehors de l’étendue de mesure,
 l’instrument mesureur doit indiquer si la valeur mesurée est inférieure ou
 
 28
+
 29
 
 16
 
-Introduite par le ch. II de l’O du DFJP du 22 août 2012, en vigueur depuis le
-1er janv. 2013 (RO 2012 5371).
+Introduite par le ch. II de l’O du DFJP du 22 août 2012 (RO 2012 5371). Mise à jour
+selon le ch. I de l’O du DFJP du 30 janv. 2013, en vigueur depuis le 1er mars 2014
+(RO 2014 477).
 Norme ISO 15900:2009, Determination of particle size distribution – Differential electrical mobility analysis for aerosol particles (Détermination de la distribution granulométrique – Analyse de mobilité électrique différentielle pour les particules d’aérosol).
 La norme peut être obtenue auprès de l’Association suisse de normalisation (SNV),
 8400 Winterthour. La norme peut aussi être consultée gratuitement auprès de l'Institut
@@ -1046,7 +1054,8 @@ fédéral de métrologie, 3003 Berne.
 
 941.242
 
-Instruments mesureurs des gaz d’échappement des moteurs à combustion
+Instruments mesureurs des gaz d’échappement des moteurs à combustion.
+O du DFJP
 
 supérieure à l’étendue de mesure. Si cela n’est pas possible, aucune valeur
 n’est indiquée.
@@ -1062,7 +1071,7 @@ Les conditions de fonctionnement nominales ci-après doivent être remplies:
 Environnement climatique, mécanique et électromagnétique:
 – étendue de température ambiante entre –10 °C et 40 °C;
 – domaine pour la pression ambiante entre 860 hPa et 1060 hPa;
-– classe d’environnement mécanique M3;
+– classe d’environnement mécanique M2;
 – classe d’environnement électromagnétique E2.
 
 2.2
@@ -1119,7 +1128,6 @@ Sont considérées comme perturbations:
 d’additifs pour carburants pour moteurs à combustion;
 – les éclaboussures, les composants de gaz d’échappement corrosifs, la
 poussière;
-
 17
 
 941.242
@@ -1165,7 +1173,7 @@ Le processus de mesurage doit être automatisé afin que les influences subjecti
 
 Lors de la mesure officielle selon le ch. 7, la réponse indicielle de la valeur
 mesurée de 10 % à 90 %, pour une variation rectangulaire, croissante ou
-décroissante, de la concentration d’entrée, doit durer de 4,5 s à 5,5 s (temps
+décroissante, de la concentration d’entrée, doit durer 5 s au maximum (temps
 de réponse).
 
 5.3
@@ -1200,7 +1208,8 @@ ces travaux et sur la preuve de leur exécution.
 
 18
 
-Instruments mesureurs des gaz d’échappement des moteurs à combustion
+Instruments mesureurs des gaz d’échappement des moteurs à combustion.
+O du DFJP
 
 941.242
 
@@ -1208,7 +1217,8 @@ Instruments mesureurs des gaz d’échappement des moteurs à combustion
 
 Font partie des travaux d’entretien au moins les travaux suivants:
 – nettoyage des composantes qui entrent en contact avec des particules;
-– contrôle des capteurs intégrés, notamment pour l’humidité, la température et la pression;
+– contrôle des capteurs intégrés, notamment pour la température et la
+pression;
 – au besoin un ajustage des capteurs importants pour le mesurage du
 nombre de particules.
 
@@ -1242,9 +1252,9 @@ La mesure officielle doit:
 – être enclenchée et arrêtée par l´utilisateur;
 – être effectuée sans interruption;
 – durer au maximum 5 minutes;
-– déterminer la valeur maximale à partir des valeurs mesurées;
+– déterminer la valeur moyenne à partir des valeurs mesurées;
 – indiquer au moins les valeurs suivantes: la valeur de mesure actuelle, la
-valeur maximale ainsi que la durée de la mesure, en secondes, après
+valeur moyenne ainsi que la durée de la mesure, en secondes, après
 l’enclenchement de la mesure officielle.
 
 7.3
@@ -1252,7 +1262,7 @@ l’enclenchement de la mesure officielle.
 A la fin de la mesure officielle, l’instrument mesureur doit enregistrer durablement les données suivantes:
 – mention «mesure officielle»;
 – date et heure de la mesure;
-– valeur maximale de la concentration numérique;
+– valeur moyenne de la concentration numérique;
 – durée de la mesure.
 
 19
@@ -1274,7 +1284,6 @@ Les instruments mesureurs des nanoparticules doivent être munis:
 a. de la marque de conformité et du ou des numéros d’identification suivants:
 1. la marque de conformité est constituée par le symbole suivant,
 d’une taille d’au moins 5 mm:
-
 2.
 
 b.
@@ -1282,8 +1291,6 @@ b.
 c.
 
 2
-
-CH
 
 le ou les numéros d’identification du ou des organismes d’évaluation de la conformité qui ont effectué le contrôle du produit;
 de la marque métrologique suivante: la marque est constituée par la

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/251"
 title: "Ordinanza del DFGP del 19 marzo 2006 sugli strumenti di misurazione dei gas di scarico dei motori a combustione (OSGS)"
 short: "OSGS"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/251/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-251-20130101-it-pdf-a.pdf"
+version: "2014-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/251/20140301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-251-20140301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dei motori a combustione
 941.242
 
 (OSGS)
-del 19 marzo 2006 (Stato 1° gennaio 2013)
+del 19 marzo 2006 (Stato 1° marzo 2014)
 
 Il Dipartimento federale di giustizia e polizia (DFGP),
 visti gli articoli 5 capoverso 2, 8 capoverso 2, 11 capoverso 2, 16 capoverso 2,
@@ -107,8 +107,10 @@ presente;
 
 b.
 
-strumento di misurazione del fumo diesel: strumento di misurazione che serve a determinare il valore di punta dell’opacità visiva in una corrente parziale del gas di scarico di un motore ad autoaccensione, in accelerazione libera,
-al regime minimo e a un regime prestabilito;
+strumento di misurazione del fumo diesel: strumento di misurazione che
+serve a determinare il valore di punta dell’opacità visiva in una corrente
+parziale del gas di scarico di un motore ad autoaccensione, in accelerazione
+libera, al regime minimo e a un regime prestabilito;
 
 c. 13 strumento di misurazione delle nanoparticelle dei motori a combustione:
 strumento di misurazione che serve a determinare la concentrazione numerica di nanoparticelle in una corrente parziale del gas di scarico di un motore
@@ -138,7 +140,8 @@ Introdotta dal n. I dell’O del DFGP del 22 ago. 2012, in vigore dal 1° gen. 2
 Introdotta dal n. I dell’O del DFGP del 22 ago. 2012, in vigore dal 1° gen. 2013
 (RU 2012 5371).
 
-Strumenti di misurazione dei gas di scarico dei motori a combustione
+Strumenti di misurazione dei gas di scarico dei motori a combustione.
+O del DFGP
 
 941.242
 
@@ -269,7 +272,8 @@ dichiarazione di conformità al tipo basata sulla verifica del prodotto
 Introdotta dal n. I dell’O del DFGP del 22 ago. 2012, in vigore dal 1° gen. 2013
 (RU 2012 5371).
 
-Strumenti di misurazione dei gas di scarico dei motori a combustione
+Strumenti di misurazione dei gas di scarico dei motori a combustione.
+O del DFGP
 
 Art. 9c
 
@@ -364,9 +368,11 @@ La presente ordinanza entra in vigore il 30 ottobre 2006.
 
 [RU 1993 2985, 1998 1796 art. 1 n. 23]
 
-Strumenti di misurazione dei gas di scarico dei motori a combustione
+Strumenti di misurazione dei gas di scarico dei motori a combustione.
+O del DFGP
 
 941.242
+
 Allegato 1
 (art. 4)
 
@@ -479,9 +485,12 @@ vol; i valori in % sono percentuali del valore reale.
 
 941.242
 
-Strumenti di misurazione dei gas di scarico dei motori a combustione
+Strumenti di misurazione dei gas di scarico dei motori a combustione.
+O del DFGP
 
 Errori massimi tollerati
+
+3.2
 
 Tabella 2
 
@@ -522,8 +531,6 @@ frazione di O2
 
 ± 0,1 % vol
 ±5%
-
-3.2
 
 Gli errori massimi tollerati nel calcolo del parametro lambda sono dello
 0,3 %. Per il calcolo del valore reale convenzionale si ricorre alla formula
@@ -654,9 +661,11 @@ da impiegare.
 
 10
 
-Strumenti di misurazione dei gas di scarico dei motori a combustione
+Strumenti di misurazione dei gas di scarico dei motori a combustione.
+O del DFGP
 
 941.242
+
 Allegato 2
 (art. 7)
 
@@ -797,7 +806,8 @@ numero 10.1.6 lettera f, completata con i valori misurati per il regime.
 
 12
 
-Strumenti di misurazione dei gas di scarico dei motori a combustione
+Strumenti di misurazione dei gas di scarico dei motori a combustione.
+O del DFGP
 
 941.242
 
@@ -912,7 +922,8 @@ devono essere riferibili a campioni nazionali.
 Aggiornato giusta il n. I dell’O del DFGP del 22 ago. 2012, in vigore dal 1° gen. 2013
 (RU 2012 5371).
 
-Strumenti di misurazione dei gas di scarico dei motori a combustione
+Strumenti di misurazione dei gas di scarico dei motori a combustione.
+O del DFGP
 
 941.242
 
@@ -985,16 +996,17 @@ misurazione.
 
 16
 
-Introdotto dal n. II dell’O del DFGP del 22 ago. 2012, in vigore dal 1° gen. 2013
-(RU 2012 5371).
+Introdotto dal n. II dell’O del DFGP del 22 ago. 2012 (RU 2012 5371). Aggiornato dal
+n. I dell’O del DFGP del 30 gen. 2014, in vigore dal 1° mar. 2014 (RU 2014 477).
 ISO 15900:2009, Determination of particle size distribution — Differential electrical
 mobility analysis for aerosol particles. La norma è disponibile presso l’Associazione
 svizzera di normalizzazione (snv); Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
-È inoltre consultabile gratuitamente presso l'Istituto federale di metrologia, 3003 Berna.
+È inoltre consultabile gratuitamente presso l’Istituto federale di metrologia, 3003 Berna.
 
 941.242
 
-Strumenti di misurazione dei gas di scarico dei motori a combustione
+Strumenti di misurazione dei gas di scarico dei motori a combustione.
+O del DFGP
 
 B
 
@@ -1030,7 +1042,7 @@ Le seguenti condizioni di funzionamento nominali devono essere soddisfatte:
 Ambienti climatici, meccanici e elettromagnetici:
 – campo per la temperatura ambiente da –10 °C a 40 °C;
 – campo per la pressione ambiente da 860 hPa a 1060 hPa;
-– classe ambientale meccanica M3;
+– classe ambientale meccanica M2;
 – classe ambientale elettromagnetica E2.
 
 2.2
@@ -1125,7 +1137,7 @@ le influenze soggettive dell’utilizzatore.
 
 Al momento della misurazione ufficiale di cui al numero 7, la risposta al
 gradino del valore misurato da 10 a 90 per cento deve durare, per una variazione rettangolare della concentrazione in entrata (crescente o decrescente),
-da 4.5 s a 5.5 s (tempo di riposta).
+5 s al massimo (tempo di riposta).
 
 5.3
 
@@ -1147,7 +1159,8 @@ all’aperto in modo portatile.
 
 18
 
-Strumenti di misurazione dei gas di scarico dei motori a combustione
+Strumenti di misurazione dei gas di scarico dei motori a combustione.
+O del DFGP
 
 941.242
 
@@ -1166,8 +1179,8 @@ nonché sulla loro frequenza e i documenti per attestarne l’esecuzione.
 
 Rientrano nei lavori di manutenzione almeno i lavori seguenti:
 – la pulizia dei componenti che entrano in contatto con particelle;
-– il controllo dei sensori integrati riguardanti segnatamente l’umidità, la
-temperatura e la pressione;
+– il controllo dei sensori integrati riguardanti segnatamente la temperatura
+e la pressione;
 – all’occorrenza, la regolazione dei sensori importanti per la misurazione
 della concentrazione numerica di particelle.
 
@@ -1202,10 +1215,9 @@ La misurazione ufficiale deve:
 – essere iniziata e finita dall’utilizzatore;
 – essere eseguita senza interruzioni;
 – durare al massimo 5 minuti;
-– determinare il valore massimo a partire dai valori misurati;
+– determinare il valore medio a partire dai valori misurati;
 – indicare almeno i valori seguenti: il valore misurato attuale, il valore
-massimo e la durata della misurazione, in secondi, dall’inizio della
-misurazione ufficiale.
+medio e la durata della misurazione, in secondi, dall’inizio della misurazione ufficiale.
 
 7.3
 
@@ -1213,7 +1225,7 @@ Alla fine della misurazione ufficiale, lo strumento di misurazione deve
 registrare su un supporto durevole le seguenti indicazioni:
 – la dicitura «misurazione ufficiale»;
 – la data e l’ora della misurazione;
-– il valore massimo della concentrazione numerica;
+– il valore medio della concentrazione numerica;
 – la durata della misurazione.
 
 19
@@ -1270,7 +1282,8 @@ Introdotto dal n. II dell’O del DFGP del 22 ago. 2012 (RU 2012 5371). Aggiorna
 n. I 14 dell’O del DFGP del 7 dic. 2012 (nuove basi legali in materia di metrologia), in
 vigore dal 1° gen. 2013 (RU 2012 7183).
 
-Strumenti di misurazione dei gas di scarico dei motori a combustione
+Strumenti di misurazione dei gas di scarico dei motori a combustione.
+O del DFGP
 
 3
 
