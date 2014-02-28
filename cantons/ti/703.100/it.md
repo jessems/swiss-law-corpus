@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "703.100"
 title: "Legge sui contributi di miglioria"
 lang: "it"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/110820/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/110826/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20668"
 format: "pdf"
 ---
 
-7.3.3.1
+703.100
+
 Legge
 sui contributi di miglioria
 (del 24 aprile 1990)
@@ -62,6 +63,7 @@ Soggetti imponibili
 
 1
 
+703.100
 1Sono imponibili tutti i proprietari, i titolari di diritti reali o di altri diritti, compresi gli enti
 Art. 5
 pubblici, cui dalle opere derivi un vantaggio particolare.
@@ -119,8 +121,9 @@ d) i singoli contributi;
 e) i termini per il loro pagamento.
 3Il prospetto elaborato sulla base del preventivo è ragguagliato al consuntivo, senza far luogo a
 pubblicazione.
-
 2
+
+703.100
 
 b) pubblicazione
 Art. 12
@@ -130,16 +133,13 @@ contemporaneamente notificato a ogni contribuente noto con l’indicazione del t
 c) reclamo e ricorso
 1Contro il prospetto è dato reclamo all’autorità che lo ha elaborato entro 30 giorni dalla
 Art. 13
-1
-scadenza del termine di pubblicazione; il reclamo deve essere motivato.
+scadenza del termine di pubblicazione; il reclamo deve essere motivato.1
 2Contro la decisione su reclamo è dato ricorso al Tribunale di espropriazione entro trenta giorni; il
-2
-Tribunale esamina liberamente il fatto e il diritto.
+Tribunale esamina liberamente il fatto e il diritto.2
 3Se il valore litigioso non supera i fr. 5’000.-, la decisione è emanata dal presidente del Tribunale come
 giudice unico.
 3aContro le decisioni del Tribunale di espropriazione e del suo presidente è dato ricorso al Tribunale
-3
-cantonale amministrativo entro il termine di trenta giorni.
+cantonale amministrativo entro il termine di trenta giorni.3
 4Il reclamo e il ricorso non sospendono l’esigibilità del contributo.
 Convenzioni
 1In casi speciali la procedura di imposizione può essere sostituita da convenzioni sui
@@ -154,9 +154,7 @@ Art. 15
 luogo a pubblicazione.
 3All’interessato è garantito l’accesso agli atti.
 Perenzione del diritto d’imposizione
-4
-Art. 16
-Il diritto d’imposizione è perento se il prospetto dei contributi non è pubblicato entro due
+Art. 164 Il diritto d’imposizione è perento se il prospetto dei contributi non è pubblicato entro due
 anni dalla messa in esercizio dell’opera.
 CAPITOLO IV
 Esigibilità e garanzie
@@ -175,25 +173,22 @@ usuale.
 2L’interesse decorre anche nel caso di reclamo e di ricorso.
 Ipoteca legale
 
-1
-
 Cpv. modificato dalla L 3.2.1998; in vigore dal 1.6.1998 - BU 1998, 149.
 Cpv. modificato dalla L 29.11.1999; in vigore dal 1.1.2001 - BU 2000, 282; precedente modifica: BU 1998,
 149.
-3
-Cpv. introdotto dalla L 24.3.2010; in vigore dal 18.5.2010 - BU 2010, 185.
-4
-Art. modificato dalla L 3.2.1998; in vigore dal 1.6.1998 - BU 1998, 149.
+3 Cpv. introdotto dalla L 24.3.2010; in vigore dal 18.5.2010 - BU 2010, 185.
+4 Art. modificato dalla L 3.2.1998; in vigore dal 1.6.1998 - BU 1998, 149.
+1
 2
 
 3
 
+703.100
 1A garanzia del contributo spetta all’ente che esegue l’imposizione un’ipoteca legale a
 Art. 19
 carico dei fondi sottoposti a contributo.
 2L’ipoteca richiede per la sua validità l’iscrizione nel registro fondiario e si estingue con il decorso di 10
-5
-anni dall’esigibilità del contributo.
+anni dall’esigibilità del contributo.5
 3L’inizio dei lavori può essere menzionato nel registro fondiario; la menzione deve essere cancellata
 con il pagamento del contributo e in ogni caso dopo 10 anni.
 
@@ -224,9 +219,8 @@ Consiglio di Stato.
 CAPITOLO V
 Disposizioni varie e finali
 Diritto suppletivo
-Art. 23
-In quanto non sia diversamente stabilito da questa legge, è applicabile la legge di
-procedura per le cause amministrative.
+Art. 236 In quanto non sia diversamente stabilito da questa legge, è applicabile la legge sulla
+procedura amministrativa del 24 settembre 2013.
 Rapporti con la legislazione contro
 l’inquinamento delle acque
 Art. 24
@@ -243,22 +237,23 @@ Disposizioni abrogative
 Art. 26
 La presente legge abroga la legge sui contributi di miglioria dell’8 marzo 1971.
 Entrata in vigore
-
 5
-
-Cpv. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 474.
+6
 
 4
 
+Cpv. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 474.
+Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 481.
+
+703.100
 1Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel
 Art. 27
 Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato fissa la data di entrata in vigore.6
+2Il Consiglio di Stato fissa la data di entrata in vigore.7
 
 Pubblicata nel BU 1990, 305.
 
-6
+7
 
 Entrata in vigore: 1° novembre 1990 - BU 1990, 305.
-
 5
