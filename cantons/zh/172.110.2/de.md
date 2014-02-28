@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.110.2"
 title: "Organisationsverordnung der Sicherheitsdirektion"
 lang: "de"
-version: "2013-01-01"
-source: "https://zh.odat.ch/cc/172.110.2-079.html"
+version: "2014-03-01"
+source: "https://zh.odat.ch/cc/172.110.2-084.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23921"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -68,9 +68,9 @@ Die Verordnung schafft die Voraussetzungen für die Erfüllung der folgenden Dir
   - Sozialamt,
   - Sportamt;
 - b. Rekursabteilung;
-- c. Vollzugsaufgaben:
+- c. [^4] Vollzugsaufgaben:
   - Passbüro,
-  - Eichämter (Eichmeister/in ZH+1, ZH+2, ZH+3, ZH+4),
+  - Eichämter,
   - Bereiche Gewerbebewilligungen und Beglaubigungen.
 
 <sup>2</sup> Die Verwaltungseinheiten
@@ -82,7 +82,7 @@ Die Verordnung schafft die Voraussetzungen für die Erfüllung der folgenden Dir
 
 <sup>3</sup> Die Rekursabteilung bearbeitet die Rekurse gegen die in eigenem Namen erfolgten erstinstanzlichen Verfügungen der Verwaltungseinheiten der Direktion.
 
-<sup>4</sup> Der/die Eichmeister/in ZH+1 ist mit festem Lohn gemäss kantonalem Personalrecht angestellt. Die übrigen Eichmeister/innen werden durch Verfügung der Direktion ernannt und sind ermächtigt, den Ertrag für die Eicharbeiten (Gebühren, Spesen) einzubehalten (vgl. Verordnung über das Messwesen vom 14. Mai 1997[^4]).
+<sup>4</sup> Die Festlegung der Eichkreise erfolgt durch Verfügung des Direktionsvorstehers /der Direktionsvorsteherin.[^4]
 
 <sup>5</sup> Die Beglaubigungen erfolgen im Auftrag der Staatskanzlei (vgl. Verzeichnis der zur Beglaubigung zuständigen Behörden, genehmigt vom Bundesrat am 21. Dezember 1972; § 53 lit. f in Verbindung mit Anhang 2 Ziff. 2.2 lit. c VOG RR[^2]).
 
@@ -90,7 +90,7 @@ Die Verordnung schafft die Voraussetzungen für die Erfüllung der folgenden Dir
 
 <sup>1</sup> Die Leiter/innen der Ämter und der Rekursabteilung sind dem/der Direktionsvorsteher/in unterstellt.
 
-<sup>2</sup> Die Leiter/innen der Vollzugsaufgaben sind dem/der Stellvertreter/in des Generalsekretärs / der Generalsekretärin unterstellt. Davon ausgenommen sind die Eichämter ZH+2, ZH+3, ZH+4, für welche er/ sie die entsprechende Aufsicht sicherstellt.
+<sup>2</sup> Die Leiter/innen der Vollzugsaufgaben sind dem/der Stellvertreter/in des Generalsekretärs / der Generalsekretärin unterstellt. Davon ausgenommen sind die Eichämter, für welche er/sie die entsprechende Aufsicht sicherstellt.[^4]
 
 ###### § 6 Orientierung der Direktion
 
@@ -100,7 +100,7 @@ Die Verordnung schafft die Voraussetzungen für die Erfüllung der folgenden Dir
 
 ###### § 7 Administrative Betreuung durch das Generalsekretariat
 
-<sup>1</sup> Die Finanz- und Personaladministration sowie die Informatikdienstleistungen für die Rekursabteilung und die Vollzugsaufgaben (mit Ausnahme der Eichämter ZH+2, ZH+3, ZH+4) werden durch das Generalsekretariat wahrgenommen.
+<sup>1</sup> Die Finanz- und Personaladministration sowie die Informatikdienstleistungen für die Rekursabteilung und die Vollzugsaufgaben (mit Ausnahme der Eichämter) werden durch das Generalsekretariat wahrgenommen.[^4]
 
 <sup>2</sup> Das Generalsekretariat kann mit Genehmigung des Direktionsvorstehers /der Direktionsvorsteherin entsprechende Aufgaben von den Ämtern übernehmen.
 
@@ -191,7 +191,7 @@ Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 [^1]: OS 67, 574; Begründung siehe ABl 2012-10-12.
 [^2]: LS 172.11.
 [^3]: LS 862.1.
-[^4]: LS 941.1.
+[^4]: Fassung gemäss Vfg. vom 28. Januar 2014 (OS 69, 111; ABl 2014-02-07). In Kraft seit 1. März 2014.
 [^5]: LS 611.2.
 [^6]: LS 177.111.
 [^7]: LS 170.4.
