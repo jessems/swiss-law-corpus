@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "922.110"
 title: "Regolamento sulla caccia e la protezione dei mammiferi e degli uccelli selvatici"
 lang: "it"
-version: "2013-08-31"
-source: "https://www.lexfind.ch/tolv/118321/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/118324/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21482"
 format: "pdf"
 ---
@@ -1168,7 +1168,8 @@ osservazioni all’Ufficio della caccia e della pesca nel termine di 5 giorni.
 3I risarcimenti sino a fr. 10'000.-- sono decisi dall’Ufficio della caccia e della pesca, quelli sino a fr.
 50'000.-- alla Divisione e quelli di importo superiore dal Consiglio di Stato.
 4Contro le decisioni dell’Ufficio della caccia e della pesca e della Divisione è dato ricorso al
-Consiglio di Stato entro il termine di 15 giorni.
+40
+Consiglio di Stato entro il termine di 30 giorni dalla notifica.
 Capitolo VI
 Norme penali
 (LCC art. 41)
@@ -1185,9 +1186,7 @@ vigore del presente regolamento.
 Capitolo VIII
 Norme finali
 Entrata in vigore
-1Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-Art. 69
-esecutivi ed entra in vigore il 31 agosto 2006.
+
 35
 
 Cpv. modificato dal R 21.5.2008; in vigore dal 27.5.2008 - BU 2008, 240.
@@ -1198,10 +1197,14 @@ Nota marginale modificata dal R 16.3.2011; in vigore dal 18.3.2011 - BU 2011, 13
 Cpv. modificato dal R 16.3.2011; in vigore dal 18.3.2011 - BU 2011, 131.
 39
 Cpv. modificato dal R 21.5.2008; in vigore dal 27.5.2008 - BU 2008, 240.
+40
+Cpv. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 120.
 36
 
+1Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
+Art. 69
+esecutivi ed entra in vigore il 31 agosto 2006.
 2Esso sostituisce il regolamento di applicazione della legge cantonale sulla caccia del 4 agosto
-
 1993 e modifica del 6 luglio 2005.
 
 Pubblicato nel BU 2006, 263.
