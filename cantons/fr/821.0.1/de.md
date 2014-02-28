@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/21886/de"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/21891/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4991"
 format: "pdf"
 ---
@@ -61,7 +61,7 @@ durch Katastrophen, Notlagen, Grossunfälle oder andere grössere
 Schadenfälle hervorgerufen werden.
 Art. 2
 Ziele
-1 Die Gesundheit als Zustand physischen, psychischen und sozialen
+Die Gesundheit als Zustand physischen, psychischen und sozialen
 Wohlbefindens ist nicht nur im Zusammenhang mit Krankheit und
 Behinderung zu bewerten. Sie ist ein elementares Gut, das des Schutzes
 bedarf.
@@ -71,6 +71,8 @@ insgesamt, unter Wahrung der Würde, Freiheit, Integrität und Gleichheit
 der Personen.
 3 Es fördert das Verantwortungsbewusstsein des Individuums, der Familie
 und der Allgemeinheit in gesundheitlichen Belangen.
+1
+
 Art. 3
 Verpflichtung des Staates und der Gemeinden
 1 Der Staat und die Gemeinden tragen in der Bestimmung und
@@ -115,7 +117,9 @@ Oberaufsicht über das Gesundheitswesen.
 
 2 In dieser Funktion übt er die folgenden Befugnisse aus:
 
-a) Er beschliesst die kantonale Gesundheitsplanung.
+a) Er beschliesst die kantonale Gesundheitsplanung, wobei ein Bericht zur
+Spitalplanung vorgängig dem Grossen Rat zur Konsultation unterbreitet
+wird.
 b) Er koordiniert die kantonale Gesundheitspolitik.
 c) Er ernennt die Mitglieder der Kommissionen nach diesem Gesetz.
 3 Er übt ausserdem alle Aufgaben und Kompetenzen aus, die ihm aufgrund
@@ -142,30 +146,23 @@ Kantonsapotheker, die Kantonschemikerin oder den Kantonschemiker und
 die Kantonstierärztin oder den Kantonstierarzt.
 1) Heute: Direktion für Gesundheit und Soziales.
 
-Art. 8
-
-b) Delegation von Vollzugsaufgaben
-
-1 Die Direktion kann Vollzugsaufgaben nach diesem Gesetz namentlich im
-
-Rahmen der interkantonalen Zusammenarbeit an öffentliche oder private
-Organe delegieren.
 3
 
 Gesundheitsgesetz
 
 821.0.1
 
+Art. 8
+b) Delegation von Vollzugsaufgaben
+1 Die Direktion kann Vollzugsaufgaben nach diesem Gesetz namentlich im
+Rahmen der interkantonalen Zusammenarbeit an öffentliche oder private
+Organe delegieren.
 2 Der Delegationserlass präzisiert die delegierten Vollzugsaufgaben, die Art
-
 ihrer Finanzierung und der Kontrolle sowie die Geltungsdauer; vorbehalten
 bleiben interkantonale und internationale Verträge und Reglemente.
 Art. 9
-
 Amt für Gesundheit
-
 1 Das Amt für Gesundheit ist das Vollzugsorgan der Direktion. Es nimmt
-
 insbesondere alle Planungs- und Verwaltungsaufgaben auf dem Gebiet der
 Gesundheit wahr, für die keine andere Dienststelle der Direktion zuständig
 ist.
@@ -206,9 +203,6 @@ der Lebensmittel und Gebrauchsgegenstände verantwortlich. Diese Person
 ist auch für die Kontrolle der Schwimmbäder zuständig und nimmt alle
 Aufgaben wahr, die ihr aufgrund der eidgenössischen und kantonalen
 Gesetzgebung zukommen.
-2 Sie oder er kann auch Analysen vornehmen, die dem Vollzug der
-gesundheitspolizeilichen Massnahmen dienen.
-3 Sie oder er berät die Direktion innerhalb dieses Aufgabengebiets.
 
 4
 
@@ -216,15 +210,22 @@ Gesundheitsgesetz
 
 821.0.1
 
+Sie oder er kann auch Analysen vornehmen, die dem Vollzug der
+gesundheitspolizeilichen Massnahmen dienen.
+2
+
+3 Sie oder er berät die Direktion innerhalb dieses Aufgabengebiets.
+
 Art. 13
 Kantonstierärztin / Kantonstierarzt
-1
 Die Kantonstierärztin oder der Kantonstierarzt trifft die
 gesundheitspolizeilichen Massnahmen nach der eidgenössischen und
 kantonalen Gesetzgebung auf dem Gebiet der Verhütung und Bekämpfung
 von Tierseuchen und Krankheitserregern. Sie oder er kontrolliert die
 tiermedizinischen Heilmittel, soweit nicht die Kantonsapothekerin oder der
 Kantonsapotheker zuständig ist.
+1
+
 2 Sie oder er berät die Direktion innerhalb dieses Aufgabengebiets.
 
 Art. 14
@@ -261,9 +262,6 @@ sowie an hoch technisierter und spitzenmedizinischer Ausrüstung
 entsprechend der Institutionskategorie bestimmt wird;
 d) zu Anträgen, die den Bau und den Umbau der kantonalen oder
 subventionierten Institutionen betreffen.
-3 Sie berät den Staatsrat und die Direktion in allen mit der
-Gesundheitsplanung verbundenen Fragen. Sie evaluiert in der Regel alle 4
-Jahre die Gesundheitsplanung und unterbreitet dem Staatsrat über die
 2
 
 5
@@ -272,6 +270,9 @@ Gesundheitsgesetz
 
 821.0.1
 
+Sie berät den Staatsrat und die Direktion in allen mit der
+Gesundheitsplanung verbundenen Fragen. Sie evaluiert in der Regel alle 4
+Jahre die Gesundheitsplanung und unterbreitet dem Staatsrat über die
 Direktion Vorschläge und Anregungen, namentlich zu den künftigen
 vordringlichen Zielen der kantonalen Gesundheitsplanung.
 4 Sie besteht aus elf Mitgliedern; der Privatsektor muss angemessen
@@ -282,6 +283,8 @@ Person übernimmt den Vorsitz in der Kommission. Die Vorsteherin oder
 der Vorsteher des Amtes für Gesundheit und die Kantonsärztin oder der
 Kantonsarzt nehmen mit beratender Stimme an den Sitzungen der
 Kommission teil.
+3
+
 5 Der Staatsrat regelt die Organisation der Kommission im Einzelnen.
 
 Art. 16
@@ -315,23 +318,21 @@ Ausführungsbestimmungen über die Patientenrechte;
 1
 
 c) kontrolliert sie die Anwendung von Zwangsmassnahmen;
-d) berät sie die Direktion und ihre Dienststellen innerhalb ihres
-Zuständigkeitsbereichs.
-3 Sie bezeichnet unter ihren Mitgliedern eine oder mehrere Personen für die
-Mediation; diese haben die Aufgabe, Streitigkeiten zu schlichten.
+
 6
 
 Gesundheitsgesetz
 
 821.0.1
 
-Sie besteht aus ständigen und nichtständigen Mitgliedern, die die
+d) berät sie die Direktion und ihre Dienststellen innerhalb ihres
+Zuständigkeitsbereichs.
+3 Sie bezeichnet unter ihren Mitgliedern eine oder mehrere Personen für die
+Mediation; diese haben die Aufgabe, Streitigkeiten zu schlichten.
+4 Sie besteht aus ständigen und nichtständigen Mitgliedern, die die
 betroffenen Kreise vertreten. Ihr Sekretariat wird von einer Juristin oder
 einem Juristen geführt. Ihre Zusammensetzung und ihre Organisation
 werden vom Staatsrat festgesetzt.
-
-4
-
 Art. 17a
 
 Sanitätsdienstliches Führungsorgan
@@ -369,13 +370,6 @@ Gemeinden des Bezirks betroffen sind.
 betroffenen Oberamtfrauen und Oberamtmänner miteinander und
 beauftragen jemanden unter ihnen, die Aufgaben der Gemeinden zu
 koordinieren.
-Art. 19
-Gemeinde
-Die Gemeinde bildet die örtliche Gesundheitsbehörde. Ihr obliegt die
-Anordnung und Ausführung der Massnahmen im Zusammenhang mit der
-allgemeinen Hygiene und der Friedhofsordnung. Sie nimmt zudem alle
-Aufgaben und Kompetenzen wahr, die ihr aufgrund der kantonalen
-Gesetzgebung zufallen.
 
 7
 
@@ -383,6 +377,13 @@ Gesundheitsgesetz
 
 821.0.1
 
+Art. 19
+Gemeinde
+Die Gemeinde bildet die örtliche Gesundheitsbehörde. Ihr obliegt die
+Anordnung und Ausführung der Massnahmen im Zusammenhang mit der
+allgemeinen Hygiene und der Friedhofsordnung. Sie nimmt zudem alle
+Aufgaben und Kompetenzen wahr, die ihr aufgrund der kantonalen
+Gesetzgebung zufallen.
 2. ABSCHNITT
 Kantonale Gesundheitsplanung
 Art. 20
@@ -392,7 +393,7 @@ Grundsatz
 1 Auf Antrag des Staatsrats setzt der Grosse Rat die vorrangigen Ziele der
 
 kantonalen Gesundheitsplanung fest.
-Die kantonale Gesundheitsplanung geht von einer Beurteilung des
+2 Die kantonale Gesundheitsplanung geht von einer Beurteilung des
 Gesundheitszustandes der Bevölkerung aus. Sie bezweckt die Ermittlung
 des Pflegebedarfs in Berücksichtigung der demographischen Entwicklung
 und die Bestimmung der Mittel, mit denen dieser Bedarf am rationellsten
@@ -404,10 +405,12 @@ Pflegeheime. In diese verschiedenen Bereiche bezieht sie ausserdem die
 Planung der Gesundheitsförderung und Prävention ein.
 3 Die Erstellung und Ausführung der kantonalen Gesundheitsplanung
 werden in besonderen Bestimmungen geregelt.
-2
+Art. 20a
 
-Art. 20a Einschränkungen bei Ausrüstungen
+Einschränkungen bei Ausrüstungen
+
 1 Auf Antrag der Kommission für Gesundheitsplanung kann der Staatsrat
+
 im stationären und ambulanten öffentlichen oder privaten Sektor die
 Inbetriebnahme
 von
@@ -420,34 +423,36 @@ spitzenmedizinischen Ausrüstungen der Bewilligungspflicht unterstellen.
 Die Kriterien und das Verzeichnis der Ausrüstungen, deren
 Inbetriebnahme bewilligungspflichtig ist, werden vom Staatsrat festgesetzt.
 Art. 21
+
 Statistik und andere Indikatoren
+
 1 Die Direktion regelt nach den entsprechenden anerkannten Normen die
+
 Erhebung, die Analyse und die Veröffentlichung der statistischen Daten
 und der weiteren Indikatoren, die zur Erstellung und Evaluation der
 kantonalen Gesundheitsplanung benötigt werden.
-2 Die Gesundheitsfachpersonen und Institutionen des Gesundheitswesens
-sind gehalten, zur Erhebung der statistischen Daten und der weiteren
-Indikatoren, die zur Erstellung und Evaluation der kantonalen
-Gesundheitsplanung benötigt werden, beizutragen.
-Art. 22
 
-Bericht über die Gesundheit der Bevölkerung
-
-Aufgrund der Statistik und der weiteren Indikatoren, die für die Erstellung
-und Evaluation der kantonalen Gesundheitsplanung benötigt werden,
 8
 
 Gesundheitsgesetz
 
 821.0.1
 
+2 Die Gesundheitsfachpersonen und Institutionen des Gesundheitswesens
+
+sind gehalten, zur Erhebung der statistischen Daten und der weiteren
+Indikatoren, die zur Erstellung und Evaluation der kantonalen
+Gesundheitsplanung benötigt werden, beizutragen.
+Art. 22
+Bericht über die Gesundheit der Bevölkerung
+Aufgrund der Statistik und der weiteren Indikatoren, die für die Erstellung
+und Evaluation der kantonalen Gesundheitsplanung benötigt werden,
 erstellt die Direktion einen Bericht über die Gesundheit der Bevölkerung,
 der mindestens alle fünf Jahre veröffentlicht wird. Sie kann ein öffentliches
 oder privates Organ mit der Erstellung des Berichts betrauen.
+
 Art. 23
-
 Finanzierung
-
 Der Staat kann grundsätzlich nur Tätigkeiten finanzieren, die den
 vorrangigen Zielen der kantonalen Gesundheitsplanung entsprechen. Dabei
 berücksichtigt er die besonderen Bestimmungen über die Finanzierung der
@@ -480,6 +485,13 @@ Prävention
 Die Prävention hat zum Ziel, Erkrankungen und Unfälle zu verhüten und
 ihre Zahl und Schwere zu vermindern. Sie umfasst zudem die Massnahmen
 zur Abschwächung der Krankheits- und Unfallfolgen.
+
+9
+
+Gesundheitsgesetz
+
+821.0.1
+
 Art. 26
 
 Massnahmen und Projekte für Gesundheitsförderung und
@@ -495,13 +507,6 @@ dem
 Ziel,
 das
 Verantwortungsbewusstsein der Einzelpersonen, der Familien und der
-
-9
-
-Gesundheitsgesetz
-
-821.0.1
-
 Allgemeinheit sowie eine gesunde Ernährungsweise und Lebensführung
 zu fördern;
 b) die Unterstützung und Beratung der unmittelbar von einem
@@ -517,11 +522,8 @@ sind.
 spezifischen Projekten. Diese können von öffentlichen oder privaten
 Organen ausgeführt werden.
 Art. 27
-
 Kantonaler Plan für Gesundheitsförderung und Prävention
-
 1 Der kantonale Plan für Gesundheitsförderung und Prävention bestimmt
-
 die Bedürfnisse je nach betroffenem Gebiet und die geeigneten
 Massnahmen zu ihrer Befriedigung.
 2 Die Direktion sorgt für die Umsetzung des kantonalen Plans für
@@ -538,10 +540,6 @@ Ausarbeitung, Subventionierung, Evaluation und Kontrolle des kantonalen
 Plans und der Projekte für Gesundheitsförderung und Prävention vor.
 2 Er kann Projekte ausarbeiten oder subventionieren, die den vorrangigen
 Zielen des kantonalen Plans für Gesundheitsförderung und Prävention
-entsprechen. Auch kann er Institutionen des Gesundheitswesens auf diesem
-Gebiet subventionieren.
-3 Der Staatsrat setzt die Kriterien und Modalitäten der Subventionierung
-dieser Projekte und Institutionen fest.
 1
 
 10
@@ -550,6 +548,10 @@ Gesundheitsgesetz
 
 821.0.1
 
+entsprechen. Auch kann er Institutionen des Gesundheitswesens auf diesem
+Gebiet subventionieren.
+3 Der Staatsrat setzt die Kriterien und Modalitäten der Subventionierung
+dieser Projekte und Institutionen fest.
 2. ABSCHNITT
 Hauptgebiete und Aufgaben des Staates
 Art. 29
@@ -564,7 +566,7 @@ Voraussetzungen geboren wird und sich entwickeln kann.
 gerichtete Hilfe und Beratung.
 Art. 30
 Gesundheitsförderung bei Kindern und Jugendlichen
-1 Der Staat bestimmt die Organisation der Gesundheitsförderung und
+Der Staat bestimmt die Organisation der Gesundheitsförderung und
 Prävention in den familienergänzenden Betreuungseinrichtungen, in den
 Kindergärten, den Primarschulen, den Schulen der Orientierungsstufe und
 der Sekundarstufe II sowie in den Berufsschulen. Dabei arbeitet er mit den
@@ -582,6 +584,8 @@ Organisation der Schulärztinnen und Schulärzte und der übrigen für die
 Schulgesundheitspflege verantwortlichen Gesundheitsfachpersonen und
 Institutionen des Gesundheitswesens fest sowie die Aufgaben und
 Kompetenzen der Gemeinden auf diesem Gebiet.
+1
+
 Art. 31
 
 Übertragbare Krankheiten
@@ -594,17 +598,17 @@ Bestimmungen.
 2 Er unterstützt insbesondere die Information über diese Krankheiten und
 fördert ihre Verhütung unter anderem durch Impfkampagnen. Er kann
 solche Impfungen für obligatorisch erklären.
-Art. 32
-Weit verbreitete schwere Krankheiten
-1 Der Staat fördert die nötigen Vorbeugungsmassnahmen gegen die
-Ausbreitung von Krankheiten, die unter dem Aspekt der Erkrankungs- und
-Sterberate erhebliche soziale und wirtschaftliche Folgen haben, sowie die
 11
 
 Gesundheitsgesetz
 
 821.0.1
 
+Art. 32
+Weit verbreitete schwere Krankheiten
+1 Der Staat fördert die nötigen Vorbeugungsmassnahmen gegen die
+Ausbreitung von Krankheiten, die unter dem Aspekt der Erkrankungs- und
+Sterberate erhebliche soziale und wirtschaftliche Folgen haben, sowie die
 nötigen Massnahmen zur Abschwächung der nachteiligen Auswirkungen
 auf die Gesundheit und Selbständigkeit der betroffenen Personen. Er
 fördert namentlich die Lebensgewohnheiten und Lebensbedingungen, mit
@@ -650,16 +654,16 @@ zugänglich sind, insbesondere in:
 a) Gebäuden der öffentlichen Verwaltung;
 b) Spitälern und anderen Pflegeeinrichtungen;
 c) Kinderhorten, Altersheimen und vergleichbaren Einrichtungen;
-d) Anstalten für den Straf- und Massnahmenvollzug;
-e) Bildungsstätten;
-f) Museums-, Theater- und Kinoräumlichkeiten;
-g) Sportstätten;
 12
 
 Gesundheitsgesetz
 
 821.0.1
 
+d) Anstalten für den Straf- und Massnahmenvollzug;
+e) Bildungsstätten;
+f) Museums-, Theater- und Kinoräumlichkeiten;
+g) Sportstätten;
 h) Gaststätten im Sinne des Gesetzes über die öffentlichen Gaststätten,
 unabhängig von der Patentkategorie;
 i) Gebäuden und Fahrzeugen des öffentlichen Verkehrs;
@@ -788,7 +792,6 @@ a) Allgemeines
 Jede Person, die einen Verstoss gegen die in diesem Gesetz anerkannten
 Patientenrechte geltend machen kann, hat die Möglichkeit, sich nach den
 Artikeln 127a ff. an die Aufsichtskommission zu wenden.
-
 Art. 43a
 
 b) Interne Beschwerden im FPN
@@ -971,8 +974,9 @@ Grundsatz
 Die Behandlung der Gesundheitsdaten wird von der Gesetzgebung über den
 Datenschutz sowie durch die Bestimmungen dieses Gesetzes geregelt.
 Art. 57
+
 Patientendossier
-1 Jede Gesundheitsfachperson muss über jede Person, deren Pflege sie
+Gesundheitsfachperson muss über jede Person, deren Pflege sie
 selbständig übernimmt, ein eigenes Dossier führen. In dem
 ordnungsgemäss datierten Dossier sind die Anamnese der Patientin oder
 des Patienten, das Ergebnis der Untersuchung und der Analysen, die
@@ -984,6 +988,8 @@ Pflicht ausgenommen sind, und bestimmt, unter welchen Voraussetzungen
 diese Ausnahme gilt.
 3 Auch setzt er die Mindestanforderungen an die Führung und Behandlung
 der Patientendossiers in den Institutionen des Gesundheitswesens fest.
+1 Jede
+
 Art. 58
 
 Elektronische Datenträger
@@ -1289,10 +1295,9 @@ unter dieses Kapitel fallenden Berufe des Gesundheitswesens und setzt die
 besonderen Voraussetzungen für ihre Ausübung fest. Diese Liste umfasst
 auch die universitären Medizinalberufe im Sinne des Bundesrechts, die zu
 den Berufen des Gesundheitswesens im Sinne dieses Gesetzes zählen.
-
 Art. 76
 Komplementärmedizin
-1 Gesundheitsfachpersonen können Methoden der Komplementärmedizin
+Gesundheitsfachpersonen können Methoden der Komplementärmedizin
 anwenden, die den Bedürfnissen ihrer Patientinnen und Patienten
 entsprechen und in denen sie die nötige Ausbildung und Erfahrung haben.
 2 Personen, die keinen Beruf des Gesundheitswesens ausüben, dürfen
@@ -1312,6 +1317,7 @@ Bestimmungen
 über
 die
 Disziplinarmassnahmen und das Verfahren.
+1
 
 25
 
@@ -1457,8 +1463,11 @@ Wahrung der Menschenwürde
 Die Gesundheitsfachperson muss dafür sorgen, dass die Würde und die
 Persönlichkeitsrechte der Patientinnen und Patienten gewahrt bleiben.
 Art. 84
+
 Freie Wahl
+
 1 Der Gesundheitsfachperson steht es frei, in den Grenzen der anwendbaren
+
 Standesregeln eine Patientin oder einen Patienten anzunehmen oder nicht.
 Sie ist jedoch zur Pflege verpflichtet, wenn die Gesundheit der Patientin
 oder des Patienten ernstlich und unmittelbar gefährdet ist.
@@ -2164,13 +2173,15 @@ Gesundheitswesens sowie die Gesundheitsfachpersonen mit an der
 Prävention, der Vorbereitung und dem Einsatz bei ausserordentlichen
 Lagen im Gesundheitsbereich.
 Art. 123b b) Prävention und Vorbereitung
-1 Die Institutionen des Gesundheitswesens bereiten sich auf die
+Die Institutionen des Gesundheitswesens bereiten sich auf die
 Bewältigung ausserordentlicher Lagen im Gesundheitsbereich vor. Sie
 können verpflichtet werden, an Massnahmen der Prävention und
 Vorbereitung, die vom SFO beschlossen werden, mitzuwirken.
 2 Auch jede Gesundheitsfachperson kann verpflichtet werden, an
 Präventions- und Vorbereitungsmassnahmen, die vom SFO beschlossen
 werden, mitzuwirken.
+1
+
 Art. 123c c) Einsatz
 1 Das SFO kann die Institutionen des Gesundheitswesens verpflichten, am
 Einsatz bei ausserordentlichen Lagen im Gesundheitsbereich mitzuwirken.
@@ -2368,11 +2379,15 @@ der öffentlichen Gesundheit auch Sachverhalte berücksichtigen, die verjährt
 sind.
 Art. 127c c) Parteifähigkeit
 1 Patientinnen und Patienten, die eines ihrer Rechte nach diesem Gesetz
+
 einklagen, und die beklagte Fachperson oder Institution sind parteifähig.
-2 In Verfahren, in denen es nicht um Verletzung eines anerkannten
+In Verfahren, in denen es nicht um Verletzung eines anerkannten
 Patientenrechts geht, ist nur die betroffene Fachperson und/oder Institution
 parteifähig. Die Anzeigerin oder der Anzeiger wird jedoch informiert, ob
 ihrer Anzeige Folge geleistet worden ist.
+
+2
+
 Art. 127d d) Mediation
 1 Die Aufsichtskommission kann den Parteien vorschlagen, ihren Konflikt
 
@@ -2410,7 +2425,8 @@ Art. 127h h) Kontrolle von Zwangsmassnahmen
 …
 Art. 127i i) Geltendes Recht und Rechtsmittel
 Unter Vorbehalt der besonderen Bestimmungen dieses Gesetzes und
-seiner Ausführungsbestimmungen gilt das Gesetz über die
+seiner Ausführungsbestimmungen
+gilt das Gesetz über die
 Verwaltungsrechtspflege.
 2 Die Entscheide, die von der Direktion oder der Aufsichtskommission
 gemäss diesem Gesetz oder seinen Ausführungsbestimmungen getroffen
