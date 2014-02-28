@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "790.150"
 title: "Regolamento sugli impianti di trasporto in condotta di combustibili e carburanti liquidi o gassosi"
 lang: "it"
-version: "2013-10-25"
-source: "https://www.lexfind.ch/tolv/113913/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/113915/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20991"
 format: "pdf"
 ---
@@ -175,8 +175,9 @@ prevista, per un minimo di fr. 100.– e un massimo di fr. 10'000.–. La stessa
 rilascio della licenza di esercizio.
 3Per i controlli successivi la tassa è fissata in funzione delle tariffe SIA, per un minimo di fr. 100.–
 e un massimo di fr. 2000.–.
-4Le altre tasse sono disciplinate dall’art. 28 della legge di procedura per le cause amministrative,
-del 19 aprile 1966.
+4Le altre tasse sono disciplinate dall’art. 47 della legge sulla procedura amministrativa del 24
+8
+settembre 2013.
 5La SSIGA fattura direttamente all’istante le spese per i compiti a lei delegati.
 Capitolo quarto
 Disposizioni finali
@@ -199,14 +200,18 @@ realizzati sino all’entrata in vigore del presente regolamento.
 Entrata in vigore
 Art. 18
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-8
+9
 esecutivi ed entra immediatamente in vigore.
 6
 
 Art. modificato dal R 22.10.2013; in vigore dal 25.10.2013 - BU 2013, 436.
 Art. introdotto dal R 22.10.2013; in vigore dal 25.10.2013 - BU 2013, 436.
 8
-Entrata in vigore: 17 maggio 2013 - BU 2013, 235.
+Cpv. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 120.
 7
 
 Pubblicato nel BU 2013, 235.
+
+9
+
+Entrata in vigore: 17 maggio 2013 - BU 2013, 235.
