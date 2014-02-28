@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.1"
 title: "Gesundheitsgesetz"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/21886/fr"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/21891/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4991"
 format: "pdf"
 ---
@@ -55,8 +55,11 @@ Santé – L
 catastrophe ou une situation d’urgence, ou encore à un accident ou un
 sinistre majeurs.
 Art. 2
+
 Buts
+
 1 La santé, comme état de bien-être physique, psychique et social qui ne
+
 s’apprécie pas uniquement en fonction de la maladie et du handicap, est un
 bien fondamental qui doit être protégé.
 2 La présente loi a pour but de contribuer à la promotion, à la protection, au
@@ -66,11 +69,8 @@ l’intégrité et de l’égalité des personnes.
 3 Elle encourage les responsabilités individuelle, familiale et collective dans
 le domaine de la santé.
 Art. 3
-
 Obligations de l’Etat et des communes
-
 1 L’Etat et les communes tiennent compte de la santé dans la définition et la
-
 réalisation de leurs tâches et soutiennent l’aménagement de conditions de
 vie favorables à la santé.
 2 Dans la limite de leurs compétences, l'Etat et les communes veillent à la
@@ -110,7 +110,9 @@ haute surveillance dans le domaine de la santé.
 
 2 A ce titre, il exerce les attributions suivantes :
 
-a) il arrête la planification sanitaire cantonale ;
+a) il arrête la planification sanitaire cantonale, la planification hospitalière
+faisant toutefois l’objet d’un rapport présenté préalablement au Grand
+Conseil, à titre consultatif ;
 b) il coordonne la politique cantonale de la santé ;
 c) il nomme les membres des commissions instituées par la présente loi.
 3 Il exerce en outre toutes les tâches et compétences qui lui sont attribuées
@@ -125,20 +127,17 @@ l’exécution des conventions internationales, du droit fédéral, des
 conventions intercantonales et de la législation cantonale dans le domaine
 de la santé.
 2 Elle exerce la surveillance dans le domaine de la santé.
-3 Elle exerce en outre toutes les tâches et compétences qui lui sont
+
+Elle exerce en outre toutes les tâches et compétences qui lui sont
 attribuées par la présente loi ainsi que toutes celles qui ne relèvent pas d’un
 autre organe de l’Etat conformément aux législations fédérale et cantonale
 en la matière.
 4 Elle dispose à cet effet du Service de la santé publique, du ou de la
 médecin cantonal-e et du pharmacien ou de la pharmacienne cantonal-e, du
 ou de la chimiste cantonal-e ainsi que du ou de la vétérinaire cantonal-e.
-1) Actuellement : Direction de la santé et des affaires sociales.
+3
 
-Art. 8
-b) Délégation de tâches d’exécution
-1 La Direction peut déléguer, notamment dans le cadre de la collaboration
-intercantonale, des tâches d'exécution de la présente loi à des organismes
-publics ou privés.
+1) Actuellement : Direction de la santé et des affaires sociales.
 
 3
 
@@ -146,20 +145,20 @@ publics ou privés.
 
 Santé – L
 
+Art. 8
+b) Délégation de tâches d’exécution
+1 La Direction peut déléguer, notamment dans le cadre de la collaboration
+intercantonale, des tâches d'exécution de la présente loi à des organismes
+publics ou privés.
 2 L'acte de délégation précise les tâches d'exécution déléguées, le mode de
-
 financement et de contrôle ainsi que sa durée, sous réserve de dispositions
 fixées dans une convention ou un règlement intercantonal ou international.
 Art. 9
-
 Service de la santé publique
-
-Le Service de la santé publique (ci-après : le Service) est l’organe
+1 Le Service de la santé publique (ci-après : le Service) est l’organe
 d’exécution de la Direction. Il exécute en particulier toutes les tâches de
 planification et de gestion du domaine de la santé qui ne sont pas attribuées
 à un autre service de la Direction.
-1
-
 2 Il conseille la Direction en la matière.
 
 Art. 10
@@ -184,12 +183,8 @@ législations fédérale et cantonale.
 2 Il ou elle conseille la Direction en la matière.
 
 Art. 12
-
 Chimiste cantonal-e
-
-1 Le
-
-ou la chimiste cantonal-e est responsable du contrôle des denrées
+1 Le ou la chimiste cantonal-e est responsable du contrôle des denrées
 alimentaires et des objets usuels. Il ou elle exerce également le contrôle des
 piscines et des plages et exécute toutes les tâches qui lui sont attribuées par
 les législations fédérale et cantonale.
@@ -197,31 +192,24 @@ les législations fédérale et cantonale.
 mesures de police sanitaire.
 3 Il ou elle conseille la Direction en la matière.
 
-Art. 13
-
-Vétérinaire cantonal-e
-
-1 Le
-
-ou la vétérinaire cantonal-e exécute les tâches de police sanitaire
-prévues par les législations fédérale et cantonale en matière de prévention
-et de lutte contre les zoonoses et les agents pathogènes. Il ou elle exerce
 4
 
 821.0.1
 
 Santé – L
 
+Art. 13
+Vétérinaire cantonal-e
+1 Le ou la vétérinaire cantonal-e exécute les tâches de police sanitaire
+prévues par les législations fédérale et cantonale en matière de prévention
+et de lutte contre les zoonoses et les agents pathogènes. Il ou elle exerce
 également le contrôle des médicaments dans le domaine vétérinaire, sous
 réserve des compétences du pharmacien ou de la pharmacienne cantonal-e.
 2 Il ou elle conseille la Direction en la matière.
 
 Art. 14
-
 Conseil de santé
-
 1 Un Conseil de santé est institué en tant qu’organe consultatif du Conseil
-
 d’Etat et de la Direction pour les problèmes généraux concernant la santé. Il
 peut notamment émettre des avis en matière de politique de la santé et en
 matière d’éthique.
@@ -254,16 +242,17 @@ quatre ans, à une évaluation de la planification sanitaire et présente au
 Conseil d'Etat, par l'intermédiaire de la Direction, des propositions et
 suggestions, notamment les objectifs prioritaires futurs de la planification
 sanitaire cantonale.
-4 Elle se compose de onze membres, le secteur privé étant représenté de
-manière équitable. Cinq membres du Grand Conseil sont élus par le Grand
-Conseil et six membres, nommés par le Conseil d'Etat, dont le conseiller
-d'Etat ou la conseillère d'Etat en charge du domaine de la santé, qui préside
 5
 
 821.0.1
 
 Santé – L
 
+4 Elle se compose de onze membres, le secteur privé étant représenté de
+
+manière équitable. Cinq membres du Grand Conseil sont élus par le Grand
+Conseil et six membres, nommés par le Conseil d'Etat, dont le conseiller
+d'Etat ou la conseillère d'Etat en charge du domaine de la santé, qui préside
 la Commission. Le ou la chef-fe du Service de la santé publique et le ou la
 médecin cantonal-e participent aux séances de la Commission avec voix
 consultative.
@@ -284,8 +273,11 @@ santé et de prévention.
 3 Le détail de ses compétences, sa composition et son organisation sont
 fixés par le Conseil d’Etat.
 Art. 17
+
 Commission de surveillance
+
 1 Une Commission de surveillance des professions de la santé et des droits
+
 des patients et patientes (ci-après : Commission de surveillance) est
 instituée.
 2 Elle exerce les tâches qui lui sont attribuées par la loi. En particulier, elle :
@@ -303,11 +295,6 @@ les parties.
 4 Elle se compose de membres permanents et non permanents représentant
 les milieux concernés, son secrétariat étant assuré par un ou une juriste. Sa
 composition et son organisation sont fixées par le Conseil d'Etat.
-Art. 17a
-
-Organe de conduite sanitaire
-
-1 Un organe de conduite sanitaire (OCS) est institué.
 
 6
 
@@ -315,8 +302,12 @@ Organe de conduite sanitaire
 
 Santé – L
 
-2 Il a pour tâches de prendre des mesures de prévention par rapport à des
+Art. 17a
 
+Organe de conduite sanitaire
+
+1 Un organe de conduite sanitaire (OCS) est institué.
+2 Il a pour tâches de prendre des mesures de prévention par rapport à des
 situations extraordinaires sur le plan sanitaire, de diriger la préparation à de
 telles situations et de conduire l’engagement en cas d’événement.
 3 Il se compose du ou de la médecin cantonal-e, qui le préside, du
@@ -330,6 +321,7 @@ et des instructions. Il collabore également avec les organes de conduite
 sanitaires des autres cantons et de la Confédération.
 5 Le détail de ses compétences, de sa composition et de son organisation est
 fixé par le Conseil d’Etat.
+
 Art. 18
 Préfet
 1 Le préfet coordonne les tâches attribuées aux communes par la présente
@@ -357,15 +349,15 @@ de la planification sanitaire cantonale.
 
 sanitaire cantonale a pour buts de déterminer les besoins en soins compte
 tenu de l’évolution démographique, de définir les moyens de les satisfaire
-de la façon la plus rationnelle et la plus économique et de garantir des soins
-appropriés de qualité. Elle comprend notamment la planification dans les
-domaines hospitalier et préhospitalier ainsi que dans les domaines des soins
 7
 
 Santé – L
 
 821.0.1
 
+de la façon la plus rationnelle et la plus économique et de garantir des soins
+appropriés de qualité. Elle comprend notamment la planification dans les
+domaines hospitalier et préhospitalier ainsi que dans les domaines des soins
 en santé mentale, de l'aide et des soins à domicile, des établissements
 médico-sociaux. Dans ces domaines, elle intègre en outre la planification
 en matière de promotion de la santé et de prévention.
@@ -403,7 +395,6 @@ matière de répartition des charges entre l’Etat et les communes.
 2 Les conditions de financement des activités dans le domaine de la santé
 sont fixées dans des dispositions spécifiques, les articles 28 et 98 étant
 réservés.
-
 8
 
 821.0.1
@@ -843,7 +834,6 @@ des autres personnes dans l’institution ou
 3 Les dispositions du code civil suisse sur la protection de l’adulte et de
 
 l’enfant sont réservées.
-
 Art. 54
 
 b) Modalités et protection des patients et patientes
@@ -1013,7 +1003,6 @@ leur santé ;
 b) la recherche ne peut s’effectuer avec une efficacité comparable avec des
 sujets de recherche majeurs, non protégés par une curatelle de portée
 générale et capables de discernement ;
-
 c) les conditions énoncées à l’article 66 al. 2 let. a à d sont remplies ;
 d) les représentants légaux des sujets de recherche ont donné leur
 consentement libre et éclairé aux conditions énoncées à l’article 66 al. 2
@@ -1088,7 +1077,6 @@ compétentes. Il fixe les exigences que doivent remplir ces commissions, en
 particulier le détail de leur compétence, leur composition, la procédure de
 désignation de leurs membres, leur mode de fonctionnement, leur
 financement et la procédure de surveillance dont elles font l’objet.
-
 Art. 70
 
 e) Formation des professionnels de la santé
@@ -1451,6 +1439,7 @@ c) Obligations et droits d'aviser
 Les professionnels de la santé sont tenus d'aviser immédiatement les
 autorités compétentes en matière de poursuite pénale de tout décès
 extraordinaire constaté dans l'exercice de leur profession.
+
 1
 
 28
@@ -1568,7 +1557,6 @@ Santé – L
 3 Le Conseil d’Etat fixe les critères et les modalités de subventionnement de
 
 ces écoles et de ces programmes de formation et de perfectionnement.
-
 CHAPITRE 6
 Institutions de santé
 SECTION 1
@@ -1621,7 +1609,6 @@ formation ou les titres nécessaires ;
 b) son organisation est adéquate, respecte les droits des patients et
 patientes et garantit aux professionnels de la santé l'indépendance
 nécessaire à l'exercice de leur profession ;
-
 c) elle dispose du personnel qualifié en nombre suffisant ;
 d) elle dispose des locaux et de l’équipement nécessaires répondant aux
 exigences d’hygiène et de sécurité des patients et patientes et
@@ -1629,9 +1616,12 @@ e) elle participe à l’établissement des statistiques et des autres moyens de
 mesures nécessaires à la réalisation et à l’évaluation de la planification
 sanitaire cantonale ;
 f) elle a mis en place un système d'assurance de qualité adéquat.
+
 3 L’autorisation d’exploitation indique la mission de l’institution. Elle peut
+
 fixer un nombre maximal de personnes que l’institution peut prendre en
 charge.
+
 4…
 
 Art. 100a b) Cas particuliers
@@ -1724,7 +1714,6 @@ d’urgence sanitaire.
 d’ambulance, au besoin en faisant appel à des organismes privés. A cette
 fin, elles peuvent se constituer en association conformément à la loi sur les
 communes.
-
 Art. 108 Responsabilité civile
 1 La responsabilité civile des institutions publiques ainsi que des membres
 de leurs organes et de leur personnel est régie par la loi sur la responsabilité
@@ -2047,7 +2036,6 @@ a) Disposition générale
 1 En cas de violation des dispositions de la présente loi ou de ses
 dispositions d'exécution, l'autorité compétente peut prononcer les mesures
 disciplinaires suivantes :
-
 a) l'avertissement ;
 b) le blâme ;
 c) l'amende de 100 000 francs au plus ; à l'encontre des professionnels de
@@ -2370,9 +2358,3 @@ date d’entrée en vigueur. 1)
 1) Date d’entrée en vigueur : 1er janvier 2001 (ACE 20.3.2000).
 
 47
-
-Santé – L
-
-821.0.1
-
-48
