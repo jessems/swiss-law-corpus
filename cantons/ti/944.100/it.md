@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "944.100"
 title: "Legge sulle lotterie e giochi d’azzardo"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/105896/it"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/105899/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20185"
 format: "pdf"
 ---
@@ -46,12 +46,11 @@ ad un solo ente al quale i Cantoni firmatari affidano in esclusiva l’organizza
 di ripartire fra i Cantoni convenzionati tutti i benefici secondo una chiave di riparto prestabilita.
 4
 
-1Contro le decisioni del Dipartimento competente gli interessati possono ricorrere, entro
+1Contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato.
 Art. 2
-il termine di 15 giorni, al Consiglio di Stato.
 2La decisione del Consiglio di Stato può essere impugnata con ricorso al Tribunale cantonale
 amministrativo.
-3E' applicabile la legge di procedura per le cause amministrative.
+3È applicabile la legge sulla procedura amministrativa del 24 settembre 2013.
 
 Art. 3
 Non potranno essere autorizzate lotterie che non rispondano ai requisiti della Legge
@@ -69,6 +68,7 @@ c) di un certificato del municipio del comune in cui la lotteria deve essere est
 la garanzia è idonea e che la perizia è attendibile.
 Il Dipartimento competente, rispettivamente il Consiglio di Stato potranno esigere più ampie
 garanzie.
+
 1
 
 Ingresso modificato dalla L 9.6.1997; in vigore dal 22.7.1997 - BU 1997, 372.
@@ -76,13 +76,11 @@ Art. modificato dalla L 22.9.1986, in vigore dal 1.1.1987 - BU 1986, 315.
 3
 Art. introdotto dalla L 24.2.2003; in vigore dal 25.4.2003 - BU 2003, 154.
 4
-Art. modificato dalla L 12.3.1997; in vigore dal 9.5.1997 - BU 1997, 219; precedente modifica: BU 1986,
-315.
+Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 479 e 482; precedenti modifiche:
+BU 1986, 315; BU 1997, 219.
 5
 Art. modificato dalla L 22.9.1986, in vigore dal 1.1.1987 - BU 1986, 315.
 2
-
-1
 
 Art. 5
 L’autorizzazione è concessa solo per le lotterie il cui ricavo è destinato ad opere di
@@ -150,12 +148,11 @@ Art. 13
 Sono proibite le operazioni nelle quali è applicato il sistema cosiddetto “boule de neige”
 (valanga, cella, idra, catena, ecc.).
 Art. 14
+6
 
 13
 
 ...
-
-6
 
 Art. modificato dalla L 22.9.1986, in vigore dal 1.1.1987 - BU 1986, 315.
 Art. modificato dalla L 24.10.2007; in vigore dal 18.12.2007 - BU 2007, 707.
@@ -171,9 +168,9 @@ Art. modificato dalla L 14.12.2004; in vigore dal 1.1.2005 - BU 2005, 50; preced
 Cpv. modificato dalla L 24.10.2007; in vigore dal 18.12.2007 - BU 2007, 707.
 12
 Cpv. modificato dalla L 24.10.2007; in vigore dal 18.12.2007 - BU 2007, 707.
+13
+Art. abrogato dalla L 17.7.1944 - BU 1944, 191.
 7
-
-2
 
 TITOLO II
 Dei prestiti a premi
@@ -232,13 +229,9 @@ delle leggi ed atti esecutivi del Cantone, trascorso il termine per l’esercizi
 
 Pubblicata nel BU 1931, 217.
 
-13
+14
 
-Art. abrogato dalla L 17.7.1944 - BU 1944, 191.
 Art. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 261; precedenti modifiche: BU
 1986, 315; BU 2004, 388.
 15
 Entrata in vigore: 30 dicembre 1931 - BU 1931, 217.
-14
-
-3
