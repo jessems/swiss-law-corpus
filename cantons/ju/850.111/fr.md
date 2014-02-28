@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "850.111"
 title: "Ordonnance sur l'action sociale"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/46796/fr"
+version: "2014-03-01"
+source: "https://www.lexfind.ch/tolv/46798/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8795"
 format: "pdf"
 ---
@@ -46,9 +46,9 @@ dossier d'aide, à requérir les renseignements nécessaires auprès des
 assurances sociales ou privées, des offices des poursuites et faillites et des
 autorités fiscales. Au besoin, elle déliera également le médecin traitant du
 secret médical.
-2
+2 Les
 
-Les autorités et les services sociaux concernés ne sollicitent que les
+autorités et les services sociaux concernés ne sollicitent que les
 éléments nécessaires au traitement du dossier social.
 Obligation de
 céder
@@ -85,9 +85,9 @@ le Canton
 Art. 7 1 L'autorité d'aide sociale ordinaire octroie l'aide aux personnes qui
 ne sont pas domiciliées dans le Canton. Les prestations sont versées par la
 commune sur le territoire de laquelle le besoin d'aide s'est manifesté.
-2
+2 L'aide
 
-L'aide est versée par le Service de l'action sociale si la personne est
+est versée par le Service de l'action sociale si la personne est
 pensionnaire d'un établissement jurassien et n'est pas domiciliée dans le
 Canton au moment où le besoin d'aide se manifeste.
 Avis des
@@ -97,9 +97,8 @@ Art. 8 1 Les communes qui sont au bénéfice d'une délégation de
 compétences décisionnelles en matière d'aide sociale notifient l'avis
 d'assistance requis au Service de l'action sociale dans un délai de quinze
 jours.
-2
+2 Elles utilisent à cet effet les formules prescrites par le Service de l'action
 
-Elles utilisent à cet effet les formules prescrites par le Service de l'action
 sociale.
 Décomptes des
 communes
@@ -108,9 +107,8 @@ Art. 9 1 Dans les quinze jours qui suivent la fin de chaque trimestre, les
 communes présentent au Service de l'action sociale le décompte des
 prestations d'aide sociale qui doivent être remboursées partiellement ou
 entièrement par d'autres cantons.
-2
+2 Elles utilisent à cet effet les formules prescrites par le Service de l'action
 
-Elles utilisent à cet effet les formules prescrites par le Service de l'action
 sociale.
 Déchéance
 du droit au
@@ -135,13 +133,12 @@ Organe cantonal
 
 Art. 12 1 Le Département de la Santé et des Affaires sociales (dénommé ciaprès : "Département") est l'organe cantonal compétent au sens de la loi
 fédérale en matière d'assistance.
-2
+2 Il
 
-Il fait valoir le droit au remboursement auprès des autres cantons et
+fait valoir le droit au remboursement auprès des autres cantons et
 transmet les montants obtenus à la collectivité à laquelle ils reviennent.
-3
+3 Il est compétent pour formuler une demande de rectification et pour former
 
-Il est compétent pour formuler une demande de rectification et pour former
 opposition ou recours, de même que pour statuer sur l'opposition d'un autre
 canton.
 SECTION 3 : Les mesures d'insertion
@@ -165,9 +162,7 @@ Sur requête
 Art. 15 1 Celui qui entend bénéficier d'une mesure d'insertion et qui en
 remplit les conditions d'octroi peut demander sa participation à un projet
 d'insertion.
-2
-
-Il peut, le cas échéant, proposer lui-même un projet particulier.
+2 Il peut, le cas échéant, proposer lui-même un projet particulier.
 
 Assujettissement
 
@@ -186,35 +181,28 @@ mesures d'insertion au Service de l'action sociale.
 3
 
 850.111
-2
+2 Ils disposent d’un secteur spécialisé chargé de la mise en œuvre et du
 
-Ils disposent d’un secteur spécialisé chargé de la mise en œuvre et du
 suivi des mesures d’insertion.
 b) Conventions
 et coordination
 
 Art. 18 1 Le Service de l'action sociale conclut les conventions nécessaires
 avec les organisateurs de mesures.
-2
+2 Il veille à une bonne coordination de l'ensemble des mesures d'insertion.
 
 Contrat
 d'insertion
 a) Forme
 
 Art. 19 1 Le contrat d'insertion est conclu par écrit.
-2
+2 Il est signé par le bénéficiaire et par le Service de l'action sociale.
 
 b) Contenu
 
-Il veille à une bonne coordination de l'ensemble des mesures d'insertion.
-
-Il est signé par le bénéficiaire et par le Service de l'action sociale.
-
 Art. 20 1 Le contrat d'insertion règle les droits et obligations réciproques du
 bénéficiaire et du Service de l'action sociale.
-2
-
-Il contient notamment :
+2 Il contient notamment :
 
 a) la définition de la mesure, ses objectifs et les modalités d'organisation;
 b) les engagements pris par les parties;
@@ -237,9 +225,8 @@ successifs
 Art. 22 1 Si l'adaptation de la mesure nécessite la conclusion de contrats
 successifs, ceux-ci forment une unité pour le calcul de la durée de la
 mesure. L'alinéa 2 demeure réservé.
-2
+2 Lorsque le bénéficiaire a recouvré son autonomie sociale et financière et
 
-Lorsque le bénéficiaire a recouvré son autonomie sociale et financière et
 n'a plus bénéficié de prestations d'aide sociale durant trois mois au moins,
 une nouvelle mesure d'insertion peut être entreprise, si les conditions pour
 une telle mesure sont réalisées.
@@ -254,9 +241,9 @@ Art. 23 1 Sauf circonstances exceptionnelles telles que la maladie ou un
 accident du bénéficiaire ou l'impossibilité de poursuivre la mesure en raison
 de problèmes inhérents à son organisation, la mesure d'insertion doit être
 achevée dans un délai de deux ans dès sa mise en œuvre.
-2
+2 Une
 
-Une nouvelle mesure d'insertion ne peut être entreprise avant un délai
+nouvelle mesure d'insertion ne peut être entreprise avant un délai
 d'attente d'une année dès la fin de la précédente mesure.
 f) Bilan
 
@@ -273,9 +260,8 @@ Art. 25 1 Le service social régional définit, en collaboration avec l'intéres
 un projet d'insertion tenant compte de sa situation personnelle et familiale,
 de sa formation et de son expérience. Dans la mesure du possible, il prend
 en considération les souhaits exprimés par ce dernier.
-2
+2 En cas de refus de l'intéressé, le service social régional examine s'il y a
 
-En cas de refus de l'intéressé, le service social régional examine s'il y a
 lieu d'envisager son assujettissement à une mesure et, le cas échéant,
 élabore un projet dans ce sens.
 b) Préavis
@@ -284,9 +270,8 @@ communal
 Art. 26 1 Une fois le projet défini, le service social régional le transmet sous
 forme de proposition à la commune de domicile du bénéficiaire pour
 préavis.
-2
+2 La commune adresse sans retard le projet et son préavis au Service de
 
-La commune adresse sans retard le projet et son préavis au Service de
 l'action sociale pour décision.
 c) Décision
 
@@ -309,9 +294,8 @@ sont pris en compte dans le calcul de l’aide matérielle qui lui est octroyée
 
 850.111
 
-2
+2 Les frais découlant de l'organisation de la mesure, en particulier les frais
 
-Les frais découlant de l'organisation de la mesure, en particulier les frais
 d'encadrement, sont pris en charge par le Service de l'action sociale. Ils
 sont admis à la répartition des dépenses de l'action sociale.
 Incitation
@@ -347,10 +331,10 @@ Service de l'action sociale.
 
 Le Service de l'action sociale dresse un bilan annuel des mesures
 d’insertion.
-3
-
 Le Gouvernement peut confier l’évaluation des mesures ou des
 programmes d’insertion à des experts.
+3
+
 SECTION 4 : L'aide sociale
 Réduction des
 prestations
@@ -359,9 +343,9 @@ Art. 34 1 L’autorité d’aide sociale peut réduire les prestations d’aide
 matérielle lorsque le bénéficiaire a obtenu de façon illégale des prestations
 d’aide sociale, se rend coupable de graves manquements à ses devoirs ou
 commet un abus de droit.
-2
+2 La
 
-La réduction doit respecter le principe de la proportionnalité. Elle peut
+réduction doit respecter le principe de la proportionnalité. Elle peut
 s'opérer de la manière suivante :
 a) refus, réduction ou suppression des prestations circonstancielles selon
 les concepts et les normes de calcul de l'aide sociale de la Conférence
@@ -376,9 +360,8 @@ ou encore de récidive, réduction du forfait pour l'entretien d'au maximum
 prorogée à titre exceptionnel jusqu'à douze mois supplémentaires, si les
 circonstances le justifient. Le cas échéant, l'autorité réexamine la
 situation au moins tous les six mois.3)
-3
+3 Si cela paraît indiqué par les circonstances, l'autorité peut combiner les
 
-Si cela paraît indiqué par les circonstances, l'autorité peut combiner les
 mesures de réduction mentionnées à l'alinéa précédent. Le droit au
 minimum d'existence du bénéficiaire est cependant garanti dans tous les
 cas.
@@ -401,21 +384,17 @@ nature
 Art. 36 1 En principe, l'aide matérielle est octroyée en espèces et gérée par
 le bénéficiaire. Au besoin, l'autorité d'aide sociale peut ordonner une aide
 personnelle à cet effet.
-2
+2 Lorsqu'il apparaît que l'aide accordée n'a pas été utilisée conformément à
 
-Lorsqu'il apparaît que l'aide accordée n'a pas été utilisée conformément à
 son but ou ne le sera pas, l'autorité ordonne l'octroi des prestations en
 nature, au lieu du versement en espèces.
-3
+3 L'octroi de prestations en nature peut notamment intervenir sous forme de
 
-L'octroi de prestations en nature peut notamment intervenir sous forme de
 remise de bon.
-4
+4 Si le bénéficiaire se révèle incapable de gérer l'aide reçue et qu'une aide
 
-Si le bénéficiaire se révèle incapable de gérer l'aide reçue et qu'une aide
 personnelle à cet effet s'avère insuffisante, l'autorité d'aide sociale informe
 l'Autorité de protection de l'enfant et de l'adulte.6)
-
 Octroi de
 garanties
 
@@ -427,13 +406,11 @@ bailleur conformément à la législation en la matière.
 
 850.111
 
-2
+2 Dans la règle, les sûretés sont fournies sous la forme d'un cautionnement
 
-Dans la règle, les sûretés sont fournies sous la forme d'un cautionnement
 solidaire.
-3
+3 Si des prestations doivent être versées en exécution des sûretés, l'autorité
 
-Si des prestations doivent être versées en exécution des sûretés, l'autorité
 d'aide sociale ordonne, par voie de décision, à la commune de domicile du
 bénéficiaire d'en effectuer le versement.
 Frais médicaux
@@ -441,18 +418,16 @@ Frais médicaux
 Art. 38 1 Des prestations d'aide peuvent être accordées pour frais de soins
 médicaux non couverts d'une autre manière tels que le transport en
 ambulance ou des thérapies particulières.
-2
+2 Seuls peuvent être pris en considération les soins nécessaires et prescrits
 
-Seuls peuvent être pris en considération les soins nécessaires et prescrits
 par un médecin.
 Frais dentaires
 
 Art. 39 1 Des prestations d'aide sont allouées pour les frais de traitements
 dentaires et orthodontiques nécessaires, lorsqu'à défaut le traitement
 concerné ne pourrait être entrepris.
-2
+2 Les traitements fondés essentiellement sur des considérations esthétiques
 
-Les traitements fondés essentiellement sur des considérations esthétiques
 ne sont pas pris en considération.
 Placements
 a) Principe
@@ -460,34 +435,33 @@ a) Principe
 Art. 40 1 Sous réserve d'accords conclus avec d'autres cantons ou
 collectivités publiques prévoyant le libre choix, le placement de personnes
 s'effectue en principe dans le Canton.
-2
+2 Le
 
-Le Service de l'action sociale peut autoriser le placement à l'extérieur
+Service de l'action sociale peut autoriser le placement à l'extérieur
 lorsqu'une prise en charge dans le Canton apparaît comme impossible ou
 sensiblement moins appropriée, en raison notamment d'un manque de
 place, de l'absence d'établissement approprié ou d'un problème de langue
 de l'intéressé.
-3
+3 Dans la mesure des places disponibles, les établissements financés ou
 
-Dans la mesure des places disponibles, les établissements financés ou
 subventionnés par l'Etat doivent donner la préférence à des personnes
 domiciliées dans le Canton. Demeurent réservés les accords conclus avec
 d'autres cantons.
-b) Demande de
-placement
-
-Art. 41 1 Sous réserve des cas de placements à des fins d'assistance ou de
-placements judiciaires, l'autorité ou l'organisme public ou privé qui entend
-effectuer un placement doit requérir préalablement l'autorisation du Service
-de l'action sociale. Sauf cas de péril en la demeure, aucun placement ne
-peut être effectué avant l'autorisation de ce dernier.6)
 
 8
 
 850.111
-2
 
-La demande doit comprendre les indications suivantes :
+b) Demande de
+placement
+
+Art. 41 1 Sous réserve des cas de placements à des fins d'assistance et
+des placements ordonnés par une instance judiciaire ou par l'Autorité de
+protection de l'enfant et de l'adulte, l'autorité ou l'organisme public ou privé
+qui entend effectuer un placement doit requérir préalablement l'autorisation
+du Service de l'action sociale. Sauf cas de péril en la demeure, le placement
+ne peut être effectué avant l'autorisation de ce dernier.6)7)
+2 La demande doit comprendre les indications suivantes :
 
 a) les nom, prénom, date de naissance, origine, domicile légal et adresse
 précise de la personne à placer et, le cas échéant, de son représentant
@@ -505,15 +479,12 @@ placement
 Art. 42 1 En cas de placement d'une personne dans une famille ou un
 établissement, le Service de l'action sociale désigne un référent de
 placement chargé de veiller aux conditions d'accueil et aux intérêts de celleci.
-2
+2 Il peut être renoncé à la désignation d'un référent de placement lorsque la
 
-Il peut être renoncé à la désignation d'un référent de placement lorsque la
 sauvegarde des intérêts de la personne placée est déjà assurée de manière
 suffisante par son représentant légal, par une mesure de protection ou
 d'une autre manière.6)
-3
-
-Demeure réservée la réglementation applicable au placement d'enfants.
+3 Demeure réservée la réglementation applicable au placement d'enfants.
 
 d) Décision du
 Service de
@@ -531,20 +502,19 @@ Art. 44 1 Dans sa décision, le Service de l'action sociale fixe, sur la base
 des prix de pensions arrêtés par le Département, la part du prix de pension
 à charge du bénéficiaire ou de la personne tenue à son entretien et celle
 incombant à l'aide sociale.
-2
-
-Si le bénéficiaire ne dispose pas des ressources suffisantes pour
-supporter le prix de pension à sa charge, l'aide matérielle nécessaire à cet
-effet lui est octroyée.
-3
-
-Sous réserve de dispositions légales contraires, la part incombant à l'aide
-sociale est payée directement par le Service de l'action sociale.
 
 9
 
 850.111
 
+2
+
+Si le bénéficiaire ne dispose pas des ressources suffisantes pour
+supporter le prix de pension à sa charge, l'aide matérielle nécessaire à cet
+effet lui est octroyée.
+3 Sous réserve de dispositions légales contraires, la part incombant à l'aide
+
+sociale est payée directement par le Service de l'action sociale.
 f) Voies de droit
 
 Art. 45 Les décisions du Service de l'action sociale en matière de
@@ -558,9 +528,8 @@ Art. 46 1 Afin de garantir des funérailles décentes, l'autorité d'aide social
 accorde un montant permettant de couvrir les frais administratifs liés au
 décès, l'acquisition d'un cercueil, les frais d'ensevelissement ou
 d'incinération.
-2
+2 Le Gouvernement fixe par voie d'arrêté le montant maximum alloué à cet
 
-Le Gouvernement fixe par voie d'arrêté le montant maximum alloué à cet
 effet.
 Aide aux
 étrangers de
@@ -592,20 +561,21 @@ célérité.
 
 L’autorité communale examine la requête avec diligence et
 
-2
+2 Elle vérifie en particulier les indications relatives à l'identité du requérant et
 
-Elle vérifie en particulier les indications relatives à l'identité du requérant et
 de ses proches, à sa situation personnelle, familiale et financière. Elle fait
 part de son avis et de ses observations quant aux motifs de la requête, aux
 mesures envisagées ou envisageables, et quant aux modalités de l'octroi
 des prestations.
-3
+3 Au besoin, le Département édicte des directives à ce propos.
+
+10
+
+850.111
 
 Communication
 de la décision à
 des tiers
-
-Au besoin, le Département édicte des directives à ce propos.
 
 Art. 50 1 L'autorité d'aide sociale communique sa décision relative à la
 demande d'aide aux autorités, organismes et tiers dont l'octroi ou le
@@ -613,13 +583,8 @@ remboursement de prestations ou la décision sont directement influencés
 par elle. Il en va de même lorsque l'aide sociale a été accordée à titre
 d'avances et que le versement des prestations devra s'effectuer en mains
 des autorités d'aide sociale.
+2 Les autorités, organismes et tiers auxquels la décision est communiquée
 
-10
-
-850.111
-2
-
-Les autorités, organismes et tiers auxquels la décision est communiquée
 sont tenus au devoir de discrétion conformément à l'article 11 de la loi sur
 l'action sociale2).
 Aide d'urgence
@@ -627,19 +592,16 @@ Aide d'urgence
 Art. 51 1 Les communes et les Services sociaux régionaux peuvent
 accorder une aide d'urgence lorsque celle-ci est nécessaire pour couvrir des
 besoins vitaux dont la satisfaction ne peut être différée sans dommage.
-2
+2 L'aide d'urgence n'est accordée que si le requérant ne peut attendre une
 
-L'aide d'urgence n'est accordée que si le requérant ne peut attendre une
 aide provisoire ou ordinaire. Elle est octroyée sur la base de la
 vraisemblance et limitée au strict nécessaire.
-3
+3 Les institutions mentionnées à l'alinéa premier s'informent mutuellement
 
-Les institutions mentionnées à l'alinéa premier s'informent mutuellement
 de leurs décisions en la matière et communiquent ces dernières au Service
 de l'action sociale.
-4
+4 Lorsque l'aide a été versée par un service social régional, la commune de
 
-Lorsque l'aide a été versée par un service social régional, la commune de
 domicile ou de séjour lui rembourse les prestations versées. En cas de litige
 à ce sujet, le Service de l'action sociale désigne la commune tenue au
 remboursement.
@@ -647,9 +609,8 @@ Aide provisoire
 
 Art. 52 1 Durant l'instruction de la requête, l'autorité d'aide sociale peut
 octroyer une aide provisoire au requérant.
-2
+2 L'aide provisoire n'est accordée que si la requête ne paraît pas d'emblée
 
-L'aide provisoire n'est accordée que si la requête ne paraît pas d'emblée
 dénuée de chances de succès et dans la mesure nécessaire à la couverture
 des besoins vitaux de l'intéressé et de ses proches.
 Prise en compte
@@ -659,10 +620,15 @@ l'aide provisoire
 
 Art. 53 1 L'aide d'urgence et l'aide provisoire déjà versées sont imputées
 sur l'aide matérielle octroyée au bénéficiaire.
-2
+2 L'aide
 
-L'aide d'urgence et l'aide provisoire perçues indûment sont sujettes à
+d'urgence et l'aide provisoire perçues indûment sont sujettes à
 remboursement.
+
+11
+
+850.111
+
 Modification
 
 Art. 54 1 Dans les cas de modifications simples des postes du budget du
@@ -670,14 +636,10 @@ bénéficiaire de l'aide sociale, en particulier en présence de revenus ou de
 charges irréguliers, le montant de l'aide est adapté sans nouvelle décision
 de l'autorité d'aide sociale. Sur demande du bénéficiaire, cette dernière rend
 cependant une décision formelle.
-2
+2 Les
 
-Les Services sociaux régionaux informent l'autorité d'aide sociale des
+Services sociaux régionaux informent l'autorité d'aide sociale des
 modifications en question qui en avise la commune tenue au paiement.
-11
-
-850.111
-
 Traitement par le
 Service de
 l'action sociale
@@ -685,9 +647,7 @@ l'action sociale
 Art. 55 1 Pour les personnes soumises à une mesure d'assistance de
 probation, le Service de l'action sociale instruit le dossier et décide de
 l'octroi des prestations pour l'ensemble des communes.5)
-2
-
-Il verse lui-même les prestations d'aide sociale.
+2 Il verse lui-même les prestations d'aide sociale.
 
 SECTION 6 : Remboursement
 Avances lors
@@ -719,8 +679,12 @@ Art. 59 Sont réputées collectes et ventes de bienfaisance et d'utilité
 publique au sens de la législation sociale les récoltes de dons en espèces
 ou en nature et la vente d'objets en vue de réaliser les buts poursuivis par
 l'action sociale ou dans un but humanitaire, sans but lucratif.
-SECTION 8 : Organisation
 
+12
+
+850.111
+
+SECTION 8 : Organisation
 Commission
 cantonale de
 l'action sociale
@@ -728,10 +692,6 @@ l'action sociale
 Art. 60 Pour l'étude de problèmes particuliers, la commission cantonale de
 l'action sociale peut faire appel à des experts. Elle veille toutefois
 préalablement à disposer des fonds nécessaires à cet effet.
-
-12
-
-850.111
 
 Service de
 l'action sociale
@@ -756,13 +716,10 @@ reprise du cas par ces derniers et le Service de l'action sociale, mais au
 plus pour une durée de six mois dès l'entrée en vigueur de la présente
 ordonnance. Les situations nouvelles sont traitées conformément à la
 nouvelle législation.
-2
+2 Les réductions, refus et suppressions de prestations prononcées avant le
 
-Les réductions, refus et suppressions de prestations prononcées avant le
-1 février 2006 restent en vigueur jusqu'à leur échéance, conformément à
+1er février 2006 restent en vigueur jusqu'à leur échéance, conformément à
 la législation en vigueur au moment où la mesure a été prononcée.4)
-er
-
 Clause
 abrogatoire
 
@@ -772,6 +729,10 @@ du 24 juin 1977 sur la compétence en matière d'assistance des
 personnes dans le besoin;
 2. l'ordonnance du 22 février 1983 concernant le placement d'enfants et
 d'adultes dans des institutions sises hors du Canton.
+
+13
+
+850.111
 
 Entrée en
 vigueur
@@ -784,10 +745,6 @@ REPUBLIQUE ET CANTON DU JURA
 La présidente : Anita Rion
 Le chancelier : Sigismond Jacquod
 
-13
-
-850.111
-
 1)
 2)
 3)
@@ -798,15 +755,19 @@ Le chancelier : Sigismond Jacquod
 
 6)
 
+7)
+
 RS 851.1
 RSJU 850.1
 Nouvelle teneur selon le ch. l de l'ordonnance du 29 novembre 2005, en vigueur depuis
 le 1er février 2006
-Introduit par le ch. l de l'ordonnance du 29 novembre 2005, en vigueur depuis le 1er
+Introduit par le ch. l de l'ordonnance du 29 novembre 2005, en vigueur depuis le 1 er
 février 2006
 Nouvelle teneur selon le ch. Xll de l'ordonnance du 6 mars 2007 modifiant les actes
 législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
 Nouvelle teneur selon l'article 33 de l'ordonnance du 11 décembre 2012 concernant la
 protection de l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013 (RSJU 213.11)
+Nouvelle teneur selon le ch. l de l'ordonnance du 28 janvier 2014, en vigueur depuis le
+1er mars 2014
 
 14
