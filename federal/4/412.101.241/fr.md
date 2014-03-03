@@ -4,388 +4,211 @@ sr: "412.101.241"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/510"
 title: "Ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale"
 lang: "fr"
-version: "2014-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/510/20140201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-510-20140201-fr-pdf-a.pdf"
-format: "pdf"
+version: "2014-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/510/20140304/fr/xml/fedlex-data-admin-ch-eli-cc-2006-510-20140304-fr-xml-6.xml"
+format: "akn"
 ---
 
 412.101.241
-Ordonnance du SEFRI
-concernant les conditions minimales relatives à la culture
-générale dans la formation professionnelle initiale
-du 13 décembre 2013 (Etat le 1er février 2014)
 
-Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI),
-vu l’art. 19 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle
-(OFPr)1,
+Ordonnance du SEFRI <br>concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale
+
+du 27 avril 2006 (État le 4 mars 2014)
+
+Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI)[^1],
+
+vu l’art. 19 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr) [^2],
+
 arrête:
 
-Section 1
+# Section 1 Dispositions générales
 
-Dispositions générales
+###### Art. 1 Champ d’application
 
-Art. 1
+<sup>1</sup> La présente ordonnance réglemente l’enseignement de la culture générale dispensé dans toutes les formations professionnelles initiales.
 
-Champ d’application
+<sup>2</sup> En cas de besoins spécifiques selon l’art. 19, al. 2, OFPr, il peut être dérogé à la présente ordonnance dans des cas justifiés.
 
-1 La présente ordonnance réglemente l’enseignement de la culture générale dispensé
+###### Art. 2 Objectifs
 
-dans toutes les formations professionnelles initiales.
-2 En cas de besoins spécifiques selon l’art. 19, al. 2, OFPr, il peut être dérogé à la
+<sup>1</sup> L’enseignement en culture générale transmet des compétences fondamentales permettant aux personnes en formation de s’orienter sur les plans personnel et social et de relever des défis tant privés que professionnels.
 
-présente ordonnance dans des cas justifiés.
-Art. 2
+<sup>2</sup>
 
-Objectifs
+Il vise notamment les objectifs suivants:
 
-1 L’enseignement
+- a. le développement de la personnalité;
+- b. l’intégration de l’individu dans la société;
+- c. l’encouragement des aptitudes à l’apprentissage et à l’exercice d’une profession;
+- d. la promotion de connaissances et d’aptitudes économiques, écologiques, sociales et culturelles qui rendent les personnes en formation capables de contribuer au développement durable;
+- e. la concrétisation de l’égalité des chances pour les personnes en formation des deux sexes dont le parcours scolaire et le vécu culturel sont différents.
 
-en culture générale transmet des compétences fondamentales
-permettant aux personnes en formation de s’orienter sur les plans personnel et social
-et de relever des défis tant privés que professionnels.
+<sup>3</sup> Tous les lieux de formation ont pour tâche l’approfondissement et l’application des compétences de bases.
 
-2 Il vise notamment les objectifs suivants:
+###### Art. 3 Durée et dotation horaire
 
-a.
+<sup>1</sup> L’enseignement en culture générale s’étend sur toute la durée de la formation professionnelle initiale.
 
-le développement de la personnalité;
+<sup>2</sup>
 
-b.
+La dotation horaire est la suivante:
 
-l’intégration de l’individu dans la société;
+- a. au moins 240 leçons dans la formation professionnelle initiale de deux ans;
+- b. au moins 360 leçons dans la formation professionnelle initiale de trois ans;
+- c. au moins 480 leçons dans la formation professionnelle initiale de quatre ans.
 
-c.
+# Section 2 Plan d’études cadre et plan d’étude école
 
-l’encouragement des aptitudes à l’apprentissage et à l’exercice d’une profession;
+###### Art. 4 Plan d’études cadre
 
-d.
+Le plan d’études cadre fixe les objectifs et les domaines d’études en matière de culture générale et il formule les conditions de base concernant:
 
-la promotion de connaissances et d’aptitudes économiques, écologiques,
-sociales et culturelles qui rendent les personnes en formation capables de
-contribuer au développement durable;
+- a. l’organisation de l’enseignement en culture générale dans les écoles professionnelles;
+- b. la détermination des thèmes contenus dans le plan d’étude école.
 
-e.
+###### Art. 5 Plan d’étude école
 
-la concrétisation de l’égalité des chances pour les personnes en formation
-des deux sexes dont le parcours scolaire et le vécu culturel sont différents.
+<sup>1</sup> Le plan d’étude école concrétise le plan d’études cadre. Il tient compte des besoins des différents champs professionnels et de la région.
 
-3 Tous les lieux de formation ont pour tâche l’approfondissement et l’application des
-compétences de bases.
+<sup>2</sup> Il précise les thèmes et règle leur répartition durant la formation professionnelle initiale de deux, de trois et de quatre ans.
 
-RO 2014 255
-1
-RS 412.101
+<sup>3</sup> Il contient les dispositions d’exécution de l’école professionnelle concernant la planification, l’exécution, l’évaluation et l’assurance-qualité de la procédure de qualification.
 
-1
+<sup>4</sup> Il vise la coordination au niveau des branches et des lieux de formation dans le domaine de la culture générale.
 
-412.101.241
-Art. 3
+<sup>5</sup> Les cantons règlent l’édiction des plans d’étude école et veillent à la qualité de ces derniers.
 
-Formation professionnelle
+# Section 3 Procédure de qualification
 
-Durée et dotation horaire
+###### Art. 6 Objet
 
-1 L’enseignement en culture générale s’étend sur toute la durée de la formation
+La procédure de qualification sert à attester que les personnes en formation ont atteint les objectifs de la formation concrétisés dans le plan d’étude école.
 
-professionnelle initiale.
-2 La dotation horaire est la suivante:
+###### Art. 7 Domaines partiels
 
-a.
+Le domaine de qualification « culture générale » comprend les domaines partiels suivants:
 
-au moins 240 leçons dans la formation professionnelle initiale de deux ans;
+- a.
+  dans la formation professionnelle initiale de trois ans et de quatre ans:
+  - 1. la note d’école,
+  - 2. le travail personnel d’approfondissement,
+  - 3. l’examen final;
+- b.
+  dans la formation professionnelle initiale de deux ans:
+  - 1. la note d’école,
+  - 2. le travail personnel d’approfondissement.
 
-b.
+###### Art. 8 Note finale
 
-au moins 360 leçons dans la formation professionnelle initiale de trois ans;
+<sup>1</sup> La note finale relative à la procédure de qualification en culture générale correspond à la moyenne arithmétique, arrondie à la première décimale, des notes des domaines partiels énumérés à l’art. 7.
 
-c.
+<sup>2</sup> Sa pondération dans la note globale du certificat fédéral de capacité ou de l’attestation fédérale s’élève au moins à 20 %.
 
-au moins 480 leçons dans la formation professionnelle initiale de quatre ans.
+###### Art. 9 Note d’école
 
-Section 2
+<sup>1</sup> La note d’école évalue les compétences des personnes en formation dans tous les domaines relatifs à l’enseignement de la culture générale durant l’ensemble de la formation professionnelle initiale.
 
-Plan d’études cadre et plan d’étude école
+<sup>2</sup> Le plan d’étude école réglemente la forme et la fréquence de l’évaluation.
 
-Art. 4
+###### Art. 10 Travail personnel d’approfondissement
 
-Plan d’études cadre
+<sup>1</sup> Le travail personnel d’approfondissement est fourni dans la dernière année de la formation professionnelle initiale.
 
-Le plan d’études cadre fixe les objectifs et les domaines d’études en matière de
-culture générale et il formule les conditions de base concernant:
-a.
+<sup>2</sup> Il vise à faire appliquer aux personnes en formation les compétences acquises au cours de l’enseignement de la culture générale.
 
-l’organisation de l’enseignement en culture générale dans les écoles professionnelles;
+<sup>3</sup> Il est tenu compte des besoins particuliers relatifs à la formation professionnelle initiale de deux ans lors de la fixation des tâches relatives au travail personnel d’approfondissement et lors de l’évaluation dudit travail.
 
-b.
+<sup>4</sup> Sont évalués le processus d’élaboration, le produit final et la présentation du travail personnel d’approfondissement.
 
-la détermination des thèmes contenus dans le plan d’étude école.
+<sup>5</sup> Le plan d’étude école règle la procédure et les critères d’évaluation.
 
-Art. 5
+<sup>6</sup> Une personne en formation n’est pas admise à l’examen final si elle ne dépose pas de travail personnel d’approfondissement.
 
-Plan d’étude école
+###### Art. 11 Examen final
 
-1 Le plan d’étude école concrétise le plan d’études cadre. Il tient compte des besoins
+<sup>1</sup> L’examen final a lieu durant le dernier semestre de la formation professionnelle initiale.
 
-des différents champs professionnels et de la région.
-2 Il précise les thèmes et règle leur répartition durant la formation professionnelle
+<sup>2</sup> L’examen final permet de vérifier si les objectifs de la formation concrétisés dans le plan d’étude école ont été atteints.
 
-initiale de deux, de trois et de quatre ans.
-3 Il contient les dispositions d’exécution de l’école professionnelle concernant la
+<sup>3</sup> Il peut se dérouler par oral ou par écrit.
 
-planification, l’exécution, l’évaluation et l’assurance-qualité de la procédure de
-qualification.
-4 Il vise la coordination au niveau des branches et des lieux de formation dans le
+<sup>4</sup> Le plan d’étude école règle la procédure à suivre.
 
-domaine de la culture générale.
-5 Les cantons règlent l’édiction des plans d’étude école et veillent à la qualité de ces
+<sup>5</sup> Si une personne en formation ne se présente pas, sans avoir une excuse fondée, à l’examen final ou n’est pas admise à l’examen, la qualification exigée pour l’achèvement de la formation professionnelle initiale dans le domaine de la culture générale n’est pas remplie et doit donc être répétée dans ce domaine.
 
-derniers.
+###### Art. 12 Interruption de la formation en maturité professionnelle
 
-Section 3
+<sup>1</sup> Celui qui passe, avant la dernière année de la formation professionnelle initiale, de l’enseignement de maturité professionnelle à l’enseignement de culture générale doit passer toute la procédure de qualification. La note d’école se rapporte à la période durant laquelle l’enseignement de la culture générale a été suivi à l’école professionnelle.
 
-Procédure de qualification
+<sup>2</sup> En cas de changement plus tardif, la note du travail de projet interdisciplinaire compte comme note de travail personnel d’approfondissement. Si elle fait défaut, la note de l’examen final correspond à la note finale en culture générale. Aucune note d’école n’est donnée.
 
-Art. 6
+<sup>3</sup> Quiconque suit l’enseignement de maturité professionnelle jusqu’aux examens y compris est dispensé de la branche «culture générale» et reçoit une mention correspondante dans le bulletin de notes.
 
-Objet
+###### Art. 13 Répétitions
 
-La procédure de qualification sert à attester que les personnes en formation ont
-atteint les objectifs de la formation concrétisés dans le plan d’étude école.
+<sup>1</sup> Il est possible de répéter deux fois la procédure de qualification.
 
-2
+<sup>2</sup> Si la personne en formation qui souhaite repasser l’examen final ne fréquente plus l’école professionnelle ou la fréquente à nouveau durant moins d’une année, ce sont la note d’école et la note du travail personnel d’approfondissement qui comptent.
 
-Conditions minimales relatives à la culture générale dans la formation
-professionnelle initiale. O du SEFRI
+<sup>3</sup> Si la personne en formation répète l’enseignement de la culture générale pendant au moins une année supplémentaire, seules les nouvelles notes obtenues comptent pour le calcul de la note d’école.
 
-Art. 7
+###### Art. 14 Dispenses
 
-412.101.241
+<sup>1</sup> Quiconque effectue une deuxième formation professionnelle initiale ou peut se prévaloir d’une qualification équivalente attestée en culture générale d’une école de culture générale est dispensé de l’enseignement de la culture générale. La dispense fait l’objet d’une mention dans le bulletin de notes.
 
-Domaines partiels
+<sup>2</sup> Les personnes admises à une procédure de qualification sans avoir suivi la formation professionnelle initiale réglementée et qui ne peuvent attester l’atteinte des objectifs de la formation en matière de culture générale, sont évaluées dans les domaines partiels «travail personnel d’approfondissement» et «examen final».
 
-Le domaine de qualification «culture générale» comprend les domaines partiels
-suivants:
-a.
+<sup>3</sup> Les personnes qui ont obtenu une attestation fédérale au terme de leur formation professionnelle initiale de deux ans se voient imputer 120 leçons de culture générale si elles souhaitent suivre une formation professionnelle initiale de trois ou de quatre ans.
 
-dans la formation professionnelle initiale de trois ans et de quatre ans:
-1. la note d’école,
-2. le travail personnel d’approfondissement,
-3. l’examen final;
+# Section 4 Commission suisse pour le développement et la qualité <br>de la culture générale dans la formation professionnelle initiale
 
-b.
+###### Art. 15 Institution et organisation
 
-dans la formation professionnelle initiale de deux ans:
-1. la note d’école,
-2. le travail personnel d’approfondissement.
+<sup>1</sup> Le SEFRI institue une commission suisse pour le développement et la qualité de la culture générale dans la formation professionnelle initiale.
 
-Art. 8
+<sup>2</sup>
 
-Note finale
+La commission est composée des membres suivants:
 
-1 La note finale relative à la procédure de qualification en culture générale corres-
+- a. un représentant de la Confédération;
+- b. deux représentants des cantons;
+- c.[^3] trois représentants des organisations du monde du travail;
+- d. deux représentants du corps enseignant en charge de la culture générale;
+- e. deux représentants de la Conférence des directeurs des écoles professionnelles;
+- f.[^4] trois représentants des institutions de formation du corps enseignant en charge de la culture générale.
 
-pond à la moyenne arithmétique, arrondie à la première décimale, des notes des
-domaines partiels énumérés à l’art. 7.
-2 Sa
+<sup>3</sup> Les régions linguistiques et les sexes sont représentés équitablement au sein de la commission.
 
-pondération dans la note globale du certificat fédéral de capacité ou de
-l’attestation fédérale s’élève au moins à 20 %.
-Art. 9
+<sup>4</sup> La commission s’auto-constitue et règle son organisation.
 
-Note d’école
+<sup>5</sup> Elle ne tombe pas dans le champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^5].
 
-1 La note d’école évalue les compétences des personnes en formation dans tous les
+###### Art. 16 Tâches
 
-domaines relatifs à l’enseignement de la culture générale durant l’ensemble de la
-formation professionnelle initiale.
-2 Le plan d’étude école réglemente la forme et la fréquence de l’évaluation.
+<sup>1</sup> La commission examine régulièrement la pertinence et l’actualité du plan d’études cadre de l’enseignement de la culture générale.
 
-Art. 10
+<sup>2</sup> Elle dépose des demandes de mise à jour au SEFRI.
 
-Travail personnel d’approfondissement
+# Section 5 Dispositions finales
 
-1 Le travail personnel d’approfondissement est fourni dans la dernière année de la
+###### Art. 17 Abrogation du droit en vigueur
 
-formation professionnelle initiale.
-2 Il vise à faire appliquer aux personnes en formation les compétences acquises au
+Le règlement du 1<sup>er</sup> janvier 1997 concernant la branche de culture générale à l’examen de fin d’apprentissage des professions de l’industrie et de l’artisanat est abrogé.
 
-cours de l’enseignement de la culture générale.
-3 Il est tenu compte des besoins particuliers relatifs à la formation professionnelle
+###### Art. 18 Adaptation des plans d’étude école existants
 
-initiale de deux ans lors de la fixation des tâches relatives au travail personnel
-d’approfondissement et lors de l’évaluation dudit travail.
-4 Sont évalués le processus d’élaboration, le produit final et la présentation du travail
+Les plans d’étude école existants doivent être adaptés à la présente ordonnance et au plan d’études cadre d’ici au 31 décembre 2008.
 
-personnel d’approfondissement.
-5 Le plan d’étude école règle la procédure et les critères d’évaluation.
-6 Une personne en formation n’est pas admise à l’examen final si elle ne dépose pas
+###### Art. 19 Dispositions transitoires
 
-de travail personnel d’approfondissement.
+Les dispositions relatives aux procédures de qualification ne sont applicables qu’avec l’entrée en vigueur des plans d’étude école.
 
-3
+###### Art. 20 Entrée en vigueur
 
-412.101.241
-Art. 11
+La présente ordonnance entre en vigueur le 1<sup>er</sup> mai 2006.
 
-Formation professionnelle
-
-Examen final
-
-1 L’examen final a lieu durant le dernier semestre de la formation professionnelle
-
-initiale.
-2 L’examen final permet de vérifier si les objectifs de la formation concrétisés dans
-
-le plan d’étude école ont été atteints.
-3 Il peut se dérouler par oral ou par écrit.
-4 Le plan d’étude école règle la procédure à suivre.
-5 Si une personne en formation ne se présente pas, sans avoir une excuse fondée, à
-
-l’examen final ou n’est pas admise à l’examen, la qualification exigée pour l’achèvement de la formation professionnelle initiale dans le domaine de la culture générale n’est pas remplie et doit donc être répétée dans ce domaine.
-Art. 12
-
-Interruption de la formation en maturité professionnelle
-
-1 Celui qui passe, avant la dernière année de la formation professionnelle initiale, de
-
-l’enseignement de maturité professionnelle à l’enseignement de culture générale doit
-passer toute la procédure de qualification. La note d’école se rapporte à la période
-durant laquelle l’enseignement de la culture générale a été suivi à l’école professionnelle.
-2 En cas de changement plus tardif, la note du travail de projet interdisciplinaire
-
-compte comme note de travail personnel d’approfondissement. Si elle fait défaut, la
-note de l’examen final correspond à la note finale en culture générale. Aucune note
-d’école n’est donnée.
-3 Quiconque suit l’enseignement de maturité professionnelle jusqu’aux examens y
-
-compris est dispensé de la branche «culture générale» et reçoit une mention correspondante dans le bulletin de notes.
-Art. 13
-
-Répétitions
-
-1 Il est possible de répéter deux fois la procédure de qualification.
-2 Si la personne en formation qui souhaite repasser l’examen final ne fréquente plus
-
-l’école professionnelle ou la fréquente à nouveau durant moins d’une année, ce sont
-la note d’école et la note du travail personnel d’approfondissement qui comptent.
-3 Si la personne en formation répète l’enseignement de la culture générale pendant
-
-au moins une année supplémentaire, seules les nouvelles notes obtenues comptent
-pour le calcul de la note d’école.
-Art. 14
-
-Dispenses
-
-1 Quiconque effectue une deuxième formation professionnelle initiale ou peut se
-
-prévaloir d’une qualification équivalente attestée en culture générale d’une école de
-culture générale est dispensé de l’enseignement de la culture générale. La dispense
-fait l’objet d’une mention dans le bulletin de notes.
-
-4
-
-Conditions minimales relatives à la culture générale dans la formation
-professionnelle initiale. O du SEFRI
-
-412.101.241
-
-2 Les personnes admises à une procédure de qualification sans avoir suivi la forma-
-
-tion professionnelle initiale réglementée et qui ne peuvent attester l’atteinte des
-objectifs de la formation en matière de culture générale, sont évaluées dans les
-domaines partiels «travail personnel d’approfondissement» et «examen final».
-3 Les personnes qui ont obtenu une attestation fédérale au terme de leur formation
-
-professionnelle initiale de deux ans se voient imputer 120 leçons de culture générale
-si elles souhaitent suivre une formation professionnelle initiale de trois ou de quatre
-ans.
-
-Section 4
-Commission suisse pour le développement et la qualité
-de la culture générale dans la formation professionnelle initiale
-Art. 15
-
-Institution et organisation
-
-1 Le SEFRI institue une commission suisse pour le développement et la qualité de la
-
-culture générale dans la formation professionnelle initiale.
-2 La commission est composée des membres suivants:
-
-a.
-
-un représentant de la Confédération;
-
-b.
-
-deux représentants des cantons;
-
-c.
-
-trois représentants des organisations du monde du travail;
-
-d.
-
-deux représentants du corps enseignant en charge de la culture générale;
-
-e.
-
-deux représentants de la Conférence des directeurs des écoles professionnelles;
-
-f.
-
-trois représentants des institutions de formation du corps enseignant en charge de la culture générale.
-
-3 Les régions linguistiques et les sexes sont représentés équitablement au sein de la
-
-commission.
-4 La commission s’auto-constitue et règle son organisation.
-5 Elle ne tombe pas dans le champ d’application des art. 8a à 8i de l’ordonnance du
-
-25 novembre 1998 sur l’organisation du gouvernement et de l’administration2.
-Art. 16
-
-Tâches
-
-1 La commission examine régulièrement la pertinence et l’actualité du plan d’études
-
-cadre de l’enseignement de la culture générale.
-2 Elle dépose des demandes de mise à jour au SEFRI.
-
-2
-
-RS 172.010.1
-
-5
-
-412.101.241
-
-Formation professionnelle
-
-Section 5
-
-Dispositions finales
-
-Art. 17
-
-Abrogation du droit en vigueur
-
-L’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales
-relatives à la culture générale dans la formation professionnelle initiale3 est abrogée.
-Art. 18
-
-Dispositions transitoires
-
-Les dispositions relatives aux procédures de qualification ne sont applicables
-qu’avec l’entrée en vigueur des plans d’étude école.
-Art. 19
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er février 2014.
-
-3
-
-6
-
-[RO 2006 3301]
+[^1]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16, al. 3, de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^2]: RS 412.101
+[^3]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 13 déc. 2013, en vigueur depuis le 1er fév. 2014 (RO 2014 557).
+[^4]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 13 déc. 2013, en vigueur depuis le 1er fév. 2014 (RO 2014 557).
+[^5]: [RO 1996 1651, 2000 1157, 2008 5949 ch. II. RO 2009 6137 ch. II 1]. Voir actuellement l’art. 8a ss. OLOGA (RS 172.010.1).

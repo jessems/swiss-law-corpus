@@ -4,375 +4,211 @@ sr: "412.101.241"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/510"
 title: "Ordinanza della SEFRI del 27 aprile 2006 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base"
 lang: "it"
-version: "2014-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/510/20140201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-510-20140201-it-pdf-a.pdf"
-format: "pdf"
+version: "2014-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/510/20140304/it/xml/fedlex-data-admin-ch-eli-cc-2006-510-20140304-it-xml-6.xml"
+format: "akn"
 ---
 
 412.101.241
-Ordinanza della SEFRI
-sulle prescrizioni minime in materia di cultura generale
-nella formazione professionale di base
-del 13 dicembre 2013 (Stato 1° febbraio 2014)
 
-La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
-visto l’articolo 19 dell’ordinanza del 19 novembre 20031 sulla formazione
-professionale (OFPr),
+Ordinanza della SEFRI<br>sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base
+
+del 27 aprile 2006 (Stato 4 marzo 2014)
+
+La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI)[^1],
+
+visto l’articolo 19 dell’ordinanza del 19 novembre 2003[^2] sulla formazione <br>professionale (OFPr);
+
 ordina:
 
-Sezione 1: Disposizioni generali
-Art. 1
+# Sezione 1: Disposizioni generali
 
-Campo d’applicazione
+###### Art. 1 Campo d’applicazione
 
-1 La presente ordinanza disciplina l’insegnamento della cultura generale per tutte le
+<sup>1</sup> La presente ordinanza disciplina l’insegnamento della cultura generale per tutte le formazioni professionali di base.
 
-formazioni professionali di base.
-2 È ammessa la deroga alla presente ordinanza in casi motivati, in presenza di par-
+<sup>2</sup> È ammessa la deroga alla presente ordinanza in casi motivati, in presenza di particolari esigenze secondo l’articolo 19 capoverso 2 OFPr.
 
-ticolari esigenze secondo l’articolo 19 capoverso 2 OFPr.
-Art. 2
+###### Art. 2 Obiettivi
 
-Obiettivi
+<sup>1</sup> L’insegnamento della cultura generale permette di acquisire competenze fondamentali per orientarsi nella vita e nella società e per superare sfide sia nella sfera privata sia in quella professionale.
 
-1 L’insegnamento della cultura generale permette di acquisire competenze fonda-
+<sup>2</sup>
 
-mentali per orientarsi nella vita e nella società e per superare sfide sia nella sfera
-privata sia in quella professionale.
-2 Persegue in particolare:
+Persegue in particolare:
 
-a.
+- a. lo sviluppo della personalità;
+- b. l’integrazione sociale dell’individuo;
+- c. la promozione delle capacità necessarie per imparare e per esercitare una professione;
+- d. la promozione di conoscenze e competenze economiche, ecologiche, sociali e culturali che rendono la persona in formazione capace di contribuire allo sviluppo sostenibile;
+- e. la realizzazione delle pari opportunità per le persone in formazione di entrambi i sessi e per le persone in formazione con biografie formative o esperienze culturali diverse.
 
-lo sviluppo della personalità;
+<sup>3</sup> Il compito di approfondire e applicare le competenze di base spetta a tutti i luoghi di formazione.
 
-b.
+###### Art. 3 Durata e dotazione oraria
 
-l’integrazione sociale dell’individuo;
+<sup>1</sup> L’insegnamento della cultura generale si estende a tutta la durata della formazione professionale di base.
 
-c.
+<sup>2</sup>
 
-la promozione delle capacità necessarie per imparare e per esercitare una
-professione;
+La dotazione oraria minima comprende:
 
-d.
+- a. nella formazione professionale di base biennale: 240 lezioni;
+- b. nella formazione professionale di base triennale: 360 lezioni;
+- c. nella formazione professionale di base quadriennale: 480 lezioni.
 
-la promozione di conoscenze e competenze economiche, ecologiche, sociali
-e culturali che rendono la persona in formazione capace di contribuire allo
-sviluppo sostenibile;
+# Sezione 2: Programma quadro d’insegnamento e programma d’istituto
 
-e.
+###### Art. 4 Programma quadro d’insegnamento
 
-la realizzazione delle pari opportunità per le persone in formazione di
-entrambi i sessi e per le persone in formazione con biografie formative o
-esperienze culturali diverse.
+Il programma quadro d’insegnamento determina gli obiettivi della formazione e le aree d’apprendimento della cultura generale e formula le condizioni quadro per:
 
-3 Il compito di approfondire e applicare le competenze di base spetta a tutti i luoghi
+- a. l’organizzazione dell’insegnamento della cultura generale nelle scuole professionali di base;
+- b. la definizione delle tematiche del programma d’istituto.
 
-di formazione.
+###### Art. 5 Programma d’istituto
 
-RU 2014 255
-1
-RS 412.101
+<sup>1</sup> Il programma d’istituto concreta il programma quadro d’insegnamento. Esso tiene conto delle esigenze dei diversi campi professionali e della regione.
 
-1
+<sup>2</sup> In esso sono stabilite le tematiche e la distribuzione oraria per la formazione professionale di base biennale, triennale e quadriennale.
 
-412.101.241
-Art. 3
+<sup>3</sup> Il programma d'istituto contiene le disposizioni d’esecuzione per la scuola professionale concernenti la pianificazione, l’esecuzione, la valutazione e la garanzia della qualità della procedura di qualificazione.
 
-Istruzione professionale
+<sup>4</sup> In esso vengono coordinate la collaborazione interdisciplinare e quella tra i vari luoghi di formazione nel campo della cultura generale.
 
-Durata e dotazione oraria
+<sup>5</sup> Il Cantone disciplina l’emanazione dei programmi d’istituto e ne garantisce la qualità.
 
-1 L’insegnamento della cultura generale si estende a tutta la durata della formazione
+# Sezione 3: Procedura di qualificazione
 
-professionale di base.
-2 La dotazione oraria minima comprende:
+###### Art. 6 Oggetto
 
-a.
+In sede di procedura di qualificazione le persone in formazione dimostrano di aver raggiunto gli obiettivi della formazione concretati nel programma d’istituto.
 
-nella formazione professionale di base biennale: 240 lezioni;
-
-b.
-
-nella formazione professionale di base triennale: 360 lezioni;
-
-c.
-
-nella formazione professionale di base quadriennale: 480 lezioni.
-
-Sezione 2:
-Programma quadro d’insegnamento e programma d’istituto
-Art. 4
-
-Programma quadro d’insegnamento
-
-Il programma quadro d’insegnamento determina gli obiettivi della formazione e le
-aree d’apprendimento della cultura generale e formula le condizioni quadro per:
-a.
-
-l’organizzazione dell’insegnamento della cultura generale nelle scuole professionali di base;
-
-b.
-
-la definizione delle tematiche del programma d’istituto.
-
-Art. 5
-
-Programma d’istituto
-
-1 Il programma d’istituto concreta il programma quadro d’insegnamento. Esso tiene
-
-conto delle esigenze dei diversi campi professionali e della regione.
-2 In esso sono stabilite le tematiche e la distribuzione oraria per la formazione pro-
-
-fessionale di base biennale, triennale e quadriennale.
-3 Il programma d’istituto contiene le disposizioni d’esecuzione per la scuola profes-
-
-sionale concernenti la pianificazione, l’esecuzione, la valutazione e la garanzia della
-qualità della procedura di qualificazione.
-4 In esso vengono coordinate la collaborazione interdisciplinare e quella tra i vari
-
-luoghi di formazione nel campo della cultura generale.
-5 Il Cantone disciplina l’emanazione dei programmi d’istituto e ne garantisce la
-
-qualità.
-
-Sezione 3: Procedura di qualificazione
-Art. 6
-
-Oggetto
-
-In sede di procedura di qualificazione le persone in formazione dimostrano di aver
-raggiunto gli obiettivi della formazione concretati nel programma d’istituto.
-
-2
-
-Prescrizioni minime in materia di cultura generale
-nella formazione professionale di base. O della SEFRI
-
-Art. 7
-
-412.101.241
-
-Voci
+###### Art. 7 Voci
 
 Il campo di qualificazione della cultura generale è composto dalle voci seguenti:
-a.
 
-per la formazione professionale di base triennale e quadriennale:
-1. dalla nota scolastica,
-2. dal lavoro d’approfondimento,
-3. dall’esame finale;
+- a.
+  per la formazione professionale di base triennale e quadriennale:
+  - 1. dalla nota scolastica,
+  - 2. dal lavoro d’approfondimento,
+  - 3. dall’esame finale;
+- b.
+  per la formazione professionale di base biennale:
+  - 1. dalla nota scolastica,
+  - 2. dal lavoro d’approfondimento.
 
-b.
+###### Art. 8 Nota finale
 
-per la formazione professionale di base biennale:
-1. dalla nota scolastica,
-2. dal lavoro d’approfondimento.
+<sup>1</sup> La nota finale per la procedura di qualificazione di cultura generale è data dalla media aritmetica, arrotondata a un decimale, delle voci di cui all’articolo 7.
 
-Art. 8
+<sup>2</sup> Nella nota complessiva dell’attestato federale di capacità o del certificato federale di formazione pratica, essa conta almeno per il 20 per cento.
 
-Nota finale
+###### Art. 9 Nota scolastica
 
-1 La nota finale per la procedura di qualificazione di cultura generale è data dalla
+<sup>1</sup> Con la nota scolastica viene valutata la competenza acquisita dalle persone in formazione in tutte le aree d’apprendimento relative alla cultura generale durante l’intero periodo della formazione professionale di base.
 
-media aritmetica, arrotondata a un decimale, delle voci di cui all’articolo 7.
-2 Nella nota complessiva dell’attestato federale di capacità o del certificato federale
+<sup>2</sup> Il programma d’istituto regola la forma e la periodicità della valutazione.
 
-di formazione pratica, essa conta almeno per il 20 per cento.
-Art. 9
+###### Art. 10 Lavoro d’approfondimento
 
-Nota scolastica
+<sup>1</sup> Il lavoro d’approfondimento viene eseguito durante l’ultimo anno della formazione professionale di base.
 
-1 Con la nota scolastica viene valutata la competenza acquisita dalle persone in
+<sup>2</sup> Nell’ambito del lavoro d’approfondimento le persone in formazione applicano le competenze acquisite nel campo della cultura generale.
 
-formazione in tutte le aree d’apprendimento relative alla cultura generale durante
-l’intero periodo della formazione professionale di base.
-2 Il programma d’istituto regola la forma e la periodicità della valutazione.
+<sup>3</sup> Nell’assegnazione dei compiti e nella valutazione si tiene conto delle particolari esigenze della formazione professionale di base biennale.
 
-Art. 10
+<sup>4</sup> La valutazione verte sul processo di elaborazione, sul prodotto e sulla presentazione del lavoro d’approfondimento.
 
-Lavoro d’approfondimento
+<sup>5</sup> Il programma d’istituto regola la procedura e i criteri della valutazione.
 
-1 Il lavoro d’approfondimento viene eseguito durante l’ultimo anno della formazione
+<sup>6</sup> La persona in formazione che non consegna il lavoro d’approfondimento non è ammessa all’esame finale.
 
-professionale di base.
-2 Nell’ambito del lavoro d’approfondimento le persone in formazione applicano le
+###### Art. 11 Esame finale
 
-competenze acquisite nel campo della cultura generale.
-3 Nell’assegnazione dei compiti e nella valutazione si tiene conto delle particolari
+<sup>1</sup> L’esame finale si svolge durante l’ultimo semestre della formazione professionale di base.
 
-esigenze della formazione professionale di base biennale.
-4 La valutazione verte sul processo di elaborazione, sul prodotto e sulla presenta-
+<sup>2</sup> Accerta il raggiungimento degli obiettivi della formazione concretati nel programma d’istituto.
 
-zione del lavoro d’approfondimento.
-5 Il programma d’istituto regola la procedura e i criteri della valutazione.
-6 La persona in formazione che non consegna il lavoro d’approfondimento non è
+<sup>3</sup> Può svolgersi in forma orale oppure scritta.
 
-ammessa all’esame finale.
-Art. 11
+<sup>4</sup> Il programma d’istituto ne disciplina la procedura.
 
-Esame finale
+<sup>5</sup> In caso di assenza ingiustificata di una persona in formazione all’esame finale o in caso di non ammissione allo stesso, la qualificazione nella cultura generale richiesta per la conclusione della formazione professionale di base non è data e il relativo campo di qualificazione deve essere ripetuto.
 
-1 L’esame finale si svolge durante l’ultimo semestre della formazione professionale
+###### Art. 12 Passaggio dai corsi per la maturità professionale
 
-di base.
-3
+<sup>1</sup> Chi passa dai corsi per la maturità professionale a quelli di cultura generale prima dell’ultimo anno di formazione professionale di base, deve assolvere l’intera procedura di qualificazione. La nota scolastica concerne il periodo durante il quale sono stati seguiti i corsi di cultura generale presso la scuola professionale.
 
-412.101.241
+<sup>2</sup> Qualora il passaggio avvenga durante l’ultimo anno di formazione, la nota del lavoro interdisciplinare conta come nota del lavoro di approfondimento. Se manca tale valutazione, la nota finale di cultura generale corrisponde a quella ottenuta nell’esame finale. Non viene attribuita alcuna nota scolastica.
 
-Istruzione professionale
+<sup>3</sup> Chi ha frequentato il corso di maturità professionale e sostenuto l’esame finale è dispensato dalla materia cultura generale e ottiene una menzione in tal senso nella pagella scolastica.
 
-2 Accerta il raggiungimento degli obiettivi della formazione concretati nel program-
+###### Art. 13 Ripetizioni
 
-ma d’istituto.
-3 Può svolgersi in forma orale oppure scritta.
-4 Il programma d’istituto ne disciplina la procedura.
-5 In caso di assenza ingiustificata di una persona in formazione all’esame finale o in
+<sup>1</sup> La procedura di qualificazione può essere ripetuta due volte.
 
-caso di non ammissione allo stesso, la qualificazione nella cultura generale richiesta
-per la conclusione della formazione professionale di base non è data e il relativo
-campo di qualificazione deve essere ripetuto.
-Art. 12
+<sup>2</sup> Se, in caso di ripetizione, l’interessato non frequenta più la scuola professionale o la frequenta di nuovo per meno di un anno, la nota scolastica e la nota del lavoro di approfondimento mantengono la loro validità.
 
-Passaggio dai corsi per la maturità professionale
+<sup>3</sup> Se la persona in formazione ripete per almeno un altro anno il corso di cultura generale, per la nota scolastica valgono solo le nuove note ottenute.
 
-1 Chi passa dai corsi per la maturità professionale a quelli di cultura generale prima
+###### Art. 14 Dispense
 
-dell’ultimo anno di formazione professionale di base, deve assolvere l’intera procedura di qualificazione. La nota scolastica concerne il periodo durante il quale sono
-stati seguiti i corsi di cultura generale presso la scuola professionale.
-2 Qualora il passaggio avvenga durante l’ultimo anno di formazione, la nota del
+<sup>1</sup> È dispensato dal seguire i corsi di cultura generale chi assolve una seconda formazione professionale di base oppure chi dispone di una qualifica equivalente per la cultura generale con relativo certificato rilasciato da una scuola di cultura generale. La dispensa è iscritta nella pagella scolastica.
 
-lavoro interdisciplinare conta come nota del lavoro di approfondimento. Se manca
-tale valutazione, la nota finale di cultura generale corrisponde a quella ottenuta
-nell’esame finale. Non viene attribuita alcuna nota scolastica.
-3 Chi ha frequentato il corso di maturità professionale e sostenuto l’esame finale è
+<sup>2</sup> Le persone ammesse alla procedura di qualificazione senza avere assolto una formazione professionale di base regolare e che non possono provare di avere raggiunto gli obiettivi della formazione in materia di cultura generale, eseguono la procedura di qualificazione per le voci lavoro d’approfondimento ed esame finale.
 
-dispensato dalla materia cultura generale e ottiene una menzione in tal senso nella
-pagella scolastica.
-Art. 13
+<sup>3</sup> Le persone che hanno assolto una formazione professionale di base biennale con certificato federale di formazione pratica hanno diritto alla convalida di almeno 120 lezioni di cultura generale in caso di passaggio a una formazione professionale di base triennale o quadriennale.
 
-Ripetizioni
+# Sezione 4: Commissione svizzera per lo sviluppo e la qualità dell’insegnamento della cultura generale nella formazione professionale di base
 
-1 La procedura di qualificazione può essere ripetuta due volte.
-2 Se, in caso di ripetizione, l’interessato non frequenta più la scuola professionale o
+###### Art. 15 Nomina e organizzazione
 
-la frequenta di nuovo per meno di un anno, la nota scolastica e la nota del lavoro di
-approfondimento mantengono la loro validità.
-3 Se la persona in formazione ripete per almeno un altro anno il corso di cultura
+<sup>1</sup> La SEFRI nomina una Commissione svizzera per lo sviluppo e la qualità dell’insegnamento della cultura generale nella formazione professionale di base.
 
-generale, per la nota scolastica valgono solo le nuove note ottenute.
-Art. 14
+<sup>2</sup>
 
-Dispense
+La Commissione è composta di:
 
-1 È dispensato dal seguire i corsi di cultura generale chi assolve una seconda forma-
+- a. un rappresentante della Confederazione;
+- b. due rappresentanti dei Cantoni;
+- c.[^3] tre rappresentanti delle organizzazioni del mondo del lavoro;
+- d. due rappresentanti degli insegnanti di cultura generale;
+- e. due rappresentanti della Conferenza svizzera dei direttori delle scuole professionali di base;
+- f.[^4] tre rappresentanti di istituti di formazione per insegnanti di cultura generale.
 
-zione professionale di base oppure chi dispone di una qualifica equivalente per la
-cultura generale con relativo certificato rilasciato da una scuola di cultura generale.
-La dispensa è iscritta nella pagella scolastica.
-2 Le
+<sup>3</sup> Per la composizione della Commissione sono adeguatamente presi in considerazione le regioni linguistiche e i sessi.
 
-persone ammesse alla procedura di qualificazione senza avere assolto una
-formazione professionale di base regolare e che non possono provare di avere raggiunto gli obiettivi della formazione in materia di cultura generale, eseguono la
-procedura di qualificazione per le voci lavoro d’approfondimento ed esame finale.
+<sup>4</sup> La Commissione si autocostituisce e regola la propria organizzazione.
 
-4
+<sup>5</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996[^5] sulle commissioni.
 
-Prescrizioni minime in materia di cultura generale
-nella formazione professionale di base. O della SEFRI
+###### Art. 16 Compiti
 
-412.101.241
+<sup>1</sup> La Commissione verifica periodicamente l’importanza e l’attualità del programma quadro d’insegnamento di cultura generale.
 
-3 Le persone che hanno assolto una formazione professionale di base biennale con
+<sup>2</sup> Sottopone alla SEFRI proposte di aggiornamento.
 
-certificato federale di formazione pratica hanno diritto alla convalida di almeno
-120 lezioni di cultura generale in caso di passaggio a una formazione professionale
-di base triennale o quadriennale.
+# Sezione 5: Disposizioni finali
 
-Sezione 4:
-Commissione svizzera per lo sviluppo e la qualità dell’insegnamento
-della cultura generale nella formazione professionale di base
-Art. 15
+###### Art. 17 Diritto previgente: abrogazione
 
-Nomina e organizzazione
+Il regolamento del 1° gennaio 1997 concernente la cultura generale agli esami finali di tirocinio nelle professioni dell’industria e delle arti e mestieri è abrogato.
 
-1 La SEFRI nomina una Commissione svizzera per lo sviluppo e la qualità dell’inse-
+###### Art. 18 Adeguamento dei programmi d’istituto esistenti
 
-gnamento della cultura generale nella formazione professionale di base.
-2 La Commissione è composta di:
+I programmi d’istituto esistenti sono adeguati alla presente ordinanza e al programma quadro d’insegnamento entro il 31 dicembre 2008.
 
-a.
+###### Art. 19 Disposizione transitoria
 
-un rappresentante della Confederazione;
+Le disposizioni relative alla procedura di qualificazione sono applicabili soltanto con l’entrata in vigore dei programmi d’istituto.
 
-b.
+###### Art. 20 Entrata in vigore
 
-due rappresentanti dei Cantoni;
+La presente ordinanza entra in vigore il 1° maggio 2006.
 
-c.
-
-tre rappresentanti delle organizzazioni del mondo del lavoro;
-
-d.
-
-due rappresentanti degli insegnanti di cultura generale;
-
-e.
-
-due rappresentanti della Conferenza svizzera dei direttori delle scuole professionali di base;
-
-f.
-
-tre rappresentanti di istituti di formazione per insegnanti di cultura generale.
-
-3 Per la composizione della Commissione sono adeguatamente presi in considera-
-
-zione le regioni linguistiche e i sessi.
-4 La Commissione si autocostituisce e regola la propria organizzazione.
-5 La Commissione non rientra nel campo d’applicazione degli articoli 8a-8i dell’O
-del 25 novembre 19982 sull’organizzazione del Governo e dell’Amministrazione.
-
-Art. 16
-
-Compiti
-
-1 La Commissione verifica periodicamente l’importanza e l’attualità del programma
-
-quadro d’insegnamento di cultura generale.
-2 Sottopone alla SEFRI proposte di aggiornamento.
-
-2
-
-RS 172.010.1
-
-5
-
-412.101.241
-
-Istruzione professionale
-
-Sezione 5: Disposizioni finali
-Art. 17
-
-Diritto previgente: abrogazione
-
-L’ordinanza della SEFRI del 27 aprile 20063 sulle prescrizioni minime in materia di
-cultura generale nella formazione professionale di base, è abrogata.
-Art. 18
-
-Disposizione transitoria
-
-Le disposizioni relative alla procedura di qualificazione sono applicabili soltanto con
-l’entrata in vigore dei programmi d’istituto.
-Art. 19
-
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° febbraio 2014.
-
-3
-
-6
-
-[RU 2006 3301
+[^1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+[^2]: RS 412.101
+[^3]: Nuovo testo giusta il n. I dell’O della SEFRI del 13 dic. 2013, in vigore dal 1° feb. 2014 (RU 2014 557).
+[^4]: Nuovo testo giusta il n. I dell’O della SEFRI del 13 dic. 2013, in vigore dal 1° feb. 2014 (RU 2014 557).
+[^5]: [RU 1996 1651, 2000 1157, 2008 5949. RU 2009 6137 n. II 1]. Vedi ora gli art. 8a e segg. dell’O del 25 nov. 1998 sull’organizzazione del Governo e dell’Amministrazione (RS 172.010.1).

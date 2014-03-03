@@ -4,360 +4,211 @@ sr: "412.101.241"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/510"
 title: "Verordnung des SBFI vom 27. April 2006 über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung"
 lang: "de"
-version: "2014-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/510/20140201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-510-20140201-de-pdf-a.pdf"
-format: "pdf"
+version: "2014-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/510/20140304/de/xml/fedlex-data-admin-ch-eli-cc-2006-510-20140304-de-xml-6.xml"
+format: "akn"
 ---
 
 412.101.241
-Verordnung des SBFI
-über Mindestvorschriften für die Allgemeinbildung
-in der beruflichen Grundbildung
-vom 13. Dezember 2013 (Stand am 1. Februar 2014)
 
-Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
-gestützt auf Artikel 19 der Berufsbildungsverordnung vom 19. November 20031
-(BBV),
+Verordnung des SBFI <br>über Mindestvorschriften für die Allgemeinbildung <br>in der beruflichen Grundbildung
+
+vom 27. April 2006 (Stand am 4. März 2014)
+
+Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI)<sup>[^1]</sup>,
+
+gestützt auf Artikel 19 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV),
+
 verordnet:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Geltungsbereich
+###### Art. 1 Geltungsbereich
 
-1 Diese Verordnung regelt die Allgemeinbildung für sämtliche beruflichen Grund-
+<sup>1</sup> Diese Verordnung regelt die Allgemeinbildung für sämtliche beruflichen Grundbildungen.
 
-bildungen.
-2 Bei besonderen Bedürfnissen gemäss Artikel 19 Absatz 2 BBV kann in begründe-
+<sup>2</sup> Bei besonderen Bedürfnissen gemäss Artikel 19 Absatz 2 BBV kann in begründeten Fällen von dieser Verordnung abgewichen werden.
 
-ten Fällen von dieser Verordnung abgewichen werden.
-Art. 2
+###### Art. 2 Ziele
 
-Ziele
+<sup>1</sup> Der allgemein bildende Unterricht vermittelt grundlegende Kompetenzen zur Orientierung im persönlichen Lebenskontext und in der Gesellschaft sowie zur Bewältigung von privaten und beruflichen Herausforderungen.
 
-1 Der
+<sup>2</sup>
 
-allgemein bildende Unterricht vermittelt grundlegende Kompetenzen zur
-Orientierung im persönlichen Lebenskontext und in der Gesellschaft sowie zur
-Bewältigung von privaten und beruflichen Herausforderungen.
+Er bezweckt insbesondere:
 
-2 Er bezweckt insbesondere:
+- a. die Entwicklung der Persönlichkeit;
+- b. die Integration des Individuums in die Gesellschaft;
+- c. die Förderung von Fähigkeiten zum Erlernen und Ausüben eines Berufs;
+- d. die Förderung von wirtschaftlichen, ökologischen, sozialen und kulturellen Kenntnissen und Fähigkeiten, welche die Lernenden dazu befähigen, zu einer nachhaltigen Entwicklung beizutragen;
+- e. die Verwirklichung der Chancengleichheit für Lernende beider Geschlechter, für Lernende mit unterschiedlichen Bildungsbiografien oder unterschiedlichen kulturellen Erfahrungen.
 
-a.
+<sup>3</sup> Die Vertiefung und Anwendung der grundlegenden Kompetenzen ist Aufgabe aller Lernorte.
 
-die Entwicklung der Persönlichkeit;
+###### Art. 3 Dauer und Stundendotation
 
-b.
+<sup>1</sup> Der allgemein bildende Unterricht erstreckt sich über die gesamte Dauer der beruflichen Grundbildung.
 
-die Integration des Individuums in die Gesellschaft;
+<sup>2</sup>
 
-c.
+Die Stundendotation beträgt:
 
-die Förderung von Fähigkeiten zum Erlernen und Ausüben eines Berufs;
+- a. mindestens 240 Lektionen in der zweijährigen beruflichen Grundbildung;
+- b. mindestens 360 Lektionen in der dreijährigen beruflichen Grundbildung;
+- c. mindestens 480 Lektionen in der vierjährigen beruflichen Grundbildung.
 
-d.
+# 2. Abschnitt: Rahmenlehrplan und Schullehrplan
 
-die Förderung von wirtschaftlichen, ökologischen, sozialen und kulturellen
-Kenntnissen und Fähigkeiten, welche die Lernenden dazu befähigen, zu
-einer nachhaltigen Entwicklung beizutragen;
+###### Art. 4 Rahmenlehrplan
 
-e.
+Der Rahmenlehrplan legt die Bildungsziele und Lernbereiche der Allgemeinbildung fest und formuliert die Rahmenbedingungen für:
 
-die Verwirklichung der Chancengleichheit für Lernende beider Geschlechter, für Lernende mit unterschiedlichen Bildungsbiografien oder unterschiedlichen kulturellen Erfahrungen.
+- a. die Organisation des allgemein bildenden Unterrichts an den Berufsfachschulen;
+- b. die Festlegung der Themen im Schullehrplan.
 
-3 Die Vertiefung und Anwendung der grundlegenden Kompetenzen ist Aufgabe aller
+###### Art. 5 Schullehrplan
 
-Lernorte.
+<sup>1</sup> Der Schullehrplan konkretisiert den Rahmenlehrplan. Er berücksichtigt die Bedürfnisse der verschiedenen Berufsfelder und der Region.
 
-AS 2014 255
-1
-SR 412.101
+<sup>2</sup> Er regelt die Themen und ihre zeitlichen Anteile für die zwei-, die drei- und die vierjährige berufliche Grundbildung.
 
-1
+<sup>3</sup> Er enthält die Ausführungsbestimmungen der Berufsfachschule zur Planung, Durchführung, Bewertung und Qualitätssicherung des Qualifikationsverfahrens.
 
-412.101.241
-Art. 3
+<sup>4</sup> Er koordiniert die fächer- und lernortübergreifende Zusammenarbeit im Bereich der Allgemeinbildung.
 
-Berufsbildung
+<sup>5</sup> Der Kanton regelt den Erlass der Schullehrpläne und stellt deren Qualität sicher.
 
-Dauer und Stundendotation
+# 3. Abschnitt: Qualifikationsverfahren
 
-1 Der allgemein bildende Unterricht erstreckt sich über die gesamte Dauer der beruf-
-
-lichen Grundbildung.
-2 Die Stundendotation beträgt:
-
-a.
-
-mindestens 240 Lektionen in der zweijährigen beruflichen Grundbildung;
-
-b.
-
-mindestens 360 Lektionen in der dreijährigen beruflichen Grundbildung;
-
-c.
-
-mindestens 480 Lektionen in der vierjährigen beruflichen Grundbildung.
-
-2. Abschnitt: Rahmenlehrplan und Schullehrplan
-Art. 4
-
-Rahmenlehrplan
-
-Der Rahmenlehrplan legt die Bildungsziele und Lernbereiche der Allgemeinbildung
-fest und formuliert die Rahmenbedingungen für:
-a.
-
-die Organisation des allgemein bildenden Unterrichts an den Berufsfachschulen;
-
-b.
-
-die Festlegung der Themen im Schullehrplan.
-
-Art. 5
-
-Schullehrplan
-
-1 Der Schullehrplan konkretisiert den Rahmenlehrplan. Er berücksichtigt die Be-
-
-dürfnisse der verschiedenen Berufsfelder und der Region.
-2 Er regelt die Themen und ihre zeitlichen Anteile für die zwei-, die drei- und die
-
-vierjährige berufliche Grundbildung.
-3 Er
-
-enthält die Ausführungsbestimmungen der Berufsfachschule zur Planung,
-Durchführung, Bewertung und Qualitätssicherung des Qualifikationsverfahrens.
-
-4 Er koordiniert die fächer- und lernortübergreifende Zusammenarbeit im Bereich
-
-der Allgemeinbildung.
-5 Der Kanton regelt den Erlass der Schullehrpläne und stellt deren Qualität sicher.
-
-3. Abschnitt: Qualifikationsverfahren
-Art. 6
-
-Gegenstand
+###### Art. 6 Gegenstand
 
 Im Qualifikationsverfahren weisen die Lernenden nach, dass sie die im Schullehrplan konkretisierten Bildungsziele erreicht haben.
-Art. 7
 
-Teilbereiche
+###### Art. 7 Teilbereiche
 
 Der Qualifikationsbereich der Allgemeinbildung setzt sich aus folgenden Teilbereichen zusammen:
-2
 
-Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung. 412.101.241
-V des SBFI
+- a.
+  bei der drei- und der vierjährigen beruflichen Grundbildung aus:
+  - 1. der Erfahrungsnote,
+  - 2. der Vertiefungsarbeit,
+  - 3. der Schlussprüfung;
+- b.
+  bei der zweijährigen beruflichen Grundbildung aus:
+  - 1. der Erfahrungsnote,
+  - 2. der Vertiefungsarbeit.
 
-a.
+###### Art. 8 Abschlussnote
 
-bei der drei- und der vierjährigen beruflichen Grundbildung aus:
-1. der Erfahrungsnote,
-2. der Vertiefungsarbeit,
-3. der Schlussprüfung;
+<sup>1</sup> Die Abschlussnote für den Qualifikationsbereich Allgemeinbildung ist das auf eine Dezimale gerundete arithmetische Mittel aus den Noten für die Teilbereiche nach Artikel 7.
 
-b.
+<sup>2</sup> Ihr Anteil an der Gesamtnote des eidgenössischen Fähigkeitszeugnisses oder des Berufsattests beträgt mindestens 20 Prozent.
 
-bei der zweijährigen beruflichen Grundbildung aus:
-1. der Erfahrungsnote,
-2. der Vertiefungsarbeit.
+###### Art. 9 Erfahrungsnote
 
-Art. 8
+<sup>1</sup> Die Erfahrungsnote bewertet die Kompetenzen der Lernenden in allen Lernbereichen der Allgemeinbildung während der gesamten beruflichen Grundbildung.
 
-Abschlussnote
+<sup>2</sup> Der Schullehrplan regelt Form und Periodizität der Bewertung.
 
-1 Die Abschlussnote für den Qualifikationsbereich Allgemeinbildung ist das auf eine
+###### Art. 10 Vertiefungsarbeit
 
-Dezimale gerundete arithmetische Mittel aus den Noten für die Teilbereiche nach
-Artikel 7.
-2 Ihr Anteil an der Gesamtnote des eidgenössischen Fähigkeitszeugnisses oder des
+<sup>1</sup> Die Vertiefungsarbeit wird im letzten Jahr der beruflichen Grundbildung erbracht.
 
-Berufsattests beträgt mindestens 20 Prozent.
-Art. 9
+<sup>2</sup> In der Vertiefungsarbeit wenden die Lernenden die in der Allgemeinbildung erworbenen Kompetenzen an.
 
-Erfahrungsnote
+<sup>3</sup> Den besonderen Bedürfnissen der zweijährigen Grundbildung wird bei der Aufgabenstellung und bei der Bewertung Rechnung getragen.
 
-1 Die Erfahrungsnote bewertet die Kompetenzen der Lernenden in allen Lernberei-
+<sup>4</sup> Bewertet werden der Prozess der Erarbeitung, das Produkt und die Präsentation der Vertiefungsarbeit.
 
-chen der Allgemeinbildung während der gesamten beruflichen Grundbildung.
-2 Der Schullehrplan regelt Form und Periodizität der Bewertung.
+<sup>5</sup> Der Schullehrplan regelt das Verfahren und die Kriterien der Bewertung.
 
-Art. 10
+<sup>6</sup> Reicht eine lernende Person keine Vertiefungsarbeit ein, so wird sie nicht zur Schlussprüfung zugelassen.
 
-Vertiefungsarbeit
+###### Art. 11 Schlussprüfung
 
-1 Die Vertiefungsarbeit wird im letzten Jahr der beruflichen Grundbildung erbracht.
-2 In
+<sup>1</sup> Die Schlussprüfung findet im letzten Semester der beruflichen Grundbildung statt.
 
-der Vertiefungsarbeit wenden die Lernenden die in der Allgemeinbildung
-erworbenen Kompetenzen an.
+<sup>2</sup> Sie stellt fest, ob die konkretisierten Bildungsziele des Schullehrplans erreicht wurden.
 
-3 Den besonderen Bedürfnissen der zweijährigen Grundbildung wird bei der Auf-
+<sup>3</sup> Sie kann in mündlicher oder schriftlicher Form erfolgen.
 
-gabenstellung und bei der Bewertung Rechnung getragen.
-4 Bewertet werden der Prozess der Erarbeitung, das Produkt und die Präsentation der
+<sup>4</sup> Der Schullehrplan regelt das Verfahren.
 
-Vertiefungsarbeit.
-5 Der Schullehrplan regelt das Verfahren und die Kriterien der Bewertung.
-6 Reicht eine lernende Person keine Vertiefungsarbeit ein, so wird sie nicht zur
+<sup>5</sup> Bleibt eine lernende Person der Schlussprüfung ohne begründete Entschuldigung fern oder ist sie nicht zur Prüfung zugelassen, so erfüllt sie die für den Abschluss der beruflichen Grundbildung vorausgesetzte Qualifikation in der Allgemeinbildung nicht und muss diesen Qualifikationsbereich wiederholen.
 
-Schlussprüfung zugelassen.
-Art. 11
+###### Art. 12 Übertritt aus dem Berufsmaturitätsunterricht
 
-Schlussprüfung
+<sup>1</sup> Wer vor dem letzten Ausbildungsjahr der beruflichen Grundbildung aus dem Berufsmaturitätsunterricht in den Unterricht der Allgemeinbildung übertritt, absolviert das gesamte Qualifikationsverfahren. Die Erfahrungsnote bezieht sich auf die Dauer, während der die Allgemeinbildung an der Berufsfachschule besucht wurde.
 
-1 Die Schlussprüfung findet im letzten Semester der beruflichen Grundbildung statt.
-2 Sie stellt fest, ob die konkretisierten Bildungsziele des Schullehrplans erreicht
+<sup>2</sup> Bei einem späteren Übertritt zählt die Note für die interdisziplinäre Projektarbeit als Note für die Vertiefungsarbeit. Fehlt sie, so entspricht die Note für die Schlussprüfung der Abschlussnote Allgemeinbildung. Eine Erfahrungsnote wird nicht erteilt.
 
-wurden.
-3 Sie kann in mündlicher oder schriftlicher Form erfolgen.
-4 Der Schullehrplan regelt das Verfahren.
+<sup>3</sup> Wer den Berufsmaturitätsunterricht bis und mit Abschlussprüfungen besucht, gilt im Fach Allgemeinbildung als dispensiert und erhält einen entsprechenden Eintrag im Notenausweis.
 
-3
+###### Art. 13 Wiederholungen
 
-412.101.241
+<sup>1</sup> Das Qualifikationsverfahren kann zweimal wiederholt werden.
 
-Berufsbildung
+<sup>2</sup> Wird für eine Wiederholung die Berufsfachschule nicht mehr besucht oder weniger als ein Jahr erneut besucht, so bleiben die Erfahrungsnote und die Note für die Vertiefungsarbeit bestehen.
 
-5 Bleibt eine lernende Person der Schlussprüfung ohne begründete Entschuldigung
+<sup>3</sup> Wiederholt eine lernende Person während mindestens eines weiteren Jahres den Unterricht in der Allgemeinbildung, so zählen für die Erfahrungsnote nur die neu erzielten Noten.
 
-fern oder ist sie nicht zur Prüfung zugelassen, so erfüllt sie die für den Abschluss der
-beruflichen Grundbildung vorausgesetzte Qualifikation in der Allgemeinbildung
-nicht und muss diesen Qualifikationsbereich wiederholen.
-Art. 12
+###### Art. 14 Dispensationen
 
-Übertritt aus dem Berufsmaturitätsunterricht
+<sup>1</sup> Wer eine zweite berufliche Grundbildung absolviert oder über eine gleichwertige Qualifikation in Allgemeinbildung mit Qualifikationsausweis einer allgemein bildenden Schule verfügt, wird von der Allgemeinbildung dispensiert. Die Dispensation wird im Notenausweis vermerkt.
 
-1 Wer
+<sup>2</sup> Personen, die zu einem Qualifikationsverfahren zugelassen werden, ohne eine geregelte berufliche Grundbildung absolviert zu haben, und die das Erreichen der Bildungsziele der Allgemeinbildung nicht nachweisen können, absolvieren die Teilbereiche Vertiefungsarbeit und Schlussprüfung.
 
-vor dem letzten Ausbildungsjahr der beruflichen Grundbildung aus dem
-Berufsmaturitätsunterricht in den Unterricht der Allgemeinbildung übertritt, absolviert das gesamte Qualifikationsverfahren. Die Erfahrungsnote bezieht sich auf die
-Dauer, während der die Allgemeinbildung an der Berufsfachschule besucht wurde.
+<sup>3</sup> Personen, die eine zweijährige berufliche Grundbildung mit dem eidgenössischen Berufsattest abgeschlossen haben, werden beim Übertritt in eine drei- oder vierjährige Grundbildung 120 Lektionen Allgemeinbildung angerechnet.
 
-2 Bei einem späteren Übertritt zählt die Note für die interdisziplinäre Projektarbeit
+# 4. Abschnitt: Schweizerische Kommission für Entwicklung und Qualität der Allgemeinbildung in der beruflichen Grundbildung
 
-als Note für die Vertiefungsarbeit. Fehlt sie, so entspricht die Note für die Schlussprüfung der Abschlussnote Allgemeinbildung. Eine Erfahrungsnote wird nicht
-erteilt.
-3 Wer den Berufsmaturitätsunterricht bis und mit Abschlussprüfungen besucht, gilt
+###### Art. 15 Einsetzung und Organisation
 
-im Fach Allgemeinbildung als dispensiert und erhält einen entsprechenden Eintrag
-im Notenausweis.
-Art. 13
+<sup>1</sup> Das SBFI setzt eine Schweizerische Kommission für Entwicklung und Qualität der Allgemeinbildung in der beruflichen Grundbildung ein.
 
-Wiederholungen
+<sup>2</sup>
 
-1 Das Qualifikationsverfahren kann zweimal wiederholt werden.
-2 Wird für eine Wiederholung die Berufsfachschule nicht mehr besucht oder weniger
+Die Kommission setzt sich zusammen aus:
 
-als ein Jahr erneut besucht, so bleiben die Erfahrungsnote und die Note für die
-Vertiefungsarbeit bestehen.
-3 Wiederholt eine lernende Person während mindestens eines weiteren Jahres den
+- a. 1 Vertreterin oder 1 Vertreter des Bundes;
+- b. 2 Vertreterinnen oder Vertretern der Kantone;
+- c.[^3] 3 Vertreterinnen oder Vertretern der Organisationen der Arbeitswelt;
+- d. 2 Vertreterinnen oder Vertretern der Lehrpersonen für den allgemein bildenden Unterricht;
+- e. 2 Vertreterinnen oder Vertretern der Berufsfachschuldirektorenkonferenzen;
+- f.[^4] 3 Vertreterinnen oder Vertretern von Ausbildungsinstitutionen für Lehrpersonen für den allgemein bildenden Unterricht.
 
-Unterricht in der Allgemeinbildung, so zählen für die Erfahrungsnote nur die neu
-erzielten Noten.
-Art. 14
+<sup>3</sup> Die Sprachregionen und die Geschlechter werden bei der Zusammensetzung dieser Kommission angemessen berücksichtigt.
 
-Dispensationen
+<sup>4</sup> Die Kommission konstituiert sich selbst und regelt ihre Organisation.
 
-1 Wer eine zweite berufliche Grundbildung absolviert oder über eine gleichwertige
+<sup>5</sup> Sie fällt nicht in den Geltungsbereich der Kommissionenverordnung vom 3. Juni 1996[^5].
 
-Qualifikation in Allgemeinbildung mit Qualifikationsausweis einer allgemein bildenden Schule verfügt, wird von der Allgemeinbildung dispensiert. Die Dispensation wird im Notenausweis vermerkt.
-2 Personen,
+###### Art. 16 Aufgaben
 
-die zu einem Qualifikationsverfahren zugelassen werden, ohne eine
-geregelte berufliche Grundbildung absolviert zu haben, und die das Erreichen der
-Bildungsziele der Allgemeinbildung nicht nachweisen können, absolvieren die
-Teilbereiche Vertiefungsarbeit und Schlussprüfung.
+<sup>1</sup> Die Kommission prüft periodisch die Relevanz und Aktualität des Rahmenlehrplans Allgemeinbildung.
 
-3 Personen, die eine zweijährige berufliche Grundbildung mit dem eidgenössischen
-Berufsattest abgeschlossen haben, werden beim Übertritt in eine drei- oder vierjährige Grundbildung 120 Lektionen Allgemeinbildung angerechnet.
+<sup>2</sup> Sie stellt dem SBFI Anträge zur Aktualisierung.
 
-4
+# 4. Abschnitt: Schlussbestimmungen
 
-Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung. 412.101.241
-V des SBFI
+###### Art. 17 Aufhebung bisherigen Rechts
 
-4. Abschnitt:
-Schweizerische Kommission für Entwicklung und Qualität
-der Allgemeinbildung in der beruflichen Grundbildung
-Art. 15
+Das Reglement vom 1. Januar 1997 über das Fach Allgemeinbildung an der Lehrabschlussprüfung in den gewerblich-industriellen Berufen wird aufgehoben.
 
-Einsetzung und Organisation
+###### Art. 18 Anpassung bestehender Schullehrpläne
 
-1 Das SBFI setzt eine Schweizerische Kommission für Entwicklung und Qualität der
+Die Schullehrpläne werden dieser Verordnung und dem Rahmenlehrplan bis zum 31. Dezember 2008 angepasst.
 
-Allgemeinbildung in der beruflichen Grundbildung ein.
-2 Die Kommission setzt sich zusammen aus:
+###### Art. 19 Übergangsbestimmung
 
-a.
+Die Bestimmungen zu den Qualifikationsverfahren sind erst mit Inkrafttreten der Schullehrpläne anwendbar.
 
-1 Vertreterin oder 1 Vertreter des Bundes;
+###### Art. 20 Inkrafttreten
 
-b.
+Diese Verordnung tritt am 1. Mai 2006 in Kraft.
 
-2 Vertreterinnen oder Vertretern der Kantone;
-
-c.
-
-3 Vertreterinnen oder Vertretern der Organisationen der Arbeitswelt;
-
-d.
-
-2 Vertreterinnen oder Vertretern der Lehrpersonen für den allgemein bildenden Unterricht;
-
-e.
-
-2 Vertreterinnen oder Vertretern der Berufsfachschuldirektorenkonferenzen;
-
-f.
-
-3 Vertreterinnen oder Vertretern von Ausbildungsinstitutionen für Lehrpersonen für den allgemein bildenden Unterricht.
-
-3 Die Sprachregionen und die Geschlechter werden bei der Zusammensetzung dieser
-
-Kommission angemessen berücksichtigt.
-4 Die Kommission konstituiert sich selbst und regelt ihre Organisation.
-5 Sie fällt nicht in den Geltungsbereich der Artikel 8a−8i der Regierungs- und Ver-
-
-waltungsorganisationsverordnung vom 25. November 19982.
-Art. 16
-
-Aufgaben
-
-1 Die Kommission prüft periodisch die Relevanz und Aktualität des Rahmenlehr-
-
-plans Allgemeinbildung.
-2 Sie stellt dem SBFI Anträge zur Aktualisierung.
-
-5. Abschnitt: Schlussbestimmungen
-Art. 17
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung des SBFI vom 27. April 20063 über Mindestvorschriften für die
-Allgemeinbildung in der beruflichen Grundbildung wird aufgehoben.
-
-2
-3
-
-SR 172.010.1
-[AS 2006 3301]
-
-5
-
-412.101.241
-
-Berufsbildung
-
-Art. 18
-Übergangsbestimmung
-Die Bestimmungen zu den Qualifikationsverfahren sind erst mit Inkrafttreten der
-Schullehrpläne anwendbar.
-Art. 19
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Februar 2014 in Kraft.
-
-6
+[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^2]: SR 412.101
+[^3]: Fassung gemäss Ziff. I der V des SBFI vom 13. Dez. 2013, in Kraft seit 1. Febr. 2014 (AS 2014 557).
+[^4]: Fassung gemäss Ziff. I der V des SBFI vom 13. Dez. 2013, in Kraft seit 1. Febr. 2014 (AS 2014 557).
+[^5]: [AS 1996 1651, 2000 1157, 2008 5949 Ziff. II. AS 2009 6137 Ziff. II 1]. Siehe heute: die Art. 8a ff. RVOV (SR 172.010.1).
