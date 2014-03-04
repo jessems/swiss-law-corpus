@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2014-01-22"
-source: "https://www.lexfind.ch/tolv/179761/fr"
+version: "2014-03-05"
+source: "https://www.lexfind.ch/tolv/179762/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -23,179 +23,157 @@ vu la loi sur les commissions officielles, du 18 septembre 2009 (ci-après : la 
 arrête :
 
 Chapitre I Rattachement des commissions
-Art. 1 Chancellerie d’Etat
+Art. 1 (23) Présidence
+Dépendent du département présidentiel :
+a) le conseil de la statistique cantonale;
+b) les commissions de réclamation en matière de taxe professionnelle communale;
+c) le conseil du développement durable;
+d) la commission consultative de l'égalité entre homme et femme;
+e) la commission consultative sur les relations avec la Genève internationale;
+f) la commission consultative de la solidarité internationale;
+g) le conseil de la politique de cohésion sociale en milieu urbain;
+h) le comité de coordination de la politique de cohésion sociale en milieu urbain;
+i) la commission consultative en matière de protection des données, de transparence et d'archives publiques;
+j) l’organe cantonal de répartition des bénéfices de la Loterie de la Suisse romande.
+Art. 2 (23) Département des finances
+Dépendent du département des finances :
+a) la commission permanente chargée de proposer les coefficients applicables aux chiffres d'affaires des différents groupes professionnels;
+b) la commission d'experts pour la détermination des taux de capitalisation pour les immeubles locatifs;
+c) la commission consultative en matière d'impôt à la source;
+d) la commission d'agrément en matière de dation en paiement;
+e) la commission consultative instituée par le règlement sur la passation des marchés publics.
+Art. 3 (23) Département de l’instruction publique, de la culture et du sport
+Dépendent du département de l’instruction publique, de la culture et du sport :
+a) la conférence de l'instruction publique;
+b) la commission consultative de soutien scolaire aux élèves en difficultés;
+c) la commission cantonale pour l’éducation et l’enseignement artistiques;
+d) la commission consultative du Fonds cantonal d'art contemporain;
+e) la commission cantonale des sports;
+f) la commission cantonale d’aide au sport;
+g) la commission cantonale de la petite enfance, de l’enfance et de la jeunesse;
+h) la commission consultative d'éducation routière;
+i) la commission de l'éducation spécialisée;
+j) la commission consultative de l'intégration des enfants ou jeunes à besoins éducatifs particuliers ou handicapés;
+k) le conseil interprofessionnel pour la formation;
+l) le groupe pour le développement de la politique de formation continue à des fins professionnelles;
+m) le groupe pour l'encouragement à la qualification et à l'insertion professionnelle;
+n) la commission de formation professionnelle du pôle « Arts appliqués »;
+o) la commission de formation professionnelle du pôle « Commerce »;
+p) la commission de formation professionnelle du pôle « Construction »;
+q) la commission de formation professionnelle du pôle « Services et Hôtellerie/Restauration »;
+r) la commission de formation professionnelle du pôle « Nature et environnement »;
+s) la commission de formation professionnelle du pôle « Santé et social »;
+t) la commission de formation professionnelle du pôle « Technique »;
+u) la commission d'examen pour l'obtention du brevet professionnel de clerc;
+v) la commission consultative en matière de bourses et prêts d’études.
+Art. 4 (23) Département de la sécurité et de l’économie
+Dépendent du département de la sécurité et de l’économie :
+a) la commission consultative sur les violences domestiques;
+b) la commission de préavis en matière de médiation civile et pénale;
+c) la commission consultative de sécurité municipale;
+d) la commission d'évaluation de la dangerosité;
+e) la commission consultative de l'intégration;
+f) la commission de la protection de la population;
+g) la commission cantonale de tir;
+h) la commission consultative militaire;
+i) la commission paritaire de gestion des fonds communaux affectés à l'assainissement, la modernisation et l'entretien des lignes de tir du canton;
+j) la commission pour la protection des biens culturels en cas de conflit armé;
+k) la commission consultative sur le ramonage et les contrôles spécifiques des émanations de fumée;
+l) la commission consultative sur la prévention des sinistres, l'organisation et l'intervention des sapeurs-pompiers;
+m) la commission technique et financière concernant le service du feu;
+n) la commission de l'équipement et du matériel des sapeurs-pompiers;
+o) la commission tripartite pour l'économie;
+p) le conseil de surveillance du marché de l'emploi;
+q) la commission des mesures d'accompagnement;
+r) le conseil stratégique de la promotion économique;
+s) la commission d'examen pour le certificat de capacité de cafetier, restaurateur et hôtelier;
+t) la commission consultative instituée par la loi sur les taxis et limousines;
+u) la commission d’examen instituée par la loi sur les taxis et limousines pour l’obtention de la carte professionnelle;
+v) la commission de discipline instituée par la loi sur les taxis et limousines;
+w) la commission d'examens des avocats;
+x) la commission en matière d’honoraires d’avocat;
+y) la commission d'examens des notaires;
+z) la commission de surveillance des notaires;
+aa) la commission de surveillance des huissiers judiciaires;
+bb) la commission d'examens des agents d'affaires;
+cc) la commission de surveillance des agents d'affaires;
+dd) la commission de taxation des agents d'affaires;
+ee) la commission de taxation des agents intermédiaires;
+ff) la commission de surveillance des agents en fonds de commerce;
+gg) la commission consultative du tourisme.
+Art. 5 (23) Département de l’aménagement, du logement et de l’énergie
+Dépendent du département de l’aménagement, du logement et de l’énergie :
+a) la commission consultative cantonale pour l'aménagement du territoire;
+b) la commission d’attribution du fonds de compensation instituée par le règlement d’application de la loi d’application de la loi fédérale sur l’aménagement du territoire;
+c) la commission d'urbanisme;
+d) la commission d'architecture;
+e) la chambre des architectes et des ingénieurs;
+f) la commission d'attribution des subventions à la restauration des bâtiments à vocation d'habitation;
+
+g) la commission d'attribution instituée par l'article 19 de la loi sur les démolitions, transformations et rénovations de maisons d'habitation;
+h) la commission consultative sur les questions énergétiques;
+i) la commission du standard énergétique;
+j) la commission d’attribution des deux fonds pour le développement des énergies renouvelables et les économies d’énergie;
+k) la commission consultative du réseau de distribution de chaleur à partir de l'usine des Cheneviers;
+l) la commission des monuments, de la nature et des sites;
+m) le conseil consultatif du fonds cantonal des monuments, de la nature et des sites;
+n) la commission cantonale de nomenclature.
+Art. 6 (23) Département de l’environnement, des transports et de l’agriculture
+Dépendent du département de l’environnement, des transports et de l’agriculture :
+a) le conseil des déplacements;
+b) la commission des pistes cyclables;
+c) la commission de gestion globale des déchets;
+d) la commission consultative de l'usine d'incinération des ordures ménagères des Cheneviers;
+e) la commission cantonale de protection contre le bruit;
+f) la commission de suivi des projets d'assainissement du bruit des routes;
+g) la commission consultative pour la gestion du Rhône et de l’Arve;
+h) la commission des ports;
+i) la commission consultative de la diversité biologique;
+j) la commission consultative instituée par l’article 37 de la loi sur la faune;
+k) la commission de la pêche;
+l) la commission technique des arbres;
+m) la commission consultative en vertu de la loi visant à encourager l'implantation, la sauvegarde et l'entretien de surfaces de compensation écologique;
+n) la commission foncière agricole;
+o) la commission d'affermage agricole;
+p) la commission d'attribution du fonds de promotion agricole;
+q) la commission d'attribution du fonds de compensation agricole;
+r) la commission consultative d'experts du cadastre viticole;
+s) la commission interprofessionnelle des vins de Genève;
+t) la commission de dégustation des AOC;
+u) la commission de dégustation chargée de procéder à la contre-expertise.
+Art. 7 (23) Département de l’emploi, des affaires sociales et de la santé
+Dépendent du département de l’emploi, des affaires sociales et de la santé :
+a) la commission de réinsertion professionnelle;
+b) la commission cantonale de la famille;
+c) la commission cantonale d'indication;
+d) l’instance d'indemnisation prévue par la loi fédérale sur l'aide aux victimes d'infractions;
+e) la commission consultative de la politique d'asile;
+f) la commission consultative en matière de planification hospitalière;
+g) la commission consultative de l'aide sanitaire urgente;
+h) la commission de coordination du réseau de soins et du maintien à domicile;
+i) la commission consultative en matière d'addictions;
+j) la commission quadripartite consultative en matière de limitation de l'admission des fournisseurs de prestations à pratiquer à la charge de l'assurance-maladie obligatoire;
+k) la commission consultative chargée d’évaluer les titres étrangers en médecine;
+l) la commission consultative chargée d’évaluer les titres étrangers en médecine dentaire;
+m) la commission consultative chargée d’évaluer les titres étrangers pour pratiquer en qualité d’assistant-pharmacien;
+n) la commission consultative chargée d’évaluer les titres étrangers en médecine vétérinaire;
+o) la commission consultative chargée d’évaluer les formations de s psychologues;
+p) la commission de surveillance des professions de la santé et des droits des patients;
+q) la commission chargée de statuer sur les demandes de levée du secret professionnel;
+r) la commission cantonale d’éthique de la recherche;
+s) la commission de contrôle du fonds des épizooties;
+t) la commission consultative en matière de gestion des chiens;
+u) la commission cantonale pour la protection des animaux;
+v) la commission cantonale pour les expériences sur les animaux.
+Art. 8 (23) Chancellerie d’Etat
 Dépendent de la chancellerie d’Etat :
 a) la commission électorale centrale;
-b) la commission consultative en matière de protection des données, de transparence et d'archives publiques;
-c) la commission d’examen des traducteurs-jurés.
-Art. 2 Département des finances
-Dépendent du département des finances :
-a) le conseil de la statistique cantonale;
-b) la commission externe d'évaluation des politiques publiques;
-c) les commissions de réclamation en matière de taxe professionnelle communale;
-d) la commission permanente chargée de proposer les coefficients applicables aux chiffres d'affaires des différents groupes professionnels;
-e) la commission d'experts pour la détermination des taux de capitalisation pour les immeubles locatifs;
-f) la commission consultative en matière d'impôt à la source;
-g) la commission d'agrément en matière de dation en paiement.
-Art. 3 Département de l’instruction publique, de la culture et du sport
-Dépendent du département de l’instruction publique, de la culture et du sport :
-a) la commission cantonale des sports;
-b) la conférence de l'instruction publique;
-c) la commission cantonale pour l’éducation et l’enseignement artistiques; (2)
-d) la commission consultative d'éducation routière;
-e) la commission d'insertion scolaire et professionnelle;
-f) la commission de l'enseignement privé;
-g) la commission consultative de l'intégration des enfants ou jeunes à besoins éducatifs particuliers ou handicapés;
-h) (14)
-i) le conseil interprofessionnel pour la formation;
-j) la commission de formation professionnelle du pôle « Arts appliqués »;
-k) la commission de formation professionnelle du pôle « Commerce »;
-l) la commission de formation professionnelle du pôle « Construction »;
-m) la commission de formation professionnelle du pôle « Nature et environnement »;
-n) la commission de formation professionnelle du pôle « Santé et social »;
-o) la commission de formation professionnelle du pôle « Services et Hôtellerie/Restauration »;
-p) la commission de formation professionnelle du pôle « Technique »;
-q) la commission d'examen pour l'obtention du brevet professionnel de clerc;
-r) le conseil de l'instance de certification/qualité;
-s) le groupe pour le développement de la formation continue;
-t) la commission du cinéma;
-u) la commission cantonale d’aide au sport;
-v) la commission cantonale de la petite enfance;
-w) la commission de l'éducation spécialisée;
-x) la commission consultative du Fonds cantonal d'art contemporain;
-y) la commission consultative de soutien scolaire aux élèves en difficultés; (4)
-z) le groupe pour l'encouragement à la qualification et à l'insertion professionnelle (EQIP); (10)
-aa) le conseil de la politique de cohésion sociale en milieu urbain; (17)
-bb) le comité de coordination de la politique de cohésion sociale en milieu urbain; (17)
-cc) la commission consultative en matière de bourses et prêts d'études. (22)
-Art. 4 Département de la sécurité(11)
-Dépendent du département de la sécurité : (11)
-a) la commission consultative de l'intégration;
-b) la commission consultative sur les relations avec la Genève internationale;
-c) la commission consultative de l'égalité entre homme et femme;
-d) la commission consultative de la solidarité internationale;
-e) la commission de préavis en matière de médiation civile et pénale;
-f) la commission de surveillance des notaires;
-g) la commission d'examens des notaires;
-h) la commission d'examens des avocats;
-i) la commission de surveillance des huissiers judiciaires;
-j) (5)
-k) (5)
-l) la commission d'examens des agents d'affaires;
-m) la commission de taxation des agents d'affaires;
-n) la commission de surveillance des agents d'affaires;
-o) la commission consultative de sécurité municipale;
-p) la commission consultative sur les violences domestiques;
-q) la commission paritaire de gestion des fonds communaux affectés à l'assainissement, la modernisation et l'entretien des lignes de tir du canton;
-r) la commission cantonale de tir;
-s) la commission consultative militaire;
-t) la commission de surveillance des agents en fonds de commerce;
-u) la commission de taxation des agents intermédiaires;
-v) (7)
-w) (8)
-x) (11)
-y) (11)
-z) (11)
-aa) (11)
-bb) la commission du standard énergétique;
-cc) la commission consultative sur les questions énergétiques;
-dd) la commission consultative des fonds pour le développement des énergies renouvelables et les économies d’énergie;
-ee) la commission consultative du réseau de distribution de chaleur à partir de l'usine des Cheneviers;
-ff) la commission technique et financière concernant le service du feu; (12)
-gg) la commission consultative sur la prévention des sinistres, l'organisation et l'intervention des sapeurs-pompiers; (12)
-hh) la commission de l'équipement et du matériel des sapeurs-pompiers; (12)
-ii) la commission pour la protection des biens culturels en cas de conflit armé; (12)
-
-jj) la commission consultative sur le ramonage et les contrôles spécifiques; (12)
-kk) la commission de gouvernance des systèmes d’information et de communication. (18)
-Art. 5 Département de l’urbanisme (11)
-Dépendent du département de l’urbanisme : (11)
-a) la commission consultative cantonale pour l'aménagement du territoire;
-b) la commission d'urbanisme;
-c) la commission d'architecture;
-d) la commission des monuments, de la nature et des sites;
-e) le conseil consultatif du fonds cantonal des monuments, de la nature et des sites;
-f) la commission d'attribution des subventions à la restauration des bâtiments à vocation d'habitation;
-g) la commission d'attribution instituée par l'article 19 de la loi sur les démolitions, transformations et rénovations de maisons d'habitation;
-h) la chambre des architectes et des ingénieurs;
-i) la commission consultative pour la mise en soumission et l'adjudication des mandats liés à la construction;
-j) la commission consultative instituée par le règlement sur la passation des marchés publics;
-k) la commission d’attribution du fonds de compensation instituée par le règlement d’application de la loi d’application de la loi fédérale sur l’aménagement du territoire. (13)
-Art. 6 Département de l’intérieur, de la mobilité et de l’environnement (11)
-Dépendent du département de l’intérieur, de la mobilité et de l’environnement : (11)
-a) (12)
-b) (12)
-c) (12)
-d) (12)
-e) le conseil des déplacements;
-f) la commission des ports;
-g) la commission cantonale de nomenclature;
-h) la commission consultative pour la gestion du Rhône et de l’Arve;
-i) la commission technique des arbres;
-j) (12)
-k) la commission foncière agricole; (3)
-l) la commission d'affermage agricole; (3)
-m) la commission d'attribution du fonds de promotion agricole; (3)
-n) la commission d'attribution du fonds de compensation agricole; (3)
-o) la commission de dégustation chargée de procéder à la contre-expertise; (3)
-p) la commission interprofessionnelle des vins de Genève; (3)
-q) la commission consultative d'experts du cadastre viticole; (3)
-r) la commission de dégustation des AOC; (3)
-s) la commission constitutionnelle prévue par l'article 178A de la constitution de la République et canton de Genève; (3)
-t) la commission de la pêche; (3)
-u) la commission consultative en vertu de la loi visant à encourager l'implantation, la sauvegarde et l'entretien de surfaces de compensation écologique; (3)
-v) la commission consultative de la diversité biologique; (3)
-w) la commission de suivi des projets d'assainissement du bruit des routes; (11)
-x) la commission cantonale de protection contre le bruit; (11)
-y) la commission consultative de l'usine d'incinération des ordures ménagères des Cheneviers; (11)
-z) la commission de gestion globale des déchets; (11)
-za) la commission des pistes cyclables. (20)
-Art. 7 Département de la solidarité et de l’emploi
-Dépendent du département de la solidarité et de l’emploi :
-a) le conseil de surveillance du marché de l'emploi;
-b) la commission tripartite pour l'économie;
-c) la commission de réinsertion professionnelle;
-d) la commission des mesures d'accompagnement;
-e) l’organe cantonal de répartition des bénéfices de la Loterie de la Suisse romande;
-f) la commission d'attribution des allocations d'insertion;
-g) l’instance d'indemnisation prévue par la loi fédérale sur l'aide aux victimes d'infractions;
-h) la commission cantonale de la famille;
-i) la commission cantonale d'indication;
-j) (15)
-k) la commission consultative de la politique d'asile. (1)
-Art. 8 Département des affaires régionales, de l’économie et de la santé
-Dépendent du département des affaires régionales, de l’économie et de la santé :
-a) le conseil du développement durable;
-b) la commission de discipline instituée par la loi sur les taxis et limousines;
-c) la commission consultative instituée par la loi sur les taxis et limousines;
-d) la commission d'examen pour la carte professionnelle de chauffeur de taxi employé et le brevet d'exploitant de taxi;
-e) le conseil stratégique de la promotion économique;
-f) la commission d'examen pour le certificat de capacité de cafetier, restaurateur et hôtelier;
-g) la commission consultative en matière de planification hospitalière;
-h) la commission quadripartite chargée d'accompagner la mise en place de l'ordonnance fédérale sur la limitation de l'admission des fournisseurs de prestations à pratiquer à
-charge de l'assurance-maladie obligatoire;
-i) la commission chargée de statuer sur les demandes de levée du secret professionnel;
-j) la commission de coordination du réseau de soins et du maintien à domicile;
-k) la commission consultative de l'aide sanitaire urgente;
-l) la commission consultative chargée d’évaluer les titres étrangers en médecine;
-m) la commission consultative chargée d’évaluer les titres étrangers en médecine dentaire;
-n) la commission consultative relative aux assistants pharmaciens;
-o) la commission consultative chargée d’évaluer les titres étrangers en médecine vétérinaire;
-p) la commission consultative chargée d’évaluer les formations de psychologues;
-q) la commission de contrôle du fonds des épizooties;
-r) la commission consultative en matière de gestion des chiens;
-s) la commission cantonale pour la protection des animaux; (6)
-t) la commission cantonale pour les expériences sur les animaux; (6)
-u) la commission consultative en matière d'addictions; (15)
-v) la commission de surveillance des professions de la santé et des droits des patients; (16)
-w) la commission consultative du tourisme; (19)
-x) la commission cantonale d'éthique de la recherche. (21)
+b) la commission d’examen des traducteurs-jurés.
 
 Chapitre II Nomination des membres des commissions
 Art. 9 Procédure en général
 1 L’autorité à laquelle la commission est rattachée (ci-après : l’autorité compétente) veille au respect des articles 5 à 8 de la loi.
 2 Afin qu’une candidature puisse être prise en considération, la personne candidate transmet toutes les informations requises par la loi. Un curriculum vitae doit permettre à l’autorité
-
 d’apprécier les compétences du candidat. Un extrait de casier judiciaire est adressé directement par le candidat à l’autorité compétente.
 3 Lorsque des informations manquent, l’autorité compétente impartit un délai de 10 jours pour les remettre. A défaut, la candidature est radiée.
 4 Lorsque les dispositions légales ou réglementaires prévoient que la commission est composée de personnes issues des milieux professionnels ou associatifs, l’entité concernée
@@ -213,6 +191,9 @@ Chapitre III Organisation et fonctionnement
 Art. 12 Rattachement
 1 Sauf disposition légale contraire, la commission officielle (ci-après : la commission) est rattachée à un département ou à la chancellerie d’Etat.
 2 Le rattachement de la commission doit apparaître dans la correspondance.
+Art. 12A(23) Levée du secret de fonction
+Le conseiller d'Etat chargé du département auquel la commission est rattachée est habilité à lever le secret de fonction des commissaires, ainsi que des personnes visées à l'article 11,
+alinéa 6, de la loi.
 Art. 13 Budget
 Le fonctionnement de la commission émarge au budget du département auquel elle est rattachée.
 Art. 14 Règlement interne
@@ -220,6 +201,7 @@ Une commission peut édicter un règlement interne de fonctionnement lorsque la 
 Art. 15 Présidence
 La présidence de la commission :
 a) assure la planification des tâches et leur suivi;
+
 b) convoque les séances, fixe l’ordre du jour et dirige les débats;
 c) traite les affaires courantes;
 d) représente, cas échéant, la commission.
@@ -276,7 +258,6 @@ a) un forfait de 120 F par dossier rapporteur;
 b) un forfait de 20 F par dossier lecteur. (16)
 8 En dérogation à l'alinéa 2, la présidence de la commission cantonale d'éthique de la recherche est rémunérée sur la base d'un mandat. (21)
 9 La demande de paiement est présentée, datée et signée, avec le visa d’approbation de la présidence de la commission au secrétariat général du département auquel la commission
-
 est rattachée.(21)
 Art. 25 Tâches extraordinaires
 1 La présidence ou le membre d’une commission qui doit fournir, en dehors des séances, des travaux de rédaction ou de recherche dépassant sensiblement le cadre des activités
@@ -301,6 +282,7 @@ Les dispositions relatives au personnel de l’administration cantonale concerna
 Art. 30 Notion d’institution subventionnée
 Est considérée comme institution subventionnée, au sens de l’article 16, alinéa 3, lettre b, de la loi, celle qui perçoit une aide financière ou une indemnité au sens de la loi sur les
 indemnités et les aides financières, du 15 décembre 2005, pour autant que l’aide financière ou l’indemnité représente plus de la moitié des revenus de l’institution ou dépasse
+
 100 000 F.
 
 Chapitre V Information du public
@@ -386,6 +368,7 @@ Entrée en vigueur
 27.11.2013
 04.12.2013
 15.01.2014
+26.02.2014
 
 29.08.2012
 01.01.2013
@@ -397,6 +380,7 @@ Entrée en vigueur
 04.12.2013
 01.01.2014
 22.01.2014
+05.03.2014
 
 Modifications :
 1. n. : 7/k
@@ -425,3 +409,4 @@ a. : 6/a, 6/b, 6/c, 6/d, 6/j
 20. n. : 6/za
 21. n. : 8/x, (d. : 24/8 >> 24/9) 24/8
 22. n. : 3/cc
+23. n. : 12A; n.t. : 1, 2, 3, 4, 5, 6, 7, 8
