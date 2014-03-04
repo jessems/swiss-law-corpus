@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.04"
 title: "Règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire ne relevant pas des hautes écoles"
 lang: "fr"
-version: "2013-10-09"
-source: "https://www.lexfind.ch/tolv/173802/fr"
+version: "2014-03-05"
+source: "https://www.lexfind.ch/tolv/173803/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31276"
 format: "pdf"
 ---
@@ -323,20 +323,26 @@ ou lorsque ces personnes ne font pas ménage commun avec l’intéressé
 
 2 semaines par année, avec retenue d’un quart du traitement (5)
 
-k) déménagement
+k) déménagement (une seule fois par an)
 
-2 jours
+2 jours (32)
 
 l) titres universitaires
 
 2 semaines avec traitement plein; la 3 e semaine, retenue d’un quart du
 traitement;
 
-1° Lorsqu’il s’agit d’examens passés en vue d’un titre exigé, un congé peut être obtenu sans retenue de traitement pendant 2 semaines; la 3 e semaine de congé entraîne une
-retenue d’un quart de traitement; à partir de la 4e semaine, le traitement est supprimé. Lorsque la maîtresse ou le maître scinde ses examens, les différents congés pris dans le
-courant d’une année scolaire s’additionnent pour le calcul de la retenue;
-2° Lorsqu’il s’agit d’examens en vue de l’obtention d’un titre qui n’est pas nécessaire à la carrière de la maîtresse ou du maître, et que les examens sont répartis sur plusieurs
-sessions, les congés sont accordés à raison de 2 jours par examen, jusqu’à concurrence du maximum annuel prévu ci-dessus;
+1° En cas d’examens, sous forme de travaux écrits ou de présentation orale, permettant d'obtenir des crédits en vue d'obtenir un titre exigé, un congé de 2 semaines avec maintien
+du traitement plein peut être accordé; une 3e semaine de congé peut être accordée mais elle entraîne une retenue d’un quart de traitement; à partir de la 4 e semaine, le
+traitement est supprimé. Les différents congés pris dans le courant d’une année scolaire s’additionnent pour le calcul de la retenue;
+2° En cas d'examens, sous forme de travaux écrits ou de présentation orale, permettant d'obtenir des crédits en vue de l'obtention d'un titre auprès de l'IUFE, ou d'une autre haute
+école pédagogique équivalente, un congé peut être accordé sur présentation d'une attestation de l'institut ou de la haute école concerné-e :
+– 2 jours avec maintien du traitement plein pour un examen,
+– 1 semaine avec maintien du traitement plein pour 2 examens,
+– 2 semaines avec maintien du traitement plein au maximum s'il y a 3 examens ou plus.
+Les différents congés pris dans le courant d'une année scolaire s'additionnent pour le calcul de la retenue, comme indiqué sous chiffre 1.
+3° Lorsqu’il s’agit d’examens en vue de l’obtention d’un titre qui n’est pas nécessaire à la carrière de la maîtresse ou du maître, les congés sont accordés à raison de 2 jours par
+examen, jusqu’à concurrence du maximum annuel prévu sous chiffre 1. (32)
 m) un congé sans retenue de traitement est accordé pour assister aux séances convoquées par l’autorité scolaire, politique ou judiciaire concernant un tiers.
 2 La date du congé coïncide avec l’événement qui le justifie.
 3 L’autorité scolaire est compétente pour fixer, d’entente avec l’intéressé, les modalités du congé.
@@ -376,6 +382,7 @@ département.(11)
 6 A l’expiration du congé, le droit au travail est garanti.
 7 Les membres du personnel enseignant qui obtiennent ce congé sont réputés démissionnaires à la fin de celui-ci s’ils ne reprennent pas leur fonction à la fin des 3 ans.
 8 En dérogation aux alinéas 1, 2 et 6, les membres du corps enseignant qui atteignent l'âge leur donnant droit à une rente temporaire au sens de la loi instaurant des mesures
+
 d'encouragement à la retraite anticipée, du 15 décembre 1994, entre le 1er septembre et le 31 décembre de l'année concernée et qui remplissent les autres conditions légales
 permettant l'octroi de ladite rente peuvent bénéficier d'un congé extraordinaire sans traitement sur décision de la conseillère ou du conseiller d'Etat chargé du département.(24)
 9 Ce congé sans traitement prend effet à la rentrée scolaire et se termine à la fin du mois durant lequel l'enseignant atteint l'âge requis. Il n'excéde pas la durée comprise entre la
@@ -454,12 +461,12 @@ La nomination, le cas échéant la stabilisation, sont des actes administratifs 
 Art. 45 Conditions
 Peut être nommée fonctionnaire toute personne qui remplit les conditions suivantes :
 a) avoir satisfait aux dispositions légales et réglementaires relatives à la formation pédagogique des maîtresses et maîtres;
+
 b) être majeure, capable d’exercer ses droits civils, et jouir d’une bonne réputation;
 c) être occupée à 50% au moins de l’horaire normal de travail, sauf dans des situations particulières justifiées.
 Art. 46 Procédure
 1 La demande de nomination, le cas échéant de stabilisation, est soumise à la conseillère ou au conseiller d'Etat chargé du département. (11)
 2 En principe, la nomination intervient après 2 années passées au service du département. Dans l'enseignement secondaire, elle intervient de surcroît une année scolaire après
-
 l'obtention du titre professionnel requis, acquis en emploi. (20)
 3 Si la demande est agréée, la conseillère ou le conseiller d'Etat chargé du département adresse une lettre de nomination, le cas échéant, de stabilisation à l'intéressée ou
 l’intéressé. (11)
@@ -535,12 +542,12 @@ Art. 55 Responsabilité disciplinaire pour faute (7)
 Art. 55A(7) Prescription en matière disciplinaire
 La responsabilité disciplinaire se prescrit par un an après la découverte de la violation des devoirs de service ou de fonction et en tout cas par 5 ans après la dernière violation. La
 prescription est suspendue, le cas échéant, pendant la durée de l'enquête administrative.
+
 Art. 56(7) Sanctions disciplinaires
 1 Les membres du personnel enseignant qui enfreignent leurs devoirs de service ou de fonction, soit intentionnellement, soit par négligence, peuvent faire l'objet des sanctions
 suivantes dans l'ordre croissant de gravité :
 a) prononcé par le supérieur ou la supérieure hiérarchique, en accord avec sa hiérarchie :
 1° le blâme;
-
 b) prononcées par la conseillère ou le conseiller d'Etat chargé du département :
 2° la suspension d'augmentation de traitement pendant une durée déterminée,
 3° la réduction du traitement à l'intérieur de la classe de fonction;
@@ -586,10 +593,7 @@ Chapitre VI Fin des rapports de service
 Art. 60 Démission
 Le fonctionnaire peut résilier les rapports de service sous préavis donné 6 mois à l’avance pour la fin d’une année scolaire.
 Art. 61 Mise à la retraite
-1 La limite d’âge est fixée :
-a) à 62 ans pour les maîtresses et maîtres de l’enseignement primaire;
-b) à 65 ans pour les maîtresses et maîtres de l’enseignement secondaire.
-2 La mise à la retraite fait l'objet d'une lettre de la conseillère ou du conseiller d'Etat chargé du département notifiée 3 mois à l'avance. (11)
+La mise à la retraite fait l'objet d'une lettre de la conseillère ou du conseiller d'Etat chargé du département notifiée 3 mois à l'avance. (33)
 Art. 62(7) Suppression d'un poste
 1 En cas de diminution des possibilités d'enseignement dans une discipline, le département prend en charge les frais de recyclage qu'il impose à la maîtresse ou au maître.
 2 Lorsque, pour des motifs de réorganisation ou de restructuration d'un ou de plusieurs établissements scolaires ou de services, un poste occupé par un membre du personnel
@@ -627,10 +631,10 @@ Art. 64A(7) Reclassement
 1 Lorsque les éléments constitutifs d'un motif fondé de résiliation sont dûment établis lors d'entretiens de service, un reclassement selon l'article 129A, alinéa 2, de la loi sur l'instruction
 publique, est proposé pour autant qu’un poste soit disponible au sein de l’administration et que l’intéressé au bénéfice d'une nomination dispose des capacités nécessaires pour
 l’occuper.
+
 2 Des mesures de développement et de réinsertion professionnels propres à favoriser le reclassement sont proposées.
 3 L’intéressé est tenu de collaborer. Il peut faire des suggestions.
 4 L’intéressé bénéficie d’un délai de 10 jours ouvrables pour accepter ou refuser la proposition de reclassement.
-
 5 En cas de reclassement, un délai n'excédant pas 6 mois est fixé pour permettre à l'intéressé d'assumer sa nouvelle fonction.
 6 En cas de refus, d’échec ou d'absence de reclassement, une décision motivée de résiliation des rapports de service pour motif fondé intervient.
 7 La direction des ressources humaines du département, agissant d’entente avec l’office du personnel, est l’organe responsable.
@@ -710,11 +714,11 @@ Art. 75(7) Sanctions disciplinaires
 Les chargées et chargés d'enseignement qui enfreignent leurs devoirs de service ou de fonction, soit intentionnellement, soit par négligence, peuvent faire l'objet des sanctions
 suivantes dans l'ordre croissant de gravité :
 a) prononcé par le supérieur ou la supérieure hiérarchique, en accord avec sa hiérarchie :
+
 1° le blâme;
 b) prononcées par la conseillère ou le conseiller d'Etat chargé du département :
 2° la suspension d'augmentation de traitement pendant une durée déterminée,
 3° la réduction du traitement à l'intérieur de la classe de fonction.
-
 Art. 75A(30) Procédure
 Les faits sont établis conformément à la loi sur la procédure administrative, du 12 septembre 1985 (art. 18 et suivants). La sanction est notifiée par lettre motivée après que l'intéressé a
 été entendu.
@@ -793,11 +797,11 @@ professionnelles, les directions générales et celles de ces écoles et les ass
 
 Titre V(20) Dispositions relatives aux maîtresses et maîtres en formation dans l'enseignement professionnel
 Chapitre I Définition, engagement
+
 Art. 84(20) Maîtresse ou maître en formation dans l'enseignement professionnel
 Est une maîtresse ou un maître en formation dans l'enseignement professionnel la maîtresse ou le maître de l'enseignement secondaire et tertiaire ne relevant pas des hautes écoles
 chargé d'un enseignement professionnel ou la maîtresse ou le maître de formation professionnelle, de métier ou de cultures pratiques, qui est au bénéfice du titre professionnel reconnu
 selon l'article 153, alinéa 3, de la loi sur l'instruction publique, et d'une expérience professionnelle, et qui prépare en emploi un diplôme ou un certificat pédagogique conforme à la
-
 législation fédérale sur la formation professionnelle.
 Art. 85(20) Autorité d'engagement
 1 L'engagement d'une maîtresse ou d'un maître en formation dans l'enseignement professionnel est du ressort de la direction d'établissement scolaire, selon les directives du
@@ -876,11 +880,11 @@ mai pour le début de l'année scolaire suivante.
 l'enseignement professionnel dont les rapports de service ne sont pas renouvelés à fin juin touchent, au mois de septembre suivant, une indemnité correspondant à leur salaire
 mensuel.
 Art. 95(7) Résiliation avant la fin de l'année scolaire
+
 1 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service :
 a) avec effet immédiat, en particulier :
 1° en cas de violation grave des devoirs de service ou de fonction;
 b) avec préavis de 3 mois pour la fin d'un mois :
-
 1° en cas d'inaptitude à remplir les exigences du poste,
 2° en cas d'inaptitude à observer les devoirs liés à la fonction,
 3° en cas de disparition durable d'un motif d'engagement.
@@ -956,6 +960,7 @@ maître stagiaire en responsabilité, selon la forme définie par l'Université 
 d'enseignement des maîtresses et maîtres stagiaires en responsabilité.
 4 L'institut universitaire informe immédiatement la direction générale et la direction de l'établissement scolaire de stage de tout arrêt, suspension, ainsi qu'élimination et échec définitif de
 la formation universitaire.
+
 Art. 105 (20) Rémunération
 Les maîtresses et maîtres stagiaires en responsabilité ont droit à une rémunération dès le jour où ils occupent leur fonction et jusqu'au jour où, pour toute raison, ils cessent de l'occuper.
 
@@ -1033,10 +1038,10 @@ Art. 117 (20) Contrat
 a) la délégation de pouvoir du département à l’autorité d’engagement;
 b) l’engagement en qualité de suppléante ou de suppléant;
 c) la durée de l’engagement qui, en principe, correspond à une année scolaire ou à une période inférieure dûment précisée;
+
 d) l’indication du traitement;
 e) les conditions de renouvellement ou de non-renouvellement de l’engagement;
 f) le taux d'activité; (20)
-
 g) l'affiliation à la caisse de prévoyance. (20)
 3 Le renouvellement éventuel de l’engagement n'implique pas la nécessité de confier à la suppléante ou au suppléant le même nombre d'heures que précédemment. (20)
 
@@ -1117,7 +1122,6 @@ décision sur recours ouvre la voie de recours auprès de la chambre administrat
 6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours à la chambre administrative de la Cour de justice (23) dans les 30 jours dès sa communication.
 
 Titre VIII(20) Dispositions relatives aux suppléantes et suppléants dans l'enseignement secondaire
-
 Chapitre I(20) Définition, engagement
 Art. 128 (20) Suppléante ou suppléant dans l'enseignement secondaire
 1 Est suppléante ou suppléant dans l’enseignement secondaire la maîtresse ou le maître détenteur du titre d'une haute école exigé pour l'enseignement secondaire, engagé pour une
@@ -1196,9 +1200,9 @@ cours d’année sans raison valable. Dans ce cas, l’indemnité de vacances es
 Art. 140 (20) Invalidité
 1 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service lorsque la suppléante ou le suppléant n'est plus en mesure, pour des raisons de
 santé ou d'invalidité, de remplir ses devoirs de fonction.
+
 2 Il ne peut être mis fin aux rapports de service que s’il s’est avéré impossible de reclasser la suppléante ou le suppléant dans une autre fonction.
 3 L’incapacité de remplir les devoirs de service, à moins qu’elle ne soit reconnue d’un commun accord par le département, la caisse de prévoyance et la suppléante ou le suppléant,
-
 doit être constatée par le médecin-conseil de l’Etat, à la suite d’un examen médical approfondi pratiqué en collaboration avec le médecin de la caisse de prévoyance et le ou les
 médecins traitants de l'intéressé.
 4 Les statuts de la caisse de prévoyance sont réservés.
@@ -1269,6 +1273,7 @@ Art. 153 (20) Nature de l’engagement
 1 L’engagement d’une remplaçante ou d’un remplaçant fait l’objet d’un contrat de droit privé conclu oralement entre l’autorité d’engagement et la remplaçante ou le remplaçant.
 2 Lorsque le remplacement porte sur une période supérieure à 3 mois, le contrat fait l'objet d'une lettre d'engagement adressée par l’autorité d’engagement.
 3 Les dispositions du titre dixième du code des obligations sont applicables, dans la mesure où le présent règlement n’y déroge pas.
+
 Art. 154 (20) Remise des pièces
 Chaque remplaçante ou remplaçant reçoit, au moment où son inscription a été enregistrée, tout document pouvant lui être utile pour l’accomplissement de sa tâche, ainsi que les
 indications relatives à sa rémunération.
@@ -1350,9 +1355,9 @@ Modifications du 10 novembre 2010
 2 Les personnes en formation auprès de l'institut universitaire de formation des enseignants pour l'obtention de la maîtrise universitaire d'études avancées en enseignement secondaire
 qui étaient sous le statut de maîtresses ou maîtres en formation durant l'année scolaire 2009-2010 voient, pour l'année scolaire 2010-2011, leur statut de stagiaire adapté de la manière
 suivante, et ce en dérogation aux articles 100, alinéa 2, et 101 :
+
 a) la durée de leur contrat d'engagement s'étend du 1 er septembre 2010 au 31 août 2011;
 b) le paiement du salaire annuel (13e salaire inclus) est effectué sur 12 mois;
-
 c) une fiche d'engagement annuel leur est remise.
 En dérogation à l'article 111, les articles 93 à 96 dans leur teneur du 9 juin 2010, réglant la fin des rapports de service pour les maîtresses et maîtres en formation dans l’enseignement
 professionnel, s’appliquent par analogie.
@@ -1457,3 +1462,7 @@ n.t. : 67, titre VII, 113, 114, 152, 159 (note), 159/3
 18.01.2012 25.01.2012
 31. n.t. : 54/3
 02.10.2013 09.10.2013
+32. n.t. : 29/1k, 29/1l
+26.02.2014 05.03.2014
+33. a. : 61/1 (d. : 61/2 >> 61/1)
+26.02.2014 05.03.2014
