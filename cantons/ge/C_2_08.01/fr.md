@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 08.01"
 title: "Règlement d’application de la loi sur la formation continue des adultes"
 lang: "fr"
-version: "2013-03-04"
-source: "https://www.lexfind.ch/tolv/170041/fr"
+version: "2014-03-05"
+source: "https://www.lexfind.ch/tolv/170042/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30903"
 format: "pdf"
 ---
@@ -56,7 +56,8 @@ a) d’une ou d’un responsable;
 b) d’auditrices ou d’auditeurs mandatés en fonction des demandes de certifications. (12)
 3 L’instance de certification/qualité est placée sous la responsabilité du Conseil de l’instance de certification (ci-après : Conseil).
 Art. 5 Conseil de l’instance de certification/qualité
-1 Le Conseil a pour attributions :
+1 Le Conseil est un sous-groupe du Groupe pour le développement de la politique de formation continue à des fins professionnelles (ci-après : Groupe) régi par les articles 83 à 86 du
+règlement d'application de la loi sur la formation professionnelle, du 17 mars 2008. Il a pour attributions :(14)
 a) de contrôler le fonctionnement de l’instance de certification/qualité;
 b) de veiller en particulier au respect des critères d’impartialité et de fiabilité utilisés dans le cadre de la procédure de certification/qualité;
 c) de statuer sur les recours formés contre les décisions prises par l’instance de certification/qualité, en application de l’article 4, alinéa 1, lettre b, du présent règlement.
@@ -68,7 +69,8 @@ d) de la Communauté genevoise d’action syndicale;
 e) des établissements d’enseignement de droit public;
 f) d’une institution de formation continue réputée d’utilité publique;
 g) d’une institution privée de formation continue.
-3 Les membres du Conseil sont nommés par le Conseil d'Etat. Ils peuvent s'adjoindre des experts qui participent aux séances du Conseil avec voix consultative. (8)
+3 Les membres du Conseil sont nommés parmi les membres du Groupe pour une durée de 5 ans. Ils peuvent s'adjoindre des experts qui participent aux séances du Conseil avec voix
+consultative.(14)
 4 Le Conseil désigne pour deux ans sa présidente ou son président parmi les membres visés sous lettres c à g de l’alinéa 2.
 5 La direction de l’organe de certification/qualité participe aux séances du Conseil.
 Art. 6 Modalités d’évaluation à l’admission
@@ -91,9 +93,9 @@ b) le diplôme : pour son obtention, tous les certificats de modules composant l
 Art. 9 Organisation et présentation de l’offre de formation
 1 Dans un système de certification par unités capitalisables, l’offre de formation se présente sous la forme :
 a) de modules autonomes qui conduisent à l’obtention d’un certificat; ou
+
 b) de l’association de plusieurs modules qui conduisent à l’obtention d’un diplôme.
 2 La description des modules doit contenir les éléments suivants :
-
 a) le titre et le prérequis;
 b) la compétence opérationnelle mise en oeuvre par les participants;
 c) le nom du prestataire;
@@ -177,6 +179,7 @@ formation continue est initiée par une association professionnelle ou des assoc
 a) la conséquence de l’action de formation continue en termes de maintien d’emplois ou d’emplois à créer;
 b) l’adaptation de l’action de formation continue aux innovations contenues dans la loi.
 5 Il est pris en considération les autres aides financières qui peuvent être accordées par l’Etat.
+
 6 Sont applicables par analogie l'article 71 de la loi sur la formation professionnelle, du 15 juin 2007, et les articles 69 à 73 du règlement d'application de la loi sur la formation
 professionnelle, du 17 mars 2008.(5)
 
@@ -256,9 +259,9 @@ b) des chèques qui ont servi de moyen de paiement.
 Chapitre II Analyse et évaluation
 Art. 31(3) Rapport quadriennal d’évaluation
 1 Il est préparé à l’intention de la commission externe d’évaluation des politiques publiques la documentation utile à l’élaboration du rapport d’évaluation prévu à l’article 12, alinéas 1 et
+
 3, de la loi.(12)
 2 A cet effet l’office, en collaboration avec les services compétents concernés, recueille toutes les informations nécessaires, notamment auprès des bénéficiaires du chèque annuel de
-
 formation.
 Art. 32(3) Rapport annuel des institutions de formation
 1 En vue de l’élaboration du rapport annuel prévu à l’article 12, alinéa 2, de la loi, les établissements et les institutions agréés remettent à l’office, au terme de chaque année civile, un
@@ -339,8 +342,10 @@ R d'application de la loi sur la formation continue des adultes
 01.01.2013
 
 04.03.2013
+04.06.2014
 
 04.03.2013
+05.03.2014
 
 Modifications :
 1. n.t. : 14/3
@@ -362,3 +367,4 @@ Remplacement de « fonds » par « fondation » : 20/1, 20/2a, 20/3
 n.t. : 4/1a, 4/2b, 7/2, 7/3, 8/a, chap. IV du titre II, 11/2, 11/4, 12, 13, 17 (note), 21/2 phr. 1, 21/2a, 22, 23, 24 (note), 24/3, 26/2, 31/1, 33 (note), 33/5, 34;
 a. : 4/2c
 13. n.t. : rectification selon 7C/1, B 2 05 (16/1)
+14. n.t. : 5/1 phr. 1, 5/3
