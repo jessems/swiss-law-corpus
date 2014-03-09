@@ -4,8 +4,8 @@ sr: "946.231.176.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/121"
 title: "Verordnung vom 26. Februar 2014 über Massnahmen gegen gewisse Personen aus der Ukraine"
 lang: "de"
-version: "2014-02-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/121/20140228/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-121-20140228-de-pdf-a.pdf"
+version: "2014-03-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/121/20140310/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-121-20140310-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ aus der Ukraine
 
 946.231.176.7
 
-vom 26. Februar 2014 (Stand am 28. Februar 2014)
+vom 26. Februar 2014 (Stand am 10. März 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 184 Absatz 3 der Bundesverfassung1,
@@ -137,7 +137,7 @@ Diese Verordnung tritt am 28. Februar 2014 um 12.00 Uhr in Kraft und gilt bis zu
 
 Aussenhandel
 
-Anhang
+Anhang3
 (Art. 1 Abs. 1)
 
 Natürliche Personen, Unternehmen und Organisationen,
@@ -165,17 +165,22 @@ Borys Viktorovych KOLESNIKOV, geboren am 25. Oktober 1962, ehemaliger
 Infrastrukturminister zur Zeit der Fussballeuropameisterschaft EURO 2012
 Yuriy Volodymyrovych KOLOBOV, geboren am 8. April 1973,
 ehemaliger Finanzminister
-Volodymyr Vasylovych KOZAK, geboren am 9. August 1959,
-ehemaliger Minister für Infrastruktur
-Olena Leonidivna LUKASH, geboren am 12. November 1976,
-ehemalige Justizministerin
+
+3
 
 4
+
+Bereinigt gemäss Ziff. I der V des EDA vom 7. März 2014, in Kraft seit 10. März 2014
+(AS 2014 635).
 
 Massnahmen gegen gewisse Personen aus der Ukraine. V
 
 946.231.176.7
 
+Volodymyr Vasylovych KOZAK, geboren am 9. August 1959,
+ehemaliger Minister für Infrastruktur
+Olena Leonidivna LUKASH, geboren am 12. November 1976,
+ehemalige Justizministerin
 Mykola Volodymyrovych PRYSYAZHNYUK, geboren am 3. Januar 1960,
 ehemaliger Minister für Agrarpolitik und Nahrungsmittelindustrie
 Viktor Pavlovych PSHONKA, geboren am 6. Februar 1954,
@@ -190,11 +195,32 @@ Oleksandr (Aleksandr) Serhiyovych YEFREMOV, geboren am 22. August 1954,
 Fraktionschef der Partei der Regionen
 Vitaly Yuriyovych ZAKHARCHENKO, geboren am 20. Januar 1963,
 ehemaliger Innenminister
+Oleksii Mykolayovych AZAROV,
+Sohn des ehemaligen Premierministers Azarov
+Ihor Oleksandrovych KALININ, geboren am 28. Dezember 1959,
+ehemaliger Berater des Staatspräsidenten der Ukraine
+Serhiy Vitaliyovych KURCHENKO, geboren am 21. September 1985,
+Geschäftsmann
+Andriy Volodymyrovych PORTNOV, geboren am 27. Oktober 1973,
+ehemaliger Berater des Staatspräsidenten der Ukraine
+Artem Viktorovych PSHONKA, geboren 19. März 1976,
+Sohn des ehemaligen Generalstaatsanwalts, stellvertretender Fraktionschef der
+Partei der Regionen im Werchowna Rada (ukrainisches Parlament)
+Viktor Ivanovych RATUSHNIAK, geboren am 16. Oktober 1959,
+ehemaliger stellvertretender Innenminister
+Dmytro Volodymyrovych TABACHNYK, geboren 28. November 1963,
+ehemaliger Minister für Bildung und Wissenschaft
 
 5
 
 946.231.176.7
 
-6
-
 Aussenhandel
+
+Oleksandr Hryhorovych YAKYMENKO, geboren am 22. Dezember 1964,
+ehemaliger Leiter des Sicherheitsdienstes der Ukraine
+Viktor Viktorovych Yanukovych, geboren 16. Juli 1981,
+Sohn des ehemaligen Staatspräsidenten, Mitglied der Werchowna Rada
+(ukrainisches Parlament)
+
+6
