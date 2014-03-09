@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "180.100"
 title: "Legge concernente le Circoscrizioni dei Comuni, Circoli e Distretti"
 lang: "it"
-version: "2013-08-13"
-source: "https://www.lexfind.ch/tolv/103286/it"
+version: "2014-03-10"
+source: "https://www.lexfind.ch/tolv/103292/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19928"
 format: "pdf"
 ---
@@ -92,14 +92,14 @@ aggregati in un solo Comune denominato Comune di Mendrisio - BU 2008, 649.
 12
 Distretto modificato l’8.11.2004; in vigore dal 31.12.2004 - BU 2004, 491.
 13
-Con DL 8.10.2003 i Comuni di Breganzona, Lugano, Pambio-Noranco, Pazzallo sono stati aggregati in
-un solo Comune denominato Comune di Lugano - BU 2003, 401.
+Con DL 8.10.2003 i Comuni di Breganzona, Lugano, Pambio-Noranco, Pazzallo sono stati aggregati
+in un solo Comune denominato Comune di Lugano - BU 2003, 401.
 14
 Con DL 20.12.2007 i Comuni di Barbengo, Carabbia e Lugano sono stati aggregati in un solo Comune
 denominato Comune di Lugano - BU 2008, 118.
 15
-Con DL 14.12.1971 i Comuni di Lugano, Brè-Aldesago e Castagnola sono stati fusi in un solo Comune
-denominato Comune di Lugano - BU 1971, 436.
+Con DL 14.12.1971 i Comuni di Lugano, Brè-Aldesago e Castagnola sono stati fusi in un solo
+Comune denominato Comune di Lugano - BU 1971, 436.
 16
 Con DL 8.10.2003 i Comuni di Cureggia, Davesco Soragno, Gandria, Pregassona e Viganello sono
 stati aggregati in un solo Comune denominato Comune di Lugano - BU 2003, 401.
@@ -108,10 +108,10 @@ stati aggregati in un solo Comune denominato Comune di Lugano - BU 2003, 401.
 
 Circolo di Lugano nord: Lugano (quartieri di Sonvico, Cimadera, Villa Luganese, DavescoSoragno, Certara, Bogno, Valcolla, Cadro).
 Circolo del Ceresio: Maroggia, Rovio, Brusino Arsizio, Arogno, Melano, Bissone.
-19 20 21 22 23 24
-
 Circolo di Paradiso:
 d’Oro.
+
+19 20 21 22 23 24
 
 Circolo della Magliasina:
 Circolo di Agno:
@@ -129,9 +129,9 @@ Agno, Bioggio, Muzzano, Cademario, Vernate.
 29
 
 Circolo di Sessa: Sessa, Astano, Bedigliora, Croglio, Monteggio.
-30 31 32
-
 Circolo di Sonvico:
+
+30 31 32
 
 soppresso.
 
@@ -226,51 +226,47 @@ Circolo di Locarno:
 Locarno, Muralto, Orselina.
 
 Circolo delle Isole: Ascona, Brissago, Ronco sopra Ascona, Losone.
+Circolo di Onsernone:
+
 43
+
+Circolo del Gambarogno:
+Circolo della Melezza:
 
 44
 
-45
+Onsernone , Mosogno, Vergeletto, Isorno,
 
-Circolo di Onsernone: Onsernone , Mosogno, Vergeletto, Isorno, Gresso .
-46 47
+46
 
-Circolo del Gambarogno:
+Gresso.
+
+47 48
 
 Gambarogno.
 
-48 49
-
-Circolo della Melezza:
+49 50
 
 Centovalli, Terre di Pedemonte.
+
+51
+
+52 53
+
+Lavertezzo, Vogorno, Corippo, Brione (Verzasca), Frasco, Sonogno,
+
+54 55
+
+Tenero-Contra, Minusio, Mergoscia, Brione sopra Minusio, Gordola.
 
 Circolo della Verzasca:
 Cugnasco-Gerra.
 Circolo della Navegna:
 
-51
+45
 
-50
-
-Lavertezzo, Vogorno, Corippo, Brione (Verzasca), Frasco, Sonogno,
-
-52 53
-
-Tenero-Contra, Minusio, Mergoscia, Brione sopra Minusio, Gordola.
 DISTRETTO DI VALLEMAGGIA
-
-Circolo della Rovana:
-Circolo della Maggia:
 38
-
-54 55
-
-Cevio, Linescio, Cerentino, Campo (Vallemaggia), Bosco/Gurin.
-
-56 57
-
-Maggia, Avegno Gordevio.
 
 La Costituzione del 1814 ha sostituito alla denominazione di Sala quella di Tesserete e fissato il
 capoluogo del Circolo a Tesserete - BU 1813/14, 276.
@@ -286,156 +282,184 @@ Circolo della Melezza.
 42
 Il Comune di Solduno è fuso con Locarno, con DL dell’8.5.1928 - BU 1928, 101.
 43
+Con DL 16.12.2013 i Comuni di Gresso, Isorno, Mosogno, Onsernone e Vergeletto sono stati
+aggregati in un nuovo Comune denominato Comune di Onsernone - BU 2014, 88; l’entrata in vigore del
+DL è sospesa per decreto 18.3.2014 del Presidente della I Corte di diritto pubblico del Tribunale federale
+- BU 2014, 464.
+44
 Con DL 27.6.1994, i Comuni di Crana, Russo e Comologno sono stati fusi in un solo Comune
 denominato Comune di Onsernone - BU 1994, 318.
-44
+45
 Con DL 29.1.2001, i Comuni di Auressio, Berzona e Loco sono stati aggregati in un solo Comune
 denominato Comune di Isorno - BU 2001, 67.
-45
-Gresso diventa Comune con DL 24.1.1882 - BU 1882, 9.
 46
+Gresso diventa Comune con DL del 24.1.1882 - BU 1882, 9.
+47
 I Comuni di Casenzano e Vairano sono riuniti in un sol Comune denominato S. Nazzaro, con DL
 12.6.1929 - BU 1929, 121.
-47
+48
 Con DL 23.6.2008 i Comuni di Caviano, Contone, Gerra Gambarogno, Indemini, Magadino,
 Piazzogna, San Nazzaro, Sant’Abbondio e Vira Gambarogno sono stati aggregati in un nuovo Comune
 denominato Comune del Gambarogno - BU 2008, 505.
-48
+49
 Il DL 9.6.1804 stacca il Comune di Losone dal Circolo della Melezza e lo unisce a quello delle Isole.
 Con DL 6.3.1972, i Comuni di Intragna e di Rasa sono stati fusi in un solo Comune denominato Comune
 di Intragna - BU 1972, 68.
-49
+50
 Con DL 2.6.2009 i Comuni di Intragna, Palagnedra e Borgnone sono stati aggregati in un nuovo
 Comune denominato Centovalli - BU 2009, 332.
-50
+51
 Con DL 5.6.2012, i Comuni di Cavigliano, Tegna e Verscio sono stati aggregati in un nuovo Comune
 denominato Terre di Pedemonte - BU 2012, 371.
-51
+52
+Con DL 10.3.2014 i Comuni di Brione Verzasca, Corippo, Frasco, Sonogno e Vogorno sono stati
+aggregati in un nuovo Comune denominato Comune di Verzasca - BU 2014, 223; l’entrata in vigore del
+DL è sospesa per decreto 27.6.2014 del Presidente della I Corte di diritto pubblico del Tribunale federale
+- BU 2014, 464.
+53
 Con DL 17.9.2007 i Comuni di Cugnasco e Gerra Verzasca sono stati aggregati in un nuovo Comune
 denominato Comune di Cugnasco-Gerra - BU 2007, 666.
-52
+54
 Il capoluogo è fissato a Tenero, con DL 19.5.1840 - BU 1841/43, 234.
-53
+55
 Con DL 17.9.2007 il Comune di Cugnasco è stato aggregato in un solo Comune denominato Comune
 di Cugnasco-Gerra - BU 2007, 666.
-54
-Con DL 25.1.2005, i Comuni di Cevio, Bignasco e Cavergno sono stati aggregati in un nuovo Comune
-denominato Comune di Cevio - BU 2005, 110.
-55
-I Comuni di Niva e Cimalmotto sono fusi al Comune di Campo (Vallemaggia).
+
+Circolo della Rovana:
+Circolo della Maggia:
+
+56 57
+
+Cevio, Linescio, Cerentino, Campo (Vallemaggia), Bosco/Gurin.
+
+58 59
+
+Maggia, Avegno Gordevio.
 
 Circolo della Lavizzara:
 
-58 59
+60 61
 
 Lavizzara.
 DISTRETTO DI BELLINZONA
 
 Circolo di Bellinzona:
 
-60
+62
 
 Bellinzona, Arbedo-Castione, Lumino.
 
 Circolo del Ticino: Monte Carasso, Gudo, Sementina, Gorduno, Gnosca, Preonzo, Moleno.
-61
-
 Circolo di Giubiasco:
 Cadenazzo, Isone.
 
-62
-
 63
+
+64
+
+65
 
 Giubiasco, Pianezzo, Sant’Antonio, Camorino, Sant’Antonino,
 
 DISTRETTO DI RIVIERA
-64
+Circolo di Riviera:
 
-Circolo di Riviera: Osogna, Biasca, Cresciano, Claro, Iragna, Lodrino.
+66
+
+Osogna, Biasca, Cresciano, Claro, Iragna, Lodrino.
 DISTRETTO DI BLENIO
-65
 
 Circolo di Malvaglia:
+
+67
 
 Serravalle.
 
 Circolo di Acquarossa:
 Circolo di Olivone:
 
-66
+68
 
-67 68 69
+69 70 71
 
 Acquarossa.
 Blenio.
 DISTRETTO DI LEVENTINA
 
 Circolo di Giornico: Giornico, Sobrio, Bodio, Pollegio, Personico.
-Circolo di Faido:
 56
 
-70 71 72
+Con DL 25.1.2005, i Comuni di Cevio, Bignasco e Cavergno sono stati aggregati in un nuovo Comune
+denominato Comune di Cevio - BU 2005, 110.
+57
+I Comuni di Niva e Cimalmotto sono fusi al Comune di Campo (Vallemaggia).
+58
+Con DL 8.10.2003 i Comuni di Aurigeno, Coglio, Giumaglio, Lodano, Maggia, Moghegno e Someo
+sono stati aggregati in un solo Comune denominato Comune di Maggia - BU 2003, 405.
+59
+Con DL 17.9.2007 i Comuni di Avegno e Gordevio sono stati aggregati in un solo Comune
+denominato Avegno Gordevio - BU 2007, 664.
+60
+Mogno e il Comune di Fusio sono riuniti in un sol Comune denominato Fusio con Ris. gov. n. 2715 del
+10.6.1936.
+61
+Con DL 8.10.2003 i Comuni di Brontallo, Menzonio, Broglio, Prato-Sornico, Peccia e Fusio sono stati
+aggregati in un solo Comune denominato Comune di Lavizzara - BU 2003, 408.
+62
+I Comuni di Carasso, Ravecchia e Daro sono fusi con Bellinzona, con DL 18,19,20.11.1907 - BU
+1907, 177, 178 e 179.
+63
+Il Comune di Vallemorobbia fu diviso in tre Comuni, con DL 23.11.1831: Pianezzo, Sant’Antonio e
+Vallemorobbia in piano. Quest’ultimo fu fuso a Giubiasco, con DL 2.12.1867 - BU 1867, 26.
+64
+Con DL 30.11.2004 i Comuni di Cadenazzo e Robasacco sono stati aggregati in un nuovo Comune
+denominato Comune di Cadenazzo - BU 2005, 18.
+65
+Il Comune di Medeglia è stato aggregato al Comune Monteceneri, Distretto di Lugano, Circolo di
+Taverne - BU 2009, 48; BU 2010, 306.
+66
+I Comuni di Pontirone e Loderio sono fusi con il Comune di Biasca e il Comune di Prosito è fuso con
+Lodrino.
+67
+Con DL 15.3.2011 i Comuni di Ludiano, Malvaglia e Semione sono stati aggregati in un nuovo
+Comune denominato Comune di Serravalle - BU 2011, 251.
+68
+Con DL 8.10.2003 i Comuni di Castro, Corzoneso, Dongio, Largario, Leontica, Lottigna, Marolta,
+Ponto Valentino e Prugiasco sono stati aggregati in un solo Comune denominato Comune di Acquarossa
+- BU 2003, 410.
+69
+Il Comune di Grumo è fuso con Torre, con DL 25.11.1927 - BU 1928, 13.
+70
+Con DL 25.1.2005 i Comuni di Aquila, Campo Blenio, Ghirone, Olivone e Torre sono stati aggregati in
+un nuovo Comune denominato Comune di Blenio - BU 2005, 108.
+71
+Il Comune di Bottino è fuso con Ghirone nel 1836.
+
+Circolo di Faido:
+
+72 73 74
 
 Faido.
 
-Con DL 8.10.2003 i Comuni di Aurigeno, Coglio, Giumaglio, Lodano, Maggia, Moghegno e Someo
-sono stati aggregati in un solo Comune denominato Comune di Maggia - BU 2003, 405.
-57
-Con DL 17.9.2007 i Comuni di Avegno e Gordevio sono stati aggregati in un solo Comune denominato
-Avegno Gordevio - BU 2007, 664.
-58
-Mogno e il Comune di Fusio sono riuniti in un sol Comune denominato Fusio con Ris. gov. n. 2715 del
-10.6.1936.
-59
-Con DL 8.10.2003 i Comuni di Brontallo, Menzonio, Broglio, Prato-Sornico, Peccia e Fusio sono stati
-aggregati in un solo Comune denominato Comune di Lavizzara - BU 2003, 408.
-60
-I Comuni di Carasso, Ravecchia e Daro sono fusi con Bellinzona, con DL 18,19,20.11.1907 - BU 1907,
-177, 178 e 179.
-61
-Il Comune di Vallemorobbia fu diviso in tre Comuni, con DL 23.11.1831: Pianezzo, Sant’Antonio e
-Vallemorobbia in piano. Quest’ultimo fu fuso a Giubiasco, con DL 2.12.1867 - BU 1867, 26.
-62
-Con DL 30.11.2004 i Comuni di Cadenazzo e Robasacco sono stati aggregati in un nuovo Comune
-denominato Comune di Cadenazzo - BU 2005, 18.
-63
-Il Comune di Medeglia è stato aggregato al Comune Monteceneri, Distretto di Lugano, Circolo di
-Taverne - BU 2009, 48; BU 2010, 306.
-64
-I Comuni di Pontirone e Loderio sono fusi con il Comune di Biasca e il Comune di Prosito è fuso con
-Lodrino.
-65
-Con DL 15.3.2011 i Comuni di Ludiano, Malvaglia e Semione sono stati aggregati in un nuovo
-Comune denominato Comune di Serravalle - BU 2011, 251.
-66
-Con DL 8.10.2003 i Comuni di Castro, Corzoneso, Dongio, Largario, Leontica, Lottigna, Marolta, Ponto
-Valentino e Prugiasco sono stati aggregati in un solo Comune denominato Comune di Acquarossa - BU
-2003, 410.
-67
-Il Comune di Grumo è fuso con Torre, con DL 25.11.1927 - BU 1928, 13.
-68
-Con DL 25.1.2005 i Comuni di Aquila, Campo Blenio, Ghirone, Olivone e Torre sono stati aggregati in
-un nuovo Comune denominato Comune di Blenio - BU 2005, 108.
-69
-Il Comune di Bottino è fuso con Ghirone nel 1836.
-70
-Con DL 9.5.1853, il Comune di Calpiogna è diviso in due Comuni: Calpiogna e Campello - BU 1853,
-36.
-71
-Con DL 12.10.2005 i Comuni di Faido, Calonico, Chiggiogna e Rossura sono aggregati in un solo
-Comune denominato Comune di Faido - BU 2005, 406.
+Circolo di Quinto: Quinto, Prato Leventina,
 
-73
+75
 
-Circolo di Quinto: Quinto, Prato Leventina , Dalpe.
+Dalpe.
+
 Circolo di Airolo: Airolo, Bedretto.
 
 Pubblicata nel BU 1803/1804, 117.
 
 72
 
+Con DL 9.5.1853, il Comune di Calpiogna è diviso in due Comuni: Calpiogna e Campello - BU 1853,
+36.
+73
+Con DL 12.10.2005 i Comuni di Faido, Calonico, Chiggiogna e Rossura sono aggregati in un solo
+Comune denominato Comune di Faido - BU 2005, 406.
+74
 Con DL 8.11.2011 i Comuni di Anzonico, Calpiogna, Campello, Cavagnago, Chironico, Faido,
 Mairengo e Osco sono stati aggregati in un nuovo Comune denominato Faido - BU 2011, 659.
-73
+75
 Denominazione modificata con DL 14.10.1940 - BU 1940, 301.
