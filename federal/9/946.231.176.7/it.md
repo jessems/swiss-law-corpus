@@ -4,8 +4,8 @@ sr: "946.231.176.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/121"
 title: "Ordinanza del 26 febbraio 2014 che istituisce provvedimenti nei confronti di talune persone originarie dell'Ucraina"
 lang: "it"
-version: "2014-02-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/121/20140228/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-121-20140228-it-pdf-a.pdf"
+version: "2014-03-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/121/20140310/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-121-20140310-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ di talune persone originarie dell’Ucraina
 
 946.231.176.7
 
-del 26 febbraio 2014 (Stato 28 febbraio 2014)
+del 26 febbraio 2014 (Stato 10 marzo 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 184 capoverso 3 della Costituzione federale1,
@@ -32,7 +32,7 @@ fisiche, delle imprese e delle organizzazioni menzionate nell’allegato sono bl
 2 D’intesa con gli uffici competenti della Segreteria di Stato dell’economia e del
 
 Dipartimento federale delle finanze (DFF), la Direzione del diritto internazionale
-pubblico (DDIP) del Dipartimento federale delle affari esteri (DFAE) può eccezionalmente autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali
+pubblico (DDIP) del Dipartimento federale degli affari esteri (DFAE) può eccezionalmente autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali
 bloccati, nonché la liberazione delle risorse economiche bloccate per tutelare interessi svizzeri o per prevenire casi di rigore.
 Art. 2
 
@@ -135,7 +135,7 @@ sino al 27 febbraio 2017.
 
 Commercio con l’estero
 
-Allegato
+Allegato3
 (art. 1 cpv. 1)
 
 Persone fisiche, imprese e organizzazioni alle quali si applicano
@@ -166,15 +166,20 @@ ex Ministro delle finanze
 Volodymyr Vasylovych KOZAK, nato il 9 agosto 1959,
 ex Ministro delle infrastrutture
 Olena Leonidivna LUKASH, nata il 12 novembre 1976, ex Ministro di giustizia
-Mykola Volodymyrovych PRYSYAZHNYUK, nato il 3 gennaio 1960,
-ex Ministro della politica agraria e dell’industria alimentare
+
+3
 
 4
+
+Aggiornato dal n. I dell’O del DFAE del 7 mar. 2014, in vigore dal 10 mar. 2014
+(RU 2014 635).
 
 Provvedimenti nei confronti di talune persone originarie dell’Ucraina. O
 
 946.231.176.7
 
+Mykola Volodymyrovych PRYSYAZHNYUK, nato il 3 gennaio 1960,
+ex Ministro della politica agraria e dell’industria alimentare
 Viktor Pavlovych PSHONKA, nato il 6 febbraio 1954, ex Procuratore generale
 Eduard Anatoliyovych STAVYTSKY, nato il 4 ottobre 1972,
 ex Ministro dell’energia e dell’industria del carbone
@@ -185,6 +190,26 @@ Oleksandr (Aleksandr) Serhiyovych YEFREMOV, nato il 22 agosto 1954,
 Capo del gruppo politico del partito delle Regioni
 Vitaliy Yuriyovych ZAKHARCHENKO, nato il 20 gennaio 1963,
 ex Ministro dell’interno
+Oleksii Mykolayovych Azarov,
+figlio dell’ex Primo Ministro Azarov
+Ihor Oleksandrovych Kalinin, nato il 28 dicembre 1959,
+ex Consigliere del Presidente dell’Ucraina
+Serhiy Vitaliyovych Kurchenko, nato il 21 settembre 1985,
+uomo d’affari
+Andriy Volodymyrovych Portnov, nato il 27 ottobre 1973,
+ex Consigliere del Presidente dell’Ucraina
+Artem Viktorovych Pshonka, nato il 19 marzo 1976,
+figlio dell’ex Procuratore generale, Vice Capo del gruppo parlamentare del Partito
+delle regioni alla Verkhovna Rada (Consiglio supremo) dell’Ucraina
+Viktor Ivanovych Ratushniak, nato il 16 ottobre 1959,
+ex Vice Ministro dell’interno
+Dmytro Volodymyrovych Tabachnyk, nato il 28 novembre 1963,
+ex Ministro dell’istruzione e della scienza
+Oleksandr Hryhorovych Yakymenko, nato il 22 dicembre 1964,
+ex Capo del servizio di sicurezza dell’Ucraina
+Viktor Viktorovych Yanukovych, nato il 16 luglio 1981,
+figlio dell’ex Presidente, Membro della Verkhovna Rada (Consiglio supremo)
+dell’Ucraina
 
 5
 
