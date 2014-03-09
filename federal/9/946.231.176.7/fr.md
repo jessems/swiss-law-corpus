@@ -4,8 +4,8 @@ sr: "946.231.176.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/121"
 title: "Ordonnance du 26 février 2014 instituant des mesures à l'encontre de certaines personnes originaires de l'Ukraine"
 lang: "fr"
-version: "2014-02-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/121/20140228/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-121-20140228-fr-pdf-a.pdf"
+version: "2014-03-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/121/20140310/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-121-20140310-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 instituant des mesures à l’encontre de certaines personnes
 originaires de l’Ukraine
-du 26 février 2014 (Etat le 28 février 2014)
+du 26 février 2014 (Etat le 10 mars 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 184, al. 3, de la Constitution1,
@@ -151,7 +151,7 @@ jusqu’au 27 février 2017.
 
 Commerce extérieur
 
-Annexe
+Annexe3
 (art. 1, al. 1)
 
 Personnes physiques, entreprises et entités soumises
@@ -181,15 +181,20 @@ Yuriy Volodymyrovych KOLOBOV, né le 8 avril 1973,
 ancien Ministre des finances
 Volodymyr Vasylovych KOZAK, né le 9 août 1959,
 ancien Ministre des infrastructures
-Olena Leonidivna LUKASH, née le 12 novembre 1976,
-ancienne Ministre de la justice
+
+3
 
 4
+
+Mise à jour selon le ch. I de l’O du DFAE du 7 mars 2014, en vigueur depuis le
+10 mars 2014 (RO 2014 635).
 
 Mesures à l’encontre de certaines personnes originaires de l’Ukraine. O
 
 946.231.176.7
 
+Olena Leonidivna LUKASH, née le 12 novembre 1976,
+ancienne Ministre de la justice
 Mykola Volodymyrovych PRYSYAZHNYUK, né le 3 janvier 1960,
 ancien Ministre de la politique agraire et de l’industrie alimentaire
 Viktor Pavlovych PSHONKA, né le 6 février 1954, ancien Procureur général
@@ -202,6 +207,26 @@ Oleksandr (Aleksandr) Serhiyovych YEFREMOV, né le 22 août 1954,
 Chef du groupe politique du parti des régions
 Vitaliy Yuriyovych ZAKHARCHENKO, né le 20 janvier 1963,
 ancien Ministre de l’intérieur
+Oleksii Mykolayovych AZAROV,
+fils de l’ancien premier ministre Azarov
+Ihor Oleksandrovych KALININ, né le 28 décembre 1959,
+ancien conseiller du président ukrainien
+Serhiy Vitaliyovych KURCHENKO, né le 21 septembre 1985,
+homme d’affaires
+Andriy Volodymyrovych PORTNOV, né le 27 octobre 1973,
+ancien conseiller du président ukrainien
+Artem Viktorovych PSHONKA, né le 19 mars 1976,
+fils de l’ancien procureur général, chef adjoint du groupe du Parti des régions
+à la Verkhovna Rada (Conseil suprême)
+Viktor Ivanovych RATUSHNIAK, né le 16 octobre 1959,
+ancien vice-ministre de l’intérieur
+Dmytro Volodymyrovych TABACHNYK, né le 28 novembre 1963,
+ancien ministre de l’éducation et des sciences
+Oleksandr Hryhorovych YAKYMENKO, né le 22 décembre 1964,
+ancien chef du service de sécurité de l’Ukraine
+Viktor Viktorovych YANUKOVYCH, né le 16 juillet 1981,
+fils de l’ex-président Yanukovitch; membre de la Verkhovna Rada
+(Conseil suprême)
 
 5
 
