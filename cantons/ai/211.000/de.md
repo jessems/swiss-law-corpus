@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "211.000"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/4935/de"
+version: "2014-03-11"
+source: "https://www.lexfind.ch/tolv/4936/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1349"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 1
 
 211.000
@@ -65,7 +65,7 @@ ZGB Art. 490 Abs. 1 Aufnahme des Inventars bei Nacherbeneinsetzung;
 
 Erbschaftsbehörde
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 211.000
 
@@ -164,7 +164,7 @@ Art. 287 Abs. 1 Genehmigung von Unterhaltsverträgen;
 Art. 298a Abs. 1 Neuregelung der elterlichen Sorge;
 Art. 309 Abs. 1 Ernennung des Beistandes;
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 3
 
 ZGB
@@ -250,7 +250,7 @@ diesem Titel die zuständige Behörde, Amtsstelle oder Ersatzpersonen in den Fä
 
 Standeskommission
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 211.000
 
@@ -308,7 +308,7 @@ Veröffentlichung
 Die durch das Zivilgesetzbuch vorgeschriebenen Veröffentlichungen erfolgen auf
 Kosten der Interessenten durch das von den zuständigen Behörden bezeichnete
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 5
 
 211.000
@@ -377,7 +377,7 @@ vom Grossen Rat zu Körperschaften des öffentlichen Rechts erklärt werden.
 Entstehen der
 Körperschaft
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 211.000
 
@@ -439,7 +439,7 @@ Wohn- und Pflegeeinrichtungen
 Wohn- und Pflegeeinrichtungen, in denen urteilsunfähige Personen betreut werden,
 unterstehen der Aufsicht des Gesundheits- und Sozialdepartements, soweit die Aufsicht nicht bereits anderweitig gewährleistet ist.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 7
 
 211.000
@@ -501,7 +501,7 @@ Erwachsenenschutzbehörde zuzustellen.
 
 Ärztliche Einweisung
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 211.000
 
@@ -555,7 +555,7 @@ und die Befolgung der ambulanten Massnahmen zu kontrollieren.
 
 Ambulante Massnahmen können Teil der Nachbetreuung sein.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 9
 
 211.000
@@ -629,7 +629,7 @@ sie mit dem Grundstück verbunden bleiben, Bestandteile desselben (Art. 642 ZGB)
 Bestandteile und
 Zugehör
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 211.000
 
@@ -675,23 +675,22 @@ Einseitige Ablösung von Grundpfandrechten
 
 1
 
+Gesetzliche
+Grundpfandrechte
+
+1
+
 Die Vorschriften des ZGB betreffend die einseitige Ablösung von Grundpfandverschreibungen (Art. 828 bis Art. 830 ZGB) sind anwendbar.
 2
 
 Der Betrag der Ablösungssumme kann auf das Begehren sämtlicher Gläubiger
 durch amtliche Schätzung festgestellt werden (Art. 830 ZGB).
 Art. 38
-
-Gesetzliche
-Grundpfandrechte
-
-1
-
 Ein gesetzliches Grundpfandrecht, und zwar ohne Eintragung ins Grundbuch, besteht:
 a) allen anderen Pfandrechten vorangehend zugunsten der Grundstückgewinnund Handänderungssteuern, ferner für die Perimeterbeiträge an die durch den
 Staat ausgeführten Flusskorrektionen sowie für die durch den Bezirksrat ersatzweise veranlassten Wegreparaturen;
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 11
 
 b)
@@ -760,7 +759,7 @@ werden muss.
 Ablagerungen
 und Fahrnisbauten
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 211.000
 
@@ -822,7 +821,7 @@ Allgemein
 
 Wenn durch Aufhebung einer öffentlichen Strasse einem Grundstück der Weg entzogen wird, so behält dasselbe das nötige Wegrecht über die verlassene Wegstre-
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 13
 
 211.000
@@ -886,7 +885,7 @@ Das Winterfahrrecht erstreckt sich bei Abgang besonderer Verträge vom 23. Oktob
 Winterfahrrecht:
 a. Allgemein
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 211.000
 
@@ -956,7 +955,7 @@ nötigenfalls auf Kosten derselben die erforderlichen Anordnungen zu treffen.
 Der Besitzer einer im Winter bewohnten Liegenschaft ist pflichtig, unter normalen
 Witterungsverhältnissen für die Offenhaltung der Kirchen- und Schulwege zu sorgen. Diesbezügliche Klagen sind beim Bezirksrat anzubringen.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 15
 
 211.000
@@ -1032,7 +1031,7 @@ zwei Meter sind, an die Grenze gestellt werden.
 
 Abstandsvorschriften
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 211.000
 
@@ -1095,7 +1094,7 @@ dass die Besitzer unterhalb liegender Grundstücke dadurch nicht geschädigt wer
 
 Für Grenzgewässer bleiben die Rechte der angrenzenden Kantone vorbehalten.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 17
 
 211.000
@@ -1157,7 +1156,7 @@ Ufer Einfluss haben, bedürfen der Bewilligung der Standeskommission.
 Anlagen und
 Konzessionen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 211.000
 
@@ -1222,7 +1221,7 @@ Die Standeskommission kann die Erlaubnis zum Beginn der Bauarbeiten von der
 Vorlage und Genehmigung technischer Detailpläne und eines Finanzausweises
 abhängig machen.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 19
 
 211.000
@@ -1286,7 +1285,7 @@ Die Zahlungsfrist beginnt mit der Inbetriebsetzung des Werks.
 
 Wasserzins
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 211.000
 
@@ -1363,7 +1362,7 @@ Die Gebühren für Beurkundungen und für Eintragungen in das Grundbuch werden
 nach Aufwand oder im Verhältnis zum Handänderungswert bzw. zur Pfandsumme
 des zu Grunde liegenden Rechtsgeschäftes erhoben.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 21
 
 211.000
@@ -1432,7 +1431,7 @@ Die Animierung der Käuferschaft durch die unentgeltliche Abgabe alkoholischer G
 
 Animierung
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 211.000
 
@@ -1486,7 +1485,7 @@ Der Grosse Rat ist ermächtigt, auch vor Einführung des Grundbuches die Eintrag
 
 Der Grosse Rat kann anordnen, dass das Grundbuch über die elektronische Datenverarbeitung geführt wird. Die technischen Einzelheiten regelt er in einer Verordnung und legt im Rahmen der bundesrechtlichen Vorschriften die Zugriffsberechtigung fest.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 23
 
 211.000
@@ -1525,77 +1524,13 @@ aufgehoben, insbesondere das Einführungsgesetz zum Schweizerischen Zivilgesetzb
 
 Aufhebung bisherigen Rechts
 
-Art. 101
-1.
-
-Das Verwaltungsverfahrensgesetz (VerwVG) vom 30. April 2000 wird geändert:
-
-1.1
-
-In Art. 13 wird ein Abs. 2 eingefügt, die bisherige Bestimmung wird zu Abs. 1:
-2
-Die Behörde kann die Durchführung von Beweisverfahren durch einen
-Ausschuss, ein einzelnes Mitglied oder einen Angestellten vornehmen lassen.
-
-1.2
-
-Art. 20 Abs. 3 lautet neu:
-3
-Zikularbeschlüsse sind zulässig.
-
-2.
-
-Das Einführungsgesetz zur Schweizerischen Zivilprozessordnung (EG ZPO)
-vom 25. April 2010 wird geändert:
-
-2.1
-
-Art. 4 Abs. 1 Ziff. 1 lautet neu:
-1. im summarischen Verfahren (Art. 248 ff. und Art. 335 ff. ZPO);
-
-Änderung bestehenden Rechts
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-
-211.000
-
-24
-
-2.2
-
-Art. 5 lautet neu:
-Bezirksgerichtliche Kommission
-Die bezirksgerichtliche Kommission in Zivilsachen entscheidet erstinstanzlich im vereinfachten Verfahren (Art. 243 ff. ZPO), soweit nicht der Bezirksgerichtspräsident zuständig ist.
-
-2.3
-
-Art. 7 lautet neu:
-Kantonsgerichtspräsident
-Der Kantonsgerichtspräsident ist:
-1. zuständig für summarische Verfahren vor Kantonsgericht (Art. 248 lit. ad ZPO);
-2. Rechtsmittelinstanz gegen Entscheide des Bezirksgerichtspräsidenten
-und der Schlichtungsbehörden (Art. 308 ff. ZPO und Art. 319 ff. ZPO);
-3. einzige Instanz am Sitz des Schiedsgerichts (Art. 356 Abs. 2 ZPO);
-4. Zentralbehörde für die internationale Rechtshilfe in Zivilsachen.
-
-2.4
-
-Art. 8 lautet neu:
-Kantonsgericht (Kommission für allgemeine Beschwerden)
-Die Kommission für allgemeine Beschwerden ist:
-1. einzige kantonale Instanz über Beschwerden im Sinne von Art. 10 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 29. April
-2012 (EG ZGB);
-2. Rechtsmittelinstanz gegen erstinstanzliche Verfügungen des Kantonsgerichtspräsidenten (Art. 319 ZPO);
-3. Rechtsmittelinstanz gegen Entscheide der bezirksgerichtlichen Kommissionen (Art. 308 ff. und Art. 319 ff. ZPO).
-
-3.
-
-Die Standeskommission hebt Art. 101 EG ZGB nach Vollzug der Anpassungen im VerwVG und im EG ZPO auf.
+Art. 1011
 Art. 102
-
-Inkrafttreten
-
 Dieses Gesetz tritt, unter Vorbehalt der Genehmigung von Art. 6 Abs. 1 al. 11 und
 Art. 97 Abs. 1 durch das Eidgenössische Justiz- und Polizeidepartement, nach Annahme durch die Landsgemeinde am 1. Januar 2013 in Kraft.
 
 Vom Eidg. Justiz- und Polizeidepartement am 11. Juli 2012 genehmigt.
+
+1 Aufgehoben durch StKB vom 11. März 2014.
+
+Inkrafttreten
