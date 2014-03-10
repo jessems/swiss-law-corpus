@@ -4,8 +4,8 @@ sr: "0.946.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/19"
 title: "Convenzione regionale del 15 giugno 2011 sulle norme di origine preferenziali paneuromediterranee (con all.)"
 lang: "it"
-version: "2014-01-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/19/20140120/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-19-20140120-it-pdf-a.pdf"
+version: "2014-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/19/20140311/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-19-20140311-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Conclusa a Bruxelles il 15 giugno 2011
 Strumento di accettazione depositato dalla Svizzera il 28 novembre 2011
 Entrata in vigore per la Svizzera il 1° gennaio 2012
 
-(Stato 20 gennaio 2014)
+(Stato 11 marzo 2014)
 
 L’Unione europea,
 l’Islanda,
@@ -860,13 +860,13 @@ h)
 
 la sbucciatura, la snocciolatura, la sgusciatura di frutta, frutta a guscio e verdura;
 
-i)
-
-l’affilatura, la semplice macinatura o il semplice taglio;
-
 Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
+
+i)9
+
+l’affilatura, la semplice levigatura o il semplice taglio;
 
 j)
 
@@ -931,14 +931,19 @@ Accessori, pezzi di ricambio e utensili
 
 Gli accessori, i pezzi di ricambio e gli utensili che vengono consegnati con
 un’attrezzatura, una macchina, un apparecchio o un veicolo, che fanno parte del suo
-normale equipaggiamento e sono inclusi nel suo prezzo o per i quali non viene
-emessa una fattura distinta, si considerano un tutto unico con l’attrezzatura, la macchina, l’apparecchio o il veicolo in questione.
+9
+
+Correzione dell’11 mar. 2014 (RU 2014 599).
+
 15
 
 0.946.31
-Art. 9
 
 Commercio con l’estero
+
+normale equipaggiamento e sono inclusi nel suo prezzo o per i quali non viene
+emessa una fattura distinta, si considerano un tutto unico con l’attrezzatura, la macchina, l’apparecchio o il veicolo in questione.
+Art. 9
 
 Assortimenti
 
@@ -993,18 +998,19 @@ questione o nel corso dell’esportazione.
 3. L’acquisizione del carattere di prodotto originario in conformità alle condizioni
 enunciate al titolo II non è condizionata da una lavorazione o trasformazione effettuata al di fuori della Parte contraente esportatrice sui materiali esportati da
 quest’ultima e successivamente reimportati, purché:
-a)
 
 16
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
+
+0.946.31
+
+a)
 
 i suddetti materiali siano interamente ottenuti nella Parte contraente esportatrice o siano stati sottoposti a una lavorazione o trasformazione che vanno
 oltre le operazioni di cui all’articolo 6 prima della loro esportazione; e
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
-
 b)
-
-0.946.31
 
 si possa dimostrare alle autorità doganali che:
 i) le merci reimportate derivano dalla lavorazione o dalla trasformazione
@@ -1040,16 +1046,17 @@ cui è in vigore il cumulo ai sensi dell’articolo 3. Tuttavia, il trasporto de
 una sola spedizione non frazionata può effettuarsi con attraversamento di altri territori, all’occorrenza con trasbordo o deposito temporaneo in tali territori, a condizione che i prodotti rimangano sotto la sorveglianza delle autorità doganali del Paese
 di transito o di deposito e non vi subiscano altre operazioni a parte lo scarico e il
 ricarico o le operazioni destinate a garantirne la conservazione in buono stato.
-I prodotti originari possono essere trasportati mediante tubazioni attraverso territori
-diversi da quelli delle Parti contraenti che fungono da esportatore e importatore.
-2. La prova che sono state soddisfatte le condizioni di cui al paragrafo 1 è fornita
-alle autorità doganali della Parte contraente importatrice presentando:
+
 17
 
 0.946.31
 
 Commercio con l’estero
 
+I prodotti originari possono essere trasportati mediante tubazioni attraverso territori
+diversi da quelli delle Parti contraenti che fungono da esportatore e importatore.
+2. La prova che sono state soddisfatte le condizioni di cui al paragrafo 1 è fornita
+alle autorità doganali della Parte contraente importatrice presentando:
 a)
 
 un titolo di trasporto unico per il passaggio dalla Parte contraente esportatrice fino all’uscita dal Paese di transito; o
@@ -1104,6 +1111,12 @@ analoghe di natura commerciale, industriale, agricola o artigianale, diverse da 
 organizzate a fini privati in negozi o locali commerciali per la vendita di prodotti
 stranieri, durante le quali i prodotti rimangono sotto il controllo della dogana.
 
+18
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
+
+0.946.31
+
 Titolo IV
 Restituzione o esenzione
 Art. 14
@@ -1112,12 +1125,6 @@ Divieto di restituzione dei dazi doganali o di esenzione da tali dazi
 
 1. I materiali non originari utilizzati nella fabbricazione di prodotti originari di una
 Parte contraente per i quali viene rilasciata o compilata una prova dell’origine in
-18
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
-
-0.946.31
-
 base alle disposizioni del titolo V non sono soggetti, nella Parte contraente esportatrice, ad alcun tipo di restituzione dei dazi doganali o di esenzione da tali dazi.
 2. Il divieto di cui al paragrafo 1 si applica a tutti gli accordi relativi a rimborsi,
 sgravi o mancati pagamenti, parziali o totali, di dazi doganali o oneri di effetto
@@ -1154,6 +1161,13 @@ materiali originari di una delle altre Parti contraenti di cui all’articolo 3.
 per i prodotti che rientrano nei capitoli 1–24 del sistema armonizzato, la restituzione
 o l’esenzione per i dazi doganali o per gli oneri di effetto equivalente applicabili ai
 materiali non originari utilizzati nella fabbricazione dei prodotti originari in conformità delle seguenti disposizioni:
+
+19
+
+0.946.31
+
+Commercio con l’estero
+
 a)
 
 è prelevato un dazio doganale applicando un’aliquota del 4 per cento per i
@@ -1164,12 +1178,6 @@ b)
 
 è prelevato un dazio doganale applicando un’aliquota del 8 per cento per i
 prodotti dei capitoli 50–63 del sistema armonizzato, oppure un’eventuale aliquota meno elevata in vigore nella Parte contraente esportatrice.
-
-19
-
-0.946.31
-
-Commercio con l’estero
 
 Le disposizioni del presente paragrafo non sono applicate dalle Parti contraenti
 elencate nell’allegato V.
@@ -1214,6 +1222,13 @@ delle merci EUR.1 o EUR-MED
 autorità doganali della Parte contraente esportatrice su richiesta scritta compilata
 dall’esportatore o, sotto la responsabilità di quest’ultimo, dal suo rappresentante
 autorizzato.
+
+20
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
+
+0.946.31
+
 2. A tale scopo l’esportatore o il suo rappresentante autorizzato compila il certificato di circolazione delle merci EUR.1 o EUR-MED e il formulario di domanda, i
 cui facsimile figurano negli allegati IIIa e IIIb. Detti formulari sono compilati in una
 delle lingue in cui è redatto l’accordo pertinente e conformemente alle disposizioni
@@ -1222,12 +1237,6 @@ sono scritti con inchiostro e in stampatello. La descrizione dei prodotti è red
 nell’apposita casella senza spaziature tra le righe. Se lo spazio della casella non è
 completamente utilizzato, si traccia una linea orizzontale sotto l’ultima riga e si
 sbarra la parte non riempita.
-20
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
-
-0.946.31
-
 3. L’esportatore che chiede il rilascio di un certificato di circolazione delle merci
 EUR.1 o EUR-MED è pronto a presentare in qualsiasi momento, su richiesta delle
 autorità doganali della Parte contraente esportatrice in cui viene rilasciato il certificato di circolazione EUR.1 o EUR-MED, tutti i documenti atti a comprovare il
@@ -1259,28 +1268,24 @@ i) i prodotti in questione possono essere considerati prodotti originari della P
 senza applicazione del cumulo con i materiali originari di una delle altre Parti contraenti, e soddisfano gli altri obblighi della presente Convenzione, oppure
 ii) i prodotti in questione possono essere considerati originari di una delle
 altre Parti contraenti di cui all’articolo 3 con cui si applica il cumulo,
-senza applicazione del cumulo con i materiali originari di una delle Parti contraenti di cui all’articolo 3, e soddisfano gli altri obblighi della
+senza applicazione del cumulo con i materiali originari di una delle Par21
+
+0.946.31
+
+Commercio con l’estero
+
+ti contraenti di cui all’articolo 3, e soddisfano gli altri obblighi della
 presente Convenzione, purché nel Paese di origine siano stati rilasciati
 un certificato EUR-MED o una dichiarazione di origine EUR-MED;
-
 c)
 
 se i prodotti sono esportati da una delle Parti contraenti di cui all’articolo 3,
 paragrafo 2, in una delle Parti contraenti di cui all’articolo 3, paragrafo 2, e
 i) i prodotti in questione possono essere considerati originari della Parte
 contraente esportatrice o della Parte contraente importatrice, senza applicazione del cumulo con i materiali originari di una delle altre Parti
-
-21
-
-0.946.31
-
-ii)
-
-Commercio con l’estero
-
 contraenti, e soddisfano gli altri obblighi della presente Convenzione,
 oppure
-i prodotti in questione possono essere considerati originari di una delle
+ii) i prodotti in questione possono essere considerati originari di una delle
 altre Parti contraenti di cui all’articolo 3 con cui si applica il cumulo,
 senza applicazione del cumulo con i materiali originari di una delle Parti contraenti di cui all’articolo 3, e soddisfano gli altri obblighi della
 presente Convenzione, purché nel Paese di origine siano stati rilasciati
@@ -1317,22 +1322,23 @@ Parti contraenti di cui all’articolo 3, paragrafo 1, e
 i) è stato applicato il cumulo con i materiali originari di almeno una delle
 altre Parti contraenti di cui all’articolo 3, a condizione che un certificato
 EUR-MED o una dichiarazione di origine EUR-MED siano stati rilasciati nel Paese di origine, oppure
-ii) i prodotti possono essere utilizzati nella Parte contraente importatrice
-come materiali nell’ambito del cumulo per la fabbricazione di prodotti
-da esportare dalla Parte contraente importatrice in una delle altre Parti
-contraenti di cui all’articolo 3, oppure
-iii) i prodotti possono essere riesportati dalla Parte contraente importatrice
-in una delle Parti contraenti di cui all’articolo 3;
-
-c)
-
-se i prodotti sono esportati da una delle Parti contraenti di cui all’articolo 3,
-paragrafo 2, in una delle Parti contraenti di cui all’articolo 3, paragrafo 2, e:
 
 Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
 
+ii)
+
+i prodotti possono essere utilizzati nella Parte contraente importatrice
+come materiali nell’ambito del cumulo per la fabbricazione di prodotti
+da esportare dalla Parte contraente importatrice in una delle altre Parti
+contraenti di cui all’articolo 3, oppure
+iii) i prodotti possono essere riesportati dalla Parte contraente importatrice
+in una delle Parti contraenti di cui all’articolo 3;
+c)
+
+se i prodotti sono esportati da una delle Parti contraenti di cui all’articolo 3,
+paragrafo 2, in una delle Parti contraenti di cui all’articolo 3, paragrafo 2, e:
 i)
 
 è stato applicato il cumulo con i materiali originari di almeno una delle
@@ -1365,7 +1371,13 @@ nella casella 11 del certificato.
 9. Il certificato di circolazione delle merci EUR.1 o EUR-MED è rilasciato dalle
 autorità doganali e tenuto a disposizione dell’esportatore dal momento in cui
 l’esportazione ha effettivamente luogo o è assicurata.
+
+23
+
+0.946.31
 Art. 17
+
+Commercio con l’estero
 
 Rilascio a posteriori dei certificati di circolazione
 delle merci EUR.1 o EUR-MED
@@ -1382,11 +1394,6 @@ b)
 viene fornita alle autorità doganali la prova soddisfacente che un certificato
 di circolazione delle merci EUR.1 o EUR-MED è stato rilasciato, ma non è
 stato accettato all’importazione per motivi tecnici.
-23
-
-0.946.31
-
-Commercio con l’estero
 
 2. Fatto salvo l’articolo 16, paragrafo 9, un certificato di circolazione delle merci
 EUR-MED può essere rilasciato dopo l’esportazione dei prodotti cui si riferisce e
@@ -1415,6 +1422,13 @@ rilasciato un duplicato, compilato sulla base dei documenti d’esportazione in 
 possesso.
 2. I duplicati così rilasciati devono recare la seguente dicitura in inglese:
 «DUPLICATE».
+
+24
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
+
+0.946.31
+
 3. La dicitura di cui al paragrafo 2 figura nella casella 7 del duplicato del certificato
 di circolazione delle merci EUR.1 o EUR-MED.
 4. Il duplicato, sul quale figura la data di rilascio del certificato di circolazione delle
@@ -1427,12 +1441,6 @@ compilata in precedenza
 
 Se i prodotti originari sono posti sotto il controllo di un ufficio doganale in una Parte
 contraente, si può sostituire l’originale della prova dell’origine con uno o più certificati di circolazione delle merci EUR.1 o EUR-MED al fine di inviare tutti i prodotti,
-24
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
-
-0.946.31
-
 o parte di essi, altrove in tale Parte contraente. I certificati di circolazione delle
 merci EUR.1 o EUR-MED sostitutivi sono rilasciati dall’ufficio doganale sotto il cui
 controllo sono posti i prodotti.
@@ -1469,29 +1477,28 @@ a)
 
 da un esportatore autorizzato ai sensi dell’articolo 22; oppure
 
+25
+
+0.946.31
 b)
+
+Commercio con l’estero
 
 da qualsiasi esportatore per qualsiasi spedizione consistente in uno o più colli contenenti prodotti originari il cui valore totale non superi 6000 EUR.
 
 2. Fatto salvo il paragrafo 3, una dichiarazione di origine può essere compilata nei
 seguenti casi:
+
+26
+
 a)
 
 se i prodotti sono esportati da una delle Parti contraenti di cui all’articolo 3,
 paragrafo 1, in una delle altre Parti contraenti di cui all’articolo 3, paragrafo 1, e:
 i) i prodotti in questione possono essere considerati originari della Parte
 contraente esportatrice, della Parte contraente importatrice o di una delle altre Parti contraenti di cui all’articolo 3, paragrafo 1, con cui si applica il cumulo, senza applicazione del cumulo con i materiali originari
-
-25
-
-0.946.31
-
-ii)
-
-Commercio con l’estero
-
 di una delle Parti contraenti di cui all’articolo 3, paragrafo 2, e soddisfano gli altri obblighi della presente Convenzione, oppure
-i prodotti in questione possono essere considerati originari di una delle
+ii) i prodotti in questione possono essere considerati originari di una delle
 Parti contraenti di cui all’articolo 3, paragrafo 2, con cui si applica il
 cumulo, senza applicazione del cumulo con i materiali originari di una
 delle Parti contraenti di cui all’articolo 3, e soddisfano gli altri obblighi
@@ -1523,28 +1530,24 @@ contraenti, e soddisfano gli altri obblighi della presente Convenzione,
 oppure
 ii) i prodotti in questione possono essere considerati originari di una delle
 altre Parti contraenti di cui all’articolo 3 con cui si applica il cumulo,
-senza applicazione del cumulo con i materiali originari di una delle Parti contraenti di cui all’articolo 3, e soddisfano gli altri obblighi della
+senza applicazione del cumulo con i materiali originari di una delle Par-
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
+
+0.946.31
+
+ti contraenti di cui all’articolo 3, e soddisfano gli altri obblighi della
 presente Convenzione, purché nel Paese di origine siano stati rilasciati
 un certificato EUR-MED o una dichiarazione di origine EUR-MED.
-
 3. La dichiarazione di origine EUR-MED può essere compilata se i prodotti in
 questione possono essere considerati originari della Parte contraente esportatrice,
 della Parte contraente importatrice o di una delle altre Parti contraenti di cui
 all’articolo 3 con le quali si applica il cumulo e soddisfano gli obblighi della presente Convenzione, nei seguenti casi:
 a)
 
-26
-
 se i prodotti sono esportati da una delle Parti contraenti di cui all’articolo 3,
 paragrafo 1, in una delle altre Parti contraenti di cui all’articolo 3, paragrafo 1, e
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
-
-0.946.31
-
-i)
-
-è stato applicato il cumulo con i materiali originari di almeno una delle
+i) è stato applicato il cumulo con i materiali originari di almeno una delle
 Parti contraenti di cui all’articolo 3, paragrafo 2, a condizione che un
 certificato EUR-MED o una dichiarazione di origine EUR-MED siano
 stati rilasciati nel Paese di origine, oppure
@@ -1553,6 +1556,7 @@ come materiali nell’ambito del cumulo per la fabbricazione di prodotti
 da esportare dalla Parte contraente importatrice in una delle Parti contraenti di cui all’articolo 3, paragrafo 2, oppure
 iii) prodotti possono essere riesportati dalla Parte contraente importatrice in
 una delle Parti contraenti di cui all’articolo 3, paragrafo 2;
+
 b)
 
 se i prodotti sono esportati da una delle Parti contraenti di cui all’articolo 3,
@@ -1578,11 +1582,17 @@ altre Parti contraenti di cui all’articolo 3, a condizione che un certificato
 EUR-MED o una dichiarazione di origine EUR-MED siano stati rilasciati nel Paese di origine, oppure
 ii) i prodotti possono essere utilizzati nella Parte contraente importatrice
 come materiali nell’ambito del cumulo per la fabbricazione di prodotti
+
+27
+
+0.946.31
+
+Commercio con l’estero
+
 da esportare dalla Parte contraente importatrice in una delle altre Parti
 contraenti di cui all’articolo 3, oppure
 iii) i prodotti possono essere riesportati dalla Parte contraente importatrice
 in una delle Parti contraenti di cui all’articolo 3.
-
 4. Le dichiarazioni di origine EUR-MED contengono una delle seguenti menzioni
 in inglese:
 a)
@@ -1591,12 +1601,7 @@ se il carattere originario è stato ottenuto applicando il cumulo con i material
 originari di almeno una delle Parti contraenti:
 «CUMULATION APPLIED WITH … (nome del Paese/dei Paesi)»
 
-27
-
-0.946.31
 b)
-
-Commercio con l’estero
 
 se il carattere originario è stato ottenuto senza applicare il cumulo con i materiali originari di almeno una delle Parti contraenti:
 «NO CUMULATION APPLIED».
@@ -1632,13 +1637,6 @@ qualsiasi esportatore (in appresso denominato «esportatore autorizzato»), che 
 frequenti spedizioni di prodotti in conformità della presente Convenzione a compilare dichiarazioni di origine o dichiarazioni di origine EUR-MED indipendentemente
 dal valore dei prodotti in questione. L’esportatore che richiede tale autorizzazione
 offre alle autorità doganali soddisfacenti garanzie per l’accertamento del carattere
-originario dei prodotti e per quanto riguarda l’osservanza degli altri obblighi della
-presente Convenzione.
-2. Le autorità doganali possono conferire lo status di esportatore autorizzato alle
-condizioni che considerano appropriate.
-3. Le autorità doganali attribuiscono all’esportatore autorizzato un numero di autorizzazione doganale da riportare sulla dichiarazione di origine o sulla dichiarazione
-di origine EUR-MED.
-4. Le autorità doganali controllano l’uso dell’autorizzazione da parte dell’esportatore autorizzato.
 
 28
 
@@ -1646,6 +1644,13 @@ Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
 
+originario dei prodotti e per quanto riguarda l’osservanza degli altri obblighi della
+presente Convenzione.
+2. Le autorità doganali possono conferire lo status di esportatore autorizzato alle
+condizioni che considerano appropriate.
+3. Le autorità doganali attribuiscono all’esportatore autorizzato un numero di autorizzazione doganale da riportare sulla dichiarazione di origine o sulla dichiarazione
+di origine EUR-MED.
+4. Le autorità doganali controllano l’uso dell’autorizzazione da parte dell’esportatore autorizzato.
 5. Le autorità doganali possono ritirare l’autorizzazione in qualsiasi momento. Esse
 lo faranno se l’esportatore autorizzato non offre più le garanzie di cui al paragrafo 1,
 non soddisfa più le condizioni di cui al paragrafo 2 o fa comunque un uso scorretto
@@ -1682,7 +1687,13 @@ lettera a), del sistema armonizzato, di cui alle sezioni XVI e XVII o alle voci 
 7308 e 9406 del sistema armonizzato, per tali prodotti viene presentata alle autorità
 doganali un’unica prova dell’origine al momento dell’importazione della prima
 spedizione parziale.
+
+29
+
+0.946.31
 Art. 26
+
+Commercio con l’estero
 
 Esonero dalla prova dell’origine
 
@@ -1692,13 +1703,6 @@ nei bagagli personali dei viaggiatori, purché si tratti di importazioni prive d
 della presente Convenzione e laddove non sussistano dubbi circa la veridicità di tale
 dichiarazione. Nel caso di prodotti spediti per posta, detta dichiarazione può essere
 effettuata sulla dichiarazione in dogana CN22/CN23 o su un foglio a essa allegato.
-
-29
-
-0.946.31
-
-Commercio con l’estero
-
 2. Si considerano prive di qualsiasi carattere commerciale le importazioni che
 presentano un carattere occasionale e riguardano esclusivamente prodotti riservati
 all’uso personale dei destinatari, dei viaggiatori o dei loro familiari quando, per loro
@@ -1713,6 +1717,9 @@ Documenti giustificativi
 I documenti di cui all’articolo 16, paragrafo 3, e all’articolo 21, paragrafo 5, utilizzati per provare che i prodotti coperti da un certificato di circolazione EUR.1 o EURMED o da una dichiarazione di origine o da una dichiarazione di origine EUR-MED
 possono essere considerati prodotti originari di una Parte contraente e soddisfano gli
 altri obblighi della presente Convenzione, possono consistere, tra l’altro, in:
+
+30
+
 1)
 
 una prova diretta delle operazioni effettuate dall’esportatore o dal fornitore
@@ -1741,7 +1748,11 @@ prove sufficienti relative alla lavorazione o alla trasformazione effettuata al
 di fuori della Parte contraente interessata in applicazione dell’articolo 11 da
 cui risulti che sono stati soddisfatti gli obblighi di tale articolo.
 
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
+
 Art. 28
+
+0.946.31
 
 Conservazione delle prove dell’origine e dei documenti giustificativi
 
@@ -1752,13 +1763,6 @@ paragrafo 3.
 origine EUR-MED conserva per almeno tre anni una copia di tale dichiarazione e i
 documenti di cui all’articolo 21, paragrafo 5.
 3. Le autorità doganali della Parte contraente esportatrice che rilasciano un certificato di circolazione EUR.1 o EUR-MED conservano per almeno tre anni il formulario di domanda di cui all’articolo 16, paragrafo 2.
-
-30
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
-
-0.946.31
-
 4. Le autorità doganali della Parte contraente importatrice conservano per almeno
 tre anni i certificati di circolazione EUR.1 e EUR-MED, le dichiarazioni di origine e
 le dichiarazioni di origine EUR-MED loro presentati.
@@ -1790,17 +1794,17 @@ conversione nella moneta nazionale di un importo espresso in euro. L’importo
 arrotondato non può differire di più del 5 per cento dal risultato della conversione.
 Un Paese può lasciare invariato il controvalore nella moneta nazionale di un importo
 espresso in euro purché, all’atto dell’adeguamento annuale di cui al paragrafo 3, la
-conversione dell’importo, prima di qualsiasi arrotondamento, si traduca in un aumento inferiore al 15 per cento del controvalore in moneta nazionale. Il controvalore
-in moneta nazionale può restare invariato se la conversione dà luogo a una diminuzione del controvalore stesso.
-5. Gli importi espressi in euro sono riveduti dal comitato misto su richiesta di una
-qualsiasi Parte contraente. Nel procedere a detta revisione il comitato misto tiene
-conto dell’opportunità di preservare in termini reali gli effetti dei valori limite stabiliti. A tal fine esso può decidere di modificare gli importi espressi in euro.
-
-31
+conversione dell’importo, prima di qualsiasi arrotondamento, si traduca in un au31
 
 0.946.31
 
 Commercio con l’estero
+
+mento inferiore al 15 per cento del controvalore in moneta nazionale. Il controvalore
+in moneta nazionale può restare invariato se la conversione dà luogo a una diminuzione del controvalore stesso.
+5. Gli importi espressi in euro sono riveduti dal comitato misto su richiesta di una
+qualsiasi Parte contraente. Nel procedere a detta revisione il comitato misto tiene
+conto dell’opportunità di preservare in termini reali gli effetti dei valori limite stabiliti. A tal fine esso può decidere di modificare gli importi espressi in euro.
 
 Titolo VI
 Metodi di cooperazione amministrativa
@@ -1835,6 +1839,13 @@ A tal fine esse hanno la facoltà di richiedere qualsiasi prova e di procedere a
 opportune.
 4. Se le autorità doganali della Parte contraente importatrice decidono di sospendere
 la concessione del trattamento preferenziale ai prodotti in questione in attesa dei
+
+32
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
+
+0.946.31
+
 risultati del controllo, esse offrono all’importatore la possibilità di svincolare i
 prodotti, riservandosi di applicare le misure cautelari ritenute necessarie.
 5. I risultati del controllo sono comunicati al più presto alle autorità doganali che lo
@@ -1844,12 +1855,6 @@ Parti contraenti e se soddisfino gli altri obblighi della presente Convenzione.
 6. Qualora, in caso di ragionevole dubbio, non sia pervenuta alcuna risposta entro
 dieci mesi dalla data della richiesta di controllo o qualora la risposta non contenga
 informazioni sufficienti per determinare l’autenticità del documento in questione o
-32
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
-
-0.946.31
-
 l’effettiva origine dei prodotti, le autorità doganali che hanno richiesto il controllo li
 escludono dal trattamento preferenziale, salvo circostanze eccezionali.
 Art. 33

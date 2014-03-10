@@ -4,8 +4,8 @@ sr: "0.946.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/19"
 title: "Regionales Übereinkommen vom 15. Juni 2011 über Pan-Europa-Mittelmeer-Präferenzursprungsregeln (mit Anlagen)"
 lang: "de"
-version: "2014-01-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/19/20140120/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-19-20140120-de-pdf-a.pdf"
+version: "2014-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/19/20140311/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-19-20140311-de-pdf-a.pdf"
 format: "pdf"
 ---
 
