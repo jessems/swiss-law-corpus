@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "700.010"
 title: "Verordnung zum Baugesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/4272/de"
+version: "2014-03-11"
+source: "https://www.lexfind.ch/tolv/4275/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1220"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 1
 
 700.010
@@ -72,7 +72,7 @@ Auf den Erlass eines Reglementes kann in Ausnahmefällen verzichtet werden.
 
 Form
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 700.010
 
@@ -142,7 +142,7 @@ c) Legehennenhaltung
 1'000 Tiere
 18'000 Tiere
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 700.010
 
@@ -208,7 +208,7 @@ sinngemäss.
 Erschliessungsbeiträge und
 Gebühren
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 700.010
 
@@ -269,7 +269,7 @@ die Landumlegung (Neuzuteilung der Parzellen, Bereinigung der beschränkten ding
 die Eintragung im Grundbuch dürfen keine Gebühren erhoben werden. Vorbehalten
 bleibt der Entscheid über Entschädigungen und Verfahrenskosten.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 5
 
 700.010
@@ -323,7 +323,7 @@ d) die Höhe der Verfahrenskosten und ihre Verteilung auf die Beteiligten und in
 Darstellung und
 Inhalt
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 700.010
 
@@ -376,7 +376,7 @@ Quartierplan
 
 Bei einer Landumlegung oder Grenzbereinigung, die mit keinem Quartierplan verbunden sind, gelten die Art. 13 ff. dieser Verordnung, soweit sie sich mit der Landumlegung oder Grenzbereinigung befassen, sinngemäss.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 7
 
 700.010
@@ -439,7 +439,7 @@ Zulässigkeit von
 Anschriften und
 Reklamen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 700.010
 
@@ -504,7 +504,7 @@ Beim Neubau von gemeinsamen Aussenanlagen mehrerer Wohnbauten ist sicher
 zu stellen, dass Verbindungswege sowie der Zugang zu Einrichtungen wie Sandkästen und Grillstellen im Bedarfsfall behindertengerecht angepasst werden können,
 soweit dies auf Grund der topographischen Verhältnisse nicht zu einem unverhältnismässigen Aufwand führt.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 9
 
 700.010
@@ -569,7 +569,7 @@ nach der Strassengesetzgebung.
 
 Terrainveränderungen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 700.010
 
@@ -630,7 +630,7 @@ insbesondere bezüglich der Beschränkung der Zahl der Abstellplätze für Perso
 
 Sofern die Bezirke im Baureglement nichts anderes festlegen, gelten als Grossbauten unter anderem Verkaufsstellen mit gesamthaft mehr als 250 m2 Nettoverkaufsfläche.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 11
 
 700.010
@@ -692,7 +692,7 @@ Als zulässige Masse für An- und Kleinbauten gelten 50 m2 Grundfläche, 10 m Ge
 An-, Klein- und
 Kleinstbauten
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 700.010
 
@@ -748,7 +748,7 @@ Fassadenflucht
 Die Fassadenflucht ist die Mantelfläche, gebildet aus den lotrechten Geraden durch
 die äussersten Punkte des Baukörpers über dem massgebenden Terrain: Vorspringende und unbedeutend rückspringende Gebäudeteile werden nicht berücksichtigt.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 13
 
 700.010
@@ -814,7 +814,7 @@ auch von Gewerbe- oder Industriebauten im Einzelnen festgelegt werden.
 
 Höchstmass
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 700.010
 
@@ -882,7 +882,7 @@ a) in der zweigeschossigen Bauweise:
 
 7m
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 15
 
 b)
@@ -949,7 +949,7 @@ Attikageschoss muss bei mindestens einer ganzen Fassade gegenüber dem darunterl
 
 Voll-, Dach-, Attika- und Untergeschosse
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 700.010
 
@@ -1007,7 +1007,7 @@ Bei annähernd quadratischen oder unregelmässigen Gebäuden, bei verschiedenen
 Gesamt- und Fassadenhöhen, bei geschweiften und gebrochenen Gebäudeformen
 und bei Ost-West-Ausrichtung des Gebäudes entscheidet die Baubewilligungsbehörde sinngemäss über die Messung des Grenzabstandes.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 700.010
 
@@ -1088,7 +1088,7 @@ Grenzabstand einzuhalten.
 
 Einzelne Vorschriften
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 700.010
 
@@ -1158,7 +1158,7 @@ Die Summe aller Geschossflächen besteht aus folgenden Komponenten:
 - Konstruktionsflächen KF
 - Funktionsflächen FF
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 19
 
 700.010
@@ -1240,7 +1240,7 @@ Die Bezirke können in ihren Reglementen und Quartierplänen minimale Geschossfl
 
 Einzelne Vorschriften
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 700.010
 
@@ -1298,7 +1298,7 @@ Zweck nicht mehr benötigten Gebäudevolumen untergebracht werden. An- und
 Kleinbauten können als Ausnahme bewilligt werden, wenn das bestehende Gebäudevolumen zur Aufnahme der Wohn- und Nebenräume objektiv nicht ausreicht und
 eine gute gestalterische Lösung sichergestellt ist.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 21
 
 700.010
@@ -1346,7 +1346,7 @@ besser entsprechende Lösung ermöglicht werden kann.
 Einschränkungen
 für nichtlandwirtschaftliche Nebenbetriebe
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 700.010
 
@@ -1404,7 +1404,7 @@ Visierung
 
 Bauten und Anlagen sind grundsätzlich zu visieren.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 23
 
 700.010
@@ -1469,7 +1469,7 @@ Fristenlauf, sobald der zuständigen Behörde der vollständige Bericht über di
 
 Fristen im Baubewilligungsverfahren
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 700.010
 
@@ -1528,7 +1528,7 @@ Zugang der Anzeige auf ihre Übereinstimmung mit den genehmigten Plänen zu
 Mängel sind unverzüglich zu beheben. Behebt die Bauherrschaft die Mängel nicht
 freiwillig, verfügt die Baubewilligungsbehörde die Einstellung der Bauarbeiten, sofern durch deren Fortsetzung die Beseitigung der Mängel erschwert würde und ordnet die notwendigen Massnahmen an.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 25
 
 700.010
@@ -1560,85 +1560,18 @@ Art. 89
 
 Diese Verordnung tritt gleichzeitig mit dem Baugesetz vom 29. April 2012 auf den
 1. Januar 2013 in Kraft.
-
-Inkrafttreten
-
 Art. 90
 1
 
-Mit dem Inkrafttreten dieser Verordnung werden alle ihr widersprechenden Erlasse
-aufgehoben, insbesondere die Verordnung zum Baugesetz vom 17. März 1986
-(BauV).
-2
+1 Aufgehoben durch StKB vom 11. März 2014.
 
-In Art. 19 Abs. 1 der Strassenverordnung vom 30. November 1998 (StrV) wird der
-Ausdruck "… Bauverordnung vom 17. März 1986 (BauV) …" durch "… Verordnung
-zum Baugesetz vom 22. Oktober 2012 (BauV) …" ersetzt.
-3
+Inkrafttreten
 
-In der Campingverordnung vom 12. Juni 1973 wird der Ausdruck im Ingress "… in
-Ausführung von Art. 24 Abs. 1 des Baugesetzes vom 28. April 1985 (BauG)" durch
-" … in Ausführung von Art. 32 des Baugesetzes vom 29. April 2012 (BauG)" ersetzt.
-In Art. 1 der Campingverordnung vom 12. Juni 1973 wird der Ausdruck "… im Sinne
-von Art. 1 BauG …" erstatzlos gestrichen und in Art. 3 Abs. 2 der Campingverordnung vom 12. Juni 1973 wird der Ausdruck "… gemäss Art. 51 Abs. 4 BauG …"
-durch "... Art. 65 Abs. 7 BauG …" ersetzt.
-4
-
-In der Verordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der
-Gewässer vom 25. Oktober 1993 (VEG GSchG) wird der Ausdruck in Art. 8 Abs. 2
-"… des Baugesetzes vom 28. April 1985 (BauG) …" durch " … des Baugesetzes
-vom 29. April 2012 (BauG) …" ersetzt. Die Klammerbemerkung in Art. 21 Abs. 3 der
-Verordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer vom 25. Oktober 1993 (VEG GSchG) wird ersatzlos gestrichen.
-5
-
-Der Ausdruck in Art. 18 lit. b der Strassenverordnung vom 30. November 1998
-(StrV) "… im Sinne von Art. 4 des Baugesetzes vom 28. April 1985 (BauG) …" wird
-durch " … im Sinne von Art. 7 Abs. 1 des Baugesetzes vom 29. April 2012 (BauG)
-…" ersetzt.
-
-Aufhebung und
-Änderung bisherigen Rechts
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 700.010
 
 26
-
-6
-
-In der Verordnung über den Natur- und Heimatschutz vom 13. März 1989 (VNH)
-wird der Ausdruck im Ingress "… und Art. 26 Abs. 1 des Baugesetzes vom 28. April
-1985 (BauG)" durch "… und Art. 37 ff. des Baugesetzes vom 29. April 2012 (BauG)"
-ersetzt. In Art. 6 Abs. 1 und Art. 8 Abs. 1 der Verordnung über den Natur- und Heimatschutz vom 13. März 1989 (VNH) werden die Klammerbemerkungen ersatzlos
-gestrichen. In Art. 8 Abs. 3 der Verordnung über den Natur- und Heimatschutz vom
-13. März 1989 (VNH) wird der Ausdruck "… gestützt auf Art. 26 Abs. 2 BauG …"
-ersatzlos gestrichen. In Art. 34 Abs. 1 wird der Ausdruck "… nach dem Verfahren
-gemäss Art. 29 ff. BauG …" durch den Ausdruck "… im Nutzungsplanverfahren …"
-ersetzt. Der Ausdruck in Art. 36 Abs. 1 der Verordnung über den Natur- und Heimatschutz vom 13. März 1989 (VNH) "… nach Art. 65 ff. BauG." wird durch den
-Ausdruck "… nach der Baugesetzgebung." ersetzt. In den Art. 44, Art. 45 Abs. 1 und
-Art. 46 Abs. 2 der Verordnung über den Natur- und Heimatschutz vom 13. März
-1989 (VNH) werden die Ausdrücke "… im Sinne von Art. 64 BauG …", "… im Sinne
-von Art. 79 BauG …" und "… richten sich nach Art. 43 BauG." durch die Ausdrücke
-"… im Sinne von Art. 77 BauG …", "… im Sinne von Art. 91 BauG …" und "… richten sich nach Art. 57 BauG." ersetzt. Art. 45 Abs. 3 der Verordnung über den Naturund Heimatschutz vom 13. März 1989 (VNH) wird ersatzlos aufgehoben.
-7
-
-Der Grossratsbeschluss über die Anerkennung von privatrechtlichen Institutionen
-vom 24. Februar 1997 wird aufgehoben.
-8
-
-Der Ausdruck "Ausnahmebewilligung nach Art. 64 Baugesetz" in Ziff. 2000 9. Spiegelstrich der Verordnung über die Gebühren der kantonalen Verwaltung (GebV)
-vom 25. Juni 2007 wird durch den Ausdruck "Ausnahmebewilligung nach Art. 77
-des Baugesetzes" ersetzt.
-9
-
-Die Standeskommission hebt diesen Artikel nach dessen Vollzug auf.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-
-700.010
-
-27
 
 ANHANG
 Zeichnerische Erläuterungen
@@ -1685,11 +1618,10 @@ max.
 massgebendes
 Terrain
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
+27
 
 700.010
-
-28
 
 Gebäude
 
@@ -1703,10 +1635,11 @@ Unterirdische Bauten, Unterniveaubauten
 
 Art. 36, 37
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-29
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 700.010
+
+28
 
 Gebäudeteile
 
@@ -1720,11 +1653,10 @@ Fassadenflucht und Fassadenlinie
 
 Art. 39, 40
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
+29
 
 700.010
-
-30
 
 Projizierte Fassadenlinie
 
@@ -1734,10 +1666,11 @@ Vorspringende Gebäudeteile (Schnitt)
 
 Art. 42
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-31
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 700.010
+
+30
 
 Vorspringende Gebäudeteile (Seitenansicht)
 
@@ -1747,11 +1680,11 @@ Rückspringende und unbedeutend rückspringende Gebäudeteile
 
 Art. 43
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 700.010
 
-32
+31
 
 Gebäudelänge und Gebäudebreite
 
@@ -1785,24 +1718,24 @@ für die Berechnung des Mehrlängenzuschlages massgebende Gebäudelänge
 erlaubte Gebäudelänge
 Mehrlänge
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-33
+Gesetzessammlung Appenzell I. Rh. – März 2014
+
+700.010
 
 Massgebliche Höhen
 Gesamthöhe
 
-700.010
+32
 
 Art. 51 ff.
 Art. 51
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-
-700.010
-
-34
+Gesetzessammlung Appenzell I. Rh. – März 2014
+33
 
 Fassadenhöhe
+
+700.010
 
 Art. 52
 
@@ -1811,10 +1744,11 @@ Fassadenhöhe Fh
 
 massgebendes Terrain
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-35
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 700.010
+
+34
 
 Kniestockhöhe
 
@@ -1824,11 +1758,10 @@ Lichte Höhe
 
 Art. 56
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
+35
 
 700.010
-
-36
 
 Geschosse
 
@@ -1838,8 +1771,11 @@ Voll-, Dach-, Attika- und Untergeschosse
 
 Art. 57
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-37
+Gesetzessammlung Appenzell I. Rh. – März 2014
+
+700.010
+
+36
 
 Untergeschosse
 
@@ -1848,57 +1784,55 @@ Durchschnittsmass =
 Fassadenfläche des Geschosses über der Fassadenlinie
 projizierte Fassadenlinie
 
-700.010
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-
-700.010
+Gesetzessammlung Appenzell I. Rh. – März 2014
+37
 
 Dachgeschosse
 
-38
+700.010
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-39
+Gesetzessammlung Appenzell I. Rh. – März 2014
+
+700.010
 
 Attikageschosse
 
-700.010
+38
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-
-700.010
+Gesetzessammlung Appenzell I. Rh. – März 2014
+39
 
 Abstände und Abstandsbereiche
 Grenzabstand
 
 Bebaubarer Bereich und Baubereich
 
-40
+700.010
 
 Art. 59 ff.
 Art. 59
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-41
+Gesetzessammlung Appenzell I. Rh. – März 2014
+
+700.010
 
 Nutzungsziffern
 Anrechenbare Grundstücksfläche
 
 *
 
-700.010
+40
 
 Art. 66 ff.
 Art. 66
 
 Freihalteflächen und Grünflächen, soweit sie Bestandteil der Bauzonen und mit einer entsprechenden Nutzungsziffer belegt sind.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 700.010
 
-42
+41
 
 Geschossflächenziffer
 
@@ -1928,11 +1862,11 @@ BMZ =
 BVm
 aGSF
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 700.010
 
-43
+42
 
 Überbauungsziffer, Anrechenbare Gebäudefläche
 
