@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "173.000"
 title: "Gerichtsorganisationsgesetz"
 lang: "de"
-version: "2012-04-29"
-source: "https://www.lexfind.ch/tolv/2534/de"
+version: "2014-03-11"
+source: "https://www.lexfind.ch/tolv/2535/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/838"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – April 2012
+Gesetzessammlung Appenzell I. Rh. – März 2014
 1
 
 173.000
@@ -54,7 +54,7 @@ Gerichtskreis Appenzell.
 
 Gerichtskreise
 
-Gesetzessammlung Appenzell I. Rh. – April 2012
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 173.000
 
@@ -117,7 +117,7 @@ Die Vermittler sind Ersatzrichter.
 1 Neue Fassung durch LdsgB vom 29. April 2012.
 2 Neue Fassung durch LdsgB vom 29. April 2012.
 
-Gesetzessammlung Appenzell I. Rh. – April 2012
+Gesetzessammlung Appenzell I. Rh. – März 2014
 3
 
 173.000
@@ -185,7 +185,7 @@ Ersatzrichter in den Abteilungen und in den Kommissionen sind die anderen Mitgli
 Kantonsgericht
 a. Konstituierung
 
-Gesetzessammlung Appenzell I. Rh. – April 2012
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 173.000
 
@@ -253,7 +253,7 @@ Jugendgerichtsschreiber.
 
 1 Abgeändert (Abs. 2) durch LdsgB vom 29. April 2012.
 
-Gesetzessammlung Appenzell I. Rh. – April 2012
+Gesetzessammlung Appenzell I. Rh. – März 2014
 5
 
 173.000
@@ -317,7 +317,7 @@ durch Reglement oder Weisung.
 
 b. Ausnahmen
 
-Gesetzessammlung Appenzell I. Rh. – April 2012
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 173.000
 
@@ -389,7 +389,7 @@ b) Verhandlungen und Einvernahmen von Bezirksgericht, Schlichtungsstelle und
 Jugendgericht, wenn diese im Bezirk zu tagen pflegen;
 1 Abgeändert durch LdsgB vom 29. April 2012.
 
-Gesetzessammlung Appenzell I. Rh. – April 2012
+Gesetzessammlung Appenzell I. Rh. – März 2014
 7
 
 c)
@@ -471,7 +471,7 @@ Soweit das Gesetz es nicht ausdrücklich ausschliesst, kann eine Partei die Proz
 Bevollmächtigte
 Regel
 
-Gesetzessammlung Appenzell I. Rh. – April 2012
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 173.000
 
@@ -528,7 +528,7 @@ Art. 34
 Handeln ohne
 Vollmacht
 
-Gesetzessammlung Appenzell I. Rh. – April 2012
+Gesetzessammlung Appenzell I. Rh. – März 2014
 9
 
 173.000
@@ -610,7 +610,7 @@ Die Namen der Beteiligten werden in der Regel nicht erwähnt.
 
 Veröffentlichung
 
-Gesetzessammlung Appenzell I. Rh. – April 2012
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 173.000
 
@@ -676,7 +676,7 @@ Kleidung
 Richter, Gerichtsschreiber und Rechtsanwälte tragen in den Verhandlungen dunkle
 Kleidung.
 
-Gesetzessammlung Appenzell I. Rh. – April 2012
+Gesetzessammlung Appenzell I. Rh. – März 2014
 11
 
 173.000
@@ -713,20 +713,10 @@ aufgehoben, insbesondere das Gerichtsorganisationsgesetz vom 25. April 1999
 Aufhebung bisherigen Rechts
 
 Art. 46a1
-1
-
-Bei einem Bezirksgericht, einer Kommission oder einem Einzelrichter hängige Verfahren gehen ohne Weiterung an die nach neuem Recht zuständige Instanz über.
-2
-
-Die Standeskommission hebt diese Bestimmung nach erfolgtem Vollzug auf
-
-Übergangsbestimmung Zusammenlegung
-Bezirksgericht
-
 Art. 47
 Der Grosse Rat bestimmt das Inkrafttreten dieses Gesetzes.
 Gemäss GrRB vom 6. Dezember 2010 am 1. Januar 2011 in Kraft getreten.
 
-1 Eingefügt durch LdsgB vom 29. April 2012.
+1 Eingefügt durch LdsgB vom 29. April 2012. Aufgehoben durch StKB vom 11. März 2014.
 
 Inkrafttreten
