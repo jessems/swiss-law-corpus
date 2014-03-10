@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "700.000"
 title: "Baugesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/3076/de"
+version: "2014-03-11"
+source: "https://www.lexfind.ch/tolv/3080/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/967"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 1
 
 700.000
@@ -68,7 +68,7 @@ Gesetz und die Ausführungserlasse hierfür andere Organe für zuständig erklä
 
 Bezirke
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 700.000
 
@@ -123,7 +123,7 @@ Vorschriften.
 
 *Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 3
 
 700.000
@@ -176,7 +176,7 @@ der öffentlich zugänglich ist.
 
 Einwendungsverfahren
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 700.000
 
@@ -244,7 +244,7 @@ b) bei Deponien der Deponietyp mit Bezeichnung der zur Ablagerung zugelassenen S
 Etappierung, die Endgestaltung und die Nutzung nach Abschluss des Vorhabens;
 c) die Erschliessungsanlagen sowie deren Finanzierung;
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 5
 
 d)
@@ -318,7 +318,7 @@ wegen aufzuheben.
 c. Wegfall der
 Voraussetzungen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 700.000
 
@@ -388,7 +388,7 @@ der Zustimmung der Standeskommission.
 
 Regionalpläne bedürfen der Genehmigung durch den Bezirk und die Standeskommission. Sie sind als Grundlagen bei der kantonalen Richtplanung mit zu berücksichtigen.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 7
 
 700.000
@@ -450,7 +450,7 @@ Kernzonen umfassen Ortsteile, die zentrumsbildende Funktion aufweisen oder einen
 
 Kernzonen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 700.000
 
@@ -514,7 +514,7 @@ a) Verwaltungsbauten, Bauten für öffentliche Dienstleistungen, Spitäler, Schu
 Heime, Kirchen, Friedhöfe und öffentliche Parkplätze;
 b) Bauten im öffentlichen Interesse tätiger kultureller und gemeinnütziger Institutionen;
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 9
 
 c)
@@ -578,7 +578,7 @@ Die Erschliessungspflicht der öffentlichen Hand gilt für Weilerzonen nicht.
 
 Weilerzonen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 700.000
 
@@ -642,7 +642,7 @@ Wintersportzone überlagert werden.
 
 Bewirtschaftungseinbussen sind den Grundeigentümern zu entschädigen. Verfahren und Schätzung regelt die Standeskommission.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 11
 
 700.000
@@ -700,7 +700,7 @@ m) Bepflanzung.
 
 Weitere Regelung
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 700.000
 
@@ -760,7 +760,7 @@ Verhältnissen angepasste aktive Boden- und Baulandpolitik.
 
 Die Bezirke treffen insbesondere bei Einzonungen und Umzonungen die erforderlichen Massnahmen zur Gewährleistung der Verfügbarkeit des Bodens für den festgelegten Zonenzweck.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 13
 
 700.000
@@ -828,7 +828,7 @@ zu knüpfen.
 
 Baulinien
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 700.000
 
@@ -896,7 +896,7 @@ Zur Sicherstellung der Beiträge besteht ein allen eingetragenen Belastungen vor
 
 Der Bezirk kann sich an den Erschliessungskosten im öffentlichen Interesse angemessen beteiligen.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 15
 
 700.000
@@ -961,7 +961,7 @@ kantonalen Enteignungsgesetz. Für die Bemessung gilt der Zeitpunkt des Inkraftt
 Entschädigung
 für Eigentumsbeschränkungen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 700.000
 
@@ -1020,7 +1020,7 @@ Der Kanton trägt die Kosten der kantonalen Richtplanung und der kantonalen Nutz
 Grundeigentümer und Weitere, denen durch einen Quartierplan oder einen kantonalen Nutzungsplan wesentliche Vorteile erwachsen, werden zur Kostentragung
 beigezogen.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 17
 
 700.000
@@ -1090,7 +1090,7 @@ Schutz des
 Landschafts-,
 Orts- und Strassenbildes
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 700.000
 
@@ -1148,7 +1148,7 @@ Fehlen bei bestehenden Mehrfamilienhäusern und Wohnsiedlungen genügend
 Spielplätze, dürfen Spielflächen, die innerhalb der betroffenen Liegenschaft auf Vorplätzen und -gärten oder in Höfen vorhanden sind, nicht durch Überbauung oder
 Umgestaltung beeinträchtigt werden. Vorbehalten bleibt die Errichtung von Begegnungszonen im Sinne der Strassenverkehrsgesetzgebung.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 19
 
 700.000
@@ -1215,7 +1215,7 @@ c) die minimale Versorgung benachbarter Siedlungsgebiete nicht gefährden.
 
 Grossbauten
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 700.000
 
@@ -1281,7 +1281,7 @@ Die Standeskommission kann Ausnahmen von Vorschriften dieses Gesetzes und
 dessen Ausführungsbestimmungen bewilligen, wenn das Gesetz dies ausdrücklich
 vorsieht oder wenn weder öffentliche noch nachbarliche Interessen erheblich beeinträchtigt werden und gleichzeitig ausserordentliche Verhältnisse vorliegen, beispielsweise wenn die Beachtung der Vorgaben nach Art. 68 bis 74 bei bestandes-
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 21
 
 700.000
@@ -1347,7 +1347,7 @@ Ist das Baugesuch vollständig, legt die Baubewilligungsbehörde dieses unverzü
 
 Öffentliche Auflage
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 700.000
 
@@ -1412,7 +1412,7 @@ Art. 85
 Die Baubewilligung wird erteilt, wenn die öffentlichrechtlichen Voraussetzungen
 erfüllt und allfällige Einsprachen rechtskräftig erledigt sind.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 23
 
 700.000
@@ -1465,7 +1465,7 @@ Zur Sicherung der Kosten nach Abs. 3 besteht ein allen eingetragenen Belastungen
 Abwicklung des
 Bauvorhabens
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 700.000
 
@@ -1528,7 +1528,7 @@ Strafen
 
 Wer als Bauherrschaft, Grundeigentümer, Bauleiter, Unternehmer oder deren Beauftragter den Vorschriften dieses Gesetzes und von Ausführungserlassen sowie
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 25
 
 700.000
@@ -1553,50 +1553,11 @@ Inkrafttreten
 
 Datum des Inkrafttretens: 1. Januar 2013 (Art. 89 Verordnung zum Baugesetz)
 Vom Bund genehmigt am 8. August 2012.
-Art. 94
-1
-
-Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Erlasse
-aufgehoben, insbesondere das Baugesetz vom 28. April 1985 (BauG).
-2
-
-In Art. 50 Abs. 1 lit. b Ziff. 2 des Verwaltungsverfahrensgesetzes vom 30. April
-2000 (VerwVG) wird der Ausdruck "Sondernutzungspläne" durch "kantonale Nutzungspläne" ersetzt.
-
-Aufhebung und
-Änderung bisherigen Rechts
-
-3
-
-In Art. 9 Abs. 2 des Wasserbaugesetzes vom 29. April 2001 (WBauG) wird der
-Ausdruck "Art. 34 des Baugesetzes vom 28. April 1985 (BauG) ist sinngemäss anwendbar" durch "Art. 51 des Baugesetzes vom 29. April 2012 (BauG) ist sinngemäss anwendbar" ersetzt.
-4
-
-In Art. 30 Abs. 2, Art. 32 Abs. 2, Art. 46 Abs. 2 lit. a und Art. 50 des Strassengesetzes vom 26. April 1998 (StrG) werden die Ausdrücke "… Art. 32 ff. des Baugesetzes
-…", "… Art. 40 des Baugesetzes…", "… Art. 36 Abs. 4 des Baugesetzes…" durch
-"... Art. 50 ff. des Baugesetzes vom 29. April 2012 (BauG) …", "... Art. 56 des Baugesetzes vom 29. April 2012 (BauG) …", "... Art. 55 Abs. 3 des Baugesetzes vom
-29. April 2012 (BauG) …" und "... Art. 55 Abs. 3 des Baugesetzes vom 29. April
-2012 (BauG) …" ersetzt.
-5
-
-Art 13 des Einführungsgesetzes zum Bundesgesetz über den Wald vom 26. April 1998 (EG WaG) wird aufgehoben.
-6
-
-Die Standeskommission hebt diesen Artikel nach dessen Vollzug auf.
+Art. 941
 Art. 95
-
 1
 
 Ab Inkrafttreten der Neuregelung der Landwirtschaft mit besonderer Nutzung können noch während 3 Jahren Anträge zur Ausscheidung einer Landwirtschaftszone
-
-Übergangsbestimmung
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-
-700.000
-
-26
-
 mit besonderer Nutzung nach altem Recht behandelt werden, sofern besondere
 Gründe vorliegen.
 2
@@ -1605,10 +1566,15 @@ Die Baukommission im inneren Landesteil nimmt ihre Aufgabe am 5. Mai 2014 auf.
 Laufende Verfahren werden auf dieses Datum hin der Baukommission überwiesen.
 Sie tritt in laufenden Verfahren in die Rechtsstellung der Bezirke des inneren Landesteils und der Feuerschaugemeinde ein. Bis zum 4. Mai 2014 gelten die Zuständigkeiten gemäss bisherigem Recht.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-27
+1 Aufgehoben durch StKB vom 11. März 2014.
+
+Übergangsbestimmung
+
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 700.000
+
+26
 
 Inhaltsverzeichnis
 Seite
@@ -1773,41 +1739,40 @@ Art.
 Art.
 Art.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
+27
+
+Art.
+Art.
+Art.
+Art.
+Art.
+Art.
+Art.
+Art.
+Art.
+Art.
+Art.
+Art.
+Art.
+Art.
+Art.
+Art.
+Art.
+Art.
+Art.
+Art.
+Art.
+Art.
+Art.
+Art.
+Art.
+Art.
+Art.
+Art.
+Art.
 
 700.000
-
-Art.
-Art.
-Art.
-Art.
-Art.
-Art.
-Art.
-Art.
-Art.
-Art.
-Art.
-Art.
-Art.
-Art.
-Art.
-Art.
-Art.
-Art.
-Art.
-Art.
-Art.
-Art.
-Art.
-Art.
-Art.
-Art.
-Art.
-Art.
-Art.
-
-28
 
 34
 35
@@ -1966,26 +1931,27 @@ Vorhaben an belasteten Standorten
 20
 20
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-29
-
-Art.
-Art.
-Art.
-Art.
-Art.
-Art.
-Art.
-Art.
-Art.
-Art.
-Art.
-Art.
-Art.
-Art.
-Art.
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 700.000
+
+Art.
+Art.
+Art.
+Art.
+Art.
+Art.
+Art.
+Art.
+Art.
+Art.
+Art.
+Art.
+Art.
+Art.
+Art.
+
+28
 
 76
 77
