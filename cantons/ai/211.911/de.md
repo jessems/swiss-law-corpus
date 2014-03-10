@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "211.911"
 title: "Grossratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung über die Ostschweizer BVG- und Stiftungsaufsicht"
 lang: "de"
-version: "2007-02-26"
-source: "https://www.lexfind.ch/tolv/5976/de"
+version: "2014-03-11"
+source: "https://www.lexfind.ch/tolv/5977/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1569"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – März 2014
 1
 
 211.911
@@ -40,18 +40,9 @@ Der Vollzug dieser Vereinbarung obliegt der Standeskommission.
 
 Bei geringfügigen Änderungen der Vereinbarung hat die Standeskommission den
 Beitrittsbeschluss nicht durch den Grossen Rat erneut überprüfen zu lassen.
-Art. 3
+Art. 31
 1
 
 Dieser Beschluss tritt nach Annahme durch den Grossen Rat in Kraft.
 
-2
-
-Die Verordnung über die berufliche Vorsorge vom 24. Februar 2003 wird aufgehoben.
-3
-
-Der Bereich "BVG-Aufsicht" in Art. 8 der Verordnung über die Departemente vom
-26. März 2001 wird gestrichen.
-4
-
-Die Standeskommission hebt die Abs. 2 - 4 dieses Artikels nach deren Vollzug auf.
+1 Bisherige Abs. 2-4 aufgehoben durch StKB vom 11. März 2014.
