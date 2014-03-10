@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/220"
 title: "Verordnung vom 30. März 2011 über die Ursprungsregeln für Zollpräferenzen zugunsten der Entwicklungsländer (Ursprungsregelnverordnung, VUZPE)"
 short: "VUZPE"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/220/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-220-20130101-de-pdf-a.pdf"
+version: "2014-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/220/20140311/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-220-20140311-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -1537,7 +1537,6 @@ Artikel 6 Absatz 1 (Kap. 1–24 des Harmonisierten Systems).
 Sind in Spalte 1 mehrere Positionen bzw. Unterpositionen zusammengefasst
 oder Kapitel angeführt und ist die dazugehörige Warenbezeichnung in Spalte 2 deshalb in allgemeiner Form gehalten, so bezieht sich die entsprechende
 Regel in Spalte 3 auf alle Waren, die nach dem Harmonisierten System in
-
 23
 
 946.39
@@ -1695,12 +1694,12 @@ Textile Grundmaterialien sind:
 – synthetische Spinnfasern aus Polypropylen;
 – synthetische Spinnfasern aus Polyester;
 – synthetische Spinnfasern aus Polyamid;
-– synthetische Spinnfasern aus Polyacrylnitril;
 
 26
 
 Ursprungsregelnverordnung
 
+–
 –
 –
 –
@@ -1718,6 +1717,7 @@ Ursprungsregelnverordnung
 
 946.39
 
+synthetische Spinnfasern aus Polyacrylnitril;
 synthetische Spinnfasern aus Polyimid;
 synthetische Spinnfasern aus Polytetrafluorethylen;
 synthetische Spinnfasern aus Poly(phenylen sulfid);
@@ -1807,10 +1807,10 @@ Als «begünstigte Verfahren» im Sinne der Nrn. 2707 und 2713 gelten:
 a. die Vakuumdestillation;
 b. die Redestillation zur weitgehenden Zerlegung;
 c. das Kracken;
-d. das Reformieren;
 
 Ursprungsregelnverordnung
 
+d.
 e.
 f.
 
@@ -1821,6 +1821,7 @@ i.
 
 946.39
 
+das Reformieren;
 die Raffination mit Selektiv-Lösungsmitteln;
 die Behandlung mit konzentrierter Schwefelsäure, Oleum oder Schwefelsäureanhydrid und anschliessender Neutralisation mit Alkalien sowie
 Bleichen und Reinigen mit von Natur aktiven Erden, mit Bleicherde
@@ -1855,20 +1856,16 @@ wenn bei der Destillation der Erzeugnisse nach ASTM D 86 bis 300 °C
 einschliesslich der Destillationsverluste weniger als 30 RHT übergehen;
 o. nur für Schweröle, andere als Gasöl und Heizöl der Position ex 2710:
 die Bearbeitung durch elektrische Hochfrequenz-Entladung;
-
+p. nur für Produkte in Rohform der Position ex 2712 (andere als Vaselin,
+Ozokerit, Montanwachs oder Torfwachs, Paraffin mit einem Gehalt an
 29
 
 946.39
 
 Aussenhandel
 
-p.
-
-7.3
-
-nur für Produkte in Rohform der Position ex 2712 (andere als Vaselin,
-Ozokerit, Montanwachs oder Torfwachs, Paraffin mit einem Gehalt an
 Öl von weniger als 0,75 GHT): die Entölung durch fraktionierte Kristallisation.
+7.3
 
 Im Sinne der Positionen ex 2707 und 2713 verleihen einfache Behandlungen
 wie Reinigen, Klären, Entsalzen, Abscheiden des Wassers, Filtern, Färben,
@@ -2187,19 +2184,6 @@ Ab-Werk-Preises der
 hergestellten Ware nicht
 überschreitet
 
-ex 2840
-
-Natriumperborat
-
-a)
-LDC
-Herstellen aus Dinatriumtetraboratpentahydrat
-oder
-Herstellen, bei dem der
-Wert aller verwendeten
-Vormaterialien 70 % des
-Ab-Werk-Preises der
-
 (3)
 
 b)
@@ -2229,14 +2213,6 @@ der Wert aller verwendeten Vormaterialien 50 % des
 Ab-Werk-Preises der
 hergestellten Ware
 nicht überschreitet
-b)
-Andere begünstigte
-Länder
-Herstellen aus
-Dinatriumtetraboratpentahydrat
-oder
-Herstellen, bei dem
-der Wert aller verwendeten Vormate-
 
 33
 
@@ -2252,16 +2228,11 @@ Warenbezeichnung nach HS
 
 (2)
 
-Be- oder Verarbeitungen von Vormaterialien ohne
-Ursprungseigenschaft, die Ursprung verleihen
-(3)
+ex 2840
 
-hergestellten Ware nicht
-überschreitet
+Natriumperborat
 
 2843
-
-ex 2852
 
 Edelmetalle in kolloidem Zustand; anorganische oder organische
 Verbindungen der Edelmetalle, auch chemisch
@@ -2273,16 +2244,34 @@ Halogen-, Sulfo-,
 Nitro- oder
 Nitrosoderivaten
 
-– Quecksilberverbindungen von
-Nucleinsäuren und
-ihren Salzen, auch
-chemisch nicht einheitlich;
-andere heterocyclische Verbindungen
+ex 2852
 
 34
 
-rialien 50 % des
+Be- oder Verarbeitungen von Vormaterialien ohne
+Ursprungseigenschaft, die Ursprung verleihen
+(3)
+
+a)
+LDC
+Herstellen aus Dinatriumtetraboratpentahydrat
+oder
+Herstellen, bei dem der
+Wert aller verwendeten
+Vormaterialien 70 % des
 Ab-Werk-Preises der
+
+b)
+Andere begünstigte
+Länder
+Herstellen aus
+Dinatriumtetraboratpentahydrat
+oder
+Herstellen, bei dem
+der Wert aller verwendeten Vormaterialien 50 % des
+hergestellten Ware nicht
+Ab-Werk-Preises der
+überschreitet
 hergestellten Ware
 nicht überschreitet
 Herstellen aus Vormaterialien jeder Position,
@@ -2318,29 +2307,6 @@ der Wert aller verwendeten Vormaterialien 50 % des
 Ab-Werk-Preises der
 hergestellten Ware
 nicht überschreitet
-a)
-b)
-LDC
-Andere begünstigte
-Länder
-Herstellen aus Vormaterialien jeder Position.
-Herstellen aus VorJedoch darf der Wert aller materialien jeder Posiverwendeten Vormateria- tion. Jedoch darf der
-lien der Positionen 2852, Wert aller verwende2932, 2933 und 2934
-ten Vormaterialien der
-20 % des Ab-WerkPositionen 2852, 2932,
-Preises der hergestellten
-2933 und 2934 20 %
-Ware nicht überschreiten des Ab-Werk-Preises
-der hergestellten Ware
-oder
-nicht überschreiten
-Herstellen, bei dem der
-oder
-Wert aller verwendeten
-Vormaterialien 70 % des
-Ab-Werk-Preises der
-hergestellten Ware nicht
-überschreitet
 
 946.39
 
@@ -2354,18 +2320,50 @@ Warenbezeichnung nach HS
 
 (2)
 
+ex Kapitel 29
+
 Be- oder Verarbeitungen von Vormaterialien ohne
 Ursprungseigenschaft, die Ursprung verleihen
 (3)
 
+– Quecksilberverbindungen von
+Nucleinsäuren und
+ihren Salzen, auch
+chemisch nicht einheitlich;
+andere heterocyclische Verbindungen
+
+a)
+LDC
+Herstellen aus Vormaterialien jeder Position.
+Jedoch darf der Wert aller
+verwendeten Vormaterialien der Positionen 2852,
+2932, 2933 und 2934
+20 % des Ab-WerkPreises der hergestellten
+Ware nicht überschreiten
+oder
+Herstellen, bei dem der
+Wert aller verwendeten
+Vormaterialien 70 % des
+Ab-Werk-Preises der
+hergestellten Ware nicht
+überschreitet
+
+b)
+Andere begünstigte
+Länder
+Herstellen aus Vormaterialien jeder Position. Jedoch darf der
+Wert aller verwendeten Vormaterialien der
+Positionen 2852, 2932,
+2933 und 2934 20 %
+des Ab-Werk-Preises
+der hergestellten Ware
+nicht überschreiten
+oder
 Herstellen, bei dem
 der Wert aller verwendeten Vormaterialien 50 % des
 Ab-Werk-Preises der
 hergestellten Ware
 nicht überschreitet
-ex Kapitel 29
-
-ex 2905
 
 Organische chemische
 Erzeugnisse;
@@ -2410,33 +2408,6 @@ der Wert aller verwendeten Vormaterialien 50 % des
 Ab-Werk-Preises der
 hergestellten Ware
 nicht überschreitet
-Metallalkoholate von
-a)
-b)
-Alkoholen dieser
-LDC
-Andere begünstigte
-Position oder von
-Herstellen aus Vormateri- Länder
-Ethanol; ausgenommen: alien jeder Position,
-Herstellen aus Voreinschliesslich aus ande- materialien jeder Posiren Vormaterialien der
-tion, einschliesslich
-Position 2905. Jedoch
-aus anderen Vormatedürfen Metallalkoholate
-rialien der Position
-dieser Position verwendet 2905. Jedoch dürfen
-werden, wenn ihr GeMetallalkoholate
-samtwert 20 % des
-dieser Position verAb-Werk-Preises der
-wendet werden, wenn
-hergestellten Ware nicht
-ihr Gesamtwert 20 %
-überschreitet
-des Ab-Werk-Preises
-der hergestellten Ware
-oder
-nicht überschreitet
-oder
 
 35
 
@@ -2452,10 +2423,25 @@ Warenbezeichnung nach HS
 
 (2)
 
-Be- oder Verarbeitungen von Vormaterialien ohne
-Ursprungseigenschaft, die Ursprung verleihen
-(3)
+ex 2905
 
+Metallalkoholate von
+Alkoholen dieser
+Position oder von
+Ethanol; ausgenommen:
+
+a)
+LDC
+Herstellen aus Vormaterialien jeder Position,
+einschliesslich aus anderen Vormaterialien der
+Position 2905. Jedoch
+dürfen Metallalkoholate
+dieser Position verwendet
+werden, wenn ihr Gesamtwert 20 % des
+Ab-Werk-Preises der
+hergestellten Ware nicht
+überschreitet
+oder
 Herstellen, bei dem der
 Wert aller verwendeten
 Vormaterialien 70 % des
@@ -2467,75 +2453,74 @@ hergestellten Ware nicht
 2905 44;
 2905 45
 
-2915
+Mannitol; D-Glucitol
+(Sorbit); Glycerin
+
+a)
+LDC
+Herstellen aus Vormaterialien jeder Unterposition, ausgenommen aus
+Vormaterialien derselben
+Unterposition wie die
+hergestellte Ware. Jedoch
+dürfen Vormaterialien
+derselben Unterposition
+wie die hergestellte Ware
+verwendet werden, wenn
+ihr Gesamtwert 20 % des
+Ab-Werk-Preises der
+hergestellten Ware nicht
+überschreitet
+oder
+Herstellen, bei dem der
+Wert aller verwendeten
+Vormaterialien 70 % des
+Ab-Werk-Preises der
+hergestellten Ware nicht
+überschreitet
 
 36
 
-Herstellen, bei dem
-der Wert aller verwendeten Vormaterialien 50 % des
-Ab-Werk-Preises der
-hergestellten Ware
-nicht überschreitet
-Mannitol; D-Glucitol
-a)
+Be- oder Verarbeitungen von Vormaterialien ohne
+Ursprungseigenschaft, die Ursprung verleihen
+(3)
+
 b)
-(Sorbit); Glycerin
-LDC
 Andere begünstigte
 Länder
-Herstellen aus Vormaterialien jeder UnterposiHerstellen aus Vortion, ausgenommen aus
-materialien jeder
-Vormaterialien derselben Unterposition, ausUnterposition wie die
-genommen aus Vorhergestellte Ware. Jedoch materialien derselben
-dürfen Vormaterialien
-Unterposition wie die
-derselben Unterposition
-hergestellte Ware.
-wie die hergestellte Ware Jedoch dürfen Vorverwendet werden, wenn materialien derselben
-ihr Gesamtwert 20 % des Unterposition wie die
-Ab-Werk-Preises der
-hergestellte Ware
-hergestellten Ware nicht
-verwendet werden,
-überschreitet
-wenn ihr Gesamtwert
-20 % des Ab-Werkoder
-Preises der hergestellHerstellen, bei dem der
-ten Ware nicht überWert aller verwendeten
-schreitet
-Vormaterialien 70 % des
+Herstellen aus Vormaterialien jeder Position, einschliesslich
+aus anderen Vormaterialien der Position
+2905. Jedoch dürfen
+Metallalkoholate
+dieser Position verwendet werden, wenn
+ihr Gesamtwert 20 %
+des Ab-Werk-Preises
+der hergestellten Ware
+nicht überschreitet
 oder
-Ab-Werk-Preises der
-hergestellten Ware nicht
 Herstellen, bei dem
-überschreitet
 der Wert aller verwendeten Vormaterialien 50 % des
 Ab-Werk-Preises der
 hergestellten Ware
 nicht überschreitet
-Gesättigte acyclische
-a)
 b)
-einbasische Carbonsäu- LDC
 Andere begünstigte
-ren und ihre Anhydride, Herstellen aus Vormateri- Länder
-Halogenide, Peroxide
-alien jeder Position.
-Herstellen aus Vorund Peroxysäuren; ihre Jedoch darf der Wert aller materialien jeder PosiHalogen-, Sulfo-, Nitro- verwendeten Vormateria- tion. Jedoch darf der
-oder Nitrosoderivate
-lien der Positionen 2915
-Wert aller verwendeund 2916 20 % des
-ten Vormaterialien der
-Ab-Werk-Preises der
-Positionen 2915 und
-hergestellten Ware nicht
-2916 20 % des
-überschreiten
+Länder
+Herstellen aus Vormaterialien jeder
+Unterposition, ausgenommen aus Vormaterialien derselben
+Unterposition wie die
+hergestellte Ware.
+Jedoch dürfen Vormaterialien derselben
+Unterposition wie die
+hergestellte Ware
+verwendet werden,
+wenn ihr Gesamtwert
+20 % des Ab-WerkPreises der hergestellten Ware nicht überschreitet
+oder
+Herstellen, bei dem
+der Wert aller verwendeten Vormaterialien 50 % des
 Ab-Werk-Preises der
 hergestellten Ware
-oder
-nicht überschreiten
-oder
+nicht überschreitet
 
 946.39
 
@@ -2549,10 +2534,30 @@ Warenbezeichnung nach HS
 
 (2)
 
+2915
+
+Gesättigte acyclische
+einbasische Carbonsäuren und ihre Anhydride,
+Halogenide, Peroxide
+und Peroxysäuren; ihre
+Halogen-, Sulfo-, Nitrooder Nitrosoderivate
+
+ex 2932
+
 Be- oder Verarbeitungen von Vormaterialien ohne
 Ursprungseigenschaft, die Ursprung verleihen
 (3)
 
+a)
+LDC
+Herstellen aus Vormaterialien jeder Position.
+Jedoch darf der Wert aller
+verwendeten Vormaterialien der Positionen 2915
+und 2916 20 % des
+Ab-Werk-Preises der
+hergestellten Ware nicht
+überschreiten
+oder
 Herstellen, bei dem der
 Wert aller verwendeten
 Vormaterialien 70 % des
@@ -2560,10 +2565,17 @@ Ab-Werk-Preises der
 hergestellten Ware nicht
 überschreitet
 
-ex 2932
-
-2933
-
+b)
+Andere begünstigte
+Länder
+Herstellen aus Vormaterialien jeder Position. Jedoch darf der
+Wert aller verwendeten Vormaterialien der
+Positionen 2915 und
+2916 20 % des
+Ab-Werk-Preises der
+hergestellten Ware
+nicht überschreiten
+oder
 Herstellen, bei dem
 der Wert aller verwendeten Vormaterialien 50 % des
 Ab-Werk-Preises der
@@ -2597,43 +2609,6 @@ rialien 50 % des
 Ab-Werk-Preises der
 hergestellten Ware
 nicht überschreitet
-– Cyclische Acetale
-a)
-b)
-und innere Halbace- LDC
-Andere begünstigte
-tale und ihre HaloHerstellen aus Vormateri- Länder
-gen-, Sulfo-, Nitroalien jeder Position
-Herstellen aus Voroder Nitrosoderivate
-materialien jeder
-oder
-Position
-Herstellen, bei dem der
-oder
-Wert aller verwendeten
-Vormaterialien 70 % des Herstellen, bei dem
-Ab-Werk-Preises der
-der Wert aller verhergestellten Ware nicht
-wendeten Vormateüberschreitet
-rialien 50 % des
-Ab-Werk-Preises der
-hergestellten Ware
-nicht überschreitet
-Heterocyclische Vera)
-b)
-bindungen mit ausLDC
-Andere begünstigte
-schliesslich Stickstoff
-Länder
-Herstellen aus Vormateals Heteroatom(e)
-rialien jeder Position.
-Herstellen aus VorJedoch darf der Wert aller materialien jeder Posiverwendeten Vormateria- tion. Jedoch darf der
-lien der Positionen 2932
-Wert aller verwendeund 2933 20 % des
-ten Vormaterialien der
-Ab-Werk-Preises der
-Positionen 2932 und
-2933 20 % des
 
 37
 
@@ -2649,12 +2624,23 @@ Warenbezeichnung nach HS
 
 (2)
 
+– Cyclische Acetale
+und innere Halbacetale und ihre Halogen-, Sulfo-, Nitrooder Nitrosoderivate
+
+2933
+
+38
+
+Heterocyclische Verbindungen mit ausschliesslich Stickstoff
+als Heteroatom(e)
+
 Be- oder Verarbeitungen von Vormaterialien ohne
 Ursprungseigenschaft, die Ursprung verleihen
 (3)
 
-hergestellten Ware nicht
-überschreiten
+a)
+LDC
+Herstellen aus Vormaterialien jeder Position
 oder
 Herstellen, bei dem der
 Wert aller verwendeten
@@ -2663,31 +2649,62 @@ Ab-Werk-Preises der
 hergestellten Ware nicht
 überschreitet
 
-Ab-Werk-Preises der
-hergestellten Ware
-nicht überschreiten
-oder
-Herstellen, bei dem
-der Wert aller verwendeten Vormaterialien 50 % des
-Ab-Werk-Preises der
-hergestellten Ware
-nicht überschreitet
 b)
 Andere begünstigte
 Länder
-Herstellen aus Vormaterialien jeder Position. Jedoch darf der
-Wert aller verwendeten Vormaterialien der
-Positionen 2932, 2933
-und 2934 20 % des
-Ab-Werk-Preises der
-hergestellten Ware
-nicht überschreiten
+Herstellen aus Vormaterialien jeder
+Position
 oder
 Herstellen, bei dem
 der Wert aller verwendeten Vormaterialien 50 % des
 Ab-Werk-Preises der
 hergestellten Ware
 nicht überschreitet
+a)
+b)
+LDC
+Andere begünstigte
+Länder
+Herstellen aus Vormaterialien jeder Position.
+Herstellen aus VorJedoch darf der Wert aller materialien jeder Posiverwendeten Vormateria- tion. Jedoch darf der
+lien der Positionen 2932
+Wert aller verwendeund 2933 20 % des
+ten Vormaterialien der
+Ab-Werk-Preises der
+Positionen 2932 und
+2933 20 % des
+hergestellten Ware nicht
+Ab-Werk-Preises der
+überschreiten
+hergestellten Ware
+oder
+nicht überschreiten
+Herstellen, bei dem der
+oder
+Wert aller verwendeten
+Vormaterialien 70 % des Herstellen, bei dem
+der Wert aller verAb-Werk-Preises der
+wendeten Vormatehergestellten Ware nicht
+rialien 50 % des
+überschreitet
+Ab-Werk-Preises der
+hergestellten Ware
+nicht überschreitet
+
+946.39
+
+Ursprungsregelnverordnung
+
+Tarif-Nr.
+
+Warenbezeichnung nach HS
+
+Be- oder Verarbeitungen von Vormaterialien ohne
+Ursprungseigenschaft, die Ursprung verleihen
+
+(1)
+
+(2)
 
 2934
 
@@ -2738,8 +2755,32 @@ Gesamtwert 20 % des
 Ab-Werk-Preises der
 hergestellten Ware nicht
 überschreitet
+oder
+Herstellen, bei dem der
+Wert aller verwendeten
+Vormaterialien 70 % des
+Ab-Werk-Preises der
+hergestellten Ware nicht
+überschreitet
 
-38
+(3)
+
+b)
+Andere begünstigte
+Länder
+Herstellen aus Vormaterialien jeder Position. Jedoch darf der
+Wert aller verwendeten Vormaterialien der
+Positionen 2932, 2933
+und 2934 20 % des
+Ab-Werk-Preises der
+hergestellten Ware
+nicht überschreiten
+oder
+Herstellen, bei dem
+der Wert aller verwendeten Vormaterialien 50 % des
+Ab-Werk-Preises der
+hergestellten Ware
+nicht überschreitet
 
 b)
 Andere begünstigte
@@ -2753,11 +2794,19 @@ Position wie die
 hergestellte Ware
 verwendet werden,
 wenn ihr Gesamtwert
-20 % des Ab-Werk-
+20 % des Ab-WerkPreises der hergestellten Ware nicht überschreitet
+oder
+Herstellen, bei dem
+der Wert aller verwendeten Vormaterialien 50 % des
+Ab-Werk-Preises der
+hergestellten Ware
+nicht überschreitet
+
+39
 
 946.39
 
-Ursprungsregelnverordnung
+Aussenhandel
 
 Tarif-Nr.
 
@@ -2767,26 +2816,6 @@ Warenbezeichnung nach HS
 
 (2)
 
-Be- oder Verarbeitungen von Vormaterialien ohne
-Ursprungseigenschaft, die Ursprung verleihen
-(3)
-
-oder
-Herstellen, bei dem der
-Wert aller verwendeten
-Vormaterialien 70 % des
-Ab-Werk-Preises der
-hergestellten Ware nicht
-überschreitet
-
-Preises der hergestellten Ware nicht überschreitet
-oder
-Herstellen, bei dem
-der Wert aller verwendeten Vormaterialien 50 % des
-Ab-Werk-Preises der
-hergestellten Ware
-nicht überschreitet
-
 Kapitel 32
 
 Gerb- und Farbstoffauszüge; Tannine und ihre
@@ -2794,6 +2823,12 @@ Derivate; Pigmente und
 andere Farbstoffe;
 Anstrichfarben und
 Lacke; Kitte; Tinten
+
+40
+
+Be- oder Verarbeitungen von Vormaterialien ohne
+Ursprungseigenschaft, die Ursprung verleihen
+(3)
 
 a)
 LDC
@@ -2834,6 +2869,18 @@ der Wert aller verwendeten Vormaterialien 50 % des
 Ab-Werk-Preises der
 hergestellten Ware
 nicht überschreitet
+
+946.39
+
+Ursprungsregelnverordnung
+
+Tarif-Nr.
+
+Warenbezeichnung nach HS
+
+(1)
+
+(2)
 
 ex Kapitel 33
 
@@ -2850,36 +2897,6 @@ dürfen Vormaterialien
 derselben Position wie die
 hergestellte Ware verwendet werden, wenn ihr
 Gesamtwert 20 % des
-
-b)
-Andere begünstigte
-Länder
-Herstellen aus Vormaterialien jeder Position, ausgenommen
-aus Vormaterialien
-derselben Position wie
-die hergestellte Ware.
-Jedoch dürfen Vormaterialien derselben
-Position wie die
-hergestellte Ware
-
-39
-
-946.39
-
-Aussenhandel
-
-Tarif-Nr.
-
-Warenbezeichnung nach HS
-
-(1)
-
-(2)
-
-Be- oder Verarbeitungen von Vormaterialien ohne
-Ursprungseigenschaft, die Ursprung verleihen
-(3)
-
 Ab-Werk-Preises der
 hergestellten Ware nicht
 überschreitet
@@ -2890,35 +2907,6 @@ Vormaterialien 70 % des
 Ab-Werk-Preises der
 hergestellten Ware nicht
 überschreitet
-
-verwendet werden,
-wenn ihr Gesamtwert
-20 % des Ab-WerkPreises der hergestellten Ware nicht überschreitet
-oder
-Herstellen, bei dem
-der Wert aller verwendeten Vormaterialien 50 % des
-Ab-Werk-Preises der
-hergestellten Ware
-nicht überschreitet
-b)
-Andere begünstigte
-Länder
-Herstellen aus Vormaterialien jeder Position, ausgenommen
-aus Vormaterialien
-derselben Position wie
-die hergestellte Ware.
-Jedoch dürfen Vormaterialien derselben
-Position wie die
-hergestellte Ware
-verwendet werden,
-wenn ihr Gesamtwert
-20 % des Ab-WerkPreises der hergestellten Ware nicht überschreitet
-oder
-Herstellen, bei dem
-der Wert aller verwendeten Vormaterialien 50 % des
-Ab-Werk-Preises der
-hergestellten Ware
-nicht überschreitet
 
 ex 3301
 
@@ -2954,34 +2942,56 @@ Herstellen, bei dem der
 Wert aller verwendeten
 Vormaterialien 70 % des
 Ab-Werk-Preises der
-hergestellten Ware nicht
-überschreitet
-
-ex Kapitel 34
-
-Seifen, organische
-grenzflächenaktive
-Stoffe, zubereitete
-Waschmittel, zubereitete Schmiermittel,
-künstliche Wachse,
-zubereitete Wachse,
-
-Herstellen aus Vormaterialien jeder Position,
-ausgenommen aus Vormaterialien derselben
-Position wie die hergestellte Ware. Jedoch dürfen
-Vormaterialien derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 20 % des Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
 
 21
 
-40
+Be- oder Verarbeitungen von Vormaterialien ohne
+Ursprungseigenschaft, die Ursprung verleihen
+(3)
+
+b)
+Andere begünstigte
+Länder
+Herstellen aus Vormaterialien jeder Position, ausgenommen
+aus Vormaterialien
+derselben Position wie
+die hergestellte Ware.
+Jedoch dürfen Vormaterialien derselben
+Position wie die
+hergestellte Ware
+verwendet werden,
+wenn ihr Gesamtwert
+20 % des Ab-WerkPreises der hergestellten Ware nicht überschreitet
+oder
+Herstellen, bei dem
+der Wert aller verwendeten Vormaterialien 50 % des
+Ab-Werk-Preises der
+hergestellten Ware
+nicht überschreitet
+b)
+Andere begünstigte
+Länder
+Herstellen aus Vormaterialien jeder Position, ausgenommen
+aus Vormaterialien
+derselben Position wie
+die hergestellte Ware.
+Jedoch dürfen Vormaterialien derselben
+Position wie die
+hergestellte Ware
+verwendet werden,
+wenn ihr Gesamtwert
+20 % des Ab-WerkPreises der hergestellten Ware nicht überschreitet
+oder
+Herstellen, bei dem
 
 Als Warengruppe gilt jeder Teil der Position, der von den übrigen Waren durch einen
 Strichpunkt getrennt ist.
 
+41
+
 946.39
 
-Ursprungsregelnverordnung
+Aussenhandel
 
 Tarif-Nr.
 
@@ -2991,8 +3001,27 @@ Warenbezeichnung nach HS
 
 (2)
 
+Be- oder Verarbeitungen von Vormaterialien ohne
+Ursprungseigenschaft, die Ursprung verleihen
+(3)
+
+hergestellten Ware nicht
+überschreitet
+
+ex Kapitel 34
+
 ex 3404
 
+Kapitel 35
+
+42
+
+Seifen, organische
+grenzflächenaktive
+Stoffe, zubereitete
+Waschmittel, zubereitete Schmiermittel,
+künstliche Wachse,
+zubereitete Wachse,
 Putzmittel, Kerzen und
 ähnliche Erzeugnisse,
 Modelliermassen,
@@ -3008,23 +3037,26 @@ von Paraffin, von
 Erdölwachsen oder
 von Wachsen aus
 bituminösen Mineralien oder von paraffinischen Rückständen
+Eiweissstoffe; Erzeugnisse auf der Grundlage
+modifizierter Stärken;
+Klebstoffe; Enzyme
 
-Be- oder Verarbeitungen von Vormaterialien ohne
-Ursprungseigenschaft, die Ursprung verleihen
-(3)
+der Wert aller verwendeten Vormaterialien 50 % des
+Ab-Werk-Preises der
+hergestellten Ware
+nicht überschreitet
 
+Herstellen aus Vormaterialien jeder Position,
+ausgenommen aus Vormaterialien derselben
+Position wie die hergestellte Ware. Jedoch dürfen
+Vormaterialien derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 20 % des Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
 oder
 Herstellen, bei dem der Wert aller verwendeten
 Vormaterialien 70 % des Ab-Werk-Preises der
 hergestellten Ware nicht überschreitet
 
 Herstellen aus Vormaterialien jeder Position
-
-Kapitel 35
-
-Eiweissstoffe; Erzeugnisse auf der Grundlage
-modifizierter Stärken;
-Klebstoffe; Enzyme
 
 a)
 LDC
@@ -3051,6 +3083,21 @@ des Ab-Werk-Preises
 der hergestellten Ware
 nicht überschreitet
 
+946.39
+
+Ursprungsregelnverordnung
+
+Tarif-Nr.
+
+Warenbezeichnung nach HS
+
+Be- oder Verarbeitungen von Vormaterialien ohne
+Ursprungseigenschaft, die Ursprung verleihen
+
+(1)
+
+(2)
+
 Kapitel 36
 
 Pulver und Sprengstoffe; pyrotechnische
@@ -3072,6 +3119,12 @@ Ab-Werk-Preises der
 hergestellten Ware nicht
 überschreitet
 oder
+Herstellen, bei dem der
+Wert aller verwendeten
+Vormaterialien 70 % des
+Ab-Werk-Preises der
+hergestellten Ware nicht
+überschreitet
 
 b)
 Andere begünstigte
@@ -3087,32 +3140,6 @@ des Ab-Werk-Preises
 der hergestellten Ware
 nicht überschreitet
 oder
-
-41
-
-946.39
-
-Aussenhandel
-
-Tarif-Nr.
-
-Warenbezeichnung nach HS
-
-(1)
-
-(2)
-
-Be- oder Verarbeitungen von Vormaterialien ohne
-Ursprungseigenschaft, die Ursprung verleihen
-(3)
-
-Herstellen, bei dem der
-Wert aller verwendeten
-Vormaterialien 70 % des
-Ab-Werk-Preises der
-hergestellten Ware nicht
-überschreitet
-
 Herstellen, bei dem
 der Wert aller verwendeten Vormaterialien 50 % des
 Ab-Werk-Preises der
@@ -3160,8 +3187,28 @@ Herstellen, bei dem
 der Wert aller verwendeten Vormaterialien 50 % des
 Ab-Werk-Preises der
 hergestellten Ware
-nicht überschreitet
 
+(3)
+
+43
+
+946.39
+
+Aussenhandel
+
+Tarif-Nr.
+
+Warenbezeichnung nach HS
+
+(1)
+
+(2)
+
+Be- oder Verarbeitungen von Vormaterialien ohne
+Ursprungseigenschaft, die Ursprung verleihen
+(3)
+
+nicht überschreitet
 ex Kapitel 38
 
 Verschiedene Erzeugnisse der chemischen
@@ -3180,45 +3227,13 @@ Ab-Werk-Preises der
 hergestellten Ware nicht
 überschreitet
 oder
-
-b)
-Andere begünstigte
-Länder
-Herstellen aus Vormaterialien jeder Position, ausgenommen
-aus Vormaterialien
-derselben Position wie
-die hergestellte Ware.
-Jedoch dürfen Vormaterialien derselben
-Position wie die hergestellte Ware verwendet werden, wenn
-ihr Gesamtwert 20 %
-des Ab-Werk-Preises
-der hergestellten Ware
-nicht überschreitet
-
-42
-
-946.39
-
-Ursprungsregelnverordnung
-
-Tarif-Nr.
-
-Warenbezeichnung nach HS
-
-(1)
-
-(2)
-
-Be- oder Verarbeitungen von Vormaterialien ohne
-Ursprungseigenschaft, die Ursprung verleihen
-(3)
-
 Herstellen, bei dem der
 Wert aller verwendeten
 Vormaterialien 70 % des
 Ab-Werk-Preises der
 hergestellten Ware nicht
 überschreitet
+
 ex 3803
 
 Tallöl, raffiniert
@@ -3234,6 +3249,52 @@ Vormaterialien 70 % des
 Ab-Werk-Preises der
 hergestellten Ware nicht
 überschreitet
+
+44
+
+b)
+Andere begünstigte
+Länder
+Herstellen aus Vormaterialien jeder Position, ausgenommen
+aus Vormaterialien
+derselben Position wie
+die hergestellte Ware.
+Jedoch dürfen Vormaterialien derselben
+Position wie die hergestellte Ware verwendet werden, wenn
+ihr Gesamtwert 20 %
+des Ab-Werk-Preises
+der hergestellten Ware
+nicht überschreitet
+oder
+Herstellen, bei dem
+der Wert aller verwendeten Vormaterialien
+50 % des Ab-WerkPreises der hergestellten Ware nicht überschreitet
+b)
+Andere begünstigte
+Länder
+Raffinieren von rohem
+Tallöl
+oder
+Herstellen, bei dem
+der Wert aller verwendeten Vormaterialien 50 % des
+Ab-Werk-Preises der
+hergestellten Ware
+nicht überschreitet
+
+946.39
+
+Ursprungsregelnverordnung
+
+Tarif-Nr.
+
+Warenbezeichnung nach HS
+
+Be- oder Verarbeitungen von Vormaterialien ohne
+Ursprungseigenschaft, die Ursprung verleihen
+
+(1)
+
+(2)
 
 ex 3805
 
@@ -3267,21 +3328,24 @@ Ab-Werk-Preises der
 hergestellten Ware nicht
 überschreitet
 
+ex 3807
+
+Schwarzpech, auch
+lediglich Pech genannt
+
+a)
+LDC
+Destillieren von Holzteer
 oder
-Herstellen, bei dem
-der Wert aller verwendeten Vormaterialien
-50 % des Ab-WerkPreises der hergestellten Ware nicht überschreitet
-b)
-Andere begünstigte
-Länder
-Raffinieren von rohem
-Tallöl
-oder
-Herstellen, bei dem
-der Wert aller verwendeten Vormaterialien 50 % des
+Herstellen, bei dem der
+Wert aller verwendeten
+Vormaterialien 70 % des
 Ab-Werk-Preises der
-hergestellten Ware
-nicht überschreitet
+hergestellten Ware nicht
+überschreitet
+
+(3)
+
 b)
 Andere begünstigte
 Länder
@@ -3306,8 +3370,19 @@ der Wert aller verwendeten Vormaterialien 50 % des
 Ab-Werk-Preises der
 hergestellten Ware
 nicht überschreitet
+b)
+Andere begünstigte
+Länder
+Destillieren von
+Holzteer
+oder
+Herstellen, bei dem
+der Wert aller verwendeten Vormaterialien 50 % des
+Ab-Werk-Preises der
+hergestellten Ware
+nicht überschreitet
 
-43
+45
 
 946.39
 
@@ -3320,22 +3395,6 @@ Warenbezeichnung nach HS
 (1)
 
 (2)
-
-ex 3807
-
-Schwarzpech, auch
-lediglich Pech genannt
-
-a)
-LDC
-Destillieren von Holzteer
-oder
-Herstellen, bei dem der
-Wert aller verwendeten
-Vormaterialien 70 % des
-Ab-Werk-Preises der
-hergestellten Ware nicht
-überschreitet
 
 3809 10
 
@@ -3358,6 +3417,14 @@ Fettsäuren; saure Öle
 aus der Raffination;
 technische Fettalkohole
 
+3823
+
+46
+
+Be- oder Verarbeitungen von Vormaterialien ohne
+Ursprungseigenschaft, die Ursprung verleihen
+(3)
+
 a)
 LDC
 Herstellen, bei dem der
@@ -3367,13 +3434,14 @@ Ab-Werk-Preises der
 hergestellten Ware nicht
 überschreitet
 
-3823
-
-44
-
-Be- oder Verarbeitungen von Vormaterialien ohne
-Ursprungseigenschaft, die Ursprung verleihen
-(3)
+b)
+Andere begünstigte
+Länder
+Herstellen, bei dem
+der Wert aller verwendeten Vormaterialien 50 % des
+Ab-Werk-Preises der
+hergestellten Ware
+nicht überschreitet
 
 a)
 LDC
@@ -3388,26 +3456,6 @@ Vormaterialien 70 % des
 Ab-Werk-Preises der
 hergestellten Ware nicht
 überschreitet
-
-b)
-Andere begünstigte
-Länder
-Destillieren von
-Holzteer
-oder
-Herstellen, bei dem
-der Wert aller verwendeten Vormaterialien 50 % des
-Ab-Werk-Preises der
-hergestellten Ware
-nicht überschreitet
-b)
-Andere begünstigte
-Länder
-Herstellen, bei dem
-der Wert aller verwendeten Vormaterialien 50 % des
-Ab-Werk-Preises der
-hergestellten Ware
-nicht überschreitet
 
 b)
 Andere begünstigte
@@ -3428,6 +3476,9 @@ Ursprungsregelnverordnung
 Tarif-Nr.
 
 Warenbezeichnung nach HS
+
+Be- oder Verarbeitungen von Vormaterialien ohne
+Ursprungseigenschaft, die Ursprung verleihen
 
 (1)
 
@@ -3457,17 +3508,6 @@ Ab-Werk-Preises der
 hergestellten Ware nicht
 überschreitet
 
-ex Kapitel 39
-
-Kunststoffe und Waren
-daraus; ausgenommen:
-
-ex 3907
-
-Be- oder Verarbeitungen von Vormaterialien ohne
-Ursprungseigenschaft, die Ursprung verleihen
-(3)
-
 b)
 Andere begünstigte
 Länder
@@ -3491,18 +3531,10 @@ Ab-Werk-Preises der
 hergestellten Ware
 nicht überschreitet
 
-a)
-LDC
-Herstellen aus Vormaterialien jeder Position,
-ausgenommen aus Vormaterialien derselben
-Position wie die hergestellte Ware
-oder
-Herstellen, bei dem der
-Wert aller verwendeten
-Vormaterialien 70 % des
-Ab-Werk-Preises der
-hergestellten Ware nicht
-überschreitet
+ex Kapitel 39
+
+Kunststoffe und Waren
+daraus; ausgenommen:
 
 b)
 Andere begünstigte
@@ -3517,17 +3549,23 @@ der Wert aller verwendeten Vormaterialien 50 % des
 Ab-Werk-Preises der
 hergestellten Ware
 nicht überschreitet
-– Copolymere, aus
-a)
-b)
-Polycarbonat- und
-LDC
-Andere begünstigte
-Acrylnitril-Butadien- Herstellen aus Vormateri- Länder
-Styrol-Copolymeren alien jeder Position,
-Herstellen aus Vor(ABS)
 
-45
+(3)
+
+a)
+LDC
+Herstellen aus Vormaterialien jeder Position,
+ausgenommen aus Vormaterialien derselben
+Position wie die hergestellte Ware
+oder
+Herstellen, bei dem der
+Wert aller verwendeten
+Vormaterialien 70 % des
+Ab-Werk-Preises der
+hergestellten Ware nicht
+überschreitet
+
+47
 
 946.39
 
@@ -3541,10 +3579,26 @@ Warenbezeichnung nach HS
 
 (2)
 
+ex 3907
+
+– Copolymere, aus
+Polycarbonat- und
+Acrylnitril-ButadienStyrol-Copolymeren
+(ABS)
+
+22
+
+23
+
+48
+
 Be- oder Verarbeitungen von Vormaterialien ohne
 Ursprungseigenschaft, die Ursprung verleihen
 (3)
 
+a)
+LDC
+Herstellen aus Vormaterialien jeder Position,
 ausgenommen aus Vormaterialien derselben
 Position wie die hergestellte Ware. Jedoch
 dürfen Vormaterialien
@@ -3562,15 +3616,10 @@ Ab-Werk-Preises der
 hergestellten Ware nicht
 überschreitet
 
-– Polyester
-
-22
-
-23
-
-46
-
-materialien jeder Position, ausgenommen
+b)
+Andere begünstigte
+Länder
+Herstellen aus Vormaterialien jeder Position, ausgenommen
 aus Vormaterialien
 derselben Position wie
 die hergestellte Ware.
@@ -3586,33 +3635,6 @@ der Wert aller verwendeten Vormaterialien 50 % des
 Ab-Werk-Preises der
 hergestellten Ware
 nicht überschreitet
-a)
-b)
-LDC
-Andere begünstigte
-Herstellen aus Vormateri- Länder
-alien jeder Position,
-Herstellen aus Vorausgenommen aus Vormaterialien jeder Posimaterialien derselben
-tion, ausgenommen
-Position wie die hergeaus Vormaterialien
-stellte Ware
-derselben Position wie
-die hergestellte Ware
-oder
-oder
-Herstellen aus Tetrabrompolycarbonat
-Herstellen aus Tetra(Bisphenol A)
-brompolycarbonat
-(Bisphenol A)
-oder
-oder
-Herstellen, bei dem der
-Wert aller verwendeten
-Herstellen, bei dem
-Vormaterialien 70 % des der Wert aller verAb-Werk-Preises der
-wendeten Vormatehergestellten Ware nicht
-rialien 50 % des
-überschreitet
 
 Bei Erzeugnissen, die aus Vormaterialien der Positionen 3901–3906 einerseits und aus
 Vormaterialien der Positionen 3907–3911 andererseits zusammengesetzt sind, gilt diese
@@ -3633,34 +3655,58 @@ Warenbezeichnung nach HS
 
 (2)
 
+– Polyester
+
 ex 3920
 
-ex 3921
-
-ex Kapitel 40
-
-24
-
-25
+Folien und Filme aus
+Ionomeren
 
 Be- oder Verarbeitungen von Vormaterialien ohne
 Ursprungseigenschaft, die Ursprung verleihen
 (3)
 
+a)
+LDC
+Herstellen aus Vormaterialien jeder Position,
+ausgenommen aus Vormaterialien derselben
+Position wie die hergestellte Ware
+oder
+Herstellen aus Tetrabrompolycarbonat
+(Bisphenol A)
+oder
+Herstellen, bei dem der
+Wert aller verwendeten
+Vormaterialien 70 % des
+Ab-Werk-Preises der
+hergestellten Ware nicht
+überschreitet
+
+b)
+Andere begünstigte
+Länder
+Herstellen aus Vormaterialien jeder Position, ausgenommen
+aus Vormaterialien
+derselben Position wie
+die hergestellte Ware
+oder
+Herstellen aus Tetrabrompolycarbonat
+(Bisphenol A)
+oder
+Herstellen, bei dem
+der Wert aller verwendeten Vormaterialien 50 % des
 Ab-Werk-Preises der
 hergestellten Ware
 nicht überschreitet
-Folien und Filme aus
-a)
 b)
-Ionomeren
-LDC
+a)
 Andere begünstigte
+LDC
 Herstellen aus einem Salz Länder
-eines thermoplastischen
 Herstellen aus einem
-Kunststoffs, der ein
-Salz eines thermoMischpolymer aus Ethy- plastischen Kunststoffs, der ein Mischlen und Metacrylsäure,
+eines thermoplastischen
+Salz eines thermoKunststoffs, der ein
+Mischpolymer aus Ethy- plastischen Kunststoffs, der ein Mischlen und Metacrylsäure,
 polymer aus Ethylen
 teilweise neutralisiert
 durch metallische Ionen, und Metacrylsäure,
@@ -3682,44 +3728,8 @@ rialien 50 % des
 Ab-Werk-Preises der
 hergestellten Ware
 nicht überschreitet
-b)
-Folien aus Kunststoffen, a)
-Andere begünstigte
-metallisiert
-LDC
-Herstellen aus hochtrans- Länder
-Herstellen aus hochparenten Polyesterfolien
-transparenten Polyesmit einer Dicke von
-24
-terfolien mit einer
-weniger als 23 Mikron
-Dicke von weniger als
-oder
-23 Mikron25
-Herstellen, bei dem der
-oder
-Wert aller verwendeten
-Vormaterialien 70 % des Herstellen, bei dem
-der Wert aller verAb-Werk-Preises der
-wendeten Vormatehergestellten Ware nicht
-rialien 50 % des
-überschreitet
-Ab-Werk-Preises der
-hergestellten Ware
-nicht überschreitet
-Kautschuk und Waren
-daraus; ausgenommen:
 
-Herstellen aus Vormaterialien jeder Position,
-ausgenommen aus Vormaterialien derselben
-Position wie die hergestellte Ware
-
-Die folgenden Folien gelten als hochtransparent: Folien, deren optische Trübung – gemessen nach ASTM-D 1003-16 mit dem Gardner-Nephelometer (d.h. Haze-Faktor) –
-weniger als 2 % beträgt.
-Die folgenden Folien gelten als hochtransparent: Folien, deren optische Trübung – gemessen nach ASTM-D 1003-16 mit dem Gardner-Nephelometer (d.h. Haze-Faktor) –
-weniger als 2 % beträgt.
-
-47
+49
 
 946.39
 
@@ -3733,14 +3743,27 @@ Warenbezeichnung nach HS
 
 (2)
 
-Be- oder Verarbeitungen von Vormaterialien ohne
-Ursprungseigenschaft, die Ursprung verleihen
-(3)
+ex 3921
 
+Folien aus Kunststoffen, a)
+metallisiert
+LDC
+Herstellen aus hochtransparenten Polyesterfolien
+mit einer Dicke von
+weniger als 23 Mikron24
 oder
-Herstellen, bei dem der Wert aller verwendeten
-Vormaterialien 70 % des Ab-Werk-Preises der
-hergestellten Ware nicht überschreitet
+Herstellen, bei dem der
+Wert aller verwendeten
+Vormaterialien 70 % des
+Ab-Werk-Preises der
+hergestellten Ware nicht
+überschreitet
+
+ex Kapitel 40
+
+Kautschuk und Waren
+daraus; ausgenommen:
+
 4012
 
 runderneuerte oder
@@ -3758,6 +3781,54 @@ oder
 Herstellen, bei dem der Wert aller verwendeten
 Vormaterialien 70 % des Ab-Werk-Preises der
 hergestellten Ware nicht überschreitet
+
+24
+
+25
+
+50
+
+Be- oder Verarbeitungen von Vormaterialien ohne
+Ursprungseigenschaft, die Ursprung verleihen
+(3)
+
+b)
+Andere begünstigte
+Länder
+Herstellen aus hochtransparenten Polyesterfolien mit einer
+Dicke von weniger als
+23 Mikron25
+oder
+Herstellen, bei dem
+der Wert aller verwendeten Vormaterialien 50 % des
+Ab-Werk-Preises der
+hergestellten Ware
+nicht überschreitet
+
+Herstellen aus Vormaterialien jeder Position,
+ausgenommen aus Vormaterialien derselben
+Position wie die hergestellte Ware
+oder
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien 70 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
+
+Die folgenden Folien gelten als hochtransparent: Folien, deren optische Trübung – gemessen nach ASTM-D 1003-16 mit dem Gardner-Nephelometer (d.h. Haze-Faktor) –
+weniger als 2 % beträgt.
+Die folgenden Folien gelten als hochtransparent: Folien, deren optische Trübung – gemessen nach ASTM-D 1003-16 mit dem Gardner-Nephelometer (d.h. Haze-Faktor) –
+weniger als 2 % beträgt.
+
+946.39
+
+Ursprungsregelnverordnung
+
+Tarif-Nr.
+
+Warenbezeichnung nach HS
+
+(1)
+
+(2)
 
 ex Kapitel 41
 
@@ -3786,30 +3857,6 @@ Rohhautleder noch
 anders zugerichtet),
 auch enthaart oder
 gespalten, ausgenommen solche, die durch
-
-4101 bis 4103
-
-48
-
-Herstellen aus Vormaterialien jeder Position,
-ausgenommen aus Vormaterialien derselben
-Position wie die hergestellte Ware
-Herstellen aus Vormaterialien jeder Position
-
-946.39
-
-Ursprungsregelnverordnung
-
-Tarif-Nr.
-
-Warenbezeichnung nach HS
-
-(1)
-
-(2)
-
-4104 bis 4106
-
 Anmerkung 1 c) zu
 diesem Kapitel ausgeschlossen sind; andere
 rohe Häute und Felle
@@ -3821,29 +3868,38 @@ gegerbt noch als Pergament- oder Rohhautleder noch anders zugerichtet), auch ent
 oder gespalten, ausgenommen solche, die
 durch die Anmerkungen 1 b) oder 1 c) zu
 diesem Kapitel ausgeschlossen sind
-Leder und Häute,
-gegerbt oder «crust»
-enthaart, auch gespalten,
-aber nicht zugerichtet
+
+4101 bis 4103
 
 Be- oder Verarbeitungen von Vormaterialien ohne
 Ursprungseigenschaft, die Ursprung verleihen
 (3)
 
-Nachgerben gegerbter oder vorgegerbter Häute
-und Felle der Unterpositionen 4104 11, 4104 19,
-4105 10, 4106 21, 4106 31 oder 4106 91,
-oder
 Herstellen aus Vormaterialien jeder Position,
 ausgenommen aus Vormaterialien derselben
 Position wie die hergestellte Ware
-Herstellen aus Vormaterialien jeder Position,
-ausgenommen aus Vormaterialien derselben
-Position wie die hergestellte Ware. Vormaterialien
-der Unterpositionen 4104 41, 4104 49, 4105 30,
-4106 22, 4106 32 und 4106 92 dürfen jedoch nur
-dann verwendet werden, wenn die gegerbten oder
-getrockneten Häute und Felle im trockenen Zustand nachgegerbt werden
+Herstellen aus Vormaterialien jeder Position
+
+51
+
+946.39
+
+Aussenhandel
+
+Tarif-Nr.
+
+Warenbezeichnung nach HS
+
+(1)
+
+(2)
+
+4104 bis 4106
+
+Leder und Häute,
+gegerbt oder «crust»
+enthaart, auch gespalten,
+aber nicht zugerichtet
 
 4107, 4112,
 4113
@@ -3872,28 +3928,6 @@ ex Kapitel 43
 Pelzfelle und künstliches Pelzwerk; Waren
 daraus, ausgenommen:
 
-Herstellen aus Vormaterialien jeder Position,
-ausgenommen aus Vormaterialien derselben
-Position wie die hergestellte Ware
-oder
-Herstellen, bei dem der Wert aller verwendeten
-Vormaterialien 70 % des Ab-Werk-Preises der
-hergestellten Ware nicht überschreitet
-
-49
-
-946.39
-
-Aussenhandel
-
-Tarif-Nr.
-
-Warenbezeichnung nach HS
-
-(1)
-
-(2)
-
 4301
 
 Rohe Pelzfelle (einschliesslich Köpfe,
@@ -3909,13 +3943,63 @@ zugerichtet, zusammengesetzt:
 oder ähnlichen Formen
 – andere
 
+Herstellen aus Vormaterialien jeder Position,
+ausgenommen aus Vormaterialien derselben
+Position wie die hergestellte Ware
+oder
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien 70 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
+Herstellen aus Vormaterialien jeder Position
+
 ex 4302
+
+52
+
+Be- oder Verarbeitungen von Vormaterialien ohne
+Ursprungseigenschaft, die Ursprung verleihen
+(3)
+
+Nachgerben gegerbter oder vorgegerbter Häute
+und Felle der Unterpositionen 4104 11, 4104 19,
+4105 10, 4106 21, 4106 31 oder 4106 91,
+oder
+Herstellen aus Vormaterialien jeder Position,
+ausgenommen aus Vormaterialien derselben
+Position wie die hergestellte Ware
+Herstellen aus Vormaterialien jeder Position,
+ausgenommen aus Vormaterialien derselben
+Position wie die hergestellte Ware. Vormaterialien
+der Unterpositionen 4104 41, 4104 49, 4105 30,
+4106 22, 4106 32 und 4106 92 dürfen jedoch nur
+dann verwendet werden, wenn die gegerbten oder
+getrockneten Häute und Felle im trockenen Zustand nachgegerbt werden
+
+Bleichen oder Färben mit Zuschneiden und Zusammensetzen von nicht zusammengesetzten
+gegerbten oder zugerichteten Pelzfellen
+Herstellen aus nicht zusammengesetzten gegerbten
+oder zugerichteten Pelzfellen
+
+946.39
+
+Ursprungsregelnverordnung
+
+Tarif-Nr.
+
+Warenbezeichnung nach HS
+
+(1)
+
+(2)
 
 4303
 
 Bekleidung, Bekleidungszubehör und
 andere Waren aus
 Pelzfellen
+
+Herstellen aus nicht zusammengesetzten gegerbten
+oder zugerichteten Pelzfellen der Position 4302
 
 ex Kapitel 44
 
@@ -3938,23 +4022,15 @@ an den Kanten verbunden, und anderes Holz,
 in der Längsrichtung
 gesägt, gemessert oder
 geschält, mit einer
-
-ex 4408
-
-50
-
-Be- oder Verarbeitungen von Vormaterialien ohne
-Ursprungseigenschaft, die Ursprung verleihen
-(3)
-
-Herstellen aus Vormaterialien jeder Position
-
-Bleichen oder Färben mit Zuschneiden und Zusammensetzen von nicht zusammengesetzten
-gegerbten oder zugerichteten Pelzfellen
-Herstellen aus nicht zusammengesetzten gegerbten
-oder zugerichteten Pelzfellen
-Herstellen aus nicht zusammengesetzten gegerbten
-oder zugerichteten Pelzfellen der Position 4302
+Dicke von 6 mm oder
+weniger, gehobelt,
+geschliffen oder an den
+Enden verbunden
+Gefrieste oder profilierte Holzleisten und Holzfriese für Möbel, Rahmen, Innenausstattungen, elektrische Leitungen oder für ähnliche
+Zwecke
+Kisten, Kistchen,
+Verschläge, Trommeln
+und ähnliche Verpackungsmittel, aus Holz
 
 Herstellen aus Vormaterialien jeder Position,
 ausgenommen aus Vormaterialien derselben
@@ -3965,12 +4041,30 @@ Vormaterialien 70 % des Ab-Werk-Preises der
 hergestellten Ware nicht überschreitet
 Hobeln, Schleifen oder an den Enden Verbinden
 
+ex 4408
+
+ex 4410 bis
+ex 4413
+
+ex 4415
+
+Be- oder Verarbeitungen von Vormaterialien ohne
+Ursprungseigenschaft, die Ursprung verleihen
+(3)
+
 An den Kanten verbinden, Hobeln, Schleifen oder
 an den Enden verbinden
 
+Friesen oder Profilieren
+
+Herstellen aus noch nicht auf die erforderlichen
+Masse zugeschnittenen Brettern
+
+53
+
 946.39
 
-Ursprungsregelnverordnung
+Aussenhandel
 
 Tarif-Nr.
 
@@ -3980,26 +4074,13 @@ Warenbezeichnung nach HS
 
 (2)
 
-ex 4410 bis
-ex 4413
-
-ex 4415
-
 ex 4418
+
+– Bauschreiner- und
+Zimmermannsarbeiten, aus Holz
 
 ex 4421
 
-Dicke von 6 mm oder
-weniger, gehobelt,
-geschliffen oder an den
-Enden verbunden
-Gefrieste oder profilierte Holzleisten und Holzfriese für Möbel, Rahmen, Innenausstattungen, elektrische Leitungen oder für ähnliche
-Zwecke
-Kisten, Kistchen,
-Verschläge, Trommeln
-und ähnliche Verpackungsmittel, aus Holz
-– Bauschreiner- und
-Zimmermannsarbeiten, aus Holz
 – gefrieste oder profilierte Leisten und
 Friese
 Holz für Zündhölzer,
@@ -4010,10 +4091,6 @@ Be- oder Verarbeitungen von Vormaterialien ohne
 Ursprungseigenschaft, die Ursprung verleihen
 (3)
 
-Friesen oder Profilieren
-
-Herstellen aus noch nicht auf die erforderlichen
-Masse zugeschnittenen Brettern
 Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position
 wie die hergestellte Ware. Jedoch dürfen Verbundplatten mit Hohlraum-Mittellagen und Schindeln
 («shingles» und «shakes») verwendet werden.
@@ -4061,20 +4138,6 @@ Herstellen, bei dem der Wert aller verwendeten
 Vormaterialien 70 % des Ab-Werk-Preises der
 hergestellten Ware nicht überschreitet
 
-51
-
-946.39
-
-Aussenhandel
-
-Tarif-Nr.
-
-Warenbezeichnung nach HS
-
-(1)
-
-(2)
-
 Kapitel 48
 
 Papiere und Pappen;
@@ -4088,6 +4151,20 @@ oder
 Herstellen, bei dem der Wert aller verwendeten
 Vormaterialien 70 % des Ab-Werk-Preises der
 hergestellten Ware nicht überschreitet
+
+54
+
+946.39
+
+Ursprungsregelnverordnung
+
+Tarif-Nr.
+
+Warenbezeichnung nach HS
+
+(1)
+
+(2)
 
 Kapitel 49
 
@@ -4134,8 +4211,6 @@ Krempeln oder Kämmen von Abfällen von Seide
 26
 27
 
-52
-
 Be- oder Verarbeitungen von Vormaterialien ohne
 Ursprungseigenschaft, die Ursprung verleihen
 (3)
@@ -4166,13 +4241,23 @@ wenn der Wert des
 Weben mit Färben
 verwendeten unbedruck- oder
 ten Gewebes 47,5 % des
+Färben von Garnen
+Ab-Werk-Preises der
+mit Weben
+hergestellten Ware nicht
+oder
+überschreitet
+Bedrucken mit mindestens zwei Voroder Nachbehandlungen (wie Reinigen,
+Bleichen, Merzerisieren, Thermofixieren,
 
 Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
 Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
+
+55
 
 946.39
 
-Ursprungsregelnverordnung
+Aussenhandel
 
 Tarif-Nr.
 
@@ -4186,10 +4271,15 @@ Be- oder Verarbeitungen von Vormaterialien ohne
 Ursprungseigenschaft, die Ursprung verleihen
 (3)
 
+Aufhellen, Kalandrieren, krumpfecht
+Ausrüsten, Fixieren,
+Dekatieren, Imprägnieren, Ausbessern
+und Noppen), wenn
+der Wert des verwendeten unbedruckten
+Gewebes 47,5 % des
 Ab-Werk-Preises der
-hergestellten Ware nicht
-überschreitet
-
+hergestellten Ware
+nicht überschreitet28
 ex Kapitel 51
 
 5106–5110
@@ -4198,6 +4288,8 @@ ex Kapitel 51
 28
 29
 30
+
+56
 
 Wolle, feine und grobe
 Tierhaare; Garne und
@@ -4208,21 +4300,6 @@ oder groben Tierhaaren
 oder Rosshaar
 Gewebe aus Wolle,
 feinen oder groben Tierhaaren oder Rosshaar:
-
-Färben von Garnen
-mit Weben
-oder
-Bedrucken mit mindestens zwei Voroder Nachbehandlungen (wie Reinigen,
-Bleichen, Merzerisieren, Thermofixieren,
-Aufhellen, Kalandrieren, krumpfecht
-Ausrüsten, Fixieren,
-Dekatieren, Imprägnieren, Ausbessern
-und Noppen), wenn
-der Wert des verwendeten unbedruckten
-Gewebes 47,5 % des
-Ab-Werk-Preises der
-hergestellten Ware
-nicht überschreitet28
 
 Herstellen aus Vormaterialien jeder Position,
 ausgenommen aus Vormaterialien derselben
@@ -4242,6 +4319,10 @@ Ausrüsten, Fixieren,
 Dekatieren, Imprägnieren,
 Ausbessern und Noppen),
 wenn der Wert des
+verwendeten unbedruckten Gewebes 47,5 % des
+Ab-Werk-Preises der
+hergestellten Ware nicht
+überschreitet
 
 b)
 Andere begünstigte
@@ -4255,16 +4336,19 @@ jedem Fall mit Weben
 oder
 Weben mit Färben
 oder
+Färben von Garnen
+mit Weben
+oder
+Bedrucken mit mindestens zwei Voroder Nachbehandlungen (wie Reinigen,
+Bleichen, Merzerisieren, Thermofixieren,
 
 Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
 Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
 Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
-
-53
 
 946.39
 
-Aussenhandel
+Ursprungsregelnverordnung
 
 Tarif-Nr.
 
@@ -4278,11 +4362,15 @@ Be- oder Verarbeitungen von Vormaterialien ohne
 Ursprungseigenschaft, die Ursprung verleihen
 (3)
 
-verwendeten unbedruckten Gewebes 47,5 % des
+Aufhellen, Kalandrieren, krumpfecht
+Ausrüsten, Fixieren,
+Dekatieren, Imprägnieren, Ausbessern
+und Noppen), wenn
+der Wert des verwendeten unbedruckten
+Gewebes 47,5 % des
 Ab-Werk-Preises der
-hergestellten Ware nicht
-überschreitet
-
+hergestellten Ware
+nicht überschreitet31
 ex Kapitel 52
 
 Baumwolle; ausgenommen:
@@ -4298,23 +4386,6 @@ Gewebe aus Baumwolle:
 31
 32
 33
-
-54
-
-Färben von Garnen
-mit Weben
-oder
-Bedrucken mit mindestens zwei Voroder Nachbehandlungen (wie Reinigen,
-Bleichen, Merzerisieren, Thermofixieren,
-Aufhellen, Kalandrieren, krumpfecht
-Ausrüsten, Fixieren,
-Dekatieren, Imprägnieren, Ausbessern
-und Noppen), wenn
-der Wert des verwendeten unbedruckten
-Gewebes 47,5 % des
-Ab-Werk-Preises der
-hergestellten Ware
-nicht überschreitet31
 
 Herstellen aus Vormaterialien jeder Position,
 ausgenommen aus Vormaterialien derselben
@@ -4344,6 +4415,107 @@ oder mit Beschichten
 wenn der Wert des
 verwendeten unbedruck- oder
 ten Gewebes 47,5 % des
+Färben von Garnen
+Ab-Werk-Preises der
+mit Weben
+hergestellten Ware nicht
+überschreitet
+oder
+Bedrucken mit mindestens zwei Voroder Nachbehandlungen (wie Reinigen,
+Bleichen, Mercerisieren, Thermofixieren,
+Aufhellen, Kalandrie-
+
+Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
+Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
+Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
+
+57
+
+946.39
+
+Aussenhandel
+
+Tarif-Nr.
+
+Warenbezeichnung nach HS
+
+(1)
+
+(2)
+
+Be- oder Verarbeitungen von Vormaterialien ohne
+Ursprungseigenschaft, die Ursprung verleihen
+(3)
+
+ren, krumpfecht
+Ausrüsten, Fixieren,
+Dekatieren, Imprägnieren, Ausbessern
+und Noppen), wenn
+der Wert des verwendeten unbedruckten
+Gewebes 47,5 % des
+Ab-Werk-Preises der
+hergestellten Ware
+nicht überschreitet34
+ex Kapitel 53
+
+5306–5308
+5309–5311
+
+34
+35
+36
+
+58
+
+Andere pflanzliche
+Spinnstoffe; Papiergarne
+und Gewebe aus Papiergarnen; ausgenommen:
+Garne aus anderen
+pflanzlichen Spinnstoffen; Papiergarne
+Gewebe aus anderen
+pflanzlichen Spinnstoffen; Gewebe aus Papiergarnen:
+
+Herstellen aus Vormaterialien jeder Position,
+ausgenommen aus Vormaterialien derselben
+Position wie die hergestellte Ware
+Spinnen von natürlichen Fasern oder Extrudieren
+von Chemiefasern mit Spinnen35
+a)
+LDC
+Weben36
+oder
+Bedrucken mit mindestens zwei Vor- oder
+Nachbehandlungen
+(wie Reinigen, Bleichen,
+Mercerisieren, Thermofixieren, Aufhellen,
+Kalandrieren, krumpfecht
+Ausrüsten, Fixieren,
+Dekatieren, Imprägnieren,
+Ausbessern und Noppen),
+wenn der Wert des
+verwendeten unbedruckten Gewebes 47,5 % des
+Ab-Werk-Preises der
+hergestellten Ware nicht
+überschreitet
+
+b)
+Andere begünstigte
+Länder
+Spinnen von natürlichen und/oder
+synthetischen oder
+künstlichen Spinnfasern oder Extrudieren
+von synthetischen oder
+künstlichen Filamentgarnen, in jedem Fall
+mit Weben
+oder
+Weben mit Färben
+oder mit Beschichten
+oder
+Färben von Garnen
+mit Weben
+oder
+Bedrucken mit mindestens zwei Voroder Nachbehandlungen (wie Reinigen,
+Bleichen, Mercerisieren, Thermofixieren,
 
 Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
 Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
@@ -4365,117 +4537,6 @@ Be- oder Verarbeitungen von Vormaterialien ohne
 Ursprungseigenschaft, die Ursprung verleihen
 (3)
 
-Ab-Werk-Preises der
-hergestellten Ware nicht
-überschreitet
-
-ex Kapitel 53
-
-5306–5308
-5309–5311
-
-34
-35
-36
-
-Andere pflanzliche
-Spinnstoffe; Papiergarne
-und Gewebe aus Papiergarnen; ausgenommen:
-Garne aus anderen
-pflanzlichen Spinnstoffen; Papiergarne
-Gewebe aus anderen
-pflanzlichen Spinnstoffen; Gewebe aus Papiergarnen:
-
-Färben von Garnen
-mit Weben
-oder
-Bedrucken mit mindestens zwei Voroder Nachbehandlungen (wie Reinigen,
-Bleichen, Mercerisieren, Thermofixieren,
-Aufhellen, Kalandrieren, krumpfecht
-Ausrüsten, Fixieren,
-Dekatieren, Imprägnieren, Ausbessern
-und Noppen), wenn
-der Wert des verwendeten unbedruckten
-Gewebes 47,5 % des
-Ab-Werk-Preises der
-hergestellten Ware
-nicht überschreitet34
-
-Herstellen aus Vormaterialien jeder Position,
-ausgenommen aus Vormaterialien derselben
-Position wie die hergestellte Ware
-Spinnen von natürlichen Fasern oder Extrudieren
-von Chemiefasern mit Spinnen35
-a)
-LDC
-Weben36
-oder
-Bedrucken mit mindestens zwei Vor- oder
-Nachbehandlungen
-(wie Reinigen, Bleichen,
-Mercerisieren, Thermofixieren, Aufhellen,
-Kalandrieren, krumpfecht
-Ausrüsten, Fixieren,
-Dekatieren, Imprägnieren,
-Ausbessern und Noppen),
-wenn der Wert des
-
-b)
-Andere begünstigte
-Länder
-Spinnen von natürlichen und/oder
-synthetischen oder
-künstlichen Spinnfasern oder Extrudieren
-von synthetischen oder
-künstlichen Filamentgarnen, in jedem Fall
-mit Weben
-oder
-Weben mit Färben
-oder mit Beschichten
-
-Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
-Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
-Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
-
-55
-
-946.39
-
-Aussenhandel
-
-Tarif-Nr.
-
-Warenbezeichnung nach HS
-
-(1)
-
-(2)
-
-Be- oder Verarbeitungen von Vormaterialien ohne
-Ursprungseigenschaft, die Ursprung verleihen
-(3)
-
-verwendeten unbedruckten Gewebes 47,5 % des
-Ab-Werk-Preises der
-hergestellten Ware nicht
-überschreitet
-
-5401–5406
-
-5407–5408
-
-37
-38
-39
-
-56
-
-oder
-Färben von Garnen
-mit Weben
-oder
-Bedrucken mit mindestens zwei Voroder Nachbehandlungen (wie Reinigen,
-Bleichen, Mercerisieren, Thermofixieren,
 Aufhellen, Kalandrieren, krumpfecht
 Ausrüsten, Fixieren,
 Dekatieren, Imprägnieren, Ausbessern
@@ -4485,6 +4546,17 @@ Gewebes 47,5 % des
 Ab-Werk-Preises der
 hergestellten Ware
 nicht überschreitet37
+5401–5406
+
+5407–5408
+
+37
+38
+39
+
+Garne, Monofile und
+Nähgarne aus synthetischen oder künstlichen
+Filamenten
 
 Extrudieren von synthetischen oder künstlichen
 Fasern mit Spinnen
@@ -4513,53 +4585,12 @@ Ausbessern und Noppen), Weben mit Färben
 wenn der Wert des veroder mit Beschichten
 wendeten unbedruckten
 oder
-
-Garne, Monofile und
-Nähgarne aus synthetischen oder künstlichen
-Filamenten
-
-Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
-Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
-Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
-
-946.39
-
-Ursprungsregelnverordnung
-
-Tarif-Nr.
-
-Warenbezeichnung nach HS
-
-(1)
-
-(2)
-
-Be- oder Verarbeitungen von Vormaterialien ohne
-Ursprungseigenschaft, die Ursprung verleihen
-(3)
-
 Gewebes 47,5 % des
-Ab-Werk-Preises der
+Zwirnen oder TextuAb-Werk-Preises der
+rieren mit Weben,
 hergestellten Ware nicht
-überschreitet
-
-5501–5507
-5508–5511
-5512–5516
-
-40
-41
-42
-
-Synthetische oder künstliche Spinnfasern
-Garne und Nähgarne aus
-synthetischen oder
-künstlichen Spinnfasern
-Gewebe aus synthetischen oder künstlichen
-Spinnfasern:
-
-Zwirnen oder Texturieren mit Weben,
 wenn der Wert der
+überschreitet
 verwendeten nicht
 gezwirnten/nicht
 texturierten Garne
@@ -4568,44 +4599,12 @@ Ab-Werk-Preises der
 hergestellten Ware
 nicht überschreitet
 oder
-Bedrucken mit mindestens zwei Voroder Nachbehandlungen (wie Reinigen,
-Bleichen, Mercerisieren, Thermofixieren,
-Aufhellen, Kalandrieren, krumpfecht
-Ausrüsten, Fixieren,
-Dekatieren, Imprägnieren, Ausbessern
-und Noppen), wenn
-der Wert des verwendeten unbedruckten
-Gewebes 47,5 % des
-Ab-Werk-Preises der
-hergestellten Ware
-nicht überschreitet40
-
-Extrudieren von Chemiefasern
-Spinnen von natürlichen Fasern oder Extrudieren
-von Chemiefasern mit Spinnen41
-a)
-LDC
-Weben42
-oder
-Bedrucken mit mindestens zwei Vor- oder
-Nachbehandlungen
-(wie Reinigen, Bleichen,
-Mercerisieren, Thermo-
-
-b)
-Andere begünstigte
-Länder
-Spinnen von natürlichen und/oder
-synthetischen oder
-künstlichen Spinnfasern oder Extrudieren
-von synthetischen oder
-künstlichen Filament-
 
 Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
 Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
 Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
 
-57
+59
 
 946.39
 
@@ -4623,7 +4622,45 @@ Be- oder Verarbeitungen von Vormaterialien ohne
 Ursprungseigenschaft, die Ursprung verleihen
 (3)
 
-fixieren, Aufhellen,
+Bedrucken mit mindestens zwei Voroder Nachbehandlungen (wie Reinigen,
+Bleichen, Mercerisieren, Thermofixieren,
+Aufhellen, Kalandrieren, krumpfecht
+Ausrüsten, Fixieren,
+Dekatieren, Imprägnieren, Ausbessern
+und Noppen), wenn
+der Wert des verwendeten unbedruckten
+Gewebes 47,5 % des
+Ab-Werk-Preises der
+hergestellten Ware
+nicht überschreitet40
+5501–5507
+5508–5511
+5512–5516
+
+40
+41
+42
+
+60
+
+Synthetische oder künstliche Spinnfasern
+Garne und Nähgarne aus
+synthetischen oder
+künstlichen Spinnfasern
+Gewebe aus synthetischen oder künstlichen
+Spinnfasern:
+
+Extrudieren von Chemiefasern
+Spinnen von natürlichen Fasern oder Extrudieren
+von Chemiefasern mit Spinnen41
+a)
+LDC
+Weben42
+oder
+Bedrucken mit mindestens zwei Vor- oder
+Nachbehandlungen
+(wie Reinigen, Bleichen,
+Mercerisieren, Thermofixieren, Aufhellen,
 Kalandrieren, krumpfecht
 Ausrüsten, Fixieren,
 Dekatieren, Imprägnieren,
@@ -4634,25 +4671,14 @@ Ab-Werk-Preises der
 hergestellten Ware nicht
 überschreitet
 
-ex Kapitel 56
-
-5602
-
-43
-44
-
-58
-
-Watte, Filze und Vliesstoffe; Spezialgarne;
-Bindfäden, Seile und
-Taue; Seilerwaren;
-ausgenommen:
-Filze, auch imprägniert,
-bestrichen, überzogen
-oder geschichtet:
-– Nadelfilze
-
-garnen, in jedem Fall
+b)
+Andere begünstigte
+Länder
+Spinnen von natürlichen und/oder
+synthetischen oder
+künstlichen Spinnfasern oder Extrudieren
+von synthetischen oder
+künstlichen Filamentgarnen, in jedem Fall
 mit Weben
 oder
 Weben mit Färben
@@ -4661,6 +4687,27 @@ oder
 Färben von Garnen
 mit Weben
 oder
+
+Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
+Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
+Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
+
+946.39
+
+Ursprungsregelnverordnung
+
+Tarif-Nr.
+
+Warenbezeichnung nach HS
+
+(1)
+
+(2)
+
+Be- oder Verarbeitungen von Vormaterialien ohne
+Ursprungseigenschaft, die Ursprung verleihen
+(3)
+
 Bedrucken mit mindestens zwei Voroder Nachbehandlungen (wie Reinigen,
 Bleichen, Mercerisieren, Thermofixieren,
 Aufhellen, Kalandrieren, krumpfecht
@@ -4672,6 +4719,22 @@ Gewebes 47,5 % des
 Ab-Werk-Preises der
 hergestellten Ware
 nicht überschreitet43
+ex Kapitel 56
+
+5602
+
+43
+44
+45
+
+Watte, Filze und Vliesstoffe; Spezialgarne;
+Bindfäden, Seile und
+Taue; Seilerwaren;
+ausgenommen:
+Filze, auch imprägniert,
+bestrichen, überzogen
+oder geschichtet:
+– Nadelfilze
 
 Extrudieren von Chemiefasern mit Spinnen oder
 Spinnen von natürlichen Fasern
@@ -4684,13 +4747,24 @@ Jedoch können
 – Polypropylen-Spinnfasern der Position 5503
 oder 5506, oder
 – Kabel aus Polypropylen-Filamenten der Position 5501,
+bei denen jeweils eine einzelne Faser oder ein
+einzelnes Filament einen Titer von weniger als
+9 dtex aufweist, verwendet werden, wenn ihr
+Gesamtwert 40 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
+oder
+nur Gewebebildung bei Filz aus natürlichen
+Fasern45
 
 Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
 Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
+Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
+
+61
 
 946.39
 
-Ursprungsregelnverordnung
+Aussenhandel
 
 Tarif-Nr.
 
@@ -4726,37 +4800,38 @@ Spinnstoffen
 
 5605
 
-45
 46
 47
 48
 
+62
+
 Metallgarne und metallisierte Garne, auch
 umsponnen, bestehend
+aus Spinnstoffgarnen
+oder aus Streifen und
+dergleichen der Nrn.
+5404 oder 5405, in
+Verbindung mit Metall
+in Form von Fäden,
+Streifen oder Pulver
+oder mit Metallüberzug
 
 Be- oder Verarbeitungen von Vormaterialien ohne
 Ursprungseigenschaft, die Ursprung verleihen
 (3)
 
-bei denen jeweils eine einzelne Faser oder ein
-einzelnes Filament einen Titer von weniger als
-9 dtex aufweist, verwendet werden, wenn ihr
-Gesamtwert 40 % des Ab-Werk-Preises der
-hergestellten Ware nicht überschreitet
-oder
-nur Gewebebildung bei Filz aus natürlichen
-Fasern45
 Extrudieren von Chemiefasern mit Gewebebildung
 oder
 Nur Gewebebildung bei Filz aus natürlichen
 Fasern46
-a)
 b)
-LDC
+a)
 Andere begünstigte
+LDC
 Jeder Vorgang zur Vlies- Länder
-bildung, einschliesslich
 Extrudieren von
+bildung, einschliesslich
 Nadeln
 Chemiefasern oder
 Verwendung von
@@ -4774,13 +4849,10 @@ oder künstlichen Spinnfasern48
 Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
 Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
 Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
-Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
-
-59
 
 946.39
 
-Aussenhandel
+Ursprungsregelnverordnung
 
 Tarif-Nr.
 
@@ -4790,14 +4862,8 @@ Warenbezeichnung nach HS
 
 (2)
 
-aus Spinnstoffgarnen
-oder aus Streifen und
-dergleichen der Nrn.
-5404 oder 5405, in
-Verbindung mit Metall
-in Form von Fäden,
-Streifen oder Pulver
-oder mit Metallüberzug
+5606
+
 Gimpen, umsponnene
 Streifen und dergleichen
 der Nr. 5404 oder 5405
@@ -4806,23 +4872,6 @@ Nr. 5605 und andere als
 umsponnene Garne aus
 Rosshaar); Chenillegarne; Maschengarne
 
-5606
-
-Kapitel 57
-
-49
-50
-
-60
-
-Teppiche und andere
-Bodenbeläge aus
-Spinnstoffen:
-
-Be- oder Verarbeitungen von Vormaterialien ohne
-Ursprungseigenschaft, die Ursprung verleihen
-(3)
-
 Extrudieren von Chemiefasern mit Spinnen oder
 Spinnen von natürlichen und/oder synthetischen
 oder künstlichen Spinnfasern
@@ -4830,6 +4879,13 @@ oder
 Spinnen mit Beflocken
 oder
 Beflocken mit Färben49
+
+Kapitel 57
+
+Teppiche und andere
+Bodenbeläge aus
+Spinnstoffen:
+
 Spinnen von natürlichen und/oder synthetischen
 oder künstlichen Spinnfasern oder Extrudieren von
 synthetischen oder künstlichen Filamentgarnen, in
@@ -4856,12 +4912,21 @@ hergestellten Ware nicht überschreitet
 Jutegewebe kann als Teppichgrund verwendet
 werden
 
+49
+50
+
+Be- oder Verarbeitungen von Vormaterialien ohne
+Ursprungseigenschaft, die Ursprung verleihen
+(3)
+
 Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
 Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
+
+63
 
 946.39
 
-Ursprungsregelnverordnung
+Aussenhandel
 
 Tarif-Nr.
 
@@ -4880,6 +4945,8 @@ ausgenommen:
 
 51
 52
+
+64
 
 Be- oder Verarbeitungen von Vormaterialien ohne
 Ursprungseigenschaft, die Ursprung verleihen
@@ -4940,11 +5007,9 @@ nicht überschreitet52
 Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
 Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
 
-61
-
 946.39
 
-Aussenhandel
+Ursprungsregelnverordnung
 
 Tarif-Nr.
 
@@ -5012,8 +5077,6 @@ Beflocken mit Färben oder mit Bedrucken
 
 5903
 
-62
-
 Be- oder Verarbeitungen von Vormaterialien ohne
 Ursprungseigenschaft, die Ursprung verleihen
 (3)
@@ -5034,9 +5097,11 @@ Wert des verwendeten unbedruckten Gewebes
 47,5 % des Ab-Werk-Preises der hergestellten
 Ware nicht überschreitet
 
+65
+
 946.39
 
-Ursprungsregelnverordnung
+Aussenhandel
 
 Tarif-Nr.
 
@@ -5069,11 +5134,7 @@ oder anderem Material versehen
 53
 54
 
-Kautschutierte Gewebe,
-andere als solche der
-Nr. 5902:
-– Gewirke und
-Gestricke
+66
 
 Be- oder Verarbeitungen von Vormaterialien ohne
 Ursprungseigenschaft, die Ursprung verleihen
@@ -5097,22 +5158,16 @@ Wert des verwendeten unbedruckten Gewebes
 47,5 % des Ab-Werk-Preises der hergestellten
 Ware nicht überschreitet54
 
-Spinnen von natürlichen, synthetischen und/oder
-künstlichen Spinnfasern oder Extrudieren von
-synthetischen oder künstlichen Filamentgarnen, in
-jedem Fall mit Stricken,
-oder
-Stricken mit Färben oder mit Beschichten
-oder
+Kautschutierte Gewebe,
+andere als solche der
+Nr. 5902:
 
 Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
 Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
-
-63
 
 946.39
 
-Aussenhandel
+Ursprungsregelnverordnung
 
 Tarif-Nr.
 
@@ -5122,10 +5177,20 @@ Warenbezeichnung nach HS
 
 (2)
 
+– Gewirke und
+Gestricke
+
 Be- oder Verarbeitungen von Vormaterialien ohne
 Ursprungseigenschaft, die Ursprung verleihen
 (3)
 
+Spinnen von natürlichen, synthetischen und/oder
+künstlichen Spinnfasern oder Extrudieren von
+synthetischen oder künstlichen Filamentgarnen, in
+jedem Fall mit Stricken,
+oder
+Stricken mit Färben oder mit Beschichten
+oder
 Färben von Garnen aus natürlichen Fasern mit
 Stricken55
 Extrudieren von Chemiefasern mit Weben
@@ -5134,11 +5199,7 @@ Extrudieren von Chemiefasern mit Weben
 
 5908
 
-5909–5911
-
 55
-
-64
 
 – andere Gewebe aus
 synthetischem Filamentgarn, mit einem
@@ -5173,22 +5234,13 @@ schlauchförmig gewirkte oder gestrickte
 Stoffe zum Herstellen
 von Glühstrümpfen,
 auch imprägniert:
-– Glühstrümpfe,
-Herstellen aus schlauchförmigen Gewirken für
-imprägniert
-Glühstrümpfe
-– andere
-Herstellen aus Vormaterialien jeder Position,
-ausgenommen aus Vormaterialien derselben
-Position wie die hergestellte Ware
-Waren des technischen
-Bedarfs aus Spinnstoffen:
-
 Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
+
+67
 
 946.39
 
-Ursprungsregelnverordnung
+Aussenhandel
 
 Tarif-Nr.
 
@@ -5198,6 +5250,18 @@ Warenbezeichnung nach HS
 
 (2)
 
+– Glühstrümpfe,
+imprägniert
+– andere
+5909–5911
+
+56
+57
+
+68
+
+Waren des technischen
+Bedarfs aus Spinnstoffen:
 – Polierscheiben und
 -ringe, andere als aus
 Filz der Nr. 5911
@@ -5220,13 +5284,15 @@ mit mehrfacher Kette
 und/oder mehrfachem Schuss der
 Nr. 5911
 
-56
-57
-58
-
 Be- oder Verarbeitungen von Vormaterialien ohne
 Ursprungseigenschaft, die Ursprung verleihen
 (3)
+
+Herstellen aus schlauchförmigen Gewirken für
+Glühstrümpfe
+Herstellen aus Vormaterialien jeder Position,
+ausgenommen aus Vormaterialien derselben
+Position wie die hergestellte Ware
 
 Weben
 a)
@@ -5258,23 +5324,14 @@ Phenolharz,
 – Garne aus aromatischem Polyamid, hergestellt
 durch Polykondensation von
 Metaphenylendiamin und
-Isophthalsäure,
-– Monofile aus
-Polytetrafluorethylen58,
-– Garne aus synthetischen
-Spinnfasern
 
 Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
 Die Verwendung dieses Vormaterials ist auf die Herstellung von Geweben von der auf
 Papiermaschinen verwendeten Art beschränkt
-Die Verwendung dieses Vormaterials ist auf die Herstellung von Geweben von der auf
-Papiermaschinen verwendeten Art beschränkt
-
-65
 
 946.39
 
-Aussenhandel
+Ursprungsregelnverordnung
 
 Tarif-Nr.
 
@@ -5286,20 +5343,19 @@ Warenbezeichnung nach HS
 
 – andere
 
-Kapitel 60
-
+58
 59
 60
-
-66
-
-Gewirkte oder
-gestrickte Stoffe
 
 Be- oder Verarbeitungen von Vormaterialien ohne
 Ursprungseigenschaft, die Ursprung verleihen
 (3)
 
+Isophthalsäure,
+– Monofile aus
+Polytetrafluorethylen58,
+– Garne aus synthetischen
+Spinnfasern
 aus Poly
 (p-Phenylente
 rephthalamid),
@@ -5319,6 +5375,55 @@ synthetischen oder künstlichen Spinnfasern, mit
 Weben60
 oder
 Weben mit Färben oder mit Beschichten
+
+Die Verwendung dieses Vormaterials ist auf die Herstellung von Geweben von der auf
+Papiermaschinen verwendeten Art beschränkt
+Die Verwendung dieses Vormaterials ist auf die Herstellung von Geweben von der auf
+Papiermaschinen verwendeten Art beschränkt.
+Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
+
+69
+
+946.39
+
+Aussenhandel
+
+Tarif-Nr.
+
+Warenbezeichnung nach HS
+
+(1)
+
+(2)
+
+Kapitel 60
+
+Gewirkte oder
+gestrickte Stoffe
+
+Kapitel 61
+
+Bekleidung und Bekleidungszubehör, gewirkt
+oder gestrickt:
+– hergestellt durch
+Zusammennähen
+oder sonstiges
+Zusammenfügen von
+zwei oder mehr zugeschnittenen oder
+abgepassten gewirkten oder gestrickten
+Teilen
+– andere
+
+61
+62
+63
+
+70
+
+Be- oder Verarbeitungen von Vormaterialien ohne
+Ursprungseigenschaft, die Ursprung verleihen
+(3)
+
 Spinnen von natürlichen und/oder synthetischen
 oder künstlichen Spinnfasern oder Extrudieren von
 synthetischen oder künstlichen Filamentgarnen, in
@@ -5336,49 +5441,6 @@ Zwirnen oder Texturieren mit Stricken, wenn der
 Wert der verwendeten nicht gezwirnten/nicht
 texturierten Garne 47,5 % des Ab-Werk-Preises
 der Ware nicht überschreitet
-
-Die Verwendung dieses Vormaterials ist auf die Herstellung von Geweben von der auf
-Papiermaschinen verwendeten Art beschränkt.
-Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
-
-946.39
-
-Ursprungsregelnverordnung
-
-Tarif-Nr.
-
-Warenbezeichnung nach HS
-
-(1)
-
-(2)
-
-Kapitel 61
-
-Bekleidung und Bekleidungszubehör, gewirkt
-oder gestrickt:
-– hergestellt durch
-Zusammennähen
-oder sonstiges
-Zusammenfügen von
-zwei oder mehr zugeschnittenen oder
-abgepassten gewirkten oder gestrickten
-Teilen
-– andere
-
-ex Kapitel 62
-
-61
-62
-63
-
-Bekleidung und Bekleidungszubehör, weder
-gewirkt noch gestrickt;
-ausgenommen:
-
-Be- oder Verarbeitungen von Vormaterialien ohne
-Ursprungseigenschaft, die Ursprung verleihen
-(3)
 
 a)
 LDC
@@ -5398,9 +5460,57 @@ jedem Fall mit Stricken (Herstellen von Formgestricken)
 oder
 Färben von Garnen aus natürlichen Fasern mit
 Stricken (Herstellen von Formgestricken)63
+
+Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
+Siehe Einleitende Bemerkung 6.
+Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
+
+946.39
+
+Ursprungsregelnverordnung
+
+Tarif-Nr.
+
+Warenbezeichnung nach HS
+
+(1)
+
+(2)
+
+ex Kapitel 62
+
+Bekleidung und Bekleidungszubehör, weder
+gewirkt noch gestrickt;
+ausgenommen:
+
 a)
 LDC
 Herstellen aus Geweben
+
+ex 6202,
+ex 6204,
+ex 6206,
+ex 6209 und
+ex 6211
+
+Bekleidung für Frauen,
+Mädchen oder Kleinkinder, bestickt, anderes
+konfektioniertes Bekleidungszubehör für
+Kleinkinder, bestickt
+
+a)
+LDC
+Es gilt die Regel für das
+Kapitel
+
+64
+65
+66
+67
+
+Be- oder Verarbeitungen von Vormaterialien ohne
+Ursprungseigenschaft, die Ursprung verleihen
+(3)
 
 b)
 Andere begünstigte
@@ -5419,66 +5529,6 @@ Fixieren, Dekatieren,
 Imprägnieren, Ausbessern und Noppen),
 wenn der Wert des
 verwendeten unbedruckten Gewebes
-
-Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
-Siehe Einleitende Bemerkung 6.
-Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
-
-67
-
-946.39
-
-Aussenhandel
-
-Tarif-Nr.
-
-Warenbezeichnung nach HS
-
-(1)
-
-(2)
-
-Be- oder Verarbeitungen von Vormaterialien ohne
-Ursprungseigenschaft, die Ursprung verleihen
-(3)
-
-ex 6202,
-ex 6204,
-ex 6206,
-ex 6209 und
-ex 6211
-
-Bekleidung für Frauen,
-Mädchen oder Kleinkinder, bestickt, anderes
-konfektioniertes Bekleidungszubehör für
-Kleinkinder, bestickt
-
-a)
-LDC
-Es gilt die Regel für das
-Kapitel
-
-ex 6210 und
-ex 6216
-
-Feuerschutzausrüstung
-aus Geweben, mit einer
-Folie aus aluminisiertem
-Polyester überzogen
-
-a)
-LDC
-Es gilt die Regel für das
-Kapitel
-
-64
-65
-66
-67
-68
-
-68
-
 47,5 % des Ab-WerkPreises
 der hergestellten
 Ware nicht überschreitet64, 65
@@ -5493,6 +5543,58 @@ wenn der Wert der
 verwendeten nicht
 bestickten Gewebe
 40 % des Ab-WerkPreises der hergestellten Ware nicht überschreitet66, 67
+
+Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
+Siehe Einleitende Bemerkung 6.
+Siehe Einleitende Bemerkung 6.
+Siehe Einleitende Bemerkung 6.
+
+71
+
+946.39
+
+Aussenhandel
+
+Tarif-Nr.
+
+Warenbezeichnung nach HS
+
+(1)
+
+(2)
+
+ex 6210 und
+ex 6216
+
+Feuerschutzausrüstung
+aus Geweben, mit einer
+Folie aus aluminisiertem
+Polyester überzogen
+
+6213 und 6214
+
+Taschentücher, Ziertaschentücher, Schals,
+Umschlagtücher, Halstücher, Kragenschoner,
+Kopftücher, Schleier
+und ähnliche Waren:
+– bestickt
+
+68
+69
+70
+71
+
+72
+
+Be- oder Verarbeitungen von Vormaterialien ohne
+Ursprungseigenschaft, die Ursprung verleihen
+(3)
+
+a)
+LDC
+Es gilt die Regel für das
+Kapitel
+
 b)
 Andere begünstigte
 Länder
@@ -5509,46 +5611,6 @@ mit Konfektionieren
 (einschliesslich
 Zuschneiden)68
 
-Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
-Siehe Einleitende Bemerkung 6.
-Siehe Einleitende Bemerkung 6.
-Siehe Einleitende Bemerkung 6.
-Siehe Einleitende Bemerkung 6.
-
-946.39
-
-Ursprungsregelnverordnung
-
-Tarif-Nr.
-
-Warenbezeichnung nach HS
-
-(1)
-
-(2)
-
-6213 und 6214
-
-Taschentücher, Ziertaschentücher, Schals,
-Umschlagtücher, Halstücher, Kragenschoner,
-Kopftücher, Schleier
-und ähnliche Waren:
-– bestickt
-
-– andere
-
-6217
-
-69
-70
-71
-72
-73
-
-Be- oder Verarbeitungen von Vormaterialien ohne
-Ursprungseigenschaft, die Ursprung verleihen
-(3)
-
 Weben mit Konfektionieren (einschliesslich
 Zuschneiden)
 oder
@@ -5563,6 +5625,37 @@ Bleichen, Mercerisieren, Thermofixieren, Aufhellen, Kalandrieren, krumpfecht Aus
 Dekatieren, Imprägnieren, Ausbessern und Noppen), wenn der Wert des verwendeten unbedruckten Gewebes 47,5 % des
 Ab-Werk-Preises der hergestellten Ware nicht
 überschreitet70, 71
+
+Siehe Einleitende Bemerkung 6.
+Siehe Einleitende Bemerkung 6.
+Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
+Siehe Einleitende Bemerkung 6.
+
+946.39
+
+Ursprungsregelnverordnung
+
+Tarif-Nr.
+
+Warenbezeichnung nach HS
+
+(1)
+
+(2)
+
+– andere
+
+6217
+
+72
+73
+74
+75
+
+Be- oder Verarbeitungen von Vormaterialien ohne
+Ursprungseigenschaft, die Ursprung verleihen
+(3)
+
 Weben mit Konfektionieren (einschliesslich
 Zuschneiden)
 oder
@@ -5577,14 +5670,38 @@ Anderes konfektioniertes Bekleidungszubehör;
 Teile von Bekleidung
 oder von Bekleidungszubehör, andere als
 solche der Nr. 6212:
+– bestickt
+Weben mit Konfektionieren (einschliesslich
+Zuschneiden)
+oder
+Herstellen aus nicht bestickten Geweben, wenn der
+Wert der verwendeten nicht bestickten Gewebe
+40 % des Ab-Werk-Preises der hergestellten Ware
+nicht überschreitet74
+– FeuerschutzWeben mit Konfektionieren (einschliesslich
+ausrüstung aus GeZuschneiden)
+weben, mit einer Fo- oder
+lie aus
+aluminisiertem Poly- Beschichten, wenn der Wert der verwendeten nicht
+beschichteten Gewebe 40 % des Ab-Werk-Preises
+ester überzogen
+der hergestellten Ware nicht überschreitet, mit
+Konfektionieren (einschliesslich Zuschneiden)75
+– Einlagen für Kragen Herstellen aus Vormaterialien jeder Position,
+und Manschetten,
+ausgenommen aus Vormaterialien derselben
+zugeschnitten
+Position wie die hergestellte Ware, wenn der Wert
+aller verwendeten Vormaterialien 40 % des
+Ab-Werk-Preises der hergestellten Ware nicht
+überschreitet
 
-Siehe Einleitende Bemerkung 6.
 Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
 Siehe Einleitende Bemerkung 6.
-Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
+Siehe Einleitende Bemerkung 6.
 Siehe Einleitende Bemerkung 6.
 
-69
+73
 
 946.39
 
@@ -5598,25 +5715,18 @@ Warenbezeichnung nach HS
 
 (2)
 
-– bestickt
-
-– Feuerschutzausrüstung aus Geweben, mit einer Folie aus
-aluminisiertem Polyester überzogen
-– Einlagen für Kragen
-und Manschetten,
-zugeschnitten
-
-– andere
-
 ex Kapitel 63
 
 6301 bis 6304
 
-74
-75
-76
+(3)
 
-70
+– andere
+
+a)
+LDC
+Es gilt die Regel für das
+Kapitel
 
 Andere konfektionierte
 Spinnstoffwaren;
@@ -5628,45 +5738,24 @@ andere Waren zur
 Innenausstattung:
 – aus Filz oder Vliesstoffen
 
-Siehe Einleitende Bemerkung 6.
-Siehe Einleitende Bemerkung 6.
-Siehe Einleitende Bemerkung 6.
-
-Be- oder Verarbeitungen von Vormaterialien ohne
-Ursprungseigenschaft, die Ursprung verleihen
-(3)
-
-Weben mit Konfektionieren (einschliesslich
-Zuschneiden)
-oder
-Herstellen aus nicht bestickten Geweben, wenn der
-Wert der verwendeten nicht bestickten Gewebe
-40 % des Ab-Werk-Preises der hergestellten Ware
-nicht überschreitet74
-Weben mit Konfektionieren (einschliesslich
-Zuschneiden)
-oder
-Beschichten, wenn der Wert der verwendeten nicht
-beschichteten Gewebe 40 % des Ab-Werk-Preises
-der hergestellten Ware nicht überschreitet, mit
-Konfektionieren (einschliesslich Zuschneiden)75
-Herstellen aus Vormaterialien jeder Position,
-ausgenommen aus Vormaterialien derselben
-Position wie die hergestellte Ware, wenn der Wert
-aller verwendeten Vormaterialien 40 % des
-Ab-Werk-Preises der hergestellten Ware nicht
-überschreitet
-a)
-b)
-LDC
-Andere begünstigte
-Länder
-Es gilt die Regel für das
-Kapitel
-Weben mit Konfektionieren (einschliesslich Zuschneiden)76
 Herstellen aus Vormaterialien jeder Position,
 ausgenommen aus Vormaterialien derselben
 Position wie die hergestellte Ware
+
+– andere
+– bestickt
+
+– andere
+
+76
+77
+78
+79
+
+74
+
+Be- oder Verarbeitungen von Vormaterialien ohne
+Ursprungseigenschaft, die Ursprung verleihen
 
 a)
 LDC
@@ -5677,12 +5766,33 @@ Zuschneiden)
 b)
 Andere begünstigte
 Länder
+Weben mit Konfektionieren (einschliesslich Zuschneiden)76
+
+b)
+Andere begünstigte
+Länder
 Extrudieren von
 Chemiefasern oder
 Verwendung von
 natürlichen Fasern, in
 jedem Fall mit Verfahren zur Vliesbildung
 einschliesslich Nadeln
+und Konfektionieren
+(einschliesslich
+Zuschneiden)77
+
+Weben oder Stricken mit Konfektionieren (einschliesslich Zuschneiden)
+oder
+Herstellen aus nicht bestickten Geweben, wenn der
+Wert der verwendeten nicht bestickten Gewebe
+40 % des Ab-Werk-Preises der hergestellten Ware
+nicht überschreitet78, 79
+Weben oder Stricken mit Konfektionieren (einschliesslich Zuschneiden)
+
+Siehe Einleitende Bemerkung 6.
+Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
+Siehe Einleitende Bemerkung 6.
+Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
 
 946.39
 
@@ -5696,17 +5806,6 @@ Warenbezeichnung nach HS
 
 (2)
 
-Be- oder Verarbeitungen von Vormaterialien ohne
-Ursprungseigenschaft, die Ursprung verleihen
-(3)
-
-und Konfektionieren
-(einschliesslich
-Zuschneiden)77
-– andere
-– bestickt
-
-– andere
 6305
 
 Säcke und Beutel zu
@@ -5721,26 +5820,32 @@ Segelbretter oder
 Segelwagen; Campingausrüstungen:
 – aus Vliesstoffen
 
-77
-78
-79
+– andere
+
+6307
+
 80
 81
+82
+83
 
-Weben oder Stricken mit Konfektionieren (einschliesslich Zuschneiden)
-oder
-Herstellen aus nicht bestickten Geweben, wenn der
-Wert der verwendeten nicht bestickten Gewebe
-40 % des Ab-Werk-Preises der hergestellten Ware
-nicht überschreitet78, 79
-Weben oder Stricken mit Konfektionieren (einschliesslich Zuschneiden)
-b)
+Andere konfektionierte
+Waren, einschliesslich
+Schnittmuster zum Herstellen von Bekleidung
+
+Be- oder Verarbeitungen von Vormaterialien ohne
+Ursprungseigenschaft, die Ursprung verleihen
+(3)
+
 a)
-Andere begünstigte
 LDC
-Weben oder Stricken mit Länder
-Extrudieren von CheKonfektionieren (einmiefasern oder Spinschliesslich Zuschneinen von natürlichen
-den)80
+Weben oder Stricken mit
+Konfektionieren (einschliesslich Zuschneiden)80
+
+b)
+Andere begünstigte
+Länder
+Extrudieren von Chemiefasern oder Spinnen von natürlichen
 und/oder synthetschen
 oder künstlichen Fasern mit Weben oder
 Stricken und Konfektionieren (einschliesslich Zuschneiden)81
@@ -5760,14 +5865,22 @@ von natürlichen Fasern,
 sowie in jedem Fall ein
 Verfahren zur Vliesbildung einschliesslich
 Nadelstanzen
+Weben mit Konfektionieren (einschliesslich
+Zuschneiden)82, 83
+oder
+Beschichten, wenn der Wert der verwendeten
+unbeschichteten Gewebe 40 % des Ab-WerkPreises der hergestellten Ware nicht überschreitet,
+mit Konfektionieren (einschliesslich Zuschneiden)
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien 40 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
 
+Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
+Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
 Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
 Siehe Einleitende Bemerkung 6.
-Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
-Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
-Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
 
-71
+75
 
 946.39
 
@@ -5781,13 +5894,8 @@ Warenbezeichnung nach HS
 
 (2)
 
-– andere
+6308
 
-6307
-
-Andere konfektionierte
-Waren, einschliesslich
-Schnittmuster zum Herstellen von Bekleidung
 Warenzusammenstellungen, bestehend aus
 Gewebestücken und
 Garnen, auch mit
@@ -5800,30 +5908,32 @@ aus Spinnstoffen, in
 Verpackungen für den
 Einzelverkauf
 
-6308
-
 ex Kapitel 64
 
+Schuhe, Gamaschen und Herstellen aus Vormaterialien jeder Position,
+ähnliche Waren; Teile
+ausgenommen aus Zusammensetzungen aus
+davon; ausgenommen:
+Schuhoberteilen, die mit einer Brandsohle oder
+anderen Bodenteilen verbunden sind, der Position
 6406
+Schuhteile (einschliess- Herstellen aus Vormaterialien jeder Position,
+lich Schuhoberteile,
+ausgenommen aus Vormaterialien derselben
+auch an anderen Sohlen, Position wie die hergestellte Ware
+als Laufsohlen befestigt); herausnehmbare
+Einlegesohlen, Fersenstücke und ähnliche
+herausnehmbare Waren;
+Gamaschen, Leggins
+und ähnliche Waren
+sowie Teile davon
 
-82
-83
-
-72
+6406
 
 Be- oder Verarbeitungen von Vormaterialien ohne
 Ursprungseigenschaft, die Ursprung verleihen
 (3)
 
-Weben mit Konfektionieren (einschliesslich
-Zuschneiden)82, 83
-oder
-Beschichten, wenn der Wert der verwendeten
-unbeschichteten Gewebe 40 % des Ab-WerkPreises der hergestellten Ware nicht überschreitet,
-mit Konfektionieren (einschliesslich Zuschneiden)
-Herstellen, bei dem der Wert aller verwendeten
-Vormaterialien 40 % des Ab-Werk-Preises der
-hergestellten Ware nicht überschreitet
 a)
 LDC
 Jede Ware in der Warenzusammenstellung muss
@@ -5852,39 +5962,6 @@ wenn ihr Gesamtwert
 15 % des Ab-WerkPreises der Warenzusammenstellung nicht
 überschreitet
 
-Schuhe, Gamaschen und Herstellen aus Vormaterialien jeder Position,
-ähnliche Waren; Teile
-ausgenommen aus Zusammensetzungen aus
-davon; ausgenommen:
-Schuhoberteilen, die mit einer Brandsohle oder
-anderen Bodenteilen verbunden sind, der Position
-6406
-Schuhteile (einschliess- Herstellen aus Vormaterialien jeder Position,
-lich Schuhoberteile,
-ausgenommen aus Vormaterialien derselben
-auch an anderen Sohlen, Position wie die hergestellte Ware
-als Laufsohlen befestigt); herausnehmbare
-Einlegesohlen, Fersenstücke und ähnliche
-herausnehmbare Waren;
-Gamaschen, Leggins
-und ähnliche Waren
-sowie Teile davon
-
-Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Einleitende Bemerkung 5.
-Siehe Einleitende Bemerkung 6.
-
-946.39
-
-Ursprungsregelnverordnung
-
-Tarif-Nr.
-
-Warenbezeichnung nach HS
-
-(1)
-
-(2)
-
 Kapitel 65
 
 Kopfbedeckungen und
@@ -5908,6 +5985,20 @@ oder
 Herstellen, bei dem der Wert aller verwendeten
 Vormaterialien 70 % des Ab-Werk-Preises der
 hergestellten Ware nicht überschreitet
+
+76
+
+946.39
+
+Ursprungsregelnverordnung
+
+Tarif-Nr.
+
+Warenbezeichnung nach HS
+
+(1)
+
+(2)
 
 Kapitel 67
 
@@ -5971,6 +6062,13 @@ LDC
 Herstellen aus Vormaterialien jeder Position,
 ausgenommen aus Vormaterialien derselben
 Position wie die hergestellte Ware
+oder
+Herstellen, bei dem der
+Wert aller verwendeten
+Vormaterialien 70 % des
+Ab-Werk-Preises der
+hergestellten Ware nicht
+überschreitet
 
 b)
 Andere begünstigte
@@ -5978,8 +6076,15 @@ Länder
 Herstellen aus Vormaterialien jeder Position, ausgenommen
 aus Vormaterialien
 derselben Position wie
+die hergestellte Ware
+oder
+Herstellen, bei dem
+der Wert aller verwendeten Vormaterialien 50 % des
+Ab-Werk-Preises der
+hergestellten Ware
+nicht überschreitet
 
-73
+77
 
 946.39
 
@@ -5992,18 +6097,6 @@ Warenbezeichnung nach HS
 (1)
 
 (2)
-
-Be- oder Verarbeitungen von Vormaterialien ohne
-Ursprungseigenschaft, die Ursprung verleihen
-(3)
-
-oder
-Herstellen, bei dem der
-Wert aller verwendeten
-Vormaterialien 70 % des
-Ab-Werk-Preises der
-hergestellten Ware nicht
-überschreitet
 
 ex Kapitel 70
 
@@ -6033,7 +6126,10 @@ andere Verschlüsse, aus
 Glas
 Glaswaren zur Verwendung bei Tisch, in der
 Küche, bei der Toilette,
-im Büro, zum Ausschmücken von Wohnungen oder zu ähnli-
+im Büro, zum Ausschmücken von Wohnungen oder zu ähnlichen Zwecken,
+ausgenommen Waren
+der Nrn. 7010 oder
+7018)
 
 7010
 
@@ -6041,15 +6137,11 @@ im Büro, zum Ausschmücken von Wohnungen oder zu ähnli-
 
 84
 
-74
+78
 
-die hergestellte Ware
-oder
-Herstellen, bei dem
-der Wert aller verwendeten Vormaterialien 50 % des
-Ab-Werk-Preises der
-hergestellten Ware
-nicht überschreitet
+Be- oder Verarbeitungen von Vormaterialien ohne
+Ursprungseigenschaft, die Ursprung verleihen
+(3)
 
 Herstellen aus Vormaterialien jeder Position,
 ausgenommen aus Vormaterialien derselben
@@ -6076,6 +6168,14 @@ Herstellen aus Vormaterialien jeder Position,
 ausgenommen aus Vormaterialien derselben
 Position wie die hergestellte Ware
 oder
+Schleifen von Glaswaren, wenn der Gesamtwert
+der verwendeten nicht geschliffenen Glaswaren
+50 % des Ab-Werk-Preises der hergestellten Ware
+nicht überschreitet
+oder
+mit der Hand ausgeführtes Verzieren (ausgenommen: Siebdruck) von mundgeblasenen Glaswaren,
+wenn der Gesamtwert der verwendeten mundgeblasenen Glaswaren 50 % des Ab-Werk-Preises
+der hergestellten Ware nicht überschreitet
 
 SEMII – «Semiconductor Equipment and Materials Institute Incorporated»
 
@@ -6091,29 +6191,14 @@ Warenbezeichnung nach HS
 
 (2)
 
-chen Zwecken, ausgenommen Waren der
-Nrn. 7010 oder 7018)
-
-Be- oder Verarbeitungen von Vormaterialien ohne
-Ursprungseigenschaft, die Ursprung verleihen
-(3)
-
-Schleifen von Glaswaren, wenn der Gesamtwert
-der verwendeten nicht geschliffenen Glaswaren
-50 % des Ab-Werk-Preises der hergestellten Ware
-nicht überschreitet
-oder
-mit der Hand ausgeführtes Verzieren (ausgenommen: Siebdruck) von mundgeblasenen Glaswaren,
-wenn der Gesamtwert der verwendeten mundgeblasenen Glaswaren 50 % des Ab-Werk-Preises
-der hergestellten Ware nicht überschreitet
-Herstellen aus ungefärbten Glasstapelfasern,
-Glasseidensträngen (Rovings) oder Garnen,
-geschnittenem Textilglas oder Glaswolle
-
 ex 7019
 
 Waren aus Glasfasern
 (ausgenommen: Garne)
+
+Herstellen aus ungefärbten Glasstapelfasern,
+Glasseidensträngen (Rovings) oder Garnen,
+geschnittenem Textilglas oder Glaswolle
 
 ex Kapitel 71
 
@@ -6157,6 +6242,9 @@ ex 7111
 7115
 7117
 
+ex Kapitel 72
+7207
+
 – als Halbzeug oder
 Pulver
 Metalle, mit Edelmetallen plattiert, als
@@ -6166,6 +6254,10 @@ Edelmetallen oder
 Edelmetallplattierungen
 Phantasieschmuck
 
+Be- oder Verarbeitungen von Vormaterialien ohne
+Ursprungseigenschaft, die Ursprung verleihen
+(3)
+
 Herstellen aus mit Edelmetallen plattierten Metallen, in Rohform
 Herstellen aus Vormaterialien jeder Position,
 ausgenommen aus Vormaterialien derselben
@@ -6174,8 +6266,23 @@ Herstellen aus Vormaterialien jeder Position,
 ausgenommen aus Vormaterialien derselben
 Position wie die hergestellte Ware
 oder
+Herstellen aus Teilen aus unedlen Metallen, nicht
+vergoldet, versilbert oder platiniert, wenn der Wert
+aller verwendeten Vormaterialien 50 % des
+Ab-Werk-Preises der hergestellten Ware nicht
+überschreitet
 
-75
+Eisen und Stahl;
+ausgenommen:
+
+Herstellen aus Vormaterialien jeder Position,
+ausgenommen aus Vormaterialien derselben
+Position wie die hergestellte Ware
+Halbzeug aus Eisen oder Herstellen aus Vormaterialien der Position 7201,
+nicht legiertem Stahl
+7202, 7203, 7204, 7205 oder 7206
+
+79
 
 946.39
 
@@ -6189,18 +6296,15 @@ Warenbezeichnung nach HS
 
 (2)
 
-Be- oder Verarbeitungen von Vormaterialien ohne
-Ursprungseigenschaft, die Ursprung verleihen
-(3)
-
-Herstellen aus Teilen aus unedlen Metallen, nicht
-vergoldet, versilbert oder platiniert, wenn der Wert
-aller verwendeten Vormaterialien 50 % des
-Ab-Werk-Preises der hergestellten Ware nicht
-überschreitet
-ex Kapitel 72
-7207
 7208–7216
+
+Flachgewalzte Erzeugnisse, Walzdraht,
+Stabstahl und Profile
+aus Eisen oder nicht
+legiertem Stahl
+Draht aus Eisen oder
+nicht legiertem Stahl
+Halbzeug
 
 7217
 7218 91 und
@@ -6214,70 +6318,54 @@ ex Kapitel 72
 7229
 ex Kapitel 73
 ex 7301
-7302
 
-76
+80
 
-Eisen und Stahl;
-ausgenommen:
-
-Herstellen aus Vormaterialien jeder Position,
-ausgenommen aus Vormaterialien derselben
-Position wie die hergestellte Ware
-Halbzeug aus Eisen oder Herstellen aus Vormaterialien der Position 7201,
-nicht legiertem Stahl
-7202, 7203, 7204, 7205 oder 7206
-Flachgewalzte Erzeug- Herstellen aus Stahl in Rohblöcken (Ingots) oder
-nisse, Walzdraht,
-anderen Rohformen oder Halbzeug der Position
-Stabstahl und Profile
-7206 oder 7207
-aus Eisen oder nicht
-legiertem Stahl
-Herstellen aus Halbzeug der Position 7207
-Draht aus Eisen oder
-nicht legiertem Stahl
-Halbzeug
-Herstellen aus Vormaterialien der Position 7201,
-7202, 7203, 7204, 7205 oder der Unterposition
-7218 10
-Flachgewalzte Erzeug- Herstellen aus Stahl in Rohblöcken (Ingots) oder
-nisse, Walzdraht, Stab- anderen Rohformen oder Halbzeug der Position
-stahl und Profile aus
-7218
+Flachgewalzte Erzeugnisse, Walzdraht, Stabstahl und Profile aus
 nicht rostendem Stahl
 Draht aus rostfreiem
-Herstellen aus Halbzeug der Position 7218
 Stahl
 Halbzeug
-Herstellen aus Vormaterialien der Position 7201,
-7202, 7203, 7204, 7205 oder der Unterposition
-7224 10
-Flachgewalzte Erzeug- Herstellen aus Stahl in Rohblöcken (Ingots) oder
-anderen Rohformen oder Halbzeug der Position
-nisse, Walzdraht,
-7206, 7207, 7218 oder 7224
+Flachgewalzte Erzeugnisse, Walzdraht,
 Stabstahl und Profile
 aus anderem legiertem
 Stahl; Hohlbohrerstäbe
 aus legiertem oder nicht
 legiertem Stahl
 Draht aus anderem
-Herstellen aus Halbzeug der Position 7224
 legierten Stahl
 Waren aus Gusseisen,
 Eisen oder Stahl;
 ausgenommen:
 Spundwanderzeugnisse
-Gleismaterial aus Gusseisen, Eisen oder Stahl;
-Schienen, Leitschienen
-und Zahnstangen, Weichenzungen, Herzstücke, Zungenverbin-
 
+Be- oder Verarbeitungen von Vormaterialien ohne
+Ursprungseigenschaft, die Ursprung verleihen
+(3)
+
+Herstellen aus Stahl in Rohblöcken (Ingots) oder
+anderen Rohformen oder Halbzeug der Position
+7206 oder 7207
+Herstellen aus Halbzeug der Position 7207
+Herstellen aus Vormaterialien der Position 7201,
+7202, 7203, 7204, 7205 oder der Unterposition
+7218 10
+Herstellen aus Stahl in Rohblöcken (Ingots) oder
+anderen Rohformen oder Halbzeug der Position
+7218
+Herstellen aus Halbzeug der Position 7218
+Herstellen aus Vormaterialien der Position 7201,
+7202, 7203, 7204, 7205 oder der Unterposition
+7224 10
+Herstellen aus Stahl in Rohblöcken (Ingots) oder
+anderen Rohformen oder Halbzeug der Position
+7206, 7207, 7218 oder 7224
+
+Herstellen aus Halbzeug der Position 7224
 Herstellen aus Vormaterialien jeder Position,
 ausgenommen aus Vormaterialien derselben
 Position wie die hergestellte Ware
 Herstellen aus Vormaterialien der Position 7207
-Herstellen aus Vormaterialien der Position 7206
 
 946.39
 
@@ -6291,15 +6379,11 @@ Warenbezeichnung nach HS
 
 (2)
 
-7304, 7305
-und 7306
-ex 7307
+7302
 
-7308
-
-ex 7315
-
-dungsstangen und anderes Material für Kreuzungen oder Weichen,
+Gleismaterial aus Gusseisen, Eisen oder Stahl;
+Schienen, Leitschienen
+und Zahnstangen, Weichenzungen, Herzstücke, Zungenverbindungsstangen und anderes Material für Kreuzungen oder Weichen,
 Schwellen, Laschen,
 Schienenstühle, Spannkeile, Unterlagsplatten,
 Klemmplatten, Spurplatten und Spurstangen
@@ -6328,20 +6412,19 @@ Profile, Rohre und
 dergleichen, aus Gusseisen, Eisen oder Stahl
 Gleitschutzketten
 
-ex Kapitel 74
+7304, 7305
+und 7306
+ex 7307
 
-Kupfer und Waren
-daraus; ausgenommen:
+7308
 
-7403
-
-Raffiniertes Kupfer
-und Kupferlegierungen,
-in Rohform
+ex 7315
 
 Be- oder Verarbeitungen von Vormaterialien ohne
 Ursprungseigenschaft, die Ursprung verleihen
 (3)
+
+Herstellen aus Vormaterialien der Position 7206
 
 Herstellen aus Vormaterialien der Position 7206,
 7207, 7208, 7209, 7210, 7211, 7212, 7218, 7219,
@@ -6359,12 +6442,8 @@ Herstellen, bei dem der Wert aller verwendeten
 Vormaterialien der Position 7315 50 % des
 Ab-Werk-Preises der hergestellten Ware nicht
 überschreitet
-Herstellen aus Vormaterialien jeder Position,
-ausgenommen aus Vormaterialien derselben
-Position wie die hergestellte Ware
-Herstellen aus Vormaterialien jeder Position
 
-77
+81
 
 946.39
 
@@ -6374,21 +6453,24 @@ Tarif-Nr.
 
 Warenbezeichnung nach HS
 
-Be- oder Verarbeitungen von Vormaterialien ohne
-Ursprungseigenschaft, die Ursprung verleihen
-
 (1)
 
 (2)
 
-Kapitel 75
+ex Kapitel 74
 
+Kupfer und Waren
+daraus; ausgenommen:
+
+7403
+
+Raffiniertes Kupfer
+und Kupferlegierungen,
+in Rohform
 Nickel und Waren
 daraus
 
-Herstellen aus Vormaterialien jeder Position,
-ausgenommen aus Vormaterialien derselben
-Position wie die hergestellte Ware
+Kapitel 75
 
 ex Kapitel 76
 
@@ -6403,14 +6485,6 @@ Folien und dünne Bänder, aus Aluminium
 (auch bedruckt oder auf
 Papier, Pappe, Kunststoff oder ähnlichen Unterlagen), mit einer Dikke (ohne Unterlage) von
 nicht mehr als 0,2 mm
-
-Herstellen aus Vormaterialien jeder Position,
-ausgenommen aus Vormaterialien derselben
-Position wie die hergestellte Ware
-Herstellen aus Vormaterialien jeder Position
-Herstellen aus Vormaterialien jeder Position,
-ausgenommen aus Vormaterialien derselben
-Position wie die hergestellte Ware und aus Position 7606
 
 Kapitel 77
 
@@ -6429,7 +6503,24 @@ Blei in Rohform:
 – raffiniertes Blei
 – andere
 
+Be- oder Verarbeitungen von Vormaterialien ohne
+Ursprungseigenschaft, die Ursprung verleihen
 (3)
+
+Herstellen aus Vormaterialien jeder Position,
+ausgenommen aus Vormaterialien derselben
+Position wie die hergestellte Ware
+Herstellen aus Vormaterialien jeder Position
+Herstellen aus Vormaterialien jeder Position,
+ausgenommen aus Vormaterialien derselben
+Position wie die hergestellte Ware
+Herstellen aus Vormaterialien jeder Position,
+ausgenommen aus Vormaterialien derselben
+Position wie die hergestellte Ware
+Herstellen aus Vormaterialien jeder Position
+Herstellen aus Vormaterialien jeder Position,
+ausgenommen aus Vormaterialien derselben
+Position wie die hergestellte Ware und aus Position 7606
 
 Herstellen aus Vormaterialien jeder Position,
 ausgenommen aus Vormaterialien derselben
@@ -6464,23 +6555,7 @@ diesen Stoffen
 
 Herstellen aus Vormaterialien jeder Position
 
-ex Kapitel 82
-
-Werkzeuge, Messerschmiedewaren, Essbestecke, aus unedlen
-Metallen; Teile von
-diesen Waren, aus
-unedlen Metallen;
-ausgenommen:
-
-Herstellen aus Vormaterialien jeder Position,
-ausgenommen aus Vormaterialien derselben
-Position wie die hergestellte Ware
-oder
-Herstellen, bei dem der Wert aller verwendeten
-Vormaterialien 70 % des Ab-Werk-Preises der
-hergestellten Ware nicht überschreitet
-
-78
+82
 
 946.39
 
@@ -6494,13 +6569,15 @@ Warenbezeichnung nach HS
 
 (2)
 
-8206
+ex Kapitel 82
 
-Werkzeuge aus mindestens zwei der Nrn.
-8202 bis 8205, in
-Zusammenstellungen
-für den Einzelverkauf
-aufgemacht
+Werkzeuge, Messerschmiedewaren, Essbestecke, aus unedlen
+Metallen; Teile von
+diesen Waren, aus
+unedlen Metallen;
+ausgenommen:
+
+8206
 
 8211
 
@@ -6508,14 +6585,28 @@ aufgemacht
 
 8215
 
+ex Kapitel 83
+
 Be- oder Verarbeitungen von Vormaterialien ohne
 Ursprungseigenschaft, die Ursprung verleihen
 (3)
 
 Herstellen aus Vormaterialien jeder Position,
+ausgenommen aus Vormaterialien derselben
+Position wie die hergestellte Ware
+oder
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien 70 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
+Werkzeuge aus minHerstellen aus Vormaterialien jeder Position,
 ausgenommen aus Vormaterialien der Positionen
-8202 bis 8205. Jedoch darf die Warenzusammenstellung auch Waren der Positionen 8202 bis 8205
+destens zwei der Nrn.
+8202 bis 8205, in
+8202 bis 8205. Jedoch darf die WarenzusammenZusammenstellungen
+stellung auch Waren der Positionen 8202 bis 8205
+für den Einzelverkauf
 enthalten, wenn ihr Gesamtwert 15 % des
+aufgemacht
 Ab-Werk-Preises der Warenzusammenstellung
 nicht überschreitet
 Herstellen aus Vormaterialien jeder Position,
@@ -6544,24 +6635,9 @@ Position wie die hergestellte Ware. Jedoch dürfen
 Fischmesser, ButterGriffe aus unedlen Metallen verwendet werden
 messer, Zuckerzangen
 und ähnliche Waren
-
-ex Kapitel 83
-
 Verschiedene Waren
 aus unedlen Metallen;
 ausgenommen:
-
-ex 8302
-
-Beschläge und ähnliche
-Waren, für Gebäude,
-automatische Türschliesser
-
-ex 8306
-
-Statuetten und andere
-Ziergegenstände, aus
-unedlen Metallen
 
 Herstellen aus Vormaterialien jeder Position,
 ausgenommen aus Vormaterialien derselben
@@ -6570,17 +6646,8 @@ oder
 Herstellen, bei dem der Wert aller verwendeten
 Vormaterialien 70 % des Ab-Werk-Preises der
 hergestellten Ware nicht überschreitet
-Herstellen aus Vormaterialien jeder Position,
-ausgenommen aus Vormaterialien derselben
-Position wie die hergestellte Ware. Jedoch dürfen
-andere Vormaterialien der Position 8302 verwendet werden, wenn ihr Gesamtwert 20 % des
-Ab-Werk-Preises der hergestellten Ware nicht
-überschreitet
-Herstellen aus Vormaterialien jeder Position,
-ausgenommen aus Vormaterialien derselben
-Position wie die hergestellte Ware. Jedoch dürfen
 
-79
+83
 
 946.39
 
@@ -6594,13 +6661,18 @@ Warenbezeichnung nach HS
 
 (2)
 
-Be- oder Verarbeitungen von Vormaterialien ohne
-Ursprungseigenschaft, die Ursprung verleihen
-(3)
+ex 8302
 
-andere Vormaterialien der Position 8306 verwendet werden, wenn ihr Gesamtwert 30 % des
-Ab-Werk-Preises der hergestellten Ware nicht
-überschreitet
+Beschläge und ähnliche
+Waren, für Gebäude,
+automatische Türschliesser
+
+ex 8306
+
+Statuetten und andere
+Ziergegenstände, aus
+unedlen Metallen
+
 ex Kapitel 84
 
 Kernreaktoren, Kessel,
@@ -6625,24 +6697,28 @@ Funkenzündung
 
 8408
 
+84
+
 Kolbenmotoren mit
 Kompressionszündung
 (Diesel- oder Halbdieselmotoren)
 
-8427
+Be- oder Verarbeitungen von Vormaterialien ohne
+Ursprungseigenschaft, die Ursprung verleihen
+(3)
 
-Stapelkarren; andere
-mit Hebevorrichtung
-ausgerüstete Karren
-zum Fördern und für
-das Hantieren
-Wälzlager (Kugellager,
-Rollenlager und Nadellager)
-
-8482
-
-80
-
+Herstellen aus Vormaterialien jeder Position,
+ausgenommen aus Vormaterialien derselben
+Position wie die hergestellte Ware. Jedoch dürfen
+andere Vormaterialien der Position 8302 verwendet werden, wenn ihr Gesamtwert 20 % des
+Ab-Werk-Preises der hergestellten Ware nicht
+überschreitet
+Herstellen aus Vormaterialien jeder Position,
+ausgenommen aus Vormaterialien derselben
+Position wie die hergestellte Ware. Jedoch dürfen
+andere Vormaterialien der Position 8306 verwendet werden, wenn ihr Gesamtwert 30 % des
+Ab-Werk-Preises der hergestellten Ware nicht
+überschreitet
 Herstellen aus Vormaterialien jeder Position,
 ausgenommen aus Vormaterialien derselben
 Position wie die hergestellte Ware
@@ -6662,45 +6738,31 @@ Vormaterialien 70 % des
 Ab-Werk-Preises der
 hergestellten Ware nicht
 überschreitet
-
-b)
-Andere begünstigte
-Länder
-Herstellen, bei dem
-der Wert aller verwendeten Vormaterialien 50 % des
-Ab-Werk-Preises der
-hergestellten Ware
-nicht überschreitet
-a)
-b)
-LDC
-Andere begünstigte
-Länder
-Herstellen, bei dem der
-Wert aller verwendeten
-Herstellen, bei dem
-Vormaterialien 70 % des der Wert aller verAb-Werk-Preises der
-wendeten Vormatehergestellten Ware nicht
-rialien 50 % des
-überschreitet
-Ab-Werk-Preises der
-hergestellten Ware
-nicht überschreitet
-Herstellen, bei dem der Wert aller verwendeten
-Vormaterialien 70 % des Ab-Werk-Preises der
-hergestellten Ware nicht überschreitet
 a)
 LDC
 Herstellen, bei dem der
 Wert aller verwendeten
 Vormaterialien 70 % des
 Ab-Werk-Preises der
+hergestellten Ware nicht
+überschreitet
 
 b)
 Andere begünstigte
 Länder
 Herstellen, bei dem
 der Wert aller verwendeten Vormaterialien 50 % des
+Ab-Werk-Preises der
+hergestellten Ware
+nicht überschreitet
+b)
+Andere begünstigte
+Länder
+Herstellen, bei dem
+der Wert aller verwendeten Vormaterialien 50 % des
+Ab-Werk-Preises der
+hergestellten Ware
+nicht überschreitet
 
 946.39
 
@@ -6714,21 +6776,19 @@ Warenbezeichnung nach HS
 
 (2)
 
-Be- oder Verarbeitungen von Vormaterialien ohne
-Ursprungseigenschaft, die Ursprung verleihen
-(3)
+8427
 
-hergestellten Ware nicht
-überschreitet
-ex Kapitel 85
+Stapelkarren; andere
+mit Hebevorrichtung
+ausgerüstete Karren
+zum Fördern und für
+das Hantieren
+Wälzlager (Kugellager,
+Rollenlager und Nadellager)
 
-8501, 8502
-
-8513
-
-Ab-Werk-Preises der
-hergestellten Ware
-nicht überschreitet
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien 70 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
 
 Elektrische Maschinen
 und Apparate und
@@ -6751,20 +6811,18 @@ Herstellen, bei dem der Wert aller verwendeten
 Vormaterialien 70 % des Ab-Werk-Preises der
 hergestellten Ware nicht überschreitet
 
-Tragbare elektrische
-Lampen zum Betrieb
-mit eigener Stromquelle
-(z.B. mit Primärbatterien, Akkumulatoren,
-Dynamo), andere als
-Beleuchtungsgeräte der
-Nr. 8512
+8482
+
+ex Kapitel 85
+
+8501, 8502
+
+Be- oder Verarbeitungen von Vormaterialien ohne
+Ursprungseigenschaft, die Ursprung verleihen
+(3)
 
 a)
 LDC
-Herstellen aus Vormaterialien jeder Position,
-ausgenommen aus Vormaterialien derselben
-Position wie die hergestellte Ware
-oder
 Herstellen, bei dem der
 Wert aller verwendeten
 Vormaterialien 70 % des
@@ -6789,6 +6847,15 @@ hergestellten Ware nicht
 b)
 Andere begünstigte
 Länder
+Herstellen, bei dem
+der Wert aller verwendeten Vormaterialien 50 % des
+Ab-Werk-Preises der
+hergestellten Ware
+nicht überschreitet
+
+b)
+Andere begünstigte
+Länder
 Herstellen aus Vormaterialien jeder Position, ausgenommen
 aus Vormaterialien
 derselben Position wie
@@ -6800,21 +6867,8 @@ der Wert aller verwendeten Vormaterialien 50 % des
 Ab-Werk-Preises der
 hergestellten Ware
 nicht überschreitet
-b)
-Andere begünstigte
-Länder
-Herstellen aus Vormaterialien jeder Position, ausgenommen
-aus Vormaterialien
-derselben Position wie
-die hergestellte Ware.
-oder
-Herstellen, bei dem
-der Wert aller verwendeten Vormaterialien 50 % des
-Ab-Werk-Preises der
-hergestellten Ware
-nicht überschreitet
 
-81
+85
 
 946.39
 
@@ -6827,6 +6881,29 @@ Warenbezeichnung nach HS
 (1)
 
 (2)
+
+8513
+
+Tragbare elektrische
+Lampen zum Betrieb
+mit eigener Stromquelle
+(z.B. mit Primärbatterien, Akkumulatoren,
+Dynamo), andere als
+Beleuchtungsgeräte der
+Nr. 8512
+
+a)
+LDC
+Herstellen aus Vormaterialien jeder Position,
+ausgenommen aus Vormaterialien derselben
+Position wie die hergestellte Ware
+oder
+Herstellen, bei dem der
+Wert aller verwendeten
+Vormaterialien 70 % des
+Ab-Werk-Preises der
+hergestellten Ware nicht
+überschreitet
 
 8519
 
@@ -6846,6 +6923,52 @@ Vormaterialien 70 % des
 Ab-Werk-Preises der
 hergestellten Ware nicht
 überschreitet
+
+86
+
+Be- oder Verarbeitungen von Vormaterialien ohne
+Ursprungseigenschaft, die Ursprung verleihen
+(3)
+
+b)
+Andere begünstigte
+Länder
+Herstellen aus Vormaterialien jeder Position, ausgenommen
+aus Vormaterialien
+derselben Position wie
+die hergestellte Ware.
+oder
+Herstellen, bei dem
+der Wert aller verwendeten Vormaterialien 50 % des
+Ab-Werk-Preises der
+hergestellten Ware
+nicht überschreitet
+b)
+Andere begünstigte
+Länder
+Herstellen aus Vormaterialien jeder Position, ausgenommen
+aus Vormaterialien
+derselben Position wie
+die hergestellte Ware
+und aus Position 8522
+oder
+Herstellen, bei dem
+der Wert aller verwendeten Vormaterialien 50 % des
+Ab-Werk-Preises der
+hergestellten Ware
+nicht überschreitet
+
+946.39
+
+Ursprungsregelnverordnung
+
+Tarif-Nr.
+
+Warenbezeichnung nach HS
+
+(1)
+
+(2)
 
 8521
 
@@ -6881,6 +7004,13 @@ Matrizen und Galvanos
 zum Herstellen von
 Schallplatten, ausgenommen Waren des
 Kapitels 37
+Sendegeräte für den
+Rundfunk oder das
+Fernsehen, auch mit
+eingebautem Empfangsgerät oder Tonaufnahme- oder Tonwiedergabegerät;
+Fernsehkameras,
+digitale Fotoapparate
+und VideokameraRekorder
 
 a)
 LDC
@@ -6891,26 +7021,26 @@ Ab-Werk-Preises der
 hergestellten Ware nicht
 überschreitet
 
-82
+8525
 
 Be- oder Verarbeitungen von Vormaterialien ohne
 Ursprungseigenschaft, die Ursprung verleihen
 (3)
 
-b)
-Andere begünstigte
-Länder
-Herstellen aus Vormaterialien jeder Position, ausgenommen
-aus Vormaterialien
-derselben Position wie
-die hergestellte Ware
-und aus Position 8522
+a)
+LDC
+Herstellen aus Vormaterialien jeder Position,
+ausgenommen aus Vormaterialien derselben
+Position wie die hergestellte Ware und aus
+Position 8529
 oder
-Herstellen, bei dem
-der Wert aller verwendeten Vormaterialien 50 % des
+Herstellen, bei dem der
+Wert aller verwendeten
+Vormaterialien 70 % des
 Ab-Werk-Preises der
-hergestellten Ware
-nicht überschreitet
+hergestellten Ware nicht
+überschreitet
+
 b)
 Andere begünstigte
 Länder
@@ -6935,44 +7065,34 @@ Ab-Werk-Preises der
 hergestellten Ware
 nicht überschreitet
 
+b)
+Andere begünstigte
+Länder
+Herstellen aus Vormaterialien jeder Position, ausgenommen
+aus Vormaterialien
+derselben Position wie
+die hergestellte Ware
+und aus Position 8529
+oder
+Herstellen, bei dem
+der Wert aller verwendeten Vormaterialien 50 % des
+Ab-Werk-Preises der
+hergestellten Ware
+nicht überschreitet
+
+87
+
 946.39
 
-Ursprungsregelnverordnung
+Aussenhandel
 
 Tarif-Nr.
 
 Warenbezeichnung nach HS
 
-Be- oder Verarbeitungen von Vormaterialien ohne
-Ursprungseigenschaft, die Ursprung verleihen
-
 (1)
 
 (2)
-
-8525
-
-Sendegeräte für den
-Rundfunk oder das
-Fernsehen, auch mit
-eingebautem Empfangsgerät oder Tonaufnahme- oder Tonwiedergabegerät;
-Fernsehkameras,
-digitale Fotoapparate
-und VideokameraRekorder
-
-a)
-LDC
-Herstellen aus Vormaterialien jeder Position,
-ausgenommen aus Vormaterialien derselben
-Position wie die hergestellte Ware und aus
-Position 8529
-oder
-Herstellen, bei dem der
-Wert aller verwendeten
-Vormaterialien 70 % des
-Ab-Werk-Preises der
-hergestellten Ware nicht
-überschreitet
 
 8526
 
@@ -7012,23 +7132,19 @@ ausgenommen aus Vormaterialien derselben
 Position wie die hergestellte Ware und aus
 Position 8529
 oder
+Herstellen, bei dem der
+Wert aller verwendeten
+Vormaterialien 70 % des
+Ab-Werk-Preises der
+hergestellten Ware nicht
+überschreitet
 
+88
+
+Be- oder Verarbeitungen von Vormaterialien ohne
+Ursprungseigenschaft, die Ursprung verleihen
 (3)
 
-b)
-Andere begünstigte
-Länder
-Herstellen aus Vormaterialien jeder Position, ausgenommen
-aus Vormaterialien
-derselben Position wie
-die hergestellte Ware
-und aus Position 8529
-oder
-Herstellen, bei dem
-der Wert aller verwendeten Vormaterialien 50 % des
-Ab-Werk-Preises der
-hergestellten Ware
-nicht überschreitet
 b)
 Andere begünstigte
 Länder
@@ -7053,12 +7169,15 @@ derselben Position wie
 die hergestellte Ware
 und aus Position 8529
 oder
-
-83
+Herstellen, bei dem
+der Wert aller verwendeten Vormaterialien 50 % des
+Ab-Werk-Preises der
+hergestellten Ware
+nicht überschreitet
 
 946.39
 
-Aussenhandel
+Ursprungsregelnverordnung
 
 Tarif-Nr.
 
@@ -7068,16 +7187,6 @@ Warenbezeichnung nach HS
 
 (2)
 
-Be- oder Verarbeitungen von Vormaterialien ohne
-Ursprungseigenschaft, die Ursprung verleihen
-(3)
-
-Herstellen, bei dem der
-Wert aller verwendeten
-Vormaterialien 70 % des
-Ab-Werk-Preises der
-hergestellten Ware nicht
-überschreitet
 8528
 
 Monitoren und Projektoren, ohne eingebautes
@@ -7144,19 +7253,19 @@ hergestellten Ware nicht
 8540 11 und
 8540 12
 
-84
+Be- oder Verarbeitungen von Vormaterialien ohne
+Ursprungseigenschaft, die Ursprung verleihen
+(3)
 
 a)
 LDC
 Herstellen, bei dem der
 Wert aller verwendeten
 Vormaterialien 70 % des
-
-Herstellen, bei dem
-der Wert aller verwendeten Vormaterialien 50 % des
 Ab-Werk-Preises der
-hergestellten Ware
-nicht überschreitet
+hergestellten Ware nicht
+überschreitet
+
 b)
 Andere begünstigte
 Länder
@@ -7190,11 +7299,16 @@ b)
 Andere begünstigte
 Länder
 Herstellen, bei dem
-der Wert aller ver-
+der Wert aller verwendeten Vormaterialien 50 % des
+Ab-Werk-Preises der
+hergestellten Ware
+nicht überschreitet
+
+89
 
 946.39
 
-Ursprungsregelnverordnung
+Aussenhandel
 
 Tarif-Nr.
 
@@ -7204,53 +7318,12 @@ Warenbezeichnung nach HS
 
 (2)
 
-Be- oder Verarbeitungen von Vormaterialien ohne
-Ursprungseigenschaft, die Ursprung verleihen
-(3)
-
-Ab-Werk-Preises der
-hergestellten Ware nicht
-überschreitet
 8542 31–
 8542 33 und
 8542 39
 
-Monolithische integrierte Schaltungen
-
-8544
-
-Isolierte (auch lackisolierte oder elektrolytisch
-oxidierte) Drähte, Kabel
-(einschliesslich Koaxialkabel) und andere
-isolierte Leiter für die
-Elektrotechnik, auch mit
-Anschlussstücken;
-Kabel aus optischen
-einzeln umhüllten
-Fasern, auch elektrische
-Leiter enthaltend oder
-mit Anschlussstücken
-versehen
-Kohleelektroden,
-Kohlebürsten, Kohlen
-für Lampen oder für
-Primärelemente und
-andere Waren aus
-Graphit oder aus anderem Kohlenstoff, auch
-in Verbindung mit
-Metall, für die Elektrotechnik
-Isolatoren aus Stoffen
-aller Art, für die Elektrotechnik
-
-8545
-
-8546
-
-wendeten Vormaterialien 50 % des
-Ab-Werk-Preises der
-hergestellten Ware
-nicht überschreitet
-Herstellen, bei dem der Wert aller verwendeten
+Monolithische integrier- Herstellen, bei dem der Wert aller verwendeten
+te Schaltungen
 Vormaterialien 50 % des Ab-Werk-Preises der
 hergestellten Ware nicht überschreitet
 oder
@@ -7260,10 +7333,47 @@ ein Halbleitersubstrat integrierte Schaltungen
 gebildet werden, auch wenn der Zusammenbau
 und/oder das Testen in einer Nichtvertragspartei
 stattfinden
+Isolierte (auch lackiso- a)
+b)
+lierte oder elektrolytisch LDC
+Andere begünstigte
+oxidierte) Drähte, Kabel Herstellen, bei dem der
+Länder
+(einschliesslich Koaxi- Wert aller verwendeten
+Herstellen, bei dem
+alkabel) und andere
+Vormaterialien 70 % des der Wert aller verisolierte Leiter für die
+Ab-Werk-Preises der
+wendeten VormateElektrotechnik, auch mit hergestellten Ware nicht
+rialien 50 % des
+Anschlussstücken;
+überschreitet
+Ab-Werk-Preises der
+Kabel aus optischen
+hergestellten Ware
+einzeln umhüllten
+nicht überschreitet
+Fasern, auch elektrische
+Leiter enthaltend oder
+mit Anschlussstücken
+versehen
+Kohleelektroden,
+Herstellen, bei dem der Wert aller verwendeten
+Kohlebürsten, Kohlen
+Vormaterialien 70 % des Ab-Werk-Preises der
+für Lampen oder für
+hergestellten Ware nicht überschreitet
+Primärelemente und
+andere Waren aus
+Graphit oder aus anderem Kohlenstoff, auch
+in Verbindung mit
+Metall, für die Elektrotechnik
+Isolatoren aus Stoffen
 a)
 b)
-LDC
+aller Art, für die Elekt- LDC
 Andere begünstigte
+rotechnik
 Länder
 Herstellen, bei dem der
 Wert aller verwendeten
@@ -7276,33 +7386,21 @@ Ab-Werk-Preises der
 hergestellten Ware
 nicht überschreitet
 
-Herstellen, bei dem der Wert aller verwendeten
-Vormaterialien 70 % des Ab-Werk-Preises der
-hergestellten Ware nicht überschreitet
+8544
 
-a)
-LDC
-Herstellen, bei dem der
-Wert aller verwendeten
-Vormaterialien 70 % des
-Ab-Werk-Preises der
-hergestellten Ware nicht
-überschreitet
+8545
 
-b)
-Andere begünstigte
-Länder
-Herstellen, bei dem
-der Wert aller verwendeten Vormaterialien 50 % des
-Ab-Werk-Preises der
-hergestellten Ware
-nicht überschreitet
+8546
 
-85
+90
+
+Be- oder Verarbeitungen von Vormaterialien ohne
+Ursprungseigenschaft, die Ursprung verleihen
+(3)
 
 946.39
 
-Aussenhandel
+Ursprungsregelnverordnung
 
 Tarif-Nr.
 
@@ -7406,6 +7504,29 @@ Ab-Werk-Preises der
 hergestellten Ware nicht
 überschreitet
 
+b)
+Andere begünstigte
+Länder
+Herstellen, bei dem
+der Wert aller verwendeten Vormaterialien 50 % des
+Ab-Werk-Preises der
+hergestellten Ware
+nicht überschreitet
+
+91
+
+946.39
+
+Aussenhandel
+
+Tarif-Nr.
+
+Warenbezeichnung nach HS
+
+(1)
+
+(2)
+
 8711
 
 Motorräder (einschliesslich Motorfahrräder) und Fahrräder mit
@@ -7416,38 +7537,6 @@ a)
 LDC
 Herstellen aus Vormaterialien jeder Position,
 ausgenommen aus Vormaterialien derselben
-
-86
-
-b)
-Andere begünstigte
-Länder
-Herstellen, bei dem
-der Wert aller verwendeten Vormaterialien 50 % des
-Ab-Werk-Preises der
-hergestellten Ware
-nicht überschreitet
-b)
-Andere begünstigte
-Länder
-Herstellen aus Vormaterialien jeder Position, ausgenommen
-
-946.39
-
-Ursprungsregelnverordnung
-
-Tarif-Nr.
-
-Warenbezeichnung nach HS
-
-(1)
-
-(2)
-
-Be- oder Verarbeitungen von Vormaterialien ohne
-Ursprungseigenschaft, die Ursprung verleihen
-(3)
-
 Position wie die hergestellte Ware
 oder
 Herstellen, bei dem der
@@ -7457,19 +7546,13 @@ Ab-Werk-Preises der
 hergestellten Ware nicht
 überschreitet
 
-aus Vormaterialien
-derselben Position wie
-die hergestellte Ware
-oder
-Herstellen, bei dem
-der Wert aller verwendeten Vormaterialien 50 % des
-Ab-Werk-Preises der
-hergestellten Ware
-nicht überschreitet
-
 ex Kapitel 88
 
 Luft- oder Raumfahrzeuge, ausgenommen:
+
+ex 8804
+
+Rotierende Fallschirme
 
 Herstellen aus Vormaterialien jeder Position,
 ausgenommen aus Vormaterialien derselben
@@ -7486,13 +7569,29 @@ Herstellen, bei dem der Wert aller verwendeten
 Vormaterialien 70 % des Ab-Werk-Preises der
 hergestellten Ware nicht überschreitet
 
-ex 8804
-
-Rotierende Fallschirme
-
 Kapitel 89
 
 Wasserfahrzeuge
+
+92
+
+Be- oder Verarbeitungen von Vormaterialien ohne
+Ursprungseigenschaft, die Ursprung verleihen
+(3)
+
+b)
+Andere begünstigte
+Länder
+Herstellen aus Vormaterialien jeder Position, ausgenommen
+aus Vormaterialien
+derselben Position wie
+die hergestellte Ware
+oder
+Herstellen, bei dem
+der Wert aller verwendeten Vormaterialien 50 % des
+Ab-Werk-Preises der
+hergestellten Ware
+nicht überschreitet
 
 Herstellen aus Vormaterialien jeder Position,
 ausgenommen aus Vormaterialien derselben
@@ -7501,6 +7600,18 @@ oder
 Herstellen, bei dem der Wert aller verwendeten
 Vormaterialien 70 % des Ab-Werk-Preises der
 hergestellten Ware nicht überschreitet
+
+946.39
+
+Ursprungsregelnverordnung
+
+Tarif-Nr.
+
+Warenbezeichnung nach HS
+
+(1)
+
+(2)
 
 ex Kapitel 90
 
@@ -7515,31 +7626,6 @@ und Geräte; Teile und
 Zubehör für diese
 Instrumente, Apparate
 und Geräte, ausgenommen:
-
-Herstellen aus Vormaterialien jeder Position,
-ausgenommen aus Vormaterialien derselben
-Position wie die hergestellte Ware
-oder
-Herstellen, bei dem der Wert aller verwendeten
-Vormaterialien 70 % des Ab-Werk-Preises der
-hergestellten Ware nicht überschreitet
-
-87
-
-946.39
-
-Aussenhandel
-
-Tarif-Nr.
-
-Warenbezeichnung nach HS
-
-(1)
-
-(2)
-
-9002
-
 Linsen, Prismen, Spiegel und andere optische
 Elemente, aus Stoffen
 aller Art, gefasst,
@@ -7548,14 +7634,13 @@ aus optisch nicht bearbeitetem Glas, für
 Instrumente, Apparate
 und Geräte
 
-a)
-LDC
-Herstellen, bei dem der
-Wert aller verwendeten
-Vormaterialien 70 % des
-Ab-Werk-Preises der
-hergestellten Ware nicht
-überschreitet
+Herstellen aus Vormaterialien jeder Position,
+ausgenommen aus Vormaterialien derselben
+Position wie die hergestellte Ware
+oder
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien 70 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
 
 9033
 
@@ -7598,9 +7683,55 @@ Waffen, Munition und
 Teile und Zubehör
 davon
 
+9002
+
+Be- oder Verarbeitungen von Vormaterialien ohne
+Ursprungseigenschaft, die Ursprung verleihen
+(3)
+
+a)
+LDC
+Herstellen, bei dem der
+Wert aller verwendeten
+Vormaterialien 70 % des
+Ab-Werk-Preises der
+hergestellten Ware nicht
+überschreitet
+
+b)
+Andere begünstigte
+Länder
+Herstellen, bei dem
+der Wert aller verwendeten Vormaterialien 50 % des
+Ab-Werk-Preises der
+hergestellten Ware
+nicht überschreitet
+b)
+Andere begünstigte
+Länder
+Herstellen, bei dem
+der Wert aller verwendeten Vormaterialien 50 % des
+Ab-Werk-Preises der
+hergestellten Ware
+nicht überschreitet
+
 Herstellen, bei dem der Wert aller verwendeten
 Vormaterialien 50 % des Ab-Werk-Preises der
 hergestellten Ware nicht überschreitet
+
+93
+
+946.39
+
+Aussenhandel
+
+Tarif-Nr.
+
+Warenbezeichnung nach HS
+
+(1)
+
+(2)
 
 Kapitel 94
 
@@ -7634,28 +7765,35 @@ Herstellen, bei dem der Wert aller verwendeten
 Vormaterialien 70 % des Ab-Werk-Preises der
 hergestellten Ware nicht überschreitet
 
-88
+ex 9506
+
+Golfschläger und Teile
+davon
+
+Herstellen aus Vormaterialien jeder Position,
+ausgenommen aus Vormaterialien derselben
+Position wie die hergestellte Ware. Jedoch dürfen
+Rohformen zum Herstellen von Golfschlägern
+verwendet werden
+
+ex Kapitel 96
+
+Verschiedene Waren,
+ausgenommen:
+
+Herstellen aus Vormaterialien jeder Position,
+ausgenommen aus Vormaterialien derselben
+Position wie die hergestellte Ware
+oder
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien 70 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
+
+94
 
 Be- oder Verarbeitungen von Vormaterialien ohne
 Ursprungseigenschaft, die Ursprung verleihen
 (3)
-
-b)
-Andere begünstigte
-Länder
-Herstellen, bei dem
-der Wert aller verwendeten Vormaterialien 50 % des
-Ab-Werk-Preises der
-hergestellten Ware
-nicht überschreitet
-b)
-Andere begünstigte
-Länder
-Herstellen, bei dem
-der Wert aller verwendeten Vormaterialien 50 % des
-Ab-Werk-Preises der
-hergestellten Ware
-nicht überschreitet
 
 946.39
 
@@ -7669,39 +7807,9 @@ Warenbezeichnung nach HS
 
 (2)
 
-ex 9506
-
-Golfschläger und Teile
-davon
-
-ex Kapitel 96
-
-Verschiedene Waren,
-ausgenommen:
-
 9601 und 9602
 
-9603
-
-Be- oder Verarbeitungen von Vormaterialien ohne
-Ursprungseigenschaft, die Ursprung verleihen
-(3)
-
-Herstellen aus Vormaterialien jeder Position,
-ausgenommen aus Vormaterialien derselben
-Position wie die hergestellte Ware. Jedoch dürfen
-Rohformen zum Herstellen von Golfschlägern
-verwendet werden
-
-Herstellen aus Vormaterialien jeder Position,
-ausgenommen aus Vormaterialien derselben
-Position wie die hergestellte Ware
-oder
-Herstellen, bei dem der Wert aller verwendeten
-Vormaterialien 70 % des Ab-Werk-Preises der
-hergestellten Ware nicht überschreitet
-Elfenbein, Bein, Schild- Herstellen aus Vormaterialien jeder Position
-patt, Horn, Geweihe,
+Elfenbein, Bein, Schildpatt, Horn, Geweihe,
 Korallen, Perlmutter
 und andere tierische
 Schnitzstoffe, bearbeitet, und Waren aus
@@ -7725,10 +7833,8 @@ nicht gehärtete Gelatine,
 bearbeitet, andere als
 solche der Nr. 3503, und
 Waren aus nicht gehärteter Gelatine
-Herstellen, bei dem der Wert aller verwendeten
 Besen und Bürsten,
-einschliesslich solcher, Vormaterialien 70 % des Ab-Werk-Preises der
-hergestellten Ware nicht überschreitet
+einschliesslich solcher,
 die Teile von Maschinen, Apparaten oder
 Fahrzeugen sind,
 mechanische Besen
@@ -7736,8 +7842,36 @@ ohne Motor, zum
 Handgebrauch, Pinsel
 und Wedel; Pinselköpfe;
 Tampons und Roller
+zum Anstreichen;
+Wischer aus Kautschuk
+oder ähnlichen
+geschmeidigen Stoffen
+Reisezusammenstellungen (Necessaires) von
+Waren zur Körperpflege, zum Nähen oder
+zum Reinigen von
+Schuhen oder Bekleidungen
 
-89
+9603
+
+9605
+
+Be- oder Verarbeitungen von Vormaterialien ohne
+Ursprungseigenschaft, die Ursprung verleihen
+(3)
+
+Herstellen aus Vormaterialien jeder Position
+
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien 70 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
+
+Jede Ware in der Warenzusammenstellung muss
+die Regel erfüllen, die anzuwenden wäre, wenn sie
+nicht in der Warenzusammenstellung enthalten
+wäre. Jedoch dürfen Waren ohne Ursprungseigenschaft mitverwendet werden, wenn ihr Gesamtwert
+15 % des Ab-Werk-Preises der Warenzusammenstellung nicht überschreitet
+
+95
 
 946.39
 
@@ -7751,31 +7885,13 @@ Warenbezeichnung nach HS
 
 (2)
 
-9605
-
 9606
 
-9608
-
-9612
-
-9613 20
-
-9614
-
-90
-
-zum Anstreichen;
-Wischer aus Kautschuk
-oder ähnlichen
-geschmeidigen Stoffen
-Reisezusammenstellungen (Necessaires) von
-Waren zur Körperpflege, zum Nähen oder
-zum Reinigen von
-Schuhen oder Bekleidungen
 Knöpfe und Druckknöpfe; Knopfformen
 und andere Knopfoder Druckknopfteile;
 Knopfrohlinge
+
+9608
 
 Kugelschreiber; Schreiber und Markierstifte,
 mit Filzspitze oder mit
@@ -7799,20 +7915,30 @@ Kassetten; Stempelkissen, auch getränkt, auch
 mit Schachteln
 Taschenfeuerzeuge, für
 Gas, nachfüllbar
+
+9612
+
+9613 20
+
+9614
+
 Tabakpfeifen
 (einschliesslich Pfeifenköpfe), Zigarren- und
 Zigarettenspitzen, und
 Teile davon
 
+Kapitel 97
+
+Kunstgegenstände,
+Sammlungsstücke und
+Antiquitäten
+
+96
+
 Be- oder Verarbeitungen von Vormaterialien ohne
 Ursprungseigenschaft, die Ursprung verleihen
 (3)
 
-Jede Ware in der Warenzusammenstellung muss
-die Regel erfüllen, die anzuwenden wäre, wenn sie
-nicht in der Warenzusammenstellung enthalten
-wäre. Jedoch dürfen Waren ohne Ursprungseigenschaft mitverwendet werden, wenn ihr Gesamtwert
-15 % des Ab-Werk-Preises der Warenzusammenstellung nicht überschreitet
 Herstellen:
 – aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
 die hergestellte Ware und
@@ -7833,38 +7959,13 @@ Ab-Werk-Preises der hergestellten Ware nicht
 überschreitet
 Herstellen aus Vormaterialien jeder Position
 
-946.39
-
-Ursprungsregelnverordnung
-
-Tarif-Nr.
-
-Warenbezeichnung nach HS
-
-(1)
-
-(2)
-
-Kapitel 97
-
-Kunstgegenstände,
-Sammlungsstücke und
-Antiquitäten
-
-Be- oder Verarbeitungen von Vormaterialien ohne
-Ursprungseigenschaft, die Ursprung verleihen
-(3)
-
 Herstellen aus Vormaterialien jeder Position,
 ausgenommen aus Vormaterialien derselben
 Position wie die hergestellte Ware
 
-91
+Ursprungsregelnverordnung
 
 946.39
-
-Aussenhandel
-
 Anhang 2
 
 Ursprungszeugnis nach Formular A
@@ -7872,11 +7973,12 @@ Der Text des Ursprungszeugnisses nach Formular A (auf Französisch oder Englisch
 kann unter folgendem Link heruntergeladen werden:
 http://www.unctad.org/Templates/Page.asp?intItemID=4392&lang=1.
 
-92
-
-Ursprungsregelnverordnung
+97
 
 946.39
+
+Aussenhandel
+
 Anhang 385
 (Art. 35)
 
@@ -7892,7 +7994,6 @@ The exporter of the products covered by this document (customs authorization
 No …88) declares that, except where otherwise clearly indicated, these products are
 of preferential …89 origin according to the rules of origin of the Generalized System
 of Preferences of Switzerland.
-
 (Ort und Datum)90
 (Unterschrift des Exporteurs und Name
 des Unterzeichneten in Druckschrift)91
@@ -7906,6 +8007,8 @@ des Unterzeichneten in Druckschrift)91
 89
 90
 91
+
+98
 
 Fassung gemäss Anhang Ziff. 4 der V vom 23. Mai 2012 über das Ausstellen von
 Ursprungsnachweisen, in Kraft seit 1. Juli 2012 (AS 2012 3477).
@@ -7926,12 +8029,9 @@ des begünstigten Landes.
 Diese Angaben können entfallen, wenn sie in der Rechnung selbst enthalten sind.
 Für ermächtigte Ausführer entfällt die Pflicht zur eigenhändigen Unterschrift.
 
-93
+Ursprungsregelnverordnung
 
 946.39
-
-Aussenhandel
-
 Anhang 4
 
 Warenverkehrsbescheinigung EUR.1
@@ -7939,11 +8039,12 @@ Der Text der Warenverkehrsbescheinigung EUR.1 kann unter folgendem Link
 heruntergeladen werden:
 http://www.ezv.admin.ch/pdf_linker.php?doc=D30_1_6_1_d.
 
-94
-
-Ursprungsregelnverordnung
+99
 
 946.39
+
+Aussenhandel
+
 Anhang 5
 (Art. 12 Abs. 2)
 
@@ -7985,11 +8086,11 @@ ex 6405
 Andere Schuhe mit Laufsohlen aus Leder, rekonstituiertem
 Leder, Kautschuk oder Kunststoff
 
-95
+100
 
 946.39
 
-Aussenhandel
+Ursprungsregelnverordnung
 
 Anhang 6
 (Art. 12 Abs. 3)
@@ -8008,4 +8109,10 @@ Philippinen, Thailand, Vietnam
 Den ASEAN Mitgliedländern Brunei Darussalam und Singapur wird die regionale
 Kumulierung nicht gewährt, da sie keine begünstigten Länder sind.
 
-96
+101
+
+946.39
+
+102
+
+Aussenhandel
