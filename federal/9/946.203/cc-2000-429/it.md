@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Ordinanza del 2 ottobre 2000 che istituisce provvedimenti nei confronti delle persone e delle organizzazioni legate a Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban"
 lang: "it"
-version: "2014-01-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20140122/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20140122-it-pdf-a.pdf"
+version: "2014-03-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20140312/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20140312-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 che istituisce provvedimenti nei confronti
 delle persone e delle organizzazioni legate a
 Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban1
-del 2 ottobre 2000 (Stato 22 gennaio 2014)
+del 2 ottobre 2000 (Stato 12 marzo 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge federale del 22 marzo 20022 sull’applicazione di
@@ -292,7 +292,7 @@ finanziarie e al divieto di fornire armamenti
 6
 
 Non pubblicato nella RU (vedi RU 2013 255 465 691 819 1217 1365 2069 2445 2705
-3201 3281 4097 5493, 2014 393).
+3201 3281 4097 5493, 2014 393 e 631).
 È possibile ordinare il contenuto dell’allegato presso il settore Sanzioni della SECO,
 Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
 www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi.
