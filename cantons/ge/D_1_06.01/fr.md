@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 06.01"
 title: "Règlement d'application de la loi sur le financement de la solidarité internationale"
 lang: "fr"
-version: "2013-03-04"
-source: "https://www.lexfind.ch/tolv/169509/fr"
+version: "2014-03-12"
+source: "https://www.lexfind.ch/tolv/169510/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30860"
 format: "pdf"
 ---
@@ -49,10 +49,9 @@ f) protection de la vie et des droits humains (promotion de la paix, bonne gouve
 g) coopération au développement économique et commercial (partenariat public-privé (PPP) selon les critères définis dans le cadre de l'Agenda 21 cantonal). (1)
 2 Elle prend en général la forme d’un soutien financier, conformément aux dispositions du chapitre II.
 Art. 4 (1) Autorité compétente
-1 Le département de la sécurité (5) (ci-après : département) est chargé de l'exécution de la loi et du présent règlement.
+1 Le département présidentiel (ci-après : département) est chargé de l'exécution de la loi et du présent règlement. (7)
 2 Il peut déléguer certaines tâches au bureau de la solidarité internationale (6).
-3 Pour les projets visés par l'article 3, alinéa 1, lettres d et e, le département coordonne ses interventions respectivement avec celles de la chancellerie d'Etat et du département de
-l’urbanisme(5).
+3 Pour les projets visés par l'article 3, alinéa 1, lettres d et e, le département coordonne ses interventions avec les départements concernés. (7)
 
 Chapitre II Subventions
 Art. 5 Principes
@@ -61,9 +60,12 @@ Art. 5 Principes
 internationale.
 3 Les contributions de l'Etat constituent, en règle générale, des apports complémentaires à celles d'autres donateurs. Elles s'inscrivent dans une approche globale cohérente de tous les
 contributeurs engagés dans un même pays ou une même région.
-4 A l'exception des frais directement liés aux projets, les frais de fonctionnement des entités requérantes ne sont pas financés dans le cadre de la solidarité internationale. L'article 8,
-alinéa 4, est réservé. (1)
+4 A l'exception des frais directement liés aux projets, les frais de fonctionnement des entités requérantes peuvent être financés jusqu'à concurrence maximale de 12% de la contribution
+de l'Etat. L'article 8, alinéa 4, est réservé.(7)
 5 Aucun financement rétroactif des dépenses n'est octroyé. (1)
+6 Les aides financières octroyées à la Fédération genevoise de coopération sont soumises à la loi sur les indemnités et les aides financières, du 15 décembre 2005. Les aides
+financières octroyées à d'autres entités ne lui sont pas soumises. (7)
+7 Le Conseil d'Etat peut conclure des contrats de prestations avec d'autres entités œuvrant dans les domaines cités à l'article 3. (7)
 Art. 6 Réserve
 La loi et le présent règlement ne confèrent aucun droit à l’obtention d’une subvention ou d’une quelconque autre prestation de l’Etat.
 Art. 7 Porteur de projets
@@ -80,22 +82,22 @@ e) appliquer une politique transparente quant à ses sources de financement.
 4 Le département peut poser des conditions complémentaires.
 Art. 8 Fédération genevoise de coopération
 1 La Fédération genevoise de coopération (FGC) est reconnue comme un interlocuteur privilégié de l'Etat de Genève.
-2 Une subvention annuelle lui est octroyée pour ses propres projets et ceux de ses partenaires, sur la base d'un contrat de partenariat avalisé par le Conseil d'Etat après préavis de la
-commission consultative prévue à l'article 11.(1)
+2 Une aide financière annuelle lui est octroyée pour ses propres projets et ceux de ses partenaires, sur la base d'un contrat de prestations adopté par le Conseil d'Etat après préavis de
+la commission consultative prévue à l'article 11.(7)
 3 La Fédération genevoise de coopération est tenue de gérer en toute transparence le montant alloué et de veiller au respect des principes contenus dans le présent règlement. Elle
 rend compte de façon détaillée au département de l’utilisation des fonds perçus.
 4 Le Conseil d’Etat peut, sur le même principe, conclure des contrats de partenariat ou des conventions avec d’autres entités œuvrant dans les domaines cités à l'article 3. (1)
-5 La subvention annuelle est versée par tranches, en fonction des besoins.
+5 L'aide financière annuelle est versée conformément aux échéances prévues dans le contrat de prestations. (7)
 
 Chapitre III Procédure
 Art. 9 Dépôt du dossier
 1 Le requérant remet au département toutes pièces permettant de déterminer si les conditions fixées dans le présent règlement sont réunies.
 2 Chaque dossier déposé doit notamment contenir :
 a) le descriptif et les buts de l'organisme qui présente le projet;
+
 b) la liste des membres du comité ou de l’organe correspondant de l'organisme qui dépose la demande;
 c) pour le dernier exercice, les comptes de l’organisme, le rapport d’activité et celui de l’organe de contrôle, ainsi que, le cas échéant, le procès-verbal de la dernière assemblée
 générale ordinaire portant approbation des comptes;
-
 d) le descriptif du projet (nom du projet, pays d'intervention, contexte, but, moyens nécessaires, durée de réalisation, partenaire local, indicateurs et modalités de suivi);
 e) le budget détaillé en francs suisses et en devises locales;
 f) l'indication des contributions d'autres bailleurs de fonds et celles de l'organisme bénéficiaire.
@@ -109,27 +111,27 @@ indépendant.
 (GIAI) pour les projets et actions visés à l'article 3, alinéa 1, lettre d. Ils sont ensuite transmis au Conseil d’Etat pour décision.(1)
 4 Les décisions du Conseil d’Etat ou du département portant sur l’octroi, la quotité ou le refus d’une subvention ou d’une quelconque prestation sont définitives et ne sont pas
 susceptibles de recours. Elles peuvent être assorties de charges ou de conditions.
-Art. 11 Commission consultative
+Art. 11(7) Commission consultative
 Missions
 
 1 Une commission consultative (ci-après : la commission) est constituée aux fins :
 a) de fournir un préavis au Conseil d'Etat sur tout projet de coopération au développement impliquant un financement supérieur à 60 000 F;
-b) de fournir un préavis au Conseil d'Etat sur tout projet de contrat de prestations élaboré conformément à l'article 8;
-c) d'approuver les rapports relatifs à l'exécution des projets qu'elle a analysés;
-d) d'examiner toute question que lui soumet le département dans le domaine de la solidarité internationale.
+b) de fournir un préavis au Conseil d'Etat sur tout projet de contrat de prestations élaboré conformément au présent règlement;
+c) d'examiner toute question que lui soumet le département dans le domaine de la solidarité internationale.
 Composition
 
 2 La commission est composée comme suit :
-a) 1 représentant du département, en qualité de président;
-b) 1 représentant du département des affaires régionales, de l'économie et de la santé (3);
-c) 1 représentant du département de l'instruction publique, de la culture et du sport (3);
-d) 1 représentant du département de l’intérieur, de la mobilité et de l’environnement (5);
-e) 1 représentant du département de l’urbanisme (5);
-f) (4)
-g) 1 représentant de la chancellerie d'Etat; (2)
-h) 4 experts reconnus pour leur compétence technique en matière de coopération au développement. (2)
-3 Le mandat des membres de la commission peut être renouvelé une fois au plus. (2)
-4 Le secrétariat de la commission est assuré par le département.
+a) 1 représentant du département, qui la préside;
+b) 1 représentant du département chargé de l'instruction publique, de la culture et du sport;
+c) 1 représentant du département chargé de la santé;
+d) 5 experts reconnus pour leurs compétences techniques en matière de coopération au développement.
+Mandat et indemnité
+
+3 Les membres de la commission sont désignés pour une durée de 5 ans par le Conseil d'Etat. Leur mandat est limité à 15 ans.
+4 Les membres de la commission sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010.
+Secrétariat
+
+5 Le bureau de la solidarité internationale assure le secrétariat de la commission.
 Art. 12 Utilisation des fonds
 1 Toute subvention octroyée ne peut être utilisée que dans le cadre strict du projet présenté à l'appui de la demande. Tout changement d'affectation est interdit sans l'accord écrit du
 département ou du Conseil d'Etat, conformément à l'article 10.
@@ -180,7 +182,6 @@ Art. 21 Dispositions transitoires
 1 Pour les années 2003, 2004 et 2005, et en dérogation à l'article 19, le Conseil d'Etat fixe chaque année par un extrait de procès-verbal le montant total, en pourcentage du budget de
 fonctionnement courant de l'Etat, hors imputations internes, consacré à la solidarité internationale.
 2 En dérogation à l'article 11, alinéa 3, le premier mandat des membres de la commission consultative prend fin le 28 février 2006.
-
 Modification du 29 novembre 2006
 
 3 Pour les années 2006, 2007 et 2008, et en dérogation à l'article 19, le Conseil d'Etat fixe chaque année le montant total, en pourcentage du budget de fonctionnement courant de
@@ -214,11 +215,13 @@ Entrée en vigueur
 29.06.2011
 03.09.2012
 04.03.2013
+05.03.2014
 
 18.05.2010
 07.07.2011
 03.09.2012
 04.03.2013
+12.03.2014
 
 Modifications :
 1. n. : 3/1f, 3/1g, 5/5, 9/3, 21/3;
@@ -229,3 +232,4 @@ n.t. : 11/3
 4. a. : 11/2f
 5. n.t. : rectification selon 7C/1, B 2 05 (4/1, 4/3, 11/2d, 11/2e)
 6. n.t. : rectification selon 7C/1, B 2 05 (4/2, 9/3)
+7. n. : 5/6, 5/7; n.t. : 4/1, 4/3, 5/4, 8/2, 8/5, 11
