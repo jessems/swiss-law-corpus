@@ -4,8 +4,8 @@ sr: "946.209.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/154"
 title: "Ordonnance du 19 mars 2002 instituant des mesures à l'encontre du Zimbabwe"
 lang: "fr"
-version: "2013-10-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20131010/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20131010-fr-pdf-a.pdf"
+version: "2014-03-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20140312/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20140312-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre du Zimbabwe
 
 946.209.2
 
-du 19 mars 2002 (Etat le 10 octobre 2013)
+du 19 mars 2002 (Etat le 12 mars 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi fédérale du 22 mars 2002 sur l’application de sanctions
@@ -133,7 +133,7 @@ l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 Introduit par le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3976).
 
-Mesures à l’encontre du Zimbabwe
+Mesures à l’encontre du Zimbabwe. O
 
 Art. 67
 
@@ -245,7 +245,7 @@ RS 514.511
 RS 946.202.1. L’annexe 3 peut être consultée sur le site du SECO: www.seco.admin.ch
 (> Thèmes > Politique économique extérieure > Contrôles à l’exportation > Produits industriels> Bases légales/listes des biens).
 
-Mesures à l’encontre du Zimbabwe
+Mesures à l’encontre du Zimbabwe. O
 
 a)
 b)
@@ -376,7 +376,7 @@ l’utilisation des biens cités dans la présente liste.
 
 6
 
-Mesures à l’encontre du Zimbabwe
+Mesures à l’encontre du Zimbabwe. O
 
 946.209.2
 Annexe 214
@@ -388,9 +388,9 @@ par les sanctions financières
 
 14
 
-Non publiée au RO (voir RO 2013 255 757 1219 3283). Le texte de l’annexe peut être
-commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
-www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
+Non publiée au RO (voir RO 2013 255 757 1219 3283, 2014 633). Le texte de l’annexe
+peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou
+consulté sur www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
 
 7
 
