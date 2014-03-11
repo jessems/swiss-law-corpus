@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2014-03-05"
-source: "https://www.lexfind.ch/tolv/179762/fr"
+version: "2014-03-12"
+source: "https://www.lexfind.ch/tolv/179763/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -28,7 +28,7 @@ Dépendent du département présidentiel :
 a) le conseil de la statistique cantonale;
 b) les commissions de réclamation en matière de taxe professionnelle communale;
 c) le conseil du développement durable;
-d) la commission consultative de l'égalité entre homme et femme;
+d) la commission consultative de l'égalité entre femmes et hommes; (24)
 e) la commission consultative sur les relations avec la Genève internationale;
 f) la commission consultative de la solidarité internationale;
 g) le conseil de la politique de cohésion sociale en milieu urbain;
@@ -157,7 +157,7 @@ k) la commission consultative chargée d’évaluer les titres étrangers en mé
 l) la commission consultative chargée d’évaluer les titres étrangers en médecine dentaire;
 m) la commission consultative chargée d’évaluer les titres étrangers pour pratiquer en qualité d’assistant-pharmacien;
 n) la commission consultative chargée d’évaluer les titres étrangers en médecine vétérinaire;
-o) la commission consultative chargée d’évaluer les formations de s psychologues;
+o) la commission consultative chargée d’évaluer les formations des psychologues;
 p) la commission de surveillance des professions de la santé et des droits des patients;
 q) la commission chargée de statuer sur les demandes de levée du secret professionnel;
 r) la commission cantonale d’éthique de la recherche;
@@ -369,6 +369,7 @@ Entrée en vigueur
 04.12.2013
 15.01.2014
 26.02.2014
+05.03.2014
 
 29.08.2012
 01.01.2013
@@ -381,6 +382,7 @@ Entrée en vigueur
 01.01.2014
 22.01.2014
 05.03.2014
+12.03.2014
 
 Modifications :
 1. n. : 7/k
@@ -410,3 +412,4 @@ a. : 6/a, 6/b, 6/c, 6/d, 6/j
 21. n. : 8/x, (d. : 24/8 >> 24/9) 24/8
 22. n. : 3/cc
 23. n. : 12A; n.t. : 1, 2, 3, 4, 5, 6, 7, 8
+24. n.t. : 1/d
