@@ -3,57 +3,89 @@ jurisdiction: "BE"
 number: "551.212"
 title: "Einführungsverordnung zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/132369/de"
+version: "2014-03-12"
+source: "https://www.lexfind.ch/tolv/253591/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23580"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-551.212
-14. Oktober 2009
+Einführungsverordnung zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen
 
-Einführungsverordnung
-zum Konkordat über Massnahmen gegen Gewalt anlässlich von
-Sportveranstaltungen
+vom 14.10.2009 (Stand 12.03.2014)
+
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 13 Absatz 1 des Konkordats über Massnahmen gegen Gewalt anlässlich von
-Sportveranstaltungen vom 15. November 2007 [BSG 559.14], den Grossratsbeschluss vom 4. Juni 2008
-betreffend den Beitritt zum Konkordat über Massnahmen gegen Gewalt anlässlich von
-Sportveranstaltungen [BSG 559.14] und Artikel 30 des Gesetzes vom 20. Juni 1995 über die Organisation
-des Regierungsrates und der Verwaltung (Organisationsgesetz, OrG) [BSG 152.01],
-auf Antrag der Polizei- und Militärdirektion,
+
+gestützt auf Artikel 13 Absatz 1 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007[^1], den Grossratsbeschluss vom 4. Juni 2008 betreffend den Beitritt zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen[^2], den Grossratsbeschluss vom 20. März 2013 betreffend die Genehmigung der Änderung vom 2. Februar 2012 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen[^3], Artikel 9 und 10a des Polizeigesetzes vom 8. Juni 1997 (PolG)[^4] und Artikel 30 des Gesetzes vom 20. Juni 1995 über die Organisation des Regierungsrates und der Verwaltung (Organisationsgesetz, OrG)[^5],
+
+auf Antrag der Polizei- und Militärdirektion, \*
+
 beschliesst:
 
-Art. 1
-Gegenstand
-Diese Verordnung regelt die behördlichen Zuständigkeiten für den Vollzug des Konkordats über
-Massnahmen gegen Gewalt bei Sportveranstaltungen.
-Art. 2
-Zuständige Behörde
-Die Kantonspolizei ist zuständig für
-a
+###### Art. 1 Gegenstand
 
-die Verhängung von Rayonverboten im Sinne von Artikel 4 des Konkordats,
+<sup>1</sup> Diese Verordnung regelt die behördlichen Zuständigkeiten für den Vollzug des Konkordats über Massnahmen gegen Gewalt bei Sportveranstaltungen.
 
-b
+###### Art. 2 Zuständige Behörde 1. Kantonspolizei \*
 
-die Verhängung von Meldeauflagen im Sinne von Artikel 6 des Konkordats,
+<sup>1</sup> Die Kantonspolizei ist zuständig für
 
-c
+- a die Verhängung von Rayonverboten im Sinne von Artikel 4 des Konkordats,
+- b die Verhängung von Meldeauflagen im Sinne von Artikel 6 des Konkordats,
+- c die Verhängung des Polizeigewahrsams im Sinne von Artikel 8 des Konkordats,
+- d \* die Vornahme von Durchsuchungen im Sinne von Artikel 3b Absatz 1 des Konkordats,
+- e \* die Meldung an das Bundesamt für Polizei (fedpol) im Sinne von Artikel 13 Absatz 3 Buchstaben a und c des Konkordats.
 
-die Verhängung des Polizeigewahrsams im Sinne von Artikel 8 des Konkordats.
+###### Art. 2a \* 2. Urteilende Strafbehörde
 
-Art. 3
-Rechtsmittel
-Die Überprüfung von Verfügungen nach Artikel 2 Buchstabe c dieser Verordnung richtet sich nach Artikel
-35 des Polizeigesetzes vom 8. Juni 1997 (PolG) [BSG 551.1].
-Art. 4
-Inkrafttreten
-Diese Verordnung tritt am 1. Januar 2010 in Kraft.
-Bern, 14. Oktober 2009
-Im Namen des Regierungsrates
-Der Präsident: Käser
-Der Staatsschreiber: Nuspliger
-Anhang
-14.10.2009 EV
-BAG 09–122, in Kraft am 1. 1. 2010
+<sup>1</sup> Die Meldung von Strafentscheiden im Sinne von Artikel 13 Absatz 3 Buchstabe b des Konkordats erfolgt durch die urteilende Strafbehörde.
+
+###### Art. 2b \* 3. Standortgemeinde
+
+<sup>1</sup> Die Standortgemeinde ist zuständig für die Erteilung von Bewilligungen im Sinne von Artikel 3a des Konkordats. Im Falle von Videoüberwachung als Auflage bleiben die Artikel 51a ff. PolG vorbehalten.
+
+<sup>2</sup> Auflagen bezüglich Verkauf alkoholischer Getränke erfolgen gestützt auf einen Fachbericht der zuständigen Regierungsstatthalterin oder des zuständigen Regierungsstatthalters nach Absprache mit der Gemeinde. Der Fachbericht ist für die Bewilligungsbehörde verbindlich.
+
+###### Art. 3 \* Rechtsmittel
+
+<sup>1</sup> Die Überprüfung von Verfügungen nach Artikel 2 Buchstabe c dieser Verordnung richtet sich nach Artikel 35 PolG.
+
+<sup>2</sup> Im Übrigen richten sich die Zuständigkeiten und das Verfahren nach den Vorschriften des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)[^6].
+
+###### Art. 4 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2010 in Kraft.
+
+Bern, 14. Oktober 2009 Im Namen des Regierungsrates Der Präsident: Käser Der Staatsschreiber: Nuspliger
+
+Änderungstabelle - nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 14.10.2009 | 01.01.2010 | Erlass | Erstfassung | 09-122 |
+| 30.10.2013 | 12.03.2014 | Ingress | geändert | 14-26 |
+| 30.10.2013 | 12.03.2014 | Art. 2 | Titel geändert | 14-26 |
+| 30.10.2013 | 12.03.2014 | Art. 2 Abs. 1, d | eingefügt | 14-26 |
+| 30.10.2013 | 12.03.2014 | Art. 2 Abs. 1, e | eingefügt | 14-26 |
+| 30.10.2013 | 12.03.2014 | Art. 2a | eingefügt | 14-26 |
+| 30.10.2013 | 12.03.2014 | Art. 2b | eingefügt | 14-26 |
+| 30.10.2013 | 12.03.2014 | Art. 3 | geändert | 14-26 |
+
+Änderungstabelle - nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 14.10.2009 | 01.01.2010 | Erstfassung | 09-122 |
+| Ingress | 30.10.2013 | 12.03.2014 | geändert | 14-26 |
+| Art. 2 | 30.10.2013 | 12.03.2014 | Titel geändert | 14-26 |
+| Art. 2 Abs. 1, d | 30.10.2013 | 12.03.2014 | eingefügt | 14-26 |
+| Art. 2 Abs. 1, e | 30.10.2013 | 12.03.2014 | eingefügt | 14-26 |
+| Art. 2a | 30.10.2013 | 12.03.2014 | eingefügt | 14-26 |
+| Art. 2b | 30.10.2013 | 12.03.2014 | eingefügt | 14-26 |
+| Art. 3 | 30.10.2013 | 12.03.2014 | geändert | 14-26 |
+
+[^1]: BSG 559.14
+[^2]: BSG 559.14
+[^3]: BAG 14–27
+[^4]: BSG 551.1
+[^5]: BSG 152.01
+[^6]: BSG 155.21
