@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2014-02-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140220/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140220-it-pdf-a.pdf"
+version: "2014-03-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140314/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140314-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 20 febbraio 2014)
+del 16 maggio 2007 (Stato 14 marzo 2014)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -266,9 +266,9 @@ giu. 2012 (RU 2012 3469), del 16 nov. 2012 (RU 2012 6439), del 28 feb. 2013 (RU 
 2013 (RU 2013 2129), del 6 ago. 2013 (RU 2013 2487), del 14 ago. 2013 (RU 2013
 2697), del 21 ago. 2013 (RU 2013 2783), del 30 set. 2013 (RU 2013 3265), del 6 nov.
 2013 (RU 2013 4005), dell’11 nov. 2013 (RU 2013 4089), del 13 nov. 2013 (RU 2013
-4093), dell’11 dic. 2013 (RU 2013 5345), del 12 dic. 2013 (RU 2013 5491), del 7 gen.
-2014 (RU 2014 203), del 24 gen. 2014 (RU 2014 391) e del 18 feb. 2014, in vigore dal
-20 feb. 2014 (RU 2014 509).
+4093), dell’11 dic. 2013 (RU 2013 5345), del 7 gen. 2014 (RU 2014 203), del 24 gen.
+2014 (RU 2014 391), del 18 feb. 2014 (RU 2014 509) e del 4 mar. 2014, in vigore dal
+14 mar. 2014 (RU 2014 567).
 
 916.443.106
 
@@ -317,7 +317,7 @@ importazioni e il transito nella Comunità di pollame e
 prodotti a base di pollame e che definisce le condizioni di
 certificazione veterinaria, GU L 226 del 23.8.2008, pag. 1;
 modificato in ultimo dal regolamento di esecuzione (UE)
-n. 1204/2013, GU L 316 del 27.11.2013, pag. 6.
+n. 166/2014, GU L 54 del 22.2.2014, pag. 2.
 Decisione 2011/163/UE della Commissione, del
 16 marzo 2011, relativa all’approvazione dei piani presentati
 da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
@@ -627,11 +627,6 @@ embrioni di animali delle specie ovina e caprina nell’Unione,
 GU L 228 del 31.8.2010, pag. 74;
 modificata in ultimo dalla decisione di esecuzione
 2013/470/UE, GU L 252 del 24.9.2013, pag. 32.
-Direttiva 92/65/CEE del Consiglio, del 13 luglio 1992, che
-stabilisce norme sanitarie per gli scambi e le importazioni nella
-Comunità di animali, sperma, ovuli e embrioni non soggetti,
-per quanto riguarda le condizioni di polizia sanitaria, alle
-normative comunitarie specifiche di cui all’allegato A, sezione I, della direttiva 90/425/CEE, GU L 268 del 14.9.1992,
 
 9
 
@@ -643,6 +638,11 @@ Produzione agricola
 
 Testo normativo dell’UE
 
+Direttiva 92/65/CEE del Consiglio, del 13 luglio 1992, che
+stabilisce norme sanitarie per gli scambi e le importazioni nella
+Comunità di animali, sperma, ovuli e embrioni non soggetti,
+per quanto riguarda le condizioni di polizia sanitaria, alle
+normative comunitarie specifiche di cui all’allegato A, sezione I, della direttiva 90/425/CEE, GU L 268 del 14.9.1992,
 pag. 54;
 modificata in ultimo dalla decisione di esecuzione
 2012/112/UE, GU L 50 del 23.2.2012, pag. 51.
@@ -702,10 +702,6 @@ Regolamento (UE) n. 206/2010 della Commissione, del
 12 marzo 2010, che istituisce elenchi di paesi terzi, territori
 o loro parti autorizzati a introdurre nell’Unione europea
 determinati animali e carni fresche e che definisce le
-condizioni di certificazione veterinaria, GU L 73 del 20.3.2010,
-pag. 1;
-modificato in ultimo dal regolamento di esecuzione (UE)
-n. 1044/2013, GU L 284 del 26.10.2013, pag. 12.
 
 10
 
@@ -717,6 +713,10 @@ Categoria
 
 Testo normativo dell’UE
 
+condizioni di certificazione veterinaria, GU L 73 del 20.3.2010,
+pag. 1;
+modificato in ultimo dal regolamento di esecuzione (UE)
+n. 1044/2013, GU L 284 del 26.10.2013, pag. 12.
 Decisione 2005/290/CE della Commissione, del 4 aprile 2005,
 che stabilisce certificati semplificati per l’importazione di
 sperma della specie bovina e di carni fresche della specie
@@ -770,6 +770,16 @@ alla certificazione veterinaria cui sono subordinate le importazioni di equidi d
 modificata in ultimo dalla decisione di esecuzione
 2013/718/UE, GU L 326 del 6.12.2013, pag. 49.
 
+11
+
+916.443.106
+
+Produzione agricola
+
+Categoria
+
+Testo normativo dell’UE
+
 6. equidi registrati
 ed equidi da riproduzione
 e produzione
@@ -777,19 +787,9 @@ e produzione
 Decisione 93/197/CEE della Commissione, del
 5 febbraio 1993, relativa alle condizioni di polizia sanitaria e
 alla certificazione veterinaria cui sono subordinate le importazioni di equidi registrati e di equidi da riproduzione e produzione, GU L 86 del 6.4.1993, pag. 16;
-
-11
-
-916.443.106
-
-Categoria
-
-Produzione agricola
-
-Testo normativo dell’UE
-
 modificata in ultimo dalla decisione di esecuzione
 2013/718/UE, GU L 326 del 6.12.2013, pag. 49.
+
 7. pollame; pulcini di un
 giorno; uova da cova; uova
 esenti da organismi patogeni
@@ -803,7 +803,7 @@ importazioni e il transito nella Comunità di pollame e
 prodotti a base di pollame e che definisce le condizioni di
 certificazione veterinaria, GU L 226 del 23.8.2008, pag. 1;
 modificato in ultimo dal regolamento di esecuzione (UE)
-n. 1204/2013, GU L 316 del 27.11.2013, pag. 6.
+n. 166/2014, GU L 54 del 22.2.2014, pag. 2.
 
 8. embrioni di bovini
 
@@ -848,17 +848,6 @@ elenchi dei centri di raccolta e di magazzinaggio dello sperma e
 dei gruppi di raccolta e di produzione di embrioni e alle condizioni di certificazione, versione della GU L 228 del 31.8.2010,
 pag. 52.
 
-12. scambi e importazioni di
-animali, sperma, ovuli ed
-embrioni
-
-Direttiva 92/65/CEE del Consiglio, del 13 luglio 1992, che
-stabilisce norme sanitarie per gli scambi e le importazioni nella
-Comunità di animali, sperma, ovuli e embrioni non soggetti,
-per quanto riguarda le condizioni di polizia sanitaria, alle
-normative comunitarie specifiche di cui all’allegato A,
-sezione I, della direttiva 90/425/CEE, GU L 268 del 14.9.1992,
-
 12
 
 916.443.106
@@ -869,9 +858,20 @@ Categoria
 
 Testo normativo dell’UE
 
+12. scambi e importazioni di
+animali, sperma, ovuli ed
+embrioni
+
+Direttiva 92/65/CEE del Consiglio, del 13 luglio 1992, che
+stabilisce norme sanitarie per gli scambi e le importazioni nella
+Comunità di animali, sperma, ovuli e embrioni non soggetti,
+per quanto riguarda le condizioni di polizia sanitaria, alle
+normative comunitarie specifiche di cui all’allegato A,
+sezione I, della direttiva 90/425/CEE, GU L 268 del 14.9.1992,
 pag. 54;
 modificata in ultimo dalla decisione di esecuzione
 2012/112/UE, GU L 50 del 23.2.2012, pag. 51.
+
 13. volatili diversi
 dal pollame
 
@@ -926,15 +926,6 @@ Decisione 2007/777/CE della Commissione, del 29 novembre 2007, che definisce le 
 sanitaria nonché i modelli dei certificati per le importazioni da
 paesi terzi di prodotti a base di carne e stomaci, vesciche e
 intestini trattati destinati al consumo umano e abroga la decisione 2005/432/CE, GU L 312 del 30.11.2007, pag. 49;
-modificata in ultimo dalla decisione di esecuzione
-2013/436/UE, GU L 220 del 17.8.2013, pag. 46.
-
-17. preparazioni di carni
-
-Decisione 2000/572/CE della Commissione, dell’8 settembre
-2000, che stabilisce le condizioni sanitarie e di polizia sanitaria
-e la certificazione veterinaria per l’importazione da paesi terzi
-di carni macinate e preparazioni di carni e che abroga
 
 13
 
@@ -946,9 +937,18 @@ Produzione agricola
 
 Testo normativo dell’UE
 
+modificata in ultimo dalla decisione di esecuzione
+2013/436/UE, GU L 220 del 17.8.2013, pag. 46.
+17. preparazioni di carni
+
+Decisione 2000/572/CE della Commissione, dell’8 settembre
+2000, che stabilisce le condizioni sanitarie e di polizia sanitaria
+e la certificazione veterinaria per l’importazione da paesi terzi
+di carni macinate e preparazioni di carni e che abroga
 la decisione 97/29/CE, GU L 240 del 23.09.2000, pag. 19;
 modificata in ultimo dal regolamento di esecuzione
 (UE) n. 191/2013, GU L 62 del 6.3.2013, pag. 22.
+
 18. gelatina commestibile,
 collagene e materie prime
 per la produzione di gelatina
@@ -999,15 +999,6 @@ del 30.6.2007, pag. 84;
 modificata in ultimo dalla decisione di esecuzione
 2013/429/UE, GU L 217 del 13.8.2013, pag. 37.
 
-21. sottoprodotti di origine
-animale
-
-Regolamento (CE) n. 1069/2009 del Parlamento europeo e del
-Consiglio, del 21 ottobre 2009, recante norme sanitarie relative
-ai sottoprodotti di origine animale e ai prodotti derivati non
-destinati al consumo umano e che abroga il regolamento (CE)
-n. 1774/2002 (regolamento sui sottoprodotti di origine animale), GU L 300 del 14.11.2009, pag. 1;
-
 14
 
 916.443.106
@@ -1018,6 +1009,14 @@ Categoria
 
 Testo normativo dell’UE
 
+21. sottoprodotti di origine
+animale
+
+Regolamento (CE) n. 1069/2009 del Parlamento europeo e del
+Consiglio, del 21 ottobre 2009, recante norme sanitarie relative
+ai sottoprodotti di origine animale e ai prodotti derivati non
+destinati al consumo umano e che abroga il regolamento (CE)
+n. 1774/2002 (regolamento sui sottoprodotti di origine animale), GU L 300 del 14.11.2009, pag. 1;
 modificato in ultimo dal regolamento (UE) n. 1385/2013,
 GU L 354 del 28.12.2013, pag. 86.
 Regolamento (UE) n. 142/2011 della Commissione, del
@@ -1031,6 +1030,7 @@ controlli veterinari alla frontiera, GU L 54 del 26.2.2011,
 pag. 1;
 modificato in ultimo dal regolamento (UE) n. 717/2013,
 GU L 201 del 26.7.2013, pag. 31.
+
 22. pesci, molluschi, crostacei d’acquacoltura e prodotti
 di questi animali e animali
 acquatici ornamentali
@@ -1073,6 +1073,16 @@ d’importazione dei prodotti della pesca originari degli Stati
 Uniti d’America, versione della GU L 71 del 10.3.2006,
 pag. 17.
 
+15
+
+916.443.106
+
+Produzione agricola
+
+Categoria
+
+Testo normativo dell’UE
+
 24. cosce di rana e lumache
 
 Regolamento (CE) n. 2074/2005 della Commissione, del
@@ -1081,23 +1091,13 @@ taluni prodotti di cui al regolamento (CE) n. 853/2004 del
 Parlamento europeo e del Consiglio e all’organizzazione di
 controlli ufficiali a norma dei regolamenti del Parlamento
 europeo e del Consiglio (CE) n. 854/2004 e (CE) n. 882/2004,
-
-15
-
-916.443.106
-
-Categoria
-
-Produzione agricola
-
-Testo normativo dell’UE
-
 deroga al regolamento (CE) n. 852/2004 del Parlamento
 europeo e del Consiglio e modifica dei regolamenti (CE)
 n. 853/2004 e (CE) n. 854/2004, GU L 338 del 22.12.2005,
 pag. 27;
 modificato in ultimo dal regolamento di esecuzione (UE)
 n. 1012/2012, GU L 306 del 6.11.2012, pag. 1.
+
 25. sperma, ovuli ed
 embrioni delle specie ovina
 e caprina
@@ -1151,16 +1151,21 @@ Decisione 2003/56/CE della Commissione, del 24 gennaio
 2003, relativa ai certificati sanitari per l’importazione di
 animali vivi e di prodotti di origine animale dalla Nuova
 Zelanda, GU L 22 del 25.1.2003, pag. 38;
-modificata in ultimo dalla decisione 2006/855/CE della Commissione, del 24 agosto 2006, che modifica la decisione
-2003/56/CE relativa ai certificati sanitari per l’importazione di
-animali vivi e di prodotti di origine animale dalla Nuova
-Zelanda, GU L 338 del 5.12.2006, pag. 45.
 
 16
 
 916.443.106
 
 O sui controlli OITE
+
+Categoria
+
+Testo normativo dell’UE
+
+modificata in ultimo dalla decisione 2006/855/CE della Commissione, del 24 agosto 2006, che modifica la decisione
+2003/56/CE relativa ai certificati sanitari per l’importazione di
+animali vivi e di prodotti di origine animale dalla Nuova
+Zelanda, GU L 338 del 5.12.2006, pag. 45.
 
 5. Misure protettive nei confronti della salute animale e
 della sicurezza delle derrate alimentari
@@ -1215,23 +1220,6 @@ bivalvi destinati al consumo umano, GU L 307 del 18.11.2008,
 pag. 9;
 modificata in ultimo dalla decisione di esecuzione
 2013/636/UE, GU L 293 del 5.11.2013, pag. 42.
-Regolamento di esecuzione (UE) n. 743/2013 della Commissione, del 31 luglio 2013, recante misure di protezione
-sulle importazioni di molluschi bivalvi originari della Turchia
-destinati al consumo umano, versione della GU L 205
-dell’1.8.2013, pag. 1.
-
-4. prodotti della pesca e
-dell’acquacoltura
-
-Decisione 2002/249/CE della Commissione, del
-27 marzo 2002, recante misure di protezione nei confronti
-di alcuni prodotti della pesca e dell’acquacoltura destinati
-al consumo umano e importati dal Myanmar, versione della
-GU L 84 del 28.3.2002, pag. 73.
-Decisione 2004/225/CE della Commissione, del 2 marzo 2004,
-recante misure di protezione per quanto riguarda alcuni animali
-vivi e prodotti animali originari o provenienti dall’Albania,
-versione della GU L 68 del 6.3.2004, pag. 34.
 
 modificata in ultimo dalla decisione di esecuzione
 2012/248/UE, GU L 123 del 9.5.2012, pag. 42.
@@ -1246,6 +1234,24 @@ Produzione agricola
 
 Testo normativo dell’UE
 
+Regolamento di esecuzione (UE) n. 743/2013 della Commissione, del 31 luglio 2013, recante misure di protezione
+sulle importazioni di molluschi bivalvi originari della Turchia
+destinati al consumo umano, versione della GU L 205
+dell’1.8.2013, pag. 1.
+4. prodotti della pesca e
+dell’acquacoltura
+
+18
+
+Decisione 2002/249/CE della Commissione, del
+27 marzo 2002, recante misure di protezione nei confronti
+di alcuni prodotti della pesca e dell’acquacoltura destinati
+al consumo umano e importati dal Myanmar, versione della
+GU L 84 del 28.3.2002, pag. 73.
+Decisione 2004/225/CE della Commissione, del 2 marzo 2004,
+recante misure di protezione per quanto riguarda alcuni animali
+vivi e prodotti animali originari o provenienti dall’Albania,
+versione della GU L 68 del 6.3.2004, pag. 34.
 Decisione 2007/82/CE della Commissione, del
 2 febbraio 2007, relativa a misure di emergenza che
 sospendono le importazioni di prodotti della pesca destinati
@@ -1279,6 +1285,15 @@ Regolamento di esecuzione (UE) n. 743/2013 della Commissione, del 31 luglio 2013
 importazioni di molluschi bivalvi originari della Turchia
 destinati al consumo umano, versione della GU L 205
 dell’1.8.2013, pag. 1.
+
+916.443.106
+
+O sui controlli OITE
+
+Categoria
+
+Testo normativo dell’UE
+
 5. pesci vivi e prodotti
 dell’acquacoltura
 
@@ -1298,16 +1313,6 @@ l’importazione di determinati prodotti originari della Cina o da
 essa provenienti e che abroga la decisione 2008/798/CE della
 Commissione, versione della GU L 311 del 26.11.2009, pag. 3,
 rettificato nella GU L 161 del 29.6.2010, pag. 12.
-
-18
-
-916.443.106
-
-O sui controlli OITE
-
-Categoria
-
-Testo normativo dell’UE
 
 7. prodotti di origine
 animale destinati
