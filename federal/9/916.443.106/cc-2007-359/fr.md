@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2014-02-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140220/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140220-fr-pdf-a.pdf"
+version: "2014-03-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140314/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140314-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 20 février 2014)
+du 16 mai 2007 (Etat le 14 mars 2014)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -275,9 +275,9 @@ du 5 juin 2013 (RO 2013 1755), du 26 juin 2013 (RO 2013 2129), du 15 juil. 2013
 (RO 2013 2343), du 6 août 2013 (RO 2013 2487), du 14 août 2013 (RO 2013 2697), du
 21 août 2013 (RO 2013 2783), du 30 sept. 2013 (RO 2013 3265), du 6 nov. 2013
 (RO 2013 4005), du 11 nov. 2013 (RO 2013 4089), du 13 nov. 2013 (RO 2013 4093), du
-11 déc. 2013 (RO 2013 5345), du 12 déc. 2013 (RO 2013 5491), du 7 janv. 2014
-(RO 2014 203), du 24 janv. 2014 (RO 2014 391) et du 18 fév. 2014, en vigueur depuis le
-20 fév. 2014 (RO 2014 509).
+11 déc. 2013 (RO 2013 5345), du 7 janv. 2014 (RO 2014 203), du 24 janv. 2014
+(RO 2014 391), du 18 fév. 2014 (RO 2014 509) et du 4 mars 2014, en vigueur depuis le
+14 mars 2014 (RO 2014 567).
 
 916.443.106
 
@@ -328,7 +328,7 @@ Règlement (CE) no 798/2008 de la Commission du 8 août 2008
 volailles peuvent être importés dans la Communauté et transiter par celle-ci ainsi que les règles en matière de certification
 vétérinaire, JO L 226 du 23.8.2008, p. 1;
 modifié en dernier lieu par le règlement d’exécution (UE)
-no 1204/2013, JO L 316 du 27.11.2013, p. 6.
+no 166/2014, JO L 54 du 22.2.2014, p. 2.
 Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
@@ -814,13 +814,15 @@ de ratites et de gibier à
 plumes sauvage, œufs et
 ovoproduits
 
-Règlement (CE) no 798/2008 de la Commission du 8 août 2008
-établissant une liste des pays tiers, territoires, zones ou compartiments en provenance desquels les volailles et les produits de
-volailles peuvent être importés dans la Communauté et transiter
-par celle-ci ainsi que les règles en matière de certification
-vétérinaire, JO L 226 du 23.8.2008, p. 1;
+Règlement (CE) no 798/2008 de la Commission
+du 8 août 2008 établissant une liste des pays tiers, territoires,
+zones ou compartiments en provenance desquels les volailles
+et les produits de volailles peuvent être importés dans la
+Communauté et transiter par celle-ci ainsi que les règles en
+matière de certification vétérinaire, JO L 226 du 23.8.2008,
+p. 1;
 modifié en dernier lieu par le règlement d’exécution (UE)
-no 1204/2013, JO L 316 du 27.11.2013, p. 6.
+no 166/2014, JO L 54 du 22.2.2014, p. 2.
 
 8. embryons d’animaux
 de l’espèce bovine
@@ -848,8 +850,6 @@ Décision 2005/290/CE de la Commission du 4 avril 2005
 sperme de l’espèce bovine et de viandes fraîches de l’espèce
 porcine en provenance du Canada et modifiant la décision
 2004/639/CE, JO L 93 du 12.4.2005, p. 34;
-modifiée en dernier lieu par la décision d’exécution
-2011/630/UE, JO L 247 du 24.9.2011, p. 32.
 
 12
 
@@ -863,6 +863,8 @@ Texte législatif de l’UE
 
 10. sperme de porcs domestiques
 
+modifiée en dernier lieu par la décision d’exécution
+2011/630/UE, JO L 247 du 24.9.2011, p. 32.
 Décision d’exécution 2012/137/UE de la Commission du
 1er mars 2012 relative à l’importation dans l’Union de sperme
 d’animaux domestiques de l’espèce porcine, version du

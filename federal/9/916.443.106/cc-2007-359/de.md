@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2014-02-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140220/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140220-de-pdf-a.pdf"
+version: "2014-03-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140314/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140314-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 20. Februar 2014)
+vom 16. Mai 2007 (Stand am 14. März 2014)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -246,6 +246,7 @@ Mägen, Blasen und Därme für den menschlichen Verzehr aus
 Drittländern sowie zur Aufhebung der Entscheidung
 2005/432/EG, ABl. L 312 vom 30.11.2007, S. 49;
 zuletzt geändert durch Durchführungsbeschluss 2013/436/EU,
+ABl. L 220 vom 17.8.2013, S. 46.
 
 20
 
@@ -261,10 +262,9 @@ vom 11. Juni 2012 (AS 2012 3469), vom 16. Nov. 2012 (AS 2012 6439), vom 29. Nov.
 Juli 2013 (AS 2013 2343), vom 6. Aug. 2013 (AS 2013 2487), vom 14. Aug. 2013 (AS
 2013 2697), vom 21. Aug. 2013 (AS 2013 2783), vom 19. Sept. 2013 (AS 2013 3249),
 vom 30. Sept. 2013 (AS 2013 3265), vom 6. Nov. 2013 (AS 2013 4005), vom 11. Nov.
-2013 (AS 2013 4089), vom 13. Nov. 2013 (AS 2013 4093), vom 11. Dez. 2013
-(AS 2013 5345), vom 12. Dez. 2013 (AS 2013 5491), vom 7. Jan. 2014 (AS 2014 203),
-vom 24. Jan. 2014 (AS 2014 391) und vom 18. Febr. 2014, in Kraft seit 20. Febr. 2014
-(AS 2014 509).
+2013 (AS 2013 4089), vom 13. Nov. 2013 (AS 2013 4093), vom 11. Dez. 2013 (AS 2013
+5345), vom 7. Jan. 2014 (AS 2014 203), vom 24. Jan. 2014 (AS 2014 391), vom 18. Febr.
+2014 (AS 2014 509) und vom 4. März 2014, in Kraft seit 14. März 2014 (AS 2014 567).
 
 916.443.106
 
@@ -274,7 +274,6 @@ Kategorie
 
 EU-Erlass
 
-ABl. L 220 vom 17.8.2013, S. 46.
 Entscheidung 2007/453/EG der Kommission vom
 29. Juni 2007 zur Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder Gebieten davon nach ihrem BSERisiko, ABl. L 172 vom 30.6.2007, S. 84;
 zuletzt geändert durch Durchführungsbeschluss 2013/429/EU,
@@ -314,7 +313,7 @@ und ihre Durchfuhr durch die Gemeinschaft zugelassen ist, und
 zur Festlegung der diesbezüglichen Veterinärbescheinigungen,
 ABl. L 226 vom 23.8.2008, S. 1;
 zuletzt geändert durch Durchführungsverordnung (EU)
-Nr. 1204/2013, ABl. L 316 vom 27.11.2013, S. 6.
+Nr. 166/2014, ABl. L 54 vom 22.2.2014, S. 2.
 Beschluss 2011/163/EU der Kommission vom 16. März 2011
 zur Genehmigung der von Drittländern gemäss Artikel 29 der
 Richtlinie 96/23/EG des Rates vorgelegten Pläne, ABl. L 70
@@ -800,7 +799,7 @@ und ihre Durchfuhr durch die Gemeinschaft zugelassen ist, und
 zur Festlegung der diesbezüglichen Veterinärbescheinigungen,
 ABl. L 226 vom 23.8.2008, S. 1;
 zuletzt geändert durch Durchführungsverordnung (EU)
-Nr. 1204/2013, ABl. L 316 vom 27.11.2013, S. 6.
+Nr. 166/2014, ABl. L 54 vom 22.2.2014, S. 2.
 
 8. Rinderembryonen
 
