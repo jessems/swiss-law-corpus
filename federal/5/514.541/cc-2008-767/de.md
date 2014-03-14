@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/767"
 title: "Verordnung vom 2. Juli 2008 über Waffen, Waffenzubehör und Munition (Waffenverordnung, WV)"
 short: "WV"
 lang: "de"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/767/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-767-20130701-de-pdf-a.pdf"
+version: "2014-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/767/20140315/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-767-20140315-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 514.541
 
 (Waffenverordnung, WV)
-vom 2. Juli 2008 (Stand am 1. Juli 2013)
+vom 2. Juli 2008 (Stand am 15. März 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Waffengesetz vom 20. Juni 19971 (WG)
@@ -245,17 +245,11 @@ Verbot für Angehörige bestimmter Staaten
 
 Waffen, wesentlichen oder besonders konstruierten Waffenbestandteilen, Waffenzubehör, Munition und Munitionsbestandteilen sowie das Tragen von Waffen und
 das Schiessen mit Feuerwaffen sind Angehörigen folgender Staaten verboten:
-
-4
-
 a.
 
 Serbien;
 
-b.
-
-Kroatien;
-
+b.4 …
 c.
 
 Bosnien und Herzegowina;
@@ -264,9 +258,12 @@ d.
 
 Kosovo;
 
-e.
+e.5 …
 
-Montenegro;
+4
+5
+
+4
 
 f.
 
@@ -275,6 +272,13 @@ Mazedonien;
 g.
 
 Türkei;
+
+Aufgehoben durch Ziff. I der V vom 12. Febr. 2014, mit Wirkung seit 15. März 2014
+(AS 2014 533).
+Aufgehoben durch Ziff. I der V vom 12. Febr. 2014, mit Wirkung seit 15. März 2014
+(AS 2014 533).
+
+Waffenverordnung
 
 h.
 
@@ -288,15 +292,12 @@ j.
 
 Albanien.
 
-Waffenverordnung
-
 514.541
 
-2 Die zuständige kantonale Behörde kann ausnahmsweise eine Bewilligung für den
+2 Die zuständige kantonale Behörde hat die Ausnahmebewilligung nach Artikel 7
 
-Erwerb, den Besitz und das Tragen von Waffen sowie für das Schiessen mit Feuerwaffen erteilen, insbesondere für Personen, die an Jagd- oder Sportveranstaltungen
-teilnehmen oder Aufgaben im Personen- oder Objektschutz wahrnehmen. Die Bewilligung ist zu befristen; sie kann mit Auflagen verbunden werden. Vorbehalten
-bleibt Artikel 49.
+Absatz 2 WG zu befristen und kann sie mit Auflagen verbinden. Vorbehalten bleibt
+Artikel 49.6
 3 Personen, die um eine Ausnahmebewilligung nach Absatz 2 ersuchen, müssen das
 
 dafür vorgesehene Formular ausfüllen und mit den folgenden Beilagen bei der
@@ -340,6 +341,9 @@ WG
 Die zuständige kantonale Behörde kann ausnahmsweise eine Bewilligung für das
 Schiessen mit Feuerwaffen an öffentlich zugänglichen Orten ausserhalb behördlich
 zugelassener Schiessanlässe oder ausserhalb von Schiessplätzen erteilen, wenn:
+
+6
+
 a.
 
 der betroffene Grundeigentümer oder die betroffene Grundeigentümerin die
@@ -353,6 +357,9 @@ c.
 
 der Gesuchsteller oder die Gesuchstellerin eine Haftpflichtversicherung
 nachweisen kann.
+
+Fassung gemäss Ziff. I der V vom 12. Febr. 2014, in Kraft seit 15. März 2014
+(AS 2014 533).
 
 5
 
@@ -456,7 +463,7 @@ gehen, dass kein Hinderungsgrund gegeben ist, wenn der Erwerber oder die Erwerbe
 a.
 
 ein Familiengenosse oder Angehöriger nach Artikel 110 Absätze 1 und 2 des
-Strafgesetzbuches4 ist; oder
+Strafgesetzbuches7 ist; oder
 
 b.
 
@@ -469,7 +476,8 @@ Person einen Auszug aus dem schweizerischen Strafregister, der höchstens drei
 Monate vor der Übertragung ausgestellt wurde, oder mit dem schriftlichen Einverständnis der erwerbenden Person die erforderlichen Informationen von den zuständigen Behörden oder Personen verlangen.
 4 Der Auszug aus dem schweizerischen Strafregister ist zusammen mit dem schrift-
 
-lichen Vertrag aufzubewahren.
+lichen Vertrag aufzubewahren. Eine Kopie der beiden Dokumente ist der kantonalen
+Meldestelle zuzustellen.8
 Art. 19
 
 Handrepetiergewehre
@@ -478,12 +486,14 @@ Handrepetiergewehre
 1 Ohne Waffenerwerbsschein können die folgenden Handrepetiergewehre erworben
 
 werden:
-a.5 schweizerische Ordonnanzrepetiergewehre;
-
-4
-5
+a.9 schweizerische Ordonnanzrepetiergewehre;
+7
+8
+9
 
 SR 311.0
+Fassung gemäss Ziff. I der V vom 12. Febr. 2014, in Kraft seit 15. März 2014
+(AS 2014 533).
 Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 28. Juli 2010
 (AS 2010 2827).
 
@@ -513,7 +523,7 @@ Vorderschafts- oder Unterhebelrepetiersystem erwerben will.
 Art. 20
 
 Ausnahmen von der Waffenerwerbsscheinpflicht bei Reparatur
-von Waffen und bei Erwerb von Nichtfeuerwaffen6
+von Waffen und bei Erwerb von Nichtfeuerwaffen10
 (Art. 9b Abs. 2 und 10 Abs. 2 WG)
 
 1 Wer seine Waffe in einer Waffenhandlung reparieren lässt, benötigt für die Dauer
@@ -541,7 +551,7 @@ Niederlassungsbewilligung
 Erwerb einer Waffe oder eines wesentlichen Waffenbestandteils einen Waffenerwerbsschein nach Artikel 8 WG.
 2 Artikel 20 Absätze 1 und 2 bleibt vorbehalten.
 
-6
+10
 
 8
 
@@ -581,7 +591,7 @@ Leihweise Abgabe von Sportwaffen an unmündige Personen
 
 1 Folgende Sportwaffen dürfen mit dem schriftlichen Einverständnis der gesetz-
 
-lichen Vertretung unmündigen Personen, die Mitglied eines anerkannten Schiessvereins sind, leihweise abgegeben werden:7
+lichen Vertretung unmündigen Personen, die Mitglied eines anerkannten Schiessvereins sind, leihweise abgegeben werden:11
 a.
 
 Feuerwaffen, Druckluft- und CO2-Waffen, die von der International Shooting Sport Federation (ISSF) für das Sportschiessen und jagdschiesssportliche Wettbewerbe zugelassen sind;
@@ -589,7 +599,7 @@ Feuerwaffen, Druckluft- und CO2-Waffen, die von der International Shooting Sport
 b.
 
 Feuerwaffen, die vom Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und Sport nach Artikel 3 Absatz 3 der Schiessverordnung
-vom 5. Dezember 20038 für das Schiesswesen ausser Dienst zugelassen sind;
+vom 5. Dezember 200312 für das Schiesswesen ausser Dienst zugelassen sind;
 
 c.
 
@@ -603,8 +613,8 @@ bei dieser darf kein Hinderungsgrund nach Artikel 8 Absatz 2 WG vorliegen.
 
 satz 2 WG, so muss der Schiessverein für die Aufbewahrung der leihweise abgegebenen Waffen sorgen.
 
-7
-8
+11
+12
 
 Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 28. Juli 2010
 (AS 2010 2827).
@@ -617,8 +627,9 @@ SR 512.31
 Ausrüstung
 
 3. Abschnitt: Erwerb von Munition und Munitionsbestandteilen
-Art. 24
 (Art. 15 und 16 WG)
+
+Art. 24
 1 Wird Munition oder werden Munitionsbestandteile für eine Waffe übertragen, so
 
 muss die übertragende Person darauf achten, dass der Übertragung kein Hinderungsgrund nach Artikel 8 Absatz 2 WG entgegensteht.
@@ -792,7 +803,7 @@ benötigen für die Dauer der entsprechenden Veranstaltung keine schweizerische
 Waffenhandelsbewilligung, wenn sie bei der zuständigen kantonalen Behörde eine
 amtlich beglaubigte Kopie der gültigen ausländischen Waffenhandelsbewilligung
 einreichen.
-Art. 28a9
+Art. 28a13
 
 Antrag auf Zuweisung einer Markierungsnummer
 
@@ -806,11 +817,12 @@ Juristische Personen
 (Art. 17 Abs. 3 WG)
 
 1 Das Mitglied der Geschäftsleitung juristischer Personen, das für alle Belange nach
+
 dem Waffengesetz verantwortlich ist, benötigt eine Waffenhandelsbewilligung.
 2 Das verantwortliche Mitglied der Geschäftsleitung muss sicherstellen, dass die
 
 gesetzlichen Vorschriften jederzeit eingehalten werden.
-Art. 3010
+Art. 3014
 
 Buchführung
 (Art. 21 WG)
@@ -822,8 +834,8 @@ lagen nach Artikel 21 Absatz 2 WG geordnet aufbewahren.
 
 führen und darin festhalten:
 
-9
-10
+13
+14
 
 12
 
@@ -836,7 +848,7 @@ Waffenverordnung
 
 514.541
 
-a.11 Anzahl, Art, Bezeichnung, Hersteller oder Herstellerin, Herstellungsland
+a.15 Anzahl, Art, Bezeichnung, Hersteller oder Herstellerin, Herstellungsland
 oder Herstellungsort, Ausfuhrstaat, Kaliber, Nummer und Markierungen von
 Feuerwaffen, wesentlichen Bestandteilen von Feuerwaffen und Feuerwaffenzubehör sowie Datum der Herstellung, der Beschaffung, der Übertragung, der Reparatur, der Markierung, des Verbringens in das schweizerische
 Staatsgebiet und der Ausfuhr;
@@ -857,7 +869,7 @@ Lagerbestand.
 ren. Dritten ist die Einsicht zu verweigern.
 Art. 31
 
-Markierung von Feuerwaffen12
+Markierung von Feuerwaffen16
 (Art. 18a WG)
 
 1 Auf Feuerwaffen, wesentlichen Bestandteilen von Feuerwaffen und Feuerwaffen-
@@ -878,7 +890,7 @@ Herstellungsland oder Herstellungsort;
 
 d.
 
-Herstellungsjahr.13
+Herstellungsjahr.17
 
 2 Zusätzlich zur Markierung nach Absatz 1 sind von den Inhabern und Inhaberinnen
 
@@ -886,10 +898,10 @@ von Waffenhandelsbewilligungen auf Feuerwaffen, wesentlichen Bestandteilen von
 Feuerwaffen und Feuerwaffenzubehör, die in das schweizerische Staatsgebiet verbracht werden, in nachfolgend aufgeführter Reihenfolge unverzüglich und deutlich
 sichtbar anzubringen:
 
-11
-12
-13
-14
+15
+16
+17
+18
 
 a.
 
@@ -902,7 +914,7 @@ die Markierungsnummer nach Artikel 28a;
 c.
 
 die beiden letzten Ziffern des Jahres, in welchem die Gegenstände in die
-Schweiz verbracht wurden.14
+Schweiz verbracht wurden.18
 Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6781).
 Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
@@ -920,7 +932,7 @@ Ausrüstung
 
 3 Bei zusammengebauten Feuerwaffen genügt die Markierung von nur einem we-
 
-sentlichen Bestandteil.15
+sentlichen Bestandteil.19
 4 Feuerwaffen, wesentliche Bestandteile von Feuerwaffen und Feuerwaffenzubehör,
 
 die nicht vorschriftsgemäss markiert sind, dürfen in das schweizerische Staatsgebiet
@@ -931,13 +943,13 @@ zur Veredelung;
 
 b.
 
-zu Ausstellungs- und Demonstrationszwecken.16
+zu Ausstellungs- und Demonstrationszwecken.20
 
 5 Die
 
 Zentralstelle Waffen kann das Verbringen unmarkierter Feuerwaffen für
-weitere Zwecke bewilligen. Die Bewilligung ist zu befristen.17
-Art. 31a18
+weitere Zwecke bewilligen. Die Bewilligung ist zu befristen.21
+Art. 31a22
 
 Markierung von Munition
 (Art. 18b WG)
@@ -979,10 +991,10 @@ werden.
 
 und von verbotener Munition nach Artikel 6 WG sowie für den nichtgewerbsmässigen Umbau von Feuerwaffen zu Seriefeuerwaffen dürfen keine Ausnahmebewilligungen erteilt werden.
 
-15
-16
-17
-18
+19
+20
+21
+22
 
 14
 
@@ -1225,7 +1237,7 @@ schweizerische Staatsgebiet.
 Reise, namentlich anhand einer Einladung zu einer Jagd- oder Sportveranstaltung,
 glaubhaft machen können und die mitgeführten Feuerwaffen im Europäischen
 Feuerwaffenpass eingetragen sind.
-4 …19
+4 …23
 
 Art. 41
 
@@ -1249,7 +1261,7 @@ Verbringen von Feuerwaffen in das schweizerische Staatsgebiet
 Personen folgender Kategorien benötigen für das vorübergehende Verbringen von
 Feuerwaffen in das schweizerische Staatsgebiet keine Bewilligung:
 
-19
+23
 
 18
 
@@ -1272,7 +1284,7 @@ c.
 
 staatlich beauftragte Sicherheitsbegleiter im Rahmen angemeldeter offizieller Besuche;
 
-d. 20 Mitarbeiter und Mitarbeiterinnen ausländischer Grenzschutzbehörden, die
+d. 24 Mitarbeiter und Mitarbeiterinnen ausländischer Grenzschutzbehörden, die
 zusammen mit Mitarbeitern und Mitarbeiterinnen schweizerischer Grenzschutzbehörden bei operativen Einsätzen an den Aussengrenzen des Schengen-Raums in der Schweiz mitwirken.
 Art. 43
 
@@ -1281,13 +1293,13 @@ Verbringen in das schweizerische Zollgebiet
 (Art. 23 WG)
 
 Von der Zuführungs- und der Anmeldepflicht nach den Artikeln 21 und 25 des
-Zollgesetzes vom 18. März 200521 sind befreit:
+Zollgesetzes vom 18. März 200525 sind befreit:
 a.
 
 ausländische Mitglieder des Personals der diplomatischen Missionen, der
 ständigen Missionen bei den internationalen Organisationen, der konsularischen Posten und der Sondermissionen, wenn die Waffen, wesentlichen
 Waffenbestandteile, Munition und Munitionsbestandteile als persönliche
-Gebrauchsgegenstände im Sinne des Übereinkommens vom 26. Juni 199022
+Gebrauchsgegenstände im Sinne des Übereinkommens vom 26. Juni 199026
 über die vorübergehende Verwendung gelten;
 
 b.
@@ -1300,13 +1312,13 @@ c.
 
 von der Schweiz beauftragte Sicherheitsbegleiter bei angemeldeten offiziellen Besuchen im Ausland, wenn sie ihre Waffen und die dazugehörige Munition wieder in das schweizerische Zollgebiet verbringen;
 
-cbis.23 Mitarbeiter und Mitarbeiterinnen ausländischer Grenzschutzbehörden, die
+cbis.27 Mitarbeiter und Mitarbeiterinnen ausländischer Grenzschutzbehörden, die
 zusammen mit Mitarbeitern und Mitarbeiterinnen schweizerischer Grenzschutzbehörden bei operativen Einsätzen an den Aussengrenzen des Schengen-Raums in der Schweiz mitwirken;
 
-20
-21
-22
-23
+24
+25
+26
+27
 
 d.
 
@@ -1334,7 +1346,7 @@ Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
 Ausrüstung
 
 4. Abschnitt: Ausfuhr
-Art. 4424
+Art. 4428
 
 Meldepflicht und Begleitschein
 (Art. 22b WG)
@@ -1385,7 +1397,7 @@ Bestimmungsstaates vorlegt, wonach der Endempfänger oder die Endempfängerin zu
 5 Kann die Bestätigung nach Absatz 4 Buchstabe b nicht beigebracht werden, so
 
 kann die Zentralstelle Waffen eine Bestätigung ausstellen.
-Art. 4525
+Art. 4529
 Art. 46
 
 Europäischer Feuerwaffenpass
@@ -1399,8 +1411,8 @@ des Europäischen Feuerwaffenpasses stellen.
 
 des Wohnsitzkantons einzureichen.
 
-24
-25
+28
+29
 
 20
 
@@ -1486,7 +1498,7 @@ nur abzulegen, wenn diese länger als drei Jahre zurückliegt. Auf die theoretis
 Ausrüstung
 
 Prüfung kann unter der gleichen Voraussetzung verzichtet werden, wenn die gesetzlichen Vorschriften nicht massgeblich geändert haben und keine Zweifel an der ausreichenden Kenntnis der rechtlichen Voraussetzungen des Waffengebrauchs bestehen.
-Art. 4926
+Art. 4930
 
 Waffentragbewilligungen für Diplomaten und staatlich beauftragte
 Sicherheitsbegleiter und Sicherheitsbegleiterinnen
@@ -1541,7 +1553,7 @@ Art. 51
 berechtigt, angemessen erscheint.
 2 Beim Transport von Feuerwaffen darf sich in Magazinen keine Munition befinden.
 
-26
+30
 
 22
 
@@ -1589,7 +1601,7 @@ Abs. 1, 35 Abs. 1, 36 Abs. 1, 37 Abs. 1, 38 Abs. 1, 39 Abs. 1, 44 Abs. 1, 46 Abs
 48 Abs. 1 und 68 Abs. 4) sowie einen Mustervertrag für die Übertragung einer
 Waffe oder eines wesentlichen Waffenbestandteils ohne Waffenerwerbsschein
 (Art. 11 Abs. 1 WG). Die Formulare und der Mustervertrag können bei der zuständigen kantonalen Behörde oder beim Bundesamt für Bauten und Logistik bezogen
-werden.27
+werden.31
 
 3 Formulare, die bei den zuständigen Behörden eingereicht oder an diese zurückge-
 
@@ -1614,7 +1626,7 @@ und Auflagen betrieben werden.
 konstruierten Waffenbestandteilen, Munition und Munitionsbestandteilen in das
 schweizerische Staatsgebiet und über die Ausfuhr solcher Gegenstände.
 
-27
+31
 
 Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 28. Juli 2010
 (AS 2010 2827).
@@ -1626,19 +1638,19 @@ Art. 54
 
 Ausrüstung
 
-Verfahren nach einer Beschlagnahme ohne Rückgabemöglichkeit28
-(Art. 31 Abs. 5 WG)29
+Verfahren nach einer Beschlagnahme ohne Rückgabemöglichkeit32
+(Art. 31 Abs. 5 WG)33
 
 1 Ist der nach Artikel 31 WG beschlagnahmte Gegenstand verwertbar, so kann die
 
-zuständige Behörde frei darüber verfügen.30
+zuständige Behörde frei darüber verfügen.34
 2 Ist der Gegenstand nicht verwertbar, so kann ihn die zuständige Behörde aufbe-
 
 wahren, zerstören oder an einen wissenschaftlichen Dienst der Kriminalpolizei oder
-ein Museum einer öffentlich-rechtlichen Körperschaft übertragen.31
+ein Museum einer öffentlich-rechtlichen Körperschaft übertragen.35
 3 Die eigentumsberechtigte Person ist zu entschädigen, wenn ihr der Gegenstand
 
-nicht zurückgegeben werden kann.32
+nicht zurückgegeben werden kann.36
 4 Wird der Gegenstand veräussert, so entspricht die Entschädigung dem erzielten
 
 Erlös. In den übrigen Fällen entspricht sie dem effektiven Wert des Gegenstandes.
@@ -1647,7 +1659,7 @@ abgezogen.
 5 Kann kein Entschädigungsverfahren durchgeführt werden, insbesondere weil die
 
 eigentumsberechtigte Person unbekannt oder nicht auffindbar ist, so verfällt der erzielte Erlös dem Staat.
-Art. 54a33
+Art. 54a37
 
 Definitive Einziehung bei fehlender Markierung
 (Art. 31 WG)
@@ -1665,12 +1677,12 @@ Gebührenansätze
 Für die Bearbeitung von Bewilligungen, Prüfungen und Bestätigungen sowie für die
 Aufbewahrung beschlagnahmter Waffen gelten die Gebühren nach Anhang 1.
 
-28
-29
-30
-31
 32
 33
+34
+35
+36
+37
 
 24
 
@@ -1695,7 +1707,7 @@ Art. 56
 
 Anwendbarkeit der Allgemeinen Gebührenverordnung
 
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 200434.
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 200438.
 Art. 57
 
 Inkasso
@@ -1705,15 +1717,15 @@ Gebühren bis zu 1000 Franken können zum Voraus oder per Nachnahme erhoben
 werden.
 
 9. Kapitel: Zentralstelle Waffen
-Art. 5835
+Art. 5839
 
 Aufgaben
 (Art. 31c WG)
 
 Die Zentralstelle Waffen nimmt insbesondere die folgenden Aufgaben wahr:
 
-34
-35
+38
+39
 
 a.
 
@@ -1785,7 +1797,7 @@ l.
 Sie stellt gesetzlich vorgesehene Formulare in informatisierter Form zuhanden des Bundesamtes für Bauten und Logistik und der zuständigen kantonalen Behörden bereit.
 
 10. Kapitel: Datenbearbeitung und Datenschutz
-Art. 5936
+Art. 5940
 
 Inhalt der DARUE
 
@@ -1814,14 +1826,14 @@ Form von grafischen Darstellungen.
 wesentlichen Bestandteilen von Feuerwaffen oder Feuerwaffenzubehör handeln,
 haben der Zentralstelle Waffen die Angaben nach Absatz 1 Buchstaben a und d
 mitzuteilen.
-Art. 59a37
+Art. 59a41
 
 Inhalt der DANTRAG
 
 Die DANTRAG enthält:
 
-36
-37
+40
+41
 
 26
 
@@ -1844,7 +1856,7 @@ Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
 
 Waffenverordnung
 
-Art. 6038
+Art. 6042
 
 514.541
 
@@ -1873,7 +1885,7 @@ die DAWA: Daten zum Hersteller oder zur Herstellerin, zum Kaliber und
 zum Datum der Rücknahme der Feuerwaffe durch die zuständige Stelle der
 Militärverwaltung.
 
-Art. 6139
+Art. 6143
 
 Zugriffsrechte
 
@@ -1923,13 +1935,13 @@ die kantonalen Kreiskommandos.
 3 Die Bundeskriminalpolizei und die Hauptabteilung Internationale Polizeikoope-
 
 ration von fedpol haben zur Erfüllung ihrer Aufgaben nach dem Bundesgesetz vom
-7. Oktober 199440 über kriminalpolizeiliche Zentralstellen des Bundes, der Strafprozessordnung41 und dem Bundesgesetz vom 23. Dezember 201142 über den ausser-
+7. Oktober 199444 über kriminalpolizeiliche Zentralstellen des Bundes, der Strafprozessordnung45 und dem Bundesgesetz vom 23. Dezember 201146 über den ausser-
 
-38
-39
-40
-41
 42
+43
+44
+45
+46
 
 Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6781).
@@ -1950,11 +1962,11 @@ der DEBBWA, der DAWA und der DANTRAG.
 4 Auf die Daten der DEWS darf nur die Zentralstelle Waffen zugreifen.
 5 Die Einzelheiten der Zugriffsrechte sind in Anhang 3 geregelt.
 
-Art. 62 und 6343
+Art. 62 und 6347
 Art. 64
 
 Bekanntgabe der Daten an einen Staat, der durch keines
-der Schengen-Assoziierungsabkommen gebunden ist44
+der Schengen-Assoziierungsabkommen gebunden ist48
 (Art. 32e WG)
 
 Ein angemessener Schutz der betroffenen Person im Sinne von Artikel 32e WG liegt
@@ -2012,10 +2024,10 @@ Art. 65
 Rechte der Betroffenen
 
 Die Rechte der Betroffenen richten sich nach dem Bundesgesetz vom 19. Juni
-199245 über den Datenschutz.
-43
-44
-45
+199249 über den Datenschutz.
+47
+48
+49
 
 28
 
@@ -2027,7 +2039,7 @@ SR 235.1
 
 Waffenverordnung
 
-Art. 6646
+Art. 6650
 
 514.541
 
@@ -2036,44 +2048,44 @@ Dauer der Datenaufbewahrung
 
 1 Die Daten der DEWA, der DEWS, der DEBBWA, der DAWA, der ASWA, der
 
-DARUE und der DANTRAG werden während 50 Jahren aufbewahrt.47
+DARUE und der DANTRAG werden während 50 Jahren aufbewahrt.51
 2 Die Daten des kantonalen Informationssystems über den Erwerb von Feuerwaffen
 
 werden während mindestens 30 Jahren aufbewahrt.
-Art. 66a48
+Art. 66a52
 
 Protokollierung
 
 Die Bearbeitung von Daten in den Datenbanken nach Artikel 32a Absatz 1 WG und
 nach Artikel 59a dieser Verordnung wird protokolliert. Die Protokolle werden ein
 Jahr aufbewahrt.
-Art. 66b49
+Art. 66b53
 
 Archivierung
 
-Das Anbieten von Personendaten aus der Datenbank nach Artikel 59a an das Bundesarchiv richtet sich nach Artikel 21 des Bundesgesetzes vom 19. Juni 199250 über
-den Datenschutz und nach Artikel 6 des Archivierungsgesetzes vom 26. Juni 199851.
-Art. 66c52
+Das Anbieten von Personendaten aus der Datenbank nach Artikel 59a an das Bundesarchiv richtet sich nach Artikel 21 des Bundesgesetzes vom 19. Juni 199254 über
+den Datenschutz und nach Artikel 6 des Archivierungsgesetzes vom 26. Juni 199855.
+Art. 66c56
 
 Datensicherheit
 
 1 Die Gewährleistung der Datensicherheit richtet sich nach der Verordnung vom
 
-14. Juni 199353 zum Bundesgesetz über den Datenschutz, der Bundesinformatikverordnung vom 9. Dezember 201154 sowie den Weisungen des IRB vom 27. September 200455 über die Informatiksicherheit in der Bundesverwaltung.
+14. Juni 199357 zum Bundesgesetz über den Datenschutz, der Bundesinformatikverordnung vom 9. Dezember 201158 sowie den Weisungen des IRB vom 27. September 200459 über die Informatiksicherheit in der Bundesverwaltung.
 2 Die Zentralstelle Waffen trifft die erforderlichen organisatorischen Massnahmen,
 
 um den unbefugten Zugriff auf die Daten zu verhindern.
 
-46
-47
-48
-49
 50
 51
 52
 53
 54
 55
+56
+57
+58
+59
 
 Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 28. Juli 2010
 (AS 2010 2827).
@@ -2096,7 +2108,7 @@ Informatiksicherheit
 29
 
 514.541
-Art. 66d56
+Art. 66d60
 
 Ausrüstung
 
@@ -2127,7 +2139,7 @@ Polizei auf.
 
 erstellt die Zollverwaltung nach Rücksprache mit der Polizei die Feststellungsprotokolle und übergibt diese zusammen mit den beschlagnahmten Gegenständen der
 zuständigen Untersuchungsbehörde zur Einleitung eines Strafverfahrens.
-Art. 6857
+Art. 6861
 
 Meldungen kantonaler Behörden an die Zentralstelle Waffen
 (Art. 30a und 32k WG)
@@ -2148,8 +2160,8 @@ Die Logistikbasis der Armee, das Oberauditorat oder die Kreiskommandos melden
 der Zentralstelle Waffen im automatisierten Verfahren folgende Angaben über
 Personen, die beim Austritt aus der Armee eine Waffe oder einen wesentlichen oder
 
-56
-57
+60
+61
 
 30
 
@@ -2163,8 +2175,8 @@ Waffenverordnung
 514.541
 
 besonders konstruierten Waffenbestandteil zu Eigentum erhalten haben oder denen
-die persönliche Waffe oder die persönliche Leihwaffe entzogen wurde:58
-a.59 Name, Vorname, Geburtsname, Geburtsdatum, Adresse und AHV-Versichertennummer sowie gegebenenfalls die Umstände, die zum Entzug der
+die persönliche Waffe oder die persönliche Leihwaffe entzogen wurde:62
+a.63 Name, Vorname, Geburtsname, Geburtsdatum, Adresse und AHV-Versichertennummer sowie gegebenenfalls die Umstände, die zum Entzug der
 Waffe Anlass gegeben haben;
 b.
 
@@ -2174,7 +2186,7 @@ c.
 
 Datum der Erfassung in der Datenbank.
 
-Art. 7060
+Art. 7064
 Art. 71
 
 Ausnahmebewilligungen
@@ -2201,9 +2213,9 @@ verbotene Messer, die durch Behinderte oder bestimmte Berufsgruppen verwendet we
 ligung zur Vermittlung im Inland von mehr als einer Waffe, mehr als einem wesentlichen Waffenbestandteil, mehr als einem besonders konstruierten Waffenbestandteil
 im Sinne von Artikel 5 Absatz 1 Buchstabe a WG oder mehr als einem Waffenzubehör erteilt werden, sofern diese Personen nachweisen können, dass:
 
-58
-59
-60
+62
+63
+64
 
 a.
 
@@ -2242,7 +2254,7 @@ Diese Verordnung tritt am 12. Dezember 2008 in Kraft.
 Waffenverordnung
 
 514.541
-Anhang 161
+Anhang 165
 (Art. 55)
 
 Gebühren für die Bearbeitung von Bewilligungen,
@@ -2319,7 +2331,7 @@ Bestätigung der Zentralstelle Waffen
 d.
 e.
 
-61
+65
 
 20.—
 50.—
@@ -2470,13 +2482,13 @@ n.
 Waffenverordnung
 
 514.541
-Anhang 262
+Anhang 266
 (Art. 1 und 26 Abs. 1 Bst. c)
 
 Reizstoffe
 Als Reizstoffe gelten:
 
-62
+66
 
 a.
 
@@ -2503,7 +2515,7 @@ Bereinigt gemäss Ziff. II Abs. 1 der V vom 4. Juni 2010, in Kraft seit 28. Juli
 
 Ausrüstung
 
-Anhang 363
+Anhang 367
 (Art. 61 Abs. 5)
 
 Zugriffsrechte
@@ -2627,7 +2639,7 @@ Bundeskriminalpolizei
 Abteilung Ermittlungen
 Spezialeinsätze
 
-63
+67
 
 36
 
@@ -2751,20 +2763,20 @@ I
 Folgende Verordnungen werden aufgehoben:
 1.
 
-Verordnung vom 21. September 199864 über Waffen, Waffenzubehör und
+Verordnung vom 21. September 199868 über Waffen, Waffenzubehör und
 Munition;
 
 2.
 
-Verordnung des EJPD vom 1. Februar 200265 über verbotene Munition.
+Verordnung des EJPD vom 1. Februar 200269 über verbotene Munition.
 
 II
 Die nachfolgenden Verordnungen werden wie folgt geändert:
-…66
+…70
 
-64
-65
-66
+68
+69
+70
 
 38
 
