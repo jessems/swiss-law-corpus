@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/834"
 title: "Reglement vom 20. November 2006 für das Bundesgericht (BGerR)"
 short: "BGerR"
 lang: "de"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/834/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-834-20130701-de-pdf-a.pdf"
+version: "2014-03-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/834/20140317/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-834-20140317-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ für das Bundesgericht
 173.110.131
 
 (BGerR)
-vom 20. November 2006 (Stand am 1. Juli 2013)
+vom 20. November 2006 (Stand am 17. März 2014)
 
 Das Bundesgericht,
 gestützt auf die Artikel 13 und 15 Absatz 1 Buchstabe a des Bundesgerichtsgesetzes
@@ -61,9 +61,7 @@ Aufgaben
 (Art. 15 Abs. 1 BGG)
 
 1 Das Gesamtgericht nimmt die Aufgaben gemäss Artikel 15 Absatz 1 BGG wahr.
-2 Es schlägt der Bundesversammlung als Präsidenten oder Präsidentin einen ordent-
 
-lichen Richter beziehungsweise eine ordentliche Richterin aus einer Abteilung am
 AS 2006 5635
 1
 SR 173.110
@@ -74,9 +72,7 @@ SR 173.110
 
 Eidgenössische richterliche Behörden
 
-Sitz des Bundesgerichts in Lausanne und als Vizepräsidenten oder Vizepräsidentin in
-der Regel einen ordentlichen Richter beziehungsweise eine ordentliche Richterin aus
-einer Abteilung am Standort Luzern vor.
+2 …2
 3 Es wählt das dritte Mitglied der Verwaltungskommission.
 4 Es bestellt auf Antrag der Verwaltungskommission die Abteilungen und wählt deren
 
@@ -117,24 +113,30 @@ gleicher Weise wählt es alsdann das dritte Mitglied der Verwaltungskommission.
 3 Für die Bestimmung des absoluten Mehrs werden die leeren und die ungültigen
 
 Wahlzettel nicht gezählt. Im Übrigen gilt Artikel 131 des Parlamentsgesetzes vom
-13. Dezember 20022 sinngemäss.
+13. Dezember 20023 sinngemäss.
 4 Bei mehr als zwei Kandidaten scheidet nach jedem Wahlgang der Kandidat oder die
 
 Kandidatin mit der geringsten Stimmenzahl aus.
+
+2
+3
+
+2
+
+Aufgehoben durch Ziff. I der V des BGer vom 17. März 2014, in Kraft seit 17. März 2014
+(AS 2014 955).
+SR 171.10
+
+R für das Bundesgericht
+
 Art. 6
+
+173.110.131
 
 Einberufung
 (Art. 15 BGG)
 
 1 Die Einberufung des Gesamtgerichts können verlangen:
-
-2
-
-2
-
-SR 171.10
-
-Reglement für das Bundesgericht
 
 a.
 
@@ -147,8 +149,6 @@ eine Abteilung;
 c.
 
 mindestens fünf Mitglieder des Gesamtgerichts.
-
-173.110.131
 
 2 Das Gesamtgericht wird vom Präsidenten oder von der Präsidentin des Bundes-
 
@@ -193,7 +193,13 @@ Reglements).
 
 ordentlichen Richter und Richterinnen melden als koordinationsbedürftig
 erkannte Rechtsfragen der Präsidentenkonferenz.
+
+3
+
+173.110.131
 Art. 10
+
+Eidgenössische richterliche Behörden
 
 Zusammenarbeit mit anderen Organen
 (Art. 16 Abs. 2 und 17 Abs. 4 BGG)
@@ -203,14 +209,8 @@ Zusammenarbeit mit anderen Organen
 Präsidentenkonferenz unterbreitet der Verwaltungskommission und dem
 Generalsekretariat die gemeinsamen Bedürfnisse der Abteilungen.
 
-3
-
-173.110.131
-
-Eidgenössische richterliche Behörden
-
 2 Der Präsident oder die Präsidentin des Bundesgerichts wirkt an den Sitzungen und
-Beschlüssen der Präsidentenkonferenz mit beratender Stimme mit.3
+Beschlüssen der Präsidentenkonferenz mit beratender Stimme mit.4
 
 4. Abschnitt: Verwaltungskommission
 Art. 11
@@ -242,7 +242,7 @@ Aufgaben
 
 1 Die Verwaltungskommission nimmt die Aufgaben gemäss den Artikeln 15 Absatz 1
 
-Buchstaben d und f sowie 17 Absatz 4 BGG wahr. Sie ist zuständig für vorübergehende Entlastungsmassnahmen, insbesondere für:4
+Buchstaben d und f sowie 17 Absatz 4 BGG wahr. Sie ist zuständig für vorübergehende Entlastungsmassnahmen, insbesondere für:5
 a.
 
 die Anordnung des über den Einzelfall hinausgehenden Einsatzes eines
@@ -251,12 +251,29 @@ BGG);
 
 b.
 
-die Zuteilung von nebenamtlichen Richtern und Richterinnen sowie von
-Gerichtsschreibern und Gerichtsschreiberinnen auf eine andere Abteilung
-auch ausserhalb der ordentlichen zweijährigen Organisationsperiode;
+die Zuteilung von nebenamtlichen Richtern und Richterinnen sowie von Gerichtsschreibern und Gerichtsschreiberinnen auf eine andere Abteilung auch
+ausserhalb der ordentlichen zweijährigen Organisationsperiode;
 
-c.5 die Umteilung von Sachgebieten oder von Gruppen von Geschäften zur
+c.6 die Umteilung von Sachgebieten oder von Gruppen von Geschäften zur
 Ausgleichung der Geschäftslast zwischen den Abteilungen.
+
+4
+5
+6
+
+4
+
+Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6415).
+Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6415).
+Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6415).
+
+R für das Bundesgericht
+
+173.110.131
+
 2 Bevor die Verwaltungskommission Entscheide gemäss Absatz 1 trifft, hört sie die
 
 Präsidentenkonferenz an. Vor einem Entscheid gemäss Absatz 1 Buchstabe a und b
@@ -264,23 +281,6 @@ hört sie zusätzlich die betroffene Person an.
 3 Die Verwaltungskommission bereitet den Geschäftsbericht zuhanden des Gesamt-
 
 gerichts vor.
-
-3
-4
-5
-
-4
-
-Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6415).
-Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6415).
-Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6415).
-
-Reglement für das Bundesgericht
-
-173.110.131
 
 5. Abschnitt: Stab der Leitungsorgane
 Art. 13
@@ -326,6 +326,12 @@ Protokolle
 Die Protokolle der Sitzungen des Gesamtgerichts, der Verwaltungskommission und
 der Präsidentenkonferenz stehen den ordentlichen Richtern und Richterinnen jederzeit zur Einsicht offen.
 
+5
+
+173.110.131
+
+Eidgenössische richterliche Behörden
+
 2. Kapitel: Nebenamtliche Richter und Richterinnen
 Art. 16
 
@@ -336,12 +342,6 @@ Zuteilung und Einsatz
 
 richtet sich nach ihren besonderen Kenntnissen, ihrer Amtssprache sowie nach der
 Arbeitsbelastung und den Bedürfnissen der Abteilungen.
-5
-
-173.110.131
-
-Eidgenössische richterliche Behörden
-
 2 Bei der Zuteilung sind die Vertretung der Geschlechter und die Verfügbarkeit der
 
 nebenamtlichen Richter und Richterinnen angemessen zu berücksichtigen.
@@ -357,7 +357,7 @@ Entschädigung
 
 ordnung der Bundesversammlung betreffend die Taggelder der nebenamtlichen
 Bundesrichter und Bundesrichterinnen sowie die Vergütungen für Dienstreisen der
-Bundesrichter und Bundesrichterinnen6.
+Bundesrichter und Bundesrichterinnen7.
 2 Die Verwaltungskommission regelt die Einzelheiten in einer Weisung.
 
 3. Kapitel: Nebenbeschäftigungen der ordentlichen Richter und
@@ -384,8 +384,20 @@ Bewilligungspflicht
 
 a.
 
+7
+
+6
+
 Mitwirkung in Schiedsgerichten, Rechtsprechungsorganen und Expertenkommissionen sowie Mandate für Mediationen und Gutachten, soweit ein
 öffentliches Interesse besteht;
+Botschaft des BR vom 8. Dez. 2006 zur V der BVers betreffend die Taggelder der
+nebenamtlichen Bundesrichter und Bundesrichterinnen sowie die Vergütung für amtliche
+Reisen der ordentlichen und nebenamtlichen Bundesrichter und Bundesrichterinnen
+(BBl 2007 187)
+
+R für das Bundesgericht
+
+173.110.131
 
 b.
 
@@ -400,21 +412,7 @@ wirtschaftlichen Organisationen.
 2 Keine Bewilligung benötigt, wer Bücher oder Aufsätze verfassen, Vorträge halten
 
 oder an Kongressen und Fachtagungen teilnehmen will.
-
-6
-
-6
-
-Botschaft des BR vom 8. Dez. 2006 zur V der BVers betreffend die Taggelder der
-nebenamtlichen Bundesrichter und Bundesrichterinnen sowie die Vergütung für amtliche
-Reisen der ordentlichen und nebenamtlichen Bundesrichter und Bundesrichterinnen
-(BBl 2007 187)
-
-Reglement für das Bundesgericht
-
 Art. 20
-
-173.110.131
 
 Bewilligungsverfahren
 (Art. 17 Abs. 4 Bst. h BGG)
@@ -478,7 +476,7 @@ Interne Schlichtung
 
 1 Streitigkeiten zwischen Mitgliedern des Gerichts werden nach Möglichkeit gerichts-
 
-intern beigelegt.7
+intern beigelegt.8
 2 Bei Streitigkeiten suchen die Beteiligten zunächst das Gespräch unter sich und
 
 sodann innerhalb der betroffenen Abteilungen.
@@ -525,10 +523,10 @@ zwei sozialrechtlichen Abteilungen.
 sozialrechtlichen Abteilungen haben ihren Standort in Luzern.
 3 Die Abteilungen setzen sich aus fünf bis sechs ordentlichen Richtern oder Richte-
 
-rinnen zusammen.8
+rinnen zusammen.9
 
-7
 8
+9
 
 8
 
@@ -537,17 +535,17 @@ Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 
 Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 6415).
 
-Reglement für das Bundesgericht
+R für das Bundesgericht
 
 173.110.131
 
 4 Den Abteilungen mit sechs Mitgliedern werden zwei französischsprachige Richter
 
 oder Richterinnen zugeteilt, den Abteilungen mit fünf Mitgliedern ein oder zwei
-französischsprachige Richter oder Richterinnen.9
+französischsprachige Richter oder Richterinnen.10
 5 Einer Abteilung wird nicht mehr als ein italienischsprachiger Richter oder eine
 
-italienischsprachige Richterin zugeteilt.10
+italienischsprachige Richterin zugeteilt.11
 Art. 27
 
 Organisation
@@ -568,8 +566,7 @@ sion zu richten. Diese lädt die betroffenen Abteilungen zur Stellungnahme ein.
 bei einer Vakanz oder aus wichtigen Gründen möglich.
 3 Bei Vakanzen prüft die Verwaltungskommission, ob die frei gewordene Richter-
 
-stelle durch eine interne Umteilung besetzt wird. Sie teilt das Ergebnis der
-Gerichtskommission mit.
+stelle durch eine interne Umteilung besetzt wird. Sie teilt das Ergebnis der Gerichtskommission mit.
 
 2. Abschnitt: Die sieben Abteilungen
 Art. 29
@@ -582,8 +579,8 @@ Erste öffentlich-rechtliche Abteilung
 lich-rechtlichen Angelegenheiten und die subsidiären Verfassungsbeschwerden, die
 folgende Rechtsgebiete betreffen:
 
-9
 10
+11
 
 a.
 
@@ -626,10 +623,7 @@ f.
 
 Bürgerrecht.
 
-g.
-
-…11
-
+g.12 …
 2 Sofern
 
 die Streitsache keinem anderen Rechtsgebiet zugeordnet werden kann,
@@ -637,7 +631,7 @@ behandelt die Erste öffentlich-rechtliche Abteilung die Beschwerden in öffentl
 folgende Grundrechte betreffen:
 a.
 
-Rechtsgleichheit (Art. 8 der Bundesverfassung, BV12);
+Rechtsgleichheit (Art. 8 der Bundesverfassung, BV13);
 
 b.
 
@@ -666,7 +660,7 @@ Freiheitsentzug (Art. 29–31 BV).
 
 3 Die Erste öffentlich-rechtliche Abteilung behandelt Beschwerden in Strafsachen
 
-gegen strafprozessuale Zwischenentscheide.13
+gegen strafprozessuale Zwischenentscheide.14
 4 Sie
 
 behandelt auf Klage Kompetenzkonflikte zwischen Bundesbehörden und
@@ -683,9 +677,9 @@ Zweite öffentlich-rechtliche Abteilung
 lich-rechtlichen Angelegenheiten und die subsidiären Verfassungsbeschwerden, die
 folgende Rechtsgebiete betreffen:
 
-11
 12
 13
+14
 
 10
 
@@ -708,7 +702,7 @@ SR 101
 Fassung gemäss Ziff. I der V des BGer vom 8. Okt. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6977).
 
-Reglement für das Bundesgericht
+R für das Bundesgericht
 
 1.
 2.
@@ -763,11 +757,11 @@ die Streitsache keinem anderen Rechtsgebiet zugeordnet werden kann,
 behandelt die Zweite öffentlich-rechtliche Abteilung die Beschwerden in öffentlich-rechtlichen Angelegenheiten und subsidiären Verfassungsbeschwerden, die
 folgende Grundrechte betreffen:
 
-14
+15
 
 a.
 
-Schutz der Kinder und Jugendlichen (Art. 11 BV14);
+Schutz der Kinder und Jugendlichen (Art. 11 BV15);
 
 b.
 
@@ -809,7 +803,7 @@ Eidgenössische richterliche Behörden
 
 Schadenersatz und Genugtuung aus der Amtstätigkeit von Personen im Sinne von
 Artikel 1 Absatz 1 Buchstaben a–c des Verantwortlichkeitsgesetzes vom 14. März
-195815 (Art. 120 Abs. 1 Bst. c BGG).
+195816 (Art. 120 Abs. 1 Bst. c BGG).
 Art. 31
 
 Erste zivilrechtliche Abteilung
@@ -842,7 +836,7 @@ f.
 
 Immaterialgüterrecht;
 
-g.16 internationale Schiedsgerichtsbarkeit;
+g.17 internationale Schiedsgerichtsbarkeit;
 h.
 
 Registersachen und Entscheide über die Anerkennung und Vollstreckung von
@@ -854,8 +848,8 @@ Buchstaben a–g.
 
 tigkeiten zwischen Bund und Kantonen oder zwischen Kantonen (Art. 120 Abs. 1 Bst.
 b BGG) sowie in ihrem sachlichen Zuständigkeitsbereich Beschwerden in öffentlich-rechtlichen Angelegenheiten gegen kantonale Erlasse (Art. 82 Bst. b BGG) und
-Beschwerden gegen Schiedssprüche gemäss Artikel 389 der Zivilprozessordnung17
-(ZPO).18
+Beschwerden gegen Schiedssprüche gemäss Artikel 389 der Zivilprozessordnung18
+(ZPO).19
 Art. 32
 
 Zweite zivilrechtliche Abteilung
@@ -866,10 +860,10 @@ Zweite zivilrechtliche Abteilung
 die subsidiären Verfassungsbeschwerden, die folgende Rechtsgebiete betreffen:
 a.
 
-15
 16
 17
 18
+19
 
 12
 
@@ -884,7 +878,7 @@ SR 272
 Fassung gemäss Ziff. I der V des BGer vom 9. Dez. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 6387).
 
-Reglement für das Bundesgericht
+R für das Bundesgericht
 
 4.
 b.
@@ -912,7 +906,7 @@ Zweite zivilrechtliche Abteilung behandelt auf Klage die zivilrechtlichen
 Streitigkeiten zwischen Bund und Kantonen oder zwischen Kantonen (Art. 120
 Abs. 1 Bst. b BGG) sowie in ihrem sachlichen Zuständigkeitsbereich Beschwerden in
 öffentlich-rechtlichen Angelegenheiten gegen kantonale Erlasse (Art. 82 Bst. b BGG)
-und Beschwerden gegen Schiedssprüche gemäss Artikel 389 ZPO19.20
+und Beschwerden gegen Schiedssprüche gemäss Artikel 389 ZPO20.21
 
 Art. 33
 
@@ -920,7 +914,7 @@ Strafrechtliche Abteilung
 (Art. 22 BGG)
 
 Die Strafrechtliche Abteilung behandelt die Beschwerden in Strafsachen sowie
-Beschwerden in öffentlich-rechtlichen Angelegenheiten und subsidiäre Verfassungsbeschwerden in Strafsachen betreffend:21
+Beschwerden in öffentlich-rechtlichen Angelegenheiten und subsidiäre Verfassungsbeschwerden in Strafsachen betreffend:22
 a.
 
 materielles Strafrecht (einschliesslich Straf- und Massnahmenvollzug);
@@ -929,7 +923,7 @@ b.
 
 Strafprozessrecht (ohne die Beschwerden gegen strafprozessuale Zwischenentscheide);
 
-c.22 strafprozessuale Beschwerden gegen Endentscheide (einschliesslich Nichtanhandnahmeverfügungen und Verfahrenseinstellungen).
+c.23 strafprozessuale Beschwerden gegen Endentscheide (einschliesslich Nichtanhandnahmeverfügungen und Verfahrenseinstellungen).
 Art. 34
 
 Erste sozialrechtliche Abteilung
@@ -941,17 +935,17 @@ a.
 
 Invalidenversicherung;
 
-b.23
+b.24
 
 Unfallversicherung;
 
-c.24 Arbeitslosenversicherung;
-19
+c.25 Arbeitslosenversicherung;
 20
 21
 22
 23
 24
+25
 
 SR 272
 Fassung gemäss Ziff. I der V des BGer vom 9. Dez. 2010, in Kraft seit 1. Jan. 2011
@@ -971,11 +965,11 @@ Fassung gemäss Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 
 
 Eidgenössische richterliche Behörden
 
-d.25 kantonale Sozialversicherung;
-e.26 Familienzulagen;
-f.27 Sozialhilfe und Hilfe in Notlagen gemäss Art. 12 BV28;
-g.29 Militärversicherung;
-h.30 Personal im öffentlichen Dienst.
+d.26 kantonale Sozialversicherung;
+e.27 Familienzulagen;
+f.28 Sozialhilfe und Hilfe in Notlagen gemäss Art. 12 BV29;
+g.30 Militärversicherung;
+h.31 Personal im öffentlichen Dienst.
 Art. 35
 
 Zweite sozialrechtliche Abteilung
@@ -1000,10 +994,10 @@ Krankenversicherung;
 
 e.
 
-berufliche Vorsorge (Art. 73 und 74 des BG vom 25. Juni 198231 über die
+berufliche Vorsorge (Art. 73 und 74 des BG vom 25. Juni 198232 über die
 berufliche Alters-, Hinterlassenen- und Invalidenvorsorge);
 
-f.32 Ergänzungsleistungen.
+f.33 Ergänzungsleistungen.
 
 3. Abschnitt: Abgrenzung und Zusammenarbeit
 Art. 36
@@ -1018,7 +1012,6 @@ lich, auf der das Schwergewicht der Entscheidung liegt.
 
 Natur des Geschäfts und seiner Konnexität mit anderen Geschäften abgewichen
 
-25
 26
 27
 28
@@ -1026,6 +1019,7 @@ Natur des Geschäfts und seiner Konnexität mit anderen Geschäften abgewichen
 30
 31
 32
+33
 
 14
 
@@ -1044,7 +1038,7 @@ SR 831.40
 Eingefügt durch Ziff. I der V des BGer vom 24. Nov. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 6415).
 
-Reglement für das Bundesgericht
+R für das Bundesgericht
 
 173.110.131
 
@@ -1052,7 +1046,7 @@ werden. In diesen Fällen einigen sich die Präsidenten und Präsidentinnen der 
 3 Bei Meinungsverschiedenheit zwischen Abteilungen entscheidet der Präsident oder
 
 die Präsidentin des Bundesgerichts.
-4 …33
+4 …34
 
 Art. 37
 
@@ -1067,7 +1061,7 @@ Abteilungen.
 2 Er oder sie bezeichnet ein Mitglied der Präsidentenkonferenz, das einen Bericht über
 
 die zu entscheidende Rechtsfrage erstellt. Er oder sie kann weitere Berichterstatter
-oder Berichterstatterinnen bezeichnen.34
+oder Berichterstatterinnen bezeichnen.35
 3 Stimmenthaltung ist in den vereinigten Abteilungen nicht zulässig. Der oder die
 
 Vorsitzende stimmt mit, wenn er oder sie einer beteiligten Abteilung angehört.
@@ -1094,8 +1088,8 @@ persönlich zugeteilten Gerichtsschreiber oder eine persönlich zugeteilte Geric
 getreue Amtserfüllung vereidigt. Statt des Eids kann ein Gelübde abgelegt werden.
 3 Sie nehmen folgende Aufgaben wahr:
 
-33
 34
+35
 
 a.
 
@@ -1200,7 +1194,7 @@ b.
 Sprache; dabei soll soweit möglich die Muttersprache des Referenten oder der
 Referentin der Verfahrenssprache entsprechen;
 
-Reglement für das Bundesgericht
+R für das Bundesgericht
 
 173.110.131
 
@@ -1221,15 +1215,15 @@ f.
 
 Abwesenheiten, insbesondere Krankheit, Ferien usw.
 
-3 …35
+3 …36
 4 Konnexe Fälle werden in der Regel vom gleichen Spruchkörper beurteilt.
 5 Hat ein Mitglied einer anderen Abteilung mitzuwirken, so bezeichnet der Präsident
 
 oder die Präsidentin der urteilenden Abteilung dieses Mitglied nach dessen Anhörung
 und im Einverständnis mit dem Präsidenten oder der Präsidenten der Abteilung, der es
 angehört.
-Art. 4136
-Art. 4237
+Art. 4137
+Art. 4238
 
 Transparenz und Kontrolle der Bildung der Spruchkörper
 (Art. 13 BGG)
@@ -1259,9 +1253,9 @@ einer Traktandenliste ein.
 3 Die Akten der angesetzten Geschäfte werden spätestens mit der Einladung auf-
 
 gelegt.
-35
 36
 37
+38
 
 Aufgehoben durch Ziff. I der V des BGer vom 4. März 2013, mit Wirkung seit 1. Mai 2013
 (AS 2013 1043).
@@ -1341,21 +1335,20 @@ unterschrieben.
 
 18
 
-Reglement für das Bundesgericht
+R für das Bundesgericht
 
 173.110.131
 
-4 Werden
+4 Werden die Urteile und Urteilsdispositive sowie die Verfügungen, die vom Ge-
 
-die Urteile und Urteilsdispositive sowie die Verfügungen, die vom
-Gerichtsschreiber bzw. der Gerichtsschreiberin mitunterzeichnet werden, elektronisch mitgeteilt, signiert er bzw. sie die elektronische Fassung.38
-
+richtsschreiber bzw. der Gerichtsschreiberin mitunterzeichnet werden, elektronisch
+mitgeteilt, signiert er bzw. sie die elektronische Fassung.39
 5 Andere Verfügungen und Korrespondenz können im Auftrag des Abteilungsprä-
 
-sidiums oder des Instruktionsrichters bzw. der Instruktionsrichterin vom Kanzleipersonal unterzeichnet und elektronisch signiert werden.39
+sidiums oder des Instruktionsrichters bzw. der Instruktionsrichterin vom Kanzleipersonal unterzeichnet und elektronisch signiert werden.40
 6 Bei Verhinderung unterzeichnen das anwesende amtsälteste Mitglied des Spruch-
 
-körpers und der vertretungsberechtigte Gerichtsschreiber oder die vertretungsberechtigte Gerichtsschreiberin.40
+körpers und der vertretungsberechtigte Gerichtsschreiber oder die vertretungsberechtigte Gerichtsschreiberin.41
 Art. 48
 
 Kleidung
@@ -1379,9 +1372,9 @@ einschliesslich der wissenschaftlichen Dienste vor.
 
 2 Er oder sie ist namentlich zuständig für:
 
-38
 39
 40
+41
 
 a.
 
@@ -1403,8 +1396,7 @@ die Sicherheit;
 
 e.
 
-den Erlass von Weisungen und einheitlichen Regeln für die Anlage und
-Ablage der Akten;
+den Erlass von Weisungen und einheitlichen Regeln für die Anlage und Ablage der Akten;
 
 f.
 
@@ -1424,7 +1416,7 @@ Eidgenössische richterliche Behörden
 
 g.
 
-die Personalentscheidungen gemäss der Personalverordnung des Bundesgerichts vom 27. August 200141 sowie für die Vorbereitung der in die Kompetenz der Verwaltungskommission fallenden Personalentscheidungen;
+die Personalentscheidungen gemäss der Personalverordnung des Bundesgerichts vom 27. August 200142 sowie für die Vorbereitung der in die Kompetenz der Verwaltungskommission fallenden Personalentscheidungen;
 
 h.
 
@@ -1474,13 +1466,13 @@ Der Generalsekretär oder die Generalsekretärin und die leitenden Angestellten 
 verantwortlich für die Aufsicht über das Personal, soweit die Aufsicht nicht von den
 Abteilungspräsidien wahrgenommen wird.
 
-41
+42
 
 20
 
 SR 172.220.114
 
-Reglement für das Bundesgericht
+R für das Bundesgericht
 
 173.110.131
 
@@ -1488,19 +1480,19 @@ Reglement für das Bundesgericht
 Art. 54
 
 Zusammensetzung
-(Art. 28 Abs. 2 BGG)42
+(Art. 28 Abs. 2 BGG)43
 
 1 Die Rekurskommission besteht aus drei ordentlichen Richtern oder Richterinnen.
-2 …43
+2 …44
 3 Den Vorsitz führt der Richter oder die Richterin mit dem höchsten Amtsalter.
 
 Art. 55
 
 Zuständigkeit
-(Art. 13 und 28 Abs. 2 BGG)44
+(Art. 13 und 28 Abs. 2 BGG)45
 
 Die Rekurskommission beurteilt Streitigkeiten nach folgenden Bestimmungen:
-a.45 Artikel 10 Absatz 2 zweiter Satz des Reglements vom 31. März 200646 über
+a.46 Artikel 10 Absatz 2 zweiter Satz des Reglements vom 31. März 200647 über
 die Verwaltungsgebühren des Bundesgerichts; sie beurteilt auch Streitigkeiten betreffend andere Verfügungen des Generalsekretariats über den Kosteneinzug;
 b.
 
@@ -1508,12 +1500,12 @@ Artikel 28 BGG und Artikel 64 dieses Reglements betreffend das Öffentlichkeitsp
 
 c.
 
-Artikel 16 der Verordnung des Bundesgerichts vom 27. September 199747
+Artikel 16 der Verordnung des Bundesgerichts vom 27. September 199748
 zum Archivierungsgesetz;
 
 d.
 
-Artikel 15 48 der Richtlinien vom 6. November 2006 49 betreffend die Gerichtsberichterstattung am Bundesgericht.
+Artikel 15 49 der Richtlinien vom 6. November 2006 50 betreffend die Gerichtsberichterstattung am Bundesgericht.
 
 Art. 56
 
@@ -1521,10 +1513,9 @@ Verfahren
 (Art. 13 BGG)
 
 Das Beschwerdeverfahren richtet sich nach den Vorschriften des Bundesgesetzes
-vom 20. Dezember 196850 über das Verwaltungsverfahren (Art. 1 Abs. 2 Bst. b und
+vom 20. Dezember 196851 über das Verwaltungsverfahren (Art. 1 Abs. 2 Bst. b und
 Art. 44 ff.).
 
-42
 43
 44
 45
@@ -1533,6 +1524,7 @@ Art. 44 ff.).
 48
 49
 50
+51
 
 Fassung gemäss Ziff. I der V des BGer vom 24. Juni 2013, in Kraft seit 1. Juli 2013
 (AS 2013 2461).
@@ -1625,7 +1617,7 @@ nicht eine Anonymisierung verlangt.
 
 22
 
-Reglement für das Bundesgericht
+R für das Bundesgericht
 
 Art. 61
 
@@ -1634,12 +1626,10 @@ Art. 61
 Medienarbeit
 (Art. 27 BGG)
 
-1 Medienschaffende,
+1 Medienschaffende, welche die Gerichtsberichterstattung für in der Schweiz er-
 
-welche die Gerichtsberichterstattung für in der Schweiz
-erscheinende oder niedergelassene Medien ausüben wollen, werden vom Generalsekretär oder von der Generalsekretärin auf Gesuch hin für eine bestimmte Dauer
+scheinende oder niedergelassene Medien ausüben wollen, werden vom Generalsekretär oder von der Generalsekretärin auf Gesuch hin für eine bestimmte Dauer
 akkreditiert.
-
 2 Die
 
 Verwaltungskommission regelt die Einzelheiten der Akkreditierung, die
@@ -1675,7 +1665,7 @@ Art. 64
 
 1 Der für ein amtliches Verwaltungsdokument zuständige Dienst kann für dieses
 
-Dokument Zugang nach dem Öffentlichkeitsgesetz vom 17. Dezember 2004 51
+Dokument Zugang nach dem Öffentlichkeitsgesetz vom 17. Dezember 2004 52
 gewähren.
 2 In der Regel werden mündliche Gesuche mündlich, schriftliche Gesuche schriftlich
 
@@ -1687,10 +1677,10 @@ Gesuch unverzüglich dem Generalsekretariat übermittelt.
 5 Die Stellungnahme des Generalsekretariats zu schriftlichen Gesuchen ergeht in
 
 Form einer beschwerdefähigen Verfügung nach Artikel 5 des Bundesgesetzes vom
-20. Dezember 196852 über das Verwaltungsverfahren.
+20. Dezember 196853 über das Verwaltungsverfahren.
 
-51
 52
+53
 
 SR 152.3
 SR 172.021
@@ -1706,11 +1696,11 @@ Eidgenössische richterliche Behörden
 endgültig.
 7 Berater oder Beraterin im Sinne von Artikel 20 der Öffentlichkeitsverordnung vom
 
-24. Mai 2006 53 ist der oder die Datenschutzbeauftragte des Bundesgerichts. Der
+24. Mai 2006 54 ist der oder die Datenschutzbeauftragte des Bundesgerichts. Der
 Berater oder die Beraterin ist auch für die Berichterstattung zuständig.
 8 Für die Gebührenerhebung gelten die Bestimmungen des Reglements vom 31. März
 
-2006 54 über die Verwaltungsgebühren des Bundesgerichts. Soweit dieses keine
+2006 55 über die Verwaltungsgebühren des Bundesgerichts. Soweit dieses keine
 Bestimmung enthält, richten sich die Gebühren nach dem Gebührentarif in Anhang 1
 der Öffentlichkeitsverordnung vom 24. Mai 2006.
 9 Im
@@ -1726,19 +1716,19 @@ Aufhebung bisherigen Rechts
 Folgende Reglemente werden aufgehoben:
 1.
 
-Reglement vom 14. Dezember 197855 für das Schweizerische Bundesgericht;
+Reglement vom 14. Dezember 197856 für das Schweizerische Bundesgericht;
 
 2.
 
-Reglement vom 16. November 1999 56 für das Eidgenössische Versicherungsgericht;
+Reglement vom 16. November 1999 57 für das Eidgenössische Versicherungsgericht;
 
 3.
 
-Reglement vom 22. Februar 199357 über die Nebenbeschäftigungen der Mitglieder des Bundesgerichts;
+Reglement vom 22. Februar 199358 über die Nebenbeschäftigungen der Mitglieder des Bundesgerichts;
 
 4.
 
-Reglement vom 16. März 199358 über die Nebenbeschäftigungen der Mitglieder des Eidgenössischen Versicherungsgerichts.
+Reglement vom 16. März 199359 über die Nebenbeschäftigungen der Mitglieder des Eidgenössischen Versicherungsgerichts.
 
 Art. 66
 
@@ -1758,12 +1748,12 @@ Inkrafttreten
 
 Dieses Reglement tritt am 1. Januar 2007 in Kraft.
 
-53
 54
 55
 56
 57
 58
+59
 
 24
 
