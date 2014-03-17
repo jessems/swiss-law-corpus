@@ -4,8 +4,8 @@ sr: "0.211.221.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/99"
 title: "Übereinkommen vom 29. Mai 1993 über den Schutz von Kindern und die Zusammenarbeit auf dem Gebiet der Internationalen Adoption (mit Verzeichnis)"
 lang: "de"
-version: "2013-10-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/99/20131021/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-99-20131021-de-pdf-a.pdf"
+version: "2014-03-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/99/20140318/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-99-20140318-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 22. Juni 20012
 Ratifikationsurkunde von der Schweiz hinterlegt am 24. September 2002
 In Kraft getreten für die Schweiz am 1. Januar 2003
 
-(Stand am 21. Oktober 2013)
+(Stand am 18. März 2014)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 in der Erkenntnis, dass das Kind zur vollen und harmonischen Entfaltung seiner
@@ -687,264 +687,35 @@ Internationalen Adoption übertragenen Aufgaben wahrnehmen5
 Schweiz
 Zentrale eidgenössische Behörde
 Bundesamt für Justiz
-Dienst für internationalen Kindesschutz
+Fachbereich Internationales Privatrecht
 Bundesrain 20
 3003 Bern
 Schweiz
 Telefon +41 (31) 323 8864
 Telefax +41 (31) 322 7864
 E-Mail: kindesschutz@bj.admin.ch
-Zuständige kantonale Behörden
-
-Aargau
-Departement Volkswirtschaft und Inneres
-Sektion Bürgerrecht und Personenstand
-Bleichemattstrasse 1
-Postfach 2254
-5001 Aarau
-Telefon 062 835 14 49
-Telefax 062 835 14 59
-
-Appenzell Ausserrhoden
-Departement Inneres und Kultur
-Zivilstands- und Bürgerrechtsdienst
-Obstmarkt 1
-9102 Herisau
-Telefon 071 353 64 60
-Telefax 071 353 64 59
+Zuständige kantonale Behörden6
 
 5
 
+6
+
 Die Übersicht über die zentralen und die zuständigen Behörden wird in der AS nicht
 veröffentlicht. Die französische und englische Übersicht kann auf der Internetseite der
-Haager Konferenz: www.hcch.net/index_fr.php?act=conventions.authorities&cid=69 eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden (siehe AS 2008 1635).
+Haager Konferenz: www.hcch.net/index_fr.php?act=conventions.authorities&cid=69
+eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern,
+bezogen werden (siehe AS 2014 883).
+Die Übersicht über die Zuständige kantonale Behörde kann auf der Internetseite des
+Bundesamt für Justiz:
+www.bj.admin.ch/content/dam/data/gesellschaft/adoption/kant_zentralbehoerden.pdf eingesehen.
 
 15
 
 0.211.221.311
 
-Appenzell Innerrhoden
-Standeskommission des Kantons
-Appenzell Innerrhoden
-Marktgasse 2
-9050 Appenzell
-Telefon 071 788 93 11
-Telefax 071 788 93 39
-
-Basel-Stadt
-Erziehungsdepartement
-Ressort Dienste
-Abteilung Sozialpädagogik
-Leimenstrasse 1
-4001 Basel
-Telefon 061 267 84 66
-Telefax 061 267 84 94
-
-Basel-Landschaft
-Justiz-, Polizei- und Militärdirektion
-Zivilrechtsabteilung 1
-Rathausstrasse 2
-4410 Liestal
-Telefon 061 925 57 18
-Telefax 061 925 69 31
-
-Bern
-Kantonales Jugendamt Bern
-Gerechtigkeitsgasse 81
-3001 Bern
-Telefon 031 633 76 33
-Telefax 031 633 76 18
-
-Freiburg
-Service de l’Enfance et de la Jeunesse
-Secteur des milieux d’accueil
-Boulevard de Pérolles 30
-Case postale 29
-1705 Fribourg
-Téléphone 026 305 15 30
-Téléfax 026 305 15 59
-
-16
-
 Personen-, Familien-, Erb- und Sachenrecht
 
-Schutz von Kindern und die Zusammenarbeit
-auf dem Gebiet der Internationalen Adoption. Übereink.
-
-0.211.221.311
-
-Genf
-Office de la jeunesse
-Évaluation des lieux de placement
-Mme Mireille Chervaz Dramé
-7, rue des Granges
-1204 Genève
-Téléphone 022 546 10 40
-Téléfax 022 546 12 88
-
-Glarus
-Departement Volkswirtschaft und Inneres
-Zwinglistrasse 6
-8750 Glarus
-Telefon 055 646 66 00
-Telefax 055 646 66 99
-
-Graubünden
-Kantonales Sozialamt Graubünden
-Gürtelstrasse 89
-7000 Chur
-Telefon 081 257 26 62
-Telefax 081 257 21 48
-
-Jura
-Service de l’action sociale
-Faubourg des Capucins 20
-2800 Delémont
-Téléphone 032 420 51 54
-
-Luzern
-Regierungsstatthalter des Amtes Luzern
-Bundesplatz 14
-Postfach 3439
-6002 Luzern
-Telefon 041 228 58 02
-Telefax 041 228 67 37
-
-Neuenburg
-Service des mineurs et des tutelles
-Faubourg de l’Hôpital 36
-2000 Neuchâtel
-Téléphone 032 889 66 40
-Téléfax 032 889 60 93
-
-17
-
-0.211.221.311
-
-Nidwalden
-Gesundheits- und Sozialdirektion Nidwalden
-Kantonales Sozialamt
-Engelbergstrasse 34
-6371 Stans
-Telefon 041 618 75 50
-Telefax 041 618 77 15
-
-Obwalden
-Kantonales Sozialamt
-Dorfplatz 4
-6060 Sarnen
-Telefon 041 666 64 16
-Telefax 041 666 64 14
-
-Schaffhausen
-Amt für Justiz und Gemeinden
-Mühlentalstrasse 105
-8201 Schaffhausen
-Telefon 052 632 75 22
-Telefax 052 632 77 85
-
-St. Gallen
-Amt für Soziales des Kantons St. Gallen
-Spisergasse 41
-9001 St. Gallen
-Telefon 071 229 43 51
-Telefax 071 229 45 00
-
-Schwyz
-Departement des Innern
-Postfach 2160
-6431 Schwyz
-Telefon 041 819 16 15
-Telefax 041 819 16 58
-
-Solothurn
-Amt für soziale Sicherheit
-Ambassadorenhof
-4509 Solothurn
-Telefon 032 627 22 82
-Telefax 032 627 22 95
-
-18
-
-Personen-, Familien-, Erb- und Sachenrecht
-
-Schutz von Kindern und die Zusammenarbeit
-auf dem Gebiet der Internationalen Adoption. Übereink.
-
-0.211.221.311
-
-Tessin
-Dipartimento della sanità e della socialità
-Divisione dell’azione sociale e delle famiglie
-Ufficio del Tutore Ufficiale
-Viale Officina 6
-P.O. Box
-CH-6501 Bellinzona
-Telèfono 091 814 71 12
-Telefax 091 814 71 19
-
-Thurgau
-Generalsekretariat des Departements für Justiz und
-Sicherheit des Kantons Thurgau
-Regierungsgebäude
-8510 Frauenfeld
-Telefon 052 724 27 02
-Telefax 052 724 25 85
-
-Uri
-Amt für Justiz
-Abt. Bürgerrecht und Zivilstand
-Rathausplatz 5
-6460 Altdorf
-Telefon 041 875 22 73
-Telefax 041 875 22 53
-
-Wallis
-Office cantonal pour la protection de l’enfant
-Avenue Ritz 29
-1951 Sion
-Téléphone 027 606 48 40
-Téléfax 027 606 48 24
-
-Waadt
-Service de protection de la Jeunesse
-Bâtiment administratif de la Pontaise
-Av. des Casernes 2
-1014 Lausanne
-Téléphone 021 316 53 04
-Téléfax 021 316 53 30
-
-19
-
-0.211.221.311
-
-Zug
-Direktion des Innern
-Kantonales Sozialamt
-Verwaltungsgebäude am Postplatz
-Postfach 146
-6301 Zug
-Telefon 041 728 39 16
-Telefax 041 728 37 17
-
-Zürich
-Amt für Jugend und Berufsberatung
-Kantonale Zentralbehörde Adoption
-Dörflistrasse 120
-8090 Zürich
-Telefon 043 259 96 60
-Telefax 043 259 96 08
-
-20
-
-Personen-, Familien-, Erb- und Sachenrecht
-
-Schutz von Kindern und die Zusammenarbeit
-auf dem Gebiet der Internationalen Adoption. Übereink.
-
-0.211.221.311
-
-Geltungsbereich am 21. Oktober 20136
+Geltungsbereich am 18. März 20147
 Vertragsstaaten
 
 Ratifikation
@@ -983,6 +754,7 @@ Georgien
 Griechenland*
 Guatemalaa
 Guineab
+Haiti
 Indien
 Irland
 Island
@@ -1042,6 +814,7 @@ Kanada*
 26. November 2002 B
 21. Oktober
 2003 B
+16. Dezember 2013
 6. Juni
 2003
 28. Juli
@@ -1112,6 +885,8 @@ Kanada*
 2003
 1. Februar
 2004
+1. April
+2014
 1. Oktober
 2003
 1. November 2010
@@ -1126,17 +901,18 @@ Kanada*
 1. April
 1997
 
-6
+7
 
-AS 2006 1655, 2008 1635, 2010 937, 2011 3297 und 2013 3561.
+16
+
+AS 2006 1655, 2008 1635, 2010 937, 2011 3297, 2013 3561 und 2014 883.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
-21
+Schutz von Kindern und die Zusammenarbeit
+auf dem Gebiet der Internationalen Adoption. Übereink.
 
 0.211.221.311
-
-Personen-, Familien-, Erb- und Sachenrecht
 
 Vertragsstaaten
 
@@ -1149,6 +925,7 @@ Kap Verde
 Kasachstan
 Kenia
 Kolumbien*
+Kroatien*
 Kuba
 Lesothod
 Lettland*
@@ -1164,6 +941,7 @@ Mexiko*
 Moldau
 Monaco
 Mongolei
+Montenegro*
 Neuseeland
 Niederlande
 Karibische Gebiete (Bonaire,
@@ -1182,14 +960,11 @@ San Marino
 Schweden*
 Schweiz*
 Senegal
+Serbien
 Seychellen
 Slowakei
 Slowenien
 Spanien*
-Sri Lanka*
-Südafrika
-Swasiland
-Thailand
 
 4. September 2009 B
 9. Juli
@@ -1198,6 +973,7 @@ Thailand
 2007 B
 13. Juli
 1998
+5. Dezember 2013 B
 20. Februar
 2007 B
 24. August
@@ -1225,6 +1001,8 @@ Thailand
 1999 B
 25. April
 2000 B
+9. März
+2012 B
 18. September 1998 B
 26. Juni
 1998
@@ -1235,6 +1013,8 @@ Thailand
 1. Juni
 2007
 1. November 1998
+1. April
+2014
 1. Juni
 2007
 1. Dezember 2012
@@ -1260,6 +1040,8 @@ Thailand
 1999
 1. August
 2000
+1. Juli
+2012
 1. Januar
 1999
 1. Oktober
@@ -1290,6 +1072,7 @@ Thailand
 24. September 2002
 24. August
 2011 B
+18. Dezember 2013 B
 26. Juni
 2008 B
 6. Juni
@@ -1298,14 +1081,6 @@ Thailand
 2002
 11. Juli
 1995
-23. Januar
-1995
-21. August
-2003 B
-5. März
-2013 B
-29. April
-2004
 
 1. Februar
 2011
@@ -1332,6 +1107,8 @@ Thailand
 1. Januar
 2003
 1. Dezember 2011
+1. April
+2014
 1. Oktober
 2008
 1. Oktober
@@ -1339,20 +1116,11 @@ Thailand
 1. Mai
 2002
 1. November 1995
-1. Mai
-1995
-1. Dezember 2003
-1. Juli
-2013
-1. August
-2004
-
-22
-
-Schutz von Kindern und die Zusammenarbeit
-auf dem Gebiet der Internationalen Adoption. Übereink.
+17
 
 0.211.221.311
+
+Personen-, Familien-, Erb- und Sachenrecht
 
 Vertragsstaaten
 
@@ -1361,6 +1129,10 @@ Beitritt (B)
 
 Inkrafttreten
 
+Sri Lanka*
+Südafrika
+Swasiland
+Thailand
 Togo
 Tschechische Republik
 Türkei
@@ -1373,6 +1145,14 @@ Insel Man
 Vietnam
 Zypern*
 
+23. Januar
+1995
+21. August
+2003 B
+5. März
+2013 B
+29. April
+2004
 12. Oktober
 2009 B
 11. Februar
@@ -1393,6 +1173,13 @@ Zypern*
 20. Februar
 1995
 
+1. Mai
+1995
+1. Dezember 2003
+1. Juli
+2013
+1. August
+2004
 1. Februar
 2010
 1. Juni
@@ -1426,9 +1213,9 @@ Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
 der Haager Konferenz: http://hcch.e-vision.nl/index_fr.php eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
-Der Beitritt Guatemalas wurde durch Kanada, Deutschland, den Niederlande, Spanien
-und Vereinigtes Königreich nicht angenommen.
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Der Beitritt Guatemalas wurde durch Kanada, Deutschland, die Niederlande, Spanien und
+das Vereinigte Königreich nicht angenommen.
 Der Beitritt Guineas wurde durch Deutschland nicht angenommen.
 Der Beitritt Kambodschas wurde durch Deutschland, die Niederlande und das Vereinigte
 Königreich nicht angenommen.
@@ -1447,10 +1234,4 @@ Nach Artikel 25 erklärt die Schweiz, dass sie nicht verpflichtet ist, aufgrund 
 Übereinkommens Adoptionen anzuerkennen, die gemäss einer nach Artikel 39
 Absatz 2 geschlossenen Vereinbarung zu Stande gekommen sind.
 
-23
-
-0.211.221.311
-
-24
-
-Personen-, Familien-, Erb- und Sachenrecht
+18

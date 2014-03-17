@@ -4,8 +4,8 @@ sr: "0.211.221.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/99"
 title: "Convenzione del 29 maggio 1993 sulla protezione dei minori e sulla cooperazione in materia di adozione internazionale (Elenco)"
 lang: "it"
-version: "2013-10-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/99/20131021/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-99-20131021-it-pdf-a.pdf"
+version: "2014-03-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/99/20140318/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-99-20140318-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 22 giugno 20012
 Ratificata dalla Svizzera con strumento depositato il 24 settembre 2002
 Entrata in vigore per la Svizzera il 1° gennaio 2003
 
-(Stato 21 ottobre 2013)
+(Stato 18 marzo 2014)
 
 Gli Stati firmatari della presente Convenzione,
 riconoscendo che, per lo sviluppo armonioso della sua personalità, il minore deve
@@ -656,277 +656,43 @@ internazionale. Conv.
 
 0.211.221.311
 
-Elenco delle Autorità Centrali e delle autorità competenti incaricate di
-svolgere le mansioni previste dagli articoli 6 e 23 della Convenzione
-sulla protezione dei minori e sulla cooperazione in materia di adozione
-internazionale4
+Elenco delle Autorità Centrali e delle autorità competenti incaricate
+di svolgere le mansioni previste dagli articoli 6 e 23 della Convenzione
+sulla protezione dei minori e sulla cooperazione in materia
+di adozione internazionale4
 Svizzera
 Autorità centrale federale
 Ufficio federale di giustizia
-Servizio di protezione internazionale dei minori
+Settore Diritto internazionale privato
 Bundesrain 20
 3003 Berna
 Svizzera
 Telefono +41 (31) 323 8864
 Telefax +41 (31) 322 7864
 e-mail: kindesschutz@bj.admin.ch
-Autorità centrali cantonali
-
-Argovia
-Departement Volkswirtschaft und Inneres
-Sektion Bürgerrecht und Personenstand
-Bleichemattstrasse 1
-Postfach 2254
-5001 Aarau
-Telefono 062 835 14 49
-Telefax 062 835 14 59
-
-Appenzello Esterno
-Departement Inneres und Kultur
-Zivilstands- und Bürgerrechtsdienst
-Obstmarkt 1
-9102 Herisau
-Telefono 071 353 64 60
-Telefax 071 353 64 59
+Autorità centrali cantonali5
 
 4
 
-L’elenco delle Autorità Centrali e delle autorità competenti estere non è pubblicato nella
-Raccolta ufficiale (RU 2008 1635).
-Gli elenchi in francese e in inglese possono essere consultati sul sito Internet della
-Conferenza dell’Aja:
-http://www.hcch.net/index_fr.php?act=conventions.authorities&cid=69 oppure ottenuti
-presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati
-internazionali, 3003 Berna.
+5
+
+L’elenco delle Autorità centrali e delle autorità competenti estere non è pubblicato nella
+Raccolta ufficiale Gli elenchi in francese e in inglese possono essere consultati sul sito
+Internet della Conferenza dell’Aja:
+www.hcch.net/index_fr.php?act=conventions.authorities&cid=69 oppure ottenuti presso
+la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
+3003 Berna (RU 2014 883).
+L’elenco delle Autorità centrali cantonali puo essere consultato sul sito Internet
+dell’Ufficio federale di giustizia:
+www.bj.admin.ch/content/dam/data/gesellschaft/adoption/kant_zentralbehoerden.pdf
 
 15
 
 0.211.221.311
 
-Appenzello interno
-Standeskommission des Kantons
-Appenzell Innerrhoden
-Marktgasse 2
-9050 Appenzell
-Telefono 071 788 93 11
-Telefax 071 788 93 39
-
-Basilea Città
-Erziehungsdepartement
-Ressort Dienste
-Abteilung Sozialpädagogik
-Leimenstrasse 1
-4001 Basel
-Telefono 061 267 84 66
-Telefax 061 267 84 94
-
-Basilea Campagna
-Justiz-, Polizei- und Militärdirektion
-Zivilrechtsabteilung 1
-Rathausstrasse 2
-4410 Liestal
-Telefono 061 925 57 18
-Telefax 061 925 69 31
-
-Berna
-Kantonales Jugendamt Bern
-Gerechtigkeitsgasse 81
-3001 Bern
-Telefono 031 633 76 33
-Telefax 031 633 76 18
-
-Friburgo
-Service de l’Enfance et de la Jeunesse
-Secteur des milieux d’accueil
-Boulevard de Pérolles 30
-Case postale 29
-1705 Fribourg
-Telefono 026 305 15 30
-Telefax 026 305 15 59
-
-Ginevra
-Office de la jeunesse
-Evaluation des lieux de placement
-Mme Mireille Chervaz Dramé
-7, rue des Granges
-16
-
 Diritto privato - Procedura civile - Esecuzione
 
-Protezione dei minori e cooperazione in materia di adozione
-internazionale. Conv.
-
-0.211.221.311
-
-1204 Genève
-Telefono 022 546 10 40
-Telefax 022 546 12 88
-
-Glarona
-Departement Volkswirtschaft und Inneres
-Zwinglistrasse 6
-8750 Glarus
-Telefono 055 646 66 00
-Telefax 055 646 66 99
-
-Grigioni
-Kantonales Sozialamt Graubünden
-Gürtelstrasse 89
-7000 Chur
-Telefono 081 257 26 62
-Telefax 081 257 21 48
-
-Giura
-Service de l’action sociale
-Faubourg des Capucins 20
-2800 Delémont
-Telefono 032 420 51 54
-
-Lucerna
-Regierungsstatthalter des Amtes Luzern
-Bundesplatz 14
-Postfach 3439
-6002 Luzern
-Telefono 041 228 58 02
-Telefax 041 228 67 37
-
-Neuchâtel
-Service des mineurs et des tutelles
-Faubourg de l’Hôpital 36
-2000 Neuchâtel
-Telefono 032 889 66 40
-Telefax 032 889 60 93
-
-Nidvaldo
-Gesundheits- und Sozialdirektion Nidwalden
-Kantonales Sozialamt
-Engelbergstrasse 34
-6371 Stans
-
-17
-
-0.211.221.311
-
-Diritto privato - Procedura civile - Esecuzione
-
-Telefono 041 618 75 50
-Telefax 041 618 77 15
-
-Obvaldo
-Kantonales Sozialamt
-Dorfplatz 4
-6060 Sarnen
-Telefono 041 666 64 16
-Telefax 041 666 64 14
-
-Sciaffusa
-Amt für Justiz und Gemeinden
-Mühlentalstrasse 105
-8201 Schaffhausen
-Telefono 052 632 75 22
-Telefax 052 632 77 85
-
-San Gallo
-Amt für Soziales des Kantons St.Gallen
-Spisergasse 41
-9001 St. Gallen
-Telefono 071 229 43 51
-Telefax 071 229 45 00
-
-Svitto
-Departement des Innern
-Postfach 2160
-6431 Schwyz
-Telefono 041 819 16 15
-Telefax 041 819 16 58
-
-Soletta
-Amt für soziale Sicherheit
-Ambassadorenhof
-4509 Solothurn
-Telefono 032 627 22 82
-Telefax 032 627 22 95
-
-Ticino
-Dipartimento della sanità e della socialità
-Divisione dell’azione sociale e delle famiglie
-Ufficio del Tutore Ufficiale
-Viale Officina 6
-P.O. Box
-CH-6501 Bellinzona
-
-18
-
-Protezione dei minori e cooperazione in materia di adozione
-internazionale. Conv.
-
-0.211.221.311
-
-Telèfono 091 814 71 12
-Telefax 091 814 71 19
-
-Turgovia
-Generalsekretariat des Departementes für Justiz und
-Sicherheit des Kantons Thurgau
-Regierungsgebäude
-8510 Frauenfeld
-Telefono 052 724 27 02
-Telefax 052 724 25 85
-
-Uri
-Amt für Justiz
-Abt. Bürgerrecht und Zivilstand
-Rathausplatz 5
-6460 Altdorf
-Telefono 041 875 22 73
-Telefax 041 875 22 53
-
-Vallese
-Office cantonal pour la protection de l’enfant
-Avenue Ritz 29
-1951 Sion
-Telefono 027 606 48 40
-Telefax 027 606 48 24
-
-Vaud
-Service de protection de la Jeunesse
-Bâtiment administratif de la Pontaise
-Av. des Casernes 2
-1014 Lausanne
-Telefono 021 316 53 04
-Telefax 021 316 53 30
-
-Zugo
-Direktion des Innern
-Kantonales Sozialamt
-Verwaltungsgebäude am Postplatz
-Postfach 146
-6301 Zug
-Telefono 041 728 39 16
-Telefax 041 728 37 17
-
-19
-
-0.211.221.311
-
-Zurigo
-Amt für Jugend und Berufsberatung
-Kantonale Zentralbehörde Adoption
-Dörflistrasse 120
-8090 Zürich
-Telefono 043 259 96 60
-Telefax 043 259 96 08
-
-20
-
-Diritto privato - Procedura civile - Esecuzione
-
-Protezione dei minori e cooperazione in materia di adozione
-internazionale. Conv.
-
-0.211.221.311
-
-Campo di applicazione il 21 ottobre 20135
+Campo d’applicazione il 18 marzo 20146
 Stati partecipanti
 
 Ratifica
@@ -951,6 +717,7 @@ Canada*
 Capo Verde
 Ceca, Repubblica
 Cile
+Croazia*
 Cina*
 Cipro*
 Colombia*
@@ -990,6 +757,7 @@ Grecia*
 4 settembre
 11 febbraio
 13 luglio
+5 dicembre
 16 settembre
 20 febbraio
 13 luglio
@@ -1010,7 +778,9 @@ Grecia*
 22 novembre
 2 settembre
 
-5
+6
+
+16
 
 Entrata in vigore
 
@@ -1033,6 +803,7 @@ Entrata in vigore
 2009 A
 2000
 1999
+2013 A
 2005
 1995
 1998
@@ -1082,6 +853,8 @@ Entrata in vigore
 1° giugno
 2000
 1° novembre 1999
+1° aprile
+2014
 1° gennaio 2006
 1° giugno
 1995
@@ -1113,23 +886,25 @@ Entrata in vigore
 2002
 1° gennaio 2010
 
-RU 2006 1655, 2008 1635, 2010 937, 2011 3297 e 2013 3561.
+RU 2006 1655, 2008 1635, 2010 937, 2011 3297, 2013 3561 e 2014 883.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
-21
+Protezione dei minori e cooperazione in materia di adozione
+internazionale. Conv.
 
 0.211.221.311
-
-Diritto privato - Procedura civile - Esecuzione
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Entrata in vigore
+
 Guatemalab
 Guineac
+Haiti
 India
 Irlanda
 Islanda
@@ -1151,6 +926,7 @@ Messico*
 Moldova
 Monaco
 Mongolia
+Montenegro*
 Norvegia*
 Nuova Zelanda
 Paesi Bassi
@@ -1168,14 +944,12 @@ Ruandae
 San Marino
 Seicelle
 Senegal
+Serbia
 Slovacchia
-Slovenia
-Spagna*
-Sri Lanka*
-Stati Uniti*
 
 26 novembre
 21 ottobre
+16 dicembre
 6 giugno
 28 luglio
 17 gennaio
@@ -1197,12 +971,14 @@ Stati Uniti*
 10 aprile
 29 giugno
 25 aprile
+9 marzo
 25 settembre
 18 settembre
 26 giugno
 
 2002 A
 2003 A
+2013
 2003
 2010
 2000 A
@@ -1224,6 +1000,7 @@ Stati Uniti*
 1998 A
 1999 A
 2000 A
+2012 A
 1997
 1998 A
 1998
@@ -1231,6 +1008,8 @@ Stati Uniti*
 1° marzo
 2003
 1° febbraio 2004
+1° aprile
+2014
 1° ottobre
 2003
 1° novembre 2010
@@ -1264,6 +1043,8 @@ Stati Uniti*
 1999
 1° agosto
 2000
+1° luglio
+2012
 1° gennaio 1998
 1° gennaio 1999
 1° ottobre
@@ -1282,11 +1063,8 @@ Stati Uniti*
 6 ottobre
 26 giugno
 24 agosto
+18 dicembre
 6 giugno
-24 gennaio
-11 luglio
-23 gennaio
-12 dicembre
 
 2010
 1999
@@ -1301,11 +1079,8 @@ Stati Uniti*
 2004 A
 2008 A
 2011 A
+2013 A
 2001
-2002
-1995
-1995
-2007
 
 1° febbraio 2011
 1° gennaio 2000
@@ -1326,24 +1101,15 @@ Stati Uniti*
 1° ottobre
 2008
 1° dicembre 2011
+1° aprile
+2014
 1° ottobre
 2001
-1° maggio
-2002
-1° novembre 1995
-1° maggio
-1995
-1° aprile
-2008
-
-22
-
-Entrata in vigore
-
-Protezione dei minori e cooperazione in materia di adozione
-internazionale. Conv.
+17
 
 0.211.221.311
+
+Diritto privato - Procedura civile - Esecuzione
 
 Stati partecipanti
 
@@ -1352,6 +1118,10 @@ Adesione (A)
 
 Entrata in vigore
 
+Slovenia
+Spagna*
+Sri Lanka*
+Stati Uniti*
 Sudafrica
 Svezia*
 Svizzera*
@@ -1364,6 +1134,13 @@ Uruguay
 Venezuela*
 Vietnam
 
+24 gennaio
+2002
+11 luglio
+1995
+23 gennaio
+1995
+12 dicembre 2007
 21 agosto
 2003 A
 28 maggio
@@ -1384,17 +1161,29 @@ Vietnam
 1997
 1° novembre 2011
 
-1° dicembre
-1° settembre
-1° gennaio
-1° luglio
-1° agosto
-1° febbraio
-1° settembre
-1° agosto
-1° aprile
 1° maggio
-1° febbraio
+2002
+1° novembre 1995
+1° maggio
+1995
+1° aprile
+2008
+1° dicembre 2003
+1° settembre 1997
+1° gennaio 2003
+1° luglio
+2013
+1° agosto
+2004
+1° febbraio 2010
+1° settembre 2004
+1° agosto
+2005
+1° aprile
+2004
+1° maggio
+1997
+1° febbraio 2012
 
 *
 
@@ -1404,20 +1193,8 @@ c
 d
 e
 
-2003
-1997
-2003
-2013
-2004
-2010
-2004
-2005
-2004
-1997
-2012
-
 Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
+Le riserve e dichiarazione non sono pubblicate nella RU, eccetto quelle della Svizzera.
 Il testo, in francese e inglese, può essere consultato sul sito Internet della Conferenza
 dell’Aja: http://hcch.e-vision.nl/index_fr.php oppure ottenuto presso la Direzione del
 diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
@@ -1438,10 +1215,4 @@ Articolo 25
 La Svizzera dichiara che in virtù della Convenzione essa non sarà tenuta a riconoscere le adozioni realizzate conformemente a un accordo concluso in applicazione
 dell’articolo 39 comma 2.
 
-23
-
-0.211.221.311
-
-24
-
-Diritto privato - Procedura civile - Esecuzione
+18
