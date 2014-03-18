@@ -4,8 +4,8 @@ sr: "0.747.356.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1144_1144_1144"
 title: "Convenzione d'Atene del 1974 relativa al trasporto per mare di passeggeri e dei loro bagagli, del 13 dicembre 1974"
 lang: "it"
-version: "2007-07-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1144_1144_1144/20070726/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1144_1144_1144-20070726-it-pdf-a.pdf"
+version: "2014-03-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1144_1144_1144/20140319/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1144_1144_1144-20140319-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 20 marzo 19873
 Ratificata con strumenti depositati dalla Svizzera il 15 dicembre 1987
 Entrata in vigore per la Svizzera il 14 marzo 1988
 
-(Stato 26 luglio 2007)
+(Stato 19 marzo 2014)
 
 Gli Stati parti della presente Convenzione,
 avendo riconosciuto l’utilità di stabilire di comune accordo certe regole in materia di
@@ -48,31 +48,32 @@ di un vettore per il trasporto per mare di un passeggero o, secondo il caso, di 
 passeggero e dei suoi bagagli;
 3. «nave» significa unicamente un bastimento che viaggia sul mare, con esclusione
 di qualsiasi veicolo a cuscino d’aria;
-4. «passeggero» significa qualsiasi persona trasportata su di una nave
+4. «passeggero» significa qualsiasi persona trasportata su di una nave:
 a)
 
 in virtù di un contratto di trasporto, o
-
-b)
-
-che, con il consenso del vettore, accompagna un veicolo o animali vivi
-oggetto di un contratto di trasporto di merci non regolato dalla presente Convenzione;
 
 RU 1988 1144; FF 1986 II 566
 1
 Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
 Raccolta.
 2
-Vedi anche le mod. nel Prot. del 19 nov. 1976, in vigore per la Svizzera dal 30 apr. 1989
-(RS 0.747.356.11).
+Gli em. del 19 nov. 1976 (RS 0.747.356.11; RU 1989 1512) sono inseriti nel presente
+testo. Questi em. sono in vigore solo nei rapporti tra gli Stati che li hanno ratificati.
+Vedi dunque i loro campi d’applicazione.
 3
 RU 1988 1143
 
 1
 
 0.747.356.1
+b)
 
 Navigazione
+
+che, con il consenso del vettore, accompagna un veicolo o animali vivi
+oggetto di un contratto di trasporto di merci non regolato dalla presente
+Convenzione;
 
 5. «bagagli» significa qualsiasi oggetto o veicolo trasportato dal vettore in virtù di
 un contratto di trasporto, eccettuati:
@@ -104,14 +105,14 @@ il prezzo di tale trasporto è compreso in quello del biglietto o se il mezzo
 adibito a tale trasporto accessorio è stato messo a disposizione dal vettore.
 Tuttavia, il trasporto non comprende, per quanto concerne il passeggero, il
 periodo di tempo durante il quale egli si trova in una stazione marittima o su
-di una banchina od altra installazione portuale;
+di una banchina od altra installazione portuale,
 
 b)
 
 per quanto concerne i bagagli di cabina, anche il periodo durante il quale il
 passeggero si trova in una stazione marittima o su di una banchina od altra
 installazione portuale, se tali bagagli sono stati presi in consegna dal vettore
-o dai suoi ausiliari e non sono ancora stati restituiti al passeggero;
+o dai suoi ausiliari e non sono ancora stati restituiti al passeggero,
 
 c)
 
@@ -128,7 +129,8 @@ navigazione marittima.
 
 2
 
-Trasporto per mare di passeggeri e dei loro bagagli
+Trasporto per mare di passeggeri e dei loro bagagli.
+Conv. d’Atene del 1974
 
 Art. 2
 
@@ -140,12 +142,12 @@ Ambito d’applicazione
 a)
 
 la nave batte bandiera di uno Stato parte della presente Convenzione od è
-immatricolata in tale Stato, o
+immatricolata in tale Stato; o
 
 b)
 
 il contratto di trasporto è stato concluso in uno Stato parte della presente
-Convenzione, o
+Convenzione; o
 
 c)
 
@@ -218,47 +220,109 @@ Art. 7
 
 Limiti di responsabilità in caso di lesioni personali
 
-1. La responsabilità del vettore derivante dalla morte o da lesioni personali di un
-passeggero è limitata, in ogni caso, a un importo di 7000 000 franchi per trasporto.
-Se, secondo la legge del tribunale adito, l’indennità può essere accordata sotto forma
-di rendita, il capitale della rendita non può eccedere tale limite.
+1.4 La responsabilità del vettore derivante dalla morte o da lesioni personali di un
+passeggero è limitata, in ogni caso, a 46 666 unità di conto per trasporto. Se, secondo la legge del tribunale adito, l’indennità può essere accordata sotto forma di rendita, il capitale della rendita non può eccedere tale limite.
 2. Nonostante le disposizioni del paragrafo 1 del presente articolo, la legislazione
 nazionale di ogni Stato parte della presente Convenzione può fissare per i vettori
 suoi cittadini un limite più elevato di responsabilità per ogni passeggero.
-Art. 8
+Art. 85
 
 Limite di responsabilità in caso di perdita o di danni subiti
 dai bagagli
 
 1. La responsabilità del vettore derivante da perdita o danni subiti dai bagagli di
-cabina è limitata, in ogni caso, a un importo di 12 500 franchi per passeggero e per
-trasporto.
-2. La responsabilità del vettore derivante da perdita o danni subiti dai veicoli, ivi
-compresi tutti i bagagli trasportati nel veicolo o su di esso, è limitata, in ogni caso, a
-50 000 franchi per veicolo e per trasporto.
+cabina è limitata, in ogni caso, a 833 unità di conto per passeggero e per trasporto.
 
 4
 
-Trasporto per mare di passeggeri e dei loro bagagli
+5
+
+4
+
+Nuovo testo giusta l’art. II par. 1 del Prot. del 19 nov. 1976, approvato dall’AF il
+20 mar. 1987, entrato in vigore per la Svizzera il 30 apr. 1989 (RU 1989 1512,
+1988 1143; FF 1986 II 566).
+Nuovo testo giusta l’art. II par. 2 del Prot. del 19 nov. 1976, approvato dall’AF il
+20 mar. 1987, entrato in vigore per la Svizzera il 30 apr. 1989 (RU 1989 1512,
+1988 1143; FF 1986 II 566).
+
+Trasporto per mare di passeggeri e dei loro bagagli.
+Conv. d’Atene del 1974
 
 0.747.356.1
 
+2. La responsabilità del vettore derivante da perdita o danni subiti dai veicoli, ivi
+compresi tutti i bagagli trasportati nel veicolo o su di esso, è limitata, in ogni caso, a
+3333 unità di conto per veicolo e per trasporto.
 3. La responsabilità del vettore derivante da perdita o danni subiti dai bagagli diversi da quelli contemplati nei paragrafi 1 e 2 del presente articolo, è limitata, in ogni
-caso, a 18 000 franchi per passeggero e per trasporto.
-4. Il vettore e il passeggero possono convenire che dall’importo per cui è responsabile il vettore sia dedotta una franchigia non eccedente 1750 franchi in caso di danni
-causati a un veicolo e 200 franchi per passeggero un caso di perdita o di danni subiti
-da altri bagagli. Tale ammontare va dedotto dall’importo della perdita o del danno.
-Art. 9
+caso, a 1200 unità di conto per passeggero e per trasporto.
+4. Il vettore e il passeggero possono convenire che dall’importo per cui è responsabile il vettore sia dedotta una franchigia non eccedente 117 unità di conto in caso di
+danni causati a un veicolo e 13 unità di conto per passeggero un caso di perdita o di
+danni subiti da altri bagagli. Tale ammontare va dedotto dall’importo della perdita o
+del danno.
+Art. 96
 
-Unità monetaria e conversione
+Unità di conto o unità monetaria e conversione
 
-1. Il franco menzionato nella presente Convenzione è un'unità costituita da 65,5
-milligrammi d'oro al titolo di 900/1000 di fino.
-2. Gli importi di cui agli articoli 7 e 8 sono convertiti nella valuta dello Stato a cui
-appartiene il tribunale adito, in base alla parità ufficiale di tale valuta rispetto all'unità definita nel paragrafo 1 del presente articolo, alla data della sentenza o a quella
-stabilita di comune intesa dalle parti. In mancanza di una parità ufficiale, l'autorità
-competente dello Stato interessato determina quella che essa considera la parità
-ufficiale da adottare ai fini dell'applicazione della presente Convenzione.
+1. L’unità di conto menzionata nella presente Convenzione è il Diritto di prelievo
+speciale quale definito dal Fondo monetario internazionale. Gli importi di cui agli
+articoli 7 e 8 sono convertiti nella moneta nazionale dello Stato a cui appartiene il
+tribunale adito, in base al valore di detta moneta alla data della sentenza o alla data
+adottata di comune accordo dalle parti. Il valore in Diritto di prelievo speciale della
+moneta nazionale di uno Stato membro del Fondo monetario internazionale è calcolato secondo il metodo di valutazione applicato dal Fondo monetario internazionale
+alla data in questione per le sue operazioni e transazioni. Il valore in Diritto di prelievo speciale della moneta nazionale di uno Stato non membro del Fondo monetario
+internazionale è calcolato secondo quanto stabilito da detto Stato.
+2. Tuttavia, uno Stato non membro del Fondo monetario internazionale o la cui
+legislazione non permetta di applicare le disposizioni del paragrafo 1 del presente
+articolo può, al momento della ratifica o dell’adesione, o in qualunque altro momento successivo, dichiarare che i limiti della responsabilità previsti nella presente
+Convenzione e applicabili sul suo territorio sono fissati nel modo seguente:
+a)
+
+per quanto concerne il paragrafo 1 dell’articolo 7, 700 000 unità monetarie;
+
+b)
+
+per quanto concerne il paragrafo 1 dell’articolo 8, 12 500 unità monetarie;
+
+c)
+
+per quanto concerne il paragrafo 2 dell’articolo 8, 50 000 unità monetarie;
+
+d)
+
+per quanto concerne il paragrafo 3 dell’articolo 8, 18 000 unità monetarie;
+
+e)
+
+per quanto concerne il paragrafo 4 dell’articolo 8, la franchigia non eccederà
+1750 unità monetarie in caso di danni causati a un veicolo e 200 unità monetarie per passeggero in caso di perdita o di danni subiti da altri bagagli.
+
+L’unità monetaria di cui al presente paragrafo corrisponde a 65,5 milligrammi di oro
+al titolo di 900 millesimi di fino. La conversione in moneta nazionale degli importi
+
+6
+
+Nuovo testo giusta l’art. II par. 3 del Prot. del 19 nov. 1976, approvato dall’AF il
+20 mar. 1987, entrato in vigore per la Svizzera il 30 apr. 1989 (RU 1989 1512,
+1988 1143; FF 1986 II 566).
+
+5
+
+0.747.356.1
+
+Navigazione
+
+indicati nel presente paragrafo è effettuata conformemente alla legislazione dello
+Stato interessato.
+3. Il calcolo menzionato nell’ultimo periodo del paragrafo 1 e la conversione di cui
+al paragrafo 2 devono essere effettuati, per quanto possibile, in modo da tradurre in
+moneta nazionale dello Stato lo stesso valore reale di quello espresso in unità di
+conto negli articoli 7 e 8. Al momento del deposito di uno strumento di cui
+all’articolo III e ogni qual volta si verifichi un cambiamento nel loro metodo di
+calcolo o nel valore della loro moneta nazionale rispetto all’unità di conto o all’unità
+monetaria, gli Stati contraenti comunicano al depositario il loro metodo di calcolo
+conformemente al paragrafo 1, o i risultati della conversione conformemente al
+paragrafo 2, secondo i casi.
 Art. 10
 
 Disposizioni supplementari relative ai limiti di responsabilità
@@ -287,18 +351,20 @@ totale del risarcimento che può essere ottenuta dal vettore e dal vettore sosti
 come pure dai loro ausiliari nell’esercizio delle loro funzioni, non può eccedere l’indennità più elevata che possa essere posta a carico sia del vettore sia del vettore
 sostituito, in virtù della presente Convenzione, con la riserva che nessuna delle
 persone menzionate può essere chiamata a rispondere oltre il limite ad essa applicabile.
-5
-
-0.747.356.1
-
-Navigazione
-
 3. In tutti i casi in cui l’ausiliario del vettore o del vettore sostituito può, in virtù
 dell’articolo 11 della presente Convenzione, avvalersi dei limiti di responsabilità
 contemplati negli articoli 7 e 8, la somma totale del risarcimento che può essere
 ottenuta dal vettore o, se del caso, dal vettore sostituito e da questo ausiliario, non
 può eccedere tali limiti.
+
+6
+
+Trasporto per mare di passeggeri e dei loro bagagli.
+Conv. d’Atene del 1974
+
 Art. 13
+
+0.747.356.1
 
 Decadenza dal diritto d’invocare i limiti di responsabilità
 
@@ -325,7 +391,7 @@ a)
 
 in caso di danni apparenti causati ai bagagli:
 i) per i bagagli di cabina, prima dello sbarco del passeggero o al momento
-di tale sbarco;
+di tale sbarco,
 ii) per tutti gli altri bagagli, prima della loro consegna o al momento di tale
 consegna;
 
@@ -346,12 +412,6 @@ Termine di prescrizione per le azioni di responsabilità
 1. Ogni azione diretta alla riparazione del danno risultante dalla morte o da lesioni
 personali di un passeggero, o dalla perdita o dai danni subiti ai bagagli, è soggetta a
 una prescrizione di due anni.
-6
-
-Trasporto per mare di passeggeri e dei loro bagagli
-
-0.747.356.1
-
 2. Il termine di prescrizione decorre:
 a)
 
@@ -359,9 +419,14 @@ nel caso di lesioni personali, dalla data dello sbarco del passeggero;
 
 b)
 
-nel caso di morte intervenuta nel corso del trasporto, dalla data in cui il passeggero avrebbe dovuto essere sbarcato e, in caso di lesioni personali intervenute nel corso del trasporto e che hanno dato luogo alla morte del passeggero dopo il suo sbarco, dalla data della morte; il termine non può tuttavia
-eccedere tre anni dalla data dello sbarco;
+nel caso di morte intervenuta nel corso del trasporto, dalla data in cui il passeggero avrebbe dovuto essere sbarcato e, in caso di lesioni personali inter7
 
+0.747.356.1
+
+Navigazione
+
+venute nel corso del trasporto e che hanno dato luogo alla morte del passeggero dopo il suo sbarco, dalla data della morte; il termine non può tuttavia
+eccedere tre anni dalla data dello sbarco;
 c)
 
 nel caso di perdita o di danni subiti dai bagagli, dalla data dello sbarco o dalla data in cui lo sbarco avrebbe dovuto aver luogo, essendo determinante la
@@ -404,19 +469,22 @@ Art. 18
 Nullità di clausole contrattuali
 
 È nulla qualsiasi stipulazione contrattuale conclusa prima dell’evento che ha causato
+
 la morte o le lesioni personali del passeggero, o la perdita o i danni subiti dai suoi
 bagagli, tendente a esonerare il vettore della sua responsabilità nei confronti del
 passeggero o a stabilire un limite di responsabilità inferiore a quello previsto nel
-7
-
-0.747.356.1
-
-Navigazione
-
 paragrafo 4 dell’articolo 8, o ad invertire l’onere della prova incombente al vettore, o
 che avrebbe come effetto di restringere la scelta specificata nel paragrafo 1 dell’articolo 17; la nullità di tale stipulazione non comporta tuttavia la nullità del contratto di
 trasporto, che rimane soggetto alle disposizioni della presente Convenzione.
+
+8
+
+Trasporto per mare di passeggeri e dei loro bagagli.
+Conv. d’Atene del 1974
+
 Art. 19
+
+0.747.356.1
 
 Altre convenzioni sulla limitazione della responsabilità
 
@@ -467,12 +535,6 @@ Firma, ratifica e adesione
 1. La presente Convenzione è aperta per la forma nella sede dell’Organizzazione
 fino al 31 dicembre 1975 e resta in seguito aperta per l’adesione.
 2. Gli Stati possono divenire Parti della presente Convenzione mediante:
-8
-
-Trasporto per mare di passeggeri e dei loro bagagli
-
-0.747.356.1
-
 a)
 
 firma senza riserva di ratifica, accettazione o approvazione;
@@ -482,7 +544,12 @@ b)
 firma con riserva di ratifica, accettazione o approvazione, seguita da ratifica,
 accettazione od approvazione; o
 
+9
+
+0.747.356.1
 c)
+
+Navigazione
 
 adesione.
 
@@ -527,28 +594,28 @@ Deposito
 
 1. La presente Convenzione è depositata presso il Segretario generale dell’Organizzazione.
 2. Il Segretario generale dell’Organizzazione:
-
-9
-
-0.747.356.1
-
-Navigazione
-
 a)
+
+10
 
 informa tutti gli Stati che hanno firmato la Convenzione o vi hanno aderito;
 i) di ogni nuova firma e di ogni nuovo deposito di strumento, nonché della
-data in cui tale firma o deposito è stato effettuato;
+data in cui tale firma o deposito è stato effettuato,
 ii) della data d’entrata in vigore della presente Convenzione;
+
+Trasporto per mare di passeggeri e dei loro bagagli.
+Conv. d’Atene del 1974
+
+0.747.356.1
+
 iii) del deposito di ogni strumento di denuncia della presente Convenzione
 e della data in cui la denuncia ha effetto;
-
 b)
 
 trasmette copie certificate conformi della presente Convenzione a ogni Stato
 che ha firmato la Convenzione o che vi ha aderito.
 
-3. All’entrata in vigore della Convenzione, il Segretario generale dell’Organizzazione ne trasmette una copia certificata conforme al Segretario dell’Organizzazione delle Nazioni Unite per la registrazione e la pubblicazione conformemente all’articolo 102 della Carta delle Nazioni Unite4.
+3. All’entrata in vigore della Convenzione, il Segretario generale dell’Organizzazione ne trasmette una copia certificata conforme al Segretario dell’Organizzazione delle Nazioni Unite per la registrazione e la pubblicazione conformemente all’articolo 102 della Carta delle Nazioni Unite7.
 Art. 28
 
 Lingue
@@ -560,233 +627,9 @@ presente Convenzione.
 Fatto ad Atene il 13 dicembre 1974
 (Seguono le firme)
 
-4
-
-10
+7
 
 RS 0.120
-
-0.747.356.1
-
-Trasporto per mare di passeggeri e dei loro bagagli
-
-Campo d'applicazione il 26 luglio 20075
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-
-Albania
-Argentina*
-Bahamas
-Barbados
-Belgio
-Cina
-Hong Konga
-Macao
-Croazia
-Dominica
-Egitto
-Estonia
-Georgia
-Giordania
-Grecia
-Guinea equatoriale
-Guyana
-Irlanda
-Isole Marshall
-Lettonia
-Liberia
-Lussemburgo
-Malawi
-Nigeria
-Polonia
-Regno Unito*
-Bermuda
-Gibilterra
-gruppo Pitcairn (Ducie, Oeno,
-Henderson e Pitcairn)
-Guernesey
-Isola di Man
-Isole Caimane
-Isole Falkland
-Isole Vergini britanniche
-Jersey
-Montserrat
-Sant'Elena (con Ascension)
-Russia*
-Saint Kitts e Nevis
-
-16 marzo
-26 maggio
-7 giugno
-6 maggio
-15 giugno
-1° giugno
-1° luglio
-24 giugno
-12 gennaio
-31 agosto
-18 ottobre
-8 ottobre
-25 agosto
-3 ottobre
-3 luglio
-24 aprile
-10 dicembre
-24 febbraio
-29 novembre
-6 dicembre
-17 febbraio
-14 febbraio
-9 marzo
-24 febbraio
-28 gennaio
-31 gennaio
-31 gennaio
-31 gennaio
-
-2005 A
-1983 A
-1983 A
-1994 A
-1989 A
-1994 A
-1997
-2005
-1998 A
-2001 A
-1991 A
-2002 A
-1995 A
-1995 A
-1991
-1996 A
-1997 A
-1998 A
-1994 A
-2001 A
-1981 A
-1991 A
-1993 A
-2004 A
-1987
-1980
-1980
-1980
-
-14 giugno
-28 aprile
-28 aprile
-4 agosto
-13 settembre
-30 agosto
-1° luglio
-24 giugno
-12 aprile
-29 novembre
-16 gennaio
-6 gennaio
-23 novembre
-1° gennaio
-1° ottobre
-23 luglio
-10 marzo
-25 maggio
-27 febbraio
-6 marzo
-28 aprile
-15 maggio
-7 giugno
-24 maggio
-28 aprile
-28 aprile
-28 aprile
-28 aprile
-
-2005
-1987
-1987
-1994
-1989
-1994
-1997
-2005
-1998
-2001
-1992
-2003
-1995
-1996
-1991
-1996
-1998
-1998
-1995
-2002
-1987
-1991
-1993
-2004
-1987
-1987
-1987
-1987
-
-31 gennaio
-31 gennaio
-31 gennaio
-31 gennaio
-31 gennaio
-31 gennaio
-31 gennaio
-31 gennaio
-31 gennaio
-27 aprile
-30 aprile
-
-1980
-1980
-1980
-1980
-1980
-1980
-1980
-1980
-1980
-1983 A
-2005 A
-
-28 aprile
-28 aprile
-28 aprile
-28 aprile
-28 aprile
-28 aprile
-28 aprile
-28 aprile
-28 aprile
-28 aprile
-28 novembre
-
-1987
-1987
-1987
-1987
-1987
-1987
-1987
-1987
-1987
-1987
-2005
-
-5
-
-Entrata in vigore
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 11
 
@@ -794,11 +637,36 @@ DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 Navigazione
 
+Campo d’applicazione il 19 marzo 20148
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Argentina*
+Bahamas
+Barbados
+Belize
+Cina
+Hong Konga
+Macao
+Dominica
+Egitto
+Estonia
+Georgia
+Giordania
+Guinea equatoriale
+Guyana
+Irlanda
+Isole Marshall
+Liberia
+Libia
+Lussemburgo
+Malawi
+Nigeria
+Polonia
+Russia*
+Saint Kitts e Nevis
 Spagna
 Svizzera
 Tonga
@@ -806,6 +674,30 @@ Ucraina
 Vanuatu
 Yemen
 
+26 maggio
+7 giugno
+6 maggio
+22 agosto
+1° giugno
+1° luglio
+24 giugno
+31 agosto
+18 ottobre
+8 ottobre
+25 agosto
+3 ottobre
+24 aprile
+10 dicembre
+24 febbraio
+29 novembre
+17 febbraio
+8 novembre
+14 febbraio
+9 marzo
+24 febbraio
+28 gennaio
+27 aprile
+30 aprile
 8 ottobre
 15 dicembre
 15 febbraio
@@ -817,10 +709,36 @@ Yemen
 
 a
 
+8
+
 12
 
 Entrata in vigore
 
+1983 A
+1983 A
+1994 A
+2011 A
+1994 A
+1997
+2005
+2001 A
+1991 A
+2002 A
+1995 A
+1995 A
+1996 A
+1997 A
+1998 A
+1994 A
+1981 A
+2012 A
+1991 A
+1993 A
+2004 A
+1987
+1983 A
+2005 A
 1981 A
 1987
 1977 A
@@ -829,12 +747,60 @@ Entrata in vigore
 1979 A
 
 28 aprile
+28 aprile
+4 agosto
+20 novembre
+30 agosto
+1° luglio
+24 giugno
+29 novembre
+16 gennaio
+6 gennaio
+23 novembre
+1° gennaio
+23 luglio
+10 marzo
+25 maggio
+27 febbraio
+28 aprile
+6 febbraio
+15 maggio
+7 giugno
+24 maggio
+28 aprile
+28 aprile
+28 novembre
+28 aprile
 14 marzo
 28 aprile
 9 febbraio
 13 aprile
 28 aprile
 
+1987
+1987
+1994
+2011
+1994
+1997
+2005
+2001
+1992
+2003
+1995
+1996
+1996
+1998
+1998
+1995
+1987
+2013
+1991
+1993
+2004
+1987
+1987
+2005
 1987
 1988
 1987
@@ -845,11 +811,13 @@ Entrata in vigore
 Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi inglesi possono essere
 consultati sul sito internet dell’Organizzazione internazionale per la navigazione
-marittima (IMO): www.imo.org/Conventions/mainframe.asp?topic_id=248 oppure
-ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati
-internazionali, 3003 Berna.
+marittima (IMO): www.imo.org oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Dal 28 apr. 1987 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base ad una
 dichiarazione d’estensione territoriale del Regno Unito. Il 1° lug. 1997 Hong Kong è
 diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
 In virtù della dichiarazione cinese del 6 giu. 1997 la Conv. è applicabile dal 1° lug. 1997
 anche alla RAS di Hong Kong.
+
+RU 1988 1144, 2005 1307, 2007 4409, 2014 859.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
