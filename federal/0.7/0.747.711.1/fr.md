@@ -4,8 +4,8 @@ sr: "0.747.711.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/457"
 title: "Protocole de 2005 du 14 octobre 2005 relatif au Protocole pour la répression d'actes illicites contre la sécurité des plates-formes fixes situées sur le plateau continental"
 lang: "fr"
-version: "2011-08-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/457/20110810/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-457-20110810-fr-pdf-a.pdf"
+version: "2014-03-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/457/20140319/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-457-20140319-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 13 juin 20081
 Instrument de ratification déposé par la Suisse le 15 octobre 2008
 Entré en vigueur pour la Suisse le 28 juillet 2010
 
-(Etat le 10 août 2011)
+(Etat le 19 mars 2014)
 
 Les Etats parties au présent Protocole,
 étant Parties au Protocole pour la répression d’actes illicites contre la sécurité des
@@ -108,7 +108,7 @@ b), ladite menace étant ou non assortie, en vertu du droit interne, d’une
 condition.
 
 Répression d’actes illicites contre la sécurité des plates-formes fixes
-situées sur le plateau continental. Prot. de 2005 relatif au Protocole
+situées sur le plateau continental. Prot. de 2005
 
 0.747.711.1
 
@@ -233,7 +233,7 @@ dépôt d’un instrument à cet effet auprès du Secrétaire général.
 4
 
 Répression d’actes illicites contre la sécurité des plates-formes fixes
-situées sur le plateau continental. Prot. de 2005 relatif au Protocole
+situées sur le plateau continental. Prot. de 2005
 
 0.747.711.1
 
@@ -328,110 +328,145 @@ Fait à Londres, ce quatorze octobre deux mille cinq.
 RS 0.120
 
 Répression d’actes illicites contre la sécurité des plates-formes fixes
-situées sur le plateau continental. Prot. de 2005 relatif au Protocole
+situées sur le plateau continental. Prot. de 2005
 
 0.747.711.1
 
-Champ d’application le 10 août 20115
+Champ d’application le 19 mars 20145
 Etats parties
 
 Ratification
 Adhésion (A)
 
 Algérie
+Arabie Saoudite
 Autriche
 Bulgarie
+Côte d’Ivoire
 Espagne
 Estonie
 Fidji
-Guatemala
+Grèce
 Iles Marshall
+Jamaïque
 Lettonie
 Liechtenstein
-Luxembourg
+Mauritanie
 Nauru
+Norvège
+Palaos
 Panama
 Pays-Bas a
+Qatar
 République dominicaine
 Saint-Vincent-et-les Grenadines
+Sainte-Lucie
 Suisse
 Vanuatu
 
 25 janvier
+31 juillet
 18 juin
 7 octobre
+23 mars
 16 avril
 16 mai
 21 mai
-26 août
+11 septembre
 9 mai
+28 novembre
 16 novembre
 28 août
-5 janvier
+21 août
 29 avril
+30 septembre
+29 septembre
 24 février
 1er mars
+10 janvier
 9 octobre
 5 juillet
+8 novembre
 15 octobre
 20 août
 
 Entrée en vigueur
 
 2011 A
+2013 A
 2010
 2010
+2012 A
 2008
 2008
 2008 A
-2009 A
+2013
 2008 A
+2013 A
 2009 A
 2009
-2011
+2013 A
 2010 A
+2013
 2011 A
 2011 A
+2011 A
+2014 A
 2010 A
 2010
+2012 A
 2008 A
 2008 A
 
 25 avril
+29 octobre
 16 septembre
 5 janvier
+21 juin
 28 juillet
 28 juillet
 28 juillet
-24 novembre
+10 décembre
+28 juillet
+26 février
 28 juillet
 28 juillet
+19 novembre
 28 juillet
-5 avril
-28 juillet
+29 décembre
+28 décembre
 25 mai
 30 mai
+10 avril
 28 juillet
 3 octobre
+6 février
 28 juillet
 28 juillet
 
 2011
+2013
 2010
 2011
+2012
 2010
 2010
 2010
-2009
+2013
+2010
+2014
 2010
 2010
+2013
 2010
+2013
 2011
-2010
 2011
 2011
+2014
 2010
 2010
+2013
 2010
 2010
 
@@ -442,8 +477,9 @@ et Saba).
 
 5
 
-RO 2010 3351 et 2011 3821. Une version du champ d’application mise à jour est publiée
-sur le site web du DFAE (www.dfae.admin.ch/traites).
+RO 2010 3351, 2011 3821, 2014 767.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 7
 
