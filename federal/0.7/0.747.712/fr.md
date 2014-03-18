@@ -4,8 +4,8 @@ sr: "0.747.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/459"
 title: "Protocole de 2005 du 14 octobre 2005 relatif à la Convention pour la répression d'actes illicites contre la sécurité de la navigation maritime"
 lang: "fr"
-version: "2011-08-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/459/20110810/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-459-20110810-fr-pdf-a.pdf"
+version: "2014-03-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/459/20140319/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-459-20140319-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 13 juin 20081
 Instrument de ratification déposé par la Suisse le 15 octobre 2008
 Entré en vigueur pour la Suisse le 28 juillet 2010
 
-(Etat le 10 août 2011)
+(Etat le 19 mars 2014)
 
 Préambule
 Les Etats parties au présent Protocole,
@@ -116,7 +116,7 @@ RS 0.353.23
 RS 0.747.305.15
 
 Répression d’actes illicites contre la sécurité de la navigation maritime.
-Prot. de 2005 relatif à la convention
+Prot. de 2005
 
 0.747.712
 
@@ -216,7 +216,7 @@ D) des fins de maintien de l’ordre public, y compris de lutte antiémeute sur 
 aussi longtemps que les types et quantités en jeu sont compatibles avec de telles fins,
 
 Répression d’actes illicites contre la sécurité de la navigation maritime.
-Prot. de 2005 relatif à la convention
+Prot. de 2005
 
 0.747.712
 
@@ -328,7 +328,7 @@ RS 0.515.07
 RS 0.515.08
 
 Répression d’actes illicites contre la sécurité de la navigation maritime.
-Prot. de 2005 relatif à la convention
+Prot. de 2005
 
 0.747.712
 
@@ -435,7 +435,7 @@ peines appropriées qui prennent en considération la nature grave de ces infrac
 8
 
 Répression d’actes illicites contre la sécurité de la navigation maritime.
-Prot. de 2005 relatif à la convention
+Prot. de 2005
 
 0.747.712
 
@@ -519,7 +519,7 @@ d’escale suivant ou ailleurs.
 10
 
 Répression d’actes illicites contre la sécurité de la navigation maritime.
-Prot. de 2005 relatif à la convention
+Prot. de 2005
 
 0.747.712
 
@@ -620,7 +620,7 @@ tenu des circonstances.
 12
 
 Répression d’actes illicites contre la sécurité de la navigation maritime.
-Prot. de 2005 relatif à la convention
+Prot. de 2005
 
 0.747.712
 
@@ -719,7 +719,7 @@ Dans un délai d’un mois après être devenu partie, un Etat notifie cette dé
 14
 
 Répression d’actes illicites contre la sécurité de la navigation maritime.
-Prot. de 2005 relatif à la convention
+Prot. de 2005
 
 0.747.712
 
@@ -809,7 +809,7 @@ l’Etat vers lequel le transfert est effectué s’acquitte sans retard de l’
 que les autorités compétentes des deux Etats auront autrement décidé;
 
 Répression d’actes illicites contre la sécurité de la navigation maritime.
-Prot. de 2005 relatif à la convention
+Prot. de 2005
 
 0.747.712
 
@@ -922,7 +922,7 @@ c)
 adhésion.
 
 Répression d’actes illicites contre la sécurité de la navigation maritime.
-Prot. de 2005 relatif à la convention
+Prot. de 2005
 
 0.747.712
 
@@ -1035,7 +1035,7 @@ ratification, d’acceptation, d’approbation ou d’adhésion, ainsi que de
 leur date,
 
 Répression d’actes illicites contre la sécurité de la navigation maritime.
-Prot. de 2005 relatif à la convention
+Prot. de 2005
 
 0.747.712
 
@@ -1074,51 +1074,67 @@ Fait à Londres, ce quatorze octobre deux mille cinq.
 
 Navigation
 
-Champ d’application le 10 août 201122
+Champ d’application le 19 mars 201422
 Etats parties
 
 Ratification
 Adhésion (A)
 
 Algérie
+Arabie Saoudite
 Autriche
 Bulgarie
+Côte d’Ivoire
 Espagne
 Estonie
 Fidji
+Grèce
 Iles Cook
 Iles Marshall
+Jamaïque
 Lettonie
 Liechtenstein
-Luxembourg
+Mauritanie
 Nauru
+Norvège
+Palaos
 Panama
-Pays-Basa
+Pays-Bas a
+Qatar*
 République dominicaine
 Saint-Kitts-et-Nevis
 Saint-Vincent-et-les Grenadines
+Sainte-Lucie
 Serbie
 Suisse*
 Turquie
 Vanuatu
 
 25 janvier
+31 juillet
 18 juin
 7 octobre
+23 mars
 16 avril
 16 mai
 21 mai
+11 septembre
 12 mars
 9 mai
+28 novembre
 16 novembre
 28 août
-5 janvier
+21 août
 29 avril
+30 septembre
+29 septembre
 24 février
 1er mars
+10 janvier
 9 mars
 29 mars
 5 juillet
+8 novembre
 8 juillet
 15 octobre
 19 juillet
@@ -1128,69 +1144,97 @@ Vanuatu
 
 a
 
+22
+
+22
+
 Entrée en vigueur
 
 2011 A
+2013 A
 2010
 2010
+2012 A
 2008
 2008
 2008 A
+2013
 2007 A
 2008 A
+2013 A
 2009 A
 2009 A
-2011 A
+2013 A
 2010 A
+2013
+2011 A
 2011 A
 2011
+2014 A
 2010 A
 2007 A
 2010 A
+2012 A
 2010
 2008 A
 2010
 2008 A
 
 25 avril
+29 octobre
 16 septembre
 5 janvier
+21 juin
 28 juillet
 28 juillet
 28 juillet
+10 décembre
 28 juillet
 28 juillet
+26 février
 28 juillet
 28 juillet
-5 avril
+19 novembre
 28 juillet
+29 décembre
+28 décembre
 25 mai
 30 mai
+10 avril
 28 juillet
 28 juillet
 3 octobre
+6 février
 6 octobre
 28 juillet
 17 octobre
 28 juillet
 
 2011
+2013
 2010
 2011
+2012
 2010
 2010
 2010
+2013
 2010
 2010
+2014
 2010
 2010
+2013
+2010
+2013
 2011
-2010
 2011
 2011
+2014
 2010
 2010
 2010
+2013
 2010
 2010
 2010
@@ -1198,11 +1242,20 @@ Entrée en vigueur
 
 Déclarations.
 Les déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les
-textes en anglais pourront être consultés à l’adresse du site Internet de l’Organisation
-maritime internationale (OMI): http://www.imo.org/ou obtenus à la Direction du droit
+textes en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation
+maritime internationale (OMI): www.imo.org ou obtenus à la Direction du droit
 international public (DDIP), Section des traités internationaux, 3003 Berne.
 Pour le Royaume en Europe et la partie caribienne des Pays-Bas (Bonaire, Sint Eustatius
 et Saba).
+
+RO 2010 3376, 2011 3823, 2014 769.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
+
+Répression d’actes illicites contre la sécurité de la navigation maritime.
+Prot. de 2005
+
+0.747.712
 
 Déclaration
 Suisse23
@@ -1211,13 +1264,15 @@ La Suisse déclare que l’art. 2bis de la Convention SUA dans la version du Pro
 du 14 octobre 2005 ne doit pas être interprété comme excusant ou rendant licites des
 actes par ailleurs illicites ou comme excluant l’exercice de poursuites sous l’empire
 d’autres lois.
-22
 
 23
 
-22
-
-RO 2010 3376 et 2011 3823.
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
 Art. 1 al. 3 de l'AF du 13 juin 2008 (RO 2010 3353)
+
+23
+
+0.747.712
+
+24
+
+Navigation
