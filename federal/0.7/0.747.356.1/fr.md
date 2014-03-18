@@ -4,8 +4,8 @@ sr: "0.747.356.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1144_1144_1144"
 title: "Convention d'Athènes de 1974 relative au transport par mer de passagers et de leurs bagages, du 13 décembre 1974"
 lang: "fr"
-version: "2007-07-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1144_1144_1144/20070726/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1144_1144_1144-20070726-fr-pdf-a.pdf"
+version: "2014-03-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1144_1144_1144/20140319/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1144_1144_1144-20140319-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ Approuvée par l’Assemblée fédérale le 20 mars 19872
 Instrument de ratification déposé par la Suisse le 15 décembre 1987
 Entrée en vigueur pour la Suisse le 14 mars 1988
 
-(Etat le 26 juillet 2007)
+(Etat le 19
+
+mars 2014)
 
 Les Etats parties à la présente Convention,
 ayant reconnu l’utilité de fixer d’un commun accord certaines règles en matière de
@@ -64,8 +66,9 @@ non régi par la présente Convention;
 
 RO 1988 1144; FF 1986 II 741
 1
-Voir aussi les modifications selon le prot. du 19 nov. 1976, entré en vigueur pour la
-Suisse le 30 avril 1989 (RS 0.747.356.11).
+Les Am. du 19 nov. 1976 (RS 0.747.356.11; RO 1989 1512) sont insérés dans le présent
+texte. Ces Am. ne régissent que les rapports entre les Etats les ayant ratifés. Voir par
+conséquent leur propre champ d’application.
 2
 RO 1988 1143
 
@@ -132,7 +135,8 @@ navigation maritime.
 Depuis le 22 mai 1982, l’Organisation porte le nom d’«Organisation Maritime
 Internationale».
 
-Transport par mer de passagers et de leurs bagages
+Transport par mer de passagers et de leurs bagages.
+Conv. d’Athènes de 1974
 
 Art. 2
 
@@ -225,49 +229,114 @@ Art. 7
 
 Limite de responsabilité en cas de lésions corporelles
 
-1. La responsabilité du transporteur en cas de mort ou de lésions corporelles d’un
-passager est limitée, dans tous les cas, à un montant de 700 000 francs par transport.
-Si, d’après la loi du tribunal saisi, l’indemnité peut être fixée sous forme de rente, le
+1.4 La responsabilité du transporteur en cas de mort ou de lésions corporelles d’un
+passager est limitée, dans tous les cas, à 46 666 unités de compte par transport. Si,
+d’après la loi du tribunal saisi, l’indemnité peut être fixée sous forme de rente, le
 capital de la rente ne peut dépasser cette limite.
 2. Nonobstant les dispositions du par. 1 du présent article, la législation nationale de
 tout Etat partie à la présente convention peut fixer, pour les transporteurs qui sont
 ses ressortissants, une limite de responsabilité per capita plus élevée.
-Art. 8
+
+4
+
+4
+
+Nouvelle teneur selon l’art. II par. 1 du Prot. du 19 nov. 1976, approuvé par l’Ass. féd. le
+20 mars 1987 et en vigueur pour la Suisse depuis le 30 avril 1989 (RO 1989 1512,
+1988 1143; FF 1986 II 741).
+
+Transport par mer de passagers et de leurs bagages.
+Conv. d’Athènes de 1974
+
+Art. 85
+
+0.747.356.1
 
 Limite de responsabilité en cas de perte ou de dommages
 survenus aux bagages
 
 1. La responsabilité du transporteur en cas de perte ou de dommages survenus aux
-bagages de cabine est limitée, dans tout les cas, à un montant de 12 500 francs par
-passager et par transport.
+bagages de cabine est limitée, dans tout les cas, à 833 unités de compte par passager
+et par transport.
 2. La responsabilité du transporteur en cas de perte ou de dommages survenus aux
 véhicules, y compris tous les bagages transportés dans le véhicule ou sur celui-ci, est
-limitée, dans tous les cas, à 50 000 francs par véhicule et par transport.
+limitée, dans tous les cas, à 3333 unités de compte par véhicule et par transport.
+3. La responsabilité du transporteur, en cas de perte ou de dommages survenus aux
+bagages autre que ceux visés aux par. 1 et 2 du présent article, est limitée, dans tous
+les cas, à 1200 unités de compte par passager et par transport.
+4. Le transporteur et le passager peuvent convenir que la responsabilité du transporteur ne sera engagée que sous déduction d’une franchise qui ne dépassera pas 117
+unités de compte en cas de dommages causés à un véhicule et 13 unités de compte
+par passager en cas de perte ou de dommages survenus à d’autres bagages. Cette
+somme sera déduite du moment de la perte ou du dommage.
+Art. 96
 
-4
+Unité de compte ou unité monétaire et conversion
 
-Transport par mer de passagers et de leurs bagages
+1. L’unité de compte mentionnée dans la présente Convention est le Droit de tirage
+spécial tel que défini par le Fonds monétaire international. Les montants mentionnés
+aux art. 7 et 8 sont convertis dans la monnaie nationale de l’Etat dont relève le
+tribunal saisi du litige sur la base de la valeur de cette monnaie à la date du jugement
+ou à la date adoptée d’un commun accord par les parties. La valeur, en Droit de
+tirage spécial, de la monnaie nationale d’un Etat qui est membre du Fonds monétaire
+international, est calculée selon la méthode d’évaluation appliquée par le Fonds
+monétaire international à la date en question pour ses propres opérations et transactions. La valeur, en Droit de tirage spécial, de la monnaie nationale d’un Etat qui
+n’est pas membre du Fonds monétaire international, est calculée de la façon déterminée par cet Etat.
+2. Toutefois, un Etat qui n’est pas membre du Fonds monétaire international ou dont
+la législation ne permet pas d’appliquer les disposition du par. 1 du présent article
+peut, au moment de la ratification ou de l’adhésion, ou à tout moment par la suite,
+déclarer que les limites de la responsabilité prévues dans la présente Convention et
+applicables sur son territoire sont fixées de la manière suivante:
+
+5
+
+6
+
+a)
+
+en ce qui concerne le paragraphe 1 de l’art. 7, 700 000 unités monétaires;
+
+b)
+
+en ce qui concerne le paragraphe 1 de l’art. 8, 12 500 unités monétaires;
+
+Nouvelle teneur selon l’art. II par. 2 du Prot. du 19 nov. 1976, approuvé par l’Ass. féd. le
+20 mars 1987 et en vigueur pour la Suisse depuis le 30 avril 1989 (RO 1989 1512,
+1988 1143;FF 1986 II 741).
+Nouvelle teneur selon l’art. II par. 3 du Prot. du 19 nov. 1976, approuvé par l’Ass. féd. le
+20 mars 1987 et en vigueur pour la Suisse depuis le 30 avril 1989 (RO 1989 1512,
+1988 1143; FF 1986 II 741).
+
+5
 
 0.747.356.1
 
-3. La responsabilité du transporteur, en cas de perte ou de dommages survenus aux
-bagages autres que ceux visés aux paragraphes 1 et 2 du présent article, est limitée,
-dans tous les cas, à 18 000 francs par passager et par transport.
-4. Le transporteur et le passager peuvent convenir que la responsabilité du transporteur ne sera engagée que sous déduction d’une franchise qui ne dépassera pas 1750
-francs en cas de dommages causés à un véhicule et 200 francs par passager en cas de
-perte ou de dommages survenus à d’autres bagages. Cette somme sera déduite du
-moment de la perte ou du dommage.
-Art. 9
+Navigation
 
-Unité monétaire et conversion
+c)
 
-1. Le franc mentionné dans la présente Convention est considéré comme une unité
-constituée par 65,5 milligrammes d'or au titre de 900 millièmes de fin.
-2. Les montants visés aux articles 7 et 8 sont convertis en la monnaie de l'Etat dont
-relève le tribunal saisi du litige sur la base de la parité officielle de cette monnaie par
-rapport à l'unité définie au paragraphe 1 du présent article, à la date du jugement ou
-à la date adoptée d'un commun accord par les parties. En l'absence de parité officielle, l'autorité compétente de l'Etat intéressé détermine ce qu'elle considère comme
-la parité officielle à adopter aux fins d'application de la présente Convention.
+en ce qui concerne le paragraphe 2 de l’art. 8, 50 000 unités monétaires;
+
+d)
+
+en ce qui concerne le paragraphe 3 de l’art. 8, 18 000 unités monétaires;
+
+e)
+
+en ce qui concerne le par. 4 de l’art. 8, la franchise ne dépassera pas 1750
+unités monétaires en cas de dommages causés à un véhicule et 200 unités
+monétaires par passager en cas de perte ou de dommages survenus à d’autre
+bagages.
+
+L’unité monétaire visée dans le présent paragraphe correspond à soixante-cinq
+milligrammes et demi d’or au titre de neuf cent millièmes de fin. La conversion en
+monnaie nationale des montants indiqués dans le présent paragraphe s’effectue
+conformément à la législation de l’Etat en cause.
+3. Le calcul mentionné à la dernière phrase du paragraphe 1 et la conversion mentionnée au par. 2 doivent être faits de façon à exprimer en monnaie nationale de
+l’Etat la même valeur réelle, dans la mesure du possible, que celle exprimée en
+unités de compte aux art. 7 et 8. Lors du dépôt d’un instrument visé à l’art. III et
+chaque fois qu’un changement se produit dans leur méthode de calcul ou dans la
+valeur de leur monnaie nationale par rapport à l’unité de compte ou à l’unité monétaire, les Etats communiquent au dépositaire leur méthode de calcul conformément
+au par. 1, ou les résultats de la conversion conformément au par. 2, selon le cas.
 Art. 10
 
 Dispositions supplémentaires relatives aux limites de responsabilité
@@ -297,11 +366,12 @@ d’un passager ou de perte ou de dommages survenus à ses bagages.
 total de la réparation qui peut être obtenu de transporteur et du transporteur substitué, ainsi que de leurs préposés et mandataires agissant dans l’exercice de leurs
 fonctions, ne peut dépasser l’indemnité la plus élevée qui peut être mise à la charge
 
-5
+6
+
+Transport par mer de passagers et de leurs bagages.
+Conv. d’Athènes de 1974
 
 0.747.356.1
-
-Navigation
 
 soit du transporteur, soit du transporteur substitué, en vertu de la présente convention, sous réserve qu’aucune des personnes mentionnées ne puisse être tenue pour
 responsable au-delà de la limite qui lui est applicable.
@@ -349,15 +419,16 @@ bagages, dans les quinze jours qui suivent la date du débarquement ou de la
 livraison ou la date à la laquelle la livraison aurait dû avoir lieu.
 
 2. Faute de se conformer aux dispositions du présent article, le passager est présumé, sauf preuve contraire, avoir reçu ses bagages en bon état.
-3. Les notifications écrites sont inutiles si l’état des bagages a fait l’objet d’un
-constat ou d’une inspection contradictoire au moment de leur réception.
-6
 
-Transport par mer de passagers et de leurs bagages
-
-Art. 16
+7
 
 0.747.356.1
+
+Navigation
+
+3. Les notifications écrites sont inutiles si l’état des bagages a fait l’objet d’un
+constat ou d’une inspection contradictoire au moment de leur réception.
+Art. 16
 
 Délai de prescription pour les actions en responsabilité
 
@@ -397,6 +468,9 @@ Juridiction compétente
 1. Une action intentée en vertu de la présente Convention doit être introduite, au
 choix du demandeur, devant l’une des juridictions énumérées ci-dessous, à condition
 que celle-ci soit située dans un Etat partie à la présente convention:
+
+8
+
 a)
 
 le tribunal de la résidence habituelle ou du principal établissement du défendeur;
@@ -416,15 +490,14 @@ d)
 un tribunal de l’Etat du lieu de conclusion du contrat si le défendeur y a un
 siège de son activité et est soumis à la juridiction de cet Etat.
 
-2. Après l’événement qui a causé le dommage, les parties peuvent convenir de la
-juridiction ou du tribunal arbitral auquel le litige sera soumis.
-
-7
+Transport par mer de passagers et de leurs bagages.
+Conv. d’Athènes de 1974
 
 0.747.356.1
-Art. 18
 
-Navigation
+2. Après l’événement qui a causé le dommage, les parties peuvent convenir de la
+juridiction ou du tribunal arbitral auquel le litige sera soumis.
+Art. 18
 
 Nullité de clauses contractuelles
 
@@ -478,15 +551,14 @@ Déclaration de non-application
 
 1. Lors de l’adhésion à la présente Convention, de sa signature, de sa ratification, de
 son acceptation ou de son approbation, toute Partie peut déclarer par écrit qu’elle
-n’appliquera pas les dispositions de la présente convention, lorsque le passager et le
-transporteur sont des ressortissants de cette Partie.
-
-8
-
-Transport par mer de passagers et de leurs bagages
+9
 
 0.747.356.1
 
+Navigation
+
+n’appliquera pas les dispositions de la présente convention, lorsque le passager et le
+transporteur sont des ressortissants de cette Partie.
 2. Toute déclaration faite en vertu du paragraphe 1 du présent article peut être
 retirée à tout moment au moyen d’une notification écrite adressée au Secrétaire
 général de l’Organisation.
@@ -534,19 +606,20 @@ général de l’Organisation qui informe toutes les autres Parties de la récep
 l’instrument de dénonciation et de la date à laquelle cet instrument a été déposé.
 3. La dénonciation prend effet un an après la date du dépôt de l’instrument de
 dénonciation ou à l’expiration de toute période plus longue qui pourrait y être spécifiée.
+
+10
+
+Transport par mer de passagers et de leurs bagages.
+Conv. d’Athènes de 1974
+
 Art. 26
+
+0.747.356.1
 
 Révision et amendement
 
 1. L’Organisation peut convoquer une conférence ayant pour objet de réviser ou
 d’amender la présente Convention.
-
-9
-
-0.747.356.1
-
-Navigation
-
 2. L’Organisation convoque une conférence des Parties à la présente Convention
 ayant pour objet de la réviser ou de l’amender à la demande du tiers au moins des
 Parties.
@@ -573,7 +646,7 @@ transmet des copies certifiées conformes de la présente Convention à tous les
 Etats signataires de cette Convention et à tous les Etats qui y ont adhéré.
 
 3. Dès l’entrée en vigueur de la présente Convention, le Secrétaire général de
-l’Organisation en transmet une copie certifiée conforme au Secrétariat de l’Organisation des Nation Unies en vue de son enregistrement et de sa publication conformément à l’Article 102 de la Charte des Nations Unies4.
+l’Organisation en transmet une copie certifiée conforme au Secrétariat de l’Organisation des Nation Unies en vue de son enregistrement et de sa publication conformément à l’Article 102 de la Charte des Nations Unies7.
 Art. 28
 
 Langues
@@ -587,232 +660,9 @@ Convention.
 Fait à Athènes ce treize décembre mil neuf cent soixante-quatorze.
 (Suivent les signatures)
 
-4
-
-10
+7
 
 RS 0.120
-
-0.747.356.1
-
-Transport par mer de passagers et de leurs bagages
-
-Champ d'application le 26 juillet 20075
-Etats parties
-
-Ratification
-Adhésion (A)
-
-Albanie
-Argentine*
-Bahamas
-Barbade
-Belgique
-Chine*
-Hong Konga
-Macao
-Croatie
-Dominique
-Egypte
-Espagne
-Estonie
-Géorgie
-Grèce
-Guinée équatoriale
-Guyana
-Iles Marshall
-Irlande
-Jordanie
-Lettonie
-Libéria
-Luxembourg
-Malawi
-Nigéria
-Pologne
-Royaume-Uni*
-Bermudes
-Gibraltar
-Guernesey
-Ile de Man
-Iles Cayman
-Iles Falkland
-Iles Pitcairn (Ducie, Oeno, Henderson et Pitcairn)
-Iles Vierges britanniques
-Jersey
-Montserrat
-Sainte-Hélène (avec Ascension)
-Russie*
-
-16 mars
-26 mai
-7 juin
-6 mai
-15 juin
-1er juin
-1er juillet
-24 juin
-12 janvier
-31 août
-18 octobre
-8 octobre
-8 octobre
-25 août
-3 juillet
-24 avril
-10 décembre
-29 novembre
-24 février
-3 octobre
-6 décembre
-17 février
-14 février
-9 mars
-24 février
-28 janvier
-31 janvier
-31 janvier
-31 janvier
-31 janvier
-31 janvier
-31 janvier
-31 janvier
-
-2005 A
-1983 A
-1983 A
-1994 A
-1989 A
-1994
-1997
-2005
-1998 A
-2001 A
-1991 A
-1981 A
-2002 A
-1995 A
-1991
-1996 A
-1997 A
-1994 A
-1998 A
-1995 A
-2001 A
-1981 A
-1991 A
-1993 A
-2004 A
-1987
-1980
-1980
-1980
-1980
-1980
-1980
-1980
-
-14 juin
-28 avril
-28 avril
-4 août
-13 septembre
-30 août
-1er juillet
-24 juin
-12 avril
-29 novembre
-16 janvier
-28 avril
-6 janvier
-23 novembre
-1er octobre
-23 juillet
-10 mars
-27 février
-25 mai
-1er janvier
-6 mars
-28 avril
-15 mai
-7 juin
-24 mai
-28 avril
-28 avril
-28 avril
-28 avril
-28 avril
-28 avril
-28 avril
-28 avril
-
-2005
-1987
-1987
-1994
-1989
-1994
-1997
-2005
-1998
-2001
-1992
-1987
-2003
-1995
-1991
-1996
-1998
-1995
-1998
-1996
-2002
-1987
-1991
-1993
-2004
-1987
-1987
-1987
-1987
-1987
-1987
-1987
-1987
-
-31 janvier
-31 janvier
-31 janvier
-31 janvier
-31 janvier
-27 avril
-
-1980
-1980
-1980
-1980
-1980
-1983 A
-
-28 avril
-28 avril
-28 avril
-28 avril
-28 avril
-28 avril
-
-1987
-1987
-1987
-1987
-1987
-1987
-
-5
-
-Entrée en vigueur
-
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 11
 
@@ -820,11 +670,36 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 
 Navigation
 
+Champ d’application le 19 mars 20148
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Argentine*
+Bahamas
+Barbade
+Belize
+Chine*
+Hong Konga
+Macao
+Dominique
+Egypte
+Espagne
+Estonie
+Géorgie
+Guinée équatoriale
+Guyana
+Iles Marshall
+Irlande
+Jordanie
+Libéria
+Libye
+Luxembourg
+Malawi
+Nigéria
+Pologne
+Russie*
 Saint-Kitts-et-Nevis
 Suisse
 Tonga
@@ -832,6 +707,30 @@ Ukraine
 Vanuatu
 Yémen
 
+26 mai
+7 juin
+6 mai
+22 août
+1er juin
+1er juillet
+24 juin
+31 août
+18 octobre
+8 octobre
+8 octobre
+25 août
+24 avril
+10 décembre
+29 novembre
+24 février
+3 octobre
+17 février
+8 novembre
+14 février
+9 mars
+24 février
+28 janvier
+27 avril
 30 avril
 15 décembre
 15 février
@@ -843,10 +742,36 @@ Yémen
 
 a
 
+8
+
 12
 
 Entrée en vigueur
 
+1983 A
+1983 A
+1994 A
+2011 A
+1994
+1997
+2005
+2001 A
+1991 A
+1981 A
+2002 A
+1995 A
+1996 A
+1997 A
+1994 A
+1998 A
+1995 A
+1981 A
+2012 A
+1991 A
+1993 A
+2004 A
+1987
+1983 A
 2005 A
 1987
 1977 A
@@ -854,6 +779,30 @@ Entrée en vigueur
 1989 A
 1979 A
 
+28 avril
+28 avril
+4 août
+20 novembre
+30 août
+1er juillet
+24 juin
+29 novembre
+16 janvier
+28 avril
+6 janvier
+23 novembre
+23 juillet
+10 mars
+27 février
+25 mai
+1er janvier
+28 avril
+6 février
+15 mai
+7 juin
+24 mai
+28 avril
+28 avril
 28 novembre
 14 mars
 28 avril
@@ -861,6 +810,30 @@ Entrée en vigueur
 13 avril
 28 avril
 
+1987
+1987
+1994
+2011
+1994
+1997
+2005
+2001
+1992
+1987
+2003
+1995
+1996
+1998
+1995
+1998
+1996
+1987
+2013
+1991
+1993
+2004
+1987
+1987
 2005
 1988
 1987
@@ -869,11 +842,15 @@ Entrée en vigueur
 1987
 
 Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais pourront
-être consultés à l’adresse du site Internet de l’Organisation maritime internationale
-(OMI): www.imo.org/Conventions/mainframe.asp?topic_id=248 ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être
+consultés à l’adresse du site Internet de l’Organisation maritime internationale (OMI):
+www.imo.org ou obtenus à la Direction du droit international public (DDIP), Section des
+traités internationaux, 3003 Berne.
 Du 28 avril 1987 au 30 juin 1997, la conv. était applicable à Hong Kong sur la base
 d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République
-populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la conv. est
-également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
+populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la conv. est également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
+
+RO 1988 1144, 2005 1307, 2007 4409, 2014 859.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
