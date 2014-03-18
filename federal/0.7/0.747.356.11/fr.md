@@ -4,8 +4,8 @@ sr: "0.747.356.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/1512_1512_1512"
 title: "Protocole du 19 novembre 1976 de la Convention d'Athènes 1974 relative au transport par mer de passagers et de leurs bagages"
 lang: "fr"
-version: "2007-07-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1512_1512_1512/20070726/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1512_1512_1512-20070726-fr-pdf-a.pdf"
+version: "2014-03-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1512_1512_1512/20140319/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1512_1512_1512-20140319-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 20 mars 19871
 Instrument d’adhésion déposé par la Suisse le 15 décembre 1987
 Entré en vigueur pour la Suisse le 30 avril 1989
 
-(Etat le 26 juillet 2007)
+(Etat le 19 mars 2014)
 
 Les Parties au présent Protocole,
 étant Parties à la Convention d’Athènes relative au transport par mer de passagers et
@@ -34,7 +34,7 @@ mer de passagers et de leurs bagages.
 2. «Organisation» a le même sens que dans la Convention.
 3. «Secrétaire général» désigne le Secrétaire général de l’Organisation.
 Art. II
-1. Le par. 1 de l’art. 7 de la Convention3 est remplacé par le texte suivant:
+1. Le par. 1 de l’art. 7 de la Convention est remplacé par le texte suivant:
 1.
 
 La responsabilité du transporteur en cas de mort ou de lésions corporelles
@@ -49,27 +49,25 @@ La responsabilité du transporteur en cas de perte ou de dommages survenus
 aux bagages de cabine est limitée, dans tout les cas, à 833 unités de compte
 par passager et par transport.
 
+2.
+
+La responsabilité du transporteur en cas de perte ou de dommages survenus
+aux véhicules, y compris tous les bagages transportés dans le véhicule ou sur
+
 RO 1989 1512
 1
 Art.1 al. l de l’AF du 20 mars 1987 (RO 1988 1143).
 2
 RS 0.747.356.1
-3
-Les modifications mentionnées ci-dessous sont insérées dans ladite convention.
 
 1
 
 0.747.356.11
 
-Navigation maritime
+Navigation
 
-2.
-
-La responsabilité du transporteur en cas de perte ou de dommages survenus
-aux véhicules, y compris tous les bagages transportés dans le véhicule ou sur
 celui-ci, est limitée, dans tous les cas, à 3333 unités de compte par véhicule
 et par transport.
-
 3.
 
 La responsabilité du transporteur, en cas de perte ou de dommages survenus
@@ -96,8 +94,8 @@ monnaie à la date du jugement ou à la date adoptée d’un commun accord par
 les parties. La valeur, en Droit de tirage spécial, de la monnaie nationale
 d’un Etat qui est membre du Fonds monétaire international, est calculée selon la méthode d’évaluation appliquée par le Fonds monétaire international à
 la date en question pour ses propres opérations et transactions. La valeur, en
-Droit de tirage spécial, de la monnaie nationale d’un Etat qui n’est pas membre du Fonds monétaire international, est calculée de la façon déterminée par
-cet Etat.
+Droit de tirage spécial, de la monnaie nationale d’un Etat qui n’est pas
+membre du Fonds monétaire international, est calculée de la façon déterminée par cet Etat.
 
 2.
 
@@ -112,13 +110,13 @@ c) en ce qui concerne le paragraphe 2 de l’art. 8, 50 000 unités monétaires;
 d) en ce qui concerne le paragraphe 3 de l’art. 8, 18 000 unités monétaires;
 e) en ce qui concerne le par. 4 de l’art. 8, la franchise ne dépassera pas
 1750 unités monétaires en cas de dommages causés à un véhicule et
+200 unités monétaires par passager en cas de perte ou de dommages
+survenus à d’autre bagages.
 
-Transport par mer de passagers et de leurs bagages
+Transport par mer de passagers et de leurs bagages. Prot.
 
 0.747.356.11
 
-200 unités monétaires par passager en cas de perte ou de dommages
-survenus à d’autre bagages.
 L’unité monétaire visée dans le présent paragraphe correspond à soixantecinq milligrammes et demi d’or au titre de neuf cent millièmes de fin. La
 conversion en monnaie nationale des montants indiqués dans le présent paragraphe s’effectue conformément à la législation de l’Etat en cause.
 3.
@@ -126,9 +124,9 @@ conversion en monnaie nationale des montants indiqués dans le présent paragrap
 Le calcul mentionné à la dernière phrase du paragraphe 1 et la conversion
 mentionnée au par. 2 doivent être faits de façon à exprimer en monnaie nationale de l’Etat la même valeur réelle, dans la mesure du possible, que celle
 exprimée en unités de compte aux art. 7 et 8. Lors du dépôt d’un instrument
-visé à l’art. III et chaque fois qu’un changement se produit dans leur méthode de calcul ou dans la valeur de leur monnaie nationale par rapport à
-l’unité de compte ou à l’unité monétaire, les Etats communiquent au dépositaire leur méthode de calcul conformément au par. 1, ou les résultats de la
-conversion conformément au par. 2, selon le cas.
+visé à l’art. III et chaque fois qu’un changement se produit dans leur méthode de calcul ou dans la valeur de leur monnaie nationale par rapport à l’unité
+de compte ou à l’unité monétaire, les Etats communiquent au dépositaire
+leur méthode de calcul conformément au par. 1, ou les résultats de la conversion conformément au par. 2, selon le cas.
 
 Art. III
 
@@ -136,13 +134,15 @@ Signature, ratification et adhésion
 
 1. Le présent Protocole est ouvert à la signature de tout Etat qui a signé la Convention ou qui y a adhéré, et de tout Etat invité à participer à la Conférence chargée de
 réviser les dispositions relatives à l’unité de compte dans la Convention d’Athènes
-de 1974 relative au transport par mer de passagers et de leurs bagages, tenue à Londres du 17 au 19 novembre 1976. Le présent Protocole est ouvert à la signature du
-1er février 1977 au 31 décembre 1977 au siège de l’Organisation.
+de 1974 relative au transport par mer de passagers et de leurs bagages, tenue à
+Londres du 17 au 19 novembre 1976. Le présent Protocole est ouvert à la signature
+du 1er février 1977 au 31 décembre 1977 au siège de l’Organisation.
 2. Sous réserve des dispositions du par. 4 du présent article, le présent Protocole est
 soumis à la ratification, à l’acceptation ou à l’approbation des Etats qui l’ont signé.
 3. Sous réserve des dispositions du par. 4 du présent article, les Etats qui n’ont pas
 signé le présent Protocole peuvent y adhérer.
-4. Les Etats Parties à la Convention peuvent ratifier, accepter ou approuver le présent Protocole, ou y adhérer.
+4. Les Etats Parties à la Convention peuvent ratifier, accepter ou approuver le
+présent Protocole, ou y adhérer.
 5. La ratification, l’acceptation, l’approbation ou l’adhésion s’effectuent par le
 dépôt d’un instrument en bonne et due forme à cet effet auprès du Secrétaire général.
 6. Tout instrument de ratification, d’acceptation, d’approbation ou d’adhésion,
@@ -156,14 +156,14 @@ Entrée en vigueur
 1. Le présent Protocole entre en vigueur à l’égard des Etats qui l’on ratifié, accepté
 ou approuvé, ou qui y ont adhéré, le quatre-vingt-dixième jour après la date à laquelle dix Etats, soit l’ont signé sans réserve quant à la ratification, l’acceptation ou
 l’approbation, soit ont déposé un instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
+2. Toutefois, le présent Protocole ne peut entrer en vigueur avant l’entrée en vigueur
+de la Convention.
 3
 
 0.747.356.11
 
-Navigation maritime
+Navigation
 
-2. Toutefois, le présent Protocole ne peut entrer en vigueur avant l’entrée en vigueur
-de la Convention.
 3. Pour tout Etat qui ultérieurement signe le présent Protocole sans réserve quant à
 la ratification, l’acceptation ou l’approbation ou qui dépose un instrument de ratification, d’acceptation, d’approbation ou d’adhésion, le présent Protocole entre en
 vigueur le quatre-vingt-dixième jour après la date de la signature ou du dépôt.
@@ -192,9 +192,6 @@ Dépositaire
 
 1. Le présent Protocole est déposé auprès du Secrétaire général.
 2. Le Secrétaire général:
-
-4
-
 a)
 
 informe tous les Etats qui ont signé le Protocole ou y ont adhéré:
@@ -210,15 +207,22 @@ b)
 transmet des copies certifiées conformes du présent Protocole à tous les
 Etats qui ont signé le présent Protocole ou y ont adhéré.
 
-Transport par mer de passagers et de leurs bagages
-
-0.747.356.11
-
 3. Dès l’entrée en vigueur du présent Protocole, le Secrétaire général en transmet
 une copie certifiée conforme au Secrétariat de l’Organisation des Nations Unies en
 vue de son enregistrement et de sa publication conformément à l’Article 102 de la
-Charte des Nations Unies4.
+Charte des Nations Unies3.
+
+3
+
+4
+
+RS 0.120
+
+Transport par mer de passagers et de leurs bagages. Prot.
+
 Art. VIII
+
+0.747.356.11
 
 Langues
 
@@ -230,232 +234,61 @@ Protocole.
 Fait à Londres ce dix-neuf novembre mil neuf cent soixante-seize.
 (Suivent les signatures)
 
-4
-
-RS 0.120
-
 5
 
 0.747.356.11
 
-Navigation maritime
+Navigation
 
-Champ d'application le 26 juillet 20075
+Champ d’application le 19 mars 20144
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Albanie
 Argentine
 Bahamas
 Barbade
-Belgique
 Chine*
-Hong Konga
+Hong Kong a
 Macao
-Croatie
 Dominique
 Espagne
 Estonie
 Géorgie
-Grèce
 Iles Marshall
 Irlande
-Lettonie
 Libéria
+Libye
 Luxembourg
 Pologne
-Royaume-Uni*
-Bermudes
-Gibraltar
-Guernesey
-Ile de Man
-Iles Cayman
-Iles Falkland
-Iles Pitcairn (Ducie, Oeno, Henderson et Pitcairn)
-Iles Vierges britanniques
-Jersey
-Montserrat
-Sainte-Hélène (avec Ascension)
 Russie*
 Suisse*
 Tonga
 Ukraine
+Vanuatu
+Yémen
 
-16 mars
 28 avril
 28 avril
 6 mai
-15 juin
 1er juin
 5 juin
 24 juin
-12 janvier
 31 août
 28 avril
 8 octobre
 25 août
-3 juillet
 29 novembre
 24 février
-6 décembre
 28 avril
+8 novembre
 14 février
-28 avril
-28 avril
-28 avril
-28 avril
-28 avril
-28 avril
-28 avril
-28 avril
-
-2005 A
-1987 A
-1987 A
-1994 A
-1989 A
-1994
-1997
-2005
-1998 A
-2001 A
-1987 A
-2002 A
-1995 A
-1991 A
-1994 A
-1998 A
-2001 A
-1987 A
-1991 A
-1987 A
-1987
-1987
-1987
-1987
-1987
-1987
-1987
-
-14 juin
-30 avril
-30 avril
-4 août
-13 septembre
-30 août
-1er juillet
-24 juin
-12 avril
-29 novembre
-30 avril
-6 janvier
-23 novembre
-1er octobre
-27 février
-25 mai
-6 mars
-30 avril
-15 mai
-30 avril
-30 avril
-30 avril
-30 avril
-30 avril
-30 avril
-30 avril
-30 avril
-
-2005
-1989
-1989
-1994
-1989
-1994
-1997
-2005
-1998
-2001
-1989
-2003
-1995
-1991
-1995
-1998
-2002
-1989
-1991
-1989
-1989
-1989
-1989
-1989
-1989
-1989
-1989
-
-28 avril
-28 avril
-28 avril
-28 avril
 28 avril
 30 janvier
 15 décembre
 18 septembre
 11 novembre
-
-1987
-1987
-1987
-1987
-1987
-1989 A
-1987 A
-2003 A
-1994 A
-
-30 avril
-30 avril
-30 avril
-30 avril
-30 avril
-30 avril
-30 avril
-17 décembre
-9 février
-
-1989
-1989
-1989
-1989
-1989
-1989
-1989
-2003
-1995
-
-5
-
-6
-
-Entrée en vigueur
-
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
-
-0.747.356.11
-
-Transport par mer de passagers et de leurs bagages
-
-Etats parties
-
-Ratification
-Adhésion (A)
-
-Vanuatu
-Yémen
-
 13 janvier
 28 avril
 
@@ -463,28 +296,99 @@ Yémen
 
 a
 
+4
+
+6
+
 Entrée en vigueur
 
+1987 A
+1987 A
+1994 A
+1994
+1997
+2005
+2001 A
+1987 A
+2002 A
+1995 A
+1994 A
+1998 A
+1987 A
+2012 A
+1991 A
+1987 A
+1989 A
+1987 A
+2003 A
+1994 A
 1989 A
 1987 A
 
 30 avril
 30 avril
+4 août
+30 août
+1er juillet
+24 juin
+29 novembre
+30 avril
+6 janvier
+23 novembre
+27 février
+25 mai
+30 avril
+6 février
+15 mai
+30 avril
+30 avril
+30 avril
+17 décembre
+9 février
+30 avril
+30 avril
 
+1989
+1989
+1994
+1994
+1997
+2005
+2001
+1989
+2003
+1995
+1995
+1998
+1989
+2013
+1991
+1989
+1989
+1989
+2003
+1995
 1989
 1989
 
 Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
-RO. Les textes en anglais pourront être consultés à l’adresse du site Internet de
-l’Organisation maritime internationale (OMI):
-www.imo.org/Conventions/mainframe.asp?topic_id=248 ou obtenus à la Direction du
+RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet de
+l’Organisation maritime internationale (OMI): www.imo.org ou obtenus à la Direction du
 droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 Du 30 avril 1989 au 30 juin 1997, la conv. était applicable à Hong Kong sur la base
 d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République
 populaire de Chine. En vertu de la déclaration chinoise du 5 juin 1997, la conv. est
 également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
+
+RO 1989 1512, 2005 1309, 2007 4411, 2014 861.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
+
+Transport par mer de passagers et de leurs bagages. Prot.
+
+0.747.356.11
 
 Déclarations
 Suisse
@@ -504,4 +408,4 @@ publiera dans son Bulletin mensuel.
 
 8
 
-Navigation maritime
+Navigation

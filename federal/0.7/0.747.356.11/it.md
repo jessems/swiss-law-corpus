@@ -4,8 +4,8 @@ sr: "0.747.356.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/1512_1512_1512"
 title: "Protocollo del 19 novembre 1976 della Convenzione d'Atene del 1974 relativa al trasporto per mare di passeggeri e dei loro bagagli"
 lang: "it"
-version: "2007-07-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1512_1512_1512/20070726/it/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1512_1512_1512-20070726-it-pdf-a.pdf"
+version: "2014-03-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1512_1512_1512/20140319/it/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1512_1512_1512-20140319-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 20 marzo 19872
 Strumento d’adesione depositato dalla Svizzera il 15 dicembre 1987
 Entrato in vigore per la Svizzera il 30 aprile 1989
 
-(Stato 26 luglio 2007)
+(Stato 19 marzo 2014)
 
 Le Parti del presente Protocollo,
 essendo Parti della Convenzione d’Atene relativa al trasporto per mare di passeggeri
@@ -47,7 +47,7 @@ RU 1989 1512
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc.
 della presente Raccolta.
 2
-Art. 1 cpv l del DF del 20 mar. 1987 (RU 1988 1143).
+RU 1988 1143
 3
 RS 0.747.356.1
 
@@ -55,7 +55,7 @@ RS 0.747.356.1
 
 0.747.356.11
 
-Navigazione marittima
+Navigazione
 
 2. La responsabilità del vettore derivante da perdita o danni subiti dai veicoli, ivi
 compresi tutti i bagagli trasportati nel veicolo o su di esso, è limitata, in ogni caso, a
@@ -108,7 +108,7 @@ Stato interessato.
 
 2
 
-Trasporto per mare di passeggeri e dei loro bagagli
+Trasporto per mare di passeggeri e dei loro bagagli. Prot.
 
 0.747.356.11
 
@@ -129,7 +129,7 @@ Firma, ratifica e adesione
 chi vi hanno aderito, e degli Stati invitati a partecipare alla Conferenza incaricata di
 rivedere le disposizioni concernenti l’unità di conto della Convenzione d’Atene del
 1974 relativa al trasporto per mare di passeggeri e dei loro bagagli, tenuta a Londra
-dal 17 al 19 novembre 1976. Il presente Protocollo è aperto alla firma dal 1° febbraio
+dal 17 al 19 novembre 1976. Il presente Protocollo è aperto alla firma dal 1 febbraio
 al 21 dicembre 1977 presso la sede dell’Organizzazione.
 2. Con riserva delle disposizioni del paragrafo 4 del presente articolo, il presente
 Protocollo è sottoposto alla ratificazione, accettazione o approvazione degli Stati
@@ -162,7 +162,7 @@ ratifica, accettazione o approvazione, o deposita uno strumento di ratifica, acc
 
 0.747.356.11
 
-Navigazione marittima
+Navigazione
 
 zione, approvazione o adesione, il presente Protocollo entra in vigore il novantesimo
 giorno dopo la firma o il deposito.
@@ -214,7 +214,7 @@ Nazioni Unite per la sua registrazione e pubblicazione conformemente all’artic
 
 RS 0.120
 
-Trasporto per mare di passeggeri e dei loro bagagli
+Trasporto per mare di passeggeri e dei loro bagagli. Prot.
 
 Art. VIII
 
@@ -235,225 +235,57 @@ Fatto a Londra il 19 novembre 1976
 
 0.747.356.11
 
-Navigazione marittima
+Navigazione
 
-Campo d'applicazione il 26 luglio 20075
+Campo d'applicazione il 19 marzo 20145
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
-Albania
-Argentina
 Bahamas
 Barbados
 Belgio
 Cina*
 Hong Konga
 Macao
-Croazia
 Dominica
 Estonia
 Georgia
 Grecia
-Irlanda
 Isole Marshall
-Lettonia
 Liberia
+Libia
 Lussemburgo
 Polonia
-Regno Unito*
-Bermuda
-Gibilterra
-gruppo Pitcairn (Ducie, Oeno,
-Henderson e Pitcairn)
-Guernesey
-Isola di Man
-Isole Caimane
-Isole Falkland
-Isole Vergini britanniche
-Jersey
-Montserrat
-Sant'Elena (con Ascension)
 Russia*
 Spagna
 Svizzera*
 Tonga
 Ucraina
+Vanuatu
+Yemen
 
-16 marzo
-28 aprile
 28 aprile
 6 maggio
 15 giugno
 1° giugno
 5 giugno
 24 giugno
-12 gennaio
 31 agosto
 8 ottobre
 25 agosto
 3 luglio
-24 febbraio
 29 novembre
-6 dicembre
 28 aprile
+8 novembre
 14 febbraio
-28 aprile
-28 aprile
-28 aprile
-28 aprile
-
-2005 A
-1987 A
-1987 A
-1994 A
-1989 A
-1994 A
-1997
-2005
-1998 A
-2001 A
-2002 A
-1995 A
-1991 A
-1998 A
-1994 A
-2001 A
-1987 A
-1991 A
-1987 A
-1987
-1987
-1987
-
-14 giugno
-30 aprile
-30 aprile
-4 agosto
-13 settembre
-30 agosto
-1° luglio
-24 giugno
-12 aprile
-29 novembre
-6 gennaio
-23 novembre
-1° ottobre
-25 maggio
-27 febbraio
-6 marzo
-30 aprile
-15 maggio
-30 aprile
-30 aprile
-30 aprile
-30 aprile
-
-2005
-1989
-1989
-1994
-1989
-1994
-1997
-2005
-1998
-2001
-2003
-1995
-1991
-1998
-1995
-2002
-1989
-1991
-1989
-1989
-1989
-1989
-
-28 aprile
-28 aprile
-28 aprile
-28 aprile
-28 aprile
-28 aprile
-28 aprile
-28 aprile
 28 aprile
 30 gennaio
 28 aprile
 15 dicembre
 18 settembre
 11 novembre
-
-1987
-1987
-1987
-1987
-1987
-1987
-1987
-1987
-1987
-1989 A
-1987 A
-1987 A
-2003 A
-1994 A
-
-30 aprile
-30 aprile
-30 aprile
-30 aprile
-30 aprile
-30 aprile
-30 aprile
-30 aprile
-30 aprile
-30 aprile
-30 aprile
-30 aprile
-17 dicembre
-9 febbraio
-
-1989
-1989
-1989
-1989
-1989
-1989
-1989
-1989
-1989
-1989
-1989
-1989
-2003
-1995
-
-5
-
-6
-
-Entrata in vigore
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
-
-0.747.356.11
-
-Trasporto per mare di passeggeri e dei loro bagagli
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-
-Vanuatu
-Yemen
-
 13 gennaio
 28 aprile
 
@@ -461,28 +293,99 @@ Yemen
 
 a
 
+5
+
+6
+
 Entrata in vigore
 
+1987 A
+1994 A
+1989 A
+1994 A
+1997
+2005
+2001 A
+2002 A
+1995 A
+1991 A
+1994 A
+1987 A
+2012 A
+1991 A
+1987 A
+1989 A
+1987 A
+1987 A
+2003 A
+1994 A
 1989 A
 1987 A
 
 30 aprile
+4 agosto
+13 settembre
+30 agosto
+1° luglio
+24 giugno
+29 novembre
+6 gennaio
+23 novembre
+1° ottobre
+27 febbraio
+30 aprile
+6 febbraio
+15 maggio
+30 aprile
+30 aprile
+30 aprile
+30 aprile
+17 dicembre
+9 febbraio
+30 aprile
 30 aprile
 
+1989
+1994
+1989
+1994
+1997
+2005
+2001
+2003
+1995
+1991
+1995
+1989
+2013
+1991
+1989
+1989
+1989
+1989
+2003
+1995
 1989
 1989
 
 Riserve e dichiarazioni.
 Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate
 nella RU. I testi inglesi possono essere consultati sul sito Internet dell’Organizzazione
-internazionale marittima (IMO): www.imo.org/Conventions/mainframe.asp?topic_id=248
-oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
-Trattati internazionali, 3003 Berna.
+internazionale marittima (IMO): www.imo.org ottenuti presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Dal 28 apr. 1987 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base ad una
 dichiarazione d’estensione territoriale del Regno Unito. Il 1° lug. 1997 Hong Kong è
 diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
 In virtù della dichiarazione cinese del 5 giu. 1997 la Conv. è applicabile dal 1° lug. 1997
 anche alla RAS di Hong Kong.
+
+RU 1989 1512, 2005 1309, 2007 4411, 2014 861.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
+
+Trasporto per mare di passeggeri e dei loro bagagli. Prot.
+
+0.747.356.11
 
 Riserve e dichiarazioni
 Svizzera
@@ -502,4 +405,4 @@ DPS che pubblicherà nel suo bollettino mensile.
 
 8
 
-Navigazione marittima
+Navigazione
