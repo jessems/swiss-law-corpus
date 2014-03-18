@@ -4,8 +4,8 @@ sr: "0.747.711.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/457"
 title: "Protokoll von 2005 vom 14. Oktober 2005 zum Protokoll zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit fester Plattformen, die sich auf dem Festlandsockel befinden"
 lang: "de"
-version: "2011-08-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/457/20110810/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-457-20110810-de-pdf-a.pdf"
+version: "2014-03-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/457/20140319/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-457-20140319-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 13. Juni 20082
 Schweizerische Ratifikationsurkunde hinterlegt am 15. Oktober 2008
 In Kraft getreten für die Schweiz am 28. Juli 2010
 
-(Stand am 10. August 2011)
+(Stand am 19. März 2014)
 
 Die Vertragsstaaten dieses Protokolls,
 als Vertragsparteien des am 10. März 19883 in Rom beschlossenen Protokolls zur
@@ -95,7 +95,7 @@ Sprengsätze, radioaktives Material oder biologische, chemische oder Kernwaffen 
 schwere Verletzungen oder Schäden verursacht oder zu verursachen geeignet ist; oder
 
 Sicherheit fester Plattformen, die sich auf dem Festlandsockel befinden.
-Prot. von 2005 zum Prot.
+Prot. von 2005
 
 0.747.711.1
 
@@ -203,7 +203,7 @@ von 2005.
 4
 
 Sicherheit fester Plattformen, die sich auf dem Festlandsockel befinden.
-Prot. von 2005 zum Prot.
+Prot. von 2005
 
 0.747.711.1
 
@@ -309,7 +309,7 @@ Nationen5.
 SR 0.120
 
 Sicherheit fester Plattformen, die sich auf dem Festlandsockel befinden.
-Prot. von 2005 zum Prot.
+Prot. von 2005
 
 Art. 13
 
@@ -328,7 +328,7 @@ Geschehen zu London am 14. Oktober 2005.
 
 Schifffahrt
 
-Geltungsbereich am 10. August 20116
+Geltungsbereich am 19. März 20146
 Vertragsstaaten
 
 Ratifikation
@@ -338,20 +338,27 @@ Inkrafttreten
 
 Algerien
 Bulgarien
+Côte d’Ivoire
 Dominikanische Republik
 Estland
 Fidschi
-Guatemala
+Griechenland
+Jamaika
+Katar
 Lettland
 Liechtenstein
-Luxemburg
 Marshallinseln
+Mauretanien
 Nauru
 Niederlandea
+Norwegen
 Österreich
+Palau
 Panama
+Saudi-Arabien
 Schweiz
 Spanien
+St. Lucia
 St. Vincent und die Grenadinen
 Vanuatu
 
@@ -359,33 +366,42 @@ Vanuatu
 2011 B
 7. Oktober
 2010
+23. März
+2012 B
 9. Oktober
 2010 B
 16. Mai
 2008
 21. Mai
 2008 B
-26. August
-2009 B
+11. September 2013
+28. November 2013 B
+10. Januar
+2014 B
 16. November 2009 B
 28. August
 2009
-5. Januar
-2011
 9. Mai
 2008 B
+21. August
+2013 B
 29. April
 2010 B
 1. März
 2011 B
+30. September 2013
 18. Juni
 2010
+29. September 2011 B
 24. Februar
 2011 B
+31. Juli
+2013 B
 15. Oktober
 2008 B
 16. April
 2008
+8. November 2012 B
 5. Juli
 2010
 20. August
@@ -395,32 +411,43 @@ Vanuatu
 2011
 5. Januar
 2011
+21. Juni
+2012
 28. Juli
 2010
 28. Juli
 2010
 28. Juli
 2010
-24. November 2009
+10. Dezember 2013
+26. Februar
+2014
+10. April
+2014
 28. Juli
 2010
 28. Juli
 2010
-5. April
-2011
 28. Juli
 2010
+19. November 2013
 28. Juli
 2010
 30. Mai
 2011
+29. Dezember 2013
 16. September 2010
+28. Dezember 2011
 25. Mai
 2011
+29. Oktober
+2013
 28. Juli
 2010
 28. Juli
 2010
+6. Februar
+2013
 3. Oktober
 2010
 28. Juli
@@ -433,8 +460,6 @@ Sint Eustatius und Saba).
 
 6
 
-AS 2010 3351 und 2011 3821.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 2010 3345, 2011 3821 und 2014 767. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 8

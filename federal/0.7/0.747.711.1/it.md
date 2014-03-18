@@ -4,8 +4,8 @@ sr: "0.747.711.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/457"
 title: "Protocollo del 2005 del 14 ottobre 2005 relativo al Protocollo per la repressione di atti illeciti contro la sicurezza delle piattaforme fisse situate sulla piattaforma continentale"
 lang: "it"
-version: "2011-08-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/457/20110810/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-457-20110810-it-pdf-a.pdf"
+version: "2014-03-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/457/20140319/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-457-20140319-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall'Assemblea federale il 13 giugno 20082
 Ratificato con strumento depositato dalla Svizzera il 15 ottobre 2008
 Entrato in vigore per la Svizzera il 28 luglio 2010
 
-(Stato 10 agosto 2011)
+(Stato 19 marzo 2014)
 
 Gli Stati Parte al presente Protocollo,
 essendo parti del Protocollo per la repressione di atti illeciti contro la sicurezza delle
@@ -105,7 +105,7 @@ sostanze nocive o potenzialmente pericolose che non sono contemplate nella
 lettera a) in quantità e concentrazioni tali da provocare o rischiare di provocare la morte o danni corporali o materiali gravi; o
 
 Repressione di atti illeciti contro la sicurezza delle piattaforme fisse
-situate sulla piattaforma continentale. Prot. del 2005 relativo al Prot. del 1988
+situate sulla piattaforma continentale. Prot. del 2005
 
 c)
 
@@ -223,7 +223,7 @@ la firma senza riserva per quanto riguarda la ratifica, l’accettazione o
 l’approvazione; oppure
 
 Repressione di atti illeciti contro la sicurezza delle piattaforme fisse
-situate sulla piattaforma continentale. Prot. del 2005 relativo al Prot. del 1988
+situate sulla piattaforma continentale. Prot. del 2005
 
 0.747.711.1
 
@@ -331,50 +331,64 @@ Fatto a Londra il quattordici ottobre due mila cinque.
 RS 0.120
 
 Repressione di atti illeciti contro la sicurezza delle piattaforme fisse
-situate sulla piattaforma continentale. Prot. del 2005 relativo al Prot. del 1988
+situate sulla piattaforma continentale. Prot. del 2005
 
 0.747.711.1
 
-Campo di applicazione il 10 agosto 20116
+Campo di applicazione il 19 marzo 20146
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
 Algeria
+Arabia Saudita
 Austria
 Bulgaria
+Costa d’Avorio
 Dominicana, Repubblica
 Estonia
 Figi
-Guatemala
+Giamaica
+Grecia
 Isole Marshall
 Lettonia
 Liechtenstein
-Lussemburgo
+Mauritania
 Nauru
+Norvegia
 Paesi Bassia
+Palau
 Panama
+Qatar
 Saint Vincent e Grenadine
+Santa Lucia
 Spagna
 Svizzera
 Vanuatu
 
 25 gennaio
+31 luglio
 18 giugno
 7 ottobre
+23 marzo
 9 ottobre
 16 maggio
 21 maggio
-26 agosto
+28 novembre
+11 settembre
 9 maggio
 16 novembre
 28 agosto
-5 gennaio
+21 agosto
 29 aprile
+30 settembre
 1° marzo
+29 settembre
 24 febbraio
+10 gennaio
 5 luglio
+8 novembre
 16 aprile
 15 ottobre
 20 agosto
@@ -382,39 +396,53 @@ Vanuatu
 Entrata in vigore
 
 2011 A
+2013 A
 2010
 2010
+2012 A
 2010 A
 2008
 2008 A
-2009 A
+2013 A
+2013
 2008 A
 2009 A
 2009
-2011
+2013 A
 2010 A
+2013
 2011 A
 2011 A
+2011 A
+2014 A
 2010
+2012 A
 2008
 2008 A
 2008 A
 
 25 aprile
+29 ottobre
 16 settembre
 5 gennaio
+21 giugno
 28 luglio
 28 luglio
 28 luglio
-24 novembre
+26 febbraio
+10 dicembre
 28 luglio
 28 luglio
 28 luglio
-5 aprile
+19 novembre
 28 luglio
+29 dicembre
 30 maggio
+28 dicembre
 25 maggio
+10 aprile
 3 ottobre
+6 febbraio
 28 luglio
 28 luglio
 28 luglio
@@ -426,25 +454,32 @@ Saba).
 
 6
 
-RU 2010 3351 e 2011 3821.
+RU 2010 3345, 2011 3821 e 2014 767.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 2011
+2013
 2010
 2011
+2012
 2010
 2010
 2010
-2009
+2014
+2013
 2010
 2010
 2010
+2013
+2010
+2013
 2011
-2010
 2011
 2011
+2014
 2010
+2013
 2010
 2010
 2010
