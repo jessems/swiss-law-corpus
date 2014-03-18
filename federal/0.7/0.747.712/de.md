@@ -4,8 +4,8 @@ sr: "0.747.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/459"
 title: "Protokoll von 2005 vom 14. Oktober 2005 zum Übereinkommen zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt"
 lang: "de"
-version: "2011-08-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/459/20110810/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-459-20110810-de-pdf-a.pdf"
+version: "2014-03-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/459/20140319/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-459-20140319-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 13. Juni 20082
 Schweizerische Ratifikationsurkunde hinterlegt am 15. Oktober 2008
 In Kraft getreten für die Schweiz am 28. Juli 2010
 
-(Stand am 10. August 2011)
+(Stand am 19. März 2014)
 
 Präambel
 Die Vertragsstaaten dieses Protokolls,
@@ -113,7 +113,7 @@ SR 0.353.22
 SR 0.353.23
 
 Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt. 0.747.712
-Prot. von 2005 zum Übereink.
+Prot. von 2005
 
 versammlung der Vereinten Nationen beschlossenen Internationalen Übereinkommens
 zur Bekämpfung nuklearterroristischer Handlungen,
@@ -199,7 +199,7 @@ i) «biologische Waffen», nämlich:
 von Arten und in Mengen, die nicht durch Vorbeugungs-, Schutzoder sonstige friedliche Zwecke gerechtfertigt sind, oder
 
 Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt. 0.747.712
-Prot. von 2005 zum Übereink.
+Prot. von 2005
 
 2.
 
@@ -290,7 +290,7 @@ SR 0.515.07
 SR 0.515.08
 
 Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt. 0.747.712
-Prot. von 2005 zum Übereink.
+Prot. von 2005
 
 Art. 4
 1. Der einleitende Halbsatz des Artikels 3 Absatz 1 des Übereinkommens wird durch
@@ -379,7 +379,7 @@ diese Person eine Handlung begangen hat, die eine in Artikel 3, 3bis oder 3quate
 genannte Straftat oder eine in einem der in der Anlage aufgeführten Verträge ge8
 
 Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt. 0.747.712
-Prot. von 2005 zum Übereink.
+Prot. von 2005
 
 nannte Straftat darstellt, und beabsichtigt, dieser Person zu helfen, sich der Strafverfolgung zu entziehen.
 7. Folgender Wortlaut wird als Artikel 3quater des Übereinkommens eingefügt:
@@ -472,7 +472,7 @@ Generalversammlung der Vereinten Nationen am 17. Dezember 1979
 10
 
 Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt. 0.747.712
-Prot. von 2005 zum Übereink.
+Prot. von 2005
 
 5. Übereinkommen über den physischen Schutz von Kernmaterial, beschlossen
 am 26. Oktober 1979 in Wien
@@ -551,7 +551,7 @@ genannten Massnahmen treffen.
 12
 
 Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt. 0.747.712
-Prot. von 2005 zum Übereink.
+Prot. von 2005
 
 d)
 
@@ -642,7 +642,7 @@ i) wenn sich der Verdacht für die Massnahmen als unbegründet erweist,
 es sei denn, von Seiten des Schiffes wurde eine die getroffenen Massnahmen rechtfertigende Handlung begangen; oder
 
 Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt. 0.747.712
-Prot. von 2005 zum Übereink.
+Prot. von 2005
 
 ii)
 
@@ -726,7 +726,7 @@ des ersuchten Vertragsstaats vorgesehenen Bedingungen an.
 16
 
 Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt. 0.747.712
-Prot. von 2005 zum Übereink.
+Prot. von 2005
 
 4. Die in den Artikeln 3, 3bis, 3ter und 3quater genannten Straftaten werden für die
 Zwecke der Auslieferung zwischen Vertragsstaaten nötigenfalls so behandelt, als
@@ -823,7 +823,7 @@ die Fahrt eines Schiffes verzögert oder unterbrochen worden, so ist jeder Vertr
 18
 
 Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt. 0.747.712
-Prot. von 2005 zum Übereink.
+Prot. von 2005
 
 befinden, verpflichtet, alle nur möglichen Anstrengungen zu unternehmen, um zu
 vermeiden, dass ein Schiff, seine Fahrgäste, seine Besatzung oder seine Ladung
@@ -917,7 +917,7 @@ Revision und Änderung
 20
 
 Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt. 0.747.712
-Prot. von 2005 zum Übereink.
+Prot. von 2005
 
 2. Der Generalsekretär beruft eine Konferenz der Vertragsstaaten dieses Protokolls
 zur Revision oder Änderung des Protokolls ein, wenn ein Drittel der Vertragsstaaten
@@ -1018,7 +1018,7 @@ Dieses Protokoll ist in einer Urschrift in arabischer, chinesischer, englischer,
 22
 
 Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt. 0.747.712
-Prot. von 2005 zum Übereink.
+Prot. von 2005
 
 Zu Urkund dessen haben die von ihren Regierungen hierzu gehörig befugten Unterzeichneten dieses Protokoll unterschrieben.
 Geschehen zu London am 14. Oktober 2005.
@@ -1030,7 +1030,7 @@ Geschehen zu London am 14. Oktober 2005.
 
 Schifffahrt
 
-Geltungsbereich am 10. Aug. 201123
+Geltungsbereich am 19. März 201423
 Vertragsstaaten
 
 Ratifikation
@@ -1041,21 +1041,29 @@ Inkrafttreten
 Algerien
 Bulgarien
 Cook-Inseln
+Côte d’Ivoire
 Dominikanische Republik
 Estland
 Fidschi
+Griechenland
+Jamaika
+Katar*
 Lettland
 Liechtenstein
-Luxemburg
 Marshallinseln
+Mauretanien
 Nauru
 Niederlandea
+Norwegen
 Österreich
+Palau
 Panama
+Saudi-Arabien
 Schweiz*
 Serbien
 Spanien
 St. Kitts und Nevis
+St. Lucia
 St. Vincent und die Grenadinen
 Türkei
 Vanuatu
@@ -1066,27 +1074,37 @@ Vanuatu
 2010
 12. März
 2007 B
+23. März
+2012 B
 9. März
 2010 B
 16. Mai
 2008
 21. Mai
 2008 B
+11. September 2013
+28. November 2013 B
+10. Januar
+2014 B
 16. November 2009 B
 28. August
 2009 B
-5. Januar
-2011 B
 9. Mai
 2008 B
+21. August
+2013 B
 29. April
 2010 B
 1. März
 2011
+30. September 2013
 18. Juni
 2010
+29. September 2011 B
 24. Februar
 2011 B
+31. Juli
+2013 B
 15. Oktober
 2008 B
 8. Juli
@@ -1095,6 +1113,7 @@ Vanuatu
 2008
 29. März
 2007 B
+8. November 2012 B
 5. Juli
 2010 B
 19. Juli
@@ -1108,27 +1127,37 @@ Vanuatu
 2011
 28. Juli
 2010
+21. Juni
+2012
 28. Juli
 2010
 28. Juli
 2010
 28. Juli
 2010
+10. Dezember 2013
+26. Februar
+2014
+10. April
+2014
 28. Juli
 2010
 28. Juli
 2010
-5. April
-2011
 28. Juli
 2010
+19. November 2013
 28. Juli
 2010
 30. Mai
 2011
+29. Dezember 2013
 16. September 2010
+28. Dezember 2011
 25. Mai
 2011
+29. Oktober
+2013
 28. Juli
 2010
 6. Oktober
@@ -1137,6 +1166,8 @@ Vanuatu
 2010
 28. Juli
 2010
+6. Februar
+2013
 3. Oktober
 2010
 17. Oktober
@@ -1148,11 +1179,21 @@ Vanuatu
 
 a
 
+23
+
+24
+
 Erklärungen.
 Die Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz.
-Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): http://www.imo.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org/ eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern bezogen werden.
 Für das Königreich in Europa und den karibischen Teil der Niederlande (Bonaire,
 Sint Eustatius und Saba).
+
+AS 2010 3378, 2011 3823 und 2014 769. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+
+Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt. 0.747.712
+Prot. von 2005
 
 Erklärung
 Schweiz24
@@ -1160,11 +1201,15 @@ Artikel 2bis
 Die Schweiz erklärt, dass Artikel 2bis des SUA-Übereinkommens in der Fassung des
 Protokolls vom 14. Oktober 2005 nicht so auszulegen ist, als würden dadurch ansonsten rechtswidrige Handlungen entschuldigt oder rechtmässig oder als würde die
 strafrechtliche Verfolgung nach anderen Gesetzen verhindert.
-23
-24
 
 24
 
-AS 2010 3378 und 2011 3823. Eine aktualisierte Fassung des Geltungsbereiches findet
-sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
 Art. 1 Abs. 3 des BRB vom 13. Juni 2008 (AS 2010 3353).
+
+25
+
+0.747.712
+
+26
+
+Schifffahrt

@@ -4,8 +4,8 @@ sr: "0.747.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/459"
 title: "Protocollo del 2005 del 14 ottobre 2005 relativo alla Convenzione per la repressione di atti illeciti contro la sicurezza della navigazione marittima"
 lang: "it"
-version: "2011-08-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/459/20110810/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-459-20110810-it-pdf-a.pdf"
+version: "2014-03-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/459/20140319/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-459-20140319-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 13 giugno 20082
 Strumento di ratifica depositato il 15 ottobre 2008
 Entrato in vigore per la Svizzera il 28 luglio 2010
 
-(Stato 10 agosto 2011)
+(Stato 19 marzo 2014)
 
 Preambolo
 Gli Stati Parte del presente Protocollo,
@@ -119,7 +119,7 @@ RS 0.353.23
 RS 0.747.305.15
 
 Repressione di atti illeciti contro la sicurezza della navigazione marittima.
-Prot. del 2005 relativo alla Conv.
+Prot. del 2005
 
 0.747.712
 
@@ -222,7 +222,7 @@ che non sono soggetti, quali strumenti di guerra, alle proprietà
 tossiche di prodotti chimici o
 
 Repressione di atti illeciti contro la sicurezza della navigazione marittima.
-Prot. del 2005 relativo alla Conv.
+Prot. del 2005
 
 0.747.712
 
@@ -322,7 +322,7 @@ RS 0.515.07
 RS 0.515.08
 
 Repressione di atti illeciti contro la sicurezza della navigazione marittima.
-Prot. del 2005 relativo alla Conv.
+Prot. del 2005
 
 0.747.712
 
@@ -435,7 +435,7 @@ ii) sapendo che il gruppo intende commettere un reato menzionato
 nell’articolo 3, 3bis o 3ter.
 
 Repressione di atti illeciti contro la sicurezza della navigazione marittima.
-Prot. del 2005 relativo alla Conv.
+Prot. del 2005
 
 0.747.712
 
@@ -513,7 +513,7 @@ ragionevoli.
 10
 
 Repressione di atti illeciti contro la sicurezza della navigazione marittima.
-Prot. del 2005 relativo alla Conv.
+Prot. del 2005
 
 0.747.712
 
@@ -614,7 +614,7 @@ il sequestro e l’avvio di perseguimenti. Tuttavia, lo Stato della bandiera pu�
 12
 
 Repressione di atti illeciti contro la sicurezza della navigazione marittima.
-Prot. del 2005 relativo alla Conv.
+Prot. del 2005
 
 0.747.712
 
@@ -717,7 +717,7 @@ operazioni di mantenimento dell’ordine condotte conformemente al presente arti
 14
 
 Repressione di atti illeciti contro la sicurezza della navigazione marittima.
-Prot. del 2005 relativo alla Conv.
+Prot. del 2005
 
 0.747.712
 
@@ -803,7 +803,7 @@ le autorità competenti dei due Stati interessati vi acconsentono, fatte salve l
 condizioni che essi possono giudicare appropriate.
 
 Repressione di atti illeciti contro la sicurezza della navigazione marittima.
-Prot. del 2005 relativo alla Conv.
+Prot. del 2005
 
 0.747.712
 
@@ -897,7 +897,7 @@ Parte sono considerati come riferimenti agli Stati Parte di questo Protocollo.
 18
 
 Repressione di atti illeciti contro la sicurezza della navigazione marittima.
-Prot. del 2005 relativo alla Conv.
+Prot. del 2005
 
 0.747.712
 
@@ -1009,7 +1009,7 @@ notifica scritta al Segretario generale.
 20
 
 Repressione di atti illeciti contro la sicurezza della navigazione marittima.
-Prot. del 2005 relativo alla Conv.
+Prot. del 2005
 
 0.747.712
 
@@ -1069,32 +1069,40 @@ Fatto a Londra il quattordici ottobre due mila cinque.
 22
 
 Repressione di atti illeciti contro la sicurezza della navigazione marittima.
-Prot. del 2005 relativo alla Conv.
+Prot. del 2005
 
 0.747.712
 
-Campo d’applicazione il 10 agosto 201123
+Campo d’applicazione il 19 marzo 201423
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
 Algeria
+Arabia Saudita
 Austria
 Bulgaria
+Costa d’Avorio
+Dominicana, Repubblica
 Estonia
 Figi
+Giamaica
+Grecia
 Isole Cook
 Isole Marshall
 Lettonia
 Liechtenstein
-Lussemburgo
+Mauritania
 Nauru
+Norvegia
 Paesi Bassia
+Palau
 Panama
-Repubblica Dominicana
+Qatar*
 Saint Kitts e Nevis
 Saint Vincent e Grenadine
+Santa Lucia
 Serbia
 Spagna
 Svizzera*
@@ -1102,21 +1110,29 @@ Turchia
 Vanuatu
 
 25 gennaio
+31 luglio
 18 giugno
 7 ottobre
+23 marzo
+9 marzo
 16 maggio
 21 maggio
+28 novembre
+11 settembre
 12 marzo
 9 maggio
 16 novembre
 28 agosto
-5 gennaio
+21 agosto
 29 aprile
+30 settembre
 1° marzo
+29 settembre
 24 febbraio
-9 marzo
+10 gennaio
 29 marzo
 5 luglio
+8 novembre
 8 luglio
 16 aprile
 15 ottobre
@@ -1127,24 +1143,34 @@ Vanuatu
 
 a
 
+23
+
 Entrata in vigore
 
 2011 A
+2013 A
 2010
 2010
+2012 A
+2010 A
 2008
 2008 A
+2013 A
+2013
 2007 A
 2008 A
 2009 A
 2009 A
-2011 A
+2013 A
 2010 A
+2013
 2011
 2011 A
-2010 A
+2011 A
+2014 A
 2007 A
 2010 A
+2012 A
 2010
 2008
 2008 A
@@ -1152,21 +1178,29 @@ Entrata in vigore
 2008 A
 
 25 aprile
+29 ottobre
 16 settembre
 5 gennaio
+21 giugno
+28 luglio
+28 luglio
+28 luglio
+26 febbraio
+10 dicembre
 28 luglio
 28 luglio
 28 luglio
 28 luglio
+19 novembre
 28 luglio
-28 luglio
-5 aprile
-28 luglio
+29 dicembre
 30 maggio
+28 dicembre
 25 maggio
-28 luglio
+10 aprile
 28 luglio
 3 ottobre
+6 febbraio
 6 ottobre
 28 luglio
 28 luglio
@@ -1174,32 +1208,52 @@ Entrata in vigore
 28 luglio
 
 2011
+2013
 2010
 2011
+2012
+2010
+2010
+2010
+2014
+2013
 2010
 2010
 2010
 2010
+2013
 2010
-2010
+2013
 2011
-2010
 2011
 2011
+2014
 2010
 2010
-2010
+2013
 2010
 2010
 2010
 2010
 2010
 
-Dichiarazioni.
-Le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo in
-inglese può essere consultato sul sito Internet dell’Organizzazione marittima internazionale (IMO): http://www.imo.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Riserve e dichiarazioni.
+Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
+Il testo, in inglese, può essere consultato sul sito Internet dell’Organizzazione internazionale per la navigazione marittima (IMO): www.imo.org/ oppure ottenuto presso la
+Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
+3003 Berna.
 Per il Regno in Europa e la parte caraibica dei Paesi Bassi (Bonaire, Sint Eustatius e
 Saba).
+
+Completa quelli in RU 2010 3355, 2011 3823 e 2014 769.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
+
+23
+
+0.747.712
+
+Navigazione
 
 Dichiarazione
 Svizzera24
@@ -1207,19 +1261,9 @@ Articolo 2bis
 La Svizzera dichiara che l’articolo 2bis della Convenzione SUA nella versione del
 Protocollo del 14 ottobre 2005 non deve essere interpretato per scusare o rendere
 leciti atti peraltro illeciti o per escludere il perseguimento penale secondo altre leggi.
-23
 
 24
 
-RU 2010 3377 e 2011 3823.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+24
+
 Art. 1 cpv. 3 del DF del 13 giu. 2008 (RU 2010 3353).
-
-23
-
-0.747.712
-
-24
-
-Navigazione
