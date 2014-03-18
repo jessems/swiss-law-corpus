@@ -4,8 +4,8 @@ sr: "0.747.356.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/1512_1512_1512"
 title: "Protokoll vom 19. November 1976 zum Athener Übereinkommen von 1974 über die Beförderung von Reisenden und ihrem Gepäck auf See"
 lang: "de"
-version: "2007-07-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1512_1512_1512/20070726/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1512_1512_1512-20070726-de-pdf-a.pdf"
+version: "2014-03-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1512_1512_1512/20140319/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1512_1512_1512-20140319-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 20. März 19872
 Schweizerische Beitrittsurkunde hinterlegt am 15. Dezember 1987
 In Kraft getreten für die Schweiz am 30. April 1989
 
-(Stand am 26. Juli 2007)
+(Stand am 19. März 2014)
 
 Die Vertragsparteien dieses Protokolls,
 als Vertragsparteien des am 13. Dezember 19743 in Athen beschlossenen Übereinkommens über die Beförderung von Reisenden und ihrem Gepäck auf See,
@@ -63,7 +63,7 @@ SR 0.747.356.1
 
 0.747.356.11
 
-Seeschifffahrt
+Schifffahrt
 
 2. Die Haftung des Beförderers für Verlust oder Beschädigung von Fahrzeugen, einschliesslich des in oder auf dem Fahrzeug beförderten Gepäcks,
 ist in jedem Fall auf 3333 Rechnungseinheiten je Fahrzeug und je Beförderung beschränkt.
@@ -104,7 +104,7 @@ Die in diesem Absatz genannte Werteinheit entspricht 65½ Milligramm
 Gold von 900/1000 Feingehalt. Die Umrechnung der Beträge nach diesem
 2
 
-Beförderung von Reisenden und ihrem Gepäck auf See – Prot.
+Beförderung von Reisenden und ihrem Gepäck auf See. Prot.
 
 0.747.356.11
 
@@ -150,7 +150,7 @@ Annahme oder Genehmigung unterzeichnet oder seine Ratifikations-, Annahme-,
 
 0.747.356.11
 
-Seeschifffahrt
+Schifffahrt
 
 Genehmigungs- oder Beitrittsurkunde hinterlegt, tritt das Protokoll am neunzigsten
 Tag nach der Unterzeichnung oder der Hinterlegung in Kraft.
@@ -203,7 +203,7 @@ Dieses Protokoll ist in einer Urschrift in englischer und französischer Sprache
 
 SR 0.120
 
-Beförderung von Reisenden und ihrem Gepäck auf See – Prot.
+Beförderung von Reisenden und ihrem Gepäck auf See. Prot.
 
 0.747.356.11
 
@@ -217,88 +217,63 @@ Geschehen zu London am 19. November 1976.
 
 0.747.356.11
 
-Seeschifffahrt
+Schifffahrt
 
-Geltungsbereich am 26. Juli 20075
+Geltungsbereich am 19 März 20145
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
-Albanien
-16. März
 Argentinien
-28. April
 Bahamas
-28. April
 Barbados
-6. Mai
-Belgien
-15. Juni
 China*
-1. Juni
 Hongkong
-5. Juni
 Macau
-24. Juni
 Dominica
-31. August
 Estland
-8. Oktober
 Georgien
-25. August
-Griechenland
-3. Juli
 Irland
-24. Februar
 Jemen
-28. April
-Kroatien
-12. Januar
-Lettland
-6. Dezember
 Liberia
-28. April
+Libyen
 Luxemburg
-14. Februar
 Marshallinseln
-29. November
 Polen
-28. April
 Russland*
-30. Januar
-15. Dezember
 Schweiz*
 Spanien
-28. April
 Tonga
-18. September
 Ukraine
-11. November
 Vanuatu
+
+28. April
+28. April
+6. Mai
+1. Juni
+5. Juni
+24. Juni
+31. August
+8. Oktober
+25. August
+24. Februar
+28. April
+28. April
+8. November
+14. Februar
+29. November
+28. April
+30. Januar
+15. Dezember
+28. April
+18. September
+11. November
 13. Januar
-Vereinigtes Königreich*
-28. April
-Bermudas
-28. April
-Britische Jungferninseln
-28. April
-Falklandinseln
-28. April
-Gibraltar
-28. April
-Guernsey
-28. April
-Insel Man
-28. April
-Jersey
-28. April
-Kaimaninseln
-28. April
-Montserrat
-28. April
-Pitcairn-Inseln (Ducie, Oeno,
-Henderson und Pitcairn) 28. April
+
+*
+
+a
 
 5
 
@@ -306,23 +281,19 @@ Henderson und Pitcairn) 28. April
 
 Inkrafttreten
 
-2005 B
 1987 B
 1987 B
 1994 B
-1989 B
 1994 B
 1997
 2005
 2001 B
 2002 B
 1995 B
-1991 B
 1998 B
 1987 B
-1998 B
-2001 B
 1987 B
+2012 B
 1991 B
 1994 B
 1987 B
@@ -332,34 +303,20 @@ Inkrafttreten
 2003 B
 1994 B
 1989 B
-1987
-1987
-1987
-1987
-1987
-1987
-1987
-1987
-1987
-1987
 
-14. Juni
 30. April
 30. April
 4. August
-13. September
 30. August
 1. Juli
 24. Juni
 29. November
 6. Januar
 23. November
-1. Oktober
 25. Mai
 30. April
-12. April
-6. März
 30. April
+6. Februar
 15. Mai
 27. Februar
 30. April
@@ -369,34 +326,20 @@ Inkrafttreten
 17. Dezember
 9. Februar
 30. April
-30. April
-30. April
-30. April
-30. April
-30. April
-30. April
-30. April
-30. April
-30. April
-30. April
 
-2005
 1989
 1989
 1994
-1989
 1994
 1997
 2005
 2001
 2003
 1995
-1991
 1998
 1989
-1998
-2002
 1989
+2013
 1991
 1995
 1989
@@ -406,60 +349,23 @@ Inkrafttreten
 2003
 1995
 1989
-1989
-1989
-1989
-1989
-1989
-1989
-1989
-1989
-1989
-1989
-
-1987
-
-30. April
-
-1989
-
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html
-
-0.747.356.11
-
-Beförderung von Reisenden und ihrem Gepäck auf See – Prot.
-
-Vertragsstaaten
-
-St. Helena (mit Ascension)
-*
-
-a
-
-Ratifikation
-Beitritt (B)
-
-28. April
-
-Inkrafttreten
-
-1987
-
-30. April
-
-1989
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener
-der Schweiz. Die englischen Texte können auf der Internet-Seite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org/Conventions/mainframe.asp?topic_id=248
-eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern,
-bezogen werden.
+der Schweiz. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Vom 30. April 1989 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar.
 Seit dem 1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der
 Volksrepublik China. Auf Grund der chinesischen Erklärung vom 5. Juni 1997 ist das
 Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
+
+AS 1989 1512, 2005 1309, 2007 4411 und 2014 861.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
+
+Beförderung von Reisenden und ihrem Gepäck auf See. Prot.
+
+0.747.356.11
 
 Erklärungen
 Schweiz
@@ -478,4 +384,4 @@ einen Mittelkurs des SZR, den sie in ihrem Monatsbericht veröffentlicht.
 
 8
 
-Seeschifffahrt
+Schifffahrt
