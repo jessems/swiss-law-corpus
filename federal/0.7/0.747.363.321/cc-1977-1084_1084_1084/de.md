@@ -4,8 +4,8 @@ sr: "0.747.363.321"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084"
 title: "Übereinkommen vom 20. Oktober 1972 über die internationalen Regeln zur Verhütung von Zusammenstössen auf See von 1972 (mit Seestrassenordnung und Anhängen)"
 lang: "de"
-version: "2010-03-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084/20100302/de/xml/fedlex-data-admin-ch-eli-cc-1977-1084_1084_1084-20100302-de-xml.xml"
+version: "2014-03-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084/20140320/de/xml/fedlex-data-admin-ch-eli-cc-1977-1084_1084_1084-20140320-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS**1977** 1084; BBl**1975** I 929
 
 Abgeschlossen in London am 20. Oktober 1972 <br>Von der Bundesversammlung genehmigt am 24. September 1975[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 30. Dezember 1975 <br>In Kraft getreten für die Schweiz am 15. Juli 1977
 
-(Stand am 2. März 2010)
+(Stand am 20. März 2014)
 
 Die vertragsschliessenden Parteien dieses Übereinkommens
 
@@ -1004,7 +1004,7 @@ Anhang IV
 - a) ein Stück orangefarbenes Segeltuch mit einem schwarzen Quadrat oder Kreis oder mit einem anderen entsprechenden Zeichen (zur Erkennung aus der Luft);
 - b) ein Seewasserfärber.
 
-Geltungsbereich am 2. März 2010
+Geltungsbereich am 20. März 2014
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N)<br>Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -1032,8 +1032,8 @@ Geltungsbereich am 2. März 2010
 | Bulgarien | 29. April | 1975 | 15. Juli | 1977 |
 | Chile | 2. August | 1977 B | 2. August | 1977 |
 | China* | 7. Januar | 1980 B | 7. Januar | 1980 |
-| [tab]Hongkong <sup>a</sup> | 5. Juni | 1997 | 1. Juli | 1997 |
-| [tab]Macau <sup>b</sup> | 11. Dezember | 1999 | 20. Dezember | 1999 |
+| Hongkong <sup>a</sup> | 5. Juni | 1997 | 1. Juli | 1997 |
+| Macau <sup>b</sup> | 11. Dezember | 1999 | 20. Dezember | 1999 |
 | Cook-Inseln | 21. Dezember | 2001 B | 21. Dezember | 2001 |
 | Côte d’Ivoire | 5. Oktober | 1987 B | 5. Oktober | 1987 |
 | Dänemark | 24. Januar | 1974 | 15. Juli | 1977 |
@@ -1110,23 +1110,25 @@ Geltungsbereich am 2. März 2010
 | Neuseeland | 26. November | 1976 | 15. Juli | 1977 |
 | Nicaragua | 2. Dezember | 1999 B | 2. Dezember | 1999 |
 | Niederlande | 4. Februar | 1976 B | 15. Juli | 1977 |
-| [tab]Aruba | 24. Dezember | 1995 | 1. Januar | 1986 |
-| [tab]Niederländische Antillen | 24. Mai | 1984 B | 1. Juli | 1984 |
+| Aruba | 24. Dezember | 1995 | 1. Januar | 1986 |
+| Curaçao | 24. Mai | 1984 B | 1. Juli | 1984 |
+| Karibische Gebiete <br> (Bonaire, Sint Eustatius und <br> Saba) | 24. Mai | 1984 B | 1. Juli | 1984 |
+| Sint Maarten | 24. Mai | 1984 B | 1. Juli | 1984 |
 | Nigeria | 17. Januar | 1974 B | 15. Juli | 1977 |
+| Niue | 18. Mai | 2012 B | 18. Mai | 2012 |
 | Norwegen | 13. August | 1974 | 15. Juli | 1977 |
 | Oman | 25. April | 1985 B | 25. April | 1985 |
 | Österreich | 8. Juni | 1977 B | 15. Juli | 1977 |
 | Pakistan | 14. Dezember | 1977 B | 14. Dezember | 1977 |
 | Panama <sup>c</sup> | 14. März | 1979 B | 14. März | 1979 |
 | Papua-Neuguinea | 18. Mai | 1976 B | 15. Juli | 1977 |
+| Palau | 29. September | 2011 B | 29. September | 2011 |
 | Peru | 9. Januar | 1980 B | 9. Januar | 1980 |
+| Philippinen | 10. Juni | 2013 B | 10. Juni | 2013 |
 | Polen | 14. Dezember | 1976 | 15. Juli | 1977 |
 | Portugal* | 17. Oktober | 1978 | 17. Oktober | 1978 |
 | Rumänien | 27. März | 1975 B | 15. Juli | 1977 |
 | Russland | 9. November | 1973 B | 15. Juli | 1977 |
-| St. Kitts und Nevis | 11. Juni | 2004 B | 11. Juni | 2004 |
-| St. Lucia | 20. Mai | 2004 B | 20. Mai | 2004 |
-| St. Vincent und die Grenadinen | 28. Oktober | 1983 B | 28. Oktober | 1983 |
 | Salomoninseln | 12. März | 1982 N | 7. Juli | 1978 |
 | Samoa | 23. Oktober | 1979 B | 23. Oktober | 1979 |
 | São Tomé und Príncipe | 29. Oktober | 1998 B | 29. Oktober | 1998 |
@@ -1142,6 +1144,9 @@ Geltungsbereich am 2. März 2010
 | Slowenien | 12. November | 1992 N | 25. Juni | 1991 |
 | Spanien | 31. Mai | 1974 B | 15. Juli | 1977 |
 | Sri Lanka | 4. Januar | 1978 B | 4. Januar | 1978 |
+| St. Kitts und Nevis | 11. Juni | 2004 B | 11. Juni | 2004 |
+| St. Lucia | 20. Mai | 2004 B | 20. Mai | 2004 |
+| St. Vincent und die Grenadinen | 28. Oktober | 1983 B | 28. Oktober | 1983 |
 | Südafrika | 20. Dezember | 1976 B | 15. Juli | 1977 |
 | Sudan | 11. März | 2003 | 11. März | 2003 |
 | Syrien | 16. Februar | 1976 B | 15. Juli | 1977 |
@@ -1162,28 +1167,28 @@ Geltungsbereich am 2. März 2010
 | Venezuela | 3. August | 1983 B | 3. August | 1983 |
 | Vereinigte Arabische Emirate | 15. Dezember | 1983 B | 15. Dezember | 1983 |
 | Vereinigte Staaten <sup>d</sup> | 23. November | 1976 | 15. Juli | 1977 |
-| [tab]Amerikanisch-Samoa | 1. April | 1977 B | 15. Juli | 1977 |
-| [tab]Amerikanische Jungferninseln | 1. April | 1977 B | 15. Juli | 1977 |
-| [tab]Guam | 1. April | 1977 B | 15. Juli | 1977 |
-| [tab]Howlandinsel, Baker, Jarvis und Navassa | 1. April | 1977 B | 15. Juli | 1977 |
-| [tab]Kingmanriff | 1. April | 1977 B | 15. Juli | 1977 |
-| [tab]Palmyra | 1. April | 1977 B | 15. Juli | 1977 |
-| [tab]Pazifik-Inseln unter ameri-<br>kanischer Verwaltung | 1. April | 1977 B | 15. Juli | 1977 |
-| [tab]Puerto Rico | 1. April | 1977 B | 15. Juli | 1977 |
-| [tab]Wake, Midway, Johnston-Inseln | 1. April | 1977 B | 15. Juli | 1977 |
+| Amerikanisch-Samoa | 1. April | 1977 B | 15. Juli | 1977 |
+| Amerikanische Jungfern inseln | 1. April | 1977 B | 15. Juli | 1977 |
+| Guam | 1. April | 1977 B | 15. Juli | 1977 |
+| Howlandinsel, Baker, <br> Jarvis und Navassa | 1. April | 1977 B | 15. Juli | 1977 |
+| Kingmanriff | 1. April | 1977 B | 15. Juli | 1977 |
+| Palmyra | 1. April | 1977 B | 15. Juli | 1977 |
+| Pazifik-Inseln unter ameri-<br> kanischer Verwaltung | 1. April | 1977 B | 15. Juli | 1977 |
+| Puerto Rico | 1. April | 1977 B | 15. Juli | 1977 |
+| Wake, Midway, <br> Johnston-Inseln | 1. April | 1977 B | 15. Juli | 1977 |
 | Vereinigtes Königreich* ** <sup>d</sup> | 28. Juni | 1974 | 15. Juli | 1977 |
-| [tab]Bermudas | 8. August | 1977 B | 15. Juli | 1977 |
-| [tab]Britische Jungferninseln | 8. August | 1977 B | 15. Juli | 1977 |
-| [tab]Falkland-Inseln und abhäng-<br>ige Gebiete (Südgeorgien und Südliche Sandwich-Inseln) | 8. August | 1977 B | 15. Juli | 1977 |
-| [tab]Gibraltar | 8. August | 1977 B | 15. Juli | 1977 |
-| [tab]Guernsey | 15. Juli | 1977 B | 15. Juli | 1977 |
-| [tab]Insel Man | 15. Juli | 1977 B | 15. Juli | 1977 |
-| [tab]Jersey | 15. Juli | 1977 B | 15. Juli | 1977 |
-| [tab]Kaimaninseln | 8. August | 1977 B | 15. Juli | 1977 |
-| [tab]Montserrat | 8. August | 1977 B | 15. Juli | 1977 |
-| [tab]Pitcairn-Inseln (Ducie, <br>Oeno, Henderson und <br>Pitcairn) | 8. August | 1977 B | 15. Juli | 1977 |
-| [tab]St. Helena und Nebengebiete (Ascension und Tristan da Cunha) | 8. August | 1977 B | 15. Juli | 1977 |
-| [tab]Turks- und Caicosinseln | 8. August | 1977 B | 15. Juli | 1977 |
+| Bermudas | 8. August | 1977 B | 15. Juli | 1977 |
+| Britische Jungferninseln | 8. August | 1977 B | 15. Juli | 1977 |
+| Falkland-Inseln und <br> abhängige Gebiete <br> (Südgeorgien und Südliche <br> Sandwich-Inseln) | 8. August | 1977 B | 15. Juli | 1977 |
+| Gibraltar | 8. August | 1977 B | 15. Juli | 1977 |
+| Guernsey | 15. Juli | 1977 B | 15. Juli | 1977 |
+| Insel Man | 15. Juli | 1977 B | 15. Juli | 1977 |
+| Jersey | 15. Juli | 1977 B | 15. Juli | 1977 |
+| Kaimaninseln | 8. August | 1977 B | 15. Juli | 1977 |
+| Montserrat | 8. August | 1977 B | 15. Juli | 1977 |
+| Pitcairn-Inseln (Ducie, <br> Oeno, Henderson und <br> Pitcairn) | 8. August | 1977 B | 15. Juli | 1977 |
+| St. Helena und Nebengebiete <br> (Ascension und Tristan <br> da Cunha) | 8. August | 1977 B | 15. Juli | 1977 |
+| Turks- und Caicosinseln | 8. August | 1977 B | 15. Juli | 1977 |
 | Vietnam | 18. Dezember | 1990 B | 18. Dezember | 1990 |
 | Zypern | 4. November | 1980 B | 4. November | 1980 |
 | * | Vorbehalte und Erklärungen. |  |  |  |
