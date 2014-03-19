@@ -4,8 +4,8 @@ sr: "0.747.363.321"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084"
 title: "Convention du 20 octobre 1972 sur le règlement international de 1972 pour prévenir les abordages en mer (avec règlement et annexes)"
 lang: "fr"
-version: "2010-03-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084/20100302/fr/xml/fedlex-data-admin-ch-eli-cc-1977-1084_1084_1084-20100302-fr-xml.xml"
+version: "2014-03-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084/20140320/fr/xml/fedlex-data-admin-ch-eli-cc-1977-1084_1084_1084-20140320-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention<br>sur le règlement international de 1972<br>pour prévenir les abor
 
 Conclue à Londres le 20 octobre 1972<br>Approuvée par l’Assemblée fédérale le 24 septembre 1975[^1]<br>Instrument de ratification déposé par la Suisse le 30 décembre 1975<br>Entrée en vigueur pour la Suisse le 15 juillet 1977
 
-(État le 2 mars 2010)
+(État le 20 mars 2014)
 
 Les parties à la présente Convention,
 
@@ -1006,7 +1006,7 @@ Annexe IV
 - a) morceau de toile de couleur orange soit avec un carré et un cercle de couleur noire soit avec un autre symbole approprié (pour repérage aérien);
 - b) colorant.
 
-Champ d’application le 2 mars 2010
+Champ d’application le 20 mars 2014
 
 | États parties | Ratification<br>Adhésion (A)<br>Déclaration de <br>succession (S)<br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -1126,16 +1126,21 @@ Champ d’application le 2 mars 2010
 | Namibie | 27 novembre | 2000 A | 27 novembre | 2000 |
 | Nicaragua | 2 décembre | 1999 A | 2 décembre | 1999 |
 | Nigéria | 17 janvier | 1974 A | 15 juillet | 1977 |
+| Nioué | 18 mai | 2012 A | 18 mai | 2012 |
 | Norvège | 13 août | 1974 | 15 juillet | 1977 |
 | Nouvelle-Zélande | 26 novembre | 1976 | 15 juillet | 1977 |
 | Oman | 25 avril | 1985 A | 25 avril | 1985 |
 | Pakistan | 14 décembre | 1977 A | 14 décembre | 1977 |
+| Palaos | 29 septembre | 2011 A | 29 septembre | 2011 |
 | Panama <sup>c</sup> | 14 mars | 1979 A | 14 mars | 1979 |
 | Papouasie-Nouvelle-Guinée | 18 mai | 1976 A | 15 juillet | 1977 |
 | Pays-Bas | 4 février | 1976 A | 15 juillet | 1977 |
-| Antilles néerlandaises | 24 mai | 1984 A | 1<sup>er</sup> juillet | 1984 |
 | Aruba | 24 décembre | 1995 | 1<sup>er</sup> janvier | 1986 |
+| Curaçao | 24 mai | 1984 A | 1<sup>er</sup> juillet | 1984 |
+| Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 24 mai | 1984 A | 1<sup>er</sup> juillet | 1984 |
+| Sint Maarten | 24 mai | 1984 A | 1<sup>er</sup> juillet | 1984 |
 | Pérou | 9 janvier | 1980 A | 9 janvier | 1980 |
+| Philippines | 10 juin | 2013 A | 10 juin | 2013 |
 | Pologne | 14 décembre | 1976 | 15 juillet | 1977 |
 | Portugal* | 17 octobre | 1978 | 17 octobre | 1978 |
 | Qatar | 31 janvier | 1980 A | 31 janvier | 1980 |

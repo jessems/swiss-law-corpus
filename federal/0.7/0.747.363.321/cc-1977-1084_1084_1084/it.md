@@ -4,8 +4,8 @@ sr: "0.747.363.321"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084"
 title: "Convenzione del 20 ottobre 1972 sul regolamento internazionale del 1972 per prevenire gli abbordi in mare (con R e All.)"
 lang: "it"
-version: "2010-03-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084/20100302/it/xml/fedlex-data-admin-ch-eli-cc-1977-1084_1084_1084-20100302-it-xml.xml"
+version: "2014-03-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084/20140320/it/xml/fedlex-data-admin-ch-eli-cc-1977-1084_1084_1084-20140320-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione<br>sul regolamento internazionale del 1972<br>per prevenire gli abbo
 
 Conchiusa a Londra il 20 ottobre 1972<br>Approvata dall’Assemblea federale il 24 settembre 1975[^1]<br>Ratificata dalla Svizzera con strumento depositato il 30 dicembre 1975<br>Entrata in vigore per la Svizzera il 15 luglio 1977
 
-(Stato 2 marzo 2010)
+(Stato 20 marzo 2014)
 
 Le Parti della presente Convenzione,
 
@@ -1004,9 +1004,9 @@ Allegato IV
 - a) pezzo di tela di colore arancio, sia con un quadrato o un cerchio di colore nero, sia con un altro simbolo adeguato (per il rilevamento aereo);
 - b) colorante.
 
-# Campo di applicazione il 2 marzo 2010[^68]
+Campo d’applicazione della il 20 marzo 2014
 
-| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) Firma senza riserva di ratifica (C) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S)<br>Firma senza riserva di ratifica (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 15 aprile | 2004 A | 15 aprile | 2004 |
 | Algeria | 4 ottobre | 1976 A | 15 luglio | 1977 |
@@ -1036,8 +1036,8 @@ Allegato IV
 | Ceca, Repubblica | 19 ottobre | 1993 S | 1° gennaio | 1993 |
 | Cile | 2 agosto | 1977 A | 2 agosto | 1977 |
 | Cina<sup>*</sup> | 7 gennaio | 1980 A | 7 gennaio | 1980 |
-| [tab]Hong Kong <sup>a</sup> | 5 giugno | 1997 | 1° luglio | 1997 |
-| [tab]Macao <sup>b</sup> | 11 dicembre | 1999 | 20 dicembre | 1999 |
+| Hong Kong <sup>a</sup> | 5 giugno | 1997 | 1° luglio | 1997 |
+| Macao <sup>b</sup> | 11 dicembre | 1999 | 20 dicembre | 1999 |
 | Cipro | 4 novembre | 1980 A | 4 novembre | 1980 |
 | Colombia | 27 luglio | 1981 A | 27 luglio | 1981 |
 | Comore | 22 novembre | 2000 A | 22 novembre | 2000 |
@@ -1059,6 +1059,7 @@ Allegato IV
 | Estonia | 16 dicembre | 1991 A | 16 dicembre | 1991 |
 | Etiopia | 18 luglio | 1985 A | 18 luglio | 1985 |
 | Figi | 4 marzo | 1983 A | 4 marzo | 1983 |
+| Filippine | 10 giugno | 2013 A | 10 giugno | 2013 |
 | Finlandia | 16 febbraio | 1977 | 15 luglio | 1977 |
 | Francia | 10 maggio | 1974 | 15 luglio | 1977 |
 | Gabon | 21 gennaio | 1982 A | 21 gennaio | 1982 |
@@ -1077,8 +1078,8 @@ Allegato IV
 | Guinea equatoriale | 24 aprile | 1996 A | 24 aprile | 1996 |
 | Guyana | 10 dicembre | 1997 A | 10 dicembre | 1997 |
 | Honduras | 24 settembre | 1985 A | 24 settembre | 1985 |
-| India | 30 maggio | 1973 D | 15 luglio | 1977 |
-| Indonesia | 13 novembre | 1979 | 13 novembre | 1979 |
+| India |  |  | 15 luglio | 1977 |
+| Indonesia | 13 novembre | 1979 F | 13 novembre | 1979 |
 | Iran | 17 gennaio | 1989 A | 17 gennaio | 1989 |
 | Irlanda | 19 dicembre | 1977 | 19 dicembre | 1977 |
 | Islanda | 21 aprile | 1975 | 15 luglio | 1977 |
@@ -1112,32 +1113,36 @@ Allegato IV
 | Namibia | 27 novembre | 2000 A | 27 novembre | 2000 |
 | Nicaragua | 2 dicembre | 1999 A | 2 dicembre | 1999 |
 | Nigeria | 17 gennaio | 1974 A | 15 luglio | 1977 |
+| Niue | 18 maggio | 2012 A | 18 maggio | 2012 |
 | Norvegia | 13 agosto | 1974 | 15 luglio | 1977 |
 | Nuova Zelanda | 26 novembre | 1976 | 15 luglio | 1977 |
 | Oman | 25 aprile | 1985 A | 25 aprile | 1985 |
 | Paesi Bassi | 4 febbraio | 1976 A | 15 luglio | 1977 |
-| [tab]Antille olandesi | 24 maggio | 1984 A | 1° luglio | 1984 |
-| [tab]Aruba | 24 dicembre | 1995 | 1° gennaio | 1986 |
+| Aruba | 24 dicembre | 1995 | 1° gennaio | 1986 |
+| Curaçao | 24 maggio | 1984 A | 1° luglio | 1984 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 24 maggio | 1984 A | 1° luglio | 1984 |
+| Sint Maarten | 24 maggio | 1984 A | 1° luglio | 1984 |
 | Pakistan | 14 dicembre | 1977 A | 14 dicembre | 1977 |
-| Panama <sup>e</sup> | 14 marzo | 1979 A | 14 marzo | 1979 |
+| Palau | 29 settembre | 2011 A | 29 settembre | 2011 |
+| Panama <sup>c</sup> | 14 marzo | 1979 A | 14 marzo | 1979 |
 | Papua Nuova Guinea | 18 maggio | 1976 A | 15 luglio | 1977 |
 | Perù | 9 gennaio | 1980 A | 9 gennaio | 1980 |
 | Polonia | 14 dicembre | 1976 | 15 luglio | 1977 |
 | Portogallo<sup>*</sup> | 17 ottobre | 1978 A | 17 ottobre | 1978 |
 | Qatar | 31 gennaio | 1980 A | 31 gennaio | 1980 |
-| Regno Unito<sup>*</sup> <sup>f</sup> <sup>a</sup> | 28 giugno | 1974 | 15 luglio | 1977 |
-| [tab]Bermuda | 8 agosto | 1977 A | 15 luglio | 1977 |
-| [tab]Gibilterra | 8 agosto | 1977 A | 15 luglio | 1977 |
-| [tab]gruppo Pitcairn (Ducie, Oeno, Henderson e Pitcairn) | 8 agosto | 1977 A | 15 luglio | 1977 |
-| [tab]Guernesey | 15 luglio | 1977 A | 15 luglio | 1977 |
-| [tab]Isola di Man | 15 luglio | 1977 A | 15 luglio | 1977 |
-| [tab]Isole Caimane | 8 agosto | 1977 A | 15 luglio | 1977 |
-| [tab]Isole Falkland e dipendenze (Georgia del Sud e Isole Sandwich del Sud) | 8 agosto | 1977 A | 15 luglio | 1977 |
-| [tab]Isole Turche e Caicos | 8 agosto | 1977 A | 15 luglio | 1977 |
-| [tab]Isole Vergini britanniche | 8 agosto | 1977 A | 15 luglio | 1977 |
-| [tab]Jersey | 15 luglio | 1977 A | 15 luglio | 1977 |
-| [tab]Montserrat | 8 agosto | 1977 A | 15 luglio | 1977 |
-| [tab]Sant'Elena e dipendenze (Ascension e Tristan da Cunha) | 8 agosto | 1977 A | 15 luglio | 1977 |
+| Regno Unito<sup>*</sup> <sup>**d</sup> | 28 giugno | 1974 | 15 luglio | 1977 |
+| Bermuda | 8 agosto | 1977 A | 15 luglio | 1977 |
+| Gibilterra | 8 agosto | 1977 A | 15 luglio | 1977 |
+| gruppo Pitcairn (Ducie, Oeno,<br> Henderson e Pitcairn) | 8 agosto | 1977 A | 15 luglio | 1977 |
+| Guernesey | 15 luglio | 1977 A | 15 luglio | 1977 |
+| Isola di Man | 15 luglio | 1977 A | 15 luglio | 1977 |
+| Isole Caimane | 8 agosto | 1977 A | 15 luglio | 1977 |
+| Isole Falkland e dipendenze<br> (Georgia del Sud e Isole <br> Sandwich del Sud) | 8 agosto | 1977 A | 15 luglio | 1977 |
+| Isole Turche e Caicos | 8 agosto | 1977 A | 15 luglio | 1977 |
+| Isole Vergini britanniche | 8 agosto | 1977 A | 15 luglio | 1977 |
+| Jersey | 15 luglio | 1977 A | 15 luglio | 1977 |
+| Montserrat | 8 agosto | 1977 A | 15 luglio | 1977 |
+| Sant'Elena e dipendenze <br> (Ascension e Tristan da Cunha) | 8 agosto | 1977 A | 15 luglio | 1977 |
 | Romania | 27 marzo | 1975 A | 15 luglio | 1977 |
 | Russia | 9 novembre | 1973 A | 15 luglio | 1977 |
 | Saint Kitts e Nevis | 11 giugno | 2004 A | 11 giugno | 2004 |
@@ -1156,16 +1161,16 @@ Allegato IV
 | Slovenia | 12 novembre | 1992 S | 25 giugno | 1991 |
 | Spagna | 31 maggio | 1974 A | 15 luglio | 1977 |
 | Sri Lanka | 4 gennaio | 1978 A | 4 gennaio | 1978 |
-| Stati Uniti <sup>f</sup> | 23 novembre | 1976 | 15 luglio | 1977 |
-| [tab]Guam | 1° aprile | 1977 A | 15 luglio | 1977 |
-| [tab]Isola Palmyra | 1° aprile | 1977 A | 15 luglio | 1977 |
-| [tab]Isole Howland, Baker, Jarvis e Navassa | 1° aprile | 1977 A | 15 luglio | 1977 |
-| [tab]Isole Midway, Wake, Johnston | 1° aprile | 1977 A | 15 luglio | 1977 |
-| [tab]Isole Vergini americane | 1° aprile | 1977 A | 15 luglio | 1977 |
-| [tab]Portorico | 1° aprile | 1977 A | 15 luglio | 1977 |
-| [tab]Samoa americane | 1° aprile | 1977 A | 15 luglio | 1977 |
-| [tab]Scoglio Kingman | 1° aprile | 1977 A | 15 luglio | 1977 |
-| [tab]Territorio sotto tutela delle Isole del Pacifico | 1° aprile | 1977 A | 15 luglio | 1977 |
+| Stati Uniti<sup>d</sup> | 23 novembre | 1976 | 15 luglio | 1977 |
+| Guam | 1° aprile | 1977 A | 15 luglio | 1977 |
+| Isola Palmyra | 1° aprile | 1977 A | 15 luglio | 1977 |
+| Isole Howland, Baker, Jarvis <br> e Navassa | 1° aprile | 1977 A | 15 luglio | 1977 |
+| Isole Midway, Wake, Johnston | 1° aprile | 1977 A | 15 luglio | 1977 |
+| Isole Vergini americane | 1° aprile | 1977 A | 15 luglio | 1977 |
+| Portorico | 1° aprile | 1977 A | 15 luglio | 1977 |
+| Samoa americane | 1° aprile | 1977 A | 15 luglio | 1977 |
+| Scoglio Kingman | 1° aprile | 1977 A | 15 luglio | 1977 |
+| Territorio sotto tutela delle<br> Isole del Pacifico | 1° aprile | 1977 A | 15 luglio | 1977 |
 | Sudafrica | 20 dicembre | 1976 A | 15 luglio | 1977 |
 | Sudan | 11 marzo | 2003 | 11 marzo | 2003 |
 | Svezia | 28 aprile | 1975 | 15 luglio | 1977 |
@@ -1188,11 +1193,11 @@ Allegato IV
 | Yemen | 6 marzo | 1979 A | 6 marzo | 1979 |
 | * | Riserve e dichiarazioni. |  |  |  |
 | ** | Obiezioni. |  |  |  |
-|  | Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. I testi inglesi possono essere consultati sul sito Internet dell’Organizzazione internazionale per la navigazione marittima (IMO): http://www.imo.org/Conventions/mainframe.asp?topic_id=248 oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |
+|  | Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. I testi inglesi possono essere consultati sul sito Internet dell’Organizzazione internazionale per la navigazione marittima (IMO): www.imo.org oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |
 | <sup>a</sup> | Dal 15 lug. 1977 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Il 1° lug. 1997 Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 5 giu. 1997, la Conv. è applicabile dal 1° lug. 1997 anche alla RAS Hong Kong. |  |  |  |
 | <sup>b</sup> | Dal 22 mar. 1999 al 19 dic. 1999 la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Il 20 dic. 1999 Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese dell’11 dic. 1999, la Conv. è applicabile dal 20 dic. 1999 anche alla RAS Macao. |  |  |  |
-| <sup>c</sup> | Il processo di retrocessione progressivo della Zona del Canale di Panama convenuto nell'anno 1977 entro le State Unite d'America e il Panama fosse terminato il 31 dicembre 1999. Da quel tempo il Panama esercita la piena sovranità sul territorio della Zona del Canale e del proprio Canale. |  |  |  |
-| <sup>d</sup> | Allargamento dell'applicazione conformemente all'art. III de la Conv. |  |  |  |
+| <sup>c</sup> | Il processo di retrocessione progressivo della Zona del Canale di Panama convenuto nell'anno 1977 entro le State Unite d'America e il Panama fosse terminato il 31 dic. 1999. Da quel tempo il Panama esercita la piena sovranità sul territorio della Zona del Canale e del proprio Canale. |  |  |  |
+| <sup>d</sup> | Allargamento dell'applicazione conformemente all'art. III della Conv. |  |  |  |
 
 [^1]: Art. 1 lett. a del DF del 24 set. 1975 (RU 1977 1074).
 [^2]: [RU 1965 693]
@@ -1261,4 +1266,3 @@ Allegato IV
 [^65]: Introdotto dall’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
 [^66]: Introdotta dall’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
 [^67]: Si rinvia al codice internazionale di sicurezza per le unità veloci del 1994 e al codice internazionale di sicurezza per le unità veloci del 2000.
-[^68]: RU 1977 1084, 1887; 1979 1526; 1981 952; 1982 1555; 1984 275; 1985 230; 1986 835; 1987 1156; 1989 840; 1990 1836; 1991 2274; 2005 1311; 2008 3977; 2010 941. Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE (http://www.dfae.admin.ch/trattati).
