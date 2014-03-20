@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "482.300"
 title: "Legge sui cani"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/128606/it"
+version: "2014-03-21"
+source: "https://www.lexfind.ch/tolv/128609/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22912"
 format: "pdf"
 ---
 
-8.3.1.2
+482.300
+
 Legge
 sui cani
 (del 19 febbraio 2008)
@@ -49,14 +50,14 @@ successiva reperibilità del proprietario o del detentore, le spese sono poste a
 proprietario o, in via subordinata, del detentore.
 Tassa
 1I proprietari di cani di età superiore ai 3 mesi residenti nel Cantone sono tenuti al
-Art. 4
+Art. 42
 pagamento di una tassa annuale.
-2La tassa annuale, stabilita dal Consiglio di Stato conformemente ai principi della copertura dei
-costi e dell’equivalenza, viene pagata anticipatamente.
-3Il Consiglio di Stato stabilisce la procedura d’incasso ed eventuali eccezioni al pagamento della
-tassa.
-4Il Consiglio di Stato riversa il 50% della tassa annuale ai Comuni di domicilio del proprietario del
-cane, quale copertura per gli oneri derivanti da questa legge.
+2Tale tassa è stabilita dal Comune di residenza del proprietario del cane tra un importo minimo di
+fr. 50.-- ed un importo massimo di fr. 100.--; per la determinazione del Comune di residenza fanno
+stato i dati registrati all’anagrafe canina secondo l’Ordinanza federale sulle epizoozie.
+3Il Comune di residenza è competente per il prelievo della tassa ed è tenuto a versare al Cantone
+fr. 25.-- della stessa.
+4Il Consiglio di Stato può prevedere eccezioni al pagamento della tassa.
 Responsabilità civile
 Art. 5
 Ogni proprietario di cani è tenuto a stipulare un’assicurazione contro la responsabilità
@@ -66,11 +67,13 @@ Gestione dei cani
 a) requisiti posti al detentore
 
 1
+2
 
 Cpv. abrogato dalla L 15.3.2011; in vigore dal 1.1.2011 - BU 2011, 265.
-
+Art. modificato dalla L 29.1.2014; in vigore dal 21.3.2014 - BU 2014, 160.
 1
 
+482.300
 1Il Dipartimento competente può vietare o limitare la detenzione di un cane a chi, a
 Art. 6
 causa di dipendenza dal consumo di alcool o di sostanze stupefacenti o di altri impedimenti di
@@ -133,9 +136,9 @@ b) mancato superamento del corso
 Art. 13
 a) a frequentare ulteriori corsi;
 b) a sottoporsi ad un accertamento per valutarne le attitudini di idoneità alla gestione del cane.
-
 2
 
+482.300
 2Il costo dell’accertamento è a carico del proprietario.
 3Il Consiglio di Stato disciplina la procedura.
 
@@ -198,8 +201,9 @@ avvalersi della collaborazione dei Municipi.
 2L’Ufficio del veterinario cantonale e i Municipi possono inoltre avvalersi della collaborazione degli
 organi di polizia, dei veterinari ufficiali e delle Società per la protezione degli animali ufficialmente
 riconosciute in base alla legislazione cantonale sulla protezione degli animali.
-
 3
+
+482.300
 
 Capitolo IV
 Disposizioni varie
@@ -217,16 +221,12 @@ fr. 20’000.-.
 2Le infrazioni agli art. 2, 7 cpv. 2, 3 e 4, 10 cpv. 2 e 11 della presente legge sono perseguite dal
 Municipio.
 3Le altre infrazioni sono punite dal Dipartimento competente secondo la legge del 20 aprile 2010
-2
-di procedura per le contravvenzioni.
+di procedura per le contravvenzioni.3
 4Al contravventore non domiciliato in Svizzera può essere richiesto un deposito cauzionale
 proporzionato alla gravità dei fatti o un’altra adeguata garanzia.
 Rimedi giuridici
-1Contro le decisioni amministrative è dato ricorso al Consiglio di Stato entro 15 giorni
-Art. 22
-dalla notifica.
-2Le decisioni del Consiglio di Stato sono impugnabili, nel termine di 15 giorni, al Tribunale
-cantonale amministrativo.
+Art. 224 Contro le decisioni amministrative è dato ricorso al Consiglio di Stato, le cui decisioni
+sono impugnabili davanti al Tribunale cantonale amministrativo.
 Capitolo V
 Norme abrogative e finali
 Norme abrogative
@@ -236,14 +236,13 @@ Entrata in vigore
 1Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata
 Art. 24
 nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne determina l’entrata in vigore. 3
-
+2Il Consiglio di Stato ne determina l’entrata in vigore.5
 Pubblicata nel BU 2009, 121.
 
-2
-3
-
 Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 260.
-Entrata in vigore: 1° aprile 2009 - BU 2009, 120.
+Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 478.
+5 Entrata in vigore: 1° aprile 2009 - BU 2009, 120.
+3
+4
 
 4
