@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "172.350"
 title: "Regolamento concernente le commissioni, i gruppi di lavoro e le rappresentanze presso enti di nomina del Consiglio di Stato"
 lang: "it"
-version: "2012-03-09"
-source: "https://www.lexfind.ch/tolv/127558/it"
+version: "2014-03-21"
+source: "https://www.lexfind.ch/tolv/127562/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22771"
 format: "pdf"
 ---
 
-2.4.1.4
+172.350
+
 Regolamento
 concernente le commissioni, i gruppi di lavoro
 e le rappresentanze presso enti di nomina
@@ -24,9 +25,7 @@ Le disposizioni che seguono disciplinano le funzioni e le modalità di designazi
 organizzative delle commissioni, dei gruppi di lavoro e dei rappresentanti presso Enti di nomina
 del Consiglio di Stato.
 Durata del mandato
-1
-1La durata del mandato è di quattro anni, rinnovabile, e non può superare
-Art. 1a
+Art. 1a1 1La durata del mandato è di quattro anni, rinnovabile, e non può superare
 complessivamente i 12 anni.
 2Fanno eccezione i dipendenti dello Stato che agiscono in virtù della loro specifica funzione
 presso l’Amministrazione cantonale.
@@ -40,8 +39,7 @@ c) necessita di un coinvolgimento di Enti locali o altri interlocutori qualifica
 procedura di consultazione;
 d) richiede competenze decisionali o di preavviso;
 e) prevede, per la sua attività di supporto strategico, tecnico e amministrativo, nonché di
-2
-consulenza e propositiva, un periodo indeterminato.
+consulenza e propositiva, un periodo indeterminato.2
 Istituzione
 1Le commissioni sono istituite dal Consiglio di Stato.
 Art. 3
@@ -51,9 +49,8 @@ di istituire singole commissioni.
 Stato.
 4Prima del rinnovo generale la loro esistenza, funzione e composizione è soggetta a valutazione.
 Composizione
-3
 1Le commissioni hanno un numero di membri limitato, variabile per principio da 5 a 9.
-Art. 4
+Art. 43
 2Considerati i loro compiti, nelle commissioni devono essere rappresentati in modo equilibrato le
 fasce d’età e i gruppi d’interesse e deve essere tenuto conto delle competenze e delle conoscenze
 specifiche.
@@ -66,16 +63,15 @@ sull’esercizio dei diritti politici è applicabile per analogia.
 6I dipendenti dello Stato possono far parte delle commissioni in casi motivati o in virtù di una
 specifica funzione.
 
-1
-
 Art. introdotto dal R 6.3.2012; in vigore dal 9.3.2012 - BU 2012, 95.
 Lett. modificata dal R 6.3.2012; in vigore dal 9.3.2012 - BU 2012, 95.
-3
-Art. modificato dal R 6.3.2012; in vigore dal 9.3.2012 - BU 2012, 95.
+3 Art. modificato dal R 6.3.2012; in vigore dal 9.3.2012 - BU 2012, 95.
+1
 2
 
 1
 
+172.350
 7Contestualmente
 
 alla nomina dei membri delle commissioni vengono designati i rispettivi
@@ -87,9 +83,7 @@ d’interesse alla Cancelleria dello Stato, la quale stabilisce le modalità ese
 dati.
 Art. 6
 
-4
-
-...
+...4
 
 Segretezza e confidenzialità
 1Nell’attività delle commissioni sono applicabili le disposizioni in materia di segretezza,
@@ -140,13 +134,13 @@ Art. 11
 Per i viaggi di servizio, pasti e pernottamenti vengono riconosciute le indennità previste
 per il personale dello Stato.
 Termini e pagamento
-4
-
 Art. abrogato dal R 6.3.2012; in vigore dal 9.3.2012 - BU 2012, 95; precedente modifica: BU 2010,
 126.
+4
 
 2
 
+172.350
 1Le distinte per il pagamento delle indennità (formulari e liste di presenza) devono venir
 Art. 12
 trasmesse ai servizi preposti all’esecuzione, provviste del visto del presidente della commissione o
@@ -162,18 +156,10 @@ disposizioni particolari, segue per principio i criteri indicati nell’art. 4.
 3I rappresentanti dipendenti dello Stato in Consigli di amministrazione o di fondazione svolgono il
 loro ruolo quale occupazione accessoria ai sensi della LORD.
 4Il tempo dedicato alla funzione è considerato tempo di lavoro.
-Indennità
-a) In generale
-1Le indennità versate ai membri dei Consigli di amministrazione o di fondazione sono
 Art. 14
-stabilite dalle leggi speciali o dagli statuti delle società, delle fondazioni e degli enti interessati.
-2I rappresentanti in Consigli di amministrazione che non sono dipendenti dello Stato svolgono la
-loro attività quali indipendenti e hanno diritto esclusivamente alle indennità previste dalle leggi
-speciali o dagli statuti delle istituzioni interessate.
-3Se non vi fossero indicazioni, sono applicabili le indennità previste dal presente regolamento per
-le spese di trasferta e per i membri delle Commissioni del Consiglio di Stato.
-4Il dipendente del Cantone deve in ogni caso riversare allo Stato la quota di indennità di seduta
-eccedente il 10% dello stipendio lordo annuo.
+
+…5
+
 Dipendenti dello Stato
 Art. 15
 Le indennità di trasferta dovute ai rappresentanti dipendenti dello Stato in Consigli di
@@ -187,13 +173,12 @@ lavoro e delle rappresentanze presso Enti istituiti secondo il presente regolame
 Entrata in vigore
 Art. 17
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-5
-esecutivi ed entra immediatamente in vigore.
-
+esecutivi ed entra immediatamente in vigore.6
 Pubblicato nel BU 2008, 231; 241.
 
 5
+6
 
+Art. abrogato dal R 18.3.2014; in vigore dal 21.3.2014 - BU 2014, 163.
 Entrata in vigore: 9 maggio 2008 - BU 2008, 231.
-
 3
