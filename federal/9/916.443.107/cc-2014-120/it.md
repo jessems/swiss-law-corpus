@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/120"
 title: "Ordinanza dell'USAV del 26 febbraio 2014 che istituisce provvedimenti per prevenire l'introduzione della peste suina africana dalla Polonia"
 lang: "it"
-version: "2014-02-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/120/20140227/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-120-20140227-it-pdf-a.pdf"
+version: "2014-03-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/120/20140321/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-120-20140321-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza dellʼUSAV
 che istituisce provvedimenti per prevenire lʼintroduzione
 della peste suina africana dalla Polonia
-del 26 febbraio 2014 (Stato 27 febbraio 2014)
+del 26 febbraio 2014 (Stato 21 marzo 2014)
 
 LʼUfficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto lʼarticolo 24 capoverso 3 lettera a della legge del 1° luglio 19661
@@ -80,20 +80,21 @@ dalla Polonia. O dellʼUSAV
 
 916.443.107
 
-Allegato
-(art. 2 cpv. 2)
+Allegato3
+art. 2 cpv. 2)
 
 Aree infette in Polonia
-Secondo la decisione di esecuzione 2014/100/UE della Commissione, del 18 febbraio 20143, relativa ad alcune misure protettive temporanee contro la peste suina
-africana in Polonia, sono state definite infette le seguenti aree della Polonia:
+Secondo la decisione di esecuzione 2014/134/UE4 sono state definite infette le
+seguenti aree della Polonia:
 
 3
+4
 
 –
 
 nel voivodato di Podlachia: il poviat sejneński; nel poviat augustowski, i
 comuni di Płaska, Lipsk e Sztabin; il poviat sokólski; nel poviat białostocki,
-i comuni di Czarna Białostocka, Supraśl, Zabudów, Michałowo e Gródek; e
+i comuni di Czarna Białostocka, Supraśl, Zabłudów, Michałowo e Gródek; e
 i poviat hajnowski, bielski e siemiatycki;
 
 –
@@ -102,9 +103,13 @@ nel voivodato di Masovia: il poviat łosicki;
 
 –
 
-nel voivodato di Lublino: i poviat bialski e włodawski.
+nel voivodato di Lublino: i poviat bialski, Biała Podlaska e włodawski.
 
-Versione della GU L 50 del 20.2.2014, pag. 35.
+Nuovo testo giusta il n. I dell’O dell’USAV del 19 mar. 2014, in vigore dal 21 mar. 2014
+(RU 2014 735).
+Decisione di esecuzione 2014/134/UE della Commissione del 12 marzo 2014 relativa ad
+alcune misure protettive contro la peste suina africana in Polonia, versione della GU L 74
+del 14.3.2014, pag. 63.
 
 3
 

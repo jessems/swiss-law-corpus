@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/120"
 title: "Ordonnance de l'OSAV du 26 février 2014 instituant des mesures destinées à prévenir l'introduction de la peste porcine africaine apparue en Pologne"
 lang: "fr"
-version: "2014-02-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/120/20140227/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-120-20140227-fr-pdf-a.pdf"
+version: "2014-03-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/120/20140321/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-120-20140321-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance de l’OSAV
 instituant des mesures destinées à prévenir l’introduction
 de la peste porcine africaine apparue en Pologne
-du 26 février 2014 (Etat le 27 février 2014)
+du 26 février 2014 (Etat le 21 mars 2014)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties1,
@@ -80,33 +80,37 @@ apparue en Pologne. O de l’OSAV
 
 916.443.107
 
-Annexe
+Annexe3
 (art. 2, al. 2)
 
 Zones infectées en Pologne
 Les zones suivantes de Pologne sont définies comme infectées selon la décision
-d’exécution no 2014/100/UE de la Commission du 18 février 2014 concernant
-certaines mesures provisoires de protection contre la peste porcine africaine en
-Pologne3:
+d’exécution no 2014/134/UE4:
 
 3
+4
 
 –
 
 dans la voïvodie de Podlachie: le district de Sejny; dans le district
 d’Augustów, les communes de Płaska, Lipsk et Sztabin; le district de
 Sokółka; dans le district de Białystok, les communes de Czarna Białostocka,
-Supraśl, Zabudów, Michałowo et Gródek; ainsi que les districts de Hajnówka, de Bielsk Podlaski et de Siemiatycze;
+Supraśl, Zabłudów, Michałowo et Gródek; ainsi que les districts de Hajnówka, de Bielsk Podlaski et de Siemiatycze;
 
 –
 
-dans le district dans la voïvodie de Mazovie: le district de Łosice;
+dans la voïvodie de Mazovie: le district de Łosice;
 
 –
 
-dans la voïvodie de Lublin: les districts de Biała Podlaska et de Włodawa.
+dans la voïvodie de Lublin: les districts de Bialski, de Biała Podlaska et de
+Włodawa.
 
-Version selon le JO L 50 du 20.2.2014, p. 35.
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 19 mars 2014, en vigueur depuis
+le 21 mars 2014 (RO 2014 735).
+D d’exécution no 2014/134/UE de la Commission du 12 mars 2014 concernant certaines
+mesures de protection contre la peste porcine africaine en Pologne, version du JO L 74 du
+14.3.2014, p. 63.
 
 3
 

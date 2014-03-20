@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/120"
 title: "Verordnung des BLV vom 26. Februar 2014 über Massnahmen zur Verhinderung der Einschleppung der Afrikanischen Schweinepest aus Polen"
 lang: "de"
-version: "2014-02-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/120/20140227/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-120-20140227-de-pdf-a.pdf"
+version: "2014-03-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/120/20140321/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-120-20140321-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 der Afrikanischen Schweinepest aus Polen
-vom 26. Februar 2014 (Stand am 27. Februar 2014)
+vom 26. Februar 2014 (Stand am 21. März 2014)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -72,22 +72,23 @@ SR 916.443.10
 
 Landwirtschaftliche Produktion
 
-Anhang
+Anhang3
 (Art. 2 Abs. 2)
 
 Infizierte Gebiete in Polen
-Folgende Gebiete in Polen gelten nach dem Durchführungsbeschluss 2014/100/EU
-der Kommission vom 18. Februar 20143 betreffend bestimmte vorläufige Massnahmen zum Schutz vor der Afrikanischen Schweinepest in Polen als infiziert:
+Folgende Gebiete in Polen gelten nach dem Durchführungsbeschluss 2014/134/EU4
+als infiziert:
+–
 
 3
+4
 
 2
 
-–
-
 in der Woiwodschaft Podlachien: der Landkreis Sejneński; im Landkreis
-Augustowski die Gemeinden Płaska, Lipsk und Sztabin; der Landkreis Sokólski; im Landkreis Białostocki die Gemeinden Czarna Białostocka,
-Supraśl, Zabudów, Michałowo und Gródek; die Landkreise Hajnowski,
+Augustowski die Gemeinden Płaska, Lipsk und Sztabin; der Landkreis
+Sokólski; im Landkreis Białostocki die Gemeinden Czarna Białostocka,
+Supraśl, Zabłudów, Michałowo und Gródek und die Landkreise Hajnowski,
 Bielski und Siemiatycki;
 
 –
@@ -96,6 +97,11 @@ in der Woiwodschaft Masowien: der Landkreis Łosicki;
 
 –
 
-in der Woiwodschaft Lublin: die Landkreise Bialski und Włodawski.
+in der Woiwodschaft Lublin: die Landkreise Bialski, Biala Podlaska und
+Włodawski.
 
-Fassung gemäss ABl. L 50 vom 20.2.2014, S. 35.
+Fassung gemäss Ziff. I der V des BLV vom 19. März 2014, in Kraft seit 21. März 2014
+(AS 2014 735).
+Durchführungsbeschluss 2014/134/EU der Kommission vom 12. März 2014 betreffend
+bestimmte Massnahmen zum Schutz vor der Afrikanischen Schweinepest in Polen,
+Fassung gemäss ABl. L 74 vom 14.3.2014, S. 63.
