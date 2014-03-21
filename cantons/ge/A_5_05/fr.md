@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2014-02-15"
-source: "https://www.lexfind.ch/tolv/169875/fr"
+version: "2014-03-22"
+source: "https://www.lexfind.ch/tolv/169876/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30888"
 format: "pdf"
 ---
@@ -36,7 +36,7 @@ Art. 3 (53) En matière communale
 La titularité des droits politiques en matière communale est définie par l’article 48, alinéas 2, 3 et 4, de la constitution de la République et canton de Genève, du 14 octobre 2012.
 Art. 4 (39) Rôles électoraux
 1 Les électeurs et électrices, à l'exception des Suisses de l'étranger, sont inscrits d'office sur les rôles électoraux, tenus à jour par l'office cantonal de la population et des
-migrations(59).
+migrations(60).
 2 Les Suisses de l'étranger sont inscrits sur un rôle électoral ad hoc tenu à jour par le service des votations et élections.
 3 Les rôles électoraux font autorité pour chaque opération électorale, sous réserve des dispositions de l'article 13.
 Art. 5 (53) Publication du nombre d’électeurs et d’électrices
@@ -62,16 +62,16 @@ inscrites sur les rôles électoraux.
 Art. 10(9) Radiation d’office
 Sont radiés d’office des rôles électoraux :
 a) les noms des électeurs et électrices décédés après transmission de l’avis de décès par les officiers de l’état civil;
-b) les noms des électeurs et électrices qui ont définitivement retiré les papiers qu’ils avaient déposés à l’office cantonal de la population et des migrations (59) ou dont les papiers
+b) les noms des électeurs et électrices qui ont définitivement retiré les papiers qu’ils avaient déposés à l’office cantonal de la population et des migrations (60) ou dont les papiers
 ont été renvoyés à la commune d’origine.
 Art. 11(46)
 Art. 12(9) Consultation
-Les rôles électoraux peuvent être consultés soit à l’office cantonal de la population et des migrations (59), soit auprès des mairies.
+Les rôles électoraux peuvent être consultés soit à l’office cantonal de la population et des migrations (60), soit auprès des mairies.
 Art. 13(9) Réclamations
 1 Les réclamations concernant les rôles électoraux peuvent être adressées :
-a) à l’autorité communale qui les transmet à l’office cantonal de la population et des migrations (59);
-b) directement à l’office cantonal de la population et des migrations (59).
-2 L’office cantonal de la population et des migrations (59) se prononce sur les réclamations dans un délai de 48 heures, sous réserve d’une décision immédiate au cours d’une opération
+a) à l’autorité communale qui les transmet à l’office cantonal de la population et des migrations (60);
+b) directement à l’office cantonal de la population et des migrations (60).
+2 L’office cantonal de la population et des migrations (60) se prononce sur les réclamations dans un délai de 48 heures, sous réserve d’une décision immédiate au cours d’une opération
 électorale.
 Art. 14(46)
 
@@ -295,7 +295,7 @@ Art. 44(9)
 Art. 45 Police du local
 1 La police du local et de ses abords appartient à la présidence qui peut requérir l’aide de la force publique.
 2 Toute manifestation est interdite à l’intérieur du local de vote, ainsi qu’à ses abords.
-3 La récolte des signatures aux abords du local de vote est soumise à autorisation du département de la sécurité et de l’économie (59).(9)
+3 La récolte des signatures aux abords du local de vote est soumise à autorisation du département de la sécurité et de l’économie (60).(9)
 [Art. 46, 47] (9)
 Art. 48(9) Matériel
 Le service des votations et élections (34) fournit à tous les locaux de vote le matériel nécessaire au scrutin.
@@ -562,7 +562,7 @@ Art. 83(9) Propagande communale
 1 Les communes ne sont pas autorisées à faire de la propagande électorale, ni à supporter les frais de celle des partis politiques, autres associations ou groupements.
 2 Elles peuvent en revanche organiser des débats contradictoires ou y participer.
 Art. 83A(46) Participation aux frais
-1 Lorsque le service des votations et élections ou l’office cantonal de la population et des migrations (59) effectue des prestations en faveur d’autres entités, ces prestations peuvent être
+1 Lorsque le service des votations et élections ou l’office cantonal de la population et des migrations (60) effectue des prestations en faveur d’autres entités, ces prestations peuvent être
 facturées.
 2 Le Conseil d’Etat fixe par voie réglementaire le tarif de ces prestations.
 
@@ -779,6 +779,7 @@ par taux d’activité et leur nom et profession sont indiqués en regard de cha
 2 Le bulletin peut contenir moins de noms qu’il y a de personnes à élire à l’une ou l’autre de ces fonctions, s’il y en a davantage, les derniers noms ne comptent pas.
 3 Si un candidat est porté pour deux fonctions différentes sur un même bulletin, les suffrages concernant ce candidat sont nuls.
 4 Un candidat peut être porté à des fonctions différentes sur des bulletins différents et, s’il est élu à plusieurs fonctions à la fois, il doit opter.
+5 L’article 65, alinéa 1, lettre a, de la présente loi n’est pas applicable si le nombre de candidatures nécessite l’utilisation de bulletins recto verso. (59)
 Art. 118 (53)
 Art. 119 Remplacement
 1 En cas de non-acceptation, de démission, de vacance, de décès ou d'augmentation légale de l'effectif d'une juridiction postérieurs à l'élection générale, le Grand Conseil pourvoit de
@@ -863,9 +864,9 @@ domiciliés dans le canton et jouissant de leurs droits politiques.
 inscrits au registre du commerce, ainsi que celles qui emploient du personnel de maison sans exercer une profession, sont aussi électeurs en qualité d’employeurs, conformément à
 l’alinéa 1.
 Art. 132 (17) Rôle des électeurs
-1 L’office cantonal de la population et des migrations (59) tient à jour un rôle des électeurs pour chaque groupe professionnel.
-2 Les électeurs peuvent adresser leurs réclamations concernant leur appartenance à un groupe à l’office cantonal de la population et des migrations (59).
-3 L’office cantonal de la population et des migrations (59) peut faire appel aux organisations professionnelles pour examiner les réclamations concernant l’appartenance des électeurs
+1 L’office cantonal de la population et des migrations (60) tient à jour un rôle des électeurs pour chaque groupe professionnel.
+2 Les électeurs peuvent adresser leurs réclamations concernant leur appartenance à un groupe à l’office cantonal de la population et des migrations (60).
+3 L’office cantonal de la population et des migrations (60) peut faire appel aux organisations professionnelles pour examiner les réclamations concernant l’appartenance des électeurs
 aux divers groupes professionnels.
 Art. 133 (17) Exercice du droit de vote
 1 Le second tour de scrutin a lieu exclusivement par correspondance, sous réserve de l’article 135.
@@ -881,8 +882,8 @@ d) une enveloppe de vote;
 e) la propagande des organisations professionnelles imprimée selon les instructions du service des votations et élections (34).
 Art. 135 (17) Nouveau matériel de vote
 1 Les électeurs qui n’ont pas reçu leur matériel de vote ou qui n’étaient pas inscrits au rôle avant l’expédition du matériel et qui ont obtenu leur inscription conformément à l’article 132
-peuvent obtenir un nouveau matériel auprès de l’office cantonal de la population et des migrations (59) jusqu’à la clôture du scrutin.
-2 Ces électeurs peuvent déposer leur vote dans l’urne de l’office cantonal de la population et des migrations (59) ou voter par correspondance.
+peuvent obtenir un nouveau matériel auprès de l’office cantonal de la population et des migrations (60) jusqu’à la clôture du scrutin.
+2 Ces électeurs peuvent déposer leur vote dans l’urne de l’office cantonal de la population et des migrations (60) ou voter par correspondance.
 Art. 136 (17) Clôture du scrutin
 Les enveloppes de vote doivent parvenir au service des votations et élections avant 17 h le jour officiel du scrutin.
 Art. 137 (17) Dépouillement
@@ -902,11 +903,11 @@ Art. 140 (17) Fin de la fonction de prud’hommes
 1 La fonction de prud’hommes prend fin, sous réserve de l’âge limite fixé par la loi sur l’organisation judiciaire, du 26 septembre 2010 (44) :
 a) lorsque le titulaire employeur ou salarié :
 1° a subi une condamnation criminelle ou correctionnelle pour des faits portant atteinte à la probité et à l’honneur,
-2° est tombé en faillite ou a été l’objet d’un acte de défaut de biens délivré dans des conditions portant atteinte à la probité et à l’honneur;
 
+2° est tombé en faillite ou a été l’objet d’un acte de défaut de biens délivré dans des conditions portant atteinte à la probité et à l’honneur;
 b) lorsque le titulaire employeur devient salarié ou inversement.
-2 Tout prud’homme qui tombe sous le coup des dispositions de l’alinéa 1 est tenu d’en aviser immédiatement le département de la sécurité et de l’économie (59).
-3 Le greffier des tribunaux de prud’hommes signale d’office et sans délai au département de la sécurité et de l’économie (59) les cas de fin de fonction dont il a connaissance.
+2 Tout prud’homme qui tombe sous le coup des dispositions de l’alinéa 1 est tenu d’en aviser immédiatement le département de la sécurité et de l’économie (60).
+3 Le greffier des tribunaux de prud’hommes signale d’office et sans délai au département de la sécurité et de l’économie (60) les cas de fin de fonction dont il a connaissance.
 4 Ce département informe aussitôt l’intéressé que sa fonction prend fin immédiatement.
 
 § 7(31) Cour des comptes
@@ -982,7 +983,6 @@ Election tacite
 Election complémentaire
 
 3 Si les signataires de la liste initiale ne font pas usage de leur droit de dépôt, ils perdent leur droit prioritaire et un scrutin a lieu selon la procédure qui règle les élections générales.
-
 4 Le délai de dépôt des candidatures est fixé par le règlement.
 Art. 165 Ordre de remplacement
 En cas de vacance, le candidat qui a obtenu le plus de suffrages après le dernier élu de la liste où la vacance s’est produite est élu en remplacement.
@@ -1053,9 +1053,10 @@ connaît la fausseté,
 4° valide sans droit un bulletin électronique, (38)
 5° signe pour un tiers une demande de vote par correspondance, sauf si ce tiers est incapable de la faire lui-même pour cause d’infirmité,
 6° vote plus d’une fois dans une même opération électorale;
-b) (9)
-c) concernant le bulletin :
+(9)
+b)
 
+c) concernant le bulletin :
 1° reproduit sans droit ou contrefait un bulletin,
 2° distribue ou fait distribuer un bulletin reproduit sans droit ou contrefait,
 3° détourne ou soustrait des bulletins ou en ajoute aux bulletins extraits de l’urne, (9)
@@ -1276,5 +1277,7 @@ a. : 53/4, 98, 103/5, 103/6, 105, § 4 de la section 2 du chap. II du titre II, 
 04.10.2013 30.11.2013
 58. n.t. : 29A/5
 29.11.2013 01.02.2014
-59. n.t. : rectification selon 7C/1, B 2 05 (4/1, 10/b, 12, 13/1a, 13/1b, 13/2, 45/3, 83A/1, 132/1, 132/2, 132/3, 135/1, 135/2, 140/2, 140/3)
+59. n. : 117/5
+23.01.2014 22.03.2014
+60. n.t. : rectification selon 7C/1, B 2 05 (4/1, 10/b, 12, 13/1a, 13/1b, 13/2, 45/3, 83A/1, 132/1, 132/2, 132/3, 135/1, 135/2, 140/2, 140/3)
 15.02.2014 15.02.2014
