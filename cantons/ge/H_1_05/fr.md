@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05"
 title: "Loi d’application de la législation fédérale sur la circulation routière"
 lang: "fr"
-version: "2014-02-15"
-source: "https://www.lexfind.ch/tolv/173912/fr"
+version: "2014-03-22"
+source: "https://www.lexfind.ch/tolv/173913/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31285"
 format: "pdf"
 ---
@@ -32,14 +32,15 @@ juin 1970, ainsi que de leurs dispositions d’exécution.
 Chapitre II Réglementation et restriction de la circulation
 Section 1 Généralités
 Art. 2 Autorité compétente
-1 Le département de l’environnement, des transports et de l’agriculture (25) (ci‑après : département) est compétent en matière de gestion de la circulation, notamment pour interdire,
+1 Le département de l’environnement, des transports et de l’agriculture (26) (ci‑après : département) est compétent en matière de gestion de la circulation, notamment pour interdire,
 restreindre ou régler la circulation sur certaines routes.
 2 La compétence de la police ou du Département fédéral de justice et police stipulée par la législation fédérale est réservée.
 
 Section 2 Réglementation locale du trafic
 Art. 3 (2) Principe
-Le placement de signaux de prescription ou de priorité ou d’autres signaux ayant un caractère de prescription pour une durée supérieure à 8 jours fait l’objet d’une réglementation locale
-du trafic dans les cas prévus par le droit fédéral.
+1 Le placement de signaux de prescription ou de priorité ou d’autres signaux ayant un caractère de prescription pour une durée supérieure à 8 jours fait l’objet d’une réglementation
+locale du trafic dans les cas prévus par le droit fédéral.
+2 Le canton fait fonctionner où et quand cela est possible, aux carrefours dotés de signalisation lumineuse, l’orange au clignotant. (25)
 Art. 4 (15) Enquête publique
 Publication
 
@@ -55,7 +56,7 @@ déclaration écrite.
 Art. 5 Préavis
 1 Les projets de réglementation locale du trafic sont soumis, à titre consultatif, au préavis des communes, des divers départements cantonaux et des organismes intéressés.
 2 En particulier, les interdictions ou restrictions importantes de circuler et de parquer dans des zones d’intense activité commerciale font l’objet d’un préavis du département de la
-sécurité et de l’économie(25).
+sécurité et de l’économie(26).
 Art. 6 Décision
 Toute réglementation locale du trafic adoptée par le département fait l’objet d’une décision publiée dans la Feuille d’avis officielle.
 Art. 6A (16) Recours
@@ -93,8 +94,8 @@ ouvrage à usage public. A titre exceptionnel, il est possible de compenser jusq
 5 La compensation intervient dans la mesure du possible de manière simultanée. A défaut, il en est tenu compte ultérieurement sur la base du recensement visé à l’article 7A, alinéa 2.
 Art. 7C (21) Taxes de parcage sur la voie publique
 1 Aux endroits où le parcage est de durée limitée, des parcomètres peuvent être installés pour contrôler la durée autorisée du stationnement des voitures automobiles.
-2 Le Conseil d’Etat fixe les modalités de perception ainsi que le tarif applicable en tenant compte du lieu, du type de parcage ou d’autres éléments. Le tarif ne peut pas excéder 2 F par
 
+2 Le Conseil d’Etat fixe les modalités de perception ainsi que le tarif applicable en tenant compte du lieu, du type de parcage ou d’autres éléments. Le tarif ne peut pas excéder 2 F par
 heure. Ce montant peut être adapté à l’évolution de l’indice genevois des prix à la consommation par règlement. (2)
 Art. 7D (21) Zones de parcage
 1 La réglementation locale du trafic peut prescrire des dispositions particulières concernant le parcage de véhicules des habitants d’un secteur ou de tout autre cercle déterminé
@@ -114,7 +115,7 @@ autorisés à utiliser les voies réservées aux bus munies du marquage TAXI, à
 
 Chapitre III Conducteurs et véhicules
 Art. 9 (17) Compétence
-Le département de la sécurité et de l’économie (25) prend toutes les décisions relatives aux conducteurs et aux véhicules que la législation fédérale ou le droit cantonal n'attribuent pas à
+Le département de la sécurité et de l’économie (26) prend toutes les décisions relatives aux conducteurs et aux véhicules que la législation fédérale ou le droit cantonal n'attribuent pas à
 une autre autorité.
 Art. 9A (8) Obligation de renseigner
 1 En cas d’infraction à la loi sur la circulation routière commise avec un véhicule immatriculé au nom d’une personne morale ou immatriculé sous l’adresse d’une entreprise à raison
@@ -152,14 +153,14 @@ Fondation des parkings
 infliger des amendes d’ordre, en matière de stationnement. (10)
 Coordination
 
-5 Une commission présidée par un représentant du département de la sécurité et de l’économie (25) et composée d’un responsable de chacun des corps d’agents habilités à infliger des
+5 Une commission présidée par un représentant du département de la sécurité et de l’économie (26) et composée d’un responsable de chacun des corps d’agents habilités à infliger des
 amendes d’ordre en matière de stationnement, est chargée de coordonner les interventions des agents concernés.(10)
 
 Chapitre V Organismes consultatifs
 Section 1 Groupe de travail interdépartemental
 Art. 13 Composition
-Le groupe de travail interdépartemental est composé de représentants désignés par les départements de l’environnement, des transports et de l’agriculture (25), de l’aménagement, du
-logement et de l’énergie(25) et de la sécurité et de l’économie (25), la Ville de Genève et les Transports publics genevois. Il peut s’adjoindre d’autres personnes, en particulier des
+Le groupe de travail interdépartemental est composé de représentants désignés par les départements de l’environnement, des transports et de l’agriculture (26), de l’aménagement, du
+logement et de l’énergie(26) et de la sécurité et de l’économie (26), la Ville de Genève et les Transports publics genevois. Il peut s’adjoindre d’autres personnes, en particulier des
 représentants d’autres communes.
 Art. 14 Rôle
 Le groupe de travail interdépartemental émet un préavis sur les projets de réglementation locale du trafic et des travaux d’aménagements routiers.
@@ -175,7 +176,8 @@ questions importantes intéressant le domaine de la circulation.
 Chapitre VI(16) Tribunal administratif de première instance(20)
 Art. 17(16) Compétence
 Le Tribunal administratif de première instance (20) est compétent pour statuer en première instance sur les recours portant sur les décisions prises par la direction générale des
-véhicules (25) en application de la loi fédérale sur la circulation routière, du 19 décembre 1958.
+véhicules (26) en application de la loi fédérale sur la circulation routière, du 19 décembre 1958.
+
 [Art. 18, 19] (6)
 
 Chapitre VII Disposition pénale
@@ -260,11 +262,13 @@ Entrée en vigueur
 03.09.2012
 04.03.2013
 04.10.2013
+24.01.2014
 15.02.2014
 
 03.09.2012
 04.03.2013
 30.11.2013
+22.03.2014
 15.02.2014
 
 Modifications et commentaire :
@@ -294,4 +298,5 @@ a. ad 10 : (autre date d’entrée en vigueur)
 22. n.t. : rectification selon 7C/1, B 2 05 (2/1, 9, 12/5, 13)
 23. n.t. : rectification selon 7C/1, B 2 05 (17)
 24. n. : 8A
-25. n.t. : rectification selon 7C/1, B 2 05 (2/1, 5/2, 9, 12/5, 13, 17)
+25. n. : 3/2
+26. n.t. : rectification selon 7C/1, B 2 05 (2/1, 5/2, 9, 12/5, 13, 17)
