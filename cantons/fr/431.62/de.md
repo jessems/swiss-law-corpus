@@ -1,25 +1,25 @@
 ---
 jurisdiction: "FR"
 number: "431.62"
-title: "Verordnung über die Aufnahmekapazität und den Eignungstest für die Studiengänge der Human- und Zahnmedizin an der Universität Freiburg im akademischen Jahr 2013/14"
+title: "Verordnung über die Aufnahmekapazität und den Eignungstest für die Studiengänge der Human- und Zahnmedizin an der Universität Freiburg im akademischen Jahr 2014/15"
 lang: "de"
-version: "2013-03-12"
-source: "https://www.lexfind.ch/tolv/19972/de"
+version: "2014-03-24"
+source: "https://www.lexfind.ch/tolv/19973/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4606"
 format: "pdf"
 ---
 
 431.62
 Verordnung
-vom 12. März 2013
+vom 24. März 2014
 
 über die Aufnahmekapazität und den Eignungstest für die
 Studiengänge der Human- und Zahnmedizin an der
-Universität Freiburg im akademischen Jahr 2013/14
+Universität Freiburg im akademischen Jahr 2014/15
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 19. November 1997 über die Universität;
 in Erwägung:
-Am 7. März 2013 hat die Schweizerische Universitätskonferenz (SUK)
+Am 14. März 2014 hat die Schweizerische Universitätskonferenz (SUK)
 aufgrund der Feststellung, dass die Aufnahmekapazitäten erneut bei weitem
 überschritten wurden und Umleitungen an andere Universitäten nicht
 ausreichten, ihre Empfehlung an die Universitätskantone Zürich, Bern,
@@ -30,8 +30,8 @@ Studierenden, dass sie ihr Studium an einer anderen Universität fortsetzen
 können, weil bekannterweise ein Grossteil der Studierenden das Studium an
 einer der deutschsprachigen Universitäten fortsetzt, die den Eignungstest
 eingeführt haben.
-Das Rektorat der Universität Freiburg hat in seiner Sitzung vom 22. Januar
-2013 zur Durchführung eines Eignungstests unter diesen Umständen positiv
+Das Rektorat der Universität Freiburg hat in seiner Sitzung vom 28. Januar
+2014 zur Durchführung eines Eignungstests unter diesen Umständen positiv
 Stellung genommen.
 Auf Antrag der Direktion für Erziehung, Kultur und Sport,
 
@@ -52,9 +52,9 @@ Universität, Aufnahmekapazität der Human- und Zahnmedizin – V
 
 Art. 2
 Aufnahmekapazität
-Für das akademische Jahr 2013/14 wurde die Aufnahmekapazität für das
+Für das akademische Jahr 2014/15 wurde die Aufnahmekapazität für das
 erste Studienjahr der Humanmedizin auf 103 Plätze und für das erste
-Studienjahr der Zahnmedizin auf 17 Plätze festgesetzt.
+Studienjahr der Zahnmedizin auf 14 Plätze festgesetzt.
 Art. 3
 
 Anmeldung zum Medizinstudium
@@ -79,13 +79,13 @@ Kostenbeteiligung
 1 Studienanwärterinnen und -anwärter müssen sich mit 200 Franken an den
 
 Kosten der Durchführung des Eignungstests beteiligen.
-2 Wer diesen Betrag nicht bis spätestens 21. Mai 2013 bei der
+2 Wer diesen Betrag nicht bis spätestens 20. Mai 2014 bei der
 Rektorenkonferenz der Schweizer Universitäten einbezahlt, wird nicht zum
 Eignungstest zugelassen. Die Anmeldung gilt als zurückgezogen.
 Art. 7
 Datum des Eignungstests
 Gemäss Entscheid der Schweizerischen Universitätskonferenz (SUK) wird
-der Eignungstest für das akademische Jahr 2013/14 am 5. Juli 2013
+der Eignungstest für das akademische Jahr 2014/15 am 4. Juli 2014
 durchgeführt.
 Art. 8
 
@@ -202,8 +202,8 @@ Art. 14
 
 Vorbehaltene Bestimmungen
 
-Die allgemeinen Zulassungsbedingungen der Universität Freiburg sowie
-die Bestimmungen über die Zulassung ausländischer Kandidatinnen und
+Die allgemeinen Zulassungsbedingungen der Universität Freiburg und die
+Bestimmungen über die Zulassung ausländischer Kandidatinnen und
 Kandidaten zum Medizinstudium an der Universität Freiburg bleiben
 vorbehalten.
 
@@ -223,9 +223,9 @@ Art. 16
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 13. März 2012 über die Aufnahmekapazität und den
+Die Verordnung vom 12. März 2013 über die Aufnahmekapazität und den
 Eignungstest für die Studiengänge der Human- und Zahnmedizin an der
-Universität Freiburg im akademischen Jahr 2012/13 (SGF 431.62) wird
+Universität Freiburg im akademischen Jahr 2013/14 (SGF 431.62) wird
 aufgehoben.
 Art. 17
 
