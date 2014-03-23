@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "761.30"
 title: "Arrêté d'exécution de l'ordonnance fédérale relative au transport des marchandises dangereuses par route"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/57164/fr"
+version: "2014-03-24"
+source: "https://www.lexfind.ch/tolv/226174/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10822"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ de l'ordonnance fédérale relative au transport
 des marchandises dangereuses par route
 
 Etat au
-er
-1 août 2013
+24 mars 2014
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'ordonnance du Conseil fédéral relative au transport des marchandises
@@ -48,51 +47,44 @@ Art. 34) En particulier, le service des automobiles et de la navigation est
 chargé:
 a) d'organiser le contrôle des véhicules et des citernes (art. 34, al. 3 et 4);
 b) de prévoir la formation et l'instruction des conducteurs (art. 16).
-Art. 45) 1Le service des ponts et chaussées, le service de l'énergie et de
-l'environnement et le service de la consommation et des affaires vétérinaires
+
 RLN XII 127
-1)
-RS 741.621
-2)
-Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+1) RS 741.621
+2) Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
-er
-26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
-3)
-Nouvelle teneur en application de l'A fixant les attributions et l'organisation des départements
-er
-et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
-4)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 er août 2013.
+3) Nouvelle teneur en application de l'A fixant les attributions et l'organisation des départements
+et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1 er août 2013.
+4) Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 1
 
 761.30
+Art. 45) 1Le service des ponts et chaussées, le service de l'énergie et de
+l'environnement et le service de la consommation et des affaires vétérinaires
 sont tenus de prêter leur concours lorsque les organes de police ou le service
 cantonal des automobiles le requiert et, si besoin est, de se rendre sur place.
 2
 
-Il en est de même des centres de secours intercommunaux dont le chef ou le
-personnel peuvent être mobilisés dans le cadre de l'article 18 de la loi sur la
-police du feu, du 28 mai 19626).
-Art. 57) Toute décision prise par le service des automobiles et de la
+Il en est de même des régions de défense et de secours dont le chef
+d'intervention ou le personnel peuvent être mobilisés.
+Art. 56) Toute décision prise par le service des automobiles et de la
 navigation en vertu de l'ordonnance peut faire l'objet d'un recours au
 département, puis au Tribunal cantonal conformément à la loi sur la procédure
 et la juridiction administratives.
 Art. 6 L'arrêté d'exécution de l'ordonnance fédérale relative au transport des
-marchandises dangereuses par route, du 13 février 19738) est abrogé.
+marchandises dangereuses par route, du 13 février 19737) est abrogé.
 Art. 7 Le présent arrêté, qui entre immédiatement en vigueur, sera publié
 dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
 5)
+
 6)
 7)
-8)
 
 2
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 22 février 2010 (FO 2010 N° 8)
-RSN 861.10
-er
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 22 février 2010 (FO 2010 N° 8) et R
+du 24 mars 2014 (RSN 861.100; FO 2014 N° 13) avec effet immédiat
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011
 RLN V 260
