@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "863.102"
 title: "Règlement d'exécution de la loi sur la préservation et l'assurance des bâtiments"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/53293/fr"
+version: "2014-03-24"
+source: "https://www.lexfind.ch/tolv/53294/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10024"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ de la loi sur la préservation et l'assurance
 des bâtiments (RLAB)
 
 Etat au
-er
-1 août 2013
+24 mars 2014
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la préservation et l'assurance des bâtiments (LAB), du 29 avril
@@ -51,68 +50,42 @@ incendie et
 éléments
 naturels
 
-Art. 3
+Art. 32) 1En matière de prévention, l'établissement est en charge de
+l'application des dispositions découlant de la loi sur la prévention et la défense
+contre les incendies et les éléments naturels ainsi que les secours (LPDIENS),
+du 27 juin 20123), et de ses dispositions d'exécution.
+2
 
-1
+Les mesures de prévention contre l'incendie et les éléments naturels, sujettes
+à subventions, ainsi que leur taux, sont définis dans le règlement de
+subvention spécifique de l'ECAP.
+3. Lutte contre les
+dommages
 
-En matière de prévention, l'établissement a notamment pour missions:
+Art. 44) 1En matière de lutte contre les dommages, l'établissement est en
+charge de l'application des dispositions découlant de la loi sur la prévention et
+la défense contre les incendies et les éléments naturels ainsi que les secours
+(LPDIENS), du 27 juin 2012, et de ses dispositions d'exécution.
+2
 
-a) d'élaborer des prescriptions cantonales en matière de prévention;
-b) de vérifier la conformité des installations de détection incendie et
-d'extinction automatique à l'issue des travaux de pose;
-c) de définir les normes techniques de ramonage;
-d) de contrôler les dossiers de construction et d'élaborer des préavis dans le
-cadre de la procédure d'octroi des permis de construire;
-e) de procéder, en collaboration avec le Conseil communal, aux visites
-d'inspection du respect des prescriptions de prévention incendie;
-f) d'informer les autorités communales, après constat, du non-respect des
-prescriptions de protection incendie;
-g) de procéder à des expertises en cas de litige, entre le propriétaire et
-l'autorité communale, portant sur l'exigence de mesures de prévention;
-h) de former et de conseiller les commissions de police du feu;
-i) de conseiller les professionnels de la construction et d'élaborer les
-recommandations à leur attention;
+Les objets et mesures subventionnés, ainsi que le taux et principes de
+subvention sont définis dans le règlement de subvention spécifique de l'ECAP.
+
 o
 
 FO 2003 N 93
 1)
 RSN 863.10
+2)
+Teneur selon R du 24 mars 2014 (RSN 861.100; FO 2014 N° 13) avec effet immédiat
+3)
+RSN 861.10
+4)
+Teneur selon R du 24 mars 2014 (RSN 861.100; FO 2014 N° 13) avec effet immédiat
 
 1
 
 863.102
-j) de collaborer sur le plan intercantonal en matière de prévention;
-k) de promouvoir et de subventionner des mesures de prévention, dans les
-limites fixées par la loi et selon les possibilités financières de
-l'établissement.
-2
-
-Les mesures de prévention contre l'incendie et les éléments naturels, sujettes
-à subventions, ainsi que leur taux, sont définis par arrêté du Conseil d'Etat, sur
-proposition de la Chambre d'assurance immobilière (ci-après: la Chambre).
-3. Lutte contre les
-dommages
-
-Art. 42) 1En matière de lutte contre les dommages, l'établissement a
-notamment pour mission:
-a) de participer aux orientations stratégiques organisationnelles, financières et
-techniques, relatives à la lutte contre les dommages;
-b) de participer à la définition des besoins en formation et en équipement des
-corps de sapeurs-pompiers;
-c) de donner des préavis et de procéder aux contrôles techniques portant sur
-la défense incendie lors de projets d'adduction d'eau;
-d) de contribuer au financement des corps de sapeurs-pompiers, dans les
-limites fixées par la loi et selon les possibilités financières de
-l'établissement;
-e) de participer aux décisions de renouvellement des véhicules lourds faisant
-l'objet de conventions avec les centres de secours et de gérer,
-administrativement et financièrement, lesdits véhicules.
-2
-
-Les objets subventionnés, le taux de subvention et les compétences
-décisionnelles sont définis par arrêté du Conseil d'Etat, sur proposition de la
-Chambre et du Département de la justice, de la sécurité et de la culture.
-
 CHAPITRE II
 Organisation
 Membres de la
@@ -141,23 +114,10 @@ Statut du
 personnel
 
 Art. 7 Le Conseil d'Etat détermine, par arrêté, dans quelle mesure les
-dispositions de la loi sur le statut de la fonction publique, du 28 juin 19953), et
+dispositions de la loi sur le statut de la fonction publique, du 28 juin 19955), et
 de ses dispositions d'exécution, s'appliquent aux membres de la direction et du
 personnel de l'établissement.
 
-2)
-
-3)
-
-2
-
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
-RSN 152.510
-
-863.102
 Signature
 
 Art. 8 La Chambre définit les compétences de la direction et du personnel en
@@ -201,6 +161,13 @@ de laboratoire etc.;
 b) les bâtiments d'une valeur d'assurance inférieure à 5000 francs, pour autant
 qu'ils puissent être assurés avec le bâtiment principal.
 
+5)
+
+2
+
+RSN 152.510
+
+863.102
 3. Risques
 
 Art. 12 Les risques couverts sont limités à ceux relatifs à l'incendie et aux
@@ -238,9 +205,6 @@ défense contre les dommages.
 Elle peut être dénoncée par l'établissement ou le propriétaire à la suite d'un
 sinistre ou à son échéance.
 
-3
-
-863.102
 CHAPITRE IV
 Valeurs d'assurance
 Valeur à neuf:
@@ -295,6 +259,9 @@ vétuste ou mal entretenu et qu'il a perdu dans son ensemble plus de 30%
 de sa valeur à neuf;
 b) est particulièrement exposé aux risques dus aux éléments naturels, de par
 son état d'entretien ou son emplacement;
+3
+
+863.102
 c) n'est pas construit dans les règles de l'art et que cet état contribue à
 accroître les risques incendie ou éléments naturels.
 Valeur convenue:
@@ -321,10 +288,6 @@ Art. 21 1Une valeur convenue, inférieure à la valeur à neuf, peut être reten
 si l'assuré a de bonnes raisons de décider qu'en cas de sinistre, tout en
 conservant l'affectation du bâtiment, il ne le reconstruira pas tel qu'il était avant
 le sinistre.
-
-4
-
-863.102
 2
 
 En principe, cette valeur ne peut pas être inférieure à la moitié de la valeur à
@@ -380,6 +343,9 @@ La valeur de l’assurance provisoire est égale aux 60% de la valeur estimée
 des travaux apportant une plus-value au bâtiment; l'assurance de base du
 bâtiment est en principe maintenue durant les travaux, sous réserve de la
 désaffectation de celui-ci.
+4
+
+863.102
 3
 
 Si le bâtiment est désaffecté pour permettre la réalisation des transformations,
@@ -409,9 +375,6 @@ a) les valeurs d'assurance des bâtiments dépréciés de plus de 60% par
 rapport à la valeur à neuf;
 b) les valeurs provisoires, sous réserve de celles concernant des bâtiments
 dont la construction dure plus de 2 ans;
-5
-
-863.102
 c) les valeurs de démolition.
 
 CHAPITRE V
@@ -449,19 +412,24 @@ d'assurance
 propriétaire, la date de la visite d’estimation du bâtiment, puis déterminera la
 
 valeur d’assurance.
-4. Petits bâtiments Art. 30 Les transformations réputées importantes, effectuées sur de petits
+4. Petits bâtiments Art. 30
 ou annexes
-bâtiments ou annexes au bâtiment principal et dont la valeur est inférieure à
 
+Les transformations réputées importantes, effectuées sur de petits
+bâtiments ou annexes au bâtiment principal et dont la valeur est inférieure à
 20.000 francs, sont annoncées à la fin des travaux, selon la procédure décrite
 à l’article 32.
+
 5. Valeur
 Art. 31 Si la valeur d’assurance provisoire a été notoirement sous-estimée du
-provisoire sous- fait des indications fournies par le propriétaire, les articles 57, alinéa 2, et 90,
+provisoire sousfait des indications fournies par le propriétaire, les articles 57, alinéa 2, et 90,
 estimée
 
 lettre h, LAB sont réservés.
 
+5
+
+863.102
 Transformations
 de peu
 d'importance
@@ -490,10 +458,6 @@ risques ou la valeur d’assurance.
 A la réception de l’annonce, l’établissement fixera, d’entente avec le
 propriétaire, la date de la visite d’estimation du bâtiment, puis déterminera la
 nouvelle valeur d’assurance.
-
-6
-
-863.102
 3
 
 Il modifiera, le cas échéant, la classification du risque lié à la construction, le
@@ -551,12 +515,15 @@ définitive:
 1. Principe et
 valeur à neuf
 
+6
+
 Art. 37 1La notification est faite à l'assuré par l'envoi de la police d'assurance
 et du récapitulatif du procès-verbal d'estimation.
 2
 
 Ces documents renseignent notamment sur:
 
+863.102
 a) le volume et la valeur d'assurance à neuf du bâtiment;
 b) les objets et installations particuliers compris et non compris dans
 l'assurance;
@@ -571,10 +538,6 @@ e) la mention des mesures préventives équipant le bâtiment ou des risques
 accrus, que ce soit incendie ou éléments naturels;
 f) les motifs de modification des classes de risque, des risques accrus et des
 réductions de risques;
-
-7
-
-863.102
 g) la date de l'estimation et la date d'entrée en vigueur de l'assurance si cette
 dernière est différente de la date d'estimation.
 3
@@ -626,6 +589,9 @@ d'assurance contre l'incendie (AEAI).
 
 Un système porteur par piliers est considéré comme un mur en surface pleine.
 
+7
+
+863.102
 4
 
 N'influencent pas la classification:
@@ -644,10 +610,6 @@ cumulativement aux critères suivants:
 couche supérieure de la toiture exécutée en matériaux 100%
 incombustibles: tuiles, plaques fibrociment (éternit ou similaire), ardoises,
 métal, dalles de béton, dallettes ciment, gravier, etc.
-
-8
-
-863.102
 2. Structures verticales et horizontales; escaliers et façades:
 a) structures porteuses verticales et horizontales, escaliers, ainsi que
 façades, construits en matériaux incombustibles de résistance au feu
@@ -665,6 +627,7 @@ combles, même partiel (galerie, mezzanine, tour, etc.);
 c) il est admis que les escaliers desservant les deux derniers niveaux, y
 compris le comble, soient en exécution combustible ou sans résistance
 au feu.
+
 3. Bâtiments
 massifs avec
 solivage
@@ -689,8 +652,12 @@ type "Sprinkler".
 4. Bâtiments non
 massifs
 
+8
+
 Art. 44 Sont considérés comme "non massifs" les bâtiments qui répondent à
 l'un des critères suivants:
+
+863.102
 1. Couverture:
 exécutée en matériaux combustibles: bardeaux canadiens, tavillons,
 étanchéité monocouche ou multicouche non protégée par du gravier ou des
@@ -705,9 +672,6 @@ résistance au feu d'au moins 30 minutes.
 structures construites en matériaux combustibles (sans revêtement
 incombustible de résistance au feu d'au moins 30 minutes) pour plus de 4/5
 de l'ensemble.
-9
-
-863.102
 5. Bâtiments
 mixtes
 
@@ -760,9 +724,12 @@ moyenne), ou des risques liés aux usagers, par exemple: résidence
 secondaire, école professionnelle, laboratoire non industriel, internat, hôpital,
 home, colonie de vacances, théâtre, cinéma, salle polyvalente, commerce
 (grande surface), dépôt de produits peu combustibles, station d'épuration des
+
+9
+
+863.102
 eaux, atelier de réparation de véhicules sans station d'essence, artisanat et
 industrie sans risque particulier, etc.
-
 4. Risque C
 
 Art. 50 Constitue un risque C le bâtiment dont l'affectation présente des
@@ -782,9 +749,6 @@ charpenterie-scierie ouverte, fonderie, traitement des déchets, trempe,
 galvanoplastie, traitement de surfaces, stockage de munitions, d'explosifs ou
 d'engins pyrotechniques, etc.
 
-10
-
-863.102
 Bâtiments à
 usages multiples
 
@@ -828,13 +792,23 @@ durant le délai accordé pour la mise en conformité ou pour la mise en place
 des mesures visant à réduire les risques; l'article 19 LAB est réservé.
 Risques réduits
 
-Art. 54 1Sont considérées comme facteurs de réduction des risques, les
+Art. 546) 1Sont considérés comme facteurs de réduction de risque, les
 mesures suivantes:
 a) paratonnerres;
+6)
+
+10
+
+Teneur selon R du 24 mars 2014 (RSN 861.100; FO 2014 N° 13) avec effet immédiat
+
+863.102
 b) détections automatiques totales, le cas échéant partielles, reliées à une
 centrale d'alarme;
 c) systèmes d'extinction "Spinkler" automatique totale, le cas échéant partielle,
-reliés à une centrale d'alarme.
+reliés à une centrale d'alarme;
+d) les services de défense contre les incendies et de secours d'entreprises
+pour autant que leur effectif et leur équipement respectent les normes
+minimales fixées par l’ECAP.
 2
 
 Les réductions de primes, dues aux mesures de prévention, sont calculées
@@ -849,10 +823,6 @@ Tarif
 Art. 55 Le règlement tarifaire, établi par la Chambre, détermine:
 a) le taux de la prime de base;
 b) les taux de prime de risque pour chaque classe de risques;
-
-11
-
-863.102
 c) le taux de la contribution pour la prévention et la défense contre les
 dommages;
 d) les taux de majoration de la prime de risque pour les risques accrus, ainsi
@@ -866,6 +836,7 @@ g) le montant minimum de la facturation annuelle;
 h) la limite inférieure des restitutions et facturations complémentaires;
 i) l’éventuelle participation au résultat accordée aux assurés;
 j) les taux de prime et les conditions de l'assurance facultative.
+
 Garanties
 
 Art. 56 Les primes impayées peuvent être garanties par une hypothèque
@@ -893,6 +864,9 @@ volontaire
 Art. 59 L'établissement peut, à titre exceptionnel et de cas en cas, convenir
 avec l'assuré d'une franchise volontaire, supérieure à la franchise obligatoire.
 
+11
+
+863.102
 CHAPITRE VIII
 Risques couverts et non couverts
 Généralités
@@ -924,9 +898,6 @@ accidentelle en l’absence de flamme sont couverts.
 
 Les dommages dus aux fumées résultant de la manipulation accidentelle ou
 au stockage incompatible de produits chimiques ne sont pas couverts.
-12
-
-863.102
 3. Explosions
 
 Art. 63 Les dommages causés par le souffle d’une explosion sont couverts,
@@ -972,6 +943,10 @@ alentours.
 
 Si la force du vent n’a pas pu être déterminée à l’endroit des dégâts
 annoncés, il appartient à l’assuré de démontrer que des dégâts sont survenus
+
+12
+
+863.102
 dans le voisinage, à des bâtiments en parfait état ou à d’autres objets
 présentant une résistance comparable.
 3
@@ -1009,9 +984,6 @@ parties du sol qui s'écroulent ou se déplacent sous l'effet des forces naturel
 à l'exclusion des chutes de pierres qui se produisent périodiquement sur un
 terrain en pente ou une paroi de rocher.
 
-13
-
-863.102
 6. Risques
 éléments
 naturels non
@@ -1054,6 +1026,9 @@ disponibilités financières de ce dernier, les dommages causés par les
 tremblements de terre peuvent être partiellement indemnisés, sans aucune
 obligation de l'établissement.
 
+13
+
+863.102
 CHAPITRE IX
 Procédure d'estimation des dommages
 Annonce du
@@ -1086,10 +1061,6 @@ inférieure à 1500 francs.
 Sur la base de la déclaration de sinistre accompagnée, le cas échéant, de
 devis, l’établissement peut autoriser le propriétaire à faire procéder aux
 réparations, sans visite préalable.
-
-14
-
-863.102
 Dommage en
 cours de
 construction ou de
@@ -1140,6 +1111,10 @@ ceux-ci soient effectivement ou non réutilisés.
 
 Toutefois, lorsqu’il apparaît évident que la valeur d’assurance a été sur- ou
 sous- évaluée par une erreur d’appréciation des experts, l’estimation définitive
+
+14
+
+863.102
 du dommage s’appuie sur la valeur d'assurance corrigée et, de plus, sur les
 devis de reconstruction; l'article 57, alinéa 1, LAB est réservé.
 b) En cas de nonreconstruction
@@ -1175,10 +1150,6 @@ L'estimation du dommage qui est établie sur la base de la valeur vénale
 prendra en compte la déduction de la valeur des restes; cette dernière est
 réduite dans la même proportion que celle établie entre la valeur d'assurance
 et la valeur vénale.
-
-15
-
-863.102
 2. Dommage
 partiel:
 a) de peu
@@ -1223,6 +1194,9 @@ Art. 82 Les indemnités forfaitaires versées conformément à l'article 63, ali
 3, LAB seront prises en compte, en cas de sinistre ultérieur, sur une période
 de 10 ans.
 
+15
+
+863.102
 Notification de
 l'expertise du
 sinistre
@@ -1255,9 +1229,6 @@ Art. 85 Au cas où la construction ou la transformation importante n'a pas été
 annoncée avant le début des travaux, l'indemnité peut être réduite,
 conformément à l'article 90, lettre h, LAB.
 
-16
-
-863.102
 Dommage total:
 1. Principe
 
@@ -1300,6 +1271,10 @@ b) 30% en cas d'augmentation de plus de 25% du volume de la construction,
 accompagnée d'un changement d'emplacement, pour autant que le nouvel
 emplacement soit sur le même fonds; à défaut, l'indemnité est calculée sur
 la base de la valeur vénale;
+
+16
+
+863.102
 c) 20% en cas de changement d'emplacement, pour autant que le nouvel
 emplacement soit sur le même fonds; à défaut, l'indemnité est calculée sur
 la base de la valeur vénale.
@@ -1328,18 +1303,11 @@ Art. 90 Par reconstruction empêchée, on entend notamment l’impossibilité
 de reconstruire dans une zone classée inconstructible ou sur une parcelle
 frappée d’alignement.
 
-6. Changement de Art. 91
+6. Changement de Art. 91 1En cas de vente du bâtiment avant sa reconstruction, aucune
 propriétaire
-
-1
-
-En cas de vente du bâtiment avant sa reconstruction, aucune
 indemnité n'est due au nouveau propriétaire, sous réserve des successeurs
+
 légaux en vertu du droit de la famille ou du droit de succession, d'une part, des
-
-17
-
-863.102
 personnes qui possédaient un titre légal donnant droit à l'acquisition du
 bâtiment au moment du sinistre, d'autre part.
 2
@@ -1376,6 +1344,10 @@ l'établissement et le propriétaire conviendront d'une indemnité équitable.
 Les travaux de mise en conformité aux normes, comme par exemple celles
 relatives aux installations électriques, entrepris au-delà des parties sinistrées,
 ne sont pas indemnisés.
+
+17
+
+863.102
 Indemnités
 supplémentaires:
 1. Paiement
@@ -1421,10 +1393,6 @@ de l'article 98, alinéa 1, du présent règlement.
 Une franchise de 300 francs est mise à charge des assurés, tant pour les
 sinistres feu qu'éléments naturels; les franchises contractuelles supérieures à
 ce montant sont réservées.
-
-18
-
-863.102
 2. Retenue
 
 Art. 97 1Les versements de l'indemnité font l'objet d'une retenue devant
@@ -1462,8 +1430,12 @@ maximum 5%.
 b) Bâtiment non
 hypothéqué
 
+18
+
 Art. 99 1En principe, le premier acompte est versé sur présentation des
 factures à payer.
+
+863.102
 2
 
 Le calcul des intérêts, portant sur le montant dû en cas de non-reconstruction,
@@ -1496,10 +1468,6 @@ des réserves aux risques couverts.
 
 Elle définit le plan stratégique d'allocation des actifs en fonction de l'évolution
 des marchés financiers.
-
-19
-
-863.102
 3
 
 La part des placements en liquidités et revenus fixes, ainsi que celle des
@@ -1547,23 +1515,31 @@ Abrogation
 
 Art. 106 Sont abrogés:
 a) le règlement concernant l'évaluation des bâtiments et l'estimation des
-sinistres, du 29 avril 19584);
-b) l'arrêté concernant la valeur d'assurance, du 20 décembre 19995);
+sinistres, du 29 avril 19587);
+b) l'arrêté concernant la valeur d'assurance, du 20 décembre 19998);
+7)
+8)
+
+RLN II 702
+FO 1999 N° 100
+
+19
+
+863.102
 c) l'arrêté introduisant l'indexation périodique des sommes d'assurance des
-bâtiments, du 24 novembre 19936);
+bâtiments, du 24 novembre 19939);
 d) l'arrêté portant approbation de la décision de la Chambre d'assurance fixant
 à 75% de la somme assurée le taux maximum de l'assurance
-supplémentaire, du 21 décembre 19457);
+supplémentaire, du 21 décembre 194510);
 e) l'arrêté approuvant la décision de l'Etablissement cantonal d'assurance
 immobilière de relever le montant des indemnités versées aux membres
-des commissions d'expertises, du 24 janvier 20018);
+des commissions d'expertises, du 24 janvier 200111);
 f) l'arrêté approuvant une décision de l'Etablissement cantonal d'assurance
 immobilière contre l'incendie de relever le montant de la finance de
-perception des primes d'assurance, du 26 novembre 19849);
+perception des primes d'assurance, du 26 novembre 198412);
 g) l'arrêté approuvant une décision de la Chambre d'assurance fixant le taux
 des indemnités versées aux membres de ladite Chambre, du 15 avril
-199210).
-
+199213).
 Entrée en vigueur
 et publication
 
@@ -1577,21 +1553,18 @@ Le présent règlement entre en vigueur le 1er janvier 2004.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
-4)
 
-RLN II 702
-FO 1999 N° 100
-6)
-FO 1993 N° 93
-7)
-RLN II 89
-8)
-FO 2001 N° 23
 9)
+
+FO 1993 N° 93
+RLN II 89
+11)
+FO 2001 N° 23
+12)
 RLN X 413
-10)
+13)
 RLN XVI 353
-5)
+10)
 
 20
 
