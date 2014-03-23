@@ -1,30 +1,44 @@
 ---
 jurisdiction: "ZH"
 number: "701.1"
-title: "Beschluss des Kantonsrates über die Revision des kantonalen Richtplans"
+title: "Beschluss des Kantonsrates über die Festsetzung des revidierten kantonalen Richtplans"
 lang: "de"
-version: "1995-01-31"
-source: "https://www.lexfind.ch/tolv/129514/de"
+version: "2014-03-24"
+source: "https://www.lexfind.ch/tolv/129520/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23051"
 format: "pdf"
 ---
 
 701.1
 Beschluss des Kantonsrates
-über die Revision des kantonalen Richtplans
-(vom 31. Januar 1995)1
-Der Kantonsrat,
-nach Einsichtnahme in einen Antrag des Regierungsrates und der
-Raumplanungskommission,
-beschliesst:
-I. Der kantonale Richtplan wird neu festgesetzt.
-II. Veröffentlichung im Amtsblatt und in der Gesetzessammlung.
-III. Mitteilung an den Regierungsrat zum Vollzug.
+über die Festsetzung des revidierten
+kantonalen Richtplans
+(vom 18. März 2014)
+Der Richtplan wird weder in der Offiziellen Gesetzessammlung (OS)
+noch in der Loseblattsammlung (LS) veröffentlicht.
+Er kann eingesehen werden unter www.richtplan.zh.ch.
 
-1
+Fundstellen in der Offiziellen Gesetzessammlung:
+OS 69, 209 und OS 69, 210
+Änderungen:
+Beschluss des Kantonsrates über die Teilrevision
+des kantonalen Richtplans (Kapitel 4 Verkehr,
+Groberschliessungsstrasse für öffentliche Bauten
+und Anlagen sowie Glattalbahn und Kapitel 6
+öffentliche Bauten und Anlagen, Gebietsplanung
+Nationaler Innovationspark, Hubstandort Dübendorf
+sowie Heliport mit Bundesbasis, Wangen-Brüttisellen)
+vom 29. Juni 2015
+Beschluss des Kantonsrates über die Teilrevision
+des kantonalen Richtplans (Kapitel 6.3 öffentliche
+Bauten und Anlagen – Bildung und Forschung,
+Eintrag Universität Zürich-Zentrum, Ersatzneubau
+Plattenstrasse 14–22) vom 24. August 2015
 
-OS 53, 111.
+1. 7. 17 - 97
 
-X. X. 03 - xx
+OS 72, 181
+
+OS 72, 182
 
 1
