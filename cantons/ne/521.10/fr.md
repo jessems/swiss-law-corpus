@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "521.10"
 title: "Règlement d'exécution de la loi d'application de la législation fédérale sur la protection de la population et sur la protection civile"
 lang: "fr"
-version: "2014-02-17"
-source: "https://www.lexfind.ch/tolv/54028/fr"
+version: "2014-03-24"
+source: "https://www.lexfind.ch/tolv/54030/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10159"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de la loi d'application de la législation fédérale sur la
 protection de la population et sur la protection civile
 
 Etat au
-17 février 2014
+24 mars 2014
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi d'application de la législation fédérale sur la protection de la population
@@ -84,22 +84,14 @@ Section 1: Organisation de protection civile (OPC)
 Divisions
 territoriales
 
-Art. 24 Le canton de Neuchâtel comprend 6 organisations de protection civile
-(OPC) dont les limites territoriales correspondent à celles des centres de
-secours, à savoir:
-–
-–
-–
-–
-–
-–
-
-OPC Littoral centre;
-OPC Entre-deux-Lacs;
-OPC Littoral ouest;
-OPC Val-de-Travers;
-OPC Val-de-Ruz;
-OPC Montagnes neuchâteloises.
+Art. 247) Le canton de Neuchâtel comprend 6 organisations de protection
+civile (OPC), à savoir:
+a) OPC Littoral centre;
+b) OPC Entre-deux-Lacs;
+c) OPC Littoral ouest;
+d) OPC Val-de-Travers;
+e) OPC Val-de-Ruz;
+f) OPC Montagnes neuchâteloises.
 
 Domaines
 d'activité
@@ -143,20 +135,22 @@ Elles diffusent l'alarme à la population et les consignes sur le comportement �
 adopter; elles assurent l'information à la population.
 c) autres devoirs
 
-Art. 28 1Chaque OPC est tenue d'appuyer les autres organisations partenaires
-mentionnées à l'article 8 de la loi, notamment en cas de situation d'urgence et
-de catastrophe.
+Art. 28 1Chaque OPC est tenue d'appuyer les autres organisations
+partenaires mentionnées à l'article 8 de la loi, notamment en cas de situation
+d'urgence et de catastrophe.
 2
 
 Elles encadrent les sans-abri et les personnes en quête de protection et
 assument les engagements nécessaires au profit de la communauté.
 5)
 6)
+7)
 
 2
 
 Abrogés par A du 17 février 2014 (RSN 521.16; FO 2014 N° 8) avec effet immédiat
 Abrogés par A du 17 février 2014 (RSN 521.16; FO 2014 N° 8) avec effet immédiat
+Teneur selon R du 24 mars 2014 (RSN 861.100; FO 2014 N° 13) avec effet immédiat
 
 521.10
 3
@@ -533,7 +527,7 @@ selon les mêmes critères retenus par la Confédération.
 Section 7: Contribution de remplacement
 Principe
 
-Art. 597) 1Le montant de la contribution de remplacement est de 800 francs
+Art. 598) 1Le montant de la contribution de remplacement est de 800 francs
 par place protégée.
 2La
 
@@ -543,14 +537,14 @@ Obligations du
 canton et des
 communes
 
-Art. 608) 1Le canton est tenu de gérer un compte exclusivement libellé et
+Art. 609) 1Le canton est tenu de gérer un compte exclusivement libellé et
 réservé à l'encaissement des contributions de remplacement.
 2Les
 
 communes doivent obtenir l'autorisation du service avant d'utiliser les
 contributions de remplacement encaissées jusqu'au 31 décembre 2011 selon
 l'article 33 de la loi cantonale.
-Utilisation spéciale Art. 619)
+Utilisation spéciale Art. 6110)
 
 Lorsque les exigences mentionnées à l'article 33 de la loi cantonale
 sont satisfaites, le service est compétent pour autoriser les communes à
@@ -565,17 +559,17 @@ Art. 62 Si la construction ultérieure d'un abri initialement prévu ou si son
 adaptation aux prescriptions entraîne des dépenses disproportionnées pour le
 propriétaire, le département peut l'astreindre à verser une contribution de
 
-7)
 8)
+
+er
+
+Teneur selon A du 21 décembre 2011 (FO 2011 N° 51) avec effet au 1 janvier 2012
+er
+Teneur selon A du 21 décembre 2011 (FO 2011 N° 51) avec effet au 1 janvier 2012
+10)
+er
+Teneur selon A du 21 décembre 2011 (FO 2011 N° 51) avec effet au 1 janvier 2012
 9)
-
-er
-
-Teneur selon A du 21 décembre 2011 (FO 2011 N° 51) avec effet au 1 janvier 2012
-er
-Teneur selon A du 21 décembre 2011 (FO 2011 N° 51) avec effet au 1 janvier 2012
-er
-Teneur selon A du 21 décembre 2011 (FO 2011 N° 51) avec effet au 1 janvier 2012
 
 7
 
@@ -595,7 +589,7 @@ temps que la demande de sanction préalable ou définitive.
 Le Conseil communal transmet le dossier au service de l'aménagement du
 territoire ainsi que son préavis, dans les délais et selon la procédure définie
 par le règlement d'exécution de la loi sur les constructions, du 16 octobre
-199610).
+199611).
 3
 
 Le service de l'aménagement du territoire se charge de mettre le dossier en
@@ -633,7 +627,7 @@ Communes
 autonomes
 
 Art. 65 Pour les communes qui disposent de moyens de contrôle suffisants
-au sens de la loi cantonale sur les constructions, du 25 mars 199611), leur
+au sens de la loi cantonale sur les constructions, du 25 mars 199612), leur
 service d'urbanisme agit en lieu et place du service de l'aménagement du
 territoire.
 
@@ -641,7 +635,7 @@ Emoluments
 
 Art. 66 1Le service fixe les émoluments dus dans le cas prévu à l'article 64 du
 présent règlement, conformément à l'article 3 de l'arrêté d'exécution de la loi
-concernant les émoluments, du 7 janvier 192112).
+concernant les émoluments, du 7 janvier 192113).
 2
 
 Les contrôles subséquents de conformité des abris privés sont aussi sujets à
@@ -653,13 +647,13 @@ Art. 67 Aucun permis de construire ne peut être délivré en vertu de la loi
 cantonale sur les constructions, du 25 mars 1996, avant que la procédure fixée
 aux articles 63 et 64 du présent règlement ait été respectée.
 
-10)
+11)
 
 RSN 720.1
 RSN 720.0
-12)
+13)
 RSN 152.150.10
-11)
+12)
 
 8
 
@@ -732,9 +726,9 @@ abrogées
 
 Art. 77 Sont abrogés dès l'entrée en vigueur du présent arrêté:
 a) l'arrêté d'application de la loi d'exécution de la législation fédérale sur la
-protection civile, du 22 janvier 199713);
+protection civile, du 22 janvier 199714);
 
-13)
+14)
 
 FO 1997 N° 8
 
@@ -743,10 +737,10 @@ FO 1997 N° 8
 521.10
 b) l'arrêté concernant le regroupement des communes et les formations
 d'intervention de la protection civile en cas d'urgence, du 14 décembre
-199814);
+199815);
 c) l'arrêté relatif à la création d'une organisation d'intervention et de conduite
 en cas de catastrophe et dans des situations extraordinaires, du 30
-novembre 199815).
+novembre 199816).
 Entrée en vigueur
 et publication
 
@@ -757,8 +751,8 @@ entre en vigueur le 1er juin 2005.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-14)
 15)
+16)
 
 10
 
