@@ -3,32 +3,31 @@ jurisdiction: "NE"
 number: "861.106"
 title: "Arrêté concernant les mesures temporaires à prendre en cas de sécheresse pour prévenir les incendies"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/63265/fr"
+version: "2014-03-24"
+source: "https://www.lexfind.ch/tolv/63268/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12057"
 format: "pdf"
 ---
 
 861.106
-
+26
 septembre
 2007
 
 Arrêté
-concernant les mesures temporaires à prendre
-en cas de sécheresse pour prévenir les incendies
+concernant les mesures temporaires à prendre en cas de
+sécheresse pour prévenir les incendies
 
 Etat au
-er
-1 août 2013
+24 mars 2014
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 5, alinéa 1, lettre b, et 69, alinéa 2, de la Constitution de la
 République et Canton de Neuchâtel, du 24 septembre 20001);
 vu la loi d’application de la législation fédérale sur la protection de la population
 et sur la protection civile, du 28 septembre 20042), spécialement l’article 7:
-vu la loi sur la police du feu (LPF), du 7 février 19963), spécialement les articles
-1, 3, 4, alinéa 1 , 7, alinéas 1 et 2, 13, alinéa 1, et 14;
+vu la loi sur la prévention et la défense contre les incendies et les éléments
+naturels, ainsi que les secours (LPDIENS), du 27 juin 20123);
 vu la loi cantonale sur les forêts, du 6 février 19964), spécialement l’article 28,
 alinéa 3;
 sur la proposition des conseillers d'Etat, chefs, respectivement du Département
@@ -56,8 +55,9 @@ département.
 
 Il est notamment chargé de coordonner l’information, les contacts et la
 collaboration avec les autres services cantonaux intéressés, spécialement la
-police neuchâteloise (PNE), le service des forêts (SCFO) et le service de
-l’agriculture (SAGR), ainsi qu’avec les centres de secours.
+police neuchâteloise (PNE), le service de la faune, des forêts et de la nature
+(SFFN) et le service de l’agriculture (SAGR), ainsi qu’avec l'Etablissement
+cantonal d'assurance et de prévention.
 Mesures
 
 Art. 3 En fonction de la durée et de l’importance de la sécheresse et du
@@ -72,14 +72,12 @@ RSN 101
 2)
 RSN 521.1
 3)
-RSN 861.10
+RSN 861.10. Teneur selon R du 24 mars 2014 (RSN 861.100; FO 2014 N° 13) avec effet
+immédiat
 4)
 RSN 921.1
 5)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+Teneur selon R du 24 mars 2014 (RSN 861.100; FO 2014 N° 13) avec effet immédiat
 
 1
 
