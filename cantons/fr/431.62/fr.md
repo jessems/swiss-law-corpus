@@ -1,35 +1,35 @@
 ---
 jurisdiction: "FR"
 number: "431.62"
-title: "Verordnung über die Aufnahmekapazität und den Eignungstest für die Studiengänge der Human- und Zahnmedizin an der Universität Freiburg im akademischen Jahr 2013/14"
+title: "Verordnung über die Aufnahmekapazität und den Eignungstest für die Studiengänge der Human- und Zahnmedizin an der Universität Freiburg im akademischen Jahr 2014/15"
 lang: "fr"
-version: "2013-03-12"
-source: "https://www.lexfind.ch/tolv/19972/fr"
+version: "2014-03-24"
+source: "https://www.lexfind.ch/tolv/19973/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4606"
 format: "pdf"
 ---
 
 431.62
 Ordonnance
-du 12 mars 2013
+du 24 mars 2014
 
 concernant la capacité d’accueil et le test d’aptitudes pour
 les voies d’études de médecine humaine et dentaire à
-l’Université de Fribourg pour l’année académique 2013/14
+l’Université de Fribourg pour l’année académique 2014/15
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi du 19 novembre 1997 sur l’Université ;
 Considérant :
-Le 7 mars 2013, la Conférence universitaire suisse, après avoir constaté que
-les capacités d’accueil étaient une nouvelle fois largement dépassées et que
-des transferts d’une université à l’autre ne parvenaient pas à résoudre les
-problèmes posés, a renouvelé sa recommandation aux cantons
+Le 14 mars 2014, la Conférence universitaire suisse, après avoir constaté
+que les capacités d’accueil étaient une nouvelle fois largement dépassées et
+que des transferts d’une université à l’autre ne parvenaient pas à résoudre
+les problèmes posés, a renouvelé sa recommandation aux cantons
 universitaires de Zurich, Berne, Bâle et Fribourg de procéder au test
 d’aptitudes pour les études de médecine humaine et dentaire.
 Procéder au test d’aptitudes à Fribourg assure aux étudiants et étudiantes la
 possibilité de poursuivre leurs études dans une autre université, étant donné
 qu’une grande partie d’entre eux continuent leurs études dans l’une des
 universités alémaniques qui ont introduit le test d’aptitudes.
-Le Rectorat de l’Université de Fribourg, en sa séance du 22 janvier 2013, a
+Le Rectorat de l’Université de Fribourg, en sa séance du 28 janvier 2014, a
 préavisé favorablement le recours au test d’aptitudes dans ces conditions.
 Sur la proposition de la Direction de l’instruction publique, de la culture et
 du sport,
@@ -41,8 +41,8 @@ La présente ordonnance règle la limitation de l’accès aux voies d’études
 médecine humaine et dentaire par le biais d’un test d’aptitudes.
 Art. 2
 Capacité d’accueil
-Pour l’année académique 2013/14, la capacité d’accueil a été fixée à 103
-places pour la première année d’études de médecine humaine et à 17 places
+Pour l’année académique 2014/15, la capacité d’accueil a été fixée à 103
+places pour la première année d’études de médecine humaine et à 14 places
 pour la première année d’études de médecine dentaire.
 1
 
@@ -71,14 +71,14 @@ Art. 6
 Participation aux frais
 1 Les candidats et candidates doivent s’acquitter d’une participation de 200
 francs aux frais liés au déroulement du test d’aptitudes.
-2 Toute personne n’ayant pas versé ce montant jusqu’au 21 mai 2013 au
+2 Toute personne n’ayant pas versé ce montant jusqu’au 20 mai 2014 au
 plus tard à la Conférence des recteurs des universités suisses n’est pas
 admise à passer le test d’aptitudes. Son inscription est considérée comme
 retirée.
 Art. 7
 Date du test d’aptitudes
 Conformément à la décision de la Conférence universitaire suisse, le test
-d’aptitudes pour l’année académique 2013/14 est fixé au 5 juillet 2013.
+d’aptitudes pour l’année académique 2014/15 est fixé au 4 juillet 2014.
 Art. 8
 Irrégularités pendant le test d’aptitudes
 Quiconque perturbe le bon déroulement du test d’aptitudes peut être
@@ -171,7 +171,7 @@ Changement d’université, changement de voie d’études
 universités qui ont été admis aux études sur la base du test d’aptitudes
 peuvent être admis dès la deuxième année dans la voie d’études
 correspondante, dans la mesure où ils satisfont aux autres conditions
-d’admission et que des places d’études sont disponibles.
+d’admission et où des places d’études sont disponibles.
 2 Les étudiants et étudiantes qui désirent changer entre les voies d’études de
 médecine dentaire et humaine peuvent être admis dès la deuxième année
 d’études, à condition que les résultats obtenus au test d’aptitudes
@@ -208,9 +208,9 @@ Université, capacité d'accueil en médecine humaine et dentaire – O
 
 Art. 16
 Abrogation
-L’ordonnance du 13 mars 2012 concernant la capacité d’accueil et le test
+L’ordonnance du 12 mars 2013 concernant la capacité d’accueil et le test
 d’aptitudes pour les voies d’études de médecine humaine et dentaire à
-l’Université de Fribourg pour l’année académique 2012/13 (RSF 431.62)
+l’Université de Fribourg pour l’année académique 2013/14 (RSF 431.62)
 est abrogée.
 Art. 17
 
