@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/319"
 title: "Bundespersonalverordnung vom 3. Juli 2001 (BPV)"
 short: "BPV"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/319/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-319-20140101-de-pdf-a.pdf"
+version: "2014-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/319/20140325/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-319-20140325-de-pdf-a.pdf"
 format: "pdf"
 ---
 
