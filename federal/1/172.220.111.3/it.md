@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/319"
 title: "Ordinanza del 3 luglio 2001 sul personale federale (OPers)"
 short: "OPers"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/319/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-319-20140101-it-pdf-a.pdf"
+version: "2014-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/319/20140325/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-319-20140325-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -169,7 +169,7 @@ RS 172.220.111.9
 Introdotto dal n. I dell’O del 20 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4397).
 Introdotto dal n. I dell’O del 20 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4397).
 
-O sul personale federale
+Personale federale. O
 
 f.
 
@@ -179,6 +179,7 @@ dei capimissione;
 
 g.13 ...
 h.14 ...
+2 Il Consiglio federale decide in merito al trasferimento dei capimissione.
 3 I Dipartimenti prendono tutte le altre decisioni del datore di lavoro per il personale
 
 secondo il capoverso 1, per quanto la presente ordinanza o altri atti legislativi non
@@ -294,7 +295,7 @@ Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 20
 Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1515).
 
-O sul personale federale
+Personale federale. O
 
 Art. 5
 
@@ -446,7 +447,7 @@ Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 20
 (RU 2013 1515).
 Introdotto dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1515).
 
-O sul personale federale
+Personale federale. O
 
 Art. 1131
 
@@ -585,7 +586,7 @@ Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 20
 (RU 2013 1515).
 Introdotto dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1515).
 
-O sul personale federale
+Personale federale. O
 
 172.220.111.3
 
@@ -732,7 +733,7 @@ Introdotto dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 
 Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1515).
 
-O sul personale federale
+Personale federale. O
 
 172.220.111.3
 
@@ -890,7 +891,7 @@ Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 201
 (RU 2009 6417).
 Introdotta dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1515).
 
-O sul personale federale
+Personale federale. O
 
 Art. 23
 
@@ -1056,7 +1057,7 @@ Introdotto dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 
 Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1515).
 
-O sul personale federale
+Personale federale. O
 
 172.220.111.3
 
@@ -1203,7 +1204,7 @@ Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 20
 (RU 2013 1515).
 Introdotto dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1515).
 
-O sul personale federale
+Personale federale. O
 
 172.220.111.3
 
@@ -1326,7 +1327,7 @@ Introdotto dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 
 Nuovo testo giusta il n. I dell’O del 20 nov. 2013, in vigore dal 1° gen. 2014
 (RU 2013 4397).
 
-O sul personale federale
+Personale federale. O
 
 172.220.111.3
 
@@ -1494,7 +1495,7 @@ corrispondono al loro tasso di occupazione. È fatto salvo l’articolo 51a.75
 Nuovo testo giusta il n. 2 dell’all. all’O del 31 ott. 2007 sugli assegni familiari, in vigore
 dal 1° gen. 2009 (RU 2008 145).
 
-O sul personale federale
+Personale federale. O
 
 172.220.111.3
 
@@ -1628,7 +1629,7 @@ sistema salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2008 5
 Nuovo testo giusta il n. I 1 dell’O del 5 nov. 2008 concernente l’ottimizzazione del
 sistema salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2008 5643).
 
-O sul personale federale
+Personale federale. O
 
 172.220.111.3
 
@@ -1782,7 +1783,7 @@ salariale del personale federale, con effetto dal 1° feb. 2009 (RU 2008 5643).
 Nuovo testo giusta il n. I 1 dell’O del 5 nov. 2008 concernente l’ottimizzazione del
 sistema salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2008 5643).
 
-O sul personale federale
+Personale federale. O
 
 172.220.111.3
 
@@ -1927,7 +1928,7 @@ Introdotto dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 
 Introdotto dal n. 2 dell’all. all’O del 31 ott. 2007 sugli assegni familiari, in vigore dal
 1° gen. 2009 (RU 2008 145).
 
-O sul personale federale
+Personale federale. O
 
 172.220.111.3
 
@@ -2056,7 +2057,7 @@ Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 20
 
 28
 
-O sul personale federale
+Personale federale. O
 
 172.220.111.3
 
@@ -2176,7 +2177,7 @@ RS 832.10
 RS 832.20
 Introdotto dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1515).
 
-O sul personale federale
+Personale federale. O
 
 172.220.111.3
 
@@ -2306,7 +2307,7 @@ dal 1° gen. 2009 (RU 2008 145).
 
 32
 
-O sul personale federale
+Personale federale. O
 
 172.220.111.3
 
@@ -2434,7 +2435,7 @@ Introdotto dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 20
 Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° gen. 2014
 (RU 2013 1515).
 
-O sul personale federale
+Personale federale. O
 
 172.220.111.3
 
@@ -2572,7 +2573,7 @@ dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5793).
 
 36
 
-O sul personale federale
+Personale federale. O
 
 172.220.111.3
 
@@ -2735,7 +2736,7 @@ Nuovo testo giusta il n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009
 
 38
 
-O sul personale federale
+Personale federale. O
 
 172.220.111.3
 
@@ -2896,7 +2897,7 @@ Introdotto dal n. I dell’O del 20 nov. 2013, in vigore dal 1° gen. 2014 (RU 2
 Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1515).
 
-O sul personale federale
+Personale federale. O
 
 172.220.111.3
 
@@ -3068,7 +3069,7 @@ Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 20
 (RU 2013 1515).
 Abrogati dal n. I dell’O del 1° mag. 2013, con effetto dal 1° lug. 2013 (RU 2013 1515).
 
-O sul personale federale
+Personale federale. O
 
 172.220.111.3
 
@@ -3204,7 +3205,7 @@ dal 1° gen. 2009 (RU 2008 145).
 
 44
 
-O sul personale federale
+Personale federale. O
 
 Art. 88
 
@@ -3331,7 +3332,7 @@ Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 20
 
 46
 
-O sul personale federale
+Personale federale. O
 
 172.220.111.3
 
@@ -3448,7 +3449,7 @@ Abrogata dall’art. 7 dell’O del 20 feb. 2013 concernente il pensionamento in
 categorie di personale, con effetto dal 1° lug. 2013 (RU 2013 771). Vedi anche le disp.
 trans. all’art. 8 di detta mod.
 
-O sul personale federale
+Personale federale. O
 
 172.220.111.3
 
@@ -3574,7 +3575,7 @@ sistema salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2008 5
 
 50
 
-O sul personale federale
+Personale federale. O
 
 172.220.111.3
 
@@ -3714,7 +3715,7 @@ dell’O del 15 ago. 2012, in vigore dal 15 set. 2012 (RU 2012 4483).
 
 52
 
-O sul personale federale
+Personale federale. O
 
 172.220.111.3
 
@@ -3858,7 +3859,7 @@ Nuovo testo giusta il n. II 1 dell’O del 5 dic. 2003 concernente l’abrogazio
 modifica di ordinanze in relazione con la nuova regolamentazione del personale militare,
 in vigore dal 1° gen. 2004 (RU 2003 5011).
 
-O sul personale federale
+Personale federale. O
 
 172.220.111.3
 
@@ -4005,7 +4006,7 @@ RS 170.321
 Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1515).
 
-O sul personale federale
+Personale federale. O
 
 Art. 103a215
 
@@ -4156,7 +4157,7 @@ federale in seguito al cambiamento di primato presso PUBLICA, in vigore dal
 Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6417).
 
-O sul personale federale
+Personale federale. O
 
 172.220.111.3
 
@@ -4291,7 +4292,7 @@ Abrogato dal n. I dell’O del 1° mag. 2013, con effetto dal 1° lug. 2013 (RU 
 Abrogata dal n. I dell’O del 1° mag. 2013, con effetto dal 1° lug. 2013 (RU 2013 1515).
 RS 220
 
-O sul personale federale
+Personale federale. O
 
 c.
 
@@ -4470,7 +4471,7 @@ categorie di personale, in vigore dal 1° lug. 2013 (RU 2013 771).
 
 62
 
-O sul personale federale
+Personale federale. O
 
 2.
 3.
@@ -4599,7 +4600,7 @@ Nuovo testo giusta il n. II 3 dell’O del 21 mag. 2008 concernente modifiche de
 federale in seguito al cambiamento di primato presso PUBLICA, in vigore dal 1° lug.
 2008 (RU 2008 2181).
 
-O sul personale federale
+Personale federale. O
 
 Art. 116d260
 
@@ -4717,7 +4718,7 @@ Introdotto dal n. II dell’O del 15 giu. 2007, in vigore dal 1° lug. 2008 (RU 
 
 172.220.111.3
 
-O sul personale federale
+Personale federale. O
 
 Allegato 2263
 (art. 79 cpv. 8 e 88a cpv.1)
