@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "412.011"
 title: "Standeskommissionsbeschluss zur Gymnasialverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/3106/de"
+version: "2014-03-25"
+source: "https://www.lexfind.ch/tolv/3109/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/970"
 format: "pdf"
 ---
@@ -172,7 +172,7 @@ V. Übergangsbestimmung und Inkrafttreten
 Art. 18
 Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – März 2014
 
 412.011
 
@@ -181,8 +181,8 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2013
 Anhang
 Für die im Standeskommissionsbeschluss festgelegten Einreihungen ist die nachstehende Einstufungstabelle massgebend:
 
-Gehaltsskala 2013
-Beschluss der Standeskommission vom 18.12.2012
+Gehaltsskala 2014
+Beschluss der Standeskommission vom 25. März 2014
 Kl.
 
 1
