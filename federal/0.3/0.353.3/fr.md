@@ -4,8 +4,8 @@ sr: "0.353.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1041_1041_1041"
 title: "Convention européenne du 27 janvier 1977 pour la répression du terrorisme"
 lang: "fr"
-version: "2009-01-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1041_1041_1041/20090105/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1041_1041_1041-20090105-fr-pdf-a.pdf"
+version: "2014-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1041_1041_1041/20140325/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1041_1041_1041-20140325-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 14 décembre 19821
 Instrument de ratification déposé par la Suisse le 19 mai 1983
 Entrée en vigueur pour la Suisse le 20 août 1983
 
-(Etat le 5 janvier 2009)
+(Etat le 25 mars 2014)
 
 Les Etats membres du Conseil de l’Europe, signataires de la présente Convention,
 considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite
@@ -31,6 +31,7 @@ n’échappent pas à la poursuite et au châtiment;
 convaincus que l’extradition est un moyen particulièrement efficace de parvenir à ce
 résultat,
 sont convenus de ce qui suit:
+
 Art. 1
 Pour les besoins de l’extradition entre Etats Contractants, aucune des infractions
 mentionnées ci-après ne sera considérée comme une infraction politique, comme une
@@ -51,24 +52,25 @@ c.
 les infractions graves constituées par une attaque contre la vie, l’intégrité
 corporelle ou la liberté des personnes ayant droit à une protection internationale, y compris les agents diplomatiques;
 
-d.
-
-les infractions comportant l’enlèvement, la prise d’otage ou la séquestration
-arbitraire;
-
 RO 1983 1041; FF 1982 II 1
-1
 RO 1983 1040
-2
 RS 0.748.710.2
-3
 RS 0.748.710.3
+
+1
+2
+3
 
 1
 
 0.353.3
 
 Extradition
+
+d.
+
+les infractions comportant l’enlèvement, la prise d’otage ou la séquestration
+arbitraire;
 
 e.
 
@@ -106,14 +108,13 @@ la demande d’extradition motivée par une infraction visée à l’article 1er
 présentée aux fins de poursuivre ou de punir une personne pour des considérations
 de race, de religion, de nationalité ou d’opinions politiques ou que la situation de
 cette personne risque d’être aggravée pour l’une ou l’autre de ces raisons.
-
 4
 
 2
 
 RS 0.353.1
 
-Répression du terrorisme
+Répression du terrorisme. Conv. européenne
 
 0.353.3
 
@@ -193,7 +194,7 @@ l’application de la présente Convention, par déclaration adressée au Secré
 
 4
 
-Répression du terrorisme
+Répression du terrorisme. Conv. européenne
 
 0.353.3
 
@@ -206,9 +207,9 @@ Art. 13
 1. Tout Etat peut, au moment de la signature ou au moment du dépôt de son instrument de ratification, d’acceptation ou d’approbation, déclarer qu’il se réserve le droit
 de refuser l’extradition en ce qui concerne toute infraction énumérée dans l’article
 1er qu’il considère comme une infraction politique, comme une infraction connexe à
-une infraction politique ou comme une infraction inspirée par des mobiles politiques,
-à condition qu’il s’engage à prendre dûment en considération, lors de l’évaluation du
-caractère de l’infraction, son caractère de particulière gravité, y compris:
+une infraction politique ou comme une infraction inspirée par des mobiles politiques, à condition qu’il s’engage à prendre dûment en considération, lors de
+l’évaluation du caractère de l’infraction, son caractère de particulière gravité, y
+compris:
 a.
 
 qu’elle a créé un danger collectif pour la vie, l’intégrité corporelle ou la liberté des personnes; ou bien
@@ -243,8 +244,7 @@ retire du Conseil de l’Europe ou qui cesse d’y appartenir.
 Extradition
 
 Art. 16
-Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du
-Conseil:
+Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du Conseil:
 a.
 
 toute signature;
@@ -293,9 +293,9 @@ certifiée conforme à chacun des Etats signataires.
 
 0.353.3
 
-Répression du terrorisme
+Répression du terrorisme. Conv. européenne
 
-Champ d’application le 5 janvier 20096
+Champ d’application le 25 mars 20146
 Etats parties
 
 Ratification
@@ -334,9 +334,11 @@ Monaco*
 Monténégro
 Norvège
 Pays-Bas*
+Aruba
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
 Pologne
 Portugal*
-République tchèquea
 
 21 septembre
 3 mai
@@ -370,13 +372,7 @@ République tchèquea
 6 juin
 10 janvier
 18 avril
-30 janvier
-14 décembre
-15 avril
-
-6
-
-Entrée en vigueur
+10 février
 
 2000
 1978
@@ -410,9 +406,7 @@ Entrée en vigueur
 2006 S
 1980
 1985
-1996
-1981
-1992
+2006
 
 22 décembre
 4 août
@@ -446,9 +440,7 @@ Entrée en vigueur
 6 juin
 11 avril
 19 juillet
-1er mai
-15 mars
-1er janvier
+10 février
 
 2000
 1978
@@ -482,12 +474,32 @@ Entrée en vigueur
 2006
 1980
 1985
+2006
+
+10 octobre
+30 janvier
+14 décembre
+
+2010
+1996
+1981
+
+10 octobre
+1er mai
+15 mars
+
+2010
 1996
 1982
-1993
 
+6
+
+Entrée en vigueur
+
+RO 1983 1041, 1985 1488, 1986 474, 1987 775, 1989 166, 1990 1156, 2004 3663,
+2006 4247, 2009 603, 2014 801.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 7
 
@@ -501,6 +513,7 @@ Ratification
 Déclaration de
 succession (S)
 
+République tchèquea
 Roumanie
 Royaume-Uni*
 Gibraltar
@@ -510,13 +523,14 @@ Jersey
 Russie*
 Saint-Marin*
 Serbie*
-Slovaquiea
+Slovaquie a
 Slovénie
 Suède*
 Suisse
 Turquie
 Ukraine
 
+15 avril
 2 mai
 24 juillet
 21 novembre
@@ -542,6 +556,7 @@ a
 
 Entrée en vigueur
 
+1992
 1997
 1978
 1988
@@ -558,6 +573,7 @@ Entrée en vigueur
 1981
 2002
 
+1er janvier
 3 août
 25 octobre
 21 novembre
@@ -574,6 +590,7 @@ Entrée en vigueur
 20 août
 14 juin
 
+1993
 1997
 1978
 1988
@@ -592,9 +609,8 @@ Entrée en vigueur
 
 Réserves et déclarations.
 Objections.
-Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
-et en anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe:
-http://conventions.coe.int/treaty/FR/cadreprincipal.htm ou obtenus à la Direction du droit
-international public (DDIP), Section des traités internationaux, 3003 Berne.
-Date du dépôt de l’instrument de ratification de la République fédérative tchèque et
-slovaque.
+Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et
+en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe:
+www.conventions.coe.int/ ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
+Date du dépôt de l’instrument de ratification de la République fédérative tchèque et slovaque.
