@@ -4,8 +4,8 @@ sr: "0.353.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1041_1041_1041"
 title: "Europäisches Übereinkommen vom 27. Januar 1977 zur Bekämpfung des Terrorismus"
 lang: "de"
-version: "2009-01-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1041_1041_1041/20090105/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1041_1041_1041-20090105-de-pdf-a.pdf"
+version: "2014-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1041_1041_1041/20140325/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1041_1041_1041-20140325-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 14. Dezember 19822
 Schweizerische Ratifikationsurkunde hinterlegt am 19. Mai 1983
 In Kraft getreten für die Schweiz am 20. August 1983
 
-(Stand am 5. Januar 2009)
+(Stand am 25. März 2014)
 
 Die Mitgliedstaaten des Europarats, die dieses Übereinkommen unterzeichnen,
 von der Erwägung geleitet, dass es das Ziel des Europarates ist, eine engere Verbindung zwischen seinen Mitgliedern herbeizuführen;
@@ -107,7 +107,7 @@ oder dass die Lage dieser Person aus einem dieser Gründe erschwert werden könn
 
 SR 0.353.1
 
-Bekämpfung des Terrorismus
+Bekämpfung des Terrorismus. Europäisches Übereink.
 
 0.353.3
 
@@ -182,7 +182,7 @@ Erklärung bezeichnete Hoheitsgebiet erstrecken, dessen internationale Beziehung
 er wahrnimmt oder für das er Vereinbarungen treffen kann.
 4
 
-Bekämpfung des Terrorismus
+Bekämpfung des Terrorismus. Europäisches Übereink.
 
 0.353.3
 
@@ -269,96 +269,89 @@ Archiv des Europarates hinterlegt wird. Der Generalsekretär des Europarates üb
 
 0.353.3
 
-Bekämpfung des Terrorismus
+Bekämpfung des Terrorismus. Europäisches Übereink.
 
-Geltungsbereich am 5. Januar 20097
+Geltungsbereich am 25. März 20147
 Vertragsstaaten
 
 Ratifikation
 Nachfolgeerklärung (N)
 
 Albanien
+21. September
 Armenien
-Aserbaidschan*
-Belgien* **
-Bosnien und Herzegowina
-Bulgarien
-Deutschland* **
-Dänemark*
-Estland*
-Finnland
-Frankreich*
-Georgien*
-Griechenland*
-Irland
-Island*
-Italien*
-Kroatien*
-Lettland
-Liechtenstein
-Litauen
-Luxemburg
-Malta*
-Mazedonien
-Moldau
-Monaco*
-Montenegro
-Niederlande*
-Norwegen
-Österreich
-Polen
-Portugal*
-Rumänien
-Russland*
-San Marino*
-Schweden*
-Schweiz
-Serbien*
-Slowakeia
-Slowenien
-Spanien
-
-21. September
 23. März
+Aserbaidschan*
 11. Februar
+Belgien* **
 31. Oktober
+Bosnien und Herzegowina
 3. Oktober
+Bulgarien
 17. Februar
+Deutschland* **
 3. Mai
+Dänemark*
 27. Juni
+Estland*
 27. März
+Finnland
 9. Februar
+Frankreich*
 21. September
+Georgien*
 14. Dezember
+Griechenland*
 4. August
+Irland
 21. Februar
+Island*
 11. Juli
+Italien*
 28. Februar
+Kroatien*
 15. Januar
+Lettland
 20. April
+Liechtenstein
 13. Juni
+Litauen
 7. Februar
+Luxemburg
 11. September
+Malta*
 19. März
+Mazedonien
 29. November
+Moldau
 23. September
+Monaco*
 18. September
+Montenegro
 6. Juni
+Niederlande*
 18. April
+Aruba
+10. Februar
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+10. Oktober
+Norwegen
 10. Januar
+Österreich
 11. August
+Polen
 30. Januar
+Portugal*
 14. Dezember
+Rumänien
 2. Mai
+Russland*
 4. November
+San Marino*
 17. April
+Schweden*
 15. September
-19. Mai
-15. Mai
-15. April
-29. November
-20. Mai
-
 7
 
 Inkrafttreten
@@ -390,19 +383,7 @@ Inkrafttreten
 2007
 2006 N
 1985
-1980
-1977
-1996
-1981
-1997
-2000
-2002
-1977
-1983
-2003
-1992
-2000
-1980
+2006
 
 22. Dezember
 24. Juni
@@ -431,19 +412,7 @@ Inkrafttreten
 1. Januar
 6. Juni
 19. Juli
-11. April
-4. August
-1. Mai
-15. März
-3. August
-5. Februar
-18. Juli
-4. August
-20. August
-16. August
-1. Januar
-1. März
-21. August
+10. Februar
 
 2000
 2004
@@ -472,6 +441,29 @@ Inkrafttreten
 2008
 2006
 1985
+2006
+
+2010
+1980
+1977
+1996
+1981
+1997
+2000
+2002
+1977
+
+10. Oktober
+11. April
+4. August
+1. Mai
+15. März
+3. August
+5. Februar
+18. Juli
+4. August
+
+2010
 1980
 1978
 1996
@@ -480,14 +472,11 @@ Inkrafttreten
 2001
 2002
 1978
-1983
-2003
-1993
-2001
-1980
 
+AS 1983 1041, 1985 1488, 1986 474, 1987 775, 1989 166, 1990 1156, 2004 3663, 2006
+4247, 2009 603 und 2014 801.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+EDA (www.eda.admin.ch/vertraege).
 
 7
 
@@ -500,6 +489,11 @@ Vertragsstaaten
 Ratifikation
 Nachfolgeerklärung (N)
 
+Schweiz
+Serbien*
+Slowakeia
+Slowenien
+Spanien
 Tschechische Republika
 Türkei
 Ukraine
@@ -511,6 +505,11 @@ Insel Man
 Jersey
 Zypern*
 
+19. Mai
+15. Mai
+15. April
+29. November
+20. Mai
 15. April
 19. Mai
 13. März
@@ -526,6 +525,11 @@ Zypern*
 
 Inkrafttreten
 
+1983
+2003
+1992
+2000
+1980
 1992
 1981
 2002
@@ -537,6 +541,11 @@ Inkrafttreten
 1978
 1979
 
+20. August
+16. August
+1. Januar
+1. März
+21. August
 1. Januar
 20. August
 14. Juni
@@ -548,6 +557,11 @@ Inkrafttreten
 25. Oktober
 27. Mai
 
+1983
+2003
+1993
+2001
+1980
 1993
 1981
 2002
@@ -563,8 +577,8 @@ Vorbehalte und Erklärungen.
 
 ** Einwendungen.
 
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die
-französischen und englischen Texte können auf der Internet-Seite des Europarates:
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
+Die französischen und englischen Texte können auf der Internetseite des Europarates:
 http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion
 Staatsverträge, 3003 Bern, bezogen werden.
 a Datum der Hinterlegung der Ratifikationsurkunde der Tschechischen und Slowakischen

@@ -4,8 +4,8 @@ sr: "0.353.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1041_1041_1041"
 title: "Convenzione europea del 27 gennaio 1977 per la repressione del terrorismo"
 lang: "it"
-version: "2009-01-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1041_1041_1041/20090105/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1041_1041_1041-20090105-it-pdf-a.pdf"
+version: "2014-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1041_1041_1041/20140325/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1041_1041_1041-20140325-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 14 dicembre 19822
 Istrumento di ratificazione depositato dalla Svizzera il 19 maggio 1983
 Entrata in vigore per la Svizzera il 20 agosto 1983
 
-(Stato 5 gennaio 2009)
+(Stato 25 marzo 2014)
 
 Gli Stati membri del Consiglio d’Europa, firmatari della presente Convenzione,
 tenendo conto che l’obiettivo del Consiglio d’Europa è quello di raggiungere una
@@ -112,7 +112,7 @@ qualsiasi di dette ragioni.
 
 RS 0.353.1
 
-Repressione del terrorismo
+Repressione del terrorismo. Conv. europea
 
 0.353.3
 
@@ -185,7 +185,7 @@ Convenzione a qualsiasi altro territorio o territori specificati nella dichiaraz
 delle cui relazioni internazionali è responsabile o nel cui nome è autorizzato ad assumersi degli impegni.
 4
 
-Repressione del terrorismo
+Repressione del terrorismo. Conv. europea
 
 0.353.3
 
@@ -279,9 +279,9 @@ d’Europa ne trasmetterà copia autenticata a ciascuno Stato firmatario.
 
 0.353.3
 
-Repressione del terrorismo
+Repressione del terrorismo. Conv. europea
 
-Campo di applicazione il 5 gennaio 20097
+Campo di applicazione il 25 marzo 20147
 Stati partecipanti
 
 Ratifica
@@ -319,14 +319,13 @@ Monaco*
 Montenegro
 Norvegia
 Paesi Bassi*
+Aruba
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
 Polonia
 Portogallo*
 Regno Unito*
 Gibilterra
-Guernesey
-Isola di Man
-Jersey
-Romania
 
 21 settembre
 23 marzo
@@ -359,18 +358,7 @@ Romania
 6 giugno
 10 gennaio
 18 aprile
-30 gennaio
-14 dicembre
-24 luglio
-21 novembre
-24 luglio
-24 luglio
-24 luglio
-2 maggio
-
-7
-
-Entrata in vigore
+10 febbraio
 
 2000
 2004
@@ -403,14 +391,7 @@ Entrata in vigore
 2006 S
 1980
 1985
-1996
-1981
-1978
-1988
-1978
-1978
-1978
-1997
+2006
 
 22 dicembre
 24 giugno
@@ -443,14 +424,7 @@ Entrata in vigore
 6 giugno
 11 aprile
 19 luglio
-1° maggio
-15 marzo
-25 ottobre
-21 novembre
-25 ottobre
-25 ottobre
-25 ottobre
-3 agosto
+10 febbraio
 
 2000
 2004
@@ -483,17 +457,39 @@ Entrata in vigore
 2006
 1980
 1985
+2006
+
+10 ottobre
+30 gennaio
+14 dicembre
+24 luglio
+21 novembre
+
+2010
+1996
+1981
+1978
+1988
+
+10 ottobre
+1° maggio
+15 marzo
+25 ottobre
+21 novembre
+
+2010
 1996
 1982
 1978
 1988
-1978
-1978
-1978
-1997
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+7
+
+Entrata in vigore
+
+RU 1983 1041, 1985 1488, 1986 474, 1987 775, 1989 166, 1990 1156, 2004 3663, 2006
+4247, 2009 603, 2014 801.Una versione aggiornata del campo d’applicazione è pubblicata
+sul sito Internet del DFAE (www.dfae.admin.ch/trattati).
 
 7
 
@@ -507,6 +503,10 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Guernesey
+Isola di Man
+Jersey
+Romania
 Russia*
 San Marino*
 Serbia*
@@ -519,6 +519,10 @@ Turchia
 Ucraina
 Ungheria*
 
+24 luglio
+24 luglio
+24 luglio
+2 maggio
 4 novembre
 17 aprile
 15 maggio
@@ -536,6 +540,10 @@ Ungheria*
 
 Entrata in vigore
 
+1978
+1978
+1978
+1997
 2000
 2002
 2003
@@ -548,6 +556,10 @@ Entrata in vigore
 2002
 1997
 
+25 ottobre
+25 ottobre
+25 ottobre
+3 agosto
 5 febbraio
 18 luglio
 16 agosto
@@ -560,6 +572,10 @@ Entrata in vigore
 14 giugno
 7 agosto
 
+1978
+1978
+1978
+1997
 2001
 2002
 2003
