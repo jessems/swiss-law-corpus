@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/805"
 title: "Ordinanza del DFI del 23 novembre 2005 sulla caratterizzazione e la pubblicità delle derrate alimentari (OCDerr)"
 short: "OCDerr"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/805/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-805-20140101-it-pdf-a.pdf"
+version: "2014-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/805/20140325/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-805-20140325-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -301,28 +301,30 @@ lavorazione.
 
 2 In deroga al capoverso 1 vale quanto segue:
 
-a.
 11
 12
 13
 
 4
 
-l’acqua aggiunta e gli ingredienti volatili devono essere indicati secondo la
-loro parte in massa del prodotto finito. Se la parte di acqua aggiunta non è
 RS 910.12
 RS 817.022.108
-RS 817.022.110
+[RU 2005 6097, 2006 4967, 2007 1067, 2008 1017 6041, 2009 2021, 2010 6391. RU
+2013 4977 art. 104]. Vedi ora: gli art. 4–6 e 16 dell’O del DFI del 29 nov. 2013 sulle
+bevande alcoliche (RS 817.022.110).
 
 Caratterizzazione e pubblicità delle derrate alimentari. O del DFI
 
+14
+
 817.022.21
 
+a.
+
+l’acqua aggiunta e gli ingredienti volatili devono essere indicati secondo la
+loro parte in massa del prodotto finito. Se la parte di acqua aggiunta non è
 superiore al 5 per cento in massa del prodotto finito, l’indicazione può essere
 tralasciata;
-
-14
-15
 
 b.
 
@@ -375,10 +377,8 @@ i.
 fatto salvo lʼarticolo 8, non occorre indicare gli additivi seguenti:
 1.14 additivi trasferiti, secondo lʼarticolo 4 dellʼordinanza del DFI del
 25 novembre 201315 sugli additivi ammessi nelle derrate alimentari
-
 Nuovo testo giusta il n. I dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen. 2014
 (RU 2013 5031).
-RS 817.022.31
 
 5
 
@@ -407,6 +407,7 @@ Eccezioni all’obbligo di indicare gli ingredienti
 
 Non è necessario indicare gli ingredienti nel caso di:
 
+15
 16
 17
 18
@@ -441,6 +442,7 @@ e.
 prodotti fabbricati a partire da un solo ingrediente, se la denominazione specifica è identica alla denominazione degli ingredienti o se la denominazione
 specifica permette di identificare chiaramente il genere di ingredienti;
 
+RS 817.022.31
 Nuovo testo giusta il n. I dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen. 2014
 (RU 2013 5031).
 Nuovo testo giusta il n. I dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen. 2014
@@ -3511,20 +3513,12 @@ post-prandiale.
 Acidi grassi
 monoinsaturi e/o
 polinsaturi
-Acido α-linolenico
-(ALA)
 
 La sostituzione nella dieta dei grassi saturi
 con grassi insaturi contribuisce al mantenimento di livelli normali di colesterolo nel
 sangue
 LʼALA contribuisce al mantenimento di
 livelli normali di colesterolo nel sangue
-
-Acido α-linolenico
-e acido linoleico
-
-Gli acidi grassi sono necessari per la normale
-crescita e lo sviluppo corretto dei bambini
 
 Questa indicazione può essere impiegata solo per
 alimenti che contengono almeno 5 g di α-ciclodestrina
@@ -3538,10 +3532,9 @@ Questa indicazione può essere impiegata solo per un
 alimento che è almeno una fonte di ALA come specificato nellʼallegato 7 della presente ordinanza.
 Il consumatore va informato che lʼeffetto benefico si
 ottiene con lʼassunzione giornaliera di 2 g di ALA.
-Il consumatore va informato che lʼeffetto benefico si
-ottiene con lʼassunzione quotidiana di una quantità di
-acido linoleico pari allʼ1 % del fabbisogno energetico
-totale e di una quantità di acido α-linolenico pari allo
+
+Acido α-linolenico
+(ALA)
 
 113
 
@@ -3564,7 +3557,11 @@ Indicazione
 
 Condizioni per lʼimpiego
 
-0,2 % del fabbisogno energetico totale.
+Acido α-linolenico
+e acido linoleico
+
+Gli acidi grassi sono necessari per la normale
+crescita e lo sviluppo corretto dei bambini
 
 Acido docosaesaenoico (DHA)
 
@@ -3585,14 +3582,11 @@ Lʼassunzione di acido docosaesaenoico
 al normale sviluppo degli occhi nel feto
 e nei lattanti allattati al seno
 
-Acido eicosapentae- LʼEPA e il DHA contribuiscono alla normale
-noico e acido
-funzione cardiaca
-docosaesaenoico
-(EPA/DHA)
-
-55
-
+Il consumatore va informato che lʼeffetto benefico si
+ottiene con lʼassunzione quotidiana di una quantità di
+acido linoleico pari allʼ1 % del fabbisogno energetico
+totale e di una quantità di acido α-linolenico pari allo
+0,2 % del fabbisogno energetico totale.
 Questa indicazione può essere impiegata solo per un
 alimento che contiene almeno 40 mg di DHA per 100 g e
 per 100 kcal. Lʼindicazione va accompagnata dallʼinformazione al consumatore che lʼeffetto benefico si
@@ -3614,6 +3608,14 @@ specificato nellʼallegato 7 della presente ordinanza.
 Lʼindicazione va accompagnata dallʼinformazione al
 consumatore che lʼeffetto benefico si ottiene con
 lʼassunzione giornaliera di 250 mg di EPA e di DHA.
+
+Acido eicosapentae- LʼEPA e il DHA contribuiscono alla normale
+noico e acido
+funzione cardiaca
+docosaesaenoico
+(EPA/DHA)
+
+55
 
 Restrizioni/avvertenze
 
@@ -4864,11 +4866,6 @@ Magnesio
 
 Il magnesio contribuisce alla normale funzione psicologica
 
-Magnesio
-
-Il magnesio contribuisce al mantenimento
-di ossa normali
-
 Questa indicazione può essere impiegata solo per un
 alimento che è almeno una fonte di magnesio come
 specificato nellʼallegato 7 della presente ordinanza.
@@ -4890,8 +4887,6 @@ specificato nellʼallegato 7 della presente ordinanza.
 Questa indicazione può essere impiegata solo per un
 alimento che è almeno una fonte di magnesio come
 specificato nellʼallegato 7 della presente ordinanza.
-Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di magnesio come
 
 71
 
@@ -4904,6 +4899,13 @@ sostanza, alimento o
 categoria di alimenti
 
 Indicazione
+
+Condizioni per lʼimpiego
+
+Magnesio
+
+Il magnesio contribuisce al mantenimento
+di ossa normali
 
 Magnesio
 
@@ -4943,14 +4945,8 @@ Niacina
 La niacina contribuisce al normale
 metabolismo energetico
 
-Niacina
-
-La niacina contribuisce al normale funzionamento del sistema nervoso
-
-72
-
-Condizioni per lʼimpiego
-
+Questa indicazione può essere impiegata solo per un
+alimento che è almeno una fonte di magnesio come
 specificato nellʼallegato 7 della presente ordinanza.
 Questa indicazione può essere impiegata solo per un
 alimento che è almeno una fonte di magnesio come
@@ -4975,8 +4971,8 @@ alimento che è almeno una fonte di molibdeno come
 specificato nellʼallegato 7 della presente ordinanza.
 Questa indicazione può essere impiegata solo per un
 alimento che è almeno una fonte di niacina come specificato nellʼallegato 7 della presente ordinanza.
-Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di niacina come specificato nellʼallegato 7 della presente ordinanza.
+
+72
 
 Restrizioni/avvertenze
 
@@ -4991,6 +4987,13 @@ categoria di alimenti
 Indicazione
 
 Condizioni per lʼimpiego
+
+Niacina
+
+La niacina contribuisce al normale funzionamento del sistema nervoso
+
+Questa indicazione può essere impiegata solo per un
+alimento che è almeno una fonte di niacina come specificato nellʼallegato 7 della presente ordinanza.
 
 Niacina
 
@@ -5017,11 +5020,6 @@ Noci
 Le noci contribuiscono al miglioramento
 dellʼelasticità dei vasi sanguigni
 
-Pectine
-
-Le pectine contribuiscono al mantenimento
-di livelli normali di colesterolo nel sangue
-
 Questa indicazione può essere impiegata solo per un
 alimento che è almeno una fonte di niacina come specificato nellʼallegato 7 della presente ordinanza.
 Questa indicazione può essere impiegata solo per un
@@ -5035,24 +5033,10 @@ alimento che fornisce un apporto giornaliero di 30 g di
 noci. Lʼindicazione va accompagnata dallʼinformazione
 al consumatore che lʼeffetto benefico si ottiene con
 lʼassunzione giornaliera di 30 g di noci.
-Questa indicazione può essere impiegata solo per un
-alimento che fornisce un apporto giornaliero di 6 g di
-pectine. Lʼindicazione va accompagnata dallʼinformazione al consumatore che lʼeffetto benefico si ottiene
-con lʼassunzione giornaliera di 6 g di pectine.
 
 73
 
 Restrizioni/avvertenze
-
-Va segnalato un possibile pericolo
-di soffocamento per le persone
-con difficoltà di deglutizione o in
-caso di ingestione senza unʼadeguata assunzione di liquidi. Va
-inoltre riportata lʼavvertenza che,
-affinché possa raggiungere lo
-stomaco, la sostanza deve sempre
-essere assunta con abbondante
-acqua.
 
 817.022.21
 
@@ -5067,6 +5051,16 @@ Indicazione
 Condizioni per lʼimpiego
 
 Restrizioni/avvertenze
+
+Pectine
+
+Le pectine contribuiscono al mantenimento
+di livelli normali di colesterolo nel sangue
+
+Questa indicazione può essere impiegata solo per un
+alimento che fornisce un apporto giornaliero di 6 g di
+pectine. Lʼindicazione va accompagnata dallʼinformazione al consumatore che lʼeffetto benefico si ottiene
+con lʼassunzione giornaliera di 6 g di pectine.
 
 Pectine
 
@@ -5089,6 +5083,15 @@ affinché possa raggiungere lo
 stomaco, la sostanza deve sempre
 essere assunta con abbondante
 acqua.
+Va segnalato un possibile pericolo
+di soffocamento per le persone
+con difficoltà di deglutizione o in
+caso di ingestione senza unʼadeguata assunzione di liquidi. Va
+inoltre riportata lʼavvertenza che,
+affinché possa raggiungere lo
+stomaco, la sostanza deve sempre
+essere assunta con abbondante
+acqua.
 
 Polifenoli dellʼolio
 dʼoliva
@@ -5101,21 +5104,6 @@ Potassio
 
 Il potassio contribuisce al normale funzionamento del sistema nervoso
 
-Potassio
-
-Il potassio contribuisce alla normale funzione
-muscolare
-
-Potassio
-
-Il potassio contribuisce al mantenimento
-di una normale pressione sanguigna
-
-Proteine
-
-Le proteine contribuiscono alla crescita
-della massa muscolare
-
 Questa indicazione può essere impiegata solo per lʼolio
 dʼoliva che contiene almeno 5 mg di idrossitirosolo e
 suoi derivati (ad esempio, complesso oleuropeina e
@@ -5125,15 +5113,6 @@ lʼeffetto benefico si ottiene con lʼassunzione giornaliera
 di 20 g di olio dʼoliva.
 Questa indicazione può essere impiegata solo per un
 alimento che è almeno una fonte di potassio come
-specificato nellʼallegato 7 della presente ordinanza.
-Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di potassio come
-specificato nellʼallegato 7 della presente ordinanza.
-Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di potassio come
-specificato nellʼallegato 7 della presente ordinanza.
-Questʼindicazione può essere impiegata solo per un
-alimento che è almeno una fonte di proteine come
 specificato nellʼallegato 7 della presente ordinanza.
 
 74
@@ -5150,6 +5129,31 @@ Indicazione
 
 Condizioni per lʼimpiego
 
+Potassio
+
+Il potassio contribuisce alla normale funzione
+muscolare
+
+Potassio
+
+Il potassio contribuisce al mantenimento
+di una normale pressione sanguigna
+
+Proteine
+
+Le proteine contribuiscono alla crescita
+della massa muscolare
+
+Questa indicazione può essere impiegata solo per un
+alimento che è almeno una fonte di potassio come
+specificato nellʼallegato 7 della presente ordinanza.
+Questa indicazione può essere impiegata solo per un
+alimento che è almeno una fonte di potassio come
+specificato nellʼallegato 7 della presente ordinanza.
+Questʼindicazione può essere impiegata solo per un
+alimento che è almeno una fonte di proteine come
+specificato nellʼallegato 7 della presente ordinanza.
+
 Proteine
 
 Le proteine contribuiscono al mantenimento
@@ -5164,6 +5168,17 @@ Proteine
 
 Le proteine sono necessarie per la normale
 crescita e per lo sviluppo osseo nei bambini
+
+Le prugne secche contribuiscono al manteniPrugne secche
+(frutti di cultivar di mento delle normali funzioni intestinali.
+Prunus domestica L.)
+
+Rame
+
+75
+
+Il rame contribuisce al mantenimento di
+tessuti connettivi normali
 
 Questʼindicazione può essere impiegata solo per un
 alimento che è almeno una fonte di proteine come
@@ -5182,36 +5197,6 @@ si ottiene con lʼassunzione giornaliera di 100 g di prugne
 secche.
 Questa indicazione può essere impiegata solo per un
 alimento che è almeno una fonte di rame come specificato nellʼallegato 7 della presente ordinanza.
-Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di rame come specificato nellʼallegato 7 della presente ordinanza.
-Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di rame come specificato nellʼallegato 7 della presente ordinanza.
-Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di rame come specificato nellʼallegato 7 della presente ordinanza.
-
-Le prugne secche contribuiscono al manteniPrugne secche
-(frutti di cultivar di mento delle normali funzioni intestinali.
-Prunus domestica L.)
-
-Rame
-
-Il rame contribuisce al mantenimento di
-tessuti connettivi normali
-
-Rame
-
-Il rame contribuisce al normale metabolismo
-energetico
-
-Rame
-
-Il rame contribuisce al normale funzionamento del sistema nervoso
-
-Rame
-
-Il rame contribuisce alla normale pigmentazione dei capelli
-
-75
 
 Restrizioni/avvertenze
 
@@ -5226,6 +5211,19 @@ categoria di alimenti
 Indicazione
 
 Condizioni per lʼimpiego
+
+Rame
+
+Il rame contribuisce al normale metabolismo
+energetico
+
+Rame
+
+Il rame contribuisce al normale funzionamento del sistema nervoso
+
+Rame
+
+Il rame contribuisce alla normale pigmentazione dei capelli
 
 Rame
 
@@ -5258,24 +5256,6 @@ Riboflavina
 La riboflavina contribuisce al normale
 funzionamento del sistema nervoso
 
-Riboflavina
-(vitamina B2)
-
-La riboflavina contribuisce al mantenimento
-di membrane mucose normali
-
-Riboflavina
-(vitamina B2)
-
-La riboflavina contribuisce al mantenimento
-di globuli rossi normali
-
-Riboflavina
-(vitamina B2)
-
-La riboflavina contribuisce al mantenimento
-di una pelle normale
-
 Questa indicazione può essere impiegata solo per un
 alimento che è almeno una fonte di rame come specificato nellʼallegato 7 della presente ordinanza.
 Questa indicazione può essere impiegata solo per un
@@ -5285,14 +5265,11 @@ alimento che è almeno una fonte di rame come specificato nellʼallegato 7 della
 Questa indicazione può essere impiegata solo per un
 alimento che è almeno una fonte di rame come specificato nellʼallegato 7 della presente ordinanza.
 Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di riboflavina come
-specificato nellʼallegato 7 della presente ordinanza.
+alimento che è almeno una fonte di rame come specificato nellʼallegato 7 della presente ordinanza.
 Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di riboflavina come
-specificato nellʼallegato 7 della presente ordinanza.
+alimento che è almeno una fonte di rame come specificato nellʼallegato 7 della presente ordinanza.
 Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di riboflavina come
-specificato nellʼallegato 7 della presente ordinanza.
+alimento che è almeno una fonte di rame come specificato nellʼallegato 7 della presente ordinanza.
 Questa indicazione può essere impiegata solo per un
 alimento che è almeno una fonte di riboflavina come
 specificato nellʼallegato 7 della presente ordinanza.
@@ -5315,6 +5292,24 @@ categoria di alimenti
 Indicazione
 
 Condizioni per lʼimpiego
+
+Riboflavina
+(vitamina B2)
+
+La riboflavina contribuisce al mantenimento
+di membrane mucose normali
+
+Riboflavina
+(vitamina B2)
+
+La riboflavina contribuisce al mantenimento
+di globuli rossi normali
+
+Riboflavina
+(vitamina B2)
+
+La riboflavina contribuisce al mantenimento
+di una pelle normale
 
 Riboflavina
 (vitamina B2)
@@ -5349,21 +5344,6 @@ Selenio
 Il selenio contribuisce al mantenimento
 di capelli normali
 
-Selenio
-
-Il selenio contribuisce al mantenimento
-di unghie normali
-
-Selenio
-
-Il selenio contribuisce alla normale funzione
-del sistema immunitario
-
-Selenio
-
-Il selenio contribuisce alla normale funzione
-tiroidea
-
 Questa indicazione può essere impiegata solo per un
 alimento che è almeno una fonte di riboflavina come
 specificato nellʼallegato 7 della presente ordinanza.
@@ -5377,13 +5357,13 @@ Questa indicazione può essere impiegata solo per un
 alimento che è almeno una fonte di riboflavina come
 specificato nellʼallegato 7 della presente ordinanza.
 Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di selenio come
+alimento che è almeno una fonte di riboflavina come
 specificato nellʼallegato 7 della presente ordinanza.
 Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di selenio come
+alimento che è almeno una fonte di riboflavina come
 specificato nellʼallegato 7 della presente ordinanza.
 Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di selenio come
+alimento che è almeno una fonte di riboflavina come
 specificato nellʼallegato 7 della presente ordinanza.
 Questa indicazione può essere impiegata solo per un
 alimento che è almeno una fonte di selenio come
@@ -5410,6 +5390,21 @@ Condizioni per lʼimpiego
 
 Selenio
 
+Il selenio contribuisce al mantenimento
+di unghie normali
+
+Selenio
+
+Il selenio contribuisce alla normale funzione
+del sistema immunitario
+
+Selenio
+
+Il selenio contribuisce alla normale funzione
+tiroidea
+
+Selenio
+
 Il selenio contribuisce alla protezione
 delle cellule dallo stress ossidativo
 
@@ -5423,21 +5418,15 @@ Soluzioni di carboidrati-elettroliti
 Le soluzioni di carboidrati-elettroliti aumentano lʼassorbimento di acqua durante
 lʼesercizio fisico
 
-Sostituti dello
-zucchero, ossia
-edulcoranti intensi,
-xilitolo, sorbitolo,
-mannitolo,
-maltitolo, lactitolo,
-isomalto, eritritolo,
-sucralosio e polidestrosio; D-tagatosio
-e isomaltulosio
-
-Lʼassunzione di alimenti/bevande che anziché zucchero contengono il prodotto sostitutivo dello zucchero X (nome del sostituto
-dello zucchero) oppure le altre sorte di
-zucchero «D-tagatosio» o isomaltulosio
-contribuisce al mantenimento della mineralizzazione dei denti.
-
+Questa indicazione può essere impiegata solo per un
+alimento che è almeno una fonte di selenio come
+specificato nellʼallegato 7 della presente ordinanza.
+Questa indicazione può essere impiegata solo per un
+alimento che è almeno una fonte di selenio come
+specificato nellʼallegato 7 della presente ordinanza.
+Questa indicazione può essere impiegata solo per un
+alimento che è almeno una fonte di selenio come
+specificato nellʼallegato 7 della presente ordinanza.
 Questa indicazione può essere impiegata solo per un
 alimento che è almeno una fonte di selenio come
 specificato nellʼallegato 7 della presente ordinanza.
@@ -5455,15 +5444,6 @@ Inoltre le bevande devono contenere tra 20 mmol/L
 (460 mg/L) e 50 mmol/L (1150 mg/L) di sodio e devono
 avere unʼosmolarità compresa tra 200 e 330 mOsm/kg
 di acqua.
-Lʼindicazione è consentita solo se gli zuccheri sono
-sostituiti negli alimenti o nelle bevande (che riducono il
-pH della placca a un valore inferiore a 5,7) con sostituti
-dello zucchero, ossia edulcoranti intensi, xilitolo, sorbitolo, mannitolo, maltitolo, lactitolo, isomalto, eritritolo,
-D-tagatosio, isomaltulosio, sucralosio o polidestrosio, o
-una loro combinazione, in quantità tali che il consumo di
-tali alimenti o bevande non riduca il pH della placca a un
-valore inferiore a 5,7 nel corso dellʼassunzione e fino a
-30 minuti dopo tale assunzione.
 
 78
 
@@ -5481,6 +5461,16 @@ Indicazione
 
 Sostituti dello
 Lʼassunzione di alimenti/bevande che anzizucchero, ossia
+ché zucchero contengono il prodotto sostituedulcoranti intensi, tivo dello zucchero X (nome del sostituto
+xilitolo, sorbitolo,
+dello zucchero) oppure le altre sorte di
+mannitolo,
+zucchero «D-tagatosio» o isomaltulosio
+maltitolo, lactitolo, contribuisce al mantenimento della mineraisomalto, eritritolo, lizzazione dei denti.
+sucralosio e polidestrosio; D-tagatosio
+e isomaltulosio
+Sostituti dello
+Lʼassunzione di alimenti/bevande che anzizucchero, ossia
 ché zucchero contengono il prodotto sostituedulcoranti intensi; tivo dello zucchero X (nome del prodotto
 xilitolo, sorbitolo,
 sostitutivo dello zucchero) oppure le altre
@@ -5494,9 +5484,52 @@ Sostituto di un
 pasto per il
 controllo del peso
 
+79
+
 La sostituzione, nellʼambito di una dieta
 ipocalorica, di un pasto giornaliero con un
 sostituto di un pasto contribuisce al mantenimento del peso dopo la perdita di peso
+
+Condizioni per lʼimpiego
+
+Lʼindicazione è consentita solo se gli zuccheri sono
+sostituiti negli alimenti o nelle bevande (che riducono il
+pH della placca a un valore inferiore a 5,7) con sostituti
+dello zucchero, ossia edulcoranti intensi, xilitolo, sorbitolo, mannitolo, maltitolo, lactitolo, isomalto, eritritolo,
+D-tagatosio, isomaltulosio, sucralosio o polidestrosio, o
+una loro combinazione, in quantità tali che il consumo di
+tali alimenti o bevande non riduca il pH della placca a un
+valore inferiore a 5,7 nel corso dellʼassunzione e fino a
+30 minuti dopo tale assunzione.
+Lʼindicazione è consentita solo se gli zuccheri sono
+sostituiti negli alimenti o nelle bevande con sostituti
+dello zucchero, ossia edulcoranti intensi, xilitolo, sorbitolo, mannitolo, maltitolo, lactitolo, isomalto, eritritolo,
+sucralosio o polidestrosio, o una loro combinazione, in
+modo tale che il contenuto di zuccheri in tali alimenti o
+bevande sia ridotto almeno nella misura specificata
+nellʼallegato 7 della presente ordinanza. Nel caso del
+D-tagatosio e dellʼisomaltulosio, essi devono sostituire
+quantità equivalenti di altri zuccheri nella stessa proporzione specificata nellʼallegato 7 della presente ordinanza
+Per poter recare lʼindicazione, un alimento deve soddisfare i requisiti relativi ai prodotti alimentari di cui
+allʼarticolo 16 capoverso 2 lettera b dellʼordinanza
+del DFI del 23 novembre 2005 sugli alimenti speciali
+(RS 817.022.104). Per poter ottenere lʼeffetto indicato,
+è necessario sostituire ogni giorno un pasto con un
+sostituto di un pasto.
+
+Restrizioni/avvertenze
+
+817.022.21
+
+Derrate alimentari e oggetti dʼuso
+
+Sostanza nutritiva,
+sostanza, alimento o
+categoria di alimenti
+
+Indicazione
+
+Condizioni per lʼimpiego
 
 Sostituto di un
 pasto per il
@@ -5514,50 +5547,6 @@ Gli steroli/stanoli vegetali contribuiscono al
 mantenimento di livelli normali di colesterolo
 nel sangue
 
-79
-
-Condizioni per lʼimpiego
-
-Lʼindicazione è consentita solo se gli zuccheri sono
-sostituiti negli alimenti o nelle bevande con sostituti
-dello zucchero, ossia edulcoranti intensi, xilitolo, sorbitolo, mannitolo, maltitolo, lactitolo, isomalto, eritritolo,
-sucralosio o polidestrosio, o una loro combinazione, in
-modo tale che il contenuto di zuccheri in tali alimenti o
-bevande sia ridotto almeno nella misura specificata
-nellʼallegato 7 della presente ordinanza. Nel caso del
-D-tagatosio e dellʼisomaltulosio, essi devono sostituire
-quantità equivalenti di altri zuccheri nella stessa proporzione specificata nellʼallegato 7 della presente ordinanza
-Per poter recare lʼindicazione, un alimento deve soddisfare i requisiti relativi ai prodotti alimentari di cui
-allʼarticolo 16 capoverso 2 lettera b dellʼordinanza
-del DFI del 23 novembre 2005 sugli alimenti speciali
-(RS 817.022.104). Per poter ottenere lʼeffetto indicato,
-è necessario sostituire ogni giorno un pasto con un
-sostituto di un pasto.
-Per poter recare lʼindicazione, un alimento deve soddisfare i requisiti relativi ai prodotti alimentari di cui
-allʼarticolo 16 capoverso 2 lettera b dellʼordinanza
-del DFI del 23 novembre 2005 sugli alimenti speciali
-(RS 817.022.104). Per poter ottenere lʼeffetto indicato,
-è necessario sostituire ogni giorno due pasti con sostituti
-di un pasto.
-Lʼindicazione va accompagnata dallʼinformazione al
-consumatore che lʼeffetto benefico si ottiene con
-lʼassunzione giornaliera di almeno 0,8 g di steroli/stanoli
-vegetali.
-
-Restrizioni/avvertenze
-
-817.022.21
-
-Derrate alimentari e oggetti dʼuso
-
-Sostanza nutritiva,
-sostanza, alimento o
-categoria di alimenti
-
-Indicazione
-
-Condizioni per lʼimpiego
-
 Steroli vegetali:
 steroli estratti da
 piante, liberi o
@@ -5574,25 +5563,16 @@ Tiamina
 La tiamina contribuisce al normale
 metabolismo energetico
 
-Tiamina
-
-La tiamina contribuisce al normale funzionamento del sistema nervoso
-
-Tiamina
-
-La tiamina contribuisce alla normale funzione
-psicologica
-
-Tiamina
-
-La tiamina contribuisce alla normale funzione
-cardiaca
-
-Vitamina A
-
-La vitamina A contribuisce al normale
-metabolismo del ferro
-
+Per poter recare lʼindicazione, un alimento deve soddisfare i requisiti relativi ai prodotti alimentari di cui
+allʼarticolo 16 capoverso 2 lettera b dellʼordinanza
+del DFI del 23 novembre 2005 sugli alimenti speciali
+(RS 817.022.104). Per poter ottenere lʼeffetto indicato,
+è necessario sostituire ogni giorno due pasti con sostituti
+di un pasto.
+Lʼindicazione va accompagnata dallʼinformazione al
+consumatore che lʼeffetto benefico si ottiene con
+lʼassunzione giornaliera di almeno 0,8 g di steroli/stanoli
+vegetali.
 Il consumatore va informato che lʼeffetto benefico si
 ottiene con lʼassunzione quotidiana di almeno 1.5–2.4 g
 di steroli vegetali. Indicazioni relative allʼentità
@@ -5606,15 +5586,6 @@ essere indicate per i consumatori lʼentità della riduzione
 si manifesti («dopo 2–3 settimane»).
 Questa indicazione può essere impiegata solo per un
 alimento che è almeno una fonte di tiamina come specificato nellʼallegato 7 della presente ordinanza.
-Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di tiamina come specificato nellʼallegato 7 della presente ordinanza.
-Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di tiamina come specificato nellʼallegato 7 della presente ordinanza.
-Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di tiamina come specificato nellʼallegato 7 della presente ordinanza.
-Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di vitamina A come
-specificato nellʼallegato 7 della presente ordinanza.
 
 115
 
@@ -5636,6 +5607,25 @@ categoria di alimenti
 Indicazione
 
 Condizioni per lʼimpiego
+
+Tiamina
+
+La tiamina contribuisce al normale funzionamento del sistema nervoso
+
+Tiamina
+
+La tiamina contribuisce alla normale funzione
+psicologica
+
+Tiamina
+
+La tiamina contribuisce alla normale funzione
+cardiaca
+
+Vitamina A
+
+La vitamina A contribuisce al normale
+metabolismo del ferro
 
 Vitamina A
 
@@ -5662,6 +5652,47 @@ Vitamina A
 La vitamina A interviene nel processo
 di specializzazione delle cellule
 
+Questa indicazione può essere impiegata solo per un
+alimento che è almeno una fonte di tiamina come specificato nellʼallegato 7 della presente ordinanza.
+Questa indicazione può essere impiegata solo per un
+alimento che è almeno una fonte di tiamina come specificato nellʼallegato 7 della presente ordinanza.
+Questa indicazione può essere impiegata solo per un
+alimento che è almeno una fonte di tiamina come specificato nellʼallegato 7 della presente ordinanza.
+Questa indicazione può essere impiegata solo per un
+alimento che è almeno una fonte di vitamina A come
+specificato nellʼallegato 7 della presente ordinanza.
+Questa indicazione può essere impiegata solo per un
+alimento che è almeno una fonte di vitamina A come
+specificato nellʼallegato 7 della presente ordinanza.
+Questa indicazione può essere impiegata solo per un
+alimento che è almeno una fonte di vitamina A come
+specificato nellʼallegato 7 della presente ordinanza.
+Questa indicazione può essere impiegata solo per un
+alimento che è almeno una fonte di vitamina A come
+specificato nellʼallegato 7 della presente ordinanza.
+Questa indicazione può essere impiegata solo per un
+alimento che è almeno una fonte di vitamina A come
+specificato nellʼallegato 7 della presente ordinanza.
+Questa indicazione può essere impiegata solo per un
+alimento che è almeno una fonte di vitamina A come
+specificato nellʼallegato 7 della presente ordinanza.
+
+81
+
+Restrizioni/avvertenze
+
+817.022.21
+
+Derrate alimentari e oggetti dʼuso
+
+Sostanza nutritiva,
+sostanza, alimento o
+categoria di alimenti
+
+Indicazione
+
+Condizioni per lʼimpiego
+
 Vitamina B12
 
 La vitamina B12 contribuisce al normale
@@ -5681,50 +5712,6 @@ Vitamina B12
 
 La vitamina B12 contribuisce alla normale
 funzione psicologica
-
-Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di vitamina A come
-specificato nellʼallegato 7 della presente ordinanza.
-Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di vitamina A come
-specificato nellʼallegato 7 della presente ordinanza.
-Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di vitamina A come
-specificato nellʼallegato 7 della presente ordinanza.
-Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di vitamina A come
-specificato nellʼallegato 7 della presente ordinanza.
-Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di vitamina A come
-specificato nellʼallegato 7 della presente ordinanza.
-Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di vitamina B12 come
-specificato nellʼallegato 7 della presente ordinanza.
-Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di vitamina B12 come
-specificato nellʼallegato 7 della presente ordinanza.
-Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di vitamina B12 come
-specificato nellʼallegato 7 della presente ordinanza.
-Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di vitamina B12 come
-specificato nellʼallegato 7 della presente ordinanza.
-
-81
-
-Restrizioni/avvertenze
-
-817.022.21
-
-Derrate alimentari e oggetti dʼuso
-
-Sostanza nutritiva,
-sostanza, alimento o
-categoria di alimenti
-
-Indicazione
-
-Condizioni per lʼimpiego
 
 Vitamina B12
 
@@ -5751,26 +5738,6 @@ Vitamina B6
 La vitamina B6 contribuisce alla normale
 sintesi della cisteina
 
-Vitamina B6
-
-La vitamina B6 contribuisce al normale
-metabolismo energetico
-
-Vitamina B6
-
-La vitamina B6 contribuisce al normale
-funzionamento del sistema nervoso
-
-Vitamina B6
-
-La vitamina B6 contribuisce al normale
-metabolismo dellʼomocisteina
-
-Vitamina B6
-
-La vitamina B6 contribuisce al normale
-metabolismo delle proteine e del glicogeno
-
 Questa indicazione può essere impiegata solo per un
 alimento che è almeno una fonte di vitamina B12 come
 specificato nellʼallegato 7 della presente ordinanza.
@@ -5784,16 +5751,16 @@ Questa indicazione può essere impiegata solo per un
 alimento che è almeno una fonte di vitamina B12 come
 specificato nellʼallegato 7 della presente ordinanza.
 Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di vitamina B6 come
+alimento che è almeno una fonte di vitamina B12 come
 specificato nellʼallegato 7 della presente ordinanza.
 Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di vitamina B6 come
+alimento che è almeno una fonte di vitamina B12 come
 specificato nellʼallegato 7 della presente ordinanza.
 Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di vitamina B6 come
+alimento che è almeno una fonte di vitamina B12 come
 specificato nellʼallegato 7 della presente ordinanza.
 Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di vitamina B6 come
+alimento che è almeno una fonte di vitamina B12 come
 specificato nellʼallegato 7 della presente ordinanza.
 Questa indicazione può essere impiegata solo per un
 alimento che è almeno una fonte di vitamina B6 come
@@ -5814,6 +5781,26 @@ categoria di alimenti
 Indicazione
 
 Condizioni per lʼimpiego
+
+Vitamina B6
+
+La vitamina B6 contribuisce al normale
+metabolismo energetico
+
+Vitamina B6
+
+La vitamina B6 contribuisce al normale
+funzionamento del sistema nervoso
+
+Vitamina B6
+
+La vitamina B6 contribuisce al normale
+metabolismo dellʼomocisteina
+
+Vitamina B6
+
+La vitamina B6 contribuisce al normale
+metabolismo delle proteine e del glicogeno
 
 Vitamina B6
 
@@ -5840,20 +5827,6 @@ Vitamina B6
 La vitamina B6 contribuisce alla regolazione
 dellʼattività ormonale
 
-Vitamina C
-
-La vitamina C contribuisce al mantenimento
-della normale funzione del sistema immunitario durante e dopo uno sforzo fisico intenso
-
-Vitamina C
-
-La vitamina C contribuisce alla normale
-formazione del collagene per la normale
-funzione dei vasi sanguigni
-La vitamina C contribuisce alla normale
-formazione del collagene per la normale
-funzione delle ossa
-
 Questa indicazione può essere impiegata solo per un
 alimento che è almeno una fonte di vitamina B6 come
 specificato nellʼallegato 7 della presente ordinanza.
@@ -5870,18 +5843,17 @@ Questa indicazione può essere impiegata solo per un
 alimento che è almeno una fonte di vitamina B6 come
 specificato nellʼallegato 7 della presente ordinanza.
 Questa indicazione può essere impiegata solo per un
-alimento che fornisce un apporto giornaliero di 200 mg
-di vitamina C. Lʼindicazione va accompagnata dallʼinformazione al consumatore che lʼeffetto benefico si ottiene
-con lʼassunzione giornaliera di 200 mg in aggiunta
-allʼapporto giornaliero raccomandato di vitamina C.
-Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di vitamina C come
+alimento che è almeno una fonte di vitamina B6 come
 specificato nellʼallegato 7 della presente ordinanza.
 Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di vitamina C come
+alimento che è almeno una fonte di vitamina B6 come
 specificato nellʼallegato 7 della presente ordinanza.
-
-Vitamina C
+Questa indicazione può essere impiegata solo per un
+alimento che è almeno una fonte di vitamina B6 come
+specificato nellʼallegato 7 della presente ordinanza.
+Questa indicazione può essere impiegata solo per un
+alimento che è almeno una fonte di vitamina B6 come
+specificato nellʼallegato 7 della presente ordinanza.
 
 83
 
@@ -5901,6 +5873,17 @@ Condizioni per lʼimpiego
 
 Vitamina C
 
+La vitamina C contribuisce al mantenimento
+della normale funzione del sistema immunitario durante e dopo uno sforzo fisico intenso
+
+Vitamina C
+
+La vitamina C contribuisce alla normale
+formazione del collagene per la normale
+funzione dei vasi sanguigni
+La vitamina C contribuisce alla normale
+formazione del collagene per la normale
+funzione delle ossa
 La vitamina C contribuisce alla normale
 formazione del collagene per la normale
 funzione delle cartilagini
@@ -5917,11 +5900,10 @@ La vitamina C contribuisce al normale
 metabolismo energetico
 
 Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di vitamina C come
-specificato nellʼallegato 7 della presente ordinanza.
-Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di vitamina C come
-specificato nellʼallegato 7 della presente ordinanza.
+alimento che fornisce un apporto giornaliero di 200 mg
+di vitamina C. Lʼindicazione va accompagnata dallʼinformazione al consumatore che lʼeffetto benefico si ottiene
+con lʼassunzione giornaliera di 200 mg in aggiunta
+allʼapporto giornaliero raccomandato di vitamina C.
 Questa indicazione può essere impiegata solo per un
 alimento che è almeno una fonte di vitamina C come
 specificato nellʼallegato 7 della presente ordinanza.
@@ -5948,6 +5930,25 @@ Vitamina C
 Vitamina C
 Vitamina C
 Vitamina C
+Vitamina C
+Vitamina C
+
+84
+
+Restrizioni/avvertenze
+
+817.022.21
+
+Caratterizzazione e pubblicità. O del DFI
+
+Sostanza nutritiva,
+sostanza, alimento o
+categoria di alimenti
+
+Indicazione
+
+Condizioni per lʼimpiego
+
 Vitamina C
 
 La vitamina C contribuisce al normale
@@ -5967,22 +5968,6 @@ Vitamina C
 
 La vitamina C contribuisce alla protezione
 delle cellule dallo stress ossidativo
-
-84
-
-Restrizioni/avvertenze
-
-817.022.21
-
-Caratterizzazione e pubblicità. O del DFI
-
-Sostanza nutritiva,
-sostanza, alimento o
-categoria di alimenti
-
-Indicazione
-
-Condizioni per lʼimpiego
 
 Vitamina C
 
@@ -6009,26 +5994,6 @@ Vitamina D
 La vitamina D contribuisce a normali livelli
 di calcio nel sangue
 
-Vitamina D
-
-La vitamina D contribuisce al mantenimento
-di ossa normali
-
-Vitamina D
-
-La vitamina D contribuisce al mantenimento
-della normale funzione muscolare
-
-Vitamina D
-
-La vitamina D contribuisce al mantenimento
-di denti normali
-
-Vitamina D
-
-La vitamina D contribuisce alla normale
-funzione del sistema immunitario
-
 Questa indicazione può essere impiegata solo per un
 alimento che è almeno una fonte di vitamina C come
 specificato nellʼallegato 7 della presente ordinanza.
@@ -6039,16 +6004,16 @@ Questa indicazione può essere impiegata solo per un
 alimento che è almeno una fonte di vitamina C come
 specificato nellʼallegato 7 della presente ordinanza.
 Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di vitamina D come
+alimento che è almeno una fonte di vitamina C come
 specificato nellʼallegato 7 della presente ordinanza.
 Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di vitamina D come
+alimento che è almeno una fonte di vitamina C come
 specificato nellʼallegato 7 della presente ordinanza.
 Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di vitamina D come
+alimento che è almeno una fonte di vitamina C come
 specificato nellʼallegato 7 della presente ordinanza.
 Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di vitamina D come
+alimento che è almeno una fonte di vitamina C come
 specificato nellʼallegato 7 della presente ordinanza.
 Questa indicazione può essere impiegata solo per un
 alimento che è almeno una fonte di vitamina D come
@@ -6075,6 +6040,26 @@ Condizioni per lʼimpiego
 
 Vitamina D
 
+La vitamina D contribuisce al mantenimento
+di ossa normali
+
+Vitamina D
+
+La vitamina D contribuisce al mantenimento
+della normale funzione muscolare
+
+Vitamina D
+
+La vitamina D contribuisce al mantenimento
+di denti normali
+
+Vitamina D
+
+La vitamina D contribuisce alla normale
+funzione del sistema immunitario
+
+Vitamina D
+
 La vitamina D interviene nel processo di
 divisione delle cellule
 
@@ -6098,6 +6083,50 @@ Vitamina K
 La vitamina K contribuisce al mantenimento
 di ossa normali
 
+Questa indicazione può essere impiegata solo per un
+alimento che è almeno una fonte di vitamina D come
+specificato nellʼallegato 7 della presente ordinanza.
+Questa indicazione può essere impiegata solo per un
+alimento che è almeno una fonte di vitamina D come
+specificato nellʼallegato 7 della presente ordinanza.
+Questa indicazione può essere impiegata solo per un
+alimento che è almeno una fonte di vitamina D come
+specificato nellʼallegato 7 della presente ordinanza.
+Questa indicazione può essere impiegata solo per un
+alimento che è almeno una fonte di vitamina D come
+specificato nellʼallegato 7 della presente ordinanza.
+Questa indicazione può essere impiegata solo per un
+alimento che è almeno una fonte di vitamina D come
+specificato nellʼallegato 7 della presente ordinanza.
+Questa indicazione può essere impiegata solo per un
+alimento che è almeno una fonte di vitamina D come
+specificato nellʼallegato 7 della presente ordinanza.
+Questa indicazione può essere impiegata solo per un
+alimento che è almeno una fonte di vitamina E come
+specificato nellʼallegato 7 della presente ordinanza.
+Questa indicazione può essere impiegata solo per un
+alimento che è almeno una fonte di vitamina K come
+specificato nellʼallegato 7 della presente ordinanza.
+Questa indicazione può essere impiegata solo per un
+alimento che è almeno una fonte di vitamina K come
+specificato nellʼallegato 7 della presente ordinanza.
+
+86
+
+Restrizioni/avvertenze
+
+817.022.21
+
+Caratterizzazione e pubblicità. O del DFI
+
+Sostanza nutritiva,
+sostanza, alimento o
+categoria di alimenti
+
+Indicazione
+
+Condizioni per lʼimpiego
+
 Zinco
 
 Lo zinco contribuisce al normale
@@ -6117,46 +6146,6 @@ Zinco
 
 Lo zinco contribuisce alla normale sintesi
 del DNA
-
-Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di vitamina D come
-specificato nellʼallegato 7 della presente ordinanza.
-Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di vitamina D come
-specificato nellʼallegato 7 della presente ordinanza.
-Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di vitamina E come
-specificato nellʼallegato 7 della presente ordinanza.
-Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di vitamina K come
-specificato nellʼallegato 7 della presente ordinanza.
-Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di vitamina K come
-specificato nellʼallegato 7 della presente ordinanza.
-Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di zinco come specificato nellʼallegato 7 della presente ordinanza.
-Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di zinco come specificato nellʼallegato 7 della presente ordinanza.
-Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di zinco come specificato nellʼallegato 7 della presente ordinanza.
-Questa indicazione può essere impiegata solo per un
-alimento che è almeno una fonte di zinco come specificato nellʼallegato 7 della presente ordinanza.
-
-86
-
-Restrizioni/avvertenze
-
-817.022.21
-
-Caratterizzazione e pubblicità. O del DFI
-
-Sostanza nutritiva,
-sostanza, alimento o
-categoria di alimenti
-
-Indicazione
-
-Condizioni per lʼimpiego
 
 Zinco
 
@@ -6182,26 +6171,6 @@ Zinco
 
 Lo zinco contribuisce alla normale sintesi
 proteica
-
-Zinco
-
-Lo zinco contribuisce al mantenimento
-di ossa normali
-
-Zinco
-
-Lo zinco contribuisce al mantenimento
-di capelli normali
-
-Zinco
-
-Lo zinco contribuisce al mantenimento
-di unghie normali
-
-Zinco
-
-Lo zinco contribuisce al mantenimento
-di una pelle normale
 
 Questa indicazione può essere impiegata solo per un
 alimento che è almeno una fonte di zinco come specificato nellʼallegato 7 della presente ordinanza.
@@ -6241,6 +6210,26 @@ Condizioni per lʼimpiego
 Zinco
 
 Lo zinco contribuisce al mantenimento
+di ossa normali
+
+Zinco
+
+Lo zinco contribuisce al mantenimento
+di capelli normali
+
+Zinco
+
+Lo zinco contribuisce al mantenimento
+di unghie normali
+
+Zinco
+
+Lo zinco contribuisce al mantenimento
+di una pelle normale
+
+Zinco
+
+Lo zinco contribuisce al mantenimento
 di normali livelli di testosterone nel sangue
 
 Zinco
@@ -6263,6 +6252,14 @@ Zinco
 Lo zinco interviene nel processo di divisione
 delle cellule
 
+Questa indicazione può essere impiegata solo per un
+alimento che è almeno una fonte di zinco come specificato nellʼallegato 7 della presente ordinanza.
+Questa indicazione può essere impiegata solo per un
+alimento che è almeno una fonte di zinco come specificato nellʼallegato 7 della presente ordinanza.
+Questa indicazione può essere impiegata solo per un
+alimento che è almeno una fonte di zinco come specificato nellʼallegato 7 della presente ordinanza.
+Questa indicazione può essere impiegata solo per un
+alimento che è almeno una fonte di zinco come specificato nellʼallegato 7 della presente ordinanza.
 Questa indicazione può essere impiegata solo per un
 alimento che è almeno una fonte di zinco come specificato nellʼallegato 7 della presente ordinanza.
 Questa indicazione può essere impiegata solo per un
