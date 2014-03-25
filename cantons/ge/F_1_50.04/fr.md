@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.04"
 title: "Règlement sur le régime intérieur de la prison et le statut des personnes incarcérées"
 lang: "fr"
-version: "2013-10-01"
-source: "https://www.lexfind.ch/tolv/170194/fr"
+version: "2014-03-26"
+source: "https://www.lexfind.ch/tolv/170195/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30920"
 format: "pdf"
 ---
@@ -147,7 +147,7 @@ Art. 30 Contrôle médical et hospitalisation
 1 Le détenu est soumis à un examen médical :
 a) à sa demande;
 b) lorsque son état de santé est susceptible de présenter un danger pour lui-même ou pour autrui.
-2 En cas d’urgence ou de nécessité, le détenu peut être transféré au quartier cellulaire de l’hôpital cantonal universitaire ou au quartier carcéral psychiatrique. (1)
+2 En cas d’urgence ou de nécessité, le détenu peut être transféré au quartier cellulaire des Hôpitaux universitaires de Genève ou à l’unité hospitalière de psychiatrie pénitentiaire. (10)
 
 Chapitre VII Formation et loisirs
 Art. 31(3) Formation
@@ -338,6 +338,7 @@ Entrée en vigueur
 06.04.2011
 19.12.2012
 25.09.2013
+19.03.2014
 
 27.04.2000
 09.05.2002
@@ -347,6 +348,7 @@ Entrée en vigueur
 14.04.2011
 01.01.2013
 01.10.2013
+26.03.2014
 
 Modifications :
 1. n.t. : 8/1, 10/1, 12/1, 26/4, 28, 30/2, 50, 52;
@@ -359,3 +361,4 @@ a. : 27/2
 7. n.t. : cons., 1/3a, 36/1, 37/3, 48, 49, 50/1, 54, 56/1, 59, 60
 8. n.t. : 6/1, 14/1, 40/3, 42, 47/5, 50/1, 52/2, 59, 60, 63
 9. a. : 5°cons.
+10. n.t. : 30/2
