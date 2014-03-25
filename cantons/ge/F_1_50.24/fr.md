@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.24"
 title: "Règlement du centre éducatif de détention et d'observation de la Clairière"
 lang: "fr"
-version: "2013-10-01"
-source: "https://www.lexfind.ch/tolv/173830/fr"
+version: "2014-03-26"
+source: "https://www.lexfind.ch/tolv/173831/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31277"
 format: "pdf"
 ---
@@ -36,12 +36,12 @@ c) les sanctions disciplinaires;
 d) les réintégrations après octroi d'une libération conditionnelle;
 e) les révocations de sursis;
 f) l'exécution des courtes peines de détention;
-g) à titre exceptionnel, les placements civils ordonnés par le Tribunal tutélaire en matière de privation de liberté à des fins d'assistance.
+g) à titre exceptionnel, les placements civils ordonnés par le Tribunal de protection de l’adulte et de l’enfant en matière de placement à des fins d'assistance. (6)
 2 Il accueille également des enfants âgés de moins de 15 ans placés par le Tribunal des mineurs, pour une observation, conformément à l’article 9 de la loi fédérale régissant la
 condition pénale des mineurs, du 20 juin 2003.(3)
-Art. 2 (3) But de l’établissement
-L'établissement assure l'exécution des décisions prises par le Tribunal des mineurs et le Tribunal tutélaire. Il applique un concept de prise en charge éducative adapté à la nature et à la
-durée du placement.
+Art. 2 (6) But de l’établissement
+L'établissement assure l'exécution des décisions prises par le Tribunal des mineurs et le Tribunal de protection de l’adulte et de l’enfant. Il applique un concept de prise en charge
+éducative adapté à la nature et à la durée du placement.
 Art. 3 Définition
 A moins que cela ne soit expressément précisé, on entend par mineur, au sens du présent règlement, tant les adolescents, garçons et filles, que les enfants, garçons et filles, âgés de
 moins de 15 ans.
@@ -59,7 +59,7 @@ règlement sur l’organisation et le personnel de la prison, du 30 septembre 19
 de l'exécution des peines et mesures, du 5 octobre 1984.
 Art. 6 Autorités de placement
 1 Le Tribunal des mineurs est l’autorité de placement en matière pénale. (3)
-2 Le Tribunal tutélaire est l’autorité de placement pour les privations de liberté à des fins d’assistance.
+2 Le Tribunal de protection de l’adulte et de l’enfant est l’autorité de placement pour les placements à des fins d’assistance. (6)
 3 La détention consécutive au mandat d'amener est ordonnée par le juge ou l'officier de police.
 4 Les offices des mineurs des autres cantons peuvent également ordonner des placements, avec l'accord du directeur de l'établissement.
 Art. 7 Mandat et ordre de placement
@@ -90,8 +90,8 @@ La direction de l'établissement fixe l’horaire des activités éducatives, de
 
 Titre II Régime de l'enfermement
 Chapitre I Principe
-Art. 14 Régime ordinaire et exception
 
+Art. 14 Régime ordinaire et exception
 1 L'établissement applique un régime d'enfermement différencié en fonction de la nature du placement défini à l'article 1.
 2 Les dispositions des articles 15 à 43 constituent le régime d'enfermement ordinaire.
 3 Lorsque les circonstances l'exigent, une prise en charge individuelle du mineur peut être organisée.
@@ -163,10 +163,9 @@ d) à la demande du service médical, lequel peut accéder à tout mineur, en to
 personnel de l’établissement ou sous surveillance policière.
 3 En cas d’urgence ou de nécessité, sur préavis médical, le mineur peut être transféré par ambulance, sous surveillance policière, dans un service approprié des Hôpitaux universitaires
 de Genève.
-4 Toute hospitalisation dans une unité psychiatrique (soit en unité carcérale psychiatrique, soit dans une autre unité psychiatrique) ne peut s’effectuer que par un médecin habilité qui
-rédige un certificat d’admission hospitalière en conformité avec la loi sur le régime des personnes atteintes d’affections mentales et sur la surveillance des établissements
-psychiatriques, du 7 décembre 1979 et son règlement d’exécution, du 20 avril 1998.
-5 L’hospitalisation d’un mineur âgé de moins de 15 ans dans une unité carcérale psychiatrique est réservée.
+4 Toute hospitalisation dans une unité psychiatrique (soit en unité hospitalière de psychiatrie pénitentiaire, soit dans une autre unité psychiatrique) ne peut s’effectuer que par un
+médecin habilité qui rédige un certificat d’admission hospitalière en conformité avec les règles du code civil suisse, du 10 décembre 1907, sur le placement à des fins d’assistance.(6)
+5 L’hospitalisation d’un mineur âgé de moins de 15 ans dans une unité hospitalière de psychiatrie pénitentiaire est réservée. (6)
 Art. 28 Frais médicaux
 1 Dans la mesure où ils ne sont pas couverts par l'assurance-maladie du mineur, les frais hospitaliers, médicaux, dentaires et pharmaceutiques sont supportés par ses parents ou ses
 représentants légaux, dans le cadre de leur obligation d'entretien selon les dispositions du code civil, lorsque leur situation de fortune ou de revenu le permet. A défaut, l'autorité de
@@ -349,12 +348,14 @@ Entrée en vigueur
 06.04.2011
 19.12.2012
 25.09.2013
+19.03.2014
 
 11.11.2008
 01.01.2011
 14.04.2011
 01.01.2013
 01.10.2013
+26.03.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (5/2, 11/1, 42/3, 51/2, 53/3, 60, 61)
@@ -362,3 +363,4 @@ Modifications :
 3. n.t. : cons., 1/2, 2, 6/1, 51/3, 60
 4. n.t. : 4/3, 5/2, 11/1, 42/3, 51/2, 53/3, 60, 61
 5. a. : 6°cons.
+6. n.t. : 1/1g, 2, 6/2, 27/4, 27/5
