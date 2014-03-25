@@ -4,8 +4,8 @@ sr: "0.232.112.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/150"
 title: "Markenrechtsvertrag von Singapur vom 27. März 2006 (mit Ausführungsordnung)"
 lang: "de"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/150/20121001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-150-20121001-de-pdf-a.pdf"
+version: "2014-03-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/150/20140326/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-150-20140326-de-pdf-a.pdf"
 format: "pdf"
 ---
 
