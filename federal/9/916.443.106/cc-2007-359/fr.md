@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2014-03-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140314/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140314-fr-pdf-a.pdf"
+version: "2014-03-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140326/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140326-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 14 mars 2014)
+du 16 mai 2007 (Etat le 26 mars 2014)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -276,8 +276,8 @@ du 5 juin 2013 (RO 2013 1755), du 26 juin 2013 (RO 2013 2129), du 15 juil. 2013
 21 août 2013 (RO 2013 2783), du 30 sept. 2013 (RO 2013 3265), du 6 nov. 2013
 (RO 2013 4005), du 11 nov. 2013 (RO 2013 4089), du 13 nov. 2013 (RO 2013 4093), du
 11 déc. 2013 (RO 2013 5345), du 7 janv. 2014 (RO 2014 203), du 24 janv. 2014
-(RO 2014 391), du 18 fév. 2014 (RO 2014 509) et du 4 mars 2014, en vigueur depuis le
-14 mars 2014 (RO 2014 567).
+(RO 2014 391), du 18 fév. 2014 (RO 2014 509), du 4 mars 2014 (RO 2014 567) et du
+13 mars 2014, en vigueur depuis le 26 mars 2014 (RO 2014 705).
 
 916.443.106
 
@@ -495,8 +495,8 @@ sanitaire ainsi que les exigences en matière de certification
 vétérinaire pour l’introduction dans l’Union européenne de lait
 cru et de produits laitiers destinés à la consommation humaine,
 JO L 175 du 10.7.2010, p. 1;
-modifié en dernier lieu par le règlement (UE) no 519/2013,
-JO L 158 du 10.6.2013, p. 74.
+modifié en dernier lieu par le règlement d’exécution (UE)
+no 209/2014, JO L 66 du 6.3.2014, p. 11.
 Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
@@ -1004,8 +1004,8 @@ sanitaire ainsi que les exigences en matière de certification
 vétérinaire pour l’introduction dans l’Union européenne de lait
 cru et de produits laitiers destinés à la consommation humaine,
 JO L 175 du 10.7.2010, p. 1;
-modifié en dernier lieu par le règlement (UE) no 519/2013,
-JO L 158 du 10.6.2013, p. 74.
+modifié en dernier lieu par le règlement d’exécution (UE)
+no 209/2014, JO L 66 du 6.3.2014, p. 11.
 
 20. boyaux d’animaux pour
 enveloppes à saucisses
