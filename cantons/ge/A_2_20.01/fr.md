@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2014-03-12"
-source: "https://www.lexfind.ch/tolv/179763/fr"
+version: "2014-03-26"
+source: "https://www.lexfind.ch/tolv/179764/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -157,7 +157,7 @@ k) la commission consultative chargée d’évaluer les titres étrangers en mé
 l) la commission consultative chargée d’évaluer les titres étrangers en médecine dentaire;
 m) la commission consultative chargée d’évaluer les titres étrangers pour pratiquer en qualité d’assistant-pharmacien;
 n) la commission consultative chargée d’évaluer les titres étrangers en médecine vétérinaire;
-o) la commission consultative chargée d’évaluer les formations des psychologues;
+o) la commission consultative chargée d’évaluer les formations de s psychologues;
 p) la commission de surveillance des professions de la santé et des droits des patients;
 q) la commission chargée de statuer sur les demandes de levée du secret professionnel;
 r) la commission cantonale d’éthique de la recherche;
@@ -257,8 +257,9 @@ d’un arrêt ou d’un projet d’arrêté, à raison de 150 F par heure.(16)
 a) un forfait de 120 F par dossier rapporteur;
 b) un forfait de 20 F par dossier lecteur. (16)
 8 En dérogation à l'alinéa 2, la présidence de la commission cantonale d'éthique de la recherche est rémunérée sur la base d'un mandat. (21)
-9 La demande de paiement est présentée, datée et signée, avec le visa d’approbation de la présidence de la commission au secrétariat général du département auquel la commission
-est rattachée.(21)
+9 En dérogation aux alinéas 1 et 2, les psychiatres membres de la commission d'évaluation de la dangerosité sont rémunérés à raison de 200 F par heure. (25)
+10 La demande de paiement est présentée, datée et signée, avec le visa d’approbation de la présidence de la commission au secrétariat général du département auquel la commission
+est rattachée.(25)
 Art. 25 Tâches extraordinaires
 1 La présidence ou le membre d’une commission qui doit fournir, en dehors des séances, des travaux de rédaction ou de recherche dépassant sensiblement le cadre des activités
 ordinaires, tels qu’un rapport détaillé ou une décision motivée sur un dossier traité en commission, a droit à une indemnité supplémentaire, sur la base d’un décompte détaillé dûment
@@ -281,8 +282,8 @@ Art. 29 Membres de la fonction publique
 Les dispositions relatives au personnel de l’administration cantonale concernant l’exercice d’une activité accessoire sont applicables.
 Art. 30 Notion d’institution subventionnée
 Est considérée comme institution subventionnée, au sens de l’article 16, alinéa 3, lettre b, de la loi, celle qui perçoit une aide financière ou une indemnité au sens de la loi sur les
-indemnités et les aides financières, du 15 décembre 2005, pour autant que l’aide financière ou l’indemnité représente plus de la moitié des revenus de l’institution ou dépasse
 
+indemnités et les aides financières, du 15 décembre 2005, pour autant que l’aide financière ou l’indemnité représente plus de la moitié des revenus de l’institution ou dépasse
 100 000 F.
 
 Chapitre V Information du public
@@ -370,6 +371,7 @@ Entrée en vigueur
 15.01.2014
 26.02.2014
 05.03.2014
+19.03.2014
 
 29.08.2012
 01.01.2013
@@ -383,6 +385,7 @@ Entrée en vigueur
 22.01.2014
 05.03.2014
 12.03.2014
+26.03.2014
 
 Modifications :
 1. n. : 7/k
@@ -413,3 +416,4 @@ a. : 6/a, 6/b, 6/c, 6/d, 6/j
 22. n. : 3/cc
 23. n. : 12A; n.t. : 1, 2, 3, 4, 5, 6, 7, 8
 24. n.t. : 1/d
+25. n. : (d. : 24/9 >> 24/10) 24/9
