@@ -4,8 +4,8 @@ sr: "0.232.112.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/150"
 title: "Trattato di Singapore sul diritto dei marchi del 27 marzo 2006 (con RE)"
 lang: "it"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/150/20121001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-150-20121001-it-pdf-a.pdf"
+version: "2014-03-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/150/20140326/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-150-20140326-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ Concluso a Singapore il 27 marzo 2006
 Ratificato dalla Svizzera con strumento depositato il 6 luglio 2007
 Entrato in vigore per la Svizzera il 16 marzo 2009
 
-(Stato 1° ottobre 2012)
+(Stato 26 marzo 2014)
 
 Elenco degli articoli
 Art. 1
@@ -151,7 +151,7 @@ xvi) il termine «atto di ratifica» designa inoltre gli atti di accettazione e 
 RS 0.232.04
 RS 0.232.112.9
 
-Diritto dei marchi. Trattato di Singapore
+Diritto dei marchi. Tratt. di Singapore
 
 0.232.112.11
 
@@ -254,7 +254,7 @@ una o più classi della classificazione di Nizza.
 3) Uso effettivo Ogni Parte contraente può richiedere che, qualora sia stata depositata una dichiarazione d’intenzione di utilizzare il marchio in virtù del paragrafo 1)a)
 xvi), il depositante fornisca all’ufficio, entro il termine fissato nella propria legisla4
 
-Diritto dei marchi. Trattato di Singapore
+Diritto dei marchi. Tratt. di Singapore
 
 0.232.112.11
 
@@ -361,7 +361,7 @@ prove, qualora l’ufficio possa ragionevolmente dubitare della veridicità di u
 
 6
 
-Diritto dei marchi. Trattato di Singapore
+Diritto dei marchi. Tratt. di Singapore
 
 Art. 5
 
@@ -475,7 +475,7 @@ adempiere qualsiasi altro requisito linguistico applicabile per quel che
 riguarda l’ufficio, tenuto conto che quest’ultimo non può esigere che
 un’indicazione o un elemento della comunicazione sia redatto in più lingue.
 
-Diritto dei marchi. Trattato di Singapore
+Diritto dei marchi. Tratt. di Singapore
 
 0.232.112.11
 
@@ -591,7 +591,7 @@ non può essere richiesto che venga presentato un certificato relativo al cambia
 
 10
 
-Diritto dei marchi. Trattato di Singapore
+Diritto dei marchi. Tratt. di Singapore
 
 0.232.112.11
 
@@ -698,7 +698,7 @@ particolare, non possono essere prescritte le seguenti condizioni:
 
 12
 
-Diritto dei marchi. Trattato di Singapore
+Diritto dei marchi. Tratt. di Singapore
 
 0.232.112.11
 
@@ -809,7 +809,7 @@ b)
 Ogni Parte contraente può richiedere che per la richiesta di rinnovo venga
 pagata una tassa all’ufficio. Una volta pagata questa tassa per il periodo corrispondente alla durata iniziale della registrazione o per il periodo per il qua-
 
-Diritto dei marchi. Trattato di Singapore
+Diritto dei marchi. Tratt. di Singapore
 
 0.232.112.11
 
@@ -922,7 +922,7 @@ indicati i numeri di tutte le registrazioni, che il titolare e il licenziatario 
 
 16
 
-Diritto dei marchi. Trattato di Singapore
+Diritto dei marchi. Tratt. di Singapore
 
 0.232.112.11
 
@@ -1038,7 +1038,7 @@ voti espressi.
 
 18
 
-Diritto dei marchi. Trattato di Singapore
+Diritto dei marchi. Tratt. di Singapore
 
 0.232.112.11
 
@@ -1177,7 +1177,7 @@ b)
 Il Direttore generale o un collaboratore da lui designato è d’ufficio segretario
 dell’Assemblea e dei comitati e gruppi di lavoro di cui al comma a).
 
-Diritto dei marchi. Trattato di Singapore
+Diritto dei marchi. Tratt. di Singapore
 
 0.232.112.11
 
@@ -1302,7 +1302,7 @@ Riserve
 dichiarare per mezzo di una riserva che, nonostante l’articolo 2.1) e 2)a), le disposizioni degli articoli 3.1) e 5, 7, 8.5), 11 e 13 non sono applicabili ai marchi associati,
 22
 
-Diritto dei marchi. Trattato di Singapore
+Diritto dei marchi. Tratt. di Singapore
 
 0.232.112.11
 
@@ -1373,7 +1373,7 @@ Il Direttore generale è il depositario del presente trattato.
 
 24
 
-Diritto dei marchi. Trattato di Singapore
+Diritto dei marchi. Tratt. di Singapore
 
 0.232.112.11
 
@@ -1391,7 +1391,7 @@ Regola
 
 Espressioni abbreviate
 Indicazione del nome e dell’indirizzo
-Precisazioni relative alla domanda
+Precisazioni generali relative alla domanda
 Precisazioni relative alla nomina di un rappresentante e l’elezione di
 un domicilio
 Precisazioni relative alla data di deposito
@@ -1510,7 +1510,7 @@ una rapida consegna postale all’indirizzo in questione e che, in ogni caso,
 comprenda tutte le unità amministrative pertinenti, includendovi, se questo
 esiste, il numero civico della casa o dell’edificio.
 
-Diritto dei marchi. Trattato di Singapore
+Diritto dei marchi. Tratt. di Singapore
 
 0.232.112.11
 
@@ -1539,9 +1539,9 @@ elettronicamente.
 4) [Caratteri da usare] Ogni Parte contraente può richiedere che le indicazioni
 menzionate nei paragrafi 1) a 3) vengano redatte nei caratteri della lingua usata
 dall’ufficio.
-Regola 3
+Regola 35
 
-Precisazioni relative alla domanda
+Precisazioni generali relative alla domanda
 
 1) [Caratteri standard] Se l’ufficio di una Parte contraente utilizza caratteri (lettere e
 cifre) che considera standard e se la domanda contiene una dichiarazione nella quale
@@ -1555,20 +1555,28 @@ principali del marchio che presentano tale colore.
 3) [Numero di riproduzioni]
 a)
 
+5
+
 Se la domanda non contiene alcuna dichiarazione che indica che il depositante desidera rivendicare il colore quale elemento distintivo del marchio, la
 Parte contraente non può richiedere più
 i) di cinque riproduzioni del marchio in bianco e nero, se secondo la legislazione della Parte contraente, la domanda non può contenere o non
 contiene una dichiarazione che esprime il desiderio del depositante di
 registrare e pubblicare il marchio nei caratteri standard usati dall’ufficio
 di tale Parte contraente;
-ii) di una riproduzione del marchio in bianco e nero, se la domanda contiene una dichiarazione che esprime il desiderio del depositante di registrare e pubblicare il marchio nei caratteri standard usati dall’ufficio di
-tale Parte contraente.
+ii) di una riproduzione del marchio in bianco e nero, se la domanda contiene una dichiarazione che esprime il desiderio del depositante di regi-
+
+Aggiornata dalla mod. adottata dell’Assemblea del Tratt. di Singapore il 29 set. 2010, in
+vigore dal 1° nov. 2011 (RU 2014 1365).
+
 27
 
 0.232.112.11
-b)
 
 Proprietà industriale
+
+strare e pubblicare il marchio nei caratteri standard usati dall’ufficio di
+tale Parte contraente.
+b)
 
 Se la domanda contiene una dichiarazione che esprime il desiderio del depositante di rivendicare il colore quale elemento distintivo del marchio, una
 Parte contraente non può esigere più di cinque riproduzioni del marchio in
@@ -1598,39 +1606,65 @@ termine ragionevole fissato nell’invito, un modello del marchio.
 
 e)
 
-Il paragrafo 3)a)i) e b) si applica mutatis mutandis.
+Nonostante i commi a)–d), una rappresentazione sufficientemente chiara che
+presenti il carattere tridimensionale del marchio in un’immagine unica è sufficiente per l’attribuzione di una data di deposito.
 
-5) [Marchio ologramma, marchio di movimento, marchio di colore, marchio di
-posizione] Se la domanda contiene una dichiarazione nella quale è indicato che il
-marchio è un marchio ologramma, un marchio di movimento, un marchio di colore o
-un marchio di posizione una Parte contraente può richiedere una o più riproduzioni
-del marchio e relative precisazioni secondo quanto previsto dalle disposizioni della
-legislazione della Parte contraente.
-6) [Marchio consistente in un segno non visibile] Se la domanda contiene una
-dichiarazione nella quale è indicato che il marchio consiste in un segno non visibile,
-una Parte contraente può richiedere una o più riproduzioni di tale marchio,
-un’indicazione del tipo di marchio e relative precisazioni secondo quanto previsto
-dalle disposizioni della legislazione della Parte contraente.
-7) [Traslitterazione del marchio] Ai fini dell’articolo 3.1)a)xiii), se il marchio è
-composto, totalmente o in parte, da caratteri o da cifre diversi da quelli usati
-dall’ufficio, può essere richiesta una traslitterazione di questi caratteri e di queste
-cifre nei caratteri e nelle cifre usati dall’ufficio.
-8) [Traduzione del marchio] Ai fini dell’articolo 3.1)a)xiv), se il marchio è composto, totalmente o in parte, da una o più parole in una lingua diversa da quella o da
-quelle accettate dall’ufficio, può essere richiesta una traduzione di questa o queste
-parole nella lingua o in una delle lingue accettate dall’ufficio.
-9) [Termine per la presentazione di una prova relativa all’uso effettivo del marchio]
-Il termine di cui all’articolo 3.3) non può essere inferiore a sei mesi a decorrere dalla
-data di accettazione della domanda da parte dell’ufficio della Parte contraente presso
-il quale essa è stata depositata. Il depositante o il titolare ha diritto a una proroga di
+f)
+
+Il paragrafo 3a)i) e b) si applica mutatis mutandis.
+
+5) [Marchio ologramma] Se la domanda contiene una dichiarazione nella quale è
+indicato che il marchio è un marchio ologramma, la rappresentazione del marchio
+deve consistere in una o più immagini del marchio che rendano l’effetto olografico
+nella sua integrità. Se è del parere che l’immagine o le immagini presentate non
+rendono l’effetto olografico nella sua integrità, l’ufficio può richiedere che gli siano
+fornite immagini supplementari. L’ufficio può anche richiedere al depositante di
+fornire una descrizione del marchio ologramma.
+6) [Marchio di movimento] Se la domanda contiene una dichiarazione nella quale è
+indicato che il marchio è un marchio di movimento, la rappresentazione del marchio
+deve consistere, a scelta dell’ufficio, in un’immagine o in una serie di immagini fisse
+o in movimento che descrivono il movimento. Se è del parere che l’immagine o le
+immagini presentate non descrivono il movimento, l’ufficio può richiedere la presentazione di immagini supplementari. L’ufficio può anche richiedere che il depositante consegni una descrizione che spiega il movimento.
+7) [Marchio di colore] Se la domanda contiene una dichiarazione nella quale è
+indicato che il marchio è un marchio di colore in sé o una combinazione di colori dal
+contorno indefinito, la riproduzione del marchio deve consistere in un campione del
+colore o dei colori. L’ufficio può richiedere che il colore o i colori siano designati
 28
 
-Diritto dei marchi. Trattato di Singapore
+Diritto dei marchi. Tratt. di Singapore
 
 0.232.112.11
 
-questo termine, fatte salve le condizioni previste dalla legislazione di tale Parte
-contraente per periodi di almeno sei mesi ciascuno, fermo restando che la durata
-totale della proroga deve essere di almeno due anni e mezzo.
+con il loro nome comune. L’ufficio può anche richiedere che sia fornita una descrizione del modo in cui il colore o i colori sono applicati ai prodotti o utilizzati in
+relazione ai servizi. L’ufficio può inoltre richiedere che il colore o i colori siano
+indicati mediante un codice dei colori riconosciuto scelto dal depositante e accettato
+dall’ufficio.
+8) [Marchio di posizione] Se la domanda contiene una dichiarazione nella quale è
+indicato che il marchio è un marchio di posizione, la riproduzione del marchio deve
+consistere in un’unica immagine del marchio che mostra la sua posizione sul prodotto. L’ufficio può richiedere che siano indicati gli elementi per i quali non si rivendica la protezione. L’ufficio può anche richiedere una descrizione che spieghi la
+posizione del marchio in relazione al prodotto.
+9) [Marchio sonoro] Se la domanda contiene una dichiarazione nella quale è indicato che il marchio è un marchio sonoro, la rappresentazione del marchio deve consistere, a scelta dell’ufficio, in una notazione musicale su un pentagramma, in una
+descrizione del suono che costituisce il marchio, in una registrazione analogica o
+numerica del suono o in una combinazione di questi elementi.
+10) [Marchio diverso da un marchio sonoro consistente in un segno non visibile] Se
+la domanda contiene una dichiarazione nella quale è indicato che il marchio diverso
+da un marchio sonoro consiste in un segno non visibile, una Parte contraente può
+richiedere una o più rappresentazioni di tale marchio, un’indicazione del tipo di
+marchio e relative precisazioni secondo quanto previsto dalle disposizioni della
+legislazione della Parte contraente.
+11) [Traslitterazione del marchio] Ai fini dell’articolo 3.1)a)xiii), se il marchio è
+composto, totalmente o in parte, da caratteri o da cifre diversi da quelli usati
+dall’ufficio, può essere richiesta una traslitterazione di questi caratteri e di queste
+cifre nei caratteri e nelle cifre usati dall’ufficio.
+12) [Traduzione del marchio] Ai fini dell’articolo 3.1)a)xiv), se il marchio è composto, totalmente o in parte, da una o più parole in una lingua diversa da quella o da
+quelle accettate dall’ufficio, può essere richiesta una traduzione di questa o queste
+parole nella lingua o in una delle lingue accettate dall’ufficio.
+13) [Termine per la presentazione di una prova relativa all’uso effettivo del marchio] Il termine di cui all’articolo 3.3) non può essere inferiore a sei mesi a decorrere
+dalla data di accettazione della domanda da parte dell’ufficio della Parte contraente
+presso il quale essa è stata depositata. Il depositante o il titolare ha diritto a una
+proroga di questo termine, fatte salve le condizioni previste dalla legislazione di tale
+Parte contraente per periodi di almeno sei mesi ciascuno, fermo restando che la
+durata totale della proroga deve essere di almeno due anni e mezzo.
 Regola 4
 
 Precisazioni relative alla nomina di un rappresentante e l’elezione di
@@ -1638,6 +1672,13 @@ un domicilio
 
 1) [Indirizzo se viene nominato un rappresentante] Se viene nominato un rappresentante, una Parte contraente può considerare che l’indirizzo del rappresentante è il
 domicilio eletto.
+
+29
+
+0.232.112.11
+
+Proprietà industriale
+
 2) [Indirizzo se non viene nominato un rappresentante] Se non viene nominato un
 rappresentante e se un depositante, un titolare o un’altra persona interessata ha
 indicato come proprio indirizzo un indirizzo sul territorio della Parte contraente, tale
@@ -1677,12 +1718,8 @@ i)
 dall’indicazione in lettere del cognome o del nome principale e del o dei
 nomi personali o nomi secondari di questa persona, oppure, se detta persona
 lo preferisce, da uno dei nomi da essa usati abitualmente;
-29
 
-0.232.112.11
 ii)
-
-Proprietà industriale
 
 dall’indicazione della funzione in cui tale persona ha firmato, se tale funzione non emerge in modo esplicito dalla comunicazione.
 
@@ -1691,6 +1728,13 @@ dall’indicazione della funzione in cui tale persona ha firmato, se tale funzio
 apposta la firma, è quella del giorno in cui la comunicazione con la firma è arrivata
 all’ufficio o, se la Parte contraente lo permette, una data anteriore a quest’ultima
 data.
+
+30
+
+Diritto dei marchi. Tratt. di Singapore
+
+0.232.112.11
+
 3) [Firma di una comunicazione su carta] Se una comunicazione all’ufficio di una
 Parte contraente è fatta su carta ed è richiesta una firma, tale Parte contraente
 i)
@@ -1733,12 +1777,6 @@ nelle quali il ricevimento da parte dell’ufficio di un documento o del pagamen
 una tassa vengono considerati, rispettivamente, ricevimento del documento da parte
 dell’ufficio o pagamento della tassa all’ufficio, nei casi in cui il documento sia stato
 effettivamente ricevuto da o la tassa sia stata effettivamente pagata a
-30
-
-Diritto dei marchi. Trattato di Singapore
-
-0.232.112.11
-
 i)
 
 un’agenzia o a un ufficio periferico di tale ufficio,
@@ -1751,7 +1789,12 @@ nell’articolo 26.1)ii),
 
 iii) un servizio postale ufficiale,
 iv) un servizio di recapito della posta o un organismo indicato dalla Parte contraente,
+31
+
+0.232.112.11
 v)
+
+Proprietà industriale
 
 un indirizzo diverso dagli indirizzi designati dall’ufficio.
 
@@ -1791,19 +1834,16 @@ data. Se la richiesta di rinnovo viene presentata, o se le tasse di rinnovo veng
 pagate dopo la data in cui il rinnovo dev’essere effettuato, ogni Parte contraente può
 far dipendere l’ammissione della richiesta di rinnovo dal pagamento di una tassa
 supplementare.
-
-31
-
-0.232.112.11
 Regola 9
-
-Proprietà industriale
 
 Provvedimenti di sospensione in caso d’inosservanza di un termine
 
 1) [Condizioni relative alla proroga di termini in virtù dell’articolo 14.2)i)]
 Se una Parte contraente prevede la proroga di un termine in virtù dell’articolo 14.2)i), essa può prorogare il termine per una durata ragionevole a decorrere dalla
 data di deposito della richiesta di proroga e pretendere che la richiesta
+
+32
+
 i)
 
 comprenda l’indicazione dell’identità del richiedente, il numero della
@@ -1813,6 +1853,10 @@ ii)
 
 sia presentata entro un termine non inferiore a due mesi a decorrere dalla
 data di scadenza del termine considerato.
+
+Diritto dei marchi. Tratt. di Singapore
+
+0.232.112.11
 
 2) [Condizioni relative al proseguimento della procedura in virtù dell’articolo
 14.2)ii)] Una Parte contraente può chiedere che la richiesta di proseguimento della
@@ -1853,9 +1897,6 @@ a decorrere dalla data di scadenza del termine considerato.
 
 4) [Eccezioni menzionate nell’articolo 14.3)] Le eccezioni menzionate all’articolo
 14.3) sono i casi d’inosservanza di un termine
-
-32
-
 i)
 
 per cui è già stata accordata una misura di sospensione in virtù dell’articolo
@@ -1865,10 +1906,6 @@ ii)
 
 per la presentazione di una richiesta di una misura di sospensione in virtù
 dell’articolo 14,
-
-Diritto dei marchi. Trattato di Singapore
-
-0.232.112.11
 
 iii) per il pagamento di una tassa di rinnovo,
 iv) per il compimento di un atto davanti a una commissione di ricorso o a qualsiasi altro organo di riesame costituito nel quadro dell’ufficio,
@@ -1881,13 +1918,21 @@ vii) per la consegna di una dichiarazione che, in virtù delle disposizioni dell
 legislazione della Parte contraente, fissa una nuova data di deposito per una
 domanda d’istanza,
 viii) per la rettifica o l’aggiunta di una rivendicazione di priorità.
+33
+
+0.232.112.11
 Regola 10
+
+Proprietà industriale
 
 Condizioni relative alla richiesta di iscrizione di una licenza o alla
 richiesta di una modificazione o cancellazione dell’iscrizione di una
 licenza
 
 1) [Contenuto della richiesta]
+
+34
+
 a)
 
 Una Parte contraente può chiedere che la richiesta di iscrizione di una licenza menzionata nell’articolo 17.1) comprenda una parte o l’insieme delle
@@ -1909,24 +1954,22 @@ x) i nomi dei prodotti o dei servizi per i quali è concessa la licenza, raggrup
 prodotti o di servizi dev’essere preceduto dal numero della classe di
 questa classificazione alla quale appartiene e dev’essere presentato
 secondo l’ordine delle classi di tale classificazione;
-
-33
-
-0.232.112.11
-
-Proprietà industriale
-
 xi) l’indicazione se la licenza è una licenza esclusiva, una licenza non
 esclusiva o una licenza unica;
 xii) se del caso, se la licenza riguarda solo una parte del territorio coperto
 dalla registrazione, con un’indicazione esplicita di tale parte del territorio;
 xiii) la durata della licenza.
+
 b)
 
 Una Parte contraente può chiedere che la richiesta di modificazione o cancellazione dell’iscrizione di una licenza menzionata nell’articolo 18.1) comprenda una parte o l’insieme delle indicazioni o degli elementi seguenti:
 i) le indicazioni menzionate nei punti i) a ix) del comma a),
 ii) se la modificazione o la cancellazione concerne una delle indicazioni o
 uno degli elementi di cui al comma a), la natura e la portata della modificazione o della cancellazione di cui è richiesta l’iscrizione.
+
+Diritto dei marchi. Tratt. di Singapore
+
+0.232.112.11
 
 2) [Documenti a sostegno dell’iscrizione di una licenza]
 a)
@@ -1947,9 +1990,6 @@ contratto di licenza consenta esplicitamente alla licenza in un documento da
 lui firmato.
 
 3) [Documenti a sostegno di una modificazione dell’iscrizione di una licenza]
-
-34
-
 a)
 
 Una Parte contraente può chiedere che la richiesta di modificazione
@@ -1965,10 +2005,6 @@ b)
 Ogni Parte contraente può richiedere che un contitolare che non è parte del
 contratto di licenza consenta esplicitamente alla modificazione della licenza
 in un documento da lui firmato.
-
-Diritto dei marchi. Trattato di Singapore
-
-0.232.112.11
 
 4) [Documenti a sostegno di una cancellazione dell’iscrizione di una licenza] Una
 Parte contraente può chiedere che la richiesta di cancellazione dell’iscrizione di una
@@ -1991,14 +2027,14 @@ dal licenziatario.
 
 Proprietà industriale
 
-Modello del modulo internazionale n. 1
+Modello del modulo internazionale n. 16
 
 Domanda di registrazione di un marchio
-presentata all’ufficio di _____________
+presentata all’ufficio di _________________________________
 Spazio riservato all’ufficio
 
-Numero di riferimento del depositante5: ______________________________
-Numero di riferimento del rappresentante5: ___________________________
+Numero di riferimento del depositante:7 _______________________________
+Numero di riferimento del rappresentante:8 ____________________________
 
 1.
 
@@ -2006,6 +2042,24 @@ Richiesta di registrazione
 Si richiede con la presente la registrazione del marchio riprodotto qui di
 seguito.
 
+6
+7
+8
+
+36
+
+Nuovo testo giusta la mod. adottata dell’Assemblea del Tratt. di Singapore il 9 ott. 2012,
+in vigore dal 9 ott. 2012 (RU 2014 1365).
+Il numero di riferimento attribuito alla domanda dal depositante o dal rappresentante può
+essere indicato qui.
+Il numero di riferimento attribuito alla domanda dal depositante o dal rappresentante può
+essere indicato qui.
+
+0.232.112.11
+
+Diritto dei marchi. Tratt. di Singapore
+
+(Modulo n. 1, pag. 2)
 2.
 
 Depositante(i)
@@ -2013,60 +2067,63 @@ Depositante(i)
 2.1
 
 Se il depositante è una persona fisica,
-a) il cognome o il nome principale6:
-b) il nome(i) o il nome(i) secondario(i)6:
+a) cognome o nome principale9:
+b) nome(i) o nome(i) secondario(i)10:
 
 2.2
 
-Se il depositante è una persona giuridica,
-la denominazione ufficiale completa:
+Se il depositante è una persona giuridica, la denominazione ufficiale completa:
 
 2.3
 
 Indirizzo (compreso il codice d’avviamento postale e il Paese):
-Numero(i) di telefono
+Numero(i) di telefono:
 (prefisso compreso)
 
 Numero(i) di telefax:
 (prefisso compreso)
 
-Indirizzo elettronico
+Indirizzo elettronico:
 2.4
 
 Cittadinanza (Stato):
 Domicilio (Stato):
-Stabilimento (Stato)7:
+Stabilimento (Stato)11:
 
-5
-6
-7
-
-36
-
-Il numero di riferimento attribuito alla domanda dal depositante o dal rappresentante può
-essere indicato qui.
-I nomi da indicare nelle lettere a) e b), sono sia i nomi completi del depositante che i nomi
-usati abitualmente da quest’ultimo.
-Per «Stabilimento» s’intende uno stabilimento industriale o commerciale effettivo e serio.
-
-0.232.112.11
-
-Diritto dei marchi. Trattato di Singapore
-
-(Modulo n. 1, pag. 2)
 2.5
 
 Se il depositante è una persona giuridica, indicare:
 – la sua forma giuridica:
 – lo Stato e, se del caso, l’unità territoriale di tale Stato la cui legislazione
-è servita di base per la costituzione di detta persona giuridica:
+è servita da base per la costituzione di detta persona giuridica:
 
 2.6
 
- Barrare questa casella se vi sono più depositanti; in tal caso, redigerne
-l’elenco su un foglio supplementare, e fornire per ciascuno di essi le
-indicazioni richieste nei punti 2.1 o 2.2, 2.3, 2.4 e 2.5.8
+9
+10
+11
+12
 
+ Barrare questa casella se vi sono più depositanti; in tal caso, redigerne
+l’elenco su un foglio supplementare e fornire per ciascuno di essi le
+indicazioni richieste nei punti 2.1 o 2.2, 2.3, 2.4 e 2.512.
+
+I nomi da indicare nelle lettere a) e b) sono sia i nomi completi del depositante sia i nomi
+usati abitualmente da quest’ultimo.
+I nomi da indicare nelle lettere a) e b) sono sia i nomi completi del depositante sia i nomi
+usati abitualmente da quest’ultimo.
+Per «stabilimento» s’intende uno stabilimento industriale o commerciale effettivo e serio.
+Se sul foglio supplementare è indicato più di un depositante con indirizzi differenti ma
+nessun rappresentante, l’indirizzo da utilizzare per la corrispondenza dev’essere
+sottolineato su tale foglio.
+
+37
+
+0.232.112.11
+
+Proprietà industriale
+
+(Modulo n. 1, pag. 3)
 3.
 
 Rappresentante
@@ -2090,17 +2147,17 @@ Nome:
 3.2.1.2
 
 Indirizzo (compresi il codice di avviamento postale e il Paese):
-Numero(i) di telefono
+Numero(i) di telefono:
 (prefisso compreso)
 
 Numero(i) di telefax:
 (prefisso compreso)
 
-Indirizzo elettronico
+Indirizzo elettronico :
 3.2.2
 
  L’ufficio è già in possesso della procura.
-Numero d’ordine: __________ 9
+Numero d’ordine : ______________13
 
 3.2.3
 
@@ -2116,39 +2173,33 @@ Numero d’ordine: __________ 9
 
 4.
 
-Domicilio eletto10
+Domicilio eletto14
 
-(Modulo n. 1, pag. 3)
-8
+13
+14
 
-9
-10
+38
 
-Se sul foglio supplementare è indicato più di un depositante con indirizzi differenti ma
-nessun rappresentante, l’indirizzo da utilizzare per la corrispondenza dev’essere
-sottolineato su tale foglio.
 Non indicare nulla se non è stato o non è ancora stato attribuito un numero d’ordine alla
 procura o se il depositante o il rappresentante non ne sono ancora a conoscenza.
-Il domicilio eletto dev’essere indicato nella rubrica 4 se il depositante ,o nel caso di più
-depositanti, nessuno dei depositanti, non ha un domicilio o uno stabilimento industriale o
-commerciale effettivo e serio sul territorio della Parte contraente il cui ufficio è quello
-menzionato alla prima pagina della presente domanda, salvo quando è indicato un
-rappresentante nella rubrica 3.
+Il domicilio eletto dev’essere indicato nella rubrica 4 se il depositante o, nel caso di più
+depositanti, nessuno dei depositanti ha un domicilio o uno stabilimento industriale o
+commerciale effettivo e serio sul territorio della Parte contraente il cui ufficio sia quello
+menzionato nella prima pagina della presente domanda, salvo quando è indicato un rappresentante nella rubrica 3.
 
-37
+Diritto dei marchi. Tratt. di Singapore
 
 0.232.112.11
 
+(Modulo n. 1, pag. 4)
 5.
-
-Proprietà industriale
 
 Rivendicazione di priorità
  Il depositante rivendica la seguente priorità:
 
 5.1
 
-Paese (ufficio) del primo deposito11:
+Paese (ufficio) del primo deposito15:
 
 5.2
 
@@ -2160,8 +2211,7 @@ Numero del primo deposito (se disponibile):
 
 5.4
 
-La copia certificata conforme della domanda di cui si rivendica la
-priorità12
+La copia certificata conforme della domanda di cui si rivendica la priorità16
 
 5.4.1
 
@@ -2182,115 +2232,34 @@ La traduzione della copia certificata conforme
 
 5.5.2
 
- verrà inoltrata entro 3 mesi dalla data di deposito della presente domanda.
+ verrà inoltrata entro 3 mesi a decorrere dalla data di deposito della
+presente domanda.
 
 5.6
 
  Barrare questa casella se la priorità viene rivendicata sulla base di più
-depositi; in tal caso, redigerne l’elenco su di un foglio supplementare, e
+depositi: in tal caso, redigerne l’elenco su di un foglio supplementare e
 fornire per ciascuno di essi le indicazioni richieste nei numeri 5.1, 5.2,
 5.3, 5.4 e 5.5 e i rispettivi prodotti o servizi.
 
 6.
 
-Registrazione(i) nel Paese (ufficio) d’origine13
+Registrazione(i) nel Paese (ufficio) d’origine17
  Il certificato o i certificati di registrazione nel Paese (ufficio) d’origine
 sono allegati.
 
-(Modulo n. 1, pag. 4)
-7.
+15
 
-Protezione risultante dalla presentazione a un’esposizione
- Barrare questa casella se il depositante desidera beneficiare di una
-
-11
-
-12
-13
-
-38
+16
+17
 
 Se la domanda della quale viene rivendicata la priorità è stata depositata presso un ufficio
-che non è un ufficio nazionale (per esempio, l’OAPI, l’Ufficio Benelux dei marchi e
-l’Ufficio d’armonizzazione del mercato interno (marchi, disegni e modelli)), dev’essere
-indicato il nome di tale ufficio in vece e luogo del nome di un Paese. In caso contrario,
-non indicare il nome dell’ufficio ma quello del Paese.
-Per «copia certificata conforme» s’intende una copia della domanda di cui viene
-rivendicata la priorità, certificata conforme dall’ufficio che ha ricevuto tale domanda.
+che non è un ufficio nazionale (p. es. l’OAPI, l’Ufficio Benelux dei marchi e l’Ufficio per
+l’armonizzazione nel mercato interno (marchi, disegni e modelli), dev’essere indicato il
+nome di tale ufficio in vece e luogo del nome di un Paese. In caso contrario, non indicare
+il nome dell’ufficio ma quello del Paese.
+Per «copia certificata conforme» s’intende una copia della domanda di cui viene rivendicata la priorità, certificata conforme dall’ufficio che ha ricevuto tale domanda.
 Da compilare se il depositante desidera presentare una prova in virtù dell’articolo 6quinquies A.1) della Convenzione di Parigi al momento del deposito della domanda.
-
-Diritto dei marchi. Trattato di Singapore
-
-0.232.112.11
-
-protezione risultante dalla presentazione a un’esposizione di prodotti o
-servizi. In tal caso, fornire precisazioni su un foglio supplementare.
-8.
-
-Rappresentazione del marchio
-
-8.1
-
- Il marchio è un segno visibile.
-
-8.1.1
-
-Riproduzione del marchio:
-(8 cm  8 cm)
-
-8.2
-
- Il depositante desidera che l’ufficio registri e pubblichi il marchio nei
-caratteri standard usati da quest’ultimo.14
-
-8.3
-
- Si rivendica il colore quale elemento distintivo del marchio.
-
-8.3.1
-
-Indicazione dei colori rivendicati15
-
-8.3.2
-
-Parti principali del marchio che hanno tali colori:
-
-8.4
-
- Si tratta di un marchio tridimensionale.
- si allegano _______16 immagini differenti del marchio
-
-8.5
-
-Il marchio è un
-
-8.5.1
-
- marchio ologramma
-
-8.5.2
-
- marchio di movimento
-
-8.5.3
-
- marchio di colore
-
-8.5.4
-
- marchio di posizione
-
-14
-
-15
-16
-
-Il depositante non può formulare questa richiesta per marchi che si compongono in tutto o
-in parte di elementi figurativi. Qualora secondo il parere dell’ufficio, i marchi in questione contengono effettivamente tali elementi, l’ufficio non terrà conto del desiderio del depositante e registrerà e pubblicherà il marchio così come figura nel riquadro.
-L’indicazione del colore può essere costituita dal nome o dal codice del colore o dei
-colori rivendicati.
-Se più immagini diverse del marchio non figurano nel riquadro di cui alla rubrica 8 ma
-sono allegate al presente modulo, barrare questa casella e indicare il numero di tali immagini.
 
 39
 
@@ -2299,54 +2268,34 @@ sono allegate al presente modulo, barrare questa casella e indicare il numero di
 Proprietà industriale
 
 (Modulo n. 1, pag. 5)
-8.6
+7.
 
-Se del caso, precisazioni relative ai marchi menzionati nel punto 8.517.
+Protezione risultante dalla presentazione a un’esposizione
+ Barrare questa casella se il depositante desidera beneficiare di una
+protezione risultante dalla presentazione a un’esposizione di prodotti o
+servizi. In tal caso, fornire precisazioni su un foglio supplementare.
 
-8.7
+8.
 
-si allegano ______ 18 riproduzioni del marchio in bianco e nero.
+Rappresentazione del marchio
+(8 cm  8 cm)18
 
-8.8
+8.1
 
-si allegano ______ 14 riproduzioni del marchio a colori.
+ Il depositante desidera che l’ufficio registri e pubblichi il marchio nei
+caratteri standard usati da quest’ultimo19.
 
-8.9
+8.2
 
- Il marchio è un segno non visibile19.
+ Si rivendica il colore quale elemento distintivo del marchio.
 
-9.
+8.2.1
 
-Traslitterazione del marchio
-Il marchio o una parte del marchio sono traslitterati come segue:
+Indicazione dei colori rivendicati20:
 
-10.
+8.2.2
 
-Traduzione del marchio
-Il marchio o una parte del marchio sono tradotti come segue:
-
-11.
-
-Prodotti o servizi
-Nome dei prodotti o dei servizi20:
- Barrare questa casella se lo spazio previsto più sopra non è sufficiente;
-in tal caso, indicare il nome dei prodotti o dei servizi su un foglio
-supplementare.
-
-12.
-
-Dichiarazione sull’intenzione di usare il marchio o sull’uso effettivo del
-marchio; prova dell’uso effettivo
-
-12.1
-
- Barrare questa casella se si allega una dichiarazione.
-
-12.2
-
- Barrare questa casella se si allega una prova dell’uso effettivo.
-
-17
+Parti principali del marchio che hanno tali colori:
 
 18
 19
@@ -2355,82 +2304,76 @@ marchio; prova dell’uso effettivo
 
 40
 
-Per quanto concerne questi tipi di marchi, l’ufficio di una Parte contraente può richiedere
-una o più riproduzioni del marchio e le relative precisazioni secondo quanto previsto dalle
-disposizioni della legislazione della Parte contraente.
-Indicare il numero delle riproduzioni in bianco e nero o a colori.
-Se il marchio è un segno non visibile, l’ufficio di una Parte contraente può richiedere
-l’indicazione del tipo di marchio, una o più riproduzioni di tale marchio e relative precisazioni secondo quanto previsto dalle disposizioni della legislazione della Parte contraente.
-Se i prodotti o servizi appartengono a più classi della classificazione di Nizza, essi devono
-essere raggruppati secondo le classi di questa classificazione. Dev’essere indicato il
-numero di ogni classe e i prodotti o servizi appartenenti alla stessa classe devono essere
-raggruppati secondo l’indicazione del numero di tale classe. Ogni gruppo di prodotti o
-servizi dev’essere presentato secondo l’ordine delle classi della classificazione di Nizza.
-Se tutti i prodotti o servizi appartengono ad una sola classe della classificazione di Nizza,
-dev’essere indicato il numero di tale classe.
+La dimensione del campo previsto per la rappresentazione del marchio è indicativa. Gli
+uffici possono autorizzare rappresentazioni in formati più grandi.
+Il depositante non può formulare questa richiesta per marchi che si compongono del tutto
+o in parte di elementi figurativi. Qualora, secondo il parere dell’ufficio, i marchi in questione contengono effettivamente tali elementi, l’ufficio non terrà conto del desiderio del
+depositante e registrerà e pubblicherà il marchio così come figura nel riquadro.
+L’indicazione del colore può essere costituita dal nome o dal codice del colore o dei
+colori rivendicati.
 
-Diritto dei marchi. Trattato di Singapore
+Diritto dei marchi. Tratt. di Singapore
 
 0.232.112.11
 
 (Modulo n. 1, pag. 6)
-13.
+9.
 
-Condizioni riguardanti le lingue
- Barrare questa casella se si acclude un allegato riguardante
-l’adempimento di ogni condizione applicabile riguardante le lingue nei
-confronti dell’ufficio.21
+Tipo di marchio
 
-14.
+9.1
 
-Firma o sigillo
+Si tratta di un
 
-14.1
+9.1.1
 
-Nome della persona fisica che firma o di cui viene usato il sigillo:
+ marchio tridimensionale
+ si allegano ……21 immagini differenti del marchio.
 
-14.2
+9.1.2
 
- Barrare la relativa casella a seconda che sia apposta la firma o sia
-utilizzato il sigillo da parte del o a nome del:
+ marchio ologramma.
+ si allegano ……22 immagini differenti del marchio.
 
-14.2.1
+9.1.3
 
- depositante.
+ marchio di movimento23
+ descrizione che spiega il movimento:
+_________________________________
+ si allegano immagini supplementari che descrivono il movimento.
 
-14.2.2
+9.1.4
 
- rappresentante.
+ marchio di colore
+ indicazione dei colori rivendicati24:
+_________________________________
+ indicazione del modo in cui il colore o i colori sono applicati ai
+prodotti o utilizzati in relazione ai servizi:
+_________________________________
 
-14.3
+9.1.5
 
-Data della firma o dell’apposizione del sigillo:
-
-14.4
-
-Firma o sigillo:
-
-15.
-
-Tassa(e)
-
-15.1
-
-Valuta e ammontare della(e) tassa(e) pagata(e) con riferimento alla presente domanda:
-
-15.2
-
-Modo di pagamento:
-
-16.
-
-Fogli supplementari e allegati
- Barrare questa casella se si accludono allegati o fogli supplementari;
-indicare il numero totale dei fogli e degli allegati:
+ marchio di posizione
+ indicazione della posizione in relazione al prodotto:
+_________________________________
+ indicazione degli elementi per i quali non si rivendica la protezione:
+_________________________________
 
 21
 
-Non utilizzare questa casella se l’ufficio ammette solamente una lingua.
+22
+
+23
+
+24
+
+Se più immagini differenti del marchio non figurano nel riquadro previsto alla rubrica 8
+ma sono allegate al presente modulo, barrare questa casella e indicare il numero di immagini.
+Se più immagini differenti del marchio non figurano nel riquadro previsto alla rubrica 8
+ma sono allegate al presente modulo, barrare questa casella e indicare il numero di immagini.
+Per quanto riguarda questo tipo di marchio, l’ufficio di una Parte contraente ha la possibilità di richiedere un’immagine o una serie di immagini fisse o in movimento che descrivono il movimento.
+L’indicazione del colore può essere costituita dal nome o dal codice del colore o dei
+colori rivendicati.
 
 41
 
@@ -2438,13 +2381,161 @@ Non utilizzare questa casella se l’ufficio ammette solamente una lingua.
 
 Proprietà industriale
 
+(Modulo n. 1, pag. 7)
+9.1.6
+
+ marchio sonoro25
+ è fornita la notazione musicale su un pentagramma.
+ descrizione del suono che costituisce il marchio:
+_________________________________
+ indicazione secondo cui si allega una registrazione del suono.
+
+9.1.7
+
+ marchio diverso da un marchio sonoro consistente in un segno non
+visibile 26.
+
+9.2
+
+si allegano ……27 riproduzioni del marchio in bianco e nero.
+
+9.3
+
+si allegano ……28 riproduzioni del marchio a colori.
+
+10.
+
+Traslitterazione del marchio
+Il marchio o una parte del marchio sono traslitterati come segue:
+
+11.
+
+Traduzione del marchio
+Il marchio o una parte del marchio sono tradotti come segue:
+
+25
+
+26
+
+27
+28
+
+42
+
+La rappresentazione del marchio deve consistere, a scelta dell’ufficio, in una notazione
+musicale su un pentagramma, in una descrizione del suono che costituisce il marchio, in
+una registrazione analogica o numerica del suono o in una combinazione di questi elementi.
+Se il marchio è un segno non visibile diverso da un marchio sonoro, l’ufficio di una Parte
+contraente può richiedere l’indicazione del tipo di marchio, una o più rappresentazioni del
+marchio e relative precisazioni secondo quanto previsto dalle disposizioni della legislazione della Parte contraente.
+Indicare il numero delle riproduzioni in bianco e nero o a colori.
+Indicare il numero delle riproduzioni in bianco e nero o a colori.
+
+Diritto dei marchi. Tratt. di Singapore
+
+0.232.112.11
+
+(Modulo n. 1, pag. 8)
+12.
+
+Prodotti o servizi
+Nome dei prodotti o dei servizi29:
+ Barrare questa casella se lo spazio previsto sopra non è sufficiente; in
+tal caso, indicare il nome dei prodotti o dei servizi su un foglio supplementare.
+
+13.
+
+Dichiarazione sull’intenzione di usare il marchio o sull’uso effettivo del
+marchio; prova dell’uso effettivo
+
+13.1
+
+ Barrare questa casella se si allega una dichiarazione.
+
+13.2
+
+ Barrare questa casella se si allega una prova dell’uso effettivo.
+
+14.
+
+Condizioni riguardanti le lingue
+ Barrare questa casella se si acclude un allegato riguardante l’adempimento dei requisiti concernenti le lingue in vigore nell’ufficio30.
+
+15.
+
+Firma o sigillo
+
+15.1
+
+Nome della persona fisica che firma o di cui viene usato il sigillo:
+
+15.2
+
+Barrare la relativa casella a seconda che sia apposta la firma o sia utilizzato
+il sigillo da parte o a nome del
+
+15.2.1
+
+ depositante.
+
+15.2.2
+
+ rappresentante.
+
+15.3
+
+Data della firma o dell’apposizione del sigillo:
+
+15.4
+
+Firma o sigillo:
+
+29
+
+30
+
+Se i prodotti o i servizi appartengono a più classi della classificazione di Nizza, essi
+devono essere raggruppati secondo le classi di detta classificazione. Dev’essere indicato il
+numero di ogni classe e i prodotti o servizi appartenenti alla stessa classe devono essere
+raggruppati secondo l’indicazione del numero di tale classe. Ogni gruppo di prodotti o
+servizi dev’essere presentato secondo l’ordine delle classi della classificazione di Nizza.
+Se tutti i prodotti o servizi appartengono a una sola classe della classificazione di Nizza,
+dev’essere indicato il numero di tale classe.
+Non utilizzare questa casella se l’ufficio ammette una sola lingua.
+
+43
+
+0.232.112.11
+
+Proprietà industriale
+
+(Modulo n. 1, pag. 9)
+16.
+
+Tassa(e)
+
+16.1
+
+Valuta e importo(i) della(e) tassa(e) pagata(e) con riferimento alla presente
+domanda:
+
+16.2
+
+Modo di pagamento:
+
+17.
+
+Fogli supplementari e allegati
+ Barrare questa casella se si accludono fogli supplementari o allegati e
+indicare il numero totale dei fogli e degli allegati:
+
 Modello del modulo internazionale n. 2
 
 Procura
 per le procedure davanti all’ufficio:
 Spazio riservato all’ufficio
 
-Numero di riferimento della persona che nomina il rappresentante22:
+Numero di riferimento della persona che nomina il rappresentante31:
 _______________________________________
 
 1.
@@ -2455,7 +2546,7 @@ rappresentante.
 
 2.
 
-Nome della persona che nomina il rappresentante23
+Nome della persona che nomina il rappresentante32
 
 3.
 
@@ -2465,21 +2556,10 @@ Rappresentante
 
 Nome:
 
-3.2
+31
+32
 
-Indirizzo (compresi il codice d’avviamento postale e il Paese):
-Numero(i) di telefono
-(prefisso compreso)
-
-Numero(i) di telefax:
-(prefisso compreso)
-
-Indirizzo elettronico:
-
-22
-23
-
-42
+44
 
 Si può indicare in questo spazio il numero di riferimento attribuito alla presente procura
 dalla persona che nomina il rappresentante.
@@ -2490,9 +2570,26 @@ da indicare è quello del titolare, come figura nel registro dei marchi. Se tale
 persona interessata ma non è né un depositante né un titolare, si deve indicare il nome
 completo di tale persona o il nome che questa persona usa d’abitudine.
 
-Diritto dei marchi. Trattato di Singapore
+Diritto dei marchi. Tratt. di Singapore
+
+3.2
 
 0.232.112.11
+
+Indirizzo (compresi il codice d’avviamento postale e il Paese):
+Numero(i) di telefono
+(prefisso compreso)
+
+Numero(i) di telefax:
+(prefisso compreso)
+
+Indirizzo elettronico:
+
+45
+
+0.232.112.11
+
+Proprietà industriale
 
 (Modulo n. 2, pag. 2)
 4.
@@ -2511,11 +2608,11 @@ nominato il rappresentante, fatte salve le eccezioni eventuali menzionate su un 
 
 4.2.1
 
-alle domande riguardanti i seguenti marchi24:
+alle domande riguardanti i seguenti marchi33:
 
 4.2.2
 
-alle domande con i seguenti numeri,25 come pure a tutte le registrazioni che
+alle domande con i seguenti numeri,34 come pure a tutte le registrazioni che
 ne risultano:
 
 4.2.3
@@ -2553,8 +2650,10 @@ tale non si estende a tutti gli atti della procedura e indicare qui o su un
 foglio supplementare gli atti ai quali non si estendono i poteri del
 rappresentante:
 
-24
-25
+33
+34
+
+46
 
 Compilare se la procura è depositata presso l’ufficio unitamente alle domande.
 Se la domanda non ha ancora un numero o se il depositante o il suo rappresentante non ne
@@ -2567,11 +2666,9 @@ cui, a conoscenza del depositante o del suo rappresentante, l’ufficio ha ricev
 domanda e da un numero di identificazione attribuito alla domanda dal depositante o
 dal suo rappresentante.
 
-43
+Diritto dei marchi. Tratt. di Singapore
 
 0.232.112.11
-
-Proprietà industriale
 
 (Modulo n. 2, pag. 3)
 6.
@@ -2596,11 +2693,11 @@ Fogli supplementari e allegati
  Barrare questa casella se vengono acclusi fogli supplementari o allegati
 e indicare il numero totale dei fogli e degli allegati:
 
-44
-
-Diritto dei marchi. Trattato di Singapore
+47
 
 0.232.112.11
+
+Proprietà industriale
 
 Modello del modulo internazionale n. 3
 
@@ -2609,8 +2706,8 @@ relativa a registrazioni o domande di registrazione di marchi
 presentata all’ufficio di _____________
 Spazio riservato all’ufficio
 
-Numero di riferimento del titolare o del depositante26: __________________
-Numero di riferimento del rappresentante26: __________________________
+Numero di riferimento del titolare o del depositante35:___________________
+Numero di riferimento del rappresentante26: ___________________________
 
 1.
 
@@ -2629,14 +2726,14 @@ Numero delle registrazioni:
 
 2.2
 
-Numero delle domande27:
+Numero delle domande36:
 
 2.3
 
  Se lo spazio previsto nel punto 2.1 o 2.2 non è sufficiente, barrare
 questa casella e fornire le indicazioni su un foglio supplementare.
 
-26
+35
 
 Indicare eventualmente il numero di riferimento attribuito dal titolare o dal depositante o
 il numero di riferimento attribuito dal mandatario alla presente richiesta.
@@ -2650,13 +2747,13 @@ data in cui, a conoscenza del depositante o del suo rappresentante, l’ufficio 
 ricevuto la domanda e da un numero di identificazione attribuito alla domanda dal
 depositante o dal suo rappresentante.
 
-27
+36
 
-45
+48
 
 0.232.112.11
 
-Proprietà industriale
+Diritto dei marchi. Tratt. di Singapore
 
 (Modulo n. 3, pag. 2)
 3.
@@ -2666,7 +2763,7 @@ Titolare(i) o depositante(i)
 3.1
 
 Se il titolare o il depositante è una persona fisica,
-a) il cognome o il nome principale28:
+a) il cognome o il nome principale37:
 b) il nome(i) o il nome(i) secondario(i)28:
 
 3.2
@@ -2710,7 +2807,7 @@ Numero(i) di telefax:
 Indirizzo elettronico:
 4.3
 
-Numero d’ordine della procura29:
+Numero d’ordine della procura38:
 
 5.
 
@@ -2723,14 +2820,12 @@ Indicazione del o dei cambiamenti
 6.1
 
 Elementi da modificare:
-Elementi modificati30:
+Elementi modificati39:
 
-28
+37
 
-29
-30
-
-46
+38
+39
 
 I nomi da indicare nelle lettere a) e b) sono quelli che erano indicati nelle domande alle
 quali si riferisce la presente richiesta o che sono iscritti per quanto riguarda le
@@ -2739,9 +2834,11 @@ Non indicare nulla se alla procura non è ancora stato attribuito un numero d’
 titolare o il depositante o il suo rappresentante non ne sono a conoscenza.
 Indicare i nomi o gl’indirizzi modificati.
 
-Diritto dei marchi. Trattato di Singapore
+49
 
 0.232.112.11
+
+Proprietà industriale
 
 (Modulo n. 3, pag. 3)
 6.2
@@ -2798,21 +2895,20 @@ Fogli supplementari e allegati
  Barrare questa casella se sono acclusi fogli supplementari o allegati;
 indicare il numero totale dei fogli e degli allegati:
 
-47
+50
+
+Diritto dei marchi. Tratt. di Singapore
 
 0.232.112.11
 
-Proprietà industriale
-
 Modello del modulo internazionale n. 4
-
 Richiesta d’iscrizione di cambiamento di titolare
 relativa a registrazioni di marchi o domande di registrazione di marchi
 presentata all’ufficio di _____________
 Spazio riservato all’ufficio
 
-Numero di riferimento del titolare o del depositante31:_____________________
-Numero di riferimento del rappresentante31: _____________________________
+Numero di riferimento del titolare o del depositante40: ____________________
+Numero di riferimento del rappresentante31: ____________________________
 
 1.
 
@@ -2831,7 +2927,7 @@ Numero delle registrazioni:
 
 2.2
 
-Numero delle domande32:
+Numero delle domande41:
 
 2.3
 
@@ -2848,7 +2944,7 @@ Prodotti o servizi interessati dal cambiamento
 servizi elencati nelle domande o registrazioni menzionate nella
 rubrica 2.
 
-31
+40
 
 Indicare eventualmente il numero di riferimento attribuito dal titolare o dal depositante o
 il numero di riferimento attribuito dal mandatario alla presente richiesta.
@@ -2862,13 +2958,13 @@ data in cui, a conoscenza del depositante o del suo rappresentante, l’ufficio 
 ricevuto la domanda e da un numero di identificazione attribuito alla domanda dal
 depositante o dal suo rappresentante.
 
-32
+41
 
-48
-
-Diritto dei marchi. Trattato di Singapore
+51
 
 0.232.112.11
+
+Proprietà industriale
 
 (Modulo n. 4, pag. 2)
 3.2
@@ -2939,11 +3035,11 @@ fusione.
  Si allega una copia, certificata conforme all’originale di un documento
 che apporta la prova del cambiamento.
 
-49
+52
 
 0.232.112.11
 
-Proprietà industriale
+Diritto dei marchi. Tratt. di Singapore
 
 (Modulo n. 4, pag. 3)
 5.
@@ -2953,8 +3049,8 @@ Titolare(i) o depositante(i)
 5.1
 
 Se il titolare o il depositante è una persona fisica,
-a) il cognome o nome principale33:
-b) il nome(i) o nome(i) secondario(i) 33:
+a) il cognome o nome principale42:
+b) il nome(i) o nome(i) secondario(i) 42:
 
 5.2
 
@@ -3006,13 +3102,11 @@ Numero(i) di telefax:
 Indirizzo elettronico:
 6.3
 
-33
+42
 
-34
+43
 
-50
-
-Numero d’ordine della procura34:
+Numero d’ordine della procura43:
 
 I nomi da indicare nelle lettere a) e b) sono quelli che figurano nelle domande alle quali si
 riferisce la presente richiesta o che sono iscritti per quanto riguarda le registrazioni alle
@@ -3020,9 +3114,11 @@ quali si riferisce la presente richiesta.
 Non indicare nulla se alla procura non è ancora stato attribuito un numero d’ordine o se il
 titolare o il depositante o il suo rappresentante non ne sono a conoscenza.
 
+53
+
 0.232.112.11
 
-Diritto dei marchi. Trattato di Singapore
+Proprietà industriale
 
 (Modulo n. 4, pag. 4)
 7.
@@ -3036,7 +3132,7 @@ Nuovo(i) proprietario(i)
 8.1
 
 Se il nuovo proprietario è una persona fisica,
-a) il cognome o il nome principale35:
+a) il cognome o il nome principale44:
 b) il nome(i) o il nome(i) secondario(i) 35:
 
 8.2
@@ -3058,7 +3154,7 @@ Indirizzo elettronico:
 
 Stato del quale è cittadino il nuovo proprietario:
 Stato del domicilio:
-Stato dello stabilimento36:
+Stato dello stabilimento45:
 
 8.5
 
@@ -3070,7 +3166,7 @@ Se il nuovo proprietario è una persona giuridica indicare
 
  Barrare questa casella se vi sono più nuovi proprietari; in tal caso,
 redigerne l’elenco su un foglio supplementare, e fornire per ciascuno di
-essi le indicazioni richieste nei punti 8.1 o 8.2, 8.3, 8.4 e 8.537.
+essi le indicazioni richieste nei punti 8.1 o 8.2, 8.3, 8.4 e 8.546.
 
 9.
 
@@ -3088,9 +3184,11 @@ Rappresentante del nuovo proprietario
 
 Identità del rappresentante
 
-35
-36
-37
+44
+45
+46
+
+54
 
 I nomi da indicare nelle lettere a) e b) sono sia i nomi completi del nuovo proprietario che
 i nomi usati abitualmente da quest’ultimo.
@@ -3099,11 +3197,9 @@ Se l’elenco che figura sul foglio supplementare indica più nuovi proprietari 
 differenti ma senza rappresentante, l’indirizzo da usare per la corrispondenza dev’essere
 sottolineato sul foglio supplementare.
 
-51
-
 0.232.112.11
 
-Proprietà industriale
+Diritto dei marchi. Tratt. di Singapore
 
 (Modulo n. 4, pag. 5)
 9.2.1.1
@@ -3123,7 +3219,7 @@ Indirizzo elettronico:
 9.2.2
 
  La procura è già stata trasmessa all’ufficio
-numero d’ordine _______ 38
+numero d’ordine _______ 47
 
 9.2.3
 
@@ -3139,7 +3235,7 @@ numero d’ordine _______ 38
 
 10.
 
-Domicilio eletto del nuovo proprietario39
+Domicilio eletto del nuovo proprietario48
 
 11.
 
@@ -3174,10 +3270,8 @@ Data della firma o dell’apposizione del sigillo:
 
 Firma o sigillo:
 
-38
-39
-
-52
+47
+48
 
 Non indicare nulla se non è stato o non è ancora stato attribuito un numero d’ordine alla
 procura o se il nuovo proprietario o il rappresentante non ne sono ancora a conoscenza.
@@ -3187,9 +3281,11 @@ nuovi proprietari non ha né domicilio né stabilimento industriale o commercial
 e serio sul territorio della Parte contraente il cui l’ufficio è l’ufficio menzionato nella prima pagina della presente richiesta, a meno che un rappresentante non sia indicato nella
 rubrica 9.
 
-Diritto dei marchi. Trattato di Singapore
+55
 
 0.232.112.11
+
+Proprietà industriale
 
 (Modulo n. 4, pag. 6)
 12.
@@ -3211,11 +3307,11 @@ Fogli supplementari e allegati
  Barrare questa casella se sono acclusi fogli supplementari o allegati e
 indicare il numero totale dei fogli e degli allegati:
 
-53
+56
+
+Diritto dei marchi. Tratt. di Singapore
 
 0.232.112.11
-
-Proprietà industriale
 
 Modello del modulo internazionale n. 5
 
@@ -3243,7 +3339,7 @@ Numero delle registrazioni:
 
 2.2
 
-Numero delle domande40:
+Numero delle domande49:
 
 2.3
 
@@ -3267,9 +3363,7 @@ registrazione e se solamente alcuni dei prodotti o dei servizi elencati in
 questa domanda o in questa registrazione sono interessati dalla
 cessione e indicare i prodotti o i servizi interessati dalla cessione:
 
-40
-
-54
+49
 
 Se la domanda non ha ancora un numero o se il cedente o il suo rappresentante non ne
 sono a conoscenza, è possibile designare la domanda nel modo seguente:
@@ -3281,9 +3375,11 @@ data in cui, a conoscenza del depositante o del suo rappresentante, l’ufficio 
 ricevuto la domanda e da un numero di identificazione attribuito alla domanda dal
 depositante o dal suo rappresentante.
 
-Diritto dei marchi. Trattato di Singapore
+57
 
 0.232.112.11
+
+Proprietà industriale
 
 (Modulo n. 5, pag. 2)
 3.3
@@ -3304,7 +3400,7 @@ Cedente(i)
 4.1
 
 Se il cedente è una persona fisica,
-a) il relativo cognome o nome principale41:
+a) il relativo cognome o nome principale50:
 b) il nome(i) o il nome(i) secondario(i)41:
 
 4.2
@@ -3335,7 +3431,7 @@ Cessionario
 5.1
 
 Se il cessionario è una persona fisica,
-a) il relativo cognome o nome principale42:
+a) il relativo cognome o nome principale51:
 b) il nome(i) o il nome(i) secondario(i)42:
 
 5.2
@@ -3343,7 +3439,7 @@ b) il nome(i) o il nome(i) secondario(i)42:
 Se il cessionario è una persona giuridica, la denominazione ufficiale
 completa:
 
-41
+50
 
 Il nomi da indicare nelle lettere a) e b) sono quelli che erano indicati nelle domande alle
 quali si riferisce il presente certificato o che sono iscritti per quanto riguarda le
@@ -3351,13 +3447,13 @@ registrazioni alle quali si riferisce detto certificato.
 I nomi da indicare nelle lettere a) e b) devono essere i nomi completi del cessionario o i
 nomi usati d’abitudine da quest’ultimo.
 
-42
+51
 
-55
+58
 
 0.232.112.11
 
-Proprietà industriale
+Diritto dei marchi. Tratt. di Singapore
 
 (Modulo n. 5, pag. 3)
 5.3
@@ -3419,11 +3515,11 @@ Fogli supplementari e allegati
  Barrare questa casella se si accludono fogli supplementari o allegati e
 indicare il numero totale dei fogli e degli allegati:
 
-56
-
-Diritto dei marchi. Trattato di Singapore
+59
 
 0.232.112.11
+
+Proprietà industriale
 
 Modello del modulo internazionale n. 6
 
@@ -3450,7 +3546,7 @@ Numero delle registrazioni:
 
 2.2
 
-Numero delle domande43:
+Numero delle domande52:
 
 2.3
 
@@ -3473,7 +3569,9 @@ registrazione e se la cessione riguarda solamente alcuni dei prodotti o
 dei servizi elencati in questa domanda o in questa registrazione e
 indicare i prodotti o i servizi che sono interessati dalla cessione:
 
-43
+52
+
+60
 
 Se la domanda non ha ancora un numero o se il cedente o il suo rappresentante non ne
 sono a conoscenza, è possibile designare la domanda nel modo seguente:
@@ -3485,11 +3583,9 @@ data in cui, a conoscenza del cedente o del suo rappresentante, l’ufficio ha r
 la domanda e da un numero di identificazione attribuito alla domanda dal cedente o
 dal suo rappresentante.
 
-57
+Diritto dei marchi. Tratt. di Singapore
 
 0.232.112.11
-
-Proprietà industriale
 
 (Modulo n. 6, pag. 2)
 3.3
@@ -3510,7 +3606,7 @@ Cedente(i)
 4.1
 
 Se il cedente è una persona fisica,
-a) il cognome o nome principale44:
+a) il cognome o nome principale53:
 b) il nome(i) o il nome(i) secondario(i)44:
 
 4.2
@@ -3540,7 +3636,7 @@ Cessionario
 5.1
 
 Se il cessionario è una persona fisica,
-a) il cognome o nome principale45:
+a) il cognome o nome principale54:
 b) il nome(i) o il nome(i) secondario(i)45:
 
 5.2
@@ -3548,7 +3644,7 @@ b) il nome(i) o il nome(i) secondario(i)45:
 Se il cessionario è una persona giuridica, la denominazione ufficiale
 completa:
 
-44
+53
 
 I nomi da indicare nelle lettere a) e b) sono quelli che figurano nelle domande alle quali si
 riferisce il presente documento o che sono iscritti nelle registrazioni alle quali si riferisce
@@ -3556,13 +3652,13 @@ il presente documento.
 I nomi da indicare nelle lettere a) e b) sono i nomi completi del cessionario o i nomi usati
 d’abitudine da quest’ultimo.
 
-45
+54
 
-58
+61
 
 0.232.112.11
 
-Diritto dei marchi. Trattato di Singapore
+Proprietà industriale
 
 (Modulo n. 6, pag. 3)
 5.3
@@ -3635,11 +3731,11 @@ indicare il numero totale dei fogli e degli allegati:
  Barrare questa casella se si acclude un allegato e indicare il numero
 delle pagine dell’allegato e il numero degli eventuali fogli supplementari che accompagnano l’allegato:
 
-59
+62
 
 0.232.112.11
 
-Proprietà industriale
+Diritto dei marchi. Tratt. di Singapore
 
 Allegato del modulo n. 6
 
@@ -3682,6 +3778,7 @@ b)
 
 C. Cessione del diritto ad iniziare un’azione giudiziaria
  Il cessionario ha il diritto di procedere in giudizio per ogni violazione commessa precedentemente.
+
 D. Contropartita
 a)
 
@@ -3696,13 +3793,14 @@ c)
 
  Il cedente conferma di aver ricevuto la contropartita sopra citata.
 
-60
-
-Diritto dei marchi. Trattato di Singapore
+63
 
 0.232.112.11
 
+Proprietà industriale
+
 (Allegato del modulo n. 6, pag. 2)
+
 E. Data effettiva della cessione
 a)
 
@@ -3713,11 +3811,11 @@ b)
 
  La cessione è valida a decorrere dalla data seguente:
 
-61
+64
+
+Diritto dei marchi. Tratt. di Singapore
 
 0.232.112.11
-
-Proprietà industriale
 
 Modello del modulo internazionale n. 7
 
@@ -3726,8 +3824,8 @@ in registrazioni di marchi o in domande di registrazione di marchi
 presentato all’ufficio di _____________
 Spazio riservato all’ufficio
 
-Numero di riferimento del titolare o del depositante46:___________________
-Numero di riferimento del rappresentante46: ___________________________
+Numero di riferimento del titolare o del depositante55: __________________
+Numero di riferimento del rappresentante46: __________________________
 
 1.
 
@@ -3746,14 +3844,14 @@ Numeri delle registrazioni:
 
 2.2
 
-Numeri delle domande47:
+Numeri delle domande56:
 
 2.3
 
  Se lo spazio previsto nel punto 2.1 o 2.2 non è sufficiente, barrare
 questa casella e fornire le indicazioni su un foglio supplementare.
 
-46
+55
 
 Indicare eventualmente il numero di riferimento attribuito dal titolare o dal depositante o
 il numero di riferimento attribuito dal mandatario alla presente richiesta.
@@ -3767,13 +3865,13 @@ data in cui, a conoscenza del depositante o del suo rappresentante, l’ufficio 
 ricevuto la domanda e da un numero di identificazione attribuito alla domanda dal
 depositante o dal suo rappresentante.
 
-47
+56
 
-62
+65
 
 0.232.112.11
 
-Diritto dei marchi. Trattato di Singapore
+Proprietà industriale
 
 (Modulo n. 7, pag. 2)
 3.
@@ -3783,7 +3881,7 @@ Titolare(i) o depositante(i)
 3.1
 
 Se il titolare o il depositante è una persona fisica,
-a) il cognome o nome principale48:
+a) il cognome o nome principale57:
 b) il nome(i) o nome(i) secondario(i)48:
 
 3.2
@@ -3826,7 +3924,7 @@ Numero(i) di telefax:
 Indirizzo elettronico:
 4.3
 
-Numero d’ordine della procura49:
+Numero d’ordine della procura58:
 
 5.
 
@@ -3847,20 +3945,20 @@ Elementi corretti:
 sufficiente; in tal caso indicare gli elementi da correggere e quelli
 corretti su un foglio supplementare.
 
-48
+57
 
 I nomi da indicare nelle lettere a) e b) sono quelli che figurano nelle domande o sono
 iscritti nelle registrazioni, alle quali si riferisce la presente richiesta.
 Non indicare nulla se alla procura non è ancora stato attribuito un numero d’ordine o se
 tale numero non è ancora noto al titolare o al depositante o al suo rappresentante.
 
-49
+58
 
-63
+66
+
+Diritto dei marchi. Tratt. di Singapore
 
 0.232.112.11
-
-Proprietà industriale
 
 (Modulo n. 7, pag. 3)
 7.
@@ -3911,11 +4009,11 @@ Fogli supplementari e allegati
  Barrare questa casella se sono acclusi fogli supplementari o allegati e
 indicare il numero totale di tali fogli e allegati:
 
-64
+67
 
 0.232.112.11
 
-Diritto dei marchi. Trattato di Singapore
+Proprietà industriale
 
 Modello del modulo internazionale n. 8
 
@@ -3923,7 +4021,7 @@ Richiesta di rinnovo di una registrazione
 presentato all’ufficio di _____________
 Spazio riservato all’ufficio
 
-Numero di riferimento del titolare50:
+Numero di riferimento del titolare59:
 Numero di riferimento del rappresentante50:
 
 1.
@@ -3952,7 +4050,7 @@ Titolare(i)
 3.1
 
 Si il titolare è una persona fisica,
-a) il cognome o nome principale di tale persona51:
+a) il cognome o nome principale di tale persona60:
 b) il nome(i) o nome(i) secondario(i)51:
 
 3.2
@@ -3970,19 +4068,19 @@ Numero(i) di telefax:
 
 Indirizzo elettronico:
 
-50
-51
+59
+60
+
+68
 
 Indicare eventualmente il numero di riferimento attribuito dal titolare o il numero di
 riferimento attribuito dal rappresentante alla presente richiesta di rinnovo.
 I nomi da indicare nelle lettere a) e b) sono quelli iscritti per quanto riguarda la
 registrazione alla quale si riferisce la presente richiesta.
 
-65
+Diritto dei marchi. Tratt. di Singapore
 
 0.232.112.11
-
-Proprietà industriale
 
 (Modulo n. 8, pag. 2)
 3.4
@@ -4011,7 +4109,7 @@ Numero(i) di telefax:
 Indirizzo elettronico:
 4.3
 
-Numero d’ordine della procura52:
+Numero d’ordine della procura61:
 
 5.
 
@@ -4019,7 +4117,7 @@ Domicilio eletto del titolare
 
 6.
 
-Prodotti o servizi53
+Prodotti o servizi62
 
 6.1
 
@@ -4029,24 +4127,22 @@ registrazione.
 6.2
 
  Il rinnovo è richiesto unicamente per i seguenti prodotti o servizi ai
-quali si riferisce la registrazione54:
+quali si riferisce la registrazione63:
 
 6.3
 
  Il rinnovo è richiesto per tutti i prodotti o servizi ai quali si riferisce la
-registrazione, ad eccezione dei seguenti55:
+registrazione, ad eccezione dei seguenti64:
 
 6.4
 
  Barrare questa casella se lo spazio previsto non è sufficiente e utilizzare un foglio supplementare.
 
-52
-53
-54
+61
+62
+63
 
-55
-
-66
+64
 
 Lasciare libera questa casella se alla procura non è ancora stato attribuito un numero
 d’ordine o se il titolare o il rappresentante non ne sono ancora a conoscenza.
@@ -4061,15 +4157,17 @@ appartengono a più classi della classificazione di Nizza, secondo le classi di 
 classificazione, iniziando con l’indicazione del numero della classe corrispondente e
 devono essere presentati secondo l’ordine delle classi di detta classificazione.
 
+69
+
 0.232.112.11
 
-Diritto dei marchi. Trattato di Singapore
+Proprietà industriale
 
 (Modulo n. 8, pag. 3)
 7.
 
 Persona, diversa dal titolare o dal rappresentante del titolare,
-la quale deposita la presente richiesta di rinnovo56
+la quale deposita la presente richiesta di rinnovo65
  Barrare questa casella se la presente richiesta di rinnovo viene depositata da una persona diversa dal titolare o dal rappresentante del titolare.
 
 7.1
@@ -4125,18 +4223,18 @@ Data della firma o dell’apposizione del sigillo:
 
 Firma o sigillo:
 
-56
+65
+
+70
 
 Una persona che non è il titolare o il rappresentante del titolare può depositare una richiesta di rinnovo solamente se la Parte contraente interessata vi acconsente Di conseguenza,
 il presente punto non può essere completato se la Parte contraente, il cui ufficio è l’ufficio
 indicato alla prima pagina della presente richiesta di rinnovo, non acconsente che una richiesta di rinnovo sia depositata da una persona diversa dal titolare o dal rappresentante
 del titolare.
 
-67
+Diritto dei marchi. Tratt. di Singapore
 
 0.232.112.11
-
-Proprietà industriale
 
 (Modulo n. 8, pag. 4)
 9.
@@ -4156,11 +4254,11 @@ Modo di pagamento:
 Fogli supplementari
  Barrare questa casella se sono acclusi dei fogli supplementari e indicare il numero totale di tali fogli:
 
-68
-
-Diritto dei marchi. Trattato di Singapore
+71
 
 0.232.112.11
+
+Proprietà industriale
 
 Modello del modulo internazionale n. 9
 
@@ -4169,7 +4267,7 @@ relativa a uno o più marchi registrati o oggetto di una domanda di registrazion
 presentata all’ufficio di _____________
 Spazio riservato all’ufficio
 
-Riferimento del titolare/depositante o del licenziatario57: ________________
+Riferimento del titolare/depositante o del licenziatario66:_________________
 Riferimento del rappresentante del titolare/depositante: __________________
 Riferimento del rappresentante del licenziatario57: ______________________
 
@@ -4201,12 +4299,14 @@ Titolare(i)/depositante(i)
 3.1
 
 Se il titolare/depositante è una persona fisica,
-a) il cognome o nome principale di tale persona58:
+a) il cognome o nome principale di tale persona67:
 b) il nome(i) o il nome(i) secondario(i)58:
 
-57
+66
 
-58
+67
+
+72
 
 Indicare eventualmente il riferimento attribuito dal titolare, dal depositante o dal licenziatario e il riferimento attribuito dal rappresentante dell’uno o dell’altro alla presente
 richiesta.
@@ -4214,11 +4314,9 @@ I nomi da indicare nelle lettere a) e b) sono quelli iscritti negli incarti dell
 quanto riguarda il titolare/depositante delle registrazioni/domande alle quali si riferisce la
 presente richiesta.
 
-69
-
 0.232.112.11
 
-Proprietà industriale
+Diritto dei marchi. Tratt. di Singapore
 
 (Modulo n. 9, pag. 2)
 3.2
@@ -4232,7 +4330,7 @@ c) lo Stato e, se del caso, l’unità territoriale di tale Stato la cui legisla
 3.3
 
 Indirizzo (compresi il codice d’avviamento postale e il Paese):
-Numero(i) di telefono59:
+Numero(i) di telefono68:
 
 Numero(i) di telefax59:
 
@@ -4271,17 +4369,15 @@ Se del caso, numero d’iscrizione presso l’ufficio:
 
 4.4
 
-Numero attribuito alla procura60:
+Numero attribuito alla procura69:
 
 5.
 
-Domicilio eletto del (dei) titolare(i)/depositante(i)61
+Domicilio eletto del (dei) titolare(i)/depositante(i)70
 
-59
+68
 
-60
-61
-
+69
 70
 
 Anche se l’ufficio sceglie di richiedere tali indicazioni, il titolare/depositante o il suo
@@ -4294,9 +4390,11 @@ indicato nello spazio riservato a questo scopo sotto il titolo della rubrica 5 s
 depositante non ha, o non ha indicato, né domicilio né stabilimento industriale o commerciale effettivo e serio sul territorio della Parte contraente il cui l’ufficio è l’ufficio menzionato alla prima pagina della presente richiesta, a meno che un rappresentante non sia
 indicato nella rubrica 4.
 
+73
+
 0.232.112.11
 
-Diritto dei marchi. Trattato di Singapore
+Proprietà industriale
 
 (Modulo n. 9, pag. 3)
 6.
@@ -4320,7 +4418,7 @@ c) lo Stato e, se del caso, l’unità territoriale di tale Stato la cui legisla
 6.3
 
 Indirizzo (compresi il codice d’avviamento postale e il Paese):
-Numero(i) di telefono62:
+Numero(i) di telefono71:
 (prefisso compreso)
 
 Numero(i) di telefax62:
@@ -4365,16 +4463,16 @@ Numero(i) di telefax62:
 
 Indirizzo elettronico:
 
-62
+71
+
+74
 
 Anche se l’ufficio sceglie di richiedere tali indicazioni, il licenziatario o il suo rappresentante può non fornirle. Se le indicazioni vengono fornite, devono comprendere il prefisso
 nazionale (se del caso) e il prefisso regionale.
 
-71
+Diritto dei marchi. Tratt. di Singapore
 
 0.232.112.11
-
-Proprietà industriale
 
 (Modulo n. 9, pag. 4)
 7.3
@@ -4383,15 +4481,15 @@ Se del caso, numero d’iscrizione presso l’ufficio:
 
 7.4
 
-Numero attribuito alla procura63:
+Numero attribuito alla procura72:
 
 8.
 
-Domicilio eletto del licenziatario64
+Domicilio eletto del licenziatario73
 
 9.
 
-Prodotti o servizi per i quali è concessa la licenza65
+Prodotti o servizi per i quali è concessa la licenza74
 
 9.1
 
@@ -4443,12 +4541,10 @@ Durata della licenza
  La licenza ha una durata limitata, è concessa per il periodo
 dal ………… al …………
 
-63
-64
-
-65
-
 72
+73
+
+74
 
 Non indicare nulla se alla procura non è ancora stato attribuito un numero o se il licenziatario o il suo rappresentante non ne sono a conoscenza.
 In applicazione delle disposizioni dell’articolo 4.2)b), un domicilio eletto dev’essere
@@ -4458,9 +4554,11 @@ alla prima pagina della presente richiesta, a meno che un rappresentante non sia
 nella rubrica 7.
 Barrare le caselle appropriate.
 
-Diritto dei marchi. Trattato di Singapore
+75
 
 0.232.112.11
+
+Proprietà industriale
 
 (Modulo n. 9, pag. 5)
 11.1.1
@@ -4473,7 +4571,7 @@ Diritto dei marchi. Trattato di Singapore
 
 12.
 
-Firma o sigillo66
+Firma o sigillo75
 
 12.1
 
@@ -4521,16 +4619,16 @@ Modo di pagamento:
 Fogli supplementari
  Barrare questa casella se sono acclusi dei fogli supplementari e indicare il numero totale di tali fogli:
 
-66
+75
+
+76
 
 Se firmano più persone o se viene apposto il sigillo di più persone, le indicazioni richieste
 nei punti 12.1 a 12.4 devono essere fornite su un foglio supplementare.
 
-73
+Diritto dei marchi. Tratt. di Singapore
 
 0.232.112.11
-
-Proprietà industriale
 
 Modello del modulo internazionale n. 10
 
@@ -4539,7 +4637,7 @@ relativa a uno o più marchi registrati o oggetto di una domanda di registrazion
 presentata all’ufficio di _____________
 Spazio riservato all’ufficio
 
-Riferimento del titolare/depositante o del licenziatario67:_________________
+Riferimento del titolare/depositante o del licenziatario76: ________________
 Riferimento del rappresentante del titolare/depositante: _________________
 Riferimento del rappresentante del licenziatario67: ______________________
 
@@ -4570,13 +4668,11 @@ Titolare(i)/depositante(i)
 3.1
 
 Se il titolare/depositante è una persona fisica,
-a) il cognome o nome principale di tale persona68:
+a) il cognome o nome principale di tale persona77:
 b) il nome(i) o il nome(i) secondario(i) di tale persona68:
 
-67
-68
-
-74
+76
+77
 
 Indicare eventualmente il riferimento attribuito dal titolare/depositante o dal licenziatario
 e il riferimento attribuito dal rappresentante dell’uno o dell’altro alla presente richiesta.
@@ -4584,9 +4680,11 @@ I nomi da indicare nelle lettere a) e b) sono quelli iscritti negli incarti dell
 quanto riguarda il titolare/depositante delle registrazioni/domande alle quali si riferisce la
 presente richiesta.
 
+77
+
 0.232.112.11
 
-Diritto dei marchi. Trattato di Singapore
+Proprietà industriale
 
 (Modulo n. 10, pag. 2)
 3.2
@@ -4600,7 +4698,7 @@ c) lo Stato e, se del caso, l’unità territoriale di tale Stato la cui legisla
 3.3
 
 Indirizzo (compresi il codice d’avviamento postale e il Paese):
-Numero(i) di telefono69:
+Numero(i) di telefono78:
 (prefisso compreso)
 
 Numero(i) di telefax69:
@@ -4649,17 +4747,17 @@ Se il licenziatario è una persona fisica,
 a) il cognome o nome principale di tale persona:
 b) il nome(i) o il nome(i) secondario(i) di tale persona:
 
-69
+78
+
+78
 
 Anche se l’ufficio sceglie di richiedere tali indicazioni, il titolare/depositante o il suo
 rappresentante può non fornirle. Se le indicazioni vengono fornite, devono comprendere il
 prefisso nazionale (se del caso) e il prefisso regionale.
 
-75
-
 0.232.112.11
 
-Proprietà industriale
+Diritto dei marchi. Tratt. di Singapore
 
 (Modulo n. 10, pag. 3)
 5.2
@@ -4673,7 +4771,7 @@ c) lo Stato e, se del caso, l’unità territoriale di tale Stato la cui legisla
 5.3
 
 Indirizzo (compresi il codice d’avviamento postale e il Paese):
-Numero(i) di telefono70:
+Numero(i) di telefono79:
 (prefisso compreso)
 
 Numero(i) di telefax70:
@@ -4723,26 +4821,26 @@ Se del caso, numero d’iscrizione presso l’ufficio:
 
 6.4
 
-Numero attribuito alla procura71:
+Numero attribuito alla procura80:
 
-70
+79
 
-71
-
-76
+80
 
 Anche se l’ufficio sceglie di richiedere tali indicazioni, il licenziatario o il suo rappresentante può non fornirle. Se le indicazioni vengono fornite, devono comprendere il prefisso
 nazionale (se del caso) e il prefisso regionale.
 Non indicare nulla se alla procura non è ancora stato attribuito un numero o se il licenziatario o il suo rappresentante non ne sono a conoscenza.
 
-Diritto dei marchi. Trattato di Singapore
+79
 
 0.232.112.11
+
+Proprietà industriale
 
 (Modulo n. 10, pag. 4)
 7.
 
-Prodotti o servizi per i quali è concessa la licenza72
+Prodotti o servizi per i quali è concessa la licenza81
 
 7.1
 
@@ -4804,7 +4902,7 @@ dal ………… al …………..
 
 10.
 
-Firma o sigillo73
+Firma o sigillo82
 
 10.1
 
@@ -4815,18 +4913,18 @@ Firma(e) o sigillo(i) del o dei titolare(i)/depositante(i):
 Nome del titolare/depositante o, se il titolare/depositante è una persona
 giuridica, nome della persona che agisce a suo nome:
 
-72
-73
+81
+82
+
+80
 
 Barrare le caselle appropriate.
 Se firmano più persone o se viene apposto il sigillo di più persone, le indicazioni richieste
 nei punti 10.1 a 10.4 devono essere fornite su un foglio supplementare.
 
-77
+Diritto dei marchi. Tratt. di Singapore
 
 0.232.112.11
-
-Proprietà industriale
 
 (Modulo n. 10, pag. 5)
 10.1.2
@@ -4891,11 +4989,11 @@ Firma o sigillo:
 Fogli supplementari
  Barrare questa casella se sono acclusi dei fogli supplementari e indicare il numero totale di tali fogli:
 
-78
-
-Diritto dei marchi. Trattato di Singapore
+81
 
 0.232.112.11
+
+Proprietà industriale
 
 Modello del modulo internazionale n. 11
 
@@ -4904,7 +5002,7 @@ relativa a uno o più marchi registrati o oggetto di una domanda di registrazion
 presentata all’ufficio di _____________
 Spazio riservato all’ufficio
 
-Riferimento del titolare/depositante o del licenziatario74: ________________
+Riferimento del titolare/depositante o del licenziatario83: ________________
 Riferimento del rappresentante del titolare/depositante: __________________
 Riferimento del rappresentante del licenziatario74: _____________________
 
@@ -4935,11 +5033,13 @@ Titolare(i)/depositante(i)
 3.1
 
 Se il titolare/depositante è una persona fisica,
-a) il cognome o nome principale di tale persona75:
+a) il cognome o nome principale di tale persona84:
 b) il nome(i) o il nome(i) secondario(i) di tale persona75:
 
-74
-75
+83
+84
+
+82
 
 Indicare eventualmente il riferimento attribuito dal titolare/depositante o dal licenziatario
 e il riferimento attribuito dal rappresentante dell’uno o dell’altro alla presente richiesta.
@@ -4947,11 +5047,9 @@ I nomi da indicare nelle lettere a) e b) sono quelli iscritti negli incarti dell
 quanto riguarda il titolare/depositante delle registrazioni/domande alle quali si riferisce la
 presente richiesta.
 
-79
-
 0.232.112.11
 
-Proprietà industriale
+Diritto dei marchi. Tratt. di Singapore
 
 (Modulo n. 11, pag. 2)
 3.2
@@ -4965,7 +5063,7 @@ c) lo Stato e, se del caso, l’unità territoriale di tale Stato la cui legisla
 3.3
 
 Indirizzo (compresi il codice d’avviamento postale e il Paese):
-Numero(i) di telefono76:
+Numero(i) di telefono85:
 
 Numero(i) di telefax76:
 
@@ -5010,17 +5108,17 @@ Se il licenziatario è una persona fisica
 a) il cognome o nome principale di tale persona:
 b) il nome(i) o il nome(i) secondario(i) di tale persona:
 
-76
-
-80
+85
 
 Anche se l’ufficio sceglie di richiedere tali indicazioni, il titolare/depositante o il suo
 rappresentante può non fornirle. Se le indicazioni vengono fornite, devono comprendere il
 prefisso nazionale (se del caso) e il prefisso regionale.
 
+83
+
 0.232.112.11
 
-Diritto dei marchi. Trattato di Singapore
+Proprietà industriale
 
 (Modulo n. 11, pag. 3)
 5.2
@@ -5034,7 +5132,7 @@ c) lo Stato e, se del caso, l’unità territoriale di tale Stato la cui legisla
 5.3
 
 Indirizzo (compresi il codice d’avviamento postale e il Paese):
-Numero(i) di telefono77:
+Numero(i) di telefono86:
 
 Numero(i) di telefax77:
 
@@ -5080,21 +5178,21 @@ Se del caso, numero d’iscrizione presso l’ufficio:
 
 6.4
 
-Numero attribuito alla procura:78
+Numero attribuito alla procura:87
 
-77
+86
 
-78
+87
+
+84
 
 Anche se l’ufficio sceglie di richiedere tali indicazioni, il licenziatario o il suo rappresentante può non fornirle. Se le indicazioni vengono fornite, devono comprendere il prefisso
 nazionale (se del caso) e il prefisso regionale.
 Non indicare nulla se alla procura non è ancora stato attribuito un numero o se il licenziatario o il suo rappresentante non ne sono a conoscenza.
 
-81
+Diritto dei marchi. Tratt. di Singapore
 
 0.232.112.11
-
-Proprietà industriale
 
 (Modulo n. 11, pag. 4)
 7.
@@ -5104,7 +5202,7 @@ La natura e la portata della modifica sono indicate su un foglio supplementare.
 
 8.
 
-Tipo di licenza modificata79
+Tipo di licenza modificata88
 
 8.1
 
@@ -5142,7 +5240,7 @@ dal ………… al …………..
 
 10.
 
-Firme o sigilli80
+Firme o sigilli89
 
 10.1
 
@@ -5178,18 +5276,18 @@ Data della firma o dell’apposizione del sigillo:
 
 Firma o sigillo:
 
-79
-80
-
-82
+88
+89
 
 Barrare le caselle appropriate.
 Se firmano più persone o se viene apposto il sigillo di più persone, le indicazioni richieste
 nei punti 10.1 a 10.4 devono essere fornite su un foglio supplementare.
 
-Diritto dei marchi. Trattato di Singapore
+85
 
 0.232.112.11
+
+Proprietà industriale
 
 (Modulo n. 11, pag. 5)
 10.3
@@ -5229,11 +5327,11 @@ Firma o sigillo:
 Fogli supplementari
  Barrare questa casella se sono acclusi dei fogli supplementari e indicare il numero totale di tali fogli:
 
-83
+86
+
+Diritto dei marchi. Tratt. di Singapore
 
 0.232.112.11
-
-Proprietà industriale
 
 Modello del modulo internazionale n. 12
 
@@ -5242,7 +5340,7 @@ relativa a uno o più marchi registrati o oggetto di una domanda di registrazion
 presentata all’ufficio di _____________
 Spazio riservato all’ufficio
 
-Riferimento del titolare/depositante o del licenziatario81:_________________
+Riferimento del titolare/depositante o del licenziatario90: ________________
 Riferimento del rappresentante del titolare/depositante: __________________
 Riferimento del rappresentante del licenziatario81: ______________________
 
@@ -5255,7 +5353,6 @@ le domande indicate di seguito sono oggetto di una licenza cancellata.
 2.
 
 Registrazioni o domande considerate
-La presente dichiarazione si riferisce alle seguenti registrazioni e domande:
 
 2.1
 
@@ -5266,6 +5363,8 @@ Numeri delle registrazioni o delle domande:
  Se lo spazio previsto nel punto 2.1 non è sufficiente, barrare questa
 casella e fornire le indicazioni su un foglio supplementare.
 
+La presente dichiarazione si riferisce alle seguenti registrazioni e domande:
+
 3.
 
 Titolare(i)/depositante(i)
@@ -5273,13 +5372,11 @@ Titolare(i)/depositante(i)
 3.1
 
 Se il titolare/depositante è una persona fisica,
-a) il cognome o nome principale di tale persona82
+a) il cognome o nome principale di tale persona91
 b) il nome(i) o il nome(i) secondario(i) di tale persona82:
 
-81
-82
-
-84
+90
+91
 
 Indicare eventualmente il riferimento attribuito dal titolare/depositante o dal licenziatario
 e il riferimento attribuito dal rappresentante dell’uno o dell’altro alla presente richiesta.
@@ -5287,9 +5384,11 @@ I nomi da indicare nelle lettere a) e b) sono quelli iscritti negli incarti dell
 quanto riguarda il titolare/depositante delle registrazioni/domande alle quali si riferisce la
 presente richiesta.
 
+87
+
 0.232.112.11
 
-Diritto dei marchi. Trattato di Singapore
+Proprietà industriale
 
 (Modulo n. 12, pag. 2)
 3.2
@@ -5303,7 +5402,7 @@ c) lo Stato e, se del caso, l’unità territoriale di tale Stato la cui legisla
 3.3
 
 Indirizzo (compresi il codice d’avviamento postale e il Paese):
-Numero(i) di telefono83:
+Numero(i) di telefono92:
 
 Numero(i) di telefax83:
 
@@ -5348,17 +5447,17 @@ Se il licenziatario è una persona fisica,
 a) il cognome o nome principale di tale persona:
 b) il nome(i) o il nome(i) secondario(i) di tale persona:
 
-83
+92
+
+88
 
 Anche se l’ufficio sceglie di richiedere tali indicazioni, il titolare/depositante o il suo
 rappresentante può non fornirle. Se le indicazioni vengono fornite, devono comprendere il
 prefisso nazionale (se del caso) e il prefisso regionale.
 
-85
-
 0.232.112.11
 
-Proprietà industriale
+Diritto dei marchi. Tratt. di Singapore
 
 (Modulo n. 12, pag. 3)
 5.2
@@ -5372,7 +5471,7 @@ c) lo Stato e, se del caso, l’unità territoriale di tale Stato la cui legisla
 5.3
 
 Indirizzo (compresi il codice d’avviamento postale e il Paese):
-Numero(i) di telefono84:
+Numero(i) di telefono93:
 
 Numero(i) di telefax84:
 
@@ -5418,21 +5517,21 @@ Se del caso, numero d’iscrizione presso l’ufficio:
 
 6.4
 
-Numero attribuito alla procura85:
+Numero attribuito alla procura94:
 
-84
+93
 
-85
-
-86
+94
 
 Anche se l’ufficio sceglie di richiedere tali indicazioni, il licenziatario o il suo rappresentante può non fornirle. Se le indicazioni vengono fornite, devono comprendere il prefisso
 nazionale (se del caso) e il prefisso regionale.
 Non indicare nulla se alla procura non è ancora stato attribuito un numero o se il licenziatario o il suo rappresentante non ne sono a conoscenza.
 
-Diritto dei marchi. Trattato di Singapore
+89
 
 0.232.112.11
+
+Proprietà industriale
 
 (Modulo n. 12, pag. 4)
 7.
@@ -5442,7 +5541,7 @@ La natura e la portata della cancellazione sono indicate su un foglio supplement
 
 8.
 
-Firme o sigilli86
+Firme o sigilli95
 
 8.1
 
@@ -5515,40 +5614,48 @@ Firma o sigillo:
 Fogli supplementari
  Barrare questa casella se sono acclusi dei fogli supplementari e indicare il numero totale di tali fogli:
 
-86
+95
+
+90
 
 Se firmano più persone o se viene apposto il sigillo di più persone, le indicazioni richieste
 nei punti 8.1 a 8.4 devono essere fornite su un foglio supplementare.
 
-87
-
 0.232.112.11
 
-Proprietà industriale
+Diritto dei marchi. Tratt. di Singapore
 
-Campo d'applicazione il 1° ottobre 201287
+Campo d’applicazione il 26 marzo 201496
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Armenia
 Australia
+Belgio
+Bielorussia
 Bulgaria*
 Croazia
 Danimarcaa
 Estonia
 Francia
+Germania
 Islanda
 Italia
 Kazakistan
 Kirghizistan
 Lettonia
 Liechtenstein
+Lituania
+Lussemburgo
 Macedonia
 Mali
 Moldova
 Mongolia
 Nuova Zelanda
+Organizzazione della proprietà
+intellettuale del Benelux (BOIP)
 Paesi Bassi
 Curaçao
 Parte caraibica (Bonaire,
@@ -5563,86 +5670,117 @@ Singapore
 Slovacchia
 Spagna*
 Stati Uniti
-Svezia
 
+17 giugno
 16 dicembre
+7 giugno
+13 febbraio
 21 gennaio
 13 gennaio
 24 giugno
 14 maggio
 28 agosto
+20 giugno
 14 settembre
 21 giugno
 5 giugno
 12 settembre
 9 settembre
 3 dicembre
+14 maggio
+3 settembre
 6 giugno
 1° settembre
 16 dicembre
 3 dicembre
 10 settembre
-2 ottobre
-2 ottobre
 
+2013 A
 2008
+2013
+2014 A
 2008 A
 2011
 2008
 2009
 2009
+2013 A
 2012
 2010
 2012 A
 2008
 2008
 2009 A
+2013
+2013
 2010
 2009
 2008
 2010 A
 2012
-2009 A
-2009
 
+17 settembre
 16 marzo
+8 gennaio
+13 maggio
 16 marzo
 13 aprile
 16 marzo
 14 agosto
 28 novembre
+20 settembre
 14 dicembre
 21 settembre
 5 settembre
 16 marzo
 16 marzo
 3 marzo
+14 agosto
+8 gennaio
 6 ottobre
 1° dicembre
 16 marzo
 3 marzo
 10 dicembre
 
+2013
 2009
+2014
+2014
 2009
 2011
 2009
 2009
 2009
+2013
 2012
 2010
 2012
 2009
 2009
 2010
+2013
+2014
 2010
 2009
 2009
 2011
 2012
 
+8 ottobre
+2 ottobre
+2 ottobre
+
+2013 A
+2009 A
+2009
+
+8 gennaio
+8 gennaio
 2 gennaio
 
+2014
+2014
 2010
 
 2 ottobre
@@ -5656,7 +5794,6 @@ Svezia
 16 febbraio
 18 febbraio
 1° ottobre
-16 settembre
 
 2009
 2009
@@ -5669,7 +5806,6 @@ Svezia
 2010 A
 2009
 2008
-2011 A
 
 2 gennaio
 2 gennaio
@@ -5682,7 +5818,6 @@ Svezia
 16 maggio
 18 maggio
 16 marzo
-16 dicembre
 
 2010
 2010
@@ -5695,45 +5830,49 @@ Svezia
 2010
 2009
 2009
-2011
 
-87
-
-88
+96
 
 Entrata in vigore
 
-RU 2009 887, 2010 81, 2011 2289 e 2012 5603.
+RU 2009 887, 2010 81, 2011 2289, 2012 5603 e 2014 1365.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
 del DFAE (www.dfae.admin.ch/trattati).
 
+91
+
 0.232.112.11
 
-Diritto dei marchi. Trattato di Singapore
+Proprietà industriale
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Svezia
 Svizzera
 Ucraina
 
+16 settembre
 6 luglio
 24 febbraio
 
+* Riserve e dichiarazioni.
+
 Entrata in vigore
 
+2011 A
 2007
 2010
 
+16 dicembre
 16 marzo
 24 maggio
 
+2011
 2009
 2010
-
-* Riserve e dichiarazioni.
 
 Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può
 essere consultato sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale:
@@ -5741,10 +5880,4 @@ www.wipo.int/treaties/fr oppure ottenuto presso la Direzione del diritto interna
 pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 a Il trattato non si applica né alle isole Féroé né alla Groenlandia.
 
-89
-
-0.232.112.11
-
-90
-
-Proprietà industriale
+92
