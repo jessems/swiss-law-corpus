@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2013-12-11"
-source: "https://www.lexfind.ch/tolv/169788/fr"
+version: "2014-03-26"
+source: "https://www.lexfind.ch/tolv/169789/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -200,11 +200,12 @@ c) l'office cantonal de la détention, qui comprend :
 3° la prison de Champ-Dollon,
 4° l'établissement fermé de La Brenaz,
 5° l'établissement fermé de Favra,
-6° l'établissement de Riant-Parc,
-7° l'établissement de Villars,
-8° l'établissement ouvert Le Vallon,
-9° l'établissement ouvert de Montfleury,
-10° le centre éducatif de détention et d'observation de la Clairière;
+6° l'établissement fermé de Curabilis, (1)
+7° l'établissement de Riant-Parc, (1)
+8° l'établissement de Villars, (1)
+9° l'établissement ouvert Le Vallon, (1)
+10° l'établissement ouvert de Montfleury, (1)
+11° le centre éducatif de détention et d'observation de la Clairière; (1)
 d) l'office cantonal de la population et des migrations, qui comprend :
 1° le bureau de l’intégration des étrangers,
 2° le service Suisses,
@@ -214,10 +215,10 @@ d) l'office cantonal de la population et des migrations, qui comprend :
 e) l'office cantonal de la protection de la population et des affaires militaires, qui comprend :
 1° le service de la protection de la population et de l’obligation de servir,
 2° le centre d’instruction feu et protection civile,
+
 3° le service de la sécurité incendie et technique,
 4° le centre de la logistique civile et militaire;
 f) l’office cantonal de l’inspection et des relations du travail, qui comprend :
-
 1° le service de la main-d’œuvre étrangère,
 2° le service de l’inspection du travail,
 3° le service du travail au noir;
@@ -320,9 +321,9 @@ h) la direction générale de l’agriculture, qui comprend :
 2 Les organismes suivants sont placés sous la surveillance du département :
 a) les Transports publics genevois (TPG);
 b) la Fondation des parkings (FP);
+
 c) l’Office de promotion des produits agricoles de Genève (OPAGE);
 d) la Fondation pour les zones agricoles spéciales (FZAS).
-
 Art. 8 Emploi, affaires sociales et santé (DEAS)
 1 Le département de l’emploi, des affaires sociales et de la santé comprend :
 a) le secrétariat général, qui comprend :
@@ -394,10 +395,18 @@ B 4 05.10
 
 R sur l’organisation de l’administration cantonale
 
-Modification : néant
-
 Date d'adoption
-11.12.2013
 
 Entrée en vigueur
+
 11.12.2013
+
+11.12.2013
+
+19.03.2014
+
+26.03.2014
+
+Modifications :
+1. n. : (d. : 5/1c 6°-10° >> 5/1c 7°-11°)
+5/1c 6°
