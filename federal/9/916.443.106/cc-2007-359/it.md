@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2014-03-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140314/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140314-it-pdf-a.pdf"
+version: "2014-03-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20140326/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20140326-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 14 marzo 2014)
+del 16 maggio 2007 (Stato 26 marzo 2014)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -267,8 +267,8 @@ giu. 2012 (RU 2012 3469), del 16 nov. 2012 (RU 2012 6439), del 28 feb. 2013 (RU 
 2697), del 21 ago. 2013 (RU 2013 2783), del 30 set. 2013 (RU 2013 3265), del 6 nov.
 2013 (RU 2013 4005), dell’11 nov. 2013 (RU 2013 4089), del 13 nov. 2013 (RU 2013
 4093), dell’11 dic. 2013 (RU 2013 5345), del 7 gen. 2014 (RU 2014 203), del 24 gen.
-2014 (RU 2014 391), del 18 feb. 2014 (RU 2014 509) e del 4 mar. 2014, in vigore dal
-14 mar. 2014 (RU 2014 567).
+2014 (RU 2014 391), del 18 feb. 2014 (RU 2014 509), del 4 mar. 2014 (RU 2014 567) e
+del 13 mar. 2014, in vigore dal 26 mar. 2014 (RU 2014 705).
 
 916.443.106
 
@@ -481,8 +481,8 @@ Regolamento (UE) n. 605/2010 della Commissione, del
 sanitaria e la certificazione veterinaria per l’introduzione
 nell’Unione europea di latte crudo e prodotti a base di latte
 destinati al consumo umano, GU L 175 del 10.7.2010, pag. 1;
-modificato in ultimo dal regolamento (UE) n. 519/2013,
-GU L 158 del 10.6.2013, pag. 74.
+modificato in ultimo dal regolamento di esecuzione (UE)
+n. 209/2014, GU L 66 del 6.3.2014, pag. 11.
 Decisione 2011/163/UE della Commissione, del
 16 marzo 2011, relativa all’approvazione dei piani presentati
 da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
@@ -972,8 +972,8 @@ Regolamento (UE) n. 605/2010 della Commissione, del
 sanitaria e la certificazione veterinaria per l’introduzione
 nell’Unione europea di latte crudo e prodotti a base di latte
 destinati al consumo umano, GU L 175 del 10.7.2010, pag. 1;
-modificato in ultimo dal regolamento (UE) n. 519/2013,
-GU L 158 del 10.6.2013, pag. 74.
+modificato in ultimo dal regolamento di esecuzione (UE)
+n. 209/2014, GU L 66 del 6.3.2014, pag. 11.
 
 20. involucri di origine
 animale
