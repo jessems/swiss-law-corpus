@@ -4,8 +4,8 @@ sr: "0.232.145.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262"
 title: "Budapester Vertrag vom 28. April 1977 über die internationale Anerkennung der Hinterlegung von Mikroorganismen für die Zwecke von Patentverfahren"
 lang: "de"
-version: "2011-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262/20110623/de/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1262_1262_1262-20110623-de-pdf-a.pdf"
+version: "2014-03-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262/20140331/de/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1262_1262_1262-20140331-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 10. März 19812
 Schweizerische Ratifikationsurkunde hinterlegt am 19. Mai 1981
 In Kraft getreten für die Schweiz am 19. August 1981
 
-(Stand am 23. Juni 2011)
+(Stand am 31. März 2014)
 
 Einleitende Bestimmungen
 Art. 1
@@ -53,10 +53,6 @@ iii) bedeutet «Patentverfahren» jedes Verwaltungs- oder Gerichtsverfahren in
 Bezug auf eine Patentanmeldung oder ein Patent;
 iv) bedeutet «Veröffentlichung für die Zwecke von Patentverfahren» die amtliche Veröffentlichung einer Patentanmeldung oder eines Patents oder ihre
 amtliche Offenlegung zur allgemeinen Einsichtnahme;
-v)
-
-bedeutet «zwischenstaatliche Organisation für gewerbliches Eigentum» eine
-Organisation, die eine Erklärung nach Artikel 9 Absatz 1 eingereicht hat;
 
 AS 1981 1262; BBl 1980 III 321
 1
@@ -67,8 +63,12 @@ AS 1981 1262
 1
 
 0.232.145.1
+v)
 
 Gewerblicher Rechtsschutz
+
+bedeutet «zwischenstaatliche Organisation für gewerbliches Eigentum» eine
+Organisation, die eine Erklärung nach Artikel 9 Absatz 1 eingereicht hat;
 
 vi) bedeutet «Amt für gewerbliches Eigentum» eine Behörde eines Vertragsstaats oder eine zwischenstaatliche Organisation für gewerbliches Eigentum,
 die für die Erteilung von Patenten zuständig ist;
@@ -103,20 +103,22 @@ von Patentverfahren zulassen oder verlangen, erkennen für diese Zwecke die
 Hinterlegung eines Mikroorganismus bei jeder internationalen Hinterlegungsstelle an. Diese Anerkennung schliesst die Anerkennung der Tatsache
 und des Zeitpunkts der Hinterlegung, wie sie von der internationalen Hinterlegungsstelle angegeben sind, sowie die Anerkennung der Tatsache ein, dass
 die gelieferte Probe eine Probe des hinterlegten Mikroorganismus ist.
-b)
 
 3
 
 2
 
-Jeder Vertragsstaat kann eine Abschrift der von der internationalen Hinterlegungsstelle ausgestellten Empfangsbestätigung über die Hinterlegung nach
-Buchstabe a verlangen.
-
 SR 0.232.145.11
 
-Hinterlegung von Mikroorganismen. Budapester Vertrag
+Internationale Anerkennung der Hinterlegung von Mikroorganismen
+für die Zwecke von Patentverfahren. Budapester Vertrag
+
+b)
 
 0.232.145.1
+
+Jeder Vertragsstaat kann eine Abschrift der von der internationalen Hinterlegungsstelle ausgestellten Empfangsbestätigung über die Hinterlegung nach
+Buchstabe a verlangen.
 
 (2) In Angelegenheiten, die in diesem Vertrag und der Ausführungsordnung geregelt werden, kann kein Vertragsstaat die Erfüllung von Erfordernissen, die von den
 in diesem Vertrag und der Ausführungsordnung vorgesehenen abweichen, oder
@@ -152,15 +154,15 @@ geltenden Recht.
 d)
 
 Vorbehaltlich der Buchstaben a bis c und e wird die erneute Hinterlegung so
-behandelt, als wäre sie am Tag der ursprünglichen Hinterlegung erfolgt, sofern sich aus allen vorhergehenden Bescheinigungen betreffend die Lebensfähigkeit des ursprünglich hinterlegten Mikroorganismus ergibt, da der Mikroorganismus lebensfähig war, und sofern die erneute Hinterlegung
-innerhalb von drei Monaten nach dem Zeitpunkt vorgenommen wird, zu
-dem die unter Buchstabe a genannte Mitteilung beim Hinterleger eingegangen ist.
-3
+behandelt, als wäre sie am Tag der ursprünglichen Hinterlegung erfolgt, sofern sich aus allen vorhergehenden Bescheinigungen betreffend die Lebensfähigkeit des ursprünglich hinterlegten Mikroorganismus ergibt, da der Mik3
 
 0.232.145.1
-e)
 
 Gewerblicher Rechtsschutz
+
+roorganismus lebensfähig war, und sofern die erneute Hinterlegung innerhalb von drei Monaten nach dem Zeitpunkt vorgenommen wird, zu dem die
+unter Buchstabe a genannte Mitteilung beim Hinterleger eingegangen ist.
+e)
 
 Ist Buchstabe b Ziffer i anwendbar und geht die unter Buchstabe a genannte
 Mitteilung beim Hinterleger nicht innerhalb von sechs Monaten nach dem
@@ -207,18 +209,18 @@ iv) zum Zweck der Hinterlegung jedem Hinterleger zu denselben Bedingungen
 zugänglich sein;
 v)
 
+4
+
 nach Massgabe der Ausführungsordnung sämtliche oder bestimmte Arten
 von Mikroorganismen zur Hinterlegung annehmen, ihre Lebensfähigkeit
 prüfen und sie aufbewahren;
 
-vi) nach Massgabe der Ausführungsordnung dem Hinterleger eine Empfangsbestätigung ausstellen sowie jede erforderliche Lebensfähigkeitsbescheinigung ausstellen;
-
-4
-
-Hinterlegung von Mikroorganismen. Budapester Vertrag
+Internationale Anerkennung der Hinterlegung von Mikroorganismen
+für die Zwecke von Patentverfahren. Budapester Vertrag
 
 0.232.145.1
 
+vi) nach Massgabe der Ausführungsordnung dem Hinterleger eine Empfangsbestätigung ausstellen sowie jede erforderliche Lebensfähigkeitsbescheinigung ausstellen;
 vii) nach Massgabe der Ausführungsordnung hinsichtlich der hinterlegten Mikroorganismen das Erfordernis der Geheimhaltung erfüllen;
 viii) Proben von jedem hinterlegten Mikroorganismus unter den Bedingungen
 und in Übereinstimmung mit dem Verfahren abgeben, die in der Ausführungsordnung vorgesehen sind.
@@ -258,19 +260,19 @@ Veröffentlichung der Mitteilung oder, sofern nach Absatz 1 Buchstabe b ein
 Zeitpunkt angegeben worden ist und dieser nach dem Zeitpunkt der Veröffentlichung der Mitteilung liegt, zu diesem Zeitpunkt erworben.
 
 (3) Die Einzelheiten des Verfahrens nach den Absätzen 1 und 2 sind in der Ausführungsordnung geregelt.
+
+5
+
+0.232.145.1
 Art. 8
+
+Gewerblicher Rechtsschutz
 
 Beendigung und Einschränkung des Status einer internationalen
 Hinterlegungsstelle
 
 (1) a) Jeder Vertragsstaat oder jede zwischenstaatliche Organisation für gewerbliches Eigentum kann die Versammlung ersuchen, einer Stelle den Status einer internationalen Hinterlegungsstelle zu entziehen oder ihn auf bestimmte
 Arten von Mikroorganismen zu beschränken mit der Begründung, dass die
-5
-
-0.232.145.1
-
-Gewerblicher Rechtsschutz
-
 in Artikel 6 angegebenen Erfordernisse nicht erfüllt wurden oder nicht mehr
 erfüllt sind. Dieser Antrag kann jedoch nicht von einem Vertragsstaat oder
 einer zwischenstaatlichen Organisation für gewerbliches Eigentum im Hinblick auf eine internationale Hinterlegungsstelle gestellt werden, für die dieser Staat oder diese Organisation die in Artikel 7 Absatz 1 Buchstabe a genannte Erklärung abgegeben hat.
@@ -300,7 +302,15 @@ des Status einer internationalen Hinterlegungsstelle oder, wenn sie sich nur
 auf bestimmte Arten von Mikroorganismen bezieht, die entsprechende Einschränkung dieses Status zur Folge.
 
 (3) Die Einzelheiten des Verfahrens nach den Absätzen 1 und 2 sind in der Ausführungsordnung geregelt.
+
+6
+
+Internationale Anerkennung der Hinterlegung von Mikroorganismen
+für die Zwecke von Patentverfahren. Budapester Vertrag
+
 Art. 9
+
+0.232.145.1
 
 Zwischenstaatliche Organisationen für gewerbliches Eigentum
 
@@ -308,13 +318,7 @@ Zwischenstaatliche Organisationen für gewerbliches Eigentum
 mehreren Staaten mit der Erteilung regionaler Patente beauftragt worden ist
 und deren sämtliche Mitgliedstaaten dem Internationalen (Pariser) Verband
 zum Schutz des gewerblichen Eigentums angehören, kann beim Generaldirektor eine Erklärung einreichen, dass sie die in Artikel 3 Absatz 1 Buchstabe a vorgesehene Anerkennungsverpflichtung, die Verpflichtung betreffend die in Artikel 3 Absatz 2 vorgesehenen Erfordernisse sowie alle
-Wirkungen der auf zwischenstaatliche Organisationen für gewerbliches Eigentum anwendbaren Bestimmungen dieses Vertrags und der Ausführungsordnung anerkennt. Wird die in Satz 1 bezeichnete Erklärung vor Inkrafttre6
-
-Hinterlegung von Mikroorganismen. Budapester Vertrag
-
-0.232.145.1
-
-ten dieses Vertrages nach Artikel 16 Absatz 1 eingereicht, so wird sie im
+Wirkungen der auf zwischenstaatliche Organisationen für gewerbliches Eigentum anwendbaren Bestimmungen dieses Vertrags und der Ausführungsordnung anerkennt. Wird die in Satz 1 bezeichnete Erklärung vor Inkrafttreten dieses Vertrages nach Artikel 16 Absatz 1 eingereicht, so wird sie im
 Zeitpunkt des Inkrafttretens wirksam. Wird diese Erklärung nach dem Inkrafttreten eingereicht, so wird sie drei Monate nach ihrer Einreichung wirksam, soweit in der Erklärung nicht ein späterer Zeitpunkt angegeben ist. Im
 letzteren Fall tritt die Erklärung zu dem auf diese Weise angegebenen Zeitpunkt in Kraft.
 b)
@@ -347,18 +351,19 @@ Organisation für gewerbliches Eigentum, deren Mitteilung nach Artikel 7 Absatz 
 zum Erwerb des Status als internationale Hinterlegungsstelle durch eine Hinterlegungsstelle geführt hat, hat ein Jahr nach dem Zeitpunkt, in dem die Mitteilung der
 Zurücknahme beim Generaldirektor eingegangen ist, die Beendigung dieses Status
 zur Folge.
-(5) Jede in Absatz 1 Buchstabe a genannte Erklärung, jede in Absatz 2 oder 3 genannte Mitteilung der Zurücknahme, jede nach Artikel 6 Absatz 1 Satz 2 abgegebene und in einer nach Artikel 7 Absatz 1 Buchstabe a abgegebenen Erklärung enthaltene Versicherung, jeder nach Artikel 8 Absatz 1 gestellte Antrag und jede in Artikel
-8 Absatz 2 genannte Mitteilung der Zurücknahme bedürfen der ausdrücklichen
-vorherigen Zustimmung des höchsten Verwaltungsorgans der zwischenstaatlichen
-Organisation für gewerbliches Eigentum, dem alle Mitgliedstaaten der genannten
-Organisation angehören und in dem Beschlüsse von den offiziellen Vertretern der
-Regierungen dieser Staaten gefasst werden.
 
 7
 
 0.232.145.1
 
 Gewerblicher Rechtsschutz
+
+(5) Jede in Absatz 1 Buchstabe a genannte Erklärung, jede in Absatz 2 oder 3 genannte Mitteilung der Zurücknahme, jede nach Artikel 6 Absatz 1 Satz 2 abgegebene und in einer nach Artikel 7 Absatz 1 Buchstabe a abgegebenen Erklärung enthaltene Versicherung, jeder nach Artikel 8 Absatz 1 gestellte Antrag und jede in Artikel
+8 Absatz 2 genannte Mitteilung der Zurücknahme bedürfen der ausdrücklichen
+vorherigen Zustimmung des höchsten Verwaltungsorgans der zwischenstaatlichen
+Organisation für gewerbliches Eigentum, dem alle Mitgliedstaaten der genannten
+Organisation angehören und in dem Beschlüsse von den offiziellen Vertretern der
+Regierungen dieser Staaten gefasst werden.
 
 Kapitel II
 Verwaltungsbestimmungen
@@ -393,6 +398,14 @@ iv) prüft und billigt die Berichte und die Tätigkeit des Generaldirektors
 betreffend den Verband und erteilt ihm alle zweckdienlichen Weisungen in Fragen, die in die Zuständigkeit des Verbands fallen;
 v) bildet die Ausschüsse und Arbeitsgruppen, die sie zur Erleichterung der
 Arbeit des Verbands für zweckdienlich hält;
+
+8
+
+Internationale Anerkennung der Hinterlegung von Mikroorganismen
+für die Zwecke von Patentverfahren. Budapester Vertrag
+
+0.232.145.1
+
 vi) bestimmt, vorbehaltlich des Absatzes 1 Buchstabe d, welche Staaten,
 die nicht Vertragsstaaten sind, welche zwischenstaatlichen Organisationen, die keine zwischenstaatlichen Organisationen für gewerbliches Eigentum im Sinne des Artikels 2 Ziffer v sind, und welche internationalen nichtstaatlichen Organisationen zu ihren Sitzungen als Beobachter
 zugelassen werden und inwieweit internationale Hinterlegungsstellen
@@ -401,14 +414,7 @@ vii) nimmt jede andere geeignete Handlung vor, die der Förderung der Ziele
 des Verbands dient;
 viii) nimmt alle anderen Aufgaben wahr, die im Rahmen dieses Vertrags
 zweckdienlich sind.
-
-8
-
-Hinterlegung von Mikroorganismen. Budapester Vertrag
-
 b)
-
-0.232.145.1
 
 Über Fragen, die auch für andere von der Organisation verwaltete Verbände
 von Interesse sind, entscheidet die Versammlung nach Anhörung des Koordinierungsausschusses der Organisation.
@@ -440,7 +446,18 @@ ausserordentlichen Tagung zusammen, entweder auf Grund einer Initiative
 des Generaldirektors oder wenn ein Viertel der Vertragsstaaten es verlangt.
 
 (8) Die Versammlung gibt sich eine Geschäftsordnung.
+
+4
+
+Fassung geändert am 26. Sept. 1980, in Kraft getreten für die Schweiz am 24. Mai 1984
+(AS 1984 609).
+
+9
+
+0.232.145.1
 Art. 11
+
+Gewerblicher Rechtsschutz
 
 Internationales Büro
 
@@ -460,17 +477,6 @@ Angelegenheiten des Verbands befassen.
 (2) Der Generaldirektor ist der höchste Beamte des Verbands und vertritt den Verband.
 (3) Der Generaldirektor beruft alle Sitzungen ein, die sich mit Angelegenheiten des
 Verbands befassen.
-4
-
-Fassung geändert am 26. Sept. 1980, in Kraft getreten für die Schweiz am 24. Mai 1984
-(AS 1984 609).
-
-9
-
-0.232.145.1
-
-Gewerblicher Rechtsschutz
-
 (4) a) Der Generaldirektor und die von ihm bestimmten Mitglieder des Personals
 nehmen ohne Stimmrecht an allen Sitzungen der Versammlung und der von
 ihr gebildeten Ausschüsse und Arbeitsgruppen sowie an allen sonstigen vom
@@ -516,6 +522,14 @@ verwaltungstechnische Erfordernisse, Angelegenheiten oder Verfahren;
 iii) Einzelheiten, die für die Durchführung des Vertrags zweckmässig sind.
 (2) Die gleichzeitig mit diesem Vertrag angenommene Ausführungsordnung ist
 diesem Vertrag beigefügt.
+
+10
+
+Internationale Anerkennung der Hinterlegung von Mikroorganismen
+für die Zwecke von Patentverfahren. Budapester Vertrag
+
+0.232.145.1
+
 (3) Die Versammlung kann die Ausführungsordnung ändern.
 (4) a) Vorbehaltlich des Buchstaben b erfordert der Beschluss über eine Änderung
 der Ausführungsordnung eine Mehrheit von zwei Dritteln der abgegebenen
@@ -528,12 +542,6 @@ stimmt.
 
 (5) Im Falle mangelnder Übereinstimmung zwischen den Bestimmungen des Vertrags und den Bestimmungen der Ausführungsordnung haben die Bestimmungen des
 Vertrags den Vorrang.
-
-10
-
-Hinterlegung von Mikroorganismen. Budapester Vertrag
-
-0.232.145.1
 
 Kapitel III
 Revision und Änderung
@@ -568,6 +576,12 @@ erfordert drei Viertel der abgegebenen Stimmen.
 Zeitpunkt in Kraft, zu dem die schriftlichen Notifikationen der verfassungsmässig zustande gekommenen Annahme von drei Viertel der Vertragsstaaten, die im Zeitpunkt der Beschlussfassung über die Änderung durch die
 Versammlung deren Mitglieder waren, beim Generaldirektor eingegangen
 sind.
+11
+
+0.232.145.1
+
+Gewerblicher Rechtsschutz
+
 b)
 
 Jede auf diese Weise angenommene Änderung der genannten Artikel bindet
@@ -578,12 +592,6 @@ die Annahme dieser Änderung notifiziert haben.
 c)
 
 Jede angenommene und nach Buchstabe a in Kraft getretene Änderung bindet alle Staaten, die nach dem Zeitpunkt, in dem die Änderung von der Versammlung beschlossen worden ist, Vertragsstaaten werden.
-
-11
-
-0.232.145.1
-
-Gewerblicher Rechtsschutz
 
 Kapitel IV
 Schlussbestimmungen
@@ -623,6 +631,14 @@ gerichtete Notifikation kündigen.
 (3) Das in Absatz 1 vorgesehene Kündigungsrecht kann von einem Vertragsstaat
 nicht vor Ablauf von fünf Jahren nach dem Zeitpunkt ausgeübt werden, zu dem er
 Vertragspartei geworden ist.
+
+12
+
+Internationale Anerkennung der Hinterlegung von Mikroorganismen
+für die Zwecke von Patentverfahren. Budapester Vertrag
+
+0.232.145.1
+
 (4) Die Kündigung des Vertrags durch einen Vertragsstaat, der eine in Artikel 7
 Absatz 1 Buchstabe a genannte Erklärung hinsichtlich einer Hinterlegungsstelle
 abgegeben hat, die damit den Status einer internationalen Hinterlegungsstelle erworben hat, hat ein Jahr nach dem Tag, an dem die in Absatz 1 genannte Notifikation
@@ -632,13 +648,6 @@ Art. 18
 Unterzeichnung und Sprachen des Vertrags
 
 (1) a) Dieser Vertrag wird in einer Urschrift in englischer und französischer Sprache unterzeichnet, wobei jeder Wortlaut gleichermassen verbindlich ist.
-
-12
-
-Hinterlegung von Mikroorganismen. Budapester Vertrag
-
-0.232.145.1
-
 b)
 
 Amtliche Texte dieses Vertrags werden vom Generaldirektor nach Beratung
@@ -670,7 +679,17 @@ anderen Staates, die es verlangt.
 Änderung dieses Vertrags und der Ausführungsordnung allen Vertragsstaaten, allen
 zwischenstaatlichen Organisationen für gewerbliches Eigentum sowie auf Antrag
 der Regierung jedes anderen Staates oder jeder anderen zwischenstaatlichen Organisation, die eine Erklärung nach Artikel 9 Absatz 1 Buchstabe a abgeben kann.
+
+5
+
+SR 0.230
+
+13
+
+0.232.145.1
 Art. 20
+
+Gewerblicher Rechtsschutz
 
 Notifikationen
 
@@ -689,16 +708,7 @@ die Hinterlegungen von Ratifikations- oder Beitrittsurkunden nach Artikel
 iii) die Erklärungen nach Artikel 9 Absatz 1 Buchstabe a und die Mitteilungen
 der Zurücknahme nach Artikel 9 Absatz 2 oder 3;
 iv) den Zeitpunkt des Inkrafttretens dieses Vertrags nach Artikel 16 Absatz 1
-5
-
-SR 0.230
-
-13
-
-0.232.145.1
 v)
-
-Gewerblicher Rechtsschutz
 
 die Mitteilungen nach den Artikeln 7 und 8 und die Beschlüsse nach Artikel 8;
 
@@ -714,9 +724,10 @@ Geschehen zu Budapest am achtundzwanzigsten April neunzehnhundertsiebenundsiebzi
 
 0.232.145.1
 
-Hinterlegung von Mikroorganismen. Budapester Vertrag
+Internationale Anerkennung der Hinterlegung von Mikroorganismen
+für die Zwecke von Patentverfahren. Budapester Vertrag
 
-Geltungsbereich am 23. Juni 20116
+Geltungsbereich am 31. März 20146
 Vertragsstaaten
 
 Afrikanische Regionale
@@ -726,9 +737,11 @@ Albanien
 Armenien
 Aserbaidschan
 Australien
+Bahrain
 Belarus
 Belgien
 Bosnien und Herzegowina
+Brunei
 Bulgarien
 Chile
 China
@@ -753,9 +766,6 @@ Irland
 Island
 Israel
 Italien
-Japan
-Jordanien
-
 6
 
 Ratifikation
@@ -773,11 +783,15 @@ Inkrafttreten
 2003 B
 7. April
 1987 B
+20. August
+2012 B
 19. Juli
 2001 B
 15. September 1983 B
 27. Oktober
 2008 B
+24. April
+2012 B
 19. Juli
 1978
 5. Mai
@@ -805,11 +819,14 @@ Inkrafttreten
 2003
 7. Juli
 1987
+20. November 2012
 19. Oktober
 2001
 15. Dezember 1983
 27. Januar
 2009
+24. Juli
+2012
 19. August
 1980
 5. August
@@ -853,10 +870,6 @@ Inkrafttreten
 26. Januar
 1996 B
 23. Dezember 1985
-19. Mai
-1980 B
-14. August
-2008 B
 
 2000
 
@@ -879,14 +892,11 @@ Inkrafttreten
 1996
 23. März
 1986
-19. August
-1980
-14. November 2008
 
-AS 1981 1293, 1984 221 609, 1985 1470, 1987 818, 1990 912 1604, 2003 3785,
-2005 4951, 2007 1337, 2009 601 und 2011 3547.
+AS 1981 1262, 1984 221 609, 1985 1470, 1987 818, 1990 912 1604, 2003 3785,
+2005 4951, 2007 1337, 2009 601, 2011 3547 und 2014 939.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+EDA (www.eda.admin.ch/vertraege).
 
 15
 
@@ -902,8 +912,11 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Japan
+Jordanien
 Kanada
 Kasachstan
+Katar
 Kirgisistan
 Korea (Nord-)
 Korea (Süd-)
@@ -923,10 +936,13 @@ Nicaragua
 Niederlande
 Aruba
 Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
 Sint Maarten
 Norwegen
 Oman
 Österreich
+Panama
 Peru
 Philippinen
 Polen
@@ -939,18 +955,16 @@ Serbien
 Singapur
 Slowakei
 Slowenien
-Spanien
-Südafrika
-Tadschikistan
-Trinidad und Tobago
-Tschechische Republik
-Tunesien
-Türkei
 
+19. Mai
+1980 B
+14. August
+2008 B
 21. Juni
 1996 B
 24. Januar
 2002 B
+6. Dezember 2013 B
 17. Februar
 2003 B
 21. November 2001 B
@@ -982,49 +996,15 @@ Türkei
 1987
 2. April
 1987
-2. April
-1987
-1. Oktober
-1985
-16. Juni
-2007 B
-26. Januar
-1984
-20. Oktober
-2008 B
-21. Juli
-1981 B
-22. Juni
-1993 B
-16. Juli
-1997 B
-25. Juni
-1999 B
-22. Januar
-1981
-23. Juni
-1983
-19. Mai
-1981
-25. November 1993 B
-23. November 1994 B
-30. Dezember 1992 N
-12. Dezember 1997 B
-19. Dezember 1980
-14. April
-1997 B
-14. Februar
-1994 N
-10. Dezember 1993 B
-18. Dezember 1992 N
-23. Februar
-2004 B
-31. August
-1998 B
 
+19. August
+1980
+14. November 2008
 21. September 1996
 24. April
 2002
+6. März
+2014
 17. Mai
 2003
 21. Februar
@@ -1061,6 +1041,42 @@ Türkei
 1987
 2. Juli
 1987
+
+2. April
+1987
+2. April
+1987
+1. Oktober
+1985
+16. Juni
+2007 B
+26. Januar
+1984
+7. Juni
+2012 B
+20. Oktober
+2008 B
+21. Juli
+1981 B
+22. Juni
+1993 B
+16. Juli
+1997 B
+25. Juni
+1999 B
+22. Januar
+1981
+23. Juni
+1983
+19. Mai
+1981
+25. November 1993 B
+23. November 1994 B
+30. Dezember 1992 N
+12. Dezember 1997 B
+
+2. Juli
+1987
 2. Juli
 1987
 1. Januar
@@ -1069,6 +1085,7 @@ Türkei
 2007
 26. April
 1984
+7. September 2012
 20. Januar
 2009
 21. Oktober
@@ -1091,6 +1108,55 @@ Türkei
 1993
 12. März
 1998
+
+16
+
+0.232.145.1
+
+Internationale Anerkennung der Hinterlegung von Mikroorganismen
+für die Zwecke von Patentverfahren. Budapester Vertrag
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+Spanien
+Südafrika
+Tadschikistan
+Trinidad und Tobago
+Tschechische Republik
+Tunesien
+Türkei
+Ukraine
+Ungarn
+Usbekistan
+Vereinigte Staaten
+Vereinigtes Königreich
+
+19. Dezember 1980
+14. April
+1997 B
+14. Februar
+1994 N
+10. Dezember 1993 B
+18. Dezember 1992 N
+23. Februar
+2004 B
+31. August
+1998 B
+2. April
+1997 B
+11. Juli
+1978
+12. Oktober
+2001 B
+24. September 1979
+29. September 1980
+
 19. März
 1981
 14. Juli
@@ -1103,36 +1169,6 @@ Türkei
 23. Mai
 2004
 30. November 1998
-
-16
-
-0.232.145.1
-
-Hinterlegung von Mikroorganismen. Budapester Vertrag
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
-Inkrafttreten
-
-Ukraine
-Ungarn
-Usbekistan
-Vereinigte Staaten
-Vereinigtes Königreich
-
-2. April
-1997 B
-11. Juli
-1978
-12. Oktober
-2001 B
-24. September 1979
-29. September 1980
-
 2. Juli
 1997
 19. August
@@ -1150,10 +1186,8 @@ Erklärungen siehe hiernach
 Erklärungen
 Eurasische Patentorganisation (EAPO)
 Die Eurasische Patentorganisation (EAPO) hat am 5. Januar 2000 eine Erklärung
-eingereicht, wonach sie in Anwendung von Artikel 9. 1)a) die in Artikel 3. 1)a)
-vorgesehene Anerkennungsverpflichtung, die Verpflichtung betreffend die in Artikel
-3.2) vorgesehenen Erfordernisse sowie alle Wirkungen der auf zwischenstaatliche
-Organisationen für gewerbliches Eigentum anwendbaren Bestimmungen dieses
+eingereicht, wonach sie in Anwendung von Artikel 9.1) a) die in Artikel 3.1) a)
+vorgesehene Anerkennungsverpflichtung, die Verpflichtung betreffend die in Artikel 3.2) vorgesehenen Erfordernisse sowie alle Wirkungen der auf zwischenstaatliche Organisationen für gewerbliches Eigentum anwendbaren Bestimmungen dieses
 Vertrags und der Ausführungsordnung anerkennt.
 Europäische Patentorganisation (EPO)
 Gleiche Erklärung wie die Eurasische Patentorganisation, eingereicht am 26. August
