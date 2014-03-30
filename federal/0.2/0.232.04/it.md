@@ -4,8 +4,8 @@ sr: "0.232.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/620_620_620"
 title: "Convenzione di Parigi del 20 marzo 1883 per la protezione della proprietà industriale, riveduta a Stoccolma il 14 luglio 1967"
 lang: "it"
-version: "2009-04-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/620_620_620/20090407/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-620_620_620-20090407-it-pdf-a.pdf"
+version: "2014-03-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/620_620_620/20140331/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-620_620_620-20140331-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 2 dicembre 19692
 Istrumento di ratificazione depositato dalla Svizzera il 26 gennaio 1970
 Entrata in vigore per la Svizzera il 26 aprile 1970
 
-(Stato 7 aprile 2009)
+(Stato 31 marzo 2014)
 
 Art. 1
 
@@ -111,7 +111,7 @@ successivo.
 
 2
 
-Conv. di Parigi riveduta a Stoccolma
+Protezione della proprietà industriale. Conv. di Parigi riveduta a Stoccolma
 
 0.232.04
 
@@ -195,7 +195,7 @@ concessi senza il beneficio della priorità.
 
 4
 
-Conv. di Parigi riveduta a Stoccolma
+Protezione della proprietà industriale. Conv. di Parigi riveduta a Stoccolma
 
 Art. 4ter
 
@@ -298,7 +298,7 @@ l’uso di mezzi brevettati nella costruzione o nel funzionamento di strumenti
 di locomozione aerea o terrestre di altri paesi dell’Unione o degli accessori
 di tali strumenti, quando essi penetreranno temporaneamente o accidentalmente nel paese.
 
-Conv. di Parigi riveduta a Stoccolma
+Protezione della proprietà industriale. Conv. di Parigi riveduta a Stoccolma
 
 Art. 5quater
 
@@ -408,7 +408,7 @@ obiezioni eventuali.
 
 8
 
-Conv. di Parigi riveduta a Stoccolma
+Protezione della proprietà industriale. Conv. di Parigi riveduta a Stoccolma
 
 0.232.04
 
@@ -514,7 +514,7 @@ tenuti a prevedere la registrazione di tali marchi.
 
 10
 
-Conv. di Parigi riveduta a Stoccolma
+Protezione della proprietà industriale. Conv. di Parigi riveduta a Stoccolma
 
 Art. 6septies
 
@@ -623,7 +623,7 @@ le asserzioni false, nell’esercizio del commercio, tali da discreditare lo sta
 le indicazioni o asserzioni il cui uso, nell’esercizio del commercio, possa
 trarre in errore il pubblico sulla natura, il modo di fabbricazione, le caratteristiche, l’attitudine all’uso o la quantità delle merci.
 
-Conv. di Parigi riveduta a Stoccolma
+Protezione della proprietà industriale. Conv. di Parigi riveduta a Stoccolma
 
 Art. 10ter
 
@@ -743,7 +743,7 @@ amministrate dall’Organizzazione, dopo aver consultato il Comitato di coordina
 RS 0.230
 Nuovo termine, in vigore dal 3 giu. 1984 (RU 1984 824).
 
-Conv. di Parigi riveduta a Stoccolma
+Protezione della proprietà industriale. Conv. di Parigi riveduta a Stoccolma
 
 0.232.04
 
@@ -885,7 +885,7 @@ periodiche del Direttore generale e i rapporti annuali di verifica dei conti;
 Nuovo termine, in vigore dal 3 giu. 1984 (RU 1984 824).
 Abrogato (RU 1984 824).
 
-Conv. di Parigi riveduta a Stoccolma
+Protezione della proprietà industriale. Conv. di Parigi riveduta a Stoccolma
 
 0.232.04
 
@@ -1033,7 +1033,7 @@ relazione all’Unione;
 iii) il ricavo della vendita di pubblicazioni dell’Ufficio internazionale concernenti l’Unione, e i diritti inerenti a queste pubblicazioni;
 18
 
-Conv. di Parigi riveduta a Stoccolma
+Protezione della proprietà industriale. Conv. di Parigi riveduta a Stoccolma
 
 0.232.04
 
@@ -1163,7 +1163,7 @@ dell’Unione, tra i delegati dei paesi stessi.
 
 20
 
-Conv. di Parigi riveduta a Stoccolma
+Protezione della proprietà industriale. Conv. di Parigi riveduta a Stoccolma
 
 0.232.04
 
@@ -1277,7 +1277,7 @@ vigore nei riguardi di questo paese alla data indicata.
 
 RS 0.232.03
 
-Conv. di Parigi riveduta a Stoccolma
+Protezione della proprietà industriale. Conv. di Parigi riveduta a Stoccolma
 
 Art. 22
 
@@ -1401,7 +1401,7 @@ RS 0.232.02
 RS 0.232.01
 RS 0.193.501
 
-Conv. di Parigi riveduta a Stoccolma
+Protezione della proprietà industriale. Conv. di Parigi riveduta a Stoccolma
 
 0.232.04
 
@@ -1470,11 +1470,11 @@ Fatto a Stoccolma, il 14 luglio 1967.
 
 26
 
+Protezione della proprietà industriale. Conv. di Parigi riveduta a Stoccolma
+
 0.232.04
 
-Conv. di Parigi riveduta a Stoccolma
-
-Campo d'applicazione il 7 aprile 200918
+Campo d’applicazione il 31 marzo 201418
 Stati partecipanti
 
 Ratifica
@@ -1506,6 +1506,7 @@ Bolivia
 Bosnia e Erzegovina
 Botswana
 Brasile* a b
+Brunei
 Bulgariac
 Burkina Faso
 Burundi
@@ -1515,12 +1516,6 @@ Canadaa b
 Ceca, Repubblica
 Ciad
 Cile
-Cina*
-Hong Kongd
-Macaoe
-Cipro
-Colombia
-Comore
 
 4 luglio
 16 gennaio
@@ -1546,6 +1541,7 @@ Comore
 2 giugno
 15 gennaio
 20 dicembre
+17 novembre
 19 febbraio
 23 maggio
 31 maggio
@@ -1555,12 +1551,6 @@ Comore
 18 dicembre
 26 giugno
 13 marzo
-19 dicembre
-6 giugno
-30 novembre
-21 dicembre
-3 giugno
-3 gennaio
 
 18
 
@@ -1590,6 +1580,7 @@ Entrata in vigore
 1993 S
 1998 A
 1974
+2011 A
 1970
 1975 A
 1977 A
@@ -1599,12 +1590,6 @@ Entrata in vigore
 1992 S
 1970 A
 1991 A
-1984 A
-1997
-1999
-1983 A
-1996 A
-2005 A
 
 4 ottobre
 20 aprile
@@ -1630,6 +1615,7 @@ Entrata in vigore
 6 marzo
 15 aprile
 24 marzo
+17 febbraio
 27 maggio
 2 settembre
 3 settembre
@@ -1639,12 +1625,6 @@ Entrata in vigore
 1° gennaio
 26 settembre
 14 giugno
-19 marzo
-1° luglio
-20 dicembre
-3 aprile
-3 settembre
-5 aprile
 
 1995
 1975
@@ -1670,6 +1650,7 @@ Entrata in vigore
 1992
 1998
 1975
+2012
 1970
 1975
 1977
@@ -1679,15 +1660,10 @@ Entrata in vigore
 1993
 1970
 1991
-1985
-1997
-1999
-1984
-1996
-2005
 
+RU 2003 2418, 2006 759, 2009 2535 e 2014 887
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 27
 
@@ -1702,6 +1678,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Cina*
+Hong Kongd
+Macaoe
+Cipro
+Colombia
+Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Nord)
@@ -1736,17 +1718,13 @@ Gambia
 Georgia*
 Germania
 Ghana
-Giamaica
-Giapponea b
-Gibuti
-Giordania
-Grecia
-Grenada
-Guatemala*
-Guinea
-Guinea equatoriale
-Guinea-Bissau
 
+19 dicembre
+6 giugno
+30 novembre
+21 dicembre
+3 giugno
+3 gennaio
 2 settembre
 28 ottobre
 7 marzo
@@ -1775,6 +1753,12 @@ Guinea-Bissau
 2 maggio
 2 maggio
 
+1984 A
+1997
+1999
+1983 A
+1996 A
+2005 A
 1975 A
 1974 A
 1980 A
@@ -1803,6 +1787,12 @@ Guinea-Bissau
 1975
 1975
 
+19 marzo
+1° luglio
+20 dicembre
+3 aprile
+3 settembre
+5 aprile
 5 dicembre
 31 gennaio
 10 giugno
@@ -1831,6 +1821,12 @@ Guinea-Bissau
 12 agosto
 12 agosto
 
+1985
+1997
+1999
+1984
+1996
+2005
 1975
 1975
 1980
@@ -1865,16 +1861,6 @@ Guinea-Bissau
 18 gennaio
 19 giugno
 28 giugno
-24 settembre
-20 gennaio
-13 febbraio
-12 aprile
-12 aprile
-22 giugno
-18 maggio
-30 ottobre
-26 marzo
-28 marzo
 
 1975
 1975
@@ -1882,16 +1868,6 @@ Guinea-Bissau
 1994 S
 1970
 1976 A
-1999 A
-1975
-2002 A
-1972 A
-1976
-1998 A
-1998 A
-1981 A
-1997 A
-1988 A
 
 12 agosto
 10 giugno
@@ -1899,16 +1875,6 @@ Guinea-Bissau
 25 dicembre
 19 settembre
 28 settembre
-24 dicembre
-24 aprile
-13 maggio
-17 luglio
-15 luglio
-22 settembre
-18 agosto
-5 febbraio
-26 giugno
-28 giugno
 
 1975
 1975
@@ -1916,24 +1882,12 @@ Guinea-Bissau
 1991
 1970
 1976
-1999
-1975
-2002
-1972
-1976
-1998
-1998
-1982
-1997
-1988
 
 28
 
 Entrata in vigore
 
-0.232.04
-
-Conv. di Parigi riveduta a Stoccolma
+Protezione della proprietà industriale. Conv. di Parigi riveduta a Stoccolma
 
 Stati partecipanti
 
@@ -1942,6 +1896,16 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Giamaica
+Giapponea b
+Gibuti
+Giordania
+Grecia
+Grenada
+Guatemala*
+Guinea
+Guinea equatoriale
+Guinea-Bissau
 Guyana
 Haiti
 Honduras
@@ -1972,20 +1936,17 @@ Malaysia
 Mali
 Malta* a
 Marocco
-Mauritania
-Maurizio
-Messico
-Moldova*
-Monaco
-Mongolia*
-Montenegro
-Mozambico
-Namibia
-Nepal
-Nicaragua*
-Niger
-Norvegia
 
+24 settembre
+20 gennaio
+13 febbraio
+12 aprile
+12 aprile
+22 giugno
+18 maggio
+30 ottobre
+26 marzo
+28 marzo
 25 luglio
 2 agosto
 3 novembre
@@ -2016,22 +1977,21 @@ Norvegia
 14 ottobre
 7 settembre
 27 aprile
-17 giugno
-21 giugno
-21 aprile
-3 giugno
-27 giugno
-16 gennaio
-14 giugno
-9 aprile
-29 dicembre
-22 marzo
-3 aprile
-6 dicembre
-8 marzo
+
+0.232.04
 
 Entrata in vigore
 
+1999 A
+1975
+2002 A
+1972 A
+1976
+1998 A
+1998 A
+1981 A
+1997 A
+1988 A
 1994 A
 1983 A
 1993 A
@@ -2062,20 +2022,17 @@ Entrata in vigore
 1982 A
 1977 A
 1971
-1976 A
-1976 A
-1976 A
-1993 S
-1975
-1985 A
-2001 S
-1998 A
-2003 A
-2001 A
-1996 A
-1974
-1974
 
+24 dicembre
+24 aprile
+13 maggio
+17 luglio
+15 luglio
+22 settembre
+18 agosto
+5 febbraio
+26 giugno
+28 giugno
 25 ottobre
 3 novembre
 4 febbraio
@@ -2106,20 +2063,17 @@ Entrata in vigore
 1° marzo
 12 dicembre
 6 agosto
-21 settembre
-24 settembre
-26 luglio
-25 dicembre
-4 ottobre
-21 aprile
-27 aprile
-9 luglio
-1° gennaio
-22 giugno
-3 luglio
-6 marzo
-13 giugno
 
+1999
+1975
+2002
+1972
+1976
+1998
+1998
+1982
+1997
+1988
 1994
 1983
 1994
@@ -2150,19 +2104,6 @@ Entrata in vigore
 1983
 1977
 1971
-1976
-1976
-1976
-1991
-1975
-1985
-1992
-1998
-2004
-2001
-1996
-1975
-1974
 
 29
 
@@ -2177,14 +2118,30 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Mauritania
+Maurizio
+Messico
+Moldova*
+Monaco
+Mongolia*
+Montenegro
+Mozambico
+Namibia
+Nepal
+Nicaragua*
+Niger
+Norvegia
 Nuova Zelandaa
 Isole Cooka
 Niuea
 Tokelaua
 Oman*
 Paesi Bassi
-Antille olandesi
 Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba
+Sint Maarten
 Pakistan
 Panama
 Papua Nuova Guinea
@@ -2201,7 +2158,186 @@ Ruanda
 Russia* c
 Saint Kitts e Nevis
 Saint Lucia*
+
+17 giugno
+21 giugno
+21 aprile
+3 giugno
+27 giugno
+16 gennaio
+4 dicembre
+9 aprile
+29 dicembre
+22 marzo
+3 aprile
+6 dicembre
+8 marzo
+14 marzo
+14 marzo
+14 marzo
+14 marzo
+14 aprile
+9 ottobre
+9 ottobre
+9 ottobre
+
+1976 A
+1976 A
+1976 A
+1993 S
+1975
+1985 A
+2006 S
+1998 A
+2003 A
+2001 A
+1996 A
+1974
+1974
+1984 A
+1984 A
+1984 A
+1984 A
+1999 A
+1974
+1974
+1974
+
+21 settembre
+24 settembre
+26 luglio
+25 dicembre
+4 ottobre
+21 aprile
+3 giugno
+9 luglio
+1° gennaio
+22 giugno
+3 luglio
+6 marzo
+13 giugno
+20 giugno
+20 giugno
+20 giugno
+20 giugno
+14 luglio
+10 gennaio
+10 gennaio
+10 gennaio
+
+1976
+1976
+1976
+1991
+1975
+1985
+2006
+1998
+2004
+2001
+1996
+1975
+1974
+1984
+1984
+1984
+1984
+1999
+1975
+1975
+1975
+
+9 ottobre
+9 ottobre
+22 aprile
+19 luglio
+15 marzo
+25 febbraio
+11 gennaio
+23 dicembre
+27 gennaio
+5 aprile
+26 febbraio
+27 luglio
+23 maggio
+28 febbraio
+3 novembre
+4 dicembre
+3 gennaio
+9 marzo
+
+1974
+1974
+2004 A
+1996 A
+1999 A
+1994 A
+1995 A
+1974
+1975
+2000 A
+1969
+1983
+1978
+1969
+1983 A
+1968
+1995 A
+1995 A
+
+10 gennaio
+10 gennaio
+22 luglio
+19 ottobre
+15 giugno
+28 maggio
+11 aprile
+24 marzo
+30 aprile
+5 luglio
+26 aprile
+29 ottobre
+5 settembre
+26 aprile
+1° marzo
+26 aprile
+9 aprile
+9 giugno
+
+1975
+1975
+2004
+1996
+1999
+1994
+1995
+1975
+1975
+2000
+1970
+1983
+1978
+1970
+1984
+1970
+1995
+1995
+
+30
+
+Entrata in vigore
+
+Protezione della proprietà industriale. Conv. di Parigi riveduta a Stoccolma
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
 Saint Vincent e Grenadine
+Samoa
 San Marino
 Santa Sede
 São Tomé e Príncipe
@@ -2221,32 +2357,27 @@ Sudan
 Suriname
 Sveziaa b
 Svizzerac
+Swaziland
+Tagikistan*
+Tanzaniaa
+Thailandia*
+Togo
+Tonga
+Trinidad e Tobago
+Tunisia*
+Turchiaa b
+Turkmenistan*
+Ucraina*
+Uganda
+Ungheria* c
+Uruguay
+Uzbekistan*
+Venezuela
+Vietnam* f
+Yemen*
 
-14 marzo
-14 marzo
-14 marzo
-14 marzo
-14 aprile
-9 ottobre
-9 ottobre
-9 ottobre
-22 aprile
-19 luglio
-15 marzo
-25 febbraio
-11 gennaio
-23 dicembre
-27 gennaio
-5 aprile
-26 febbraio
-27 luglio
-23 maggio
-28 febbraio
-3 novembre
-4 dicembre
-3 gennaio
-9 marzo
 29 maggio
+21 giugno
 26 marzo
 20 gennaio
 12 febbraio
@@ -2266,36 +2397,31 @@ Svizzerac
 16 novembre
 12 agosto
 26 gennaio
+12 febbraio
+14 febbraio
+30 settembre
+2 maggio
+28 gennaio
+14 marzo
+16 maggio
+7 gennaio
+12 febbraio
+1° marzo
+21 settembre
+18 luglio
+18 dicembre
+21 settembre
+18 agosto
+9 giugno
+7 aprile
+15 novembre
 
-30
+0.232.04
 
 Entrata in vigore
 
-1984 A
-1984 A
-1984 A
-1984 A
-1999 A
-1974
-1974
-1974
-2004 A
-1996 A
-1999 A
-1994 A
 1995 A
-1974
-1975
-2000 A
-1969
-1983
-1978
-1969
-1983 A
-1968
-1995 A
-1995 A
-1995 A
+2013 A
 1991 A
 1975
 1998 A
@@ -2315,32 +2441,27 @@ Entrata in vigore
 1976 S
 1969
 1970
+1991 A
+1994 S
+1983 A
+2008 A
+1975 A
+2001 A
+1988 A
+1976
+1976 A
+1995 S
+1992 S
+1973 A
+1969
+1979 A
+1993 S
+1995 A
+1981
+2006 A
 
-20 giugno
-20 giugno
-20 giugno
-20 giugno
-14 luglio
-10 gennaio
-10 gennaio
-10 gennaio
-22 luglio
-19 ottobre
-15 giugno
-28 maggio
-11 aprile
-24 marzo
-30 aprile
-5 luglio
-26 aprile
-29 ottobre
-5 settembre
-26 aprile
-1° marzo
-26 aprile
-9 aprile
-9 giugno
 29 agosto
+21 settembre
 26 giugno
 24 aprile
 12 maggio
@@ -2360,32 +2481,27 @@ Entrata in vigore
 25 novembre
 26 aprile
 26 aprile
+12 maggio
+25 dicembre
+30 dicembre
+2 agosto
+30 aprile
+14 giugno
+16 agosto
+12 aprile
+16 maggio
+25 dicembre
+25 dicembre
+20 ottobre
+26 aprile
+28 dicembre
+25 dicembre
+12 settembre
+2 luglio
+15 febbraio
 
-1984
-1984
-1984
-1984
-1999
-1975
-1975
-1975
-2004
-1996
-1999
-1994
 1995
-1975
-1975
-2000
-1970
-1983
-1978
-1970
-1984
-1970
-1995
-1995
-1995
+2013
 1991
 1975
 1998
@@ -2405,115 +2521,6 @@ Entrata in vigore
 1975
 1970
 1970
-
-0.232.04
-
-Conv. di Parigi riveduta a Stoccolma
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-Dichiarazione di
-successione (S)
-
-Swaziland
-Tagikistan*
-Tanzaniaa
-Thailandia*
-Togo
-Tonga
-Trinidad e Tobago
-Tunisia*
-Turchiaa b
-Turkmenistan*
-Ucraina*
-Uganda
-Ungheria* c
-Uruguay
-Uzbekistan*
-Venezuela
-Vietnam* f
-Yemen*
-Zambiaa
-Zimbabwe
-
-12 febbraio
-14 febbraio
-30 settembre
-2 maggio
-28 gennaio
-14 marzo
-16 maggio
-7 gennaio
-12 febbraio
-1° marzo
-21 settembre
-18 luglio
-18 dicembre
-21 settembre
-18 agosto
-9 giugno
-7 aprile
-15 novembre
-14 febbraio
-29 settembre
-
-*
-
-a
-b
-c
-
-d
-
-e
-f
-
-Entrata in vigore
-
-1991 A
-1994 S
-1983 A
-2008 A
-1975 A
-2001 A
-1988 A
-1976
-1976 A
-1995 S
-1992 S
-1973 A
-1969
-1979 A
-1993 S
-1995 A
-1981
-2006 A
-1977 A
-1981 A
-
-12 maggio
-25 dicembre
-30 dicembre
-2 agosto
-30 aprile
-14 giugno
-16 agosto
-12 aprile
-16 maggio
-25 dicembre
-25 dicembre
-20 ottobre
-26 aprile
-28 dicembre
-25 dicembre
-12 settembre
-2 luglio
-15 febbraio
-14 maggio
-30 dicembre
-
 1991
 1991
 1983
@@ -2532,6 +2539,47 @@ Entrata in vigore
 1995
 1976
 2007
+
+31
+
+0.232.04
+
+Proprietà industriale
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Zambiaa
+Zimbabwe
+
+14 febbraio
+29 settembre
+
+*
+
+a
+b
+c
+
+d
+
+e
+f
+
+32
+
+Entrata in vigore
+
+1977 A
+1981 A
+
+14 maggio
+30 dicembre
+
 1977
 1981
 
@@ -2557,11 +2605,3 @@ Hong Kong dal 1° lug. 1997.
 In base a una dichiarazione della Repubblica Popolare Cinese del 30 nov. 1999, la Conv.
 è applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di Macao.
 Dichiarazione d’applicazione.
-
-31
-
-0.232.04
-
-32
-
-Proprietà industriale

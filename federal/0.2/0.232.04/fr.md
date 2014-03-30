@@ -4,8 +4,8 @@ sr: "0.232.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/620_620_620"
 title: "Convention de Paris du 20 mars 1883 pour la protection de la propriété industrielle, révisée à Stockholm le 14 juillet 1967"
 lang: "fr"
-version: "2009-04-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/620_620_620/20090407/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-620_620_620-20090407-fr-pdf-a.pdf"
+version: "2014-03-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/620_620_620/20140331/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-620_620_620-20140331-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 2 décembre 19692
 Instrument de ratification déposé par la Suisse le 26 janvier 1970
 Entrée en vigueur pour la Suisse le 26 avril 1970
 
-(Etat le 7 avril 2009)
+(Etat le 31 mars 2014)
 
 Art. 1
 
@@ -55,7 +55,7 @@ protection est réclamée ne peut être exigée des ressortissants de l’Union 
 jouissance d’aucun des droits de propriété industrielle.
 RO 1970 620; FF 1968 II 917
 1
-Des titres ont été ajoutés aux articles de la convention afin d’en faciliter la lecture; le texte
+Des titres ont été ajoutés aux articles de la Conv. afin d’en faciliter la lecture; le texte
 original ne contient pas de titres.
 2
 Art. 1 ch. 2 de l’AF du 2 déc. 1969 (RO 1970 601)
@@ -111,7 +111,8 @@ ouvert pour recevoir le dépôt des demandes dans le pays où la protection est 
 
 2
 
-Convention de Paris revisée à Stockholm
+Protection de la propriété industrielle.
+Conv. de Paris revisée à Stockholm
 
 0.232.04
 
@@ -199,7 +200,8 @@ L’inventeur a le droit d’être mentionné comme tel dans le brevet.
 
 4
 
-Convention de Paris revisée à Stockholm
+Protection de la propriété industrielle.
+Conv. de Paris revisée à Stockholm
 
 Art. 4quater
 
@@ -249,7 +251,6 @@ justifie pas des causes de son inaction.
 2) L’emploi d’une marque de fabrique ou de commerce, par le propriétaire, sous
 une forme qui diffère, par des éléments n’altérant pas le caractère distinctif de la
 marque dans la forme sous laquelle celle-ci a été enregistrée dans l’un des pays de
-
 5
 
 0.232.04
@@ -308,7 +309,8 @@ base du brevet de procédé, à l’égard des produits fabriqués dans le pays 
 
 6
 
-Convention de Paris revisée à Stockholm
+Protection de la propriété industrielle.
+Conv. de Paris revisée à Stockholm
 
 0.232.04
 
@@ -362,13 +364,13 @@ vue héraldique.
 b)
 
 Les dispositions figurant sous la let. a) ci-dessus s’appliquent également aux
-armoiries, drapeaux et autres emblèmes, sigles ou dénominations des organisations internationales intergouvernementales dont un ou plusieurs pays de
-7
+armoiries, drapeaux et autres emblèmes, sigles ou dénominations des organi7
 
 0.232.04
 
 Propriété industrielle
 
+sations internationales intergouvernementales dont un ou plusieurs pays de
 l’Union sont membres, à l’exception des armoiries, drapeaux et autres
 emblèmes, sigles ou dénominations qui ont déjà fait l’objet d’accords internationaux en vigueur destinés à assurer leur protection.
 c)
@@ -410,10 +412,10 @@ ces dispositions ne seront applicables qu’aux marques enregistrées plus de de
 mois après réception de la notification prévue à l’al. 3) ci-dessus.
 7) En cas de mauvaise foi, les pays auront la faculté de faire radier même les marques enregistrées avant le 6 novembre 1925 et comportant des emblèmes d’Etat,
 signes et poinçons.
-
 8
 
-Convention de Paris revisée à Stockholm
+Protection de la propriété industrielle.
+Conv. de Paris revisée à Stockholm
 
 0.232.04
 
@@ -456,7 +458,6 @@ pourront être refusées à l’enregistrement ou invalidées que dans les cas s
 
 lorsqu’elles sont de nature à porter atteinte à des droits acquis par des tiers
 dans le pays où la protection est réclamée;
-
 9
 
 0.232.04
@@ -516,7 +517,8 @@ s’opposer à l’utilisation de sa marque par son agent ou représentant, s’
 autorisé cette utilisation.
 10
 
-Convention de Paris revisée à Stockholm
+Protection de la propriété industrielle.
+Conv. de Paris revisée à Stockholm
 
 0.232.04
 
@@ -622,7 +624,8 @@ associations représentant les industriels, producteurs ou commerçants intéres
 dont l’existence n’est pas contraire aux lois de leur pays, d’agir en justice ou auprès
 12
 
-Convention de Paris revisée à Stockholm
+Protection de la propriété industrielle.
+Conv. de Paris revisée à Stockholm
 
 0.232.04
 
@@ -749,7 +752,8 @@ discussions, représentés dans leur ensemble par l’un d’eux.
 RS 0.230
 Nouvelle teneur, en vigueur depuis le 3 juin 1984 (RO 1984 824).
 
-Convention de Paris revisée à Stockholm
+Protection de la propriété industrielle.
+Conv. de Paris revisée à Stockholm
 
 4) a)
 
@@ -868,7 +872,7 @@ Le Comité exécutif:
 i) prépare le projet d’ordre du jour de l’Assemblée;
 ii) soumet à l’Assemblée des propositions relatives aux projets de programme et de budget biennal7 de l’Union préparés par le Directeur
 général;
-iii) …8
+iii)8 …
 iv) soumet à l’Assemblée, avec les commentaires appropriés, les rapports
 périodiques du Directeur général et les rapports annuels de vérification
 des comptes;
@@ -884,7 +888,8 @@ sessions ordinaires de ladite Assemblée;
 Nouvelle teneur, en vigueur depuis le 3 juin 1984 (RO 1984 824).
 Abrogé (RO 1984 824).
 
-Convention de Paris revisée à Stockholm
+Protection de la propriété industrielle.
+Conv. de Paris revisée à Stockholm
 
 0.232.04
 
@@ -956,7 +961,6 @@ textes officiels concernant la protection de la propriété industrielle. Il fou
 outre, au Bureau international toutes publications de ses services compétents en
 matière de propriété industrielle qui touchent directement la protection de la propriété industrielle et sont jugées par le Bureau international comme présentant un intérêt
 pour ses activités.
-3) Le Bureau international publie un périodique mensuel.
 9
 
 RS 0.231.14
@@ -967,6 +971,7 @@ RS 0.231.14
 
 Propriété industrielle
 
+3) Le Bureau international publie un périodique mensuel.
 4) Le Bureau international fournit, à tout pays de l’Union, sur sa demande, des renseignements sur les questions relatives à la protection de la propriété industrielle.
 5) Le Bureau international procède à des études et fournit des services destinés à
 faciliter la protection de la propriété industrielle.
@@ -1018,7 +1023,8 @@ v) les loyers, intérêts et autres revenus divers.
 
 18
 
-Convention de Paris revisée à Stockholm
+Protection de la propriété industrielle.
+Conv. de Paris revisée à Stockholm
 
 4) a)
 
@@ -1148,7 +1154,8 @@ l’Union, entre les délégués desdits pays.
 
 20
 
-Convention de Paris revisée à Stockholm
+Protection de la propriété industrielle.
+Conv. de Paris revisée à Stockholm
 
 Art. 19
 
@@ -1267,7 +1274,8 @@ Sous réserve des exceptions possibles prévues aux art. 20.1) b) et 28.2), la r
 
 RS 0.232.03
 
-Convention de Paris revisée à Stockholm
+Protection de la propriété industrielle.
+Conv. de Paris revisée à Stockholm
 
 Art. 23
 
@@ -1391,7 +1399,8 @@ RS 0.232.02
 RS 0.232.01
 RS 0.193.501
 
-Convention de Paris revisée à Stockholm
+Protection de la propriété industrielle.
+Conv. de Paris revisée à Stockholm
 
 Art. 29
 
@@ -1464,9 +1473,10 @@ Fait à Stockholm, le 14 juillet 1967.
 
 0.232.04
 
-Convention de Paris revisée à Stockholm
+Protection de la propriété industrielle.
+Conv. de Paris revisée à Stockholm
 
-Champ d'application le 7 avril 200918
+Champ d’application le 31 mars 201418
 Etats parties
 
 Ratification
@@ -1482,12 +1492,12 @@ Andorre
 Angola
 Antigua-et-Barbuda
 Arabie Saoudite
-Argentinea
+Argentine a
 Arménie*
-Australiea b
+Australie a b
 Autriche
 Azerbaïdjan
-Bahamasa
+Bahamas a
 Bahreïn
 Bangladesh*
 Barbade
@@ -1500,18 +1510,17 @@ Bolivie
 Bosnie et Herzégovine
 Botswana
 Brésil* a b
-Bulgariec
+Brunéi
+Bulgarie c
 Burkina Faso
 Burundi
 Cambodge
 Cameroun
-Canadaa b
+Canada a b
 Chili
 Chine*
-Hong Kongd
-Macaoe
-Chypre
-Colombie
+Hong Kong d
+Macao e
 
 23 décembre
 4 juillet
@@ -1539,6 +1548,7 @@ Colombie
 2 juin
 15 janvier
 20 décembre
+17 novembre
 19 février
 23 mai
 31 mai
@@ -1549,8 +1559,6 @@ Colombie
 19 décembre
 6 juin
 30 novembre
-21 décembre
-3 juin
 
 18
 
@@ -1582,6 +1590,7 @@ Entrée en vigueur
 1993 S
 1998 A
 1974
+2011 A
 1970
 1975 A
 1977 A
@@ -1592,8 +1601,6 @@ Entrée en vigueur
 1984 A
 1997
 1999
-1983 A
-1996 A
 
 24 mars
 4 octobre
@@ -1621,6 +1628,7 @@ Entrée en vigueur
 6 mars
 15 avril
 24 mars
+17 février
 27 mai
 2 septembre
 3 septembre
@@ -1631,8 +1639,6 @@ Entrée en vigueur
 19 mars
 1er juillet
 20 décembre
-3 avril
-3 septembre
 
 1975
 1995
@@ -1660,6 +1666,7 @@ Entrée en vigueur
 1992
 1998
 1975
+2012
 1970
 1975
 1977
@@ -1670,11 +1677,10 @@ Entrée en vigueur
 1985
 1997
 1999
-1984
-1996
 
+RO 2003 2418, 2006 759, 2009 2535, 2014 887.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 27
 
@@ -1689,16 +1695,18 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Chypre
+Colombie
 Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Nord)
 Corée (Sud)
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Croatie
 Cuba*
-Danemarkc
+Danemark c
 Iles Féroé
 Djibouti
 Dominique
@@ -1709,7 +1717,7 @@ Equateur*
 Espagne
 Estonie
 Etats-Unis* a b
-Finlandea b
+Finlande* a b
 France
 Guadeloupe
 Guyana (française)
@@ -1731,9 +1739,9 @@ Guatemala*
 Guinée
 Guinée équatoriale
 Guinée-Bissau
-Guyana
-Haïti
 
+21 décembre
+3 juin
 3 janvier
 2 septembre
 28 octobre
@@ -1765,6 +1773,8 @@ Haïti
 2 mai
 2 mai
 
+1983 A
+1996 A
 2005 A
 1975 A
 1974 A
@@ -1796,6 +1806,8 @@ Haïti
 1975
 1975
 
+3 avril
+3 septembre
 5 avril
 5 décembre
 31 janvier
@@ -1827,6 +1839,8 @@ Haïti
 12 août
 12 août
 
+1984
+1996
 2005
 1975
 1975
@@ -1869,8 +1883,6 @@ Haïti
 30 octobre
 26 mars
 28 mars
-25 juillet
-2 août
 
 1975
 1975
@@ -1883,8 +1895,6 @@ Haïti
 1981 A
 1997 A
 1988 A
-1994 A
-1983 A
 
 12 août
 10 juin
@@ -1897,8 +1907,6 @@ Haïti
 5 février
 26 juin
 28 juin
-25 octobre
-3 novembre
 
 1975
 1975
@@ -1911,8 +1919,6 @@ Haïti
 1982
 1997
 1988
-1994
-1983
 
 28
 
@@ -1920,7 +1926,8 @@ Entrée en vigueur
 
 0.232.04
 
-Convention de Paris revisée à Stockholm
+Protection de la propriété industrielle.
+Conv. de Paris revisée à Stockholm
 
 Etats parties
 
@@ -1929,18 +1936,20 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Guyana
+Haïti
 Honduras
 Hongrie* c
 Inde*
 Indonésie* a b
 Iran*
 Iraq*
-Irlandec
-Islandea b
-Israëlc
+Irlande c
+Islande a b
+Israël c
 Italie
 Jamaïque
-Japona b
+Japon a b
 Jordanie
 Kazakhstan*
 Kenya
@@ -1970,10 +1979,9 @@ Mongolie*
 Monténégro
 Mozambique
 Namibie
-Népal
-Nicaragua*
-Niger
 
+25 juillet
+2 août
 3 novembre
 18 décembre
 7 septembre
@@ -2012,15 +2020,14 @@ Niger
 3 juin
 27 juin
 16 janvier
-14 juin
+4 décembre
 9 avril
 29 décembre
-22 mars
-3 avril
-6 décembre
 
 Entrée en vigueur
 
+1994 A
+1983 A
 1993 A
 1969
 1998 A
@@ -2059,13 +2066,12 @@ Entrée en vigueur
 1993 S
 1975
 1985 A
-2001
+2006 S
 1998 A
 2003 A
-2001 A
-1996 A
-1974
 
+25 octobre
+3 novembre
 4 février
 26 avril
 7 décembre
@@ -2107,10 +2113,9 @@ Entrée en vigueur
 3 juin
 9 juillet
 1er janvier
-22 juin
-3 juillet
-6 mars
 
+1994
+1983
 1994
 1970
 1998
@@ -2152,9 +2157,6 @@ Entrée en vigueur
 2006
 1998
 2004
-2001
-1996
-1975
 29
 
 0.232.04
@@ -2168,11 +2170,14 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Népal
+Nicaragua*
+Niger
 Norvège
-Nouvelle-Zélandea
-Iles Cooka
-Niouéa
-Tokelaua
+Nouvelle-Zélande a
+Iles Cook a
+Nioué a
+Tokelau a
 Oman*
 Ouganda
 Ouzbékistan*
@@ -2181,17 +2186,20 @@ Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas
-Antilles néerlandaises
 Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Pérou
-Philippinesa
+Philippines a
 Pologne
 Portugal
 Qatar
 République centrafricaine
 République tchèque
 Roumanie* c
-Royaume-Unic
+Royaume-Uni c
 Ile de Man
 Russie* c
 Rwanda
@@ -2200,19 +2208,16 @@ Saint-Kitts-et-Nevis
 Saint-Marin
 Saint-Siège
 Saint-Vincent-et-les Grenadines
+Samoa
 Sao Tomé-et-Principe
-Sénégalc
+Sénégal c
 Serbie
 Seychelles
 Sierra Leone
-Singapour
-Slovaquie
-Slovénie
-Soudan
-Sri Lankaa
-Suèdea b
-Suissec
 
+22 mars
+3 avril
+6 décembre
 8 mars
 14 mars
 14 mars
@@ -2228,7 +2233,67 @@ Suissec
 9 octobre
 9 octobre
 9 octobre
-11 janvier
+
+2001 A
+1996 A
+1974
+1974
+1984 A
+1984 A
+1984 A
+1984 A
+1999 A
+1973 A
+1993 S
+2004 A
+1996 A
+1999 A
+1994 A
+1974
+1974
+1974
+
+22 juin
+3 juillet
+6 mars
+13 juin
+20 juin
+20 juin
+20 juin
+20 juin
+14 juillet
+20 octobre
+25 décembre
+22 juillet
+19 octobre
+15 juin
+28 mai
+10 janvier
+10 janvier
+10 janvier
+
+2001
+1996
+1975
+1974
+1984
+1984
+1984
+1984
+1999
+1973
+1991
+2004
+1996
+1999
+1994
+1975
+1975
+1975
+
+9 octobre
+9 octobre
+11 juillet
 14 avril
 23 décembre
 27 janvier
@@ -2245,36 +2310,13 @@ Suissec
 26 mars
 20 janvier
 29 mai
+21 juin
 12 février
 19 septembre
 14 juin
 7 août
 17 mars
-23 novembre
-30 décembre
-12 juin
-16 janvier
-20 juin
-12 août
-26 janvier
 
-30
-
-Entrée en vigueur
-
-1974
-1984 A
-1984 A
-1984 A
-1984 A
-1999 A
-1973 A
-1993 S
-2004 A
-1996 A
-1999 A
-1994 A
-1974
 1974
 1974
 1995 A
@@ -2294,32 +2336,13 @@ Entrée en vigueur
 1991 A
 1975
 1995 A
+2013 A
 1998 A
 1968
 2001 S
 2002 A
 1997 A
-1994 A
-1992 S
-1992 S
-1984 A
-1978 A
-1969
-1970
 
-13 juin
-20 juin
-20 juin
-20 juin
-20 juin
-14 juillet
-20 octobre
-25 décembre
-22 juillet
-19 octobre
-15 juin
-28 mai
-10 janvier
 10 janvier
 10 janvier
 11 avril
@@ -2339,32 +2362,13 @@ Entrée en vigueur
 26 juin
 24 avril
 29 août
+21 septembre
 12 mai
 26 avril
 27 avril
 7 novembre
 17 juin
-23 février
-1er janvier
-25 juin
-16 avril
-23 septembre
-26 avril
-26 avril
 
-1974
-1984
-1984
-1984
-1984
-1999
-1973
-1991
-2004
-1996
-1999
-1994
-1975
 1975
 1975
 1995
@@ -2384,22 +2388,21 @@ Entrée en vigueur
 1991
 1975
 1995
+2013
 1998
 1970
 1992
 2002
 1997
-1995
-1993
-1991
-1984
-1978
-1970
-1970
+
+30
+
+Entrée en vigueur
 
 0.232.04
 
-Convention de Paris revisée à Stockholm
+Protection de la propriété industrielle.
+Conv. de Paris revisée à Stockholm
 
 Etats parties
 
@@ -2408,11 +2411,18 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Singapour
+Slovaquie
+Slovénie
+Soudan
+Sri Lanka a
+Suède a b
+Suisse c
 Suriname
 Swaziland
 Syrie
 Tadjikistan*
-Tanzaniea
+Tanzanie a
 Tchad
 Thaïlande*
 Togo
@@ -2420,15 +2430,22 @@ Tonga
 Trinité-et-Tobago
 Tunisie*
 Turkménistan*
-Turquiea b
+Turquie a b
 Ukraine*
 Uruguay
 Venezuela
 Vietnam* f
 Yémen*
-Zambiea
+Zambie a
 Zimbabwe
 
+23 novembre
+30 décembre
+12 juin
+16 janvier
+20 juin
+12 août
+26 janvier
 16 novembre
 12 février
 13 septembre
@@ -2458,12 +2475,15 @@ c
 
 d
 
-e
-
-f
-
 Entrée en vigueur
 
+1994 A
+1992 S
+1992 S
+1984 A
+1978 A
+1969
+1970
 1976 S
 1991 A
 2002 A
@@ -2485,6 +2505,13 @@ Entrée en vigueur
 1977 A
 1981 A
 
+23 février
+1er janvier
+25 juin
+16 avril
+23 septembre
+26 avril
+26 avril
 25 novembre
 12 mai
 13 décembre
@@ -2506,6 +2533,13 @@ Entrée en vigueur
 14 mai
 30 décembre
 
+1995
+1993
+1991
+1984
+1978
+1970
+1970
 1975
 1991
 2002
@@ -2529,30 +2563,44 @@ Entrée en vigueur
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet de l’Organisation mondiale de
-la propriété intellectuelle: http://www.wipo.int/treaties/fr ou obtenus à la Direction du
-droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la
+propriété intellectuelle: www.wipo.int/treaties/fr ou obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
 Ratification des art. 13 à 30.
 Ratification des art. 1 à 12.
-En application de l'art. 20.2)a)de la convenion, les art. 1 à 12 sont entrés en vigueur pour
-cet Etat, soit le 26 avril 1970 (trois mois après le dépôt du dixième instrument de ratification ou d'adhésion, soit le 19 mai 1970 (trois mois après le dépôt du onzième instrument
-de ratification ou d'adhésion), selon qu'il admet ou non la validité de
-l'adhésion de la République démocratique allemande qu'il avait contestée à l'époque.
+En application de l’art. 20.2)a) de la convention, les art. 1 à 12 sont entrés en vigueur pour
+cet Etat, soit le 26 avril 1970 (trois mois après le dépôt du dixième instrument de ratification ou d’adhésion, soit le 19 mai 1970 (trois mois après le dépôt du onzième instrument
+de ratification ou d’adhésion), selon qu'il admet ou non la validité de l’adhésion de la
+République démocratique allemande qu'il avait contestée à l’époque.
 Les art. 1 à 13 de la convention sont entrés en vigueur pour cet Etat le 26 avril 1970.
 Du 16 nov. 1977 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base
-d'une déclaration d'extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
+d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République
 populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la Convention est
 également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
-En vertu d'une déclaration de la République populaire de Chine du 30 nov. 1999, la
-Convention est applicable à la Région administrative spéciale (RAS) de Macao à partir du
-20 déc. 1999.
-Déclaration d'application.
 
 31
 
 0.232.04
 
+Etats parties
+
+e
+
+f
+
 32
 
 Propriété industrielle
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Entrée en vigueur
+
+En vertu d’une déclaration de la République populaire de Chine du 30 nov. 1999, la
+Convention est applicable à la Région administrative spéciale (RAS) de Macao à partir du
+20 déc. 1999.
+Déclaration d’application.
