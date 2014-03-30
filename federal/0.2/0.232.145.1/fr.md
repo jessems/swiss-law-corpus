@@ -4,8 +4,8 @@ sr: "0.232.145.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262"
 title: "Traité de Budapest du 28 avril 1977 sur la reconnaissance internationale du dépôt des micro-organismes aux fins de la procédure en matière de brevets"
 lang: "fr"
-version: "2011-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262/20110623/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1262_1262_1262-20110623-fr-pdf-a.pdf"
+version: "2014-03-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262/20140331/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1262_1262_1262-20140331-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,9 @@ Approuvé par l’Assemblée fédérale le 10 mars 19811
 Instrument de ratification déposé par la Suisse le 19 mai 1981
 Entré en vigueur pour la Suisse le 19 août 1981
 
-(Etat le 23
+(Etat le 31
 
-juin 2011)
+mars 2014)
 
 Dispositions introductives
 Art. 1
@@ -122,7 +122,8 @@ d’exécution ou à des exigences supplémentaires.
 
 RS 0.232.145.11
 
-Dépôt des micro-organismes – Traité de Budapest
+Reconnaissance internationale du dépôt des micro-organismes aux
+fins de la procédure en matière de brevets. Tr. de Budapest
 
 Art. 4
 1) a)
@@ -179,14 +180,15 @@ notification visée au sous-alinéa a) dans un délai de six mois à compter de 
 date à laquelle la cessation, la limitation ou l’arrêt de l’exercice des fonctions, visés au sous-alinéa b) i), a été publié par le Bureau international, le
 délai de trois mois visé au sous-alinéa d) est calculé à partir de la date de cette publication.
 
-2) Le droit visé à l’al. 1) a) n’existe pas lorsque le micro-organisme déposé a été
-transféré à une autre autorité de dépôt internationale aussi longtemps que cette autorité est en mesure de remettre des échantillons de ce micro-organisme.
 3
 
 0.232.145.1
-Art. 5
 
 Propriété industrielle
+
+2) Le droit visé à l’al. 1) a) n’existe pas lorsque le micro-organisme déposé a été
+transféré à une autre autorité de dépôt internationale aussi longtemps que cette autorité est en mesure de remettre des échantillons de ce micro-organisme.
+Art. 5
 
 Restrictions à l’exportation et à l’importation
 
@@ -231,25 +233,24 @@ vii) observer le secret, à l’égard des micro-organismes déposés, conformé
 au Règlement d’exécution;
 viii) remettre, dans les conditions et selon la procédure prescrites dans le Règlement d’exécution, des échantillons de tout micro-organisme déposé.
 3) Le Règlement d’exécution prévoit les mesures à prendre
+i)
 
 4
 
-i)
-
 lorsqu’une autorité de dépôt internationale cesse, temporairement ou définitivement, d’exercer ses fonctions à l’égard de micro-organismes déposés ou
-refuse d’accepter des types de micro-organismes qu’elle devrait accepter en
-vertu des assurances fournies;
 
-ii)
-
-en cas de cessation ou de limitation du statut d’autorité de dépôt internationale d’une autorité de dépôt internationale.
-
-Dépôt des micro-organismes – Traité de Budapest
-
-Art. 7
+Reconnaissance internationale du dépôt des micro-organismes aux
+fins de la procédure en matière de brevets. Tr. de Budapest
 
 0.232.145.1
 
+refuse d’accepter des types de micro-organismes qu’elle devrait accepter en
+vertu des assurances fournies;
+ii)
+
+Art. 7
+
+en cas de cessation ou de limitation du statut d’autorité de dépôt internationale d’une autorité de dépôt internationale.
 Acquisition du statut d’autorité de dépôt internationale
 
 1) a)
@@ -298,22 +299,22 @@ l’organisation intergouvernementale de propriété industrielle notifie par
 l’intermédiaire du Directeur général à l’Etat contractant ou à l’organisation
 intergouvernementale de propriété industrielle qui a fait la communication
 visée à l’art. 7.1) les motifs de la requête envisagée, afin que ledit Etat ou
-ladite organisation puisse prendre, dans un délai de six mois à compter de la
-date de ladite notification, les mesures appropriées pour que la présentation
-de la requête ne soit plus nécessaire.
-
-c)
-
-L’Assemblée, si elle constate le bien-fondé de la requête, décide de mettre
-fin au statut d’autorité de dépôt internationale de l’autorité visée au sous-alinéa a) ou de le limiter à certains types de micro-organismes. La décision de
 5
 
 0.232.145.1
 
 Propriété industrielle
 
+ladite organisation puisse prendre, dans un délai de six mois à compter de la
+date de ladite notification, les mesures appropriées pour que la présentation
+de la requête ne soit plus nécessaire.
+c)
+
+L’Assemblée, si elle constate le bien-fondé de la requête, décide de mettre
+fin au statut d’autorité de dépôt internationale de l’autorité visée au sous-alinéa a) ou de le limiter à certains types de micro-organismes. La décision de
 l’Assemblée exige qu’une majorité des deux tiers des votes exprimés soit en
 faveur de la requête.
+
 2) a)
 
 L’Etat contractant ou l’organisation intergouvernementale de propriété
@@ -355,8 +356,12 @@ Ladite organisation a le droit prévu à l’art. 3.1) b).
 Règlement d’exécution qui affecte les organisations intergouvernementales de
 propriété industrielle, toute organisation intergouvernementale de propriété industrielle peut retirer sa déclaration visée à l’al. 1) par notification adressée au Directeur
 général. Le retrait prend effet,
-
 6
+
+Reconnaissance internationale du dépôt des micro-organismes aux
+fins de la procédure en matière de brevets. Tr. de Budapest
+
+0.232.145.1
 
 i)
 
@@ -367,10 +372,6 @@ ii)
 si la notification a été reçue après la date visée au point i), à la date indiquée
 dans la notification ou, en l’absence d’une telle indication, trois mois après
 la date à laquelle la notification a été reçue.
-
-Dépôt des micro-organismes – Traité de Budapest
-
-0.232.145.1
 
 3) Outre le cas visé à l’al. 2), toute organisation de propriété industrielle peut retirer
 sa déclaration visée à l’al. 1) a) par notification adressée au Directeur général. Le
@@ -418,6 +419,11 @@ domaine des brevets qui n’est pas une organisation intergouvernementale de
 propriété industrielle au sens de l’art. 2.v) peuvent se faire représenter par
 des observateurs aux réunions de l’Assemblée et, si l’Assemblée en décide
 ainsi, aux réunions de tout comité ou groupe de travail créé par l’Assemblée.
+7
+
+0.232.145.1
+
+Propriété industrielle
 
 2) a)
 
@@ -425,13 +431,6 @@ L’Assemblée
 i) traite de toutes les questions concernant le maintien et le développement de l’Union et l’application du présent Traité;
 ii) exerce les droits qui lui sont spécialement conférés et s’acquitte des
 tâches qui lui sont spécialement assignées par le présent Traité;
-
-7
-
-0.232.145.1
-
-Propriété industrielle
-
 iii) donne au Directeur général des directives concernant la préparation des
 conférences de revision;
 iv) examine et approuve les rapports et les activités du Directeur général
@@ -447,6 +446,7 @@ vii) entreprend toute autre action appropriée en vue d’atteindre les objectif
 de l’Union;
 viii) s’acquitte de toutes autres fonctions utiles dans le cadre du présent
 Traité.
+
 b)
 
 Sur les questions qui intéressent également d’autres unions administrées par
@@ -473,25 +473,23 @@ Sous réserve des art. 8.1) c), 12.4) et 14.2) b), les décisions de l’Assembl
 sont prises à la majorité des votes exprimés.
 
 b)
-7) a)
-
-3
 
 8
 
 L’abstention n’est pas considérée comme un vote.
+
+Reconnaissance internationale du dépôt des micro-organismes aux
+fins de la procédure en matière de brevets. Tr. de Budapest
+
+0.232.145.1
+
+7) a)
+
 L’Assemblée se réunit une fois tous les deux ans3 en session ordinaire, sur
 convocation du Directeur général, autant que possible pendant la même
 période et au même lieu que l’Assemblée générale de l’Organisation.
 
-Nouvelle teneur du 26 sept. 1980, en vigueur pour la Suisse depuis le 24 mai 1984
-(RO 1984 609).
-
-Dépôt des micro-organismes – Traité de Budapest
-
 b)
-
-0.232.145.1
 
 L’Assemblée se réunit en session extraordinaire sur convocation adressée
 par le Directeur général, soit à l’initiative de celui-ci, soit à la demande d’un
@@ -541,13 +539,22 @@ c)
 Le Directeur général et les personnes désignées par lui prennent part, sans
 droit de vote, aux délibérations dans les conférences de revision.
 
-d)
+3
 
-Le Directeur général ou tout membre du personnel désigné par lui est
-d’office secrétaire de toute conférence de revision.
+Nouvelle teneur du 26 sept. 1980, en vigueur pour la Suisse depuis le 24 mai 1984
+(RO 1984 609).
+
+9
+
+0.232.145.1
+d)
 
 Art. 12
 
+Propriété industrielle
+
+Le Directeur général ou tout membre du personnel désigné par lui est
+d’office secrétaire de toute conférence de revision.
 Règlement d’exécution
 
 1) Le Règlement d’exécution contient des règles relatives
@@ -562,12 +569,6 @@ ii)
 à toutes conditions, questions ou procédures d’ordre administratif;
 
 iii) à tous détails utiles en vue de l’exécution des dispositions du présent Traité.
-9
-
-0.232.145.1
-
-Propriété industrielle
-
 2) Le règlement d’exécution du présent Traité est adopté en même temps que ce
 dernier et lui est annexé.
 3) L’Assemblée peut modifier le Règlement d’exécution.
@@ -615,6 +616,13 @@ l’Assemblée.
 
 Toute modification des articles visés à l’al. 1) est adoptée par l’Assemblée.
 
+10
+
+Reconnaissance internationale du dépôt des micro-organismes aux
+fins de la procédure en matière de brevets. Tr. de Budapest
+
+0.232.145.1
+
 b)
 
 L’adoption de toute modification de l’art. 10 requiert les quatre cinquièmes
@@ -631,16 +639,9 @@ part des trois quarts des Etats contractants qui étaient membres de l’Assembl
 b)
 
 Toute modification de ces articles ainsi acceptée lie tous les Etats contractants qui étaient des Etats contractants au moment où l’Assemblée a adopté
-la modification, étant entendu que toute modification qui crée des obliga-
-
-10
-
-Dépôt des micro-organismes – Traité de Budapest
-
-0.232.145.1
-
-tions financières pour lesdits Etats contractants ou qui augmente ces obligations ne lie que ceux d’entre eux qui ont notifié leur acceptation de cette
+la modification, étant entendu que toute modification qui crée des obligations financières pour lesdits Etats contractants ou qui augmente ces obligations ne lie que ceux d’entre eux qui ont notifié leur acceptation de cette
 modification.
+
 c)
 
 Toute modification acceptée et entrée en vigueur conformément au sous-alinéa a) lie tous les Etats qui deviennent des Etats contractants après la date à
@@ -676,7 +677,13 @@ date à laquelle cet Etat a déposé son instrument de ratification ou d’adhé
 moins qu’une date postérieure ne soit indiquée dans l’instrument de ratification ou
 d’adhésion. Dans ce dernier cas, le présent Traité entre en vigueur à l’égard de cet
 Etat à la date ainsi indiquée.
+
+11
+
+0.232.145.1
 Art. 17
+
+Propriété industrielle
 
 Dénonciation du Traité
 
@@ -690,13 +697,7 @@ par un Etat contractant avant l’expiration d’un délai de cinq ans à compte
 4) La dénonciation du présent Traité par un Etat contractant qui a fait une déclaration visée à l’art. 7.1) a) à l’égard d’une institution de dépôt ayant ainsi acquis le
 statut d’autorité de dépôt internationale entraîne la cessation de ce statut un an après
 le jour où le Directeur général a reçu la notification visée à l’al. 1).
-
-11
-
-0.232.145.1
 Art. 18
-
-Propriété industrielle
 
 Signature et langues du Traité
 
@@ -735,6 +736,17 @@ l’Organisation des Nations Unies.
 4) Le Directeur général certifie et transmet deux copies de toute modification du
 présent Traité et du Règlement d’exécution à tous les Etats contractants et à toutes
 les organisations intergouvernementales de propriété industrielle ainsi que, sur
+4
+
+12
+
+RS 0.230
+
+Reconnaissance internationale du dépôt des micro-organismes aux
+fins de la procédure en matière de brevets. Tr. de Budapest
+
+0.232.145.1
+
 demande, au gouvernement de tout autre Etat et à toute autre organisation intergouvernementale qui peut présenter une déclaration en vertu de l’art. 9.1) a).
 Art. 20
 
@@ -753,17 +765,6 @@ le dépôt d’instruments de ratification ou d’adhésion selon l’art. 15.2)
 
 iii) les déclarations présentées selon l’art. 9.1) a) et les notifications de retrait
 selon l’art. 9.2) ou 3);
-
-4
-
-12
-
-RS 0.230
-
-Dépôt des micro-organismes – Traité de Budapest
-
-0.232.145.1
-
 iv) la date d’entrée en vigueur du présent Traité selon l’art. 16.1);
 v)
 
@@ -785,7 +786,7 @@ Fait à Budapest, le vingt-huit avril mil neuf cent soixante-dix-sept.
 
 Propriété industrielle
 
-Champ d’application le 23 juin 20115
+Champ d’application le 31 mars 20145
 Etats parties
 
 Ratification
@@ -800,9 +801,11 @@ Arménie
 Australie
 Autriche
 Azerbaïdjan
+Bahreïn
 Bélarus
 Belgique
 Bosnie et Herzégovine
+Brunéi
 Bulgarie
 Canada
 Chili
@@ -828,8 +831,6 @@ Inde
 Irlande
 Islande
 Israël
-Italie
-Japon
 
 14 avril
 19 juin
@@ -838,9 +839,11 @@ Japon
 7 avril
 26 janvier
 14 juillet
+20 août
 19 juillet
 15 septembre
 27 octobre
+24 avril
 19 juillet
 21 juin
 5 mai
@@ -866,8 +869,6 @@ Japon
 15 septembre
 23 décembre
 26 janvier
-23 décembre
-19 mai
 
 5
 
@@ -882,9 +883,11 @@ Entrée en vigueur
 1987 A
 1984
 2003 A
+2012 A
 2001 A
 1983 A
 2008 A
+2012 A
 1978
 1996 A
 2011
@@ -910,8 +913,6 @@ Entrée en vigueur
 1999 A
 1994 A
 1996 A
-1985
-1980 A
 
 14 juillet
 19 septembre
@@ -920,9 +921,11 @@ Entrée en vigueur
 7 juillet
 26 avril
 14 octobre
+20 novembre
 19 octobre
 15 décembre
 27 janvier
+24 juillet
 19 août
 21 septembre
 5 août
@@ -948,8 +951,6 @@ Entrée en vigueur
 15 décembre
 23 mars
 26 avril
-23 mars
-19 août
 
 1997
 2003
@@ -958,9 +959,11 @@ Entrée en vigueur
 1987
 1984
 2003
+2012
 2001
 1983
 2009
+2012
 1980
 1996
 2011
@@ -986,17 +989,16 @@ Entrée en vigueur
 1999
 1995
 1996
-1986
-1980
 
-RO 1981 1292, 1984 221 609, 1985 1470, 1987 818, 1990 912 1604, 2003 3785, 2005
-4951, 2007 1337, 2009 601 et 2011 3547.
+RO 1981 1292, 1984 221 609, 1985 1470, 1987 818, 1990 912 1604, 2003 3785,
+2005 4951, 2007 1337, 2009 601, 2011 3547, 2014 939.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 0.232.145.1
 
-Dépôt des micro-organismes – Traité de Budapest
+Reconnaissance internationale du dépôt des micro-organismes aux
+fins de la procédure en matière de brevets. Tr. de Budapest
 
 Etats parties
 
@@ -1005,6 +1007,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Italie
+23 décembre
+Japon
+19 mai
 Jordanie
 14 août
 Kazakhstan
@@ -1049,11 +1055,16 @@ la propriété industrielle
 10 août
 Ouzbékistan
 12 octobre
+Panama
+7 juin
 Pays-Bas
 2 avril
 Aruba
 2 avril
 Curaçao
+2 avril
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
 2 avril
 Sint Maarten
 2 avril
@@ -1065,6 +1076,8 @@ Pologne
 22 juin
 Portugal
 16 juillet
+Qatar
+6 décembre
 République dominicaine
 3 avril
 République tchèque
@@ -1075,23 +1088,11 @@ Royaume-Uni
 29 septembre
 Russie
 22 janvier
-Serbie
-25 novembre
-Singapour
-23 novembre
-Slovaquie
-30 décembre
-Slovénie
-12 décembre
-Suède
-23 juin
-Suisse
-19 mai
-Tadjikistan
-14 février
 
 Entrée en vigueur
 
+1985
+1980 A
 2008 A
 2002 A
 2003 A
@@ -1109,6 +1110,8 @@ Entrée en vigueur
 1985
 2007 A
 
+23 mars
+19 août
 14 novembre
 24 avril
 17 mai
@@ -1126,6 +1129,8 @@ Entrée en vigueur
 1er janvier
 16 octobre
 
+1986
+1980
 2008
 2002
 2003
@@ -1157,72 +1162,63 @@ Entrée en vigueur
 
 1998
 2001 A
+2012 A
 1987
 1987
+1987
+
+10 novembre
+12 janvier
+7 septembre
+2 juillet
+2 juillet
+2 juillet
+
+1998
+2002
+2012
+1987
+1987
+1987
+
 1987
 1987
 2008 A
 1981 A
 1993 A
 1997 A
+2013 A
 2007 A
 1992 S
 1999 A
 1980
 1981
-1993 A
-1994 A
-1992 S
-1997 A
-1983
-1981
-1994 S
 
-10 novembre
-12 janvier
-2 juillet
-2 juillet
 2 juillet
 2 juillet
 20 janvier
 21 octobre
 22 septembre
 16 octobre
+6 mars
 3 juillet
 1er janvier
 25 septembre
 29 décembre
 22 avril
-25 février
-23 février
-1er janvier
-12 mars
-1er octobre
-19 août
-25 décembre
 
-1998
-2002
-1987
-1987
 1987
 1987
 2009
 1981
 1993
 1997
+2014
 2007
 1993
 1999
 1980
 1981
-1994
-1995
-1993
-1998
-1983
-1981
-1991
 15
 
 0.232.145.1
@@ -1236,39 +1232,69 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Serbie
+Singapour
+Slovaquie
+Slovénie
+Suède
+Suisse
+Tadjikistan
 Trinité-et-Tobago
-
-10 décembre
-
-1993 A
-
-10 mars
-
-1994
-
 Tunisie
 Turquie
 Ukraine
 
+25 novembre
+23 novembre
+30 décembre
+12 décembre
+23 juin
+19 mai
+14 février
+10 décembre
 23 février
 31 août
 2 avril
 
+*
+
+Entrée en vigueur
+
+1993 A
+1994 A
+1992 S
+1997 A
+1983
+1981
+1994 S
+1993 A
 2004 A
 1998 A
 1997 A
 
+25 février
+23 février
+1er janvier
+12 mars
+1er octobre
+19 août
+25 décembre
+10 mars
 23 mai
 30 novembre
 2 juillet
 
+1994
+1995
+1993
+1998
+1983
+1981
+1991
+1994
 2004
 1998
 1997
-
-*
-
-Entrée en vigueur
 
 Déclarations, voir ci-après.
 
@@ -1279,9 +1305,11 @@ aux termes de laquelle, conformément à l’art. 9.1)a), elle accepte l’oblig
 reconnaissance prévue à l’art. 3.1)a), l’obligation concernant les exigences visées à
 l’art. 3.2) et tous les effets des dispositions du Traité et de son Règlement d’exécution qui sont applicables aux organisations intergouvernementales de propriété
 industrielle.
+
 Organisation européenne des brevets (OEB)
 Même déclaration que celle de l’Organisation eurasienne des brevets, présentée le
 10 août 1998.
+
 Organisation régionale africaine de la propriété industrielle (ARIPO)
 Même déclaration que celle de l’Organisation eurasienne des brevets, présentée le
 10 août 1998.

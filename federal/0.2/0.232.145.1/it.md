@@ -4,12 +4,13 @@ sr: "0.232.145.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262"
 title: "Trattato di Budapest del 28 aprile 1977 sul riconoscimento internazionale del deposito dei microrganismi ai fini della procedura in materia di brevetti"
 lang: "it"
-version: "2011-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262/20110623/it/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1262_1262_1262-20110623-it-pdf-a.pdf"
+version: "2014-03-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262/20140331/it/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1262_1262_1262-20140331-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.232.145.1
+
 Traduzione1
 
 Trattato di Budapest
@@ -21,7 +22,7 @@ Approvato dall’Assemblea federale il 10 marzo 19812
 Istrumento di ratificazione depositato dalla Svizzera il 19 maggio 1981
 Entrato in vigore per la Svizzera il 19 agosto 1981
 
-(Stato 23 giugno 2011)
+(Stato 31 marzo 2014)
 
 Disposizioni introduttive
 Art. 1
@@ -58,6 +59,7 @@ brevetto;
 iv) si deve intendere per «pubblicazione ai fini della procedura in materia di
 brevetti» la pubblicazione ufficiale, o la messa a disposizione ufficiale del
 pubblico per ispezione, di una domanda di brevetto o di un brevetto;
+
 RU 1981 1262; FF 1980 III 293
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
@@ -112,7 +114,8 @@ internazionale di deposito. Questo riconoscimento comprende il riconoscimento de
 
 RS 0.232.145.11
 
-Deposito dei microrganismi. Trattato di Budapest
+Riconoscimento internazionale del deposito dei microrganismi
+ai fini della procedura in materia di brevetti. Tratt. di Budapest
 
 b)
 
@@ -222,7 +225,8 @@ Regolamento d’esecuzione;
 viii) consegnare, alle condizioni e secondo la procedura prescritte nel Regolamento d’esecuzione, campioni di qualsiasi microrganismo depositato.
 4
 
-Deposito dei microrganismi. Trattato di Budapest
+Riconoscimento internazionale del deposito dei microrganismi
+ai fini della procedura in materia di brevetti. Tratt. di Budapest
 
 0.232.145.1
 
@@ -340,7 +344,8 @@ effetto tre mesi dopo la sua presentazione, a meno che una data ulteriore sia
 indicata nella dichiarazione. In quest’ultimo caso, la dichiarazione prende
 effetto alla data in tal modo indicata.
 
-Deposito dei microrganismi. Trattato di Budapest
+Riconoscimento internazionale del deposito dei microrganismi
+ai fini della procedura in materia di brevetti. Tratt. di Budapest
 
 b)
 
@@ -392,7 +397,6 @@ c)
 
 Ciascuna organizzazione intergovernativa di proprietà industriale è rappresentata da osservatori speciali alle riunioni dell’Assemblea e di qualsiasi
 comitato e gruppo di lavoro istituito dall’Assemblea.
-
 7
 
 0.232.145.1
@@ -455,7 +459,8 @@ b)
 
 L’astensione non è considerata voto.
 
-Deposito dei microrganismi. Trattato di Budapest
+Riconoscimento internazionale del deposito dei microrganismi
+ai fini della procedura in materia di brevetti. Tratt. di Budapest
 
 0.232.145.1
 
@@ -602,7 +607,8 @@ richiede i tre quarti dei voti espressi.
 
 10
 
-Deposito dei microrganismi. Trattato di Budapest
+Riconoscimento internazionale del deposito dei microrganismi
+ai fini della procedura in materia di brevetti. Tratt. di Budapest
 
 0.232.145.1
 
@@ -660,7 +666,6 @@ Denuncia del Trattato
 al Direttore generale.
 2) La denuncia ha effetto due anni dopo il giorno in cui il Direttore generale ha
 ricevuto la notificazione.
-
 11
 
 0.232.145.1
@@ -720,7 +725,8 @@ presentare una dichiarazione in virtù dell’articolo 9.1) a).
 
 RS 0.230
 
-Deposito dei microrganismi. Trattato di Budapest
+Riconoscimento internazionale del deposito dei microrganismi
+ai fini della procedura in materia di brevetti. Tratt. di Budapest
 
 Art. 20
 
@@ -760,7 +766,7 @@ Fatto a Budapest, il ventotto aprile millenovecentosettantasette.
 
 Proprietà industriale
 
-Campo d'applicazione il 23 giugno 20116
+Campo d’applicazione il 31 marzo 20146
 Stati partecipanti
 
 Ratifica
@@ -773,9 +779,11 @@ Armenia
 Australia
 Austria
 Azerbaigian
+Bahrein
 Belarus
 Belgio
-Bosnia e Erzegovina
+Bosnia ed Erzegovina
+Brunei
 Bulgaria
 Canada
 Ceca, Repubblica
@@ -803,17 +811,17 @@ Honduras
 India
 Irlanda
 Islanda
-Israele
-Italia
 
 19 giugno
 6 dicembre
 7 aprile
 26 gennaio
 14 luglio
+20 agosto
 19 luglio
 15 settembre
 27 ottobre
+24 aprile
 19 luglio
 21 giugno
 18 dicembre
@@ -841,8 +849,6 @@ Italia
 17 settembre
 15 settembre
 23 dicembre
-26 gennaio
-23 dicembre
 
 6
 
@@ -855,9 +861,11 @@ Entrata in vigore
 1987 A
 1984
 2003 A
+2012 A
 2001 A
 1983 A
 2008 A
+2012 A
 1978
 1996 A
 1992 S
@@ -885,17 +893,17 @@ Entrata in vigore
 2001 A
 1999 A
 1994 A
-1996 A
-1985
 
 19 settembre
 6 marzo
 7 luglio
 26 aprile
 14 ottobre
+20 novembre
 19 ottobre
 15 dicembre
 27 gennaio
+24 luglio
 19 agosto
 21 settembre
 1° gennaio
@@ -923,17 +931,17 @@ Entrata in vigore
 17 dicembre
 15 dicembre
 23 marzo
-26 aprile
-23 marzo
 
 2003
 2005
 1987
 1984
 2003
+2012
 2001
 1983
 2009
+2012
 1980
 1996
 1993
@@ -961,17 +969,16 @@ Entrata in vigore
 2001
 1999
 1995
-1996
-1986
 
-RU 1981 1292, 1984 221 609, 1985 1470, 1987 818, 1990 912 1604, 2003 3785, 2005
-4951, 2007 1337 e 2009 601 e 2011 3547.
+Completa quelli in RU 1981 1262, 1984 221 609, 1985 1470, 1987 818, 1990 912 1604,
+2003 3785, 2005 4951, 2007 1337, 2009 601, 2011 3547 e 2014 939.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 0.232.145.1
 
-Deposito dei microrganismi. Trattato di Budapest
+Riconoscimento internazionale del deposito dei microrganismi
+ai fini della procedura in materia di brevetti. Tratt. di Budapest
 
 Stati partecipanti
 
@@ -980,6 +987,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Israele
+26 gennaio
+Italia
+23 dicembre
 Kazakstan
 24 gennaio
 Kirghizistan
@@ -1026,14 +1037,21 @@ Aruba
 2 aprile
 Curaçao
 2 aprile
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+2 aprile
 Sint Maarten
 2 aprile
+Panama
+7 giugno
 Perù
 20 ottobre
 Polonia
 22 giugno
 Portogallo
 16 luglio
+Qatar
+6 dicembre
 Regno Unito
 29 settembre
 Romania
@@ -1050,23 +1068,11 @@ Slovenia
 12 dicembre
 Spagna
 19 dicembre
-Stati Uniti
-24 settembre
-Sudafrica
-14 aprile
-Svezia
-23 giugno
-Svizzera
-19 maggio
-Tagikistan
-14 febbraio
-Trinidad e Tobago
-10 dicembre
-Tunisia
-23 febbraio
 
 Entrata in vigore
 
+1996 A
+1985
 2002 A
 2003 A
 1994 A
@@ -1083,6 +1089,8 @@ Entrata in vigore
 1985
 2007 A
 
+26 aprile
+23 marzo
 24 aprile
 17 maggio
 29 dicembre
@@ -1099,6 +1107,8 @@ Entrata in vigore
 1° gennaio
 16 ottobre
 
+1996
+1986
 2002
 2003
 1994
@@ -1131,10 +1141,24 @@ Entrata in vigore
 1987
 1987
 1987
+
+10 novembre
+2 luglio
+2 luglio
+2 luglio
+
+1998
 1987
+1987
+1987
+
+1987
+1987
+2012 A
 2008 A
 1993 A
 1997 A
+2013 A
 1980
 1999 A
 1981
@@ -1143,22 +1167,14 @@ Entrata in vigore
 1992 S
 1997 A
 1980
-1979
-1997 A
-1983
-1981
-1994 S
-1993 A
-2004 A
 
-10 novembre
 2 luglio
 2 luglio
-2 luglio
-2 luglio
+7 settembre
 20 gennaio
 22 settembre
 16 ottobre
+6 marzo
 29 dicembre
 25 settembre
 22 aprile
@@ -1167,22 +1183,14 @@ Entrata in vigore
 1° gennaio
 12 marzo
 19 marzo
-19 agosto
-14 luglio
-01 ottobre
-19 agosto
-25 dicembre
-10 marzo
-23 maggio
 
-1998
 1987
 1987
-1987
-1987
+2012
 2009
 1993
 1997
+2014
 1980
 1999
 1981
@@ -1191,13 +1199,6 @@ Entrata in vigore
 1993
 1998
 1981
-1980
-1997
-1983
-1981
-1991
-1994
-2004
 15
 
 0.232.145.1
@@ -1211,11 +1212,25 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Stati Uniti
+Sudafrica
+Svezia
+Svizzera
+Tagikistan
+Trinidad e Tobago
+Tunisia
 Turchia
 Ucraina
 Ungheria
 Uzbekistan
 
+24 settembre
+14 aprile
+23 giugno
+19 maggio
+14 febbraio
+10 dicembre
+23 febbraio
 31 agosto
 2 aprile
 11 luglio
@@ -1225,16 +1240,37 @@ Uzbekistan
 
 Entrata in vigore
 
+1979
+1997 A
+1983
+1981
+1994 S
+1993 A
+2004 A
 1998 A
 1997 A
 1978
 2001 A
 
+19 agosto
+14 luglio
+01 ottobre
+19 agosto
+25 dicembre
+10 marzo
+23 maggio
 30 novembre
 2 luglio
 19 agosto
 12 gennaio
 
+1980
+1997
+1983
+1981
+1991
+1994
+2004
 1998
 1997
 1980
