@@ -4,8 +4,8 @@ sr: "0.741.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468"
 title: "Übereinkommen vom 20. März 1958 der Vereinten Nationen über die Annahme harmonisierter technischer Regelungen für Radfahrzeuge, Ausrüstungsgegenstände und Teile, die in Radfahrzeuge eingebaut oder dafür verwendet werden können, und die Bedingungen für die gegenseitige Anerkennung von Genehmigungen, die nach diesen Regelungen erteilt wurden (mit R und Anhängen)"
 lang: "de"
-version: "2011-02-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20110212/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20110212-de-pdf-a.pdf"
+version: "2014-03-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20140331/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20140331-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -27,7 +27,7 @@ In Kraft getreten für die Schweiz am 28. August 1973
 Änderungen angenommen am 18. August 1994
 In Kraft getreten am 16. Oktober 1995
 
-(Stand am 12. Februar 2011)
+(Stand am 31. März 2014)
 
 Präambel
 Die Vertragsparteien
@@ -91,16 +91,18 @@ Die Regelung gilt als angenommen, sofern nicht innerhalb von sechs Monaten nach
 zum Zeitpunkt der Übermittlung dem Generalsekretär mitgeteilt haben, dass sie der
 Regelung nicht zustimmen.
 Die Regelung hat folgende Angaben zu enthalten:
-a)
 
 2
 
+0.741.411
+Annahme einheitlicher technischer Vorschriften für Radfahrzeuge,
+Ausrüstungsgegenstände und Teile, die in Radfahrzeuge eingebaut oder
+dafür verwendet werden können, und die Bedingungen für die gegenseitige
+Anerkennung von Genehmigungen, die nach diesen Vorschriften erteilt wurden. Übereink.
+a)
+
 Angaben über die betreffenden Radfahrzeuge, Ausrüstungsgegenstände oder
 Teile;
-
-Einheitliche technische Vorschriften für Radfahrzeuge
-
-0.741.411
 
 b)
 
@@ -149,17 +151,16 @@ ein, so muss sie:
 die ordnungsgemässe Überwachung der Übereinstimmung der Produktion
 bei Produkten fortsetzen, für die sie vorher eine Typengenehmigung erteilt
 hat;
-
-–
-
-die in Artikel 4 genannten notwendigen Massnahmen ergreifen, wenn sie
-von einer Vertragspartei, die die Regelung weiterhin anwendet, von Abweichungen in der Produktion benachrichtigt wird;
-
 3
 
 0.741.411
 
 Strassenverkehr
+
+–
+
+die in Artikel 4 genannten notwendigen Massnahmen ergreifen, wenn sie
+von einer Vertragspartei, die die Regelung weiterhin anwendet, von Abweichungen in der Produktion benachrichtigt wird;
 
 –
 
@@ -191,16 +192,18 @@ Art. 4
 Stellen die zuständigen Behörden einer Vertragspartei, die eine Regelung im
 Rahmen der Typengenehmigung anwendet, fest, dass bestimmte Radfahrzeuge, Ausrüstungsgegenstände oder Teile mit Genehmigungszeichen, die von einer der Vertragsparteien nach dieser Regelung zugeteilt worden sind, den genehmigten Typen
 nicht entsprechen, so benachrichtigen sie davon die zuständigen Behörden der
+
+4
+
+0.741.411
+Annahme einheitlicher technischer Vorschriften für Radfahrzeuge,
+Ausrüstungsgegenstände und Teile, die in Radfahrzeuge eingebaut oder
+dafür verwendet werden können, und die Bedingungen für die gegenseitige
+Anerkennung von Genehmigungen, die nach diesen Vorschriften erteilt wurden. Übereink.
 Vertragspartei, die die Genehmigung erteilt hat. Diese Vertragspartei ergreift die
 notwendigen Massnahmen, um zu erreichen, dass die Produkte dieser Hersteller den
 genehmigten Typen entsprechen, und setzt die anderen Vertragsparteien, die die
 Regelung im Rahmen der Typengenehmigung anwenden, von den zu diesem Zweck
-4
-
-Einheitliche technische Vorschriften für Radfahrzeuge
-
-0.741.411
-
 getroffenen Massnahmen in Kenntnis; diese Massnahmen können nötigenfalls bis
 zur Zurücknahme der Genehmigung führen. Ist die Strassenverkehrssicherheit oder
 die Umwelt möglicherweise gefährdet, so unterrichtet die Vertragspartei, die die
@@ -228,18 +231,17 @@ stimmen Organisationen für regionale Wirtschaftsintegration mit der Stimmenzahl
 ihrer Mitgliedstaaten ab, die der Wirtschaftskommission für Europa angehören.
 2. Die Mitgliedstaaten der Vereinten Nationen, die sich nach Absatz 11 der Geschäftsordnung der Wirtschaftskommission für Europa an bestimmten Arbeiten
 dieser Kommission beteiligen können, und Organisationen für regionale Wirtschaftsintegration dieser Länder, denen ihre Mitgliedstaaten Befugnisse in den
-Bereichen, die Gegenstand dieses Übereinkommens sind, einschliesslich der Befugnis, für ihre Mitgliedstaaten verbindliche Entscheidungen zu treffen, übertragen
-haben, können Vertragsparteien dieses Übereinkommens werden.
-Zur Ermittlung der Stimmenzahl nach Artikel 1 Absatz 2 und Artikel 12 Absatz 2
-stimmen Organisationen für regionale Wirtschaftsintegration mit der Stimmenzahl
-ihrer Mitgliedstaaten ab, die den Vereinten Nationen angehören.
-
-5
+Bereichen, die Gegenstand dieses Übereinkommens sind, einschliesslich der Befug5
 
 0.741.411
 
 Strassenverkehr
 
+nis, für ihre Mitgliedstaaten verbindliche Entscheidungen zu treffen, übertragen
+haben, können Vertragsparteien dieses Übereinkommens werden.
+Zur Ermittlung der Stimmenzahl nach Artikel 1 Absatz 2 und Artikel 12 Absatz 2
+stimmen Organisationen für regionale Wirtschaftsintegration mit der Stimmenzahl
+ihrer Mitgliedstaaten ab, die den Vereinten Nationen angehören.
 3. Der Beitritt zu dem geänderten Übereinkommen von neuen Vertragsparteien, die
 nicht Vertragsparteien des Übereinkommens von 1958 sind, erfolgt nach Inkrafttreten des geänderten Übereinkommens durch Hinterlegung einer Urkunde beim Generalsekretär.
 Art. 7
@@ -265,6 +267,14 @@ Eingang der Notifikation beim Generalsekretär wirksam.
 2. Jede neue Vertragspartei nach Artikel 6, die nach Absatz 1 erklärt hat, dass dieses
 Übereinkommen auf einem Gebiet Anwendung findet, dessen internationale Beziehungen sie wahrnimmt, kann das Übereinkommen in bezug auf dieses Gebiet nach
 Artikel 8 kündigen.
+
+6
+
+0.741.411
+Annahme einheitlicher technischer Vorschriften für Radfahrzeuge,
+Ausrüstungsgegenstände und Teile, die in Radfahrzeuge eingebaut oder
+dafür verwendet werden können, und die Bedingungen für die gegenseitige
+Anerkennung von Genehmigungen, die nach diesen Vorschriften erteilt wurden. Übereink.
 Art. 10
 1. Jede Meinungsverschiedenheit zwischen zwei oder mehr Vertragsparteien über
 die Auslegung oder Anwendung dieses Übereinkommens wird, soweit möglich,
@@ -272,12 +282,6 @@ durch Verhandlungen zwischen den streitenden Parteien geregelt.
 2. Jede Meinungsverschiedenheit, die nicht durch Verhandlungen geregelt werden
 kann, wird auf Antrag einer der streitenden Vertragsparteien einem Schiedsverfahren
 unterworfen und demgemäss einem oder mehreren Schiedsrichtern unterbreitet, die
-6
-
-Einheitliche technische Vorschriften für Radfahrzeuge
-
-0.741.411
-
 von den streitenden Parteien im gegenseitigen Einvernehmen ausgewählt werden.
 Einigen sich innerhalb von drei Monaten nach dem Tag des Antrages auf ein
 Schiedsverfahren die streitenden Parteien nicht über die Wahl eines Schiedsrichters
@@ -305,21 +309,20 @@ Artikel 1 Absatz 2 und nach dem in Anhang 1 genannten Verfahren erarbeitet. Gege
 Alternative enthalten. Die Vertragsparteien geben an, welche Alternativen in
 den Regelungen anwenden werden. Vertragsparteien, die eine Alternative
 (Alternativen) in einer Regelung anwenden, sind nicht verpflichtet, Genehmigungen aufgrund vorhergehender Alternativen in derselben Regelung anzuerkennen. Vertragsparteien, die lediglich die neuesten Änderungen anwenden, sind nicht verpflichtet, Genehmigungen aufgrund vorhergehender
-Änderungen oder nicht geänderter Regelungen anzuerkennen. Vertragsparteien, die eine frühere Änderungsserie oder die Regelung in ihrer ursprünglichen Fassung anwenden, sind verpflichtet, Genehmigungen nach der neuesten Änderung anzuerkennen. Eine abgestimmte Änderung der Regelung
-wird dem Generalsekretär vom Verwaltungsausschuss zugeleitet. Danach
-notifiziert der Generalsekretär den Vertragsparteien, die die Regelung anwenden, diese Änderung so schnell wie möglich.
-
-2.
-
-Eine Änderung einer Regelung gilt als angenommen, sofern nicht innerhalb
-von sechs Monaten nach Notifikation durch den Generalsekretär mehr als
-ein Drittel der Vertragsparteien, die die Regelung zum Zeitpunkt der Notifikation anwenden, dem Generalsekretär mitgeteilt haben, dass sie der Änderung nicht zustimmen. Wenn der Generalsekretär nach Ablauf dieser Frist
-7
+Änderungen oder nicht geänderter Regelungen anzuerkennen. Vertragsparteien, die eine frühere Änderungsserie oder die Regelung in ihrer ursprüng7
 
 0.741.411
 
 Strassenverkehr
 
+lichen Fassung anwenden, sind verpflichtet, Genehmigungen nach der neuesten Änderung anzuerkennen. Eine abgestimmte Änderung der Regelung
+wird dem Generalsekretär vom Verwaltungsausschuss zugeleitet. Danach
+notifiziert der Generalsekretär den Vertragsparteien, die die Regelung anwenden, diese Änderung so schnell wie möglich.
+2.
+
+Eine Änderung einer Regelung gilt als angenommen, sofern nicht innerhalb
+von sechs Monaten nach Notifikation durch den Generalsekretär mehr als
+ein Drittel der Vertragsparteien, die die Regelung zum Zeitpunkt der Notifikation anwenden, dem Generalsekretär mitgeteilt haben, dass sie der Änderung nicht zustimmen. Wenn der Generalsekretär nach Ablauf dieser Frist
 von weniger als einem Drittel der Vertragsparteien, die diese Regelung anwenden, Erklärungen hinsichtlich der Nichtzustimmung erhalten hat, erklärt
 der Generalsekretär die Änderung so schnell wie möglich für angenommen
 und für verbindlich für die Vertragsparteien, die die Regelung anwenden und
@@ -328,6 +331,7 @@ keine Wahlmöglichkeit enthält und mindestens ein Fünftel der Vertragsparteien
 weiterhin anwenden möchten, so gilt diese ungeänderte Regelung als Alternative gegenüber der geänderten Regelung und wird von dem Tag der Annahme der Änderung oder ihres Inkrafttretens als solche formal in die Regelung aufgenommen. In diesem Fall sind die Verpflichtungen der
 Vertragsparteien, die die Regelung anwenden, die gleichen wie die in Absatz
 1 genannten.
+
 3.
 
 Ist in der Zeit zwischen der Notifikation der Änderung einer Regelung durch
@@ -344,6 +348,11 @@ anderen Länder nach Artikel 6 Absatz 1 davon unterrichtet.
 
 8
 
+0.741.411
+Annahme einheitlicher technischer Vorschriften für Radfahrzeuge,
+Ausrüstungsgegenstände und Teile, die in Radfahrzeuge eingebaut oder
+dafür verwendet werden können, und die Bedingungen für die gegenseitige
+Anerkennung von Genehmigungen, die nach diesen Vorschriften erteilt wurden. Übereink.
 2.
 
 Jeder nach Absatz 1 übermittelte Änderungsentwurf gilt als angenommen,
@@ -356,10 +365,6 @@ ist. Ist eine Einwendung gegen den Änderungsentwurf erhoben worden, so
 ist dieser als abgelehnt anzusehen und ist ohne jede Wirkung. Anderenfalls
 tritt die Änderung für alle Vertragsparteien drei Monate nach Ablauf der in
 Absatz 2 vorgesehenen Frist von sechs Monaten in Kraft.
-
-Einheitliche technische Vorschriften für Radfahrzeuge
-
-0.741.411
 
 Art. 14
 Ausser den in den Artikeln 1, 12 und 13 vorgesehenen Notifikationen notifiziert der
@@ -402,11 +407,6 @@ Verfahren für die Annahme einer Änderung einer Regelung bereits eingeleitet, s
 tritt diese Änderung nach Artikel 12 in Kraft.
 3. Stimmen alle Vertragsparteien zu, kann jede Regelung, die nach der ursprünglichen Fassung des Übereinkommens angenommen worden ist, so behandelt werden,
 als ob sie nach den obenstehenden Vorschriften angenommen worden wäre.
-Zu Urkund dessen haben die hierzu gehörig Bevollmächtigten dieses Übereinkommen unterzeichnet.
-Geschehen zu Genf, am zwanzigsten März neunzehnhundertachtundfünfzig, in
-einfacher Ausfertigung in englischer und französischer Sprache, wobei der Wortlaut
-beider Sprachen massgebend ist.
-(Es folgen die Unterschriften)
 
 9
 
@@ -414,6 +414,19 @@ beider Sprachen massgebend ist.
 
 Strassenverkehr
 
+Zu Urkund dessen haben die hierzu gehörig Bevollmächtigten dieses Übereinkommen unterzeichnet.
+Geschehen zu Genf, am zwanzigsten März neunzehnhundertachtundfünfzig, in
+einfacher Ausfertigung in englischer und französischer Sprache, wobei der Wortlaut
+beider Sprachen massgebend ist.
+(Es folgen die Unterschriften)
+
+10
+
+0.741.411
+Annahme einheitlicher technischer Vorschriften für Radfahrzeuge,
+Ausrüstungsgegenstände und Teile, die in Radfahrzeuge eingebaut oder
+dafür verwendet werden können, und die Bedingungen für die gegenseitige
+Anerkennung von Genehmigungen, die nach diesen Vorschriften erteilt wurden. Übereink.
 Anhang 1
 
 Zusammensetzung und Verfahrensregeln
@@ -442,15 +455,23 @@ Art. 6
 hat als Vertragspartei des Übereinkommens, die die Regelung anwendet, eine Stimme. Der Ausschuss ist beschlussfähig, wenn wenigstens die Hälfte der Vertragsparteien, die die Regelung anwenden, anwesend ist. Dabei stimmen Organisationen für
 regionale Wirtschaftsintegration, die Vertragsparteien des Übereinkommens sind,
 mit der Stimmenzahl ihrer Mitgliedstaaten ab. Der Vertreter einer Organisation für
+11
+
+0.741.411
+
+Strassenverkehr
+
 regionale Wirtschaftsintegration kann im Namen ihrer souveränen Mitgliedstaaten,
 die die Regelung anwenden, die Stimmabgabe vornehmen. Für die Annahme von
 Änderungsentwürfen zu Regelungen ist eine Zweidrittelmehrheit der von den Anwesenden abgegebenen Stimmen erforderlich.
 
-10
-
-Einheitliche technische Vorschriften für Radfahrzeuge
+12
 
 0.741.411
+Annahme einheitlicher technischer Vorschriften für Radfahrzeuge,
+Ausrüstungsgegenstände und Teile, die in Radfahrzeuge eingebaut oder
+dafür verwendet werden können, und die Bedingungen für die gegenseitige
+Anerkennung von Genehmigungen, die nach diesen Vorschriften erteilt wurden. Übereink.
 Anhang 2
 
 Verfahren für die Übereinstimmung der Produktion
@@ -504,14 +525,15 @@ Vorschriften dieses Anhanges und der betreffenden Regelung eingehalten sind.
 Die Genehmigungsbehörde einer Vertragspartei, die eine Typengenehmigung nach einer diesem Übereinkommen angeschlossenen Regelung erteilt,
 muss prüfen, ob ausreichende Regelungen und durch Unterlagen belegte
 Überprüfungsmassnahmen vorhanden sind, die bei jeder Genehmigung mit
-dem Hersteller abzustimmen sind und anhand deren diese Prüfungen oder
-die damit verbundenen Nachprüfungen, die für die Überprüfung der ständigen Übereinstimmung mit dem genehmigten Typ erforderlich sind, sowie
-11
+
+13
 
 0.741.411
 
 Strassenverkehr
 
+dem Hersteller abzustimmen sind und anhand deren diese Prüfungen oder
+die damit verbundenen Nachprüfungen, die für die Überprüfung der ständigen Übereinstimmung mit dem genehmigten Typ erforderlich sind, sowie
 gegebenenfalls die in der betreffenden Regelung vorgeschriebenen Prüfungen in bestimmten Abständen durchgeführt werden.
 2.3
 
@@ -568,18 +590,20 @@ wenn dies in der Regelung, die diesem Übereinkommen angeschlossen ist,
 so vorgesehen ist) auswählen. Die Mindestzahl der Muster kann jedoch nach
 den Ergebnissen der eigenen Überprüfung des Herstellers festgelegt werden.
 
+14
+
+0.741.411
+Annahme einheitlicher technischer Vorschriften für Radfahrzeuge,
+Ausrüstungsgegenstände und Teile, die in Radfahrzeuge eingebaut oder
+dafür verwendet werden können, und die Bedingungen für die gegenseitige
+Anerkennung von Genehmigungen, die nach diesen Vorschriften erteilt wurden. Übereink.
+
 2.4.3
 
 Erscheint der Grad der Kontrolle unzureichend oder wird es für notwendig
 erachtet, die Gültigkeit der Prüfungen nach Absatz 2.4.2 zu überprüfen, so
 muss der Prüfer Muster auswählen, die der Prüfstelle übergeben werden, die
 die Prüfungen für die Typengenehmigung durchführt.
-
-12
-
-Einheitliche technische Vorschriften für Radfahrzeuge
-
-0.741.411
 
 2.4.4
 
@@ -593,13 +617,13 @@ die Genehmigungsbehörde sicherstellen, dass alle notwendigen Massnahmen
 getroffen werden, damit die Übereinstimmung der Produktion so schnell wie
 möglich wiederhergestellt wird.
 
-13
+15
 
 0.741.411
 
 Strassenverkehr
 
-Geltungsbereich am 12. Februar 20115
+Geltungsbereich am 31. März 20145
 Vertragsstaaten
 
 Ratifikation
@@ -610,6 +634,8 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Albanien
+Ägypten
 Aserbaidschan
 Australien*
 Belarus
@@ -642,10 +668,9 @@ Polen*
 Portugal
 Rumänien*
 Russland*
-Schweden
-Schweiz
-Serbien
 
+6. September 2011 B
+5. Dezember 2012 B
 15. April
 2002 B
 25. Februar
@@ -701,13 +726,10 @@ Serbien
 1980 B
 23. Dezember 1976 B
 19. Dezember 1986 B
-21. April
-1959 B
-29. Juni
-1973 B
-12. März
-2001 N
 
+5. November 2011
+3. Februar
+2013
 14. Juni
 2002
 25. April
@@ -764,24 +786,19 @@ Serbien
 1977
 17. Februar
 1987
-20. Juni
-1959
-28. August
-1973
-27. April
-1992
 
 5
 
-14
+16
 
 AS 1973 1475, 1977 767, 1978 518, 1980 673, 1987 1185, 1996 2170, 2005 1235,
-2007 4401, 2010 4213 und 2011 891. Eine aktualisierte Fassung des Geltungsbereiches
-findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+2007 4401, 2010 4213, 2011 891 und 2014 891. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.741.411
-
-Einheitliche technische Vorschriften für Radfahrzeuge
+Annahme einheitlicher technischer Vorschriften für Radfahrzeuge,
+Ausrüstungsgegenstände und Teile, die in Radfahrzeuge eingebaut oder
+dafür verwendet werden können, und die Bedingungen für die gegenseitige
+Anerkennung von Genehmigungen, die nach diesen Vorschriften erteilt wurden. Übereink.
 
 Vertragsstaaten
 
@@ -793,6 +810,9 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Schweden
+Schweiz
+Serbien
 Slowakei
 Slowenien
 Spanien*
@@ -805,6 +825,12 @@ Ukraine*
 Ungarn*
 Vereinigtes Königreich
 
+21. April
+1959 B
+29. Juni
+1973 B
+12. März
+2001 N
 28. Mai
 1993 N
 3. November 1992 N
@@ -825,6 +851,9 @@ Vereinigtes Königreich
 15. Januar
 1963 B
 
+20. Juni
+28. August
+27. April
 1. Januar
 25. Juni
 10. Oktober
@@ -839,6 +868,9 @@ Vereinigtes Königreich
 
 *
 
+1959
+1973
+1992
 1993
 1991
 1961
@@ -857,7 +889,7 @@ und englischen Texte können auf der Internetseite der Vereinten Nationen:
 http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
 Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
-15
+17
 
 0.741.411
 
@@ -888,7 +920,7 @@ Angewendet durch die Schweiz seit dem 2. Februar 1996
 
 6
 
-16
+18
 
 Der Text der Reglemente wird in der AS nicht veröffentlicht. Er kann auf der Internetseite
 der Vereinten Nationen: http://www.unece.org/trans/main/wp29/wp29regs.html
@@ -899,9 +931,11 @@ http://www.unece.org/trans/main/wp29/wp29wgs/wp29gen/wp29fdocstts.html
 eingesehen oder beim Bundesamt für Strassen, 3003 Bern, bezogen werden
 (siehe: AS 2011 891).
 
-Einheitliche technische Vorschriften für Radfahrzeuge
-
 0.741.411
+Annahme einheitlicher technischer Vorschriften für Radfahrzeuge,
+Ausrüstungsgegenstände und Teile, die in Radfahrzeuge eingebaut oder
+dafür verwendet werden können, und die Bedingungen für die gegenseitige
+Anerkennung von Genehmigungen, die nach diesen Vorschriften erteilt wurden. Übereink.
 
 Reglement Nr. 6 zum Übereinkommen
 Einheitliche Vorschriften für die Genehmigung der Richtungsblinker
@@ -929,7 +963,7 @@ hinsichtlich des Schutzes des Fahrzeugführers vor der Lenkanlage bei
 Unfallstössen
 Angewendet durch die Schweiz seit dem 2. Februar 1996
 
-17
+19
 
 0.741.411
 
@@ -965,11 +999,13 @@ Einheitliche Vorschriften für die Genehmigung der vorderen
 Nebelscheinwerfer für Motorfahrzeuge
 Angewendet durch die Schweiz seit dem 2. Februar 1996
 
-18
-
-Einheitliche technische Vorschriften für Radfahrzeuge
+20
 
 0.741.411
+Annahme einheitlicher technischer Vorschriften für Radfahrzeuge,
+Ausrüstungsgegenstände und Teile, die in Radfahrzeuge eingebaut oder
+dafür verwendet werden können, und die Bedingungen für die gegenseitige
+Anerkennung von Genehmigungen, die nach diesen Vorschriften erteilt wurden. Übereink.
 
 Reglement Nr. 20 zum Übereinkommen
 Einheitliche Vorschriften für die Genehmigung der Scheinwerfer
@@ -998,17 +1034,18 @@ I. Die Genehmigung der Motoren mit Selbstzündung (Dieselmotoren)
 hinsichtlich der Emission sichtbarer luftverunreinigender Stoffe;
 II. die Genehmigung der Motorfahrzeuge hinsichtlich des Einbaus eines Motors
 mit Selbstzündung (Dieselmotors) eines genehmigten Typs;
+
+21
+
+0.741.411
+
+Strassenverkehr
+
 III. die Genehmigung der mit einem Motor mit Selbstzündung (Dieselmotor)
 ausgerüsteten Motorfahrzeuge hinsichtlich der Emission sichtbarer
 luftverunreinigender Stoffe aus dem Motor;
 IV. die Messung der Leistung von Motoren mit Selbstzündung (Dieselmotoren)
 Angewendet durch die Schweiz seit dem 2. Februar 1996
-
-19
-
-0.741.411
-
-Strassenverkehr
 
 Reglement Nr. 25 zum Übereinkommen
 Einheitliche Vorschriften für die Genehmigung der in Fahrzeugsitze
@@ -1033,16 +1070,18 @@ Einheitliche Vorschriften für die Genehmigung der Luftreifen für
 Motorfahrzeuge und ihre Anhänger
 Angewendet durch die Schweiz seit dem 1. Oktober 1983
 
+22
+
+0.741.411
+Annahme einheitlicher technischer Vorschriften für Radfahrzeuge,
+Ausrüstungsgegenstände und Teile, die in Radfahrzeuge eingebaut oder
+dafür verwendet werden können, und die Bedingungen für die gegenseitige
+Anerkennung von Genehmigungen, die nach diesen Vorschriften erteilt wurden. Übereink.
+
 Reglement Nr. 31 zum Übereinkommen
 Einheitliche Vorschriften für die Genehmigung der «Sealed-Beam»- HalogenScheinwerfer (optische SBH-Einheit) für asymmetrisches Abblendlicht
 und/oder Fernlicht für Motorfahrzeuge
 Angewendet durch die Schweiz seit dem 2. Februar 1996
-
-20
-
-Einheitliche technische Vorschriften für Radfahrzeuge
-
-0.741.411
 
 Reglement Nr. 32 zum Übereinkommen
 Einheitliche Vorschriften für die Genehmigung der Motorfahrzeuge
@@ -1067,15 +1106,15 @@ Einheitliche Vorschriften für die Genehmigung der Nebelschlussleuchten für
 Motorfahrzeuge und ihre Anhänger
 Angewendet durch die Schweiz seit dem 2. Februar 1996
 
-Reglement Nr. 44 zum Übereinkommen
-Einheitliche Vorschriften für die Genehmigung der Kinderrückhaltevorrichtungen (Kindersitze) in Motorfahrzeugen
-Angewendet durch die Schweiz seit dem 2. Februar 1996
-
-21
+23
 
 0.741.411
 
 Strassenverkehr
+
+Reglement Nr. 44 zum Übereinkommen
+Einheitliche Vorschriften für die Genehmigung der Kinderrückhaltevorrichtungen (Kindersitze) in Motorfahrzeugen
+Angewendet durch die Schweiz seit dem 2. Februar 1996
 
 Reglement Nr. 49 zum Übereinkommen
 Einheitliche Vorschriften für die Genehmigung von Motoren mit
@@ -1103,12 +1142,13 @@ Reglement Nr. 55 zum Übereinkommen
 Einheitliche Vorschriften für die Genehmigung der mechanischen
 Verbindungseinrichtungen von miteinander verbundenen Fahrzeugen
 Angewendet durch die Schweiz seit dem 2. Februar 1996
-
-22
-
-Einheitliche technische Vorschriften für Radfahrzeuge
+24
 
 0.741.411
+Annahme einheitlicher technischer Vorschriften für Radfahrzeuge,
+Ausrüstungsgegenstände und Teile, die in Radfahrzeuge eingebaut oder
+dafür verwendet werden können, und die Bedingungen für die gegenseitige
+Anerkennung von Genehmigungen, die nach diesen Vorschriften erteilt wurden. Übereink.
 
 Reglement Nr. 56 zum Übereinkommen
 Einheitliche Vorschriften für die Genehmigung der Scheinwerfer für Motorfahrräder und ihnen gleichgestellte Fahrzeuge
@@ -1136,7 +1176,7 @@ Einheitliche Vorschriften für die Genehmigung der Festigkeit des Aufbaus
 von Gesellschaftswagen
 Angewendet durch die Schweiz seit dem 2. Februar 1996
 
-23
+25
 
 0.741.411
 
@@ -1171,11 +1211,13 @@ Reglement Nr. 77 zum Übereinkommen
 Einheitliche Vorschriften für die Genehmigung der Parkleuchten für Motorfahrzeuge
 Angewendet durch die Schweiz seit dem 2. Februar 1996
 
-24
-
-Einheitliche technische Vorschriften für Radfahrzeuge
+26
 
 0.741.411
+Annahme einheitlicher technischer Vorschriften für Radfahrzeuge,
+Ausrüstungsgegenstände und Teile, die in Radfahrzeuge eingebaut oder
+dafür verwendet werden können, und die Bedingungen für die gegenseitige
+Anerkennung von Genehmigungen, die nach diesen Vorschriften erteilt wurden. Übereink.
 
 Reglement Nr. 79 zum Übereinkommen
 Einheitliche Vorschriften für die Genehmigung der Fahrzeuge hinsichtlich
@@ -1202,7 +1244,7 @@ die mit einem Verbrennungsmotor ausgerüstet sind, hinsichtlich des
 Treibstoffverbrauchs
 Angewendet durch die Schweiz seit dem 2. Februar 1996
 
-25
+27
 
 0.741.411
 
@@ -1237,11 +1279,13 @@ Reglement Nr. 99 zum Übereinkommen
 Einheitliche Vorschriften für die Genehmigung von Gasentladungs-Lichtquellen für genehmigte Gasentladungs-Leuchteinheiten von Motorfahrzeugen
 Angewendet durch die Schweiz seit dem 12. Februar 2011
 
-26
-
-Einheitliche technische Vorschriften für Radfahrzeuge
+28
 
 0.741.411
+Annahme einheitlicher technischer Vorschriften für Radfahrzeuge,
+Ausrüstungsgegenstände und Teile, die in Radfahrzeuge eingebaut oder
+dafür verwendet werden können, und die Bedingungen für die gegenseitige
+Anerkennung von Genehmigungen, die nach diesen Vorschriften erteilt wurden. Übereink.
 
 Reglement Nr. 100 zum Übereinkommen
 Einheitliche Vorschriften für die Genehmigung der batteriebetriebenen
@@ -1270,7 +1314,7 @@ Einheitliche Vorschriften für die Genehmigung retroreflektierender
 Markierungen für schwere und lange Fahrzeuge und ihre Anhänger
 Angewendet durch die Schweiz seit dem 15. Januar 1998
 
-27
+29
 
 0.741.411
 
@@ -1301,11 +1345,13 @@ Einheitliche Vorschriften für die Genehmigung der Herstellung
 runderneuerter Luftreifen für Nutzfahrzeuge und ihre Anhänger
 Angewendet durch die Schweiz seit dem 23. Juni 1998
 
-28
-
-Einheitliche technische Vorschriften für Radfahrzeuge
+30
 
 0.741.411
+Annahme einheitlicher technischer Vorschriften für Radfahrzeuge,
+Ausrüstungsgegenstände und Teile, die in Radfahrzeuge eingebaut oder
+dafür verwendet werden können, und die Bedingungen für die gegenseitige
+Anerkennung von Genehmigungen, die nach diesen Vorschriften erteilt wurden. Übereink.
 
 Reglement Nr. 110 zum Übereinkommen
 Einheitliche Vorschriften für die Genehmigung der:
@@ -1336,14 +1382,16 @@ Einheitliche Vorschriften für die Genehmigung:
 I. eines airbag-Moduls für ein Ersatz-Airbag-System;
 II. eines Ersatz-Lenkrades, ausgestattet mit einem genehmigten Typ eines
 Airbag-Moduls;
-III. eines Ersatz-Airbag-Systems, welches nicht in einem Ersatz-Lenkrad
-eingebaut ist
-Angewendet durch die Schweiz seit dem 1. Februar 2003
-29
+
+31
 
 0.741.411
 
 Strassenverkehr
+
+III. eines Ersatz-Airbag-Systems, welches nicht in einem Ersatz-Lenkrad
+eingebaut ist
+Angewendet durch die Schweiz seit dem 1. Februar 2003
 
 Reglement Nr. 115 zum Übereinkommen
 Einheitliche Vorschriften für die Genehmigung der:
@@ -1370,12 +1418,13 @@ Reglement Nr. 119 zum Übereinkommen
 Einheitliche Vorschriften für die Genehmigung von Abbiegescheinwerfern
 für Motorfahrzeuge
 Angewendet durch die Schweiz seit dem 6. April 2005
-
-30
-
-Einheitliche technische Vorschriften für Radfahrzeuge
+32
 
 0.741.411
+Annahme einheitlicher technischer Vorschriften für Radfahrzeuge,
+Ausrüstungsgegenstände und Teile, die in Radfahrzeuge eingebaut oder
+dafür verwendet werden können, und die Bedingungen für die gegenseitige
+Anerkennung von Genehmigungen, die nach diesen Vorschriften erteilt wurden. Übereink.
 
 Reglement Nr. 120 zum Übereinkommen
 Einheitliche Vorschriften für die Genehmigung von Verbrennungsmotoren
@@ -1405,7 +1454,7 @@ Einheitliche Vorschriften für die Genehmigung von Rädern für Personenwagen
 und ihre Anhänger
 Angewendet durch die Schweiz seit dem 2. Februar 2007
 
-31
+33
 
 0.741.411
 
@@ -1422,4 +1471,4 @@ Trennsystemen zum Schutz von Fahrzeuginsassen vor Gepäck,
 das sich aus seiner Lage verschiebt
 Angewendet durch die Schweiz seit dem 9. November 2007
 
-32
+34

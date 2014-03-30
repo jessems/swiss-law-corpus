@@ -4,8 +4,8 @@ sr: "0.741.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468"
 title: "Accord du 20 mars 1958 concernant l'adoption de règlements techniques harmonisé de l'ONU applicables aux véhicules à roues, aux équipements et pièces susceptibles d'être montés ou utilisés sur les véhicules à roues et les conditions de reconnaissance réciproque des homologations délivrées conformément à ces règlements (avec règlements et annexes)"
 lang: "fr"
-version: "2011-02-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20110212/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20110212-fr-pdf-a.pdf"
+version: "2014-03-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20140331/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20140331-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -27,9 +27,9 @@ Entré en vigueur pour la Suisse le 28 août 1973
 Amendements adoptés le 18 août 1994
 Entrés en vigueur le 16 octobre 1995
 
-(Etat le 12
+(Etat le 31
 
-février 2011)
+mars 2014)
 
 Préambule
 Les Parties contractantes,
@@ -98,8 +98,10 @@ règlement.
 
 2
 
-Prescriptions techniques uniformes applicables aux véhicules à roues.
-Conditions de reconnaissance réciproque des homologations délivrées – Ac.
+Adoption de prescriptions techniques uniformes applicables aux
+véhicules à roues, aux équipements et au pièces susceptibles d’être
+montés ou utilisés sur un véhicule à roues et conditions de reconnaissance
+réciproque des homologations. Ac.
 
 0.741.411
 
@@ -140,7 +142,6 @@ retrait.
 Si une Partie contractante cesse de délivrer des homologations au titre d’un règlement, elle a les obligations suivantes:
 Maintenir des conditions convenables pour le contrôle de la fabrication de produits
 pour lesquels elle a accordé jusque-là des homologations de type;
-
 3
 
 0.741.411
@@ -186,8 +187,10 @@ l’homologation. Cette Partie contractante prend alors les mesures nécessaires
 
 4
 
-Prescriptions techniques uniformes applicables aux véhicules à roues.
-Conditions de reconnaissance réciproque des homologations délivrées – Ac.
+Adoption de prescriptions techniques uniformes applicables aux
+véhicules à roues, aux équipements et au pièces susceptibles d’être
+montés ou utilisés sur un véhicule à roues et conditions de reconnaissance
+réciproque des homologations. Ac.
 
 0.741.411
 
@@ -225,7 +228,6 @@ du par. 11 du mandat de cette Commission et les organisations d’intégration �
 des compétences dans les domaines couverts par le présent Accord, notamment pour
 prendre des décisions ayant force obligatoire à leur égard, peuvent devenir Parties
 contractantes au présent Accord.
-
 5
 
 0.741.411
@@ -265,8 +267,10 @@ concerne ledit territoire.
 
 6
 
-Prescriptions techniques uniformes applicables aux véhicules à roues.
-Conditions de reconnaissance réciproque des homologations délivrées – Ac.
+Adoption de prescriptions techniques uniformes applicables aux
+véhicules à roues, aux équipements et au pièces susceptibles d’être
+montés ou utilisés sur un véhicule à roues et conditions de reconnaissance
+réciproque des homologations. Ac.
 
 0.741.411
 
@@ -305,13 +309,13 @@ Parties contractantes n’appliquant que les amendements les plus récents ne so
 tenues d’accepter les homologations en vertu d’amendements antérieurs ou de
 règlements non modifiés. Toutes les Parties contractantes appliquant un règlement
 sont tenues d’accepter les homologations accordées selon l’amendement le plus
-récent même dans le cas où elles n’appliqueraient que l’un des amendements précédents à ce règlement. Après avoir été arrêté, tout amendement au règlement est
 7
 
 0.741.411
 
 Circulation routière
 
+récent même dans le cas où elles n’appliqueraient que l’un des amendements précédents à ce règlement. Après avoir été arrêté, tout amendement au règlement est
 adressé au Secrétaire général par le Comité d’administration. Le Secrétaire général
 notifie le plus tôt possible cet amendement aux Parties contractantes qui appliquent
 le règlement.
@@ -355,8 +359,10 @@ l’expiration du délai de six mois prévu au par. 2 du présent article.
 
 8
 
-Prescriptions techniques uniformes applicables aux véhicules à roues.
-Conditions de reconnaissance réciproque des homologations délivrées – Ac.
+Adoption de prescriptions techniques uniformes applicables aux
+véhicules à roues, aux équipements et au pièces susceptibles d’être
+montés ou utilisés sur un véhicule à roues et conditions de reconnaissance
+réciproque des homologations. Ac.
 
 0.741.411
 
@@ -431,8 +437,10 @@ Pour être adopté, tout projet d’amendement au règlement doit recueillir les
 des voix des membres présents et votants.
 10
 
-Prescriptions techniques uniformes applicables aux véhicules à roues.
-Conditions de reconnaissance réciproque des homologations délivrées – Ac.
+Adoption de prescriptions techniques uniformes applicables aux
+véhicules à roues, aux équipements et au pièces susceptibles d’être
+montés ou utilisés sur un véhicule à roues et conditions de reconnaissance
+réciproque des homologations. Ac.
 
 0.741.411
 
@@ -496,7 +504,6 @@ les essais spécifiés dans le règlement distinct.
 2.3.
 
 Le détenteur de l’homologation est notamment tenu:
-
 11
 
 0.741.411
@@ -573,8 +580,10 @@ Accord.
 
 12
 
-Prescriptions techniques uniformes applicables aux véhicules à roues.
-Conditions de reconnaissance réciproque des homologations délivrées – Ac.
+Adoption de prescriptions techniques uniformes applicables aux
+véhicules à roues, aux équipements et au pièces susceptibles d’être
+montés ou utilisés sur un véhicule à roues et conditions de reconnaissance
+réciproque des homologations. Ac.
 
 2.4.5.
 
@@ -591,7 +600,7 @@ possible la conformité de production.
 
 Circulation routière
 
-Champ d'application de l’accord le 12 février 20114
+Champ d’application de l’accord le 31 mars 20144
 Etats parties
 
 Ratification
@@ -605,6 +614,7 @@ réserve de ratification
 Entrée en vigueur
 
 Afrique du Sud*
+Albanie
 Allemagne*
 Australie*
 Autriche*
@@ -616,6 +626,7 @@ Bulgarie*
 Corée (Sud)*
 Croatie
 Danemark*
+Egypte
 Espagne*
 Estonie*
 Finlande
@@ -637,11 +648,10 @@ Pays-Bas
 Pologne*
 Portugal
 République tchèque
-Roumanie*
-Royaume-Uni
 
 18 avril
 2001 A
+6 septembre 2011 A
 29 novembre 1965
 25 février
 2000 A
@@ -661,6 +671,7 @@ Royaume-Uni
 1994 S
 21 octobre
 1976 A
+5 décembre 2012 A
 11 août
 1961 A
 2 mars
@@ -699,11 +710,9 @@ Royaume-Uni
 1980 A
 2 juin
 1993 S
-23 décembre 1976 A
-15 janvier
-1963 A
 
 17 juin
+5 novembre
 28 janvier
 25 avril
 11 mai
@@ -715,6 +724,7 @@ Royaume-Uni
 31 décembre
 8 octobre
 20 décembre
+3 février
 10 octobre
 1er mai
 17 septembre
@@ -736,14 +746,13 @@ Royaume-Uni
 13 mars
 29 mars
 1er janvier
-21 février
-16 mars
 
 4
 
 14
 
 2001
+2011
 1966
 2000
 1971
@@ -755,6 +764,7 @@ Royaume-Uni
 2004
 1991
 1976
+2013
 1961
 1995
 1976
@@ -776,16 +786,16 @@ Royaume-Uni
 1979
 1980
 1993
-1977
-1963
 
-La présente publication complète celles qui figurent au RO 1973 1475, 1977 767,
-1980 673, 1987 1185, 1996 2172, 2005 1235, 2007 4401, 2010 4213 et 2011 891.
+RO 1973 1475, 1977 767, 1980 673, 1987 1185, 1996 2172, 2005 1235, 2007 4401,
+2010 4213, 2011 891, 2014 891.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(www.dfae.admin.ch/traites).
 
-Prescriptions techniques uniformes applicables aux véhicules à roues.
-Conditions de reconnaissance réciproque des homologations délivrées – Ac.
+Adoption de prescriptions techniques uniformes applicables aux
+véhicules à roues, aux équipements et au pièces susceptibles d’être
+montés ou utilisés sur un véhicule à roues et conditions de reconnaissance
+réciproque des homologations. Ac.
 
 Etats parties
 
@@ -797,6 +807,8 @@ Signature sans
 réserve de ratification
 (Si)
 
+Roumanie*
+Royaume-Uni
 Russie*
 Serbie
 Slovaquie
@@ -809,6 +821,8 @@ Turquie*
 Ukraine*
 Union européenne (UE)*
 
+23 décembre
+15 janvier
 19 décembre
 12 mars
 28 mai
@@ -827,6 +841,8 @@ Union européenne (UE)*
 
 Entrée en vigueur
 
+1976 A
+1963 A
 1986 A
 2001 S
 1993 S
@@ -839,6 +855,8 @@ Entrée en vigueur
 2000 A
 1998 A
 
+21 février
+16 mars
 17 février
 27 avril
 1er janvier
@@ -851,6 +869,8 @@ Entrée en vigueur
 30 juin
 24 mars
 
+1977
+1963
 1987
 1992
 1993
@@ -865,10 +885,10 @@ Entrée en vigueur
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être obtenus à la Direction du droit international public (DDIP), Section
-des traités internationaux, 3003 Berne
-ou être consulté en anglais à l’adresse du site Internet des Nations Unies:
-http://www.unece.org/trans/main/wp29/wp29wgs/wp29gen/wp29fdocstts.html
+anglais peuvent être obtenus à la Direction du droit international public (DDIP), Section
+des traités internationaux, 3003 Berne ou être consulté en anglais à l’adresse du site
+Internet des Nations Unies:
+www.unece.org/trans/main/wp29/wp29wgs/wp29gen/wp29fdocstts.html
 
 15
 
@@ -905,16 +925,18 @@ Mis en application par la Suisse le 2 février 1996
 
 16
 
-Le texte des règlements suivants et de leur champ d’application n’est pas publié dans le
-RO. Il peut être obtenu auprès de l’Office fédéral des routes, 3003 Berne.
-Le texte des règlements peut être consulté à l’adresse du site Internet des Nations Unies:
-http://www.unece.org/trans/main/wp29/wp29regs.html
+Le texte des R suivants et de leur champ d’application n’est pas publié dans le RO. Il peut
+être obtenu auprès de l’Office fédéral des routes, 3003 Berne.
+Le texte des R peut être consulté à l’adresse du site Internet des Nations Unies:
+www.unece.org/trans/main/wp29/wp29regs.html
 Leur champ d’application peut être consulté à l’adresse du site Internet des Nations Unies:
-http://www.unece.org/trans/main/wp29/wp29wgs/wp29gen/wp29fdocstts.html
+www.unece.org/trans/main/wp29/wp29wgs/wp29gen/wp29fdocstts.html
 (voir RO 2005 3765, 2011 891).
 
-Prescriptions techniques uniformes applicables aux véhicules à roues.
-Conditions de reconnaissance réciproque des homologations délivrées – Ac.
+Adoption de prescriptions techniques uniformes applicables aux
+véhicules à roues, aux équipements et au pièces susceptibles d’être
+montés ou utilisés sur un véhicule à roues et conditions de reconnaissance
+réciproque des homologations. Ac.
 
 0.741.411
 
@@ -985,8 +1007,10 @@ Mis en application par la Suisse le 2 février 1996
 
 18
 
-Prescriptions techniques uniformes applicables aux véhicules à roues.
-Conditions de reconnaissance réciproque des homologations délivrées – Ac.
+Adoption de prescriptions techniques uniformes applicables aux
+véhicules à roues, aux équipements et au pièces susceptibles d’être
+montés ou utilisés sur un véhicule à roues et conditions de reconnaissance
+réciproque des homologations. Ac.
 
 0.741.411
 
@@ -1021,7 +1045,6 @@ III. à l’homologation des véhicules automobiles équipés d’un moteur A-PC
 ce qui concerne les émissions de polluants visibles du moteur;
 IV. à la mesure de la puissance des moteurs APC.
 Mis en application par la Suisse le 2 février 1996
-
 19
 
 0.741.411
@@ -1061,8 +1084,10 @@ Mis en application par la Suisse le 2 février 1996
 
 20
 
-Prescriptions techniques uniformes applicables aux véhicules à roues.
-Conditions de reconnaissance réciproque des homologations délivrées – Ac.
+Adoption de prescriptions techniques uniformes applicables aux
+véhicules à roues, aux équipements et au pièces susceptibles d’être
+montés ou utilisés sur un véhicule à roues et conditions de reconnaissance
+réciproque des homologations. Ac.
 
 0.741.411
 
@@ -1135,8 +1160,10 @@ pour cyclomoteurs et véhicules y assimilés
 Mis en application par la Suisse le 2 février 1996
 22
 
-Prescriptions techniques uniformes applicables aux véhicules à roues.
-Conditions de reconnaissance réciproque des homologations délivrées – Ac.
+Adoption de prescriptions techniques uniformes applicables aux
+véhicules à roues, aux équipements et au pièces susceptibles d’être
+montés ou utilisés sur un véhicule à roues et conditions de reconnaissance
+réciproque des homologations. Ac.
 
 0.741.411
 
@@ -1209,8 +1236,10 @@ Mis en application par la Suisse le 2 février 1996
 
 24
 
-Prescriptions techniques uniformes applicables aux véhicules à roues.
-Conditions de reconnaissance réciproque des homologations délivrées – Ac.
+Adoption de prescriptions techniques uniformes applicables aux
+véhicules à roues, aux équipements et au pièces susceptibles d’être
+montés ou utilisés sur un véhicule à roues et conditions de reconnaissance
+réciproque des homologations. Ac.
 
 0.741.411
 
@@ -1281,8 +1310,10 @@ Mis en application par la Suisse le 23 août 1996
 
 26
 
-Prescriptions techniques uniformes applicables aux véhicules à roues.
-Conditions de reconnaissance réciproque des homologations délivrées – Ac.
+Adoption de prescriptions techniques uniformes applicables aux
+véhicules à roues, aux équipements et au pièces susceptibles d’être
+montés ou utilisés sur un véhicule à roues et conditions de reconnaissance
+réciproque des homologations. Ac.
 
 0.741.411
 
@@ -1355,8 +1386,10 @@ Mis en application par la Suisse le 28 décembre 2000
 
 28
 
-Prescriptions techniques uniformes applicables aux véhicules à roues.
-Conditions de reconnaissance réciproque des homologations délivrées – Ac.
+Adoption de prescriptions techniques uniformes applicables aux
+véhicules à roues, aux équipements et au pièces susceptibles d’être
+montés ou utilisés sur un véhicule à roues et conditions de reconnaissance
+réciproque des homologations. Ac.
 
 0.741.411
 
@@ -1426,8 +1459,10 @@ Mis en application par la Suisse le 6 avril 2005
 
 30
 
-Prescriptions techniques uniformes applicables aux véhicules à roues.
-Conditions de reconnaissance réciproque des homologations délivrées – Ac.
+Adoption de prescriptions techniques uniformes applicables aux
+véhicules à roues, aux équipements et au pièces susceptibles d’être
+montés ou utilisés sur un véhicule à roues et conditions de reconnaissance
+réciproque des homologations. Ac.
 
 0.741.411
 
