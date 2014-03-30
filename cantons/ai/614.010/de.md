@@ -1,163 +1,148 @@
 ---
 jurisdiction: "AI"
 number: "614.010"
-title: "Verordnung über die Prüfung des Finanzhaushaltes und die Überwachung des Geschäftsganges der Behörden"
+title: "Verordnung über die Finanzprüfung und die Geschäftsüberwachung"
 lang: "de"
-version: "2004-10-25"
-source: "https://www.lexfind.ch/tolv/187689/de"
+version: "2014-03-31"
+source: "https://ai.clex.ch/api/de/texts_of_law/614.010/versions/1255/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1165"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
-1
+614.010
 
-601
+Verordnung über die Finanzprüfung und die Geschäftsüberwachung \*
 
-Verordnung
-über die Prüfung des Finanzhaushaltes
-und die Überwachung
-des Geschäftsganges der Behörden
-vom 27. März 19951
+(VFG)
+
+vom 27.03.1995 (Stand 31.03.2014)
+
 Der Grosse Rat des Kantons Appenzell I. Rh.,
-gestützt auf Art. 27 Abs. 1 und 29 der Kantonsverfassung vom 24. Wintermonat
-1872,2
+
+gestützt auf Art. 27 Abs. 1 und 29 der Kantonsverfassung vom 24. Wintermonat 1872, \*
+
 beschliesst:
-l. Staatswirtschaftliche Kommission
-Art. 13
-1
 
-Die Staatswirtschaftliche Kommission prüft aufgrund eigener Kontrollen und der
-Berichte der Finanzkontrolle insbesondere:
-a) den Vollzug von Verfassung, Gesetzen und Verordnungen durch die Standeskommission, die ihr unterstellten Verwaltungen und der in der Staatsrechnung
-enthaltenen selbständigen öffentlichen Anstalten;
-b) die Staatsrechnung und den gesamten Finanzhaushalt des Kantons;
-c) den Voranschlag;
-d) die Rechnungen der in der Staatsrechnung enthaltenen selbständigen öffentlichen Anstalten, ausgenommen die Appenzeller Kantonalbank.
+# l. Staatswirtschaftliche Kommission
 
-Zuständigkeit
+###### Art. 1 Zuständigkeit
 
-2
+<sup>1</sup> Die Staatswirtschaftliche Kommission prüft aufgrund eigener Kontrollen und der Berichte der Finanzkontrolle insbesondere:
 
-Der Grosse Rat kann ihr weitere Geschäfte zur Prüfung zuweisen.
-Art. 2
+- a) den Vollzug von Verfassung, Gesetzen und Verordnungen durch die Standeskommission, die ihr unterstellten Verwaltungen und der in der Staatsrechnung enthaltenen selbständigen öffentlichen Anstalten;
+- b) die Staatsrechnung und den gesamten Finanzhaushalt des Kantons;
+- c) den Voranschlag;
+- d) \* die Rechnungen der in der Staatsrechnung enthaltenen selbständigen öffentlichen Anstalten, ausgenommen die Appenzeller Kantonalbank.
 
-1
+<sup>2</sup> Der Grosse Rat kann ihr weitere Geschäfte zur Prüfung zuweisen.
 
-Die Staatswirtschaftliche Kommission überprüft, ob die Staatsaufgaben zielgerichtet, wirksam und zweckmässig erfüllt werden.
-2
+###### Art. 2 Grundsätze
 
-Sie führt die Finanzaufsicht nach den Kriterien der Wirtschaftlichkeit und Sparsamkeit durch.
+<sup>1</sup> Die Staatswirtschaftliche Kommission überprüft, ob die Staatsaufgaben zielgerichtet, wirksam und zweckmässig erfüllt werden.
 
-1 Mit Revision vom 25. Oktober 2004.
-2 Ingress abgeändert durch GrRB vom 25. Oktober 2004.
-3 Abgeändert (Abs. 1 lit. d) durch GrRB vom 25. Oktober 2004.
+<sup>2</sup> Sie führt die Finanzaufsicht nach den Kriterien der Wirtschaftlichkeit und Sparsamkeit durch.
 
-Grundsätze
+###### Art. 3 Befugnisse
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+<sup>1</sup> Die Staatswirtschaftliche Kommission kann im Rahmen ihres Auftrages:
 
-601
+- a) Gewünschte Akten einsehen;
+- b) \* Mitglieder der Standeskommission sowie Angestellte des Staates und seiner Anstalten befragen;
+- c) Besichtigungen durchführen;
+- d) \* sachverständige Dritte beiziehen.
 
-2
+<sup>2</sup> Der Staatswirtschaftlichen Kommission sind alle Auskünfte zu erteilen, die sie für ihre Tätigkeit benötigt.
 
-Art. 31
-Befugnisse
+<sup>3</sup> Das zuständige Mitglied der Standeskommission und andere Vorgesetzte sind über die erfolgte Akteneinsicht, Befragung oder Besichtigung zu informieren. Beanstandungen sind mit den zuständigen Departementsvorstehern[^1], Kommissionen oder Amtsstellen zu besprechen. Den Betroffenen ist in der Regel Gelegenheit zu geben, gegenüber der Staatswirtschaftlichen Kommission Stellung zu nehmen, bevor diese dem Grossen Rat Bericht erstattet.
 
-1
+###### Art. 4 Berichterstattung
 
-Die Staatswirtschaftliche Kommission kann im Rahmen ihres Auftrages:
-a) Gewünschte Akten einsehen;
-b) Mitglieder der Standeskommission sowie Angestellte des Staates und seiner
-Anstalten befragen;
-c) Besichtigungen durchführen;
-d) nach Rücksprache mit der Standeskommission sachverständige Dritte beiziehen. Ergeben sich aus dem Beizug Dritter erhebliche Kosten, so ist die Zustimmung des Grossen Rates einzuholen.
-2
+<sup>1</sup> Die Staatswirtschaftliche Kommission erstattet dem Grossen Rat jährlich Bericht über das abgelaufene Geschäfts- und Rechnungsjahr.
 
-Der Staatswirtschaftlichen Kommission sind alle Auskünfte zu erteilen, die sie für
-ihre Tätigkeit benötigt.
-3
+<sup>2</sup> Über besondere Feststellungen im Rahmen ihrer Prüfungstätigkeit kann sie nach Bedarf Bericht erstatten.
 
-Das zuständige Mitglied der Standeskommission und andere Vorgesetzte sind über
-die erfolgte Akteneinsicht, Befragung oder Besichtigung zu informieren. Beanstandungen sind mit den zuständigen Departementsvorstehern, Kommissionen oder
-Amtsstellen zu besprechen. Den Betroffenen ist in der Regel Gelegenheit zu geben,
-gegenüber der Staatswirtschaftlichen Kommission Stellung zu nehmen, bevor diese
-dem Grossen Rat Bericht erstattet.
-Art. 4
-Berichterstattung
+<sup>3</sup> Soweit kein schriftlicher Bericht unterbreitet wird, kann die Staatswirtschaftliche Kommission durch ihren Präsidenten dem Grossen Rat mündlich Bericht erstatten.
 
-1
+# II. Externe Revisionsstelle
 
-Die Staatswirtschaftliche Kommission erstattet dem Grossen Rat jährlich Bericht
-über das abgelaufene Geschäfts- und Rechnungsjahr.
-2
+###### Art. 5 Bestellung
 
-Über besondere Feststellungen im Rahmen ihrer Prüfungstätigkeit kann sie nach
-Bedarf Bericht erstatten.
-3
+<sup>1</sup> Die Standeskommission bestimmt im Einvernehmen mit der Staatswirtschaftlichen Kommission für die externe Finanzkontrolle eine externe Revisionsstelle. \*
 
-Soweit kein schriftlicher Bericht unterbreitet wird, kann die Staatswirtschaftliche
-Kommission durch ihren Präsidenten dem Grossen Rat mündlich Bericht erstatten.
-II. Externe Revisionsstelle
-Art. 5
-Bestellung
+<sup>2</sup> Die externe Revisionsstelle steht als Fachorgan der Staatswirtschaftlichen Kommission und der Standeskommission zur Verfügung.
 
-1
+<sup>3</sup> Sie erfüllt ihre Aufgabe selbständig und unabhängig.
 
-Die Standeskommission bestimmt im Einvernehmen mit der Staatswirtschaftlichen
-Kommission für die interne Finanzkontrolle eine besondere externe Revisionsstelle.
-2
+###### Art. 6 Aufgaben
 
-Die externe Revisionsstelle steht als Fachorgan der Staatswirtschaftlichen Kommission und der Standeskommission zur Verfügung.
-3
+<sup>1</sup> Die externe Revisionsstelle prüft in angemessenen Zeitabständen den gesamten Finanzhaushalt des Staates.
 
-Sie erfüllt ihre Aufgabe selbständig und unabhängig.
+<sup>2</sup> Die Standeskommission legt im Einvernehmen mit der Staatswirtschaftlichen Kommission das jährliche Prüfungsprogramm fest.
 
-1 Abgeändert (Abs. 1 lit. b) durch GrRB vom 25. Oktober 2004.
+<sup>3</sup> Die Standeskommission kann die externe Revisionsstelle mit der Prüfung des Finanzhaushaltes der vom Staat unterstützten Körperschaften und Anstalten beauftragen.
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
-3
+<sup>4</sup> Die externe Revisionsstelle erstattet der Standeskommission und der Staatswirtschaftlichen Kommission Bericht.
 
-601
+###### Art. 7 Grundsätze
 
-Art. 6
-1
+<sup>1</sup> Die externe Revisionsstelle wendet bei ihren Prüfungen die fachlich anerkannten Grundsätze der Kontroll- und Revisionstechnik an.
 
-Die externe Revisionsstelle prüft in angemessenen Zeitabständen den gesamten
-Finanzhaushalt des Staates.
+###### Art. 8 Befugnisse
 
-Aufgaben
+<sup>1</sup> Die externe Revisionsstelle ist berechtigt, von den Amtsstellen, Anstalten und Gerichten und von den weiteren zu prüfenden Institutionen alle zweckdienlichen Auskünfte und die Unterbreitung aller Unterlagen zu verlangen, die sie für die Durchführung ihrer Aufgaben benötigt.
 
-2
+<sup>2</sup> Von den zu prüfenden Stellen ist der externen Revisionsstelle Einsicht in die Akten und jede Unterstützung bei der Durchführung ihrer Aufgabe zu gewähren.
 
-Die Standeskommission legt im Einvernehmen mit der Staatswirtschaftlichen Kommission das jährliche Prüfungsprogramm fest.
-3
+# III. Interne Finanz- und Projektkontrolle \*
 
-Die Standeskommission kann die externe Revisionsstelle mit der Prüfung des Finanzhaushaltes der vom Staat unterstützten Körperschaften und Anstalten beauftragen.
-4
+###### Art. 9 \* Organisation
 
-Die externe Revisionsstelle erstattet der Standeskommission und der Staatswirtschaftlichen Kommission Bericht.
-Art. 7
-Die externe Revisionsstelle wendet bei ihren Prüfungen die fachlich anerkannten
-Grundsätze der Kontroll- und Revisionstechnik an.
+<sup>1</sup> Die Standeskommission sorgt für die Vornahme einer internen Finanz- und Projektkontrolle.
 
-Grundsätze
+<sup>2</sup> Der Finanz- und Projektkontrolle sind alle erforderlichen Angaben und Unterlagen zu geben.
 
-Art. 8
-1
+<sup>3</sup> Die Staatswirtschaftliche Kommission kann der Standeskommission Antrag für Aufträge an die Finanz- und Projektkontrolle stellen.
 
-Die externe Revisionsstelle ist berechtigt, von den Amtsstellen, Anstalten und Gerichten und von den weiteren zu prüfenden Institutionen alle zweckdienlichen Auskünfte und die Unterbreitung aller Unterlagen zu verlangen, die sie für die Durchführung ihrer Aufgaben benötigt.
+# IV. Schlusstitel \*
 
-Befugnisse
+###### Art. 10 \* Inkrafttreten
 
-2
+<sup>1</sup> Diese Verordnung tritt nach Annahme durch den Grossen Rat in Kraft.
 
-Von den zu prüfenden Stellen ist der externen Revisionsstelle Einsicht in die Akten
-und jede Unterstützung bei der Durchführung ihrer Aufgabe zu gewähren.
-III. Schlussbestimmung
-Art. 91
-Diese Verordnung tritt nach Annahme durch den Grossen Rat in Kraft.
+cGS -
 
-1 Abgeändert durch GrRB vom 25. Oktober 2004.
+# Änderungstabelle – Nach Beschluss
 
-Inkrafttreten
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 27.03.1995 | 27.03.1995 | Erlass | Erstfassung | - |
+| 25.04.2004 | 25.04.2004 | Art. 10 | geändert | - |
+| 25.10.2004 | 25.10.2004 | Ingress | geändert | - |
+| 25.10.2004 | 25.10.2004 | Art. 1 Abs. 1, d) | geändert | - |
+| 25.10.2004 | 25.10.2004 | Art. 3 Abs. 1, b) | geändert | - |
+| 31.03.2014 | 31.03.2014 | Erlasstitel | geändert | - |
+| 31.03.2014 | 31.03.2014 | Art. 3 Abs. 1, d) | geändert | - |
+| 31.03.2014 | 31.03.2014 | Art. 5 Abs. 1 | geändert | - |
+| 31.03.2014 | 31.03.2014 | Titel III. | eingefügt | - |
+| 31.03.2014 | 31.03.2014 | Art. 9 | eingefügt | - |
+| 31.03.2014 | 31.03.2014 | Titel IV. | eingefügt | - |
+| 31.03.2014 | 31.03.2014 | Art. 10 | geändert | - |
+
+# Änderungstabelle – Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 27.03.1995 | 27.03.1995 | Erstfassung | - |
+| Erlasstitel | 31.03.2014 | 31.03.2014 | geändert | - |
+| Ingress | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 1 Abs. 1, d) | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 3 Abs. 1, b) | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 3 Abs. 1, d) | 31.03.2014 | 31.03.2014 | geändert | - |
+| Art. 5 Abs. 1 | 31.03.2014 | 31.03.2014 | geändert | - |
+| Titel III. | 31.03.2014 | 31.03.2014 | eingefügt | - |
+| Art. 9 | 31.03.2014 | 31.03.2014 | eingefügt | - |
+| Titel IV. | 31.03.2014 | 31.03.2014 | eingefügt | - |
+| Art. 10 | 25.04.2004 | 25.04.2004 | geändert | - |
+| Art. 10 | 31.03.2014 | 31.03.2014 | geändert | - |
+
+[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
