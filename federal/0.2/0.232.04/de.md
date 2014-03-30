@@ -4,8 +4,8 @@ sr: "0.232.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/620_620_620"
 title: "Pariser Übereinkunft vom 20. März 1883 zum Schutz des gewerblichen Eigentums, revidiert in Stockholm am 14. Juli 1967"
 lang: "de"
-version: "2009-04-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/620_620_620/20090407/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-620_620_620-20090407-de-pdf-a.pdf"
+version: "2014-03-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/620_620_620/20140331/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-620_620_620-20140331-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 2. Dezember 19692
 Schweizerische Ratifikationsurkunde hinterlegt am 26. Januar 1970
 In Kraft getreten für die Schweiz am 26. April 1970
 
-(Stand am 7. April 2009)
+(Stand am 31. März 2014)
 
 Art. 1
 
@@ -103,7 +103,7 @@ C. – 1) Die oben erwähnten Prioritätsfristen betragen zwölf Monate für die
 Muster oder Modelle und für die Fabrik- oder Handelsmarken.
 2
 
-In Stockholm revidierte Pariser Übereinkunft
+Gewerbliches Eigentum. Pariser Übereink. revidiert in Stockholm
 
 0.232.04
 
@@ -188,7 +188,7 @@ anderen Ländern erlangt worden sind, mögen diese Länder dem Verband angehöre
 oder nicht.
 4
 
-In Stockholm revidierte Pariser Übereinkunft
+Gewerbliches Eigentum. Pariser Übereink. revidiert in Stockholm
 
 0.232.04
 
@@ -277,7 +277,7 @@ von Gebühren verfallenen Patente vorzusehen.
 
 6
 
-In Stockholm revidierte Pariser Übereinkunft
+Gewerbliches Eigentum. Pariser Übereink. revidiert in Stockholm
 
 Art. 5ter
 
@@ -384,7 +384,7 @@ Publikum den Eindruck einer Verbindung zwischen der betreffenden Organisation un
 
 8
 
-In Stockholm revidierte Pariser Übereinkunft
+Gewerbliches Eigentum. Pariser Übereink. revidiert in Stockholm
 
 0.232.04
 
@@ -474,7 +474,7 @@ Land erworben sind, in dem der Schutz beansprucht wird;
 wenn die Marken jeder Unterscheidungskraft entbehren oder ausschliesslich
 aus Zeichen oder Angaben zusammengesetzt sind, die im Verkehr zur Bezeichnung der Art, der Beschaffenheit, der Menge, der Bestimmung, des
 
-In Stockholm revidierte Pariser Übereinkunft
+Gewerbliches Eigentum. Pariser Übereink. revidiert in Stockholm
 
 0.232.04
 
@@ -571,7 +571,7 @@ Person.
 
 12
 
-In Stockholm revidierte Pariser Übereinkunft
+Gewerbliches Eigentum. Pariser Übereink. revidiert in Stockholm
 
 0.232.04
 
@@ -675,7 +675,7 @@ Artikel erwähnte Behörde (Art. 1 der Markenschutzverordnung vom 23. Dez. 1992 
 SR 232.111 –, Art. 19 des BG vom 5. Okt. 2001 über den Schutz von Design – SR 232.12
 – und Art. 1 der Patentverordnung vom 19. Okt. 1977 – SR 232.141).
 
-In Stockholm revidierte Pariser Übereinkunft
+Gewerbliches Eigentum. Pariser Übereink. revidiert in Stockholm
 
 0.232.04
 
@@ -807,7 +807,7 @@ nur eines anderen Landes abstimmen. Jede zu diesem Zweck erteilte Voll-
 
 16
 
-In Stockholm revidierte Pariser Übereinkunft
+Gewerbliches Eigentum. Pariser Übereink. revidiert in Stockholm
 
 0.232.04
 
@@ -942,7 +942,7 @@ dessen Sitzungen als Beobachter zugelassen.
 Geänderte Fassung, in Kraft getreten am 3. Juni 1984 (AS 1984 824).
 Aufgehoben (AS 1984 824).
 
-In Stockholm revidierte Pariser Übereinkunft
+Gewerbliches Eigentum. Pariser Übereink. revidiert in Stockholm
 
 Art. 15
 
@@ -1069,7 +1069,7 @@ die es eingestuft zu werden wünscht. Es kann die Klasse wechseln. Wählt es
 eine niedrigere Klasse, so hat es dies der Versammlung auf einer ihrer ordentlichen Tagungen mitzuteilen. Ein solcher Wechsel wird zu Beginn des
 auf diese Tagung folgenden Kalenderjahres wirksam.
 
-In Stockholm revidierte Pariser Übereinkunft
+Gewerbliches Eigentum. Pariser Übereink. revidiert in Stockholm
 
 0.232.04
 
@@ -1185,7 +1185,7 @@ hinterlegt.
 
 22
 
-In Stockholm revidierte Pariser Übereinkunft
+Gewerbliches Eigentum. Pariser Übereink. revidiert in Stockholm
 
 0.232.04
 
@@ -1282,7 +1282,7 @@ ein Land früheren Fassungen der Übereinkunft nicht mehr beitreten.
 
 SR 0.232.03
 
-In Stockholm revidierte Pariser Übereinkunft
+Gewerbliches Eigentum. Pariser Übereink. revidiert in Stockholm
 
 Art. 24
 
@@ -1395,7 +1395,7 @@ SR 0.232.02
 SR 0.232.01
 SR 0.193.501
 
-In Stockholm revidierte Pariser Übereinkunft
+Gewerbliches Eigentum. Pariser Übereink. revidiert in Stockholm
 
 0.232.04
 
@@ -1476,9 +1476,9 @@ Geschehen zu Stockholm am 14. Juli 1967.
 
 0.232.04
 
-In Stockholm revidierte Pariser Übereinkunft
+Gewerbliches Eigentum. Pariser Übereink. revidiert in Stockholm
 
-Geltungsbereich am 7. April 200918
+Geltungsbereich am 31. März 201418
 Vertragsstaaten
 
 Ratifikation
@@ -1542,6 +1542,7 @@ Australiena b
 20. Dezember 1974
 24. August
 1992
+17. November 2011 B
 19. Februar
 1970
 23. Mai
@@ -1558,10 +1559,6 @@ Australiena b
 1995 B
 1. Februar
 1974
-26. Januar
-1970
-6. Mai
-1971
 
 6. März
 1975
@@ -1608,6 +1605,8 @@ Australiena b
 24. März
 1975
 24. November 1992
+17. Februar
+2012
 27. Mai
 1970
 2. September 1975
@@ -1623,10 +1622,6 @@ Australiena b
 1995
 4. Mai
 1974
-26. April
-1970
-6. August
-1971
 
 Bahamasa
 Bahrain
@@ -1641,6 +1636,7 @@ Bolivien
 Bosnien und Herzegowina
 Botsuana
 Brasilien* a b
+Brunei
 Bulgarienc
 Burkina Faso
 Burundi
@@ -1650,13 +1646,12 @@ Hongkongd
 Macaue
 Costa Rica
 Côte d’Ivoire
-Dänemarkc
-Färöer
 
 18
 
+AS 2003 2418, 2006 759, 2009 2535 und 2014 887.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+EDA (www.eda.admin.ch/vertraege).
 
 29
 
@@ -1672,6 +1667,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Dänemarkc
+Färöer
 Deutschland
 Dominica
 Dschibuti
@@ -1680,6 +1677,10 @@ El Salvador
 Estland
 Finnlanda b
 
+26. Januar
+1970
+6. Mai
+1971
 19. Juni
 1970
 7. Mai
@@ -1702,6 +1703,10 @@ Finnlanda b
 2. Mai
 1975
 
+26. April
+1970
+6. August
+1971
 19. September 1970
 7. August
 1999
@@ -1777,7 +1782,6 @@ Finnlanda b
 1969
 20. Januar
 1977
-24. September 1999 B
 
 12. August
 1975
@@ -1831,7 +1835,6 @@ Finnlanda b
 1970
 24. April
 1977
-24. Dezember 1999
 
 Frankreich
 Französisch Guyana
@@ -1865,13 +1868,11 @@ Irlandc
 Islanda b
 Israelc
 Italien
-Jamaika
-
 30
 
 0.232.04
 
-In Stockholm revidierte Pariser Übereinkunft
+Gewerbliches Eigentum. Pariser Übereink. revidiert in Stockholm
 
 Vertragsstaaten
 
@@ -1881,8 +1882,10 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Jamaika
 Japan a b
 
+24. September 1999 B
 20. Januar
 1975
 20. Juni
@@ -1961,9 +1964,9 @@ Japan a b
 1975
 16. Januar
 1985 B
-14. Juni
-2001
+4. Dezember 2006 N
 
+24. Dezember 1999
 24. April
 1975
 1. Oktober
@@ -2102,7 +2105,10 @@ Tokelaua
 Nicaragua*
 Niederlande
 Aruba
-Niederländische Antillen
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Niger
 Norwegen
 Oman*
@@ -2118,10 +2124,8 @@ Portugal
 Ruanda
 Rumänien* c
 Russland* c
-St. Kitts und Nevis
-St. Lucia*
-St. Vincent und die Grenadinen
 Sambiaa
+Samoa
 San Marino
 São Tomé und Príncipe
 Saudi-Arabien
@@ -2144,6 +2148,23 @@ Schwedena b
 1996 B
 9. Oktober
 1974
+9. Oktober
+1974
+9. Oktober
+1974
+
+9. Juli
+1. Januar
+22. Juni
+20. Juni
+20. Juni
+20. Juni
+20. Juni
+3. Juli
+10. Januar
+10. Januar
+10. Januar
+
 9. Oktober
 1974
 9. Oktober
@@ -2174,14 +2195,10 @@ Schwedena b
 28. Februar
 1969
 4. Dezember 1968
-3. Januar
-1995 B
-9. März
-1995 B
-29. Mai
-1995 B
 14. Februar
 1977 B
+21. Juni
+2013 B
 26. März
 1991 B
 12. Februar
@@ -2202,26 +2219,7 @@ Schwedena b
 1997 B
 29. September 1981 B
 23. November 1994 B
-30. Dezember 1992 N
 
-9. Juli
-1998
-1. Januar
-2004
-22. Juni
-2001
-20. Juni
-1984
-20. Juni
-1984
-20. Juni
-1984
-20. Juni
-1984
-3. Juli
-1996
-10. Januar
-1975
 10. Januar
 1975
 10. Januar
@@ -2256,14 +2254,9 @@ Schwedena b
 1970
 26. April
 1970
-9. April
-1995
-9. Juni
-1995
-29. August
-1995
 14. Mai
 1977
+21. September 2013
 26. Juni
 1991
 12. Mai
@@ -2286,8 +2279,6 @@ Schwedena b
 30. Dezember 1981
 23. Februar
 1995
-1. Januar
-1993
 
 Schweizc
 Senegalc
@@ -2296,13 +2287,24 @@ Seychellen
 Sierra Leone
 Simbabwe
 Singapur
-Slowakei
 
 32
 
+1998
+2004
+2001
+1984
+1984
+1984
+1984
+1996
+1975
+1975
+1975
+
 0.232.04
 
-In Stockholm revidierte Pariser Übereinkunft
+Gewerbliches Eigentum. Pariser Übereink. revidiert in Stockholm
 
 Vertragsstaaten
 
@@ -2312,9 +2314,13 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Slowakei
 Slowenien
 Spanien
 Sri Lankaa
+St. Kitts und Nevis
+St. Lucia*
+St. Vincent und die Grenadinen
 Südafrika*
 Sudan
 Suriname
@@ -2331,12 +2337,19 @@ Tschechische Republik
 Tunesien*
 Türkeia b
 
+30. Dezember 1992 N
 12. Juni
 1992 N
 10. Januar
 1972
 20. Juni
 1978 B
+3. Januar
+1995 B
+9. März
+1995 B
+29. Mai
+1995 B
 23. Dezember 1974
 16. Januar
 1984 B
@@ -2386,15 +2399,20 @@ Türkeia b
 1983
 7. April
 1981
-23. Mai
-1978
-21. Dezember 1983 B
 
+1. Januar
+1993
 25. Juni
 1991
 14. April
 1972
 23. September 1978
+9. April
+1995
+9. Juni
+1995
+29. August
+1995
 24. März
 1975
 16. April
@@ -2441,9 +2459,6 @@ Türkeia b
 1983
 2. Juli
 1976
-5. September 1978
-3. April
-1984
 
 Turkmenistan*
 Uganda
@@ -2457,31 +2472,37 @@ Vereinigte Staaten* a b
 Vereinigtes Königreichc
 Insel Man
 Vietnam* f
-Zentralafrikanische Republik
-Zypern
-*
-
-a
-b
-c
-
-Vorbehalte und Erklärungen. Die Vorbehalte und Erklärungen werden in der AS nicht
-veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte
-können auf der Internet-Seite der Weltorganisation für geistiges Eigentum:
-http://www.wipo.int/treaties/fr eingesehen oder bei der Direktion für Völkerrecht, Sektion
-Staatsverträge, 3003 Bern, bezogen werden.
-Ratifikation der Art. 13–30.
-Ratifikation der Art. 1–12.
-In Anwendung von Art. 20.2)a) der Übereinkunft sind die Art. 1–12 für diesen Staat
-entweder am 26. April 1970 (drei Monate nach der Hinterlegung der zehnten
-Ratifikations- oder Beitrittsurkunde) oder aber am 19. Mai 1970 (drei Monate nach der
-Hinterlegung der elften Ratifikations- oder Beitrittsurkunde) in Kraft getreten, je nach-
 
 33
 
 0.232.04
 
+Gewerblicher Rechtsschutz
+
 Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+Zentralafrikanische Republik
+Zypern
+
+23. Mai
+1978
+21. Dezember 1983 B
+
+5. September 1978
+3. April
+1984
+
+*
+
+a
+b
+c
 
 d
 
@@ -2490,15 +2511,17 @@ f
 
 34
 
-Gewerblicher Rechtsschutz
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
-Inkrafttreten
-
-dem er die seinerzeit von ihm bestrittene Gültigkeit des Beitrittes der Deutschen
+Vorbehalte und Erklärungen. Die Vorbehalte und Erklärungen werden in der AS nicht
+veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte
+können auf der Internetseite der Weltorganisation für geistiges Eigentum:
+http://www.wipo.int/treaties/fr eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Ratifikation der Art. 13–30.
+Ratifikation der Art. 1–12.
+In Anwendung von Art. 20.2)a) der Übereinkunft sind die Art. 1–12 für diesen Staat
+entweder am 26. April 1970 (drei Monate nach der Hinterlegung der zehnten
+Ratifikations- oder Beitrittsurkunde) oder aber am 19. Mai 1970 (drei Monate nach der
+Hinterlegung der elften Ratifikations- oder Beitrittsurkunde) in Kraft getreten, je nachdem er die seinerzeit von ihm bestrittene Gültigkeit des Beitrittes der Deutschen
 Demokratischen Republik anerkennt oder nicht. Die Art. 13–30 der Übereinkunft sind für
 diesen Staat am 26. April 1970 in Kraft getreten.
 Vom 16. Nov. 1977 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
