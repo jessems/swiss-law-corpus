@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.25"
 title: "Reglement über den Finanzhaushalt und den Finanzausgleich der Römisch-katholischen Körperschaft des Kantons Zürich (Finanzreglement)"
 lang: "de"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/129405/de"
+version: "2014-04-01"
+source: "https://www.lexfind.ch/tolv/129408/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23036"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ dieses Reglements.
 gehörige Beschlüsse des Synodalrates keine Regelung enthalten, ist der Kirchdas kantonale Recht über den Gemeindehaushalt subsidiär anwend- gemeinden
 bar.
 
-1. 10. 13 - 82
+1. 4. 14 - 84
 
 1
 
@@ -66,9 +66,22 @@ die Einzelheiten und das Verfahren.
 
 Finanzhaushaltsund Rechnungsprüfung
 
-§ 7. Die Prüfung der Finanzhaushalte der Kirchgemeinden erfolgt
-durch die Rechnungsprüfungskommission (RPK). Als Mitglieder der
-RPK sind alle stimmberechtigten Mitglieder der Kirchgemeinde wählbar.
+§ 7.5 1 Die Rechnungsprüfungskommission ist zuständig für die
+Kontrolle des Finanzhaushaltes der Kirchgemeinde. Sie hat die Prüfung des Finanzhaushaltes und des Rechnungswesens nach finanzpolitischen und finanztechnischen Gesichtspunkten vorzunehmen.
+2 Sie besteht aus mindestens drei Mitgliedern, einschliesslich der
+Präsidentin oder des Präsidenten.
+3 Als Mitglied der Rechnungsprüfungskommission ist wählbar, wer
+im Zeitpunkt der Wahl stimm- und wahlberechtigtes Mitglied der Kirchgemeinde ist. Die Kirchgemeindeordnung kann den Wohnsitz in einer
+anderen römisch-katholischen Kirchgemeinde des Kantons Zürich vorsehen.
+4 Die Wahl der Rechnungsprüfungskommission und der Präsidentin oder des Präsidenten findet durch die Kirchgemeindeversammlung
+statt, sofern die Kirchgemeindeordnung nicht die Wahl an der Urne
+vorsieht. Mit Ausnahme der Präsidentin oder des Präsidenten konstituiert sie sich selber.
+5 Die finanztechnische Prüfung des Kirchgemeindehaushaltes muss
+durch eine Person geleitet werden, die über die notwendige Fachkunde
+verfügt. Erfüllt kein Mitglied der Rechnungsprüfungskommission diese
+Anforderung, ist eine externe Prüfstelle nach den Vorschriften des
+kantonalen Rechts für die politischen Gemeinden einzusetzen. Der
+Synodalrat legt zusammen mit der Rekurskommission in einem Merkblatt die Anforderungen an die Fachkunde fest.
 
 Gesamtrechnung
 
@@ -78,15 +91,20 @@ Finanzausgleichsbeiträge und der Baubeiträge pauschal zusammen.
 2 Sie bildet die Grundlage für den Nachweis, dass die Erträge der
 Kirchensteuern der juristischen Personen entsprechend der negativen
 Zweckbindung gemäss § 25 Abs. 2 des Kirchengesetzes2 nicht für kultische Zwecke verwendet werden.
+
+2
+
+Finanzreglement
+
+182.25
+
 3 Der Synodalrat erstellt jährlich die Gesamtrechnung. Er leitet
 diese bis spätestens Ende Juni des auf das Rechnungsjahr folgenden
 Jahres an die Revisionsstelle der kantonalen Körperschaft weiter.
 
-Koordinationsausschuss
-Finanzen
-
-§ 9. 1 Die kantonalen kirchlichen Körperschaften bestellen einen
+§ 9. 1 Die kantonalen kirchlichen Körperschaften bestellen einen Koordinationsausschuss
 Koordinationsausschuss Finanzen.
+Finanzen
 2 Der Koordinationsausschuss Finanzen unterstützt die kantonalen
 kirchlichen Körperschaften in der durch das kantonale Recht geforderten Koordination der Haushaltsführung, der Gesamtrechnung, der
 Tätigkeitsprogramme sowie der Berichterstattung über die Verwendung der Kostenbeiträge des Kantons und der Steuererträge der juristischen Personen. Er unterbreitet den Exekutiven der kantonalen
@@ -97,12 +115,6 @@ Vergleichbarkeit der Tätigkeitsprogramme.
 erforderlich, mit den anerkannten jüdischen Gemeinden.
 4 Der Synodalrat bestimmt die Vertretung der kantonalen Körperschaft im Koordinationsausschuss Finanzen. Er verständigt sich mit
 den weiteren kantonalen kirchlichen Körperschaften über die Arbeitsweise des Koordinationsausschusses und das massgebende Verfahren.
-2
-
-Finanzreglement
-
-182.25
-
 § 10. Zur Ermittlung der Zentralkassenbeiträge und Finanzaus- Finanzdaten
 gleichsleistungen stellen die Kirchgemeinden der kantonalen Körper- der Kirchschaft jeweils bis zum 16. Mai ihre Jahresrechnung sowie die Steuer- gemeinden
 daten zu.
@@ -118,20 +130,34 @@ A. Grundsätzliches
 Zweck der
 a. die Finanzierung von Aufgaben, Funktionen und Werken der kan- Zentralkasse
 tonalen Körperschaft sowie die Mitfinanzierung von weiteren Aufgaben gemäss Kirchenordnung,
+
+1. 4. 14 - 84
+
+3
+
+182.25
+
+Finanzreglement
+
 b. die Finanzierung der Baukostenbeiträge sowie weiterer Leistungen an die Kirchgemeinden, soweit diese nicht durch staatliche
 Leistungen bestritten werden können.
-§ 13. Die Kirchgemeinden entrichten jährlich die festgesetzten Beiträge
-der KirchBeiträge an die Zentralkasse.
+Beiträge
+der Kirchgemeinden
 
-gemeinden
+§ 13. Die Kirchgemeinden entrichten jährlich die festgesetzten
+Beiträge an die Zentralkasse.
 
-§ 14. 1 Die Synode legt die Beitragssätze jeweils auf zwei Jahre fest. Beitragssätze
+Beitragssätze
+
+§ 14. 1 Die Synode legt die Beitragssätze jeweils auf zwei Jahre fest.
 2 Der Beitragssatz der Steuern von juristischen Personen ist um die
 Hälfte höher als derjenige von natürlichen Personen.
 
 B. Kirchensteuern
-§ 15. Die eingegangenen Kirchensteuern setzen sich zusammen Eingegangene
+Eingegangene
 Kirchensteuern
+
+§ 15. Die eingegangenen Kirchensteuern setzen sich zusammen
 aus:
 a. ordentlichen Steuern des Rechnungsjahres,
 b. ordentlichen Steuern der Vorjahre,
@@ -139,14 +165,6 @@ c. Quellensteuern,
 d. aktiven Steuerausscheidungen,
 e. Nach- und Strafsteuern,
 f. Zinseinnahmen.
-
-1. 10. 13 - 82
-
-3
-
-182.25
-
-Finanzreglement
 
 Abzüge
 
@@ -171,34 +189,28 @@ Berechnungsgrundlagen
 § 18. 1 Zur Ermittlung des Zentralkassenbeitrags werden die
 Nettosteuererträge der natürlichen und der juristischen Personen je
 durch den Steuerfuss der Kirchgemeinde dividiert.
-2 So ergibt sich die Steuerkraft der natürlichen und juristischen
-Personen der Kirchgemeinde. Diese wird je mit dem festgelegten Beitragssatz multipliziert.
-3 Die Summe der beiden Teilbeträge ergibt den Zentralkassenbeitrag der Kirchgemeinde.
-4 Die Beiträge werden aufgrund der Steuereingänge und des Steuerfusses des dem Beitragsjahr vorangehenden Rechnungsjahres berechnet.
-
-Fristen
-
-§ 19. Der Synodalrat teilt den Kirchgemeinden bis zum 15. Juni
-die Höhe des Beitrages für das laufende Jahr mit.
-
-D. Beitragszahlung
-Teilzahlungen
-
-§ 20. Die Kirchgemeinden entrichten ihre Beiträge in drei gleichen Raten, die erste Rate mit Valuta per 31. Juli, die zweite Rate mit
-Valuta per 31. Oktober und die dritte Rate mit Valuta per 31. Januar
-des folgenden Jahres.
-
-Verzugszins
-
-§ 21. Leistet eine Kirchgemeinde ihren Beitrag nicht innert der
-festgelegten Fristen, wird ein Verzugszins erhoben, dessen Höhe dem
-passiven Kontokorrentzins zuzüglich Kommission für öffentlich-rechtliche Institutionen der Zürcher Kantonalbank entspricht.
 4
 
 Finanzreglement
 
 182.25
 
+2 So ergibt sich die Steuerkraft der natürlichen und juristischen
+Personen der Kirchgemeinde. Diese wird je mit dem festgelegten Beitragssatz multipliziert.
+3 Die Summe der beiden Teilbeträge ergibt den Zentralkassenbeitrag der Kirchgemeinde.
+4 Die Beiträge werden aufgrund der Steuereingänge und des Steuerfusses des dem Beitragsjahr vorangehenden Rechnungsjahres berechnet.
+
+§ 19. Der Synodalrat teilt den Kirchgemeinden bis zum 15. Juni Fristen
+die Höhe des Beitrages für das laufende Jahr mit.
+
+D. Beitragszahlung
+§ 20. Die Kirchgemeinden entrichten ihre Beiträge in drei glei- Teilzahlungen
+chen Raten, die erste Rate mit Valuta per 31. Juli, die zweite Rate mit
+Valuta per 31. Oktober und die dritte Rate mit Valuta per 31. Januar
+des folgenden Jahres.
+§ 21. Leistet eine Kirchgemeinde ihren Beitrag nicht innert der Verzugszins
+festgelegten Fristen, wird ein Verzugszins erhoben, dessen Höhe dem
+passiven Kontokorrentzins zuzüglich Kommission für öffentlich-rechtliche Institutionen der Zürcher Kantonalbank entspricht.
 E. Führung der Zentralkasse
 § 22. 1 Der Synodalrat erstellt den jährlichen Voranschlag zuhan- Voranschlag
 den der Synode mindestens acht Wochen vor der Beratung des Voranschlags in der Synodensitzung, jedoch spätestens per 15. Oktober.
@@ -213,31 +225,42 @@ b. bei Summen von Fr. 30 000 und höher: mehr als 10%.
 § 23. Neue Ausgaben, die gemäss Art. 12 lit. c der Kirchenord- Neue Ausgaben
 nung3 dem fakultativen Referendum unterstehen, sind der Synode in
 einer besonderen Vorlage zu unterbreiten.
-§ 24. Werden zulasten der Laufenden Rechnung Ausgaben not- Nachtragswendig, für die der Voranschlag keinen oder keinen ausreichenden kredite
-Kredit enthält, und übersteigen diese Ausgaben die Finanzkompetenzen des Synodalrates gemäss Art. 41 der Kirchenordnung3, so hat der
-Synodalrat bei der Synode einen Nachtragskredit anzufordern.
-§ 25. Für die Durchführung besonderer Anlässe, den Empfang Freier Kredit
-von Delegationen, Vergabungen bei Jubiläen u. Ä. verfügt der Synodalrat über einen freien Kredit von gesamthaft Fr. 30 000 pro Jahr. Die
-Geschäftsordnung des Synodalrates regelt seine Verwendung.
-§ 26. Der Synodalrat verabschiedet die Jahresrechnung der Zent- Jahresrechnung
-ralkasse zuhanden der Synode. Die Jahresrechnung enthält die Verwaltungs- und Vermögensrechnung. Die Einnahmen und Ausgaben
-sind nach den einzelnen Rechnungstiteln auszuscheiden. Die Verwaltungen, Fonds und Stiftungen, die der Zentralkasse unterstehen, sind
-separat auszuweisen.
-§ 27. 1 Wird gestützt auf die Ausgabenkompetenzen des Synodal- Überschreitung
-rates gemäss Art. 41 der Kirchenordnung3 ein im Voranschlag enthal- des
-tener Kredit um mehr als 10% überschritten oder eine Ausgabe, die im Voranschlags
-Voranschlag nicht enthalten ist, getätigt, so ist dies zu begründen.
-2 Für die Begründungspflicht ist das Total der Kostenstelle (Konto)
-und nicht die einzelne Unterposition massgebend.
-3 Budgetüberschreitungen bis 3% werden zur Kompetenzenberechnung gemäss § 24 nicht einbezogen.
 
-1. 10. 13 - 82
+1. 4. 14 - 84
 
 5
 
 182.25
 
 Finanzreglement
+
+Nachtragskredite
+
+§ 24. Werden zulasten der Laufenden Rechnung Ausgaben notwendig, für die der Voranschlag keinen oder keinen ausreichenden
+Kredit enthält, und übersteigen diese Ausgaben die Finanzkompetenzen des Synodalrates gemäss Art. 41 der Kirchenordnung3, so hat der
+Synodalrat bei der Synode einen Nachtragskredit anzufordern.
+
+Freier Kredit
+
+§ 25. Für die Durchführung besonderer Anlässe, den Empfang
+von Delegationen, Vergabungen bei Jubiläen u. Ä. verfügt der Synodalrat über einen freien Kredit von gesamthaft Fr. 30 000 pro Jahr. Die
+Geschäftsordnung des Synodalrates regelt seine Verwendung.
+
+Jahresrechnung
+
+§ 26. Der Synodalrat verabschiedet die Jahresrechnung der Zentralkasse zuhanden der Synode. Die Jahresrechnung enthält die Verwaltungs- und Vermögensrechnung. Die Einnahmen und Ausgaben
+sind nach den einzelnen Rechnungstiteln auszuscheiden. Die Verwaltungen, Fonds und Stiftungen, die der Zentralkasse unterstehen, sind
+separat auszuweisen.
+
+Überschreitung
+des
+Voranschlags
+
+§ 27. 1 Wird gestützt auf die Ausgabenkompetenzen des Synodalrates gemäss Art. 41 der Kirchenordnung3 ein im Voranschlag enthaltener Kredit um mehr als 10% überschritten oder eine Ausgabe, die im
+Voranschlag nicht enthalten ist, getätigt, so ist dies zu begründen.
+2 Für die Begründungspflicht ist das Total der Kostenstelle (Konto)
+und nicht die einzelne Unterposition massgebend.
+3 Budgetüberschreitungen bis 3% werden zur Kompetenzenberechnung gemäss § 24 nicht einbezogen.
 
 Verwaltung
 des Vermögens
@@ -260,39 +283,29 @@ Liegenschaften
 Verwaltung der Liegenschaften der kantonalen Körperschaft. Über
 jede einzelne Liegenschaft ist gesondert Rechnung zu führen.
 
-Finanzplan
+6
 
-§ 31. 1 Der Synodalrat erstellt auf den Zeitpunkt, an dem die
+Finanzreglement
+
+182.25
+
+§ 31. 1 Der Synodalrat erstellt auf den Zeitpunkt, an dem die Finanzplan
 Beiträge der Kirchgemeinden an die Zentralkasse festgelegt werden,
 einen Finanzplan über mindestens drei Jahre und legt diesen der
 Synode vor.
 2 Der Finanzplan wird jährlich überarbeitet und der Finanzkommission bzw. der Synode zusammen mit dem Budget zugestellt.
-
-Beiträge
-
-§ 32. Beiträge der Zentralkasse und aus Fonds setzen ein schriftlich begründetes Gesuch an den Synodalrat voraus. Der Synodalrat
+§ 32. Beiträge der Zentralkasse und aus Fonds setzen ein schrift- Beiträge
+lich begründetes Gesuch an den Synodalrat voraus. Der Synodalrat
 bezeichnet von Fall zu Fall die erforderlichen Unterlagen.
-
-Darlehen
-
-§ 33. 1 Anstelle von Beiträgen kann der Synodalrat im Sinne einer
+§ 33. 1 Anstelle von Beiträgen kann der Synodalrat im Sinne einer Darlehen
 finanziellen Hilfe Darlehen bis Fr. 50 000 im Einzelfall, gesamthaft bis
 zu Fr. 500 000 zu ermässigtem Zins oder zinsfrei gewähren. Die Darlehensbedingungen sind schriftlich festzulegen. Die Amortisation hat
 innert längstens 15 Jahren zu erfolgen.
 2 Für Darlehen über Fr. 50 000 ist die Zustimmung der Synode
 erforderlich, wobei die Darlehensbedingungen ebenfalls schriftlich
 festzulegen sind.
-
-Rechnungskontrolle
-
-§ 34. Der Synodalrat bestellt auf Amtsdauer Rechnungsrevisorinnen oder -revisoren zur Prüfung der Zentralkasse. Diese erstatten
+§ 34. Der Synodalrat bestellt auf Amtsdauer Rechnungsreviso- Rechnungsrinnen oder -revisoren zur Prüfung der Zentralkasse. Diese erstatten kontrolle
 dem Synodalrat schriftlich Bericht. Der Bericht wird der Finanzkommission vor der Rechnungsabnahme zugestellt.
-
-6
-
-Finanzreglement
-
-182.25
 
 3. Abschnitt: Ausgestaltung Tätigkeitsprogramm
 § 35. 1 Das Tätigkeitsprogramm gemäss § 19 Abs. 2 des Kirchen- Gliederung
@@ -309,7 +322,17 @@ ihrem Aufbau an einem Globalbudget und beinhalten:
 5. einen Kommentar.
 2 Einzelheiten aus den Bereichen können in einem Anhang zum
 Tätigkeitsprogramm ausgeführt werden.
-§ 37. 1 Die Berichterstattung über die Verwendung der Kosten- Berichtbeiträge einer Beitragsperiode von sechs Jahren gemäss § 20 Abs. 1 des erstattung
+1. 4. 14 - 84
+
+7
+
+182.25
+
+Finanzreglement
+
+Berichterstattung
+
+§ 37. 1 Die Berichterstattung über die Verwendung der Kostenbeiträge einer Beitragsperiode von sechs Jahren gemäss § 20 Abs. 1 des
 Kirchengesetzes2 und über die Wirksamkeit des Tätigkeitsprogramms
 folgt dessen Gliederung.
 2 Sie gibt insbesondere Auskunft über allfällige Abweichungen
@@ -317,21 +340,15 @@ zwischen beabsichtigter und tatsächlicher Wirkung der erfassten Tätigkeiten.
 3 Der Jahresbericht der kantonalen Körperschaft nimmt Bezug auf
 das Tätigkeitsprogramm der laufenden Beitragsperiode und dessen
 Umsetzung.
-§ 38. 1 Der Synodalrat entscheidet, welche Tätigkeiten der Kirch- Zuständigkeit
-gemeinden und der kantonalen Körperschaft Bedeutung für die ganze
+
+Zuständigkeit
+
+§ 38. 1 Der Synodalrat entscheidet, welche Tätigkeiten der Kirchgemeinden und der kantonalen Körperschaft Bedeutung für die ganze
 Gesellschaft im Sinn von § 19 Abs. 2 des Kirchengesetzes2 haben.
 2 Er erstellt das Tätigkeitsprogramm auf die Dauer von sechs Jahren und besorgt die Berichterstattung über die Verwendung der Kostenbeiträge einer Beitragsperiode. Er reicht Tätigkeitsprogramm und
 Berichterstattung der zuständigen Direktion des Regierungsrates ein.
 3 Er unterbreitet der Synode das Tätigkeitsprogramm und die
 Berichterstattung über die Verwendung der Kostenbeiträge einer Beitragsperiode im Jahr der Einreichung zur Kenntnisnahme.
-
-1. 10. 13 - 82
-
-7
-
-182.25
-
-Finanzreglement
 
 4. Abschnitt: Negative Zweckbindung
 Grundsatz
@@ -349,9 +366,13 @@ Beiträge des Kantons den Aufwand für kultische Zwecke decken oder
 ein.
 3 Die Bestätigung der Revisionsstelle bildet Bestandteil des Jahresberichts der kantonalen Körperschaft.
 
-Berechnung
+8
 
-§ 41. 1 Berechnungsgrundlage der kultischen Aufwendungen der
+Finanzreglement
+
+182.25
+
+§ 41. 1 Berechnungsgrundlage der kultischen Aufwendungen der Berechnung
 Kirchgemeinden und der kantonalen Körperschaft bilden der Personalaufwand für die Pfarrer und Vikare sowie für Diakone oder
 Pastoralassistentinnen und Pastoralassistenten mit Gemeindeleitungsfunktion sowie der unmittelbare Sachaufwand für Kultushandlungen.
 2 Die kultischen Aufwendungen entsprechen der Summe eines Anteils am Personalaufwand und eines Anteils zur pauschalen Berücksichtigung der weiteren kultischen Aufwendungen. Die beiden Anteile
@@ -360,17 +381,9 @@ und als Prozentsatz des sich daraus ergebenden Betrags.
 3 Der Synodalrat legt die beiden Prozentsätze auf Vorschlag des
 Koordinationsausschusses Finanzen fest. Er überprüft deren Höhe
 periodisch.
-
-Verfahren
-
-§ 42. Die Kirchgemeinden erheben jährlich bei den Gemeindesteuerämtern die Erträge aus den Kirchensteuern der juristischen Personen. Sie verwenden dafür das vom Synodalrat zur Verfügung gestellte
+§ 42. Die Kirchgemeinden erheben jährlich bei den Gemeinde- Verfahren
+steuerämtern die Erträge aus den Kirchensteuern der juristischen Personen. Sie verwenden dafür das vom Synodalrat zur Verfügung gestellte
 Formular.
-
-8
-
-Finanzreglement
-
-182.25
 
 5. Abschnitt: Finanzausgleich
 A. Allgemeines
@@ -390,9 +403,18 @@ erfolgt durch die Beiträge der Kirchgemeinden mit überdurchschnittlicher Steue
 B. Normaufwandsausgleich
 § 45. Die Kirchgemeinden, deren Normaufwand den Normertrag Normaufwandsübersteigt, erhalten jährlich einen Beitrag zur Deckung dieser Diffe- ausgleich
 renz.
-§ 46. 1 Der Normaufwand besteht aus den Aufwandsgruppen:
+1. 4. 14 - 84
+
+9
+
+182.25
+
+Finanzreglement
+
 Grundsätze
 Normaufwand
+
+§ 46. 1 Der Normaufwand besteht aus den Aufwandsgruppen:
 a. betrieblicher Normaufwand,
 b. Kapitalkosten,
 c. Zentralkassenbeitrag.
@@ -402,21 +424,15 @@ Abzug der direkten Erträge für die einzelnen Aufwandsgruppen ergibt.
 der Mitgliederzahl der Kirchgemeinde gemäss Angaben des Statistischen Amtes des Kantons Zürich.
 4 Kapitalkosten und Zentralkassenbeitrag werden zu anerkannten
 Istwerten angerechnet.
-§ 47. 1 Der betriebliche Normaufwand umfasst folgende Teile der Betrieblicher
+
+Betrieblicher
 Normaufwand
+
+§ 47. 1 Der betriebliche Normaufwand umfasst folgende Teile der
 Laufenden Rechnung der Kirchgemeinden:
 a. Behörden und Verwaltung (Gemeindeaufbau und Leitung),
 b. Gottesdienst,
 c. Diakonie,
-
-1. 10. 13 - 82
-
-9
-
-182.25
-
-Finanzreglement
-
 d. Bildung,
 e. Kultur,
 f. Liegenschaften im Verwaltungsvermögen.
@@ -431,6 +447,7 @@ Grundbeitrag von höchstens 50% des ordentlichen Grundbeitrags angerechnet werde
 5 Die Ausrichtung eines Vielfachen des Grundbeitrags an weitere
 Kirchgemeinden mit mehreren Territorialpfarreien erfolgt auf Antrag
 des Synodalrates durch die Synode.
+
 Kapitalkosten
 und Zentralkassenbeitrag
 
@@ -438,34 +455,28 @@ und Zentralkassenbeitrag
 Rechnung:
 a. Kapitaldienst,
 b. ordentliche Abschreibungen.
-2 Die Kapitalkosten berechnen sich aus den effektiven Aufwendungen gemäss Jahresrechnung der Kirchgemeinden abzüglich allfälliger
-Folgekosten von Investitionen, die bei der Bemessung von Baukostenbeiträgen als für den Finanzausgleich nicht anerkannte Ausgaben
-bezeichnet werden.
-3 Der Zentralkassenbeitrag entspricht dem für das jeweilige Rechnungsjahr ermittelten Beitrag einer Kirchgemeinde.
-
-Nicht anrechenbarer Aufwand
-
-§ 49. Neutrale Aufwendungen, zusätzliche Abschreibungen und
-allfällige weitere Aufwendungen gehören nicht zum Normaufwand.
-
-Sonderaufwendungen
-
-§ 50. 1 In Ausnahmefällen kann die Synode auf Antrag des Synodalrates den Normaufwand einer Kirchgemeinde um Sonderaufwendungen erhöhen. Diese können insbesondere übergemeindliche Aufgaben oder ausserordentliche Sanierungsleistungen enthalten, wie z. B.
-Abschreibungen Bilanzfehlbetrag.
-
 10
 
 Finanzreglement
 
 182.25
 
+2 Die Kapitalkosten berechnen sich aus den effektiven Aufwendungen gemäss Jahresrechnung der Kirchgemeinden abzüglich allfälliger
+Folgekosten von Investitionen, die bei der Bemessung von Baukostenbeiträgen als für den Finanzausgleich nicht anerkannte Ausgaben
+bezeichnet werden.
+3 Der Zentralkassenbeitrag entspricht dem für das jeweilige Rechnungsjahr ermittelten Beitrag einer Kirchgemeinde.
+
+§ 49. Neutrale Aufwendungen, zusätzliche Abschreibungen und Nicht anrechenbarer Aufwand
+allfällige weitere Aufwendungen gehören nicht zum Normaufwand.
+§ 50. 1 In Ausnahmefällen kann die Synode auf Antrag des Syno- Sonderdalrates den Normaufwand einer Kirchgemeinde um Sonderaufwen- aufwendungen
+dungen erhöhen. Diese können insbesondere übergemeindliche Aufgaben oder ausserordentliche Sanierungsleistungen enthalten, wie z. B.
+Abschreibungen Bilanzfehlbetrag.
 2 Sonderaufwendungen können auf Gesuch hin dem Normaufwand
 auch angerechnet werden, wenn zur Erfüllung des seelsorgerischen
 Auftrags die Kirchgemeinde einen Steuerfuss erheben muss, der mehr
 als drei Prozentpunkte über dem Normsteuerfuss liegt. Der Synodalrat
 überprüft zusammen mit der Kirchenpflege und dem Seelsorgeteam
 die Finanzsituation der Kirchgemeinde und entscheidet im Einvernehmen mit dem Generalvikar über die Höhe eines anrechenbaren Sonderbeitrags.
-
 § 51. 1 Der Normaufwand wird jährlich festgelegt und berück- Berechnungsgrundlagen
 sichtigt die Durchschnittsaufwendungen der Kirchgemeinden.
 2 Der Synodalrat legt den Grundbeitrag und den variablen Beitrag
@@ -479,9 +490,19 @@ berücksichtigt dabei das gewogene Mittel der Steuerfüsse aller Kirchgemeinden 
 § 54. Der Synodalrat teilt den Kirchgemeinden die Normaufwands- Fristen
 ausgleichsbeiträge bis spätestens zum 15. September mit und bezahlt
 diese bis zum 15. Dezember. Akontozahlungen sind möglich.
-§ 55. 1 Der Synodalrat kürzt oder verweigert den Normaufwands- Beitragsausgleichsbeitrag, wenn die Kirchgemeinde diesen nicht ihrem Auftrag kürzung und
-entsprechend verwenden kann oder ihren Steuerfuss unter dem Norm- -verweigerung
-steuerfuss ansetzt.
+
+1. 4. 14 - 84
+
+11
+
+182.25
+Beitragskürzung und
+-verweigerung
+
+Finanzreglement
+
+§ 55. 1 Der Synodalrat kürzt oder verweigert den Normaufwandsausgleichsbeitrag, wenn die Kirchgemeinde diesen nicht ihrem Auftrag
+entsprechend verwenden kann oder ihren Steuerfuss unter dem Normsteuerfuss ansetzt.
 2 Der Normaufwandsausgleichsbeitrag wird in folgendem Ausmass
 gekürzt:
 a. um 20%, wenn der Kirchgemeindesteuerfuss den Normsteuerfuss
@@ -491,15 +512,6 @@ um 1,1 bis 2,0 Prozentpunkte unterschreitet,
 c. um 100%, wenn der Kirchgemeindesteuerfuss den Normsteuerfuss
 um mehr als 2,0 Prozentpunkte unterschreitet,
 d.4 um 50%, wenn das Eigenkapital der Kirchgemeinde in Staatssteuerprozenten gerechnet den Normsteuerfuss um das 2-Fache überschreitet,
-
-1. 10. 13 - 82
-
-11
-
-182.25
-
-Finanzreglement
-
 e.4 um 100%, wenn das Eigenkapital der Kirchgemeinde in Staatssteuerprozenten gerechnet den Normsteuerfuss um das 2,5-Fache
 überschreitet.
 3 Die Kürzung erfolgt nachträglich im Zusammenhang mit der Aufarbeitung der Rechnungswerte der Kirchgemeinden für die Publikation der Berechnungsgrundlagen für den Finanzausgleich.
@@ -526,29 +538,23 @@ pro Mitglied wird gemäss den Anteilen von juristischen und natürlichen Persone
 Kirchgemeinde und dem jeweiligen Abschöpfungssatz multipliziert.
 Die Summe dieser beiden Beträge ergibt die Steuerkraftabschöpfung
 der betreffenden Kirchgemeinde.
-
-Fristen
-
-§ 59. Der Synodalrat teilt den Kirchgemeinden die Abschöpfungsbeiträge bis spätestens zum 15. September mit. Diese entrichten die
-Beiträge bis zum 30. November. Leistet eine Kirchgemeinde ihren Beitrag nicht innert der festgelegten Frist, wird ein Verzugszins gemäss
-§ 21 erhoben.
-
-Beitragskürzung
-
-§ 60. 1 Die Abschöpfungsbeiträge werden so weit gekürzt, als sie
-ein Ansteigen des Kirchgemeindesteuerfusses über den Normsteuerfuss bewirken würden.
-2 Der Abschöpfungsbeitrag wird in folgendem Ausmass gekürzt:
-a. um 30%, wenn der Kirchgemeindesteuerfuss den Normsteuerfuss
-um 0,5 bis 1,0 Prozentpunkte überschreitet,
-b. um 60%, wenn der Kirchgemeindesteuerfuss den Normsteuerfuss
-um 1,1 bis 2,0 Prozentpunkte überschreitet,
-
 12
 
 Finanzreglement
 
 182.25
 
+§ 59. Der Synodalrat teilt den Kirchgemeinden die Abschöpfungs- Fristen
+beiträge bis spätestens zum 15. September mit. Diese entrichten die
+Beiträge bis zum 30. November. Leistet eine Kirchgemeinde ihren Beitrag nicht innert der festgelegten Frist, wird ein Verzugszins gemäss
+§ 21 erhoben.
+§ 60. 1 Die Abschöpfungsbeiträge werden so weit gekürzt, als sie Beitragskürzung
+ein Ansteigen des Kirchgemeindesteuerfusses über den Normsteuerfuss bewirken würden.
+2 Der Abschöpfungsbeitrag wird in folgendem Ausmass gekürzt:
+a. um 30%, wenn der Kirchgemeindesteuerfuss den Normsteuerfuss
+um 0,5 bis 1,0 Prozentpunkte überschreitet,
+b. um 60%, wenn der Kirchgemeindesteuerfuss den Normsteuerfuss
+um 1,1 bis 2,0 Prozentpunkte überschreitet,
 c. um 100%, wenn der Kirchgemeindesteuerfuss den Normsteuerfuss
 um mehr als 2,0 Prozentpunkte überschreitet.
 3 Der Abschöpfungsbeitrag wird unabhängig vom Kirchgemeindesteuerfuss so weit gekürzt, als er den Betrag von 1,5 Steuerprozenten
@@ -564,9 +570,19 @@ und Steuerkraftabschöpfungen auszugleichen.
 6. April 2006 wird aufgehoben.
 § 63. Dieses Reglement tritt auf den 1. Januar 2010 in Kraft.
 
+1. 4. 14 - 84
+
 Inkrafttreten
 
-§ 64. Die kantonale Körperschaft richtet für das Jahr 2010 aus der ÜbergangsZentralkasse sinngemäss dieselben Beiträge an die Kirchgemeinden bestimmung
+13
+
+182.25
+Übergangsbestimmung
+
+Finanzreglement
+
+§ 64. Die kantonale Körperschaft richtet für das Jahr 2010 aus der
+Zentralkasse sinngemäss dieselben Beiträge an die Kirchgemeinden
 und in den Finanzausgleichsfonds aus, wie diese gemäss kantonaler
 Gesetzgebung und Finanzreglement (§§ 29–32) für das Jahr 2009 ausgerichtet werden.
 
@@ -575,10 +591,10 @@ Gesetzgebung und Finanzreglement (§§ 29–32) für das Jahr 2009 ausgerichtet 
 OS 64, 815.
 LS 180.1.
 3 LS 182.10.
-4 Eingefügt durch B vom 18. April 2013 (OS 68, 271; ABl 2013-07-19). In Kraft
+4 Eingefügt durch B vom 18. April 2013 (OS 68, 271; ABl 2013-05-03). In Kraft
 seit 1. Juli 2013.
+5 Fassung gemäss B vom 5. Dezember 2013 (OS 69, 105; ABl 2013-12-13). In
+Kraft seit 1. April 2014.
 2
 
-1. 10. 13 - 82
-
-13
+14
