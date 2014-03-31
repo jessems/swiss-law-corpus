@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "215.110"
 title: "Aufnahmereglement der Mittelschule"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/215.110/versions/1134/show_as_json"
+version: "2014-04-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/215.110/versions/1590/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17024"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Aufnahmereglement der Mittelschule
 
-vom 25.06.2011 (Stand 15.02.2012)
+vom 25.06.2011 (Stand 01.04.2014)
 
 Der Erziehungsrat des Kantons St.Gallen
 
@@ -233,14 +233,30 @@ als Reglement:[^2]
 
 <sup>2</sup> Eine zweite Wiederholung ist ausgeschlossen.
 
-## (2.6.) 6. Wechsel des Schwerpunktfachs oder Berufsfelds
+## (2.6.) 6. Klassenbildung\*
+
+###### Art. 28a\* Zweisprachige Maturität
+
+<sup>1</sup> Das Amt für Mittelschulen setzt nach Rücksprache mit der Rektorin oder dem Rektor die Anzahl Klassen für die zweisprachige Maturität fest. Bestehen mehr Bewerberinnen und Bewerber die Prüfung, als an der Schule Plätze zur Verfügung stehen, werden die Klassen nach dem Prüfungsresultat gebildet.
+
+<sup>2</sup> Wer nicht berücksichtigt werden kann, kann:
+
+- a) in eine Klasse für eine zweisprachige Maturität an einer anderen Schule eintreten, wenn das Prüfungsresultat es zulässt;
+- b) in eine Klasse mit dem gewählten Schwerpunktfach, die nicht zur zweisprachigen Maturität führt, eintreten;
+- c) das Schwerpunktfach wechseln.
+
+<sup>3</sup> Vorbehalten bleibt die Zuteilung an eine andere Schule zur Bildung ausgeglichener Klassen oder zur angemessenen räumlichen Auslastung[^8].
 
 ###### Art. 29 Wechsel des Schwerpunktfachs oder des Berufsfelds a) vor dem Eintritt
 
 <sup>1</sup> Das Schwerpunktfach oder Berufsfeld kann vor der Aufnahme gewechselt werden, wenn:
 
-- a) das gewünschte Schwerpunktfach oder Berufsfeld an jener Mittelschule, bei der sich die Bewerberin oder der Bewerber angemeldet hat, nicht geführt wird;
-- b) der Wechsel der Zuteilung an eine andere Schule durch den Erziehungsrat vorgezogen wird. Der Wechsel wird vom Amt für Mittelschulen verfügt.
+- a)\* das gewünschte Schwerpunktfach oder Berufsfeld an jener Schule, bei der sich die Bewerberin oder der Bewerber angemeldet hat, nicht geführt wird;
+- b)\* der Wechsel der Zuteilung an eine andere Schule durch das Bildungsdepartement vorgezogen wird.
+
+<sup>2</sup> Der Wechsel wird vom Bildungsdepartement verfügt.\*
+
+<sup>3</sup> Vorbehalten bleibt die Zuteilung an eine andere Schule zur Bildung ausgeglichener Klassen oder zur angemessenen räumlichen Auslastung[^9].\*
 
 ###### Art. 30 b) nach der Probezeit
 
@@ -280,7 +296,7 @@ als Reglement:[^2]
 
 ###### Art. 35 Hospitierende
 
-<sup>1</sup> Die Rektoratskommission beschliesst auf Antrag der Promotionskonferenz über die definitive Aufnahme von Hospitierenden[^8] aufgrund der Leistungen im Unterricht. Sie kann eine Aufnahmeprüfung anordnen.
+<sup>1</sup> Die Rektoratskommission beschliesst auf Antrag der Promotionskonferenz über die definitive Aufnahme von Hospitierenden[^10] aufgrund der Leistungen im Unterricht. Sie kann eine Aufnahmeprüfung anordnen.
 
 # (4.) IV. Schlussbestimmungen
 
@@ -288,12 +304,12 @@ als Reglement:[^2]
 
 <sup>1</sup> Aufgehoben werden:
 
-- a) das Aufnahmereglement des Gymnasiums vom 24. Juni 1998;[^9]
-- b) das Aufnahmereglement der Wirtschaftsmittelschule und der Fachmittelschule vom 15. Dezember 1999.[^10]
+- a) das Aufnahmereglement des Gymnasiums vom 24. Juni 1998;[^11]
+- b) das Aufnahmereglement der Wirtschaftsmittelschule und der Fachmittelschule vom 15. Dezember 1999.[^12]
 
 ###### Art. 37 Vollzugsbeginn
 
-<sup>1</sup> Dieser Erlass wird nach der Genehmigung durch die Regierung[^11] ab 1. August 2011 angewendet.
+<sup>1</sup> Dieser Erlass wird nach der Genehmigung durch die Regierung[^13] ab 1. August 2011 angewendet.
 
 nGS 46–104
 
@@ -304,6 +320,12 @@ nGS 46–104
 | Erlass | Grunderlass | 46–104 | 25.06.2011 | 01.08.2011 |
 | Art. 3 | geändert | 47–71 | 15.02.2012 | *keine Angabe* |
 | Art. 19 | geändert | 47–71 | 15.02.2012 | *keine Angabe* |
+| Gliederungstitel 2.6. | geändert | 2014-048 | 14.03.2014 | 01.04.2014 |
+| Art. 28a | eingefügt | 2014-048 | 14.03.2014 | 01.04.2014 |
+| Art. 29, Abs. 1, a) | geändert | 2014-048 | 14.03.2014 | 01.04.2014 |
+| Art. 29, Abs. 1, b) | geändert | 2014-048 | 14.03.2014 | 01.04.2014 |
+| Art. 29, Abs. 2 | eingefügt | 2014-048 | 14.03.2014 | 01.04.2014 |
+| Art. 29, Abs. 3 | eingefügt | 2014-048 | 14.03.2014 | 01.04.2014 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -312,6 +334,12 @@ nGS 46–104
 | 25.06.2011 | 01.08.2011 | Erlass | Grunderlass | 46–104 |
 | 15.02.2012 | *keine Angabe* | Art. 3 | geändert | 47–71 |
 | 15.02.2012 | *keine Angabe* | Art. 19 | geändert | 47–71 |
+| 14.03.2014 | 01.04.2014 | Gliederungstitel 2.6. | geändert | 2014-048 |
+| 14.03.2014 | 01.04.2014 | Art. 28a | eingefügt | 2014-048 |
+| 14.03.2014 | 01.04.2014 | Art. 29, Abs. 1, a) | geändert | 2014-048 |
+| 14.03.2014 | 01.04.2014 | Art. 29, Abs. 1, b) | geändert | 2014-048 |
+| 14.03.2014 | 01.04.2014 | Art. 29, Abs. 2 | eingefügt | 2014-048 |
+| 14.03.2014 | 01.04.2014 | Art. 29, Abs. 3 | eingefügt | 2014-048 |
 
 [^1]: sGS 215.1.
 [^2]: Veröffentlicht im Amtlichen Schulblatt am 15. Oktober 2011, Nr. 10, und im Amtsblatt am 3. Oktober 2011, ABl 2011, 2513; in Vollzug ab 1. August 2011.
@@ -320,7 +348,9 @@ nGS 46–104
 [^5]: Art. 15 dieses Erlasses.
 [^6]: Vgl. Art. 35 Abs. 2 MSG, sGS 215.1.
 [^7]: Art. 35 Abs. 2 MSG, sGS 215.1.
-[^8]: Art. 20 MSV, sGS 215.11.
-[^9]: nGS 33–77 (sGS 215.31).
-[^10]: nGS 35–2 (sGS 215.41).
-[^11]: Art. 35 Abs. 2 MSG, sGS 215.1.
+[^8]: Art. 4<sup>bis</sup> des Mittelschulgesetzes, sGS 215.1.
+[^9]: Art. 4<sup>bis</sup> des Mittelschulgesetzes, sGS 215.1.
+[^10]: Art. 20 MSV, sGS 215.11.
+[^11]: nGS 33–77 (sGS 215.31).
+[^12]: nGS 35–2 (sGS 215.41).
+[^13]: Art. 35 Abs. 2 MSG, sGS 215.1.
