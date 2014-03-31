@@ -3,71 +3,72 @@ jurisdiction: "FR"
 number: "559.7"
 title: "Gesetz über den Beitritt des Kantons Freiburg zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/30727/fr"
+version: "2014-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/559.7/versions/5275/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6371"
-format: "pdf"
+format: "lexwork"
 ---
 
 559.7
-Loi
-du 11 septembre 2009
 
-portant adhésion du canton de Fribourg au concordat
-instituant des mesures contre la violence lors de
-manifestations sportives
+Loi portant adhésion du canton de Fribourg au concordat instituant des mesures contre la violence lors de manifestations sportives
+
+du 11.09.2009 (version entrée en vigueur le 01.04.2014)
 
 Le Grand Conseil du canton de Fribourg
-Vu l’article 48 de la Constitution fédérale du 18 avril 1999 ;
-Vu les articles 100 et 114 de la Constitution du canton de Fribourg du 16
-mai 2004 ;
-Vu le message du Conseil d’Etat du 15 juin 2009 ;
+
+Vu l'article 48 de la Constitution fédérale du 18 avril 1999;
+
+Vu les articles 100 et 114 de la Constitution du canton de Fribourg du 16 mai 2004;
+
+Vu le message du Conseil d'Etat du 15 juin 2009;
+
 Sur la proposition de cette autorité,
 
-Décrète :
-Art. 1
-Le canton de Fribourg adhère au concordat du 15 novembre 2007 instituant
-des mesures contre la violence lors de manifestations sportives (ci-après : le
-concordat), dont le texte suit la présente loi.
-Art. 2
-1
+Décrète:
 
-Le Conseil d’Etat édicte les dispositions nécessaires à l’exécution du
-concordat.
-2 Il peut, afin de prévenir tout comportement violent et si la nécessité s’en
-fait sentir, édicter les obligations particulières suivantes à la charge des
-propriétaires ou utilisateurs d’endroits où sont exercées des manifestations
-sportives (clubs sportifs, fédérations ou associations sportives ; stades,
-patinoires ou salles de sport) :
-a) obligation de prononcer des interdictions de manifestations sportives à
-l’encontre de personnes qui ont pris part de façon avérée, à l’intérieur
-ou à proximité immédiate des endroits précités, à des actes de violence
-dirigés contre des personnes ou des objets ;
-b) obligation de prendre des mesures de sécurité suffisantes ;
+###### Art. 1
 
-1
+<sup>1</sup> Le canton de Fribourg adhère au concordat du 15 novembre 2007 instituant des mesures contre la violence lors de manifestations sportives (ci-après: le concordat), dont le texte suit la présente loi.
 
-559.7
-c) obligation de dénoncer à l’autorité administrative compétente les
-personnes qui ont pris part de façon avérée, à l’intérieur ou à proximité
-immédiate des endroits précités, à des actes de violence dirigés contre
-des personnes ou des objets.
-3 La Police cantonale saisit le matériel qui peut servir à commettre des actes
-de violence contre des personnes ou des objets dans les stades, les
-patinoires, les salles de sport, aux alentours de ces endroits ainsi que sur le
-trajet menant à ceux-ci. Le Conseil d’Etat précise la procédure et règle la
-destruction du matériel ainsi séquestré.
-4 Le préfet est compétent pour décider de l’interdiction préventive d’une
-manifestation sportive à risque et pour vérifier si la garde à vue est
-conforme à la loi (cf. art. 8 al. 5 du concordat).
-Art. 3
-La loi du 15 novembre 1990 sur la Police cantonale (LPol ; RSF 551.1) est
-modifiée comme il suit :
-…
-Art. 4
-1 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi. 1)
-2 La présente loi est soumise au referendum législatif. Elle n’est pas
-soumise au referendum financier.
-1) Date d’entrée en vigueur : 1er janvier 2010 (ACE 27.10.2009).
+###### Art. 2
 
-2
+<sup>1</sup> Le Conseil d'Etat édicte les dispositions nécessaires à l'exécution du concordat.
+
+<sup>2</sup> Il édicte les dispositions appropriées pour prévenir la violence lors de manifestations sportives, en particulier concernant les autorisations de match (art. 3a al. 1 du concordat).
+
+<sup>3</sup> La Police cantonale saisit le matériel qui peut servir à commettre des actes de violence contre des personnes ou des objets dans les stades, les patinoires, les salles de sport, aux alentours de ces endroits ainsi que sur le trajet menant à ceux-ci. Le Conseil d'Etat précise la procédure et règle la destruction du matériel ainsi séquestré.
+
+<sup>4</sup> Le préfet est compétent pour octroyer les autorisations de match et en fixer les conditions, pour décider de l'interdiction préventive d'une manifestation sportive à risque et pour vérifier si la garde à vue est conforme à la loi.
+
+<sup>5</sup> La législation sur la Police cantonale fixe les frais qui peuvent être perçus auprès des organisateurs de manifestations sportives pour le service d'ordre et de protection engagé à l'occasion de manifestations sportives à risque.
+
+###### Art. 3
+
+<sup>1</sup> La loi du 15 novembre 1990 sur la Police cantonale (LPol; RSF 551.1) est modifiée comme il suit:
+
+...
+
+###### Art. 4
+
+<sup>1</sup> Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.[^1]
+
+<sup>2</sup> La présente loi est soumise au referendum législatif. Elle n'est pas soumise au referendum financier.
+
+2009_098
+
+# Tableau des modifications – Par date d'adoption
+
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 11.09.2009 | Acte | acte de base | 01.01.2010 | 2009_098 |
+| 12.12.2003 | Art. 2 | modifié | 01.04.2014 | 2013_130 |
+
+# Tableau des modifications – Par article
+
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 11.09.2009 | 01.01.2010 | 2009_098 |
+| Art. 2 | modifié | 12.12.2003 | 01.04.2014 | 2013_130 |
+
+[^1]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 2010 (ACE 27.10.2009).
