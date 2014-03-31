@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 4 05.01"
 title: "Règlement d’exécution de la loi générale sur le logement et la protection des locataires"
 lang: "fr"
-version: "2013-04-01"
-source: "https://www.lexfind.ch/tolv/176425/fr"
+version: "2014-04-01"
+source: "https://www.lexfind.ch/tolv/176426/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31509"
 format: "pdf"
 ---
@@ -384,19 +384,25 @@ Période de prise en compte
 2 Il est exclusivement tenu compte de la fortune déterminée par l'administration fiscale cantonale lors de la taxation
 effectuée par ce service l'année précédente.
 
+Art. 9B(33) Prise en compte du revenu
+Sont pris en considération, dans le revenu déterminant défini à l'article 31C, alinéa 1, lettre a, de la loi, le revenu déterminant
+du titulaire du bail additionné à celui des autres personnes majeures occupant le logement, dont à déduire une somme de
+10 000 F pour la première personne, de 7 500 F pour la deuxième personne et de 5 000 F par personne dès la troisième
+personne occupant le logement.
 Art. 10 Justificatifs
 1 Il appartient au locataire de justifier à première réquisition qu’il remplit les conditions lui permettant d’occuper un logement
 dans un immeuble soumis à la loi.
 2 En particulier, le locataire et toutes les personnes occupant le logement doivent remettre au service compétent avant la
-
 signature du bail une déclaration écrite :
+
 a) autorisant l’administration fiscale à communiquer en tout temps aux services compétents le montant de leur revenu
 et de leur fortune tels qu’ils ressortent du dossier fiscal;
 b) certifiant qu’ils ne sont titulaires d’aucun bail pour un logement situé dans le canton, autre que celui de leur domicile
 principal.(14)
-3 Lorsqu’un locataire, après en avoir été dûment requis, refuse ou omet de justifier qu’il remplit l’une ou l’autre des
-conditions, celle-ci est réputée n’être pas remplie et le bail peut être résilié.
 
+3 Lorsqu’un locataire, après en avoir été dûment requis, refuse ou omet de justifier qu’il remplit l’une ou l’autre des
+
+conditions, celle-ci est réputée n’être pas remplie et le bail peut être résilié.
 4 Lorsque le nombre d’habitants du logement n’est pas justifié par le locataire, les conditions de la sous-occupation sont
 
 réputées remplies.
@@ -474,7 +480,6 @@ maximum de la subvention personnalisée lorsque le pourcentage visé à l’alin
 règlement.
 
 Art. 20B(10) Montant de la subvention personnalisée
-
 1 (14)
 2 La subvention personnalisée n’est pas versée lorsque son montant annuel n’atteint pas 300 F par pièce.(29)
 Art. 20C(10) Décision
@@ -546,10 +551,9 @@ Tableau des taux d’effort pour l’allocation
 Nombre de personnes occupant le logement
 
 Grandeur du logement en nombre de pièces
-1,5
 
+1,5
 1 pers.
-2 pers.
 
 2
 
@@ -561,10 +565,13 @@ Grandeur du logement en nombre de pièces
 
 4
 
-23,4% 26,0% 28,6% 28,6%
-23,4% 23,4% 26,0% 28,6% 28,6%
-
 4,5
+
+23,4% 26,0% 28,6% 28,6%
+
+2 pers.
+
+23,4% 23,4% 26,0% 28,6% 28,6%
 
 3 pers.
 
@@ -661,6 +668,7 @@ réception du dossier complet.
 
 Art. 27 Attestation
 Sur demande, le service compétent établit une attestation indiquant le montant de l’allocation auquel le demandeur peut
+
 prétendre.
 Art. 28 Période d’application et versement
 1 La période d’application s’étend du 1er avril au 31 mars de l’année suivante.
@@ -743,6 +751,7 @@ Art. 34D(31) Taux d'effort pour les prêts à terme consentis aux coopérateurs
 1 L'acquisition des parts sociales représente une charge manifestement trop lourde au sens de l'article 39E de la loi, lorsque
 
 le taux d'effort effectif du groupe de personnes désirant occuper le logement est supérieur de plus de 30% aux taux d'effort
+
 fixés à l'article 30 de la loi, soit :
 a) pour une occupation d’une pièce de plus que le nombre de personnes
 
@@ -857,12 +866,12 @@ Art. 36 Procédure de demande d’homologation des logements(13)
 1 Le locataire d’un immeuble non soumis à la loi doit joindre à sa demande d’allocation :
 a) une copie du bail et de ses annexes;
 b) tous documents indiquant le montant du loyer actuel;
+
 c) un descriptif sommaire du logement, comportant notamment le nombre de pièces et la surface de celui-ci;
 d) tous les autres documents utiles, sur demande du service compétent.
 Visite du logement
 
 2 Le locataire doit laisser visiter le logement, sur simple demande du service compétent, qui effectue la visite.
-
 Art. 37(15) Décision d’homologation
 1 En cas d'homologation du logement, le service compétent procède à l'examen de la demande d'allocation, conformément
 à la section 4 du chapitre II.
@@ -934,11 +943,11 @@ Il doit être stipulé dans la convention de cautionnement :
 a) que le créancier doit veiller à la sauvegarde des intérêts de l’Etat, caution simple, comme s’il s’agissait de ses
 propres intérêts;
 b) que le créancier s’engage à aviser l’Etat de tout retard dans le paiement par le débiteur des intérêts et de
+
 l’amortissement;
 c) qu’aucune modification aux conditions de la convention de prêt hypothécaire ne peut intervenir sans l’assentiment
 préalable de l’Etat et qu’en cas de transfert de propriété de l’immeuble hypothéqué, l’Etat et le créancier doivent
 préalablement donner leur accord, le tout à peine d’exigibilité du prêt;
-
 d) que l’Etat ne peut être recherché qu’après la réalisation du gage par le créancier et toutes poursuites exercées
 préalablement contre le débiteur même si le débiteur a été déclaré en faillite ou a obtenu un sursis concordataire;
 e) que l’Etat n’est tenu, dans la limite du montant total maximum, que des sommes effectivement dues en capital,
@@ -1010,6 +1019,7 @@ frais d’entretien prévues à l’article 3, alinéa 5;
 Baux
 
 b) la défense qui lui est faite de louer des appartements, studios, chambres individuelles et locaux à des conditions
+
 contraires à la loi, au présent règlement et aux décisions de l’autorité compétente ou à des personnes ne remplissant
 pas ou plus les conditions légales et réglementaires;
 c) (13)
@@ -1095,7 +1105,6 @@ conditions ou des dispositions légales et réglementaires.
 Art. 70 Nature
 L’accord de principe est strictement personnel et incessible.
 Art. 71 Examen intermédiaire
-
 L’Etat peut faire examiner par un ou plusieurs agents ou mandataires de son choix, pendant la durée de l’accord de principe,
 le développement des travaux de construction et d’équipement.
 Art. 72 Cautionnement des crédits de construction – Naissance
@@ -1175,6 +1184,7 @@ Art. 79 Octroi des prestations
 1 La subvention, l'exonération fiscale de l'impôt immobilier complémentaire et le taux d'imposition réduit prennent naissance
 dans les termes et délais fixés par la décision définitive du département.(25)
 2 Les prêts consentis par l’Etat sont versés au requérant contre remise de garanties hypothécaires.
+
 3 Le cautionnement de l’Etat devient effectif dès la signature de la convention de cautionnement.
 
 4 Les actes de prêts hypothécaires fournis ou cautionnés par l'Etat, y compris les conventions de cautionnement, doivent
@@ -1250,11 +1260,11 @@ c) le règlement concernant les comptes de chauffage et d’eau chaude, du 29 ma
 Art. 87 Entrée en vigueur
 
 Le présent règlement entre en vigueur le 1er octobre 1992.
+
 Art. 88 Dispositions transitoires
 Le présent règlement est applicable aux immeubles admis au bénéfice de la loi du 28 juin 1974 ainsi que l’une des lois
 abrogées en application de l’article 33 de ladite loi, sous réserve des dispositions particulières fixées par le Conseil d’Etat pour
 chacun de ces immeubles.
-
 Art. 89(13) Dispositions transitoires de la modification du 20 décembre 2000 portant sur les conditions relatives
 aux locataires
 1 Pour les locataires bénéficiant le 31 mars 2001 d’une surtaxe réduite en application des dispositions des articles 13 et 20,
@@ -3058,3 +3068,9 @@ a. : 9/4, 9/6, 22/1c, 22/1d, 22/1f
 05.02.2014
 
 01.04.2013
+
+33. n. : 9B
+
+05.03.2014
+
+01.04.2014
