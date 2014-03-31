@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 25"
 title: "Loi relative au Laboratoire d’horlogerie et de microtechnique de Genève"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/177699/fr"
+version: "2014-04-01"
+source: "https://www.lexfind.ch/tolv/177700/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31628"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ vu les statuts de l'Association pour le contrôle officiel suisse des chronomèt
 vu la convention de collaboration entre les autorités de tutelle des Bureaux officiels de contrôle des chronomètres de Bienne, Genève et Le Locle, d'une part, et l'Association pour le
 contrôle officiel suisse des chronomètres, entrée en vigueur le 1er janvier 2008, d'autre part;
 vu la loi sur l'instruction publique, du 6 novembre 1940, en particulier ses articles 44A et 44B;
-vu la loi cantonale sur les Hautes écoles spécialisées, du 19 mars 1998, en particulier son article 29,
+vu la loi sur la Haute école spécialisée de Suisse occidentale – Genève, du 29 août 2013 (2),
 décrète ce qui suit :
 Art. 1 But
 Afin de répondre aux besoins avérés depuis 1886 de certification de haute qualité en horlogerie, de bienfacture, de marche régulière et durable et de certificats d'origine, d'une part, de
@@ -45,11 +45,11 @@ c) l'unité de compétence chargée :
 3° de se doter d'accréditations auprès d'instances indépendantes et reconnues en fonction de l'évolution de la demande et de ses activités.
 2 En outre, le Laboratoire est chargé d'assurer et de promouvoir ses activités.
 Art. 3 Statut juridique
-1 Le Laboratoire est constitué en une fondation de droit privé.
+1 Le Laboratoire estconstitué en une fondation de droit privé.
 2 Le conseil de fondation compte 9 membres désignés par le Conseil d'Etat, dont :
 a) 3 représentants proposés par le département de l'instruction publique, de la culture et du sport (1), dont au moins 1 proposé par l'école d'horlogerie du centre de formation
 professionnelle technique et 1 proposé par la Haute école de Genève;
-b) 2 représentants proposés par le département des affaires régionales, de l'économie et de la santé (1);
+b) 2 représentants proposés par le département des affaires régionales, de l’économie et de la santé (1);
 c) 1 représentant proposé par le département des finances;
 d) 3 représentants des milieux horlogers genevois proposés par l'Union des fabricants d'horlogerie de Genève, Vaud et Valais.
 3 Le siège est dans le canton de Genève.
@@ -94,8 +94,8 @@ Art. 11 Budget et financement
 Art. 12 Transfert de ressources
 1 Les membres du personnel affectés au Bureau officiel sont transférés à la fondation avec les droits et obligations liés à leur ancien statut.
 2 Le capital de dotation de la fondation est fourni par l'Etat de Genève. Il est constitué par le capital du Bureau officiel de Genève disponible après répartition selon le bilan arrêté au 31
-décembre 2007.
 
+décembre 2007.
 Art. 13 Exécution
 Le département de l'instruction publique, de la culture et du sport (1) est chargé de l'exécution de la présente loi.
 Art. 14 Clause abrogatoire
@@ -120,8 +120,11 @@ Entrée en vigueur
 15.06.2009
 
 18.05.2010
+01.04.2014
 
 18.05.2010
+01.04.2014
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3/2a, 3/2b, 3/4, 13)
+2. n.t. : rectification selon 7C/1, B 2 05 (4°cons.)
