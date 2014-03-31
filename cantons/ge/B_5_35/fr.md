@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 35"
 title: "Loi concernant un pont-retraite en faveur du personnel assuré par la Caisse de prévoyance des fonctionnaires de police et de la prison"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/179921/fr"
+version: "2014-04-01"
+source: "https://www.lexfind.ch/tolv/179922/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31879"
 format: "pdf"
 ---
@@ -56,8 +56,8 @@ retraite différée.
 Art. 6 Activité au sein de l'Etat
 Les bénéficiaires d'une rente de pont-retraite ne peuvent plus occuper de fonction permanente au sein de l'Etat ou d'une institution dont les rapports de service sont régis directement et
 obligatoirement, ou indirectement par renvoi d'une autre loi, par la loi générale relative au personnel de l'administration cantonale, du pouvoir judiciaire et des établissements publics
-médicaux, du 4 décembre 1997, la loi sur l'instruction publique, du 6 novembre 1940, la loi sur l'université, du 13 juin 2008, ou la loi cantonale sur les Hautes écoles spécialisées, du
-19 mars 1998.
+médicaux, du 4 décembre 1997, la loi sur l'instruction publique, du 6 novembre 1940, la loi sur l'université, du 13 juin 2008, ou la loi sur la Haute école spécialisée de Suisse
+occidentale – Genève, du 29 août 2013(2).
 Art. 7 Cumul et surassurance
 1 L'Etat peut réduire la rente de pont-retraite, mais au maximum à concurrence de ses ⅔, lorsque son cumul à d'autres revenus à prendre en compte excède le 100% du dernier
 traitement brut indexé pour une activité à 100%.
@@ -92,6 +92,7 @@ financement structurel de la Caisse, rémunérée à 2,50%.(1)
 annuelles de l’employeur doit toutefois être au moins égale à la somme des cotisations annuelles payées par les assurés à la Caisse.(1)
 3 Le montant libéré par la réduction de la cotisation de l’Etat à la Caisse est affecté au financement de la rente de pont-retraite.
 4 En cas d’excédent au niveau du capital libéré, le solde reste acquis au bénéficiaire du pont sous forme de capital retraite.
+
 5 Dès l’épuisement de la provision pour financement structurel, la cotisation de l’Etat est à nouveau portée au niveau défini par les statuts de la Caisse.
 
 Chapitre IV Capitaux libérés en faveur des collaborateurs ne bénéficiant pas
@@ -127,8 +128,11 @@ fonctionnaires de police et de la prison
 01.01.2011
 
 04.10.2013
+01.04.2014
 
 01.01.2014
+01.04.2014
 
 Modifications :
 1. n.t. : 12/1, 12/2
+2. n.t. : rectification selon 7C/1, B 2 05 (6)
