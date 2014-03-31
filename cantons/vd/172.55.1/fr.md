@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "172.55.1"
 title: "RÈGLEMENT fixant les émoluments en matière administrative"
 lang: "fr"
-version: "2013-10-01"
-source: "https://www.lexfind.ch/tolv/103732/fr"
+version: "2014-04-01"
+source: "https://www.lexfind.ch/tolv/103738/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19961"
 format: "pdf"
 ---
 
-Adopté le 08.01.2001, entrée en vigueur le 01.01.2001 - Etat au 01.10.2013 (en vigueur)
+Adopté le 08.01.2001, entrée en vigueur le 01.01.2001 - Etat au 01.04.2014 (en vigueur)
 
 RÈGLEMENT
 fixant les émoluments en matière administrative
@@ -362,12 +362,12 @@ Administration : procédure et émoluments
 
 Chapitre III
 
-Département des institutions et des relations extérieures
+Département des institutions et de la sécurité32
 
-Art. 3 1, 2, 10, 20, 26
+Art. 3 1, 2, 10, 20, 26, 32
 1
 
-Le Département des institutions et des relations extérieures perçoit les émoluments suivants :
+Le Département des institutions et de la sécurité perçoit les émoluments suivants :
 A. Décisions du Conseil d'Etat
 1. Autorisation d'acquérir des immeubles ou des droits réels immobiliers Fr. 65.- à Fr. 1500.accordés à des personnes morales étrangères au canton ou à des
 fondations ayant leur siège hors du canton
@@ -481,8 +481,7 @@ Liquidation totale (y compris examen du plan de
 Fr. 330.- à Fr. 5500.répartition), dissolution, fusion, transfert de patrimoine (en
 fonction des fonds libres transférés ou concernés)
 e)
-Inscription, modification ou radiation d'une mention au
-Fr. 330.- à Fr. 1000.registre de la prévoyance professionnelle
+Inscription, modification ou radiation d'une mention au Fr. 330.- à Fr. 1000.registre de la prévoyance professionnelle
 f)
 Mesures propres à éliminer les insuffisances constatées et Fr. 1'000.-à Fr. 4000.les frais qui lui sont liés
 g)
@@ -515,11 +514,14 @@ le temps requis)
 o)
 Frais liés à des demandes de renseignements, de liste de Fr. 50.- à Fr. 500.-
 
+172.55.1
+
 Administration : procédure et émoluments
 
 fondations ou de copies de pièces
+36. Formules officielles agréées en matière de droit du bail à loyer :
 
-172.55.1
+Fr. 200.-
 
 172.55.1
 Chapitre IV
@@ -990,7 +992,7 @@ Art. 18
 Les départements sont chargés de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2001.
 
 en vigueur
-Etat au 01.10.2013
+Etat au 01.04.2014
 
 Tableau des modifications ( RE-Adm )
 
@@ -1864,10 +1866,42 @@ Art.
 Alinéa(s)
 1 ch.1a
 
+172.55.1-32
+
 En vigueur le
+
+modif. en
 
 Etat
 Abrogation
+
+(RA/FAO 04.04.2014)
+
+historique
+
+ev le 01.04.2014
+
+(RA/FAO 04.04.2014)
+
+bloc le 26.03.2014
+Actes liés
+Art.
+C3
+
+Alinéa(s)
+
+3
+
+1 ch.36
+
+En vigueur le
+
+Etat
+Modification
+
+historique
+
+Introduction
 
 historique
 
