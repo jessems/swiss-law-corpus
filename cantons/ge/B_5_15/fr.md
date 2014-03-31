@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15"
 title: "Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/175947/fr"
+version: "2014-04-01"
+source: "https://www.lexfind.ch/tolv/175948/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31466"
 format: "pdf"
 ---
@@ -29,7 +29,8 @@ Art. 1 (35) Champ d’application
 1 La présente loi concerne la rémunération des membres du personnel de l’Etat de Genève, y compris :
 a) le personnel du pouvoir judiciaire;
 b) le personnel des établissements publics médicaux;
-c) les fonctions qui relèvent de la loi sur l'instruction publique, du 6 novembre 1940, et de la loi sur l'université, du 13 juin 2008;
+c) les fonctions qui relèvent de la loi sur l’instruction publique, du 6 novembre 1940, de la loi sur l’université, du 13 juin 2008, et de la loi sur la Haute école spécialisée de Suisse
+occidentale – Genève, du 29 août 2013;(40)
 d) les fonctionnaires de police, sous réserve des dispositions particulières de la loi sur la police, du 26 octobre 1957;
 e) les fonctionnaires de la prison, sous réserve des dispositions particulières de la loi sur l’organisation et le personnel de la prison, du 21 juin 1984.
 2 Sont également soumis à une réglementation spéciale édictée par le Conseil d'Etat les salaires des auxiliaires, des stagiaires et des apprentis.
@@ -574,12 +575,6 @@ Position
 
 Classe
 
-Augmentations
-
-Pos.
-1 à 3 et
-12 à 22
-
 28
 
 29
@@ -592,6 +587,13 @@ Pos.
 
 33
 
+Pos.
+1 à 3 et
+Augmentations 12 à 22
+annuelles
+Pos.
+4 à 11
+
 1'460
 
 1'525
@@ -603,11 +605,6 @@ Pos.
 1'740
 
 1'819
-
-annuelles
-
-Pos.
-4 à 11
 
 3'867
 
@@ -772,11 +769,11 @@ Rémunérations complémentaires
 
 2 En dehors du traitement fixé en conformité de la présente loi, aucun membre du personnel ne peut, pour des travaux spéciaux ou supplémentaires, toucher de remises, de casuels
 ou d’indemnités quelconques, sans que ceux-ci soient fixés par l’autorité ou l’organe de nomination ou d’engagement.
-3 Les rémunérations complémentaires doivent être prévues au budget et figurer dans les états financiers de l'exercice écoulé. (41)
+3 Les rémunérations complémentaires doivent être prévues au budget et figurer dans les états financiers de l'exercice écoulé. (42)
 Art. 10(2) Droit au traitement
+
 1 Le droit au traitement prend naissance le jour de l’entrée en fonctions et s’éteint le jour de la cessation des rapports de service.
 2 Le traitement est payé en 13 mensualités égales. (29)
-
 Art. 11(7) Traitement initial
 1 Durant une période probatoire, le traitement initial peut se situer au-dessous de celui fixé pour la fonction.
 2 L’autorité ou l’organe d’engagement ou de nomination fixe la durée de la période probatoire. Il détermine également le traitement initial en tenant compte, notamment, de l’âge de la
@@ -865,7 +862,6 @@ Art. 19(29)
 
 Chapitre III Autres prestations
 Art. 20(2) Gratification pour années de service
-
 1 Les membres du personnel reçoivent, après 25 ans de service, une gratification de 2 000 F. Une nouvelle gratification de 2 000 F leur est versée après 30 ans de service. (13)
 2 Les années de service sont comptées conformément aux dispositions de l’article 17.
 3 Au 1 er janvier 1990, tous les membres du personnel qui ont plus de 25 ans de service reçoivent une gratification de 2 000 F. (13)
@@ -875,7 +871,7 @@ allocations familiales, du 1er mars 1996.
 Art. 22(26) Prestations aux survivants
 Lors du décès de membres du personnel, leur conjoint ou partenaire enregistré survivant, leurs enfants mineurs ou, à défaut, toute personne qui constituait pour eux une charge légale
 complète de famille, reçoivent une allocation globale égale à 3 mois du dernier traitement du défunt, en sus de celui du mois courant.
-Art. 23(40) Traitement doublé lors de la mise à la retraite
+Art. 23(41) Traitement doublé lors de la mise à la retraite
 1 Lors de leur mise à la retraite, et après au moins 10 ans d’activité au sein de l’administration, les membres du personnel reçoivent leur dernier traitement mensuel doublé.
 2 Le dernier traitement des membres du personnel qui touchent une rente-pont AVS n’est pas doublé.
 Art. 23A(29) Cadres supérieurs
@@ -924,7 +920,9 @@ b) les maîtres principaux chargés d’un groupe de classes;
 c) les doyens des écoles ou sections d’école,
 ainsi que les maîtresses et maîtres chargés de toute autre activité spéciale.
 
-Titre V(2) Corps enseignant universitaire
+Titre V(40) Corps enseignant universitaire
+et de la Haute école spécialisée de
+Suisse occidentale – Genève
 Art. 38(28)
 Art. 39(28) Compétences du Conseil d’Etat et de l’université
 1 L’université fixe dans le règlement sur le personnel le traitement du corps professoral et du corps des collaboratrices et collaborateurs de l’enseignement et de la recherche.
@@ -934,12 +932,19 @@ universitaires.
 membres de la communauté universitaire qui assument des responsabilités particulières; nul ne peut cumuler 2 indemnités.
 4 Le Conseil d’Etat peut autoriser, sur dérogation et dans l’intérêt de l’enseignement et de la recherche, le rectorat à dépasser le traitement maximum pour la fonction afin de s’assurer
 ou de conserver la collaboration d’une professeure éminente ou d’un professeur éminent.
-[Art. 40, 41] (28)
+Art. 40(40) Compétences du Conseil d’Etat et de la Haute école spécialisée de Suisse occidentale – Genève
+
+1 La Haute école spécialisée de Suisse occidentale – Genève fixe dans le règlement interne sur le personnel le traitement des enseignantes et enseignants et des collaboratrices et
+collaborateurs de l’enseignement et de la recherche.
+2 La Haute école spécialisée de Suisse occidentale – Genève fixe, dans le règlement interne sur le personnel et selon l’importance des responsabilités assumées, les indemnités
+annuelles allouées aux membres du personnel qui assument des responsabilités particulières; nul ne peut cumuler 2 indemnités.
+3 Le Conseil d’Etat peut autoriser, sur dérogation et dans l’intérêt de l’enseignement et de la recherche, le conseil de direction à dépasser le traitement maximum pour la fonction afin
+de s’assurer ou de conserver la collaboration d’une enseignante éminente ou d’un enseignant éminent.
+Art. 41(28)
 
 Titre VI(2) Dispositions finales et transitoires
 Art. 42(18)
 Art. 43(2) Règlements d’application
-
 Le Conseil d’Etat prend, par voie de règlements, les dispositions d’exécution de la présente loi.
 Art. 44(2) Clause abrogatoire
 1 La loi accordant diverses prestations aux magistrats, au personnel de l’Etat, ainsi qu’au personnel des établissements hospitaliers, du 7 juin 1968, est abrogée.
@@ -1060,6 +1065,7 @@ vigueur
 18.03.2011
 23.06.2011
 14.09.2012
+29.08.2013
 03.10.2013
 04.10.2013
 
@@ -1073,6 +1079,7 @@ vigueur
 17.05.2011
 01.07.2011
 23.03.2013
+01.04.2014
 01.01.2014
 01.01.2014
 
@@ -1128,5 +1135,6 @@ a. : 17/4, 19
 37. n.t. : 16/1
 38. n.t. : 24/1
 39. a. : 14A, 46/4
-40. n.t. : 23
-41. n.t. : 9/3
+40. n. : 40; n.t. : 1/1c, titre V
+41. n.t. : 23
+42. n.t. : 9/3
