@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "711.1"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2013-03-01"
-source: "https://www.lexfind.ch/tolv/75724/de"
+version: "2014-04-01"
+source: "https://www.lexfind.ch/tolv/75727/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15094"
 format: "pdf"
 ---
 
 711.1
 Planungs- und Baugesetz*
-Vom 3. Dezember 1978 (Stand 1. März 2013)
+Vom 3. Dezember 1978 (Stand 1. April 2014)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 73, 118 und 119 der Kantonsverfassung vom 8. Juni
@@ -159,10 +159,10 @@ b)
 die kantonalen und regionalen Interessen;
 c)
 eine zweckmässige Abstimmung mit der Planung der Nachbargemeinden.
-§ 9bis* Digitale Grundlagen
-1
-Der Regierungsrat regelt durch Verordnung den elektronischen Austausch von Plänen und Planungsgrundlagen zwischen den Gemeinden und
-dem Kanton.
+§ 9bis*
+
+…
+
 § 10
 2. Zeitliche Durchführung
 1
@@ -179,14 +179,12 @@ a) Fristansetzung und vorläufige Massnahmen
 Der Regierungsrat kann nach Anhören der Einwohnergemeinde:
 a)
 ihr für den Erlass und die Änderung von Nutzungsplänen angemessene Fristen ansetzen;
+b)
+bis zum Inkrafttreten der neuen oder geänderten Nutzungspläne
+wenn nötig Planungszonen (§§ 23 und 71) festlegen oder das Siedlungsgebiet und die Bauzone vorläufig abgrenzen.
 3
 
 711.1
-b)
-
-bis zum Inkrafttreten der neuen oder geänderten Nutzungspläne
-wenn nötig Planungszonen (§§ 23 und 71) festlegen oder das Sied lungsgebiet und die Bauzone vorläufig abgrenzen.
-
 § 12
 b) Ersatzvornahme
 1
@@ -242,6 +240,12 @@ wurden. Der Regierungsrat bezeichnet die einspracheberechtigten Organisationen.*
 3
 Der Gemeinderat entscheidet über die Einsprachen und beschliesst über
 den Plan.*
+§ 17
+c) Beschwerden
+1
+Gegen Entscheide des Gemeinderates kann innert 10 Tagen beim Regierungsrat Beschwerde geführt werden.
+2
+…*
 
 1)
 
@@ -250,12 +254,6 @@ den Plan.*
 Im ganzen Erlass neue Departementsbezeichnung ab 1. August 2000.
 
 711.1
-§ 17
-c) Beschwerden
-1
-Gegen Entscheide des Gemeinderates kann innert 10 Tagen beim Regierungsrat Beschwerde geführt werden.
-2
-…*
 § 18
 d) Genehmigung
 1
@@ -307,12 +305,12 @@ kann innert 10 Tagen beim Regierungsrat Beschwerde geführt werden.*
 Die Planungszonen dürfen für 3 Jahre, ausnahmsweise für höchstens 5
 Jahre verfügt werden.*
 5
-
-711.1
 Die Planungszonen werden mit der Publikation der Auflage wirksam. Sie
 können von jedermann eingesehen werden.
+
 5
 
+711.1
 § 24* C. Zonenplan, Inhalt
 1
 Der Zonenplan legt Art und Ausmass der zulässigen Nutzung des Bodens
@@ -343,7 +341,8 @@ abzustimmen.*
 § 26bis* Vertragliche Bauverpflichtung
 1
 Der Gemeinderat kann die Zuweisung von Land zur Bauzone im Rahmen
-von § 4 von der vertraglichen Zusicherung der Eigentümerin oder des Eigentümers abhängig machen, das Land innert 5 bis 10 Jahren zu überbauen.
+von § 4 von der vertraglichen Zusicherung der Eigentümerin oder des
+Eigentümers abhängig machen, das Land innert 5 bis 10 Jahren zu überbauen.
 2
 Der Vertrag regelt den Fristenlauf und kann vorsehen, dass bei Nichteinhaltung der Bauverpflichtung das Land durch Feststellungsverfügung des
 Gemeinderates als ausgezont gilt.
@@ -446,7 +445,8 @@ In den Zonen für öffentliche Bauten und Anlagen dürfen nur öffentliche
 und öffentlichen Zwecken dienende Bauten erstellt werden.
 2
 Das Gebiet soll vom Gemeinwesen, für das es bestimmt ist, gütlich oder
-auf dem Weg der Enteignung erworben werden. Andernfalls kann der Eigentümer nach Ablauf einer von ihm angesetzten Frist von 5 Jahren verlangen, dass sein Grundstück einer andern Zone zugeteilt wird. Bei einer
+auf dem Weg der Enteignung erworben werden. Andernfalls kann der
+Eigentümer nach Ablauf einer von ihm angesetzten Frist von 5 Jahren verlangen, dass sein Grundstück einer andern Zone zugeteilt wird. Bei einer
 solchen Änderung des Zonenplanes ist für das wegfallende Gebiet angemessener Ersatz zu schaffen.
 3
 Im Zonenplan können Zonen für öffentliche Bauten und Anlagen der Abtretungspflicht im Sinne von § 42 unterstellt werden. In diesem Fall gilt un ter Vorbehalt der Bestimmungen über die materielle Enteignung § 41 sinngemäss.
@@ -488,8 +488,8 @@ a) Inhalt
 1
 Die Einwohnergemeinden sollen namentlich folgende Gebiete als Schutzzonen ausscheiden:
 a)
-Ortsbilder, historische Stätten sowie Natur- und Kulturdenkmäler
-mit ihrer Umgebung;
+Ortsbilder, historische Stätten sowie Natur- und Kulturdenkmäler mit
+ihrer Umgebung;
 b)
 Gebiete von besonderer Schönheit und Eigenart;
 c)
@@ -503,8 +503,9 @@ Als Schutzzonen können ferner Freihaltegebiete ausgeschieden werden.
 Sie gliedern grössere Siedlungsgebiete und trennen Wohn- und Industriegebiete, Quartiere und Ortschaften.
 § 37* Rechtswirkungen
 1
-Die mit den Schutzzonen verbundenen Enteignungsrechte und Eigentumsbeschränkungen sind zu bezeichnen, soweit sie sich nicht aus der
-kantonalen und eidgenössischen Gesetzgebung ergeben.
+Die mit den Schutzzonen verbundenen Enteignungsrechte und
+Eigentumsbeschränkungen sind zu bezeichnen, soweit sie sich nicht aus
+der kantonalen und eidgenössischen Gesetzgebung ergeben.
 § 37bis* Landwirtschaftszonen
 1
 Die Landwirtschaftszone umfasst Land, das
@@ -521,17 +522,15 @@ Landwirtschaftsbetriebes dauernd erhalten werden soll
 Innerhalb der Landwirtschaftszone sind die Fruchtfolgeflächen nach
 Massgabe des Richtplans und des Bundesrechts auszuweisen.
 3
-Die Gemeinden können bei ausgewiesenem Bedarf im Rahmen eines Gestaltungsplans und aufgrund des kantonalen Richtplans spezielle Landwirtschaftszonen ausscheiden. In dieser sind auch Bauten und Anlagen zulässig, welche über die innere Aufstockung hinausgehen und der boden-unabhängigen Produktion von verwertbaren Erzeugnissen aus Tierhaltung
-und Pflanzenbau dienen. Im Gestaltungsplan sind allfällige Ausgleichs- und
-Ersatzmassnahmen nach dem eidgenössischen Natur- und Heimatschutzgesetz festzulegen.
+Die Gemeinden können bei ausgewiesenem Bedarf im Rahmen eines Gestaltungsplans und aufgrund des kantonalen Richtplans spezielle Landwirtschaftszonen ausscheiden. In dieser sind auch Bauten und Anlagen zulässig, welche über die innere Aufstockung hinausgehen und der boden-unabhängigen Produktion von verwertbaren Erzeugnissen aus Tierhaltung und Pflanzenbau dienen. Im Gestaltungsplan sind allfällige Ausgleichs- und Ersatzmassnahmen nach dem eidgenössischen Natur- und Heimatschutzgesetz festzulegen.
 9
 
 711.1
 § 37ter* …
 § 37quater* Waldgebiet
 1
-Die Gesamtpläne nach § 24 Absatz 3 erzeigen als Waldgebiet das gesamte Waldareal, das durch die eidgenössische und kantonale Gesetzgebung
-umschrieben und geschützt ist.
+Die Gesamtpläne nach § 24 Absatz 3 erzeigen als Waldgebiet das gesamte
+Waldareal, das durch die eidgenössische und kantonale Gesetzgebung umschrieben und geschützt ist.
 2
 Die zulässige Nutzung richtet sich nach der eidgenössischen und kantonalen Forstgesetzgebung.
 § 38*
@@ -539,10 +538,11 @@ Die zulässige Nutzung richtet sich nach der eidgenössischen und kantonalen For
 Bauten ausserhalb der Bauzone
 a) Wohnbauten und geschützte Bauten
 1
-Früher landwirtschaftlich genutzte, in ihrer Substanz erhaltene Wohnbauten dürfen als Wohnbauten umgenutzt, erneuert und geändert werden. Die Erweiterung der Wohnfläche im bestehenden Volumen von
-Wohnhaus und angebautem Ökonomieteil ist möglich, soweit dies das
-Bundesrecht zulässt. Vorbehalten bleiben Tatbestände, wo die Zonenwidrigkeit durch Änderung des Gesetzes oder eines Nutzungsplans entstanden
-ist.
+Früher landwirtschaftlich genutzte, in ihrer Substanz erhaltene Wohnbauten dürfen als Wohnbauten umgenutzt, erneuert und geändert werden.
+Die Erweiterung der Wohnfläche im bestehenden Volumen von Wohnhaus
+und angebautem Ökonomieteil ist möglich, soweit dies das Bundesrecht
+zulässt. Vorbehalten bleiben Tatbestände, wo die Zonenwidrigkeit durch
+Änderung des Gesetzes oder eines Nutzungsplans entstanden ist.
 2
 Die Zweckänderung geschützter Bauten (§ 122) ist unter den Voraussetzungen des Bundesrechts zulässig, sofern deren dauernde Erhaltung nicht
 anders sichergestellt werden kann.
@@ -577,6 +577,7 @@ c)
 Versorgungs- und Gewässerschutzanlagen;
 d)
 Einteilung in Anlagen der Grob- und Feinerschliessung;
+
 10
 
 711.1
@@ -727,8 +728,7 @@ zur Abwasserentsorgung und zur Abfallbewirtschaftung sowie von Deponien.
 a) im allgemeinen
 1
 Die Gemeinden einer Region im Sinne von § 49 können sich zum Zwecke
-der überörtlichen Raumplanung zu privatrechtlichen Vereinen zusammenschliessen. Soweit sie Vorkehren und Anlagen nach § 49 Absatz 2
-durchführen, können sie sich als Zweckverbände im Sinne des Gemeindegesetzes organisieren.
+der überörtlichen Raumplanung zu privatrechtlichen Vereinen zusammenschliessen. Soweit sie Vorkehren und Anlagen nach § 49 Absatz 2 durchführen, können sie sich als Zweckverbände im Sinne des Gemeindegesetzes organisieren.
 § 51
 b) Interkantonale Zusammenarbeit
 1
@@ -981,13 +981,14 @@ BGS 211.1; vgl. §§ 228 ff. EG ZGB.
 17
 
 711.1
+2
+
 Bei Massnahmen von kantonaler oder regionaler Bedeutung gewährt der
 Kanton Beiträge. Die interessierten Einwohnergemeinden leisten Beiträge
 an das nach Absatz 1 kostenpflichtige Gemeinwesen. Bei Streitigkeiten
 entscheidet das Verwaltungsgericht.
 3
 Grundsätzlich soll kein Gemeinwesen dadurch, dass es die Massnahme erfordert, finanziell mehr belastet werden, als wenn es die Anordnung einem anderen Gemeinwesen überliesse.
-2
 
 3. Landumlegungen
 3.1. Güterzusammenlegung
@@ -1305,6 +1306,8 @@ Fassung vom 17. Mai 1992; GS 92, 475.
 23
 
 711.1
+2
+
 Der Gemeinderat zeigt in einem Übersichtsplan auf, welche Teile der Bauzone weitgehend überbaut und erschlossen sind, welche baureif sind und
 welche innert 5 Jahren baureif gemacht werden sollen (Erschliessungsbereich). Die Grösse des Erschliessungsbereiches hat in einem angemessenen
 Verhältnis zu jener der Bauzone zu stehen. Der Übersichtsplan ist nachzuführen.*
@@ -1325,8 +1328,6 @@ spätestens nach 15 Jahren ohne Zins zurückzuerstatten.
 7
 Erstellt die Gemeinde eine Erschliessungsanlage nicht rechtzeitig, kann sie
 vom Regierungsrat hiezu verhalten werden.
-2
-
 § 101bis*d) Öffentlichkeit und Vollzug
 1
 Der Übersichtsplan und das Erschliessungsprogramm können von jedermann eingesehen werden.
@@ -1356,13 +1357,13 @@ verfügt werden.
 24
 
 711.1
+2
+
 Die Grundeigentümer haben Erschliessungsanlagen, deren Lage durch
 einen Nutzungsplan oder durch die Baubehörde vorgeschrieben wird, zu
 dulden.
 3
 Die Belasteten sind zu entschädigen.
-2
-
 § 105* c) Übernahme durch die Gemeinde
 1
 Die Gemeinde hat in der Bauzone private Erschliessungsanlagen, die in
@@ -1413,9 +1414,9 @@ SR 711.
 25
 
 711.1
-Für die Benützung der öffentlichen Versorgungs- und Gewässerschutzanlagen haben die Gemeinden Gebühren zu erheben.
 2
 
+Für die Benützung der öffentlichen Versorgungs- und Gewässerschutzanlagen haben die Gemeinden Gebühren zu erheben.
 § 110 3. Bemessungsgrundsätze
 1
 Die Erschliessungsbeiträge sind im einzelnen Fall im Verhältnis zu den
@@ -1444,8 +1445,9 @@ Der Gemeinderat legt den Beitragsplan während 30 Tagen öffentlich auf.
 Er teilt den Grundeigentümern die Auflage und ihr Betreffnis schriftlich
 mit, wenn sie in der Schweiz wohnen und ihre Adressen bekannt sind.
 3
-Während der Auflagefrist kann gegen den Beitragsplan beim Gemeinderat Einsprache erhoben werden. Werden Einsprachen nicht gütlich erledigt, so kann gegen den Entscheid des Gemeinderates innert 10 Tagen bei
-der Kantonalen Schätzungskommission Beschwerde erhoben werden.
+Während der Auflagefrist kann gegen den Beitragsplan beim Gemeinderat Einsprache erhoben werden. Werden Einsprachen nicht gütlich erledigt,
+so kann gegen den Entscheid des Gemeinderates innert 10 Tagen bei der
+Kantonalen Schätzungskommission Beschwerde erhoben werden.
 4
 Beschwerden gegen die endgültige Belastung sind innerhalb der gleichen
 Frist direkt bei der Kantonalen Schätzungskommission einzureichen.
@@ -1473,6 +1475,8 @@ Strassengesetzes vom 24. September 2000 1) Erschliessungsbeiträge, so richtet s
 BGS 725.11.
 
 711.1
+2
+
 Kostenpflichtig sind Unternehmungen, welche den Ausbau der Kantonsstrassen durch ein Bauvorhaben unmittelbar verursachen (Änderung von
 Ein- und Ausfahrten, Einlenker, Verbreiterung der Strassenanlage usw.)
 oder - zusammen mit andern Dritten - durch ihren überdurchschnittlichen
@@ -1487,8 +1491,6 @@ Die Höhe der abgewälzten Kosten richtet sich nach dem Anteil der beitragspflic
 Zuständig für den Vollzug ist das Departement.
 6
 Der Regierungsrat erlässt eine Verordnung.
-2
-
 § 114 c) künftige Anlagen
 1
 Für künftige öffentliche Erschliessungsanlagen kann die Gemeinde Beiträge vom Zeitpunkt an erheben, da der Grundeigentümer daraus Vorteile
@@ -1552,8 +1554,7 @@ Heimatschutz.
 2
 Die Massnahmen des Naturschutzes bezwecken den Schutz von Baum-,
 Gebüsch- und Schilfbeständen, naturnahen Erholungsräumen sowie von
-Pflanzen und Tieren und ihrem natürlichen Lebensraum. Sie bestehen in
-intensiv genutzten Gebieten innerhalb und ausserhalb von Siedlungen namentlich auch in einem ökologischen Ausgleich mit Feldgehölzen, Hecken,
+Pflanzen und Tieren und ihrem natürlichen Lebensraum. Sie bestehen in intensiv genutzten Gebieten innerhalb und ausserhalb von Siedlungen namentlich auch in einem ökologischen Ausgleich mit Feldgehölzen, Hecken,
 Uferbestückung oder anderer naturnaher und standortgemässer Vegetation.
 3
 Die Massnahmen des Heimatschutzes umfassen namentlich den Schutz
@@ -1574,12 +1575,12 @@ Die Grundeigentümer werden für Schutzmassnahmen nach den Grundsätzen über di
 Fassung vom 17. Mai 1992; GS 92, 475.
 
 711.1
+3
+
 Grundeigentümer oder Bewirtschafter haben zudem Anspruch auf eine
 angemessene Abgeltung der mit Schutzmassnahmen verbundenen wirtschaftlichen Nachteile, wenn sie im Interesse des Schutzziels die bisherige
 Nutzung einschränken oder eine Leistung ohne entsprechenden wirtschaftlichen Ertrag erbringen. Der Regierungsrat regelt die Grundsätze der
 Abgeltung. Im Streitfall entscheidet das Verwaltungsgericht.
-3
-
 § 119ter*Ökologische Ersatz- und Ausgleichsmassnahmen
 1
 Flächen für ökologische Ersatz- und Ausgleichsmassnahmen sind durch
@@ -1610,7 +1611,8 @@ a) Schutzverfügung
 1
 Im Einzelfall werden Schutzverfügungen für den Kanton vom Regierungsrat und für die Gemeinden vom Gemeinderat erlassen.
 2
-Vor dem Erlass sind die Betroffenen und, wenn der Regierungsrat verfügt, auch der Gemeinderat anzuhören.
+Vor dem Erlass sind die Betroffenen und, wenn der Regierungsrat verfügt,
+auch der Gemeinderat anzuhören.
 3
 Die Schutzverfügung ist den Betroffenen schriftlich mitzuteilen.
 § 123 b) Rechtswirkungen
@@ -1631,10 +1633,10 @@ Die nach § 122 zuständige Behörde kann bei Dringlichkeit eine provisorische S
 29
 
 711.1
-Diese tritt sofort in Kraft und gilt bis zum Inkrafttreten der definitiven
-Schutzverfügung, längstens aber während eines Jahres.
 2
 
+Diese tritt sofort in Kraft und gilt bis zum Inkrafttreten der definitiven
+Schutzverfügung, längstens aber während eines Jahres.
 § 125* d) Naturschutzaufseher
 1
 Das Bau- und Justizdepartement kann Private in geeigneter Weise zur
@@ -1739,7 +1741,7 @@ j)
 den Unterhalt und die Verbesserung bestehender Bauten und Anlagen.
 § 132 3. Technische Vorschriften
 1
-Der Regierungsrat kann zur kantonalen Bauverordnung2) technische Vorschriften und Ausführungsbestimmungen erlassen.
+Der Regierungsrat kann zur kantonalen Bauverordnung 2) technische Vorschriften und Ausführungsbestimmungen erlassen.
 2
 Er fördert die Vereinheitlichung der Bauvorschriften und die Rationalisierung im Bauwesen.
 3
@@ -1809,11 +1811,11 @@ eines Nutzungsplanes hinderlich sein könnte, sistieren;
 32
 
 711.1
+2
+
 Für die kantonale und regionale Planung kann auch das Bau- und Justizdepartement ein Baugesuch sistieren.
 3
 Die Sistierung fällt dahin, wenn die für die Planauflage zuständige Behörde nicht innert 3 Monaten einen Nutzungsplan oder eine Planungszone öffentlich auflegt. Die örtliche Baubehörde kann die Sistierung ausnahmsweise, auf begründetes Gesuch der Planungsbehörde, um 3 Monate verlängern.*
-2
-
 § 138 5. Ausnahmebewilligung
 1
 Bei ausserordentlichen Verhältnissen kann die Baubehörde Ausnahmen
@@ -1863,12 +1865,12 @@ Raumplanung, kann im Rahmen des Zonenplanes eine andere Waldbaulinie (§ 40) fes
 33
 
 711.1
+2
+
 Der Regierungsrat regelt durch Verordnung, welche Bauten (Kleinbauten,
 unterirdische Bauten) nicht unter diese Bestimmung fallen und unter welchen Voraussetzungen eine Ausnahmebewilligung erteilt werden kann.*
 3
 Der Bauabstand von Gewässern richtet sich nach der Spezialgesetzgebung.
-2
-
 § 142 c) von der Nachbargrenze
 1
 Von der Nachbargrenze ist ein Abstand einzuhalten. Dieser richtet sich,
@@ -1962,7 +1964,8 @@ D. Vollstreckung und Bestrafung
 1. Vollstreckung
 a) anwendbares Recht
 1
-Die Vollstreckung richtet sich, unter Vorbehalt der nachstehenden Bestimmungen, nach dem Gesetz über den Rechtsschutz in Verwaltungssachen vom 15. November 19702).
+Die Vollstreckung richtet sich, unter Vorbehalt der nachstehenden Bestimmungen, nach dem Gesetz über den Rechtsschutz in Verwaltungssachen
+vom 15. November 19702).
 
 1)
 2)
@@ -2020,11 +2023,11 @@ Für Gewerbezonen und Bauernhofzonen gelten die bisherigen Bestimmungen bis zur 
 36
 
 711.1
+4
+
 Land, das bisher keiner Nutzungszone zugewiesen ist, gilt als Landwirtschaftszone.
 5
 Die Zonenpläne sind innert 5 Jahren dem neuen Recht anzupassen.
-4
-
 § 156 b) Gemeindereglemente
 1
 Reglemente der Gemeinden sind aufgehoben, soweit sie diesem Gesetz,
@@ -2809,12 +2812,15 @@ Element
 
 05.09.2012
 05.09.2012
+03.07.2013
 
 01.03.2013
 01.03.2013
+01.04.2014
 
 § 143bis Abs. 2
 § 158bis
+§ 9bis
 
 42
 
@@ -2837,6 +2843,7 @@ Sachüberschrift
 geändert
 geändert
 eingefügt
+aufgehoben
 
 GS Fundstelle
 GS 2011, 19
@@ -2850,6 +2857,7 @@ GS 2012, 62
 GS 2012, 62
 GS 2012, 62
 GS 2012, 62
+GS 2013, 28
 
 711.1
 * Änderungstabelle - Nach Artikel
@@ -2868,6 +2876,7 @@ Erlasstitel
 § 9 Abs. 2
 § 9 Abs. 3
 § 9 Abs. 4
+§ 9bis
 § 9bis
 § 10 Abs. 1
 § 13
@@ -2903,7 +2912,6 @@ Erlasstitel
 § 31bis
 § 31ter
 § 32
-§ 33
 
 Beschluss
 17.05.1992
@@ -2921,6 +2929,7 @@ Beschluss
 26.06.2007
 26.06.2007
 26.06.2007
+03.07.2013
 17.05.1992
 17.05.1992
 26.06.2007
@@ -2955,7 +2964,6 @@ Beschluss
 26.06.2007
 26.06.2007
 26.06.2007
-26.06.2007
 
 Inkrafttreten
 01.07.1992
@@ -2973,6 +2981,7 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2008
+01.04.2014
 01.07.1992
 01.07.1992
 01.01.2008
@@ -3007,7 +3016,6 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2008
-01.01.2008
 
 Änderung
 geändert
@@ -3025,6 +3033,7 @@ geändert
 geändert
 geändert
 eingefügt
+aufgehoben
 geändert
 aufgehoben
 geändert
@@ -3058,10 +3067,10 @@ geändert
 geändert
 eingefügt
 eingefügt
-totalrevidiert
 totalrevidiert
 
 GS Fundstelle
+GS 2013, 28
 GS 2012, 62
 -
 
@@ -3069,6 +3078,7 @@ GS 2012, 62
 
 711.1
 Element
+§ 33
 § 34bis
 § 34ter
 § 36 Abs. 1, e)
@@ -3082,6 +3092,7 @@ Element
 Beschluss
 26.06.2007
 26.06.2007
+26.06.2007
 17.05.1992
 26.06.2007
 08.11.2000
@@ -3091,6 +3102,7 @@ Beschluss
 08.11.2000
 
 Inkrafttreten
+01.01.2008
 01.01.2008
 01.01.2008
 01.07.1992
@@ -3143,7 +3155,6 @@ Inkrafttreten
 § 66
 § 67
 § 68
-§ 69
 
 08.11.2000
 24.08.2011
@@ -3187,7 +3198,6 @@ Inkrafttreten
 17.05.1992
 17.05.1992
 17.05.1992
-04.05.1997
 
 01.03.2001
 01.01.2012
@@ -3231,11 +3241,11 @@ Inkrafttreten
 01.07.1992
 01.07.1992
 01.07.1992
-01.07.1997
 
 44
 
 Änderung
+totalrevidiert
 totalrevidiert
 eingefügt
 eingefügt
@@ -3288,7 +3298,6 @@ totalrevidiert
 totalrevidiert
 totalrevidiert
 totalrevidiert
-totalrevidiert
 
 GS Fundstelle
 GS 2011, 19
@@ -3297,6 +3306,7 @@ GS 2012, 62
 
 711.1
 Element
+§ 69
 § 70 Abs. 1
 § 74 Abs. 2
 § 75 Abs. 3
@@ -3350,9 +3360,9 @@ Element
 § 141
 § 141 Abs. 1
 § 141 Abs. 2
-§ 142 Abs. 1
 
 Beschluss
+04.05.1997
 17.05.1992
 22.09.1996
 17.05.1992
@@ -3406,9 +3416,9 @@ Beschluss
 17.05.1992
 22.09.1996
 22.09.1996
-17.05.1992
 
 Inkrafttreten
+01.07.1997
 01.07.1992
 01.01.1997
 01.07.1992
@@ -3462,9 +3472,9 @@ Inkrafttreten
 01.07.1992
 01.01.1997
 01.01.1997
-01.07.1992
 
 Änderung
+totalrevidiert
 geändert
 geändert
 geändert
@@ -3516,7 +3526,6 @@ geändert
 geändert
 geändert
 totalrevidiert
-geändert
 geändert
 geändert
 
@@ -3532,16 +3541,19 @@ GS 2011, 19
 
 711.1
 Element
+§ 142 Abs. 1
 § 143 Abs. 4
 § 143bis
 § 143bis
 
 Beschluss
 17.05.1992
+17.05.1992
 26.06.2007
 05.09.2012
 
 Inkrafttreten
+01.07.1992
 01.07.1992
 01.01.2008
 01.03.2013
@@ -3591,6 +3603,7 @@ Inkrafttreten
 46
 
 Änderung
+geändert
 aufgehoben
 totalrevidiert
 Sachüberschrift
