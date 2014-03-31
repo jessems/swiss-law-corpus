@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VD"
 number: "312.03.1"
-title: "TARIF des frais judiciaires pénaux"
+title: "TARIF des frais de procédure et indemnités en matière pénale"
 lang: "fr"
-version: "2011-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/5cf10443-5508-4ce2-a9a1-fce79d3faa99/html"
+version: "2014-04-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/17efd667-1bd1-4990-be02-9d963ae13d3c/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18631"
 format: "portal-html"
 ---
@@ -27,7 +27,7 @@ arrête
 
 ###### Art. 1 Champ d'application[^2]
 
-<sup>1</sup> Le présent tarif détermine les frais dus par les parties à l'Etat à la suite d'une procédure pénale, dans le cadre d'une commission rogatoire ou en cas de décision judiciaire ultérieure indépendante.
+<sup>1</sup> Le présent tarif détermine les frais ou indemnités dus par les parties ou par l'Etat à la suite d'une procédure pénale.
 
 ###### Art. 2 Emoluments et débours
 
@@ -188,7 +188,7 @@ arrête
 
 <sup>1</sup> Les articles 20 et 21 s'appliquent par analogie aux demandes de révision et de récusation.
 
-# Chapitre III Les débours[^5]
+# Chapitre III Les débours et indemnités[^5]
 
 ###### Art. 23 Experts, interprètes, traducteurs, professions médicales et paramédicales
 
@@ -216,6 +216,18 @@ arrête
 
 <sup>2</sup> Le règlement des notes des services de l'Etat fait l'objet d'instructions spéciales. Les notes des polices municipales pour les rapports scientifiques ou techniques sont payées par l'office concerné à la réception du rapport.
 
+###### Art. 26a Indemnités pour les dépenses occasionnées par la défense pénale[^6]
+
+<sup>1</sup> Les indemnités allouées selon les articles 429 et suivants CPP[^7] à raison de l'assistance d'un avocat comprennent une indemnité pour l'activité de l'avocat ainsi que le remboursement des débours effectifs de celui-ci.
+
+<sup>2</sup> L'indemnité pour l'activité de l'avocat est fixée en fonction du temps nécessaire à l'exercice raisonnable des droits de procédure, de la nature des opérations effectuées, des difficultés de la cause, des intérêts en cause et de l'expérience de l'avocat.
+
+<sup>3</sup> Le tarif horaire déterminant (hors TVA) est de 250 francs au minimum et de 350 francs au maximum pour l'activité déployée par un avocat. Il est de 160 francs pour l'activité déployée par un avocat stagiaire.
+
+<sup>4</sup> Dans les causes particulièrement complexes ou nécessitant des connaissances particulières, le tarif horaire déterminant peut être augmenté jusqu'à 400 francs.
+
+<sup>5</sup> La fixation du tarif horaire peut tenir compte du fait que l'avocat est employé d'un autre avocat ou indépendant.
+
 # Chapitre IV Dispositions transitoires et finales
 
 ###### Art. 27 Droit transitoire et entrée en vigueur
@@ -223,10 +235,11 @@ arrête
 <sup>1</sup> Le Titre 12 du CPP s'applique à titre de droit transitoire. Sous cette réserve, le présent tarif entre en vigueur le 1er janvier 2011. Il abroge le tarif des frais judiciaires pénaux du 7 octobre 2003.
 
 [^1]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse ( BLV 312.01)
-[^2]: Historique: Modif. 1 du 18.02.2014 (Modification Al. 1; entrée en vigueur au 01.04.2014; Introduction Art. 26a; entrée en vigueur au 01.04.2014)
+[^2]: Historique: Modif. 1 du 18.02.2014 (Modification Al. 1; entrée en vigueur au 01.04.2014)
 [^3]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
 [^4]: Historique: Modif. 3 du 19.03.2019 (Modification Al. 1-3; entrée en vigueur au 01.09.2019)
 [^5]: Historique: Modif. 1 du 18.02.2014 (Modification ; entrée en vigueur au 01.04.2014)
-[^6]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
-[^7]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
-[^8]: Code de procédure pénale du 12.09.1967 (BLV 312.01)
+[^6]: Historique: Modif. 1 du 18.02.2014 (Introduction Art. 26a; entrée en vigueur au 01.04.2014) / Modif. 2 du 19.03.2019 (Modification Al. 1; entrée en vigueur au 01.05.2019; Introduction Al. 6; entrée en vigueur au 01.05.2019; Introduction Art. 26b; entrée en vigueur au 01.05.2019)
+[^7]: Code de procédure pénale du 12.09.1967 (BLV 312.01)
+[^8]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^9]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
