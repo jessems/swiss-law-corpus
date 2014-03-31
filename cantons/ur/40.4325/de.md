@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "40.4325"
 title: "VERORDNUNG über die Schadenwehr"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/87432/de"
+version: "2014-04-01"
+source: "https://www.lexfind.ch/tolv/87434/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17738"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 40.4325
 VERORDNUNG
 über die Schadenwehr (Schadenwehrverordnung)
-(vom 5. April 1995 1 ; Stand am 1. Januar 2008)
+(vom 5. April 1995 1 ; Stand am 1. April 2014)
 
 Der Landrat des Kantons Uri,
 gestützt auf Artikel 36 des Bundesgesetzes vom 7. Oktober 1983 über den
@@ -170,7 +170,7 @@ a) die Ölwehr Altdorf;
 ___________
 5
 
-Fassung gemäss LRB vom 24. September, in Kraft gesetzt auf den 1. Januar 2008
+Fassung gemäss LRB vom 24. September 2007, in Kraft gesetzt auf den 1. Januar 2008
 (AB vom 5. Oktober 2007).
 
 3
@@ -213,10 +213,10 @@ nicht ausreicht, um den Schadenfall zu bewältigen.
 ___________
 6
 
-Fassung gemäss LRB vom 24. September, in Kraft gesetzt auf den 1. Januar 2008
+Fassung gemäss LRB vom 24. September 2007, in Kraft gesetzt auf den 1. Januar 2008
 (AB vom 5. Oktober 2007).
 7
-Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
+Amt für Bevölkerungsschutz und Militär; siehe Organisationsreglement (RB 2.3322).
 8
 Aufgehoben durch LRB vom 24. September 2007, in Kraft gesetzt auf den
 1. Januar 2008 (AB vom 5. Oktober 2007).
@@ -281,14 +281,14 @@ benötigt werden.
 ___________
 10
 
-Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
-Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
+Amt für Bevölkerungsschutz und Militär; siehe Organisationsreglement (RB 2.3322).
+Amt für Bevölkerungsschutz und Militär; siehe Organisationsreglement (RB 2.3322).
 12
-Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
+Amt für Bevölkerungsschutz und Militär; siehe Organisationsreglement (RB 2.3322).
 13
 SR 814.226.21
 14
-Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
+Amt für Bevölkerungsschutz und Militär; siehe Organisationsreglement (RB 2.3322).
 11
 
 5
@@ -387,6 +387,10 @@ b) massgebliche Kosten
 
 Kosten für den Einsatz der Schadenwehr und für die nachfolgenden Sanierungsarbeiten.
 2 Der Regierungsrat ordnet das Nähere in einem Reglement.
+
+7
+
+40.4325
 7. Abschnitt:
 
 Schlussbestimmungen
@@ -398,9 +402,6 @@ Strafen
 1 Wer vorsätzlich oder fahrlässig:
 
 a) die allgemeinen Sorgfaltspflichten verletzt (Art. 3 Abs. 1);
-7
-
-40.4325
 b) Anlagen betreibt oder Stoffe lagert oder transportiert, die Schadenfälle
 bewirken können, ohne das erforderliche Behelfsmaterial griffbereit zu
 halten bzw. mitzuführen (Art. 3 Abs. 2);
@@ -414,6 +415,17 @@ Interkantonale Vereinbarungen
 
 Der Regierungsrat kann interkantonale Vereinbarungen treffen über die gegenseitige Hilfe bei Schadenfällen und die damit verbundenen Ausgaben
 beschliessen.
+Artikel 25a 16 Übernahme von Aufgaben des Bunds
+und anderer Kantone
+1 Der Kanton kann gegen entsprechende Entschädigung Aufgaben zuguns-
+
+ten des Bunds, anderer Kantone oder Dritter übernehmen.
+2 Zu diesem Zweck kann der Regierungsrat mit dem Bund, anderen Kanto-
+
+nen oder Dritten Verträge abschliessen.
+3 Die Verträge sind vom Landrat zu genehmigen. Die damit verbundenen
+
+Ausgaben gelten mit der Genehmigung durch den Landrat als beschlossen.
 Artikel 26
 
 Vollzug
@@ -423,13 +435,28 @@ Vollzug
 nähere Vorschriften in einem Reglement erlassen.
 2 Soweit diese Verordnung den Kanton als zuständig erklärt und nicht ein
 
-besonderes Organ bezeichnet, hat das zuständige Amt 16 die entsprechenden Verfügungen und Massnahmen zu treffen.
+besonderes Organ bezeichnet, hat das zuständige Amt 17 die entsprechenden Verfügungen und Massnahmen zu treffen.
+
+___________
+15
+
+Fassung gemäss LRB vom 14. Juni 2006, in Kraft gesetzt auf den 1. Januar 2007
+(AB vom 7. Juli 2006).
+16
+Eingefügt durch LRB vom 18. Juni 2014, in Kraft gesetzt auf den 1. April 2014 (AB vom
+27. Juni 2014).
+17
+Amt für Bevölkerungsschutz und Militär; siehe Organisationsreglement (RB 2.3322).
+
+8
+
+40.4325
 Artikel 27
 
 Aufhebung bisherigen Rechts
 
 Die Verordnung vom 26. September 1979 über den Schadendienst zum
-Schutz der Gewässer (Ölwehrverordnung) 17 wird aufgehoben.
+Schutz der Gewässer (Ölwehrverordnung) 18 wird aufgehoben.
 Artikel 28
 
 Inkrafttreten
@@ -437,24 +464,20 @@ Inkrafttreten
 1 Diese Verordnung unterliegt dem fakultativen Referendum. Gestützt auf
 
 Artikel 37 des Bundesgesetzes über den Umweltschutz ist sie vom Bund zu
-genehmigen 18 .
-2 Der Regierungsrat bestimmt, wann die Verordnung in Kraft tritt 19 .
+genehmigen 19 .
+2 Der Regierungsrat bestimmt, wann die Verordnung in Kraft tritt 20 .
 
 Im Namen des Landrates
 Der Präsident: Stefan Küttel
 Der Kanzleidirektor: Dr. Peter Huber
-___________
-15
 
-Fassung gemäss LRB vom 14. Juni 2006, in Kraft gesetzt auf den 1. Januar 2007
-(AB vom 7. Juli 2006).
-16
-Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
-17
-RB 40.4325
+___________
 18
-Vom Bund genehmigt am 29. April 1996.
 19
+20
+
+RB 40.4325
+Vom Bund genehmigt am 29. April 1996.
 Vom Regierungsrat in Kraft gesetzt auf den 1. Juli 1996 (AB vom 28. Juni 1996).
 
-8
+9
