@@ -5,18 +5,16 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/762"
 title: "Verordnung vom 22. November 2006 über Gebühren und Aufsichtsabgaben im Energiebereich (GebV-En)"
 short: "GebV-En"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/762/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-762-20130101-de-pdf-a.pdf"
+version: "2014-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/762/20140401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-762-20140401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnung über Gebühren und Aufsichtsabgaben
-im Energiebereich
-
 730.05
-
+Verordnung
+über Gebühren und Aufsichtsabgaben im Energiebereich
 (GebV-En)1
-vom 22. November 2006 (Stand am 1. Januar 2013)
+vom 22. November 2006 (Stand am 1. April 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 28 des Stauanlagengesetzes vom 1. Oktober 20102 (StAG),
@@ -75,7 +73,7 @@ Kraft seit 1. April 2008 (AS 2008 1223).
 
 730.05
 
-Energie
+Energie im Allgemeinen
 
 2 Sie regelt ferner die Aufsichtsabgaben im Bereich Kernenergie und Stromversor-
 
@@ -154,7 +152,7 @@ Kraft seit 1. April 2008 (AS 2008 1223).
 Fassung gemäss Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008, in
 Kraft seit 1. April 2008 (AS 2008 1223).
 
-Gebühren und Aufsichtsabgaben im Energiebereich
+Gebühren und Aufsichtsabgaben im Energiebereich. V
 
 b.
 
@@ -220,7 +218,7 @@ Kraft seit 1. April 2008 (AS 2008 1223).
 
 730.05
 
-Energie
+Energie im Allgemeinen
 
 2. Abschnitt: Besondere Bestimmungen
 Art. 9
@@ -311,7 +309,7 @@ Fassung gemäss Ziff. I der V vom 3. Febr. 2010, in Kraft seit 1. März 2010
 Eingefügt durch Anhang Ziff. II der Stauanlagenverordnung vom 17. Okt. 2012, in Kraft
 seit 1. Jan. 2013 (AS 2012 5995).
 
-Gebühren und Aufsichtsabgaben im Energiebereich
+Gebühren und Aufsichtsabgaben im Energiebereich. V
 
 d.
 
@@ -400,7 +398,7 @@ Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
 
 730.05
 
-Energie
+Energie im Allgemeinen
 
 e.
 
@@ -463,7 +461,7 @@ Aufsichtsabgabe im Bereich Stromversorgung
 
 Das Bundesamt und die ElCom erheben die Aufsichtsabgabe für die Zusammenarbeit mit ausländischen Behörden. Die Aufsichtsabgabe umfasst namentlich die
 Kosten für die:
-
+a.
 25
 26
 
@@ -471,6 +469,7 @@ Kosten für die:
 
 6
 
+Teilnahme am Forum der europäischen Regulatoren;
 Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 5737).
 Eingefügt durch Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008
@@ -479,13 +478,9 @@ Eingefügt durch Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 200
 Eingefügt durch Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008, in
 Kraft seit 1. April 2008 (AS 2008 1223).
 
-Gebühren und Aufsichtsabgaben im Energiebereich
+Gebühren und Aufsichtsabgaben im Energiebereich. V
 
 730.05
-
-a.
-
-Teilnahme am Forum der europäischen Regulatoren;
 
 b.
 
@@ -496,6 +491,12 @@ c.
 Kontakte mit der Gruppe der europäischen Elektrizitäts- und Gas-Regulatoren (ERGEG), einzelnen Regulatoren und der Europäischen Kommission
 betreffend internationalen Aufgaben wie Sicherheitsstandards, Engpassverfahren und Transitkostenabgeltung.
 
+Art. 13c28
+
+Gebühren im Bereich Zielvereinbarungen
+
+Die vom Bundesamt nach Artikel 3oocties Absatz 1 Buchstaben a und c der Energieverordnung vom 7. Dezember 199829 beauftragten privaten Organisationen erheben
+für ihre Dienstleistungen Gebühren.
 Art. 14
 
 Gebühren im Bereich Rohrleitungen
@@ -519,7 +520,7 @@ Entscheide im Zusammenhang mit Bauvorhaben Dritter.
 a.
 
 die technische Bauaufsicht gemäss Artikel 18 der Rohrleitungsverordnung
-vom 2. Februar 200028 (RLV);
+vom 2. Februar 200030 (RLV);
 
 b.
 
@@ -534,7 +535,7 @@ Art. 15
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 30. September 198529 über die Gebühren auf dem Gebiet der
+Die Verordnung vom 30. September 198531 über die Gebühren auf dem Gebiet der
 Kernenergie wird aufgehoben.
 Art. 16
 
@@ -546,10 +547,14 @@ Art. 17
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
-
 28
 29
+30
+31
 
+Eingefügt durch Ziff. III 1 der V vom 7. März 2014, in Kraft seit 1. April 2014
+(AS 2014 611).
+SR 730.01
 SR 746.11
 [AS 1985 1477, 1993 2598, 1995 4959, 1997 2128 2779 Ziff. II 43, 1999 15]
 
@@ -557,9 +562,9 @@ SR 746.11
 
 730.05
 
-Energie
+Energie im Allgemeinen
 
-Anhang 130
+Anhang 132
 (Art. 3 Abs. 1)
 
 Gebührenansätze
@@ -606,23 +611,23 @@ Die Aufwendungen des Eidgenössischen Rohrleitungsinspektorats sind in diesen
 Ansätzen nicht enthalten und werden zusätzlich erhoben. Bemessungsgrundlage sind
 die in der Privatwirtschaft üblichen Ansätze für gleichwertige Arbeiten.
 
-30
+32
 
 8
 
 Bereinigt gemäss Ziff. I der V vom 12. Nov. 2008 (AS 2008 5739) und vom
 3. Febr. 2010, in Kraft seit 1. März 2010 (AS 2010 665).
 
-Gebühren und Aufsichtsabgaben im Energiebereich
+Gebühren und Aufsichtsabgaben im Energiebereich. V
 
 730.05
 Anhang 2
 (Art. 16)
 
 Änderung bisherigen Rechts
-…31
+…33
 
-31
+33
 
 Die Änderungen können unter AS 2006 4889 konsultiert werden.
 
@@ -632,4 +637,4 @@ Die Änderungen können unter AS 2006 4889 konsultiert werden.
 
 10
 
-Energie
+Energie im Allgemeinen
