@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.218"
 title: "Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen"
 lang: "de"
-version: "2013-04-01"
-source: "https://www.lexfind.ch/tolv/76974/de"
+version: "2014-04-01"
+source: "https://www.lexfind.ch/tolv/76976/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15438"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die Delegation der
 Unterschriftsberechtigung in den
 Departementen
-Vom 25. Mai 2004 (Stand 1. April 2013)
+Vom 25. Mai 2004 (Stand 1. April 2014)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf Artikel 81 Absatz 1 der Kantonsverfassung vom 8. Juni 1986 1)
@@ -98,21 +98,35 @@ Strassengesetz und Einführungsgesetz zum Bundesgesetz
 6.
 Umweltschutzgesetzgebung;
 7.*
-Verordnung über den Strassenverkehr.
+Verordnung über den Strassenverkehr;
+8.*
+Verfügungen in Anwendung von § 5 Verordnung über die
+Schifffahrt1);
+
+1)
+
+2
+
+BGS 736.12.
+
+122.218
+9.*
 b)*
+
+c)
+d)*
+e)*
+
+f)*
+
+Verfügungen in Anwendung von § 4 Verordnung über den
+Strassenverkehr1).
 vom Departementssekretär oder von der Departementssekretärin
 1.
 Leistungsvereinbarungen mit Unternehmen des öffentlichen
 Verkehrs;
 2.
 Verfügungen nach § 30 Absatz 2 Buchstabe b des Submissionsgesetzes.
-2
-
-122.218
-c)
-d)*
-e)*
-
 vom Leiter oder von der Leiterin des Kreisbauamtes:
 1.
 Bewilligungen gemäss 6. Abschnitt des Strassengesetzes (Benützung der Strassen), inkl. Verfügungen über Gebühren.
@@ -125,7 +139,14 @@ sofern der festgelegte Betrag vom Empfänger oder von der
 Empfängerin nicht bestritten wird. Ist der Betrag bestritten, so
 entscheidet der Regierungsrat;
 2.*
-Verfügungen nach der Verordnung über den Bevölkerungsschutz und den Zivilschutz1) im Bereich des Kulturgüterschutzes.
+Verfügungen nach der Verordnung über den Bevölkerungsschutz und den Zivilschutz2) im Bereich des Kulturgüterschutzes.
+vom Leiter oder von der Leiterin, vom stellvertretenden Leiter oder
+von der stellvertretenden Leiterin oder vom Verwaltungsjuristen
+oder von der Verwaltungsjuristin der Administrativmassnahmen im
+Strassenverkehr:
+1.
+Verfügungen in Anwendung von § 8 Verordnung über den
+Strassenverkehr3).
 
 2.2.2. Geschäftskreis des Departementes des Innern
 § 4
@@ -147,14 +168,38 @@ die dem Departementssekretär oder der Departementssekretärin im Amtsbereich zu
 5.
 die den einzelnen Leitern oder Leiterinnen der Abteilungen
 des Amtes zugewiesenen Verrichtungen;
+1)
+2)
+3)
+
+BGS 733.11.
+BGS 531.2.
+BGS 733.11.
+
+3
+
+122.218
+b)
+
+c)
+
+d)
+
+e)*
+f)*
+
+g)*
+
+h)*
+
+4
+
 6.*
 Bewilligungen für Fumoirs.
-b)
 vom Leiter oder von der Leiterin der Abteilung Pharmazeutischer
 Dienst:
 1.
 Verfügungen nach der Gesetzgebung über Heilmittel- und Betäubungsmittel.
-c)
 vom Leiter oder von der Leiterin der Abteilung Kantonsärztlicher
 Dienst:
 1.
@@ -170,24 +215,6 @@ Entbindungen von der ärztlichen Schweigepflicht;
 6.*
 Bewilligungen zur Behandlung betäubungsmittelabhängiger
 Personen mit Betäubungsmitteln.
-1)
-
-BGS 531.2.
-
-3
-
-122.218
-d)
-
-e)*
-f)*
-
-g)*
-
-h)*
-
-4
-
 vom Leiter oder von der Leiterin Rechtsdienst oder vom juristischen
 Sekretär oder von der juristischen Sekretärin:
 1.
@@ -236,6 +263,22 @@ die interkantonale Vereinbarung über soziale Institutionen
 IVSE;
 3.*
 die ambulante Pflege (Spitex);
+
+122.218
+
+i)*
+
+j)*
+
+k)*
+l)*
+
+lbis)*
+
+lter)*
+
+m)*
+
 4.*
 die Langzeitpflege (Alters- und Pflegeheime);
 5.*
@@ -252,25 +295,6 @@ die Opferhilfe.
 11.* …
 12.* …
 13.* …
-
-122.218
-i)*
-
-j)*
-
-k)*
-l)
-
-m)*
-n)*
-
-o)*
-
-1)
-2)
-3)
-4)
-
 vom Leiter oder von der Leiterin der Abteilung Sozialleistungen und
 Existenzsicherung Verfügungen und Anordnungen nach der Gesetzgebung über
 1.*
@@ -294,58 +318,48 @@ Vollstreckungen;
 5.*
 die Hundehaltung.
 …
-vom Chef oder von der Chefin des Amtes für öffentliche Sicherheit:
+vom Chef oder von der Chefin des Migrationsamtes:
 1.
 die dem Departementssekretär oder der Departementssekretärin im Amtsbereich zugewiesenen Verrichtungen;
 2.
 die den einzelnen Leitern oder Leiterinnen der Abteilungen
 des Amtes zugewiesenen Verrichtungen;
 3.*
-Verfügungen in Anwendung von § 5 Verordnung über die
-Schifffahrt1);
+…
 4.*
-Verfügungen in Anwendung von § 4 Verordnung über den
-Strassenverkehr;
+…
 5.*
-Verfügungen in Anwendung von § 45 - 48 Gesetz über die
-Kantonspolizei (Bewilligungen für Privatdetektive und private
-Sicherheitsunternehmen2));
+…
 6.*
-Verfügungen in Anwendung von § 3 ff. Verordnung über das
-Filmwesen3).
+…
 7.*
 …
+von den Leitern oder Leiterinnen der Abteilungen und vom Leiter
+oder von der Leiterin Rechtsdienst des Migrationsamtes
+1.
+Verfügungen nach der Gesetzgebung über die Ausländerinnen und Ausländer und nach der Asylgesetzgebung;
+2.
+Verfügungen nach der Gesetzgebung über die Ausweise für
+Schweizerische Staatsangehörige.
+vom Verwaltungsjuristen oder von der Verwaltungsjuristin des Migrationsamtes
+1.
+Verfügungen nach der Gesetzgebung über die Ausländerinnen und Ausländer.
 …
-vom Leiter oder von der Leiterin, vom stellvertretenden Leiter oder
-von der stellvertretenden Leiterin oder vom Verwaltungsjuristen
-oder von der Verwaltungsjuristin der Administrativmassnahmen im
-Strassenverkehr:
-1.*
-Verfügungen in Anwendung von § 8 Verordnung über den
-Strassenverkehr4).
-vom Leiter oder von der Leiterin, dem Stellvertreter oder der Stellvertreterin, dem Dienststellenleiter oder der Dienststellenleiterin der
-Abteilung Migration und Schweizer Ausweise, Verfügungen nach
-dem:
-1.*
-Bundesgesetz über die Ausländerinnen und Ausländer und
-dem Asylgesetz;
-
-BGS 736.12.
-BGS 511.11.
-BGS 434.54.
-BGS 733.11.
-
 5
 
 122.218
-2.*
+n)*
+o)*
 p)*
 
 q)*
 
 r)*
 
-Bundesgesetz über die Ausweise für Schweizerische Staatsangehörige.
+s)*
+
+…
+…
 vom Chef oder von der Chefin Amt für Justizvollzug
 1.
 die dem Departementssekretär oder der Departementssekretärin im Amtsbereich zugewiesenen Verrichtungen;
@@ -364,6 +378,9 @@ Leiterin der Kriminalabteilung oder vom Leiter oder von der Leiterin
 der Kommandoabteilung der Polizei Kanton Solothurn
 1.
 Strafanträge wegen Sachbeschädigung.
+vom Leiter oder von der Leiterin Rechtsdienst der Polizei Kanton Solothurn
+1.
+Bewilligungen für private Sicherheitsdienstleistungen.
 
 2.2.3. Geschäftskreis des Departementes für Bildung und Kultur
 § 5
@@ -399,11 +416,11 @@ Erledigung zuweist;
 9.*
 Genehmigungen von Statutenänderungen bestehender
 Zweckverbände;
-10.* Genehmigungen von Schulordnungen;
-11.* Genehmigungen von Musikschul- und Kindergartenreglementen;
 6
 
 122.218
+10.*
+11.*
 12.*
 13.*
 14.*
@@ -412,6 +429,8 @@ Zweckverbände;
 c)*
 d)*
 
+Genehmigungen von Schulordnungen;
+Genehmigungen von Musikschul- und Kindergartenreglementen;
 Einsatz von Stellvertretungen für Kursleiter oder Kursleiterinnen und Teilnehmer oder Teilnehmerinnen von Weiterbildungen;
 Entlastung und Beurlaubung von Kursleitern oder Kursleiterinnen;
 Ausnahmen von der Gestaltung der Blockzeiten (§ 10 bis Abs. 3
@@ -445,6 +464,24 @@ Genehmigung von Steuerreglementen der Gemeinden.
 d)* vom Leiter oder von der Leiterin der Erlassabteilung oder vom Departementsekretär oder von der Departementssekretärin:
 1.
 Erlass von Steuern und Gebühren.
+e)*
+vom Chef oder von der Chefin des Amtes für Finanzen
+1.
+Verfügungen zur Rückforderung der unentgeltlichen Rechtspflege.
+f)*
+vom Amtsschreiberei-Inspektor oder der Amtsschreiberei-Inspektorin
+1.
+die Verzichtserklärung, gegen die Erteilung von Bewilligungen der kantonalen Bewilligungsbehörde gemäss Artikel 83
+Absatz 3 Bundesgesetz über das bäuerliche Bodenrecht 1) beim
+Verwaltungsgericht Beschwerde zu erheben.
+
+1)
+
+SR 211.412.11.
+
+7
+
+122.218
 2.2.5. Geschäftskreis des Volkswirtschaftsdepartementes
 § 7
 1
@@ -462,53 +499,38 @@ können auch vom Leiter oder von der Leiterin Energiefachstelle unterzeichnet we
 Verfügungen nach der Bundesgesetzgebung über die Energie;
 4.*
 …
-
-7
-
-122.218
 5.*
-
-b)*
-
-c)*
-
-d)*
-
-e)*
-
-f)
-
-g)
-
-1)
-
-8
-
 Verfügungen nach der Gesetzgebung über das Militär und
 den Bevölkerungsschutz mit Ausnahme des Bereichs Kulturgüterschutz;
 6.*
 Verfügungen in Anwendung von § 4 Absatz 7 der Verordnung
-über den Ladenschluss1).
+über den Ladenschluss1);
+7.*
+Verfügungen nach der Einführungsverordnung zum Bundesgesetz über den Konsumkredit2).
+b)*
 vom Departementssekretär oder von der Departementssekretärin
 oder vom Chef oder von der Chefin Amt für Wald, Jagd und Fischerei:
 1.*
-Verfügungen nach der Wald-, Jagd- und Fischereigesetzgebung.
+Verfügungen nach der Wald-, Jagd- und Fischereigesetzgebung. Verfügungen nach der Jagd- und Fischereigesetzgebung können auch vom Leiter oder von der Leiterin der Abteilung Jagd und Fischerei unterzeichnet werden.
+c)*
 vom Chef oder von der Chefin Amt für Wald, Jagd und Fischerei
 oder vom Kantonsoberförster oder von der Kantonsoberförsterin
 oder vom Kreisförster oder von der Kreisförsterin:
 1.
 Verfügungen nach § 16 Absatz 3 der Verordnung über die Abfälle.
+d)*
 vom Departementssekretär oder von der Departementssekretärin,
 vom Amtsvorsteher oder von der Amtsvorsteherin:
 1.
 Verfügungen nach der Verordnung über das Bodenverbesserungswesen;
 2.
 Verfügungen nach der Landwirtschaftsgesetzgebung.
+e)*
 vom Kantonstierarzt oder von der Kantonstierärztin:
 1.
 Erteilung der Viehhandelspatente;
-2.
-Erteilung der Fähigkeitsausweise für Tierpfleger und Tierpflegerinnen;
+2.*
+…
 3.
 Erteilung der Fähigkeitsausweise für Bieneninspektoren und
 Bieneninspektorinnen;
@@ -516,6 +538,20 @@ Bieneninspektorinnen;
 Wahl der Schätzungsexperten und Schätzungsexpertinnen;
 5.
 Wahl der Bieneninspektoren und Bieneninspektorinnen.
+
+1)
+2)
+
+8
+
+BGS 513.431.
+BGS 944.11.
+
+122.218
+f)
+
+g)
+
 vom Chef oder von der Chefin des Amtes für Berufliche Vorsorge
 und Stiftungsaufsicht:
 1.
@@ -533,9 +569,6 @@ oder von der Leiterin Bürgerrecht unterzeichnet werden;
 den Zivilstand und das Zivilstandswesen; diese Verrichtungen
 können auch vom Leiter oder von der Leiterin Zivilstand unterzeichnet werden.
 
-BGS 513.431.
-
-122.218
 2.2.6. Geschäftskreis der Staatskanzlei*
 § 7bis*
 1
@@ -565,9 +598,11 @@ Schweigepflicht.
 d)
 Verfügungen nach der Verordnung über die juristische Grundausbildung;
 e)*
-Verfügungen nach der Übergangsverordnung zum Verfahren bei
-medizinischer Staatshaftung.
+Verfügungen über Schadenersatzbegehren aus medizinischer Staatshaftung nach § 19ter Absatz 2 des Spitalgesetzes.
 
+9
+
+122.218
 3. Schlussbestimmungen
 § 8
 1
@@ -578,9 +613,9 @@ Publiziert im Amtsblatt vom 20. August 2004.
 
 1)
 
-GS 93, 734 (BGS 122.218).
+10
 
-9
+GS 93, 734 (BGS 122.218).
 
 122.218
 * Änderungstabelle - Nach Beschluss
@@ -676,6 +711,7 @@ Inkrafttreten
 21.09.2010
 21.09.2010
 21.09.2010
+28.09.2010
 
 01.01.2011
 01.01.2011
@@ -685,8 +721,7 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
-
-10
+01.01.2011
 
 Element
 § 4 Abs. 1, f)
@@ -738,6 +773,7 @@ Element
 § 4 Abs. 1, l), 7.
 § 4 Abs. 1, m)
 § 4 Abs. 1, p)
+§ 3 Abs. 1, b)
 
 Änderung
 geändert
@@ -818,12 +854,14 @@ eingefügt
 eingefügt
 aufgehoben
 eingefügt
+geändert
 
 -
 
+11
+
 122.218
 Beschluss
-28.09.2010
 28.09.2010
 28.09.2010
 28.09.2010
@@ -837,7 +875,6 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
-01.01.2011
 01.07.2011
 01.07.2011
 01.07.2011
@@ -929,9 +966,10 @@ Inkrafttreten
 21.03.2011
 
 01.07.2011
+
+12
 
 Element
-§ 3 Abs. 1, b)
 § 3 Abs. 1, d)
 Titel 2.2.6.
 § 7bis
@@ -986,7 +1024,6 @@ Titel 2.2.6.
 11.
 
 Änderung
-geändert
 aufgehoben
 eingefügt
 eingefügt
@@ -1088,8 +1125,6 @@ GS 2011,6
 aufgehoben
 
 GS 2011,6
-
-11
 
 122.218
 Beschluss
@@ -1199,8 +1234,6 @@ Inkrafttreten
 01.07.2011
 01.08.2011
 01.08.2011
-
-12
 
 Element
 § 4 Abs. 1, h),
@@ -1365,6 +1398,8 @@ GS 2011,12
 GS 2011, 25
 GS 2011, 25
 
+13
+
 122.218
 Beschluss
 07.06.2011
@@ -1424,6 +1459,58 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 
+14.01.2014
+
+01.04.2014
+
+14.01.2014
+
+01.04.2014
+
+14.01.2014
+
+01.04.2014
+
+14.01.2014
+14.01.2014
+14.01.2014
+14.01.2014
+14.01.2014
+14.01.2014
+14.01.2014
+14.01.2014
+14.01.2014
+14.01.2014
+14.01.2014
+14.01.2014
+14.01.2014
+14.01.2014
+
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+
+14.01.2014
+
+01.04.2014
+
+14.01.2014
+
+01.04.2014
+
+14
+
 Element
 § 7 Abs. 1, a),
 5.
@@ -1453,6 +1540,31 @@ Element
 § 4 Abs. 1, l), 7.
 § 7 Abs. 1, a),
 6.
+§ 3 Abs. 1, a),
+7.
+§ 3 Abs. 1, a),
+8.
+§ 3 Abs. 1, a),
+9.
+§ 3 Abs. 1, f)
+§ 4 Abs. 1, l)
+§ 4 Abs. 1, l), 3.
+§ 4 Abs. 1, l), 4.
+§ 4 Abs. 1, l), 5.
+§ 4 Abs. 1, l), 6.
+§ 4 Abs. 1, lbis)
+§ 4 Abs. 1, lter)
+§ 4 Abs. 1, n)
+§ 4 Abs. 1, o)
+§ 4 Abs. 1, s)
+§ 6 Abs. 1, e)
+§ 6 Abs. 1, f)
+§ 7 Abs. 1, a),
+6.
+§ 7 Abs. 1, a),
+7.
+§ 7 Abs. 1, b),
+1.
 
 Änderung
 geändert
@@ -1512,7 +1624,83 @@ GS 2012, 87
 GS 2013, 13
 GS 2013, 13
 
-13
+geändert
+
+GS 2014, 1
+
+eingefügt
+
+GS 2014, 1
+
+eingefügt
+
+GS 2014, 1
+
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+
+GS 2014, 1
+GS 2014, 1
+GS 2014, 1
+GS 2014, 1
+GS 2014, 1
+GS 2014, 1
+GS 2014, 1
+GS 2014, 1
+GS 2014, 1
+GS 2014, 1
+GS 2014, 1
+GS 2014, 1
+GS 2014, 1
+GS 2014, 1
+
+eingefügt
+
+GS 2014, 1
+
+geändert
+
+GS 2014, 1
+
+122.218
+Beschluss
+14.01.2014
+
+Inkrafttreten
+01.04.2014
+
+14.01.2014
+
+01.04.2014
+
+Element
+§ 7 Abs. 1, e),
+2.
+§ 7bis Abs. 1, e)
+
+Änderung
+aufgehoben
+
+GS Fundstelle
+GS 2014, 1
+
+geändert
+
+GS 2014, 1
+
+15
 
 122.218
 * Änderungstabelle - Nach Artikel
@@ -1521,11 +1709,18 @@ Element
 2.
 § 3 Abs. 1, a),
 7.
+§ 3 Abs. 1, a),
+7.
+§ 3 Abs. 1, a),
+8.
+§ 3 Abs. 1, a),
+9.
 § 3 Abs. 1, b)
 § 3 Abs. 1, d)
 § 3 Abs. 1, e)
 § 3 Abs. 1, e),
 2.
+§ 3 Abs. 1, f)
 § 4 Abs. 1, a),
 1.
 § 4 Abs. 1, a),
@@ -1558,16 +1753,8 @@ Element
 6.
 § 4 Abs. 1, g),
 6.
-§ 4 Abs. 1, g),
-7.
-§ 4 Abs. 1, g),
-8.
-§ 4 Abs. 1, g),
-9.
-§ 4 Abs. 1, g),
-10.
 
-14
+16
 
 Beschluss
 01.04.2008
@@ -1589,6 +1776,30 @@ eingefügt
 
 GS 2011,12
 
+14.01.2014
+
+01.04.2014
+
+geändert
+
+GS 2014, 1
+
+14.01.2014
+
+01.04.2014
+
+eingefügt
+
+GS 2014, 1
+
+14.01.2014
+
+01.04.2014
+
+eingefügt
+
+GS 2014, 1
+
 28.09.2010
 28.09.2010
 07.06.2011
@@ -1607,12 +1818,16 @@ eingefügt
 GS 2011, 25
 GS 2011, 25
 
+14.01.2014
 01.04.2008
 
+01.04.2014
 01.08.2008
 
+eingefügt
 geändert
 
+GS 2014, 1
 -
 
 17.01.2012
@@ -1731,40 +1946,16 @@ geändert
 
 GS 2012, 55
 
-21.03.2011
-
-01.07.2011
-
-eingefügt
-
-GS 2011,6
-
-21.03.2011
-
-01.07.2011
-
-eingefügt
-
-GS 2011,6
-
-21.03.2011
-
-01.07.2011
-
-eingefügt
-
-GS 2011,6
-
-21.03.2011
-
-01.07.2011
-
-eingefügt
-
-GS 2011,6
-
 122.218
 Element
+§ 4 Abs. 1, g),
+7.
+§ 4 Abs. 1, g),
+8.
+§ 4 Abs. 1, g),
+9.
+§ 4 Abs. 1, g),
+10.
 § 4 Abs. 1, g),
 11.
 § 4 Abs. 1, g),
@@ -1811,14 +2002,6 @@ Element
 § 4 Abs. 1, j), 4.
 § 4 Abs. 1, j), 5.
 § 4 Abs. 1, k)
-§ 4 Abs. 1, l), 3.
-§ 4 Abs. 1, l), 4.
-§ 4 Abs. 1, l), 4.
-§ 4 Abs. 1, l), 5.
-§ 4 Abs. 1, l), 6.
-§ 4 Abs. 1, l), 7.
-§ 4 Abs. 1, l), 7.
-§ 4 Abs. 1, m)
 
 Beschluss
 21.03.2011
@@ -1832,6 +2015,38 @@ eingefügt
 GS Fundstelle
 GS 2011,6
 
+21.03.2011
+
+01.07.2011
+
+eingefügt
+
+GS 2011,6
+
+21.03.2011
+
+01.07.2011
+
+eingefügt
+
+GS 2011,6
+
+21.03.2011
+
+01.07.2011
+
+eingefügt
+
+GS 2011,6
+
+21.03.2011
+
+01.07.2011
+
+eingefügt
+
+GS 2011,6
+
 03.09.2012
 
 01.01.2013
@@ -1965,14 +2180,6 @@ GS 2011,6
 21.03.2011
 21.03.2011
 21.03.2011
-21.09.2010
-21.09.2010
-05.04.2011
-21.09.2010
-21.09.2010
-21.09.2010
-06.05.2013
-21.09.2010
 
 01.08.2006
 01.07.2011
@@ -1988,14 +2195,6 @@ GS 2011,6
 01.07.2011
 01.07.2011
 01.07.2011
-01.01.2011
-01.01.2011
-01.07.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2012
-01.01.2011
 
 geändert
 geändert
@@ -2010,14 +2209,6 @@ eingefügt
 aufgehoben
 eingefügt
 eingefügt
-aufgehoben
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
 aufgehoben
 
 GS 2011,6
@@ -2033,17 +2224,31 @@ GS 2012, 55
 GS 2011,6
 GS 2011,6
 GS 2011,6
-GS 2011,12
-GS 2013, 13
--
 
-15
+17
 
 122.218
 Element
+§ 4 Abs. 1, l)
+§ 4 Abs. 1, l), 3.
+§ 4 Abs. 1, l), 3.
+§ 4 Abs. 1, l), 4.
+§ 4 Abs. 1, l), 4.
+§ 4 Abs. 1, l), 4.
+§ 4 Abs. 1, l), 5.
+§ 4 Abs. 1, l), 5.
+§ 4 Abs. 1, l), 6.
+§ 4 Abs. 1, l), 6.
+§ 4 Abs. 1, l), 7.
+§ 4 Abs. 1, l), 7.
+§ 4 Abs. 1, lbis)
+§ 4 Abs. 1, lter)
+§ 4 Abs. 1, m)
+§ 4 Abs. 1, n)
 § 4 Abs. 1, n)
 § 4 Abs. 1, n),
 1.
+§ 4 Abs. 1, o)
 § 4 Abs. 1, o)
 § 4 Abs. 1, o),
 1.
@@ -2054,6 +2259,7 @@ Element
 3.
 § 4 Abs. 1, q)
 § 4 Abs. 1, r)
+§ 4 Abs. 1, s)
 § 5 Abs. 1, a)
 § 5 Abs. 1, abis)
 § 5 Abs. 1, b)
@@ -2076,53 +2282,97 @@ Element
 10.
 § 5 Abs. 1, b),
 11.
-§ 5 Abs. 1, b),
-12.
-§ 5 Abs. 1, b),
-13.
-§ 5 Abs. 1, b),
-14.
-§ 5 Abs. 1, b),
-15.
-§ 5 Abs. 1, b),
-16.
-§ 5 Abs. 1, c)
-§ 5 Abs. 1, c)
-§ 5 Abs. 1, d)
-§ 5 Abs. 1, d)
-§ 6 Abs. 1, a),
-3.
-§ 6 Abs. 1, b)
-§ 6 Abs. 1, c)
 
-16
+18
 
 Beschluss
+14.01.2014
+21.09.2010
+14.01.2014
+21.09.2010
+05.04.2011
+14.01.2014
+21.09.2010
+14.01.2014
+21.09.2010
+14.01.2014
+21.09.2010
+06.05.2013
+14.01.2014
+14.01.2014
+21.09.2010
 13.12.2011
+14.01.2014
 13.12.2011
 
 Inkrafttreten
+01.04.2014
+01.01.2011
+01.04.2014
+01.01.2011
+01.07.2011
+01.04.2014
+01.01.2011
+01.04.2014
+01.01.2011
+01.04.2014
+01.01.2011
+01.01.2012
+01.04.2014
+01.04.2014
+01.01.2011
 01.04.2012
+01.04.2014
 01.04.2012
 
 Änderung
 geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+geändert
+aufgehoben
 geändert
 
 GS Fundstelle
+GS 2014, 1
+GS 2014, 1
+GS 2011,12
+GS 2014, 1
+GS 2014, 1
+GS 2014, 1
+GS 2013, 13
+GS 2014, 1
+GS 2014, 1
 GS 2011, 66
+GS 2014, 1
 GS 2011, 66
 
 17.01.2012
+14.01.2014
 17.01.2012
 
 01.04.2012
+01.04.2014
 01.04.2012
 
 geändert
+aufgehoben
 geändert
 
 GS 2012, 1
+GS 2014, 1
 GS 2012, 1
 
 17.01.2012
@@ -2146,6 +2396,7 @@ GS 2011,6
 
 21.03.2011
 21.03.2011
+14.01.2014
 01.04.2008
 18.12.2012
 06.06.2006
@@ -2154,6 +2405,7 @@ GS 2011,6
 
 01.07.2011
 01.07.2011
+01.04.2014
 01.08.2008
 01.04.2013
 01.08.2006
@@ -2162,6 +2414,7 @@ GS 2011,6
 
 eingefügt
 eingefügt
+eingefügt
 aufgehoben
 eingefügt
 geändert
@@ -2170,6 +2423,7 @@ geändert
 
 GS 2011,6
 GS 2011,6
+GS 2014, 1
 GS 2012, 87
 GS 2012, 87
 GS 2011,6
@@ -2237,83 +2491,30 @@ eingefügt
 eingefügt
 
 -
-
-01.04.2008
-
-01.08.2008
-
-eingefügt
-
--
-
-01.04.2008
-
-01.08.2008
-
-eingefügt
-
--
-
-21.03.2011
-
-01.07.2011
-
-eingefügt
-
-GS 2011,6
-
-21.03.2011
-
-01.07.2011
-
-eingefügt
-
-GS 2011,6
-
-21.03.2011
-
-01.07.2011
-
-eingefügt
-
-GS 2011,6
-
-01.04.2008
-21.03.2011
-01.04.2008
-21.03.2011
-01.04.2008
-
-01.08.2008
-01.07.2011
-01.08.2008
-01.07.2011
-01.08.2008
-
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-
-GS 2011,6
-GS 2011,6
--
-
-01.04.2008
-21.03.2011
-
-01.08.2008
-01.07.2011
-
-aufgehoben
-geändert
-
-GS 2011,6
 
 122.218
 Element
+§ 5 Abs. 1, b),
+12.
+§ 5 Abs. 1, b),
+13.
+§ 5 Abs. 1, b),
+14.
+§ 5 Abs. 1, b),
+15.
+§ 5 Abs. 1, b),
+16.
+§ 5 Abs. 1, c)
+§ 5 Abs. 1, c)
+§ 5 Abs. 1, d)
+§ 5 Abs. 1, d)
+§ 6 Abs. 1, a),
+3.
+§ 6 Abs. 1, b)
+§ 6 Abs. 1, c)
 § 6 Abs. 1, d)
+§ 6 Abs. 1, e)
+§ 6 Abs. 1, f)
 § 7 Abs. 1, a),
 1.
 § 7 Abs. 1, a),
@@ -2326,34 +2527,118 @@ Element
 5.
 § 7 Abs. 1, a),
 6.
+§ 7 Abs. 1, a),
+6.
+§ 7 Abs. 1, a),
+7.
 § 7 Abs. 1, b)
 § 7 Abs. 1, b)
+§ 7 Abs. 1, b),
+1.
 § 7 Abs. 1, b),
 1.
 § 7 Abs. 1, c)
 § 7 Abs. 1, d)
 § 7 Abs. 1, e)
+§ 7 Abs. 1, e),
+2.
 § 7 Abs. 1, g),
 2.
 § 7 Abs. 1, g),
 3.
 Titel 2.2.6.
 § 7bis
-§ 7bis Abs. 1, e)
 
 Beschluss
 01.04.2008
-21.03.2011
 
 Inkrafttreten
 01.08.2008
-01.07.2011
 
 Änderung
-geändert
-geändert
+eingefügt
 
 GS Fundstelle
+-
+
+01.04.2008
+
+01.08.2008
+
+eingefügt
+
+-
+
+21.03.2011
+
+01.07.2011
+
+eingefügt
+
+GS 2011,6
+
+21.03.2011
+
+01.07.2011
+
+eingefügt
+
+GS 2011,6
+
+21.03.2011
+
+01.07.2011
+
+eingefügt
+
+GS 2011,6
+
+01.04.2008
+21.03.2011
+01.04.2008
+21.03.2011
+01.04.2008
+
+01.08.2008
+01.07.2011
+01.08.2008
+01.07.2011
+01.08.2008
+
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+
+GS 2011,6
+GS 2011,6
+-
+
+01.04.2008
+21.03.2011
+01.04.2008
+14.01.2014
+14.01.2014
+21.03.2011
+
+01.08.2008
+01.07.2011
+01.08.2008
+01.04.2014
+01.04.2014
+01.07.2011
+
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+
+GS 2011,6
+GS 2014, 1
+GS 2014, 1
 GS 2011,6
 
 25.09.2012
@@ -2396,6 +2681,22 @@ eingefügt
 
 GS 2013, 13
 
+14.01.2014
+
+01.04.2014
+
+geändert
+
+GS 2014, 1
+
+14.01.2014
+
+01.04.2014
+
+eingefügt
+
+GS 2014, 1
+
 06.06.2006
 21.03.2011
 21.03.2011
@@ -2411,23 +2712,39 @@ geändert
 GS 2011,6
 GS 2011,6
 
+14.01.2014
+
+01.04.2014
+
+geändert
+
+GS 2014, 1
+
 06.06.2006
 21.03.2011
 21.03.2011
-06.06.2006
+14.01.2014
 
 01.08.2006
 01.07.2011
 01.07.2011
+01.04.2014
+
+geändert
+geändert
+geändert
+aufgehoben
+
+GS 2011,6
+GS 2011,6
+GS 2014, 1
+
+06.06.2006
+
 01.08.2006
 
 geändert
-geändert
-geändert
-geändert
 
-GS 2011,6
-GS 2011,6
 -
 
 06.06.2006
@@ -2440,16 +2757,36 @@ eingefügt
 
 28.09.2010
 28.09.2010
+
+01.01.2011
+01.01.2011
+
+eingefügt
+eingefügt
+
+-
+
+19
+
+122.218
+Element
+§ 7bis Abs. 1, e)
+§ 7bis Abs. 1, e)
+
+20
+
+Beschluss
 21.03.2011
+14.01.2014
 
+Inkrafttreten
 01.01.2011
-01.01.2011
-01.01.2011
+01.04.2014
 
+Änderung
 eingefügt
-eingefügt
-eingefügt
+geändert
 
+GS Fundstelle
 GS 2011,11
-
-17
+GS 2014, 1
