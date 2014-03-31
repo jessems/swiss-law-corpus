@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/284"
 title: "Ordinanza del 23 marzo 2005 concernente la salvaguardia della sovranità sullo spazio aereo (OSS)"
 short: "OSS"
 lang: "it"
-version: "2005-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/284/20050501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-284-20050501-it-pdf-a.pdf"
+version: "2014-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/284/20140401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-284-20140401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,13 +17,15 @@ sullo spazio aereo
 748.111.1
 
 (OSS)
-del 23 marzo 2005 (Stato 19 aprile 2005)
+del 23 marzo 2005 (Stato 1° aprile 2014)
 
 Il Consiglio federale svizzero,
-visti gli articoli 12 capoverso 1, 21 capoverso 1 e 40 capoverso 1 della
-legge federale del 21 dicembre 19481 sulla navigazione aerea (LNA),
-visti gli articoli 92 capoverso 4 e 150 capoverso 1 della legge militare del
-3 febbraio 19952,
+visti gli articoli 12 capoverso 1, 21 capoverso 1 e 40 capoverso 1
+della legge federale del 21 dicembre 19481 sulla navigazione aerea (LNA);
+visti gli articoli 92 capoverso 4 e 150 capoverso 1 della legge militare
+del 3 febbraio 19952;
+in esecuzione degli articoli 1 e 3 lettera c della Convenzione del 7 dicembre 19443
+relativa all’aviazione civile internazionale (Convenzione di Chicago),4
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -57,21 +59,26 @@ d.
 periodo di accresciuta tensione: periodo in cui regna una situazione di crisi
 senza che la navigazione aerea sia limitata;
 
-e.
-
-violazione grave delle norme sulla navigazione aerea: violazione delle norme sulla navigazione aerea che determina un pericolo concreto per la navigazione aerea stessa;
-
 RU 2005 1757
 1
 RS 748.0
 2
 RS 510.10
+3
+RS 0.748.0
+4
+Nuovo testo giusta il n. I dell’O del 14 mar. 2014, in vigore da 1° apr. 2014
+(RU 2014 701).
 
 1
 
 748.111.1
 
 Aviazione
+
+e.
+
+violazione grave delle norme sulla navigazione aerea: violazione delle norme sulla navigazione aerea che determina un pericolo concreto per la navigazione aerea stessa;
 
 f.
 
@@ -96,8 +103,10 @@ norme o condizioni vigenti;
 
 j.
 
-misure di polizia aerea: raccolta e diffusione di informazioni, identificazione, intervento.
+misure di polizia aerea: raccolta e diffusione di informazioni, identificazione, intervento;
 
+k.5 aeromobili da combattimento non armati: aeromobili che in linea di principio dispongono di un armamento, ma non possono utilizzarlo a causa della
+mancanza delle relative munizioni.
 Art. 3
 
 Collaborazione
@@ -111,19 +120,41 @@ spazio ed evitare violazioni gravi delle norme sulla navigazione aerea.
 2 L’Ufficio federale dell’aviazione civile (UFAC) e le Forze aeree collaborano e si
 
 appoggiano reciprocamente nella concretizzazione di tali misure.
-Art. 4
+Art. 46
 
-Aeromobili militari e altri aeromobili di Stato esteri
+Aeromobili militari esteri e altri aeromobili di Stato
 
-1 Il sorvolo del territorio svizzero da parte di aeromobili militari e di altri aeromobili
+1 Il sorvolo del territorio svizzero da parte di aeromobili militari esteri e altri aero-
 
-di Stato esteri nonché il loro atterraggio sul territorio svizzero necessitano di
+mobili di Stato nonché il loro atterraggio sul territorio svizzero necessitano di
 un’autorizzazione (diplomatic clearance).
-2 L’UFAC rilascia l’autorizzazione. Il rilascio avviene d’intesa con la Direzione del
+2 L’UFAC rilascia, fatto salvo il capoverso 4, le autorizzazioni per sorvoli e atter-
 
-diritto internazionale pubblico o con le Forze aeree, nella misura in cui sono interessate. In casi di particolare rilevanza politica, l’UFAC sottopone al Consiglio federale
-una domanda d’autorizzazione.
-3 Al di fuori degli orari d’ufficio l’autorizzazione è rilasciata dalle Forze aeree.
+raggi conformemente all’allegato. Il rilascio avviene d’intesa con la Direzione del
+diritto internazionale pubblico, le Forze aeree e la Segreteria di Stato dell’economia,
+nella misura in cui sono interessate.
+3 Al di fuori degli orari d’ufficio le Forze aeree rilasciano le autorizzazioni al posto
+dell’UFAC. Sono applicabili le condizioni per il rilascio delle autorizzazioni
+5
+6
+
+2
+
+Introdotta dal n. I dell’O del 14 mar. 2014, in vigore da 1° apr. 2014 (RU 2014 701).
+Nuovo testo giusta il n. I dell’O del 14 mar. 2014, in vigore da 1° apr. 2014
+(RU 2014 701).
+
+Salvaguardia della sovranità sullo spazio aereo. O
+
+748.111.1
+
+secondo il capoverso 2. Le Forze aeree decidono in merito a casi non procrastinabili
+e informano senza indugio i servizi coinvolti di cui al capoverso 2.
+4 Richieste di notevole portata politica, in particolare domande di autorizzazione per
+
+voli volti a favorire la preparazione o l’appoggio di azioni militari, sono sottoposte
+dal DATEC al Consiglio federale per decisione. I servizi interessati del Dipartimento devono essere inclusi nella preparazione delle decisioni.
+5 In caso di decolli e atterraggi sono fatte salve le disposizioni doganali.
 
 Sezione 2: Vigilanza, controlli e misure
 Art. 5
@@ -135,13 +166,6 @@ Vigilanza
 della salvaguardia della sovranità sullo spazio aereo. Gli organi della sicurezza aerea
 appoggiano le Forze aeree, segnatamente mediante l’identificazione con l’ausilio di
 mezzi tecnici.
-
-2
-
-Salvaguardia della sovranità sullo spazio aereo
-
-748.111.1
-
 2 Le Forze aeree provvedono, 24 ore su 24, all’allestimento della situazione aerea
 
 identificata.
@@ -183,30 +207,22 @@ sicurezza aerea.
 3 Se qualsiasi altra misura è insufficiente, le Forze aeree, con i mezzi tecnici e opera-
 
 tivi di cui dispongono, ricorrono all’intervento nei confronti degli aeromobili che
-violano la sovranità sullo spazio aereo o che violano gravemente le norme sulla
-navigazione aerea; esse procedono segnatamente all’intercettazione per l’identificazione e, se necessario, obbligano detti aeromobili a lasciare lo spazio aereo svizzero
-o ad atterrare su un aerodromo idoneo.
-4 Durante le operazioni d’intercettazione di aeromobili è prestata la massima attenzione alla sicurezza della navigazione aerea. In caso di aeromobili civili, occorre
-evitare assolutamente di mettere in pericolo vite umane.
-5 Le norme vincolanti per la Svizzera che figurano negli allegati3 alla Convenzione
-
-del 7 dicembre 19444 relativa all’aviazione civile internazionale sono applicabili alle
-misure di polizia aerea. Del rimanente, è determinante il livello tecnico attuale,
-segnatamente quale risulta dalle raccomandazioni dell’allegato 2 della Convenzione.
-
-3
-4
-
-Gli all. non sono pubblicati nella RU. Possono essere consultati od ottenuti presso
-l’Ufficio federale dell’aviazione civile, 3003 Berna.
-RS 0.748.0
-
 3
 
 748.111.1
 
 Aviazione
 
+violano la sovranità sullo spazio aereo o che violano gravemente le norme sulla
+navigazione aerea; esse procedono segnatamente all’intercettazione per
+l’identificazione e, se necessario, obbligano detti aeromobili a lasciare lo spazio
+aereo svizzero o ad atterrare su un aerodromo idoneo.
+4 Durante le operazioni d’intercettazione di aeromobili è prestata la massima attenzione alla sicurezza della navigazione aerea. In caso di aeromobili civili, occorre
+evitare assolutamente di mettere in pericolo vite umane.
+5 Le norme vincolanti per la Svizzera che figurano negli allegati7 alla Convenzione
+del 7 dicembre 19448 relativa all’aviazione civile internazionale sono applicabili alle
+misure di polizia aerea. Del rimanente, è determinante il livello tecnico attuale,
+segnatamente quale risulta dalle raccomandazioni dell’allegato 2 della Convenzione.
 6 Le procedure sono pubblicate nella Pubblicazione svizzera d’informazioni aero-
 
 nautiche (AIP). L’UFAC può dichiarare applicabili le deroghe non ancora pubblicate
@@ -235,6 +251,19 @@ sufficienti.
 3 In caso di stato di necessità o di legittima difesa è consentito impiegare le armi.
 4 Il comandante delle Forze aeree emana le prescrizioni di servizio necessarie.
 
+7
+8
+
+4
+
+Gli all. non sono pubblicati nella RU. Possono essere consultati od ottenuti presso
+l’Ufficio federale dell’aviazione civile, 3003 Berna.
+RS 0.748.0
+
+Salvaguardia della sovranità sullo spazio aereo. O
+
+748.111.1
+
 Sezione 3:
 Misure applicabili in caso di eventi particolari e in periodi
 di accresciuta tensione
@@ -260,11 +289,6 @@ sullo spazio aereo
 In caso di violazione delle norme sulla navigazione aerea o della sovranità sullo
 spazio aereo, le Forze aeree adottano le misure necessarie. In casi gravi informano la
 Direzione del diritto internazionale pubblico.
-4
-
-Salvaguardia della sovranità sullo spazio aereo
-
-748.111.1
 
 Sezione 4:
 Salvaguardia della sovranità sullo spazio aereo in caso di
@@ -290,6 +314,13 @@ Procedura d’autorizzazione
 delle Forze aeree chiede il parere della Direzione del diritto internazionale pubblico.
 Per voli nell’interesse dell’approvvigionamento economico del Paese, chiede inoltre
 il parere dell’Ufficio dei trasporti dell’approvvigionamento economico del Paese.
+
+5
+
+748.111.1
+
+Aviazione
+
 3 Il Comando delle Forze aeree notifica la decisione al richiedente e ne informa i
 
 servizi federali interessati.
@@ -307,12 +338,6 @@ na direttamente subordinata a quest’ultimo.
 3 Il DDPS emana le prescrizioni di servizio su richiesta delle Forze aeree e previa
 
 consultazione del DATEC.
-
-5
-
-748.111.1
-
-Aviazione
 
 Sezione 5: Rapporti e informazione
 Art. 15
@@ -347,23 +372,235 @@ Diritto previgente: abrogazione
 Sono abrogate:
 a.
 
-l’ordinanza del 17 ottobre 19845 concernente la salvaguardia della sovranità
+9
+
+6
+
+l’ordinanza del 17 ottobre 19849 concernente la salvaguardia della sovranità
 dello spazio aereo;
+
+[RU 1984 1195, 1997 814, 2001 509, 2003 253]
+
+Salvaguardia della sovranità sullo spazio aereo. O
 
 b.
 
-l’ordinanza dell’8 novembre 19896 concernente la salvaguardia della sovranità sullo spazio aereo in caso di navigazione aerea non limitata.
-
 Art. 18
 
+748.111.1
+
+l’ordinanza dell’8 novembre 198910 concernente la salvaguardia della sovranità sullo spazio aereo in caso di navigazione aerea non limitata.
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2005.
 
-5
-6
+10
 
-6
-
-[RU 1984 1195, 1997 814, 2001 509, 2003 253]
 [RU 1989 2360, 2001 511]
+
+7
+
+748.111.1
+
+Aviazione
+
+Allegato11
+(art. 4 cpv. 2)
+
+Autorizzazione di sorvolo e atterraggio di aeromobili militari
+esteri e altri aeromobili di Stato
+N.
+
+Tipo di autorizzazione
+
+1.
+
+Sorvoli e atterraggi di persone,
+compresi militari non armati
+nonché trasporti di materiale
+diverso da armi, munizioni e
+altro materiale bellico con
+aeromobili da trasporto
+Autorizzazioni annuali per
+sorvoli e atterraggi di persone,
+compresi militari non armati
+nonché trasporti di materiale
+diverso da armi, munizioni e
+altro materiale bellico, per voli
+d’istruzione e voli a scopo
+umanitario
+
+2.
+
+3.
+
+4.
+
+11
+12
+
+8
+
+Sorvoli e atterraggi di aeromobili
+da trasporto, che non possono
+essere autorizzati secondo il
+numero 1, segnatamente per
+misure di mantenimento della
+pace
+Trasporti di armi, munizioni o
+altro materiale bellico
+
+Condizioni e limitazioni
+
+1. Le autorizzazioni
+annuali possono essere rilasciate, se il
+numero di voli lo
+giustifica.
+2. L’autorizzazione è
+rilasciata soltanto per
+gli aeromobili menzionati nella domanda.
+
+1. Sono rilasciate soltanto autorizzazioni singole.
+2. L’autorizzazione è
+rilasciata soltanto se
+sono disponibili le
+relative autorizzazioni
+per l’importazione,
+l’esportazione o il
+transito e i requisiti in
+materia di sicurezza
+sono soddisfatti conformemente alle prescrizioni tecniche
+dell’Organizzazione
+dell’aviazione civile
+internazionale
+(ICAO)12.
+
+Previa intesa
+
+Informazione
+simultanea
+
+–
+
+DDPS/FA
+
+–
+
+DDPS/FA
+DFAE/
+DDIP
+
+DDPS/FA
+DFAE/
+DDIP
+
+SG-DDPS
+(Sipol)
+
+DEFR/
+–
+SECO
+DDPS/FA
+DFAE/DDIP
+
+Introdotto dal n. II dell’O del 14 mar. 2014, in vigore da 1° apr. 2014 (RU 2014 701).
+Le prescrizioni tecniche possono essere consultate online sul sito dell’UFAC all’indirizzo
+www.bazl.admin.ch>Documentazione>Basi legali oppure presso l’UFAC e i servizi
+d’informazione degli aeroporti nazionali nelle lingue francese o inglese.
+
+748.111.1
+
+Salvaguardia della sovranità sullo spazio aereo. O
+
+N.
+
+Tipo di autorizzazione
+
+Condizioni e limitazioni
+
+Previa intesa
+
+Informazione
+simultanea
+
+5.
+
+Sorvoli e atterraggi di aeromobili
+militari stranieri appartenenti a
+determinate categorie, come gli
+aeromobili di ricognizione e gli
+aeromobili da combattimento
+non armati, segnatamente per la
+partecipazione ad airshow, lo
+scambio di piloti o la partecipazione a gare
+
+–
+
+DDPS/FA
+
+6.
+
+Sorvoli e atterraggi di aeromobili
+militari stranieri appartenenti a
+determinate categorie, come gli
+aeromobili di ricognizione e gli
+aeromobili da combattimento
+non armati, segnatamente per
+scopi d’allenamento
+
+7.
+
+Autorizzazioni annuali per
+sorvoli non armati e atterraggi,
+indipendentemente dal tipo di
+aeromobile, che avvengono da
+parte dell’ONU, dell’OSCE e
+degli Stati membri dell’OSCE
+nel quadro di attività dell’OSCE
+quali misure a carattere diplomatico e misure per il mantenimento della pace come l’esecuzione
+di misure miranti a rafforzare la
+fiducia e la sicurezza (CSBM) e
+nel quadro dell’accordo
+Open Sky14
+
+1. Sono rilasciate soltanto autorizzazioni singole.
+2. Le domande devono
+contenere i dati previsti dalla Pubblicazione
+svizzera
+d’informazioni aeronautiche (AIP)13, capitolo GEN 1.2 1,
+numero 5.
+1. Sono rilasciate soltanto autorizzazioni
+singole.
+2. Le domande devono
+contenere i dati previsti dalla Pubblicazione
+svizzera d’informazioni aeronautiche
+(AIP), capitolo GEN
+1.2 1, numero 5.
+Le autorizzazioni annuali
+possono essere rilasciate,
+se il numero di voli lo
+giustifica.
+
+13
+
+L’AIP (Aeronautical Information Publication) può essere ottenuta, dietro pagamento,
+presso Skyguide, Casella postale 23, 8602 Wangen bei Dübendorf; www.skyguide.ch oppure può essere consultata gratuitamente presso l’UFAC, Mühlestrasse 2, 3063 Ittigen.
+www.osce.org/de/library/14129
+
+14
+
+DDPS/FA
+–
+DFAE/DDIP
+
+DDPS/FA
+SG-DDPS
+DFAE/DDIP (Sipol)
+
+9
+
+748.111.1
+
+10
+
+Aviazione
