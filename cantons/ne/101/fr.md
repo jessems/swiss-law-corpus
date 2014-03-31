@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "101"
 title: "Constitution de la République et Canton de Neuchâtel"
 lang: "fr"
-version: "2013-05-28"
-source: "https://www.lexfind.ch/tolv/53059/fr"
+version: "2014-04-01"
+source: "https://www.lexfind.ch/tolv/53060/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9978"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Constitution
 de la République et Canton de Neuchâtel (Cst. NE)
 
 Etat au
-28 mai 2013
+er
+1 avril 2014
 
 Le peuple du canton de Neuchâtel,
 conscient de ses responsabilités à l’égard de la personne humaine, de la
@@ -171,6 +172,7 @@ Art. 10
 
 Sont interdites les lois rétroactives
 supplémentaires pour les particuliers.
+1
 
 qui
 
@@ -179,8 +181,6 @@ entraînent
 des
 
 charges
-
-1
 
 La liberté personnelle est garantie.
 
@@ -851,9 +851,8 @@ judiciaires.
 er
 
 Modifié par D accepté en votation populaire le 5 juin 2005; promulgué le 1 juillet 2005 (FO
-2005 N° 34) et contre-projet du D accepté en votation populaire le 17 juin 2012 (FO 2012 N°
-er
-15) avec effet au 1 septembre 2012
+2005 N° 34) et par contre-projet du D accepté en votation populaire le 17 juin 2012;
+promulgué le 24 mars 2014 (FO 2014 N° 13)
 Modifié par D accepté en votation populaire le 17 juin 2007; promulgué le 14 novembre 2007
 (FO 2007 N° 86)
 
