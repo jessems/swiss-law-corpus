@@ -3,326 +3,229 @@ jurisdiction: "BL"
 number: "233"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/10490/de"
+version: "2014-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/233/versions/4332/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2832"
-format: "pdf"
+format: "lexwork"
 ---
 
-1
-
 233
 
-Einführungsgesetz
-zum Bundesgesetz über Schuldbetreibung und Konkurs
-(EG SchKG)1
-Vom 19. September 1996 2
-GS 32.753 – Vademekum dieses Erlasses
-
-Der Landrat des Kantons Basel-Landschaft beschliesst:
-A.
-
-Organisatorische Bestimmungen
-
-§ 13
-Betreibungs- und Konkurskreis
-Das Gebiet des Kantons Basel-Landschaft bildet einen Betreibungs- und Konkurskreis.
-§ 24
-Betreibungs- und Konkursamt
-1
-Das Betreibungs- und Konkursamt Basel-Landschaft ist eine Hauptabteilung
-der Zivilrechtsverwaltung.
-2
-Die Sicherheitsdirektion ist zuständig für die Verwahrung, Versteigerung und
-Verwertung von Fahrnisgegenständen aus Pfändungs- und Konkursmassen,
-soweit diese nicht durch das Betreibungs- und Konkursamt durchgeführt werden.
-Das Nähere regelt der Regierungsrat.
-§ 2a 5
-Elektronische Führung der Register und Zugriffe
-1
-Die Betreibungs- und Konkursämter führen ihre Register elektronisch.
-2
-Der Regierungsrat regelt den elektronischen Zugriff auf die Protokolle und
-Register der Betreibungs- und Konkursämter.
-3
-Behörden erhalten Zugriff, sofern sie dies zur Erfüllung ihrer gesetzlichen
-Aufgaben benötigen.
-§ 36
-Ausstand
-1
-Befindet sich eine Person des Betreibungs- oder Konkursamtes im Ausstand,
-so weist die Leitung der Zivilrechtsverwaltung dieses Verfahren einer anderen
-Person des Amtes zu.
-1
-2
-3
-4
-5
-6
-
-Fassung vom 11. November 2004 (GS 35.614), in Kraft seit 1. August 2005.
-In der Volksabstimmung vom 1. Dezember 1996 angenommen.
-Fassung vom 22. März 2012 (GS 37.1079), in Kraft seit 1. Januar 2014.
-Fassung vom 22. März 2012 (GS 37.1079), in Kraft seit 1. Januar 2014.
-Ergänzung vom 11. November 2004 (GS 35.614), in Kraft seit 1. August 2005.
-Fassung vom 22. März 2012 (GS 37.1079), in Kraft seit 1. Januar 2014.
-
-92 - 1.1.2014
-
-2
-2
-
-233
-Über streitige Ausstandsbegehren entscheidet die Aufsichtsbehörde.
-
-§41
-§ 52
-Bearbeitung durch Private, Regress bei Schäden
-W erden Privatpersonen zu ausserordentlichen Konkursverwalterinnen und
-Konkursverwaltern, Sachwalterinnen und Sachwaltern, Liquidatorinnen und
-Liquidatoren sowie zu Hilfspersonen ernannt, unterstehen sie dem Amtsgeheimnis und der behördlichen Aufsicht.
-2
-Voraussetzung für die Ernennung ist eine Berufshaftpflichtversicherung mit
-genügender Deckung.
-3
-Die ernennende Instanz holt vor der Ernennung von Privaten Konkurrenzofferten ein und vereinbart ein Kostendach. Bei Vorliegen unvorhersehbarer Umstände kann das Kostendach mit Zustimmung der ernennenden Instanz überschritten werden.
-4
-W enn der Kanton für Schäden, welche Private verursacht haben, haftbar
-gemacht wird, kann er bei Vorliegen eines Verschuldens vollumfänglich auf diese
-Regress nehmen. Der Regressanspruch verjährt nach einem Jahr ab Kenntnis
-des Schadens, längstens nach zehn Jahren seit Schadenszufügung.
-5
-Regressklagen sind beim Bezirksgericht Liestal einzureichen. Im Übrigen gilt
-die Zivilprozessordnung3 .
-1
-
-§ 64
-Aufsichtsbehörde
-Die Aufsicht über das Betreibungs- und Konkursamt nach Artikel 13 SchKG 5 übt
-die Dreierkammer der Abteilung Zivilrecht des Kantonsgerichts aus.
-§ 76
-Depositenanstalten
-Depositenanstalt nach Artikel 24 SchKG 7 ist jedes dem Bankengesetz8 unterstellte Institut sowie der Kanton.
-
-B.
-
-W eitere Bestimmungen
-
-§8
-Unvereinbarkeit
-Leitung und Personal des Betreibungsamtes und des Konkursamtes dürfen nicht
-Mitglieder der Verwaltungsorgane von Kreditinstituten, Inkasso-Organisationen
-oder ähnlichen Institutionen sein.
-1
-2
-3
-4
-5
-6
-7
-8
-
-Aufgehoben am 22. März 2012 (GS 37.1079), mit Wirkung ab 1. Januar 2014.
-Fassung vom 11. November 2004 (GS 35.614), in Kraft seit 1. August 2005.
-GS 22.34, SGS 221
-Fassung vom 22. März 2012 (GS 37.1079), in Kraft seit 1. Januar 2014.
-SR 281.1
-Fassung vom 11. November 2004 (GS 35.614), in Kraft seit 1. August 2005.
-SR 281.1
-SR 952.0
-
-3
-
-233
-
-§ 8a 1
-Faksimileunterschrift
-Für die Unterzeichnung von Protokollen, Urkunden und Verfügungen können
-Faksimilestempel oder -aufdrucke verwendet werden.
-§ 92
-Zustellung von Betreibungsurkunden
-1
-Die Betreibungsurkunden werden durch die Post oder das Betreibungsamt
-zugestellt.
-2
-Gelingt diese Zustellung nicht, so wird sie ersetzt durch:
-a. polizeiliche Zustellung der Betreibungsurkunden oder
-b. polizeiliche Zuführung der Schuldnerin oder des Schuldners auf das Betreibungsamt zur Aushändigung der Urkunde.
-3
-
-In letzter Line erfolgt die Zustellung durch Publikation im Amtsblatt.
-Der Regierungsrat kann über das Zustellverfahren ergänzende Vorschriften
-erlassen.
-4
-
-§ 10
-Handelsregisterverzeichnis
-Das Betreibungsamt führt kein eigenes Handelsregisterverzeichnis nach Artikel
-15 Absatz 4 SchKG, wenn es permanenten Zugriff zum Handelsregisteramt hat.
-§ 113
-Beschwerdeverfahren
-1
-Soweit das Bundesrecht keine Regelung vorsieht, richtet sich das Beschwerdeverfahren vor dem Kantonsgericht nach dem Verwaltungsverfahrensgesetz vom
-13. Juni 1988 4 .
-2
-Die Dreierkammer der Abteilung Zivilrecht des Kantonsgerichts kann die Beschwerdeentscheide im Zirkulationsverfahren treffen.5
-§ 12
-Verwaltungsverfügungen als Rechtsöffnungstitel
-Die Verfügungen folgender Behörden, die Private zu einer Geldzahlung oder
-Sicherheitsleistung verpflichten, sind einem Urteil gleichgestellt (Artikel 80
-SchKG):
-a. Verfügungen von kantonalen Behörden;
-b. Verfügungen von Gemeindebehörden;
-c. Verfügungen öffentlich-rechtlicher Körperschaften;
-d. Verfügungen ausserkantonaler Behörden, soweit interkantonale Abkommen
-dies vorsehen.
-
-1
-2
-3
-4
-5
-
-Ergänzung vom 11. November 2004 (GS 35.614), in Kraft seit 1. August 2005.
-Fassung vom 11. November 2004 (GS 35.614), in Kraft seit 1. August 2005.
-Fassung vom 22. Februar 2001 (GS 34.193), in Kraft seit 1. April 2002.
-GS 29.677, SGS 175
-Fassung vom 12. März 2009 (GS 37.104), in Kraft seit 1. Januar 2011.
-
-92 - 1.1.2014
-
-4
-
-233
-
-§ 13
-Gepfändete Liegenschaft in einer Katastergemeinde
-1
-W ird eine Liegenschaft in einer Katastergemeinde gepfändet, meldet dies das
-Betreibungsamt dem Katasterführer oder der Katasterführerin der Gemeinde.
-2
-Der Katasterführer oder die Katasterführerin trägt die Verfügungsbeschränkung
-infolge Pfändung nach der Grundbuchverordnung im Katasterbuch ein.
-§ 13a 1
-
-Ausgeschlagene Erbschaften und Konkursmasse juristischer
-Personen bei Konkurseinstellung
-1
-Zuständige Behörde nach Artikel 230a SchKG ist für Liegenschaften die Bauund Umweltschutzdirektion, ansonsten die Sicherheitsdirektion.2
-2
-Dem Staat übertragene Vermögenswerte werden der laufenden Rechnung der
-Finanz- und Kirchendirektion gutgeschrieben.
-§ 143
-Richterliche Zuständigkeiten und Verfahren
-Für die richterlichen Zuständigkeiten und das Verfahren gelten das Einführungsgesetz zur Schweizerischen Zivilprozessordnung4 und die Schweizerische
-Zivilprozessordnung5 .
-
-C.
-
-Schlussbestimmungen
-
-§ 15
-Änderung der Zivilprozessordnung
-Das Gesetz vom 21. September 1961 6 betreffend die Zivilprozessordnung (ZPO)
-wird wie folgt geändert: ...7
-§ 16
-Aufhebung bisherigen Rechts
-Das Gesetz vom 31. August 1891 8 betreffend Einführung des Bundesgesetzes
-über Schuldbetreibung und Konkurs wird aufgehoben.
-§ 17
-Inkrafttreten
-Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes9 .
-2
-Das Gesetz bedarf der Genehmigung des Bundes 10 .
+Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs \*
 
-1
+(EG SchKG)
 
-1 Ergänzung vom 11. November 2004 (GS 35.614), in Kraft seit 1. August 2005.
-2 Fassung vom 22. März 2012 (GS 37.1079), in Kraft seit 1. Januar 2014.
-3 Fassung vom 23. September 2010 (GS 37.263), in Kraft seit 1. Januar 2011.
-4 GS 37.256, SGS 221
-5 SR 272
-6 GS 22.34, SGS 221
-7 GS 32.756
-8 GS 14.139, SGS 233
-9 Vom Regierungsrat am 28. Januar 1997 auf den 1. Februar 1997 in Kraft gesetzt.
-10 Vom Bund genehmigt am 21. Januar 1997
+Vom 19.09.1996 (Stand 01.04.2014)
 
-Vademekum
-Erlasstitel
+Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
-Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs (EG SchKG)
+# 1 Organisatorische Bestimmungen
 
-SGS-Nr.
+###### § 1 \* Betreibungs- und Konkurskreis
 
-233
+<sup>1</sup> Das Gebiet des Kantons Basel-Landschaft bildet einen Betreibungs- und Konkurskreis.
 
-GS-Nr.
+###### § 2 \* Betreibungs- und Konkursamt
 
-32.753
+<sup>1</sup> Das Betreibungs- und Konkursamt Basel-Landschaft ist eine Hauptabteilung der Zivilrechtsverwaltung.
 
-Erlassdatum 19. September 1996 (LRV 1996-092)
-In Kraft seit
+<sup>2</sup> Die Sicherheitsdirektion ist zuständig für die Verwahrung, Versteigerung und Verwertung von Fahrnisgegenständen aus Pfändungs- und Konkursmassen, soweit diese nicht durch das Betreibungs- und Konkursamt durchgeführt werden. Das Nähere regelt der Regierungsrat.
 
-1. Februar 1997
+<sup>3</sup> Die Sicherheitsdirektion ist zuständig für die Verwahrung, Versteigerung und Verwertung von Fahrnisgegenständen aus Pfändungs- und Konkursmassen, soweit diese nicht durch die Betreibungs- und Konkursämter durchgeführt werden. Das Nähere regelt der Regierungsrat. \*
 
-> Übersicht Systematische Gesetzessammlung des Kantons BL
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
-sind. > Mehr
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-Datum
+###### § 2a \* Elektronische Führung der Register und Zugriffe
 
-GS-Nr.
+<sup>1</sup> Die Betreibungs- und Konkursämter führen ihre Register elektronisch.
 
-In Kraft seit
+<sup>2</sup> Der Regierungsrat regelt den elektronischen Zugriff auf die Protokolle und Register der Betreibungs- und Konkursämter.
 
-Bemerkungen
+<sup>3</sup> Behörden erhalten Zugriff, sofern sie dies zur Erfüllung ihrer gesetzlichen Aufgaben benötigen.
 
-22.03.2012
+###### § 3 \* Ausstand
 
-37.1079
+<sup>1</sup> Befindet sich eine Person des Betreibungs- oder Konkursamtes im Ausstand, so weist die Leitung der Zivilrechtsverwaltung dieses Verfahren einer anderen Person des Amtes zu.
 
-01/01/2014
+<sup>2</sup> Über streitige Ausstandsbegehren entscheidet die Aufsichtsbehörde.
 
-wg. Entlastungspaket 12/15
+###### § 4 \* …
 
-23.09.2010
+###### § 5 \* Bearbeitung durch Private, Regress bei Schäden
 
-37.256
+<sup>1</sup> Werden Privatpersonen zu ausserordentlichen Konkursverwalterinnen und Konkursverwaltern, Sachwalterinnen und Sachwaltern, Liquidatorinnen und Liquidatoren sowie zu Hilfspersonen ernannt, unterstehen sie dem Amtsgeheimnis und der behördlichen Aufsicht.
 
-01.01.2011
+<sup>2</sup> Voraussetzung für die Ernennung ist eine Berufshaftpflichtversicherung mit genügender Deckung.
 
-mit EG ZPO
+<sup>3</sup> Die ernennende Instanz holt vor der Ernennung von Privaten Konkurrenzofferten ein und vereinbart ein Kostendach. Bei Vorliegen unvorhersehbarer Umstände kann das Kostendach mit Zustimmung der ernennenden Instanz überschritten werden.
 
-12.03.2009
+<sup>4</sup> Wenn der Kanton für Schäden, welche Private verursacht haben, haftbar gemacht wird, kann er bei Vorliegen eines Verschuldens vollumfänglich auf diese Regress nehmen. Der Regressanspruch verjährt nach 1 Jahr ab Kenntnis des Schadens, längstens nach 10 Jahren seit Schadenszufügung.
 
-37.85
+<sup>5</sup> ... \*
 
-01.01.2011
+###### § 6 \* Aufsichtsbehörde
 
-mit EG StPO
+<sup>1</sup> Die Aufsicht über das Betreibungs- und Konkursamt nach Art. 13 SchKG[^2] üben aus:
 
-16.11.2006
+- a. der Regierungsrat als administrative Aufsichtsbehörde;
+- b. die Dreierkammer der Abteilung Zivilrecht des Kantonsgerichts als Rechtsmittelbehörde.
 
-36.213
+<sup>2</sup> Der Regierungsrat ist als administrative Aufsichtsbehörde zuständig für:
 
-01.08.2007
+- a. erstinstanzliche Entscheide, die das Bundesrecht der Aufsichtsbehörde überträgt;
+- b. Entscheide über strittige Ausstandsbegehren (§ 3 Abs. 3 dieses Gesetzes);
+- c. Entscheide über aufsichtsrechtliche Anzeigen und über Disziplinarmassnahmen;
+- d. Prüfung der Geschäftsführung des Betreibungs- und Konkursamts gemäss Art. 14 Abs. 1 SchKG[^3].
 
-LRV 2005-052
+<sup>3</sup> Die Dreierkammer der Abteilung Zivilrecht des Kantonsgerichts ist als Rechtsmittelbehörde zuständig für:
 
-11.11.2004
+- a. Beurteilung von Beschwerden nach Art. 17 SchKG[^4];
+- b. Beurteilung von Beschwerden gegen Entscheide des Regierungsrats als administrative Aufsichtsbehörde gemäss § 6 Abs. 2 Bst. a und b dieses Gesetzes sowie gegen solche gemäss § 6 Abs. 2 Bst. c dieses Gesetzes, die eine Disziplinarmassnahme aussprechen. Gegen die übrigen Entscheide des Regierungsrats gemäss § 6 Abs. 2 Bst. c ist die Beschwerde an das Kantonsgericht, Abteilung Zivilrecht, nicht zulässig.
 
-35.614
+<sup>4</sup> Kantonsgericht und Regierungsrat übermitteln einander ihre Entscheide.
 
-01.08.2005
+###### § 7 \* Depositenanstalten
 
-LRV 2004-126
+<sup>1</sup> Depositenanstalt nach Art. 24 SchKG[^5] ist jedes dem Bankengesetz[^6] unterstellte Institut sowie der Kanton.
 
-22.02.2001
+# 2 Weitere Bestimmungen
 
-34.193
+###### § 8 Unvereinbarkeit
 
-01.04.2002
+<sup>1</sup> Leitung und Personal des Betreibungsamts und des Konkursamts dürfen nicht Mitglieder der Verwaltungsorgane von Kreditinstituten, Inkasso-Organisationen oder ähnlichen Institutionen sein.
 
-LRV 2000-090
+###### § 8a \* Faksimileunterschrift
+
+<sup>1</sup> Für die Unterzeichnung von Protokollen, Urkunden und Verfügungen können Faksimilestempel oder -aufdrucke verwendet werden.
+
+###### § 9 \* Zustellung von Betreibungsurkunden
+
+<sup>1</sup> Die Betreibungsurkunden werden durch die Post oder das Betreibungsamt zugestellt.
+
+<sup>2</sup> Gelingt diese Zustellung nicht, so wird sie ersetzt durch:
+
+- a. polizeiliche Zustellung der Betreibungsurkunden oder
+- b. polizeiliche Zuführung der Schuldnerin oder des Schuldners auf das Betreibungsamt zur Aushändigung der Urkunde.
+
+<sup>3</sup> In letzter Linie erfolgt die Zustellung durch Publikation im Amtsblatt.
+
+<sup>4</sup> Der Regierungsrat kann über das Zustellverfahren ergänzende Vorschriften erlassen.
+
+###### § 10 Handelsregisterverzeichnis
+
+<sup>1</sup> Das Betreibungsamt führt kein eigenes Handelsregisterverzeichnis nach Art. 15 Abs. 4 SchKG[^7], wenn es permanenten Zugriff zum Handelsregisteramt hat.
+
+###### § 11 \* Beschwerdeverfahren
+
+<sup>1</sup> Soweit das Bundesrecht keine Regelung vorsieht, richtet sich das Beschwerdeverfahren vor dem Kantonsgericht nach dem Verwaltungsverfahrensgesetz vom 13. Juni 1988[^8].
+
+<sup>2</sup> Die Dreierkammer der Abteilung Zivilrecht des Kantonsgerichts kann die Beschwerdeentscheide im Zirkulationsverfahren treffen. \*
+
+###### § 12 Verwaltungsverfügungen als Rechtsöffnungstitel
+
+<sup>1</sup> Die Verfügungen folgender Behörden, die Private zu einer Geldzahlung oder Sicherheitsleistung verpflichten, sind einem Urteil gleichgestellt (Art. 80 SchKG):
+
+- a. Verfügungen von kantonalen Behörden;
+- b. Verfügungen von Gemeindebehörden;
+- c. Verfügungen öffentlich-rechtlicher Körperschaften;
+- d. Verfügungen ausserkantonaler Behörden, soweit interkantonale Abkommen dies vorsehen.
+
+###### § 13 Gepfändete Liegenschaft in einer Katastergemeinde
+
+<sup>1</sup> Wird eine Liegenschaft in einer Katastergemeinde gepfändet, meldet dies das Betreibungsamt dem Katasterführer oder der Katasterführerin der Gemeinde.
+
+<sup>2</sup> Der Katasterführer oder die Katasterführerin trägt die Verfügungsbeschränkung infolge Pfändung nach der Grundbuchverordnung im Katasterbuch ein.
+
+###### § 13a \* Ausgeschlagene Erbschaften und Konkursmasse juristischer Personen bei Konkurseinstellung
+
+<sup>1</sup> Zuständige Behörde nach Art. 230a SchKG ist für Liegenschaften die Bau- und Umweltschutzdirektion, ansonsten die Sicherheitsdirektion. \*
+
+<sup>2</sup> Dem Staat übertragene Vermögenswerte werden der laufenden Rechnung der Finanz- und Kirchendirektion gutgeschrieben.
+
+###### § 14 \* Richterliche Zuständigkeiten und Verfahren
+
+<sup>1</sup> Für die richterlichen Zuständigkeiten und das Verfahren gelten das Einführungsgesetz zur Schweizerischen Zivilprozessordnung[^9] und die Schweizerische Zivilprozessordnung[^10].
+
+# 3 Schlussbestimmungen
+
+###### § 15 Änderung der Zivilprozessordnung
+
+<sup>1</sup> Das Gesetz vom 21. September 1961[^11] betreffend die Zivilprozessordnung (ZPO) wird wie folgt geändert: ...[^12]
+
+###### § 16 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Das Gesetz vom 31. August 1891[^13] betreffend Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs wird aufgehoben.
+
+###### § 17 Inkrafttreten
+
+<sup>1</sup> Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes.[^14]
+
+<sup>2</sup> Das Gesetz bedarf der Genehmigung des Bundes.[^15]
+
+GS 32.753
+
+# Anhänge
+
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/24799)
+
+# Änderungstabelle - Nach Beschlussdatum
+
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 19.09.1996 | 01.02.1997 | Erlass | Erstfassung | GS 32.753 |
+| 22.02.2001 | 01.04.2002 | § 11 | totalrevidiert | GS 34.193 |
+| 11.11.2004 | 01.08.2005 | Erlasstitel | geändert | GS 35.614 |
+| 11.11.2004 | 01.08.2005 | § 2a | eingefügt | GS 35.614 |
+| 11.11.2004 | 01.08.2005 | § 5 | totalrevidiert | GS 35.614 |
+| 11.11.2004 | 01.08.2005 | § 7 | totalrevidiert | GS 35.614 |
+| 11.11.2004 | 01.08.2005 | § 8a | eingefügt | GS 35.614 |
+| 11.11.2004 | 01.08.2005 | § 9 | totalrevidiert | GS 35.614 |
+| 11.11.2004 | 01.08.2005 | § 13a | eingefügt | GS 35.614 |
+| 12.03.2009 | 01.01.2011 | § 11 Abs. 2 | geändert | GS 37.104 |
+| 23.09.2010 | 01.01.2011 | § 14 | totalrevidiert | GS 37.263 |
+| 22.03.2012 | 01.01.2014 | § 1 | totalrevidiert | GS 37.1079 |
+| 22.03.2012 | 01.01.2014 | § 2 | totalrevidiert | GS 37.1079 |
+| 22.03.2012 | 01.01.2014 | § 3 | totalrevidiert | GS 37.1079 |
+| 22.03.2012 | 01.01.2014 | § 4 | aufgehoben | GS 37.1079 |
+| 22.03.2012 | 01.04.2014 | § 2 Abs. 3 | eingefügt | wg. GS 38.37 |
+| 22.03.2012 | 01.04.2014 | § 5 Abs. 5 | aufgehoben | wg. GS 38.37 |
+| 22.03.2012 | 01.04.2014 | § 13a Abs. 1 | geändert | wg. GS 38.37 |
+| 27.03.2014 | 01.01.2014 | § 6 | totalrevidiert | GS 2014.057 |
+
+# Änderungstabelle - Nach Paragraf
+
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 19.09.1996 | 01.02.1997 | Erstfassung | GS 32.753 |
+| Erlasstitel | 11.11.2004 | 01.08.2005 | geändert | GS 35.614 |
+| § 1 | 22.03.2012 | 01.01.2014 | totalrevidiert | GS 37.1079 |
+| § 2 | 22.03.2012 | 01.01.2014 | totalrevidiert | GS 37.1079 |
+| § 2 Abs. 3 | 22.03.2012 | 01.04.2014 | eingefügt | wg. GS 38.37 |
+| § 2a | 11.11.2004 | 01.08.2005 | eingefügt | GS 35.614 |
+| § 3 | 22.03.2012 | 01.01.2014 | totalrevidiert | GS 37.1079 |
+| § 4 | 22.03.2012 | 01.01.2014 | aufgehoben | GS 37.1079 |
+| § 5 | 11.11.2004 | 01.08.2005 | totalrevidiert | GS 35.614 |
+| § 5 Abs. 5 | 22.03.2012 | 01.04.2014 | aufgehoben | wg. GS 38.37 |
+| § 6 | 27.03.2014 | 01.01.2014 | totalrevidiert | GS 2014.057 |
+| § 7 | 11.11.2004 | 01.08.2005 | totalrevidiert | GS 35.614 |
+| § 8a | 11.11.2004 | 01.08.2005 | eingefügt | GS 35.614 |
+| § 9 | 11.11.2004 | 01.08.2005 | totalrevidiert | GS 35.614 |
+| § 11 | 22.02.2001 | 01.04.2002 | totalrevidiert | GS 34.193 |
+| § 11 Abs. 2 | 12.03.2009 | 01.01.2011 | geändert | GS 37.104 |
+| § 13a | 11.11.2004 | 01.08.2005 | eingefügt | GS 35.614 |
+| § 13a Abs. 1 | 22.03.2012 | 01.04.2014 | geändert | wg. GS 38.37 |
+| § 14 | 23.09.2010 | 01.01.2011 | totalrevidiert | GS 37.263 |
+
+[^1]: In der Volksabstimmung vom 1. Dezember 1996 angenommen.
+[^2]: SR 281.1
+[^3]: SR 281.1
+[^4]: SR 281.1
+[^5]: SR 281.1
+[^6]: SR 952.0
+[^7]: SR 281.1
+[^8]: SGS 175
+[^9]: SGS 221
+[^10]: SR 272
+[^11]: GS 22.34, SGS 221
+[^12]: GS 32.756
+[^13]: GS 14.139
+[^14]: Vom Regierungsrat am 28. Januar 1997 auf den 1. Februar 1997 in Kraft gesetzt.
+[^15]: Vom Bund genehmigt am 21. Januar 1997
