@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "573.211"
 title: "Heilmittelverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/86078/de"
+version: "2014-04-01"
+source: "https://www.lexfind.ch/tolv/86080/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17510"
 format: "pdf"
 ---
@@ -67,7 +67,7 @@ Arzneimittelinformationen und den dafür verwendeten Anpreisungen, bevor sie
 diese Arzneimittel in den Verkehr bringen.
 1
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 1
 
@@ -146,6 +146,29 @@ Der Kantonsapotheker ist zuständig zur Erteilung von Ausnahmebewilligungen
 für den Versandhandel (Art. 27 Abs. 4 HMG).
 2
 
+§ 9a 5
+
+Datenbekanntgabe
+
+Zur Bekämpfung des Missbrauchs mit gefälschten oder mehrfach beschafften
+Rezepten dürfen der Kantonsapotheker und der Kantonsarzt den Apothekern und
+Ärzten folgende Informationen bekanntgeben:
+a) Name und Vorname;
+b) Adresse, Wohnort und Wohnkanton;
+c) Geburtsdatum und Geschlecht;
+d) Kopie des gefälschten oder mehrfach beschafften Rezepts.
+2
+Der Datenaustausch kann im Abrufverfahren erfolgen.
+3
+Das zuständige Departement erlässt die notwendigen organisatorischen und
+technischen Vorschriften. Diese regeln mindestens folgende Punkte:
+a) Bezeichnung der Zugriffsberechtigten;
+b) Sorgfaltspflichten der Zugriffsberechtigten;
+c) Zuständigkeit für Erteilung, Aktualisierung und Entzug der Zugriffsberechtigungen;
+d) technische Massnahmen zum Schutz vor unbefugtem Zugriff;
+e) Verantwortung für den technischen Betrieb der Datenplattform.
+1
+
 B. Öffentliche Apotheken
 § 10
 
@@ -172,6 +195,11 @@ c) unblutige Körperfunktionsmessungen im Bereich der Gesundheitsvorsorge
 sowie klinisch-chemische Analysen mittels Kapillarblutentnahmen.
 1
 
+SRSZ 1.1.2015
+
+3
+
+573.211
 § 12
 
 Dokumentations- und Kennzeichnungspflicht
@@ -192,12 +220,6 @@ Diese wird zusammen mit der Berufsausübungsbewilligung vom Amt für Gesundheit 
 Die Abgabe von Heilmitteln hat unter der Kontrolle der Medizinalperson zu
 erfolgen. Es gilt § 12.
 1
-
-SRSZ 1.2.2014
-
-3
-
-573.211
 
 D. Spital- und Heimapotheken
 § 14
@@ -231,10 +253,15 @@ verschreibungspflichtige Medizinprodukte abgeben.
 Drogisten in Ortschaften ohne Apotheke ist mit Bewilligung des Kantonsapothekers die Abgabe von Arzneimittel der Kategorie C gestattet, wenn die nächste
 öffentliche Apotheke mit einem öffentlichen Verkehrsmittel nicht innerhalb von
 20 Minuten erreichbar ist.
-3
+1
+
+4
+
+573.211
 Sie dürfen keine Rezepte von Medizinalpersonen für Arzneimittel annehmen
 oder ausführen.
-1
+
+3
 
 § 17
 
@@ -242,16 +269,16 @@ Weitere Befugnisse
 
 Drogisten dürfen im Bereich der Gesundheitsvorsorge unblutige Körperfunktionsmessungen vornehmen, sofern sie in der Lage sind, die Tätigkeiten nach dem
 aktuellen Stand der Wissenschaft auszuführen.
+
 IV. Verfahren und Rechtsschutz
+
 § 18
 
 Befugnisse der Kontrollorgane
 
 Dem Kantonsapotheker und den weiteren Kontrollorganen ist bei Inspektionen
 Auskunft zu geben und sie haben Zutritt zu allen Geschäfts-, Betriebs-, Lagerund Praxisräumen und können Einsicht in die Unterlagen nehmen.
-4
 
-573.211
 § 19
 
 Verwaltungsmassnahmen
@@ -272,7 +299,7 @@ trägt der Betrieb, sofern sich die Massnahme als berechtigt erweist.
 Verfahren und Rechtsschutz
 
 Das Verfahren für den Erlass und die Anfechtung von Verfügungen richtet sich
-nach dem Verwaltungsrechtspflegegesetz 5.
+nach dem Verwaltungsrechtspflegegesetz 6.
 2
 Gegen Verfügungen des Amtes für Gesundheit und Soziales sowie des Kantonsapothekers kann innert 20 Tagen seit Eröffnung beim Regierungsrat Beschwerde erhoben werden.
 1
@@ -283,6 +310,11 @@ Gebühren
 
 Der Regierungsrat legt die Gebühren für die Erteilung von Bewilligungen sowie
 für andere Verrichtungen fest.
+SRSZ 1.1.2015
+
+5
+
+573.211
 V. Schlussbestimmungen
 § 22
 
@@ -303,25 +335,17 @@ Bis zur Bestätigung dürfen sie weiter abgegeben werden.
 
 Änderung eines Erlasses
 
-Die Vollzugsverordnung zur Gesundheitsverordnung 6 wird wie folgt geändert:
+Die Vollzugsverordnung zur Gesundheitsverordnung 7 wird wie folgt geändert:
 
 § 7 Bst. s (neu)
 [Eine Berufsausübungsbewilligung benötigen folgende medizinische Fachpersonen, sofern sie ihre Tätigkeit in eigener fachlicher Verantwortung ausüben (§ 18
 Abs. 2 GesV):]
 s) Dentalhygienikerinnen und Dentalhygieniker.
-SRSZ 1.2.2014
-
-5
-
-573.211
-
 § 13 Abs. 2 Satz 1
+2
 Die Bewilligung zur selbstständigen Berufsausübung wird bis zum Ablauf des
 70. Altersjahres befristet. Auf Gesuch hin wird die Bewilligung für jeweils drei
 Jahre erneuert, wenn die Voraussetzungen nach § 22 GesV weiterhin erfüllt sind.
-
-2
-
 § 31a (neu) Dentalhygienikerinnen und Dentalhygieniker
 Dentalhygienikerinnen und Dentalhygieniker sind berechtigt:
 a) selbstständig Zahnreinigungen und Zahnsteinentfernungen vorzunehmen;
@@ -338,16 +362,20 @@ ist eine Zahnärztin oder ein Zahnarzt beizuziehen oder die Patientin oder der
 Patient an eine solche Medizinalperson zu verweisen.
 3
 Die Erteilung einer Berufsausübungsbewilligung setzt voraus, dass die Gesuchstellenden:
+1
+
+6
+
+573.211
+
 a) im Besitz eines eidgenössisch anerkannten Diploms oder eines als gleichwertig anerkannten Ausweises sind;
 b) nach Erlangen des Diploms eine mindestens zweijährige praktische Tätigkeit
 unter fachlicher Aufsicht ausgeübt haben.
-1
-
 § 24
 
 Inkrafttreten
 
-Diese Verordnung tritt am 1. Januar 2011 in Kraft. 7
+Diese Verordnung tritt am 1. Januar 2011 in Kraft. 8
 Sie wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten in die Gesetzsammlung aufgenommen.
 
 1
@@ -355,7 +383,7 @@ Sie wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten in die Gesetzsa
 
 1
 
-GS 22-133.
+GS 22-133 mit Änderungen vom 11. Februar 2014 (GS 24-1b).
 Bundesgesetz über die Arzneimittel und Medizinprodukte vom 15. Dezember 2000, HMG, SR
 812.21, und gestützt darauf erlassenes Verordnungsrecht.
 3
@@ -363,11 +391,16 @@ SRSZ 571.110.
 4
 Verordnung über die Bewilligungen im Arzneimittelbereich vom 17. Oktober 2001 (ArzneimittelBewilligungsverordnung), AMBV, SR 812.212.1.
 5
-SRSZ 234.110.
+Neu eingefügt am 11. Februar 2014.
 6
-SRSZ 571.111; GS 20-492.
+SRSZ 234.110.
 7
-Abl 2010 2777.
+SRSZ 571.111; GS 20-492.
+8
+Abl 2010 2777; Änderungen vom 11. Februar 2014 am 1. April 2014 in Kraft getreten (Abl
+2014 534).
 2
 
-6
+SRSZ 1.1.2015
+
+7
