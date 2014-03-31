@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.31"
 title: "Verordnung über die Wildruhezone La Berra"
 lang: "fr"
-version: "2013-12-01"
-source: "https://www.lexfind.ch/tolv/31830/fr"
+version: "2014-04-01"
+source: "https://www.lexfind.ch/tolv/31833/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6539"
 format: "pdf"
 ---
@@ -164,7 +164,7 @@ Zone de tranquillité de La Berra – O
 
 ANNEXE 2
 
-Réseau officiel d’itinéraires pour les activités de loisirs
+Réseau officiel d’itinéraires pour les activités de loisirs d’été
 
 5
 

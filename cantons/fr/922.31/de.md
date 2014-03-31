@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.31"
 title: "Verordnung über die Wildruhezone La Berra"
 lang: "de"
-version: "2013-12-01"
-source: "https://www.lexfind.ch/tolv/31830/de"
+version: "2014-04-01"
+source: "https://www.lexfind.ch/tolv/31833/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6539"
 format: "pdf"
 ---
@@ -169,7 +169,7 @@ Wildruhezone La Berra – V
 
 BEILAGE 2
 
-Offizielles Routennetz für Freizeitaktivitäten
+Offizielles Routennetz für Freizeitaktivitäten im Sommer
 
 5
 
