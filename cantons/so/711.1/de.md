@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "711.1"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2013-03-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/711.1/versions/4116/show_as_json"
+version: "2014-04-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/711.1/versions/4287/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15094"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Planungs- und Baugesetz\*
 
-Vom 03.12.1978 (Stand 01.03.2013)
+Vom 03.12.1978 (Stand 01.04.2014)
 
 Der Kantonsrat von Solothurn
 
@@ -115,9 +115,7 @@ beschliesst:
 - b) die kantonalen und regionalen Interessen;
 - c) eine zweckmässige Abstimmung mit der Planung der Nachbargemeinden.
 
-###### § 9<sup>bis</sup>\* Digitale Grundlagen
-
-<sup>1</sup> Der Regierungsrat regelt durch Verordnung den elektronischen Austausch von Plänen und Planungsgrundlagen zwischen den Gemeinden und dem Kanton.
+###### § 9<sup>bis</sup>\* …
 
 ###### § 10 2. Zeitliche Durchführung
 
@@ -1579,6 +1577,7 @@ GS 87, 644
 | 05.09.2012 | 01.03.2013 | § 143<sup>bis</sup> | Sachüberschrift geändert | GS 2012, 62 |
 | 05.09.2012 | 01.03.2013 | § 143<sup>bis</sup> Abs. 2 | geändert | GS 2012, 62 |
 | 05.09.2012 | 01.03.2013 | § 158<sup>bis</sup> | eingefügt | GS 2012, 62 |
+| 03.07.2013 | 01.04.2014 | § 9<sup>bis</sup> | aufgehoben | GS 2013, 28 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1600,6 +1599,7 @@ GS 87, 644
 | § 9 Abs. 3 | 26.06.2007 | 01.01.2008 | geändert | - |
 | § 9 Abs. 4 | 26.06.2007 | 01.01.2008 | geändert | - |
 | § 9<sup>bis</sup> | 26.06.2007 | 01.01.2008 | eingefügt | - |
+| § 9<sup>bis</sup> | 03.07.2013 | 01.04.2014 | aufgehoben | GS 2013, 28 |
 | § 10 Abs. 1 | 17.05.1992 | 01.07.1992 | geändert | - |
 | § 13 | 17.05.1992 | 01.07.1992 | aufgehoben | - |
 | § 15 Abs. 1 | 26.06.2007 | 01.01.2008 | geändert | - |
