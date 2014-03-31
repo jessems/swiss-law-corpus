@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.55.1"
 title: "RÈGLEMENT fixant les émoluments en matière administrative"
 lang: "fr"
-version: "2013-10-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/ecd96724-f66c-4214-a5bb-6cb1e67db42f/html"
+version: "2014-04-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/85a29fa0-decb-49aa-a570-e2d8cbbd7108/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19961"
 format: "portal-html"
 ---
@@ -171,11 +171,11 @@ arrête
 | 12. | Détermination de l'âge de location et de vente d'un vidéogramme ou d'un logiciel de loisirs |  |  |  | Fr. 50.- |
 | 13. | Décision sur opposition en matière de fixation de l'âge d'admission à une représentation cinématographique |  |  |  | Fr. 400.- |
 
-# Chapitre III Département des institutions et des relations extérieures[^8]
+# Chapitre III Département des institutions et de la sécurité[^8]
 
 ###### Art. 3[^9]
 
-<sup>1</sup> Le Département des institutions et des relations extérieures perçoit les émoluments suivants :
+<sup>1</sup> Le Département des institutions et de la sécurité perçoit les émoluments suivants :
 
 | A. | Décisions du Conseil d'Etat |  |  |  |  |  |
 |---|---|---|---|---|---|---|
@@ -249,6 +249,7 @@ arrête
 |  | m) | Travaux administratifs (selon le temps requis) |  | Fr. 100.- | à | Fr. 350.-/H |
 |  | n) | Autres mesures relevant du droit de la surveillance (selon le temps requis) |  | Fr. 100.- | à | Fr. 350.-/H |
 |  | o) | Frais liés à des demandes de renseignements, de liste de fondations ou de copies de pièces |  | Fr. 50.- | à | Fr. 500.- |
+| 36. | Formules officielles agréées en matière de droit du bail à loyer : |  |  |  |  | Fr. 200.- |
 
 # Chapitre IV Département de la santé et de l'action sociale
 
