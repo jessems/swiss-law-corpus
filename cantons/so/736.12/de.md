@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "736.12"
 title: "Verordnung über die Schifffahrt"
 lang: "de"
-version: "2010-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/736.12/versions/3471/show_as_json"
+version: "2014-04-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/736.12/versions/4302/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14968"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Schifffahrt
 
-Vom 24.10.1994 (Stand 01.01.2010)
+Vom 24.10.1994 (Stand 01.04.2014)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -42,12 +42,12 @@ beschliesst:
 <sup>1</sup> Der Vollzug der eidgenössischen und kantonalen Vorschriften über die Binnenschifffahrt obliegt folgenden Behörden und Amtsstellen:
 
 - a) Regierungsrat;
-- b) Departement des Innern[^6];
-- c) Bau- und Justizdepartement[^7];
+- b)\* …
+- c) Bau- und Justizdepartement[^6];
 - d) Kantonspolizei;
 - e) Motorfahrzeugkontrolle.
 
-<sup>2</sup> Wo diese Verordnung oder andere Erlasse nichts anderes bestimmen, ist das Departement des Innern für den Vollzug zuständig.
+<sup>2</sup> Wo diese Verordnung oder andere Erlasse nichts anderes bestimmen, ist das Bau- und Justizdepartement für den Vollzug zuständig.\*
 
 ###### § 4 Regierungsrat
 
@@ -57,13 +57,7 @@ beschliesst:
 - b) die Ausscheidung der Zonen für Schiffsanbindeplätze;
 - c) die Festlegung der zulässigen Anzahl der Schiffsanbindeplätze und ihre Verteilung auf die ausgeschiedenen Zonen.
 
-###### § 5 Departement des Innern
-
-<sup>1</sup> Das Departement des Innern ist insbesondere zuständig für:
-
-- a) die Signalisation (Anbringen von Schifffahrtszeichen) auf Antrag der Kantonspolizei oder des Bau- und Justizdepartementes;
-- b) die Bewilligung von Versuchsfahrten und nautischen Veranstaltungen, nach Anhören des Bau- und Justizdepartementes, der Kantonspolizei und der betroffenen Ufergemeinden;
-- c) die Bewilligung gewerbsmässiger Schiffsvermietung nach Anhören des Bau- und Justizdepartementes.
+###### § 5\* …
 
 ###### § 6 Bau- und Justizdepartement
 
@@ -72,7 +66,10 @@ beschliesst:
 - a)\* …
 - b) die Bewilligung von Bau, Änderung und Betrieb von Schiffsstegen, Schiffsanbindeplätzen und ähnlichen Einrichtungen nach Anhören der Ufergemeinden;
 - c) die Verwaltung der staatseigenen Schiffsstege und Schiffsanbindeplätze;
-- d) die Aufsicht über private Schiffsstege und Schiffsanbindeplätze, insbesondere über die entsprechenden Mietbedingungen.
+- d)\* die Aufsicht über private Schiffsstege und Schiffsanbindeplätze, insbesondere über die entsprechenden Mietbedingungen;
+- e)\* die Signalisation (Anbringen von Schifffahrtszeichen) auf Antrag der Kantonspolizei;
+- f)\* die Bewilligung von Versuchsfahrten und nautischen Veranstaltungen, nach Anhören der Kantonspolizei und der betroffenen Ufergemeinden;
+- g)\* die Bewilligung gewerbsmässiger Schiffsvermietung.
 
 ###### § 7 Kantonspolizei
 
@@ -81,11 +78,11 @@ beschliesst:
 - a) die Überwachung der Einhaltung der Vorschriften für die Schifffahrt;
 - b) Massnahmen zur Beseitigung von Hindernissen;
 - c) die Organisation des Sturmwarn- und Rettungsdienstes, insbesondere auch das Verbot der Ausfahrt bei Nebel;
-- d) die Ausübung der besonderen Befugnisse nach Artikel 59 des Bundesgesetzes über die Binnenschifffahrt[^8];
+- d) die Ausübung der besonderen Befugnisse nach Artikel 59 des Bundesgesetzes über die Binnenschifffahrt[^7];
 - e) die Erteilung der Ermächtigung, ein blaues Blinklicht zu führen;
 - f) die Bewilligung von Sondertransporten und von Personentransporten mit Güterschiffen;
 - g) Massnahmen bei Feststellung von Mängeln an einem Schiff;
-- h) die Erteilung von Ausnahmebewilligungen im Sinne von Artikel 163 der Verordnung über die Schifffahrt auf schweizerischen Gewässern[^9].
+- h) die Erteilung von Ausnahmebewilligungen im Sinne von Artikel 163 der Verordnung über die Schifffahrt auf schweizerischen Gewässern[^8].
 
 ###### § 8 Motorfahrzeugkontrolle
 
@@ -99,7 +96,7 @@ beschliesst:
 - f) Verwarnungen;
 - g) die Erhebung von Steuern und Gebühren;
 - h) Schiffsprüfungen und die Entgegennahme der Meldungen wesentlicher Änderungen an einem Schiff;
-- i) die Bewilligungen der Inbetriebnahme ausländischer Schiffe nach Anhören des Bau- und Justizdepartementes.
+- i)\* die Bewilligung der Inbetriebnahme ausländischer Schiffe.
 
 # 3. Beschränkungen
 
@@ -135,7 +132,7 @@ beschliesst:
 
 ###### § 12<sup>ter</sup>\* Einzelbewilligung
 
-<sup>1</sup> Das nach § 5 dieser Verordnung zuständige Departement kann im Einzelfall Ausnahmebewilligungen erteilen. Diese sollen mit Zurückhaltung und ausschliesslich für Veranstaltungen mit geringfügigen Auswirkungen für den Aareraum erteilt werden.
+<sup>1</sup> Das nach § 6 dieser Verordnung zuständige Departement kann im Einzelfall Ausnahmebewilligungen erteilen. Diese sollen mit Zurückhaltung und ausschliesslich für Veranstaltungen mit geringfügigen Auswirkungen für den Aareraum erteilt werden.\*
 
 ###### § 13 Betriebsbewilligung für Schiffe
 
@@ -185,7 +182,7 @@ beschliesst:
 
 ###### § 20 Verteilung
 
-<sup>1</sup> Die Verteilung auf die Gemeinden und die Ausscheidung der Zonen im Sinne von § 19 richten sich nach den zugehörigen Übersichtsplänen[^10].
+<sup>1</sup> Die Verteilung auf die Gemeinden und die Ausscheidung der Zonen im Sinne von § 19 richten sich nach den zugehörigen Übersichtsplänen[^9].
 
 <sup>2</sup> Die zulässige Anzahl der Schiffsanbindeplätze und ihre Verteilung auf die Zonen werden vom Regierungsrat festgelegt.
 
@@ -223,13 +220,13 @@ beschliesst:
 
 ###### § 25 Rechtsmittel
 
-<sup>1</sup> Verfügungen der Motorfahrzeugkontrolle und der Kantonspolizei können innert 10 Tagen mit Beschwerde an das Departement des Innern weitergezogen werden.
+<sup>1</sup> Verfügungen der Kantonspolizei können innert 10 Tagen mit Beschwerde an das Departement des Innern weitergezogen werden.\*
 
-<sup>2</sup> Verfügungen der Departemente können innert 10 Tagen mit Beschwerde an das Verwaltungsgericht weitergezogen werden. Bei Verfügungen des Bau- und Justizdepartementes bleibt § 50 Absatz 2 litera d) des Gesetzes über die Gerichtsorganisation vom 13. März 1977[^11] vorbehalten.
+<sup>2</sup> Verfügungen der Departemente und der Motorfahrzeugkontrolle können innert 10 Tagen mit Beschwerde an das Verwaltungsgericht weitergezogen werden. Bei Verfügungen des Bau- und Justizdepartementes bleibt § 50 Absatz 2 Buchstabe d des Gesetzes über die Gerichtsorganisation (GO) vom 13. März 1977[^10] vorbehalten.\*
 
 ###### § 26 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die Schiffahrt vom 21. Dezember 1979[^12] aufgehoben.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die Schiffahrt vom 21. Dezember 1979[^11] aufgehoben.
 
 ###### § 27 Inkrafttreten
 
@@ -249,27 +246,48 @@ GS 93, 295
 | 15.03.2005 | 01.08.2005 | § 12<sup>ter</sup> | eingefügt | - |
 | 23.10.2006 | 01.01.2007 | § 21 Abs. 1 | geändert | - |
 | 22.12.2009 | 01.01.2010 | § 6 Abs. 1, a) | aufgehoben | - |
+| 24.03.2014 | 01.04.2014 | § 3 Abs. 1, b) | aufgehoben | GS 2014, 7 |
+| 24.03.2014 | 01.04.2014 | § 3 Abs. 2 | geändert | GS 2014, 7 |
+| 24.03.2014 | 01.04.2014 | § 5 | aufgehoben | GS 2014, 7 |
+| 24.03.2014 | 01.04.2014 | § 6 Abs. 1, d) | geändert | GS 2014, 7 |
+| 24.03.2014 | 01.04.2014 | § 6 Abs. 1, e) | eingefügt | GS 2014, 7 |
+| 24.03.2014 | 01.04.2014 | § 6 Abs. 1, f) | eingefügt | GS 2014, 7 |
+| 24.03.2014 | 01.04.2014 | § 6 Abs. 1, g) | eingefügt | GS 2014, 7 |
+| 24.03.2014 | 01.04.2014 | § 8 Abs. 1, i) | geändert | GS 2014, 7 |
+| 24.03.2014 | 01.04.2014 | § 12<sup>ter</sup> Abs. 1 | geändert | GS 2014, 7 |
+| 24.03.2014 | 01.04.2014 | § 25 Abs. 1 | geändert | GS 2014, 7 |
+| 24.03.2014 | 01.04.2014 | § 25 Abs. 2 | geändert | GS 2014, 7 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 24.10.1994 | 01.01.1995 | Erstfassung | GS 93, 295 |
+| § 3 Abs. 1, b) | 24.03.2014 | 01.04.2014 | aufgehoben | GS 2014, 7 |
+| § 3 Abs. 2 | 24.03.2014 | 01.04.2014 | geändert | GS 2014, 7 |
+| § 5 | 24.03.2014 | 01.04.2014 | aufgehoben | GS 2014, 7 |
 | § 6 Abs. 1, a) | 22.12.2009 | 01.01.2010 | aufgehoben | - |
+| § 6 Abs. 1, d) | 24.03.2014 | 01.04.2014 | geändert | GS 2014, 7 |
+| § 6 Abs. 1, e) | 24.03.2014 | 01.04.2014 | eingefügt | GS 2014, 7 |
+| § 6 Abs. 1, f) | 24.03.2014 | 01.04.2014 | eingefügt | GS 2014, 7 |
+| § 6 Abs. 1, g) | 24.03.2014 | 01.04.2014 | eingefügt | GS 2014, 7 |
+| § 8 Abs. 1, i) | 24.03.2014 | 01.04.2014 | geändert | GS 2014, 7 |
 | § 12 | 15.03.2005 | 01.08.2005 | totalrevidiert | - |
 | § 12<sup>bis</sup> | 15.03.2005 | 01.08.2005 | eingefügt | - |
 | § 12<sup>ter</sup> | 15.03.2005 | 01.08.2005 | eingefügt | - |
+| § 12<sup>ter</sup> Abs. 1 | 24.03.2014 | 01.04.2014 | geändert | GS 2014, 7 |
 | § 21 Abs. 1 | 23.10.2006 | 01.01.2007 | geändert | - |
+| § 25 Abs. 1 | 24.03.2014 | 01.04.2014 | geändert | GS 2014, 7 |
+| § 25 Abs. 2 | 24.03.2014 | 01.04.2014 | geändert | GS 2014, 7 |
 
 [^1]: SR 747.201.
 [^2]: BGS 712.11.
 [^3]: BGS 211.1.
 [^4]: BGS 311.1.
 [^5]: SR 747.201.
-[^6]: Durch Departementszusammenlegung im ganzen Erlass anderes Departement.
-[^7]: Im ganzen Erlass neue Departementsbezeichnung ab 1. August 2000.
-[^8]: SR 747.201.
-[^9]: SR 747.201.1.
-[^10]: Die Übersichtspläne werden nicht abgedruckt.
-[^11]: BGS 125.12.
-[^12]: GS 88, 299 (BGS 736.12).
+[^6]: Im ganzen Erlass neue Departementsbezeichnung ab 1. August 2000.
+[^7]: SR 747.201.
+[^8]: SR 747.201.1.
+[^9]: Die Übersichtspläne werden nicht abgedruckt.
+[^10]: BGS 125.12.
+[^11]: GS 88, 299 (BGS 736.12).
