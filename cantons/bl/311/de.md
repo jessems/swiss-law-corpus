@@ -3,11 +3,583 @@ jurisdiction: "BL"
 number: "311"
 title: "Finanzkontrollgesetz Basel-Landschaft"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/16409/de"
+version: "2014-04-01"
+source: "https://www.lexfind.ch/tolv/16419/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3811"
 format: "pdf"
 ---
+
+311
+
+1
+
+Finanzkontrollgesetz Basel-Landschaft
+Vom 10. Dezember 2008 (Stand 1. April 2014)
+Der Landrat des Kantons Basel-Landschaft,
+gestützt auf § 63 Absatz 1 der Verfassung des Kantons Basel-Landschaft vom
+17. Mai 19841),
+beschliesst2)
+
+1 Zweck, Stellung und Organisation
+§ 1
+Zweck
+1
+Die Finanzkontrolle erbringt für den Kanton unabhängige und objektive Prüfungs- und Beratungsdienstleistungen, welche darauf ausgerichtet sind, Mehrwerte zu schaffen und die Geschäftsprozesse zu verbessern.
+2
+Im Rahmen der Abschlussrevision gibt die Finanzkontrolle ein gesichertes
+und vertrauenswürdiges Urteil über die aus der Buchführung entwickelte finanzielle Rechenschaftsablage ab.
+§ 2
+Stellung
+1
+Die Finanzkontrolle ist Kontrollorgan und oberstes Fachorgan der Finanzaufsicht.
+2
+Die Finanzkontrolle ist fachlich unabhängig und selbstständig.
+3
+Der Landrat, der Regierungsrat, die Landeskanzlei, der Ombudsman, die Datenschutz-Aufsichtsstelle, das Kantonsgericht, die verwaltungsexternen Organisationen und die Finanzkontrolle sorgen dafür, dass alles unterlassen wird,
+was die Unabhängigkeit der Finanzkontrolle gefährden könnte.
+4
+Niemand ist befugt, der Finanzkontrolle in ihrem Aufsichtsbereich Revisionen
+zu untersagen.
+§ 3
+Organisatorische Zuordnung
+1
+Die Finanzkontrolle ist organisatorisch dem Landrat, vertreten durch den Begleitausschuss Finanzkontrolle, zugeordnet.
+2
+Der Begleitausschuss besteht aus 3 bis 5 Mitgliedern.
+1) GS 29.276, SGS 100
+2) Vom Landrat mit 4/5-Mehr beschlossen. Referendumsfrist unbenützt abgelaufen am 12. Februar 2009.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1117
+
+2
+
+311
+
+Die Finanzkommission wählt 2 bis 4 Mitglieder aus ihrer Mitte. Zudem gehört
+die Vorsteherin oder der Vorsteher der Finanz- und Kirchendirektion dem Begleitausschuss an.
+4
+Die Finanzkommission erlässt ein Pflichtenheft für den Begleitausschuss.
+5
+Der Begleitausschuss konstituiert sich selbst.
+3
+
+§ 4
+Leitung
+1
+Die Finanzkontrolle wird von einer in Finanzaufsichts- und Revisionsfragen
+ausgewiesenen Fachperson geleitet.
+2
+Die Vorsteherin oder der Vorsteher wird durch den Landrat auf Vorschlag der
+Finanzkommission auf eine Amtsperiode gewählt. Wiederwahl ist möglich.
+3
+Eine vorzeitige Amtsenthebung durch den Landrat nach den Bestimmungen
+des Personalrechts bleibt vorbehalten.
+§ 5
+Personal
+1
+Das Personalrecht des Kantons findet auf die Vorsteherin oder den Vorsteher
+sowie das Personal der Finanzkontrolle Anwendung. Vorbehalten bleiben die
+Bestimmungen dieses Gesetzes oder Spezialbestimmungen in anderen Gesetzen.
+2
+Die Vorsteherin oder der Vorsteher der Finanzkontrolle ist im Rahmen des
+Voranschlags für alle Personalgeschäfte der Finanzkontrolle zuständig, insbesondere für Einstellungen, Beförderungen und Entlassungen.
+3
+Personalgeschäfte betreffend die stellvertretende Vorsteherin oder den stellvertretenden Vorsteher, welche Anstellung, Kündigung oder wesentliche Änderungen des Arbeitsvertrags beinhalten, müssen vom Begleitausschuss genehmigt werden.
+§ 6
+Zusammenarbeit mit Dritten
+1
+Die Finanzkontrolle kann Sachverständige beiziehen, sofern die Durchführung
+ihrer Aufgaben besonderes Expertenwissen erfordert oder mit dem eigenen
+Personal nicht gewährleistet werden kann.
+2
+Die Finanzkontrolle kann zur gemeinsamen Lösung ihrer Aufgaben mit privaten oder öffentlichen Fachorganisationen zusammenarbeiten.
+§ 7
+Haushaltführung
+1
+Für die Haushaltführung der Finanzkontrolle gilt die Finanzhaushaltgesetzgebung, soweit dieses Gesetz keine besonderen Vorschriften enthält.
+2
+Über die vom Landrat bewilligten Kredite verfügt die Finanzkontrolle in eigener Kompetenz.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1117
+
+3
+
+311
+
+§ 8
+Voranschlag
+1
+Der Voranschlagsentwurf und Nachtragskreditbegehren der Finanzkontrolle
+werden dem Landrat unverändert unterbreitet.
+2
+Regierungsrat und Begleitausschuss können sie zuhanden des Landrates
+kommentieren.
+§ 9
+Rechnungsstellung von Leistungen
+1
+Führt die Finanzkontrolle Leistungen im Sinne von § 15 Absatz 2 Buchstaben e und f und Absatz 4 durch, kann sie diese in Rechnung stellen.
+2
+Sofern eine Arbeitsteilung mit der Revisionsstelle einer anderen verwaltungsexternen Organisation erfolgt, wird der Aufwand der Finanzkontrolle in der Regel der Organisation in Rechnung gestellt.
+§ 10
+Revisionsstelle der Finanzkontrolle
+1
+Die Finanzkommission beauftragt eine externe Revisionsstelle mit der jährlichen Prüfung der Rechnung der Finanzkontrolle sowie mit einer periodischen
+Beurteilung ihrer Arbeitsqualität und -leistung.
+§ 11
+Geschäftsverkehr
+1
+Die Finanzkontrolle verkehrt direkt mit den Stellen, die ihrer Finanzaufsicht
+unterstehen.
+2
+Die Vorsteherin oder der Vorsteher der Finanzkontrolle lädt die Mitglieder des
+Regierungsrates periodisch und das Kantonsgericht bei Bedarf zu Gesprächen
+ein.
+§ 12
+Orientierung des Landrates
+1
+Einsicht in die Revisionsberichte der Finanzkontrolle erhalten:
+a.
+die Finanz- und Geschäftsprüfungskommission des Landrates;
+b.
+die jeweils zuständigen landrätlichen Kommissionen;
+c.
+weitere landrätliche Kommissionen, falls der Bericht ihre Geschäftsbereiche betrifft;
+d.
+die kantonalen Mitglieder der interparlamentarischen Kommissionen, falls
+der Bericht ihre Geschäftsbereiche betrifft.
+2
+Die landrätlichen Kommissionen orientieren die Finanzkommission, das Büro
+des Landrates und den Regierungsrat resp. das Kantonsgericht über die der
+Finanzkontrolle erteilten Aufträge und die behandelten Geschäfte.
+3
+Die Finanzkontrolle orientiert die Finanzkommission über die wesentlichen Erkenntnisse aus den durchgeführten Prüfungen sowie über unzureichende Bemühungen um die Behebung von beanstandeten wesentlichen Mängeln.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1117
+
+4
+
+311
+
+Die Einsichtsrechte gemäss Absatz 1 und die Orientierungspflicht gemäss
+Absatz 3 gelten nicht für Revisionsberichte, die auf einem Mandat bei einer
+verwaltungsexternen Organisation beruhen. *
+5
+Ist eine landrätliche Kommission Auftraggeberin, kann sie verlangen, dass die
+Einsicht gemäss Absatz 1 und die Orientierung gemäss Absatz 3 erst erfolgt,
+nachdem sie den Revisionsbericht beraten hat, längstens jedoch 3 Monate
+nach dem Zeitpunkt des Berichtsversands. *
+4
+
+§ 12a *
+
+Einschränkung der Einsicht in Berichte und der Orientierungspflicht
+1
+Die Vorsteherin oder der Vorsteher der Finanzkontrolle kann, sofern überwiegende öffentliche Interessen bestehen, die Einsichtsrechte in Berichte und Orientierungspflichten der Finanzkontrolle einschränken.
+2
+In solchen Fällen konsultiert die Vorsteherin oder der Vorsteher der Finanz kontrolle vor seinem Entscheid den Begleitausschuss.
+3
+Nicht eingeschränkt werden dürfen die Einsichtsrechte der Präsidentinnen
+oder Präsidenten der Finanz- und der Geschäftsprüfungskommission sowie der
+Mitglieder des Regierungsrates.
+
+2 Aufgaben
+§ 13
+Inhalt der Finanzaufsicht
+1
+Die Finanzaufsicht der Finanzkontrolle umfasst die Prüfung der Ordnungsmässigkeit, der Rechtmässigkeit, der Sparsamkeit der Haushaltführung, der
+Wirtschaftlichkeit sowie der Zweckmässigkeit der angewandten Methoden bei
+Wirkungsrechnungen.
+2
+Die Finanzkontrolle übt ihre Tätigkeit nach den anerkannten Revisionsgrundsätzen aus.
+3
+Die Finanzkontrolle darf keine Vollzugsaufgaben übernehmen.
+§ 14
+Finanzaufsichtsbereich
+1
+Der Finanzaufsicht durch die Finanzkontrolle unterliegen vorbehältlich Spezialbestimmungen in anderen Gesetzen:
+a.
+das Rechnungswesen des Landrates;
+b.
+der Ombudsman;
+c.
+die Datenschutz-Aufsichtsstelle;
+d.
+die Landeskanzlei;
+e.
+die Direktionen und deren Dienststellen;
+f.
+die richterlichen Behörden und die Strafverfolgungsbehörden;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1117
+
+5
+
+311
+
+g.
+
+die Organisationen jeglicher Rechtsform und Personen ausserhalb der
+Kantonsverwaltung, denen der Kanton öffentliche Aufgaben überträgt, an
+denen er sich massgeblich beteiligt oder für welche er eine Staatsgarantie
+abgibt;
+h.
+die Empfänger von Abgeltungen und Finanzhilfen.
+2
+Die Sozialversicherungsanstalt Basel-Landschaft, soweit sie Bundesaufgaben
+erfüllt, und die Basellandschaftliche Kantonalbank unterliegen nicht der Finanzaufsicht der Finanzkontrolle. Vorbehalten sind Aufträge, die kantonale Organe
+in Ausübung ihrer Oberaufsicht erteilen.
+3
+Die Gemeinden sind der Finanzaufsicht der Finanzkontrolle nicht unterstellt.
+§ 15
+Allgemeine Aufgaben
+1
+Die Finanzkontrolle unterstützt:
+a.
+den Landrat und seine Kommissionen bei der Ausübung der Oberaufsicht
+über die Verwaltung, die Rechtspflege und die verwaltungsexternen Organisationen;
+b.
+den Regierungsrat, die Direktionen, die Landeskanzlei und das Kantonsgericht bei der Ausübung bei der Dienstaufsicht.
+2
+Die Finanzkontrolle ist zuständig für die Prüfung des gesamten Finanzhaushaltes insbesondere für:
+a.
+die Prüfung der Staatsrechnung, der Fonds und Stiftungen (Zweckvermögen) und der unselbständigen öffentlich-rechtlichen Anstalten des
+Kantons;
+b.
+die Prüfung des internen Kontrollsystems;
+c.
+Managementprüfungen und Projektprüfungen;
+d.
+Prüfungen der Wirtschaftlichkeitsrechnungen und der Methode bei Wirkungsrechnungen;
+e.
+Prüfungen im Auftrage des Bundes;
+f.
+Prüfungen als Revisionsstelle bei Organisationen, soweit ein öffentliches
+Interesse besteht.
+3
+Die Finanzkontrolle ist befugt, sämtliche Beschlüsse und Verfügungen der
+richterlichen Behörden und der Strafverfolgungsbehörden, die den Finanzhaushalt des Kantons betreffen, zu überprüfen. Sie hat dabei die verfassungsmässige richterliche Unabhängigkeit zu beachten.
+4
+Die Finanzkontrolle kann Dienstleistungen im Sinne von Absatz 2 Buchstabe
+c für verwaltungsexterne Organisationen durchführen, wenn sie von diesen beauftragt wird.
+§ 16
+Koordination der Prüfungen
+1
+Die Finanzkontrolle koordiniert ihre Tätigkeit mit anderen Organen, die Prüfungsaufgaben wahrnehmen.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1117
+
+6
+
+311
+
+Die Prüftätigkeit bei Empfängerinnen und Empfängern von Abgeltungen und
+Finanzhilfen erfolgt in Koordination mit der für die Überwachung dieser Leistungen zuständigen Direktion.
+2
+
+§ 17
+Aufträge und Beratung
+1
+Der Landrat und seine Kommissionen, der Regierungsrat, die Direktionsvorstehenden, die Landschreiberin oder der Landschreiber und das Kantonsgerichtspräsidium können der Finanzkontrolle besondere Prüfungsaufträge erteilen und sie als beratendes Organ beiziehen.
+2
+Die Finanzkontrolle kann Aufträge ablehnen, welche die termingerechte Abwicklung des ordentlichen Prüfprogramms gefährden.
+3
+Aufträge von parlamentarischen Untersuchungskommissionen kann sie nicht
+ablehnen.
+§ 18
+Vergabe von Revisionsmandaten
+1
+Die Finanzkontrolle ist bei der Vergabe von Revisionsmandaten für verwaltungsexterne Organisationen beratend beizuziehen. Die Basellandschaftliche
+Kantonalbank und die Sozialversicherungsanstalt vergeben ihre Revisionsmandate ohne Konsultation der Finanzkontrolle.
+2
+Sie kann Revisionsmandate verwaltungsexterner Organisationen selbst übernehmen, an denen ein kantonales öffentliches Interesse besteht.
+§ 19
+Prüfungsprogramm und Geschäftsbericht
+1
+Die Finanzkontrolle legt jährlich ein Prüfungsprogramm fest und bringt dieses
+der Finanzkommission des Landrates, der Geschäftsprüfungskommission des
+Landrates, dem Regierungsrat und dem Kantonsgericht zur Kenntnis.
+2
+Die Finanzkontrolle erstattet dem Landrat, dem Regierungsrat und dem
+Kantonsgericht jährlich einen Geschäftsbericht, in dem sie über den Umfang
+und die Schwerpunkte ihrer Prüfungstätigkeit sowie über wichtige Feststellungen und Beurteilungen informiert.
+
+3 Prüfungsverfahren und Berichterstattung
+§ 20
+Prüfungsverfahren
+1
+Bevor die Finanzkontrolle einen Prüfungsbefund verabschiedet:
+a.
+gibt sie der geprüften Einheit die Möglichkeit zur Stellungnahme;
+b.
+findet in der Regel eine Schlussbesprechung statt, zu welcher die geprüfte Einheit, die vorgesetzte Stelle sowie die zuständige Direktion, das
+Kantonsgericht oder die operative Gesamtleitung der verwaltungsexternen Organisation eingeladen wird.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1117
+
+7
+
+311
+
+Die Finanzkontrolle teilt ihren Prüfungsbefund der geprüften Einheit, deren
+vorgesetzter Stelle, der Auftrag gebenden Stelle, den Regierungsratmitgliedern
+oder dem Kantonsgericht schriftlich mit.
+2
+
+§ 21
+Andere Beanstandungen
+1
+Nimmt die Finanzkontrolle grundsätzliche Probleme im Finanzgebaren oder
+generelle Mängel in der Organisation, der Verwaltungsführung, in der Aufgabenerfüllung, im Gesetzesvollzug oder in der Gesetzgebung wahr, bringt sie
+ihre Feststellungen der geprüften Einheit und der zuständigen Direktion, der
+Landeskanzlei, dem Kantonsgericht oder der operativen Gesamtleitung der
+verwaltungsexternen Organisation zur Kenntnis.
+§ 22
+Berichterstattung
+1
+Die Finanzkontrolle kann Empfehlungen abgeben und Fristen setzen.
+2
+Die geprüfte Einheit erstattet der Finanzkontrolle Bericht über die getroffenen
+Massnahmen.
+3
+Werden keine, unzureichende oder bei wesentlichen Mängeln nicht fristgerechte Massnahmen eingeleitet, informiert die Finanzkontrolle den Regierungsrat beziehungsweise das Kantonsgericht, die Landeskanzlei oder die operative
+Gesamtleitung der verwaltungsexternen Organisation.
+4
+Stellt die Finanzkontrolle besondere Vorkommnisse oder Mängel von erheblicher finanzieller Bedeutung fest, orientiert sie umgehend die zuständige Direktionsvorsteherin oder den zuständigen Direktionsvorsteher beziehungsweise
+die Landschreiberin oder den Landschreiber, das Kantonsgerichtspräsidium
+oder die operative Gesamtleitung der verwaltungsexternen Organisation sowie
+zusätzlich die Vorsteherin oder den Vorsteher der Finanz- und Kirchendirektion.
+
+4 Weitere Verfahrensbestimmungen
+§ 23
+Strafbare Handlungen
+1
+Entdeckt die Finanzkontrolle eine möglicherweise strafbare Handlung, meldet
+sie dies dem Regierungsrat, dem Kantonsgericht oder der operativen Gesamtleitung der verwaltungsexternen Organisation, die für die gebotenen Massnah men sorgen.
+2
+Betrifft die möglicherweise strafbare Handlung eine verwaltungsexterne Organisation, meldet die Finanzkontrolle dies auch dem Regierungsrat.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1117
+
+8
+
+311
+
+§ 24
+Laufende Verfahren
+1
+Bis zur endgültigen Erledigung einer Beanstandung und solange eine Prüfung
+der Finanzkontrolle nicht abgeschlossen ist, dürfen ohne Zustimmung des Regierungsrates resp. des Kantonsgerichts weder neue Verpflichtungen eingegangen noch Zahlungen geleistet werden, welche Gegenstand des Verfahrens
+bilden.
+§ 25
+Dokumentation
+1
+Beschlüsse und Verfügungen des Landrates, der Regierung, der Direktionen,
+der Landeskanzlei, des Ombudsmans und der Datenschutz-Aufsichtsstelle, die
+den Finanzhaushalt des Kantons betreffen, sind der Finanzkontrolle und der Finanz- und Kirchendirektion unaufgefordert und ohne Verzug zuzustellen. Die
+Finanzkontrolle kann Ausnahmen zulassen.
+2
+Die Landeskanzlei stellt alle Beschlüsse des Regierungsrates und des Landrates, die den Finanzhaushalt betreffen, der Finanzkontrolle und der Finanzund Kirchendirektion zu.
+3
+Die obersten Organe der verwaltungsexternen Organisationen, mit Ausnahme
+der Sozialversicherungsanstalt Basel-Landschaft, soweit sie Bundesaufgaben
+erfüllt, und der Basellandschaftliche Kantonalbank, stellen der Finanzkontrolle
+und der Finanz- und Kirchendirektion ihre Revisionsberichte zu.
+§ 26
+Datenzugriff
+1
+Die Finanzkontrolle hat das Recht, die für die Wahrnehmung der Finanzaufsicht erforderlichen Daten einschliesslich der Personendaten aus den Datensammlungen der Direktionen und der Landeskanzlei abzurufen.
+2
+Soweit die Daten für die Aufgabenerfüllung geeignet und erforderlich sind, er streckt sich das Zugriffsrecht auch auf besonders schützenswerte Personendaten.
+3
+Die Finanzkontrolle darf die ihr derart zur Kenntnis gebrachten Personendaten nur bis zum Abschluss des Revisionsverfahrens aufbewahren oder speichern.
+4
+Die Zugriffe auf die verschiedenen Datensammlungen und die damit verfolgten Zwecke müssen dokumentiert werden.
+§ 27
+Mitwirkungs- und Aufklärungspflicht
+1
+Wer der Finanzaufsicht durch die Finanzkontrolle untersteht, unterstützt sie
+bei der Durchführung ihrer Aufgaben. Insbesondere sind auf Verlangen die not wendigen Unterlagen rechtzeitig vorzulegen und die erforderlichen Auskünfte
+zu erteilen.
+2
+Auf Verlangen der Finanzkontrolle hat die geprüfte Stelle die Vollständigkeit
+der vorgelegten Unterlagen und der gegebenen Auskünfte und Erklärungen in
+einer von der Finanzkontrolle formulierten schriftlichen Erklärung zu bestätigen.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1117
+
+311
+
+9
+
+§ 28
+Meldung besonderer Vorkommnisse und Mängel
+1
+Besondere Vorkommnisse und Mängel von wesentlicher finanzieller Bedeutung sind auf dem Dienstweg unverzüglich der Finanzkontrolle zu melden.
+§ 29
+Öffentlichkeit der Akten
+1
+Von den Akten der Finanzkontrolle sind einzig der Bestätigungsbericht zur
+Staatsrechnung und der Geschäftsbericht der Finanzkontrolle öffentlich.
+
+5 Schlussbestimmungen
+§ 30
+Änderung des Finanzhaushaltsgesetzes
+1
+Das Finanzhaushaltsgesetz vom 18. Juni 19871) wird wie folgt geändert: ... 2)
+§ 31
+Änderung des Landratsgesetzes
+1
+Das Gesetz vom 21. November 19943) über die Organisation und die Geschäftsführung des Landrates (Landratsgesetz) wird wie folgt geändert: ... 4)
+§ 32
+Inkrafttreten
+1
+Der Regierungsrat bestimmt das Inkrafttreten des Gesetzes 5).
+
+1)
+2)
+3)
+4)
+5)
+
+GS 29.492, SGS 310
+GS 36.1124
+GS 32.58, SGS 131
+GS 36.1124
+Vom Regierungsrat am 9. Juni 2009 auf den 1. Juli 2009 in Kraft gesetzt.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1117
+
+311
+
+10
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+10.12.2008
+
+01.07.2009
+
+Erlass
+
+Erstfassung
+
+GS 36.1117
+
+11.12.2013
+
+01.04.2014
+
+§ 12 Abs. 4
+
+eingefügt
+
+GS 2014.024
+
+11.12.2013
+
+01.04.2014
+
+§ 12 Abs. 5
+
+eingefügt
+
+GS 2014.024
+
+11.12.2013
+
+01.04.2014
+
+§ 12a
+
+eingefügt
+
+GS 2014.024
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1117
+
+311
+
+11
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+Erlass
+
+10.12.2008
+
+01.07.2009
+
+Erstfassung
+
+GS 36.1117
+
+§ 12 Abs. 4
+
+11.12.2013
+
+01.04.2014
+
+eingefügt
+
+GS 2014.024
+
+§ 12 Abs. 5
+
+11.12.2013
+
+01.04.2014
+
+eingefügt
+
+GS 2014.024
+
+§ 12a
+
+11.12.2013
+
+01.04.2014
+
+eingefügt
+
+GS 2014.024
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1117
 
 Erlasstitel
 
@@ -21,16 +593,8 @@ GS-Nr.
 
 36.1117
 
-1
-
-311
-
-Finanzkontrollgesetz Basel-Landschaft
-
 Erlassdatum 10. Dezember 2008 (LRV 2008-052)
 In Kraft seit
-
-Vom 10. Dezember 2008 1
 
 1. Juli 2009
 
@@ -45,438 +609,10 @@ GS-Nr.
 
 In Kraft seit
 
+11.12.2013
+
+2014.024
+
+01.04.2014
+
 Bemerkungen
-
-GS 36.1117
-
-Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1 der
-Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984 2 , beschliesst
-A.
-
-Zweck, Stellung und Organisation
-
-§1
-Zweck
-Die Finanzkontrolle erbringt für den Kanton unabhängige und objektive
-Prüfungs- und Beratungsdienstleistungen, welche darauf ausgerichtet sind,
-Mehrwerte zu schaffen und die Geschäftsprozesse zu verbessern.
-2
-Im Rahmen der Abschlussrevision gibt die Finanzkontrolle ein gesichertes und
-vertrauenswürdiges Urteil über die aus der Buchführung entwickelte finanzielle
-Rechenschaftsablage ab.
-
-1
-
-§2
-Stellung
-Die Finanzkontrolle ist Kontrollorgan und oberstes Fachorgan der Finanzaufsicht.
-2
-Die Finanzkontrolle ist fachlich unabhängig und selbstständig.
-3
-Der Landrat, der Regierungsrat, die Landeskanzlei, der Ombudsman, die
-Datenschutz-Aufsichtsstelle, das Kantonsgericht, die verwaltungsexternen
-Organisationen und die Finanzkontrolle sorgen dafür, dass alles unterlassen
-wird, was die Unabhängigkeit der Finanzkontrolle gefährden könnte.
-4
-Niemand ist befugt, der Finanzkontrolle in ihrem Aufsichtsbereich Revisionen
-zu untersagen.
-
-1
-
-§3
-Organisatorische Zuordnung
-1
-Die Finanzkontrolle ist organisatorisch dem Landrat, vertreten durch den Begleitausschuss Finanzkontrolle, zugeordnet.
-2
-Der Begleitausschuss besteht aus drei bis fünf Mitgliedern.
-1
-2
-
-Vom Landrat mit Vierfünftelmehr beschlossen. Referendumsfrist unbenützt abgelaufen am 12. Februar 2009.
-GS 29.276, SGS 100
-
-83 - 1.9.2009
-
-2
-
-311
-
-3
-
-Die Finanzkommission wählt zwei bis vier Mitglieder aus ihrer Mitte. Zudem
-gehört die Vorsteherin oder der Vorsteher der Finanz- und Kirchendirektion dem
-Begleitausschuss an.
-4
-Die Finanzkommission erlässt ein Pflichtenheft für den Begleitausschuss.
-5
-Der Begleitausschuss konstituiert sich selbst.
-§4
-Leitung
-Die Finanzkontrolle wird von einer in Finanzaufsichts- und Revisionsfragen
-ausgewiesenen Fachperson geleitet.
-2
-Die Vorsteherin oder der Vorsteher wird durch den Landrat auf Vorschlag der
-Finanzkommission auf eine Amtsperiode gewählt. W iederwahl ist möglich.
-3
-Eine vorzeitige Amtsenthebung durch den Landrat nach den Bestimmungen
-des Personalrechts bleibt vorbehalten.
-
-1
-
-§5
-Personal
-1
-Das Personalrecht des Kantons findet auf die Vorsteherin oder den Vorsteher
-sowie das Personal der Finanzkontrolle Anwendung. Vorbehalten bleiben die
-Bestimmungen dieses Gesetzes oder Spezialbestimmungen in anderen Gesetzen.
-2
-Die Vorsteherin oder der Vorsteher der Finanzkontrolle ist im Rahmen des
-Voranschlags für alle Personalgeschäfte der Finanzkontrolle zuständig, insbesondere für Einstellungen, Beförderungen und Entlassungen.
-3
-Personalgeschäfte betreffend die stellvertretende Vorsteherin oder den stellvertretenden Vorsteher, welche Anstellung, Kündigung oder wesentliche Änderungen des Arbeitsvertrags beinhalten, müssen vom Begleitausschuss genehmigt
-werden.
-§6
-Zusammenarbeit mit Dritten
-1
-Die Finanzkontrolle kann Sachverständige beiziehen, sofern die Durchführung
-ihrer Aufgaben besonderes Expertenwissen erfordert oder mit dem eigenen
-Personal nicht gewährleistet werden kann.
-2
-Die Finanzkontrolle kann zur gemeinsamen Lösung ihrer Aufgaben mit privaten
-oder öffentlichen Fachorganisationen zusammenarbeiten.
-§7
-Haushaltführung
-1
-Für die Haushaltführung der Finanzkontrolle gilt die Finanzhaushaltgesetzgebung, soweit dieses Gesetz keine besonderen Vorschriften enthält.
-2
-Über die vom Landrat bewilligten Kredite verfügt die Finanzkontrolle in eigener
-Kompetenz.
-
-3
-
-311
-
-§8
-Voranschlag
-Der Voranschlagsentwurf und Nachtragskreditbegehren der Finanzkontrolle
-werden dem Landrat unverändert unterbreitet.
-2
-Regierungsrat und Begleitausschuss können sie zuhanden des Landrates
-kommentieren.
-1
-
-§9
-Rechnungsstellung von Leistungen
-Führt die Finanzkontrolle Leistungen im Sinne von § 15 Absatz 2 Buchstaben
-e und f und Absatz 4 durch, kann sie diese in Rechnung stellen.
-2
-Sofern eine Arbeitsteilung mit der Revisionsstelle einer anderen verwaltungsexternen Organisation erfolgt, wird der Aufwand der Finanzkontrolle in der Regel
-der Organisation in Rechnung gestellt.
-
-1
-
-§ 10
-Revisionsstelle der Finanzkontrolle
-Die Finanzkommission beauftragt eine externe Revisionsstelle mit der jährlichen
-Prüfung der Rechnung der Finanzkontrolle sowie mit einer periodischen Beurteilung ihrer Arbeitsqualität und -leistung.
-§ 11
-Geschäftsverkehr
-Die Finanzkontrolle verkehrt direkt mit den Stellen, die ihrer Finanzaufsicht
-unterstehen.
-2
-Die Vorsteherin oder der Vorsteher der Finanzkontrolle lädt die Mitglieder des
-Regierungsrates periodisch und das Kantonsgericht bei Bedarf zu Gesprächen
-ein.
-
-1
-
-§ 12
-Orientierung des Landrates
-1
-Einsicht in die Revisionsberichte der Finanzkontrolle erhalten:
-a. die Finanz- und Geschäftsprüfungskommission des Landrates;
-b. die jeweils zuständigen landrätlichen Kommissionen;
-c. weitere landrätliche Kommissionen, falls der Bericht ihre Geschäftsbereiche
-betrifft;
-d. die kantonalen Mitglieder der interparlamentarischen Kommissionen, falls der
-Bericht ihre Geschäftsbereiche betrifft.
-2
-
-Die landrätlichen Kommissionen orientieren die Finanzkommission, das Büro
-des Landrates und den Regierungsrat resp. das Kantonsgericht über die der
-Finanzkontrolle erteilten Aufträge und die behandelten Geschäfte.
-3
-Die Finanzkontrolle orientiert die Finanzkommission über die wesentlichen
-Erkenntnisse aus den durchgeführten Prüfungen sowie über unzureichende
-Bemühungen um die Behebung von beanstandeten wesentlichen Mängeln.
-
-83 - 1.9.2009
-
-4
-B.
-
-311
-Aufgaben
-
-§ 13
-Inhalt der Finanzaufsicht
-1
-Die Finanzaufsicht der Finanzkontrolle umfasst die Prüfung der Ordnungsmässigkeit, der Rechtmässigkeit, der Sparsamkeit der Haushaltführung, der
-W irtschaftlichkeit sowie der Zweckmässigkeit der angewandten Methoden bei
-W irkungsrechnungen.
-2
-Die Finanzkontrolle übt ihre Tätigkeit nach den anerkannten Revisionsgrundsätzen aus.
-3
-Die Finanzkontrolle darf keine Vollzugsaufgaben übernehmen.
-§ 14
-Finanzaufsichtsbereich
-Der Finanzaufsicht durch die Finanzkontrolle unterliegen vorbehältlich Spezialbestimmungen in anderen Gesetzen:
-a. das Rechnungswesen des Landrates;
-b. der Ombudsman;
-c. die Datenschutz-Aufsichtsstelle;
-d. die Landeskanzlei;
-e. die Direktionen und deren Dienststellen;
-f. die richterlichen Behörden und die Strafverfolgungsbehörden;
-g. die Organisationen jeglicher Rechtsform und Personen ausserhalb der Kantonsverwaltung, denen der Kanton öffentliche Aufgaben überträgt, an denen
-er sich massgeblich beteiligt oder für welche er eine Staatsgarantie abgibt;
-h. die Empfänger von Abgeltungen und Finanzhilfen.
-
-1
-
-2
-
-Die Sozialversicherungsanstalt Basel-Landschaft, soweit sie Bundesaufgaben
-erfüllt, und die Basellandschaftliche Kantonalbank unterliegen nicht der Finanzaufsicht der Finanzkontrolle. Vorbehalten sind Aufträge, die kantonale Organe in
-Ausübung ihrer Oberaufsicht erteilen.
-3
-Die Gemeinden sind der Finanzaufsicht der Finanzkontrolle nicht unterstellt.
-§ 15
-Allgemeine Aufgaben
-Die Finanzkontrolle unterstützt
-a. den Landrat und seine Kommissionen bei der Ausübung der Oberaufsicht
-über die Verwaltung, die Rechtspflege und die verwaltungsexternen Organisationen;
-b. den Regierungsrat, die Direktionen, die Landeskanzlei und das Kantonsgericht bei der Ausübung bei der Dienstaufsicht.
-
-1
-
-2
-Die Finanzkontrolle ist zuständig für die Prüfung des gesamten Finanzhaushaltes insbesondere für
-
-5
-
-311
-
-a. die Prüfung der Staatsrechnung, der Fonds und Stiftungen (Zweckvermögen)
-und der unselbständigen öffentlich-rechtlichen Anstalten des Kantons;
-b. die Prüfung des internen Kontrollsystems;
-c. Managementprüfungen und Projektprüfungen;
-d. Prüfungen der Wirtschaftlichkeitsrechnungen und der Methode bei Wirkungsrechnungen;
-e. Prüfungen im Auftrage des Bundes;
-f. Prüfungen als Revisionsstelle bei Organisationen, soweit ein öffentliches
-Interesse besteht.
-3
-Die Finanzkontrolle ist befugt, sämtliche Beschlüsse und Verfügungen der
-richterlichen Behörden und der Strafverfolgungsbehörden, die den Finanzhaushalt des Kantons betreffen, zu überprüfen. Sie hat dabei die verfassungsmässige
-richterliche Unabhängigkeit zu beachten.
-4
-Die Finanzkontrolle kann Dienstleistungen im Sinne von Absatz 2 Buchstabe c
-für verwaltungsexterne Organisationen durchführen, wenn sie von diesen beauftragt wird.
-
-§ 16
-Koordination der Prüfungen
-Die Finanzkontrolle koordiniert ihre Tätigkeit mit anderen Organen, die Prüfungsaufgaben wahrnehmen.
-2
-Die Prüftätigkeit bei Empfängerinnen und Empfängern von Abgeltungen und
-Finanzhilfen erfolgt in Koordination mit der für die Überwachung dieser Leistungen zuständigen Direktion.
-
-1
-
-§ 17
-Aufträge und Beratung
-Der Landrat und seine Kommissionen, der Regierungsrat, die Direktionsvorstehenden, die Landschreiberin oder der Landschreiber und das Kantonsgerichtspräsidium können der Finanzkontrolle besondere Prüfungsaufträge erteilen
-und sie als beratendes Organ beiziehen.
-2
-Die Finanzkontrolle kann Aufträge ablehnen, welche die termingerechte Abwicklung des ordentlichen Prüfprogramms gefährden.
-3
-Aufträge von parlamentarischen Untersuchungskommissionen kann sie nicht
-ablehnen.
-
-1
-
-§ 18
-Vergabe von Revisionsmandaten
-Die Finanzkontrolle ist bei der Vergabe von Revisionsmandaten für verwaltungsexterne Organisationen beratend beizuziehen. Die Basellandschaftliche
-Kantonalbank und die Sozialversicherungsanstalt vergeben ihre Revisionsmandate ohne Konsultation der Finanzkontrolle.
-2
-Sie kann Revisionsmandate verwaltungsexterner Organisationen selbst übernehmen, an denen ein kantonales öffentliches Interesse besteht.
-
-1
-
-83 - 1.9.2009
-
-6
-
-311
-
-§ 19
-Prüfungsprogramm und Geschäftsbericht
-Die Finanzkontrolle legt jährlich ein Prüfungsprogramm fest und bringt dieses
-der Finanzkommission des Landrates, der Geschäftsprüfungskommission des
-Landrates, dem Regierungsrat und dem Kantonsgericht zur Kenntnis.
-2
-Die Finanzkontrolle erstattet dem Landrat, dem Regierungsrat und dem Kantonsgericht jährlich einen Geschäftsbericht, in dem sie über den Umfang und die
-Schwerpunkte ihrer Prüfungstätigkeit sowie über wichtige Feststellungen und
-Beurteilungen informiert.
-1
-
-C.
-
-Prüfungsverfahren und Berichterstattung
-
-§ 20
-Prüfungsverfahren
-1
-Bevor die Finanzkontrolle einen Prüfungsbefund verabschiedet,
-a. gibt sie der geprüften Einheit die Möglichkeit zur Stellungnahme;
-b. findet in der Regel eine Schlussbesprechung statt, zu welcher die geprüfte
-Einheit, die vorgesetzte Stelle sowie die zuständige Direktion, das Kantonsgericht oder die operative Gesamtleitung der verwaltungsexternen Organisation eingeladen wird.
-2
-
-Die Finanzkontrolle teilt ihren Prüfungsbefund der geprüften Einheit, deren
-vorgesetzter Stelle, der Auftrag gebenden Stelle, den Regierungsratmitgliedern
-oder dem Kantonsgericht schriftlich mit.
-§ 21
-Andere Beanstandungen
-Nimmt die Finanzkontrolle grundsätzliche Probleme im Finanzgebaren oder
-generelle Mängel in der Organisation, der Verwaltungsführung, in der Aufgabenerfüllung, im Gesetzesvollzug oder in der Gesetzgebung wahr, bringt sie ihre
-Feststellungen der geprüften Einheit und der zuständigen Direktion, der Landeskanzlei, dem Kantonsgericht oder der operativen Gesamtleitung der verwaltungsexternen Organisation zur Kenntnis.
-
-§ 22
-Berichterstattung
-Die Finanzkontrolle kann Empfehlungen abgeben und Fristen setzen.
-2
-Die geprüfte Einheit erstattet der Finanzkontrolle Bericht über die getroffenen
-Massnahmen.
-3
-W erden keine, unzureichende oder bei wesentlichen Mängeln nicht fristgerechte Massnahmen eingeleitet, informiert die Finanzkontrolle den Regierungsrat
-beziehungsweise das Kantonsgericht, die Landeskanzlei oder die operative
-Gesamtleitung der verwaltungsexternen Organisation.
-4
-Stellt die Finanzkontrolle besondere Vorkommnisse oder Mängel von erheblicher finanzieller Bedeutung fest, orientiert sie umgehend die zuständige Direk1
-
-7
-
-311
-
-tionsvorsteherin oder den zuständigen Direktionsvorsteher beziehungsweise die
-Landschreiberin oder den Landschreiber, das Kantonsgerichtspräsidium oder die
-operative Gesamtleitung der verwaltungsexternen Organisation sowie zusätzlich
-die Vorsteherin oder den Vorsteher der Finanz- und Kirchendirektion.
-
-D.
-
-Weitere Verfahrensbestimmungen
-
-§ 23
-Strafbare Handlungen
-1
-Entdeckt die Finanzkontrolle eine möglicherweise strafbare Handlung, meldet
-sie dies dem Regierungsrat, dem Kantonsgericht oder der operativen Gesamtleitung der verwaltungsexternen Organisation, die für die gebotenen Massnahmen
-sorgen.
-2
-Betrifft die möglicherweise strafbare Handlung eine verwaltungsexterne Organisation, meldet die Finanzkontrolle dies auch dem Regierungsrat.
-§ 24
-Laufende Verfahren
-Bis zur endgültigen Erledigung einer Beanstandung und solange eine Prüfung
-der Finanzkontrolle nicht abgeschlossen ist, dürfen ohne Zustimmung des Regierungsrates resp. des Kantonsgerichts weder neue Verpflichtungen eingegangen
-noch Zahlungen geleistet werden, welche Gegenstand des Verfahrens bilden.
-§ 25
-Dokumentation
-1
-Beschlüsse und Verfügungen des Landrates, der Regierung, der Direktionen,
-der Landeskanzlei, des Ombudsmans und der Datenschutz-Aufsichtsstelle, die
-den Finanzhaushalt des Kantons betreffen, sind der Finanzkontrolle und der
-Finanz- und Kirchendirektion unaufgefordert und ohne Verzug zuzustellen. Die
-Finanzkontrolle kann Ausnahmen zulassen.
-2
-Die Landeskanzlei stellt alle Beschlüsse des Regierungsrates und des Landrates, die den Finanzhaushalt betreffen, der Finanzkontrolle und der Finanz- und
-Kirchendirektion zu.
-3
-Die obersten Organe der verwaltungsexternen Organisationen, mit Ausnahme
-der Sozialversicherungsanstalt Basel-Landschaft, soweit sie Bundesaufgaben
-erfüllt, und der Basellandschaftliche Kantonalbank, stellen der Finanzkontrolle
-und der Finanz- und Kirchendirektion ihre Revisionsberichte zu.
-§ 26
-Datenzugriff
-Die Finanzkontrolle hat das Recht, die für die W ahrnehmung der Finanzaufsicht
-erforderlichen Daten einschliesslich der Personendaten aus den Datensammlungen der Direktionen und der Landeskanzlei abzurufen.
-2
-Soweit die Daten für die Aufgabenerfüllung geeignet und erforderlich sind,
-1
-
-83 - 1.9.2009
-
-8
-
-311
-
-erstreckt sich das Zugriffsrecht auch auf besonders schützenswerte Personendaten.
-3
-Die Finanzkontrolle darf die ihr derart zur Kenntnis gebrachten Personendaten
-nur bis zum Abschluss des Revisionsverfahrens aufbewahren oder speichern.
-4
-Die Zugriffe auf die verschiedenen Datensammlungen und die damit verfolgten
-Zwecke müssen dokumentiert werden.
-
-9
-www.bl.ch/lex
-
-§ 27
-Mitwirkungs- und Aufklärungspflicht
-W er der Finanzaufsicht durch die Finanzkontrolle untersteht, unterstützt sie bei
-der Durchführung ihrer Aufgaben. Insbesondere sind auf Verlangen die notwendigen Unterlagen rechtzeitig vorzulegen und die erforderlichen Auskünfte zu
-erteilen.
-2
-Auf Verlangen der Finanzkontrolle hat die geprüfte Stelle die Vollständigkeit der
-vorgelegten Unterlagen und der gegebenen Auskünfte und Erklärungen in einer
-von der Finanzkontrolle formulierten schriftlichen Erklärung zu bestätigen.
-
-1
-
-§ 28
-Meldung besonderer Vorkommnisse und Mängel
-Besondere Vorkommnisse und Mängel von wesentlicher finanzieller Bedeutung
-sind auf dem Dienstweg unverzüglich der Finanzkontrolle zu melden.
-§ 29
-Öffentlichkeit der Akten
-Von den Akten der Finanzkontrolle sind einzig der Bestätigungsbericht zur
-Staatsrechnung und der Geschäftsbericht der Finanzkontrolle öffentlich.
-
-E.
-
-Schlussbestimmungen
-
-§ 30
-Änderung des Finanzhaushaltsgesetzes
-Das Finanzhaushaltsgesetz vom 18. Juni 1987 1 wird wie folgt geändert: ...2
-§ 31
-Änderung des Landratsgesetzes
-Das Gesetz vom 21. November 1994 3 über die Organisation und die Geschäftsführung des Landrates (Landratsgesetz) wird wie folgt geändert: ...4
-§ 32
-Inkrafttreten
-Der Regierungsrat bestimmt das Inkrafttreten des Gesetzes 5 .
-1
-2
-3
-4
-5
-
-GS 29.492, SGS 310
-GS 36.1124
-GS 32.58, SGS 131
-GS 36.1124
-Vom Regierungsrat am 9. Juni 2009 auf den 1. Juli 2009 in Kraft gesetzt.
-
-83 - 1.9.2009
-
-311
