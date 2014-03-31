@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/37799/de"
+version: "2014-04-01"
+source: "https://www.lexfind.ch/tolv/37802/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7458"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ II A/3/3
 Verordnung über die Organisation des Regierungsrates
 und der Verwaltung
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
-Vom 21. März 2006 (Stand 1. Januar 2014)
+Vom 21. März 2006 (Stand 1. April 2014)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung1) sowie Artikel 30 Absatz 2 des Gesetzes vom 2. Mai 2004 über die Organisation des
@@ -158,7 +158,7 @@ Aktenauflage
 
 1
 
-Die Traktandenliste sowie die Unterlagen der an der Sitzung zu behandelnden Geschäfte werden von der Staatskanzlei zur Einsichtnahme der Regierungsmitglieder aufgelegt.
+Die Traktandenliste sowie die Unterlagen der an der Sitzung zu behandeln den Geschäfte werden von der Staatskanzlei zur Einsichtnahme der Regierungsmitglieder aufgelegt.
 2
 Zur Aktenauflage gehören im Weiteren Unterlagen, deren individuelle Zustellung wegen des Umfangs oder aus anderen Gründen nicht sinnvoll ist.
 3
@@ -964,7 +964,7 @@ d.
 Hauptabteilung Tiefbau
 0.1. Tiefbauten
 0.2. Wasserbau
-0.3. Vermessung
+0.3. * ……
 0.4. Öffentlicher Verkehr
 0.5. Wanderwege
 1.
@@ -978,6 +978,7 @@ Abteilung Hochbau
 Abteilung Raumentwicklung und Geoinformation
 2.1. Raumentwicklung
 2.2. Geoinformation
+2.3. * Vermessung
 Hauptabteilung Umwelt, Wald und Energie
 1.
 Abteilung Umweltschutz und Energie
@@ -1014,10 +1015,10 @@ Hauptabteilung Wirtschaft und Arbeit
 1.
 Abteilung Arbeit
 1.1. Kantonale Amtsstelle Arbeit
-1.2. Arbeitslosenkasse
 17
 
 II A/3/3
+Arbeitslosenkasse
 Logistik arbeitsmarktliche Massnahmen
 Arbeitsinspektorat
 Abteilung Arbeitsvermittlung (RAV)
@@ -1055,6 +1056,7 @@ Abteilung Beiträge/FAK
 Abteilung Leistungen
 4.
 Abteilung zentrale Dienste
+1.2.
 1.3.
 1.4.
 2.
@@ -1083,16 +1085,17 @@ Abteilung Kriminalpolizei
 c.
 Hauptabteilung Militär und Zivilschutz
 0.1. Militärverwaltung und Kreiskommando
-0.2. Zivilschutz
 18
 
 II A/3/3
+
 d.
 
 e.
 
 f.
 
+0.2. Zivilschutz
 1.
 Abteilung Militärbetriebe
 Hauptabteilung Justiz
@@ -1100,9 +1103,9 @@ Hauptabteilung Justiz
 Abteilung Verwaltungspolizei
 1.1. Gewerbepolizei
 1.2. Messwesen
+1.3. Justizvollzug
 2.
 Abteilung Migration und Passbüro
-2.1. Justizvollzug
 3.
 Strassenverkehrs- und Schifffahrtsamt
 4.
@@ -1386,6 +1389,26 @@ aufgehoben
 
 SBE 2014 01
 
+11.03.2014
+
+01.04.2014
+
+Art. A2-4 Abs. 1, b., 0.3.
+
+aufgehoben
+
+SBE 2014 08
+
+11.03.2014
+
+01.04.2014
+
+Art. A2-4 Abs. 1, c., 2.3.
+
+eingefügt
+
+SBE 2014 08
+
 20
 
 II A/3/3
@@ -1580,6 +1603,26 @@ Art. A2-4
 totalrevidiert
 
 SBE 2013 01
+
+Art. A2-4 Abs. 1, b., 0.3.
+
+11.03.2014
+
+01.04.2014
+
+aufgehoben
+
+SBE 2014 08
+
+Art. A2-4 Abs. 1, c., 2.3.
+
+11.03.2014
+
+01.04.2014
+
+eingefügt
+
+SBE 2014 08
 
 Art. A2-5
 
