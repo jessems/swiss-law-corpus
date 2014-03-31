@@ -4,8 +4,8 @@ sr: "632.319"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695"
 title: "Ordonnance du 27 juin 1995 sur les droits de douane applicables aux marchandises dans le trafic avec les États partenaires de libre-échange (excepté les États membres de l'UE et de l'AELE) (Ordonnance sur le libre-échange 2)"
 lang: "fr"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20130701-fr-pdf-a.pdf"
+version: "2014-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20140401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20140401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,13 +17,13 @@ sur les droits de douane applicables aux marchandises
 dans le trafic avec les Etats partenaires de libre-échange
 (excepté les Etats membres de l’UE et de l’AELE)
 (Ordonnance sur le libre-échange 2)1
-du 27 juin 1995 (Etat le 1er juillet 2013)
+du 27 juin 1995 (Etat le 1er avril 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 3 de la loi fédérale du 25 juin 1982 sur les mesures économiques
 extérieures2,
 vu l’art. 130 de la loi du 18 mars 2005 sur les douanes3,
-vu les art. 4, 5 et 10 de la loi du 9 octobre 1986 sur le tarif des douanes4,
+vu les art. 4 et 10 de la loi du 9 octobre 1986 sur le tarif des douanes4,
 en application des accords et des arrangements sous forme d’un échange de lettres
 mentionnés à l’annexe 1,5
 arrête:
@@ -31,7 +31,8 @@ Art. 16
 
 Droits de douane à l’importation
 
-Le traitement préférentiel au sens des accords et des arrangements mentionnés à
+1 Le traitement préférentiel au sens des accords et des arrangements mentionnés à
+
 l’annexe 1 est concédé comme suit:
 a.7 pour les marchandises mentionnées à l’annexe 2 provenant de Turquie (TR),
 d’Israël (IL), des Iles Féroé (FO), du Maroc (MA), de Cisjordanie et de la
@@ -54,8 +55,8 @@ RS 631.0
 4
 RS 632.10
 5
-Nouvelle teneur selon le ch. I de l’O du 4 juil. 2007, en vigueur depuis le 1er août 2007
-(RO 2007 3483).
+Nouvelle teneur selon le ch. I de l’O du 7 mars 2014, en vigueur depuis le 1er avril 2014
+(RO 2014 605).
 6
 Nouvelle teneur selon le ch. I de l’O du 11 juin 2010, en vigueur depuis le 1er juil. 2010
 (RO 2010 2669), depuis le 1er oct. 2010 pour la Serbie (RO 2010 4095) et depuis le
@@ -73,7 +74,7 @@ Arabie saoudite, Bahreïn, Emirats arabes unis, Koweït, Oman, Qatar.
 
 632.319
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 b.10 pour les marchandises mentionnées à l’annexe 3 provenant de Colombie
 (CO) et du Pérou (PE), les taux additionnels figurant dans cette annexe sont
@@ -83,7 +84,12 @@ c.
 pour les produits agricoles et les autres marchandises destinées à l’alimentation des animaux mentionnés à l’annexe 4 provenant du Lesotho, les taux
 figurant dans cette annexe sont applicables.
 
-Art. 1a11
+2 Pour les produits agricoles transformés portant la mention «em» dans les annexes 2
+
+et 3, les taux des droits de douane fixés par le Département fédéral des finances
+conformément à l’art. 3 de l’ordonnance du 23 novembre 2011 concernant les éléments de protection industrielle et les éléments mobiles applicables à l’importation
+de produits agricoles transformés11 sont applicables.12
+Art. 1a13
 
 Contingents tarifaires
 
@@ -101,8 +107,8 @@ en douane électronique, par exemple pour les petits envois et les importations 
 mentionnés à l’annexe 2 sont accordés dans l’ordre d’acceptation des déclarations en
 douane à l’importation, jusqu’à épuisement du contingent correspondant. Sont
 réservées les dispositions particulières prévues par l’ordonnance du 26 octobre 2011
-sur les importations agricoles (OIAgr)12 et celles des organisations de marché au
-sens de la législation agricole.13
+sur les importations agricoles (OIAgr)14 et celles des organisations de marché au
+sens de la législation agricole.15
 4 En cas d’application de dispositions particulières selon l’al. 3, les parts de contin-
 
 gent tarifaire ne sont attribuées que si une part de contingent tarifaire a été attribuée
@@ -110,105 +116,53 @@ au préalable en vertu de l’OIAgr et des organisations de marché au sens de l
 5 Lorsqu’un contingent tarifaire prévu par l’OIAgr est épuisé, l’Office fédéral de
 
 l’agriculture autorise, pour autant que des engagements conventionnels le prévoient,
-l’importation au taux préférentiel d’une marchandise relevant de l’annexe 2 jusqu’à
-épuisement du contingent correspondant.14
-6 L’Administration
-
-fédérale des douanes publie périodiquement par voie électronique le solde des contingents tarifaires.
 
 10
 11
 12
 13
 14
+15
 
 2
 
 Nouvelle teneur selon le ch. I de l’O du 10 juin 2011, en vigueur depuis le 1er juil. 2011
 (RO 2011 2455).
+RS 632.111.722
+Introduit par le ch. I de l’O du 7 mars 2014, en vigueur depuis le 1er avril 2014
+(RO 2014 605).
 Introduit par le ch. I de l’O du 22 août 2001 (RO 2001 2130). Nouvelle teneur selon le
 ch. I de l’O du 2 avril 2008 (RO 2008 1661).
 RS 916.01
 Nouvelle teneur selon le ch. 4 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations
 agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
-Nouvelle teneur selon l’art. 8 de l’O du 18 juin 2008 sur le libre-échange 1, en vigueur
-depuis le 1er août 2008 (RO 2008 3519).
 
 O sur le libre-échange 2
 
-Art. 215
-
 632.319
 
-Droits de douane à l’exportation
+l’importation au taux préférentiel d’une marchandise relevant de l’annexe 2 jusqu’à
+épuisement du contingent correspondant.16
+6 L’Administration
 
-Pour les marchandises qui sont exportées dans les Etats visés à l’art. 1 pour être
-utilisées dans ces mêmes Etats ou dans l’Union européenne (UE) ou l’Association
-européenne de libre-échange (AELE) et qui bénéficient du régime préférentiel au
-sens des accords et des arrangements mentionnés à l’annexe 1, les taux des droits de
-douane figurant à l’annexe 5 sont applicables.
-Art. 316
+fédérale des douanes publie périodiquement par voie électronique le solde des contingents tarifaires.
+Art. 2 et 317
 
-Mesures de protection à l’exportation
-
-1 En accord avec le Département fédéral des finances, le Département fédéral de
-
-l’économie, de la formation et de la recherche17 peut suspendre l’application des
-taux des droits de douane figurant à l’annexe 4 ou subordonner l’exportation de
-marchandises à certaines conditions ou charges, afin d’empêcher que l’on élude, par
-la réexportation vers des Etats non-membres de l’UE ou de l’AELE ou vers des
-Etats non-partenaires de libre-échange, les droits de douane du tarif suisse
-d’exportation applicables à ces Etats.18
-2 La suspension des taux des droits de douane ou les autres mesures prises en vertu
-
-de l’al. 1 sont levées dès que les circonstances le permettent.
-Art. 419
+Art. 418
 
 Dispositions relatives à l’origine
 
 Les taux des droits de douane figurant dans les annexes de la présente ordonnance
 ne s’appliquent qu’aux marchandises qui satisfont aux conditions d’origine fixées
 dans les accords et les arrangements mentionnés à l’annexe 1.
-Art. 4a20
+Art. 4a19
 
 Préférences tarifaires selon l’emploi
 
 Si l’octroi d’une préférence tarifaire dépend de l’emploi auquel les marchandises
 sont destinées, les dispositions des art. 50 à 54 de l’ordonnance du 1er novembre
-2006 sur les douanes21 sont applicables.
-
-15
-16
-17
-
-18
-19
-20
-
-21
-
-Nouvelle teneur selon le ch. I de l’O du 11 juin 2010, en vigueur depuis le 1er juil. 2010
-(RO 2010 2669).
-Nouvelle teneur selon le ch. I de l’O du 4 juil. 2007, en vigueur depuis le 1er août 2007
-(RO 2007 3483).
-La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
-été tenu compte de cette mod. dans tout le texte.
-Nouvelle teneur selon l’art. 8 de l’O du 18 juin 2008 sur le libre-échange 1, en vigueur
-depuis le 1er août 2008 (RO 2008 3519).
-Nouvelle teneur selon le ch. I de l’O du 4 juil. 2007, en vigueur depuis le 1er août 2007
-(RO 2007 3483).
-Introduit par le ch. III 1 de l’O du 18 août 2004 (RO 2004 4599). Nouvelle teneur selon le
-ch. 20 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le
-1er mai 2007 (RO 2007 1469).
-RS 631.01
-
-3
-
-632.319
+2006 sur les douanes20 sont applicables.
 Art. 5
-
-Régime tarifaire AELE
 
 Modification de la présente ordonnance
 
@@ -220,47 +174,77 @@ Art. 6
 Abrogation du droit en vigueur
 
 Sont abrogées:
+
+16
+17
+18
+19
+
+20
+21
+22
+23
+
 a.
 
-l’ordonnance du 25 mars 199222 sur les droits de douane applicables aux
+l’ordonnance du 25 mars 199221 sur les droits de douane applicables aux
 marchandises dans le trafic avec la Turquie;
 
 b.
 
-l’ordonnance du 24 juin 199223 sur les droits de douane applicables aux marchandises dans le trafic avec la République fédérative tchèque et slovaque;
+l’ordonnance du 24 juin 199222 sur les droits de douane applicables aux marchandises dans le trafic avec la République fédérative tchèque et slovaque;
 
 c.
 
-l’ordonnance du 14 décembre 199224 sur les droits de douane applicables
+l’ordonnance du 14 décembre 199223 sur les droits de douane applicables
 aux marchandises dans le trafic avec Israël;
+
+Nouvelle teneur selon l’art. 8 de l’O du 18 juin 2008 sur le libre-échange 1, en vigueur
+depuis le 1er août 2008 (RO 2008 3519).
+Abrogés par le ch. I de l’O du 7 mars 2014, avec effet au 1er avril 2014 (RO 2014 605).
+Nouvelle teneur selon le ch. I de l’O du 4 juil. 2007, en vigueur depuis le 1er août 2007
+(RO 2007 3483).
+Introduit par le ch. III 1 de l’O du 18 août 2004 (RO 2004 4599). Nouvelle teneur selon le
+ch. 20 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le
+1er mai 2007 (RO 2007 1469).
+RS 631.01
+[RO 1992 823 1315 art. 5 ch. 3, 1994 1430 art. 5]
+[RO 1992 1315, 1994 1430 art. 7]
+[RO 1993 18, 1994 1430 art. 6]
+
+3
+
+632.319
+
+Tarifs douaniers
 
 d.
 
-l’ordonnance du 31 mars 199325 sur les droits de douane applicables aux
+l’ordonnance du 31 mars 199324 sur les droits de douane applicables aux
 marchandises dans le trafic avec les Etats Baltes (Estonie, Lettonie, Lituanie);
 
 e.
 
-l’ordonnance du 26 avril 199326 sur les droits de douane applicables aux
+l’ordonnance du 26 avril 199325 sur les droits de douane applicables aux
 marchandises dans le trafic avec la Roumanie;
 
 f.
 
-l’ordonnance du 14 juin 199327 sur les droits de douane applicables aux marchandises dans le trafic avec la Bulgarie;
+l’ordonnance du 14 juin 199326 sur les droits de douane applicables aux marchandises dans le trafic avec la Bulgarie;
 
 g.
 
-l’ordonnance du 30 septembre 199328 sur les droits de douane applicables
+l’ordonnance du 30 septembre 199327 sur les droits de douane applicables
 aux marchandises dans le trafic avec la Hongrie;
 
 h.
 
-l’ordonnance du 12 novembre 199329 sur les droits de douane applicables
+l’ordonnance du 12 novembre 199328 sur les droits de douane applicables
 aux marchandises dans le trafic avec la Pologne;
 
 i.
 
-l’ordonnance du 14 mars 199430 sur les droits de douane applicables aux
+l’ordonnance du 14 mars 199429 sur les droits de douane applicables aux
 marchandises provenant des Iles Féroé.
 
 Art. 7
@@ -269,21 +253,15 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 1995.
 
-22
-23
 24
 25
 26
 27
 28
 29
-30
 
 4
 
-[RO 1992 823 1315 art. 5 ch. 3, 1994 1430 art. 5]
-[RO 1992 1315, 1994 1430 art. 7]
-[RO 1993 18, 1994 1430 art. 6]
 [RO 1993 1319, 1994 1430 art. 7, 1995 1466]
 [RO 1993 1482, 1994 1430 art. 7]
 [RO 1993 2272, 1994 1430 art. 7]
@@ -294,50 +272,50 @@ La présente ordonnance entre en vigueur le 1er juillet 1995.
 O sur le libre-échange 2
 
 632.319
-Annexe 131
+Annexe 130
 (art. 1)
 
 Liste des accords et des arrangements sous forme
 d’un échange de lettres
 1.
 
-Accord du 10 décembre 1991 entre les pays de l’AELE et la Turquie32 (art. 3
-à 6), et arrangement du 10 décembre 1991 sous forme d’un échange de lettres entre la Confédération suisse et la Turquie relatif au commerce des produits agricoles33,
+Accord du 10 décembre 1991 entre les pays de l’AELE et la Turquie31 (art. 3
+à 6), et arrangement du 10 décembre 1991 sous forme d’un échange de lettres entre la Confédération suisse et la Turquie relatif au commerce des produits agricoles32,
 
 2.
 
-accord du 17 septembre 1992 entre les Etats de l’AELE et Israël34 (art. 3 à
+accord du 17 septembre 1992 entre les Etats de l’AELE et Israël33 (art. 3 à
 6), et arrangement du 17 septembre 1992 sous forme d’un échange de lettres
-relatif au commerce de produits agricoles35,
+relatif au commerce de produits agricoles34,
 
 3.
 
 accord du 12 janvier 1994 entre le Gouvernement suisse, d’une part, et le
 Gouvernement du Danemark et le Gouvernement autonome des Iles Féroé,
-d’autre part, sur le libre-échange entre la Suisse et les Iles Féroé36 (art. 3
+d’autre part, sur le libre-échange entre la Suisse et les Iles Féroé35 (art. 3
 et 4),
 
 4.
 
-accord du 19 juin 1997 entre les Etats de l’AELE et le Royaume du Maroc37
+accord du 19 juin 1997 entre les Etats de l’AELE et le Royaume du Maroc36
 (art. 3 à 7), et arrangement du 19 juin 1997 sous la forme d’un échange de
 lettres entre la Confédération suisse et le Royaume du Maroc relatif au
-commerce des produits agricoles38,
+commerce des produits agricoles37,
 
 5.
 
 accord intérimaire du 30 novembre 1998 entre les Etats de l’AELE et l’OLP
-agissant pour le compte de l’Autorité palestinienne39 (art. 3 à 7), et arrangement du 30 novembre 1998 sous la forme d’un échange de lettres entre la
+agissant pour le compte de l’Autorité palestinienne38 (art. 3 à 7), et arrangement du 30 novembre 1998 sous la forme d’un échange de lettres entre la
 Confédération suisse et l’Autorité palestinienne relatif au commerce des
-produits agricoles40,
+produits agricoles39,
 
 6.
 
 accord du 19 juin 2000 entre les Etats membres de l’AELE et la République
-de Macédoine41 (art. 3 à 7), et arrangement du 19 juin 2000 sous forme d’un
-échange de lettres entre la Confédération suisse et la République de Macédoine relatif au commerce des produits agricoles42,
+de Macédoine40 (art. 3 à 7), et arrangement du 19 juin 2000 sous forme d’un
+échange de lettres entre la Confédération suisse et la République de Macédoine relatif au commerce des produits agricoles41,
 
-31
+30
 
 Nouvelle teneur selon le ch. II de l’O du 10 juin 2011 (RO 2011 2455). Mise à jour selon
 le ch. II al. 1 de l’O du 15 août 2012 (RO 2012 4247), le ch. II al. 1 de l’O du
@@ -355,6 +333,7 @@ RS 0.632.316.251.1
 RS 0.632.315.201.1
 RS 0.632.315.201.11
 
+31
 32
 33
 34
@@ -365,19 +344,18 @@ RS 0.632.315.201.11
 39
 40
 41
-42
 
 5
 
 632.319
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 7.
 
 accord de libre-échange du 27 novembre 2000 entre les Etats de l’AELE et
-les Etats-Unis du Mexique43 (art. 3 à 7), et accord agricole du 27 novembre
-2000 entre la Confédération suisse et les Etats-Unis du Mexique44,
+les Etats-Unis du Mexique42 (art. 3 à 7), et accord agricole du 27 novembre
+2000 entre la Confédération suisse et les Etats-Unis du Mexique43,
 
 8.
 
@@ -386,46 +364,47 @@ les Etats-Unis du Mexique43 (art. 3 à 7), et accord agricole du 27 novembre
 9.
 
 accord de libre-échange du 21 juin 2001 entre les Etats de l’AELE et le
-Royaume hachémite de Jordanie45 (art. 4 à 8), et arrangement du 21 juin
+Royaume hachémite de Jordanie44 (art. 4 à 8), et arrangement du 21 juin
 2001 sous forme d’un échange de lettres entre la Confédération suisse et le
-Royaume hachémite de Jordanie relatif au commerce des produits agricoles46,
+Royaume hachémite de Jordanie relatif au commerce des produits agricoles45,
 
 10.
 
 accord de libre-échange du 26 juin 2002 entre les Etats de l’AELE et la
-République de Singapour47 (art. 3 à 11), et accord agricole du 26 juin 2002
-entre la Confédération suisse et la République de Singapour48,
+République de Singapour46 (art. 3 à 11), et accord agricole du 26 juin 2002
+entre la Confédération suisse et la République de Singapour47,
 
 11.
 
 accord de libre-échange du 26 juin 2003 entre les Etats de l’AELE et la
-République du Chili49 (art. 4 à 15), et accord complémentaire du 26 juin
+République du Chili48 (art. 4 à 15), et accord complémentaire du 26 juin
 2003 sur le commerce des produits agricoles entre la Confédération suisse et
-la République du Chili50,
+la République du Chili49,
 
 12.
 
 accord de libre-échange du 17 décembre 2004 entre les Etats de l’AELE et la
-République Tunisienne51 (art. 2 à 10), et accord du 17 décembre 2004 sous
-forme d’un échange de lettres entre la République Tunisienne et la Confédération suisse relatif au commerce des produits agricoles52,
+République Tunisienne50 (art. 2 à 10), et accord du 17 décembre 2004 sous
+forme d’un échange de lettres entre la République Tunisienne et la Confédération suisse relatif au commerce des produits agricoles51,
 
 13.
 
 accord de libre-échange du 24 juin 2004 entre les Etats de l’AELE et la
-République du Liban53 (art. 2 à 10), et accord agricole du 24 juin 2004 entre
-la Suisse et le Liban54,
+République du Liban52 (art. 2 à 10), et accord agricole du 24 juin 2004 entre
+la Suisse et le Liban53,
 
 14.
 
 accord de libre-échange du 15 décembre 2005 entre les Etats de l’AELE et la
-République de Corée55 (art. 1.3 et 1.5 à 2.6), et accord agricole du 15 décembre 2005 entre la Confédération suisse et la République de Corée56,
+République de Corée54 (art. 1.3 et 1.5 à 2.6), et accord agricole du 15 décembre 2005 entre la Confédération suisse et la République de Corée55,
 
 15.
 
 accord de libre-échange du 7 août 2006 entre les Etats de l’AELE et les Etats
-de la SACU57 (art. 2 à 10), et accord agricole du 7 août 2006 entre la Suisse
-et les Etats de la SACU58,
+de la SACU56 (art. 2 à 10), et accord agricole du 7 août 2006 entre la Suisse
+et les Etats de la SACU57,
 
+42
 43
 44
 45
@@ -441,7 +420,6 @@ et les Etats de la SACU58,
 55
 56
 57
-58
 
 6
 
@@ -469,57 +447,58 @@ O sur le libre-échange 2
 16.
 
 accord de libre-échange du 27 janvier 2007 entre les Etats de l’AELE et la
-République arabe d’Egypte59 (art. 2 à 10), et arrangement du 27 janvier 2007
-sur le commerce de produits agricoles entre la Suisse et l’Egypte60,
+République arabe d’Egypte58 (art. 2 à 10), et arrangement du 27 janvier 2007
+sur le commerce de produits agricoles entre la Suisse et l’Egypte59,
 
 17.
 
 accord de libre-échange du 26 janvier 2008 entre les Etats de l’AELE et le
-Canada61 (art. 2 à 11), et accord sur l’agriculture du 26 janvier 2008 entre la
-Confédération suisse et le Canada62,
+Canada60 (art. 2 à 11), et accord sur l’agriculture du 26 janvier 2008 entre la
+Confédération suisse et le Canada61,
 
 18.
 
 accord de libre-échange et de partenariat économique du 19 février 2009
-entre la Confédération suisse et le Japon63 (art. 2 à 23),
+entre la Confédération suisse et le Japon62 (art. 2 à 23),
 
 19.
 
 accord de libre-échange du 22 juin 2009 entre les Etats de l’AELE et les
-Etats membres du Conseil de coopération des Etats arabes du Golfe64
+Etats membres du Conseil de coopération des Etats arabes du Golfe63
 (art. 1.2 à 2.3), et accord agricole du 22 juin 2009 entre la Suisse et les Etats
-membres du CCG65,
+membres du CCG64,
 
 20.
 
 accord de libre-échange du 25 novembre 2008 entre la République de
-Colombie et les Etats de l’AELE66 (art. 1.3 à 2.10), et accord agricole du
-25 novembre 2008 entre la Confédération suisse et la République de Colombie67,
+Colombie et les Etats de l’AELE65 (art. 1.3 à 2.10), et accord agricole du
+25 novembre 2008 entre la Confédération suisse et la République de Colombie66,
 
 21.
 
 accord de libre-échange du 17 décembre 2009 entre les Etats de l’AELE et la
-République d’Albanie68 (art. 2 à 9), et accord agricole du 17 décembre 2009
-entre la Confédération suisse et la République d’Albanie69,
+République d’Albanie67 (art. 2 à 9), et accord agricole du 17 décembre 2009
+entre la Confédération suisse et la République d’Albanie68,
 
 22.
 
 accord de libre-échange du 17 décembre 2009 entre les Etats de l’AELE et la
-République de Serbie70 (art. 2 à 10), et accord agricole du 17 décembre 2009
-entre la Confédération suisse et la République de Serbie71,
+République de Serbie69 (art. 2 à 10), et accord agricole du 17 décembre 2009
+entre la Confédération suisse et la République de Serbie70,
 
 23.
 
 accord de libre-échange du 14 juillet 2010 entre les Etats de l’AELE et la
-République du Pérou72 (art. 2.1 à 2.12), et accord agricole du 14 juillet 2010
-entre la Confédération suisse et la République du Pérou73,
+République du Pérou71 (art. 2.1 à 2.12), et accord agricole du 14 juillet 2010
+entre la Confédération suisse et la République du Pérou72,
 
 24.
 
 accord de libre-échange du 24 juin 2010 entre les Etats de l’AELE et la
-République d’Ukraine74 (art. 2.1 à 2.7, 2.10 et 2.11), et accord agricole du
-24 juin 2010 entre la Confédération suisse et la République d’Ukraine75.
+République d’Ukraine73 (art. 2.1 à 2.7, 2.10 et 2.11), et accord agricole du
+24 juin 2010 entre la Confédération suisse et la République d’Ukraine74.
 
+58
 59
 60
 61
@@ -536,7 +515,6 @@ République d’Ukraine74 (art. 2.1 à 2.7, 2.10 et 2.11), et accord agricole du
 72
 73
 74
-75
 
 RS 0.632.313.211
 RS 0.632.313.211.1
@@ -560,23 +538,23 @@ RS 0.632.317.671.1
 
 632.319
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 25.
 
 accord de libre-échange du 14 novembre 2011 entre les Etats de l’AELE et
-le Monténégro76 (art. 2 à 10), et accord agricole du 14 novembre 2011 entre
-la Confédération suisse et le Monténégro77.
+le Monténégro75 (art. 2 à 10), et accord agricole du 14 novembre 2011 entre
+la Confédération suisse et le Monténégro76.
 
 26.
 
-accord de libre-échange du 21 juin 2011 entre les Etats de l’AELE et Hongkong, Chine78 (art. 1.2 à 2.4), et accord agricole du 21 juin 2011 entre la
-Confédération suisse et Hongkong, Chine79.
+accord de libre-échange du 21 juin 2011 entre les Etats de l’AELE et Hongkong, Chine77 (art. 1.2 à 2.4), et accord agricole du 21 juin 2011 entre la
+Confédération suisse et Hongkong, Chine78.
 
+75
 76
 77
 78
-79
 
 8
 
@@ -589,7 +567,7 @@ RS 0.632.314.161.1
 
 O sur le libre-échange 2
 
-Annexe 280
+Annexe 279
 (art. 1, let. a)
 
 Droits de douane à l’importation: marchandises, taux et pays bénéficiaires
@@ -615,7 +593,7 @@ applicable
 10 20
 20 10
 20 20
-80
+79
 
 9
 
@@ -659,12 +637,12 @@ CL, KR, SACU, JP, CO, PE
 3.— KR, LB, SACU, JP, GCC, CO, PE
 KR, LB, SACU, JP
 
-Nouvelle teneur selon le ch. II al. 2 de l’O du 14 sept. 2012 (RO 2012 4909). Mise à jour selon le ch. II al. 2 de l’O du 14 juin 2013, en vigueur depuis le 1er
-juil. 2013 (RO 2013 1877). Pour les Etats membres du CCG, la date d’entrée en vigueur sera fixée ultérieurement (RO 2011 2539).
+Nouvelle teneur selon le ch. II al. 2 de l’O du 14 sept. 2012 (RO 2012 4909). Mise à jour selon le ch. II al. 2 de l’O du 14 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 1877). Pour les Etats membres du CCG, la date d’entrée en vigueur sera fixée ultérieurement (RO 2011 2539).
 
 632.319
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 No du tarif
 
@@ -856,7 +834,7 @@ Contingents tarifaires; dispositions particulières
 
 632.319
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 No du tarif
 
@@ -1027,7 +1005,7 @@ foies
 
 632.319
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 No du tarif
 
@@ -1233,7 +1211,7 @@ de gibier: contingent tarifaire annuel de 20 t
 
 632.319
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 No du tarif
 
@@ -1430,7 +1408,7 @@ pour la mise en œuvre industrielle
 
 632.319
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 No du tarif
 
@@ -1633,7 +1611,7 @@ bonsaïs pour l’ornement
 
 632.319
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 No du tarif
 
@@ -1851,7 +1829,7 @@ Oncidiums
 
 632.319
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 No du tarif
 
@@ -2060,7 +2038,7 @@ contingent tarifaire annuel de 2690 t
 
 632.319
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 No du tarif
 
@@ -2270,7 +2248,7 @@ IL, MA, JO, CL, KR, LB, SACU, JP, CO, RS, AL, UA, PE, ME
 
 632.319
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 No du tarif
 
@@ -2464,7 +2442,7 @@ TR, IL
 
 632.319
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 No du tarif
 
@@ -2678,7 +2656,7 @@ EG, ME
 
 632.319
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 No du tarif
 
@@ -2897,7 +2875,7 @@ piments du genre Capsicum ou du genre Pimenta
 
 632.319
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 No du tarif
 
@@ -3108,7 +3086,7 @@ Contingents tarifaires; dispositions particulières
 
 632.319
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 No du tarif
 
@@ -3297,7 +3275,7 @@ Contingents tarifaires; dispositions particulières
 
 632.319
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 No du tarif
 
@@ -3499,7 +3477,7 @@ AL, UA, PE, HK, ME
 
 632.319
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 No du tarif
 
@@ -3716,7 +3694,7 @@ contingent tarifaire annuel de 200 t (nos du tarif
 
 632.319
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 No du tarif
 
@@ -3929,7 +3907,7 @@ sucre ou d’autres édulcorants
 
 632.319
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 No du tarif
 
@@ -4126,7 +4104,7 @@ GCC, CO, RS, AL, UA, PE, HK, ME
 
 632.319
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 No du tarif
 
@@ -4331,7 +4309,7 @@ TR, IL, MK, LB, SACU, EG, CO, RS, AL, PE, HK, ME
 
 632.319
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 No du tarif
 
@@ -4528,7 +4506,7 @@ Contingents tarifaires; dispositions particulières
 
 632.319
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 No du tarif
 
@@ -4737,7 +4715,7 @@ Contingents tarifaires; dispositions particulières
 
 632.319
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 No du tarif
 
@@ -4943,7 +4921,7 @@ LB, UA, PE, HK, ME
 
 632.319
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 No du tarif
 
@@ -5148,7 +5126,7 @@ pour usages techniques
 
 632.319
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 No du tarif
 
@@ -5372,7 +5350,7 @@ pour usages techniques
 
 632.319
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 No du tarif
 
@@ -5625,7 +5603,7 @@ huile de ricin hydrogénée («opalwax»)
 
 632.319
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 No du tarif
 
@@ -5846,7 +5824,7 @@ IL
 
 632.319
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 No du tarif
 
@@ -6032,7 +6010,7 @@ Contingents tarifaires; dispositions particulières
 
 632.319
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 No du tarif
 
@@ -6249,7 +6227,7 @@ grains de céréales, concassés et préparés pour la fabrication de corn-flake
 
 632.319
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 No du tarif
 
@@ -6452,7 +6430,7 @@ olives, câpres et artichauts
 
 632.319
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 No du tarif
 
@@ -6640,7 +6618,7 @@ câpres et artichauts
 
 632.319
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 No du tarif
 
@@ -6849,7 +6827,7 @@ UA
 
 632.319
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 No du tarif
 
@@ -7043,7 +7021,7 @@ concentrés
 
 632.319
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 No du tarif
 
@@ -7231,7 +7209,7 @@ de dattes
 
 632.319
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 No du tarif
 
@@ -7441,7 +7419,7 @@ GCC, CO, RS, AL, UA, PE, HK, ME
 
 632.319
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 No du tarif
 
@@ -7641,7 +7619,7 @@ Contingents tarifaires; dispositions particulières
 
 632.319
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 No du tarif
 
@@ -7860,7 +7838,7 @@ HK, ME
 
 632.319
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 No du tarif
 
@@ -8064,7 +8042,7 @@ EG, CA, JP, GCC, CO, RS, AL, UA, PE, HK, ME
 
 632.319
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 No du tarif
 
@@ -8245,7 +8223,7 @@ Contingents tarifaires; dispositions particulières
 
 632.319
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 No du tarif
 
@@ -8435,7 +8413,7 @@ Contingents tarifaires; dispositions particulières
 
 632.319
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 No du tarif
 
@@ -8460,7 +8438,7 @@ Contingents tarifaires; dispositions particulières
 
 O sur le libre-échange 2
 
-Annexe 381
+Annexe 380
 (art. 1, let. b)
 
 Droits de douane à l’importation additionnels: marchandises, taux et pays bénéficiaires
@@ -8488,7 +8466,7 @@ anwend- Normalanbarer satz minus
 90 99
 0705. 11 11
 11 18
-81
+80
 
 87
 
@@ -8528,7 +8506,7 @@ annexé à la loi sur le tarif des douanes et adaptant des actes législatifs su
 
 632.319
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 Tarif-Nr.
 
@@ -8730,7 +8708,7 @@ pas à base de fruits à pépins, cerises ou quetsches
 
 632.319
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 Tarif-Nr.
 
@@ -8779,7 +8757,7 @@ pas à base de fruits à pépins
 
 O sur le libre-échange 2
 
-Annexe 482
+Annexe 481
 (art. 1, let. c)
 
 Droits de douane à l’importation pour le Lesotho:
@@ -8806,17 +8784,8 @@ exempt
 
 exempt
 
-de otaries et phoques, lions de mer et morses
-(mammifères du sous-ordre des pinnipèdes)
-
 exempt
 exempt
-exempt
-
-1516.20 10/
-1602.90 89
-ex1603.00 00
-
 exempt
 
 1701.12 00/
@@ -8824,6 +8793,17 @@ exempt
 ex2301.10 11/10 90
 
 exempt
+
+81
+
+de otaries et phoques, lions de mer et morses
+(mammifères du sous-ordre des pinnipèdes)
+
+exempt
+
+1516.20 10/
+1602.90 89
+ex1603.00 00
 
 2302.10 10/
 2309.90 30
@@ -8842,10 +8822,6 @@ exempt
 4103.90 00
 4301.10 00/90 00
 
-exempt
-
-82
-
 Dispositions particulières
 
 exempt
@@ -8862,6 +8838,7 @@ d’autres invertébrés aquatiques
 marchandises de ces numéros, excepté celles de
 mammifères marins
 
+exempt
 exempt
 exempt
 exempt
@@ -8914,62 +8891,15 @@ défaut, les taux des droits de douane figurant à l’annexe 2 sont applicables
 
 92
 
-632.319
-
 O sur le libre-échange 2
 
-Annexe 583
-(art. 2)
+632.319
+Annexe 582
 
-Droits de douane à l’exportation
-No du tarif d’exportation
+82
 
-Taux du droit
-fr. par
-100 kg brut
-
-No du tarif d’exportation
-
-Taux du droit
-fr. par
-100 kg brut
-
-5
-6
-7
-8
-35
-36
-37
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
-38
-41
-42
-43
-44
-45
-46
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
-83
-
-Introduite par le ch. II al. 2 de l’O du 11 juin 2010, en vigueur depuis le 1er juil. 2010
-(RO 2010 2669).
+Introduite par le ch. II al. 2 de l’O du 11 juin 2010 (RO 2010 2669). Abrogée par le ch. II
+de l’O du 7 mars 2014, avec effet au 1er avril 2014 (RO 2014 605).
 
 93
 
