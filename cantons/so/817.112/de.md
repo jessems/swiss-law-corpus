@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "817.112"
 title: "Statuten Solothurner Spitäler AG"
 lang: "de"
-version: "2012-04-03"
-source: "https://www.lexfind.ch/tolv/80771/de"
+version: "2014-04-01"
+source: "https://www.lexfind.ch/tolv/80772/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16350"
 format: "pdf"
 ---
 
 817.112
 Statuten Solothurner Spitäler AG
-Vom 3. April 2012 (Stand 3. April 2012)
+Vom 3. April 2012 (Stand 1. April 2014)
 
 Die ordentliche Generalversammlung
 gestützt auf Artikel 698 Absatz 2 Ziffer 1 des Bundesgesetzes betreffend
@@ -31,7 +31,7 @@ Zweck
 1
 Zweck der Gesellschaft ist die Führung von Betrieben unter Beachtung
 des Spitalgesetzes des Kantons Solothurn. Die Gesellschaft verfolgt eine
-gemeinnützige Zweckbestimmung im Sinne von Artikel 620 Absatz 3 Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht, OR) 3).
+gemeinnützige Zweckbestimmung im Sinne von Artikel 620 Absatz 3 Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht, OR)3).
 2
 Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften
 errichten und betreiben und sich bei anderen gleichartigen oder verwandten Unternehmen beteiligen und alle Geschäfte eingehen sowie Verträge
@@ -59,6 +59,8 @@ GS 2012, 21
 1
 
 817.112
+2
+
 Die Gesellschaft übernimmt bei der Gründung vom Kanton Solothurn und
 von den nach dem Spitalgesetz in die Gesellschaft eingebrachten Institutionen Mobilien im Umfang des im Sacheinlagevertrag ausgewiesenen Buchwertes zum Preis von CHF 30'000‘000. Hiefür erhalten die Gründer 30’000
 als voll liberiert geltende Namenaktien zu je CHF 1‘000, wovon der Kanton
@@ -69,8 +71,6 @@ Peter Gomm, Esther Gassler und Klaus Fischer je eine als voll liberiert geltende
 Die Gesellschaft beabsichtigt, vom Kanton Solothurn weitere Aktiven und
 Passiven, die in den Bilanzen der nach dem Spitalgesetz in die Gesellschaft
 eingebrachten Institutionen aufgeführt sind, mit einem Betrag von maximal Fr. 120'000'000 unentgeltlich zu übernehmen.
-2
-
 § 4
 Aktien
 1
@@ -213,7 +213,7 @@ Generalversammlung oder die Traktandierung eines Verhandlungsgegenstandes verlan
 Wird eine Statutenänderung beantragt, so ist in der Einladung der Generalversammlung der Text der beantragten Änderung aufzuführen.
 5
 Die Einladung zur ordentlichen Generalversammlung hat den Hinweis zu
-enthalten, dass der Geschäfts- und der Revisionsbericht am Sitz der Gesell schaft während 20 Tagen vor der ordentlichen Generalversammlung zur
+enthalten, dass der Geschäfts- und der Revisionsbericht am Sitz der Gesellschaft während 20 Tagen vor der ordentlichen Generalversammlung zur
 Einsicht aufliegen und dass die Aktionäre die umgehende Zustellung einer
 Ausfertigung dieser Dokumente verlangen können.
 
@@ -226,7 +226,7 @@ Universalversammlung
 Die Eigentümer oder Vertreter sämtlicher Aktien können, falls kein Widerspruch erhoben wird, eine Generalversammlung ohne Einhaltung der
 für die Einberufung vorgeschriebenen Formvorschriften abhalten.
 2
-In dieser Versammlung kann über alle in den Geschäftskreis der Generalversammlung fallenden Gegenstände gültig verhandelt und Beschluss gefasst werden, solange die Eigentümer oder Vertreter sämtlicher Aktien anwesend sind.
+In dieser Versammlung kann über alle in den Geschäftskreis der General versammlung fallenden Gegenstände gültig verhandelt und Beschluss gefasst werden, solange die Eigentümer oder Vertreter sämtlicher Aktien anwesend sind.
 § 13
 Stimmrecht und Vertretung
 1
@@ -263,7 +263,8 @@ Die Zusammensetzung
 1
 Der Verwaltungsrat besteht aus 5 bis 10 Mitgliedern.
 2
-Die Amtsdauer beträgt vier Jahre. Wiederwahl ist zulässig. Bei Ersatzwahlen treten die Neugewählten in die Amtsdauer ihrer Vorgänger ein.
+Die Amtsdauer beträgt vier Jahre. Wiederwahl ist zulässig. Bei Ersatzwahlen treten die Neugewählten in die Amtsdauer ihrer Vorgänger ein. Die
+Amtsdauer beginnt mit der Wahl in den Verwaltungsrat an der Generalversammlung.*
 
 5
 
@@ -334,9 +335,10 @@ g)
 die Benachrichtigung des Richters im Falle der Überschuldung.
 3
 Der Verwaltungsrat erlässt das Organisationsreglement und ordnet die
-entsprechenden vertraglichen Verhältnisse. Er ist ermächtigt, die Geschäftsführung nach Massgabe des Organisationsreglementes ganz oder
-teilweise auf einzelne seiner Mitglieder oder Dritte zu übertragen. Er erlässt ein Reglement über die Führung und Kontrolle des Unternehmens
-(Corporate Governance-Reglement). Das Reglement trägt allgemein anerkannten Standards Rechnung.
+entsprechenden vertraglichen Verhältnisse. Er ist ermächtigt, die Geschäftsführung nach Massgabe des Organisationsreglementes ganz oder teilweise
+auf einzelne seiner Mitglieder oder Dritte zu übertragen. Er erlässt ein Reglement über die Führung und Kontrolle des Unternehmens (Corporate
+Governance-Reglement). Das Reglement trägt allgemein anerkannten
+Standards Rechnung.
 § 22
 Auskunfts- und Einsichtsrecht
 1
@@ -375,18 +377,22 @@ Rechnungswesen
 Der Geschäftsbericht setzt sich aus der Jahresrechnung (bestehend aus Erfolgsrechnung, Bilanz und Anhang), dem Jahresbericht und, sofern gesetzlich vorgeschrieben, einer Konzernrechnung zusammen.
 2
 Der Geschäftsbericht wird gemäss den Vorschriften des Schweizerischen
-Obligationenrechts sowie nach den allgemein anerkannten kaufmännischen und branchenüblichen Grundsätzen aufgestellt.
+OR aufgestellt. Die Jahresrechnung wird zudem nach den Bestimmungen
+von Swiss GAAP FER erstellt, ebenso die Konzernrechnung, sofern eine
+Konzernrechnung notwendig ist.*
 § 27
 Gewinnverteilung, Vermögensverwendung
 1
-Die Generalversammlung kann auf Antrag des Verwaltungsrates - ausser
-den gesetzlichen Reserven - die Bildung ausserordentlicher Reserven beschliessen. Der Rest steht zur Verfügung der Generalversammlung, die ihn
-im Rahmen der gesetzlichen und statutarischen Auflagen verwenden kann.
-Zu respektieren sind insbesondere die entsprechenden Vorgaben der
-kantonalen Spitalgesetzgebung und der Leistungsvereinbarung mit dem
-Kanton Solothurn. Die Ausrichtung von Dividenden und Tantiemen ist ausgeschlossen.
+Die Generalversammlung kann auf Antrag des Verwaltungsrates – ausser
+den gesetzlichen Reserven – die Bildung ausserordentlicher Reserven gemäss Absatz 2 beschliessen. Der Rest steht zur Verfügung der Generalversammlung, die ihn im Rahmen der gesetzlichen und statutarischen Auflagen verwenden kann. Zu respektieren sind insbesondere die entsprechenden Vorgaben der kantonalen Spitalgesetzgebung und der Leistungsvereinbarung mit dem Kanton Solothurn. Die Ausrichtung von Dividenden
+und Tantiemen ist ausgeschlossen.*
 2
-Das Vermögen der Gesellschaft darf seiner Zwecksetzung nicht entfremdet werden.
+Zu den ausserordentlichen Reserven zählt die „Reserve für die nachhaltige Sicherstellung des Betriebs“. Diese Reserve wird im Rahmen der
+Gewinnverteilung geäufnet. Die Reserve kann durch den Verwaltungsrat
+für Aufgaben im Zusammenhang mit der nachhaltigen Sicherung des
+Betriebs verwendet werden.*
+3
+Das Vermögen der Gesellschaft darf seiner Zwecksetzung nicht entfremdet werden.*
 
 5. Auflösung und Liquidation
 § 28
@@ -422,6 +428,85 @@ oder unter den Aktionären selbst ergeben, sind die ordentlichen Gerichte
 am Sitz der Gesellschaft zuständig.
 Der Regierungsrat hat mit RRB Nr. 2012/751 vom 3. April 2012 der geplanten Statutenrevision zugestimmt.
 Die Statutenrevision wurde am 3. April 2012 öffentlich beurkundet.
+Inkrafttreten am 3. April 2012.
 Publiziert im Amtsblatt vom 27. April 2012.
 
 9
+
+817.112
+* Änderungstabelle - Nach Beschluss
+Beschluss
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+
+10
+
+Inkrafttreten
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+
+Element
+§ 16 Abs. 2
+§ 26 Abs. 2
+§ 27 Abs. 1
+§ 27 Abs. 2
+§ 27 Abs. 3
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+eingefügt
+
+GS Fundstelle
+GS 2014, 15
+GS 2014, 15
+GS 2014, 15
+GS 2014, 15
+GS 2014, 15
+
+817.112
+* Änderungstabelle - Nach Artikel
+Element
+§ 16 Abs. 2
+§ 26 Abs. 2
+§ 27 Abs. 1
+§ 27 Abs. 2
+§ 27 Abs. 3
+
+Beschluss
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+
+Inkrafttreten
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+eingefügt
+
+GS Fundstelle
+GS 2014, 15
+GS 2014, 15
+GS 2014, 15
+GS 2014, 15
+GS 2014, 15
+
+11
