@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 20"
 title: "Loi sur la rente-pont AVS"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/175140/fr"
+version: "2014-04-01"
+source: "https://www.lexfind.ch/tolv/175143/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31392"
 format: "pdf"
 ---
@@ -30,7 +30,7 @@ Art. 2 Champ d’application
 1 La loi s’applique aux membres du personnel de l’Etat et des institutions de droit public dont les rapports de service sont régis par la loi générale relative au personnel de
 l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997, ou par une loi de fondation de l’institution s’y référant obligatoirement.
 2 Elle est également applicable aux membres du personnel dont les rapports de service relèvent de la loi sur l’instruction publique, du 6 novembre 1940, de la loi sur l’université, du 13
-juin 2008, et de la loi cantonale sur les Hautes écoles spécialisées, du 19 mars 1998.
+juin 2008, et de la loi sur la Haute école spécialisée de Suisse occidentale – Genève, du 29 août 2013(2).
 Exclusions
 
 3 Les personnes affiliées aux caisses de prévoyance des fonctionnaires de police, de la prison, des magistrats du pouvoir judiciaire et de la Cour des comptes, des conseillers d’Etat et
@@ -97,8 +97,8 @@ Pendant plus de 3 ans
 Section 3 En cas d’activité à pénibilité physique
 Art. 12 Pénibilité physique intégrale
 1 Les membres du personnel ayant accompli des activités qui remplissent les critères de la pénibilité physique pendant 5 ans, de manière continue ou non, au service d’un employeur,
-au sens de l’article 2, bénéficient de 12 mois de rente‑pont AVS s’ajoutant aux 36 mois de base.
 
+au sens de l’article 2, bénéficient de 12 mois de rente‑pont AVS s’ajoutant aux 36 mois de base.
 2 Le montant total maximum de la rente-pont AVS correspond à 48 fois le montant de la rente de vieillesse maximale AVS.
 Art. 13 Durée de versement
 Pendant 4 ans ou moins
@@ -114,7 +114,7 @@ Chapitre IV Activité postérieure, interdiction du cumul de revenus
 Art. 15 Activité postérieure au départ à la retraite anticipée
 1 Les membres du personnel au bénéfice d’une rente-pont AVS après une retraite anticipée par démission ne peuvent plus occuper de fonction permanente au sein de l’Etat ou d’une
 institution publique au sens de l’article 2 de la présente loi.
-2 Les bénéficiaires de rentes-pont AVSqui accomplissent une activité rémunérée ont l’obligation de l’annoncer à l’entité versant la rente.
+2 Les bénéficiaires de rentes-pont AVS qui accomplissent une activité rémunérée ont l’obligation de l’annoncer à l’entité versant la rente.
 3 La rente-pont AVS est diminuée, voire supprimée, pendant la période d’occupation, à hauteur du montant du traitement perçu.
 4 Les bénéficiaires d’une rente-pont AVS ne peuvent pas cumuler celle-ci avec une prestation pour invalidité de l’assurance-invalidité ou d’une caisse de prévoyance couvrant la perte
 d’activité compensée par la rente-pont AVS.
@@ -140,7 +140,7 @@ Art. 20 Dispositions transitoires
 restent inchangées.
 2 Elles sont adaptées conformément à l’article 14A de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des
 établissements hospitaliers, du 21 décembre 1973.
-3 L’article 15, alinéas 1 à 4, de la présente loi s’applique aux membres du personnel bénéficiant de rentes en cours au jour de l’entrée en vigueur de la présente loi.
+3 L’article 15, alinéas 1 et 4, de la présente loi s’applique aux membres du personnel bénéficiant de rentes en cours au jour de l’entrée en vigueur de la présente loi. (3)
 4 L’article 16 de la présente loi s’applique aux membres du personnel bénéficiant de rentes en cours au jour de l’entrée en vigueur de la présente loi dans la mesure où il leur est plus
 favorable.
 5 Jusqu’au 31 décembre 2013, les membres du personnel peuvent bénéficier des prestations prévues par la loi instaurant des mesures d’encouragement à la retraite anticipée, du 15
@@ -165,8 +165,14 @@ Entrée en vigueur
 01.01.2014
 
 20.12.2013
+01.04.2014
+09.10.2014
 
 01.01.2014
+01.04.2014
+01.01.2014
 
-Modification :
+Modifications :
 1. n. : 8A
+2. n.t. : rectification selon 7C/1, B 2 05 (2/2)
+3. n.t. : 20/3
